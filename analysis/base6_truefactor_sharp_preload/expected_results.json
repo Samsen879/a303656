@@ -1,0 +1,165 @@
+{
+  "input": "canonical_base6_mesh_inputs.json",
+  "prime_count": 28,
+  "period_bits": 7977,
+  "targets": [
+    {
+      "class120": 6,
+      "class1728": 750,
+      "norm_bits": 50001,
+      "counts": [
+        4096,
+        4096
+      ],
+      "bin_counts": [
+        1024,
+        1024,
+        1024,
+        1024,
+        1024,
+        1024,
+        1024,
+        1024
+      ],
+      "span_nanounits": [
+        245934,
+        245934,
+        245934,
+        245935,
+        609340,
+        609340,
+        609340,
+        609340
+      ],
+      "n_sha256_hex": "e00ea6ce975e2435c805f21ba4fe91d5ecbed9c47e3a7306b29bcb3570e9f869",
+      "all_q_sha256_hex": "7e83325f6e9a827efcb6c39ace4f7a324f709263b7bdb624d28d1e1f6294bdec"
+    },
+    {
+      "class120": 30,
+      "class1728": 654,
+      "norm_bits": 50001,
+      "counts": [
+        4096,
+        4096
+      ],
+      "bin_counts": [
+        1024,
+        1024,
+        1024,
+        1024,
+        1024,
+        1024,
+        1024,
+        1024
+      ],
+      "span_nanounits": [
+        245934,
+        245934,
+        245934,
+        245935,
+        609340,
+        609340,
+        609340,
+        609340
+      ],
+      "n_sha256_hex": "a803698ec09cf13a3f9448aef4374998631cf1b6a15352738ab4f14381cffa35",
+      "all_q_sha256_hex": "b79d61b8025350debb48434caf1ead1281b4a00373998bec4ca7964d772c44a7"
+    },
+    {
+      "class120": 54,
+      "class1728": 1230,
+      "norm_bits": 50001,
+      "counts": [
+        4096,
+        4096
+      ],
+      "bin_counts": [
+        1024,
+        1024,
+        1024,
+        1024,
+        1024,
+        1024,
+        1024,
+        1024
+      ],
+      "span_nanounits": [
+        245934,
+        245934,
+        245934,
+        245935,
+        609340,
+        609340,
+        609340,
+        609340
+      ],
+      "n_sha256_hex": "fb5cdb924612840682e254e48e33032f23f930fede165d76eb84a5d4d2be54cc",
+      "all_q_sha256_hex": "136f861da5ca0f8ecd1f0fd70938fc11495b58cf67679201c3221c100f9aa1da"
+    },
+    {
+      "class120": 78,
+      "class1728": 1230,
+      "norm_bits": 50001,
+      "counts": [
+        4096,
+        4096
+      ],
+      "bin_counts": [
+        1024,
+        1024,
+        1024,
+        1024,
+        1024,
+        1024,
+        1024,
+        1024
+      ],
+      "span_nanounits": [
+        245934,
+        245934,
+        245934,
+        245935,
+        609340,
+        609340,
+        609340,
+        609340
+      ],
+      "n_sha256_hex": "6abed14704888df2788445fab0c39da30138811c94fbcf90479aedd1f7b388e0",
+      "all_q_sha256_hex": "ee0bc261d67a099a07bf1cb3e880936db356e5be9a729c8fae1563a7845e5d99"
+    },
+    {
+      "class120": 102,
+      "class1728": 1422,
+      "norm_bits": 50001,
+      "counts": [
+        4096,
+        4096
+      ],
+      "bin_counts": [
+        1024,
+        1024,
+        1024,
+        1024,
+        1024,
+        1024,
+        1024,
+        1024
+      ],
+      "span_nanounits": [
+        245934,
+        245934,
+        245934,
+        245935,
+        609340,
+        609340,
+        609340,
+        609340
+      ],
+      "n_sha256_hex": "fbb94edbd91104140f988ea8ce610d497c27adea7e3dc1c0f0b4a425aff6ec8b",
+      "all_q_sha256_hex": "c9cc697f6332ca8d86c759b8538a8fc822b6d16380c23fba127f96288ef4b8b0"
+    }
+  ],
+  "reversed_division_failures": 140,
+  "elapsed_seconds": 142.97504810100145,
+  "cpu_seconds": 142.543383363
+}
