@@ -1,0 +1,21 @@
+# Exact rank one and a split-prime obstruction on one H91 recovery curve
+
+For the fixed recovery curve
+`u^2=1-5q^2,quad d^2=25q^4+1500q^3+1790q^2+300q+1`,
+the rational triples are exactly (0, +/-1, +/-1). This classifies this curve, not all integer Pell candidates, a tenth H91 identity, the separate rank-7 cofactor, or A303656.
+
+## Independent Cassels–Tate blocks
+
+Use the auxiliary quotient from [#330](https://github.com/Samsen879/a303656/pull/330) and [#339](https://github.com/Samsen879/a303656/pull/339): over K=Q(rho), rho^2=222, the model is y^2=x(x^2+Ax+B) with A=740+50rho and B=52150+3500rho. Write C=150+10rho, pi=15+rho, psi=sqrt(5). The pairs S2=(2,pi*(22-rho+2psi)), S7=(7,pi*(42-rho+6psi)), S14=S2+S7, K2=(1,2), K3=(1,3) are in the quadratic Kummer notation. The verifier matches the quartics with those labels up to a rational 2-torsion class, which is in the pairing radical.
+
+Using [Fisher's binary-quartic formula](https://doi.org/10.1007/s40993-022-00376-z), the exact local tables give pairing bits (S2,S14)=1, (K2,K3)=1, (S2,K3)=0 and (S7,K3)=0. Thus (S14,K3)=0. The Pfaffian on (S2,S14,K2,K3) is nonzero irrespective of the two other cross-terms. This rules out the possibility that the second nonzero entry appeared in the same rank-two block. The 2-Selmer dimension is at most six by the two-isogeny input. The radical therefore has dimension at most two, while the existence of the infinite-order rational point P=(5,375+25rho) and the rational 2-torsion imply dim E(K)/2E(K) is at least two. Consequently the rank is exactly one. No knowledge of the index of P is used.
+
+## Split local obstruction
+
+Normalize the sign on the original recovery and take its rational point R_F on E_F: y_F^2=x_F(x_F-70)(x_F+300). The already verified [#324](https://github.com/Samsen879/a303656/pull/324) and #330 inputs give R_F in [12]E_F(Q), keeping the same sign-normalized branch. The actual slope is t=(y_F+70*x_F+21000)/(x_F+280), with a=t+5550/t. For a genuine nonzero recovery coordinate t is finite and nonzero: t=infinity corresponds to O or (-280,1400), the latter not a double since x_F+300 is 20, and t=0 is incompatible with the rational slope square condition B(t)=t^2-150t+5550 (5550 nonsquare). Modulo 31, [12]E_F(F_31) is trivial, so R_F lies in the O disk and t has a pole there. In local parameter z=-x_F/y_F at O, x_F has a double pole and y_F a triple pole, and the t expression is -1/z plus integral higher terms.
+
+With b=Y(t+5rho)/t^2 and Y^2=t^3 G(a) for the fixed G in #330, the recovered auxiliary point S has coordinates x=5+5C/(a-150), y=(5C/2)*b/(a-150)^2. Since Y/t^3 reduces to the same rational sign at both split places over 31, S reduces to the same signed P in the two copies of Q_31. Let D=S-epsilon*P in their formal groups. A rank-one rational group implies the vector of the two logs of D is a rational multiple c of the vector of logs for [14]P (multiply any relation by enough to kill torsion). In the two embeddings rho=6 and 25 modulo 31 the parameters -x/y of [14]P are 31*(25,22) modulo 31^2. The logs agree with these first digits, so both logs and their difference have valuation one.
+
+If c is nonzero, integrality of both formal logs forces v_31(c)>=0. In the formal parameter for D, the function (x(epsilon*P+D)-5)/C has linear coefficient 5*epsilon in both embeddings, by the invariant differential dx/(2y). The coefficients of higher terms are integral at these good split places (C is a unit), and log inversion preserves the integral first-order comparison on 31 Z_31. The difference of the two linear terms has valuation exactly 1+v_31(c), and higher terms have strictly larger valuation. But this function is the same rational value 5/(a-150) in both embeddings. This contradiction gives c=0, then D=0 by injectivity of the formal logarithm on the 31-adic formal group. S=epsilon P has a=infinity, impossible for the nonzero finite slope under consideration. The four triples at q=0 directly satisfy both original equations.
+
+Run `python3 certificate.py` for the exact arithmetic: quartic invariants, Kummer label squares, all bad-place controls and Hilbert symbol products for the four pairings, and the two split parameter digits. The sign/gauge normalization and rational slope back-lift are the pinned preceding exact results, not additional hypotheses about arbitrary Pell points.
