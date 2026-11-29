@@ -1,0 +1,14 @@
+fbabfe269a139ece5c307a3407d5068a80c853b6d23a4fce7d25ca4513cc6b7c  packed61.py
+409a71d794741e0fe8ea85abbe58bb0d56aa0f73b18f483e1d68117de6b2167c  triangle.py
+704574e1ab05db957afdf904545477403ed687af7fcc8218e34ea99bbc7cfadf  q3.py
+4549ada1306566279e83e5250a383b6b71d2ad08e295f5550df15fc4b252bb70  q11.py
+4e8043ae665a82f2a60dfe03de95347fd31f49e399ac421c663a8df7e10b05fc  pair13.py
+644ade576d4028ae18eeb5e82d297c5d992c700b31c391c17f9249f13b913ae1  pair54.py
+1 0 ((2093, 2093), 82350, 82698, (0, 0, 496), 299, 49, ((0, 48139, 27508), (0, 27209, 4901), (275, 7350, 7350)))
+0 3 ((2093, 2093), 82350, 82698, (0, 0, 496), 299, 49, ((0, 48139, 27508), (0, 27209, 4901), (126, 7350, 7350)))
+Three-way positive intersection control: ((13754, 4225, 7301), (26, 22, 6), 1, 25227)
+PASS: 61 added on one common parent; 19 gaps
+Minimum branch margin: ((137371154, (1, 2, 8)), 1, 6, (1, 2, 7, 8))
+Minimum 62-row excess: (1244090239, (5, 7, 8))
+Broad merge 55-row excess: (21836708362, (5, 7, 8))
+Tight-phase adaptation, 61 cheapest: 41357776 -688657276
