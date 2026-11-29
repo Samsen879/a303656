@@ -1,6 +1,6 @@
-# Anchor-weighted re-selection certifies 46 previously frozen congruence rows
+# Anchor-weighted re-selection certifies 48 previously frozen congruence rows
 
-This is a distinct low-parent selector on top of [#239](https://github.com/Samsen879/a303656/pull/239), not a larger search on its own. For any fixed phase and any independently assigned row targets, it reselects **one common parent** to avoid the previous infinite family of finite qualified requests, together with the 46 explicit additional rows. The finite prefix through 5,000,000 now has 348,477 jointly admissible rows; 34 remain outside this certificate. The statement gives no exponent height, no simultaneous infinite witness and no pointwise theorem.
+The initial 46-row certificate is retained below as a baseline; the final 48-row certificate uses the exact domain refinements in the final section. This is a distinct low-parent selector on top of [#239](https://github.com/Samsen879/a303656/pull/239), not a larger search on its own. For any fixed phase and any independently assigned row targets, it reselects **one common parent** to avoid the previous infinite family of finite qualified requests, together with the 46 explicit additional rows. The finite prefix through 5,000,000 now has 348,477 jointly admissible rows; 34 remain outside this certificate. The statement gives no exponent height, no simultaneous infinite witness and no pointwise theorem.
 
 ### Why the weighted certificate is valid
 
@@ -43,3 +43,34 @@ The minimum over the **full refined selector** is **50,360,805**. The unchanged 
 ### Reproducible replay
 
 Use Python 3.9+ and a C++17 compiler. Start in a writable copy of the [exact #239 directory](https://github.com/Samsen879/a303656/tree/c89bbda84d9a7e1b7b16e2dff4fc7e80ec05e21a/analysis/r12_joint_frontier_348437); run its replay.py once to build base.tsv and catalogue.tsv. Copy weighted.py, split.cpp, refine46.py from this directory beside those files, then run `python3 -B weighted.py` and `python3 -B refine46.py`. This does not download anything. Source and input hashes and root logs are listed in replay_log.txt. Code uses only preexisting numerical proof inputs and raw period/histogram checks, with no optimization solver in the proof.
+
+## Final strengthening: 48 rows and 32 gaps
+
+**An exact \(x\bmod9\) partition certifies 48 rows on one common parent.** Keep the previous 46 and add \(1279\) and \(1747\), whose true axis periods are \((639,71)\) and \((873,97)\). The five-million prefix now has **348,479 jointly certified rows** and **32 gaps**.
+
+### The original tight target branch survives
+
+At phase \((1,6)\), the actual targets \((\nu_7,\nu_{19})=(4,17)\) produce the original domain \(E=\{1,2,7,8\}\). The 48-row ledger on all of \(E\) has margin **−4,276,036,627**. Split on the actual coordinate \(x\bmod9=7\). The other cell, \(D=\{1,2,8\}\), still avoids the **same** row-7 and row-19 targets, and its recomputed margin is **+3,769,878,711**. At \(x\bmod9=1,2,8\), the corresponding label pairs are \((0,15),(6,3),(6,1)\).
+
+This retains the original target branch. It selects a smaller cell inside it. The partition reads the 3-primary coordinate, so the 5/29 double-sign failure count on its odd coordinates is unchanged. Its anchor-weighted charge is recomputed on \(D\), along with every other charge. A positive margin on \(D\) gives positive mass on the original \(E\) after multiplication by \(|D|/|E|=3/4\).
+
+The original full-domain additive ledger cannot certify even 47 here **even if the original six rows are optional**. Its available budget is 21,706,624,879 units, and the 47 cheapest costs among all 80 candidates total 22,915,375,553. The partition overcomes that budget obstruction.
+
+### Full same-parent check
+
+Only five domains change. Margins are integer units with denominator \(10^{12}\).
+
+| Phase | Original \(E\) | Selected subdomain | Old margin | New margin |
+|---|---|---|---:|---:|
+| \((1,0)\) | \(0,1,3,7\) | \(0,1,3\) | −693,579,680 | 1,090,919,361 |
+| \((1,6)\) | \(0,1,3,4\) | \(0,1,3\) | −1,317,511,234 | 34,907,341,458 |
+| \((1,6)\) | \(0,1,4,6\) | \(0,1,6\) | −1,432,528,959 | 33,029,094,747 |
+| \((1,6)\) | \(1,2,7,8\) | \(1,2,8\) | −4,276,036,627 | 3,769,878,711 |
+| \((1,6)\) | \(1,3,4,6\) | \(1,3,6\) | −1,444,919,618 | 32,676,552,491 |
+
+I reran the full 180-branch ledger with those replacements alone. The other 175 rows of the ledger were unchanged. The minimum margin was **627,193,871**, at \((1,0),E=\{1,5,7,8\}\).
+
+For every fixed phase, every finite request in the previously certified \(W_2\) scope plus these 48 rows, and every assignment of row targets, the refined selector produces one parent on which the old binary lifts and \(P/Q\)-preserving recovery apply. The proof supplies no exponent height bound. I have not established that 48 is optimal under further partitions.
+
+
+Run `python3 -B frontier48.py` after the same weighted inputs are prepared. The source and root replay hashes are in `replay_log.txt`.
