@@ -1,0 +1,11 @@
+ac905b123e944f7f7afe10a2d0433e527ffc0736fa742ee674190473373bc7d4  weighted.py
+be9e2b6c2de5754420e1edeb882fbcdd4b13116a58313edf04c6637835aadc6e  split.cpp
+5643b9782b1eae4b3dabeba00dd959ee44c03580804e619c0b51b669048ee0c0  refine46.py
+f6a9e96cb106faf48ccf7889222a3e90ac26f4adeb83e0955d499b42b49e8ca6  anchor.py
+76513661c9dcd24a2665b0aa2130ed9597fd7d8cb2e44e04656d3c84ab6fd668  base.tsv
+f63298bf4d170fb0d831f52ef9643eef1bed5635aaa2566f810fd2067d46b6fc  catalogue.tsv
+PASS: 45 added, 35 remain; minimum branch margin (1018408580, 1, 6, (1, 2, 7, 8))
+46 impossible for this fixed additive ledger, keeping six
+replaced domains: [((1, 6, (0, 1, 3, 4)), (1, 6, (0, 1, 3)), 36376695835), ((1, 6, (0, 1, 4, 6)), (1, 6, (0, 1, 6)), 34476671605), ((1, 6, (1, 3, 4, 6)), (1, 6, (1, 3, 6)), 34308415626)]
+PASS: 46 rows on the full refined 180-branch selector (50360805, 1, 6, (1, 2, 7, 8))
+47 impossible for the revised fixed additive ledger, keeping six
