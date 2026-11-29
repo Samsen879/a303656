@@ -1,0 +1,9 @@
+# Adaptive conditional stopping for the CRT zero event
+
+This is a fixed-phase local demonstration, not a new bound on the actual integer exceptions. It uses the original CRT normalization and the certified linear tail of [#238](https://github.com/Samsen879/a303656/pull/238).
+
+Given a present history, let s>0 be normalized surviving mass. For any bounded stopping time tau, Z=S_tau has conditional mean s by optional sampling. Suppose the linear conditional variance certificate after stopping is Var(S_inf | F_tau)<=C_tau Z, with a known nonnegative F_tau-measurable C_tau. Cantelli gives the conditional zero-event ceiling C_tau/(Z+C_tau) on Z>0; use 1 when Z=0, which is absorbing. Averaging this bound keeps the history resolution. Weighted Cauchy-Schwarz on Z>0 gives E[Z/(Z+C_tau)] >= s^2/E[Z(Z+C_tau)]. Thus the averaged conditional ceiling is no worse than the pooled second-moment bound, and strictly better if Z+C_tau varies on positive-Z outcomes. This compares bounds for the same stop; deciding whether to take another row requires a separate comparison.
+
+The actual (0,0) local phase gives a concrete stopping comparison. Stop after row 7 unless its exact normalized mass is 7/9, in which case also read row 11. The whole target law is exact; row 11 has orders (5,5) whereas row 7 has (3,1), hence both coordinates are genuinely fresh. The normalized additive variance ledgers at stopping use exact upward-rounded prefix rows and the frozen #238 tail. At scale 10^12 the all-stop-at-7, adaptive conditional, and same-adaptive-rule pooled ceilings are respectively 55856193847, 43209544928, and 79043371434. The verifier uses no independence claim for the later CRT survival events. It does not claim improvement under the #238 actual phase selector without a separate computation of that selector's law and the integer bridge.
+
+Run `python3 verify_stopping.py` with the standard library.
