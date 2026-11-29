@@ -22,3 +22,5 @@ Run `node verify.js` with Node 18 or later; no dependencies. It checks the all-p
 | 5,000,000 | 53,474 | 23,793 | 1,081,137,075 |
 
 Related: [#190](https://github.com/Samsen879/a303656/pull/190) counts two fixed targets on the 51-row cutoff. This certificate is target-uniform on the complementary panel only.
+
+An [independent Python replay and strictness control](INDEPENDENT.md) confirm the same certificate.
