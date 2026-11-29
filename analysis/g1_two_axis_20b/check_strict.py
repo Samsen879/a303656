@@ -68,37 +68,68 @@ def search(n, bound, need_p1_h):
         if norm_small(h):
             return (r,c,d,R,C,D,h) if first else (R,C,D,r,c,d,h)
 
-with Path(sys.argv[1]).open() as f:
-    old=list(csv.DictReader(f))
-assert len(old)==2387
-single=[int(r['n']) for r in old if r['c']==r['C'] or r['d']==r['D']]
-fixed={}
-retry=[]
-for n in single:
-    got=search(n,1098,True)
-    if got is None:
-        retry.append(n)
-    else:
+def certify_sharp_cap():
+    """All genuinely two-axis proper gcds up to the proposed sharp cap."""
+    n=3379129346
+    rows=[(n-w,c,d) for w,c,d in weights if w<n]
+    assert len(rows)==280
+    p1_cached=lru_cache(maxsize=None)(p1)
+    checked=nonnorm=bad_quotient=0
+    found=[]
+    for (r,c,d),(R,C,D) in combinations(rows,2):
+        if c==C or d==D:
+            continue
+        h=gcd(r,R)
+        if not 1<h<min(r,R) or h>7858:
+            continue
+        checked+=1
+        if not norm_small(h):
+            nonnorm+=1
+        elif not (p1_cached(r//h) or p1_cached(R//h)):
+            bad_quotient+=1
+        else:
+            found.append((h,r,c,d,R,C,D))
+    assert (checked,nonnorm,bad_quotient)==(34572,8775,25796)
+    assert found==[(7858,3379128592,6,2,3376999074,11,9)]
+    assert p1(7858) and p1(3379128592//7858)
+    print('PASS sharp cap 7858, even allowing arbitrary norm h rather than P1(h)')
+
+def main():
+    with Path(sys.argv[1]).open() as f:
+        old=list(csv.DictReader(f))
+    assert len(old)==2387
+    single=[int(r['n']) for r in old if r['c']==r['C'] or r['d']==r['D']]
+    fixed={}
+    retry=[]
+    for n in single:
+        got=search(n,1098,True)
+        if got is None:
+            retry.append(n)
+            continue
         fixed[n]=got
         print('strict within original cap',n,*got)
-print('original one-axis picks',len(single),'strict misses at 1098',retry)
-for n in retry:
-    got=search(n,None,False)
-    assert got is not None
-    fixed[n]=got
-    print('unrestricted strict',n,got)
-assert retry == [3379129346]
-for row in old:
-    n=int(row['n'])
-    if n not in fixed:
-        continue
-    r,c,d,R,C,D,h=fixed[n]
-    a=next(a for a in range(isqrt(h//2)+1) if isqrt(h-a*a)**2==h-a*a)
-    b=isqrt(h-a*a)
-    row.update(n=n,c=c,d=d,C=C,D=D,r=r,R=R,h=h,a=a,b=b,quotient=r//h)
-assert all(int(w['c'])!=int(w['C']) and int(w['d'])!=int(w['D']) for w in old)
-assert max(int(w['h']) for w in old)==7858
-with open(sys.argv[2], 'w', newline='') as f:
-    out=csv.DictWriter(f,fieldnames=list(old[0]))
-    out.writeheader()
-    out.writerows(old)
+    print('original one-axis picks',len(single),'strict misses at 1098',retry)
+    for n in retry:
+        got=search(n,None,False)
+        assert got is not None
+        fixed[n]=got
+        print('unrestricted strict',n,got)
+    assert retry == [3379129346]
+    for row in old:
+        n=int(row['n'])
+        if n not in fixed:
+            continue
+        r,c,d,R,C,D,h=fixed[n]
+        a=next(a for a in range(isqrt(h//2)+1) if isqrt(h-a*a)**2==h-a*a)
+        b=isqrt(h-a*a)
+        row.update(n=n,c=c,d=d,C=C,D=D,r=r,R=R,h=h,a=a,b=b,quotient=r//h)
+    assert all(int(w['c'])!=int(w['C']) and int(w['d'])!=int(w['D']) for w in old)
+    assert max(int(w['h']) for w in old)==7858
+    with open(sys.argv[2], 'w', newline='') as f:
+        out=csv.DictWriter(f,fieldnames=list(old[0]))
+        out.writeheader()
+        out.writerows(old)
+    certify_sharp_cap()
+
+if __name__=='__main__':
+    main()
