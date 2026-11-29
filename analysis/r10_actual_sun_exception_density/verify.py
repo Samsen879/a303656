@@ -49,3 +49,16 @@ for p in (5,13,17):
 assert F(2)*F(4,3)/36==F(2,27)
 print("216 low cells, four norm-kernel families and prime-power pushforward verified", len(used))
 
+
+from math import isqrt
+cc=Counter(sum(
+    (n-pow(3,c,8)-pow(5,d,8))%8==2-n%2
+    and (((n-pow(5,d,27))%3)!=0 or (n-pow(5,d,27))%27 in (9,18))
+    for c,d in product(range(2),range(18))) for n in range(216))
+assert cc=={2:72,9:144}
+T=10**7
+c,r=F(11597226,10**12),F(339970117,10**9)
+g=r*F(891,500)*F(513,512)/3
+tail=g*F(T,T-1)**2*(F(205,24*isqrt(T))+F(11,10*T))
+assert F(10769,9040)*(c+tail)<F(664964,10**9)<F(665,10**6)
+print("All 216 conditional phase counts and independent rounded bound passed.")
