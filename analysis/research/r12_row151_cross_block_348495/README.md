@@ -1,0 +1,10 @@
+# Cross-block row-151 correction for a 64-row common-parent certificate
+
+From #287, omit 3187 and include 167 and 179. The fixed 64-row set works on all 180 original branches with a 287-leaf map. Its minimum margin is 196,959,850 units of 10^-12. This gives 348,495 of 348,511 physical rows through five million, leaving 16 gaps, largest 3187. It improves the count rather than the largest omitted prime. The 5/29 event and arbitrary finite allowed inherited wings are retained in the periodic common-parent theorem; there is no fixed-target height claim.
+
+At the actual (1,0) branch E=(1,5,7,8) and the valid domain D=(5,7,8), rows 31 and 271 carry 167,600,718,972 out of the 173,430,551,048 charged units of the largest bucket. Their caps on that domain are 2/15 and 4/45. Their events read no y-coordinate at 5. For each fixed x mod 25, the row-151 target 0 deletes exactly one of 25 compatible y-values. An event F of row 31 or 271 therefore satisfies P(F and survival of the 5-block)≤(24/25)P(F); using this smaller numerator is valid independently of its shared x-coordinate. Other rows in the bucket use unchanged caps. If the row-151 target is nonzero, its marginal bad count instead falls from 25 to at most 5 in the 625-point grid. Both cases are kept; the script verifies literal CRT targets for both.
+
+The correction is also used in three weighted (1,6) domains. Three further direct phases are split into 18 five-residue leaves each, each split covering all 133 actual mod-7/19 targets. Exact integer budgets verify all allowed branches. The 66 cheapest rows exceed budget by at least 3,536,490,653 at the real zero-target branch; this excludes 66 only in this fixed certificate ledger and does not decide 65.
+
+## Replay
+Follow [#287](https://github.com/Samsen879/a303656/pull/287) and [#284](https://github.com/Samsen879/a303656/pull/284) to stage their pinned source and regenerate the base and catalogue. Keep `tight10.py` from #287, which adds the scoped score generator. Copy `joint64.py` into that directory. Run `python3 -B joint64.py` for the exact checks or add `--map` to emit all 287 leaves. No solver is used.
