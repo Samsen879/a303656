@@ -1,6 +1,6 @@
-# Anchor-weighted re-selection certifies 48 previously frozen congruence rows
+# Anchor-weighted re-selection certifies 50 previously frozen congruence rows
 
-The initial 46-row certificate is retained below as a baseline; the final 48-row certificate uses the exact domain refinements in the final section. This is a distinct low-parent selector on top of [#239](https://github.com/Samsen879/a303656/pull/239), not a larger search on its own. For any fixed phase and any independently assigned row targets, it reselects **one common parent** to avoid the previous infinite family of finite qualified requests, together with the 46 explicit additional rows. The finite prefix through 5,000,000 now has 348,477 jointly admissible rows; 34 remain outside this certificate. The statement gives no exponent height, no simultaneous infinite witness and no pointwise theorem.
+The initial 46-row certificate is retained below as a baseline; the 48-row refinement and final 50-row exact menu certificate follow in later sections. This is a distinct low-parent selector on top of [#239](https://github.com/Samsen879/a303656/pull/239), not a larger search on its own. For any fixed phase and any independently assigned row targets, it reselects **one common parent** to avoid the previous infinite family of finite qualified requests, together with the 46 explicit additional rows. The finite prefix through 5,000,000 now has 348,477 jointly admissible rows; 34 remain outside this certificate. The statement gives no exponent height, no simultaneous infinite witness and no pointwise theorem.
 
 ### Why the weighted certificate is valid
 
@@ -74,3 +74,36 @@ For every fixed phase, every finite request in the previously certified \(W_2\) 
 
 
 Run `python3 -B frontier48.py` after the same weighted inputs are prepared. The source and root replay hashes are in `replay_log.txt`.
+
+## Exact optimum within the inherited menu ledger: 50 added rows
+
+**50 rows is the exact optimum of the inherited additive certificate when each hard branch may choose any nonempty subset of its admissible \(x\bmod9\) residues.** One fixed 50-row set passes all 180 original branches, with the 5/29 gate retained. A single actual phase-and-target branch rules out 51 rows by integer arithmetic, even if all 80 rows are optional.
+
+### Joint certificate
+
+Starting with the previous 48-row set, remove \(659,827,3187\) and add \(739,1831,2011,3067,3319\). All six required rows remain. The minimum over the 180 branches of the best available margin is **5,765,855 units of \(10^{-12}\)**. It occurs at phase \((1,0)\) with \(E=\{1,5,7,8\}\), using \(D=E\). The earlier tight phase \((1,6)\) branch \(E=\{1,2,7,8\}\) uses \(D=\{1,2,8\}\) and has margin **72,884,707**.
+
+For any fixed phase and any assignment of row targets, take its original branch \(E\), then use a certified \(D\subseteq E\). The ledger bounds the union of failures on that **one** conditional coordinate space, including the 5/29 failure and all 50 new rows. Its positive margin leaves one common parent. The inherited restoration theorem then applies to that parent, including for any finite selection from the \(W_2\) wing with \(L(p)>101\). Through five million this gives **348,481 jointly certified rows and 30 gaps**, the largest gap being 3187. This is a periodic local-avoidance result. The exponent height relative to a prescribed \(n\), and true two-square normhood, remain unresolved.
+
+### Exact upper certificate
+
+At phase \((1,0)\), take \((\nu_7,\nu_{19})=(4,16)\), realized by \(n\equiv130\pmod{133}\). Direct modular powers give exactly \(E=\{1,5,7,8\}\) after retaining \(x\not\equiv4\pmod9\). Of its 15 nonempty subsets, only three have positive residual budget:
+
+| \(D\) | Residual budget | Cost of the 51 cheapest of all 80 rows | Excess |
+|---|---:|---:|---:|
+| \(\{1,5,7,8\}\) | 25,910,154,944 | 26,509,329,768 | 599,174,824 |
+| \(\{5,7,8\}\) | 22,293,499,500 | 24,190,528,897 | 1,897,029,397 |
+| \(\{1,5,8\}\) | 18,229,081,986 | 24,393,104,911 | 6,164,022,925 |
+
+Sorting the 80 costs gives a lower bound on the charge of every possible 51-row set, separately for each \(D\). All three excesses are positive. This rules out 51 for this ledger. An overlap correction or conditioning on another coordinate could change the bound.
+
+As a second control, keeping all 48 old rows and trying each of the 32 additions fails even with the expanded menus. The best attempt adds 3319 and has worst-branch margin **−559,991,391**. The exchange is therefore necessary for this improvement within the ledger.
+
+### Solver-free replay
+
+I replayed the archive in a clean directory, regenerating the full native catalogue and compiling the inherited split-row checker. The [replay archive](sandbox:/workspace/A303656_R12_C3_menus50.zip) has SHA-256 `fe06066dcf1b2fd48ee22cdae91cf3eea63d0433ff3b2d292f4cb9b9167b71cd`.
+
+Run `python3 orders.py` and then `python3 menus50.py`. The archive includes `orders.py`, `catalog.py`, the frozen `base.tsv`, and the previous `frontier48.py`, `weighted.py`, `anchor.py`, and `split.cpp`. It needs Python 3.9+ and a C++17 compiler. The verifier below is the full incremental file. It rebuilds all 900 distinct phase/subdomain views using rational arithmetic and rounds each charge upward at scale \(10^{12}\). A solver proposed the row exchange. The replay and the upper certificate use no solver.
+
+
+Run `python3 -B menus50.py` after the same inputs are prepared. This certifies a fixed 50-row set and an obstruction to 51 within the specified additive certificate; it is not a global impossibility theorem. The new set trades three rows for five and is not a superset of the former 48; the earlier certificate remains reproducible.

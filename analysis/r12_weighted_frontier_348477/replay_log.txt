@@ -5,9 +5,13 @@ f6a9e96cb106faf48ccf7889222a3e90ac26f4adeb83e0955d499b42b49e8ca6  anchor.py
 76513661c9dcd24a2665b0aa2130ed9597fd7d8cb2e44e04656d3c84ab6fd668  base.tsv
 f63298bf4d170fb0d831f52ef9643eef1bed5635aaa2566f810fd2067d46b6fc  catalogue.tsv
 f3d6d73ee9f5389362873e14697d30c061800d99b5a2620adec105642eaedf75  frontier48.py
+3b4465501f3b607af05230345be25b0d5ff126d1ee36c9f983b0f40603f8ee2b  menus50.py
 PASS: 45 added, 35 remain; minimum branch margin (1018408580, 1, 6, (1, 2, 7, 8))
 46 impossible for this fixed additive ledger, keeping six
 replaced domains: [((1, 6, (0, 1, 3, 4)), (1, 6, (0, 1, 3)), 36376695835), ((1, 6, (0, 1, 4, 6)), (1, 6, (0, 1, 6)), 34476671605), ((1, 6, (1, 3, 4, 6)), (1, 6, (1, 3, 6)), 34308415626)]
 PASS: 46 rows on the full refined 180-branch selector (50360805, 1, 6, (1, 2, 7, 8))
 47 impossible for the revised fixed additive ledger, keeping six
 PASS: 48 rows on one parent; 32 gaps; minimum branch (627193871, 1, 0, (1, 5, 7, 8))
+PASS: 50 added; 51 impossible in the fixed menu ledger
+Minimum lower margin ((5765855, (1, 5, 7, 8)), 1, 0, (1, 5, 7, 8)) minimum 51-row excess (599174824, (1, 5, 7, 8))
+Best single addition while keeping every old row: (-559991391, 3319)
