@@ -1,0 +1,12 @@
+native caps raw periods (699066, 23, 168) (681162, 23, 168)
+native d6 zero (1, 5, 8) 13892 (4, 3)
+native d6 zero (1, 2, 7, 8) 11778 (4, 17)
+base replayed
+11/151 guards [(12542162630, (2, (5, 7, 8))), (1826732354, (3, (5, 7, 8))), (3167538106, (4, (5, 7, 8)))]
+direct 15 old / exact worst actual pair -4187787239 56982057595
+weighted E45 old / new -3057621949 11240114077
+three-guard (1, 5, 8) 2761 -1219762335 (757557, (6, 11), 1399, (2562, 77870)) 0
+three-guard (1, 2, 7, 8) 2761 -380984781 (349748499, (6, 17), None, (2587, 77680)) 0
+bad branches []
+minimum margin and leaf (757557, (1, 6), (1, (1, 5, 8)))
+PASS: 66 rows, all 180 original branches; remaining [37, 41, 47, 59, 83, 103, 107, 139, 191, 223, 367, 439, 499, 523]
