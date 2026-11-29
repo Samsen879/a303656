@@ -1,0 +1,7 @@
+sharp 4 primes (167, 179, 23) delta 111836502869214462893791970484539 cells 169 cap 245 top two 189 menu (8, 7, 22) work (3, 0, 92)
+sharp 64 primes (971, 1163, 23) delta 2417006686565911614582669166595939 cells 37249 cap 63455 top two 43359 menu (8, 7, 22) work (3, 0, 1352)
+native1 cap 63 versus top one 62, rank stats (2, 1, 61) covered 55
+native2 cap 90, work (1, 0, 8) covered 72, literal square 53^2
+seeded oracle controls 2500 cutoff leaves 6480
+panel PASS exposure {211: 1, 67: 2, 199: 2} R85 stats (10, 10, 9, 9, 100) R86 work (2, 1, 61)
+panel PASS exposure {71: 1, 5591: 1, 6299: 1, 23: 3, 53: 3} R85 stats (6, 8, 0, 0, 48) R86 work (1, 0, 8)
