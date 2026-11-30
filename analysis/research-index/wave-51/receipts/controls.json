@@ -1,0 +1,82 @@
+[
+  {
+    "id": "independent",
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "check.py"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 0.194388,
+    "stdout": {
+      "path": "receipts/independent.stdout",
+      "sha256": "25aa9fcb3e244546dbd073da31228fd82a21b8493b09c1771e724136b7244310"
+    },
+    "stderr": {
+      "path": "receipts/independent.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "1177-original",
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1177/verify.py"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 0.222566,
+    "stdout": {
+      "path": "receipts/1177-original.stdout",
+      "sha256": "f99be186d85e0956984bba5b01510b62a56c4c47571ee3c11e3b99f4ba562702"
+    },
+    "stderr": {
+      "path": "receipts/1177-original.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "1179-original",
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1179/verify.py"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 0.364261,
+    "stdout": {
+      "path": "receipts/1179-original.stdout",
+      "sha256": "7c3442a6ce46e86cd49427c5fa5dbdd9c151e5724265b677c73c101145316894"
+    },
+    "stderr": {
+      "path": "receipts/1179-original.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "1179-independent",
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sign-check.py"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 0.04301,
+    "stdout": {
+      "path": "receipts/1179-independent.stdout",
+      "sha256": "e18fd4d77b9dd8cb199fc950c9808c44f404c80b54f21e31c15b64c67b38e5ce"
+    },
+    "stderr": {
+      "path": "receipts/1179-independent.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+]

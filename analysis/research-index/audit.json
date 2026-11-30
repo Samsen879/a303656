@@ -4034,6 +4034,35 @@
         1180
       ],
       "pending_independent_zero_candidate": 1180
+    },
+    {
+      "wave": 51,
+      "manifest": "wave-51/manifest.json",
+      "source_map": "wave-51/source-map.json",
+      "verified": {
+        "1179": {
+          "scope": "original three labels, bounded Gaussian cubics and mixed denominator, H<n≤2H and 0<|c|≤X0 X2/(16Y)",
+          "proof": "two-early-variable sign obstruction with directed independent interval checks"
+        },
+        "1180": {
+          "global_limsup_strict": "224883809328005/10^18",
+          "fixed_mod216_limsup_strict": "227576308591905/10^18",
+          "worst_slices": [
+            23,
+            131
+          ],
+          "full_replay_columns": 9,
+          "all_slices": 216,
+          "physical_seeds_per_slice": 3220063,
+          "docs_errata_head": "2e11ea2980ca62a4c10bfbbb194c181b96c2aa4c",
+          "scope": "actual zero event; positive-density or finite threshold not asserted"
+        }
+      },
+      "release_side_followups": [
+        1181,
+        1182,
+        1183
+      ]
     }
   ]
 }

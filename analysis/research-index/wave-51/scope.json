@@ -1,0 +1,62 @@
+{
+  "wave": 51,
+  "index_head": "e873fd28ae0beca90639b33abccd8f913d01bbf2",
+  "analytic": {
+    "pr": 1180,
+    "head": "3fe05854149d2351e7e46cd29be4901486073e11",
+    "branch": "research/zero-event-convex-marker-43",
+    "title": "Improve actual zero-event limsup with the exact convex marker-43 refund",
+    "body": "Full fixed replay of all 216 native selector slices: 224883809328005 / 10^18 globally and 227576308591905 / 10^18 per fixed slice. Both tagged scores and asymptotic scope are preserved; no finite X0 or zero-density claim."
+  },
+  "budgets": {
+    "denominator": "1000000000000000000",
+    "global": 224883809328005,
+    "each_fixed_mod216": 227576308591905
+  },
+  "absolute_worst_slices": [
+    23,
+    131
+  ],
+  "scope": "actual exceptional limsup, zero threshold, X<n<=2X, no effective finite X0",
+  "support": {
+    "slices": 216,
+    "physical_seeds_per_slice": 3220063
+  },
+  "full_nine_column_sha256": "53e7b48081218b6e9afd8dce5751cbe88f0dec2b2b292ceddc29c900213d71dc",
+  "readme_erratum": {
+    "printed": "(x-b)^3/(ell*b^3*x)",
+    "correct": "(x-b)^3/(b^3*x)",
+    "code_affected": false
+  },
+  "joint": {
+    "pr": 1177,
+    "head": "d287b230ec84ce2b5ee4de55316ba8538bb95ec4",
+    "branch": "research/zero-event-joint-marker-convex-minorant",
+    "title": "Strengthen the inverse-moment marker with an exact joint convex gate",
+    "body": "Shows how joint 43/127 target information replaces rather than double-charges the old marker gap, plus an inexpensive marginal envelope. Replays the original seed and exact directed scores. Single-seed strict improvement only, not a new global cap."
+  },
+  "joint_scope": "one source seed only; excluded from #1180 totals",
+  "sign": {
+    "pr": 1179,
+    "head": "cdee3ac5857e84393b1bc26007ac89f57790c298",
+    "branch": "research/native-cubic-early-variable-sign",
+    "title": "Widen native cubic denominator exclusion by a reusable polynomial sign lemma",
+    "body": "Extends only the fixed native cubic model via an X₀-free two-early-variable sign obstruction; verified 3003 monomial separations and opposite-sign controls. Unrestricted integer target remains open."
+  },
+  "sign_scope": "same native labels and bounded cubic formula, 0<abs(c)<=X0*X2/(16*Y)",
+  "prior_scope_preserved": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ]
+}
