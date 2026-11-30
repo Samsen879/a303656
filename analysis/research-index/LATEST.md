@@ -19,14 +19,16 @@
 - [#1075](https://github.com/Samsen879/a303656/pull/1075)：固定原标签、系数和分母允许类下排除 RST 三次实首极点，包括平行因子。这不是对实际普通高度三标签的排除。
 - [#1076](https://github.com/Samsen879/a303656/pull/1076)：在严格定义的近轴带，固定矩形/双仿射包络剪枝有明确覆盖下界。不能推广到非线性或完全不同的范数判别接口。
 
-[第 32 轮审计与证书状态](wave-32/README.md) · [第 33 轮审计](wave-33/README.md) · [新增依赖边](followup-dependencies-32.json) · [第 33 轮依赖边](followup-dependencies-33.json) · [第 34 轮审计](wave-34/README.md) · [第 34 轮依赖边](followup-dependencies-34.json) · [第 35 轮审计](wave-35/README.md) · [第 35 轮依赖边](followup-dependencies-35.json) · [第 36 轮审计](wave-36/README.md) · [第 36 轮依赖边](followup-dependencies-36.json)
+[第 32 轮审计与证书状态](wave-32/README.md) · [第 33 轮审计](wave-33/README.md) · [新增依赖边](followup-dependencies-32.json) · [第 33 轮依赖边](followup-dependencies-33.json) · [第 34 轮审计](wave-34/README.md) · [第 34 轮依赖边](followup-dependencies-34.json) · [第 35 轮审计](wave-35/README.md) · [第 35 轮依赖边](followup-dependencies-35.json) · [第 36 轮审计](wave-36/README.md) · [第 36 轮依赖边](followup-dependencies-36.json) · [第 37 轮审计](wave-37/README.md) · [第 37 轮依赖边](followup-dependencies-37.json)
 
 - **局部首矩链**：[#1084](https://github.com/Samsen879/a303656/pull/1084) 的混合精度轮廓已证几乎处处正；[#1085](https://github.com/Samsen879/a303656/pull/1085) 将全幂尾误差的平方 L² 界降到 O(Y^−3/2)；[#1087](https://github.com/Samsen879/a303656/pull/1087) 给安全停时预算。全精度轮廓需要独立证明进入门，真正整数布尔余项亦仍开放。[#1088](https://github.com/Samsen879/a303656/pull/1088) 的混合有限前缀, [#1091](https://github.com/Samsen879/a303656/pull/1091) 的共享导子分解只缩小局部进入门，不完成它。
 - **真实二阶界与反控**：Wave 34 独立重算三档密度、八个移动商窗及模 7、7×11 的真实首矩权重。它们不能替代全窗真实下尾。
 - **新有限工具**：[#1082](https://github.com/Samsen879/a303656/pull/1082) 的原标签普通高度三组有理坐标有负 5 进赋值，故非整数，[#1090](https://github.com/Samsen879/a303656/pull/1090) 用 5^170000 的十维关系格在同模型下否决剩余纯实 QR 分支；[#1083](https://github.com/Samsen879/a303656/pull/1083) 与 [#1086](https://github.com/Samsen879/a303656/pull/1086) 的高阶模根共享在指定真实近轴带覆盖已明列的 CRT 子类与整父类，未判定余因子；[#1089](https://github.com/Samsen879/a303656/pull/1089) 仅将证书搬到满足反向条带、联合剩余类和固定取向的四个角簇。独立审计另枚举全部 262,144 源地址，并分别核实三个覆盖门，不扩大角区。
 
-- **完整受限三标签模型**：[#1093](https://github.com/Samsen879/a303656/pull/1093) 排除所有恰三次首项，[#1099](https://github.com/Samsen879/a303656/pull/1099) 再排除低次首项和公因子消去。指定分母 cY₀²、分子次数≤3、原系数≤2^18981 的公式类不产生整数目标；不判定一般普通高度三标签。十维 5^170000 核已独立重建，另有新的三维 5^60000 核。
-- **完整标签真支撑**：[#1097](https://github.com/Samsen879/a303656/pull/1097)、[#1100](https://github.com/Samsen879/a303656/pull/1100) 精确消掉模 48/96 的不相交交叉项，固定模条件化后任何非空完整支撑块仍有正的三次对数级协方差障碍。全真实下尾需增长条件或其他工具。
+- **完整受限三标签模型**：[#1093](https://github.com/Samsen879/a303656/pull/1093) 排除所有恰三次首项，[#1099](https://github.com/Samsen879/a303656/pull/1099) 再排除低次首项和公因子消去。指定分母 cY₀²、分子次数≤3、原系数≤2^18981 的公式类不产生整数目标；不判定一般普通高度三标签。十维 5^170000 核已独立重建，三维 5^60000 核由 Wave 37 重新生成并独立验证；依赖两者的模型外存在性仍未判。
+- **完整标签真支撑**：[#1097](https://github.com/Samsen879/a303656/pull/1097)、[#1100](https://github.com/Samsen879/a303656/pull/1100) 精确消掉模 48/96 的不相交交叉项，固定模条件化后任何非空完整支撑块仍有正的三次对数级协方差障碍。全真实下尾需增长条件或其他工具。[#1103](https://github.com/Samsen879/a303656/pull/1103) 证明只增 3 进深度不足；[#1104](https://github.com/Samsen879/a303656/pull/1104) 给真正随惯性素数支撑增长的对角首矩，仍未证明实际有符号 CRT 剩余为小量。
+
+- **新分母模型**：[#1101](https://github.com/Samsen879/a303656/pull/1101) 排除混合线性分母配二次分子；[#1105](https://github.com/Samsen879/a303656/pull/1105) 以前述两关系格控制三次模型的指定高度范围，任意 c 只知消元商约束。注意与 cY₀² 是不同公式类。
 
 ## 可迁移工具
 

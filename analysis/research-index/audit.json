@@ -3626,6 +3626,36 @@
         1099,
         1100
       ]
+    },
+    {
+      "wave": 37,
+      "manifest": "wave-37/manifest.json",
+      "source_map": "wave-37/source-map.json",
+      "verified": {
+        "1093-1099": {
+          "coefficient_bits": 18981,
+          "max_numerator_degree": 3,
+          "denominator": "c Y0^2",
+          "lattice": "dimension 3, 5^60000 exact generation and certificate",
+          "hard_predecessor": "wave 36 dimension 10, 5^170000",
+          "outside_model": "open"
+        },
+        "1097-1100": {
+          "moduli": [
+            48,
+            96
+          ],
+          "axis_centered_error": "O(log(X)^(5/2))",
+          "fixed_modulus_residual": "positive order log(X)^3 on every nonempty block",
+          "support_integers": true
+        }
+      },
+      "release_side_followups": [
+        1101,
+        1102,
+        1103,
+        1104
+      ]
     }
   ]
 }

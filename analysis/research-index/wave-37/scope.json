@@ -1,0 +1,54 @@
+{
+  "wave":37,
+  "extends":["../wave-30/progress.json","../wave-34/scope.json","../wave-35/scope.json","../wave-36/scope.json"],
+  "1093":{
+    "head":"0887d144ee70d596c0395e0985a06524078eff44",
+    "scope":"exact cubic nonzero Y=0 leading form in fixed original labels, cubic Gaussian integer model, common cY0^2, abs real/imag coeff<=2^18981",
+    "weighted_layers":{"entries":6,"min_gap":348075,"inherited_dimension":10,"inherited_modulus":"5^170000","short_bound":"2^39000","norm_valuation_exclusive_bound":468080805071120},
+    "hard_dependency":{"pr":1090,"exact_basis_membership_and_determinant_verified_in":36,
+                       "inherited_exact_receipt":"inputs/1090-exact.stdout","rounded_rerun":"replay of inverse bound and small controls only"}
+  },
+  "1099":{
+    "head":"7ffba9f06f7533d3a11d5dc91a2e2065a5ff7d70",
+    "scope":"no common integer target in specified native three-label cY0^2 model with nonzero integer c and total numerator degree<=3, abs real/imag coeff<=2^18981; no separate height hypothesis",
+    "case_split":["degree-3 nonzero Y=0 uses #1093","lower-degree nonzero Y=0 uses weighted valuation or nonselfconjugate rigidity",
+      "exactly one common Y factor uses weighted valuation or three-dimensional pencil kernel",
+      "all divisible by Y^2 uses rank-2 PSD Gram contradiction"],
+    "three_dimensional_lattice":{"modulus":"5^60000","short_bound":"2^41000","exact_basis_determinant":"5^60000","members":3,
+      "new_variant":"7-digit lift, exact cofactors for rounded inverse, independently full","inverse_norm_lt":"2^-1000"},
+    "controls":{"mixed_small_integer":791,"one_layer_small_integer":27,"same_form_larger_scale":"5247/5"},
+    "outside_scope":"unrestricted ordinary-height native integer triples and other denominator shapes remain open"
+  },
+  "1097":{
+    "head":"46ef6d1be47ef670785dfe05a223913dba99e32e",
+    "scope":"r=10 or 14 mod24, positive even c with selected parity of d; exact disjoint mod48 support in actual integer window",
+    "coarse_cross_covariance_main":"-alpha^2*(log X)^3/36",
+    "vanishing":"pointwise residual cross product for any conditioning that reads mod48"
+  },
+  "1100":{
+    "head":"5b98c4849a6b2c276401a0124265e84ebefb4ac4",
+    "full_mod48_table_includes_axes_and_repeated_shifts":true,
+    "selected_mod96_block":{"coarse":"first mod48 subcell only; both are dual-support blocks mod48",
+                            "coarse_cross_covariance_main":"-alpha^2*(log X)^3/2304",
+                            "after_mod96":"pointwise zero cross product"},
+    "axis_residual_cross_budget":"O((log X)^(5/2))",
+    "fixed_Q_obstruction":"every nonempty full mod48 support block has liminf positive normalized actual unequal-label residual after any fixed Q",
+    "e7_full_double_support_r10_r14":["67/23814","1/294"],
+    "verified_exact_controls":"original X=65536 and extra X=32768, actual finite fibers and 32 shared-period residue-bin tests",
+    "moving_Q":"no uniform orthogonal residual estimate for Q=Q(X), no near-zero or actual lower-tail result"
+  },
+  "relations":[
+    {"from":1093,"to":1090,"kind":"hard ten-dimensional original-value relation lattice and literal monomial gap"},
+    {"from":1099,"to":1093,"kind":"all degree-three cases and weighted valuation reused at expanded coefficient cap"},
+    {"from":1099,"to":1090,"kind":"transitive hard exact lattice and log separation; previous narrower QR theorem not used as broad substitute"},
+    {"from":1100,"to":1097,"kind":"extends selected mod48 partition to full labelled core and mod96 refinement"},
+    {"from":1100,"to":1080,"kind":"fixed projection first-moment approach and subtracted equal-shift bound"},
+    {"from":1097,"to":1078,"kind":"true Boolean means and residual context"}
+  ],
+  "priority_unchanged":{
+    "367":["224885250841757/10^18","227577731963248/10^18 fixed mod216"],
+    "356":["348499/348511","4788/4788","finite joint 5/29 and admissible wings"],
+    "693":"19487171 fixed index-76 twist-1 x0=1 mod-121 parents at 11^11",
+    "765-774":"keep original heights, gauges, scopes and certification"
+  }
+}
