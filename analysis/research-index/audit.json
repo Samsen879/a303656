@@ -2595,6 +2595,22 @@
           "reused": "#345 pinned plane ledger; early #672 calls use regenerated #205 ledger"
         }
       }
+    },
+    {
+      "wave": 3,
+      "manifest": "wave-03/manifest.json",
+      "source_map": "wave-03/source-map.json",
+      "verified": {
+        "345": {
+          "replay_status": "partial; wall timeout",
+          "passed_stages": 7,
+          "first_unfinished": "q8_ninth.py",
+          "full_ledger": "still pinned, not independently regenerated"
+        },
+        "788-794": {
+          "fixed_replay_scripts_passed": 7
+        }
+      }
     }
   ]
 }
