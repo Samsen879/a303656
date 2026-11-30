@@ -1,0 +1,212 @@
+{
+  "index_anchor": "17e9e88e4aa2f2dd5da7e364f19cf05c9a297133",
+  "pr_heads": {
+    "213": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+    "1198": "8e0b34a09da65015932c2dbfb8420a39d1345d41",
+    "1202": "24b98b4009dd3ce32e7c61235ccdedc3be0b14dc",
+    "1208": "da35eda2f008469b2f8093328681a91b63a4ed06",
+    "1225": "29be08f99524e4f43fc3e2174c75f49852911df7",
+    "1226": "763d7ebfe9ce097fc006370ee966f478f8781b79",
+    "1227": "4b1b75c0fa0277bd32c7f2de12d661acbd72b9f1",
+    "1228": "10d5874bfd0acce8877eaafe83047e781d850cfe",
+    "1231": "3eb30c928d444e14992c7613c44db4c4571bde92",
+    "1232": "d20e193c0445c60402ac6ad795ef017c37d7b704"
+  },
+  "dependencies": [
+    {
+      "from": 367,
+      "to": 1228,
+      "kind": "mathematical",
+      "role": "original seed, phase, actual prime target process"
+    },
+    {
+      "from": 1198,
+      "to": 1228,
+      "kind": "mathematical",
+      "role": "original normalized path and earlier entry mechanism"
+    },
+    {
+      "from": 367,
+      "to": 1232,
+      "kind": "mathematical",
+      "role": "five seed order constraints"
+    },
+    {
+      "from": 1202,
+      "to": 1232,
+      "kind": "mathematical",
+      "role": "private-order peeling method in finite order boxes"
+    },
+    {
+      "from": 1228,
+      "to": 1232,
+      "kind": "mathematical",
+      "role": "gamma<1 entry equivalence"
+    },
+    {
+      "from": 213,
+      "to": 1231,
+      "kind": "fixed_input_for_independent_check",
+      "role": "original designated gates, exponents and modular unit"
+    },
+    {
+      "from": 1226,
+      "to": 1231,
+      "kind": "comparison",
+      "role": "separate quartic template result; no proof dependency used"
+    },
+    {
+      "from": 1208,
+      "to": 1227,
+      "kind": "fixed_input",
+      "role": "p16.py raw evaluator and corner centers"
+    },
+    {
+      "from": 1225,
+      "to": 1227,
+      "kind": "comparison",
+      "role": "distinct eleven-ball scope verified by physical residues"
+    }
+  ],
+  "git_compare": [
+    {
+      "base_pr": 1198,
+      "head_pr": 1228,
+      "base": "8e0b34a09da65015932c2dbfb8420a39d1345d41",
+      "head": "10d5874bfd0acce8877eaafe83047e781d850cfe",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1228,
+      "head_pr": 1232,
+      "base": "10d5874bfd0acce8877eaafe83047e781d850cfe",
+      "head": "d20e193c0445c60402ac6ad795ef017c37d7b704",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1202,
+      "head_pr": 1232,
+      "base": "24b98b4009dd3ce32e7c61235ccdedc3be0b14dc",
+      "head": "d20e193c0445c60402ac6ad795ef017c37d7b704",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1226,
+      "head_pr": 1231,
+      "base": "763d7ebfe9ce097fc006370ee966f478f8781b79",
+      "head": "3eb30c928d444e14992c7613c44db4c4571bde92",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1225,
+      "head_pr": 1227,
+      "base": "29be08f99524e4f43fc3e2174c75f49852911df7",
+      "head": "4b1b75c0fa0277bd32c7f2de12d661acbd72b9f1",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "claims": {
+    "1227": {
+      "status": "proof and complete finite verifier replay for one ordinary physical ball plus independent exact raw controls",
+      "key": "K5(7)",
+      "ball_v_mod_11_4": [
+        2779,
+        770,
+        8862,
+        14457,
+        6649
+      ],
+      "p16_nonempty": true,
+      "first_empty_exponent": 17,
+      "corner_ball_overlap": false,
+      "independent_projected_controls": 22
+    },
+    "1228": {
+      "status": "conditional theorem; frozen replay and independent exact arithmetic",
+      "conditional_positive_probability": "exp(-12000)/4",
+      "entry_beta_strictly_below": 1,
+      "error_bound": "O((1+log Y)^3/(sY))",
+      "open": [
+        "repeated entry",
+        "unconditional Haar positivity",
+        "actual integer transfer"
+      ],
+      "independent_grouped_residual": "3799/1058400"
+    },
+    "1231": {
+      "status": "actual integer construction and exact two gates with one assigned gate failure",
+      "offset": 2,
+      "integer_progression": [
+        23598564032,
+        80834627480
+      ],
+      "t_divisibility": 28224,
+      "verified_gates": [
+        {
+          "p": 4259,
+          "e": 73,
+          "val": 1,
+          "unit": 4017
+        },
+        {
+          "p": 163,
+          "e": 9,
+          "val": 1,
+          "unit": 133
+        }
+      ],
+      "failed_assigned_gate": {
+        "p": 563,
+        "e": 34,
+        "t_coefficient": 1,
+        "orbit": 47
+      },
+      "full_47_gates": false
+    },
+    "1232": {
+      "status": "deterministic finite-extinction equivalence and conditional inverse moments; full frozen and independent finite replay",
+      "cutoff_at_least": 71,
+      "peel_rule": "some exact axis order contains l^e, l^(e+1)>Y",
+      "restore_order": "reverse of deterministic whole-block deletion",
+      "loss": "almost surely any fixed logarithmic power at eventually all dyadic cutoffs",
+      "Y96": {
+        "seed_mass": "149/175",
+        "core_mass": "21/25",
+        "full_mass": "176630524372/237362962837",
+        "full_over_core": "4415763109300/4984622219577",
+        "two_row_max_loss": "2/11"
+      },
+      "open": [
+        "retained core infinitely-often entry",
+        "actual integer transfer"
+      ]
+    }
+  },
+  "priority_evidence_scope": "Inherited without changes for #356, #367, #693 and #765–774.",
+  "best": {
+    "historical_367": {
+      "overall_numerator": 224885250841757,
+      "every_mod216_slice_numerator": 227577731963248
+    },
+    "inherited_1185": {
+      "overall_numerator": 224883775765992,
+      "every_mod216_slice_numerator": 227576280560369
+    },
+    "denominator": "1000000000000000000"
+  }
+}

@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+**Wave 59** independently verifies the grouped Haar moment (#1228), high-digit pruning with extinction equivalence (#1232), the actual two original Pell negative gates (#1231), and the single ordinary physical K5 ball (#1227). No global Haar entry or all-gates result is claimed.
+
 **Wave 58** independently verifies the exact p19 extinction of the eleven fixed K5(7) physical corner balls (#1223, #1225), including five isolated row 29 negatives, and the fixed nonconformal native square-integrality obstruction (#1220). The entire chart and genuine integer main claims remain open.
 
 - [Wave 57](wave-57/README.md)：[#1215](https://github.com/Samsen879/a303656/pull/1215) 双递推、独立分段筛均完整验证 ≤10⁸ 的 1,440,469 个合格素数，唯一异常 643 是固定保护子进程的单位。任何全覆盖有限面板需要更大的真正永久奇锁，孤立 +10 未判定。[#1213](https://github.com/Samsen879/a303656/pull/1213) / [#1219](https://github.com/Samsen879/a303656/pull/1219) 独立复核 11 角球在 p17/p18 的 5·11³⁹、5·11⁴¹ 根及精度差异，不含整个键；发布端已验证的 [#1225](https://github.com/Samsen879/a303656/pull/1225) 共同 p19 灭绝仍待专线。

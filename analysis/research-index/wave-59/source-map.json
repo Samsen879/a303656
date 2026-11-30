@@ -1,0 +1,86 @@
+{
+  "repository": "Samsen879/a303656",
+  "index_anchor": "17e9e88e4aa2f2dd5da7e364f19cf05c9a297133",
+  "sources": [
+    {
+      "pr": 1228,
+      "head": "10d5874bfd0acce8877eaafe83047e781d850cfe",
+      "path": "analysis/shared-haar-pair-order-uniform-interaction-tail/README.md",
+      "local_path": "sources/1228/README.md",
+      "git_blob": "98aaa553d6989cd6348ee5e63a42045950bcff9a",
+      "url": "https://github.com/Samsen879/a303656/blob/10d5874bfd0acce8877eaafe83047e781d850cfe/analysis/shared-haar-pair-order-uniform-interaction-tail/README.md"
+    },
+    {
+      "pr": 1228,
+      "head": "10d5874bfd0acce8877eaafe83047e781d850cfe",
+      "path": "analysis/shared-haar-pair-order-uniform-interaction-tail/verify.js",
+      "local_path": "sources/1228/verify.js",
+      "git_blob": "8b774b24ac912dc622840df4ba71211722db20c3",
+      "url": "https://github.com/Samsen879/a303656/blob/10d5874bfd0acce8877eaafe83047e781d850cfe/analysis/shared-haar-pair-order-uniform-interaction-tail/verify.js"
+    },
+    {
+      "pr": 1232,
+      "head": "d20e193c0445c60402ac6ad795ef017c37d7b704",
+      "path": "analysis/analysis/r12_haar_high_order_digit_pruning/README.md",
+      "local_path": "sources/1232/README.md",
+      "git_blob": "85115e4c811d6bf47fda125e79e94f8baa07ced0",
+      "url": "https://github.com/Samsen879/a303656/blob/d20e193c0445c60402ac6ad795ef017c37d7b704/analysis/analysis/r12_haar_high_order_digit_pruning/README.md"
+    },
+    {
+      "pr": 1232,
+      "head": "d20e193c0445c60402ac6ad795ef017c37d7b704",
+      "path": "analysis/analysis/r12_haar_high_order_digit_pruning/prune.js",
+      "local_path": "sources/1232/prune.js",
+      "git_blob": "c15653ae0cf8cbbd5f914e3ca34d4e6125545214",
+      "url": "https://github.com/Samsen879/a303656/blob/d20e193c0445c60402ac6ad795ef017c37d7b704/analysis/analysis/r12_haar_high_order_digit_pruning/prune.js"
+    },
+    {
+      "pr": 1231,
+      "head": "3eb30c928d444e14992c7613c44db4c4571bde92",
+      "path": "analysis/analysis/r12_pell2_original_double_gate/README.md",
+      "local_path": "sources/1231/README.md",
+      "git_blob": "9625fccc58ac5d5eabd35ddf31348f5829868c8e",
+      "url": "https://github.com/Samsen879/a303656/blob/3eb30c928d444e14992c7613c44db4c4571bde92/analysis/analysis/r12_pell2_original_double_gate/README.md"
+    },
+    {
+      "pr": 1231,
+      "head": "3eb30c928d444e14992c7613c44db4c4571bde92",
+      "path": "analysis/analysis/r12_pell2_original_double_gate/pell2.py",
+      "local_path": "sources/1231/pell2.py",
+      "git_blob": "357ba618c56b0d76c5d65fea9897894591abaa73",
+      "url": "https://github.com/Samsen879/a303656/blob/3eb30c928d444e14992c7613c44db4c4571bde92/analysis/analysis/r12_pell2_original_double_gate/pell2.py"
+    },
+    {
+      "pr": 1227,
+      "head": "4b1b75c0fa0277bd32c7f2de12d661acbd72b9f1",
+      "path": "analysis/k57-ordinary-ball-21-node-veto/README.md",
+      "local_path": "sources/1227/README.md",
+      "git_blob": "3331ac640893d1939fe29e19134bc81150dd11d1",
+      "url": "https://github.com/Samsen879/a303656/blob/4b1b75c0fa0277bd32c7f2de12d661acbd72b9f1/analysis/k57-ordinary-ball-21-node-veto/README.md"
+    },
+    {
+      "pr": 1227,
+      "head": "4b1b75c0fa0277bd32c7f2de12d661acbd72b9f1",
+      "path": "analysis/k57-ordinary-ball-21-node-veto/verify.py",
+      "local_path": "sources/1227/verify.py",
+      "git_blob": "e86e33c52a35efb2f6752d545574b99e1c23155e",
+      "url": "https://github.com/Samsen879/a303656/blob/4b1b75c0fa0277bd32c7f2de12d661acbd72b9f1/analysis/k57-ordinary-ball-21-node-veto/verify.py"
+    },
+    {
+      "pr": 1208,
+      "head": "da35eda2f008469b2f8093328681a91b63a4ed06",
+      "path": "analysis/k57-p16-unified-eleven-corner-normal-form/verify.py",
+      "local_path": "inputs/p16.py",
+      "git_blob": "0d5a1f4cf98d941c8696487f67cc005cc250f57c",
+      "url": "https://github.com/Samsen879/a303656/blob/da35eda2f008469b2f8093328681a91b63a4ed06/analysis/k57-p16-unified-eleven-corner-normal-form/verify.py"
+    },
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "local_path": "inputs/verify_nine.py",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "url": "https://github.com/Samsen879/a303656/blob/2d08e48a3a2934c05ec7d4d463ecd9a494d95916/analysis/r10_pell_nine_h91/verify_nine.py"
+    }
+  ]
+}
