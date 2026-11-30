@@ -2776,6 +2776,30 @@
           "raw_controls": 2
         }
       }
+    },
+    {
+      "wave": 9,
+      "manifest": "wave-09/manifest.json",
+      "source_map": "wave-09/source-map.json",
+      "verified": {
+        "880": {
+          "dense_generation": "prior root independent; this wave digest readback only"
+        },
+        "883": {
+          "scope": "variable common phase only, actual two values unevaluated"
+        },
+        "878-885": {
+          "portable_light_controls": 7,
+          "fixed_git_blobs": 23
+        },
+        "879/882/885": {
+          "scope": "actual cutoff error bracket and correction localization; no signed main term"
+        }
+      },
+      "release_side_followups": [
+        886,
+        887
+      ]
     }
   ]
 }

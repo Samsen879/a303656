@@ -1,0 +1,366 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline": {
+    "pr": 787,
+    "head": "2421fd0d4ed4c74293a696bf4acec2c7a31d87ae",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "blob": "773ee6dff5dd3967464e9cc41873eb9710dbd649",
+    "file": "sources/787/FOLLOWUP.md"
+  },
+  "prs": {
+    "787": {
+      "number": 787,
+      "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+      "head_sha": "2421fd0d4ed4c74293a696bf4acec2c7a31d87ae",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/research-index/FOLLOWUP.md"
+      ]
+    },
+    "878": {
+      "number": 878,
+      "title": "Transfer three exact coprime Gaussian donors to a protected +2 subprogression",
+      "head_sha": "7b3b8f0af4850465b6cb435eadffae7f569bbd39",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/pell250_plus2_coprime_donor_blocks/README.md",
+        "analysis/pell250_plus2_coprime_donor_blocks/check.py"
+      ]
+    },
+    "879": {
+      "number": 879,
+      "title": "Prove positive true false-positive mass through a polynomial inert cutoff",
+      "head_sha": "e4995f02beae102ab43ce683fa0fbc5645e8de04",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/boolean_native_small_inert_cutoff_false_positives/README.md",
+        "analysis/boolean_native_small_inert_cutoff_false_positives/check.py"
+      ]
+    },
+    "880": {
+      "number": 880,
+      "title": "Close the fixed index14 j9 source chart at 11^20",
+      "head_sha": "3cd98bb4cc34bd398eca08dc7a2bb2c45fae8fca",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/index14_j9_p20_fixed_chart_extinction/README.md",
+        "analysis/index14_j9_p20_fixed_chart_extinction/replay-output.txt"
+      ]
+    },
+    "881": {
+      "number": 881,
+      "title": "Veto the fixed Pell donor residual at 69911 and force a distinct inert companion",
+      "head_sha": "95a845273357ea9d26b557e2f99fb265c69c50d6",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/pell250_donor_residual_paired_inert_veto/README.md",
+        "analysis/pell250_donor_residual_paired_inert_veto/check.py"
+      ]
+    },
+    "882": {
+      "number": 882,
+      "title": "Control the actual short-line Boolean error near the 9/20 inert cutoff",
+      "head_sha": "64acbbd94ba12e9dc44fcfdd8465892cb3c73596",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/boolean_native_two_large_inert_correction/README.md",
+        "analysis/boolean_native_two_large_inert_correction/check.py"
+      ]
+    },
+    "883": {
+      "number": 883,
+      "title": "Prove a common-phase barrier to vetoing the two native rounded slopes",
+      "head_sha": "80f24491f4f8fd2fc29d8f59027f782424044cec",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/marked_triple_common_phase_relaxation_barrier/README.md",
+        "analysis/marked_triple_common_phase_relaxation_barrier/check.py"
+      ]
+    },
+    "884": {
+      "number": 884,
+      "title": "Force an odd-oriented prime class in the literal protected residual",
+      "head_sha": "18df69dfc089bf3535a684e001f7c2a5b77ca33d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/pell250_oriented_residual_reciprocity/README.md",
+        "analysis/pell250_oriented_residual_reciprocity/check.py"
+      ]
+    },
+    "885": {
+      "number": 885,
+      "title": "Localize the actual two-prime Boolean tail and prove a fibrewise distribution barrier",
+      "head_sha": "35f5067a5d2c1aa53231d096d0fac411ceb226ff",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/boolean_native_two_prime_tail_dispersion_boundary/README.md",
+        "analysis/boolean_native_two_prime_tail_dispersion_boundary/check.py"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "pr": 787,
+      "head": "2421fd0d4ed4c74293a696bf4acec2c7a31d87ae",
+      "path": "analysis/research-index/FOLLOWUP.md",
+      "blob": "773ee6dff5dd3967464e9cc41873eb9710dbd649",
+      "file": "sources/787/FOLLOWUP.md"
+    },
+    {
+      "pr": 878,
+      "head": "7b3b8f0af4850465b6cb435eadffae7f569bbd39",
+      "path": "analysis/pell250_plus2_coprime_donor_blocks/README.md",
+      "blob": "7e53c7d9afe964114885f255c3380eba477441b9",
+      "file": "sources/878/README.md"
+    },
+    {
+      "pr": 878,
+      "head": "7b3b8f0af4850465b6cb435eadffae7f569bbd39",
+      "path": "analysis/pell250_plus2_coprime_donor_blocks/check.py",
+      "blob": "af923204ddfd2eaedf8fafe78a00c6af6ead3245",
+      "file": "sources/878/check.py"
+    },
+    {
+      "pr": 879,
+      "head": "e4995f02beae102ab43ce683fa0fbc5645e8de04",
+      "path": "analysis/boolean_native_small_inert_cutoff_false_positives/README.md",
+      "blob": "2904d6b2ee6296beb4a9f627b49d77d7f71abc8b",
+      "file": "sources/879/README.md"
+    },
+    {
+      "pr": 879,
+      "head": "e4995f02beae102ab43ce683fa0fbc5645e8de04",
+      "path": "analysis/boolean_native_small_inert_cutoff_false_positives/check.py",
+      "blob": "816a4d58f9d3c1490cb143c0bf19c00ff0feb90b",
+      "file": "sources/879/check.py"
+    },
+    {
+      "pr": 880,
+      "head": "3cd98bb4cc34bd398eca08dc7a2bb2c45fae8fca",
+      "path": "analysis/index14_j9_p20_fixed_chart_extinction/README.md",
+      "blob": "905b9844575a4773415baeada41bb0cedc2f6d71",
+      "file": "sources/880/README.md"
+    },
+    {
+      "pr": 880,
+      "head": "3cd98bb4cc34bd398eca08dc7a2bb2c45fae8fca",
+      "path": "analysis/index14_j9_p20_fixed_chart_extinction/replay-output.txt",
+      "blob": "6a6dd9aed5d23902355e87eefb7cc20ee4666add",
+      "file": "sources/880/replay-output.txt"
+    },
+    {
+      "pr": 881,
+      "head": "95a845273357ea9d26b557e2f99fb265c69c50d6",
+      "path": "analysis/pell250_donor_residual_paired_inert_veto/README.md",
+      "blob": "9a110239cf37d7d150d55c4601fdbff069109ea5",
+      "file": "sources/881/README.md"
+    },
+    {
+      "pr": 881,
+      "head": "95a845273357ea9d26b557e2f99fb265c69c50d6",
+      "path": "analysis/pell250_donor_residual_paired_inert_veto/check.py",
+      "blob": "9da81f257f17db03650c8cf36bbb8ffb585ebaf2",
+      "file": "sources/881/check.py"
+    },
+    {
+      "pr": 882,
+      "head": "64acbbd94ba12e9dc44fcfdd8465892cb3c73596",
+      "path": "analysis/boolean_native_two_large_inert_correction/README.md",
+      "blob": "6e5993a4f7b423013dbc6f7a848992c2ac2f2944",
+      "file": "sources/882/README.md"
+    },
+    {
+      "pr": 882,
+      "head": "64acbbd94ba12e9dc44fcfdd8465892cb3c73596",
+      "path": "analysis/boolean_native_two_large_inert_correction/check.py",
+      "blob": "edba30f2eb24700e9e0ca91786a2ba8147ea740b",
+      "file": "sources/882/check.py"
+    },
+    {
+      "pr": 883,
+      "head": "80f24491f4f8fd2fc29d8f59027f782424044cec",
+      "path": "analysis/marked_triple_common_phase_relaxation_barrier/README.md",
+      "blob": "92bc01d5a4b6de64247c1f7066e8a3a699ada5e8",
+      "file": "sources/883/README.md"
+    },
+    {
+      "pr": 883,
+      "head": "80f24491f4f8fd2fc29d8f59027f782424044cec",
+      "path": "analysis/marked_triple_common_phase_relaxation_barrier/check.py",
+      "blob": "0f6265dcfb444816d993eea0c327427e42a14b61",
+      "file": "sources/883/check.py"
+    },
+    {
+      "pr": 884,
+      "head": "18df69dfc089bf3535a684e001f7c2a5b77ca33d",
+      "path": "analysis/pell250_oriented_residual_reciprocity/README.md",
+      "blob": "42c2f11f5163a6880e427b66bcab309415e1e9bd",
+      "file": "sources/884/README.md"
+    },
+    {
+      "pr": 884,
+      "head": "18df69dfc089bf3535a684e001f7c2a5b77ca33d",
+      "path": "analysis/pell250_oriented_residual_reciprocity/check.py",
+      "blob": "5c86b29b4326ff9c26ec9e9aa36254c7d73b9db1",
+      "file": "sources/884/check.py"
+    },
+    {
+      "pr": 885,
+      "head": "35f5067a5d2c1aa53231d096d0fac411ceb226ff",
+      "path": "analysis/boolean_native_two_prime_tail_dispersion_boundary/README.md",
+      "blob": "c57fcbd748db1da1efb70a51c386661c05038a1d",
+      "file": "sources/885/README.md"
+    },
+    {
+      "pr": 885,
+      "head": "35f5067a5d2c1aa53231d096d0fac411ceb226ff",
+      "path": "analysis/boolean_native_two_prime_tail_dispersion_boundary/check.py",
+      "blob": "d156eac219a6515d922466e58de13205bd9824f3",
+      "file": "sources/885/check.py"
+    }
+  ],
+  "upstream": [
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/README.md",
+      "blob": "b81a73883b5e858e1da5987cd62f9fb2a3d1fc76",
+      "file": "sources/213/README.md",
+      "title": "Certify a Pell family with nine positives and all 47 H91 negatives"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+      "file": "sources/367/README.md",
+      "title": "Integrate weighted five-row certificate in all actual mod-216 slices"
+    },
+    {
+      "pr": 553,
+      "head": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+      "path": "analysis/native-boolean-pair-sieve-pi-gap/README.md",
+      "blob": "079cabbcc4ced68809462225839fc6199dcd8245",
+      "file": "sources/553/README.md",
+      "title": "Identify the exact pi-over-two gap in native Boolean pair sieving"
+    },
+    {
+      "pr": 874,
+      "head": "ceed29ef74eda1ac71be2e152f5eafca7dd2a1f7",
+      "path": "analysis/boolean_native_endpoint_floor_cancellation/README.md",
+      "blob": "c62fb2aafbfa385093cc841e1a920faaf1f211cf",
+      "file": "sources/874/README.md",
+      "title": "Cancel the actual endpoint floor error on averaged high primes"
+    },
+    {
+      "pr": 876,
+      "head": "b08c3eadf936b39021a070503f56cab9a1d895d0",
+      "path": "analysis/index14_j9_p19_two_surviving_branches/README.md",
+      "blob": "d20471e90060839444fb77c00cc3f73e2ed4fbb6",
+      "file": "sources/876/README.md",
+      "title": "Classify the fixed index14 j9 chart at 11^19"
+    },
+    {
+      "pr": 877,
+      "head": "9cbca34f9c445758d4979232f14e225b742f65a8",
+      "path": "analysis/marked_triple_native_rounding_mixed_radix_block/README.md",
+      "blob": "1d3d14877d50b3c724829a0fc82e6bb48da7e837",
+      "file": "sources/877/README.md",
+      "title": "Reduce the two native roundings to mixed-radix blocks with an exact veto table"
+    }
+  ],
+  "edges": [
+    {
+      "source": 213,
+      "target": 878,
+      "role": "original protected progression and 47 negative gates"
+    },
+    {
+      "source": 878,
+      "target": 881,
+      "role": "literal donor progression and exact coprime residual"
+    },
+    {
+      "source": 878,
+      "target": 884,
+      "role": "removed Gaussian blocks and original character gate"
+    },
+    {
+      "source": 881,
+      "target": 884,
+      "role": "paired inert-veto phases and complement"
+    },
+    {
+      "source": 553,
+      "target": 879,
+      "role": "native window, shared labels, normalization, true two-point bound"
+    },
+    {
+      "source": 874,
+      "target": 879,
+      "role": "signed endpoint budget for finite congruence gates"
+    },
+    {
+      "source": 879,
+      "target": 882,
+      "role": "lower-cutoff countercontrol; comparison"
+    },
+    {
+      "source": 553,
+      "target": 882,
+      "role": "native window and normalization"
+    },
+    {
+      "source": 882,
+      "target": 885,
+      "role": "unique two-large-inert correction on actual terms"
+    },
+    {
+      "source": 877,
+      "target": 883,
+      "role": "leading centers and prior unevaluated rounds"
+    },
+    {
+      "source": 876,
+      "target": 880,
+      "role": "same frozen p19 parent chart"
+    }
+  ],
+  "edge_scope": "Mathematical inputs and scope relations, not Git ancestry. Selected files for #787 and #880 are readback only."
+}

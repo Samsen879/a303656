@@ -1,0 +1,60 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline_pr": 787,
+  "baseline_head": "2421fd0d4ed4c74293a696bf4acec2c7a31d87ae",
+  "source_map": "source-map.json",
+  "light_runs": "receipts/light-runs.json",
+  "protected_donor": {
+    "prs": [878, 881, 884],
+    "index": {
+      "K": "113851744398377576010476825857319432944468631939054",
+      "L": "143964244528924195784313917801698350291541881170617",
+      "equation": "k=K+L*b"
+    },
+    "exact_square_block": [73,1319],
+    "valuation_one_donors": [7342297,4909,140015737],
+    "donor_product": 5046634250198207101,
+    "donor_pair": [1270447226,1852727205],
+    "donor_root": 258880047865833644,
+    "inherited_negative_gates_rerun": 47,
+    "residual_mod4259": 2493,
+    "veto_prime": 69911,
+    "veto_classes_in_b": [1714,4035],
+    "veto_modulus_in_b": 488747801,
+    "relative_odd_valuation_density": "139822/488754792",
+    "odd_valuation_companion": "distinct inert prime q with (q/71)=-1 on the odd-69911 classes",
+    "profiles": {"W":[1,-1,-1],"69911":[-1,-1,1],"complement":[-1,1,-1],"4909":[1,-1,1],"7342297":[1,1,-1]},
+    "literal_b0": "an oriented negative prime occurs to odd valuation; no inert companion forced and the raw norm is undecided"
+  },
+  "boolean_cutoff": {
+    "prs": [879, 882, 885],
+    "window": "X<n<=2X, n=4 mod 216",
+    "normalization": "log(X)/(|Omega_X,4|*M_X^2), original log weights, ordered block pair",
+    "subpolynomial_error": "asymptotic positive constant times log(X)/log(Y), for Y tending to infinity",
+    "positive_mass_at_exponent": "7/200",
+    "liminf_lower_bound": "pi*C_sh*|B|/160",
+    "sufficient_near_exponent": "9/20",
+    "uniform_upper": "0<=E_X(Y)-E_X<<((1+w)/log X)^(5/2), Y=X^(9/20)*exp(-w), 0<=w<=log(X)/30",
+    "tail_localization": "a<=X^o(1) or high-axis log subband of width o(1) contributes o(1) to the actual correction",
+    "native_control_target": 1910093620,
+    "open": ["optimum cutoff between the certified lower and sufficient regimes","full two-prime correction at fixed positive distance below 9/20","signed centered main term and global constant"]
+  },
+  "common_phase": {
+    "pr": 883,
+    "cofactors": [46,104],
+    "scope": "common real phase relaxation; native phase not evaluated",
+    "common_slope_modulus": 53476639284556800,
+    "interval": "(R^2/2, 3R^2/4)",
+    "controls": ["both pass the six finite reads","both fail depth one"],
+    "period_bound": "Pi<2^210; support in every enclosure of width Pi+2 even after a numerator residue mod d<=5^nu"
+  },
+  "p20_readback": {
+    "pr": 880,
+    "prior_coverage": "wave-08 followup",
+    "ledger_sha256": "ca0dda47a3a04786c3818189e51cf82a2fea4c9cccb17b558494acb1bc4e736b",
+    "parent_dense_exit": 0,
+    "local": "pinned transcript readback only",
+    "scope": "same source chart, its last two branches extinct"
+  },
+  "record": {"pr":367,"window_limsup":"224885250841757/10^18","fixed_mod216_slice_limsup":"227577731963248/10^18"}
+}
