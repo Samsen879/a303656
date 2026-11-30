@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/dc076fb1d8af/a303656-codex-audit/updates/wave-79/independent.py", line 112, in <module>
+    native_controls()
+  File "/workspace/scratch/dc076fb1d8af/a303656-codex-audit/updates/wave-79/independent.py", line 53, in native_controls
+    assert x<n<=2*x and n%1512==659
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

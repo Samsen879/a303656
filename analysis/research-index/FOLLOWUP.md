@@ -1,5 +1,7 @@
 # 发布时增补
 
+Independently verify the complete common-T real sign theorem and the actual signed-sector negative cross.
+
 Independently reconcile the signed-divisor energy and the full stated T²-aligned native 5-adic exclusion.
 
 Verify valuation-depth pair compression and the one complete literal K5(9) zero address.

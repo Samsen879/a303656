@@ -1,0 +1,39 @@
+{
+  "wave": 79,
+  "anchor_787": "5dc2ce78146ab98e07f3976db832d6c2b0e6f188",
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_bound": {
+    "source_pr": 1185,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883775765992,
+    "each_mod216_numerator": 227576280560369,
+    "status": "unchanged"
+  },
+  "claims": [
+    {
+      "pr": 1342,
+      "head": "17dfa23fdb412bc0f9cd73b312298fd0a1f065a8",
+      "status": "proof rederived; original and independent controls passed",
+      "domain": "three formal Gaussian cubics F_i=T G_i, real T=t*y+b*z+c*w with t!=0, no y^3 and [y^2]F_i only z,w, both norm identities with same D",
+      "conclusion": "D(z,w)<=0 for all real z,w",
+      "open": "non-common-T branches and unrestricted ordinary-height integer triple"
+    },
+    {
+      "pr": 1345,
+      "head": "d867fa608feb89f353cf4d4aeb8b96caf9ca3203",
+      "status": "proof rederived with explicit actual-window sieve remainder; original and independent controls passed",
+      "domain": "each fixed mod 1512 target cell selected by mod216=11 and mod7=a, both original families, X<n<=2X",
+      "conclusion": "limsup E_X[Y_X(R_le,X-Q_X)] <= -E/120, E=||F_infinity||_2^2",
+      "lower_bound_scaled_sum": {
+        "numerator": 34517589788557,
+        "denominator": 20000000000000
+      },
+      "open": "full top-vs-low covariance, orthogonal sector cross, and true Boolean excess energy"
+    }
+  ]
+}

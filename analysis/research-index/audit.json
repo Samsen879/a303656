@@ -4654,6 +4654,27 @@
           "kind": "completes remaining valuation cases in exactly aligned box"
         }
       ]
+    },
+    {
+      "wave": 79,
+      "manifest": "wave-79/manifest.json",
+      "source_map": "wave-79/source-map.json",
+      "verified": [
+        "#1342: D≤0 under common T and nonzero y coefficient in T; independent countercontrol T=z shows the hypothesis is essential.",
+        "#1345: independent exact integration certifies strict −E/120 against the conditional-energy test; true covariance remains open."
+      ],
+      "release_side_followups": [
+        {
+          "from": 1342,
+          "to": 1339,
+          "kind": "closes the full common-T support instead of alignment subsets"
+        },
+        {
+          "from": 1345,
+          "to": 1329,
+          "kind": "signed cross with conditional-mean energy"
+        }
+      ]
     }
   ]
 }
