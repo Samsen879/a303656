@@ -5352,6 +5352,27 @@
           "kind": "arbitrary-arithmetic-refinement-squareclass-obstruction"
         }
       ]
+    },
+    {
+      "wave": 110,
+      "manifest": "wave-110/manifest.json",
+      "source_map": "wave-110/source-map.json",
+      "verified": [
+        1503,
+        1507
+      ],
+      "release_side_followups": [
+        {
+          "from": 1507,
+          "to": 1503,
+          "kind": "even-native-single-square-and-gaussian-reconstruction"
+        },
+        {
+          "from": 1503,
+          "to": 1498,
+          "kind": "integer-local-global-tool-after-uniform-rational-obstruction"
+        }
+      ]
     }
   ]
 }

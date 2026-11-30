@@ -1,0 +1,20 @@
+{
+  "id": "pr-1503",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "controls.py"
+  ],
+  "cwd": "sources/pr-1503",
+  "wall_seconds": 0.016037,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1503.stdout",
+    "sha256": "29d880af1dccf84f98cf5348624eb4fe187aa1f18bf977a8209608c9db4592f0"
+  },
+  "stderr": {
+    "path": "receipts/pr-1503.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

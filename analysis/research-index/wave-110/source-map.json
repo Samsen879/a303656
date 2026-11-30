@@ -1,0 +1,61 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1503,
+      "head": "f8de25b085076e2ad60d64d591cca2e5dc67415d",
+      "path": "analysis/h91-exact-relative-dot-product-integer-descent/README.md",
+      "git_blob": "f716da32ba68c784e910487565cc9ce994d0a161",
+      "local": "sources/pr-1503/README.md"
+    },
+    {
+      "pr": 1503,
+      "head": "f8de25b085076e2ad60d64d591cca2e5dc67415d",
+      "path": "analysis/h91-exact-relative-dot-product-integer-descent/controls.py",
+      "git_blob": "58fd65d5421c912b7bda75ab72317ecd0b90f9ef",
+      "local": "sources/pr-1503/controls.py"
+    },
+    {
+      "pr": 1507,
+      "head": "1a678ed57fcb0b1f939a596c24b50d8a48a452b8",
+      "path": "analysis/h91-even-native-D-square-gcd-reconstruction/README.md",
+      "git_blob": "e690e3962e22c613c8b2a129c81d40832843bb40",
+      "local": "sources/pr-1507/README.md"
+    },
+    {
+      "pr": 1507,
+      "head": "1a678ed57fcb0b1f939a596c24b50d8a48a452b8",
+      "path": "analysis/h91-even-native-D-square-gcd-reconstruction/verify.py",
+      "git_blob": "82393bdae42e531a07822b18d39a649c1462f513",
+      "local": "sources/pr-1507/verify.py"
+    },
+    {
+      "pr": 1436,
+      "head": "76ae17fcfac7ba2e1adc0f8859d75855e63bb118",
+      "path": "analysis/h91-frozen-first48-trace-simultaneous/verify.py",
+      "git_blob": "19661330a49a575c1a3cc4d26bcbba85518138d8",
+      "local": "sources/pr-1436/verify.py"
+    },
+    {
+      "pr": 1249,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "local": "sources/pr-1249/verify_nine.py"
+    },
+    {
+      "pr": 1494,
+      "head": "e820ed444121c8cfdc6242f959fc28b76f3fc71c",
+      "path": "analysis/h91-first48-direct-5483-parity/README.md",
+      "git_blob": "3036325b11a30b99a3e38223d6103989bbfacfba",
+      "local": "sources/pr-1494/README.md"
+    },
+    {
+      "pr": 1494,
+      "head": "e820ed444121c8cfdc6242f959fc28b76f3fc71c",
+      "path": "analysis/h91-first48-direct-5483-parity/gate5483.py",
+      "git_blob": "1a5c623535f9a9d6347325543dbe7f6b7f8950dc",
+      "local": "sources/pr-1494/gate5483.py"
+    }
+  ]
+}
