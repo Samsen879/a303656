@@ -21,7 +21,7 @@ The function \(\psi(x)\) equal to zero for \(x\le b\) and to \(g(x)\) for \(x>b\
 \[
 E(1/R)\le 1+\frac{V}{\ell b}-\frac1{43}\sum_t\psi(\mu_t).
 \]
-This replaces the #1174 cut. On \(\mu_t>b\), the improvement over that cut is exactly \((\mu_t-b)^3/(\ell b^3\mu_t)\). If \(\ell=1\), then \(R=1\) almost surely. The original terminal envelope is increasing in its inverse-moment input, so the tighter input passes through directly.
+This replaces the #1174 cut. On \(\mu_t>b\), the improvement over that cut is exactly \((\mu_t-b)^3/(b^3\mu_t)\). If \(\ell=1\), then \(R=1\) almost surely. The original terminal envelope is increasing in its inverse-moment input, so the tighter input passes through directly.
 
 The replay retains the original winners, tie order, variance bounds, and integer seed multiplicities. It rounds the new seed scores upward at \(10^{20}\) and the aggregate bounds upward at \(10^{18}\). The original signed 64-bit radix overflow check also covers the added column. On seed `566731091`, the \(10^{20}\)-scaled score falls from `23274095035629925` to `23274090531659224`.
 
