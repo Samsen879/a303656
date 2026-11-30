@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Independently audit corrected coupled H91 gap and scoped event-local first-moment refund.
+
 Independently audit sign-compatible normalized H91 real norm descent, protected h=181 strip, and the scoped sparse 12-conductor proxy comparison.
 
 Independently audit native degree-27 conic and denominator/ideal bridge, and literal global-inert veto after the ten-million panel.

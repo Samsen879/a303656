@@ -5581,6 +5581,27 @@
           "kind": "constructs finite sparse event comparison"
         }
       ]
+    },
+    {
+      "wave": 120,
+      "manifest": "wave-120/manifest.json",
+      "source_map": "wave-120/source-map.json",
+      "verified": [
+        "#1568: coupled b²|j| and cubic gap valid for both signs; O(√Z) certified candidate D values and limited old-box countercontrol.",
+        "#1570: native replay verified; branch finer modulus must see the event gate, or be refined; no new full actual exception cap."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1568",
+          "to": "#1563",
+          "kind": "extends protected square slope with coupled heights"
+        },
+        {
+          "from": "#1570",
+          "to": "#1564",
+          "kind": "localizes comparison to true zero-event certificate"
+        }
+      ]
     }
   ]
 }

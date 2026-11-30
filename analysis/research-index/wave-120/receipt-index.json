@@ -1,0 +1,62 @@
+[
+  {
+    "id": "independent",
+    "argv": [
+      "python3",
+      "-I",
+      "-B",
+      "independent.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 0.716996,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/independent.stdout",
+      "sha256": "ba9d536bc4ba888d6f97f9b23cd1c7da462794e6a1f0d586b103abf3e7b4a4fa"
+    },
+    "stderr": {
+      "path": "receipts/independent.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pr-1568",
+    "argv": [
+      "python3",
+      "-I",
+      "-B",
+      "sources/pr-1568/check.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 0.029558,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pr-1568.stdout",
+      "sha256": "ed3f2535eca4e0441b8b3530c88d157eee909d662e494c215729f490b156c761"
+    },
+    "stderr": {
+      "path": "receipts/pr-1568.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pr-1570",
+    "argv": [
+      "python3",
+      "-I",
+      "-B",
+      "sources/pr-1570/verify.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 0.908418,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pr-1570.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "receipts/pr-1570.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+]
