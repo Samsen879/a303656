@@ -1,0 +1,211 @@
+{
+  "base_draft": 787,
+  "heads": {
+    "205": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+    "553": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+    "749": "b71615711242782f4b987dc31dbf36b6bd45b9be",
+    "756": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+    "771": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+    "779": "bbaae6bf492f524cb6c687d3b21e324075b20e4e",
+    "785": "5be426cae18fc7ca03f7666d2de0e98629add0f5",
+    "787": "51362249fbf62e05123d10c55a8f3953c94137b2",
+    "797": "ba9c3ce53550324ea28905b6db911f6f37ca2ac7",
+    "799": "0bf10ca7e1094a4410968e91f35b1f2e2c022782",
+    "802": "c8be19050cf445164bb82e7b5744cf69bbdd50be",
+    "806": "2630fa0548b5695a9ea2f1133e3f3035b26be641",
+    "807": "58382fbdf68fbf18a8eb06c18dddb03b847d957b",
+    "822": "db851a5dd189287e1cc06b2d4141b07bf0702c7e",
+    "823": "7896126c753d181471896daba44da1cdc436b488",
+    "825": "acda1c216c4dcceb0f3e3606fbd1281d1da45daa",
+    "826": "8d4e1b872a9078b916b597703006396c81de0496",
+    "827": "0cb578ab58ae35075ffebdb2497e5e1133163a5e",
+    "828": "f050e64c2d3789879039c891c9717b85bd940c9b",
+    "831": "bbcf13b18c15484feeefabdc94f13a0f45e3bd4b",
+    "833": "31c36260cb30fd91de4d8035531cba12510c4f3d",
+    "834": "83c682cc1f34feef40b72de67f2571251d72012f",
+    "835": "3605312faea89c0787a551458bdb23d98ed5e642"
+  },
+  "edges": [
+    [
+      835,
+      779,
+      "proof thin parents"
+    ],
+    [
+      835,
+      807,
+      "proof eleven-parent predecessor and receipt cross-check"
+    ],
+    [
+      835,
+      756,
+      "exact kernel input via #771 stack"
+    ],
+    [
+      807,
+      785,
+      "proof preceding wide p14 count"
+    ],
+    [
+      779,
+      771,
+      "proof preceding thin p14 count"
+    ],
+    [
+      779,
+      756,
+      "exact kernel via #771 stack"
+    ],
+    [
+      831,
+      827,
+      "proof exact pole cancellation"
+    ],
+    [
+      833,
+      823,
+      "pinned source chart and p15 replay input"
+    ],
+    [
+      833,
+      756,
+      "frozen graph input"
+    ],
+    [
+      826,
+      822,
+      "comparison long-line boxes"
+    ],
+    [
+      826,
+      825,
+      "comparison short-line empty reference"
+    ],
+    [
+      828,
+      826,
+      "comparison true hit measure"
+    ],
+    [
+      828,
+      825,
+      "comparison short-line empty reference"
+    ],
+    [
+      834,
+      828,
+      "proof common-subweight method"
+    ],
+    [
+      834,
+      825,
+      "proof empty-line reference"
+    ],
+    [
+      802,
+      799,
+      "refutes conditional dispersion in squarefree panel"
+    ],
+    [
+      802,
+      797,
+      "specifies refuted panel"
+    ],
+    [
+      806,
+      802,
+      "repairs fixed-conductor omission only"
+    ],
+    [
+      806,
+      553,
+      "normalization and shared projection"
+    ]
+  ],
+  "inputs": [
+    {
+      "pr": 701,
+      "ref": "a940765311fdfbbdb1c9a964adacaa606fe69c95",
+      "path": "analysis/native-index12-14-sixth-rank-zero/rankzero_sixth.py",
+      "blob": "657adb3ce7cd789a41e1f42b08ad89c96b9cb801",
+      "local": "../../evidence/771/rankzero_sixth.py"
+    },
+    {
+      "pr": 708,
+      "ref": "3ec642672a9e187bcb4cf02bdd6abe3e30ee2245",
+      "path": "analysis/native-index12-14-seventh-rank-zero/rankzero_seventh.py",
+      "blob": "0aafc5845abb28b6088d0bae6bc26bb5a16c791e",
+      "local": "../../evidence/771/rankzero_seventh.py"
+    },
+    {
+      "pr": 713,
+      "ref": "266a948510c6a4ceed9a45a10cbbc10a40ac19d0",
+      "path": "analysis/native-index12-14-complete-eighth-lift/eighth.py",
+      "blob": "3f076f4bb9233be561e00101e32ef5b16414c8cf",
+      "local": "../../evidence/771/eighth.py"
+    },
+    {
+      "pr": 717,
+      "ref": "42f826956de6e4aaadccab7a69e16a527c1620cc",
+      "path": "analysis/native-index12-14-complete-ninth-lift/ninth.py",
+      "blob": "cad0f7681d242d16d6462a3d718e4a0172cf1a2a",
+      "local": "../../evidence/771/ninth.py"
+    },
+    {
+      "pr": 723,
+      "ref": "3b95ae00fb253016599eaced144a800a3818eba5",
+      "path": "analysis/native-index12-14-complete-tenth-lift/tenth.py",
+      "blob": "44436e1ebefe5b3e21df1ada378b01460c21a0de",
+      "local": "../../evidence/771/tenth.py"
+    },
+    {
+      "pr": 730,
+      "ref": "a45030e9105e5ba7a7ff1c7994b24d74ec065d5b",
+      "path": "analysis/native-index12-14-complete-eleventh-lift/eleventh.py",
+      "blob": "7f70b12f673a6f34a173f20d387adfe1ea67b904",
+      "local": "../../evidence/771/eleventh.py"
+    },
+    {
+      "pr": 749,
+      "ref": "b71615711242782f4b987dc31dbf36b6bd45b9be",
+      "path": "analysis/r12-native-index12-14-twelfth-lifts/twelfth.py",
+      "blob": "7f8f5747cb270c6bcbd64f706010236744e6b2cb",
+      "local": "../../evidence/771/twelfth.py"
+    },
+    {
+      "pr": 756,
+      "ref": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+      "path": "analysis/r12-native-index12-thirteenth-lifts/thirteenth.py",
+      "blob": "73f075b2d6a5a4140fd57f5d546f30cd480e8240",
+      "local": "../../evidence/771/thirteenth.py"
+    },
+    {
+      "pr": 823,
+      "ref": "7896126c753d181471896daba44da1cdc436b488",
+      "path": "analysis/index14-j9-p15-two-surviving-lines/replay9_p15.py",
+      "blob": "5e620d2e8cdeb65596b9f794338a175eef16c35f",
+      "local": null
+    },
+    {
+      "pr": 205,
+      "ref": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/replay.py",
+      "blob": "4c57415427658f58be4efb616a771a3ba3ca55af",
+      "local": "../../evidence/771/base205/replay.py"
+    },
+    {
+      "pr": 205,
+      "ref": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/final_cpp_canonical.json",
+      "blob": "bdabf88c71afebf15d5d1afe687163e7bb321a13",
+      "local": "../../evidence/771/base205/frozen/final_cpp_canonical.json"
+    },
+    {
+      "pr": 205,
+      "ref": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/ramified.py",
+      "blob": "02c01b7acf71a29916fcf21407b3e48e46b1e25f",
+      "local": "../../evidence/771/base205/frozen/ramified.py"
+    }
+  ]
+}

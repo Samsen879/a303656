@@ -2611,6 +2611,31 @@
           "fixed_replay_scripts_passed": 7
         }
       }
+    },
+    {
+      "wave": 4,
+      "manifest": "wave-04/manifest.json",
+      "source_map": "wave-04/source-map.json",
+      "verified": {
+        "831": {
+          "scope": "arbitrarily high native integer triples; no ordinary-height witness",
+          "raw_controls_rerun": true
+        },
+        "833": {
+          "scope": "one fixed index 14 j=9 source chart",
+          "full_count": "31*11^39",
+          "raw_controls_rerun": 3
+        },
+        "835": {
+          "scope": "fixed catalog index 12, twist one, zero-indexed x_1=2",
+          "full_receipt_gates": 2662,
+          "isolated_gates_rerun": 22,
+          "roots_mod_11_16": 0
+        },
+        "802/806/826/828/834": {
+          "fixed_replay_scripts_passed": 5
+        }
+      }
     }
   ]
 }
