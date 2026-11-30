@@ -4822,6 +4822,27 @@
           "kind": "generalizes exact query theorem"
         }
       ]
+    },
+    {
+      "wave": 87,
+      "manifest": "wave-87/manifest.json",
+      "source_map": "wave-87/source-map.json",
+      "verified": [
+        "#1382: two exact native classes k=178,277 mod 761 for infinite class exclusion; independently D=4310 eliminated at every original index and e73 replayed, yielding 36 classes accounted for through that endpoint.",
+        "#1383: all first-spill proof and 31 independent nonzero-center grid histograms checked; equal-radius degree below 2p only."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1382",
+          "to": "#1376",
+          "kind": "endpoint and subprogression extension"
+        },
+        {
+          "from": "#1383",
+          "to": "#1379",
+          "kind": "degree extension"
+        }
+      ]
     }
   ]
 }

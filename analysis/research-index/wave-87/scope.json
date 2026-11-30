@@ -1,0 +1,62 @@
+{
+  "wave": 87,
+  "anchor_787": "cf89efc2c0002479d4c541c255fe050215f656d4",
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_bound": {
+    "source_pr": 1185,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883775765992,
+    "each_mod216_numerator": 227576280560369,
+    "status": "unchanged"
+  },
+  "claims": [
+    {
+      "pr": 1382,
+      "head": "dc785152ac7d6956c95633b75e00da5ea69ac7ff",
+      "infinite_sieve": {
+        "D": "2q for prime q=439 mod 402072",
+        "native_k_modulus": 761,
+        "native_k_residues": [
+          178,
+          277
+        ],
+        "anisotropy_prime": 1523
+      },
+      "global_endpoint": {
+        "D": 4310,
+        "prior_excluded_classes": 35,
+        "new_total": 36,
+        "scope": "All frozen k>=0",
+        "seed": [
+          5449,
+          83
+        ],
+        "cap": 23899
+      },
+      "e73": 17108403,
+      "open": "Other native indices for the new infinite class family, general classes beyond 4310, and the tenth protected positive."
+    },
+    {
+      "pr": 1383,
+      "head": "c78ac1e64f6d591bf868a400e374f4ff7e4ea326",
+      "scope": "Equal radius 1 over Z_p, p prime including 2, any dimension, all degree D<2p. For D<p the lattice is integral monomials, for p<=D<=2p-1 the source rules apply.",
+      "endpoint_block": [
+        0,
+        "p",
+        "2p"
+      ],
+      "endpoint_query_counts": [
+        "binom(p+d,d) at precision p^(p+1)",
+        "binom(2p-1+d,d)-binom(p+d-1,d-1) at precision p^(2p)"
+      ],
+      "replays": 31,
+      "open": "Degree >=2p and unequal radii beyond the earlier results.",
+      "native_claim": false
+    }
+  ]
+}
