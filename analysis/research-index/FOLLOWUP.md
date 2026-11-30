@@ -1,5 +1,7 @@
 # 发布时增补
 
+Independent nonunit aligned p-adic cubic gate and mixed degree-2p Smith law.
+
 Independent bounded CRT order screen and unconditional even-square rough-kernel reduction audited.
 
 Independent audit of the two-subprogression Pell sieve plus full pre-2p restriction Smith theorem.

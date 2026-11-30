@@ -4864,6 +4864,27 @@
           "kind": "complementary even-square reduction"
         }
       ]
+    },
+    {
+      "wave": 89,
+      "manifest": "wave-89/manifest.json",
+      "source_map": "wave-89/source-map.json",
+      "verified": [
+        "#1390: monic T/t normalization keeps exact integer box, pinned GMP split lattice and nonunit t=5 control pass; v5(n)<−570000 in stated fully aligned model only.",
+        "#1389: 48 exact pair block reductions and 16 literal-grid replays checked; non-symmetric mixed-radius spill can precede second H pivot. No native chart extension."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1390",
+          "to": "#1333",
+          "kind": "removes 5-unit restriction"
+        },
+        {
+          "from": "#1389",
+          "to": "#1383",
+          "kind": "first p² denominator layer"
+        }
+      ]
     }
   ]
 }

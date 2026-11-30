@@ -1,0 +1,61 @@
+{
+  "wave": 89,
+  "anchor_787": "97e92b7b4df474003ba4898ac63ea916c31d10f4",
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_bound": {
+    "source_pr": 1185,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883775765992,
+    "each_mod216_numerator": 227576280560369,
+    "status": "unchanged"
+  },
+  "claims": [
+    {
+      "pr": 1390,
+      "head": "cb1157878c5e4b4a04436fa313854adaa3a5d716",
+      "scope": "Literal native Gaussian coefficient box, integer low linear T, t!=0, all exact T²-aligned differences, R=T²D nonzero",
+      "conclusion": "v5(n)<-570000 without 5-unit t restriction",
+      "control": {
+        "t": 5,
+        "target": 819,
+        "coordinates": [
+          [
+            7,
+            -8
+          ],
+          [
+            27,
+            -8
+          ],
+          [
+            7,
+            12
+          ]
+        ],
+        "native_v5": -696150
+      },
+      "lattice": {
+        "pr": 1333,
+        "split_depth": 40000,
+        "replay": "46438 46440 PASS 14700"
+      },
+      "open": "Nonfully aligned and non-common-T models outside this extension"
+    },
+    {
+      "pr": 1389,
+      "head": "8fd5c5a6c2430825fec7b4030aa6e7c0b1c13dd1",
+      "scope": "Globally integer-valued Z_p lattice, p prime >=3, total degree <=2p, all integer r_i>=1",
+      "result": "Full Smith law, including order changes in unequal-radius 6x6 pair block",
+      "independent": {
+        "rational_pair_checks": 48,
+        "literal_matrices": 16
+      },
+      "native_claim": false
+    }
+  ]
+}

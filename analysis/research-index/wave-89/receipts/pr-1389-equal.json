@@ -1,0 +1,21 @@
+{
+  "id": "pr-1389-equal",
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "verify.py"
+  ],
+  "cwd": "sources/pr-1389",
+  "wall_seconds": 4.46135,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1389-equal.stdout",
+    "sha256": "ab72d34fef8315de0b5fe2cc5062dcfd67988256d00bcebc983aa8165f70f969"
+  },
+  "stderr": {
+    "path": "receipts/pr-1389-equal.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

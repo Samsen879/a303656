@@ -1,0 +1,21 @@
+{
+  "id": "pr-1389-mixed",
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "verify-mixed.py"
+  ],
+  "cwd": "sources/pr-1389",
+  "wall_seconds": 10.361489,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1389-mixed.stdout",
+    "sha256": "30bb885c9bb96a933950993764ddb608591b547da4401c975f65bc3904bf9b3f"
+  },
+  "stderr": {
+    "path": "receipts/pr-1389-mixed.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

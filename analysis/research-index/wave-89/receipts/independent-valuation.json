@@ -1,0 +1,21 @@
+{
+  "id": "independent-valuation",
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "independent-valuation.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.192912,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-valuation.stdout",
+    "sha256": "18370d188587ab8da778d06a6396846a360b43c9440bcbbe301791a249773e88"
+  },
+  "stderr": {
+    "path": "receipts/independent-valuation.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "repository": "Samsen879/a303656",
+  "anchor": {
+    "pr": 787,
+    "head": "97e92b7b4df474003ba4898ac63ea916c31d10f4"
+  },
+  "sources": [
+    {
+      "pr": 1390,
+      "head": "cb1157878c5e4b4a04436fa313854adaa3a5d716",
+      "git_blob": "4b06b2301dfd34eacfcfbb32120c0ce190db43d3",
+      "repository_path": "analysis/cubic-aligned-nonunit-y-coefficient/README.md",
+      "local": "sources/pr-1390/README.md"
+    },
+    {
+      "pr": 1390,
+      "head": "cb1157878c5e4b4a04436fa313854adaa3a5d716",
+      "git_blob": "c5eda1c2f5bf93747ce43b08ed17a85966e8ee55",
+      "repository_path": "analysis/cubic-aligned-nonunit-y-coefficient/verify.py",
+      "local": "sources/pr-1390/verify.py"
+    },
+    {
+      "pr": 1389,
+      "head": "8fd5c5a6c2430825fec7b4030aa6e7c0b1c13dd1",
+      "git_blob": "40f33613797813fe1678af178c8e7b17c2456b7c",
+      "repository_path": "analysis/mixed-taylor-two-denominator-layer/EQUAL_RADIUS.md",
+      "local": "sources/pr-1389/EQUAL_RADIUS.md"
+    },
+    {
+      "pr": 1389,
+      "head": "8fd5c5a6c2430825fec7b4030aa6e7c0b1c13dd1",
+      "git_blob": "2a00ffd15e15a4cb3f3530c99fe3917bc9c0e56f",
+      "repository_path": "analysis/mixed-taylor-two-denominator-layer/README.md",
+      "local": "sources/pr-1389/README.md"
+    },
+    {
+      "pr": 1389,
+      "head": "8fd5c5a6c2430825fec7b4030aa6e7c0b1c13dd1",
+      "git_blob": "a8dc349de48cca718e1578349bc06b7d7e6bf65d",
+      "repository_path": "analysis/mixed-taylor-two-denominator-layer/verify-mixed.py",
+      "local": "sources/pr-1389/verify-mixed.py"
+    },
+    {
+      "pr": 1389,
+      "head": "8fd5c5a6c2430825fec7b4030aa6e7c0b1c13dd1",
+      "git_blob": "393dc5c112f4be7cac3624c54ee4e4e477b27747",
+      "repository_path": "analysis/mixed-taylor-two-denominator-layer/verify.py",
+      "local": "sources/pr-1389/verify.py"
+    },
+    {
+      "pr": 1333,
+      "head": "e9857927576a75cd542a8f32c775b89e84ad1f73",
+      "git_blob": "52e4630fcbf3d9ce49feb0575fdc6138e0a98257",
+      "repository_path": "analysis/native-aligned-model-integrality-exclusion/README.md",
+      "local": "sources/pr-1333/README.md"
+    },
+    {
+      "pr": 1333,
+      "head": "e9857927576a75cd542a8f32c775b89e84ad1f73",
+      "git_blob": "6b503c2385936e0baf342e9bf67eeca059616dc9",
+      "repository_path": "analysis/native-aligned-model-integrality-exclusion/verify.cc",
+      "local": "sources/pr-1333/verify.cc"
+    }
+  ],
+  "edges": [
+    [
+      1390,
+      1333,
+      "mathematical and frozen finite input",
+      "Both split box bounds and projection contract; original executable rebuilt"
+    ],
+    [
+      1390,
+      1339,
+      "context",
+      "All-aligned entry branches; no new verification of other branches"
+    ],
+    [
+      1389,
+      1383,
+      "mathematical context",
+      "First spill below degree 2p"
+    ]
+  ],
+  "local_inputs": [
+    {
+      "path": "sources/wave-78/lattice-basis.txt",
+      "origin": "Wave 78 exact exporter stdout",
+      "sha256": "6e6938d66f5888c64aa542b5e814475b57551c63c4a905522e8cac42ff68ed4a"
+    }
+  ],
+  "git_ancestry": {
+    "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "relationship": "Separate one-commit drafts on the same base."
+  }
+}

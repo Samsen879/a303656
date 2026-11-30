@@ -1,0 +1,20 @@
+{
+  "id": "pr-1390",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "verify.py"
+  ],
+  "cwd": "sources/pr-1390",
+  "wall_seconds": 0.345855,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1390.stdout",
+    "sha256": "497646bd0a0af63fab47d89d10dbc1e1a380fc2f0e8062ec25c0a4487ce3613e"
+  },
+  "stderr": {
+    "path": "receipts/pr-1390.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
