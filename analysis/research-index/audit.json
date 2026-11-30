@@ -2924,6 +2924,53 @@
           "raw_controls": 5
         }
       }
+    },
+    {
+      "wave": 14,
+      "manifest": "wave-14/manifest.json",
+      "source_map": "wave-14/source-map.json",
+      "verified": {
+        "928": {
+          "other_charts_p14": 200,
+          "raw_controls": 5,
+          "full_census": "prior independent release replay"
+        },
+        "934": {
+          "extinct_p15_charts": 4,
+          "raw_controls": 4,
+          "blocks": 484
+        },
+        "937": {
+          "p17_charts": 11,
+          "verified_roots": "110*11^41",
+          "raw_controls": 6,
+          "blocks": 231,
+          "zero_blocks": 220
+        },
+        "924-938": {
+          "fixed_git_blobs": 55,
+          "portable_light_controls": 15
+        },
+        "196-other-p15": {
+          "full_replay_at_snapshot": "pending"
+        },
+        "925/930": {
+          "literal_rank7": "unknown"
+        },
+        "924/927/931/935": {
+          "literal_blocks": "unevaluated"
+        },
+        "932/936": {
+          "centered_type_ii_square": "open"
+        }
+      },
+      "release_side_followups": [
+        939,
+        940,
+        941,
+        942,
+        943
+      ]
     }
   ]
 }

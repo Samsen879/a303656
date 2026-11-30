@@ -1,0 +1,31 @@
+{
+  "repository":"Samsen879/a303656",
+  "baseline_pr":787,
+  "baseline_head":"28d3d2e9552d677d20753a2ffbb3c16d927f25fe",
+  "source_map":"source-map.json",
+  "light_runs":"receipts/light-runs.json",
+  "results":{
+    "924":{"status":"18-digit mixed-radix floor block and boundary carry; native block unevaluated"},
+    "925":{"status":"complete C² norm certificate given a pair; literal C UNKNOWN"},
+    "926":{"status":"exact weighted synchronized determinant; relaxed comparison deficit 0.56585"},
+    "927":{"status":"exact Pell division, logarithmic workspace and polynomial time in numerical C; native block unevaluated"},
+    "928":{"precision":14,"charts":200,"old_blocks":22990,"live_blocks":2420,"total_roots":"618253610657413452713467058737749067220","raw_controls":5,"publisher_full_exit":0,"dense_digest":"76f81d496c84d4a476902ec9d0adf1063196340f18fe3d81f520257592bf8d5a","count_digest":"629ada0e4adb0008d2b6da119f82c0a6ab521ba253ea8aaf76a34d29c6e6b6a1","stdout_sha256":"4d976e0f33c9cc1efaac111dcfed0c749913f4d48c6405d6755b8c330e30975d"},
+    "929":{"status":"conditional separability budget; deficit 0.505625 remains"},
+    "930":{"status":"seed lifts iff gcd(n,x,z) divides h; no usable literal seed, C UNKNOWN"},
+    "931":{"status":"two dyadic slope gates from one quotient block; actual block and roundings unevaluated"},
+    "932":{"status":"exact fixed-D signed residue squares before pairwise trimming; one-sided D average open"},
+    "933":{"status":"combine/split exact certificates for +2,+10,+26; known +26 and exact +2 veto at k=58"},
+    "934":{"precision":15,"charts":4,"blocks":484,"total_roots":0,"raw_controls":4,"publisher_full_exit":0,"dense_digest":"2b4a71ff9d4406fbdb16598f7f86ae7a8e4f519b7e90537b500b5235737bad93","stdout_sha256":"b59c7c98a147b74899d7cbd3f865f31b568e414ff8b15f490ed0dbc12780b9ea","raw_row29":{"58301f06":10,"14a0c898":7,"bb591b22":2,"9fd67162":7}},
+    "935":{"status":"exact projected 5-primary period and 191-bit supplied block contract; literal block unevaluated"},
+    "936":{"status":"f=11 and gcd(D,w)=1 coarse signed projection under unweighted D; centered square unresolved"},
+    "937":{"precision":17,"charts":11,"blocks":231,"extinct_blocks":220,"live_blocks":11,"total_roots":"547636992374929016851261208022252737636665210","raw_controls":{"positive":2,"negative":4},"publisher_full_exit":0,"dense_digest":"5515b8e4360fddffeab4886f16b1a5e80ff19e7b85d0e6a8efc7bfe8236a96d9","count_digest":"7ec375b19c724e2e6fdc6713dce3ec91d6c0b8734054993e2c397ff102fab0fd","stdout_sha256":"73e3b3ccb18b2b85e7893615ba3a043a4aeadf56fb8fd44051a6f50f63b86bf7"},
+    "938":{"status":"all translated monomial torus maps excluded for +10 Gaussian norm identity; isolated positives open"}
+  },
+  "j9_pending":{"precision":15,"charts":196,"status":"independent full replay in progress; not counted as passed"},
+  "preserved":{
+    "367":{"window_limsup":"224885250841757/10^18","fixed_mod216_slice_limsup":"227577731963248/10^18"},
+    "356":{"physical_row_coverage":"348499/348511","audited_phase_target_pairs":"4788/4788","scope":"finite common CRT parent, original joint 5/29 and finite wings"},
+    "693":{"audit_parents":19487171,"first_complete_extinction":"11^11","scope":"fixed index76 seed; #345 frozen ledger used, independent full regeneration unfinished"},
+    "765_774":"Original PR scopes and certificates retained in anchored initial index."
+  }
+}
