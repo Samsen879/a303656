@@ -1,0 +1,53 @@
+{
+  "wave": 50,
+  "index_head": "5e1a3ef85b6f2ec62877e4efa688c02dee7a1972",
+  "primary": {
+    "pr": 1174,
+    "head": "4cdf769f052c159a84baeed12cc673a5a8f04725",
+    "title": "Lower the actual zero-event cap using an exact conditional 43-row moment",
+    "branch": "research/zero-event-conditional-marker-43",
+    "draft": true,
+    "state": "open",
+    "body": "Same pinned #367 all-slice selector and upward bounds. A positive stop-loss term for the 43 marker strictly improves the five-row inverse moment, combined with the supported two-point envelope. Full eight-column replay checked; actual limsup caps 224.883859964835 ppm overall and 227.576361000963 ppm per fixed slice. No finite X0 or zero-density claim."
+  },
+  "proof_inputs": [
+    367,
+    1170,
+    340,
+    208,
+    212
+  ],
+  "comparison": [
+    1172
+  ],
+  "independent_control_source": 357,
+  "scope": "actual integer limsup on X<n<=2X; each slice normalized by its own sample",
+  "bounds": {
+    "denominator": "1000000000000000000",
+    "global_numerator": 224883859964835,
+    "per_fixed_mod216_slice_numerator": 227576361000963
+  },
+  "worst_absolute_slices": [
+    23,
+    131
+  ],
+  "slice_count": 216,
+  "physical_seeds_per_slice": 3220063,
+  "full_run": "fixed original eight-column replay",
+  "independent_run": "three original CRT seed fixtures, literal five-row collision variance, p43 moments, support and rounding controls",
+  "finite_effective_X0": false,
+  "preserved_priority": [
+    356,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ]
+}

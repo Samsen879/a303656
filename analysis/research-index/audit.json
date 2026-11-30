@@ -4008,6 +4008,32 @@
         1177
       ],
       "pending_independent_zero_candidate": 1174
+    },
+    {
+      "wave": 50,
+      "manifest": "wave-50/manifest.json",
+      "source_map": "wave-50/source-map.json",
+      "verified": {
+        "1174": {
+          "global_limsup_strict": "224883859964835/10^18",
+          "fixed_mod216_limsup_strict": "227576361000963/10^18",
+          "worst_slices": [
+            23,
+            131
+          ],
+          "full_replay_columns": 8,
+          "all_slices": 216,
+          "physical_seeds_per_slice": 3220063,
+          "independent_native_controls": 3,
+          "scope": "actual integer zero event, no finite X0 or zero-density conclusion"
+        }
+      },
+      "release_side_followups": [
+        1178,
+        1179,
+        1180
+      ],
+      "pending_independent_zero_candidate": 1180
     }
   ]
 }
