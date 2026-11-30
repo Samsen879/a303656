@@ -4843,6 +4843,27 @@
           "kind": "degree extension"
         }
       ]
+    },
+    {
+      "wave": 88,
+      "manifest": "wave-88/manifest.json",
+      "source_map": "wave-88/source-map.json",
+      "verified": [
+        "#1387: reconstructed identical 500000 cutoff CRT class from 5180 candidates, 70 equal-order survivors, 314 positions and no hitting progression; no general finite noncoverage claim.",
+        "#1385: both exact strict crossing identities, uniform absolute tail and cutoff-change bounds and 1710 independent controls verified. No rough-factor parity needed. Signed mean and full covariance open."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1387",
+          "to": "#1382",
+          "kind": "order-screen extension"
+        },
+        {
+          "from": "#1385",
+          "to": "#1381",
+          "kind": "complementary even-square reduction"
+        }
+      ]
     }
   ]
 }
