@@ -1,5 +1,7 @@
 # 发布时增补
 
+- [Wave 53](wave-53/README.md)：[#1189](https://github.com/Samsen879/a303656/pull/1189) 全 11 个互斥 K5 键合计 231·11³⁸ 个模 11¹⁵ 根。专线独立重建 633 条祖先、修复两种旧指纹、重跑 5 张 p15 图；其余 628 张与九摘要沿用发布端独立全量回执。[#1187](https://github.com/Samsen879/a303656/pull/1187) 另独立全重复验一张 p16 图的 21 块和五次进位反控。最新实际整数例外率渐近上界 [#1185](https://github.com/Samsen879/a303656/pull/1185) 已全量专线复验：224.883775765992 / 227.576280560369 ppm，无有限 X₀。此索引保留 #771 的 C 源，代替复携平台专用动态库；必要时运行 `cc -O2 -fPIC -shared inputs/771/base205/native.c -o inputs/771/base205/native.so`。
+
 - [Wave 52](wave-52/README.md)：独立重生成 [#1176](https://github.com/Samsen879/a303656/pull/1176) 的关键 22 维格并用不同的精确消元检查逆界；独立复核 [#1182](https://github.com/Samsen879/a303656/pull/1182) 首个含 X₀ 支撑的零锚排除。#1179 仍是已证通用有界三次范围；[#1188](https://github.com/Samsen879/a303656/pull/1188) 是非零锚的正式正号非整数对照。发布端完整重跑 [#1185](https://github.com/Samsen879/a303656/pull/1185) 与 [#1189](https://github.com/Samsen879/a303656/pull/1189)，待专线复验，另单计数图 [#1187](https://github.com/Samsen879/a303656/pull/1187) 不外推。
 
 - [Wave 51](wave-51/README.md)：独立复验 [#1180](https://github.com/Samsen879/a303656/pull/1180) 新凸门，上极限全局 <224.883809328005 ppm、每个固定模 216 切片 <227.576308591905 ppm；全部九列回放吻合，最坏 23、131。说明书点态差的一处系数已在固定提交 [勘误](https://github.com/Samsen879/a303656/commit/2e11ea2980ca62a4c10bfbbb194c181b96c2aa4c)，代码和结果不变。专线也复验 [#1179](https://github.com/Samsen879/a303656/pull/1179) 的实多项式符号引理：原有界三次模型排除 0<|c|≤X₀X₂/(16Y)，不排除一般整数解。

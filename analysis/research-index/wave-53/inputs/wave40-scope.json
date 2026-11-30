@@ -1,0 +1,209 @@
+{
+  "wave": 40,
+  "baseline": {
+    "pr": 787,
+    "head": "48c3693578766af15d75e18408e24916dbb3b71f",
+    "status": "open draft"
+  },
+  "family": {
+    "status": "finite exact p14; audited aggregate of disjoint physical key certificates",
+    "domain": {
+      "index": 14,
+      "j": 9,
+      "twist": 1,
+      "x0": 1,
+      "alpha": [
+        1,
+        47,
+        9,
+        0
+      ],
+      "labels": [
+        1740,
+        1722,
+        1688,
+        1362
+      ],
+      "p": 11,
+      "e": 5,
+      "i_plus_jprime_mod_p": 7
+    },
+    "key_ledger": "keys.json",
+    "keys": 11,
+    "old_candidates_per_key": 1221,
+    "old_nonempty_per_key": 211,
+    "old_nonempty_total": 2321,
+    "passing_blocks_per_key": 3751,
+    "reduced_roots_per_passing_block": "11^11",
+    "original_coordinate_weight": "11^23",
+    "p14_roots_per_key": 958293096518990851705873941043511054191,
+    "p14_roots_total": 10541224061708899368764613351478621596101,
+    "p14_roots_formula": "31*11^37",
+    "p15_family": "open",
+    "other_families": "outside this coverage",
+    "independent_dense_p14_here": [
+      4,
+      6
+    ],
+    "independent_dense_p14_in_wave39": [
+      8
+    ],
+    "p14_frozen_and_previous_controls": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7,
+      9,
+      10
+    ],
+    "independent_p13_candidate_and_live_fingerprint_here": [
+      6
+    ],
+    "whole_p13_atlas_attempt": "400-second cap, no all-key output; frozen other keys retained"
+  },
+  "1111": {
+    "head": "983db813e1ff69993c525c46acd856ff81f45c63",
+    "status": "independently replayed both complete fixed keys",
+    "shared_coefficient_restrictions": 422,
+    "old_scalar_blocks": 48642,
+    "actual_RJ_and_E": {
+      "4": [
+        857435524,
+        9431790764
+      ],
+      "6": [
+        3429742096,
+        11789738455
+      ]
+    },
+    "physical_raw_controls": 6,
+    "same_chart_6": {
+      "q0_head": 7,
+      "ancestor_heads": [
+        93,
+        12
+      ],
+      "constant": 1,
+      "slope": [
+        10,
+        4
+      ],
+      "veto_lambda": [
+        0,
+        0
+      ],
+      "pass_lambda": [
+        6,
+        4
+      ],
+      "veto_zero_based_row_digit": [
+        28,
+        1
+      ],
+      "rank": [
+        27,
+        28
+      ],
+      "pass_rank": [
+        27,
+        27
+      ]
+    }
+  },
+  "1114": {
+    "head": "e5e970e168b39d0bb218c995b56e1e0bc080a206",
+    "status": "proof scoped to even actual remainders; independent finite array check",
+    "exact_sqrt_cutoff": "oddpart(m) <= X and D2(m)",
+    "exact_dual_correction": "z^3>X, distinct p<q, each inert and >z, true quotient b(m/pq), at most one nonzero term",
+    "projection_uniform_for_fixed_theta": "0<theta<2/3",
+    "weighted_lcm_mask": "coupled finite differences survive; no signed long-lcm estimate"
+  },
+  "1117": {
+    "head": "bba62a24605cc1d41e04ba2b9c3ba977ba2c7622",
+    "status": "finite controls independently reproduced; singleton local denominator step repaired",
+    "triple_point_sieve": "X^(1/4)<=z<=sqrt(X), L=log X, E_r[T_z^3] << L^(9/2)",
+    "local_factors": "j(p-1)/(p^2-j(p-1)); singleton needs convergent adjustment",
+    "projection_uniform_for_fixed_theta": "0<theta<1",
+    "fixed_power_correction_mean": "E_r[E_z] asymp_alpha (log X)^(3/2) for fixed 1/3<alpha<1/2",
+    "open": [
+      "centered correction lower bound",
+      "low-inert signed orthogonal residual",
+      "long lcm signed terms"
+    ]
+  },
+  "dependencies_consumer_to_prerequisite": [
+    {
+      "from": 1111,
+      "to": 972,
+      "kind": "mathematical domain and independent frozen old partition"
+    },
+    {
+      "from": 1111,
+      "to": 1074,
+      "kind": "fixed k51.py and original verifier"
+    },
+    {
+      "from": 1111,
+      "to": 1049,
+      "kind": "fixed Schur and ancestor adapter"
+    },
+    {
+      "from": 1049,
+      "to": 979,
+      "kind": "pinned ancestor context and adapter lineage"
+    },
+    {
+      "from": 1111,
+      "to": 771,
+      "kind": "assembled replay input stack; #771 theorem scope is separate"
+    },
+    {
+      "from": 1106,
+      "to": 928,
+      "kind": "frozen K5(8) 200 chart complement"
+    },
+    {
+      "from": 1106,
+      "to": 911,
+      "kind": "eleven named old K5(8) charts"
+    },
+    {
+      "from": 1114,
+      "to": 1071,
+      "kind": "mathematical actual window, label and projection definitions"
+    },
+    {
+      "from": 1117,
+      "to": 1114,
+      "kind": "mathematical correction identity and marginal bound"
+    },
+    {
+      "from": 1117,
+      "to": 1071,
+      "kind": "mathematical actual windows and label multiplicity"
+    }
+  ],
+  "git_ancestry": "selected exact compare results in pr-metadata.json",
+  "preserved_priority": {
+    "367": [
+      "224885250841757/10^18",
+      "227577731963248/10^18 fixed mod216"
+    ],
+    "356": [
+      "348499/348511",
+      "4788/4788",
+      "finite joint 5/29 and admissible wings"
+    ],
+    "693": {
+      "index": 76,
+      "twist": 1,
+      "x0": 1,
+      "mod121_parents": 19487171,
+      "first_empty_modulus_power": 11,
+      "replays": "Wave02 full merger; Wave22\u201325 #345 staged controls and original ledger; same individual input provenance"
+    },
+    "765-774": "all ten prior scopes unchanged, including #771 index 12 and its separate labels and gauge coordinates"
+  }
+}

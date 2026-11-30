@@ -1,0 +1,31 @@
+{
+  "argv": [
+    "timeout",
+    "300s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "-u",
+    "sources/1189/next57910.py",
+    "9",
+    "sources/1163/next15.py",
+    "inputs/verify1134.py",
+    "inputs/partition14.py",
+    "inputs/lift15_four.py",
+    "inputs/raw_k51.py",
+    "inputs/771",
+    "receipts/old9.stdout",
+    "188cc9d9d9ebe5914968ccee5ed25711aa604321b49095474631ff806267c4d0"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 125.519411,
+  "stdout": {
+    "path": "receipts/1189-zero-9.stdout",
+    "sha256": "23628dfd0e74ccb8b2dfe0fd39b0eb926cb3417902e25b7a53af8575bfdb0935"
+  },
+  "stderr": {
+    "path": "receipts/1189-zero-9.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

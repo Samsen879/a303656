@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "python3",
+    "-B",
+    "sources/1185/two_buckets.py",
+    "sources/367/replay.py",
+    "sources/1174/refine.py",
+    "--check"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 0.032176,
+  "stdout": {
+    "path": "receipts/1185-hash.stdout",
+    "sha256": "e56217c29a09565a64264f54c9bcc920f739cc1e81952a21df254afa5dfa66ef"
+  },
+  "stderr": {
+    "path": "receipts/1185-hash.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

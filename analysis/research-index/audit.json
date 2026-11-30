@@ -4088,6 +4088,45 @@
         1189
       ],
       "pending_independent_zero_candidate": 1185
+    },
+    {
+      "wave": 53,
+      "manifest": "wave-53/manifest.json",
+      "source_map": "wave-53/source-map.json",
+      "verified": {
+        "1185": {
+          "global_limsup_strict": "224883775765992/10^18",
+          "fixed_mod216_limsup_strict": "227576280560369/10^18",
+          "all_slices": 216,
+          "full_replay_columns": 10,
+          "scope": "actual integer zero event, no finite X0"
+        },
+        "1187": {
+          "scope": "one fixed K5(7) chart modulo 11^16",
+          "full_independent_old_blocks": 21,
+          "roots": "31*11^39",
+          "quintic_false_exclusion_roots": "11^40"
+        },
+        "1189": {
+          "scope": "fixed-gauge K5 modulo 11^15; 11 disjoint physical keys",
+          "total": "231*11^38",
+          "final_key_ancestors_independently_regenerated": 633,
+          "p15_charts_independently_replayed": 5,
+          "p15_charts_using_release_receipts": 628,
+          "predecessor_hashes_corrected": 2
+        }
+      },
+      "release_side_followups": [
+        1190,
+        1191,
+        1192,
+        1193,
+        1194,
+        1195,
+        1196,
+        1197,
+        1198
+      ]
     }
   ]
 }

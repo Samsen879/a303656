@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "check.py"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 0.415358,
+  "stdout": {
+    "path": "receipts/independent.stdout",
+    "sha256": "259cb6f7b5e76a6c6d3ce9786588653094f7c1f46db37359c2dac94135fd962f"
+  },
+  "stderr": {
+    "path": "receipts/independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

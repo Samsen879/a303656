@@ -1,0 +1,351 @@
+[
+  {
+    "index": 0,
+    "pr": 1061,
+    "head": "afd420ae9135f3966ede50f2ea82d8b5445c80f2",
+    "key": [
+      0,
+      7,
+      2,
+      2,
+      5
+    ],
+    "center": [
+      143,
+      84,
+      13,
+      2,
+      5
+    ],
+    "p13_fingerprint": "311ce20585802246662d972585b44b7341093fc3ce03a867909dbf7e83d5a315",
+    "old_schema": "address-and-coefficients-3-field",
+    "p13_all_candidates_fingerprint": "3766cd553aa012ebb642656292a45c6ecf4a668fc6458542b7e341462bb47ad7",
+    "p13_candidates": 1221,
+    "p13_live": 211,
+    "p13_roots": 5365010670994083680571408360947409261,
+    "p14_roots": 958293096518990851705873941043511054191,
+    "p14_fingerprint": "2f2ed557c37256ac15cfa0fb7ecbd8ff63bbcf778c47b0fdd8698b36192ff74a",
+    "atlas": null,
+    "count_receipt": "inputs/p14/1061/join-output.txt",
+    "old_pin": "inputs/p14/1061/join50.py",
+    "coefficient_replay": "prior-mixed-controls-and-frozen-receipts"
+  },
+  {
+    "index": 1,
+    "pr": 1074,
+    "head": "745e4e4c7bee1dbcb5af14e307214faf79afcb09",
+    "key": [
+      1,
+      6,
+      9,
+      10,
+      5
+    ],
+    "center": [
+      551,
+      292,
+      53,
+      10,
+      5
+    ],
+    "p13_fingerprint": "7e02e2fa4cebfed496ee41f6a351ac3e957cc10097a17c506c6d29f400859bd3",
+    "old_schema": "address-and-coefficients-3-field",
+    "p13_all_candidates_fingerprint": "d850057e57dcd2372f8302e6de2e1fb5d63ec431cd5ae43c2e86a2fd40558e9e",
+    "p13_candidates": 1221,
+    "p13_live": 211,
+    "p13_roots": 5365010670994083680571408360947409261,
+    "p14_roots": 958293096518990851705873941043511054191,
+    "p14_fingerprint": "5acde32afc4a4951187c82c4b71994a508e7b6a687b86b1817a0a31988315855",
+    "atlas": null,
+    "count_receipt": "inputs/p14/1074/join-output.txt",
+    "old_pin": "inputs/p14/1074/join51.py",
+    "coefficient_replay": "prior-mixed-controls-and-frozen-receipts"
+  },
+  {
+    "index": 2,
+    "pr": 1081,
+    "head": "d3fdcfba0ce621917feef85428e3d32042938b02",
+    "key": [
+      2,
+      5,
+      5,
+      7,
+      5
+    ],
+    "center": [
+      398,
+      214,
+      38,
+      7,
+      5
+    ],
+    "p13_fingerprint": "30848cf8f59dda76cf390bae6b114fef6356c2cbf286aeb39f7fbd8e72de1785",
+    "old_schema": "address-and-coefficients-3-field",
+    "p13_all_candidates_fingerprint": "1d3cf70ac9c40a3e9346757ece17d286fa1534ba83a90def5232edad402373e8",
+    "p13_candidates": 1221,
+    "p13_live": 211,
+    "p13_roots": 5365010670994083680571408360947409261,
+    "p14_roots": 958293096518990851705873941043511054191,
+    "p14_fingerprint": "696946f4ce8f4597866c404a5c108b596f98db12d237a38c343cadeea4889124",
+    "atlas": null,
+    "count_receipt": "inputs/p14/1081/k52_join.out",
+    "old_pin": "inputs/p14/1081/join52.py",
+    "coefficient_replay": "prior-mixed-controls-and-frozen-receipts"
+  },
+  {
+    "index": 3,
+    "pr": 1092,
+    "head": "88848a61ad31c50080dc84e3db813be9c9b333f4",
+    "key": [
+      3,
+      4,
+      1,
+      4,
+      5
+    ],
+    "center": [
+      245,
+      136,
+      23,
+      4,
+      5
+    ],
+    "p13_fingerprint": "d62f6b652a07b74ec0fa7afe2d015d25e4a41384f93820b11cd7130cfb1345ef",
+    "old_schema": "address-and-coefficients-3-field",
+    "p13_all_candidates_fingerprint": "11a23295c7b2768173f691e85ad0e79091116f89619e907218db2ab0c2905a3c",
+    "p13_candidates": 1221,
+    "p13_live": 211,
+    "p13_roots": 5365010670994083680571408360947409261,
+    "p14_roots": 958293096518990851705873941043511054191,
+    "p14_fingerprint": "ec9765794fb7854517791db7d1166253065cc008a62175833600415f9ebe4bab",
+    "atlas": null,
+    "count_receipt": "inputs/p14/1092/k53_join.out",
+    "old_pin": "inputs/p14/1092/join53.py",
+    "coefficient_replay": "prior-mixed-controls-and-frozen-receipts"
+  },
+  {
+    "index": 4,
+    "pr": 1111,
+    "head": "983db813e1ff69993c525c46acd856ff81f45c63",
+    "key": [
+      4,
+      3,
+      8,
+      1,
+      5
+    ],
+    "center": [
+      92,
+      58,
+      8,
+      1,
+      5
+    ],
+    "p13_fingerprint": "1b4f603e9ee82c137962760897ea545a79882587f9c064cf9b2f1884169a6d8b",
+    "old_schema": "full-6-field",
+    "p13_all_candidates_fingerprint": "2bff114010ffa55e144c45958a5c9592e2b4eb0cb38e1ecd6b4e7ce166e907c2",
+    "p13_candidates": 1221,
+    "p13_live": 211,
+    "p13_roots": 5365010670994083680571408360947409261,
+    "p14_roots": 958293096518990851705873941043511054191,
+    "p14_fingerprint": "8a22123a1d759c0b24bce9e491394cfbe0e67aa6df13620d3295408ea31e422f",
+    "atlas": "6f055a5bdca5f1fbd274db3a9a9dd41c9768f4537d99a8949be2fa1f91e26246",
+    "count_receipt": "sources/1111/k5joint_4.out",
+    "old_pin": null,
+    "coefficient_replay": "wave-40-complete"
+  },
+  {
+    "index": 5,
+    "pr": 1106,
+    "head": "9123eb4f8bb58ca4c9a6c2b4046e269e48c29f5f",
+    "key": [
+      5,
+      2,
+      4,
+      9,
+      5
+    ],
+    "center": [
+      500,
+      266,
+      48,
+      9,
+      5
+    ],
+    "p13_fingerprint": "2fd5d1717bd9d31a76f8b1762d8129729030ba6c4d09d0443b44c92d07d92919",
+    "old_schema": "full-6-field",
+    "p13_all_candidates_fingerprint": "09c72d56f59bf8cad475c495960bf1082383effd80a2c694d503c0f6705830aa",
+    "p13_candidates": 1221,
+    "p13_live": 211,
+    "p13_roots": 5365010670994083680571408360947409261,
+    "p14_roots": 958293096518990851705873941043511054191,
+    "p14_fingerprint": "8c28e811900bbd61ef18de9657843e4bacf05a5921d5862af65aa831291fa1a1",
+    "atlas": "17b7d35bccaf6b0c1f26c37d797a1b247af1689d6368541f04684d720a0b3163",
+    "count_receipt": "inputs/p14/1106/receipts.txt",
+    "old_pin": null,
+    "coefficient_replay": "prior-mixed-controls-and-frozen-receipts"
+  },
+  {
+    "index": 6,
+    "pr": 1111,
+    "head": "983db813e1ff69993c525c46acd856ff81f45c63",
+    "key": [
+      6,
+      1,
+      0,
+      6,
+      5
+    ],
+    "center": [
+      347,
+      188,
+      33,
+      6,
+      5
+    ],
+    "p13_fingerprint": "3a0dfe23b78d646802a60a9a9973f3cd7daf5e742b6c0e6af24f13af9fb10662",
+    "old_schema": "full-6-field",
+    "p13_all_candidates_fingerprint": "92803e2d3240bcd9c4fb9cdfe8ac7fb6ddd34ca591692709532815a11b27653f",
+    "p13_candidates": 1221,
+    "p13_live": 211,
+    "p13_roots": 5365010670994083680571408360947409261,
+    "p14_roots": 958293096518990851705873941043511054191,
+    "p14_fingerprint": "014b9345fea24950dde54b7d39b68d41c24349a314d0912eff604f3e87c39331",
+    "atlas": "aabf19f602bc12b4f61b7bc6fcc795d2c9279028742acafe67384e5a4a14b9d3",
+    "count_receipt": "sources/1111/k5joint_6.out",
+    "old_pin": null,
+    "coefficient_replay": "wave-40-complete"
+  },
+  {
+    "index": 7,
+    "pr": 1106,
+    "head": "9123eb4f8bb58ca4c9a6c2b4046e269e48c29f5f",
+    "key": [
+      7,
+      0,
+      7,
+      3,
+      5
+    ],
+    "center": [
+      194,
+      110,
+      18,
+      3,
+      5
+    ],
+    "p13_fingerprint": "0cd74a1ce279a78bb376bc8c9673851023daf019261cfbdc6b8388e43c80dab2",
+    "old_schema": "full-6-field",
+    "p13_all_candidates_fingerprint": "377c9593d12347029c19c57668d7cf81ac43b24fda71a5a7a5fafc41552b17e8",
+    "p13_candidates": 1221,
+    "p13_live": 211,
+    "p13_roots": 5365010670994083680571408360947409261,
+    "p14_roots": 958293096518990851705873941043511054191,
+    "p14_fingerprint": "221292ce869701a55d2b5cfeff155d2345529e609f9af24997097ef3edd41d9b",
+    "atlas": "07e80d6d45c615bc1e17a1c32f1e210118bef41d3d891223fb249062caeb52b3",
+    "count_receipt": "inputs/p14/1106/receipts.txt",
+    "old_pin": null,
+    "coefficient_replay": "prior-mixed-controls-and-frozen-receipts"
+  },
+  {
+    "index": 8,
+    "pr": 1106,
+    "head": "9123eb4f8bb58ca4c9a6c2b4046e269e48c29f5f",
+    "key": [
+      8,
+      10,
+      3,
+      0,
+      5
+    ],
+    "center": [
+      41,
+      32,
+      3,
+      0,
+      5
+    ],
+    "p13_fingerprint": "5aea3a5f3ed6fd9dff6db3424f32b02a44a64708ef214c25089ed74f0632689d",
+    "old_schema": "full-6-field",
+    "p13_all_candidates_fingerprint": null,
+    "p13_candidates": 1221,
+    "p13_live": 211,
+    "p13_roots": 5365010670994083680571408360947409261,
+    "p14_roots": 958293096518990851705873941043511054191,
+    "p14_fingerprint": "dcde5589f69efa91e2fc7b9ef95626dafe637cea40efc9a496b255a465be5a27",
+    "atlas": "effc0b55a7177cbe22b063da352a967eee99f74625dd45c541583994101d82a2",
+    "count_receipt": "inputs/p14/1106/receipts.txt",
+    "old_pin": null,
+    "coefficient_replay": "wave-39-complete",
+    "p13_projected_fingerprint": "2cf2daf1deac7311b6e12c5338153189d2bc80c9d8e02e751fba2de8bd0293c7",
+    "p14_components": {
+      "928_charts": 200,
+      "911_charts": 11,
+      "overlap": 0,
+      "count_928": "20*11^36",
+      "count_911": "11*11^36"
+    }
+  },
+  {
+    "index": 9,
+    "pr": 1106,
+    "head": "9123eb4f8bb58ca4c9a6c2b4046e269e48c29f5f",
+    "key": [
+      9,
+      9,
+      10,
+      8,
+      5
+    ],
+    "center": [
+      449,
+      240,
+      43,
+      8,
+      5
+    ],
+    "p13_fingerprint": "b7320083f08400c13247a4556eb6267a53d6b3f645d8cd5eacf9791cf08ae763",
+    "old_schema": "full-6-field",
+    "p13_all_candidates_fingerprint": "e10e76cd7c48133d4ecaf8631db46ad3e5fd0dc1bc1c22559ba87e7d582f6d57",
+    "p13_candidates": 1221,
+    "p13_live": 211,
+    "p13_roots": 5365010670994083680571408360947409261,
+    "p14_roots": 958293096518990851705873941043511054191,
+    "p14_fingerprint": "f34a0a9d10a47a313826726e54b2b206d5cea754dd94c8de841b4cf2ede481f6",
+    "atlas": "7491ce09ea2bffc221a5d7818b882a896309afb5e59bdcf65c917664c45c5cbf",
+    "count_receipt": "inputs/p14/1106/receipts.txt",
+    "old_pin": null,
+    "coefficient_replay": "prior-mixed-controls-and-frozen-receipts"
+  },
+  {
+    "index": 10,
+    "pr": 1106,
+    "head": "9123eb4f8bb58ca4c9a6c2b4046e269e48c29f5f",
+    "key": [
+      10,
+      8,
+      6,
+      5,
+      5
+    ],
+    "center": [
+      296,
+      162,
+      28,
+      5,
+      5
+    ],
+    "p13_fingerprint": "0f2b05f46200dbf07b0068ef8486167f310fff6926067a7bc594408a3ad0d163",
+    "old_schema": "full-6-field",
+    "p13_all_candidates_fingerprint": "1a55208b45cae608b77eb158d0ae6591dce90e0fcf782e4ff4c1ccb41288de7c",
+    "p13_candidates": 1221,
+    "p13_live": 211,
+    "p13_roots": 5365010670994083680571408360947409261,
+    "p14_roots": 958293096518990851705873941043511054191,
+    "p14_fingerprint": "7f23384ff5b7f9bf893fa71cc07d9696df91e70c2842f8741f739b0b9fe18596",
+    "atlas": "ecb926f097fd80d37712c4fe68669331a2d5acbd72536ed4263a512e73936139",
+    "count_receipt": "inputs/p14/1106/receipts.txt",
+    "old_pin": null,
+    "coefficient_replay": "prior-mixed-controls-and-frozen-receipts"
+  }
+]
