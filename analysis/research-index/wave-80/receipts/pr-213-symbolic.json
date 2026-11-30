@@ -1,0 +1,20 @@
+{
+  "id": "pr-213-symbolic",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent.py"
+  ],
+  "cwd": "sources/pr-213",
+  "wall_seconds": 0.490071,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-213-symbolic.stdout",
+    "sha256": "4072fc7bcbd882a1323200a67d694fcace2ef31e0dd6cb904fdf681c9e697ba6"
+  },
+  "stderr": {
+    "path": "receipts/pr-213-symbolic.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

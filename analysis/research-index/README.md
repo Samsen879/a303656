@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Verify the protected +25 divisor class and three-variable single-alignment rank obstruction.
+
 Independently verify the complete common-T real sign theorem and the actual signed-sector negative cross.
 
 Independently reconcile the signed-divisor energy and the full stated T²-aligned native 5-adic exclusion.

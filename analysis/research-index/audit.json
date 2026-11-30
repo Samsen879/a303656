@@ -4675,6 +4675,27 @@
           "kind": "signed cross with conditional-mean energy"
         }
       ]
+    },
+    {
+      "wave": 80,
+      "manifest": "wave-80/manifest.json",
+      "source_map": "wave-80/source-map.json",
+      "verified": [
+        "#1354: all 47 negative gates plus e73 exact valuation one, true non-Pell coordinate control only.",
+        "#1346: three independent variables are essential; all aligned-pair positions verified, exact repeated-label target 52."
+      ],
+      "release_side_followups": [
+        {
+          "from": 1354,
+          "to": 213,
+          "kind": "protected Pell family and full negative gate preservation"
+        },
+        {
+          "from": 1346,
+          "to": 1339,
+          "kind": "closes the low-linear exactly one-aligned-pair formal branch"
+        }
+      ]
     }
   ]
 }
