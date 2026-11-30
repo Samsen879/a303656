@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Verify four native Fano rows and close the odd-local proof audit
+
 Independently verify the native primitive Gaussian direction and joint deep sieve; record read-only legacy errata
 
 Verify the genus-16 Picard descent and finite Gaussian orientation controls
