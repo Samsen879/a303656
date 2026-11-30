@@ -1,0 +1,18 @@
+{
+  "id": "pr-1604",
+  "argv": [
+    "node",
+    "sources/1604/verify.js"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.288331,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1604.stdout",
+    "sha256": "ba65311bba6380a5639f5601536f7c01ca1be1165a84c27c3091691d3b196586"
+  },
+  "stderr": {
+    "path": "receipts/pr-1604.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

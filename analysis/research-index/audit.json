@@ -5705,6 +5705,29 @@
           "kind": "independent-coefficient-local-control"
         }
       ]
+    },
+    {
+      "wave": 126,
+      "manifest": "wave-126/manifest.json",
+      "source_map": "wave-126/source-map.json",
+      "verified": [
+        1600,
+        1604,
+        1603,
+        1605
+      ],
+      "release_side_followups": [
+        {
+          "from": 1600,
+          "to": 1604,
+          "kind": "compressed-proxy-to-real-gaussian-cross-moment"
+        },
+        {
+          "from": 1603,
+          "to": 1605,
+          "kind": "exact-field-short-relation-tests"
+        }
+      ]
     }
   ]
 }

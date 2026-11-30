@@ -1,0 +1,46 @@
+{
+  "wave": 126,
+  "priority": [367,356,693,"765–774"],
+  "results": {
+    "1600": {
+      "head":"66937315f98e40a73a6535236c5469b240a17d1d",
+      "proof_dependencies":[1598,376],
+      "relative_Haar_tail":"5 L 80^z z! / z^(k+1), arbitrary finite coprime panel at fixed old address",
+      "within_bit_weighted_orthogonality":true,
+      "actual_window_proxy_moments":true,
+      "degree_1_2_3_energy_floor_1e12":[787334541,9686709,31358]
+    },
+    "1604": {
+      "head":"675b77bae90224be0d657e891b9163661e3f73b7",
+      "proof_dependencies":[1600],
+      "actual_cross_moment":true,
+      "exact_area_factor":"X/(q N)",
+      "finite_period_cancellation":"d times 1/d",
+      "retained_growth_condition":"2b+(k+2)a<1",
+      "native_targets":76,
+      "native_labels":69,
+      "cross_scale":51010462800000,
+      "cross_numerators":[682460930946816000,688973155085966400,691150248277286400,691150248277286400],
+      "remaining":"same-slice actual raw-square, low-proxy and uncovered-coordinate combination"
+    },
+    "1603": {
+      "head":"e61f8702f691b0d826e75c6011cd8ca7b242ea0d",
+      "proof_dependencies":[1594],
+      "fixed_witness_sharp_degree":18,
+      "literal_degree16_relation_plane":"two degree-eight ordinary relations, three canonical lifts rejected"
+    },
+    "1605": {
+      "head":"025c9b48560295c0cd1501b5f07c319dd18ae5bf",
+      "proof_dependencies":[1603],
+      "scope":"individual unit input square roots over squarefree-at-two field; nonunits out of scope",
+      "literal_control":{"local_branches":4,"precision_bits":1113,"global_roots":0},
+      "literal_rank7_C":"UNKNOWN"
+    }
+  },
+  "retained_best_effective":{
+    "pr":1592,"threshold":"2^(2^1280)",
+    "caps_ppm_even_odd_overall":["225.004953862798","226.889986320740","224.205091256709"]
+  },
+  "retained_asymptotic":1529,
+  "git_ancestry_audited":false
+}

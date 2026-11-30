@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+**Wave 126.** Verified #1600 within-bit panel-uniform interaction bound and #1604 actual Gaussian mixed comparison with physical endpoints, exact normalization and divisor cancellation. Verified #1603 fixed-witness degree compression and #1605 finite-precision exact square reconstruction. No new physical zero cap from proxy; literal C not decided.
+
 **Wave 125.** Independently verified #1596 joint four-prime odd-slice inverse/floor constants and its symbolic stopping replay, #1598 finite complete-CRT relative-L² barrier and actual bit projection, plus #1594 degree-16 dyadic parity branch. #1592 retains the strongest effective threshold. No new pointwise or resolved rank-7 claim.
 
 **Wave 124.** Independently verified #1592's same actual-window bounds at the substantially smaller yet astronomical threshold X≥2^(2^1280), with weighted joint recurrence, conductor tail and both real endpoints preserved. Control has 76 label occurrences and 75 distinct values. Replayed all 1,246 original Fano halves in #1593 and verified no shared inert prime. No pointwise conclusion, second witness, or changed asymptotic cap.
