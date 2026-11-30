@@ -2636,6 +2636,42 @@
           "fixed_replay_scripts_passed": 5
         }
       }
+    },
+    {
+      "wave": 5,
+      "manifest": "wave-05/manifest.json",
+      "source_map": "wave-05/source-map.json",
+      "verified": {
+        "838": {
+          "light_script_rerun": true,
+          "finite_exclusions": 85
+        },
+        "839": {
+          "raw_controls_rerun": 3,
+          "scope": "two blocks on one index14 j9 chart"
+        },
+        "837/842": {
+          "light_scripts_rerun": 3,
+          "deep_target_count_upper": 1,
+          "normalized_inverse": "unevaluated"
+        },
+        "840/841/843/844": {
+          "light_scripts_rerun": 4
+        }
+      },
+      "release_side_followups": {
+        "845": {
+          "scope": "one specified index14 j9 chart",
+          "coefficient_blocks_replayed": 21,
+          "p17_roots": "10*11^41"
+        },
+        "846": {
+          "scope": "full fixed index14 twist one x0=1",
+          "parents": 11,
+          "keys": 14641,
+          "p13_roots": "79198287717158088250345610728452496802693"
+        }
+      }
     }
   ]
 }

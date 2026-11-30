@@ -1,0 +1,14 @@
+{
+  "name": "838",
+  "argv": [
+    "timeout",
+    "45s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "sources/838/check.py"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 0.675
+}

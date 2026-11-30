@@ -1,0 +1,14 @@
+{
+  "name": "837",
+  "argv": [
+    "timeout",
+    "45s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "sources/837/replay.py"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 0.125
+}
