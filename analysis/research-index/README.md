@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Independently audit Rank-7 signed-root field and common Fano positive-size displacement exclusion.
+
 Independently audit corrected coupled H91 gap and scoped event-local first-moment refund.
 
 Independently audit sign-compatible normalized H91 real norm descent, protected h=181 strip, and the scoped sparse 12-conductor proxy comparison.

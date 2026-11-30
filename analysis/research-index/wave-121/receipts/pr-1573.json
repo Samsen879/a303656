@@ -1,0 +1,20 @@
+{
+  "id": "pr-1573",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1573-verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.119673,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1573.stdout",
+    "sha256": "4c21331c1213b6430ac7493ef48d15a680f709ea8778f494a3a35c167fdf109a"
+  },
+  "stderr": {
+    "path": "receipts/pr-1573.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

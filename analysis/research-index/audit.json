@@ -5602,6 +5602,27 @@
           "kind": "localizes comparison to true zero-event certificate"
         }
       ]
+    },
+    {
+      "wave": 121,
+      "manifest": "wave-121/manifest.json",
+      "source_map": "wave-121/source-map.json",
+      "verified": [
+        "#1573: Gal signed root field C2^27⋊S27, independent cyclotomic Gaussian information; literal C weighted Frobenius parity nonzero, status UNKNOWN.",
+        "#1576: at every actual 89 CRT representatives a single shared set of ≥U/2^21 D values fails all six early rows; no second norm."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1573",
+          "to": "#1545",
+          "kind": "extends literal root transport to full field and information proof"
+        },
+        {
+          "from": "#1576",
+          "to": "#1567",
+          "kind": "uses exact native displacement square criterion"
+        }
+      ]
     }
   ]
 }
