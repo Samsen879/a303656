@@ -1,0 +1,63 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline_pr": 787,
+  "baseline_head": "a52b72e2e64023539e5f7c788cc85a093015cc7a",
+  "source_map": "source-map.json",
+  "light_runs": "receipts/light-runs.json",
+  "coverage": {
+    "pr": 893,
+    "scope": {"p":11,"index":14,"j":9,"twist":1,"x0":1,"labels":[1740,1722,1688,1362],"alpha":[1,47,9,0]},
+    "p12_candidate_keys": 1331,
+    "p12_active_keys": 121,
+    "p12_root_count": "5622214860437469324446965128278436001",
+    "p12_ledger_sha256": "d3ae1b9b31104c8c0352d89cfc3ebb03333825e4914f8187ad9533fd9cd92cc2",
+    "named_first_key": [8,10,3,0,5],
+    "p13_nonempty_charts_at_named_key": 211,
+    "p13_root_count": "231*11^33",
+    "p13_root_count_excluding_s0": "230*11^33",
+    "p13_dense_ledger_sha256": "2cf2daf1deac7311b6e12c5338153189d2bc80c9d8e02e751fba2de8bd0293c7",
+    "p13_sparse_ledger_sha256": "a3b9e4c0b86a10d17bd00eab1a69ad85239daa98fe54fb7923bcdd843bb5be9d",
+    "other_active_keys_outside_p13_census": 120,
+    "old_closed_chart": {"s":0,"pr":880,"first_extinction_precision":20},
+    "new_chart": {
+      "s":1, "origin":[4,1,0,0,0,0,0,0,0], "center":[41,32,3,0,5],
+      "ancestor":{"z7":[0,2,0,0,0],"w8":[0,0],"w9":[29,3,0,0,0,0],"q10":[3,0,0,0],"q11":[44,0,4,0,0,0,0]},
+      "p13_fingerprint": "8f1395c58b6703dc5a82c5271ea54a15b4d16d1b8cfbe71b143b27883131e194",
+      "p14_root_count": "11^36",
+      "p15_root_count": "21*11^37",
+      "p15_surviving_blocks": 21,
+      "p15_intersection": [4,10],
+      "p15_coefficient_sha256": "a11be14648db1ffe5142e97102b6f7a44673d7f1dd53a16f48f08abafea861c4",
+      "p15_field_pairs_sha256": "c807768c0ecb2655fbbc13b6aae94d66e83bf40bdece6dd287ea8ea71bd2a79f",
+      "p15_raw_ranks": {"positive":[27,27],"negative":[27,28]}
+    },
+    "dense_evidence":"parent independently completed both exact batches and raw controls; pinned released receipts read back locally",
+    "local_scope":"p12 digest and p15 field digest rebuilt from formulas, raw controls and ranks rerun; no dense replay",
+    "open":["s=1 at 11^16 and higher","completion of the other charts","the other 120 active keys at p13","gauge-wide extinction"]
+  },
+  "complementary_branches": {
+    "pr":888,"scope":"ordinary H<n<=2H, |k|>g^3/(1000*T^2)",
+    "r104_forbidden_kT_over_g_squared":[-14213,-13201],
+    "positive_s_transition":"sgn(k)=sgn(V-V0); |V-V0|>g^2/(20000*r*T)",
+    "elementary_depth_ceiling":"m<3C/8, combined with #886",
+    "prior_stronger_ceiling_pr":837,
+    "prior_stronger_integer_depth_cap":"7372321460575019494959"
+  },
+  "literal_residual": {
+    "prs":[889,891,892],"scope":"exact literal W0 at b=0 of #878",
+    "eliminants_checked":4160,
+    "mod_p_gap": "min_(1<=j<=64) ||jE||_d>=65; d>=4225; ord_p(epsilon^E)>64",
+    "full_prime_power_order_gt": "10^112",
+    "full_prime_power_size_gt": "3*10^112/4",
+    "multiplicity":"v_p(W0)=r_p+v_p(E-kappa_p); full order d*p^max(0,v_p(E-kappa_p))",
+    "control_primes_already_removed":[73,1319,4909],
+    "open":"no new factor, no splitting determination, no two-square decision"
+  },
+  "boolean_model": {
+    "pr":890,"reference_prefactor":"C_sh/16",
+    "actual_upper_integrand_loss":"8*alpha*rho/(rho-mu)^2",
+    "signed_model":"equal fixed-modulus weights; o(1) difference with only p,r replaced by local unit density",
+    "open":"simultaneous true p,r prime-pair residual and its sign"
+  },
+  "record":{"pr":367,"window_limsup":"224885250841757/10^18","fixed_mod216_slice_limsup":"227577731963248/10^18"}
+}

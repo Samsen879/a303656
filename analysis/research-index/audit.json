@@ -2800,6 +2800,32 @@
         886,
         887
       ]
+    },
+    {
+      "wave": 10,
+      "manifest": "wave-10/manifest.json",
+      "source_map": "wave-10/source-map.json",
+      "verified": {
+        "890": {
+          "scope": "fixed-mod density signed model only; actual paired prime error open"
+        },
+        "893": {
+          "p12_active_keys": 121,
+          "p13_charts_one_key": 211,
+          "p15_one_distinct_chart": "21*11^37",
+          "all_parent_charts_decided": false
+        },
+        "888-893": {
+          "portable_light_controls": 6,
+          "fixed_git_blobs": 28
+        }
+      },
+      "release_side_followups": [
+        894,
+        895,
+        896,
+        897
+      ]
     }
   ]
 }

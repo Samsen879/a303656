@@ -1,0 +1,80 @@
+{
+  "888": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/888/check.py"
+    ],
+    "wall_seconds": 0.0427,
+    "exit_code": 0,
+    "stdout_sha256": "855713a5dd670023184848031e9fbd2f158a5b4657efb13bdf1f01575204fd10",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "889": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/889/check.py"
+    ],
+    "wall_seconds": 14.9986,
+    "exit_code": 0,
+    "stdout_sha256": "7b0140e913cf4a152bfc0d1a34040586248fe8180a2e8fe60fa1ba4819f66d96",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "890": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/890/check.py"
+    ],
+    "wall_seconds": 0.4383,
+    "exit_code": 0,
+    "stdout_sha256": "221bcf54130638bc000292cd5b08f650f75b47fa64c9033b08a24e933ca71579",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "891": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/891/check.py"
+    ],
+    "wall_seconds": 0.0102,
+    "exit_code": 0,
+    "stdout_sha256": "347af06cb51191f567e7133a335badf09e0897c4e23aea52a10b4972c5a7f31a",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "892": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/892/check.py"
+    ],
+    "wall_seconds": 0.0284,
+    "exit_code": 0,
+    "stdout_sha256": "43915a5d448f8bad089e90fc4b2cf209a95a98593476ebb1e5bfd944990c553c",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "893": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/893/verify_raw.py"
+    ],
+    "wall_seconds": 0.1789,
+    "exit_code": 0,
+    "stdout_sha256": "c3ac6a937ed3cbdac9311a398b3ce8d11e2cf392a57282212bf3bbe2842f4a36",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

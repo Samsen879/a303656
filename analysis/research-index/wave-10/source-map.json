@@ -1,0 +1,492 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline": {
+    "pr": 787,
+    "head": "a52b72e2e64023539e5f7c788cc85a093015cc7a",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "blob": "6f5c3e152a8e43d133eb304da94e2b9831d8d3fb",
+    "file": "sources/787/FOLLOWUP.md"
+  },
+  "prs": {
+    "787": {
+      "number": 787,
+      "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+      "head_sha": "a52b72e2e64023539e5f7c788cc85a093015cc7a",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/research-index/FOLLOWUP.md"
+      ]
+    },
+    "837": {
+      "number": 837,
+      "title": "Exclude the top 1,186,591 pole depths in the original ordinary-height chart",
+      "head_sha": "d9307ce316052242be3760703aed2b23323404e1",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/marked-triple-effective-maximal-pole-depth-exclusion/README.md"
+      ]
+    },
+    "880": {
+      "number": 880,
+      "title": "Close the fixed index14 j9 source chart at 11^20",
+      "head_sha": "3cd98bb4cc34bd398eca08dc7a2bb2c45fae8fca",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/index14_j9_p20_fixed_chart_extinction/README.md"
+      ]
+    },
+    "888": {
+      "number": 888,
+      "title": "Split the complementary ordinary pole chart into quantitative sign branches",
+      "head_sha": "a6598e1ea7423d9ca8635788180f9a57d489174b",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/marked_triple_large_k_native_sign_branches/README.md",
+        "analysis/marked_triple_large_k_native_sign_branches/check.py"
+      ]
+    },
+    "889": {
+      "number": 889,
+      "title": "Certify a literal Pell exponent-order gap for every prime of the protected residual",
+      "head_sha": "0cf57daad66cd3ca4cefc3d98b1ef9c2213a04bd",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/pell250_literal_residual_pell_order_gap/README.md",
+        "analysis/pell250_literal_residual_pell_order_gap/check.py"
+      ]
+    },
+    "890": {
+      "number": 890,
+      "title": "Audit aggregate actual prime-pair weights and separate their signed local model",
+      "head_sha": "8af57b3906a25a30cb146d427bd3b9b5e20cd43c",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/boolean_native_prime_pair_aggregate_local_limit/README.md",
+        "analysis/boolean_native_prime_pair_aggregate_local_limit/check.py"
+      ]
+    },
+    "891": {
+      "number": 891,
+      "title": "Force a literal residual prime power with Pell order exceeding 10^112",
+      "head_sha": "3677b2a679c52357f8646ee5897eb9a058755a6e",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/pell250_literal_prime_power_order_mass/README.md",
+        "analysis/pell250_literal_prime_power_order_mass/check.py"
+      ]
+    },
+    "892": {
+      "number": 892,
+      "title": "Express literal Pell factor multiplicities by a branch-specific p-adic logarithm distance",
+      "head_sha": "bbcb52627a245fa386b1a59b2a0978486e60a7a2",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/pell250_literal_padic_depth_distance/README.md",
+        "analysis/pell250_literal_padic_depth_distance/check.py"
+      ]
+    },
+    "893": {
+      "number": 893,
+      "title": "Census the j9 first-key coverage and advance a distinct source chart",
+      "head_sha": "27a293fbf6c93156a04ee8bd463256dd2e6d6041",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/index14_j9_first_key_census_and_new_chart/README.md",
+        "analysis/index14_j9_first_key_census_and_new_chart/cover12.py",
+        "analysis/index14_j9_first_key_census_and_new_chart/next_chart.py",
+        "analysis/index14_j9_first_key_census_and_new_chart/replay-output.txt",
+        "analysis/index14_j9_first_key_census_and_new_chart/verify_raw.py"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "pr": 787,
+      "head": "a52b72e2e64023539e5f7c788cc85a093015cc7a",
+      "path": "analysis/research-index/FOLLOWUP.md",
+      "blob": "6f5c3e152a8e43d133eb304da94e2b9831d8d3fb",
+      "file": "sources/787/FOLLOWUP.md"
+    },
+    {
+      "pr": 837,
+      "head": "d9307ce316052242be3760703aed2b23323404e1",
+      "path": "analysis/marked-triple-effective-maximal-pole-depth-exclusion/README.md",
+      "blob": "b624e93db3b13a3eecb4899e6e668f4d285df34f",
+      "file": "sources/837/README.md"
+    },
+    {
+      "pr": 880,
+      "head": "3cd98bb4cc34bd398eca08dc7a2bb2c45fae8fca",
+      "path": "analysis/index14_j9_p20_fixed_chart_extinction/README.md",
+      "blob": "905b9844575a4773415baeada41bb0cedc2f6d71",
+      "file": "sources/880/README.md"
+    },
+    {
+      "pr": 888,
+      "head": "a6598e1ea7423d9ca8635788180f9a57d489174b",
+      "path": "analysis/marked_triple_large_k_native_sign_branches/README.md",
+      "blob": "a5ddb7fdd180fae223948bceba0ee44da188263b",
+      "file": "sources/888/README.md"
+    },
+    {
+      "pr": 888,
+      "head": "a6598e1ea7423d9ca8635788180f9a57d489174b",
+      "path": "analysis/marked_triple_large_k_native_sign_branches/check.py",
+      "blob": "1d6307d981a6fc19c76dbaf292336e7848cea4db",
+      "file": "sources/888/check.py"
+    },
+    {
+      "pr": 889,
+      "head": "0cf57daad66cd3ca4cefc3d98b1ef9c2213a04bd",
+      "path": "analysis/pell250_literal_residual_pell_order_gap/README.md",
+      "blob": "708f1be747663f5adc2b15b6b0cd2e307c0768a5",
+      "file": "sources/889/README.md"
+    },
+    {
+      "pr": 889,
+      "head": "0cf57daad66cd3ca4cefc3d98b1ef9c2213a04bd",
+      "path": "analysis/pell250_literal_residual_pell_order_gap/check.py",
+      "blob": "d654e0e22aad211e98467d48be8246041fa8a660",
+      "file": "sources/889/check.py"
+    },
+    {
+      "pr": 890,
+      "head": "8af57b3906a25a30cb146d427bd3b9b5e20cd43c",
+      "path": "analysis/boolean_native_prime_pair_aggregate_local_limit/README.md",
+      "blob": "a97a22bdaedadedf0f86e40c1a4c678d9dd05477",
+      "file": "sources/890/README.md"
+    },
+    {
+      "pr": 890,
+      "head": "8af57b3906a25a30cb146d427bd3b9b5e20cd43c",
+      "path": "analysis/boolean_native_prime_pair_aggregate_local_limit/check.py",
+      "blob": "b89d6cf87b52f7ba4dec98e1f4c987566cd6910f",
+      "file": "sources/890/check.py"
+    },
+    {
+      "pr": 891,
+      "head": "3677b2a679c52357f8646ee5897eb9a058755a6e",
+      "path": "analysis/pell250_literal_prime_power_order_mass/README.md",
+      "blob": "4fc8c8cd5bf358a5279130b1c7b8978a186997e5",
+      "file": "sources/891/README.md"
+    },
+    {
+      "pr": 891,
+      "head": "3677b2a679c52357f8646ee5897eb9a058755a6e",
+      "path": "analysis/pell250_literal_prime_power_order_mass/check.py",
+      "blob": "34c4c057674c0dbf7cf5f238b39126e8a4b14cb9",
+      "file": "sources/891/check.py"
+    },
+    {
+      "pr": 892,
+      "head": "bbcb52627a245fa386b1a59b2a0978486e60a7a2",
+      "path": "analysis/pell250_literal_padic_depth_distance/README.md",
+      "blob": "23bd90fd3f1dea45e9feebd1343abbd32162b5f0",
+      "file": "sources/892/README.md"
+    },
+    {
+      "pr": 892,
+      "head": "bbcb52627a245fa386b1a59b2a0978486e60a7a2",
+      "path": "analysis/pell250_literal_padic_depth_distance/check.py",
+      "blob": "a16621aca7b331aa5b111d42d01615d46cc09014",
+      "file": "sources/892/check.py"
+    },
+    {
+      "pr": 893,
+      "head": "27a293fbf6c93156a04ee8bd463256dd2e6d6041",
+      "path": "analysis/index14_j9_first_key_census_and_new_chart/README.md",
+      "blob": "bec7187e1456329570686cf02c16f207fbd77959",
+      "file": "sources/893/README.md"
+    },
+    {
+      "pr": 893,
+      "head": "27a293fbf6c93156a04ee8bd463256dd2e6d6041",
+      "path": "analysis/index14_j9_first_key_census_and_new_chart/cover12.py",
+      "blob": "b9385347053bd7b554d0861c18e8d6a57bf53b60",
+      "file": "sources/893/cover12.py"
+    },
+    {
+      "pr": 893,
+      "head": "27a293fbf6c93156a04ee8bd463256dd2e6d6041",
+      "path": "analysis/index14_j9_first_key_census_and_new_chart/next_chart.py",
+      "blob": "9269fb9a3f7ea1662bdaf6b2ccde1d3bc88ad729",
+      "file": "sources/893/next_chart.py"
+    },
+    {
+      "pr": 893,
+      "head": "27a293fbf6c93156a04ee8bd463256dd2e6d6041",
+      "path": "analysis/index14_j9_first_key_census_and_new_chart/replay-output.txt",
+      "blob": "b2bc72b32caf61cb1ff3c9f941883ed07e8871d2",
+      "file": "sources/893/replay-output.txt"
+    },
+    {
+      "pr": 893,
+      "head": "27a293fbf6c93156a04ee8bd463256dd2e6d6041",
+      "path": "analysis/index14_j9_first_key_census_and_new_chart/verify_raw.py",
+      "blob": "1792ef65c279c1aa8065be3208411845c88dc0e4",
+      "file": "sources/893/verify_raw.py"
+    }
+  ],
+  "upstream": [
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+      "file": "sources/367/README.md"
+    },
+    {
+      "pr": 553,
+      "head": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+      "path": "analysis/native-boolean-pair-sieve-pi-gap/README.md",
+      "blob": "079cabbcc4ced68809462225839fc6199dcd8245",
+      "file": "sources/553/README.md"
+    },
+    {
+      "pr": 771,
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+      "blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5",
+      "file": "sources/771/README.md"
+    },
+    {
+      "pr": 823,
+      "head": "7896126c753d181471896daba44da1cdc436b488",
+      "path": "analysis/index14-j9-p15-two-surviving-lines/replay9_p15.py",
+      "blob": "5e620d2e8cdeb65596b9f794338a175eef16c35f",
+      "file": "sources/823/replay9_p15.py"
+    },
+    {
+      "pr": 839,
+      "head": "dd794f641d1804f32b78d16e15cf6cea6e12ca3d",
+      "path": "analysis/index14_j9_p17_two_blocks/README.md",
+      "blob": "ad3ec2f84112ea4b41e70bedad710ca537c09a27",
+      "file": "sources/839/README.md"
+    },
+    {
+      "pr": 878,
+      "head": "7b3b8f0af4850465b6cb435eadffae7f569bbd39",
+      "path": "analysis/pell250_plus2_coprime_donor_blocks/README.md",
+      "blob": "7e53c7d9afe964114885f255c3380eba477441b9",
+      "file": "sources/878/README.md"
+    },
+    {
+      "pr": 884,
+      "head": "18df69dfc089bf3535a684e001f7c2a5b77ca33d",
+      "path": "analysis/pell250_oriented_residual_reciprocity/README.md",
+      "blob": "42c2f11f5163a6880e427b66bcab309415e1e9bd",
+      "file": "sources/884/README.md"
+    },
+    {
+      "pr": 885,
+      "head": "35f5067a5d2c1aa53231d096d0fac411ceb226ff",
+      "path": "analysis/boolean_native_two_prime_tail_dispersion_boundary/README.md",
+      "blob": "c57fcbd748db1da1efb70a51c386661c05038a1d",
+      "file": "sources/885/README.md"
+    },
+    {
+      "pr": 886,
+      "head": "277e43b863b60df3eebdab0b19518c2f58b54fa9",
+      "path": "analysis/marked_triple_all_depth_small_k_contraction/README.md",
+      "blob": "406e5ed5da4f232f4cf97fdb8c1edc9d249ff5c1",
+      "file": "sources/886/README.md"
+    },
+    {
+      "pr": 887,
+      "head": "b167fc0adfb2dd63f6d31d0e65bcbc1cad18b6ab",
+      "path": "analysis/pell250_literal_residual_chebotarev_compatibility/README.md",
+      "blob": "bd082cfa2071b8736fb3b64c1b4afa3e3f69af2a",
+      "file": "sources/887/README.md"
+    }
+  ],
+  "stack": [
+    {
+      "pr": 205,
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/replay.py",
+      "git_blob": "4c57415427658f58be4efb616a771a3ba3ca55af",
+      "stack_file": "base205/replay.py"
+    },
+    {
+      "pr": 205,
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/final_cpp_canonical.json",
+      "git_blob": "bdabf88c71afebf15d5d1afe687163e7bb321a13",
+      "stack_file": "base205/frozen/final_cpp_canonical.json"
+    },
+    {
+      "pr": 205,
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/ramified.py",
+      "git_blob": "02c01b7acf71a29916fcf21407b3e48e46b1e25f",
+      "stack_file": "base205/frozen/ramified.py"
+    },
+    {
+      "pr": 701,
+      "head": "a940765311fdfbbdb1c9a964adacaa606fe69c95",
+      "path": "analysis/native-index12-14-sixth-rank-zero/rankzero_sixth.py",
+      "git_blob": "657adb3ce7cd789a41e1f42b08ad89c96b9cb801",
+      "stack_file": "rankzero_sixth.py"
+    },
+    {
+      "pr": 708,
+      "head": "3ec642672a9e187bcb4cf02bdd6abe3e30ee2245",
+      "path": "analysis/native-index12-14-seventh-rank-zero/rankzero_seventh.py",
+      "git_blob": "0aafc5845abb28b6088d0bae6bc26bb5a16c791e",
+      "stack_file": "rankzero_seventh.py"
+    },
+    {
+      "pr": 713,
+      "head": "266a948510c6a4ceed9a45a10cbbc10a40ac19d0",
+      "path": "analysis/native-index12-14-complete-eighth-lift/eighth.py",
+      "git_blob": "3f076f4bb9233be561e00101e32ef5b16414c8cf",
+      "stack_file": "eighth.py"
+    },
+    {
+      "pr": 717,
+      "head": "42f826956de6e4aaadccab7a69e16a527c1620cc",
+      "path": "analysis/native-index12-14-complete-ninth-lift/ninth.py",
+      "git_blob": "cad0f7681d242d16d6462a3d718e4a0172cf1a2a",
+      "stack_file": "ninth.py"
+    },
+    {
+      "pr": 723,
+      "head": "3b95ae00fb253016599eaced144a800a3818eba5",
+      "path": "analysis/native-index12-14-complete-tenth-lift/tenth.py",
+      "git_blob": "44436e1ebefe5b3e21df1ada378b01460c21a0de",
+      "stack_file": "tenth.py"
+    },
+    {
+      "pr": 730,
+      "head": "a45030e9105e5ba7a7ff1c7994b24d74ec065d5b",
+      "path": "analysis/native-index12-14-complete-eleventh-lift/eleventh.py",
+      "git_blob": "7f70b12f673a6f34a173f20d387adfe1ea67b904",
+      "stack_file": "eleventh.py"
+    },
+    {
+      "pr": 749,
+      "head": "b71615711242782f4b987dc31dbf36b6bd45b9be",
+      "path": "analysis/r12-native-index12-14-twelfth-lifts/twelfth.py",
+      "git_blob": "7f8f5747cb270c6bcbd64f706010236744e6b2cb",
+      "stack_file": "twelfth.py"
+    },
+    {
+      "pr": 771,
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/fourteenth.py",
+      "stack_file": "fourteenth.py",
+      "git_blob": "6280e4daa91fff48fbbc2ad431ccbf89c4eeaa42"
+    },
+    {
+      "pr": 756,
+      "head": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+      "path": "analysis/r12-native-index12-thirteenth-lifts/thirteenth.py",
+      "stack_file": "thirteenth.py",
+      "git_blob": "73f075b2d6a5a4140fd57f5d546f30cd480e8240"
+    }
+  ],
+  "edges": [
+    {
+      "source": 771,
+      "target": 893,
+      "role": "fixed arithmetic stack"
+    },
+    {
+      "source": 823,
+      "target": 893,
+      "role": "fixed p15 source for chart extension"
+    },
+    {
+      "source": 839,
+      "target": 893,
+      "role": "old chart ancestry within the congruence system"
+    },
+    {
+      "source": 880,
+      "target": 893,
+      "role": "extinction comparison for s=0 only"
+    },
+    {
+      "source": 886,
+      "target": 888,
+      "role": "small-k portion of elementary depth bound"
+    },
+    {
+      "source": 837,
+      "target": 888,
+      "role": "stronger prior numerical ceiling"
+    },
+    {
+      "source": 878,
+      "target": 889,
+      "role": "literal donor residual"
+    },
+    {
+      "source": 884,
+      "target": 889,
+      "role": "literal oriented character context"
+    },
+    {
+      "source": 887,
+      "target": 889,
+      "role": "all-split local model; comparison"
+    },
+    {
+      "source": 889,
+      "target": 891,
+      "role": "eliminants for full prime powers"
+    },
+    {
+      "source": 891,
+      "target": 892,
+      "role": "order-mass threshold interpreted by p-adic distance"
+    },
+    {
+      "source": 553,
+      "target": 890,
+      "role": "original window, shared phase and normalization"
+    },
+    {
+      "source": 885,
+      "target": 890,
+      "role": "actual two-prime correction and joint parametrization"
+    }
+  ],
+  "edge_scope": "Proof inputs and scope comparisons, not Git ancestry."
+}
