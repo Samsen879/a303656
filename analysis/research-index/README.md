@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+**Wave 58** independently verifies the exact p19 extinction of the eleven fixed K5(7) physical corner balls (#1223, #1225), including five isolated row 29 negatives, and the fixed nonconformal native square-integrality obstruction (#1220). The entire chart and genuine integer main claims remain open.
+
 - [Wave 57](wave-57/README.md)：[#1215](https://github.com/Samsen879/a303656/pull/1215) 双递推、独立分段筛均完整验证 ≤10⁸ 的 1,440,469 个合格素数，唯一异常 643 是固定保护子进程的单位。任何全覆盖有限面板需要更大的真正永久奇锁，孤立 +10 未判定。[#1213](https://github.com/Samsen879/a303656/pull/1213) / [#1219](https://github.com/Samsen879/a303656/pull/1219) 独立复核 11 角球在 p17/p18 的 5·11³⁹、5·11⁴¹ 根及精度差异，不含整个键；发布端已验证的 [#1225](https://github.com/Samsen879/a303656/pull/1225) 共同 p19 灭绝仍待专线。
 
 - [Wave 56](wave-56/README.md)：[#1208](https://github.com/Samsen879/a303656/pull/1208) 独立复验 11 个互斥角球、252 节点与 33 个原式对照；角球根数不等于整体键。[#1207](https://github.com/Samsen879/a303656/pull/1207) 独立重新生成 19D，复核同字节的 16D 与两层系数预算；有界标量可通过混合分母的 5-进平方门，但不能替代完整三行或整数目标。#1185 的实际整数纪录不变。
