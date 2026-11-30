@@ -1,0 +1,68 @@
+{
+  "wave": 57,
+  "index_head": "45a855ef09b72cdb969c3d2d0f8dea0b21dc4593",
+  "pell": {
+    "pr": 1215,
+    "head": "8eb36d32ed988e4a38c834e01dda0c671d5a122c",
+    "title": "Exclude any protected +10 finite cover using primes through 100 million",
+    "body": "Independent quadratic ring and Lucas computations agree for 1,440,469 eligible primes; 643 is the sole Wieferich hit and is a protected unit row. No norm or infinite-panel claim."
+  },
+  "p17": {
+    "pr": 1213,
+    "head": "91c24091277d674a44ab28b799fff374c71d3dde",
+    "title": "Rank-one p17 lift gate across eleven native K5(7) corner balls",
+    "body": "Exact normal form, four surviving physical balls and p^6 sharpness; original 33-row controls. No entire key count."
+  },
+  "p18_previous": {
+    "pr": 1216,
+    "head": "b35cc15c491b9cb0e0c505fbd7d94dbe7e4e121b",
+    "title": "Classify p18 lifts of simple and double corner roots in two native balls",
+    "body": "Three fixed old branches each have the stated p18 count; next-digit distinction and ambient precision sharpness checked with all original 33 equations. No whole-key or unseen-ball claim."
+  },
+  "p18": {
+    "pr": 1219,
+    "head": "ef150f8a750c543f58219d5e3edb0001ff101ab7",
+    "title": "Complete p18 lifts in all eleven fixed K5(7) corner balls",
+    "body": "The last two double roots share the same tangent gate and leave one ball count each. With earlier branches, exact aggregate 5·11^41 in the named balls; full key remains uncounted."
+  },
+  "pell_scope": {
+    "progression": "k=20487+27532j",
+    "bound_inclusive": 100000000,
+    "eligible_primes": 1440469,
+    "sole_hit": 643,
+    "sole_hit_unit_residue": 317,
+    "fully_replayed": true,
+    "independent_full_sieve": true,
+    "larger_strict_gate_found": false
+  },
+  "corner_scope": {
+    "physical_balls": 11,
+    "p17_active_balls": [
+      0,
+      3,
+      5,
+      9
+    ],
+    "p17_total": "5*11^39",
+    "p18_total": "5*11^41",
+    "simple_min_v_precision": 7,
+    "double_min_v_precision_after_p17_branch": 5,
+    "p17_min_v_precision": 6,
+    "whole_key": false
+  },
+  "priority_preserved": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ]
+}

@@ -4218,6 +4218,40 @@
         1219,
         1220
       ]
+    },
+    {
+      "wave": 57,
+      "manifest": "wave-57/manifest.json",
+      "source_map": "wave-57/source-map.json",
+      "verified": {
+        "1213": {
+          "scope": "11 physical balls, not entire key",
+          "roots": "5*11^39",
+          "necessary_tail_v_precision": 6
+        },
+        "1215": {
+          "scope": "same k=20487+27532j protected Pell18 progression only",
+          "prime_limit_inclusive": 100000000,
+          "eligible_primes": 1440469,
+          "sole_wieferich": 643,
+          "residue_t_plus_10": 317,
+          "strict_odd_lock_found": false
+        },
+        "1219": {
+          "scope": "same 11 physical balls",
+          "roots": "5*11^41",
+          "required_tail_v_precision_simple": 7,
+          "required_tail_v_precision_double": 5
+        }
+      },
+      "release_side_followups": [
+        1221,
+        1222,
+        1223,
+        1224,
+        1225,
+        1226
+      ]
     }
   ]
 }

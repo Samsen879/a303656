@@ -1,0 +1,19 @@
+{
+  "id": "1215-independent",
+  "argv": [
+    "timeout",
+    "300s",
+    "panel-independent"
+  ],
+  "cwd": ".",
+  "wall_seconds": 1.128409,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1215-independent.stdout",
+    "sha256": "9147f4e9b4c07aa9df52396f4bd17bfcd455e33f89474fb386a364fbe044fb88"
+  },
+  "stderr": {
+    "path": "receipts/1215-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
