@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Independently verify the explicit actual-window X0 proof for 71 and 179, including mixing, clipping, and finite transfer.
+
 Independently audit all explicit analytic constants in the actual Gaussian shifted correlation and raw second-moment upper error subsequently published as #1548.
 
 Independent proof and literal replay of Fano signed-rank sharpness, native 49 valuations and globally effective fixed 457 phase exclusion.

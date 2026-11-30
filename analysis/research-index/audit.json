@@ -5488,6 +5488,31 @@
           "kind": "supplies raw-moment entrance condition"
         }
       ]
+    },
+    {
+      "wave": 116,
+      "manifest": "wave-116/manifest.json",
+      "source_map": "wave-116/source-map.json",
+      "verified": [
+        "For every real X≥X0=2^K, actual exception percentages in fixed classes 71 and 179 are both <226.891950647694 ppm. This does not certify pointwise representability or a finite full-window bound; #1529 asymptotic caps unchanged."
+      ],
+      "release_side_followups": [
+        {
+          "from": "wave-116",
+          "to": "#1548",
+          "kind": "uses explicit actual Gaussian input"
+        },
+        {
+          "from": "wave-116",
+          "to": "#1534",
+          "kind": "makes finite-window stop test unconditional"
+        },
+        {
+          "from": "wave-116",
+          "to": "#1529",
+          "kind": "transfers certified worst class envelope"
+        }
+      ]
     }
   ]
 }

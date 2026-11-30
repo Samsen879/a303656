@@ -1,0 +1,62 @@
+[
+  {
+    "id": "independent",
+    "argv": [
+      "python3",
+      "-I",
+      "-B",
+      "independent.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 0.138713,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/independent.stdout",
+      "sha256": "6467f46affd9833fe5301c947ec49de31b6f0f8758e05fedb1eeed7312e7b3ef"
+    },
+    "stderr": {
+      "path": "receipts/independent.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "manuscript",
+    "argv": [
+      "python3",
+      "-I",
+      "-B",
+      "sources/combined_replay.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 0.115062,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/manuscript.stdout",
+      "sha256": "7cbb8d7342228430b84eb000c21a541fcf539ef7b0cfc92da531f39cd7e8ae02"
+    },
+    "stderr": {
+      "path": "receipts/manuscript.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pr-1534",
+    "argv": [
+      "python3",
+      "-I",
+      "-B",
+      "sources/pr-1534/verify.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 0.043669,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pr-1534.stdout",
+      "sha256": "e1b66d23c4a13e082d908d3b2bd00d6d12be2472358215970cf5b9b403ceeb2c"
+    },
+    "stderr": {
+      "path": "receipts/pr-1534.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+]
