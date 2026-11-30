@@ -1,0 +1,24 @@
+{
+  "previous": "followup-dependencies-55.json",
+  "edges": [
+    {
+      "from": 1208,
+      "to": 1213,
+      "type": "mathematical_premise",
+      "scope": "11 physical corner balls and pinned source jet"
+    },
+    {
+      "from": 1207,
+      "to": 1220,
+      "type": "mathematical_premise",
+      "scope": "16D split independent scalar basis for square quotient implication"
+    },
+    {
+      "from": 1216,
+      "to": 1219,
+      "type": "mathematical_premise",
+      "scope": "completes specified physical balls, not entire key"
+    }
+  ],
+  "not_git_ancestry": true
+}

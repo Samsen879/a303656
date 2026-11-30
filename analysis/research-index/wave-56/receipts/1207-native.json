@@ -1,0 +1,23 @@
+{
+  "id": "1207-native",
+  "argv": [
+    "timeout",
+    "540s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "sources/1207/native_checks.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 52.160039,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1207-native.stdout",
+    "sha256": "a7ed0482bd36345e2bd80d0af0811ab619283b95d16bd34eddd821df0d7b838e"
+  },
+  "stderr": {
+    "path": "receipts/1207-native.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

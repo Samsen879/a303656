@@ -1,0 +1,23 @@
+{
+  "id": "1207-basis16-check",
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "sources/1207/verify.py",
+    "16",
+    "receipts/basis16-from-wave55.stdout"
+  ],
+  "cwd": ".",
+  "wall_seconds": 2.604252,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1207-basis16-check.stdout",
+    "sha256": "c1617298c338fd83145fceb0e405041bd638c6425b1456e3872e3b074a8eb3de"
+  },
+  "stderr": {
+    "path": "receipts/1207-basis16-check.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "1207-independent-bases",
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "basis-check.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 1.331452,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1207-independent-bases.stdout",
+    "sha256": "ff22b3fdec77bb7de496ae44fb9b41d0dada2b2f22cc931c12a7e55046a1e547"
+  },
+  "stderr": {
+    "path": "receipts/1207-independent-bases.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

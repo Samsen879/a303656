@@ -1,0 +1,25 @@
+{
+  "id": "1207-compile19",
+  "argv": [
+    "g++",
+    "-O2",
+    "-std=c++17",
+    "-DDIM=19",
+    "sources/1207/gen.cpp",
+    "-lgmpxx",
+    "-lgmp",
+    "-o",
+    "gen19"
+  ],
+  "cwd": ".",
+  "wall_seconds": 1.603942,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1207-compile19.stdout",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "receipts/1207-compile19.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

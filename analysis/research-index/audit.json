@@ -4187,6 +4187,37 @@
         1209,
         1210
       ]
+    },
+    {
+      "wave": 56,
+      "manifest": "wave-56/manifest.json",
+      "source_map": "wave-56/source-map.json",
+      "verified": {
+        "1207": {
+          "scope": "scalar feasibility not three norm lines",
+          "independent_regenerate_dimension": 19,
+          "carried_bit_identical_dimension": 16,
+          "both_exact_inverse": true
+        },
+        "1208": {
+          "scope": "11 disjoint literal K5(7) corner balls only",
+          "newton_nodes": 252,
+          "independent_raw_controls": 33,
+          "per_ball_p15": "11^34",
+          "per_ball_p16": "11^37"
+        }
+      },
+      "release_side_followups": [
+        1212,
+        1213,
+        1214,
+        1215,
+        1216,
+        1217,
+        1218,
+        1219,
+        1220
+      ]
     }
   ]
 }

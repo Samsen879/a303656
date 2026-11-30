@@ -1,0 +1,23 @@
+{
+  "id": "1207-basis19-check",
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "sources/1207/verify.py",
+    "19",
+    "receipts/1207-basis19.stdout"
+  ],
+  "cwd": ".",
+  "wall_seconds": 1.387642,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1207-basis19-check.stdout",
+    "sha256": "99ceea710e10a63cc639eadaf648897a114e6438e69884497883d5e40d977c85"
+  },
+  "stderr": {
+    "path": "receipts/1207-basis19-check.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
