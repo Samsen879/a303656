@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Independently verified #1471 exact finite H91 exclusion union 119394004187 on 0<=k<10^12 using frozen p<=65,000 panel, with S4 6,797,767 on both signed and positive-cover branches, exact maximum multiplicity eight at k=648098657296, and eight direct odd-valuation prime witnesses. No growing-window or all-prime result. #1464 global eta bound remains separate.
+
 Independently verified native Gaussian tool chain #1458, #1461, #1467: exact scaling, determinant v_131=v_151=2 on original scale, both targets' direction and defect minima, optimal denominator formula and 933-bit necessary defect with explicit enormous remaining height gap. Both early native norms undecided. The #1464 actual global caps are unchanged.
 
 Independent exact #1464 four-marker full reprojection: 156 improved rows covering 146 distinct literal addresses, 159 of 216 slices decrease, worst 35/143, verified caps 224.883760290295 ppm overall and 227.576254883171 ppm on each fixed mod-216 slice. No finite threshold. #1465 independently checked local five-marker inequalities and adjacent-hit identity only.

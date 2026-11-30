@@ -5231,6 +5231,28 @@
           "kind": "optimal-denominator-conditional-on-both-norms"
         }
       ]
+    },
+    {
+      "wave": 105,
+      "manifest": "wave-105/manifest.json",
+      "source_map": "wave-105/source-map.json",
+      "verified": [
+        1471,
+        1463,
+        1466
+      ],
+      "release_side_followups": [
+        {
+          "from": 1471,
+          "to": 1466,
+          "kind": "exact-positive-cover-correction-of-third-moment"
+        },
+        {
+          "from": 1471,
+          "to": 1463,
+          "kind": "preserves-finite-panel-and-actual-orders"
+        }
+      ]
     }
   ]
 }

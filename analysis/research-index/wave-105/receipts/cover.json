@@ -1,0 +1,21 @@
+{
+  "id": "cover",
+  "argv": [
+    "python3",
+    "-u",
+    "-I",
+    "-B",
+    "cover.py"
+  ],
+  "cwd": "stack",
+  "wall_seconds": 24.472143,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/cover.stdout",
+    "sha256": "33a36711b70a3dc59bfa96cd18549a673a80a591d51c28c3f60926559e458027"
+  },
+  "stderr": {
+    "path": "receipts/cover.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

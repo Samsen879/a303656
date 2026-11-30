@@ -1,0 +1,82 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1471,
+      "head": "cc6181ade68fb9237674a7408a985adf3510f2aa",
+      "path": "analysis/h91-exact-finite-panel-union-cover/README.md",
+      "git_blob": "1ac6138ea566ed7cd85f0e4a2dead114ac3240b1",
+      "local": "sources/pr-1471/README.md"
+    },
+    {
+      "pr": 1471,
+      "head": "cc6181ade68fb9237674a7408a985adf3510f2aa",
+      "path": "analysis/h91-exact-finite-panel-union-cover/cover.py",
+      "git_blob": "d5eddd8872e5f90a00572186fc0536ace7ae0605",
+      "local": "sources/pr-1471/cover.py"
+    },
+    {
+      "pr": 1471,
+      "head": "cc6181ade68fb9237674a7408a985adf3510f2aa",
+      "path": "analysis/h91-exact-finite-panel-union-cover/fourth.py",
+      "git_blob": "e02126651fce1b2b24420372606bba504ca37e4b",
+      "local": "sources/pr-1471/fourth.py"
+    },
+    {
+      "pr": 1463,
+      "head": "4de20d15c9c4c9dfbfbff4ab8b3d969a84da50e3",
+      "path": "analysis/h91-split-nonsplit-weighted-window/README.md",
+      "git_blob": "80146cb2d2acf55223217f6f355de8593d3397ae",
+      "local": "sources/pr-1463/README.md"
+    },
+    {
+      "pr": 1463,
+      "head": "4de20d15c9c4c9dfbfbff4ab8b3d969a84da50e3",
+      "path": "analysis/h91-split-nonsplit-weighted-window/moments.py",
+      "git_blob": "f774988cc5a28665f14f0de0219fbafce5b7c055",
+      "local": "sources/pr-1463/moments.py"
+    },
+    {
+      "pr": 1463,
+      "head": "4de20d15c9c4c9dfbfbff4ab8b3d969a84da50e3",
+      "path": "analysis/h91-split-nonsplit-weighted-window/verify.py",
+      "git_blob": "1cad41edae4b2979db315e3f6d4788664dba2cc7",
+      "local": "sources/pr-1463/verify.py"
+    },
+    {
+      "pr": 1466,
+      "head": "9959032c076ba07d869c5467e8a0f8cfc20c8b8c",
+      "path": "analysis/h91-component-third-moment-exclusion-window/README.md",
+      "git_blob": "b4b2ff36cabfacdf3e66d1724376334048c857f1",
+      "local": "sources/pr-1466/README.md"
+    },
+    {
+      "pr": 1466,
+      "head": "9959032c076ba07d869c5467e8a0f8cfc20c8b8c",
+      "path": "analysis/h91-component-third-moment-exclusion-window/components.py",
+      "git_blob": "42d17196a44280f7d54b098509021c83f443d080",
+      "local": "sources/pr-1466/components.py"
+    },
+    {
+      "pr": 1466,
+      "head": "9959032c076ba07d869c5467e8a0f8cfc20c8b8c",
+      "path": "analysis/h91-component-third-moment-exclusion-window/replay_log.txt",
+      "git_blob": "496217a58972c4e33c8a38e548ddabc383a766b6",
+      "local": "sources/pr-1466/replay_log.txt"
+    },
+    {
+      "pr": 1400,
+      "head": "97e535952ed09c24a4bb191fce80ea26f3c8bb20",
+      "path": "analysis/h91-pell250-square-direction-plane/verify.py",
+      "git_blob": "1cad41edae4b2979db315e3f6d4788664dba2cc7",
+      "local": "sources/pr-1400/verify.py"
+    },
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "local": "sources/pr-213/verify_nine.py"
+    }
+  ]
+}
