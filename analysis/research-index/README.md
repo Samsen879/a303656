@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+**Wave 62** independently checks the 38→40 joint Pell gate chain (#1244, #1247), the fixed-level Frobenius selected infinite bridges (#1246), and the local genus-one rotation claim (#1248). #1249's full negative panel and #1252's seven positives are tracked as subsequent, not independently verified by this wave.
+
 **Wave 61** independently checks #1238's actual 33 Pell negative rows and 17 original assignment exclusions, #1239's unbounded reader treewidth with peelable cyclotomic chains, and #1243's crossed-chain error and rank-two control. No full-panel or new integer density claim.
 
 **Wave 60** independently checks #1237's exact four-row stopping core (capacity 4/7), #1236's four joint integer Pell gates, #1233's 23 ordinary physical balls, and the restricted algebraic branches #1234–#1235. The integer density leader and original priority-chain scopes do not change.

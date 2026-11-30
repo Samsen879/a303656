@@ -1,0 +1,159 @@
+{
+  "index_anchor": "c1deb094c9f81835d7c53449b6edb0790d1d85f1",
+  "pr_heads": {
+    "213": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+    "367": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+    "1238": "2d68c40254f8ef809f2a524f742b5204527db109",
+    "1243": "d7a64e621292069cc73e7f5e248059626cbb3fe7",
+    "1244": "6b9541efcc699c855c2f48e9cf6cab0ef02da6b0",
+    "1245": "4cb0e47bc549a6bd3e7f9204bc273ffcaddd6f09",
+    "1246": "3bb63b646df559520ad2567b4c12e3265e19bc16",
+    "1247": "7d79b0167fb0c7fc268997ecd444ec1d51b05f56",
+    "1248": "d1df6a9bd1347a92f94061de1eb218337c8ca474"
+  },
+  "dependencies": [
+    {
+      "from": 1238,
+      "to": 1244,
+      "kind": "mathematical_and_fixed_audit_input",
+      "role": "33 prior gates and common integer progression"
+    },
+    {
+      "from": 213,
+      "to": 1244,
+      "kind": "fixed_input",
+      "role": "47 frozen row definitions and original assignments"
+    },
+    {
+      "from": 1244,
+      "to": 1247,
+      "kind": "mathematical_and_fixed_executable_input",
+      "role": "38 gates on parent progression; embedded parent has same blob"
+    },
+    {
+      "from": 1243,
+      "to": 1246,
+      "kind": "mathematical",
+      "role": "pure chain and 379 bridge fiber loss"
+    },
+    {
+      "from": 367,
+      "to": 1246,
+      "kind": "mathematical",
+      "role": "original seed axis periods and true read form"
+    },
+    {
+      "from": 1245,
+      "to": 1248,
+      "kind": "mathematical",
+      "role": "fixed real-leading native rational rotation identities"
+    }
+  ],
+  "git_compare": [
+    {
+      "base_pr": 1238,
+      "head_pr": 1244,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1244,
+      "head_pr": 1247,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1243,
+      "head_pr": 1246,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1245,
+      "head_pr": 1248,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "claims": {
+    "1244": {
+      "status": "frozen and independently replayed 38-gate actual integer progression",
+      "count": 38,
+      "total": 47,
+      "large_four_class_values": 60,
+      "small_cycle_gates": 23,
+      "candidate_subpool_optimum": "5/7 for fixed candidate subpool only"
+    },
+    "1246": {
+      "status": "independent theoretical audit and full original plus independent finite controls",
+      "proof": "qualitative Chebotarev in each fixed independently twisted Kummer extension",
+      "union_bound": "5/6",
+      "survival_every_seed_live_fiber": "1/6",
+      "bridge_tail": "7^-N/42",
+      "native_bridge_primes": [
+        2647,
+        2278207,
+        5834431
+      ],
+      "rank2_minor_det": -1,
+      "full_panel_transfer": false
+    },
+    "1247": {
+      "status": "frozen child and identical frozen parent replay; independent full 40-gate checks",
+      "count": 40,
+      "total": 47,
+      "all_four_classes_residue_count": 68,
+      "small_gates": 23,
+      "additional": [
+        {
+          "c": 1,
+          "e": 40,
+          "p": 263,
+          "residue": 64961
+        },
+        {
+          "c": 2,
+          "e": 85,
+          "p": 67,
+          "residue": 268
+        }
+      ],
+      "open_offsets_2t": [
+        17,
+        25,
+        29,
+        45,
+        61,
+        65,
+        89
+      ],
+      "full_H91": false
+    },
+    "1248": {
+      "status": "local scope proof reviewed, frozen local controls and independent residue checks",
+      "everywhere_locally_soluble": true,
+      "global_rational_point_known": false,
+      "native_integer_completion_known": false
+    }
+  },
+  "priority_evidence_scope": "Inherited unchanged for #367, #356, #693 and #765–774.",
+  "best": {
+    "historical_367": {
+      "overall_numerator": 224885250841757,
+      "every_mod216_slice_numerator": 227577731963248
+    },
+    "inherited_1185": {
+      "overall_numerator": 224883775765992,
+      "every_mod216_slice_numerator": 227576280560369
+    },
+    "denominator": "1000000000000000000"
+  }
+}
