@@ -1,0 +1,26 @@
+{
+  "id": "charts-016",
+  "argv": [
+    "timeout",
+    "450",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "verify.py",
+    "0",
+    "1",
+    "6"
+  ],
+  "cwd": "sources/1312/a303656-k57-merged-audit",
+  "wall_seconds": 331.911614,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/charts-016.stdout",
+    "sha256": "0bb9e0b49106cab5b5d0f9d5f399d24a55448a8e6ffc54ecb8693f955c6908a2"
+  },
+  "stderr": {
+    "path": "receipts/charts-016.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

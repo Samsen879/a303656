@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Verify the true conditional-mean martingale and exact finite physical atlas.
+
 Audit real fixed-modulus lower-tail mass and the weighted shared-order CRT choice.
 
 Audit the actual two-family positive-proportion theorem and its bounded-second-moment soft weight.

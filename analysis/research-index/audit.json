@@ -4570,6 +4570,27 @@
           "kind": "finite-panel transfer only"
         }
       ]
+    },
+    {
+      "wave": 75,
+      "manifest": "wave-75/manifest.json",
+      "source_map": "wave-75/source-map.json",
+      "verified": [
+        "#1315: normalization and all-depth energy independently checked; actual covariance still missing.",
+        "#1312: exact designated 160,939 keys; 112 missing in seventh, 22+90; three merged charts directly replayed and all atlas classes inspected."
+      ],
+      "release_side_followups": [
+        {
+          "from": 1315,
+          "to": 1309,
+          "kind": "true fixed-cell conditional moments"
+        },
+        {
+          "from": 1312,
+          "to": 1293,
+          "kind": "closed ordinary and zero physical coverage in named chart set"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,24 @@
+{
+  "id": "atlas-1312",
+  "argv": [
+    "timeout",
+    "180",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "verify.py",
+    "--atlas-only"
+  ],
+  "cwd": "sources/1312/a303656-k57-merged-audit",
+  "wall_seconds": 52.581902,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/atlas-1312.stdout",
+    "sha256": "267fd4e80d073f9b20ecd15f4730fc4aab819bd932a1ae6cf4c4a950777f6d29"
+  },
+  "stderr": {
+    "path": "receipts/atlas-1312.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
