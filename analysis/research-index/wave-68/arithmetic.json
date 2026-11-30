@@ -1,0 +1,106 @@
+{
+  "1279": {
+    "old_retained_before_199": [
+      23,
+      43,
+      67,
+      79,
+      127,
+      131,
+      151
+    ],
+    "delayed_primes_at_199": [
+      47,
+      59,
+      83,
+      103,
+      107,
+      139,
+      163,
+      167,
+      179,
+      191
+    ],
+    "normalization_ratio_141": "9751/9900",
+    "normalization_ratio_0": "199/198",
+    "variance": "4067/98010000"
+  },
+  "1282": {
+    "row_caps": {
+      "17": [
+        [
+          103,
+          4
+        ],
+        [
+          239,
+          6
+        ],
+        [
+          307,
+          3
+        ],
+        [
+          443,
+          17
+        ]
+      ],
+      "19": [
+        [
+          191,
+          6
+        ],
+        [
+          419,
+          4
+        ]
+      ]
+    },
+    "core_periods": [
+      6435,
+      15015
+    ],
+    "full_periods": [
+      2078505,
+      4849845
+    ],
+    "mass_ratio_lower": "90909/104329",
+    "state_reduction": 104329
+  },
+  "1284": {
+    "mandatory_rows": 455,
+    "largest_mandatory_activation": 12187081,
+    "axis_and_product_bits": [
+      1631,
+      1637,
+      3268
+    ],
+    "axis_product_mod_1000000007": [
+      855253347,
+      925049200,
+      901612474
+    ]
+  },
+  "1285": {
+    "j_mod123": 33,
+    "A_mod123": 122,
+    "B_mod123": 52,
+    "W_mod123": 83,
+    "norm_lambda_coefficients": [
+      39,
+      6
+    ],
+    "absolute_norm_lambda": 45,
+    "norm_line_coefficients_ascending": [
+      83,
+      738,
+      1640
+    ],
+    "other_ellipse_control": {
+      "j": 11,
+      "d": 3,
+      "X": 3289,
+      "ell": -380
+    }
+  }
+}

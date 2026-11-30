@@ -1,0 +1,23 @@
+{
+  "id": "1282-original",
+  "argv": [
+    "timeout",
+    "90s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "verify.py"
+  ],
+  "cwd": "sources/1282",
+  "wall_seconds": 0.168272,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1282-original.stdout",
+    "sha256": "c42160c9fe36e1e0b736875317b27e1a7139ab741cc36f2d94b55d07efb0173a"
+  },
+  "stderr": {
+    "path": "receipts/1282-original.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

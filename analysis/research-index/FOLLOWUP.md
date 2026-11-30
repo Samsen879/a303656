@@ -1,5 +1,7 @@
 # 发布时增补
 
+**Wave 68** verifies the actual activation conditional martingale tail (#1279), generalized top-digit peeling (#1282), mandatory superpolynomial raw state space (#1284), and critical #1285 two-denominator controls. No Haar positivity or protected +8 witness.
+
 **Wave 67** independently verifies all 100M permitted bounded displacement exclusions (#1275) and the full second fixed p19 chart (#1278). The audit freezes the originally reviewed source; the live #1278 README manifest was corrected separately at a6997baae76a35315bbc12c009bf5a2119401bc4, with no mathematical source changes.
 
 **Wave 66** verifies the complete native 331/463 Haar block and conditional inverse moments (#1267/#1270), and the genuine non-Pell 1100-digit integer #1269, with +4/+9 and all 47 negatives. It does not realize these on the protected progression.
