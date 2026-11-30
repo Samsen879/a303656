@@ -93,10 +93,10 @@
  \qquad
  \frac{789828229}{6502908825M_X}-\frac{2131}{1190700}.
 \]
-该控制读取 75 个实际标签和两个真实端点。
+该控制读取 76 个实际标签出现（75 个不同值，保留 28 的两次出现）和两个真实端点。
 
 Run `python3 -I -B verify.py` with the bundled frozen Wave 113 table.
 
-Exact stopping arithmetic replayed. Independent audit of the analytic inequalities is pending.实际例外上界的渐近项和原猜想的解决程度均未改变。
+Exact stopping arithmetic replayed. Independent Wave 124 verified the analytic bounds and independently replayed the endpoint control. See the maintained audit index [#787](https://github.com/Samsen879/a303656/pull/787).实际例外上界的渐近项和原猜想的解决程度均未改变。
 
 Previous exact cap and setup: [#1589](https://github.com/Samsen879/a303656/pull/1589).
