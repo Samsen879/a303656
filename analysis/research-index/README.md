@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Verify the genus-16 Picard descent and finite Gaussian orientation controls
+
 Independently verify the scaled double norm and the fixed-center 7-adic depth bound
 
 **Wave 131.** Verified #1629's Euler-weighted smaller physical stopping threshold X≥2^(2^328), with strict 224.202377299180 ppm overall, 226.887315867680 worst odd and 225.002196400802 worst even. Independently verified #1632 actual entering-height variance 5432/7605 and retained label multiplicity. No pointwise or asymptotic change.
