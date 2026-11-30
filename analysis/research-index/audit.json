@@ -5728,6 +5728,28 @@
           "kind": "exact-field-short-relation-tests"
         }
       ]
+    },
+    {
+      "wave": 127,
+      "manifest": "wave-127/manifest.json",
+      "source_map": "wave-127/source-map.json",
+      "verified": [
+        1606,
+        1611,
+        1607
+      ],
+      "release_side_followups": [
+        {
+          "from": 1606,
+          "to": 1611,
+          "kind": "fixed-to-growing-protected-shift-sieve"
+        },
+        {
+          "from": 1592,
+          "to": 1607,
+          "kind": "same-method-explicit-stopping-refinement"
+        }
+      ]
     }
   ]
 }

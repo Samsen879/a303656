@@ -1,0 +1,37 @@
+{
+  "wave": 127,
+  "priority": [367,356,693,"765–774"],
+  "results": {
+    "1606": {
+      "head":"ffbead72da9317d2ebdb054982d0eea6259f4d26",
+      "protected_suborbit":"k=K+ell*T*j, j>=0, step order modulo m_star",
+      "reduced_gcd":203,
+      "local_square_residues":[1,1,5,7],
+      "primitive_gaussian":true,
+      "inherited_e73":true,
+      "fixed_center_bound":"10^102"
+    },
+    "1611": {
+      "head":"8da912004e3ccc7a095fe7be173df08cc91a3ff4",
+      "proof_dependencies":[1606,1436],
+      "step":331270909200,
+      "absolute_count":"Z^(29/192)/(8*10^60*B*C_star)",
+      "finite_unsieved_gcd_control":[29,87,29,29],
+      "uniform_center_leading":"500*b^2*xi^2",
+      "tenth_witness":"open"
+    },
+    "1607": {
+      "head":"a55201f05515869f21a0a708ccd73d79ce669c63",
+      "proof_dependencies":[1592,1600,1604],
+      "effective_threshold":"2^(2^1209)",
+      "caps_ppm_even_odd_overall":["225.004953862798","226.889986320740","224.205091256709"],
+      "frozen_slices":[71,179],
+      "mod7_zero_bit_omitted_energy":"1/567",
+      "mod7_full_omitted_energy":"29/11907",
+      "obstruction_scope":"specified uniform finite-window mean-square charging, complete coordinates elsewhere"
+    }
+  },
+  "retained_asymptotic":1529,
+  "literal_rank7_C":"UNKNOWN",
+  "git_ancestry_audited":false
+}

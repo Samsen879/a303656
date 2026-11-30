@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+**Wave 127.** Verified #1606 fixed shift and #1611 growing absolute count of actual protected primitive exclusions, with inherited e73 and exact uniform irrationality, no tenth witness. Verified #1607 sufficient actual-window threshold X≥2^(2^1209) at the same caps as #1592 and the native mod-7 bit obstruction (energy 1/567 in both named slices). #1616 tighter caps pending audit.
+
 **Wave 126.** Verified #1600 within-bit panel-uniform interaction bound and #1604 actual Gaussian mixed comparison with physical endpoints, exact normalization and divisor cancellation. Verified #1603 fixed-witness degree compression and #1605 finite-precision exact square reconstruction. No new physical zero cap from proxy; literal C not decided.
 
 **Wave 125.** Independently verified #1596 joint four-prime odd-slice inverse/floor constants and its symbolic stopping replay, #1598 finite complete-CRT relative-L² barrier and actual bit projection, plus #1594 degree-16 dyadic parity branch. #1592 retains the strongest effective threshold. No new pointwise or resolved rank-7 claim.
