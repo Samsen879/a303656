@@ -1,0 +1,120 @@
+{
+  "985": {
+    "argv": [
+      "node",
+      "sources/985/replay.mjs"
+    ],
+    "wall_seconds": 0.092348,
+    "exit_code": 0,
+    "stdout_file": "receipts/985.stdout",
+    "stdout_sha256": "c6180bd00bfc6b1ceae0629137be95968d14c00b466628b0175a425327f64f12",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "987": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/987/replay.py"
+    ],
+    "wall_seconds": 0.02327,
+    "exit_code": 0,
+    "stdout_file": "receipts/987.stdout",
+    "stdout_sha256": "c64acebb4cfd72e5068f6bf4fc4a8103840701988f173f42cb15995fbe90ee02",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "988": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/988/replay.py"
+    ],
+    "wall_seconds": 0.026938,
+    "exit_code": 0,
+    "stdout_file": "receipts/988.stdout",
+    "stdout_sha256": "5143d66447120991b6370cdc90260b367c75ce2aa89acfb96af05517accddf60",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "989": {
+    "argv": [
+      "node",
+      "sources/989/replay.mjs"
+    ],
+    "wall_seconds": 0.100574,
+    "exit_code": 0,
+    "stdout_file": "receipts/989.stdout",
+    "stdout_sha256": "e451bf816a7aa7d75c52dc92a018fcaf54cf88ab5e8d3fb6affd16162e454ff3",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "990": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/990/replay.py"
+    ],
+    "wall_seconds": 0.02585,
+    "exit_code": 0,
+    "stdout_file": "receipts/990.stdout",
+    "stdout_sha256": "d278490fe048320e0393e22b652713a643f404c8d783ab583147867c5e884de4",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "991": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/991/replay.py"
+    ],
+    "wall_seconds": 0.191634,
+    "exit_code": 0,
+    "stdout_file": "receipts/991.stdout",
+    "stdout_sha256": "3066730ab53aca6d5e24bda5cce3cbdc7cf8bb781d37a8235047d0ef0b5afe2a",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "992": {
+    "argv": [
+      "node",
+      "sources/992/replay.mjs"
+    ],
+    "wall_seconds": 0.088216,
+    "exit_code": 0,
+    "stdout_file": "receipts/992.stdout",
+    "stdout_sha256": "c3c6783f4651551931252fce1f61ac12c235348c645e6ef59da0e62f7a5dce53",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "993": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/993/raw_k92_p14.py",
+      "sources/993/k92_14.out"
+    ],
+    "wall_seconds": 0.238114,
+    "exit_code": 0,
+    "stdout_file": "receipts/993.stdout",
+    "stdout_sha256": "c9858d783a8ac57d6ebcfb24f1bf3e8b2e3c3ca0a3ac89e45d8e0b2bdb5bf07e",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "994": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/994/replay.py"
+    ],
+    "wall_seconds": 0.021069,
+    "exit_code": 0,
+    "stdout_file": "receipts/994.stdout",
+    "stdout_sha256": "84f77511711f25e3a71a1ba92ed0eee2cd19a1f907970f1837f84cb0cd8bf469",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

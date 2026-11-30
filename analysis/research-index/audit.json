@@ -3188,6 +3188,36 @@
         988,
         989
       ]
+    },
+    {
+      "wave": 21,
+      "manifest": "wave-21/manifest.json",
+      "source_map": "wave-21/source-map.json",
+      "verified": {
+        "345": {
+          "scope": "real q8_ninth phase alpha=0; not whole generator",
+          "pinned_inputs": 18,
+          "blocks": 121,
+          "physical_planes": 22,
+          "p9_roots": "2*11^32",
+          "pending_alphas": "1-10",
+          "reuse_and_interruption_controls": true
+        },
+        "993": {
+          "K9_2_p14_count": "231*11^38",
+          "raw_controls": 4
+        },
+        "985/987-994": {
+          "fixed_git_blobs": 51,
+          "independent_controls": 9
+        }
+      },
+      "release_side_followups": [
+        995,
+        996,
+        997,
+        998
+      ]
     }
   ]
 }
