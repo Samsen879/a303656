@@ -3334,6 +3334,32 @@
         1018,
         1019
       ]
+    },
+    {
+      "wave": 26,
+      "manifest": "wave-26/manifest.json",
+      "source_map": "wave-26/source-map.json",
+      "verified": {
+        "367": {
+          "overall_upper_numerator": 224885250841757,
+          "fixed_mod216_upper_numerator": 227577731963248,
+          "common_denominator": "1000000000000000000",
+          "worst_residues": [
+            23,
+            131
+          ],
+          "slices": 216,
+          "scope": "exact independent cell formulas and directed rounding; analytic zero-event transfer uses pinned predecessors"
+        },
+        "1018": {
+          "scope": "literal positive and clipped controls; no transfer to the full #367 weight"
+        }
+      },
+      "release_side_followups": [
+        1024,
+        1029,
+        1032
+      ]
     }
   ]
 }

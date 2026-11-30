@@ -1,0 +1,138 @@
+{
+  "wave": 26,
+  "anchor": "e0028c8bf9f635f677295666339786a913ad25a1",
+  "denominator": 1000000000000000000,
+  "bounds_1e18": [
+    [
+      224919250630854,
+      227614963118998,
+      [
+        23,
+        131
+      ]
+    ],
+    [
+      224885250841748,
+      227577731963238,
+      [
+        23,
+        131
+      ]
+    ],
+    [
+      224885250841757,
+      227577731963248,
+      [
+        23,
+        131
+      ]
+    ],
+    [
+      224885250845665,
+      227577731966424,
+      [
+        23,
+        131
+      ]
+    ]
+  ],
+  "tail_numerators_1e24": [
+    271772074279126736580,
+    759407019371064967,
+    291803558458345998
+  ],
+  "scope": {
+    "pr367": "proved limsup upper bounds, independently recomputed",
+    "pr1018": "local weighted switch and finite controls, unresolved signed small-g, no global bound",
+    "retained_priority": [
+      356,
+      693,
+      765,
+      766,
+      767,
+      768,
+      769,
+      770,
+      771,
+      772,
+      773,
+      774
+    ]
+  },
+  "receipts": {
+    "1018": "1018.json",
+    "238-inverse": "238-inverse.json",
+    "238-tail": "238-tail.json",
+    "326": "326.json",
+    "327": "327.json",
+    "367-original": "367-original.json",
+    "formula": "formula-run.json"
+  },
+  "sha256": {
+    "README.md": "4e33f232e800c8b6bcda9019d6f64cde997fc2d9e5b890d0bc4249d38349ef7e",
+    "check.py": "87b17e198f8373e2e50ed4e56180668e8f4766fae2ba73f0f6aaa07581281c54",
+    "formula_audit.py": "2189970769650196540e167e0f2a072d2d9422e5b124739de7d777b258d2ffe6",
+    "inverse_audit.py": "de7a787817183c8a519021cb964eb8fda09b4c3a2fa03782ceb9817a58cda2fd",
+    "proof.md": "e59d447873714551139d7395ba7f704990878b4c3b0c3d9c68e9575337aab9e4",
+    "receipts/1018.json": "9c72d660841a245ef4f456db0b6e95b1a4d21aec9f8e541bb5ed2f0cea6e0437",
+    "receipts/1018.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipts/1018.stdout": "fcc26bf4af0202caba85ec42b597429434cdb67c6f1bcb8eac773c2e5c5bfba5",
+    "receipts/238-inverse.json": "4638ab34d200ab542d2301c1aad53740734ae3831778575d4b7b8a4444a29bef",
+    "receipts/238-inverse.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipts/238-inverse.stdout": "19ee5311f6ba96c456d2d9748f424e369c7c45c36807ca010b6e500cb73a5933",
+    "receipts/238-tail.json": "c69b4401a9fdcb78ddb5a50b4c8a1c10f8db62b86dfe2606f9b6ba778e217a69",
+    "receipts/238-tail.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipts/238-tail.stdout": "c23077ab429c8003840f998b0b6a62f50021a665592e77cefa5571cb8ececd31",
+    "receipts/326.json": "b043cc2ab11d68ceb2df19c83e7754e1e9c164a0938d2bc46ace0ded8a16da73",
+    "receipts/326.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipts/326.stdout": "7eadd61b438507e0a58e1362cd31749bbadfbbbf3c6e4aa9359b781cbb859463",
+    "receipts/327.json": "8878cc4dfdc49f03c90b15b6036db0c7c92cfec75d36f0876d74f5dab6d29b2b",
+    "receipts/327.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipts/327.stdout": "a0b6d30ba6a88a164be7a16fe174ab883bc48e1d947b380886c4eae2625544ee",
+    "receipts/367-original.json": "b5bc6ff36dc193215d920b3e151bd1b3dc4900dcfb04f281b7140efc6291cae9",
+    "receipts/367-original.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipts/367-original.stdout": "59011f1c55521af651d8eac7b41baebfe0002d6bb3045be8ee455f0a727d9c71",
+    "receipts/formula-results.json": "979be2eb545bb823acc9677c65407d3d5137037b3b77f1d2ae565df549c74951",
+    "receipts/formula-run.json": "64ae16f8a629df768b3f32e83df84637179d546c0e139b5e0702bcf0ed1e35bc",
+    "receipts/formula.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipts/formula.stdout": "b11c0cb5b86c140947408fb90f16d2e00ab0afa97f1712b643cedbce7bb289dc",
+    "source-map.json": "4ef9face26254f3f290c5b9bb63c48de1749995733a326487435a0758e7a6f82",
+    "sources/1016/README.md": "6d2b79fe1580cd572273d6fe2de5d23dcd89468b423f01cc905f3c573ec774a8",
+    "sources/1018/README.md": "78c2a8987c6856f118dba090c619b73dbeb9292a62ed471e08b6c15b02f82a84",
+    "sources/1018/replay.js": "d0704c7910811e1d34de93a100eda8d7e656b99782524d468d84b12a7f358e48",
+    "sources/166/independent_extension35803_check.py": "b4027ed3ced64ea45084b1c8b685b8ea89ebf76eb382ff8c8d39cef40c5ba425",
+    "sources/166/refined17_robust_independent.py": "970f4eaa9420e89d23a34b590733d239afd7b02fbdaa0c05ce1fdb1c731c86a4",
+    "sources/166/sf35803_extension_certificate.json.gz": "3700141f7ecac7b7cc20e4e4f0a1e304e841a0b994e347ec8b8975cead04e540",
+    "sources/166/sf35803_rows.json.gz": "e15f502ab1335979a25f939ef2f7083418e8b72d54478dc83e3533a13dbd5a28",
+    "sources/197/README.md": "7b89e40dad43ddf9d35370307c19a3ce60f6599c3d4128a19cd57f1c836dba49",
+    "sources/208/README.md": "0c9629ed1b0a3309bf9749ea8a57863a321d0aab8df318de8efc38903d4b08d0",
+    "sources/212/README.md": "7940d3df91bf16f3a00adc4b848fe37ba224220c6db9967d8fc320b0f300f25c",
+    "sources/238/README.md": "6f93c4e25c4f668b90f05b42b8b29e84ff7cfd0a1e342f653790151f03c4243e",
+    "sources/238/verify_228.py": "47f2a91d0abd80aa1ce734429297ed1765511aaf0b72f8ca947de3bba2fc38c2",
+    "sources/326/README.md": "5d2cb2ca02b076cb9b286bbd49ef027dbca91db4b450372c5956a8f38b6e0899",
+    "sources/326/replay.py": "504e5ae7308a43d2bb0f2318b36a6794541b1ebfb06dff07d476b616227d5d84",
+    "sources/326/replay_log.txt": "7eadd61b438507e0a58e1362cd31749bbadfbbbf3c6e4aa9359b781cbb859463",
+    "sources/327/README.md": "edc6d933bf195c9fa2b0d4e1b4c1aae96b7c78ed4d6d3589bf75e88b93226542",
+    "sources/327/verify_fresh.py": "8ff1db946756a47b17d62f378fe92ad8e54b66adbd34ac6c7747912f96c438ae",
+    "sources/336/README.md": "190ed93649768c9f2ba140d3fbd8303f03b19eb1a8eff224fb2cdc716aa1e612",
+    "sources/336/replay.py": "84e062813869a54072e188ada36a790a76a4988cbf744388e8e66bd0c8f2a41c",
+    "sources/337/README.md": "c4a4be0c692995adb2eab97a728d9516aef87aa77fcf6e90ed193a3967cf6e1e",
+    "sources/340/README.md": "7bf3368374e349cec3bf7f1fb1ecb23f2da7af7090655597d355d60d8e44c1bf",
+    "sources/357/README.md": "45b143549263eb62bc57af5e31be81dea437101fb2db17b1f2f59c5913593296",
+    "sources/360/README.md": "71b1f5d0238b64891fd75a5d1f7f26560aa6aaa84fb20c929af1e91914af5740",
+    "sources/367/README.md": "b934e69b6ef9726b74a8800e10002c75ae3150983462bbaf9e7733ed3801e709",
+    "sources/367/replay.py": "ed24fce486e16634b514d7aae09830b81285b24501cab1c828f1a62e987948e1",
+    "sources/367/root.log": "59011f1c55521af651d8eac7b41baebfe0002d6bb3045be8ee455f0a727d9c71",
+    "sources/787/FOLLOWUP.md": "ce0e4982d2ee79d2a5784b5e9a5b3dc1c467ff9333fe137f507c68638694a06c",
+    "sources/787/initial-index.md": "0ed211819e91033a01cae9067ea1a82444623a9979e4ed60611228fbbc6035ee",
+    "sources/945/README.md": "bdc479094a1218ba7e7e3f0c5ab25ee14e07634c0bacd196c7a5d750f010624a",
+    "sources/948/README.md": "677633a7d2b390305b750364d27b3123a3e731d335c07802114557afc6b0a0a7"
+  },
+  "derived_rationals": {
+    "K5": "143856152817051738553648353907253704723/138725499833690191306379378967480468750",
+    "alpha": "145901779229172999/499999854098220770827001",
+    "beta": "271012667259755671613/999999708196441541654002",
+    "native_seed_ell": "5407686363684509/5796623360354400",
+    "native_seed_S0": "68541341/56700000"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "python3",
+    "-u",
+    "-B",
+    "formula_audit.py",
+    "--output",
+    "receipts/formula-results.json"
+  ],
+  "wall_seconds": 173.895707,
+  "exit_code": 0,
+  "stdout_sha256": "b11c0cb5b86c140947408fb90f16d2e00ab0afa97f1712b643cedbce7bb289dc",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  }
+}
