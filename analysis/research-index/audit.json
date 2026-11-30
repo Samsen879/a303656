@@ -3591,6 +3591,41 @@
         1091,
         1092
       ]
+    },
+    {
+      "wave": 36,
+      "manifest": "wave-36/manifest.json",
+      "source_map": "wave-36/source-map.json",
+      "verified": {
+        "1092": {
+          "full_charts": 211,
+          "p14_count": "31*11^36",
+          "multi_coordinate_ancestors": 3,
+          "raw_controls": 4,
+          "independent_carry_controls": 2
+        },
+        "1086-1089": {
+          "independent_addresses": 262144,
+          "shortlist": 2473,
+          "exact_modular_hits": 0,
+          "oriented_strips": 4
+        },
+        "1082-1090": {
+          "lattice_dimension": 10,
+          "modulus": "5^170000",
+          "scope": "full exact kernel generation independent, determinant and inverse certificate distinct"
+        }
+      },
+      "release_side_followups": [
+        1093,
+        1094,
+        1095,
+        1096,
+        1097,
+        1098,
+        1099,
+        1100
+      ]
     }
   ]
 }

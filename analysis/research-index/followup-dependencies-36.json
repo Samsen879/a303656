@@ -1,0 +1,36 @@
+{
+  "previous": "followup-dependencies-35.json",
+  "edges": [
+    {
+      "from": 1090,
+      "to": 1093,
+      "type": "mathematical_premise",
+      "scope": "ten-dimensional kernel with larger coefficient budget applied by valuation layers"
+    },
+    {
+      "from": 1093,
+      "to": 1099,
+      "type": "mathematical_premise",
+      "scope": "exact cubic pole exclusion needed to close all leading degrees, new independent 3d kernel supplements it"
+    },
+    {
+      "from": 1097,
+      "to": 1100,
+      "type": "mathematical_continuation",
+      "scope": "actual mod48 support expanded and mod96 finer cross, unrelated fixed modulus obstruction for same support"
+    },
+    {
+      "from": 1089,
+      "to": 1094,
+      "type": "mathematical_continuation",
+      "scope": "group orbit coverage limit and quotient norm relation tool"
+    },
+    {
+      "from": 1094,
+      "to": 1098,
+      "type": "mathematical_comparison",
+      "scope": "negative projective two-depth interface does not require prior pair of actual reps"
+    }
+  ],
+  "not_git_ancestry": true
+}
