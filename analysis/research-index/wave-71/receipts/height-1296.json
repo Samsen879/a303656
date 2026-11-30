@@ -1,0 +1,21 @@
+{
+  "id": "height-1296",
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "height.py"
+  ],
+  "cwd": "sources/1296",
+  "wall_seconds": 0.025615,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/height-1296.stdout",
+    "sha256": "189e9fd880806b0e11cd939a13df5d364f76a21c094ecbd244b6a17614292394"
+  },
+  "stderr": {
+    "path": "receipts/height-1296.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

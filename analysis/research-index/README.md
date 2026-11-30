@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Independently audit the fixed-even-slope true sparse family and the literal cross-norm height boundary.
+
 Independently replay #1293’s eleven zero addresses and the original parameter transport, and audit #1292’s factorial-overlap transfer.
 
 **Wave 69** verifies actual exact short-height Boolean bridge and strong coverage scope (#1288), long-remainder exact semiprime discrepancy and conditional mean (#1289), and the restricted irreducible anchor Y² obstruction (#1287). Finite-sieve lower-tail divergence remains open.

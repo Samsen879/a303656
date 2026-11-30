@@ -1,0 +1,115 @@
+{
+  "index_anchor": "2d03658e4f462cda3fdbba8c05e6d9614479d428",
+  "drafts": [
+    {
+      "pr": 1296,
+      "head": "07c7e42b7fe56f5788b6029ee39ebe65fc771967",
+      "branch": "research/r12-fixed-rank7-cross-norm-height",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    },
+    {
+      "pr": 1297,
+      "head": "e8a0b5e282eab10734150fcd89c3eb05edb7c0de",
+      "branch": "research/r12-integer-maynard24-sparse-boolean",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    }
+  ],
+  "dependencies": [
+    {
+      "from": 1178,
+      "to": 1296,
+      "kind": "fixed_executable_input",
+      "head": "be9f280ca12a218554c8fdfa7d69ccb66cf95207",
+      "inputs": [
+        {
+          "path": "analysis/rank7-prime-real-disc-2370/M_ecpp.json",
+          "sha": "21eaff36335d88d0d709f96446ddb49261f3ef19",
+          "head": "be9f280ca12a218554c8fdfa7d69ccb66cf95207",
+          "identical": true,
+          "url": "https://github.com/Samsen879/a303656/blob/be9f280ca12a218554c8fdfa7d69ccb66cf95207/analysis/rank7-prime-real-disc-2370/M_ecpp.json"
+        },
+        {
+          "path": "analysis/rank7-prime-real-disc-2370/replay.py",
+          "sha": "fe1a1b52dce77ee9c4f768943b1dddc61057f6e6",
+          "head": "be9f280ca12a218554c8fdfa7d69ccb66cf95207",
+          "identical": true,
+          "url": "https://github.com/Samsen879/a303656/blob/be9f280ca12a218554c8fdfa7d69ccb66cf95207/analysis/rank7-prime-real-disc-2370/replay.py"
+        }
+      ]
+    },
+    {
+      "from": "Maynard arXiv:1910.13384 §§6–7",
+      "to": 1297,
+      "kind": "mathematical_reference",
+      "scope": "odd slope 1 weight construction with full inert root count; rebuild prime progression for even slope 24"
+    },
+    {
+      "from": "Ford–Maynard–Tao arXiv:1511.04468 Lemma 2.1 and Sedunova arXiv:1705.06660 Proposition 1",
+      "to": 1297,
+      "kind": "mathematical_reference",
+      "scope": "common exceptional-prime choice and maximal large-conductor Vaughan estimate"
+    },
+    {
+      "from": "Lemmermeyer arXiv:1309.1071 Theorem 1",
+      "to": 1296,
+      "kind": "mathematical_reference",
+      "scope": "ordinary and strong ambiguous class-group formulas"
+    }
+  ],
+  "git_compare": [
+    {
+      "base_pr": 1178,
+      "head_pr": 1296,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "claims": {
+    "1296": {
+      "status": "integral norm equivalence proof audited; independent complete ECPP and convergent replay; two small ideal-index controls",
+      "auxiliary_prime": "M=C-2370^2",
+      "auxiliary_bits": 832,
+      "ecpp_links": 38,
+      "pocklington_terminal": 4595908526371,
+      "C_status": "UNKNOWN",
+      "norm_equivalence": "integer N_{L/F_-}(z)=2370+sqrt(-M) iff integer N_{F_+/Q}(beta)=C",
+      "height_scope": "positive norm C integer lift beta=(a+b*sqrt(M))/2",
+      "convergents": 235,
+      "lower_bounds": {
+        "abs_a": "2^1234",
+        "abs_b": "2^818"
+      },
+      "literal_ideal_constructed": false,
+      "literal_gaussian_coordinates_found": false
+    },
+    "1297": {
+      "status": "analytic audit using cited theorems; full finite source control and additional CRT/window checks",
+      "quantifier": "there are constants c,C>0 such that for every sufficiently large X, at least X*exp(-C*(log X)^(1/3)) distinct n in (X,2X] with n=11 mod216 have at least c*(log X)^(1/10) true two-square labels",
+      "labels": "3^(2i)+5^5, i=2,...,k+1, k=floor((log X)^(1/5)/2)",
+      "scale_uniformity": "one p0(x) for every m,i,d,e and U=50x/m in [x^(2/3),50x], 1<=m<x^(1/3), q=24W*l<x^(21/100); p0>3",
+      "fixed_density_lower_bound": false,
+      "typical_divergence_proved": false,
+      "global_zero_bound_updated": false
+    }
+  },
+  "priority_evidence_scope": "Inherited unchanged for #367, #356, #693 and #765–774.",
+  "best": {
+    "historical_367": {
+      "overall_numerator": 224885250841757,
+      "every_mod216_slice_numerator": 227577731963248
+    },
+    "inherited_1185": {
+      "overall_numerator": 224883775765992,
+      "every_mod216_slice_numerator": 227576280560369
+    },
+    "denominator": "1000000000000000000"
+  }
+}

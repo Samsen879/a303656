@@ -1,0 +1,21 @@
+{
+  "id": "cross-1296",
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "cross.py"
+  ],
+  "cwd": "sources/1296",
+  "wall_seconds": 1.565043,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/cross-1296.stdout",
+    "sha256": "a278f3a2540dd074720f62fbe8652d72df70b7c8f5e43037085d5f8afbd17b5f"
+  },
+  "stderr": {
+    "path": "receipts/cross-1296.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

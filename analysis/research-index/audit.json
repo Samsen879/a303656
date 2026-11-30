@@ -4493,6 +4493,27 @@
           "kind": "fixed-cell screening framework"
         }
       ]
+    },
+    {
+      "wave": 71,
+      "manifest": "wave-71/manifest.json",
+      "source_map": "wave-71/source-map.json",
+      "verified": [
+        "#1297: shared exceptional prime and literal mod-216 windows; genuine sparse family, no positive density.",
+        "#1296: all 38 auxiliary ECPP layers and 235 exact convergents replayed; b has at least 819 bits; literal Gaussian classification remains UNKNOWN."
+      ],
+      "release_side_followups": [
+        {
+          "from": 1297,
+          "to": 1292,
+          "kind": "distinguishes sparse abundance from exception-tail transfer"
+        },
+        {
+          "from": 1296,
+          "to": 1286,
+          "kind": "independent rank-7 real cross-norm branch"
+        }
+      ]
     }
   ]
 }
