@@ -1,0 +1,69 @@
+{
+  "wave": 55,
+  "index_head": "46c246569bce0ebf024a087fb9f759f10ae41bb1",
+  "crt": {
+    "pr": 1201,
+    "head": "81e6c96545a40de963c6cd1f4ffcc57457073d28",
+    "title": "Prove noncoverage for finite normal Pell lock panels even with shared periods",
+    "body": "Exact conditional CRT density and triangular escape using h_p | p\u00b11. A finite cover requires a permanent odd phase outside the normal case; original Pell gates replayed. No new positive."
+  },
+  "wieferich": {
+    "pr": 1203,
+    "head": "50c055f4e9ba690cec43cab05788ca4e2a53d598",
+    "title": "Exclude every progression-multiplier prime and isolate the strict Wieferich gate",
+    "body": "Certified factorization with 54 distinct primes; all 41 inert divisor rows are always safe. Any finite panel cover needs a distinct torus Wieferich prime with a permanent odd Taylor phase. No complete cover claimed."
+  },
+  "parent": {
+    "pr": 1204,
+    "head": "694ccaede5c63acd08fb2ed7868d93d5b23d9de1",
+    "title": "Classify every lower-layer completion of the fixed positive native cubic parent",
+    "body": "Exact polar constraints force a square quotient R for the fixed cubic parent, including genuine cubic corrections; the 16D native certificate excludes every bounded integer completion of that parent. No assertion about other leading cubics."
+  },
+  "multiplier": {
+    "distinct_prime_factors": 54,
+    "inert_safe": 41,
+    "breakdown": [
+      30,
+      6,
+      5
+    ],
+    "excluded_bad": [
+      2,
+      3,
+      5,
+      31,
+      43
+    ]
+  },
+  "strict_gate": {
+    "requires_original_step_nondividing_V": true,
+    "inequality": "0<valuation(F(0))<delta and valuation(F(0)) odd",
+    "original_positive_example_certified": false,
+    "isolated_target_resolved": false
+  },
+  "fixed_parent": {
+    "degree": 3,
+    "dimension": 16,
+    "lattice_depth": 280000,
+    "needed_depth": 348075,
+    "other_parents_resolved": false,
+    "original_full_regeneration": true,
+    "basis_sha256": "c8c9ee474f7afd4d0b6965dc560b79f57d142c0abb075cac1e2eeda2ccce5e78",
+    "wall_seconds": 205.005097
+  },
+  "priority_preserved": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ]
+}

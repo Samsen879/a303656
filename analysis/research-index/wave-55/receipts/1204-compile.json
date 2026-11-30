@@ -1,0 +1,25 @@
+{
+  "id": "1204-compile",
+  "argv": [
+    "g++",
+    "-O2",
+    "-std=c++17",
+    "-DDIM=16",
+    "sources/1204/gen.cpp",
+    "-lgmpxx",
+    "-lgmp",
+    "-o",
+    "gen16"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.977468,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1204-compile.stdout",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "receipts/1204-compile.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

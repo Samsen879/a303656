@@ -1,0 +1,101 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1201,
+      "head": "81e6c96545a40de963c6cd1f4ffcc57457073d28",
+      "path": "analysis/pell250-triangular-lock-cover-obstruction/README.md",
+      "local_path": "sources/1201/README.md",
+      "git_blob": "5b23d1f5c20c1963ce14344a3d702664a0dc876c",
+      "url": "https://github.com/Samsen879/a303656/blob/81e6c96545a40de963c6cd1f4ffcc57457073d28/analysis/pell250-triangular-lock-cover-obstruction/README.md"
+    },
+    {
+      "pr": 1201,
+      "head": "81e6c96545a40de963c6cd1f4ffcc57457073d28",
+      "path": "analysis/pell250-triangular-lock-cover-obstruction/verify.py",
+      "local_path": "sources/1201/verify.py",
+      "git_blob": "6555c64b5af10bfb62149847ad6e8295ca1c2d9f",
+      "url": "https://github.com/Samsen879/a303656/blob/81e6c96545a40de963c6cd1f4ffcc57457073d28/analysis/pell250-triangular-lock-cover-obstruction/verify.py"
+    },
+    {
+      "pr": 1203,
+      "head": "50c055f4e9ba690cec43cab05788ca4e2a53d598",
+      "path": "analysis/pell250-permanent-lock-wieferich-gate/README.md",
+      "local_path": "sources/1203/README.md",
+      "git_blob": "af799feb44285aea495302216ce60dc1e3efea62",
+      "url": "https://github.com/Samsen879/a303656/blob/50c055f4e9ba690cec43cab05788ca4e2a53d598/analysis/pell250-permanent-lock-wieferich-gate/README.md"
+    },
+    {
+      "pr": 1203,
+      "head": "50c055f4e9ba690cec43cab05788ca4e2a53d598",
+      "path": "analysis/pell250-permanent-lock-wieferich-gate/verify.py",
+      "local_path": "sources/1203/verify.py",
+      "git_blob": "e0a39ceaf80ec390d3f0962f07fb3cfc7ab6f464",
+      "url": "https://github.com/Samsen879/a303656/blob/50c055f4e9ba690cec43cab05788ca4e2a53d598/analysis/pell250-permanent-lock-wieferich-gate/verify.py"
+    },
+    {
+      "pr": 1204,
+      "head": "694ccaede5c63acd08fb2ed7868d93d5b23d9de1",
+      "path": "analysis/native-cubic-fixed-parent-square-rigidity/README.md",
+      "local_path": "sources/1204/README.md",
+      "git_blob": "9cfc62b4551914298057fad9bb43d143a7c19d8c",
+      "url": "https://github.com/Samsen879/a303656/blob/694ccaede5c63acd08fb2ed7868d93d5b23d9de1/analysis/native-cubic-fixed-parent-square-rigidity/README.md"
+    },
+    {
+      "pr": 1204,
+      "head": "694ccaede5c63acd08fb2ed7868d93d5b23d9de1",
+      "path": "analysis/native-cubic-fixed-parent-square-rigidity/gen.cpp",
+      "local_path": "sources/1204/gen.cpp",
+      "git_blob": "8367fd20d607fde977c1099ded1a1d73492162ff",
+      "url": "https://github.com/Samsen879/a303656/blob/694ccaede5c63acd08fb2ed7868d93d5b23d9de1/analysis/native-cubic-fixed-parent-square-rigidity/gen.cpp"
+    },
+    {
+      "pr": 1204,
+      "head": "694ccaede5c63acd08fb2ed7868d93d5b23d9de1",
+      "path": "analysis/native-cubic-fixed-parent-square-rigidity/polars.py",
+      "local_path": "sources/1204/polars.py",
+      "git_blob": "6c19d4bc32f64ead08e8003156797999067ee013",
+      "url": "https://github.com/Samsen879/a303656/blob/694ccaede5c63acd08fb2ed7868d93d5b23d9de1/analysis/native-cubic-fixed-parent-square-rigidity/polars.py"
+    },
+    {
+      "pr": 1204,
+      "head": "694ccaede5c63acd08fb2ed7868d93d5b23d9de1",
+      "path": "analysis/native-cubic-fixed-parent-square-rigidity/verify_basis.py",
+      "local_path": "sources/1204/verify_basis.py",
+      "git_blob": "4b09b08b3c26a1617bfaaef5c8f28e19b9ffbe23",
+      "url": "https://github.com/Samsen879/a303656/blob/694ccaede5c63acd08fb2ed7868d93d5b23d9de1/analysis/native-cubic-fixed-parent-square-rigidity/verify_basis.py"
+    },
+    {
+      "pr": 1200,
+      "head": "49c6840dfd1a92422c56cee8b2bea53a792a488f",
+      "path": "analysis/pell250-lifted-odd-lock-55171/README.md",
+      "local_path": "sources/1200/README.md",
+      "git_blob": "3e764b239cea06c25f3269746014c698c3232a7a",
+      "url": "https://github.com/Samsen879/a303656/blob/49c6840dfd1a92422c56cee8b2bea53a792a488f/analysis/pell250-lifted-odd-lock-55171/README.md"
+    },
+    {
+      "pr": 1200,
+      "head": "49c6840dfd1a92422c56cee8b2bea53a792a488f",
+      "path": "analysis/pell250-lifted-odd-lock-55171/verify.py",
+      "local_path": "sources/1200/verify.py",
+      "git_blob": "a738b037a2374ac764bb67a86c1ea140508fcfda",
+      "url": "https://github.com/Samsen879/a303656/blob/49c6840dfd1a92422c56cee8b2bea53a792a488f/analysis/pell250-lifted-odd-lock-55171/verify.py"
+    },
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "local_path": "sources/213/verify_nine.py",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "url": "https://github.com/Samsen879/a303656/blob/2d08e48a3a2934c05ec7d4d463ecd9a494d95916/analysis/r10_pell_nine_h91/verify_nine.py"
+    },
+    {
+      "pr": 1188,
+      "head": "8ba9a843ce94ebfae15ee33c0489687a67629a69",
+      "path": "analysis/native-cubic-full-variable-integrality-control/README.md",
+      "local_path": "sources/1188/README.md",
+      "git_blob": "7d5207c518a1cfeb07fd448d44ebb3a190e9b3ba",
+      "url": "https://github.com/Samsen879/a303656/blob/8ba9a843ce94ebfae15ee33c0489687a67629a69/analysis/native-cubic-full-variable-integrality-control/README.md"
+    }
+  ]
+}

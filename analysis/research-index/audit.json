@@ -4155,6 +4155,38 @@
         1203,
         1204
       ]
+    },
+    {
+      "wave": 55,
+      "manifest": "wave-55/manifest.json",
+      "source_map": "wave-55/source-map.json",
+      "verified": {
+        "1201": {
+          "scope": "finite normally lifting protected Pell lock panels",
+          "common_escape_lower": "product (p+1)^(-1)",
+          "shared_periods": true
+        },
+        "1203": {
+          "fixed_progression": "k=20487+27532*j",
+          "distinct_multiplier_factors": 54,
+          "independently_replayed_inert_full_periods": 41,
+          "permanent_odd_actual_prime_found": false
+        },
+        "1204": {
+          "scope": "all lower layers for the single fixed #1188 cubic parent, original coefficients",
+          "dimension": 16,
+          "depth": 280000,
+          "basis_hash": "c8c9ee474f7afd4d0b6965dc560b79f57d142c0abb075cac1e2eeda2ccce5e78"
+        }
+      },
+      "release_side_followups": [
+        1205,
+        1206,
+        1207,
+        1208,
+        1209,
+        1210
+      ]
     }
   ]
 }

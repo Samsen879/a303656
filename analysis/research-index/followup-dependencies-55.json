@@ -1,0 +1,24 @@
+{
+  "previous": "followup-dependencies-54.json",
+  "edges": [
+    {
+      "from": 1201,
+      "to": 1203,
+      "type": "mathematical_premise",
+      "scope": "normal finite panel obstruction isolates permanent odd class"
+    },
+    {
+      "from": 1188,
+      "to": 1204,
+      "type": "mathematical_premise",
+      "scope": "same fixed leading cubic, all lower completions"
+    },
+    {
+      "from": 1203,
+      "to": 1206,
+      "type": "mathematical_premise",
+      "scope": "strict lifted odd lock versus simple target cancellation"
+    }
+  ],
+  "not_git_ancestry": true
+}
