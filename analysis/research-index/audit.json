@@ -3279,6 +3279,33 @@
         1010,
         1011
       ]
+    },
+    {
+      "wave": 24,
+      "manifest": "wave-24/manifest.json",
+      "source_map": "wave-24/source-map.json",
+      "verified": {
+        "345": {
+          "scope": "actual signed q4_eleventh; cross-layer physical matching and final 121-row assembly not yet run",
+          "alpha_phases": 11,
+          "selected_addresses": 121,
+          "per_parent_addresses": 11,
+          "condition_branches": 1452,
+          "p11_roots": 0,
+          "all_veto_row": 28,
+          "canonical_334_345_sha256": "cdbde5dec1bdf825a2668282d05f9e08faf522e1e02ee10b009808c5b298de59"
+        },
+        "1005-1012": {
+          "fixed_git_blobs": 53,
+          "independent_controls": 9
+        }
+      },
+      "release_side_followups": [
+        1013,
+        1014,
+        1015,
+        1016
+      ]
     }
   ]
 }

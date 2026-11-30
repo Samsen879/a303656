@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "python3",
+    "-B",
+    "q4_eleventh_resume.py",
+    "--input-root",
+    "../../..",
+    "--output",
+    "q4-interrupt-test",
+    "--alpha",
+    "1"
+  ],
+  "exit_code": 124,
+  "timeout_seconds": 0.15,
+  "wall_seconds": 0.152339,
+  "committed": false
+}

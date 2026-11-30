@@ -1,0 +1,21 @@
+{
+  "alpha": 1,
+  "argv": [
+    "python3",
+    "-B",
+    "-u",
+    "q4_eleventh_resume.py",
+    "--input-root",
+    "../../..",
+    "--output",
+    "q4-checkpoints",
+    "--alpha",
+    "1"
+  ],
+  "wall_seconds": 10.401109,
+  "timeout_seconds": 120,
+  "exit_code": 0,
+  "checkpoint_sha256": "92b11f7055263bc03e43b005e2be050e2cde36c0aa5e34d1fa5d67ab4e89bcfc",
+  "stdout_sha256": "31e206997a69f129877a7f7f75721c02131509ac81e06fb304ccba3cf32de4a6",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

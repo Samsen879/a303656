@@ -1,0 +1,29 @@
+{
+  "repository":"Samsen879/a303656",
+  "wave":24,
+  "baseline_pr":787,
+  "baseline_head":"4e52fca3549bb8a7e5e912a21500de8b6286c512",
+  "coverage":"coverage.json",
+  "q4_addresses":"q4-addresses.json",
+  "signed_q4":{
+    "scope":"11 fixed q=4 index76 parents, 11 previously surviving coarse addresses per parent, exactly 12 conditional branches per address.",
+    "result":"All 1452 branches rejected at row 28; no p11 roots for these q4 parents. Signed canonical digest matches #334 and #345.",
+    "next":"Compare the four inherited q4 stage plane sets, reconcile other q charts, then execute full #345 ledger and index1 checks. Neither cross-layer join nor final #345 generation ran this wave."
+  },
+  "results":{
+    "1005":{"scope":"Literal rank7 numerator and complete high v5>=91 coordinate branch","crt_classes":20,"locally_compatible_points_in_outer_square":9,"arc_half_width":"2^421","open":"v5=1..90 and literal C UNKNOWN"},
+    "1006":{"scope":"Primitive exact cubic poles with common denominator cY0^2 and cap 2^18000","result":"Repeated orientation or separated residual factors on the common linear hyperplane are excluded by four jets and rank","open":"Other degenerate or nonprimitive cubic poles"},
+    "1007":{"scope":"Fixed four indices, actual hard window, H=S=X^.080 and at least one near reading axis","result":"X^(-.015) saving in the short-shift square budget","open":"Fully far signed correlation"},
+    "1008":{"scope":"Same certified p11 integer section; corrected rows 14,15 for all eleven K9 keys; actual K9(5) one line","result":"Read directly from slots mod p11 or p10, no final lift; line (7t^2+7t+2,3(t-2)^2)","open":"Full K9(5) p14 and tail rows and weights"},
+    "1009":{"scope":"Bounded cubic cY0^2, cap 2^18000, named common irreducible real quadratic or cubic cases","result":"Rank pencil excludes both under stated irreducibility/coprimality","open":"Other repeated, reducible and hyperplane-degenerate configurations"},
+    "1010":{"scope":"Fixed Y residue class and degree 0,1,2 real arc envelope only","parameters_h86":1179300,"quadratic_blocks_h86_minimum":393100,"open":"Coupled X,Y methods and literal C UNKNOWN"},
+    "1011":{"scope":"All far shifts, fixed four distinct indices, true hard window, across-address reused read prime","result":"Relative O(Pmin^-1+V^-1+H^-1); original box X^(-.080), or X^(-.4278) if zero determinants excluded","open":"Eight-distinct signed cross-address core"},
+    "1012":{"scope":"Intermediate h=86..90, actual Gaussian factor principal-unit weights given","result":"One exact modular orientation event reconstructs same two integer coordinates","open":"Actual original C factor weights and literal norm status"}
+  },
+  "preserved":{
+    "367":{"window_limsup":"224885250841757/10^18","fixed_mod216_slice_limsup":"227577731963248/10^18"},
+    "356":{"physical_row_coverage":"348499/348511","audited_phase_target_pairs":"4788/4788"},
+    "693":{"audit_parents":19487171,"first_complete_extinction":"11^11","scope":"Independent merger with frozen full #345 ledger, separate from independent generator replay"},
+    "765_774":"Original proof, finite, conditional scopes and dependencies retained in pinned initial index."
+  }
+}

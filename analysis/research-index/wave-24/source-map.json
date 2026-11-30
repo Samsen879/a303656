@@ -1,0 +1,667 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline": {
+    "pr": 787,
+    "head": "4e52fca3549bb8a7e5e912a21500de8b6286c512",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "file": "sources/787/FOLLOWUP.md",
+    "blob": "0aedb1de9852eb6f64a2c432eba9b0d837e19983"
+  },
+  "prs": [
+    {
+      "pr": 787,
+      "head": "4e52fca3549bb8a7e5e912a21500de8b6286c512",
+      "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+      "state": "open",
+      "draft": true,
+      "files": []
+    },
+    {
+      "pr": 1005,
+      "head": "267e49920d747e3f899e4bb96a9c7513bb118d80",
+      "title": "Exclude the full v5\u226591 coordinate branch of the original rank-seven numerator",
+      "state": "open",
+      "draft": true,
+      "files": [
+        [
+          "analysis/literal-rank7-joint-3-5-circle-arc-high-valuation/README.md",
+          "4489b2e6e8ad354ce27a42fbd81d08a312019fd8"
+        ],
+        [
+          "analysis/literal-rank7-joint-3-5-circle-arc-high-valuation/replay-output.txt",
+          "3d80d1f683a8b71e3cb35409c34613bd030d7cb5"
+        ],
+        [
+          "analysis/literal-rank7-joint-3-5-circle-arc-high-valuation/replay.py",
+          "2f92948d4f651fbfc779a7fa2e7066a145f4e746"
+        ]
+      ]
+    },
+    {
+      "pr": 1006,
+      "head": "02421995452f747757898ef84950805e2e349971",
+      "title": "Lift the shared linear pole factor in two bounded cubic strata",
+      "state": "open",
+      "draft": true,
+      "files": [
+        [
+          "analysis/native-cubic-high-pole-common-factor-lift/README.md",
+          "49f9cbee26997947de1d10e55512973e844bfa64"
+        ],
+        [
+          "analysis/native-cubic-high-pole-common-factor-lift/replay-output.txt",
+          "c9454f2f1fe9de07b2d15ca888a4285fd068f14e"
+        ],
+        [
+          "analysis/native-cubic-high-pole-common-factor-lift/replay.py",
+          "b471d01d38be06d7bf4d6d993f9a3daca58def5e"
+        ]
+      ]
+    },
+    {
+      "pr": 1007,
+      "head": "71db9ead64594713261f0174a99c7fee2517f636",
+      "title": "Pay short-shift correlations when at least one genuine read axis stays near",
+      "state": "open",
+      "draft": true,
+      "files": [
+        [
+          "analysis/native-read-time-shift-near-axis-saving/README.md",
+          "9e9a643ba67052f611dcaff8aea1dd3540ffa1cb"
+        ],
+        [
+          "analysis/native-read-time-shift-near-axis-saving/replay-output.txt",
+          "a23cb806f6a0153e3cde75f8c219812cca6d08f3"
+        ],
+        [
+          "analysis/native-read-time-shift-near-axis-saving/replay.mjs",
+          "be5f73abffc28fa1af50dba846c6f12f73f280f0"
+        ]
+      ]
+    },
+    {
+      "pr": 1008,
+      "head": "8f4f222fb0031f1c9b345757593e08f951242d49",
+      "title": "Read original rows 14 and 15 without the last lift step",
+      "state": "open",
+      "draft": true,
+      "files": [
+        [
+          "analysis/native-two-row-read-from-eleven-cache/README.md",
+          "f2400ebe29d420f267df2392625f250b21d79dea"
+        ],
+        [
+          "analysis/native-two-row-read-from-eleven-cache/read1415.out",
+          "b2556a7ffc3f85d40bdc9c0323c33b81623373e7"
+        ],
+        [
+          "analysis/native-two-row-read-from-eleven-cache/read1415.py",
+          "be1ff25e4df84c1b7537ee6a47b43ddd71ef0726"
+        ],
+        [
+          "analysis/native-two-row-read-from-eleven-cache/verify_read1415.py",
+          "cdc7fd48970fb591ae681cbbc7131f93c37427cb"
+        ]
+      ]
+    },
+    {
+      "pr": 1009,
+      "head": "ab992bdaca5d0fc35537976350533f71213a195e",
+      "title": "Use the native rank pencil to exclude two irreducible real pole cases",
+      "state": "open",
+      "draft": true,
+      "files": [
+        [
+          "analysis/native-cubic-high-real-pole-pencil-obstruction/README.md",
+          "27023b5e5ba9df29e2ef9a0012299f4679e2eadc"
+        ],
+        [
+          "analysis/native-cubic-high-real-pole-pencil-obstruction/replay-output.txt",
+          "12b2777fb3012c18ce299b4553428703f613ae19"
+        ],
+        [
+          "analysis/native-cubic-high-real-pole-pencil-obstruction/replay.py",
+          "6ceebf0a3c85f129b212cdd5e901c1c75541a47c"
+        ]
+      ]
+    },
+    {
+      "pr": 1010,
+      "head": "5333b63229ec4a8a2748c8510648ead132785f7c",
+      "title": "Prove a terminal-block lower bound for the original joint circle-arc envelope method",
+      "state": "open",
+      "draft": true,
+      "files": [
+        [
+          "analysis/literal-rank7-circle-arc-envelope-complexity/README.md",
+          "b1e8b47f8ce8ec67891767d706dd7de70c18ff45"
+        ],
+        [
+          "analysis/literal-rank7-circle-arc-envelope-complexity/replay-output.txt",
+          "669db67a1ccb862b68bd4c30e06fb0fae521ec1e"
+        ],
+        [
+          "analysis/literal-rank7-circle-arc-envelope-complexity/replay.py",
+          "ebb8663637923d80f2bfbd0e6f177bf824f69baa"
+        ]
+      ]
+    },
+    {
+      "pr": 1011,
+      "head": "a37be3c0cc4ea4b9b92dd828fed240debaa384f7",
+      "title": "Remove reused reading primes from true far-axis shifts",
+      "state": "open",
+      "draft": true,
+      "files": [
+        [
+          "analysis/native-far-shift-cross-address-prime-reuse/README.md",
+          "8cdb29b3741e6371bd7f0c81b338d0abfc8e2961"
+        ],
+        [
+          "analysis/native-far-shift-cross-address-prime-reuse/replay-output.txt",
+          "4d469beac8cf0f0588095f9b767b9f6488ecb7af"
+        ],
+        [
+          "analysis/native-far-shift-cross-address-prime-reuse/replay.py",
+          "70b877d4f723e55eb3d5bc144b5b69e8237a8656"
+        ]
+      ]
+    },
+    {
+      "pr": 1012,
+      "head": "846a74d6e9b295911552d4d07f950be098e388eb",
+      "title": "Compress the original intermediate 5-adic arc branches into one exact unit event",
+      "state": "open",
+      "draft": true,
+      "files": [
+        [
+          "analysis/literal-rank7-five-adic-unit-event/README.md",
+          "c32f0092510333264ba06b7b260fe8879035879e"
+        ],
+        [
+          "analysis/literal-rank7-five-adic-unit-event/replay-output.txt",
+          "9c3afcf7dad713ac8335758b04aef3c0717d242e"
+        ],
+        [
+          "analysis/literal-rank7-five-adic-unit-event/replay.py",
+          "503d8281c52ced281d0880efcf065d49f80e422f"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "pr": 1005,
+      "head": "267e49920d747e3f899e4bb96a9c7513bb118d80",
+      "path": "analysis/literal-rank7-joint-3-5-circle-arc-high-valuation/README.md",
+      "blob": "4489b2e6e8ad354ce27a42fbd81d08a312019fd8",
+      "file": "sources/1005/README.md"
+    },
+    {
+      "pr": 1005,
+      "head": "267e49920d747e3f899e4bb96a9c7513bb118d80",
+      "path": "analysis/literal-rank7-joint-3-5-circle-arc-high-valuation/replay-output.txt",
+      "blob": "3d80d1f683a8b71e3cb35409c34613bd030d7cb5",
+      "file": "sources/1005/replay-output.txt"
+    },
+    {
+      "pr": 1005,
+      "head": "267e49920d747e3f899e4bb96a9c7513bb118d80",
+      "path": "analysis/literal-rank7-joint-3-5-circle-arc-high-valuation/replay.py",
+      "blob": "2f92948d4f651fbfc779a7fa2e7066a145f4e746",
+      "file": "sources/1005/replay.py"
+    },
+    {
+      "pr": 1006,
+      "head": "02421995452f747757898ef84950805e2e349971",
+      "path": "analysis/native-cubic-high-pole-common-factor-lift/README.md",
+      "blob": "49f9cbee26997947de1d10e55512973e844bfa64",
+      "file": "sources/1006/README.md"
+    },
+    {
+      "pr": 1006,
+      "head": "02421995452f747757898ef84950805e2e349971",
+      "path": "analysis/native-cubic-high-pole-common-factor-lift/replay-output.txt",
+      "blob": "c9454f2f1fe9de07b2d15ca888a4285fd068f14e",
+      "file": "sources/1006/replay-output.txt"
+    },
+    {
+      "pr": 1006,
+      "head": "02421995452f747757898ef84950805e2e349971",
+      "path": "analysis/native-cubic-high-pole-common-factor-lift/replay.py",
+      "blob": "b471d01d38be06d7bf4d6d993f9a3daca58def5e",
+      "file": "sources/1006/replay.py"
+    },
+    {
+      "pr": 1007,
+      "head": "71db9ead64594713261f0174a99c7fee2517f636",
+      "path": "analysis/native-read-time-shift-near-axis-saving/README.md",
+      "blob": "9e9a643ba67052f611dcaff8aea1dd3540ffa1cb",
+      "file": "sources/1007/README.md"
+    },
+    {
+      "pr": 1007,
+      "head": "71db9ead64594713261f0174a99c7fee2517f636",
+      "path": "analysis/native-read-time-shift-near-axis-saving/replay-output.txt",
+      "blob": "a23cb806f6a0153e3cde75f8c219812cca6d08f3",
+      "file": "sources/1007/replay-output.txt"
+    },
+    {
+      "pr": 1007,
+      "head": "71db9ead64594713261f0174a99c7fee2517f636",
+      "path": "analysis/native-read-time-shift-near-axis-saving/replay.mjs",
+      "blob": "be5f73abffc28fa1af50dba846c6f12f73f280f0",
+      "file": "sources/1007/replay.mjs"
+    },
+    {
+      "pr": 1008,
+      "head": "8f4f222fb0031f1c9b345757593e08f951242d49",
+      "path": "analysis/native-two-row-read-from-eleven-cache/README.md",
+      "blob": "f2400ebe29d420f267df2392625f250b21d79dea",
+      "file": "sources/1008/README.md"
+    },
+    {
+      "pr": 1008,
+      "head": "8f4f222fb0031f1c9b345757593e08f951242d49",
+      "path": "analysis/native-two-row-read-from-eleven-cache/read1415.out",
+      "blob": "b2556a7ffc3f85d40bdc9c0323c33b81623373e7",
+      "file": "sources/1008/read1415.out"
+    },
+    {
+      "pr": 1008,
+      "head": "8f4f222fb0031f1c9b345757593e08f951242d49",
+      "path": "analysis/native-two-row-read-from-eleven-cache/read1415.py",
+      "blob": "be1ff25e4df84c1b7537ee6a47b43ddd71ef0726",
+      "file": "sources/1008/read1415.py"
+    },
+    {
+      "pr": 1008,
+      "head": "8f4f222fb0031f1c9b345757593e08f951242d49",
+      "path": "analysis/native-two-row-read-from-eleven-cache/verify_read1415.py",
+      "blob": "cdc7fd48970fb591ae681cbbc7131f93c37427cb",
+      "file": "sources/1008/verify_read1415.py"
+    },
+    {
+      "pr": 1009,
+      "head": "ab992bdaca5d0fc35537976350533f71213a195e",
+      "path": "analysis/native-cubic-high-real-pole-pencil-obstruction/README.md",
+      "blob": "27023b5e5ba9df29e2ef9a0012299f4679e2eadc",
+      "file": "sources/1009/README.md"
+    },
+    {
+      "pr": 1009,
+      "head": "ab992bdaca5d0fc35537976350533f71213a195e",
+      "path": "analysis/native-cubic-high-real-pole-pencil-obstruction/replay-output.txt",
+      "blob": "12b2777fb3012c18ce299b4553428703f613ae19",
+      "file": "sources/1009/replay-output.txt"
+    },
+    {
+      "pr": 1009,
+      "head": "ab992bdaca5d0fc35537976350533f71213a195e",
+      "path": "analysis/native-cubic-high-real-pole-pencil-obstruction/replay.py",
+      "blob": "6ceebf0a3c85f129b212cdd5e901c1c75541a47c",
+      "file": "sources/1009/replay.py"
+    },
+    {
+      "pr": 1010,
+      "head": "5333b63229ec4a8a2748c8510648ead132785f7c",
+      "path": "analysis/literal-rank7-circle-arc-envelope-complexity/README.md",
+      "blob": "b1e8b47f8ce8ec67891767d706dd7de70c18ff45",
+      "file": "sources/1010/README.md"
+    },
+    {
+      "pr": 1010,
+      "head": "5333b63229ec4a8a2748c8510648ead132785f7c",
+      "path": "analysis/literal-rank7-circle-arc-envelope-complexity/replay-output.txt",
+      "blob": "669db67a1ccb862b68bd4c30e06fb0fae521ec1e",
+      "file": "sources/1010/replay-output.txt"
+    },
+    {
+      "pr": 1010,
+      "head": "5333b63229ec4a8a2748c8510648ead132785f7c",
+      "path": "analysis/literal-rank7-circle-arc-envelope-complexity/replay.py",
+      "blob": "ebb8663637923d80f2bfbd0e6f177bf824f69baa",
+      "file": "sources/1010/replay.py"
+    },
+    {
+      "pr": 1011,
+      "head": "a37be3c0cc4ea4b9b92dd828fed240debaa384f7",
+      "path": "analysis/native-far-shift-cross-address-prime-reuse/README.md",
+      "blob": "8cdb29b3741e6371bd7f0c81b338d0abfc8e2961",
+      "file": "sources/1011/README.md"
+    },
+    {
+      "pr": 1011,
+      "head": "a37be3c0cc4ea4b9b92dd828fed240debaa384f7",
+      "path": "analysis/native-far-shift-cross-address-prime-reuse/replay-output.txt",
+      "blob": "4d469beac8cf0f0588095f9b767b9f6488ecb7af",
+      "file": "sources/1011/replay-output.txt"
+    },
+    {
+      "pr": 1011,
+      "head": "a37be3c0cc4ea4b9b92dd828fed240debaa384f7",
+      "path": "analysis/native-far-shift-cross-address-prime-reuse/replay.py",
+      "blob": "70b877d4f723e55eb3d5bc144b5b69e8237a8656",
+      "file": "sources/1011/replay.py"
+    },
+    {
+      "pr": 1012,
+      "head": "846a74d6e9b295911552d4d07f950be098e388eb",
+      "path": "analysis/literal-rank7-five-adic-unit-event/README.md",
+      "blob": "c32f0092510333264ba06b7b260fe8879035879e",
+      "file": "sources/1012/README.md"
+    },
+    {
+      "pr": 1012,
+      "head": "846a74d6e9b295911552d4d07f950be098e388eb",
+      "path": "analysis/literal-rank7-five-adic-unit-event/replay-output.txt",
+      "blob": "9c3afcf7dad713ac8335758b04aef3c0717d242e",
+      "file": "sources/1012/replay-output.txt"
+    },
+    {
+      "pr": 1012,
+      "head": "846a74d6e9b295911552d4d07f950be098e388eb",
+      "path": "analysis/literal-rank7-five-adic-unit-event/replay.py",
+      "blob": "503d8281c52ced281d0880efcf065d49f80e422f",
+      "file": "sources/1012/replay.py"
+    },
+    {
+      "pr": 787,
+      "head": "4e52fca3549bb8a7e5e912a21500de8b6286c512",
+      "path": "analysis/research-index/FOLLOWUP.md",
+      "file": "sources/787/FOLLOWUP.md",
+      "blob": "0aedb1de9852eb6f64a2c432eba9b0d837e19983"
+    },
+    {
+      "pr": 787,
+      "head": "4e52fca3549bb8a7e5e912a21500de8b6286c512",
+      "path": "analysis/research-index/README.md",
+      "file": "sources/787/initial-index.md",
+      "blob": "72606ae3f18c0be042f988d57bdb1ea3769e0450"
+    },
+    {
+      "pr": 787,
+      "head": "4e52fca3549bb8a7e5e912a21500de8b6286c512",
+      "path": "analysis/research-index/wave-23/README.md",
+      "file": "sources/787/wave-23.md",
+      "blob": "362daa7512ed1f7baeb279bc9289a6d6738af4c1"
+    },
+    {
+      "pr": 787,
+      "head": "4e52fca3549bb8a7e5e912a21500de8b6286c512",
+      "path": "analysis/research-index/wave-23/coverage.json",
+      "file": "sources/787/wave-23-coverage.json",
+      "blob": "03b5c70d0d77bbf3e21b3edaae60e0d5cb218292"
+    },
+    {
+      "pr": 334,
+      "head": "0501271ca7850cfe242b17009257970d3ff1ec0e",
+      "blob": "989f9da72f16d4ccc156646e8e423086fc36dc6a",
+      "path": "analysis/r12_native_q4_eleventh/README.md",
+      "file": "sources/334/README.md"
+    },
+    {
+      "pr": 334,
+      "head": "0501271ca7850cfe242b17009257970d3ff1ec0e",
+      "blob": "d4ac96fef5bae21f6859baa7f8d4d4130c8af485",
+      "path": "analysis/r12_native_q4_eleventh/q4_eleventh.py",
+      "file": "sources/334/q4_eleventh.py"
+    },
+    {
+      "pr": 925,
+      "head": "f747a34bf056d813c023861f1b43628575bcb219",
+      "blob": "eddf0912b419c3368bf7b42709553bcd18f27633",
+      "path": "analysis/rank7-c-squared-isotropy-certificate/README.md",
+      "file": "sources/925/README.md"
+    },
+    {
+      "pr": 980,
+      "head": "68df6f88162b8b2e8c263afb7287a52dfda900a2",
+      "blob": "fe5e98a3e2a0472a032bb48468f7dad74f11bd6e",
+      "path": "analysis/native-signed-crt-cross-address-energy/README.md",
+      "file": "sources/980/README.md"
+    },
+    {
+      "pr": 994,
+      "head": "7f7a22107eeca6be34e056ba8f0cb26579be100b",
+      "blob": "d32a43edfd9174d6c71616387ac950dde962bd88",
+      "path": "analysis/literal-rank7-singular-homogeneous-conic/README.md",
+      "file": "sources/994/README.md"
+    },
+    {
+      "pr": 998,
+      "head": "3689ef9478e32e64101f6d8be71e1f6822993268",
+      "blob": "760d160048cecb52e5f3d82ec9e1555ba3423d73",
+      "path": "analysis/native-k97-p14-mixed-precision-interpolation-veto/README.md",
+      "file": "sources/998/README.md"
+    },
+    {
+      "pr": 999,
+      "head": "eeb2c04268e31f1e458d58eaee982744b4833d5c",
+      "blob": "0645e69669df0ac4e85b1370f353ab2cceaf6ef9",
+      "path": "analysis/native-companion-weight-no-equal-sign-pairing/README.md",
+      "file": "sources/999/README.md"
+    },
+    {
+      "pr": 1000,
+      "head": "86cb7efa9e72c083d0ebb5b35238df1aa42e9834",
+      "blob": "045b4f516c646a84f9f60635649ac3d25a7a7cb9",
+      "path": "analysis/native-ordinary-height-high-pole-synchronization/README.md",
+      "file": "sources/1000/README.md"
+    },
+    {
+      "pr": 1001,
+      "head": "7b335b3de2a307073c8d84a3137e688f8fdd7bac",
+      "blob": "1038799812cc232fa772193a02f0572214c613ea",
+      "path": "analysis/literal-rank7-nearby-root-transfer-lattice/README.md",
+      "file": "sources/1001/README.md"
+    },
+    {
+      "pr": 1002,
+      "head": "d174c00f8b2bc3c5f6fcd73bd68aca13e141aeb9",
+      "blob": "60671e30d2fa87cd1c892f69e9ab864e85f199f9",
+      "path": "analysis/native-four-slot-selected-row15-reader/README.md",
+      "file": "sources/1002/README.md"
+    },
+    {
+      "pr": 1003,
+      "head": "9878a9f40a37030c778a3654750abf3e8c244125",
+      "blob": "c6f19ec38ff899ef34d56ab5aa50915e979c2320",
+      "path": "analysis/native-partner-character-isolate-true-read-sign/README.md",
+      "file": "sources/1003/README.md"
+    },
+    {
+      "pr": 1004,
+      "head": "0ae62aa69632e081642bf34385603036624e0b1e",
+      "blob": "513c15474a9a0d4911ab7e6794968116d23e24b4",
+      "path": "analysis/native-quadratic-high-pole-complete-classification/README.md",
+      "file": "sources/1004/README.md"
+    },
+    {
+      "pr": 322,
+      "head": "e63e042a7e1fc721ea8660c9e0d3a5daeedd48b4",
+      "path": "analysis/research/r12_native_q4_tenth_transition/q4_tenth.py",
+      "blob": "d364deb3af34236164eca773568058f852dbd481",
+      "file": "sources/322/q4_tenth.py"
+    },
+    {
+      "pr": 334,
+      "head": "0501271ca7850cfe242b17009257970d3ff1ec0e",
+      "path": "analysis/r12_native_q4_eleventh/replay_log.txt",
+      "blob": "655d13317b407ebea391aa3b2a7b798a0c2d0874",
+      "file": "sources/334/replay_log.txt"
+    },
+    {
+      "pr": 345,
+      "head": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+      "path": "analysis/r12_index76_literal_first_failure/parent_ledger.txt",
+      "blob": "52fcfbed273e6c644e9a56e38ca04c03d4725c99",
+      "file": "sources/345/parent_ledger.txt"
+    },
+    {
+      "pr": 345,
+      "head": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+      "path": "analysis/r12_index76_literal_first_failure/plane_certificate.py",
+      "blob": "3550fec839034d88103aa7e2f75f036d67e552a4",
+      "file": "sources/345/plane_certificate.py"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/root.log",
+      "blob": "5456891355f59191c022a0e25de947308d2ce983",
+      "file": "sources/367/root.log"
+    },
+    {
+      "pr": 356,
+      "head": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+      "path": "analysis/r12_global_fixed68_fibre_discounts/README.md",
+      "blob": "3c08f8abb03c404e9f9b492847465843cb5289d8",
+      "file": "sources/356/README.md"
+    },
+    {
+      "pr": 693,
+      "head": "f563e903d1c083157a5ff3f94d906ce220a12cdf",
+      "path": "analysis/r12-index76-complete-19487171-parent-audit/proof.md",
+      "blob": "c865953ab2eb1c2b4d9f98cc16647fd79c722145",
+      "file": "sources/693/proof.md"
+    },
+    {
+      "pr": 945,
+      "head": "7e1b6c6671bb8361b97166e7c7d3534fea8fa44f",
+      "path": "analysis/native-typeii-smoothed-high-det-far-roots/README.md",
+      "blob": "9c71d291d859c072af52960701306993cc13a966",
+      "file": "sources/945/README.md"
+    },
+    {
+      "pr": 948,
+      "head": "7aedba838a2c249d0624044b7012c4ae0b1306ae",
+      "path": "analysis/native-typeii-high-det-common-root-count/README.md",
+      "blob": "5a61153f7c1bc686977076e00e98719c4644a9cb",
+      "file": "sources/948/README.md"
+    },
+    {
+      "pr": 972,
+      "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "path": "analysis/native-j9-p13-complete-key-partition/README.md",
+      "blob": "2be1cafdb7521fca878b406a6e2673097757b13c",
+      "file": "sources/972/README.md"
+    },
+    {
+      "pr": 771,
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+      "blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5",
+      "file": "sources/771/README.md"
+    },
+    {
+      "pr": 1002,
+      "path": "analysis/native-four-slot-selected-row15-reader/read15.py",
+      "blob": "c10e1527b11f59cc0e0fb5ece483f837c6287f1a",
+      "head": "d174c00f8b2bc3c5f6fcd73bd68aca13e141aeb9",
+      "file": "sources/1002/read15.py"
+    }
+  ],
+  "edges": [
+    {
+      "source": 925,
+      "target": 1005,
+      "role": "Literal rank7 numerator"
+    },
+    {
+      "source": 1004,
+      "target": 1006,
+      "role": "Neighbor pole case"
+    },
+    {
+      "source": 1000,
+      "target": 1006,
+      "role": "Original cubic pole conditions"
+    },
+    {
+      "source": 945,
+      "target": 1007,
+      "role": "Original positive shoulder"
+    },
+    {
+      "source": 948,
+      "target": 1007,
+      "role": "Original hard-window addresses"
+    },
+    {
+      "source": 1003,
+      "target": 1007,
+      "role": "Remaining signed reading term"
+    },
+    {
+      "source": 1002,
+      "target": 1008,
+      "role": "Pinned read15 setup"
+    },
+    {
+      "source": 972,
+      "target": 1008,
+      "role": "Certified section"
+    },
+    {
+      "source": 771,
+      "target": 1008,
+      "role": "Arithmetic stack"
+    },
+    {
+      "source": 1006,
+      "target": 1009,
+      "role": "Adjacent cubic strata"
+    },
+    {
+      "source": 1000,
+      "target": 1009,
+      "role": "Synchronized high poles"
+    },
+    {
+      "source": 1005,
+      "target": 1010,
+      "role": "Joint arc and moduli"
+    },
+    {
+      "source": 1007,
+      "target": 1011,
+      "role": "Far-axis remainder"
+    },
+    {
+      "source": 948,
+      "target": 1011,
+      "role": "True lifted reading addresses"
+    },
+    {
+      "source": 1005,
+      "target": 1012,
+      "role": "Higher valuation exclusion"
+    },
+    {
+      "source": 1010,
+      "target": 1012,
+      "role": "Intermediate arc branch"
+    },
+    {
+      "source": 994,
+      "target": 1012,
+      "role": "Comparison: conditional norm content"
+    },
+    {
+      "source": 322,
+      "target": 334,
+      "role": "Tenth-layer input charts"
+    },
+    {
+      "source": 334,
+      "target": 345,
+      "role": "Signed eleventh-layer parent subledger"
+    },
+    {
+      "source": 345,
+      "target": 693,
+      "role": "Frozen full ledger; independent generation separate"
+    }
+  ]
+}
