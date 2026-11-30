@@ -5441,6 +5441,28 @@
           "kind": "extends fixed h=5 argument"
         }
       ]
+    },
+    {
+      "wave": 114,
+      "manifest": "wave-114/manifest.json",
+      "source_map": "wave-114/source-map.json",
+      "verified": [
+        "#1532: minimum signed rank equals binary rank when either dimension ≤6; sharp Fano rank 3→4.",
+        "#1536: 49 literal valuations at one actual target, with seven-prime projection only; one actual endpoint, six non-endpoint coordinates not supplied.",
+        "#1538: all h=17,r=457^a with a≡1 mod 33 fail at protected 463 at every frozen index; other phases not resolved."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1536",
+          "to": "#1532",
+          "kind": "projects sharp signed support onto seven native primes"
+        },
+        {
+          "from": "#1538",
+          "to": "#1535",
+          "kind": "excludes old corridor using frozen 463"
+        }
+      ]
     }
   ]
 }
