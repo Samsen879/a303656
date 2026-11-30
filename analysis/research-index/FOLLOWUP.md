@@ -1,5 +1,7 @@
 # 发布时增补
 
+Verify low-degree rational Kummer exclusion and complete local L2 profile tail
+
 Independently verify five native rows and the actual weighted Boolean second moment
 
 Verify the explicit dyadic Picard preimage, global Kummer criterion, and Boolean first moment

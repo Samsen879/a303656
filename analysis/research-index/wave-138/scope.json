@@ -1,0 +1,35 @@
+{
+  "wave":138,
+  "priority":[367,356,693,"765–774"],
+  "results":{
+    "1666":{
+      "head":"567627925ae8c2bad4ade5f2ee76bb59c1a72b62",
+      "status":"actual rational low-degree obstruction independently verified",
+      "excluded_rational_reduced_mumford_degrees":[0,1,2,3],
+      "possible_rational_trace_degrees_if_exists":[4,16],
+      "mod8_survivors":{"1":[0,0,0],"2":[0,4,4],"3":[0,8,8]},
+      "root_lifts_mod2pow25":{"rho0":4937452,"scaled_rho_infinity":11080815},
+      "full_dyadic_image":"verified in #1655",
+      "global_kummer_realization":"open"
+    },
+    "1664":{
+      "head":"ac355b91da74bad52030bc287cc7196a08e19565",
+      "status":"complete local conditional-mean squared L2 tail independently verified",
+      "target_slices_mod216":[71,179],
+      "large_prime_squared_energy_exponent":"0<rho<1/5",
+      "finite_depth_error":"O(3^(3-k3)+sum p^(-kp))",
+      "joint_weighted_7x23_collision":"6749/898425",
+      "actual_fully_centered_covariance":"open"
+    }
+  },
+  "dependency_edges":[
+    {"from":1666,"to":1658,"kind":"mathematical_and_frozen_input","scope":"rational target sign, degree-six and degree-27 branch factors, fixed J"},
+    {"from":1666,"to":1655,"kind":"comparison","scope":"genuine dyadic solution at unrestricted degree"},
+    {"from":1664,"to":1657,"kind":"mathematical","scope":"mod 216 fixed-window Boolean first moment"},
+    {"from":1664,"to":1660,"kind":"mathematical","scope":"equal-value pair control and true residual second-moment setting"}
+  ],
+  "git_ancestry_audited":false,
+  "retained_asymptotic":1529,
+  "retained_effective":{"pr":1629,"threshold":"2^(2^328)","caps_ppm_even_odd_overall":["225.002196400802","226.887315867680","224.202377299180"]},
+  "literal_rank7_C":"UNKNOWN"
+}
