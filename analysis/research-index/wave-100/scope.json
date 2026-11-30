@@ -1,0 +1,75 @@
+{
+  "wave": 100,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "best": {
+    "pr": 1447,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883764869477,
+    "each_mod216_numerator": 227576261407869
+  },
+  "claims": [
+    {
+      "pr": 1451,
+      "head": "9d2cb9ac6aee9ee383dff40ec4216a554748e9d7",
+      "state": "open draft at pin",
+      "status": [
+        "proof_checked",
+        "both_exact_boxes_independently_replayed",
+        "three_exact_controls_replayed"
+      ],
+      "source_sha256": "2152bce7c47836052497d05160114300b55559f5c94403ce6796e77096e48170",
+      "native_J": 78013467072450,
+      "strict_positive_determinant": true,
+      "small_box": {
+        "groups": 954,
+        "c_entries": 2312,
+        "seeds": 2644,
+        "index_seed_probes": 3852,
+        "depth7_remaining": 2,
+        "depth8_remaining": 0
+      },
+      "b661_box": {
+        "groups": 2519,
+        "c_entries": 3307,
+        "seeds": 75072,
+        "index_seed_probes": 75072,
+        "depth7_remaining": 2,
+        "depth8_remaining": 0
+      },
+      "depth7_source": "depth7.json",
+      "proof_dependencies": [
+        1424,
+        1429
+      ],
+      "comparison": [
+        1442
+      ],
+      "open": "Unrestricted native three-label ordinary-height integer target"
+    },
+    {
+      "pr": 1450,
+      "head": "1e11de360ccc500b78aa618dc27ac041446c86c7",
+      "state": "open draft at pin",
+      "status": [
+        "proof_checked",
+        "frozen_replayed",
+        "independent_local_and_denominator_checks"
+      ],
+      "literal_C_status": "UNKNOWN",
+      "literal_C_bits": 832,
+      "literal_C_sha256": "1d7133d0279c32a30104a1fa3bc341bd1ac849c382fde9819570c0aa9845d7d2",
+      "local_gate": "At p|C and p=3 mod 4, valuation even and Legendre(-a,p)=1",
+      "rational_rotations_verified": 8400,
+      "finite_spot_primes": 165,
+      "prior": [
+        1343,
+        1348
+      ]
+    }
+  ]
+}

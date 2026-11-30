@@ -5100,6 +5100,32 @@
           "kind": "separate-continuation-one-seed-only"
         }
       ]
+    },
+    {
+      "wave": 100,
+      "manifest": "wave-100/manifest.json",
+      "source_map": "wave-100/source-map.json",
+      "verified": [
+        1450,
+        1451
+      ],
+      "release_side_followups": [
+        {
+          "from": 1451,
+          "to": 1442,
+          "kind": "finite-real-height-and-lower-depth-application"
+        },
+        {
+          "from": 1451,
+          "to": 1438,
+          "kind": "independently-replays-same-bounded-native-box"
+        },
+        {
+          "from": 1450,
+          "to": 1343,
+          "kind": "extends-to-rational-quartic-points"
+        }
+      ]
     }
   ]
 }
