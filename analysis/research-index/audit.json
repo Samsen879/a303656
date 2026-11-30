@@ -3401,6 +3401,29 @@
           "unresolved": "unrestricted ordinary triple; #771/#1035 gauge alignment"
         }
       }
+    },
+    {
+      "wave": 29,
+      "manifest": "wave-29/manifest.json",
+      "source_map": "wave-29/source-map.json",
+      "verified": {
+        "771-1035-1040": {
+          "scope": "common first 32 rows, different gauge, controls only; unrestricted gauge bridge not proved",
+          "common_rows": 32,
+          "pinned_git_blobs": 26,
+          "independent_runs": 5,
+          "K9_p14_keys": 11,
+          "K9_p14_total": "21*11^40",
+          "K9_p15_children": [
+            0,
+            161051
+          ]
+        }
+      },
+      "release_side_followups": [
+        1049,
+        1051
+      ]
     }
   ]
 }
