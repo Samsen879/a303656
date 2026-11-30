@@ -1,0 +1,86 @@
+{
+  "audit": "A303656 #787 Wave 46",
+  "index_head": "4e8823289f998cdd8c704c00fc0ea9317e46d241",
+  "target": {
+    "pr": 1166,
+    "head": "1f9a86b048baf0c53bf019ec073605135f60cca1",
+    "status": "mathematical derivation independently audited",
+    "scope": "(3,5) native mean-one terminal Haar Gaussian norm profile; all targets and each fixed mod-216 Haar slice",
+    "threshold": "2^-160",
+    "global_strict_bound_ppm": "224893/1000",
+    "fixed_slice_strict_bound_ppm": "227586/1000",
+    "probability_budget_added_to_upper_certificate": "513/68719476736",
+    "slice_inverse_moment_bound": "3131932635744/2960479184375"
+  },
+  "dependencies": [
+    {
+      "from": 367,
+      "kind": "frozen proof and numerical input",
+      "role": "literal winner, cutoff 35801, conditional tail variance and original certificate ceilings",
+      "replay": "prior Wave 26; frozen score code/log inspected this wave"
+    },
+    {
+      "from": 238,
+      "kind": "proof and numerical input",
+      "role": "posterior-safe inverse moment on the same winner",
+      "replay": "prior Wave 26 full inverse/tail; exact K independently recomputed from inherited full-product ceiling this wave"
+    },
+    {
+      "from": 374,
+      "kind": "proof input",
+      "role": "conditional inert projection and 1/216 local floor in each slice",
+      "replay": "original small native projection and independent low-coordinate controls this wave"
+    },
+    {
+      "from": 380,
+      "kind": "proof input",
+      "role": "joint split negative moment and layer integration",
+      "replay": "original exact replay and independent two split-coordinate control this wave"
+    },
+    {
+      "from": 208,
+      "kind": "proof input",
+      "role": "projective congruence profile and energy normalization",
+      "replay": "independent 24-to-120 raw native control this wave"
+    },
+    {
+      "from": 376,
+      "kind": "proof input",
+      "role": "Haar energy tail before conditioning on r",
+      "replay": "original small Fourier control and independent explicit tail-envelope arithmetic this wave"
+    },
+    {
+      "from": 1161,
+      "kind": "comparison only",
+      "role": "actual-window signed covariance on a different growing modulus; unnecessary for the certificate",
+      "replay": "scope readback only"
+    }
+  ],
+  "previous_priority_scope_preserved": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "actual_integer_record": {
+    "pr": 367,
+    "scope": "limsup of actual exception proportions, global and within each fixed slice",
+    "global": "224885250841757/1000000000000000000",
+    "each_fixed_slice_mod_216": "227577731963248/1000000000000000000",
+    "changed": false
+  },
+  "open": [
+    "effective finite integer X0",
+    "improvement at threshold zero",
+    "original pointwise conjecture"
+  ]
+}

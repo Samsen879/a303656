@@ -1,0 +1,104 @@
+{
+  "actual_wave46_runs": [
+    {
+      "id": "1166-original",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/1166/verify.py"
+      ],
+      "wall_seconds": 0.018617,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/1166-original.stdout",
+        "sha256": "ff9cf5806501843a7155d6c91b1f152db598ff975634a57a81018189f6e1ffd4"
+      },
+      "stderr": {
+        "path": "receipts/1166-original.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "374-original",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/374/finite_projection.py"
+      ],
+      "wall_seconds": 0.079176,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/374-original.stdout",
+        "sha256": "5af68bd56a51cd23c2be3e6988de26c8a2a0f2f2ed83ff1de8adc71c2a36ff49"
+      },
+      "stderr": {
+        "path": "receipts/374-original.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "376-original",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/376/replay.py"
+      ],
+      "wall_seconds": 0.085439,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/376-original.stdout",
+        "sha256": "c38028b95f5118206d973c7c479b35c04ea939cca9112117982a5baed7ef80d4"
+      },
+      "stderr": {
+        "path": "receipts/376-original.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "380-original",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/380/replay.py"
+      ],
+      "wall_seconds": 0.057718,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/380-original.stdout",
+        "sha256": "c833542da38fdd45745dfc4effea7e458d512ce4199f2c2e7665e1a194254f02"
+      },
+      "stderr": {
+        "path": "receipts/380-original.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "independent",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "check.py"
+      ],
+      "wall_seconds": 0.141168,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/independent.stdout",
+        "sha256": "1aee94b65ae0b3f3e59a87cfe354c051e918589b47adc63107268112a76edcec"
+      },
+      "stderr": {
+        "path": "receipts/independent.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ]
+}

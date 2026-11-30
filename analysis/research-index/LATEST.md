@@ -57,3 +57,7 @@
 ## 第 45 轮：双尺度的最新已证界
 
 [#1167](https://github.com/Samsen879/a303656/pull/1167) 在保持原三标签、普通高度和原系数/次数边界的情况下，把分母参数排除扩到 0<|c|≤2Y₂。新的移动基点符号引理不依赖 [#1160](https://github.com/Samsen879/a303656/pull/1160) 的标量 Pell 排除。[独立证明及证书](wave-45/README.md) · [依赖边](followup-dependencies-45.json)。#1163 的发布端全算包括新键 K5(2),(3)，其余键未外推；#367 不变。
+
+## 第 46 轮：正阈值审计
+
+[#1166](https://github.com/Samsen879/a303656/pull/1166) 的终端 Haar 阈值 2⁻¹⁶⁰ 界（224.893/227.586 ppm）已独立核实；不涉及有效有限 X₀。更大的正阈值同时见 [#1168](https://github.com/Samsen879/a303656/pull/1168) 的发布端证明。单独的 [#1170](https://github.com/Samsen879/a303656/pull/1170) 是首项直接缩小 #367 零事件界的新候选，正在独立复核，未用于第 46 轮。[依赖边](followup-dependencies-46.json)。

@@ -1,0 +1,48 @@
+{
+  "previous": "followup-dependencies-45.json",
+  "edges": [
+    {
+      "from": 238,
+      "to": 1166,
+      "type": "mathematical_premise",
+      "scope": "conditional inverse moments of same frozen selector"
+    },
+    {
+      "from": 367,
+      "to": 1166,
+      "type": "mathematical_premise",
+      "scope": "original fixed-slice zero-event cap used as baseline"
+    },
+    {
+      "from": 374,
+      "to": 1166,
+      "type": "mathematical_premise",
+      "scope": "conditional projection"
+    },
+    {
+      "from": 376,
+      "to": 1166,
+      "type": "mathematical_premise",
+      "scope": "explicit Haar tail"
+    },
+    {
+      "from": 380,
+      "to": 1166,
+      "type": "mathematical_premise",
+      "scope": "split inverse second moment and layer integral"
+    },
+    {
+      "from": 1166,
+      "to": 1168,
+      "type": "mathematical_comparison",
+      "scope": "same positive thresholds budget, stronger prime-energy input"
+    },
+    {
+      "from": 367,
+      "to": 1170,
+      "type": "mathematical_premise",
+      "scope": "same frozen selector, independent audit pending"
+    }
+  ],
+  "not_git_ancestry": true
+}

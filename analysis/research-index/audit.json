@@ -3924,6 +3924,29 @@
         1164,
         1166
       ]
+    },
+    {
+      "wave": 46,
+      "manifest": "wave-46/manifest.json",
+      "source_map": "wave-46/source-map.json",
+      "verified": {
+        "1166": {
+          "threshold": "2^-160",
+          "caps_ppm": {
+            "overall": "<224.893",
+            "each_fixed_mod216": "<227.586"
+          },
+          "extra_probability": "513/68719476736",
+          "coverage": "16 pinned blobs and 7776 actual phase/slice combinations",
+          "scope": "terminal Haar positive threshold, not finite integer window"
+        }
+      },
+      "release_side_followups": [
+        1168,
+        1169,
+        1170
+      ],
+      "pending_independent_zero_candidate": 1170
     }
   ]
 }
