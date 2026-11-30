@@ -1,0 +1,185 @@
+{
+  "wave": 28,
+  "primary": [
+    765,
+    768,
+    774,
+    1000,
+    1006,
+    1026,
+    1028
+  ],
+  "original_data": {
+    "monomials": 924,
+    "minimum_log2_gap_strict_integer_lower_bound": 38647,
+    "numerator_monomials": 84,
+    "l1_multiplier_bound": 28228,
+    "coeff_exponent": 18000,
+    "native_half_power_exponents": [
+      [
+        10093197555930086714025,
+        0
+      ],
+      [
+        0,
+        10093197555930086714025
+      ],
+      [
+        10093197510896968151775,
+        0
+      ],
+      [
+        0,
+        348075
+      ],
+      [
+        10093197510896967803700,
+        0
+      ],
+      [
+        0,
+        78013467420525
+      ]
+    ],
+    "label_exponents": [
+      [
+        20186395111860173428050,
+        20186395111860173428050
+      ],
+      [
+        20186395021793936303550,
+        696150
+      ],
+      [
+        20186395021793935607400,
+        156026934841050
+      ]
+    ],
+    "rank_label_differences": [
+      4,
+      4
+    ],
+    "pencil_diagonal_at_Y0_zero": [
+      2,
+      -1,
+      -1,
+      -1,
+      -1
+    ]
+  },
+  "bounded_formula": {
+    "denominator": "c*Y0^2 (integer c != 0)",
+    "bounds_apply_to": [
+      "six real numerator polynomials with integer coefficients",
+      "denominator coefficient c"
+    ],
+    "numerator_max_total_degree": 3,
+    "coefficient_absolute_max": "2^18000",
+    "1006": "three exact cubic primitive poles: repeated orientation or separated factors",
+    "1026": "three exact cubic primitive poles, including formerly degenerate hyperplanes",
+    "1028": "three exact quadratic primitive poles, cubic numerators still allowed",
+    "primitive": "gcd(A_i, conjugate(A_i)) = 1 in the complex polynomial ring",
+    "ordinary_height_and_six_marks": "subcases of the formal exclusions, not prerequisites for them",
+    "open_in_this_chain": [
+      "imprimitive poles outside other separately scoped work",
+      "other denominators or coefficient bounds",
+      "lower or mixed pole degrees",
+      "existence of unrestricted literal ordinary-height triple"
+    ]
+  },
+  "independent_original_control": {
+    "old_modulus": 236531289143232,
+    "crt_modulus": 522497617717399488,
+    "L_residue": 520311211606632836,
+    "Y_residue": 415315666563507650,
+    "X_mod_47_squared": 1766,
+    "receiver_marks": [
+      [
+        512,
+        128
+      ],
+      [
+        243,
+        198
+      ],
+      [
+        1092727,
+        0
+      ],
+      [
+        2048383,
+        16129
+      ],
+      [
+        2248091,
+        0
+      ],
+      [
+        3442951,
+        0
+      ]
+    ],
+    "early_cubic_marks": [
+      [
+        103,
+        901765,
+        424360
+      ],
+      [
+        127,
+        16129,
+        1967738
+      ],
+      [
+        131,
+        257415,
+        1201270
+      ],
+      [
+        151,
+        684030,
+        820836
+      ]
+    ],
+    "normalized_third_mod_529": 262,
+    "normalized_third_mod_2209": 1833,
+    "physical_third_mod_2209": 2021,
+    "v23": 0,
+    "v47": 1,
+    "exact_height_comparisons": true,
+    "height_constant_power10": 36,
+    "construction": "exact root selector in README; CRT classes are representatives, not the full giant point"
+  },
+  "controls_scope": {
+    "materialized": [
+      "modular reads, exact half-exponent map, rational interval separation and short integer height comparisons"
+    ],
+    "actual_point_defined_by": "exact root and CRT interval, giant integer coordinates not materialized"
+  },
+  "entirely_separate_from_formula_chain": [
+    766,
+    767
+  ],
+  "other_priority_scope_carried": {
+    "769-773": "retain original per-PR audited evidence",
+    "771/1035": "fixed gauge and K9 p15 point alignment outside this audit",
+    "367": {
+      "overall": 224885250841757,
+      "fixed_mod216": 227577731963248,
+      "denominator": 1000000000000000000
+    },
+    "356": {
+      "rows": [
+        348499,
+        348511
+      ],
+      "phase_corners": 4788,
+      "gates": "joint 5/29 and qualified finite wings"
+    },
+    "693": {
+      "fixed_index": 76,
+      "parents": 19487171,
+      "extinction_modulus": "11^11"
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "repository": {
+    "name": "Samsen879/a303656",
+    "main_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "global_status": "unresolved",
+    "snapshot_date": "2026-11-30",
+    "timezone": "Etc/UTC",
+    "highest_pr_ref_observed": 779,
+    "existing_finite_extension": {
+      "lo": 240000000001,
+      "hi": 241600000000,
+      "independent_scanners": 2,
+      "status": "repository_receipt_only"
+    }
+  },
+  "sources": [
+    {
+      "path": "analysis/native-cubic-high-pole-common-factor-lift/README.md",
+      "head": "02421995452f747757898ef84950805e2e349971",
+      "blob": "49f9cbee26997947de1d10e55512973e844bfa64",
+      "pr": 1006,
+      "file": "sources/1006/README.md"
+    },
+    {
+      "path": "analysis/native-cubic-high-pole-common-factor-lift/replay-output.txt",
+      "head": "02421995452f747757898ef84950805e2e349971",
+      "blob": "c9454f2f1fe9de07b2d15ca888a4285fd068f14e",
+      "pr": 1006,
+      "file": "sources/1006/replay-output.txt"
+    },
+    {
+      "path": "analysis/native-cubic-high-pole-common-factor-lift/replay.py",
+      "head": "02421995452f747757898ef84950805e2e349971",
+      "blob": "b471d01d38be06d7bf4d6d993f9a3daca58def5e",
+      "pr": 1006,
+      "file": "sources/1006/replay.py"
+    },
+    {
+      "path": "analysis/evidence/r12/primitive-cubic-pole-support/README.md",
+      "head": "97ff2f9c38ff21e72837c8230ae8772114c41ddb",
+      "blob": "3610c67d7bba23e5a194c3e927b5575ee8a721cf",
+      "pr": 1026,
+      "file": "sources/1026/README.md"
+    },
+    {
+      "path": "analysis/evidence/r12/primitive-cubic-pole-support/replay.py",
+      "head": "97ff2f9c38ff21e72837c8230ae8772114c41ddb",
+      "blob": "efbd4ded7205af645ed7a480cc58bb7b56585a65",
+      "pr": 1026,
+      "file": "sources/1026/replay.py"
+    },
+    {
+      "path": "analysis/evidence/r12/primitive-quadratic-pole-support/README.md",
+      "head": "e951e2e0bc57d3ef3207ea2f70e449ea33f854f7",
+      "blob": "cf028483b5f433e72b669619a8c421df8338ab98",
+      "pr": 1028,
+      "file": "sources/1028/README.md"
+    },
+    {
+      "path": "analysis/evidence/r12/primitive-quadratic-pole-support/replay.py",
+      "head": "e951e2e0bc57d3ef3207ea2f70e449ea33f854f7",
+      "blob": "500fcf88af2c6bef954403fb26cd308f927a5a5c",
+      "pr": 1028,
+      "file": "sources/1028/replay.py"
+    },
+    {
+      "path": "analysis/r12-marked-original-integer-triple-diagonal-construction/README.md",
+      "blob": "ee47037c32934ae4bc4ed728281255c7cd52de90",
+      "head": "969d79bab53340ed6aaf46f2904207ccda1ddc07",
+      "pr": 765,
+      "file": "sources/765/README.md"
+    },
+    {
+      "path": "analysis/r12-marked-original-integer-triple-diagonal-construction/verify.py",
+      "blob": "e438dfccbd5483dd22d48c7496803e0b8024f8cd",
+      "head": "969d79bab53340ed6aaf46f2904207ccda1ddc07",
+      "pr": 765,
+      "file": "sources/765/verify.py"
+    },
+    {
+      "path": "analysis/r12-pell29-eight-positive-genus-one-selection/README.md",
+      "blob": "be2caf643fc73184970aa34067ab54bc8f44c8fd",
+      "head": "f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb",
+      "pr": 766,
+      "file": "sources/766/README.md"
+    },
+    {
+      "path": "analysis/r12-pell29-eight-positive-genus-one-selection/verify.py",
+      "blob": "f0aea002e0460d446db6eb44d3884ccb5da651dc",
+      "head": "f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb",
+      "pr": 766,
+      "file": "sources/766/verify.py"
+    },
+    {
+      "path": "analysis/r12-colored-boolean-actual-window-label-average/README.md",
+      "blob": "cea1f37748618b8482602227a89d9c5a8eb91199",
+      "head": "923b5cc1d36d13f455233e2f0bdcf7439ab864d6",
+      "pr": 767,
+      "file": "sources/767/README.md"
+    },
+    {
+      "path": "analysis/r12-colored-boolean-actual-window-label-average/verify.py",
+      "blob": "9ce69c161ad91b83a6c849d3edc7fa81c6ed20a7",
+      "head": "923b5cc1d36d13f455233e2f0bdcf7439ab864d6",
+      "pr": 767,
+      "file": "sources/767/verify.py"
+    },
+    {
+      "path": "analysis/r12-marked-two-early-norms-ordinary-height/README.md",
+      "blob": "f3587731b9bf20e3e7e32b17a82922f6547a8c06",
+      "head": "6ba2498138db49cef716b33bf6accd800d060edc",
+      "pr": 768,
+      "file": "sources/768/README.md"
+    },
+    {
+      "path": "analysis/r12-marked-two-early-norms-ordinary-height/verify.py",
+      "blob": "582235d95dc4b1e251e233f32eb79c178be97f9c",
+      "head": "6ba2498138db49cef716b33bf6accd800d060edc",
+      "pr": 768,
+      "file": "sources/768/verify.py"
+    },
+    {
+      "path": "analysis/r12-marked-primitive-triple-factor-window/README.md",
+      "blob": "46adbaa53c478362f280b486d876f8b87820ee2d",
+      "head": "cc422d7177ff28206aba16b8946c4e8ad3fbbfa3",
+      "pr": 774,
+      "file": "sources/774/README.md"
+    },
+    {
+      "path": "analysis/r12-marked-primitive-triple-factor-window/verify.py",
+      "blob": "1fc4ad2d21af0942257c087cbf2843205303f7a1",
+      "head": "cc422d7177ff28206aba16b8946c4e8ad3fbbfa3",
+      "pr": 774,
+      "file": "sources/774/verify.py"
+    },
+    {
+      "path": "analysis/native-ordinary-height-high-pole-synchronization/README.md",
+      "head": "86cb7efa9e72c083d0ebb5b35238df1aa42e9834",
+      "blob": "045b4f516c646a84f9f60635649ac3d25a7a7cb9",
+      "pr": 1000,
+      "file": "sources/1000/README.md"
+    },
+    {
+      "pr": 1000,
+      "path": "analysis/native-ordinary-height-high-pole-synchronization/replay-output.txt",
+      "blob": "df3c174ed55993801102ebd76b6219e7a80afaf4",
+      "head": "86cb7efa9e72c083d0ebb5b35238df1aa42e9834",
+      "file": "sources/1000/replay-output.txt"
+    },
+    {
+      "pr": 1000,
+      "path": "analysis/native-ordinary-height-high-pole-synchronization/replay.py",
+      "blob": "385b1a5439bfd961cb0e5e80fccc1ac58adc026a",
+      "head": "86cb7efa9e72c083d0ebb5b35238df1aa42e9834",
+      "file": "sources/1000/replay.py"
+    }
+  ],
+  "edges": [
+    {
+      "source": 765,
+      "target": 768,
+      "role": "same native inputs and precise contrast of fixed-factor and moving charts"
+    },
+    {
+      "source": 765,
+      "target": 774,
+      "role": "same native inputs and alternative full integer chart"
+    },
+    {
+      "source": 765,
+      "target": 1000,
+      "role": "native input identity, not dependence on the old construction"
+    },
+    {
+      "source": 1000,
+      "target": 1006,
+      "role": "high denominator class and bounded integral coefficients"
+    },
+    {
+      "source": 1000,
+      "target": 1026,
+      "role": "same monomial identity lift"
+    },
+    {
+      "source": 1000,
+      "target": 1028,
+      "role": "same monomial identity lift"
+    },
+    {
+      "source": 1006,
+      "target": 1026,
+      "role": "common-factor lifting lemma after separation is established"
+    },
+    {
+      "source": 1026,
+      "target": 1028,
+      "role": "method comparison and adjacent scope, not a proof prerequisite"
+    },
+    {
+      "source": 768,
+      "target": "wave28-47",
+      "role": "actual integer chart and old CRT residues retained"
+    }
+  ],
+  "edge_semantics": "Native input identity, theorem and comparison edges. No claims about Git ancestry."
+}

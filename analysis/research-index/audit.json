@@ -3386,6 +3386,21 @@
         1038,
         1039
       ]
+    },
+    {
+      "wave": 28,
+      "manifest": "wave-28/manifest.json",
+      "source_map": "wave-28/source-map.json",
+      "verified": {
+        "765-774": {
+          "scope": "native label alignment with same-degree primitive quadratic and cubic pole arguments under bounded coefficients",
+          "monomials": 924,
+          "pinned_blobs": 20,
+          "independent_runs": 8,
+          "native_ordinary_countercontrol": "two early representations and all six marks, v23=0 and v47=1 in final remainder",
+          "unresolved": "unrestricted ordinary triple; #771/#1035 gauge alignment"
+        }
+      }
     }
   ]
 }
