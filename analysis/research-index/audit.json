@@ -2852,6 +2852,38 @@
           "dense_replay_at_snapshot": "pending"
         }
       }
+    },
+    {
+      "wave": 12,
+      "manifest": "wave-12/manifest.json",
+      "source_map": "wave-12/source-map.json",
+      "verified": {
+        "911": {
+          "charts_covered": 11,
+          "charts_in_fixed_key": 211,
+          "p16_roots_per_chart": "31*11^39",
+          "dense_release_digest": "d14dfd2a569ff2ee047c237dac1a371cdc7cf1c8c0d3a861cd49655485ca1083",
+          "raw_controls": 3,
+          "p17_global_replay": "pending"
+        },
+        "903-912": {
+          "fixed_git_blobs": 41,
+          "portable_light_controls": 10
+        },
+        "904/907/912": {
+          "scope": "exact finite controls and named-sector quotient ribbons; native ordinary target count unknown"
+        },
+        "906/909/910": {
+          "literal_rank7": "unknown"
+        }
+      },
+      "release_side_followups": [
+        913,
+        914,
+        915,
+        916,
+        917
+      ]
     }
   ]
 }

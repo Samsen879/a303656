@@ -1,0 +1,36 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline_pr": 787,
+  "baseline_head": "b851a0d438b5f301a3936d5f7771b3be7c4ce655",
+  "source_map": "source-map.json",
+  "light_runs": "receipts/light-runs.json",
+  "results": {
+    "903": {"scope":"literal Pell W0","checks":"81 unit/conjugate orbit products, 14 equal-normalized comparisons across seven pairs, removed-power CRT control","open":"no saturated 3 mod 4 divisor of W0"},
+    "904": {"scope":"two depth-two disks, paired physical cell, uniform affine residue in a real box","small_control_leaves":[19,19],"small_exact_target":302288487620,"open":"native cover cost, full-precision survivors and ordinary-height existence"},
+    "905": {"scope":"actual weighted Type II grouped hard band and long-gap four-prime reduction","sufficient_estimate":"sum omega*E=o((log X)^(-11/2))","open":"estimate and signed Type II cancellation"},
+    "906": {"scope":"marked elliptic half-translation comparison and degree-five controls","rank7":"UNKNOWN"},
+    "907": {"scope":"one genuine r=104 s>0 k>0 cell, one-box real hull and affine/quadratic jet precision","quadratic_prefix_level":"floor(nu/5)","affine_outside_central_child_level":"floor(13*nu/50)","open":"native integer targets and coupled pruning"},
+    "908": {"scope":"shared rectangular support, separable weights and nonnegative D-envelope","absolute_budget_loss":"at least order X^(11/300)/(log X)^4 after signed label averaging","open":"arbitrary signed D weights, coupled supports, signed Type II cancellation"},
+    "909": {"scope":"CM binomial inert support with supplied-prime tail correction","rank7":"UNKNOWN"},
+    "910": {"scope":"one-sided certificate conditional on evaluating unsaturated gcd; guarded controls include a false negative","guarded_controls":400,"rank7":"UNKNOWN"},
+    "911": {
+      "scope":{"index":14,"j":9,"twist":1,"x0":1,"labels":[1740,1722,1688,1362],"alpha":[1,47,9,0],"first_key":[8,10,3,0,5],"center":[41,32,3,0,5],"precision":16},
+      "charts_covered":11,"nonempty_p13_charts_at_key":211,
+      "lower_blocks":1331,"active_lift_blocks":231,"roots_per_chart":"31*11^39",
+      "total_roots":"14030369226134545059825700370818045344410431",
+      "dense_rows_sha256":"d14dfd2a569ff2ee047c237dac1a371cdc7cf1c8c0d3a861cd49655485ca1083",
+      "dense_stdout_sha256":"7c80e57f898e1e3199f2cd61f475bf31f63821622d418aa1084bb4a04977416c",
+      "sparse_sha256":"67de85aacfcb3deffc64587ca3a2d78ddfead6ac82e0bb18679bf4022b70416a",
+      "publisher_full_replay_exit":0,
+      "local":"independent dense transcript ledger digest reconstruction, finite intersections and three 33-row original-coordinate controls",
+      "open":"other 200 charts; 11^17 not treated as published or fully replayed"
+    },
+    "912": {"scope":"two native critical disks restricted to |V|>=10g, paired physical cell and slope-dependent quotient ribbon","small_control_leaves":[65,78],"small_exact_target":2596834,"open":"native floor-sum hit count, |V|<10g and native existence"}
+  },
+  "preserved": {
+    "367":{"window_limsup":"224885250841757/10^18","fixed_mod216_slice_limsup":"227577731963248/10^18"},
+    "356":{"physical_row_coverage":"348499/348511","audited_phase_target_pairs":"4788/4788","scope":"finite common CRT parent, original joint 5/29 and finite wings"},
+    "693":{"audit_parents":19487171,"first_complete_extinction":"11^11","scope":"fixed index76 seed; #345 frozen ledger used, independent full regeneration unfinished"},
+    "765_774":"Original PR-by-PR results and certificate scopes retained in the anchored initial index."
+  }
+}
