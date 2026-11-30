@@ -3079,6 +3079,39 @@
         969,
         970
       ]
+    },
+    {
+      "wave": 18,
+      "manifest": "wave-18/manifest.json",
+      "source_map": "wave-18/source-map.json",
+      "verified": {
+        "968": "true h1 explicit height improvement, not ordinary range or h2",
+        "969": {
+          "scope": "fixed K9(1) p14 only",
+          "roots": "231*11^38",
+          "original_controls": 3
+        },
+        "970": "far Ramanujan layers only; short weighted occupancy remains open",
+        "972": {
+          "fixed_j9_p12_active": 121,
+          "p13_extinct": 99,
+          "p13_live": 22,
+          "charts_per_new_batch": 12210,
+          "scope": "publisher full dense receipts plus independent merge and original controls",
+          "active_partition_sha256": "03e111f969d8929efc107d22036e6ec6ce5e75f5c78425515363dc0920acda5f"
+        },
+        "967-972": {
+          "fixed_git_blobs": 41,
+          "independent_controls": 7
+        },
+        "967/971": "same quotient; protected +10 remains unknown"
+      },
+      "release_side_followups": [
+        973,
+        974,
+        975,
+        976
+      ]
     }
   ]
 }

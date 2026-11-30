@@ -1,0 +1,717 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline": {
+    "pr": 787,
+    "head": "2f63730abfe423c61ee12ba1cba149b0a109e8e2",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "file": "sources/787/FOLLOWUP.md",
+    "blob": "f9f73b0c4ed13252c205a441fdb8e69363c72c7e"
+  },
+  "prs": {
+    "787": {
+      "number": 787,
+      "head": "2f63730abfe423c61ee12ba1cba149b0a109e8e2",
+      "branch": "research/maintained-theorem-index",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+      "selected_files": []
+    },
+    "967": {
+      "number": 967,
+      "head": "d8ad0400fc00c29e2c9c6c13a8d79ae5e7c79d4d",
+      "branch": "research/pell-resultant-gaussian-101-block",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Extract a genuine Gaussian factor from the frozen Pell candidate by resultant",
+      "selected_files": [
+        {
+          "path": "analysis/pell-resultant-gaussian-101-block/README.md",
+          "blob": "e4f3b499636e927bd89115d4b45be3bcafefe1ed"
+        },
+        {
+          "path": "analysis/pell-resultant-gaussian-101-block/replay.py",
+          "blob": "b199b206daa29aef4f5f72280608877f97973485"
+        }
+      ]
+    },
+    "968": {
+      "number": 968,
+      "head": "f652e0915c4a552cfb1007d19ac97e950df8d13e",
+      "branch": "research/native-marked-tangent-elimination",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Reduce the marked native repair's tangential height cost",
+      "selected_files": [
+        {
+          "path": "analysis/native-marked-tangent-elimination/README.md",
+          "blob": "6a760122be6a53bace95cff5e1f47f09ce68e282"
+        },
+        {
+          "path": "analysis/native-marked-tangent-elimination/replay-output.txt",
+          "blob": "ae44a454577b334db9d165b17d225e759aff9e04"
+        },
+        {
+          "path": "analysis/native-marked-tangent-elimination/replay.py",
+          "blob": "9d1b8da0d83c0b6fd2b4e44e3323c03ef97aa1a5"
+        }
+      ]
+    },
+    "969": {
+      "number": 969,
+      "head": "0c806e49fafca8d5df77a1d50d8acce3a920390b",
+      "branch": "research/native-j9-k91-p14-complete",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Classify all fourteenth-layer lifts for the fixed native K9(1) key",
+      "selected_files": [
+        {
+          "path": "analysis/native-j9-k91-p14-complete/README.md",
+          "blob": "51b716aeb8ff791a6ed3307d6fbbf218f122f4b4"
+        },
+        {
+          "path": "analysis/native-j9-k91-p14-complete/k91_14.py",
+          "blob": "0f5304530e762f942034785fdc38647132db888a"
+        },
+        {
+          "path": "analysis/native-j9-k91-p14-complete/replay-output.txt",
+          "blob": "545b18d89414a4ac8b9ce4aaefb105d2eb3e478c"
+        },
+        {
+          "path": "analysis/native-j9-k91-p14-complete/verify_raw.py",
+          "blob": "782224a4fa7f7fe077b97bb73bf3b7da861da7c1"
+        }
+      ]
+    },
+    "970": {
+      "number": 970,
+      "head": "fec9086988f506a8bcc162407433bcf658da038a",
+      "branch": "research/ramanujan-far-layer-near-full-conductor",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Separate the near-full conductor into payable far and genuine short layers",
+      "selected_files": [
+        {
+          "path": "analysis/ramanujan-far-layer-near-full-conductor/README.md",
+          "blob": "b966c5b35a51a4f5d2997007be9db5724ea4e44e"
+        },
+        {
+          "path": "analysis/ramanujan-far-layer-near-full-conductor/replay.mjs",
+          "blob": "0b069a7591894e8a8484f8ccf22222f77c2d4019"
+        }
+      ]
+    },
+    "971": {
+      "number": 971,
+      "head": "7f412ff04fe2956dd54bf4619a547f9e0f603a78",
+      "branch": "research/pell-frozen-quotient-relative-rational-norm",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Reduce the frozen quotient to a relative rational norm certificate",
+      "selected_files": [
+        {
+          "path": "analysis/pell-frozen-quotient-relative-rational-norm/README.md",
+          "blob": "7a7ac7b93a57823fc9b1f260083700c27ffd3e97"
+        },
+        {
+          "path": "analysis/pell-frozen-quotient-relative-rational-norm/replay.py",
+          "blob": "0c3dd1d96cc4ebef256472b3d1d20de633392e40"
+        }
+      ]
+    },
+    "972": {
+      "number": 972,
+      "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "branch": "research/native-j9-p13-complete-key-partition",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Close the thirteenth-layer count for all 121 active native j=9 keys",
+      "selected_files": [
+        {
+          "path": "analysis/native-j9-p13-complete-key-partition/README.md",
+          "blob": "2be1cafdb7521fca878b406a6e2673097757b13c"
+        },
+        {
+          "path": "analysis/native-j9-p13-complete-key-partition/merge_j9_13.out",
+          "blob": "36ec6993f92cb23d196289e30e4dba6e6f160164"
+        },
+        {
+          "path": "analysis/native-j9-p13-complete-key-partition/merge_j9_13.py",
+          "blob": "2df15f6286618d7647453adcaca03614d53d90e1"
+        },
+        {
+          "path": "analysis/native-j9-p13-complete-key-partition/new_keys13_thick.out",
+          "blob": "4c47b3125a46c9529157d3bab96107c4b6c0e055"
+        },
+        {
+          "path": "analysis/native-j9-p13-complete-key-partition/new_keys13_thin.out",
+          "blob": "917541d9ff549baca398b37b2b70e9acff5bfb62"
+        },
+        {
+          "path": "analysis/native-j9-p13-complete-key-partition/raw_remaining20.py",
+          "blob": "826618acbe0906a89dac72ee8ac2912de3eb039f"
+        },
+        {
+          "path": "analysis/native-j9-p13-complete-key-partition/remaining20.py",
+          "blob": "b2c3f2739915359109ebb73343339ab455f8468b"
+        },
+        {
+          "path": "analysis/native-j9-p13-complete-key-partition/remaining20_5.out",
+          "blob": "66068515281d615871c05d634cd935633e422f96"
+        },
+        {
+          "path": "analysis/native-j9-p13-complete-key-partition/remaining20_9.out",
+          "blob": "9833c399aaa287a54c5778c3bc887d9af450f01e"
+        },
+        {
+          "path": "analysis/native-j9-p13-complete-key-partition/thin88_keys13.out",
+          "blob": "94eecdea86263820d644952590335a563ef3e931"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "path": "analysis/pell-resultant-gaussian-101-block/README.md",
+      "blob": "e4f3b499636e927bd89115d4b45be3bcafefe1ed",
+      "pr": 967,
+      "head": "d8ad0400fc00c29e2c9c6c13a8d79ae5e7c79d4d",
+      "file": "sources/967/README.md"
+    },
+    {
+      "path": "analysis/pell-resultant-gaussian-101-block/replay.py",
+      "blob": "b199b206daa29aef4f5f72280608877f97973485",
+      "pr": 967,
+      "head": "d8ad0400fc00c29e2c9c6c13a8d79ae5e7c79d4d",
+      "file": "sources/967/replay.py"
+    },
+    {
+      "path": "analysis/native-marked-tangent-elimination/README.md",
+      "blob": "6a760122be6a53bace95cff5e1f47f09ce68e282",
+      "pr": 968,
+      "head": "f652e0915c4a552cfb1007d19ac97e950df8d13e",
+      "file": "sources/968/README.md"
+    },
+    {
+      "path": "analysis/native-marked-tangent-elimination/replay-output.txt",
+      "blob": "ae44a454577b334db9d165b17d225e759aff9e04",
+      "pr": 968,
+      "head": "f652e0915c4a552cfb1007d19ac97e950df8d13e",
+      "file": "sources/968/replay-output.txt"
+    },
+    {
+      "path": "analysis/native-marked-tangent-elimination/replay.py",
+      "blob": "9d1b8da0d83c0b6fd2b4e44e3323c03ef97aa1a5",
+      "pr": 968,
+      "head": "f652e0915c4a552cfb1007d19ac97e950df8d13e",
+      "file": "sources/968/replay.py"
+    },
+    {
+      "path": "analysis/native-j9-k91-p14-complete/README.md",
+      "blob": "51b716aeb8ff791a6ed3307d6fbbf218f122f4b4",
+      "pr": 969,
+      "head": "0c806e49fafca8d5df77a1d50d8acce3a920390b",
+      "file": "sources/969/README.md"
+    },
+    {
+      "path": "analysis/native-j9-k91-p14-complete/k91_14.py",
+      "blob": "0f5304530e762f942034785fdc38647132db888a",
+      "pr": 969,
+      "head": "0c806e49fafca8d5df77a1d50d8acce3a920390b",
+      "file": "sources/969/k91_14.py"
+    },
+    {
+      "path": "analysis/native-j9-k91-p14-complete/replay-output.txt",
+      "blob": "545b18d89414a4ac8b9ce4aaefb105d2eb3e478c",
+      "pr": 969,
+      "head": "0c806e49fafca8d5df77a1d50d8acce3a920390b",
+      "file": "sources/969/replay-output.txt"
+    },
+    {
+      "path": "analysis/native-j9-k91-p14-complete/verify_raw.py",
+      "blob": "782224a4fa7f7fe077b97bb73bf3b7da861da7c1",
+      "pr": 969,
+      "head": "0c806e49fafca8d5df77a1d50d8acce3a920390b",
+      "file": "sources/969/verify_raw.py"
+    },
+    {
+      "path": "analysis/ramanujan-far-layer-near-full-conductor/README.md",
+      "blob": "b966c5b35a51a4f5d2997007be9db5724ea4e44e",
+      "pr": 970,
+      "head": "fec9086988f506a8bcc162407433bcf658da038a",
+      "file": "sources/970/README.md"
+    },
+    {
+      "path": "analysis/ramanujan-far-layer-near-full-conductor/replay.mjs",
+      "blob": "0b069a7591894e8a8484f8ccf22222f77c2d4019",
+      "pr": 970,
+      "head": "fec9086988f506a8bcc162407433bcf658da038a",
+      "file": "sources/970/replay.mjs"
+    },
+    {
+      "path": "analysis/pell-frozen-quotient-relative-rational-norm/README.md",
+      "blob": "7a7ac7b93a57823fc9b1f260083700c27ffd3e97",
+      "pr": 971,
+      "head": "7f412ff04fe2956dd54bf4619a547f9e0f603a78",
+      "file": "sources/971/README.md"
+    },
+    {
+      "path": "analysis/pell-frozen-quotient-relative-rational-norm/replay.py",
+      "blob": "0c3dd1d96cc4ebef256472b3d1d20de633392e40",
+      "pr": 971,
+      "head": "7f412ff04fe2956dd54bf4619a547f9e0f603a78",
+      "file": "sources/971/replay.py"
+    },
+    {
+      "path": "analysis/native-j9-p13-complete-key-partition/README.md",
+      "blob": "2be1cafdb7521fca878b406a6e2673097757b13c",
+      "pr": 972,
+      "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "file": "sources/972/README.md"
+    },
+    {
+      "path": "analysis/native-j9-p13-complete-key-partition/merge_j9_13.out",
+      "blob": "36ec6993f92cb23d196289e30e4dba6e6f160164",
+      "pr": 972,
+      "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "file": "sources/972/merge_j9_13.out"
+    },
+    {
+      "path": "analysis/native-j9-p13-complete-key-partition/merge_j9_13.py",
+      "blob": "2df15f6286618d7647453adcaca03614d53d90e1",
+      "pr": 972,
+      "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "file": "sources/972/merge_j9_13.py"
+    },
+    {
+      "path": "analysis/native-j9-p13-complete-key-partition/new_keys13_thick.out",
+      "blob": "4c47b3125a46c9529157d3bab96107c4b6c0e055",
+      "pr": 972,
+      "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "file": "sources/972/new_keys13_thick.out"
+    },
+    {
+      "path": "analysis/native-j9-p13-complete-key-partition/new_keys13_thin.out",
+      "blob": "917541d9ff549baca398b37b2b70e9acff5bfb62",
+      "pr": 972,
+      "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "file": "sources/972/new_keys13_thin.out"
+    },
+    {
+      "path": "analysis/native-j9-p13-complete-key-partition/raw_remaining20.py",
+      "blob": "826618acbe0906a89dac72ee8ac2912de3eb039f",
+      "pr": 972,
+      "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "file": "sources/972/raw_remaining20.py"
+    },
+    {
+      "path": "analysis/native-j9-p13-complete-key-partition/remaining20.py",
+      "blob": "b2c3f2739915359109ebb73343339ab455f8468b",
+      "pr": 972,
+      "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "file": "sources/972/remaining20.py"
+    },
+    {
+      "path": "analysis/native-j9-p13-complete-key-partition/remaining20_5.out",
+      "blob": "66068515281d615871c05d634cd935633e422f96",
+      "pr": 972,
+      "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "file": "sources/972/remaining20_5.out"
+    },
+    {
+      "path": "analysis/native-j9-p13-complete-key-partition/remaining20_9.out",
+      "blob": "9833c399aaa287a54c5778c3bc887d9af450f01e",
+      "pr": 972,
+      "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "file": "sources/972/remaining20_9.out"
+    },
+    {
+      "path": "analysis/native-j9-p13-complete-key-partition/thin88_keys13.out",
+      "blob": "94eecdea86263820d644952590335a563ef3e931",
+      "pr": 972,
+      "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "file": "sources/972/thin88_keys13.out"
+    }
+  ],
+  "upstream": [
+    {
+      "pr": 787,
+      "head": "2f63730abfe423c61ee12ba1cba149b0a109e8e2",
+      "path": "analysis/research-index/FOLLOWUP.md",
+      "file": "sources/787/FOLLOWUP.md",
+      "blob": "f9f73b0c4ed13252c205a441fdb8e69363c72c7e"
+    },
+    {
+      "pr": 787,
+      "head": "2f63730abfe423c61ee12ba1cba149b0a109e8e2",
+      "path": "analysis/research-index/README.md",
+      "file": "sources/787/initial-index.md",
+      "blob": "121446be3e34f749c786f44eb3cde41fc47d514d"
+    },
+    {
+      "pr": 787,
+      "head": "2f63730abfe423c61ee12ba1cba149b0a109e8e2",
+      "path": "analysis/research-index/wave-02/README.md",
+      "file": "sources/787/wave-02.md",
+      "blob": "d12947baf7729d7711b23ed2fcc0c6a66eb7a434"
+    },
+    {
+      "pr": 787,
+      "head": "2f63730abfe423c61ee12ba1cba149b0a109e8e2",
+      "path": "analysis/research-index/wave-03/README.md",
+      "file": "sources/787/wave-03.md",
+      "blob": "dbc555c0cd3a766e5ffa28df603ae5f1b491b802"
+    },
+    {
+      "pr": 787,
+      "head": "2f63730abfe423c61ee12ba1cba149b0a109e8e2",
+      "path": "analysis/research-index/wave-17/README.md",
+      "file": "sources/787/wave-17.md",
+      "blob": "5e3839b10c7fb65b1471ddbe0601fdff713dd23b"
+    },
+    {
+      "pr": 205,
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/README.md",
+      "blob": "66bd56f9f66655761a962ea81f842a64740add74",
+      "file": "sources/205/README.md"
+    },
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/README.md",
+      "blob": "b81a73883b5e858e1da5987cd62f9fb2a3d1fc76",
+      "file": "sources/213/README.md"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+      "file": "sources/367/README.md"
+    },
+    {
+      "pr": 756,
+      "head": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+      "path": "analysis/r12-native-index12-thirteenth-lifts/README.md",
+      "blob": "9896c8b7b5ce5242bd3d095ec65581df27ccbd61",
+      "file": "sources/756/README.md"
+    },
+    {
+      "pr": 771,
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+      "blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5",
+      "file": "sources/771/README.md"
+    },
+    {
+      "pr": 893,
+      "head": "27a293fbf6c93156a04ee8bd463256dd2e6d6041",
+      "path": "analysis/index14_j9_first_key_census_and_new_chart/README.md",
+      "blob": "bec7187e1456329570686cf02c16f207fbd77959",
+      "file": "sources/893/README.md"
+    },
+    {
+      "pr": 945,
+      "head": "7e1b6c6671bb8361b97166e7c7d3534fea8fa44f",
+      "path": "analysis/native-typeii-smoothed-high-det-far-roots/README.md",
+      "blob": "9c71d291d859c072af52960701306993cc13a966",
+      "file": "sources/945/README.md"
+    },
+    {
+      "pr": 947,
+      "head": "5e27493ba6f30d36f8c69532f7e3593c2d635d22",
+      "path": "analysis/index14-j9-new-thick-eleven-thin-p13/README.md",
+      "blob": "3fb9b35fa23ea6fb957e7bac74bd07c5646c70ad",
+      "file": "sources/947/README.md"
+    },
+    {
+      "pr": 953,
+      "head": "41ffa020d3f11039056fb6010ca4d1617d7723b6",
+      "path": "analysis/index14-j9-88-thin-keys-p13/README.md",
+      "blob": "d11e937b5a994c7e614f6d6f207778b7781b6838",
+      "file": "sources/953/README.md"
+    },
+    {
+      "pr": 963,
+      "head": "9c0b3c560033e1f2f17164aa037088d68cc9d125",
+      "path": "analysis/pell-plus10-quartic31-character/README.md",
+      "blob": "e7cdde4eeca25c2792bd3b0be3e55fe442764739",
+      "file": "sources/963/README.md"
+    },
+    {
+      "pr": 964,
+      "head": "822f82008d83686ec9aff242b7c1aa0769f69b03",
+      "path": "analysis/native-typeii-small-mixed-shoulder-conductors/README.md",
+      "blob": "5b0af557fe341e61a74d088a40a3e47336e21ba4",
+      "file": "sources/964/README.md"
+    },
+    {
+      "pr": 965,
+      "head": "d4e642ed72fbbfff87bbc4a571257710651c2285",
+      "path": "analysis/native-mu18329-marked-repair/README.md",
+      "blob": "24b6351d74cbcc6b1484767d23866ee0c0293177",
+      "file": "sources/965/README.md"
+    },
+    {
+      "pr": 966,
+      "head": "0d45778d82b48e7d27ab4d34ded963a9bdeefe81",
+      "path": "analysis/interior-mixed-omitted-factor-plancherel/README.md",
+      "blob": "3964af8eb9db9ca2a103c0bd952184e6bec87c30",
+      "file": "sources/966/README.md"
+    }
+  ],
+  "dependency_pr_files": [
+    {
+      "pr": 205,
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "selected_pr_files": [
+        [
+          "analysis/r10_three_native_fifth_lift_censuses/README.md",
+          "66bd56f9f66655761a962ea81f842a64740add74"
+        ],
+        [
+          "analysis/r10_three_native_fifth_lift_censuses/frozen/LICENSE",
+          "c28d96418895568b9e0b609b59fbd0a3426d3c79"
+        ],
+        [
+          "analysis/r10_three_native_fifth_lift_censuses/frozen/final_cpp_canonical.json",
+          "bdabf88c71afebf15d5d1afe687163e7bb321a13"
+        ],
+        [
+          "analysis/r10_three_native_fifth_lift_censuses/frozen/ramified.py",
+          "02c01b7acf71a29916fcf21407b3e48e46b1e25f"
+        ],
+        [
+          "analysis/r10_three_native_fifth_lift_censuses/native.c",
+          "fff2cbc83b236d43009df540c4c1edce0d3d7ea4"
+        ],
+        [
+          "analysis/r10_three_native_fifth_lift_censuses/replay.py",
+          "4c57415427658f58be4efb616a771a3ba3ca55af"
+        ]
+      ]
+    },
+    {
+      "pr": 756,
+      "head": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+      "selected_pr_files": [
+        [
+          "analysis/r12-native-index12-thirteenth-lifts/README.md",
+          "9896c8b7b5ce5242bd3d095ec65581df27ccbd61"
+        ],
+        [
+          "analysis/r12-native-index12-thirteenth-lifts/replay-output.txt",
+          "e020f66af4fa911df1f975202cdf83554b3c5e03"
+        ],
+        [
+          "analysis/r12-native-index12-thirteenth-lifts/thirteenth.py",
+          "73f075b2d6a5a4140fd57f5d546f30cd480e8240"
+        ]
+      ]
+    },
+    {
+      "pr": 771,
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "selected_pr_files": [
+        [
+          "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+          "3e0c85b858016909e2ecfdffd6c6367f78f725e5"
+        ],
+        [
+          "analysis/r12-native-index12-thin-fourteenth-lifts/fourteenth.py",
+          "6280e4daa91fff48fbbc2ad431ccbf89c4eeaa42"
+        ],
+        [
+          "analysis/r12-native-index12-thin-fourteenth-lifts/replay-output.txt",
+          "423c22681d31732d41507b230bc879a820101414"
+        ],
+        [
+          "analysis/r12-native-index12-thin-fourteenth-lifts/verify_raw.py",
+          "086c33d77cb6bc95e077998b03a58fc27d1d7076"
+        ]
+      ]
+    },
+    {
+      "pr": 893,
+      "head": "27a293fbf6c93156a04ee8bd463256dd2e6d6041",
+      "selected_pr_files": [
+        [
+          "analysis/index14_j9_first_key_census_and_new_chart/README.md",
+          "bec7187e1456329570686cf02c16f207fbd77959"
+        ],
+        [
+          "analysis/index14_j9_first_key_census_and_new_chart/cover12.py",
+          "b9385347053bd7b554d0861c18e8d6a57bf53b60"
+        ],
+        [
+          "analysis/index14_j9_first_key_census_and_new_chart/next_chart.py",
+          "9269fb9a3f7ea1662bdaf6b2ccde1d3bc88ad729"
+        ],
+        [
+          "analysis/index14_j9_first_key_census_and_new_chart/replay-output.txt",
+          "b2bc72b32caf61cb1ff3c9f941883ed07e8871d2"
+        ],
+        [
+          "analysis/index14_j9_first_key_census_and_new_chart/verify_raw.py",
+          "1792ef65c279c1aa8065be3208411845c88dc0e4"
+        ]
+      ]
+    },
+    {
+      "pr": 947,
+      "head": "5e27493ba6f30d36f8c69532f7e3593c2d635d22",
+      "selected_pr_files": [
+        [
+          "analysis/index14-j9-new-thick-eleven-thin-p13/README.md",
+          "3fb9b35fa23ea6fb957e7bac74bd07c5646c70ad"
+        ],
+        [
+          "analysis/index14-j9-new-thick-eleven-thin-p13/new_keys13.py",
+          "1294bccde2a6447e36ff654e14bfd59dc2abba28"
+        ],
+        [
+          "analysis/index14-j9-new-thick-eleven-thin-p13/new_keys13_thick.out",
+          "4c47b3125a46c9529157d3bab96107c4b6c0e055"
+        ],
+        [
+          "analysis/index14-j9-new-thick-eleven-thin-p13/new_keys13_thin.out",
+          "917541d9ff549baca398b37b2b70e9acff5bfb62"
+        ],
+        [
+          "analysis/index14-j9-new-thick-eleven-thin-p13/raw_newkeys13.py",
+          "6b51d9f15448b3dcf531103444829b0aa2053d9f"
+        ]
+      ]
+    },
+    {
+      "pr": 953,
+      "head": "41ffa020d3f11039056fb6010ca4d1617d7723b6",
+      "selected_pr_files": [
+        [
+          "analysis/index14-j9-88-thin-keys-p13/README.md",
+          "d11e937b5a994c7e614f6d6f207778b7781b6838"
+        ],
+        [
+          "analysis/index14-j9-88-thin-keys-p13/raw_thin88_verify.py",
+          "4a4d02ac454351ce5ae813dda8567cadbe18ba8c"
+        ],
+        [
+          "analysis/index14-j9-88-thin-keys-p13/thin88_keys13.out",
+          "94eecdea86263820d644952590335a563ef3e931"
+        ],
+        [
+          "analysis/index14-j9-88-thin-keys-p13/thin88_keys13.py",
+          "0cf92eba9a9946796aba61376b1ed51f4ccc22e5"
+        ]
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": 213,
+      "target": 967,
+      "role": "Proof and replay: original protected progression and 47 gates"
+    },
+    {
+      "source": 965,
+      "target": 968,
+      "role": "Proof and finite control: old six-mark h1 repair"
+    },
+    {
+      "source": 756,
+      "target": 969,
+      "role": "Dense stack: thirteenth-layer modules"
+    },
+    {
+      "source": 771,
+      "target": 969,
+      "role": "Dense stack: original coefficient generation"
+    },
+    {
+      "source": 205,
+      "target": 969,
+      "role": "Dense stack: frozen source data"
+    },
+    {
+      "source": 972,
+      "target": 969,
+      "role": "Comparison: K9(1) is a p13 member of the Wave 18 partition; separate p14 replay"
+    },
+    {
+      "source": 945,
+      "target": 970,
+      "role": "Proof: interior exponent box"
+    },
+    {
+      "source": 964,
+      "target": 970,
+      "role": "Proof: mixed conductor nonzero-q expansion"
+    },
+    {
+      "source": 966,
+      "target": 970,
+      "role": "Proof: inverse-address orthogonality and prior paid band"
+    },
+    {
+      "source": 967,
+      "target": 971,
+      "role": "Proof: same frozen quotient D/101"
+    },
+    {
+      "source": 963,
+      "target": 971,
+      "role": "Scope comparison: conditional Gaussian orientation"
+    },
+    {
+      "source": 213,
+      "target": 971,
+      "role": "Replay: original protected gates"
+    },
+    {
+      "source": 893,
+      "target": 972,
+      "role": "Merge: p12 active-set digest and named K5(8) p13 count"
+    },
+    {
+      "source": 947,
+      "target": 972,
+      "role": "Merge: old K9(0) and eleven thin keys"
+    },
+    {
+      "source": 953,
+      "target": 972,
+      "role": "Merge: previous 88 thin keys"
+    },
+    {
+      "source": 756,
+      "target": 972,
+      "role": "Dense stack: thirteenth-layer modules"
+    },
+    {
+      "source": 771,
+      "target": 972,
+      "role": "Dense stack: polynomial gate implementation"
+    },
+    {
+      "source": 205,
+      "target": 972,
+      "role": "Dense stack: frozen source data"
+    }
+  ],
+  "edge_scope": "Mathematical, replay, and comparison links. Git ancestry is not inferred."
+}
