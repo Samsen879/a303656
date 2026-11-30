@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+**Wave 124.** Independently verified #1592's same actual-window bounds at the substantially smaller yet astronomical threshold X≥2^(2^1280), with weighted joint recurrence, conductor tail and both real endpoints preserved. Control has 76 label occurrences and 75 distinct values. Replayed all 1,246 original Fano halves in #1593 and verified no shared inert prime. No pointwise conclusion, second witness, or changed asymptotic cap.
+
 **Wave 123.** Independent full-non-split conditioning and actual finite-window replay verify the 17/41 cube-root gain on every odd slice (#1587) and #1589's quantitative caps at old and reduced symbolic thresholds. The sign on the odd dyadic slice is 3^c≡−r mod 4; both parity catalogs were already checked. Independently verified #1584's primitive Gaussian support on each side of the H91 union, no proportional statement or tenth witness. #1592's further threshold proof is pending audit.
 
 **Wave 122.** Independently replayed exact all-squareclass H91 interval exclusions and protected primitive Gaussian-support checks (#1578, #1582), plus the two exact Fano displacement windows across all 89 representatives (#1580). No tenth witness, second early norm, or pointwise resolution. #1560 finite-window bounds and original priority scope carry forward.

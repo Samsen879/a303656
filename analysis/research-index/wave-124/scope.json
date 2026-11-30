@@ -1,0 +1,34 @@
+{
+  "wave": 124,
+  "priority": [367, 356, 693, "765–774"],
+  "results": {
+    "1592": {
+      "head": "8c9a6b033fb9db4147df371751652188997a0be0",
+      "status": "analytic proof independently verified plus frozen and alternate arithmetic",
+      "threshold": "2^(2^1280)",
+      "window": "all real X at or above threshold; actual X<n<=2X",
+      "caps_ppm_even_odd_overall": ["225.004953862798","226.889986320740","224.205091256709"],
+      "worst_slices": [71,179],
+      "slices": 216,
+      "old_error_budget": "eta_X<2^-400",
+      "true_small_label_control": {"occurrences": 76, "distinct": 75, "duplicate": 28, "matched_cutoffs": [4,5]},
+      "proof_dependencies": [197,208,376,1534,1560,1589],
+      "frozen_asymptotic_ledger": 1529
+    },
+    "1593": {
+      "head": "cc8cd41326c4098333c918f1429a3fd396382b27",
+      "status": "frozen GMP algorithm fully replayed with independent structural audit",
+      "representatives": 89,
+      "half_factors": 1246,
+      "private_nonsquares": 1157,
+      "odd_shared_parts": 354,
+      "shared_atoms": 85,
+      "minimum_inert_primes_for_534_pairs": 534,
+      "conditional_angle_rank": "89+2m",
+      "proof_dependencies": [1549],
+      "second_norm": "open"
+    }
+  },
+  "latest_effective_predecessor": 1589,
+  "literal_rank7_C": "UNKNOWN"
+}

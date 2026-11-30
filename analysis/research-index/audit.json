@@ -5662,6 +5662,27 @@
           "kind": "exact-stopping-improvement"
         }
       ]
+    },
+    {
+      "wave": 124,
+      "manifest": "wave-124/manifest.json",
+      "source_map": "wave-124/source-map.json",
+      "verified": [
+        1592,
+        1593
+      ],
+      "release_side_followups": [
+        {
+          "from": 1589,
+          "to": 1592,
+          "kind": "replace-logarithmic-modulus-cost-by-order-tail"
+        },
+        {
+          "from": 1586,
+          "to": 1593,
+          "kind": "finite-cover-growth-via-exact-private-inert-blocks"
+        }
+      ]
     }
   ]
 }
