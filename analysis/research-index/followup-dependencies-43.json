@@ -1,0 +1,42 @@
+{
+  "previous": "followup-dependencies-42.json",
+  "edges": [
+    {
+      "from": 765,
+      "to": 1151,
+      "type": "native_inputs",
+      "scope": "fixed three literal labels"
+    },
+    {
+      "from": 768,
+      "to": 1151,
+      "type": "mathematical_comparison",
+      "scope": "ordinary height two norms; not three"
+    },
+    {
+      "from": 1105,
+      "to": 1151,
+      "type": "mathematical_premise",
+      "scope": "height separation"
+    },
+    {
+      "from": 1110,
+      "to": 1151,
+      "type": "mathematical_premise",
+      "scope": "exact short-window formal identity"
+    },
+    {
+      "from": 1116,
+      "to": 1151,
+      "type": "frozen_replay_input",
+      "scope": "regenerated split lattice"
+    },
+    {
+      "from": 1137,
+      "to": 367,
+      "type": "mathematical_comparison",
+      "scope": "different support and conclusion; no change to bound"
+    }
+  ],
+  "not_git_ancestry": true
+}

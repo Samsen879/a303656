@@ -1,0 +1,16 @@
+{
+  "command": [
+    "timeout",
+    "40s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "sources/1110/replay.py"
+  ],
+  "exit_code": 0,
+  "seconds": 0.353,
+  "output": "receipts/1110.stdout",
+  "stderr": "receipts/1110.stderr",
+  "sha256": "a04351b4c9119f900b8cbacf81619461587129c1b550c857ff9b0aa214c186da"
+}

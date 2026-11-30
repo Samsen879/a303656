@@ -1,0 +1,136 @@
+{
+  "1137": {
+    "head": "6e79130b622f6dea1313a77a434de8f2c15890c3",
+    "scope": "two fixed true exponent-labelled blocks in two mod24 slices, exact macro-box and gcd gate",
+    "windows": "any prefixed 1<=u<v<=2, (uX,vX]",
+    "depth": "there exists absolute s0>=1; for each fixed 0<alpha<beta and s0 alpha+beta<=.17",
+    "gap": "e~order X(log X)^3, all b(m)=0",
+    "mark": "v_l(m)=1, proof lower via stronger nondivisibility gate",
+    "minimax": "(e/s)*T_true; main order conditional on main order true mass",
+    "centering_and_density": "no new bound"
+  },
+  "wave": 43,
+  "baseline": {
+    "pr": 787,
+    "head": "8e8837b3beb934fd9a9c26d8c44b8b40e3f7251e"
+  },
+  "requested_turn": {
+    "thread": "6b0681d2-c170-83ea-972e-ace518e85034",
+    "turn": "01a22ca0-47cb-7466-8de1-5c858a529ff7",
+    "status": "unavailable through current authorized history connectors",
+    "red_team": "not retrieved",
+    "artifact": "independent proof, not a transcription"
+  },
+  "native": {
+    "status": "excluded by new proof using replayed upstream arithmetic",
+    "hypotheses": {
+      "same_three_labels": true,
+      "c": "nonzero integer, 6|c|<Y2",
+      "ell": "both integral, each |ell_i|<=64",
+      "gaussian_numerators": "total degree <=3, bound 2^18981 per real and imaginary coefficient",
+      "target": "common integer H<n<=2H"
+    },
+    "proof": [
+      "split-valuation weighted blocks",
+      "ell1=0 excluded by positive Schur",
+      "positive and zero lambda rank controls",
+      "negative lambda Schur and UFD allocation",
+      "exact odd T^1/T^3 coefficients and affine rank 3 with true low square"
+    ],
+    "scope_limits": [
+      "unrestricted ordinary-height triples open",
+      "arbitrary higher degree or coefficient bound and larger c outside scope",
+      "does not presume marker conditions to prove exclusion"
+    ],
+    "upstream_arithmetic_replays": {
+      "1105": "exact monomial/height output byte-matched",
+      "1110": "exact low-layer output byte-matched",
+      "1116": {
+        "kernel_dimension": 20,
+        "power": 170000,
+        "coefficient_bits": 18981,
+        "seconds": 171.924,
+        "rounded_matrix_sha256": "38a8d767040aa176df2a690f71340665aeb02945fa76166acc4fefe5d42dea59"
+      }
+    }
+  },
+  "dependencies_consumer_to_prerequisite": [
+    {
+      "from": 43,
+      "to": 1110,
+      "kind": "fixed literal-to-formal quotient and monomial separation"
+    },
+    {
+      "from": 43,
+      "to": 1105,
+      "kind": "monomial separation and earlier cubic arithmetic"
+    },
+    {
+      "from": 43,
+      "to": 1116,
+      "kind": "two split embeddings and exact short-kernel bound"
+    },
+    {
+      "from": 43,
+      "to": 1119,
+      "kind": "negative Gram and factor allocation comparison; derived in Wave 43"
+    },
+    {
+      "from": 43,
+      "to": 1124,
+      "kind": "mixed repeated-factor comparison; derived in Wave 43"
+    },
+    {
+      "from": 43,
+      "to": 1129,
+      "kind": "comparison only, smaller s=2 endpoint obstruction"
+    },
+    {
+      "from": 1116,
+      "to": 1090,
+      "kind": "pinned generator base source"
+    },
+    {
+      "from": 1110,
+      "to": 1105,
+      "kind": "fixed source quantity and monomial premise"
+    },
+    {
+      "from": 1105,
+      "to": 765,
+      "kind": "same literal labels and native marks"
+    },
+    {
+      "from": 43,
+      "to": 768,
+      "kind": "comparison: ordinary-height marked pair and unresolved third norm"
+    },
+    {
+      "from": 43,
+      "to": 1137,
+      "kind": "separate quantifier audit"
+    },
+    {
+      "from": 43,
+      "to": 367,
+      "kind": "comparison only; no change in asymptotic bounds"
+    }
+  ],
+  "git_ancestry": "not inferred from mathematical dependencies",
+  "preserved_priority": {
+    "356": [
+      "348499/348511",
+      "4788/4788",
+      "finite joint 5/29 and admissible wings"
+    ],
+    "367": [
+      "224885250841757/10^18",
+      "227577731963248/10^18 fixed mod216"
+    ],
+    "693": {
+      "mod121_parents": 19487171,
+      "first_empty_modulus_power": 11
+    },
+    "765-774": "individually audited prior scopes preserved"
+  }
+}

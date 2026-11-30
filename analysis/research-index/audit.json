@@ -3856,6 +3856,25 @@
         1141,
         1142
       ]
+    },
+    {
+      "wave": 43,
+      "manifest": "wave-43/manifest.json",
+      "source_map": "wave-43/source-map.json",
+      "verified": {
+        "1137": {
+          "scope": "main-order false positives for fixed exponents; signed minimax main order conditional on genuine mass",
+          "changes_367": false
+        },
+        "1151": {
+          "window": "H<n≤2H, 0<6|c|<Y2",
+          "bounds": "degree at most 3, coefficient components ≤2^18981, |ell_i|≤64",
+          "proof": "Schur split, exact T^3 elimination, regenerated 20-dimensional lattice"
+        }
+      },
+      "release_side_followups": [
+        1148
+      ]
     }
   ]
 }

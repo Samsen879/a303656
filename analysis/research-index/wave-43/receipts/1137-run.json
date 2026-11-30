@@ -1,0 +1,16 @@
+{
+  "command": [
+    "timeout",
+    "40s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "sources/1137/verify.py"
+  ],
+  "exit_code": 0,
+  "seconds": 0.227,
+  "output": "receipts/1137.stdout",
+  "stderr": "receipts/1137.stderr",
+  "sha256": "48c0db5089adc93dcde7470e2b44b03529a54d60a3081ff3b6186044620d6014"
+}
