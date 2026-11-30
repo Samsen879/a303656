@@ -1,0 +1,20 @@
+{
+  "command": [
+    "timeout",
+    "480s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "resume_1134.py",
+    "receipts/1134-unmodified.stdout",
+    "inputs/partition14.py",
+    "inputs/lift15_four.py",
+    "inputs/raw_k51.py",
+    "inputs/771"
+  ],
+  "exit_code": 0,
+  "seconds": 362.063,
+  "output": "receipts/1134-resume.stdout",
+  "sha256": "8a86fa64ceac4aba29df9224797cd556f94a3e4aef575f5770603a375d4a09f4"
+}

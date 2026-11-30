@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/dc076fb1d8af/a303656-codex-audit/updates/wave-42/ambient_probe.py", line 8, in <module>
+    assert sha256(b"blob "+str(len(frozen)).encode()+b"\0"+frozen).hexdigest() == (
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

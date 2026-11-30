@@ -1,0 +1,19 @@
+{
+  "command": [
+    "timeout",
+    "300s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "ambient_probe.py",
+    "inputs/partition14.py",
+    "inputs/lift15_four.py",
+    "inputs/raw_k51.py",
+    "inputs/771"
+  ],
+  "exit_code": 1,
+  "seconds": 0.046,
+  "output": "receipts/ambient.stdout",
+  "sha256": "e5e97f065d3847faece4ddb5c3fa69e77940a28934e7301bebc209b87f85164c"
+}

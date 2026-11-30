@@ -1,0 +1,215 @@
+{
+  "wave": 42,
+  "baseline": {
+    "pr": 787,
+    "head": "1fc22fd3abf88ec11282414dd94c3cb18e174a25"
+  },
+  "1134": {
+    "head": "de33a22ddb62f4663a8c91adaef82e2bfb907404",
+    "status": "exact finite whole fixed K5(5) key",
+    "gauge": {
+      "index": 14,
+      "j": 9,
+      "twist": 1,
+      "x0": 1,
+      "alpha": [
+        1,
+        47,
+        9,
+        0
+      ],
+      "labels": [
+        1740,
+        1722,
+        1688,
+        1362
+      ],
+      "p": 11,
+      "physical_key": [
+        5,
+        2,
+        4,
+        9,
+        5
+      ],
+      "integer_center": [
+        500,
+        266,
+        48,
+        9,
+        5
+      ]
+    },
+    "old_1221_live_211": {
+      "previous": 22,
+      "new_extinct": 189,
+      "overlap": 0
+    },
+    "p14": {
+      "new_blocks": 2299,
+      "previous_ordinary_blocks": 121,
+      "previous_exceptional_blocks": 1331,
+      "all_blocks": 3751,
+      "new_shape": [
+        [
+          154,
+          11
+        ],
+        [
+          33,
+          11
+        ],
+        [
+          2,
+          121
+        ]
+      ],
+      "new_roots": "19*11^36",
+      "whole_key_roots": "31*11^36"
+    },
+    "p15": {
+      "original_count": 78549121234024379167245989812631018990301,
+      "formula": "21*11^38",
+      "positive_charts": 11,
+      "original_count_per_positive_chart": "21*11^37"
+    },
+    "row29": {
+      "true_p14_root_digits": [
+        2,
+        6,
+        7,
+        8,
+        10
+      ],
+      "scalar_condition": "R1=rho*C1, read R0-rho*C0 on compatible p14 blocks",
+      "ambient": {
+        "anc_heads": [
+          40,
+          14
+        ],
+        "q0": [
+          10,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "terms": 8,
+        "origin_digit": 5,
+        "true_p14_blocks": 11,
+        "true_p14_digit": 8,
+        "violating_row_and_residue_mod_p14": [
+          [
+            15,
+            335811836309147
+          ],
+          [
+            28,
+            310704409295379
+          ]
+        ]
+      }
+    },
+    "scope_limits": [
+      "K5(8) separately certified",
+      "family-wide p15 open",
+      "deeper lifts for this key open",
+      "integral Gram open"
+    ],
+    "wave42_verified_stages": {
+      "972": "complete single-key 1221 original chart candidate re-generation and exact live 211",
+      "1106": "complete fixed p14 key and all individual passing q identities",
+      "1118": "11 re-evaluated original positives; 22 full coefficient certificates inherited from Wave 41",
+      "1134": {
+        "mode": "bounded then checkpoint resume",
+        "prefix": 158,
+        "suffix": 31,
+        "completed_through_blocks_by_stage": [
+          1958,
+          341
+        ],
+        "original_exit_code": 124,
+        "resumed_exit_code": 0,
+        "assembled_sha256": "f60964f13588558edd01130674780ea7e81f737e9f07c5ef14fe6f5c5b0c02dd"
+      }
+    },
+    "fingerprints": {
+      "972_candidates": "09c72d56f59bf8cad475c495960bf1082383effd80a2c694d503c0f6705830aa",
+      "p13_live": "2fd5d1717bd9d31a76f8b1762d8129729030ba6c4d09d0443b44c92d07d92919",
+      "old_22": "f6e10d3273f85045206e31ce1f9d06315fe1360782f6d978c93ccfcc6b50db25",
+      "new_189": "9e70e39f517170c603b1812529dbf0b2790d497e668485b0cf81b95afa3834fa",
+      "new_row29_ledger": "d7c4b7b3e31c70448a7670c86f833841caba061f70df86eab6f51a689d101287"
+    }
+  },
+  "dependencies_consumer_to_prerequisite": [
+    {
+      "from": 1134,
+      "to": 972,
+      "kind": "frozen mathematical p13 domain and full census"
+    },
+    {
+      "from": 1134,
+      "to": 1118,
+      "kind": "inherited p15 proof for disjoint 22 and exceptional count"
+    },
+    {
+      "from": 1134,
+      "to": 1106,
+      "kind": "p14 comparison and independent passing block identities"
+    },
+    {
+      "from": 1134,
+      "to": 928,
+      "kind": "fixed p14 reader source only; K5(8) chart outcomes are separate"
+    },
+    {
+      "from": 1134,
+      "to": 934,
+      "kind": "fixed p15 reader source only"
+    },
+    {
+      "from": 1134,
+      "to": 1074,
+      "kind": "fixed original-equation evaluator"
+    },
+    {
+      "from": 1134,
+      "to": 771,
+      "kind": "fixed assembled oracle stack, separate theorem gauge"
+    },
+    {
+      "from": 1106,
+      "to": 1049,
+      "kind": "fixed Schur and ancestor adapter source for independent p14 comparison"
+    },
+    {
+      "from": 1049,
+      "to": 979,
+      "kind": "fixed ancestor context"
+    }
+  ],
+  "git_ancestry": "separate compare records in pr-metadata.json",
+  "preserved_priority": {
+    "367": [
+      "224885250841757/10^18",
+      "227577731963248/10^18 fixed mod216"
+    ],
+    "356": [
+      "348499/348511",
+      "4788/4788",
+      "finite joint 5/29 and admissible wings"
+    ],
+    "693": {
+      "index": 76,
+      "twist": 1,
+      "x0": 1,
+      "mod121_parents": 19487171,
+      "first_empty_modulus_power": 11
+    },
+    "765-774": "original individually audited scopes preserved"
+  }
+}

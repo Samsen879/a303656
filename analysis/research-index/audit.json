@@ -3827,6 +3827,35 @@
       "release_side_followups": [
         1134
       ]
+    },
+    {
+      "wave": 42,
+      "manifest": "wave-42/manifest.json",
+      "source_map": "wave-42/source-map.json",
+      "verified": {
+        "1134": {
+          "K5_5": {
+            "charts": 211,
+            "prior": 22,
+            "new_extinct": 189,
+            "live": 11,
+            "true_p14_through_blocks": 2299,
+            "original_p15_positive_controls": 11,
+            "p15": "21*11^38",
+            "scope": "fixed key; constancy on genuine p14 roots, not ambient chart"
+          },
+          "replay_output_sha256": "f60964f13588558edd01130674780ea7e81f737e9f07c5ef14fe6f5c5b0c02dd"
+        }
+      },
+      "text_repair_proposal": "wave-42/proposals/README.md",
+      "release_side_followups": [
+        1137,
+        1138,
+        1139,
+        1140,
+        1141,
+        1142
+      ]
     }
   ]
 }
