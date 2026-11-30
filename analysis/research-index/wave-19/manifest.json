@@ -1,0 +1,73 @@
+{
+  "repository": "Samsen879/a303656",
+  "wave": 19,
+  "baseline_pr": 787,
+  "baseline_head": "df4cd0695cfb72806df4bb8b52c81ae3900aa28b",
+  "source_map": "source-map.json",
+  "light_runs": "receipts/light-runs.json",
+  "results": {
+    "973": {
+      "result": "Complete near-conductor divisor family cancels every proper projected h before absolute values, leaving N_mq - N_m/q with original weights.",
+      "scope": "Same native address and hard window, weights common across d,t; b*t=m/h<X^.2028.",
+      "open": "True signed occupancy across actual addresses."
+    },
+    "974": {
+      "result": "C=D/101 is a Gaussian norm iff the relative norm gamma=u^2+v^2 has u,v in (1/4)Z[sqrt(31)].",
+      "uniform_denominator": 4,
+      "sharp_control_Z": 72,
+      "open": "Complete decision at frozen k=6721; full inert prime condition or actual witness."
+    },
+    "975": {
+      "result": "Equal finite side marginals and weighted background give opposite exact signed CRT signals.",
+      "values": ["8432079083786354263/27001563127881031045473608383", "-7697603965522407569/27001563127881031045473608383"],
+      "scope": "Finite marginal-only countercontrol; no asymptotic lower bound.",
+      "open": "Actual signed occupancy and full Type II."
+    },
+    "976": {
+      "result": "The frozen quotient is a norm iff X^2+31Y^2 is C or 8C; equivalently X^2+124W^2=256C. Exact Gaussian coordinates recover from any solution.",
+      "arithmetic_candidate_complexity": "O(sqrt(C)); no order improvement over direct compressed Gaussian scan",
+      "literal_coordinate_lower_bound": "max(|X|,|Y|)>2^(104m-16), m=R+6721M",
+      "open": "Frozen k=6721 and protected +10."
+    },
+    "977": {
+      "result": "Two exact Gaussian divisibilities characterize global integral coordinates for the given noncollinear directions; marks and height checked on the resulting common endpoint.",
+      "general_ordinary_height_denominator_lower_bound": 119,
+      "specified_short_tangent_denominators_excluded_through": 6000,
+      "last_candidate": [5185, 10010, 39861],
+      "open": "Unrestricted ordinary-height common integer coordinates."
+    },
+    "978": {
+      "result": "For odd inert q not dividing mN, local integrality iff min(a,b)>=0 and norm valuation is 2min(a,b); b subtracts v_q(s).",
+      "prime": 19427,
+      "native_control_depths": [">=4", "=2"],
+      "rational_controls_only": true,
+      "imposed_v_in_mZ_i": "m|D1 necessary; remaining Gaussian congruences are required. t=113 fails by 41.",
+      "open": "Global integrality and three native integer norms at ordinary height."
+    },
+    "979": {
+      "status": "Subsequent pinned draft; publisher full frozen-stack replay, local summary and printed raw controls only.",
+      "key": "K5(0)",
+      "key_tuple": [0, 7, 2, 2, 5],
+      "ancestor_scope": "One selected ancestor",
+      "p14_old_blocks": 1331,
+      "p14_live_charts": 11,
+      "roots_per_chart": "11^35",
+      "p14_total": "11^36",
+      "p14_ledger_sha256": "fd6737e20f10db81053a2369da09d39eca2b5e1aff25bdf7f38ec58e4b7ae5f7",
+      "open": "Other ancestors of K5(0), K9(0), whole p14 and p15, and integer Gram points."
+    }
+  },
+  "preserved": {
+    "972": {
+      "active_p12": 121,
+      "extinct_p13": 99,
+      "live_p13": 22,
+      "total_p13": "2541*11^33+231*11^36",
+      "cover13_sha256": "03e111f969d8929efc107d22036e6ec6ce5e75f5c78425515363dc0920acda5f"
+    },
+    "367": {"window_limsup": "224885250841757/10^18", "fixed_mod216_slice_limsup": "227577731963248/10^18"},
+    "356": {"physical_row_coverage": "348499/348511", "audited_phase_target_pairs": "4788/4788", "scope": "finite common CRT parent with joint 5/29 and conditional wings"},
+    "693": {"audit_parents": 19487171, "first_complete_extinction": "11^11", "scope": "fixed index76 seed, verified independent merger with pinned #345 input; independent regeneration of #345 unfinished"},
+    "765_774": "Original PR scopes, source anchors, replays and unresolved bounds retained in pinned initial index."
+  }
+}

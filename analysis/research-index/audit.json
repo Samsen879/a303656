@@ -3112,6 +3112,44 @@
         975,
         976
       ]
+    },
+    {
+      "wave": 19,
+      "manifest": "wave-19/manifest.json",
+      "source_map": "wave-19/source-map.json",
+      "verified": {
+        "979": {
+          "fixed_key": "K5(0)=(0,7,2,2,5)",
+          "scope": "one selected p14 ancestor only",
+          "live_charts": 11,
+          "total_roots": "11^36",
+          "full_blocks": "publisher 1331 fixed receipt"
+        },
+        "973-979": {
+          "fixed_git_blobs": 41,
+          "independent_controls": 6
+        },
+        "973/975": {
+          "scope": "exact proper-divisor cancellation and finite marginal obstruction",
+          "true_signed_occupancy": "open"
+        },
+        "974/976": {
+          "relative_norm_denominator": 4,
+          "coordinate_scan_exponent_improved": false,
+          "actual_k6721": "unknown"
+        },
+        "977/978": {
+          "generic_denominator_minimum": 119,
+          "tangent_family_exclusion_through": 6000,
+          "actual_global_integer": "unresolved"
+        }
+      },
+      "release_side_followups": [
+        980,
+        981,
+        982,
+        983
+      ]
     }
   ]
 }
