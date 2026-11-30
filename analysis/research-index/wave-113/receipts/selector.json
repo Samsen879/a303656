@@ -1,0 +1,20 @@
+{
+  "id": "selector",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "selector.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 5.414867,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/selector.stdout",
+    "sha256": "819019ef19645268ce0ff7c55fa26c2c04f40d09c2a12d7681de687816167b3e"
+  },
+  "stderr": {
+    "path": "receipts/selector.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

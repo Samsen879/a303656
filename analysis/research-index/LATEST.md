@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Independently verify #1529 all-address actual-integer limsup including the required outward rounding, and #1524 bounded H91 height exclusion.
+
 Independently replay #1520's full actual-integer limsup and prove #1519's fixed h=5 Pell-height bound while preserving prior proof scopes.
 
 Independent replay of all 216 slices in #1513, and 120 literal early-stop controls in #1512; preserve asymptotic scope.

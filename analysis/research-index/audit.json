@@ -5415,6 +5415,32 @@
           "kind": "uses exact Pell square test"
         }
       ]
+    },
+    {
+      "wave": 113,
+      "manifest": "wave-113/manifest.json",
+      "source_map": "wave-113/source-map.json",
+      "verified": [
+        "#1529: all 216 slices and 695,533,608 physical occurrences; every 1,337,344 signature verified with an independent extended-precision enclosure; actual-integer cap 224.202027299178 ppm overall and 226.886965867679 ppm within fixed mod 216, worst 71/179; no finite threshold.",
+        "#1524: uniform bounded H91 Pell exclusion for admissible 1<h≤10^82 and log r≤10^46; no tenth witness."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1529",
+          "to": "#1522",
+          "kind": "extends exact CRT projection to all addresses"
+        },
+        {
+          "from": "#1529",
+          "to": "#367",
+          "kind": "retains complete frozen phase selection"
+        },
+        {
+          "from": "#1524",
+          "to": "#1519",
+          "kind": "extends fixed h=5 argument"
+        }
+      ]
     }
   ]
 }

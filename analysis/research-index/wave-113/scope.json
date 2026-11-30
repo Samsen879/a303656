@@ -1,0 +1,85 @@
+{
+  "wave": 113,
+  "priority": [
+    367,
+    356,
+    693,
+    "765\u2013774"
+  ],
+  "best": {
+    "pr": 1529,
+    "head": "dde725a74d7c85258f0a086ea28888298dd135af",
+    "scope": "actual integer exception limsup on X<n<=2X; fixed slices condition on n mod 216",
+    "overall_numerator": "224202027299178",
+    "fixed_mod216_numerator": "226886965867679",
+    "denominator": "1000000000000000000",
+    "score_scale": "1000000000000000",
+    "score_total": "155940044968311763172",
+    "score_maximum": "730590323972772871",
+    "worst_classes": [
+      71,
+      179
+    ],
+    "effective_finite_threshold": false
+  },
+  "verification": {
+    "physical_per_slice": 3220063,
+    "physical_occurrences": 695533608,
+    "eligibility_lists": 114,
+    "full_right_classes": 7552,
+    "histogram_sha256": "265555016f9e1546241563f1307c0c388a9a5d33f17f37914730942151e167f0",
+    "full_winner_sha256": "b1ef0031604f7e66b443801f359a204382e660b7348d035de4d67f6ad969e3fe",
+    "precision": {
+      "profiles": 1337344,
+      "rational_controls": 108,
+      "fallbacks": 0,
+      "binary64_above_extended": 1344
+    },
+    "transcript": "exact dependency histogram line followed by exact published log",
+    "final_aggregation": "complete replacement, no prior deductions applied"
+  },
+  "h91": {
+    "pr": 1524,
+    "head": "e40fd43cb110e4d21639e083fe7dbac12ed67118",
+    "range": "odd admissible squarefree 1<h<=10^82 and integer 1<=r<=exp(10^46), D=2hr^2",
+    "native_local_control": {
+      "h": 17,
+      "r": 4278125,
+      "D": 622280019531250,
+      "passes": 7
+    },
+    "tenth_positive": "open"
+  },
+  "dependencies": {
+    "1529": {
+      "pinned_executables": [
+        1491,
+        1488,
+        367
+      ],
+      "mathematical": [
+        1491,
+        1484,
+        1174,
+        208,
+        212,
+        238
+      ],
+      "comparison": [
+        1513,
+        1520
+      ]
+    },
+    "1524": {
+      "mathematical": [
+        1519,
+        1507
+      ],
+      "protected_controls": [
+        1436,
+        1249
+      ]
+    }
+  },
+  "ancestry_asserted": false
+}

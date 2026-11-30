@@ -1,0 +1,21 @@
+{
+  "id": "pinned",
+  "argv": [
+    "python3",
+    "-u",
+    "-I",
+    "-B",
+    "pinned.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 74.879644,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pinned.stdout",
+    "sha256": "b7117e84e504938bfee6462c962c22568d41a4125830a9bda3da99897c552190"
+  },
+  "stderr": {
+    "path": "receipts/pinned.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
