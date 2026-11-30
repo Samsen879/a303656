@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Independently verify the whole early-difference ordinary-height and pure-high triangle-equality anchor obstructions.
+
 Independently verify the two conductor-averaged beyond-BV regimes and the exact near-root frontier.
 
 Independently check the exact hard-cut prime-window main term and moving complementary slice.

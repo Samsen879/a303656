@@ -4738,6 +4738,27 @@
           "kind": "conductor-first regrouping protects full box near square root"
         }
       ]
+    },
+    {
+      "wave": 83,
+      "manifest": "wave-83/manifest.json",
+      "source_map": "wave-83/source-map.json",
+      "verified": [
+        "#1362: original native n>3^100000 H for full stated positive-square anchor class; higher-height integrality remains open.",
+        "#1365: either sign, all stated pure triangle equality normals; original plane-only control misses the same exact nonzero error off plane."
+      ],
+      "release_side_followups": [
+        {
+          "from": 1362,
+          "to": 1357,
+          "kind": "original-height exclusion despite alternate-scale square controls"
+        },
+        {
+          "from": 1365,
+          "to": 1353,
+          "kind": "settles pure equality left outside real-line argument"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,20 @@
+{
+  "id": "pr-1365",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "verify.py"
+  ],
+  "cwd": "sources/pr-1365",
+  "wall_seconds": 0.495612,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1365.stdout",
+    "sha256": "dbb69758f5618d95ea158d3c8aff0eff75b1a547d5adc60f245d2318124f5857"
+  },
+  "stderr": {
+    "path": "receipts/pr-1365.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "repository": "Samsen879/a303656",
+  "anchor": {
+    "pr": 787,
+    "head": "f9aecc0e82ecb574f9d47958834d3008d86abd34"
+  },
+  "sources": [
+    {
+      "pr": 1362,
+      "head": "66eede760906fc92c2ae8f0905a8f733f9ed9e7d",
+      "git_blob": "c350e32e74342445243cff22297c724c4dadfe5f",
+      "repository_path": "analysis/native-early-delta-height-obstruction/README.md",
+      "local": "sources/pr-1362/README.md"
+    },
+    {
+      "pr": 1362,
+      "head": "66eede760906fc92c2ae8f0905a8f733f9ed9e7d",
+      "git_blob": "24779a767a8ab1ddf92300d917cffb13fc30ca9f",
+      "repository_path": "analysis/native-early-delta-height-obstruction/verify.py",
+      "local": "sources/pr-1362/verify.py"
+    },
+    {
+      "pr": 1365,
+      "head": "7830853a6627c947539c7ceb72061afc9bb1ed28",
+      "git_blob": "161dde89b37e0330e9694d02014f35d8d2201c0b",
+      "repository_path": "analysis/native-pure-triangle-equality-obstruction/README.md",
+      "local": "sources/pr-1365/README.md"
+    },
+    {
+      "pr": 1365,
+      "head": "7830853a6627c947539c7ceb72061afc9bb1ed28",
+      "git_blob": "0996b82c00022b1ab0fdd73da199d2b5bea16e74",
+      "repository_path": "analysis/native-pure-triangle-equality-obstruction/verify.py",
+      "local": "sources/pr-1365/verify.py"
+    },
+    {
+      "pr": 1357,
+      "head": "232dd597fc92dbec47309801fa16cf377150a28f",
+      "git_blob": "27b6171df388ad6de1363580c102f70d1e064674",
+      "repository_path": "analysis/native-early-delta-genuine-positive-square/README.md",
+      "local": "sources/pr-1357/README.md"
+    },
+    {
+      "pr": 1357,
+      "head": "232dd597fc92dbec47309801fa16cf377150a28f",
+      "git_blob": "9a86d8f1f5162e5c37e0fec5eb67c40cfbf0986f",
+      "repository_path": "analysis/native-early-delta-genuine-positive-square/verify.py",
+      "local": "sources/pr-1357/verify.py"
+    },
+    {
+      "pr": 1173,
+      "head": "142cea410908829d2cd46d9096a477b617bf6f26",
+      "git_blob": "91b23e367235bd206a3ded988ffcf75390511804",
+      "repository_path": "analysis/native-automatic-pure-cubic-bootstrap/README.md",
+      "local": "sources/pr-1173/README.md"
+    },
+    {
+      "pr": 1173,
+      "head": "142cea410908829d2cd46d9096a477b617bf6f26",
+      "git_blob": "7f0e72edcc6c0b0cf8bfa6e92eedfc95889b33d4",
+      "repository_path": "analysis/native-automatic-pure-cubic-bootstrap/verify.py",
+      "local": "sources/pr-1173/verify.py"
+    },
+    {
+      "pr": 1339,
+      "head": "01c94390deec84980e04c956ab724f04d4cf9b8c",
+      "git_blob": "b4727ea9ab827eafca63f15e3e14e41a559233f8",
+      "repository_path": "analysis/native-one-denominator-first-order/README.md",
+      "local": "sources/pr-1339/README.md"
+    },
+    {
+      "pr": 1339,
+      "head": "01c94390deec84980e04c956ab724f04d4cf9b8c",
+      "git_blob": "fa42f4529ad57cb4f29469d14a3dc7da2bcf58bc",
+      "repository_path": "analysis/native-one-denominator-first-order/verify.py",
+      "local": "sources/pr-1339/verify.py"
+    },
+    {
+      "pr": 1167,
+      "head": "fe9187e5675b5074d15a49f593d0a4e40dbc218f",
+      "git_blob": "19a49b048aa20eebb66c0857e0a4c44185b3c027",
+      "repository_path": "analysis/native-mixed-two-scale-3degree-closure/README.md",
+      "local": "sources/pr-1167/README.md"
+    },
+    {
+      "pr": 1333,
+      "head": "e9857927576a75cd542a8f32c775b89e84ad1f73",
+      "git_blob": "52e4630fcbf3d9ce49feb0575fdc6138e0a98257",
+      "repository_path": "analysis/native-aligned-model-integrality-exclusion/README.md",
+      "local": "sources/pr-1333/README.md"
+    }
+  ],
+  "edges": [
+    [
+      1362,
+      1357,
+      "mathematical and control",
+      "Full polynomial positive square construction with target 1131 and original negative-integrality control"
+    ],
+    [
+      1362,
+      1173,
+      "fixed input",
+      "Literal powers and numerator box; Wave 83 rederives height margins"
+    ],
+    [
+      1362,
+      1167,
+      "fixed input",
+      "Integer Gaussian coefficient contract"
+    ],
+    [
+      1362,
+      1333,
+      "fixed input and comparison",
+      "Linear T box; no Gaussian lattice needed for height argument"
+    ],
+    [
+      1365,
+      1339,
+      "mathematical",
+      "First-order orthogonality on the gcd slice"
+    ]
+  ],
+  "historical_context": [
+    {
+      "pr": 765,
+      "head": "969d79bab53340ed6aaf46f2904207ccda1ddc07",
+      "kind": "literal-label and scope context"
+    },
+    {
+      "pr": 768,
+      "head": "6ba2498138db49cef716b33bf6accd800d060edc",
+      "kind": "literal-label and scope context"
+    }
+  ],
+  "git_ancestry": {
+    "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "relationship": "The two audited heads are separate one-commit children of this base."
+  }
+}

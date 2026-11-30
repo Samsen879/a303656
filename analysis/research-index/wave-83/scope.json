@@ -1,0 +1,68 @@
+{
+  "wave": 83,
+  "anchor_787": "f9aecc0e82ecb574f9d47958834d3008d86abd34",
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_bound": {
+    "source_pr": 1185,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883775765992,
+    "each_mod216_numerator": 227576280560369,
+    "status": "unchanged"
+  },
+  "claims": [
+    {
+      "pr": 1362,
+      "head": "66eede760906fc92c2ae8f0905a8f733f9ed9e7d",
+      "proof_status": "formal rank and third coefficient independently rederived; native exact directed margins replayed",
+      "domain": "original homogeneous cubic support and integer numerator and T boxes, all differences divisible by T, exact full identities, common nonzero s=0 slice gA for g proportional to h1-h2, native positive multiplier",
+      "conclusion": "n>3^100000 H",
+      "boundary_control": {
+        "labels": [
+          626,
+          2,
+          106
+        ],
+        "target": 1131,
+        "coordinates": [
+          [
+            -8,
+            21
+          ],
+          [
+            -27,
+            20
+          ],
+          [
+            25,
+            20
+          ]
+        ],
+        "scope": "different valid 3/5 powers, smaller scale"
+      },
+      "open": "integrality at higher native heights and unrestricted ordinary height outside this formula class"
+    },
+    {
+      "pr": 1365,
+      "head": "7830853a6627c947539c7ceb72061afc9bb1ed28",
+      "proof_status": "formal directional derivative independently rederived, exact plane and off-plane controls replayed",
+      "domain": "all differences divisible by T, original homogeneous cubic y support, pure-high real linear maximal slice gcd, triangle equality with each high normal component nonzero, both signs of nonzero D",
+      "conclusion": "no complete formal identity",
+      "boundary_control": {
+        "at_plane_errors": [
+          0,
+          0
+        ],
+        "off_plane_errors": [
+          9060480000,
+          9060480000
+        ]
+      },
+      "open": "translated/low-dependent triangle normals, vanishing normal components and other gcds outside this theorem"
+    }
+  ]
+}
