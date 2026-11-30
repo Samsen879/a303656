@@ -1,0 +1,40 @@
+{
+  "wave": 94,
+  "anchor_787": "3c267ae8b2f1830aeb29bfe2eb8fe899c014538b",
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_bound": {
+    "source_pr": 1185,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883775765992,
+    "each_mod216_numerator": 227576280560369,
+    "status": "unchanged"
+  },
+  "claims": [
+    {
+      "pr": 1416,
+      "head": "c216f8d80effc6cf36ef69650854575d5a5cfe45",
+      "scope": "Natural density of frozen indices passing every inert prime p<=12000.",
+      "counts": {
+        "primes": 730,
+        "first_return_residue_visits": 326903,
+        "active_primes": 27,
+        "crt_groups": 25
+      },
+      "density_approx": "0.9180345398083322",
+      "open": "All-prime density and actual representability."
+    },
+    {
+      "pr": 1417,
+      "head": "6a28fa6d271cc4a131a1e29cd4fa1bf4bcd25931",
+      "scope": "Pointwise minimum of the two specified upper sieve envelopes and single-mark P4 size certification, fixed feasible exponents in the original #1402 box.",
+      "conclusion": "Low-band normalized main-margin upper bound < -1/32",
+      "integral_difference_independent_lower": "45511718/1000000000",
+      "open": "Actual weighted sum, P4, and improved/fiber-averaged sieve methods"
+    }
+  ]
+}

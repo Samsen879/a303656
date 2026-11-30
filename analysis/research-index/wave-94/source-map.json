@@ -1,0 +1,122 @@
+{
+  "repository": "Samsen879/a303656",
+  "anchor": {
+    "pr": 787,
+    "head": "3c267ae8b2f1830aeb29bfe2eb8fe899c014538b"
+  },
+  "sources": [
+    {
+      "pr": 1416,
+      "head": "c216f8d80effc6cf36ef69650854575d5a5cfe45",
+      "git_blob": "4fa6d88d956b667106b681d65b3efbc83cbab1f8",
+      "repository_path": "analysis/h91-pell250-inert-panel12000-density/README.md",
+      "local": "sources/pr-1416/README.md"
+    },
+    {
+      "pr": 1416,
+      "head": "c216f8d80effc6cf36ef69650854575d5a5cfe45",
+      "git_blob": "1cad41edae4b2979db315e3f6d4788664dba2cc7",
+      "repository_path": "analysis/h91-pell250-inert-panel12000-density/base_plane_verify.py",
+      "local": "sources/pr-1416/base_plane_verify.py"
+    },
+    {
+      "pr": 1416,
+      "head": "c216f8d80effc6cf36ef69650854575d5a5cfe45",
+      "git_blob": "def3436c2c78ac371eaf51ab4a6d4290d2102292",
+      "repository_path": "analysis/h91-pell250-inert-panel12000-density/verify.py",
+      "local": "sources/pr-1416/verify.py"
+    },
+    {
+      "pr": 1417,
+      "head": "6a28fa6d271cc4a131a1e29cd4fa1bf4bcd25931",
+      "git_blob": "8b72d78fb8dd0fe5ab9f4ce046a36477d0d31ae7",
+      "repository_path": "analysis/boole-native-p4-hybrid-envelope-barrier/README.md",
+      "local": "sources/pr-1417/README.md"
+    },
+    {
+      "pr": 1417,
+      "head": "6a28fa6d271cc4a131a1e29cd4fa1bf4bcd25931",
+      "git_blob": "09742512ccd59cc4959657752112d72f82442f36",
+      "repository_path": "analysis/boole-native-p4-hybrid-envelope-barrier/verify.py",
+      "local": "sources/pr-1417/verify.py"
+    },
+    {
+      "pr": 1413,
+      "head": "581595e39f994ff2e9261d3ead41070597aa01c3",
+      "git_blob": "c365b0c92cc3eefa27dc7f62d925503c723c9fad",
+      "repository_path": "analysis/boole-native-marked-upper-switching-band/README.md",
+      "local": "sources/pr-1413/README.md"
+    },
+    {
+      "pr": 1408,
+      "head": "cdee8b54157de388ca5f9773a5310042a4e55202",
+      "git_blob": "66075bb13401b6d5803983abae776506ebdab724",
+      "repository_path": "analysis/boole-native-p4-richert-certificate-barrier/README.md",
+      "local": "sources/pr-1408/README.md"
+    },
+    {
+      "pr": 1402,
+      "head": "cfe42c28281e401825a260143b1f26a9ba33d732",
+      "git_blob": "639a1c8a782b49f74dccb13bbb7b282a55c23e9b",
+      "repository_path": "analysis/boole-one-prime-rough-eight-lower-bound/README.md",
+      "local": "sources/pr-1402/README.md"
+    },
+    {
+      "pr": 1400,
+      "head": "97e535952ed09c24a4bb191fce80ea26f3c8bb20",
+      "git_blob": "ba283697aba8c9b637e538ab197fb8b0751058c9",
+      "repository_path": "analysis/h91-pell250-square-direction-plane/README.md",
+      "local": "sources/pr-1400/README.md"
+    },
+    {
+      "pr": 1400,
+      "head": "97e535952ed09c24a4bb191fce80ea26f3c8bb20",
+      "git_blob": "1cad41edae4b2979db315e3f6d4788664dba2cc7",
+      "repository_path": "analysis/h91-pell250-square-direction-plane/verify.py",
+      "local": "sources/pr-1400/verify.py"
+    },
+    {
+      "pr": 1410,
+      "head": "73dbac92bc516535f64fe4b72768844113f6946f",
+      "git_blob": "1a8a0d2e01ab9157360a1bd018ccd9e5f32aec05",
+      "repository_path": "analysis/h91-pell250-index-transverse-two-prime/README.md",
+      "local": "sources/pr-1410/README.md"
+    }
+  ],
+  "edges": [
+    [
+      1416,
+      1400,
+      "math and frozen inputs",
+      "Literal plane and beta constants"
+    ],
+    [
+      1416,
+      1410,
+      "math",
+      "Transverse index law and determinant parity"
+    ],
+    [
+      1417,
+      1402,
+      "frozen math",
+      "Original macro-box"
+    ],
+    [
+      1417,
+      1408,
+      "math",
+      "One-mark Richert design and linear envelope"
+    ],
+    [
+      1417,
+      1413,
+      "math",
+      "Exact two-form Selberg denominator and interval error"
+    ]
+  ],
+  "git_ancestry": {
+    "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "relationship": "Separate one-commit draft heads on this common base."
+  }
+}

@@ -4969,6 +4969,27 @@
           "kind": "conditional geometric compression"
         }
       ]
+    },
+    {
+      "wave": 94,
+      "manifest": "wave-94/manifest.json",
+      "source_map": "wave-94/source-map.json",
+      "verified": [
+        "#1416: all 730 first returns, 27 active primes, 25 genuinely coprime groups and exact finite local survival 0.9180345398083322 verified.",
+        "#1417: exact Selberg denominator, φ(168Cℓ) normalization and negative margin below −1/32 verified for specified proof envelope only. Actual sign and P4 remain open."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1416",
+          "to": "#1410",
+          "kind": "exact finite panel density"
+        },
+        {
+          "from": "#1417",
+          "to": "#1413",
+          "kind": "optimal hybrid proof limitation"
+        }
+      ]
     }
   ]
 }
