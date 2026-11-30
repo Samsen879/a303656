@@ -5463,6 +5463,31 @@
           "kind": "excludes old corridor using frozen 463"
         }
       ]
+    },
+    {
+      "wave": 115,
+      "manifest": "wave-115/manifest.json",
+      "source_map": "wave-115/source-map.json",
+      "verified": [
+        "#1548: explicit shifted error 10^28 D Y^(31/32), D=1024^(2^257), and explicit native Gaussian raw second-moment upper error; exact dyadic recurrence and pretrace normalization. Finite representation cutoff is a distinct transfer task."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1548",
+          "to": "#197",
+          "kind": "makes shifted-convolution input quantitative"
+        },
+        {
+          "from": "#1548",
+          "to": "#376",
+          "kind": "uses explicit reciprocal-order tail"
+        },
+        {
+          "from": "#1548",
+          "to": "#1534",
+          "kind": "supplies raw-moment entrance condition"
+        }
+      ]
     }
   ]
 }

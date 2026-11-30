@@ -1,0 +1,20 @@
+{
+  "id": "manuscript-finite",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/replay.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.05507,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/manuscript-finite.stdout",
+    "sha256": "9e7f6a55b3840a87c6c5cf35d4e6bc68205a445fe35ce9a73a28d294bfb813a8"
+  },
+  "stderr": {
+    "path": "receipts/manuscript-finite.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
