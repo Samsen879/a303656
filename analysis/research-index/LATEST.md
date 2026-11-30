@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Independent complete five-box real-height rational-window proof and all 4,846 empty integer seed coordinate sets (#1456), with finite positive and omitted-label controls. #1453 verified split-class odd Kummer independence, cyclotomic intersection and exact conditional prime proportions only; no actual index-density claim. #1454 global caps unchanged this wave.
+
 Independent full replay and separate native-address aggregation of #1454: 416 profiles improve, 159 / 216 slices decrease, worst 35 and 143, new true-integer limsup caps 224.883760290489 ppm overall and 227.576254883743 ppm on each fixed mod-216 slice. No finite threshold. #1455 verified exact local four-marker improvement only.
 
 Two native Pell boxes independently eliminate at 5^8 and each retains exactly two groups at 5^7, with exact real-height and seed completeness (#1451). Rational quartic to integral Gaussian descent is independently verified (#1450); only inert primes dividing literal C can obstruct local quartic points, and literal C remains UNKNOWN. Global integer bounds at #1447 remained the verified caps in this wave; #1454 queued for Wave 101.

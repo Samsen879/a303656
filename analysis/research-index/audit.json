@@ -5157,6 +5157,32 @@
           "kind": "strict-local-four-marker-inverse-moment-gain"
         }
       ]
+    },
+    {
+      "wave": 102,
+      "manifest": "wave-102/manifest.json",
+      "source_map": "wave-102/source-map.json",
+      "verified": [
+        1456,
+        1453
+      ],
+      "release_side_followups": [
+        {
+          "from": 1456,
+          "to": 1451,
+          "kind": "real-height-extension-no-final-modal-seed-search"
+        },
+        {
+          "from": 1453,
+          "to": 1449,
+          "kind": "adds-exact-split-prime-conditional-density"
+        },
+        {
+          "from": 1453,
+          "to": 1445,
+          "kind": "same-root-not-independent-refinement"
+        }
+      ]
     }
   ]
 }

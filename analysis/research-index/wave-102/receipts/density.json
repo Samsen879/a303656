@@ -1,0 +1,20 @@
+{
+  "id": "density",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "density.py"
+  ],
+  "cwd": "sources/pr-1453",
+  "wall_seconds": 0.116799,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/density.stdout",
+    "sha256": "0f06dcbb2036ca97861ee3ffa86f9013490b94d3a93e94a5d71557161e32187d"
+  },
+  "stderr": {
+    "path": "receipts/density.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

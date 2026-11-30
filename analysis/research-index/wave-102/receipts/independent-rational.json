@@ -1,0 +1,21 @@
+{
+  "id": "independent-rational",
+  "argv": [
+    "python3",
+    "-u",
+    "-I",
+    "-B",
+    "independent-rational.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 12.732593,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-rational.stdout",
+    "sha256": "3b1928c58c93a3807fc1af96dfdc60a55bdb653b9d62b26c8668de0095fd8141"
+  },
+  "stderr": {
+    "path": "receipts/independent-rational.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

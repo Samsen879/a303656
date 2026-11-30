@@ -1,0 +1,19 @@
+{
+  "id": "b401",
+  "argv": [
+    "python3",
+    "-B",
+    "b401_control.py"
+  ],
+  "cwd": "sources/pr-1456",
+  "wall_seconds": 0.048612,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/b401.stdout",
+    "sha256": "fe46eaadbe87e57dd2844b9beccd5c3b467565d4dfb0b7db2595c4a96ff8969c"
+  },
+  "stderr": {
+    "path": "receipts/b401.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

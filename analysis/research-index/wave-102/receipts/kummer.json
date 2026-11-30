@@ -1,0 +1,20 @@
+{
+  "id": "kummer",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "kummer.py"
+  ],
+  "cwd": "sources/pr-1453",
+  "wall_seconds": 0.025693,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/kummer.stdout",
+    "sha256": "4765bd318527211cf6fc1c801b77e64174e61809e54af4121c0aae6a3edf5717"
+  },
+  "stderr": {
+    "path": "receipts/kummer.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
