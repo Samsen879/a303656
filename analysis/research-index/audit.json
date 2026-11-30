@@ -4906,6 +4906,27 @@
           "kind": "verified normalization and reference"
         }
       ]
+    },
+    {
+      "wave": 91,
+      "manifest": "wave-91/manifest.json",
+      "source_map": "wave-91/source-map.json",
+      "verified": [
+        "#1400: two-direction norm-plane equivalence, exact Gaussian gcd recovery and native local gates verified. Off-orbit positive only.",
+        "#1402: per-fiber main term uses φ(168C); averaged Euler weighting preserves true XL-order relaxed prime + P8. No true two-prime lower bound."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1400",
+          "to": "#1382",
+          "kind": "direction-independent exact reformulation"
+        },
+        {
+          "from": "#1402",
+          "to": "#1398",
+          "kind": "unconditional relaxed lower bound; corrected local normalization"
+        }
+      ]
     }
   ]
 }

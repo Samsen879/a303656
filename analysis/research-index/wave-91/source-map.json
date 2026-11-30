@@ -1,0 +1,108 @@
+{
+  "repository": "Samsen879/a303656",
+  "anchor": {
+    "pr": 787,
+    "head": "50693af876fa168827fff14ccf719020c83ec8d1"
+  },
+  "sources": [
+    {
+      "pr": 1400,
+      "head": "97e535952ed09c24a4bb191fce80ea26f3c8bb20",
+      "git_blob": "ba283697aba8c9b637e538ab197fb8b0751058c9",
+      "repository_path": "analysis/h91-pell250-square-direction-plane/README.md",
+      "local": "sources/pr-1400/README.md"
+    },
+    {
+      "pr": 1400,
+      "head": "97e535952ed09c24a4bb191fce80ea26f3c8bb20",
+      "git_blob": "1cad41edae4b2979db315e3f6d4788664dba2cc7",
+      "repository_path": "analysis/h91-pell250-square-direction-plane/verify.py",
+      "local": "sources/pr-1400/verify.py"
+    },
+    {
+      "pr": 1402,
+      "head": "cfe42c28281e401825a260143b1f26a9ba33d732",
+      "git_blob": "639a1c8a782b49f74dccb13bbb7b282a55c23e9b",
+      "repository_path": "analysis/boole-one-prime-rough-eight-lower-bound/README.md",
+      "local": "sources/pr-1402/README.md"
+    },
+    {
+      "pr": 1402,
+      "head": "cfe42c28281e401825a260143b1f26a9ba33d732",
+      "git_blob": "14037aec2aceec2c72cad1a06189a510db713242",
+      "repository_path": "analysis/boole-one-prime-rough-eight-lower-bound/verify.py",
+      "local": "sources/pr-1402/verify.py"
+    },
+    {
+      "pr": 1398,
+      "head": "140771d0549bca93b95d6eb6a1e9ca71d7948659",
+      "git_blob": "f3ac7b73b9a23ef442afeab117e1b8bd3e507e21",
+      "repository_path": "analysis/boole-two-prime-actual-reference-normalization/README.md",
+      "local": "sources/pr-1398/README.md"
+    },
+    {
+      "pr": 1393,
+      "head": "d284f3e817302c206408f06811cf434aa5c21212",
+      "git_blob": "a99e67939bf84ca281f9e7479083cee5a3aa4b97",
+      "repository_path": "analysis/boole-two-rough-actual-prime-fiber/README.md",
+      "local": "sources/pr-1393/README.md"
+    },
+    {
+      "pr": 1305,
+      "head": "88bb9ba900baea7dd1416ca1fc5d25d4890f9f0c",
+      "git_blob": "6359f2260ac9d356f35d694e4782d78599672bcb",
+      "repository_path": "analysis/r12_soft_weight_positive_proportion/README.md",
+      "local": "sources/pr-1305/README.md"
+    },
+    {
+      "pr": 1382,
+      "head": "dc785152ac7d6956c95633b75e00da5ea69ac7ff",
+      "git_blob": "7719aeb2b4f09a41f61442685462b29e5df1fe3c",
+      "repository_path": "analysis/h91-pell250-infinite-class-subprogressions/README.md",
+      "local": "sources/pr-1382/README.md"
+    },
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "repository_path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "local": "sources/pr-213/verify_nine.py"
+    }
+  ],
+  "edges": [
+    [
+      1400,
+      213,
+      "frozen input",
+      "Original beta and CRT exponents"
+    ],
+    [
+      1400,
+      1382,
+      "comparison",
+      "Joint D classes and inherited e73"
+    ],
+    [
+      1402,
+      1398,
+      "math",
+      "Clean harmonic averaging and original labels"
+    ],
+    [
+      1402,
+      1393,
+      "math",
+      "Actual original affine window"
+    ],
+    [
+      1402,
+      1305,
+      "math",
+      "Shared-order control of label differences"
+    ]
+  ],
+  "git_ancestry": {
+    "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "relationship": "Separate one-commit draft heads on this base."
+  }
+}

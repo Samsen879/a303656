@@ -1,0 +1,45 @@
+{
+  "wave": 91,
+  "anchor_787": "50693af876fa168827fff14ccf719020c83ec8d1",
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_bound": {
+    "source_pr": 1185,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883775765992,
+    "each_mod216_numerator": 227576280560369,
+    "status": "unchanged"
+  },
+  "claims": [
+    {
+      "pr": 1400,
+      "head": "97e535952ed09c24a4bb191fce80ea26f3c8bb20",
+      "scope": "Exact integer equivalence for literal frozen +25, all joint D; leading norm square gap restricted to L=A² and C<=2Z-1.",
+      "control": {
+        "Z": 4,
+        "denominator": 25,
+        "original_pair": [
+          348,
+          99
+        ],
+        "on_frozen_orbit": false
+      },
+      "e73": 17108403,
+      "open": "No tenth frozen positive."
+    },
+    {
+      "pr": 1402,
+      "head": "cfe42c28281e401825a260143b1f26a9ba33d732",
+      "scope": "New clean D=1 fixed macro-box under original target cells and weights, r2 prime and p with no prime factor<X^.115",
+      "result": "actual weighted count asymp X log X, Omega(p)<=8",
+      "correction": "The unsifted per-fiber prime reference has denominator phi(168C), not a uniform asymp with C; average C/phi(C) in the upper harmonic sum.",
+      "strict_BV_gap": "3/2000",
+      "lower_sieve_ratio": "233/115",
+      "open": "Both readings prime and full Boolean mixed moment"
+    }
+  ]
+}

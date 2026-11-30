@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Independent exact +25 norm plane and corrected unconditional prime plus P8 reference.
+
 Independent audit of adaptive one-error complexity and the native two-prime reference scale.
 
 Independent nonunit aligned p-adic cubic gate and mixed degree-2p Smith law.
