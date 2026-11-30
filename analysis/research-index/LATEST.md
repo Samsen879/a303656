@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 64** independently verifies first fixed K5(7) chart extinction at least uniform precision 11^19 (#1257/#1258). Ordinary coefficient exclusion fully replayed; 9,317 direct root checks and 3,993 inherited release receipts with spot checks. The zero chart fully replayed. No other chart or whole key implication.
+
 **Wave 63** verifies all 47 actual negative rows jointly with seven positive identities on one Pell family (#1249/#1252), nine rational-function exclusions, and #1250's fixed-fiber death plus full-prefix surviving witness. The earlier #213 nine positives are for a different family and never added.
 
 **Wave 62** independently checks the 38→40 joint Pell gate chain (#1244, #1247), the fixed-level Frobenius selected infinite bridges (#1246), and the local genus-one rotation claim (#1248). #1249's full negative panel and #1252's seven positives are tracked as subsequent, not independently verified by this wave.

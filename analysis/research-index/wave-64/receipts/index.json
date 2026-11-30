@@ -1,0 +1,150 @@
+{
+  "runs_this_wave": [
+    {
+      "id": "1257-original",
+      "argv": [
+        "timeout",
+        "300s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/1257/verify.py"
+      ],
+      "cwd": ".",
+      "wall_seconds": 300.002933,
+      "exit_code": 124,
+      "stdout": {
+        "path": "receipts/1257-original.stdout",
+        "sha256": "f01637fb51402e49ba25da99f97471c6c3e76e519935e603310282ab9f4a56e0"
+      },
+      "stderr": {
+        "path": "receipts/1257-original.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "1257-parameters",
+      "argv": [
+        "timeout",
+        "90s",
+        "bash",
+        "-c",
+        "python3 -I -S -B sources/1257/source17.py < sources/1257/REPLAY.txt"
+      ],
+      "cwd": ".",
+      "wall_seconds": 3.205373,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/1257-parameters.stdout",
+        "sha256": "af3b9f445a12aca6094cc91010d809df730fa3289755ccfd44635f8cf9b7a4da"
+      },
+      "stderr": {
+        "path": "receipts/1257-parameters.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "1257-representatives",
+      "argv": [
+        "timeout",
+        "150s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/1257/verify.py",
+        "--representatives-only"
+      ],
+      "cwd": ".",
+      "wall_seconds": 150.017794,
+      "exit_code": 124,
+      "stdout": {
+        "path": "receipts/1257-representatives.stdout",
+        "sha256": "7f98104447cc5fb01df0dc3527c7c305a45f761cf33f58f4d72b790517e242e0"
+      },
+      "stderr": {
+        "path": "receipts/1257-representatives.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "1258-original",
+      "argv": [
+        "timeout",
+        "120s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/1258/verify.py",
+        "sources/1257/source17.py"
+      ],
+      "cwd": ".",
+      "wall_seconds": 3.740144,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/1258-original.stdout",
+        "sha256": "46bacff6f1d497c37315d30ee3c8c616d8e876f3f04e4065883d61c272eae79a"
+      },
+      "stderr": {
+        "path": "receipts/1258-original.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "independent",
+      "argv": [
+        "timeout",
+        "120s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "check.py",
+        "--ledger"
+      ],
+      "cwd": ".",
+      "wall_seconds": 35.389349,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/independent.stdout",
+        "sha256": "b14663d5889521f8b2f375cec1eda179e2fb3ea42f563de96d9e3277fed3352e"
+      },
+      "stderr": {
+        "path": "receipts/independent.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "1257_replay_scope": {
+    "local_completed_allroot_cosets": 7,
+    "local_completed_raw_keys": 9317,
+    "remaining_raw_full_cosets": 3,
+    "publisher_only_raw_keys_outside_samples": 3993,
+    "publisher_prior_completed_raw_keys": 13310,
+    "local_completed_roots_records": [
+      "ALLROOTS (27, 22, 9) 1331 b240516a26e2c0c8138d1f8f4aa17789cb0cc9f718f58e95ea811de79c4463ac",
+      "ALLROOTS (1, 1, 0) 1331 311d08f261252a850dcb9a1bf1f746fb5fc3edce5d740cbaed513149c7f124d5",
+      "ALLROOTS (32, 29, 10) 1331 76683a7f155aa4bc85a1f9e419b9b8a7bf5859e46bf6656849098c0d88b25ae7",
+      "ALLROOTS (21, 18, 6) 1331 31c50a5d2ff627b9cd6671060f0cbb19b62d00d381175e71eb0045c80275916f",
+      "ALLROOTS (34, 23, 10) 1331 be35025760a0c51f689980ece1f8a8565fb504739967cfd822e8f345f82e9402",
+      "ALLROOTS (5, 0, 0) 1331 821f4424d3389ceb63c34858106363070fb8e9a953ff60786bba901deddb6558",
+      "ALLROOTS (19, 13, 4) 1331 2b044fde60ebbfa415cde86cbe348e0566c48b675d3b69d44b98d5ed0717eb8f"
+    ],
+    "remaining_full_coset_records_from_publisher": [
+      "ALLROOTS (29, 16, 7) 1331 18375c2c4c7071e3bfad42d3f5e3278e129997602179acc583c39786a0dd542b",
+      "ALLROOTS (30, 24, 7) 1331 826e941f215cf752b0a84c0323f8cba4a96e26343ea02d88818eb69de7cd0ced",
+      "ALLROOTS (22, 15, 4) 1331 352ce3fad1737ba289e73df0544b1f927e9fc30a7d8976441177d4ec8ea8377f"
+    ],
+    "local_representatives_PACK": 21,
+    "local_representatives_SHEET": 20,
+    "local_representatives_COVER16_reached": false
+  },
+  "publisher_prior_receipt": {
+    "path": "sources/1257/REPLAY.txt",
+    "sha256": "0acaefea49820325a6f15a0cd7d157a3928aff8e24ba1722d7521a9ef84ab1d7",
+    "exit_code": 0,
+    "COVER16_line": "COVER16 21 1275488111466776823620518215528913213128221 ed55b7681ea9d77b7bb52c6ef759e9590089718852b42a144599caefaa13a37a 868caf08e82ae93bcb4f362ec542ba2fcccc41bfc8cb2bc2e40725a16fed6b10"
+  }
+}

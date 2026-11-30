@@ -1,0 +1,21 @@
+{
+  "previous": "followup-dependencies-63.json",
+  "edges": [
+    {
+      "from": 1233,
+      "to": 1257,
+      "kind": "ordinary coset parameter transport expands 23 tested balls to 13,310 physical keys on the same chart"
+    },
+    {
+      "from": 1225,
+      "to": 1258,
+      "kind": "s=0 fixed corner overlap only; classifies the complete zero-address coset separately"
+    },
+    {
+      "from": 1257,
+      "to": 1258,
+      "kind": "shared frozen exact evaluator and disjoint chart portions"
+    }
+  ],
+  "not_git_ancestry": true
+}
