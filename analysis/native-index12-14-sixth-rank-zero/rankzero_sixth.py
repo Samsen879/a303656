@@ -187,7 +187,7 @@ for i,u in ((12,8),(14,1)):
                     ctl["-"] = (al,v,w,cert,y)
                 shapes[e,B.rank,d,max(map(sum,CP),default=-1),roots] += 1
                 local[B.rank,roots] += 1
-                k6 += p**(10-B.rank)*roots
+                k6 += p**(15-B.rank)*roots
             if k5:
                 records.append((raw(al,O,2)[1],k5,k6,
                                 sorted((a,b,c) for (a,b),c in local.items())))
@@ -196,12 +196,12 @@ for i,u in ((12,8),(14,1)):
     assert len(records)==len({z[0] for z in records})=={12:77,14:66}[i]
     assert ctl["+"][0]==ctl["-"][0]
     assert tables=={
-        12:{(22*p*p,0):33,(22*p*p,p**11):22,(p**4,p**12):11,(p**3,p**11):11},
-        14:{(22*p*p,0):33,(22*p*p,p**11):22,(p**4,21*p**11):11},
+        12:{(22*p*p,0):33,(22*p*p,p**16):22,(p**4,p**17):11,(p**3,p**16):11},
+        14:{(22*p*p,0):33,(22*p*p,p**16):22,(p**4,21*p**16):11},
     }[i]
     h = r.digest(sorted(records))
     assert h=={
-        12:"98606f8a395e11d25aea843da18ed76c5e3033fbc6bbbc4ab81342b18222a747",
-        14:"a3089b8bf2ad5c2eb0a61479f70b985f7cab19d93cf41ed9ee6a4b878d1aec2d",
+        12:"5aac8f49bd119eca99e4c4424fb874893a63657f955dac0c97e7ac355a4a978b",
+        14:"6c91a84421589f42dfc1add88063c8043fca0fad0b7834a29da904b0e3988f76",
     }[i]
     print(i,tables,shapes,sum(z[2] for z in records),h,ctl)
