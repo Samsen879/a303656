@@ -4591,6 +4591,27 @@
           "kind": "closed ordinary and zero physical coverage in named chart set"
         }
       ]
+    },
+    {
+      "wave": 76,
+      "manifest": "wave-76/manifest.json",
+      "source_map": "wave-76/source-map.json",
+      "verified": [
+        "#1323: inverse-sum remainder and noncoprime cofactor checked; independent box constrains 2198→352; no true covariance equality.",
+        "#1321: real-window Gaussian/tilt limits and relative mass hold only for coprime refinements; noncoprime negative control verified."
+      ],
+      "release_side_followups": [
+        {
+          "from": 1323,
+          "to": 1318,
+          "kind": "transfers the moving near-root regime beyond fixed-power false passes"
+        },
+        {
+          "from": 1321,
+          "to": 1314,
+          "kind": "tilt is blind to small moving CRT scarcity cells"
+        }
+      ]
     }
   ]
 }

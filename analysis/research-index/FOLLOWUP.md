@@ -1,5 +1,7 @@
 # 发布时增补
 
+Verify near-square-root false-pass L² transfer and the blind soft-root statistic across genuine refining cells.
+
 Verify the true conditional-mean martingale and exact finite physical atlas.
 
 Audit real fixed-modulus lower-tail mass and the weighted shared-order CRT choice.
