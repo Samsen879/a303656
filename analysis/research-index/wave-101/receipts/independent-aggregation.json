@@ -1,0 +1,25 @@
+{
+  "id": "independent-aggregation",
+  "argv": [
+    "python3",
+    "-u",
+    "-B",
+    "independent-aggregation.py",
+    "sources/pr-1454/triple_overlay.py",
+    "sources/pr-1447/screen.py",
+    "sources/pr-367/replay.py",
+    "sources/pr-1174/refine.py",
+    "sources/pr-1185/two_buckets.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 187.376429,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-aggregation.stdout",
+    "sha256": "4fe21ad1041d5ec213e39e8b5922db21879ed6115becd3780112516bedebbae5"
+  },
+  "stderr": {
+    "path": "receipts/independent-aggregation.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

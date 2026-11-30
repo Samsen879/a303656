@@ -1,0 +1,76 @@
+{
+  "wave": 101,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "best": {
+    "pr": 1454,
+    "head": "e7d1dd2a005b94fd5c7ad0e39f3054ce0fdde30f",
+    "state": "open draft at pin",
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883760290489,
+    "each_mod216_numerator": 227576254883743,
+    "worst_slices": [
+      35,
+      143
+    ],
+    "slices": 216,
+    "phases": 36,
+    "eligibility_lists": 114,
+    "seed_addresses_per_slice": 3220063,
+    "improving_profiles": 416,
+    "reduced_slices": 159,
+    "new_total": "15641421317545057914472705",
+    "new_max": "73280987802970795973267",
+    "additional_reduction": "318483976772193280",
+    "kind": "true integer exception limsup on X<n<=2X and each fixed mod-216 class",
+    "finite_threshold": false,
+    "baseline": {
+      "pr": 1447,
+      "head": "c51fd9bf2506a7582436644ca7a199e06b4ba7fd",
+      "row_file": "baseline-1447-slices.json",
+      "sha256": "6d3cff50a5895f9c0071eb2194c7dbba28883c0c3320ca3ffb0508decf9b0f42"
+    },
+    "proof_input": 1448,
+    "executable_inputs": [
+      1447,
+      367,
+      1174,
+      1185
+    ],
+    "executable_input_sha256": [
+      "82aa88b0daa3bc58b42ff273ca3d046c9c6af48a6eaebbfb799a59c3628dafc2",
+      "ed24fce486e16634b514d7aae09830b81285b24501cab1c828f1a62e987948e1",
+      "ee1f6e20b215b1cf5517673d28381069f7451e8655054b8bbedcdee00e856e86",
+      "c6328652db2cd7f86bbc11f20cb23aee653dd162c2cb83107cd6d787c576d147"
+    ],
+    "integer_transfer": 212,
+    "slice_file": "slice-totals.json"
+  },
+  "four_marker": {
+    "pr": 1455,
+    "head": "a2dc38d09329d17a5b6af1a47b22e9f58a41814c",
+    "state": "open draft at pin",
+    "seed": 566731091,
+    "phase": [
+      0,
+      5
+    ],
+    "marks": [
+      43,
+      127,
+      883,
+      211
+    ],
+    "active_addresses": 9387,
+    "nonzero_intersections": 9105,
+    "scale": 1000000000000000,
+    "deduction_floor": 2334244403,
+    "gain_floor": 30836647,
+    "prior": 1448,
+    "global_cap": false
+  }
+}

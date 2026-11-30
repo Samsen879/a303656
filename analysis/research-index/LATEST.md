@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Independent full replay and separate native-address aggregation of #1454: 416 profiles improve, 159 / 216 slices decrease, worst 35 and 143, new true-integer limsup caps 224.883760290489 ppm overall and 227.576254883743 ppm on each fixed mod-216 slice. No finite threshold. #1455 verified exact local four-marker improvement only.
+
 Two native Pell boxes independently eliminate at 5^8 and each retains exactly two groups at 5^7, with exact real-height and seed completeness (#1451). Rational quartic to integral Gaussian descent is independently verified (#1450); only inert primes dividing literal C can obstruct local quartic points, and literal C remains UNKNOWN. Global integer bounds at #1447 remained the verified caps in this wave; #1454 queued for Wave 101.
 
 Independently verified the actual integer exception limsup: #1447 improves the overall bound to 224.883764869477 ppm and the bound for each fixed mod-216 slice to 227.576261407869 ppm, worst 23 and 131. Full references, pre-rounding 216 totals, and frozen hashes are in Wave 99. #1448 independently verified at one seed only; no effective finite threshold or pointwise conclusion.

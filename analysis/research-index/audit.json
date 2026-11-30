@@ -5126,6 +5126,37 @@
           "kind": "extends-to-rational-quartic-points"
         }
       ]
+    },
+    {
+      "wave": 101,
+      "manifest": "wave-101/manifest.json",
+      "source_map": "wave-101/source-map.json",
+      "verified": [
+        1454,
+        1455
+      ],
+      "release_side_followups": [
+        {
+          "from": 1454,
+          "to": 1447,
+          "kind": "improves-global-and-fixed-slice-caps"
+        },
+        {
+          "from": 1454,
+          "to": 1448,
+          "kind": "exact-three-marker-extension"
+        },
+        {
+          "from": 1455,
+          "to": 1454,
+          "kind": "local-four-mark-tool-no-global-reprojection"
+        },
+        {
+          "from": 1455,
+          "to": 1448,
+          "kind": "strict-local-four-marker-inverse-moment-gain"
+        }
+      ]
     }
   ]
 }
