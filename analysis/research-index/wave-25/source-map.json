@@ -1,0 +1,477 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline": {
+    "pr": 787,
+    "head": "e0028c8bf9f635f677295666339786a913ad25a1",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "file": "sources/787/FOLLOWUP.md",
+    "blob": "7c31591ed9a276615202148555cf148efbbb2d32"
+  },
+  "prs": [
+    {
+      "pr": 787,
+      "head": "e0028c8bf9f635f677295666339786a913ad25a1",
+      "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+      "state": "open",
+      "draft": true,
+      "files": []
+    },
+    {
+      "pr": 1013,
+      "head": "143d05cd5a51d631d72931312d07779737da4ac6",
+      "title": "Separate eight full conductors and quantify the near-frequency obstruction",
+      "state": "open",
+      "draft": true,
+      "files": [
+        [
+          "analysis/native-eight-read-full-conductor-near-frequency/README.md",
+          "bf26c1ffdcc3829b8c76193bbbc6793838d65daa"
+        ],
+        [
+          "analysis/native-eight-read-full-conductor-near-frequency/replay-output.txt",
+          "8ae2b90f7d4b3f00e34fa81eaecb37d28e76d842"
+        ],
+        [
+          "analysis/native-eight-read-full-conductor-near-frequency/replay.mjs",
+          "1fa30126f1f45c1e749bf57e9cd1e11da7d5716e"
+        ]
+      ]
+    },
+    {
+      "pr": 1014,
+      "head": "88917de9a3089e153c6c9a039e4f3853c4955929",
+      "title": "Close the complete K9(5) fourteenth-layer census and isolate true tail carries",
+      "state": "open",
+      "draft": true,
+      "files": [
+        [
+          "analysis/native-k95-p14-full-tail-precision-census/README.md",
+          "51617efc78a30e56a7fc62f84b8df8924e76fe95"
+        ],
+        [
+          "analysis/native-k95-p14-full-tail-precision-census/k95_14.out",
+          "789f04ed836f4130a7b0721eefd1beb811ec6fce"
+        ],
+        [
+          "analysis/native-k95-p14-full-tail-precision-census/k95_14.py",
+          "d6babaabe1eaae17ec75854ad3c20cf890bfe9c2"
+        ],
+        [
+          "analysis/native-k95-p14-full-tail-precision-census/raw_k95_p14.py",
+          "48bfb0d98f23a0f01303631832734921597c879d"
+        ]
+      ]
+    },
+    {
+      "pr": 1015,
+      "head": "49cbaade0a65a6e0be6dd43230774e8f6cadfa56",
+      "title": "Bound exact five-adic weight depth and compress a conditional partial-factor search",
+      "state": "open",
+      "draft": true,
+      "files": [
+        [
+          "analysis/literal-rank7-unit-depth-size-and-line-lattice/README.md",
+          "3be974ebd625f086640cc5eb0b65f2dc571a302d"
+        ],
+        [
+          "analysis/literal-rank7-unit-depth-size-and-line-lattice/replay-output.txt",
+          "50a33b51090b1b1e219e326a001fab07c0cd6b80"
+        ],
+        [
+          "analysis/literal-rank7-unit-depth-size-and-line-lattice/replay.py",
+          "63f0b8438260683fac1895c5c88293146cc5f1f2"
+        ]
+      ]
+    },
+    {
+      "pr": 1016,
+      "head": "86f233aee85e4c269a9508884d1a06507cfe95b8",
+      "title": "Pay all multi-point fibres in the native two-anchor far-axis support",
+      "state": "open",
+      "draft": true,
+      "files": [
+        [
+          "analysis/native-two-anchor-multipoint-fibre-selim/README.md",
+          "95735c4766a915aabbcb3beb070ad724152e6972"
+        ],
+        [
+          "analysis/native-two-anchor-multipoint-fibre-selim/replay-output.txt",
+          "2149568f04caeae5ea16b6b928cd19df20eb706f"
+        ],
+        [
+          "analysis/native-two-anchor-multipoint-fibre-selim/replay.mjs",
+          "5484083a3a3d057cf9265eaa216f607195410c32"
+        ]
+      ]
+    },
+    {
+      "pr": 1017,
+      "head": "74d6f33e1205e161ffb47f9489516c7dfe1211d1",
+      "title": "Recover original native tail rows 28 and 29 from a corrected ten-digit cache",
+      "state": "open",
+      "draft": true,
+      "files": [
+        [
+          "analysis/native-sparse-p10-tail-2829-read/README.md",
+          "d63937660d6f49c9f36546a2586c75fb65733f27"
+        ],
+        [
+          "analysis/native-sparse-p10-tail-2829-read/read2829.out",
+          "cc9c9016ee0a7751a094cf7896d2d89f9981645c"
+        ],
+        [
+          "analysis/native-sparse-p10-tail-2829-read/read2829.py",
+          "639a24f148b827bc3714a5abb5f4e680b244e95a"
+        ],
+        [
+          "analysis/native-sparse-p10-tail-2829-read/verify_read2829.py",
+          "83e771a14666e9f62ccfa3720af04204ac19ef70"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "pr": 1013,
+      "head": "143d05cd5a51d631d72931312d07779737da4ac6",
+      "path": "analysis/native-eight-read-full-conductor-near-frequency/README.md",
+      "blob": "bf26c1ffdcc3829b8c76193bbbc6793838d65daa",
+      "file": "sources/1013/README.md"
+    },
+    {
+      "pr": 1013,
+      "head": "143d05cd5a51d631d72931312d07779737da4ac6",
+      "path": "analysis/native-eight-read-full-conductor-near-frequency/replay-output.txt",
+      "blob": "8ae2b90f7d4b3f00e34fa81eaecb37d28e76d842",
+      "file": "sources/1013/replay-output.txt"
+    },
+    {
+      "pr": 1013,
+      "head": "143d05cd5a51d631d72931312d07779737da4ac6",
+      "path": "analysis/native-eight-read-full-conductor-near-frequency/replay.mjs",
+      "blob": "1fa30126f1f45c1e749bf57e9cd1e11da7d5716e",
+      "file": "sources/1013/replay.mjs"
+    },
+    {
+      "pr": 1014,
+      "head": "88917de9a3089e153c6c9a039e4f3853c4955929",
+      "path": "analysis/native-k95-p14-full-tail-precision-census/README.md",
+      "blob": "51617efc78a30e56a7fc62f84b8df8924e76fe95",
+      "file": "sources/1014/README.md"
+    },
+    {
+      "pr": 1014,
+      "head": "88917de9a3089e153c6c9a039e4f3853c4955929",
+      "path": "analysis/native-k95-p14-full-tail-precision-census/k95_14.out",
+      "blob": "789f04ed836f4130a7b0721eefd1beb811ec6fce",
+      "file": "sources/1014/k95_14.out"
+    },
+    {
+      "pr": 1014,
+      "head": "88917de9a3089e153c6c9a039e4f3853c4955929",
+      "path": "analysis/native-k95-p14-full-tail-precision-census/k95_14.py",
+      "blob": "d6babaabe1eaae17ec75854ad3c20cf890bfe9c2",
+      "file": "sources/1014/k95_14.py"
+    },
+    {
+      "pr": 1014,
+      "head": "88917de9a3089e153c6c9a039e4f3853c4955929",
+      "path": "analysis/native-k95-p14-full-tail-precision-census/raw_k95_p14.py",
+      "blob": "48bfb0d98f23a0f01303631832734921597c879d",
+      "file": "sources/1014/raw_k95_p14.py"
+    },
+    {
+      "pr": 1015,
+      "head": "49cbaade0a65a6e0be6dd43230774e8f6cadfa56",
+      "path": "analysis/literal-rank7-unit-depth-size-and-line-lattice/README.md",
+      "blob": "3be974ebd625f086640cc5eb0b65f2dc571a302d",
+      "file": "sources/1015/README.md"
+    },
+    {
+      "pr": 1015,
+      "head": "49cbaade0a65a6e0be6dd43230774e8f6cadfa56",
+      "path": "analysis/literal-rank7-unit-depth-size-and-line-lattice/replay-output.txt",
+      "blob": "50a33b51090b1b1e219e326a001fab07c0cd6b80",
+      "file": "sources/1015/replay-output.txt"
+    },
+    {
+      "pr": 1015,
+      "head": "49cbaade0a65a6e0be6dd43230774e8f6cadfa56",
+      "path": "analysis/literal-rank7-unit-depth-size-and-line-lattice/replay.py",
+      "blob": "63f0b8438260683fac1895c5c88293146cc5f1f2",
+      "file": "sources/1015/replay.py"
+    },
+    {
+      "pr": 1016,
+      "head": "86f233aee85e4c269a9508884d1a06507cfe95b8",
+      "path": "analysis/native-two-anchor-multipoint-fibre-selim/README.md",
+      "blob": "95735c4766a915aabbcb3beb070ad724152e6972",
+      "file": "sources/1016/README.md"
+    },
+    {
+      "pr": 1016,
+      "head": "86f233aee85e4c269a9508884d1a06507cfe95b8",
+      "path": "analysis/native-two-anchor-multipoint-fibre-selim/replay-output.txt",
+      "blob": "2149568f04caeae5ea16b6b928cd19df20eb706f",
+      "file": "sources/1016/replay-output.txt"
+    },
+    {
+      "pr": 1016,
+      "head": "86f233aee85e4c269a9508884d1a06507cfe95b8",
+      "path": "analysis/native-two-anchor-multipoint-fibre-selim/replay.mjs",
+      "blob": "5484083a3a3d057cf9265eaa216f607195410c32",
+      "file": "sources/1016/replay.mjs"
+    },
+    {
+      "pr": 1017,
+      "head": "74d6f33e1205e161ffb47f9489516c7dfe1211d1",
+      "path": "analysis/native-sparse-p10-tail-2829-read/README.md",
+      "blob": "d63937660d6f49c9f36546a2586c75fb65733f27",
+      "file": "sources/1017/README.md"
+    },
+    {
+      "pr": 1017,
+      "head": "74d6f33e1205e161ffb47f9489516c7dfe1211d1",
+      "path": "analysis/native-sparse-p10-tail-2829-read/read2829.out",
+      "blob": "cc9c9016ee0a7751a094cf7896d2d89f9981645c",
+      "file": "sources/1017/read2829.out"
+    },
+    {
+      "pr": 1017,
+      "head": "74d6f33e1205e161ffb47f9489516c7dfe1211d1",
+      "path": "analysis/native-sparse-p10-tail-2829-read/read2829.py",
+      "blob": "639a24f148b827bc3714a5abb5f4e680b244e95a",
+      "file": "sources/1017/read2829.py"
+    },
+    {
+      "pr": 1017,
+      "head": "74d6f33e1205e161ffb47f9489516c7dfe1211d1",
+      "path": "analysis/native-sparse-p10-tail-2829-read/verify_read2829.py",
+      "blob": "83e771a14666e9f62ccfa3720af04204ac19ef70",
+      "file": "sources/1017/verify_read2829.py"
+    },
+    {
+      "pr": 787,
+      "head": "e0028c8bf9f635f677295666339786a913ad25a1",
+      "path": "analysis/research-index/FOLLOWUP.md",
+      "file": "sources/787/FOLLOWUP.md",
+      "blob": "7c31591ed9a276615202148555cf148efbbb2d32"
+    },
+    {
+      "pr": 787,
+      "head": "e0028c8bf9f635f677295666339786a913ad25a1",
+      "path": "analysis/research-index/README.md",
+      "file": "sources/787/initial-index.md",
+      "blob": "08f4130c6ed2413ac64806805d0430b6e4398e95"
+    },
+    {
+      "pr": 787,
+      "head": "e0028c8bf9f635f677295666339786a913ad25a1",
+      "path": "analysis/research-index/wave-22/coverage.json",
+      "file": "sources/787/wave-22-coverage.json",
+      "blob": "738585b5d559834d81bc1f414798b1444e63f657"
+    },
+    {
+      "pr": 787,
+      "head": "e0028c8bf9f635f677295666339786a913ad25a1",
+      "path": "analysis/research-index/wave-23/coverage.json",
+      "file": "sources/787/wave-23-coverage.json",
+      "blob": "03b5c70d0d77bbf3e21b3edaae60e0d5cb218292"
+    },
+    {
+      "pr": 787,
+      "head": "e0028c8bf9f635f677295666339786a913ad25a1",
+      "path": "analysis/research-index/wave-24/coverage.json",
+      "file": "sources/787/wave-24-coverage.json",
+      "blob": "25d307f1112b7495e1d0037c5d6cbc270ef48812"
+    },
+    {
+      "pr": 787,
+      "head": "e0028c8bf9f635f677295666339786a913ad25a1",
+      "path": "analysis/research-index/wave-24/q4-addresses.json",
+      "file": "sources/787/wave-24-q4-addresses.json",
+      "blob": "38ea9966926d0e9a89b0bab9f3c423f6ff04da37"
+    },
+    {
+      "pr": 345,
+      "head": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+      "path": "analysis/r12_index76_literal_first_failure/replay_summary.txt",
+      "blob": "13ccd6efe8d2309b8c2a6f96e9787e4d2189a70e",
+      "file": "sources/345/replay_summary.txt"
+    },
+    {
+      "pr": 980,
+      "head": "68df6f88162b8b2e8c263afb7287a52dfda900a2",
+      "path": "analysis/native-signed-crt-cross-address-energy/README.md",
+      "blob": "fe5e98a3e2a0472a032bb48468f7dad74f11bd6e",
+      "file": "sources/980/README.md"
+    },
+    {
+      "pr": 998,
+      "head": "3689ef9478e32e64101f6d8be71e1f6822993268",
+      "path": "analysis/native-k97-p14-mixed-precision-interpolation-veto/README.md",
+      "blob": "760d160048cecb52e5f3d82ec9e1555ba3423d73",
+      "file": "sources/998/README.md"
+    },
+    {
+      "pr": 1002,
+      "head": "d174c00f8b2bc3c5f6fcd73bd68aca13e141aeb9",
+      "path": "analysis/native-four-slot-selected-row15-reader/README.md",
+      "blob": "60671e30d2fa87cd1c892f69e9ab864e85f199f9",
+      "file": "sources/1002/README.md"
+    },
+    {
+      "pr": 1003,
+      "head": "9878a9f40a37030c778a3654750abf3e8c244125",
+      "path": "analysis/native-partner-character-isolate-true-read-sign/README.md",
+      "blob": "c6f19ec38ff899ef34d56ab5aa50915e979c2320",
+      "file": "sources/1003/README.md"
+    },
+    {
+      "pr": 345,
+      "head": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+      "path": "analysis/r12_index76_literal_first_failure/parent_ledger.txt",
+      "blob": "52fcfbed273e6c644e9a56e38ca04c03d4725c99",
+      "file": "sources/345/parent_ledger.txt"
+    },
+    {
+      "pr": 345,
+      "head": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+      "path": "analysis/r12_index76_literal_first_failure/plane_certificate.py",
+      "blob": "3550fec839034d88103aa7e2f75f036d67e552a4",
+      "file": "sources/345/plane_certificate.py"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/root.log",
+      "blob": "5456891355f59191c022a0e25de947308d2ce983",
+      "file": "sources/367/root.log"
+    },
+    {
+      "pr": 693,
+      "head": "f563e903d1c083157a5ff3f94d906ce220a12cdf",
+      "path": "analysis/r12-index76-complete-19487171-parent-audit/proof.md",
+      "blob": "c865953ab2eb1c2b4d9f98cc16647fd79c722145",
+      "file": "sources/693/proof.md"
+    },
+    {
+      "pr": 356,
+      "head": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+      "path": "analysis/r12_global_fixed68_fibre_discounts/README.md",
+      "blob": "3c08f8abb03c404e9f9b492847465843cb5289d8",
+      "file": "sources/356/README.md"
+    },
+    {
+      "pr": 993,
+      "head": "10cf923f26bc9ba2248113bb6fe19085616e5cfe",
+      "path": "analysis/native-k92-p14-affine-chart-transport/README.md",
+      "blob": "27d3f4b3c0a719b808b42f69bf950d6159fd021a",
+      "file": "sources/993/README.md"
+    },
+    {
+      "pr": 972,
+      "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "path": "analysis/native-j9-p13-complete-key-partition/README.md",
+      "blob": "2be1cafdb7521fca878b406a6e2673097757b13c",
+      "file": "sources/972/README.md"
+    },
+    {
+      "pr": 771,
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+      "blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5",
+      "file": "sources/771/README.md"
+    },
+    {
+      "pr": 1011,
+      "head": "a37be3c0cc4ea4b9b92dd828fed240debaa384f7",
+      "path": "analysis/native-far-shift-cross-address-prime-reuse/README.md",
+      "blob": "8cdb29b3741e6371bd7f0c81b338d0abfc8e2961",
+      "file": "sources/1011/README.md"
+    },
+    {
+      "pr": 1012,
+      "head": "846a74d6e9b295911552d4d07f950be098e388eb",
+      "path": "analysis/literal-rank7-five-adic-unit-event/README.md",
+      "blob": "c32f0092510333264ba06b7b260fe8879035879e",
+      "file": "sources/1012/README.md"
+    },
+    {
+      "pr": 1002,
+      "path": "analysis/native-four-slot-selected-row15-reader/read15.py",
+      "blob": "c10e1527b11f59cc0e0fb5ece483f837c6287f1a",
+      "head": "d174c00f8b2bc3c5f6fcd73bd68aca13e141aeb9",
+      "file": "sources/1002/read15.py"
+    },
+    {
+      "pr": 1008,
+      "head": "8f4f222fb0031f1c9b345757593e08f951242d49",
+      "path": "analysis/native-two-row-read-from-eleven-cache/README.md",
+      "blob": "f2400ebe29d420f267df2392625f250b21d79dea",
+      "file": "sources/1008/README.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": 1011,
+      "target": 1013,
+      "role": "Eight-distinct far-axis remainder"
+    },
+    {
+      "source": 1003,
+      "target": 1013,
+      "role": "True signed read weights"
+    },
+    {
+      "source": 972,
+      "target": 1014,
+      "role": "Full p13 chart cover"
+    },
+    {
+      "source": 993,
+      "target": 1014,
+      "role": "Pinned stack procedure"
+    },
+    {
+      "source": 1008,
+      "target": 1014,
+      "role": "Selected row limitations"
+    },
+    {
+      "source": 1012,
+      "target": 1015,
+      "role": "Principal-unit orientation event"
+    },
+    {
+      "source": 1013,
+      "target": 1016,
+      "role": "Full conductor near region"
+    },
+    {
+      "source": 1011,
+      "target": 1016,
+      "role": "Exact hard-window address"
+    },
+    {
+      "source": 1014,
+      "target": 1017,
+      "role": "Tail precision evidence"
+    },
+    {
+      "source": 1002,
+      "target": 1017,
+      "role": "Fixed reader setup"
+    },
+    {
+      "source": 771,
+      "target": 1017,
+      "role": "Original arithmetic stack"
+    },
+    {
+      "source": 345,
+      "target": 693,
+      "role": "Exact plane ledger input provenance"
+    }
+  ]
+}

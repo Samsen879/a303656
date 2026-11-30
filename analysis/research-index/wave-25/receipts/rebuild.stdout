@@ -1,0 +1,5 @@
+validated 33 frozen phases and three canonical digests
+fail6 (1, 1029475, 389731, 1542525, 759801, 1744043, 1645820, 730037, 1002676, 1323055, 1607908, 1488030, 119330, 866411, 1722094, 216304, 932598, 198160, 1556128, 994141, 1598522, 810388, 702306, 1454134, 506553, 10, 42, 116, 882, 29, 22, 77) [(14, 10), (15, 1), (26, 10), (27, 8)]
+PASS original prefix through q4_tenth 203.858s
+PASS original cross-chart assertions, 121 rows and index1 0.271s
+{"rows": 121, "final_ledger_sha256": "022902ec79043ed8695c8555de9f36969f129aecb07963c4a454b61e7f392503", "canonical_digest": "c7781f5eb5490bcb0a13ef09c1618901cdba23d404c401e67a502cc7f9d41a3e", "q4_qualified_addresses": 121, "first_failure_distribution": {"6": 33, "7": 44, "8": 11, "10": 22, "11": 11}, "reused": ["Wave 22 q8 p9", "Wave 23 q8 p10", "Wave 24 signed q4 p11"], "stages_seconds": {"original prefix through q4_tenth": 203.857797, "original cross-chart assertions, 121 rows and index1": 0.270633}, "index1_original_assertions_passed": true}

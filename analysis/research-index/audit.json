@@ -3306,6 +3306,34 @@
         1015,
         1016
       ]
+    },
+    {
+      "wave": 25,
+      "manifest": "wave-25/manifest.json",
+      "source_map": "wave-25/source-map.json",
+      "verified": {
+        "345": {
+          "scope": "full ledger assembly using regenerated original prefix and final assertions plus 33 independently replayed and resealed shards",
+          "ledger_rows": 121,
+          "physical_q4_addresses": 121,
+          "pinned_git_blobs": 40,
+          "first_failure_histogram": {
+            "6": 33,
+            "7": 44,
+            "8": 11,
+            "10": 22,
+            "11": 11
+          },
+          "canonical_sha256": "c7781f5eb5490bcb0a13ef09c1618901cdba23d404c401e67a502cc7f9d41a3e"
+        },
+        "1013-1017": {
+          "independent_controls": 6
+        }
+      },
+      "release_side_followups": [
+        1018,
+        1019
+      ]
     }
   ]
 }
