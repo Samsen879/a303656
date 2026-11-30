@@ -83,3 +83,7 @@ See `verify.py`.
 
 
 Root independently replayed the exact arithmetic controls and checked the proof scope.
+
+### Fixed-slice audit clarification
+
+For the conditional-projection identity in any branch, the finer reference modulus Q_a must determine the event gate C. Replace Q_a by lcm(Q_a, modulus of C) and recompute G and the finite errors where necessary. The exact pointwise completion of squares does not require this condition, and the all-window native replay is unchanged. Wave 120 verifies this scope.
