@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Independent replay of the 16-class protected Pell exclusion and the high-containing real-linear cubic anchor obstruction.
+
 Independently verify the whole early-difference ordinary-height and pure-high triangle-equality anchor obstructions.
 
 Independently verify the two conductor-averaged beyond-BV regimes and the exact near-root frontier.

@@ -4759,6 +4759,27 @@
           "kind": "settles pure equality left outside real-line argument"
         }
       ]
+    },
+    {
+      "wave": 84,
+      "manifest": "wave-84/manifest.json",
+      "source_map": "wave-84/source-map.json",
+      "verified": [
+        "#1374: all sixteen eligible D<2126 excluded only in original protected family; original e73 unchanged. Larger D and tenth positivity open.",
+        "#1373: every stated high-containing real linear anchor obstructed with three independent original labels. Two-row genuine control reaches 771, with third remainder 737=11·67. No full cubic obstruction or global bound change."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1374",
+          "to": "#1360",
+          "kind": "extends audit"
+        },
+        {
+          "from": "#1373",
+          "to": "#1362",
+          "kind": "distinct scope"
+        }
+      ]
     }
   ]
 }

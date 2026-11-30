@@ -1,0 +1,79 @@
+{
+  "wave": 84,
+  "anchor_787": "a0774bda628408553fe90a6423287a4352765c39",
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_bound": {
+    "source_pr": 1185,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883775765992,
+    "each_mod216_numerator": 227576280560369,
+    "status": "unchanged"
+  },
+  "claims": [
+    {
+      "pr": 1374,
+      "head": "576280ec11a7cc42479407a99e38429278a17866",
+      "scope": "Original protected #213 beta exponents m=R+Mk, k>=0, and D<2126",
+      "classes": [
+        14,
+        158,
+        254,
+        302,
+        518,
+        542,
+        830,
+        878,
+        1070,
+        1214,
+        1310,
+        1358,
+        1406,
+        1670,
+        1838,
+        1934
+      ],
+      "reductions": {
+        "no_seed": [
+          254,
+          1406,
+          1934
+        ],
+        "joint_clash": [
+          14,
+          1070,
+          1358
+        ],
+        "single_prime": 10
+      },
+      "e73_mod_p_squared": 17108403,
+      "status": "independent admissibility, exact all seeds and full modular orbits reproduced",
+      "open": "Classes D>=2126 and actual tenth protected positive"
+    },
+    {
+      "pr": 1373,
+      "head": "11aeffafe21489411f729ec52748328239f6aac6",
+      "scope": "Original homogeneous cubic support, all differences divisible by T with t!=0, slice gA nonzero and g a real linear maximal gcd involving a high variable, D!=0",
+      "status": "complete formal obstruction rederived for either sign, including degenerate aligned pair",
+      "control": {
+        "target": 771,
+        "coords": [
+          [
+            7,
+            4
+          ],
+          [
+            27,
+            4
+          ]
+        ],
+        "third_remainder": 737
+      },
+      "open": "Low-only or higher-degree gcds and unrestricted cubic models"
+    }
+  ]
+}
