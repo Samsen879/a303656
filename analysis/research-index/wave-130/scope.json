@@ -1,0 +1,31 @@
+{
+  "wave":130,
+  "priority":[367,356,693,"765–774"],
+  "results":{
+    "1625":{
+      "head":"642af7b9a6620411176f470f5a05f37e335095c5",
+      "proof_dependencies":[208,376,1560,1592,1607,1616],
+      "omitted_energy_strict_upper":"1441/w",
+      "w":"3*2^364",
+      "high3_term":"400*3^-w",
+      "dyadic_kernel_factors":[1,0,4],
+      "effective_threshold":"2^(2^1209)",
+      "caps_ppm_even_odd_overall":["225.002196400802","226.887315867680","224.202377299180"],
+      "worst_slices":[71,179],
+      "retained_reference":true
+    },
+    "1623":{
+      "head":"89f0c66d6466569d0f78b567adcbdd89265b5746",
+      "true_unmarked_two_norms":true,
+      "marker_prime":53,
+      "marker_scope":"valuation-one endpoint excludes square-minus-half construction",
+      "marked_second_norm":"open",
+      "plus_Q3_function_norm":true,
+      "minus_Q3_function_norm":"open",
+      "minus_p11_function_norm":false
+    }
+  },
+  "retained_asymptotic":1529,
+  "literal_rank7_C":"UNKNOWN",
+  "git_ancestry_audited":false
+}
