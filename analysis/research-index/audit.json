@@ -3560,6 +3560,37 @@
         1086,
         1087
       ]
+    },
+    {
+      "wave": 35,
+      "manifest": "wave-35/manifest.json",
+      "source_map": "wave-35/source-map.json",
+      "verified": {
+        "1081": {
+          "join_charts": 211,
+          "p14_count": "31*11^36",
+          "ancestor_count": 16,
+          "screens": 176,
+          "scope": "rejoined six pinned full ledgers; raw points and partially rerun group 2; full coefficient regeneration not repeated in audit lane"
+        },
+        "1084-1087": {
+          "mixed_positive": true,
+          "full_squared_l2_tail": "O(Y^-3/2)",
+          "stopped_crossing_at_critical_gate": "O(Y^-1)",
+          "one_step_half_alarm": "O(Y^-2)",
+          "unresolved": [
+            "entry lower tail",
+            "integer Boolean orthogonal residual"
+          ]
+        }
+      },
+      "release_side_followups": [
+        1088,
+        1089,
+        1090,
+        1091,
+        1092
+      ]
     }
   ]
 }

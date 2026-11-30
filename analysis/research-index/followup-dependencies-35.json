@@ -1,0 +1,36 @@
+{
+  "previous": "followup-dependencies-34.json",
+  "edges": [
+    {
+      "from": 1081,
+      "to": 1092,
+      "type": "mathematical_comparison",
+      "scope": "full 211 charts both, distinct keys and distinct coordinate choices"
+    },
+    {
+      "from": 1087,
+      "to": 1088,
+      "type": "mathematical_premise",
+      "scope": "entry would supply stopped theorem; criterion unproved"
+    },
+    {
+      "from": 1088,
+      "to": 1091,
+      "type": "mathematical_continuation",
+      "scope": "weighted conductor decomposition of relative variance"
+    },
+    {
+      "from": 1082,
+      "to": 1090,
+      "type": "mathematical_premise",
+      "scope": "remaining pure-real QR branch excluded in same bounded model"
+    },
+    {
+      "from": 1086,
+      "to": 1089,
+      "type": "mathematical_premise",
+      "scope": "fixed factor orientation transports whole parent certificate to four restricted strips"
+    }
+  ],
+  "not_git_ancestry": true
+}
