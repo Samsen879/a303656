@@ -1,5 +1,7 @@
 # 发布时增补
 
+Independently verify the native primitive Gaussian direction and joint deep sieve; record read-only legacy errata
+
 Verify the genus-16 Picard descent and finite Gaussian orientation controls
 
 Independently verify the scaled double norm and the fixed-center 7-adic depth bound

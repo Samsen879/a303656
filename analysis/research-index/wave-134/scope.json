@@ -1,0 +1,49 @@
+{
+  "wave": 134,
+  "priority": [367, 356, 693, "765–774"],
+  "results": {
+    "1644": {
+      "head": "547facd3bd6d7e47b29305b8748e3a40c5881570",
+      "status": "proof and independently reconstructed integer controls verified",
+      "original_exponents": true,
+      "norm_labels": ["H", "h2"],
+      "primitive_direction_norm": 13,
+      "controls": [
+        {"U_low32": 3983127259, "fano_primes": [1181, 53], "inert_failures": []},
+        {"U_low32": 2750686779, "fano_primes": [1181, 29, 53], "inert_failures": [7], "v7_exactly_one_labels": [1, 3, 5, 7]}
+      ],
+      "inert_panel": [7, 11, 19, 23, 31, 101399],
+      "old_axis_U_low32": 555120443,
+      "old_factor_swap_discriminants_mod73": [20, 42, 42, 20],
+      "full_original_seven_marker_witness": "open"
+    },
+    "1645": {
+      "head": "b6e5600b63b998471964ef9a0265953446fe1c57",
+      "status": "block theorem proved and native fixture independently enumerated",
+      "native_prime": 11,
+      "start_depth": 2,
+      "periods": [420, 13860],
+      "outer_pairs": 2860,
+      "physical_pairs": 2859,
+      "outer_depth3_and_depth4": [260, 23],
+      "physical_survivors": 2620,
+      "physical_even_baseline_error": "-3/4",
+      "scope": "one inert prime on ordered joint live blocks after separate nonunit transients"
+    },
+    "57": {
+      "head": "04418339242a0fd4a03b5f9eb8de8cbef033f548",
+      "status": "local erratum independently verified",
+      "correct_tail_lower_endpoint": "272223782641/273683830455",
+      "strict_collision_inclusion": [193, 97, 17],
+      "collision_cardinalities_in_inclusion_order": [16, 32, 96]
+    }
+  },
+  "dependency_edges": [
+    {"from": 1644, "to": 1640, "kind": "frozen_input", "scope": "old original-exponent axis factor pair only; independently rebuilt"},
+    {"from": 1644, "to": 1633, "kind": "comparison", "scope": "previous scaled full-marker witness in Wave 132"},
+    {"from": 1645, "to": 1643, "kind": "mathematical_predecessor", "scope": "ordered single-axis depth and native controls; dual-axis proof independently derived"}
+  ],
+  "git_ancestry_audited": false,
+  "retained_asymptotic": 1529,
+  "retained_effective": {"pr": 1629, "threshold": "2^(2^328)", "caps_ppm_even_odd_overall": ["225.002196400802", "226.887315867680", "224.202377299180"]}
+}

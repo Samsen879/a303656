@@ -5878,6 +5878,27 @@
           "kind": "strengthens"
         }
       ]
+    },
+    {
+      "wave": 134,
+      "manifest": "wave-134/manifest.json",
+      "source_map": "wave-134/source-map.json",
+      "verified": [
+        1644,
+        1645
+      ],
+      "release_side_followups": [
+        {
+          "from": 1644,
+          "to": 1633,
+          "kind": "specializes"
+        },
+        {
+          "from": 1645,
+          "to": 1643,
+          "kind": "strengthens"
+        }
+      ]
     }
   ]
 }
