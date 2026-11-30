@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 63** verifies all 47 actual negative rows jointly with seven positive identities on one Pell family (#1249/#1252), nine rational-function exclusions, and #1250's fixed-fiber death plus full-prefix surviving witness. The earlier #213 nine positives are for a different family and never added.
+
 **Wave 62** independently checks the 38→40 joint Pell gate chain (#1244, #1247), the fixed-level Frobenius selected infinite bridges (#1246), and the local genus-one rotation claim (#1248). #1249's full negative panel and #1252's seven positives are tracked as subsequent, not independently verified by this wave.
 
 **Wave 61** independently checks #1238's actual 33 Pell negative rows and 17 original assignment exclusions, #1239's unbounded reader treewidth with peelable cyclotomic chains, and #1243's crossed-chain error and rank-two control. No full-panel or new integer density claim.

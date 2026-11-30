@@ -1,0 +1,20 @@
+{
+  "id": "1250-original",
+  "argv": [
+    "timeout",
+    "180s",
+    "node",
+    "sources/1250/verify.js"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.152771,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1250-original.stdout",
+    "sha256": "2291b7094ab32a4f4a1c3df2b911f4b599ad5dff4f1a654c21d99185763cd103"
+  },
+  "stderr": {
+    "path": "receipts/1250-original.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
