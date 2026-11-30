@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+**Wave 131.** Verified #1629's Euler-weighted smaller physical stopping threshold X≥2^(2^328), with strict 224.202377299180 ppm overall, 226.887315867680 worst odd and 225.002196400802 worst even. Independently verified #1632 actual entering-height variance 5432/7605 and retained label multiplicity. No pointwise or asymptotic change.
+
 **Wave 130.** Verified #1625 all-conductor Euler upper 1441/w for the original reference and the strict 224.202377299180 ppm overall and 226.887315867680 ppm worst odd actual caps for every real X≥2^(2^1209). #1629 smaller same-cap threshold lines pending audit. Verified #1623 true unmarked double-norm and exact p=53 obstruction to the square-half subroute, no fully marked early second witness.
 
 **Wave 129.** Independent verification of #1618: for every fixed algebraic chart there are only finitely many actual Pell indices with integer D and square F; ineffective, no all-chart or isolated-exception cutoff. Verified #1620 fixed-quotient dyadic and ternary lifts yet strict failure at the real place. #1616 effective and #1529 asymptotic scores unchanged.

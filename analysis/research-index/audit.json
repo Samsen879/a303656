@@ -5814,6 +5814,27 @@
           "kind": "separate-unmarked-true-control-and-final-marker-gate"
         }
       ]
+    },
+    {
+      "wave": 131,
+      "manifest": "wave-131/manifest.json",
+      "source_map": "wave-131/source-map.json",
+      "verified": [
+        1629,
+        1632
+      ],
+      "release_side_followups": [
+        {
+          "from": 1625,
+          "to": 1629,
+          "kind": "same-cap-smaller-physical-stopping-threshold"
+        },
+        {
+          "from": 1604,
+          "to": 1632,
+          "kind": "actual-entering-height-projection"
+        }
+      ]
     }
   ]
 }
