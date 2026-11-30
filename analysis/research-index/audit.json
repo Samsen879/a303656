@@ -1,0 +1,2581 @@
+{
+  "schema_version": 1,
+  "repository": {
+    "name": "Samsen879/a303656",
+    "main_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "global_status": "unresolved",
+    "snapshot_date": "2026-11-30",
+    "timezone": "Etc/UTC",
+    "highest_pr_ref_observed": 779,
+    "existing_finite_extension": {
+      "lo": 240000000001,
+      "hi": 241600000000,
+      "independent_scanners": 2,
+      "status": "repository_receipt_only"
+    }
+  },
+  "priority_prs": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "claims": [
+    {
+      "pr": 356,
+      "category": "finite",
+      "scope": "固定 S67 加 223，36×133=4,788 原生相位/目标对。每案存在同一个 CRT 父类，保留联合 5/29 符号与有条件有限翼。",
+      "result": "348499/348511（5,000,000 内物理行），缺 37,41,47,59,83,103,107,139,367,439,499,523。",
+      "open": "统一指定 n 的指数高度、全部惯性素数与整数范数尚未取得。",
+      "replay_status": "partial"
+    },
+    {
+      "pr": 367,
+      "category": "proved",
+      "scope": "真实整数例外比例的上极限。全局分母是 X<n≤2X 的整数数；逐切片分母是该固定 mod 216 切片在同一窗口的整数数。",
+      "result": "224885250841757/10^18 全局；227577731963248/10^18 任一固定切片，最坏切片 23、131。",
+      "open": "无显式有限 X 阈值，点态与零密度仍开放。",
+      "replay_status": "full"
+    },
+    {
+      "pr": 693,
+      "category": "finite",
+      "scope": "固定原四标签 (1740,1722,1688,1362)，twist 1、x0=1 的零起算 index 76 模 11 种子。",
+      "result": "全部 11^7=19487171 个 mod 121 父点分配首次灭绝层；11 个在 11^10 仍有根，11^11 首次全部灭绝。",
+      "open": "其他种子与整数 Gram 未定。合并器对 #345 使用固定账本，账本生成器另运行。",
+      "replay_status": "partial"
+    },
+    {
+      "pr": 765,
+      "category": "proved",
+      "scope": "共享 Gaussian 对角图构造同目标的三个原始整数平方和和无限四次族，保留六处标记。",
+      "result": "因子 1591；首点 H<n₀<10^84·9^C<H²，H=3^C+5^C。",
+      "open": "普通高度三重目标开放。",
+      "replay_status": "controls"
+    },
+    {
+      "pr": 766,
+      "category": "proved",
+      "scope": "受保护的第一 Pell-29 实际指数类，同一目标用亏格一选参同时给 +9,+16。",
+      "result": "八项 {0,5,9,16,17,18,26,29}，47 负门，2t+73≡17108403 (mod 4259²)。",
+      "open": "原 Pell-250 九正族的第十项开放。",
+      "replay_status": "controls"
+    },
+    {
+      "pr": 767,
+      "category": "proved",
+      "scope": "B=4,220，固定 a≡B (mod 432) 的 mod 432·343 子单元；重复标签计重。对 log(X)·E(T²)/|Λ|² 取 limsup。",
+      "result": "相对相同架构只读单根的筛，上界常数至少降 (2/a★)·234/527725；两个子单元联合 11/31 一阶事件 436/76725。",
+      "open": "全局例外率及 #553 原归一化上界仍由各自链给出。",
+      "replay_status": "controls"
+    },
+    {
+      "pr": 768,
+      "category": "proved",
+      "scope": "本原移动方向给同目标两个早标签实际范数，保留六处标记。",
+      "result": "H<n<2H，且 n−H<10^28·5^(C/2)·3^(C/4)；第三余量有确切两平方条件和一组奇 23 赋值否决。",
+      "open": "通过 23 的局部正控尚未给第三范数。",
+      "replay_status": "controls"
+    },
+    {
+      "pr": 769,
+      "category": "proved",
+      "scope": "原 #553 切片 4 mod 216、每对一个 mod 432 活跃纤维、同支持的完整奇赋值局部均值饱和。",
+      "result": "同一主常数 πℋ/32；真实端点误差 O(X/log⁸X)，每对原生计数。",
+      "open": "同支持更小的真实首项需要额外有符号端点估计。",
+      "replay_status": "controls"
+    },
+    {
+      "pr": 770,
+      "category": "proved",
+      "scope": "旧 Pell-29 相位整类排除 +13；新实指数类去掉 23、43、59 三个阻断，仍保八正、47 负门、原 e=73。",
+      "result": "+4、+13 同目标正控 t=444365752646088000，属于筛外，t+36 为范数且 e=73 余数错误。",
+      "open": "新类 +13 及 +4 仍待判定。",
+      "replay_status": "controls"
+    },
+    {
+      "pr": 771,
+      "category": "finite",
+      "scope": "index 12 模 121 三个 thin 父球 α=(8,5+2j,j,0)，j=0,1,6，原 33 行。",
+      "result": "每球 4·11^29 个 mod 11^14 根，合计 19035711566057898892973240458692。",
+      "open": "其余 11 个父球另审；#779 另报这三个父球在 11^15 灭绝。",
+      "replay_status": "full"
+    },
+    {
+      "pr": 772,
+      "category": "proved",
+      "scope": "原直接 norm-one 有理参数族，统一 +9,+16 与统一 +4 或 +13 互斥。",
+      "result": "两个 2-同源下降均 rank 0；新受保护 Pell-29 类 +1、+20 分别由 31、47 精确赋值 1 排除。",
+      "open": "隔离整数与移动参数仍开放；+4、+13 未定。",
+      "replay_status": "controls"
+    },
+    {
+      "pr": 773,
+      "category": "proved",
+      "scope": "原 #553 有序对固定 7、11 单素数支持，真实端点周期 5929；归一化端点为 (U−U_CRT)/M_X²→ℰ(r)/32。",
+      "result": "r=1 的 ℰ∈(−0.0985512,−0.0985510)；r=2 的 ℰ∈(0.0203722,0.0203724)。X=2561760 的有限上界 1249478→1249459。",
+      "open": "端点收益阶 O(log X/X)，全硬截止未投影余项仍开放。",
+      "replay_status": "controls"
+    },
+    {
+      "pr": 774,
+      "category": "proved",
+      "scope": "另一条本原方向的完整整数三重目标和无限族；固定 k,s 下因子乘积、奇偶、原同余和因子和窗口给精确充要条件。",
+      "result": "因子 45086，s=491678100994，H<n<10^30·3^(2(K+U))；该固定 s 无 n≤2H。",
+      "open": "普通高度三重目标需可增长方向满足短窗与六处同余。",
+      "replay_status": "controls"
+    }
+  ],
+  "conditional": [
+    {
+      "id": "P-007",
+      "category": "conditional",
+      "implication": "HC-A + HC-LT => o(X) actual exceptions",
+      "open": "完整幸存者下尾 HC-LT 未成立",
+      "path": "docs/THEOREM_INDEX.md"
+    },
+    {
+      "id": "C-001",
+      "category": "conditional",
+      "implication": "explicit fixed CRW(Q,E) => explicit finite reduction",
+      "open": "无已知适用的固定参数 Q,E",
+      "path": "docs/THEOREM_INDEX.md"
+    }
+  ],
+  "unresolved": [
+    "普遍表示或认证反例",
+    "共同 CRT 父类统一指定 n 的高度",
+    "普通高度六标记三重目标",
+    "原 Pell-250 同族第十正项",
+    "实际 Boolean 主项的 π/2 缺口",
+    "其余 index-12 十一父球及整体 index-76 目录"
+  ],
+  "latest_seen": [
+    {
+      "pr": 775,
+      "category": "proved",
+      "result": "原筛外 t 的 64 个固定 Gaussian 方向在两条保护相位全部排除。亏格三双覆盖可给两范数恒等式，移动方向开放。",
+      "replay_status": "source_only"
+    },
+    {
+      "pr": 776,
+      "category": "proved",
+      "result": "增长 CRT 投影的预算及模 7 投影严格负号；原 #553 归一化下为 X^-1 阶。全残项未定。",
+      "replay_status": "source_only"
+    },
+    {
+      "pr": 777,
+      "category": "proved",
+      "result": "原完整筛的精确低导子带 ≤ O(Y log²(2Y)/G)；Y=X/(log X)^(2+ε) 时低带归一化 o(1)。高导子残项未定。",
+      "replay_status": "source_only"
+    },
+    {
+      "pr": 778,
+      "category": "proved",
+      "result": "移动 K=a/b 若能完成共享范数覆盖，则 ab>m/(10^16(log m)^3)。整数差向量 K>3·10^92；仍无新增正项。",
+      "replay_status": "source_only"
+    },
+    {
+      "pr": 779,
+      "category": "finite",
+      "result": "同三薄父球在 mod 11^15 首次灭绝。132 个终端门；其他 11 父球范围外。",
+      "replay_status": "controls"
+    }
+  ],
+  "prs": {
+    "205": {
+      "title": "Rebuild and certify three complete native fifth-lift censuses",
+      "url": "https://github.com/Samsen879/a303656/pull/205",
+      "head_sha": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r10_three_native_fifth_lift_censuses/README.md",
+      "paths": [
+        "analysis/r10_three_native_fifth_lift_censuses/README.md",
+        "analysis/r10_three_native_fifth_lift_censuses/frozen/LICENSE",
+        "analysis/r10_three_native_fifth_lift_censuses/frozen/final_cpp_canonical.json",
+        "analysis/r10_three_native_fifth_lift_censuses/frozen/ramified.py",
+        "analysis/r10_three_native_fifth_lift_censuses/native.c",
+        "analysis/r10_three_native_fifth_lift_censuses/replay.py"
+      ]
+    },
+    "208": {
+      "title": "Approximate real Gaussian representation counts by a growing finite profile",
+      "url": "https://github.com/Samsen879/a303656/pull/208",
+      "head_sha": "44bbb5b97bad5ff75649cb48895be9ed92d0f390",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r10_actual_gaussian_growing_profile/README.md",
+      "paths": [
+        "analysis/r10_actual_gaussian_growing_profile/README.md",
+        "analysis/r10_actual_gaussian_growing_profile/verify.py"
+      ]
+    },
+    "212": {
+      "title": "Prove fewer than 665 per million asymptotic exceptions for real Sun representations",
+      "url": "https://github.com/Samsen879/a303656/pull/212",
+      "head_sha": "6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r10_actual_sun_exception_density/README.md",
+      "paths": [
+        "analysis/r10_actual_sun_exception_density/README.md",
+        "analysis/r10_actual_sun_exception_density/verify.py"
+      ]
+    },
+    "213": {
+      "title": "Certify a Pell family with nine positives and all 47 H91 negatives",
+      "url": "https://github.com/Samsen879/a303656/pull/213",
+      "head_sha": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r10_pell_nine_h91/README.md",
+      "paths": [
+        "analysis/r10_pell_nine_h91/README.md",
+        "analysis/r10_pell_nine_h91/independent.py",
+        "analysis/r10_pell_nine_h91/verify_nine.py"
+      ]
+    },
+    "217": {
+      "title": "Transport seventh-order Hasse jets and lift all 1,331 native rank-zero roots",
+      "url": "https://github.com/Samsen879/a303656/pull/217",
+      "head_sha": "8efc05583b5128af699a9a5e2e4b63e417edf0ac",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r11_seventh_native_rankzero/README.md",
+      "paths": [
+        "analysis/r11_seventh_native_rankzero/README.md",
+        "analysis/r11_seventh_native_rankzero/frozen/LICENSE",
+        "analysis/r11_seventh_native_rankzero/frozen/final_cpp_canonical.json",
+        "analysis/r11_seventh_native_rankzero/frozen/ramified.py",
+        "analysis/r11_seventh_native_rankzero/replay.py",
+        "analysis/r11_seventh_native_rankzero/seventh_rankzero.py",
+        "analysis/r11_seventh_native_rankzero/sixth121.py"
+      ]
+    },
+    "236": {
+      "title": "Veto all seventh-level lifts of one sixth-positive native parent",
+      "url": "https://github.com/Samsen879/a303656/pull/236",
+      "head_sha": "e86145c38e15e218f4f20aa3be94fd864e6367a2",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12_seventh_entire_parent_veto/README.md",
+      "paths": [
+        "analysis/r12_seventh_entire_parent_veto/LICENSE",
+        "analysis/r12_seventh_entire_parent_veto/README.md",
+        "analysis/r12_seventh_entire_parent_veto/audit_r12_parent.py",
+        "analysis/r12_seventh_entire_parent_veto/verify.py"
+      ]
+    },
+    "302": {
+      "title": "Certify 348,496 common-parent rows by a targeted weighted refinement",
+      "url": "https://github.com/Samsen879/a303656/pull/302",
+      "head_sha": "8c97aa7042d0be4334bdd92a4025f35df09a2bad",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/research/r12_weighted_obstruction_348496/README.md",
+      "paths": [
+        "analysis/research/r12_weighted_obstruction_348496/README.md",
+        "analysis/research/r12_weighted_obstruction_348496/joint65.py",
+        "analysis/research/r12_weighted_obstruction_348496/replay_log.txt"
+      ]
+    },
+    "307": {
+      "title": "Certify the exact 27-set local scope for a 66-row attempt",
+      "url": "https://github.com/Samsen879/a303656/pull/307",
+      "head_sha": "75bed063702283964eff432a4d035051dfa167d6",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/research/r12_11_151_fiber_local_66/README.md",
+      "paths": [
+        "analysis/research/r12_11_151_fiber_local_66/README.md",
+        "analysis/research/r12_11_151_fiber_local_66/joint66_local.py",
+        "analysis/research/r12_11_151_fiber_local_66/replay_log.txt"
+      ]
+    },
+    "321": {
+      "title": "Certify 348,497 common-parent rows through exact joined fibers",
+      "url": "https://github.com/Samsen879/a303656/pull/321",
+      "head_sha": "0f80d1032d969c542fc281ba352ddb0c33dcd3fb",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/research/r12_conditional_fibers_348497/README.md",
+      "paths": [
+        "analysis/research/r12_conditional_fibers_348497/README.md",
+        "analysis/research/r12_conditional_fibers_348497/cond6.py",
+        "analysis/research/r12_conditional_fibers_348497/control66.py",
+        "analysis/research/r12_conditional_fibers_348497/joint66.py",
+        "analysis/research/r12_conditional_fibers_348497/replay_log.txt"
+      ]
+    },
+    "323": {
+      "title": "Prove an immutable CRT join tool and a phase-local 67-row certificate",
+      "url": "https://github.com/Samsen879/a303656/pull/323",
+      "head_sha": "6558e876a6d3ea258d623357688dfecf2eb0de29",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/research/r12_crt_join_phase_local_67/README.md",
+      "paths": [
+        "analysis/research/r12_crt_join_phase_local_67/README.md",
+        "analysis/research/r12_crt_join_phase_local_67/crt_gate.py",
+        "analysis/research/r12_crt_join_phase_local_67/native67.py",
+        "analysis/research/r12_crt_join_phase_local_67/replay_log.txt"
+      ]
+    },
+    "331": {
+      "title": "A303656: certify fixed 67-row CRT extension across all branches",
+      "url": "https://github.com/Samsen879/a303656/pull/331",
+      "head_sha": "2ee6df41e8c5c3a0a266b3557c4d94c7bc4a67e8",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12_global_67_crt/README.md",
+      "paths": [
+        "analysis/r12_global_67_crt/README.md",
+        "analysis/r12_global_67_crt/global67.py",
+        "analysis/r12_global_67_crt/guard67.py",
+        "analysis/r12_global_67_crt/replay_log.txt"
+      ]
+    },
+    "334": {
+      "title": "A303656: close all eleven q=4 native parents at precision 11^11",
+      "url": "https://github.com/Samsen879/a303656/pull/334",
+      "head_sha": "0501271ca7850cfe242b17009257970d3ff1ec0e",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12_native_q4_eleventh/README.md",
+      "paths": [
+        "analysis/r12_native_q4_eleventh/README.md",
+        "analysis/r12_native_q4_eleventh/q4_eleventh.py",
+        "analysis/r12_native_q4_eleventh/q4_tenth.py",
+        "analysis/r12_native_q4_eleventh/replay_log.txt"
+      ]
+    },
+    "335": {
+      "title": "A303656: exact modular-marginal transport in a native CRT branch",
+      "url": "https://github.com/Samsen879/a303656/pull/335",
+      "head_sha": "bbb6e2c5e1b5dbba168f780eb8fbf6684c3d99e7",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12_crt_law_column_transport/README.md",
+      "paths": [
+        "analysis/r12_crt_law_column_transport/README.md",
+        "analysis/r12_crt_law_column_transport/audit_transport.py",
+        "analysis/r12_crt_law_column_transport/native_transport.py",
+        "analysis/r12_crt_law_column_transport/replay_log.txt",
+        "analysis/r12_crt_law_column_transport/transport_lp.py"
+      ]
+    },
+    "338": {
+      "title": "A303656: close the actual (1,9) fixed-68 pressure branch",
+      "url": "https://github.com/Samsen879/a303656/pull/338",
+      "head_sha": "ee0bb0e39c7ee47404e42790a997d2f990f21f5d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12_crt_transport_phase19/README.md",
+      "paths": [
+        "analysis/r12_crt_transport_phase19/README.md",
+        "analysis/r12_crt_transport_phase19/blockers72.py",
+        "analysis/r12_crt_transport_phase19/replay_log.txt",
+        "analysis/r12_crt_transport_phase19/transport9.py"
+      ]
+    },
+    "340": {
+      "title": "A303656: five-row capacity majorization gives a 224.920 ppm ceiling",
+      "url": "https://github.com/Samsen879/a303656/pull/340",
+      "head_sha": "c4a05897e65ca419d8560a741aecc8001ee9c2b9",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12_five_row_capacity_majorization/README.md",
+      "paths": [
+        "analysis/r12_five_row_capacity_majorization/README.md",
+        "analysis/r12_five_row_capacity_majorization/replay.py",
+        "analysis/r12_five_row_capacity_majorization/replay_log.txt"
+      ]
+    },
+    "341": {
+      "title": "A303656: six complementary domains close three fixed-68 phases",
+      "url": "https://github.com/Samsen879/a303656/pull/341",
+      "head_sha": "38df14a77586b5133fd501a6874473bbc1c5d9bd",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12_six_domain_crt_cover/README.md",
+      "paths": [
+        "analysis/r12_six_domain_crt_cover/README.md",
+        "analysis/r12_six_domain_crt_cover/orbit73.py",
+        "analysis/r12_six_domain_crt_cover/replay_log.txt"
+      ]
+    },
+    "345": {
+      "title": "A303656: certify the first failed layer of 121 literal index-76 parents",
+      "url": "https://github.com/Samsen879/a303656/pull/345",
+      "head_sha": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12_index76_literal_first_failure/README.md",
+      "paths": [
+        "analysis/r12_index76_literal_first_failure/README.md",
+        "analysis/r12_index76_literal_first_failure/parent_ledger.txt",
+        "analysis/r12_index76_literal_first_failure/plane_certificate.py",
+        "analysis/r12_index76_literal_first_failure/replay_summary.txt"
+      ]
+    },
+    "354": {
+      "title": "A303656: fixed 68 rows on 4,785 of 4,788 native cases",
+      "url": "https://github.com/Samsen879/a303656/pull/354",
+      "head_sha": "519b3caee89cce43eab4feebffeccdcc75f5bcd3",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12_fixed68_native_hypergraph_statewise/README.md",
+      "paths": [
+        "analysis/r12_fixed68_native_hypergraph_statewise/README.md",
+        "analysis/r12_fixed68_native_hypergraph_statewise/cert74.py",
+        "analysis/r12_fixed68_native_hypergraph_statewise/guarded74.py",
+        "analysis/r12_fixed68_native_hypergraph_statewise/replay_log.txt",
+        "analysis/r12_fixed68_native_hypergraph_statewise/residual74.py"
+      ]
+    },
+    "356": {
+      "title": "A303656: fixed 68 CRT rows on all 4,788 native cases",
+      "url": "https://github.com/Samsen879/a303656/pull/356",
+      "head_sha": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12_global_fixed68_fibre_discounts/README.md",
+      "paths": [
+        "analysis/r12_global_fixed68_fibre_discounts/README.md",
+        "analysis/r12_global_fixed68_fibre_discounts/lift75.py",
+        "analysis/r12_global_fixed68_fibre_discounts/replay_log.txt",
+        "analysis/r12_global_fixed68_fibre_discounts/verify75.py"
+      ]
+    },
+    "357": {
+      "title": "A303656: weighted separator Gram for all five rows",
+      "url": "https://github.com/Samsen879/a303656/pull/357",
+      "head_sha": "7614d43e483b732b31262726feb8f69b39131615",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12_weighted_crt_separator_spectrum/README.md",
+      "paths": [
+        "analysis/r12_weighted_crt_separator_spectrum/README.md",
+        "analysis/r12_weighted_crt_separator_spectrum/replay.py",
+        "analysis/r12_weighted_crt_separator_spectrum/replay_log.txt"
+      ]
+    },
+    "360": {
+      "title": "A303656: lossless selector grouping and weighted Gram orbit compression",
+      "url": "https://github.com/Samsen879/a303656/pull/360",
+      "head_sha": "d7a1466210eaf43da33272d3789c25fe0c2e765d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12_lossless_selector_orbit_compression/README.md",
+      "paths": [
+        "analysis/r12_lossless_selector_orbit_compression/README.md",
+        "analysis/r12_lossless_selector_orbit_compression/replay.py",
+        "analysis/r12_lossless_selector_orbit_compression/replay_log.txt"
+      ]
+    },
+    "367": {
+      "title": "Integrate weighted five-row certificate in all actual mod-216 slices",
+      "url": "https://github.com/Samsen879/a303656/pull/367",
+      "head_sha": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/.r12_weighted_integration/README.md",
+      "paths": [
+        "analysis/.r12_weighted_integration/README.md",
+        "analysis/.r12_weighted_integration/replay.py",
+        "analysis/.r12_weighted_integration/root.log"
+      ]
+    },
+    "553": {
+      "title": "Identify the exact pi-over-two gap in native Boolean pair sieving",
+      "url": "https://github.com/Samsen879/a303656/pull/553",
+      "head_sha": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/native-boolean-pair-sieve-pi-gap/README.md",
+      "paths": [
+        "analysis/native-boolean-pair-sieve-pi-gap/README.md",
+        "analysis/native-boolean-pair-sieve-pi-gap/pair_sieve_gap.py"
+      ]
+    },
+    "666": {
+      "title": "Close nine entire native index-76 mod-121 parent balls at 11^6",
+      "url": "https://github.com/Samsen879/a303656/pull/666",
+      "head_sha": "661829a0ca8071185f6914f36d2856ba54cae45f",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-native-index76-eleven-parent-line/proof.md",
+      "paths": [
+        "analysis/r12-native-index76-eleven-parent-line/proof.md",
+        "analysis/r12-native-index76-eleven-parent-line/replay.py"
+      ]
+    },
+    "672": {
+      "title": "Audit all native index-76 fifth-capable parents and close 1172 more",
+      "url": "https://github.com/Samsen879/a303656/pull/672",
+      "head_sha": "77a3a3bde2f909e2848ca9bf598cd157a926f4f9",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-native-index76-complete-sixth-census/proof.md",
+      "paths": [
+        "analysis/r12-native-index76-complete-sixth-census/proof.md",
+        "analysis/r12-native-index76-complete-sixth-census/replay.py"
+      ]
+    },
+    "674": {
+      "title": "Close 19 index-76 parents and count all ten seventh-layer survivors",
+      "url": "https://github.com/Samsen879/a303656/pull/674",
+      "head_sha": "b67945a80c5614770cea5b53084124e883a544c1",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-native-index76-seventh-29-parent-classification/proof.md",
+      "paths": [
+        "analysis/r12-native-index76-seventh-29-parent-classification/proof.md",
+        "analysis/r12-native-index76-seventh-29-parent-classification/replay.py"
+      ]
+    },
+    "678": {
+      "title": "Count all ten index-76 eighth-layer parent balls by one-square gates",
+      "url": "https://github.com/Samsen879/a303656/pull/678",
+      "head_sha": "04b01efe8ab8a6f492425bd8c0c4709f292e9dea",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-native-index76-eighth-ten-parent-classification/proof.md",
+      "paths": [
+        "analysis/r12-native-index76-eighth-ten-parent-classification/proof.md",
+        "analysis/r12-native-index76-eighth-ten-parent-classification/replay.py"
+      ]
+    },
+    "683": {
+      "title": "Count exact ninth-layer roots across the ten surviving index-76 parents",
+      "url": "https://github.com/Samsen879/a303656/pull/683",
+      "head_sha": "348845a94197d42828ab5c91713f10947f3d2d1a",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-index76-nine-layer-six-directions/proof.md",
+      "paths": [
+        "analysis/r12-index76-nine-layer-six-directions/proof.md",
+        "analysis/r12-index76-nine-layer-six-directions/replay.py"
+      ]
+    },
+    "686": {
+      "title": "Close the last ten high-level index-76 parent balls at 11^10",
+      "url": "https://github.com/Samsen879/a303656/pull/686",
+      "head_sha": "4f3c4b59f0701c26c9d21ef93a6443c373bf71a2",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-index76-ten-layer-full-ten-parent-veto/proof.md",
+      "paths": [
+        "analysis/r12-index76-ten-layer-full-ten-parent-veto/proof.md",
+        "analysis/r12-index76-ten-layer-full-ten-parent-veto/replay.py"
+      ]
+    },
+    "693": {
+      "title": "Close the entire native index-76 seed by exact 19,487,171-parent coverage",
+      "url": "https://github.com/Samsen879/a303656/pull/693",
+      "head_sha": "f563e903d1c083157a5ff3f94d906ce220a12cdf",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-index76-complete-19487171-parent-audit/proof.md",
+      "paths": [
+        "analysis/r12-index76-complete-19487171-parent-audit/audit.py",
+        "analysis/r12-index76-complete-19487171-parent-audit/proof.md"
+      ]
+    },
+    "701": {
+      "title": "Complete the native sixth-lift census for indices 12 and 14",
+      "url": "https://github.com/Samsen879/a303656/pull/701",
+      "head_sha": "a940765311fdfbbdb1c9a964adacaa606fe69c95",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/native-index12-14-sixth-rank-zero/README.md",
+      "paths": [
+        "analysis/native-index12-14-sixth-rank-zero/README.md",
+        "analysis/native-index12-14-sixth-rank-zero/rankzero_sixth.py"
+      ]
+    },
+    "708": {
+      "title": "Complete both native seventh-lift censuses through rank-zero carries",
+      "url": "https://github.com/Samsen879/a303656/pull/708",
+      "head_sha": "3ec642672a9e187bcb4cf02bdd6abe3e30ee2245",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/native-index12-14-seventh-rank-zero/README.md",
+      "paths": [
+        "analysis/native-index12-14-seventh-rank-zero/README.md",
+        "analysis/native-index12-14-seventh-rank-zero/rankzero_seventh.py"
+      ]
+    },
+    "713": {
+      "title": "Finish both native eighth-lift censuses and close the remaining rank-one line",
+      "url": "https://github.com/Samsen879/a303656/pull/713",
+      "head_sha": "266a948510c6a4ceed9a45a10cbbc10a40ac19d0",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/native-index12-14-complete-eighth-lift/README.md",
+      "paths": [
+        "analysis/native-index12-14-complete-eighth-lift/README.md",
+        "analysis/native-index12-14-complete-eighth-lift/eighth.py"
+      ]
+    },
+    "717": {
+      "title": "Count all 33 original surviving parents at ninth precision",
+      "url": "https://github.com/Samsen879/a303656/pull/717",
+      "head_sha": "42f826956de6e4aaadccab7a69e16a527c1620cc",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/native-index12-14-complete-ninth-lift/README.md",
+      "paths": [
+        "analysis/native-index12-14-complete-ninth-lift/README.md",
+        "analysis/native-index12-14-complete-ninth-lift/ninth.py"
+      ]
+    },
+    "723": {
+      "title": "Classify both native tenth-lift ledgers with exact theta carries",
+      "url": "https://github.com/Samsen879/a303656/pull/723",
+      "head_sha": "3b95ae00fb253016599eaced144a800a3818eba5",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/native-index12-14-complete-tenth-lift/README.md",
+      "paths": [
+        "analysis/native-index12-14-complete-tenth-lift/README.md",
+        "analysis/native-index12-14-complete-tenth-lift/tenth.py"
+      ]
+    },
+    "730": {
+      "title": "Close five whole native index 12 parents at eleventh precision",
+      "url": "https://github.com/Samsen879/a303656/pull/730",
+      "head_sha": "a45030e9105e5ba7a7ff1c7994b24d74ec065d5b",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/native-index12-14-complete-eleventh-lift/README.md",
+      "paths": [
+        "analysis/native-index12-14-complete-eleventh-lift/README.md",
+        "analysis/native-index12-14-complete-eleventh-lift/eleventh.py"
+      ]
+    },
+    "736": {
+      "title": "Specify an exact affine marked rational Gram witness by a single tangent map",
+      "url": "https://github.com/Samsen879/a303656/pull/736",
+      "head_sha": "635ab49b1fdce9f64a2020a4ecaa85c707af7906",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/native-effective-tangent-map-marked-rational-gram/README.md",
+      "paths": [
+        "analysis/native-effective-tangent-map-marked-rational-gram/README.md",
+        "analysis/native-effective-tangent-map-marked-rational-gram/replay.py"
+      ]
+    },
+    "739": {
+      "title": "Reduce independent original-scale Gaussian integrality to one integer target",
+      "url": "https://github.com/Samsen879/a303656/pull/739",
+      "head_sha": "b4e43655ceb1c24aef96ca1e0f17896d27cf2865",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/native-gaussian-original-scale-integer-gate/README.md",
+      "paths": [
+        "analysis/native-gaussian-original-scale-integer-gate/README.md",
+        "analysis/native-gaussian-original-scale-integer-gate/replay.py"
+      ]
+    },
+    "749": {
+      "title": "Complete twelfth-layer native lift census for indices 12 and 14",
+      "url": "https://github.com/Samsen879/a303656/pull/749",
+      "head_sha": "b71615711242782f4b987dc31dbf36b6bd45b9be",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-native-index12-14-twelfth-lifts/README.md",
+      "paths": [
+        "analysis/r12-native-index12-14-twelfth-lifts/README.md",
+        "analysis/r12-native-index12-14-twelfth-lifts/replay-output.txt",
+        "analysis/r12-native-index12-14-twelfth-lifts/twelfth.py"
+      ]
+    },
+    "756": {
+      "title": "Complete thirteenth-layer lift census for native index 12",
+      "url": "https://github.com/Samsen879/a303656/pull/756",
+      "head_sha": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-native-index12-thirteenth-lifts/README.md",
+      "paths": [
+        "analysis/r12-native-index12-thirteenth-lifts/README.md",
+        "analysis/r12-native-index12-thirteenth-lifts/replay-output.txt",
+        "analysis/r12-native-index12-thirteenth-lifts/thirteenth.py"
+      ]
+    },
+    "763": {
+      "title": "Construct a distinct Pell-150 family with seven positive offsets",
+      "url": "https://github.com/Samsen879/a303656/pull/763",
+      "head_sha": "231fb6aa5f07aaddc0c014d30c81f6292c3a3b4e",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-pell150-distinct-seven-positive-family/README.md",
+      "paths": [
+        "analysis/r12-pell150-distinct-seven-positive-family/README.md",
+        "analysis/r12-pell150-distinct-seven-positive-family/replay.py"
+      ]
+    },
+    "764": {
+      "title": "Optimize a colored Boolean sieve on the exact physical support",
+      "url": "https://github.com/Samsen879/a303656/pull/764",
+      "head_sha": "a0c63d024ca5f313fc2083fb0fe23157650f097f",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-colored-boolean-sieve-exact-gram-denominator/README.md",
+      "paths": [
+        "analysis/r12-colored-boolean-sieve-exact-gram-denominator/README.md",
+        "analysis/r12-colored-boolean-sieve-exact-gram-denominator/verify.py"
+      ]
+    },
+    "765": {
+      "title": "Construct original marked integer targets by a shared Gaussian diagonal",
+      "url": "https://github.com/Samsen879/a303656/pull/765",
+      "head_sha": "969d79bab53340ed6aaf46f2904207ccda1ddc07",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-marked-original-integer-triple-diagonal-construction/README.md",
+      "paths": [
+        "analysis/r12-marked-original-integer-triple-diagonal-construction/README.md",
+        "analysis/r12-marked-original-integer-triple-diagonal-construction/verify.py"
+      ]
+    },
+    "766": {
+      "title": "Construct eight simultaneous positives from a Pell-29 genus-one choice",
+      "url": "https://github.com/Samsen879/a303656/pull/766",
+      "head_sha": "f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-pell29-eight-positive-genus-one-selection/README.md",
+      "paths": [
+        "analysis/r12-pell29-eight-positive-genus-one-selection/README.md",
+        "analysis/r12-pell29-eight-positive-genus-one-selection/verify.py"
+      ]
+    },
+    "767": {
+      "title": "Prove a strict actual-window averaged Boolean sieve improvement",
+      "url": "https://github.com/Samsen879/a303656/pull/767",
+      "head_sha": "923b5cc1d36d13f455233e2f0bdcf7439ab864d6",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-colored-boolean-actual-window-label-average/README.md",
+      "paths": [
+        "analysis/r12-colored-boolean-actual-window-label-average/README.md",
+        "analysis/r12-colored-boolean-actual-window-label-average/verify.py"
+      ]
+    },
+    "768": {
+      "title": "Construct two marked early norms at ordinary height",
+      "url": "https://github.com/Samsen879/a303656/pull/768",
+      "head_sha": "6ba2498138db49cef716b33bf6accd800d060edc",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-marked-two-early-norms-ordinary-height/README.md",
+      "paths": [
+        "analysis/r12-marked-two-early-norms-ordinary-height/README.md",
+        "analysis/r12-marked-two-early-norms-ordinary-height/verify.py"
+      ]
+    },
+    "769": {
+      "title": "Raise exact odd-valuation precision and prove CRT-mean saturation",
+      "url": "https://github.com/Samsen879/a303656/pull/769",
+      "head_sha": "92c2a50c4eb015331ab439a556666e93cc0238c9",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-boolean-sieve-growing-precision-mean-saturation/README.md",
+      "paths": [
+        "analysis/r12-boolean-sieve-growing-precision-mean-saturation/README.md",
+        "analysis/r12-boolean-sieve-growing-precision-mean-saturation/verify.py"
+      ]
+    },
+    "770": {
+      "title": "Remove three +13 blockers without losing the 47 Pell-29 gates",
+      "url": "https://github.com/Samsen879/a303656/pull/770",
+      "head_sha": "bb5e809b506b05692852c142f88338d964804f4b",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-pell29-third-offset-obstructions-and-second-phase/README.md",
+      "paths": [
+        "analysis/r12-pell29-third-offset-obstructions-and-second-phase/README.md",
+        "analysis/r12-pell29-third-offset-obstructions-and-second-phase/verify.py"
+      ]
+    },
+    "771": {
+      "title": "Complete the thin index-12 fourteenth-lift census",
+      "url": "https://github.com/Samsen879/a303656/pull/771",
+      "head_sha": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+      "paths": [
+        "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+        "analysis/r12-native-index12-thin-fourteenth-lifts/fourteenth.py",
+        "analysis/r12-native-index12-thin-fourteenth-lifts/replay-output.txt",
+        "analysis/r12-native-index12-thin-fourteenth-lifts/verify_raw.py"
+      ]
+    },
+    "772": {
+      "title": "Rule out two direct Pell enrichments by rank-zero descent",
+      "url": "https://github.com/Samsen879/a303656/pull/772",
+      "head_sha": "6eea0e8bcfcd3b7d58ae5cabb1b32c7721d5520d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-pell-direct-fourth-positive-rank-zero-obstruction/README.md",
+      "paths": [
+        "analysis/r12-pell-direct-fourth-positive-rank-zero-obstruction/README.md",
+        "analysis/r12-pell-direct-fourth-positive-rank-zero-obstruction/verify.py"
+      ]
+    },
+    "773": {
+      "title": "Certify opposite signed endpoint corrections on native windows",
+      "url": "https://github.com/Samsen879/a303656/pull/773",
+      "head_sha": "b80801c9f122165053593eb5f2f473e73171d472",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-native-sieve-signed-endpoint-refund/README.md",
+      "paths": [
+        "analysis/r12-native-sieve-signed-endpoint-refund/README.md",
+        "analysis/r12-native-sieve-signed-endpoint-refund/verify.py"
+      ]
+    },
+    "774": {
+      "title": "Build a second full marked integer triple without factoring the label difference",
+      "url": "https://github.com/Samsen879/a303656/pull/774",
+      "head_sha": "cc422d7177ff28206aba16b8946c4e8ad3fbbfa3",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-marked-primitive-triple-factor-window/README.md",
+      "paths": [
+        "analysis/r12-marked-primitive-triple-factor-window/README.md",
+        "analysis/r12-marked-primitive-triple-factor-window/verify.py"
+      ]
+    },
+    "775": {
+      "title": "Construct a genus-three shared Gaussian cover for two Pell offsets",
+      "url": "https://github.com/Samsen879/a303656/pull/775",
+      "head_sha": "7da3db8ab0c6884bf21a199e8007678ee714ced8",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-pell29-genus-three-shared-gaussian-cover/README.md",
+      "paths": [
+        "analysis/r12-pell29-genus-three-shared-gaussian-cover/README.md",
+        "analysis/r12-pell29-genus-three-shared-gaussian-cover/verify.py"
+      ]
+    },
+    "776": {
+      "title": "Bound growing CRT endpoint projections and preserve a strict sign",
+      "url": "https://github.com/Samsen879/a303656/pull/776",
+      "head_sha": "faf30fedcd067b5067b1c9b36df805d7a72514a9",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-boolean-sieve-growing-crt-endpoint-projection/README.md",
+      "paths": [
+        "analysis/r12-boolean-sieve-growing-crt-endpoint-projection/README.md",
+        "analysis/r12-boolean-sieve-growing-crt-endpoint-projection/verify.py"
+      ]
+    },
+    "777": {
+      "title": "Separate the full low-conductor Boolean endpoint band",
+      "url": "https://github.com/Samsen879/a303656/pull/777",
+      "head_sha": "d6384256e6b98798a36fd98e3562ae15afe7ed85",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-boolean-endpoint-exact-conductor-band/README.md",
+      "paths": [
+        "analysis/r12-boolean-endpoint-exact-conductor-band/README.md",
+        "analysis/r12-boolean-endpoint-exact-conductor-band/verify.py"
+      ]
+    },
+    "778": {
+      "title": "Quantify the height required by a moving Gaussian direction",
+      "url": "https://github.com/Samsen879/a303656/pull/778",
+      "head_sha": "9e564c211a0c62f1593db70ebc1bb89fea931512",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-pell29-variable-gaussian-gap-height-bound/README.md",
+      "paths": [
+        "analysis/r12-pell29-variable-gaussian-gap-height-bound/README.md",
+        "analysis/r12-pell29-variable-gaussian-gap-height-bound/verify.py"
+      ]
+    },
+    "779": {
+      "title": "Prove fifteenth-layer extinction of the three thin index-12 parents",
+      "url": "https://github.com/Samsen879/a303656/pull/779",
+      "head_sha": "bbaae6bf492f524cb6c687d3b21e324075b20e4e",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "source_path": "analysis/r12-native-index12-thin-fifteenth-extinction/README.md",
+      "paths": [
+        "analysis/r12-native-index12-thin-fifteenth-extinction/README.md",
+        "analysis/r12-native-index12-thin-fifteenth-extinction/fifteenth.py",
+        "analysis/r12-native-index12-thin-fifteenth-extinction/replay-output.txt",
+        "analysis/r12-native-index12-thin-fifteenth-extinction/verify_raw.py"
+      ]
+    }
+  },
+  "edges": [
+    {
+      "from": 367,
+      "to": 208,
+      "type": "proof",
+      "reason": "真实整数转移的固定切片误差"
+    },
+    {
+      "from": 367,
+      "to": 212,
+      "type": "proof",
+      "reason": "真实整数固定切片 o(1) 转移"
+    },
+    {
+      "from": 367,
+      "to": 340,
+      "type": "proof",
+      "reason": "五行联合容量方差支路与旧对照"
+    },
+    {
+      "from": 367,
+      "to": 357,
+      "type": "proof",
+      "reason": "同一条件方差的加权分隔上界"
+    },
+    {
+      "from": 367,
+      "to": 360,
+      "type": "proof",
+      "reason": "按原 tie 顺序的右目标无损分组"
+    },
+    {
+      "from": 356,
+      "to": 354,
+      "type": "proof",
+      "reason": "先前 4,785 角计入总覆盖"
+    },
+    {
+      "from": 356,
+      "to": 354,
+      "type": "input",
+      "reason": "guarded74.py 和 residual74.py"
+    },
+    {
+      "from": 354,
+      "to": 341,
+      "type": "input",
+      "reason": "orbit73.py 和冻结堆栈"
+    },
+    {
+      "from": 341,
+      "to": 338,
+      "type": "input",
+      "reason": "transport9.py"
+    },
+    {
+      "from": 338,
+      "to": 331,
+      "type": "input",
+      "reason": "固定 67 及行/阶台账"
+    },
+    {
+      "from": 338,
+      "to": 335,
+      "type": "input",
+      "reason": "法列精确 LP"
+    },
+    {
+      "from": 331,
+      "to": 302,
+      "type": "input",
+      "reason": "固定行目录与较早源链"
+    },
+    {
+      "from": 331,
+      "to": 307,
+      "type": "input",
+      "reason": "joint66_local.py"
+    },
+    {
+      "from": 331,
+      "to": 321,
+      "type": "input",
+      "reason": "联合 guard 源"
+    },
+    {
+      "from": 331,
+      "to": 323,
+      "type": "input",
+      "reason": "原 φ=(1,0) 门"
+    },
+    {
+      "from": 356,
+      "to": 331,
+      "type": "comparison",
+      "reason": "固定 67 的 348498 行纪录"
+    },
+    {
+      "from": 693,
+      "to": 205,
+      "type": "proof",
+      "reason": "第四及第五提升覆盖目标集合的来源"
+    },
+    {
+      "from": 693,
+      "to": 217,
+      "type": "input",
+      "reason": "冻结原方程、目录、提升内核"
+    },
+    {
+      "from": 693,
+      "to": 345,
+      "type": "input",
+      "reason": "固定 121 父点首次失败账本"
+    },
+    {
+      "from": 693,
+      "to": 236,
+      "type": "input",
+      "reason": "合并器按 Git blob SHA 固定源码，在运行时调用"
+    },
+    {
+      "from": 693,
+      "to": 666,
+      "type": "input",
+      "reason": "合并器按 Git blob SHA 固定源码，在运行时调用"
+    },
+    {
+      "from": 693,
+      "to": 672,
+      "type": "input",
+      "reason": "合并器按 Git blob SHA 固定源码，在运行时调用"
+    },
+    {
+      "from": 693,
+      "to": 674,
+      "type": "input",
+      "reason": "合并器按 Git blob SHA 固定源码，在运行时调用"
+    },
+    {
+      "from": 693,
+      "to": 678,
+      "type": "input",
+      "reason": "合并器按 Git blob SHA 固定源码，在运行时调用"
+    },
+    {
+      "from": 693,
+      "to": 683,
+      "type": "input",
+      "reason": "合并器按 Git blob SHA 固定源码，在运行时调用"
+    },
+    {
+      "from": 693,
+      "to": 686,
+      "type": "input",
+      "reason": "合并器按 Git blob SHA 固定源码，在运行时调用"
+    },
+    {
+      "from": 765,
+      "to": 736,
+      "type": "comparison",
+      "reason": "原三标签及六个物理读数"
+    },
+    {
+      "from": 765,
+      "to": 739,
+      "type": "comparison",
+      "reason": "旧有理图上的分母门"
+    },
+    {
+      "from": 766,
+      "to": 763,
+      "type": "comparison",
+      "reason": "七正 Pell-150 不交对照"
+    },
+    {
+      "from": 766,
+      "to": 213,
+      "type": "comparison",
+      "reason": "不同 Pell-250 九正纪录"
+    },
+    {
+      "from": 767,
+      "to": 764,
+      "type": "proof",
+      "reason": "局部彩色 Gram 分母公式"
+    },
+    {
+      "from": 768,
+      "to": 765,
+      "type": "comparison",
+      "reason": "旧对角高度障碍及内联重算"
+    },
+    {
+      "from": 769,
+      "to": 553,
+      "type": "proof",
+      "reason": "原活跃纤维、归一化、算术级数尾与对照常数"
+    },
+    {
+      "from": 770,
+      "to": 766,
+      "type": "proof",
+      "reason": "第一相位及既有 +9,+16 坐标恒等式"
+    },
+    {
+      "from": 771,
+      "to": 756,
+      "type": "input",
+      "reason": "固定 thirteenth.py"
+    },
+    {
+      "from": 771,
+      "to": 749,
+      "type": "input",
+      "reason": "固定 twelfth.py"
+    },
+    {
+      "from": 771,
+      "to": 205,
+      "type": "input",
+      "reason": "冻结目录及原始方程"
+    },
+    {
+      "from": 749,
+      "to": 701,
+      "type": "input",
+      "reason": "六个 SHA-256 固定脚本之一"
+    },
+    {
+      "from": 749,
+      "to": 708,
+      "type": "input",
+      "reason": "六个 SHA-256 固定脚本之一"
+    },
+    {
+      "from": 749,
+      "to": 713,
+      "type": "input",
+      "reason": "六个 SHA-256 固定脚本之一"
+    },
+    {
+      "from": 749,
+      "to": 717,
+      "type": "input",
+      "reason": "六个 SHA-256 固定脚本之一"
+    },
+    {
+      "from": 749,
+      "to": 723,
+      "type": "input",
+      "reason": "六个 SHA-256 固定脚本之一"
+    },
+    {
+      "from": 749,
+      "to": 730,
+      "type": "input",
+      "reason": "六个 SHA-256 固定脚本之一"
+    },
+    {
+      "from": 772,
+      "to": 770,
+      "type": "proof",
+      "reason": "直接同参数条件与第二受保护相位"
+    },
+    {
+      "from": 773,
+      "to": 769,
+      "type": "comparison",
+      "reason": "原支撑下的端点问题"
+    },
+    {
+      "from": 773,
+      "to": 553,
+      "type": "proof",
+      "reason": "真实有序对族及归一化"
+    },
+    {
+      "from": 774,
+      "to": 765,
+      "type": "comparison",
+      "reason": "旧三重见证与六处标记"
+    },
+    {
+      "from": 774,
+      "to": 768,
+      "type": "comparison",
+      "reason": "本原移动方向与普通高度边界"
+    },
+    {
+      "from": 775,
+      "to": 772,
+      "type": "comparison",
+      "reason": "直接有理参数障碍"
+    },
+    {
+      "from": 776,
+      "to": 773,
+      "type": "proof",
+      "reason": "纤维投影问题"
+    },
+    {
+      "from": 777,
+      "to": 776,
+      "type": "proof",
+      "reason": "未投影端点的导子分解"
+    },
+    {
+      "from": 778,
+      "to": 775,
+      "type": "proof",
+      "reason": "移动 Gaussian 差范数覆盖"
+    },
+    {
+      "from": 779,
+      "to": 771,
+      "type": "proof",
+      "reason": "相同三父球及第十四层计数"
+    },
+    {
+      "from": 779,
+      "to": 756,
+      "type": "input",
+      "reason": "沿用 #771 的源栈"
+    },
+    {
+      "from": 765,
+      "to": 736,
+      "type": "input",
+      "reason": "原三标签与六个物理读数以常量内嵌；无运行时文件导入"
+    },
+    {
+      "from": 345,
+      "to": 334,
+      "type": "input",
+      "reason": "重建 q=4 末层账本时调用 q4_eleventh.py；345 与 693 合并器的独立核对入口"
+    }
+  ],
+  "git": {
+    "main_ref": "refs/audit/main",
+    "parents": [
+      {
+        "ref": "refs/audit/main",
+        "sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+        "parents": [
+          "082d328700db5e5ea17ac5eae8702c479737ae69",
+          "d9da25e4b6545cd3cc907ccfd893fbbab7808433"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/205",
+        "sha": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/208",
+        "sha": "44bbb5b97bad5ff75649cb48895be9ed92d0f390",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/212",
+        "sha": "6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60",
+        "parents": [
+          "440458d6da84ce2b921bf3aedf87a87ca0cf61ae"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/217",
+        "sha": "8efc05583b5128af699a9a5e2e4b63e417edf0ac",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/236",
+        "sha": "e86145c38e15e218f4f20aa3be94fd864e6367a2",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/331",
+        "sha": "2ee6df41e8c5c3a0a266b3557c4d94c7bc4a67e8",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/340",
+        "sha": "c4a05897e65ca419d8560a741aecc8001ee9c2b9",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/345",
+        "sha": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/354",
+        "sha": "519b3caee89cce43eab4feebffeccdcc75f5bcd3",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/356",
+        "sha": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/357",
+        "sha": "7614d43e483b732b31262726feb8f69b39131615",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/360",
+        "sha": "d7a1466210eaf43da33272d3789c25fe0c2e765d",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/367",
+        "sha": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+        "parents": [
+          "023c803284770e28f281d084ce2b0f4283893f17"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/553",
+        "sha": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/666",
+        "sha": "661829a0ca8071185f6914f36d2856ba54cae45f",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/672",
+        "sha": "77a3a3bde2f909e2848ca9bf598cd157a926f4f9",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/674",
+        "sha": "b67945a80c5614770cea5b53084124e883a544c1",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/678",
+        "sha": "04b01efe8ab8a6f492425bd8c0c4709f292e9dea",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/683",
+        "sha": "348845a94197d42828ab5c91713f10947f3d2d1a",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/686",
+        "sha": "4f3c4b59f0701c26c9d21ef93a6443c373bf71a2",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/693",
+        "sha": "f563e903d1c083157a5ff3f94d906ce220a12cdf",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/749",
+        "sha": "b71615711242782f4b987dc31dbf36b6bd45b9be",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/756",
+        "sha": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/763",
+        "sha": "231fb6aa5f07aaddc0c014d30c81f6292c3a3b4e",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/764",
+        "sha": "a0c63d024ca5f313fc2083fb0fe23157650f097f",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/765",
+        "sha": "969d79bab53340ed6aaf46f2904207ccda1ddc07",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/766",
+        "sha": "f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/767",
+        "sha": "923b5cc1d36d13f455233e2f0bdcf7439ab864d6",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/768",
+        "sha": "6ba2498138db49cef716b33bf6accd800d060edc",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/769",
+        "sha": "92c2a50c4eb015331ab439a556666e93cc0238c9",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/770",
+        "sha": "bb5e809b506b05692852c142f88338d964804f4b",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/771",
+        "sha": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/772",
+        "sha": "6eea0e8bcfcd3b7d58ae5cabb1b32c7721d5520d",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/773",
+        "sha": "b80801c9f122165053593eb5f2f473e73171d472",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      },
+      {
+        "ref": "refs/audit/pr/774",
+        "sha": "cc422d7177ff28206aba16b8946c4e8ad3fbbfa3",
+        "parents": [
+          "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+        ]
+      }
+    ],
+    "internal_priority_ancestry": [],
+    "previous_367": {
+      "sha": "023c803284770e28f281d084ce2b0f4283893f17",
+      "parent": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  },
+  "replays": {
+    "205": [
+      {
+        "status": "pass",
+        "exit_code": 0,
+        "entry": "base205/replay.py",
+        "command": "cc -O3 -std=c99 -Wall -Wextra -Werror -fPIC -shared native.c -o native.so && python3 -u -B replay.py frozen ./native.so 76",
+        "seconds": 24.353,
+        "output": "独立 C/Python census 核对原方程、3761 个第四层和 1332 个第五层父键、两个摘要"
+      }
+    ],
+    "213": [
+      {
+        "status": "pass",
+        "exit_code": 0,
+        "entry": "verify_nine.py + independent.py",
+        "command": "python3 -B verify_nine.py && python3 -B independent.py",
+        "seconds": 0.548,
+        "output": "两套检查器均完成，独立符号范数和矩阵赋值门"
+      }
+    ],
+    "334": [
+      {
+        "status": "pass",
+        "exit_code": 0,
+        "entry": "q4/q4_eleventh.py",
+        "command": "PYTHONPATH=$PWD/base python3 -u -B q4/q4_eleventh.py base/frozen",
+        "seconds": 107.341,
+        "output": "11 个父球各层 10 有 12·11^35 个原坐标根，层 11 一概没有；两条 digest 一致"
+      }
+    ],
+    "345": [
+      {
+        "status": "timeout",
+        "exit_code": 124,
+        "entry": "plane_certificate.py",
+        "command": "PYTHONPATH=$PWD/base:$PWD/base/frozen:<pinned-parent-helpers> timeout 105s python3 -u -B plane_certificate.py base/frozen <pinned-plane-sources>",
+        "seconds": 105.007,
+        "output": "首次运行缺 q1_eighth_family 模块。补入已核验的 #219 与 #223 文件后继续，从原坐标负控 fail6 通过，105 秒到期未出完整 121 键汇总"
+      }
+    ],
+    "356": [
+      {
+        "status": "pass",
+        "exit_code": 0,
+        "entry": "verify75.py",
+        "command": "time python3 -u -B verify75.py",
+        "seconds": 71.672,
+        "output": "三案各 51,019 状态，三个矩形 cap，六处修复和 sign 控制"
+      },
+      {
+        "status": "timeout",
+        "exit_code": 124,
+        "entry": "cert74.py",
+        "command": "TMPDIR=$PWD/audit-tmp time timeout 105s python3 -u -B cert74.py",
+        "seconds": 105.014,
+        "output": "先遇只读 TMPDIR，改用隔离可写 scratch 后超时，未输出阶段完成行"
+      },
+      {
+        "status": "pass",
+        "exit_code": 0,
+        "entry": "cert74.py zero",
+        "command": "TMPDIR=$PWD/audit-tmp python3 -u -B cert74.py zero",
+        "seconds": 74.68,
+        "output": "相位 (1,0) 覆盖 130 案，只缺 34、109、130；最紧覆盖余量 98257688"
+      }
+    ],
+    "367": [
+      {
+        "status": "pass",
+        "exit_code": 0,
+        "entry": "replay.py",
+        "command": "OPENBLAS_NUM_THREADS=1 python3 -u -B replay.py",
+        "seconds": 105.373,
+        "output": "四证书、三 SHA、原生种子和选择器控制"
+      }
+    ],
+    "693": [
+      {
+        "status": "pass",
+        "exit_code": 0,
+        "entry": "verify_fast.py",
+        "command": "python3 -B verify_fast.py",
+        "seconds": 0.226,
+        "output": "本轮增量，从固定原式恢复秩、相容门；逐键重建 #345 固定 121 键并对摘要"
+      },
+      {
+        "status": "timeout",
+        "exit_code": 124,
+        "entry": "audit.py",
+        "command": "timeout 150s python3 -u -B audit.py base input-345 input-236 input-666 input-672 input-674 input-678 input-683 input-686",
+        "seconds": 150.012,
+        "output": "通过全部初始 pins、#236、#666；在 #672 阶段超时"
+      }
+    ],
+    "765": [
+      {
+        "status": "pass",
+        "exit_code": 0,
+        "entry": "verify.py",
+        "command": "python3 -B verify.py",
+        "seconds": 0.071,
+        "output": "固定原脚本内联对照"
+      }
+    ],
+    "766": [
+      {
+        "status": "pass",
+        "exit_code": 0,
+        "entry": "verify.py",
+        "command": "python3 -B verify.py",
+        "seconds": 0.124,
+        "output": "固定原脚本内联对照"
+      }
+    ],
+    "767": [
+      {
+        "status": "pass",
+        "exit_code": 0,
+        "entry": "verify.py",
+        "command": "python3 -B verify.py",
+        "seconds": 5.268,
+        "output": "固定原脚本内联对照"
+      }
+    ],
+    "768": [
+      {
+        "status": "pass",
+        "exit_code": 0,
+        "entry": "verify.py",
+        "command": "python3 -B verify.py",
+        "seconds": 0.06,
+        "output": "固定原脚本内联对照"
+      }
+    ],
+    "769": [
+      {
+        "status": "pass",
+        "exit_code": 0,
+        "entry": "verify.py",
+        "command": "python3 -B verify.py",
+        "seconds": 1.533,
+        "output": "固定原脚本内联对照"
+      }
+    ],
+    "770": [
+      {
+        "status": "pass",
+        "exit_code": 0,
+        "entry": "verify.py",
+        "command": "python3 -B verify.py",
+        "seconds": 0.123,
+        "output": "固定原脚本内联对照"
+      }
+    ],
+    "771": [
+      {
+        "status": "pass",
+        "exit_code": 0,
+        "entry": "verify_raw.py",
+        "command": "python3 -u -B verify_raw.py twelfth.py rankzero_sixth.py rankzero_seventh.py eighth.py ninth.py tenth.py eleventh.py base205",
+        "seconds": 0.462,
+        "output": "原 33 行的四个正反控"
+      },
+      {
+        "status": "pass",
+        "exit_code": 0,
+        "entry": "fourteenth.py",
+        "command": "python3 -u -B fourteenth.py thirteenth.py twelfth.py rankzero_sixth.py rankzero_seventh.py eighth.py ninth.py tenth.py eleventh.py base205",
+        "seconds": 135.557,
+        "output": "匹配薄父球完整十四层台账，分块统计 327 veto、36 pass"
+      }
+    ],
+    "772": [
+      {
+        "status": "pass",
+        "exit_code": 0,
+        "entry": "verify.py",
+        "command": "python3 -B verify.py",
+        "seconds": 0.14,
+        "output": "固定原脚本内联对照"
+      }
+    ],
+    "773": [
+      {
+        "status": "pass",
+        "exit_code": 0,
+        "entry": "verify.py",
+        "command": "python3 -B verify.py",
+        "seconds": 0.828,
+        "output": "固定原脚本内联对照"
+      }
+    ],
+    "774": [
+      {
+        "status": "pass",
+        "exit_code": 0,
+        "entry": "verify.py",
+        "command": "python3 -B verify.py",
+        "seconds": 0.056,
+        "output": "固定原脚本内联对照"
+      }
+    ],
+    "779": [
+      {
+        "status": "pass",
+        "exit_code": 0,
+        "entry": "verify_raw.py",
+        "command": "python3 -B ../779/verify_raw.py twelfth.py rankzero_sixth.py rankzero_seventh.py eighth.py ninth.py tenth.py eleventh.py base205",
+        "seconds": 0.128,
+        "output": "三个父球各一例，真实 33 行，未覆盖 132 个终端块"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "pr": 356,
+      "path": "analysis/r12_global_fixed68_fibre_discounts/README.md",
+      "git_blob": "3c08f8abb03c404e9f9b492847465843cb5289d8",
+      "local": "356/README.md"
+    },
+    {
+      "pr": 356,
+      "path": "analysis/r12_global_fixed68_fibre_discounts/lift75.py",
+      "git_blob": "6a26ffc1cec537800aad1b37fb2eb282f05f8f76",
+      "local": "356/lift75.py"
+    },
+    {
+      "pr": 356,
+      "path": "analysis/r12_global_fixed68_fibre_discounts/replay_log.txt",
+      "git_blob": "9355fd93901cb55a7581ee48fc7978f33fc28aca",
+      "local": "356/replay_log.txt"
+    },
+    {
+      "pr": 356,
+      "path": "analysis/r12_global_fixed68_fibre_discounts/verify75.py",
+      "git_blob": "72a7b0f6d45b7900fc2c8930ce11498e64f11d62",
+      "local": "356/verify75.py"
+    },
+    {
+      "pr": 367,
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "git_blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+      "local": "367/README.md"
+    },
+    {
+      "pr": 367,
+      "path": "analysis/.r12_weighted_integration/replay.py",
+      "git_blob": "1bb0fd8c8d1d50df52c90b35360d2cae679a22ed",
+      "local": "367/replay.py"
+    },
+    {
+      "pr": 367,
+      "path": "analysis/.r12_weighted_integration/root.log",
+      "git_blob": "5456891355f59191c022a0e25de947308d2ce983",
+      "local": "367/root.log"
+    },
+    {
+      "pr": 693,
+      "path": "analysis/r12-index76-complete-19487171-parent-audit/audit.py",
+      "git_blob": "8c434e7b188358e981a81a14bfb50026aaaf22d8",
+      "local": "693/audit.py"
+    },
+    {
+      "pr": 693,
+      "path": "analysis/r12-index76-complete-19487171-parent-audit/proof.md",
+      "git_blob": "c865953ab2eb1c2b4d9f98cc16647fd79c722145",
+      "local": "693/proof.md"
+    },
+    {
+      "pr": 765,
+      "path": "analysis/r12-marked-original-integer-triple-diagonal-construction/README.md",
+      "git_blob": "ee47037c32934ae4bc4ed728281255c7cd52de90",
+      "local": "765/README.md"
+    },
+    {
+      "pr": 765,
+      "path": "analysis/r12-marked-original-integer-triple-diagonal-construction/verify.py",
+      "git_blob": "e438dfccbd5483dd22d48c7496803e0b8024f8cd",
+      "local": "765/verify.py"
+    },
+    {
+      "pr": 766,
+      "path": "analysis/r12-pell29-eight-positive-genus-one-selection/README.md",
+      "git_blob": "be2caf643fc73184970aa34067ab54bc8f44c8fd",
+      "local": "766/README.md"
+    },
+    {
+      "pr": 766,
+      "path": "analysis/r12-pell29-eight-positive-genus-one-selection/verify.py",
+      "git_blob": "f0aea002e0460d446db6eb44d3884ccb5da651dc",
+      "local": "766/verify.py"
+    },
+    {
+      "pr": 767,
+      "path": "analysis/r12-colored-boolean-actual-window-label-average/README.md",
+      "git_blob": "cea1f37748618b8482602227a89d9c5a8eb91199",
+      "local": "767/README.md"
+    },
+    {
+      "pr": 767,
+      "path": "analysis/r12-colored-boolean-actual-window-label-average/verify.py",
+      "git_blob": "9ce69c161ad91b83a6c849d3edc7fa81c6ed20a7",
+      "local": "767/verify.py"
+    },
+    {
+      "pr": 768,
+      "path": "analysis/r12-marked-two-early-norms-ordinary-height/README.md",
+      "git_blob": "f3587731b9bf20e3e7e32b17a82922f6547a8c06",
+      "local": "768/README.md"
+    },
+    {
+      "pr": 768,
+      "path": "analysis/r12-marked-two-early-norms-ordinary-height/verify.py",
+      "git_blob": "582235d95dc4b1e251e233f32eb79c178be97f9c",
+      "local": "768/verify.py"
+    },
+    {
+      "pr": 769,
+      "path": "analysis/r12-boolean-sieve-growing-precision-mean-saturation/README.md",
+      "git_blob": "0ab7cdcf60081d55b73048309ee34acd7a16a4de",
+      "local": "769/README.md"
+    },
+    {
+      "pr": 769,
+      "path": "analysis/r12-boolean-sieve-growing-precision-mean-saturation/verify.py",
+      "git_blob": "5ee8f71cf59108053165c341e6d2ba8157e8efab",
+      "local": "769/verify.py"
+    },
+    {
+      "pr": 770,
+      "path": "analysis/r12-pell29-third-offset-obstructions-and-second-phase/README.md",
+      "git_blob": "55645966517def896de9c0a368ac107e1df13f06",
+      "local": "770/README.md"
+    },
+    {
+      "pr": 770,
+      "path": "analysis/r12-pell29-third-offset-obstructions-and-second-phase/verify.py",
+      "git_blob": "af474c7cdaf217e6c86f197e7178444bcd9a735e",
+      "local": "770/verify.py"
+    },
+    {
+      "pr": 771,
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+      "git_blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5",
+      "local": "771/README.md"
+    },
+    {
+      "pr": 771,
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/fourteenth.py",
+      "git_blob": "6280e4daa91fff48fbbc2ad431ccbf89c4eeaa42",
+      "local": "771/fourteenth.py"
+    },
+    {
+      "pr": 771,
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/replay-output.txt",
+      "git_blob": "423c22681d31732d41507b230bc879a820101414",
+      "local": "771/replay-output.txt"
+    },
+    {
+      "pr": 771,
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/verify_raw.py",
+      "git_blob": "086c33d77cb6bc95e077998b03a58fc27d1d7076",
+      "local": "771/verify_raw.py"
+    },
+    {
+      "pr": 772,
+      "path": "analysis/r12-pell-direct-fourth-positive-rank-zero-obstruction/README.md",
+      "git_blob": "6a99ef19608dac3ae7cbc2baf609df4056d23144",
+      "local": "772/README.md"
+    },
+    {
+      "pr": 772,
+      "path": "analysis/r12-pell-direct-fourth-positive-rank-zero-obstruction/verify.py",
+      "git_blob": "8269b61101de89ba15c68e24b7802c0c89d4bc27",
+      "local": "772/verify.py"
+    },
+    {
+      "pr": 773,
+      "path": "analysis/r12-native-sieve-signed-endpoint-refund/README.md",
+      "git_blob": "c08ffa438140ae0d73b2e56bc9beaebdf7c69b04",
+      "local": "773/README.md"
+    },
+    {
+      "pr": 773,
+      "path": "analysis/r12-native-sieve-signed-endpoint-refund/verify.py",
+      "git_blob": "c02370176ce34cdbe6b5c42146f4e31971c9fe8c",
+      "local": "773/verify.py"
+    },
+    {
+      "pr": 774,
+      "path": "analysis/r12-marked-primitive-triple-factor-window/README.md",
+      "git_blob": "46adbaa53c478362f280b486d876f8b87820ee2d",
+      "local": "774/README.md"
+    },
+    {
+      "pr": 774,
+      "path": "analysis/r12-marked-primitive-triple-factor-window/verify.py",
+      "git_blob": "1fc4ad2d21af0942257c087cbf2843205303f7a1",
+      "local": "774/verify.py"
+    },
+    {
+      "pr": 334,
+      "path": "analysis/r12_native_q4_eleventh/q4_eleventh.py",
+      "git_blob": "d4ac96fef5bae21f6859baa7f8d4d4130c8af485",
+      "local": "693/q4/q4_eleventh.py"
+    },
+    {
+      "pr": 334,
+      "path": "analysis/r12_native_q4_eleventh/q4_tenth.py",
+      "git_blob": "0d54697d0970af5e92bef3f5807746f8f3086019",
+      "local": "693/q4/q4_tenth.py"
+    },
+    {
+      "pr": 213,
+      "path": "analysis/r10_pell_nine_h91/independent.py",
+      "git_blob": "1a218ae0ccf9b915da8679909f7bb9920ba418a9",
+      "local": "213/independent.py"
+    },
+    {
+      "pr": 213,
+      "path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "local": "213/verify_nine.py"
+    },
+    {
+      "pr": 779,
+      "path": "analysis/r12-native-index12-thin-fifteenth-extinction/fifteenth.py",
+      "git_blob": "16bbd654b52354a1600fbe2416f43f3733b88727",
+      "local": "779/fifteenth.py"
+    },
+    {
+      "pr": 779,
+      "path": "analysis/r12-native-index12-thin-fifteenth-extinction/verify_raw.py",
+      "git_blob": "8df406aeebefc34daac976bedb232367836125b0",
+      "local": "779/verify_raw.py"
+    },
+    {
+      "pr": 345,
+      "path": "analysis/r12_index76_literal_first_failure/plane_certificate.py",
+      "git_blob": "3550fec839034d88103aa7e2f75f036d67e552a4",
+      "local": "693/plane_certificate.py"
+    }
+  ],
+  "inherited_356_blob_checks": [
+    {
+      "pr": 302,
+      "path": "analysis/research/r12_weighted_obstruction_348496/joint65.py",
+      "git_blob": "5a2dee2d0a464edb6489712b470a0fc3090a4282",
+      "local": "356/stack/joint65.py"
+    },
+    {
+      "pr": 307,
+      "path": "analysis/research/r12_11_151_fiber_local_66/joint66_local.py",
+      "git_blob": "4d5585b25fadaf57e3334714d7ab36364817b10d",
+      "local": "356/stack/joint66_local.py"
+    },
+    {
+      "pr": 321,
+      "path": "analysis/research/r12_conditional_fibers_348497/cond6.py",
+      "git_blob": "69a1f9e86c6aaafd0b6414d0d18eccba07dbaabe",
+      "local": "356/stack/cond6.py"
+    },
+    {
+      "pr": 321,
+      "path": "analysis/research/r12_conditional_fibers_348497/control66.py",
+      "git_blob": "87e5cf0ca9b79ae449c453aa347ab639ee33e714",
+      "local": "356/stack/control66.py"
+    },
+    {
+      "pr": 321,
+      "path": "analysis/research/r12_conditional_fibers_348497/joint66.py",
+      "git_blob": "f5e9dfad69a8db7368870b5e3818e4f1946ce739",
+      "local": "356/stack/joint66.py"
+    },
+    {
+      "pr": 323,
+      "path": "analysis/research/r12_crt_join_phase_local_67/crt_gate.py",
+      "git_blob": "8bdff931b7d29fb150938d289744b3bcaa85c892",
+      "local": "356/stack/crt_gate.py"
+    },
+    {
+      "pr": 323,
+      "path": "analysis/research/r12_crt_join_phase_local_67/native67.py",
+      "git_blob": "b74123c5bd360f29317c16b081de5e52822c38d9",
+      "local": "356/stack/native67.py"
+    },
+    {
+      "pr": 331,
+      "path": "analysis/r12_global_67_crt/global67.py",
+      "git_blob": "5344731e2bec42b6482cf9e00e30ffab2f4b55e9",
+      "local": "356/stack/global67.py"
+    },
+    {
+      "pr": 331,
+      "path": "analysis/r12_global_67_crt/guard67.py",
+      "git_blob": "746b95612fc96a26b6fca2aef04e565f15d88805",
+      "local": "356/stack/guard67.py"
+    },
+    {
+      "pr": 335,
+      "path": "analysis/r12_crt_law_column_transport/audit_transport.py",
+      "git_blob": "793925e33a3906748158cd37160c01d5e5293112",
+      "local": "356/stack/audit_transport.py"
+    },
+    {
+      "pr": 335,
+      "path": "analysis/r12_crt_law_column_transport/native_transport.py",
+      "git_blob": "6ee6556cba20df3bb434c701de1d4ed26610e307",
+      "local": "356/stack/native_transport.py"
+    },
+    {
+      "pr": 335,
+      "path": "analysis/r12_crt_law_column_transport/transport_lp.py",
+      "git_blob": "f9015dea215c8c123b93c350330d74baaa816879",
+      "local": "356/stack/transport_lp.py"
+    },
+    {
+      "pr": 338,
+      "path": "analysis/r12_crt_transport_phase19/blockers72.py",
+      "git_blob": "3194674aebccc2c978cf5f9dfcaafc5a90d2485d",
+      "local": "356/stack/blockers72.py"
+    },
+    {
+      "pr": 338,
+      "path": "analysis/r12_crt_transport_phase19/transport9.py",
+      "git_blob": "6cec1762c3fc6bf54f66f437bac524f524de628e",
+      "local": "356/stack/transport9.py"
+    },
+    {
+      "pr": 341,
+      "path": "analysis/r12_six_domain_crt_cover/orbit73.py",
+      "git_blob": "be211548bf0a89036a987199d82fbb0545726eca",
+      "local": "356/stack/orbit73.py"
+    },
+    {
+      "pr": 354,
+      "path": "analysis/r12_fixed68_native_hypergraph_statewise/cert74.py",
+      "git_blob": "d2d06707e5583c616735f5114c3df4a1353079a4",
+      "local": "356/stack/cert74.py"
+    },
+    {
+      "pr": 354,
+      "path": "analysis/r12_fixed68_native_hypergraph_statewise/guarded74.py",
+      "git_blob": "61a5a6a9306109101738187abf9cd5896308188e",
+      "local": "356/stack/guarded74.py"
+    },
+    {
+      "pr": 354,
+      "path": "analysis/r12_fixed68_native_hypergraph_statewise/residual74.py",
+      "git_blob": "4be5c650be6f43c3fc9bd0c3abdfe3e0508f6e7e",
+      "local": "356/stack/residual74.py"
+    }
+  ],
+  "metrics": {
+    "213": {
+      "positive_offsets": [
+        0,
+        1,
+        5,
+        13,
+        16,
+        17,
+        18,
+        26,
+        29
+      ],
+      "negative_gates": 47,
+      "e73_modulus": 18139081,
+      "e73_residue": 17108403
+    },
+    "356": {
+      "cutoff": 5000000,
+      "physical": [
+        348499,
+        348511
+      ],
+      "added_rows": 68,
+      "phases": 36,
+      "corners_per_phase": 133,
+      "inherited_corners": 4785,
+      "margin_denominator": 1000000000000,
+      "final_corners": [
+        [
+          34,
+          51019,
+          758629527
+        ],
+        [
+          109,
+          51019,
+          186136245
+        ],
+        [
+          130,
+          51019,
+          159624310
+        ]
+      ],
+      "repaired_targets": [
+        13,
+        42,
+        48,
+        70,
+        148,
+        154
+      ],
+      "gaps": [
+        37,
+        41,
+        47,
+        59,
+        83,
+        103,
+        107,
+        139,
+        367,
+        439,
+        499,
+        523
+      ],
+      "caps": {
+        "71": "4/175",
+        "131": "152/21125",
+        "491": "587/300125"
+      },
+      "sign": {
+        "block": "21/25",
+        "stripe": "24/25",
+        "orientation_hits": 87
+      },
+      "inherited_zero_phase_covered": 130
+    },
+    "367": {
+      "denominator": "1000000000000000000",
+      "units": "fraction of actual integers in (X,2X] globally or in a fixed mod-216 slice",
+      "row_names": [
+        "old340",
+        "tighter_certificate_lower",
+        "tighter_certificate_upper",
+        "pure_weighted_upper"
+      ],
+      "rows": [
+        [
+          224919250630854,
+          227614963118998
+        ],
+        [
+          224885250841748,
+          227577731963238
+        ],
+        [
+          224885250841757,
+          227577731963248
+        ],
+        [
+          224885250845665,
+          227577731966424
+        ]
+      ],
+      "worst_slices": [
+        23,
+        131
+      ],
+      "improved_slices": 216,
+      "slice11": [
+        227614317793201,
+        227577648503172,
+        227577648503181,
+        227577648506347
+      ],
+      "selector": {
+        "right_targets": 24211,
+        "classes": 7552,
+        "seed_addresses_per_slice": 3220063,
+        "distinct_selector_lists": 114
+      },
+      "max_grid_width_numerator": 9,
+      "native_seed_brackets_at_1e20": [
+        "23279227734141280",
+        "23274252639802489",
+        "23274252639803387"
+      ],
+      "digests": {
+        "replay": "ed24fce486e16634b514d7aae09830b81285b24501cab1c828f1a62e987948e1",
+        "packets": "0619c6e19b74428804075b391c11771ad235764b9c67df72493059c7eeca62fb",
+        "literal": "aec35a4b71a11fcfa80eee9b88d07c2711bad2b86bb885413e21b6f345160e27",
+        "scores": "29df36b206926a9368777b3648663ab0c6918df3574c41e3342ca9a00de7c276"
+      }
+    },
+    "553": {
+      "slice_modulus": 216,
+      "slice": 4,
+      "active_fiber_modulus": 432,
+      "active_fraction": "1/2",
+      "pair_fraction": "1/32",
+      "lower": "Hcal/16",
+      "upper": "pi*Hcal/32"
+    },
+    "693": {
+      "labels": [
+        1740,
+        1722,
+        1688,
+        1362
+      ],
+      "twist": 1,
+      "seed": 76,
+      "gauge": "x0=1",
+      "p": 11,
+      "parents": 19487171,
+      "first_failure": {
+        "3": 17715610,
+        "4": 1767800,
+        "5": 2429,
+        "6": 1214,
+        "7": 64,
+        "8": 11,
+        "9": 0,
+        "10": 32,
+        "11": 11
+      },
+      "fifth_survivors": 1332,
+      "partition": [
+        121,
+        1,
+        1181,
+        19,
+        10
+      ],
+      "last_surviving_depth": 10,
+      "last_survivors": 11,
+      "digests": {
+        "plane": "c7781f5eb5490bcb0a13ef09c1618901cdba23d404c401e67a502cc7f9d41a3e",
+        "depths": "aa398a457fe0c9c50927529686c3bb921dc20559121c6001f38a67bc5eb81e60",
+        "late": "506a671b9a4aecd43682ef43c967d2e7ec0e71f920b7426a39660e8810b9d0af",
+        "chart_depths": "7a9e43c8ece873244277fcfd9cb119a2a6fe52cb8a229e25914cc9e52479e98e"
+      },
+      "direct_q4": {
+        "pr": 334,
+        "parents": 11,
+        "roots_per_parent_mod_p10": "33722924217677097420734566840240858212",
+        "roots_mod_p11": "0",
+        "prior_control_nodes": 56,
+        "ledger_sha256": "cdbde5dec1bdf825a2668282d05f9e08faf522e1e02ee10b009808c5b298de59",
+        "control_sha256": "45f92871690bf86bcea24c2ddf06ef4f2509fe11e0ad7d7b4ff20ac9cdda668e"
+      },
+      "initial_census": {
+        "pr": 205,
+        "parents_extend_to_p3": 1771561,
+        "parents_extend_to_p4": 3761,
+        "parents_extend_to_p5": 1332,
+        "roots_mod_p5": "88135809253478853436812",
+        "fourth_parent_list_sha256": "41a1a03d9a9c7c8d72154b88d84ef2b76bbb920c457e4374efca3037a420c05c",
+        "fifth_record_list_sha256": "a792618eb62bad25de1d7991048255c4b4fe037d3cd9c8442bdbfcc880485b8b"
+      }
+    },
+    "765": {
+      "C": "20186395111860173428050",
+      "U": 696150,
+      "V": 156026934144900,
+      "mark_primes": [
+        103,
+        127,
+        131,
+        151
+      ],
+      "anchor_residues": [
+        [
+          128,
+          512
+        ],
+        [
+          198,
+          243
+        ]
+      ],
+      "cubic_reads": [
+        0,
+        16129,
+        0,
+        0
+      ],
+      "next_digits": [
+        [
+          85,
+          40
+        ],
+        [
+          1,
+          122
+        ],
+        [
+          15,
+          70
+        ],
+        [
+          30,
+          36
+        ]
+      ],
+      "explicit_divisor": 1591,
+      "upper": "10^84 * 9^C"
+    },
+    "766": {
+      "positive_offsets": [
+        0,
+        5,
+        9,
+        16,
+        17,
+        18,
+        26,
+        29
+      ],
+      "negative_gates": 47,
+      "old_e73_residue": 17108403,
+      "progression_pr": 766
+    },
+    "767": {
+      "modulus": 148176,
+      "subcells_mod_432": [
+        4,
+        220
+      ],
+      "shared_period_valuation_one_p11": "26/275",
+      "joint_valuation_one_p11_p31": "436/76725",
+      "marginal_product_p11_p31": "1508/383625",
+      "guaranteed_decrease_coefficient": "(2/a_star)*(234/527725)"
+    },
+    "768": {
+      "height": "H < n < 2H",
+      "old_family_height_ratio_lower": "3^(C/7)",
+      "third_obstruction_odd_prime": 23
+    },
+    "769": {
+      "leading_pair_constant": "pi*Hcal/32",
+      "endpoint_per_active_pair": "O(X/log(X)^8)",
+      "local_allowed_density": "(p-p^(-v_p(h)))/(p+1)"
+    },
+    "770": {
+      "positive_offsets": [
+        0,
+        5,
+        9,
+        16,
+        17,
+        18,
+        26,
+        29
+      ],
+      "negative_gates": 47,
+      "e73_residue": 17108403,
+      "removed_old_p13_gate_primes": [
+        23,
+        43,
+        59
+      ],
+      "unprotected_control_t": "444365752646088000"
+    },
+    "771": {
+      "p": 11,
+      "seed": 12,
+      "j": [
+        0,
+        1,
+        6
+      ],
+      "other_parents": 11,
+      "lift": 14,
+      "roots_per_parent": "6345237188685966297657746819564",
+      "roots_total": "19035711566057898892973240458692",
+      "ledger_sha256": "299690cf03c56b897666ab9873fdcdc6baa708efa9f59603df4f3645795be2b5"
+    },
+    "772": {
+      "ranks": [
+        0,
+        0
+      ],
+      "blocked_uniform_offsets": [
+        4,
+        13
+      ],
+      "new_phase_valuation_one": {
+        "1": 31,
+        "20": 47
+      }
+    },
+    "773": {
+      "p": [
+        7,
+        11
+      ],
+      "period": 5929,
+      "finite_example_X": 2561760,
+      "finite_upper_before": 1249478,
+      "finite_upper_after": 1249459,
+      "exact_panel_sign_brackets_at_1e7": [
+        [
+          -985512,
+          -985510
+        ],
+        [
+          203722,
+          203724
+        ]
+      ],
+      "normalization": "(U-U_CRT)/M_X^2 = E(r)/32 + o(1)"
+    },
+    "774": {
+      "factor": 45086,
+      "direction": [
+        1,
+        491678100994
+      ],
+      "k_residue": "19329884290578324",
+      "k_period": "40318524394373376",
+      "upper": "10^30*3^(2*(K+U))"
+    },
+    "779": {
+      "seed": 12,
+      "j": [
+        0,
+        1,
+        6
+      ],
+      "lift": 15,
+      "roots_total": "0",
+      "terminal_gates": 132,
+      "prior_ledger_sha256": "299690cf03c56b897666ab9873fdcdc6baa708efa9f59603df4f3645795be2b5",
+      "ledger_sha256": "f5e922fe7e8fe4b05fbf1602084dc85df94acc958b7bfabc235bb39db683132c"
+    }
+  },
+  "validation": {
+    "standalone": "python3 -B verify_index.py",
+    "local_evidence": "python3 -B verify_index.py --evidence ../evidence --git ../graph",
+    "optional_light": "python3 -B verify_index.py --evidence ../evidence --replay-light",
+    "tampered_record": "changed index-76 last failure from 11 to 12; rejected"
+  },
+  "snapshot_scope": "Latest results located in this wave, measured against like-for-like quantities. Follow-up source pass through #779."
+}
