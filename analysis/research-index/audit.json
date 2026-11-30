@@ -3218,6 +3218,38 @@
         997,
         998
       ]
+    },
+    {
+      "wave": 22,
+      "manifest": "wave-22/manifest.json",
+      "source_map": "wave-22/source-map.json",
+      "verified": {
+        "345": {
+          "scope": "q8_ninth only; q8_tenth and entire plane generator not yet replayed",
+          "alpha_phases": 11,
+          "new_phases": 10,
+          "blocks": 1331,
+          "planes": 242,
+          "distinct_addresses": 29282,
+          "roots": "2*11^33",
+          "matching_canonical_325_sha256": "575411b5a7a340ffcd7b87e1d1554c3a2a4e0d8c9211a82c6ae4716ff80ad807"
+        },
+        "998": {
+          "scope": "K9(7) p14 and exact one-row read for all eleven K9 keys, not all full p14 counts"
+        },
+        "995-998": {
+          "fixed_git_blobs": 37,
+          "independent_controls": 4
+        }
+      },
+      "release_side_followups": [
+        999,
+        1000,
+        1001,
+        1002,
+        1003,
+        1004
+      ]
     }
   ]
 }
