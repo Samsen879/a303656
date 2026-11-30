@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+**Wave 128.** Verified #1616 signed threshold, all 216 scores and strict caps: 224.203537299180 ppm overall, 226.888475867680 ppm worst odd and 225.003356400802 ppm worst even, at all real X≥2^(2^1209). Independently verified #1612 fixed slope exclusion and #1617 compatible ternary/dyadic section; literal C remains UNKNOWN. Frozen asymptotic record unchanged.
+
 **Wave 127.** Verified #1606 fixed shift and #1611 growing absolute count of actual protected primitive exclusions, with inherited e73 and exact uniform irrationality, no tenth witness. Verified #1607 sufficient actual-window threshold X≥2^(2^1209) at the same caps as #1592 and the native mod-7 bit obstruction (energy 1/567 in both named slices). #1616 tighter caps pending audit.
 
 **Wave 126.** Verified #1600 within-bit panel-uniform interaction bound and #1604 actual Gaussian mixed comparison with physical endpoints, exact normalization and divisor cancellation. Verified #1603 fixed-witness degree compression and #1605 finite-precision exact square reconstruction. No new physical zero cap from proxy; literal C not decided.

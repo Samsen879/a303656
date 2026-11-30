@@ -5750,6 +5750,28 @@
           "kind": "same-method-explicit-stopping-refinement"
         }
       ]
+    },
+    {
+      "wave": 128,
+      "manifest": "wave-128/manifest.json",
+      "source_map": "wave-128/source-map.json",
+      "verified": [
+        1616,
+        1612,
+        1617
+      ],
+      "release_side_followups": [
+        {
+          "from": 1607,
+          "to": 1616,
+          "kind": "actual-signed-first-moment-improves-stopped-cap"
+        },
+        {
+          "from": 1609,
+          "to": 1612,
+          "kind": "all-rational-slopes-in-fixed-class-rejected"
+        }
+      ]
     }
   ]
 }
