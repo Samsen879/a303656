@@ -2884,6 +2884,46 @@
         916,
         917
       ]
+    },
+    {
+      "wave": 13,
+      "manifest": "wave-13/manifest.json",
+      "source_map": "wave-13/source-map.json",
+      "verified": {
+        "913-923": {
+          "fixed_git_blobs": 38,
+          "portable_light_controls": 11
+        },
+        "914/917": {
+          "scope": "signed suppression in interior single-prime and same-side conductor classes only"
+        },
+        "918/921/923": {
+          "cross_side_signed_complement": "open"
+        },
+        "915/920": {
+          "literal_centre_candidate": "unevaluated"
+        },
+        "916/919/922": {
+          "literal_rank7": "unknown"
+        }
+      },
+      "release_side_followups": [
+        924,
+        925,
+        926,
+        927,
+        928
+      ],
+      "release_side_updates": {
+        "928": {
+          "fixed_key_other_charts_p14": 200,
+          "replayed_blocks": 22990,
+          "surviving_blocks": 2420,
+          "p14_roots": "20*11^36",
+          "dense_digest": "76f81d496c84d4a476902ec9d0adf1063196340f18fe3d81f520257592bf8d5a",
+          "raw_controls": 5
+        }
+      }
     }
   ]
 }
