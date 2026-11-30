@@ -1,0 +1,23 @@
+{
+  "id": "numeric-1293",
+  "argv": [
+    "timeout",
+    "480",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "verify.py"
+  ],
+  "cwd": "sources/1293/transport",
+  "wall_seconds": 11.838958,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/numeric-1293.stdout",
+    "sha256": "5f54b0a0229d11a2ab1a7b1a1802a704c3dd3e0d0819918f40ebcb088d42981b"
+  },
+  "stderr": {
+    "path": "receipts/numeric-1293.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

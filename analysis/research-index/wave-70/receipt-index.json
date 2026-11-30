@@ -1,0 +1,117 @@
+{
+  "receipts": {
+    "frozen-1292": {
+      "id": "frozen-1292",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "verify.py"
+      ],
+      "cwd": "sources/1292",
+      "wall_seconds": 0.017794,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/frozen-1292.stdout",
+        "sha256": "380a79d52464929277f6fac05ccadacc9db08f8ba0fad3739c0c09acb9d51a59"
+      },
+      "stderr": {
+        "path": "receipts/frozen-1292.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "independent": {
+      "id": "independent",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "check.py",
+        "--arithmetic"
+      ],
+      "cwd": ".",
+      "wall_seconds": 2.978605,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/independent.stdout",
+        "sha256": "ac64ec12c614c8f87dde27f86121ee1c35205399e140faa5f04f4f7ba5266aa9"
+      },
+      "stderr": {
+        "path": "receipts/independent.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "motion-1293": {
+      "id": "motion-1293",
+      "argv": [
+        "timeout",
+        "600",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "motion.py"
+      ],
+      "cwd": "sources/1293/transport",
+      "wall_seconds": 297.973702,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/motion-1293.stdout",
+        "sha256": "085aca2a3f0eb1ad1e816b957737185b4cf96e4a5c4668426523e776b9192cca"
+      },
+      "stderr": {
+        "path": "receipts/motion-1293.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "numeric-1293": {
+      "id": "numeric-1293",
+      "argv": [
+        "timeout",
+        "480",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "verify.py"
+      ],
+      "cwd": "sources/1293/transport",
+      "wall_seconds": 11.838958,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/numeric-1293.stdout",
+        "sha256": "5f54b0a0229d11a2ab1a7b1a1802a704c3dd3e0d0819918f40ebcb088d42981b"
+      },
+      "stderr": {
+        "path": "receipts/numeric-1293.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "offset-chart6": {
+      "id": "offset-chart6",
+      "argv": [
+        "timeout",
+        "330",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "motion-audit.py",
+        "6"
+      ],
+      "cwd": ".",
+      "wall_seconds": 79.162138,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/offset-chart6.stdout",
+        "sha256": "f8d083e3f9abc83d4eee7e777e010cdac0fa6a914c0618c9ad2dee808408e2eb"
+      },
+      "stderr": {
+        "path": "receipts/offset-chart6.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  }
+}

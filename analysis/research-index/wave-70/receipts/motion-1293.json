@@ -1,0 +1,23 @@
+{
+  "id": "motion-1293",
+  "argv": [
+    "timeout",
+    "600",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "motion.py"
+  ],
+  "cwd": "sources/1293/transport",
+  "wall_seconds": 297.973702,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/motion-1293.stdout",
+    "sha256": "085aca2a3f0eb1ad1e816b957737185b4cf96e4a5c4668426523e776b9192cca"
+  },
+  "stderr": {
+    "path": "receipts/motion-1293.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
