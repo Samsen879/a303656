@@ -5513,6 +5513,31 @@
           "kind": "transfers certified worst class envelope"
         }
       ]
+    },
+    {
+      "wave": 117,
+      "manifest": "wave-117/manifest.json",
+      "source_map": "wave-117/source-map.json",
+      "verified": [
+        "#1560: for every real X≥2^(Q^4), Q=2^(2w²), w=2^400, actual exception proportion is <224.21 ppm overall and <226.89 ppm in every fixed mod-216 class. These are effective density bounds, not pointwise. #1529 asymptotic caps stand."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1560",
+          "to": "#1548",
+          "kind": "uses explicit actual Gaussian moment"
+        },
+        {
+          "from": "#1560",
+          "to": "#1529",
+          "kind": "transfers all 216 frozen envelopes with real slice weights"
+        },
+        {
+          "from": "#1560",
+          "to": "#1554",
+          "kind": "strengthens two-slice effective transfer"
+        }
+      ]
     }
   ]
 }

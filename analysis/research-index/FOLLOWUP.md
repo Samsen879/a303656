@@ -1,5 +1,7 @@
 # 发布时增补
 
+Independently verify the all-216-class finite-window bounds at an explicit symbolic threshold, using the full order-cutoff proof.
+
 Independently verify the explicit actual-window X0 proof for 71 and 179, including mixing, clipping, and finite transfer.
 
 Independently audit all explicit analytic constants in the actual Gaussian shifted correlation and raw second-moment upper error subsequently published as #1548.
