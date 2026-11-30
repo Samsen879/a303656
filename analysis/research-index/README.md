@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Independently verified exact local #1474 adjacent-hit and #1475 signed one-dimensional compression on the six-marker seed. Raw and signed exact scores agree; 84-row longest edge, 5,098 bivariate keys, 1,023 signed shifts, and 3,196 vs 15,813,276 edge prefix queries. No global six-marker claim in these drafts. Current separately audited global record stays #1464 pending Wave107.
+
 Independently verified #1471 exact finite H91 exclusion union 119394004187 on 0<=k<10^12 using frozen p<=65,000 panel, with S4 6,797,767 on both signed and positive-cover branches, exact maximum multiplicity eight at k=648098657296, and eight direct odd-valuation prime witnesses. No growing-window or all-prime result. #1464 global eta bound remains separate.
 
 Independently verified native Gaussian tool chain #1458, #1461, #1467: exact scaling, determinant v_131=v_151=2 on original scale, both targets' direction and defect minima, optimal denominator formula and 933-bit necessary defect with explicit enormous remaining height gap. Both early native norms undecided. The #1464 actual global caps are unchanged.

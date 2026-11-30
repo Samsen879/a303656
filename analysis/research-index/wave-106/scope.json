@@ -1,0 +1,85 @@
+{
+  "wave": 106,
+  "priority": [
+    367,
+    356,
+    693,
+    "765\u2013774"
+  ],
+  "separate_global": {
+    "pr": 1464,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883760290295,
+    "each_mod216_numerator": 227576254883171
+  },
+  "claims": [
+    {
+      "pr": 1474,
+      "head": "8eb46f69c5cd309c7044e26da07a5ff08c3d3e41",
+      "proof_inputs": [
+        1174,
+        1454,
+        1465
+      ],
+      "scope": "one six-row seed, no global six-marker cap",
+      "seed": 566731091,
+      "phase": [
+        0,
+        5
+      ],
+      "active_pre_sites": 1341,
+      "six_rows": 28161,
+      "grid_size": 173985872558293,
+      "downward_floor_1e15": [
+        2748262671,
+        5012838197
+      ],
+      "raw_without_diagnostic": [
+        88919,
+        82408,
+        7906638,
+        15813276
+      ],
+      "raw_with_diagnostic": [
+        88919,
+        88862,
+        7911736,
+        15823472
+      ],
+      "longest": {
+        "rows": 84,
+        "bivariate_keys": 5098,
+        "linear_coefficients": 332,
+        "signed_keys": 1023,
+        "negative_first_moment": 1235032142400
+      },
+      "replay_log_note": "Archived log includes a leading duplicate detail line. The three live result lines match exactly."
+    },
+    {
+      "pr": 1475,
+      "head": "8a6f9122f9bdd8016f7fe8475dcb100666ea7056",
+      "dependencies": [
+        1474
+      ],
+      "scope": "same local seed and exact certificate",
+      "raw_fraction_equal": true,
+      "original_reverse_equal_before_rounding": true,
+      "signed_original": [
+        82380,
+        5029716,
+        60561277,
+        3196
+      ],
+      "signed_reverse": [
+        50665,
+        5029716,
+        56434540,
+        3196
+      ],
+      "eligible_endpoints": 85443,
+      "distinct_endpoint_signatures": 33439,
+      "multiplicity_expanded_signed_reads": 7561222,
+      "edge_query_bound": 23559
+    }
+  ]
+}

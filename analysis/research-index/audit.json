@@ -5253,6 +5253,27 @@
           "kind": "preserves-finite-panel-and-actual-orders"
         }
       ]
+    },
+    {
+      "wave": 106,
+      "manifest": "wave-106/manifest.json",
+      "source_map": "wave-106/source-map.json",
+      "verified": [
+        1474,
+        1475
+      ],
+      "release_side_followups": [
+        {
+          "from": 1474,
+          "to": 1465,
+          "kind": "all-marker-adjacent-hit-sparse-real-control"
+        },
+        {
+          "from": 1475,
+          "to": 1474,
+          "kind": "exact-signed-shift-work-compression"
+        }
+      ]
     }
   ]
 }
