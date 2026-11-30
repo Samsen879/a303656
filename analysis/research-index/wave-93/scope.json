@@ -1,0 +1,65 @@
+{
+  "wave": 93,
+  "anchor_787": "09f69bb54736e05436b5ca0ab03b1e54d8144fae",
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_bound": {
+    "source_pr": 1185,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883775765992,
+    "each_mod216_numerator": 227576280560369,
+    "status": "unchanged"
+  },
+  "claims": [
+    {
+      "pr": 1410,
+      "head": "73dbac92bc516535f64fe4b72768844113f6946f",
+      "scope": "Odd inert p, stated simple-root and transverse-step hypotheses, original frozen 823 and 5483 progressions",
+      "local": {
+        "p823": [
+          790,
+          117,
+          11,
+          272
+        ],
+        "p5483": [
+          1657,
+          2006,
+          3863,
+          1915
+        ],
+        "joint_residue": "4106150004439784423",
+        "joint_modulus": "5748869132177293163",
+        "both_valuations": 2
+      },
+      "open": "Actual integer square direction on indices passing both gates and further primes"
+    },
+    {
+      "pr": 1411,
+      "head": "c725b0e482923d428f231869013f224e2d7b0f85",
+      "scope": "Conditional on a genuine integer two-square witness for W on the fixed frozen index",
+      "bounds": [
+        "H<=10Z²+1",
+        "|a|<=5Z-1",
+        "|b|<=2Z-1"
+      ],
+      "off_orbit_controls": [
+        {
+          "Z": 4,
+          "minimum": 51,
+          "reflection_weight": 1
+        },
+        {
+          "Z": 60,
+          "minimum": 15241,
+          "reflection_weight": 2
+        }
+      ],
+      "open": "A witness at a frozen index and optimality of the direction bound for this family"
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Independent transverse index lift and conditional parity-weighted lattice descent audited.
+
 Independent genuine prime plus P5 and whole-orbit primitive direction height bound.
 
 Independent exact +25 norm plane and corrected unconditional prime plus P8 reference.

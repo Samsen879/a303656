@@ -4948,6 +4948,27 @@
           "kind": "whole-orbit directional height lower bound"
         }
       ]
+    },
+    {
+      "wave": 93,
+      "manifest": "wave-93/manifest.json",
+      "source_map": "wave-93/source-map.json",
+      "verified": [
+        "#1410: all-depth parity counts, both four-digit lifts and exact jointly passing CRT class confirmed; local only.",
+        "#1411: one-step conditional descent, strict coordinate bounds, and two off-orbit minimum heights 51 and 15241 confirmed. No frozen witness."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1410",
+          "to": "#1409",
+          "kind": "exact transverse index lift"
+        },
+        {
+          "from": "#1411",
+          "to": "#1400",
+          "kind": "conditional geometric compression"
+        }
+      ]
     }
   ]
 }

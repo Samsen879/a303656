@@ -1,0 +1,75 @@
+{
+  "repository": "Samsen879/a303656",
+  "anchor": {
+    "pr": 787,
+    "head": "09f69bb54736e05436b5ca0ab03b1e54d8144fae"
+  },
+  "sources": [
+    {
+      "pr": 1410,
+      "head": "73dbac92bc516535f64fe4b72768844113f6946f",
+      "git_blob": "1a8a0d2e01ab9157360a1bd018ccd9e5f32aec05",
+      "repository_path": "analysis/h91-pell250-index-transverse-two-prime/README.md",
+      "local": "sources/pr-1410/README.md"
+    },
+    {
+      "pr": 1410,
+      "head": "73dbac92bc516535f64fe4b72768844113f6946f",
+      "git_blob": "1cad41edae4b2979db315e3f6d4788664dba2cc7",
+      "repository_path": "analysis/h91-pell250-index-transverse-two-prime/base_plane_verify.py",
+      "local": "sources/pr-1410/base_plane_verify.py"
+    },
+    {
+      "pr": 1410,
+      "head": "73dbac92bc516535f64fe4b72768844113f6946f",
+      "git_blob": "f927c2abe802c721bdd3a965ee4aacad0f565572",
+      "repository_path": "analysis/h91-pell250-index-transverse-two-prime/verify.py",
+      "local": "sources/pr-1410/verify.py"
+    },
+    {
+      "pr": 1411,
+      "head": "c725b0e482923d428f231869013f224e2d7b0f85",
+      "git_blob": "b346313948d01def1a830ab306397a7f5605dd90",
+      "repository_path": "analysis/h91-pell250-witness-plane-lattice-descent/README.md",
+      "local": "sources/pr-1411/README.md"
+    },
+    {
+      "pr": 1411,
+      "head": "c725b0e482923d428f231869013f224e2d7b0f85",
+      "git_blob": "2009c426b18fc296942e264404e13556539df307",
+      "repository_path": "analysis/h91-pell250-witness-plane-lattice-descent/verify.py",
+      "local": "sources/pr-1411/verify.py"
+    },
+    {
+      "pr": 1400,
+      "head": "97e535952ed09c24a4bb191fce80ea26f3c8bb20",
+      "git_blob": "1cad41edae4b2979db315e3f6d4788664dba2cc7",
+      "repository_path": "analysis/h91-pell250-square-direction-plane/verify.py",
+      "local": "sources/pr-1400/verify.py"
+    }
+  ],
+  "edges": [
+    [
+      1410,
+      1400,
+      "frozen input and math",
+      "Frozen beta evaluator and plane form"
+    ],
+    [
+      1411,
+      1400,
+      "math",
+      "Exact norm plane and primitive parity"
+    ],
+    [
+      1411,
+      1407,
+      "context",
+      "Existing direction-height lower bound, not needed for descent"
+    ]
+  ],
+  "git_ancestry": {
+    "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "relationship": "Separate one-commit draft heads on the same base."
+  }
+}
