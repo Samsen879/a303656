@@ -1,0 +1,58 @@
+{
+  "labels": [
+    1740,
+    1722,
+    1688,
+    1362
+  ],
+  "twist": 1,
+  "seed": 76,
+  "gauge": "x0=1",
+  "p": 11,
+  "parents": 19487171,
+  "first_failure": {
+    "3": 17715610,
+    "4": 1767800,
+    "5": 2429,
+    "6": 1214,
+    "7": 64,
+    "8": 11,
+    "9": 0,
+    "10": 32,
+    "11": 11
+  },
+  "fifth_survivors": 1332,
+  "partition": [
+    121,
+    1,
+    1181,
+    19,
+    10
+  ],
+  "last_surviving_depth": 10,
+  "last_survivors": 11,
+  "digests": {
+    "plane": "c7781f5eb5490bcb0a13ef09c1618901cdba23d404c401e67a502cc7f9d41a3e",
+    "depths": "aa398a457fe0c9c50927529686c3bb921dc20559121c6001f38a67bc5eb81e60",
+    "late": "506a671b9a4aecd43682ef43c967d2e7ec0e71f920b7426a39660e8810b9d0af",
+    "chart_depths": "7a9e43c8ece873244277fcfd9cb119a2a6fe52cb8a229e25914cc9e52479e98e"
+  },
+  "direct_q4": {
+    "pr": 334,
+    "parents": 11,
+    "roots_per_parent_mod_p10": "33722924217677097420734566840240858212",
+    "roots_mod_p11": "0",
+    "prior_control_nodes": 56,
+    "ledger_sha256": "cdbde5dec1bdf825a2668282d05f9e08faf522e1e02ee10b009808c5b298de59",
+    "control_sha256": "45f92871690bf86bcea24c2ddf06ef4f2509fe11e0ad7d7b4ff20ac9cdda668e"
+  },
+  "initial_census": {
+    "pr": 205,
+    "parents_extend_to_p3": 1771561,
+    "parents_extend_to_p4": 3761,
+    "parents_extend_to_p5": 1332,
+    "roots_mod_p5": "88135809253478853436812",
+    "fourth_parent_list_sha256": "41a1a03d9a9c7c8d72154b88d84ef2b76bbb920c457e4374efca3037a420c05c",
+    "fifth_record_list_sha256": "a792618eb62bad25de1d7991048255c4b4fe037d3cd9c8442bdbfcc880485b8b"
+  }
+}

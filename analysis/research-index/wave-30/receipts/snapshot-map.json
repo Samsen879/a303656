@@ -1,0 +1,43 @@
+[
+  {
+    "file": "receipts/345-ledger.txt",
+    "inherited_from": "../wave-25/receipts/parent_ledger.txt",
+    "sha256": "022902ec79043ed8695c8555de9f36969f129aecb07963c4a454b61e7f392503"
+  },
+  {
+    "file": "receipts/367-formula.json",
+    "inherited_from": "../wave-26/receipts/formula-results.json",
+    "sha256": "979be2eb545bb823acc9677c65407d3d5137037b3b77f1d2ae565df549c74951"
+  },
+  {
+    "file": "receipts/356-physical.json",
+    "inherited_from": "../wave-27/receipts/physical.stdout",
+    "sha256": "d87eadbb93b5879ebc2a1ccd298802e4f647f8792ca6a122bf14bf306b70b400"
+  },
+  {
+    "file": "receipts/771-1040-controls.json",
+    "inherited_from": "../wave-29/receipts/cross.stdout",
+    "sha256": "94e7033fd15fd16d35db57001e3937b153c35d0d347f9fc02d0df1265ce7efde"
+  },
+  {
+    "file": "receipts/k9_join.py",
+    "inherited_from": "../wave-29/sources/1040/k9_join.py",
+    "sha256": "7ab69abb21714784293ee9efe43003ac81918c58d4ac1434662a264de6e5efbf"
+  },
+  {
+    "file": "receipts/k98_low14.out",
+    "inherited_from": "../wave-29/sources/1040/k98_low14.out",
+    "sha256": "6d96175aeee8e06a2b70e2ddc59e889e64b4d9e32eaac8928c57d8c980f319ca"
+  },
+  {
+    "file": "receipts/k99_low14.out",
+    "inherited_from": "../wave-29/sources/1040/k99_low14.out",
+    "sha256": "6c790cb75890eb88d303cdc63410a8d36532c8ff84eb5cf1729e04e401daf143"
+  },
+  {
+    "file": "receipts/693-priority.json",
+    "inherited_from": "../../deliverables/audit.json#metrics.693",
+    "source_sha256": "399a3aaf4f9b66f653d1d6c80fb29231be6f03ad67fdbbcbd9e3e3e49e929d7d",
+    "sha256": "2d7df458424bbfa7c221730afab1ecb412ffc29627f0fad580eaab8071b0a27f"
+  }
+]

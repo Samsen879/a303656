@@ -1,0 +1,53 @@
+{
+  "transfer": [
+    [
+      224885250841757,
+      227577731963248
+    ],
+    [
+      348499,
+      348511
+    ],
+    4788
+  ],
+  "fixed_seed": {
+    "plane": "c7781f5eb5490bcb0a13ef09c1618901cdba23d404c401e67a502cc7f9d41a3e",
+    "parents": 19487171,
+    "first_empty_power": 11
+  },
+  "gram": {
+    "k5_key_0_chart_total": 44,
+    "k5_key_0_p14_subtotal": 123650722131482690542693411747549813444,
+    "k5_key_0_p13_charts_remaining": 167,
+    "k5_p14_raw": "Independent original 33 rows: one positive and one invariant veto",
+    "k9_p14": 9504443669316949879236764767328353297826421,
+    "k9_p15_two_points": [
+      0,
+      161051
+    ]
+  },
+  "rank7": {
+    "depth": 83,
+    "widths": [
+      296141150856,
+      296141150855
+    ],
+    "total_addresses": 592282301711,
+    "receipt_exact_checks": 2844727,
+    "receipt_solutions": 0,
+    "group_periods": [
+      40500,
+      96577,
+      77,
+      33263,
+      82861,
+      190747
+    ],
+    "local_sample_each": 8192,
+    "local_sample_filtered": [
+      0,
+      0
+    ],
+    "altered_input_positive_t": 110
+  }
+}

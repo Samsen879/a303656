@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+**先看 [最新研究索引](LATEST.md) 和 [PR 依赖图](wave-30/GRAPH.md)。**
+
 [第二十四轮：#345 q=4 带符号第十一层](wave-24/README.md)。
 
 [第二十三轮：#345 第十层 q=8 全相位复验](wave-23/README.md)。

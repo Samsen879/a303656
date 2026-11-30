@@ -3424,6 +3424,20 @@
         1049,
         1051
       ]
+    },
+    {
+      "wave": 30,
+      "manifest": "wave-30/manifest.json",
+      "source_map": "wave-30/sources.json",
+      "verified": {
+        "pinned_pr_heads": 53,
+        "typed_edges": 118,
+        "scope": "mathematical / frozen input / actual Git ancestry, with cross-chain small independent replay"
+      },
+      "release_side_followups": [
+        1058,
+        1059
+      ]
     }
   ]
 }
