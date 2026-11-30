@@ -45,3 +45,5 @@
 ## 随后进展
 
 [#877](https://github.com/Samsen879/a303656/pull/877) 为 #873 的两次真实取整给出精确有限混合进制判据；发布端已重算本地筛表和边界两种对照，但两个原生位块本身仍未求值。此项不计入本轮五项轻量复验。
+
+- [#880 的后续固定图结论](https://github.com/Samsen879/a303656/blob/3cd98bb4cc34bd398eca08dc7a2bb2c45fae8fca/analysis/index14_j9_p20_fixed_chart_extinction/README.md)：本轮原快照中的 `11^20` 未决项随后已解决。两支原第 29 行的下一位恒为 2，无任何 `11^20` 原坐标根。发布端独立全系数 `ROWS20 ca0dda47a3a04786c3818189e51cf82a2fea4c9cccb17b558494acb1bc4e736b` 与两个独立 33 行对照均通过。其他图和整个 `j=9` 父球不在覆盖范围。

@@ -2764,7 +2764,18 @@
       },
       "release_side_followups": [
         877
-      ]
+      ],
+      "release_side_updates": {
+        "880": {
+          "head": "3cd98bb4cc34bd398eca08dc7a2bb2c45fae8fca",
+          "scope": "same one fixed index14 j9 source chart as #876",
+          "roots_mod_11_20": 0,
+          "whole_chart_extinct": true,
+          "all_parent_charts_extinct": false,
+          "dense_digest": "ca0dda47a3a04786c3818189e51cf82a2fea4c9cccb17b558494acb1bc4e736b",
+          "raw_controls": 2
+        }
+      }
     }
   ]
 }
