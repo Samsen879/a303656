@@ -5053,6 +5053,27 @@
           "kind": "conditional near-max height trace cap"
         }
       ]
+    },
+    {
+      "wave": 98,
+      "manifest": "wave-98/manifest.json",
+      "source_map": "wave-98/source-map.json",
+      "verified": [
+        "#1436: all 48 same-index trace vetoes, all 22 affine bans, e73 and conditional height verified in independent replay.",
+        "#1434: exact full 3257-prime finite local panel, 221 root addresses, 92 dependency components, both shared-digit couplings needed. No all-prime/true witness claim."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1436",
+          "to": "#1430",
+          "kind": "exact joint trace certificate expansion"
+        },
+        {
+          "from": "#1434",
+          "to": "#1431",
+          "kind": "exact density improves positive lower bound"
+        }
+      ]
     }
   ]
 }
