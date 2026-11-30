@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+[第十六轮：固定证据与复验范围](wave-16/README.md)。
+
 快照日期 2026-11-30（UTC）。研究仓库 `Samsen879/a303656` 的 `main` 固定在 `21ca85cc4eb2058ea165ceedabeb60425532a54d`。本轮 13 个优先 PR 在 GitHub 均为开放草稿。项目总体未解决，冻结的 `main` 报告旧上限之后的连续验证区间为 `[240000000001,241600000000]`，并记录两套独立 C++ 扫描。冻结历史的其他区间按清单解释，本轮未重扫。 [固定主线 README](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/README.md) · [有限计算清单](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/docs/FINITE_COMPUTATIONS.md)
 
 [发布时增补与后续 PR](FOLLOWUP.md) · [机器可读索引](audit.json) · [离线校验脚本](verify_index.py)

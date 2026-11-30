@@ -3009,6 +3009,41 @@
           "other_active_keys_unclassified": 20
         }
       }
+    },
+    {
+      "wave": 16,
+      "manifest": "wave-16/manifest.json",
+      "source_map": "wave-16/source-map.json",
+      "verified": {
+        "953": {
+          "gauge_j9_p12_active": 121,
+          "p13_extinct": 99,
+          "known_live": 2,
+          "unclassified": 20,
+          "raw_controls": 8,
+          "scope": "publisher receipt plus independent raw controls"
+        },
+        "959": {
+          "scope": "formal marked parameter count; no actual norm density"
+        },
+        "952-961": {
+          "fixed_git_blobs": 38,
+          "portable_light_controls": 10
+        },
+        "954/957": {
+          "protected_negative": 47,
+          "protected_valuation_3": 3
+        },
+        "952/956/958/961": {
+          "scope": "interior restricted estimates; true signed Type II remainder open"
+        }
+      },
+      "release_side_followups": [
+        962,
+        963,
+        964,
+        965
+      ]
     }
   ]
 }
