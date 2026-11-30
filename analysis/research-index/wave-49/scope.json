@@ -1,0 +1,35 @@
+{
+  "index_head": "824a9ee235bc80e9b28da64da5d743b3fd1d1db1",
+  "target": {
+    "pr": 1173,
+    "head": "142cea410908829d2cd46d9096a477b617bf6f26",
+    "branch": "research/native-automatic-pure-cubic-bootstrap",
+    "title": "Exclude the full pure-X cubic range by a coefficient bootstrap",
+    "state": "open",
+    "draft": true,
+    "body": "Exact native monomial and real-size bounds force all ten pure-X cubics to vanish jointly without the unfinished 40D lattice, then apply the prior shifted-basepoint sign proof. Denominator exclusion in the same bounded degree-three formula model expands to 0<|c|≤X2²/(16Y). Does not assert an unrestricted integer triple or touch the analytic exception bound."
+  },
+  "proof_inputs": [
+    1167,
+    1116,
+    1151,
+    765
+  ],
+  "formula_scope": {
+    "T": "Y+ell1*z+ell2*w",
+    "ell_coefficient_abs_max": 64,
+    "numerator_degree_max": 3,
+    "numerator_real_imag_coefficient_abs_max": "2^18981",
+    "c_range": "0<abs(c)<=X2^2/(16Y)",
+    "height": "H<n<=2H",
+    "uses_40d_certificate": false
+  },
+  "p43": "read-only conditional hinge and majorant-defect derivation; no numerical replay",
+  "integer_zero_record": {
+    "pr": 1172,
+    "head": "cebc85a9a8349e70a95b64245d95b1f1a0f119b6",
+    "global_ppm": "224.884171609803",
+    "per_fixed_mod216_slice_ppm": "227.576683615499",
+    "changed": false
+  }
+}

@@ -3989,6 +3989,25 @@
       "release_side_followups": [
         1173
       ]
+    },
+    {
+      "wave": 49,
+      "manifest": "wave-49/manifest.json",
+      "source_map": "wave-49/source-map.json",
+      "verified": {
+        "1173": {
+          "scope": "original three labels, bounded Gaussian cubics, mixed denominator, H<n≤2H and 0<|c|≤X2^2/(16Y)",
+          "proof": "independent outward rational interval checker, dominance, coefficient bootstrap and split sign lemma",
+          "changes_367": false
+        }
+      },
+      "release_side_followups": [
+        1174,
+        1175,
+        1176,
+        1177
+      ],
+      "pending_independent_zero_candidate": 1174
     }
   ]
 }

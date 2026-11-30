@@ -1,0 +1,20 @@
+frozen Git blobs 9
+native separation 3003 literal monomials; 15 high groups
+PASS Y>X0
+PASS X0>X1
+PASS X1>X2
+PASS X2>w
+PASS w>z
+PASS z>1
+PASS Y>256w
+PASS w>64z
+PASS Y>w^3*2^38025
+PASS X2^2>16Y
+PASS X0^3<YX2^2/64
+PASS bootstrap w^2
+PASS bootstrap X0*w^2/Y
+PASS bootstrap c^2
+PASS integral equality
+PASS prior X2^3>64Y^2*w
+PASS prior X2^2>64Y*w
+PASS coefficient and literal split-depth comparisons
