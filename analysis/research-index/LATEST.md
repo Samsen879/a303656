@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 66** verifies the complete native 331/463 Haar block and conditional inverse moments (#1267/#1270), and the genuine non-Pell 1100-digit integer #1269, with +4/+9 and all 47 negatives. It does not realize these on the protected progression.
+
 **Wave 65** independently verifies the exact same-integer +4/+9 discriminant and rephase (#1260), finite-E elliptic pullback (#1262), square-free displacement growth (#1265), and the finite three-prime rotation-support control (#1266). No new protected positive, no unrestricted E result.
 
 **Wave 64** independently verifies first fixed K5(7) chart extinction at least uniform precision 11^19 (#1257/#1258). Ordinary coefficient exclusion fully replayed; 9,317 direct root checks and 3,993 inherited release receipts with spot checks. The zero chart fully replayed. No other chart or whole key implication.
