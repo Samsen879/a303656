@@ -1,0 +1,30 @@
+{
+  "previous": "followup-dependencies-39.json",
+  "edges": [
+    {
+      "from": 1111,
+      "to": 1118,
+      "type": "mathematical_comparison",
+      "scope": "p14 complete not p15; common native gauge; distinct keys and precision"
+    },
+    {
+      "from": 1115,
+      "to": 1121,
+      "type": "mathematical_premise",
+      "scope": "integer loop and the ideal class correspondence; parity remains not inferred"
+    },
+    {
+      "from": 1117,
+      "to": 1120,
+      "type": "mathematical_premise",
+      "scope": "exact fixed-power dual prime correction and local arithmetic mean"
+    },
+    {
+      "from": 1121,
+      "to": 1126,
+      "type": "mathematical_premise",
+      "scope": "literal small conductor ring does not supply the target annihilator"
+    }
+  ],
+  "not_git_ancestry": true
+}

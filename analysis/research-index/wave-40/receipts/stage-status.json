@@ -1,0 +1,40 @@
+{
+  "4": {
+    "command": [
+      "timeout",
+      "420s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1111/k5joint.py",
+      "../wave-33/sources/1074/k51.py",
+      "../wave-30/sources/1049/k50_batch.py",
+      "../wave-30/sources/1049/k50_979_pinned.py",
+      "../../evidence/771",
+      "../wave-33/sources/1074/raw_k51.py",
+      "4"
+    ],
+    "seconds": 176.675,
+    "exit_code": 0
+  },
+  "6": {
+    "command": [
+      "timeout",
+      "420s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1111/k5joint.py",
+      "../wave-33/sources/1074/k51.py",
+      "../wave-30/sources/1049/k50_batch.py",
+      "../wave-30/sources/1049/k50_979_pinned.py",
+      "../../evidence/771",
+      "../wave-33/sources/1074/raw_k51.py",
+      "6"
+    ],
+    "seconds": 172.486,
+    "exit_code": 0
+  }
+}

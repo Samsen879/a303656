@@ -1,0 +1,15 @@
+{
+  "command": [
+    "timeout",
+    "260s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "p13_atlas.py",
+    "inputs/generator/771",
+    "6"
+  ],
+  "exit_code": 0,
+  "seconds": 94.403
+}

@@ -3760,6 +3760,42 @@
         1116,
         1117
       ]
+    },
+    {
+      "wave": 40,
+      "manifest": "wave-40/manifest.json",
+      "source_map": "wave-40/source-map.json",
+      "verified": {
+        "1111": {
+          "complete_independent_keys": [
+            4,
+            6
+          ],
+          "candidate_rebuild_key_6": 1221,
+          "active_charts_key_6": 211,
+          "scope": "true p9 to p10 normal carry, original rational controls"
+        },
+        "K5": {
+          "keys": 11,
+          "charts": 2321,
+          "p14_total": "31*11^37",
+          "all_p13_generator": "timed out after 400 s, key 6 exact and other frozen evidence"
+        },
+        "1114-1117": {
+          "scope": "exact finite corrector; singleton sieve denominator includes a convergent factor; actual signed remainder open"
+        }
+      },
+      "release_side_followups": [
+        1118,
+        1119,
+        1120,
+        1121,
+        1122,
+        1123,
+        1124,
+        1125,
+        1126
+      ]
     }
   ]
 }
