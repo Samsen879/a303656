@@ -1,0 +1,34 @@
+{
+  "pinned_pr_files": [
+    "analysis/native-k50-k51-full-p15/README.md",
+    "analysis/native-k50-k51-full-p15/k5pair15.py"
+  ],
+  "published_stdout_files_in_pr": false,
+  "discussion_entries": 0,
+  "workflow": {
+    "id": 46431960418,
+    "name": "verify-public-repository",
+    "status": "completed",
+    "conclusion": "success",
+    "run_number": 4343,
+    "jobs_url": "https://api.github.com/repos/Samsen879/a303656/actions/runs/46431960418/jobs",
+    "logs_url": "https://api.github.com/repos/Samsen879/a303656/actions/runs/46431960418/logs",
+    "workflow_id": 334144720
+  },
+  "job_step_names": [
+    "Set up job",
+    "Run actions/checkout@v4",
+    "Verify frozen authority and public repository surface",
+    "Check bounded AJT5 evidence and mutation tests",
+    "Check AJT5 sufficient gate certificates and adversarial controls",
+    "Check row-local AJT5 ablation and strict child negatives",
+    "Check R4 integer certificates, palette proofs and endpoint",
+    "Verify R5 integer proofs, finite endpoints and arithmetic controls",
+    "Replay the uniform 16-prime exclusion and its integer countercontrol",
+    "Reject personal Gmail addresses in files and nested archives",
+    "Verify sanitized genesis and commit identities",
+    "Post Run actions/checkout@v4",
+    "Complete job"
+  ],
+  "workflow_artifacts": []
+}

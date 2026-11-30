@@ -3875,6 +3875,35 @@
       "release_side_followups": [
         1148
       ]
+    },
+    {
+      "wave": 44,
+      "manifest": "wave-44/manifest.json",
+      "source_map": "wave-44/source-map.json",
+      "verified": {
+        "1148": {
+          "mode": "partial independent generator, exact predecessor fingerprints for both keys",
+          "K5_0": {
+            "replayed": 160,
+            "complete_final_gate": 4,
+            "remaining": 51
+          },
+          "K5_1": {
+            "replayed": 164,
+            "complete_final_gate": 11,
+            "remaining": 47
+          },
+          "published_each_p15": "21*11^38",
+          "full_release_logs_matched_in_wave": false
+        }
+      },
+      "release_side_followups": [
+        1156,
+        1158,
+        1160,
+        1161,
+        1162
+      ]
     }
   ]
 }
