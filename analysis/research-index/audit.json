@@ -5835,6 +5835,27 @@
           "kind": "actual-entering-height-projection"
         }
       ]
+    },
+    {
+      "wave": 132,
+      "manifest": "wave-132/manifest.json",
+      "source_map": "wave-132/source-map.json",
+      "verified": [
+        1633,
+        1634
+      ],
+      "release_side_followups": [
+        {
+          "from": 1633,
+          "to": 1623,
+          "kind": "strengthens"
+        },
+        {
+          "from": 1634,
+          "to": 1630,
+          "kind": "specializes"
+        }
+      ]
     }
   ]
 }
