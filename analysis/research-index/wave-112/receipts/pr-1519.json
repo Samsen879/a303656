@@ -1,0 +1,20 @@
+{
+  "id": "pr-1519",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "../pr-1519/height.py"
+  ],
+  "cwd": "sources/pr-1436",
+  "wall_seconds": 0.158712,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1519.stdout",
+    "sha256": "42753ad7c22ca0c0d48d20619641f577933c0a42bd34d28ba392bfb64e8d327d"
+  },
+  "stderr": {
+    "path": "receipts/pr-1519.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

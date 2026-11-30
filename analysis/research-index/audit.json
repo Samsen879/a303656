@@ -5394,6 +5394,27 @@
           "kind": "retains frozen phase winners"
         }
       ]
+    },
+    {
+      "wave": 112,
+      "manifest": "wave-112/manifest.json",
+      "source_map": "wave-112/source-map.json",
+      "verified": [
+        "#1520: 216 updated slices, 111,310,589 new disjoint occurrences, actual integer global cap 224.207779521084 ppm; per fixed mod-216 class 226.891950647694 ppm; worst 23 and 131; no finite threshold.",
+        "#1519: uniformly excludes h=5 and log r≤10^80 on the original frozen H91 orbit; literal controls and e73 verified; no tenth witness."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1520",
+          "to": "#1513",
+          "kind": "uses exact previous ledger for disjoint update"
+        },
+        {
+          "from": "#1519",
+          "to": "#1507",
+          "kind": "uses exact Pell square test"
+        }
+      ]
     }
   ]
 }

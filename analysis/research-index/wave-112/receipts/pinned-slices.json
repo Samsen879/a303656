@@ -1,0 +1,21 @@
+{
+  "id": "pinned-slices",
+  "argv": [
+    "python3",
+    "-u",
+    "-I",
+    "-B",
+    "pinned-slices.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 73.009058,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pinned-slices.stdout",
+    "sha256": "9e843549f1d65a33aced2b75f5b519fd1dec464e572422b612fdb7713587f9ea"
+  },
+  "stderr": {
+    "path": "receipts/pinned-slices.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

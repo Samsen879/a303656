@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Independently replay #1520's full actual-integer limsup and prove #1519's fixed h=5 Pell-height bound while preserving prior proof scopes.
+
 Independent replay of all 216 slices in #1513, and 120 literal early-stop controls in #1512; preserve asymptotic scope.
 
 Independently verified #1503 exact integral +25 relative norm criterion, ring class number one and finite balanced D; #1507 even-Z D square/Gaussian gcd, requires v2(D)=1 and split odd support. Exact controls plus all 17 even Z from 0 through 32. Preserves native 9,47 and e73; no tenth witness; #1491 actual integer global bound unchanged.
