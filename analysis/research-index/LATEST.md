@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 69** verifies actual exact short-height Boolean bridge and strong coverage scope (#1288), long-remainder exact semiprime discrepancy and conditional mean (#1289), and the restricted irreducible anchor Y² obstruction (#1287). Finite-sieve lower-tail divergence remains open.
+
 **Wave 68** verifies the actual activation conditional martingale tail (#1279), generalized top-digit peeling (#1282), mandatory superpolynomial raw state space (#1284), and critical #1285 two-denominator controls. No Haar positivity or protected +8 witness.
 
 **Wave 67** independently verifies all 100M permitted bounded displacement exclusions (#1275) and the full second fixed p19 chart (#1278). The audit freezes the originally reviewed source; the live #1278 README manifest was corrected separately at a6997baae76a35315bbc12c009bf5a2119401bc4, with no mathematical source changes.

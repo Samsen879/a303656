@@ -1,0 +1,88 @@
+{
+  "receipts": {
+    "frozen-1287": {
+      "id": "frozen-1287",
+      "argv": [
+        "python3",
+        "-I",
+        "-B",
+        "verify.py"
+      ],
+      "cwd": "sources/1287",
+      "wall_seconds": 1.333198,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/frozen-1287.stdout",
+        "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+      },
+      "stderr": {
+        "path": "receipts/frozen-1287.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "frozen-1288": {
+      "id": "frozen-1288",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "verify.py"
+      ],
+      "cwd": "sources/1288",
+      "wall_seconds": 0.037086,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/frozen-1288.stdout",
+        "sha256": "00f5fc0649ba32b5a1c04207766c05c4b00936d0eef68b3ffe778762b325ef2e"
+      },
+      "stderr": {
+        "path": "receipts/frozen-1288.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "frozen-1289": {
+      "id": "frozen-1289",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "verify.py"
+      ],
+      "cwd": "sources/1289",
+      "wall_seconds": 0.053556,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/frozen-1289.stdout",
+        "sha256": "0e45fdadc85fe0643d053a0fcf739648804ac367918778f77b41f6dd5bcb4a13"
+      },
+      "stderr": {
+        "path": "receipts/frozen-1289.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "independent": {
+      "id": "independent",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "check.py",
+        "--arithmetic"
+      ],
+      "cwd": ".",
+      "wall_seconds": 0.215396,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/independent.stdout",
+        "sha256": "c1d7f33b96594bbca1cbe7d7db6cee56758845b333843544cbf3335257de6312"
+      },
+      "stderr": {
+        "path": "receipts/independent.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  }
+}

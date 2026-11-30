@@ -1,0 +1,21 @@
+{
+  "previous": "followup-dependencies-68.json",
+  "edges": [
+    {
+      "from": 1288,
+      "to": 1289,
+      "kind": "moves from exact short-height no-defect to counting the literal long-window semiprime discrepancy"
+    },
+    {
+      "from": 1289,
+      "to": 1292,
+      "kind": "bounded second factorial moment on the same literal discrepancy"
+    },
+    {
+      "from": 1287,
+      "to": 1291,
+      "kind": "separate reducible non-self-conjugate anchor case"
+    }
+  ],
+  "not_git_ancestry": true
+}
