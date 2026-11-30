@@ -3796,6 +3796,37 @@
         1125,
         1126
       ]
+    },
+    {
+      "wave": 41,
+      "manifest": "wave-41/manifest.json",
+      "source_map": "wave-41/source-map.json",
+      "verified": {
+        "1118": {
+          "K5_8": {
+            "charts": 211,
+            "extinct": 200,
+            "live": 11,
+            "p15": "21*11^38"
+          },
+          "K5_5": {
+            "charts": 22,
+            "remaining_at_this_checkpoint": 189
+          },
+          "native_controls": 55
+        },
+        "1126": {
+          "scope": "known conductor kernel S^2=T and T of order 2; no target annihilator"
+        },
+        "1115-1121": {
+          "literal_first_return_strictly_above": "2^35",
+          "loop_length_0_mod_4_is_not_positive": true,
+          "rank_7": "UNKNOWN"
+        }
+      },
+      "release_side_followups": [
+        1134
+      ]
     }
   ]
 }

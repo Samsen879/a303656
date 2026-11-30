@@ -1,0 +1,203 @@
+{
+  "repository": "Samsen879/a303656",
+  "prs": [
+    {
+      "number": 1118,
+      "head_sha": "c682e6f20d3a23bbf91889b13aa8cd3bcdcd697b",
+      "head": "research/fixed-j9-k5-p15-row29-cross-key",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Complete K5(8) at p15 and certify original-row gates on two K5(5) ancestors"
+    },
+    {
+      "number": 1115,
+      "head_sha": "65192f41c679738b1d5d07a84abe011f50d1d082",
+      "head": "research/rank7-integral-quaternion-loop-obstruction",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Derive a factorization-free negative norm certificate from integral reflection loops"
+    },
+    {
+      "number": 1121,
+      "head_sha": "95d073c507a56f2b02be782ab711dd45ea4f0a38",
+      "head": "research/rank7-reflection-class-order-bsgs-bound",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Identify integral reflection lengths with an ideal-class order and certify a 2^35 lower bound"
+    },
+    {
+      "number": 1126,
+      "head_sha": "ecfc4d49e2b8cd7b8c2de0ae12c6ff89685be740",
+      "head": "research/rank7-ring-class-conductor-tower",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Certify the native order's conductor kernel and exact two-primary tower lifts"
+    },
+    {
+      "number": 787,
+      "head_sha": "48c3693578766af15d75e18408e24916dbb3b71f",
+      "head": "research/maintained-theorem-index",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Index A303656 theorems, proof dependencies, and replay coverage"
+    },
+    {
+      "number": 951,
+      "head_sha": "1b300ad36b52526909b79203072d27640d91358a",
+      "head": "research/index14-j9-row29-p15-extinction-196",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Close the other 196 fixed-key j9 charts at 11^15"
+    },
+    {
+      "number": 934,
+      "head_sha": "ff269a59478da608ba1f7a957ba91199d824524e",
+      "head": "research/index14-j9-four-chart-p15-extinction",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Prove four specified native j9 charts extinct at 11^15"
+    },
+    {
+      "number": 937,
+      "head_sha": "5834d4c21c23aabbc1d6e6732cf30292d81d18dd",
+      "head": "research/index14-j9-eleven-chart-p17",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Verify the eleven same-ancestor j9 charts at 11^17"
+    },
+    {
+      "number": 1106,
+      "head_sha": "9123eb4f8bb58ca4c9a6c2b4046e269e48c29f5f",
+      "head": "research/fixed-j9-k5-five-coefficient-ledgers",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Certify five fixed K5 p14 keys with chart-level scalar and tangent reads"
+    },
+    {
+      "number": 1113,
+      "head_sha": "a1e2d851b3f33d37b17854e9ac97abf32058d8aa",
+      "head": "research/rank7-primitive-reflection-cyclotomic-certificate",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Compress two exact reflection paths by primitive cyclotomic directions"
+    },
+    {
+      "number": 1123,
+      "head_sha": "57bc489040b4d95beb22302e117a1fcc2bb4f837",
+      "head": "research/rank7-genus-linear-test-and-limit",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Characterize the genus test for a rank-seven class and prove its 2-primary limit"
+    },
+    {
+      "number": 928,
+      "head_sha": "5bc4a603eff652fece19ff0c295ffe0f817e247b",
+      "head": "research/index14-j9-other-200-charts-p14",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Census the other 200 native j9 source charts at 11^14"
+    },
+    {
+      "number": 1074,
+      "head_sha": "745e4e4c7bee1dbcb5af14e307214faf79afcb09",
+      "head": "research/r12-fixed-j9-k51-p14-complete-1156",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Complete the K5(1) p14 census with a common tangent-kernel criterion"
+    },
+    {
+      "number": 911,
+      "head_sha": "549e015bfe61841ce75a34c28cef4d4053707cd0",
+      "head": "research/index14-j9-eleven-chart-p16",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Certify all eleven same-ancestor j9 charts at 11^16"
+    }
+  ],
+  "git_compares": [
+    {
+      "older": 1115,
+      "newer": 1121,
+      "status": "diverged",
+      "base": "65192f41c679738b1d5d07a84abe011f50d1d082",
+      "head": "95d073c507a56f2b02be782ab711dd45ea4f0a38",
+      "common": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "behind_by": 1,
+      "ahead_by": 1
+    },
+    {
+      "older": 1121,
+      "newer": 1126,
+      "status": "diverged",
+      "base": "95d073c507a56f2b02be782ab711dd45ea4f0a38",
+      "head": "ecfc4d49e2b8cd7b8c2de0ae12c6ff89685be740",
+      "common": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "behind_by": 1,
+      "ahead_by": 1
+    },
+    {
+      "older": 1123,
+      "newer": 1126,
+      "status": "diverged",
+      "base": "57bc489040b4d95beb22302e117a1fcc2bb4f837",
+      "head": "ecfc4d49e2b8cd7b8c2de0ae12c6ff89685be740",
+      "common": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "behind_by": 1,
+      "ahead_by": 1
+    },
+    {
+      "older": 934,
+      "newer": 1118,
+      "status": "diverged",
+      "base": "ff269a59478da608ba1f7a957ba91199d824524e",
+      "head": "c682e6f20d3a23bbf91889b13aa8cd3bcdcd697b",
+      "common": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "behind_by": 1,
+      "ahead_by": 1
+    },
+    {
+      "older": 951,
+      "newer": 1118,
+      "status": "diverged",
+      "base": "1b300ad36b52526909b79203072d27640d91358a",
+      "head": "c682e6f20d3a23bbf91889b13aa8cd3bcdcd697b",
+      "common": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "behind_by": 1,
+      "ahead_by": 1
+    },
+    {
+      "older": 937,
+      "newer": 1118,
+      "status": "diverged",
+      "base": "5834d4c21c23aabbc1d6e6732cf30292d81d18dd",
+      "head": "c682e6f20d3a23bbf91889b13aa8cd3bcdcd697b",
+      "common": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "behind_by": 1,
+      "ahead_by": 1
+    },
+    {
+      "older": 1106,
+      "newer": 1118,
+      "status": "diverged",
+      "base": "9123eb4f8bb58ca4c9a6c2b4046e269e48c29f5f",
+      "head": "c682e6f20d3a23bbf91889b13aa8cd3bcdcd697b",
+      "common": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "behind_by": 1,
+      "ahead_by": 1
+    }
+  ]
+}

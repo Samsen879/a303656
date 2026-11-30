@@ -1,0 +1,27 @@
+{
+  "command": [
+    "timeout",
+    "540s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "-u",
+    "sources/1118/k5p15.py",
+    "8",
+    "inputs/partition14.py",
+    "inputs/lift15_four.py",
+    "inputs/raw_k51.py",
+    "inputs/771",
+    "inputs/partition14_all.out",
+    "inputs/lift15_four.out",
+    "inputs/row29_receipt.out"
+  ],
+  "exit_code": 0,
+  "seconds": 335.976,
+  "sha256": "cad618aa68046dab14d87e923951c8ee041a83cc9bd35c1e3a66cf661b1356de",
+  "frozen_sha256": "cad618aa68046dab14d87e923951c8ee041a83cc9bd35c1e3a66cf661b1356de",
+  "frozen_equal": true,
+  "nlines": 81,
+  "last_short_line": "COVER8 4 196 11 78549121234024379167245989812631018990301"
+}
