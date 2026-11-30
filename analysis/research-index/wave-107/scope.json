@@ -1,0 +1,86 @@
+{
+  "wave": 107,
+  "priority": [
+    367,
+    356,
+    693,
+    "765\u2013774"
+  ],
+  "best": {
+    "pr": 1484,
+    "head": "07fae0785f49e42c7834d71d8e4ace1ab4853c81",
+    "overall_numerator": 224448233498001,
+    "each_mod216_numerator": 227140728090878,
+    "denominator": 1000000000000000000,
+    "worst_slices": [
+      35,
+      143
+    ],
+    "scope": "actual integer limsup on X<n<=2X, overall and each fixed mod-216 class",
+    "finite_threshold": false,
+    "phase_count": 36,
+    "rho": "1095/1575",
+    "phase_max": [
+      1,
+      0
+    ],
+    "correction_at_1e12": 926977884,
+    "paid_factors": [
+      "73575/73441",
+      "143829/143641"
+    ],
+    "gap_ticks_K5": 43552679229342,
+    "gap_ticks_K6": 7528989729041,
+    "per_slice_deduction": "140242370937272688546",
+    "overall_total": "15611128965409093306832463",
+    "max_slice": "73140745431849499443360",
+    "both_paid_jointly": true
+  },
+  "paid271": {
+    "pr": 1482,
+    "head": "8d09e58f9e8f091f3a61c77affbb75620ca06fca",
+    "overall_numerator": 224883759935741,
+    "each_mod216_numerator": 227576254529890,
+    "worst_slices": [
+      35,
+      143
+    ],
+    "D_global": 0,
+    "selected_seeds": [
+      566731091,
+      511407899,
+      657836027
+    ],
+    "local_signed_AP": {
+      "residue": 566731091,
+      "modulus": 695533608,
+      "numerator": "23233606479743827",
+      "denominator": "100000000000000000000"
+    },
+    "overall_total": "15641421292871175450719141",
+    "max_slice": "73280987689027847178456"
+  },
+  "baseline": {
+    "pr": 1464,
+    "head": "e77824bdbf86e2c0d1175545f5f57a15c7c1f218",
+    "same_for_both_overlays": true,
+    "source": "inputs/slice-totals.json",
+    "overall_numerator": 224883760290295,
+    "each_mod216_numerator": 227576254883171,
+    "audited_valid_profiles": 330480,
+    "audited_four_marker_replacements": 156,
+    "audited_eligibility_lists": 114,
+    "distinct_audited_profile_masses": 150
+  },
+  "dependencies": [
+    166,
+    208,
+    212,
+    238,
+    367,
+    1174,
+    1464,
+    1482
+  ],
+  "no_combined_overlay": true
+}

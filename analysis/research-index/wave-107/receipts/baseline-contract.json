@@ -1,0 +1,26 @@
+{
+  "id": "baseline-contract",
+  "argv": [
+    "python3",
+    "-u",
+    "-B",
+    "baseline-contract.py",
+    "sources/pr-1464/quad_overlay.py",
+    "sources/pr-1454/triple_overlay.py",
+    "sources/pr-1447/screen.py",
+    "sources/pr-367/replay.py",
+    "sources/pr-1174/refine.py",
+    "sources/pr-1185/two_buckets.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 215.784535,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/baseline-contract.stdout",
+    "sha256": "a02c4dd93de79cef65e24a1a02402652ffcd622e4168479f75962dbe214ca549"
+  },
+  "stderr": {
+    "path": "receipts/baseline-contract.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -5274,6 +5274,37 @@
           "kind": "exact-signed-shift-work-compression"
         }
       ]
+    },
+    {
+      "wave": 107,
+      "manifest": "wave-107/manifest.json",
+      "source_map": "wave-107/source-map.json",
+      "verified": [
+        1484,
+        1482
+      ],
+      "release_side_followups": [
+        {
+          "from": 1484,
+          "to": 1464,
+          "kind": "uniform-seven-paid-marker-cap-on-audited-baseline"
+        },
+        {
+          "from": 1484,
+          "to": 1482,
+          "kind": "includes-271-payment-without-stacking-overlays"
+        },
+        {
+          "from": 1482,
+          "to": 1475,
+          "kind": "paid-six-row-transfer-and-local-signed-kernel"
+        },
+        {
+          "from": 1484,
+          "to": 367,
+          "kind": "original-frozen-selector-and-winner-floor"
+        }
+      ]
     }
   ]
 }

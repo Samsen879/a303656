@@ -1,5 +1,7 @@
 # 发布时增补
 
+Independently verified #1484 seven-paid uniform full overlay: actual integer limsup 224.448233498001 ppm overall and 227.140728090878 ppm each fixed mod-216 slice, worst 35/143, all 36 phase bounds and 216 slice totals. Proven 1095 winner floor for fallbacks; retained 2971/4159, separate #1482 one-time 271 AP and three-address full overlay. No finite threshold, no duplicate overlay deductions.
+
 Independently verified exact local #1474 adjacent-hit and #1475 signed one-dimensional compression on the six-marker seed. Raw and signed exact scores agree; 84-row longest edge, 5,098 bivariate keys, 1,023 signed shifts, and 3,196 vs 15,813,276 edge prefix queries. No global six-marker claim in these drafts. Current separately audited global record stays #1464 pending Wave107.
 
 Independently verified #1471 exact finite H91 exclusion union 119394004187 on 0<=k<10^12 using frozen p<=65,000 panel, with S4 6,797,767 on both signed and positive-cover branches, exact maximum multiplicity eight at k=648098657296, and eight direct odd-valuation prime witnesses. No growing-window or all-prime result. #1464 global eta bound remains separate.

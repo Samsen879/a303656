@@ -1,0 +1,166 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1482,
+      "head": "8d09e58f9e8f091f3a61c77affbb75620ca06fca",
+      "path": "analysis/a303656-zero-event-paid-six-marker-271-transfer/README.md",
+      "git_blob": "3c3f28d389e6469a7365f62c90cbe35939c1f280",
+      "local": "sources/pr-1482/README.md"
+    },
+    {
+      "pr": 1482,
+      "head": "8d09e58f9e8f091f3a61c77affbb75620ca06fca",
+      "path": "analysis/a303656-zero-event-paid-six-marker-271-transfer/paid271.py",
+      "git_blob": "52ae854dd57805b06a9eab3586b01e647bcfe510",
+      "local": "sources/pr-1482/paid271.py"
+    },
+    {
+      "pr": 1482,
+      "head": "8d09e58f9e8f091f3a61c77affbb75620ca06fca",
+      "path": "analysis/a303656-zero-event-paid-six-marker-271-transfer/replay_log.txt",
+      "git_blob": "8d2a60c305e6eb425f73961bae109d8629349ffa",
+      "local": "sources/pr-1482/replay_log.txt"
+    },
+    {
+      "pr": 1484,
+      "head": "07fae0785f49e42c7834d71d8e4ace1ab4853c81",
+      "path": "analysis/a303656-zero-event-paid-seven-marker-capacity/README.md",
+      "git_blob": "25cce65ea2a6e8f0716c12e4517864fcddb9a04d",
+      "local": "sources/pr-1484/README.md"
+    },
+    {
+      "pr": 1484,
+      "head": "07fae0785f49e42c7834d71d8e4ace1ab4853c81",
+      "path": "analysis/a303656-zero-event-paid-seven-marker-capacity/paid379.py",
+      "git_blob": "641b9c27e98c55286d514b1a6f5f55d7b8f6ffc9",
+      "local": "sources/pr-1484/paid379.py"
+    },
+    {
+      "pr": 1484,
+      "head": "07fae0785f49e42c7834d71d8e4ace1ab4853c81",
+      "path": "analysis/a303656-zero-event-paid-seven-marker-capacity/replay_log.txt",
+      "git_blob": "86bf1527818fc65530e08aac247c9ea285e7586f",
+      "local": "sources/pr-1484/replay_log.txt"
+    },
+    {
+      "pr": 1464,
+      "head": "e77824bdbf86e2c0d1175545f5f57a15c7c1f218",
+      "path": "analysis/a303656-zero-event-four-marker-156-full-projection/README.md",
+      "git_blob": "b86c82151736ec942d9be6f33bbae0feda91b98d",
+      "local": "sources/pr-1464/README.md"
+    },
+    {
+      "pr": 1464,
+      "head": "e77824bdbf86e2c0d1175545f5f57a15c7c1f218",
+      "path": "analysis/a303656-zero-event-four-marker-156-full-projection/quad_overlay.py",
+      "git_blob": "90595871697edb88da3d70d2d59a69bad4b3174b",
+      "local": "sources/pr-1464/quad_overlay.py"
+    },
+    {
+      "pr": 1464,
+      "head": "e77824bdbf86e2c0d1175545f5f57a15c7c1f218",
+      "path": "analysis/a303656-zero-event-four-marker-156-full-projection/replay_log.txt",
+      "git_blob": "6dcf36f154098366445001bafac602cf99b529e0",
+      "local": "sources/pr-1464/replay_log.txt"
+    },
+    {
+      "pr": 1454,
+      "head": "e7d1dd2a005b94fd5c7ad0e39f3054ce0fdde30f",
+      "path": "analysis/a303656-zero-event-triple-mark-416-full-projection/README.md",
+      "git_blob": "0ce2fa7756030243a6753c7f75cdb06797962968",
+      "local": "sources/pr-1454/README.md"
+    },
+    {
+      "pr": 1454,
+      "head": "e7d1dd2a005b94fd5c7ad0e39f3054ce0fdde30f",
+      "path": "analysis/a303656-zero-event-triple-mark-416-full-projection/replay_log.txt",
+      "git_blob": "05ac6eea43ff0bf977853de21337722c929003d9",
+      "local": "sources/pr-1454/replay_log.txt"
+    },
+    {
+      "pr": 1454,
+      "head": "e7d1dd2a005b94fd5c7ad0e39f3054ce0fdde30f",
+      "path": "analysis/a303656-zero-event-triple-mark-416-full-projection/triple_overlay.py",
+      "git_blob": "3db9deb395d509c359480038f1b3fc3b44c1d26b",
+      "local": "sources/pr-1454/triple_overlay.py"
+    },
+    {
+      "pr": 1447,
+      "head": "c51fd9bf2506a7582436644ca7a199e06b4ba7fd",
+      "path": "analysis/a303656-full-sparse-zero-bound-v2/README.md",
+      "git_blob": "ed88fc57073e554f736514ba2ba6fe027cbcb6ba",
+      "local": "sources/pr-1447/README.md"
+    },
+    {
+      "pr": 1447,
+      "head": "c51fd9bf2506a7582436644ca7a199e06b4ba7fd",
+      "path": "analysis/a303656-full-sparse-zero-bound-v2/screen.py",
+      "git_blob": "d2f968920a32dd0172a450d92ac9d733170845ad",
+      "local": "sources/pr-1447/screen.py"
+    },
+    {
+      "pr": 1185,
+      "head": "bed256cc8a54b7b67944029cbfbfc004016ff1e2",
+      "path": "analysis/zero-event-joint-43-127-two-buckets/README.md",
+      "git_blob": "86721af84ded608a8024662fa9bd59d72f31be46",
+      "local": "sources/pr-1185/README.md"
+    },
+    {
+      "pr": 1185,
+      "head": "bed256cc8a54b7b67944029cbfbfc004016ff1e2",
+      "path": "analysis/zero-event-joint-43-127-two-buckets/two_buckets.py",
+      "git_blob": "7f3ee08cf8fc89a81fedc085ffb4b5c71898382d",
+      "local": "sources/pr-1185/two_buckets.py"
+    },
+    {
+      "pr": 212,
+      "head": "6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60",
+      "path": "analysis/r10_actual_sun_exception_density/README.md",
+      "git_blob": "fb33cf88510d34e332c9ef003e08c843a201f0c2",
+      "local": "sources/pr-212/README.md"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "git_blob": "1bb0fd8c8d1d50df52c90b35360d2cae679a22ed",
+      "path": "analysis/.r12_weighted_integration/replay.py",
+      "local": "sources/pr-367/replay.py"
+    },
+    {
+      "pr": 1174,
+      "head": "4cdf769f052c159a84baeed12cc673a5a8f04725",
+      "git_blob": "11ca35a226af1dca658b51df22063519d7125523",
+      "path": "analysis/zero-event-conditional-marker-43/refine.py",
+      "local": "sources/pr-1174/refine.py"
+    },
+    {
+      "pr": 208,
+      "head": "44bbb5b97bad5ff75649cb48895be9ed92d0f390",
+      "path": "analysis/r10_actual_gaussian_growing_profile/README.md",
+      "git_blob": "17fbb2a48d6519c7d12ebed5b759e6cdceb55915",
+      "local": "sources/pr-208/README.md"
+    },
+    {
+      "pr": 238,
+      "head": "2fb236f820e5e9cea70e4fa71f9f661f1abf6f4a",
+      "path": "analysis/r12_joint_phase_228ppm/README.md",
+      "git_blob": "92e3c791e704bc905fa3d014f9f82232e0425cc1",
+      "local": "sources/pr-238/README.md"
+    },
+    {
+      "pr": 166,
+      "head": "e758a42be8f61cc3ee5091f3ee6e2b04a195aefe",
+      "path": "analysis/squarefree_zero_665/sf35803_extension_certificate.json.gz",
+      "git_blob": "ee2dc7d52234d83b98aa05c3bb99a8b4282c617c",
+      "local": "inputs/sf35803_extension_certificate.json.gz"
+    },
+    {
+      "pr": 787,
+      "head": "14aa03a1f2be322adbd3214c199a748c341468c8",
+      "path": "analysis/research-index/wave-103/slice-totals.json",
+      "git_blob": "a56723754b0adbe328b14afcd7df3bac509af258",
+      "local": "inputs/slice-totals.json"
+    }
+  ]
+}
