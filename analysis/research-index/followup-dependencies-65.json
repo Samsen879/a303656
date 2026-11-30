@@ -1,0 +1,21 @@
+{
+  "previous": "followup-dependencies-64.json",
+  "edges": [
+    {
+      "from": 1260,
+      "to": 1262,
+      "kind": "exact discriminant specializes to elliptic integral pullback at fixed E"
+    },
+    {
+      "from": 1262,
+      "to": 1265,
+      "kind": "moves E within fixed square-free class via two quadratic fields"
+    },
+    {
+      "from": 1263,
+      "to": 1266,
+      "kind": "reciprocity summation and finite odd support screens"
+    }
+  ],
+  "not_git_ancestry": true
+}

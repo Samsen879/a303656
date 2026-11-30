@@ -1,0 +1,200 @@
+{
+  "index_anchor": "cc4f4ccadc2ada93589bd09ae9ef82dd613da0d9",
+  "pr_heads": {
+    "1249": "e36548b034989fec09e15981bd5f29442e407f73",
+    "1254": "7bbff9ee27007343e6a011949b3a3aeca7cdafbd",
+    "1255": "4cd37718bea942a3b65832e09cc98160d9f89d60",
+    "1260": "7ef4d99814e876bcbb59c9b96300b4f3fd1198b3",
+    "1262": "48ec2ca48f8d43dae68a47e376525f8c00693df2",
+    "1263": "1f44ce4bb0a62896dd041b50563272733dcdf617",
+    "1265": "bb1dda62b521ca1dfe26aff2c6090ae30aecaadb",
+    "1266": "09596b3483b6f051f2d46fedf539ff4a610ef80b"
+  },
+  "dependencies": [
+    {
+      "from": 1249,
+      "to": 1260,
+      "kind": "fixed_executable_and_prior_audit_input",
+      "role": " original 47 negative gates and actual Pell progression"
+    },
+    {
+      "from": 1254,
+      "to": 1260,
+      "kind": "mathematical",
+      "role": "rephase at 67 and preservation of the original negative panel"
+    },
+    {
+      "from": 1260,
+      "to": 1262,
+      "kind": "mathematical",
+      "role": "same-integer discriminant and protected E congruence"
+    },
+    {
+      "from": 1260,
+      "to": 1265,
+      "kind": "mathematical",
+      "role": "protected E class and simultaneous discriminant"
+    },
+    {
+      "from": 1262,
+      "to": 1265,
+      "kind": "comparison",
+      "role": "fixed-E effective finiteness versus squarefree-growth inequality"
+    },
+    {
+      "from": 1255,
+      "to": 1266,
+      "kind": "mathematical",
+      "role": "5/67 parity gates"
+    },
+    {
+      "from": 1263,
+      "to": 1266,
+      "kind": "mathematical",
+      "role": "deep split-prime leading unit character equation"
+    }
+  ],
+  "git_compare": [
+    {
+      "base_pr": 1249,
+      "head_pr": 1260,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1254,
+      "head_pr": 1260,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1260,
+      "head_pr": 1262,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1260,
+      "head_pr": 1265,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1262,
+      "head_pr": 1265,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1263,
+      "head_pr": 1266,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1255,
+      "head_pr": 1266,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "literature": [
+    {
+      "url": "https://arxiv.org/pdf/2310.09704#page=4",
+      "uses": [
+        "Theorem 2.1(i)"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.09704",
+      "uses": [
+        "Proposition 3.12",
+        "Lemma 3.1"
+      ]
+    },
+    {
+      "url": "https://www.mathnet.ru/eng/im314",
+      "uses": [
+        "original attribution for Proposition 3.12"
+      ]
+    }
+  ],
+  "claims": {
+    "1260": {
+      "status": "bidirectional discriminant proof and Gaussian recovery; frozen and independent exact finite replay",
+      "protected_gates_rechecked": 47,
+      "rephase_exact_valuation_two": [
+        479,
+        3559,
+        67
+      ],
+      "E_class": [
+        256670809,
+        1370627844
+      ],
+      "k_divisor": 342656961,
+      "new_protected_positive": false
+    },
+    "1262": {
+      "status": "elliptic pullback and literature hypothesis cross-check; exact finite controls",
+      "fixed_or_bounded_E_effective": true,
+      "complete_protected_curve_genus": 7,
+      "coefficient_height_exponent": 4050,
+      "E_exponent_in_m_bound": 12150,
+      "first_E_residue_excluded": 256670809,
+      "next_necessary_lower_bound": 1627298653,
+      "integral_point_enumeration_executed": false,
+      "unrestricted_E_decided": false
+    },
+    "1265": {
+      "status": "norm/logarithm proof independently audited and exact finite control replayed",
+      "fixed_squarefree_part_growth": "exp(c_kappa*m/log m) effectively eventually",
+      "polynomial_E_necessary_squarefree_growth": "kappa >>_A m/(log m)^3",
+      "compositum_degree": 4,
+      "unrestricted_E_decided": false
+    },
+    "1266": {
+      "status": "optional independent finite support audit",
+      "deep_odd_candidate_primes": [
+        53,
+        101,
+        137
+      ],
+      "positive_sign_odd_support": [
+        101
+      ],
+      "negative_sign_odd_support": [
+        101,
+        137
+      ],
+      "mixed_control_fails_p": 3,
+      "arbitrary_support_decided": false
+    }
+  },
+  "priority_evidence_scope": "Inherited unchanged for #367, #356, #693 and #765–774.",
+  "best": {
+    "historical_367": {
+      "overall_numerator": 224885250841757,
+      "every_mod216_slice_numerator": 227577731963248
+    },
+    "inherited_1185": {
+      "overall_numerator": 224883775765992,
+      "every_mod216_slice_numerator": 227576280560369
+    },
+    "denominator": "1000000000000000000"
+  }
+}
