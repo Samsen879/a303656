@@ -1,0 +1,135 @@
+{
+  "repository": "Samsen879/a303656",
+  "anchor": {
+    "pr": 787,
+    "head": "7ba780c3b747d3a1af9fddfbb72765060ffd54ec"
+  },
+  "sources": [
+    {
+      "pr": 1399,
+      "head": "26de8ef410edab869f8543d1f50763d56fabfea9",
+      "git_blob": "02f2132453161759e243710b20be64be3c2501ad",
+      "repository_path": "analysis/mixed-taylor-adaptive-single-error/README.md",
+      "local": "sources/pr-1399/README.md"
+    },
+    {
+      "pr": 1399,
+      "head": "26de8ef410edab869f8543d1f50763d56fabfea9",
+      "git_blob": "4f58e8cd198a30930edb52a85b759abbc428ac81",
+      "repository_path": "analysis/mixed-taylor-adaptive-single-error/verify.py",
+      "local": "sources/pr-1399/verify.py"
+    },
+    {
+      "pr": 1398,
+      "head": "140771d0549bca93b95d6eb6a1e9ca71d7948659",
+      "git_blob": "f3ac7b73b9a23ef442afeab117e1b8bd3e507e21",
+      "repository_path": "analysis/boole-two-prime-actual-reference-normalization/README.md",
+      "local": "sources/pr-1398/README.md"
+    },
+    {
+      "pr": 1398,
+      "head": "140771d0549bca93b95d6eb6a1e9ca71d7948659",
+      "git_blob": "e6b220e2e8e82abf1c814f18f470c36f76b76189",
+      "repository_path": "analysis/boole-two-prime-actual-reference-normalization/verify.py",
+      "local": "sources/pr-1398/verify.py"
+    },
+    {
+      "pr": 1397,
+      "head": "e806edd5d54202cef3f9ac94820931367f387ebb",
+      "git_blob": "29dbf38c2c23ed4b7c173bf26256d62060374e55",
+      "repository_path": "analysis/mixed-taylor-parametric-error-design/README.md",
+      "local": "sources/pr-1397/README.md"
+    },
+    {
+      "pr": 1397,
+      "head": "e806edd5d54202cef3f9ac94820931367f387ebb",
+      "git_blob": "adf485cfeab126b90ebe90125be2c10d5965b46b",
+      "repository_path": "analysis/mixed-taylor-parametric-error-design/verify.py",
+      "local": "sources/pr-1397/verify.py"
+    },
+    {
+      "pr": 1393,
+      "head": "d284f3e817302c206408f06811cf434aa5c21212",
+      "git_blob": "a99e67939bf84ca281f9e7479083cee5a3aa4b97",
+      "repository_path": "analysis/boole-two-rough-actual-prime-fiber/README.md",
+      "local": "sources/pr-1393/README.md"
+    },
+    {
+      "pr": 1393,
+      "head": "d284f3e817302c206408f06811cf434aa5c21212",
+      "git_blob": "6bbee5180bc64f2092bc1d30ad97c4f3867494b5",
+      "repository_path": "analysis/boole-two-rough-actual-prime-fiber/verify.py",
+      "local": "sources/pr-1393/verify.py"
+    },
+    {
+      "pr": 1315,
+      "head": "aee90928fde726dfc6d19faafc5ed3eec56d4364",
+      "git_blob": "6b92e726060b664a73504efcb68acb2728aada13",
+      "repository_path": "analysis/r12_actual_boolean_conditional_martingale/README.md",
+      "local": "sources/pr-1315/README.md"
+    },
+    {
+      "pr": 1327,
+      "head": "bb0612a3c4ea697f15940712109b93861b113657",
+      "git_blob": "f8518afb5a17a4f6b68b3a780f79be39e870483d",
+      "repository_path": "analysis/r12_valuation_depth_pair_truncation/README.md",
+      "local": "sources/pr-1327/README.md"
+    },
+    {
+      "pr": 1329,
+      "head": "96410585712a8c8cd1a7bb2a8a39d4fbbba4d4f6",
+      "git_blob": "e2fb60e9847c4806967ec335d0bcfc2920a24d4e",
+      "repository_path": "analysis/r12_signed_divisor_pair_energy/README.md",
+      "local": "sources/pr-1329/README.md"
+    },
+    {
+      "pr": 1305,
+      "head": "88bb9ba900baea7dd1416ca1fc5d25d4890f9f0c",
+      "git_blob": "6359f2260ac9d356f35d694e4782d78599672bcb",
+      "repository_path": "analysis/r12_soft_weight_positive_proportion/README.md",
+      "local": "sources/pr-1305/README.md"
+    }
+  ],
+  "edges": [
+    [
+      1399,
+      1397,
+      "math and replay",
+      "Exact full restricted module and fixed correction optimum"
+    ],
+    [
+      1398,
+      1393,
+      "frozen math and control",
+      "Four-dimensional clean macro-box and exact affine fiber"
+    ],
+    [
+      1398,
+      1315,
+      "frozen input",
+      "Original targets and two label families"
+    ],
+    [
+      1398,
+      1327,
+      "frozen input",
+      "Exact label rectangle"
+    ],
+    [
+      1398,
+      1329,
+      "math",
+      "Shared order tail accounting"
+    ],
+    [
+      1398,
+      1305,
+      "math",
+      "Uniform Selberg and actual label average arguments"
+    ]
+  ],
+  "git_ancestry": {
+    "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "relationship": "Separate one-commit draft heads on this common base."
+  }
+}

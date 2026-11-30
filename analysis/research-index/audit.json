@@ -4885,6 +4885,27 @@
           "kind": "first p² denominator layer"
         }
       ]
+    },
+    {
+      "wave": 90,
+      "manifest": "wave-90/manifest.json",
+      "source_map": "wave-90/source-map.json",
+      "verified": [
+        "#1399: deterministic worst 2p+1, clean 2p, full module lift and all 6,240 nonzero actual first-stage corruptions at p=5 verified independently.",
+        "#1398: original 2J label axes, exact ordered-pair number, 7 CRT cells and unconditional actual O(X log X) upper bound. Positive singular-series reference is not actual lower bound."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1399",
+          "to": "#1397",
+          "kind": "adaptive correction extension"
+        },
+        {
+          "from": "#1398",
+          "to": "#1393",
+          "kind": "verified normalization and reference"
+        }
+      ]
     }
   ]
 }

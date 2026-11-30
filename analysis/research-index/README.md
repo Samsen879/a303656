@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Independent audit of adaptive one-error complexity and the native two-prime reference scale.
+
 Independent nonunit aligned p-adic cubic gate and mixed degree-2p Smith law.
 
 Independent bounded CRT order screen and unconditional even-square rough-kernel reduction audited.
