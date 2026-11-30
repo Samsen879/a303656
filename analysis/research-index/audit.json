@@ -4990,6 +4990,27 @@
           "kind": "optimal hybrid proof limitation"
         }
       ]
+    },
+    {
+      "wave": 95,
+      "manifest": "wave-95/manifest.json",
+      "source_map": "wave-95/source-map.json",
+      "verified": [
+        "#1422: full CRT address load, maximal endpoint mean-square and actual weighted κ=.470 prime + P3 proof verified; true prime pair remains open.",
+        "#1418: exact two-prime separator joint density and positive discrepancy from product of marginals independently replayed."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1422",
+          "to": "#1405",
+          "kind": "moving-anchor averaging improves P5 to P3"
+        },
+        {
+          "from": "#1418",
+          "to": "#1416",
+          "kind": "conditional CRT rather than marginal multiplication"
+        }
+      ]
     }
   ]
 }

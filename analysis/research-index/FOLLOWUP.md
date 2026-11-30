@@ -1,5 +1,7 @@
 # 发布时增补
 
+Independent native prime plus P3 and true finite CRT dependence audited.
+
 Independent finite-panel local density and exact low-mark hybrid certificate obstruction.
 
 Independent transverse index lift and conditional parity-weighted lattice descent audited.

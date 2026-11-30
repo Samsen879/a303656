@@ -1,0 +1,37 @@
+{
+  "wave": 95,
+  "anchor_787": "382b2603cfba3ee83be97ad9513031845daa5c0e",
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_bound": {
+    "source_pr": 1185,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883775765992,
+    "each_mod216_numerator": 227576280560369,
+    "status": "unchanged"
+  },
+  "claims": [
+    {
+      "pr": 1422,
+      "head": "8247f3b26f73cdf89719f89153485ccbe34eee7f",
+      "scope": "Clean #1402 macro-box with original weights/windows; actual prime r2, P^-(p)>=X^.115, Omega(p)<=3",
+      "distribution_level": "Every fixed 0<kappa<.481 for stated absolute aggregate error",
+      "sieve_level": ".470",
+      "count": "asymp X log X",
+      "clarification": "Matching upper bound uses the retained rough cutoff. Lower bound also holds on the superset without the cutoff.",
+      "open": "True prime pair, full Boolean covariance, and power endpoint .481."
+    },
+    {
+      "pr": 1418,
+      "head": "b5f571a6c7a1fdb9da277fc259643a88dc4ed158",
+      "scope": "Native active component {839,45307} within inert p<=45307; general tail rule for finite transverse panels of the given type",
+      "density": "1660459213783/1672400060940",
+      "marginal_error": "45307/3344800121880",
+      "open": "All-prime local density and integer representability."
+    }
+  ]
+}

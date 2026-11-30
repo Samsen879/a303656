@@ -1,0 +1,21 @@
+{
+  "id": "pr-1422",
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "verify.py"
+  ],
+  "cwd": "sources/pr-1422",
+  "wall_seconds": 0.037759,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1422.stdout",
+    "sha256": "c2b8f006170bdc12d88a6cd14b992057f2bea7b624306763c4d45e3562e9597a"
+  },
+  "stderr": {
+    "path": "receipts/pr-1422.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
