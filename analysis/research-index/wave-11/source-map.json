@@ -1,0 +1,467 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline": {
+    "pr": 787,
+    "head": "20fe735e5e51a809a7b023f5f1640a75725f40fe",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "blob": "2a0109e0564aa9e579803cd75021a49b09d0f5a0",
+    "file": "sources/787/FOLLOWUP.md"
+  },
+  "prs": {
+    "787": {
+      "number": 787,
+      "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+      "head_sha": "20fe735e5e51a809a7b023f5f1640a75725f40fe",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/research-index/FOLLOWUP.md"
+      ]
+    },
+    "894": {
+      "number": 894,
+      "title": "Cancel the actual Vaughan Type I part of the native signed prime-pair difference",
+      "head_sha": "8a8888ec71cd0f214ae0f5cfb2344b912f42c66d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/boolean_native_signed_prime_pair_type_i/README.md",
+        "analysis/boolean_native_signed_prime_pair_type_i/check.py"
+      ]
+    },
+    "895": {
+      "number": 895,
+      "title": "Bound literal Pell valuations and isolate the 30 extra digits needed for supplied divisors",
+      "head_sha": "06cf7060a830eea2a23fac1c1b0f6f760f9ee15d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/pell250_literal_padic_log_precision_boundary/README.md",
+        "analysis/pell250_literal_padic_log_precision_boundary/check.py"
+      ]
+    },
+    "896": {
+      "number": 896,
+      "title": "Transfer short Pell order relations at exact prime-power depth",
+      "head_sha": "fc7819f2e0442924d230fb2b59d4244bd425a98d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/pell250_literal_short_order_depth_transfer/README.md",
+        "analysis/pell250_literal_short_order_depth_transfer/check.py"
+      ]
+    },
+    "897": {
+      "number": 897,
+      "title": "Thin actual ordinary pole candidates using a cubic p-adic determinant",
+      "head_sha": "3f7a185308068fe48dea03caa0b397053b6be322",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/marked_triple_all_depth_cubic_determinant_thinning/README.md",
+        "analysis/marked_triple_all_depth_cubic_determinant_thinning/check.py"
+      ]
+    },
+    "898": {
+      "number": 898,
+      "title": "Force a literal joint Pell period >10^336 and isolate saturated norm vetoes",
+      "head_sha": "da9d296b546585e3e4d2d7d13be847903835628c",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/pell250_literal_joint_order_and_saturated_veto/README.md",
+        "analysis/pell250_literal_joint_order_and_saturated_veto/check.py"
+      ]
+    },
+    "899": {
+      "number": 899,
+      "title": "Exhibit genuine full-conductor Type II mass in both native quotient reorderings",
+      "head_sha": "138352bb4b9e6657b31b5c4b3bd166256d0873ec",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/boolean_native_type_ii_primitive_barrier/README.md",
+        "analysis/boolean_native_type_ii_primitive_barrier/check.py"
+      ]
+    },
+    "900": {
+      "number": 900,
+      "title": "Thin the original ordinary pole branch further by a quadratic determinant",
+      "head_sha": "995ffbc161ff824e91e8e18701eeea05d5a52119",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/marked_triple_quadratic_critical_disk_thinning/README.md",
+        "analysis/marked_triple_quadratic_critical_disk_thinning/check.py"
+      ]
+    },
+    "901": {
+      "number": 901,
+      "title": "Prove a uniform quartic-root comparison cannot split the literal Pell residual",
+      "head_sha": "474b812063d02031cdd8c739d0b51f5aa06903fa",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/pell250_uniform_quartic_root_comparison_barrier/README.md",
+        "analysis/pell250_uniform_quartic_root_comparison_barrier/check.py"
+      ]
+    },
+    "902": {
+      "number": 902,
+      "title": "Prove depth two and signed uniqueness in the native critical disks",
+      "head_sha": "46a970c949327c1e1900a1e2fa76de0a86630e37",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-critical-disk-depth-two/README.md",
+        "analysis/native-critical-disk-depth-two/verify.py"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "pr": 787,
+      "head": "20fe735e5e51a809a7b023f5f1640a75725f40fe",
+      "path": "analysis/research-index/FOLLOWUP.md",
+      "blob": "2a0109e0564aa9e579803cd75021a49b09d0f5a0",
+      "file": "sources/787/FOLLOWUP.md"
+    },
+    {
+      "pr": 894,
+      "head": "8a8888ec71cd0f214ae0f5cfb2344b912f42c66d",
+      "path": "analysis/boolean_native_signed_prime_pair_type_i/README.md",
+      "blob": "1d784ca4a3473a3b9cbf9c6b41addd3f7c81332f",
+      "file": "sources/894/README.md"
+    },
+    {
+      "pr": 894,
+      "head": "8a8888ec71cd0f214ae0f5cfb2344b912f42c66d",
+      "path": "analysis/boolean_native_signed_prime_pair_type_i/check.py",
+      "blob": "02edcadb1a5269e0572e1487836cac7a42a391d4",
+      "file": "sources/894/check.py"
+    },
+    {
+      "pr": 895,
+      "head": "06cf7060a830eea2a23fac1c1b0f6f760f9ee15d",
+      "path": "analysis/pell250_literal_padic_log_precision_boundary/README.md",
+      "blob": "829060d3c0597326e1a0382a1c15431c59cf20e5",
+      "file": "sources/895/README.md"
+    },
+    {
+      "pr": 895,
+      "head": "06cf7060a830eea2a23fac1c1b0f6f760f9ee15d",
+      "path": "analysis/pell250_literal_padic_log_precision_boundary/check.py",
+      "blob": "c07dca4fa18f644e93618e51fb996349f3a445d2",
+      "file": "sources/895/check.py"
+    },
+    {
+      "pr": 896,
+      "head": "fc7819f2e0442924d230fb2b59d4244bd425a98d",
+      "path": "analysis/pell250_literal_short_order_depth_transfer/README.md",
+      "blob": "bf7dd224f6bb9bfe79a1018472e6bbee4486766e",
+      "file": "sources/896/README.md"
+    },
+    {
+      "pr": 896,
+      "head": "fc7819f2e0442924d230fb2b59d4244bd425a98d",
+      "path": "analysis/pell250_literal_short_order_depth_transfer/check.py",
+      "blob": "0bee58487b9bf0dbe126353f8162e4150b2a1900",
+      "file": "sources/896/check.py"
+    },
+    {
+      "pr": 897,
+      "head": "3f7a185308068fe48dea03caa0b397053b6be322",
+      "path": "analysis/marked_triple_all_depth_cubic_determinant_thinning/README.md",
+      "blob": "476b10ab196d664c811d05caceee4e98a6172939",
+      "file": "sources/897/README.md"
+    },
+    {
+      "pr": 897,
+      "head": "3f7a185308068fe48dea03caa0b397053b6be322",
+      "path": "analysis/marked_triple_all_depth_cubic_determinant_thinning/check.py",
+      "blob": "0cbdac3f8b407a599d61e7afb5b0b1f33f59843c",
+      "file": "sources/897/check.py"
+    },
+    {
+      "pr": 898,
+      "head": "da9d296b546585e3e4d2d7d13be847903835628c",
+      "path": "analysis/pell250_literal_joint_order_and_saturated_veto/README.md",
+      "blob": "0068dc1f1cb9a6cbcc6b9fa2e0497020271b7f99",
+      "file": "sources/898/README.md"
+    },
+    {
+      "pr": 898,
+      "head": "da9d296b546585e3e4d2d7d13be847903835628c",
+      "path": "analysis/pell250_literal_joint_order_and_saturated_veto/check.py",
+      "blob": "2c51f9de10dd064ff194f0a23bfb54db16afcc20",
+      "file": "sources/898/check.py"
+    },
+    {
+      "pr": 899,
+      "head": "138352bb4b9e6657b31b5c4b3bd166256d0873ec",
+      "path": "analysis/boolean_native_type_ii_primitive_barrier/README.md",
+      "blob": "bdd049b15bf2ce7d536846b71bd0d040e0ab00fd",
+      "file": "sources/899/README.md"
+    },
+    {
+      "pr": 899,
+      "head": "138352bb4b9e6657b31b5c4b3bd166256d0873ec",
+      "path": "analysis/boolean_native_type_ii_primitive_barrier/check.py",
+      "blob": "2ad3e1174ca0926fe1f115164510aff73288a2ac",
+      "file": "sources/899/check.py"
+    },
+    {
+      "pr": 900,
+      "head": "995ffbc161ff824e91e8e18701eeea05d5a52119",
+      "path": "analysis/marked_triple_quadratic_critical_disk_thinning/README.md",
+      "blob": "bcee443af9dc19d7e9e922bf3d5b2a8f77c9a34f",
+      "file": "sources/900/README.md"
+    },
+    {
+      "pr": 900,
+      "head": "995ffbc161ff824e91e8e18701eeea05d5a52119",
+      "path": "analysis/marked_triple_quadratic_critical_disk_thinning/check.py",
+      "blob": "43a9c20ab1abaa40ae57e9e92f23d22b2ea91fa1",
+      "file": "sources/900/check.py"
+    },
+    {
+      "pr": 901,
+      "head": "474b812063d02031cdd8c739d0b51f5aa06903fa",
+      "path": "analysis/pell250_uniform_quartic_root_comparison_barrier/README.md",
+      "blob": "0fa0cef23e53a377aba54a60d3af08698da06261",
+      "file": "sources/901/README.md"
+    },
+    {
+      "pr": 901,
+      "head": "474b812063d02031cdd8c739d0b51f5aa06903fa",
+      "path": "analysis/pell250_uniform_quartic_root_comparison_barrier/check.py",
+      "blob": "537e61ca5f65e4bb00a08d14a28b6a457ce26f1a",
+      "file": "sources/901/check.py"
+    },
+    {
+      "pr": 902,
+      "head": "46a970c949327c1e1900a1e2fa76de0a86630e37",
+      "path": "analysis/native-critical-disk-depth-two/README.md",
+      "blob": "05a5436db2860dd37f4a088994b3f99a994a0bd0",
+      "file": "sources/902/README.md"
+    },
+    {
+      "pr": 902,
+      "head": "46a970c949327c1e1900a1e2fa76de0a86630e37",
+      "path": "analysis/native-critical-disk-depth-two/verify.py",
+      "blob": "7c777819c91e4f5f497459537e041d8600284581",
+      "file": "sources/902/verify.py"
+    }
+  ],
+  "upstream": [
+    {
+      "pr": 893,
+      "head": "27a293fbf6c93156a04ee8bd463256dd2e6d6041",
+      "path": "analysis/index14_j9_first_key_census_and_new_chart/README.md",
+      "blob": "bec7187e1456329570686cf02c16f207fbd77959",
+      "file": "sources/893/README.md"
+    },
+    {
+      "pr": 890,
+      "head": "8af57b3906a25a30cb146d427bd3b9b5e20cd43c",
+      "path": "analysis/boolean_native_prime_pair_aggregate_local_limit/README.md",
+      "blob": "a97a22bdaedadedf0f86e40c1a4c678d9dd05477",
+      "file": "sources/890/README.md"
+    },
+    {
+      "pr": 892,
+      "head": "bbcb52627a245fa386b1a59b2a0978486e60a7a2",
+      "path": "analysis/pell250_literal_padic_depth_distance/README.md",
+      "blob": "23bd90fd3f1dea45e9feebd1343abbd32162b5f0",
+      "file": "sources/892/README.md"
+    },
+    {
+      "pr": 889,
+      "head": "0cf57daad66cd3ca4cefc3d98b1ef9c2213a04bd",
+      "path": "analysis/pell250_literal_residual_pell_order_gap/README.md",
+      "blob": "708f1be747663f5adc2b15b6b0cd2e307c0768a5",
+      "file": "sources/889/README.md"
+    },
+    {
+      "pr": 891,
+      "head": "3677b2a679c52357f8646ee5897eb9a058755a6e",
+      "path": "analysis/pell250_literal_prime_power_order_mass/README.md",
+      "blob": "4fc8c8cd5bf358a5279130b1c7b8978a186997e5",
+      "file": "sources/891/README.md"
+    },
+    {
+      "pr": 888,
+      "head": "a6598e1ea7423d9ca8635788180f9a57d489174b",
+      "path": "analysis/marked_triple_large_k_native_sign_branches/README.md",
+      "blob": "a5ddb7fdd180fae223948bceba0ee44da188263b",
+      "file": "sources/888/README.md"
+    },
+    {
+      "pr": 878,
+      "head": "7b3b8f0af4850465b6cb435eadffae7f569bbd39",
+      "path": "analysis/pell250_plus2_coprime_donor_blocks/README.md",
+      "blob": "7e53c7d9afe964114885f255c3380eba477441b9",
+      "file": "sources/878/README.md"
+    },
+    {
+      "pr": 553,
+      "head": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+      "path": "analysis/native-boolean-pair-sieve-pi-gap/README.md",
+      "blob": "079cabbcc4ced68809462225839fc6199dcd8245",
+      "file": "sources/553/README.md"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+      "file": "sources/367/README.md"
+    },
+    {
+      "pr": 787,
+      "head": "20fe735e5e51a809a7b023f5f1640a75725f40fe",
+      "path": "analysis/research-index/README.md",
+      "blob": "f7ee907985b8cc19456976e25c37b0240a54f5f4",
+      "file": "sources/787/initial-index.md"
+    },
+    {
+      "pr": 787,
+      "head": "20fe735e5e51a809a7b023f5f1640a75725f40fe",
+      "path": "analysis/research-index/wave-02/README.md",
+      "blob": "d12947baf7729d7711b23ed2fcc0c6a66eb7a434",
+      "file": "sources/787/wave-02.md"
+    },
+    {
+      "pr": 787,
+      "head": "20fe735e5e51a809a7b023f5f1640a75725f40fe",
+      "path": "analysis/research-index/wave-03/README.md",
+      "blob": "dbc555c0cd3a766e5ffa28df603ae5f1b491b802",
+      "file": "sources/787/wave-03.md"
+    },
+    {
+      "pr": 787,
+      "head": "20fe735e5e51a809a7b023f5f1640a75725f40fe",
+      "path": "analysis/research-index/wave-10/README.md",
+      "blob": "b82a8353769fb597f130f68c0a4496e67db6fb29",
+      "file": "sources/787/wave-10.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": 553,
+      "target": 894,
+      "role": "actual support and normalization"
+    },
+    {
+      "source": 890,
+      "target": 894,
+      "role": "signed actual prime-pair comparison"
+    },
+    {
+      "source": 889,
+      "target": 895,
+      "role": "literal order gap"
+    },
+    {
+      "source": 891,
+      "target": 895,
+      "role": "full order threshold"
+    },
+    {
+      "source": 892,
+      "target": 895,
+      "role": "branch-specific distance and literal exponent"
+    },
+    {
+      "source": 892,
+      "target": 896,
+      "role": "exact initial depth for short-order comparisons"
+    },
+    {
+      "source": 888,
+      "target": 897,
+      "role": "complementary real bounds and literal quotient"
+    },
+    {
+      "source": 878,
+      "target": 898,
+      "role": "literal residual and removed factors"
+    },
+    {
+      "source": 891,
+      "target": 898,
+      "role": "prime-power mass comparison"
+    },
+    {
+      "source": 896,
+      "target": 898,
+      "role": "short-order trace transfer"
+    },
+    {
+      "source": 894,
+      "target": 899,
+      "role": "remaining Type II weight and two divisor reorderings"
+    },
+    {
+      "source": 897,
+      "target": 900,
+      "role": "cubic levels and literal six projections"
+    },
+    {
+      "source": 878,
+      "target": 901,
+      "role": "literal removed blocks"
+    },
+    {
+      "source": 892,
+      "target": 901,
+      "role": "reciprocal quartic and simple reduction"
+    },
+    {
+      "source": 898,
+      "target": 901,
+      "role": "saturated divisor objective"
+    },
+    {
+      "source": 900,
+      "target": 902,
+      "role": "critical disks and normalization"
+    }
+  ],
+  "edge_scope": "Proof inputs and comparison relations, not Git ancestry.",
+  "pending_replay": {
+    "pr": 893,
+    "reported_scope": "eleven j9 charts at 11^16",
+    "status": "in progress per parent; no success receipt in wave-11"
+  }
+}

@@ -2826,6 +2826,32 @@
         896,
         897
       ]
+    },
+    {
+      "wave": 11,
+      "manifest": "wave-11/manifest.json",
+      "source_map": "wave-11/source-map.json",
+      "verified": {
+        "894-902": {
+          "fixed_git_blobs": 32,
+          "portable_light_controls": 9
+        },
+        "894/899": {
+          "actual_type_i": true,
+          "actual_type_ii": "open"
+        },
+        "900/902": {
+          "critical_disk_pole_depth": 2,
+          "ordinary_targets_per_absolute_slope_upper": 1,
+          "ordinary_existence": "open"
+        },
+        "898/901": {
+          "W0_norm_status": "unknown"
+        },
+        "893/p16": {
+          "dense_replay_at_snapshot": "pending"
+        }
+      }
     }
   ]
 }
