@@ -1,5 +1,7 @@
 # 发布时增补
 
+Independent exact #1464 four-marker full reprojection: 156 improved rows covering 146 distinct literal addresses, 159 of 216 slices decrease, worst 35/143, verified caps 224.883760290295 ppm overall and 227.576254883171 ppm on each fixed mod-216 slice. No finite threshold. #1465 independently checked local five-marker inequalities and adjacent-hit identity only.
+
 Independent complete five-box real-height rational-window proof and all 4,846 empty integer seed coordinate sets (#1456), with finite positive and omitted-label controls. #1453 verified split-class odd Kummer independence, cyclotomic intersection and exact conditional prime proportions only; no actual index-density claim. #1454 global caps unchanged this wave.
 
 Independent full replay and separate native-address aggregation of #1454: 416 profiles improve, 159 / 216 slices decrease, worst 35 and 143, new true-integer limsup caps 224.883760290489 ppm overall and 227.576254883743 ppm on each fixed mod-216 slice. No finite threshold. #1455 verified exact local four-marker improvement only.
