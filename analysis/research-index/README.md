@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+**Wave 67** independently verifies all 100M permitted bounded displacement exclusions (#1275) and the full second fixed p19 chart (#1278). The audit freezes the originally reviewed source; the live #1278 README manifest was corrected separately at a6997baae76a35315bbc12c009bf5a2119401bc4, with no mathematical source changes.
+
 **Wave 66** verifies the complete native 331/463 Haar block and conditional inverse moments (#1267/#1270), and the genuine non-Pell 1100-digit integer #1269, with +4/+9 and all 47 negatives. It does not realize these on the protected progression.
 
 **Wave 65** independently verifies the exact same-integer +4/+9 discriminant and rephase (#1260), finite-E elliptic pullback (#1262), square-free displacement growth (#1265), and the finite three-prime rotation-support control (#1266). No new protected positive, no unrestricted E result.

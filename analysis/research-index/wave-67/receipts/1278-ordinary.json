@@ -1,0 +1,21 @@
+{
+  "id": "1278-ordinary",
+  "argv": [
+    "timeout",
+    "240s",
+    "bash",
+    "-c",
+    "python3 -I -S -B -u sources/1278/second16.py && : "
+  ],
+  "cwd": ".",
+  "wall_seconds": 140.462693,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1278-ordinary.stdout",
+    "sha256": "1e680dc57cc4dcedc2c45b831993c3352cc0fa9d5db0e4433851247f57d6b9ec"
+  },
+  "stderr": {
+    "path": "receipts/1278-ordinary.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

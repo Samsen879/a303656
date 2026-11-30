@@ -1,0 +1,136 @@
+{
+  "index_anchor": "863d669cda889acc68109686fcd9e0128b2dcc79",
+  "pr_heads": {
+    "1187": "560804f8f2eeae956db3e53719b70c3d4423c588",
+    "1249": "e36548b034989fec09e15981bd5f29442e407f73",
+    "1257": "5ca006afa733aeb48bb4d1990635299043b100a7",
+    "1258": "fe57d9bf398ddcf0f6b80148bc3aa2ce51022ca8",
+    "1260": "7ef4d99814e876bcbb59c9b96300b4f3fd1198b3",
+    "1262": "48ec2ca48f8d43dae68a47e376525f8c00693df2",
+    "1275": "866b67951dffea916d1927203ecb63bc00ecedba",
+    "1278": "a8063c43bf1d85a4c68d17cf4d82c002b648b210"
+  },
+  "dependencies": [
+    {
+      "from": 1260,
+      "to": 1275,
+      "kind": "mathematical_and_fixed_audit_input",
+      "role": "protected rephase and same-integer displacement discriminant"
+    },
+    {
+      "from": 1249,
+      "to": 1275,
+      "kind": "fixed_executable_input",
+      "role": "original Pell unit, protected progression and all 47 gates"
+    },
+    {
+      "from": 1262,
+      "to": 1275,
+      "kind": "comparison",
+      "role": "strengthens the explicit finite lower bound"
+    },
+    {
+      "from": 1257,
+      "to": 1278,
+      "kind": "fixed_executable_input",
+      "role": "byte-identical source16/source17 and all checked 1257 raw dependencies"
+    },
+    {
+      "from": 1258,
+      "to": 1278,
+      "kind": "comparison",
+      "role": "first-chart zero address geometry; second coefficients explicitly recomputed"
+    },
+    {
+      "from": 1187,
+      "to": 1278,
+      "kind": "mathematical",
+      "role": "chart and p16 selection conventions"
+    }
+  ],
+  "git_compare": [
+    {
+      "base_pr": 1260,
+      "head_pr": 1275,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1262,
+      "head_pr": 1275,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1257,
+      "head_pr": 1278,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1258,
+      "head_pr": 1278,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1187,
+      "head_pr": 1278,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "claims": {
+    "1275": {
+      "status": "full frozen and independent interval replays with identical fixed Pell residues",
+      "indices_tested": 100000000,
+      "range_j_half_open": [
+        0,
+        100000000
+      ],
+      "primes": 31,
+      "final_survivors": 0,
+      "final_rejected_j": 79060463,
+      "final_rejecting_prime": 4259,
+      "final_discriminant_residue": 1386,
+      "E_lower": "137062784656670809",
+      "unbounded_E_decided": false
+    },
+    "1278": {
+      "status": "published wrapper fails stale README hash; all unmodified numeric children replayed successfully and independent raw sample replay",
+      "chart": "c68ac248422db49a5ae86529fd9b936e1ac095c6c145558dd8e8f972f0a1594a",
+      "ordinary_keys": 13310,
+      "ordinary_first_empty": 17,
+      "zero_addresses": 1331,
+      "zero_first_empty_at_17": 605,
+      "zero_first_empty_at_19": 726,
+      "uniform_first_empty": 19,
+      "second_chart_keys": 14641,
+      "first_chart_intersection": 0,
+      "raw_per_key_all_replayed": false,
+      "other_charts_closed_by_this_result": false
+    }
+  },
+  "priority_evidence_scope": "Inherited unchanged for #367, #356, #693 and #765–774.",
+  "best": {
+    "historical_367": {
+      "overall_numerator": 224885250841757,
+      "every_mod216_slice_numerator": 227577731963248
+    },
+    "inherited_1185": {
+      "overall_numerator": 224883775765992,
+      "every_mod216_slice_numerator": 227576280560369
+    },
+    "denominator": "1000000000000000000"
+  }
+}

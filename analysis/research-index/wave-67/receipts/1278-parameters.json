@@ -1,0 +1,21 @@
+{
+  "id": "1278-parameters",
+  "argv": [
+    "timeout",
+    "90s",
+    "bash",
+    "-c",
+    "python3 -I -S -B sources/1278/second17.py < sources/1278/REPLAY.txt"
+  ],
+  "cwd": ".",
+  "wall_seconds": 3.963673,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1278-parameters.stdout",
+    "sha256": "67234d1e9219c822de1f23afd29284a47029ec72a282a3558b326bb6a06cb149"
+  },
+  "stderr": {
+    "path": "receipts/1278-parameters.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

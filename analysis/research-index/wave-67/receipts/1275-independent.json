@@ -1,0 +1,21 @@
+{
+  "id": "1275-independent",
+  "argv": [
+    "timeout",
+    "120s",
+    "bash",
+    "-c",
+    "set -e; build=$(mktemp -d); trap \"rm -rf -- $build\" EXIT; g++ -std=c++17 -O2 -Wall -Wextra -Werror independent-sieve.cpp -o \"$build/sieve\"; python3 -I -S -B independent-residues.py > \"$build/residues.tsv\"; cmp \"$build/residues.tsv\" receipts/1275-residues.stdout; \"$build/sieve\" < \"$build/residues.tsv\""
+  ],
+  "cwd": ".",
+  "wall_seconds": 1.851015,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1275-independent.stdout",
+    "sha256": "590e4a521879bb0ead396400350d2d72632b98d5897b190c4dfbebc72eba3dd1"
+  },
+  "stderr": {
+    "path": "receipts/1275-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/dc076fb1d8af/a303656-codex-audit/updates/wave-67/sources/1278/verify.py", line 16, in <module>
+    assert sha256((root/name).read_bytes()).hexdigest()==expected,name
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: README.md
