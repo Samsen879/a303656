@@ -4801,6 +4801,27 @@
           "kind": "high-quadratic distinction"
         }
       ]
+    },
+    {
+      "wave": 86,
+      "manifest": "wave-86/manifest.json",
+      "source_map": "wave-86/source-map.json",
+      "verified": [
+        "#1380: proof re-derived on open slices and globalized using real-imaginary coprimality; both boundary controls pass; fixed common-T native ordinary-height scope.",
+        "#1379: arbitrary-dimension unequal positive radii, exact optimal deterministic query count including adaptive queries; independent nonzero-center matrices pass original and added controls."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1380",
+          "to": "#1377",
+          "kind": "strictly extends alignment scope"
+        },
+        {
+          "from": "#1379",
+          "to": "#1375",
+          "kind": "generalizes exact query theorem"
+        }
+      ]
     }
   ]
 }

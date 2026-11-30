@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Independent all-alignments high-degree-two cubic obstruction and unequal-radius exact query optimum verified.
+
 Independent continued-fraction seed completeness and formal-positive cubic control audited.
 
 Independent replay of the 16-class protected Pell exclusion and the high-containing real-linear cubic anchor obstruction.

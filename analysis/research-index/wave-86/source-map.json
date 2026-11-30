@@ -1,0 +1,95 @@
+{
+  "repository": "Samsen879/a303656",
+  "anchor": {
+    "pr": 787,
+    "head": "02d49aa93a4d49e43c3a08abb1d7c377282d72b8"
+  },
+  "sources": [
+    {
+      "pr": 1380,
+      "head": "b39df5d6bd19b53208cd101753025298aff9c88f",
+      "git_blob": "d6a7c31198521a5c9c3c0b519b2a7d68d15d8bb4",
+      "repository_path": "analysis/cubic-entire-highdegree2-ordinary/README.md",
+      "local": "sources/pr-1380/README.md"
+    },
+    {
+      "pr": 1380,
+      "head": "b39df5d6bd19b53208cd101753025298aff9c88f",
+      "git_blob": "fda2b7ce914f554ddfbc92c55c640b04f34923be",
+      "repository_path": "analysis/cubic-entire-highdegree2-ordinary/verify.py",
+      "local": "sources/pr-1380/verify.py"
+    },
+    {
+      "pr": 1379,
+      "head": "c6d2c564f14d58ae19b109a04fb15f93bb6a1550",
+      "git_blob": "0e847301cc54861ad4e9e3d31b99c020c532ac43",
+      "repository_path": "analysis/mixed-taylor-exact-query-count/README.md",
+      "local": "sources/pr-1379/README.md"
+    },
+    {
+      "pr": 1379,
+      "head": "c6d2c564f14d58ae19b109a04fb15f93bb6a1550",
+      "git_blob": "638c45b2ca8cd420a74c7616a50ac1df9ff2cdac",
+      "repository_path": "analysis/mixed-taylor-exact-query-count/verify.cjs",
+      "local": "sources/pr-1379/verify.cjs"
+    },
+    {
+      "pr": 1377,
+      "head": "e6d29540804ccfe8ae0a70d29f247fad299807a8",
+      "git_blob": "a2a82614fc3a4aa28ec35e9479ce4cd408377697",
+      "repository_path": "analysis/cubic-high-quadratic-anchor/README.md",
+      "local": "sources/pr-1377/README.md"
+    },
+    {
+      "pr": 1362,
+      "head": "66eede760906fc92c2ae8f0905a8f733f9ed9e7d",
+      "git_blob": "c350e32e74342445243cff22297c724c4dadfe5f",
+      "repository_path": "analysis/native-early-delta-height-obstruction/README.md",
+      "local": "sources/pr-1362/README.md"
+    },
+    {
+      "pr": 1373,
+      "head": "11aeffafe21489411f729ec52748328239f6aac6",
+      "git_blob": "c689cdad2f9b09d17d949f828c4077129d7b2209",
+      "repository_path": "analysis/native-all-high-linear-anchor-obstruction/README.md",
+      "local": "sources/pr-1373/README.md"
+    },
+    {
+      "pr": 1375,
+      "head": "b54d87c218fbf83ba0b283e825d2c1bd667225bf",
+      "git_blob": "61c5b0d438cc96302194444f9639738f13c572cb",
+      "repository_path": "analysis/padic-weighted-newton-and-optimal-smith-queries/README.md",
+      "local": "sources/pr-1375/README.md"
+    }
+  ],
+  "edges": [
+    [
+      1380,
+      1377,
+      "mathematical scope",
+      "Earlier aligned H–early subclass"
+    ],
+    [
+      1380,
+      1362,
+      "mathematical and frozen size contract",
+      "High-monomial native size separation and original-label control"
+    ],
+    [
+      1380,
+      1373,
+      "comparison",
+      "Earlier linear high gcd theorem"
+    ],
+    [
+      1379,
+      1375,
+      "mathematical",
+      "Newton lattice and optimal Smith-query framework"
+    ]
+  ],
+  "git_ancestry": {
+    "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "relationship": "Separate one-commit draft heads based on this common base."
+  }
+}
