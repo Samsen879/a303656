@@ -5305,6 +5305,32 @@
           "kind": "original-frozen-selector-and-winner-floor"
         }
       ]
+    },
+    {
+      "wave": 108,
+      "manifest": "wave-108/manifest.json",
+      "source_map": "wave-108/source-map.json",
+      "verified": [
+        1488,
+        1491
+      ],
+      "release_side_followups": [
+        {
+          "from": 1488,
+          "to": 1484,
+          "kind": "independent-direct-actual-k-projection-of-seven-paid-rows"
+        },
+        {
+          "from": 1491,
+          "to": 1488,
+          "kind": "correlated-two-row-capacity-direct-global-improvement"
+        },
+        {
+          "from": 1491,
+          "to": 367,
+          "kind": "original-selector-and-true-integer-transfer"
+        }
+      ]
     }
   ]
 }
