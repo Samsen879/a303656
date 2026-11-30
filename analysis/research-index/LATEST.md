@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 60** independently checks #1237's exact four-row stopping core (capacity 4/7), #1236's four joint integer Pell gates, #1233's 23 ordinary physical balls, and the restricted algebraic branches #1234–#1235. The integer density leader and original priority-chain scopes do not change.
+
 **Wave 59** independently verifies the grouped Haar moment (#1228), high-digit pruning with extinction equivalence (#1232), the actual two original Pell negative gates (#1231), and the single ordinary physical K5 ball (#1227). No global Haar entry or all-gates result is claimed.
 
 **Wave 58** independently verifies the exact p19 extinction of the eleven fixed K5(7) physical corner balls (#1223, #1225), including five isolated row 29 negatives, and the fixed nonconformal native square-integrality obstruction (#1220). The entire chart and genuine integer main claims remain open.

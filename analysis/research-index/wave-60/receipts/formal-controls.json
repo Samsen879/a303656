@@ -1,0 +1,23 @@
+{
+  "id": "formal-controls",
+  "argv": [
+    "timeout",
+    "180s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "formal-controls.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.023695,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/formal-controls.stdout",
+    "sha256": "58ac311de19cf11e7efdf9f932f8634d81b1ed142286f3bafe0ecb64d95fd59c"
+  },
+  "stderr": {
+    "path": "receipts/formal-controls.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
