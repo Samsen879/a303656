@@ -1,0 +1,38 @@
+{
+  "wave": 92,
+  "anchor_787": "321b8bbcd860f81539e8c96c14ff1c011fbb9883",
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_bound": {
+    "source_pr": 1185,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883775765992,
+    "each_mod216_numerator": 227576280560369,
+    "status": "unchanged"
+  },
+  "claims": [
+    {
+      "pr": 1405,
+      "head": "9e3ec25592e1bd6825d2a8adb22a58e0716ab7fc",
+      "scope": "Original #1402 clean D=1 macro-box and true windows; r2 prime, p rough at X^.054 and Omega(p)<=5",
+      "conclusion": "actual weighted count asymp X log X",
+      "local_correction": "phi(168C) per-fiber reference and averaged C/phi(C) in upper bound",
+      "integral_upper": "309614/1000000",
+      "margin": "strictly greater than 1/48 in units of 2 exp(gamma)",
+      "open": "P4 by this certificate and actual joint primality."
+    },
+    {
+      "pr": 1407,
+      "head": "27039c7b64a1800a6ab6c4c1243f804cc0c351a8",
+      "scope": "Every primitive integer square direction in the original frozen Pell-250 progression, k>=0",
+      "conclusion": "max(|a|,|b|)>10^20",
+      "proof_checks": "Square-leading gap and nonsquare Matveev product-minus-one in a real degree-four field; exact controls and theorem inputs separately verified.",
+      "e73": 17108403,
+      "open": "Larger direction heights and tenth protected positive."
+    }
+  ]
+}

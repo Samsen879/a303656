@@ -1,0 +1,115 @@
+{
+  "repository": "Samsen879/a303656",
+  "anchor": {
+    "pr": 787,
+    "head": "321b8bbcd860f81539e8c96c14ff1c011fbb9883"
+  },
+  "sources": [
+    {
+      "pr": 1405,
+      "head": "9e3ec25592e1bd6825d2a8adb22a58e0716ab7fc",
+      "git_blob": "a533f2979c5ef2886e9cd7f86238bfece68ce549",
+      "repository_path": "analysis/boole-native-weighted-p5-lower-bound/README.md",
+      "local": "sources/pr-1405/README.md"
+    },
+    {
+      "pr": 1405,
+      "head": "9e3ec25592e1bd6825d2a8adb22a58e0716ab7fc",
+      "git_blob": "9b276da0ea4e1e4689fd37b4482d1fad23fdbbbe",
+      "repository_path": "analysis/boole-native-weighted-p5-lower-bound/verify.py",
+      "local": "sources/pr-1405/verify.py"
+    },
+    {
+      "pr": 1407,
+      "head": "27039c7b64a1800a6ab6c4c1243f804cc0c351a8",
+      "git_blob": "89256eab1fa8266b317f0ca1ca4ba37363465f59",
+      "repository_path": "analysis/h91-pell250-plane-height-lower-bound/README.md",
+      "local": "sources/pr-1407/README.md"
+    },
+    {
+      "pr": 1407,
+      "head": "27039c7b64a1800a6ab6c4c1243f804cc0c351a8",
+      "git_blob": "ce3a8f44b16cf765995bee23101306feb7f080fa",
+      "repository_path": "analysis/h91-pell250-plane-height-lower-bound/verify.py",
+      "local": "sources/pr-1407/verify.py"
+    },
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "repository_path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "local": "sources/pr-213/verify_nine.py"
+    },
+    {
+      "pr": 1400,
+      "head": "97e535952ed09c24a4bb191fce80ea26f3c8bb20",
+      "git_blob": "ba283697aba8c9b637e538ab197fb8b0751058c9",
+      "repository_path": "analysis/h91-pell250-square-direction-plane/README.md",
+      "local": "sources/pr-1400/README.md"
+    },
+    {
+      "pr": 1400,
+      "head": "97e535952ed09c24a4bb191fce80ea26f3c8bb20",
+      "git_blob": "1cad41edae4b2979db315e3f6d4788664dba2cc7",
+      "repository_path": "analysis/h91-pell250-square-direction-plane/verify.py",
+      "local": "sources/pr-1400/verify.py"
+    },
+    {
+      "pr": 1402,
+      "head": "cfe42c28281e401825a260143b1f26a9ba33d732",
+      "git_blob": "639a1c8a782b49f74dccb13bbb7b282a55c23e9b",
+      "repository_path": "analysis/boole-one-prime-rough-eight-lower-bound/README.md",
+      "local": "sources/pr-1402/README.md"
+    },
+    {
+      "pr": 1402,
+      "head": "cfe42c28281e401825a260143b1f26a9ba33d732",
+      "git_blob": "14037aec2aceec2c72cad1a06189a510db713242",
+      "repository_path": "analysis/boole-one-prime-rough-eight-lower-bound/verify.py",
+      "local": "sources/pr-1402/verify.py"
+    },
+    {
+      "pr": 1398,
+      "head": "140771d0549bca93b95d6eb6a1e9ca71d7948659",
+      "git_blob": "f3ac7b73b9a23ef442afeab117e1b8bd3e507e21",
+      "repository_path": "analysis/boole-two-prime-actual-reference-normalization/README.md",
+      "local": "sources/pr-1398/README.md"
+    }
+  ],
+  "edges": [
+    [
+      1405,
+      1402,
+      "math",
+      "Original macro-box and weighted BV"
+    ],
+    [
+      1405,
+      1398,
+      "math",
+      "Clean harmonic mass and original labels"
+    ],
+    [
+      1407,
+      1400,
+      "math",
+      "Literal norm plane and primitive direction restrictions"
+    ],
+    [
+      1407,
+      213,
+      "frozen input",
+      "Original beta and exponents"
+    ]
+  ],
+  "local_dependencies": [
+    {
+      "wave": 91,
+      "reason": "Per-fiber normalization by phi(168C) retained in upper averaging."
+    }
+  ],
+  "git_ancestry": {
+    "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "relationship": "Separate one-commit draft heads based on this common base."
+  }
+}

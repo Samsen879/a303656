@@ -1,5 +1,7 @@
 # 发布时增补
 
+Independent genuine prime plus P5 and whole-orbit primitive direction height bound.
+
 Independent exact +25 norm plane and corrected unconditional prime plus P8 reference.
 
 Independent audit of adaptive one-error complexity and the native two-prime reference scale.

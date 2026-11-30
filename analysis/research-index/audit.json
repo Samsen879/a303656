@@ -4927,6 +4927,27 @@
           "kind": "unconditional relaxed lower bound; corrected local normalization"
         }
       ]
+    },
+    {
+      "wave": 92,
+      "manifest": "wave-92/manifest.json",
+      "source_map": "wave-92/source-map.json",
+      "verified": [
+        "#1405: true XL-order prime + P5 in the exact relaxed box; φ(168C), rigorous I<0.309614 and BV exponent gap 3/2000. No true prime-pair lower bound.",
+        "#1407: exact square-leading gap and degree-four Matveev heights/nonvanishing; all frozen directions have max height >10^20. No tenth protected positive."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1405",
+          "to": "#1402",
+          "kind": "weighted relaxed lower bound improvement"
+        },
+        {
+          "from": "#1407",
+          "to": "#1400",
+          "kind": "whole-orbit directional height lower bound"
+        }
+      ]
     }
   ]
 }
