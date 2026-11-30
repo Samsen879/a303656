@@ -2672,6 +2672,43 @@
           "p13_roots": "79198287717158088250345610728452496802693"
         }
       }
+    },
+    {
+      "wave": 6,
+      "manifest": "wave-06/manifest.json",
+      "source_map": "wave-06/source-map.json",
+      "verified": {
+        "852": {
+          "relative_minimum": 113,
+          "scope": "six marks projection only"
+        },
+        "853": {
+          "scope": "only the single fixed index14 j9 chart",
+          "all_ten_branches": true,
+          "p18_original_roots": "10*11^43",
+          "dense_generation": "release-side exit 0; not repeated by audit"
+        },
+        "847-855": {
+          "portable_light_controls": 10,
+          "fixed_git_blobs": 29
+        },
+        "850/854": {
+          "real_mixed_projection_terms": true,
+          "orthogonal_covariance": "open"
+        }
+      },
+      "head_updates_after_snapshot": {
+        "851": {
+          "prior": "1015240bcdc150fcbf624d8e885cfc4d38749cba",
+          "head": "b5518494b39c485890a78b6eb71bb9b6fc744ec0",
+          "checkUnchanged": true
+        },
+        "855": {
+          "prior": "ce095a7e389a30de5f0c51ca0f3c137cfbf034b5",
+          "head": "0a73e11ebcb6cac96455f000c42ab868b384b92a",
+          "checkUnchanged": true
+        }
+      }
     }
   ]
 }

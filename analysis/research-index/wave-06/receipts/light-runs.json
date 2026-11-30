@@ -1,0 +1,112 @@
+{
+  "845": {
+    "argv": [
+      "python3",
+      "-B",
+      "sources/845/check29_raw.py"
+    ],
+    "wall_seconds": 0.272,
+    "exit_code": 0,
+    "stdout_sha256": "501c3d435aa821233250fa3825736ec602f2707345c070b23efde6bbc0acf4c9",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "847": {
+    "argv": [
+      "python3",
+      "-B",
+      "sources/847/check.py"
+    ],
+    "wall_seconds": 1.135,
+    "exit_code": 0,
+    "stdout_sha256": "361ff06be95677dab39eaac00316ba67813a997313ee32bd0b64bbab569d16e7",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "848": {
+    "argv": [
+      "python3",
+      "-B",
+      "sources/848/check.py"
+    ],
+    "wall_seconds": 0.101,
+    "exit_code": 0,
+    "stdout_sha256": "a700ddc9bc6692855cd90207b8ad84440c0178140f19b9db3d7d7a65917eb186",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "849": {
+    "argv": [
+      "python3",
+      "-B",
+      "sources/849/check.py"
+    ],
+    "wall_seconds": 0.059,
+    "exit_code": 0,
+    "stdout_sha256": "b0fee56a3d82bc8e6e34bcf4c35ae1092054eb62d0528f4c6e555e1be55c5e49",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "850": {
+    "argv": [
+      "python3",
+      "-B",
+      "sources/850/check.py"
+    ],
+    "wall_seconds": 0.126,
+    "exit_code": 0,
+    "stdout_sha256": "41d181fed5f7676961797771bc6826b92bbb064afed5897b5d9583eb85a4faf5",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "851": {
+    "argv": [
+      "python3",
+      "-B",
+      "sources/851/check.py"
+    ],
+    "wall_seconds": 0.013,
+    "exit_code": 0,
+    "stdout_sha256": "27d3826f22350aa566253a73072a57246aec225e096a57ed85b787aeb4809f2d",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "852": {
+    "argv": [
+      "python3",
+      "-B",
+      "sources/852/check.py"
+    ],
+    "wall_seconds": 0.639,
+    "exit_code": 0,
+    "stdout_sha256": "24cf0136352e6ac912d41f9a1415c7e3c915a7e8c9afbf8270d33b0364845b70",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "853": {
+    "argv": [
+      "python3",
+      "-B",
+      "sources/853/verify_raw.py"
+    ],
+    "wall_seconds": 0.608,
+    "exit_code": 0,
+    "stdout_sha256": "f977b2119e5683d5ddb12916b34b3b9b27a1b524981dc23677cb4b49ab47c63a",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "854": {
+    "argv": [
+      "python3",
+      "-B",
+      "sources/854/check.py"
+    ],
+    "wall_seconds": 4.59,
+    "exit_code": 0,
+    "stdout_sha256": "60e11953f17d8d362f23b51444aa3d6d412194f7fe10a3d7402c8d89e2305e3c",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "855": {
+    "argv": [
+      "python3",
+      "-B",
+      "sources/855/check.py"
+    ],
+    "wall_seconds": 0.03,
+    "exit_code": 0,
+    "stdout_sha256": "19fc71dbee3f429877918b66d7b4744f63639a59dd78ec413e50628e2f4e6100",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
