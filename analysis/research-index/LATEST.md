@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Independent sparse three-factor CRT contraction and complete negative-Pell seed compression audited.
+
 Independent native prime plus P3 and true finite CRT dependence audited.
 
 Independent finite-panel local density and exact low-mark hybrid certificate obstruction.

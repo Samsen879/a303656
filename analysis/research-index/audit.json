@@ -5011,6 +5011,27 @@
           "kind": "conditional CRT rather than marginal multiplication"
         }
       ]
+    },
+    {
+      "wave": 96,
+      "manifest": "wave-96/manifest.json",
+      "source_map": "wave-96/source-map.json",
+      "verified": [
+        "#1421: all six native roots, exact dense-versus-nine-node sparse contraction and nonzero independence error reproduced.",
+        "#1424: complete convergent blocks and all ten B=661 seeds, 15,320 tests, unique 5^20 survivor fails 5^21. #1420 small box byte-for-byte replay unchanged."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1421",
+          "to": "#1418",
+          "kind": "mixed-depth sparse CRT extension"
+        },
+        {
+          "from": "#1424",
+          "to": "#1420",
+          "kind": "compressed complete seed enumeration"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,41 @@
+{
+  "wave": 96,
+  "anchor_787": "3cfd3240d3202ac113e09c77b4212587307494a3",
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_bound": {
+    "source_pr": 1185,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883775765992,
+    "each_mod216_numerator": 227576280560369,
+    "status": "unchanged"
+  },
+  "claims": [
+    {
+      "pr": 1421,
+      "head": "62974d6f763d4958b5f69129171948ee373e99d5",
+      "scope": "Exact local three-prime component in the panel through 42403, general finite mixed-depth trie contraction",
+      "separator": "k mod 37²",
+      "density": "5704197376126235521/5716239301363655940",
+      "naive_excess": "98212662498794917/93906379242802139782320",
+      "trie_nodes": 9,
+      "open": "Integer witness and all-prime density."
+    },
+    {
+      "pr": 1424,
+      "head": "b41a4e980666c7ccad8bc2e921745c56354c65d5",
+      "scope": "Complete finite reduced negative-Pell seeds for supplied valid cap; native exclusion for endpoint B=661 only in this new large-unit case",
+      "seed_entries": 10,
+      "blocks": 40,
+      "tests": 15320,
+      "native_exponent_cap": 1902767489573,
+      "last_live_exponent": 1072298738041,
+      "first_empty_depth": 21,
+      "open": "Full original coefficient box and generalized native orientations."
+    }
+  ]
+}
