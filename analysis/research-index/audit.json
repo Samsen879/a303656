@@ -4550,6 +4550,26 @@
           "kind": "a different weight and real pair-sieve escape the concentration barrier"
         }
       ]
+    },
+    {
+      "wave": 74,
+      "manifest": "wave-74/manifest.json",
+      "source_map": "wave-74/source-map.json",
+      "verified": [
+        "#1309: compatible fixed refinements contain positive mass below any fixed positive natural-scale threshold; actual zeros and divergence remain unresolved."
+      ],
+      "release_side_followups": [
+        {
+          "from": 1309,
+          "to": 1305,
+          "kind": "complementary positive lower-tail mass, not conflicting"
+        },
+        {
+          "from": 1309,
+          "to": 1292,
+          "kind": "finite-panel transfer only"
+        }
+      ]
     }
   ]
 }
