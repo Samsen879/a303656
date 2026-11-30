@@ -1,0 +1,141 @@
+{
+  "catalogue": {
+    "axis_groups": 195222,
+    "bridge": 66260,
+    "catalog_sha256": "f63298bf4d170fb0d831f52ef9643eef1bed5635aaa2566f810fd2067d46b6fc",
+    "combined_groups": 195211,
+    "covered": 348499,
+    "examples": {
+      "11": [
+        11,
+        5,
+        5,
+        5,
+        1
+      ],
+      "37": [
+        1369,
+        333,
+        74,
+        37,
+        1
+      ],
+      "151": [
+        151,
+        25,
+        25,
+        5,
+        2
+      ],
+      "223": [
+        223,
+        111,
+        37,
+        37,
+        1
+      ],
+      "22271": [
+        22271,
+        11135,
+        11135,
+        131,
+        1
+      ],
+      "347779": [
+        347779,
+        173889,
+        19321,
+        139,
+        2
+      ]
+    },
+    "gaps": [
+      37,
+      41,
+      47,
+      59,
+      83,
+      103,
+      107,
+      139,
+      367,
+      439,
+      499,
+      523
+    ],
+    "hard": 53474,
+    "inherited_prefix": 348431,
+    "min_axis_slack": [
+      106,
+      107,
+      3,
+      0,
+      1
+    ],
+    "prefix_sha256": "6b6d97538bd22cb3f13a578512dab800aab61309771fbd1229b7609806cb3c8c",
+    "retained_before_restoration": 58496,
+    "rows": 348511
+  },
+  "controls": {
+    "beyond_cutoff": {
+      "depth": 2,
+      "forbidden_target": 969766,
+      "frozen_by_rows": [
+        347779,
+        22271
+      ],
+      "lift_pairs_hitting": 19321,
+      "lift_pairs_total": 19321,
+      "main_index": 139,
+      "orders": [
+        2531051,
+        2531051
+      ],
+      "prime": 5062103
+    },
+    "row223": {
+      "frozen_low_parent_labels": [
+        2,
+        10
+      ],
+      "lifts_per_parent_checked": 4,
+      "modulus": 223,
+      "new_target": 2,
+      "old_targets": 0,
+      "periods": [
+        111,
+        37
+      ],
+      "phase": [
+        0,
+        0
+      ]
+    },
+    "sign": {
+      "alive_by_x_mod_5": [
+        120,
+        95,
+        95,
+        95,
+        120
+      ],
+      "anchor_targets": [
+        10,
+        0
+      ],
+      "literal_join": "72/177625",
+      "max_conditional": "24/25",
+      "opposing_targets_mod_25_841": [
+        3,
+        4
+      ],
+      "phase": [
+        1,
+        0
+      ],
+      "raw_bound": "3/7105",
+      "stripe_denominator": 125,
+      "unconditional": "21/25"
+    }
+  }
+}

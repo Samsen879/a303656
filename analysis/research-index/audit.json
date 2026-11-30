@@ -3360,6 +3360,32 @@
         1029,
         1032
       ]
+    },
+    {
+      "wave": 27,
+      "manifest": "wave-27/manifest.json",
+      "source_map": "wave-27/source-map.json",
+      "verified": {
+        "356": {
+          "scope": "independent physical catalog and corner admission; previous 36-phase margin replay retained; finite conditional-wing countercontrols",
+          "physical_pass": 348499,
+          "physical_total": 348511,
+          "phases": 36,
+          "corners_per_phase": 133,
+          "corners": 4788,
+          "conditional_stripe": "24/25",
+          "full_block": "21/25",
+          "frozen_wing_pairs": 19321
+        }
+      },
+      "release_side_followups": [
+        1033,
+        1034,
+        1035,
+        1037,
+        1038,
+        1039
+      ]
     }
   ]
 }
