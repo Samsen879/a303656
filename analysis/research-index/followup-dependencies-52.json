@@ -1,0 +1,24 @@
+{
+  "previous": "followup-dependencies-51.json",
+  "edges": [
+    {
+      "from": 1176,
+      "to": 1179,
+      "type": "comparison",
+      "scope": "next denominator scales; #1179 uses a different sign argument"
+    },
+    {
+      "from": 1179,
+      "to": 1182,
+      "type": "mathematical_premise",
+      "scope": "zero anchor at first X0-dependent support"
+    },
+    {
+      "from": 1182,
+      "to": 1188,
+      "type": "comparison",
+      "scope": "nonzero anchor real countercontrol with independent modular integrality vetoes"
+    }
+  ],
+  "not_git_ancestry": true
+}

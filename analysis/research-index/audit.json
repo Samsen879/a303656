@@ -4063,6 +4063,31 @@
         1182,
         1183
       ]
+    },
+    {
+      "wave": 52,
+      "manifest": "wave-52/manifest.json",
+      "source_map": "wave-52/source-map.json",
+      "verified": {
+        "1176": {
+          "scope": "one weight-zero 22-real-coordinate lattice, original bounded cubic model only",
+          "range": "0<|c|≤(7/5)X2²/Y",
+          "matrix_stdout_sha": "061f644e4e8170dca4629c6c37e48e0ef9ade0f46d933ca391485a0012c51d04"
+        },
+        "1182": {
+          "scope": "first YX0X2 cubic support, zero anchor Q0 only",
+          "proof": "unique factor allocation and positive-definite rank-two contradiction",
+          "countercontrol": "real frozen noninteger"
+        }
+      },
+      "release_side_followups": [
+        1185,
+        1186,
+        1187,
+        1188,
+        1189
+      ],
+      "pending_independent_zero_candidate": 1185
     }
   ]
 }

@@ -1,0 +1,54 @@
+{
+  "wave": 52,
+  "index_head": "8685aacc84fedcbcf2394b2d173500d40644c1aa",
+  "pr1176": {
+    "pr": 1176,
+    "head": "1bf5bc13ac14e726f9d70bacbcf04dd4cd75d880",
+    "title": "Cross the first mixed high cubic by exact Gaussian factorization",
+    "branch": "research/native-first-YX2-square-factorization",
+    "body": "Same native three-label bounded cubic model, now excludes 0<|c|≤(7/5)X2²/Y. Rigid factor allocation reduces D=1 to a verified 22-coordinate split lattice; parent exact generator determinant and inverse and directed size checks all replayed. D≥2 and unrestricted formulas are not covered."
+  },
+  "pr1182": {
+    "pr": 1182,
+    "head": "6a716368a055e4da9eabd72ef8bb36457c629e26",
+    "title": "Exclude the zero-anchor branch at the first native X0 cubic support",
+    "branch": "research/native-yx0x2-zero-anchor-obstruction",
+    "body": "A polynomial factor-allocation and rank-two contradiction closes Q0=0; an exact real frozen control explains why ignoring the independent early variables fails. The nonzero-anchor and unrestricted integer problems are open."
+  },
+  "pr1180_erratum": {
+    "pr": 1180,
+    "head": "2e11ea2980ca62a4c10bfbbb194c181b96c2aa4c",
+    "title": "Improve actual zero-event limsup with the exact convex marker-43 refund",
+    "branch": "research/zero-event-convex-marker-43",
+    "body": "Full fixed replay of all 216 native selector slices: 224883809328005 / 10^18 globally and 227576308591905 / 10^18 per fixed slice. Both tagged scores and asymptotic scope are preserved; no finite X0 or zero-density claim."
+  },
+  "scope1176": "0<|c|<=7X2^2/(5Y), original bounded formula, row 1 zero-weight lattice basis only",
+  "scope1182": "Q0=0 at first YX0X2 support, no new unconditional scalar boundary",
+  "split_depth": 210000,
+  "weight_floor": 348075,
+  "dimension": 22,
+  "analytic_record_unchanged": [
+    "224.883809328005",
+    "227.576308591905"
+  ],
+  "priority_preserved": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "split_replay": {
+    "mode": "full frozen generator, exact congruences and determinant; original and independent rounded inverse",
+    "sha256": "061f644e4e8170dca4629c6c37e48e0ef9ade0f46d933ca391485a0012c51d04",
+    "generator_wall_seconds": 327.665887
+  }
+}
