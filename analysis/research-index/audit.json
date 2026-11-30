@@ -5947,6 +5947,27 @@
           "kind": "separates"
         }
       ]
+    },
+    {
+      "wave": 137,
+      "manifest": "wave-137/manifest.json",
+      "source_map": "wave-137/source-map.json",
+      "verified": [
+        1661,
+        1660
+      ],
+      "release_side_followups": [
+        {
+          "from": 1661,
+          "to": 1654,
+          "kind": "strengthens"
+        },
+        {
+          "from": 1660,
+          "to": 1657,
+          "kind": "strengthens"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,37 @@
+{
+  "wave": 137,
+  "priority": [367,356,693,"765–774"],
+  "results": {
+    "1661": {
+      "head":"5c78cde0401c96f1b3f6fa46f32fbff97b11752b",
+      "status":"exact two norm identities, original five Fano rows and fixed-side exclusion independently verified",
+      "positive_U_low32":174009051,
+      "negative_U_low32":2682968731,
+      "original_norm_labels":["H","h2"],
+      "fano_primes":[73,1181,29,5501,53],
+      "inert_panel":[7,11,19,23,31,101399],
+      "negative_label_index":3,
+      "negative_residue_mod_23_squared":460,
+      "fixed_u_counts":{"13":[11748,1476,2,1,0],"25":[11748,1564,0,0,0]},
+      "open":"all seven original Fano rows"
+    },
+    "1660": {
+      "head":"8477f54b86d493e0a1b0ecfd24885f23443b15e5",
+      "status":"analytic upper bound and native finite moments independently verified",
+      "modulus":"fixed Q divisible by 216 in the two stated odd slices",
+      "nowak_exception_factor":"product of (1+2/p) for inert p dividing Q(s-t)",
+      "equal_pair_bound":"O(log(X)^2), with label multiplicity",
+      "variance_relative_floor":"18/15125",
+      "zero_event_density":"open"
+    }
+  },
+  "dependency_edges":[
+    {"from":1661,"to":1654,"kind":"frozen_input","scope":"old minus divisor, old plus fixture and whole-block normalization"},
+    {"from":1661,"to":1644,"kind":"mathematical","scope":"primitive Gaussian direction and vertex equations"},
+    {"from":1660,"to":1657,"kind":"mathematical","scope":"true Boolean first moment and mod-11 conditional means; Wave 136"},
+    {"from":1660,"to":"Nowak math/0410010","kind":"mathematical","scope":"uniform two-form upper sieve including moving determinant"}
+  ],
+  "git_ancestry_audited":false,
+  "retained_asymptotic":1529,
+  "retained_effective":{"pr":1629,"threshold":"2^(2^328)","caps_ppm_even_odd_overall":["225.002196400802","226.887315867680","224.202377299180"]}
+}

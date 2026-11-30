@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Independently verify five native rows and the actual weighted Boolean second moment
+
 Verify the explicit dyadic Picard preimage, global Kummer criterion, and Boolean first moment
 
 Verify four native Fano rows and close the odd-local proof audit
