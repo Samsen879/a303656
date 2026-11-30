@@ -5545,7 +5545,7 @@
       "source_map": "wave-118/source-map.json",
       "verified": [
         "#1550/#1557: exact native conic equivalence, dyadic mod128 and conditional auxiliary denominator; q=17 only local and C UNKNOWN.",
-        "#1556: literal Fano target row2 v86975743=1; ≥24 external odd primes in whole family, five unsupported row states and true endpoint."
+        "#1556: literal Fano target row2 v86975743=1; ≥24 external odd primes in this one literal #1549 target, five other row norm gates undecided and one true endpoint."
       ],
       "release_side_followups": [
         {
@@ -5557,6 +5557,28 @@
           "from": "#1556",
           "to": "#1549",
           "kind": "obstructs literal target beyond pinned cutoff"
+        }
+      ]
+    },
+    {
+      "wave": 119,
+      "manifest": "wave-119/manifest.json",
+      "source_map": "wave-119/source-map.json",
+      "verified": [
+        "#1559: sign-compatible D≡2 mod40; precise Gaussian identity has g² and no native tenth.",
+        "#1563: effective protected h=181 strip exclusion with four local passes, not all h=181 multipliers.",
+        "#1564: proxy-window discrepancy <10^-5 for X≥3×10^11, no new full actual exception bound."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1563",
+          "to": "#1559",
+          "kind": "uses sign-normalized D and Gaussian support"
+        },
+        {
+          "from": "#1564",
+          "to": "#1558",
+          "kind": "constructs finite sparse event comparison"
         }
       ]
     }

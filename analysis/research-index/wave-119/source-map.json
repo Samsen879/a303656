@@ -1,0 +1,68 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1559,
+      "head": "791e9b82bb5be82b1a39990d5bdc29785ce378e7",
+      "path": "analysis/h91-real-norm-descent-sign-normalization/README.md",
+      "git_blob": "5912502c3931214faabcec1d79819b6cdd1fd64b",
+      "local": "sources/pr-1559/README.md"
+    },
+    {
+      "pr": 1559,
+      "head": "791e9b82bb5be82b1a39990d5bdc29785ce378e7",
+      "path": "analysis/h91-real-norm-descent-sign-normalization/check.py",
+      "git_blob": "0caec476b12da0569066680a21ed690117fdba28",
+      "local": "sources/pr-1559/check.py"
+    },
+    {
+      "pr": 1563,
+      "head": "3d052ab42181b7b4303c910b82b7687b730544bb",
+      "path": "analysis/h91-normalized-181-square-slope-gap/README.md",
+      "git_blob": "8093407d3b88dd9051f2ae8998a5632f4b6912af",
+      "local": "sources/pr-1563/README.md"
+    },
+    {
+      "pr": 1563,
+      "head": "3d052ab42181b7b4303c910b82b7687b730544bb",
+      "path": "analysis/h91-normalized-181-square-slope-gap/check.py",
+      "git_blob": "8e69a4d430d413b263a1716e6dbe0849e7701a73",
+      "local": "sources/pr-1563/check.py"
+    },
+    {
+      "pr": 1564,
+      "head": "5727ba336328145a57a952a7a19b39a923696bcf",
+      "path": "analysis/actual-window-sparse-core-quadratic-majorant/README.md",
+      "git_blob": "14e0f6dfda26eafd540c270b8eb23615ab6978e3",
+      "local": "sources/pr-1564/README.md"
+    },
+    {
+      "pr": 1564,
+      "head": "5727ba336328145a57a952a7a19b39a923696bcf",
+      "path": "analysis/actual-window-sparse-core-quadratic-majorant/verify.py",
+      "git_blob": "adf2ab2784a7abadd3195765739af45904e135fe",
+      "local": "sources/pr-1564/verify.py"
+    },
+    {
+      "pr": 1436,
+      "head": "76ae17fcfac7ba2e1adc0f8859d75855e63bb118",
+      "path": "analysis/h91-frozen-first48-trace-simultaneous/verify.py",
+      "git_blob": "19661330a49a575c1a3cc4d26bcbba85518138d8",
+      "local": "sources/pr-1436/verify.py"
+    },
+    {
+      "pr": 1249,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "local": "sources/pr-1249/verify_nine.py"
+    },
+    {
+      "pr": 1558,
+      "head": "97b71f7bc2a52f3def6d9b88e8795aa8df177ba3",
+      "path": "analysis/actual-window-sparse-conductor-mean-square/README.md",
+      "git_blob": "3ae1c79995dd9290db5b48903727700f0908fe21",
+      "local": "sources/pr-1558.md"
+    }
+  ]
+}

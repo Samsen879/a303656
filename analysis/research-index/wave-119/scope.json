@@ -1,0 +1,57 @@
+{
+  "wave": 119,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1559": {
+      "head": "791e9b82bb5be82b1a39990d5bdc29785ce378e7",
+      "scope": "Every representable +25 on frozen orbit admits normalized D=2 mod40",
+      "orientation": "g^2 zeta; D^2 only after taking norm",
+      "requires_tenth_witness": false
+    },
+    "1563": {
+      "head": "3d052ab42181b7b4303c910b82b7687b730544bb",
+      "scope": "h=181, 1<=181r-20Z<=(Z/100000)^(1/3)",
+      "normalization": "slope rule uses 5 not dividing h",
+      "frozen_local_units": [
+        1,
+        1,
+        3,
+        65
+      ],
+      "other_multipliers": "open"
+    },
+    "1564": {
+      "head": "5727ba336328145a57a952a7a19b39a923696bcf",
+      "scope": "specified 12-conductor proxy only",
+      "uniform_loss": "<1e-5 for X>=3e11 in each fixed mod216 class",
+      "full_exception_bound": false
+    }
+  },
+  "retained_finite": {
+    "wave": 117,
+    "overall_ppm": "224.21",
+    "fixed_mod216_ppm": "226.89",
+    "threshold": "2^(Q^4), Q=2^(2*w^2), w=2^400",
+    "pointwise": false
+  },
+  "dependencies": {
+    "1559": [
+      1249,
+      1436
+    ],
+    "1563": [
+      1559,
+      1249,
+      1436
+    ],
+    "1564": [
+      1558
+    ]
+  },
+  "tenth_positive": "open"
+}

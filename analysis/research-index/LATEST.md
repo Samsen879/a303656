@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Independently audit sign-compatible normalized H91 real norm descent, protected h=181 strip, and the scoped sparse 12-conductor proxy comparison.
+
 Independently audit native degree-27 conic and denominator/ideal bridge, and literal global-inert veto after the ten-million panel.
 
 Independently verify the all-216-class finite-window bounds at an explicit symbolic threshold, using the full order-cutoff proof.
