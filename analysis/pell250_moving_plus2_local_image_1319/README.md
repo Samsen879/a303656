@@ -26,4 +26,4 @@ The first lift digits \(j\), writing \(k=b+659j\), are \(1002\) for \(b=52\) and
 I selected the prime via the required trace relation \(S^2=1775\), the nonsquare sign of \(2S\), and membership in the actual Pell step subgroup. The exponent progression was unchanged. I reran the complete 47-negative verifier, and the standalone replay checks the exact \(e=73\) residue on the named class. No GitHub writes were made.
 
 
-Run `python -I -S check.py`. This chart-specific local result is not a raw norm obstruction when the indicated valuation is even. For the full unchanged negative chain see #847.
+Run `python -I -S check.py`. This chart-specific local result is not a raw norm obstruction when the indicated valuation is even. For the full unchanged negative chain see [#848](https://github.com/Samsen879/a303656/pull/848).
