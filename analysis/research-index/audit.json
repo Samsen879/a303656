@@ -3968,6 +3968,27 @@
         1172
       ],
       "pending_independent_zero_candidate": 1172
+    },
+    {
+      "wave": 48,
+      "manifest": "wave-48/manifest.json",
+      "source_map": "wave-48/source-map.json",
+      "verified": {
+        "1172": {
+          "global_limsup_strict": "224884171609803/10^18",
+          "fixed_mod216_limsup_strict": "227576683615499/10^18",
+          "all_slices": 216,
+          "physical_seeds_per_slice": 3220063,
+          "refund_numerators_over_10_18": {
+            "global": 1079231954,
+            "each_slice": 1048347749
+          },
+          "scope": "actual zero event, no assertion about new worst slice or finite X0"
+        }
+      },
+      "release_side_followups": [
+        1173
+      ]
     }
   ]
 }

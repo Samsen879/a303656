@@ -1,0 +1,46 @@
+[
+  {
+    "id": "1172-original",
+    "argv": [
+      "python3",
+      "-B",
+      "sources/1172/verify.py"
+    ],
+    "environment": {
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "elapsed_s": 3.172869,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/1172-original.stdout",
+      "sha256": "3a51253254a569830c1a5654fdebea036584c84decb91dc57f61a1e6ccdeb329"
+    },
+    "stderr": {
+      "path": "receipts/1172-original.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "independent",
+    "argv": [
+      "python3",
+      "-B",
+      "check.py",
+      "--ledger",
+      "slices.json"
+    ],
+    "environment": {
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "elapsed_s": 8.377197,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/independent.stdout",
+      "sha256": "0b92c1b3c4906ea92997e2842772520d5a3d3ac2f70101e22b99578663e1e2cc"
+    },
+    "stderr": {
+      "path": "receipts/independent.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+]
