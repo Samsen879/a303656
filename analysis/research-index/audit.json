@@ -5538,6 +5538,27 @@
           "kind": "strengthens two-slice effective transfer"
         }
       ]
+    },
+    {
+      "wave": 118,
+      "manifest": "wave-118/manifest.json",
+      "source_map": "wave-118/source-map.json",
+      "verified": [
+        "#1550/#1557: exact native conic equivalence, dyadic mod128 and conditional auxiliary denominator; q=17 only local and C UNKNOWN.",
+        "#1556: literal Fano target row2 v86975743=1; ≥24 external odd primes in whole family, five unsupported row states and true endpoint."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1557",
+          "to": "#1550",
+          "kind": "repackages equivalent native conic"
+        },
+        {
+          "from": "#1556",
+          "to": "#1549",
+          "kind": "obstructs literal target beyond pinned cutoff"
+        }
+      ]
     }
   ]
 }

@@ -1,5 +1,7 @@
 # 发布时增补
 
+Independently audit native degree-27 conic and denominator/ideal bridge, and literal global-inert veto after the ten-million panel.
+
 Independently verify the all-216-class finite-window bounds at an explicit symbolic threshold, using the full order-cutoff proof.
 
 Independently verify the explicit actual-window X0 proof for 71 and 179, including mixing, clipping, and finite transfer.
