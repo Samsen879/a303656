@@ -1,0 +1,139 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1618,
+      "head": "7d4ff899f87d2999cf80f66ec3b8b500b87c2b50",
+      "path": "analysis/h91-fixed-algebraic-chart-siegel-finiteness/README.md",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/7d4ff899f87d2999cf80f66ec3b8b500b87c2b50/analysis/h91-fixed-algebraic-chart-siegel-finiteness/README.md",
+      "local": "sources/1618/README.md",
+      "git_blob": "148bd66d91fc74e34d67509a5cd342dc654c4f68"
+    },
+    {
+      "pr": 1618,
+      "head": "7d4ff899f87d2999cf80f66ec3b8b500b87c2b50",
+      "path": "analysis/h91-fixed-algebraic-chart-siegel-finiteness/frozen_orbit.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/7d4ff899f87d2999cf80f66ec3b8b500b87c2b50/analysis/h91-fixed-algebraic-chart-siegel-finiteness/frozen_orbit.py",
+      "local": "sources/1618/frozen_orbit.py",
+      "git_blob": "19661330a49a575c1a3cc4d26bcbba85518138d8"
+    },
+    {
+      "pr": 1618,
+      "head": "7d4ff899f87d2999cf80f66ec3b8b500b87c2b50",
+      "path": "analysis/h91-fixed-algebraic-chart-siegel-finiteness/verify.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/7d4ff899f87d2999cf80f66ec3b8b500b87c2b50/analysis/h91-fixed-algebraic-chart-siegel-finiteness/verify.py",
+      "local": "sources/1618/verify.py",
+      "git_blob": "16633411f8c094c1cd2b30e677451447432166fb"
+    },
+    {
+      "pr": 1620,
+      "head": "732094ab2ac2854fb95b639ca2755bda5f2796f4",
+      "path": "analysis/rank7-fixed-quotient-local-real-obstruction/README.md",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/732094ab2ac2854fb95b639ca2755bda5f2796f4/analysis/rank7-fixed-quotient-local-real-obstruction/README.md",
+      "local": "sources/1620/README.md",
+      "git_blob": "2d8d539c5ee1f72ceaa09d42c7b463fb001119d5"
+    },
+    {
+      "pr": 1620,
+      "head": "732094ab2ac2854fb95b639ca2755bda5f2796f4",
+      "path": "analysis/rank7-fixed-quotient-local-real-obstruction/verify.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/732094ab2ac2854fb95b639ca2755bda5f2796f4/analysis/rank7-fixed-quotient-local-real-obstruction/verify.py",
+      "local": "sources/1620/verify.py",
+      "git_blob": "386e16a479238020ebf0d8dba9123d4986a8defb"
+    },
+    {
+      "pr": 1436,
+      "head": "76ae17fcfac7ba2e1adc0f8859d75855e63bb118",
+      "path": "analysis/h91-frozen-first48-trace-simultaneous/verify.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/76ae17fcfac7ba2e1adc0f8859d75855e63bb118/analysis/h91-frozen-first48-trace-simultaneous/verify.py",
+      "git_blob": "19661330a49a575c1a3cc4d26bcbba85518138d8",
+      "local": "sources/1436/verify.py"
+    },
+    {
+      "pr": "nine-and-47",
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/2d08e48a3a2934c05ec7d4d463ecd9a494d95916/analysis/r10_pell_nine_h91/verify_nine.py",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "local": "sources/nine-and-47/verify_nine.py"
+    },
+    {
+      "pr": 1616,
+      "head": "a164aa50b5a50b47ff4acd3345e9885ed4f685de",
+      "path": "analysis/actual-signed-soft-threshold-finite-window-cap/README.md",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/a164aa50b5a50b47ff4acd3345e9885ed4f685de/analysis/actual-signed-soft-threshold-finite-window-cap/README.md",
+      "local": "sources/1616/README.md",
+      "git_blob": "d77388e3d130d6330cfaa1bf17b03a62e97d15e4"
+    },
+    {
+      "pr": 1616,
+      "head": "a164aa50b5a50b47ff4acd3345e9885ed4f685de",
+      "path": "analysis/actual-signed-soft-threshold-finite-window-cap/verify.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/a164aa50b5a50b47ff4acd3345e9885ed4f685de/analysis/actual-signed-soft-threshold-finite-window-cap/verify.py",
+      "local": "sources/1616/verify.py",
+      "git_blob": "65377f1f0d3f7fd322a3dedf1ba7f22664355f9e"
+    },
+    {
+      "pr": 1617,
+      "head": "383ec129848386fe8faab08578f0fe011fe22bb7",
+      "path": "analysis/rank7-balanced-ternary-orientations-local-compatibility/README.md",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/383ec129848386fe8faab08578f0fe011fe22bb7/analysis/rank7-balanced-ternary-orientations-local-compatibility/README.md",
+      "local": "sources/1617/README.md",
+      "git_blob": "e1c9d9f7e1636590591738a6f74d40508c4302fc"
+    },
+    {
+      "pr": 1617,
+      "head": "383ec129848386fe8faab08578f0fe011fe22bb7",
+      "path": "analysis/rank7-balanced-ternary-orientations-local-compatibility/verify.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/383ec129848386fe8faab08578f0fe011fe22bb7/analysis/rank7-balanced-ternary-orientations-local-compatibility/verify.py",
+      "local": "sources/1617/verify.py",
+      "git_blob": "d357a78c5079bb854cc94b889c27cb66d41dd337"
+    },
+    {
+      "pr": 1594,
+      "head": "45e8b43b2c4f8a30378826d2f15a4c9b360ed32c",
+      "path": "analysis/rank7-common-denominator-degree16-dyadic-boundary/README.md",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/45e8b43b2c4f8a30378826d2f15a4c9b360ed32c/analysis/rank7-common-denominator-degree16-dyadic-boundary/README.md",
+      "local": "sources/1594/README.md",
+      "git_blob": "9bfd1ad5c955a93f416e8fe2710a05c2e8cd294e"
+    },
+    {
+      "pr": 1594,
+      "head": "45e8b43b2c4f8a30378826d2f15a4c9b360ed32c",
+      "path": "analysis/rank7-common-denominator-degree16-dyadic-boundary/verify.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/45e8b43b2c4f8a30378826d2f15a4c9b360ed32c/analysis/rank7-common-denominator-degree16-dyadic-boundary/verify.py",
+      "local": "sources/1594/verify.py",
+      "git_blob": "ff613349643d9aa079eadd11cbf69307701de261"
+    },
+    {
+      "pr": 1573,
+      "head": "9e375ca99ef114cc9600740542b736d4536847f7",
+      "path": "analysis/rank7-root-frobenius-gaussian-information-limit/README.md",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/9e375ca99ef114cc9600740542b736d4536847f7/analysis/rank7-root-frobenius-gaussian-information-limit/README.md",
+      "git_blob": "fe4890c826cac09daf5d3979b05ecf517c910fd6",
+      "local": "sources/1573-README.md"
+    },
+    {
+      "pr": 1573,
+      "head": "9e375ca99ef114cc9600740542b736d4536847f7",
+      "path": "analysis/rank7-root-frobenius-gaussian-information-limit/verify.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/9e375ca99ef114cc9600740542b736d4536847f7/analysis/rank7-root-frobenius-gaussian-information-limit/verify.py",
+      "git_blob": "6eed74cb20c531409fa7be6dd8a106e34c40b94a",
+      "local": "sources/1573-verify.py"
+    },
+    {
+      "pr": 1573,
+      "head": "9e375ca99ef114cc9600740542b736d4536847f7",
+      "path": "analysis/rank7-root-frobenius-gaussian-information-limit/verify.gp",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/9e375ca99ef114cc9600740542b736d4536847f7/analysis/rank7-root-frobenius-gaussian-information-limit/verify.gp",
+      "git_blob": "ee829e707a8c376c64b05e8f215ec0987ed633c5",
+      "local": "sources/1573-verify.gp"
+    }
+  ],
+  "external_theorems": [
+    {
+      "name": "Siegel\u2013Mahler on S-integral points",
+      "reference": "https://www.numdam.org/item/10.1016/S1631-073X%2802%2902240-9/"
+    }
+  ]
+}

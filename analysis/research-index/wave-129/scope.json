@@ -1,0 +1,33 @@
+{
+  "wave":129,
+  "priority":[367,356,693,"765–774"],
+  "results":{
+    "1618":{
+      "head":"7d4ff899f87d2999cf80f66ec3b8b500b87c2b50",
+      "scope":"each fixed nonzero algebraic relation Phi(x,D), finitely many native Pell indices, before support or normalization",
+      "effectivity":"no cutoff supplied",
+      "cover":"every positive degree with at least one actual K-rational lift, including even degree and p dividing degree",
+      "local_prime":5483,
+      "simple_root_residue":4535,
+      "protected_index_parameter":"K+2695*T",
+      "protected_local_valuation":1,
+      "inherited_e73":true,
+      "proof_dependencies":[1436,"nine-and-47","Siegel"]
+    },
+    "1620":{
+      "head":"732094ab2ac2854fb95b639ca2755bda5f2796f4",
+      "scope":"specified fixed integer quotient family, full local lifts at 2 and 3, no real solution",
+      "jacobian_valuations":[38,1],
+      "first_independent_newton_precisions":[78,4],
+      "negative_J_at_t_plus_1":"-1249921365823188009402374",
+      "literal_rank7_C":"UNKNOWN"
+    }
+  },
+  "retained_effective":{
+    "pr":1616,"threshold":"2^(2^1209)",
+    "caps_ppm_even_odd_overall":["225.003356400802","226.888475867680","224.203537299180"]
+  },
+  "retained_asymptotic":1529,
+  "tenth_witness":"open",
+  "git_ancestry_audited":false
+}

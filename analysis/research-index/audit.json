@@ -5772,6 +5772,27 @@
           "kind": "all-rational-slopes-in-fixed-class-rejected"
         }
       ]
+    },
+    {
+      "wave": 129,
+      "manifest": "wave-129/manifest.json",
+      "source_map": "wave-129/source-map.json",
+      "verified": [
+        1618,
+        1620
+      ],
+      "release_side_followups": [
+        {
+          "from": 1614,
+          "to": 1618,
+          "kind": "fixed-rational-obstruction-to-all-fixed-algebraic-charts"
+        },
+        {
+          "from": 1617,
+          "to": 1620,
+          "kind": "fixed-quotient-local-real-counterexample"
+        }
+      ]
     }
   ]
 }

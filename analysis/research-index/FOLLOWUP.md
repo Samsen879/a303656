@@ -1,5 +1,7 @@
 # 发布时增补
 
+**Wave 129.** Independent verification of #1618: for every fixed algebraic chart there are only finitely many actual Pell indices with integer D and square F; ineffective, no all-chart or isolated-exception cutoff. Verified #1620 fixed-quotient dyadic and ternary lifts yet strict failure at the real place. #1616 effective and #1529 asymptotic scores unchanged.
+
 **Wave 128.** Verified #1616 signed threshold, all 216 scores and strict caps: 224.203537299180 ppm overall, 226.888475867680 ppm worst odd and 225.003356400802 ppm worst even, at all real X≥2^(2^1209). Independently verified #1612 fixed slope exclusion and #1617 compatible ternary/dyadic section; literal C remains UNKNOWN. Frozen asymptotic record unchanged.
 
 **Wave 127.** Verified #1606 fixed shift and #1611 growing absolute count of actual protected primitive exclusions, with inherited e73 and exact uniform irrationality, no tenth witness. Verified #1607 sufficient actual-window threshold X≥2^(2^1209) at the same caps as #1592 and the native mod-7 bit obstruction (energy 1/567 in both named slices). #1616 tighter caps pending audit.
