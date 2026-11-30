@@ -5373,6 +5373,27 @@
           "kind": "integer-local-global-tool-after-uniform-rational-obstruction"
         }
       ]
+    },
+    {
+      "wave": 111,
+      "manifest": "wave-111/manifest.json",
+      "source_map": "wave-111/source-map.json",
+      "verified": [
+        "#1513: actual integer limsup ≤224.217363664916 ppm overall and ≤226.908261919849 ppm in each fixed mod-216 class, worst 23 and 131.",
+        "#1512: three-row stopping proof certificates capture at least 94.51% of measured seven-row gain across the 120 controls; not a universal finite threshold."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1513",
+          "to": "#1512",
+          "kind": "uses stopping certificate"
+        },
+        {
+          "from": "#1513",
+          "to": "#367",
+          "kind": "retains frozen phase winners"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,137 @@
+{
+  "wave": 111,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_best": {
+    "pr": 1513,
+    "head": "85255d93b871c9622987ca2ca99a7ae8f6c767de",
+    "overall_numerator": "224217363664916",
+    "fixed_mod216_numerator": "226908261919849",
+    "denominator": "1000000000000000000",
+    "worst_classes": [
+      23,
+      131
+    ],
+    "scope": "actual integer exception limsup in X<n<=2X, with all four variables nonnegative",
+    "finite_threshold": false,
+    "transfer": [
+      208,
+      212,
+      238
+    ]
+  },
+  "cohort": {
+    "empty_early_rows": [
+      7,
+      19,
+      31
+    ],
+    "read_paid_rows": [
+      43,
+      127,
+      271
+    ],
+    "gcds": [
+      7,
+      7,
+      5
+    ],
+    "full_right_profile_classes": 7552,
+    "scored": 7186,
+    "passed": 5756,
+    "slices": 216,
+    "seed_addresses_per_slice": 3220063,
+    "total_address_occurrences": 695533608,
+    "updated_occurrences": 438233290,
+    "old_sum": "15596729399831143504219462",
+    "gain": "1658207220448532392426",
+    "gain_upper": "1806262348510123311605",
+    "new_sum": "15595071192610694971827036",
+    "new_max": "73065889860241287529932",
+    "worst_each": {
+      "gain": "6688392412658960500",
+      "gain_upper": "7258843512510744404",
+      "updated_occurrences": 1856872
+    },
+    "literal_control": {
+      "phase": [
+        0,
+        0
+      ],
+      "slice": 23,
+      "targets": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "survivors": 1449,
+      "gain": "2385279323153",
+      "gain_upper": "2622908120859"
+    },
+    "histogram_sha256": "265555016f9e1546241563f1307c0c388a9a5d33f17f37914730942151e167f0"
+  },
+  "control_120": {
+    "pr": 1512,
+    "head": "1232c1af64f3dd631730679eff2b07a6204faefb",
+    "phase": [
+      0,
+      0
+    ],
+    "k": 1095,
+    "addresses_per_worst_class": 120,
+    "distinct_three_row_and_seven_row_keys": [
+      120,
+      120
+    ],
+    "gain_two": "1721275787295718",
+    "gain_three": "1879067635916420",
+    "gain_seven": "1959565024328725",
+    "gain_upper": "1988168287394861",
+    "min_fraction": "14600323579203/15536586962864",
+    "visits": [
+      4188,
+      6834,
+      1634418,
+      2051640
+    ],
+    "scope": "one winner type, same physical seeds in both worst slices"
+  },
+  "dependencies": {
+    "1512": {
+      "mathematical": [
+        1506,
+        1491
+      ],
+      "executables": [
+        1506,
+        1491,
+        1488,
+        367
+      ]
+    },
+    "1513": {
+      "mathematical": [
+        1512,
+        1506,
+        1491,
+        1484,
+        1174,
+        208,
+        212,
+        238
+      ],
+      "executables": [
+        1491,
+        1488,
+        367
+      ]
+    }
+  },
+  "ancestry_asserted": false
+}

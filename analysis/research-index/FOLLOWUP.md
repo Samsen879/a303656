@@ -1,5 +1,7 @@
 # 发布时增补
 
+Independent replay of all 216 slices in #1513, and 120 literal early-stop controls in #1512; preserve asymptotic scope.
+
 Independently verified #1503 exact integral +25 relative norm criterion, ring class number one and finite balanced D; #1507 even-Z D square/Gaussian gcd, requires v2(D)=1 and split odd support. Exact controls plus all 17 even Z from 0 through 32. Preserves native 9,47 and e73; no tenth witness; #1491 actual integer global bound unchanged.
 
 Independently verified #1489 native close-pair dyadic distinct-hit O_E(H/log H) and actual singleton p6163; singleton/long-gap full tail still open. #1498 independently verified exact irreducible squareclass obstruction against any fixed rational-function +25 identity on arithmetic refinements, not against isolated integer witnesses. #1491 true global integer limsup unchanged.

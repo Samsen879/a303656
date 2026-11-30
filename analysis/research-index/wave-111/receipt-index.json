@@ -1,0 +1,91 @@
+[
+  {
+    "id": "independent",
+    "argv": [
+      "python3",
+      "-u",
+      "-I",
+      "-B",
+      "independent.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 33.86331,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/independent.stdout",
+      "sha256": "543d2c521ee3af830b1ad5a28c2a6cbafa5f78d37b8aebed0d99083ab3269e51"
+    },
+    "stderr": {
+      "path": "receipts/independent.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pinned-slices",
+    "argv": [
+      "python3",
+      "-u",
+      "-I",
+      "-B",
+      "pinned-slices.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 23.599243,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pinned-slices.stdout",
+      "sha256": "1106a6d2e8af47eae11c2f28f6592c6eb8665abca083649f1ac5ac0a5d312419"
+    },
+    "stderr": {
+      "path": "receipts/pinned-slices.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pr-1512",
+    "argv": [
+      "python3",
+      "-I",
+      "-B",
+      "sources/pr-1512/budget379.py",
+      "sources/pr-1506/cell379.py",
+      "sources/pr-1491/pair379.py",
+      "sources/pr-1488/phase379.py",
+      "sources/pr-367/replay.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 8.984364,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pr-1512.stdout",
+      "sha256": "3c6785a89b68d76cfc6cfd2c0d98b7d85114c9348570518229331f55fa0125f8"
+    },
+    "stderr": {
+      "path": "receipts/pr-1512.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pr-1513",
+    "argv": [
+      "python3",
+      "-I",
+      "-B",
+      "sources/pr-1513/cohort379.py",
+      "sources/pr-1491/pair379.py",
+      "sources/pr-1488/phase379.py",
+      "sources/pr-367/replay.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 22.052518,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pr-1513.stdout",
+      "sha256": "e00d4f97315e79d2392b7e38821ff57fe6d23f05584d2e0c41b05a34aa7dc24f"
+    },
+    "stderr": {
+      "path": "receipts/pr-1513.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+]
