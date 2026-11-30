@@ -1,0 +1,91 @@
+{
+  "runs_this_wave": [
+    {
+      "id": "1238-original",
+      "argv": [
+        "timeout",
+        "180s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "verify.py"
+      ],
+      "cwd": "sources/1238",
+      "wall_seconds": 0.328287,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/1238-original.stdout",
+        "sha256": "e169d30a4fcdaae096f10d25365f5033b5c02d0a31f007900ada3249cac6f45a"
+      },
+      "stderr": {
+        "path": "receipts/1238-original.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "1239-original",
+      "argv": [
+        "timeout",
+        "180s",
+        "node",
+        "sources/1239/verify.js"
+      ],
+      "cwd": ".",
+      "wall_seconds": 0.111436,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/1239-original.stdout",
+        "sha256": "5879c743c0912909b399b59e84191a81a407a44985133d112b9c9a42576d2447"
+      },
+      "stderr": {
+        "path": "receipts/1239-original.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "1243-original",
+      "argv": [
+        "timeout",
+        "180s",
+        "node",
+        "sources/1243/verify.js"
+      ],
+      "cwd": ".",
+      "wall_seconds": 0.099265,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/1243-original.stdout",
+        "sha256": "93c2320eabf48fecb562b23d4d5413b2c6a33f7b487d59bada6cb16ce5feea0f"
+      },
+      "stderr": {
+        "path": "receipts/1243-original.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "independent",
+      "argv": [
+        "timeout",
+        "180s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "check.py",
+        "--ledger"
+      ],
+      "cwd": ".",
+      "wall_seconds": 0.421395,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/independent.stdout",
+        "sha256": "1a43c02d4fb62911ff11a204ac7d4de65d6f29ada6ec7c055552b7261b72b87f"
+      },
+      "stderr": {
+        "path": "receipts/independent.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ]
+}
