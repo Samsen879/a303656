@@ -3486,6 +3486,36 @@
         1076,
         1077
       ]
+    },
+    {
+      "wave": 33,
+      "manifest": "wave-33/manifest.json",
+      "source_map": "wave-33/source-map.json",
+      "verified": {
+        "1070": {
+          "complete_shards": 8,
+          "root_classes": 2,
+          "recounted_crt_visits": 181965840108,
+          "independent_final_replay_shards": [
+            "root0/shard0"
+          ],
+          "independent_square_checks": 222065309,
+          "inherited_final_replay_shards": 7,
+          "exact_hits": 0
+        },
+        "1074": {
+          "full_join_charts": 211,
+          "count": "31*11^36",
+          "original_controls": 2,
+          "regeneration_scope": "group 5 timed out after cache and two controls"
+        }
+      },
+      "release_side_followups": [
+        1078,
+        1079,
+        1080,
+        1081
+      ]
     }
   ]
 }

@@ -1,0 +1,55 @@
+{
+  "check": {
+    "exit_code": 0,
+    "command": "python3 -I -S -B check.py",
+    "stdout_sha256": "b0a2bf16573f69bfe06e1aaed2cbffd77884226df82a36800f7c1fbb7d21c01f"
+  },
+  "h81-frozen-verify": {
+    "exit_code": 0,
+    "cwd": "sources/1070",
+    "command": "python3 -I -S -B verify_shards.py",
+    "stdout_sha256": "b72b78ddc18c992348749ce84f4f04952d46546ccfc4fbbba5890855657dac0d"
+  },
+  "h81-root0-shard0": {
+    "exit_code": 0,
+    "command": "timeout 420s receipts/third81-full 0 0 4 confirmed-run",
+    "compile": "g++ -O3 -std=c++17 sources/1070/third81-full.cpp -lgmpxx -lgmp -o receipts/third81-full",
+    "count_stage_setup_seconds": 0.351431,
+    "count_stage_seconds": 0.311262,
+    "scan_setup_seconds": 0.357269,
+    "scan_seconds": 282.007,
+    "stdout_sha256": "9f1ee1dcce9a2d3d298f55cdbada5d5ce286f878a025805c9ad541b7d9a9c445"
+  },
+  "h81-recount": {
+    "exit_code": 0,
+    "command": "python3 -I -S -B count_h81.py",
+    "stdout_sha256": "28de06ef9685acc93e9a62aece6f7aad301aac97e9d9961bd9ce22bc0767ce71"
+  },
+  "h81-cpp-controls": {
+    "exit_code": 0,
+    "command": "receipts/third81-full",
+    "stdout_sha256": "ea9130940fe20fb6aaceb67d7f333fcca088544f65872501b4d6406d60889f56"
+  },
+  "k51-join": {
+    "exit_code": 0,
+    "command": "python3 -I -S -B sources/1074/join51.py sources/1074/k51_full.out",
+    "stdout_sha256": "15d42a6512ec2a67d30de86552dea2198e3f6d7ace588135816c59c7c537b85c"
+  },
+  "k51-raw": {
+    "exit_code": 0,
+    "command": "python3 -I -S -B ../../../wave-33/sources/1074/raw_k51.py ../../../../evidence/771",
+    "cwd": "../wave-29/sources/1021",
+    "stdout_sha256": "5584ef813fd057c2e0495ad7f64ead61e95e9a4a58f7a1916696d90a989bb6ce"
+  },
+  "k51-group5-attempt": {
+    "exit_code": 124,
+    "timeout_seconds": 140,
+    "command": "timeout 140s python3 -I -S -B sources/1074/k51.py ../wave-30/sources/1049/k50_batch.py ../wave-30/sources/1049/k50_979_pinned.py ../../evidence/771 5",
+    "stdout_sha256": "cb73dc30e68853485678165d618dbf15dfaf20b8776c4ec5a35b688a016bdec9"
+  },
+  "1071": {
+    "exit_code": 0,
+    "command": "python3 -I -S -B sources/1071/replay.py",
+    "stdout_sha256": "497382403eaf390f64144574b8cf54b665727e1b365c41f7dfc9961d828f6a35"
+  }
+}
