@@ -1,0 +1,335 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline": {
+    "pr": 787,
+    "head": "f3c53a73d82a4e4f010985b0dbd15c48045811f7",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "file": "sources/787/FOLLOWUP.md",
+    "blob": "998b625d34de0e0a49d0e9adda3e89d52975357c"
+  },
+  "prs": {
+    "787": {
+      "number": 787,
+      "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+      "head": "f3c53a73d82a4e4f010985b0dbd15c48045811f7",
+      "branch": "research/maintained-theorem-index",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    },
+    "962": {
+      "number": 962,
+      "title": "Narrow native orientation exceptions to balanced coprime divisor pairs",
+      "head": "3cfebe1c44f2bf5048540b28ea7417ea278ffe35",
+      "branch": "research/native-orientation-balanced-divisor-criterion",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    },
+    "963": {
+      "number": 963,
+      "title": "Pin the genus of any protected Pell +10 norm by a quartic character",
+      "head": "9c0b3c560033e1f2f17164aa037088d68cc9d125",
+      "branch": "research/pell-plus10-quartic31-character",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    },
+    "964": {
+      "number": 964,
+      "title": "Save a power on the small mixed-conductor part of the native shoulder",
+      "head": "822f82008d83686ec9aff242b7c1aa0769f69b03",
+      "branch": "research/native-typeii-small-mixed-shoulder-conductors",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    },
+    "965": {
+      "number": 965,
+      "title": "Repair one original early norm while preserving six native marks",
+      "head": "d4e642ed72fbbfff87bbc4a571257710651c2285",
+      "branch": "research/native-mu18329-one-marked-endpoint-repair",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    },
+    "966": {
+      "number": 966,
+      "title": "Extend the signed interior mixed-conductor band by inverse-address Plancherel",
+      "head": "0d45778d82b48e7d27ab4d34ded963a9bdeefe81",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "branch": "research/interior-mixed-omitted-factor-plancherel",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    }
+  },
+  "sources": [
+    {
+      "pr": 962,
+      "path": "analysis/native-orientation-balanced-divisor-criterion/README.md",
+      "blob": "7f98d351efed3e303b36d4c9fc93854df769e7ca",
+      "head": "3cfebe1c44f2bf5048540b28ea7417ea278ffe35",
+      "file": "sources/962/README.md"
+    },
+    {
+      "pr": 962,
+      "path": "analysis/native-orientation-balanced-divisor-criterion/verify.py",
+      "blob": "930d871234012d7b0b87431036036da9b20554d6",
+      "head": "3cfebe1c44f2bf5048540b28ea7417ea278ffe35",
+      "file": "sources/962/verify.py"
+    },
+    {
+      "pr": 963,
+      "path": "analysis/pell-plus10-quartic31-character/README.md",
+      "blob": "e7cdde4eeca25c2792bd3b0be3e55fe442764739",
+      "head": "9c0b3c560033e1f2f17164aa037088d68cc9d125",
+      "file": "sources/963/README.md"
+    },
+    {
+      "pr": 963,
+      "path": "analysis/pell-plus10-quartic31-character/verify.py",
+      "blob": "1d1fc48bb73bd0f07ab9fc9ee39634836c4b7047",
+      "head": "9c0b3c560033e1f2f17164aa037088d68cc9d125",
+      "file": "sources/963/verify.py"
+    },
+    {
+      "pr": 964,
+      "path": "analysis/native-typeii-small-mixed-shoulder-conductors/README.md",
+      "blob": "5b0af557fe341e61a74d088a40a3e47336e21ba4",
+      "head": "822f82008d83686ec9aff242b7c1aa0769f69b03",
+      "file": "sources/964/README.md"
+    },
+    {
+      "pr": 964,
+      "path": "analysis/native-typeii-small-mixed-shoulder-conductors/verify.js",
+      "blob": "fafc2a78d5f87c326a67eda633a69d76118f1cb6",
+      "head": "822f82008d83686ec9aff242b7c1aa0769f69b03",
+      "file": "sources/964/verify.js"
+    },
+    {
+      "pr": 965,
+      "path": "analysis/native-mu18329-marked-repair/README.md",
+      "blob": "24b6351d74cbcc6b1484767d23866ee0c0293177",
+      "head": "d4e642ed72fbbfff87bbc4a571257710651c2285",
+      "file": "sources/965/README.md"
+    },
+    {
+      "pr": 965,
+      "path": "analysis/native-mu18329-marked-repair/replay.py",
+      "blob": "f611327593e525a6ab6b9ba61489d2999091a80c",
+      "head": "d4e642ed72fbbfff87bbc4a571257710651c2285",
+      "file": "sources/965/replay.py"
+    },
+    {
+      "pr": 966,
+      "head": "0d45778d82b48e7d27ab4d34ded963a9bdeefe81",
+      "path": "analysis/interior-mixed-omitted-factor-plancherel/README.md",
+      "blob": "3964af8eb9db9ca2a103c0bd952184e6bec87c30",
+      "file": "sources/966/README.md"
+    },
+    {
+      "pr": 966,
+      "head": "0d45778d82b48e7d27ab4d34ded963a9bdeefe81",
+      "path": "analysis/interior-mixed-omitted-factor-plancherel/replay-output.txt",
+      "blob": "1ebf17bb9d1e96afbce4bab339ef4fdce3403820",
+      "file": "sources/966/replay-output.txt"
+    },
+    {
+      "pr": 966,
+      "head": "0d45778d82b48e7d27ab4d34ded963a9bdeefe81",
+      "path": "analysis/interior-mixed-omitted-factor-plancherel/replay.mjs",
+      "blob": "89ae1af95d729fa31e56eca011980c7c16cc56e7",
+      "file": "sources/966/replay.mjs"
+    }
+  ],
+  "upstream": [
+    {
+      "pr": 787,
+      "head": "f3c53a73d82a4e4f010985b0dbd15c48045811f7",
+      "path": "analysis/research-index/FOLLOWUP.md",
+      "file": "sources/787/FOLLOWUP.md",
+      "blob": "998b625d34de0e0a49d0e9adda3e89d52975357c"
+    },
+    {
+      "pr": 787,
+      "head": "f3c53a73d82a4e4f010985b0dbd15c48045811f7",
+      "path": "analysis/research-index/README.md",
+      "file": "sources/787/initial-index.md",
+      "blob": "437d45315c6385efe07d0667248e4e2af1df1f11"
+    },
+    {
+      "pr": 787,
+      "head": "f3c53a73d82a4e4f010985b0dbd15c48045811f7",
+      "path": "analysis/research-index/wave-02/README.md",
+      "file": "sources/787/wave-02.md",
+      "blob": "d12947baf7729d7711b23ed2fcc0c6a66eb7a434"
+    },
+    {
+      "pr": 787,
+      "head": "f3c53a73d82a4e4f010985b0dbd15c48045811f7",
+      "path": "analysis/research-index/wave-03/README.md",
+      "file": "sources/787/wave-03.md",
+      "blob": "dbc555c0cd3a766e5ffa28df603ae5f1b491b802"
+    },
+    {
+      "pr": 787,
+      "head": "f3c53a73d82a4e4f010985b0dbd15c48045811f7",
+      "path": "analysis/research-index/wave-16/README.md",
+      "file": "sources/787/wave-16.md",
+      "blob": "9ad591b9cbcf3c7b681df7159c5e7d6809cb6513"
+    },
+    {
+      "pr": 787,
+      "head": "f3c53a73d82a4e4f010985b0dbd15c48045811f7",
+      "path": "analysis/research-index/wave-16/manifest.json",
+      "file": "sources/787/wave-16-manifest.json",
+      "blob": "c2cbaba90b22cba8892ce266b58c3bb6b51a0acc"
+    },
+    {
+      "pr": 959,
+      "head": "8f378ca9545926a55bbcba1ad2fdea298305fbab",
+      "path": "analysis/native-three-gaussian-orientation-certificate/README.md",
+      "blob": "3b837a6c00d9b4bb6576cab086a1ff8e086ac204",
+      "file": "sources/959/README.md"
+    },
+    {
+      "pr": 960,
+      "head": "583a332a5f0e39e26a4d29f241585af182edbaaa",
+      "path": "analysis/pell-plus10-determinant31-local-genus/README.md",
+      "blob": "e8eb40875af810272a7a5c1629940ac2a6cca529",
+      "file": "sources/960/README.md"
+    },
+    {
+      "pr": 958,
+      "head": "71d98da9789cc42eb430faea99d7606e2880badc",
+      "path": "analysis/native-typeii-distinct-vaughan-sparse-occupancy/README.md",
+      "blob": "fd0f321cadbb34446110143892fefa8ec8dad1ab",
+      "file": "sources/958/README.md"
+    },
+    {
+      "pr": 961,
+      "head": "06254d7020c16d30ec3877a46618d685c8e06f4b",
+      "path": "analysis/native-typeii-shoulder-composite-switch/README.md",
+      "blob": "0e6a46ba5574e92d9c6125689de9d782a7358a8d",
+      "file": "sources/961/README.md"
+    },
+    {
+      "pr": 944,
+      "head": "d669ab5a11e316de76fec5dac84d72a8d1370936",
+      "path": "analysis/pell250-plus10-determinant31/README.md",
+      "blob": "aeb37cdd65966d25c461fb38580d9a464cbd6a16",
+      "file": "sources/944/README.md"
+    },
+    {
+      "pr": 946,
+      "head": "a00e15153d5f370481bbe458adb46bebf46f59b8",
+      "path": "analysis/native-marked-bottom-height-strip/README.md",
+      "blob": "efdc7d79044b4616a29da0e6ea9f7df3ccac59fc",
+      "file": "sources/946/README.md"
+    },
+    {
+      "pr": 768,
+      "head": "6ba2498138db49cef716b33bf6accd800d060edc",
+      "path": "analysis/r12-marked-two-early-norms-ordinary-height/README.md",
+      "blob": "f3587731b9bf20e3e7e32b17a82922f6547a8c06",
+      "file": "sources/768/README.md"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+      "file": "sources/367/README.md"
+    },
+    {
+      "pr": 945,
+      "head": "7e1b6c6671bb8361b97166e7c7d3534fea8fa44f",
+      "path": "analysis/native-typeii-smoothed-high-det-far-roots/README.md",
+      "blob": "9c71d291d859c072af52960701306993cc13a966",
+      "file": "sources/945/README.md"
+    },
+    {
+      "pr": 948,
+      "head": "7aedba838a2c249d0624044b7012c4ae0b1306ae",
+      "path": "analysis/native-typeii-high-det-common-root-count/README.md",
+      "blob": "5a61153f7c1bc686977076e00e98719c4644a9cb",
+      "file": "sources/948/README.md"
+    },
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/README.md",
+      "blob": "b81a73883b5e858e1da5987cd62f9fb2a3d1fc76",
+      "file": "sources/213/README.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": 959,
+      "target": 962,
+      "role": "Proof: marked square-pair lists and character test"
+    },
+    {
+      "source": 960,
+      "target": 963,
+      "role": "Proof: local branch criterion"
+    },
+    {
+      "source": 944,
+      "target": 963,
+      "role": "Proof: determinant-31 trace and norm identity"
+    },
+    {
+      "source": 213,
+      "target": 963,
+      "role": "Replay: protected progression and negative gates"
+    },
+    {
+      "source": 958,
+      "target": 964,
+      "role": "Proof: distinct Vaughan-prime shoulder"
+    },
+    {
+      "source": 961,
+      "target": 964,
+      "role": "Proof/control: composite divisor switch"
+    },
+    {
+      "source": 945,
+      "target": 964,
+      "role": "Proof: interior exponent box"
+    },
+    {
+      "source": 948,
+      "target": 964,
+      "role": "Proof: original root counting and zero-value budget"
+    },
+    {
+      "source": 946,
+      "target": 965,
+      "role": "Proof/control: original bottom endpoint and inert valuation"
+    },
+    {
+      "source": 768,
+      "target": 965,
+      "role": "Comparison: two early norms under a different construction"
+    },
+    {
+      "source": 964,
+      "target": 966,
+      "role": "Proof: exact conductor decomposition and small-g cutoff"
+    },
+    {
+      "source": 945,
+      "target": 966,
+      "role": "Proof: original interior exponent box"
+    }
+  ],
+  "edge_scope": "Mathematical, replay, and comparison links. Git ancestry is not inferred."
+}

@@ -1,0 +1,66 @@
+{
+  "962": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/962/verify.py"
+    ],
+    "wall_seconds": 0.025914,
+    "exit_code": 0,
+    "stdout_file": "receipts/962.stdout",
+    "stdout_sha256": "756b556d69bca7d5f35e98913058db8c13308bcd91cd6d1bf19d4ece61d1da04",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "963": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/963/verify.py"
+    ],
+    "wall_seconds": 0.023091,
+    "exit_code": 0,
+    "stdout_file": "receipts/963.stdout",
+    "stdout_sha256": "b9b29f5ae80a4df0507f63cfba80b31d367704713fc444a1cb9da0133641d15b",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "964": {
+    "argv": [
+      "node",
+      "sources/964/verify.js"
+    ],
+    "wall_seconds": 0.137273,
+    "exit_code": 0,
+    "stdout_file": "receipts/964.stdout",
+    "stdout_sha256": "9a566a69c74de7c456380101aeb81a38e78a6a53504fe2bc46629dfd7df194e2",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "965": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/965/replay.py"
+    ],
+    "wall_seconds": 0.013441,
+    "exit_code": 0,
+    "stdout_file": "receipts/965.stdout",
+    "stdout_sha256": "a20e612479160299216abac0cff5d570ab5067569628a0f5c3e85b958acf2e93",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "966": {
+    "argv": [
+      "node",
+      "sources/966/replay.mjs"
+    ],
+    "wall_seconds": 0.118043,
+    "exit_code": 0,
+    "stdout_file": "receipts/966.stdout",
+    "stdout_sha256": "77bc742beeb90610b9bd6a17abe2608c7ae9f7743711df8f024c2849dfaaf3bf",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

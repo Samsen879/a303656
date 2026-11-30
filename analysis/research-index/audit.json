@@ -3044,6 +3044,41 @@
         964,
         965
       ]
+    },
+    {
+      "wave": 17,
+      "manifest": "wave-17/manifest.json",
+      "source_map": "wave-17/source-map.json",
+      "verified": {
+        "962": {
+          "scope": "square-pair orientation excluded for actual marked endpoint family",
+          "early_norms": "open"
+        },
+        "963": {
+          "scope": "conditional orientation",
+          "protected_plus10": "unknown"
+        },
+        "965": {
+          "scope": "original h1 and H actual integer squares at height below (1+L/2)H, no ordinary height or h2"
+        },
+        "962-966": {
+          "fixed_git_blobs": 28,
+          "independent_controls": 5
+        },
+        "964/966": {
+          "scope": "nonzero q in actual interior branch; cutoffs .050/.160",
+          "true_signed_type_ii": "open"
+        },
+        "j9_p13": {
+          "scope": "snapshot only: additional 20 keys still unclassified in index"
+        }
+      },
+      "release_side_followups": [
+        967,
+        968,
+        969,
+        970
+      ]
     }
   ]
 }

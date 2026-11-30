@@ -1,0 +1,107 @@
+# A303656 Codex 审计索引
+
+[第十六轮：固定证据与复验范围](wave-16/README.md)。
+
+快照日期 2026-11-30（UTC）。研究仓库 `Samsen879/a303656` 的 `main` 固定在 `21ca85cc4eb2058ea165ceedabeb60425532a54d`。本轮 13 个优先 PR 在 GitHub 均为开放草稿。项目总体未解决，冻结的 `main` 报告旧上限之后的连续验证区间为 `[240000000001,241600000000]`，并记录两套独立 C++ 扫描。冻结历史的其他区间按清单解释，本轮未重扫。 [固定主线 README](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/README.md) · [有限计算清单](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/docs/FINITE_COMPUTATIONS.md)
+
+[发布时增补与后续 PR](FOLLOWUP.md) · [机器可读索引](audit.json) · [离线校验脚本](verify_index.py)
+
+**第二轮状态：** [完整复验回执](wave-02/README.md) 已补齐 #354/#356 的 4,788 个相位/目标对以及 #693 的 19,487,171 父点合并断言。沿用的冻结输入、拼接方法和仍未重建的生成器见回执。[第三轮](wave-03/README.md) 进一步重跑 #345 的七个阶段，仍未从头重建完整账本；它也固定了近期结论的适用范围。[第四轮](wave-04/README.md) 补入 index 12 固定 gauge 灭绝、index 14 的指定图、真实三标签高点族及 Boolean 证书边界。[第五轮](wave-05/README.md) 补入深区间唯一性、受保护 Pell 局部门、Boolean 加权去重，并链接 index 14 的最新原坐标计数。[第六轮](wave-06/README.md) 新增单图模 `11^18` 计数、Pell-250 移动覆盖及其极限、残余范数禁制和 Boolean 真正投影分量。[第七轮](wave-07/README.md) 补入负 Pell 迁移、四个二元形式的原范数判据及实际 Boolean 子带改进。[第八轮](wave-08/README.md) 补入固定图 `11^19` 的双支结果、普通高度两条未决候选、Pell 奇核机制和真实端点抵消。[第九轮](wave-09/README.md) 区分原 Boolean 截断的失败与充分区间、实际 Pell 余因子证书和共同相位障碍。[第十轮](wave-10/README.md) 加入原 `j=9` 覆盖账本、另一源图、Pell 阶数和真实素数对的分离。[第十一轮](wave-11/README.md) 独立复验 #894–#902 的 32 个固定 blob 与九项轻量控制，分清 Type I 与 Type II、深度二唯一性与存在性以及 Pell 余因子未决项。[第十二轮](wave-12/README.md) 核对 #903–#912 的 41 个固定 blob、十项轻量控制及 #911 独立全量回放回执。[第十三轮](wave-13/README.md) 核对 #913–#923 的 38 个固定 blob 和十一项独立轻量复验，区分已消去的 Type II 导子类、仍未决的真签名核和原生中心候选。[第十四轮](wave-14/README.md) 核对 #924–#938 的 55 个固定 blob 和十五项轻量控制，分开 200 图 p14、四图 p15 和另一支十一图 p17。[第十五轮](wave-15/README.md) 核对 #939–#951 的 53 个固定 blob 和十四项轻量控制，确认固定键 200 图 p15 结束，并独立复算另一厚键与十一薄键。下文保留首轮实跑记录。
+
+## 本轮定位的最佳结果
+
+- **真实整数例外率上限**为全窗 (224885250841757/10^{18})（224.885250841757 ppm），任一固定 mod 216 切片 (227577731963248/10^{18})（227.577731963248 ppm）。全窗和切片各按自己在 (X<n≤2X) 中的整数数作分母。逐切片最坏为 23、131，216 个切片都严格优于 #340。该结论是上极限。搜索检查覆盖了相关 ppm、加权证书、实际切片和端点链。 [#367 固定说明](https://github.com/Samsen879/a303656/blob/71d8af2349acfc9cd77a1e15d98aafa6a711441b/analysis/.r12_weighted_integration/README.md)
+- **有限共同 CRT 父类**覆盖 5,000,000 内 348,511 条物理行中的 348,499 条。#354 的 4,785 个角和 #356 的三个补角合计 4,788 个。12 个缺口为 37、41、47、59、83、103、107、139、367、439、499、523。全例共父同时保留联合 5/29 与原限定的有限翼。指定整数的指数高度与全局范数仍未定。 [#356 固定源](https://github.com/Samsen879/a303656/blob/20b4b6ceca75cec0750a76140e3c2dfe3e7bf745/analysis/r12_global_fixed68_fibre_discounts/README.md)
+- **H91 的同一受保护整数族**可同时给九个偏移 `{0,1,5,13,16,17,18,26,29}` 及全部 47 个负门，原目标为 Pell-250，本轮两套检查器均通过，`2t+73 ≡ 4259·4017 (mod 4259²)`。两条新 Pell-29 相位各给八项。第十项及 16 个正项全配置公开未决。 [#213 固定源](https://github.com/Samsen879/a303656/blob/2d08e48a3a2934c05ec7d4d463ecd9a494d95916/analysis/r10_pell_nine_h91/README.md) · [#766 固定源](https://github.com/Samsen879/a303656/blob/f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb/analysis/r12-pell29-eight-positive-genus-one-selection/README.md) · [#770 固定源](https://github.com/Samsen879/a303656/blob/bb5e809b506b05692852c142f88338d964804f4b/analysis/r12-pell29-third-offset-obstructions-and-second-phase/README.md)
+- **原 Boolean 有序对矩**仍保有 `ℋ/16 ≤ liminf B_X⁺ ≤ limsup B_X⁺ ≤ πℋ/32`。这里 `B_X⁺` 用模 216 切片 4 的真实整数均值，在同 mod 16 的有序对和外乘 `log(X)/M_X²`，`M_X=(log X)²/(log 3 log 5)`。活跃纤维大小相对切片为 1/2，原同支撑对族比例为 1/32。#767 的子单元上界改进与 #773 的端点退款适用各自范围。 [#553 固定源](https://github.com/Samsen879/a303656/blob/d0fe6d7d58254808cf6b1e792a6a8f70dfb93614/analysis/native-boolean-pair-sieve-pi-gap/README.md) · [#767 固定源](https://github.com/Samsen879/a303656/blob/923b5cc1d36d13f455233e2f0bdcf7439ab864d6/analysis/r12-colored-boolean-actual-window-label-average/README.md) · [#769 固定源](https://github.com/Samsen879/a303656/blob/92c2a50c4eb015331ab439a556666e93cc0238c9/analysis/r12-boolean-sieve-growing-precision-mean-saturation/README.md) · [#773 固定源](https://github.com/Samsen879/a303656/blob/b80801c9f122165053593eb5f2f473e73171d472/analysis/r12-native-sieve-signed-endpoint-refund/README.md)
+
+## 定理与有限结果
+
+“已证明”表示固定源中有该范围的证明论证。运行列记录本轮执行证书的范围。正文中的数学论证和运行状态各自追踪。
+
+| PR | 类别 | 原命题与精确结果 | 仍开放 |
+|---|---|---|---|
+| [#356 固定源](https://github.com/Samsen879/a303656/blob/20b4b6ceca75cec0750a76140e3c2dfe3e7bf745/analysis/r12_global_fixed68_fibre_discounts/README.md) | 有限计算 | 固定 S67 加 223，36×133=4,788 原生相位/目标对。每案存在同一个 CRT 父类，保留联合 5/29 符号与有条件有限翼。 348499/348511（5,000,000 内物理行），缺 37,41,47,59,83,103,107,139,367,439,499,523。 | 统一指定 n 的指数高度、全部惯性素数与整数范数尚未取得。 |
+| [#367 固定源](https://github.com/Samsen879/a303656/blob/71d8af2349acfc9cd77a1e15d98aafa6a711441b/analysis/.r12_weighted_integration/README.md) | 已证明 | 真实整数例外比例的上极限。全局分母是 X<n≤2X 的整数数。逐切片分母是该固定 mod 216 切片在同一窗口的整数数。 224885250841757/10^18 全局。227577731963248/10^18 任一固定切片，最坏切片 23、131。 | 无显式有限 X 阈值，点态与零密度仍开放。 |
+| [#693 固定源](https://github.com/Samsen879/a303656/blob/f563e903d1c083157a5ff3f94d906ce220a12cdf/analysis/r12-index76-complete-19487171-parent-audit/proof.md) | 有限计算 | 固定原四标签 (1740,1722,1688,1362)，twist 1、x0=1 的零起算 index 76 模 11 种子。 全部 11^7=19487171 个 mod 121 父点分配首次灭绝层。11 个在 11^10 仍有根，11^11 首次全部灭绝。 | 其他种子与整数 Gram 未定。合并器对 #345 使用固定账本，账本生成器另运行。 |
+| [#765 固定源](https://github.com/Samsen879/a303656/blob/969d79bab53340ed6aaf46f2904207ccda1ddc07/analysis/r12-marked-original-integer-triple-diagonal-construction/README.md) | 已证明 | 共享 Gaussian 对角图构造同目标的三个原始整数平方和和无限四次族，保留六处标记。 因子 1591。首点 H<n₀<10^84·9^C<H²，H=3^C+5^C。 | 普通高度三重目标开放。 |
+| [#766 固定源](https://github.com/Samsen879/a303656/blob/f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb/analysis/r12-pell29-eight-positive-genus-one-selection/README.md) | 已证明 | 受保护的第一 Pell-29 实际指数类，同一目标用亏格一选参同时给 +9,+16。 八项 {0,5,9,16,17,18,26,29}，47 负门，2t+73≡17108403 (mod 4259²)。 | 原 Pell-250 九正族的第十项开放。 |
+| [#767 固定源](https://github.com/Samsen879/a303656/blob/923b5cc1d36d13f455233e2f0bdcf7439ab864d6/analysis/r12-colored-boolean-actual-window-label-average/README.md) | 已证明 | B=4,220，固定 a≡B (mod 432) 的 mod 432·343 子单元。重复标签计重。对 log(X)·E(T²)/|Λ|² 取 limsup。 相对相同架构只读单根的筛，上界常数至少降 (2/a★)·234/527725。两个子单元联合 11/31 一阶事件 436/76725。 | 该两子单元与 #553 原归一化各自适用。 |
+| [#768 固定源](https://github.com/Samsen879/a303656/blob/6ba2498138db49cef716b33bf6accd800d060edc/analysis/r12-marked-two-early-norms-ordinary-height/README.md) | 已证明 | 本原移动方向给同目标两个早标签实际范数，保留六处标记。 H<n<2H，且 n−H<10^28·5^(C/2)·3^(C/4)。第三余量有确切两平方条件和一组奇 23 赋值否决。 | 通过 23 的局部正控尚未给第三范数。 |
+| [#769 固定源](https://github.com/Samsen879/a303656/blob/92c2a50c4eb015331ab439a556666e93cc0238c9/analysis/r12-boolean-sieve-growing-precision-mean-saturation/README.md) | 已证明 | 原 #553 切片 4 mod 216、每对一个 mod 432 活跃纤维、同支持的完整奇赋值局部均值饱和。 同一主常数 πℋ/32。真实端点误差 O(X/log⁸X)，每对原生计数。 | 同支持更小的真实首项需要额外有符号端点估计。 |
+| [#770 固定源](https://github.com/Samsen879/a303656/blob/bb5e809b506b05692852c142f88338d964804f4b/analysis/r12-pell29-third-offset-obstructions-and-second-phase/README.md) | 已证明 | 旧 Pell-29 相位整类排除 +13。新实指数类去掉 23、43、59 三个阻断，仍保八正、47 负门、原 e=73。 +4、+13 同目标正控 t=444365752646088000，属于筛外，t+36 为范数且 e=73 余数错误。 | 新类 +13 及 +4 仍待判定。 |
+| [#771 固定源](https://github.com/Samsen879/a303656/blob/b5297aa0d37c536c679196bbed794c2ffc8abc77/analysis/r12-native-index12-thin-fourteenth-lifts/README.md) | 有限计算 | index 12 模 121 三个 thin 父球 α=(8,5+2j,j,0)，j=0,1,6，原 33 行。 每球 4·11^29 个 mod 11^14 根，合计 19035711566057898892973240458692。 | 其余 11 个父球另审。#779 另报这三个父球在 11^15 灭绝。 |
+| [#772 固定源](https://github.com/Samsen879/a303656/blob/6eea0e8bcfcd3b7d58ae5cabb1b32c7721d5520d/analysis/r12-pell-direct-fourth-positive-rank-zero-obstruction/README.md) | 已证明 | 原直接 norm-one 有理参数族，统一 +9,+16 与统一 +4 或 +13 互斥。 两个 2-同源下降均 rank 0。新受保护 Pell-29 类 +1、+20 分别由 31、47 精确赋值 1 排除。 | 隔离整数与移动参数仍开放。+4、+13 未定。 |
+| [#773 固定源](https://github.com/Samsen879/a303656/blob/b80801c9f122165053593eb5f2f473e73171d472/analysis/r12-native-sieve-signed-endpoint-refund/README.md) | 已证明 | 原 #553 有序对固定 7、11 单素数支持，真实端点周期 5929。归一化端点为 (U−U_CRT)/M_X²→ℰ(r)/32。 r=1 的 ℰ∈(−0.0985512,−0.0985510)。r=2 的 ℰ∈(0.0203722,0.0203724)。X=2561760 的有限上界 1249478→1249459。 | 端点收益阶 O(log X/X)，全硬截止未投影余项仍开放。 |
+| [#774 固定源](https://github.com/Samsen879/a303656/blob/cc422d7177ff28206aba16b8946c4e8ad3fbbfa3/analysis/r12-marked-primitive-triple-factor-window/README.md) | 已证明 | 另一条本原方向的完整整数三重目标和无限族。固定 k,s 下因子乘积、奇偶、原同余和因子和窗口给精确充要条件。 因子 45086，s=491678100994，H<n<10^30·3^(2(K+U))。该固定 s 无 n≤2H。 | 普通高度三重目标需可增长方向满足短窗与六处同余。 |
+
+### 带条件与未解决
+
+- 固定主线 P-007 仍以完整幸存者下尾 HC-LT 为条件。该条件与已有 HC-A 合用可推出例外集合 (o(X))。具体固定 `CRW(Q,E)` 一旦成立，可把反例检索约到明确有限区间，目前缺这样的参数。 [固定主线定理索引](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/docs/THEOREM_INDEX.md)
+- #768 的第三范数条件与 #774 的因子和短窗是各自图内的精确归约，普通高度的三重目标仍需原坐标见证。固定有限 CRT 面板、有限原坐标 census 与例外率上界各有独立量词，A303656 的普遍表示仍开放。 [#768 固定源](https://github.com/Samsen879/a303656/blob/6ba2498138db49cef716b33bf6accd800d060edc/analysis/r12-marked-two-early-norms-ordinary-height/README.md) · [#774 固定源](https://github.com/Samsen879/a303656/blob/cc422d7177ff28206aba16b8946c4e8ad3fbbfa3/analysis/r12-marked-primitive-triple-factor-window/README.md)
+
+## 依赖图
+
+箭头从结论指向前驱。下列缩略图按边的含义阅读，完整列表、前驱固定 head 与文件路径在 `audit.json`。
+
+- **证明依赖**　#367 → #340、#357、#360、#208、#212。#356 → #354。#693 → #205。#767 → #764。#769 → #553。#770 → #766。#772 → #770。#773 → #553。
+- **代码或数据输入**　#356 → #354 → #341 → #338 → #331/#335。#693 → #217、#345 及 #236/#666/#672/#674/#678/#683/#686。#771 → #756/#749/#205。#749 → #701/#708/#713/#717/#723/#730。
+- **比较参考**　#765 → #736/#739。#766 → #763/#213。#768 → #765。#773 → #769。#774 → #765/#768。
+- **Git ancestry**　本地从 Git 读取 13 个优先 head 的直接父提交。#367 的父提交是自身上一版 `023c803284770e28f281d084ce2b0f4283893f17`，后者直接以快照 main 为父。其余 12 个优先 head 直接以快照 main 为父。所列优先 PR head 相互之间无祖先关系。
+
+## 本轮检查与复跑
+
+### #367　全证书完成
+
+在固定提交下载的 `replay.py` 上运行 `OPENBLAS_NUM_THREADS=1 python3 -u -B replay.py`，Python 3.12 和 NumPy 2.3.5，退出 0，墙钟 105.373 秒。源码 SHA-256 为 `ed24fce486e16634b514d7aae09830b81285b24501cab1c828f1a62e987948e1`。输入、组包与分数表三个摘要与原回执一致。右侧 24,211 目标组为 7,552 类，每切片核对 3,220,063 个实际种子地址，按原左目标及 tie 顺序读胜者。五行块同用一次去除五因子的 (K_5)，两个合法条件方差上界可逐种子取小。两种方差界及真实整数转移来源在依赖图中。
+
+| 四个证书值 | 全局分子 / 10¹⁸ | 最坏切片分子 / 10¹⁸ |
+|---|---:|---:|
+| #340 对照 | 224919250630854 | 227614963118998 |
+| 逐种子更紧证书的算术下界 | 224885250841748 | 227577731963238 |
+| 逐种子更紧证书的算术上界 | 224885250841757 | 227577731963248 |
+| 纯加权证书 | 224885250845665 | 227577731966424 |
+
+算术下界界定证书表达式的舍入误差。切片 11 的四个分子依次为 227614317793201、227577648503172、227577648503181、227577648506347。最大网格区间宽度为分子 9。三摘要及原生种子围栏见 `audit.json`。 [固定程序](https://github.com/Samsen879/a303656/blob/71d8af2349acfc9cd77a1e15d98aafa6a711441b/analysis/.r12_weighted_integration/replay.py) · [固定回执](https://github.com/Samsen879/a303656/blob/71d8af2349acfc9cd77a1e15d98aafa6a711441b/analysis/.r12_weighted_integration/root.log)
+
+### #356　最后三案完成
+
+在隔离目录以固定 #356 的两个脚本和 #354 的三个脚本覆盖本地源栈，执行 `python3 -u -B verify75.py`。退出 0，墙钟 71.672 秒。#302 至 #354 已定位的 19 个 Python 文件逐一匹配 Git blob。#354 首次执行需要可写临时目录，设置隔离 `TMPDIR` 后再次执行 105.014 秒，退出 124，未重跑完 4,785 个角。更早继承的本地台账和预构建工具仍应从固定来源重建。
+
+| 相位 (1,0)，n mod 133 | guard 比较数 | 最小正裕度（单位 10⁻¹²） |
+|---:|---:|---:|
+| 34 | 51019 | 758629527 |
+| 109 | 51019 | 186136245 |
+| 130 | 51019 | 159624310 |
+
+从全部 (11·151) 对锚目标按账项等价归成 313 profiles，再逐个读 163 个第三目标。合法域避开 (x≡4 (mod 9))。全块活跃 21/25，而实际 sign stripe 最大 24/25。该 joint sign 可在目标 3 mod 25 与 4 mod (29^2) 达到全部 87 个反向 hits。行 71 的精确 cap 为 4/175。目标 130 在锚 (10,0) 的六个反例状态 `{13,42,48,70,148,154}` 经 131、491 两读数的同矩形 cap (152/21125)、(587/300125) 全部通过。补角脚本的 `4788/4788` 末行继承 #354 的 4,785。前驱的 `cert74.py zero` 单独运行 74.680 秒、退出 0，覆盖相位 (1,0) 的 130 案，恰好缺三案 34、109、130。接上本轮 `verify75.py` 后，相位 (1,0) 的 133 个目标对全部经本轮审过。其余 35 相位仍引用 #354 原回执。 [#354 固定源](https://github.com/Samsen879/a303656/blob/519b3caee89cce43eab4feebffeccdcc75f5bcd3/analysis/r12_fixed68_native_hypergraph_statewise/README.md) · [#356 固定源](https://github.com/Samsen879/a303656/blob/20b4b6ceca75cec0750a76140e3c2dfe3e7bf745/analysis/r12_global_fixed68_fibre_discounts/README.md)
+
+### #693　冻结种子与总覆盖
+
+本轮用 #217 冻结原方程与目录重构模 121 原坐标秩 25 的七维图，复验二次平移商和精确相容式 ((3,-2,5,1,2,8,9)·t=9 (mod 11))。实际复算第一层 19,487,171 父点中 1,771,561 个通过 mod (11^3)，其余 17,715,610 个在该层首次失败。逐键重建 #345 的 121 条父坐标并校验摘要，确认冻结账本内 11 个深度 11 键全部来自 (q=4)。此外从 #334 固定源码实际运行 `PYTHONPATH=$PWD/base python3 -u -B q4/q4_eleventh.py base/frozen`，退出 0，墙钟 107.341 秒。11 个父球各有 `33722924217677097420734566840240858212 = 12·11^35` 个 mod `11^10` 原坐标根，mod `11^11` 均为零。56 节点原坐标对照及末层账本摘要均一致。 [#334 固定原证书](https://github.com/Samsen879/a303656/blob/0501271ca7850cfe242b17009257970d3ff1ec0e/analysis/r12_native_q4_eleventh/README.md)
+
+另编译运行 #205 的原生 C/Python 检查器，执行 `python3 -u -B replay.py frozen ./native.so 76`，退出 0，墙钟 24.353 秒。该独立路径实测有 3,761 个父点可达 mod 11⁴、1,332 个可达 mod 11⁵，后者在 mod 11⁵ 有 88,135,809,253,478,853,436,812 个原坐标根。第四层父表和第五层父键及计数表两个摘要通过原驱动断言。 [#205 固定复验入口](https://github.com/Samsen879/a303656/blob/532e78ebfe69eb8cc8380ba815dd1624a3e21106/analysis/r10_three_native_fifth_lift_censuses/README.md)
+
+固定合并器本轮以设限 `timeout 150s python3 -u -B audit.py base input-345 input-236 input-666 input-672 input-674 input-678 input-683 input-686` 执行，从本地隔离证据目录运行。文件名 `input-N` 对应 PR `#N` 的输入。全部初始源码和 ledger pins 通过，实际打印 `replayed 236` 和 `replayed 666`，在 #672 的 census 阶段退出 124。三条全覆盖摘要及逐键并集尚待本轮完整回放。#345 的生成器另有固定回执。合并器只读取其固定 121 键账本。原来源未给合并器完整墙钟，本轮已知 150 秒不足。#345 平面生成器补齐已核验的 #219/#223 模块后重试，打印了原坐标 `fail6` 控制，105.007 秒超时。先前冻结账本的 121 条坐标键已另行核对。 [#693 固定源](https://github.com/Samsen879/a303656/blob/f563e903d1c083157a5ff3f94d906ce220a12cdf/analysis/r12-index76-complete-19487171-parent-audit/proof.md) · [#345 固定源](https://github.com/Samsen879/a303656/blob/ec9f9f22838c46022cca6ce7fab209d5952a445a/analysis/r12_index76_literal_first_failure/README.md) · [#205 固定源](https://github.com/Samsen879/a303656/blob/532e78ebfe69eb8cc8380ba815dd1624a3e21106/analysis/r10_three_native_fifth_lift_censuses/README.md)
+
+| 首次无根模数 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 幂指数对应 mod 121 父点数 | 17715610 | 1767800 | 2429 | 1214 | 64 | 11 | 0 | 32 | 11 |
+
+表列是 (11^e) 的指数 (e)。晚层 1,332 键由 #345 平面 121、#236 单点、#666/#672 共 1,181、#674 的 19 点及 #678/#683/#686 的 10 点构成。#666 的 (j=0) 是 #236 的键，(j=8) 归 #345。原证书比较完整 32 坐标集合与 #205 第五层键，两侧差集为空。三摘要见 `audit.json`。
+
+### #765–774　原命题对照
+
+三个 Gaussian 构造共用原标签 \(H,h_1,h_2\)，其中 \(C=20186395111860173428050\)、\(U=696150\)、\(V=156026934144900\)。早标签的 \((j,\ell)\) 为 \((R-1,R),(R,R-1)\)，\(h=3^{C-Uj}+5^{C-V\ell}\)，\(R=(103·127·131·151+1)/2\)。归一化坐标 \((u,v)\) 唯一按该图映回 \(S(u+v,u-v)\)，\(S=6·103·127·131·151\)。物理标记为锚余量 128 mod 512、198 mod 243，加四个原模立方读数 \(0,127^2,0,0\)。#768 同时重查 #765 的固定因子族高度下界 \(n/H>3^{C/7}\)。
+
+
+在各固定 head 的 `verify.py` 上实际执行 #765、#766、#767、#768、#769、#770、#772、#773、#774，全部退出 0。#765 的程序核对模幂、因子、物理标记、小精度提升对照和高度不等式，巨整数由原文公式指定。#767、#769、#773 的脚本分别覆盖联合周期、赋值门与有符号端点的精确控制。#772 同时跑两套 2-同源下降及 torsion 和实际负门控制。#771 的 `verify_raw.py` 用 #749 六个源码和 #205 冻结目录完成全部四个 33 行正反控，其中两个属于本命题的薄父球，另外两个属于其他父球。主普查脚本是提交内的 `fourteenth.py`，原文命令里的 `p14.py` 是其保存名。完整普查用相同六个摘要、#205 的 `base205` 加 #756 的 `thirteenth.py` 执行，退出 0，墙钟 135.557 秒。重得 327 个不相容末块、36 个相容末块和总数 `19035711566057898892973240458692`，台账 SHA-256 为 `299690cf03c56b897666ab9873fdcdc6baa708efa9f59603df4f3645795be2b5`。
+
+## 后续检索与接续
+
+Git refs 检索到 #779。优先范围之后复查了 #775–779 的固定 README。#775 以亏格三的共享覆盖排除两个相位的 64 个固定方向。#778 给移动覆盖必要界 `ab > m/(10^16(log m)^3)`，并未给出新受保护正项。#776 和 #777 控制真实端点投影及低导子带。高导子余项仍开。#779 报三薄父球 mod (11^{15}) 灭绝，132 个末门均不相容。其余 11 父球仍需单列。本轮还实际重跑 #779 的三个原 33 行正反控，各得下一位否决 7、7、8，完整 132 块回放仍待执行。 [#775 固定源](https://github.com/Samsen879/a303656/blob/7da3db8ab0c6884bf21a199e8007678ee714ced8/analysis/r12-pell29-genus-three-shared-gaussian-cover/README.md) · [#776 固定源](https://github.com/Samsen879/a303656/blob/faf30fedcd067b5067b1c9b36df805d7a72514a9/analysis/r12-boolean-sieve-growing-crt-endpoint-projection/README.md) · [#777 固定源](https://github.com/Samsen879/a303656/blob/d6384256e6b98798a36fd98e3562ae15afe7ed85/analysis/r12-boolean-endpoint-exact-conductor-band/README.md) · [#778 固定源](https://github.com/Samsen879/a303656/blob/9e564c211a0c62f1593db70ebc1bb89fea931512/analysis/r12-pell29-variable-gaussian-gap-height-bound/README.md) · [#779 固定源](https://github.com/Samsen879/a303656/blob/bbaae6bf492f524cb6c687d3b21e324075b20e4e/analysis/r12-native-index12-thin-fifteenth-extinction/README.md)
+
+1. 补跑 #354 的其余 35 相位，保留 C++ 工具与冻结台账的 blob 清单。相位 (1,0) 的 133 个角已在本轮打通。
+2. 对 #693 按阶段记录 #672 census、#674、#678、#683、#686 与三个断言摘要。再独立重跑 #345 账本生成器，记录原 (q=4) 线上末 11 点的最后存活层及首次否决层。
+3. 在同一 `audit.json` 扩充 #779、其余 11 个父球和后续 PR。更新 head 后独立复验新的证书，旧结果保留原 SHA 和适用范围。判定纪录更新时先核对分母、匹配的标签或父球、以及量词。
+4. 提交草稿时可只用本目录三个交付文件。运行 `python3 -B verify_index.py` 做离线一致性检查。在本轮本地目录可加 `--evidence ../evidence --git ../graph` 校验固定 blob 与真实 Git ancestry。
