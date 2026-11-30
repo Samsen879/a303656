@@ -2577,5 +2577,24 @@
     "optional_light": "python3 -B verify_index.py --evidence ../evidence --replay-light",
     "tampered_record": "changed index-76 last failure from 11 to 12; rejected"
   },
-  "snapshot_scope": "Latest results located in this wave, measured against like-for-like quantities. Follow-up source pass through #779."
+  "snapshot_scope": "Latest results located in this wave, measured against like-for-like quantities. Follow-up source pass through #779.",
+  "replay_updates": [
+    {
+      "wave": 2,
+      "manifest": "wave-02/manifest.json",
+      "source_map": "wave-02/source-map.json",
+      "verified": {
+        "356": {
+          "covered_corner_pairs": 4788,
+          "coverage": "finite CRT parent cases"
+        },
+        "693": {
+          "parents": 19487171,
+          "merger_final_digests": 3,
+          "scope": "fixed native index 76 seed",
+          "reused": "#345 pinned plane ledger; early #672 calls use regenerated #205 ledger"
+        }
+      }
+    }
+  ]
 }
