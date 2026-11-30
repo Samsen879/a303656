@@ -1,0 +1,688 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline": {
+    "pr": 787,
+    "head": "b034081a7169409e835f49055ea50812bcd64b52",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "file": "sources/787/FOLLOWUP.md",
+    "blob": "5df90b9e913761460044c71600751dae3437eb5b"
+  },
+  "prs": {
+    "787": {
+      "number": 787,
+      "head": "b034081a7169409e835f49055ea50812bcd64b52",
+      "branch": "research/maintained-theorem-index",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+      "selected_files": []
+    },
+    "980": {
+      "number": 980,
+      "head": "68df6f88162b8b2e8c263afb7287a52dfda900a2",
+      "branch": "research/native-signed-crt-cross-address-energy",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Isolate the four-distinct CRT term in the signed second moment",
+      "selected_files": [
+        {
+          "path": "analysis/native-signed-crt-cross-address-energy/README.md",
+          "blob": "fe5e98a3e2a0472a032bb48468f7dad74f11bd6e"
+        },
+        {
+          "path": "analysis/native-signed-crt-cross-address-energy/replay-output.txt",
+          "blob": "aa345b0a26c60e1960e1159f9adfecfc92814f95"
+        },
+        {
+          "path": "analysis/native-signed-crt-cross-address-energy/replay.mjs",
+          "blob": "551693a09c36525e0ffe396390617d1eb30edc83"
+        }
+      ]
+    },
+    "981": {
+      "number": 981,
+      "head": "0ea2331c89613eee33be511531a6ca2ab04d5c79",
+      "branch": "research/native-coupled-gaussian-content-split",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Split Gaussian denominator contents before the coupled integer lift",
+      "selected_files": [
+        {
+          "path": "analysis/native-coupled-gaussian-content-split/README.md",
+          "blob": "202f439636d77d12ade410f912c624a353024319"
+        },
+        {
+          "path": "analysis/native-coupled-gaussian-content-split/replay-output.txt",
+          "blob": "78ef6e86ec7caab179544d74b03818acea7eeca5"
+        },
+        {
+          "path": "analysis/native-coupled-gaussian-content-split/replay.py",
+          "blob": "20c1a7019f1cb3c3104be637b2820fb41a83d139"
+        }
+      ]
+    },
+    "982": {
+      "number": 982,
+      "head": "a17db5e5e110c676e914521db20016ad9cbbe60b",
+      "branch": "research/literal-rank7-jacobi-seed-obstruction",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Rule out all square-ratio seeds for the original rank-seven cofactor",
+      "selected_files": [
+        {
+          "path": "analysis/literal-rank7-jacobi-seed-obstruction/README.md",
+          "blob": "bd4510cf170cf7aacc4898c3e7aaa9f37d93b37a"
+        },
+        {
+          "path": "analysis/literal-rank7-jacobi-seed-obstruction/replay-output.txt",
+          "blob": "6d5886138cac09ce4033c52f48a5254cecef7736"
+        },
+        {
+          "path": "analysis/literal-rank7-jacobi-seed-obstruction/replay.py",
+          "blob": "94c9bf008dfcc19b8d11e07b302c0dff16889c15"
+        }
+      ]
+    },
+    "983": {
+      "number": 983,
+      "head": "ddf8096c9a110a392e54fe88d7908f0b7e2b9ddf",
+      "branch": "research/native-split-only-direction-joint-mod23-veto",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Obstruct a split-only denominator family using both original early labels",
+      "selected_files": [
+        {
+          "path": "analysis/native-split-only-direction-joint-mod23-veto/README.md",
+          "blob": "f76abf0bf5d734b93c5b35eb84eeb3c2a506ef5a"
+        },
+        {
+          "path": "analysis/native-split-only-direction-joint-mod23-veto/replay-output.txt",
+          "blob": "e06fee3b46b18c0d7b92e2f2de5886bc3d13286c"
+        },
+        {
+          "path": "analysis/native-split-only-direction-joint-mod23-veto/replay.py",
+          "blob": "9bc6f7e1a6f4e7e3561ca78c6d02fe44a7c87239"
+        }
+      ]
+    },
+    "984": {
+      "number": 984,
+      "head": "2a0de93ee10f96edba890b136df05ac06b3758e3",
+      "branch": "research/literal-rank7-gram-rotation-factor-circularity",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Prove the equal-norm rotation factor split is circular for the literal rank seven",
+      "selected_files": [
+        {
+          "path": "analysis/literal-rank7-gram-rotation-factor-circularity/README.md",
+          "blob": "2ad48bdf00dad6e3d0cc20d0c2482955cb6e35db"
+        },
+        {
+          "path": "analysis/literal-rank7-gram-rotation-factor-circularity/replay-output.txt",
+          "blob": "46d50e8cb354ace731e347f5355f1bdf04a0873b"
+        },
+        {
+          "path": "analysis/literal-rank7-gram-rotation-factor-circularity/replay.py",
+          "blob": "35423d982e6d846422a643e54e126fb0fea23cab"
+        }
+      ]
+    },
+    "986": {
+      "number": 986,
+      "title": "Prove the full K9(0) count and explicit 121-block transport to K9(1)",
+      "head": "89f443459352529e1cb15593a65cbfe175cd57c0",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "branch": "research/native-k9-0-1-fourteenth-transport",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        {
+          "path": "analysis/native-k9-0-1-fourteenth-transport/README.md",
+          "blob": "869a53d37d1ce215cd0f6b3f31abe6637c35f50a"
+        },
+        {
+          "path": "analysis/native-k9-0-1-fourteenth-transport/k9_pair14.out",
+          "blob": "85a272f0e0a59c05fa25fbc04589d9311b5a5d30"
+        },
+        {
+          "path": "analysis/native-k9-0-1-fourteenth-transport/k9_pair14.py",
+          "blob": "19229b4fdc652ce5ccc147c3bcfe8ceb41d87efb"
+        },
+        {
+          "path": "analysis/native-k9-0-1-fourteenth-transport/raw_k9pair14.py",
+          "blob": "5e77acb530881f8150576a8ac57f2703f6f900cc"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "path": "analysis/native-signed-crt-cross-address-energy/README.md",
+      "blob": "fe5e98a3e2a0472a032bb48468f7dad74f11bd6e",
+      "pr": 980,
+      "head": "68df6f88162b8b2e8c263afb7287a52dfda900a2",
+      "file": "sources/980/README.md"
+    },
+    {
+      "path": "analysis/native-signed-crt-cross-address-energy/replay-output.txt",
+      "blob": "aa345b0a26c60e1960e1159f9adfecfc92814f95",
+      "pr": 980,
+      "head": "68df6f88162b8b2e8c263afb7287a52dfda900a2",
+      "file": "sources/980/replay-output.txt"
+    },
+    {
+      "path": "analysis/native-signed-crt-cross-address-energy/replay.mjs",
+      "blob": "551693a09c36525e0ffe396390617d1eb30edc83",
+      "pr": 980,
+      "head": "68df6f88162b8b2e8c263afb7287a52dfda900a2",
+      "file": "sources/980/replay.mjs"
+    },
+    {
+      "path": "analysis/native-coupled-gaussian-content-split/README.md",
+      "blob": "202f439636d77d12ade410f912c624a353024319",
+      "pr": 981,
+      "head": "0ea2331c89613eee33be511531a6ca2ab04d5c79",
+      "file": "sources/981/README.md"
+    },
+    {
+      "path": "analysis/native-coupled-gaussian-content-split/replay-output.txt",
+      "blob": "78ef6e86ec7caab179544d74b03818acea7eeca5",
+      "pr": 981,
+      "head": "0ea2331c89613eee33be511531a6ca2ab04d5c79",
+      "file": "sources/981/replay-output.txt"
+    },
+    {
+      "path": "analysis/native-coupled-gaussian-content-split/replay.py",
+      "blob": "20c1a7019f1cb3c3104be637b2820fb41a83d139",
+      "pr": 981,
+      "head": "0ea2331c89613eee33be511531a6ca2ab04d5c79",
+      "file": "sources/981/replay.py"
+    },
+    {
+      "path": "analysis/literal-rank7-jacobi-seed-obstruction/README.md",
+      "blob": "bd4510cf170cf7aacc4898c3e7aaa9f37d93b37a",
+      "pr": 982,
+      "head": "a17db5e5e110c676e914521db20016ad9cbbe60b",
+      "file": "sources/982/README.md"
+    },
+    {
+      "path": "analysis/literal-rank7-jacobi-seed-obstruction/replay-output.txt",
+      "blob": "6d5886138cac09ce4033c52f48a5254cecef7736",
+      "pr": 982,
+      "head": "a17db5e5e110c676e914521db20016ad9cbbe60b",
+      "file": "sources/982/replay-output.txt"
+    },
+    {
+      "path": "analysis/literal-rank7-jacobi-seed-obstruction/replay.py",
+      "blob": "94c9bf008dfcc19b8d11e07b302c0dff16889c15",
+      "pr": 982,
+      "head": "a17db5e5e110c676e914521db20016ad9cbbe60b",
+      "file": "sources/982/replay.py"
+    },
+    {
+      "path": "analysis/native-split-only-direction-joint-mod23-veto/README.md",
+      "blob": "f76abf0bf5d734b93c5b35eb84eeb3c2a506ef5a",
+      "pr": 983,
+      "head": "ddf8096c9a110a392e54fe88d7908f0b7e2b9ddf",
+      "file": "sources/983/README.md"
+    },
+    {
+      "path": "analysis/native-split-only-direction-joint-mod23-veto/replay-output.txt",
+      "blob": "e06fee3b46b18c0d7b92e2f2de5886bc3d13286c",
+      "pr": 983,
+      "head": "ddf8096c9a110a392e54fe88d7908f0b7e2b9ddf",
+      "file": "sources/983/replay-output.txt"
+    },
+    {
+      "path": "analysis/native-split-only-direction-joint-mod23-veto/replay.py",
+      "blob": "9bc6f7e1a6f4e7e3561ca78c6d02fe44a7c87239",
+      "pr": 983,
+      "head": "ddf8096c9a110a392e54fe88d7908f0b7e2b9ddf",
+      "file": "sources/983/replay.py"
+    },
+    {
+      "path": "analysis/literal-rank7-gram-rotation-factor-circularity/README.md",
+      "blob": "2ad48bdf00dad6e3d0cc20d0c2482955cb6e35db",
+      "pr": 984,
+      "head": "2a0de93ee10f96edba890b136df05ac06b3758e3",
+      "file": "sources/984/README.md"
+    },
+    {
+      "path": "analysis/literal-rank7-gram-rotation-factor-circularity/replay-output.txt",
+      "blob": "46d50e8cb354ace731e347f5355f1bdf04a0873b",
+      "pr": 984,
+      "head": "2a0de93ee10f96edba890b136df05ac06b3758e3",
+      "file": "sources/984/replay-output.txt"
+    },
+    {
+      "path": "analysis/literal-rank7-gram-rotation-factor-circularity/replay.py",
+      "blob": "35423d982e6d846422a643e54e126fb0fea23cab",
+      "pr": 984,
+      "head": "2a0de93ee10f96edba890b136df05ac06b3758e3",
+      "file": "sources/984/replay.py"
+    },
+    {
+      "pr": 986,
+      "head": "89f443459352529e1cb15593a65cbfe175cd57c0",
+      "path": "analysis/native-k9-0-1-fourteenth-transport/README.md",
+      "blob": "869a53d37d1ce215cd0f6b3f31abe6637c35f50a",
+      "file": "sources/986/README.md"
+    },
+    {
+      "pr": 986,
+      "head": "89f443459352529e1cb15593a65cbfe175cd57c0",
+      "path": "analysis/native-k9-0-1-fourteenth-transport/k9_pair14.out",
+      "blob": "85a272f0e0a59c05fa25fbc04589d9311b5a5d30",
+      "file": "sources/986/k9_pair14.out"
+    },
+    {
+      "pr": 986,
+      "head": "89f443459352529e1cb15593a65cbfe175cd57c0",
+      "path": "analysis/native-k9-0-1-fourteenth-transport/k9_pair14.py",
+      "blob": "19229b4fdc652ce5ccc147c3bcfe8ceb41d87efb",
+      "file": "sources/986/k9_pair14.py"
+    },
+    {
+      "pr": 986,
+      "head": "89f443459352529e1cb15593a65cbfe175cd57c0",
+      "path": "analysis/native-k9-0-1-fourteenth-transport/raw_k9pair14.py",
+      "blob": "5e77acb530881f8150576a8ac57f2703f6f900cc",
+      "file": "sources/986/raw_k9pair14.py"
+    }
+  ],
+  "upstream": [
+    {
+      "pr": 787,
+      "head": "b034081a7169409e835f49055ea50812bcd64b52",
+      "path": "analysis/research-index/FOLLOWUP.md",
+      "file": "sources/787/FOLLOWUP.md",
+      "blob": "5df90b9e913761460044c71600751dae3437eb5b"
+    },
+    {
+      "pr": 787,
+      "head": "b034081a7169409e835f49055ea50812bcd64b52",
+      "path": "analysis/research-index/README.md",
+      "file": "sources/787/initial-index.md",
+      "blob": "3cc65e4910637aa81918bf5473f2128f0501e0f6"
+    },
+    {
+      "pr": 787,
+      "head": "b034081a7169409e835f49055ea50812bcd64b52",
+      "path": "analysis/research-index/wave-02/README.md",
+      "file": "sources/787/wave-02.md",
+      "blob": "d12947baf7729d7711b23ed2fcc0c6a66eb7a434"
+    },
+    {
+      "pr": 787,
+      "head": "b034081a7169409e835f49055ea50812bcd64b52",
+      "path": "analysis/research-index/wave-03/README.md",
+      "file": "sources/787/wave-03.md",
+      "blob": "dbc555c0cd3a766e5ffa28df603ae5f1b491b802"
+    },
+    {
+      "pr": 787,
+      "head": "b034081a7169409e835f49055ea50812bcd64b52",
+      "path": "analysis/research-index/wave-19/README.md",
+      "file": "sources/787/wave-19.md",
+      "blob": "edee3fcd75b7e91fba278b8b09190314962e7536"
+    },
+    {
+      "pr": 345,
+      "head": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+      "path": "analysis/r12_index76_literal_first_failure/README.md",
+      "blob": "d3d70ca47dc0702495cc415eaef3a8db8dc44e9e",
+      "file": "sources/345/README.md"
+    },
+    {
+      "pr": 345,
+      "head": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+      "path": "analysis/r12_index76_literal_first_failure/parent_ledger.txt",
+      "blob": "52fcfbed273e6c644e9a56e38ca04c03d4725c99",
+      "file": "sources/345/parent_ledger.txt"
+    },
+    {
+      "pr": 345,
+      "head": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+      "path": "analysis/r12_index76_literal_first_failure/plane_certificate.py",
+      "blob": "3550fec839034d88103aa7e2f75f036d67e552a4",
+      "file": "sources/345/plane_certificate.py"
+    },
+    {
+      "pr": 356,
+      "head": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+      "path": "analysis/r12_global_fixed68_fibre_discounts/README.md",
+      "blob": "3c08f8abb03c404e9f9b492847465843cb5289d8",
+      "file": "sources/356/README.md"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+      "file": "sources/367/README.md"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/root.log",
+      "blob": "5456891355f59191c022a0e25de947308d2ce983",
+      "file": "sources/367/root.log"
+    },
+    {
+      "pr": 693,
+      "head": "f563e903d1c083157a5ff3f94d906ce220a12cdf",
+      "path": "analysis/r12-index76-complete-19487171-parent-audit/audit.py",
+      "blob": "8c434e7b188358e981a81a14bfb50026aaaf22d8",
+      "file": "sources/693/audit.py"
+    },
+    {
+      "pr": 693,
+      "head": "f563e903d1c083157a5ff3f94d906ce220a12cdf",
+      "path": "analysis/r12-index76-complete-19487171-parent-audit/proof.md",
+      "blob": "c865953ab2eb1c2b4d9f98cc16647fd79c722145",
+      "file": "sources/693/proof.md"
+    },
+    {
+      "pr": 969,
+      "head": "0c806e49fafca8d5df77a1d50d8acce3a920390b",
+      "path": "analysis/native-j9-k91-p14-complete/README.md",
+      "blob": "51b716aeb8ff791a6ed3307d6fbbf218f122f4b4",
+      "file": "sources/969/README.md"
+    },
+    {
+      "pr": 972,
+      "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "path": "analysis/native-j9-p13-complete-key-partition/README.md",
+      "blob": "2be1cafdb7521fca878b406a6e2673097757b13c",
+      "file": "sources/972/README.md"
+    },
+    {
+      "pr": 972,
+      "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "path": "analysis/native-j9-p13-complete-key-partition/merge_j9_13.out",
+      "blob": "36ec6993f92cb23d196289e30e4dba6e6f160164",
+      "file": "sources/972/merge_j9_13.out"
+    },
+    {
+      "pr": 973,
+      "head": "99a95567646d3eadde658603a0116e905c9b8992",
+      "path": "analysis/near-conductor-same-h-mobius-cancellation/README.md",
+      "blob": "122135622efa1238471e3211de5bc53be22bfb0d",
+      "file": "sources/973/README.md"
+    },
+    {
+      "pr": 975,
+      "head": "ffbbae824e5cd525ee0967144e0a07efd6ab01d9",
+      "path": "analysis/native-four-address-equal-marginal-countercontrol/README.md",
+      "blob": "08a471eecbee40b7d3ad6c7ac3a81c387fcf6de2",
+      "file": "sources/975/README.md"
+    },
+    {
+      "pr": 977,
+      "head": "4224b8303d2dbaf1aee765276e52f16404990582",
+      "path": "analysis/native-coupled-gaussian-denominator-obstruction/README.md",
+      "blob": "82e36742760374a0d4735ba42e4c003f65a274b0",
+      "file": "sources/977/README.md"
+    },
+    {
+      "pr": 978,
+      "head": "754b7f60f1598629e7a08cfdafeaf963a24fb37e",
+      "path": "analysis/native-coupled-inert-depth/README.md",
+      "blob": "16cc8f5cfd875a341ddbeb93f3d2ca50be4328ea",
+      "file": "sources/978/README.md"
+    },
+    {
+      "pr": 208,
+      "head": "44bbb5b97bad5ff75649cb48895be9ed92d0f390",
+      "path": "analysis/r10_actual_gaussian_growing_profile/README.md",
+      "blob": "17fbb2a48d6519c7d12ebed5b759e6cdceb55915",
+      "file": "sources/208/README.md"
+    },
+    {
+      "pr": 212,
+      "head": "6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60",
+      "path": "analysis/r10_actual_sun_exception_density/README.md",
+      "blob": "fb33cf88510d34e332c9ef003e08c843a201f0c2",
+      "file": "sources/212/README.md"
+    },
+    {
+      "pr": 328,
+      "head": "cb3e8c8ad24e959ac97640fa5fc36b3d5ef0ae1a",
+      "path": "analysis/r12_native_q8_tenth/q8_ninth.py",
+      "blob": "23757b912d54d329ab5ad2f7f739bb98e6d48224",
+      "file": "sources/328/q8_ninth.py"
+    },
+    {
+      "pr": 328,
+      "head": "cb3e8c8ad24e959ac97640fa5fc36b3d5ef0ae1a",
+      "path": "analysis/r12_native_q8_tenth/q8_tenth.py",
+      "blob": "97d6dcdb3b1027297048dd1f983f60e64c2a7413",
+      "file": "sources/328/q8_tenth.py"
+    },
+    {
+      "pr": 340,
+      "head": "c4a05897e65ca419d8560a741aecc8001ee9c2b9",
+      "path": "analysis/r12_five_row_capacity_majorization/README.md",
+      "blob": "9303da464ed136023072d6c5975b5ecb4848bba3",
+      "file": "sources/340/README.md"
+    },
+    {
+      "pr": 357,
+      "head": "7614d43e483b732b31262726feb8f69b39131615",
+      "path": "analysis/r12_weighted_crt_separator_spectrum/README.md",
+      "blob": "d3525fce56c711e9c72ee6f989c4defa4838e0cd",
+      "file": "sources/357/README.md"
+    },
+    {
+      "pr": 360,
+      "head": "d7a1466210eaf43da33272d3789c25fe0c2e765d",
+      "path": "analysis/r12_lossless_selector_orbit_compression/README.md",
+      "blob": "0d7ddd8bd90832a09be67d3d3549142f85b58d8e",
+      "file": "sources/360/README.md"
+    },
+    {
+      "pr": 925,
+      "head": "f747a34bf056d813c023861f1b43628575bcb219",
+      "path": "analysis/rank7-c-squared-isotropy-certificate/README.md",
+      "blob": "eddf0912b419c3368bf7b42709553bcd18f27633",
+      "file": "sources/925/README.md"
+    },
+    {
+      "pr": 930,
+      "head": "746ebb31cba829512536a0d54f628c2c5ab7b894",
+      "path": "analysis/rank7-singular-congruence-seeds/README.md",
+      "blob": "d7fd2355a5f9009666842d17a8a8058947a10c4f",
+      "file": "sources/930/README.md"
+    },
+    {
+      "pr": 948,
+      "head": "7aedba838a2c249d0624044b7012c4ae0b1306ae",
+      "path": "analysis/native-typeii-high-det-common-root-count/README.md",
+      "blob": "5a61153f7c1bc686977076e00e98719c4644a9cb",
+      "file": "sources/948/README.md"
+    },
+    {
+      "pr": 958,
+      "head": "71d98da9789cc42eb430faea99d7606e2880badc",
+      "path": "analysis/native-typeii-distinct-vaughan-sparse-occupancy/README.md",
+      "blob": "fd0f321cadbb34446110143892fefa8ec8dad1ab",
+      "file": "sources/958/README.md"
+    },
+    {
+      "pr": 961,
+      "head": "06254d7020c16d30ec3877a46618d685c8e06f4b",
+      "path": "analysis/native-typeii-shoulder-composite-switch/README.md",
+      "blob": "0e6a46ba5574e92d9c6125689de9d782a7358a8d",
+      "file": "sources/961/README.md"
+    },
+    {
+      "pr": 205,
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/README.md",
+      "blob": "66bd56f9f66655761a962ea81f842a64740add74",
+      "file": "sources/205/README.md"
+    },
+    {
+      "pr": 756,
+      "head": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+      "path": "analysis/r12-native-index12-thirteenth-lifts/README.md",
+      "blob": "9896c8b7b5ce5242bd3d095ec65581df27ccbd61",
+      "file": "sources/756/README.md"
+    },
+    {
+      "pr": 771,
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+      "blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5",
+      "file": "sources/771/README.md"
+    },
+    {
+      "pr": 947,
+      "head": "5e27493ba6f30d36f8c69532f7e3593c2d635d22",
+      "path": "analysis/index14-j9-new-thick-eleven-thin-p13/README.md",
+      "blob": "3fb9b35fa23ea6fb957e7bac74bd07c5646c70ad",
+      "file": "sources/947/README.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": 948,
+      "target": 980,
+      "role": "Proof: actual lifted address and bounded prime support"
+    },
+    {
+      "source": 958,
+      "target": 980,
+      "role": "Proof: independent Vaughan-prime box"
+    },
+    {
+      "source": 961,
+      "target": 980,
+      "role": "Proof: exact native hard-window projection"
+    },
+    {
+      "source": 973,
+      "target": 980,
+      "role": "Proof: residual signed occupancy"
+    },
+    {
+      "source": 975,
+      "target": 980,
+      "role": "Scope: equal-marginal countercontrol"
+    },
+    {
+      "source": 977,
+      "target": 981,
+      "role": "Proof: original Gaussian division"
+    },
+    {
+      "source": 978,
+      "target": 981,
+      "role": "Proof/control: split denominator generalizes imposed v in mZ[i]; t=113"
+    },
+    {
+      "source": 925,
+      "target": 982,
+      "role": "Proof/replay: literal reduced Gram and C-squared certificate"
+    },
+    {
+      "source": 930,
+      "target": 982,
+      "role": "Proof: seed lift"
+    },
+    {
+      "source": 981,
+      "target": 983,
+      "role": "Proof: both content conditions"
+    },
+    {
+      "source": 978,
+      "target": 983,
+      "role": "Proof: marked and inert residue data"
+    },
+    {
+      "source": 925,
+      "target": 984,
+      "role": "Proof/replay: literal Gram"
+    },
+    {
+      "source": 982,
+      "target": 984,
+      "role": "Comparison: original C stays UNKNOWN"
+    },
+    {
+      "source": 328,
+      "target": 345,
+      "role": "Generation: q8_ninth and q8_tenth hooks, reference checkpoint"
+    },
+    {
+      "source": 345,
+      "target": 693,
+      "role": "Data input: frozen 121-row plane ledger; generator proof gap is separate"
+    },
+    {
+      "source": 340,
+      "target": 367,
+      "role": "Proof: joint-capacity upper bound on shared conditional variance"
+    },
+    {
+      "source": 357,
+      "target": 367,
+      "role": "Proof: weighted separator upper bound on same variance"
+    },
+    {
+      "source": 360,
+      "target": 367,
+      "role": "Exact computation: literal selector, tie order, winner histogram and seed mass"
+    },
+    {
+      "source": 208,
+      "target": 367,
+      "role": "Analytic transfer: fixed-slice growing profile"
+    },
+    {
+      "source": 212,
+      "target": 367,
+      "role": "Analytic transfer: fixed-slice exception estimate"
+    },
+    {
+      "source": 947,
+      "target": 986,
+      "role": "Coverage: frozen full p13 K9(0) census"
+    },
+    {
+      "source": 969,
+      "target": 986,
+      "role": "Coverage and comparison: original K9(1) p14"
+    },
+    {
+      "source": 205,
+      "target": 986,
+      "role": "Dense stack data"
+    },
+    {
+      "source": 756,
+      "target": 986,
+      "role": "Dense stack p13 source"
+    },
+    {
+      "source": 771,
+      "target": 986,
+      "role": "Dense stack arithmetic"
+    }
+  ],
+  "edge_scope": "Proof, data, replay and comparison dependencies; no Git ancestry inference."
+}

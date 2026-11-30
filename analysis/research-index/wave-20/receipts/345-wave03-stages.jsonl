@@ -1,0 +1,15 @@
+{"stage": "original-depth-5-and-6", "event": "start"}
+{"stage": "original-depth-5-and-6", "event": "pass", "wall_seconds": 101.263, "cpu_seconds": 29.636}
+{"stage": "bridge.py", "event": "start"}
+{"stage": "bridge.py", "event": "pass", "wall_seconds": 18.556, "cpu_seconds": 5.437}
+{"stage": "close_remaining.py", "event": "start"}
+{"stage": "close_remaining.py", "event": "pass", "wall_seconds": 100.573, "cpu_seconds": 28.736}
+{"stage": "slice_transition.py", "event": "start"}
+{"stage": "slice_transition.py", "event": "pass", "wall_seconds": 99.844, "cpu_seconds": 27.891}
+{"stage": "eighth_transition.py", "event": "start"}
+{"stage": "eighth_transition.py", "event": "pass", "wall_seconds": 67.713, "cpu_seconds": 29.74}
+{"stage": "native_transition.py", "event": "start"}
+{"stage": "native_transition.py", "event": "pass", "wall_seconds": 80.648, "cpu_seconds": 35.532}
+{"stage": "q4_tenth.py", "event": "start"}
+{"stage": "q4_tenth.py", "event": "pass", "wall_seconds": 130.085, "cpu_seconds": 57.214}
+{"stage": "q8_ninth.py", "event": "start"}

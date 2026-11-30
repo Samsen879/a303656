@@ -1,0 +1,73 @@
+{
+  "repository": "Samsen879/a303656",
+  "wave": 20,
+  "baseline_pr": 787,
+  "baseline_head": "b034081a7169409e835f49055ea50812bcd64b52",
+  "source_map": "source-map.json",
+  "light_runs": "receipts/light-runs.json",
+  "results": {
+    "980": {
+      "result": "Exact native second-moment CRT identity on the fixed hard subbox. Repeated reads save a power; background terms save a logarithm.",
+      "open": "Signed simultaneous same-address CRT occupancy with four distinct reading primes and all original pairing gates."
+    },
+    "981": {
+      "result": "Split Gaussian content yields the two gates ell=m/gcd(m,r^2+s^2) | D1/4 and gcd(r,s) | D2; one division and congruence decide a fixed nonzero u after gates.",
+      "true_smaller_control": {"labels":[206,2,14],"n":274,"m":39,"g":13,"ell":3},
+      "native_veto": {"t":113,"prime":41,"norm_numerator_mod_prime":40,"D1_mod_prime":8},
+      "open": "Original ordinary-height three integer norms."
+    },
+    "982": {
+      "result": "Literal rank-7 C-squared certificate requires reduced unit Jacobi sign minus one. A plus-one probe extracts a saturated block only if the gcd is nontrivial.",
+      "literal_probe_gcds": [1,1],
+      "positive_control_block": 409,
+      "negative_control": 161,
+      "open": "Jacobi sign is necessary only; original C remains UNKNOWN."
+    },
+    "983": {
+      "result": "Split-only denominator family passes old content and mark tests at real ordinary height; a mod-23 veto using both original differences excludes all integer endpoints in the stated ratio class.",
+      "mod23": {"D1":17,"D2":4,"ratio":14,"norm_coefficient":7},
+      "open": "Other directions and actual ordinary-height integer triples."
+    },
+    "984": {
+      "result": "For invertible common value and independent vectors, the two saturated factors already equal gcd(n,r) and its complement for reduced rotation parameter r/s; literal strict reduced form has no equal-norm integral unimodular basis.",
+      "controls": [[5,13],[7,23]],
+      "open": "Independent equal-value constructions, nonunit common values, and original norm status C UNKNOWN."
+    },
+    "986": {
+      "status": "Subsequent pinned draft; full chart/121-block replays recorded by publisher; local raw replay and algebraic map check.",
+      "key_tuple": [0,5,4,0,9],
+      "other_key_tuple": [1,4,0,8,9],
+      "p14_per_key": "231*11^38",
+      "paired_blocks": 121,
+      "p14_digests": ["178b3d988e00ddd9907a34583c480c74cfda7d0d74154951ee9a00ba139a4b2f","0ab8601c7102eeca1ebe60b355e3e662f3934e3d1fde40e8d8986bc4c79595a2"],
+      "open": "Other K9 keys, higher layers, or integer Gram points."
+    }
+  },
+  "priority_followup": {
+    "345": {
+      "timing_receipt": "receipts/345-wave03-stages.jsonl",
+      "timing_receipt_sha256": "e03307c2ddbf43f80e143d68eb71cadda2894332e09aaf9ccfab15084026b9d0",
+      "completed_stages": 7,
+      "first_incomplete_stage": "q8_ninth.py",
+      "canonical_parent_rows": 121,
+      "canonical_ledger_sha256": "c7781f5eb5490bcb0a13ef09c1618901cdba23d404c401e67a502cc7f9d41a3e",
+      "checkpoint_status": "Design only, proof seam inspected; no serialized live checkpoint and no heavy replay this wave.",
+      "checkpoint_plan": "priority-followup.md"
+    },
+    "367": {
+      "variance_inputs": [340,357],
+      "selector_compression_input": 360,
+      "integer_transfer_inputs": [208,212],
+      "upper_numerators": [224885250841757,227577731963248],
+      "denominator": 1000000000000000000,
+      "worst_slices": [23,131],
+      "status": "Exact dependency structure revision and frozen directed-rounding readback; no integration rerun."
+    }
+  },
+  "preserved": {
+    "356": {"physical_row_coverage":"348499/348511","audited_phase_target_pairs":"4788/4788","scope":"finite common CRT parent, joint 5/29 and conditional wings"},
+    "693": {"audit_parents":19487171,"first_complete_extinction":"11^11","scope":"fixed index76 seed; verified merger with pinned #345 input; independent generation of #345 unfinished"},
+    "765_774": "Original PR scopes, source anchors, replays and unresolved bounds in pinned initial index.",
+    "972": {"active_p12":121,"extinct_p13":99,"live_p13":22,"cover13_sha256":"03e111f969d8929efc107d22036e6ec6ce5e75f5c78425515363dc0920acda5f"}
+  }
+}

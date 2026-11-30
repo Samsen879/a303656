@@ -3150,6 +3150,44 @@
         982,
         983
       ]
+    },
+    {
+      "wave": 20,
+      "manifest": "wave-20/manifest.json",
+      "source_map": "wave-20/source-map.json",
+      "verified": {
+        "345": {
+          "scope": "plans safe fork checkpoint and merge; no runnable snapshot yet"
+        },
+        "367": {
+          "scope": "conditional variance, selector and true actual transfer pins, optimum unchanged"
+        },
+        "980": {
+          "scope": "four read CRT expansion and bounded repeat/background; actual distinct signed term open"
+        },
+        "986": {
+          "scope": "full K9(0) p14 and 121 block correspondence to K9(1)",
+          "roots_each": "231*11^38",
+          "raw_controls": 7
+        },
+        "980-984/986": {
+          "fixed_git_blobs": 55,
+          "independent_controls": 6
+        },
+        "981/983": {
+          "scope": "integer small control and bounded scope for two original direction obstructions"
+        },
+        "982/984": {
+          "literal_rank7": "unknown",
+          "scope": "Jacobi necessary, rotation split circular"
+        }
+      },
+      "release_side_followups": [
+        985,
+        987,
+        988,
+        989
+      ]
     }
   ]
 }

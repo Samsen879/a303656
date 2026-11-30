@@ -1,0 +1,84 @@
+{
+  "980": {
+    "argv": [
+      "node",
+      "sources/980/replay.mjs"
+    ],
+    "wall_seconds": 0.178592,
+    "exit_code": 0,
+    "stdout_file": "receipts/980.stdout",
+    "stdout_sha256": "df8ce48638f99f8ae2a7e8034c61075be6a97af831c88e7f899131181ea7a956",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "981": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/981/replay.py"
+    ],
+    "wall_seconds": 0.013859,
+    "exit_code": 0,
+    "stdout_file": "receipts/981.stdout",
+    "stdout_sha256": "095add7d1653a73f2de26de65410c2bed61809a5689060df6e898fdbc97ef711",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "982": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/982/replay.py"
+    ],
+    "wall_seconds": 0.015434,
+    "exit_code": 0,
+    "stdout_file": "receipts/982.stdout",
+    "stdout_sha256": "1604dcebc090945d784da3769121e58330040a68c44aa8c1d6ad1fc8723b298e",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "983": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/983/replay.py"
+    ],
+    "wall_seconds": 0.024051,
+    "exit_code": 0,
+    "stdout_file": "receipts/983.stdout",
+    "stdout_sha256": "b626adde06f5d3660055ec6d481adc0348cfaa7db6d901f0363fe8399acaf41e",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "984": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/984/replay.py"
+    ],
+    "wall_seconds": 0.014132,
+    "exit_code": 0,
+    "stdout_file": "receipts/984.stdout",
+    "stdout_sha256": "d583d5a70f38f01148479d344fd99bb8038c8d8945c212a447edc027c7d664a1",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "986": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/986/raw_k9pair14.py",
+      "sources/986/k9_pair14.out"
+    ],
+    "wall_seconds": 0.270528,
+    "exit_code": 0,
+    "stdout_file": "receipts/986.stdout",
+    "stdout_sha256": "02695ef3bfc5385c719944ed17c795dfdcb83baa9de35b938b977aeda94b7bf8",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
