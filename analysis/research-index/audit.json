@@ -4535,6 +4535,21 @@
           "kind": "exact recovery from a positive thin-band hit"
         }
       ]
+    },
+    {
+      "wave": 73,
+      "manifest": "wave-73/manifest.json",
+      "source_map": "wave-73/source-map.json",
+      "verified": [
+        "#1305: unconditional actual positive proportion in each seven-cell window; exact valuation-one pair sieve, shared order average, soft quadratic ratio e. No zero density or numerical proportion."
+      ],
+      "release_side_followups": [
+        {
+          "from": 1305,
+          "to": 1302,
+          "kind": "a different weight and real pair-sieve escape the concentration barrier"
+        }
+      ]
     }
   ]
 }

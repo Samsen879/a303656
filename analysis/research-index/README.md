@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Audit the actual two-family positive-proportion theorem and its bounded-second-moment soft weight.
+
 Independently audit concentration of the original two-family Maynard weight and exact Gaussian recovery in the literal cross-norm branch.
 
 Independently audit the fixed-even-slope true sparse family and the literal cross-norm height boundary.
