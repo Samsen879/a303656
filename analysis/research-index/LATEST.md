@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Independent balanced negative Pell root lattices and the near-optimal native trace cap.
+
 Independent sparse three-factor CRT contraction and complete negative-Pell seed compression audited.
 
 Independent native prime plus P3 and true finite CRT dependence audited.

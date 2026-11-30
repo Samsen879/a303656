@@ -5032,6 +5032,27 @@
           "kind": "compressed complete seed enumeration"
         }
       ]
+    },
+    {
+      "wave": 97,
+      "manifest": "wave-97/manifest.json",
+      "source_map": "wave-97/source-map.json",
+      "verified": [
+        "#1429: all ten large-δ seeds, 9 lattices, 1134 bins, exact mod5^22 negative, and complete independent same-window predecessor control.",
+        "#1433: exact trace cap, effective minus 38 and separately ineffective asymptotic conditional height improvement. No actual frozen witness."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1429",
+          "to": "#1424",
+          "kind": "balanced modular-root lattice completeness"
+        },
+        {
+          "from": "#1433",
+          "to": "#1430",
+          "kind": "conditional near-max height trace cap"
+        }
+      ]
     }
   ]
 }
