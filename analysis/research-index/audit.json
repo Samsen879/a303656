@@ -5683,6 +5683,28 @@
           "kind": "finite-cover-growth-via-exact-private-inert-blocks"
         }
       ]
+    },
+    {
+      "wave": 125,
+      "manifest": "wave-125/manifest.json",
+      "source_map": "wave-125/source-map.json",
+      "verified": [
+        1596,
+        1598,
+        1594
+      ],
+      "release_side_followups": [
+        {
+          "from": 1587,
+          "to": 1596,
+          "kind": "joint-split-fiber-extension"
+        },
+        {
+          "from": 1585,
+          "to": 1594,
+          "kind": "independent-coefficient-local-control"
+        }
+      ]
     }
   ]
 }
