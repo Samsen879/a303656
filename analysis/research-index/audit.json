@@ -2971,6 +2971,44 @@
         942,
         943
       ]
+    },
+    {
+      "wave": 15,
+      "manifest": "wave-15/manifest.json",
+      "source_map": "wave-15/source-map.json",
+      "verified": {
+        "937": {
+          "same_ancestor_p17_live_charts": 11
+        },
+        "947": {
+          "new_thick_p13_roots": "21*11^36",
+          "new_thin_p13_extinct_keys": 11,
+          "independent_full": "two exact stdout receipts"
+        },
+        "939-951": {
+          "fixed_git_blobs": 53,
+          "portable_light_controls": 14
+        },
+        "951/934/928": {
+          "fixed_key_other_p15_charts_all_extinct": 200,
+          "row29_additional_charts": 196,
+          "row29_vetoes": 23716
+        }
+      },
+      "release_side_followups": [
+        952,
+        953,
+        954,
+        955,
+        956
+      ],
+      "release_side_updates": {
+        "953": {
+          "additional_thin_keys_p13_extinct": 88,
+          "total_known_thin_p13_extinct": 99,
+          "other_active_keys_unclassified": 20
+        }
+      }
     }
   ]
 }

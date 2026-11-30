@@ -1,0 +1,37 @@
+{
+  "repository":"Samsen879/a303656",
+  "baseline_pr":787,
+  "baseline_head":"3f6d1e01481862a97f26138232ec7830e1c7ca96",
+  "source_map":"source-map.json",
+  "light_runs":"receipts/light-runs.json",
+  "independent_947_runs":"receipts/947-full-runs.json",
+  "results":{
+    "939":{"status":"supplied rounded slope: at most three exact height tests per physical CRT progression; native slopes not read"},
+    "940":{"status":"same-prime and far terms paid for the compatible centered f=11 envelope; signed near remainder open"},
+    "941":{"status":"fixed geometrically integral curve carrying a +10 identity has only finitely many integral Pell images; no new protected norm"},
+    "942":{"status":"power saving for 0<|k|<=X^.065 only in the specified near-neighbor f=11 kernel"},
+    "943":{"status":"finite Catalan lift, centering and cleared height comparison; bounded controls, no native evaluation"},
+    "944":{"status":"two determinant-31 classes recover isolated +10 witnesses; unprotected control, protected branch unresolved"},
+    "945":{"status":"smoothed k~X^.330 far roots paid; near-window roots and hard endpoints separate"},
+    "946":{"status":"no marked target for 0<n-H<16G(103*131*151)^2*32045; boundary open"},
+    "947":{"thick_key":[0,5,4,0,9],"thick_candidate_charts":1221,"thick_live_charts":11,"thick_roots":"21*11^36","thin_keys_extinct":11,"other_active_keys_outside_scope":108,"raw_controls":{"positive":1,"negative":3},"independent_full":"both local modes exited 0 and stdout matched fixed files"},
+    "948":{"status":"in-window lifted roots paid at X^-.003 in #945's smoothed band; near-window signed density remains"},
+    "949":{"status":"at most two indices for each aligned trace orbit; unprotected control and literal seed lower bound"},
+    "950":{"status":"formal marked residue classes 761/8261 covered by 11 and 751; shell 32045 still open"},
+    "951":{
+      "scope":{"index":14,"j":9,"twist":1,"x0":1,"labels":[1740,1722,1688,1362],"alpha":[1,47,9,0],"first_key":[8,10,3,0,5],"precision":15},
+      "charts_new":196,"new_veto_blocks":23716,"all_complement_charts":200,"new_chart_veto_digits":{"2":33,"6":44,"7":32,"8":44,"10":43},
+      "publisher_full_exit":0,"publisher_full_stdout_sha256":"02c5352dbb08680155a36d0b316f777f4f2ecb323b5d8b1672844d8c8b9ab5a3",
+      "new_count_sha256":"f662174b508b0a93f0860dd7617d5d3a5829563e7e032f3ff4052b55c561a318",
+      "new_coeff_and_count_sha256":"7e506810968c59e0bfb9b8937feb853b801a09ea170251bd29e0a113211afbae",
+      "local":"compact and raw verifiers plus partition-set comparison; no dense generation",
+      "other_family":"11 charts #937 live at p17, other keys are outside this count"
+    }
+  },
+  "preserved":{
+    "367":{"window_limsup":"224885250841757/10^18","fixed_mod216_slice_limsup":"227577731963248/10^18"},
+    "356":{"physical_row_coverage":"348499/348511","audited_phase_target_pairs":"4788/4788","scope":"finite common CRT parent, original joint 5/29 and finite wings"},
+    "693":{"audit_parents":19487171,"first_complete_extinction":"11^11","scope":"fixed index76 seed; #345 frozen ledger used, independent full regeneration unfinished"},
+    "765_774":"Original PR scopes and certificates retained in anchored initial index."
+  }
+}
