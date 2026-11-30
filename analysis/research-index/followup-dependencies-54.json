@@ -1,0 +1,24 @@
+{
+  "previous": "followup-dependencies-53.json",
+  "edges": [
+    {
+      "from": 1193,
+      "to": 1196,
+      "type": "comparison",
+      "scope": "removes final cutoff at local second moment"
+    },
+    {
+      "from": 1196,
+      "to": 1198,
+      "type": "mathematical_premise",
+      "scope": "conditional tail permits small-ball equivalence, not positivity itself"
+    },
+    {
+      "from": 938,
+      "to": 1192,
+      "type": "mathematical_premise",
+      "scope": "one-parameter translated-power norm obstruction on each effective lattice"
+    }
+  ],
+  "not_git_ancestry": true
+}

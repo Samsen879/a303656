@@ -4127,6 +4127,34 @@
         1197,
         1198
       ]
+    },
+    {
+      "wave": 54,
+      "manifest": "wave-54/manifest.json",
+      "source_map": "wave-54/source-map.json",
+      "verified": {
+        "1192": {
+          "scope": "fixed finite-dimensional K-rational formula, one quadratic unit and protected Pell +10 orbit",
+          "proof": "effective finite affine-lattice decomposition and #938 translated-power obstruction",
+          "isolated_target_decided": false
+        },
+        "1196": {
+          "scope": "shared seed-conditioned Haar only",
+          "squared_tail_absolute_constant": 42537150,
+          "squared_tail": "C*(1+log Y)^3/(s*sqrt Y)",
+          "no_final_cutoff_dependence": true,
+          "strict_positivity": false,
+          "actual_integer_transfer": false
+        }
+      },
+      "release_side_followups": [
+        1199,
+        1200,
+        1201,
+        1202,
+        1203,
+        1204
+      ]
     }
   ]
 }

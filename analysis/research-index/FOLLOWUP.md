@@ -1,5 +1,7 @@
 # 发布时增补
 
+- [Wave 54](wave-54/README.md)：两项新工具完成独立复验。[#1196](https://github.com/Samsen879/a303656/pull/1196) 的统一 Haar L² 平方尾界可以取常数 42,537,150；共享指数保留，尚无严格正性或整数转移。[#1192](https://github.com/Samsen879/a303656/pull/1192) 将任意固定同单位稀疏有理公式降到有限仿射格，再由 #938 排除变动输出方向；孤立 +10 整数解仍未判定。专线最新实际整数渐近界保持 #1185。
+
 - [Wave 53](wave-53/README.md)：[#1189](https://github.com/Samsen879/a303656/pull/1189) 全 11 个互斥 K5 键合计 231·11³⁸ 个模 11¹⁵ 根。专线独立重建 633 条祖先、修复两种旧指纹、重跑 5 张 p15 图；其余 628 张与九摘要沿用发布端独立全量回执。[#1187](https://github.com/Samsen879/a303656/pull/1187) 另独立全重复验一张 p16 图的 21 块和五次进位反控。最新实际整数例外率渐近上界 [#1185](https://github.com/Samsen879/a303656/pull/1185) 已全量专线复验：224.883775765992 / 227.576280560369 ppm，无有限 X₀。此索引保留 #771 的 C 源，代替复携平台专用动态库；必要时运行 `cc -O2 -fPIC -shared inputs/771/base205/native.c -o inputs/771/base205/native.so`。
 
 - [Wave 52](wave-52/README.md)：独立重生成 [#1176](https://github.com/Samsen879/a303656/pull/1176) 的关键 22 维格并用不同的精确消元检查逆界；独立复核 [#1182](https://github.com/Samsen879/a303656/pull/1182) 首个含 X₀ 支撑的零锚排除。#1179 仍是已证通用有界三次范围；[#1188](https://github.com/Samsen879/a303656/pull/1188) 是非零锚的正式正号非整数对照。发布端完整重跑 [#1185](https://github.com/Samsen879/a303656/pull/1185) 与 [#1189](https://github.com/Samsen879/a303656/pull/1189)，待专线复验，另单计数图 [#1187](https://github.com/Samsen879/a303656/pull/1187) 不外推。
