@@ -14,12 +14,12 @@
 ## 快照之后的已验证结果
 
 - [#1070](https://github.com/Samsen879/a303656/pull/1070)：原 rank‑7 的高赋值分支完全排除到 h=81。发布端重跑两原生根类、八个无缺口分片，处理 370,176,438,568,939 个覆盖地址、181,965,840,108 次 CRT 访问和 1,776,510,908 次精确平方检查。独立审计重算全部 CRT 访问并完整重跑第一个分片，其他七片的末级扫描沿用发布回执。仅排除任一坐标被 5^81 整除的表示，原 C 仍未判定。
-- [#1061](https://github.com/Samsen879/a303656/pull/1061)、[#1074](https://github.com/Samsen879/a303656/pull/1074)：固定 index 14、j=9、twist 1、x₀=1 的 K5(0) 与 K5(1)，以及 [#1081](https://github.com/Samsen879/a303656/pull/1081) 的 K5(2)、[#1092](https://github.com/Samsen879/a303656/pull/1092) 的 K5(3)，各自全部 211 图，模 11^14 各为 31·11^36。K5(2) 有发布端独立六批回放及审计线的 16 祖系/176 预筛记录、原式两点与全量重合并。K5(3) 发布端六批回放后，审计端独立全合并、四点原式、三条多坐标编号反控、两处进位重生成也已通过；K5(1) 的独立审计重合并全集及原式两控，实际重算第五批未输出全批。Wave 32 对 K5(0) 独立核对覆盖和两张四次图，165 张图的逐图原始记录暂不可从紧凑回执独立重建。[#1040](https://github.com/Samsen879/a303656/pull/1040) 的 K9 是另一族，十一键模 11^14 共 21·11^40；这些不是 K5 全十一键。
+- **K5 全十一键同一固定图模 11^14**：全部独立发布端复算，每键 211 图，各为 31·11^36；合计 **31·11^37**。对应 [#1061](https://github.com/Samsen879/a303656/pull/1061)、[#1074](https://github.com/Samsen879/a303656/pull/1074)、[#1081](https://github.com/Samsen879/a303656/pull/1081)、[#1092](https://github.com/Samsen879/a303656/pull/1092)、[#1111](https://github.com/Samsen879/a303656/pull/1111)（键 4,6）及 [#1106](https://github.com/Samsen879/a303656/pull/1106)（键 5,7,8,9,10）。K5(8) 为不重叠的 200+11。[#1040](https://github.com/Samsen879/a303656/pull/1040) 的 K9 是另一族，已证十一键共 21·11^40；两族适用同一固定 gauge，但第十五层和原整数问题均不能由 p14 推断。
 - [#1071](https://github.com/Samsen879/a303656/pull/1071)、[#1077](https://github.com/Samsen879/a303656/pull/1077)：在实际移动截断 X/2，完整原生标签保留重复。#1077 按模 24/120 将足够的下尾门槛分为三档：占 1/10 的类只需几乎处处有一个筛存活；另 1/15 只需发散门槛；其余用超对数门槛。**真实下尾尚未证明**，#367 的全局最优上界未更新。[#1078](https://github.com/Samsen879/a303656/pull/1078) 给两个切片的真实二阶矩和正比例；[#1080](https://github.com/Samsen879/a303656/pull/1080) 表明模 7 的条件均值波动已使未条件化协方差达到正的主阶，且存在模 7×11 的严格正混合项。须控制扣除联合局部投影后的真正布尔剩余。
 - [#1075](https://github.com/Samsen879/a303656/pull/1075)：固定原标签、系数和分母允许类下排除 RST 三次实首极点，包括平行因子。这不是对实际普通高度三标签的排除。
 - [#1076](https://github.com/Samsen879/a303656/pull/1076)：在严格定义的近轴带，固定矩形/双仿射包络剪枝有明确覆盖下界。不能推广到非线性或完全不同的范数判别接口。
 
-[第 32 轮审计与证书状态](wave-32/README.md) · [第 33 轮审计](wave-33/README.md) · [新增依赖边](followup-dependencies-32.json) · [第 33 轮依赖边](followup-dependencies-33.json) · [第 34 轮审计](wave-34/README.md) · [第 34 轮依赖边](followup-dependencies-34.json) · [第 35 轮审计](wave-35/README.md) · [第 35 轮依赖边](followup-dependencies-35.json) · [第 36 轮审计](wave-36/README.md) · [第 36 轮依赖边](followup-dependencies-36.json) · [第 37 轮审计](wave-37/README.md) · [第 37 轮依赖边](followup-dependencies-37.json)
+[第 32 轮审计与证书状态](wave-32/README.md) · [第 33 轮审计](wave-33/README.md) · [新增依赖边](followup-dependencies-32.json) · [第 33 轮依赖边](followup-dependencies-33.json) · [第 34 轮审计](wave-34/README.md) · [第 34 轮依赖边](followup-dependencies-34.json) · [第 35 轮审计](wave-35/README.md) · [第 35 轮依赖边](followup-dependencies-35.json) · [第 36 轮审计](wave-36/README.md) · [第 36 轮依赖边](followup-dependencies-36.json) · [第 37 轮审计](wave-37/README.md) · [第 37 轮依赖边](followup-dependencies-37.json) · [第 38 轮审计](wave-38/README.md) · [第 38 轮依赖边](followup-dependencies-38.json)
 
 - **局部首矩链**：[#1084](https://github.com/Samsen879/a303656/pull/1084) 的混合精度轮廓已证几乎处处正；[#1085](https://github.com/Samsen879/a303656/pull/1085) 将全幂尾误差的平方 L² 界降到 O(Y^−3/2)；[#1087](https://github.com/Samsen879/a303656/pull/1087) 给安全停时预算。全精度轮廓需要独立证明进入门，真正整数布尔余项亦仍开放。[#1088](https://github.com/Samsen879/a303656/pull/1088) 的混合有限前缀, [#1091](https://github.com/Samsen879/a303656/pull/1091) 的共享导子分解只缩小局部进入门，不完成它。
 - **真实二阶界与反控**：Wave 34 独立重算三档密度、八个移动商窗及模 7、7×11 的真实首矩权重。它们不能替代全窗真实下尾。
@@ -29,6 +29,8 @@
 - **完整标签真支撑**：[#1097](https://github.com/Samsen879/a303656/pull/1097)、[#1100](https://github.com/Samsen879/a303656/pull/1100) 精确消掉模 48/96 的不相交交叉项，固定模条件化后任何非空完整支撑块仍有正的三次对数级协方差障碍。全真实下尾需增长条件或其他工具。[#1103](https://github.com/Samsen879/a303656/pull/1103) 证明只增 3 进深度不足；[#1104](https://github.com/Samsen879/a303656/pull/1104) 给真正随惯性素数支撑增长的对角首矩，仍未证明实际有符号 CRT 剩余为小量。
 
 - **新分母模型**：[#1101](https://github.com/Samsen879/a303656/pull/1101) 排除混合线性分母配二次分子；[#1105](https://github.com/Samsen879/a303656/pull/1105) 以前述两关系格控制三次模型的指定高度范围，任意 c 只知消元商约束。注意与 cY₀² 是不同公式类。
+
+- **负范数投影**：[#1098](https://github.com/Samsen879/a303656/pull/1098)、[#1102](https://github.com/Samsen879/a303656/pull/1102) 的饱和块及唯一交叉碰撞已有独立朴素矩阵复验；字面 rank‑7 的 45 个深度位及指定矩形均未捕获。[#1108](https://github.com/Samsen879/a303656/pull/1108) 的双反射折叠不改变全局未知。[#1107](https://github.com/Samsen879/a303656/pull/1107)、[#1109](https://github.com/Samsen879/a303656/pull/1109) 只支付真实带符号 CRT 的部分尾区，长 lcm 与未读共同导子尚开。
 
 ## 可迁移工具
 

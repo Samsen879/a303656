@@ -1,0 +1,42 @@
+{
+  "previous": "followup-dependencies-37.json",
+  "edges": [
+    {
+      "from": 972,
+      "to": 1106,
+      "type": "frozen_executable_input",
+      "scope": "original p13 cover; matching chart IDs"
+    },
+    {
+      "from": 928,
+      "to": 1106,
+      "type": "frozen_executable_input",
+      "scope": "K5(8) frozen 200 disjoint from additional 11"
+    },
+    {
+      "from": 1074,
+      "to": 1111,
+      "type": "frozen_executable_input",
+      "scope": "p14 chart contract for two distinct keys"
+    },
+    {
+      "from": 1104,
+      "to": 1107,
+      "type": "mathematical_premise",
+      "scope": "true residual CRT expansion"
+    },
+    {
+      "from": 1107,
+      "to": 1109,
+      "type": "mathematical_continuation",
+      "scope": "short noncoprime common conductor zone, still not long-lcm"
+    },
+    {
+      "from": 1102,
+      "to": 1108,
+      "type": "mathematical_comparison",
+      "scope": "reverse ordered paired reflections, literal no capture"
+    }
+  ],
+  "not_git_ancestry": true
+}

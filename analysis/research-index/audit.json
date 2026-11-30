@@ -3656,6 +3656,68 @@
         1103,
         1104
       ]
+    },
+    {
+      "wave": 38,
+      "manifest": "wave-38/manifest.json",
+      "source_map": "wave-38/source-map.json",
+      "verified": {
+        "1098-1102": {
+          "literal_depth_tests": 45,
+          "literal_rectangle": "8x8 no hit",
+          "matched_factor": 351649,
+          "matched_pair": [
+            5,
+            6
+          ]
+        },
+        "1103-1104": {
+          "pinned_growing_cases": [
+            "3-power depth",
+            "diagonal tested inert support"
+          ],
+          "defects_at_4096": [
+            "248/813",
+            "5440/5691",
+            "107608/20867"
+          ],
+          "scope": "true conditional mean only; actual signed covariance not an asymptotic"
+        }
+      },
+      "release_side_followups": [
+        1105,
+        1106,
+        1107,
+        1108,
+        1109,
+        1110,
+        1111
+      ],
+      "publisher_finite_K5": {
+        "keys": 11,
+        "charts_per_key": 211,
+        "total_at_11_14": "31*11^37",
+        "gauge": {
+          "index": 14,
+          "j": 9,
+          "twist": 1,
+          "x0": 1
+        },
+        "sources_by_key": {
+          "0": 1061,
+          "1": 1074,
+          "2": 1081,
+          "3": 1092,
+          "4": 1111,
+          "5": 1106,
+          "6": 1111,
+          "7": 1106,
+          "8": 1106,
+          "9": 1106,
+          "10": 1106
+        },
+        "audited_here": false
+      }
     }
   ]
 }

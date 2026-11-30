@@ -1,0 +1,67 @@
+{
+  "check": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "check.py"
+    ],
+    "elapsed_seconds": 0.3088,
+    "exit_code": 0,
+    "stdout": "receipts/check.stdout",
+    "stdout_sha256": "2f715b6565488a55809079c08e02f2d557ea9e3609bf05aabd3aaff9a2e8c5b5"
+  },
+  "1098": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1098/replay.py"
+    ],
+    "elapsed_seconds": 0.0185,
+    "exit_code": 0,
+    "stdout": "receipts/1098.stdout",
+    "stdout_sha256": "889112f82b04ffa236d41fdf8a1fd690415fe1625e500fbdd316deee02808145"
+  },
+  "1102": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1102/replay.py"
+    ],
+    "elapsed_seconds": 0.0153,
+    "exit_code": 0,
+    "stdout": "receipts/1102.stdout",
+    "stdout_sha256": "7e9efcdd30f3a43fe37a1eb4b95bf0743c88154ea5942c393cc880ba29d10f37"
+  },
+  "1103": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1103/replay.py"
+    ],
+    "elapsed_seconds": 0.0622,
+    "exit_code": 0,
+    "stdout": "receipts/1103.stdout",
+    "stdout_sha256": "479d275b49735819fe20902f7e4548a7cd84554be39615d951b7a957975c7a9c"
+  },
+  "1104": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1104/replay.py"
+    ],
+    "elapsed_seconds": 0.0253,
+    "exit_code": 0,
+    "stdout": "receipts/1104.stdout",
+    "stdout_sha256": "f1626043af904dd1ec3d99123d4dff319eed0504982d13ac3f8cf9ecb26ea401"
+  }
+}
