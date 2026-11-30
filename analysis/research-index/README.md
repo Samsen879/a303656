@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Independently check the exact hard-cut prime-window main term and moving complementary slice.
+
 Verify the protected +25 divisor class and three-variable single-alignment rank obstruction.
 
 Independently verify the complete common-T real sign theorem and the actual signed-sector negative cross.

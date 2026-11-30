@@ -4696,6 +4696,27 @@
           "kind": "closes the low-linear exactly one-aligned-pair formal branch"
         }
       ]
+    },
+    {
+      "wave": 81,
+      "manifest": "wave-81/manifest.json",
+      "source_map": "wave-81/source-map.json",
+      "verified": [
+        "#1356: actual prime progression local factors and hard coefficient 5/(2√6), fixed-H double limit.",
+        "#1359: strict level .2505 and moving endpoint, at theta=1/4 exact cancellation for stated slice; smaller complement remains."
+      ],
+      "release_side_followups": [
+        {
+          "from": 1356,
+          "to": 1351,
+          "kind": "interior prime–affine norm short-range expansion"
+        },
+        {
+          "from": 1359,
+          "to": 1356,
+          "kind": "exact signed complementary cancellation for fixed theta"
+        }
+      ]
     }
   ]
 }
