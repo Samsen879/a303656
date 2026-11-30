@@ -1,5 +1,7 @@
 # 发布时增补
 
+Independent continued-fraction seed completeness and formal-positive cubic control audited.
+
 Independent replay of the 16-class protected Pell exclusion and the high-containing real-linear cubic anchor obstruction.
 
 Independently verify the whole early-difference ordinary-height and pure-high triangle-equality anchor obstructions.

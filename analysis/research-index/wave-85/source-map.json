@@ -1,0 +1,109 @@
+{
+  "repository": "Samsen879/a303656",
+  "anchor": {
+    "pr": 787,
+    "head": "5bab4d2897952dfabf715e5f11765ecf05f71a55"
+  },
+  "sources": [
+    {
+      "pr": 1376,
+      "head": "42ffd0b091f02b02a4945123f419770a9d91eb39",
+      "git_blob": "b8b08d31067e91544d793f3055445d3ab9de3179",
+      "repository_path": "analysis/h91-pell250-cf-4310/README.md",
+      "local": "sources/pr-1376/README.md"
+    },
+    {
+      "pr": 1376,
+      "head": "42ffd0b091f02b02a4945123f419770a9d91eb39",
+      "git_blob": "6181926c17f0d2d9d2a11cdae8a313dc78e62971",
+      "repository_path": "analysis/h91-pell250-cf-4310/verify.py",
+      "local": "sources/pr-1376/verify.py"
+    },
+    {
+      "pr": 1377,
+      "head": "e6d29540804ccfe8ae0a70d29f247fad299807a8",
+      "git_blob": "a2a82614fc3a4aa28ec35e9479ce4cd408377697",
+      "repository_path": "analysis/cubic-high-quadratic-anchor/README.md",
+      "local": "sources/pr-1377/README.md"
+    },
+    {
+      "pr": 1377,
+      "head": "e6d29540804ccfe8ae0a70d29f247fad299807a8",
+      "git_blob": "992c06b31cd551dc765ac19c277b472d2c4eac46",
+      "repository_path": "analysis/cubic-high-quadratic-anchor/verify.py",
+      "local": "sources/pr-1377/verify.py"
+    },
+    {
+      "pr": 1374,
+      "head": "576280ec11a7cc42479407a99e38429278a17866",
+      "git_blob": "400ee92d8c5dabda0ca2ed98239536fb970af3c9",
+      "repository_path": "analysis/h91-pell250-sixteen-joint-classes-excluded/README.md",
+      "local": "sources/pr-1374/README.md"
+    },
+    {
+      "pr": 1374,
+      "head": "576280ec11a7cc42479407a99e38429278a17866",
+      "git_blob": "e0010a14bf7b95c8d98b51f406828d7905135698",
+      "repository_path": "analysis/h91-pell250-sixteen-joint-classes-excluded/root-replay.txt",
+      "local": "sources/pr-1374/root-replay.txt"
+    },
+    {
+      "pr": 1374,
+      "head": "576280ec11a7cc42479407a99e38429278a17866",
+      "git_blob": "73077fde80b179fc3682a6a07f03bf1f3efbcfd8",
+      "repository_path": "analysis/h91-pell250-sixteen-joint-classes-excluded/verify.py",
+      "local": "sources/pr-1374/verify.py"
+    },
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "repository_path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "local": "sources/pr-213/verify_nine.py"
+    },
+    {
+      "pr": 1362,
+      "head": "66eede760906fc92c2ae8f0905a8f733f9ed9e7d",
+      "git_blob": "c350e32e74342445243cff22297c724c4dadfe5f",
+      "repository_path": "analysis/native-early-delta-height-obstruction/README.md",
+      "local": "sources/pr-1362/README.md"
+    },
+    {
+      "pr": 1373,
+      "head": "11aeffafe21489411f729ec52748328239f6aac6",
+      "git_blob": "c689cdad2f9b09d17d949f828c4077129d7b2209",
+      "repository_path": "analysis/native-all-high-linear-anchor-obstruction/README.md",
+      "local": "sources/pr-1373/README.md"
+    }
+  ],
+  "edges": [
+    [
+      1376,
+      1374,
+      "mathematical and frozen receipt",
+      "Prior 16-class exclusion and original joint-class contract"
+    ],
+    [
+      1376,
+      213,
+      "frozen input",
+      "Beta and CRT rebuilding"
+    ],
+    [
+      1377,
+      1362,
+      "mathematical",
+      "High-monomial native size separation"
+    ],
+    [
+      1377,
+      1373,
+      "scope comparison",
+      "Prior theorem for linear high maximal gcd"
+    ]
+  ],
+  "git_ancestry": {
+    "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "relationship": "Separate one-commit heads on this common base."
+  }
+}

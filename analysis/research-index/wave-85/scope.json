@@ -1,0 +1,65 @@
+{
+  "wave": 85,
+  "anchor_787": "5bab4d2897952dfabf715e5f11765ecf05f71a55",
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_bound": {
+    "source_pr": 1185,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883775765992,
+    "each_mod216_numerator": 227576280560369,
+    "status": "unchanged"
+  },
+  "claims": [
+    {
+      "pr": 1376,
+      "head": "42ffd0b091f02b02a4945123f419770a9d91eb39",
+      "range": "Frozen #213 protected Pell-250 progression only; 2126<=D<4310",
+      "new_count": 19,
+      "prior_count": 16,
+      "combined_count": 35,
+      "no_seed": [
+        3590
+      ],
+      "joint_clash": [
+        2390
+      ],
+      "single_prime_count": 17,
+      "e73_residue": 17108403,
+      "open": "D=4310 and higher; actual tenth protected positive"
+    },
+    {
+      "pr": 1377,
+      "head": "e6d29540804ccfe8ae0a70d29f247fad299807a8",
+      "example": {
+        "target": 1023,
+        "labels": [
+          626,
+          26,
+          2
+        ],
+        "coordinates": [
+          [
+            -19,
+            6
+          ],
+          [
+            31,
+            6
+          ],
+          [
+            30,
+            11
+          ]
+        ],
+        "native_v5": -696150
+      },
+      "obstruction": "Native H<n<=2H, original support/boxes, exact cubic norm identities, gcd homogeneous quadratic of high-degree two and H-early pair T²-aligned",
+      "open": "Other alignment patterns, high heights outside the concrete example, unrestricted models"
+    }
+  ]
+}

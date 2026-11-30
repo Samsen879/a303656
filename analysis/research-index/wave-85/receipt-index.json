@@ -1,0 +1,85 @@
+[
+  {
+    "id": "independent",
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "independent.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 0.324159,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/independent.stdout",
+      "sha256": "792846778c180acbc1f44339942baa81982bb7fac6b1151383b5f15b63aceed7"
+    },
+    "stderr": {
+      "path": "receipts/independent.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pr-1374",
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "verify.py"
+    ],
+    "cwd": "sources/pr-1374",
+    "wall_seconds": 0.180272,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pr-1374.stdout",
+      "sha256": "4526a3b8e1517cc0fd4d47d482339858a7fbe0cbdedce9fe59d691acb5294b2b"
+    },
+    "stderr": {
+      "path": "receipts/pr-1374.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pr-1376",
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "verify.py"
+    ],
+    "cwd": "sources/pr-1376",
+    "wall_seconds": 0.019633,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pr-1376.stdout",
+      "sha256": "ea452f2ff8da4a983830aeb58047bf09cc2314add8bf824fd3b6d37888898f3e"
+    },
+    "stderr": {
+      "path": "receipts/pr-1376.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pr-1377",
+    "argv": [
+      "python3",
+      "-I",
+      "-B",
+      "verify.py"
+    ],
+    "cwd": "sources/pr-1377",
+    "wall_seconds": 0.472055,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pr-1377.stdout",
+      "sha256": "af866be777aa7d52520e516e19b5942b2be2fa59bc6107d3b0d8ddf304ea0082"
+    },
+    "stderr": {
+      "path": "receipts/pr-1377.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+]

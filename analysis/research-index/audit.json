@@ -4780,6 +4780,27 @@
           "kind": "distinct scope"
         }
       ]
+    },
+    {
+      "wave": 85,
+      "manifest": "wave-85/manifest.json",
+      "source_map": "wave-85/source-map.json",
+      "verified": [
+        "#1376: 19 additional classes complete under the frozen protected Pell family, 35 total D<4310, e73 unchanged. D>=4310 and tenth actual witness unresolved.",
+        "#1377: exact formal positive identity and true small target 1023, native height and 5-adic failure; ordinary obstruction only in H–early aligned case in this wave. Broader successor #1380 separately pending."
+      ],
+      "release_side_followups": [
+        {
+          "from": "#1376",
+          "to": "#1374",
+          "kind": "extends bounded seed audit"
+        },
+        {
+          "from": "#1377",
+          "to": "#1373",
+          "kind": "high-quadratic distinction"
+        }
+      ]
     }
   ]
 }
