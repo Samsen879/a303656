@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Independently verified the actual integer exception limsup: #1447 improves the overall bound to 224.883764869477 ppm and the bound for each fixed mod-216 slice to 227.576261407869 ppm, worst 23 and 131. Full references, pre-rounding 216 totals, and frozen hashes are in Wave 99. #1448 independently verified at one seed only; no effective finite threshold or pointwise conclusion.
+
 Independent first48 simultaneous trace certificate and exact 65000 local panel.
 
 Independent balanced negative Pell root lattices and the near-optimal native trace cap.

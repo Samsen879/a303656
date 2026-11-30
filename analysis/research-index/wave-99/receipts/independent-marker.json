@@ -1,0 +1,20 @@
+{
+  "id": "independent-marker",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-marker.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 15.139631,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-marker.stdout",
+    "sha256": "25cd4184434936390831f6a7fd1462a530cab993d5d9ba45ea52c32f09c788d8"
+  },
+  "stderr": {
+    "path": "receipts/independent-marker.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

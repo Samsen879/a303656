@@ -5074,6 +5074,32 @@
           "kind": "exact density improves positive lower bound"
         }
       ]
+    },
+    {
+      "wave": 99,
+      "manifest": "wave-99/manifest.json",
+      "source_map": "wave-99/source-map.json",
+      "verified": [
+        1447,
+        1448
+      ],
+      "release_side_followups": [
+        {
+          "from": 1447,
+          "to": 1185,
+          "kind": "sharpens-global-and-fixed-slice-upper-bounds"
+        },
+        {
+          "from": 1447,
+          "to": 212,
+          "kind": "preserves-actual-integer-transfer"
+        },
+        {
+          "from": 1448,
+          "to": 1447,
+          "kind": "separate-continuation-one-seed-only"
+        }
+      ]
     }
   ]
 }
