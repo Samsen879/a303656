@@ -4633,6 +4633,27 @@
           "kind": "full two-dimensional footprint of the specified zero address"
         }
       ]
+    },
+    {
+      "wave": 78,
+      "manifest": "wave-78/manifest.json",
+      "source_map": "wave-78/source-map.json",
+      "verified": [
+        "#1329: absolute errors at square-root cutoff, normalization and true/signed mixed moment checked. Actual Boolean residual remains open.",
+        "#1333: exported Gaussian basis at both split kernels and theoretical inner/outer valuations checked; stated aligned target valuation is below −570000."
+      ],
+      "release_side_followups": [
+        {
+          "from": 1329,
+          "to": 1315,
+          "kind": "same limiting conditional energy with a signed cutoff"
+        },
+        {
+          "from": 1333,
+          "to": 1326,
+          "kind": "completes remaining valuation cases in exactly aligned box"
+        }
+      ]
     }
   ]
 }
