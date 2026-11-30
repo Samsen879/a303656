@@ -4717,6 +4717,27 @@
           "kind": "exact signed complementary cancellation for fixed theta"
         }
       ]
+    },
+    {
+      "wave": 82,
+      "manifest": "wave-82/manifest.json",
+      "source_map": "wave-82/source-map.json",
+      "verified": [
+        "#1363: d up to X^.40 on p sub-box, correct finite and uniform estimates; comparison .29 is a best per-window exponent, not uniform.",
+        "#1366: near √X/log^B cutoff on full box, moving endpoint and lifting size checked. Calculated mixed part αE/√2; true residual open."
+      ],
+      "release_side_followups": [
+        {
+          "from": 1363,
+          "to": 1359,
+          "kind": "cofactor averaging extends fixed prime-window BV"
+        },
+        {
+          "from": 1366,
+          "to": 1363,
+          "kind": "conductor-first regrouping protects full box near square root"
+        }
+      ]
     }
   ]
 }
