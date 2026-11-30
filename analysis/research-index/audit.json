@@ -3250,6 +3250,35 @@
         1003,
         1004
       ]
+    },
+    {
+      "wave": 23,
+      "manifest": "wave-23/manifest.json",
+      "source_map": "wave-23/source-map.json",
+      "verified": {
+        "345": {
+          "scope": "q8_tenth full only; q4_eleventh and final across-chart assembly open",
+          "alpha_phases": 11,
+          "matched_p9_planes": 242,
+          "p10_roots": 0,
+          "matching_canonical_328_sha256": "903e20e3417e6e4f8c5689e238cc9b740c69746a39e6d92384a4a23d697736e5",
+          "independent_pow_coefficient_recomputation": true,
+          "interrupt_reuse_change_negative": true
+        },
+        "999-1004": {
+          "fixed_git_blobs": 42,
+          "independent_controls": 7
+        }
+      },
+      "release_side_followups": [
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011
+      ]
     }
   ]
 }
