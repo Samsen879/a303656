@@ -1,5 +1,7 @@
 # 发布时增补
 
+**Wave 123.** Independent full-non-split conditioning and actual finite-window replay verify the 17/41 cube-root gain on every odd slice (#1587) and #1589's quantitative caps at old and reduced symbolic thresholds. The sign on the odd dyadic slice is 3^c≡−r mod 4; both parity catalogs were already checked. Independently verified #1584's primitive Gaussian support on each side of the H91 union, no proportional statement or tenth witness. #1592's further threshold proof is pending audit.
+
 **Wave 122.** Independently replayed exact all-squareclass H91 interval exclusions and protected primitive Gaussian-support checks (#1578, #1582), plus the two exact Fano displacement windows across all 89 representatives (#1580). No tenth witness, second early norm, or pointwise resolution. #1560 finite-window bounds and original priority scope carry forward.
 
 Independently audit Rank-7 signed-root field and common Fano positive-size displacement exclusion.

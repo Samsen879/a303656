@@ -5640,6 +5640,28 @@
           "kind": "all-squareclass-to-disjoint-interval-census"
         }
       ]
+    },
+    {
+      "wave": 123,
+      "manifest": "wave-123/manifest.json",
+      "source_map": "wave-123/source-map.json",
+      "verified": [
+        1587,
+        1589,
+        1584
+      ],
+      "release_side_followups": [
+        {
+          "from": 1587,
+          "to": 1589,
+          "kind": "odd-split-fiber-to-actual-window-stopping"
+        },
+        {
+          "from": 1560,
+          "to": 1589,
+          "kind": "exact-stopping-improvement"
+        }
+      ]
     }
   ]
 }
