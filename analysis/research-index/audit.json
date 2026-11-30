@@ -5920,6 +5920,33 @@
           "kind": "strengthens"
         }
       ]
+    },
+    {
+      "wave": 136,
+      "manifest": "wave-136/manifest.json",
+      "source_map": "wave-136/source-map.json",
+      "verified": [
+        1655,
+        1658,
+        1657
+      ],
+      "release_side_followups": [
+        {
+          "from": 1655,
+          "to": 1651,
+          "kind": "complements"
+        },
+        {
+          "from": 1658,
+          "to": 1646,
+          "kind": "strengthens"
+        },
+        {
+          "from": 1657,
+          "to": 1653,
+          "kind": "separates"
+        }
+      ]
     }
   ]
 }

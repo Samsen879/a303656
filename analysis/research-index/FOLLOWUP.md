@@ -1,5 +1,7 @@
 # 发布时增补
 
+Verify the explicit dyadic Picard preimage, global Kummer criterion, and Boolean first moment
+
 Verify four native Fano rows and close the odd-local proof audit
 
 Independently verify the native primitive Gaussian direction and joint deep sieve; record read-only legacy errata

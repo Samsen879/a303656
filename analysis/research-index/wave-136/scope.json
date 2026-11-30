@@ -1,0 +1,44 @@
+{
+  "wave": 136,
+  "priority": [367,356,693,"765–774"],
+  "results": {
+    "1655": {
+      "head": "823e68712fc6d28f674f7d59973be0196c27f775",
+      "status": "verified exact Q2 coordinate and Q2(i) Picard existence with independent modular reconstruction",
+      "actual_jacobian_smith_valuations": {"1":32,"2":1,"4":1},
+      "independent_residual_valuations": [11,16,26,46],
+      "sylvester_valuations": [2,2],
+      "mumford_mod2pow32_sha256": "df31943933baf56a0f51de8cf52db6a3374756047a717e697e45de112cd63b3b"
+    },
+    "1658": {
+      "head": "29cc39ef0c07a6949a3c055323d669502a277015",
+      "status": "global equivalence and torsion exclusion verified",
+      "rational_kummer_target": "[-F(0)/d] in Q[d]/(JG) modulo squares",
+      "dyadic_local_image": "verified via #1655",
+      "selmer_membership": "unresolved; requires all local images",
+      "rational_mordell_weil_image": "unresolved; all torsion ruled out",
+      "rank_lower_bound": "at least 1 if a rational point realizes the target",
+      "mod11_square_flags_torsion_and_target": [[false,false],[true,false]]
+    },
+    "1657": {
+      "head": "9b1e2c117f7f37f8e04d1dac2b69618853e91291",
+      "status": "first-moment proof checked and 22 finite subcells independently enumerated",
+      "target_slices_mod216": [71,179],
+      "sieve_scale_constant": "161/576",
+      "boolean_scale_constant_over_landau_ramanujan": "5/6",
+      "zero_event_density": "unresolved by this result"
+    }
+  },
+  "dependency_edges": [
+    {"from":1655,"to":1642,"kind":"mathematical","scope":"fixed discriminant curve, B and infinity divisor"},
+    {"from":1655,"to":1651,"kind":"frozen_input","scope":"coefficient equality with literal quotient"},
+    {"from":1658,"to":1655,"kind":"mathematical","scope":"dyadic local image"},
+    {"from":1658,"to":1651,"kind":"mathematical","scope":"odd local classification with Wave 135 repair"},
+    {"from":1658,"to":"Schaefer odd-degree 2-descent","kind":"mathematical","scope":"x minus theta description of rational Kummer image"},
+    {"from":1657,"to":"Prachar fixed progression theorem","kind":"mathematical","scope":"Boolean first moment at fixed moduli"}
+  ],
+  "git_ancestry_audited": false,
+  "retained_asymptotic": 1529,
+  "retained_effective": {"pr":1629,"threshold":"2^(2^328)","caps_ppm_even_odd_overall":["225.002196400802","226.887315867680","224.202377299180"]},
+  "literal_rank7_C": "UNKNOWN"
+}
