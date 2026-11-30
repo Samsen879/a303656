@@ -82,3 +82,5 @@
 - [第三十二轮审计](wave-32/README.md)：K5(0) 覆盖、四次图原式、#1071 移动截断在 X=2048 的 6,501 次坏关联独立复核；#1066 固定总乘积的有限读签名亦复跑。[#1070](https://github.com/Samsen879/a303656/pull/1070)、[#1074](https://github.com/Samsen879/a303656/pull/1074)、[#1077](https://github.com/Samsen879/a303656/pull/1077) 的后续证据分列在 [最新入口](LATEST.md)。
 
 - [第三十三轮审计](wave-33/README.md)：#1070 两根类、全部 CRT 访问数及首片实际扫描重新验证；另七片使用固定发布回执。#1074 全 211 图重新合并并重算原式两控；分批重新生成未完成。发布端补 [#1080](https://github.com/Samsen879/a303656/pull/1080) 的原生条件投影反控和 [#1081](https://github.com/Samsen879/a303656/pull/1081) 的第三个 K5 键。
+
+- [第三十四轮审计](wave-34/README.md)：独立复核 #1077 三档比例、#1078 八个移动商窗和 #1080 两套投影精确数组。[#1084](https://github.com/Samsen879/a303656/pull/1084)、[#1085](https://github.com/Samsen879/a303656/pull/1085)、[#1087](https://github.com/Samsen879/a303656/pull/1087) 是发布端较新的局部首矩链；全精度进入门与实际布尔残差仍分列未决。

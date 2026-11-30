@@ -3516,6 +3516,50 @@
         1080,
         1081
       ]
+    },
+    {
+      "wave": 34,
+      "manifest": "wave-34/manifest.json",
+      "source_map": "wave-34/source-map.json",
+      "verified": {
+        "1077": {
+          "tiers": [
+            "1/10",
+            "1/15",
+            "5/6"
+          ],
+          "thresholds": [
+            "1",
+            "b_X",
+            "b_X log X"
+          ],
+          "scope": "transfer sufficient; real lower tail open"
+        },
+        "1078": {
+          "moving_progressions": 8,
+          "quotient_modulus": 12,
+          "scope": "uncentered second moment and a positive proportion"
+        },
+        "1080": {
+          "mod7_variances": [
+            "29/23814",
+            "43/23814"
+          ],
+          "mod77_mixed": [
+            "29/20010375",
+            "43/20010375"
+          ],
+          "scope": "independent recurrence plus inclusion-exclusion; not a true Boolean residual estimate"
+        }
+      },
+      "release_side_followups": [
+        1082,
+        1083,
+        1084,
+        1085,
+        1086,
+        1087
+      ]
     }
   ]
 }

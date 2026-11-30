@@ -19,7 +19,11 @@
 - [#1075](https://github.com/Samsen879/a303656/pull/1075)：固定原标签、系数和分母允许类下排除 RST 三次实首极点，包括平行因子。这不是对实际普通高度三标签的排除。
 - [#1076](https://github.com/Samsen879/a303656/pull/1076)：在严格定义的近轴带，固定矩形/双仿射包络剪枝有明确覆盖下界。不能推广到非线性或完全不同的范数判别接口。
 
-[第 32 轮审计与证书状态](wave-32/README.md) · [第 33 轮审计](wave-33/README.md) · [新增依赖边](followup-dependencies-32.json) · [第 33 轮依赖边](followup-dependencies-33.json)
+[第 32 轮审计与证书状态](wave-32/README.md) · [第 33 轮审计](wave-33/README.md) · [新增依赖边](followup-dependencies-32.json) · [第 33 轮依赖边](followup-dependencies-33.json) · [第 34 轮审计](wave-34/README.md) · [第 34 轮依赖边](followup-dependencies-34.json)
+
+- **局部首矩链**：[#1084](https://github.com/Samsen879/a303656/pull/1084) 的混合精度轮廓已证几乎处处正；[#1085](https://github.com/Samsen879/a303656/pull/1085) 将全幂尾误差的平方 L² 界降到 O(Y^−3/2)；[#1087](https://github.com/Samsen879/a303656/pull/1087) 给安全停时预算。全精度轮廓需要独立证明进入门，真正整数布尔余项亦仍开放。
+- **真实二阶界与反控**：Wave 34 独立重算三档密度、八个移动商窗及模 7、7×11 的真实首矩权重。它们不能替代全窗真实下尾。
+- **新有限工具**：[#1082](https://github.com/Samsen879/a303656/pull/1082) 的原标签普通高度三组有理坐标有负 5 进赋值，故非整数；[#1083](https://github.com/Samsen879/a303656/pull/1083) 与 [#1086](https://github.com/Samsen879/a303656/pull/1086) 的高阶模根共享在指定真实近轴带覆盖已明列的 CRT 子类与整父类，未判定余因子。
 
 ## 可迁移工具
 
