@@ -2735,6 +2735,36 @@
         870,
         871
       ]
+    },
+    {
+      "wave": 8,
+      "manifest": "wave-08/manifest.json",
+      "source_map": "wave-08/source-map.json",
+      "verified": {
+        "873": {
+          "ordinary_small_k_target_upper": 2,
+          "native_roundings": "unevaluated"
+        },
+        "874": {
+          "scope": "geometric endpoint average with g=1; actual true Boolean wave unresolved"
+        },
+        "876": {
+          "scope": "one fixed index14 j9 source chart",
+          "surviving_branches": [
+            4,
+            7
+          ],
+          "p19_original_roots": "2*11^45",
+          "dense_release_side_digest": "254aef2b71004b474e7557808f467c4f6dc16a07eb5948b00bcae03787ee2d5e"
+        },
+        "872-876": {
+          "portable_light_controls": 5,
+          "fixed_git_blobs": 27
+        }
+      },
+      "release_side_followups": [
+        877
+      ]
     }
   ]
 }
