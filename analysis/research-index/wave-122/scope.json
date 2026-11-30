@@ -1,0 +1,47 @@
+{
+  "wave": 122,
+  "priority": [367, 356, 693, "765–774"],
+  "results": {
+    "1578": {
+      "head": "c6057a08e603d280e59bf3c7c695ccae5ab67fe9",
+      "rational": "Z>=31, D=2 mod 40, |D-40Z^2|<=14Z",
+      "matched_pell": "Y^2-250Z^2=1, D>0, Z^2>=9000000(1+|29D-200Z^2|)^3",
+      "matched_offset": 91314098,
+      "local_unit_squares": [1, 1, 9, 1],
+      "squareclass_restriction": false,
+      "fixed_inputs": {"1436": "76ae17fcfac7ba2e1adc0f8859d75855e63bb118", "nine_and_47": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916"}
+    },
+    "1582": {
+      "head": "4773d5c575fc1ba5bc81ecf20d0a59169b6be694",
+      "normalized_exclusions": "at least Z^2/25600, all integers Z>=80",
+      "protected_primitive_exclusions": "at least sqrt(Z)/64 on k=K+5T*n, n>=0",
+      "protected_modulus": 1276000,
+      "protected_Z_residue": 775808,
+      "effective_Z_threshold": "2^2000000",
+      "census_Z1000_q_ge_2": 1494,
+      "independent_census_Z1000_q_ge_1": 1594,
+      "independent_primitive_residue_controls": 6,
+      "fixed_inputs": {"1436": "76ae17fcfac7ba2e1adc0f8859d75855e63bb118", "nine_and_47": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916"}
+    },
+    "1580": {
+      "head": "5ec1fe3b847f5c90b29ae192ebcfc015f55e57bc",
+      "native_representatives": 89,
+      "no_line": 24,
+      "one_line": 65,
+      "negative_discriminants": 192,
+      "positive_nonsquare_discriminants": 198,
+      "per_representative_possible_D_upper": "72 U^(2/3)+96",
+      "fixed_inputs": {"1549": "676ac0b00e54582e531b3f82c065b1c0479dce18"}
+    }
+  },
+  "tenth_witness": "open",
+  "literal_rank7_C": "UNKNOWN (inherited)",
+  "retained_finite": {
+    "pr": 1560,
+    "head": "376fa9986285fa1a6bc3cbc0725478ebe3096f89",
+    "overall_ppm": "224.21",
+    "fixed_mod216_ppm": "226.89",
+    "threshold": "2^(Q^4), Q=2^(2*w^2), w=2^400"
+  },
+  "global_bound_changed": false
+}

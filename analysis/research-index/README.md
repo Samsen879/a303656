@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+**Wave 122.** Independently replayed exact all-squareclass H91 interval exclusions and protected primitive Gaussian-support checks (#1578, #1582), plus the two exact Fano displacement windows across all 89 representatives (#1580). No tenth witness, second early norm, or pointwise resolution. #1560 finite-window bounds and original priority scope carry forward.
+
 Independently audit Rank-7 signed-root field and common Fano positive-size displacement exclusion.
 
 Independently audit corrected coupled H91 gap and scoped event-local first-moment refund.

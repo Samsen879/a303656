@@ -1,0 +1,20 @@
+{
+  "id": "pr-1578",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "../1578/check.py"
+  ],
+  "cwd": "sources/1436",
+  "wall_seconds": 0.174413,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1578.stdout",
+    "sha256": "63d49ed00add1127fcb07def2c8d8d1577cdcf703f5a335de931ef63ce14b135"
+  },
+  "stderr": {
+    "path": "receipts/pr-1578.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -5623,6 +5623,23 @@
           "kind": "uses exact native displacement square criterion"
         }
       ]
+    },
+    {
+      "wave": 122,
+      "manifest": "wave-122/manifest.json",
+      "source_map": "wave-122/source-map.json",
+      "verified": [
+        1578,
+        1582,
+        1580
+      ],
+      "release_side_followups": [
+        {
+          "from": 1578,
+          "to": 1582,
+          "kind": "all-squareclass-to-disjoint-interval-census"
+        }
+      ]
     }
   ]
 }
