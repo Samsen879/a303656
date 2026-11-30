@@ -5331,6 +5331,27 @@
           "kind": "original-selector-and-true-integer-transfer"
         }
       ]
+    },
+    {
+      "wave": 109,
+      "manifest": "wave-109/manifest.json",
+      "source_map": "wave-109/source-map.json",
+      "verified": [
+        1489,
+        1498
+      ],
+      "release_side_followups": [
+        {
+          "from": 1489,
+          "to": 1481,
+          "kind": "dyadic-close-pair-subclass-actual-root-transport"
+        },
+        {
+          "from": 1498,
+          "to": 1494,
+          "kind": "arbitrary-arithmetic-refinement-squareclass-obstruction"
+        }
+      ]
     }
   ]
 }
