@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Independently audit concentration of the original two-family Maynard weight and exact Gaussian recovery in the literal cross-norm branch.
+
 Independently audit the fixed-even-slope true sparse family and the literal cross-norm height boundary.
 
 Independently replay #1293’s eleven zero addresses and the original parameter transport, and audit #1292’s factorial-overlap transfer.

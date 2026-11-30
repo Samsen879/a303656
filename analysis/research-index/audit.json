@@ -4514,6 +4514,27 @@
           "kind": "independent rank-7 real cross-norm branch"
         }
       ]
+    },
+    {
+      "wave": 72,
+      "manifest": "wave-72/manifest.json",
+      "source_map": "wave-72/source-map.json",
+      "verified": [
+        "#1302: once hard support is factored out, the lower-limit logarithmic loss is at least 2/5 on k log log x scale. 8,193 literal controls; no restriction on alternate weights.",
+        "#1301: noncoprime Gaussian orientation verified, including a same-prime control where division by H fails; original C remains UNKNOWN."
+      ],
+      "release_side_followups": [
+        {
+          "from": 1302,
+          "to": 1297,
+          "kind": "same-weight asymptotic barrier"
+        },
+        {
+          "from": 1301,
+          "to": 1299,
+          "kind": "exact recovery from a positive thin-band hit"
+        }
+      ]
     }
   ]
 }
