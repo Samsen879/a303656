@@ -1,0 +1,61 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1458,
+      "head": "e9fdd94158217e6c3b4e8e29bab6b72833c47d30",
+      "path": "analysis/a303656-native-three-tag-two-inert-rank-obstruction/README.md",
+      "git_blob": "f1cf232bbc98bfeca119523e09b7f6272745eb56",
+      "local": "sources/pr-1458/README.md"
+    },
+    {
+      "pr": 1458,
+      "head": "e9fdd94158217e6c3b4e8e29bab6b72833c47d30",
+      "path": "analysis/a303656-native-three-tag-two-inert-rank-obstruction/replay.py",
+      "git_blob": "b72b35dd370f6384fd5d2687dd082e0fe0beff51",
+      "local": "sources/pr-1458/replay.py"
+    },
+    {
+      "pr": 1461,
+      "head": "0e5b4abd2cee5b091ae5608b0e61caf5e218e702",
+      "path": "analysis/a303656-native-three-tag-gaussian-slope-height/README.md",
+      "git_blob": "d85b6ed00d9a0821f3640ad21e550a849ca744cb",
+      "local": "sources/pr-1461/README.md"
+    },
+    {
+      "pr": 1461,
+      "head": "0e5b4abd2cee5b091ae5608b0e61caf5e218e702",
+      "path": "analysis/a303656-native-three-tag-gaussian-slope-height/replay.py",
+      "git_blob": "72981bc40da44996670939c3f18f6c7ed9447ca7",
+      "local": "sources/pr-1461/replay.py"
+    },
+    {
+      "pr": 1467,
+      "head": "59e600e0dc59624af7174d6e5dcb80d107b20300",
+      "path": "analysis/a303656-native-gaussian-minimal-denominator/README.md",
+      "git_blob": "310b93a3ee5e6dd3b11fa6359c8c9765243cb80e",
+      "local": "sources/pr-1467/README.md"
+    },
+    {
+      "pr": 1467,
+      "head": "59e600e0dc59624af7174d6e5dcb80d107b20300",
+      "path": "analysis/a303656-native-gaussian-minimal-denominator/verify.py",
+      "git_blob": "0502c707cc444e90ba16d82a7de68c0eebe3ecb3",
+      "local": "sources/pr-1467/verify.py"
+    },
+    {
+      "pr": 765,
+      "head": "969d79bab53340ed6aaf46f2904207ccda1ddc07",
+      "path": "analysis/r12-marked-original-integer-triple-diagonal-construction/verify.py",
+      "git_blob": "e438dfccbd5483dd22d48c7496803e0b8024f8cd",
+      "local": "sources/pr-765/verify.py"
+    },
+    {
+      "pr": 946,
+      "head": "a00e15153d5f370481bbe458adb46bebf46f59b8",
+      "path": "analysis/native-marked-bottom-height-strip/verify.py",
+      "git_blob": "a2c55ba6e8a6b0485f93a71cfb3cef0ca9c6efca",
+      "local": "sources/pr-946/verify.py"
+    }
+  ]
+}

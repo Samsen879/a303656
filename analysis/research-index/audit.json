@@ -5209,6 +5209,28 @@
           "kind": "strict-local-five-marker-extension"
         }
       ]
+    },
+    {
+      "wave": 104,
+      "manifest": "wave-104/manifest.json",
+      "source_map": "wave-104/source-map.json",
+      "verified": [
+        1458,
+        1461,
+        1467
+      ],
+      "release_side_followups": [
+        {
+          "from": 1461,
+          "to": 1458,
+          "kind": "relative-gaussian-rank-two-direction-and-height"
+        },
+        {
+          "from": 1467,
+          "to": 1461,
+          "kind": "optimal-denominator-conditional-on-both-norms"
+        }
+      ]
     }
   ]
 }
