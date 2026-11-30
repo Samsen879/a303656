@@ -1,0 +1,108 @@
+{
+  "check": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "check.py"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 2.0195,
+    "stdout": "receipts/check.stdout",
+    "stdout_sha256": "d1f2e8ee1f34127d1a1eb2bea8f042fb9fa56401db971ba00bf389a958ff50db"
+  },
+  "928-raw": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/928/raw14_verify.py",
+      "sources/928/partition14_all.out"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 0.2839,
+    "stdout": "receipts/928-raw.stdout",
+    "stdout_sha256": "cf30cddce190230a1cf792a8e0ba6620c9d5a0af9d96437c18b968de9aae0f53"
+  },
+  "1107": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1107/replay.py"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 0.8252,
+    "stdout": "receipts/1107.stdout",
+    "stdout_sha256": "14ba7350730229755bcd954c9bb7ce292be7d81c6f036779b4c7d04602d73833"
+  },
+  "1109": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1109/replay.py"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 0.0313,
+    "stdout": "receipts/1109.stdout",
+    "stdout_sha256": "7041da0e8580962477bce420d33a56bfa7b2fea0d53dd9f017bbaa5032189419"
+  },
+  "key8": {
+    "command": [
+      "timeout",
+      "360s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1106/k5five.py",
+      "../wave-33/sources/1074/k51.py",
+      "../wave-30/sources/1049/k50_batch.py",
+      "../wave-30/sources/1049/k50_979_pinned.py",
+      "../../evidence/771",
+      "../wave-33/sources/1074/raw_k51.py",
+      "8",
+      "sources/928/partition14_all.out"
+    ],
+    "exit_code": 0,
+    "timeout_seconds": 360,
+    "stdout": "receipts/key8.stdout",
+    "stdout_sha256": "eaa74b52900500b63de8a0439023e0a0e6795008d597caa5c7fa099d5d701513"
+  },
+  "928-selected": {
+    "command": [
+      "timeout",
+      "240s",
+      "python3",
+      "-u",
+      "-B",
+      "sources/928/partition14.py",
+      "../../evidence/771",
+      "58301f0683410a53888c61882114e3917fba87202c11b87566602e870e285b07"
+    ],
+    "exit_code": 0,
+    "timeout_seconds": 240,
+    "stdout": "receipts/928-selected.stdout",
+    "stdout_sha256": "8e5a0cc447529fff15a2e235cc2e7f1fe80b246650568a29490223c5a104f9d4"
+  },
+  "1108": {
+    "command": [
+      "timeout",
+      "180s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1108/replay.py"
+    ],
+    "exit_code": 0,
+    "timeout_seconds": 180,
+    "stdout": "receipts/1108.stdout",
+    "stdout_sha256": "f18b2b931c1a7c694376c74d9fdbfc7e970f216cf674b1e4603a6a03844acb58"
+  }
+}

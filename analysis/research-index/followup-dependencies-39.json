@@ -1,0 +1,36 @@
+{
+  "previous": "followup-dependencies-38.json",
+  "edges": [
+    {
+      "from": 1108,
+      "to": 1113,
+      "type": "mathematical_continuation",
+      "scope": "composed reflection two steps and primitive index compression"
+    },
+    {
+      "from": 1113,
+      "to": 1115,
+      "type": "mathematical_comparison",
+      "scope": "global full integral quaternion loop gives negative certificate, not projection gcd"
+    },
+    {
+      "from": 1112,
+      "to": 1114,
+      "type": "mathematical_comparison",
+      "scope": "true closed divisor pairs vs selected prime block"
+    },
+    {
+      "from": 1114,
+      "to": 1117,
+      "type": "mathematical_premise",
+      "scope": "exact two-prime correction and stronger three-point control"
+    },
+    {
+      "from": 1110,
+      "to": 1116,
+      "type": "mathematical_premise",
+      "scope": "exact mixed divisor quotient and zero constant formally eliminated"
+    }
+  ],
+  "not_git_ancestry": true
+}

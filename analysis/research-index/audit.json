@@ -3718,6 +3718,48 @@
         },
         "audited_here": false
       }
+    },
+    {
+      "wave": 39,
+      "manifest": "wave-39/manifest.json",
+      "source_map": "wave-39/source-map.json",
+      "verified": {
+        "1106": {
+          "K58": {
+            "full_regeneration": true,
+            "split": [
+              200,
+              11
+            ],
+            "roots": "31*11^36"
+          },
+          "other_keys_raw_only": [
+            5,
+            7,
+            9,
+            10
+          ]
+        },
+        "1108": {
+          "unit_divisions": 960,
+          "literal_gcd": [
+            1,
+            1,
+            1
+          ]
+        },
+        "1107-1109": {
+          "scope": "actual closed endpoints, signed CRT deletion, short common-conductor absorption; long lcm pending"
+        }
+      },
+      "release_side_followups": [
+        1112,
+        1113,
+        1114,
+        1115,
+        1116,
+        1117
+      ]
     }
   ]
 }

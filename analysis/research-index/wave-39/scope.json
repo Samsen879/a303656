@@ -1,0 +1,54 @@
+{
+  "wave":39,
+  "extends":["../wave-30/progress.json","../wave-37/scope.json","../wave-38/scope.json"],
+  "1106":{
+    "head":"9123eb4f8bb58ca4c9a6c2b4046e269e48c29f5f",
+    "frozen_928_head":"5bc4a603eff652fece19ff0c295ffe0f817e247b",
+    "ancestor_911_head":"549e015bfe61841ce75a34c28cef4d4053707cd0",
+    "domain":{"index":14,"j":9,"twist":1,"x0":1,"alpha":[1,47,9,0],
+              "labels":[1740,1722,1688,1362],"key":[8,10,3,0,5],"center":[41,32,3,0,5],"level":14},
+    "cover":{"old_p13_nonempty":211,"matched_928":200,"added_911":11,"double_count":0},
+    "roots":{"old":"20*11^36","added":"11*11^36","total":"31*11^36","exact_total":"958293096518990851705873941043511054191"},
+    "checked_hashes":{
+      "old_frozen_file":"4d976e0f33c9cc1efaac111dcfed0c749913f4d48c6405d6755b8c330e30975d",
+      "old_200_coefficients":"76f81d496c84d4a476902ec9d0adf1063196340f18fe3d81f520257592bf8d5a",
+      "old_200_count":"629ada0e4adb0008d2b6da119f82c0a6ab521ba253ea8aaf76a34d29c6e6b6a1",
+      "old_211_projected":"2cf2daf1deac7311b6e12c5338153189d2bc80c9d8e02e751fba2de8bd0293c7",
+      "old_211_full":"5aea3a5f3ed6fd9dff6db3424f32b02a44a64708ef214c25089ed74f0632689d",
+      "new_211":"dcde5589f69efa91e2fc7b9ef95626dafe637cea40efc9a496b255a465be5a27",
+      "new_added_11":"0f0a973692bab205a5203967f6030b775f3627b3002ee434b765bccb6c37b731",
+      "atlas":"effc0b55a7177cbe22b063da352a967eee99f74625dd45c541583994101d82a2",
+      "full_fresh_log":"eaa74b52900500b63de8a0439023e0a0e6795008d597caa5c7fa099d5d701513"
+    },
+    "independent":{"complete_key8_run":true,"full_independent_join":true,"fresh_original_928_charts":1,
+                   "other_original_928_charts_inherited":199,"raw_1106_points":10,"raw_928_points":5},
+    "inherited_scope":"full generation for other four #1106 keys and old #928 remaining 199 by its original generator; p15 and integer Gram open"
+  },
+  "1107":{
+    "head":"dd4b55f7fb0c6f6a3f56c2fc378480aab01c66d0",
+    "actual_pointwise":"every d|Q summand killed exactly in actual cell",
+    "removed_zones":["gcd(d,e)>=D with subpower cutoff and Q<=X^(1-kappa)",
+                       "coprime effective periods with product<=W in actual fibers"],
+    "finite_check":"X=1024, Q=48, both true double-support blocks, exact same-point and marginal CRT counts"
+  },
+  "1109":{
+    "head":"2152765a3c3b835cc92d98142be4acf49d234e6b",
+    "refinement":"QB<=X/10; retain coarse h,h',d,e,a; absorbs common conductor k|B up to actual endpoint O(QB/X)",
+    "proved_region":"frozen coarse lcm(u,v)<=W and gcd(u,v)|B; noncoprime included",
+    "independent_control":{"periods":[21,147],"common":21,"B":[1,3,7,21],"endpoints":"both actual endpoints and normalized finite cell weights"},
+    "open":"unread shared conductors and long lcm signed terms, full true lower tail"
+  },
+  "1108":{
+    "head":"da5ae2692cb6e79fdcd1d6a94697c7dea6d38438",
+    "independent_full_frozen_replay":true,
+    "degree":1920,"unit_euclidean_divisions":960,"terminal":"unit constant",
+    "literal_gcd":[1,1,1],"controls":[[593,1,593],[37,37,37]],
+    "scope":"fixed reflection-to-base directed rectangles only; literal C UNKNOWN"
+  },
+  "preserved_priority":{
+    "367":["224885250841757/10^18","227577731963248/10^18 fixed mod216"],
+    "356":["348499/348511","4788/4788","finite joint 5/29 and admissible wings"],
+    "693":"19487171 fixed index-76 twist-1 x0=1 mod121 parents extinguished at 11^11",
+    "765-774":"keep original label, gauge, height and evidence scopes"
+  }
+}
