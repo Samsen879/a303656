@@ -3947,6 +3947,27 @@
         1170
       ],
       "pending_independent_zero_candidate": 1170
+    },
+    {
+      "wave": 47,
+      "manifest": "wave-47/manifest.json",
+      "source_map": "wave-47/source-map.json",
+      "verified": {
+        "1168": {
+          "scope": "independently replayed positive threshold 7.2e-13, separate from zero caps"
+        },
+        "1170": {
+          "global_limsup_strict": "224884420841757/10^18",
+          "fixed_mod216_limsup_strict": "227576901963248/10^18",
+          "uniform_refund": "83/10^11",
+          "scope": "actual zero-event exception proportions; no finite X0, no zero density"
+        }
+      },
+      "release_side_followups": [
+        1171,
+        1172
+      ],
+      "pending_independent_zero_candidate": 1172
     }
   ]
 }

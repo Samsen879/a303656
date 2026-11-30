@@ -1,0 +1,30 @@
+{
+  "previous": "followup-dependencies-46.json",
+  "edges": [
+    {
+      "from": 367,
+      "to": 1170,
+      "type": "mathematical_premise",
+      "scope": "same seed choices, five-row bounds and actual integer transfer"
+    },
+    {
+      "from": 238,
+      "to": 1170,
+      "type": "mathematical_premise",
+      "scope": "compatible inverse-moment normalization"
+    },
+    {
+      "from": 1170,
+      "to": 1172,
+      "type": "mathematical_premise",
+      "scope": "same supported two-point envelope with grouped lower refunds; independent audit ongoing"
+    },
+    {
+      "from": 1166,
+      "to": 1168,
+      "type": "mathematical_comparison",
+      "scope": "positive Haar thresholds only, not the zero event"
+    }
+  ],
+  "not_git_ancestry": true
+}
