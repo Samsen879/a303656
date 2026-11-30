@@ -3904,6 +3904,26 @@
         1161,
         1162
       ]
+    },
+    {
+      "wave": 45,
+      "manifest": "wave-45/manifest.json",
+      "source_map": "wave-45/source-map.json",
+      "verified": {
+        "1160": {
+          "scope": "literal D=2,3 scalar only; replay complete; not needed by formal theorem"
+        },
+        "1167": {
+          "bounds": "0<|c|≤2Y2; original three labels; H<n≤2H; degree≤3; Gaussian coefficient components≤2^18981; |ell_i|≤64",
+          "proof": "shifted basepoint sign lemma, split valuation forces S(z,0)=0 and then S=Dw², rank-three contradiction"
+        },
+        "changes_367": false
+      },
+      "release_side_followups": [
+        1163,
+        1164,
+        1166
+      ]
     }
   ]
 }

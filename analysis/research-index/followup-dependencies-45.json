@@ -1,0 +1,36 @@
+{
+  "previous": "followup-dependencies-44.json",
+  "edges": [
+    {
+      "from": 765,
+      "to": 1167,
+      "type": "native_inputs",
+      "scope": "same three literal labels"
+    },
+    {
+      "from": 1151,
+      "to": 1167,
+      "type": "mathematical_premise",
+      "scope": "pinned height separation and prior sign argument"
+    },
+    {
+      "from": 1116,
+      "to": 1167,
+      "type": "frozen_replay_input",
+      "scope": "split-lattice certificate"
+    },
+    {
+      "from": 1160,
+      "to": 1167,
+      "type": "mathematical_comparison",
+      "scope": "separate native scalar branch not needed by stronger shifted sign proof"
+    },
+    {
+      "from": 1164,
+      "to": 1166,
+      "type": "mathematical_comparison",
+      "scope": "true-window threshold transfer vs terminal Haar positive threshold; no change to #367"
+    }
+  ],
+  "not_git_ancestry": true
+}
