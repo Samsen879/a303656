@@ -1,0 +1,21 @@
+{
+  "commit": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "path": "authority/raw/A303656_CANONICAL_CERTIFICATE_COMPRESSION_PHASE_A.zip",
+  "blob": "ee07276c713ec975c01388d2fdadacb3917db9ca",
+  "zip_sha256": "51efabb8b7f6d9dad65021be11cdda4316da91f9530abb7ddef8d648b4d9fd71",
+  "rules": [
+    "HC-A",
+    "HC-LT",
+    "P-007"
+  ],
+  "members": [
+    {
+      "path": "A303656_CANONICAL_CERTIFICATE_COMPRESSION_PHASE_A/PROVED_LEMMAS.md",
+      "sha256": "a094caa50be90c4f5f1b4c6f9d293e85037f42687aa7a4078e5e1b7d99db102e"
+    },
+    {
+      "path": "A303656_CANONICAL_CERTIFICATE_COMPRESSION_PHASE_A/CANDIDATE_THEOREMS.md",
+      "sha256": "aaedc9398fe55c8a5f634ee35459e8a44db8230984d22f9926cd8bd697350b81"
+    }
+  ]
+}
