@@ -1,0 +1,178 @@
+[
+  {
+    "pr": 1066,
+    "path": "analysis/evidence/r12/native-left-companion-permutation-obstruction/README.md",
+    "head": "d1049f9d94e45ce24dd97d7a992b19111cf64203",
+    "blob": "4c16e5a6d89ce43db105a0f852bef4777e64433c",
+    "file": "sources/1066/README.md"
+  },
+  {
+    "pr": 1066,
+    "path": "analysis/evidence/r12/native-left-companion-permutation-obstruction/replay.mjs",
+    "head": "d1049f9d94e45ce24dd97d7a992b19111cf64203",
+    "blob": "6be56dca19322ae862947b2b42184dfa391a3238",
+    "file": "sources/1066/replay.mjs"
+  },
+  {
+    "path": "docs/THEOREM_INDEX.md",
+    "head": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "blob": "791ffb9ed0f719162480db034a137a1385d6b160",
+    "file": "sources/authority/THEOREM_INDEX.md"
+  },
+  {
+    "pr": 1061,
+    "path": "analysis/evidence/r12/fixed-j9-k50-p14-complete/README.md",
+    "head": "afd420ae9135f3966ede50f2ea82d8b5445c80f2",
+    "blob": "02235b3c62dbcb023a04fdd172ccfab6d4e64043",
+    "file": "sources/1061/README.md"
+  },
+  {
+    "pr": 1061,
+    "path": "analysis/evidence/r12/fixed-j9-k50-p14-complete/join-output.txt",
+    "head": "afd420ae9135f3966ede50f2ea82d8b5445c80f2",
+    "blob": "69b8bb7b10f90362368b334416731c23daa383ab",
+    "file": "sources/1061/join-output.txt"
+  },
+  {
+    "pr": 1061,
+    "path": "analysis/evidence/r12/fixed-j9-k50-p14-complete/join50.py",
+    "head": "afd420ae9135f3966ede50f2ea82d8b5445c80f2",
+    "blob": "625dbe76cad2cc7a857314ce94c7f5da5ebadd6d",
+    "file": "sources/1061/join50.py"
+  },
+  {
+    "pr": 1061,
+    "path": "analysis/evidence/r12/fixed-j9-k50-p14-complete/k50_quartic.py",
+    "head": "afd420ae9135f3966ede50f2ea82d8b5445c80f2",
+    "blob": "4102c245c92d02fdbe80e4d779626cafb952e9cc",
+    "file": "sources/1061/k50_quartic.py"
+  },
+  {
+    "pr": 1061,
+    "path": "analysis/evidence/r12/fixed-j9-k50-p14-complete/quartic20.out",
+    "head": "afd420ae9135f3966ede50f2ea82d8b5445c80f2",
+    "blob": "9bef42639f7f62899e46130a906add2714b77d7c",
+    "file": "sources/1061/quartic20.out"
+  },
+  {
+    "pr": 1061,
+    "path": "analysis/evidence/r12/fixed-j9-k50-p14-complete/quartic40.out",
+    "head": "afd420ae9135f3966ede50f2ea82d8b5445c80f2",
+    "blob": "b9a81a3ebc47b992376a455f78cc7dee4ab435df",
+    "file": "sources/1061/quartic40.out"
+  },
+  {
+    "pr": 1061,
+    "path": "analysis/evidence/r12/fixed-j9-k50-p14-complete/raw_k50_quartic.py",
+    "head": "afd420ae9135f3966ede50f2ea82d8b5445c80f2",
+    "blob": "868a9cb8f4c68d7b6ec9d8871a228f39ddf8cde4",
+    "file": "sources/1061/raw_k50_quartic.py"
+  },
+  {
+    "pr": 1062,
+    "path": "analysis/evidence/r12/native-release-left-true-fourier-mass/README.md",
+    "head": "29c02f13cac6ed598a1abd7fe523678f442a792d",
+    "blob": "00ef98bec7d106483f251ce7353124ec16c3fbf8",
+    "file": "sources/1062/README.md"
+  },
+  {
+    "pr": 1062,
+    "path": "analysis/evidence/r12/native-release-left-true-fourier-mass/replay.mjs",
+    "head": "29c02f13cac6ed598a1abd7fe523678f442a792d",
+    "blob": "34c33fe0d205c486901cb4fb9395fadb304cda23",
+    "file": "sources/1062/replay.mjs"
+  },
+  {
+    "pr": 1056,
+    "path": "analysis/evidence/r12/native-two-physical-fourier-channels/README.md",
+    "head": "f656111e0fb8880e8b2d6c873b41ff68a8275f26",
+    "blob": "1a5accef66f152a95ec2feb4b981b7ac7af3cea1",
+    "file": "sources/1056/README.md"
+  },
+  {
+    "path": "analysis/native-j9-p13-complete-key-partition/remaining20_5.out",
+    "blob": "66068515281d615871c05d634cd935633e422f96",
+    "pr": 972,
+    "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+    "file": "inputs/ledgers/972.out",
+    "inherited_wave": 18
+  },
+  {
+    "pr": 979,
+    "head": "a4977e47d2e4c4bf9b51eaf691948b38cd943738",
+    "path": "analysis/native-k50-p14-rank-one-ancestor/replay-output.txt",
+    "blob": "5a7c6e2fc20a653a5397bfcc9c988a9137adde7a",
+    "file": "inputs/ledgers/979.out",
+    "inherited_wave": 19
+  },
+  {
+    "path": "analysis/native-index12-14-sixth-rank-zero/rankzero_sixth.py",
+    "head": "a940765311fdfbbdb1c9a964adacaa606fe69c95",
+    "blob": "657adb3ce7cd789a41e1f42b08ad89c96b9cb801",
+    "pr": 701,
+    "file": "inputs/raw-stack/sources/701/rankzero_sixth.py",
+    "inherited_wave": 29
+  },
+  {
+    "path": "analysis/r10_three_native_fifth_lift_censuses/replay.py",
+    "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+    "blob": "4c57415427658f58be4efb616a771a3ba3ca55af",
+    "pr": 205,
+    "file": "inputs/raw-stack/sources/205/replay.py",
+    "inherited_wave": 29
+  },
+  {
+    "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/ramified.py",
+    "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+    "blob": "02c01b7acf71a29916fcf21407b3e48e46b1e25f",
+    "pr": 205,
+    "file": "inputs/raw-stack/sources/205/frozen/ramified.py",
+    "inherited_wave": 29
+  },
+  {
+    "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/final_cpp_canonical.json",
+    "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+    "blob": "bdabf88c71afebf15d5d1afe687163e7bb321a13",
+    "pr": 205,
+    "file": "inputs/raw-stack/sources/205/frozen/final_cpp_canonical.json",
+    "inherited_wave": 29
+  },
+  {
+    "pr": 1049,
+    "path": "analysis/evidence/r12/fixed-j9-k50-33-images/k50_batch.out",
+    "head": "8af3bd5d1257523e744e05de37bac74f8a733d49",
+    "blob": "c72d6a92699bae7c77dee18e79a095e62b3a26c0",
+    "file": "inputs/ledgers/1049.out",
+    "inherited_wave": 30
+  },
+  {
+    "pr": 1058,
+    "path": "analysis/evidence/r12/fixed-j9-k50-all-m8/k50_m8.py",
+    "head": "4fdeed5353503af244c6618720f853a111c9d99e",
+    "blob": "c85880f6e2a0a01044e67fefffa2e8c85948913d",
+    "file": "inputs/ledgers/k50_m8.py",
+    "inherited_wave": 31
+  },
+  {
+    "pr": 1058,
+    "path": "analysis/evidence/r12/fixed-j9-k50-all-m8/m8-summary.txt",
+    "head": "4fdeed5353503af244c6618720f853a111c9d99e",
+    "blob": "a2af3bc78aa54647ff264dbbd6432bc9b767fce6",
+    "file": "inputs/ledgers/m8-summary.txt",
+    "inherited_wave": 31
+  },
+  {
+    "pr": 1071,
+    "path": "analysis/evidence/r12/hc-a-exact-tail-and-moving-cutoff/README.md",
+    "head": "7f3cd6f9d4f903bdd59868144fff7201ea992336",
+    "blob": "780b4d4a38067ee750a1f418405eeec2929d7ff5",
+    "file": "sources/1071/README.md"
+  },
+  {
+    "pr": 1071,
+    "path": "analysis/evidence/r12/hc-a-exact-tail-and-moving-cutoff/replay.py",
+    "head": "7f3cd6f9d4f903bdd59868144fff7201ea992336",
+    "blob": "41713a5f58879786b34f58e92e27af9939f5519b",
+    "file": "sources/1071/replay.py"
+  }
+]

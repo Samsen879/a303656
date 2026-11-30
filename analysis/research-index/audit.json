@@ -3454,6 +3454,38 @@
         1063,
         1064
       ]
+    },
+    {
+      "wave": 32,
+      "manifest": "wave-32/manifest.json",
+      "source_map": "wave-32/source-map.json",
+      "verified": {
+        "1061": {
+          "nonempty_charts": 211,
+          "p14_count": "31*11^36",
+          "independent_raw_controls": 4,
+          "scope": "two quartic chart digests; independent full 211-chart regeneration outstanding in audit lane, 165 compact rows inherited from publisher"
+        },
+        "1066": {
+          "scope": "full finite literal slice and two compatible swaps; no true tail bound"
+        },
+        "1071": {
+          "X": 2048,
+          "bad_label_incidences": 6501,
+          "methods": [
+            "odd factorization",
+            "prime windows"
+          ],
+          "scope": "independent cutoff first-moment control; true lower tail open"
+        }
+      },
+      "release_side_followups": [
+        1070,
+        1074,
+        1075,
+        1076,
+        1077
+      ]
     }
   ]
 }

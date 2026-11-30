@@ -1,0 +1,98 @@
+{
+  "check": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "check.py"
+    ],
+    "cwd": ".",
+    "elapsed_seconds": 0.6824,
+    "exit_code": 0,
+    "receipt_sha256": "27c679435f2ecfb8f3a8bb68b0822d617cebd9d5696be1907e1f52a416c56646"
+  },
+  "1062": {
+    "command": [
+      "node",
+      "sources/1062/replay.mjs"
+    ],
+    "cwd": ".",
+    "elapsed_seconds": 0.0923,
+    "exit_code": 0,
+    "receipt_sha256": "8e76c108217dab815d591e47840a1886933d6e116407290d5dcde769a33e426c"
+  },
+  "1066": {
+    "command": [
+      "node",
+      "sources/1066/replay.mjs"
+    ],
+    "cwd": ".",
+    "elapsed_seconds": 0.1293,
+    "exit_code": 0,
+    "receipt_sha256": "61df3b473bf981055ebded04a7ebe302e9931e2c915a374d29cf50872e592037"
+  },
+  "1071": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1071/replay.py"
+    ],
+    "cwd": ".",
+    "elapsed_seconds": 0.081,
+    "exit_code": 0,
+    "receipt_sha256": "497382403eaf390f64144574b8cf54b665727e1b365c41f7dfc9961d828f6a35"
+  },
+  "1061-raw": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "../../../wave-32/sources/1061/raw_k50_quartic.py",
+      "../../../../evidence/771"
+    ],
+    "cwd": "../wave-29/sources/1021",
+    "elapsed_seconds": 0.5891,
+    "exit_code": 0,
+    "receipt_sha256": "d55ad11ab451ac60d8abe3bda1d8ba5ce23b3e02717acb43cd7912b399cb37a1"
+  },
+  "join-invalid-input": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "check.py",
+      "--m8-rows",
+      "inputs/ledgers/1049.out"
+    ],
+    "cwd": ".",
+    "elapsed_seconds": 0.5931,
+    "exit_code": 1,
+    "receipt_sha256": "e2201fa4e56511c263ff4db02a69885b3db8a777ac8afdf06dbaa50ce36925b0"
+  },
+  "quartic20-bank2-bounded": {
+    "command": [
+      "timeout",
+      "40s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1061/k50_quartic.py",
+      "../wave-30/sources/1049/k50_batch.py",
+      "../wave-30/sources/1049/k50_979_pinned.py",
+      "../../evidence/771",
+      "20",
+      "2"
+    ],
+    "cwd": ".",
+    "timeout_seconds": 40,
+    "exit_code": 124,
+    "stdout_bytes": 0,
+    "matched_digest": null
+  }
+}

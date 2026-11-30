@@ -1,0 +1,37 @@
+{
+  "base_snapshot": "wave-30/dependencies.json",
+  "direction": "from prerequisite to dependent result",
+  "edges": [
+    {
+      "from": 1059,
+      "to": 1070,
+      "type": "mathematical_continuation",
+      "scope": "full literal h82 to h81, same C"
+    },
+    {
+      "from": 1061,
+      "to": 1074,
+      "type": "frozen_executable_input",
+      "scope": "p14 method adaptation to distinct K5 key, not counted with K9"
+    },
+    {
+      "from": 1071,
+      "to": 1077,
+      "type": "mathematical_premise",
+      "scope": "moving-cutoff native full labels; true lower-tail conclusion open"
+    },
+    {
+      "from": 1073,
+      "to": 1075,
+      "type": "mathematical_comparison",
+      "scope": "same native rank pencil; different cubic factorizations"
+    },
+    {
+      "from": 1072,
+      "to": 1076,
+      "type": "mathematical_comparison",
+      "scope": "same literal near-axis band; limits of envelope batching"
+    }
+  ],
+  "not_git_ancestry": true
+}
