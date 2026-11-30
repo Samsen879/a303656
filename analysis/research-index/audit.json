@@ -4612,6 +4612,27 @@
           "kind": "tilt is blind to small moving CRT scarcity cells"
         }
       ]
+    },
+    {
+      "wave": 77,
+      "manifest": "wave-77/manifest.json",
+      "source_map": "wave-77/source-map.json",
+      "verified": [
+        "#1327: different marking primes multiply budgets, while same-prime overlap is constrained by actual multiplicative order.",
+        "#1324: 128 nodes and exactly 1,331 p16 keys; 605 p17 failures, 726 p19 failures; independent native-address binding. No entire chart claim."
+      ],
+      "release_side_followups": [
+        {
+          "from": 1327,
+          "to": 1323,
+          "kind": "additional high prime-power depth compression"
+        },
+        {
+          "from": 1324,
+          "to": 1319,
+          "kind": "full two-dimensional footprint of the specified zero address"
+        }
+      ]
     }
   ]
 }

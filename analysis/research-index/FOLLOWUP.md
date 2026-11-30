@@ -1,5 +1,7 @@
 # 发布时增补
 
+Verify valuation-depth pair compression and the one complete literal K5(9) zero address.
+
 Verify near-square-root false-pass L² transfer and the blind soft-root statistic across genuine refining cells.
 
 Verify the true conditional-mean martingale and exact finite physical atlas.

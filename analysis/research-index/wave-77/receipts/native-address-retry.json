@@ -1,0 +1,23 @@
+{
+  "id": "native-address-retry",
+  "argv": [
+    "timeout",
+    "330",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "native-address.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 287.35694,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/native-address-retry.stdout",
+    "sha256": "2ee4b16075462144262e3aa6dc5069a3dde0aa41ed098e8afbab28c9a17041d7"
+  },
+  "stderr": {
+    "path": "receipts/native-address-retry.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
