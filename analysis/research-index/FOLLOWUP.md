@@ -1,5 +1,7 @@
 # 发布时增补
 
+**Wave 158 independently replayed.** #1750 all-inert high valuation tail bridge, exact actual (25,5)/(41,13) controls and remaining first-order low tail; #1751 direct two-square equivalence with all-height exclusion at protected phase 205 and an auxiliary genuine control; #1742 actual quadratic half-class criterion, no literal certificate. Eight immutable pins and four full receipts replayed.
+
 **Wave 157 independently verified.** #1738 joint-order atoms, #1739 two real target valuation cases (3,1) and (2,1), #1740 full two-case exact integer experiment with 3,188,646 original C=1 candidates and no r|A. Root also reran an independent, safe necessary half-sum checker in both branches. Seven pinned blobs and five receipts, with fast controls replayed. No claim about extra C or the sixth original true row.
 
 **Wave 156 independently replayed.** #1735 confirms literal Gaussian orientation labels and distinct same-residue controls; #1736 true relation-lift counting and ordinary false lifts; #1737 integer-center signed gap and failed endpoint next digit 49. Eight immutable pins/four receipts. No actual tenth H91 item, no literal rank-7 decision, and no actual zero-rate improvement.

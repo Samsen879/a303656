@@ -6495,6 +6495,33 @@
           "kind": "whole original odd blocks"
         }
       ]
+    },
+    {
+      "wave": 158,
+      "manifest": "wave-158/manifest.json",
+      "source_map": "wave-158/source-map.json",
+      "verified": [
+        1742,
+        1750,
+        1751
+      ],
+      "release_side_followups": [
+        {
+          "from": 1742,
+          "to": 1735,
+          "kind": "global rank-seven orientation obstruction"
+        },
+        {
+          "from": 1750,
+          "to": 1748,
+          "kind": "all-prime height transfer"
+        },
+        {
+          "from": 1751,
+          "to": 1734,
+          "kind": "new method independent of matched center"
+        }
+      ]
     }
   ]
 }
