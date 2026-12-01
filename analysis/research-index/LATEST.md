@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 283 independently verifies split-five #2368, all real X at s=66 with improved strict 224.202280465631 ppm. Actual base-3 order may quadruple; only the frozen upper envelope doubles. Parity follow-on and s=65 are outside this seal.
+
 Wave 282 verifies the original signed endpoint cutoff #2353 with atoms and exact phase gates, and independently validates the full-divisor turning chamber at depth X^(7/10). The signed complementary region remains open.
 
 Wave 281 checks #2341/#2346 and independently verifies the exact signed bounded conductor/frequency estimate on fixed smooth bulk, including shared-prime rows; high frequencies, off-bulk and every-window Boolean bound remain open.
