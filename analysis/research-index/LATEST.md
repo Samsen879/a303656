@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Web R6 Q1 exact caps 224.202112441697 ppm at s65 and 224.202331699700 ppm at s64, separately confirmed; no tighter s63 transfer. Complete native archive and 27 receipts.
+
 Independently confirmed #2396 at s63 and 224.203038063908 ppm, earlier/looser; conditional matching of #2394 is distinct. Shared-active and phase-strip extension #2390 certified in original ranges.
 
 Independently verified #2394 at s=64/224.202489201373 ppm, true floor denominator; onset earlier than #2384 but cap looser. Exact matching input boundary only; both inherited transient charges and native retained guard passed.

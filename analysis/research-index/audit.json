@@ -10727,6 +10727,33 @@
           "actual shared modulus branches"
         ]
       ]
+    },
+    {
+      "wave": 291,
+      "manifest": "wave-291/manifest.json",
+      "source_map": "wave-291/source-map.json",
+      "verified": [
+        2384,
+        2394,
+        2396
+      ],
+      "release_side_followups": [
+        [
+          "2384",
+          "291",
+          "stronger same-onset Q1 comparison"
+        ],
+        [
+          "2394",
+          "291",
+          "independent Fourier endpoint comparison"
+        ],
+        [
+          "291",
+          "Q1",
+          "exact native source archive and directed integration"
+        ]
+      ]
     }
   ]
 }
