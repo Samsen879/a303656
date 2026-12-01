@@ -1,0 +1,19 @@
+{
+  "id": "pr2130",
+  "argv": [
+    "bash",
+    "-c",
+    "cd sources/2130 && python3 -B wave248_cross_resultant.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 80.904077,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2130.stdout",
+    "sha256": "e1de9b9f94692953f8be0d905d799f7a45fa9cb0a88d424deaf3c2543221eab1"
+  },
+  "stderr": {
+    "path": "receipts/pr2130.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
