@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Verify quintic rational Kummer exclusion and native extinction split
+
 Verify quartic rational Kummer exclusion and posterior local-profile variance
 
 Verify low-degree rational Kummer exclusion and complete local L2 profile tail

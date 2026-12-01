@@ -1,0 +1,21 @@
+{
+  "wave":140,
+  "priority":[367,356,693,"765–774"],
+  "results":{
+    "1675":{"head":"6c5bf3d44ee71ee2921ea3a75f3d69a0dab62d58","status":"all quintic types and actual-divisor obstructions independently checked","rational_reduced_degrees_excluded":[0,1,2,3,4,5],"remaining_degrees_if_trace_exists":[6,16],"mod8_near_remote":[[0,0],[8,16],[8,16]],"literal_false_positive_checked":true,"global_Kummer_realization":"open","full_dyadic_image":"pinned #1655 rerun passed"},
+    "1674":{"head":"d424a6f1c64204019ff4058943373ab21f732656","status":"necessary simultaneous gate and both directions of local Hellinger criterion verified","depth_variance_addition_upper":"4/(p^2-1)","history_controls":4,"local_almost_sure_positivity":"open","true_zero_rate":"open"},
+    "1673":{"head":"06c2adecb9a5fe0894b7cdf13742f0bc9296e415","status":"cutoff arithmetic, three original-coordinate Pell roots, and bundled frozen controls checked","cutoff":"Z>20000 max(M0,D^3) B^3","real_root_cubic_sharpness":true,"new_protected_integer_witness":false}
+  },
+  "dependency_edges":[
+    {"from":1675,"to":1669,"kind":"proof_and_frozen_input","scope":"lower degrees, identical J and branch evaluations"},
+    {"from":1675,"to":1658,"kind":"mathematical","scope":"specified Kummer sign and rational branch degrees"},
+    {"from":1675,"to":1655,"kind":"comparison_and_replay","scope":"genuine unrestricted dyadic image"},
+    {"from":1674,"to":1671,"kind":"mathematical","scope":"normalized posterior and relative tail bound"},
+    {"from":1673,"to":1670,"kind":"mathematical","scope":"affine residual classification"},
+    {"from":1673,"to":"bundled frozen orbit and nine/47 verifier","kind":"frozen_input","scope":"both bundled scripts replayed"}
+  ],
+  "git_ancestry_audited":false,
+  "retained_asymptotic":1529,
+  "retained_effective":{"pr":1629,"threshold":"2^(2^328)","caps_ppm_even_odd_overall":["225.002196400802","226.887315867680","224.202377299180"]},
+  "literal_rank7_C":"UNKNOWN"
+}

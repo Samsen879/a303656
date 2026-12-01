@@ -1,5 +1,7 @@
 # 发布时增补
 
+Verify quintic rational Kummer exclusion and native extinction split
+
 Verify quartic rational Kummer exclusion and posterior local-profile variance
 
 Verify low-degree rational Kummer exclusion and complete local L2 profile tail

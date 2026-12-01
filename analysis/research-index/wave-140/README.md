@@ -1,0 +1,51 @@
+# A303656 independent audit · Wave 140
+
+## #1675 · Actual rational degree five excluded
+
+**Verified.** The literal class is \(s_*=[-F(0)/d]\) on \(y^2=-dF(d)\), with \(F=Jg\). The coordinate change \(u=-F(0)/d\) sends the base point to the new infinity. The two old infinities are conjugate and together form a pair excluded by reduction. The remaining branch coordinates have rational degrees 6 and 27. For an actual rational reduced quintic support \(q\), \(q(0)\ne0\) and \(\gcd(q,F)=1\). By the descent evaluation of Wave 138, its odd degree requires \(-q(\theta)/q(0)\) to be square at every branch coordinate \(\theta\). Separately, \(y^2=-dF(d)\) must hold in the support algebra, including for roots in extensions of \(\mathbb Q_2\).
+
+The two unramified \(g\)-components have residue degrees 8 and 19, so primitive degree-five \(q\) is a unit there. The valuation \(c=v_2(q(0))\) must be even. Normalize by its odd part, so the polynomial reads \(2^c+Md+Ld^2+Nd^3+Bd^4+Ad^5\). Inverse binary Frobenius and the Artin–Schreier trace test independently enumerate the entire mod-8 table. The \((\text{near},\text{remote})\) counts are \((0,0),(8,16),(8,16)\) for \(c=0,2,\text{even}\ge4\). All types have \(4\mid M,A\). Near types have \(L\equiv7\bmod8\) and \(4\mid N,B\). Remote types have \(B\equiv3,7\bmod8\) and \(2\mid N\).
+
+### Even cluster at the near branch root
+
+For a near type with \(c\ge4\), substituting \(d=4x\) and dividing by 16 gives an integral polynomial of reduced degree two. The Newton polygon therefore gives exactly two roots of \(q\) with valuation at least 2, with multiplicities. Their monic product \(U\) is defined over \(\mathbb Q_2\) by valuation invariance and is integral. Long division gives \(q=UH\) with \(H\) integral, and reduction \(q\bmod2=d^2\) gives \(H(0)\) odd. At the literal near branch root \(\rho_0=12\bmod32\), writing \(F=(d-\rho_0)\ell\) gives \(\ell(0)\) a unit since \(v_2(F(0))=v_2(\rho_0)=2\).
+
+The norm over the even cluster of the curve value equals \(U(0)U(\rho_0)\prod_\xi\ell(\xi)\). The actual divisor makes this a square, also with multiplicities, by taking the norm of the ordinate squared in each residue field. Dividing by the required Kummer square at \(\rho_0\) gives the class \(-H(0)\prod_\xi\ell(\xi)/H(\rho_0)\). Both the quotient of the \(H\)-values and the even norm product are \(1\bmod4\), so the class is \(-1\bmod4\), impossible. This argument permits an irreducible conjugate pair in the cluster. At \(c=2\), the direct evaluation gives normalized \(-q(\rho_0)/q(0)\) in \(3,7\bmod8\).
+
+### Remote root depths
+
+Let \(A=2^s h\) with \(s\ge2\), \(h\) odd. On setting \(d=r/2^s\) the normalized polynomial has a unique simple unit root. The relation after dividing the scaled polynomial by \(r^4\) is
+\[
+hr+B+e(r)=0,\quad
+e(r)=2^sN/r+2^{2s}L/r^2+2^{3s}M/r^3+2^{4s}2^c/r^4 .
+\]
+Even \(N\) gives \(e(r)=0\bmod8\) at every depth under review. Thus \(r=-B/h\bmod8\), and the simple rational 2-adic coordinate forces an actual \(\mathbb Q_2\) ordinate. The lifted far branch root satisfies \(\rho_\infty=r_\infty/16\), \(r_\infty=-1\bmod8\), and the quotient of \(2^{20}J(r/16)\) by \(r-r_\infty\) is \(r^5\bmod8\).
+
+| \(s\) | Independently checked obstruction |
+|---:|---|
+| 2 | Both normalized \(J/d^5,g/d^{27}\) have unit 5. The curve therefore forces \(r=7\), hence \(h=B\) mod 8. At \(\rho_\infty\), removing even powers leaves the Kummer unit \(5h\), forcing \(h=5\), incompatible with \(B=3,7\). |
+| 3 | The curve has odd valuation \(-99\) from the leading degree-five term of \(J\). |
+| 4 | The curve class is \(-r(r-r_\infty)\). Subtract the actual root equation at \(r\) from the Kummer bracket \(h r_\infty+B+e(r_\infty)\). The quotient of the difference by \(r_\infty-r\) is \(h\bmod8\). After using \(h\equiv-B/r\), the ratio of Kummer to curve classes is \(B\) times a square. Exact equality \(r=r_\infty\) would require the sextic branch factor in a rational quintic. |
+| 5 | At the far branch point the Kummer unit is \(-B+2h\), always 3 or 7 mod 8. |
+| 6 | The normalized \(J/(J_6 d^6)\) is 5 and \(g/d^{27}\) is 1, giving curve unit 3. |
+| \(\ge7\) | Both normalized units are 1, giving curve unit 7. |
+
+The original false-positive polynomial \(16+20d+7d^2+4d^5\) passes the two field tests and both branch evaluations using independently lifted roots. This is compatible with the even-cluster obstruction because the polynomial fails to be actual support. Both original \(d=-16,-320\) give actual \(\mathbb Q_2\) points. The single-point near test passes, while the two-point sign test exhibits the even-cluster obstruction. This exhausts the literal rational degree-five case at arbitrary height and denominator. Combined with #1669, a rational trace, if it exists, must have reduced degree 6–16. The full local preimage from #1655 was separately replayed with depths \(11,16,26,\ge40\) and its matching divisor checksum. Global realization, Selmer membership, and literal \(C\) remain open. [Pinned #1675 proof](https://github.com/Samsen879/a303656/blob/6c5bf3d44ee71ee2921ea3a75f3d69a0dab62d58/analysis/analysis/genus16-quintic-kummer-exclusion/README.md)
+
+## #1674 · Simultaneous Wieferich gate and the exact local entry criterion
+
+Fix the complete zero array. In the ordered history, a smaller prime \(q<p\) reads profinite exponent moduli supported on \(q^{k-1}(q-1)\), which are prime to \(p\). Thus no history weight alters the independent uniform \(p\)-adic exponent components. Conditional on the residue-order phases, odd-prime order lifting makes the axis of lower depth \(w_p\) uniform on its full \(p^{w_p}\) coset. Its independent sum with the other axis is uniform over the same lifts. Therefore the actual ratio \(R_p\) is exactly its depth-\(w_p\) projected ratio. Since 2 is a \(p\)-adic unit, the valuations for 9 and 25 are those for 3 and 5. A zero factor is possible only at a simultaneous Wieferich prime, in a nonzero target class, with the old posterior concentrated in that one residue class. Even these conditions are only necessary. The conditional probability of such an extinction at that step is at most \(1/(p-1)\). In particular the base-3 exceptional behavior at 11 is repaired by the other axis.
+
+For untouched target \(p\) with nonzero zero-indicator complement, the mod-\(p\) mean of \(R_p\) in class \(a\) is \((1+1/p-m_a)/b_p\), where \(m_a\) is the actual prior-history label mass. If \(z_p=1\), the ratio is identically one. The variance of those means is exactly \(T_p\). Within the nonzero class \(a\), the surviving same-class mass is between 0 and \(m_a\) and has conditional expectation \(m_a/(p+1)\), by the even-valuation density after one mandatory \(p\) factor. Its second moment is at most \(m_a^2/(p+1)\). Averaging over \(a\) and restoring the factor \((1+1/p)/b_p<2\) gives the additional variance at most \(4/(p^2-1)\), with exact zero when \(w_p=1\). The extra variances are summable.
+
+For the Hellinger condition use bounded normalized ratios \(0\le R_p\le2\) with conditional means one and set ratios to one after absorption. The defect \(1-\mathbb E[\sqrt{R_p}\mid\mathcal F_{p-}]\) equals half the conditional squared deviation of \(\sqrt{R_p}\) and is comparable to \(v_p=\operatorname{Var}(R_p\mid\mathcal F_{p-})\) by division by \((1+\sqrt{R_p})^2\). The conditional square-root mean is at least \(1/\sqrt2\), so the compensated product is a well-defined nonnegative martingale. If \(\sum v_p=\infty\), the compensator product tends to zero and the martingale converges to a finite value, forcing the limit of \(V_Y\) to vanish. Conversely, stopping the differences \(R_p-1\) at bounded predictable variance gives convergence of the difference sum and finiteness of its realized square sum on \(\sum v_p<\infty\). On a path without any zero ratio, the logarithmic remainder is then summable and the product is strictly positive. Summable deep variance makes \(\sum v_p\) finite exactly when \(\sum T_p\) is finite. [Kabanov–Liptser–Shiryaev, predictable Hellinger framework](https://www.mathnet.ru/php/archive.phtml?jrnid=sm&option_lang=eng&paperid=2679&wshow=paper)
+
+The Wave 139 relative tail bound gives the infinitely-often entry equivalence for each fixed \(0<\beta<1/3\). The entropy increment controls \(\sum \mathbb E[V_{p-}T_p]\), with the \(V_{p-}\) factor retained. The unweighted collision sum and the actual extinction behavior at candidate primes remain open. The theorem concerns the local even-exponent profile. It gives no new true-integer zero-density result. The independent \(7\cdot19^2\) CRT histogram matches every one of the 361 depth lifts for each of the four histories and reproduces all four exact variances. [Pinned #1674 proof](https://github.com/Samsen879/a303656/blob/d424a6f1c64204019ff4058943373ab21f732656/analysis/analysis/native-even-profile-extinction-criterion/README.md)
+
+## #1673 · Optional cubic cutoff control
+
+The coefficient estimate \(G>12Z^2\) follows even with \(d>96\), \(|\tau|\le4B\), and \(Z\ge16B\). The residual bound divided by this lower bound gives the claimed spacing \(20000B^3/Z\). If the ordinate is integral, the \(1/M_0\) denominator grid forces exact equality to \(G\) above the cutoff. The affine residual is nonzero when \(j=0\), and otherwise the integer \(50D^2\Delta\) has the claimed 11-adic valuation by the distinct even/odd possibilities and the nonsquare unit \(9/50\bmod11\). This puts its only root below \(20000D^3B^3\) using \(|j|\ge1/D\). Independent original-coordinate quartic multiplication confirms the first three Pell roots and their nonintegrality. The frozen bundled replay passes the offset controls, original nine positive identities, 47 negative blocks and \(e=73\). The cubic sharpness statement is for the real residual root, with no new integer witness. [Pinned #1673 proof](https://github.com/Samsen879/a303656/blob/06c2adecb9a5fe0894b7cdf13742f0bc9296e415/analysis/analysis/h91-variable-affine-cubic-height-cutoff/README.md)
+
+## Replay and retained records
+
+Run **python3 -I -B check.py --full** here. The checker verifies ten pinned blobs and five receipts, including the dyadic regression. The original #367, #356, #693 and #765–774 scopes, #1529 asymptotic record, and #1629 effective caps carry forward.
