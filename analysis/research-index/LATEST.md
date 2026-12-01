@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 261:** independently verified #2214 M1 s=70 (224.202350191918 ppm for every real X≥2^(2^70)); #2208 literal original seven-row D=1; #2204 separate s=75 replay. See wave-261-provision.md for the pinned M1 archive.
+
 **Wave 260:** independent signed-CRT endpoint proof audit #2198 (the second Bettin–Chandee term is U^(7/8)V; published share 76.910454%, preprint-dependent 77.098040%); replay of #2185 and #2192 exact certificates and #2172 corrected CRT roots; scoped #2197 H91 all-frozen-preimages veto.
 
 Independently verified the two earlier real-window gates and literal exact-inert-support switch; pure s75 and Boolean pair remain open.

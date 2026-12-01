@@ -1,0 +1,20 @@
+{
+  "id": "pr2208",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2208/M6_D1_seventh_certificate.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.224095,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2208.stdout",
+    "sha256": "3a997afc27858171c22f200aed90141988bfa6bd05bbb67e1c56384f669807e8"
+  },
+  "stderr": {
+    "path": "receipts/pr2208.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

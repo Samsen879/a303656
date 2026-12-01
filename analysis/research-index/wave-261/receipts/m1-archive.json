@@ -1,0 +1,21 @@
+{
+  "id": "m1-archive",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "archive-replay.py",
+    "--rebuild"
+  ],
+  "cwd": ".",
+  "wall_seconds": 65.750496,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/m1-archive.stdout",
+    "sha256": "eb9b09304ace9833e5eb46e598972942e016e5dfb3a20429d1212da50d51ef27"
+  },
+  "stderr": {
+    "path": "receipts/m1-archive.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
