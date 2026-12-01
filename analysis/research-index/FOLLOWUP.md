@@ -1,5 +1,7 @@
 # 发布时增补
 
+Wave 307 independently certifies #2452's fixed four spans by two finite-difference replays and an independent direct residual product: 262,264 limb indices, common gcd 882 bits, all strict size tests. It certifies #2453's separate signed rational-center gap of 2·3^46189 integer magnitudes, with a literal integral product-pair control failing the original orientation. No general native D=13 conclusion.
+
 Wave 306 independently verifies #2451's physical earlier-onset cap 224.202660556058 ppm at X ≥ 2^(4089·2^50), alongside distinct s=61,62,63 caps and the next tested 4088 endpoint. It verifies #2450's original g=6 all-Brun start-average RMS, not an every-start Boolean result, and #2449's literal nested two-label split-minus point, which the frozen linked probe rejects.
 
 Wave 305 independently verifies the s=62 whole-window caps 224.202762352401 ppm (safe moment) and 224.202659541226 ppm (separate physical moment), with complete native prime-power groups, reservoirs and exact denominator. Relative to Wave 295 and #2418, improvements are 908243 and 1108890 ticks; the draft's alternative dyadic comparison is not the Wave 295 baseline. Earlier onset and s=63 not in this audit.

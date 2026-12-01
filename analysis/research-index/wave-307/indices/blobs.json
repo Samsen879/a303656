@@ -1,0 +1,74 @@
+[
+  {
+    "pr": 2452,
+    "ref": "536cba6e192ab0228cac2ad6a3d0870db005309a",
+    "path": "analysis/d13-wide-residual-stock-aggregate-gcd/README.md",
+    "sha": "3d730bc76b1caaa39957b0cc54ae8eff8fea3c9d"
+  },
+  {
+    "pr": 2452,
+    "ref": "536cba6e192ab0228cac2ad6a3d0870db005309a",
+    "path": "analysis/d13-wide-residual-stock-aggregate-gcd/aggregate.cpp",
+    "sha": "54b727d96f16ac2ac194c96740f4256e7f47bdcb"
+  },
+  {
+    "pr": 2452,
+    "ref": "536cba6e192ab0228cac2ad6a3d0870db005309a",
+    "path": "analysis/d13-wide-residual-stock-aggregate-gcd/masked_crosscheck.py",
+    "sha": "e990cd73e749ef7339fa15efe843662e241f5944"
+  },
+  {
+    "pr": 2452,
+    "ref": "536cba6e192ab0228cac2ad6a3d0870db005309a",
+    "path": "analysis/d13-wide-residual-stock-aggregate-gcd/verify.py",
+    "sha": "b091de5a1207742c5b4405187cb9bc3a8b9f629b"
+  },
+  {
+    "pr": 2453,
+    "ref": "1e7a151faaf64f694856bfee10a4bea12791cecb",
+    "path": "analysis/d13-rational-center-actual-oriented-gap/README.md",
+    "sha": "c12b91867ea4e33848ad091d6ca378cc8a7a1174"
+  },
+  {
+    "pr": 2453,
+    "ref": "1e7a151faaf64f694856bfee10a4bea12791cecb",
+    "path": "analysis/d13-rational-center-actual-oriented-gap/verify.py",
+    "sha": "6502ac63a7b9255ee6dfabd334dcd7f8ddfb3438"
+  },
+  {
+    "pr": 1912,
+    "ref": "f324e758c198af5167200ffcc394164373fe034c",
+    "path": "analysis/analysis/xi-71-block-exact-product-join/README.md",
+    "sha": "547c8caea8761c015bfd542e2c5a16618f9a081e"
+  },
+  {
+    "pr": 1912,
+    "ref": "f324e758c198af5167200ffcc394164373fe034c",
+    "path": "analysis/analysis/xi-71-block-exact-product-join/join.cpp",
+    "sha": "b7fe64e70c3fd706086cc49e758df2437d9e8a39"
+  },
+  {
+    "pr": 1912,
+    "ref": "f324e758c198af5167200ffcc394164373fe034c",
+    "path": "analysis/analysis/xi-71-block-exact-product-join/replay.py",
+    "sha": "0e5532821ac9cdf018e454f9f4d2921a5af611b7"
+  },
+  {
+    "pr": 2444,
+    "ref": "1c8a93834c4f9e07e62276311122bf0cacac336f",
+    "path": "analysis/d13-recover-exact-limb-allocation-by-gcd/README.md",
+    "sha": "d0d26fab3695edd71d1d300e71680969713ac9c9"
+  },
+  {
+    "pr": 2444,
+    "ref": "1c8a93834c4f9e07e62276311122bf0cacac336f",
+    "path": "analysis/d13-recover-exact-limb-allocation-by-gcd/replay.py",
+    "sha": "054523ee7660cc289819493c2360da7fe6a4fc57"
+  },
+  {
+    "pr": 2444,
+    "ref": "1c8a93834c4f9e07e62276311122bf0cacac336f",
+    "path": "analysis/d13-recover-exact-limb-allocation-by-gcd/root-receipt.txt",
+    "sha": "1e13ad31000392253df58e95939ac2e3b5b08322"
+  }
+]

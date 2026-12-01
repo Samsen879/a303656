@@ -11086,6 +11086,25 @@
           "wave-305"
         ]
       }
+    },
+    {
+      "wave": 307,
+      "manifest": "wave-307/manifest.json",
+      "source_map": "wave-307/indices/dependencies.json",
+      "verified": {
+        "2452": "536cba6e192ab0228cac2ad6a3d0870db005309a",
+        "2453": "1e7a151faaf64f694856bfee10a4bea12791cecb"
+      },
+      "release_side_followups": {
+        "2452": [
+          "1912",
+          "2444"
+        ],
+        "2453": [
+          "1912",
+          "2452 (interval comparison only)"
+        ]
+      }
     }
   ]
 }
