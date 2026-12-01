@@ -1,0 +1,22 @@
+{
+  "wave": 270,
+  "heads": {
+    "2275":"0402740eeb117251d37224532cb53dba191524bb",
+    "2271":"df79d5ce84903e20077ee32fe9f92de9cb771e84",
+    "2264":"f4617861689a9744362155a3e76a7e465e476d38",
+    "2268":"138787c867127e6a43ae9eb4607e9b9728a7fd76",
+    "2269":"b5241a685e9239d4a2f46795bfabb517f651b137",
+    "2270":"ffa5debb650fb8ce4bcd655d7f586bd98089785a"
+  },
+  "proof_edges":[[2271,2224,"fixed original D13 orientation"],[2271,2242,"trace neighborhoods"],[2269,2264,"same three frozen source points and stock"],[2270,2262,"earlier exact phase and complete discrepancy"]],
+  "O3":{"initial_head":"1f5e3d072f48fa0673cb8809ba1985084d63c7cc","archive_sha256":"1a09bc97d70513e97b1c4583f182dd18960f4911678fefc61dec2a94bfeceebd","archive_manifest_rows":42,"short_replays":13,"actual_signed_anchors":2,"independent_residual_anchor_bits":419,"literal_C":"unknown","denominators":"full one-sided and two-sided iff conditional on Gaussian representability","new_ecm_or_cf_reruns":false},
+  "D13":{"lean":"4.28.0","lean_exit":0,"negative_mutations_rejected":2,"physical_sixth_row":"open","2264_scope":"16 panels; 3 nonphysical dual-large controls","2269_scope":"85 labelled corrections fail height; seven rows are rational only"},
+  "H91":{"fixed_prefix_candidates":1160,"above_cutoff_prime":20278919,"two_in_window_odd_valuations":true,"tenth_literal":"unknown"},
+  "2270":{"finite_native_scales":3,"analytic_scope":"not audited in this wave","O4_audit":"separate"},
+  "effective_record":{"pr":2219,"earliest_audited_s":68,"cap_ppm":"224.202340770387"},
+  "asymptotic_record":2060,
+  "historical_priorities":[367,356,693,"765–774"],
+  "global_C_T":"unknown",
+  "global_zero_rate":"open",
+  "remote_writes":false
+}

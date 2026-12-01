@@ -1,0 +1,15 @@
+PASS appended archive byte SHA-256, 43 files, 42 manifest rows, three pinned source matches
+PASS A303656_O3_core_verify.py
+PASS gaussian_agent/full_ideal_gate.py
+PASS gaussian_agent/eight_state_audit.py
+PASS gaussian_agent/same_gamma_counterfamilies.py
+PASS gaussian_agent/two_sided_denominator_controls.py
+PASS factor_agent/O3_exact_norm_anchor_verify.py
+PASS factor_agent/Rminus_trace_mixed_verify.py
+PASS conic_agent/two_sided_localization_control.py
+PASS conic_agent/infinite_signed_control.py
+PASS conic_agent/matched_quaternion_counterfamily.py
+PASS conic_agent/genus_one_family_verify.py
+PASS conic_agent/modular_trace_normal_form.py
+PASS paired_conic_decoder.py
+All exact arithmetic replays passed. Literal C as two squares: UNKNOWN.
