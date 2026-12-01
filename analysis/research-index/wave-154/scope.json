@@ -1,0 +1,131 @@
+{
+  "wave": 154,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1727": {
+      "head": "589d6b16215b7dd48e488d3c116a86efe909bab2",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "actual 16417 divisibility veto and smaller whole-block no-veto",
+      "order18_signatures": 243,
+      "forced_factor": 16417,
+      "A_residue": 9356,
+      "local_G_mod_73_squared": [
+        806,
+        5259
+      ],
+      "actual_original_Fano_best": 5
+    },
+    "1729": {
+      "head": "cfa8674233bfd549d08a7d72ba9e4200adc405f1",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "conditional mixed-order local positivity including two balanced ranges",
+      "budget_strict_upper": "9991/10000",
+      "budget_millionth_floor": 999047,
+      "toy_p": 14407,
+      "toy_is_simultaneous_wieferich": false,
+      "maximum_hits": 2,
+      "actual_integer_zero_rate": "open"
+    },
+    "1730": {
+      "head": "fdc2d59d96d9c6b535ea9b23191f47bfee84b3bd",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "three full new matched-center exclusions and protected finite lift, with affine derivative clarification",
+      "excluded_new_slopes": [
+        [
+          10228,
+          5576,
+          2017
+        ],
+        [
+          11528,
+          1676,
+          2017
+        ],
+        [
+          11596,
+          1112,
+          2017
+        ]
+      ],
+      "combined_excluded_with_1724": 7,
+      "remaining_slope": [
+        11252,
+        3016,
+        2017
+      ],
+      "new_digit": 342,
+      "offset_derivative": 1934,
+      "literal_affine_derivative": 31,
+      "affine_correction_digit": 1030,
+      "det_locked_correction_digit": 1730,
+      "independent_protected_precision": 5,
+      "tenth_actual_positive": "open"
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1729,
+      "to": 1726,
+      "head": "de9b5eba88bab0ad8b6cbc7808cc530d03f4a44f",
+      "kind": "mathematical",
+      "scope": "previous mixed budget and largest-block repair"
+    },
+    {
+      "from": 1729,
+      "to": 1684,
+      "head": "0e4be2b37fc484d6853b79b950c81901f709e3b6",
+      "kind": "mathematical",
+      "scope": "fixed-array Haar consequence"
+    },
+    {
+      "from": 1730,
+      "to": 1724,
+      "head": "d9f153a1b825815b59851922fc4ac74500ba0cbe",
+      "kind": "mathematical",
+      "scope": "previous four exclusions and same matched center"
+    },
+    {
+      "from": 1730,
+      "to": "sources/1730/verify_frozen.py",
+      "kind": "frozen_replay_input",
+      "scope": "Pell phase and 48 rows"
+    },
+    {
+      "from": 1730,
+      "to": "sources/1730/verify_nine.py",
+      "kind": "frozen_replay_input",
+      "scope": "nine actual positives and 47 negatives"
+    },
+    {
+      "from": 1727,
+      "to": 1722,
+      "head": "74d7ca7033adfb9c294429a039d540afcdfb19ad",
+      "kind": "mathematical",
+      "scope": "external factor veto on actual even leg"
+    },
+    {
+      "from": 1727,
+      "to": 1718,
+      "head": "8e87bdac11601db3645ebf085466194d06df7961",
+      "kind": "mathematical",
+      "scope": "original C=1 signed normalized blocks"
+    }
+  ],
+  "git_ancestry_audited": false,
+  "retained_asymptotic": 1529,
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}

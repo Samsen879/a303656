@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+**Wave 154 independently replayed.** #1729 mixed balanced-coset budget below 0.9991; #1730 three 2017 center vetoes and genuine fifth carry 342, with separate fixed-coordinate derivative 1934 and anchored affine derivative 31; #1727 independently replays order-18 null and actual order-1026 veto. Eight immutable pins and four replay receipts. No tenth H91 integer item or sixth original Fano item.
+
 **Wave 153 independently replayed.** #1725 verifies exact 18-branch equivalence and Gaussian extraction from a square discriminant; #1726 verifies 8885/9016 conditional mixed local budget; #1728 verifies all 18 indistinguishable by finite local existence, with a true one-chart prime control. Six fixed pins and four full receipts replayed; literal C/T and integer zero rates are open.
 
 **Wave 152 independently replayed.** #1724 excludes four same-center slope families (not off-center squares); #1723 verifies conditional unbounded-row local positivity for two asymmetric-order shapes; #1722 independently enumerates 30 signatures and verifies both literal extraneous-prime vetoes. Eight pins and four full receipts replayed; no new actual integer global claim.
