@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Wave 214 verifies global numerator requirements, scoped derivative controls, H91 kernel >10^203 and rational/polynomial obstructions, and #2036's complementary five-row. Global bounds unchanged.
+
 Wave 213 verifies H91 collision capacities, repaired D=1 controls, three-prime signed census and scoped lower-sieve decomposition. Global bounds unchanged.
 
 Wave 212 independently verifies #2019/#2022 effective H91 cutoff and initial spacing factor >10^112, #2018 literal/125M focused replay, and #2024 all-prime denominator obstruction. Global best unchanged.

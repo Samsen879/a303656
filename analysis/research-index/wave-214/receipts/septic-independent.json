@@ -1,0 +1,19 @@
+{
+  "id": "septic-independent",
+  "argv": [
+    "python3",
+    "-B",
+    "septic_independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.686245,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/septic-independent.stdout",
+    "sha256": "d198c8d7511d328bbb97876f8717cd0c4e1c7eb1770edc817543460076d3bcac"
+  },
+  "stderr": {
+    "path": "receipts/septic-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

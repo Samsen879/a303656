@@ -1,0 +1,19 @@
+{
+  "id": "pr-2029",
+  "argv": [
+    "python3",
+    "-B",
+    "sources/2029/replay.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.648414,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-2029.stdout",
+    "sha256": "1ccc16151a4a88d8ce620b743960964fbf5dbfce1b9c493f0575cd59d75fe267"
+  },
+  "stderr": {
+    "path": "receipts/pr-2029.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

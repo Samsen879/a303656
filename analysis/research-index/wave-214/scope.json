@@ -1,0 +1,311 @@
+{
+  "audited_heads": [
+    {
+      "number": 2029,
+      "head_sha": "76019fc44fa781e7c64ea85d79f32a854fa6dad3",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 2035,
+      "head_sha": "1ff3c928a6ae3fdcb7eb521c59fa76270fabde8d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 2031,
+      "head_sha": "a17550ad8b667b2109e3390d66d5ebeb5f61b5cc",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 2032,
+      "head_sha": "407e5d897f0efbbee60fbf0c8259d106e38e139d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 2034,
+      "head_sha": "afb4a93e0e01bf5e274768710c893144415ba139",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 2036,
+      "head_sha": "105db45436c3239580515dfd484fc87ee2aad705",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417"
+    },
+    {
+      "pr": 2009,
+      "head": "e64dcf2b42957ec07996b9329e74fc1f03ea91fb"
+    },
+    {
+      "pr": 2024,
+      "head": "a6d35e7881e2931fa0fc9ec053e5051b75e8138e"
+    },
+    {
+      "pr": 2025,
+      "head": "02f37da661b5aabe7299897462b2e6ee1d6a663f"
+    },
+    {
+      "pr": 2027,
+      "head": "b7075e80e0883173092ab80053cfb136d918e35c"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "base": 1944,
+      "head": 2029,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 4
+    },
+    {
+      "base": 2024,
+      "head": 2029,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 2025,
+      "head": 2029,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 2029,
+      "head": 2035,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1885,
+      "head": 2031,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "base": 2031,
+      "head": 2032,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 2032,
+      "head": 2034,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 2027,
+      "head": 2036,
+      "status": "diverged",
+      "ahead_by": 6,
+      "behind_by": 8
+    },
+    {
+      "base": 2009,
+      "head": 2029,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    }
+  ],
+  "proof_edges": [
+    [
+      1944,
+      2029,
+      "original Kummer word and rational support"
+    ],
+    [
+      2009,
+      2029,
+      "forced negative G ratio over the G field"
+    ],
+    [
+      2029,
+      2035,
+      "integer numerator square and square-root identity"
+    ],
+    [
+      2031,
+      2032,
+      "uniform individual kernel lower bound used in resultant exclusion"
+    ],
+    [
+      2032,
+      2034,
+      "polynomial classification after rational descent"
+    ]
+  ],
+  "fixed_input_edges": [
+    [
+      1944,
+      2029,
+      "literal coefficients and pinned corestriction code"
+    ],
+    [
+      1944,
+      2035,
+      "literal coefficients and pinned corestriction code"
+    ],
+    [
+      1885,
+      2031,
+      "protected fixed orbit"
+    ],
+    [
+      1885,
+      2032,
+      "protected fixed orbit"
+    ],
+    [
+      1885,
+      2034,
+      "protected fixed orbit"
+    ],
+    [
+      2027,
+      2036,
+      "byte-identical five.py, six.py, joint.py"
+    ]
+  ],
+  "comparison_edges": [
+    [
+      2024,
+      2029,
+      "the numerator-square condition strengthens the earlier partial numerator norm"
+    ],
+    [
+      2025,
+      2029,
+      "positive signed finite panel is strictly weaker"
+    ],
+    [
+      2027,
+      2036,
+      "different physical row and restricted repair family"
+    ]
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "pending_prior": {
+    "1966": [
+      "uniform weighted gap tail",
+      "endpoint shoulder estimates"
+    ]
+  },
+  "results": {
+    "2029": {
+      "status": "proof_and_controls_pass",
+      "denominator": "1416199141317636315306772561",
+      "squares_classes": [
+        1,
+        5
+      ],
+      "scope": "necessary for genuine literal septic with original signed field words"
+    },
+    "2035": {
+      "status": "proof_and_controls_pass_with_prime_7_scope_note",
+      "p7_v_G_at_t": 2,
+      "p7_v_C": 0,
+      "p7_derivative_quotient_depths": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "independent_truncation_identities": 87,
+      "scope": "actual inert primes of C conditional on genuine support"
+    },
+    "2031": {
+      "status": "analytic_proof_and_controls_pass",
+      "kernel_min_exclusive": "10^203",
+      "ansatz_log_kernel_min_exclusive": "10^105",
+      "scope": "fixed H91 orbit, individual squarefree kernel"
+    },
+    "2032": {
+      "status": "proof_and_controls_pass",
+      "squareful_phase": [
+        1485919140,
+        2129858011
+      ],
+      "valuation_two_phase": [
+        1485919140,
+        139009442803937
+      ],
+      "degree_cap": 4,
+      "numerator_and_denominator_cap": 1000000
+    },
+    "2034": {
+      "status": "proof_and_controls_pass",
+      "joint_exact_v2_phase": [
+        "7746345092202937268419016",
+        "11454861165570559458861613"
+      ],
+      "necessary_m_divisor": 357858961,
+      "scope": "denominator budget in reduced Laurent representation; no positive witness"
+    },
+    "2036": {
+      "status": "three_literal_controls_independently_reconstructed",
+      "positive": 465571739,
+      "negative_inert": 455738715,
+      "negative_physical": 3693759963,
+      "positive_rows": [
+        73,
+        1181,
+        29,
+        53,
+        5301533
+      ],
+      "upstream_only_shelves": 37,
+      "upstream_only_join_shelves": 8
+    }
+  }
+}
