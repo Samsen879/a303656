@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Independent Wave 171: #1810 true short-window Kloosterman and corrected Henriot tails plus log^(2 log 2+eps) support, #1809 exact unique four-edge frozen CRT certificate and real residue checks, #1808 independent inclusive Farey successor exact exhaustion. Root replayed nine fixed blobs, four full receipts. No claimed conjecture or zero-rate resolution.
+
 Independent Wave 170: #1806 all-phase cutoff 504821 via five exact CRT conflicts and separate U_j 127/128 argument; #1807 actual direction-average tail and short-window Y²/(X loglog X); #1805 valid factorization-free norm switch and shared Gaussian denominators. Root replayed nine pinned blobs and four complete receipts.
 
 Independent Wave 169: #1800 exact native odd gap true κ construction, #1803 correct Henriot upper-bound use and explicit collision part with stronger lower bound on actual witnesses, #1801 independently complete 16-class/1854912 lifted true valuations and matched inert veto. Root replayed nine immutable source blobs and four receipts. True whole-grid signed term, original C and H91 tenth remain open.
