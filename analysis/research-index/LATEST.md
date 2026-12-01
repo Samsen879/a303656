@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 148 independently replayed.** #1706 has a directed layer obstruction for the named Kummer candidate, not a decision of literal C. #1709 verifies exact digit-bucket support, the 815,409 peak versus 2,466,612,225 grid, independent local extensions, and 98 brute controls. #1708 verifies all-prime shadow classification and 7/8 same-root controls, not a tenth integer positive. Eight pinned blobs and four full receipts were checked.
+
 **Wave 147 independently replayed.** #1699 leaves one degree-16 dyadic residue shape and genuinely realizes its named Q2 ball, not a rational point. #1700 checks conditional two-digit repair, dependency and a 40/43 finite fiber, not actual integer zero rates. #1701 replays 1,295-bit period capture and 135 scoped alternative angles, not a sixth original row. All six pinned blobs and four independent receipts replayed.
 
 **Wave 146 independently replayed.** #1695 excludes rational degrees 11–15 and the J-containing degree 16 branch; four unbranched dyadic shapes remain at this checkpoint. #1696 excludes 32 whole-block allocations at the original Gaussian height, not the 209-bit CRT class. Six immutable source blobs and all five command receipts verified; T, literal C and the sixth genuine original row remain unresolved.

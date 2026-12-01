@@ -1,0 +1,18 @@
+{
+  "id": "pr-1709",
+  "argv": [
+    "node",
+    "sources/1709/verify.js"
+  ],
+  "cwd": ".",
+  "wall_seconds": 1.10489,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1709.stdout",
+    "sha256": "becd7e844a01e1b8a847aab427140870f2ad4cbaf70b13abf967ae50ee6979b5"
+  },
+  "stderr": {
+    "path": "receipts/pr-1709.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

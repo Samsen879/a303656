@@ -1,0 +1,150 @@
+{
+  "wave": 148,
+  "priority": [
+    367,
+    356,
+    693,
+    "765\u2013774"
+  ],
+  "results": {
+    "1706": {
+      "head": "22a18bd8b83f0026e323afacfa03d7ce708eac38",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "proven even-support primewise near-disk condition and exact factor-free necessary aggregate",
+      "literal_C_bits": 832,
+      "only_nontrivial_layer": 2,
+      "old_new_jacobi": [
+        1,
+        -1
+      ],
+      "named_branch_gates_passed": 9,
+      "global_T": "UNKNOWN",
+      "literal_C": "UNKNOWN"
+    },
+    "1708": {
+      "head": "1ee38ea68d8a527a16233b49452a7a621ef3ef65",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "all-prime shadow quartic proof verified, actual synchronized 1439 scope finite and frozen",
+      "prime": 1439,
+      "shadow_roots": [
+        413,
+        1026
+      ],
+      "synchronized_slopes": [
+        7,
+        8
+      ],
+      "two_sign_rejection": [
+        11704,
+        5054,
+        2297
+      ],
+      "actual_coordinate_mod_p3": [
+        1879761660,
+        1448785835,
+        1046358777
+      ],
+      "tenth_integer_row": "open"
+    },
+    "1709": {
+      "head": "cbdf80d4cf709906c1a3e2c7b73ce29fef1af453",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "exact finite CRT support decision and witness under pinned native gate semantics and resource budget",
+      "native_n": 2118637869119,
+      "slice_mod216": 71,
+      "depths": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "axis_periods": [
+        49665,
+        49665
+      ],
+      "raw_cells": 2466612225,
+      "peak_table_cells": 815409,
+      "witness": [
+        16555,
+        0
+      ],
+      "pinned_negative": {
+        "prime": 7,
+        "axes_mod21": [
+          3,
+          0
+        ]
+      },
+      "small_oracle_comparisons": 98,
+      "integer_window_realization": "open",
+      "actual_zero_rate": "open",
+      "independent_witness_lift_valuations": [
+        0,
+        2,
+        0,
+        0
+      ]
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1706,
+      "to": 1703,
+      "head": "f349a8024a57869360ba854b893f2b4c1b6099a8",
+      "kind": "mathematical",
+      "scope": "scalar Jacobi gate and named odd branch evaluations"
+    },
+    {
+      "from": 1706,
+      "to": 1699,
+      "head": "0d55fb49311170b7d78c2eed6a560d23ddc926dd",
+      "kind": "mathematical",
+      "scope": "dyadic mod-16 support ball"
+    },
+    {
+      "from": 1709,
+      "to": 1702,
+      "head": "45cac42d6f2926a7c2aee792188bc537f1662fad",
+      "kind": "mathematical",
+      "scope": "exact finite depth support criterion; digit representation and solver new"
+    },
+    {
+      "from": 1708,
+      "to": 1704,
+      "head": "09a5da98b20ddac45ad2746bd7259103653f164d",
+      "kind": "mathematical",
+      "scope": "shadow quartic and frozen Pell target"
+    },
+    {
+      "from": 1708,
+      "to": 1705,
+      "head": "daa47ee768307f7f2e2e485b683583e2b5e3ebd6",
+      "kind": "mathematical",
+      "scope": "eight slope packet inputs"
+    },
+    {
+      "from": 1708,
+      "to": "sources/1708/verify_frozen.py",
+      "kind": "frozen_replay_input",
+      "scope": "48 rows, 22 bans, exact progression constants"
+    },
+    {
+      "from": 1708,
+      "to": "sources/1708/verify_nine.py",
+      "kind": "frozen_replay_input",
+      "scope": "nine established integer positives and 47 negative blocks"
+    }
+  ],
+  "git_ancestry_audited": false,
+  "retained_asymptotic": 1529,
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}

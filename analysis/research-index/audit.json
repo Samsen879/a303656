@@ -6225,6 +6225,33 @@
           "kind": "literal Xi dissection"
         }
       ]
+    },
+    {
+      "wave": 148,
+      "manifest": "wave-148/manifest.json",
+      "source_map": "wave-148/source-map.json",
+      "verified": [
+        1706,
+        1708,
+        1709
+      ],
+      "release_side_followups": [
+        {
+          "from": 1706,
+          "to": 1703,
+          "kind": "scalar Jacobi denominator gate"
+        },
+        {
+          "from": 1708,
+          "to": 1704,
+          "kind": "shadow quartic"
+        },
+        {
+          "from": 1709,
+          "to": 1702,
+          "kind": "direct finite grid"
+        }
+      ]
     }
   ]
 }
