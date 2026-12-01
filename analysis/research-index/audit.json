@@ -6575,6 +6575,46 @@
           "kind": "actual prime companion"
         }
       ]
+    },
+    {
+      "wave": 161,
+      "manifest": "wave-161/manifest.json",
+      "source_map": "wave-161/source-map.json",
+      "verified": [
+        1763,
+        1765,
+        1766
+      ],
+      "release_side_followups": [
+        [
+          1765,
+          1762
+        ],
+        [
+          1765,
+          1759
+        ],
+        [
+          1766,
+          1761
+        ],
+        [
+          1766,
+          1756
+        ],
+        [
+          1766,
+          1752
+        ],
+        [
+          1763,
+          1758
+        ],
+        [
+          1763,
+          1717
+        ]
+      ]
     }
   ]
 }

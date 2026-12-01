@@ -1,0 +1,172 @@
+{
+  "wave": 161,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1763": {
+      "head": "d27edb7add3881fa41b1ccec8c434797bd4a039e",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "branch": "research/h91-direct-w-same-trace-cyclotomic-filter",
+      "draft": true,
+      "status": "verified conditional branch transfer, two mismatched true traces, and one genuine frozen-phase veto",
+      "phase": 712015,
+      "prime": 1439,
+      "aggregate_valuation": 2,
+      "actual_valuation": 1,
+      "actual_trace_mod_p2": 1789561,
+      "independent_original_rows": 48,
+      "inherited_integer_positives": 9,
+      "inherited_negative_forms": 47,
+      "e73": "replayed",
+      "open": [
+        "other frozen phases",
+        "tenth true positive"
+      ]
+    },
+    "1765": {
+      "head": "5b6f9b99106657f50c83059e9fb926ccbf3451c6",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "branch": "research/native-all-inert-conductor-spectral-tail",
+      "draft": true,
+      "status": "fixed-panel theorem verified with inherited actual fixed-CRT first moment and truncation",
+      "energy_over_mu_square": {
+        "7*11*19": "99844/1625342709375",
+        "7*19*31": "5313038/23235684451875"
+      },
+      "moving_gram": "O(Z^2 log(2Z)/T)",
+      "open": [
+        "actual moving coefficient square error",
+        "nonlocal actual pair residual",
+        "actual zero rate"
+      ]
+    },
+    "1766": {
+      "head": "f64605adb75e2d21a1bc619ffd4fa6f631781e06",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "branch": "research/fano-original-xi-angle-unique-placement",
+      "draft": true,
+      "status": "verified original-height angular veto and at most one known-factor placement per true residual split",
+      "primes": [
+        353,
+        1093,
+        3557,
+        2956614893
+      ],
+      "head_classes_mod_96": [
+        37,
+        49
+      ],
+      "nonempty_residual_head_fibers": 14,
+      "minimum_ratio": "385829/3557",
+      "open": [
+        "existence of an admissible D",
+        "sixth original row"
+      ]
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1765,
+      "to": 1762,
+      "head": "34bf2ab9fb113ca0d06aab1c24f27f0136b20b0b",
+      "kind": "mathematical",
+      "scope": "fixed mixed progressions, joint convolution and depth normalization"
+    },
+    {
+      "from": 1765,
+      "to": 1759,
+      "head": "a8abacd1d265b34a19ee29114a699cac3bbac044",
+      "kind": "mathematical",
+      "scope": "fixed actual progression and truncation"
+    },
+    {
+      "from": 1766,
+      "to": 1761,
+      "head": "31ec347f32e9e53013ad7801d8bb30f581d3251e",
+      "kind": "mathematical",
+      "scope": "original Gaussian weights and oriented factorization"
+    },
+    {
+      "from": 1766,
+      "to": 1756,
+      "head": "46ab8792948322cdea3e8b45e789dd320ae1bf2c",
+      "kind": "mathematical",
+      "scope": "known large valuation-one prime and its orientation"
+    },
+    {
+      "from": 1766,
+      "to": 1752,
+      "head": "9a6f7d7665ea681de825aea0478210932127aae9",
+      "kind": "mathematical",
+      "scope": "native block supports and height interval"
+    },
+    {
+      "from": 1763,
+      "to": 1758,
+      "head": "ca2c5174dcec85cd410a5e023f46185c52e71c65",
+      "kind": "mathematical",
+      "scope": "actual Pell order reduction and selected prime controls"
+    },
+    {
+      "from": 1763,
+      "to": 1717,
+      "head": "c972c9a8812e44acecabd4c681f4ed5fe4a4e1c4",
+      "kind": "fixed replay input",
+      "scope": "byte-equal verify_nine.py and verify_frozen.py from Wave 150"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "prs": [
+        1762,
+        1765
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1761,
+        1766
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1758,
+        1763
+      ],
+      "status": "diverged",
+      "ahead_by": 4,
+      "behind_by": 4,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "retained_asymptotic": {
+    "pr": 1529,
+    "head": "dde725a74d7c85258f0a086ea28888298dd135af",
+    "caps_ppm_overall_fixed": [
+      "224.202027299178",
+      "226.886965867679"
+    ]
+  },
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}
