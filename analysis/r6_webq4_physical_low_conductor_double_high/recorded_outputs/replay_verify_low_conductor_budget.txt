@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "exact_branches": 189,
+  "effective_cutoff_checks": 1515,
+  "wrong_no_deflation_negative_control_detected": true,
+  "cases": [
+    {
+      "Q": 1,
+      "g": 2,
+      "k0": 12,
+      "exact_weighted_Euler_sum": "103893593/25829375"
+    },
+    {
+      "Q": 5,
+      "g": 4,
+      "k0": 6,
+      "exact_weighted_Euler_sum": "15559952/5165875"
+    },
+    {
+      "Q": 25,
+      "g": 12,
+      "k0": 2,
+      "exact_weighted_Euler_sum": "1034131602/1467578125"
+    },
+    {
+      "Q": 65,
+      "g": 2,
+      "k0": 12,
+      "exact_weighted_Euler_sum": "6409645312/9920828125"
+    },
+    {
+      "Q": 169,
+      "g": 4,
+      "k0": 6,
+      "exact_weighted_Euler_sum": "55655652502/442627667625"
+    },
+    {
+      "Q": 13,
+      "g": 1,
+      "k0": 12,
+      "exact_weighted_Euler_sum": "1307628112/1190499375"
+    },
+    {
+      "Q": 125,
+      "g": 2,
+      "k0": 12,
+      "exact_weighted_Euler_sum": "51539919352/209863671875"
+    }
+  ],
+  "claim_scope": "finite algebra and controls; not SG"
+}
