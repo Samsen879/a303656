@@ -1,0 +1,21 @@
+{
+  "id": "supplied-signed",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "inputs/signed.py",
+    "sources/1943/h91_crossphase.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 20.378331,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/supplied-signed.stdout",
+    "sha256": "b615e6218def7fe2b19be87440cfc0e4fd7746596c639cfa6289798a6571d1a0"
+  },
+  "stderr": {
+    "path": "receipts/supplied-signed.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

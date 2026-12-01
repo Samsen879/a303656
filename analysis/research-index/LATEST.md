@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 224: independently verified literal H91 two-sided signed test, class-number and positive real norm, Gaussian gcd inverse and tight bound; reproduced exact localized r=71 cost interval and sufficient residual threshold. No actual H91 tenth or true cap improvement.
+
 Wave 223: independently verified parent-cap scalar-energy countercontrols and the H91 complete ninth-power prime families (natural density at least 1/7776 over all primes). No localized-slice gain, actual blocker density or tenth norm witness established.
 
 Wave 222: independent proof-check of sharp finite-profile scalar energy obstruction at eight-row #1529 and fixed refinement true-label clipping exponent 2−β for β>log 2. Replayed actual branch and three norm coordinates. No terminal residual or ppm gain.
