@@ -1,0 +1,20 @@
+{
+  "id": "independent-band",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-band.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.313581,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-band.stdout",
+    "sha256": "acc6689522d35e7624db2d9a133486df37737aaf93cb59d20457fa9d055b548a"
+  },
+  "stderr": {
+    "path": "receipts/independent-band.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

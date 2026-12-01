@@ -7843,6 +7843,42 @@
           ]
         }
       }
+    },
+    {
+      "wave": 189,
+      "manifest": "wave-189/manifest.json",
+      "source_map": "wave-189/source-map.json",
+      "verified": [
+        1895,
+        1894,
+        1893
+      ],
+      "release_side_followups": {
+        "1893": {
+          "first_negative_and_protected_input": [
+            1885
+          ]
+        },
+        "1894": {
+          "native_input": [
+            1819
+          ],
+          "small_mark_scope_comparison": [
+            1876
+          ],
+          "quotient_strata": [
+            1869
+          ]
+        },
+        "1895": {
+          "protected_input_and_phase_control": [
+            1885
+          ],
+          "prior_scope_comparison": [
+            1889
+          ]
+        }
+      }
     }
   ]
 }

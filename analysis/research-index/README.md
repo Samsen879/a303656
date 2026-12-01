@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Verified determinant integral gap causing t′>2t for repeated H91 kernels, zero density of fixed finite support, exact signed-test near-square-root barrier, and GF2 recurrence budget ≥178 at depth 256. No total two-square density, tenth positive, or global zero-rate change.
+
 Verified actual H91 L+39 phase rank and five-prime finite density ceiling, one-free-prime capacity with a sharper 0.029787 one-orientation estimate, and direct primitive/nonprimitive Gram budget. No tenth positive or global zero-rate change.
 
 Verified H91 dyadic depth detection and kernel collision bound, step-divisor coprime blocks and split prime >850000, and genuine unweighted main-scale false/false population. No tenth positive, weighted decrement or global zero-rate change.

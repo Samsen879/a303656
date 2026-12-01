@@ -1,0 +1,20 @@
+{
+  "id": "independent-pell",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-pell.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.070601,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-pell.stdout",
+    "sha256": "2742ce31c75d62276f94ca8ffae80c29c4eadda4b23db852f43ecb5a15decfe2"
+  },
+  "stderr": {
+    "path": "receipts/independent-pell.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

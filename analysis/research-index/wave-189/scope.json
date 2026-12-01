@@ -1,0 +1,192 @@
+{
+  "audited_heads": [
+    {
+      "number": 1895,
+      "head_sha": "aec246536d64d0f530c54fbbade90a8cc75253ad",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1894,
+      "head_sha": "83a334abd3e8271a04416ce13a2614b12b9a24c5",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1893,
+      "head_sha": "46f2300823ed56e18f33c5532344a41d8c4b521f",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0"
+    },
+    {
+      "pr": 1869,
+      "head": "1139fabe31e1e172b92fd4a6ad20c92a6bea19ce"
+    },
+    {
+      "pr": 1876,
+      "head": "403ec0329062ff29b050107c5c63b8a8ef0fe14f"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1889,
+      "head": "13b1caeeaa70480fbb58dd4c852401a90879d7c4"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "git_comparisons": [
+    {
+      "pr": 1895,
+      "dep": 1885,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1895,
+      "dep": 1889,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "pr": 1893,
+      "dep": 1885,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1894,
+      "dep": 1876,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1894,
+      "dep": 1869,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1894,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "edges": {
+    "1895": {
+      "protected_input_and_phase_control": [
+        1885
+      ],
+      "prior_scope_comparison": [
+        1889
+      ]
+    },
+    "1894": {
+      "native_input": [
+        1819
+      ],
+      "small_mark_scope_comparison": [
+        1876
+      ],
+      "quotient_strata": [
+        1869
+      ]
+    },
+    "1893": {
+      "first_negative_and_protected_input": [
+        1885
+      ]
+    }
+  },
+  "results": {
+    "1895": {
+      "status": "determinant proof and all three strips independently checked",
+      "pell_index_scope": "n>ell>=1",
+      "multiplicative_gap": "t_next>2t",
+      "fixed_finite_support_natural_density": 0,
+      "moving_kernel_family": "o(H) kernels cover o(H) phases",
+      "pair_collision_upper": "(3H+2 floor(log2(H-1)))/H^2",
+      "t_two_squares_density": "open"
+    },
+    "1894": {
+      "status": "exact Riesz proof, physical transfer and independent fixtures",
+      "finite_test_space": "max exact reduced joint conductor <= B",
+      "avoidance_mean": 0,
+      "major_band": "D<=B<=sqrt(T)/(log X)^2",
+      "normalized_ceiling": "O(C_kappa(h) log(log X)/(log X)^2)",
+      "unrestricted_sign": "open",
+      "global_update": false
+    },
+    "1893": {
+      "status": "proof and independent cyclic-rank/Berlekamp-Massey/CRT replay",
+      "actual_forced_primes": [
+        6829,
+        7793,
+        9421
+      ],
+      "common_crt": [
+        186186681682303318,
+        99788950941413177539
+      ],
+      "trace_periods": [
+        11,
+        36,
+        48
+      ],
+      "minimal_denominator": "0xe39c70e39249c70e39c7",
+      "combined_degree": 79,
+      "depth": 256,
+      "remaining_budget": 178,
+      "remaining_prime_count": "open",
+      "remaining_support_nonempty": true
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ]
+}

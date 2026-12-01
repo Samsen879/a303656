@@ -1,0 +1,21 @@
+{
+  "id": "pr-1893",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1893/recurrence.py",
+    "sources/1893/h91_crossphase.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 19.147633,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1893.stdout",
+    "sha256": "27410cf7b6c72ec7b9a7acf0ea2b33a83d307bbf4b3327e55296526197f85dd6"
+  },
+  "stderr": {
+    "path": "receipts/pr-1893.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
