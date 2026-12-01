@@ -9248,6 +9248,31 @@
         2056
       ],
       "release_side_followups": []
+    },
+    {
+      "wave": 228,
+      "manifest": "wave-228/manifest.json",
+      "source_map": "wave-228/source-map.json",
+      "verified": [
+        2059
+      ],
+      "release_side_followups": [
+        [
+          1529,
+          2059,
+          "frozen physical choices and unreduced score"
+        ],
+        [
+          2056,
+          2059,
+          "inherits the analytic transfer, replaces rather than double-deducts its refund"
+        ],
+        [
+          2057,
+          2059,
+          "reads only frozen slice totals identical to #1592"
+        ]
+      ]
     }
   ]
 }

@@ -1,5 +1,9 @@
 # A303656 Codex 审计索引
 
+## Wave 228 | per-profile actual-window record
+
+[#2059](https://github.com/Samsen879/a303656/pull/2059) (`60f7891f82f381e59958a003c8b7a4dad67c67da`) now gives the verified strict genuine-window asymptotic bound **224.201585006408 ppm** (even/odd fixed slices **225.001345387602 / 226.886602299471 ppm**). The sealed [independent replay](wave-228/README.md) reproduces the original physical selector and deducts the new conditional Jensen slack once from #1529, subsuming #2056. Effective #2057 stays unchanged. Literal rank-7 C/T, H91 tenth, and zero global rate remain open.
+
 Wave 227: independently verified P4's sharp finite parity-tree test, complete prime-order inert reader class, actual pinned 49-cell failure and unlocked witness. Scope local/panel only. #2056/#2057 accepted current global bounds; #2058 proves 10 original D=1 six-row targets, no seventh.
 
 Wave 226 plus root: #2056 strict asymptotic 224.201827084073 ppm, #2057 effective whole-window <224.202369437801 ppm for all X≥2^(2^174), <224.202168635953 at 178 and separate parity slices. Root rebuilt every physical weight and exact stopping gate; independent audit found no gap in complete mixed-prime and actual endpoint chains. #1529/#1629 are historical baselines.
