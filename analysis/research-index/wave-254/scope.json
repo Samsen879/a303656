@@ -1,0 +1,29 @@
+{
+  "wave": 254,
+  "predecessor": 253,
+  "audited_heads": {
+    "2145": "5119fd8bfb765729d3cf223cb28413b6d1e6fcc2",
+    "2148": "3a152c9cb8603dc95806369a1243e15fb7205296",
+    "2149": "969a58dd52abc88bfd08b899a76a217fcd85bb63",
+    "2150": "f09517a9df4d8d7dc16bc8745aec6c4e0ee14d3c",
+    "2151": "4febd34085e3ebdb0d42f8dba91ebb69eaa3d79b"
+  },
+  "dependencies": {
+    "2145": {"proof": [2138,2139], "scope": "outer active primes, all allowed powers and mixed products, cofactors dividing lcm(1,...,1e6), near onset"},
+    "2148": {"proof": [2138,2139,2145], "scope": "joint outer and omitted deep-power modes with bounded cofactors; zero infimum limited to active 2,3,5"},
+    "2149": {"proof": [2141], "scope": "206-bit bridge residual factorization and primitive prime-power exclusions"},
+    "2150": {"proof": [2138,2139,2145], "comparison": [2148], "scope": "explicit cofactor above 1e6, weighted physical lower bound for all real X at and above tested onset"},
+    "2151": {"proof": [2141,2149], "scope": "six two-prime supports of residual split primes in finite exponent rectangle, plus algebraic same-side and extreme bounds"}
+  },
+  "controls": {
+    "2145": {"outer_ceiling": "4.124e-16", "native_cofactor_ceiling": "5.861e-17", "mixed_fixture": "42971/3571131564"},
+    "2148": {"deep_ceiling": "4.341e-17", "combined_ceiling": "4.56e-16", "dyadic_fixture": "1/11025"},
+    "2149": {"residual_bits":206,"original_C_bits":832,"radicands":[886,502,70],"squares":0},
+    "2150": {"physical_refund_lower": "3e-64", "fixture": "3/16756", "s75_ledger_gap_approx": "4.7039040644736e-16"},
+    "2151": {"radicands":[51107,10487,1720,20216,1184,304],"total":85018,"squares":0,"uniform_orientation_veto":[16,32]}
+  },
+  "historical_priority": [367,356,693,"765–774"],
+  "best_asymptotic_pr": 2060,
+  "effective": {"pr":2138,"s76_ppm":"224.202358692674","s77_ppm":"224.202201611838","s75":"OPEN"},
+  "open": ["s75 adequate uniform refund","larger retained cofactor energy scale","literal C/T","balanced opposite-side two-prime region above 4L","global zero rate","H91 tenth","unrestricted D=1 seventh","full Boolean pair estimate"]
+}

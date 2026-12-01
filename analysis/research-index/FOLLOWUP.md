@@ -1,5 +1,7 @@
 # 发布时增补
 
+Independently verified two bounded-refund ledgers, one strictly positive physical transfer, the 206-bit residual factorization, and the finite two-prime branch bounds.
+
 Verified physical short-window counterexamples, exact gcd partitions and coverage ranges, and the split-family exclusion at ordinary height.
 
 Wave 252: independently verified #2139 weighted projection refund and unchanged s=75 open target, #2140 exact N6 exchange release body domain and no-height controls, and #2141 literal C bridge and scoped floor. No unrestricted original seventh or C/T solution.
