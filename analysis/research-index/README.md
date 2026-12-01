@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Wave 241: independently verified the good-prime Euler positivity scope (#2099), the exact 30-chart parity-36 exclusion and four physical controls (#2098), and the ambient scalar norm with torsion veto (#2100). None resolves the true pair remainder, seventh original row, or actual mixed Mordell–Weil target.
+
 ## Wave 240 | global product-mark reference and actual growing one-point means
 
 [Wave 240](wave-240/README.md) verifies #2094's full real-window 108/109 gates and the complete enlarged-modulus log budget. The earliest cap is **224.202202345969 ppm** for X≥2^(2^108); #2057's 224.202168635953 ppm applies from exponent 178 and is tighter there. [#2094 scope clarification](https://github.com/Samsen879/a303656/pull/2094) updated at `27bd4ff4c0f4542c546ab0b4da5498df3500895c`; exact gate code unchanged. Independent #2096 one-point transfer verified at polylogarithmic moduli under its precise nonflat finite scope, and #2095 tangent conductor verified without factoring C.

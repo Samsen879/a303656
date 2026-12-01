@@ -9633,6 +9633,25 @@
           "private digits for quantified good-prime positive profile"
         ]
       ]
+    },
+    {
+      "wave": 241,
+      "manifest": "wave-241/manifest.json",
+      "source_map": "wave-241/source-map.json",
+      "verified": [
+        2099,
+        2098,
+        2100
+      ],
+      "release_side_followups": [
+        2094,
+        2096,
+        2095,
+        2092,
+        2098,
+        2099,
+        2100
+      ]
     }
   ]
 }
