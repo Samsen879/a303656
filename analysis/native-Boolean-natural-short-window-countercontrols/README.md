@@ -1,0 +1,5 @@
+## Actual short-window obstructions, not whole-window bounds
+
+This draft publishes two rigorously scoped Web Pro N4 constructions on actual integers. On the native mod-216 classes, there are arbitrarily large scales with many disjoint near-logarithmic short windows, both true margins correctly calibrated, while the physical joint hit is identically zero. A separate growing cutoff has the same sign counterexample at appropriate shorter windows and proves the stated neighborhood quantifiers. It does not counter the full interval (X,2X] or certify any preprint-dependent full-interval claim.
+
+Root ran the two exact independent finite verifiers. The original fixed-slice proof fixture had H=212896, 49268 repaired odd inert valuations, 163597 forced by small primes, and joint count zero in each exact slice. In the short growing-family control the two true supports were [4] and [8], at 129 naturally surviving addresses. These finite controls are not the proof of the infinite quantifiers. Portable archive to follow after readback.
