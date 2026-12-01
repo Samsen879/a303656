@@ -1,0 +1,9 @@
+# Literal seven-row D=1 witness at ordinary height
+
+A constructive existence theorem in the original fixed-exponent D=1 family, base 21ca85cc4eb2058ea165ceedabeb60425532a54d. The explicit n has 88,152 decimal digits and passes both original Gaussian norm identities, both heads, seven exact physical valuation rows, all 42 inert non-divisibility conditions and ordinary height H<n<=2H. Its certified enclosure is 1372835111331906903 H <= 10^18 n < 1372835111331906904 H.
+
+Run `python3 -I M6_D1_seventh_certificate.py` with Python 3.10+ and no optimization. This standard-library-only script constructs a,b,d,e,U,n using exact divisions, and checks all claims without input files or a search. Expected U mod 2^32 = 2228068315. Included are literal integer and residue receipts. The original Web Pro M6 archive SHA-256 is 5fef162c6f73b4de16377a6abf7925d7fae37b709657d6c9597ccd61460b5788. A coordinating replay checked the archive manifest, ran the standalone certificate, matched all six integers by Möbius reconstruction and replayed the three factor refinements.
+
+The seven positive integers U²−3^E have the literal 0/1 physical valuation matrix M_(i,j) = popcount(i&j) mod 2. Counting the intersections of the binary linear forms gives M² = 2(I+J), so M is invertible over Q. Thus the seven integers are multiplicatively independent, by taking the seven prime valuations of a putative relation. This does not imply independence modulo squares or seven Gaussian norm representations.
+
+The new endpoint leaves the old plus29 menu by splitting actual factors 23229617, 4269313 and 5302369; the last is not the row prime 5301533. Both previously missing large rows 956353 and 5301533 now pass together. Old finite exclusions #2120, #2133 and #2140 stay local. This is not a D=13 transfer, an infinite family or a proof of the pointwise A303656 conjecture.
