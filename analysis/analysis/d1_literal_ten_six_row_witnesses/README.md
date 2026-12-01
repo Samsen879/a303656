@@ -1,0 +1,5 @@
+# A303656: ten literal original-exponent D=1 six-row integers
+
+Independent exact verification establishes ten distinct actual targets with ordinary height, both heads, original Gaussian coordinate identities, exactly six complete physical prime-square rows, and all 42 inert labels. Nine targets have the 956353 row and one has the 5301533 row. This supersedes the previously verified five-row existence record in this chart. It proves no seven-row target, no new density bound, and no result about fixed Xi or D=13.
+
+`python3 -I -B replay.py` rebuilds each complete integer from the data using independent Möbius cyclotomic evaluation and the original two complex coordinate products, then checks every gate and the whole-integer distinctness (not just short tags). See verbatim-proof.md for definitions and scoped statements, and independent-receipt.txt for root output. The raw archive's 173 listed byte counts and hashes were validated; no downloaded code was run for this replay. Only the existence statement is certified here; the companion larger-chart search exclusions are not used.
