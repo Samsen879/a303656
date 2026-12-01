@@ -1,4 +1,5 @@
-python3 -I -B zero13-controls.py exchange13.py
+python3 -I -B zero13-controls.py exchange13.py 1181 3 1 2
+python3 -I -B zero13-controls.py exchange13.py 1181 3 73 2
 python3 -I -B zero13.py exchange13.py 1181 1 1 2  # 9d0a2b6db53de9e5b804450b7219e318da86603a73afddfe92e3c3d0d5879062
 python3 -I -B zero13.py exchange13.py 1181 3 1 2  # b967892215ceb0e87ea3f3a2fba328b23e5370732bb52ddb81e878adc5ee3c33
 python3 -I -B zero13.py exchange13.py 1181 1 73 2  # ea269b3ffb5d5c041e4c3d64bbf4ef5339f992f8abf69967e568deabce00f0d4
