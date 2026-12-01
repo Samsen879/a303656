@@ -1,0 +1,46 @@
+U=Polrev([501228532251972,7584175557,22030,73357241204652567645542560]);
+V=Polrev([1005558538971546,1956284379,2214,-258332181548692548]);
+W=Polrev([6212112102,316809549,79153767]);
+Z=Polrev([6849037377,354927825,161030268]);
+t=5^10; g=(x+t)^27-(x+t)^20+3^540-3^113+7986363;
+J=U^2+V^2+x*(W^2+Z^2); h=-x*g*J;
+ck(b)=if(!b,error("check failed"));
+ii=Mod(y,y^2+1);
+gn(F)=polcoef(lift(F*subst(lift(F),y,-ii)),0);
+R1=gn(polresultant(U+ii*V,W+ii*Z));
+R2=gn(polresultant(U+ii*V,W-ii*Z));
+M=4*21^24;
+q1=R1/M/53/173; q2=R2/M/18541;
+ck(gcd(R1,R2)==M && denominator(q1)==1 && denominator(q2)==1);
+ck(isprime(53)&&isprime(173)&&isprime(18541));
+ck(gcd(q1,53*173*18541)==1 && gcd(q2,53*173*18541)==1);
+ck(!isprime(q1)&&!isprime(q2));
+ck([logint(q1,2)+1,logint(q2,2)+1]==[422,421]);
+
+p=18541; i=-6526; f=Mod(1,p);
+a=(U+i*V)*f; ab=(U-i*V)*f; b=(W+i*Z)*f; bb=(W-i*Z)*f;
+rr=10997; at(F)=subst(F,x,rr);
+D=gcd(a,bb); ck(poldegree(D)==1 && at(D)==0);
+ck([at(a),at(ab),at(b),at(bb)]==[0,1250,6985,0]);
+ck(at(J')%p!=0 && at(g)%p!=0);
+n=lift(-at(a')/at(b)); e=lift(at((x*bb)')/at(ab));
+ck([n,e,lift(-rr*at(g*f)*at((J*f)'))]==[2146,3738,1055]);
+gate(F)={my(M=factor(F));for(j=1,matsize(M)[1],my(P=M[j,1]);if(M[j,2]%2&&Mod(h*f,P)^((p^poldegree(P)-1)/2)==-1,return(0)));1};
+chi(d)=kronecker(lift(Mod(d-n,p)/Mod(d-e,p)),p);
+n0=0; n1=0;
+for(j=0,p-1,if(j==n||j==e,next);my(s=j*(x-rr));if(gate(a+s*b)&&gate(x*bb-s*ab),if(chi(j)==-1,n0++,n1++)));
+ck([n0,n1]==[1082,1040]);
+
+liftroot(F,k,u)={for(j=1,k-1,u-=p^j*lift(Mod(subst(F,x,u)/p^j,p)/Mod(subst(F',x,u),p)));u%p^k};
+j0=liftroot(x^2+1,5,i%p); r0=liftroot(J,5,rr);
+AA=U+j0*V; AB=U-j0*V; BA=W+j0*Z; BB=W-j0*Z;
+exactpair(d,w)={my(z=r0+p^2*w,c=-subst(AA,x,z)/subst(BA,x,z)-d*z,E=x*BB-(c+d*x)*AB,zz=liftroot(E,4,rr));ck(lift(Mod(c+d*rr,p))==0);vector(2,j,my(v=subst(h,x,[z,zz][j]));ck(valuation(v,p)==2);kronecker(lift(Mod(v/p^2,p)),p))};
+ck(exactpair(58,1)==[1,-1] && exactpair(58,2)==[-1,1]);
+ck(exactpair(30,1)==[1,1]);
+
+cnt(P,p)={my(M=factor(P),v=0);for(j=1,matsize(M)[1],v+=#idealprimedec(nfinit(M[j,1]),p));v};
+polyh(F,H,k)=polresultant(F,(y-x)^2-k^2*H,x);
+F=x^2-5; G1=polyh(F,x,1); G2=polyh(F,1,1);
+ck(poldisc(G1)!=0 && poldisc(G2)!=0);
+ck([cnt(F,5),cnt(subst(G1,y,x),5),cnt(subst(G2,y,x),5)]==[1,1,2]);
+print("PASS nonzero resultant support and simultaneous controls");
