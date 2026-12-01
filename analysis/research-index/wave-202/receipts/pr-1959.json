@@ -1,0 +1,21 @@
+{
+  "id": "pr-1959",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1959/split_signs.py",
+    "sources/1959/h91_crossphase.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 20.012228,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1959.stdout",
+    "sha256": "d5178129f05edf8fbd1fb2a99c428201147b49bb27e931e94676f607b4dc6e0f"
+  },
+  "stderr": {
+    "path": "receipts/pr-1959.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -8362,6 +8362,58 @@
           ]
         }
       }
+    },
+    {
+      "wave": 202,
+      "manifest": "wave-202/manifest.json",
+      "source_map": "wave-202/source-map.json",
+      "verified": [
+        1961,
+        1959,
+        1960,
+        1957
+      ],
+      "release_side_followups": {
+        "1957": {
+          "orbit_and_trim_predecessors": [
+            1950,
+            1954
+          ],
+          "native_geometry": [
+            1819
+          ]
+        },
+        "1959": {
+          "height_and_layer_proofs": [
+            1948,
+            1955
+          ],
+          "protected_input": [
+            1885
+          ]
+        },
+        "1960": {
+          "switch_and_boundary": [
+            1954,
+            1957
+          ],
+          "normalization": [
+            1941
+          ]
+        },
+        "1961": {
+          "literal_coefficients": [
+            1944
+          ],
+          "binomial_chart_and_local_words": [
+            1949,
+            1952
+          ],
+          "joint_factor_predecessor": [
+            1956
+          ]
+        }
+      }
     }
   ]
 }

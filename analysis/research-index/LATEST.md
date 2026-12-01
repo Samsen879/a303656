@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 202:** Independently verified #1961 all-depth native 7-adic and joint 2-adic degree-seven twist exclusion on small support, #1959 both split-layer partial CRT and conditional unique recovery, #1960 switched middle double-mark envelope below .433 on its scoped box, and #1957 physical shoulder bound and all five genuine controls. Global records and all main unresolved targets unchanged.
+
 **Wave 201:** Independently verified #1955 all-inert mass lower than sqrt(Z), #1954 true double-mark gcd and subpolynomial trimming, #1953 no five-old-plus-new row on the 97 moved shelves and catalogue counts 218/72/30, and #1956 the private-factor exclusions. Root all eight receipts replayed; dictionary key order normalized for the pinned #1953 checker output. Global records unchanged.
 
 **Wave 200:** Independently verified #1950 four-term exact marked orbit decomposition and fixed-box 1/85000 ceiling, #1948 two singleton denominator bounds and native assignment controls, #1949 degree-six local gate plus 22 degree-seven rational norm exclusions, and #1947 nonroot pi/2 bound and scoped information barrier. No new witness, true residual sign, or global bound change.

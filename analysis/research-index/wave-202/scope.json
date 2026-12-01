@@ -1,0 +1,289 @@
+{
+  "audited_heads": [
+    {
+      "number": 1961,
+      "head_sha": "22f83cb11de3027263b80479f9009b6d69379ea3",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1959,
+      "head_sha": "8071825d70e5c737a80d8ac0f50d4a3b791b7dbb",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1960,
+      "head_sha": "9ae1972b4ff16fc3fb5c33917a7bafcce83b1cea",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1957,
+      "head_sha": "b80b71e9125220fb0d50c8fb2762098ce764e31c",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1949,
+      "head": "dfa11e0bc0aa0a52aa8c4513e80590fe0b2bad81"
+    },
+    {
+      "pr": 1952,
+      "head": "ad9fb3a68d045276130f90e7d3a59a524f7c64f0"
+    },
+    {
+      "pr": 1956,
+      "head": "051523921d2eeb051d58681bc4e922733afed636"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417"
+    },
+    {
+      "pr": 1948,
+      "head": "50774edc3f24663964316b0327a1c37d4e58ea18"
+    },
+    {
+      "pr": 1955,
+      "head": "4059bed75b4390e4bfc35f267e86974b33a75fae"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1954,
+      "head": "5186af2b81f7077200d14777b3e27422564ced89"
+    },
+    {
+      "pr": 1950,
+      "head": "84ff515432847512ef5003960918cd04a9f73f5a"
+    },
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0"
+    },
+    {
+      "pr": 1941,
+      "head": "bfe6fb818e043d6da121bef9f80aad40d915fccf"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "pr": 1961,
+      "dep": 1949,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 4
+    },
+    {
+      "pr": 1961,
+      "dep": 1952,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 4
+    },
+    {
+      "pr": 1961,
+      "dep": 1956,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "pr": 1961,
+      "dep": 1944,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 4
+    },
+    {
+      "pr": 1959,
+      "dep": 1948,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "pr": 1959,
+      "dep": 1955,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "pr": 1959,
+      "dep": 1885,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1960,
+      "dep": 1954,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1960,
+      "dep": 1957,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1960,
+      "dep": 1941,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1957,
+      "dep": 1950,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1957,
+      "dep": 1954,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1957,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "edges": {
+    "1961": {
+      "literal_coefficients": [
+        1944
+      ],
+      "binomial_chart_and_local_words": [
+        1949,
+        1952
+      ],
+      "joint_factor_predecessor": [
+        1956
+      ]
+    },
+    "1959": {
+      "height_and_layer_proofs": [
+        1948,
+        1955
+      ],
+      "protected_input": [
+        1885
+      ]
+    },
+    "1960": {
+      "switch_and_boundary": [
+        1954,
+        1957
+      ],
+      "normalization": [
+        1941
+      ]
+    },
+    "1957": {
+      "orbit_and_trim_predecessors": [
+        1950,
+        1954
+      ],
+      "native_geometry": [
+        1819
+      ]
+    }
+  },
+  "results": {
+    "1961": {
+      "joint_resultant_bits": 70410,
+      "excluded_support": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "last_twist": 30,
+      "literal_T": "UNKNOWN"
+    },
+    "1959": {
+      "layer_primes": [
+        98561,
+        4481
+      ],
+      "frozen_partial_CRT": [
+        152008764393696049,
+        48815167796747342,
+        195056348658689281
+      ],
+      "full_sign_recovery_conditional": true,
+      "denominator_cap": "2^E",
+      "protected": [
+        9,
+        47,
+        73
+      ]
+    },
+    "1960": {
+      "normalized_upper_integrand": "2/((1-alpha-beta)^2 sqrt(alpha beta))",
+      "balanced_box": [
+        "1/4",
+        "1/3"
+      ],
+      "strict_balanced_cap": "0.433",
+      "signed_main_term": "open"
+    },
+    "1957": {
+      "averaged_trim": "O(T(W+1)/(log X)^2)",
+      "subpower_case": "W=o(log X)",
+      "opposite_inert_root_control": 19
+    }
+  },
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "pr-1957",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1957/check.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.021633,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1957.stdout",
+    "sha256": "e47bf9541af4d08f25ce28a46b3126a16b40ef6a195dd0083f4c4599f3fa28b2"
+  },
+  "stderr": {
+    "path": "receipts/pr-1957.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
