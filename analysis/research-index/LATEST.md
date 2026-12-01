@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 305 independently verifies the s=62 whole-window caps 224.202762352401 ppm (safe moment) and 224.202659541226 ppm (separate physical moment), with complete native prime-power groups, reservoirs and exact denominator. Relative to Wave 295 and #2418, improvements are 908243 and 1108890 ticks; the draft's alternative dyadic comparison is not the Wave 295 baseline. Earlier onset and s=63 not in this audit.
+
 Wave 304 independently verifies the frozen-origin 20-label H91 sector-9 subfamily, prior uniform 12-label subfamily, mixed join and saturated period-only control, plus the exact bounded D=13 canonical prime-power screen and its eighteen necessary effective moduli. No new full H91 computation, wide D=13 exhaustion, or witness.
 
 Wave 303 verifies the Q4 signed degenerate lag-dual payment and both original endpoint/phase controls, and the D=13 exact limb gcd with simultaneous orientation and squared marks. This leaves generic long-lag cancellation and the critical Boolean theorem open. On the two D=13 intervals all 32 prior candidates are rejected by exact gcd masks without cofactor division; the negative residue tuple is not an independent full integer witness.
