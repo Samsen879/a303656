@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 151 independently replayed.** #1719 bounded total orthogonal denominator rules out descent below 2370 through exact 201-bit endpoint; #1720 verifies special-seed frontier and conditional forest controls, with 947 explicitly artificial; #1721 verifies every actual integral descent has |au+bv|>2^275, while the 397-bit rational rotation is not integral. Six fixed pins and four full receipts replayed. Literal C/T and global integer rates remain open.
+
 **Wave 150 independently replayed.** #1715 verifies the maximal safe closure and 90.13% finite table reduction, including actual valuation two at 43. #1717 verifies the unique primitive boundary coordinate and nonintegral G, and #1718 verifies the original all-block finite signature. Neither yields a new actual integer witness. All eight pins and four receipts were replayed.
 
 **Wave 149 independently replayed.** #1712 verified safe exact projection and 42/49 actual boundary; #1713 verified tangent carries 1 and 7 and exact zero-branch exclusions on the old frozen slope family; #1714 verified the degree-two uniform-formula obstruction and literal-style counterfamily, without deciding literal C or T. All eight fixed blobs and four receipts replayed.

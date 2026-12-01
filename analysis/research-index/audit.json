@@ -6306,6 +6306,33 @@
           "kind": "original cyclotomic odd-block model"
         }
       ]
+    },
+    {
+      "wave": 151,
+      "manifest": "wave-151/manifest.json",
+      "source_map": "wave-151/source-map.json",
+      "verified": [
+        1719,
+        1720,
+        1721
+      ],
+      "release_side_followups": [
+        {
+          "from": 1719,
+          "to": 1716,
+          "kind": "original exact ternary witness exchange"
+        },
+        {
+          "from": 1720,
+          "to": 1715,
+          "kind": "repair closure"
+        },
+        {
+          "from": 1721,
+          "to": 1719,
+          "kind": "different integer descent obstruction"
+        }
+      ]
     }
   ]
 }
