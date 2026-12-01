@@ -127,3 +127,5 @@ calculation and makes no decision about literal C or Sun's conjecture.
 
 
 Parent replay: the exact seven-file transfer matched SHA-256 `494d263cbe728e948036652c4d5e3e2ff22c2ee34e5517aba213148e4995a7d4`; clean execution of both commands matched both supplied receipts byte for byte. The proof tool rejects malformed claims, has a separately coded early-grid oracle, and does not rely on running GitHub code.
+
+[Download the original seven-file transfer archive](A303656-N3-signed-ratio-verifier.zip), 16506 bytes, SHA-256 `494d263cbe728e948036652c4d5e3e2ff22c2ee34e5517aba213148e4995a7d4`. It predates only this publication note.
