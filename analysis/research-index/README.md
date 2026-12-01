@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Wave 302 verifies projected native D=13 ranks and the same-limb modular counterexample, the scoped primitive terminal subpanel charges, the nonisogenous H91 twist obstruction, and the additive output-sensitive #2437 join. The original Wave 301 #2437 head is preserved. The separately described physical negative and CLI mutations in #2440 are not covered by the portable replay.
+
 Wave 301 independently verifies the exact bounded D=13 joint square-level join, H91 four-label GMP gcd exclusion for every positive origin of the prescribed rank, and full Brun support aggregation of the per-divisor Q4 short-lag budget. No additional seven-row witness, complete sector, mixed second moment or Boolean claim.
 
 Wave 300 independently verifies the compact H91 ideal and exact local vetoes, the Q4 fixed-divisor wide-layer proof-budget obstruction and payable sharp short lags, and the primitive-conductor allocation in the terminal coupling. The literal H91 rational Kummer status, signed Q4 long lags and Boolean result, and new window caps are all open.
