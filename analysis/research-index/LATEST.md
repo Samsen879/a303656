@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Independently verified the two earlier real-window gates and literal exact-inert-support switch; pure s75 and Boolean pair remain open.
+
 Verified #2177's earlier actual-window start, #2173's conditioned projection and #2176's signed size. See wave-258-provision.md for one exact provisioned source.
 
 Verified all four three-prime signed covers, period-120960 persistence controls, and the exact frozen 999-word singleton criterion.

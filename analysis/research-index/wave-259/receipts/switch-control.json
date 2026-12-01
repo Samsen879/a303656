@@ -1,0 +1,20 @@
+{
+  "id": "switch-control",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "switch-control.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.472093,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/switch-control.stdout",
+    "sha256": "69c30e97ec2bb882882c6cffb52df41290b78aa9e0ad90573f458817e684c1a8"
+  },
+  "stderr": {
+    "path": "receipts/switch-control.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

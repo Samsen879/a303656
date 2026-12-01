@@ -1,0 +1,20 @@
+{
+  "id": "core-rebuild",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "rebuild-cores.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 1.154674,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/core-rebuild.stdout",
+    "sha256": "97f0e5805795077604508176c4aafb16bf46a3aca9438d1a5e9e93506ec24416"
+  },
+  "stderr": {
+    "path": "receipts/core-rebuild.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
