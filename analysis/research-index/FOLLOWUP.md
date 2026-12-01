@@ -1,5 +1,7 @@
 # 发布时增补
 
+Wave 284 independently verifies #2372 exact split-five parity refinement, strict 224.202270627260 ppm for every real X from s=66 with integer denominator. Literal untwisted residual is not a norm envelope; signed zero column and physical endpoints rechecked.
+
 Wave 283 independently verifies split-five #2368, all real X at s=66 with improved strict 224.202280465631 ppm. Actual base-3 order may quadruple; only the frozen upper envelope doubles. Parity follow-on and s=65 are outside this seal.
 
 Wave 282 verifies the original signed endpoint cutoff #2353 with atoms and exact phase gates, and independently validates the full-divisor turning chamber at depth X^(7/10). The signed complementary region remains open.
