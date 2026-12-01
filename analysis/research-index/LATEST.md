@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 275:** Verified #2321's disjoint 72,311,185-tick large joint-order payment, leaving 53,531,111 as a sufficient residual target, not a proof at s=67. Independently rebuilt #2319 general coupled-denominators Lean and replayed #2316 Gaussian ray edge swap and oldspace coefficient. Earliest effective s=68 (#2219). [Replay](wave-275/README.md)
+
 **Wave 274:** Independently verified #2310 primitive odd Gaussian denominator Lean and exact guards, #2313's two genuine individual large-row corrections with original norms and precise available/actual cap separation, and #2311's three-row 2-SAT and real lift controls. No simultaneous large markers, tenth or new audited onset. Earliest s=68 (#2219). [Replay](wave-274/README.md)
 
 **Wave 273:** Independently rebuilt the exact Lean all-depth D13 divisor descent and both adverse mutations, paid the disjoint #2299 matched-ratio charge of 4,846,834 ticks, and verified #2303 centered insertion and the conditional far switch. Remaining s=67 target 125,842,296 ticks still unpaid; earliest audited s=68 (#2219). [Replay](wave-273/README.md)

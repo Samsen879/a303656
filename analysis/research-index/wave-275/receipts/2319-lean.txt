@@ -1,0 +1,40 @@
+D13.lean: OK
+Descent.lean: OK
+GaussianExtract.lean: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'OriginalD13.coordinate_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.original_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.cross_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.trace_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.oriented_trace_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.ratio_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.offset_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Descent.integral_outputs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Descent.swap_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianExtract.primitive_of_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianExtract.cross_product_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianExtract.denominator_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianExtract.gaussian_square_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianExtract.center_parity_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianExtract.integral_outputs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianExtract.squarefree_outputs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianCoupled.minus_forces_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianCoupled.axis_trace_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianCoupled.scale_den_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianCoupled.axis_trace_norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianCoupled.signed_coordinates_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianCoupled.simultaneous_phase_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianCoupledControl.positive_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianCoupledControl.positive_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianCoupledControl.bad_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianCoupledControl.negative_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianCoupledControl.independent_trace_does_not_follow' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: independent exact rational controls
+/tmp/tmp.iUSiZHDuNN/Bad.lean:7:2: error: Tactic `decide` proved that the proposition
+  17 ∣ 65
+is false
+/tmp/tmp.iUSiZHDuNN/Bad.lean:12:2: error: Tactic `decide` proved that the proposition
+  8450 ∣ 88777814728
+is false
+PASS: both false mutations rejected
+exit=0

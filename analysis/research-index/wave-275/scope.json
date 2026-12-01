@@ -1,0 +1,35 @@
+{
+  "wave": 275,
+  "primary": [2321, 2319, 2316],
+  "proof_edges": [
+    [2321,2299,"remaining active low-private-image primitive shifts only"],
+    [2321,2284,"original whole-cofactor LCM and Rosser–Schoenfeld bound"],
+    [2321,2138,"unrestricted cofactor background and frozen centered transfer"],
+    [2319,2271,"pinned D13.lean"],
+    [2319,2300,"pinned Descent.lean"],
+    [2319,2310,"pinned GaussianExtract.lean"],
+    [2316,2303,"exact physical determinant-24 insertion and centers"],
+    [2316,2276,"fixed-cover physical phases and smoothing interface"]
+  ],
+  "2321": {
+    "effective_cofactor_constant": "644/2125",
+    "large_joint_order_gate": "Np >= p/2^17 on the previously unpaid active low-private-image branch",
+    "earlier_unpaid": 125842296, "charged_limiting_ticks": 72311185,
+    "alternative_signed_ticks": 73203317, "alternative_additive": false,
+    "sufficient_unproved_primitive_remainder": 53531111, "s67_proved": false
+  },
+  "2319": {
+    "lean": "4.28.0", "lean_commit": "7e01a1bf5c70fc6167d49c345d3bf80596e9a79b",
+    "dependency_heads": [2271,2300,2310], "negative_mutations_rejected": 2,
+    "denominator_controls": [17,29], "false_phase_residues": [2228,2846]
+  },
+  "2316": {
+    "ray_prime": 40982371201, "ray_level": 1080, "verified_anchors": 63,
+    "independent_stabilized_slope": 7, "fixed_small_prime_cutoff": true,
+    "even_neighbor_newspace": "open", "critical_common_base_discrepancy": "open"
+  },
+  "effective_record": {"pr":2219,"earliest_audited_s":68,"cap_ppm":"224.202340770387"},
+  "asymptotic_record": 2060,
+  "historical_priorities": [367,356,693,"765–774"],
+  "global_C_T": "unknown", "global_zero_rate": "open", "remote_writes": false
+}
