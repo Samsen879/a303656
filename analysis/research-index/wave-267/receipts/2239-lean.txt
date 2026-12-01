@@ -1,0 +1,4 @@
+'SevenRows.square' depends on axioms: [propext]
+'SevenRows.square_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.rational_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.certified_rows_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]

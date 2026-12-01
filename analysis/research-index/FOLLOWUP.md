@@ -1,5 +1,7 @@
 # 发布时增补
 
+Wave 267 independently runs Lean 4.28.0 for #2239 and the false diagonal control, reproduces #2238 parity caps (relative only), tests the #2241 finite ancestor theorem and exact three-row conflict, and matches #2242/#2237 literal D=13 controls and fourteen exact panel digests. Earliest verified full-window effective start remains s=68 (#2219). No pointwise resolution.
+
 Wave 266 checks the scope of #2228 (diagonal test-weight obstruction only), #2229/#2234 (arbitrary-depth finite smaller inert reads), #2230 (full-address projection), #2231 (trace gluing with original C unknown), and #2232 (all five bounded D=13 panels). Independent best whole-window effective start is s=68 (#2219); historical priority chains unchanged.
 
 Wave 265 independently replays #2225 (whole-cofactor recipe scope), #2226 (1,100 signed norms and the finite family), #2227 (32 shared rank runs and a nonunit counterexample), and #2223 (rational-center slice only). The independently checked earliest whole-window start remains s=68 (#2219); no pointwise conjecture resolution.
