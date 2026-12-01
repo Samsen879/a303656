@@ -5989,6 +5989,33 @@
           "kind": "complements"
         }
       ]
+    },
+    {
+      "wave": 139,
+      "manifest": "wave-139/manifest.json",
+      "source_map": "wave-139/source-map.json",
+      "verified": [
+        1669,
+        1671,
+        1670
+      ],
+      "release_side_followups": [
+        {
+          "from": 1669,
+          "to": 1666,
+          "kind": "strengthens"
+        },
+        {
+          "from": 1671,
+          "to": 1664,
+          "kind": "strengthens"
+        },
+        {
+          "from": 1670,
+          "to": 1667,
+          "kind": "strengthens"
+        }
+      ]
     }
   ]
 }

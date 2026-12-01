@@ -1,5 +1,7 @@
 # 发布时增补
 
+Verify quartic rational Kummer exclusion and posterior local-profile variance
+
 Verify low-degree rational Kummer exclusion and complete local L2 profile tail
 
 Independently verify five native rows and the actual weighted Boolean second moment
