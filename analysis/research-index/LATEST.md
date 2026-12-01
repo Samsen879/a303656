@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 265 independently replays #2225 (whole-cofactor recipe scope), #2226 (1,100 signed norms and the finite family), #2227 (32 shared rank runs and a nonunit counterexample), and #2223 (rational-center slice only). The independently checked earliest whole-window start remains s=68 (#2219); no pointwise conjecture resolution.
+
 **Wave 264:** independent replays of #2222 full old-modulus veto and every-depth new ladder, #2221 separated-weight physical high-dual slice, widened #2220 fixed-chart min-three, and exact literal #2212 batch cap.
 
 **Wave 263:** independently verified the literal #2212 312-bit ECPP certificate and larger cap, #2217 true original D=13 five-row integer, #2218 actual frozen-phase constraints and nonfrozen controls, and #2220 original fixed-chart min-three refinement.
