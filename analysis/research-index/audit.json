@@ -8097,6 +8097,49 @@
           ]
         }
       }
+    },
+    {
+      "wave": 196,
+      "manifest": "wave-196/manifest.json",
+      "source_map": "wave-196/source-map.json",
+      "verified": [
+        1920,
+        1926,
+        1930,
+        1928
+      ],
+      "release_side_followups": {
+        "1920": {
+          "label_geometry": [
+            1819
+          ],
+          "method_predecessor": [
+            1917
+          ],
+          "uses_pair_lower_bound": false
+        },
+        "1926": {
+          "frozen_replay_input": [
+            1885
+          ]
+        },
+        "1928": {
+          "donor_primality": [
+            1903
+          ],
+          "fixed_orientation_predecessor": [
+            1925
+          ]
+        },
+        "1930": {
+          "inert_quartic_proof": [
+            1926
+          ],
+          "frozen_replay_input": [
+            1885
+          ]
+        }
+      }
     }
   ]
 }

@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 196:** Independently verified #1920 growing Boolean moments and exp(−c u^0.4) upper tail, #1926 any monomial-cover norm obstruction, #1930 minimal quadratic cover and all 12 integer-anchor native exclusions, and #1928 full six-prime 341,762-ideal support exclusion. No zero bound, C/T decision or tenth positive.
+
 **Wave 195:** Independently verified #1913 four-prime higher-range true support, #1914 cubic gate and finite 902-case exclusion, #1915 exact joint 1439-adic density and protected 9/47/e73, and #1916 actual outgoing 92737 and incoming-order obstruction. No original C/T, sixth row, tenth positive or global bound change.
 
 **Wave 194:** Independently verified #1917 fixed-order Boolean moments and moving-partition truncation (positive-mass consequence uses #1819), #1919 canonical H91 count and actual CRT divisibility by eight including zero, and #1918 reduced 2,3-smooth case exclusion. No covariance sign, tenth positive, C/T decision or global bound change.

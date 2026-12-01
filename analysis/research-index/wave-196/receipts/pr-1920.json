@@ -1,0 +1,20 @@
+{
+  "id": "pr-1920",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1920/check.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.203328,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1920.stdout",
+    "sha256": "a97813946d2921354fb56e7c6dec292d5d587c64b8bdcecd8433a3ff352ed987"
+  },
+  "stderr": {
+    "path": "receipts/pr-1920.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

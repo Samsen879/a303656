@@ -1,0 +1,237 @@
+{
+  "audited_heads": [
+    {
+      "number": 1920,
+      "head_sha": "b2bf220bf14d8ba03169c7395469e4e3eb39c338",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1926,
+      "head_sha": "aece94eef4bd639e8b622163dec95ee19c6757d9",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1930,
+      "head_sha": "16fde43be5c98fc33cc55788d56b294f2a979637",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1928,
+      "head_sha": "b520f9c466f330c0f1d3ec1b6cbeb0908657676f",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1917,
+      "head": "9df842383f61696a05fea3abe0df55b274df6ed3"
+    },
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1903,
+      "head": "00e018667dad77948bc3ddbfe8694db2616ec58a"
+    },
+    {
+      "pr": 1925,
+      "head": "30bb9ff34458038c80678a52efc13d7871a1cbfd"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "pr": 1920,
+      "dep": 1917,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1920,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1926,
+      "dep": 1885,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1930,
+      "dep": 1926,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "pr": 1930,
+      "dep": 1885,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1928,
+      "dep": 1903,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1928,
+      "dep": 1925,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "edges": {
+    "1920": {
+      "label_geometry": [
+        1819
+      ],
+      "method_predecessor": [
+        1917
+      ],
+      "uses_pair_lower_bound": false
+    },
+    "1926": {
+      "frozen_replay_input": [
+        1885
+      ]
+    },
+    "1930": {
+      "inert_quartic_proof": [
+        1926
+      ],
+      "frozen_replay_input": [
+        1885
+      ]
+    },
+    "1928": {
+      "donor_primality": [
+        1903
+      ],
+      "fixed_orientation_predecessor": [
+        1925
+      ]
+    }
+  },
+  "results": {
+    "1920": {
+      "status": "growing-order proof checked; independent finite controls",
+      "slices": [
+        71,
+        179
+      ],
+      "slice_modulus": 216,
+      "window_floor": "X/(log X)^A",
+      "moment_range": "1<=j<=(log X)^(1/4)",
+      "moment_norm": "C*j^(5/2)*(log X)^(3/2)",
+      "tail": "C exp(-c*u^(2/5)), u>=1",
+      "arbitrary_label_subfamilies": true,
+      "growing_marked_tail_scope": "inert square-root support above exp(D*j^2); full-root only absolute buffer cutoff",
+      "zero_event": "open"
+    },
+    "1926": {
+      "status": "degree/norm proof checked, criterion and independent trace/torus controls",
+      "covers": "a integer, m positive integer",
+      "base_fields": [
+        "Q(sqrt(10),i)",
+        "Q(sqrt(10),sqrt(11))"
+      ],
+      "degree": "4*m",
+      "trace_points": 104,
+      "protected": [
+        9,
+        47,
+        73
+      ]
+    },
+    "1930": {
+      "status": "minimal degree proof and full independent finite exclusion",
+      "minimal_degree": 2,
+      "control_k": 20,
+      "integer_k_with_rational_X1_anchor": 12,
+      "exclusions_by_prime": {
+        "53": 11,
+        "79": 1
+      },
+      "other_even_covers": "open",
+      "protected": [
+        9,
+        47,
+        73
+      ]
+    },
+    "1928": {
+      "status": "complete original and separate MITM engines",
+      "support": [
+        2,
+        7673,
+        573899,
+        1493659963,
+        5786102759846023404259,
+        40578061365692998791169
+      ],
+      "half_rows": [
+        1253,
+        2759
+      ],
+      "forms": 4012,
+      "nonidentity_full_cap_vectors": 341762,
+      "nonidentity_cartesian_pairs": 3457026,
+      "only_class_match": "identity pair",
+      "C_T": "UNKNOWN"
+    }
+  },
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ]
+}

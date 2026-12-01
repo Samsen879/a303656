@@ -1,0 +1,20 @@
+{
+  "id": "donor-1903",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1903/check.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.237439,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/donor-1903.stdout",
+    "sha256": "4d33ad7c4f460cc207171e28e472646f66e4470172552b5d719812a99d7788d6"
+  },
+  "stderr": {
+    "path": "receipts/donor-1903.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

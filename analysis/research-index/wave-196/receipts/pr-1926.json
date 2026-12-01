@@ -1,0 +1,21 @@
+{
+  "id": "pr-1926",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1926/compressed.py",
+    "sources/1926/h91_crossphase.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 20.108678,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1926.stdout",
+    "sha256": "13aaa12d68f27c4aeb717ca01ccac6155cd1a7ecaa0007635ff3b9baf9f02436"
+  },
+  "stderr": {
+    "path": "receipts/pr-1926.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
