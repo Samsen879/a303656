@@ -1,0 +1,19 @@
+{
+  "id": "independent-cluster",
+  "argv": [
+    "python3",
+    "-B",
+    "independent_cluster.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.023236,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-cluster.stdout",
+    "sha256": "fc47f8523de37c2a3d2262ad46fdc9e4e911355c5bcc1bedc8a617f50d069307"
+  },
+  "stderr": {
+    "path": "receipts/independent-cluster.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

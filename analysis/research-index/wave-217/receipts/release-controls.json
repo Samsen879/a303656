@@ -1,0 +1,20 @@
+{
+  "id": "release-controls",
+  "argv": [
+    "python3",
+    "-B",
+    "run-release.py",
+    "controls"
+  ],
+  "cwd": ".",
+  "wall_seconds": 7.745978,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/release-controls.stdout",
+    "sha256": "62aba1adbfbe95bd0a2c2842bb97f586501bf6a023357a54442f448c0e1be3c5"
+  },
+  "stderr": {
+    "path": "receipts/release-controls.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

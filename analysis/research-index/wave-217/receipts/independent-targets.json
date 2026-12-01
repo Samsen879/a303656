@@ -1,0 +1,19 @@
+{
+  "id": "independent-targets",
+  "argv": [
+    "python3",
+    "-B",
+    "independent_targets.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 15.37365,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-targets.stdout",
+    "sha256": "123f6442f1ac89e97ed0c29d10e663d1c8a0e526c0e7c315a316bd8a92b7ce5f"
+  },
+  "stderr": {
+    "path": "receipts/independent-targets.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

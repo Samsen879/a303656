@@ -1,0 +1,20 @@
+{
+  "id": "release-full",
+  "argv": [
+    "python3",
+    "-B",
+    "run-release.py",
+    "all"
+  ],
+  "cwd": ".",
+  "wall_seconds": 290.061475,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/release-full.stdout",
+    "sha256": "3e6f6e6ae9109fb01fe08564b98ef5518d9fd4dec79a3aabdcd0d3bc1a877afe"
+  },
+  "stderr": {
+    "path": "receipts/release-full.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
