@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Wave 208 independently verifies #1995's 107 four-row targets, #1992/#1998's factor-three and factor-four spacing, and #1994/#1997's 7-adic words. Unconditional global best unchanged.
+
 Wave 207 independently clears #1983's real D=1 three-row targets, #1984/#1987's chart exclusions with coprimality, and #1989's effective H91 anchored denominator lower constraint. Unconditional global records unchanged.
 
 Wave 206 independently replays #1981’s 216 Pell reps, #1979’s ordinate larger sieve, #1982’s Kummer panels, and #1978’s exact D=1 exchange; unconditional global records unchanged.

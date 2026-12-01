@@ -1,0 +1,20 @@
+{
+  "id": "words-independent",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "words_independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.480303,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/words-independent.stdout",
+    "sha256": "e330badbfa0c032f620267cf00226ca805411c175a5ccac9c1650ff28e1730b3"
+  },
+  "stderr": {
+    "path": "receipts/words-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

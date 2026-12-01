@@ -1,0 +1,386 @@
+{
+  "audited_heads": [
+    {
+      "number": 1995,
+      "head_sha": "d6d2a8f96cd632c4f8d49f95dd8c9ce88e2d24ca",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1992,
+      "head_sha": "e7ea7bf0705817d53b9c96c7d6957972e93fefc8",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1998,
+      "head_sha": "a2ef9026c9c97be808368ecbb75107ff45fd5b26",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1994,
+      "head_sha": "c8905ed9b5617a1a89c07c42e22e1d9984350f76",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1997,
+      "head_sha": "0d42a4bef1ef219e33c22171bd7e673679bb5bb2",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "base": 1983,
+      "head": 1995,
+      "status": "diverged",
+      "ahead_by": 5,
+      "behind_by": 2
+    },
+    {
+      "base": 1939,
+      "head": 1992,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1895,
+      "head": 1992,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1885,
+      "head": 1992,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "base": 1992,
+      "head": 1998,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1885,
+      "head": 1998,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "base": 1987,
+      "head": 1994,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "base": 1994,
+      "head": 1997,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1895,
+      "head": "aec246536d64d0f530c54fbbade90a8cc75253ad"
+    },
+    {
+      "pr": 1939,
+      "head": "8533b1f43f34666b5a2f88700a3ab332e9ac614f"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417"
+    },
+    {
+      "pr": 1983,
+      "head": "253ea0fdef76804baf745bed3e18c347d3aa2cff"
+    },
+    {
+      "pr": 1984,
+      "head": "cdf42348daea86b7df8df39639d03b82d6784955"
+    },
+    {
+      "pr": 1987,
+      "head": "15a0d65fac6b1218209e25d0064e7049b26a5916"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "proof_edges": [
+    [
+      1895,
+      1992,
+      "determinant and lower range"
+    ],
+    [
+      1939,
+      1992,
+      "coverage through 3n/2 and complex Taylor method"
+    ],
+    [
+      1992,
+      1998,
+      "coverage through 2n and reused determinant"
+    ],
+    [
+      1984,
+      1994,
+      "split-prime argument for component word"
+    ],
+    [
+      1994,
+      1997,
+      "sextic local branches and Newton polygon"
+    ]
+  ],
+  "fixed_input_edges": [
+    [
+      1885,
+      1992,
+      "protected byte copy"
+    ],
+    [
+      1885,
+      1998,
+      "protected byte copy"
+    ],
+    [
+      1944,
+      1994,
+      "native coefficients"
+    ],
+    [
+      1944,
+      1997,
+      "native coefficients"
+    ]
+  ],
+  "comparison_edges": [
+    [
+      1983,
+      1995,
+      "earlier three-row D=1 endpoints"
+    ],
+    [
+      1987,
+      1994,
+      "different residual partition"
+    ]
+  ],
+  "results": {
+    "1995": {
+      "status": "two_rebuilt_searches_and_independent_107_witnesses_pass",
+      "maximum_physical_rows_in_scope": 4,
+      "distinct_witnesses": 107,
+      "exact_scope": "two fixed plus divisors, 48 named minus factors, retaining each family anchor pair",
+      "searches": {
+        "5301533": {
+          "anchor_pair": [
+            53,
+            5301533
+          ],
+          "counts": [
+            5897,
+            1813,
+            54,
+            43,
+            43,
+            3,
+            7
+          ]
+        },
+        "956353": {
+          "anchor_pair": [
+            29,
+            956353
+          ],
+          "counts": [
+            118098,
+            16025,
+            614,
+            477,
+            477,
+            28,
+            100
+          ]
+        }
+      },
+      "profile_counts": [
+        [
+          [
+            73,
+            29,
+            53,
+            5301533
+          ],
+          6
+        ],
+        [
+          [
+            1181,
+            29,
+            53,
+            5301533
+          ],
+          1
+        ],
+        [
+          [
+            73,
+            29,
+            53,
+            956353
+          ],
+          81
+        ],
+        [
+          [
+            73,
+            1181,
+            29,
+            956353
+          ],
+          9
+        ],
+        [
+          [
+            1181,
+            29,
+            53,
+            956353
+          ],
+          10
+        ]
+      ],
+      "full_target_sha256": "6ec368819d8fb23d1b36365356b80e9be1cfd697e1eac2f5b02f3e1a5fdd0f5d",
+      "failed_73_read": {
+        "tag": 1774105371,
+        "address": [
+          6000998,
+          12846925
+        ],
+        "residue_mod_73_squared": 1678,
+        "exponent": 15708,
+        "physical_rows": [
+          29,
+          53,
+          5301533
+        ]
+      }
+    },
+    "1992": {
+      "status": "proof_and_check_passed",
+      "new_range": "3n/2 < ell <= 2n",
+      "combined_same_kernel": "n_prime > 3n",
+      "frozen": "t_prime > 3t+2E/S",
+      "tie_and_endpoint": true
+    },
+    "1998": {
+      "status": "proof_and_check_passed",
+      "new_range": "2n < ell <= 3n",
+      "combined_same_kernel": "n_prime > 4n",
+      "frozen": "t_prime > 4t+3E/S",
+      "exceptional_intervals": [
+        [
+          8,
+          9
+        ],
+        [
+          -9,
+          -8
+        ]
+      ],
+      "independent_interval_counts": {
+        "-9": 4,
+        "-1": 40,
+        "0": 20,
+        "8": 4
+      }
+    },
+    "1994": {
+      "status": "proof_and_independent_word_checks_passed",
+      "scope": "squarefree 3+1^4 reduction with actual local ordinate",
+      "full_sextic_condition": "even v7(S(t)) and positive cubic character",
+      "local_only": true
+    },
+    "1997": {
+      "status": "proof_and_independent_word_checks_passed",
+      "scope": "squarefree septic reduction coprime to q with actual local ordinate",
+      "even_branch_factors": [
+        2,
+        2,
+        20
+      ],
+      "mixed_G_signs": [
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "local_only": true
+    }
+  },
+  "pending_prior": {
+    "1966": [
+      "uniform weighted gap tail",
+      "endpoint shoulder estimates"
+    ]
+  }
+}
