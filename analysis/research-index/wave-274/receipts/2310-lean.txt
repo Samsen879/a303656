@@ -1,0 +1,34 @@
+D13.lean: OK
+Descent.lean: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'OriginalD13.coordinate_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.original_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.cross_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.trace_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.oriented_trace_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.ratio_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.offset_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Descent.integral_outputs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Descent.swap_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianExtract.primitive_of_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianExtract.cross_product_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianExtract.denominator_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianExtract.gaussian_square_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianExtract.center_parity_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianExtract.integral_outputs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianExtract.squarefree_outputs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianExtractControl.norm65_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianExtractControl.proper_bad_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianExtractControl.second_axis_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianExtractControl.imprimitive_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianExtractControl.parity_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianExtractControl.d13_original_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: independent rational Gaussian controls
+/tmp/tmp.GKEIma4d2I/Mutation.lean:8:2: error: Tactic `decide` proved that the proposition
+  5 = 1
+is false
+/tmp/tmp.GKEIma4d2I/Mutation.lean:13:2: error: Tactic `decide` proved that the proposition
+  17 ∣ 65
+is false
+PASS: both false descent mutations rejected
+exit=0

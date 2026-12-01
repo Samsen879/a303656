@@ -1,5 +1,7 @@
 # 发布时增补
 
+**Wave 274:** Independently verified #2310 primitive odd Gaussian denominator Lean and exact guards, #2313's two genuine individual large-row corrections with original norms and precise available/actual cap separation, and #2311's three-row 2-SAT and real lift controls. No simultaneous large markers, tenth or new audited onset. Earliest s=68 (#2219). [Replay](wave-274/README.md)
+
 **Wave 273:** Independently rebuilt the exact Lean all-depth D13 divisor descent and both adverse mutations, paid the disjoint #2299 matched-ratio charge of 4,846,834 ticks, and verified #2303 centered insertion and the conditional far switch. Remaining s=67 target 125,842,296 ticks still unpaid; earliest audited s=68 (#2219). [Replay](wave-273/README.md)
 
 **Wave 272:** Reconstructed the exact 174,773 retained-power envelope and 23,183,227 disjoint payment total, verified the genuine H91 dyadic order cap and the O4 fixed-large-F coefficient. The original #2291 allowance 130,689,130 is a remaining target, not a paid result; #2299 subsequently reduces it subject to next-wave audit. Earliest independently verified s=68 (#2219). [Replay](wave-272/README.md)
