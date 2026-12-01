@@ -1,5 +1,7 @@
 # 发布时增补
 
+Wave 266 checks the scope of #2228 (diagonal test-weight obstruction only), #2229/#2234 (arbitrary-depth finite smaller inert reads), #2230 (full-address projection), #2231 (trace gluing with original C unknown), and #2232 (all five bounded D=13 panels). Independent best whole-window effective start is s=68 (#2219); historical priority chains unchanged.
+
 Wave 265 independently replays #2225 (whole-cofactor recipe scope), #2226 (1,100 signed norms and the finite family), #2227 (32 shared rank runs and a nonunit counterexample), and #2223 (rational-center slice only). The independently checked earliest whole-window start remains s=68 (#2219); no pointwise conjecture resolution.
 
 **Wave 264:** independent replays of #2222 full old-modulus veto and every-depth new ladder, #2221 separated-weight physical high-dual slice, widened #2220 fixed-chart min-three, and exact literal #2212 batch cap.

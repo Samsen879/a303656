@@ -1,0 +1,6 @@
+veto [] grouped {'lattice setups': 1, 'affine runs': 1, 'raw points': 43, 'full primitive addresses': 15, 'denominator divisions': 9, 'numerator requests': 8, 'numerator divisions': 4}
+separate {'lattice setups': 1009, 'affine runs': 482, 'raw points': 43, 'full primitive addresses': 15, 'denominator divisions': 15, 'numerator requests': 8, 'numerator divisions': 8} oriented [(3785, 5, 4, 68650), (4205, 5, 6, None)]
+veto [3785] grouped {'lattice setups': 1, 'affine runs': 1, 'raw points': 43, 'full primitive addresses': 14, 'denominator divisions': 8, 'numerator requests': 7, 'numerator divisions': 4}
+separate {'lattice setups': 1008, 'affine runs': 478, 'raw points': 37, 'full primitive addresses': 14, 'denominator divisions': 14, 'numerator requests': 7, 'numerator divisions': 7} oriented [(4205, 5, 6, None)]
+sparse-address countercontrol: coarsening increases raw points from 0 to 560
+dropped projection, overfull projection, foreign veto, and nonunit full modulus tested
