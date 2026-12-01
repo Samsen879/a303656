@@ -1,0 +1,20 @@
+{
+  "id": "independent-mixed",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-mixed.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 16.371195,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-mixed.stdout",
+    "sha256": "869a010f08c94d96d15e7b0357fbfb9424c6bdb516a2b2e2310d6827fa3f42c2"
+  },
+  "stderr": {
+    "path": "receipts/independent-mixed.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

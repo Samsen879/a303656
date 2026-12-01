@@ -7879,6 +7879,42 @@
           ]
         }
       }
+    },
+    {
+      "wave": 190,
+      "manifest": "wave-190/manifest.json",
+      "source_map": "wave-190/source-map.json",
+      "verified": [
+        1899,
+        1900,
+        1897
+      ],
+      "release_side_followups": {
+        "1897": {
+          "signed_restriction_predecessor": [
+            1894
+          ],
+          "square_extraction_context": [
+            1869
+          ]
+        },
+        "1899": {
+          "protected_input_and_dyadic_characters": [
+            1885
+          ],
+          "older_affine_and_window_rank": [
+            1889
+          ]
+        },
+        "1900": {
+          "native_input": [
+            1819
+          ],
+          "upper_sieve_context": [
+            1869
+          ]
+        }
+      }
     }
   ]
 }
