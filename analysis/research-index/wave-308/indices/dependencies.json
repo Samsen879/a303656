@@ -1,0 +1,59 @@
+{
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "preceding_wave_307_seal": "7d1dac4bba70b11d0c507cd09ff63e374b8af8a2",
+  "support_index_commit": "13e3868a4902346fa0ca3ebf5a20a24e4fd0848b",
+  "heads": {
+    "1912": "f324e758c198af5167200ffcc394164373fe034c",
+    "2284": "2652960b5d2ea8c730a7632e836ae50dcace2c75",
+    "2325": "40644a37b5cf5ef4276d8ce2dada681f73df82c4",
+    "2339": "541339a9b57c213cdcf2bb21b1c9ccc3a9db7b24",
+    "2342": "44805280456228a4caa32824da7bd8452514b7ab",
+    "2418": "147a9b88e92c170be877ff265f33582a32a116a2",
+    "2447": "a1065924c09af4357b73e061a7fbf021cc13e2eb",
+    "2451": "0dc12f4712bfa07476bee56361e3f3ae01a406a9",
+    "2454": "8bdbd352ff435cc8123aa605836df191a9aceb0d",
+    "2457": "768796e091a59dd58533f1a40bf36d0091b4deeb"
+  },
+  "supporting_proof_blobs": [
+    {
+      "path": "analysis/research-index/wave-279/archive-excerpts/M1/agent_raw/WEIGHTED_RAW_BRIDGE_CANDIDATE.md",
+      "archive": "WEIGHTED_RAW_BRIDGE_CANDIDATE.md",
+      "sha": "681e92f68222b7e31b82a1f4d2ec1592794d589a"
+    },
+    {
+      "path": "analysis/research-index/wave-294/sources/UNIVERSAL_THREE_HALVES_CONVOLUTION.md",
+      "archive": "UNIVERSAL_THREE_HALVES_CONVOLUTION.md",
+      "sha": "89d392ac549fa92474aec73e70716d29c71003e4"
+    },
+    {
+      "path": "analysis/research-index/wave-259/archive/PREFIX_L2_REFINEMENT.md",
+      "archive": "PREFIX_L2_REFINEMENT.md",
+      "sha": "f7c45521ff0968263ff2b3c5914e060fa35254a3"
+    },
+    {
+      "path": "analysis/research-index/wave-295/manifest.json",
+      "archive": "prior_manifest.json",
+      "sha": "aa347a7d77a468145703591fe56264b1ffbd7801"
+    },
+    {
+      "path": "analysis/research-index/wave-305/manifest.json",
+      "archive": "group_manifest.json",
+      "sha": "14adc83cd1aef6c5336b3761438da04099c70636"
+    }
+  ],
+  "dependencies": {
+    "2454": [
+      "2342 (physical transfer)",
+      "2284 (convolution)",
+      "2418 (two directed tails and moment)",
+      "2447 (group weights)",
+      "2451 (prior earlier point)",
+      "archived raw-square and full-prefix proofs"
+    ],
+    "2457": [
+      "1912 (native chart)",
+      "2339 (two seven-row controls of the packaged origin checker)",
+      "2325 (prior two-marker context; new fixtures checked independently)"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "repository": "Samsen879/a303656",
+  "head_2447": "a1065924c09af4357b73e061a7fbf021cc13e2eb",
+  "dependencies": {
+    "2398": {"head": "f64bd4005538dc33806a133685ca11bc9b14971d", "role": "finite and eventual full reference modulus periods"},
+    "2418": {"head": "147a9b88e92c170be877ff265f33582a32a116a2", "role": "positive posterior, tail input, exact window and prior dyadic comparator"},
+    "2421": {"head": "4e0a7f4dc60b6e86a883c7bb330914ec2b3a2dc3", "role": "actual residual phase clocks"},
+    "2429": {"head": "7020be76762446edcebbb89f5fc6b137a47caab0", "role": "transitive through 2436, finite-fibre limitation"},
+    "2436": {"head": "49801bc335ad0f670d84814a701dca9aea44ee13", "role": "positive coupling context and scope boundary"},
+    "wave-295": {
+      "published_commit": "b754e803649e66853b1575b303769a31a875fd7d",
+      "root": "analysis/research-index/wave-295",
+      "published_manifest_blob": "aa347a7d77a468145703591fe56264b1ffbd7801",
+      "independent_seal": "6c7c43c34fbf6c31c0ff6ac212e91c40549230bf",
+      "role": "complete inherited physical proof inputs, prior receipts and executable lineage"
+    }
+  },
+  "edges": {
+    "2447": ["2398", "2418", "2421", "2436", "wave-295"],
+    "2421": ["2398", "2418"],
+    "2436": ["2398", "2418", "2421", "2429"],
+    "wave-295": ["2418"]
+  }
+}
