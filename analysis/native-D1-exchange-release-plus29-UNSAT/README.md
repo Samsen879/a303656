@@ -73,4 +73,4 @@ root/five_large_complements.py
 PY
 ```
 
-The full exact replay archive will be attached to this draft; the SHA manifest is the original delivery pin. No absolute workspace path is required after extracting it.
+The original [exact N6 replay archive](N6_D1_replay.zip) has SHA-256 `f5697570fac980f7df906f2a6ade68ce2856706672cdaa3265929ae29413d6b0`. Extract it and enter `n6`; no absolute workspace path is required. The package contains exploratory material, explicitly excluded from the finite certificate and from the literal ordinary-height claim.
