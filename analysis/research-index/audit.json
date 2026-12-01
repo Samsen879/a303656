@@ -11185,6 +11185,26 @@
           "1912"
         ]
       }
+    },
+    {
+      "wave": 311,
+      "manifest": "wave-311/manifest.json",
+      "source_map": "wave-311/indices/dependencies.json",
+      "verified": {
+        "2464": "7a17d31d63a3491045ef627e0dc6ffeddf24155a"
+      },
+      "release_side_followups": {
+        "2464": [
+          "2458",
+          "2447",
+          "2418",
+          "2193",
+          "2342",
+          "2284",
+          "wave-286",
+          "wave-261"
+        ]
+      }
     }
   ]
 }

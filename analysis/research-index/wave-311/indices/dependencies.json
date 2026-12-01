@@ -1,0 +1,53 @@
+{
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "preceding_wave_310_seal": "482971347bb30e3c9a8c1a7349fce4b0722252d3",
+  "wave_309_seal": "6b674d5d91b57ca0ab843f4bc5fdb17a060f7342",
+  "archive_commit": "3e6806bbb1e4439e00f007d05ef9d2c1d31435e4",
+  "heads": {
+    "2193": "cdbd05d34fb9800dea0734b0c98103e35389c902",
+    "2418": "147a9b88e92c170be877ff265f33582a32a116a2",
+    "2447": "a1065924c09af4357b73e061a7fbf021cc13e2eb",
+    "2458": "b47e67001f17c4e5400e8b85d1ca285d15ec04dc",
+    "2342": "44805280456228a4caa32824da7bd8452514b7ab",
+    "2284": "2652960b5d2ea8c730a7632e836ae50dcace2c75",
+    "2464": "7a17d31d63a3491045ef627e0dc6ffeddf24155a"
+  },
+  "archive_blobs": [
+    {
+      "path": "wave-259/sources/2193/README.md",
+      "git_blob": "8b7e599db9414a487503dc62d8bc2405ad22558b"
+    },
+    {
+      "path": "wave-286/README.md",
+      "git_blob": "9e0a953aa5c11f291aef1e0b4799d4009e438993"
+    },
+    {
+      "path": "wave-261/receipts/m1-archive.stdout",
+      "git_blob": "7fba33573c5874cd26f98739d58d95322f1b4b5e"
+    },
+    {
+      "path": "wave-294/sources/UNIVERSAL_THREE_HALVES_CONVOLUTION.md",
+      "git_blob": "89d392ac549fa92474aec73e70716d29c71003e4"
+    },
+    {
+      "path": "wave-309/manifest.json",
+      "git_blob": "5164c1834c032022d35c14c9405615b3318eacf4"
+    },
+    {
+      "path": "wave-295/receipts/physical-moment.raw.json",
+      "git_blob": "50446f06ce6833d4e4cb7c2d317bed90561d1701"
+    }
+  ],
+  "edges": {
+    "2464": [
+      "2458 (full native modulus, raw charges, tail, high complement)",
+      "2447 (inert group weights)",
+      "2418 (actual posterior and K42)",
+      "2193 (unclipped head)",
+      "2342 (physical transfer)",
+      "2284 (convolution and preperiods)",
+      "wave-286 (marked lower profile)",
+      "wave-261 (K11 floor moment)"
+    ]
+  }
+}
