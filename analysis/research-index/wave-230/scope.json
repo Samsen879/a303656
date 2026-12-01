@@ -1,0 +1,109 @@
+{
+  "audited_heads": [],
+  "dependency_heads": [
+    {
+      "pr": 1699,
+      "head": "0d55fb49311170b7d78c2eed6a560d23ddc926dd"
+    },
+    {
+      "pr": 2059,
+      "head": "60f7891f82f381e59958a003c8b7a4dad67c67da"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "accepted_asymptotic": {
+    "pr": 2059,
+    "head": "60f7891f82f381e59958a003c8b7a4dad67c67da",
+    "overall_ppm": "224.201585006408",
+    "even_slice_ppm": "225.001345387602",
+    "odd_slice_ppm": "226.886602299471"
+  },
+  "pending_joint": {
+    "pr": 2060,
+    "head": "33075aeebf44e6392d59cb35d9ada86ae17f3936",
+    "status": "observed draft, not promoted in this audit"
+  },
+  "accepted_effective": {
+    "pr": 2057,
+    "head": "44316a4502ed45df8908caa74749ac0c0664dcf1",
+    "rates": [
+      [
+        174,
+        "full",
+        "224.202369437801"
+      ],
+      [
+        178,
+        "full",
+        "224.202168635953"
+      ],
+      [
+        196,
+        "even",
+        "225.001963952546"
+      ],
+      [
+        192,
+        "odd",
+        "226.887155599480"
+      ]
+    ]
+  },
+  "record_head_refs": [
+    {
+      "pr": 1529,
+      "head": "dde725a74d7c85258f0a086ea28888298dd135af"
+    },
+    {
+      "pr": 1629,
+      "head": "f1834f55f37f11fee90d809ce113af5555fb6618"
+    }
+  ],
+  "proof_edges": [
+    [
+      1699,
+      "negative twist exact witness",
+      "literal polynomial, branch target, Newton-Mumford construction"
+    ],
+    [
+      "Wave 229",
+      "Wave 230",
+      "literal sign countercontrol and modular gate proofs"
+    ]
+  ],
+  "git_ancestry_edges": [],
+  "results": {
+    "negative_twist_minimal_degree": 16,
+    "assumptions": "monic squarefree off-branch support over Q2; Hminus square on support and inherited branch Kummer target",
+    "derived_normalization": "Q=2^n*S/S(t), primitive, n even by unramified degree-19 G branch",
+    "mod16": "representative invariance established, known S* ball witnessed; no full external list replay",
+    "positive_twist": "unresolved",
+    "literal_C_T": "UNKNOWN"
+  }
+}

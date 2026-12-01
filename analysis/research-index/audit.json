@@ -9303,6 +9303,26 @@
           "bounded two-sign formula used for a scoped obstruction"
         ]
       ]
+    },
+    {
+      "wave": 230,
+      "manifest": "wave-230/manifest.json",
+      "source_map": "wave-230/source-map.json",
+      "verified": [
+        1699
+      ],
+      "release_side_followups": [
+        [
+          2057,
+          2064,
+          "finite signed physical transfer and old head slope"
+        ],
+        [
+          2060,
+          2064,
+          "joint per-seed head intercept in finite envelope"
+        ]
+      ]
     }
   ]
 }

@@ -1,5 +1,11 @@
 # A303656 最新研究索引
 
+## Wave 230 | exact degree 16 on the inherited H₋ curve
+
+[Independent negative-twist replay](wave-230/README.md) excludes all monic squarefree off-branch Q₂ supports through degree 15, including initially nonintegral supports. The pinned #1699 witness attains degree 16 and its reduction is the unique necessary mod-4 row. Membership is constant on each mod-16 class; the separate claimed list of passing classes is still being independently audited. This is the inherited H₋ model, not H₊ and not a solution of the literal C/T.
+
+Root verified the [unweighted moving-label pair theorem #2063](https://github.com/Samsen879/a303656/pull/2063) on the two stated native progressions and the [effective onset #2064](https://github.com/Samsen879/a303656/pull/2064) for all real X≥2^(2^170), genuine whole-window rate <224.202354464165 ppm. The asymptotic record remains #2060 at 224.201493278458 ppm. These are separate claims; neither proves zero rate or the conjecture.
+
 ## Wave 229 | signed ordinate audit and verified separate results
 
 [Literal sign audit](wave-229/README.md): #1699's degree-16 witness applies to the ordinate \(H_-=(t-X)GJ\), not \(H_+=(X-t)GJ\). The latter fails exactly on that witness's unramified quartic factor; its minimum degree is not established. Wave 230 is auditing the inherited negative-twist normalization separately. Literal C and global T remain UNKNOWN.
