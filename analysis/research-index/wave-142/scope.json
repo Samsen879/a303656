@@ -1,0 +1,19 @@
+{
+  "wave":142,
+  "priority":[367,356,693,"765–774"],
+  "results":{
+    "1684":{"head":"0e4be2b37fc484d6853b79b950c81901f709e3b6","status":"deleted-gate recovery and full unweighted tail independently checked","fixed_zero_array_quantifier":"every fixed array, almost surely under its conditional target law","unweighted_tail":"O((log(2Y))^(-2/5))","first_finite_extinction_tail":"O((log(2Y))^(-2/5))","zero_limit":"almost surely iff finite extinction","extinguishing_native_CRT_cell_exists":"open","true_integer_zero_rate":"open","replayed_nonzero_lifts":2058},
+    "1681":{"head":"3729abb89c9dd83c7b2e0c8e2a03bd50f36cb58d","status":"translated branch case, eight unbranched types, even norm and near singleton verified","translated_types_rejected":6,"unbranched_types":8,"even_cluster_types":7,"remaining_rational_trace_degrees_if_exists":[8,16],"full_dyadic_image":"pinned #1655 replay passed"}
+  },
+  "dependency_edges":[
+    {"from":1684,"to":1674,"kind":"mathematical","scope":"Hellinger equivalence, summable deep variance and candidate finite extinction"},
+    {"from":1684,"to":1676,"kind":"comparison","scope":"previous new-order partial unweighted summability"},
+    {"from":1681,"to":1678,"kind":"proof_and_frozen_input","scope":"identical J and prior degrees, with Wave 141 sign repair"},
+    {"from":1681,"to":1658,"kind":"mathematical","scope":"literal Kummer sign and two torsion J-translation"},
+    {"from":1681,"to":1655,"kind":"comparison_and_replay","scope":"unrestricted dyadic image"}
+  ],
+  "git_ancestry_audited":false,
+  "retained_asymptotic":1529,
+  "retained_effective":{"pr":1629,"threshold":"2^(2^328)","caps_ppm_even_odd_overall":["225.002196400802","226.887315867680","224.202377299180"]},
+  "literal_rank7_C":"UNKNOWN"
+}

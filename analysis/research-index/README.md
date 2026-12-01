@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Verify complete local collision payment and seven-degree rational Kummer exclusion
+
 Independently correct the sextic near norm sign and verify the fresh-order tail
 
 Verify quintic rational Kummer exclusion and native extinction split
