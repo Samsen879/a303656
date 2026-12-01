@@ -66,12 +66,10 @@ def form(d, t, m):
 
 rows = [
     (37, (6960,40755,103752,2616), (127920,40755,103752,123576), int(
-        "3695897220800957622686104645154759155634187307188685779898430435064619049"
-        "001279383435256108109307944470279596571420634669310196578305800"
+        "3695897220800957622686104645154759155634187307188685779898430435064619049001279383435256108109307944470279594083446614006249696571420634669310193318305800"
     )),
     (111, (2880,77643,65088,120658), (2880,77643,186048,120658), int(
-        "1309498239412282764289717055188235340575167351842336419071871309738942311"
-        "13716327815212885356259781549478370370495470628273405553622017568"
+        "1309498239412282764289717055188235340575167351842336419071871309738942311137163278152128853562597815498617244783483704955349943674538310393504223672145928"
     )),
 ]
 # Check the displayed children and count the valid sign assignments.
@@ -81,20 +79,7 @@ for d, parent, child, v in rows:
     assert t % 8 == 1 and t % 7 in (3, 5, 6)
     assert (d*t-r//d) % 112 == 0
 
-    # Reconstruct the root independently if the decimal witness differs.
-    if form(d, t, G2) != 4*v*v % G2:
-        v, modulus, remaining = 0, 1, G2
-        for p in range(2, 241922):
-            m = 1
-            while remaining % p == 0:
-                remaining //= p
-                m *= p
-            if m == 1:
-                continue
-            w = next(x for x in range(m) if 4*x*x % m == form(d, t, m))
-            v += modulus*((w-v)*pow(modulus, -1, m) % m)
-            modulus *= m
-        assert remaining == 1 and modulus == G2
+    # Independently reconstructed CRT witness, with no fallback.
     assert form(d, t, G2) == 4*v*v % G2
 
     allowed = []
