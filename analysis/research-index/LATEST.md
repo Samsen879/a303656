@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 226 plus root: #2056 strict asymptotic 224.201827084073 ppm, #2057 effective whole-window <224.202369437801 ppm for all X≥2^(2^174), <224.202168635953 at 178 and separate parity slices. Root rebuilt every physical weight and exact stopping gate; independent audit found no gap in complete mixed-prime and actual endpoint chains. #1529/#1629 are historical baselines.
+
 Wave 225: verified actual parity-cutoff transfer through W including two-band relative errors and fixed-cell true norm centering factor 2; pinned #2054 and protected replay. No true signed off-diagonal estimate or endpoint improvement.
 
 Wave 224: independently verified literal H91 two-sided signed test, class-number and positive real norm, Gaussian gcd inverse and tight bound; reproduced exact localized r=71 cost interval and sufficient residual threshold. No actual H91 tenth or true cap improvement.
