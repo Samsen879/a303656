@@ -1,0 +1,17 @@
+{
+  "id": "euler-fast",
+  "argv": [
+    "./euler-fast.tmp"
+  ],
+  "cwd": ".",
+  "wall_seconds": 113.647075,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/euler-fast.stdout",
+    "sha256": "75e9a2a3824a86ff5db4a8b0a848c131314b0cd63cc41856431774de3abb4f6e"
+  },
+  "stderr": {
+    "path": "receipts/euler-fast.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

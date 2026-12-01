@@ -1,0 +1,120 @@
+{
+  "wave": 159,
+  "priority": [
+    367,
+    356,
+    693,
+    "765\u2013774"
+  ],
+  "results": {
+    "1752": {
+      "head": "9a6f7d7665ea681de825aea0478210932127aae9",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "verified quartic necessary support and exact height endpoints",
+      "class_counts": [
+        288,
+        72,
+        72,
+        36,
+        108
+      ],
+      "height_end_low32": [
+        3880551174,
+        2156302209
+      ],
+      "euler_words": [
+        2199513124,
+        2582923320
+      ],
+      "fixed_Xi": "UNKNOWN",
+      "actual_new_factor_found": false,
+      "independent_Euler_seconds": 113.647075
+    },
+    "1753": {
+      "head": "6406253df8523022943941cf4cdd0d5a364feffb",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "false as stated; verified corrected criterion with extra condition C=1 mod 8, or retaining full ramified 2-column",
+      "counterexample": {
+        "C": 29,
+        "c": 4,
+        "N": 13,
+        "actual_fourth": true,
+        "half_norms": [
+          9,
+          1737
+        ],
+        "u_bits": [
+          0,
+          1
+        ],
+        "L": [
+          [
+            0
+          ]
+        ]
+      },
+      "literal_class": "UNKNOWN"
+    },
+    "1754": {
+      "head": "0d68875427ea72c08bd89aa00ae5426c84736e76",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "verified short logarithmic true-window actual positive proportion via first and joint second moments",
+      "slices_mod216": [
+        71,
+        179
+      ],
+      "window": "Y >= X/(log X)^A for each fixed A>0",
+      "positive_threshold_power": "3/2",
+      "collision_first_coefficient": 1,
+      "global_cap_changed": false
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1754,
+      "to": 1750,
+      "head": "5c80a0bbc09d5fa9101e25abf4681c7202795f29",
+      "kind": "mathematical",
+      "scope": "definition of R_H, including all first-order inert gates"
+    },
+    {
+      "from": 1754,
+      "to": 1305,
+      "kind": "comparison",
+      "scope": "prior actual positive-proportion theorem and shorter-window extension"
+    },
+    {
+      "from": 1752,
+      "to": 1696,
+      "head": "7f5288704209da6595c2f10912434341874055fd",
+      "kind": "mathematical",
+      "scope": "primitive Gaussian native blocks and known split factors"
+    },
+    {
+      "from": 1752,
+      "to": 1701,
+      "head": "ba92358e99a77f79ce37ef53f7e3ee25269fb2ff",
+      "kind": "comparison",
+      "scope": "known period support and target geometry"
+    },
+    {
+      "from": 1753,
+      "to": 1742,
+      "head": "bef6eb44190124961a17d465e071209ac060f88d",
+      "kind": "mathematical",
+      "scope": "primitive half-class in the original order"
+    }
+  ],
+  "git_ancestry_audited": false,
+  "retained_asymptotic": 1529,
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}

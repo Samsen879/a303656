@@ -1,0 +1,20 @@
+{
+  "id": "independent-optimized",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.098476,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-optimized.stdout",
+    "sha256": "209ec67b6396b91086398fafc5cadb1e0448f98a6bc54f1334a4395f1574ffc5"
+  },
+  "stderr": {
+    "path": "receipts/independent-optimized.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

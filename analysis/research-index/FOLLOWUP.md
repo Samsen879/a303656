@@ -1,5 +1,7 @@
 # 发布时增补
 
+**Wave 159 independent audit.** #1754 genuine logarithmic short-window positive-proportion result and #1752 all-factor quartic support verified. The original #1753 reduced genus statement had a genuine (29,4,13) counterexample when the 2-column does not flip parity: the standalone README now restricts its reduced form to C=1 mod 8 and states the full-column alternative. Independently pinned correction commit 5b3442d873271f1254a36671325b5e555535498b. Six pins and five receipts; fast root checks replayed. Literal C remains unresolved.
+
 **Wave 158 independently replayed.** #1750 all-inert high valuation tail bridge, exact actual (25,5)/(41,13) controls and remaining first-order low tail; #1751 direct two-square equivalence with all-height exclusion at protected phase 205 and an auxiliary genuine control; #1742 actual quadratic half-class criterion, no literal certificate. Eight immutable pins and four full receipts replayed.
 
 **Wave 157 independently verified.** #1738 joint-order atoms, #1739 two real target valuation cases (3,1) and (2,1), #1740 full two-case exact integer experiment with 3,188,646 original C=1 candidates and no r|A. Root also reran an independent, safe necessary half-sum checker in both branches. Seven pinned blobs and five receipts, with fast controls replayed. No claim about extra C or the sixth original true row.

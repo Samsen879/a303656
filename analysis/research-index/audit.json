@@ -6522,6 +6522,32 @@
           "kind": "new method independent of matched center"
         }
       ]
+    },
+    {
+      "wave": 159,
+      "manifest": "wave-159/manifest.json",
+      "source_map": "wave-159/source-map.json",
+      "verified": [
+        1752,
+        1754
+      ],
+      "release_side_followups": [
+        {
+          "from": 1752,
+          "to": 1746,
+          "kind": "fixed original Xi partition"
+        },
+        {
+          "from": 1754,
+          "to": 1750,
+          "kind": "actual real window low tail"
+        },
+        {
+          "from": 1753,
+          "to": 1747,
+          "kind": "ramified two genus correction"
+        }
+      ]
     }
   ]
 }
