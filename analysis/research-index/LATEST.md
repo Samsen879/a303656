@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 204:** Independently confirmed #1971 three genuine D=1 hits at row 956353, including the double 29/956353, with a corrected original-vs-reciprocal direction interval and mod-4 veto. Formal seven-row address not an actual divisor. Also verified #1970 local support, #1968 complete cyclotomic address, #1967 scoped eight-block carry. No sixth row, other main targets and global bounds unchanged.
+
 **Wave 203:** Independently verified #1962 scoped weighted BV switch to 2/3 of prior upper envelope, #1965 aligned support and genuine projected-only 43 example, #1964 four-block sign threshold, and #1963 continued-fraction two-split scope plus source full replay. Global bounds unchanged.
 
 **Wave 202:** Independently verified #1961 all-depth native 7-adic and joint 2-adic degree-seven twist exclusion on small support, #1959 both split-layer partial CRT and conditional unique recovery, #1960 switched middle double-mark envelope below .433 on its scoped box, and #1957 physical shoulder bound and all five genuine controls. Global records and all main unresolved targets unchanged.

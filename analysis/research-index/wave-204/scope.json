@@ -1,0 +1,305 @@
+{
+  "audited_heads": [
+    {
+      "number": 1971,
+      "head_sha": "6dc2321aa21d3f65321e243f4560d0eb80e5f79d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1970,
+      "head_sha": "f901d967addaafc495769a1337e910b289934668",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1968,
+      "head_sha": "b234c75775f76823e2985cb76930975633f1c698",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1967,
+      "head_sha": "12d8fb3c04f5de1aaed7ae1c3389609a3d44b12d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "base": 1967,
+      "head": 1968,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3,
+      "error": false
+    },
+    {
+      "base": 1964,
+      "head": 1967,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3,
+      "error": false
+    },
+    {
+      "base": 1885,
+      "head": 1967,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2,
+      "error": false
+    },
+    {
+      "base": 1885,
+      "head": 1968,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2,
+      "error": false
+    },
+    {
+      "base": 1961,
+      "head": 1970,
+      "status": "diverged",
+      "ahead_by": 4,
+      "behind_by": 3,
+      "error": false
+    },
+    {
+      "base": 1965,
+      "head": 1970,
+      "status": "diverged",
+      "ahead_by": 4,
+      "behind_by": 4,
+      "error": false
+    },
+    {
+      "base": 1944,
+      "head": 1970,
+      "status": "diverged",
+      "ahead_by": 4,
+      "behind_by": 4,
+      "error": false
+    },
+    {
+      "base": 1953,
+      "head": 1971,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "error": false
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417"
+    },
+    {
+      "pr": 1953,
+      "head": "989fe758897a7db6b7923e23c95e0800ca81c5cc"
+    },
+    {
+      "pr": 1961,
+      "head": "22f83cb11de3027263b80479f9009b6d69379ea3"
+    },
+    {
+      "pr": 1964,
+      "head": "5edcb36ccd40530af7bfcb15580d60a45e04897d"
+    },
+    {
+      "pr": 1965,
+      "head": "ba36a2e07e98bb27482c17ec7a8b77e887e8a27e"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "proof_edges": [
+    [
+      1964,
+      1967,
+      "earlier four-block construction and anchor"
+    ],
+    [
+      1967,
+      1968,
+      "squared-factor Hermite carry"
+    ],
+    [
+      1944,
+      1970,
+      "literal J and original-T chart"
+    ],
+    [
+      1961,
+      1970,
+      "joint binomial norm reduction, exact R,M, 7-adic disk"
+    ],
+    [
+      1965,
+      1970,
+      "minus character at 7 and all-depth exclusion over 43"
+    ]
+  ],
+  "fixed_input_edges": [
+    [
+      1885,
+      1967,
+      "frozen H91 protection"
+    ],
+    [
+      1885,
+      1968,
+      "same H91 protection"
+    ],
+    [
+      1944,
+      1970,
+      "literal polynomial blob"
+    ],
+    [
+      1961,
+      1970,
+      "exact joint isolation blob"
+    ]
+  ],
+  "comparison_edges": [
+    [
+      1953,
+      1971,
+      "D=13 five-row endpoint; distinct D=1 chart"
+    ]
+  ],
+  "results": {
+    "1971": {
+      "status": "passed_with_exact_text_correction",
+      "minus_address": 163183587,
+      "targets": [
+        [
+          2839633499,
+          4463031434,
+          [
+            29,
+            956353
+          ]
+        ],
+        [
+          2841152091,
+          4606292282,
+          [
+            956353
+          ]
+        ],
+        [
+          3613405787,
+          4498303778,
+          [
+            956353
+          ]
+        ]
+      ],
+      "heads_mod_64_3": [
+        27,
+        2
+      ],
+      "inert_primes": [
+        7,
+        11,
+        19,
+        23,
+        31,
+        101399
+      ],
+      "projected_shelf_pairs": {
+        "956353": 40,
+        "5301533": 0
+      },
+      "height_pairs": 28,
+      "distinct_height_targets": 14,
+      "listed_direction_norms": [
+        1,
+        2
+      ],
+      "reciprocal_direction_norms": [
+        1
+      ],
+      "D2_integrality": false,
+      "formal_seven_row_divisor_exists": "open",
+      "new_six_or_seven_row_witness": false
+    },
+    "1970": {
+      "status": "passed_in_joint_chart",
+      "support": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        17,
+        43,
+        173,
+        2447,
+        8761,
+        39929
+      ],
+      "last_twist": 173,
+      "close_at": 2,
+      "local_positive_k_at_173": 20902,
+      "larger_support": "open"
+    },
+    "1968": {
+      "status": "passed_for_fourier_family",
+      "address": [
+        760,
+        "+"
+      ],
+      "pair": [
+        3041,
+        4561
+      ],
+      "pair_only_correction": 3041,
+      "actual_square": "open"
+    },
+    "1967": {
+      "status": "passed_with_full_extension_scope",
+      "N": 240,
+      "threshold_exponent_denominator": 40,
+      "patterns": 256,
+      "exception_domain": "all good components, including outside the eight marked blocks with specified extension"
+    }
+  }
+}

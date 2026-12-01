@@ -1,0 +1,19 @@
+{
+  "id": "pr-1970",
+  "argv": [
+    "python3",
+    "-B",
+    "sources/1970/twist_prime_catalog.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 4.943624,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1970.stdout",
+    "sha256": "c8988ea7ea758d3b106bf98b7f121204739590c659ec3f1d9ec768ac14c3731d"
+  },
+  "stderr": {
+    "path": "receipts/pr-1970.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
