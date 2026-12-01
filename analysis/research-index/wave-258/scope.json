@@ -1,0 +1,29 @@
+{
+  "wave": 258,
+  "predecessor": 257,
+  "audited_heads": {
+    "2177": "bba66a3b2a1338b27049aa470c37b37ffc6240db",
+    "2173": "2f732c8c3af8bee10669599954a763a04a1de59d",
+    "2176": "ae1c65feb468b702cd77bad436aa716686c76f8a"
+  },
+  "supporting_heads": {
+    "2138":"4bbe1026c11baefb0046abb09367da3cc0f48341",
+    "2167":"9af43f038adeecaab883c8c6355e5968dc243d10",
+    "2149":"969a58dd52abc88bfd08b899a76a217fcd85bb63"
+  },
+  "dependencies": {
+    "2177":{"proof":[2138,2057,2059,327],"fixed_input":["N1 extension ledger","N1 physical winner CSV","N1 rectangle replay"],"inherited":["#2059 frozen aggregate head","original physical selector generation","complete shifted-correlation input"]},
+    "2173":{"proof":[2138,2156,2163,2167],"replay_scope":"clock weights, native transients, sourced depth and short-sector charges, shell and new middle numerical limits, fixed modifier cutoff"},
+    "2176":{"proof":[2141,2149],"comparisons":[2168,2172],"replay_scope":"both signed-size regions at every height on this four-prime residual support"}
+  },
+  "controls": {
+    "2177":{"short_terms":177500,"short_ticks":8462460465035,"k11_strict_upper":"187/25","onset_log2":"11*2^72","base_ticks":224201585006408,"payment_ticks":781527900,"endpoint_ticks":2,"cap_ticks":224202366534310,"fixed_s75_full_required":"4.703904064473635e-16","fixed_s75_inert_required":"2.112885019505894e-16"},
+    "2173":{"weight_mean":"2449/3072","class_11_59_weight":"155/384","tested_transients":84,"shell_upper":"4.091e-16","new_increment_upper":"4.652e-17","physical_admitted_family_upper":"4.650e-16"},
+    "2176":{"same_side":[31155,7887,1303,1303],"mixed":[3528,882,4118,619],"radicands":1922,"squares":0}
+  },
+  "historical_priority":[367,356,693,"765–774"],
+  "best_asymptotic_pr":2060,
+  "earliest_effective":{"pr":2177,"onset_log2":"11*2^72","whole_window_ppm_strict_upper":"224.202366534310"},
+  "tighter_later_effective":{"pr":2138,"s76_ppm":"224.202358692674","s77_ppm":"224.202201611838"},
+  "open":["adequate s75 refund","unresolved middle projections","literal C/T","mixed all-four region max(a,b,c)>2f","unrestricted integer D=1 seventh","H91 tenth","full Boolean pair estimate","pointwise conjecture","global zero rate"]
+}
