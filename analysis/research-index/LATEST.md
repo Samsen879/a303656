@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 197:** Independently verified #1929 actual divided-quotient pair lower/upper sieve, #1935 and #1932 exact negative conditional projections and fixed-panel tail scope, and #1933 known-support five-row uniqueness plus three exact companion slopes. Full covariance, sixth row and global records unchanged.
+
 **Wave 196:** Independently verified #1920 growing Boolean moments and exp(−c u^0.4) upper tail, #1926 any monomial-cover norm obstruction, #1930 minimal quadratic cover and all 12 integer-anchor native exclusions, and #1928 full six-prime 341,762-ideal support exclusion. No zero bound, C/T decision or tenth positive.
 
 **Wave 195:** Independently verified #1913 four-prime higher-range true support, #1914 cubic gate and finite 902-case exclusion, #1915 exact joint 1439-adic density and protected 9/47/e73, and #1916 actual outgoing 92737 and incoming-order obstruction. No original C/T, sixth row, tenth positive or global bound change.

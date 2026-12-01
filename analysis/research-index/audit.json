@@ -8140,6 +8140,54 @@
           ]
         }
       }
+    },
+    {
+      "wave": 197,
+      "manifest": "wave-197/manifest.json",
+      "source_map": "wave-197/source-map.json",
+      "verified": [
+        1929,
+        1935,
+        1932,
+        1933
+      ],
+      "release_side_followups": {
+        "1929": {
+          "split_sieve_and_geometry": [
+            1819
+          ],
+          "order_shell_method": [
+            1917
+          ],
+          "divided_cell_and_mean": [
+            1927
+          ]
+        },
+        "1932": {
+          "divided_cell_and_mean": [
+            1927
+          ],
+          "uses_1929_pair_sieve": false
+        },
+        "1933": {
+          "accepted_chart": [
+            1883
+          ],
+          "outgoing_factor_predecessors": [
+            1890,
+            1916
+          ],
+          "separate_comparison": [
+            1912
+          ]
+        },
+        "1935": {
+          "previous_projection": [
+            1932
+          ],
+          "uses_1929_pair_sieve": false
+        }
+      }
     }
   ]
 }

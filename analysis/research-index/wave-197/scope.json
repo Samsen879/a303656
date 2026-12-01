@@ -1,0 +1,247 @@
+{
+  "audited_heads": [
+    {
+      "number": 1929,
+      "head_sha": "0d9751168b3e6e5c72ca283d08024d1a61315a9b",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1935,
+      "head_sha": "d2b550d644ae407f7a089cb4e1173d044909bfa3",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1933,
+      "head_sha": "56f1af701666b844fb7691a4d3550ed19828ca12",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1932,
+      "head_sha": "9a7b56c48d9389fa7e34be5c1e9ea46512c9540e",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0"
+    },
+    {
+      "pr": 1917,
+      "head": "9df842383f61696a05fea3abe0df55b274df6ed3"
+    },
+    {
+      "pr": 1927,
+      "head": "a84ec4a5dd49d25fc36f2c1738896da74ffb0052"
+    },
+    {
+      "pr": 1883,
+      "head": "89664c2cb7a1d5bf57ed696e2027f79c365e609a"
+    },
+    {
+      "pr": 1890,
+      "head": "f28a74fabbf85384d7a397c63cef55e0263278cb"
+    },
+    {
+      "pr": 1912,
+      "head": "f324e758c198af5167200ffcc394164373fe034c"
+    },
+    {
+      "pr": 1916,
+      "head": "86c2427fc7ee5c150da725ff9d98ed330cad9803"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "pr": 1929,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1929,
+      "dep": 1917,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1929,
+      "dep": 1927,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1932,
+      "dep": 1927,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1935,
+      "dep": 1932,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1933,
+      "dep": 1883,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1933,
+      "dep": 1890,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1933,
+      "dep": 1912,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "pr": 1933,
+      "dep": 1916,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    }
+  ],
+  "edges": {
+    "1929": {
+      "split_sieve_and_geometry": [
+        1819
+      ],
+      "order_shell_method": [
+        1917
+      ],
+      "divided_cell_and_mean": [
+        1927
+      ]
+    },
+    "1932": {
+      "divided_cell_and_mean": [
+        1927
+      ],
+      "uses_1929_pair_sieve": false
+    },
+    "1935": {
+      "previous_projection": [
+        1932
+      ],
+      "uses_1929_pair_sieve": false
+    },
+    "1933": {
+      "accepted_chart": [
+        1883
+      ],
+      "outgoing_factor_predecessors": [
+        1890,
+        1916
+      ],
+      "separate_comparison": [
+        1912
+      ]
+    }
+  },
+  "results": {
+    "1929": {
+      "status": "analytic proof checked plus original and independent finite controls",
+      "physical_cell": {
+        "mod216": [
+          71,
+          179
+        ],
+        "mod343": 341,
+        "exact_v7": 2
+      },
+      "pointwise_good_pairs": "fixed positive fraction of cross-label pairs; Y/log X",
+      "all_pairs_upper": "collision factor then bounded mean",
+      "mixed_moment": "order (log X)^3",
+      "centered_coefficient": "open"
+    },
+    "1932": {
+      "status": "proof and direct phase coefficients checked",
+      "conditional_coeff": "-1/73441",
+      "even_floor": "261/734410",
+      "residual": "open"
+    },
+    "1935": {
+      "status": "proof, fixed-panel scope and independent direct address sum checked",
+      "special_cells": {
+        "5": "-3433907/240004233267",
+        "11": "-11857747/240004233267",
+        "15": "-3433907/240004233267"
+      },
+      "other_cells": "-456721/17561285361",
+      "unconditioned_change": "-239142400/19018872045963",
+      "limiting_tail": "additional inert primes p not dividing 1512; no moving modulus conclusion"
+    },
+    "1933": {
+      "status": "original full GMP replay plus separate prime support, CRT and Gaussian checks",
+      "bound": 3104876,
+      "candidates": [
+        228,
+        172,
+        0,
+        0
+      ],
+      "lookup": "same accepted slope; full support under bound",
+      "companion_fingerprints": [
+        1411479835,
+        2492174555,
+        518975259
+      ],
+      "sixth_row": "open"
+    }
+  },
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ]
+}

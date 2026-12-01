@@ -1,0 +1,19 @@
+{
+  "id": "independent-1933",
+  "argv": [
+    "sh",
+    "run-1933.sh",
+    "independent"
+  ],
+  "cwd": ".",
+  "wall_seconds": 7.579724,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-1933.stdout",
+    "sha256": "8891de968bdbcfcba7ba44f62216b44f0c0feafa22a672aa68a9ad92ca827b2d"
+  },
+  "stderr": {
+    "path": "receipts/independent-1933.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

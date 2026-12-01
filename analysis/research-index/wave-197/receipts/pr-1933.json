@@ -1,0 +1,18 @@
+{
+  "id": "pr-1933",
+  "argv": [
+    "sh",
+    "run-1933.sh"
+  ],
+  "cwd": ".",
+  "wall_seconds": 3.603065,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1933.stdout",
+    "sha256": "daaf4556cdaa663af7a4b7cbcfeadb66d11a7fe2d958ef067fde2039d9f8d71a"
+  },
+  "stderr": {
+    "path": "receipts/pr-1933.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
