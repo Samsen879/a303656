@@ -1,0 +1,89 @@
+{
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "preceding_wave_310_seal": "482971347bb30e3c9a8c1a7349fce4b0722252d3",
+  "wave_309_seal": "6b674d5d91b57ca0ab843f4bc5fdb17a060f7342",
+  "archive_commit": "3e6806bbb1e4439e00f007d05ef9d2c1d31435e4",
+  "heads": {
+    "2193": "cdbd05d34fb9800dea0734b0c98103e35389c902",
+    "2418": "147a9b88e92c170be877ff265f33582a32a116a2",
+    "2447": "a1065924c09af4357b73e061a7fbf021cc13e2eb",
+    "2458": "b47e67001f17c4e5400e8b85d1ca285d15ec04dc",
+    "2342": "44805280456228a4caa32824da7bd8452514b7ab",
+    "2284": "2652960b5d2ea8c730a7632e836ae50dcace2c75",
+    "2464": "7a17d31d63a3491045ef627e0dc6ffeddf24155a",
+    "2465": "8c3ce0f59043957f4b956d0f3e1528f125435434",
+    "2466": "307bbd701387496aa770bca16444048a66396230",
+    "2451": "0dc12f4712bfa07476bee56361e3f3ae01a406a9",
+    "2411": "bb4820ef772ca8e8b509623d4f2a0442ee1e03d3",
+    "2417": "cdf158435189b039b8f066efa7a45e46e5708ffc",
+    "2424": "c2762533a7616b9632acc134a6d2376b46fbc9e5",
+    "2433": "b8a7486d7c28cebf72665eb708f4b8621ba61e7d",
+    "2442": "9ddf4ab5b76575419e38788ed7a1ca7a4870e541"
+  },
+  "archive_blobs": [
+    {
+      "path": "wave-259/sources/2193/README.md",
+      "git_blob": "8b7e599db9414a487503dc62d8bc2405ad22558b"
+    },
+    {
+      "path": "wave-286/README.md",
+      "git_blob": "9e0a953aa5c11f291aef1e0b4799d4009e438993"
+    },
+    {
+      "path": "wave-261/receipts/m1-archive.stdout",
+      "git_blob": "7fba33573c5874cd26f98739d58d95322f1b4b5e"
+    },
+    {
+      "path": "wave-294/sources/UNIVERSAL_THREE_HALVES_CONVOLUTION.md",
+      "git_blob": "89d392ac549fa92474aec73e70716d29c71003e4"
+    },
+    {
+      "path": "wave-309/manifest.json",
+      "git_blob": "5164c1834c032022d35c14c9405615b3318eacf4"
+    },
+    {
+      "path": "wave-295/receipts/physical-moment.raw.json",
+      "git_blob": "50446f06ce6833d4e4cb7c2d317bed90561d1701"
+    }
+  ],
+  "edges": {
+    "2464": [
+      "2458 (full native modulus, raw charges, tail, high complement)",
+      "2447 (inert group weights)",
+      "2418 (actual posterior and K42)",
+      "2193 (unclipped head)",
+      "2342 (physical transfer)",
+      "2284 (convolution and preperiods)",
+      "wave-286 (marked lower profile)",
+      "wave-261 (K11 floor moment)"
+    ],
+    "2465": [
+      "2464 (exact adaptive sign switch and low degree partition)",
+      "2458 (native raw, high signed complements and complete tails)",
+      "2451 (real earlier-onset transport and full reservoir budgets)",
+      "2418 and 2447 (posterior moment input and group caps)",
+      "2342, 2284 and wave-286 (physical endpoints, convolution and the marked lower profile)"
+    ],
+    "2466": [
+      "2411 and 2417 (literal H91 offset and prior local scope)",
+      "2424 and 2433 (shifted cubic and arithmetic normalization)",
+      "2442 (literal residual twists, whose rational-graph exclusion is separate)",
+      "Kani (optimal quotient and complementary torsion gluing)",
+      "Serre\u2013Tate (good reduction criterion)",
+      "Dokchitser\u2013Dokchitser\u2013Maistret\u2013Morgan Theorem 10.3(5) (proper odd clusters and good Jacobian reduction)",
+      "Tate (ordinary reduction endomorphism algebra)"
+    ]
+  },
+  "preceding_wave_311_seal": "a3ef27c07b45553416df9f283254e46164067aea",
+  "proof_blobs": {
+    "sources/2411/README.md": "9c2a479a74cf0ecd57f893b15472ce8c95433da0",
+    "sources/2417/LITERAL_EVERYWHERE_LOCAL.md": "b94e02db5d5311ae68d52d63b5f33a987ec98ae7",
+    "sources/2424/README.md": "91ce51e97a28bb46201507f5021891506110ca1f",
+    "sources/2433/README.md": "5cbecad536a95163590371962d4b8b28f43e3acd",
+    "sources/2442/README.md": "fc2b1fe2d2669aee7226bf42bb7bc92fd8b90db3"
+  },
+  "archive_sha256": {
+    "sources/wave-309/manifest.json": "c50329a4e1a38dfa0a50dd9fbc417ffa43d00f4586c37c6a4a37ee05426703da",
+    "sources/wave-311/manifest.json": "c9d828944ae2ce1a1ec8b39b602e414474aa82f09f64788d9bb5eb86ff141da5"
+  }
+}

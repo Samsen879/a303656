@@ -11205,6 +11205,34 @@
           "wave-261"
         ]
       }
+    },
+    {
+      "wave": 312,
+      "manifest": "wave-312/manifest.json",
+      "source_map": "wave-312/indices/dependencies.json",
+      "verified": [
+        "2465",
+        "2466"
+      ],
+      "release_side_followups": {
+        "2465": [
+          "2464",
+          "2458",
+          "2451",
+          "2418",
+          "2447",
+          "2342",
+          "2284",
+          "wave-286"
+        ],
+        "2466": [
+          "2411",
+          "2417",
+          "2424",
+          "2433",
+          "2442"
+        ]
+      }
     }
   ]
 }

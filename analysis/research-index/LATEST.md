@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 312** ([portable evidence](wave-312/README.md)): both exact tail/scaler methods confirm [#2465](https://github.com/Samsen879/a303656/pull/2465) at its two literal onsets, with strict safe/physical bounds and exact integer windows. The level-11 positive and level-7 veto in [#2466](https://github.com/Samsen879/a303656/pull/2466) are independently verified only in the literal marked degree-eleven form. Wave 311 remains its predecessor.
+
 Wave 311 independently verifies #2464's physical-only strict s=61 whole-window cap 224.202601167133 ppm using the actual denominator. The complete independent scan gives 1,977,401 inert prime orders, low signed 72,300,716 ticks, high 425,645,689 and once-rounded total 1,016,160,723. The adaptive sign switch, marked heads, full mixed tail and both endpoint reserves stay in scope. No pointwise or safe-moment cap follows at that number.
 
 Wave 310 independently verifies #2463's 152 exact empty tangent-line ranges, excluding both signs of 3^45660−1 fixed-stock magnitudes, and its distinct wider occupancy ceilings 112, 608, 9,728 (not exclusions). It verifies #2461's original Q4 exterior/narrow transitions (relative −13/4000) and high-gcd interior (−23/4000), not the low-gcd interior or all Boolean starts.
