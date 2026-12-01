@@ -1,0 +1,5 @@
+# Fixed original d: genuine six-row D=13 integer
+
+A fixed-d advance relative to #2334, not an improvement in maximum rows over the distinct middle-plus witnesses #2339. Keeping the original fixed actual plus divisor and the #1912 orientation, the freely exchanged minus gives tag **1903393371** with complete exact rows 73,1181,29,53,956353,5301533. All seven valuations of the missing 5501 row are zero. Both original Gaussian norm representations, heads (27,2), all 42 inert checks and ordinary height hold. The exact height read at scale 10^4 is 15478. Relative to the original middle pair the reduced numerator has 2904 bits and exceeds the earlier 305-bit numerator cap. Thus this is an uncapped fixed-d positive, not a solution at the earlier cap.
+
+Run `python3 -I -B verify.py` to deterministically reconstruct the frozen stock/exchange and check both full integer identities and the exact p-square reads. The frozen source bytes are pinned before evaluating only their reconstruction prefix. The verifier ran successfully. Frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. No fixed-d seven-row claim or classification.
