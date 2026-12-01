@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 281 checks #2341/#2346 and independently verifies the exact signed bounded conductor/frequency estimate on fixed smooth bulk, including shared-prime rows; high frequencies, off-bulk and every-window Boolean bound remain open.
+
 Wave 280 independently verifies #2345 both signed frozen H91 families with strengthened parameter range, all old protection gates intact and no tenth witness. D13 finite height and native endpoint boxes pass source and arithmetic review; independent Lean kernel remains pending.
 
 Wave 279: independently confirms both #2342 complete real-window bounds, earliest s=66 and strict 224.202340129559 ppm with physical floor denominator; s≥67 alternate bound 224.202282876501 ppm. Older low-history enumeration is authenticated, not wholly repeated.
