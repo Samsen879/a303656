@@ -1,0 +1,20 @@
+{
+  "wave":141,
+  "priority":[367,356,693,"765–774"],
+  "results":{
+    "1678":{"head":"55658e0e597a25e28495985e889e1747033a86e2","status":"sextic exclusion verified with independent near-norm sign repair","pinned_gap":"the degree-three near norm of -dF has a missing factor -1","full_J_torsion_exclusion":"square versus nonsquare in the mod-11 cubic","corrected_near_survivors":[0,0,0],"false_positive_signed_norm_units":[7,7],"rational_reduced_degrees_excluded":[0,1,2,3,4,5,6],"remaining_degrees_if_trace_exists":[7,16],"full_dyadic_image":"pinned #1655 replay passed"},
+    "1676":{"head":"705f755ab47cde801982397edd530ca7cda11789","status":"one-fresh-digit posterior bound, unweighted tail, and almost-sure structural infinite matching verified","fresh_tail":"O(log(2Y)/Y)","matched_histories":4,"local_almost_sure_positivity":"open","true_zero_rate":"open"},
+    "1677":{"head":"75274e3892df80d1e2def728f31b014f34fad5df","status":"optional denominator mechanism and pinned controls checked","integer_root_exponent":"5/2 at fixed denominators","new_protected_integer_witness":false}
+  },
+  "dependency_edges":[
+    {"from":1678,"to":1675,"kind":"proof_and_frozen_input","scope":"lower degrees, identical J, branch and leading-unit data"},
+    {"from":1678,"to":1658,"kind":"mathematical","scope":"known sextic branch torsion and rational Kummer target"},
+    {"from":1678,"to":1655,"kind":"comparison_and_replay","scope":"unrestricted dyadic image"},
+    {"from":1676,"to":1674,"kind":"mathematical","scope":"first-digit variance, summable depth term, local zero criterion"},
+    {"from":1677,"to":1673,"kind":"mathematical","scope":"frozen affine residual and cubic real-root theory"}
+  ],
+  "git_ancestry_audited":false,
+  "retained_asymptotic":1529,
+  "retained_effective":{"pr":1629,"threshold":"2^(2^328)","caps_ppm_even_odd_overall":["225.002196400802","226.887315867680","224.202377299180"]},
+  "literal_rank7_C":"UNKNOWN"
+}

@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Independently correct the sextic near norm sign and verify the fresh-order tail
+
 Verify quintic rational Kummer exclusion and native extinction split
 
 Verify quartic rational Kummer exclusion and posterior local-profile variance
