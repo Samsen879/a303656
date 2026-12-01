@@ -1,0 +1,238 @@
+{
+  "audited_heads": [
+    {
+      "number": 1832,
+      "head_sha": "989ab7cbd424cac09bab9773fdaf62406ea56df7",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 1833,
+      "head_sha": "097be1ea7e547d4564b6f411bba2daec953c52a5",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 1834,
+      "head_sha": "782b030e41bb015136578960df1c20e56773939f",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 553,
+      "head": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+      "title": "Identify the exact pi-over-two gap in native Boolean pair sieving"
+    },
+    {
+      "pr": 1827,
+      "head": "a6a958165f17f4af568c47024d3010d37c24b3f8",
+      "title": "Native \u03ba: conditional true low-K Gram upper budget and zero-rate gap"
+    },
+    {
+      "pr": 1828,
+      "head": "15863e73ea52f1c8c10beb63063119572034337f",
+      "title": "H91: all-slope rational norm obstruction and a true auxiliary-family veto"
+    },
+    {
+      "pr": 1717,
+      "head": "c972c9a8812e44acecabd4c681f4ed5fe4a4e1c4",
+      "title": "Reduce fixed H91 affine residuals to a reversible one-dimensional integer sieve"
+    },
+    {
+      "pr": 1811,
+      "head": "228a46e38da647ffcd60c325fa28f307298f5519",
+      "title": "Fano Xi: exact Gaussian order index and targeted support prime bound"
+    },
+    {
+      "pr": 1661,
+      "head": "5c78cde0401c96f1b3f6fa46f32fbff97b11752b",
+      "title": "Construct native double norms retaining five Fano rows and six inert controls"
+    },
+    {
+      "pr": 1830,
+      "head": "de991e477d96f30f94d581717be2d3f4989801a0",
+      "title": "H91: any fixed rational norm cover can meet only finitely many frozen exponents"
+    },
+    {
+      "pr": 1826,
+      "head": "37cc74d7efb4625b21ebbc62e2f78c91581e2870",
+      "title": "Fano Xi: exact joint clock-omission frontier and conditional infinite exclusion"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "pr": 1832,
+      "dependency": 553,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 1
+    },
+    {
+      "pr": 1832,
+      "dependency": 1827,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1833,
+      "dependency": 1717,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 4
+    },
+    {
+      "pr": 1833,
+      "dependency": 1828,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1833,
+      "dependency": 1830,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1834,
+      "dependency": 1661,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1834,
+      "dependency": 1811,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1834,
+      "dependency": 1826,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "backlog": [
+    1830,
+    1826
+  ],
+  "scopes": {
+    "1832": {
+      "proof_framework": [
+        1827
+      ],
+      "comparison": [
+        553
+      ],
+      "pinned_reading": [
+        1827
+      ]
+    },
+    "1833": {
+      "frozen_parameters": [
+        1717
+      ],
+      "comparison": [
+        1828,
+        1830
+      ]
+    },
+    "1834": {
+      "native_predecessors": [
+        1661,
+        1811
+      ],
+      "comparison": [
+        1826
+      ]
+    }
+  },
+  "results": {
+    "1832": {
+      "status": "analytic proof and finite controls checked",
+      "modulus_scope": "fixed inert support type with log Q=o((log X)^(2/3))",
+      "relative_no_mark_error": "O(B^(3/2)/log X)",
+      "strict_pi_over_two_improvement": false,
+      "fixture_floor_weights": [
+        1000000,
+        22760,
+        181525,
+        10932,
+        1000000
+      ]
+    },
+    "1833": {
+      "status": "two complete scans from independently verified effective bound",
+      "threshold_bits": [
+        2528,
+        2563
+      ],
+      "inclusive_endpoints": [
+        97,
+        98
+      ],
+      "only_hit": [
+        8,
+        1
+      ],
+      "frozen_hit": false
+    },
+    "1834": {
+      "status": "independent root and lift classification, full finite menu and direct coordinates",
+      "rows_roots": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "J": "1548538426712128009748296711",
+      "M": "478179765862062762458255091549063114352132584000",
+      "maximal_cap_multipliers": [
+        63,
+        85,
+        225,
+        2057,
+        5369
+      ],
+      "shared_power_control_prime": 353,
+      "sixth_true_row": "open"
+    }
+  }
+}

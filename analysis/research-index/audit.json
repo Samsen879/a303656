@@ -7319,6 +7319,40 @@
           ]
         }
       }
+    },
+    {
+      "wave": 176,
+      "manifest": "wave-176/manifest.json",
+      "source_map": "wave-176/source-map.json",
+      "verified": [
+        1832,
+        1833,
+        1834
+      ],
+      "release_side_followups": {
+        "1832": {
+          "proof": [
+            553,
+            1827
+          ]
+        },
+        "1833": {
+          "frozen_instance": [
+            1717
+          ],
+          "prior_obstruction": [
+            1828
+          ]
+        },
+        "1834": {
+          "literal_coordinates": [
+            1661
+          ],
+          "primitive_index": [
+            1811
+          ]
+        }
+      }
     }
   ]
 }

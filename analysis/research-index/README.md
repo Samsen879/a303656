@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Independently verified both negligible rough Selberg strata, the effective Pell-cover cutoffs 97 and 98, and five exact shared-prime-power Xi CRT menu caps. Five receipts, all replayed. No tenth positive, sixth true Xi row, literal norm or global zero-rate change.
+
 Independent moving-shift π/2 Gram bound and sharp low-K scale, rational all-slope Pell-chart veto, and 243 distinct odd class projections. No residual sign, tenth positive, literal norm or global zero-rate change. Nine exact Git blobs, five receipts; root replayed four and independent reviewer also replayed PARI.
 
 Independent Wave 174: #1823 genuine positive proportion of actual targets with Θ(log³ X) true low-K pairs, verified collision exponential moment and repeat patterns; #1822 exact 2D norm bridge and (2,2,1) frozen veto; #1824 two independent all-phase auxiliary Pell-14 obstructions and unfrozen exact gap. Root full seven immutable pins, four receipts. Global zero rate, C/T and tenth remain open.

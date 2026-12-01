@@ -1,0 +1,20 @@
+{
+  "id": "independent-coordinates",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-coordinates.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.148727,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-coordinates.stdout",
+    "sha256": "e11c827dbf8cdf95b522ce881696ee996503a80af1701733d4c3719b1d267407"
+  },
+  "stderr": {
+    "path": "receipts/independent-coordinates.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
