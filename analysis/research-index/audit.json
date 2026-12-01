@@ -6172,6 +6172,32 @@
           "kind": "strengthens"
         }
       ]
+    },
+    {
+      "wave": 146,
+      "manifest": "wave-146/manifest.json",
+      "source_map": "wave-146/source-map.json",
+      "verified": [
+        1695,
+        1696
+      ],
+      "release_side_followups": [
+        {
+          "from": 1695,
+          "to": 1690,
+          "kind": "degree-ten stopping point"
+        },
+        {
+          "from": 1695,
+          "to": 1687,
+          "kind": "common g algebra"
+        },
+        {
+          "from": 1696,
+          "to": 1692,
+          "kind": "actual Gaussian corridor"
+        }
+      ]
     }
   ]
 }

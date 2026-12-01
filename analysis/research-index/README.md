@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+**Wave 146 independently replayed.** #1695 excludes rational degrees 11–15 and the J-containing degree 16 branch; four unbranched dyadic shapes remain at this checkpoint. #1696 excludes 32 whole-block allocations at the original Gaussian height, not the 209-bit CRT class. Six immutable source blobs and all five command receipts verified; T, literal C and the sixth genuine original row remain unresolved.
+
 Verify 152-row local extinction threshold, inert slope denominator veto and stretched-log cutoff
 
 Verify decic rational trace exclusion, batch ancestor compression, and joint local Gaussian compatibility
