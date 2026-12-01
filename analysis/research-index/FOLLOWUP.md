@@ -1,5 +1,11 @@
 # 发布时增补
 
+## Wave 232 | independently verified effective 169 and true Boolean restrictions
+
+[Wave 232](wave-232/README.md) verifies #2066 for every real X≥2^(2^169), genuine-window cap **224.202337766905 ppm**, after the changed two-axis mixed-conductor coefficient and finite allowance. #2060 remains the separate asymptotic record. It also verifies #2065's fixed-cell moments, #2067's exact narrow-class zero floor 42/1849 plus conditional covariance criterion, and #2068's sharp Q7 depth-six branch/ordinate gate. None proves the global zero rate, literal C/T or an H91 tenth witness.
+
+[Exact H₋ odd parity correction](https://github.com/Samsen879/a303656/pull/2069) (head `4be58b63764a8265a4545e881b6640b5403d7e68`): the exact original odd branch square class changes by the dyadic unit 5 mod 8 but each needed veto persists. [#2070](https://github.com/Samsen879/a303656/pull/2070) gives the reversible H91 Gaussian overlap reduction, and [#2071](https://github.com/Samsen879/a303656/pull/2071) gives a sharp fourteen-class menu for one thirteen-prime finite panel. These three are under independent Wave 233 audit.
+
 ## Wave 231 | moving true Boolean pairs, finite onset 170, complete local H₋ law
 
 [Wave 231](wave-231/README.md) independently audits #2063 (literal moving-label Boolean lower bound in both stated progressions) and #2064 (genuine-window cap 224.202354464165 ppm for X≥2^(2^170)). It also verifies the full H₋ mod-16 family: four patterns, four masks, exactly 33,554,432 admissible mod-16 classes within the unique mod-4 row. The original H₋ curve, H₊ and literal C/T stay distinct.

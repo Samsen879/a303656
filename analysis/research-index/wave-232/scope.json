@@ -1,0 +1,226 @@
+{
+  "audited_heads": [
+    {
+      "number": 2065,
+      "head_sha": "5a5c16a6590f6c2562edfb18a1e9123f25feb9c4"
+    },
+    {
+      "number": 2066,
+      "head_sha": "aafef949960452e9a2bf0b9d8fe983cc136d68f4"
+    },
+    {
+      "number": 2067,
+      "head_sha": "4568d8cbe2eed0d5c761f2b5e83a5a837041c740"
+    },
+    {
+      "number": 2068,
+      "head_sha": "c5b2185cd9024edb1adc2d9f6cfc5186a4ab5a19"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 2063,
+      "head": "ade80b3df00823b1f638c37b96dda91706498397"
+    },
+    {
+      "pr": 2064,
+      "head": "a3464d3b0aeba194e59793c527b5a77b158a5b73"
+    },
+    {
+      "pr": 2060,
+      "head": "33075aeebf44e6392d59cb35d9ada86ae17f3936"
+    },
+    {
+      "pr": 2052,
+      "head": "98100e0328e6e73536a01f0cc661e3e9c96bb7d6"
+    },
+    {
+      "pr": 2057,
+      "head": "44316a4502ed45df8908caa74749ac0c0664dcf1"
+    },
+    {
+      "pr": 1699,
+      "head": "0d55fb49311170b7d78c2eed6a560d23ddc926dd"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "record_head_refs": [
+    {
+      "pr": 1529,
+      "head": "dde725a74d7c85258f0a086ea28888298dd135af"
+    },
+    {
+      "pr": 1629,
+      "head": "f1834f55f37f11fee90d809ce113af5555fb6618"
+    }
+  ],
+  "accepted_asymptotic": {
+    "pr": 2060,
+    "head": "33075aeebf44e6392d59cb35d9ada86ae17f3936",
+    "overall_ppm": "224.201493278458",
+    "even_slice_ppm": "225.001243810654",
+    "odd_slice_ppm": "226.886520398753"
+  },
+  "accepted_effective": {
+    "pr": 2066,
+    "head": "aafef949960452e9a2bf0b9d8fe983cc136d68f4",
+    "full_onset_exponent": 169,
+    "strict_full_ppm": "224.202337766905",
+    "charge_ticks": 844488445,
+    "margin_ticks": 31670896,
+    "exponent_168": "obstruction for the stated numerical majorant family"
+  },
+  "proof_edges": [
+    [
+      2060,
+      2064,
+      "per-seed joint inverse refund, inherited mean and physical multiplicities"
+    ],
+    [
+      2057,
+      2064,
+      "fixed periodic profile, shifted head, and actual-window budgets"
+    ],
+    [
+      "Wave 230",
+      "Hminus mod16",
+      "unique mod-4 row and sign-scoped exact witness"
+    ],
+    [
+      2063,
+      2065,
+      "uniform split-only pair theorem on a fixed modulus"
+    ],
+    [
+      2052,
+      2065,
+      "fixed-address live class and divisor order average"
+    ],
+    [
+      2052,
+      2067,
+      "literal slice 179 physical cell"
+    ],
+    [
+      2065,
+      2067,
+      "positive fraction in compatible fixed refinements"
+    ],
+    [
+      2057,
+      2066,
+      "packed mixed-conductor tail and physical transfer"
+    ],
+    [
+      2060,
+      2066,
+      "exact actual-integer joint-head anchor and physical slope"
+    ],
+    [
+      1699,
+      2068,
+      "inherited H-minus local support setting"
+    ],
+    [
+      "Wave 231",
+      2068,
+      "dyadic congruence compatibility inherited"
+    ]
+  ],
+  "git_ancestry_edges": [],
+  "results": {
+    "2063": "verified actual Boolean norm-pair lower bound on stated fixed-M moving labels",
+    "2064": "verified strict finite actual-window cap, not a zero rate",
+    "Hminus": {
+      "mask": [
+        "ffff",
+        "8fd6",
+        "9710",
+        "18c6"
+      ],
+      "low_patterns": [
+        [
+          0,
+          0
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          20,
+          0
+        ],
+        [
+          27,
+          1
+        ]
+      ],
+      "mod16_classes": 33554432
+    },
+    "Hplus": "unresolved",
+    "literal_C_T": "UNKNOWN",
+    "2065": "fixed-cell all-fixed-order Boolean factorial moments; no terminal residual mass",
+    "2066": "shared two-axis collision bound verifies effective onset 169",
+    "2067": "42/1849 zero floor in one subband, all addresses covered by alternative classes; aggregate conditional covariance remains open",
+    "2068": "sharp local depth six at 7 for integral monic degree 16 off-branch H-minus supports; scalar trace norm necessary only"
+  },
+  "prior_effective": {
+    "pr": 2064,
+    "head": "a3464d3b0aeba194e59793c527b5a77b158a5b73",
+    "full_onset_exponent": 170,
+    "strict_full_ppm": "224.202354464165",
+    "inherited_other_effective_rows": {
+      "pr": 2057,
+      "head": "44316a4502ed45df8908caa74749ac0c0664dcf1",
+      "rates": [
+        [
+          174,
+          "full",
+          "224.202369437801"
+        ],
+        [
+          178,
+          "full",
+          "224.202168635953"
+        ],
+        [
+          196,
+          "even",
+          "225.001963952546"
+        ],
+        [
+          192,
+          "odd",
+          "226.887155599480"
+        ]
+      ]
+    }
+  }
+}

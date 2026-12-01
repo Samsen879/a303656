@@ -9349,6 +9349,39 @@
           "replaces the mixed-tail estimate to improve effective onset"
         ]
       ]
+    },
+    {
+      "wave": 232,
+      "manifest": "wave-232/manifest.json",
+      "source_map": "wave-232/source-map.json",
+      "verified": [
+        2065,
+        2066,
+        2067,
+        2068
+      ],
+      "release_side_followups": [
+        [
+          2063,
+          2065,
+          "moving hidden-component pair lower bound on physical integers"
+        ],
+        [
+          2065,
+          2067,
+          "distinct ordered moments do not rule out a literal subband zero floor"
+        ],
+        [
+          2064,
+          2066,
+          "new shared-axis conductor majorant advances the finite bound"
+        ],
+        [
+          2068,
+          2069,
+          "complementary local inherited H-minus evidence, not global equality"
+        ]
+      ]
     }
   ]
 }
