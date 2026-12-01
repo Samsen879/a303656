@@ -1,0 +1,150 @@
+{
+  "wave": 145,
+  "priority": [
+    367,
+    356,
+    693,
+    "765\u2013774"
+  ],
+  "results": {
+    "1689": {
+      "head": "ec3758fce4202465862a776d251ec2c689c754cb",
+      "status": "independent finite-weight cancellation and balance; frozen 5-adic obstruction replayed",
+      "theta_approx": "0.089456548307",
+      "pure_power_endpoint": "not established",
+      "valuation_control": [
+        0,
+        -1,
+        -2,
+        -7,
+        -12,
+        -41,
+        -70,
+        -239
+      ]
+    },
+    "1693": {
+      "head": "afa6c5afcb49dcf86794a66742e91b4084f615c0",
+      "status": "proved slope denominator exclusion for integer residual equality; both frozen orbit gates and three off-orbit controls replayed",
+      "frozen_prime_W_residues": [
+        [
+          7,
+          5
+        ],
+        [
+          53,
+          30
+        ]
+      ],
+      "off_orbit_Z": 214,
+      "off_orbit_residues": [
+        [
+          1070,
+          1,
+          89888,
+          6789353
+        ],
+        [
+          1220,
+          171,
+          0,
+          6103957
+        ],
+        [
+          15530,
+          171,
+          0,
+          0
+        ]
+      ],
+      "tenth_protected_coordinate": "open"
+    },
+    "1694": {
+      "head": "78c71d3165aeb4541abe9ff929a88aa732919f1a",
+      "status": "proved for fixed Haar zero arrays under the stated active-row budget; complete finite capacity replay",
+      "rows_required_for_first_finite_extinction_at_least": 152,
+      "maximum_active_simultaneous_rows_budget": 151,
+      "terminal_capacity_rows": 171,
+      "small_ordinary_rows_budget": 20,
+      "positive_excess_rows": 97,
+      "small_order_primes": 192,
+      "small_order_simultaneous_candidates": 0,
+      "scaled_excess_upper": 831517184916,
+      "strict_capacity_margin": "482815084/1003000000000",
+      "existence_at_152": "open",
+      "true_integer_zero_rate": "open in this chain",
+      "mod216_slices": [
+        71,
+        179
+      ]
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1694,
+      "to": 1691,
+      "kind": "mathematical",
+      "scope": "ancestor-batch replacement and terminal capacity interface"
+    },
+    {
+      "from": 1694,
+      "to": 1684,
+      "kind": "mathematical",
+      "scope": "fixed-zero-array finite absorption equivalence"
+    },
+    {
+      "from": 1694,
+      "to": 1674,
+      "kind": "mathematical",
+      "scope": "simultaneous Wieferich requirement; prior even-exponent local framework"
+    },
+    {
+      "from": 1694,
+      "to": 356,
+      "kind": "comparison",
+      "scope": "finite CRT only"
+    },
+    {
+      "from": 1694,
+      "to": 367,
+      "kind": "comparison",
+      "scope": "actual-integer asymptotic bound"
+    },
+    {
+      "from": 1693,
+      "to": "sources/1693/verify.py",
+      "kind": "frozen_replay_input",
+      "scope": "47 negative gates and protected Pell orbit data"
+    },
+    {
+      "from": 1693,
+      "to": "sources/1693/verify_nine.py",
+      "kind": "frozen_replay_input",
+      "scope": "legacy nine actual positives"
+    },
+    {
+      "from": 1689,
+      "to": "sources/1689/verify.py",
+      "kind": "frozen_replay_input",
+      "scope": "47 negative gates and e=73"
+    },
+    {
+      "from": 1689,
+      "to": "sources/1689/verify_nine.py",
+      "kind": "frozen_replay_input",
+      "scope": "legacy nine actual positives"
+    }
+  ],
+  "git_ancestry_audited": false,
+  "retained_asymptotic": 1529,
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}

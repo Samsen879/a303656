@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Verify 152-row local extinction threshold, inert slope denominator veto and stretched-log cutoff
+
 Verify decic rational trace exclusion, batch ancestor compression, and joint local Gaussian compatibility
 
 Independently verify octic–nonic rational exclusion and finite extinction ancestry
