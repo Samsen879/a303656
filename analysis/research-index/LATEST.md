@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 295 independently verifies #2418's shared-order knapsack transfer and all four strict s=62/63 actual-integer window caps. The physical-moment rows are 224.202660650116 and 224.202269980891 ppm respectively. The separate earlier s=57 tradeoff remains unchanged.
+
 Independent #2410 hybrid: safe s63/s64 224.202375284334 / 224.202090733512; tight literal physical posterior s63 224.202319051060 and s64 224.202051958329. Native full moduli, mark and physical floor confirmed, no pointwise conclusion.
 
 H91 independent exact 1438 original labels. Uniform new exact orders 56/38, not whole-period count (only 9/13 after all divisor comparison exclusions). Normalized full B unit pair, fixed origin lcm adverse and d12 native mod5 verified; full B remains open.

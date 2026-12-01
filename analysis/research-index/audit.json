@@ -10842,6 +10842,19 @@
           "independent complete hybrid tail and posterior replay"
         ]
       ]
+    },
+    {
+      "wave": 295,
+      "manifest": "wave-295/manifest.json",
+      "source_map": "wave-295/source-map.json",
+      "verified": [
+        2418
+      ],
+      "release_side_followups": [
+        2399,
+        2401,
+        2410
+      ]
     }
   ]
 }
