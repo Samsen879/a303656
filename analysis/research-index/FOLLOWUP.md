@@ -1,5 +1,7 @@
 # 发布时增补
 
+Wave 301 independently verifies the exact bounded D=13 joint square-level join, H91 four-label GMP gcd exclusion for every positive origin of the prescribed rank, and full Brun support aggregation of the per-divisor Q4 short-lag budget. No additional seven-row witness, complete sector, mixed second moment or Boolean claim.
+
 Wave 300 independently verifies the compact H91 ideal and exact local vetoes, the Q4 fixed-divisor wide-layer proof-budget obstruction and payable sharp short lags, and the primitive-conductor allocation in the terminal coupling. The literal H91 rational Kummer status, signed Q4 long lags and Boolean result, and new window caps are all open.
 
 Wave 299 independently verifies six releases, #2427–#2432: bounded D=13 interval exclusions and two-core uniqueness, a literal terminal finite-anchor obstruction, and separate Q4 smooth-band and terminal-width estimates. The explicit #2431 high-conductor example is supported for beta at most 17/4350, without changing the complete width estimate. No complete D=13 exclusion, physical cap improvement or critical Boolean theorem.
