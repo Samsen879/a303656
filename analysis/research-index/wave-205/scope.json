@@ -1,0 +1,223 @@
+{
+  "audited_heads": [
+    {
+      "number": 1975,
+      "head_sha": "68c47d5a76a0a1f450bbb2b675232a8627bc96c5",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1976,
+      "head_sha": "125d384ab20fda26fb3a4861840e2188a63d551d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1974,
+      "head_sha": "17fe87ff2486b51b1cf2815649f039877b4f2248",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1966,
+      "head_sha": "0de22dcb2a11fa2e4b7053c2ef1b229953a5dcc1",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "base": 1974,
+      "head": 1976,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 4
+    },
+    {
+      "base": 1970,
+      "head": 1974,
+      "status": "diverged",
+      "ahead_by": 4,
+      "behind_by": 4
+    },
+    {
+      "base": 1944,
+      "head": 1974,
+      "status": "diverged",
+      "ahead_by": 4,
+      "behind_by": 4
+    },
+    {
+      "base": 1944,
+      "head": 1976,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 4
+    },
+    {
+      "base": 1885,
+      "head": 1975,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "base": 1962,
+      "head": 1966,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417"
+    },
+    {
+      "pr": 1962,
+      "head": "f6d0d592ecf8cdd69fbb465776a7a8afb8b650b7"
+    },
+    {
+      "pr": 1970,
+      "head": "f901d967addaafc495769a1337e910b289934668"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "proof_edges": [
+    [
+      1974,
+      1976,
+      "discriminant cutoff and tail summation"
+    ],
+    [
+      1970,
+      1974,
+      "joint norm and native 173 disk"
+    ],
+    [
+      1962,
+      1966,
+      "native normalization, physical window and weighted BV reference"
+    ]
+  ],
+  "fixed_input_edges": [
+    [
+      1885,
+      1975,
+      "frozen regression"
+    ],
+    [
+      1944,
+      1974,
+      "literal polynomial source"
+    ],
+    [
+      1944,
+      1976,
+      "vendored corestriction, final LF differs"
+    ],
+    [
+      1970,
+      1974,
+      "exact joint isolation script"
+    ]
+  ],
+  "results": {
+    "1975": {
+      "status": "proof_and_replay_passed",
+      "anchor": [
+        172,
+        181,
+        24244
+      ],
+      "frozen_t_closed_window": [
+        10,
+        29
+      ],
+      "max_heights": 3,
+      "growing_denominator": "b <= (t+1)^(1-epsilon) gives density zero of frozen anchored heights, fixed epsilon>0",
+      "mod79": [
+        45,
+        22
+      ],
+      "global_H91": "open"
+    },
+    "1974": {
+      "status": "passed_with_exact_root_correction",
+      "p": 173,
+      "disk": 142,
+      "D": 2,
+      "depth": 2,
+      "bulk_children": [
+        86,
+        85,
+        2
+      ],
+      "relative_mass": "14965/30102",
+      "ambient_Z173_mass": "14965/5207646",
+      "exact_G_root": "finite odd sextic valuation 1, zero square locally; no measure or existence-impact"
+    },
+    "1976": {
+      "status": "proof_and_replay_passed_for_mathematical_decision",
+      "p_strict_cutoff": 4210704,
+      "depth_rule": "1+floor(v_p(disc P)/2)",
+      "maximum_active_disks_per_depth": 34,
+      "max_rank": 7,
+      "independent_finite_systems": 1344,
+      "general_native_tree_implemented": false,
+      "exact_mass_requires_complete_sums": true
+    },
+    "1966": {
+      "status": "finite_fixture_passed_analytic_bound_pending",
+      "first_gap": "pre-prune inert d branches with d^2 not divisible by the forced inert gcd of u,h",
+      "generic_countercontrol": {
+        "ell": 19,
+        "u": 361,
+        "h": 361,
+        "d": 1,
+        "e": 1
+      },
+      "remaining_checks": [
+        "uniform opposite-norm h-tail on literal labels",
+        "both endpoint shoulder bounds in this normalization"
+      ],
+      "candidate_corner_coefficient": "pi/2*(1-sqrt(2/3))<0.289",
+      "no_global_change": true
+    }
+  }
+}

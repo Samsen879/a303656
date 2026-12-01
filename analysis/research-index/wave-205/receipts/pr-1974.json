@@ -1,0 +1,19 @@
+{
+  "id": "pr-1974",
+  "argv": [
+    "python3",
+    "-B",
+    "sources/1974/all_depth_local.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.164345,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1974.stdout",
+    "sha256": "7efba4c22013d558c0160c57caabc7e822f8fb5bfd0ae4cc85eaddcce4decc0e"
+  },
+  "stderr": {
+    "path": "receipts/pr-1974.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

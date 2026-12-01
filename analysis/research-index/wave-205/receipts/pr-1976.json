@@ -1,0 +1,19 @@
+{
+  "id": "pr-1976",
+  "argv": [
+    "python3",
+    "-B",
+    "sources/1976/bulk_local.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.030401,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1976.stdout",
+    "sha256": "e2ff29adc4f20e594f6d923fe629550f177dfecd717d0ecef1af9b61f013aa86"
+  },
+  "stderr": {
+    "path": "receipts/pr-1976.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
