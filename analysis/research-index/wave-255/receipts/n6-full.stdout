@@ -1,0 +1,19 @@
+N6 archive and 107 extracted files verified
+{'envelope': 267677, 'endpoints': 62, 'words': 112, 'classes': 224, 'height_words': 8}
+anchor 1462114907 1326
+anchor 1696183643 2690
+anchor 861144091 3992
+anchor 379693851 5322
+anchor 1918755995 6674
+anchor 4052342235 7986
+anchor 1674678491 9298
+anchor 238724187 10662
+anchor 3187288667 11982
+anchor 1670784923 13308
+set digests 4c05c167f03988aefd13e94bde95e5d06eaf17e76ab8e86c1ec539fcab30a116 4874c77f46a5c42cb893cd486dc90ebb0daffb62b52ee03bf8babee9d1a66d75 19f803291dc5f60e70e5501ae54d4f64768c73f0d81399901d6f4fdb360d0935 difference {'J': 207104, 'K': 1277568, 'both': 1277568}
+J 425856 {'envelope': 197800, 'endpoint': 42, 'local': 25, 'words': 68, 'classes': 136, 'height': 6}
+K 1277568 {'envelope': 599958, 'endpoint': 172, 'local': 89, 'words': 260, 'classes': 520, 'height': 34}
+both 1277568 {'envelope': 598963, 'endpoint': 154, 'local': 96, 'words': 262, 'classes': 524, 'height': 30}
+interior hits 0, endpoint height-class hits 0
+Inherited no-height tag 727818523 keeps J and K intact; log2 floor 128585
+Inherited no-height tag 4191341915 keeps J and K intact; log2 floor 111755

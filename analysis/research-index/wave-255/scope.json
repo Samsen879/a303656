@@ -1,0 +1,27 @@
+{
+  "wave": 255,
+  "predecessor": 254,
+  "audited_heads": {
+    "2152": "5dcbe1347de89978d0640ee153e15e03683c7d9c",
+    "2154": "ccdbe348e08c305994f29cc6fd317d9211797405",
+    "2155": "acdc1db512a80cc89e527fb69742eab723a15950",
+    "2158": "076f8b201992910ffa1c3770bac71027b09fbcbe"
+  },
+  "dependency_heads": {"2147": "a9da63bf5a176246198c1b692eca5ed5989df4e9"},
+  "dependencies": {
+    "2152": {"proof":[2141,2149,2151], "scope":"periodic opposite assignment, bases 41 and 67362697"},
+    "2154": {"proof":[2134,2143], "scope":"physical signed d=e=1 rectangle with Y<=X, exact remainder gcd and unit reduced divisors"},
+    "2155": {"fixed_archive":[2140], "full_replay_and_containment":[2147], "scope":"specified J/K split allocation family and complete plus29 at ordinary height"},
+    "2158": {"proof":[2141,2149,2151,2152], "scope":"all six opposite assignments, residual split primes only"}
+  },
+  "controls": {
+    "2152": {"periods":[2520,5040,15120], "survivors":[76,6,0], "last_modulus":109},
+    "2154": {"area":"1/1000000", "fraction_exponent":"19933/20000", "endpoint_exponent_before_slack":"9979/10000", "physical_error_exponent":"499/500", "native_chamber":1},
+    "2155": {"joint":2980992, "old_contained":218752, "new":2762240, "difference_sha256":"19f803291dc5f60e70e5501ae54d4f64768c73f0d81399901d6f4fdb360d0935", "rows":[[425856,207104,197800,42,25,68,136,6],[1277568,1277568,599958,172,89,260,520,34],[1277568,1277568,598963,154,96,262,524,30]], "hits":[0,0], "no_height_intact_controls":[4191341915,727818523]},
+    "2158": {"common_period":7560, "extra_modulus":15121, "persistent_at_5040":[4796,2387]}
+  },
+  "historical_priority": [367,356,693,"765–774"],
+  "best_asymptotic_pr":2060,
+  "effective": {"pr":2138, "s76_ppm":"224.202358692674", "s77_ppm":"224.202201611838", "s75":"OPEN"},
+  "open": ["s75 adequate refund","literal C/T","larger or other bridge multiplier supports","unrestricted D=1 seventh","full signed long-product expansion","full Boolean pair estimate","H91 original tenth","global zero rate"]
+}

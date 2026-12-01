@@ -1,0 +1,20 @@
+{
+  "id": "rectangle",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "rectangle-independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.038462,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/rectangle.stdout",
+    "sha256": "d32435c584648b762385cd63161475359ea6aaa1eeb7d953fbfdaaeb553ae872"
+  },
+  "stderr": {
+    "path": "receipts/rectangle.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

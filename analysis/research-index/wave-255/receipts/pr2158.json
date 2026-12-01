@@ -1,0 +1,20 @@
+{
+  "id": "pr2158",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2158/verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.697303,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2158.stdout",
+    "sha256": "b417752b4e38819102d031bc340016c7a1cbd52d8c78a82621ff5ed7cc5e797a"
+  },
+  "stderr": {
+    "path": "receipts/pr2158.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
