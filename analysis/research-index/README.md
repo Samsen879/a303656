@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Verified sealed squarefree-kernel size >10^203 for all frozen W, sparse shared-phase full Gram approximation on actual short cells, and two conductor-65 conditional fourth-root factoring targets. No prime of the same size, literal factor, signed Boolean covariance, or global zero-rate change. All four receipts replayed.
+
 Verified the whole true-axis single-mark budget is below 0.543 Gram, insufficient for the 226.89 ppm benchmark, and the switch sector at most 8/45. Verified finite angular exclusion sectors and all 32 split-conductor literal nonsquare lifts, not downstairs square status. Four receipts replayed.
 
 Verified 2^-336 additive and 2^-376 relative asymptotic native pair decrements in four fixed cells. Also verified all-frozen-coordinate off-axis restriction and conditional reflection factor gate. No X0, tenth positive, literal factor or global zero-rate change. Four receipts replayed.

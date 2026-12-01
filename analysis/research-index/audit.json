@@ -7483,6 +7483,47 @@
           ]
         }
       }
+    },
+    {
+      "wave": 180,
+      "manifest": "wave-180/manifest.json",
+      "source_map": "wave-180/source-map.json",
+      "verified": [
+        1847,
+        1849,
+        1848
+      ],
+      "release_side_followups": {
+        "1847": {
+          "method_context": [
+            1836,
+            1846
+          ],
+          "frozen_instance": [
+            1717
+          ]
+        },
+        "1848": {
+          "proof": [
+            1844
+          ],
+          "factoring_context": [
+            1842
+          ],
+          "pinned_reading": [
+            1844
+          ]
+        },
+        "1849": {
+          "proof": [
+            1827,
+            1823
+          ],
+          "pinned_reading": [
+            1827
+          ]
+        }
+      }
     }
   ]
 }
