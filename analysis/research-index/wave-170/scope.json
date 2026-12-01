@@ -1,0 +1,199 @@
+{
+  "wave": 170,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1805": {
+      "head": "283f85d5b6760ada615cbff8501a02f617e18bd3",
+      "status": "verified conditional rational source switch and integral Gaussian denominator removal",
+      "literal_L_bits": [
+        1663,
+        1662
+      ],
+      "literal_L_gcd": 8,
+      "shared_C_denominator": 17,
+      "shared_N_control": [
+        17,
+        2,
+        5
+      ],
+      "rational_not_integral_control": 305,
+      "literal_C": "UNKNOWN"
+    },
+    "1806": {
+      "head": "7cd8163051f78d93335b804e66ce759b161127cb",
+      "status": "verified independent 32-mask reconstruction, five all-phase CRT conflicts and separate U_j phase restriction",
+      "active_at_cutoff": 677,
+      "masks": 32,
+      "cutoff": 504821,
+      "crt_survivors": [
+        32,
+        16,
+        8,
+        4,
+        2,
+        0
+      ],
+      "u_coverage_classes": [
+        127,
+        128
+      ],
+      "u_exception_mod_128": 111,
+      "new_frozen_positives": 0
+    },
+    "1807": {
+      "head": "008f1f827469c5e99e6894b66372e38fb040171f",
+      "status": "verified fixed exact small CRT and true direction-averaged prime tail",
+      "representations": "Y^2/(X*ell_X)",
+      "short_window_log_exponent": "(4A+14)/3",
+      "finite_controls": [
+        [
+          102,
+          95,
+          92,
+          4
+        ],
+        [
+          104,
+          98,
+          94,
+          4
+        ]
+      ],
+      "open": [
+        "signed pair average",
+        "actual zero rate"
+      ]
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1806,
+      "to": 1717,
+      "head": "c972c9a8812e44acecabd4c681f4ed5fe4a4e1c4",
+      "kind": "fixed replay input",
+      "scope": "protected constants"
+    },
+    {
+      "from": 1806,
+      "to": 1751,
+      "head": "187533823b2f02b30b00e483fdbb379cc853268b",
+      "kind": "mathematical",
+      "scope": "literal W"
+    },
+    {
+      "from": 1806,
+      "to": 1791,
+      "head": "53eadbfe6d0d6a59ab72b6b17abf3dafde4fba6d",
+      "kind": "mathematical",
+      "scope": "reachable support"
+    },
+    {
+      "from": 1806,
+      "to": 1795,
+      "head": "2b0530f9198a7bde615080dd893cd2544f161471",
+      "kind": "mathematical",
+      "scope": "phase CRT and U_j rows"
+    },
+    {
+      "from": 1806,
+      "to": 1799,
+      "head": "752270fc650543a9d9caa9cb098bc2fb0da39b97",
+      "kind": "mathematical",
+      "scope": "old exhausted generator family"
+    },
+    {
+      "from": 1807,
+      "to": 1800,
+      "head": "f571ec81526e3c80813c526250b9deb0ea54a168",
+      "kind": "mathematical",
+      "scope": "true native directions"
+    },
+    {
+      "from": 1807,
+      "to": 1803,
+      "head": "4f17ee4b0f01211a51c824c094e6d7d59d176dd2",
+      "kind": "mathematical",
+      "scope": "upper fourth moment"
+    },
+    {
+      "from": 1805,
+      "to": 1760,
+      "head": "b45635ee67324913df9a413d5e3c5f41344772e9",
+      "kind": "mathematical",
+      "scope": "companion primality and norm"
+    },
+    {
+      "from": 1805,
+      "to": 1781,
+      "head": "be6c9472a9329fe8ea52d015025a1a129472fd30",
+      "kind": "mathematical",
+      "scope": "literal norm setting"
+    },
+    {
+      "from": 1805,
+      "to": 1802,
+      "head": "29807973411a40585b02f11e7ead04250f38a487",
+      "kind": "mathematical",
+      "scope": "fixed literal source framework"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "prs": [
+        1799,
+        1806
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1803,
+        1807
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1802,
+        1805
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "retained_asymptotic": {
+    "pr": 1529,
+    "caps_ppm_overall_fixed": [
+      "224.202027299178",
+      "226.886965867679"
+    ]
+  },
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN",
+  "frozen_H91": {
+    "positives": 9,
+    "negatives": 47,
+    "e73": "replayed"
+  }
+}
