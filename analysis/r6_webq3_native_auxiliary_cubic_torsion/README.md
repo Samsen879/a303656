@@ -1,0 +1,5 @@
+# Rank-7 auxiliary M: cubic polynomial function-field torsion obstruction
+
+The retained native auxiliary nearest-square parameter M has odd valuations at two actual good primes, 1327 and 2287. Web Pro R6 Q3 gives a genus-two twist obstruction using the ramified infinity 3-torsion and the connected elliptic quotient. Its argument does not need a rational base point. Either ramified prime forces the exact coprime cover degree to miss every odd prime and 4; the only candidate degree two is then ruled out by the explicit critical-value argument. The literal singular cubic case is treated separately by exact discriminant and substitution.
+
+**Scope:** this is an auxiliary function-field obstruction for nonconstant polynomial parameter families. Genuine specialized non-torsion and rational-function countercontrols remain possible. The original literal C is still **UNKNOWN**, and no actual two-square or odd-inert valuation certificate is claimed. Source archive SHA-256 190be2201a8474f33150ba00e18742910f16b0eb57a3842804966066b1d2a81b. Run `python3 -I -B descent/all_cubic_arithmetic_verify.py`; exact local arithmetic and universal proof play different roles.
