@@ -1,0 +1,33 @@
+{
+  "status": "proved with accompanying infinite arguments and exact finite certificates",
+  "main_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "prior_pr_head": "538f323a0cb45a67421905ebdae3b4b61383e5e6",
+  "quantifier": "every real X >= 2^(2^69)",
+  "integer_denominator": "floor(2X)-floor(X)",
+  "frozen_cap_numerator": 224202274000000,
+  "denominator": 1000000000000000000,
+  "strict_computed_cap_numerator": 224202273484065,
+  "extra_payment_ceiling": 688477655,
+  "parameters": {
+    "Z": 166020696663385964544,
+    "H3": 7569000000,
+    "H5": 6256810000,
+    "eta": "99/100",
+    "w": "557/5000",
+    "cstar": "2660309/500000",
+    "t": "17824/23942781",
+    "credit3": "65/4",
+    "credit5": "809/50"
+  },
+  "optional_results_not_in_main_cap": [
+    "shared odd states",
+    "native order bins",
+    "sharper interval CDF",
+    "optimal continuous envelope",
+    "unequal marginal tail",
+    "ratio adaptive convolution",
+    "native factor-one families including all divisors of 11*59^a"
+  ],
+  "net_research_minutes_certified": false,
+  "minimum_observed_wall_span_seconds": 5697
+}
