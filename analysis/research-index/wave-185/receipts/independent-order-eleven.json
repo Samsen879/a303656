@@ -1,0 +1,20 @@
+{
+  "id": "independent-order-eleven",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-order-eleven.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 14.534893,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-order-eleven.stdout",
+    "sha256": "5accef8deb2fb429ec74d2da2f709f1eaeb5cefa104209b992d12fa83c03492a"
+  },
+  "stderr": {
+    "path": "receipts/independent-order-eleven.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

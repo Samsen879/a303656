@@ -1,0 +1,20 @@
+{
+  "id": "independent-lag",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-lag.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.040909,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-lag.stdout",
+    "sha256": "e529352d7961f79a91c05c2039901e4f8ef56a93d09f0c59cea72b62af233a10"
+  },
+  "stderr": {
+    "path": "receipts/independent-lag.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

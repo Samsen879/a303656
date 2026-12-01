@@ -1,0 +1,211 @@
+{
+  "audited_heads": [
+    {
+      "number": 1873,
+      "head_sha": "bc37d121fa6aafd0d573f06f63b2822bc6bd8927",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "number": 1872,
+      "head_sha": "6c2eaed4dc4047e321e4ec389f6b2c3b4f4a6d3d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0"
+    },
+    {
+      "pr": 1853,
+      "head": "834effd77f44fb339eb9fb274539a4ee5b7c8956"
+    },
+    {
+      "pr": 1854,
+      "head": "5e06891cca6e45c509b5d289a1da9252cdc63b32"
+    },
+    {
+      "pr": 1856,
+      "head": "b4c60411ffcc8c9efc45d05c11eb9231d540f682"
+    },
+    {
+      "pr": 1860,
+      "head": "8082dea8053018007bce685007710a69f235c079"
+    },
+    {
+      "pr": 1864,
+      "head": "ec95d5c33ed3cc3644b2d15cde301809e7312a11"
+    },
+    {
+      "pr": 1868,
+      "head": "c9729b55b268e2b1632ab7c9c7dcf1d5a403d29e"
+    },
+    {
+      "pr": 1869,
+      "head": "1139fabe31e1e172b92fd4a6ad20c92a6bea19ce"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "git_comparisons": [
+    {
+      "pr": 1873,
+      "dep": 1868,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1873,
+      "dep": 1854,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 3
+    },
+    {
+      "pr": 1872,
+      "dep": 1860,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1872,
+      "dep": 1864,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1872,
+      "dep": 1869,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1856,
+      "dep": 1853,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1869,
+      "dep": 1856,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1872,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "edges": {
+    "1873": {
+      "fixed_orbit_input": [
+        1854
+      ],
+      "old_matrix_family": [
+        1868
+      ]
+    },
+    "1872": {
+      "native_input": [
+        1819
+      ],
+      "tail_transfer": [
+        1860,
+        1864
+      ],
+      "norm_and_upper_sieve_context": [
+        1869
+      ]
+    },
+    "1856": {
+      "signed_test_predecessor": [
+        1853
+      ]
+    },
+    "1869": {
+      "cutoff_comparison_only": [
+        1853,
+        1856
+      ]
+    }
+  },
+  "results": {
+    "1873": {
+      "status": "proof plus full independent phase/orbit/matrix replay",
+      "conditional_on_W_two_squares": true,
+      "support_threshold_strict": 811493,
+      "active_primes": 1025,
+      "physical_addresses": 2130,
+      "old_conflict_rows": 491,
+      "rank": 1026,
+      "mask_columns": 502,
+      "mask_sha256": "c3a652746f3b4f6117aaa3ee6b9736970b412e2eae7a2bcf16a94494439d0358",
+      "period": 18443,
+      "last_prime_addresses": [
+        8064,
+        13861
+      ],
+      "phase_candidates": 336,
+      "eligible_by_class": [
+        68,
+        58,
+        56,
+        59,
+        68
+      ]
+    },
+    "1872": {
+      "status": "short-contour and displacement proofs audited, independent fixture",
+      "lag_scale": "X*exp(-(log X)^(1/3))",
+      "principal_error": "relative O(1/log X) at undivided scale",
+      "theta": "fixed 0<theta<1",
+      "window_floor": "X/(log X)^A, fixed A>0",
+      "proxy_cutoff": "(log X)^2 <= D <= sqrt(T)*(log X)^(3/4-epsilon)",
+      "cross_displacement_sign": "open",
+      "global_update": false
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ]
+}

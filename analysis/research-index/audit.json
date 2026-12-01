@@ -7690,6 +7690,48 @@
           ]
         }
       }
+    },
+    {
+      "wave": 185,
+      "manifest": "wave-185/manifest.json",
+      "source_map": "wave-185/source-map.json",
+      "verified": [
+        1873,
+        1872
+      ],
+      "release_side_followups": {
+        "1856": {
+          "signed_test_predecessor": [
+            1853
+          ]
+        },
+        "1869": {
+          "cutoff_comparison_only": [
+            1853,
+            1856
+          ]
+        },
+        "1872": {
+          "native_input": [
+            1819
+          ],
+          "tail_transfer": [
+            1860,
+            1864
+          ],
+          "norm_and_upper_sieve_context": [
+            1869
+          ]
+        },
+        "1873": {
+          "fixed_orbit_input": [
+            1854
+          ],
+          "old_matrix_family": [
+            1868
+          ]
+        }
+      }
     }
   ]
 }
