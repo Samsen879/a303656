@@ -7559,6 +7559,56 @@
           ]
         }
       }
+    },
+    {
+      "wave": 182,
+      "manifest": "wave-182/manifest.json",
+      "source_map": "wave-182/source-map.json",
+      "verified": [
+        1858,
+        1859,
+        1856
+      ],
+      "release_side_followups": {
+        "1856": {
+          "fixed_normalization_reading": [
+            1827
+          ],
+          "native_domain": [
+            1819
+          ],
+          "original_cutoff_comparison": [
+            1853
+          ],
+          "analytical_background": [
+            1827,
+            1845
+          ]
+        },
+        "1858": {
+          "fixed_replay_input": [
+            1854
+          ],
+          "proof_predecessor": [
+            1854
+          ],
+          "separate_total_size_theorem": [
+            1847
+          ]
+        },
+        "1859": {
+          "fixed_replay_input": [
+            1760
+          ],
+          "arithmetic_input": [
+            1760
+          ],
+          "bounded_predecessor": [
+            1817
+          ],
+          "published_theorem": "Fouvry–Klüners, Lemma 8 and Proposition 5"
+        }
+      }
     }
   ]
 }

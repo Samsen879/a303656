@@ -1,0 +1,20 @@
+{
+  "id": "independent-chebyshev-extension",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-chebyshev-extension.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 9.34479,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-chebyshev-extension.stdout",
+    "sha256": "b3ecdccae3273620823dc4ec482e20200b9aa4a88030586e9d01a75bba8a82e7"
+  },
+  "stderr": {
+    "path": "receipts/independent-chebyshev-extension.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
