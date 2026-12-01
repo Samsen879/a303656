@@ -1,0 +1,18 @@
+analytic lemmas are inputs; this runs the exact arithmetic replay
+one-prime and two-prime lower ticks: (489752302005, 15571632726737, 15523766871201)
+2177: 781527900 ticks, cap 224202366534310, PASS, bare 684796847
+2181-before: 784744738 ticks, cap 224202369751148, FAIL, bare 707920144
+2181: 784379618 ticks, cap 224202369386028, PASS, bare 707581994
+2186-s75: 862623018 ticks, cap 224202447629428, FAIL, bare 775076160
+2186-before: 786716743 ticks, cap 224202371723153, FAIL, bare 705183878
+2186: 783532513 ticks, cap 224202368538923, PASS, bare 702254793
+historical #2177 refund intervals and #2186 s75 bare control match
+rejected inward log Z: inward log Z rounding
+rejected inward split sqrt: inward split root
+rejected lost overlap: missing or changed ledger term
+rejected lost signed endpoint: missing or changed ledger term
+rejected lost signed ledger: missing or changed ledger term
+rejected raw full prefix replaced: missing or changed ledger term
+rejected right endpoint log: inward log C0 rounding
+rejected wrong integer endpoints: wrong window endpoints
+rejected lost reserve: payment, reserve or bare ticks
