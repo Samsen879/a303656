@@ -1,0 +1,164 @@
+{
+  "status": "PASS",
+  "scope": "exact normalized ideal controls; original H_B UNKNOWN",
+  "original_conductor_index_valuations": {
+    "2": 0,
+    "5": 0
+  },
+  "exact_small_controls": [
+    {
+      "E": 2,
+      "S": 50,
+      "index": 1,
+      "scalar_gcd": 1
+    },
+    {
+      "E": 6,
+      "S": 50,
+      "index": 1,
+      "scalar_gcd": 1
+    },
+    {
+      "E": 14,
+      "S": 150,
+      "index": 1,
+      "scalar_gcd": 1
+    },
+    {
+      "E": 22,
+      "S": 350,
+      "index": 1,
+      "scalar_gcd": 1
+    },
+    {
+      "E": 26,
+      "S": 450,
+      "index": 1,
+      "scalar_gcd": 1
+    },
+    {
+      "E": 4,
+      "S": 575,
+      "index": 137,
+      "scalar_gcd": 137
+    }
+  ],
+  "actual_66587_shifts": [
+    0,
+    61373,
+    61374,
+    61375
+  ],
+  "normalized_depths": [
+    1,
+    1,
+    1,
+    1
+  ]
+}
+{
+  "status": "PASS",
+  "scope": "actual original full-B proper factors P,K only; H_B UNKNOWN",
+  "small_literal_control": {
+    "c_bits": 1,
+    "g": 2,
+    "base_integer_nodes": 360,
+    "division_free_integer_nodes": 2626,
+    "node_sha256": "0c0d29ea7b30447a8da7495871472a3e0d1ebc6480d1a15adcfda66bc119c62c",
+    "max_literal_bits": 151,
+    "local_polynomial_checks": 1407,
+    "local_check_count_includes_mutation_rechecks": true,
+    "actual_factor_certificates": [
+      {
+        "factor": "P",
+        "Q": [
+          -9857,
+          -71
+        ],
+        "norm": 96455561,
+        "V": [
+          43545822,
+          26326245
+        ],
+        "A_node_ids": [
+          1495,
+          1500
+        ]
+      },
+      {
+        "factor": "K",
+        "Q": [
+          48227026473197672203951,
+          -53310335939025476975
+        ],
+        "norm": 3381186449944871235163229260017039467195461001,
+        "V": [
+          2402695084897287976665446679915384858504891787,
+          2853967979105879470350604914156004100892435103
+        ],
+        "A_node_ids": [
+          2620,
+          2625
+        ]
+      }
+    ],
+    "exact_small_values_expanded": true,
+    "mutations_rejected": [
+      "changed actual residual residue",
+      "changed exported A coefficient"
+    ],
+    "elapsed_seconds": 0.02351637000538176,
+    "proof": "actual matrix-index induction and exact per-node carry semantics; no fingerprints in proof"
+  },
+  "full_original_input": {
+    "c_bits": 771,
+    "g": 600836544,
+    "base_integer_nodes": 95160,
+    "division_free_integer_nodes": 816884,
+    "node_sha256": "6dadbb2025937d99d59a274130eb2b1c1a71b7e8c9e27bb4f3b301f6f8ec73db",
+    "max_literal_bits": 152,
+    "local_polynomial_checks": 390087,
+    "local_check_count_includes_mutation_rechecks": true,
+    "actual_factor_certificates": [
+      {
+        "factor": "P",
+        "Q": [
+          -9857,
+          -71
+        ],
+        "norm": 96455561,
+        "V": [
+          91652624,
+          83270570
+        ],
+        "A_node_ids": [
+          456746,
+          456751
+        ]
+      },
+      {
+        "factor": "K",
+        "Q": [
+          48227026473197672203951,
+          -53310335939025476975
+        ],
+        "norm": 3381186449944871235163229260017039467195461001,
+        "V": [
+          2050012024384711874675024642278696923921250376,
+          2997990258864936640632289411106574313966910860
+        ],
+        "A_node_ids": [
+          816878,
+          816883
+        ]
+      }
+    ],
+    "exact_small_values_expanded": false,
+    "mutations_rejected": [
+      "changed actual residual residue",
+      "changed exported A coefficient"
+    ],
+    "elapsed_seconds": 8.622782839993306,
+    "proof": "actual matrix-index induction and exact per-node carry semantics; no fingerprints in proof"
+  }
+}

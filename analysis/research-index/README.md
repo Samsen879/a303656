@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+H91 independent exact 1438 original labels. Uniform new exact orders 56/38, not whole-period count (only 9/13 after all divisor comparison exclusions). Normalized full B unit pair, fixed origin lcm adverse and d12 native mod5 verified; full B remains open.
+
 Complete direct s57–77 full-modulus family independently verified by Wave292. Earliest s57 strict 224.250412942824 ppm; tighter separate caps unchanged at their illustrated onsets, exact floor denominator and marked transport retained.
 
 Web R6 Q1 exact caps 224.202112441697 ppm at s65 and 224.202331699700 ppm at s64, separately confirmed; no tighter s63 transfer. Complete native archive and 27 receipts.

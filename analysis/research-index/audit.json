@@ -10782,6 +10782,39 @@
           "separate tighter same-onset Pro route"
         ]
       ]
+    },
+    {
+      "wave": 293,
+      "manifest": "wave-293/manifest.json",
+      "source_map": "wave-293/source-map.json",
+      "verified": [
+        2400,
+        2403,
+        2405,
+        2406
+      ],
+      "release_side_followups": [
+        [
+          "2393",
+          "2400",
+          "literal divisor union and parallel GMP norms"
+        ],
+        [
+          "2400",
+          "293",
+          "independent exact vs whole period separation"
+        ],
+        [
+          "2403",
+          "293",
+          "exact nonmaximal order and fixed factors"
+        ],
+        [
+          "2406",
+          "293",
+          "actual comparison-origin lcm adverse"
+        ]
+      ]
     }
   ]
 }

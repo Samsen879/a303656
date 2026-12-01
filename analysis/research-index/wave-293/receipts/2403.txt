@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "scope": "exact normalized ideal controls; original H_B UNKNOWN",
+  "original_conductor_index_valuations": {
+    "2": 0,
+    "5": 0
+  },
+  "exact_small_controls": [
+    {
+      "E": 2,
+      "S": 50,
+      "index": 1,
+      "scalar_gcd": 1
+    },
+    {
+      "E": 6,
+      "S": 50,
+      "index": 1,
+      "scalar_gcd": 1
+    },
+    {
+      "E": 14,
+      "S": 150,
+      "index": 1,
+      "scalar_gcd": 1
+    },
+    {
+      "E": 22,
+      "S": 350,
+      "index": 1,
+      "scalar_gcd": 1
+    },
+    {
+      "E": 26,
+      "S": 450,
+      "index": 1,
+      "scalar_gcd": 1
+    },
+    {
+      "E": 4,
+      "S": 575,
+      "index": 137,
+      "scalar_gcd": 137
+    }
+  ],
+  "actual_66587_shifts": [
+    0,
+    61373,
+    61374,
+    61375
+  ],
+  "normalized_depths": [
+    1,
+    1,
+    1,
+    1
+  ]
+}
