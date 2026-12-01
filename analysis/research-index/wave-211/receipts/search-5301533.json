@@ -1,0 +1,21 @@
+{
+  "id": "search-5301533",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "run-search.py",
+    "5301533"
+  ],
+  "cwd": ".",
+  "wall_seconds": 133.400624,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/search-5301533.stdout",
+    "sha256": "b415c003eb8d3c9ca31266a7e1dc8810dfc123fa3d3af39c3981410b24d684fd"
+  },
+  "stderr": {
+    "path": "receipts/search-5301533.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,5 +1,7 @@
 # 发布时增补
 
+Wave 211 independently verifies #2014 factor-130 frozen spacing (125 bands, 40,321 low slices), #2012 complete scoped fixed-axis replays, #2015 signed quintic, and #2013 left-unmarked weighted multiplicity. Unconditional global best unchanged.
+
 Wave 210 independently clears #2006 factor-six H91, #2009 signed G, and scoped phase/correlation/diagonal facts in #2008/#2010; uniform native transfer pending. Global records unchanged.
 
 Wave 209 independently verifies #2003's four exact five-row targets, #2001's factor-five spacing, and #2004's repeated branches. #1999/#2002 scoped analytic phases and budgets pass; full direction transfer and doubly centered continuation still pending.

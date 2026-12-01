@@ -1,0 +1,21 @@
+{
+  "id": "search-5501",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "run-search.py",
+    "5501"
+  ],
+  "cwd": ".",
+  "wall_seconds": 137.402081,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/search-5501.stdout",
+    "sha256": "c524abe868896a70c226423f96aacdc083649c1a5aeb2e6aaa4309c071613d0a"
+  },
+  "stderr": {
+    "path": "receipts/search-5501.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

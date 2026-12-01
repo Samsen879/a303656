@@ -1,0 +1,20 @@
+{
+  "id": "search-0",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "run-search.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 9.756111,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/search-0.stdout",
+    "sha256": "a28f269a61f7311538cc32b143b54e12c4eb08e252ea3e70af03973b2e0134e0"
+  },
+  "stderr": {
+    "path": "receipts/search-0.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
