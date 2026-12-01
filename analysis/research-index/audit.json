@@ -11055,6 +11055,37 @@
         2421,
         2436
       ]
+    },
+    {
+      "wave": 306,
+      "manifest": "wave-306/manifest.json",
+      "source_map": "wave-306/indices/dependencies.json",
+      "verified": {
+        "2449": "fa37e137088e8cf79b007d0fc39e0ccc1d5bf8c8",
+        "2450": "1d39955777f9a2c59d39433bf30fe69882592367",
+        "2451": "0dc12f4712bfa07476bee56361e3f3ae01a406a9"
+      },
+      "release_side_followups": {
+        "2449": [
+          "2420",
+          "2438",
+          "2445"
+        ],
+        "2450": [
+          "2276",
+          "2426",
+          "2431",
+          "2434",
+          "2448"
+        ],
+        "2451": [
+          "2418",
+          "2447",
+          "wave-292",
+          "wave-295",
+          "wave-305"
+        ]
+      }
     }
   ]
 }

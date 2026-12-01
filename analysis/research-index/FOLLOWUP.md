@@ -1,5 +1,7 @@
 # 发布时增补
 
+Wave 306 independently verifies #2451's physical earlier-onset cap 224.202660556058 ppm at X ≥ 2^(4089·2^50), alongside distinct s=61,62,63 caps and the next tested 4088 endpoint. It verifies #2450's original g=6 all-Brun start-average RMS, not an every-start Boolean result, and #2449's literal nested two-label split-minus point, which the frozen linked probe rejects.
+
 Wave 305 independently verifies the s=62 whole-window caps 224.202762352401 ppm (safe moment) and 224.202659541226 ppm (separate physical moment), with complete native prime-power groups, reservoirs and exact denominator. Relative to Wave 295 and #2418, improvements are 908243 and 1108890 ticks; the draft's alternative dyadic comparison is not the Wave 295 baseline. Earlier onset and s=63 not in this audit.
 
 Wave 304 independently verifies the frozen-origin 20-label H91 sector-9 subfamily, prior uniform 12-label subfamily, mixed join and saturated period-only control, plus the exact bounded D=13 canonical prime-power screen and its eighteen necessary effective moduli. No new full H91 computation, wide D=13 exhaustion, or witness.
