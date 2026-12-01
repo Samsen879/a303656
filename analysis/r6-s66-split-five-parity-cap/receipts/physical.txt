@@ -1,0 +1,10 @@
+exact mod-5 Haar pairing and all eight zero-column coefficients
+countercontrols: mod-11 complete old cycle with twisted square error 1/5; conductor 1 can be nonzero
+exact whole-clock, lifted-axis and signed convolution controls
+native Haar control 5 4 0 2/15 -1/225 -139/1125
+native Haar control 5 4 1 -7/30 0 -217/1125
+native Haar control 12 8 0 -1/12 -1/360 -43/600
+native Haar control 12 8 1 1/72 1/1080 67/5400
+physical row 0 [1157, 1157, 1157, 1158, 1158] 1407133/72 33179/5 -1/12 -1/360 -43/600 (-134733, -134732)
+physical row 1 [1158, 1157, 1157, 1157, 1158] 76477/6 35879/9 1/72 1/1080 67/5400 (-901491, -901490)
+retained depth 27; s=65 subtraction arithmetic only
