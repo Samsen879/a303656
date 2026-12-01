@@ -1,0 +1,171 @@
+{
+  "wave": 167,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1792": {
+      "head": "b951b78e978c40589db16969668f4161c76d717a",
+      "status": "verified exact primitive quotient gap and conditional injection",
+      "bound": "1581075006950472694512",
+      "crt_candidates": 2394466,
+      "final_gcd_pairs": 55,
+      "individual_literal_gcds": 110,
+      "conditional_on_actual_factor_pack": true
+    },
+    "1793": {
+      "head": "f526a6571c3c6ed3c09562b68261e7a6687bacdb",
+      "status": "verified true fixed-pair short-window lower bound and injective negatives",
+      "asymptotic_H_minimum_u": 3,
+      "finite_hits": [
+        16,
+        20
+      ],
+      "finite_negatives": [
+        16,
+        20
+      ],
+      "open": [
+        "signed actual full-grid pair remainder",
+        "actual zero rate"
+      ]
+    },
+    "1794": {
+      "head": "3111359570714262ce70f4849e163a3f3157d3b5",
+      "status": "verified exact four-prefix two-row matching and independent positive controls",
+      "rows": 4096,
+      "matches": 511,
+      "matched_row_addresses": 1022,
+      "scaled_channels": [
+        265,
+        246
+      ],
+      "independent_factor_bits": [
+        413,
+        419
+      ],
+      "literal_C": "UNKNOWN"
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1792,
+      "to": 1776,
+      "head": "5fe5eb9ebc3a32c25d7a5a4c068c55a3ad8e8b99",
+      "kind": "mathematical",
+      "scope": "exact height and original complement factorization"
+    },
+    {
+      "from": 1792,
+      "to": 1780,
+      "head": "38be41ee48066ba4f70f3c3d229f8cd2134753cc",
+      "kind": "mathematical",
+      "scope": "complete physical roots"
+    },
+    {
+      "from": 1792,
+      "to": 1784,
+      "head": "6d1c3ec70568ef0290b3536e747bd16bafd7be3a",
+      "kind": "mathematical",
+      "scope": "late rows and placement maps"
+    },
+    {
+      "from": 1792,
+      "to": 1788,
+      "head": "7f3655cf935e7e40ddaaca6b3ecf0a7f9948943d",
+      "kind": "mathematical",
+      "scope": "original antichain and height checks"
+    },
+    {
+      "from": 1793,
+      "to": 1787,
+      "head": "e61f96387cd602d85f6259ab4e3137bc4be09dd4",
+      "kind": "mathematical",
+      "scope": "true kappa branch normalization"
+    },
+    {
+      "from": 1793,
+      "to": 1789,
+      "head": "42b6d5ef50b9fecdadd47598e48813c59154e2d5",
+      "kind": "mathematical",
+      "scope": "original matched negative construction"
+    },
+    {
+      "from": 1794,
+      "to": 1760,
+      "head": "b45635ee67324913df9a413d5e3c5f41344772e9",
+      "kind": "mathematical",
+      "scope": "literal companion context"
+    },
+    {
+      "from": 1794,
+      "to": 1768,
+      "head": "bd931397c559fbf0033a039c5bb6a225e0846134",
+      "kind": "mathematical",
+      "scope": "literal modular factor certificate"
+    },
+    {
+      "from": 1794,
+      "to": 1772,
+      "head": "8291fe5e55177a68312a57dcc29535700d8513cd",
+      "kind": "mathematical",
+      "scope": "literal continued fraction framework"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "prs": [
+        1788,
+        1792
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1789,
+        1793
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1772,
+        1794
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "retained_asymptotic": {
+    "pr": 1529,
+    "caps_ppm_overall_fixed": [
+      "224.202027299178",
+      "226.886965867679"
+    ]
+  },
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN",
+  "frozen_H91": {
+    "positives": 9,
+    "negatives": 47
+  }
+}
