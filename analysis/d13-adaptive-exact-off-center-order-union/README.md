@@ -1,6 +1,13 @@
 # An adaptive D=13 determinant-interval exclusion
 
-Frozen base 21ca85cc4eb2058ea165ceedabeb60425532a54d. Run the standalone `python3 -I -B replay.py` with no inputs or downloads. Argument `prior` only replays earlier controls and `union` runs the new finite result.
+Frozen base 21ca85cc4eb2058ea165ceedabeb60425532a54d. Concatenate the three readable source parts, verify SHA-256 `585c3b6d1bec725e6226b3a4692c7b953098cb65ce4c3d30389b2a1dea1f9363`, then run with no inputs or downloads:
+
+```sh
+cat replay-part-1.txt replay-part-2.txt replay-part-3.txt > replay.py
+python3 -I -B replay.py
+```
+
+ Argument `prior` only replays earlier controls and `union` runs the new finite result.
 
 Let B and V be the original native values defined in the replay. Write r=|169ad−st| for determinant magnitude and rmax=floor(sqrt((13V)^2−(13B)^2)). Start at floor(7rmax/8)+1 and take exactly 2^18·3^12 consecutive magnitudes. Retain exactly the four intervals for the deployed order v3(ad): [12,13], [16,17], [45202,45204], [45206,45207]. All four earlier control centers are outside this range. Within this specific interval and these four order bands, the full original D=13 search has **no survivors**. Nothing is asserted outside the supplied ranges.
 
