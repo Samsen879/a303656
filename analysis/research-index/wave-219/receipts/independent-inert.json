@@ -1,0 +1,19 @@
+{
+  "id": "independent-inert",
+  "argv": [
+    "python3",
+    "-B",
+    "independent_inert.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.064527,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-inert.stdout",
+    "sha256": "bb3fa05d428ee273c570d41992e5bf29f07aad6b6573985856b2333834436c1b"
+  },
+  "stderr": {
+    "path": "receipts/independent-inert.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

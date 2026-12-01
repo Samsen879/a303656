@@ -9136,6 +9136,32 @@
           "independent_depth_eight_exclusion"
         ]
       ]
+    },
+    {
+      "wave": 219,
+      "manifest": "wave-219/manifest.json",
+      "source_map": "wave-219/source-map.json",
+      "verified": [
+        2051
+      ],
+      "release_side_followups": [
+        [
+          367,
+          "C3"
+        ],
+        [
+          1529,
+          "C3"
+        ],
+        [
+          1943,
+          2051
+        ],
+        [
+          2039,
+          2051
+        ]
+      ]
     }
   ]
 }

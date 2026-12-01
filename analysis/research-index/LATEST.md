@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 219: independently verified #2051 finite inert cover argument and all 74 inactive step-prime checks; proof-checked the fixed-cell genuine Boolean lower-tail theorem and independently regenerated all 12 native weights. No residual-event or global ppm improvement, no H91 tenth, no original C/T decision.
+
 Wave 218: #2050 depth-eight first Newton segment forces an unramified quadratic cluster with odd actual ordinate valuation. This excludes depth eight under the genuine positive support hypotheses. No decision for literal C/T and no change to H91 or global bounds.
 
 Wave 217: independently reproduced all 14 new literal D=1 five-row targets and exact 744 pair census; 22 certified targets in inventory and no sixth in the tested families. Verified #2046 positive sextic sign under the literal local constraints and #2047/#2048 precise cover obstructions. No change to H91 9/47/e73, original rank-7 C/T UNKNOWN, or global bounds.
