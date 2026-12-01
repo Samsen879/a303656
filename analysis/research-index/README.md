@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Wave 300 independently verifies the compact H91 ideal and exact local vetoes, the Q4 fixed-divisor wide-layer proof-budget obstruction and payable sharp short lags, and the primitive-conductor allocation in the terminal coupling. The literal H91 rational Kummer status, signed Q4 long lags and Boolean result, and new window caps are all open.
+
 Wave 299 independently verifies six releases, #2427–#2432: bounded D=13 interval exclusions and two-core uniqueness, a literal terminal finite-anchor obstruction, and separate Q4 smooth-band and terminal-width estimates. The explicit #2431 high-conductor example is supported for beta at most 17/4350, without changing the complete width estimate. No complete D=13 exclusion, physical cap improvement or critical Boolean theorem.
 
 Wave 298 independently verifies #2423 through #2426: the sharp intermediate pointwise frequency slice, the literal w1 cubic local order certificate, the finite coupled correction on the designated 39,158-prime panel, and the switched short-row and turning-region tools. None is the full critical Boolean bound, a whole-window cap improvement, or a global Kummer decision.

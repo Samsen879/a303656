@@ -1,0 +1,102 @@
+{
+  "primary": [
+    {
+      "pr": 2433,
+      "head": "b8a7486d7c28cebf72665eb708f4b8621ba61e7d",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "Give exact factorization-free H91 ideal support and two distinct local vetoes"
+    },
+    {
+      "pr": 2434,
+      "head": "b2852387ddf900fea27db3a20647af1c517be889",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "Isolate a native Q4 obstruction to the term-by-term Weil budget"
+    },
+    {
+      "pr": 2435,
+      "head": "cd8a941aed095418d28662068ef50228d78f61c9",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "Pay the full fixed-divisor sharp short-lag Q4 second moment"
+    },
+    {
+      "pr": 2436,
+      "head": "49801bc335ad0f670d84814a701dca9aea44ee13",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "Allocate posterior coupling exactly by primitive conductor"
+    }
+  ],
+  "dependencies": [
+    {
+      "pr": 2411,
+      "head": "bb4820ef772ca8e8b509623d4f2a0442ee1e03d3",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "A303656: original H91 w1 frozen integer-lift impossible at every index"
+    },
+    {
+      "pr": 2417,
+      "head": "cdf158435189b039b8f066efa7a45e46e5708ffc",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "A303656: full local classification for the native H91 offset family"
+    },
+    {
+      "pr": 2424,
+      "head": "c2762533a7616b9632acc134a6d2376b46fbc9e5",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "Certify the literal H91 cubic order and its offset square-lift test"
+    },
+    {
+      "pr": 2276,
+      "head": "e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "Lower the native gap-24 Boolean every-window exponent to 2/3+"
+    },
+    {
+      "pr": 2409,
+      "head": "c5fe212975cd75c11614f63a8005af7763f063fc",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "A303656: exact Q4 low-conductor payment and double-high signed remainder"
+    },
+    {
+      "pr": 2415,
+      "head": "7838a933205c73f21d8853bb03fba8d3d2b1842c",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "A303656: native signed dyadic Q4 estimate under start averaging"
+    },
+    {
+      "pr": 2430,
+      "head": "9527dedc8145ec36298878aa70c53e868ff3ee45",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "Complete a native smooth X^(3/20) band at every start"
+    },
+    {
+      "pr": 2431,
+      "head": "8d2fb4952f9117a4e8eaffd88c176b708471ed5d",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "Sum the native terminal Fourier tail with literal endpoint widths"
+    },
+    {
+      "pr": 2398,
+      "head": "f64bd4005538dc33806a133685ca11bc9b14971d",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "A303656: exact finite-origin and stationary Gaussian profile periods"
+    },
+    {
+      "pr": 2418,
+      "head": "147a9b88e92c170be877ff265f33582a32a116a2",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "A303656: sharper native s62/s63 caps from shared-order posterior averaging"
+    },
+    {
+      "pr": 2421,
+      "head": "4e0a7f4dc60b6e86a883c7bb330914ec2b3a2dc3",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "Couple conditional collision clocks along complete-modulus divisor chains"
+    },
+    {
+      "pr": 2429,
+      "head": "7020be76762446edcebbb89f5fc6b137a47caab0",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "Exhibit the exact finite fibre obstruction at a terminal anchor"
+    }
+  ]
+}
