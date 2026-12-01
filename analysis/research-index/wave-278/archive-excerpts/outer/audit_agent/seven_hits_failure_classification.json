@@ -1,0 +1,847 @@
+{
+  "count": 20,
+  "ordinary_height_pass": 14,
+  "all_seven_base_pass": 20,
+  "all_49_pass": 13,
+  "all_42_inert_pass": 5,
+  "all_gates_pass": 2,
+  "all_U_distinct_certified_by_distinct_U_mod_2_32": true,
+  "records": [
+    {
+      "record": 0,
+      "address": [
+        215552,
+        4289861,
+        2652101,
+        28171217,
+        147689,
+        7059904,
+        16043522,
+        15700073
+      ],
+      "status": "ACTUAL_INTEGER_CONTROL_NOT_FULL_WITNESS",
+      "height": false,
+      "all_seven_base": true,
+      "all_49_valuations": false,
+      "all_42_inert": false,
+      "bad_valuation_cells": [
+        {
+          "i": 1,
+          "p": 73,
+          "actual": 2,
+          "required": 1
+        }
+      ],
+      "bad_inert_pairs": [
+        {
+          "i": 1,
+          "p": 11
+        },
+        {
+          "i": 5,
+          "p": 11
+        }
+      ],
+      "floor_1e18_n_over_H": 3043850491134912979,
+      "U_mod_2_32": 3585697947,
+      "U_hex_sha256": "3614cb036cab2054affe7d22b595bf539bf1928719912a9f706e99f4c37d1bae"
+    },
+    {
+      "record": 1,
+      "address": [
+        127954,
+        13265393,
+        14699238,
+        13777760,
+        1753529,
+        6242336,
+        14948540,
+        10374696
+      ],
+      "status": "ACTUAL_SEVEN_ROW_WITNESS",
+      "height": true,
+      "all_seven_base": true,
+      "all_49_valuations": true,
+      "all_42_inert": true,
+      "bad_valuation_cells": [],
+      "bad_inert_pairs": [],
+      "floor_1e18_n_over_H": 1975165424043182580,
+      "U_mod_2_32": 1694572635,
+      "U_hex_sha256": "484b230801f38866727421baad031c45c6cd2df93d028325244f9c6b20de3adf"
+    },
+    {
+      "record": 2,
+      "address": [
+        279724,
+        12617331,
+        14633164,
+        15781026,
+        5026460,
+        8702216,
+        7934025,
+        4712393
+      ],
+      "status": "ACTUAL_INTEGER_CONTROL_NOT_FULL_WITNESS",
+      "height": true,
+      "all_seven_base": true,
+      "all_49_valuations": true,
+      "all_42_inert": false,
+      "bad_valuation_cells": [],
+      "bad_inert_pairs": [
+        {
+          "i": 1,
+          "p": 7
+        },
+        {
+          "i": 3,
+          "p": 7
+        },
+        {
+          "i": 5,
+          "p": 7
+        },
+        {
+          "i": 7,
+          "p": 7
+        }
+      ],
+      "floor_1e18_n_over_H": 1100585920403010579,
+      "U_mod_2_32": 309476251,
+      "U_hex_sha256": "18eb4f7336ddec063617ec092946dfd5d6f9f037ef2c851c1f1ba80246703c74"
+    },
+    {
+      "record": 3,
+      "address": [
+        277414,
+        7342475,
+        6434501,
+        30257380,
+        4396690,
+        4262632,
+        10489861,
+        15542251
+      ],
+      "status": "ACTUAL_INTEGER_CONTROL_NOT_FULL_WITNESS",
+      "height": true,
+      "all_seven_base": true,
+      "all_49_valuations": false,
+      "all_42_inert": false,
+      "bad_valuation_cells": [
+        {
+          "i": 1,
+          "p": 73,
+          "actual": 2,
+          "required": 1
+        },
+        {
+          "i": 1,
+          "p": 29,
+          "actual": 2,
+          "required": 1
+        }
+      ],
+      "bad_inert_pairs": [
+        {
+          "i": 1,
+          "p": 19
+        },
+        {
+          "i": 3,
+          "p": 19
+        },
+        {
+          "i": 5,
+          "p": 19
+        },
+        {
+          "i": 7,
+          "p": 19
+        }
+      ],
+      "floor_1e18_n_over_H": 1177712632514439705,
+      "U_mod_2_32": 813806555,
+      "U_hex_sha256": "471ad66df526420ef3e4e961064c79eeb01bc22beb5176a0f5b551d7d6482a7e"
+    },
+    {
+      "record": 4,
+      "address": [
+        13831,
+        8603357,
+        7976576,
+        7407444,
+        12101028,
+        3440852,
+        13723378,
+        9471201
+      ],
+      "status": "ACTUAL_INTEGER_CONTROL_NOT_FULL_WITNESS",
+      "height": true,
+      "all_seven_base": true,
+      "all_49_valuations": true,
+      "all_42_inert": false,
+      "bad_valuation_cells": [],
+      "bad_inert_pairs": [
+        {
+          "i": 1,
+          "p": 7
+        },
+        {
+          "i": 3,
+          "p": 7
+        },
+        {
+          "i": 5,
+          "p": 7
+        },
+        {
+          "i": 7,
+          "p": 7
+        }
+      ],
+      "floor_1e18_n_over_H": 1033059268138732462,
+      "U_mod_2_32": 3667269339,
+      "U_hex_sha256": "541adcbdbedde7ad258a63cc3bfaa2a039b027932db97bee0fcb1f0a4eec2d64"
+    },
+    {
+      "record": 5,
+      "address": [
+        242712,
+        6323799,
+        3178161,
+        26950418,
+        4793381,
+        6957660,
+        16274163,
+        286139
+      ],
+      "status": "ACTUAL_INTEGER_CONTROL_NOT_FULL_WITNESS",
+      "height": false,
+      "all_seven_base": true,
+      "all_49_valuations": true,
+      "all_42_inert": true,
+      "bad_valuation_cells": [],
+      "bad_inert_pairs": [],
+      "floor_1e18_n_over_H": 3072499845597977563,
+      "U_mod_2_32": 1690580443,
+      "U_hex_sha256": "d12f3ffed19d01749465b882fcf71b8e331fe0c7b5eaad2ad3277a52c068c12c"
+    },
+    {
+      "record": 6,
+      "address": [
+        52756,
+        15359244,
+        8025147,
+        17642286,
+        3591165,
+        2458834,
+        8664849,
+        16237798
+      ],
+      "status": "ACTUAL_INTEGER_CONTROL_NOT_FULL_WITNESS",
+      "height": false,
+      "all_seven_base": true,
+      "all_49_valuations": true,
+      "all_42_inert": false,
+      "bad_valuation_cells": [],
+      "bad_inert_pairs": [
+        {
+          "i": 1,
+          "p": 7
+        },
+        {
+          "i": 1,
+          "p": 19
+        },
+        {
+          "i": 1,
+          "p": 31
+        },
+        {
+          "i": 3,
+          "p": 7
+        },
+        {
+          "i": 3,
+          "p": 19
+        },
+        {
+          "i": 5,
+          "p": 7
+        },
+        {
+          "i": 5,
+          "p": 19
+        },
+        {
+          "i": 5,
+          "p": 31
+        },
+        {
+          "i": 7,
+          "p": 7
+        },
+        {
+          "i": 7,
+          "p": 19
+        }
+      ],
+      "floor_1e18_n_over_H": 3859120575269122837,
+      "U_mod_2_32": 1451031515,
+      "U_hex_sha256": "6e27ad190b7a5497cdca549681e3edda34e50aec638151934acd188dc51c2bda"
+    },
+    {
+      "record": 7,
+      "address": [
+        121849,
+        13214412,
+        2643206,
+        32220861,
+        10934598,
+        5616426,
+        6553201,
+        7559213
+      ],
+      "status": "ACTUAL_INTEGER_CONTROL_NOT_FULL_WITNESS",
+      "height": true,
+      "all_seven_base": true,
+      "all_49_valuations": false,
+      "all_42_inert": false,
+      "bad_valuation_cells": [
+        {
+          "i": 5,
+          "p": 29,
+          "actual": 2,
+          "required": 1
+        }
+      ],
+      "bad_inert_pairs": [
+        {
+          "i": 1,
+          "p": 7
+        },
+        {
+          "i": 3,
+          "p": 7
+        },
+        {
+          "i": 5,
+          "p": 7
+        },
+        {
+          "i": 7,
+          "p": 7
+        }
+      ],
+      "floor_1e18_n_over_H": 1126202553470455541,
+      "U_mod_2_32": 2814600475,
+      "U_hex_sha256": "408bac2e28bfd987066a403268f75fd99d05215a5a3166bbfa32972aace48a88"
+    },
+    {
+      "record": 8,
+      "address": [
+        122512,
+        1422203,
+        7806357,
+        5148346,
+        12440594,
+        4251194,
+        11199503,
+        15815829
+      ],
+      "status": "ACTUAL_INTEGER_CONTROL_NOT_FULL_WITNESS",
+      "height": true,
+      "all_seven_base": true,
+      "all_49_valuations": false,
+      "all_42_inert": true,
+      "bad_valuation_cells": [
+        {
+          "i": 2,
+          "p": 29,
+          "actual": 2,
+          "required": 1
+        }
+      ],
+      "bad_inert_pairs": [],
+      "floor_1e18_n_over_H": 1649820445626557241,
+      "U_mod_2_32": 2796719835,
+      "U_hex_sha256": "9a13cfcfa1e929e5a47b223ec6d7c3dfe5915bc413244fc407823b70f870d8ea"
+    },
+    {
+      "record": 9,
+      "address": [
+        184620,
+        7292758,
+        5649091,
+        28371677,
+        8588313,
+        14953190,
+        3241616,
+        1352670
+      ],
+      "status": "ACTUAL_INTEGER_CONTROL_NOT_FULL_WITNESS",
+      "height": true,
+      "all_seven_base": true,
+      "all_49_valuations": true,
+      "all_42_inert": false,
+      "bad_valuation_cells": [],
+      "bad_inert_pairs": [
+        {
+          "i": 1,
+          "p": 11
+        },
+        {
+          "i": 3,
+          "p": 31
+        },
+        {
+          "i": 5,
+          "p": 11
+        },
+        {
+          "i": 7,
+          "p": 31
+        }
+      ],
+      "floor_1e18_n_over_H": 1660948109232855655,
+      "U_mod_2_32": 3742416667,
+      "U_hex_sha256": "4d39dce217c63e9cef61e498e1b234fb5619356610e5cf6fd516806c6c10c319"
+    },
+    {
+      "record": 10,
+      "address": [
+        152899,
+        4872301,
+        6846401,
+        29881516,
+        10387429,
+        2040241,
+        8995817,
+        9338643
+      ],
+      "status": "ACTUAL_INTEGER_CONTROL_NOT_FULL_WITNESS",
+      "height": false,
+      "all_seven_base": true,
+      "all_49_valuations": true,
+      "all_42_inert": false,
+      "bad_valuation_cells": [],
+      "bad_inert_pairs": [
+        {
+          "i": 1,
+          "p": 7
+        },
+        {
+          "i": 1,
+          "p": 23
+        },
+        {
+          "i": 3,
+          "p": 7
+        },
+        {
+          "i": 5,
+          "p": 7
+        },
+        {
+          "i": 7,
+          "p": 7
+        }
+      ],
+      "floor_1e18_n_over_H": 2099593589307752428,
+      "U_mod_2_32": 352865371,
+      "U_hex_sha256": "0baa27c6cbb7eaceb5759ee4054f9c50e96c3ec43ffad88d6198eb2f04acf8ca"
+    },
+    {
+      "record": 11,
+      "address": [
+        252242,
+        15004906,
+        8712594,
+        17245101,
+        1243223,
+        3198777,
+        10702610,
+        13666346
+      ],
+      "status": "ACTUAL_INTEGER_CONTROL_NOT_FULL_WITNESS",
+      "height": true,
+      "all_seven_base": true,
+      "all_49_valuations": true,
+      "all_42_inert": false,
+      "bad_valuation_cells": [],
+      "bad_inert_pairs": [
+        {
+          "i": 1,
+          "p": 7
+        },
+        {
+          "i": 3,
+          "p": 7
+        },
+        {
+          "i": 5,
+          "p": 7
+        },
+        {
+          "i": 7,
+          "p": 7
+        }
+      ],
+      "floor_1e18_n_over_H": 1322931105737186898,
+      "U_mod_2_32": 3501606363,
+      "U_hex_sha256": "7435ca45fdb484ad95494c13488ee136894b4d5f585c36a82308670fe2df8154"
+    },
+    {
+      "record": 12,
+      "address": [
+        30333,
+        3985221,
+        8999797,
+        25174376,
+        390916,
+        5211833,
+        15501893,
+        1927274
+      ],
+      "status": "ACTUAL_INTEGER_CONTROL_NOT_FULL_WITNESS",
+      "height": true,
+      "all_seven_base": true,
+      "all_49_valuations": false,
+      "all_42_inert": false,
+      "bad_valuation_cells": [
+        {
+          "i": 7,
+          "p": 5501,
+          "actual": 2,
+          "required": 1
+        }
+      ],
+      "bad_inert_pairs": [
+        {
+          "i": 1,
+          "p": 7
+        },
+        {
+          "i": 3,
+          "p": 7
+        },
+        {
+          "i": 5,
+          "p": 7
+        },
+        {
+          "i": 7,
+          "p": 7
+        }
+      ],
+      "floor_1e18_n_over_H": 1134793427154675433,
+      "U_mod_2_32": 2512859739,
+      "U_hex_sha256": "fa2fee04e71a15842c43c2251d067027379994debd75ba14d9c8f80e57cb659b"
+    },
+    {
+      "record": 13,
+      "address": [
+        275081,
+        3276935,
+        10883441,
+        26459689,
+        50562,
+        2347429,
+        15565944,
+        3331165
+      ],
+      "status": "ACTUAL_INTEGER_CONTROL_NOT_FULL_WITNESS",
+      "height": false,
+      "all_seven_base": true,
+      "all_49_valuations": true,
+      "all_42_inert": false,
+      "bad_valuation_cells": [],
+      "bad_inert_pairs": [
+        {
+          "i": 1,
+          "p": 31
+        },
+        {
+          "i": 2,
+          "p": 19
+        },
+        {
+          "i": 4,
+          "p": 19
+        },
+        {
+          "i": 5,
+          "p": 31
+        },
+        {
+          "i": 6,
+          "p": 19
+        }
+      ],
+      "floor_1e18_n_over_H": 3858628889473342301,
+      "U_mod_2_32": 1249261467,
+      "U_hex_sha256": "d8dd42f7f4fd0553063b7f5306fd73c4892f78bf95d4683b91fa9eaf6b06b9aa"
+    },
+    {
+      "record": 14,
+      "address": [
+        127009,
+        14525636,
+        1464882,
+        22071973,
+        5066635,
+        16024421,
+        7885844,
+        16729662
+      ],
+      "status": "ACTUAL_INTEGER_CONTROL_NOT_FULL_WITNESS",
+      "height": false,
+      "all_seven_base": true,
+      "all_49_valuations": true,
+      "all_42_inert": false,
+      "bad_valuation_cells": [],
+      "bad_inert_pairs": [
+        {
+          "i": 1,
+          "p": 7
+        },
+        {
+          "i": 3,
+          "p": 7
+        },
+        {
+          "i": 5,
+          "p": 7
+        },
+        {
+          "i": 7,
+          "p": 7
+        }
+      ],
+      "floor_1e18_n_over_H": 2206321455130201835,
+      "U_mod_2_32": 1262847643,
+      "U_hex_sha256": "5564f77f77eec3134910f7ff0218a711ca5ef9d935a238326410005d8000d9b0"
+    },
+    {
+      "record": 15,
+      "address": [
+        239404,
+        9177420,
+        6285647,
+        30863369,
+        13657220,
+        4367733,
+        6007507,
+        6903682
+      ],
+      "status": "ACTUAL_INTEGER_CONTROL_NOT_FULL_WITNESS",
+      "height": true,
+      "all_seven_base": true,
+      "all_49_valuations": true,
+      "all_42_inert": false,
+      "bad_valuation_cells": [],
+      "bad_inert_pairs": [
+        {
+          "i": 1,
+          "p": 7
+        },
+        {
+          "i": 1,
+          "p": 19
+        },
+        {
+          "i": 3,
+          "p": 7
+        },
+        {
+          "i": 3,
+          "p": 19
+        },
+        {
+          "i": 5,
+          "p": 7
+        },
+        {
+          "i": 5,
+          "p": 19
+        },
+        {
+          "i": 7,
+          "p": 7
+        },
+        {
+          "i": 7,
+          "p": 19
+        }
+      ],
+      "floor_1e18_n_over_H": 1590862586420882626,
+      "U_mod_2_32": 711770459,
+      "U_hex_sha256": "0babbc5931a67e153c43c804ef513b0eec9bf2b81897f2073ee6a4d88713e2fd"
+    },
+    {
+      "record": 16,
+      "address": [
+        197123,
+        12096603,
+        4887748,
+        6192890,
+        10477344,
+        13455437,
+        7529278,
+        14607767
+      ],
+      "status": "ACTUAL_INTEGER_CONTROL_NOT_FULL_WITNESS",
+      "height": true,
+      "all_seven_base": true,
+      "all_49_valuations": true,
+      "all_42_inert": false,
+      "bad_valuation_cells": [],
+      "bad_inert_pairs": [
+        {
+          "i": 1,
+          "p": 7
+        },
+        {
+          "i": 3,
+          "p": 7
+        },
+        {
+          "i": 5,
+          "p": 7
+        },
+        {
+          "i": 7,
+          "p": 7
+        }
+      ],
+      "floor_1e18_n_over_H": 1659390095603716905,
+      "U_mod_2_32": 2315687067,
+      "U_hex_sha256": "8ac9bf9f9c98bdd9d7252a3556805a292df59cbacec04e85bcfbc584182b5df6"
+    },
+    {
+      "record": 17,
+      "address": [
+        250699,
+        6425433,
+        8089683,
+        19785726,
+        618523,
+        7959243,
+        12161546,
+        4602716
+      ],
+      "status": "ACTUAL_INTEGER_CONTROL_NOT_FULL_WITNESS",
+      "height": true,
+      "all_seven_base": true,
+      "all_49_valuations": false,
+      "all_42_inert": true,
+      "bad_valuation_cells": [
+        {
+          "i": 2,
+          "p": 29,
+          "actual": 2,
+          "required": 1
+        }
+      ],
+      "bad_inert_pairs": [],
+      "floor_1e18_n_over_H": 1139181276704806688,
+      "U_mod_2_32": 1440272027,
+      "U_hex_sha256": "f43c8dc1f8b8c44c4936cb5fb6dbdeb1f50be429e79ac0e6946822f11005608c"
+    },
+    {
+      "record": 18,
+      "address": [
+        272453,
+        8185125,
+        15630656,
+        16861797,
+        12469447,
+        16542239,
+        1679440,
+        8422893
+      ],
+      "status": "ACTUAL_INTEGER_CONTROL_NOT_FULL_WITNESS",
+      "height": true,
+      "all_seven_base": true,
+      "all_49_valuations": false,
+      "all_42_inert": false,
+      "bad_valuation_cells": [
+        {
+          "i": 1,
+          "p": 29,
+          "actual": 2,
+          "required": 1
+        },
+        {
+          "i": 6,
+          "p": 53,
+          "actual": 2,
+          "required": 1
+        }
+      ],
+      "bad_inert_pairs": [
+        {
+          "i": 1,
+          "p": 7
+        },
+        {
+          "i": 2,
+          "p": 19
+        },
+        {
+          "i": 3,
+          "p": 7
+        },
+        {
+          "i": 3,
+          "p": 31
+        },
+        {
+          "i": 4,
+          "p": 19
+        },
+        {
+          "i": 5,
+          "p": 7
+        },
+        {
+          "i": 6,
+          "p": 19
+        },
+        {
+          "i": 7,
+          "p": 7
+        },
+        {
+          "i": 7,
+          "p": 31
+        }
+      ],
+      "floor_1e18_n_over_H": 1302581238695146932,
+      "U_mod_2_32": 4276735259,
+      "U_hex_sha256": "a9ce9c18bbd272f07e298fa8d3e79040c2f82ff42135e2cc5e688f8c2868cefe"
+    },
+    {
+      "record": 19,
+      "address": [
+        58572,
+        6381200,
+        490855,
+        5235742,
+        13893999,
+        14630719,
+        5494999,
+        7244860
+      ],
+      "status": "ACTUAL_SEVEN_ROW_WITNESS",
+      "height": true,
+      "all_seven_base": true,
+      "all_49_valuations": true,
+      "all_42_inert": true,
+      "bad_valuation_cells": [],
+      "bad_inert_pairs": [],
+      "floor_1e18_n_over_H": 1962447964874440035,
+      "U_mod_2_32": 337744603,
+      "U_hex_sha256": "5c52d5d29f916e42b0380f4663e05027505869de21eb0dc2dd2f8259081ede3f"
+    }
+  ]
+}

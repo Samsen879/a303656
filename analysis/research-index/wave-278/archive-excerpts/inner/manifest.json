@@ -1,0 +1,16 @@
+{
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "contract_pr1912_head": "f324e758c198af5167200ffcc394164373fe034c",
+  "prior_pr2282_head": "b373e90f46245e522a50d16955f1ae6e82d16c9a",
+  "factor_source_url": "https://homes.cerias.purdue.edu/~ssw/cun/pmain1126a.txt",
+  "factor_source_sha256": "5a917968983744c9eaba595a553b4867952e06ee1ad78eb5dc30c8cb3d278670",
+  "warning": "The external factor table proposed gcd splits only. Exact factor product and pairwise coprimality are verified locally; no primality claim is used.",
+  "expected_plus_addresses_sha256": "f7135d0c9c44d4141ee343aed9587b5d7067b61b26107562d5604a09f76d8a38",
+  "expected_seed_count": 20764416,
+  "expected_expanded_target_count": 83057664,
+  "expected_candidate_count": 20,
+  "expected_complete_integer_count": 2,
+  "expected_modular_seed_tail_sha256": "4a3f77e6dab7f1c5f8315a5008806a2ab97c3736b16dd028d2e1687bc86a05bb",
+  "seven_candidate_output_sha256": "38e2a3102057a06abb99d85cdcc7a05524f555aa1c7190caf1273e2327504824",
+  "positive_certificate_requires": "Python standard library only"
+}

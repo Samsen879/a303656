@@ -1,0 +1,28 @@
+{
+  "wave": 278,
+  "publication": "local audit for #787",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "priority_prs": [367, 356, 693, "765–774"],
+  "2339": {
+    "head": "541339a9b57c213cdcf2bb21b1c9ccc3a9db7b24",
+    "status": "two distinct literal integers independently proved",
+    "contract_pr": 1912,
+    "contract_head": "f324e758c198af5167200ffcc394164373fe034c",
+    "phases": [[0, 19486], [22610, 21179]],
+    "U_mod_2_32": [1694572635, 337744603],
+    "height_codes": ["1975165424043182580", "1962447964874440035"],
+    "marked_cells_per_witness": 49,
+    "inert_cells_per_witness": 42,
+    "partial_original_blocks": [28, 33],
+    "archive_records_rebuilt": 20,
+    "record_only_count_base_rows": 20,
+    "record_only_count_ordinary_height": 14,
+    "record_only_count_all_marked": 13,
+    "record_only_count_all_inert": 5,
+    "record_only_count_full_contract": 2,
+    "discovery_join_replayed": false,
+    "classification_of_family": false
+  },
+  "effective_record": {"pr": 2336, "earliest_audited_s": 67, "strict_ppm": "224.202344484609"},
+  "remote_writes": false
+}
