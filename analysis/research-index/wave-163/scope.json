@@ -1,0 +1,185 @@
+{
+  "wave": 163,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1773": {
+      "head": "c7549ee251bf823c4407f8a0e66197a43ffb9b20",
+      "status": "verified native square-class restriction and C-supported local sufficiency only",
+      "k_mod_128": 28,
+      "k_valuations_at_2_3_5_79": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "delta_one_blocks_mod_8": [
+        7,
+        7
+      ],
+      "literal_lift": "UNKNOWN"
+    },
+    "1774": {
+      "head": "032b298c55a94cfb487944c96f76c9ff4de5f30a",
+      "status": "verified arbitrary bounded core mask and actual small-gap bound; signed large gap open",
+      "window": {
+        "slices": [
+          71,
+          179
+        ],
+        "modulus": 216,
+        "cutoff": "Z=(log X)^B for fixed B>0",
+        "small_gap_bound": "O(L^2+log^4(2D)/L)"
+      },
+      "pair_counts": [
+        172,
+        167
+      ],
+      "finite_kernel": "46080/41503",
+      "open": [
+        "large-gap signed sum",
+        "actual zero rate"
+      ]
+    },
+    "1775": {
+      "head": "285751d0f5c827abbdb81c5ba8fd7f3373e3fb26",
+      "status": "verified full frozen coprimality and conditional four-dimensional LLL",
+      "norm_bits": 827,
+      "orbit_gcd": 1,
+      "resultant_sha256": "50d485993590a07fde59f0a21acd4ed2fcac7837be0a22c1e3e847984c1c22fd",
+      "coefficient_box": [
+        18,
+        13,
+        10,
+        8
+      ],
+      "requires_actual_gaussian_coordinates": true,
+      "new_protected_positives": 0
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1774,
+      "to": 1771,
+      "head": "da57c8c8020685941bb7dcae6ac63dfabe7453a2",
+      "kind": "mathematical",
+      "scope": "per-label moving primitive cancellation and analytic endpoints"
+    },
+    {
+      "from": 1774,
+      "to": 1769,
+      "head": "5585f687029d75e88a84d11bb6894dd22985128e",
+      "kind": "mathematical",
+      "scope": "actual nonunit progressions and window"
+    },
+    {
+      "from": 1774,
+      "to": 1765,
+      "head": "5b6f9b99106657f50c83059e9fb926ccbf3451c6",
+      "kind": "mathematical",
+      "scope": "fixed inert conductors and actual Gram"
+    },
+    {
+      "from": 1775,
+      "to": 1770,
+      "head": "3e0d089a9d78f1c38c77514c64e5afbc52709cab",
+      "kind": "mathematical",
+      "scope": "literal exponent-8 positive input"
+    },
+    {
+      "from": 1775,
+      "to": 1767,
+      "head": "18faaec0d796c3995b104ea3b2bbe0051c6524e4",
+      "kind": "mathematical",
+      "scope": "oriented norm, class number, balanced generator"
+    },
+    {
+      "from": 1775,
+      "to": 1751,
+      "head": "187533823b2f02b30b00e483fdbb379cc853268b",
+      "kind": "mathematical",
+      "scope": "original W normalization"
+    },
+    {
+      "from": 1775,
+      "to": 1717,
+      "head": "c972c9a8812e44acecabd4c681f4ed5fe4a4e1c4",
+      "kind": "fixed replay input",
+      "scope": "literal frozen progression and rows"
+    },
+    {
+      "from": 1773,
+      "to": 1772,
+      "head": "8291fe5e55177a68312a57dcc29535700d8513cd",
+      "kind": "mathematical",
+      "scope": "quartic lift setup"
+    },
+    {
+      "from": 1773,
+      "to": 1768,
+      "head": "bd931397c559fbf0033a039c5bb6a225e0846134",
+      "kind": "mathematical",
+      "scope": "saturated weak split"
+    },
+    {
+      "from": 1773,
+      "to": 1760,
+      "head": "b45635ee67324913df9a413d5e3c5f41344772e9",
+      "kind": "mathematical",
+      "scope": "companion norm and orientation choice"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "prs": [
+        1771,
+        1774
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1770,
+        1775
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1772,
+        1773
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "retained_asymptotic": {
+    "pr": 1529,
+    "caps_ppm_overall_fixed": [
+      "224.202027299178",
+      "226.886965867679"
+    ]
+  },
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}

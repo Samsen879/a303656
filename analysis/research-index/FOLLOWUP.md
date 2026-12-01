@@ -1,5 +1,7 @@
 # 发布时增补
 
+Independent Wave 163: #1774 exact small-gap orthogonal bound after inert convolution, #1775 verified all frozen coprimality and conditional four-dimensional LLL recovery, and #1773 exact odd-prime local sufficiency plus literal square-class necessity. Root reran 9 immutable blobs and all four receipts.
+
 Independent Wave 162: #1769 and #1771 actual moving first moments including all fixed logarithmic powers; #1767 exact relative norm and genuine in-orbit negative control; #1768 literal conditional weak modular root to two saturated blocks. Root reran 13 immutable blobs and five full receipts. No actual pair residual or new conjecture status.
 
 Independent Wave 161: all-inert conductor spectrum tail #1765, original Xi orientation uniqueness #1766, frozen t=712015 true valuation veto #1763. Root reran 13 fixed blobs and four complete receipts. Historical records unchanged.
