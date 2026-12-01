@@ -1,0 +1,21 @@
+{
+  "id": "pr-1948",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1948/factor_height.py",
+    "sources/1948/h91_crossphase.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 19.282037,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1948.stdout",
+    "sha256": "580c7b76ca3ca4f0c411060f43e94aac1cd5195f28097912d7a0fd63740603a8"
+  },
+  "stderr": {
+    "path": "receipts/pr-1948.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

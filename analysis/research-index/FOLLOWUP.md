@@ -1,5 +1,7 @@
 # 发布时增补
 
+**Wave 200:** Independently verified #1950 four-term exact marked orbit decomposition and fixed-box 1/85000 ceiling, #1948 two singleton denominator bounds and native assignment controls, #1949 degree-six local gate plus 22 degree-seven rational norm exclusions, and #1947 nonroot pi/2 bound and scoped information barrier. No new witness, true residual sign, or global bound change.
+
 **Wave 199:** Independent audit verified #1944 original Picard–Kummer iff and six PARI/GP Frobenius evaluations, #1945 exact pi/2 root upper bound and residual budget, #1943 cubic fixed-anchor gap and 101 veto. Seven portable receipts also replayed at root; GP receipt replayed on independent work runtime. Original T, tenth positive, nonroot covariance and global bounds remain open.
 
 **Wave 198:** Independently verified #1939 repeated H91 kernel gap strictly beyond factor 5/2, #1938 positive all-inert projection in fixed-panel successive limits, and #1941 common-root selector lowers that projection while retaining 42/43 of targets, with exact branch decomposition. Tenth positive, full covariance and global records unchanged.

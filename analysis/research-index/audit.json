@@ -8269,6 +8269,48 @@
           ]
         }
       }
+    },
+    {
+      "wave": 200,
+      "manifest": "wave-200/manifest.json",
+      "source_map": "wave-200/source-map.json",
+      "verified": [
+        1950,
+        1948,
+        1949,
+        1947
+      ],
+      "release_side_followups": {
+        "1947": {
+          "selector_and_root_budget": [
+            1941,
+            1945
+          ]
+        },
+        "1948": {
+          "anchored_cover_and_conjugate": [
+            1930,
+            1943
+          ],
+          "frozen_input": [
+            1885
+          ]
+        },
+        "1949": {
+          "literal_kummer_words_and_inputs": [
+            1944
+          ]
+        },
+        "1950": {
+          "gaussian_and_shared_modulus": [
+            1819,
+            1929
+          ],
+          "benchmark_and_open_estimate": [
+            1947
+          ]
+        }
+      }
     }
   ]
 }
