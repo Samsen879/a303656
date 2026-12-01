@@ -1,0 +1,27 @@
+{
+  "research_start_utc": "2026-12-01T13:45:45+00:00",
+  "research_end_utc": "2026-12-01T15:26:26+00:00",
+  "client_timezone": "America/Los_Angeles",
+  "research_start_client": "2026-12-01 05:45:45 PST",
+  "research_end_client": "2026-12-01 07:26:26 PST",
+  "wall_interval_seconds": 6041,
+  "net_research_seconds": null,
+  "net_time_independently_metered": false,
+  "timing_scope": "Clocked sustained working interval; not an independently audited per-second net cognition measurement. Parallel-agent durations are not summed.",
+  "intentional_idle_waits_for_duration": false,
+  "default_final_replay": {
+    "checks": 22,
+    "seconds": 10.047309816996858,
+    "status": "PASS"
+  },
+  "earlier_full_replay": {
+    "checks": 23,
+    "seconds": 98.84274748299867,
+    "status": "PASS",
+    "scope": "20 existing default checks plus 3 extended checks; the later 2 additions passed the final default replay"
+  },
+  "exact_positive_66587_replay_seconds": 79.63707007500125,
+  "distinct_script_entry_points_passed": 25,
+  "original_problem_status": "UNKNOWN",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+}
