@@ -1,0 +1,145 @@
+{
+  "wave": 147,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "common_reported_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "results": {
+    "1699": {
+      "head": "0d55fb49311170b7d78c2eed6a560d23ddc926dd",
+      "degree16_remaining_necessary_mod4": "12210003022300011",
+      "actual_Q2_preimage": true,
+      "whole_mod16_ball": true,
+      "global_T": "UNKNOWN",
+      "literal_C": "UNKNOWN",
+      "rational_trace_existence": "open",
+      "refined_necessary_7adic_denominator": "some a_i satisfies v_7(a_i)<=-2i",
+      "newton_residual_v2": [
+        11,
+        16,
+        26,
+        46,
+        86,
+        166,
+        256
+      ],
+      "degree16_precision_uv": [
+        119,
+        116
+      ]
+    },
+    "1700": {
+      "head": "27a228b28a84ac9d42120b2c072fea9010aed789",
+      "model_mod216_slices": [
+        71,
+        179
+      ],
+      "status": "finite dependent-event support certificate under explicitly checked assumptions; conditional every-prefix Haar conclusion",
+      "native_control_joint_mass": "40/43",
+      "native_counter_labels": [
+        13,
+        2
+      ],
+      "unconditional_older_special_row_budget": 151,
+      "arbitrary_graph": "open",
+      "actual_integer_zero_rate": "open in this chain"
+    },
+    "1701": {
+      "head": "ba92358e99a77f79ce37ef53f7e3ee25269fb2ff",
+      "period_panel_exponent_bits": 1295,
+      "full_capture_by_block": [
+        1,
+        1372393753
+      ],
+      "actual_prime_order_pairs": [
+        [
+          1093,
+          7
+        ],
+        [
+          353,
+          88
+        ],
+        [
+          3557,
+          889
+        ]
+      ],
+      "height_solution_requires_high_period_on_both_sides_of_some_block": true,
+      "scoped_angle_candidates": 135,
+      "scoped_angle_after_divisibility": [
+        [
+          104,
+          153
+        ]
+      ],
+      "full_CRT": "UNKNOWN",
+      "actual_sixth_row": "open"
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1699,
+      "to": 1695,
+      "head": "1c4fe5a70e6f724f96250d538f2182751dc011f6",
+      "kind": "mathematical",
+      "scope": "four necessary degree-16 mod-4 types and complete J exclusion"
+    },
+    {
+      "from": 1699,
+      "to": 1655,
+      "head": "823e68712fc6d28f674f7d59973be0196c27f775",
+      "kind": "mathematical_and_embedded_replay_input",
+      "scope": "Newton-Smith base polynomial and explicit dyadic preimage seed"
+    },
+    {
+      "from": 1700,
+      "to": 1697,
+      "head": "cb74bb89863fb2a747bc9c12cd61e233d815b80e",
+      "kind": "mathematical",
+      "scope": "root-line capacity used in optional two-axis branch; rederived in this audit"
+    },
+    {
+      "from": 1700,
+      "to": 1694,
+      "head": "78c71d3165aeb4541abe9ff929a88aa732919f1a",
+      "kind": "historical_bound",
+      "scope": "unrestricted 151 special-row budget carried forward"
+    },
+    {
+      "from": 1700,
+      "to": 1684,
+      "kind": "mathematical",
+      "scope": "fixed-array finite absorption equivalence for every-prefix corollary"
+    },
+    {
+      "from": 1701,
+      "to": 1696,
+      "head": "7f5288704209da6595c2f10912434341874055fd",
+      "kind": "mathematical",
+      "scope": "native Gaussian blocks and large split height budget"
+    },
+    {
+      "from": 1701,
+      "to": 1692,
+      "head": "c2820c8fe339b29309583dedf2a5bf3ee3d5f98b",
+      "kind": "mathematical",
+      "scope": "fixed 209-bit target, parity condition and angle identities"
+    }
+  ],
+  "git_ancestry_audited": false,
+  "retained_asymptotic": 1529,
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}

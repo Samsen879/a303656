@@ -6198,6 +6198,33 @@
           "kind": "actual Gaussian corridor"
         }
       ]
+    },
+    {
+      "wave": 147,
+      "manifest": "wave-147/manifest.json",
+      "source_map": "wave-147/source-map.json",
+      "verified": [
+        1699,
+        1700,
+        1701
+      ],
+      "release_side_followups": [
+        {
+          "from": 1699,
+          "to": 1695,
+          "kind": "four degree-16 shapes"
+        },
+        {
+          "from": 1700,
+          "to": 1698,
+          "kind": "ordinary digit repair"
+        },
+        {
+          "from": 1701,
+          "to": 1696,
+          "kind": "literal Xi dissection"
+        }
+      ]
     }
   ]
 }
