@@ -1,0 +1,19 @@
+'D13AxisInverse.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13AxisInverse.stock_gcd' depends on axioms: [propext, Quot.sound]
+'D13AxisInverse.divides_ternary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13AxisInverse.ternary_height_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13AxisInverse.height_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13AxisInverse.signed_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13AxisInverse.reverse_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13AxisInverse.lift_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13AxisInverse.literal_phase_table' does not depend on any axioms
+'D13AxisInverse.native_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13AxisInverse.lower_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13AxisInverse.signed_address_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13AxisInverse.signed_period39' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13AxisInverse.short_box' depends on axioms: [propext, Quot.sound]
+'D13AxisInverse.recovered_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13AxisInverse.construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+/tmp/a303656-w296.B6tyx9RY/Rejected.lean:326:62: error: Tactic `decide` proved that the proposition
+  D13AxisInverse.stockReverse 39 39 % 169 ≠ 0
+is false

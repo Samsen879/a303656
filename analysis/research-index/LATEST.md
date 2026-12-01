@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 296 independently verifies the literal frozen w1 all-index veto (#2411), the all-offset local H91 classification (#2417), the D=13 Lean axis inverse (#2412) and the literal two fixed-minus bounded replay (#2416). Rational Kummer membership, Cassels–Tate pairing, and a third native seven-row point remain open.
+
 Wave 295 independently verifies #2418's shared-order knapsack transfer and all four strict s=62/63 actual-integer window caps. The physical-moment rows are 224.202660650116 and 224.202269980891 ppm respectively. The separate earlier s=57 tradeoff remains unchanged.
 
 Independent #2410 hybrid: safe s63/s64 224.202375284334 / 224.202090733512; tight literal physical posterior s63 224.202319051060 and s64 224.202051958329. Native full moduli, mark and physical floor confirmed, no pointwise conclusion.

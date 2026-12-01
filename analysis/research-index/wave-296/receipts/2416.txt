@@ -1,0 +1,5 @@
+D13 seven rows: v3(a)=0, v3(d)=19486; all 49 exact cells, 42 inert tests and both norms PASS
+D13 seven rows: v3(a)=22610, v3(d)=21179; all 49 exact cells, 42 inert tests and both norms PASS
+COUNTS 0 [984532, 153, 12, 1]
+COUNTS 1 [984240, 110, 5, 2]
+VERIFIED [(0, 100351, 129282, 19486, 15, True), (1, 666577, 121725, 21179, 15, True), (1, 666577, 121725, 21180, 0, False)]

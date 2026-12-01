@@ -1,0 +1,5 @@
+PASS exact Q1/Q2 identities and resultant: only 11,41,1252721 outside 2,3,5.
+PASS 11 impossible, 1252721 smooth-point control, 41 unique bad residue e=4.
+PASS complete 2-adic eight-class point table; every e locally soluble at 3 and5.
+PROVED: every integer e is soluble at every place except possibly41.
+Combined with exact 41 criterion: everywhere local iff e!=4 mod41 or v_41(Delta_e) odd.

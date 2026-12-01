@@ -1,0 +1,5 @@
+PASS exact gcd(A,B)=4 and gcd(Q1,Q2)=19200; covers EVERY p>=7.
+PASS Q_2 square A/4==1 mod8, Q_3 square A==1, Q_5 square A==4, A>0 over R.
+PROVED: C_e(Q_v) nonempty for every place v of Q for the exact literal e.
+NOT CLAIMED: C_e(Q) nonempty, an integer point, or a frozen witness.
+PASS NONTRIVIAL Selmer class: simple cubic root theta=1 mod11, Lambda=2 nonsquare.
