@@ -34,3 +34,8 @@ A\,\|w\|^2=(Ai+Bj)^2+(AD-B^2)j^2
 ## Reproduce
 
 Run `python3 -I -B verify.py` for the complete original plane/chart enumerations and exact matched-size control, including its verified Gaussian coordinates. For the independent neighbor-primality claim on the unrelated 832-bit control, run `gp -fq -s 128M verify-neighbor.gp` with PARI/GP, expected output 1 (not rerun in the standard-library environment). No global literal C/T conclusion. Dependencies: #1760, #1805, #1808 and #1812.
+
+
+## Independent neighbor certification
+
+Audit Wave 173 independently reran PARI/GP and produced a portable 31-row ECPP proof for the matched-size stress-control neighbor. The root replayed this portable certificate with only the Python standard library. See the pinned [verifier and certificate bundle](https://github.com/Samsen879/a303656/tree/49b6cf7b9029e71490989418078a30d5164d2a8a/analysis/research-index/wave-173). This is separate from the original literal C and does not determine it.
