@@ -1,0 +1,66 @@
+{
+  "wave": 280,
+  "publication": "local independent audit for #787",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "priority_prs": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "audit_2345": {
+    "head": "64a07a5a19c0b61ced1f5e49bb1988e10063da41",
+    "status": "verified independently",
+    "proof_archive_sha256": "40450d627619d47d3fc8af2e8f8bed8cb9eed07f78182fa06c1af7a684c6dcd3",
+    "frozen_fixture_sha256": "5a1e64ef53410a871eaf9620fff63d2d1a570e44048910364d309854cf57fa70",
+    "frozen_fixture_research_ref": "8533b1f43f34666b5a2f88700a3ab332e9ac614f",
+    "positive": "even n>=152",
+    "negative": "12|n, n>=152",
+    "height": "M^4<=2^(n-21)",
+    "rational_root_exclusion": true,
+    "frozen_positive_identities": 9,
+    "frozen_negative_gates": 47,
+    "e73_residue": 17108403,
+    "e73_modulus": 18139081,
+    "tenth_found": false
+  },
+  "d13": {
+    "status": "source proof and exact Python arithmetic checked; Lean rebuild unavailable",
+    "archive_sha256": "a815532c5a8a911994e5d695bfdbcba3c2bcb11d3fb55666f1b3a1d1ee3d23ea",
+    "lean": "4.28.0",
+    "lean_commit": "7e01a1bf5c70fc6167d49c345d3bf80596e9a79b",
+    "kernel_run": false,
+    "original_stock_reference": 1912,
+    "relevant_original_descent": [
+      2282,
+      2300
+    ],
+    "endpoint_allocations_each": 511257321,
+    "numerical_search_claim": false
+  },
+  "inherited": {
+    "prior_wave": 279,
+    "earliest_verified": {
+      "pr": 2342,
+      "onset_s": 66,
+      "strict_ppm": "224.202340129559"
+    },
+    "s67": {
+      "pr": 2342,
+      "strict_ppm": "224.202282876501"
+    },
+    "s69": {
+      "pr": 2219,
+      "strict_ppm": "224.202035273588"
+    },
+    "asymptotic_pr": 2060
+  },
+  "open": [
+    "H91 tenth",
+    "literal rank-7 C/T",
+    "unrestricted D13 marker search",
+    "pointwise conjecture",
+    "global zero rate"
+  ],
+  "remote_writes": false
+}

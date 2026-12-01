@@ -1,5 +1,7 @@
 # 发布时增补
 
+Wave 280 independently verifies #2345 both signed frozen H91 families with strengthened parameter range, all old protection gates intact and no tenth witness. D13 finite height and native endpoint boxes pass source and arithmetic review; independent Lean kernel remains pending.
+
 Wave 279: independently confirms both #2342 complete real-window bounds, earliest s=66 and strict 224.202340129559 ppm with physical floor denominator; s≥67 alternate bound 224.202282876501 ppm. Older low-history enumeration is authenticated, not wholly repeated.
 
 Wave 278: both distinct literal D=13 seven-row witnesses #2339 independently reproduced; full #1912 contract, exact valuation squares and three real negative controls checked, no search classification.
