@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 194:** Independently verified #1917 fixed-order Boolean moments and moving-partition truncation (positive-mass consequence uses #1819), #1919 canonical H91 count and actual CRT divisibility by eight including zero, and #1918 reduced 2,3-smooth case exclusion. No covariance sign, tenth positive, C/T decision or global bound change.
+
 **Wave 193:** Independently verified #1911 bounded determinant −11 iff and restoration, #1912 both zero-match six-row panels of 157,440,805,199,872 assignments each on the fixed divisor, and #1907 conditional factor gate (≤407 bits) and primitive exponent-two exclusion. No literal breakthrough or global bound movement.
 
 Verified exact pairwise H91 prime-power gcd, true four-prime native depth support, and sharp deep-square L2 norm decay. No H91 tenth positive, whole covariance sign or global zero-rate change.

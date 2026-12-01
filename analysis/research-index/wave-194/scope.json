@@ -1,0 +1,195 @@
+{
+  "audited_heads": [
+    {
+      "number": 1917,
+      "head_sha": "9df842383f61696a05fea3abe0df55b274df6ed3",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1919,
+      "head_sha": "664dae5462ab10454914fb8dd74d220dcd152297",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1918,
+      "head_sha": "37a902db4f713e3da8144795d10b8e2fa4a16b11",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1903,
+      "head": "00e018667dad77948bc3ddbfe8694db2616ec58a"
+    },
+    {
+      "pr": 1911,
+      "head": "47227e8c9805d8d4fcce2f5542850f5c63164dff"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "pr": 1917,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1919,
+      "dep": 1885,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1918,
+      "dep": 1903,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1919,
+      "dep": 1911,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    }
+  ],
+  "edges": {
+    "1917": {
+      "proof_positive_mass_only": [
+        1819
+      ],
+      "native_rectangles": [
+        1819
+      ],
+      "upper_moments_and_tails_independent_of_pair_lower_bound": true
+    },
+    "1919": {
+      "proof_orbit_existence_and_gcd_recovery": [
+        1911
+      ],
+      "identical_frozen_input": [
+        1885
+      ]
+    },
+    "1918": {
+      "proof_certified_donor": [
+        1903
+      ],
+      "replayed_donor_primality": [
+        1903
+      ]
+    }
+  },
+  "results": {
+    "1917": {
+      "proof": "independently checked",
+      "slices": [
+        71,
+        179
+      ],
+      "modulus": 216,
+      "window_floor": "X/(log X)^A",
+      "moment_order": "each fixed integer j>=1",
+      "arbitrary_label_subfamilies": "upper only",
+      "tail": "L^(3j/2) Z^(-1+xi)+X^(-c_j)",
+      "moving_partition_covariance_error": "L^3 Z^(-(1-xi)/2)+X^(-c)",
+      "positive_mass": "inherits #1819 for complete rectangles",
+      "remaining_covariance_sign": "open"
+    },
+    "1919": {
+      "proof": "independently checked with #1911 existence",
+      "scope": "nonzero even Z",
+      "pairs": "unordered positive representations",
+      "exact_split_valuations": [
+        3,
+        1,
+        1
+      ],
+      "order_factors": [
+        683,
+        433,
+        673
+      ],
+      "physical_class_modulus": 4653681776289980415107051899,
+      "physical_class_residue": 3296195876931712757232533829,
+      "count_divisible_by": 8,
+      "auxiliary_even_Z_counts": 40,
+      "protected_replay": [
+        9,
+        47,
+        73
+      ],
+      "tenth_protected": "unknown"
+    },
+    "1918": {
+      "proof": "independently checked",
+      "reduced_2_3_smooth_only": true,
+      "range_inclusive": [
+        142,
+        212
+      ],
+      "cases": 71,
+      "exact_order_three_hits": 0,
+      "bounds_bits": [
+        213,
+        107
+      ],
+      "C_T": "UNKNOWN"
+    }
+  },
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "next_wave": [
+    1913,
+    1914,
+    1915,
+    1916
+  ],
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ]
+}
