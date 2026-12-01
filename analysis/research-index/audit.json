@@ -10599,6 +10599,30 @@
           2379
         ]
       ]
+    },
+    {
+      "wave": 286,
+      "manifest": "wave-286/manifest.json",
+      "source_map": "wave-286/source-map.json",
+      "verified": [
+        2214,
+        2219,
+        2342,
+        2368,
+        2372
+      ],
+      "release_side_followups": [
+        [
+          "2342",
+          "2368",
+          "frozen whole-window transport"
+        ],
+        [
+          "2368",
+          "286",
+          "conditional split17 and retained mod-64 proof"
+        ]
+      ]
     }
   ]
 }

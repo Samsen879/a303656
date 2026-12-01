@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Conditional s=65 whole-window split-17/mod-64/5 transport: 7,200 checked rows and 518 ticks slack IF complete B_Q ≤ 1886/10^18; not itself an unconditional update. Subsequent conditional clock under separate review.
+
 Wave 285 independently confirms #2379 exact centered crowded-bin transfer with original Brun signs and full frequencies and #2378 optimized aperture with corrected thin boundary and physical paired low band. Full signed remainder still open.
 
 Wave 284 independently verifies #2372 exact split-five parity refinement, strict 224.202270627260 ppm for every real X from s=66 with integer denominator. Literal untwisted residual is not a norm envelope; signed zero column and physical endpoints rechecked.
