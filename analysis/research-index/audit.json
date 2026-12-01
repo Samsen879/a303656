@@ -10678,6 +10678,27 @@
           "independent period-first review"
         ]
       ]
+    },
+    {
+      "wave": 289,
+      "manifest": "wave-289/manifest.json",
+      "source_map": "wave-289/source-map.json",
+      "verified": [
+        2384,
+        2394
+      ],
+      "release_side_followups": [
+        [
+          "2384",
+          "2394",
+          "actual clock tail and frozen transfer"
+        ],
+        [
+          "2394",
+          "289",
+          "independent new signed bucket and endpoints exact replay"
+        ]
+      ]
     }
   ]
 }

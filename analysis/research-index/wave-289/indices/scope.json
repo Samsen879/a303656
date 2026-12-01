@@ -1,0 +1,16 @@
+{
+  "wave": 289,
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "status": "verified earlier onset with looser cap",
+  "earlier_onset": {"s": 64, "strict_ppm": "224.202489201373", "payment_ticks": 904194963},
+  "existing_tighter": {"s": 65, "pr": 2384, "head": "75c52451f57643be7a2be85b3c7004308b422262", "strict_ppm": "224.202242748242"},
+  "denominator": "floor(2X)-floor(X)",
+  "fixed_parameters": {"Z": 5764607523034234880, "H3": 1296000000, "H5": 1000000},
+  "retained_depths_5_17": [26, 15],
+  "complete_tail_at_1e24": [2767992875, 2766987161, 2768176098],
+  "matching_2384_tail_threshold_at_1e24": 743408440,
+  "matching_2384_at_s64_proved": false,
+  "window_guard": {"point_slack_floor": 61788292672508012, "box_slack_floor": 26353073229777127},
+  "priority_prs": [367, 356, 693, "765–774"],
+  "remote_writes": false
+}

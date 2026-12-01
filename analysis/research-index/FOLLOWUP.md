@@ -1,5 +1,7 @@
 # 发布时增补
 
+Independently verified #2394 at s=64/224.202489201373 ppm, true floor denominator; onset earlier than #2384 but cap looser. Exact matching input boundary only; both inherited transient charges and native retained guard passed.
+
 Independent H91 literal period-first proof for explicit 42-label union, changed-origin prime 181; composite physical signed-strip proof in coprime scope verified. Later distinct extensions #2390, #2393 pending priority audit and not opposed by this scope.
 
 Verified unconditional s=65 earliest whole-window cap 224.202242748242 ppm using actual marked exponent-clock mixed tail and Wave286 split5/17 transfer. Four-prime split5 alone cap 224.202272783652. Actual floor denominator, both endpoints, and no s64 claim.
