@@ -1,0 +1,20 @@
+{
+  "id": "cover",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2071/verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.021512,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/cover.stdout",
+    "sha256": "0fea758e7a94d06791ff58173d37d84803491e74fca248e0d2299648d46a4a6f"
+  },
+  "stderr": {
+    "path": "receipts/cover.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

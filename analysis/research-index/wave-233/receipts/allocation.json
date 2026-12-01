@@ -1,0 +1,20 @@
+{
+  "id": "allocation",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2070/verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.023804,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/allocation.stdout",
+    "sha256": "4e62f73a118bad63c23e28d39d485c2bd7caecefec82bae0f6c40ed5c202505f"
+  },
+  "stderr": {
+    "path": "receipts/allocation.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

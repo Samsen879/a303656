@@ -1,5 +1,11 @@
 # 发布时增补
 
+## Wave 233 | original paired parity, H91 coprime basis, sharp native panel
+
+[Wave 233](wave-233/README.md) verifies the #2069 original odd-degree branch correction and exact degree 16 on H₋, #2070's reversible Gaussian overlap stripping with all small-order frozen primes checked, and #2071's sharp 14-class finite cover. Literal C/T, H₊, the H91 tenth, and global zero rate stay open.
+
+Root separately verified [#2073](https://github.com/Samsen879/a303656/pull/2073) (new direct quadratic soft test, true whole-window cap **224.202233306763 ppm** for X≥2^(2^145), independent audit in progress) and [#2072](https://github.com/Samsen879/a303656/pull/2072) (one-axis exact chain criterion and the native sharp nine-class menu). The asymptotic baseline #2060 is unchanged.
+
 ## Wave 232 | independently verified effective 169 and true Boolean restrictions
 
 [Wave 232](wave-232/README.md) verifies #2066 for every real X≥2^(2^169), genuine-window cap **224.202337766905 ppm**, after the changed two-axis mixed-conductor coefficient and finite allowance. #2060 remains the separate asymptotic record. It also verifies #2065's fixed-cell moments, #2067's exact narrow-class zero floor 42/1849 plus conditional covariance criterion, and #2068's sharp Q7 depth-six branch/ordinate gate. None proves the global zero rate, literal C/T or an H91 tenth witness.

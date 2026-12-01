@@ -9382,6 +9382,33 @@
           "complementary local inherited H-minus evidence, not global equality"
         ]
       ]
+    },
+    {
+      "wave": 233,
+      "manifest": "wave-233/manifest.json",
+      "source_map": "wave-233/source-map.json",
+      "verified": [
+        2069,
+        2070,
+        2071
+      ],
+      "release_side_followups": [
+        [
+          2054,
+          2070,
+          "same protected H91 arithmetic, reversible ideal allocation"
+        ],
+        [
+          2065,
+          2071,
+          "fixed refined addresses and actual Boolean occupancy"
+        ],
+        [
+          2066,
+          2073,
+          "shared finite conductor tail before new quadratic soft majorant"
+        ]
+      ]
     }
   ]
 }
