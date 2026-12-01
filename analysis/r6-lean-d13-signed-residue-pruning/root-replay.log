@@ -1,0 +1,25 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'D13ResiduePrune.original_outputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13ResiduePrune.plus_minus_integral_gate' depends on axioms: [propext, Quot.sound]
+'D13ResiduePrune.phase_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13ResiduePrune.unit_branch_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13ResiduePrune.gap_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13ResiduePrune.zero_factors_clear' depends on axioms: [propext, Quot.sound]
+'D13ResiduePrune.norm_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13ResiduePrune.signed_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13NativePrune.native_inputs' does not depend on any axioms
+'D13NativePrune.original_row_residues' does not depend on any axioms
+'D13NativePrune.native_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PruneControls.signed_control' depends on axioms: [propext]
+'D13PruneControls.minus_only' depends on axioms: [propext]
+'D13PruneControls.plus_only' depends on axioms: [propext]
+'D13PruneControls.exact_even_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PruneControls.nonunit_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PruneControls.excluded_native_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PruneControls.integer_positive' depends on axioms: [propext]
+PASS: same-target signed swap, independent Gaussian products, both one-sided v7=2 failures
+PASS: actual nonunit false-rejection control; gap repairs it
+PASS: literal D=13 chart 156/780 local branches; left class X=3 mod 7 rejected
+PASS: rejected swapped phase mutation
+PASS: rejected omitted unit guard mutation
+PASS: rejected restored forbidden literal-stock branch mutation
