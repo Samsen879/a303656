@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Verified all four three-prime signed covers, period-120960 persistence controls, and the exact frozen 999-word singleton criterion.
+
 Verified all-retained-layer shell, prime-power collision and physical transfer; verified reciprocal floors, gcd averaging and the literal support-drop control.
 
 Independently verified the full two-support periodic cover, the J/K exact containment and exclusion, and the corrected native signed rectangle.

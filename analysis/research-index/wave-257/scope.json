@@ -1,0 +1,26 @@
+{
+  "wave": 257,
+  "predecessor": 256,
+  "audited_heads": {
+    "2161":"83a810294322e36348f5d3bcad016bd88f8e7895",
+    "2162":"14e4bfb524dd3d4adcbcfc128ab9618fdee1a059",
+    "2168":"7e36425d201e395cd25c44a71b968bc8d394bb01",
+    "2170":"76ff512206cd57a5c4d37d30974eea6c598a9e84"
+  },
+  "dependencies": {
+    "2161":{"proof":[2141,2149,2158],"scope":"three small split residual primes, complete signed grid"},
+    "2162":{"proof":[2141,2149,2158,2161],"scope":"three split residual supports containing P, complete signed grid"},
+    "2168":{"proof":[2141,2149,2161,2162],"scope":"both four-support residual allocations, one persistent class each and exact doubled fibres; no exhaustion"},
+    "2170":{"fixed_archive":[2140],"proof":[2147,2155],"scope":"interior-minus plus-endpoint lookup and rational limit; unrestricted ordinary integer target open"}
+  },
+  "controls": {
+    "2161":{"seed":576,"stages":[224,41920,247680,43720,9138,1030,220,0],"closing_period":151200},
+    "2162":{"seed_per_support":288,"stages":[[192,40256,198156,32734,13376,300,70,0],[104,11584,47676,20010,2593,138,19,0],[112,20880,24864,4129,1307,361,40,0]],"closing_period":120960},
+    "2168":{"base_period":120960,"doubled_period":241920,"rejecting_moduli":[26881,257],"extra_odd_primes":[257,769,23041,26881,241921],"witness_lifts_rejected":[16,16]},
+    "2170":{"height_catalogue":8749,"universal_survivors":999,"keys_per_sign":7992,"matched_root_pairs_per_key":2,"at_most_physical_phases":1,"positive_rational_word":464788992,"height_floor":15746,"literal_tag":1462114907,"direct_comparisons":1290708,"survivor_sha256":"034307c4b89e3e48552d8bb30d677e723a4bda8fb5aa11be8968fdee7747ba4c"}
+  },
+  "historical_priority":[367,356,693,"765–774"],
+  "best_asymptotic_pr":2060,
+  "effective":{"pr":2138,"s76_ppm":"224.202358692674","s77_ppm":"224.202201611838","s75":"OPEN"},
+  "open":["all-four residual support","supports using other primes","literal C/T","unrestricted integer D=1 seventh","s75 adequate refund","full Boolean pair estimate","H91 tenth","global zero rate"]
+}

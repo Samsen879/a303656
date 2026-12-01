@@ -1,0 +1,22 @@
+{
+  "id": "n6-independent",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "n6-independent.py",
+    "/workspace/shared/a303656_web2_1125/N6/evidence/n6",
+    "/workspace/shared/a303656_web2_1125/N6/source.zip"
+  ],
+  "cwd": ".",
+  "wall_seconds": 48.067673,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/n6-independent.stdout",
+    "sha256": "b9602b750ab5f65211e4915ae8c7062fd7ea7ac1151ed9b16f1abf9d53561195"
+  },
+  "stderr": {
+    "path": "receipts/n6-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
