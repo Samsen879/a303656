@@ -2,7 +2,7 @@
 
 ### A quantitative reduction of the raw pair excess
 
-Use the native full retained fiber in its fixed odd-unit visible cell (each retained remainder (n-s) is (1mod4)); the analytic estimate uses the established uniform off-diagonal native average (langle S(|t-s|)anglell 1). Here the average is in its fixed visible cell \(n\equiv a\bmod M\), with its below-\(\sqrt X\) label band and \(X/(\log X)^C\le Y\le X\). Let \(K\asymp(\log X)^2\) be the number of labels, \(B\) the raw true-hit count, and \(\mu=\mathbb E_a B\asymp K/\sqrt{\log X}\). For a two-square norm \(m\), define its inert square root by
+Use the native full retained fiber in a fixed visible cell in which every retained remainder \(n-s\) is odd and \(1\bmod4\), and for which the native shared-order estimate gives a uniformly bounded off-diagonal average of \(S(|t-s|)\), with its below-\(\sqrt X\) label band and \(X/(\log X)^C\le Y\le X\). Let \(K\asymp(\log X)^2\) be the number of labels, \(B\) the raw true-hit count, and \(\mu=\mathbb E_a B\asymp K/\sqrt{\log X}\). For a two-square norm \(m\), define its inert square root by
 \[
 d(m)=\prod_{p\equiv3(4)}p^{v_p(m)/2}.
 \]
