@@ -1,0 +1,81 @@
+{
+  "sources": [
+    {
+      "pr": 2077,
+      "head": "5f185f872d60bcf0a21708edd9cb3858251b1278",
+      "path": "analysis/quadratic-hermite-gap-effective-window-135/README.md",
+      "local": "sources/2077/README.md",
+      "git_blob": "db2db9de78c5bc0ce5d75d573050cca9b625660f"
+    },
+    {
+      "pr": 2077,
+      "head": "5f185f872d60bcf0a21708edd9cb3858251b1278",
+      "path": "analysis/quadratic-hermite-gap-effective-window-135/replay.txt",
+      "local": "sources/2077/replay.txt",
+      "git_blob": "953e2c0ee999eae24763716f6ebb8aa1deec2034"
+    },
+    {
+      "pr": 2077,
+      "head": "5f185f872d60bcf0a21708edd9cb3858251b1278",
+      "path": "analysis/quadratic-hermite-gap-effective-window-135/verify.py",
+      "local": "sources/2077/verify.py",
+      "git_blob": "32250fc83119d28c18006e939ed0a20d5a342caf"
+    },
+    {
+      "pr": 2074,
+      "head": "7857dc92e8b6db7365f52d08a91048d789f37dd2",
+      "path": "analysis/h91-balanced-real-quadratic-ideal-allocation/README.md",
+      "local": "sources/2074/README.md",
+      "git_blob": "7a1c9729081d73f800209f79ae06948059745be1"
+    },
+    {
+      "pr": 2074,
+      "head": "7857dc92e8b6db7365f52d08a91048d789f37dd2",
+      "path": "analysis/h91-balanced-real-quadratic-ideal-allocation/verify.py",
+      "local": "sources/2074/verify.py",
+      "git_blob": "d70521156715795ef040ff0807c7f2b20568bcac"
+    },
+    {
+      "pr": 2076,
+      "head": "eaaec56b747c3b42aaab24489cf628360dd163c8",
+      "path": "analysis/native-crossed-period-two-axis-restoration/README.md",
+      "local": "sources/2076/README.md",
+      "git_blob": "c68b262252870c5ab1edd0a91928d43256e2e96a"
+    },
+    {
+      "pr": 2076,
+      "head": "eaaec56b747c3b42aaab24489cf628360dd163c8",
+      "path": "analysis/native-crossed-period-two-axis-restoration/verify.py",
+      "local": "sources/2076/verify.py",
+      "git_blob": "66118da5a2b4de21c3560464ed4859278b8bc640"
+    },
+    {
+      "pr": 2075,
+      "head": "6337f0e27ccc19cfe31f4c0e2612da1a0fb38b3d",
+      "path": "analysis/global-2447-torsion-trace-exact-mod2-descent/README.md",
+      "local": "sources/2075/README.md",
+      "git_blob": "914f845e286efdff63bb2678eaeeda762b8b85e1"
+    },
+    {
+      "pr": 2075,
+      "head": "6337f0e27ccc19cfe31f4c0e2612da1a0fb38b3d",
+      "path": "analysis/global-2447-torsion-trace-exact-mod2-descent/replay.txt",
+      "local": "sources/2075/replay.txt",
+      "git_blob": "1e12ed9ec15794e682d4540c705ec05fc3911d1d"
+    },
+    {
+      "pr": 2075,
+      "head": "6337f0e27ccc19cfe31f4c0e2612da1a0fb38b3d",
+      "path": "analysis/global-2447-torsion-trace-exact-mod2-descent/verify.py",
+      "local": "sources/2075/verify.py",
+      "git_blob": "249d4e745f34276b2e76f3567992184420df9b20"
+    },
+    {
+      "pr": 1911,
+      "head": "47227e8c9805d8d4fcce2f5542850f5c63164dff",
+      "path": "analysis/analysis/h91-bounded-determinant-square-gate/h91_crossphase.py",
+      "local": "sources/1911/h91_crossphase.py",
+      "git_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523"
+    }
+  ]
+}

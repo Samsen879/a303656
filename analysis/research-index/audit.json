@@ -9435,6 +9435,39 @@
           "literal branch data, distinct global descent assertion"
         ]
       ]
+    },
+    {
+      "wave": 235,
+      "manifest": "wave-235/manifest.json",
+      "source_map": "wave-235/source-map.json",
+      "verified": [
+        2074,
+        2075,
+        2076,
+        2077
+      ],
+      "release_side_followups": [
+        [
+          2073,
+          2077,
+          "Hermite small-mean term enlarges exact soft threshold"
+        ],
+        [
+          2070,
+          2074,
+          "balanced ideal motion corresponds to same signed Pell basis"
+        ],
+        [
+          2071,
+          2076,
+          "finite native restoration inputs"
+        ],
+        [
+          2077,
+          2081,
+          "same soft threshold and new complete two-base tail"
+        ]
+      ]
     }
   ]
 }

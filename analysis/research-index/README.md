@@ -1,5 +1,11 @@
 # A303656 Codex 审计索引
 
+## Wave 235 | verified Hermite gap at onset 135, paired global scope
+
+[Wave 235](wave-235/README.md) independently verifies #2077's exact threshold factor 23/4 and both finite gates, #2074's canonical balanced H91 allocation without adding a tenth, #2076's exact native two-axis 22/81 shared grid, and #2075's actual Mordell–Weil mod-2 difference criterion without solving C/T. The separate #2073 148 gate remains tighter than these 135/138 rates at its own threshold. The #2060 asymptotic record is unchanged.
+
+Root independently reproduced [#2081](https://github.com/Samsen879/a303656/pull/2081) using the new two-base (Z^{-4/7}) packing bound, for every real X≥2^(2^127) with cap 224.202342928942 ppm; Wave 236 is auditing it. [2083](https://github.com/Samsen879/a303656/pull/2083) gives the exact actual Q7(i) local tests, not global T; [#2084](https://github.com/Samsen879/a303656/pull/2084) gives uniform true Boolean occupancy for full fibers at polylogarithmic physical modulus, not quantitative decay.
+
 ## Wave 234 | verified direct quadratic soft test
 
 [Wave 234](wave-234/README.md) verifies #2073 for every real X≥2^(2^145), strict true whole-window cap **224.202233306763 ppm**, and the separate 148 gate with the old head and tail. It independently checks #2072's exact one-axis sharp class criterion and the exact 2447 torsion valuation annex. #2060 remains the asymptotic record. No global zero rate.
