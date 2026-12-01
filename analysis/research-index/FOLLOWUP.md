@@ -1,5 +1,7 @@
 # 发布时增补
 
+Wave 206 independently replays #1981’s 216 Pell reps, #1979’s ordinate larger sieve, #1982’s Kummer panels, and #1978’s exact D=1 exchange; unconditional global records unchanged.
+
 Independent audit: #1975 proof passed; #1974/#1976 pass with exact root qualification; #1966 finite fixture only and analytic bounds pending.
 
 **Wave 204:** Independently confirmed #1971 three genuine D=1 hits at row 956353, including the double 29/956353, with a corrected original-vs-reciprocal direction interval and mod-4 veto. Formal seven-row address not an actual divisor. Also verified #1970 local support, #1968 complete cyclotomic address, #1967 scoped eight-block carry. No sixth row, other main targets and global bounds unchanged.
