@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Independent Wave 166: exact Xi divisibility antichain #1788; genuine matched κ parity controls and reduced Selberg level #1789; saturated cyclotomic character restrictions #1790; pinned full replay of literal frozen 65267 veto and >400000 kernel theorem #1791 (not a separately reimplemented exhaustive prime panel). Root reran 11 pinned blobs and five receipts.
+
 Independent Wave 165: #1783 higher dyadic cancellation and odd-panel Gram leakage; #1787 actual bounded square-factor reduction, uniform Selberg progressions and separately bounded tails; #1785 all inert primes through 65,000 at a true panel phase and exact formal 7/8 scope. Root replayed 9 immutable blobs and four receipts.
 
 Independent Wave 164: corrected finite-vs-growing K_Z scope and actual 3-adic moving tail #1782; exact 22 independent period checks and common-LCM countercontrol #1779; exact original seven Fano rows and 18 admissible power profiles #1780. Root reran nine pinned blobs and all five receipts. Separately corrected #1779 prose: twelve additional seed exponents, commit 54b223429e086c31c4029cbe763e13ecc86396aa; mathematics unchanged.
