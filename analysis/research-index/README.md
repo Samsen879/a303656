@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Independent Wave 168: #1799 independently rebuilt direct quartic roots and 672-generator exact rank boundary; #1797 actual private rough support and full-subset independence for 3585 literal primitives; #1795 exact phase-conditioned F2/CRT necessary relaxation and two disjoint true native odd-valuation addresses. Root replayed nine pinned blobs and four receipts.
+
 Independent Wave 167: #1792 exact primitive quotient bound and 110 literal gcds, #1793 native paired controls and constant-quantifier range, #1794 exactly 511 independent-address scaled duplicate pairs; no literal factor. Root reran nine immutably pinned blobs and four receipts.
 
 Independent Wave 166: exact Xi divisibility antichain #1788; genuine matched κ parity controls and reduced Selberg level #1789; saturated cyclotomic character restrictions #1790; pinned full replay of literal frozen 65267 veto and >400000 kernel theorem #1791 (not a separately reimplemented exhaustive prime panel). Root reran 11 pinned blobs and five receipts.
