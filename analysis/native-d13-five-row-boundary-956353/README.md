@@ -1,0 +1,7 @@
+# Original D=13 literal boundary witness with five rows, including 956353
+
+A new actual positive integer in the original 3−2i orientation, using the fixed d=3^13*d_*/5641553 and boundary v3(a)=22610 identified by #2216. It satisfies both original Gaussian norm identities, ordinary height H<n≤2H, both exact heads, and all 42 inert conditions. Its precisely checked rows are 73,29,5501,53,956353. The physical rows 1181 and 5301533 are all zeros, so it ties the existing five-row count but has a different row set. It is neither a six-row integer nor a D=13 transfer of the entire seven-row D=1 result.
+
+Run `python3 -I literal_five13.py` with Python 3.10+ and no -O. The fully self-contained certificate supplies two exact hex factor cores. Standard-library integer arithmetic reconstructs a,b,d,e,X,U,n, confirms the two norm identities independently of the search, and checks each valuation including the absent rows. U mod 2^32 is 3605247835; floor(10000*n/H)=16280. U lowercase hex SHA-256 5af84ac3bdfdb7b95df77b4a127009fb74728b4fb8e32160a06d2368bb60587c.
+
+A useful exact join follows from ab=A, de=S, 13∥A, and S odd and prime to 13. The integrality of X=(3−2i)(b+ie−13(a+id))/26 requires and is equivalent to a,b even, 13|a, and b≡8e mod 13. Dividing out 13 therefore gives (a/13)/d ≡ 5(A/13)/S mod 13 on unit residues. This is an orientation-sensitive linear join, not merely a square-class test. At the fixed d the accepted witness also checks a≡130 mod169. The separate exhaustive 41/44-factor search is outside this standalone positive-witness draft.
