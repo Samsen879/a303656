@@ -1,0 +1,21 @@
+{
+  "id": "pr-2019",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2019/replay.py",
+    "sources/2019/protected.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 19.731419,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-2019.stdout",
+    "sha256": "2da3b805ec8cf89914f7bd81458dcc01533e405c73415ee5af7a614bde0beb9c"
+  },
+  "stderr": {
+    "path": "receipts/pr-2019.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

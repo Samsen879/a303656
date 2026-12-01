@@ -1,0 +1,21 @@
+{
+  "id": "join-focus",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "run-join.py",
+    "focus"
+  ],
+  "cwd": ".",
+  "wall_seconds": 41.041583,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/join-focus.stdout",
+    "sha256": "27ef7e25793d1bcb9e1961c246b893554d2eec8b793039c3837e6b23c769634e"
+  },
+  "stderr": {
+    "path": "receipts/join-focus.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

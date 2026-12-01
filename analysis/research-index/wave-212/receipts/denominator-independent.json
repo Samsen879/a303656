@@ -1,0 +1,20 @@
+{
+  "id": "denominator-independent",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "denominator_independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.611459,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/denominator-independent.stdout",
+    "sha256": "fde22b4ba90d82a146927a5daef7c61661ddbbdad409beaa7044668117aeec38"
+  },
+  "stderr": {
+    "path": "receipts/denominator-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
