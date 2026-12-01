@@ -1,0 +1,19 @@
+{
+  "wave": 291,
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "q1_archive_sha256": "c43e6c4451055a4295dde1adcd0738eeff4ccc2240a75573fe06483ed852e4ee",
+  "routes_verified": [
+    {"route": "conservative", "s": 65, "payment_ticks": 688923188, "strict_ppm": "224.202273929598"},
+    {"route": "signed_and_diagonal", "s": 65, "payment_ticks": 527435287, "strict_ppm": "224.202112441697"},
+    {"route": "signed_diagonal_and_full_Q_Fourier", "s": 64, "payment_ticks": 746693290, "strict_ppm": "224.202331699700"}
+  ],
+  "denominator": "floor(2X)-floor(X)",
+  "earliest_onset_unchanged": {"s": 63, "wave": 290, "strict_ppm": "224.203038063908"},
+  "tighter_cap_transferred_to_s63": false,
+  "package_authenticated_files": 110,
+  "package_final_checks": 27,
+  "new_physical_addresses_regenerated": false,
+  "unused_refinements_invoiced": false,
+  "priority_prs": [367, 356, 693, "765–774"],
+  "remote_writes": false
+}
