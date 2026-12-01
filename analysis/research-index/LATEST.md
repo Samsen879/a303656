@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 277: corrected Stepanov subgroup hypothesis independently verified; first certified whole physical window at s=67, strict 224.202344484609 ppm with actual denominator; s=68 stays tighter on the overlap.
+
 **Wave 276:** Independently verified the genuine native D13 double-large-row witness #2325, #2323 both-phase almost-every-start/all-width Boolean result in the fixed critical band, and #2327’s fixed-test persistent-run bound. (H/log X) for every critical window is still open. Earliest effective native whole-window onset remains s=68 pending #2331. [Replay](wave-276/README.md)
 
 **Wave 275:** Verified #2321's disjoint 72,311,185-tick large joint-order payment, leaving 53,531,111 as a sufficient residual target, not a proof at s=67. Independently rebuilt #2319 general coupled-denominators Lean and replayed #2316 Gaussian ray edge swap and oldspace coefficient. Earliest effective s=68 (#2219). [Replay](wave-275/README.md)
