@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Verified order-five H91 split support >806177, native b₂ and b₂−κ exact centered upper bound π/2−1, and the negative partial shared-prime mixed contribution. No tenth positive, post-projection full sign, or global zero-rate change.
+
 Verified exact order-three H91 prime support >610000, and native true κ and b₂ mixed moment transfer with strict prime-power contribution. Five receipts replayed, no tenth positive, no full covariance sign or global zero-rate change.
 
 Verified primitive Pell generator support >578693, global negative integral Pell obstruction and positive-unit alternative, and lower-order original-cutoff genuine two-nonnorm mass. No literal factor, H91 tenth positive, main-order subtraction or global rate change.

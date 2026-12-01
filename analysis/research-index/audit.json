@@ -7648,6 +7648,48 @@
           ]
         }
       }
+    },
+    {
+      "wave": 184,
+      "manifest": "wave-184/manifest.json",
+      "source_map": "wave-184/source-map.json",
+      "verified": [
+        1868,
+        1869,
+        1865
+      ],
+      "release_side_followups": {
+        "1865": {
+          "native_input": [
+            1819
+          ],
+          "true_inert_square_coordinates": [
+            1864
+          ]
+        },
+        "1868": {
+          "fixed_orbit_input": [
+            1854
+          ],
+          "previous_matrix_family": [
+            1862
+          ]
+        },
+        "1869": {
+          "native_input": [
+            1819
+          ],
+          "sieve_normalization": [
+            1827
+          ],
+          "actual_prime_power_projection": [
+            1864
+          ],
+          "squarefree_transfer": [
+            1860
+          ]
+        }
+      }
     }
   ]
 }
