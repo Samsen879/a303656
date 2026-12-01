@@ -1,0 +1,10 @@
+python3 -I -B zero13-controls.py exchange13.py
+python3 -I -B zero13.py exchange13.py 1181 1 1 2  # 9d0a2b6db53de9e5b804450b7219e318da86603a73afddfe92e3c3d0d5879062
+python3 -I -B zero13.py exchange13.py 1181 3 1 2  # b967892215ceb0e87ea3f3a2fba328b23e5370732bb52ddb81e878adc5ee3c33
+python3 -I -B zero13.py exchange13.py 1181 1 73 2  # ea269b3ffb5d5c041e4c3d64bbf4ef5339f992f8abf69967e568deabce00f0d4
+python3 -I -B zero13.py exchange13.py 1181 3 73 2  # a0e2625e645cf280ef963b57936aee2fb223a46c0b29dcda953235843fcf3c21
+python3 -I -B zero13.py exchange13.py 5301533 1 1 4  # 9cdf20864281a47929e7fd798cf1f639d114da84bc6e0a5de9bfcfca17571362
+python3 -I -B zero13.py exchange13.py 5301533 3 1 4  # 608fb6555fd0afbdf13478f8c9b016bcda0e51ace6a676a0d6d26b7b911f662e
+python3 -I -B zero13.py exchange13.py 5301533 1 73 4  # 068e3b0424319bfab7c8ffd1b4db8d141bb3775a1c6e3be1e3c36b415d910659
+python3 -I -B zero13.py exchange13.py 5301533 3 73 4  # da0131db5759ddead152d1964c6c64929ef371ee2cf9a16d3c2072416a5e4791
+python3 -I -B zero13.py exchange13.py 0 3 73 4  # a3b84043a9e137aa21a46c47b3860a8835196358a5d531f385182616a1b70d6b
