@@ -1,5 +1,7 @@
 # 发布时增补
 
+Wave 244: independently verified #2109 earlier s=99 true-window ceiling 224.202330850277 ppm, #2108 same-integer large-inert overlap and cutoff bounds, and #2111 pi-over-two lower limit for the restricted density certificate class. #2094 retains its tighter cap at s=108 and #2060 remains the asymptotic record.
+
 Wave 243: independently verified #2106 actual real-window s=100 and old-head s=101, #2105 raw primitive truncation, and #2101 full-cofactor asymptotic marked tail. Retain the tighter s=108 cap under its own hypothesis and the separate asymptotic record. No asymptotic leading constant for native primitive pair counts was obtained.
 
 Wave 242: independently verified conditional jointly-flat finite extinction (#2102), the 38,654,705,664 opposite-boundary family and literal controls (#2103), and the literal sextic norm with support vetoes (#2104). No unrestricted Euler extinction, seventh native row, C decision or global preimage is claimed.
