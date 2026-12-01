@@ -1,0 +1,21 @@
+{
+  "id": "pr-2045",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2045/replay.py",
+    "sources/2045/protected.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 19.787651,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-2045.stdout",
+    "sha256": "81fccd41970500a3db3befbd9954a8d8f90bd7f87326fea5cad3464d98ddfbfc"
+  },
+  "stderr": {
+    "path": "receipts/pr-2045.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

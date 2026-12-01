@@ -1,0 +1,19 @@
+{
+  "id": "independent-progression",
+  "argv": [
+    "python3",
+    "-B",
+    "independent_progression.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.063937,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-progression.stdout",
+    "sha256": "b97ccfac2df744af6fb9effb888ce3d5f2338733bd58cf513c0089d582565bc7"
+  },
+  "stderr": {
+    "path": "receipts/independent-progression.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "pr-2042",
+  "argv": [
+    "python3",
+    "-B",
+    "run-lock.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 55.919091,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-2042.stdout",
+    "sha256": "2c0a7beb19a8d629cc054ebb82e5047d58d74fb665be942ac690e0a97c10388f"
+  },
+  "stderr": {
+    "path": "receipts/pr-2042.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

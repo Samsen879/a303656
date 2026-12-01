@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Wave 216: verified the scoped #2042 lifted lock and exact unlocked control; #2043 five-prime progression and real inert failure; #2044 depth-two sign and valuation restrictions; and #2045 unique real quadratic constant class plus nonsplit cover. No change to the protected H91 record, the literal rank-7 UNKNOWN status, or the established global bounds.
+
 Wave 215 verifies cofactor Jacobi/split criteria and independently scans native H91 root states for exact lifted conflicts and finite-panel densities. Global bounds unchanged.
 
 Wave 214 verifies global numerator requirements, scoped derivative controls, H91 kernel >10^203 and rational/polynomial obstructions, and #2036's complementary five-row. Global bounds unchanged.
