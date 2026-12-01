@@ -1,0 +1,122 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1767,
+      "head": "18faaec0d796c3995b104ea3b2bbe0051c6524e4",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "path": "analysis/analysis/h91-direct-w-relative-norm-integral/README.md",
+      "local": "sources/1767/README.md",
+      "git_blob": "efdf6790297e913b9a58a34b7570ac08f5bfa615",
+      "url": "https://github.com/Samsen879/a303656/blob/18faaec0d796c3995b104ea3b2bbe0051c6524e4/analysis/analysis/h91-direct-w-relative-norm-integral/README.md"
+    },
+    {
+      "pr": 1767,
+      "head": "18faaec0d796c3995b104ea3b2bbe0051c6524e4",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "path": "analysis/analysis/h91-direct-w-relative-norm-integral/verify.py",
+      "local": "sources/1767/verify.py",
+      "git_blob": "17f8a82fe3be192326cbd42e939a50a3d961082b",
+      "url": "https://github.com/Samsen879/a303656/blob/18faaec0d796c3995b104ea3b2bbe0051c6524e4/analysis/analysis/h91-direct-w-relative-norm-integral/verify.py"
+    },
+    {
+      "pr": 1767,
+      "head": "18faaec0d796c3995b104ea3b2bbe0051c6524e4",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "path": "analysis/analysis/h91-direct-w-relative-norm-integral/verify_frozen.py",
+      "local": "sources/1767/verify_frozen.py",
+      "git_blob": "19661330a49a575c1a3cc4d26bcbba85518138d8",
+      "url": "https://github.com/Samsen879/a303656/blob/18faaec0d796c3995b104ea3b2bbe0051c6524e4/analysis/analysis/h91-direct-w-relative-norm-integral/verify_frozen.py"
+    },
+    {
+      "pr": 1767,
+      "head": "18faaec0d796c3995b104ea3b2bbe0051c6524e4",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "path": "analysis/analysis/h91-direct-w-relative-norm-integral/verify_nine.py",
+      "local": "sources/1767/verify_nine.py",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "url": "https://github.com/Samsen879/a303656/blob/18faaec0d796c3995b104ea3b2bbe0051c6524e4/analysis/analysis/h91-direct-w-relative-norm-integral/verify_nine.py"
+    },
+    {
+      "pr": 1768,
+      "head": "bd931397c559fbf0033a039c5bb6a225e0846134",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "path": "analysis/analysis/kummer-literal-weak-fourth-sign-split/README.md",
+      "local": "sources/1768/README.md",
+      "git_blob": "408ad0998740b606a6c470f7333465a639b040e0",
+      "url": "https://github.com/Samsen879/a303656/blob/bd931397c559fbf0033a039c5bb6a225e0846134/analysis/analysis/kummer-literal-weak-fourth-sign-split/README.md"
+    },
+    {
+      "pr": 1768,
+      "head": "bd931397c559fbf0033a039c5bb6a225e0846134",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "path": "analysis/analysis/kummer-literal-weak-fourth-sign-split/verify.py",
+      "local": "sources/1768/verify.py",
+      "git_blob": "5ccb13cc388a8f8a95165c23795b71d973c82b35",
+      "url": "https://github.com/Samsen879/a303656/blob/bd931397c559fbf0033a039c5bb6a225e0846134/analysis/analysis/kummer-literal-weak-fourth-sign-split/verify.py"
+    },
+    {
+      "pr": 1769,
+      "head": "5585f687029d75e88a84d11bb6894dd22985128e",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "path": "analysis/analysis/native-polylog-moving-first-moment/README.md",
+      "local": "sources/1769/README.md",
+      "git_blob": "c9f6a57f82ee787b6d995c49c255d8cfa2aefa02",
+      "url": "https://github.com/Samsen879/a303656/blob/5585f687029d75e88a84d11bb6894dd22985128e/analysis/analysis/native-polylog-moving-first-moment/README.md"
+    },
+    {
+      "pr": 1769,
+      "head": "5585f687029d75e88a84d11bb6894dd22985128e",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "path": "analysis/analysis/native-polylog-moving-first-moment/verify.py",
+      "local": "sources/1769/verify.py",
+      "git_blob": "2b41695b3366a4f345486b38195f7e2ec835f2f1",
+      "url": "https://github.com/Samsen879/a303656/blob/5585f687029d75e88a84d11bb6894dd22985128e/analysis/analysis/native-polylog-moving-first-moment/verify.py"
+    },
+    {
+      "pr": 1771,
+      "head": "da57c8c8020685941bb7dcae6ac63dfabe7453a2",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "path": "analysis/analysis/moving_first_moment_all_fixed_log_powers/README.md",
+      "local": "sources/1771/README.md",
+      "git_blob": "8e57026cf0d610ebf897c0c48b345fdbe7bf39ee",
+      "url": "https://github.com/Samsen879/a303656/blob/da57c8c8020685941bb7dcae6ac63dfabe7453a2/analysis/analysis/moving_first_moment_all_fixed_log_powers/README.md"
+    },
+    {
+      "pr": 1771,
+      "head": "da57c8c8020685941bb7dcae6ac63dfabe7453a2",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "path": "analysis/analysis/moving_first_moment_all_fixed_log_powers/verify.py",
+      "local": "sources/1771/verify.py",
+      "git_blob": "12f3bf5e24cb9a6ee9a837437f66dfac46a928d9",
+      "url": "https://github.com/Samsen879/a303656/blob/da57c8c8020685941bb7dcae6ac63dfabe7453a2/analysis/analysis/moving_first_moment_all_fixed_log_powers/verify.py"
+    },
+    {
+      "pr": 1751,
+      "head": "187533823b2f02b30b00e483fdbb379cc853268b",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "path": "analysis/analysis/h91-direct-w-two-square-reconstruction/README.md",
+      "local": "sources/1751/README.md",
+      "git_blob": "1d5eed4476c93f42bdb513c5cfa9c6063e72be42",
+      "url": "https://github.com/Samsen879/a303656/blob/187533823b2f02b30b00e483fdbb379cc853268b/analysis/analysis/h91-direct-w-two-square-reconstruction/README.md"
+    },
+    {
+      "pr": 1760,
+      "head": "b45635ee67324913df9a413d5e3c5f41344772e9",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "path": "analysis/analysis/kummer-companion-832-bit-ecpp-certificate/README.md",
+      "local": "sources/1760/README.md",
+      "git_blob": "0fe750f4bd6171fea2e2de0fce8ed83ac27cd122",
+      "url": "https://github.com/Samsen879/a303656/blob/b45635ee67324913df9a413d5e3c5f41344772e9/analysis/analysis/kummer-companion-832-bit-ecpp-certificate/README.md"
+    },
+    {
+      "pr": 1765,
+      "head": "5b6f9b99106657f50c83059e9fb926ccbf3451c6",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "path": "analysis/analysis/native-all-inert-conductor-spectral-tail/README.md",
+      "local": "sources/1765/README.md",
+      "git_blob": "3b84060e9e1bb61ee022780b50a630c62a68ec8f",
+      "url": "https://github.com/Samsen879/a303656/blob/5b6f9b99106657f50c83059e9fb926ccbf3451c6/analysis/analysis/native-all-inert-conductor-spectral-tail/README.md"
+    }
+  ]
+}

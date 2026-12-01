@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Independent Wave 162: #1769 and #1771 actual moving first moments including all fixed logarithmic powers; #1767 exact relative norm and genuine in-orbit negative control; #1768 literal conditional weak modular root to two saturated blocks. Root reran 13 immutable blobs and five full receipts. No actual pair residual or new conjecture status.
+
 Independent Wave 161: all-inert conductor spectrum tail #1765, original Xi orientation uniqueness #1766, frozen t=712015 true valuation veto #1763. Root reran 13 fixed blobs and four complete receipts. Historical records unchanged.
 
 **Wave 160 independently replayed.** #1756 true Xi factor 2956614893 and orientation 10522−53347i; #1760 independently verified all 38 ECPP layers proving the literal 832-bit companion N prime, not C; #1757 exact moving remainder coefficient 33191/40020750. Includes fixed corrected #1753 scope. Seven pins and four complete receipts. No new sixth, tenth, or true zero-rate bound.
