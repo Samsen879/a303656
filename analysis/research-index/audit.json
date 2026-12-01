@@ -8188,6 +8188,48 @@
           "uses_1929_pair_sieve": false
         }
       }
+    },
+    {
+      "wave": 198,
+      "manifest": "wave-198/manifest.json",
+      "source_map": "wave-198/source-map.json",
+      "verified": [
+        1939,
+        1938,
+        1941
+      ],
+      "release_side_followups": {
+        "1938": {
+          "fixed_panel_kernel": [
+            1935
+          ],
+          "cell_and_first_moment": [
+            1927
+          ],
+          "label_geometry": [
+            1819
+          ]
+        },
+        "1939": {
+          "inherited_strict_shorter_range_and_determinant": [
+            1895
+          ],
+          "frozen_input": [
+            1885
+          ]
+        },
+        "1941": {
+          "positive_expansion_and_floors": [
+            1938
+          ],
+          "divided_cell": [
+            1927
+          ],
+          "label_geometry": [
+            1819
+          ]
+        }
+      }
     }
   ]
 }

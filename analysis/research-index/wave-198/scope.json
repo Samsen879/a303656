@@ -1,0 +1,238 @@
+{
+  "audited_heads": [
+    {
+      "number": 1939,
+      "head_sha": "8533b1f43f34666b5a2f88700a3ab332e9ac614f",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1938,
+      "head_sha": "9a842d651f2436b2e9fa05e303a13c908f419865",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1941,
+      "head_sha": "bfe6fb818e043d6da121bef9f80aad40d915fccf",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1895,
+      "head": "aec246536d64d0f530c54fbbade90a8cc75253ad"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1935,
+      "head": "d2b550d644ae407f7a089cb4e1173d044909bfa3"
+    },
+    {
+      "pr": 1927,
+      "head": "a84ec4a5dd49d25fc36f2c1738896da74ffb0052"
+    },
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "pr": 1939,
+      "dep": 1895,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "pr": 1939,
+      "dep": 1885,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1938,
+      "dep": 1935,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1938,
+      "dep": 1927,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1938,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1941,
+      "dep": 1938,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1941,
+      "dep": 1927,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1941,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "edges": {
+    "1939": {
+      "inherited_strict_shorter_range_and_determinant": [
+        1895
+      ],
+      "frozen_input": [
+        1885
+      ]
+    },
+    "1938": {
+      "fixed_panel_kernel": [
+        1935
+      ],
+      "cell_and_first_moment": [
+        1927
+      ],
+      "label_geometry": [
+        1819
+      ]
+    },
+    "1941": {
+      "positive_expansion_and_floors": [
+        1938
+      ],
+      "divided_cell": [
+        1927
+      ],
+      "label_geometry": [
+        1819
+      ]
+    }
+  },
+  "results": {
+    "1939": {
+      "status": "cubic, complex remainder, both endpoint proofs and eight independent interval controls verified",
+      "full_range": "1<=ell<=3n/2",
+      "new_range": "n<=ell<=3n/2",
+      "repeated_frozen_indices": "t_prime > (5/2)t",
+      "controls": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          9
+        ]
+      ],
+      "protected": [
+        9,
+        47,
+        73
+      ]
+    },
+    "1938": {
+      "status": "positive divisor and limiting tails proved; independent rational one-sided certificates",
+      "strict_floors": {
+        "base": "0.04785",
+        "all_fixed_19_cells": "0.03255",
+        "11_mod_19": "0.03369"
+      },
+      "eligible_primes": "inert p>=11",
+      "moving_modulus": false,
+      "actual_residual_sign": "open"
+    },
+    "1941": {
+      "status": "selector and exact residual weights verified",
+      "prime": 43,
+      "deleted_root": 14,
+      "retained_density": "42/43",
+      "strict_retained_floor": "0.024035",
+      "strict_projection_decrease": "0.023248",
+      "root_residual_weight_per_cell": "43^-4",
+      "between_cell": "42/43^2 + o(1)",
+      "actual_residual_sign": "open"
+    }
+  },
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ]
+}
