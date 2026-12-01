@@ -1,0 +1,188 @@
+{
+  "2177": {
+    "binary_onset": [
+      11,
+      72
+    ],
+    "w": "43/250",
+    "recipe": "old76",
+    "window": "floor(2X)-floor(X)",
+    "rounding": {
+      "logZ-lo": "51190131/1000000",
+      "logZ-hi": "12797533/250000",
+      "logC0-lo": "51937979092039/1000000000000",
+      "logC0-hi": "475/9",
+      "W-up": "19737195963967/1000000000000",
+      "split-up": "2775629/500000"
+    },
+    "term_ticks": {
+      "soft_head": 107915968,
+      "full_prefix": 7874,
+      "raw_endpoints": 1,
+      "signed_endpoints": 1,
+      "raw_conductor_times_1.01": 528092793,
+      "raw_rough": 48768497,
+      "raw_equal_labels": 11717,
+      "signed_inert": 96731054
+    },
+    "sum_ticks": 781527900,
+    "cap_ticks": 224202366534310,
+    "diagnostic_bare": 684796847
+  },
+  "2181-before": {
+    "binary_onset": [
+      1334,
+      65
+    ],
+    "w": "1721/10000",
+    "recipe": "old-log",
+    "window": "floor(2X)-floor(X)",
+    "rounding": {
+      "logZ-lo": "10227228663447/200000000000",
+      "logZ-hi": "12784035829309/250000000000",
+      "logC0-lo": "6485498847724672275393129/125000000000000000000000",
+      "logC0-hi": "51883990781797378203145033/1000000000000000000000000",
+      "W-up": "616462034583/31250000000",
+      "split-up": "554833/100000"
+    },
+    "term_ticks": {
+      "soft_head": 108609433,
+      "full_prefix": 8284,
+      "raw_endpoints": 1,
+      "signed_endpoints": 1,
+      "raw_conductor_times_1.01": 548791928,
+      "raw_rough": 50498162,
+      "raw_equal_labels": 12340,
+      "signed_inert": 76824595
+    },
+    "sum_ticks": 784744738,
+    "cap_ticks": 224202369751148,
+    "diagnostic_bare": 707920144
+  },
+  "2181": {
+    "binary_onset": [
+      1335,
+      65
+    ],
+    "w": "1721/10000",
+    "recipe": "old-log",
+    "window": "floor(2X)-floor(X)",
+    "rounding": {
+      "logZ-lo": "25568446330797/500000000000",
+      "logZ-hi": "10227378532319/200000000000",
+      "logC0-lo": "10376948025231231816010319/200000000000000000000000",
+      "logC0-hi": "12971185031539039770012899/250000000000000000000000",
+      "W-up": "19726929643377/1000000000000",
+      "split-up": "554837/100000"
+    },
+    "term_ticks": {
+      "soft_head": 108609433,
+      "full_prefix": 8278,
+      "raw_endpoints": 1,
+      "signed_endpoints": 1,
+      "raw_conductor_times_1.01": 548490170,
+      "raw_rough": 50461785,
+      "raw_equal_labels": 12331,
+      "signed_inert": 76797625
+    },
+    "sum_ticks": 784379618,
+    "cap_ticks": 224202369386028,
+    "diagnostic_bare": 707581994
+  },
+  "2186-s75": {
+    "binary_onset": [
+      1,
+      75
+    ],
+    "w": "1735/10000",
+    "recipe": "overlap",
+    "window": "floor(2X)-floor(X)",
+    "rounding": {
+      "logZ-lo": "50871677896359/1000000000000",
+      "logZ-hi": "1271791947409/25000000000",
+      "logC0-lo": "51619525360921/1000000000000",
+      "logC0-hi": "25809762680461/500000000000",
+      "W-up": "19675707580449/1000000000000",
+      "split-up": "1383491/250000"
+    },
+    "term_ticks": {
+      "soft_head": 118752865,
+      "full_prefix": 10510,
+      "raw_endpoints": 1,
+      "signed_endpoints": 1,
+      "raw_conductor": 649107860,
+      "raw_omitted_prefix": 18596,
+      "raw_hilbert_overlap": 6948493,
+      "raw_rough": 222104,
+      "raw_equal_labels": 15735,
+      "signed_inert": 87546859
+    },
+    "sum_ticks": 862623018,
+    "cap_ticks": 224202447629428,
+    "diagnostic_bare": 775076160
+  },
+  "2186-before": {
+    "binary_onset": [
+      149,
+      68
+    ],
+    "w": "172/1000",
+    "recipe": "overlap",
+    "window": "floor(2X)-floor(X)",
+    "rounding": {
+      "logZ-lo": "10204718787677/200000000000",
+      "logZ-hi": "25511796969193/500000000000",
+      "logC0-lo": "51771441402947/1000000000000",
+      "logC0-hi": "12942860350737/250000000000",
+      "W-up": "19705064066659/1000000000000",
+      "split-up": "5542221/1000000"
+    },
+    "term_ticks": {
+      "soft_head": 107915968,
+      "full_prefix": 9241,
+      "raw_endpoints": 1,
+      "signed_endpoints": 1,
+      "raw_conductor": 590817131,
+      "raw_omitted_prefix": 16351,
+      "raw_hilbert_overlap": 6216104,
+      "raw_rough": 195291,
+      "raw_equal_labels": 13795,
+      "signed_inert": 81532866
+    },
+    "sum_ticks": 786716743,
+    "cap_ticks": 224202371723153,
+    "diagnostic_bare": 705183878
+  },
+  "2186": {
+    "binary_onset": [
+      75,
+      69
+    ],
+    "w": "172/1000",
+    "recipe": "overlap",
+    "window": "floor(2X)-floor(X)",
+    "rounding": {
+      "logZ-lo": "6378785365817/125000000000",
+      "logZ-hi": "51030282926537/1000000000000",
+      "logC0-lo": "51778130391097/1000000000000",
+      "logC0-hi": "25889065195549/500000000000",
+      "W-up": "4926588912923/250000000000",
+      "split-up": "692823/125000"
+    },
+    "term_ticks": {
+      "soft_head": 107915968,
+      "full_prefix": 9182,
+      "raw_endpoints": 1,
+      "signed_endpoints": 1,
+      "raw_conductor": 587924693,
+      "raw_omitted_prefix": 16246,
+      "raw_hilbert_overlap": 6180963,
+      "raw_rough": 194039,
+      "raw_equal_labels": 13705,
+      "signed_inert": 81277720
+    },
+    "sum_ticks": 783532513,
+    "cap_ticks": 224202368538923,
+    "diagnostic_bare": 702254793
+  }
+}
