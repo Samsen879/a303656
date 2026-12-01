@@ -51,11 +51,20 @@ Apply the weighted Erdős–Turán inequality to the fractional parts of the two
  \left|\sum_r w(r/R)\left(N_b(r)-\frac{Y}{Bbrq}\right)\right|
  \ll \frac RH + BF\log(2H)+\frac{FXH}{qD}.
 \]
-Here \(F\) is the appropriate prime-sum scale. The fixed-modulus prime number theorem in \(3\bmod4\) gives \(\mathcal M\gg YR/(BDq\log X)\). With
+Here \(F\) is the appropriate prime-sum scale. The fixed-modulus prime number theorem in \(3\bmod4\) gives \(\mathcal M\gg YR/(BDq\log X)\). Put
 \[
- \Theta=\frac{qD}{X}\frac FR,\qquad H=\lceil\Theta^{-1/2}\rceil ,
+ A_0=\frac{qD}{X},\qquad \Theta=A_0\,\frac FR.
 \]
-the relative error is \(O(B\log X\,(X/Y)(\sqrt\Theta+\Theta\log X))\). In the sharp block \(\Theta\ll q^{1.98}/X\), giving exponent at most \(-0.0001\) for \(\Theta\). In the smooth block \(\Theta\ll q^{1.96}b^{1/6}/X\), giving exponent at most \(-0.0006933\ldots\). Both choices have \(H<q\) for sufficiently large \(X\). These powers give the relative savings in the table after absorbing the polylogarithmic factors.
+After division by \(\mathcal M\), the three terms are bounded by
+\[
+ O\!\left(B\log X\frac X Y
+ \left[\frac{A_0}{H}+B\Theta\log(2H)+\frac{\Theta H}{A_0}\right]\right).
+\]
+Choose \(H=\lceil A_0/\sqrt{\Theta}\rceil\). Since \(D\asymp q\) and \(q\ge\sqrt X\), this lies in the required interval \(2\le H<q\) for all sufficiently large \(X\) in either stated range: here \(\Theta\gg q^{1.96}/X\) and \(A_0\ll X^{0.018}\), so \(H=O(X^{0.028}+1)\). The resulting relative error is
+\[
+ O\!\left(B\log X\frac X Y\,[\sqrt{\Theta}+B\Theta\log X]\right).
+\]
+In the sharp block \(\Theta\ll q^{1.98}/X\), giving exponent at most \(-0.0001\) for \(\Theta\). In the smooth block \(\Theta\ll q^{1.96}b^{1/6}/X\), giving exponent at most \(-0.0006933\ldots\). Both choices have \(H<q\) for sufficiently large \(X\). These powers give the relative savings in the table after absorbing the polylogarithmic factors.
 
 This controls a literal prime portion of the pair expansion, with the complete CRT main terms and changing shifts. The remaining long composite coefficients and the unrestricted true Boolean pair estimate are open.
 
