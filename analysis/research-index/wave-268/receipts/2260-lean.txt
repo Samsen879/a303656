@@ -1,0 +1,17 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'LiteralU.proper_spec' depends on axioms: [propext, Quot.sound]
+'LiteralU.factor_checks' depends on axioms: [propext]
+'LiteralU.recurrence_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralU.exact_quotients' does not depend on any axioms
+'LiteralU.height' does not depend on any axioms
+'LiteralU.heads' does not depend on any axioms
+'LiteralU.wrong_denominator_remainder' does not depend on any axioms
+'LiteralGeometry.normPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralGeometry.parity_and_positive' does not depend on any axioms
+'LiteralGeometry.literal_norms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralGeometry.both_representations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralGeometry.wrong_sign_does_not_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralGeometry.signed_control' does not depend on any axioms
+/tmp/tmp.QT9DVPY2C9/WrongSign.lean:8:2: error: Tactic `decide` proved that the proposition
+PASS: Lean rejected using be-ad with c=45220 on the same literal target
+exit=0

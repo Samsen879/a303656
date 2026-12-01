@@ -1,0 +1,20 @@
+{
+  "wave": 268,
+  "heads": {
+    "2254": "b903914f5120be4b8b58143d221d12e69020d4ed",
+    "2260": "dd41e70b09bc88daff4786f93bf47e6ab58260e8",
+    "2252": "e90b5ade6779ed4b82cef3305bff5a014c059cea",
+    "2253": "a76acba63bb66337308311f43d78393f1a3de10b",
+    "2255": "ce632807a53d84c68d65f1d9d72ebcf3c8b67e4a"
+  },
+  "proof_edges": [[2254,2208,"fixed literal D=1 inputs"],[2254,2239,"incidence interface"],[2260,2254,"exact LiteralU dependency"],[2252,2253,"squarefree reduction before switch"],[2252,2221,"inherited physical phase and dual bounds"],[2252,2223,"inherited rational-centre bound"],[2255,2233,"inherited s=67 normalized invoice"]],
+  "lean": {"version": "4.28.0", "literal_exit": 0, "geometry_exit": 0, "negative_mutations_rejected": 4, "marked_valuations": 49, "inert_python": 42, "inert_lean_scope": "not part of these two pinned PRs"},
+  "native_analytic": {"physical_modulus": 695533608, "residue": 644012603, "determinant": 472392, "2252": "large nonresonant cofactors after squarefree reduction; both endpoints and orientations", "2253": "whole-box support deletion, one-rectangle stronger screen, genuinely inert resonant grouped coefficient, full positive majorant", "complete_signed_covariance": "open"},
+  "tower": {"corrected_two_tag_mass_ticks": 424274816, "limiting_17_tower_ticks": 21200274, "full_residual_target_ticks": 49076240, "s67": "open"},
+  "effective_record": {"pr": 2219, "earliest_audited_s": 68, "cap_ppm": "224.202340770387"},
+  "asymptotic_record": 2060,
+  "historical_priorities": [367,356,693,"765–774"],
+  "global_C_T": "unknown",
+  "global_zero_rate": "open",
+  "remote_writes": false
+}

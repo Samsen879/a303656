@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 268 independently checks Lean 4.28.0 literal independence and both Gaussian representations #2254/#2260 (plus Python inert panel); audits the scoped physical Boolean bounds #2252/#2253 and original endpoints/weights; reproduces exact #2255 tower input. Best whole-window start s=68 (#2219); no pointwise resolution.
+
 Wave 267 independently runs Lean 4.28.0 for #2239 and the false diagonal control, reproduces #2238 parity caps (relative only), tests the #2241 finite ancestor theorem and exact three-row conflict, and matches #2242/#2237 literal D=13 controls and fourteen exact panel digests. Earliest verified full-window effective start remains s=68 (#2219). No pointwise resolution.
 
 Wave 266 checks the scope of #2228 (diagonal test-weight obstruction only), #2229/#2234 (arbitrary-depth finite smaller inert reads), #2230 (full-address projection), #2231 (trace gluing with original C unknown), and #2232 (all five bounded D=13 panels). Independent best whole-window effective start is s=68 (#2219); historical priority chains unchanged.

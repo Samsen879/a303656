@@ -1,0 +1,49 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'SevenRows.square' depends on axioms: [propext]
+'SevenRows.square_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.rational_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.certified_rows_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.value_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.nonnegative_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.signed_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.Native.recorded_rows' depends on axioms: [propext]
+'SevenRows.Native.rows_of_residues' depends on axioms: [propext]
+'SevenRows.Native.read_below_two' depends on axioms: [propext, Quot.sound]
+'SevenRows.Native.native_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.Native.wrong_last_mark_zero' depends on axioms: [propext]
+PASS: M^2, two-sided inverse, seven exact rows, duplicate-row and valuation mutations
+U mod p^2: (2408, 186599, 666, 18868431, 52, 93605918933, 5729812041871)
+SHA256(hex(U)): 6e8d3c81ed3106733862a1b2afb3c02e37de4f5694d93ee1cf2a27bf36b78ee3
+wrong final row: 0000000
+/tmp/tmp.aQrAFAQ3ZW/BadNative.lean:24:67: error: Tactic `decide` proved that the proposition
+PASS: Lean rejected the near-number mark with its actual U residue
+'SevenRows.Native.recorded_rows' depends on axioms: [propext]
+'SevenRows.Native.rows_of_residues' depends on axioms: [propext]
+'SevenRows.Native.read_below_two' depends on axioms: [propext, Quot.sound]
+'SevenRows.Native.native_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.Native.wrong_last_mark_zero' depends on axioms: [propext]
+'PrimeValuation.prime_of_trial' depends on axioms: [propext, Quot.sound]
+'PrimeValuation.dvd_iff_le' depends on axioms: [propext, Quot.sound]
+'PrimeValuation.mul' depends on axioms: [propext, Quot.sound]
+'SevenRows.Native.marks_prime' depends on axioms: [propext, Quot.sound]
+'SevenRows.Native.native_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeValuation.composite_failure' depends on axioms: [propext, Quot.sound]
+/tmp/tmp.WJdY9kWDvl/ShortTrial.lean:14:9: error: Tactic `decide` proved that the proposition
+PASS: Lean rejected shortening the final trial bound from 2302 to 2301
+'SevenRows.Native.marks_prime' depends on axioms: [propext, Quot.sound]
+'SevenRows.Native.native_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeValuation.composite_failure' depends on axioms: [propext, Quot.sound]
+'LiteralU.proper_spec' depends on axioms: [propext, Quot.sound]
+'LiteralU.factor_checks' depends on axioms: [propext]
+'LiteralU.recurrence_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralU.exact_quotients' does not depend on any axioms
+'LiteralU.height' does not depend on any axioms
+'LiteralU.heads' does not depend on any axioms
+'LiteralU.wrong_denominator_remainder' does not depend on any axioms
+'SevenRows.Native.literal_residues' does not depend on any axioms
+'SevenRows.Native.literal_positivity' depends on axioms: [propext]
+'SevenRows.Native.literal_remainder_at_target' depends on axioms: [propext, Quot.sound]
+'SevenRows.Native.literal_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+/tmp/tmp.TAyAZGjSJm/MissingDivisor.lean:66:61: error: Tactic `decide` proved that the proposition
+PASS: Lean rejected the omission of 46512 = 139536/3
+exit=0
