@@ -1,5 +1,7 @@
 # 发布时增补
 
+Independent #2410 hybrid: safe s63/s64 224.202375284334 / 224.202090733512; tight literal physical posterior s63 224.202319051060 and s64 224.202051958329. Native full moduli, mark and physical floor confirmed, no pointwise conclusion.
+
 H91 independent exact 1438 original labels. Uniform new exact orders 56/38, not whole-period count (only 9/13 after all divisor comparison exclusions). Normalized full B unit pair, fixed origin lcm adverse and d12 native mod5 verified; full B remains open.
 
 Complete direct s57–77 full-modulus family independently verified by Wave292. Earliest s57 strict 224.250412942824 ppm; tighter separate caps unchanged at their illustrated onsets, exact floor denominator and marked transport retained.

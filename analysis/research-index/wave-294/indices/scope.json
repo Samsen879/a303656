@@ -1,0 +1,68 @@
+{
+  "wave": 294,
+  "maintainer_index": 787,
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "clock_source": {
+    "pr": 2384,
+    "head": "75c52451f57643be7a2be85b3c7004308b422262"
+  },
+  "denominator": "floor(2X)-floor(X)",
+  "tail_at_1e24": {
+    "coarse": [
+      915887981,
+      505039187
+    ],
+    "fine": [
+      912159437,
+      502939901
+    ],
+    "independent": [
+      911844057,
+      502760534
+    ]
+  },
+  "caps": [
+    {
+      "s": 63,
+      "moment": "2/3",
+      "payment": 790277924,
+      "strict_ppm": "224.202375284334"
+    },
+    {
+      "s": 64,
+      "moment": "2/3",
+      "payment": 505727102,
+      "strict_ppm": "224.202090733512"
+    },
+    {
+      "s": 63,
+      "moment": ".277",
+      "payment": 734044650,
+      "strict_ppm": "224.202319051060"
+    },
+    {
+      "s": 64,
+      "moment": ".277",
+      "payment": 466951919,
+      "strict_ppm": "224.202051958329"
+    }
+  ],
+  "physical_moment_at_1e12": 276048209661,
+  "applies_to_fixed_moduli": true,
+  "protected_priority_prs": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "earliest_onset_distinct": {
+    "wave": 292,
+    "s": 57,
+    "strict_ppm": "224.250412942824"
+  },
+  "zero_rate": "UNKNOWN",
+  "pointwise": "UNKNOWN",
+  "C_T": "UNKNOWN",
+  "H91_tenth": "UNKNOWN",
+  "remote_writes": false
+}

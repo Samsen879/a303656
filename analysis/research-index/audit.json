@@ -10815,6 +10815,33 @@
           "actual comparison-origin lcm adverse"
         ]
       ]
+    },
+    {
+      "wave": 294,
+      "manifest": "wave-294/manifest.json",
+      "source_map": "wave-294/source-map.json",
+      "verified": [
+        2396,
+        2401,
+        2410
+      ],
+      "release_side_followups": [
+        [
+          "2401",
+          "2410",
+          "Q1 literal posterior and prime kernel"
+        ],
+        [
+          "2396",
+          "2410",
+          "original s63 floor and signed phased cut"
+        ],
+        [
+          "2410",
+          "294",
+          "independent complete hybrid tail and posterior replay"
+        ]
+      ]
     }
   ]
 }
