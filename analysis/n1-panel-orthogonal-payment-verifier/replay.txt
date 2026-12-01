@@ -1,0 +1,32 @@
+analytic lemmas are inputs; this runs the exact arithmetic replay
+one-prime and two-prime lower ticks: (489752302005, 15571632726737, 15523766871201)
+tilted one-million upper ticks: 927727727689
+2177: 781527900 ticks, cap 224202366534310, PASS, bare 684796847
+2181-before: 784744738 ticks, cap 224202369751148, FAIL, bare 707920144
+2181: 784379618 ticks, cap 224202369386028, PASS, bare 707581994
+2186-s75: 862623018 ticks, cap 224202447629428, FAIL, bare 775076160
+2186-before: 786716743 ticks, cap 224202371723153, FAIL, bare 705183878
+2186: 783532513 ticks, cap 224202368538923, PASS, bare 702254793
+2193-s75: 829877690 ticks, cap 224202414884100, FAIL, bare 775076160
+2193-before: 785387582 ticks, cap 224202370393992, FAIL, bare 733050833
+2193: 781957879 ticks, cap 224202366964289, PASS, bare 729812074
+historical #2177 refund intervals and #2186 s75 bare control match
+rejected inward log Z: inward log Z rounding
+rejected inward split sqrt: inward split root
+rejected lost overlap: missing or changed ledger term
+rejected lost signed endpoint: missing or changed ledger term
+rejected lost signed ledger: missing or changed ledger term
+rejected raw full prefix replaced: missing or changed ledger term
+rejected right endpoint log: inward log C0 rounding
+rejected wrong integer endpoints: wrong window endpoints
+rejected lost reserve: payment, reserve or bare ticks
+2193-s75: signed 54801531 ticks, exact endpoint multiplier 128
+2193: signed 52145805 ticks, exact endpoint multiplier 128
+rejected projection remainder-norm-up mutation: capped norm fractions exceed 1 or outside domain
+rejected projection panel-norm-up mutation: capped norm fractions exceed 1 or outside domain
+rejected projection panel-norm-up mutation: inward norm cap
+rejected projection signed-coarse-up mutation: inward signed coarse root
+rejected projection signed-remainder-up mutation: inward signed remainder root
+rejected projection tilt-up mutation: inward tilt root
+rejected projection signed-endpoint-factor mutation: unclipped endpoint factor
+multiband exact controls pass
