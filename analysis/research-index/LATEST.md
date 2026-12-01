@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 272:** Reconstructed the exact 174,773 retained-power envelope and 23,183,227 disjoint payment total, verified the genuine H91 dyadic order cap and the O4 fixed-large-F coefficient. The original #2291 allowance 130,689,130 is a remaining target, not a paid result; #2299 subsequently reduces it subject to next-wave audit. Earliest independently verified s=68 (#2219). [Replay](wave-272/README.md)
+
 **Wave 271:** Independently verified the true determinant-24 Boolean windows for fixed θ>2/3 in both original slices, the literal Lean D13 five-row anchor, and the H91 fixed-origin order ≥1003 without a prime-size cutoff. Critical H/log X, six/seven D13 rows, and the literal tenth H91 witness remain open. Earliest effective onset is still s=68 (#2219). [Replay](wave-271/README.md)
 
 Wave 270 verifies #2275 both literal signed quaternion anchors, ideal intersection, decoder and 13 exact replay stages, confirms fresh Lean 4.28.0 for #2271, distinguishes nonphysical #2264 and rational #2269, and reruns #2268/#2270 scoped controls. Literal C is UNKNOWN, earliest verified whole-window s=68.
