@@ -1,5 +1,11 @@
 # A303656 最新研究索引
 
+## Wave 239 | selected reference 117, Euler L² limit, exact original phase elimination
+
+[Wave 239](wave-239/README.md) verifies #2091's actual 117/118 gates and full selected-prime modulus payments; #2092's shared-order leading-profile L² tail; and #2093's original-exponent two-phase reduction and all ten literal six-row witnesses (800-pair catalogue has no seventh). No global zero rate or H91 tenth.
+
+Next root-verified outputs: [#2094](https://github.com/Samsen879/a303656/pull/2094) (effective actual full cap **224.202202345969 ppm** from X≥2^(2^108), global pD_p mark packing), [#2096](https://github.com/Samsen879/a303656/pull/2096) (uniform one-point transfer and private p-adic digits under explicit nonflatness; true pair excess/lower tail open), and [#2095](https://github.com/Samsen879/a303656/pull/2095) (literal C tangent conductor and congruence countercontrols, not a factor or C/T decision). Wave 240 independently reviews those scopes. #2060 remains the separate asymptotic record.
+
 ## Wave 238 | literal finite-place classification and genuine residual covariance
 
 [Wave 238](wave-238/README.md) independently verifies #2089: only inert factors of literal C can obstruct the finite local difference, with exact even valuation and tangent character criterion; global T would imply the scalar C norm. It also independently verifies #2087's full-fiber covariance floor and #2090's exact omitted-prime residual and overlapping 43²/947 interaction. No global C/T or zero-rate claim.

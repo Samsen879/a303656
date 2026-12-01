@@ -9564,6 +9564,43 @@
           "rebuilds the ten original actual six-row witnesses"
         ]
       ]
+    },
+    {
+      "wave": 239,
+      "manifest": "wave-239/manifest.json",
+      "source_map": "wave-239/source-map.json",
+      "verified": [
+        2091,
+        2092,
+        2093
+      ],
+      "release_side_followups": [
+        [
+          2085,
+          2091,
+          "complete two-base packed tail inputs and selected larger primes"
+        ],
+        [
+          2091,
+          2094,
+          "single weighted selection across the whole marked tail"
+        ],
+        [
+          2090,
+          2092,
+          "retained physical covariance projection requires growing Euler input"
+        ],
+        [
+          2092,
+          2096,
+          "actual uniform one-point transfer to growing polylogarithmic moduli"
+        ],
+        [
+          2058,
+          2093,
+          "byte-identical literal ten six-row receipts"
+        ]
+      ]
     }
   ]
 }
