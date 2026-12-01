@@ -9323,6 +9323,32 @@
           "joint per-seed head intercept in finite envelope"
         ]
       ]
+    },
+    {
+      "wave": 231,
+      "manifest": "wave-231/manifest.json",
+      "source_map": "wave-231/source-map.json",
+      "verified": [
+        2063,
+        2064
+      ],
+      "release_side_followups": [
+        [
+          2063,
+          2065,
+          "actual unweighted pair lower bound supplies second-moment input"
+        ],
+        [
+          2065,
+          2067,
+          "the literal zero cell is compatible with all fixed moment orders"
+        ],
+        [
+          2064,
+          2066,
+          "replaces the mixed-tail estimate to improve effective onset"
+        ]
+      ]
     }
   ]
 }

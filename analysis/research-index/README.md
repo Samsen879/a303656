@@ -1,5 +1,11 @@
 # A303656 Codex 审计索引
 
+## Wave 231 | moving true Boolean pairs, finite onset 170, complete local H₋ law
+
+[Wave 231](wave-231/README.md) independently audits #2063 (literal moving-label Boolean lower bound in both stated progressions) and #2064 (genuine-window cap 224.202354464165 ppm for X≥2^(2^170)). It also verifies the full H₋ mod-16 family: four patterns, four masks, exactly 33,554,432 admissible mod-16 classes within the unique mod-4 row. The original H₋ curve, H₊ and literal C/T stay distinct.
+
+Root separately established [#2066](https://github.com/Samsen879/a303656/pull/2066) at the earlier effective onset 169 **after changing the tail majorant**, with cap **224.202337766905 ppm**. This is consistent with #2064's obstruction inside its old budget only. [#2065](https://github.com/Samsen879/a303656/pull/2065) gives all fixed-order moments in a compatible fixed cell; [#2067](https://github.com/Samsen879/a303656/pull/2067) gives a genuine zero floor in one narrow live subband with conditional address repair, not zero-rate decay. [#2068](https://github.com/Samsen879/a303656/pull/2068) gives sharp Q7 depth-six and a trace norm necessity, not global trace membership. These four are next for independent audit. #2060 remains the accepted asymptotic cap.
+
 ## Wave 230 | exact degree 16 on the inherited H₋ curve
 
 [Independent negative-twist replay](wave-230/README.md) excludes all monic squarefree off-branch Q₂ supports through degree 15, including initially nonintegral supports. The pinned #1699 witness attains degree 16 and its reduction is the unique necessary mod-4 row. Membership is constant on each mod-16 class; the separate claimed list of passing classes is still being independently audited. This is the inherited H₋ model, not H₊ and not a solution of the literal C/T.
