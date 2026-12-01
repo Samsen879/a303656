@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 246: independently verified corrected literal conjugate branch pairing and dyadic norm (#2118), unweighted signed inverse rectangles and adaptive obstruction (#2116), and exact native graph disconnection modulo reciprocity (#2117). Global C/T and true pair constant remain open.
+
 Wave 245: independently verified signed divisor projection and the specific s=98 ledger failure (#2113), scoped affine-plane sector counts (#2114), and exact double-split phase transport and controls (#2112). Later conjugate paired reduction at 17 is separate under #2118.
 
 Wave 244: independently verified #2109 earlier s=99 true-window ceiling 224.202330850277 ppm, #2108 same-integer large-inert overlap and cutoff bounds, and #2111 pi-over-two lower limit for the restricted density certificate class. #2094 retains its tighter cap at s=108 and #2060 remains the asymptotic record.

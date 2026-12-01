@@ -1,0 +1,81 @@
+{
+  "sources": [
+    {
+      "pr": 2116,
+      "head": "46df9df9b6a9f6de8ab27e1866f58702a8fe56af",
+      "local": "sources/2116/README.md",
+      "path": "analysis/signed-inner-block/README.md",
+      "git_blob": "60ef6f99ea54f4bc300f338bc2d25baf2b38dc1c"
+    },
+    {
+      "pr": 2116,
+      "head": "46df9df9b6a9f6de8ab27e1866f58702a8fe56af",
+      "local": "sources/2116/verify.py",
+      "path": "analysis/signed-inner-block/verify.py",
+      "git_blob": "fed3a526341a8f2f5c43405c5e7f540e4a2e9e53"
+    },
+    {
+      "pr": 2117,
+      "head": "b010a18152dde1a42a6ba851ad88b8e1813fd81e",
+      "local": "sources/2117/README.md",
+      "path": "analysis/native-d1-additive-phase-component/README.md",
+      "git_blob": "010f932cb40844a34dda0529695761ecddd4df84"
+    },
+    {
+      "pr": 2117,
+      "head": "b010a18152dde1a42a6ba851ad88b8e1813fd81e",
+      "local": "sources/2117/verify.py",
+      "path": "analysis/native-d1-additive-phase-component/verify.py",
+      "git_blob": "5c13f58e423198628b85875b75fc57b92b9950be"
+    },
+    {
+      "pr": 2117,
+      "head": "b010a18152dde1a42a6ba851ad88b8e1813fd81e",
+      "local": "sources/2117/wave242_opp.py",
+      "path": "analysis/native-d1-additive-phase-component/wave242_opp.py",
+      "git_blob": "4482a531cd17c8e7e27c9d62c7a84c11c853f197"
+    },
+    {
+      "pr": 2117,
+      "head": "b010a18152dde1a42a6ba851ad88b8e1813fd81e",
+      "local": "sources/2117/wave236_c3/five.py",
+      "path": "analysis/native-d1-additive-phase-component/wave236_c3/five.py",
+      "git_blob": "779a9d6ecee3516cab324a32c298b0bc4aac82e1"
+    },
+    {
+      "pr": 2117,
+      "head": "b010a18152dde1a42a6ba851ad88b8e1813fd81e",
+      "local": "sources/2117/wave236_c3/six.py",
+      "path": "analysis/native-d1-additive-phase-component/wave236_c3/six.py",
+      "git_blob": "292605c638829aeadadd84ed31dae4485714cb39"
+    },
+    {
+      "pr": 2118,
+      "head": "4c6897f7f37f26b0f5e89f72f3d2bbf512f9a9d6",
+      "local": "sources/2118/README.md",
+      "path": "analysis/literal-sextic-conjugate-pair-branch-and-resultant/README.md",
+      "git_blob": "8cb2d5c394282686fbe4651c947cc59f84756ffc"
+    },
+    {
+      "pr": 2118,
+      "head": "4c6897f7f37f26b0f5e89f72f3d2bbf512f9a9d6",
+      "local": "sources/2118/wave246_paired_resultant.py",
+      "path": "analysis/literal-sextic-conjugate-pair-branch-and-resultant/wave246_paired_resultant.py",
+      "git_blob": "19b8bfc3b9aea158c62b07d7a322e5da0b733ea1"
+    },
+    {
+      "pr": 2118,
+      "head": "4c6897f7f37f26b0f5e89f72f3d2bbf512f9a9d6",
+      "local": "sources/2118/wave243_affine_check.py",
+      "path": "analysis/literal-sextic-conjugate-pair-branch-and-resultant/wave243_affine_check.py",
+      "git_blob": "eece309fac2109d793748f4755af117350c0604b"
+    },
+    {
+      "pr": 2118,
+      "head": "4c6897f7f37f26b0f5e89f72f3d2bbf512f9a9d6",
+      "local": "sources/2118/wave245_affine_plane.py",
+      "path": "analysis/literal-sextic-conjugate-pair-branch-and-resultant/wave245_affine_plane.py",
+      "git_blob": "2c9a89752aaa40d807de56b59b70d1941b120c0b"
+    }
+  ]
+}
