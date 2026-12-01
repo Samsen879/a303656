@@ -1,0 +1,21 @@
+{
+  "id": "pr-1817-pari",
+  "argv": [
+    "gp",
+    "-fq",
+    "-s",
+    "128M",
+    "sources/1817/verify-neighbor.gp"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.650282,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1817-pari.stdout",
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+  },
+  "stderr": {
+    "path": "receipts/pr-1817-pari.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
