@@ -1,0 +1,20 @@
+{
+  "id": "tail",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "archive/agent_tail/verify_energy_tail.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.120179,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/tail.stdout",
+    "sha256": "9419edbd55b43bc4636a42cc14728d2666b5e9fd259ad62f6a2658017e9afb18"
+  },
+  "stderr": {
+    "path": "receipts/tail.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

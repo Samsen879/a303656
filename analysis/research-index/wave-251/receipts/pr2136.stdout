@@ -1,0 +1,6 @@
+PASS cover: frozen residues, parity, true controls, open coefficient boundary
+PASS all Pell indices for R= 2 *x^2; common period 104
+PASS all Pell indices for R= 52 *x^2; common period 26
+PASS exact orbit decision: integer, local-only, sign-condition and Pell controls
+PASS P-block entry: N mod37=22, D mod37^3=20*37^2, v11(Z*)=-10
+NO tenth H91 witness. Universal exclusions require the accompanying proofs.

@@ -1,0 +1,5 @@
+s=76; Z=21*2^70; w=149/1000; t=47680/50143869
+component ceilings at probability scale 10^-18: {'head': 113197766, 'tail': 534574487, 'finite_rectangle': 45016175, 'full_prefix_square': 7318, 'signed_mixed': 80890520, 'endpoints': 1}
+payment_ticks = 773686264
+cap = 224.202358692674 ppm
+PASS: every real X>=2^(2^76); genuine full integer window.

@@ -1,0 +1,20 @@
+{
+  "id": "coupon",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "archive/agent_endpoint/short_coupon_moment_gate.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.972974,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/coupon.stdout",
+    "sha256": "367ad09736d99a48888d7eb23616af4b9b94bc19c679b1b30bb86a33b4c48f61"
+  },
+  "stderr": {
+    "path": "receipts/coupon.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

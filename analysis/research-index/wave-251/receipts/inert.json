@@ -1,0 +1,20 @@
+{
+  "id": "inert",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "archive/agent_tail/verify_inert_projection.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.207868,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/inert.stdout",
+    "sha256": "e49630952e89c5458b3b8be00846d5f0a8bb3778e0b5946bf6055532f791a671"
+  },
+  "stderr": {
+    "path": "receipts/inert.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

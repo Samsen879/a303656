@@ -1,0 +1,6 @@
+LCM 3 all h>= 32 A= 7/20 finite worst h= 32
+LCM 5 all h>= 20 A= 53/100 finite worst h= 23
+fine coefficients < 12 37 3
+coarse coefficients < 28 123 3
+PASS: B_E(z)=12*z^(-3/4)+168*z^(-7/8)+(6019+10*log(z)+37/log(z))/z
+Quantifiers: every integer z>=3^31; finite-prefix bridge additionally C>=140.

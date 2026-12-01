@@ -1,0 +1,15 @@
+r = 2 original M = 1.143155165715089 coupon M = 1.12755560051507
+physical H = 0.30537942760241366
+original K < 0.34909607016681615 coupon K < 0.3443322838751879
+PASS: all calculations exact with upward rounding
+dense exact moment verified 2 2
+r = 3 original M = 1.318353724901529 coupon M = 1.2731170620495689
+physical H = 0.24141919558577604
+original K < 0.31827589576323856 coupon K < 0.30735489700653346
+PASS: all calculations exact with upward rounding
+dense exact moment verified 3 2
+r = 10 original M = 1353.7974241970815 coupon M = 150.49004513302452
+physical H = 0.03162666604103927
+original K < 42.816099022300264 coupon K < 4.759498399923093
+PASS: all calculations exact with upward rounding
+dense exact moment verified 10 10
