@@ -1,6 +1,6 @@
-# A303656 web round four O4
+# A303656 Web round four O4
 
-Proof candidate: physical determinant 24, both original mod-216 phases, uniform every-window H/log X for fixed theta>2/3. Root verifies source archive and finite controls; independent analytical check prioritized. Critical H=constant·X^(2/3) retains only weaker density.
+The independently reviewed proof gives an unconditional Boolean lower bound of order H/log X in every eligible real window for each fixed θ>2/3, with actual determinant 24 and the two original mod-216 phases. [Independent analytical audit](INDEPENDENT_AUDIT.md). No H/log X result is claimed at a fixed multiple of X^(2/3).
 
 Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d. Complete original reproduction archive is separately appended with exact byte and hash verification. Evidence caps and unsolved goals are in the proof. The platform wall-clock reading should not be interpreted as independently verified active research time.
 
