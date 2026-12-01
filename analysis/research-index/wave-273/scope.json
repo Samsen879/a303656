@@ -1,0 +1,42 @@
+{
+  "wave": 273,
+  "primary": [2300, 2299, 2303],
+  "proof_edges": [
+    [2300, 2282, "original O6 oriented two-output descent, section 4"],
+    [2300, 2254, "seven Std-only literal native modules"],
+    [2300, 2260, "literal Gaussian geometry"],
+    [2300, 2265, "literal certificate bundle"],
+    [2300, 2271, "D13 coordinate and trace lemmas"],
+    [2300, 2286, "existing five-row anchor and exact products"],
+    [2299, 2291, "previously unpaid 130689130-tick centered primitive branch only"],
+    [2299, 2233, "frozen thresholds, selected primes, phases and tick scale"],
+    [2299, 2284, "cumulative order packing"],
+    [2299, 2138, "complete cofactor envelopes"],
+    [2303, 2276, "physical phases, determinant and fixed-large-F first moment"],
+    [2303, 2295, "open split-prime entropy target"]
+  ],
+  "2300": {
+    "lean_version": "4.28.0", "lean_release_commit": "7e01a1bf5c70fc6167d49c345d3bf80596e9a79b",
+    "dependency_heads": [2254, 2260, 2265, 2271, 2286], "dependency_sources": 11,
+    "published_sha_checks": 15, "deliberately_false_mutations_rejected": 2,
+    "anchor_swap_output_coordinate_denominators": [13, 13, 13, 13],
+    "descent_scope": "any positive rational a with the exact guarded products and oriented Gaussian outputs",
+    "bounded_search_or_sixth_row": false
+  },
+  "2299": {
+    "previously_unpaid_ticks": 130689130, "prime_diagonal_ceiling": 40895,
+    "unit_large_image_ceiling": 4805939, "combined_charge": 4846834,
+    "sufficient_unproved_primitive_remainder": 125842296,
+    "signed_primitive_fixture": "6655/37241568", "s67_proved": false
+  },
+  "2303": {
+    "determinant": 24, "physical_remainder_phases": [73, 181],
+    "first_power_center_per_side": "1/(p+1)", "second_power_center_per_side": "1/(p(p+1))",
+    "far_switch": "P>=X^(2/3), normalized under S >> H/log(v)",
+    "lower_first_moment_source": "O4 for F>=F0 and v=F^(3/232)",
+    "centered_small_insertion_bound": "open", "critical_H_over_log_X": false
+  },
+  "effective_record": {"pr": 2219, "earliest_audited_s": 68, "cap_ppm": "224.202340770387"},
+  "asymptotic_record": 2060, "historical_priorities": [367, 356, 693, "765–774"],
+  "global_C_T": "unknown", "global_zero_rate": "open", "remote_writes": false
+}
