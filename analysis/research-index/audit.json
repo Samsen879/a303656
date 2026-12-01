@@ -6360,6 +6360,33 @@
           "kind": "integer center reconstruction"
         }
       ]
+    },
+    {
+      "wave": 153,
+      "manifest": "wave-153/manifest.json",
+      "source_map": "wave-153/source-map.json",
+      "verified": [
+        1725,
+        1726,
+        1728
+      ],
+      "release_side_followups": [
+        {
+          "from": 1725,
+          "to": 1721,
+          "kind": "integral displacement equation"
+        },
+        {
+          "from": 1726,
+          "to": 1723,
+          "kind": "single-block conditional positivity"
+        },
+        {
+          "from": 1728,
+          "to": 1725,
+          "kind": "eighteen integer charts"
+        }
+      ]
     }
   ]
 }

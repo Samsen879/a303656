@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 153 independently replayed.** #1725 verifies exact 18-branch equivalence and Gaussian extraction from a square discriminant; #1726 verifies 8885/9016 conditional mixed local budget; #1728 verifies all 18 indistinguishable by finite local existence, with a true one-chart prime control. Six fixed pins and four full receipts replayed; literal C/T and integer zero rates are open.
+
 **Wave 152 independently replayed.** #1724 excludes four same-center slope families (not off-center squares); #1723 verifies conditional unbounded-row local positivity for two asymmetric-order shapes; #1722 independently enumerates 30 signatures and verifies both literal extraneous-prime vetoes. Eight pins and four full receipts replayed; no new actual integer global claim.
 
 **Wave 151 independently replayed.** #1719 bounded total orthogonal denominator rules out descent below 2370 through exact 201-bit endpoint; #1720 verifies special-seed frontier and conditional forest controls, with 947 explicitly artificial; #1721 verifies every actual integral descent has |au+bv|>2^275, while the 397-bit rational rotation is not integral. Six fixed pins and four full receipts replayed. Literal C/T and global integer rates remain open.
