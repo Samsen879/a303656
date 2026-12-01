@@ -1,0 +1,14 @@
+REJECT OK period
+REJECT OK omitted lift
+REJECT OK duplicate lift
+REJECT OK omitted allocation
+REJECT OK unproved symmetry
+REJECT OK symmetry applied to wrong domain
+REJECT OK nonunit signed denominator
+REJECT OK false count
+REJECT OK truncated cover
+REJECT OK bad persistent square
+REJECT OK missing prime proof
+REJECT OK missing named case
+ORACLE OK #2161 seed, period 12 and full Cartesian lift to 120
+ORACLE OK scaling on 64 signed allocations at 4 moduli

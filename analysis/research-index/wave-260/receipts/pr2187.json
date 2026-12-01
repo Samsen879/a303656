@@ -1,0 +1,20 @@
+{
+  "id": "pr2187",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2187/verify_h91.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.063576,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2187.stdout",
+    "sha256": "0bdcf88084e32599f8ae2df62844dc2e961a53af820d91faed6907aa76c93791"
+  },
+  "stderr": {
+    "path": "receipts/pr2187.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

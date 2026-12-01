@@ -1,5 +1,7 @@
 # 发布时增补
 
+**Wave 260:** independent signed-CRT endpoint proof audit #2198 (the second Bettin–Chandee term is U^(7/8)V; published share 76.910454%, preprint-dependent 77.098040%); replay of #2185 and #2192 exact certificates and #2172 corrected CRT roots; scoped #2197 H91 all-frozen-preimages veto.
+
 Independently verified the two earlier real-window gates and literal exact-inert-support switch; pure s75 and Boolean pair remain open.
 
 Verified #2177's earlier actual-window start, #2173's conditioned projection and #2176's signed size. See wave-258-provision.md for one exact provisioned source.
