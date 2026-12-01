@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Wave 282 verifies the original signed endpoint cutoff #2353 with atoms and exact phase gates, and independently validates the full-divisor turning chamber at depth X^(7/10). The signed complementary region remains open.
+
 Wave 281 checks #2341/#2346 and independently verifies the exact signed bounded conductor/frequency estimate on fixed smooth bulk, including shared-prime rows; high frequencies, off-bulk and every-window Boolean bound remain open.
 
 Wave 280 independently verifies #2345 both signed frozen H91 families with strengthened parameter range, all old protection gates intact and no tenth witness. D13 finite height and native endpoint boxes pass source and arithmetic review; independent Lean kernel remains pending.

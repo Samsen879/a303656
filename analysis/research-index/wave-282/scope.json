@@ -1,0 +1,75 @@
+{
+  "wave": 282,
+  "local_for": 787,
+  "priority_prs": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "source_2353": {
+    "head": "a1b996637cd56b0de19fe82d7cece9bebefa1d55",
+    "verified": [
+      "absolute exact signed Brun majorizer",
+      "uniform Nair–Tenenbaum Corollary 3",
+      "physical endpoint replacement with exact closed atoms",
+      "finite endpoint Fourier support and zero-mode preservation",
+      "shared shifts and exact odd/even phase gates"
+    ],
+    "error": "O(B/log v)",
+    "endpoints": "X/3<=Z<=X, H=C X^(2/3), X^eta<=B<=H, 0<eta<2/3"
+  },
+  "turning": {
+    "status": "verified with explicit incomplete interval mask accounted for",
+    "input": "parent inline proof",
+    "phases": [
+      73,
+      181
+    ],
+    "smoothing": "B=H/loglog X",
+    "depth": "0<=R_Y<=X^theta, 2/3<=theta<3/4",
+    "bound": "O_epsilon(X^(2theta/3+1/6+epsilon))",
+    "theta_7_10_bound": "O_epsilon(X^(19/30+epsilon))",
+    "all_true_signed_divisors": true,
+    "shared_rows": true,
+    "gcd": true,
+    "controls": [
+      [
+        73,
+        95545,
+        8
+      ],
+      [
+        181,
+        101701,
+        12
+      ]
+    ]
+  },
+  "inherited": {
+    "preceding_wave": 281,
+    "earliest": {
+      "pr": 2342,
+      "onset_s": 66,
+      "strict_ppm": "224.202340129559"
+    },
+    "s67": {
+      "pr": 2342,
+      "strict_ppm": "224.202282876501"
+    },
+    "s69": {
+      "pr": 2219,
+      "strict_ppm": "224.202035273588"
+    },
+    "asymptotic_pr": 2060
+  },
+  "open": [
+    "complementary signed endpoint remainder",
+    "critical every-window Boolean bound",
+    "literal rank-7 C/T",
+    "H91 tenth",
+    "global zero rate"
+  ],
+  "remote_writes": false
+}
