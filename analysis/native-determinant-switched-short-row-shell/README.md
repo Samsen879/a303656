@@ -1,6 +1,6 @@
 # The determinant-24 switched short-row shell count
 
-Frozen base `21ca85cc4eb2058ea165ceedabeb60425532a54d`. Run `node replay.cjs` for the root's exact independent integer enumeration from opposite row directions. The proof separately certifies a smooth band's turning region, not its whole bulk or the entire Boolean theorem.
+Frozen base `21ca85cc4eb2058ea165ceedabeb60425532a54d`. Run `node replay.js` for the root's exact independent integer enumeration from opposite row directions. The proof separately certifies a smooth band's turning region, not its whole bulk or the entire Boolean theorem.
 
 **短底行壳计数和临界区的平滑频带界均通过复验。** 在原 $X/32<q\le X/16$ 内，取临界区 $0<Z+H-M(g,q)\le X^{37/50}$，其中 $M(g,q)$ 是该原行的转折高度。对固定的光滑偶乘子 $\chi(\xi/K)$，其中 $\chi$ 紧支撑于远离零的频带，$K=X^{7/50}$、$v=X^{1/2000}$，两原相位各自的临界区贡献逐起点为
 $
