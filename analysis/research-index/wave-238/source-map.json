@@ -1,0 +1,53 @@
+{
+  "sources": [
+    {
+      "pr": 2089,
+      "head": "2a68995a31e062622fe44d76dafceeae630fc447",
+      "path": "analysis/rank7-exact-finite-place-c-inert-test-and-scalar-implication/README.md",
+      "local": "sources/2089/README.md",
+      "git_blob": "1c4c183f52852b029577baa916642b5cb07d7fc0"
+    },
+    {
+      "pr": 2089,
+      "head": "2a68995a31e062622fe44d76dafceeae630fc447",
+      "path": "analysis/rank7-exact-finite-place-c-inert-test-and-scalar-implication/replay.txt",
+      "local": "sources/2089/replay.txt",
+      "git_blob": "6a00bce32493f1016fca8e241b6ac50d13380260"
+    },
+    {
+      "pr": 2089,
+      "head": "2a68995a31e062622fe44d76dafceeae630fc447",
+      "path": "analysis/rank7-exact-finite-place-c-inert-test-and-scalar-implication/verify.py",
+      "local": "sources/2089/verify.py",
+      "git_blob": "834dc5c7fb8fde9f4a209f8e4fbacdd2d0960c3d"
+    },
+    {
+      "pr": 2087,
+      "head": "3559721b48d45cc15be4dd66556ded05fb052cd0",
+      "path": "analysis/native-full-boolean-covariance-floor-exact-conditional-projection/README.md",
+      "local": "sources/2087/README.md",
+      "git_blob": "204049753d4885c590287016e891673f13419ff3"
+    },
+    {
+      "pr": 2087,
+      "head": "3559721b48d45cc15be4dd66556ded05fb052cd0",
+      "path": "analysis/native-full-boolean-covariance-floor-exact-conditional-projection/verify.py",
+      "local": "sources/2087/verify.py",
+      "git_blob": "b49751c5c87c04cebcc98ce5c32273301f9a7f22"
+    },
+    {
+      "pr": 2090,
+      "head": "b5054db8ea454d2c57e87cef79210e8ad85d330d",
+      "path": "analysis/native-covariance-every-fixed-projection-omits-real-term/README.md",
+      "local": "sources/2090/README.md",
+      "git_blob": "ea35f6d0a45c2774d87fe141cdad2a4aad49cb3a"
+    },
+    {
+      "pr": 2090,
+      "head": "b5054db8ea454d2c57e87cef79210e8ad85d330d",
+      "path": "analysis/native-covariance-every-fixed-projection-omits-real-term/verify.py",
+      "local": "sources/2090/verify.py",
+      "git_blob": "67e9abe4d664b8f8c72284c38efc3d66940d3074"
+    }
+  ]
+}

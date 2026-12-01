@@ -1,5 +1,11 @@
 # 发布时增补
 
+## Wave 238 | literal finite-place classification and genuine residual covariance
+
+[Wave 238](wave-238/README.md) independently verifies #2089: only inert factors of literal C can obstruct the finite local difference, with exact even valuation and tangent character criterion; global T would imply the scalar C norm. It also independently verifies #2087's full-fiber covariance floor and #2090's exact omitted-prime residual and overlapping 43²/947 interaction. No global C/T or zero-rate claim.
+
+Root verified [#2091](https://github.com/Samsen879/a303656/pull/2091) (true whole-window onset 117, cap 224.202311948323 ppm, pending independent Wave 239), [#2092](https://github.com/Samsen879/a303656/pull/2092) (shared exact Euler conditional-mean martingale L² tail, actual growing pair transfer open), and [#2093](https://github.com/Samsen879/a303656/pull/2093) (literal D=1 exact two-axis phase elimination; no seventh). The separate #2060 asymptotic record stays unchanged.
+
 ## Wave 237 | refined mixed tail 123/125 and actual local preimages
 
 [Wave 237](wave-237/README.md) independently verifies #2085's 123/125 true whole-window gates, all packed mixed cofactors and the new prime-power reference factor. It also verifies actual local H₋ rank-7 trace/difference tests at 7 (#2083) and local difference preimages at 2 and 3 (#2086). #2060 stays the asymptotic record.

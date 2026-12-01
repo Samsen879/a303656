@@ -9532,6 +9532,38 @@
           "positive conditional covariance after any fixed projection"
         ]
       ]
+    },
+    {
+      "wave": 238,
+      "manifest": "wave-238/manifest.json",
+      "source_map": "wave-238/source-map.json",
+      "verified": [
+        2087,
+        2089,
+        2090
+      ],
+      "release_side_followups": [
+        [
+          2079,
+          2089,
+          "node specialization criterion reused at literal C primes"
+        ],
+        [
+          2087,
+          2090,
+          "exact fixed physical conditional profiles"
+        ],
+        [
+          2090,
+          2092,
+          "first-moment arithmetic projection requires a growing/infinite model"
+        ],
+        [
+          2058,
+          2093,
+          "rebuilds the ten original actual six-row witnesses"
+        ]
+      ]
     }
   ]
 }
