@@ -1,5 +1,7 @@
 # 发布时增补
 
+Wave 309 independently verifies #2458's original s=61 strict whole-window caps (224.203248213459 ppm safe and 224.203100170913 ppm with the separate physical input), two complete directed tail meshes and exact terminal refund. It proves the precise #2456/#2459 relation: the rational-center range misses 28 C² magnitudes, and the signed tangent method excludes all of them by 48 empty integer line ranges. No global D=13 or pointwise bound.
+
 Wave 308 independently verifies #2454's distinct 3550 physical 224.202653929351 ppm and 3650 safe 224.202744834915 ppm whole-window bounds, with both complete directed mixed-tail meshes and actual log-Z inflation guard. #2457's four exact controls and seven-anchor bounded ledger independently replay, including two actual new two-row points but not new seven-row witnesses.
 
 Wave 307 independently certifies #2452's fixed four spans by two finite-difference replays and an independent direct residual product: 262,264 limb indices, common gcd 882 bits, all strict size tests. It certifies #2453's separate signed rational-center gap of 2·3^46189 integer magnitudes, with a literal integral product-pair control failing the original orientation. No general native D=13 conclusion.
