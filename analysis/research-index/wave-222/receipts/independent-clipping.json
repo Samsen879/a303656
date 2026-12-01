@@ -1,0 +1,20 @@
+{
+  "id": "independent-clipping",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent_clipping.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.111466,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-clipping.stdout",
+    "sha256": "017c2aec5eef6d81e5b69cac417b5973693f666f6eaf061420cd41f39680cafd"
+  },
+  "stderr": {
+    "path": "receipts/independent-clipping.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

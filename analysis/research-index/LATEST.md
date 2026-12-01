@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 222: independent proof-check of sharp finite-profile scalar energy obstruction at eight-row #1529 and fixed refinement true-label clipping exponent 2−β for β>log 2. Replayed actual branch and three norm coordinates. No terminal residual or ppm gain.
+
 Wave 221: verified no H91 blocker in numerical panel through 65,000; exact 110 projected-order classes for period one apply to all primes; arbitrary nonsplit 11|j exclusion and composite primitive carry b=h=1 exact controls. Tail/profinite remains conditional and no integer tenth.
 
 Wave 220: pinned #2052 and replayed fixed-cell literal controls; verified #2053 physical valuation-one L², exact density and high-prime bound with the stated CRT height budget. No change to true two-square tail, global ppm, protected H91 or literal rank 7.
