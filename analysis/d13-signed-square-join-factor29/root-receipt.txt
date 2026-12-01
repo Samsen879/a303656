@@ -1,0 +1,5 @@
+Clean-root SHA256SUMS and python -B verify_signed_join.py PASS.
+Coverage: two components of the authenticated factor-29 split, two endpoint plus phases and 18 one-factor minus anchors (72 total).
+Signed-square lookups 223544, independent raw sign lookups 894176, zero matches in both.
+Both exact physical seven-row controls passed all 49 cells, 42 inert checks, norms, heads and height.
+Empty tuple digest 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945.
