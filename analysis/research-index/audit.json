@@ -7609,6 +7609,45 @@
           "published_theorem": "Fouvry–Klüners, Lemma 8 and Proposition 5"
         }
       }
+    },
+    {
+      "wave": 183,
+      "manifest": "wave-183/manifest.json",
+      "source_map": "wave-183/source-map.json",
+      "verified": [
+        1862,
+        1864,
+        1860
+      ],
+      "release_side_followups": {
+        "1860": {
+          "native_input": [
+            1819
+          ],
+          "upper_sieve_framework": [
+            1827
+          ]
+        },
+        "1862": {
+          "fixed_frozen_orbit_input": [
+            1854
+          ],
+          "algebraic_predecessor": [
+            1858
+          ]
+        },
+        "1864": {
+          "native_input": [
+            1819
+          ],
+          "analytic_transfer_method": [
+            1860
+          ],
+          "upper_sieve_framework": [
+            1827
+          ]
+        }
+      }
     }
   ]
 }

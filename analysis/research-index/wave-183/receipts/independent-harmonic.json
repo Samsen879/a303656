@@ -1,0 +1,20 @@
+{
+  "id": "independent-harmonic",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-harmonic.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 1.229838,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-harmonic.stdout",
+    "sha256": "544eabf4269900c6f2b12bd5377a6dec704f409ab8ee1d5172fcf85ed9d59a20"
+  },
+  "stderr": {
+    "path": "receipts/independent-harmonic.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
