@@ -6468,6 +6468,33 @@
           "kind": "off-center relation"
         }
       ]
+    },
+    {
+      "wave": 157,
+      "manifest": "wave-157/manifest.json",
+      "source_map": "wave-157/source-map.json",
+      "verified": [
+        1738,
+        1739,
+        1740
+      ],
+      "release_side_followups": [
+        {
+          "from": 1738,
+          "to": 1736,
+          "kind": "actual two-base square relations"
+        },
+        {
+          "from": 1739,
+          "to": 1738,
+          "kind": "special order atoms"
+        },
+        {
+          "from": 1740,
+          "to": 1727,
+          "kind": "whole original odd blocks"
+        }
+      ]
     }
   ]
 }

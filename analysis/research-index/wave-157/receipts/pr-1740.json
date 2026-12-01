@@ -1,0 +1,17 @@
+{
+  "id": "pr-1740",
+  "argv": [
+    "./check.tmp"
+  ],
+  "cwd": ".",
+  "wall_seconds": 695.260707,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1740.stdout",
+    "sha256": "e5fee4ac93c52914491282b1b73437ff219eecfcbc9ddb6e96de2bfc029535f2"
+  },
+  "stderr": {
+    "path": "receipts/pr-1740.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

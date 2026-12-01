@@ -1,0 +1,130 @@
+{
+  "wave": 157,
+  "priority": [
+    367,
+    356,
+    693,
+    "765\u2013774"
+  ],
+  "results": {
+    "1738": {
+      "head": "74ded12321c0b923c9b0084efa112db42d17d8ac",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "exact joint-order atom valuation and determinant criterion; scoped conditional budget",
+      "atoms": {
+        "3": 7,
+        "21": 301,
+        "135": 146611
+      },
+      "ordinary_control": 271,
+      "actual_special_candidate_found": false
+    },
+    "1739": {
+      "head": "fc01fa1eac90aaa463ecf829612a158ed4323573",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "exact coset ratio equation and necessary integer norm gcd for target hit",
+      "ordinary_7_control_targets": [
+        2015,
+        6551
+      ],
+      "actual_hit_valuations": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "actual_special_candidate_found": false,
+      "actual_integer_zero_rate": "open",
+      "independent_exact_v2_control": {
+        "target": 17135,
+        "actual_hit_valuations": [
+          2,
+          1
+        ]
+      }
+    },
+    "1740": {
+      "head": "bfbd470745b6e91b57be28e5ad661d42502567c5",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "complete bounded whole-block C=1 corridor",
+      "branches": [
+        "W17 absent",
+        "W17 same side"
+      ],
+      "signatures_each": 1594323,
+      "whole_signatures": 3188646,
+      "expected_hits": [
+        0,
+        0
+      ],
+      "actual_original_fano_record": 5,
+      "fixed_Xi": "UNKNOWN",
+      "direct_replay_hits": [
+        0,
+        0
+      ],
+      "direct_replay_examined": [
+        1594323,
+        1594323
+      ],
+      "direct_replay_seconds": [
+        424.417731,
+        425.8679
+      ],
+      "half_sum_replay_captured": false
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1738,
+      "to": 1736,
+      "head": "5cca32b12db43dcbd97f8003a60e04ff170ac43b",
+      "kind": "mathematical",
+      "scope": "two-base relation lattice and determinant support"
+    },
+    {
+      "from": 1738,
+      "to": 1729,
+      "head": "cfa8674233bfd549d08a7d72ba9e4200adc405f1",
+      "kind": "mathematical",
+      "scope": "subgroup root bound used in conditional large-p budget"
+    },
+    {
+      "from": 1739,
+      "to": 1738,
+      "head": "74ded12321c0b923c9b0084efa112db42d17d8ac",
+      "kind": "mathematical",
+      "scope": "exact atom square condition"
+    },
+    {
+      "from": 1740,
+      "to": 1727,
+      "head": "589d6b16215b7dd48e488d3c116a86efe909bab2",
+      "kind": "mathematical",
+      "scope": "signed normalized whole-block setup; same-side W17 revisited"
+    },
+    {
+      "from": 1740,
+      "to": 1718,
+      "head": "8e87bdac11601db3645ebf085466194d06df7961",
+      "kind": "mathematical",
+      "scope": "shared 17 factor permits same-side selection when B supports both copies"
+    }
+  ],
+  "git_ancestry_audited": false,
+  "retained_asymptotic": 1529,
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}

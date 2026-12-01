@@ -1,0 +1,19 @@
+{
+  "id": "pr-1740-direct-absent",
+  "argv": [
+    "./replay.tmp",
+    "absent",
+    "direct"
+  ],
+  "cwd": ".",
+  "wall_seconds": 424.417731,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1740-direct-absent.stdout",
+    "sha256": "ee8feedf5a9af6edcabe27d7c2e22da585a78df3ca15e26784f9a88a76ab774c"
+  },
+  "stderr": {
+    "path": "receipts/pr-1740-direct-absent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
