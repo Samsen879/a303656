@@ -1,0 +1,19 @@
+{
+  "id": "lock-endpoints",
+  "argv": [
+    "python3",
+    "-B",
+    "lock_endpoints.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 8.03563,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/lock-endpoints.stdout",
+    "sha256": "388114cc0e0d32493740c2dcf4b7e9284eb36523e86c2e0068f96404e919abe5"
+  },
+  "stderr": {
+    "path": "receipts/lock-endpoints.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

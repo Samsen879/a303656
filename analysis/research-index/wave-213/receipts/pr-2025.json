@@ -1,0 +1,19 @@
+{
+  "id": "pr-2025",
+  "argv": [
+    "python3",
+    "-B",
+    "sources/2025/replay.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 224.011347,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-2025.stdout",
+    "sha256": "029f0e4e7778f2d33723d1936143ead4843c960473c6d168cab23c5136a3a329"
+  },
+  "stderr": {
+    "path": "receipts/pr-2025.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

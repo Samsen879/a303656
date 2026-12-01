@@ -1,0 +1,19 @@
+{
+  "id": "sieve-independent",
+  "argv": [
+    "python3",
+    "-B",
+    "sieve_independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.046094,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/sieve-independent.stdout",
+    "sha256": "bfdabc9810cf1cd2910c5970567bfd60b1ed2bc2146b1d9098b9163b48c5323f"
+  },
+  "stderr": {
+    "path": "receipts/sieve-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

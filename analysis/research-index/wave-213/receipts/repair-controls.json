@@ -1,0 +1,21 @@
+{
+  "id": "repair-controls",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "run-repair.py",
+    "controls"
+  ],
+  "cwd": ".",
+  "wall_seconds": 8.048823,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/repair-controls.stdout",
+    "sha256": "a4990598abfc45cbbec1de17cd679d99d55f1b51c11b9ac16270a78975b01cb8"
+  },
+  "stderr": {
+    "path": "receipts/repair-controls.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

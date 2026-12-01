@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Wave 213 verifies H91 collision capacities, repaired D=1 controls, three-prime signed census and scoped lower-sieve decomposition. Global bounds unchanged.
+
 Wave 212 independently verifies #2019/#2022 effective H91 cutoff and initial spacing factor >10^112, #2018 literal/125M focused replay, and #2024 all-prime denominator obstruction. Global best unchanged.
 
 Wave 211 independently verifies #2014 factor-130 frozen spacing (125 bands, 40,321 low slices), #2012 complete scoped fixed-axis replays, #2015 signed quintic, and #2013 left-unmarked weighted multiplicity. Unconditional global best unchanged.
