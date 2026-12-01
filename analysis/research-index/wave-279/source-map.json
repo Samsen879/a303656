@@ -1,0 +1,79 @@
+{
+  "sources/2342/A303656_round5_P1_report_zh.md": {
+    "git_blob": "935986fdc8fa96228cc68eb262dc28f2c5c4875b",
+    "head": "44805280456228a4caa32824da7bd8452514b7ab",
+    "path": "analysis/r5-p1-s66-whole-window-joint-order/A303656_round5_P1_report_zh.md",
+    "pr": 2342,
+    "sha256": "74163a6a0726453081eff0cc27ec0de712a02ae3dee714ef0cfd289eb003baf7"
+  },
+  "sources/2342/README.md": {
+    "git_blob": "e48f341c5d92bd4d21613aa157a54352abc04bd1",
+    "head": "44805280456228a4caa32824da7bd8452514b7ab",
+    "path": "analysis/r5-p1-s66-whole-window-joint-order/README.md",
+    "pr": 2342,
+    "sha256": "6aaf040ae7713bc9281322fe5a4aaf983c1c2472d363de3589feeae917e7d613"
+  },
+  "sources/2342/proofs/JOINT_PRIME_POWER_FILTER.md": {
+    "git_blob": "ffaf11efbb1cd77382450825a53929cfc71218aa",
+    "head": "44805280456228a4caa32824da7bd8452514b7ab",
+    "path": "analysis/r5-p1-s66-whole-window-joint-order/proofs/JOINT_PRIME_POWER_FILTER.md",
+    "pr": 2342,
+    "sha256": "9a08e88ce53bc8346529c81c3109dcbad785ca088eb2f633d46483d7903543ae"
+  },
+  "sources/2342/proofs/S66_TAUBERIAN_APPENDIX.md": {
+    "git_blob": "e955f61380ba6f5d53f19d4e81cfa946c7f7dab9",
+    "head": "44805280456228a4caa32824da7bd8452514b7ab",
+    "path": "analysis/r5-p1-s66-whole-window-joint-order/proofs/S66_TAUBERIAN_APPENDIX.md",
+    "pr": 2342,
+    "sha256": "17992d3ede23a4a82f158a8fd16ef423c2aa4f5774b1294dd36e6cc919c635f2"
+  },
+  "sources/2342/proofs/SIGNED_ALLOCATION_DUAL_PROOF.md": {
+    "git_blob": "d26dbb0413dcd45ea88bf9bd8012778e8cbf6193",
+    "head": "44805280456228a4caa32824da7bd8452514b7ab",
+    "path": "analysis/r5-p1-s66-whole-window-joint-order/proofs/SIGNED_ALLOCATION_DUAL_PROOF.md",
+    "pr": 2342,
+    "sha256": "792533f9e3b0823b451f592f3429d78d44850eee2fede4ab4244741fa0cc2003"
+  },
+  "sources/2342/proofs/THREE_HALVES_BAND_INTERFACE.md": {
+    "git_blob": "a60e837e61196946064974ce91b12fd2875ae1f0",
+    "head": "44805280456228a4caa32824da7bd8452514b7ab",
+    "path": "analysis/r5-p1-s66-whole-window-joint-order/proofs/THREE_HALVES_BAND_INTERFACE.md",
+    "pr": 2342,
+    "sha256": "186d3875a097c1d920964f00f5537e65f60c02d08098148a86dc21725ed12906"
+  },
+  "sources/2342/proofs/UNIFORM_12_OVER_5_INTERSECTION.md": {
+    "git_blob": "9b6df72c01e65923c1179793729e4e06a704dce1",
+    "head": "44805280456228a4caa32824da7bd8452514b7ab",
+    "path": "analysis/r5-p1-s66-whole-window-joint-order/proofs/UNIFORM_12_OVER_5_INTERSECTION.md",
+    "pr": 2342,
+    "sha256": "fe4c0822dfb9051adf1bb24f0e53da94ee539560c45a36fed3db7f074b64a262"
+  },
+  "sources/2342/verify/independent_s67_gate.py": {
+    "git_blob": "d8ddd871adde105addd314f9a0ba327c5ce40733",
+    "head": "44805280456228a4caa32824da7bd8452514b7ab",
+    "path": "analysis/r5-p1-s66-whole-window-joint-order/verify/independent_s67_gate.py",
+    "pr": 2342,
+    "sha256": "9ffc72b1afc2a3a4d6b1c0a65a112042d987848df41cd2d6480864ce05ffcbcd"
+  },
+  "sources/2342/verify/root_s66_tail_certificate.py": {
+    "git_blob": "25b3b3a340cbefbd0a389aa3ad3662c332f686b6",
+    "head": "44805280456228a4caa32824da7bd8452514b7ab",
+    "path": "analysis/r5-p1-s66-whole-window-joint-order/verify/root_s66_tail_certificate.py",
+    "pr": 2342,
+    "sha256": "432d435bf03d914c4c8a7346925f9a0719e7f5fbf9ee7df4b7d931c7321e9df3"
+  },
+  "sources/2342/verify/root_s66_window_replay.py": {
+    "git_blob": "395ed55278b15a888423fd8acbbb255abcd24b4b",
+    "head": "44805280456228a4caa32824da7bd8452514b7ab",
+    "path": "analysis/r5-p1-s66-whole-window-joint-order/verify/root_s66_window_replay.py",
+    "pr": 2342,
+    "sha256": "f9b484cc86007f5f7274e666ea140799613d942a228035e0e8a9a06805234533"
+  },
+  "sources/2342/verify/root_tail_certificate.py": {
+    "git_blob": "2c68357fc2ed917f51c706953bb4c26506a933d8",
+    "head": "44805280456228a4caa32824da7bd8452514b7ab",
+    "path": "analysis/r5-p1-s66-whole-window-joint-order/verify/root_tail_certificate.py",
+    "pr": 2342,
+    "sha256": "ceb814408223cc6e260e8eadb76de1f17bb6639f25e5304cd7cb88d2e638a3d7"
+  }
+}

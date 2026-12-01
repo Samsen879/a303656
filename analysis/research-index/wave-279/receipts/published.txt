@@ -1,0 +1,36 @@
+sources/2342/verify/root_s66_tail_certificate.py
+component upper ticks at 1e24: [2878087252, 67828, 80447, 421960]
+total ceiling at 1e24: 2878657486
+PASS: independent full mixed tail <2880/10^18
+elapsed_seconds: 7.5978500200001235
+sources/2342/verify/root_s66_window_replay.py
+66 [3690276, 446277441, 1, 12919120, 7573752, 284662561, 1] 755123149 224202340129559
+PASS: second s66 implementation, inherited max-slope allocation
+sources/2342/verify/root_tail_certificate.py
+PASS: independent exact tail certificate
+tail_upper_rational = 88555988293445259349602761634970469482108659/30052920499728634936568053760000000000000000000000000000000
+tail_upper_decimal_display_only = 2.946668304474598e-15
+main, diagonal, retained_powers, prime_baseline = 2.9462268163802316e-15 1.0809383739423011e-19 1.279664769220322e-19 2.0542778004988504e-19
+native_omitted_prime = 122209679488325779457
+sources/2342/verify/independent_s67_gate.py
+prime_count 41071
+signed_pool_lengths [8, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+cs 2610829/500000 t 16960/23497461
+ledger_ticks [388487, 459669233, 1, 9802903, 5791956, 222217514, 1]
+payment 697870091 cap_numerator 224202282876501
+modulus_slack_lower 5.858651391602973e+18
+elapsed_seconds 2.5332933540000795
+archive-excerpts/P1/verify/independent_s66_gate.py
+prime_count 41071
+signed_pool_lengths [8, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+cs 1299601/250000 t 10400/11696409
+ledger_ticks [3690276, 446277441, 1, 12919120, 7573752, 284662561, 1]
+payment 755123149 cap_numerator 224202340129559
+modulus_slack_lower 1.7503468185721325e+17
+elapsed_seconds 2.7163631180001175
+archive-excerpts/P1/verify/verify_s66_quantile_tail.py
+bins_per_dyadic_shell 256
+component_ticks_1e21 [2879356, 68, 81, 422]
+total_ceiling_1e24 2879925343
+display_only 2.8799253429008095e-15 elapsed_seconds 1.172179548000031
+PASS: full mixed tail <2880/10^18

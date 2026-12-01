@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Wave 279: independently confirms both #2342 complete real-window bounds, earliest s=66 and strict 224.202340129559 ppm with physical floor denominator; s≥67 alternate bound 224.202282876501 ppm. Older low-history enumeration is authenticated, not wholly repeated.
+
 Wave 278: both distinct literal D=13 seven-row witnesses #2339 independently reproduced; full #1912 contract, exact valuation squares and three real negative controls checked, no search classification.
 
 Wave 277: corrected Stepanov subgroup hypothesis independently verified; first certified whole physical window at s=67, strict 224.202344484609 ppm with actual denominator; s=68 stays tighter on the overlap.
