@@ -1,0 +1,20 @@
+{
+  "id": "root_classifier",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/root/verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 16.323118,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/root_classifier.stdout",
+    "sha256": "f07dce541fc6383cacee87662d767161a64db0ae3f1e1003994adc569a27ebb7"
+  },
+  "stderr": {
+    "path": "receipts/root_classifier.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

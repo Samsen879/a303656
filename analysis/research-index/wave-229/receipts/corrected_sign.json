@@ -1,0 +1,20 @@
+{
+  "id": "corrected_sign",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "corrected_sign_diagnostic.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 16.340538,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/corrected_sign.stdout",
+    "sha256": "7ac6a697c293dca8a2b57f52506126c1520fc4a20f03efe280b410dd4cb5e0d1"
+  },
+  "stderr": {
+    "path": "receipts/corrected_sign.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

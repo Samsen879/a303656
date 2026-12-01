@@ -1,5 +1,11 @@
 # 发布时增补
 
+## Wave 229 | signed ordinate audit and verified separate results
+
+[Literal sign audit](wave-229/README.md): #1699's degree-16 witness applies to the ordinate \(H_-=(t-X)GJ\), not \(H_+=(X-t)GJ\). The latter fails exactly on that witness's unramified quartic factor; its minimum degree is not established. Wave 230 is auditing the inherited negative-twist normalization separately. Literal C and global T remain UNKNOWN.
+
+Independent root arithmetic also now verifies [#2060](https://github.com/Samsen879/a303656/pull/2060) (strict genuine-window limsup **224.201493278458 ppm**, fixed even/odd **225.001243810654 / 226.886520398753 ppm**), without stacking #2059's deduction. The effective #2057 remains unchanged. Two separate reusable results: [#2061](https://github.com/Samsen879/a303656/pull/2061) exact CRT/Jensen refinement with rounding-reversal controls; [#2062](https://github.com/Samsen879/a303656/pull/2062) exact H91 shared-kernel obstruction, not a tenth witness and not a single-sign exclusion.
+
 ## Wave 228 | per-profile actual-window record
 
 [#2059](https://github.com/Samsen879/a303656/pull/2059) (`60f7891f82f381e59958a003c8b7a4dad67c67da`) now gives the verified strict genuine-window asymptotic bound **224.201585006408 ppm** (even/odd fixed slices **225.001345387602 / 226.886602299471 ppm**). The sealed [independent replay](wave-228/README.md) reproduces the original physical selector and deducts the new conditional Jensen slack once from #1529, subsuming #2056. Effective #2057 stays unchanged. Literal rank-7 C/T, H91 tenth, and zero global rate remain open.

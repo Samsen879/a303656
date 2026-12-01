@@ -9273,6 +9273,36 @@
           "reads only frozen slice totals identical to #1592"
         ]
       ]
+    },
+    {
+      "wave": 229,
+      "manifest": "wave-229/manifest.json",
+      "source_map": "wave-229/source-map.json",
+      "verified": [
+        1699
+      ],
+      "release_side_followups": [
+        [
+          1529,
+          2060,
+          "original physical selector and scores"
+        ],
+        [
+          2059,
+          2060,
+          "single-modulus comparator not double-deducted"
+        ],
+        [
+          2060,
+          2061,
+          "native example and conservative slack values"
+        ],
+        [
+          2054,
+          2062,
+          "bounded two-sign formula used for a scoped obstruction"
+        ]
+      ]
     }
   ]
 }
