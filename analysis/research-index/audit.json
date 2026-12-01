@@ -6279,6 +6279,33 @@
           "kind": "joint quartic and ternary input"
         }
       ]
+    },
+    {
+      "wave": 150,
+      "manifest": "wave-150/manifest.json",
+      "source_map": "wave-150/source-map.json",
+      "verified": [
+        1715,
+        1717,
+        1718
+      ],
+      "release_side_followups": [
+        {
+          "from": 1715,
+          "to": 1712,
+          "kind": "safe ordinary projection"
+        },
+        {
+          "from": 1717,
+          "to": 1713,
+          "kind": "tangent branch prior control"
+        },
+        {
+          "from": 1718,
+          "to": 1711,
+          "kind": "original cyclotomic odd-block model"
+        }
+      ]
     }
   ]
 }

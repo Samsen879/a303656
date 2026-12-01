@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 150 independently replayed.** #1715 verifies the maximal safe closure and 90.13% finite table reduction, including actual valuation two at 43. #1717 verifies the unique primitive boundary coordinate and nonintegral G, and #1718 verifies the original all-block finite signature. Neither yields a new actual integer witness. All eight pins and four receipts were replayed.
+
 **Wave 149 independently replayed.** #1712 verified safe exact projection and 42/49 actual boundary; #1713 verified tangent carries 1 and 7 and exact zero-branch exclusions on the old frozen slope family; #1714 verified the degree-two uniform-formula obstruction and literal-style counterfamily, without deciding literal C or T. All eight fixed blobs and four receipts replayed.
 
 **Wave 148 independently replayed.** #1706 has a directed layer obstruction for the named Kummer candidate, not a decision of literal C. #1709 verifies exact digit-bucket support, the 815,409 peak versus 2,466,612,225 grid, independent local extensions, and 98 brute controls. #1708 verifies all-prime shadow classification and 7/8 same-root controls, not a tenth integer positive. Eight pinned blobs and four full receipts were checked.

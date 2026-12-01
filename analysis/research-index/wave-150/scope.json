@@ -1,0 +1,145 @@
+{
+  "wave": 150,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1715": {
+      "head": "1ab028013c2afa61904736aff3f326dd97ca7d03",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "unique maximal safe closure relative to declared reads and canonical two-digit writes",
+      "slice_mod216": 71,
+      "n": 1508477111,
+      "base_initial_cells": 905508,
+      "hybrid_initial_cells": 89383,
+      "relative_saving_exact": "816125/905508",
+      "relative_saving_percent_rounded": "90.13",
+      "base_peak": 815409,
+      "hybrid_peak": 89383,
+      "cap_100000": [
+        "resource_limit",
+        "live"
+      ],
+      "native_witness": [
+        152380727277240,
+        0
+      ],
+      "verified_native_valuation_by_prime": {
+        "7": 0,
+        "11": 0,
+        "43": 2,
+        "947": 0
+      },
+      "unsafe_boundary": "live without overwrite, extinct with added overwrite pin",
+      "actual_integer_zero_rate": "open"
+    },
+    "1717": {
+      "head": "c972c9a8812e44acecabd4c681f4ed5fe4a4e1c4",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "reversible fixed-slope integer sieve; height and denominator obstruction for named tangent slope",
+      "p": 1439,
+      "lattice_radius_exact": "69998471521735249978462383094305/25737573249119865464295359",
+      "unique_integer_radius": 2719700,
+      "center_mod_5p2": 7842550,
+      "center_v3": -6,
+      "odd_inert_all_height_veto": 83,
+      "tenth_integer_positive": "open"
+    },
+    "1718": {
+      "head": "8e87bdac11601db3645ebf085466194d06df7961",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "named-gate table for arbitrary subsets of the 16 original blocks at C=1",
+      "block_count": 16,
+      "sole_common_factor_edge": [
+        1,
+        17,
+        17
+      ],
+      "terminal_rows": 9,
+      "singular_u_pass": 36,
+      "singular_u_total_nonzero": 72,
+      "positive_local_control_r_bits": 8220,
+      "actual_r_divides_A": false,
+      "best_original_integer_rows": 5,
+      "fixed_Xi": "UNKNOWN"
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1715,
+      "to": 1712,
+      "head": "80423dd6cbe7ff5f9b19c9088669d1539266d853",
+      "kind": "mathematical",
+      "scope": "protected two-digit repair and projection equivalence"
+    },
+    {
+      "from": 1715,
+      "to": 1709,
+      "head": "cbdf80d4cf709906c1a3e2c7b73ce29fef1af453",
+      "kind": "mathematical_and_embedded_solver",
+      "scope": "full-panel depth rule and bucket/witness architecture"
+    },
+    {
+      "from": 1717,
+      "to": 1713,
+      "head": "e645f0293cb28b133d59a442678fdd3a26af5675",
+      "kind": "mathematical",
+      "scope": "positive tangent slope and named frozen Pell phase"
+    },
+    {
+      "from": 1717,
+      "to": 1693,
+      "head": "afa6c5afcb49dcf86794a66742e91b4084f615c0",
+      "kind": "mathematical",
+      "scope": "odd inert slope denominator obstruction"
+    },
+    {
+      "from": 1717,
+      "to": "sources/1717/verify_frozen.py",
+      "kind": "frozen_replay_input",
+      "scope": "Pell progression, 48 rows and 22 bans"
+    },
+    {
+      "from": 1717,
+      "to": "sources/1717/verify_nine.py",
+      "kind": "frozen_replay_input",
+      "scope": "nine integer positives and 47 negative blocks"
+    },
+    {
+      "from": 1718,
+      "to": 1711,
+      "head": "ebd488f405c3fb7bd87373500892a6e5b79efeee",
+      "kind": "mathematical",
+      "scope": "original block corridor and prime power depth gates"
+    },
+    {
+      "from": 1718,
+      "to": 1707,
+      "head": "88887e2e6abe7ed182673e88ea2f68667dc4d211",
+      "kind": "mathematical",
+      "scope": "two-block corridor and height normalization"
+    },
+    {
+      "from": 1718,
+      "to": 1661,
+      "head": "5c78cde0401c96f1b3f6fa46f32fbff97b11752b",
+      "kind": "comparison",
+      "scope": "five actual original exponent Fano-row record"
+    }
+  ],
+  "git_ancestry_audited": false,
+  "retained_asymptotic": 1529,
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}
