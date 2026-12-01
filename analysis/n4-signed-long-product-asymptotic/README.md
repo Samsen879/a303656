@@ -9,7 +9,7 @@ Take
 \]
 It has area \(10^{-6}\), and \(X^{1.002}<uv\le X^{1.004}\) throughout. The maximum published fraction-bound exponent on this rectangle is exactly \(19933/20000=0.99665\). Tiling by truncated dyadic rectangles and summing the preceding physical discrepancy bound gives an aggregate error \(O(X^{0.998})\), including absolute summation across determinant-gcd chambers. The strict exponent margin absorbs the \(O((\log X)^2)\) tiles. [Bettin–Chandee, *Trilinear forms with Kloosterman fractions*, Theorem 1](https://arxiv.org/pdf/1502.00769)
 
-Use \(N\equiv a\bmod W\), a physical interval \((X,X+Y]\) with \(Y\ge X/\log^C X\), and distinct native shifts \(s<t\) below the previous sub-square-root bound. On the exact chamber \(g=\gcd(N-s,t-s)\), put \(z=(N-s)/g\), \(\delta=(t-s)/g\), and \(w=W/(W,g)\). A compatible cell fixes \(z\equiv\rho\bmod w\). Call it live when \((\rho,\gcd(w,\delta))=1\), and set
+Use \(N\equiv a\bmod W\), a physical interval \((X,X+Y]\) with \(X/\log^C X\le Y\le X\), and distinct native shifts \(s<t\) below the previous sub-square-root bound. On the exact chamber \(g=\gcd(N-s,t-s)\), put \(z=(N-s)/g\), \(\delta=(t-s)/g\), and \(w=W/(W,g)\). A compatible cell fixes \(z\equiv\rho\bmod w\). Call it live when \((\rho,\gcd(w,\delta))=1\), and set
 \[
  L_g=\prod_{\substack{p\mid\delta\\p\nmid w}}(1-1/p),\qquad M=w\delta .
 \]
@@ -59,3 +59,7 @@ For \(W=695533608,\ a=644012603\), take \(s=3^{10}+5^8\) and \(t=3^{12}+5^8\). I
 There is still an omitted main-order signed CRT block. For example, \((0.370,0.371]\times(0.640,0.641]\) has \(uv>X^{1.01}\), and the same CRT formula gives a positive term of order \(Y/(W\log X)\) on this cell. Its published fraction exponent exceeds one everywhere. The physical signed error there remains undetermined. The covered rectangle therefore supplies a genuine piece of the long-product estimate, while the full Boolean pair bound remains open.
 
 In a general chamber the assertion is only for the terms with `(uv,M)=1`, as in [#2143](https://github.com/Samsen879/a303656/pull/2143). This restriction is automatic in the stated fixed native control: both `gcd(a-s,W)` and `gcd(a-t,W)` are 1. The checker verifies the native cell and the rational exponent margins; the signed asymptotic itself is analytical. Run `python3 verify.py`.
+
+### Two explicit uniformity details
+
+The physical endpoint estimate uses `Y <= X` (or `Y << X` with fixed constant). In coprimality inversion, normalize extraction at `k` by `A_M^2`. The weights `k^(-2)(A_{Mk}/A_M)^2` are uniformly summable over inert squarefree `k` coprime to `M`, by their convergent product with factors `1+(p-1)^(-2)`. Thus the normalized relative harmonic errors can be summed before extending the signed leading term to `P_M`; the direct tail beyond `(log X)^6` is `O((log X)^(-4))`. For the tiled physical estimate use the raw exponent `0.9979` and then absorb the logarithms into the stated `0.998`.
