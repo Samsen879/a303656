@@ -10623,6 +10623,34 @@
           "conditional split17 and retained mod-64 proof"
         ]
       ]
+    },
+    {
+      "wave": 287,
+      "manifest": "wave-287/manifest.json",
+      "source_map": "wave-287/source-map.json",
+      "verified": [
+        2342,
+        2368,
+        2372,
+        2384
+      ],
+      "release_side_followups": [
+        [
+          "2342",
+          "2384",
+          "full frozen order and whole-window context"
+        ],
+        [
+          "286",
+          "2384",
+          "split17 transport and endpoint structure"
+        ],
+        [
+          "2384",
+          "287",
+          "independent theorem and directed scalar replay"
+        ]
+      ]
     }
   ]
 }

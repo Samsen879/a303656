@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Verified unconditional s=65 earliest whole-window cap 224.202242748242 ppm using actual marked exponent-clock mixed tail and Wave286 split5/17 transfer. Four-prime split5 alone cap 224.202272783652. Actual floor denominator, both endpoints, and no s64 claim.
+
 Conditional s=65 whole-window split-17/mod-64/5 transport: 7,200 checked rows and 518 ticks slack IF complete B_Q ≤ 1886/10^18; not itself an unconditional update. Subsequent conditional clock under separate review.
 
 Wave 285 independently confirms #2379 exact centered crowded-bin transfer with original Brun signs and full frequencies and #2378 optimized aperture with corrected thin boundary and physical paired low band. Full signed remainder still open.
