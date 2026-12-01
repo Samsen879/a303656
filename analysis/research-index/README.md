@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Wave 221: verified no H91 blocker in numerical panel through 65,000; exact 110 projected-order classes for period one apply to all primes; arbitrary nonsplit 11|j exclusion and composite primitive carry b=h=1 exact controls. Tail/profinite remains conditional and no integer tenth.
+
 Wave 220: pinned #2052 and replayed fixed-cell literal controls; verified #2053 physical valuation-one L², exact density and high-prime bound with the stated CRT height budget. No change to true two-square tail, global ppm, protected H91 or literal rank 7.
 
 Wave 219: independently verified #2051 finite inert cover argument and all 74 inactive step-prime checks; proof-checked the fixed-cell genuine Boolean lower-tail theorem and independently regenerated all 12 native weights. No residual-event or global ppm improvement, no H91 tenth, no original C/T decision.

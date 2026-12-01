@@ -1,0 +1,21 @@
+{
+  "id": "pr-2051",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2051/replay.py",
+    "sources/1943/h91_crossphase.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 19.825218,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-2051.stdout",
+    "sha256": "2f0b2645ed9e26fa34d4b53e5ce75780cd7c3ee6411f0c8a797640b4d6a2512e"
+  },
+  "stderr": {
+    "path": "receipts/pr-2051.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
