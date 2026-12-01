@@ -1,0 +1,20 @@
+{
+  "id": "small_menu",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2053/small_menu.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.015666,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/small_menu.stdout",
+    "sha256": "8260a9d2f706062640676cb0d6b1e6ec948faa3840f0c7ff648c236313965acb"
+  },
+  "stderr": {
+    "path": "receipts/small_menu.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

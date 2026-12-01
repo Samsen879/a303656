@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 220: pinned #2052 and replayed fixed-cell literal controls; verified #2053 physical valuation-one L², exact density and high-prime bound with the stated CRT height budget. No change to true two-square tail, global ppm, protected H91 or literal rank 7.
+
 Wave 219: independently verified #2051 finite inert cover argument and all 74 inactive step-prime checks; proof-checked the fixed-cell genuine Boolean lower-tail theorem and independently regenerated all 12 native weights. No residual-event or global ppm improvement, no H91 tenth, no original C/T decision.
 
 Wave 218: #2050 depth-eight first Newton segment forces an unramified quadratic cluster with odd actual ordinate valuation. This excludes depth eight under the genuine positive support hypotheses. No decision for literal C/T and no change to H91 or global bounds.

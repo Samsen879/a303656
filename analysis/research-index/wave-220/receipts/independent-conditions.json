@@ -1,0 +1,20 @@
+{
+  "id": "independent-conditions",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent_conditions.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.340758,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-conditions.stdout",
+    "sha256": "73762b3f474f95852ed359093dd8f47961abe87737866859470078560cd50a26"
+  },
+  "stderr": {
+    "path": "receipts/independent-conditions.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
