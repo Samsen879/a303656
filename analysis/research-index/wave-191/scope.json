@@ -1,0 +1,175 @@
+{
+  "audited_heads": [
+    {
+      "number": 1902,
+      "head_sha": "6a1657b22ef0fb8c6c2d4d31b92ba34fe6b9925d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1905,
+      "head_sha": "bb6c34ab133091b2beb8c7dc1e0fcefd06dbe8d6",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1903,
+      "head_sha": "00e018667dad77948bc3ddbfe8694db2616ec58a",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1878,
+      "head": "46debe56b7c03557fbdbf0346e31b4a9a3c9d650"
+    },
+    {
+      "pr": 1880,
+      "head": "b3166b416bf6480f3f7ea50edf288da1ed90409e"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1895,
+      "head": "aec246536d64d0f530c54fbbade90a8cc75253ad"
+    },
+    {
+      "pr": 1899,
+      "head": "174a9728f18a29935531cf6c9242ee1b23ba2caa"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "git_comparisons": [
+    {
+      "pr": 1902,
+      "dep": 1885,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1902,
+      "dep": 1895,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "pr": 1902,
+      "dep": 1899,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "pr": 1905,
+      "dep": 1885,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1905,
+      "dep": 1880,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1903,
+      "dep": 1878,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "edges": {
+    "1902": {
+      "protected_replay": [
+        1885
+      ],
+      "prior_pair_and_phase_rank_comparisons": [
+        1895,
+        1899
+      ]
+    },
+    "1905": {
+      "protected_replay": [
+        1885
+      ],
+      "prior_orbit_scope_comparison": [
+        1880
+      ]
+    },
+    "1903": {
+      "earlier_real_norm_interface_comparison": [
+        1878
+      ]
+    }
+  },
+  "results": {
+    "1902": {
+      "status": "uniform analytic proof and independent coefficient and rank controls",
+      "all_k_condition": "n>=8*k*D+2*k+1, distinct offsets",
+      "first_nonzero_remainder_degree": "k+1..4*k",
+      "rank_lower_bound": "floor(sqrt(H)/4), H>=16",
+      "finite_rank": 4,
+      "new_positive": false
+    },
+    "1905": {
+      "status": "exact root classification, split-coset and independent prime-power lift proof",
+      "formula": "gcd(F_t,F_(t+d),F_(t+2d))=gcd(F_t,Z_(S*d))",
+      "quantifier": "all t>=0, d>=1",
+      "scalar_exception": 1700375449,
+      "scalar_frozen_hits": 0,
+      "checked_extra_prime_power": "6829^4",
+      "new_positive": false
+    },
+    "1903": {
+      "status": "independent exact certified prime chain and norm equivalence",
+      "P_bits": 426,
+      "elliptic_links": 14,
+      "terminal_pocklington": 1737340413709,
+      "odd_exponent": "3<=j<2^222",
+      "exponent_one_excluded_in_maximal_order": true,
+      "C_T": "UNKNOWN"
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ]
+}

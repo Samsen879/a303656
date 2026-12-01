@@ -1,5 +1,7 @@
 # 发布时增补
 
+Verified H91 square-root growth of independent squareclasses, exact triple gcd at every prime power, and new definite rank7 norm donor prime and all-height exponent-one exclusion. No tenth positive, literal C/T decision, or global zero-rate change.
+
 Verified mixed H91 characters and rank L+43, growing true native b₂ 7-adic crossover including fixed-window counts, and exact SOS restriction budget. No tenth positive, total covariance sign, or global rate change.
 
 Verified determinant integral gap causing t′>2t for repeated H91 kernels, zero density of fixed finite support, exact signed-test near-square-root barrier, and GF2 recurrence budget ≥178 at depth 256. No total two-square density, tenth positive, or global zero-rate change.

@@ -7915,6 +7915,40 @@
           ]
         }
       }
+    },
+    {
+      "wave": 191,
+      "manifest": "wave-191/manifest.json",
+      "source_map": "wave-191/source-map.json",
+      "verified": [
+        1902,
+        1905,
+        1903
+      ],
+      "release_side_followups": {
+        "1902": {
+          "protected_replay": [
+            1885
+          ],
+          "prior_pair_and_phase_rank_comparisons": [
+            1895,
+            1899
+          ]
+        },
+        "1903": {
+          "earlier_real_norm_interface_comparison": [
+            1878
+          ]
+        },
+        "1905": {
+          "protected_replay": [
+            1885
+          ],
+          "prior_orbit_scope_comparison": [
+            1880
+          ]
+        }
+      }
     }
   ]
 }
