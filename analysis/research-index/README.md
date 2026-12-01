@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Wave 227: independently verified P4's sharp finite parity-tree test, complete prime-order inert reader class, actual pinned 49-cell failure and unlocked witness. Scope local/panel only. #2056/#2057 accepted current global bounds; #2058 proves 10 original D=1 six-row targets, no seventh.
+
 Wave 226 plus root: #2056 strict asymptotic 224.201827084073 ppm, #2057 effective whole-window <224.202369437801 ppm for all X≥2^(2^174), <224.202168635953 at 178 and separate parity slices. Root rebuilt every physical weight and exact stopping gate; independent audit found no gap in complete mixed-prime and actual endpoint chains. #1529/#1629 are historical baselines.
 
 Wave 225: verified actual parity-cutoff transfer through W including two-band relative errors and fixed-cell true norm centering factor 2; pinned #2054 and protected replay. No true signed off-diagonal estimate or endpoint improvement.
