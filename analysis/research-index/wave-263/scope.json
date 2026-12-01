@@ -1,0 +1,23 @@
+{
+  "wave": 263,
+  "head_pins": {
+    "2212": "ead592d2072bb3229a4d76c96c7449b920ac2d9f",
+    "2217": "1d86172c73d27378b2fe492e37253ed31b9d05ba",
+    "2218": "0dc2bf482d509a1d530b7ef550b21af1cf88364e",
+    "2220": "a334efa5cd09c527785d850ce4584b2924c91a12"
+  },
+  "literal_multiplier": {
+    "radicand": "39929*C",
+    "max_abs_e": "695397421250440249059968521511",
+    "excluded_abs_q_below_power_of_2": 40334,
+    "second_row": [715, 19836],
+    "successor_unresolved": [727, 13476]
+  },
+  "D13_witness": {"tag": 3605247835, "rows": [73, 29, 5501, 53, 956353], "zero_rows": [1181, 5301533]},
+  "H91": {"excluded": 238499, "total": 313937, "frozen_panel_survivors": 23562, "gamma8_nonfrozen": [193827, 73374, 279256]},
+  "D1": {"fixed_chart_minimum": 3, "orders": [272, 2448, 139536]},
+  "historical_priorities": ["367", "356", "693", "765–774"],
+  "asymptotic_record": "2060",
+  "effective_record": "2219",
+  "remote_writes": false
+}
