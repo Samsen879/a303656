@@ -1,0 +1,40 @@
+{
+  "wave": 276,
+  "publication": "local audit for #787",
+  "priority_prs": [367, 356, 693, "765–774"],
+  "2325": {
+    "status": "exact independent Gaussian reconstruction and full finite replay",
+    "heights": [184756, 45220],
+    "marked_reads": 49,
+    "inert_unit_reads": 42,
+    "passing_rows": [956353, 5301533],
+    "fixed_numerator_denominator_candidates": [35906673730123, 77680800871259],
+    "fixed_numerator_passing_denominator": 35906673730123,
+    "evidence_edges": [2297, 2313],
+    "discovery_search_repeated": false
+  },
+  "2323": {
+    "status": "analytical proof checked with independent physical controls",
+    "fixed_parameters": ["v", "F_-", "F_+"],
+    "phases_mod_216": [73, 181],
+    "start_scope": "almost every real Z in [X/3,X], one good set for all real widths in the fixed critical band and both phases",
+    "exceptional_measure": "O(X*(1+log log X)*(log X)^(-3/8))",
+    "literal_boolean_bound": "H/(log X)^(2 log 2) in each phase on the good set",
+    "evidence_edges": [2276, 2295, 2303, 2316]
+  },
+  "2327": {
+    "status": "analytical proof checked with independent physical controls",
+    "run_bound": "O(X^(7/9)*(log X)^(-1/2)) at the stated cutoff and threshold, for a fixed width, phase, sign and subset",
+    "local_boolean_scope": "local average, hence some start per phase separately, under the stated interval length condition",
+    "evidence_edges": [2295, 2303, 2316, 2323]
+  },
+  "effective_record": {
+    "pr": 2219,
+    "earliest_audited_s": 68,
+    "strict_ppm": "224.202340770387",
+    "later_s69_strict_ppm": "224.202035273588",
+    "s67_pending_pr": 2321,
+    "s67_sufficient_unproved_primitive_remainder": 53531111
+  },
+  "open": ["every-start critical bound", "H/log X true pair lower bound", "global pointwise conjecture", "literal rank-7 C/T", "H91 tenth"]
+}
