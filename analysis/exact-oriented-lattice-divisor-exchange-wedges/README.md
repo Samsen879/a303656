@@ -1,0 +1,10 @@
+# Certifying orientation-sensitive exact divisor-exchange lattice wedges
+
+Built an exact **orientation-preserving lattice certificate** for a declared divisor-exchange wedge. It replays the published \(70523/56795\) internal split from #2224 in a narrow chart with \(v=56795\), mark \(f=5\), and CRT class \(1\bmod416\). The unique lattice point reconstructs the published tag **1621374171**. Exact cancellation gives \((a,b,U)\equiv(6,20,4)\pmod{25}\), where the marked denominator cannot be inverted. This chart lies outside the continued-fraction inequality for its chosen modulus. It tests a different completeness method on the published witness. [Pinned #2224](https://github.com/Samsen879/a303656/pull/2224)
+
+For \(v=ft\), the checker uses the lattice \(u\equiv cft\pmod M\). A proposed basis must have **integral coordinates and determinant \(+1\) in the canonical lattice basis**. The wedge becomes a finite range of \(i\) with rational lower and upper lines for the second basis coordinate. A certificate partitions that range into affine runs. Checking the active lines at both endpoints proves they are active throughout a run. Exact floor sums count its integer points, and binary search in the prefix counts recovers each point by rank. Coprimality, both literal divisibilities, and the original oriented coordinate equations are checked afterward.
+
+The independent toy has **43 raw lattice points**. Two pass both divisor tests, and the original orientation retains only \(a=60\). A separate empty wedge covering **one billion denominators** has a one-run certificate. The verifier matched 240 direct enumerations under determinant-one shears and rotations. It rejected a wrong coset, a proper sublattice, orientation reversal, and a dropped run. The work covers the declared wedges only. I did not run the \(v_3(a)=0\) search or write to GitHub.
+
+
+Run `python3 -I -B -O lattice_join.py --verify fixtures.json`. All parser and certificate guards use explicit checks. The authenticated code and fixtures from the original compressed transport passed exact root replay. No new larger-window or unrestricted D=13 claim.
