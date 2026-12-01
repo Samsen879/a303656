@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 269 independently runs the complete fixed D=1 certificate in Lean 4.28.0 (#2265), checks #2262 full d=1 endpoint formula and scope, certifies #2266 all 43 ECPP stages for one excluded progression, and reproduces #2263/#2267 partial s=67 arithmetic. Effective best s=68, literal C and conjecture remain open.
+
 Wave 268 independently checks Lean 4.28.0 literal independence and both Gaussian representations #2254/#2260 (plus Python inert panel); audits the scoped physical Boolean bounds #2252/#2253 and original endpoints/weights; reproduces exact #2255 tower input. Best whole-window start s=68 (#2219); no pointwise resolution.
 
 Wave 267 independently runs Lean 4.28.0 for #2239 and the false diagonal control, reproduces #2238 parity caps (relative only), tests the #2241 finite ancestor theorem and exact three-row conflict, and matches #2242/#2237 literal D=13 controls and fourteen exact panel digests. Earliest verified full-window effective start remains s=68 (#2219). No pointwise resolution.

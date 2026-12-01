@@ -1,0 +1,3 @@
+Rebuilt both anchor addresses, exact quartics and Sylvester support; bit lengths: 832 402 1135 396
+Verified 43 exact ECPP stages bottom-up with separate scalar multiplication; leaf bits: 59
+Actual eight character pairs: [(1, 1), (1, 1), (-1, -1), (-1, -1), (-1, -1), (1, 1), (1, 1), (1, 1)]

@@ -1,0 +1,46 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'SevenRows.square' depends on axioms: [propext]
+'SevenRows.square_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.rational_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.certified_rows_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.value_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.nonnegative_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.signed_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.Native.recorded_rows' depends on axioms: [propext]
+'SevenRows.Native.rows_of_residues' depends on axioms: [propext]
+'SevenRows.Native.read_below_two' depends on axioms: [propext, Quot.sound]
+'SevenRows.Native.native_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.Native.wrong_last_mark_zero' depends on axioms: [propext]
+'PrimeValuation.prime_of_trial' depends on axioms: [propext, Quot.sound]
+'PrimeValuation.dvd_iff_le' depends on axioms: [propext, Quot.sound]
+'PrimeValuation.mul' depends on axioms: [propext, Quot.sound]
+'SevenRows.Native.marks_prime' depends on axioms: [propext, Quot.sound]
+'SevenRows.Native.native_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeValuation.composite_failure' depends on axioms: [propext, Quot.sound]
+'LiteralU.proper_spec' depends on axioms: [propext, Quot.sound]
+'LiteralU.factor_checks' depends on axioms: [propext]
+'LiteralU.recurrence_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralU.exact_quotients' does not depend on any axioms
+'LiteralU.height' does not depend on any axioms
+'LiteralU.heads' does not depend on any axioms
+'LiteralU.wrong_denominator_remainder' does not depend on any axioms
+'SevenRows.Native.literal_residues' does not depend on any axioms
+'SevenRows.Native.literal_positivity' depends on axioms: [propext]
+'SevenRows.Native.literal_remainder_at_target' depends on axioms: [propext, Quot.sound]
+'SevenRows.Native.literal_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralGeometry.normPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralGeometry.parity_and_positive' does not depend on any axioms
+'LiteralGeometry.literal_norms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralGeometry.both_representations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralGeometry.wrong_sign_does_not_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralGeometry.signed_control' does not depend on any axioms
+'SevenRows.Native.inert_prime' depends on axioms: [propext, Quot.sound]
+'SevenRows.Native.square_mod' does not depend on any axioms
+'SevenRows.Native.inert_residues' depends on axioms: [propext]
+'SevenRows.Native.marked_valuations' depends on axioms: [propext, Quot.sound]
+'SevenRows.Native.replacement_fails' depends on axioms: [propext, Quot.sound]
+'SevenRows.Native.original_d1_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+/tmp/tmp.uEyPiHNje6/WrongPrime.lean:9:2: error: Tactic `decide` proved that the proposition
+PASS: Lean rejected replacing 7 by 47 at c = 13260
+Python independently rebuilt U and obtained: [[1, 5, 1, 5, 1, 5, 1], [10, 3, 3, 1, 10, 3, 3], [12, 18, 12, 18, 12, 18, 12], [9, 10, 5, 17, 17, 17, 17], [10, 20, 13, 17, 10, 20, 13], [75001, 9973, 55662, 4590, 59915, 44734, 58963]]
+exit=0
