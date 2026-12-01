@@ -1,4 +1,4 @@
-The entire affine family \(d\equiv9\pmod{17}\) at the embedding \(i\equiv4\) is excluded, **with no height or denominator bound on \(c\)**. This includes the unique slope that cancels the leading coefficient of \(A+sB\). A separate global resultant identity gives a dyadic obstruction to the previous parameter that passed at 5, 17 and 37. The literal \(C\) and global \(T\) remain **UNKNOWN**.
+For global parameters in \(\mathbb Q(i)\), the entire affine family \(d\equiv9\pmod{17}\) at the embedding \(i\equiv4\) is excluded, **with no height or denominator bound on \(c\)**. This includes the unique slope that cancels the leading coefficient of \(A+sB\). A separate global resultant identity gives a dyadic obstruction to the previous parameter that passed at 5, 17 and 37. The literal \(C\) and global \(T\) remain **UNKNOWN**.
 
 ### The paired branch obstruction at 17
 
@@ -24,6 +24,8 @@ v_{17}(z_{\overline D}-r)=q+1 .
 Here \(q\ge1\) is finite by coprimality. If \(q=1\), the denominator ordinate has valuation \(1+2=3\). If \(q\ge2\), both roots have valuation 1, and their ordinates have consecutive valuations \(q+1,q+2\). In either case at least one ordinate is nonsquare.
 
 The same proof removes **all three** formerly surviving sectors with \(a=10\), namely \(b=9,11,12\), reducing the previous upper bound at \(+4\) from 24 to **21**. In particular, \(d=-[z^3]A/[z^2]B\) reduces to \(9\), so lowering the numerator to degree two cannot produce a paired solution.
+
+For a strictly local contrast, over \(\mathbb Q_{17}\) one can choose \(d=9\) and \(c=-A(r)/B(r)-9r\), with \(c\equiv163\bmod289\). Then both roots coincide with \(r\), so their ordinates are zero; all other residual factors give nonzero square ordinates. The global obstruction above uses that no global affine support of degree below six can contain this \(J\)-root.
 
 ### A resultant test independent of specialization degree
 
