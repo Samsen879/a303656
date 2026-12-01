@@ -1,0 +1,20 @@
+{
+  "id": "independent-rank",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-rank.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 20.382832,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-rank.stdout",
+    "sha256": "a7f097f4bf91f3111355a20b3b8939087d44fae8230b27b1425f2ed130f92071"
+  },
+  "stderr": {
+    "path": "receipts/independent-rank.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

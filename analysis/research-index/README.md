@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Verified actual H91 L+39 phase rank and five-prime finite density ceiling, one-free-prime capacity with a sharper 0.029787 one-orientation estimate, and direct primitive/nonprimitive Gram budget. No tenth positive or global zero-rate change.
+
 Verified H91 dyadic depth detection and kernel collision bound, step-divisor coprime blocks and split prime >850000, and genuine unweighted main-scale false/false population. No tenth positive, weighted decrement or global zero-rate change.
 
 Verified disjoint 7680 H91 kernel classes and 39 selected independent phase vectors, native small-mark lower-order barrier, and rank7 odd real-norm equivalence. No tenth positive, literal factor, or global zero-rate change.
