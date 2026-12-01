@@ -1,0 +1,18 @@
+{
+  "id": "pr-1944-gp",
+  "argv": [
+    "sh",
+    "run-gp.sh"
+  ],
+  "cwd": ".",
+  "wall_seconds": 4.490999,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1944-gp.stdout",
+    "sha256": "dde55b355b0246176b3cf6b5ef1e498ec327f8f68a05be1cc41c4746716cab0b"
+  },
+  "stderr": {
+    "path": "receipts/pr-1944-gp.stderr",
+    "sha256": "e2f35add863dcd4296b87079900cce71ce3a47b95029535c03c11c03dcbd5a82"
+  }
+}

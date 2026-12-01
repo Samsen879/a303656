@@ -1,5 +1,7 @@
 # 发布时增补
 
+**Wave 199:** Independent audit verified #1944 original Picard–Kummer iff and six PARI/GP Frobenius evaluations, #1945 exact pi/2 root upper bound and residual budget, #1943 cubic fixed-anchor gap and 101 veto. Seven portable receipts also replayed at root; GP receipt replayed on independent work runtime. Original T, tenth positive, nonroot covariance and global bounds remain open.
+
 **Wave 198:** Independently verified #1939 repeated H91 kernel gap strictly beyond factor 5/2, #1938 positive all-inert projection in fixed-panel successive limits, and #1941 common-root selector lowers that projection while retaining 42/43 of targets, with exact branch decomposition. Tenth positive, full covariance and global records unchanged.
 
 **Wave 197:** Independently verified #1929 actual divided-quotient pair lower/upper sieve, #1935 and #1932 exact negative conditional projections and fixed-panel tail scope, and #1933 known-support five-row uniqueness plus three exact companion slopes. Full covariance, sixth row and global records unchanged.

@@ -1,0 +1,220 @@
+{
+  "audited_heads": [
+    {
+      "number": 1944,
+      "head_sha": "6a56d019fded8439dfdb6e48a10f8e3856c00417",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1945,
+      "head_sha": "39278e7468c76441e321910df8e668a5a83552b9",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1943,
+      "head_sha": "3106122a8e988b667a530abf5bb04967ee6ed72a",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1642,
+      "head": "207892f0ae12d3948dc48536156de7716e1f02d7"
+    },
+    {
+      "pr": 1940,
+      "head": "4e4464ba5c3590a1910825b87f989440d66c7d4d"
+    },
+    {
+      "pr": 1939,
+      "head": "8533b1f43f34666b5a2f88700a3ab332e9ac614f"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1941,
+      "head": "bfe6fb818e043d6da121bef9f80aad40d915fccf"
+    },
+    {
+      "pr": 1938,
+      "head": "9a842d651f2436b2e9fa05e303a13c908f419865"
+    },
+    {
+      "pr": 1927,
+      "head": "a84ec4a5dd49d25fc36f2c1738896da74ffb0052"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "pr": 1944,
+      "dep": 1642,
+      "status": "diverged",
+      "ahead_by": 4,
+      "behind_by": 2
+    },
+    {
+      "pr": 1945,
+      "dep": 1941,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1945,
+      "dep": 1938,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1945,
+      "dep": 1927,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1943,
+      "dep": 1939,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "pr": 1943,
+      "dep": 1940,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "pr": 1943,
+      "dep": 1885,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    }
+  ],
+  "edges": {
+    "1944": {
+      "original_curve_and_picard_condition": [
+        1642
+      ]
+    },
+    "1945": {
+      "selector_and_residual_partition": [
+        1941
+      ],
+      "all_inert_kernel": [
+        1938
+      ],
+      "base_cell_and_first_mean": [
+        1927
+      ]
+    },
+    "1943": {
+      "cubic_method": [
+        1939
+      ],
+      "fixed_anchor_predecessor": [
+        1940
+      ],
+      "frozen_input": [
+        1885
+      ]
+    }
+  },
+  "results": {
+    "1944": {
+      "status": "abstract iff, source constants, actual GP counts and independent character words checked",
+      "actual_mordell_weil_target": "UNKNOWN",
+      "branch_degrees": [
+        27,
+        6
+      ],
+      "res_mod4": 3,
+      "target_words": {
+        "29": 20,
+        "37": 423
+      },
+      "required_reduction_2_orders": {
+        "29": 32,
+        "37": 4
+      },
+      "gp": "2.17.2, actual original Frobenius replay"
+    },
+    "1945": {
+      "status": "leading coefficient, local factors, moving-label convergence and root budgets checked",
+      "leading_upper_ratio": "pi/2",
+      "root_residual_average": [
+        "-12",
+        "12(pi/2-1)"
+      ],
+      "absolute_allowance_lt": "0.000151",
+      "upper_allowance_lt": "0.000087",
+      "extra_19_conditioning": false,
+      "nonroot_residual": "open"
+    },
+    "1943": {
+      "status": "new cubic range and four independent intervals checked; shorter range inherited",
+      "spacing": "t_prime > (5/2)t",
+      "same_anchored_k": true,
+      "reduced_denominator_cap": "2^E",
+      "interval_signs": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "large_anchor_veto": [
+        101,
+        46
+      ],
+      "protected": [
+        9,
+        47,
+        73
+      ]
+    }
+  },
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ]
+}

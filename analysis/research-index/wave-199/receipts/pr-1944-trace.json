@@ -1,0 +1,20 @@
+{
+  "id": "pr-1944-trace",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1944/rank7_theta_trace_corestriction.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.047958,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1944-trace.stdout",
+    "sha256": "b43f1b803d49c97a5fb00c08934c3e546be1cee3cd19360c04f108c97e933f43"
+  },
+  "stderr": {
+    "path": "receipts/pr-1944-trace.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
