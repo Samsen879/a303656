@@ -1,5 +1,7 @@
 # 发布时增补
 
+Independent proof verifies a strict positive native cross-pair decrement below π/2 in fixed open cells, without an explicit magnitude, covariance sign, or global zero-rate change. Verified the Matveev moving-offset cutoff and Xi bilateral carry constraints. All four receipts replayed.
+
 Independently verified both negligible rough Selberg strata, the effective Pell-cover cutoffs 97 and 98, and five exact shared-prime-power Xi CRT menu caps. Five receipts, all replayed. No tenth positive, sixth true Xi row, literal norm or global zero-rate change.
 
 Independent moving-shift π/2 Gram bound and sharp low-K scale, rational all-slope Pell-chart veto, and 243 distinct odd class projections. No residual sign, tenth positive, literal norm or global zero-rate change. Nine exact Git blobs, five receipts; root replayed four and independent reviewer also replayed PARI.
