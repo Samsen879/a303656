@@ -1,5 +1,7 @@
 # 发布时增补
 
+Wave 252: independently verified #2139 weighted projection refund and unchanged s=75 open target, #2140 exact N6 exchange release body domain and no-height controls, and #2141 literal C bridge and scoped floor. No unrestricted original seventh or C/T solution.
+
 Wave 251: independently verified #2138 real-X whole-window gates s=76 and s=77, #2136 rational k-cover, and both #2137 proper frozen covers. #2138 current draft 4bbe1026c11baefb0046abb09367da3cc0f48341 only adds archive and clarifies README. For a full replay of wave-251, materialize the missing archive/agent_endpoint/winner_bitset.csv from A303656_N1_76/agent_endpoint/winner_bitset.csv in the hash-pinned #2138 replay ZIP; its exact SHA-256 is 4c3ace3bbef1e691859bed234c80694d034171c554090b3353cc255b0da92ea5. The original independent manifest is unchanged. #2060 asymptotic unchanged.
 
 Wave 250: independently verified #2134 actual signed discrepancy in the fixed-W gcd-one chamber, #2132 unbalanced smooth support and exact CRT scale, #2133 one-move frozen-coordinate crossings, and #2135 rational family and denominator conditions. #2135 now explicitly limits the residue multiplicity rule to nonzero reductions (head 839a8e44224e299fe621cd4b8541b7b02ddf8297).

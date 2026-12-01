@@ -1,0 +1,20 @@
+{
+  "id": "pr2139",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2139/verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.107228,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2139.stdout",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "receipts/pr2139.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

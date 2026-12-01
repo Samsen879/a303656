@@ -1,0 +1,21 @@
+{
+  "id": "n6-compare",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "n6-compare.py",
+    "/workspace/shared/a303656_web2_1125/N6/evidence/n6"
+  ],
+  "cwd": ".",
+  "wall_seconds": 9.152978,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/n6-compare.stdout",
+    "sha256": "a162275513795afac4444dd6548874302295f943009e1848203c4f87ef30deb4"
+  },
+  "stderr": {
+    "path": "receipts/n6-compare.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
