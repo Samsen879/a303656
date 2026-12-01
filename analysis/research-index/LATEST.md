@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 310 independently verifies #2463's 152 exact empty tangent-line ranges, excluding both signs of 3^45660−1 fixed-stock magnitudes, and its distinct wider occupancy ceilings 112, 608, 9,728 (not exclusions). It verifies #2461's original Q4 exterior/narrow transitions (relative −13/4000) and high-gcd interior (−23/4000), not the low-gcd interior or all Boolean starts.
+
 Wave 309 independently verifies #2458's original s=61 strict whole-window caps (224.203248213459 ppm safe and 224.203100170913 ppm with the separate physical input), two complete directed tail meshes and exact terminal refund. It proves the precise #2456/#2459 relation: the rational-center range misses 28 C² magnitudes, and the signed tangent method excludes all of them by 48 empty integer line ranges. No global D=13 or pointwise bound.
 
 Wave 308 independently verifies #2454's distinct 3550 physical 224.202653929351 ppm and 3650 safe 224.202744834915 ppm whole-window bounds, with both complete directed mixed-tail meshes and actual log-Z inflation guard. #2457's four exact controls and seven-anchor bounded ledger independently replay, including two actual new two-row points but not new seven-row witnesses.

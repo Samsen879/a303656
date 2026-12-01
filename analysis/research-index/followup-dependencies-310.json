@@ -1,0 +1,24 @@
+{
+  "previous": "followup-dependencies-309.json",
+  "not_git_ancestry": true,
+  "verified": {
+    "2461": "aab3606c0526db559b82fda3b76d6732b0764b07",
+    "2463": "7e8d1093ed733291a8539973f2d16936c6bf080d"
+  },
+  "release_side_followups": {
+    "2461": [
+      "2409",
+      "2415",
+      "2426",
+      "2430",
+      "2431",
+      "2434",
+      "2276"
+    ],
+    "2463": [
+      "2459",
+      "2444",
+      "1912"
+    ]
+  }
+}
