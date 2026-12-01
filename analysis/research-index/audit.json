@@ -6333,6 +6333,33 @@
           "kind": "different integer descent obstruction"
         }
       ]
+    },
+    {
+      "wave": 152,
+      "manifest": "wave-152/manifest.json",
+      "source_map": "wave-152/source-map.json",
+      "verified": [
+        1722,
+        1723,
+        1724
+      ],
+      "release_side_followups": [
+        {
+          "from": 1722,
+          "to": 1718,
+          "kind": "original factor signatures"
+        },
+        {
+          "from": 1723,
+          "to": 1720,
+          "kind": "special order structure"
+        },
+        {
+          "from": 1724,
+          "to": 1717,
+          "kind": "integer center reconstruction"
+        }
+      ]
     }
   ]
 }

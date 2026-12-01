@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+**Wave 152 independently replayed.** #1724 excludes four same-center slope families (not off-center squares); #1723 verifies conditional unbounded-row local positivity for two asymmetric-order shapes; #1722 independently enumerates 30 signatures and verifies both literal extraneous-prime vetoes. Eight pins and four full receipts replayed; no new actual integer global claim.
+
 **Wave 151 independently replayed.** #1719 bounded total orthogonal denominator rules out descent below 2370 through exact 201-bit endpoint; #1720 verifies special-seed frontier and conditional forest controls, with 947 explicitly artificial; #1721 verifies every actual integral descent has |au+bv|>2^275, while the 397-bit rational rotation is not integral. Six fixed pins and four full receipts replayed. Literal C/T and global integer rates remain open.
 
 **Wave 150 independently replayed.** #1715 verifies the maximal safe closure and 90.13% finite table reduction, including actual valuation two at 43. #1717 verifies the unique primitive boundary coordinate and nonintegral G, and #1718 verifies the original all-block finite signature. Neither yields a new actual integer witness. All eight pins and four receipts were replayed.

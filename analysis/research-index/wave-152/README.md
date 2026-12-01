@@ -1,0 +1,33 @@
+# A303656 independent audit · Wave 152
+
+## #1724 · Four complete fixed-slope center exclusions
+
+**Verified for equality to the matched center f=G², with arbitrary integer Z,x,w.** Put λ=L/n and ε=100B²/n, so λ²=11+ε. With y=10hτ and h=1/λ, the quadratic expansion of N(T) gives the top three coefficients of the original quartic. Matching them gives
+G=λN+(c−εN−εy²)/(2λ), where c=100Z²+18.
+Writing V=G−λ(N−y²) and N=(n/B²)((Z+τ)²+κ²) yields V=h(9+11y²/2−50κ²)−10yZ. Subtracting G² then gives f−G²=11y⁴+cy²−4−V². A separate polynomial convolution verifies the same coefficient matching in the executable controls.
+
+At p∤10Bd and e=v_p(g)>0, the valuations of L and h are e because 100B²+11n is a unit. The squared μ coefficient of y=10Bgμ/L−10hZ is congruent to 1/d mod p^(2e). Its cross term has valuation at least e, so (μ²/d−y²)/h is integral. The only remaining potentially nonintegral term of G is J² times (50+11α)/((100+11α)dh), of coefficient valuation −e. This proves the exact equivalence 2v_p(J)≥e for G to be p-integral. If it fails, G² has negative valuation. If it holds and e is odd, then v_p(hκ²)≥1. Thus V≡−10yZ mod p, and its square cancels the complete Z-dependent part of the residual modulo p.
+
+For the slopes (12768,1710)/2297, (12882,0)/2297, (11704,5054)/2297 and (16472,6106)/3061, the corresponding primes are 3,3,7,71 and e=1 in all four cases. The residual polynomial 11y⁴+18y²−4 has no root at each indicated prime. The independent checker exhausts the residues of x,w for three test Z values as an extra control. The quantified conclusion uses the algebraic reduction for all Z.
+
+The frozen protected target was also regenerated from the literal Pell exponents with a separate powering algorithm. Its residual vanishes mod 2297⁴, while (f,G)≡(1,0) mod 3. Thus screening the square class of f alone would miss the veto. The w+20 control independently gives a matched center of valuation −1 at 3. The frozen replay covers the prior nine integer positives and 47 negative blocks. The four-slope conclusion also applies wherever a near-root argument forces the same G. Square roots outside that equality regime and a tenth actual integer positive remain open.
+
+## #1723 · Conditional local positivity without a row-count cap
+
+**Verified under the two stated asymmetric order hypotheses for the 71 and 179 slices mod 216.** Fix the 3- and 5-primary blocks. They have no own active rows in the model. Process every other exponent prime in increasing order. An ordinary ℓ gate depends modulo ℓ only on smaller-prime reads. At a root a unit-lifting axis gives a first digit solving modulo ℓ² and a second avoiding the unique bad ℓ³ digit. Fixing the first two digits on both axes therefore suffices while retaining every deeper free digit. For a special row of long depth a on ℓ, the remaining long-axis ℓ digits give ℓ^(a−2) distinct residues in that axis order, for every fixed assignment of the other free coordinates. Its avoid-root condition deletes at most an ℓ^(2−a) fraction.
+
+Every actual simultaneous-Wieferich candidate has p² dividing the short base raised to its mod-p order, by the p-unit exponent multiple relating that order to p−1. That order divides 15ℓ^(a−Δ). Counting distinct p² factors of the product of the two short-order integers for bases 9 and 25, and using p>2ℓ^a, gives the bound 15 log(225)·ℓ^(a−Δ)/(2a log ℓ) on candidates in the layer. Thus the sum of deleted fractions on the entire block is bounded by 15 log(225)/(2 log ℓ) times the sum of ℓ^(2−Δ)/a. No independence among rows is used. In the first condition, pair a=7,8 then 9,10 and so on, use 1/a≤1/7 and compare to a geometric series. The bound is at most 15/98. In the second, ℓ^(2−Δ)≤1/a and the integral of x^−2 from 23 gives 45/46. Both bounds are strictly below one uniformly for ℓ≥7.
+
+The block construction keeps every old condition intact, since later blocks cannot change earlier own primes or the bounded external reads of the already treated special rows. Every finite prefix has positive mass by choosing finitely many consistent digits. The fixed-array almost-sure Haar statement uses the earlier finite-absorption theorem. The hypotheses restrict order shape, not a prescribed numerical count of special or ordinary rows. Balanced short and long depths, arbitrary actual special rows, and integer zero rate remain open here.
+
+At artificial avoid-root prime 72031 the independent CRT and exact order calculation give n=4500136727, orders 36015 and 735, and 48 of 49 distinct labels surviving. All 49 lifts have 7 valuation exactly two. The base-3 and base-5 Wieferich powers modulo 72031² are 5057152449 and 1871293350, neither 1. This control only tests native deep-digit capacity.
+
+## #1722 · Extraneous prime factors in the actual even leg
+
+**Verified in the original C=1 block family with W3 absent.** The earlier height and coprimality constraints select W1, exclude W17 and fix the normalized exponent drift. The earlier 73 gate excludes j=0 when W3 is absent. Let T=3⁸ and J=T²−T+1. Its factors 97,577,769 all give T exact order six. Since 8721≡3 mod 6, T^8721≡−1 modulo each factor, proving J|B and gcd(J,A)=1 on the exact input. Both legs use only blocks coprime to these primes when W3 is absent. Therefore the equality of squared oriented ratio to one gives actual p|r, contradicting r|A.
+
+The independent verifier reconstructs all 16 blocks by Möbius inversion on T^e+1 and derives the ratio directly from the normalized block products. It exhausts all 30 signed reads (k,j,l) with k from −2 to 2, j=±1 and l=−1,0,1. The only hits are (−2,−1,0) at 97 and (2,1,−1) at 769. The first uses the literal T root: replacing it by 1−T makes the corresponding gcd one. All neutral block assignments preserve the hits. The frozen replay checks height and depth controls; the independent checker also exhausts the mod-73² unit G residues for the two actual block assignments. It recovers the local residues 1177 and 76 and exact A residues 88 mod 97 and 760 mod 769, with B divisible by both corresponding odd legs. Both examples therefore fail actual even-leg divisibility. The other signatures and W3-present branches are outside these two vetoes. Fixed Xi and a sixth actual original Fano row remain open, with five rows still the established record.
+
+## Reproduction and retained index
+
+Run python3 -I -B check.py --full in this directory with Python 3 and Node.js. It verifies eight pinned Git blobs and four local receipts, then repeats all commands with exact stream comparison. The source map separates frozen inputs from mathematical dependencies; Git ancestry was not inferred. Historical #367, #356, #693 and #765–774 and global #1529/#1629 carry forward.

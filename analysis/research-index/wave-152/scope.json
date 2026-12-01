@@ -1,0 +1,143 @@
+{
+  "wave": 152,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1722": {
+      "head": "74d7ca7033adfb9c294429a039d540afcdfb19ad",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "two full signatures vetoed by actual integer divisibility in W3-absent C=1 block family",
+      "tested_signatures": 30,
+      "forced_primes": [
+        97,
+        769
+      ],
+      "A_residues": [
+        88,
+        760
+      ],
+      "local_G_mod_73_squared": [
+        1177,
+        76
+      ],
+      "fixed_Xi": "UNKNOWN",
+      "best_actual_Fano_rows": 5
+    },
+    "1723": {
+      "head": "8a065331095b6d68db7f6432045c4584c1eee80c",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "conditional finite positive support and per-fixed-array Haar conclusion without numerical cap on ordinary or special rows",
+      "slices_mod216": [
+        71,
+        179
+      ],
+      "budget_caps": [
+        "15/98",
+        "45/46"
+      ],
+      "toy_prime": 72031,
+      "toy_is_simultaneous_wieferich": false,
+      "toy_support": "48/49",
+      "actual_integer_zero_rate": "open"
+    },
+    "1724": {
+      "head": "d9f153a1b825815b59851922fc4ac74500ba0cbe",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "four complete literal fixed slope exclusions for equality to the matched center only",
+      "slopes_AC_B": [
+        [
+          12768,
+          1710,
+          2297
+        ],
+        [
+          12882,
+          0,
+          2297
+        ],
+        [
+          11704,
+          5054,
+          2297
+        ],
+        [
+          16472,
+          6106,
+          3061
+        ]
+      ],
+      "obstruction_primes": [
+        3,
+        3,
+        7,
+        71
+      ],
+      "all_integer_Z_x_w": true,
+      "control_passing_power": "2297^4",
+      "control_f_G_mod3": [
+        1,
+        0
+      ],
+      "control_perturbed_center_v3": -1,
+      "tenth_integer_positive": "open"
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1724,
+      "to": 1717,
+      "head": "c972c9a8812e44acecabd4c681f4ed5fe4a4e1c4",
+      "kind": "mathematical",
+      "scope": "matching-center coordinates and exact residual identity"
+    },
+    {
+      "from": 1724,
+      "to": 1693,
+      "head": "afa6c5afcb49dcf86794a66742e91b4084f615c0",
+      "kind": "mathematical",
+      "scope": "original affine coefficient matching and denominator treatment"
+    },
+    {
+      "from": 1724,
+      "to": "sources/1724/verify_frozen.py",
+      "kind": "frozen_replay_input",
+      "scope": "48 rows, 22 bans and integer Pell progression"
+    },
+    {
+      "from": 1724,
+      "to": "sources/1724/verify_nine.py",
+      "kind": "frozen_replay_input",
+      "scope": "nine established positive and 47 negative integer controls"
+    },
+    {
+      "from": 1723,
+      "to": 1684,
+      "head": "0e4be2b37fc484d6853b79b950c81901f709e3b6",
+      "kind": "mathematical",
+      "scope": "finite absorption to almost-sure positivity for a fixed zero array"
+    },
+    {
+      "from": 1722,
+      "to": 1718,
+      "head": "8e87bdac11601db3645ebf085466194d06df7961",
+      "kind": "mathematical",
+      "scope": "C=1 original block normalization, W1 inclusion, W17 exclusion and W3-absent j=0 veto"
+    }
+  ],
+  "git_ancestry_audited": false,
+  "retained_asymptotic": 1529,
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}
