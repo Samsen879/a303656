@@ -1,0 +1,20 @@
+{
+  "id": "pr2163-verify_middle",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2163/verify_middle.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.045291,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2163-verify_middle.stdout",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "receipts/pr2163-verify_middle.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

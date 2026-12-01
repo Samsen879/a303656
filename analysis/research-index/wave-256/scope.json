@@ -1,0 +1,29 @@
+{
+  "wave": 256,
+  "predecessor": 255,
+  "audited_heads": {
+    "2153": "3b235ef29531baf4f3b131830c0bf2abacedc315",
+    "2156": "8b0e4df42c2d32f31e342842e734e2e1b60c8ec7",
+    "2163": "10428b86323a799f17b1daabfeb17ac5829d654e",
+    "2157": "4270c96b6d5e198b2566fee4460c04475824e06f",
+    "2160": "2ce06893666ff90a1beadfab394eeb1d294a8000"
+  },
+  "dependencies": {
+    "2153": {"proof":[2138,2139,2150], "scope":"global prime-level absences, squarefree outer products, all retained layers"},
+    "2156": {"proof":[2138,2139], "scope":"all shell layers including occupied-label tests; relative multiplier at most 2^(2^64) for physical transfer"},
+    "2163": {"proof":[2138,2139,2156], "comparison":[2153,2148], "scope":"shell plus retained depths plus qualified middle sector and full far sector at same fixed physical cutoff"},
+    "2157": {"proof":[2143,2154], "scope":"squarefree short moduli, bounded separated weights, two physical endpoints and exact remainder gcd"},
+    "2160": {"proof":[2154,2157], "scope":"gcd-averaged signed reciprocal rectangle plus support-dropping control on the native cell"}
+  },
+  "controls": {
+    "2153": {"global_missing_ceiling":"9e-17", "one_hole_prime":"12396212017532818687319", "one_hole_ceiling":"4.725e-66"},
+    "2156": {"periodic_shell_ceiling":"4.61e-16","physical_shell_ceiling":"4.62e-16"},
+    "2163": {"depth_two_primes_replayed":4200, "simultaneous_depth_two_hits":0, "middle_ceiling":"1.25e-18", "far_ceiling":"1.07e-20", "physical_combined_ceiling":"4.700e-16", "ledger_required":"4.703904064473635e-16 approximately", "strict_shortfall_more_than":"3.90e-19"},
+    "2157": {"rectangle":["(0.370,0.371]","(0.640,0.641]"],"physical_error_exponent":"0.94"},
+    "2160": {"rectangle":["(0.390,0.391]","(0.790,0.791]"],"physical_error_exponent":"0.992","support_dropped_error_exponent":"0.8","exact_control":[5,5,-4]}
+  },
+  "historical_priority": [367,356,693,"765–774"],
+  "best_asymptotic_pr": 2060,
+  "effective": {"pr":2138,"s76_ppm":"224.202358692674","s77_ppm":"224.202201611838","s75":"OPEN"},
+  "open": ["unqualified middle primes in the fixed projection","larger arbitrary-test cutoffs","adequate s75 refund","full signed long-product expansion","support-preserving switched estimate","full Boolean pair estimate","literal C/T","unrestricted D=1 seventh","H91 original tenth","global zero rate"]
+}

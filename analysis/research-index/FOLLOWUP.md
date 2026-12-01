@@ -1,5 +1,7 @@
 # 发布时增补
 
+Verified all-retained-layer shell, prime-power collision and physical transfer; verified reciprocal floors, gcd averaging and the literal support-drop control.
+
 Independently verified the full two-support periodic cover, the J/K exact containment and exclusion, and the corrected native signed rectangle.
 
 Independently verified two bounded-refund ledgers, one strictly positive physical transfer, the 206-bit residual factorization, and the finite two-prime branch bounds.
