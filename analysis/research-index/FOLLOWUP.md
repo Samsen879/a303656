@@ -1,5 +1,7 @@
 # 发布时增补
 
+Wave 218: #2050 depth-eight first Newton segment forces an unramified quadratic cluster with odd actual ordinate valuation. This excludes depth eight under the genuine positive support hypotheses. No decision for literal C/T and no change to H91 or global bounds.
+
 Wave 217: independently reproduced all 14 new literal D=1 five-row targets and exact 744 pair census; 22 certified targets in inventory and no sixth in the tested families. Verified #2046 positive sextic sign under the literal local constraints and #2047/#2048 precise cover obstructions. No change to H91 9/47/e73, original rank-7 C/T UNKNOWN, or global bounds.
 
 Wave 216: verified the scoped #2042 lifted lock and exact unlocked control; #2043 five-prime progression and real inert failure; #2044 depth-two sign and valuation restrictions; and #2045 unique real quadratic constant class plus nonsplit cover. No change to the protected H91 record, the literal rank-7 UNKNOWN status, or the established global bounds.

@@ -9114,6 +9114,28 @@
           2048
         ]
       ]
+    },
+    {
+      "wave": 218,
+      "manifest": "wave-218/manifest.json",
+      "source_map": "wave-218/source-map.json",
+      "verified": [
+        2050
+      ],
+      "release_side_followups": [
+        [
+          2044,
+          2050
+        ],
+        [
+          2046,
+          2050
+        ],
+        [
+          2050,
+          "independent_depth_eight_exclusion"
+        ]
+      ]
     }
   ]
 }
