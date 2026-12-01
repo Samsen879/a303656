@@ -1,0 +1,18 @@
+{
+  "id": "pr-1906",
+  "argv": [
+    "node",
+    "sources/1906/check.js"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.208915,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1906.stdout",
+    "sha256": "0b753efe34e97fab6ddbbbae91352de1d69cd9b7666b9fc5b7a9470c6603f7e2"
+  },
+  "stderr": {
+    "path": "receipts/pr-1906.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

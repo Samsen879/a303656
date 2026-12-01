@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Verified exact pairwise H91 prime-power gcd, true four-prime native depth support, and sharp deep-square L2 norm decay. No H91 tenth positive, whole covariance sign or global zero-rate change.
+
 Verified H91 square-root growth of independent squareclasses, exact triple gcd at every prime power, and new definite rank7 norm donor prime and all-height exponent-one exclusion. No tenth positive, literal C/T decision, or global zero-rate change.
 
 Verified mixed H91 characters and rank L+43, growing true native b₂ 7-adic crossover including fixed-window counts, and exact SOS restriction budget. No tenth positive, total covariance sign, or global rate change.

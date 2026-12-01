@@ -7949,6 +7949,45 @@
           ]
         }
       }
+    },
+    {
+      "wave": 192,
+      "manifest": "wave-192/manifest.json",
+      "source_map": "wave-192/source-map.json",
+      "verified": [
+        1908,
+        1906,
+        1909
+      ],
+      "release_side_followups": {
+        "1906": {
+          "native_input": [
+            1819
+          ],
+          "one_prime_predecessor": [
+            1900
+          ]
+        },
+        "1908": {
+          "protected_replay": [
+            1885
+          ],
+          "triple_comparison": [
+            1905
+          ]
+        },
+        "1909": {
+          "native_input": [
+            1819
+          ],
+          "stripped_order_predecessor": [
+            1906
+          ],
+          "true_square_strata": [
+            1869
+          ]
+        }
+      }
     }
   ]
 }

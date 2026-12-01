@@ -1,0 +1,20 @@
+{
+  "id": "independent-native",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-native.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.018773,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-native.stdout",
+    "sha256": "0b0ad40ae01d5552b8415cf1360125128186aed0cdeb2ce1c0a9dde8777898ed"
+  },
+  "stderr": {
+    "path": "receipts/independent-native.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

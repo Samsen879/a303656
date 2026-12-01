@@ -1,0 +1,198 @@
+{
+  "audited_heads": [
+    {
+      "number": 1908,
+      "head_sha": "2b238f65a83076cdfd1ebc6b2f95b8c1cf681306",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1906,
+      "head_sha": "be1866f1271e26f08ce8b3caa7303fdb4489fc41",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1909,
+      "head_sha": "b61ee3154615055bac43a4973e95f758fd5791ea",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0"
+    },
+    {
+      "pr": 1869,
+      "head": "1139fabe31e1e172b92fd4a6ad20c92a6bea19ce"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1900,
+      "head": "7b7fadd2f3879a0328768238167df66a3ae69986"
+    },
+    {
+      "pr": 1905,
+      "head": "bb6c34ab133091b2beb8c7dc1e0fcefd06dbe8d6"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "git_comparisons": [
+    {
+      "pr": 1908,
+      "dep": 1905,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "pr": 1908,
+      "dep": 1885,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1906,
+      "dep": 1900,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1906,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1909,
+      "dep": 1906,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1909,
+      "dep": 1869,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1909,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "edges": {
+    "1908": {
+      "protected_replay": [
+        1885
+      ],
+      "triple_comparison": [
+        1905
+      ]
+    },
+    "1906": {
+      "native_input": [
+        1819
+      ],
+      "one_prime_predecessor": [
+        1900
+      ]
+    },
+    "1909": {
+      "native_input": [
+        1819
+      ],
+      "stripped_order_predecessor": [
+        1906
+      ],
+      "true_square_strata": [
+        1869
+      ]
+    }
+  },
+  "results": {
+    "1908": {
+      "status": "all-prime-power proof plus complete independent cross-address reconstruction",
+      "same_root_factor": "gcd(F_t,Z_(Sd))",
+      "inverse_factor": "gcd(F_t,Z_(2E+S(2t+d)))",
+      "cross_factor": "gcd(abs(C(X_g)),L)/10",
+      "addresses_3061": [
+        208,
+        1445
+      ],
+      "addresses_3061_squared": [
+        1400105,
+        1525353
+      ],
+      "next_power_excluded": true
+    },
+    "1906": {
+      "status": "shared lift, true moment and uniform stripped orders independently checked",
+      "primes": [
+        7,
+        11,
+        19,
+        31
+      ],
+      "base_period": 45,
+      "frozen_digit_prime": 11,
+      "growth": "W<=(log X)^(1-epsilon)",
+      "depth_vector_count": "gg (log log X)^4 on a positive fraction",
+      "odd_scope": "selected labels only",
+      "global_update": false
+    },
+    "1909": {
+      "status": "analytic sharp L2 tail audited with independent physical exact controls",
+      "range": "2<=R<=(log X)^(1-epsilon)",
+      "norm": "asymp (log(2R))^3/R",
+      "projection_error": "O((log(2R))^3/R)",
+      "global_update": false
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ]
+}
