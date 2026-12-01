@@ -1,0 +1,17 @@
+{
+  "wave": 264,
+  "heads": {
+    "2222": "d277a01f5492c56e062fc3a29c7e64380c0ef127",
+    "2221": "072e62f91198764535284629d252bcf6a2ab2b9a",
+    "2220_requested": "b62ef7838fe1881e292dc7c7891e61f1b1942dc1",
+    "2220_current": "fe013cb1cc976620bddca2e050e4cf45da601a5c",
+    "2212_batch": "36611e31fc0a300ec8af5f792f2a2d633b142b1f"
+  },
+  "H91": {"every_depth": true, "finite_independent_depths": 10, "unitary_prime": 1621, "inert_cofactor_countercontrol": 1439},
+  "dual": {"reduced_q_exponent": "0.481", "nonzero_slice_exponent": "0.999", "complete_correlation": "open"},
+  "fixed_D1": {"minus_states": 32, "budget_2_candidates": 8, "budget_3_candidates": 12, "winner_tag": 2228068315, "minimum_plus_refinements": 3},
+  "literal_multiplier": {"max_abs_e": "1499578102113291259989865212847", "abs_q_cutoff_exponent": 40334, "successor_open": [695, 564]},
+  "historical_priorities": [367, 356, 693, "765–774"],
+  "global_records": {"asymptotic": 2060, "effective": 2219},
+  "remote_writes": false
+}

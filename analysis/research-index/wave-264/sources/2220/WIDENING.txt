@@ -1,0 +1,50 @@
+Use the split_cost.py from the previously authenticated bundle.
+This add-on has no dependencies beyond that file and Python 3.10+.
+
+  echo '505b1d59bda1228ec191390e7d3869967f09bb874330a2205e9a9e4bb8e414a0  split_cost.py' | sha256sum -c -
+  python3 -B -O widen.py
+
+allocations(A,anchor,primes,modes) verifies the named primes by trial
+division, records the actual valuations of A and anchor, and checks
+every allowed coordinate transfer against the available valuations.
+The complementary coordinate comes from the same fixed product A.
+The exact exponent vector determines both coordinates and only
+duplicate exact vectors are merged at minimum cost. There is no
+assumption that this declared mode menu enumerates the divisors of A.
+
+cover(table,S,lo,hi,core,groups,M,heads,budget,proof) uses the supplied
+verified table and the same plus group contract as split_cost.py.
+All plus products must be units mod 2M. Fixed U head residues are
+mod M. Budget includes minus mode and plus product costs. The chart
+keeps any additional physical predicate as an exact final test.
+obstruction replays coverage and applies that predicate to every hit.
+
+For K=a^2+b^2 the necessary K+2S<=2hi follows from d*(S/d)=S.
+Write s=K mod 2M, delta=(K-s)/2 and V=(s+d^2+(S/d)^2)/2. The
+head tests use s and d modulo 2M, since d is invertible there. An
+allocation has the exact height window lo-delta<=V<=hi-delta.
+Group intervals by s for the join only. Sweep each group to obtain
+disjoint intervals labelled by the minimum active allocation cost.
+On a segment with minimum c, a plus choice of cost b fits some
+allocation precisely when b+c is within budget. The join uses the
+pinned rank verifier on that segment. Its proof checks the adjacent
+ranks in each eligible quotient-class bucket, and the add-on checks
+every segment key against the exact sweep. Every exact row is
+retained for the final pairing and predicate. This is not counting
+arbitrary shifts as independent. Segment and half-stock counts
+can still be large, and the head modulus is explicitly enumerated.
+
+The actual family varies one copy of each of the five declared
+minus prime pairs in widen.PAIRS, fixing all other choices/phases.
+All swaps have zero cost in this replay, so the minimum is the
+number of the original three plus splits. Results: 32 minus states;
+16 height prunes; 8 empty head classes; 2 shared interval joins;
+8 budget-two and 12 budget-three exact physical pairs before the
+final test. The original mask 0 is the only final survivor.
+The least a in its head bucket is mask 10, which fails. Replacing
+a bucket by a representative would therefore give a false exclusion.
+The tiny 105/385 chart has minimum cost one with d=11 and d=35.
+The tangent at K+2S=2hi is retained. The nonunit control compares
+d=32 and 96 with S=96 mod 16; their physical quotients are 3 and 1.
+The unit precondition rejects this chart instead of aliasing them.
+No whole-stock or global minimality statement follows.

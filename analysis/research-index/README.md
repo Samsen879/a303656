@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+**Wave 264:** independent replays of #2222 full old-modulus veto and every-depth new ladder, #2221 separated-weight physical high-dual slice, widened #2220 fixed-chart min-three, and exact literal #2212 batch cap.
+
 **Wave 263:** independently verified the literal #2212 312-bit ECPP certificate and larger cap, #2217 true original D=13 five-row integer, #2218 actual frozen-phase constraints and nonfrozen controls, and #2220 original fixed-chart min-three refinement.
 
 **Wave 262:** independently verified #2219 s=68/s=69 actual-window bounds and #2213 original gap-24 Boolean entrance and a scoped second-order strip. Read wave-262-provision.md for the clean proof summary and exact external archive.
