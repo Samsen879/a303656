@@ -1,0 +1,162 @@
+{
+  "audited_heads": [
+    {
+      "number": 1911,
+      "head_sha": "47227e8c9805d8d4fcce2f5542850f5c63164dff",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1912,
+      "head_sha": "f324e758c198af5167200ffcc394164373fe034c",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1907,
+      "head_sha": "3ac8dff88a84e4425d444bc35d6cfae83bd349e4",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1883,
+      "head": "89664c2cb7a1d5bf57ed696e2027f79c365e609a"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1890,
+      "head": "f28a74fabbf85384d7a397c63cef55e0263278cb"
+    },
+    {
+      "pr": 1903,
+      "head": "00e018667dad77948bc3ddbfe8694db2616ec58a"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "git_comparisons": [
+    {
+      "pr": 1911,
+      "dep": 1885,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1912,
+      "dep": 1883,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1912,
+      "dep": 1890,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1907,
+      "dep": 1903,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "edges": {
+    "1911": {
+      "protected_replay": [
+        1885
+      ]
+    },
+    "1912": {
+      "accepted_slope_context": [
+        1883
+      ],
+      "prior_exchange_comparison": [
+        1890
+      ]
+    },
+    "1907": {
+      "certified_donor_and_exponent_one": [
+        1903
+      ]
+    }
+  },
+  "results": {
+    "1911": {
+      "status": "integral orbit proof and independent Gaussian plus exhaustive controls",
+      "scope": "nonzero even Z",
+      "determinant": -11,
+      "criterion": "T/11<D<=floor(T/2), J^2=11*D^2-T*D-1",
+      "optional_mod5": [
+        2,
+        0
+      ],
+      "off_orbit_positive": 1444608,
+      "off_orbit_negative": 325248
+    },
+    "1912": {
+      "status": "both complete local joins executed, independent DP and branch menus",
+      "D": 13,
+      "plus_divisor": "accepted fixed",
+      "blocks": 71,
+      "heads": 32,
+      "budget_each_half": 6,
+      "distinct_assignments_each_panel": 157440805199872,
+      "six_panel_hits": [
+        0,
+        0
+      ],
+      "five_panel_hits": 399,
+      "five_physical_witnesses": 1,
+      "full_independent_engine": true
+    },
+    "1907": {
+      "status": "literal even-norm proof, exact residue and control replay",
+      "nonscalar_exponent_two_implies_proper_factor": true,
+      "factor_bits_upper": 407,
+      "primitive_literal_excluded": true,
+      "C_T": "UNKNOWN"
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ]
+}

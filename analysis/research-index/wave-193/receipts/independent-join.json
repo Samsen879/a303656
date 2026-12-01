@@ -1,0 +1,18 @@
+{
+  "id": "independent-join",
+  "argv": [
+    "bash",
+    "independent-join.sh"
+  ],
+  "cwd": ".",
+  "wall_seconds": 83.416945,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-join.stdout",
+    "sha256": "0bf17730e8fb7bf4648e361f7651fa5ecfa227bf5ae44f5e13f16b0f150cffc6"
+  },
+  "stderr": {
+    "path": "receipts/independent-join.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

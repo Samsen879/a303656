@@ -1,0 +1,18 @@
+{
+  "id": "pr-1912",
+  "argv": [
+    "bash",
+    "replay-join.sh"
+  ],
+  "cwd": ".",
+  "wall_seconds": 94.52927,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1912.stdout",
+    "sha256": "0bf17730e8fb7bf4648e361f7651fa5ecfa227bf5ae44f5e13f16b0f150cffc6"
+  },
+  "stderr": {
+    "path": "receipts/pr-1912.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

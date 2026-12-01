@@ -7988,6 +7988,36 @@
           ]
         }
       }
+    },
+    {
+      "wave": 193,
+      "manifest": "wave-193/manifest.json",
+      "source_map": "wave-193/source-map.json",
+      "verified": [
+        1911,
+        1912,
+        1907
+      ],
+      "release_side_followups": {
+        "1907": {
+          "certified_donor_and_exponent_one": [
+            1903
+          ]
+        },
+        "1911": {
+          "protected_replay": [
+            1885
+          ]
+        },
+        "1912": {
+          "accepted_slope_context": [
+            1883
+          ],
+          "prior_exchange_comparison": [
+            1890
+          ]
+        }
+      }
     }
   ]
 }
