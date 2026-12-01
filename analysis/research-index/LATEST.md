@@ -1,5 +1,11 @@
 # A303656 最新研究索引
 
+## Wave 234 | verified direct quadratic soft test
+
+[Wave 234](wave-234/README.md) verifies #2073 for every real X≥2^(2^145), strict true whole-window cap **224.202233306763 ppm**, and the separate 148 gate with the old head and tail. It independently checks #2072's exact one-axis sharp class criterion and the exact 2447 torsion valuation annex. #2060 remains the asymptotic record. No global zero rate.
+
+Next root-verified drafts: [#2077](https://github.com/Samsen879/a303656/pull/2077) (earlier effective onset 135, strict cap 224.202294756853 ppm, weaker than #2073 at common X), [#2074](https://github.com/Samsen879/a303656/pull/2074) (balanced real quadratic H91 ideal descent; no tenth), [#2075](https://github.com/Samsen879/a303656/pull/2075) (actual Mordell–Weil mod-2 criterion, not ambient global solution), and [#2076](https://github.com/Samsen879/a303656/pull/2076) (true finite two-axis restoration; no growing-X covariance). Wave 235 independently checks their scopes. Literal C/T remain unknown.
+
 ## Wave 233 | original paired parity, H91 coprime basis, sharp native panel
 
 [Wave 233](wave-233/README.md) verifies the #2069 original odd-degree branch correction and exact degree 16 on H₋, #2070's reversible Gaussian overlap stripping with all small-order frozen primes checked, and #2071's sharp 14-class finite cover. Literal C/T, H₊, the H91 tenth, and global zero rate stay open.

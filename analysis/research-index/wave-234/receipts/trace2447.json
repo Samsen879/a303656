@@ -1,0 +1,20 @@
+{
+  "id": "trace2447",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/trace2447/verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.498517,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/trace2447.stdout",
+    "sha256": "5a4c638d1250ec41c869453934b8200192c0ebdc562dbd5a6481238e4831078f"
+  },
+  "stderr": {
+    "path": "receipts/trace2447.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

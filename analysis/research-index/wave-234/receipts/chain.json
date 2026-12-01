@@ -1,0 +1,20 @@
+{
+  "id": "chain",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2072/verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.012771,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/chain.stdout",
+    "sha256": "feb36d674855f039f7e5ac01aee6b3b1b93d3345449395ce7218fa339a604093"
+  },
+  "stderr": {
+    "path": "receipts/chain.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "onset",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2073/verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.021377,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/onset.stdout",
+    "sha256": "e18189a37e3cea9fa0fc1905e9b60f65b82c8057925407ede9dcace519daac7f"
+  },
+  "stderr": {
+    "path": "receipts/onset.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

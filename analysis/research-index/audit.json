@@ -9409,6 +9409,32 @@
           "shared finite conductor tail before new quadratic soft majorant"
         ]
       ]
+    },
+    {
+      "wave": 234,
+      "manifest": "wave-234/manifest.json",
+      "source_map": "wave-234/source-map.json",
+      "verified": [
+        2072,
+        2073
+      ],
+      "release_side_followups": [
+        [
+          2066,
+          2073,
+          "verified two-axis packed tail input"
+        ],
+        [
+          2073,
+          2077,
+          "same direct quadratic soft test with additional small-mean absorption"
+        ],
+        [
+          2069,
+          2075,
+          "literal branch data, distinct global descent assertion"
+        ]
+      ]
     }
   ]
 }
