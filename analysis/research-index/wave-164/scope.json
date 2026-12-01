@@ -1,0 +1,226 @@
+{
+  "wave": 164,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1779": {
+      "head": "a17f0cb9919fc82d8d3d5077f5fdd43229bc2e4e",
+      "status": "verified 22-mode CRT and off-frozen e=38 +25 witness; narrative seed count correction",
+      "moduli": 22,
+      "product_bits": 4990,
+      "lcm_loses": [
+        23131,
+        11,
+        23
+      ],
+      "additional_factors": 19,
+      "additional_seed_exponents": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        13,
+        14,
+        15,
+        16
+      ],
+      "crt_sha256": "6e63e54731ab7f4234b21c15501719040ec37f90646d57ae298ed0471bd77638",
+      "frozen_positives": 9,
+      "new_frozen_positives": 0
+    },
+    "1780": {
+      "head": "38be41ee48066ba4f70f3c3d229f8cd2134753cc",
+      "status": "verified seven physical rows, opposite residual character placement and exact local power profiles",
+      "row_primes": [
+        73,
+        1181,
+        29,
+        5501,
+        53,
+        956353,
+        5301533
+      ],
+      "profiles_tested": 43008,
+      "profiles": [
+        1,
+        3,
+        7,
+        9,
+        11,
+        13,
+        17,
+        19,
+        57,
+        77,
+        79,
+        119,
+        133,
+        187,
+        209,
+        237,
+        711,
+        1309
+      ],
+      "original_Fano_rows": 5
+    },
+    "1782": {
+      "head": "aee31c672afbafca99f223963be26426a60fc19f",
+      "status": "corrected finite K_Z, full-level geometric tail and real moving-window transfer verified",
+      "finite_kernel": "K_Z",
+      "full_kernel_requires": "Z(X) -> infinity in this uniform replacement",
+      "energy_tail": "O(mu_H^2 * 3^(-5*J0/2))",
+      "independent_energies_over_mu_H_square": [
+        "82/3208329",
+        "0",
+        "406/17958277125"
+      ],
+      "open": [
+        "signed nonlocal residual",
+        "actual zero rate"
+      ]
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1782,
+      "to": 1765,
+      "head": "5b6f9b99106657f50c83059e9fb926ccbf3451c6",
+      "kind": "mathematical",
+      "scope": "all-inert tail and Gram"
+    },
+    {
+      "from": 1782,
+      "to": 1771,
+      "head": "da57c8c8020685941bb7dcae6ac63dfabe7453a2",
+      "kind": "mathematical",
+      "scope": "moving primitive coefficients"
+    },
+    {
+      "from": 1782,
+      "to": 1774,
+      "head": "032b298c55a94cfb487944c96f76c9ff4de5f30a",
+      "kind": "mathematical",
+      "scope": "arbitrary-mask, short-gap and absolute replacement"
+    },
+    {
+      "from": 1782,
+      "to": 1778,
+      "head": "5fcccbde9b389fdc19ec92a08e492044f11f1309",
+      "kind": "mathematical",
+      "scope": "native first 3-adic layer"
+    },
+    {
+      "from": 1779,
+      "to": 1751,
+      "head": "187533823b2f02b30b00e483fdbb379cc853268b",
+      "kind": "mathematical",
+      "scope": "actual W and normalized coordinates"
+    },
+    {
+      "from": 1779,
+      "to": 1770,
+      "head": "3e0d089a9d78f1c38c77514c64e5afbc52709cab",
+      "kind": "mathematical",
+      "scope": "off-orbit exponent-8 input"
+    },
+    {
+      "from": 1779,
+      "to": 1775,
+      "head": "285751d0f5c827abbdb81c5ba8fd7f3373e3fb26",
+      "kind": "mathematical",
+      "scope": "period resultant identity"
+    },
+    {
+      "from": 1779,
+      "to": 1717,
+      "head": "c972c9a8812e44acecabd4c681f4ed5fe4a4e1c4",
+      "kind": "fixed replay input",
+      "scope": "literal protected progression and controls"
+    },
+    {
+      "from": 1780,
+      "to": 1752,
+      "head": "9a6f7d7665ea681de825aea0478210932127aae9",
+      "kind": "mathematical",
+      "scope": "quartic support"
+    },
+    {
+      "from": 1780,
+      "to": 1756,
+      "head": "46ab8792948322cdea3e8b45e789dd320ae1bf2c",
+      "kind": "mathematical",
+      "scope": "literal known factor"
+    },
+    {
+      "from": 1780,
+      "to": 1766,
+      "head": "f64605adb75e2d21a1bc619ffd4fa6f631781e06",
+      "kind": "mathematical",
+      "scope": "fixed native partition"
+    },
+    {
+      "from": 1780,
+      "to": 1776,
+      "head": "5fe5eb9ebc3a32c25d7a5a4c068c55a3ad8e8b99",
+      "kind": "mathematical",
+      "scope": "complement windows and Cornacchia"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "prs": [
+        1778,
+        1782
+      ],
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1775,
+        1779
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1776,
+        1780
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "retained_asymptotic": {
+    "pr": 1529,
+    "caps_ppm_overall_fixed": [
+      "224.202027299178",
+      "226.886965867679"
+    ]
+  },
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}

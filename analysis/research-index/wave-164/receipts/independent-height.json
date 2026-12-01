@@ -1,0 +1,20 @@
+{
+  "id": "independent-height",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-height.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 2.782652,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-height.stdout",
+    "sha256": "80630186cd2fee12efd07040ece75bba90f2f9e6c6e13232239511abb1b2c163"
+  },
+  "stderr": {
+    "path": "receipts/independent-height.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
