@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+**Wave 156 independently replayed.** #1735 confirms literal Gaussian orientation labels and distinct same-residue controls; #1736 true relation-lift counting and ordinary false lifts; #1737 integer-center signed gap and failed endpoint next digit 49. Eight immutable pins/four receipts. No actual tenth H91 item, no literal rank-7 decision, and no actual zero-rate improvement.
+
 **Wave 155 independently replayed.** #1734 completes all eight scoped matched-center exclusions, not off-center roots. #1733 conditional height-budget and seven genuine fixed-fiber vetoes; #1732 reversible divisor gate and valid height gap, now subsumed at the named center. Ten immutable pins and four full receipts verified. No tenth genuine H91 integer item.
 
 **Wave 154 independently replayed.** #1729 mixed balanced-coset budget below 0.9991; #1730 three 2017 center vetoes and genuine fifth carry 342, with separate fixed-coordinate derivative 1934 and anchored affine derivative 31; #1727 independently replays order-18 null and actual order-1026 veto. Eight immutable pins and four replay receipts. No tenth H91 integer item or sixth original Fano item.

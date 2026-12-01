@@ -1,0 +1,145 @@
+{
+  "wave": 156,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1735": {
+      "head": "ab4e4b7b80543ff27f7e3cc5c814cb4be90a024c",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "verified additive second-layer label and two complete matched prime controls",
+      "label_primes": [
+        3,
+        5,
+        79
+      ],
+      "literal_labels": [
+        1,
+        4,
+        27
+      ],
+      "matched_modulus": 2808450,
+      "matched_literal_C_a_b_residues": [
+        1327169,
+        2311637,
+        219980
+      ],
+      "unique_normalized_control_k": [
+        6,
+        18
+      ],
+      "literal_two_squares": "UNKNOWN"
+    },
+    "1736": {
+      "head": "5cca32b12db43dcbd97f8003a60e04ff170ac43b",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "conditional square-divisor budget from actual short relations",
+      "large_prime_budget": "273/(20*7^7)",
+      "small_prime_budget": "1/(6*7^27)",
+      "ordinary_relation_controls": [
+        [
+          130439,
+          233,
+          -71,
+          17007680332
+        ],
+        [
+          72031,
+          49,
+          -74,
+          4550558425
+        ]
+      ],
+      "actual_integer_zero_rate": "open"
+    },
+    "1737": {
+      "head": "06855cbeeb820977ddcf37f8c891ec1f3d57527e",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "signed open interval for integral matched centers on named frozen slope under original normalization",
+      "slope": [
+        11252,
+        3016,
+        2017
+      ],
+      "signed_open_window": [
+        -20,
+        10
+      ],
+      "excluded_offsets": [
+        -15,
+        -10,
+        -5,
+        0,
+        5
+      ],
+      "endpoint_control_offset": 10,
+      "endpoint_next_digit": 49,
+      "nonintegral_center_expanded_window": false,
+      "tenth_actual_integer_positive": "open"
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1735,
+      "to": 1725,
+      "head": "f48ad00c14bf6ec8a676d6fafbbbe0e26c7e076e",
+      "kind": "mathematical",
+      "scope": "literal witness and normalized displacement branches"
+    },
+    {
+      "from": 1736,
+      "to": 1733,
+      "head": "fc27c9ede689714aa39314533a660f6c53f79300",
+      "kind": "comparison",
+      "scope": "prior p-height condition; new sufficient relation sector has no p cap"
+    },
+    {
+      "from": 1736,
+      "to": 1729,
+      "head": "cfa8674233bfd549d08a7d72ba9e4200adc405f1",
+      "kind": "mathematical",
+      "scope": "subgroup fixed-fiber root bound"
+    },
+    {
+      "from": 1737,
+      "to": 1734,
+      "head": "3f4daecaa66f763d23e83d3f58307d8c177e23e3",
+      "kind": "mathematical",
+      "scope": "central veto and same original residual normalization"
+    },
+    {
+      "from": 1737,
+      "to": 1732,
+      "head": "ad0896b5ae61317e986b3204f070158aad56ea41",
+      "kind": "mathematical",
+      "scope": "integrality conditions and exact factor formula"
+    },
+    {
+      "from": 1737,
+      "to": "sources/1737/verify_frozen.py",
+      "kind": "frozen_replay_input",
+      "scope": "Pell progression and 48 frozen rows"
+    },
+    {
+      "from": 1737,
+      "to": "sources/1737/verify_nine.py",
+      "kind": "frozen_replay_input",
+      "scope": "legacy nine positive and 47 negative controls"
+    }
+  ],
+  "git_ancestry_audited": false,
+  "retained_asymptotic": 1529,
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}

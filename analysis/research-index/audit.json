@@ -6441,6 +6441,33 @@
           "kind": "global signed factor obstruction"
         }
       ]
+    },
+    {
+      "wave": 156,
+      "manifest": "wave-156/manifest.json",
+      "source_map": "wave-156/source-map.json",
+      "verified": [
+        1735,
+        1736,
+        1737
+      ],
+      "release_side_followups": [
+        {
+          "from": 1735,
+          "to": 1731,
+          "kind": "global chart spectrum"
+        },
+        {
+          "from": 1736,
+          "to": 1733,
+          "kind": "beyond prime-height conditional count"
+        },
+        {
+          "from": 1737,
+          "to": 1734,
+          "kind": "off-center relation"
+        }
+      ]
     }
   ]
 }
