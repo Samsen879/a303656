@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Wave 304 independently verifies the frozen-origin 20-label H91 sector-9 subfamily, prior uniform 12-label subfamily, mixed join and saturated period-only control, plus the exact bounded D=13 canonical prime-power screen and its eighteen necessary effective moduli. No new full H91 computation, wide D=13 exhaustion, or witness.
+
 Wave 303 verifies the Q4 signed degenerate lag-dual payment and both original endpoint/phase controls, and the D=13 exact limb gcd with simultaneous orientation and squared marks. This leaves generic long-lag cancellation and the critical Boolean theorem open. On the two D=13 intervals all 32 prior candidates are rejected by exact gcd masks without cofactor division; the negative residue tuple is not an independent full integer witness.
 
 Wave 302 verifies projected native D=13 ranks and the same-limb modular counterexample, the scoped primitive terminal subpanel charges, the nonisogenous H91 twist obstruction, and the additive output-sensitive #2437 join. The original Wave 301 #2437 head is preserved. The separately described physical negative and CLI mutations in #2440 are not covered by the portable replay.
