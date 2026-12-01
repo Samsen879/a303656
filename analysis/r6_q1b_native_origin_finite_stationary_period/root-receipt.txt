@@ -1,0 +1,19 @@
+V=1..500: all exact minimum periods and active top caps passed
+V, minimal period, top primitive Gaussian energy: 28 28 1/3024
+V, minimal period, top primitive Gaussian energy: 56 56 1/1512
+V, minimal period, top primitive Gaussian energy: 112 56 0
+V, minimal period, top primitive Gaussian energy: 216 24 0
+axis 3 modulus 1 preperiod 0 period 1 stationary_zero False finite_zeros []
+axis 5 modulus 1 preperiod 0 period 1 stationary_zero False finite_zeros []
+axis 3 modulus 4 preperiod 0 period 2 stationary_zero True finite_zeros [2, 4, 6, 8]
+axis 5 modulus 8 preperiod 0 period 2 stationary_zero True finite_zeros [2, 4, 6, 8]
+axis 5 modulus 9 preperiod 0 period 6 stationary_zero True finite_zeros [6, 12]
+axis 3 modulus 25 preperiod 0 period 20 stationary_zero True finite_zeros [20, 40]
+axis 3 modulus 9 preperiod 2 period 1 stationary_zero False finite_zeros []
+axis 5 modulus 25 preperiod 2 period 1 stationary_zero False finite_zeros []
+axis 3 modulus 225 preperiod 2 period 20 stationary_zero True finite_zeros []
+axis 5 modulus 225 preperiod 2 period 6 stationary_zero True finite_zeros []
+axis 3 modulus 56 preperiod 0 period 6 stationary_zero False finite_zeros []
+axis 5 modulus 56 preperiod 0 period 6 stationary_zero False finite_zeros []
+axis 5 modulus 216 preperiod 0 period 18 stationary_zero True finite_zeros [18, 36]
+PASS: 268 finite-axis divisions; 28 mixed integer-norm lower-bound controls
