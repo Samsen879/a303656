@@ -1,0 +1,21 @@
+{
+  "id": "pr-1955",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1955/fifth_layers.py",
+    "sources/1955/h91_crossphase.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 19.614126,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1955.stdout",
+    "sha256": "b657a0c4563ca89eae9fd283b3ca12bd48630fb087258f902fd7b0814a95f259"
+  },
+  "stderr": {
+    "path": "receipts/pr-1955.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

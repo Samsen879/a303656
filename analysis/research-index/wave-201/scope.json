@@ -1,0 +1,276 @@
+{
+  "audited_heads": [
+    {
+      "number": 1955,
+      "head_sha": "4059bed75b4390e4bfc35f267e86974b33a75fae",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1954,
+      "head_sha": "5186af2b81f7077200d14777b3e27422564ced89",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1953,
+      "head_sha": "989fe758897a7db6b7923e23c95e0800ca81c5cc",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1956,
+      "head_sha": "051523921d2eeb051d58681bc4e922733afed636",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1951,
+      "head": "2aa6f36484924f6f570b68f57c83055ec38664d4"
+    },
+    {
+      "pr": 1948,
+      "head": "50774edc3f24663964316b0327a1c37d4e58ea18"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1950,
+      "head": "84ff515432847512ef5003960918cd04a9f73f5a"
+    },
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0"
+    },
+    {
+      "pr": 1942,
+      "head": "4f3d212fdf0c9881cdc8b0c016cc5dc68223ec05"
+    },
+    {
+      "pr": 1946,
+      "head": "bc230381e00afc026b953d70df14c0e8885ef26c"
+    },
+    {
+      "pr": 1949,
+      "head": "dfa11e0bc0aa0a52aa8c4513e80590fe0b2bad81"
+    },
+    {
+      "pr": 1952,
+      "head": "ad9fb3a68d045276130f90e7d3a59a524f7c64f0"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "pr": 1955,
+      "dep": 1951,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "pr": 1955,
+      "dep": 1948,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "pr": 1955,
+      "dep": 1885,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1954,
+      "dep": 1950,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1954,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1953,
+      "dep": 1942,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1953,
+      "dep": 1946,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1956,
+      "dep": 1949,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 4
+    },
+    {
+      "pr": 1956,
+      "dep": 1952,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 4
+    },
+    {
+      "pr": 1956,
+      "dep": 1944,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 4
+    }
+  ],
+  "edges": {
+    "1955": {
+      "all_inert_bound_predecessor": [
+        1951
+      ],
+      "singleton_height": [
+        1948
+      ],
+      "protected_input": [
+        1885
+      ]
+    },
+    "1954": {
+      "orbit_identity": [
+        1950
+      ],
+      "label_geometry": [
+        1819
+      ]
+    },
+    "1953": {
+      "specific_shelves": [
+        1942
+      ],
+      "universal_plus_head": [
+        1946
+      ]
+    },
+    "1956": {
+      "degree7_norm_and_words": [
+        1949
+      ],
+      "annuli_and_ordinate_inputs": [
+        1952
+      ],
+      "branch_input": [
+        1944
+      ]
+    }
+  },
+  "results": {
+    "1955": {
+      "full_odd_inert_Z": "J_n < sqrt(Z_n)",
+      "full_odd_inert_X": "divides x_n < sqrt(X_n)",
+      "even_layer": "all primes dividing Q(x_j) split for even j",
+      "independent_roots31": [
+        [
+          43192,
+          139345
+        ],
+        [
+          431489,
+          776854
+        ]
+      ],
+      "protected": [
+        9,
+        47,
+        73
+      ]
+    },
+    "1954": {
+      "scope": "theta<3/4, U,V<=sqrt(X/49), UV<=X^(1-epsilon)",
+      "average_bound": "O(T/(log X)^2 * sqrt(log(2U)*log(2V)))",
+      "subpolynomial_trim": "o(T/log X)",
+      "independent_fixtures": 4,
+      "signed_main_term": "open"
+    },
+    "1953": {
+      "minus_skeletons": 216,
+      "open_shelves": 97,
+      "open_depths": 109,
+      "height_shelves": 86,
+      "live_shelves": 22,
+      "old_rows_2_3_4": [
+        3,
+        12,
+        7
+      ],
+      "all_five_plus_new": 0,
+      "catalogue_blocks": 20,
+      "catalogue_counts": [
+        218,
+        72,
+        30
+      ],
+      "catalogue_missing_passes": 0
+    },
+    "1956": {
+      "Delta_bits": 7975,
+      "private_residues": [
+        7,
+        3
+      ],
+      "total_norm_residue_mod128": 16,
+      "literal_T": "UNKNOWN"
+    }
+  },
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ]
+}
