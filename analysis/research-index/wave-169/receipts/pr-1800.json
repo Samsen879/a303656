@@ -1,0 +1,20 @@
+{
+  "id": "pr-1800",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1800/verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.105651,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1800.stdout",
+    "sha256": "86428a67b06797c9a55ed7737a13062477a33ec720cfa3a32694e6da7d376333"
+  },
+  "stderr": {
+    "path": "receipts/pr-1800.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

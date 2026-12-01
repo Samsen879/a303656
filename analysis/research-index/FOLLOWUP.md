@@ -1,5 +1,7 @@
 # 发布时增补
 
+Independent Wave 169: #1800 exact native odd gap true κ construction, #1803 correct Henriot upper-bound use and explicit collision part with stronger lower bound on actual witnesses, #1801 independently complete 16-class/1854912 lifted true valuations and matched inert veto. Root replayed nine immutable source blobs and four receipts. True whole-grid signed term, original C and H91 tenth remain open.
+
 Independent Wave 168: #1799 independently rebuilt direct quartic roots and 672-generator exact rank boundary; #1797 actual private rough support and full-subset independence for 3585 literal primitives; #1795 exact phase-conditioned F2/CRT necessary relaxation and two disjoint true native odd-valuation addresses. Root replayed nine pinned blobs and four receipts.
 
 Independent Wave 167: #1792 exact primitive quotient bound and 110 literal gcds, #1793 native paired controls and constant-quantifier range, #1794 exactly 511 independent-address scaled duplicate pairs; no literal factor. Root reran nine immutably pinned blobs and four receipts.
