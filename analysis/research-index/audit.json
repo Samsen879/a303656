@@ -6414,6 +6414,33 @@
           "kind": "four previously closed centers"
         }
       ]
+    },
+    {
+      "wave": 155,
+      "manifest": "wave-155/manifest.json",
+      "source_map": "wave-155/source-map.json",
+      "verified": [
+        1732,
+        1733,
+        1734
+      ],
+      "release_side_followups": [
+        {
+          "from": 1732,
+          "to": 1730,
+          "kind": "remaining protected slope"
+        },
+        {
+          "from": 1733,
+          "to": 1729,
+          "kind": "balanced subgroup bound"
+        },
+        {
+          "from": 1734,
+          "to": 1732,
+          "kind": "global signed factor obstruction"
+        }
+      ]
     }
   ]
 }

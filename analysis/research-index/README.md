@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+**Wave 155 independently replayed.** #1734 completes all eight scoped matched-center exclusions, not off-center roots. #1733 conditional height-budget and seven genuine fixed-fiber vetoes; #1732 reversible divisor gate and valid height gap, now subsumed at the named center. Ten immutable pins and four full receipts verified. No tenth genuine H91 integer item.
+
 **Wave 154 independently replayed.** #1729 mixed balanced-coset budget below 0.9991; #1730 three 2017 center vetoes and genuine fifth carry 342, with separate fixed-coordinate derivative 1934 and anchored affine derivative 31; #1727 independently replays order-18 null and actual order-1026 veto. Eight immutable pins and four replay receipts. No tenth H91 integer item or sixth original Fano item.
 
 **Wave 153 independently replayed.** #1725 verifies exact 18-branch equivalence and Gaussian extraction from a square discriminant; #1726 verifies 8885/9016 conditional mixed local budget; #1728 verifies all 18 indistinguishable by finite local existence, with a true one-chart prime control. Six fixed pins and four full receipts replayed; literal C/T and integer zero rates are open.
