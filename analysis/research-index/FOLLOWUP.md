@@ -1,5 +1,7 @@
 # 发布时增补
 
+Wave 250: independently verified #2134 actual signed discrepancy in the fixed-W gcd-one chamber, #2132 unbalanced smooth support and exact CRT scale, #2133 one-move frozen-coordinate crossings, and #2135 rational family and denominator conditions. #2135 now explicitly limits the residue multiplicity rule to nonzero reductions (head 839a8e44224e299fe621cd4b8541b7b02ddf8297).
+
 Wave 249: independently verified #2128 native squarefree-layer L6, #2129 signed and unsigned CRT scales (not physical disparity), #2130 resultant support and 18541 simultaneous cuts, and #2131 repeated-cluster norm parity and actual separate-gate controls.
 
 Wave 248: independently reverified the corrected #2122 prime endpoint discrepancy cutoff; verified #2125 balanced inert semiprime signed saving, #2126 scoped double-orbit lift sixth-moment bound, and #2124 full-support veto of the literal exceptional 39929 slope despite local three-root success.

@@ -1,0 +1,19 @@
+{
+  "id": "pr2135",
+  "argv": [
+    "bash",
+    "-c",
+    "cd sources/2135 && python3 -B wave250_rational_coupling.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 6.794395,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2135.stdout",
+    "sha256": "e4e5a80d8442bbc638d94c5148575c712dbcdac4f5e79acde614944e3c8891cd"
+  },
+  "stderr": {
+    "path": "receipts/pr2135.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

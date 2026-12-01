@@ -1,0 +1,102 @@
+{
+  "sources": [
+    {
+      "pr": 2132,
+      "head": "493aa188ef1b7b6742fe6f04e4e07cdca1d4cf9a",
+      "path": "analysis/native-smooth-unbalanced-inert-family/README.md",
+      "local": "sources/2132/README.md",
+      "git_blob": "a506201d0cf2724b7323892fb0dd5530858e6139"
+    },
+    {
+      "pr": 2132,
+      "head": "493aa188ef1b7b6742fe6f04e4e07cdca1d4cf9a",
+      "path": "analysis/native-smooth-unbalanced-inert-family/verify.py",
+      "local": "sources/2132/verify.py",
+      "git_blob": "0475293d4875c16d8b06bfe3e32401f5cc9d4378"
+    },
+    {
+      "pr": 2133,
+      "head": "8e0c99e8b5bcf62d0c922a5d9c7a8a83c647755a",
+      "path": "analysis/native-d1-frozen-two-coordinate-crossings/README.md",
+      "local": "sources/2133/README.md",
+      "git_blob": "376bd85990dc1ebe57fe63827fecccc0b3929b44"
+    },
+    {
+      "pr": 2133,
+      "head": "8e0c99e8b5bcf62d0c922a5d9c7a8a83c647755a",
+      "path": "analysis/native-d1-frozen-two-coordinate-crossings/verify.py",
+      "local": "sources/2133/verify.py",
+      "git_blob": "3bd30458dffeb55e09ff8eb4ef77ba57a6f579d3"
+    },
+    {
+      "pr": 2134,
+      "head": "830bccc2cff1d845b3df66c54be409431f971c1b",
+      "path": "analysis/native-signed-varying-coprime-endpoints/README.md",
+      "local": "sources/2134/README.md",
+      "git_blob": "79ad4d83c361a3cf6626a09ac3ba57df4472855b"
+    },
+    {
+      "pr": 2134,
+      "head": "830bccc2cff1d845b3df66c54be409431f971c1b",
+      "path": "analysis/native-signed-varying-coprime-endpoints/verify.py",
+      "local": "sources/2134/verify.py",
+      "git_blob": "3451b832122508a30e19bb3f2f9e886948ff58a4"
+    },
+    {
+      "pr": 2135,
+      "head": "35727afc03e986945c675e0d96306f8620897bd8",
+      "path": "analysis/literal-rational-affine-split-coupling/README.md",
+      "local": "sources/2135/README.md",
+      "git_blob": "362a56fd9d4ef9fa278ccf186f47107cd26c278b"
+    },
+    {
+      "pr": 2135,
+      "head": "35727afc03e986945c675e0d96306f8620897bd8",
+      "path": "analysis/literal-rational-affine-split-coupling/verify.gp",
+      "local": "sources/2135/verify.gp",
+      "git_blob": "3bc24030a493a4130c6fc6cd42547ece0f9dbd3e"
+    },
+    {
+      "pr": 2135,
+      "head": "35727afc03e986945c675e0d96306f8620897bd8",
+      "path": "analysis/literal-rational-affine-split-coupling/wave250_rational_coupling.py",
+      "local": "sources/2135/wave250_rational_coupling.py",
+      "git_blob": "732141f3518107fc1990dbe42ef3b8c5be03df16"
+    },
+    {
+      "pr": 2135,
+      "head": "35727afc03e986945c675e0d96306f8620897bd8",
+      "path": "analysis/literal-rational-affine-split-coupling/wave243_affine_check.py",
+      "local": "sources/2135/wave243_affine_check.py",
+      "git_blob": "eece309fac2109d793748f4755af117350c0604b"
+    },
+    {
+      "pr": 2135,
+      "head": "35727afc03e986945c675e0d96306f8620897bd8",
+      "path": "analysis/literal-rational-affine-split-coupling/wave245_affine_plane.py",
+      "local": "sources/2135/wave245_affine_plane.py",
+      "git_blob": "2c9a89752aaa40d807de56b59b70d1941b120c0b"
+    },
+    {
+      "pr": 2133,
+      "head": "8e0c99e8b5bcf62d0c922a5d9c7a8a83c647755a",
+      "path": "analysis/native-d1-frozen-two-coordinate-crossings/wave247_graph_transfer.py",
+      "local": "sources/2133/wave247_graph_transfer.py",
+      "git_blob": "9e1290a38721c824b0af1023c2be835fbb9b3c6d"
+    },
+    {
+      "pr": 2133,
+      "head": "8e0c99e8b5bcf62d0c922a5d9c7a8a83c647755a",
+      "path": "analysis/native-d1-frozen-two-coordinate-crossings/a303656-codex-audit/updates/wave-239/sources/2058/ten-receipts.json",
+      "local": "sources/2133/a303656-codex-audit/updates/wave-239/sources/2058/ten-receipts.json",
+      "git_blob": "230a486a79deaa1bfeb00328754f79c3d350c629"
+    },
+    {
+      "pr": 2133,
+      "head": "8e0c99e8b5bcf62d0c922a5d9c7a8a83c647755a",
+      "path": "analysis/native-d1-frozen-two-coordinate-crossings/a303656-codex-audit/updates/wave-241/sources/2098/verify.py",
+      "local": "sources/2133/a303656-codex-audit/updates/wave-241/sources/2098/verify.py",
+      "git_blob": "282c996d92293c625f0ead1368e72eda2dd0c0ae"
+    }
+  ]
+}
