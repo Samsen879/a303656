@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 247: independently verified actual hinge localization (#2121) and both-orientation native address join (#2120). For #2122 the audit identified a missing relative endpoint factor and class factor; the corrected cutoff and read-back draft head 3d2170f09f7d3504a9619a0e4302c2c60ffda882 retain the claimed exponents.
+
 Wave 246: independently verified corrected literal conjugate branch pairing and dyadic norm (#2118), unweighted signed inverse rectangles and adaptive obstruction (#2116), and exact native graph disconnection modulo reciprocity (#2117). Global C/T and true pair constant remain open.
 
 Wave 245: independently verified signed divisor projection and the specific s=98 ledger failure (#2113), scoped affine-plane sector counts (#2114), and exact double-split phase transport and controls (#2112). Later conjugate paired reduction at 17 is separate under #2118.
