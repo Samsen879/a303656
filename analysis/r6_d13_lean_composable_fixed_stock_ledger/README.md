@@ -1,0 +1,6 @@
+# H91/D=13 fixed-stock composable height and CRT ledger
+For the two pinned original D=13 stock diagrams from #2339, this exact proof certificate rejects 511257320 candidate exponent addresses in each and verifies the single remaining actual seven-row point in each. The addresses are covered by rectangle and diagonal proof composition, not individually tested or used as a wider heuristic count. No other stocks or original representations are claimed.
+
+A checked native curvature gate means at most two consecutive material sums can survive. A separate trace-height gate clips their real intervals by exact endpoints. It intersects caller-specified rectangles with those diagonals. Within an admitted coarse progression (`969` base period), the quotient span below 73 provides at most one conflict hole per exact-square digit. The verifier deduplicates holes; interval coverage proves each UNSAT leaf. The kernel lemmas and external stock/fixture arithmetic are distinct.
+
+Independently replayed in official Std-only Lean 4.28.0 and Python. Run `lean D13Ledger.lean` then `python3 -I -B ledger.py axes.json fixture.json`. The input axes digest is pinned to #2339 and both reconstructed outputs pass actual Gaussian and valuation conditions.
