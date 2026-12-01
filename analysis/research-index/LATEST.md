@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Independent Wave 174: #1823 genuine positive proportion of actual targets with Θ(log³ X) true low-K pairs, verified collision exponential moment and repeat patterns; #1822 exact 2D norm bridge and (2,2,1) frozen veto; #1824 two independent all-phase auxiliary Pell-14 obstructions and unfrozen exact gap. Root full seven immutable pins, four receipts. Global zero rate, C/T and tenth remain open.
+
 Independent Wave 173: #1819 genuine natural-order distinct low-K pair theorem on a specified positive-fraction native box, including exact shared-modulus P|a and true sieve multiplicity proof; #1817 alternate literal lattice scans and unrelated matched 832-bit neighbor portable ECPP certified; #1818 sharp two-prime slot cover. Root replayed all portable receipts and validated frozen PARI receipt; independent worker also executed PARI. No signed pair asymptotic or overall zero-rate change.
 
 Independent Wave 172: #1813 actual affine/resultant and frozen gcds, involution exponents corrected on draft at acb341f84027e59e40b381bb9189734d9b96abd9; #1814 actual weighted tilt; #1811 full 2^26 support scan and exact order ladder. Root independently reran ten pinned sources and all four receipts including the slow exact --order.
