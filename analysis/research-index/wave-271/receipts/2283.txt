@@ -1,0 +1,7 @@
+PASS compact original-step guards
+PASS all-prime fixed-origin order exclusion: r>=1003; 240 orders, 141 maximal columns
+PASS original full-basis two-trace ghost; third trace removes it
+PASS actual principal nonunit ideal in the maximal quadratic order
+PASS true-subfamily depth-3 origin repaired to finite even valuation2
+PASS ordinary AP: t=318248790538645+604977169601261*u; v1439=2, v1169443643=0
+{"status": "PASS", "seconds": 6.984334625994961, "scope": "fixed-order bound and specified finite-prime certificates; tenth term UNKNOWN"}

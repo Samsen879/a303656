@@ -1,0 +1,194 @@
+[
+  {
+    "n": 2276,
+    "p": "analysis/web4-o4-gap24-boolean-two-thirds/INDEPENDENT_AUDIT.md",
+    "ref": "e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb",
+    "sha": "306ec8420deef9712162fa61dc99c56549075ec1",
+    "file": "sources/2276/INDEPENDENT_AUDIT.md",
+    "sha256": "8769521770500b71d258c51e9c05dcf83476e251fa7c9408b10c6d35d95ea861"
+  },
+  {
+    "n": 2276,
+    "p": "analysis/web4-o4-gap24-boolean-two-thirds/O4_round4_proof.md",
+    "ref": "e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb",
+    "sha": "52f3c1898f5b9fcb5c73882b682fa3b4d49ed2ce",
+    "file": "sources/2276/O4_round4_proof.md",
+    "sha256": "826870b57d485686f15f59ce73e39c9add15a55005a757398e21a9fe44a26775"
+  },
+  {
+    "n": 2276,
+    "p": "analysis/web4-o4-gap24-boolean-two-thirds/O4_round4_repro.zip",
+    "ref": "e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb",
+    "sha": "af60c194c4418a1c98a7130b109fb08ab7352409",
+    "file": "sources/2276/O4_round4_repro.zip",
+    "sha256": "5a1a12334ea004d26b44f5f0b35ae8cb4c4df47e6ac05c5382054126bc21c39a"
+  },
+  {
+    "n": 2276,
+    "p": "analysis/web4-o4-gap24-boolean-two-thirds/README.md",
+    "ref": "e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb",
+    "sha": "f49b5f2527c870221d58970a84e055129c71fd59",
+    "file": "sources/2276/README.md",
+    "sha256": "106d0ab83c0289f4959e700308d45c75e1857774a792ba10d609bbad3bed30b3"
+  },
+  {
+    "n": 2276,
+    "p": "analysis/web4-o4-gap24-boolean-two-thirds/positive_moment_lemma.md",
+    "ref": "e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb",
+    "sha": "c54781c20484d17bc6978dbf817f9d00525d5dda",
+    "file": "sources/2276/positive_moment_lemma.md",
+    "sha256": "1953046eeb5cbe21bbeef37f1e78d633ad6b2416b1837c630b14641ec8075e41"
+  },
+  {
+    "n": 2276,
+    "p": "analysis/web4-o4-gap24-boolean-two-thirds/verify_o4.py",
+    "ref": "e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb",
+    "sha": "09ccc3252f53acf67a8cf8a92d9db75bc445ab28",
+    "file": "sources/2276/verify_o4.py",
+    "sha256": "8ded764b38ea046da4f48fce41c6234c4c5980c406817fc6797fe6675d509eab"
+  },
+  {
+    "n": 2286,
+    "p": "analysis/o6-d13-literal-five-row-anchor-lean/LiteralD13Anchor.lean",
+    "ref": "f39252136fd93e758dc3cbb6f15f77775a9f562c",
+    "sha": "5e830ab0894337fd0de7b498c177be18ab0cd583",
+    "file": "sources/2286/LiteralD13Anchor.lean",
+    "sha256": "021c4e25c914a5b161fdcff0aa3151247ace38c91ceacee83c986089a5198899"
+  },
+  {
+    "n": 2286,
+    "p": "analysis/o6-d13-literal-five-row-anchor-lean/README.md",
+    "ref": "f39252136fd93e758dc3cbb6f15f77775a9f562c",
+    "sha": "42316dcebccd6b97b118c558d0b76904313cf626",
+    "file": "sources/2286/README.md",
+    "sha256": "6aba2199f63a68667c7bb652ec364e559379b014ecd16064cd3bc9f95bca99cd"
+  },
+  {
+    "n": 2286,
+    "p": "analysis/o6-d13-literal-five-row-anchor-lean/replay-anchor.sh",
+    "ref": "f39252136fd93e758dc3cbb6f15f77775a9f562c",
+    "sha": "b26027d09a293815dfc21539d7ae3e25ae4efc91",
+    "file": "sources/2286/replay-anchor.sh",
+    "sha256": "a40b056e16435f36c1450a47e3ac1bfdb61b7bd0a6883d2e77f4558ca5eb8d4c"
+  },
+  {
+    "n": 2283,
+    "p": "analysis/web4-o5-h91-ideal-elimination-depth-capacity/O5_H91_replay.zip",
+    "ref": "8310f7120f25ad692a3c5f3cf4ef4314e45ec67b",
+    "sha": "18da33bc6d5d2a9efa6df6213a7e751f964dc9f2",
+    "file": "sources/2283/O5_H91_replay.zip",
+    "sha256": "1fe4593f03f3b35d4b46b7e166103f2c3e3e43ce39fb5896e032c29032aeda7d"
+  },
+  {
+    "n": 2283,
+    "p": "analysis/web4-o5-h91-ideal-elimination-depth-capacity/O5_H91_report_zh.md",
+    "ref": "8310f7120f25ad692a3c5f3cf4ef4314e45ec67b",
+    "sha": "74d6821ec2a3770ca3d1fadf7edec16e68661943",
+    "file": "sources/2283/O5_H91_report_zh.md",
+    "sha256": "cc383e1ae2cd678907081c71c822bc28663ca1b5498591b8248c1169dac55fdc"
+  },
+  {
+    "n": 2283,
+    "p": "analysis/web4-o5-h91-ideal-elimination-depth-capacity/O5_minimal.py",
+    "ref": "8310f7120f25ad692a3c5f3cf4ef4314e45ec67b",
+    "sha": "f415b2d5dded2680da33644662904ab814f19cca",
+    "file": "sources/2283/O5_minimal.py",
+    "sha256": "3b6278fa9b22ba9ab16ac296fbc8b6861ff51793c1c14f93ad6d59af5b6e88c0"
+  },
+  {
+    "n": 2283,
+    "p": "analysis/web4-o5-h91-ideal-elimination-depth-capacity/README.md",
+    "ref": "8310f7120f25ad692a3c5f3cf4ef4314e45ec67b",
+    "sha": "21fde6247b577d4f6ea41c4cf7b081b130526e4d",
+    "file": "sources/2283/README.md",
+    "sha256": "c6b74a4bd0dc8e2dfd911bac61bfd964817afdec5ea189f746dcf04e8e13c32b"
+  },
+  {
+    "n": 2283,
+    "p": "analysis/web4-o5-h91-ideal-elimination-depth-capacity/research_time_and_validation.json",
+    "ref": "8310f7120f25ad692a3c5f3cf4ef4314e45ec67b",
+    "sha": "087986f0fade70c68d33c7d5f497e0d7f27de592",
+    "file": "sources/2283/research_time_and_validation.json",
+    "sha256": "c7e9c457843e56c1434adb4d4d8262b4489d57f3d71f507db7c5d2d095a34c92"
+  },
+  {
+    "n": 2265,
+    "p": "analysis/native-d1-original-certificate-bundle-lean/LiteralCertificate.lean",
+    "ref": "7b67c78d4a3b08cf8b1a46478410799dce9fa880",
+    "sha": "1bd80102c44d649cc540a81f8d76a46c23c638c3",
+    "file": "sources/2265/LiteralCertificate.lean",
+    "sha256": "c7d6972b7843ce09ab001930782076ac068f3ee8e98d393f903205eee731e09a"
+  },
+  {
+    "n": 2254,
+    "p": "analysis/native-d1-literal-u-independence-lean/Incidence.lean",
+    "ref": "b903914f5120be4b8b58143d221d12e69020d4ed",
+    "sha": "1f5e80a578cb5d239d75087ccb72762f587698ec",
+    "file": "sources/2254/Incidence.lean",
+    "sha256": "1e001a08314cbee7ae5819c2ba2b29b8e847c028875777fc93b5a3d46689d5ea"
+  },
+  {
+    "n": 2254,
+    "p": "analysis/native-d1-literal-u-independence-lean/LiteralNative.lean",
+    "ref": "b903914f5120be4b8b58143d221d12e69020d4ed",
+    "sha": "d1f34c3ca969c50bf5d578ac01e5c841197d9c30",
+    "file": "sources/2254/LiteralNative.lean",
+    "sha256": "1737848ba2865135144ab7c534438d3ef19eb2bbef5417c22ef8706cfdce7a1a"
+  },
+  {
+    "n": 2254,
+    "p": "analysis/native-d1-literal-u-independence-lean/LiteralU.lean",
+    "ref": "b903914f5120be4b8b58143d221d12e69020d4ed",
+    "sha": "8295d47646c098f2076023eb9344df8234146bb2",
+    "file": "sources/2254/LiteralU.lean",
+    "sha256": "e3ff3c2af51b5393c47c979db06e1c757aa424c4196a860791a84cec99c2b22a"
+  },
+  {
+    "n": 2254,
+    "p": "analysis/native-d1-literal-u-independence-lean/Native.lean",
+    "ref": "b903914f5120be4b8b58143d221d12e69020d4ed",
+    "sha": "5d789fde35e1813a6ffb5cfc87ea7c9198d0cf07",
+    "file": "sources/2254/Native.lean",
+    "sha256": "276e6ee7ce62047862e19d0eeeeff4fc873bfbfa0e08cf911259023a1a74487f"
+  },
+  {
+    "n": 2254,
+    "p": "analysis/native-d1-literal-u-independence-lean/NativePrime.lean",
+    "ref": "b903914f5120be4b8b58143d221d12e69020d4ed",
+    "sha": "d51db340941deecbcd67304e95a286f4e60bd11b",
+    "file": "sources/2254/NativePrime.lean",
+    "sha256": "643c59c908fbc5c1984effd34a33a0f848e59ca0e62bd53206c92102aa8266e2"
+  },
+  {
+    "n": 2254,
+    "p": "analysis/native-d1-literal-u-independence-lean/PrimeValuation.lean",
+    "ref": "b903914f5120be4b8b58143d221d12e69020d4ed",
+    "sha": "7e2de76d46a748f728f3ecbcded2135ff08545a4",
+    "file": "sources/2254/PrimeValuation.lean",
+    "sha256": "d73e0b8b5c9bf63a21c77f579b097344a4eebfede8e8dd689abd841d06f9134c"
+  },
+  {
+    "n": 2254,
+    "p": "analysis/native-d1-literal-u-independence-lean/Valuation.lean",
+    "ref": "b903914f5120be4b8b58143d221d12e69020d4ed",
+    "sha": "3441d7dfa2afee2ed39798f34499eca4fe199859",
+    "file": "sources/2254/Valuation.lean",
+    "sha256": "0621a0814c0d4cf89b46659ab2ad077099465e09459a551b410b43f4b84771fe"
+  },
+  {
+    "n": 2260,
+    "p": "analysis/native-d1-literal-gaussian-geometry-lean/LiteralGeometry.lean",
+    "ref": "dd41e70b09bc88daff4786f93bf47e6ab58260e8",
+    "sha": "acd5fe48df2a0cc9629008d33bf5cd7c6bffb6d7",
+    "file": "sources/2260/LiteralGeometry.lean",
+    "sha256": "c184997d667ec27d747914d3670fa026e222d52b01d1da423d4041b9acd366d9"
+  },
+  {
+    "n": 2271,
+    "p": "analysis/o6-d13-symbolic-orientation-trace-lean/D13.lean",
+    "ref": "df79d5ce84903e20077ee32fe9f92de9cb771e84",
+    "sha": "7194f3def911dae2d8c4c9658b700fa5c486bb0f",
+    "file": "sources/2271/D13.lean",
+    "sha256": "62ef255b66fb4b6691614d6fade9561db27144dff71e8afb76fdef784469d2fe"
+  }
+]

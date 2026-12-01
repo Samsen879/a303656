@@ -1,0 +1,69 @@
+2276: verified 51 manifest files and 3 matching draft blobs
+2276: PASS verify_o4.py
+native local density: 73 8/27 {(0, 972): 36, (64, 972): 16, (128, 972): 8}
+native local density: 181 8/27 {(0, 972): 36, (64, 972): 16, (128, 972): 8}
+PASS: exact local gates, positive correction, divisor/Brun budgets, actual integer matrices.
+Scope: finite certificates only; see O4_round4_proof.md for the uniform analytic proof.
+2276: PASS independent_checks/primitive_row_witnesses.py
+73 333333333333333334 (215, 1) (333360025300652617, (577367139, 2685536), (577367140, 2685321), (1154734279, 5370857, 215, 1))
+73 333333333333333334 (431, 217) (333371261218100761, (515707131, 259648640), (515707348, 259648209), (1031414479, 519296849, 431, 217))
+73 333333333333333334 (647, 433) (333410594795017705, (479868627, 321149024), (479869060, 321148377), (959737687, 642297401, 647, 433))
+73 1000000000000000000 (215, 1) (1000010352102568417, (999994359, 4651244), (999994360, 4651029), (1999988719, 9302273, 215, 1))
+73 1000000000000000000 (431, 217) (1000069846193770921, (893211411, 449714600), (893211628, 449714169), (1786423039, 899428769, 431, 217))
+73 1000000000000000000 (647, 433) (1000011333703124953, (831065403, 556184888), (831065836, 556184241), (1662131239, 1112369129, 647, 433))
+181 333333333333333334 (215, 1) (333353321956848637, (577361334, 2685509), (577361335, 2685294), (1154722669, 5370803, 215, 1))
+181 333333333333333334 (431, 217) (333356216257317997, (515695494, 259642781), (515695711, 259642350), (1031391205, 519285131, 431, 217))
+181 333333333333333334 (647, 433) (333386320480293853, (479851158, 321137333), (479851591, 321136686), (959702749, 642274019, 647, 433))
+181 1000000000000000000 (215, 1) (1000045182962882701, (1000011774, 4651325), (1000011775, 4651110), (2000023549, 9302435, 215, 1))
+181 1000000000000000000 (431, 217) (1000043788005456157, (893199774, 449708741), (893199991, 449708310), (1786399765, 899417051, 431, 217))
+181 1000000000000000000 (647, 433) (1000137459114037621, (831117810, 556219961), (831118243, 556219314), (1662236053, 1112439275, 647, 433))
+PASS: 12 exact actual witnesses; no claim of finite proof of the asymptotic.
+2276: PASS independent_checks/circle_primepower_codec.py
+p,e,q,matrices,count,density: 5 1 5 120 72 3/5 PASS
+p,e,q,matrices,count,density: 5 2 25 15000 2600 13/75 PASS
+p,e,q,matrices,count,density: 5 3 125 1875000 85000 17/375 PASS
+p,e,q,matrices,count,density: 13 1 13 2184 600 25/91 PASS
+p,e,q,matrices,count,density: 13 2 169 4798248 150072 37/1183 PASS
+Both actual native counterexamples to the naive four-line codec: PASS
+2276: PASS independent_checks/smoothing_gram_sanity.py
+q= 3 PSL quotient size= 12 Gram extremes K and 2K: PASS
+q= 5 PSL quotient size= 60 Gram extremes K and 2K: PASS
+q= 7 PSL quotient size= 168 Gram extremes K and 2K: PASS
+q= 9 PSL quotient size= 324 Gram extremes K and 2K: PASS
+all 60 HNF points have trivial stabilizer and uniform small-ball gap: PASS
+Consequently the positive-kernel geometric Gram is exactly K*ell(0)
+for support radius <=1/50 at these HNF points.
+2283: verified 98 manifest files and 2 matching draft blobs
+2283: PASS research/protected_identities_stdlib.py
+{
+  "status": "PASS",
+  "positive_offsets": [
+    0,
+    1,
+    5,
+    13,
+    16,
+    17,
+    18,
+    26,
+    29
+  ],
+  "identity_method": "exact sparse rational quotient arithmetic; no samples",
+  "negative_forms": 47,
+  "prime_square_gates": 24,
+  "small_gates": 23,
+  "e73_residue": 17108403,
+  "quantifier": "every ordinary original t>=0"
+}
+2283: PASS agents/independent_audit/order_gate_1000.py
+{
+  "input_sha256": "e23fbc797e73f7eec396dcc17d01b492264c67358b345b6440d99be41f897baf",
+  "domain_count": 240,
+  "maximal_count": 141,
+  "first_next_divisor": 1003,
+  "elapsed_seconds": 1.3421028349985136,
+  "status": "PASS",
+  "scope": "all candidate primes, exact original target orders <=1000; no candidate-prime cutoff"
+}
+2283: PASS agents/independent_audit/general_index_identity.py
+{"count": 80, "basis_count": 240, "distinct_indices": [2000, 10000, 22000, 50000], "scope": "finite controls; global proof is separate", "status": "PASS"}

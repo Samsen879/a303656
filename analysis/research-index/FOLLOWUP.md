@@ -1,5 +1,7 @@
 # 发布时增补
 
+**Wave 271:** Independently verified the true determinant-24 Boolean windows for fixed θ>2/3 in both original slices, the literal Lean D13 five-row anchor, and the H91 fixed-origin order ≥1003 without a prime-size cutoff. Critical H/log X, six/seven D13 rows, and the literal tenth H91 witness remain open. Earliest effective onset is still s=68 (#2219). [Replay](wave-271/README.md)
+
 Wave 270 verifies #2275 both literal signed quaternion anchors, ideal intersection, decoder and 13 exact replay stages, confirms fresh Lean 4.28.0 for #2271, distinguishes nonphysical #2264 and rational #2269, and reruns #2268/#2270 scoped controls. Literal C is UNKNOWN, earliest verified whole-window s=68.
 
 Wave 269 independently runs the complete fixed D=1 certificate in Lean 4.28.0 (#2265), checks #2262 full d=1 endpoint formula and scope, certifies #2266 all 43 ECPP stages for one excluded progression, and reproduces #2263/#2267 partial s=67 arithmetic. Effective best s=68, literal C and conjecture remain open.
