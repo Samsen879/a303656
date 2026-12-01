@@ -1,0 +1,67 @@
+{
+  "sources": [
+    {
+      "pr": 2102,
+      "head": "e8cb736212cd5f7c8bd78ac7678041407a06c402",
+      "path": "analysis/joint-flat-euler-extinction-gate/README.md",
+      "local": "sources/2102/README.md",
+      "git_blob": "3ac6956d0f353ad05e3afd4eb41c35c8fc4127a5"
+    },
+    {
+      "pr": 2102,
+      "head": "e8cb736212cd5f7c8bd78ac7678041407a06c402",
+      "path": "analysis/joint-flat-euler-extinction-gate/verify.py",
+      "local": "sources/2102/verify.py",
+      "git_blob": "5fac03abafbeb7e4b0db5a6cd7e76fac87cfd789"
+    },
+    {
+      "pr": 2103,
+      "head": "c30c0f9e590fd51765f82fdae73a88e7b16e8e95",
+      "path": "analysis/native-d1-opposite-dyadic-character-quotient/README.md",
+      "local": "sources/2103/README.md",
+      "git_blob": "c79b7a563ec95528e46fb525f59d2111960fa225"
+    },
+    {
+      "pr": 2103,
+      "head": "c30c0f9e590fd51765f82fdae73a88e7b16e8e95",
+      "path": "analysis/native-d1-opposite-dyadic-character-quotient/five.py",
+      "local": "sources/2103/five.py",
+      "git_blob": "779a9d6ecee3516cab324a32c298b0bc4aac82e1"
+    },
+    {
+      "pr": 2103,
+      "head": "c30c0f9e590fd51765f82fdae73a88e7b16e8e95",
+      "path": "analysis/native-d1-opposite-dyadic-character-quotient/six.py",
+      "local": "sources/2103/six.py",
+      "git_blob": "292605c638829aeadadd84ed31dae4485714cb39"
+    },
+    {
+      "pr": 2103,
+      "head": "c30c0f9e590fd51765f82fdae73a88e7b16e8e95",
+      "path": "analysis/native-d1-opposite-dyadic-character-quotient/verify.py",
+      "local": "sources/2103/verify.py",
+      "git_blob": "0557d49dca8c96066ddd4c6fd9180406b4013b9c"
+    },
+    {
+      "pr": 2104,
+      "head": "27d9db0e77b81de18f701fe6621131bbc865df9d",
+      "path": "analysis/literal-sextic-scalar-norm-lift/README.md",
+      "local": "sources/2104/README.md",
+      "git_blob": "5846c47f8be2184282dbc6f9a78932b8cb57ed5c"
+    },
+    {
+      "pr": 2104,
+      "head": "27d9db0e77b81de18f701fe6621131bbc865df9d",
+      "path": "analysis/literal-sextic-scalar-norm-lift/verify.gp",
+      "local": "sources/2104/verify.gp",
+      "git_blob": "fd4ac08e8ad00d1ac6df4b5c646342e1ed3e89ff"
+    },
+    {
+      "pr": 2104,
+      "head": "27d9db0e77b81de18f701fe6621131bbc865df9d",
+      "path": "analysis/literal-sextic-scalar-norm-lift/verify.py",
+      "local": "sources/2104/verify.py",
+      "git_blob": "60b302a8cdb88d644918527289f7d34d5a0d85a2"
+    }
+  ]
+}

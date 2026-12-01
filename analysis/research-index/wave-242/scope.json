@@ -1,0 +1,786 @@
+{
+  "audited_heads": [
+    {
+      "number": 2102,
+      "head_sha": "e8cb736212cd5f7c8bd78ac7678041407a06c402"
+    },
+    {
+      "number": 2103,
+      "head_sha": "c30c0f9e590fd51765f82fdae73a88e7b16e8e95"
+    },
+    {
+      "number": 2104,
+      "head_sha": "27d9db0e77b81de18f701fe6621131bbc865df9d"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 2063,
+      "head": "ade80b3df00823b1f638c37b96dda91706498397"
+    },
+    {
+      "pr": 2064,
+      "head": "a3464d3b0aeba194e59793c527b5a77b158a5b73"
+    },
+    {
+      "pr": 2060,
+      "head": "33075aeebf44e6392d59cb35d9ada86ae17f3936"
+    },
+    {
+      "pr": 2052,
+      "head": "98100e0328e6e73536a01f0cc661e3e9c96bb7d6"
+    },
+    {
+      "pr": 2057,
+      "head": "44316a4502ed45df8908caa74749ac0c0664dcf1"
+    },
+    {
+      "pr": 1699,
+      "head": "0d55fb49311170b7d78c2eed6a560d23ddc926dd"
+    },
+    {
+      "pr": 2065,
+      "head": "5a5c16a6590f6c2562edfb18a1e9123f25feb9c4"
+    },
+    {
+      "pr": 2066,
+      "head": "aafef949960452e9a2bf0b9d8fe983cc136d68f4"
+    },
+    {
+      "pr": 2067,
+      "head": "4568d8cbe2eed0d5c761f2b5e83a5a837041c740"
+    },
+    {
+      "pr": 2068,
+      "head": "c5b2185cd9024edb1adc2d9f6cfc5186a4ab5a19"
+    },
+    {
+      "pr": 1911,
+      "head": "47227e8c9805d8d4fcce2f5542850f5c63164dff"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417"
+    },
+    {
+      "pr": 2069,
+      "head": "4be58b63764a8265a4545e881b6640b5403d7e68"
+    },
+    {
+      "pr": 2070,
+      "head": "67a06ab778ef69ccecd09a57b05ce02700ea4e08"
+    },
+    {
+      "pr": 2071,
+      "head": "9815ef66edf088c8929361b1db4b2e8c63354833"
+    },
+    {
+      "pr": 327,
+      "head": "1fb41d9aaa02ae0846f49dac903a61c83c8bdd8b"
+    },
+    {
+      "pr": 2073,
+      "head": "9eb46af44bc3717776f42db1c119f5398b8b6518"
+    },
+    {
+      "pr": 2072,
+      "head": "32b6857969d7601de1b7083a2a44c9c0a497c4be"
+    },
+    {
+      "pr": 2077,
+      "head": "5f185f872d60bcf0a21708edd9cb3858251b1278"
+    },
+    {
+      "pr": 2074,
+      "head": "7857dc92e8b6db7365f52d08a91048d789f37dd2"
+    },
+    {
+      "pr": 2076,
+      "head": "eaaec56b747c3b42aaab24489cf628360dd163c8"
+    },
+    {
+      "pr": 2075,
+      "head": "6337f0e27ccc19cfe31f4c0e2612da1a0fb38b3d"
+    },
+    {
+      "pr": 2081,
+      "head": "b413989539d4656a9ecfe1e6ca25c7bd6e0aaaab"
+    },
+    {
+      "pr": 2079,
+      "head": "fbf04ffb674e42fe4468df50be45bde29b7464fe"
+    },
+    {
+      "pr": 2084,
+      "head": "a91aa75ded44a4afe7c471f2eb3fd32a13241a85"
+    },
+    {
+      "pr": 2085,
+      "head": "e56e0dc5c71d01d79f741618a28e33866f2c753a"
+    },
+    {
+      "pr": 2083,
+      "head": "64416d2a8a9a628389434efca8bf1e14d09d439d"
+    },
+    {
+      "pr": 2086,
+      "head": "7921e9a66dce4c633e555864959edffbe7cd20cd"
+    },
+    {
+      "pr": 2089,
+      "head": "2a68995a31e062622fe44d76dafceeae630fc447"
+    },
+    {
+      "pr": 2087,
+      "head": "3559721b48d45cc15be4dd66556ded05fb052cd0"
+    },
+    {
+      "pr": 2090,
+      "head": "b5054db8ea454d2c57e87cef79210e8ad85d330d"
+    },
+    {
+      "pr": 2058,
+      "head": "83bf0a5a88a1dc552b92d7536c526c4422039e70"
+    },
+    {
+      "pr": 2091,
+      "head": "997ba505b28b4379bc48152b0cb01557d4a26d4d"
+    },
+    {
+      "pr": 2092,
+      "head": "d66766da4be5502fbd4de28ff5a74e87290b377a"
+    },
+    {
+      "pr": 2093,
+      "head": "e2db172d9be1223409ba1083d768673cbd05ff68"
+    },
+    {
+      "pr": 2096,
+      "head": "748111e8ce8ab21e2d3d9b8a9b29908f24a7f59c"
+    },
+    {
+      "pr": 2095,
+      "head": "2e2f8dd42b08ff8b514a1d4be1c49910b32afb75"
+    },
+    {
+      "pr": 2094,
+      "head": "27bd4ff4c0f4542c546ab0b4da5498df3500895c"
+    },
+    {
+      "pr": 2099,
+      "head": "70b1d51f80dca8c89c935b417a24659fd38ce94e"
+    },
+    {
+      "pr": 2098,
+      "head": "7ade767e53f5ec8a35863ff7cd32af89c969e5b3"
+    },
+    {
+      "pr": 2100,
+      "head": "c41f1bee06c0d2b4dd1c4da8cef42ee2dab8047c"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "record_head_refs": [
+    {
+      "pr": 1529,
+      "head": "dde725a74d7c85258f0a086ea28888298dd135af"
+    },
+    {
+      "pr": 1629,
+      "head": "f1834f55f37f11fee90d809ce113af5555fb6618"
+    }
+  ],
+  "accepted_asymptotic": {
+    "pr": 2060,
+    "head": "33075aeebf44e6392d59cb35d9ada86ae17f3936",
+    "overall_ppm": "224.201493278458",
+    "even_slice_ppm": "225.001243810654",
+    "odd_slice_ppm": "226.886520398753"
+  },
+  "accepted_effective": {
+    "pr": 2094,
+    "head": "aafde34718fae75beb8e0ab313021934a435967d",
+    "full_onset_exponent": 108,
+    "strict_full_ppm": "224.202202345969",
+    "additional_rows": [
+      {
+        "full_onset_exponent": 109,
+        "strict_full_ppm": "224.202275386794"
+      }
+    ],
+    "later_tighter_row": {
+      "pr": 2057,
+      "full_onset_exponent": 178,
+      "strict_full_ppm": "224.202168635953"
+    }
+  },
+  "proof_edges": [
+    [
+      2060,
+      2064,
+      "per-seed joint inverse refund, inherited mean and physical multiplicities"
+    ],
+    [
+      2057,
+      2064,
+      "fixed periodic profile, shifted head, and actual-window budgets"
+    ],
+    [
+      "Wave 230",
+      "Hminus mod16",
+      "unique mod-4 row and sign-scoped exact witness"
+    ],
+    [
+      2063,
+      2065,
+      "uniform split-only pair theorem on a fixed modulus"
+    ],
+    [
+      2052,
+      2065,
+      "fixed-address live class and divisor order average"
+    ],
+    [
+      2052,
+      2067,
+      "literal slice 179 physical cell"
+    ],
+    [
+      2065,
+      2067,
+      "positive fraction in compatible fixed refinements"
+    ],
+    [
+      2057,
+      2066,
+      "packed mixed-conductor tail and physical transfer"
+    ],
+    [
+      2060,
+      2066,
+      "exact actual-integer joint-head anchor and physical slope"
+    ],
+    [
+      1699,
+      2068,
+      "inherited H-minus local support setting"
+    ],
+    [
+      "Wave 231",
+      2068,
+      "dyadic congruence compatibility inherited"
+    ],
+    [
+      1944,
+      2069,
+      "original odd-degree Kummer target theta"
+    ],
+    [
+      1699,
+      2069,
+      "exact degree-16 H-minus witness"
+    ],
+    [
+      1911,
+      2070,
+      "determinant certificate and protected H91 input"
+    ],
+    [
+      2052,
+      2071,
+      "physical slice-179 base address"
+    ],
+    [
+      2065,
+      2071,
+      "fixed-cell positive-fraction transport"
+    ],
+    [
+      2067,
+      2071,
+      "one-prime predecessor"
+    ],
+    [
+      327,
+      2073,
+      "positive-seed conditional first and second moments"
+    ],
+    [
+      2057,
+      2073,
+      "conditional continuation domination, complete packed tail and physical endpoint transfer"
+    ],
+    [
+      2060,
+      2073,
+      "joint 43/127 frozen head, onset 145 only"
+    ],
+    [
+      2066,
+      2073,
+      "two-axis coefficient 16, onset 145 only"
+    ],
+    [
+      2065,
+      2072,
+      "fixed-cell true Boolean occupancy"
+    ],
+    [
+      2071,
+      2072,
+      "one-axis restriction is separate from unrestricted two-axis menu"
+    ],
+    [
+      1944,
+      "2447 annex",
+      "odd-factor Kummer corestriction of sextic torsion"
+    ],
+    [
+      2073,
+      2077,
+      "finite conditional head, signed transfer and new packed cutoff"
+    ],
+    [
+      2060,
+      2077,
+      "original joint inverse budget"
+    ],
+    [
+      2066,
+      2077,
+      "coefficient sixteen in first row"
+    ],
+    [
+      1911,
+      2074,
+      "bounded determinant equivalence and H91 replay"
+    ],
+    [
+      2070,
+      2074,
+      "basis orbits"
+    ],
+    [
+      2052,
+      2076,
+      "native fixed address"
+    ],
+    [
+      2065,
+      2076,
+      "conditional Boolean occupancy"
+    ],
+    [
+      "Wave 234",
+      2075,
+      "2447 residue and torsion trace annex"
+    ],
+    [
+      2057,
+      2081,
+      "whole-cofactor bound, arithmetic endpoints, and original head"
+    ],
+    [
+      2060,
+      2081,
+      "joint physical head for the first row"
+    ],
+    [
+      2077,
+      2081,
+      "quadratic Hermite threshold"
+    ],
+    [
+      2075,
+      2079,
+      "literal 2447 resultant and original torsion"
+    ],
+    [
+      2076,
+      2084,
+      "exact 22/81 first-stage panel minimum"
+    ],
+    [
+      2065,
+      2084,
+      "fixed-cell precursor of the Boolean occupancy estimate"
+    ],
+    [
+      2081,
+      2085,
+      "two-base collision and whole mixed-cofactor structure"
+    ],
+    [
+      2077,
+      2085,
+      "quadratic Hermite threshold"
+    ],
+    [
+      2057,
+      2085,
+      "full endpoint and low-base inputs"
+    ],
+    [
+      2060,
+      2085,
+      "joint head only in exponent-123 row"
+    ],
+    [
+      2079,
+      2083,
+      "local connected component method on a different prime"
+    ],
+    [
+      2075,
+      2086,
+      "local actual preimages separate from global criterion"
+    ],
+    [
+      2086,
+      2089,
+      "actual local preimages at 2 and 3"
+    ],
+    [
+      2083,
+      2089,
+      "actual local difference at 7"
+    ],
+    [
+      2079,
+      2089,
+      "connected-fiber lifting and component method"
+    ],
+    [
+      2084,
+      2087,
+      "literal full native retained fiber"
+    ],
+    [
+      2087,
+      2090,
+      "fixed three-square projection and actual moments"
+    ],
+    [
+      2085,
+      2091,
+      "exact packed far tail, two-LCM reference and deep powers"
+    ],
+    [
+      2081,
+      2091,
+      "two-base collision"
+    ],
+    [
+      2077,
+      2091,
+      "Hermite threshold"
+    ],
+    [
+      2057,
+      2091,
+      "original head and actual endpoints"
+    ],
+    [
+      2060,
+      2091,
+      "joint head at 117"
+    ],
+    [
+      2090,
+      2092,
+      "physical fixed-depth leading means"
+    ],
+    [
+      2084,
+      2092,
+      "native full fiber"
+    ],
+    [
+      2058,
+      2093,
+      "original literal D=1 receipts"
+    ],
+    [
+      2085,
+      2094,
+      "global two-base log mass and two-LCM powers"
+    ],
+    [
+      2091,
+      2094,
+      "selected-prime enlargement and physical endpoint transfer"
+    ],
+    [
+      2060,
+      2094,
+      "joint head at 108"
+    ],
+    [
+      2092,
+      2096,
+      "native Euler martingale and target profile"
+    ],
+    [
+      2089,
+      2095,
+      "exact at-C tangent character criterion"
+    ],
+    [
+      2092,
+      2099,
+      "shared-order L2 tail restricted to good primes"
+    ],
+    [
+      2096,
+      2099,
+      "private digits and fixed initial cylinders"
+    ],
+    [
+      2058,
+      2098,
+      "exact ten original receipts"
+    ],
+    [
+      2093,
+      2098,
+      "height and dyadic phase elimination"
+    ],
+    [
+      2075,
+      2100,
+      "actual global torsion and difference criterion"
+    ],
+    [
+      2092,
+      2102,
+      "full-profile L2 tail"
+    ],
+    [
+      2096,
+      2102,
+      "native posterior private clocks"
+    ],
+    [
+      2099,
+      2102,
+      "block lower-tail transfer outside dangerous events"
+    ],
+    [
+      2098,
+      2103,
+      "disjoint opposite boundary comparison and frozen stock"
+    ],
+    [
+      2089,
+      2104,
+      "literal C coprimality and tangent inputs"
+    ],
+    [
+      2100,
+      2104,
+      "distinct sextic quotient and actual scalar image"
+    ]
+  ],
+  "git_ancestry_edges": [],
+  "results": {
+    "2063": "verified actual Boolean norm-pair lower bound on stated fixed-M moving labels",
+    "2064": "verified strict finite actual-window cap, not a zero rate",
+    "Hminus": {
+      "mask": [
+        "ffff",
+        "8fd6",
+        "9710",
+        "18c6"
+      ],
+      "low_patterns": [
+        [
+          0,
+          0
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          20,
+          0
+        ],
+        [
+          27,
+          1
+        ]
+      ],
+      "mod16_classes": 33554432
+    },
+    "Hplus": "unresolved",
+    "literal_C_T": "UNKNOWN",
+    "2065": "fixed-cell all-fixed-order Boolean factorial moments; no terminal residual mass",
+    "2066": "shared two-axis collision bound verifies effective onset 169",
+    "2067": "42/1849 zero floor in one subband, all addresses covered by alternative classes; aggregate conditional covariance remains open",
+    "2068": "sharp local depth six at 7 for integral monic degree 16 off-branch H-minus supports; scalar trace norm necessary only",
+    "2069": "original paired word correction by 5 mod 8 in odd degree; exact H-minus local minimum degree 16 under squarefree off-branch assumptions",
+    "2070": "reversible ideal stripping; eight short-order prime checks over 30 complete frozen phase reads; no tenth",
+    "2071": "sharp 14-class static unit cover of the fixed 13-prime panel; no remaining zero-rate estimate",
+    "2073": "both sufficient whole-window gates verified",
+    "2072": "one-axis divisibility chain and sharp native nine-residue menu verified",
+    "2447 annex": "staged torsion trace obstruction, no decision of C/T",
+    "2077": "verified earlier sufficient onset 135 and alternate onset 138",
+    "2074": "balanced signed ideal allocation, no new frozen witness",
+    "2076": "shared native five-target exact worst fiber is 22/81",
+    "2075": "modulo-two equivalence on actual global group; local jets and ambient factorization separate",
+    "2081": "both effective full-window gates passed",
+    "2079": "actual local difference image at 2447; T passes, T+tau fails; no global solution",
+    "2084": "uniform Boolean occupancy for positive retained-label density at polylogarithmic modulus",
+    "2085": "effective whole-window gates 123 and 125 independently verified",
+    "2083": "actual trace and difference criteria at 7 with two parity coordinates",
+    "2086": "actual local difference preimages at 2 and 3; all valuation hypotheses checked at 3",
+    "2089": "exact inert at-C component and tangent test; scalar condition follows from global T",
+    "2087": "exact physical three-square conditional-mean floor",
+    "2090": "positive omitted-prime residual after every fixed projection on the named fiber, and exact coupled 947 read",
+    "2091": "selected-prime full-window gates 117 and 118 independently passed",
+    "2092": "Euler one-point L2 profile, separate varying-modulus and true pair scopes",
+    "2093": "two-axis phase elimination and literal ten-witness 800-pair replay",
+    "2094": "product-mark reference and finite gates 108/109 passed; #2057 at 178 is tighter",
+    "2096": "uniform polylog one-point transfer and finite compatibility for tested good primes; true pair and lower tail open",
+    "2095": "exact tangent conductor and residue controls; no proper divisor or global solution",
+    "2099": "good-prime Euler limit positive with quantitative lower tail; actual pairs and jointly flat omitted primes open",
+    "2098": "full 36-binary-block chart and literal witnesses and control checks replayed",
+    "2100": "scalar ambient equation solved; actual mixed Mordell\u2013Weil quotient and global T open",
+    "2094_doc": "clarified comparison at new head; gate and replay bytes unchanged",
+    "2102": "flat multiplier and exact finite gate; conditional extinction equivalence; native 23 control restricted",
+    "2103": "opposite-boundary quotient and full pinned 38654705664 assignment scope replayed",
+    "2104": "sextic norm lift and exact degree-local criterion; actual canonical supports fail at 37"
+  },
+  "prior_effective": {
+    "pr": 2064,
+    "head": "a3464d3b0aeba194e59793c527b5a77b158a5b73",
+    "full_onset_exponent": 170,
+    "strict_full_ppm": "224.202354464165",
+    "inherited_other_effective_rows": {
+      "pr": 2057,
+      "head": "44316a4502ed45df8908caa74749ac0c0664dcf1",
+      "rates": [
+        [
+          174,
+          "full",
+          "224.202369437801"
+        ],
+        [
+          178,
+          "full",
+          "224.202168635953"
+        ],
+        [
+          196,
+          "even",
+          "225.001963952546"
+        ],
+        [
+          192,
+          "odd",
+          "226.887155599480"
+        ]
+      ]
+    }
+  },
+  "prior_effective_169": {
+    "pr": 2066,
+    "head": "aafef949960452e9a2bf0b9d8fe983cc136d68f4",
+    "full_onset_exponent": 169,
+    "strict_full_ppm": "224.202337766905",
+    "charge_ticks": 844488445,
+    "margin_ticks": 31670896,
+    "exponent_168": "obstruction for the stated numerical majorant family"
+  },
+  "staged_annex": {
+    "verify_sha256": "a78cef82ff8578de5e030ab1ee2d354f5d7330f3e068361fe6ad3e3886ffe382",
+    "classification": "shared staged source, no Git commit assigned"
+  },
+  "prior_effective_2073": {
+    "pr": 2073,
+    "head": "9eb46af44bc3717776f42db1c119f5398b8b6518",
+    "full_onset_exponent": 145,
+    "strict_full_ppm": "224.202233306763",
+    "additional_rows": [
+      {
+        "full_onset_exponent": 148,
+        "strict_full_ppm": "224.202218309970"
+      }
+    ]
+  },
+  "prior_effective_2077": {
+    "pr": 2077,
+    "head": "5f185f872d60bcf0a21708edd9cb3858251b1278",
+    "full_onset_exponent": 135,
+    "strict_full_ppm": "224.202294756853",
+    "additional_rows": [
+      {
+        "full_onset_exponent": 138,
+        "strict_full_ppm": "224.202225657437"
+      }
+    ]
+  },
+  "prior_effective_2081": {
+    "pr": 2081,
+    "head": "b413989539d4656a9ecfe1e6ca25c7bd6e0aaaab",
+    "full_onset_exponent": 127,
+    "strict_full_ppm": "224.202342928942",
+    "additional_rows": [
+      {
+        "full_onset_exponent": 129,
+        "strict_full_ppm": "224.202226535619"
+      }
+    ]
+  },
+  "scope_note": "Prior piecewise effective and asymptotic records unchanged. C, global T, H91 tenth and true zero rate remain open.",
+  "prior_effective_2085": {
+    "pr": 2085,
+    "head": "e56e0dc5c71d01d79f741618a28e33866f2c753a",
+    "full_onset_exponent": 123,
+    "strict_full_ppm": "224.202367352581",
+    "additional_rows": [
+      {
+        "full_onset_exponent": 125,
+        "strict_full_ppm": "224.202222924039"
+      }
+    ]
+  },
+  "prior_effective_2091": {
+    "pr": 2091,
+    "head": "997ba505b28b4379bc48152b0cb01557d4a26d4d",
+    "full_onset_exponent": 117,
+    "strict_full_ppm": "224.202311948323",
+    "additional_rows": [
+      {
+        "full_onset_exponent": 118,
+        "strict_full_ppm": "224.202356135645"
+      }
+    ]
+  }
+}

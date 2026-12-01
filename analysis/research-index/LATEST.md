@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 242: independently verified conditional jointly-flat finite extinction (#2102), the 38,654,705,664 opposite-boundary family and literal controls (#2103), and the literal sextic norm with support vetoes (#2104). No unrestricted Euler extinction, seventh native row, C decision or global preimage is claimed.
+
 Wave 241: independently verified the good-prime Euler positivity scope (#2099), the exact 30-chart parity-36 exclusion and four physical controls (#2098), and the ambient scalar norm with torsion veto (#2100). None resolves the true pair remainder, seventh original row, or actual mixed Mordell–Weil target.
 
 ## Wave 240 | global product-mark reference and actual growing one-point means
