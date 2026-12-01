@@ -1,0 +1,109 @@
+{
+  "sources": [
+    {
+      "pr": 2112,
+      "head": "47db1e7b537b7ae808a5591bbcbbb816cdcfbf82",
+      "local": "sources/2112/README.md",
+      "path": "analysis/native-d1-double-split-phase-flatness/README.md",
+      "git_blob": "229b1e4de79ad8cb5e377083ecfd91011c4d2277"
+    },
+    {
+      "pr": 2112,
+      "head": "47db1e7b537b7ae808a5591bbcbbb816cdcfbf82",
+      "local": "sources/2112/verify.py",
+      "path": "analysis/native-d1-double-split-phase-flatness/verify.py",
+      "git_blob": "c22f5b55ec62ca5b606a37a559fa234a69b21855"
+    },
+    {
+      "pr": 2112,
+      "head": "47db1e7b537b7ae808a5591bbcbbb816cdcfbf82",
+      "local": "sources/2112/wave242_opp.py",
+      "path": "analysis/native-d1-double-split-phase-flatness/wave242_opp.py",
+      "git_blob": "4482a531cd17c8e7e27c9d62c7a84c11c853f197"
+    },
+    {
+      "pr": 2113,
+      "head": "647ff9d433da3b2827d9d777ef77393963275f12",
+      "local": "sources/2113/README.md",
+      "path": "analysis/actual-window-signed-divisor-projection/README.md",
+      "git_blob": "cdd74dd9a84d6a995ce96f9d60e492fcdf5d3704"
+    },
+    {
+      "pr": 2113,
+      "head": "647ff9d433da3b2827d9d777ef77393963275f12",
+      "local": "sources/2113/verify.py",
+      "path": "analysis/actual-window-signed-divisor-projection/verify.py",
+      "git_blob": "c1efc835516a9de541cc75b8a7355922e919e126"
+    },
+    {
+      "pr": 2113,
+      "head": "647ff9d433da3b2827d9d777ef77393963275f12",
+      "local": "sources/2113/verify_gate.sh",
+      "path": "analysis/actual-window-signed-divisor-projection/verify_gate.sh",
+      "git_blob": "fae71714b5fdca76d611164cb81073e7e5107c80"
+    },
+    {
+      "pr": 2113,
+      "head": "647ff9d433da3b2827d9d777ef77393963275f12",
+      "local": "sources/2113/finite_threshold/verify_finite_final.py",
+      "path": "analysis/actual-window-signed-divisor-projection/finite_threshold/verify_finite_final.py",
+      "git_blob": "e1a65619ed2e4f86c38c02c4c278c790142d2999"
+    },
+    {
+      "pr": 2114,
+      "head": "8f5568cf449ff68767b0965cc5253d0661985574",
+      "local": "sources/2114/README.md",
+      "path": "analysis/literal-sextic-affine-plane-local-classifier/README.md",
+      "git_blob": "cf102eca0d60c5e4b14bf2a40d0bd7faafadfcf5"
+    },
+    {
+      "pr": 2114,
+      "head": "8f5568cf449ff68767b0965cc5253d0661985574",
+      "local": "sources/2114/verify.gp",
+      "path": "analysis/literal-sextic-affine-plane-local-classifier/verify.gp",
+      "git_blob": "fed893f24934edc5cbdedc19f6c806b7f11004c9"
+    },
+    {
+      "pr": 2114,
+      "head": "8f5568cf449ff68767b0965cc5253d0661985574",
+      "local": "sources/2114/wave245_affine_plane.py",
+      "path": "analysis/literal-sextic-affine-plane-local-classifier/wave245_affine_plane.py",
+      "git_blob": "2c9a89752aaa40d807de56b59b70d1941b120c0b"
+    },
+    {
+      "pr": 2114,
+      "head": "8f5568cf449ff68767b0965cc5253d0661985574",
+      "local": "sources/2114/wave243_affine_check.py",
+      "path": "analysis/literal-sextic-affine-plane-local-classifier/wave243_affine_check.py",
+      "git_blob": "eece309fac2109d793748f4755af117350c0604b"
+    },
+    {
+      "pr": 2107,
+      "head": "2b2a1f8797f3a577dcd2d262eee5c15f9b027f55",
+      "path": "analysis/native-d1-eight-atom-splits/README.md",
+      "local": "sources/2107/README.md",
+      "git_blob": "7903972afcf8c9c1d617de1c5467a7787b2abc37"
+    },
+    {
+      "pr": 2107,
+      "head": "2b2a1f8797f3a577dcd2d262eee5c15f9b027f55",
+      "path": "analysis/native-d1-eight-atom-splits/wave242_opp.py",
+      "local": "sources/2107/wave242_opp.py",
+      "git_blob": "4482a531cd17c8e7e27c9d62c7a84c11c853f197"
+    },
+    {
+      "pr": 2112,
+      "local": "sources/2112/wave236_c3/five.py",
+      "path": "analysis/native-d1-double-split-phase-flatness/wave236_c3/five.py",
+      "head": "47db1e7b537b7ae808a5591bbcbbb816cdcfbf82",
+      "git_blob": "779a9d6ecee3516cab324a32c298b0bc4aac82e1"
+    },
+    {
+      "pr": 2112,
+      "local": "sources/2112/wave236_c3/six.py",
+      "path": "analysis/native-d1-double-split-phase-flatness/wave236_c3/six.py",
+      "head": "47db1e7b537b7ae808a5591bbcbbb816cdcfbf82",
+      "git_blob": "292605c638829aeadadd84ed31dae4485714cb39"
+    }
+  ]
+}

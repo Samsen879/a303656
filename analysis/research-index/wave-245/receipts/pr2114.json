@@ -1,0 +1,19 @@
+{
+  "id": "pr2114",
+  "argv": [
+    "bash",
+    "-c",
+    "cd sources/2114 && PYTHONDONTWRITEBYTECODE=1 python3 -B wave245_affine_plane.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 3.388148,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2114.stdout",
+    "sha256": "5b2191b65dd07dd1a0715e5efcb3338ef8bad0c8b5d57c78cbfe34d7ce53c423"
+  },
+  "stderr": {
+    "path": "receipts/pr2114.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
