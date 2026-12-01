@@ -9601,6 +9601,38 @@
           "byte-identical literal ten six-row receipts"
         ]
       ]
+    },
+    {
+      "wave": 240,
+      "manifest": "wave-240/manifest.json",
+      "source_map": "wave-240/source-map.json",
+      "verified": [
+        2094,
+        2095,
+        2096
+      ],
+      "release_side_followups": [
+        [
+          2091,
+          2094,
+          "global weighted marked reference modulus"
+        ],
+        [
+          2092,
+          2096,
+          "uniform actual growing one-point transfer to matching Euler profiles"
+        ],
+        [
+          2089,
+          2095,
+          "exact tangent character but no proper C factor"
+        ],
+        [
+          2096,
+          2099,
+          "private digits for quantified good-prime positive profile"
+        ]
+      ]
     }
   ]
 }

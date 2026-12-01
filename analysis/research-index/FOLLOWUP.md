@@ -1,5 +1,11 @@
 # 发布时增补
 
+## Wave 240 | global product-mark reference and actual growing one-point means
+
+[Wave 240](wave-240/README.md) verifies #2094's full real-window 108/109 gates and the complete enlarged-modulus log budget. The earliest cap is **224.202202345969 ppm** for X≥2^(2^108); #2057's 224.202168635953 ppm applies from exponent 178 and is tighter there. [#2094 scope clarification](https://github.com/Samsen879/a303656/pull/2094) updated at `27bd4ff4c0f4542c546ab0b4da5498df3500895c`; exact gate code unchanged. Independent #2096 one-point transfer verified at polylogarithmic moduli under its precise nonflat finite scope, and #2095 tangent conductor verified without factoring C.
+
+Root results now awaiting Wave 241: [#2099](https://github.com/Samsen879/a303656/pull/2099) quantitative lower-tail positivity on the nonflat-prime subset, not true pair control; [#2098](https://github.com/Samsen879/a303656/pull/2098) exact 30×2^36 D=1 divisor-chart exclusion, not a seventh; [#2100](https://github.com/Samsen879/a303656/pull/2100) exact scalar projection in the actual mixed Mordell–Weil quotient. #2060 asymptotic fixed, global zero, H91 tenth, literal C/global T open.
+
 ## Wave 239 | selected reference 117, Euler L² limit, exact original phase elimination
 
 [Wave 239](wave-239/README.md) verifies #2091's actual 117/118 gates and full selected-prime modulus payments; #2092's shared-order leading-profile L² tail; and #2093's original-exponent two-phase reduction and all ten literal six-row witnesses (800-pair catalogue has no seventh). No global zero rate or H91 tenth.
