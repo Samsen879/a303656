@@ -1,0 +1,26 @@
+{
+  "wave": 253,
+  "predecessor": 252,
+  "audited_heads": {
+    "2142": "259b3146ed40e8f553d24b8f4410e65eb926cad8",
+    "2143": "6af83479ee2d83ad77507bd0a7eda3d7f6d9d0ef",
+    "2144": "ceb3ecb0970a3bafe444b7dd555c312ba51668c5",
+    "2147": "a9da63bf5a176246198c1b692eca5ed5989df4e9"
+  },
+  "dependencies": {
+    "2142": {"scope": "actual fixed-slice and growing-cutoff selected short windows only", "preprint_dependent_full_window": "outside_audit"},
+    "2143": {"endpoint_method": [2134, 2144], "gcd": "integer remainders", "scope": "unbalanced reduced divisor blocks with exact determinant filter"},
+    "2144": {"endpoint_method": [2134], "gcd": "chosen divisors", "scope": "near-root dyadic divisor blocks and polylogarithmic guards"},
+    "2147": {"fixed_archive_input": [2140], "original_controls": [2058], "scope": "one specified split of a minus block in finite plus29 search"}
+  },
+  "controls": {
+    "2142": {"fixed_height": 212896, "repair_rows": 49268, "small_prime_exclusions": 163597, "sample_per_slice": 986, "growing_fixture_height": 1024, "growing_fixture_cutoff": 3, "growing_fixture_sample": 129},
+    "2143": {"unfiltered": 3, "filtered": 2, "example_published_exponent_with_endpoint_charge": "19941/20000"},
+    "2144": {"published_exponent_at_D_0p51": "3983/4000", "preprint_exponent_at_D_0p52": "479/480", "example_distinct_gcds": [67,335]},
+    "2147": {"projected_words": 13672, "bodies": 218752, "necessary_envelope": 267677, "endpoint_states": 62, "separate_roots": 39, "common_phase_words": 112, "classes": 224, "height_words": 8, "accepted": 0}
+  },
+  "historical_priority": [367,356,693,"765–774"],
+  "best_asymptotic_pr": 2060,
+  "effective": {"pr":2138, "s76_ppm":"224.202358692674", "s77_ppm":"224.202201611838", "s75":"OPEN"},
+  "open": ["global zero rate","literal C/T","H91 tenth","unrestricted D=1 seventh","full Boolean pair estimate"]
+}

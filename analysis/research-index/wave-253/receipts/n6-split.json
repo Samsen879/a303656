@@ -1,0 +1,22 @@
+{
+  "id": "n6-split",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "replay.py",
+    "N6",
+    "/workspace/shared/a303656_web2_1125/N6/evidence/n6"
+  ],
+  "cwd": ".",
+  "wall_seconds": 77.166809,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/n6-split.stdout",
+    "sha256": "c036839dd1ab4ffe347af9c2f9ad8ae777445cbd60983762053b56579ec9988b"
+  },
+  "stderr": {
+    "path": "receipts/n6-split.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

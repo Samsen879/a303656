@@ -1,0 +1,21 @@
+{
+  "id": "independent",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent.py",
+    "/workspace/shared/a303656_web2_1125/N6/evidence/n6"
+  ],
+  "cwd": ".",
+  "wall_seconds": 4.283726,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent.stdout",
+    "sha256": "5b506e4a18278112a9e353be6b92fc7dbb947837cd3fddc518a6f0b7362dbba4"
+  },
+  "stderr": {
+    "path": "receipts/independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
