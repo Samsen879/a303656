@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Verified the 4,928-column exact H91 mask through 578692, unsquared orbit rank and first family-only contradiction 578693, and genuine false/false mass at the reduced native cutoff. All five receipts replayed. No new tenth positive or global zero-rate change.
+
 Verified sealed squarefree-kernel size >10^203 for all frozen W, sparse shared-phase full Gram approximation on actual short cells, and two conductor-65 conditional fourth-root factoring targets. No prime of the same size, literal factor, signed Boolean covariance, or global zero-rate change. All four receipts replayed.
 
 Verified the whole true-axis single-mark budget is below 0.543 Gram, insufficient for the 226.89 ppm benchmark, and the switch sector at most 8/45. Verified finite angular exclusion sectors and all 32 split-conductor literal nonsquare lifts, not downstairs square status. Four receipts replayed.

@@ -1,0 +1,20 @@
+{
+  "id": "pr-1854-direct",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1854/direct-check.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 6.058531,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1854-direct.stdout",
+    "sha256": "f24a3012e2037e451387bbff2a183b1ae139fdde2562d2b1c335f5379886895e"
+  },
+  "stderr": {
+    "path": "receipts/pr-1854-direct.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

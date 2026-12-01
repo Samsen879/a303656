@@ -7524,6 +7524,41 @@
           ]
         }
       }
+    },
+    {
+      "wave": 181,
+      "manifest": "wave-181/manifest.json",
+      "source_map": "wave-181/source-map.json",
+      "verified": [
+        1854,
+        1853
+      ],
+      "release_side_followups": {
+        "1853": {
+          "proof_framework": [
+            1827,
+            1832
+          ],
+          "context": [
+            1845
+          ],
+          "pinned_reading": [
+            1827
+          ]
+        },
+        "1854": {
+          "predecessor": [
+            1799,
+            1806
+          ],
+          "separate_total_size_result": [
+            1847
+          ],
+          "pinned_reading": [
+            1847
+          ]
+        }
+      }
     }
   ]
 }

@@ -1,0 +1,209 @@
+{
+  "audited_heads": [
+    {
+      "number": 1854,
+      "head_sha": "5e06891cca6e45c509b5d289a1da9252cdc63b32",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 1853,
+      "head_sha": "834effd77f44fb339eb9fb274539a4ee5b7c8956",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1799,
+      "head": "752270fc650543a9d9caa9cb098bc2fb0da39b97",
+      "title": "H91: sharp 504820 boundary for the 672 shared Pell character generators"
+    },
+    {
+      "pr": 1806,
+      "head": "7cd8163051f78d93335b804e66ce759b161127cb",
+      "title": "H91: true phase conflicts eliminate all kernels through 504821"
+    },
+    {
+      "pr": 1847,
+      "head": "eabf32eab66164c91675a65b58545accd99f0014",
+      "title": "Bound every frozen H91 squarefree kernel via a constant Pell norm"
+    },
+    {
+      "pr": 1827,
+      "head": "a6a958165f17f4af568c47024d3010d37c24b3f8",
+      "title": "Native \u03ba: conditional true low-K Gram upper budget and zero-rate gap"
+    },
+    {
+      "pr": 1832,
+      "head": "989ab7cbd424cac09bab9773fdaf62406ea56df7",
+      "title": "Isolate two negligible loss classes of the native Selberg square"
+    },
+    {
+      "pr": 1845,
+      "head": "bef4258d50a3189662efe5081425b7cf0ba04409",
+      "title": "Bound the entire true-axis single-mark subtraction budget"
+    },
+    {
+      "pr": 1839,
+      "head": "1598f1a437cbf7583ee2f857e8993db79c812941",
+      "title": "Uniform rational-slope height cutoff for frozen H91 Pell covers"
+    },
+    {
+      "pr": 1830,
+      "head": "de991e477d96f30f94d581717be2d3f4989801a0",
+      "title": "H91: any fixed rational norm cover can meet only finitely many frozen exponents"
+    },
+    {
+      "pr": 1826,
+      "head": "37cc74d7efb4625b21ebbc62e2f78c91581e2870",
+      "title": "Fano Xi: exact joint clock-omission frontier and conditional infinite exclusion"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "pr": 1854,
+      "dependency": 1799,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1854,
+      "dependency": 1806,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1854,
+      "dependency": 1847,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1853,
+      "dependency": 1827,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1853,
+      "dependency": 1832,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1853,
+      "dependency": 1845,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ],
+  "edges": {
+    "1854": {
+      "predecessor": [
+        1799,
+        1806
+      ],
+      "separate_total_size_result": [
+        1847
+      ],
+      "pinned_reading": [
+        1847
+      ]
+    },
+    "1853": {
+      "proof_framework": [
+        1827,
+        1832
+      ],
+      "context": [
+        1845
+      ],
+      "pinned_reading": [
+        1827
+      ]
+    }
+  },
+  "results": {
+    "1854": {
+      "status": "full independent matrix and literal activity replay",
+      "columns": 4928,
+      "active_count_through_floor": 767,
+      "split_prime_floor": 578692,
+      "conditional_on_two_squares": true,
+      "fixed_mask_weight": 380,
+      "first_family_conflict": 578693,
+      "compatible_ranks": [
+        767,
+        767
+      ],
+      "conflict_ranks": [
+        767,
+        768
+      ],
+      "pivot_minor_determinant_mod2": 1,
+      "conflict_period": 144673,
+      "conflict_addresses": [
+        44417,
+        109817
+      ],
+      "original_family_conflict": 563357,
+      "repaired_rank": 749,
+      "matrix_sha256": "9653e413692dcb0cca4c0f88b4f8344a9385f60d86d516ba4781c172c62169e0",
+      "address_ledger_sha256": "82b5d2231a02d812b4d1e38b4d87a68bb81d5107df562ebacc231ce5345e24ee",
+      "pivot_minor_sha256": "584ee80ed8ff27c567a66da73dc62cf8aa87e8bd881025d5dffa140499fed380",
+      "combined_crt_modulus": 20375600647,
+      "combined_crt_addresses": [
+        686083783,
+        2804885268,
+        9420636885,
+        14445932813
+      ]
+    },
+    "1853": {
+      "status": "signed physical lower bound at reduced cutoff verified",
+      "illustrative_reduced_exponent": "49/100",
+      "illustrative_deduction_strict_lower": "2.8e-6",
+      "original_cutoff_mixed_endpoint": "open",
+      "global_zero_rate_update": false
+    }
+  }
+}
