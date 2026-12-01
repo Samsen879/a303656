@@ -1,0 +1,5 @@
+r8 4 {'near single': 512, (3, 3, 'input'): 64, (3, 3, 3): 16, (3, 3, 7): 16, (3, 3, 'far audit'): 16, (5, 5, 'input'): 64, (5, 5, 7): 16, (5, 5, 'far audit'): 16, (5, 5, 3): 16, (3, 5, 'input'): 64, (3, 5, 3): 16, (3, 5, 7): 16, (3, 5, 'far audit'): 16, 'far single': 256, 'cubic': 64}
+r8 0 {'near single': 512, (3, 3, 'input'): 64, (3, 3, 7): 32, (3, 3, 'far audit'): 32, (3, 3, 3): 32, (5, 5, 'input'): 64, (5, 5, 7): 32, (5, 5, 'far audit'): 32, (5, 5, 3): 32, (3, 5, 'input'): 64, (3, 5, 7): 32, (3, 5, 'far audit'): 32, (3, 5, 3): 32, 'far single': 256, 'cubic': 64}
+r9 {'even norm': 15, 'near single': 2, 'cubic': 1}
+r10 {'near single': 16, 'odd norm': 7, 'cubic': 3, 'far single': 8}
+native controls passed

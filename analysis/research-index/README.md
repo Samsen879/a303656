@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Verify decic rational trace exclusion, batch ancestor compression, and joint local Gaussian compatibility
+
 Independently verify octic–nonic rational exclusion and finite extinction ancestry
 
 Verify complete local collision payment and seven-degree rational Kummer exclusion

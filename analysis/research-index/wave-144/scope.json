@@ -1,0 +1,21 @@
+{
+  "wave":144,
+  "priority":[367,356,693,"765–774"],
+  "results":{
+    "1690":{"head":"fd0887dec2c32414dd7c9dcfd9f5e44b4fd2fd30","status":"decic exclusion independently verified with corrected unified parity formula","unbranched_type_counts":[16,8,3,7],"translated_mod4_rejected":496,"remaining_rational_trace_degrees_if_exists":[11,16],"full_dyadic_image":"pinned #1655 replay passed"},
+    "1691":{"head":"01d29ebb02c095a59d8d868257895d7cca05dd7d","status":"batch lifting implication and ten-row exclusion verified","maximum_active_simultaneous_rows_without_extinction":10,"minimum_for_first_extinction":11,"terminal_capacity":"217/225","tight_fiber":[43,41],"unrestricted_finite_extinction":"open","true_integer_zero_rate":"open"},
+    "1692":{"head":"c2820c8fe339b29309583dedf2a5bf3ee3d5f98b","status":"actual rank-two norm control and separate seven-row CRT verified","actual_U_low32":514742161,"local_CRT_bits":209,"minimal_representative_divisibility":false,"sixth_actual_Fano_row":"open"}
+  },
+  "dependency_edges":[
+    {"from":1690,"to":1686,"kind":"mathematical_and_frozen_input","scope":"identical J, corrected octic sign and far roots"},
+    {"from":1690,"to":1687,"kind":"mathematical","scope":"shared nonunit mod-4 table and cubic disks"},
+    {"from":1690,"to":1655,"kind":"comparison_and_replay","scope":"unrestricted dyadic image"},
+    {"from":1691,"to":1688,"kind":"mathematical","scope":"order ancestry and original capacities"},
+    {"from":1691,"to":1684,"kind":"mathematical","scope":"finite absorption equivalence for each fixed zero array"},
+    {"from":1692,"to":1661,"kind":"comparison","scope":"last original-exponent true five-row record independently checked in Wave 137"}
+  ],
+  "git_ancestry_audited":false,
+  "retained_asymptotic":1529,
+  "retained_effective":{"pr":1629,"threshold":"2^(2^328)","caps_ppm_even_odd_overall":["225.002196400802","226.887315867680","224.202377299180"]},
+  "literal_rank7_C":"UNKNOWN"
+}
