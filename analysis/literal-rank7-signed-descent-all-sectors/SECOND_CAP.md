@@ -1,0 +1,5 @@
+# The second candidate row and the improved literal cap
+
+Same exact radicand T=39929 C and q cutoff as LARGER_CAP.md. Row (715,19836) has sign negative and primitive norm −rQ. The exact quotient Q has the stated 312-bit prime P with valuation 1, while P>r; therefore the required smaller |r'|<r cannot have the same square class. The prime is not a divisor assertion about C. It carries an eleven-step ECPP certificate checked by exact Python EC operations; for each factor of a modulus the nonzero point after cofactor multiplication has order the recursively certified prime, which exceeds the Hasse bound at the smallest possible prime factor of a composite modulus.
+
+With this row and (676,20173) excluded for all e, the same original multiplier obstruction is certified for every 1≤|e|≤695397421250440249059968521511. The next row (727,13476) enters at this bound plus one and is not decided here. Run `python3 -I verify_second_row.py` for the short exact row/prime evidence or `python3 -I verify_second_cap.py` for the full earlier 729-orientation plus successor-boundary replay. C remains UNKNOWN.
