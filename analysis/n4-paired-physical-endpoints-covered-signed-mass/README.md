@@ -56,9 +56,9 @@ For completeness, the smooth phase separates jointly in the three variables. On 
 Bettin–Chandee with modulus index \(Wu\), numerator index \(v\), and fixed multiplier \(t-s\) now gives, up to \(X^{O(\eta)+o(1)}\), the two block bounds
 \[
 (UV)^{17/20}V^{1/4}L^{-3/20},
-\qquad (UV)^{1/2}V^{1/2}.
+\qquad U^{7/8}V.
 \]
-Here the first uses \(A^{-3/20}\min(1,A/L)\), maximized at \(A=L\). Their exponents are \((14\alpha+19\beta+3)/20\) and \(\alpha/2+\beta\). For Pascadi’s Corollary 4.10, put the frequency sequence on multiples of the fixed integer \(t-s\), keep the numerator multiplier at one, and pad the two divisor indices to \(O_W(V)\). The four factors in the corollary, with the paired endpoint coefficient norm, give
+Here the first uses \(A^{-3/20}\min(1,A/L)\), maximized at \(A=L\). Their exponents are \((14\alpha+19\beta+3)/20\) and \(7\alpha/8+\beta\). In the sorted triangle \(\beta>1/2\), and \(14\alpha+19\beta<17\) implies \(7\alpha/8+\beta<(17-3\beta)/16<31/32\). The same published region therefore survives the corrected second term. For Pascadi’s Corollary 4.10, put the frequency sequence on multiples of the fixed integer \(t-s\), keep the numerator multiplier at one, and pad the two divisor indices to \(O_W(V)\). The four factors in the corollary, with the paired endpoint coefficient norm, give
 \[
 (UV)^{1/2}V
 \left(V^{-1/12}L^{-1/3}
