@@ -1,0 +1,8 @@
+phase targets {-1: 335, 1: 337} R factors [96455561]
+resultant 288648974260519822359521 eligible 309 of 336, by class 68 58 56 59 68
+literal phase + frozen [1, -1, 1, 1, -1, 1]
+step blocks 165, mutually coprime; 79 negative; old residual 5 fails for j=15
+actual active address multiplicities [(1, 52), (2, 947), (4, 69)]
+literal period 815501 135917 ((33159, (330066, 776315)), (93812, (330066, 39186)))
+literal period 849533 212383 ((30793, (788403, 384270)), (155178, (788403, 465263)))
+rank 1069, old conflict 815501, 520-entry mask 3603456b9b9d656e8c083850a896a18218414aeb038ce47734176418e0b3ca7c

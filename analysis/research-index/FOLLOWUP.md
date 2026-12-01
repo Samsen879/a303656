@@ -1,5 +1,7 @@
 # 发布时增补
 
+Verified H91 dyadic depth detection and kernel collision bound, step-divisor coprime blocks and split prime >850000, and genuine unweighted main-scale false/false population. No tenth positive, weighted decrement or global zero-rate change.
+
 Verified disjoint 7680 H91 kernel classes and 39 selected independent phase vectors, native small-mark lower-order barrier, and rank7 odd real-norm equivalence. No tenth positive, literal factor, or global zero-rate change.
 
 Verified order-eleven H91 split prime >811493, exact short-interval phase-preserving lag and zero-lag centered displacement decomposition. Confirmed reduced/original/quotient cutoff dependency distinctions. No tenth positive, total centered sign or global rate change.

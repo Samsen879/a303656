@@ -7771,6 +7771,39 @@
           ]
         }
       }
+    },
+    {
+      "wave": 187,
+      "manifest": "wave-187/manifest.json",
+      "source_map": "wave-187/source-map.json",
+      "verified": [
+        1885,
+        1880,
+        1881
+      ],
+      "release_side_followups": {
+        "1880": {
+          "fixed_orbit_input": [
+            1854
+          ],
+          "old_matrix_family": [
+            1873
+          ]
+        },
+        "1881": {
+          "native_input": [
+            1819
+          ],
+          "scope_comparison": [
+            1876
+          ]
+        },
+        "1885": {
+          "odd_phase_signatures": [
+            1877
+          ]
+        }
+      }
     }
   ]
 }

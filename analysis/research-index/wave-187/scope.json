@@ -1,0 +1,177 @@
+{
+  "audited_heads": [
+    {
+      "number": 1885,
+      "head_sha": "c9582011c51795b6a010044e40f196e0923026f8",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1880,
+      "head_sha": "b3166b416bf6480f3f7ea50edf288da1ed90409e",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1881,
+      "head_sha": "3ba8ccd7f2733bc289f126de19d4cffabed4bdbe",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0"
+    },
+    {
+      "pr": 1854,
+      "head": "5e06891cca6e45c509b5d289a1da9252cdc63b32"
+    },
+    {
+      "pr": 1873,
+      "head": "bc37d121fa6aafd0d573f06f63b2822bc6bd8927"
+    },
+    {
+      "pr": 1876,
+      "head": "403ec0329062ff29b050107c5c63b8a8ef0fe14f"
+    },
+    {
+      "pr": 1877,
+      "head": "532fc46e442c046bf221250e744c6443d14b1d94"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "git_comparisons": [
+    {
+      "pr": 1885,
+      "dep": 1877,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1880,
+      "dep": 1873,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1880,
+      "dep": 1854,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 3
+    },
+    {
+      "pr": 1881,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1881,
+      "dep": 1876,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "edges": {
+    "1885": {
+      "odd_phase_signatures": [
+        1877
+      ]
+    },
+    "1880": {
+      "fixed_orbit_input": [
+        1854
+      ],
+      "old_matrix_family": [
+        1873
+      ]
+    },
+    "1881": {
+      "native_input": [
+        1819
+      ],
+      "scope_comparison": [
+        1876
+      ]
+    }
+  },
+  "results": {
+    "1885": {
+      "status": "proof and independent dyadic/CRT reconstruction",
+      "unconditional": true,
+      "pair_collision_limsup_upper": "440115/8992539241",
+      "fixed_kernel_upper_density": "8/94829",
+      "finite_window_length": "94829*2^L",
+      "minimum_distinct_kernels": "7680*L",
+      "zero_control_h": 25601
+    },
+    "1880": {
+      "status": "proof and complete independent block/orbit/matrix reconstruction",
+      "conditional_on_W_two_squares": true,
+      "support_threshold_strict": 850000,
+      "new_pairwise_coprime_blocks": 165,
+      "new_negative_targets": 79,
+      "active_primes": 1068,
+      "physical_addresses": 2222,
+      "last_prime": 849533,
+      "old_conflict_prime": 815501,
+      "old_conflict_rows": 526,
+      "repair_columns_on_dependency": 84,
+      "rank": 1069,
+      "mask_columns": 520,
+      "new_columns_in_mask": 85,
+      "mask_sha256": "3603456b9b9d656e8c083850a896a18218414aeb038ce47734176418e0b3ca7c",
+      "new_protected_positive": false
+    },
+    "1881": {
+      "status": "raw count and strip implications audited, independent finite weight controls",
+      "raw_scale": "T/log X",
+      "BV_modulus_exponent": "0.2535",
+      "minimum_prime_scale_sqrt_exponent": "0.254",
+      "semilinear_s": "481/480",
+      "weighted_main_order_deduction": "open",
+      "global_update": false
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ]
+}
