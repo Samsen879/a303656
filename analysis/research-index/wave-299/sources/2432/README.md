@@ -1,0 +1,11 @@
+# Exclude a finite D=13 interval over every native order and both signs
+
+Run the exact standard-library replay. Frozen base 21ca85cc4eb2058ea165ceedabeb60425532a54d. This is a finite, but full-order, literal interval exclusion. It gives no exclusion outside the interval.
+
+Let K=22610, Q=169AS, X=169ad, Y=st, and σ=v3(ad). Then XY=Q and the signed determinant is X−Y. For the chosen positive limb Z the corresponding signed difference is Z−Q/Z, a strictly increasing function with derivative at least one. Thus a signed interval [s,t] restricts Z to a bracket of width at most t−s; the two endpoints and their outside neighbors certify the exact integer bracket by the inequalities Q≤Z(Z−s), Z(Z−t)≤Q.
+
+Both A and S have ternary valuation K. By the ternary head, reducing 26U=169(a²+d²)+s²+t² modulo 3 shows that exactly one of the four axes is a 3-unit: the number of unit squares is one modulo 3, and it cannot be four because A and S are divisible by 3. This excludes σ=0,K,2K (at K either zero or two of the four axes are units). Therefore σ<K forces 3^(K+1)|Y, and σ>K forces 3^(K+1)|X. The original parity ensures a,s even and d,t odd. In particular either selected limb has an additional factor 2. Also S is a unit mod 13 and the original orientation 3s+2t≡0 mod 13 makes s and t units there. The native A has valuation exactly one at 13, verified directly, so X=169ad has exact valuation three there whereas Y is a unit. This gives the exact two strides and the rejection of an additional factor 13 or 3^(K−1) after taking out a stride.
+
+Put rmax=floor(sqrt(169(V²−B²))). The replay takes the magnitudes from floor(5rmax/8)+1 through the next 32·3^(K+1) consecutive values, excluding no native order or sign. For the four ordered branches (negative low σ, negative high σ, positive low σ, positive high σ) there are exactly (11,0,4,0) candidates after the necessary stride tests. Each of the 15 candidates fails the exact divisibility test against Q. This proves absence of a valid factorization already at a necessary gate, before any optional numerical or sieve shortcut.
+
+Dependencies: #1912, #2339, #2412, #2427. This is the Python arithmetic certificate and not a claim that this complete finite search was formalized in Lean.

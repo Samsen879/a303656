@@ -1,0 +1,21 @@
+{
+  "wave": 299,
+  "maintainer_index": 787,
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "dependency_edges": {
+    "2427": [1912, 2339, 2412],
+    "2428": [1912, 2339, 2419],
+    "2429": [2418, 2425],
+    "2430": [2276, 2409, 2415, 2426],
+    "2431": [2353, 2409],
+    "2432": [1912, 2339, 2412, 2427]
+  },
+  "2431_explicit_all_high_sufficient_beta": "0 < beta <= 17/4350, relative to H/(log X)^20",
+  "historical_priority_prs": [367, 356, 693, "765–774"],
+  "general_D13_exclusion": "UNKNOWN",
+  "D13_third_seven_row": "UNKNOWN",
+  "critical_every_start_Boolean": "UNKNOWN",
+  "terminal_finite_fibre_averaged_transfer": "UNKNOWN",
+  "whole_window_update": false,
+  "remote_writes": false
+}

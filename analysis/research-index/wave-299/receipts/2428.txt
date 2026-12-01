@@ -1,0 +1,8 @@
+D13 seven rows: v3(a)=0, v3(d)=19486; all 49 exact cells, 42 inert tests and both norms PASS
+D13 seven rows: v3(a)=22610, v3(d)=21179; all 49 exact cells, 42 inert tests and both norms PASS
+{"status": "PROVED_ORIGINAL_D13_SEVEN", "minus_phase": 0, "plus_phase": 19486, "all_49_exact_valuations": [[1, 0, 1, 0, 1, 0, 1], [0, 1, 1, 0, 0, 1, 1], [1, 1, 0, 0, 1, 1, 0], [0, 0, 0, 1, 1, 1, 1], [1, 0, 1, 1, 0, 1, 0], [0, 1, 1, 1, 1, 0, 0], [1, 1, 0, 1, 0, 0, 1]], "all_42_inert": true, "z": [3, -2], "both_original_norms": true, "heads": [27, 2], "ordinary_height": true, "U_mod_2_32": 1694572635, "floor_1e18_n_over_H": 1975165424043182580, "U_hex_sha256": "484b230801f38866727421baad031c45c6cd2df93d028325244f9c6b20de3adf"}
+{"status": "PROVED_ORIGINAL_D13_SEVEN", "minus_phase": 22610, "plus_phase": 21179, "all_49_exact_valuations": [[1, 0, 1, 0, 1, 0, 1], [0, 1, 1, 0, 0, 1, 1], [1, 1, 0, 0, 1, 1, 0], [0, 0, 0, 1, 1, 1, 1], [1, 0, 1, 1, 0, 1, 0], [0, 1, 1, 1, 1, 0, 0], [1, 1, 0, 1, 0, 0, 1]], "all_42_inert": true, "z": [3, -2], "both_original_norms": true, "heads": [27, 2], "ordinary_height": true, "U_mod_2_32": 337744603, "floor_1e18_n_over_H": 1962447964874440035, "U_hex_sha256": "5c52d5d29f916e42b0380f4663e05027505869de21eb0dc2dd2f8259081ede3f"}
+119731931 (0, 22609) ()
+3435853003 (1, 22610) ()
+2618173531 (0, 22609) (29, 53)
+3750764059 (1, 22610) (73, 29, 53)

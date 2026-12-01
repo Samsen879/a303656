@@ -1,0 +1,324 @@
+ for q in range(101,312)
+             if all(q%d for d in range(2,isqrt(q)+1)))
+
+
+@dataclass(frozen=True)
+class Slice:
+    exponent: int
+    lo: int
+    hi: int
+    excluded: int
+    m: int
+    b: int
+
+    def size(self):
+        p=self.excluded
+        bad=self.b+self.m*(-self.b*pow(self.m,-1,p)%p)
+        return count(self.lo,self.hi,self.b,self.m)-count(self.lo,self.hi,bad,self.m*p)
+
+    def restrict(self,q,b):
+        return replace(self,m=self.m*q,b=self.b+self.m*((b-self.b)*pow(self.m,-1,q)%q))
+
+    def bisect(self):
+        p=(self.lo+self.hi)//2
+        return replace(self,hi=p),replace(self,lo=p+1)
+
+    def values(self):
+        for k in range(self.lo+(self.b-self.lo)%self.m,self.hi+1,self.m):
+            if k%self.excluded:
+                yield k
+
+
+@dataclass(frozen=True)
+class Budget:
+    nodes: int = 10000
+    ranks: int = 250000
+    leaves: int = 10000
+    roots: int = 1000
+    tile: int = 32
+    depth: int = 128
+
+
+class Stats:
+    def __init__(self,budget):
+        need(all(type(v) is int for v in vars(budget).values()) and
+             min(vars(budget).values())>=0 and budget.tile>0 and budget.depth<=256,"invalid budget")
+        self.policy=budget
+        self.nodes=self.ranks=self.leaves=self.roots=self.modular=self.height_roots=0
+        self.bisections=self.sieves=0
+
+    def add(self,name,n=1):
+        value=getattr(self,name)+n
+        if hasattr(self.policy,name):
+            need(value<=getattr(self.policy,name),f"{name} budget exhausted")
+        setattr(self,name,value)
+
+    def size(self,s):
+        self.add("ranks")
+        return s.size()
+
+
+class Query:
+    def __init__(self,gate,material,orders,panel=range(1,8)):
+        self.gate=gate
+        self.orders=tuple(orders)
+        self.panel=tuple(sorted(set(panel)))
+        need(all(type(i) is int and 1<=i<=7 for i in self.panel),"invalid panel")
+        self.tables={}
+        self.space=tuple(Slice(r.exponent,r.lo,r.hi,r.excluded,52,b)
+                         for r in gate.plan(material,self.orders) for b in RES)
+
+    def table(self,exponent,p):
+        key=exponent,p
+        if key not in self.tables:
+            self.tables[key]=self.make_table(exponent,p)
+        return self.tables[key]
+
+    def make_table(self,exponent,p):
+        need(p in PRIMES or p in TAIL,"unsupported wheel prime")
+        squares={s*s%p for s in range(p)}
+        constant=676*self.gate.H%p
+        base=self.gate.baseline%p
+        step=pow(3,exponent,p)
+        use_mark=p in MARKS and MARKS.index(p)+1 in self.panel
+        use_inert=p in INERT
+        heads=None
+        if use_mark or use_inert:
+            s=[pow(3,e,p) for e in E]
+            if use_mark:
+                i=MARKS.index(p)+1
+                heads={u for u in squares if
+                    all((u==v)==bool((i&j).bit_count()%2) for j,v in enumerate(s,1))}
+            else:
+                heads=squares-set(s)
+        out=[]
+        for k in range(p):
+            r2=(step*k)**2%p
+            if (r2+constant)%p in squares and (heads is None or
+               any((676*u-4*(base+r2))%p in squares for u in heads)):
+                out.append(k)
+        return tuple(out)
+
+    def split(self,s,p,stats):
+        children=[]
+        for b in self.table(s.exponent,p):
+            child=s.restrict(p,b)
+            n=stats.size(child)
+            if n:
+                children.append((child,n))
+        return children
+
+    def seeds(self,stats):
+        for s in self.space:
+            n=stats.size(s)
+            if n:
+                yield s,n
+
+    def issue(self,budget,*,primes=PRIMES):
+        """Deterministic choice by projected cost with rank budget."""
+        primes=tuple(primes)
+        need(all(type(p) is int and p in PRIMES for p in primes) and
+             len(set(primes))==len(primes),"invalid issue prime subset")
+        stats=Stats(budget)
+        frontier=[]
+
+        def walk(s,n,menu,depth):
+            need(depth<=budget.depth,"depth budget exhausted")
+            stats.add("nodes")
+            if n<=budget.tile:
+                stats.add("leaves",n)
+                return ["leaf"]
+            best=None
+            for p in menu:
+                kids=self.split(s,p,stats)
+                mass=sum(w for _,w in kids)
+                if mass<n:
+                    key=(mass+len(kids),mass,p)
+                    if best is None or key<best[0]:
+                        best=(key,p,kids)
+            if best is not None:
+                _,p,kids=best
+                stats.add("sieves")
+                more=tuple(q for q in menu if q!=p)
+                return ["sieve",p,[walk(t,w,more,depth+1) for t,w in kids]]
+            stats.add("bisections")
+            kids=[(t,stats.size(t)) for t in s.bisect()]
+            return ["bisect",[walk(t,w,menu,depth+1) for t,w in kids if w]]
+
+        for s,n in self.seeds(stats):
+            frontier.append(walk(s,n,tuple(primes),0))
+        return frontier,stats
+
+    def validate(self,certificate,budget):
+        """Check coverage before any expensive leaf evaluation."""
+        stats=Stats(budget)
+        leaves=[]
+
+        def walk(s,n,menu,node,depth):
+            need(depth<=budget.depth,"depth budget exhausted")
+            stats.add("nodes")
+            need(type(node) is list and node,"malformed certificate node")
+            if node==["leaf"]:
+                need(n<=budget.tile,"leaf exceeds tile")
+                stats.add("leaves",n)
+                leaves.append((s,n))
+                return
+            if node[0]=="sieve" and len(node)==3:
+                _,p,sub=node
+                need(type(p) is int and p in menu,"unavailable prime")
+                kids=self.split(s,p,stats)
+                need(sum(w for _,w in kids)<n,"sieve does not reduce exact mass")
+                more=tuple(q for q in menu if q!=p)
+                stats.add("sieves")
+            elif node[0]=="bisect" and len(node)==2:
+                sub=node[1]
+                need(s.lo<s.hi,"cannot bisect a singleton")
+                kids=[(t,stats.size(t)) for t in s.bisect()]
+                need(sum(w for _,w in kids)==n,"bad bisection mass")
+                kids=[(t,w) for t,w in kids if w]
+                more=menu
+                stats.add("bisections")
+            else:
+                raise ValueError("unknown certificate node")
+            need(type(sub) is list and len(sub)==len(kids),"missing or excess child")
+            for (t,w),entry in zip(kids,sub):
+                walk(t,w,more,entry,depth+1)
+
+        seeds=list(self.seeds(stats))
+        need(type(certificate) is list and len(certificate)==len(seeds),"wrong root count")
+        for (s,n),node in zip(seeds,certificate):
+            walk(s,n,PRIMES,node,0)
+        return sum(n for _,n in seeds),leaves,stats
+
+    def replay(self,certificate,budget):
+        initial,leaves,stats=self.validate(certificate,budget)
+        pending=[]
+        projected_tables={}
+        for s,n in leaves:
+            row=[]
+            if s.exponent not in projected_tables:
+                projected_tables[s.exponent]=tuple(
+                    (p,frozenset(self.table(s.exponent,p))) for p in TAIL)
+            tail=projected_tables[s.exponent]
+            seen=0
+            for k in s.values():
+                seen+=1
+                for p,allowed in tail:
+                    stats.add("modular")
+                    if k%p not in allowed:
+                        break
+                else:
+                    stats.add("roots")
+                    row.append(k)
+            need(seen==n,"incorrect leaf length")
+            if row:
+                stride=3**s.exponent
+                pending.extend(stride*k for k in row)
+        counts=Counter()
+        hits=[]
+        for r in pending:
+            reason,hit=self.gate.check_magnitude(r,self.orders,self.panel,True)
+            counts[reason]+=1
+            if reason not in ("nonsquare discriminant","no native product","wrong order alias"):
+                stats.add("height_roots")
+            if hit is not None:
+                hits.append(hit)
+        return initial,stats,dict(counts),tuple(hits)
+
+from functools import cache
+from hashlib import sha256
+from math import gcd,isqrt,prod
+
+
+G=Gate()
+
+@cache
+def phi(n):
+    ds={d for j in range(1,isqrt(n)+1) if n%j==0 for d in (j,n//j)}
+    return divide(3**n-1,prod(phi(d) for d in sorted(ds-{n})))
+
+def right():
+    return divide(3**13*23676985187207678801*prod(phi(j) for j in
+        (272,304,816,2448,2736,8208,139536)),1155979998277555969873265235621575441*5641553)
+
+def positive():
+    J=(3,9,12,19,24,27,57,76,102,136,152,153,171,204,228,459,646,684,
+       1224,2907,3672,3876,4104,7752,8721,11628,23256,69768,4,8,18,68,323)
+    return 8*divide(prod(phi(j) for j in J)*gcd(phi(918),3**153+1+3**77),
+                    4*37*956353*647)
+
+def negative():
+    J=(3,4,6,8,9,12,17,18,34,36,38,54,57,68,72,76,102,114,136,152,153,
+       204,306,342,456,513,612,969,1026,1292,1368,1836,1938,2052,2584,5814,17442,34884)
+    a=2*G.C*divide(prod(phi(j) for j in J)*gcd(phi(918),3**153+1+3**77),
+                   4*19927*956353*3886548956077*1162320517*58207944947919348661687*42433591867081431926031613)
+    return divide(a,56795)*70523
+
+def case(a,tag,positive):
+    d=right()
+    s,t=divide(G.A,a),divide(G.S,d)
+    axes=(a,d,s,t)
+    U=oriented(*axes)
+    rows=tuple(i for i in range(1,8) if marked(U,i))
+    assert (U%2**32,U%64,U%3)==(tag,27,2) and G.B<U<=G.V
+    assert rows==((1,2,3,4,5) if positive else ())
+    if positive:
+        assert sha256(format(U,"x").encode()).hexdigest()==(
+            "477ff1dc7fdb8989868834b78a68fd6ca121be3ffc05b0050dd47bb309d1c316")
+    P,Q=169*a*a+t*t,169*d*d+s*s
+    delta=169*a*d-s*t
+    r=abs(delta)
+    assert G.baseline+r*r==P*Q
+    sigma=order3(a*d)
+    tau=min(sigma,2*G.K-sigma)
+    assert tau==order3(delta)
+    stride=3**tau
+    lo,hi=r-52*stride,r+52*stride
+    material=(G.baseline+lo*lo,G.baseline+hi*hi)
+    args=(material,((sigma,sigma),))
+    assert G.baseline<material[0]<=material[1]<G.cap
+    total,tally,hits=G.check(*args,panel=range(1,6),limit=20)
+    relaxed=G.check(*args,panel=(),limit=20)
+    assert relaxed[2]==((r,axes,U),)
+    assert bool(hits)==positive
+    assert sum(tally.values())+(1 if positive else 0)==total
+    opp=2*G.K-sigma
+    alias=G.check(material,((opp,opp),),panel=(),limit=20)
+    assert alias[0]==total and not alias[2] and alias[1]["wrong order alias"]==1
+    # Enumerate just the prefiltered stride grid by an independently
+    # written index loop, never the full determinant interval.
+    direct=[k*stride for k in range(r//stride-52,r//stride+53)
+            if k%3 and k%4==2 and pow(k,6,13)==12]
+    got=sorted(r for row in G.plan(*args) for r in row.values())
+    assert got==direct and len(got)==total
+    assert G.check(material,((G.K,G.K),),panel=(),limit=20)==(0,{},())
+    if positive:
+        wide=((12,15),(2*G.K-14,2*G.K-12))
+        assert folded_orders(G.K,wide)==((12,15),)
+        k0,k1=-(-lo//3**12),hi//3**12
+        direct_wide=[k*3**12 for k in range(k0,k1+1)
+                     if k%81 and k%4==2 and pow(k,6,13)==12]
+        packed=G.plan(material,wide)
+        assert sum(c.count() for c in packed)==len(direct_wide)
+        assert sorted(r for c in packed for r in c.values())==direct_wide
+        wide_result=G.check(material,wide,panel=(),limit=100)
+        assert wide_result[2]==((r,axes,U),)
+        print("overlapping order intervals: one folded band,",
+              wide_result[0],"magnitudes and one allocation")
+    try:
+        G.check(*args,panel=(),limit=total-1)
+    except ValueError as exc:
+        assert "replay limit" in str(exc)
+    else:
+        raise AssertionError("budget mutation passed")
+    print("tag",tag,"order",sigma,"stride exponent",tau,"projected",total,
+          "verdicts",tally,"accepted",len(hits),"opposite alias",opp)
+
+RADIUS=2**18
+BUDGET=Budget(nodes=1024,ranks=50000,leaves=10000,roots=1,tile=32)
+
+def window(a,d,width):
+    s,t=divide(G.A,a),divide(G.S,d)
+    delta=169*a*d-s*t
+    r=abs(delta)
+    sigma=order

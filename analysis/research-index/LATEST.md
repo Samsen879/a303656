@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 299 independently verifies six releases, #2427–#2432: bounded D=13 interval exclusions and two-core uniqueness, a literal terminal finite-anchor obstruction, and separate Q4 smooth-band and terminal-width estimates. The explicit #2431 high-conductor example is supported for beta at most 17/4350, without changing the complete width estimate. No complete D=13 exclusion, physical cap improvement or critical Boolean theorem.
+
 Wave 298 independently verifies #2423 through #2426: the sharp intermediate pointwise frequency slice, the literal w1 cubic local order certificate, the finite coupled correction on the designated 39,158-prime panel, and the switched short-row and turning-region tools. None is the full critical Boolean bound, a whole-window cap improvement, or a global Kummer decision.
 
 Wave 297 independently verifies the scoped D=13 phase tool (#2419), the H91 six assigned factors (#2420), exact coupled-order divisor chains (#2421), and the pointwise native low-frequency slice (#2422). A third D=13 seven-row point, full H_B, and the critical every-start Boolean estimate remain open.
