@@ -1,5 +1,7 @@
 # 发布时增补
 
+Wave 225: verified actual parity-cutoff transfer through W including two-band relative errors and fixed-cell true norm centering factor 2; pinned #2054 and protected replay. No true signed off-diagonal estimate or endpoint improvement.
+
 Wave 224: independently verified literal H91 two-sided signed test, class-number and positive real norm, Gaussian gcd inverse and tight bound; reproduced exact localized r=71 cost interval and sufficient residual threshold. No actual H91 tenth or true cap improvement.
 
 Wave 223: independently verified parent-cap scalar-energy countercontrols and the H91 complete ninth-power prime families (natural density at least 1/7776 over all primes). No localized-slice gain, actual blocker density or tenth norm witness established.

@@ -1,0 +1,20 @@
+{
+  "id": "theta",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "inputs/theta.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.028591,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/theta.stdout",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "receipts/theta.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
