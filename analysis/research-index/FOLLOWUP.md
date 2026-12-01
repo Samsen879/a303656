@@ -1,6 +1,6 @@
 # 发布时增补
 
-Verified #2177's earlier actual-window start, #2173's conditioned projection and #2176's signed size. See wave-258/ARCHIVE_PROVISION.md for one exact provisioned source.
+Verified #2177's earlier actual-window start, #2173's conditioned projection and #2176's signed size. See wave-258-provision.md for one exact provisioned source.
 
 Verified all four three-prime signed covers, period-120960 persistence controls, and the exact frozen 999-word singleton criterion.
 
