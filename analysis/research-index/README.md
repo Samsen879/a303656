@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Verified disjoint 7680 H91 kernel classes and 39 selected independent phase vectors, native small-mark lower-order barrier, and rank7 odd real-norm equivalence. No tenth positive, literal factor, or global zero-rate change.
+
 Verified order-eleven H91 split prime >811493, exact short-interval phase-preserving lag and zero-lag centered displacement decomposition. Confirmed reduced/original/quotient cutoff dependency distinctions. No tenth positive, total centered sign or global rate change.
 
 Verified order-five H91 split support >806177, native b₂ and b₂−κ exact centered upper bound π/2−1, and the negative partial shared-prime mixed contribution. No tenth positive, post-projection full sign, or global zero-rate change.

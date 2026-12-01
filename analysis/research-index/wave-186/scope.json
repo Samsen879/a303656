@@ -1,0 +1,212 @@
+{
+  "audited_heads": [
+    {
+      "number": 1877,
+      "head_sha": "532fc46e442c046bf221250e744c6443d14b1d94",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1876,
+      "head_sha": "403ec0329062ff29b050107c5c63b8a8ef0fe14f",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1878,
+      "head_sha": "46debe56b7c03557fbdbf0346e31b4a9a3c9d650",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1760,
+      "head": "b45635ee67324913df9a413d5e3c5f41344772e9"
+    },
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0"
+    },
+    {
+      "pr": 1854,
+      "head": "5e06891cca6e45c509b5d289a1da9252cdc63b32"
+    },
+    {
+      "pr": 1856,
+      "head": "b4c60411ffcc8c9efc45d05c11eb9231d540f682"
+    },
+    {
+      "pr": 1859,
+      "head": "7bc52bcf9fdad25b615e630f7bc6bb692a31c615"
+    },
+    {
+      "pr": 1869,
+      "head": "1139fabe31e1e172b92fd4a6ad20c92a6bea19ce"
+    },
+    {
+      "pr": 1873,
+      "head": "bc37d121fa6aafd0d573f06f63b2822bc6bd8927"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "git_comparisons": [
+    {
+      "pr": 1877,
+      "dep": 1873,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1877,
+      "dep": 1854,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 3
+    },
+    {
+      "pr": 1876,
+      "dep": 1856,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1876,
+      "dep": 1869,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1876,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1878,
+      "dep": 1760,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 3
+    },
+    {
+      "pr": 1878,
+      "dep": 1859,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "edges": {
+    "1877": {
+      "fixed_orbit_input": [
+        1854
+      ],
+      "certified_small_support": [
+        1873
+      ]
+    },
+    "1876": {
+      "native_input": [
+        1819
+      ],
+      "signed_mark_predecessor": [
+        1856
+      ],
+      "quotient_strata": [
+        1869
+      ]
+    },
+    "1878": {
+      "fixed_ECPP_and_literal_N": [
+        1760
+      ],
+      "separate_prior_Pell_scope": [
+        1859
+      ]
+    }
+  },
+  "results": {
+    "1877": {
+      "status": "proof and full independent sign/phase/quotient reconstruction",
+      "phase_period": 94829,
+      "block_difference_ranks": [
+        3,
+        9,
+        11,
+        15
+      ],
+      "tag_count": 7680,
+      "unconditional_rank": 39,
+      "small_support_cutoff": 811493,
+      "small_prime_rank": 1025,
+      "extended_rank": 1064,
+      "quotient_rank": 39,
+      "large_split_support_conditional_on_two_squares": true,
+      "new_positive": false
+    },
+    "1876": {
+      "status": "original-cutoff bound and sharp-order proof audited; independent rational controls",
+      "range": "2 <= z <= X^(1/4)",
+      "upper_scale": "C_kappa(h) T log(2z)/(log X)^2",
+      "sharp_polylog_scale": "C_kappa(h) T log(log X)/(log X)^2",
+      "post_extraction_support": "available marks on quotient forms",
+      "leading_decrement": "open",
+      "global_update": false,
+      "distinct_numerical_labels": true
+    },
+    "1878": {
+      "status": "norm equivalence audited, strict control and ECPP replayed",
+      "odd_exponent_bound": "3*h_N",
+      "strict_control": [
+        233,
+        229,
+        3,
+        5259,
+        256,
+        13,
+        8
+      ],
+      "literal_C_T": "UNKNOWN"
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ],
+  "step_period_pr": "pending exact draft ID"
+}

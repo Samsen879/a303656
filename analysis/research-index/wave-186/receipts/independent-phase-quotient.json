@@ -1,0 +1,20 @@
+{
+  "id": "independent-phase-quotient",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-phase-quotient.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 66.300907,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-phase-quotient.stdout",
+    "sha256": "6bea39e9887c68cf15a57d4294d57438772865198441768c0b196a6be9060567"
+  },
+  "stderr": {
+    "path": "receipts/independent-phase-quotient.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
