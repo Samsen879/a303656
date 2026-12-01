@@ -1,5 +1,7 @@
 # 发布时增补
 
+Independent H91 literal period-first proof for explicit 42-label union, changed-origin prime 181; composite physical signed-strip proof in coprime scope verified. Later distinct extensions #2390, #2393 pending priority audit and not opposed by this scope.
+
 Verified unconditional s=65 earliest whole-window cap 224.202242748242 ppm using actual marked exponent-clock mixed tail and Wave286 split5/17 transfer. Four-prime split5 alone cap 224.202272783652. Actual floor denominator, both endpoints, and no s64 claim.
 
 Conditional s=65 whole-window split-17/mod-64/5 transport: 7,200 checked rows and 518 ticks slack IF complete B_Q ≤ 1886/10^18; not itself an unconditional update. Subsequent conditional clock under separate review.

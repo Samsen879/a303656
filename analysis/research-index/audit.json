@@ -10651,6 +10651,33 @@
           "independent theorem and directed scalar replay"
         ]
       ]
+    },
+    {
+      "wave": 288,
+      "manifest": "wave-288/manifest.json",
+      "source_map": "wave-288/source-map.json",
+      "verified": [
+        2382,
+        2386,
+        2387
+      ],
+      "release_side_followups": [
+        [
+          "2382",
+          "2387",
+          "union by exact divisor lattice"
+        ],
+        [
+          "2385",
+          "2386",
+          "physical signed controls and exact composite completion"
+        ],
+        [
+          "2387",
+          "288",
+          "independent period-first review"
+        ]
+      ]
     }
   ]
 }

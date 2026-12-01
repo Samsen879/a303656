@@ -1,0 +1,36 @@
+{
+  "wave": 288,
+  "index": {"pr": 787, "head": "b427b90f586e2eb379cafd4c5bd467c7e478d9b0"},
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "priority_prs": [367, 356, 693, "765–774"],
+  "highest_verified_window": {
+    "pr": 2384,
+    "head": "75c52451f57643be7a2be85b3c7004308b422262",
+    "s": 65,
+    "strict_ppm": "224.202242748242",
+    "evidence_wave": 287
+  },
+  "h91": {
+    "2382": "a0950191f490826873692ffd38824f9c43c4e0c2",
+    "2387": "af85a2e6de4ab32f53772cf77e61afe6e08eaa8d",
+    "2349_scalar_contraction": "e0e5c24c3a2103f5664ce9d66754c6b117b4c60b",
+    "2366_inherited_sectors": "161102b5a0abe5f7458f3c8288e2af8fbeaa415e",
+    "2371_inherited_sectors": "a5da3b912f0f201a5c3ebf65c950a0e01128ef64",
+    "2375_inherited_sectors": "52ee7adabede9a1488f9ed772f1b1c5ec28b802c",
+    "order_union": 42,
+    "whole_B": false,
+    "tenth_integer": false
+  },
+  "composite_strip": {
+    "2386": "3d90f966ce540a27a340a6e47cee860e775492bc",
+    "2385_row_controls": "32d6d45344b97a1bade17ebb7c2220b4db25db6e",
+    "2353_signed_endpoint": "a1b996637cd56b0de19fe82d7cece9bebefa1d55",
+    "2379_signed_transfer": "ce53071cd73bdd72904af37f6cd044d70a93b1d9",
+    "row_condition": "gcd(s,108f)=1",
+    "phase_classes_mod216": [73, 181],
+    "semiprime_margin": "3/5800",
+    "composite_margin": "1/500",
+    "whole_critical_Boolean_bound": false
+  },
+  "github_writes": false
+}
