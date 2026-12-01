@@ -1,0 +1,5 @@
+# Certify signed D13 residue-branch pruning in Lean
+
+Lean verifies a factor-free original signed phase and inert residue probe, with explicit unit guards and exact nonunit gap alternative. On the literal stock control, the 7 and 11 gates reduce 780 phase/product residue branches to 156. These are local branches, not known realizable divisors. Fresh kernel replay rejected swapped phases, removing the unit guard, and restoring the forbidden native branch; all actual Python controls agree.
+
+Replay on official [Lean 4.28.0](https://github.com/leanprover/lean4/releases/tag/v4.28.0) (commit `7e01a1bf5c70fc6167d49c345d3bf80596e9a79b`): `bash replay.sh "$(command -v lean)"`. A separate fresh kernel replay passed under the official Linux toolchain, SHA-256 `ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd`. Original portable source archive SHA-256 `9a178dd0868037035895e8ec2d1fe64a945d1f66982eb4bf3e93f0391873626b`. Frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. The attached replay log records successful proof checks and expected rejection of deliberately false propositions.
