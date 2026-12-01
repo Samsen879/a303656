@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Wave 248: independently reverified the corrected #2122 prime endpoint discrepancy cutoff; verified #2125 balanced inert semiprime signed saving, #2126 scoped double-orbit lift sixth-moment bound, and #2124 full-support veto of the literal exceptional 39929 slope despite local three-root success.
+
 Wave 247: independently verified actual hinge localization (#2121) and both-orientation native address join (#2120). For #2122 the audit identified a missing relative endpoint factor and class factor; the corrected cutoff and read-back draft head 3d2170f09f7d3504a9619a0e4302c2c60ffda882 retain the claimed exponents.
 
 Wave 246: independently verified corrected literal conjugate branch pairing and dyadic norm (#2118), unweighted signed inverse rectangles and adaptive obstruction (#2116), and exact native graph disconnection modulo reciprocity (#2117). Global C/T and true pair constant remain open.
