@@ -1,0 +1,9 @@
+1 0 0
+4 8 16
+0 8 16
+native near-root controls passed
+8 unbranched patterns, 6 translated inputs, native controls passed
+16 mod-4 rows; hit branch, torsion translate and cubic disks checked
+4 {'near': 512, (3, 3): 64, (5, 5): 64, (3, 5): 64, 'far': 256, 'disk': 64} {(3, 3, 3, 3): 16, (3, 3, 7, 7): 16, (5, 5, 7, 7): 16, (5, 5, 3, 3): 16, (3, 5, 3, 3): 16, (3, 5, 7, 7): 16}
+0 {'near': 512, (3, 3): 64, (5, 5): 64, (3, 5): 64, 'far': 256, 'disk': 64} {(3, 3, 7, 7): 32, (3, 3, 3, 3): 32, (5, 5, 7, 7): 32, (5, 5, 3, 3): 32, (3, 5, 7, 7): 32, (3, 5, 3, 3): 32}
+corrected octic paired-norm sieve passed

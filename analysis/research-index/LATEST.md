@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Independently verify octic–nonic rational exclusion and finite extinction ancestry
+
 Verify complete local collision payment and seven-degree rational Kummer exclusion
 
 Independently correct the sextic near norm sign and verify the fresh-order tail
