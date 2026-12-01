@@ -1,0 +1,20 @@
+{
+  "id": "branches-independent",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "branches_independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.711848,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/branches-independent.stdout",
+    "sha256": "4cb4297b7d956079a03b60bc5d762523dce384187e14d6408efa4eff04ffd827"
+  },
+  "stderr": {
+    "path": "receipts/branches-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

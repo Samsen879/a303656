@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Wave 209 independently verifies #2003's four exact five-row targets, #2001's factor-five spacing, and #2004's repeated branches. #1999/#2002 scoped analytic phases and budgets pass; full direction transfer and doubly centered continuation still pending.
+
 Wave 208 independently verifies #1995's 107 four-row targets, #1992/#1998's factor-three and factor-four spacing, and #1994/#1997's 7-adic words. Unconditional global best unchanged.
 
 Wave 207 independently clears #1983's real D=1 three-row targets, #1984/#1987's chart exclusions with coprimality, and #1989's effective H91 anchored denominator lower constraint. Unconditional global records unchanged.

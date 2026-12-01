@@ -1,0 +1,20 @@
+{
+  "id": "phase-independent",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "phase_independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.583993,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/phase-independent.stdout",
+    "sha256": "824a027a9fc743e931631cd0a0b164c4ef59c077b5f0c8df727223e8ce6172af"
+  },
+  "stderr": {
+    "path": "receipts/phase-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

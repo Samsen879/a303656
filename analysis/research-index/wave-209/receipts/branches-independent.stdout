@@ -1,0 +1,3 @@
+repeated g2 [((0, 1), (2, 1), (0, 1)), ((0, 1), (2, -1), (0, 1))]
+new repeated q controls [(-1, (1, 1, 0)), (1, (2, 2, 3))]
+nonsplit X-2 shell, both exact Hensel starts, all three signs positive

@@ -1,0 +1,290 @@
+{
+  "audited_heads": [
+    {
+      "number": 2003,
+      "head_sha": "0f47fd9bc0de8c54fb4b389749f537fc031b28e6",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 2001,
+      "head_sha": "2d65adf5dbb093ca0806c035fa056d9ffe791b3b",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 2004,
+      "head_sha": "9cb8396082a99926a2a78fbdbff5a7f60e3f99d3",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1999,
+      "head_sha": "dcf425d93470bb1cf538e50beaa0295fdede3227",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 2002,
+      "head_sha": "6ac55f6b5c51725c970103f0516c16e4dec1104a",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "base": 1995,
+      "head": 2003,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 5
+    },
+    {
+      "base": 1998,
+      "head": 2001,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1885,
+      "head": 2001,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "base": 1997,
+      "head": 2004,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1944,
+      "head": 2004,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 4
+    },
+    {
+      "base": 1996,
+      "head": 1999,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "base": 1999,
+      "head": 2002,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "dependency_heads": [
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417"
+    },
+    {
+      "pr": 1990,
+      "head": "a6d04a54a591807946c50057c2ab83f4041dc738"
+    },
+    {
+      "pr": 1993,
+      "head": "88318bdacb32f147c059c0a0c8e2f8bc073bc36d"
+    },
+    {
+      "pr": 1995,
+      "head": "d6d2a8f96cd632c4f8d49f95dd8c9ce88e2d24ca"
+    },
+    {
+      "pr": 1996,
+      "head": "628fc598816906769afbd2485cd15b598c7d78fb"
+    },
+    {
+      "pr": 1997,
+      "head": "0d42a4bef1ef219e33c22171bd7e673679bb5bb2"
+    },
+    {
+      "pr": 1998,
+      "head": "a2ef9026c9c97be808368ecbb75107ff45fd5b26"
+    }
+  ],
+  "proof_edges": [
+    [
+      1998,
+      2001,
+      "determinant and bidisk estimate; lower spacing range"
+    ],
+    [
+      1997,
+      2004,
+      "simple and sextic branch data extended to repetitions"
+    ],
+    [
+      1990,
+      1999,
+      "actual progression phase and completion"
+    ],
+    [
+      1993,
+      1999,
+      "large-divisor recombination"
+    ],
+    [
+      1999,
+      2002,
+      "simultaneous lattice and normalization for the principal sector"
+    ]
+  ],
+  "fixed_input_edges": [
+    [
+      1885,
+      2001,
+      "byte-identical protected replay"
+    ],
+    [
+      1944,
+      2004,
+      "native polynomial coefficients"
+    ]
+  ],
+  "comparison_edges": [
+    [
+      1995,
+      2003,
+      "four physical rows in earlier fixed families"
+    ],
+    [
+      1996,
+      1999,
+      "singleton ranges"
+    ]
+  ],
+  "results": {
+    "2003": {
+      "status": "eight_literal_fixtures_independently_reconstructed",
+      "five_row_witness_tags": [
+        2097339163,
+        4139063835,
+        3103411675,
+        3545903195
+      ],
+      "exact_profile": [
+        73,
+        1181,
+        29,
+        53,
+        956353
+      ],
+      "negative_fixture_tags": [
+        974257243,
+        593037339,
+        1156825179,
+        3230776795
+      ],
+      "upstream_six_shelf": {
+        "projected_pairs": 12242,
+        "exact_quintet": 15,
+        "inert_survivors": 4,
+        "independently_rerun": false
+      }
+    },
+    "2001": {
+      "status": "proof_and_independent_affine_checks_pass",
+      "new_range": "3n < ell <= 4n",
+      "same_kernel": "n_prime > 5n",
+      "frozen": "t_prime > 5t+4E/S",
+      "tie_intervals": [
+        [
+          -674059,
+          -674058
+        ],
+        [
+          674058,
+          674059
+        ]
+      ],
+      "protected_9_47_e73": true
+    },
+    "2004": {
+      "status": "proof_and_repeated_branch_controls_pass",
+      "scope": "monic separable integral septic coprime to H with an actual local ordinate",
+      "branches": [
+        "q",
+        "g2",
+        "g20"
+      ],
+      "additional_repeated_q_cubic_ascending": {
+        "negative": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "positive": [
+          2,
+          2,
+          3,
+          1
+        ]
+      },
+      "nonsplit_double_x_minus_2": true,
+      "global_original_word": "open"
+    },
+    "1999": {
+      "status": "local_phase_lattice_budgets_and_coprimality_verified_under_inherited_smooth_pullback",
+      "range": "2 <= f <= X^(.258-eta)",
+      "pending": "uniform smooth physical pullback and direction derivative hypotheses inherited from preceding packet setup"
+    },
+    "2002": {
+      "status": "exact_principal_decomposition_and_conditional_budget_verified",
+      "principal_range": "X^.24 <= f <= X^(.312-eta)",
+      "pending": "uniform smooth pullback transfer and doubly centered area control past .258"
+    }
+  },
+  "pending_prior": {
+    "1966": [
+      "uniform weighted gap tail",
+      "endpoint shoulder estimates"
+    ]
+  }
+}
