@@ -1,0 +1,262 @@
+{
+  "audited_heads": [
+    {
+      "number": 1913,
+      "head_sha": "4b9696f8ff0f57e9d99e342b81babe62c258deb1",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1914,
+      "head_sha": "1cde8308bfb8557b910b3dddb7230249fb233748",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1915,
+      "head_sha": "6c24650f26ebede2173b63d36832fe86d8da0584",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1916,
+      "head_sha": "86c2427fc7ee5c150da725ff9d98ed330cad9803",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1906,
+      "head": "be1866f1271e26f08ce8b3caa7303fdb4489fc41"
+    },
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0"
+    },
+    {
+      "pr": 1903,
+      "head": "00e018667dad77948bc3ddbfe8694db2616ec58a"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1883,
+      "head": "89664c2cb7a1d5bf57ed696e2027f79c365e609a"
+    },
+    {
+      "pr": 1912,
+      "head": "f324e758c198af5167200ffcc394164373fe034c"
+    },
+    {
+      "pr": 1890,
+      "head": "f28a74fabbf85384d7a397c63cef55e0263278cb"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "pr": 1913,
+      "dep": 1906,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1913,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1914,
+      "dep": 1903,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1915,
+      "dep": 1885,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1916,
+      "dep": 1883,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1916,
+      "dep": 1912,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 3
+    },
+    {
+      "pr": 1916,
+      "dep": 1890,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "edges": {
+    "1913": {
+      "geometry": [
+        1819
+      ],
+      "predecessor": [
+        1906
+      ]
+    },
+    "1914": {
+      "certified_donor": [
+        1903
+      ]
+    },
+    "1915": {
+      "frozen_input": [
+        1885
+      ]
+    },
+    "1916": {
+      "slope_model": [
+        1883
+      ],
+      "prior_outgoing_factor_and_bounded_menus": [
+        1890
+      ],
+      "separate_comparison": [
+        1912
+      ]
+    }
+  },
+  "results": {
+    "1913": {
+      "status": "analytic proof checked and independent physical controls",
+      "slices": [
+        71,
+        179
+      ],
+      "modulus": 216,
+      "primes": [
+        7,
+        11,
+        19,
+        31
+      ],
+      "range": "L <= W <= L^(3/2-epsilon)",
+      "quantifier": "fixed vector; either rectangle separately; uniform positive target proportion",
+      "simultaneous_vectors": "on positive target fraction; fixed 0<delta<1/2-epsilon",
+      "cross_counts": [
+        158898,
+        199
+      ]
+    },
+    "1914": {
+      "status": "number-field proof and exact finite enumeration checked",
+      "field_discriminants": [
+        "3P",
+        "27P"
+      ],
+      "coefficient_bound_bits_per_field": 311,
+      "finite_y_bound_bits": 629,
+      "finite_candidates": [
+        451,
+        451
+      ],
+      "hits": 0,
+      "literal_fields_enumerated": false,
+      "C_T": "UNKNOWN"
+    },
+    "1915": {
+      "status": "analytic single-prime density and exhaustive independent digit walk through p^4",
+      "prime": 1439,
+      "actual_index_period_mod_p": 719,
+      "shift": 385826307,
+      "centers": [
+        238977830,
+        1463853418
+      ],
+      "modulus": 1488848399,
+      "common_at_next_precision": 0,
+      "density": [
+        531515772361,
+        535985423640
+      ],
+      "protected_replay": [
+        9,
+        47,
+        73
+      ]
+    },
+    "1916": {
+      "status": "original six bounded branches replayed; independent factor and order computations",
+      "outgoing_prime": 92737,
+      "valuation_in_X": 1,
+      "order": 1656,
+      "scalar": 535957776,
+      "gcd_X": 1981354289785,
+      "gcd_Y": 1,
+      "new_branch_full_prime_square_counts": [
+        3008,
+        3012,
+        3085,
+        3098
+      ],
+      "new_branch_integer_survivors": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sixth_row": "open"
+    }
+  },
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "next_wave": [
+    1920,
+    1926
+  ],
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ]
+}
