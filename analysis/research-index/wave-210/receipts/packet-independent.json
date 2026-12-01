@@ -1,0 +1,20 @@
+{
+  "id": "packet-independent",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "packet_independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.368332,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/packet-independent.stdout",
+    "sha256": "03c1ce035d0b3367a9e8342fbfcc4214e42b357ebe805016740b53ff30ebc468"
+  },
+  "stderr": {
+    "path": "receipts/packet-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

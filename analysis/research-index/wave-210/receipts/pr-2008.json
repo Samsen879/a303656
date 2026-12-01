@@ -1,0 +1,20 @@
+{
+  "id": "pr-2008",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2008/replay.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.069505,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-2008.stdout",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "receipts/pr-2008.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

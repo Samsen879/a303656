@@ -1,0 +1,20 @@
+{
+  "id": "cells-independent",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "cells_independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.058601,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/cells-independent.stdout",
+    "sha256": "b46b46588c23b72029f9962c6c3d8ddfed00e926a9b7be1af5e158e6e350dd7f"
+  },
+  "stderr": {
+    "path": "receipts/cells-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
