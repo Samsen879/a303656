@@ -1,0 +1,20 @@
+{
+  "id": "independent-frobenius",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent_frobenius.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.04055,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-frobenius.stdout",
+    "sha256": "1176bbb1540e8939ae5635922c68a37031ebead274d480869e37df3beb284e3b"
+  },
+  "stderr": {
+    "path": "receipts/independent-frobenius.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

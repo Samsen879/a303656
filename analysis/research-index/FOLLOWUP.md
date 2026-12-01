@@ -1,5 +1,7 @@
 # 发布时增补
 
+Wave 223: independently verified parent-cap scalar-energy countercontrols and the H91 complete ninth-power prime families (natural density at least 1/7776 over all primes). No localized-slice gain, actual blocker density or tenth norm witness established.
+
 Wave 222: independent proof-check of sharp finite-profile scalar energy obstruction at eight-row #1529 and fixed refinement true-label clipping exponent 2−β for β>log 2. Replayed actual branch and three norm coordinates. No terminal residual or ppm gain.
 
 Wave 221: verified no H91 blocker in numerical panel through 65,000; exact 110 projected-order classes for period one apply to all primes; arbitrary nonsplit 11|j exclusion and composite primitive carry b=h=1 exact controls. Tail/profinite remains conditional and no integer tenth.
