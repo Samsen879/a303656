@@ -6548,6 +6548,33 @@
           "kind": "ramified two genus correction"
         }
       ]
+    },
+    {
+      "wave": 160,
+      "manifest": "wave-160/manifest.json",
+      "source_map": "wave-160/source-map.json",
+      "verified": [
+        1756,
+        1757,
+        1760
+      ],
+      "release_side_followups": [
+        {
+          "from": 1756,
+          "to": 1752,
+          "kind": "actual factor from quartic-support block"
+        },
+        {
+          "from": 1757,
+          "to": 1755,
+          "kind": "omitted modulo-11 variance"
+        },
+        {
+          "from": 1760,
+          "to": 1742,
+          "kind": "actual prime companion"
+        }
+      ]
     }
   ]
 }

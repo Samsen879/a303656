@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 160 independently replayed.** #1756 true Xi factor 2956614893 and orientation 10522−53347i; #1760 independently verified all 38 ECPP layers proving the literal 832-bit companion N prime, not C; #1757 exact moving remainder coefficient 33191/40020750. Includes fixed corrected #1753 scope. Seven pins and four complete receipts. No new sixth, tenth, or true zero-rate bound.
+
 **Wave 159 independent audit.** #1754 genuine logarithmic short-window positive-proportion result and #1752 all-factor quartic support verified. The original #1753 reduced genus statement had a genuine (29,4,13) counterexample when the 2-column does not flip parity: the standalone README now restricts its reduced form to C=1 mod 8 and states the full-column alternative. Independently pinned correction commit 5b3442d873271f1254a36671325b5e555535498b. Six pins and five receipts; fast root checks replayed. Literal C remains unresolved.
 
 **Wave 158 independently replayed.** #1750 all-inert high valuation tail bridge, exact actual (25,5)/(41,13) controls and remaining first-order low tail; #1751 direct two-square equivalence with all-height exclusion at protected phase 205 and an auxiliary genuine control; #1742 actual quadratic half-class criterion, no literal certificate. Eight immutable pins and four full receipts replayed.
