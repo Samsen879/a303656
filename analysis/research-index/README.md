@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Wave 298 independently verifies #2423 through #2426: the sharp intermediate pointwise frequency slice, the literal w1 cubic local order certificate, the finite coupled correction on the designated 39,158-prime panel, and the switched short-row and turning-region tools. None is the full critical Boolean bound, a whole-window cap improvement, or a global Kummer decision.
+
 Wave 297 independently verifies the scoped D=13 phase tool (#2419), the H91 six assigned factors (#2420), exact coupled-order divisor chains (#2421), and the pointwise native low-frequency slice (#2422). A third D=13 seven-row point, full H_B, and the critical every-start Boolean estimate remain open.
 
 Wave 296 independently verifies the literal frozen w1 all-index veto (#2411), the all-offset local H91 classification (#2417), the D=13 Lean axis inverse (#2412) and the literal two fixed-minus bounded replay (#2416). Rational Kummer membership, Cassels–Tate pairing, and a third native seven-row point remain open.
