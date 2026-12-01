@@ -1,0 +1,7 @@
+projected exclusions: height 1000000 log10 floor power 198 diagonal 204
+literal off-orbit 8 3 4 rational 415
+literal off-orbit 8 1 3 matched 415
+literal off-orbit 8 1 1 distinct 413
+literal off-orbit 8 2 3 distinct 415
+diagonal Q=3 passes 5,7,11; fails 53
+protected 9/47/e73 checked

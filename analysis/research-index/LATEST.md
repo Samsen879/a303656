@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Verified the whole true-axis single-mark budget is below 0.543 Gram, insufficient for the 226.89 ppm benchmark, and the switch sector at most 8/45. Verified finite angular exclusion sectors and all 32 split-conductor literal nonsquare lifts, not downstairs square status. Four receipts replayed.
+
 Verified 2^-336 additive and 2^-376 relative asymptotic native pair decrements in four fixed cells. Also verified all-frozen-coordinate off-axis restriction and conditional reflection factor gate. No X0, tenth positive, literal factor or global zero-rate change. Four receipts replayed.
 
 Independent proof verifies a strict positive native cross-pair decrement below π/2 in fixed open cells, without an explicit magnitude, covariance sign, or global zero-rate change. Verified the Matveev moving-offset cutoff and Xi bilateral carry constraints. All four receipts replayed.
