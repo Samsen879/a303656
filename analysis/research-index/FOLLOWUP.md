@@ -1,5 +1,7 @@
 # 发布时增补
 
+Independently confirmed #2396 at s63 and 224.203038063908 ppm, earlier/looser; conditional matching of #2394 is distinct. Shared-active and phase-strip extension #2390 certified in original ranges.
+
 Independently verified #2394 at s=64/224.202489201373 ppm, true floor denominator; onset earlier than #2384 but cap looser. Exact matching input boundary only; both inherited transient charges and native retained guard passed.
 
 Independent H91 literal period-first proof for explicit 42-label union, changed-origin prime 181; composite physical signed-strip proof in coprime scope verified. Later distinct extensions #2390, #2393 pending priority audit and not opposed by this scope.

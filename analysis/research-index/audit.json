@@ -10699,6 +10699,34 @@
           "independent new signed bucket and endpoints exact replay"
         ]
       ]
+    },
+    {
+      "wave": 290,
+      "manifest": "wave-290/manifest.json",
+      "source_map": "wave-290/source-map.json",
+      "verified": [
+        2384,
+        2390,
+        2394,
+        2396
+      ],
+      "release_side_followups": [
+        [
+          "2394",
+          "2396",
+          "updated native retained depths and conservative signed transport"
+        ],
+        [
+          "2396",
+          "290",
+          "independent s63 proof and exact replay"
+        ],
+        [
+          "2386",
+          "2390",
+          "actual shared modulus branches"
+        ]
+      ]
     }
   ]
 }
