@@ -9468,6 +9468,38 @@
           "same soft threshold and new complete two-base tail"
         ]
       ]
+    },
+    {
+      "wave": 236,
+      "manifest": "wave-236/manifest.json",
+      "source_map": "wave-236/source-map.json",
+      "verified": [
+        2079,
+        2081,
+        2084
+      ],
+      "release_side_followups": [
+        [
+          2077,
+          2081,
+          "exact soft threshold retained with new full two-base tail"
+        ],
+        [
+          2081,
+          2085,
+          "new LCM and relation product constants with deeper reference valuations"
+        ],
+        [
+          2065,
+          2084,
+          "uniform actual occupancy at polylogarithmic modulus"
+        ],
+        [
+          2075,
+          2079,
+          "literal torsion class and distinct local criterion"
+        ]
+      ]
     }
   ]
 }

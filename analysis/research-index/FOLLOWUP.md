@@ -1,5 +1,11 @@
 # 发布时增补
 
+## Wave 236 | verified two-base complete packed tail and actual occupancy
+
+[Wave 236](wave-236/README.md) independently verifies #2081's two-base subgroup collision estimate, complete mixed cofactors, true finite gates (127 at 224.202342928942 ppm and 129 at 224.202226535619 ppm), #2079's actual local node criterion at 2447, and #2084's positive actual occupancy at polylogarithmic physical moduli. The #2060 asymptotic record stays separate.
+
+Root reproduced [#2085](https://github.com/Samsen879/a303656/pull/2085) with earlier true onset 123 (strict cap 224.202367352581 ppm) and alternate tighter onset 125 (224.202222924039 ppm), and [#2086](https://github.com/Samsen879/a303656/pull/2086) with genuine local rank-7 preimages at 2 and 3. These are being audited by Wave 237. The actual global exception rate, literal C/T and original H91 tenth remain open.
+
 ## Wave 235 | verified Hermite gap at onset 135, paired global scope
 
 [Wave 235](wave-235/README.md) independently verifies #2077's exact threshold factor 23/4 and both finite gates, #2074's canonical balanced H91 allocation without adding a tenth, #2076's exact native two-axis 22/81 shared grid, and #2075's actual Mordell–Weil mod-2 difference criterion without solving C/T. The separate #2073 148 gate remains tighter than these 135/138 rates at its own threshold. The #2060 asymptotic record is unchanged.
