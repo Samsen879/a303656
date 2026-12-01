@@ -7273,6 +7273,52 @@
           1751
         ]
       ]
+    },
+    {
+      "wave": 175,
+      "manifest": "wave-175/manifest.json",
+      "source_map": "wave-175/source-map.json",
+      "verified": [
+        1827,
+        1828,
+        1829
+      ],
+      "release_side_followups": {
+        "1827": {
+          "proof": [
+            1754,
+            1823
+          ],
+          "label_scope": [
+            1819
+          ],
+          "historical_comparison": [
+            1560
+          ]
+        },
+        "1828": {
+          "frozen_instance": [
+            1717
+          ],
+          "prior_obstruction": [
+            1813
+          ],
+          "context": [
+            1822,
+            1824
+          ]
+        },
+        "1829": {
+          "proof": [
+            1760,
+            1820,
+            1825
+          ],
+          "pinned_reading_inputs": [
+            1825
+          ]
+        }
+      }
     }
   ]
 }

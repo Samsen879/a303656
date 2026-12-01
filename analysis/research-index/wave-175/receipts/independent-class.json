@@ -1,0 +1,20 @@
+{
+  "id": "independent-class",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-class.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 2.57338,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-class.stdout",
+    "sha256": "11fe155c539aef0b446cb1a3dadb3d4628bb37911ea3fc74d6c6eaac9cbf0a08"
+  },
+  "stderr": {
+    "path": "receipts/independent-class.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

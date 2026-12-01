@@ -1,0 +1,277 @@
+{
+  "audited_heads": [
+    {
+      "number": 1827,
+      "head_sha": "a6a958165f17f4af568c47024d3010d37c24b3f8",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 1828,
+      "head_sha": "15863e73ea52f1c8c10beb63063119572034337f",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 1829,
+      "head_sha": "0ae9fdfb06552f1cf8ea9b7584dc08596f955cb2",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1560,
+      "head": "376fa9986285fa1a6bc3cbc0725478ebe3096f89",
+      "title": "Prove effective finite-window exception bounds in all 216 classes and overall"
+    },
+    {
+      "pr": 1754,
+      "head": "0d68875427ea72c08bd89aa00ae5426c84736e76",
+      "title": "Prove native true two-square positive proportion in every logarithmic short window"
+    },
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0",
+      "title": "Native \u03ba: one Gaussian direction sieve gives natural-order true low-K pair support"
+    },
+    {
+      "pr": 1823,
+      "head": "81480a9bbe181cfd8256dfaab19f7d1d1e99db14",
+      "title": "Native \u03ba: positive proportion of true targets carry many low-K pairs"
+    },
+    {
+      "pr": 1717,
+      "head": "c972c9a8812e44acecabd4c681f4ed5fe4a4e1c4",
+      "title": "Reduce fixed H91 affine residuals to a reversible one-dimensional integer sieve"
+    },
+    {
+      "pr": 1813,
+      "head": "acb341f84027e59e40b381bb9189734d9b96abd9",
+      "title": "H91: exact frozen doubling/tripling coprimality and general affine resultants"
+    },
+    {
+      "pr": 1822,
+      "head": "26772e2de726033dafdc93a78b7ddca3a6377918",
+      "title": "H91: exact bidirectional Gaussian and positive real-quadratic norm bridge"
+    },
+    {
+      "pr": 1824,
+      "head": "3c597a575de335423b40420bee15fd1d4d9aae62",
+      "title": "H91: exclude auxiliary Pell-14 norm family on the entire frozen orbit"
+    },
+    {
+      "pr": 1760,
+      "head": "b45635ee67324913df9a413d5e3c5f41344772e9",
+      "title": "Certify the literal 832-bit rank-7 companion N by exact ECPP"
+    },
+    {
+      "pr": 1820,
+      "head": "ea03a0c0fa4280d30b57752381e48d86de001999",
+      "title": "Rank 7: exact all-height square-divisor descent on five specified primes"
+    },
+    {
+      "pr": 1825,
+      "head": "d2eee8c90ad27be899481f60f7ceb9855d4a7ff3",
+      "title": "Rank 7: exact no-conjugate midpoint result on five primes"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "pr": 1827,
+      "dependency": 1560,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 4
+    },
+    {
+      "pr": 1827,
+      "dependency": 1754,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1827,
+      "dependency": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1827,
+      "dependency": 1823,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1828,
+      "dependency": 1717,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 4
+    },
+    {
+      "pr": 1828,
+      "dependency": 1813,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 3
+    },
+    {
+      "pr": 1828,
+      "dependency": 1822,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1828,
+      "dependency": 1824,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1829,
+      "dependency": 1760,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 3
+    },
+    {
+      "pr": 1829,
+      "dependency": 1820,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1829,
+      "dependency": 1825,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "edges": {
+    "1827": {
+      "proof": [
+        1754,
+        1823
+      ],
+      "label_scope": [
+        1819
+      ],
+      "historical_comparison": [
+        1560
+      ]
+    },
+    "1828": {
+      "frozen_instance": [
+        1717
+      ],
+      "prior_obstruction": [
+        1813
+      ],
+      "context": [
+        1822,
+        1824
+      ]
+    },
+    "1829": {
+      "proof": [
+        1760,
+        1820,
+        1825
+      ],
+      "pinned_reading_inputs": [
+        1825
+      ]
+    }
+  },
+  "results": {
+    "1827": {
+      "status": "analytic proof checked",
+      "fixed_cell_prime_support": "inert p>=7, fixed powers allowed",
+      "slices": [
+        71,
+        179
+      ],
+      "sieve_factor": "pi/2",
+      "true_residual_sign": "open",
+      "discarded_normalized_second_moment": "o(1)",
+      "best_arithmetic_zero_floor": "1-2/pi",
+      "historical_fixed_mod216_comparison_ppm": "226.89",
+      "required_saving_multiplier_open_interval": [
+        "0.5705",
+        "0.5706"
+      ]
+    },
+    "1828": {
+      "status": "function-field proof and literal finite controls checked",
+      "slopes": "positive integers",
+      "odd_multiplicity_products": true,
+      "auxiliary_Z_first": 888,
+      "auxiliary_Z_next_bits": 6541,
+      "frozen_Z_readouts": [
+        [
+          5,
+          3
+        ],
+        [
+          53,
+          40
+        ],
+        [
+          11,
+          0
+        ]
+      ],
+      "veto_square_residue": [
+        11,
+        2
+      ]
+    },
+    "1829": {
+      "status": "both full class projections independently replayed",
+      "square_iterations": 831,
+      "counts": [
+        243,
+        243,
+        0,
+        3125
+      ],
+      "odd_quotient_min_size": 487,
+      "sha256": "d523e5eda3c3682d159041ff8b3b0907ff4a216e627690d6d38d551a92599b66"
+    }
+  }
+}

@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Independent moving-shift π/2 Gram bound and sharp low-K scale, rational all-slope Pell-chart veto, and 243 distinct odd class projections. No residual sign, tenth positive, literal norm or global zero-rate change. Nine exact Git blobs, five receipts; root replayed four and independent reviewer also replayed PARI.
+
 Independent Wave 174: #1823 genuine positive proportion of actual targets with Θ(log³ X) true low-K pairs, verified collision exponential moment and repeat patterns; #1822 exact 2D norm bridge and (2,2,1) frozen veto; #1824 two independent all-phase auxiliary Pell-14 obstructions and unfrozen exact gap. Root full seven immutable pins, four receipts. Global zero rate, C/T and tenth remain open.
 
 Independent Wave 173: #1819 genuine natural-order distinct low-K pair theorem on a specified positive-fraction native box, including exact shared-modulus P|a and true sieve multiplicity proof; #1817 alternate literal lattice scans and unrelated matched 832-bit neighbor portable ECPP certified; #1818 sharp two-prime slot cover. Root replayed all portable receipts and validated frozen PARI receipt; independent worker also executed PARI. No signed pair asymptotic or overall zero-rate change.

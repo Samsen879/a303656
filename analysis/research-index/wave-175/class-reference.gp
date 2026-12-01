@@ -1,0 +1,16 @@
+C=(3^540+5^270+7986363-3^113-5^200)/(441*39929);
+N=C-2370^2;
+if(type(C)!="t_INT",error("nonintegral C"));
+A=sqrtint((4*C)\3);
+B=A*(A+3)/2;
+if(B<2^831 || B>=2^832,error("incorrect bound"));
+root=lift(Mod(2,N)^((N-1)\4));
+R=(2370*root)%N;
+if((R^2+C)%N,error("incorrect source orientation"));
+g=qfbred(Qfb(N,2*R,(R^2+C)/N));
+T=[g];
+for(j=1,5,p=[3,5,13,79,179][j]; h=qfbpow(qfbprimeform(-4*C,p),2); T=concat([T,apply(f->qfbcomp(f,h),T),apply(f->qfbcomp(f,qfbpow(h,-1)),T)]));
+if(#Set(T)!=243,error("incorrect input class count"));
+P=Set(apply(f->qfbnupow(f,2^831),T));
+if(#P!=243 || #setintersect(P,Set(apply(f->qfbpow(f,-1),P))),error("odd quotient collision"));
+for(j=1,#P,print(Vec(P[j])));
