@@ -203,7 +203,7 @@ ellfar = mul(quotient(J[::-1],0),g[::-1])
 
 def near_norm(a):
     u,h = parts(a)
-    return norm3(ell,u)*ell[0]*h[0]*pow(val(h,4),-1,8) % 8
+    return -norm3(ell,u)*ell[0]*h[0]*pow(val(h,4),-1,8) % 8
 
 def far_norm(a):
     u,h = parts(a[::-1])
@@ -230,14 +230,12 @@ for c in (1,4,0):
             counts['paired'] += 1
             if c == 4 and (1+3*a[1])%8 != 1:
                 continue
-            if near_norm(a) != 1:
-                continue
-            counts['near'] += 1
-            assert far_norm(a) == 7
-            counts['far veto'] += 1
+            near, far = near_norm(a), far_norm(a)
+            assert (near, far) in ((3,3), (7,7))
+            counts[(near,far)] += 1
     n = 4 if c == 4 else 8
     assert counts == ({} if c == 1 else
-                      dict(G=112,simple=96,paired=16,near=n,**{'far veto':n}))
+                      {'G':112,'simple':96,'paired':16,(3,3):n,(7,7):n})
     print(c,dict(counts))
 
 f = [2,2,0,1]
@@ -251,5 +249,5 @@ a = tuple(v%8 for v in q)
 assert square_unit([0]+[-(F0//4)*v for v in q])
 assert q2square(-F0*12*val(q,12))
 assert q2square(-F0*(-16)*val(q[::-1],-16))
-assert near_norm(a)==1 and far_norm(a)==7
+assert near_norm(a)==far_norm(a)==7
 print("branch and two-disk controls passed")
