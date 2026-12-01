@@ -1,5 +1,11 @@
 # A303656 最新研究索引
 
+## Wave 237 | refined mixed tail 123/125 and actual local preimages
+
+[Wave 237](wave-237/README.md) independently verifies #2085's 123/125 true whole-window gates, all packed mixed cofactors and the new prime-power reference factor. It also verifies actual local H₋ rank-7 trace/difference tests at 7 (#2083) and local difference preimages at 2 and 3 (#2086). #2060 stays the asymptotic record.
+
+Root later established [#2089](https://github.com/Samsen879/a303656/pull/2089), the literal finite-place test at inert prime factors of C and the implication global T ⇒ integer Gaussian norm C. This reduces the separate scalar requirement but does not decide C or T. [#2090](https://github.com/Samsen879/a303656/pull/2090) gives an exact positive residual after **any fixed** physical projection in the scoped native even/even fiber; it motivates a growing projection without claiming zero-rate decay. Wave 238 audits their scopes.
+
 ## Wave 236 | verified two-base complete packed tail and actual occupancy
 
 [Wave 236](wave-236/README.md) independently verifies #2081's two-base subgroup collision estimate, complete mixed cofactors, true finite gates (127 at 224.202342928942 ppm and 129 at 224.202226535619 ppm), #2079's actual local node criterion at 2447, and #2084's positive actual occupancy at polylogarithmic physical moduli. The #2060 asymptotic record stays separate.

@@ -9500,6 +9500,38 @@
           "literal torsion class and distinct local criterion"
         ]
       ]
+    },
+    {
+      "wave": 237,
+      "manifest": "wave-237/manifest.json",
+      "source_map": "wave-237/source-map.json",
+      "verified": [
+        2083,
+        2085,
+        2086
+      ],
+      "release_side_followups": [
+        [
+          2081,
+          2085,
+          "refined common two-base tail and extra prime-power modulus"
+        ],
+        [
+          2083,
+          2089,
+          "verified actual local difference at 7"
+        ],
+        [
+          2086,
+          2089,
+          "verified actual local differences at 2 and 3"
+        ],
+        [
+          2087,
+          2090,
+          "positive conditional covariance after any fixed projection"
+        ]
+      ]
     }
   ]
 }
