@@ -7395,6 +7395,49 @@
           ]
         }
       }
+    },
+    {
+      "wave": 178,
+      "manifest": "wave-178/manifest.json",
+      "source_map": "wave-178/source-map.json",
+      "verified": [
+        1841,
+        1843,
+        1842
+      ],
+      "release_side_followups": {
+        "1841": {
+          "proof": [
+            1838,
+            1823,
+            1827,
+            1832
+          ],
+          "pinned_reading": [
+            1838
+          ]
+        },
+        "1842": {
+          "literal_companion": [
+            1760
+          ],
+          "context": [
+            1817
+          ],
+          "historical_1817_wave173_head": "701b4881ea030e9b5a306643b4d25d76790bec42"
+        },
+        "1843": {
+          "method": [
+            1836
+          ],
+          "frozen_instance": [
+            1717
+          ],
+          "pinned_reading": [
+            1836
+          ]
+        }
+      }
     }
   ]
 }

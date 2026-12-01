@@ -1,0 +1,251 @@
+{
+  "audited_heads": [
+    {
+      "number": 1841,
+      "head_sha": "b9639c4d12408e801cdc0b29ae478e3d35a31657",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 1843,
+      "head_sha": "0542aa6516f63a451055ac76ff3ffb2fc06c75eb",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 1842,
+      "head_sha": "8def905d6cc0f473a118c95b47873be0a4471a0d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1838,
+      "head": "30d41dffaf2a2a5cd11d35bb094e2e05bfdeae09",
+      "title": "Candidate strict native pair-moment decrement below \u03c0/2"
+    },
+    {
+      "pr": 1823,
+      "head": "81480a9bbe181cfd8256dfaab19f7d1d1e99db14",
+      "title": "Native \u03ba: positive proportion of true targets carry many low-K pairs"
+    },
+    {
+      "pr": 1827,
+      "head": "a6a958165f17f4af568c47024d3010d37c24b3f8",
+      "title": "Native \u03ba: conditional true low-K Gram upper budget and zero-rate gap"
+    },
+    {
+      "pr": 1832,
+      "head": "989ab7cbd424cac09bab9773fdaf62406ea56df7",
+      "title": "Isolate two negligible loss classes of the native Selberg square"
+    },
+    {
+      "pr": 1836,
+      "head": "8306d295b0f6121e8dc806a4442c4ce76d715d7f",
+      "title": "Bound a moving-offset H91 cover by two real quadratic fields"
+    },
+    {
+      "pr": 1717,
+      "head": "c972c9a8812e44acecabd4c681f4ed5fe4a4e1c4",
+      "title": "Reduce fixed H91 affine residuals to a reversible one-dimensional integer sieve"
+    },
+    {
+      "pr": 1760,
+      "head": "b45635ee67324913df9a413d5e3c5f41344772e9",
+      "title": "Certify the literal 832-bit rank-7 companion N by exact ECPP"
+    },
+    {
+      "pr": 1817,
+      "head": "8c209a445b3770c64c4413b9a0d89ef1b345df41",
+      "title": "Rank 7: two exact literal square-norm lattice exclusions"
+    },
+    {
+      "pr": 1839,
+      "head": "1598f1a437cbf7583ee2f857e8993db79c812941",
+      "title": "Uniform rational-slope height cutoff for frozen H91 Pell covers"
+    },
+    {
+      "pr": 1830,
+      "head": "de991e477d96f30f94d581717be2d3f4989801a0",
+      "title": "H91: any fixed rational norm cover can meet only finitely many frozen exponents"
+    },
+    {
+      "pr": 1826,
+      "head": "37cc74d7efb4625b21ebbc62e2f78c91581e2870",
+      "title": "Fano Xi: exact joint clock-omission frontier and conditional infinite exclusion"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "pr": 1841,
+      "dependency": 1838,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1841,
+      "dependency": 1823,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1841,
+      "dependency": 1827,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1841,
+      "dependency": 1832,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1843,
+      "dependency": 1836,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1843,
+      "dependency": 1717,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 4
+    },
+    {
+      "pr": 1842,
+      "dependency": 1760,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 3
+    },
+    {
+      "pr": 1842,
+      "dependency": 1817,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 4
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ],
+  "edges": {
+    "1841": {
+      "proof": [
+        1838,
+        1823,
+        1827,
+        1832
+      ],
+      "pinned_reading": [
+        1838
+      ]
+    },
+    "1843": {
+      "method": [
+        1836
+      ],
+      "frozen_instance": [
+        1717
+      ],
+      "pinned_reading": [
+        1836
+      ]
+    },
+    "1842": {
+      "literal_companion": [
+        1760
+      ],
+      "context": [
+        1817
+      ],
+      "historical_1817_wave173_head": "701b4881ea030e9b5a306643b4d25d76790bec42"
+    }
+  },
+  "results": {
+    "1841": {
+      "status": "explicit asymptotic constants independently verified",
+      "decrement_exponents": [
+        336,
+        376
+      ],
+      "gram_upper_power": 40,
+      "cells": [
+        [
+          71,
+          216
+        ],
+        [
+          179,
+          216
+        ],
+        [
+          71,
+          216,
+          0,
+          7
+        ],
+        [
+          179,
+          216,
+          0,
+          7
+        ]
+      ],
+      "finite_order_sum_scaled_upper": 984279177382,
+      "finite_order_scale_power": 40,
+      "finite_X0": null,
+      "global_zero_rate_update": false
+    },
+    "1843": {
+      "status": "effective all-coordinate proof checked",
+      "off_axis_power": 49,
+      "used_exponent_cutoff_power": 229,
+      "frozen_witness_found": false
+    },
+    "1842": {
+      "status": "oriented literal relations and conditional factor gate checked",
+      "reflection_D": 3,
+      "reflection_w": "-1 mod C",
+      "literal_C_T": "UNKNOWN",
+      "factor_requires_primitive_lift_D_class": 1
+    }
+  }
+}

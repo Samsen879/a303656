@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Verified 2^-336 additive and 2^-376 relative asymptotic native pair decrements in four fixed cells. Also verified all-frozen-coordinate off-axis restriction and conditional reflection factor gate. No X0, tenth positive, literal factor or global zero-rate change. Four receipts replayed.
+
 Independent proof verifies a strict positive native cross-pair decrement below π/2 in fixed open cells, without an explicit magnitude, covariance sign, or global zero-rate change. Verified the Matveev moving-offset cutoff and Xi bilateral carry constraints. All four receipts replayed.
 
 Independently verified both negligible rough Selberg strata, the effective Pell-cover cutoffs 97 and 98, and five exact shared-prime-power Xi CRT menu caps. Five receipts, all replayed. No tenth positive, sixth true Xi row, literal norm or global zero-rate change.
