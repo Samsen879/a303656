@@ -1,5 +1,7 @@
 # 发布时增补
 
+Complete direct s57–77 full-modulus family independently verified by Wave292. Earliest s57 strict 224.250412942824 ppm; tighter separate caps unchanged at their illustrated onsets, exact floor denominator and marked transport retained.
+
 Web R6 Q1 exact caps 224.202112441697 ppm at s65 and 224.202331699700 ppm at s64, separately confirmed; no tighter s63 transfer. Complete native archive and 27 receipts.
 
 Independently confirmed #2396 at s63 and 224.203038063908 ppm, earlier/looser; conditional matching of #2394 is distinct. Shared-active and phase-strip extension #2390 certified in original ranges.

@@ -10754,6 +10754,34 @@
           "exact native source archive and directed integration"
         ]
       ]
+    },
+    {
+      "wave": 292,
+      "manifest": "wave-292/manifest.json",
+      "source_map": "wave-292/source-map.json",
+      "verified": [
+        2394,
+        2396,
+        2399,
+        2401
+      ],
+      "release_side_followups": [
+        [
+          "2396",
+          "2399",
+          "uniform closed tail, old exact signed transport"
+        ],
+        [
+          "2399",
+          "292",
+          "all 21 window ledgers and analytic constants independently checked"
+        ],
+        [
+          "2401",
+          "292",
+          "separate tighter same-onset Pro route"
+        ]
+      ]
     }
   ]
 }
