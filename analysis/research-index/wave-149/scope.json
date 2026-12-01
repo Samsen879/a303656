@@ -1,0 +1,137 @@
+{
+  "wave": 149,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1712": {
+      "head": "80423dd6cbe7ff5f9b19c9088669d1539266d853",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "conditional exact finite projection and native counterexample to unprotected canonical writes",
+      "native_n": 1508477111,
+      "slice_mod216": 71,
+      "fiber_exponent_moduli": [
+        129,
+        903
+      ],
+      "native_7_digit_options": 49,
+      "original_live_options": 42,
+      "canonical_live_options": 0,
+      "safe_phases": 63,
+      "safe_phases_downstream_avoid": 54,
+      "integer_zero_rate": "open"
+    },
+    "1713": {
+      "head": "e645f0293cb28b133d59a442678fdd3a26af5675",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "odd-prime same-branch tangent criterion and named actual Pell controls",
+      "prime": 1439,
+      "point_uv": [
+        1219,
+        982
+      ],
+      "carries": [
+        1,
+        7
+      ],
+      "tangent_fiber_lifts_independently_checked": 1439,
+      "old_slope_packets_all_orbit_zero_absence_checked": 8,
+      "raw_positive_xyz_mod_p3": [
+        2367206101,
+        963644778,
+        1285477407
+      ],
+      "tenth_integer_row": "open"
+    },
+    "1714": {
+      "head": "daefe9265221d9df940905bd886a7297f44a6a8e",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "uniform root-field obstruction and infinite explicit exponent-family obstruction",
+      "root_field_degree": 27,
+      "minimal_algebraic_extension_degree": 2,
+      "mod2_degrees": [
+        8,
+        19
+      ],
+      "mod5_degrees": [
+        10,
+        17
+      ],
+      "prime_veto": 7,
+      "step": 718704,
+      "index_condition": "j = 3 mod 7, j != 17 mod 49",
+      "literal_witness_bits": [
+        416,
+        416,
+        12
+      ],
+      "literal_C_mod7": 1,
+      "literal_quartic_root": "UNKNOWN",
+      "global_T": "UNKNOWN"
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1712,
+      "to": 1709,
+      "head": "cbdf80d4cf709906c1a3e2c7b73ce29fef1af453",
+      "kind": "mathematical",
+      "scope": "full-panel truncated factors and exact finite support projection"
+    },
+    {
+      "from": 1712,
+      "to": 1700,
+      "head": "27a228b28a84ac9d42120b2c072fea9010aed789",
+      "kind": "mathematical",
+      "scope": "ordinary two-digit lift rule"
+    },
+    {
+      "from": 1713,
+      "to": 1708,
+      "head": "1ee38ea68d8a527a16233b49452a7a621ef3ef65",
+      "kind": "mathematical",
+      "scope": "same-root shadow conic, affine synchronization and eight slope packets"
+    },
+    {
+      "from": 1713,
+      "to": "sources/1713/verify_frozen.py",
+      "kind": "frozen_replay_input",
+      "scope": "literal Pell orbit, 48 rows and 22 bans"
+    },
+    {
+      "from": 1713,
+      "to": "sources/1713/verify_nine.py",
+      "kind": "frozen_replay_input",
+      "scope": "legacy nine integer positives and 47 negative blocks"
+    },
+    {
+      "from": 1714,
+      "to": 1710,
+      "head": "3352efd2f257cb893db064b3efe15aeeedaf1253",
+      "kind": "mathematical",
+      "scope": "joint-character quartic interface"
+    },
+    {
+      "from": 1714,
+      "to": 1706,
+      "head": "22a18bd8b83f0026e323afacfa03d7ce708eac38",
+      "kind": "mathematical",
+      "scope": "literal directed character used up to square factors"
+    }
+  ],
+  "git_ancestry_audited": false,
+  "retained_asymptotic": 1529,
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}

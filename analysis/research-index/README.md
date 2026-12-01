@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+**Wave 149 independently replayed.** #1712 verified safe exact projection and 42/49 actual boundary; #1713 verified tangent carries 1 and 7 and exact zero-branch exclusions on the old frozen slope family; #1714 verified the degree-two uniform-formula obstruction and literal-style counterfamily, without deciding literal C or T. All eight fixed blobs and four receipts replayed.
+
 **Wave 148 independently replayed.** #1706 has a directed layer obstruction for the named Kummer candidate, not a decision of literal C. #1709 verifies exact digit-bucket support, the 815,409 peak versus 2,466,612,225 grid, independent local extensions, and 98 brute controls. #1708 verifies all-prime shadow classification and 7/8 same-root controls, not a tenth integer positive. Eight pinned blobs and four full receipts were checked.
 
 **Wave 147 independently replayed.** #1699 leaves one degree-16 dyadic residue shape and genuinely realizes its named Q2 ball, not a rational point. #1700 checks conditional two-digit repair, dependency and a 40/43 finite fiber, not actual integer zero rates. #1701 replays 1,295-bit period capture and 135 scoped alternative angles, not a sixth original row. All six pinned blobs and four independent receipts replayed.

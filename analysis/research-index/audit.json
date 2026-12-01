@@ -6252,6 +6252,33 @@
           "kind": "direct finite grid"
         }
       ]
+    },
+    {
+      "wave": 149,
+      "manifest": "wave-149/manifest.json",
+      "source_map": "wave-149/source-map.json",
+      "verified": [
+        1712,
+        1713,
+        1714
+      ],
+      "release_side_followups": [
+        {
+          "from": 1712,
+          "to": 1709,
+          "kind": "exact projection by shared digit"
+        },
+        {
+          "from": 1713,
+          "to": 1708,
+          "kind": "synchronized slope at a zero branch"
+        },
+        {
+          "from": 1714,
+          "to": 1710,
+          "kind": "joint quartic and ternary input"
+        }
+      ]
     }
   ]
 }
