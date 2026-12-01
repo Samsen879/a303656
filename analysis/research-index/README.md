@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Wave 215 verifies cofactor Jacobi/split criteria and independently scans native H91 root states for exact lifted conflicts and finite-panel densities. Global bounds unchanged.
+
 Wave 214 verifies global numerator requirements, scoped derivative controls, H91 kernel >10^203 and rational/polynomial obstructions, and #2036's complementary five-row. Global bounds unchanged.
 
 Wave 213 verifies H91 collision capacities, repaired D=1 controls, three-prime signed census and scoped lower-sieve decomposition. Global bounds unchanged.

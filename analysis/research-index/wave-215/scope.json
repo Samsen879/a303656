@@ -1,0 +1,350 @@
+{
+  "audited_heads": [
+    {
+      "number": 2038,
+      "head_sha": "8b39ce5e081ef4bd0c953b51d101809560af7a07",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 2040,
+      "head_sha": "24695f4330c7c60d1b6e653eb4a27e129959db44",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 2037,
+      "head_sha": "00f89a49c022d934d51fee6277f4c9ea208a0299",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 2039,
+      "head_sha": "adf0dba770ae36912b2e30ada64239160ddd9614",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 2041,
+      "head_sha": "38b077a68217a64f1f6f80bea9f66667c6398054",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417"
+    },
+    {
+      "pr": 2009,
+      "head": "e64dcf2b42957ec07996b9329e74fc1f03ea91fb"
+    },
+    {
+      "pr": 2029,
+      "head": "76019fc44fa781e7c64ea85d79f32a854fa6dad3"
+    },
+    {
+      "pr": 2034,
+      "head": "afb4a93e0e01bf5e274768710c893144415ba139"
+    },
+    {
+      "pr": 2035,
+      "head": "1ff3c928a6ae3fdcb7eb521c59fa76270fabde8d"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "base": 2035,
+      "head": 2038,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 2038,
+      "head": 2040,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 2029,
+      "head": 2040,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 2034,
+      "head": 2037,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 2037,
+      "head": 2039,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 2037,
+      "head": 2041,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 2039,
+      "head": 2041,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1885,
+      "head": 2037,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "base": 1885,
+      "head": 2039,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "base": 1885,
+      "head": 2041,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    }
+  ],
+  "proof_edges": [
+    [
+      2009,
+      2038,
+      "negative G-field word"
+    ],
+    [
+      2029,
+      2038,
+      "exact numerator square"
+    ],
+    [
+      2035,
+      2038,
+      "literal cofactor and simple root data"
+    ],
+    [
+      2038,
+      2040,
+      "primewise split and parity blocks"
+    ],
+    [
+      2029,
+      2040,
+      "square normalization and finite positive panel template"
+    ],
+    [
+      2037,
+      2039,
+      "lifted-period two-prime data"
+    ],
+    [
+      2039,
+      2041,
+      "unit-slope centers and finite CRT argument"
+    ]
+  ],
+  "fixed_input_edges": [
+    [
+      1944,
+      2038,
+      "literal septic coefficients"
+    ],
+    [
+      1944,
+      2040,
+      "literal septic coefficients"
+    ],
+    [
+      1885,
+      2037,
+      "protected orbit bytes"
+    ],
+    [
+      1885,
+      2039,
+      "protected orbit bytes"
+    ],
+    [
+      1885,
+      2041,
+      "protected orbit bytes"
+    ]
+  ],
+  "comparison_edges": [
+    [
+      2034,
+      2037,
+      "separate compatible joint valuation-two phase"
+    ],
+    [
+      2037,
+      2041,
+      "analogous pair exclusion on a different panel"
+    ]
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "pending_prior": {
+    "1966": [
+      "uniform weighted gap tail",
+      "endpoint shoulder estimates"
+    ]
+  },
+  "results": {
+    "2038": {
+      "jacobi": [
+        1,
+        -1,
+        -1
+      ],
+      "C_bits": 832,
+      "conditional": "genuine support implies C a two-square norm and nonempty split even block",
+      "unconditional": "actual Jacobi signs and exact septic discriminator"
+    },
+    "2040": {
+      "conditional": "proper split divisor with gcd(C,P(t))>1 and 0<abs(Pprime(t))<C, for genuine support",
+      "control_denominator_bits": 4132,
+      "real_root_count": 7,
+      "cofactor_local_scope": "passes iff all prime divisors of C split; actual case unknown"
+    },
+    "2037": {
+      "panel": [
+        65267,
+        20493839
+      ],
+      "excluded_m_divisor": 1337571390013,
+      "joint_base_classes": 4,
+      "v65267_on_overlap": 1
+    },
+    "2039": {
+      "panel": [
+        65267,
+        20493839
+      ],
+      "window_end_exclusive": "1000000000000000000",
+      "passes": "999938518116765191",
+      "density": "18635283603070306597349/18636429405846950618760",
+      "scope": "two finite parity gates only, independence conditional on common base"
+    },
+    "2041": {
+      "panel": [
+        5483,
+        14551883,
+        20298067
+      ],
+      "maximum_m_support_size": 1,
+      "density": "69158399219233756839258623243/69208948957387912102907186682",
+      "scope": "unconditional support upper bound; attainments and density scoped to named panel"
+    }
+  },
+  "verification": {
+    "complete_undoubled_states": 20941245,
+    "additional_lift_digits_per_root": 8,
+    "all_pinned_receipts": 7
+  },
+  "h91_closed_root_data": {
+    "65267": {
+      "period": 32633,
+      "roots": [
+        8118,
+        24010
+      ],
+      "slopes": [
+        37887,
+        27380
+      ]
+    },
+    "20493839": {
+      "period": 10246919,
+      "roots": [
+        2925984,
+        4478217
+      ],
+      "slopes": [
+        1365385,
+        19128454
+      ]
+    },
+    "5483": {
+      "period": 2741,
+      "roots": [
+        1790,
+        2695
+      ],
+      "slopes": [
+        4992,
+        491
+      ]
+    },
+    "14551883": {
+      "period": 7275941,
+      "roots": [
+        1605464,
+        5766729
+      ],
+      "slopes": [
+        11384431,
+        3167452
+      ]
+    },
+    "20298067": {
+      "period": 3383011,
+      "roots": [
+        2449029,
+        2927352
+      ],
+      "slopes": [
+        19635027,
+        663040
+      ]
+    }
+  }
+}
