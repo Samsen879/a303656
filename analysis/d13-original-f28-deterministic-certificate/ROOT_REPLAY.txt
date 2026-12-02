@@ -1,0 +1,49 @@
+AuditTop.lean: OK
+CertChecks.lean: OK
+CertData.lean: OK
+CertKernel.lean: OK
+CertSound.lean: OK
+GAUSSIAN.sha256: OK
+INVERSES.sha256: OK
+README.md: OK
+SOURCE-PINS.json: OK
+STOCK.sha256: OK
+TopBridge.lean: OK
+certify.py: OK
+chain.json: OK
+lean-toolchain: OK
+replay.sh: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+StockSplit.lean: OK
+StockData.lean: OK
+NativeStock.lean: OK
+GateTable.lean: OK
+Kernel.lean: OK
+Gaussian.lean: OK
+AnchorData.lean: OK
+NativeAnchor.lean: OK
+Exact top-block integer, multiplicity, and all certificate rows match the pinned archive.
+f[28] = 3684063449452532878552747233314607170371686781714685684919296996888860672938907435729737775123681
+Verified 11 elliptic rows and trial division at 201233. Chain bits [321, 273, 255, 218, 201, 183, 174, 136, 101, 66, 35, 18].
+Curve-preserving mutation rejected: scalar did not reach infinity.
+InverseData.lean: OK
+'D13TopCert.checked_archived_chain' depends on axioms: [propext]
+'D13TopCert.changed_curve_keeps_point' does not depend on any axioms
+'D13TopCert.changed_curve_rejected' depends on axioms: [propext]
+'D13TopCert.leaf_trial_division' depends on axioms: [propext]
+'D13TopCert.prime_of_no_small_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13TopCert.leaf_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13TopCert.checked_row_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13TopCert.checked_chain_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13TopCert.certified_top_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13StockSplit.no_small_divisor_of_prime' depends on axioms: [propext, Quot.sound]
+'D13StockSplit.bounded_coprime' depends on axioms: [propext, Quot.sound]
+'D13StockSplit.bounded_guard_strict' depends on axioms: [propext, Quot.sound]
+'D13Gaussian.Native.top_certificate_identity' does not depend on any axioms
+'D13Gaussian.Native.forced_and_top_coprime' does not depend on any axioms
+'D13Gaussian.Native.exact_quotient_bound' does not depend on any axioms
+'D13Gaussian.Native.original_stock_iff_row_coprime' depends on axioms: [propext, Quot.sound]
+'D13Gaussian.Native.original_stock_iff_bounded_top' depends on axioms: [propext, Quot.sound]
+'D13Gaussian.Native.original_stock_iff_via_archived_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Gaussian.Native.row_endpoint_gcd_controls' does not depend on any axioms
+Cold Lean replay passed with 19 audited declarations.
