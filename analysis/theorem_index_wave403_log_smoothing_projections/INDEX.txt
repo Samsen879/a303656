@@ -1,0 +1,182 @@
+A303656 theorem index | Wave 403 | Two logarithmic-smoothing projections
+
+Verified scope
+  #3032 a963c7a587165003ef1a90d2931259d1d5b2578d
+  Full removal ell=D=pq, surviving modulus r0=1.
+  Weighted incidence O(Xw(1+log L)/L^3), packet O(H/L^2).
+
+  #3034 c700edb53518c0878a865a13f8664a6e3f2a58a5
+  Exactly one prime survives, ell=q and r0=p. The ordered
+  choices of survivor count both projections of each pq once.
+  Weighted incidence O(Xw(1+log L)/L^3) for 1/N<=w<=c and
+  O(Xw/L^2) for w>=c. Packet O(H/(L log log X)).
+
+  Both use the original bulk rows a0<=Z-H, each real start
+  X/3<=Z<=X, the two endpoints Z and Z+H of (Z,Z+H], and
+  phases 73 and 181 mod 216 separately. Each frequency sign
+  obeys the same estimates. H=C X^(2/3), v=X^beta for fixed
+  0<beta<1/87, P=X^(beta/2), L=1+log X,
+  B=H/log log X and N=X/(256B). The denominator block is
+  every pq with distinct split primes in [P,2P].
+  The two-prime survivor and the complete Boolean bound
+  remain open. These are additive Mobius projection terms.
+
+Exact Brun extraction and exceptional factor
+  For the two marked variables let s_j be their multiplicity
+  in bin j and k_j=13+2j-s_j. On optional arguments t_r
+  the extracted U factor is (-1)^s_j times the alternating
+  elementary sum of degrees below k_j. The V factor is
+  the unsigned elementary sum at degree k_j. Since bin
+  variables are disjoint, the outer polynomial is exactly
+  product U minus sum of one V and the other U factors.
+  The negative correction remains even for split marked bins.
+  Bonferroni bounds the signed truncation error on either
+  parity by e_k. The original bin mass gives sum t_r<=4
+  and t_r<=8/15. For the optional product Q_j one has
+  Q_j>=exp(-60/7), and e_k<=4^k/k!. The errors relative to
+  Q_j are bounded by a summable sequence starting at k=11
+  and stepping by two. Consequently the full extracted
+  polynomial is bounded in absolute value by a fixed multiple
+  of the optional Euler product, with the corrections included.
+
+  The exact root defect is supported on
+  E_g(A)=A(gA-n)(gA+n), n=6/g. For A a unit, the completed
+  square (A(x+j))^2 equals -(gA-n)^2 or -(gA+n)^2 in the
+  two norm equations. If A=0 mod a split prime, the
+  determinant gives a nonconstant
+  linear norm, and exactly two roots across the two norms.
+  A=1 mod 4 and g=1 or 3 imply E_g(A) is nonzero. Its size
+  is O_C(X^3) on the bulk rows.
+  The resulting bound is |y(D)P_D(A)| << W_g(A)/L with
+  W_g(A)=product_{r|E_g, r split}(1-2/r)^(-1).
+  The two excluded primes have bounded inverse factors.
+  Split Mertens up to L and log|E_g|/(L log L) above L give
+  W_g(A)<<_C 1+log L, uniformly in the row.
+
+  The stronger average sum_rows W_g(A)<<_C X also checks.
+  Discard the factors above sqrt L at constant cost, by the
+  Mertens ratio from sqrt L to L and the same large-prime
+  count. At small primes expand into the positive squarefree
+  coefficients product_{r|d} 2/(r-2). Here d<=sqrt X
+  eventually. For fixed s at most six t residues modulo r
+  satisfy E_g(s^2+t^2)=0. CRT gives at most d*6^omega(d)
+  residue pairs. The full box of side O_C(sqrt X) then
+  costs O_C(X*6^omega(d)/d) rows. Sum the convergent Euler
+  product with factors 1+12/[r(r-2)]. This average is over
+  top rows at any fixed start and does not average starts or
+  assume independence of a row and its projected shift.
+
+Projection, near progressions and far counts
+  Projecting k to ell times its integer parameter retains
+  period 108r0 and the genuine phase and r0 gate. Each
+  projected mark has exact CRT fibre product_{r|ell} R_r(A).
+  The normalized signed numerator prefix costs 1/ell
+  times min(1,1/(N delta)) after partial summation with
+  each literal endpoint multiplier divided by xi.
+  Mu(D)=+1 for full removal and Mu(q)=-1 for one survivor.
+  The optional coefficients keep their original signs.
+  The bounds use the absolute lift weights.
+
+  With full removal the phase mark is independent of D.
+  Its summed lift weight is at most W_g(A)/L times the
+  square of the reciprocal-prime sum, hence
+  O((1+log L)/L^3). At a fixed surviving p, the q-sum
+  gives O(W_g(A)/L^2). Only the p gate is asserted at the
+  projected physical shift. The q gate only constrains
+  the lifted marks.
+
+  For delta<=w<=c the exact quadratic displacement
+  2*sqrt(A R_i)*w+A*w^2 gives an interval of size O(Xw)
+  near X. Use the two-square representation injection on
+  the true m and m+24 and retain the actual survivor gate.
+  I checked Corollary 3 and Theorem 1 in the original
+  Nair-Tenenbaum paper after the actual division below.
+  For full removal use T,T+24. For
+  a surviving split p, split the disjoint cases m=pu
+  and m+24=pu and use u,pu+24 or u,pu-24. The divided
+  representation factor loses at most 2. The actual
+  polynomials are coprime and primitive, of total degree 2;
+  the product has height max(p,24) and discriminant 24^2.
+  It has one root at each of 2,3,p and two elsewhere,
+  so has no fixed prime divisor. In the fixed pair T,T+24
+  only 2,3 are exceptional. The harmonic majorant for
+  r_2/4 is O(log x) on each form, because linear roots
+  at prime powers are unique away from p, and pu+/-24
+  has no p-adic root. The two-root sieve factor is
+  O((log x)^-2) uniformly including the finite changes.
+  The multiplicative weights are in the required divisor
+  class since 0<=r_2(n)/4<=tau(n).
+
+  In the divided case the new x is comparable to X/p,
+  x/height tends to infinity, and length y is comparable
+  to Xw/p. The minimum w=1/N gives
+  y >> H/(p log log X) >> (X/p)^(1/4).
+  Small fixed c ensures y<=x. With delta=1 and
+  epsilon=1/64 the primary theorem requires precisely
+  y>=x^(1/4). Its discriminant dependence is fixed, so
+  the constant is uniform in p and either true branch.
+  Enlarge closed endpoints by at most one to meet its
+  half-open notation. This gives O(Xw/p) for each p
+  and O(Xw) for full removal. The near p-sum is O(1/L).
+
+  For w>=c, full removal has O(Xw) candidate shifts before
+  weighting. For one survivor the nearest distance is at
+  most 108P and the literal quadratic formula allows
+  m<<_C X(1+P^2). Its genuine phase gives m>0. Thus only
+  O_C,beta(1) primes from the block can survive at a fixed
+  row and integer shift. Count O_c(w) shifts per row and
+  apply the averaged W_g(A), giving O(Xw/L^2) as claimed.
+
+Dyadic sum and physical scope
+  There are O(L) distance rings, from 1/N to 54 or 108P.
+  Hence the near/full charge is O(X(1+log L)/(N L^2))
+  = O(H/L^2), and the far one-prime charge is O(X/(NL)).
+  This pays the two literal endpoint terms and their signed
+  difference. The closed upper disk minus the closed lower
+  disk convention remains intact. A physical integral
+  equality atom is charged once in the entire signed sum.
+  The selected band is in the plateau on the native
+  X/16<A<X/8 sector by the literal endpoint scale and the
+  pinned annulus count. The frequencies of the removed
+  divisor terms are auxiliary. This gives no nonvanishing
+  assertion for the fully contracted signed packet.
+
+Independent bounded receipts
+  Both published source manifests and byte-for-byte transcripts
+  passed. At v=1024 I evaluated mixed finite differences of the
+  unextracted signed bin polynomial. Both same-bin (37,41)
+  and different-bin (29,37) coefficients agreed exactly with
+  the extraction, and both changed if the V correction was
+  dropped. Bonferroni was checked with each actual parity.
+  On different native rows use p=37, q=41 and optional f=17.
+  Phase 73 at shift -54 has 37|m, local counts (4,4,4) and
+  seven far survivors. Phase 181 at shift 100 has 37|m+24,
+  local counts (3,4,4) and five far survivors. Both projected
+  shifts fail the q gate while their CRT fibres restore four
+  lifts. Direct scans verify the full and one-prime fibres,
+  the negative projection sign, and the genuine logarithmic
+  plateau and both endpoint atoms. The exact positive
+  exceptional-factor expansion and CRT residue counts passed
+  for g=1 and g=3 on a separate primitive row panel.
+  These are bounded controls. The preceding analytic bounds
+  supply the uniform large-X result.
+
+Pins and offline replay
+  #3032 analysis/gap24_log_smoothing_full_removal_projection
+    manifest 41ab9a5f5cfcd583e00e61e3f34dbafb437badfe899b0f8c475808f5a7f70786
+    proof ad484f87eadf187c6be4c0770c361923c093a0e4f780677e76fb4d5ead008dbb
+    replay 5be528b4e6a942b13760b00199e3e48471aba0dca6eb401be7a3a5b92962a9b7
+  #3034 analysis/gap24_log_smoothing_one_prime_survivor
+    manifest 6e05d1804e7de8cd18d649a4d5037502935adf9b477f336a3c2b64d5c1fdee65
+    proof 093b7deca1f5aecf6cbcfa79f58f2fe5c07d54c4234c6dd3c29fc173d898d7c1
+    replay a540c246aac374536c6861600a9ed90bdffccc31f60eda054b7218b0a20fb41a
+  SHA-256 listed above. Antecedents
+    #3029 a5c7544a5d0cf779ea6e2ae7da4ba677259ac7d8
+    #3015 0779f9d0d83d06d347dc8846f01b396232f0fdf8
+    #2353 a1b996637cd56b0de19fe82d7cece9bebefa1d55
+    #2276 e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb
+    Nair-Tenenbaum primary source, Corollary 3, Theorem 1
+    https://tenenb.perso.math.cnrs.fr/PPP/ShortSums.pdf
+  Independent entry python3 -I -B independent.py
+    checker 5c16f89ff01840c31b4def906c3b013ea33fab6788021df65779da956d841b0e
+    log cac3dfe8d97ecb659c5f7b20925b66183f4e7a19e204f7008d78708b6dba5cb5
