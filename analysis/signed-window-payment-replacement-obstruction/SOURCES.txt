@@ -1,0 +1,22 @@
+A303656 #2646 substitution obstruction -- source pins
+Frozen main: 21ca85cc4eb2058ea165ceedabeb60425532a54d
+2646 58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e https://github.com/Samsen879/a303656/pull/2646
+2729 d9f43a3e98cc2c739b57e07470c77275b783e2c7 https://github.com/Samsen879/a303656/pull/2729
+2746 f348e1bb91508fd7799c47aedf462fd96d1f2cbc https://github.com/Samsen879/a303656/pull/2746
+2749 9589229d99211729117aedf6f77d47af6c5c637c https://github.com/Samsen879/a303656/pull/2749
+
+Local archive paths and byte SHA-256
+387dc83f503f4be64685cf23270e4473b4190cf7f367dafada696399cf4146a0  a303656-stage-L20-ranked/SIGNED_BONFERRONI_CAP.md
+d810c0df76a120282e7d2cce07fe8213a8456a6f1b6fba1265a9fcec706b47bb  a303656-stage-L20-ranked/SIGNED_BONFERRONI_STRICT_ROOT.txt
+85f4e9ad4a451710c07b9a84964b1e893f620bca28c5027bffc1bc12b6f4495c  a303656-stage-L20-ranked/SIGNED_BONFERRONI_TRANSFER.md
+a6e9f1087eae97fea97db73e15ae2d0d317b23a539aa564f80d2bf7b14c021ab  a303656-stage-L20-ranked/replay_signed_bonferroni.py
+25673de3187d7ad17dae9b7ec3f185744bd9156308a6dd1d994490386ad7df5b  a303656-stage-five-retained-predictors/PROOF.md
+389f0f4e95075c92b1b88999cba47f4c8dfce82623348101db0022a6531e3afb  a303656-stage-five-retained-predictors/verify.py
+0829e7d432e0e10c1fbf6caa0211140fec2a1f13ae65042fb39f50bed6d7d5f8  a303656-stage-low-order-predictor-joint-envelope/PROOF.md
+fe672d314c613f343c6494b3d66e061bfe298f58aed640d66862b02efabdb7d7  a303656-stage-low-order-predictor-joint-envelope/verify.py
+
+See also local audit proofs a303656-codex-audit/updates/wave-311/README.md (adaptive switch)
+and wave-284/README.md, wave-286/README.md (marks).
+5c9dc063d4c2db222f0bc348f5dc4368887555b24a4cc5546a370ca9c24b49aa  a303656-codex-audit/updates/wave-284/README.md
+3db6c25cdb474bb82561334cdc00a1077bcc2580a01b92cd9356ff208d561204  a303656-codex-audit/updates/wave-286/README.md
+c582488206e5ce517d43a0885154771207640f252b30854abd77027a6cb5a8e5  a303656-codex-audit/updates/wave-311/README.md

@@ -1,0 +1,16 @@
+Standalone replay
+
+safe: low threshold 2190875840975745, centered tolerance 21311483782151 (1e-18 ticks); rejected
+physical: low threshold 2217383053640577, centered tolerance 16150507563489 (1e-18 ticks); rejected
+PASS: rational ledger, low norm, literal endpoints and marked-sign control
+
+Pinned scaler diagnostics (scale 1e-24 floors, followed by 1e-18 high ceiling, cstar, t, Dtest ceiling in 1e-9 ticks)
+INTERFACE 203071536744564821325954 32301015126979087605 32301015126980 3526063/1000000 41600/31734567 827265635
+INTERFACE 203071536744564821325954 42622967564303246700 42622967564304 3526063/1000000 41600/31734567 827265635
+Original once-rounded payments: safe 203634608596585385, physical 203581594171255720.
+Original cap numerators: safe 203858810181591795, physical 203805795756262130.
+
+Duplicate check: repository PR search on distinctive threshold integers and the terms
+low-history, substitution, replacement, and 0.00068; recent PR list; full read-only
+patches of #2746 and #2749. No equivalent public PR found in the inspected results.
+#2646 is the original certificate. #2746 and #2749 are the new payment inputs.
