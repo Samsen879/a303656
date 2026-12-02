@@ -1,0 +1,26 @@
+{
+  "2685": {
+    "workers": "LP64 C++17/GMP",
+    "jobs": 5,
+    "full_dual_windows": 48,
+    "receipt_byte_match": true,
+    "exit_code": 0
+  },
+  "2694": {
+    "mode": [
+      "full",
+      "hex"
+    ],
+    "exit_code": 0,
+    "transcript_byte_match": true
+  },
+  "2692": {
+    "lean": "4.28.0",
+    "clean_kernel_build": true,
+    "audited_declarations": 23,
+    "exit_code": 0
+  },
+  "independent": {
+    "exit_code": 0
+  }
+}

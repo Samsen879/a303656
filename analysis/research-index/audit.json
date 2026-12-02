@@ -12038,6 +12038,33 @@
           "kind": "orthogonal-gate-residual"
         }
       ]
+    },
+    {
+      "wave": 341,
+      "manifest": "wave-341/manifest.json",
+      "source_map": "wave-341/indices/new-antecedent-pins.json",
+      "verified": [
+        2748,
+        2752,
+        2751
+      ],
+      "release_side_followups": [
+        {
+          "from": 2748,
+          "to": 2732,
+          "kind": "exact-leading-second-moment"
+        },
+        {
+          "from": 2752,
+          "to": 2748,
+          "kind": "directed-numeric-bracket"
+        },
+        {
+          "from": 2751,
+          "to": 2747,
+          "kind": "remaining-native-j13-low-s-windows"
+        }
+      ]
     }
   ]
 }

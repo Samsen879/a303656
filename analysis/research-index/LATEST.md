@@ -1,5 +1,14 @@
 # A303656 最新研究索引
 
+## Wave 341 | independent replays
+
+- #2748: exact leading ordinary labeled second moment, with duplicated shifts.
+- #2752: certified bracket for the leading constant and asymptotic support lower limit above 83.646977%; no change to finite onset.
+- #2751: 1,406 signed j=13, s=1 blocks independently replayed; the two windows close the j=13 phase and leave 828 intervals in the inherited ledger.
+
+[Audit and replay](wave-341/README.md) · [Dependencies](followup-dependencies-341.json)
+
+
 ## Wave 340 | independent replays
 
 - #2731: 74 exact j=15 windows, 69 additional signed exclusions.

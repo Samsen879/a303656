@@ -1,0 +1,5 @@
+# Fully close the two literal D13 signed low-s qp3 phases j=18 and j=19
+
+The proofs and raw receipts are separate for each phase. At j=19, 65 previously open intervals and 9 prior closures exhaust the 74 original intervals. At j=18, 69 previously open intervals and 5 prior closures likewise exhaust 74. The cold root runs reproduced each byte-pinned full receipt and both actual endpoint controls. Their original norm and height constraints are unchanged. The broader qp3 ledger still contains 1173 open intervals.
+
+Run `sha256sum -c SHA256SUMS`. Recreate the same caps ZIP with the exact [#2691 manifest and unpacker](https://github.com/Samsen879/a303656/tree/34e9a45740dab59c18303239e30d568f2b555aa5/analysis/d13-true-qp3-f20-fixed-u-closure). Compile `c++ -O3 -std=c++17 fast_progression.cpp -lgmpxx -lgmp -o legacy`, then run `python3 -B verify_qp3_j18.py D13_fixed_U_mixed_q_order_caps.zip ./legacy --expect qp3_j18_receipt.json` and the equivalent j19 command with the two j19 filenames. Exact receipt hashes are in the proof and cold logs.
