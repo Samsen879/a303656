@@ -1,0 +1,34 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Block 31: 818545 terms through 4230241392, transfer=1, archived transcript SHA-256 99f621138e874aa5518874f929cea14d91e227be91d8b699f8d01c995eb48fae
+Block 30: 1546140 terms through 4230241392, transfer=1, archived transcript SHA-256 6bffaebbdb21fb76138b9686a81c7b7cbb2572be6b6c1f7d3dc32b8c0421cace
+Block 29: 1728039 terms through 4230241392, transfer=15144134338488199130133332364930728737, archived transcript SHA-256 89ce63659cd79a3c229fefff628ac27b32db73f120984bc5abcac7d230ed7524
+Block 35: 90949 terms through 4230241392, transfer=1, archived transcript SHA-256 043454ea9303e6323663b96e60e9e04cd64c963c1b8a4b19456bfacc62855881
+Block 32: 576013 terms through 4230241392, transfer=55432752090077377, archived transcript SHA-256 3ae43c86f78bb7376ccb700013d8d7d2df65c7569e2e898b9535978275f3c51e
+Block 33: 515380 terms through 4230241392, transfer=1, archived transcript SHA-256 f24987cf834630f6f9b74a932f8540b88c31c8cbb0753e41f98ffc005f79fe4b
+Block 29: 212 proof files
+Block 30: 190 proof files
+Block 31: 101 proof files
+Block 31 kernel lane complete
+Block 35: 12 proof files
+Block 35 kernel lane complete
+Block 32: 71 proof files
+Block 32 kernel lane complete
+Block 33: 64 proof files
+Block 30 kernel lane complete
+Block 29 kernel lane complete
+Block 33 kernel lane complete
+'D13PrimeFloor.inherited31_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.inherited31_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.inherited31_exact_window' does not depend on any axioms
+'D13PrimeFloor.inherited31_omitted_tail_rejected' depends on axioms: [propext, Quot.sound]
+'D13PrimeFloor.inherited29_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.inherited30_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.inherited_formerly_open_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.inherited_formerly_open_candidate_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.inherited29_omitted_tail_rejected' depends on axioms: [propext, Quot.sound]
+'D13PrimeFloor.inherited30_omitted_tail_rejected' depends on axioms: [propext, Quot.sound]
+'D13PrimeFloor.inherited32_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.inherited33_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.inherited35_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.original_candidate_inherited_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean 4.28.0 verified 14 declaration axiom checks
