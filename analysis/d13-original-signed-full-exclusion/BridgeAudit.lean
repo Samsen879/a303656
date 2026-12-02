@@ -1,0 +1,13 @@
+import BridgeControls
+
+#print axioms D13SourceBridge.original_physical_endpoints
+#print axioms D13SourceBridge.physicalExponent_mono
+#print axioms D13SourceBridge.index_bound_of_physical
+#print axioms D13SourceBridge.physical_window_iff_index_bound
+#print axioms D13SourceBridge.original_last_and_next
+#print axioms D13SourceBridge.native_checker_identity
+#print axioms D13SourceBridge.native_gate_check_from_equations
+#print axioms D13SourceBridge.reconstruct_candidate_allocation
+#print axioms D13SourceBridge.original_full_exclusion
+#print axioms D13SourceBridge.original_fold_omission_rejected
+#print axioms D13SourceBridge.original_stock_omission_control
