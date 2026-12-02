@@ -1,0 +1,98 @@
+A303656 independent theorem index | Wave 372
+
+#2911 verified at 88bb4741e99d2fbc7ddd538653e12347e487d74b,
+ordinary source subtree c4601aa2e045a2a94eb63378ef2c321b0424aee4.
+Direct antecedent #2905 0b4ecfac7ffad59610e327ef150637c4522e46ae,
+assembled from its public increment and #2901
+abcad7c9f7f7648eae00bb44e38af6c96dec5b22. The projected prefix is
+#2896 e5f5ee9c89a80cbbc119f7afe74525af57583a0d. The carried higher
+bridge includes #2885 d6e3bd2c6de7cfe1dd281085f32576d045dcea3d.
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d. Priorities
+#367, #356, #693, and #765-774 retain attribution and scope.
+Wave 363 remains held.
+
+For type (b,i,k) the mandatory first divisor factor is f=2^b*3^i*5^k.
+At fixed source d, phase x is possible only when its d parity agrees
+and a positive c in the actual c phase hits t-5^d modulo f. Every
+collision modulo r of that type satisfies the test because f divides
+r. I reconstructed the possible tags by iterating the joint residue
+state modulo 120 and f, including positive preperiod hits. The target
+law uses the actual joint (original phase, residue mod f) multiplicity.
+It is dependent even for type (4,0,0).
+
+For fixed d the projected 3-order ell gives at most the eligible
+contiguous source interval length divided by ell, plus one. A fixed
+c phase instead uses its count of c indices times gcd(4,ell)/ell,
+plus one. When the 3-adic valuation forces a single preperiod exponent,
+the same bounds apply. Split each adverse positive row at its third
+largest value lambda. The common incomplete-period payment is
+lambda once if any compatible positive tag is possible. The two
+excesses above lambda are paid only when their own tags are possible.
+Incomplete base-5 periods cost (h5-1+p5/4)*H, where H bounds a row.
+The joint target average J is increased by A*H/B from the two clock
+errors and genuine eligibility deletion. The resulting weighted
+near coefficient is (8/(5B)+3/B^2)*(J+A*H/B) plus the source remainder
+over N and the carried transient cost. Only the direct weighted second
+moment uses this positive filtered near payment. The signed comparator,
+first lower and all other weighted second charges agree at equal B.
+
+Controls include f=9: c=d=1 realizes residue 8 from a positive
+preperiod, while the stable 3-cycle at d=1 omits it. For f=16 the two
+tag-28 labels (1,2) and (1,4) have the same d parity but residues 12
+and 4. In the actual near band r=7^5=16807, ord_r(3)=14406, whereas
+the ambient period at lcm(120,r) is 28812. The eligible row at
+U=3^14407+25 has collisions with target 28 at c=1 and c=14407, d=2,
+with tags 28 and 52 and positive loss. The wrong ambient count
+14407/28812+1 is below two. The independent controls at U=180,361,723
+also check actual source rows, the joint target average, both original
+shift-28 tags, and shift 6 with tag 86.
+
+Directed enclosures in units of 10^-18
+
+ B       support ledger room         finite quotient comparator
+233280   [-1738653,-1738652]          [6855994508390,6855994508391]
+233281   [9590004,9590005]            [6856099479845,6856099479846]
+
+The positive filtered near charge at B=233281 is in
+[1658297149449,1658297149450]. At q=18 it drops from
+[2920114905708,2920114905709] to [1475509285932,1475509285933].
+I independently recomputed all eight target-cycle means and all eight
+positive typed payments at that floor. The q=17 analytic guard and the
+q=18,19,20 block joins pass, followed by the carried q=21 bridge.
+Nonnegative inverse-B error terms give within-block monotonicity.
+The #2905 unfiltered support thresholds 378559/378560 replay exactly.
+
+For every real X>=2^233281, each of (0,floor X] and
+(floor X,floor(2X)] has strictly over 86.8% represented within
+8 mod 60 and its actual finite weighted quotient improves strictly.
+The class denominator is floor((U-8)/60)-floor((L-8)/60). The
+physical moments retain W=U-L, and quarter-offset controls recover both
+integer floors. The certified lower fraction at B=233281 lies in
+[0.868000003672000856,0.868000003672000857].
+The adjacent failure is a failure of this fixed directed certificate.
+The comparator-only #2901 onset 2^182299, the global s=65 density
+result, and the pointwise conjecture retain their separate scopes.
+
+All 16 public increment blobs match Git hashes. The exact assembled
+#2905 tree passes its 80-file manifest. #2911 reconstructs 88 checked
+files, with 75 inherited files and 13 increment files including six
+predecessor aliases. A fresh replay exactly matched its 18,564-byte
+published transcript. The independent run reconstructed the new
+phase-residue quantities using frozen kernels and carried analytic
+bounds. It matched 37 directed enclosures using prior independent
+endpoint code, without importing the new producer checker.
+
+SHA-256 #2905 assembled manifest
+f65d39a18b0d34b2d007987719aecfe102f15421fe61ed61d8efe4dd7a0da8dc
+SHA-256 #2911 assembled manifest
+5df9c6726928678c201aa7a112e2233c1c51d0a982bea7d593f706ec67b6cabf
+SHA-256 #2911 published and fresh replay
+0b06b1e32a21bf34cbc3df64c1694e99e6a8feeacad0c466e8b71b3ea26d649f
+SHA-256 independent checker
+c7153ce2b36eb5097d2040b7525f0135643185722a22e6971b1ff6c00f638cfb
+SHA-256 independent scratch output
+d01fa43c4d2945daf605fe2acf36dbb2c6c56182458cd8a4711d7f4603e7205f
+Local replay entry:
+python3 -IB -u wave372-input/independent.py wave364-input wave370-input
+
+Plain-text delta. No raw archive writes, native sweep, or GitHub changes.
