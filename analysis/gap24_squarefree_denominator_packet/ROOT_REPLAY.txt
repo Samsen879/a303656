@@ -1,0 +1,13 @@
+s-pivot     3, g=1, shared part  1, active marks  8, shared lift digits  1
+s-pivot   435, g=1, shared part  5, active marks 12, shared lift digits  3
+s-pivot  2379, g=1, shared part 13, active marks  8, shared lift digits  4
+s-pivot  7995, g=1, shared part 65, active marks 12, shared lift digits 12
+t-pivot   218, g=1, shared part  1, active marks 16, shared lift digits  1
+t-pivot  1730, g=1, shared part  5, active marks 12, shared lift digits  3
+t-pivot  3458, g=1, shared part 13, active marks 16, shared lift digits  4
+t-pivot   650, g=1, shared part 65, active marks 12, shared lift digits 12
+s-pivot  -435, g=1, shared part  5, active marks 12, shared lift digits  3
+t-pivot  -650, g=1, shared part 65, active marks 12, shared lift digits 12
+t-pivot    -2, g=3, shared part  1, active marks  6, shared lift digits  1
+PASS: D=65, both charts, all shared strata, both signed arguments and native phases
+PASS: optional 17 signed factor 163/187, admissible harmonics, and literal endpoint atoms
