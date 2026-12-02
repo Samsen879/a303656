@@ -1,0 +1,43 @@
+{
+  "baseline": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "archives": {
+    "order_caps": "0bee3ac31bb7f3f34269f966343ac4fc77e6232e593df69c0758ec9084ecc957",
+    "stock_split": "2a180a5d7f91c7adfda6e75a5f76c9b4f38aeaf386200cd9d1a7c58d2bc329d1",
+    "gaussian": "ee89362635326c260b76a894c75c7d6f677062e4d4c8ab2214717f7d018cad3d"
+  },
+  "archived_members": {
+    "mixed_verifier": "233f99a625f591e7f742f6304b6245c0c87a4733733f77f13960cabc82f215b6",
+    "mixed_proof": "7c680d14767288dd7883d4fcb0405cceac367447c5290a95e0785f9995f2b46a",
+    "weighted_proof": "c74fdffe29017ba0c9922671073ad7078219b71617ff216c9c1ae9aba407b120",
+    "caps_proof": "5db6a4354b63a424a4e99d40070bf948f6d4c3eb476614574416e07569f95cf2",
+    "AnchorData.lean": "fd168b53b5dc89e6a0064879056acf8c1c24d0dcabf5dfb78f19ca28db29a87e",
+    "StockData.lean": "5f073646dbe228e43f564218d777e85a36fe54068fd66931ef775584bc97047c"
+  },
+  "source_audit": {
+    "j12_verifier": [
+      "D13_fixed_U_qp3_j12_public_source/verify_qp3_j12_full.py",
+      "47707411375aa5ff717852354758957cabe6366a5413e6138dc6919bc2d64cd6"
+    ],
+    "j10_wrapper": [
+      "a303656-codex-audit/updates/wave-348/sources/2785/verify_j10.py",
+      "56d4df0a60bed777d1215fdde910ee84981c8a15e6064a3f591ff33cb3b126cb"
+    ],
+    "intervals_proof": [
+      "a303656-stage-d13-qp3-signed-intervals/PROOF.md",
+      "cb0e6cfc04faec98b2c6996b9e98e0b3e0cf1f28b59be76cdb054f144c9324f1"
+    ],
+    "intervals_verifier": [
+      "a303656-stage-d13-qp3-signed-intervals/verify_qp3_intervals.py",
+      "cf4386ad5065cf471e7515736c23143f96652aaa38289d010c68382b8f1864df"
+    ],
+    "cross_phase_proof": [
+      "a303656-stage-d13-cross-phase/PROOF.md",
+      "d9af0058208bc55b994dff6dc6607a7d61282177a95d70f4dee7749421a2c295"
+    ]
+  },
+  "prior_background": {
+    "D13-original-gate19-implication.zip": "640500f23392129885081dfbdae4bb8a6b940d0565e9012ef3b8ff7ce1321eca",
+    "D13-original-both-late-gates.zip": "3d442e1d52989e1e600bcef23ed23436e7ed5517c8997687645b877ec68a96c3",
+    "D13-original-sign1-complement-gcd.zip": "c8432678c133896b265df6d0dafa82a819c6188ab77313dd7c52335f3c879600"
+  }
+}
