@@ -1,0 +1,152 @@
+A303656 theorem index | Wave 409 | Original signed D13 j=9 key (693617,17)
+
+Verified #3056 at 75e87bd4c609526b75b59a12cf36723983299708
+against frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+The original fixed-U, low-s, signed qp3 key (693617,17) is excluded.
+The pinned original 74-key ledger goes from 39 open to 38. The #3052
+record for this key was a cover-only control with zero stock tests.
+
+Exact census
+  Original closed u interval:
+    [197383160828011318234475, 201628153655262053371237]
+  E = 30662904009686992574580179559081329; e=Eu.
+  e=17 mod 32 and e=772140047 mod 3^19. These imply u=1 mod 32
+  and mod 9. All bands have stride 12013134522912.
+  Of 140 disjoint occupied residue bands, 56 are fully caught by
+  inherited covers at 30 or 33 and contain 19,788,307,363 addresses.
+  Block 31's inherited smaller-factor cover does not apply to this
+  key's signed residues. The initial census is 49,470,768,408.
+
+  Cover     Bands  Signed before gates  Nine      +7,13     +29     +53    +43
+  {29}         70       24,735,384,204  401,461  317,393  109,156  49,440 18,569
+  {29,32}      14        4,947,076,841   80,097   63,192   21,846   9,864  3,667
+
+  Each of the 84 band product gcds and both group product gcds is 1.
+  The independent tree fold, all 22,236 scalar gcds, candidate-index
+  hashes, mod-43 histograms and stock stream hashes match the receipt.
+  SHA-256 of each group's lowercase hex product residue:
+    {29}    80d5181f7336a1b8ba42b2c8c349df7e86ccf2db11827a60f0cf34797afb6ee5
+    {29,32} 9c68089f0ea9ab63b9d16ae589228bfc348205d40997ada87feebb4ef40302ee
+
+Independent argument
+  Recomputed both closed height cuts by adjacent-integer comparisons
+  on the signed trace at the two bridge ends. Inverted the k bounds
+  exactly, then divided by E with the lower ceiling and upper floor.
+  Reconstructed the dividend and checked its full original stock
+  partition, the overheight block-28 primality certificate, and the
+  primality and height exclusion of the other marked cofactor p2.
+  Every prime factor of an actual residual u is in one of the six
+  pinned stocks. Exhaustiveness here uses the original qp3 allocation
+  and the inherited certified residual prime floor 296728550909.
+  The bounds E<EL and E*floor^3>EU force one or two factors counting
+  multiplicity. The exact order at every prime of each stock follows
+  from the order congruence and the proper-divisor gcd tests.
+
+  Enumerated all 323 residue labels in u independently of the
+  projection receipt. For each compatible CRT class the six singleton
+  and 21 unordered pair labels were tested by the exact order gcd and
+  multiplicative floor. Both orientations of different blocks were
+  tested using both lower prime floors and the smaller-factor sqrt
+  ceiling. For the fixed key every selected start is the first class
+  address in the original interval. Transferred exclusions use full
+  subset inequalities against gap-free inherited progressions.
+  The live allocation union is
+    (29), (29,29), (29,31), (29,32), (29,33), (29,35), (31,32), (32,35).
+  Every still-possible orientation intersects its band-specific
+  cover. Unit gcd with the corresponding stock product excludes the
+  whole candidate, even for repeated-block allocations.
+
+  At 17, v17(E)=1 and v17(N)=2. For w=(E/17)u, the trace is
+  17*(g*(N/17^2)*w^(-1)-13H*w) mod 17^3. The lower square is
+  9 mod 17. Read the upper square only after dividing by 17^2.
+  The allowed u classes are 1,2,4,6,8,9,11,13,15,16 mod 17.
+  At 43 the unit-square test uses the actual e class, which is 4u.
+  Rebuilt the inherited mod-41 simultaneous-zero exclusion too.
+  For the sparse join, split the nine wheel primes differently from
+  the source, into moduli 11897831 and 20157877, in the absolute u
+  coordinate. Intersected lifted residues with every original closed
+  band; a bounded direct check around each recorded location also
+  matched. Separately, the pinned producer product-only replay
+  reproduced the exact receipt bytes.
+
+Adverse controls
+  In genuine band r=35, deleting 29 misses singleton (29). Deleting 32
+  misses (31,32) and (32,35). Omitting r=6 loses 353,362,631 original
+  signed progression addresses, including 236 final sparse candidates.
+  In band r=6 at index 1,594,481, u=6 mod 43 but e=24 mod 43. The
+  radicands (29,16) reject. An untranslated gate would admit it.
+  At index 7,053,830, u=41 and e=35 mod 43. The radicands (17,4)
+  pass, whereas the untranslated gate rejects. Both coordinates
+  satisfy signed height, survive through mod 53 and have nonzero
+  literal N mod e. They test the gate, not representation.
+
+Exact source and dependencies
+  Repository-relative source at #3056:
+    analysis/d13_j9_693617_17_full_multicover
+  SHA-256 of README.md, replay.py, receipt.json and SHA256SUMS:
+    2e5ebe51c7d6c339712114ab43cd9ed19e5504a4bbf9d9395dcb7fe002004499
+    37fb40c40c667655e98d14c9a94539dd890f23a20b8aea0791ec7462ecada993
+    cae6fbf6ea47a942eb281e49d618a11f338dae0d7094e0daaaa5e84c97c20487
+    3cf0365bbd8fa82ee5d2789c0b5ca96d36c5a5c1a8108a51dfe6368c27544fc3
+  #3052 af06b8274c8bc7d84f48cabd62e31c755360f34d
+    analysis/d13_j9_band_stock_cover
+    receipt 1068091a8934d611bdf1375f7f27b6000bfe3e58b60d7a4df6fc103987c3bfae
+    replay  b3c9dfbee265030c0aead358740872dea23bb45769d092776cf06f77d744460a
+  Carried ledger and necessary gate chain, in order:
+    #3035 ede7da1bda819f97ee223f54491f6be134cbf4a0
+    #3038 cb142b18c2ef21124aa16a7814f331f4ce094673
+    #3041 26fec61841e5412bdab24be36d6081d514874401
+    #3044 ccd6b651e4bad6a12ea0daae49f184a7801a2620
+    #3048 2464998aead03bf2b920cac90b03c771af8e0e91
+    #3052 af06b8274c8bc7d84f48cabd62e31c755360f34d
+  #3035 inherits the sparse closures #3024/#3027, #3031 and #3033
+  from #3021 afce35094cbf8d84491ebf1eda56d9ed6b516f84.
+  #3027 77c7a00e8d28a0690f9e5175dfe4c0d9ab576176
+  #3031 a3a57cd304f7408fdf56d6f6b37eea5b3f875337
+  #3033 678122d17140f41790d4c2ba4cf21234da04596c
+  Original cover/decomposition inputs:
+    #2757 1f6e8c7e1b17e6c2e4c2aca395774fa748e42a10 (projection, floor)
+    #2947 b3504c69eaf7798572dece790247bc54cc5cc339 (stocks, signed route)
+    #2984 588da7b3ceb1565da717af69d9551723bcea9454 (block 30)
+    #2968 f5627d0e43a83b5bd25fe0f29c7759d389a0a5cc (block 31)
+    #2988 23bdadf34e1cb363b71da8996e6250a1bf5afd5d (bounds, block 33 lanes)
+    #3016 1a43c693f52966548e453250017e3fd3d3be2db7 (block 33, handoff)
+  The verifier pins every file it reads at the top of its source.
+  It rechecks the inherited interval seams and authenticated unit
+  folds. The floor products and old engine products are inherited
+  premises. No large progression or raw native engine was rerun.
+  The only imported arithmetic routine is the pinned #3038 anchor
+  reconstruction. Its exact output feeds the separate gate checks.
+
+Remaining pinned keys (38)
+  (1,1) (17,1) (17,17) (97,1) (97,17)
+  (193,1) (289,1) (289,17) (769,1) (769,17)
+  (1649,1) (1649,17) (3281,1) (3281,17) (9809,1)
+  (9809,17) (13073,1) (13073,17) (16417,1) (16417,17)
+  (18721,1) (18721,17) (28033,1) (28033,17) (40801,1)
+  (55777,1) (55969,1) (55969,17) (74593,1) (110993,1)
+  (110993,17) (111361,1) (149873,17) (166753,1) (222241,1)
+  (318257,17) (443713,1) (443713,17)
+  Canonical sorted key list SHA-256:
+    f10534d44f5ad4eecaec2a29563519be8f7fb4f6b1f6b620b744c24deab3821c
+  This is the #3056 ledger snapshot. The historic priority lines
+  #367, #356, #693 and #765 through #774, and the explicit-onset
+  frontier, remain unchanged.
+
+Replay
+  python3 -B wave409-input/independent.py \
+    --inputs D13_j9_scope_transfer_work \
+    --scope D13_j9_scope_transfer/scope.json \
+    --prior 3035=D13_j9_next166753_sparse \
+    --prior 3038=D13_j9_951473_two_gates \
+    --prior 3041=D13_j9_post3038_sparse_transfer \
+    --prior 3044=D13_j9_post3041_depth_one \
+    --prior 3048=D13_j9_post3044_prime43 \
+    --prior 3052=D13_j9_post3048_stock_cover \
+    --prior 3056=D13_j9_post3052_693617_multicover
+
+  Any names for the local input folders work. #3021 INPUTS.md
+  gives the original compact file names and immutable paths.
+  Use signed-route.json from #2947 under that alias and each named
+  prior receipt. The standard-library-only replay needs no raw
+  engine outputs. No repository or remote writes were made.
