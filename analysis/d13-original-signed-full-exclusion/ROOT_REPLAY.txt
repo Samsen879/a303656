@@ -1,0 +1,147 @@
+Bridge.lean: OK
+BridgeAudit.lean: OK
+BridgeControls.lean: OK
+DEPENDENCIES.json: OK
+README.md: OK
+Window.lean: OK
+WindowData.lean: OK
+extract_window.py: OK
+lean-toolchain: OK
+prepare.py: OK
+replay.sh: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Lean-only replay uses the pinned upstream reductions.
+'ClipLedger.check_chain_iff' depends on axioms: [propext]
+'ClipLedger.chain_start_le_stop' depends on axioms: [propext, Quot.sound]
+'ClipLedger.clip_bounds' depends on axioms: [propext, Quot.sound]
+'ClipLedger.chain_ordered_disjoint' depends on axioms: [propext, Quot.sound]
+'ClipLedger.chain_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClipLedger.chain_unique' depends on axioms: [propext, Quot.sound]
+'ClipLedger.ordered_perm' depends on axioms: [propext, Quot.sound]
+'ClipLedger.whole_check_iff' depends on axioms: [propext, Quot.sound]
+'ClipLedger.coverage_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClipLedger.coverage_end_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClipLedger.whole_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClipLedger.every_clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClipLedger.every_index_exactly_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReceiptFold.exactProduct_append' depends on axioms: [propext]
+'ReceiptFold.modProduct_exact' depends on axioms: [propext, Quot.sound]
+'ReceiptFold.modProduct_append' depends on axioms: [propext, Quot.sound]
+'ReceiptFold.gcd_modProduct' depends on axioms: [propext, Quot.sound]
+'ReceiptFold.dvd_exactProduct_of_mem' depends on axioms: [propext]
+'ReceiptFold.nonunit_of_shared_divisor' depends on axioms: [propext, Quot.sound]
+'ReceiptFold.nonunit_of_superset' depends on axioms: [propext, Quot.sound]
+'ReceiptFold.no_inverse_of_superset' depends on axioms: [propext, Quot.sound]
+'ReceiptFold.adjacent_compose' depends on axioms: [propext, Quot.sound]
+'ReceiptFold.checkWholeProduct_iff' depends on axioms: [propext, Quot.sound]
+'ReceiptFold.reportUnit_iff' depends on axioms: [propext, Quot.sound]
+'ReceiptFold.reportUnit_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReceiptFold.reportUnit_none_of_missing_clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReceiptFold.reportUnit_none_of_shared_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StockCover.checkCover_iff' depends on axioms: [propext, Quot.sound]
+'StockCover.shared_prime' depends on axioms: [propext, Quot.sound]
+'StockCover.witness_rejects_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StockCover.wholeUnit_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RouteKernel.checkIncidence_iff' depends on axioms: [propext]
+'RouteKernel.affine_mod_period' depends on axioms: [propext]
+'RouteKernel.index_projects' depends on axioms: [propext, Quot.sound]
+'NativeD13.gate_table' does not depend on any axioms
+'NativeD13.rule_table' does not depend on any axioms
+'NativeD13.window_and_period' depends on axioms: [propext]
+'NativeD13.actual_incidence' does not depend on any axioms
+'NativeD13.lanes_of_matching_index' depends on axioms: [propext, Quot.sound]
+'NativeD13.early_lifts' does not depend on any axioms
+'NativeD13.live_lane_has_native_index' depends on axioms: [propext, Quot.sound]
+'NativeD13.edges_exact' depends on axioms: [propext]
+'NativeD13.native_cover' depends on axioms: [propext]
+'NativeD13.block31_bits' does not depend on any axioms
+'NativeD13.omitted_route_rejected' depends on axioms: [propext]
+'NativeD13.missed_route_false_cover' depends on axioms: [propext]
+'PrimewiseOrder.prime_factor_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimewiseOrder.prime_divisor_eq' depends on axioms: [propext]
+'PrimewiseOrder.prime_divides_mul' depends on axioms: [propext, Quot.sound]
+'PrimewiseOrder.checkPrime_iff' depends on axioms: [propext, Quot.sound]
+'PrimewiseOrder.prime_divisor_mem_product' depends on axioms: [propext, Quot.sound]
+'PrimewiseOrder.checked_factorization_support' depends on axioms: [propext, Quot.sound]
+'PrimewiseOrder.power_multiple' depends on axioms: [propext]
+'PrimewiseOrder.power_remainder' depends on axioms: [propext]
+'PrimewiseOrder.least_period_dvd' depends on axioms: [propext, Quot.sound]
+'PrimewiseOrder.exact_order_of_prime_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimewiseOrder.one_mod_divisor' depends on axioms: [propext]
+'PrimewiseOrder.divides_sub_one_of_residue_one' depends on axioms: [propext, Quot.sound]
+'PrimewiseOrder.exact_order_of_stock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimewiseOrder.ExactOrder.least_positive' depends on axioms: [propext]
+'PrimewiseOrder.powMod_exact' depends on axioms: [propext, Quot.sound]
+'PrimewiseOrder.normalized_minus_one_exact' depends on axioms: [propext, Quot.sound]
+'PrimewiseOrder.gcd_normalized_minus_one' depends on axioms: [propext, Quot.sound]
+'PrimewiseOrder.checkStockCertificate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimewiseOrder.square_step_exact' depends on axioms: [propext]
+'PrimewiseOrder.power_by_bits_exact' depends on axioms: [propext]
+'PrimewiseOrder.check_power_sound' depends on axioms: [propext, Quot.sound]
+'PrimewiseOrder.check_reduction_sound' depends on axioms: [propext, Quot.sound]
+'PrimewiseOrder.check_binary_stock_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeBlock31.exact_inputs' depends on axioms: [propext]
+'NativeBlock31.exact_power_rows' does not depend on any axioms
+'NativeBlock31.block31_accepted' depends on axioms: [propext]
+'NativeBlock31.block31_primewise_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeBlock31.omitted_prime_rejected' depends on axioms: [propext]
+'NativeBlock31.changed_residue_rejected' depends on axioms: [propext]
+'D13Conditional.whole_unit_excludes_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Conditional.live_edge_mem' depends on axioms: [propext, Quot.sound]
+'D13Conditional.native_identity' does not depend on any axioms
+'D13Conditional.selected_modulus_is_block31' does not depend on any axioms
+'D13Conditional.native_clip_bound' depends on axioms: [propext]
+'D13Conditional.candidate_prime31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Conditional.whole_unit_excludes_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClipLedger.mem_expandRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClipLedger.mem_expand_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClipLedger.expand_nil' does not depend on any axioms
+'ClipLedger.chain_expanded_ids' depends on axioms: [propext, Quot.sound]
+'ClipLedger.whole_expanded' depends on axioms: [propext, Quot.sound]
+'D13FullProofs.rank_identity' does not depend on any axioms
+'D13FullProofs.modulus_eq' does not depend on any axioms
+'D13FullProofs.native_cover' depends on axioms: [propext]
+'D13FullProofs.block31_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FullProofs.final_short_clip' does not depend on any axioms
+'D13FullProofs.full_geometry' depends on axioms: [propext, Quot.sound]
+'D13FullProofs.expanded_original_ids' depends on axioms: [propext, Quot.sound]
+'D13FullProofs.full_modular_fold' does not depend on any axioms
+'D13FullProofs.whole_gcd_one' does not depend on any axioms
+'D13FullProofs.actual_whole_report' depends on axioms: [propext, Quot.sound]
+'D13FullProofs.actual_conditional_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FullProofs.omission_fold' does not depend on any axioms
+'D13FullProofs.omission_geometry' depends on axioms: [propext, Quot.sound]
+'D13FullProofs.missing_last_clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FullProofs.omitted_last_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Gate17.unit_of_stock_divisor' depends on axioms: [propext]
+'D13Gate17.stock_residue_control' does not depend on any axioms
+'D13Gate17.native_F_unit17' does not depend on any axioms
+'D13Gate17.native_coefficients17' depends on axioms: [propext]
+'D13Gate17.gate17_inverses' does not depend on any axioms
+'D13Gate17.gate17_entries' depends on axioms: [propext, Quot.sound]
+'D13Gate17.gate17_matches_original' does not depend on any axioms
+'D13Gate17.gate17_of_equations_unit' depends on axioms: [propext, Quot.sound]
+'D13Gate17.gate17_of_original_equations' depends on axioms: [propext, Quot.sound]
+'D13Gate19.native_progression_passes19' depends on axioms: [propext, Quot.sound]
+'D13Gate17.native_both_late_gates' depends on axioms: [propext, Quot.sound]
+'D13Gate17.native_signed_exponent' depends on axioms: [propext, Quot.sound]
+'D13Gate17.native_signed_root_check' does not depend on any axioms
+'D13Gate17.native_reads17_checked' does not depend on any axioms
+'D13Gate17.native_gates_independent' does not depend on any axioms
+'D13Gate17.synthetic_support_positive' depends on axioms: [propext, Quot.sound]
+'D13Gate17.synthetic_support_necessary' does not depend on any axioms
+'D13SourceBridge.original_physical_endpoints' does not depend on any axioms
+'D13SourceBridge.physicalExponent_mono' does not depend on any axioms
+'D13SourceBridge.index_bound_of_physical' depends on axioms: [propext, Quot.sound]
+'D13SourceBridge.physical_window_iff_index_bound' depends on axioms: [propext, Quot.sound]
+'D13SourceBridge.original_last_and_next' depends on axioms: [propext, Quot.sound]
+'D13SourceBridge.native_checker_identity' does not depend on any axioms
+'D13SourceBridge.native_gate_check_from_equations' depends on axioms: [propext, Quot.sound]
+'D13SourceBridge.reconstruct_candidate_allocation' depends on axioms: [propext, Quot.sound]
+'D13SourceBridge.original_full_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13SourceBridge.original_fold_omission_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13SourceBridge.original_stock_omission_control' depends on axioms: [propext, Quot.sound]
+Cold Lean replay and declaration audit passed (130 declarations).
+Original (1,1): [0,16001), 14 original plan groups, exact whole report true
+Block 31 cover true, certified order 5168, whole gcd 1
+Missing clip 16000: covered gcd 1, whole report accepted false
