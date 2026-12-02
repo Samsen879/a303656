@@ -1,1 +1,55 @@
-IyBGcm96ZW4gSDkxIHNwZWN0cmFsIGFuY2hvciBhbnRpY2hhaW5zCgojIyMgRXhhY3QgdW5pb24gY3JpdGVyaW9uCgpVc2UgbGl0ZXJhbCBcKEUsU1wpLCBcKGc9XGdjZChFLFMpXCksIFwoQz1TLyg2NTdnKVwpLCBcKGQ9Qy8yNzVcKSwgYW5kIFwoSD01MjE1NTk1ZFwpLiBTZXBhcmF0ZSB0aGUgdHdvIDUtZXhwb25lbnRzOgpcWwpBXzEoaCk9Tl97NWh9L05faCxccXF1YWQgQV8yKGgpPU5fezI1aH0vTl97NWh9LFxxcXVhZCBCKGgpPU5fezExaH0vTl9oClxxdWFkKGhcbWlkIGQpLgpcXQpUaGVpciBwcmltaXRpdmUgZmFjdG9ycyBhcmUgcmVzcGVjdGl2ZWx5IFwoUl97NDVyfVwpLCBcKFJfezIyNXJ9XCksIGFuZCBcKFJfezk5c31cKSwgd2l0aCB0aGUgY29mYWN0b3IgZGl2aWRpbmcgXChoXCkuIEFuIGludGVydmFsIHF1b3RpZW50LCBzdWNoIGFzIFwoQV8xKGgpL0FfMShrKVwpIGZvciBcKGtcbWlkIGhcKSwgc2VsZWN0cyBleGFjdGx5IHRoZSBkaXZpc29ycyBvZiBcKGhcKSB0aGF0IGRvIG5vdCBkaXZpZGUgXChrXCkuCgpMZXQgXChXXCkgYmUgdGhlIGxjbSBvZiBhbnkgdW5pb24gb2YgdGhlc2UgYW5jaG9ycyBvciBpbnRlcnZhbCBhbmNob3JzLCBhbmQgbGV0IFwoVV8xLFVfMixVX0JcKSBiZSB0aGUgc2VsZWN0ZWQgY29mYWN0b3Igc2V0cy4gRm9yIHRoZSBsaXRlcmFsIHNpZ25lZCBkZWZlY3QgXChcRGVsdGFcKSwKXFsKXGJveGVke1xkaXNwbGF5c3R5bGUKXGdjZChcRGVsdGEsVyk9Clxwcm9kX3tcc3Vic3RhY2t7dFxtaWQgSCxcIHIsc1xtaWQgZCxcIGFcaW5cezEsMlx9XFxyXGluIFVfYVwgXHRleHR7b3J9XCBzXGluIFVfQn19ClxnY2QoUF90LFJfezlcY2RvdDVeYSByfSxSX3s5OXN9KS4KfQpcXQpBdCBhIHByaW1lIG9mIFwoXERlbHRhXCksIHRoZSBzaWduZWQgZ3VhcmQgYW5kIHRoZSB0d28gZGlzdGluY3Qgc3BlY3RyYWwgb3JkZXJzIGdpdmUgZXhhY3RseSBvbmUgcGh5c2ljYWwgbGFiZWwgYW5kIGV4YWN0bHkgdHdvIHByaW1pdGl2ZSBzcGVjdHJhbCBsYWJlbHMsIG9uZSBvbiBlYWNoIHNpZGUuIEEgc2VsZWN0ZWQgbGFiZWwgc3VwcGxpZXMgYXQgbGVhc3QgdGhlIGVudGlyZSBkZWZlY3QgdmFsdWF0aW9uLiBJZiBuZWl0aGVyIGxhYmVsIGlzIHNlbGVjdGVkLCBubyBhbmNob3Igc3VwcGxpZXMgdGhlIHByaW1lLiBUaGlzIHByb3ZlcyB0aGUgZXF1YWxpdHkgYXQgZXZlcnkgZGVwdGgsIGluY2x1ZGluZyB3aGVuIGRpZmZlcmVudCByYXcgYW5jaG9yIGludGVnZXJzIGhhdmUgb3ZlcmxhcHBpbmcgcHJpbWUgc3VwcG9ydCBlbHNld2hlcmUuIEZvciBhIHVuaXQgY2VydGlmaWNhdGUsIHRlc3RpbmcgdGhlIGFuY2hvcnMgaW5kaXZpZHVhbGx5IGFnYWluc3QgXChWX0NeLVwpIHN1ZmZpY2VzLiBUaGVyZSBpcyBubyBuZWVkIHRvIG1hdGVyaWFsaXplIFwoV1wpLgoKIyMjIFZlcmlmaWVkIGFudGljaGFpbnMgYW5kIHRoZWlyIGxpbWl0CgpUaGUgZW5kcG9pbnQgYm91bmRzIG9uIHRoZSBmaXhlZCB0cmFjZSBwb2x5bm9taWFsIGdpdmUKXFsKXGxvZ18yIEFfMShoKTwxOTJoLFxxcXVhZApcbG9nXzIgQV8yKGgpPDk2MGgsXHFxdWFkClxsb2dfMiBCKGgpPDQ4MGguClxdCkkgdXNlZCB0aGUgY29ycmVzcG9uZGluZyBjb25zZXJ2YXRpdmUgaW5kZXggY3V0b2ZmcyBhdCB0aGUgY29tbW9uIGJpdCBidWRnZXQuIEVhY2ggY3V0b2ZmIGlzIGJlbG93IFwoMTNcY2RvdDE3XGNkb3QyOVwpLCBzbyBpdHMgYWxsb3dhYmxlIGRpdmlzb3JzIGNvbnNpc3Qgb2YgXCgxXCksIHNpbmdsZSBwcmltZXMsIGFuZCBwcmltZSBwYWlycy4gVGhlIGZyb250aWVyIGNvbnNpc3RzIGV4YWN0bHkgb2YgdGhlIGFsbG93ZWQgcGFpcnMgYW5kIHRoZSBpc29sYXRlZCBzaW5nbGV0b24gcHJpbWVzLiBJdCBpcyB0aGUgdW5pcXVlIG1pbmltYWwgcHJpbmNpcGFsLWFuY2hvciBjb3ZlciBhdCB0aGF0IGluZGV4IGN1dG9mZjogYSBtYXhpbWFsIGRpdmlzb3IgaGFzIG5vIG90aGVyIHBlcm1pdHRlZCBtdWx0aXBsZS4KCnwgTGF5ZXIgfCBJbmRleCBjdXRvZmYgfCBDb3ZlcmVkIGNvZmFjdG9ycyB8IEZyb250aWVyIGFuY2hvcnMgfCBMYXJnZXN0IG1lYXN1cmVkIGFuY2hvciB8CnwtLS18LS0tOnwtLS06fC0tLTp8LS0tOnwKfCBGaXJzdCA1LXBvd2VyIHwgMSwzNjUgfCAxMDIgfCA4MyB8IDI1NCw5NzEgYml0cyB8CnwgU2Vjb25kIDUtcG93ZXIgfCAyNzMgfCA0MCB8IDM3IHwgMjUzLDQ3NSBiaXRzIHwKfCAxMS1zaWRlIHwgNTQ2IHwgNjMgfCA1NyB8IDI0OSwyNjYgYml0cyB8CgpUaGVyZSBpcyBhbHNvIGEgY29tcGFjdCBleGFjdCBwcm9kdWN0IGZvciB0aGUgdW5pb24gb2YgZGlzdGluY3QgbGFiZWxzIGluIG9uZSBsYXllci4gSWYgXChQXCkgaXMgaXRzIGVsaWdpYmxlIHNpbmdsZXRvbiBzZXQgYW5kIFwoXG1hdGhjYWwgRVwpIGl0cyBncmFwaCBvZiBhbGxvd2VkIHBhaXJzLCBhbmQgXChBXCkgZGVub3RlcyB0aGUgbGF5ZXLigJlzIGFuY2hvciBmdW5jdGlvbiwgdGhlIHByb2R1Y3QgaXMKXFsKQSgxKV57fFxtYXRoY2FsIEV8LXxQfCsxfQpccHJvZF97cFxpbiBQfSBBKHApXnsxLVxkZWcocCl9Clxwcm9kX3tce3AscVx9XGluXG1hdGhjYWwgRX0gQShwcSkuClxdCkEgcGFpciBjb250cmlidXRlcyBvbmNlLCBhIHNpbmdsZXRvbiBjb250cmlidXRlcyBcKFxkZWcocCkrMS1cZGVnKHApPTFcKSB0aW1lcywgYW5kIHRoZSBleHBvbmVudCBhdCBsYWJlbCBcKDFcKSBpcyBhbHNvIG9uZS4gVGhpcyBjb21wcmVzc2VzIHRoZSBsYWJlbCB1bmlvbiB3aXRob3V0IGFzc3VtaW5nIHRoZSBpbnRlZ2VycyBhdHRhY2hlZCB0byBkaXN0aW5jdCBsYWJlbHMgYXJlIGNvcHJpbWUuCgpNZXJnaW5nIHdpdGggdGhlIHByZXZpb3VzIFwoaD0xMDczXCkgYW5kIFwoaD02NDA5XCkgY2VydGlmaWNhdGVzIGdpdmVzIHNlbGVjdGVkIHNldCBzaXplcyBcKDEwMiw0MSw2NFwpLiBXaXRoIFwoRD0yXns4OX1cKSwgdGhlIG5ld2x5IG1lcmdlZCBzcGVjdHJhbCBjb3ZlcmFnZSBpcyBleGFjdGx5IFwoMjcxRC05MTUyXCkgZm9ybWFsIGJsb2NrcyBcKChhLHIscylcKSBwZXIgcGh5c2ljYWwgbGFiZWwuIFRoZSByZXNpZHVhbCBpcyBcKChELTY0KSgyRC0xNDMpXCkuIFRoZSBwcmV2aW91cyBwaHlzaWNhbCBzbGljZXMgXCh0XG1pZDM4NVwpIG9yIFwodFxtaWQyMjFcKSByZXRhaW4gdGhlaXIgc2VwYXJhdGUgYWxsLXNwZWN0cmFsIGNvdmVyYWdlLgoKKipMaW1pdGluZyBvYnN0cnVjdGlvbi4qKiBJbiB0aGUgcHJpbmNpcGFsLWFuY2hvciBtb2RlbCByZXN0cmljdGVkIHRvIFwoaFwpIHByb3BlciBpbiBcKGRcKSwgY292ZXJpbmcgYWxsIHBhaXJzIGV4Y2VwdCB0aGUgYWxsLXRvcCBzcGVjdHJhbCBwYWlyIGZvcmNlcyBhbiBhbmNob3IgXChoPWQvcVwpIG9uIGVhY2ggc2lkZSBmb3IgZXZlcnkgcHJpbWUgXChxXG1pZCBkXCkuIFRoZSBwYWlyIFwoKGQvcSxkKVwpIGZvcmNlcyB0aGUgbGVmdCBhbmNob3IsIGFuZCBcKChkLGQvcSlcKSBmb3JjZXMgdGhlIHJpZ2h0IG9uZSwgc2luY2UgXChkL3FcKSBpcyBtYXhpbWFsIHByb3Blci4gVGhpcyByZXF1aXJlcyAxNzggc2lkZS1zcGVjaWZpYyBhbmNob3JzIGlmIHRoZSAyNS1zaWRlIGlzIG1lcmdlZCwgb3IgMjY3IGlmIGFsbCB0aHJlZSBsYXllcnMgYXJlIHNlcGFyYXRlLiBFdmVuIHRoZSBjaGVhcGVzdCBmaXJzdC01LXBvd2VyIGFuY2hvciB0aGVyZSBoYXMKXFsKXGxvZ18yIEFfMShoKT4xODBoXGdlMTgwZC8xNzkyMz4yXns3NDZ9LgpcXQpUaGlzIGlzIGEgbG93ZXIgYm91bmQgZm9yIHRoYXQgc3RydWN0dXJhbCBjb3ZlciB1c2luZyBleHBhbmRlZCBwcmluY2lwYWwgYW5jaG9ycy4gVGhlIGFsbC10b3AgYmxvY2sgcmVtYWlucyBvdXRzaWRlIHRoZSB2ZXJpZmllZCByZWdpb24uCgoKVGhlIHR3byBwcmV2aW91c2x5IGNoZWNrZWQgc3BlY3RyYWwgY3V0cyBhcmUgaW5jbHVkZWQgdW5kZXIgc3BlY3RyYWwtc2xpY2VzLm1kLiBDb21waWxlIHdpdGggR01QLCBydW4gLi9mcm9udGllciAxLCAuL2Zyb250aWVyIDIsIC4vZnJvbnRpZXIgMCwgYW5kIGNvbXBhcmUgdGhlIGV4YWN0IGluZGVwZW5kZW50IHJvb3QgcmVjZWlwdC4gVGhlIHVucmVzdHJpY3RlZCBzdG9jayByZW1haW5zIG9wZW4uCg==
+# Frozen H91 spectral anchor antichains
+
+### Exact union criterion
+
+Use literal \(E,S\), \(g=\gcd(E,S)\), \(C=S/(657g)\), \(d=C/275\), and \(H=5215595d\). Separate the two 5-exponents:
+\[
+A_1(h)=N_{5h}/N_h,\qquad A_2(h)=N_{25h}/N_{5h},\qquad B(h)=N_{11h}/N_h
+\quad(h\mid d).
+\]
+Their primitive factors are respectively \(R_{45r}\), \(R_{225r}\), and \(R_{99s}\), with the cofactor dividing \(h\). An interval quotient, such as \(A_1(h)/A_1(k)\) for \(k\mid h\), selects exactly the divisors of \(h\) that do not divide \(k\).
+
+Let \(W\) be the lcm of any union of these anchors or interval anchors, and let \(U_1,U_2,U_B\) be the selected cofactor sets. For the literal signed defect \(\Delta\),
+\[
+\boxed{\displaystyle
+\gcd(\Delta,W)=
+\prod_{\substack{t\mid H,\ r,s\mid d,\ a\in\{1,2\}\\r\in U_a\ \text{or}\ s\in U_B}}
+\gcd(P_t,R_{9\cdot5^a r},R_{99s}).
+}
+\]
+At a prime of \(\Delta\), the signed guard and the two distinct spectral orders give exactly one physical label and exactly two primitive spectral labels, one on each side. A selected label supplies at least the entire defect valuation. If neither label is selected, no anchor supplies the prime. This proves the equality at every depth, including when different raw anchor integers have overlapping prime support elsewhere. For a unit certificate, testing the anchors individually against \(V_C^-\) suffices. There is no need to materialize \(W\).
+
+### Verified antichains and their limit
+
+The endpoint bounds on the fixed trace polynomial give
+\[
+\log_2 A_1(h)<192h,\qquad
+\log_2 A_2(h)<960h,\qquad
+\log_2 B(h)<480h.
+\]
+I used the corresponding conservative index cutoffs at the common bit budget. Each cutoff is below \(13\cdot17\cdot29\), so its allowable divisors consist of \(1\), single primes, and prime pairs. The frontier consists exactly of the allowed pairs and the isolated singleton primes. It is the unique minimal principal-anchor cover at that index cutoff: a maximal divisor has no other permitted multiple.
+
+| Layer | Index cutoff | Covered cofactors | Frontier anchors | Largest measured anchor |
+|---|---:|---:|---:|---:|
+| First 5-power | 1,365 | 102 | 83 | 254,971 bits |
+| Second 5-power | 273 | 40 | 37 | 253,475 bits |
+| 11-side | 546 | 63 | 57 | 249,266 bits |
+
+There is also a compact exact product for the union of distinct labels in one layer. If \(P\) is its eligible singleton set and \(\mathcal E\) its graph of allowed pairs, and \(A\) denotes the layer’s anchor function, the product is
+\[
+A(1)^{|\mathcal E|-|P|+1}
+\prod_{p\in P} A(p)^{1-\deg(p)}
+\prod_{\{p,q\}\in\mathcal E} A(pq).
+\]
+A pair contributes once, a singleton contributes \(\deg(p)+1-\deg(p)=1\) times, and the exponent at label \(1\) is also one. This compresses the label union without assuming the integers attached to distinct labels are coprime.
+
+Merging with the previous \(h=1073\) and \(h=6409\) certificates gives selected set sizes \(102,41,64\). With \(D=2^{89}\), the newly merged spectral coverage is exactly \(271D-9152\) formal blocks \((a,r,s)\) per physical label. The residual is \((D-64)(2D-143)\). The previous physical slices \(t\mid385\) or \(t\mid221\) retain their separate all-spectral coverage.
+
+**Limiting obstruction.** In the principal-anchor model restricted to \(h\) proper in \(d\), covering all pairs except the all-top spectral pair forces an anchor \(h=d/q\) on each side for every prime \(q\mid d\). The pair \((d/q,d)\) forces the left anchor, and \((d,d/q)\) forces the right one, since \(d/q\) is maximal proper. This requires 178 side-specific anchors if the 25-side is merged, or 267 if all three layers are separate. Even the cheapest first-5-power anchor there has
+\[
+\log_2 A_1(h)>180h\ge180d/17923>2^{746}.
+\]
+This is a lower bound for that structural cover using expanded principal anchors. The all-top block remains outside the verified region.
+
+
+The two previously checked spectral cuts are included under spectral-slices.md. Compile with GMP, run ./frontier 1, ./frontier 2, ./frontier 0, and compare the exact independent root receipt. The unrestricted stock remains open.
