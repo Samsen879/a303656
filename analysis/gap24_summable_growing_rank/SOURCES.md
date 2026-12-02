@@ -1,0 +1,7 @@
+# Source pins and exact replay
+
+- [#3080, quantitative fixed-rank localization, exact head 74a26c37bf13db41edd97b161033ebdb28d311b4](https://github.com/Samsen879/a303656/commit/74a26c37bf13db41edd97b161033ebdb28d311b4).
+- [#2276, original Brun bins and correction, Section 4](https://raw.githubusercontent.com/Samsen879/a303656/refs/heads/research/web4-o4-gap24-boolean-two-thirds/analysis/web4-o4-gap24-boolean-two-thirds/O4_round4_proof.md) and [#3032, signed extraction](https://github.com/Samsen879/a303656/commit/a963c7a587165003ef1a90d2931259d1d5b2578d).
+- [#3076, whole two-sided physical localization](https://github.com/Samsen879/a303656/commit/d124b1bc12e8955c6e9c625a02f187e5cd63c29a), [#3029, projected signs and lifts](https://github.com/Samsen879/a303656/commit/a5c7544a5d0cf779ea6e2ae7da4ba677259ac7d8), and [#2353, physical cuts and signed kernel](https://github.com/Samsen879/a303656/pull/2353/files).
+
+Run python3 -I -B replay.py. At v=32768 the exact native fixture uses the anchor 257 and marks 17, 29, 37, 41 in bin 1 and 5, 13 in bin 2. The checker evaluates the original signed polynomial by Boolean finite differences, independently of the shifted cutoff formula, and verifies cap and over-cap cases. It also checks native true divided forms, signed zero-mode normalization for all 128 projections, and both physical endpoint atoms. The proof of absolute summability is in PROOF.md.
