@@ -1,0 +1,24 @@
+{
+  "2564": {
+    "path": "sources/2564/D13_fixed_U_weighted_complement.zip",
+    "sha256": "c34f5af38cbeb7c3d6b16611b2e3dbfeddf24e85b7a7d6a3876aecf41d784d2f",
+    "members": {
+      "D13_fixed_U_192bit_order_factors.zip": "ef0be87670d83973e00a3e527cfcf0676347c667e0e8055a10759d63bdfc6e91",
+      "PROOF.md": "c74fdffe29017ba0c9922671073ad7078219b71617ff216c9c1ae9aba407b120",
+      "README.md": "05a1ac6f55331e2eef0261a034187dbf5cb43d73dc859ac271477c064f99e768",
+      "SHA256SUMS": "a736c4316d4b414f8855de526370e9b49d205b548860d225c9ab0fc8acf6614d",
+      "verify_weighted_complement.py": "6c85418e365c51f0495db8b228ce25e04c4f4c77cd4390daf6deafaf4800ac59"
+    }
+  },
+  "2572": {
+    "path": "sources/2572/D13_fixed_U_signed_height_phase.zip",
+    "sha256": "317f8863853a4bed1cf3655b26782e73124cd8bffb1c440c074bd1095306cb4f",
+    "members": {
+      "D13_fixed_U_weighted_complement.zip": "c34f5af38cbeb7c3d6b16611b2e3dbfeddf24e85b7a7d6a3876aecf41d784d2f",
+      "PROOF.md": "c91432fd2683d7f38da02d0f95465c00b450bec10d63bdfdc7d935568361d9fc",
+      "README.md": "78457d74a97cbf2547d23e84b221ec19f24b667dc88e5709bff140e5d0d0b802",
+      "SHA256SUMS": "25c8fbc1722f1cb1c6bb1670397c26662d236bfbb0bef7010f6f1576cdf4a543",
+      "verify_signed_height_phase.py": "c52bb512d5aa1227d321521a91a62652479ae10b26715c13fbdf552945db8c6b"
+    }
+  }
+}

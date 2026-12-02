@@ -1,5 +1,7 @@
 # 发布时增补
 
+**Wave 332.** Independent audit of adaptive Stepanov #2584/#2579, full earlier onset `2^(251·2^22)` and all true integer-prefix payments, plus #2585/#2577 complete original D=13 phase 49 and literal factor assignments. See [wave 332](wave-332/README.md) and [dependencies](followup-dependencies-332.json).
+
 **Wave 331.** Independently audited #2571/#2565 actual-anchor cyclotomic and finite-layer filtration, exact tail and denominators, plus #2572/#2564 original D=13 signed-phase and unique-axis results. The pinned L20 bounds are safe 7.9173000499723070%, physical 7.9140882777084039%; identical onset. See [wave 331](wave-331/README.md) and [dependencies](followup-dependencies-331.json).
 
 **Wave 330.** Independent checks of weighted hexagon #2560, antecedents #2558 and #2556, and exact fixed-U support costs #2559. Hexagon safe 8.7594332245356281%, physical 8.7562214522717250%, unchanged integer-window onset. See [wave 330](wave-330/README.md) and [dependencies](followup-dependencies-330.json). This is a pinned audit snapshot, not a project-wide maximum.
