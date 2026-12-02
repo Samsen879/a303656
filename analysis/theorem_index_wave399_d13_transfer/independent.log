@@ -1,0 +1,7 @@
+exact CRT progressions, prime orders, stock binds and inclusive endpoint controls PASS
+all 74 signed bands, all labels, both orientations and all projections PASS {'open': 54, 'previously_sealed': 1, 'empty': 5, 'transfer_closed': 14}
+seven closures via 31 [(205633, 17), (279089, 1), (318257, 1), (651169, 17), (1155169, 17), (1268081, 1), (1326817, 17)]
+seven closures via 30/33 [(6529, 1), (40801, 17), (149873, 1), (205633, 1), (222241, 17), (651169, 1), (1326817, 1)]
+open narrowed 43 removed 74837153510987
+sorted-orientation-only undercount controls [((17, 1), 273933425807570, 201845682173999), ((289, 17), 14417548726714, 11873275421999)]
+separate 633313,17 singleton 387009786, gated 68649185, and four paired classes 7447280 PASS

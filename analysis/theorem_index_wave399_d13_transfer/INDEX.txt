@@ -1,0 +1,132 @@
+A303656 independent theorem index, Wave 399
+D=13 fixed-U j=9 low-s signed cover transfer, receiver 1694572635
+
+Verified #3021 at afce35094cbf8d84491ebf1eda56d9ed6b516f84.
+The pinned 74-key corpus has 1 previously sealed key, 5 empty
+original projections, 14 newly excluded keys, and 54 open keys.
+Of the open keys, 43 have strictly fewer projected addresses.
+The transfer removes 74,837,153,510,987 necessary projection
+addresses apart from the old sealed key. These are exact finite
+projection counts, with actual divisibility and the two square
+tests still required for a candidate on an open key. Scope is
+limited to the 74 signed keys and their pinned factor family.
+Historical #367, #356, #693 and #765 through #774 carry forward.
+
+Immutable evidence, SHA-256
+  #3021 afce35094cbf8d84491ebf1eda56d9ed6b516f84
+    analysis/d13_j9_low_s_exact_cover_transfer
+    SHA256SUMS 663813c3a0fdc989a7b1420e8ddc6fc423985bc0561635718ea21b37b4cb4ba1
+    PROOF.md 07d15a6661704e9bc59bc7cff7240bffccf2d27f672eef028d61b5a942075e54
+    INPUTS.md 3d7a496a591d0ee81ea2d42c3e8168546ea39fab3ca7b0d711caa0e7997146b0
+    scope.json 0e4aabeae3d58042fdd08a97a90a2c5b8c4ea68edf40ab12944a633838c373a1
+    singleton.json cb157fc0f301dddc4082d63737f9385b4f173da6b1fd3498f6c6fdba7b62e679
+    replay.py 811620391e0a8e869732f40bab56aae7f8cf370c6353854cf6a1496e5d036fb7
+    singleton.py 76f2943d50aaa7017690e3acc870475b9cd840ac6193be9df06409cc3eba414e
+  Public inputs all matched the immutable pins in INPUTS.md.
+    #2757 1f6e8c7e1b17e6c2e4c2aca395774fa748e42a10, projection and floor
+    #2947 b3504c69eaf7798572dece790247bc54cc5cc339, stocks and optional route
+    #3016 1a43c693f52966548e453250017e3fd3d3be2db7, old handoff and 33 fold
+    #2988 23bdadf34e1cb363b71da8996e6250a1bf5afd5d, old signed bounds and lanes
+    #2984 588da7b3ceb1565da717af69d9551723bcea9454, block-30 fold and final tile
+    #2968 f5627d0e43a83b5bd25fe0f29c7759d389a0a5cc, block-31 fold
+    Decompressed projection SHA-256 82e0ef40d83058c0ca1f12aef98e6fb51f0e816da1769b31df046e119fe7d034
+    Inherited floor proof SHA-256 0bee3ac31bb7f3f34269f966343ac4fc77e6232e593df69c0758ec9084ecc957
+
+Original height and signed classes. For E=F*s the exact inclusive
+u limits are ceil(EL/E) and floor(EU/E). The two signed roots in
+the pinned projection and the 1+3^18 lift reconstruct u mod 32
+and mod 3^19, using E inverse in both. The lift yields L^2=3^18
+mod 3^19 since sigma=1 mod 3, and the same-sign root has unit
+sum with its competitor. With inherited prime floor B=296728550909,
+F*B^3>EU and F*max(s)<EL leave one or two residual factors counted
+with multiplicity. Each factor in block i is 1 mod its exact
+order O_i and at least the first such term at or above B.
+All 27 labels use this lower height and their gcd-of-orders class.
+
+Prime order and orientation. Independently checked coprimality
+of the six stocks, the power 3^O_i, and the gcd tests at every
+prime divisor of O_i. These force exact order at every prime
+of the stock. All O_i have 2-adic valuation 4. Outside block
+31 the orders are multiples of 9 and the primes are 1 mod 12.
+Reciprocity and Euler give 2*O_i dividing p-1, including p=1
+mod 32. On block 31, p=1 mod 4 and (3/p)=(p/3). Thus p mod 32
+is 1 or 17 according as p mod 3 is 1 or 2. For each ordered
+size orientation (i,j), independently computed the smaller
+cap min(isqrt(h_s),floor(h_s/ell_j)) and the larger cap
+floor(h_s/ell_i). A singleton uses h_s alone. Keeping only
+the sorted block orientation undercounts (17,1) as
+201845682173999 instead of 273933425807570, and (289,17)
+as 11873275421999 instead of 14417548726714.
+
+Full-subset semantics. Rechecked complete compact partitions,
+stock binds and exact AP endpoints for the three full unit
+covers. The required AP in each covered case starts no lower
+than the first certified address. The cap is compared to the
+literal inclusive stop. A control at each stop passes and a
+cap at the next address fails the containment rule. Block 30
+has residue 1 mod 5472 and ends at 373968203825665. Block 31
+has residue 56849 mod 93024 and ends at 373968869086193.
+A lone 31 factor or a 31 factor paired with a different
+block has this class only when (u mod 9,u mod 32)=(5,17).
+Block 33 has residue 1 mod 16416 together with one of its
+eight covered mod-17 classes. Reading p=u mod 17 requires a
+singleton or a partner whose order is divisible by 17, and
+the cap must fit that particular lane. Unit products exclude
+every eligible prime in the covered AP. No sampled point
+is used as evidence of a full exclusion.
+
+Independent CRT projection. Across all 74 keys, including the
+previously sealed one, reconstructed each archived band's base
+class and exact inclusive index interval by CRT, verified every
+archived deep label, and counted unions of integer intervals.
+Incomplete orientations remain until all active orientations
+on a band are caught. This independently reproduces every
+per-key before, after-31 and final count and all orientation
+lists. The totals before and after are 4,939,057,114,990,542
+and 2,903,433,334,646,412, including the old closure.
+
+New complete exclusions through block 31 alone:
+  (205633,17) (279089,1) (318257,1) (651169,17)
+  (1155169,17) (1268081,1) (1326817,17)
+New complete exclusions through blocks 30 and 33:
+  (6529,1) (40801,17) (149873,1) (205633,1)
+  (222241,17) (651169,1) (1326817,1)
+The five original empty projections are (193,17), (577,1),
+(577,17), (6529,17), and (55777,17).
+
+Key controls. (6529,1) drops from 4,204,474,310,867 to zero.
+The block-30 partner cases are caught in its full AP and the
+other relevant orientations have exactly covered block-33
+classes and caps. (55777,1) keeps 246,078,247,088 of
+492,156,494,172 necessary addresses, in mod-17 classes
+7,8,9,10 outside the old lanes. Its witness is a projection
+point. (1,1) has (u mod 9,u mod 32)=(4,1), so transplanting
+the old block-31 phase class would be invalid. It is unchanged.
+
+At (633313,17) the surviving block-31 singleton has 387,009,786
+necessary u addresses in one signed AP. Enumerating the exact
+mod-9 and mod-32 prime classes gives the four paired
+smaller-prime residues 25841, 31009, 62017, 87857 mod 93024,
+with 1,861,820 addresses each through cap 469922510755.
+Their 7,447,280 total is a different coordinate from the
+singleton. The old covered class eliminates the two orientations
+of the unordered mod-9 pair {1,5}. A pair cannot have x=y since
+squaring either block-31 mod-32 prime class gives 1, whereas u
+is 17. For each smaller x the cofactor width is at most
+15,668,194,388, below the exact stride 12013134522912.
+The optional unit-gate singleton refinement gives 140,730,832
+after the 11 gate, and 68,649,185 after the 11 and 41 gates,
+from 80 disjoint mod-451 index classes. The two branch counts
+do not add.
+
+Replay scope. Both published transcripts match byte for byte.
+The independent checker uses the ten exact public inputs plus
+the optional public signed-route JSON, and saved scope controls.
+The archived receiver projection, prior unit-product covers and
+the proved prime floor are inherited authenticated inputs. No
+native product address enumeration or engine replay was run.
+
+Local independent.py SHA-256
+526c62bf2c9fc476e9fb12991f903adec50b50b911a59faa78e6ea7318c8ad82
+Local independent.log SHA-256
+c6e8221d1f172932a1b717cc2894bf238839340611581e6b95e93e6d54ed76c7
