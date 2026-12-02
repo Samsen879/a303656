@@ -1,0 +1,1057 @@
+{
+  "main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "heads": {
+    "2787": "3358cbd9d9f83ba3ce8cd6b39e9a634c09c1719f",
+    "2788": "9f65ef1cf94edd0835b197f8437d0322f8406419",
+    "2789": "f22440bef4fc1e7b7ff5ce081f65f4f4475b5de0"
+  },
+  "upstream_pins": {
+    "2545": "b2dde4f8b091781936c7fc656dcfccc08d8316f8",
+    "2529": "3954415a46f0db6fdbf4cb9a6152d603aecb6073",
+    "2623": "6158cb21dc90a036e1ca2f34ae3afcf9071a33d4",
+    "2625": "cff04cb66b33f498c675644a082c10a63cb4b800",
+    "2627": "f3fd00fff029b3b4785a31c2983141f63e13ba79",
+    "2614": "41e497556caf81b8e26b2140f234f1ab5981fb3b",
+    "2619": "5d71669b8f167aa55280aee3e49d715f471b3a87",
+    "2613": "6ffb5474d89ae9382619792ad2ca43eea3d95543",
+    "2609": "89e5fd2e6ff40f471ceafa8ba2a8b3cbec1731f9",
+    "2610": "ccaf7da9141cbcf4eda09a0a6a26b4d51d6f6b35",
+    "2612": "825afd3ff6a694d90c60331a2d0895161dcc7d59",
+    "2605": "9424aa427fd11efaf9a12e03e1082d667c40597c",
+    "2606": "244af2fae57375acdca1f14cd390a8af69e0ded8",
+    "2602": "d8960315cc51d78c4080fa1846d15fa7d7b42083",
+    "2598": "a6ac56a20fb4149eeffcbd45b1b8fc13e2418f9b",
+    "1548": "635fd6d6e473fec8aa9da730e89c61599eefafb4",
+    "2214": "538f323a0cb45a67421905ebdae3b4b61383e5e6",
+    "2591": "4b9b3c246f5b4b3e413cc25006a74cd57d37baf7",
+    "2597": "648a38209f34440024a3b74fd08f4af945a9e8f6",
+    "2596": "d064260d7602b2f48067bf65a894e5630a738826",
+    "2594": "4e5a99771d7a782c6bed7683ef6dba7b910a1f7d",
+    "2584": "790918fb93e40cd8e42f7fdbad2f5449f56daa8a",
+    "2579": "3950c4be33fc185ce0783dd4af8f604df910d729",
+    "2585": "415b33a42f4ae7d56278ee5a464d7fbfd4c790f7",
+    "2577": "7029c9801df9c3a39e095af3d15313d963fb3e1e",
+    "2571": "587770ed33e91444e50910330107d05d0123a66a",
+    "2565": "51be68500087ab286989bbe6ce79082b4171fc79",
+    "2572": "a5e42aaea543c3f60ce631fd156bfad92eccd244",
+    "2564": "86c81807287d733f8674ce4cd77e1a486846dd1a",
+    "2560": "f325c17cc9fb90c74a129c3ffc346245afd73f85",
+    "2558": "ee2d3836eb073a375bb071ed6b11903d15fc1183",
+    "2556": "cf7ba210a0b9397fb3a311e0e6f4c9e3b0d9b95c",
+    "2559": "6b9f787a0537df6aead63e260c3a18f112a36e0a",
+    "2550": "a504a6f23a88e01c62ad47e672f1009bacb872a4",
+    "2554": "01a0df01913453e66928a741660418b629c04e9c",
+    "2637": "67ee32648cffd8ed4fd929fecf1aaf3f8f3c3b81",
+    "2631": "1e84cf071810714dfd7acfd4c1b49e6a8d959d3f",
+    "2634": "7d20c9f255b114afa703906c78d8859fb8d34a5f",
+    "2632": "a62d2ad5409f85180563ae8677077f6be5bfae42",
+    "2640": "d970ab8c9719799a5bf7c2be0d5dda3124a7f843",
+    "2653": "1803137066fc61285c21312976fee8ff3dec3ffd",
+    "2646": "58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e",
+    "2616": "66e3d3e65c8cc1379437f2ceebaf74aff706c432",
+    "2645": "645d514e3a2c2be137b3815d772237c0f5d99d73",
+    "2657": "340d8ee0b0a2eabca24c45c549d3f91524d92629",
+    "2651": "9b024475c3ed736dd49e7e53e2901e804bb5506e",
+    "2647": "797ad680a87079b4e990dc626afd9b59d29b52ab",
+    "2642": "cf3aabaab672106f114dbdc21ce9de8e3d9ed6c3",
+    "2658": "9010a66cb5956d2286cd872dc76d79b64fa88b98",
+    "2656": "950f431734c420dc5680647f21675e8593e74a05",
+    "2661": "18b5f97427a4cb0548f3a7394600efd14fd3c070",
+    "2690": "861f2a00b58cdc32c7c99a04b51c533883082562",
+    "2671": "316f0e4eb5443ab9b32cf3f19d9f6ee527dd1540",
+    "2665": "01fb2867484be2764a09c1cc99ae95222a9e437a",
+    "2669": "16d73dcd852df4c1f3e426282439e6ebf032f69c",
+    "2674": "7597b17e70d8cf484def8a6350433928854a27ee",
+    "2677": "b445011361f50e2adc16143e179179281ffcaf9e",
+    "2681": "535a47a7d7e439d4e5a601897789b39cac54c1a0",
+    "2672": "1ec18f91187a5dcb67614612e64a34e0ce55e50a",
+    "2664": "e0a5681e04816f913dc3b4d0830bcee3dbdee4c3",
+    "2675": "29904fcc6a5617ee62c13419316db8863f382c44",
+    "2684": "bcd7c3ab45ba8a0fbe691d253d06c405e8b855f9",
+    "2676": "577032f38c4c11a93346d8f1514890f5564d2a72",
+    "2685": "6d340eb41fcb9b970efa89df73203bbc35acbc58",
+    "2694": "a74a038a02ad03d3c5680544ce689cd680c47123",
+    "2692": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "2691": "34e9a45740dab59c18303239e30d568f2b555aa5",
+    "2698": "77709f056ad5154a0bcb567781df17bcbbe9fdfc",
+    "2705": "d43f42ab47513f8fd0bc8935dcaaf23964830d9d",
+    "2700": "67392b03c35e91d5f3cbad8f2707ef8eadd3134c",
+    "2704": "9742e40495cdebf8fd8c3569e4ed6daa804570b5",
+    "2711": "e0c65889a11fb6b9607a5a1c7978412f5f9f3c7e",
+    "2710": "1f7965b81a53d467d4b0ba72e9b7024e4fd08fed",
+    "2719": "c42976d300689c1856d59dd350be30a519c54f29",
+    "2723": "306a588462100a801f228ba64fd4c118b3957a44",
+    "2725": "ec7285fb647db215f294d293898b375bc93462f3",
+    "2716": "107de8a1b35d428b8102c4b747c79633e4a25dbd",
+    "2717": "5f7969455279d816bf6641ea7e84dd5457ff14df",
+    "2731": "33dc1a6a421b50aa3298c1a5dc0db30b1ccc1549",
+    "2732": "add1ab4ca63213c4be5663031ad4aecd1a2631d5",
+    "2729": "d9f43a3e98cc2c739b57e07470c77275b783e2c7",
+    "2743": "6f5aad1815b826f6b96ba0c25ba2a1d3d728b1b4",
+    "2747": "e1c63d2df626549df94043e10c6aad2042cbbb26",
+    "2742": "46c51083a61ac27cf682494be1ade030378782d2",
+    "2748": "67cb0a88fd9d52148ff432d9dcbb0df08e3117b0",
+    "2752": "58f46317fc04c9bb8d73e7a9086c0b9e0000d6ac",
+    "2751": "69901c3e507e809d24117ceadfb5caa97124d410",
+    "2746": "f348e1bb91508fd7799c47aedf462fd96d1f2cbc",
+    "2749": "9589229d99211729117aedf6f77d47af6c5c637c",
+    "2464": "7a17d31d63a3491045ef627e0dc6ffeddf24155a",
+    "2754": "713bf7c482d2982e753b7cb78eca9e5875a9a5a8",
+    "2756": "e43bb6bc8115d115b83d3fcafde35556eb500bfc",
+    "2755": "140ed0722cb0c1ba4562f2060b9c8a47da99db46",
+    "2753": "3923ba2e098995968d012124db7812c5c43b7707",
+    "2759": "6b5027d362666f166e1cb83e7f89b96d172d8be3",
+    "2757": "1f6e8c7e1b17e6c2e4c2aca395774fa748e42a10",
+    "2763": "0460d18d1fe42ee99dad85ae5a0d3dd6fc7def33",
+    "2762": "98468a39417ce5e425355901d6eed5cbae6e2c76",
+    "2764": "53015971658d58a76467f0e4267e84a3b6ebfea0",
+    "2761": "5b10bd057c51dcbfc0fe87fe9ffe247f73ba025c",
+    "2465": "8c3ce0f59043957f4b956d0f3e1528f125435434",
+    "2765": "9b18e294fa932f42e32f5589b74e75bf52d26995",
+    "2766": "2a4026858f64a70815dd7cc30d2b08644bd3c13c",
+    "2767": "7fd8b698f2bde28bc2878f742ce936a6373f1f6f",
+    "2768": "83e0ff78f573fe75723bbbc1846e0d53f963ce1c",
+    "2770": "942ba2e8df99f6774e4603e9586bac53cd133355",
+    "2773": "a4e56267fb257f807531df2977ebb01d36592f57",
+    "2771": "bbf9e7016f3a397759890fc625d48800caed34d5",
+    "2760": "4f0ba3c3a107296766860b8f52beadbfa458cf14",
+    "2776": "c93b4a5ab82d6ca38f82d427d6554d19de0cef3e",
+    "2774": "7d6934035f9f2d2683dc3d47ac9b501bf982dd71",
+    "2777": "e3d98995fe5b6dfcab2a4d6dd5d5cc23e9e3fb43",
+    "2778": "672e6ac1a2852f451a1a8259c4df73301987ce0c",
+    "2780": "cf7fb5fb16099c833336a05df4cc55a6c94533bf",
+    "2781": "9ee605ce163fca79b21d8bb7ec344e42651f529c",
+    "2784": "22fa31a1606c3303b36bd6314a504888d1668b92",
+    "2785": "ddecf297e474751b93560f7aebbfab7305feca23"
+  },
+  "preceding_local_seal": "96b647cc10daadaa5e586ee9f4f35208004e8d4d",
+  "priority_prs": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "release_side": {
+    "head": "cd52f883b0eb0d2d2975a95561e215500252e635",
+    "tree": "5725227e77e90c0446e8d049826b775dca649756",
+    "subtree": "8e4f5d367c376f2e1959bd054add7b8942e949a2",
+    "tree_path_count": 47,
+    "covered_paths": {
+      "README.md": "6a6254cd5e0fa7be974bcb9e6e885c6b3aadf5d6",
+      "manifest.json": "738b690c040035097dc721f5541d89313c375a02",
+      "index/best-onsets.md": "55deaaf410502bd77fe4db3dc9b4e913dbc81190",
+      "index/best-onsets.json": "2ef4f281486a93c0a94a143d5ffd642d15c33cde",
+      "index/certificates.json": "ebf4928e8168e441e9aa252366c6ceb6b0ab7673",
+      "index/followup-dependencies-347.json": "d09e07a4862c39acff47741b3a9ae4e78fe86ee9",
+      "sources/2780/verify.py": "5c96daf68cb88005bf0831f02e95be8b153260d2",
+      "sources/2781/merged.json": "20df488489a83f8505b4a536c98bab6d5c86ad6d"
+    }
+  },
+  "public_definition": {
+    "pr": 2710,
+    "repo": "oeis/oeisdata",
+    "path": "seq/A303/A303656.seq",
+    "blob": "8b8f2f09641bdc7c8a770cc7101770742a201e27"
+  },
+  "edges": [
+    [
+      2787,
+      2785,
+      "Exact j10 rank, native progression and earlier completed control."
+    ],
+    [
+      2787,
+      2757,
+      "Native original inputs and packed engine."
+    ],
+    [
+      2787,
+      2764,
+      "Pinned row setup and stock support machinery."
+    ],
+    [
+      2787,
+      2781,
+      "Required exact antecedent receipt in the native loader."
+    ],
+    [
+      2788,
+      2784,
+      "Uniform individual joint CRT determinant theorem."
+    ],
+    [
+      2788,
+      2743,
+      "Absolute order convergence and high-order tail."
+    ],
+    [
+      2788,
+      2776,
+      "Unchanged weighted order arithmetic and mod-3 budgets."
+    ],
+    [
+      2788,
+      2780,
+      "Unchanged 60-class first profile and combined released prior caps."
+    ],
+    [
+      2789,
+      2784,
+      "Finite CRT kernel of the analytic individual input, and native filtered controls."
+    ],
+    [
+      2778,
+      2776,
+      "Joint represented mod-3 collision cores and aggregate limit transfer."
+    ],
+    [
+      2778,
+      2759,
+      "Exact physical norm halving and weighted even/odd order budget."
+    ],
+    [
+      2778,
+      2743,
+      "Absolute order convergence and dyadic high-order envelope."
+    ],
+    [
+      2778,
+      2765,
+      "Nonsingular individual doubled-gap transfer."
+    ],
+    [
+      2778,
+      2768,
+      "Individual determinant coefficient at valuation one."
+    ],
+    [
+      2778,
+      2770,
+      "Higher valuation individual odd-half-gap coefficients."
+    ],
+    [
+      2778,
+      2773,
+      "Even-half-gap individual coefficients."
+    ],
+    [
+      2780,
+      2776,
+      "Three coupled moment caps and exact baseline comparator."
+    ],
+    [
+      2780,
+      2778,
+      "Six directed residue moment intervals."
+    ],
+    [
+      2780,
+      2759,
+      "Previously certified parity and total interval constraints."
+    ],
+    [
+      2781,
+      2757,
+      "Exact native physical setup and dual engine antecedent."
+    ],
+    [
+      2781,
+      2764,
+      "Full 74-window exact rank and block-31 support cover."
+    ],
+    [
+      2781,
+      2766,
+      "Resumable batch merger and four previous closures."
+    ],
+    [
+      2781,
+      2771,
+      "Complementary 61 closed non-s=1 windows."
+    ],
+    [
+      2776,
+      2765,
+      "Nonsingular odd-half-gap individual main term and uniform error."
+    ],
+    [
+      2776,
+      2768,
+      "Valuation-one odd-half-gap individual main term and zero common residue."
+    ],
+    [
+      2776,
+      2770,
+      "Higher-valuation odd-half-gap formulas and exact inert reduction."
+    ],
+    [
+      2776,
+      2773,
+      "Even-half-gap canonical chart main coefficients and uniform error."
+    ],
+    [
+      2776,
+      2743,
+      "Order envelope convergence and explicit high-order dyadic tail."
+    ],
+    [
+      2776,
+      2756,
+      "Exact mod-60 first profile and unchanged weighted order input."
+    ],
+    [
+      2776,
+      2760,
+      "Previous certified support threshold, comparison only."
+    ],
+    [
+      2774,
+      2768,
+      "Finite singular determinant lift from mod 3 to either mod-9 target."
+    ],
+    [
+      2777,
+      2773,
+      "Exact even and odd determinant charts and physical endpoint arithmetic."
+    ],
+    [
+      2770,
+      2765,
+      "Wide odd-half-gap determinant completion and canonical count."
+    ],
+    [
+      2770,
+      2768,
+      "Singular reduced-pivot lift; exact valuation one supplies the separate base case."
+    ],
+    [
+      2773,
+      2765,
+      "Odd pivot sector geometry, rectangle completion and original ordinary residue."
+    ],
+    [
+      2773,
+      2768,
+      "Exact valuation-one reduced-pivot congruences."
+    ],
+    [
+      2773,
+      2770,
+      "Higher valuation weight equilibration and common-residue inert scaling."
+    ],
+    [
+      2773,
+      2748,
+      "Canonical normalization and Chamizo equation (1.2) as an unrestricted consistency check."
+    ],
+    [
+      2771,
+      2757,
+      "Pinned native bitset, exact inputs, original label and anchor arithmetic."
+    ],
+    [
+      2771,
+      2764,
+      "Quotient wheel, frozen full rank, support-cover theorem and two already-complete controls."
+    ],
+    [
+      2771,
+      2766,
+      "Four already-closed windows used only to verify the complement at selection."
+    ],
+    [
+      2765,
+      2763,
+      "Nonsingular odd-H mod-prime lifts and physical residue model. New exact determinant slice extends the range."
+    ],
+    [
+      2765,
+      2748,
+      "Ordinary canonical normalization and unrestricted signed-correlation coefficient for comparison."
+    ],
+    [
+      2766,
+      2764,
+      "Exact j11 rank receipt, quotient-wheel worker, stock graph covers and two earlier closed benchmark windows."
+    ],
+    [
+      2766,
+      2757,
+      "Byte-pinned source directory adapter and original native bitset/reference inputs."
+    ],
+    [
+      2767,
+      2761,
+      "Original centered affine normalization, actual marks, and separate higher-degree bound."
+    ],
+    [
+      2767,
+      2646,
+      "Frozen original safe scalers, physical-floor transfer and residual allowance."
+    ],
+    [
+      2767,
+      2465,
+      "Inherited exact K32 moment input."
+    ],
+    [
+      2767,
+      2529,
+      "Coefficient-one convolution for actual two-level counting-law mixtures."
+    ],
+    [
+      2767,
+      2591,
+      "Original full L3(27225) reservoir for p=81944351."
+    ],
+    [
+      2767,
+      2597,
+      "First whole-prime cut keeps the retained witness."
+    ],
+    [
+      2767,
+      2606,
+      "Two-reservoir cut and its protected cutoff."
+    ],
+    [
+      2767,
+      2614,
+      "Inherits the actual signed thinned modulus."
+    ],
+    [
+      2767,
+      2623,
+      "Final retained base-3 band keeps the fresh witness prime."
+    ],
+    [
+      2757,
+      2753,
+      "Exact j12 mask plan, original four-prime wheel and three bounded exact prefix inputs."
+    ],
+    [
+      2757,
+      2751,
+      "Previous verified low-s j13 closure and inherited ledger of 828."
+    ],
+    [
+      2757,
+      2691,
+      "Literal signed stock, mixed-q order caps and full original height endpoints."
+    ],
+    [
+      2757,
+      2719,
+      "Exact cross-phase inputs, original phase partition and 17/19 prefix counts."
+    ],
+    [
+      2763,
+      2748,
+      "Nonsingular odd-H determinant method and unrestricted canonical coefficient as comparison."
+    ],
+    [
+      2763,
+      2756,
+      "Earlier conditioned moment leaves twisted correlations open; comparison only."
+    ],
+    [
+      2762,
+      2759,
+      "Pinned exact labelled even-norm transfer and rational endpoint control, not the analytic budget."
+    ],
+    [
+      2754,
+      2748,
+      "Canonical labeled moment and uniform signed correlation transfer, with fixed bounded weights."
+    ],
+    [
+      2754,
+      2752,
+      "Positive paired energy, exact weighted order-tail reference and unweighted scalar comparison."
+    ],
+    [
+      2754,
+      2743,
+      "Explicit elementary order-envelope input."
+    ],
+    [
+      2754,
+      2631,
+      "Inherited finite-window guarantee comparison only."
+    ],
+    [
+      2754,
+      2623,
+      "Inherited finite-window guarantee comparison only."
+    ],
+    [
+      2756,
+      2748,
+      "Untwisted total canonical labeled second-moment asymptotic."
+    ],
+    [
+      2756,
+      2752,
+      "Exact total-moment upper input U, with no per-class moment assumption."
+    ],
+    [
+      2756,
+      2743,
+      "Order envelope inside the total-moment certificate."
+    ],
+    [
+      2755,
+      2646,
+      "Original frozen two-column scalers, full-modulus transfer and raw norm."
+    ],
+    [
+      2755,
+      2464,
+      "Actual adaptive unaugmented low-history switch, retained phase and threshold."
+    ],
+    [
+      2755,
+      2729,
+      "Permanent martingale split and joint gate residual."
+    ],
+    [
+      2755,
+      2746,
+      "Joint payment for the selected last predictors and full residual under one norm."
+    ],
+    [
+      2755,
+      2749,
+      "Unpaid complementary predictors under the frozen joint-order envelope."
+    ],
+    [
+      2746,
+      2729,
+      "Residual with its full set of gate increments."
+    ],
+    [
+      2749,
+      2746,
+      "Same filtration, complementary gates outside the paid predictor tail."
+    ],
+    [
+      2749,
+      2560,
+      "Weighted-hexagon capacity input for true joint-order classes."
+    ],
+    [
+      2748,
+      2732,
+      "Ordinary labels and joint local collision-series machinery. The new main term is proved separately."
+    ],
+    [
+      2748,
+      2717,
+      "Original witness convention and earlier first moment. The proof derives its own required first-moment asymptotic."
+    ],
+    [
+      2752,
+      2748,
+      "Chamizo-based canonical labeled asymptotic and signed divisor expansion."
+    ],
+    [
+      2752,
+      2743,
+      "Explicit smooth/residual/high order envelope, verified starting parameters and elementary tail bound."
+    ],
+    [
+      2752,
+      2634,
+      "Inherited safe finite-window support comparison only."
+    ],
+    [
+      2752,
+      2631,
+      "Inherited safe finite-window support comparison only."
+    ],
+    [
+      2752,
+      2623,
+      "Inherited safe finite-window support comparison only."
+    ],
+    [
+      2751,
+      2747,
+      "Complete signed s>1 j13 antecedent leaving 830. Exact segment ledger folded."
+    ],
+    [
+      2751,
+      2691,
+      "Exact original mixed-q order-size caps, closed arithmetic bounds and residual stock."
+    ],
+    [
+      2751,
+      2719,
+      "Cross-phase signed bands and exact 17/19 window counts under the frozen chart."
+    ],
+    [
+      2747,
+      2742,
+      "Prior full j14 closure and remaining ledger of 897."
+    ],
+    [
+      2742,
+      2731,
+      "Prior full j15 closure and remaining ledger of 966."
+    ],
+    [
+      2731,
+      2691,
+      "Exact mixed-q order caps, original signed endpoints, literal inventory and parent ZIP."
+    ],
+    [
+      2731,
+      2719,
+      "Exact signed cross-phase band and 17/19 count receipt consumed from the nested ZIP."
+    ],
+    [
+      2731,
+      2723,
+      "Six-rule subset-product method with exact-mask multiplication and no inverse."
+    ],
+    [
+      2731,
+      2711,
+      "Existing 1,035 unclosed qp3 ledger after signed phases j16\u2013j17; count-only continuation."
+    ],
+    [
+      2732,
+      2717,
+      "Same public ordinary witness convention; no analytic reliance on its sharper first-moment formula."
+    ],
+    [
+      2729,
+      2725,
+      "Ordered posterior pair kernel, true joint clocks and the frozen 300/(49H) per-pair bound."
+    ],
+    [
+      2729,
+      2716,
+      "Previous single-coordinate clipping fit and residual comparison."
+    ],
+    [
+      2729,
+      2646,
+      "Frozen modular norm allowance and full real shifted-endpoint transfer."
+    ],
+    [
+      2729,
+      2623,
+      "Frozen protected order reservoir over which the fresh-gate allowance is taken."
+    ],
+    [
+      2704,
+      2698,
+      "pinned joint mass wrapper, same-conductor extra credit and complementary dyadic classes"
+    ],
+    [
+      2704,
+      2690,
+      "pinned rank increment extraction, inherited rounding and full raw-square bridge"
+    ],
+    [
+      2698,
+      2694,
+      "pinned one-baseline overlap transfer"
+    ],
+    [
+      2711,
+      2691,
+      "byte-pinned mixed-q-order caps ZIP and exact original stock"
+    ],
+    [
+      2711,
+      2700,
+      "original 1307 unresolved signed intervals and preceding 17/19 selection"
+    ],
+    [
+      2711,
+      2705,
+      "65 phase-19 and 69 phase-18 cuts used to reconcile the remaining ledger"
+    ],
+    [
+      2685,
+      2661,
+      "identical three ZIP archives and original six-pair starting ledger"
+    ],
+    [
+      2685,
+      2665,
+      "actual pivot cut (769,35)"
+    ],
+    [
+      2685,
+      2669,
+      "actual pivot cut (289,31)"
+    ],
+    [
+      2685,
+      2674,
+      "actual pivot cut (769,30)"
+    ],
+    [
+      2685,
+      2677,
+      "actual pivot cut (769,29)"
+    ],
+    [
+      2685,
+      2681,
+      "actual pivot cut (193,30), leaves literal (17,31)"
+    ],
+    [
+      2694,
+      2690,
+      "byte-pinned same-onset scaler and single repriced cumulative rank increments"
+    ],
+    [
+      2690,
+      2676,
+      "literal 79-million signed residue progression and actual window endpoints"
+    ],
+    [
+      2676,
+      2672,
+      "pinned heat-kernel weighted AP wrapper"
+    ],
+    [
+      2672,
+      2664,
+      "pinned original short conductor and first-cycle refunds"
+    ],
+    [
+      2664,
+      2646,
+      "pinned adaptive signed Bonferroni wrapper and original mod-p gate"
+    ],
+    [
+      2692,
+      2671,
+      "literal native 727 row, exact stride and original normalized quotient controls"
+    ],
+    [
+      2692,
+      2684,
+      "five identical Lean root-fiber truncation and finite count modules"
+    ],
+    [
+      2684,
+      2675,
+      "original finite valuation-shell tool"
+    ],
+    [
+      2692,
+      2656,
+      "identical Lean native quadratic clock and norm modules"
+    ],
+    [
+      2658,
+      2653,
+      "dyadic spacing antecedent, sharpened divisor count and tighter later continuation"
+    ],
+    [
+      2658,
+      2646,
+      "byte-pinned strict scaler parent, original survivor gate and complete signed Bonferroni transfer"
+    ],
+    [
+      2653,
+      2637,
+      "full weighted raw-square setup and later tighter cap"
+    ],
+    [
+      2653,
+      2646,
+      "prior strict Bonferroni transfer, preserved full moduli"
+    ],
+    [
+      2646,
+      2637,
+      "earlier raw-square and signed Gaussian framework"
+    ],
+    [
+      2646,
+      2623,
+      "strict scaler runtime, mixed tail and actual 24400-cut moduli"
+    ],
+    [
+      2656,
+      2616,
+      "original marked class, fixed offset, earlier panel and coarse escape"
+    ],
+    [
+      2656,
+      2645,
+      "nine byte-identical inherited Lean files"
+    ],
+    [
+      2656,
+      2640,
+      "original H91 moving-offset theorem lineage"
+    ],
+    [
+      2661,
+      2657,
+      "previous two block-33 pair cuts and eight-pair ledger"
+    ],
+    [
+      2661,
+      2651,
+      "previous literal 769 block-31 cut"
+    ],
+    [
+      2661,
+      2647,
+      "previous two block-30 cuts and legacy comparison framework"
+    ],
+    [
+      2661,
+      2642,
+      "previous shared interpolation block-29 cuts"
+    ],
+    [
+      2637,
+      2631,
+      "phase-mass and transient budgets, earlier weighted raw interface and real floor normalization"
+    ],
+    [
+      2637,
+      2634,
+      "wrapped dual-frequency signed transfer at the full projected period"
+    ],
+    [
+      2637,
+      2623,
+      "protected 24400-cut moduli and complete tail, exact runtime and eventual continuation"
+    ],
+    [
+      2637,
+      2545,
+      "oriented phase-fiber inequality before per-fiber sharpening"
+    ],
+    [
+      2634,
+      2631,
+      "mathematical phase input and byte-pinned runtime driver"
+    ],
+    [
+      2634,
+      2625,
+      "inherited unsplit square and raw mixed-conductor transfers"
+    ],
+    [
+      2631,
+      2625,
+      "full conductor split, original weighted AP and both physical endpoints"
+    ],
+    [
+      2631,
+      2623,
+      "exact replay operand and large-X continuation"
+    ],
+    [
+      2631,
+      2545,
+      "original directional and rounding/transient budgets"
+    ],
+    [
+      2545,
+      2529,
+      "coefficient-one two-valued convolution inequality"
+    ],
+    [
+      2632,
+      2619,
+      "three byte-identical Lean moving-offset modules"
+    ],
+    [
+      2632,
+      2605,
+      "literal global offset statement and original witness"
+    ],
+    [
+      2640,
+      2632,
+      "global rational iff and six byte-identical Lean modules"
+    ],
+    [
+      2640,
+      2627,
+      "two byte-identical Lean 31-adic lift and clock toolbox modules, general rather than p=199 control"
+    ],
+    [
+      2640,
+      2605,
+      "original oriented power-of-31 formulation and witness"
+    ],
+    [
+      2623,
+      2614,
+      "retained Euler, saturation and full two-reservoir starting modulus"
+    ],
+    [
+      2625,
+      2623,
+      "same protected modulus, inherited tail and large-X continuation"
+    ],
+    [
+      2625,
+      2214,
+      "original real-window and shaped residue transfer inputs"
+    ],
+    [
+      2627,
+      2619,
+      "four byte-identical Lean norm and denominator modules"
+    ],
+    [
+      2627,
+      2613,
+      "p=199 literal first clock and exact even address"
+    ],
+    [
+      2614,
+      2609,
+      "same onset, period, and analytic weighted-AP estimate"
+    ],
+    [
+      2609,
+      2606,
+      "same two-reservoir modulus and actual physical accounting"
+    ],
+    [
+      2609,
+      2214,
+      "weighted AP and spectral transfer antecedent"
+    ],
+    [
+      2214,
+      1548,
+      "pre-trace Gaussian shift, test class and smoothing"
+    ],
+    [
+      2606,
+      2591,
+      "full Q bit length and protected-support arithmetic"
+    ],
+    [
+      2610,
+      2605,
+      "literal offset polynomial and norm-based obstruction"
+    ],
+    [
+      2605,
+      2602,
+      "two original norm identities and p-adic obstructing controls"
+    ],
+    [
+      2602,
+      2598,
+      "literal native Pell and fixed-fibre controls"
+    ],
+    [
+      2612,
+      2594,
+      "fixed native stock, exact branch, denominator bound and exact interpolation source"
+    ],
+    [
+      2591,
+      2584,
+      "old adaptive Stepanov tail, physical and AP guards"
+    ],
+    [
+      2597,
+      2591,
+      "literal old Q, protected prime powers and signed prefix"
+    ],
+    [
+      2596,
+      2585,
+      "original native branch, residual stock and inherited phases"
+    ],
+    [
+      2594,
+      2596,
+      "same p2p3 branch, high phases and exact interpolation"
+    ],
+    [
+      2584,
+      2579,
+      "several-coset polynomial, power-minimum and inherited physical ledger"
+    ],
+    [
+      2579,
+      2571,
+      "cyclotomic anchor-conditioned cofactor plus previous joint-order price"
+    ],
+    [
+      2585,
+      2577,
+      "literal residual partition, q, known-part exclusion and high-phase antecedent"
+    ],
+    [
+      2577,
+      2572,
+      "fixed native shallow-axis theorem and original signed ranges"
+    ],
+    [
+      2571,
+      2565,
+      "actual anchor, common 707-prime panel and 12 quotient layers"
+    ],
+    [
+      2565,
+      2560,
+      "weighted hexagon capacity and complete original window"
+    ],
+    [
+      2560,
+      2558,
+      "normalized rectangle and separate Jensen antecedent"
+    ],
+    [
+      2560,
+      2556,
+      "joint-order capacity wrapper and gap payment"
+    ],
+    [
+      2558,
+      2556,
+      "preceding exact gap replay"
+    ],
+    [
+      2556,
+      2550,
+      "three native order capacities and full window replay"
+    ],
+    [
+      2572,
+      2564,
+      "signed native height and 49 shallow phases"
+    ],
+    [
+      2564,
+      2559,
+      "fixed-U complement, signed stock and mandatory block 25"
+    ],
+    [
+      2559,
+      2554,
+      "192-bit native order archive"
+    ]
+  ]
+}

@@ -1,5 +1,14 @@
 # A303656 Codex 审计索引
 
+## Wave 348 | independent replays
+
+- #2787: eight original nonempty j10 windows excluded, with complete dual replay and missing-clip control. The historical ledger after this release leaves sixty nonempty, separate from the later batch.
+- #2788: fifteen joint ordinary mod-15 aggregate second moments, support liminf at least 88.48644002% on each original window, no finite onset.
+- #2789: finite Lean determinant CRT, native fibers 80, 16, and 0, all 37 axiom checks.
+
+[Audit and replay](wave-348/README.md) · [Dependencies](followup-dependencies-348.json)
+
+
 ## Wave 347 | independent replays
 
 - #2778: six ordinary mod-6 aggregate moments on both integer windows.
