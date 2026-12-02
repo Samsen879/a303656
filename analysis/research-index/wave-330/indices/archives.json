@@ -1,0 +1,13 @@
+{
+  "file": "sources/2559/D13_fixed_U_192bit_order_factors.zip",
+  "sha256": "ef0be87670d83973e00a3e527cfcf0676347c667e0e8055a10759d63bdfc6e91",
+  "members": {
+    "D13_fixed_U_primitive_divisor_gap.zip": "93c3a31f6cd852160ad64e5e04c17f6ba7166368b055ca77b2e9453ad44f2df5",
+    "PROOF.md": "fc22fc640cec635e524cac23aecea6d58fc9257e0e6c37593f47188e2ecd166c",
+    "README.md": "c6306a543478e3431c94236ac341a9756788a88330d58b02df452b24bad1f91a",
+    "SHA256SUMS": "36cde49308400d5a2e51da7a350fdc886e661c7f6bd959eba3b72368b42fab65",
+    "verify_192bit_order_factors.py": "f8d6964a8cf948890184ba6796534a14b300316816e443fdb3a65aba55b5ca50"
+  },
+  "nested_parent_file": "sources/2554/D13_fixed_U_primitive_divisor_gap.zip",
+  "nested_parent_sha256": "93c3a31f6cd852160ad64e5e04c17f6ba7166368b055ca77b2e9453ad44f2df5"
+}

@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+**Wave 330.** Independent checks of weighted hexagon #2560, antecedents #2558 and #2556, and exact fixed-U support costs #2559. Hexagon safe 8.7594332245356281%, physical 8.7562214522717250%, unchanged integer-window onset. See [wave 330](wave-330/README.md) and [dependencies](followup-dependencies-330.json). This is a pinned audit snapshot, not a project-wide maximum.
+
 **Wave 329.** Independently reproduced the exact #2550/#2545 joint-order L20 ledger (safe ≤9.8747708766831993%, physical ≤9.8715591044192962% from the same integer-window onset), and the original #2544/#2547 fixed-U assignments and two-sided divisor threshold. See [wave 329](wave-329/README.md) and [the dependency edges](followup-dependencies-329.json). These are the Wave 329 pins, not a claim of latest project-wide limits.
 
 Wave 328 independently verifies #2540's 13.1258958085481423% safe cap with literal cycles and #2535 phase rebates, #2537's true c=289 bridge slice, #2534's full shared-power diagonal veto where the specified gate holds, and #2539's actual right-endpoint nonsquare. The newer #2545 and #2547 remain a separate audit. See [the audit](wave-328/README.md).
