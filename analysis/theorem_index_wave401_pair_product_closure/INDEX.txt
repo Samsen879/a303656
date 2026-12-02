@@ -1,0 +1,121 @@
+A303656 theorem index | Wave 401 | Fixed-U D=13 pair and one-key closure
+
+The exact #3027 head 77c7a00e8d28a0690f9e5175dfe4c0d9ab576176
+verifies exclusion of the block-31 pair in receiver 1694572635, j=9,
+key (633313,17). Together with the independently verified #3024
+singleton (Wave 400), this exhausts that fixed signed key. The
+conclusion uses the pinned residual stock support and prime floor.
+
+Pair-to-product necessity
+  Let e=E*u, E=633313*44207255603145529268429377537, and u=x*y
+  for an actual pair of block-31 primes. The exact original height
+  [EL,EU] is retained via [ceil(EL/E),floor(EU/E)]. This is
+  [216177965498959797951158,220827166115178276260234].
+  Since E<EL and F*296728550909^3>EU, a valid factorization has
+  one or two residual primes counted with multiplicity.
+
+  For each of the six exact stocks I checked its order certificate
+  by modular powers and gcds for each prime dividing its assigned
+  order. In block 31 the order is 5168=16*323 at every prime.
+  Thus p=1 mod 323 and v2(p-1)>=4. Euler's criterion gives
+  (3/p)=-1 precisely when v2(p-1)=4. Quadratic reciprocity for
+  p=1 mod 4 gives (3/p)=(p/3). Hence the prime residue mod 32 is
+  1 for p=1 mod 3 and 17 for p=2 mod 3. Squaring either residue
+  gives 1 mod 32. The required product is 17 mod 32, so the primes
+  must be distinct. An arbitrary odd square can equal 17 mod 32
+  (7^2 does), so the block-order restriction matters.
+
+  For the other five stocks their orders are multiples of 9 and
+  have 2-adic valuation 4. Each such prime is 1 mod 9 and
+  1 mod 32. The sign and u=5 mod 9 then force a block-31 prime
+  in any eligible singleton or pair. In a mixed pair it must lie
+  in class 56849 mod 93024. Its last possible progression
+  address is 744205917425, within the inherited unit lane
+  [296728570193,373968869086193]. The same class rules out the
+  (1,5) mod-9 pair of two block-31 primes. I matched the old
+  compact fold's 16 adjacent portions, its 4,016,943,376 indices,
+  unit gcd and exact block-31 stock binding. The surviving
+  allocations agree with #3021: (31) and (31,31).
+
+  Each genuine pair satisfies u=1 mod 323 and the same signed
+  mod-32 and lifted mod-3^19 conditions as the singleton. Direct
+  CRT and both height edges give
+    u=216177965505216053930993+12013134522912*i,
+    0<=i<387009786.
+  The denominator at each gate prime is a unit: E is a unit
+  and each true prime factor of u exceeds every gate prime.
+  The original integral quotient k=N/e gives the trace
+  gN*e^(-1)-13He modulo each gate prime. The pinned local
+  two-square sets are evaluated at v=e/F=633313*u. In
+  particular the fixed v residues are 12 mod 17 and 5 mod 19.
+  This direction covers every actual pair without requiring
+  that an arbitrary projected product have a prime factorization.
+
+Full stock exclusion
+  The independent Wave 400 event sweep, repartitioned onto wheels
+  of (modulus, rows) (60801323,92160) and (3944569,42240), gave
+  identical outputs in both directions. It yielded 6,343 exact
+  nine-gate indices and 5,042 after the 7 and 13 gates. Distinct
+  primes x and y dividing the same authenticated M31 imply
+  u=x*y divides M31. The 5,042 exact stock remainders were
+  nonzero and all 5,042 gcds were 1. A separate pass also found
+  no e dividing the literal N. N was rebuilt by cyclotomic
+  division and M31 was verified to divide N/E, with gcd(E,M31)=1.
+
+  SHA-256 of lowercase hexadecimal N
+    fa8f9ee0dae26a17c0e307ac75f6db880ac882a061b18f7157208551755d7fa2
+  SHA-256 of candidate indices
+    864947f49e1ba91f56acd6822e726b971a8627e551f08c3bb032a8ef0e7bf8c3
+  SHA-256 of scalar [i,gcd,remainder] rows
+    41abe24a51907c52837dda1a733ba99606e59bd34bf98df1a297f15376c6b296
+
+Separate 2,048-probe control
+  The four residual smaller-prime classes are 25841, 31009,
+  62017 and 87857 mod 93024. Recomputed first addresses and
+  inclusive upper bounds give exactly 1,861,820 addresses in
+  each class. For each probe write y=y0+93024*z in its
+  required class. Divide the product congruence by 93024 and
+  solve for z modulo 3^17. The possible y interval is
+  [max(x+1,y0,ceil(L/x)),floor(U/x)]. Its width is at most
+  15,668,194,388, smaller than one product stride. The number
+  in the receipt is a uniform width bound.
+
+  Checking the first and last 256 addresses of each class this
+  way reproduced all eight probe rows. The only geometric hit
+  was index 242 in class 25841, at
+    (x,y)=(296751144017,731626473121).
+  Both entries are composite (divisible by 53 and 463 respectively).
+  The hit fails 23,31,37,41,61,79,89, has stock gcd 1 and gives
+  the exact positive remainder N mod e
+    2353721664388177317974245574713460226363217628389853461164.
+  These controls test geometry and rejection at selected points.
+  The all-product exclusion above provides the full coverage.
+
+Source and replay pins
+  #3027, commit 77c7a00e8d28a0690f9e5175dfe4c0d9ab576176
+    analysis/d13_j9_pair633313_sparse
+    manifest SHA-256 9b9054d7dd33459f73f3cfda90d197f3ba144e7d3fa642c2267a8ab603468cda
+    replay.py SHA-256 03838d15eb78d63767ac6494288f2674a2555da1286c0e8fe95376bb8302c0b1
+    receipt.json SHA-256 83216a7732a4b89cec4f450cb6ae1ea772e8d914e6df3b0fb1ddaffa5590a929
+  #3021, commit afce35094cbf8d84491ebf1eda56d9ed6b516f84
+    scope.json SHA-256 0e4aabeae3d58042fdd08a97a90a2c5b8c4ea68edf40ab12944a633838c373a1
+  #3024, commit f7374a6c5d7aff25f8ce552fa571e3fcb684a1b5
+    receipt.json SHA-256 b2cda148b598872b0a70d791695bfa59500071b30f7380a1f7122cd966c0fd21
+    Wave 400 audit SHA-256 7266e1f3faa24d158ff185811067134fb7358055e5af4185822cf93e8fab2ffc
+  #2968, commit f5627d0e43a83b5bd25fe0f29c7759d389a0a5cc
+    fold.json SHA-256 70b765d6cba439f8b32982845fe764e2158e32fd6ae733776a50d29a289141c7
+  #2988, commit 23bdadf34e1cb363b71da8996e6250a1bf5afd5d
+    bounds.json SHA-256 3ae22285b41ccd1cd280a9a6d2657f60447c1a10f927375d51c738ca83cbd0ec
+  #2947, #3016 and #2757 pin the original gate table, exact stock,
+    height/dividend handoff and signed root as listed in Wave 400.
+  Wave401 independent.py SHA-256 1551795e75f4c0b4fc56970e15e12ad0725c47e580c12257693398e05f34d309
+  Wave401 independent.log SHA-256 42eee4fa0ef38d92503190c5fd193ede318baddb087f71f9b11e72f0da85d391
+
+The published manifest checked and its Python replay reproduced
+receipt.json byte for byte. Independent checks used the prior
+verified sweep, alternate wheel partition, separate probe arithmetic,
+and a fresh pass over every scalar stock test. The inherited
+prime-floor products, old native clips and the 7,447,280 possible
+smaller-factor addresses were not enumerated. The source repeats
+the harmless stray q in its display of M^2=L^2+52A, as in #3024.
+The result is limited to the named key of the named receiver.
