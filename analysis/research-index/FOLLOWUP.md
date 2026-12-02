@@ -1,5 +1,14 @@
 # 发布时增补
 
+## Wave 343 | independent replays
+
+- #2757: j=12 complete signed native phase; both independent ledger folds match all three output hashes.
+- #2763: ordinary short-gap mod-3 twisted main term within its stated nonsingular range.
+- #2762: Lean canonical norm-halving, occurrence labels and exact endpoints; 36 axiom controls.
+
+[Audit and replay](wave-343/README.md) · [Dependencies](followup-dependencies-343.json)
+
+
 ## Wave 342 | independent replays
 
 - #2754: fixed positive parity and periodic weight ceilings for the scalar Cauchy–Schwarz estimator; support itself unchanged.

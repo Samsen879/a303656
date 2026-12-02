@@ -1,0 +1,73 @@
+{
+  "main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "preceding_local_seal": "9a2f8e8397f2aac714dc8e70a78ab06e8bdab325",
+  "heads": {
+    "2514": "71f5c9051912e39cefdfbf152922a9ce47a0da98",
+    "2516": "2c29fae0a17b53d3c19eb76e68eba39b643f6395",
+    "2515": "c68edd0d39e43f2674e7620a0c38e3e96b2e2e7e"
+  },
+  "priority_prs": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "upstream_pins": {
+    "2508": "2e7ee2d2978d25c82f12a9fa9e5a7e09b82481cf",
+    "2509": "0f080d6ce18fb7edbc9380570bb4479024c2e6aa",
+    "2478": "8b268a66ea9ce3e8e7ec9c44e4c498e52b53d52c",
+    "2458": "b47e67001f17c4e5400e8b85d1ca285d15ec04dc",
+    "wave-292-index": "46d03fe9fa1252e49dbd1503e18b4976f7698e02"
+  },
+  "edges": [
+    [
+      2514,
+      2509,
+      "Original h-only tail and fixed full-modulus half-line."
+    ],
+    [
+      2516,
+      2509,
+      "Original h-only tail plus truncated companion integral."
+    ],
+    [
+      2514,
+      2478,
+      "Pinned physical label/phase/scaler input."
+    ],
+    [
+      2516,
+      2478,
+      "Pinned physical label/phase/scaler input."
+    ],
+    [
+      2514,
+      2458,
+      "Signed terminal and both physical endpoints."
+    ],
+    [
+      2516,
+      2458,
+      "Signed terminal and both physical endpoints."
+    ],
+    [
+      2515,
+      2508,
+      "Only the original two genuine all-top blocks and their signed guard."
+    ],
+    [
+      2516,
+      "wave-292-index",
+      "Monotonic cutoff and independent purely prime-power count."
+    ]
+  ]
+}

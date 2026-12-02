@@ -12092,6 +12092,33 @@
           "kind": "frozen-payment-substitution-obstruction"
         }
       ]
+    },
+    {
+      "wave": 343,
+      "manifest": "wave-343/manifest.json",
+      "source_map": "wave-343/indices/new-antecedent-pins.json",
+      "verified": [
+        2757,
+        2763,
+        2762
+      ],
+      "release_side_followups": [
+        {
+          "from": 2757,
+          "to": 2753,
+          "kind": "native-dual-j12-phase-closure"
+        },
+        {
+          "from": 2763,
+          "to": 2756,
+          "kind": "ordinary-mod3-correlation"
+        },
+        {
+          "from": 2762,
+          "to": 2759,
+          "kind": "formal-canonical-parity-transfer"
+        }
+      ]
     }
   ]
 }

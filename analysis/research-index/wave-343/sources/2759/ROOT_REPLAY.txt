@@ -1,0 +1,20 @@
+X=107/4 physical window=(26,53] even squared=469 odd squared=368
+shift 28 contributes two labelled zero-norm atoms
+even lower certificate [0.086383029271, 0.086383029272]
+even upper certificate [0.092701431601, 0.092701431602]
+half-shift energy lower certificate [0.172766058542, 0.172766058543]
+half-shift energy upper certificate [0.185402863203, 0.185402863204]
+odd lower certificate [0.087016801503, 0.087016801504]
+odd upper certificate [0.092299749331, 0.092299749332]
+total upper certificate [0.184361195933, 0.184361195934]
+parity=0 active classes=8 cold mass=47/150 mandatory coefficient=98/375
+parity 0 allocated energy cap [0.092061446602, 0.092061446602]
+parity 0 scaled slope lower [1.071205051687, 1.071205051688]
+parity 0 scaled slope upper [1.071205057471, 1.071205057472]
+parity=1 active classes=18 cold mass=2/15 mandatory coefficient=847/1800
+parity 1 allocated energy cap [0.092299749332, 0.092299749332]
+parity 1 scaled slope lower [0.959754859834, 0.959754859835]
+parity 1 scaled slope upper [0.959754873461, 0.959754873462]
+resolved support lower certificate [0.864763160083, 0.864763160084]
+support lower certificate exceeds 86.476316%
+PASS residue profiles, physical endpoints, labelled half-shifts, order tails and allocation

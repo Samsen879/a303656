@@ -1,0 +1,48 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+EvenNorm.lean: OK
+Witnesses.lean: OK
+Endpoints.lean: OK
+Controls.lean: OK
+Audit.lean: OK
+Replay.lean: OK
+README.md: OK
+lean-toolchain: OK
+replay.sh: OK
+'EvenNorm.Pair.double_norm' depends on axioms: [propext, Quot.sound]
+'EvenNorm.Pair.even_norm_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenNorm.Pair.even_numerators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenNorm.Pair.half_double' depends on axioms: [propext, Quot.sound]
+'EvenNorm.Pair.double_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenNorm.Pair.twice_half_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenNorm.Pair.half_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenNorm.Pair.norm_zero_iff' does not depend on any axioms
+'EvenNorm.Pair.double_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenNorm.zero_fixed' depends on axioms: [propext, Quot.sound]
+'EvenNorm.down_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenNorm.up_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenNorm.Label.shift_even' depends on axioms: [propext]
+'EvenNorm.Label.twice_halfShift' depends on axioms: [propext]
+'EvenNorm.whole_pair_even' depends on axioms: [propext, Quot.sound]
+'EvenNorm.Witness.double_total' depends on axioms: [propext, Quot.sound]
+'EvenNorm.witness_down_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenNorm.witness_up_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenNorm.witness_keeps_slot' depends on axioms: [propext, Quot.sound]
+'EvenNorm.pairs_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenNorm.mem_enumerate' depends on axioms: [propext, Quot.sound]
+'EvenNorm.finite_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenNorm.physical_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenNorm.initial_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenNorm.physical_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenNorm.Controls.sampleBijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenNorm.Controls.sampleRows' depends on axioms: [propext, Quot.sound]
+'EvenNorm.Controls.sampleZeros' depends on axioms: [propext, Quot.sound]
+'EvenNorm.Controls.oddInverseControl' depends on axioms: [propext, Quot.sound]
+'EvenNorm.Controls.publishedLabelsControl' does not depend on any axioms
+'EvenNorm.Controls.publishedZeroAtoms' depends on axioms: [propext, Quot.sound]
+'EvenNorm.Controls.endpointControl' does not depend on any axioms
+'EvenNorm.Controls.equalityEndpoints' depends on axioms: [propext, Quot.sound]
+'EvenNorm.Controls.finiteProfilesEqual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenNorm.Controls.halfProfileExact' depends on axioms: [propext, Quot.sound]
+'EvenNorm.Controls.publishedEvenMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS m=14 to n=28 with two separately labelled zero-norm pairs
+PASS X=107/4 maps 13 even addresses to m=14..26 with squared-count sum 469

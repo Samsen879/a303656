@@ -1,0 +1,26 @@
+{
+  "previous": "followup-dependencies-342.json",
+  "not_git_ancestry": true,
+  "verified": [
+    2757,
+    2763,
+    2762
+  ],
+  "release_side_followups": [
+    {
+      "from": 2757,
+      "to": 2753,
+      "kind": "native-dual-j12-phase-closure"
+    },
+    {
+      "from": 2763,
+      "to": 2756,
+      "kind": "ordinary-mod3-correlation"
+    },
+    {
+      "from": 2762,
+      "to": 2759,
+      "kind": "formal-canonical-parity-transfer"
+    }
+  ]
+}

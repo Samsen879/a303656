@@ -1,0 +1,26 @@
+[
+  {
+    "number": 2757,
+    "head_sha": "1f6e8c7e1b17e6c2e4c2aca395774fa748e42a10",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "Close all original signed low-s qp3 j=12 windows by dual replay",
+    "draft": true,
+    "body": "Completes all 74 original signed j=12 windows (69 newly closed), with 555 blocks and 87,012,084 exact terminal addresses. Independent packed and four-prime-wheel engines matched every terminal address, mask and modular product; all 74 whole-window stock gcds are 1. Root independently folded all original saved ledgers and rechecked the compact package\u2019s input controls from a fresh extraction. Includes all pinned inputs for regeneration and the compact receipt with full ledger hashes. This closes the original low-s j=12 phase only; 759 other inherited intervals remain. A separate full replay from the compact public inputs then passed: 74/74 windows, 555 blocks, 87,012,084 terminal addresses, all three published ledger hashes, and the independent fold. The two-engine run reported 666.14 seconds. Builds on #2753; main remains unchanged."
+  },
+  {
+    "number": 2763,
+    "head_sha": "0460d18d1fe42ee99dad85ae5a0d3dd6fc7def33",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "Prove a mod-3 twisted ordinary two-square correlation at short gaps",
+    "draft": true,
+    "body": "An elementary determinant-pivot and congruence lift proves a genuine mod-3 main term for the ordinary canonical two-square pair correlation at gaps 2H with H odd, 3 not dividing H, and H <= (1+Y)^(1/8). The distinguished physical residue has coefficient sigma_{-1}(H)/24 and the other two have /96, with an explicit power-saving exponent. Both branches of the mod-p lift, both physical endpoints and the two labels for shift 28 are replayed. Root verified the proof structure, all archive seals and the exact standalone controls. This is not an aggregate over all A303656 gaps or a pointwise assertion."
+  },
+  {
+    "number": 2762,
+    "head_sha": "98468a39417ce5e425355901d6eed5cbae6e2c76",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "Formalize canonical norm halving and labelled even windows in Lean",
+    "draft": true,
+    "body": "Std-only exact Lean 4.28.0 arithmetic kernel for #2759. The canonical pair bijection preserves zero and separately labelled occurrences; the original two labels of 28 survive separately, and the fractional endpoint test has exactly 13 even addresses with squared witness total 469 on each side. Root cold replay passed all 36 axiom checks. This formalizes the algebraic transfer, not the analytic correlation theorem or an asymptotic coverage assertion."
+  }
+]
