@@ -1,5 +1,14 @@
 # A303656 Codex 审计索引
 
+## Wave 361 | independent replays
+
+- #2846: independently refolded 11,528 original clips and omission control; whole gcd null.
+- #2847: explicit unequal-shift coefficient and genuine endpoint/singular controls.
+- #2849: conductor-averaged error on both real cuts is below the margin; separate finite costs remain.
+
+[Audit and replay](wave-361/README.md) · [Dependencies](followup-dependencies-361.json)
+
+
 ## Wave 360 | independent replays
 
 - #2839: explicit original totient progression and nonunit lifted endpoint checks.
