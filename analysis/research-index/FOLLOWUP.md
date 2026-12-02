@@ -1,5 +1,14 @@
 # 发布时增补
 
+## Wave 360 | independent replays
+
+- #2839: explicit original totient progression and nonunit lifted endpoint checks.
+- #2841: 10,088 original (1,1) clips cold-refolded, omitted clip 8472 and whole gcd null.
+- #2843: native boundary and strict A=1 classification, original signed reductions.
+
+[Audit and replay](wave-360/README.md) · [Dependencies](followup-dependencies-360.json)
+
+
 ## Wave 359 | independent replays
 
 - #2833: exact determinant boxes with singular multipliers and explicit rectangle constants.
