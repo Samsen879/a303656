@@ -1,0 +1,272 @@
+[
+  {
+    "pr": 2793,
+    "ref": "01a2cd97b21a79bd130749f2a85a485a39124f7b",
+    "path": "analysis/lean-dyadic-norm-shells-and-cuts/Audit.lean",
+    "file": "sources/2793/Audit.lean",
+    "blob": "f3c55fce853c8cd1d4594e5c3feb7710cf2a09d5",
+    "sha256": "d75a64ae2bed1b879f929c2dfb3167d265736f5441ad3fc3a551ae6951d6ff21",
+    "size": 2084
+  },
+  {
+    "pr": 2793,
+    "ref": "01a2cd97b21a79bd130749f2a85a485a39124f7b",
+    "path": "analysis/lean-dyadic-norm-shells-and-cuts/Bridge.lean",
+    "file": "sources/2793/Bridge.lean",
+    "blob": "83954046722107b9ae6a589ef7e50826b642209c",
+    "sha256": "bfe78fb6bd00c8b55c79994325310aa86858286af06ff2e4ddf2044e082de9a7",
+    "size": 7037
+  },
+  {
+    "pr": 2793,
+    "ref": "01a2cd97b21a79bd130749f2a85a485a39124f7b",
+    "path": "analysis/lean-dyadic-norm-shells-and-cuts/Cut.lean",
+    "file": "sources/2793/Cut.lean",
+    "blob": "f0f26f96f9945bd91579a6af2f7acd2aa22d46a7",
+    "sha256": "aee04ed0231731e1a469a731011a9e509c0b5ade70124f1c756e5e1689616199",
+    "size": 3564
+  },
+  {
+    "pr": 2793,
+    "ref": "01a2cd97b21a79bd130749f2a85a485a39124f7b",
+    "path": "analysis/lean-dyadic-norm-shells-and-cuts/EvenNorm.lean",
+    "file": "sources/2793/EvenNorm.lean",
+    "blob": "f206d0b5dabcf71df4526a005aef62ae86ddff34",
+    "sha256": "965ce41f4d862e491de58ddc933cd7e8fe7c6c19811783e2af3bb2c949c5053c",
+    "size": 3301
+  },
+  {
+    "pr": 2793,
+    "ref": "01a2cd97b21a79bd130749f2a85a485a39124f7b",
+    "path": "analysis/lean-dyadic-norm-shells-and-cuts/Native.lean",
+    "file": "sources/2793/Native.lean",
+    "blob": "983384c9c1c70d436ca8e48e0b324ae9ee14529c",
+    "sha256": "84d016a8a59e716a72ee6353af27213670193ec74c9b5b968590febb9414ecd6",
+    "size": 5728
+  },
+  {
+    "pr": 2793,
+    "ref": "01a2cd97b21a79bd130749f2a85a485a39124f7b",
+    "path": "analysis/lean-dyadic-norm-shells-and-cuts/Offset.lean",
+    "file": "sources/2793/Offset.lean",
+    "blob": "e63b25f2f497555f92dcc57446fad0581729f948",
+    "sha256": "7907af4754dba4f23d14b08364b1a1147d25ee724ba73e44f88b1d00e55732bf",
+    "size": 4513
+  },
+  {
+    "pr": 2793,
+    "ref": "01a2cd97b21a79bd130749f2a85a485a39124f7b",
+    "path": "analysis/lean-dyadic-norm-shells-and-cuts/Power.lean",
+    "file": "sources/2793/Power.lean",
+    "blob": "77e50fca1cc8c6849298c57159a0590be3715eee",
+    "sha256": "77aa0a6efbce844a9c84afe3ecd746ea826d1c32b1b411652a890b3b581541a1",
+    "size": 2460
+  },
+  {
+    "pr": 2793,
+    "ref": "01a2cd97b21a79bd130749f2a85a485a39124f7b",
+    "path": "analysis/lean-dyadic-norm-shells-and-cuts/README.md",
+    "file": "sources/2793/README.md",
+    "blob": "1ba7760ed68913e01af5bd5c5f63797b6939cfdc",
+    "sha256": "45f5e296c3a7fd0a57e4abdd2a2c16976ebb615045e2fa3e5bda1379fbadfb19",
+    "size": 3229
+  },
+  {
+    "pr": 2793,
+    "ref": "01a2cd97b21a79bd130749f2a85a485a39124f7b",
+    "path": "analysis/lean-dyadic-norm-shells-and-cuts/REUSED-2782.sha256",
+    "file": "sources/2793/REUSED-2782.sha256",
+    "blob": "41bd1723088e2c4e6dda7fcf00e03d0235962f5d",
+    "sha256": "c2990443d4d9a063cb62c7e6a20c4a7f32b3de030c5becd61451548a43b1b2f9",
+    "size": 239
+  },
+  {
+    "pr": 2793,
+    "ref": "01a2cd97b21a79bd130749f2a85a485a39124f7b",
+    "path": "analysis/lean-dyadic-norm-shells-and-cuts/Replay.lean",
+    "file": "sources/2793/Replay.lean",
+    "blob": "0aca27fbc5462b0adeb8560669d37886304e754e",
+    "sha256": "8078737e2bcfd05685e32d3ed4f9d445f1955f18882d2e3c2c5130642fe31e8d",
+    "size": 988
+  },
+  {
+    "pr": 2793,
+    "ref": "01a2cd97b21a79bd130749f2a85a485a39124f7b",
+    "path": "analysis/lean-dyadic-norm-shells-and-cuts/SHA256SUMS",
+    "file": "sources/2793/SHA256SUMS",
+    "blob": "6428ba17d6889e18f0a11ab4e1a085f5ffe59eb0",
+    "sha256": "77394963cc0868e9be42e79910340ecda8f15d4103d01c2c742e59e68833e6a8",
+    "size": 1097
+  },
+  {
+    "pr": 2793,
+    "ref": "01a2cd97b21a79bd130749f2a85a485a39124f7b",
+    "path": "analysis/lean-dyadic-norm-shells-and-cuts/Shell.lean",
+    "file": "sources/2793/Shell.lean",
+    "blob": "44d85d8fdca1432281b01ec1b6f33887e4d0f1a0",
+    "sha256": "7bac3fd44155739dcdb86a1cd573da874dfdca499d5aaa7c2279fdae5e4b1be4",
+    "size": 3922
+  },
+  {
+    "pr": 2793,
+    "ref": "01a2cd97b21a79bd130749f2a85a485a39124f7b",
+    "path": "analysis/lean-dyadic-norm-shells-and-cuts/Witnesses.lean",
+    "file": "sources/2793/Witnesses.lean",
+    "blob": "992ddbe937b80c040d62a5160ddc3768638a80aa",
+    "sha256": "6d52e1bf9e8ac975e5941d4f878987c905f6a3dc060a6fb11720d4de79fd441f",
+    "size": 8398
+  },
+  {
+    "pr": 2793,
+    "ref": "01a2cd97b21a79bd130749f2a85a485a39124f7b",
+    "path": "analysis/lean-dyadic-norm-shells-and-cuts/lean-toolchain",
+    "file": "sources/2793/lean-toolchain",
+    "blob": "4c685fa085fa1c66103533e992fc82c014a12142",
+    "sha256": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028",
+    "size": 25
+  },
+  {
+    "pr": 2793,
+    "ref": "01a2cd97b21a79bd130749f2a85a485a39124f7b",
+    "path": "analysis/lean-dyadic-norm-shells-and-cuts/replay.sh",
+    "file": "sources/2793/replay.sh",
+    "blob": "a63084e6a3e1b299d5c49005733b877c9bd69e43",
+    "sha256": "cee681698708bec215866849c7dadebe3fb2b68e94a32d68c8fd32c97d0dab04",
+    "size": 1619
+  },
+  {
+    "pr": 2794,
+    "ref": "2b91d9271bf66ff45d2103879d942c7dd89df9fe",
+    "path": "analysis/ordinary-triple-correlation-rank-split/PROOF.md",
+    "file": "sources/2794/PROOF.md",
+    "blob": "f074fbbded115825e0b31006244d0789c35ecd4d",
+    "sha256": "718a554f5fb3e6f5eaefe35cdff5c0b4f7a4720fa4ca848d079a7270429d608e",
+    "size": 11873
+  },
+  {
+    "pr": 2794,
+    "ref": "2b91d9271bf66ff45d2103879d942c7dd89df9fe",
+    "path": "analysis/ordinary-triple-correlation-rank-split/ROOT_REPLAY.txt",
+    "file": "sources/2794/ROOT_REPLAY.txt",
+    "blob": "d3455f482ac13febb54fb342ffe45707eb64df62",
+    "sha256": "244752f15e7dd4e60ef1047104b4fb8bb118cf9dc0d7597d4cf8a75b338f73e2",
+    "size": 1361
+  },
+  {
+    "pr": 2794,
+    "ref": "2b91d9271bf66ff45d2103879d942c7dd89df9fe",
+    "path": "analysis/ordinary-triple-correlation-rank-split/SHA256SUMS",
+    "file": "sources/2794/SHA256SUMS",
+    "blob": "486785e4fdac5652fa56204d634ecdc38f5d5fab",
+    "sha256": "4692dd3310ab8598ea0622bef6e2e7866f7688e31106a82191bb494ad5e56e8b",
+    "size": 233
+  },
+  {
+    "pr": 2794,
+    "ref": "2b91d9271bf66ff45d2103879d942c7dd89df9fe",
+    "path": "analysis/ordinary-triple-correlation-rank-split/verify.py",
+    "file": "sources/2794/verify.py",
+    "blob": "ff30fbc38f4eb16a1a38578548a35e4ec590c92c",
+    "sha256": "b3a46fd9d41c0592e6b77f078d5d5b70652709fe9a06866ed13c20a80b7efab2",
+    "size": 9983
+  },
+  {
+    "pr": 2795,
+    "ref": "9c72d48e7c6ca8dad5760226ac9bbb7668b17cda",
+    "path": "analysis/d13-j10-close-52-medium-windows/ENGINE_DEPENDENCIES.md",
+    "file": "sources/2795/ENGINE_DEPENDENCIES.md",
+    "blob": "816c4e606caffc32a8cdfba1e76a4f05d3ea8efb",
+    "sha256": "04c785aedbd5f77b57117c67b59142f8ff7074b5af4e1bf95aa15fc21c3d50c4",
+    "size": 3713
+  },
+  {
+    "pr": 2795,
+    "ref": "9c72d48e7c6ca8dad5760226ac9bbb7668b17cda",
+    "path": "analysis/d13-j10-close-52-medium-windows/README.md",
+    "file": "sources/2795/README.md",
+    "blob": "eb8ab7099f363be32ffab80a3f679a8ab5c87157",
+    "sha256": "4f4ba2ca8db7eb81955f8d2c1e4ed0331e2e2cc41bc5130cc077bc6888f9cca1",
+    "size": 6089
+  },
+  {
+    "pr": 2795,
+    "ref": "9c72d48e7c6ca8dad5760226ac9bbb7668b17cda",
+    "path": "analysis/d13-j10-close-52-medium-windows/ROOT_REPLAY.txt",
+    "file": "sources/2795/ROOT_REPLAY.txt",
+    "blob": "7be6a533328a75542e6e002e254a4ed80defcdb5",
+    "sha256": "78417e84e47419264fa70e62bb9b374cfd45b1f1b86a18720e300c9d4ec86aa2",
+    "size": 1057
+  },
+  {
+    "pr": 2795,
+    "ref": "9c72d48e7c6ca8dad5760226ac9bbb7668b17cda",
+    "path": "analysis/d13-j10-close-52-medium-windows/SHA256SUMS",
+    "file": "sources/2795/SHA256SUMS",
+    "blob": "1d2e5db819aa69d5b68b10ce465bd4c2bafdbfed",
+    "sha256": "9df726c885ed380a5344fa14d02a5319b6f6d45c429fd723ad0983c706a2dfea",
+    "size": 848
+  },
+  {
+    "pr": 2795,
+    "ref": "9c72d48e7c6ca8dad5760226ac9bbb7668b17cda",
+    "path": "analysis/d13-j10-close-52-medium-windows/advance.py",
+    "file": "sources/2795/advance.py",
+    "blob": "5fbe305942c1c27ee7fd9cf95d76c1fc0cdf43a0",
+    "sha256": "cb86b69d616871d83d10aa1226af6103009ddab31f76c24d818d8dc52ccb7489",
+    "size": 8329
+  },
+  {
+    "pr": 2795,
+    "ref": "9c72d48e7c6ca8dad5760226ac9bbb7668b17cda",
+    "path": "analysis/d13-j10-close-52-medium-windows/audit.py",
+    "file": "sources/2795/audit.py",
+    "blob": "d40164cef7c682afd26d6f930587ecdd38142d3c",
+    "sha256": "131b8bf35ff44c11e342103337883c342ee1fb96d2665ecb49487a36ca7e3f3b",
+    "size": 8414
+  },
+  {
+    "pr": 2795,
+    "ref": "9c72d48e7c6ca8dad5760226ac9bbb7668b17cda",
+    "path": "analysis/d13-j10-close-52-medium-windows/evidence/plan.json",
+    "file": "sources/2795/evidence/plan.json",
+    "blob": "185de3e6aafb11341cbb8ce4dfb2c22742ce09cc",
+    "sha256": "ae54f7000229727ae39152e0291185402584deb35f0a641cfc7d3e5f9b1adc43",
+    "size": 31804
+  },
+  {
+    "pr": 2795,
+    "ref": "9c72d48e7c6ca8dad5760226ac9bbb7668b17cda",
+    "path": "analysis/d13-j10-close-52-medium-windows/evidence/result.json",
+    "file": "sources/2795/evidence/result.json",
+    "blob": "b47d4d27ee72d6649ae594f208af6a0b07eeadab",
+    "sha256": "7d634498b1277b02d23151451b18de0d0fb6b0a2eeacb3afd989d4471a436258",
+    "size": 93469
+  },
+  {
+    "pr": 2795,
+    "ref": "9c72d48e7c6ca8dad5760226ac9bbb7668b17cda",
+    "path": "analysis/d13-j10-close-52-medium-windows/evidence/selection.json",
+    "file": "sources/2795/evidence/selection.json",
+    "blob": "58fe215b774e0e84557d30e95cf21fcd989c5bb2",
+    "sha256": "cfece8cb8c699d1afb403aff6778e5ed54fb90eaf0fde163fbf38e7d9cab310a",
+    "size": 1120
+  },
+  {
+    "pr": 2795,
+    "ref": "9c72d48e7c6ca8dad5760226ac9bbb7668b17cda",
+    "path": "analysis/d13-j10-close-52-medium-windows/evidence/stocks.json",
+    "file": "sources/2795/evidence/stocks.json",
+    "blob": "48f5960706e256a17291f96ea54f047ab6299e30",
+    "sha256": "4cb1119d4a020b7610ef6ba7f856a23a6bff0769622f1d2ddfd2bd3b38822eaa",
+    "size": 8930
+  },
+  {
+    "pr": 2795,
+    "ref": "9c72d48e7c6ca8dad5760226ac9bbb7668b17cda",
+    "path": "analysis/d13-j10-close-52-medium-windows/regenerate.sh",
+    "file": "sources/2795/regenerate.sh",
+    "blob": "bea3bc04925033c606237d2c49e1b99ed87e4ee7",
+    "sha256": "a9cadf42fef40d909d87c1c07dd4366c079ed9c8a8811d8bf0bd6d57e6b28071",
+    "size": 1419
+  }
+]

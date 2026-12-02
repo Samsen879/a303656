@@ -1,5 +1,14 @@
 # A303656 最新研究索引
 
+## Wave 350 | independent replays
+
+- #2793: exact dyadic shells and physical endpoint preservation, 49 Lean declarations.
+- #2794: rank-one fixed-triple count, small-determinant bound, and exact remaining rank-two congruence.
+- #2795: exact fold of all 558 pinned raw boxes, 52 original j10 exclusions, omission reopens. The 8 nonempty windows are the historical scope of that PR.
+
+[Audit and replay](wave-350/README.md) · [Dependencies](followup-dependencies-350.json)
+
+
 ## Wave 349 | independent replays
 
 - #2790: fixed-pair mod-60, both pivot parities at v2=1, mod-8 native negative control.
