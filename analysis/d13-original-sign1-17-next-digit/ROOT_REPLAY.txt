@@ -1,0 +1,19 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Pinned native literal modules and pre-stock gate verified
+'D13DigitLift.square289_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13DigitLift.twice_lower_lift_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13DigitLift.once_accepted_upper_read_nonzero' depends on axioms: [propext, Quot.sound]
+'D13DigitLift.once_next_reads_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13DigitLift.native_twice_constants' does not depend on any axioms
+'D13DigitLift.twice_local_square_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13DigitLift.normalized_twice_quotient_iff' depends on axioms: [propext, Quot.sound]
+'D13DigitLift.normalized_twice_height_iff' depends on axioms: [propext]
+'D13DigitLift.twice_raw_congruences_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13DigitLift.twice_complete_local_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13DigitLift.exact_mark_two_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13DigitLift.positive_native_address' depends on axioms: [propext]
+'D13DigitLift.negative_native_address' depends on axioms: [propext]
+'D13DigitLift.positive_native_local_control' does not depend on any axioms
+'D13DigitLift.negative_local_quotient_control' does not depend on any axioms
+'D13DigitLift.negative_native_local_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean 4.28.0 verified 16 declaration axiom checks
