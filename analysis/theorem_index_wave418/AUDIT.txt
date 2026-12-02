@@ -1,0 +1,111 @@
+A303656 Wave 418 — original D13 j=9 retirement ledger and mod-71 continuation
+
+Verified #3094 at 77cb3ae5d3abbe69b9b32027d04ac8eb82e55890.
+The original signed fixed-U qp3 keys (18721,1) and (55777,1)
+are excluded. This leaves 18 of the original 74 keys open.
+The statement is for exactly the pinned receiver, original height,
+j=9 signed domain and stock certificate.
+
+Newest independent counts
+ Key          v17(E)  Live / inherited  Before 71 / after 71  Cover  Gcd
+ (18721,1)      0           17 / 4          16,735 / 5,660      31    1
+ (55777,1)      2           56 / 56         18,519 / 6,319      33    1
+
+I regenerated both signed inclusive height cuts using the actual E,
+then enumerated the 323 residue labels and all singleton and pair
+allocations, with signed orientation, true block orders and minimum
+floors. I transferred only original full-subset inherited covers.
+The four and 56 inherited bands contain 52,368,640,214 and
+246,078,247,084 addresses, respectively. The first key's live
+orientations all meet block 31; the second's all meet block 33.
+The supplied stock provenance matches actual moduli, their exact
+prime-divisor orders, the first eligible order classes above
+296728550909, and the coprime stock union dividing each original N/E.
+
+The 71-gate uses actual e=Eu. Reconstructed native constants give
+gN=4, 13H=22, sigma=4, sigma+52A=20 modulo 71. Both E divide N
+and have residues 32 and 28 modulo 71. The residual prime floor
+makes every genuine u a unit there. Evaluating the denominator-
+cleared radicands independently, and cross-checking the inverse
+formula, gives the 24 allowed nonzero e classes
+  3 4 6 8 10 15 16 21 25 28 29 31
+  40 42 43 46 50 55 56 61 63 65 67 68.
+At mod 17 the depth-two branch retains a unit gN/E term in the
+trace. Its upper square test reads the original radicand modulo 17.
+The division by 17^2 used at depth one does not transfer to depth two.
+
+Using a different split of the nine prime wheels and a binary-search
+CRT merge, I regenerated all live candidate indices and recomputed all
+per-band stage histograms and bounded direct controls. The translated
+mod-71 gate reduces 35,254 to 11,979, below the joint 30,000 cap.
+I took all 11,979 scalar gcds and independently reproduced the 73
+band products, the grouped residues, the candidate-index hashes,
+and the stock-stream hashes. SHA-256 of the two lowercase hex group
+residues, in table order:
+  8047b8c9368e1752b5d992585490129c6e3095b2a0b87cb3619882f0f1579fa1
+  5afbdb396a5bfd4448f31790b3f16c42ab573e39ba964b2674ef98a5f0dd0bd2
+
+Adverse controls
+ The actual original (18721,1) index 3104826592 in residue band 1
+ gives u=7350386454667836173361505. It survives through 67, has
+ radicands (70,15) at 71 and nonzero literal N mod e. This rejects
+ by the lower nonsquare. The same fresh pass finds genuine wrong
+ untranslated admissions and rejections. In that band, at index
+ 109153005 the pair (u mod 71,e mod 71)=(56,17) wrongly passes
+ if one applies the e table directly to u. At index 13676746,
+ the pair (22,65) exposes the opposite mistake.
+
+ For (55777,1) in original residue band 7, the four reconstructed
+ live orientations are (29,33),(33,29),(32,33),(33,32). Block 29
+ alone misses both orientations involving 32, and block 32 alone
+ misses both involving 29. Block 33 meets all four. Dropping this
+ band omits 4,394,254,413 signed addresses and 114 final candidates.
+ The rejected substitutions bind to the actual omitted block-33
+ modulus SHA-256
+  9bfb99d694adc527e22690d7d92ba50bd6cb4420497ca4741f76d8d117760878.
+ This check uses the original live graph; the earlier block-33
+ inherited smaller-factor fold is a separate premise.
+
+Retirement ledger
+ The 74 original signed keys match the #3021 universe. Its 54 open
+ keys shrink to 50 in the #3035 input after the four sparse carry
+ exclusions. The exact receipt fold through #3056 reaches 38.
+ From there, the ordered counts are
+  #3059 36, #3061 34, #3063 32, #3068 30, #3073 28, #3078 26,
+  #3079 24, #3085 22, #3091 20, #3094 18.
+ Each linked transition removes its first two distinct open keys,
+ matches the actual predecessor head, and reproduces both ordered key
+ digests and the paid-test count. There are 168600 carried tests
+ through #3091 and 11979 new ones. Remaining keys in engine order:
+  (16417,1) (13073,1) (9809,17) (1649,1) (1649,17) (3281,1)
+  (13073,17) (3281,17) (769,17) (289,17) (289,1) (769,1)
+  (97,1) (97,17) (193,1) (17,1) (17,17) (1,1)
+ SHA-256 of the canonical ordered list:
+  1615804268fbfb7023a61ad151f9f5ba2ed2b485645010d4f07f27e7481b9fd3
+
+Identity and scope
+ All six #3094 files were matched against exact Git blobs. The pinned
+ producer product-only run matched the collective receipt byte for byte.
+ I independently reproduced its collective and signed projection digests:
+  receipt a7dfbdbeb4b8ddead62b54c0e5468ae7dc3c695878a4e44daa827a1e8692413b
+  (18721,1) c258f09e1ae243c201efb07fd9ae30eb63ff718914361af8b84b2407dbb3d0fa
+  (55777,1) d330202daa134f43183f3ca3498fe2f13eaf99ac92d7386a6d3aad3ca8b768e6
+
+ PINNED-HEADS.json records the immutable commit, repository path and
+ Git blob for each old receipt and the original scope. For older
+ transitions I rechecked those exact bytes and ordered ledger logic;
+ the pinned older stock exclusions and the original residual floor
+ are premises. I checked the inherited compact seams and stock order
+ certificates again but did not rerun the earlier native stock tests
+ or raw block scans. Fresh arithmetic is for the two #3094 keys only.
+ The original priority lines #367, #356, #693, #765–774 and the
+ existing explicit-onset frontier are unaffected.
+
+Reproduction with the existing native inputs and prior packages
+  sha256sum -c SHA256SUMS.txt
+  set -o pipefail
+  python3 -I -B independent.py --root NATIVE_PACKAGE_ROOT \
+      | cmp independent.log -
+ The source maps local package aliases to the immutable receipt pins.
+ It uses the pinned Wave 409 stock/CRT helper and the pinned #3038
+ original receiver reconstruction. No repository or remote writes.
