@@ -1,1 +1,85 @@
-IyBFZmZlY3RpdmUgd2hvbGUtd2luZG93IG9uc2V0IEw9MSB3aXRoIHRoZSBjb21wbGV0ZSBtYXJrZWQgZGVlcC1wb3dlciB0YWlsCgoqKlRoZSBcKDNeezMxfVwpIGJhcnJpZXIgaXMgcmVtb3ZlZC4qKiBUaGUgbWFya2VkIGRlZXAtcG93ZXIgdGhlb3JlbSBob2xkcyBmb3IgZXZlcnkgXChaXGdlMVwpIHdpdGggaXRzIG9yaWdpbmFsIGNvbnN0YW50cy4gSXQgYWxzbyBhZG1pdHMgYSBib3VuZCBpbiB0ZXJtcyBvZiB0aGUgYWN0dWFsIHJldGFpbmVkIGRlcHRoIGF0IGVhY2ggcHJpbWUuIFdpdGggdGhhdCBleHRlbnNpb24sIHRoZSBmdWxsIHBoeXNpY2FsIHJlcGxheSBwYXNzZXMgYXQgKipcKEw9MVwpKiouIFVzaW5nIHRoZSBmcm96ZW4gcGh5c2ljYWwgaW5wdXRzLCBmb3IgZXZlcnkgcmVhbCBcKFhcZ2UgMl57Ml57NTB9fVwpIHRoZSBleGNlcHRpb24gZGVuc2l0eSBvbiBcKChYLDJYXVwpLCB3aXRoIGRlbm9taW5hdG9yIFwoXGxmbG9vcjJYXHJmbG9vci1cbGZsb29yIFhccmZsb29yXCksIGlzIHN0cmljdGx5IGJlbG93OgoKfCBNb21lbnQgaW5wdXQgfCBDYXAgfAp8LS0tfC0tLTp8CnwgU2FmZSBcKEtfezQyfTwyLzNcKSB8ICoqMjI0LjYxNzQwMDUzMDQzNiBwcG0qKiB8CnwgUGh5c2ljYWwgXChLX3s0Mn08Mjc3LzEwMDBcKSB8ICoqMjI0LjYwMjk2MDc0NTc2NSBwcG0qKiB8CgpUaGVzZSBhcmUgZWFybGllci1vbnNldCBib3VuZHMgd2l0aCBsb29zZXIgY2FwcyB0aGFuIHRoZSBcKEw9MlwpIGJvdW5kcy4gVGhlIHJlcGxheSByZXRhaW5zIHRoZSBmdWxsIFwoUVwpIGFuZCBcKFFfSVwpLgoKIyMjIEEgZGVwdGgtZGVwZW5kZW50IGJvdW5kIGZvciB0aGUgY29tcGxldGUgbWl4ZWQgdGFpbAoKTGV0IFwoXG1hdGhjYWwgUD1ce3A6N1xsZSBwXGxlMzU4MDEsXCBwXGVxdWl2M1xibW9kNCxcIHBcdGV4dHsgcHJpbWV9XH1cKS4gQXQgZWFjaCBtYXJrZWQgcHJpbWUgY2hvb3NlIGFueSByZXRhaW5lZCBkZXB0aCBcKGVfcFxnZTBcKSBhbmQgd3JpdGUgXChOX3A9ZV9wKzFcKS4gVXNlIHRoZSBvcmlnaW5hbCBtYXJrZWQgbXVsdGlwbGljaXR5IFwoXHN1bV9wXG1hdGhiZjFfe3ZfcChkKVxnZSBOX3B9XCksIHRoZSBvcmlnaW5hbCBHYXVzc2lhbiB3ZWlnaHRzIFwoMSwwLDRcKSwgYW5kIHRoZSBvcmlnaW5hbCByYXctY29ycmVsYXRpb24gd2VpZ2h0cyBcKDQsMCwyNFwpIGRpdmlkZWQgYnkgXChccGleMlwpLgoKRm9yIFwocFxpblxtYXRoY2FsIFBcKSwgcHV0IFwoa19wPVxvcGVyYXRvcm5hbWV7b3JkfV9wM1wpLCBcKGJfcD12X3AoM157a19wfS0xKVwpLCBhbmQgXCh1X3A9cF57Yl9wfS9rX3BcKS4gVXNlIFwodV8yPTRcKS4gV2l0aCBcKHI9cF57LTJ9XCksIGRlZmluZQpcWwogRF9wKE4pPXVfcCByXk4KIFxsZWZ0WwogXGZyYWN7KDYvNSlOXGxvZyBwKzgvNX17MS1yfQogK1xmcmFjeyg2LzUpXGxvZyBwXCxyfXsoMS1yKV4yfQogXHJpZ2h0XSwKIFxxcXVhZCBEXzMoTik9XGZyYWN7MTEwN317NDAwfVwsM157LTJOfS4KXF0KSWYgXChHXCkgYW5kIFwoQ1wpIGRlbm90ZSB0aGUgdHdvIGNvbXBsZXRlIG1hcmtlZCB0YWlscywgdGhlbgpcWwogRzxcZnJhYzkyXHN1bV97cFxpblxtYXRoY2FsIFB9RF9wKE5fcCkrNkRfMihOXzIpKzNEXzMoTl8zKSwKIFxxcXVhZAogXHBpXjIgQzwyNFxzdW1fe3BcaW5cbWF0aGNhbCBQfURfcChOX3ApKzM2RF8yKE5fMikrMTZEXzMoTl8zKS4KIFx0YWd7MX0KXF0KClRoZSBrZXkgaXMgdG8gZXZhbHVhdGUgdGhlIGNvZmFjdG9yIGVzdGltYXRlIGF0IHRoZSAqKmFjdHVhbCoqIG9yZGVyIFwoaz1cb3BlcmF0b3JuYW1le29yZH1fe3BeXG51fTNcKS4gUmVtb3ZpbmcgdGhlIGZ1bGwgXChwXCktcG93ZXIgZnJvbSBhIGNvbmR1Y3RvciBhbmQgcmVkdWNpbmcgdGhlIHNhbWUgY29sbGlzaW9uIG1vZHVsbyBcKHBeXG51XCkgYW5kIGl0cyBjb3ByaW1lIGNvZmFjdG9yIGdpdmVzIHRoZSBpbmhlcml0ZWQgXChJKGspXCkgYm91bmQuIEluIGZhY3QsIGZpeGluZyB0aGUgb3RoZXIgdGhyZWUgZXhwb25lbnQgdmFsdWVzIGxlYXZlcyBhdCBtb3N0IG9uZSBjbGFzcyBmb3IgdGhlIGZvdXJ0aCBtb2R1bG8gXChcb3BlcmF0b3JuYW1le2xjbX0oayxcb3BlcmF0b3JuYW1le29yZH1fbTMpXCkuIE5vIHByb2R1Y3Qgb2YgaW5kZXBlbmRlbnQgcHJpbWUgcHJvYmFiaWxpdGllcyBpcyB1c2VkLiBGb3IgXChwXGluXG1hdGhjYWwgUFwpLCBcKGtcZ2UzXCkgYW5kIGxpZnRpbmcgZ2l2ZXMKXFsKIGs9a19wIHBee1xtYXgoMCxcbnUtYl9wKX0sXHFxdWFkCiBrXnstMX1cbGUgdV9wIHBeey1cbnV9LFxxcXVhZCBcbG9nIGtcbGVcbnVcbG9nIHAuClxdCkNvbnNlcXVlbnRseSBcKEkoayk8dV9wIHBeey1cbnV9KCg2LzUpXG51XGxvZyBwKzgvNSlcKSwgKippbmNsdWRpbmcgXChcbnU8Yl9wXCkqKi4gVGhpcyBjb3ZlcnMgZXZlbiB0aGUgdW5saWZ0ZWQgXCgxMVwpIGxldmVsLiBBdCBcKDJeXG51XCkgdGhlIHNhbWUgZXN0aW1hdGUgZm9sbG93cyBmcm9tIHRoZSBleGFjdCBvcmRlciBmb3IgXChcbnVcZ2U0XCkuIEF0IFwoXG51PTEsMiwzXCkgdGhlIGZyb3plbiBcKEkoMSk8NDEvMjVcKSBpcyBiZWxvdyB0aGUgc2FtZSBlbnZlbG9wZS4gU3VtbWluZyB0aGUgcmVzdWx0aW5nIGdlb21ldHJpYyBzZXJpZXMgZ2l2ZXMgXChEX3BcKS4gW0NvbXBsZXRlIGNvZmFjdG9yIGJvdW5kXShodHRwczovL2dpdGh1Yi5jb20vU2Ftc2VuODc5L2EzMDM2NTYvYmxvYi80NmQwM2ZlOWZhMTI1MmU0OWRiZDE1MDNlMThiNDk3NmY3Njk4ZTAyL2FuYWx5c2lzL3Jlc2VhcmNoLWluZGV4L3dhdmUtMjczL3NvdXJjZXMvMjEzOC9FTkVSR1lfQ09NUExFVEVfVEFJTC5tZCkgwrcgW09yaWdpbmFsIG1hcmtlZCB0aGVvcmVtIGFuZCB3ZWlnaHRzXShodHRwczovL2dpdGh1Yi5jb20vU2Ftc2VuODc5L2EzMDM2NTYvYmxvYi80NmQwM2ZlOWZhMTI1MmU0OWRiZDE1MDNlMThiNDk3NmY3Njk4ZTAyL2FuYWx5c2lzL3Jlc2VhcmNoLWluZGV4L3dhdmUtMjkyL3NvdXJjZXMvTE9XX1BSSU1FX0RFRVBfVEFJTC5tZCkKCkF0IFwoM15cbnVcKSwgdGhlIGV2ZW50dWFsIDMtY29vcmRpbmF0ZSB2YW5pc2hlcy4gRXhwb3NlIGJvdGggNS1leHBvbmVudHMgZmlyc3QuIFRoZWlyIGVxdWFsaXR5IG1vZHVsbyBcKDNeXG51XCkgaGFzIHByb2JhYmlsaXR5IFwoMS8oMlxjZG90M157XG51LTF9KVwpLiBDb25kaXRpb25hbCBvbiB0aG9zZSB2YWx1ZXMgYW5kIG9uZSAzLWV4cG9uZW50LCB0aGUgb3RoZXIgMy1leHBvbmVudCBpcyB1bmlmb3JtIG9uIGl0cyBvcmJpdCBtb2R1bG8gdGhlIHdob2xlIGNvcHJpbWUgY29mYWN0b3IgXChtXCkuIFRodXMKXFsKIFxyaG8oM15cbnUgbSlcbGUKIFxmcmFjezF9ezJcY2RvdDNee1xudS0xfVxvcGVyYXRvcm5hbWV7b3JkfV9tM30sCiBccXF1YWQgKG0sNik9MS4KXF0KVGhlIGNvbXBsZXRlIGNvZmFjdG9yIHN1bSBjb3N0cyBcKEkoMSk8NDEvMjVcKS4gVGhlIGdlb21ldHJpYyBmYWN0b3IgaXMgXCgoMy8yKS8oMS0xLzkpPTI3LzE2XCksIGdpdmluZyBcKERfM1wpLiBUaGlzIHByb2R1Y3QgYm91bmQgaXMgYXR0YWluZWQgYXQgdGhlIGFjdHVhbCBtaXhlZCBjb25kdWN0b3JzIFwoMTVcKSBhbmQgXCg2M1wpLCB3aXRoIGNvbGxpc2lvbnMgXCgxLzhcKSBhbmQgXCgxLzM2XCkuIFRoZSBleGFjdCBcKDExXCktbGV2ZWwgY29udHJvbCBpcyBcKFxyaG8oNzcpPTQwMy8yNzAwMDwxLzMwXCksIHdoZXJlIHRoZSB0d28gMy1vcmRlcnMgYXJlIFwoNVwpIGFuZCBcKDZcKS4gUmVzdG9yaW5nIHRoZSAyLSBhbmQgMy1wcmltYXJ5IHJlY2lwcm9jYWwgd2VpZ2h0cyBnaXZlcyAoMSkuCgpUYWtpbmcgXChlX3A9dl9wKHFfWilcKSwgXChxX1o9XG9wZXJhdG9ybmFtZXtsY219KDEsXGxkb3RzLFxsZmxvb3IgWlxyZmxvb3IpXCksIGdpdmVzIFwocF57Tl9wfT5aXCkgYW5kIFwoTl9wXGxvZyBwXGxlXGxvZyBaK1xsb2cgcFwpLiBUaGUgZXhhY3QgbGlmdGluZyBzdW1zIGluIHRoZSB2ZXJpZmllciBiZWxvdyBub3cgeWllbGQsIGZvciBldmVyeSByZWFsIFwoWlxnZTFcKSwKXFsKIEc8XGZyYWN7KDMzNTY5NC81KVxsb2cgWiszMzEwNzI3MTcvNDAwfXtaXjJ9LAogXHFxdWFkCiBDPFxmcmFjeygxNzkwNDk2LzUpXGxvZyBaKzExMDM1OTAyMy8yNX17XHBpXjJaXjJ9LgpcXQpCb3RoIGltcGx5IHRoZSBvbGQgcHVibGlzaGVkIGJvdW5kcy4gVGhlc2UgYXJlIGV2ZW50dWFsLWxhdyBlc3RpbWF0ZXMuIEluIHRoZSBwaHlzaWNhbCBicmlkZ2UgdGhleSBlbnRlciAqKmFmdGVyKiogc21vb3RoIHRydW5jYXRpb24uIFRoZSBmaW5pdGUtcHJlZml4LCBub256ZXJvIHJvdWdoLWdhcCwgYW5kIGVxdWFsLXZhbHVlIGRpYWdvbmFsIHRlcm1zIHJlbWFpbiBzZXBhcmF0ZS4KCiMjIyBQaHlzaWNhbCB0cmFuc2ZlciBhdCBcKEw9MVwpCgpGcmVlemUgXChaPTJeezQ4fVwpLCBcKEhfMz0zOTAwXjJcKSwgXChIXzU9MjMwMF4yXCksIGFuZCByZXRhaW4gXChRPVxvcGVyYXRvcm5hbWV7bGNtfShxX1osTF8zKEhfMyksTF81KEhfNSkpXCkgYW5kIHRoZSBvcmlnaW5hbCBpbmVydCBcKFFfSVwpLiBUaGUgZmlyc3Qgb21pdHRlZCBvcmRlcnMgc2hvdyB0aGF0IGV2ZXJ5IG1hcmtlZCBkZXB0aCBpbiBcKFFcKSBlcXVhbHMgaXRzIGRlcHRoIGluIFwocV9aXCkgYXQgdGhpcyBwb2ludC4gSW4gcGFydGljdWxhciBcKHZfNShRKT0yMFwpLCBcKHZfezE3fShRKT0xMVwpLiBUaGUgZGVwdGgtZGVwZW5kZW50IHZlcmlmaWVyIGdpdmVzIFwoXHBpXjIgWl4yIEM8MjQyNjA4XCksIG1vcmUgdGhhbiBhIGZhY3RvciA2NyBiZWxvdyB0aGUgb2xkIGV4cGxpY2l0IGFsbG93YW5jZSBhdCB0aGlzIFwoWlwpLiBUaGUgd2hvbGUtd2luZG93IGludm9pY2UgY29uc2VydmF0aXZlbHkgdXNlcyB0aGUgb3JpZ2luYWwgY29lZmZpY2llbnQgZm9ybXVsYSwgd2hvc2UgZG9tYWluIGlzIG5vdyBwcm92ZWQuCgpUaGUgcmVtYWluaW5nIGZpbml0ZSBsb3ctdGFpbCBhcmd1bWVudCB1c2VzIHRoZSBhY3R1YWwgcHJpbWFyeSBkZXB0aHMuIEl0cyByZWxhdGl2ZS1rZXJuZWwgZXhjZXNzIHN1bXMgdG8gbGVzcyB0aGFuIFwoKDE5MTRcY2RvdDMvOCs0KS9aPDEwMDAvWlwpLiBUaGUgZnJvemVuIHdlaWdodOKAmXMgbG93IHBlcmlvZCBkaXZpZGVzIFwoUVwpLCBhbmQgYm90aCBmaW5pdGUgYXhpcyBsZW5ndGhzIGNsZWFyIHRoZSBvcmlnaW5hbCBmbG9vciBhbmQgdHJhbnNpZW50IG1hcmdpbnMuIEhlcmUgXChcbG9nIFo+MzNcKSBjbGVhcnMgdGhlIEV1bGVyIGRvbWFpbiwgdGhlIGxhdHRpY2Ugc2xhY2sgZXhjZWVkcyBcKDE3eyx9MDAweyx9MDAweyx9MDAweyx9MDAwXCksIGFuZCB0aGUgY29lZmZpY2llbnQtNyBkaWFnb25hbCBjaGVjayBwYXNzZXMgYXQgXChjXGdlMl57NDl9XCkgdXNpbmcgXChcbG9nKDJeezQ5fSk8MzVcKS4gVGhlIHNpZ25lZCB0ZXJtaW5hbCBjdXRvZmYgaXMgXCgyXns0OH09WlwpLCBzbyBpdHMgcmVtYWluaW5nIHJlY2lwcm9jYWwgbWFzcyBpcyBib3VuZGVkIGJ5IFwoSy8oWlxsb2cgWik8NDcvNTAwXCksIHdoZXJlIFwoSz0uMzM0SF8zXjIrLjQ5SF81XjJcKS4gQm90aCBzaGlmdGVkIGVuZHBvaW50cyBcKFgtXHNpZ21hLDJYLVxzaWdtYVwpIHJldGFpbiB0aGUgc2FtZSBsaXRlcmFsIGxhYmVsIG11bHRpc2V0LiBTaW5jZSBcKFxzaWdtYVwpIGlzIGludGVncmFsLCB0aGVpciBmbG9vciBkaWZmZXJlbmNlIGlzIGV4YWN0bHkgdGhlIG9yaWdpbmFsIGRlbm9taW5hdG9yIGZvciBldmVyeSByZWFsIFwoWFwpLiBbUmF3IGZpbml0ZSBicmlkZ2VdKGh0dHBzOi8vZ2l0aHViLmNvbS9TYW1zZW44NzkvYTMwMzY1Ni9ibG9iLzQ2ZDAzZmU5ZmExMjUyZTQ5ZGJkMTUwM2UxOGI0OTc2Zjc2OThlMDIvYW5hbHlzaXMvcmVzZWFyY2gtaW5kZXgvd2F2ZS0zMDgvc291cmNlcy9wcm9vZnMvV0VJR0hURURfUkFXX0JSSURHRV9DQU5ESURBVEUubWQpIMK3IFtTaWduZWQgdGVybWluYWwgYW5kIHBoeXNpY2FsIHRyYW5zZmVyXShodHRwczovL2dpdGh1Yi5jb20vU2Ftc2VuODc5L2EzMDM2NTYvYmxvYi80NmQwM2ZlOWZhMTI1MmU0OWRiZDE1MDNlMThiNDk3NmY3Njk4ZTAyL2FuYWx5c2lzL3Jlc2VhcmNoLWluZGV4L3dhdmUtMzA5L1JFQURNRS5tZCkKClRoZSBhc3NlbWJsZWQgcmVwbGF5IGV4aXRlZCBzdWNjZXNzZnVsbHkuCgp8IENoZWNrIHwgRXhhY3QgcmVzdWx0IHwKfC0tLXwtLS06fAp8IENvbXBsZXRlIGF0YW5oIC8gcG93ZXIgdGFpbCBjZWlsaW5ncywgXCgxMF57LTI0fVwpIHwgMTE2OTgwODYyMjY2OCAvIDExNjc0MDY1NzMyMTcgfAp8IENoYXJnZWQgY29tcGxldGUgdGFpbCwgXCgxMF57LTI0fVwpIHwgMTE2OTgwODYyMjY2OSB8CnwgRGlyZWN0IHNpZ25lZCBzY2FuLCBzYWZlIC8gcGh5c2ljYWwsIFwoMTBeey0xOH1cKSB8IDE2NDc5NTMxNzExIC8gMTA2MjMwNzkzNzIgfAp8IE9uY2Utcm91bmRlZCB3aW5kb3cgcGF5bWVudCwgc2FmZSAvIHBoeXNpY2FsLCBcKDEwXnstMTh9XCkgfCA0MTU4MTU1MjQwMjYgLyA0MDEzNzU3MzkzNTUgfAoKVGhlIGZpbmFsIG51bWVyYXRvcnMgYWRkIGAyMjQyMDE1ODUwMDY0MDhgIGFuZCB0d28gcmVzZXJ2ZSB1bml0cyB0byB0aGUgb25jZS1yb3VuZGVkIHBheW1lbnRzLgoKClRoaXMgaXMgYW4gZWZmZWN0aXZlIGRlbnNpdHkgYm91bmQsIG5vdCBhIHBvaW50d2lzZSByZXNvbHV0aW9uLiBUaGUgcHJldmlvdXMgbGF0ZXItb25zZXQgYm91bmRzIHJlbWFpbiB0aWdodGVyLiBUaGUgb2xkIEw9MSBvYnN0cnVjdGlvbiB1c2VzIHRoZSBvbGQgZG9tYWluIHJlc3RyaWN0aW9uIGFuZCBkb2VzIG5vdCBhcHBseSB0byB0aGlzIHRhaWwgZm9ybXVsYS4KCiMjIFJlcGxheQoKVGhlIGJhc2Ugc291cmNlIGFuZCBwcmVyZXF1aXNpdGVzIGFyZSBwaW5uZWQgaW4gdGhlIGRyaXZlcnMuIFVzZSB0aGUgYGFuYWx5c2lzL3Jlc2VhcmNoLWluZGV4YCB0cmVlIGF0IHRoZSBXYXZlIDMxNCBpbmRleCBoZWFkIGxpbmtlZCBhYm92ZS4gVGhlIHBoeXNpY2FsIEV1bGVyIGRvbWFpbiBhdCB0aGlzIHBvaW50IGFsc28gZm9sbG93cyBmcm9tIHRoZSBnZW5lcmFsIHR3by1jbGFzcyBCTU9SIGNvbnN0YW50IDEvODQwOiBgMi8oODQwKjMzKSs1L1ogPCAxLzEwMDAwYDsgbm8gc2hhcnBlciBzbWFsbC1jbGFzcyBzbG9wZSBpbnB1dCBpcyBuZWVkZWQgdGhlcmUuCgpgYGBzaApweXRob24zIC1CIHZlcmlmeV9kZWVwX3Bvd2VyLnB5CnB5dGhvbjMgLUIgcmVwbGF5X0wxLnB5IHJlcGxheV9MMi5weSAvcGF0aC90by9hbmFseXNpcy9yZXNlYXJjaC1pbmRleApzaGEyNTZzdW0gLWMgU0hBMjU2U1VNUwpgYGAKCg==
+# Effective whole-window onset L=1 with the complete marked deep-power tail
+
+**The \(3^{31}\) barrier is removed.** The marked deep-power theorem holds for every \(Z\ge1\) with its original constants. It also admits a bound in terms of the actual retained depth at each prime. With that extension, the full physical replay passes at **\(L=1\)**. Using the frozen physical inputs, for every real \(X\ge 2^{2^{50}}\) the exception density on \((X,2X]\), with denominator \(\lfloor2X\rfloor-\lfloor X\rfloor\), is strictly below:
+
+| Moment input | Cap |
+|---|---:|
+| Safe \(K_{42}<2/3\) | **224.617400530436 ppm** |
+| Physical \(K_{42}<277/1000\) | **224.602960745765 ppm** |
+
+These are earlier-onset bounds with looser caps than the \(L=2\) bounds. The replay retains the full \(Q\) and \(Q_I\).
+
+### A depth-dependent bound for the complete mixed tail
+
+Let \(\mathcal P=\{p:7\le p\le35801,\ p\equiv3\bmod4,\ p\text{ prime}\}\). At each marked prime choose any retained depth \(e_p\ge0\) and write \(N_p=e_p+1\). Use the original marked multiplicity \(\sum_p\mathbf1_{v_p(d)\ge N_p}\), the original Gaussian weights \(1,0,4\), and the original raw-correlation weights \(4,0,24\) divided by \(\pi^2\).
+
+For \(p\in\mathcal P\), put \(k_p=\operatorname{ord}_p3\), \(b_p=v_p(3^{k_p}-1)\), and \(u_p=p^{b_p}/k_p\). Use \(u_2=4\). With \(r=p^{-2}\), define
+\[
+ D_p(N)=u_p r^N
+ \left[
+ \frac{(6/5)N\log p+8/5}{1-r}
+ +\frac{(6/5)\log p\,r}{(1-r)^2}
+ \right],
+ \qquad D_3(N)=\frac{1107}{400}\,3^{-2N}.
+\]
+If \(G\) and \(C\) denote the two complete marked tails, then
+\[
+ G<\frac92\sum_{p\in\mathcal P}D_p(N_p)+6D_2(N_2)+3D_3(N_3),
+ \qquad
+ \pi^2 C<24\sum_{p\in\mathcal P}D_p(N_p)+36D_2(N_2)+16D_3(N_3).
+ \tag{1}
+\]
+
+The key is to evaluate the cofactor estimate at the **actual** order \(k=\operatorname{ord}_{p^\nu}3\). Removing the full \(p\)-power from a conductor and reducing the same collision modulo \(p^\nu\) and its coprime cofactor gives the inherited \(I(k)\) bound. In fact, fixing the other three exponent values leaves at most one class for the fourth modulo \(\operatorname{lcm}(k,\operatorname{ord}_m3)\). No product of independent prime probabilities is used. For \(p\in\mathcal P\), \(k\ge3\) and lifting gives
+\[
+ k=k_p p^{\max(0,\nu-b_p)},\qquad
+ k^{-1}\le u_p p^{-\nu},\qquad \log k\le\nu\log p.
+\]
+Consequently \(I(k)<u_p p^{-\nu}((6/5)\nu\log p+8/5)\), **including \(\nu<b_p\)**. This covers even the unlifted \(11\) level. At \(2^\nu\) the same estimate follows from the exact order for \(\nu\ge4\). At \(\nu=1,2,3\) the frozen \(I(1)<41/25\) is below the same envelope. Summing the resulting geometric series gives \(D_p\). [Complete cofactor bound](https://github.com/Samsen879/a303656/blob/46d03fe9fa1252e49dbd1503e18b4976f7698e02/analysis/research-index/wave-273/sources/2138/ENERGY_COMPLETE_TAIL.md) · [Original marked theorem and weights](https://github.com/Samsen879/a303656/blob/46d03fe9fa1252e49dbd1503e18b4976f7698e02/analysis/research-index/wave-292/sources/LOW_PRIME_DEEP_TAIL.md)
+
+At \(3^\nu\), the eventual 3-coordinate vanishes. Expose both 5-exponents first. Their equality modulo \(3^\nu\) has probability \(1/(2\cdot3^{\nu-1})\). Conditional on those values and one 3-exponent, the other 3-exponent is uniform on its orbit modulo the whole coprime cofactor \(m\). Thus
+\[
+ \rho(3^\nu m)\le
+ \frac{1}{2\cdot3^{\nu-1}\operatorname{ord}_m3},
+ \qquad (m,6)=1.
+\]
+The complete cofactor sum costs \(I(1)<41/25\). The geometric factor is \((3/2)/(1-1/9)=27/16\), giving \(D_3\). This product bound is attained at the actual mixed conductors \(15\) and \(63\), with collisions \(1/8\) and \(1/36\). The exact \(11\)-level control is \(\rho(77)=403/27000<1/30\), where the two 3-orders are \(5\) and \(6\). Restoring the 2- and 3-primary reciprocal weights gives (1).
+
+Taking \(e_p=v_p(q_Z)\), \(q_Z=\operatorname{lcm}(1,\ldots,\lfloor Z\rfloor)\), gives \(p^{N_p}>Z\) and \(N_p\log p\le\log Z+\log p\). The exact lifting sums in the verifier below now yield, for every real \(Z\ge1\),
+\[
+ G<\frac{(335694/5)\log Z+331072717/400}{Z^2},
+ \qquad
+ C<\frac{(1790496/5)\log Z+110359023/25}{\pi^2Z^2}.
+\]
+Both imply the old published bounds. These are eventual-law estimates. In the physical bridge they enter **after** smooth truncation. The finite-prefix, nonzero rough-gap, and equal-value diagonal terms remain separate.
+
+### Physical transfer at \(L=1\)
+
+Freeze \(Z=2^{48}\), \(H_3=3900^2\), \(H_5=2300^2\), and retain \(Q=\operatorname{lcm}(q_Z,L_3(H_3),L_5(H_5))\) and the original inert \(Q_I\). The first omitted orders show that every marked depth in \(Q\) equals its depth in \(q_Z\) at this point. In particular \(v_5(Q)=20\), \(v_{17}(Q)=11\). The depth-dependent verifier gives \(\pi^2 Z^2 C<242608\), more than a factor 67 below the old explicit allowance at this \(Z\). The whole-window invoice conservatively uses the original coefficient formula, whose domain is now proved.
+
+The remaining finite low-tail argument uses the actual primary depths. Its relative-kernel excess sums to less than \((1914\cdot3/8+4)/Z<1000/Z\). The frozen weight’s low period divides \(Q\), and both finite axis lengths clear the original floor and transient margins. Here \(\log Z>33\) clears the Euler domain, the lattice slack exceeds \(17{,}000{,}000{,}000{,}000\), and the coefficient-7 diagonal check passes at \(c\ge2^{49}\) using \(\log(2^{49})<35\). The signed terminal cutoff is \(2^{48}=Z\), so its remaining reciprocal mass is bounded by \(K/(Z\log Z)<47/500\), where \(K=.334H_3^2+.49H_5^2\). Both shifted endpoints \(X-\sigma,2X-\sigma\) retain the same literal label multiset. Since \(\sigma\) is integral, their floor difference is exactly the original denominator for every real \(X\). [Raw finite bridge](https://github.com/Samsen879/a303656/blob/46d03fe9fa1252e49dbd1503e18b4976f7698e02/analysis/research-index/wave-308/sources/proofs/WEIGHTED_RAW_BRIDGE_CANDIDATE.md) · [Signed terminal and physical transfer](https://github.com/Samsen879/a303656/blob/46d03fe9fa1252e49dbd1503e18b4976f7698e02/analysis/research-index/wave-309/README.md)
+
+The assembled replay exited successfully.
+
+| Check | Exact result |
+|---|---:|
+| Complete atanh / power tail ceilings, \(10^{-24}\) | 1169808622668 / 1167406573217 |
+| Charged complete tail, \(10^{-24}\) | 1169808622669 |
+| Direct signed scan, safe / physical, \(10^{-18}\) | 16479531711 / 10623079372 |
+| Once-rounded window payment, safe / physical, \(10^{-18}\) | 415815524026 / 401375739355 |
+
+The final numerators add `224201585006408` and two reserve units to the once-rounded payments.
+
+
+This is an effective density bound, not a pointwise resolution. The previous later-onset bounds remain tighter. The old L=1 obstruction uses the old domain restriction and does not apply to this tail formula.
+
+## Replay
+
+The base source and prerequisites are pinned in the drivers. Use the `analysis/research-index` tree at the Wave 314 index head linked above. The physical Euler domain at this point also follows from the general two-class BMOR constant 1/840: `2/(840*33)+5/Z < 1/10000`; no sharper small-class slope input is needed there.
+
+```sh
+python3 -B verify_deep_power.py
+python3 -B replay_L1.py replay_L2.py /path/to/analysis/research-index
+sha256sum -c SHA256SUMS
+```
+
