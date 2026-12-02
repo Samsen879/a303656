@@ -1,0 +1,124 @@
+A303656 independent theorem index | Wave 379
+
+#2947 closes the last open original fixed-U D=13 j=10 signed window,
+(1,17). The fixed j=10 partition has 69 nonempty windows excluded,
+5 empty windows, and 0 open windows. This conclusion uses the
+original native bridge and its frozen local conditions. The
+remaining D=13 phases and global A303656 conclusions are separate.
+
+Immutable source and control pins
+
+#2947 head b3504c69eaf7798572dece790247bc54cc5cc339
+Proof subtree 9561a8115b157c2a5fccc63fd12cfa1fc7a9efa4
+analysis/d13-j10-sign17-whole-window
+Exact retained local raw ZIP SHA-256
+1e0fd451fb8047fe786066815058b35bd0460b83ab2aaad3f049df2d31b4cc1d
+The bytes matched the digest specified in the PR. The sixteen
+predecessor ZIP and certificate pairs matched the published pins in
+stream15704.py, Git blob c116b461d20c11076245a0d776ea56511a7dc224.
+All 327 raw manifest members verified. The flat public manifest has
+28 entries. Its README adds the source-only replay scope sentence,
+and the other 27 listed files match the retained raw ZIP bytewise.
+The different manifests are intentional.
+
+#2943 head 8b5ae3c814c78f150815a0dfaa38a267d411ab65
+Subtree b8e98f65220519af07d4a12174cd31637bb4b87b
+analysis/d13-j10-sign17-14720-15704
+Retained predecessor raw ZIP SHA-256
+806d4099f1015760f662c7bcc710e1cb111483b13eef417e99d00b7b6f9610f4
+Public certificate SHA-256
+c0df3e46031d93dead2687aa107a858141db6e3e6d242c33730f6307efe73bbf
+
+#2858 head 9fa9e8acb671cc1388ab1dac60202efa1796a01d
+Subtree 92334c2aba520051595d4d843df58c7c569d58ad
+analysis/d13-j10-sign1-original-whole-exclusion
+Public (1,1) certificate SHA-256
+9086fe8aed56c48c61fd215066151a2ea68c85c3b3b647aeca796f01bf803e2f
+Wave 363 already independently refolded that ten-archive closure.
+Here I verified its exact published bytes, endpoints, count and gcd.
+
+#2785 head ddecf297e474751b93560f7aebbfab7305feca23 supplies the
+74-key rank. Its exact rank SHA-256 is
+0c8c35419738761524413d84f8f146609fe2962bc8c500039ab818be6f77fa52.
+
+Signed geometry and exact coverage
+
+I rebuilt anchor 1694572635 from its original Gaussian-axis input,
+derived the signed squared residue 6486607204 mod 3^21, and lifted the
+two roots 2321822003 and 8138531200. Combining each root with its
+mod-32 sign and intersecting the physical exponent bounds gives the
+two original progressions. For (1,17), F=44207255603145529268429377537
+and e=F*u, with u=136908315864042726590460840497+334731302496*i
+for 0<=i<8796306673154234. The signed lift gives e=17 mod 96 and
+u=5 mod 9. Both adjacent outside progression values fall outside
+the original closed physical interval. Its first and last exponents
+are 6052340913597920778347139358395047149397369649583551715889
+and 6182504721181719859612508715470539247832421346645552661905.
+
+I rebuilt the gate tables by testing the genuine signed local squares,
+including the original valuation-sensitive 17 test. The 27 original
+order allocations give exactly the edges (30,31) and (31,33) on this
+route, so block 31 meets both. The six projected allocation rules
+give eight mask-32 residues mod 323. CRT with the 7, 11 and 13 gates
+gives 2,304 distinct prefix starts mod 323323 with the pinned digest.
+Their analytic counts match the full prefix and the two seams.
+The 3,635-bit block-31 modulus matches the frozen SHA-256
+380397cb0f38077d82629e5a4682119f398a4444f67d867fa671cebc8e84029c.
+
+I authenticated every live receipt in the 17 pinned ZIPs, checked its
+manifest and internal hash, signed plan and endpoints, paired engine
+and atom commitments, product and gcd, and recomputed the count and
+modular product per mask. There are 16,001 unique original clip IDs.
+A redundant 40-receipt probe copy is outside the live manifest paths
+and contributes zero to the fold. Every interval meets the next with
+an index jump of one and exponent jump of 14797552247814497086660655555150534432352.
+At the lease seam the last old index is 8633365301297151 and the
+first new index is 8633365301297152. The final clip begins immediately
+after 8796093022207999 and has inclusive indices
+[8796093022208000,8796306673154233]. Its 213650946234 positions and
+67458 terminal records match the retained packed check. For (1,1)
+the last clip instead has 213650946233 positions. Native positions
+and raw terminal streams were not regenerated in this audit.
+
+Complete and omitted folds
+
+The #2943 refold has 15,704 clips, 2,746,077,588 terminal records,
+covered gcd 1, whole gcd null, and sole gap [15704,16001).
+Its new 984 clips contributed 172,068,375 records. Its own omission
+of clip 14720 adds [14720,14721) and keeps whole gcd null.
+
+#2947 adds 297 clips and 51,828,496 records. The only occupied mask
+is 32. The complete fold has 2,797,906,084 terminal records, no gaps,
+and whole gcd 1 against block 31. SHA-256 of the canonical per-mask
+array is 9b92b00e6a9d8e07fe6e3dc6ad7c6746ecdf1005e8c60ddcf6a66817e43b16e7.
+Dropping precisely clip 16000 gives 16,000 clips, 2,797,838,626 terminal
+records, the sole gap [16000,16001), covered gcd 1 and whole gcd null.
+Thus a unit covered gcd cannot by itself close a window.
+
+The frozen rank contains exactly 74 keys. I matched all 66 keys in
+the six prior result sets by counts and original rank, checked their
+recorded modular gcds, and added the separate (1326817,17) full rank
+control. #2858 then leaves only (1,17), and the exact #2947 fold adds
+that key. The five empty keys are (193,17), (577,1), (577,17),
+(6529,17), and (55777,17). The omission leaves the 68/5/1 ledger intact.
+
+Exact outputs and replay
+
+SHA-256 complete certificate
+f0e33ce08cb8a7df44837727718ed1453ff156301313fc0e1890aee8dd41b426
+SHA-256 omitted certificate
+e733c3f3b8b568a90dfdaf472a6cc2278d1b24550b980b92d48f68de13137452
+SHA-256 exact 482-byte ledger, reproduced by the public verifier
+4cda3dcab46844a04c546561d07217f6b374c0a7da58c4cca45d93300c2f3db3
+The separate independent checker read the archives directly and
+never imported or ran the producer's native implementation.
+Local replay from the workspace root: python3 -IB wave379_independent.py
+SHA-256 independent checker
+6e8f2ccd26410d4cb2f6c33e1081d5780c4797904c5f3bbce971ae1d09ca5d3b
+SHA-256 independent transcript
+54fe0578309c0f907c18f178ac948341123495ce8a3c9eb5df5b6690262c26fc
+
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d. Priority chains
+#367, #356, #693 and #765-774 retain scope. The explicit-onset frontier
+is outside this finite calculation. Wave 363 remains held locally.
+No repository, #787 or privacy setting changes.
