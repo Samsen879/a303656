@@ -1,0 +1,33 @@
+Controls.lean: OK
+Denominators.lean: OK
+IntervalChain.lean: OK
+ModularFold.lean: OK
+ProgressionExclusion.lean: OK
+Retiling.lean: OK
+README.md: OK
+lean-toolchain: OK
+replay.sh: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'ProgressionRetiling.product_split' depends on axioms: [propext, Quot.sound]
+'ProgressionRetiling.product_double' depends on axioms: [propext, Quot.sound]
+'ProgressionRetiling.modProduct_flatMap' depends on axioms: [propext, Quot.sound]
+'ProgressionRetiling.consecutive_fold' depends on axioms: [propext, Quot.sound]
+'ProgressionRetiling.class_rank_lt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProgressionRetiling.mem_classIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProgressionRetiling.disjoint_retiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProgressionRetiling.residue_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProgressionRetiling.authentic_clip_from_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InterpolationDenominators.Shift.mem_batch_iff' depends on axioms: [propext, Quot.sound]
+'InterpolationDenominators.gcd_batch_iff' depends on axioms: [propext, Quot.sound]
+'InterpolationDenominators.units_iff_one_gcd' depends on axioms: [propext, Quot.sound]
+'InterpolationDenominators.units_of_divisor_floor' depends on axioms: [propext, Quot.sound]
+'RetilingControls.composite_positive' does not depend on any axioms
+'RetilingControls.shortened_consecutive' does not depend on any axioms
+'RetilingControls.toy_receipt_authentic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RetilingControls.toy_receipt_unit' does not depend on any axioms
+'RetilingControls.missing_index' depends on axioms: [propext, Quot.sound]
+'RetilingControls.missing_index_breaks_authenticity' does not depend on any axioms
+'RetilingControls.composite_denominator_units' depends on axioms: [propext, Quot.sound]
+'RetilingControls.nonunit_denominator' depends on axioms: [propext, Quot.sound]
+'RetilingControls.published_lengths' does not depend on any axioms
+Cold replay passed. Audited 22 declarations.
