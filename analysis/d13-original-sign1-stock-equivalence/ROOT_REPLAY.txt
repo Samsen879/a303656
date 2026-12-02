@@ -1,0 +1,37 @@
+AuditSplit.lean: OK
+ControlsSplit.lean: OK
+NativeStock.lean: OK
+README.md: OK
+SOURCE-PINS.json: OK
+StockData.lean: OK
+StockSplit.lean: OK
+UPSTREAM.sha256: OK
+extract_stock.py: OK
+lean-toolchain: OK
+replay.sh: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+GateTable.lean: OK
+Kernel.lean: OK
+Gaussian.lean: OK
+AnchorData.lean: OK
+NativeAnchor.lean: OK
+extract_anchor.py: OK
+SOURCE-PINS.json: OK
+Pinned factor partition, rank and archived controls reproduced byte-for-byte.
+'D13StockSplit.coprime_of_below_prime_block' depends on axioms: [propext, Quot.sound]
+'D13StockSplit.stock_support_iff' depends on axioms: [propext, Quot.sound]
+'D13StockSplit.stock_gcd_after_forced' depends on axioms: [propext, Quot.sound]
+'D13StockSplit.reduced_support_iff' depends on axioms: [propext, Quot.sound]
+'D13Gaussian.Native.stock_block_identities' does not depend on any axioms
+'D13Gaussian.Native.original_row_phase' depends on axioms: [propext, Quot.sound]
+'D13Gaussian.Native.sign1_complement_divisor' depends on axioms: [propext, Quot.sound]
+'D13Gaussian.Native.original_sign1_stock_iff' depends on axioms: [propext, Quot.sound]
+'D13Gaussian.Native.original_sign1_stock' depends on axioms: [propext, Quot.sound]
+'D13Gaussian.Native.original_reduced_stock_iff' depends on axioms: [propext, Quot.sound]
+'D13Gaussian.Native.original_sign1_reduced_stock_iff' depends on axioms: [propext, Quot.sound]
+'D13Gaussian.Native.archived_mixed_stock_near_miss' depends on axioms: [propext]
+'D13Gaussian.Native.archived_sign1_forced_factor_near_miss' depends on axioms: [propext]
+'D13Gaussian.Native.archived_anchor_split_still_required' depends on axioms: [propext]
+'D13Gaussian.Native.structural_forced_factor_control' depends on axioms: [propext]
+'D13Gaussian.Native.composite_top_near_miss' depends on axioms: [propext]
+Cold Lean replay passed with 16 audited declarations.
