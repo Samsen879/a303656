@@ -1,0 +1,16 @@
+Graded positive exponent 378163/445440 slack 461/445440
+Pinned proof seed phase 73 (46, 54) square gap 800 asymptotic X gap 400/2117 margin after X/20 5883/42340
+Pinned proof seed phase 181 (0, 100) square gap 1664 asymptotic X gap 832/10001 margin after X/20 6639/200020
+native 73 24 middle positive gap 1e3/H 499 overlap 1e3/H 500 covariance 1
+native 73 24 middle negative gap 1e3/H 666 overlap 1e3/H 333 covariance -1
+native 73 24 disjoint centered negative gap 1e3/H 1499 overlap 1e3/H 0 covariance -1
+native 73 24 near overlap edge gap 1e3/H 83 overlap 1e3/H 916 covariance 1
+native 73 24 far overlap edge gap 1e3/H 916 overlap 1e3/H 83 covariance 1
+same row control 73 shift gap 108 distinct overlapping addresses, covariance 1
+native 181 46 middle positive gap 1e3/H 499 overlap 1e3/H 500 covariance 1
+native 181 46 middle negative gap 1e3/H 666 overlap 1e3/H 333 covariance -1
+native 181 46 disjoint centered negative gap 1e3/H 1499 overlap 1e3/H 0 covariance -1
+native 181 46 near overlap edge gap 1e3/H 83 overlap 1e3/H 916 covariance 1
+native 181 46 far overlap edge gap 1e3/H 916 overlap 1e3/H 83 covariance 1
+same row control 181 shift gap 108 distinct overlapping addresses, covariance -1
+PASS: native middle signs, both separation edges, exact atoms and centered overlap
