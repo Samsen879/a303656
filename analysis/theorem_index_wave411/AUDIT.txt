@@ -1,0 +1,166 @@
+A303656 theorem index | Wave 411 | All nonzero balanced bulk harmonics
+
+Verified #3066 at 6d807438f67e87e01c70657f0e652c2429ac0e2e against
+frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d. This removes
+the previous X^(1/6) lower endpoint from the same spectral block.
+
+Scope. H=C X^(2/3), G=log log X, B=H/G, L=1+log X, v=X^beta,
+P=X^(beta/2), and 0<beta<1/87 fixed. The original smoothed signed
+bulk component for a0<=Z-H, D=pq with distinct split primes in
+[P,2P], is O_C,beta(H(1+log L)/L^2)=o(H/log v) on each fixed open
+frequency sign and every clipped magnitude interval [a,b) with
+0<=a<b<=infinity. The estimate is uniform for every real start
+X/3<=Z<=X and separately for phases 73 and 181 mod 216.
+Neither the zero mode, turning rows, other denominator blocks nor
+the full pointwise Boolean statement is established here.
+
+1. Period removal on the exact projected set
+
+   First apply the open sign and the magnitude clip to the original
+   numerator k, then expand 1_{gcd(k,D)=1} by Mobius. For ell|D and
+   k=ell*u the true projected period is M=108r, r=D/ell. The sign
+   excludes u=0 in every term, even though an individual term can
+   include nonprimitive numerators that cancel in the full sum.
+   For r<D its first 1/M harmonic need only be a projected harmonic.
+   The genuine phase, marks, normalization 1/M and all signed
+   Brun coefficients survive unchanged.
+
+   Fix one projected mark and disk sign. On the intersection of the
+   literal clip with the common plateau |xi|<4lambda0, the same
+   consecutive list of signed nonzero u occurs throughout the
+   upper-minus-lower swept integral on [0,Delta]. Use the lower
+   representative once, keeping both endpoint coefficients. The
+   function (1/M) sum_u e(u*(theta+epsilon*t)/M) is M-periodic
+   with zero period mean. Complete periods cancel term by term
+   before absolute values, for either disk sign and either frequency
+   sign. If a zero numerator were inserted it would contribute one
+   per complete period. Cancellation is confined to the common
+   plateau. On the rest the two literal profiles and two nearest
+   representatives are treated separately.
+
+   The residual segment is shorter than M. Its normalized geometric
+   kernel is bounded by min(lambda0,1/dist(theta+epsilon*t,M Z)).
+   If the plateau sum is nonempty, M lambda0>=1/4 suffices for the
+   term-count bound. At most two lattice neighborhoods can touch
+   a segment shorter than M, which gives O(log(2+lambda0*Delta))
+   after integration. When delta0>=2Delta, the distance from the
+   lattice remains >=delta0/2 by the distance function's Lipschitz
+   bound. This gives O(H/(S*delta0)) directly. The off-plateau bound
+   O(min(1,B/(S*delta_i))) from the clipped variation of the two
+   profiles also holds when only one endpoint is active.
+
+2. First harmonic, native near count and both physical cuts
+
+   An active projected term has 1/(108r)<=|xi|<20lambda_i.
+   Since R0>=H, R1<=2R0, B=H/G and lambda_i comparable to S/B,
+   this forces S>>B/r>>X^(2/3-beta)/G without a supplied lower
+   frequency. Then the actual largest top pivot is >>S/sqrt(X),
+   hence >>X^(1/6-beta)/G. Conversely, on a nonempty plateau the
+   exact lambda0*Delta=O(G) still holds even for large Delta.
+
+   The central slab includes all actual lower representatives with
+   delta0<=2Delta, not the other representatives of that mark. Their
+   literal displacement is <=4S Delta+4A Delta^2=O(H), since
+   A Delta^2<=H^2/(4R0). Remaining geometric near marks have
+   displacement O(S*delta_i). Pool these marks across top scales
+   by the physical integer m(j), separately for the selected
+   endpoint and disk sign, as in #3058. Each chosen row and shift
+   is encoded by the ordered signed pair for m,m+24. No extra
+   row or shift arises from discarding a complete period.
+
+   In a central or outer slab of length Y>>H, the true surviving
+   prime assignments lead to primitive divided forms of resultant
+   24, product coefficient height O(r), and no fixed prime divisor.
+   Nair-Tenenbaum Corollary 3 applies with actual height X/r and
+   length comparable to Y/r, uniform since X/r>>r and Y/r>>
+   (X/r)^(1/4). The Euler factors give O(Y/r). The signed Brun
+   coefficient supplies (1+log L)/L and the surviving or omitted
+   reciprocal primes supply L^-2. The central log(2+G) and the
+   O(L) outer slabs are within the claimed bill.
+
+   The two endpoint disks are retained at Z and Z+H. Their closed
+   upper minus closed lower difference includes m=Z+H and excludes
+   m=Z. This is a statement about the smoothed packet with the
+   original physical cuts. An inherited literal equality-atom
+   allowance is counted once in the full comparison.
+
+3. Small top completion and the inherited large top branch
+
+   In the small-norm branch, for U<=S<2U the actual top side is
+   Y comparable to U/sqrt(X), and the bottom interval width is
+   O(Q (w+X/U)) for the genuine signed top pivot Q comparable to Y.
+   For V_g, all squarefree expansion moduli b are X^o(1) and thus
+   smaller than Y, by the preceding first-harmonic bound and
+   beta<1/87. At a fixed first coordinate each split prime has at
+   most six exceptional second coordinates, so there are at most
+   b*6^omega(b) exceptional residue pairs. A coset costs O(Y^2/b^2);
+   summing the coefficients gives O(Y^2) by the convergent Euler
+   product with factors 1+12/(p(p-2)). This uses the tiny top box,
+   with no imported boundary error from a box of side sqrt(X).
+
+   For d=gcd(Q,r), e=r/d, retain the actual marked inverse class
+   z'=inverse(e)*((sigma Q t0-n')*inverse(u)-z_*) mod dQ.
+   Its inverse coefficient has gcd gcd(n',Q) with dQ, including
+   at shared prime powers. At most O(r) local branches per pivot
+   and the divisor split sum_{d|Q,Q<=Y}sqrt(dQ)<=Y^(3/2)/sqrt(d)
+   give O_epsilon(X^epsilon r Y^(3/2)) for a fixed r. Completion
+   of the actual u class is as audited in #3062. The V_g Fourier
+   weight is polylogarithmic. For the integer z interval, complete
+   periods in this separate Fourier expansion change only its
+   zero coefficient; nonzero coefficients stay inverse-frequency
+   sized independently of the interval length. The rounding
+   1/Q is absorbed, since QX/U is comparable to sqrt(X)>>r.
+
+   Across the balanced primes the unweighted error is at most
+   X^epsilon P^4 (U/sqrt(X))^(3/2). The remaining small-top bins
+   have w bounded below by a fixed constant, so multiplying by
+   H/(Uw) gives O(H X^(-1/4+epsilon) P^4) per group and bin.
+   This saves at least 79/348 in the exponent before epsilon.
+   The two main-term contributions sum as in #3058, geometrically
+   in U/X and in 1/w for the radius term. For large top norms
+   A comparable to X and R0>=H give U>>X^(5/6) independently
+   of the spectral lower edge. The top/affine-bottom comparison
+   from #3062 therefore still uses w=X^(-1/18), with error
+   X^(23/36+epsilon) P^4 and margin 5/1044 before epsilon.
+
+Independent controls and readback
+
+   Both frequency signs and both disk signs were evaluated in
+   Q[z]/Phi_5(z), using clipped integers 2 through 8 and their
+   negatives. Eleven complete periods vanish, the remaining
+   three fifths have nonzero value, and adding the zero numerator
+   would contribute exactly eleven across the omitted periods.
+
+   The independent native rows use (s,2;s-3,2), then integer bottom
+   shifts, X=17^384, split pair (17,29), and v17(s)=2. Both phases
+   satisfy all four projected first-harmonic controls, with
+   4<Delta/(108r)<5 at the constructed real start. Both exact
+   window atoms give (included,excluded). At a distinct far start,
+   shift +3132 preserves phase, the literal determinant, the
+   mod-29 gate and the coarse top-pivot class. It changes
+   (m mod 17,m mod 29) from (0,5) to (9,5), and the mod-17
+   companion from 4 to 12. The correct extra digit thus excludes
+   the false mark at both phases.
+
+   Read-only source at analysis/gap24_all_nonzero_balanced_bulk:
+     #3066 6d807438f67e87e01c70657f0e652c2429ac0e2e
+     PROOF.md SHA-256 a5757354cad80492671ddfb7a43a9c95ed39111e6a0df10aefa9e54fcb602ff1
+     replay.py SHA-256 9b04e10937265dcc6d0290b21a96fcf48268a9eabba190e97b5b2f228175f449
+   All four source manifest entries verified. Pinned replay stdout
+   matched byte for byte, SHA-256
+     1e5ac4527f168011edc5b893d40b9c324f37ff4e409da0c47aa33975a31716d2
+   Independent replay: python3 -I -B wave411-input/independent.py
+
+   Pinned dependencies:
+     #3062 6b060c3cdd301d9a0aef3e6f5158d8e5b915f388 (Wave 410)
+     #3058 e0357cd5461c5734fddc17a440846d15025556fb (Wave 410)
+     #3054 8afff655f5a3aa97f33b0d493dc263dbdce3ddbe (top weight)
+     #3039 ac0d2d706367cb8e181bb64ebb42244d54df0749 (counting)
+     #3029 a5c7544a5d0cf779ea6e2ae7da4ba677259ac7d8 (projection)
+     #2353 a1b996637cd56b0de19fe82d7cece9bebefa1d55 (physical comparison)
+   Nair-Tenenbaum Corollary 3:
+     https://tenenb.perso.math.cnrs.fr/PPP/ShortSums.pdf#page=7
+   Composite-modulus Weil bound, Eq. (1.4):
+     https://londmathsoc.onlinelibrary.wiley.com/doi/full/10.1112/jlms.70291
+   Historic priority pins #367, #356, #693, #765 through #774
+   and the explicit-onset frontier are unchanged.
