@@ -1,0 +1,19 @@
+import NativeGcdAllocation
+
+#print axioms D13GcdAllocation.gcd_split_of_coprime_product
+#print axioms D13GcdAllocation.right_gcd_of_split
+#print axioms D13GcdAllocation.right_allocation_test
+#print axioms D13GcdAllocation.right_allocation_deficit_test
+#print axioms D13GcdAllocation.whole_allocation_test
+#print axioms D13GcdAllocation.shared_prime_power_control
+#print axioms D13GcdAllocation.shared_remainder_failure
+#print axioms D13GcdAllocation.native_forbidden_constants
+#print axioms D13GcdAllocation.native_axis_gcd_split
+#print axioms D13GcdAllocation.native_complement_gcd_split
+#print axioms D13GcdAllocation.native_raw_allocation_test
+#print axioms D13GcdAllocation.native_whole_allocation_test
+#print axioms D13GcdAllocation.native_divided_time_allocation_test
+#print axioms D13GcdAllocation.native_normalized_axis_gcd
+#print axioms D13GcdAllocation.native_forbidden_gcd_of_scaled_axis
+#print axioms D13GcdAllocation.exact_sign1_window_gcd_control
+#print axioms D13GcdAllocation.archived_mixed_split_gcd_control

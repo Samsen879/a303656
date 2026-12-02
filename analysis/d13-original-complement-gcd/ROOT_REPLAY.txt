@@ -1,0 +1,21 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Pinned native literals and archived mixed-control identity checked
+'D13GcdAllocation.gcd_split_of_coprime_product' depends on axioms: [propext, Quot.sound]
+'D13GcdAllocation.right_gcd_of_split' depends on axioms: [propext, Quot.sound]
+'D13GcdAllocation.right_allocation_test' depends on axioms: [propext, Quot.sound]
+'D13GcdAllocation.right_allocation_deficit_test' depends on axioms: [propext, Quot.sound]
+'D13GcdAllocation.whole_allocation_test' depends on axioms: [propext, Quot.sound]
+'D13GcdAllocation.shared_prime_power_control' depends on axioms: [propext]
+'D13GcdAllocation.shared_remainder_failure' does not depend on any axioms
+'D13GcdAllocation.native_forbidden_constants' does not depend on any axioms
+'D13GcdAllocation.native_axis_gcd_split' depends on axioms: [propext, Quot.sound]
+'D13GcdAllocation.native_complement_gcd_split' depends on axioms: [propext, Quot.sound]
+'D13GcdAllocation.native_raw_allocation_test' depends on axioms: [propext, Quot.sound]
+'D13GcdAllocation.native_whole_allocation_test' depends on axioms: [propext, Quot.sound]
+'D13GcdAllocation.native_divided_time_allocation_test' depends on axioms: [propext, Quot.sound]
+'D13GcdAllocation.native_normalized_axis_gcd' depends on axioms: [propext, Quot.sound]
+'D13GcdAllocation.native_forbidden_gcd_of_scaled_axis' depends on axioms: [propext, Quot.sound]
+'D13GcdAllocation.exact_sign1_window_gcd_control' depends on axioms: [propext]
+'D13GcdAllocation.archived_mixed_split_gcd_control' depends on axioms: [propext]
+'D13GcdAllocation.recovered_stock_iff_forbidden_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean 4.28.0 verified 18 declaration axiom checks
