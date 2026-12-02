@@ -1,0 +1,42 @@
+[
+  {
+    "number": 2550,
+    "head_sha": "a504a6f23a88e01c62ad47e672f1009bacb872a4",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "A true single/joint-order/physical prime weight rearrangement pays the full nonzero-shift omitted term, preserving mixed powers and conductor terms, with exact deterministic numerical guards. At the same real X≥2^(2^30), independently reran 9.8747708766831993% safe and 9.8715591044192962% physical, both literal endpoints and exact integer denominator. Antecedent #2545. A density estimate, not pointwise.",
+    "title": "A303656: joint rearrangement of actual order capacities reduces the early real-window cap below 10%",
+    "draft": true
+  },
+  {
+    "number": 2545,
+    "head_sha": "b2dde4f8b091781936c7fc656dcfccc08d8316f8",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "One-sided phase masses and exact trimming/rounding, with a transferable infinite product lift. Both original real-window scalars independently replayed at unchanged X≥2^(2^30): safe 12.7483159105621655% and physical 12.7451041382982624%, actual integer denominator and both physical endpoints. Exact ancestor #2540. Not pointwise.",
+    "title": "A303656: exact directed phase fibers and a native infinite lift family",
+    "draft": true
+  },
+  {
+    "number": 2547,
+    "head_sha": "0707812f268b955517a61137c0e67ed5c82e499e",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "In original fixed-U tag, positive R, negative L, high t, any true solution must properly split some block 28 through 36 on both sides each strictly above 269,517,888. The two literal smaller proper splits give twelve new branches with 171,652 true divisors, all rejected in the combined exact square conditions; higher internal splits remain open. Root exact terminal ledger 012add08bd172ea62102bd1bb33437d68470fdbaa0ef2c3add7675631f26320f. Nested source is explicit SHA-pinned reconstruction JSON. Mathematical antecedent #2544.",
+    "title": "D=13: certify a proper-split divisor gap in the original fixed-U bridge",
+    "draft": true
+  },
+  {
+    "number": 2544,
+    "head_sha": "4f3862b71e3b85a3b34a63da11623f4a19aca651",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Within the specified fixed-U, positive-R/high-t bridge, verifies 58,121 genuine divisors in the whole-block allocation face, all rejected by the exact joint square wheel. Remaining solutions would have to properly split at least one of the listed blocks. Also proves distinct conditional constraints allowing genuine internal splits. Both original positive anchors retained. Frozen input ZIP bytes represented in transparent reconstruction JSON, checked against manifest SHA. Root rebuilt both and reproduced ledger 6c44473c192a727330422667c93cd182680246db54c08ad9292bed8b15dd3b69. Antecedent #2537.",
+    "title": "D=13: certify the entire whole-block allocation face of the original fixed-U bridge",
+    "draft": true
+  },
+  {
+    "number": 787,
+    "head_sha": "8772e4632025ae34794a50e62d364a8fdc8daf2c",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Initial independent audit of #356, #367, #693, and every PR from #765 through #774. Includes a human-readable theorem index, machine-readable evidence/dependency graph, offline checker, and a short follow-up ledger. Reproducible checks are separated from source receipts. No paper claim is promoted and no original work is merged by this documentation-only draft.",
+    "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+    "draft": true
+  }
+]

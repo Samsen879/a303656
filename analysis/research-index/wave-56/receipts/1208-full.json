@@ -1,0 +1,23 @@
+{
+  "id": "1208-full",
+  "argv": [
+    "timeout",
+    "540s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "a303656-codex-audit/updates/wave-56/sources/1208/verify.py"
+  ],
+  "cwd": "../../..",
+  "wall_seconds": 2.92237,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1208-full.stdout",
+    "sha256": "8f250a7084defc0ba14a3450838575141e94f2c46ce230b30e856f5c731d484a"
+  },
+  "stderr": {
+    "path": "receipts/1208-full.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

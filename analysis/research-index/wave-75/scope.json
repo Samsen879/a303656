@@ -1,0 +1,177 @@
+{
+  "index_anchor": "473ee6116de5a6f738705f4bf840788e89ad7e40",
+  "drafts": [
+    {
+      "pr": 1315,
+      "head": "aee90928fde726dfc6d19faafc5ed3eec56d4364",
+      "branch": "research/a303656-actual-boolean-conditional-martingale",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    },
+    {
+      "pr": 1312,
+      "head": "71541b7ac10184180b96f5cf9703e52aad7b8c40",
+      "branch": "research/k57-exact-eleven-chart-atlas",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    }
+  ],
+  "dependencies": [
+    {
+      "from": 1309,
+      "to": 1315,
+      "kind": "mathematical",
+      "role": "literal fixed-cell first moment including old nonunit peeling, shared labels"
+    },
+    {
+      "from": 1305,
+      "to": 1315,
+      "kind": "comparison",
+      "role": "actual two-label second moment upper bound, not true asymptotic covariance"
+    },
+    {
+      "from": 1257,
+      "to": 1312,
+      "kind": "frozen_executable_and_evidence",
+      "role": "first ordinary chart and raw base pipeline"
+    },
+    {
+      "from": 1258,
+      "to": 1312,
+      "kind": "frozen_evidence",
+      "role": "first zero address p16/p19 scope"
+    },
+    {
+      "from": 1278,
+      "to": 1312,
+      "kind": "frozen_evidence",
+      "role": "second ordinary and zero chart scope"
+    },
+    {
+      "from": 1293,
+      "to": 1312,
+      "kind": "frozen_executable_and_evidence",
+      "role": "original zero motion, charts and 90 distinct seventh zero holes"
+    }
+  ],
+  "git_compare": [
+    {
+      "base_pr": 1257,
+      "head_pr": 1312,
+      "base_head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1258,
+      "head_pr": 1312,
+      "base_head": "fe57d9bf398ddcf0f6b80148bc3aa2ce51022ca8",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1278,
+      "head_pr": 1312,
+      "base_head": "a6997baae76a35315bbc12c009bf5a2119401bc4",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1293,
+      "head_pr": 1312,
+      "base_head": "c7b625e16a4896206a1cbe47c14af7f3a8578a66",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1305,
+      "head_pr": 1315,
+      "base_head": "88bb9ba900baea7dd1416ca1fc5d25d4890f9f0c",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1309,
+      "head_pr": 1315,
+      "base_head": "9f7ceb374990aaa5313e7d061304b1ebfa70eae6",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "claims": {
+    "1312": {
+      "system": "index14,j=9,K5(7),twist=1,x0=1,alpha=(1,47,9,0); eleven specified charts only",
+      "scope": "image of original roots modulo 11^16 under v modulo 11^4",
+      "atlas_classes_mod121": 11,
+      "ordinary_keys": 146388,
+      "zero_keys": 14551,
+      "keys": 160939,
+      "ambient": 161051,
+      "missing": {
+        "ordinary": 22,
+        "zero": 90,
+        "union": 112,
+        "chart_zero_based": 6,
+        "sha256": "bb7a8da6be490f481cce2a35a993d751506edd61577394788094b8af35766cf9"
+      },
+      "raw_root_count": "341*11^39",
+      "atlas_replay_all_11": true,
+      "selected_merged_replay": [
+        0,
+        1,
+        6
+      ],
+      "other_ordinary_receipts_checked": true,
+      "per_key_raw_calculation_performed_this_wave": false,
+      "whole_j9_parent_proved": false,
+      "integer_Gram_decided": false,
+      "selected_per_address_raw_checks": 63,
+      "selected_printed_raw_sentinels": 6
+    },
+    "1315": {
+      "normalization": {
+        "per_label": "64K/(21 sqrt(log X))",
+        "base": "32K/(63 log 3)",
+        "denominator": "actual window n=11 mod216, n=a mod7, uniform"
+      },
+      "local": {
+        "kernel": "(1-p^-2) sum_{0<=r<=v_p(h)}p^-r",
+        "finite_depth": "(1-p^-2) sum_{0<=r<=e} p^-r 1[p^r|h] + p^(-e-2)1[p^e|h]"
+      },
+      "joint_energy": "mu^2 * product(1-p^-2)*sum_b P(b|s-s')/b, all prime powers with one shared index within each complete label",
+      "order_majorant": "sum_b 1/(b ord_b(3^6))<infinity; dyadic u-block bounded O(sqrt(u+1)/2^u)",
+      "depth1_shared_gap": "1/168021",
+      "finite_power_energy_increase_control": "8792/12012275 for (p=11:1->2, p=19:1)",
+      "positive_actual_variance_lower_bound": "mu_C^2 sum_{p omitted,p=11 or 19 mod20} 1/(p^2*(p-1)) for fixed compatible C and mu_C>0",
+      "conditional_limit": "L^2 and almost-sure convergence, nondegenerate, essentially unbounded",
+      "true_count_L2_convergence_proved": false,
+      "true_second_moment_equal_haar_energy_proved": false
+    }
+  },
+  "priority_evidence_scope": "Inherited unchanged for #367, #356, #693 and #765\u2013774.",
+  "best": {
+    "historical_367": {
+      "overall_numerator": 224885250841757,
+      "every_mod216_slice_numerator": 227577731963248
+    },
+    "inherited_1185": {
+      "overall_numerator": 224883775765992,
+      "every_mod216_slice_numerator": 227576280560369
+    },
+    "denominator": "1000000000000000000"
+  }
+}

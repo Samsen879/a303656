@@ -1,0 +1,35 @@
+{
+  "verified_heads": {
+    "2502": "6cb8781e97b19db4f041d1abe27e6685752e1b25",
+    "2498": "a0cfdc6b59540eedd24ccfb3a8a363ca72e85ab7",
+    "2501": "7e1b72ddaadb5a64f06d3d8aca61e39e89136757"
+  },
+  "main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "official_readback": "7ef3480096210fc55deac5b14680b746b2f58667",
+  "previous": "followup-dependencies-319.json",
+  "preceding_local_seal": "bb07f28ee118509829518a5ea93432a6d66425ca",
+  "not_git_ancestry": true,
+  "edges": {
+    "2502": [
+      "wave-292 exact larger-axis sparse proof at m>=10^6 and Jacobi complement",
+      "wave-292 complete coprime cofactor and retained-high-power proofs",
+      "BMOR mod 4 and Rosser\u2013Schoenfeld in their verified domains",
+      "2494/Wave 318 support-sensitive Euler and physical transport",
+      "2487/Wave 317 complete low-marked tail",
+      "2478/Wave 314 and 2458/Wave 309 exact inherited replay bytes"
+    ],
+    "2498": [
+      "2494 complete two-reservoir cyclotomic lcm setup",
+      "primary BMOR modulus 4 and Rosser\u2013Schoenfeld prime-power guard"
+    ],
+    "2501": [
+      "2499/Wave 319 signed all-depth unit graph reused after native nonunit stripping",
+      "literal committed axes and signed factor-stock controls"
+    ]
+  },
+  "file_pins": [
+    "../indices/blobs.json",
+    "../indices/analytic-pins.json",
+    "../indices/native-archive.json"
+  ]
+}

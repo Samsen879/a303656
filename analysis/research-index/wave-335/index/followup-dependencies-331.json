@@ -1,0 +1,95 @@
+{
+  "main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "heads": {
+    "2571": "587770ed33e91444e50910330107d05d0123a66a",
+    "2565": "51be68500087ab286989bbe6ce79082b4171fc79",
+    "2572": "a5e42aaea543c3f60ce631fd156bfad92eccd244",
+    "2564": "86c81807287d733f8674ce4cd77e1a486846dd1a"
+  },
+  "upstream_pins": {
+    "2560": "f325c17cc9fb90c74a129c3ffc346245afd73f85",
+    "2558": "ee2d3836eb073a375bb071ed6b11903d15fc1183",
+    "2556": "cf7ba210a0b9397fb3a311e0e6f4c9e3b0d9b95c",
+    "2559": "6b9f787a0537df6aead63e260c3a18f112a36e0a",
+    "2550": "a504a6f23a88e01c62ad47e672f1009bacb872a4",
+    "2554": "01a0df01913453e66928a741660418b629c04e9c"
+  },
+  "release_side": {
+    "pr": 787,
+    "head": "d4e2a02ec2ba95dbb0862670f99da4f692cf74cd",
+    "tree_reported_by_root": "65932d08ab60d13d6225053b22c2165b64bb6c8e"
+  },
+  "preceding_local_seal": "4be98b3fc5d6b26de6bf90b50baff40f60c6d473",
+  "priority_prs": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "cofactor_note": {
+    "source": "Wave 325 authenticated copy",
+    "sha256": "6c4eac4a4c8a5447dc6239eda900a7558bdf4d1f6936de966622bae6d271266c"
+  },
+  "edges": [
+    [
+      2571,
+      2565,
+      "actual anchor, common 707-prime panel and 12 quotient layers"
+    ],
+    [
+      2565,
+      2560,
+      "weighted hexagon capacity and complete original window"
+    ],
+    [
+      2560,
+      2558,
+      "normalized rectangle and separate Jensen antecedent"
+    ],
+    [
+      2560,
+      2556,
+      "joint-order capacity wrapper and gap payment"
+    ],
+    [
+      2558,
+      2556,
+      "preceding exact gap replay"
+    ],
+    [
+      2556,
+      2550,
+      "three native order capacities and full window replay"
+    ],
+    [
+      2572,
+      2564,
+      "signed native height and 49 shallow phases"
+    ],
+    [
+      2564,
+      2559,
+      "fixed-U complement, signed stock and mandatory block 25"
+    ],
+    [
+      2559,
+      2554,
+      "192-bit native order archive"
+    ]
+  ],
+  "unresolved": [
+    "pointwise A303656",
+    "complete fixed-U D13 residual stock",
+    "unfrozen D13"
+  ],
+  "deferred": []
+}

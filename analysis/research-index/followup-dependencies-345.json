@@ -1,0 +1,26 @@
+{
+  "previous": "followup-dependencies-344.json",
+  "not_git_ancestry": true,
+  "verified": [
+    2770,
+    2773,
+    2771
+  ],
+  "release_side_followups": [
+    {
+      "from": 2770,
+      "to": 2768,
+      "kind": "higher-singular-valuation"
+    },
+    {
+      "from": 2773,
+      "to": 2770,
+      "kind": "ordinary-even-half-gap-two-canonical-charts"
+    },
+    {
+      "from": 2771,
+      "to": 2766,
+      "kind": "native-complete-non-s1-window-ledger"
+    }
+  ]
+}

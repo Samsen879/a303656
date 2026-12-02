@@ -1,0 +1,119 @@
+{
+  "1115": {
+    "command": [
+      "timeout",
+      "150s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1115/replay.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.048,
+    "sha256": "c8f2601c98c35b205fae7c6a7e171b7449bdfad17c8d1163b8312349d5539c76",
+    "frozen_equal": true,
+    "output": "receipts/1115.stdout",
+    "frozen_output": "sources/1115/replay.txt"
+  },
+  "1121": {
+    "command": [
+      "timeout",
+      "150s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1121/replay.py"
+    ],
+    "exit_code": 0,
+    "seconds": 30.126,
+    "sha256": "77ed2961de22dd8f848a99ef5bbdd99e995bc8db1a78269b050627684ca9cfe9",
+    "frozen_equal": true,
+    "output": "receipts/1121.stdout",
+    "frozen_output": "sources/1121/replay.txt"
+  },
+  "1126": {
+    "command": [
+      "timeout",
+      "150s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1126/replay.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.021,
+    "sha256": "86475d68240cc9f96ae2b6ccd112d512f6ee2f2d03256e038d9310d54d538271",
+    "frozen_equal": true,
+    "output": "receipts/1126.stdout",
+    "frozen_output": "sources/1126/replay.txt"
+  },
+  "1118-key5": {
+    "command": [
+      "timeout",
+      "540s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "-u",
+      "sources/1118/k5p15.py",
+      "5",
+      "inputs/partition14.py",
+      "inputs/lift15_four.py",
+      "inputs/raw_k51.py",
+      "inputs/771"
+    ],
+    "exit_code": 0,
+    "seconds": 433.076,
+    "sha256": "fe79cd53661a7eee1376f95d6b16d48d42d6d8f1bf4696faac39dcaef8c70bc5",
+    "frozen_sha256": "fe79cd53661a7eee1376f95d6b16d48d42d6d8f1bf4696faac39dcaef8c70bc5",
+    "frozen_equal": true,
+    "nlines": 137,
+    "last_short_line": "GROUP 5 (40, 25) ((500, 266, 48, 9, 5), (0, 0), (40, 26, 4, 0, 0), (23, 2, 0, 0, 0, 0), (8, 0, 0, 0), (25, 0, 9, 0, 0, 0, 0)) 0 77e729e30aec24bf76f44973d6e4a9883114c0c424aaf17987c2f7fca8b39675",
+    "output": "receipts/key5.stdout"
+  },
+  "1118-key8": {
+    "command": [
+      "timeout",
+      "540s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "-u",
+      "sources/1118/k5p15.py",
+      "8",
+      "inputs/partition14.py",
+      "inputs/lift15_four.py",
+      "inputs/raw_k51.py",
+      "inputs/771",
+      "inputs/partition14_all.out",
+      "inputs/lift15_four.out",
+      "inputs/row29_receipt.out"
+    ],
+    "exit_code": 0,
+    "seconds": 335.976,
+    "sha256": "cad618aa68046dab14d87e923951c8ee041a83cc9bd35c1e3a66cf661b1356de",
+    "frozen_sha256": "cad618aa68046dab14d87e923951c8ee041a83cc9bd35c1e3a66cf661b1356de",
+    "frozen_equal": true,
+    "nlines": 81,
+    "last_short_line": "COVER8 4 196 11 78549121234024379167245989812631018990301",
+    "output": "receipts/key8.stdout"
+  },
+  "portable_checker": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "check.py"
+    ],
+    "exit_code": 0,
+    "seconds": 6.951,
+    "output": "receipts/check.stdout",
+    "sha256": "dff7fc9ab2c8d822f43504aa2180b0ed60c6ab464c27f27a977bb03285f6a3cd"
+  }
+}

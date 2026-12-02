@@ -1,0 +1,43 @@
+{
+  "wave": 133,
+  "priority": [367, 356, 693, "765–774"],
+  "results": {
+    "1642": {
+      "head": "207892f0ae12d3948dc48536156de7716e1f02d7",
+      "status": "fixed-quotient proof and independent exact controls verified",
+      "genus": 16,
+      "finite_branch_count_geometric": 34,
+      "infinity_points": "two unramified Q(i)-points exchanged by complex conjugation",
+      "exceptional_scalar_prime": 863,
+      "exceptional_prime_obstruction": false,
+      "open": ["C sum of two integer squares", "[B-I_+] in (1-sigma) Pic^0(H_Q(i))"],
+      "global_rational_function_solvability": "UNKNOWN",
+      "all_rational_scalar_fibers": "equivalent to even valuations and square J(t)G'(t) at each inert p dividing C",
+      "scalar_condition_decided": false
+    },
+    "1638": {
+      "head": "a9868078d4907200bf4aea2348d2a43b19bce7e2",
+      "status": "same quotient independently reconstructed; pinned exact replay passed",
+      "same_quotient_sha256": "49e3bc0fcaf6264fc68507b954b31ff2237b7dc66be29cf3f55c992c717d517a",
+      "scope": "fixed quotient, real coefficient solution, frozen 2-adic congruence, all 3-adic and 7-adic Gauss centers and integer depths"
+    },
+    "1641": {
+      "head": "15d106ecd22b3df1d65383618c3ad81fb3337fa6",
+      "status": "orientation proof and terminal residue controls independently checked",
+      "terminal_prime": 131,
+      "terminal_class_count": 10,
+      "literal_control_residues": [115, 84],
+      "tenth_positive": "open"
+    }
+  },
+  "dependency_edges": [
+    {"from": 1642, "to": 1638, "kind": "mathematical", "scope": "scalar real and 3/7 local gates for the identical quotient"},
+    {"from": 1642, "to": 1638, "kind": "frozen_input", "scope": "U,V,W,Z coefficient equality and mod-2^11 trial coordinates; separate projective Hensel check"},
+    {"from": 1641, "to": 1436, "kind": "frozen_input", "head": "76ae17fcfac7ba2e1adc0f8859d75855e63bb118", "scope": "protected orbit constants in the #1641 bundled frozen_orbit.py; bundled replay"},
+    {"from": 1641, "to": "nine-positive/47-negative verifier", "kind": "historical_comparison", "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916", "scope": "pre-existing controls referenced by #1641; separate replay outside Wave 133"}
+  ],
+  "git_ancestry_audited": false,
+  "retained_asymptotic": 1529,
+  "retained_effective": {"pr": 1629, "threshold": "2^(2^328)", "caps_ppm_even_odd_overall": ["225.002196400802", "226.887315867680", "224.202377299180"]},
+  "literal_rank7_C": "UNKNOWN"
+}

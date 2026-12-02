@@ -1,0 +1,19 @@
+{
+  "id": "pr-1956",
+  "argv": [
+    "python3",
+    "-B",
+    "sources/1956/private_norm.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.040434,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1956.stdout",
+    "sha256": "180b9821a84ff71daf5c9834b33d27a00548d7e4fcfe55b972d6f6f528db091e"
+  },
+  "stderr": {
+    "path": "receipts/pr-1956.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

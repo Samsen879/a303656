@@ -1,0 +1,441 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline": {
+    "pr": 787,
+    "head": "3964ed516ceeb8c329a64d5ca34571ccbc2a5833",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "file": "sources/787/FOLLOWUP.md",
+    "blob": "670b142078142944ecd7775e58742f67f913472d"
+  },
+  "prs": [
+    {
+      "pr": 787,
+      "head": "3964ed516ceeb8c329a64d5ca34571ccbc2a5833",
+      "branch": "research/maintained-theorem-index",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+      "files": []
+    },
+    {
+      "pr": 995,
+      "head": "21b39f9dadd34864f8c58d82a0e90c86f903e9e0",
+      "branch": "research/native-small-crt-short-cofactor-relations",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Pay the primitive four-read short-relation sector and preserve its true sign",
+      "files": [
+        [
+          "analysis/native-small-crt-short-cofactor-relations/README.md",
+          "a26343f487eb8a0e3aa166bd18bc5713f4ace5ff"
+        ],
+        [
+          "analysis/native-small-crt-short-cofactor-relations/replay-output.txt",
+          "213804037ad09e1fc1e0a08c1bcb14021654f515"
+        ],
+        [
+          "analysis/native-small-crt-short-cofactor-relations/replay.mjs",
+          "c46ea849d147b3bb0976c897a97e7eb8da550ca6"
+        ]
+      ]
+    },
+    {
+      "pr": 996,
+      "head": "4336937faf55414b39fdb51b8341966a97adc558",
+      "branch": "research/native-half-power-low-denominator-gram-obstruction",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Exclude two bounded formula classes for the original ordinary-height triple by Gram rank",
+      "files": [
+        [
+          "analysis/native-half-power-low-denominator-gram-obstruction/README.md",
+          "340451f407303a5074edd78d2e6f04bae02a00f1"
+        ],
+        [
+          "analysis/native-half-power-low-denominator-gram-obstruction/replay-output.txt",
+          "5493f90edee9571a328998b8f56b22809248bca2"
+        ],
+        [
+          "analysis/native-half-power-low-denominator-gram-obstruction/replay.py",
+          "10138b08875f84d5dad0f1fae126187b1e77f582"
+        ]
+      ]
+    },
+    {
+      "pr": 997,
+      "head": "f26fce9a9d4a4d0c3ba1dfa69a2ca8580e555113",
+      "branch": "research/literal-rank7-projection-square-content",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Quantify inert square content in the original rank-seven projection lattice",
+      "files": [
+        [
+          "analysis/literal-rank7-projection-square-content/README.md",
+          "bc32808810ad05e38b58cfe25855247a7e0a9045"
+        ],
+        [
+          "analysis/literal-rank7-projection-square-content/replay-output.txt",
+          "199499f8b63c5358e3c1ed597252f7a33e1ba341"
+        ],
+        [
+          "analysis/literal-rank7-projection-square-content/replay.py",
+          "a763cb229d681526bd10c6cf19ba2e6402d4d662"
+        ]
+      ]
+    },
+    {
+      "pr": 998,
+      "head": "3689ef9478e32e64101f6d8be71e1f6822993268",
+      "branch": "research/native-k97-p14-mixed-precision-interpolation-veto",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Classify K9(7) p14 and falsify quadratic chart transport",
+      "files": [
+        [
+          "analysis/native-k97-p14-mixed-precision-interpolation-veto/README.md",
+          "760d160048cecb52e5f3d82ec9e1555ba3423d73"
+        ],
+        [
+          "analysis/native-k97-p14-mixed-precision-interpolation-veto/k97_14.out",
+          "7eeebe0398ced31fc94bad3cc560dad6b1e362fa"
+        ],
+        [
+          "analysis/native-k97-p14-mixed-precision-interpolation-veto/k97_14.py",
+          "6b11d1c00657cb933f3f0578d5b83f3fdb889f01"
+        ],
+        [
+          "analysis/native-k97-p14-mixed-precision-interpolation-veto/raw_k97_p14.py",
+          "8c8fd25652ec0312fe6502e4ea5818ff2f45b6fa"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "pr": 995,
+      "head": "21b39f9dadd34864f8c58d82a0e90c86f903e9e0",
+      "path": "analysis/native-small-crt-short-cofactor-relations/README.md",
+      "blob": "a26343f487eb8a0e3aa166bd18bc5713f4ace5ff",
+      "file": "sources/995/README.md"
+    },
+    {
+      "pr": 995,
+      "head": "21b39f9dadd34864f8c58d82a0e90c86f903e9e0",
+      "path": "analysis/native-small-crt-short-cofactor-relations/replay-output.txt",
+      "blob": "213804037ad09e1fc1e0a08c1bcb14021654f515",
+      "file": "sources/995/replay-output.txt"
+    },
+    {
+      "pr": 995,
+      "head": "21b39f9dadd34864f8c58d82a0e90c86f903e9e0",
+      "path": "analysis/native-small-crt-short-cofactor-relations/replay.mjs",
+      "blob": "c46ea849d147b3bb0976c897a97e7eb8da550ca6",
+      "file": "sources/995/replay.mjs"
+    },
+    {
+      "pr": 996,
+      "head": "4336937faf55414b39fdb51b8341966a97adc558",
+      "path": "analysis/native-half-power-low-denominator-gram-obstruction/README.md",
+      "blob": "340451f407303a5074edd78d2e6f04bae02a00f1",
+      "file": "sources/996/README.md"
+    },
+    {
+      "pr": 996,
+      "head": "4336937faf55414b39fdb51b8341966a97adc558",
+      "path": "analysis/native-half-power-low-denominator-gram-obstruction/replay-output.txt",
+      "blob": "5493f90edee9571a328998b8f56b22809248bca2",
+      "file": "sources/996/replay-output.txt"
+    },
+    {
+      "pr": 996,
+      "head": "4336937faf55414b39fdb51b8341966a97adc558",
+      "path": "analysis/native-half-power-low-denominator-gram-obstruction/replay.py",
+      "blob": "10138b08875f84d5dad0f1fae126187b1e77f582",
+      "file": "sources/996/replay.py"
+    },
+    {
+      "pr": 997,
+      "head": "f26fce9a9d4a4d0c3ba1dfa69a2ca8580e555113",
+      "path": "analysis/literal-rank7-projection-square-content/README.md",
+      "blob": "bc32808810ad05e38b58cfe25855247a7e0a9045",
+      "file": "sources/997/README.md"
+    },
+    {
+      "pr": 997,
+      "head": "f26fce9a9d4a4d0c3ba1dfa69a2ca8580e555113",
+      "path": "analysis/literal-rank7-projection-square-content/replay-output.txt",
+      "blob": "199499f8b63c5358e3c1ed597252f7a33e1ba341",
+      "file": "sources/997/replay-output.txt"
+    },
+    {
+      "pr": 997,
+      "head": "f26fce9a9d4a4d0c3ba1dfa69a2ca8580e555113",
+      "path": "analysis/literal-rank7-projection-square-content/replay.py",
+      "blob": "a763cb229d681526bd10c6cf19ba2e6402d4d662",
+      "file": "sources/997/replay.py"
+    },
+    {
+      "pr": 998,
+      "head": "3689ef9478e32e64101f6d8be71e1f6822993268",
+      "path": "analysis/native-k97-p14-mixed-precision-interpolation-veto/README.md",
+      "blob": "760d160048cecb52e5f3d82ec9e1555ba3423d73",
+      "file": "sources/998/README.md"
+    },
+    {
+      "pr": 998,
+      "head": "3689ef9478e32e64101f6d8be71e1f6822993268",
+      "path": "analysis/native-k97-p14-mixed-precision-interpolation-veto/k97_14.out",
+      "blob": "7eeebe0398ced31fc94bad3cc560dad6b1e362fa",
+      "file": "sources/998/k97_14.out"
+    },
+    {
+      "pr": 998,
+      "head": "3689ef9478e32e64101f6d8be71e1f6822993268",
+      "path": "analysis/native-k97-p14-mixed-precision-interpolation-veto/k97_14.py",
+      "blob": "6b11d1c00657cb933f3f0578d5b83f3fdb889f01",
+      "file": "sources/998/k97_14.py"
+    },
+    {
+      "pr": 998,
+      "head": "3689ef9478e32e64101f6d8be71e1f6822993268",
+      "path": "analysis/native-k97-p14-mixed-precision-interpolation-veto/raw_k97_p14.py",
+      "blob": "8c8fd25652ec0312fe6502e4ea5818ff2f45b6fa",
+      "file": "sources/998/raw_k97_p14.py"
+    },
+    {
+      "pr": 992,
+      "head": "382e514cfd8e3bc47b6d2fbf00d37bf2e0f7155e",
+      "path": "analysis/native-four-distinct-joint-edge-crt/README.md",
+      "blob": "4c9a2727cd3fb1b04ccbb6353a3ba4913f2283c1",
+      "file": "sources/992/README.md"
+    },
+    {
+      "pr": 993,
+      "head": "10cf923f26bc9ba2248113bb6fe19085616e5cfe",
+      "path": "analysis/native-k92-p14-affine-chart-transport/README.md",
+      "blob": "27d3f4b3c0a719b808b42f69bf950d6159fd021a",
+      "file": "sources/993/README.md"
+    },
+    {
+      "pr": 994,
+      "head": "7f7a22107eeca6be34e056ba8f0cb26579be100b",
+      "path": "analysis/literal-rank7-singular-homogeneous-conic/README.md",
+      "blob": "d32a43edfd9174d6c71616387ac950dde962bd88",
+      "file": "sources/994/README.md"
+    },
+    {
+      "pr": 986,
+      "head": "89f443459352529e1cb15593a65cbfe175cd57c0",
+      "path": "analysis/native-k9-0-1-fourteenth-transport/README.md",
+      "blob": "869a53d37d1ce215cd0f6b3f31abe6637c35f50a",
+      "file": "sources/986/README.md"
+    },
+    {
+      "pr": 972,
+      "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "path": "analysis/native-j9-p13-complete-key-partition/README.md",
+      "blob": "2be1cafdb7521fca878b406a6e2673097757b13c",
+      "file": "sources/972/README.md"
+    },
+    {
+      "pr": 983,
+      "head": "ddf8096c9a110a392e54fe88d7908f0b7e2b9ddf",
+      "path": "analysis/native-split-only-direction-joint-mod23-veto/README.md",
+      "blob": "f76abf0bf5d734b93c5b35eb84eeb3c2a506ef5a",
+      "file": "sources/983/README.md"
+    },
+    {
+      "pr": 988,
+      "head": "5ceccce46079bc1c8d52eabc07ef7b83f755d96d",
+      "path": "analysis/native-ordinary-height-fixed-resultant-gate/README.md",
+      "blob": "fb51c8911a3c5d01106b4a8c17992499aa7451ae",
+      "file": "sources/988/README.md"
+    },
+    {
+      "pr": 991,
+      "head": "84ecee4828bec5746a4660c2ab91321f67b2a70b",
+      "path": "analysis/native-resultant-lcm-batch-with-integral-check/README.md",
+      "blob": "cdd993ba04442b0c58933a9cf5384a1d9e0910b1",
+      "file": "sources/991/README.md"
+    },
+    {
+      "pr": 981,
+      "head": "0ea2331c89613eee33be511531a6ca2ab04d5c79",
+      "path": "analysis/native-coupled-gaussian-content-split/README.md",
+      "blob": "202f439636d77d12ade410f912c624a353024319",
+      "file": "sources/981/README.md"
+    },
+    {
+      "pr": 787,
+      "head": "3964ed516ceeb8c329a64d5ca34571ccbc2a5833",
+      "path": "analysis/research-index/FOLLOWUP.md",
+      "file": "sources/787/FOLLOWUP.md",
+      "blob": "670b142078142944ecd7775e58742f67f913472d"
+    },
+    {
+      "pr": 787,
+      "head": "3964ed516ceeb8c329a64d5ca34571ccbc2a5833",
+      "path": "analysis/research-index/README.md",
+      "file": "sources/787/initial-index.md",
+      "blob": "370c09c8bfc0f8c89ee8c306c3a7758fb30eb25d"
+    },
+    {
+      "pr": 787,
+      "head": "3964ed516ceeb8c329a64d5ca34571ccbc2a5833",
+      "path": "analysis/research-index/wave-21/README.md",
+      "file": "sources/787/wave-21.md",
+      "blob": "e065c2926e94728d8a5283589b64eca828d399bb"
+    },
+    {
+      "pr": 787,
+      "head": "3964ed516ceeb8c329a64d5ca34571ccbc2a5833",
+      "path": "analysis/research-index/wave-21/manifest.json",
+      "file": "sources/787/wave-21-manifest.json",
+      "blob": "2fd62a2f887650c04ffb64cfe89c86f58dc0a560"
+    },
+    {
+      "pr": 328,
+      "head": "cb3e8c8ad24e959ac97640fa5fc36b3d5ef0ae1a",
+      "path": "analysis/r12_native_q8_tenth/README.md",
+      "blob": "a43b5bdaee10851d7824e090bd8d44755d098426",
+      "file": "sources/328/README.md"
+    },
+    {
+      "pr": 328,
+      "head": "cb3e8c8ad24e959ac97640fa5fc36b3d5ef0ae1a",
+      "path": "analysis/r12_native_q8_tenth/q8_ninth.py",
+      "blob": "23757b912d54d329ab5ad2f7f739bb98e6d48224",
+      "file": "sources/328/q8_ninth.py"
+    },
+    {
+      "pr": 328,
+      "head": "cb3e8c8ad24e959ac97640fa5fc36b3d5ef0ae1a",
+      "path": "analysis/r12_native_q8_tenth/q8_tenth_root.log",
+      "blob": "66b698d4797d45ff4bc4fa7d642549c51f6f46dc",
+      "file": "sources/328/q8_tenth_root.log"
+    },
+    {
+      "pr": 345,
+      "head": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+      "path": "analysis/r12_index76_literal_first_failure/parent_ledger.txt",
+      "blob": "52fcfbed273e6c644e9a56e38ca04c03d4725c99",
+      "file": "sources/345/parent_ledger.txt"
+    },
+    {
+      "pr": 345,
+      "head": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+      "path": "analysis/r12_index76_literal_first_failure/plane_certificate.py",
+      "blob": "3550fec839034d88103aa7e2f75f036d67e552a4",
+      "file": "sources/345/plane_certificate.py"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+      "file": "sources/367/README.md"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/root.log",
+      "blob": "5456891355f59191c022a0e25de947308d2ce983",
+      "file": "sources/367/root.log"
+    },
+    {
+      "pr": 693,
+      "head": "f563e903d1c083157a5ff3f94d906ce220a12cdf",
+      "path": "analysis/r12-index76-complete-19487171-parent-audit/proof.md",
+      "blob": "c865953ab2eb1c2b4d9f98cc16647fd79c722145",
+      "file": "sources/693/proof.md"
+    },
+    {
+      "pr": 356,
+      "head": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+      "path": "analysis/r12_global_fixed68_fibre_discounts/README.md",
+      "blob": "3c08f8abb03c404e9f9b492847465843cb5289d8",
+      "file": "sources/356/README.md"
+    },
+    {
+      "pr": 325,
+      "head": "865f6faa30d90e84b0fba9caa946b2aaaca4cf55",
+      "blob": "1258993d21c83041005afa085090f211d2422bac",
+      "path": "analysis/research/r12_native_q8_ninth_transition/README.md",
+      "file": "sources/325/README.md"
+    },
+    {
+      "pr": 325,
+      "head": "865f6faa30d90e84b0fba9caa946b2aaaca4cf55",
+      "blob": "7aa7ca28bf1bd1ed152b3fa39f40c2881952559c",
+      "path": "analysis/research/r12_native_q8_ninth_transition/replay_log.txt",
+      "file": "sources/325/replay_log.txt"
+    }
+  ],
+  "edges": [
+    {
+      "source": 992,
+      "target": 995,
+      "role": "small-M* tail"
+    },
+    {
+      "source": 983,
+      "target": 996,
+      "role": "original labels and native comparison"
+    },
+    {
+      "source": 988,
+      "target": 996,
+      "role": "ordinary-height comparison"
+    },
+    {
+      "source": 994,
+      "target": 997,
+      "role": "singular square content"
+    },
+    {
+      "source": 986,
+      "target": 998,
+      "role": "K9 coefficient arithmetic"
+    },
+    {
+      "source": 993,
+      "target": 998,
+      "role": "quadratic chart interpolation input"
+    },
+    {
+      "source": 972,
+      "target": 998,
+      "role": "full-key p13 coverage"
+    },
+    {
+      "source": 325,
+      "target": 345,
+      "role": "Canonical ninth-layer replay digest"
+    },
+    {
+      "source": 328,
+      "target": 345,
+      "role": "Exact q8_ninth input and historical q8 tenth result"
+    },
+    {
+      "source": 345,
+      "target": 693,
+      "role": "Frozen 121-row input only"
+    },
+    {
+      "source": 981,
+      "target": 996,
+      "role": "Comparison: native two-difference labels"
+    },
+    {
+      "source": 991,
+      "target": 996,
+      "role": "Comparison: fixed-resultant decision barrier"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+# A303656 independent theorem-index audit, Wave 341
+
+| Exact draft head | Result checked | Scope |
+| --- | --- | --- |
+| [#2748](https://github.com/Samsen879/a303656/tree/67cb0a88fd9d52148ff432d9dcbb0df08e3117b0) | \(\sum_{n\le X}a(n)^2\sim \mathfrak C XN_X^2\) for the original ordinary labeled witness count | Chamizo's published uniform signed correlation, transferred to canonical squares and all original exponent labels. |
+| [#2752](https://github.com/Samsen879/a303656/tree/58f46317fc04c9bb8d73e7a9086c0b9e0000d6ac) | \(0.173417618558<\mathfrak C<0.184361195934\). The Cauchy–Schwarz lower limit for support exceeds \(83.646977\%\). | Cumulative and dyadic asymptotic lower support. The finite-window frontier, existence of a support density, and pointwise positivity remain outside this result. |
+| [#2751](https://github.com/Samsen879/a303656/tree/69901c3e507e809d24117ceadfb5caa97124d410) | Complete dual replay excludes the two original signed fixed-\(U\) low-\(s\) qp3 \(j=13,s=1\) intervals. | 703 exact clips per sign. With #2747's antecedent this completes that low-\(s\) sector. 828 intervals remain in the inherited ledger. |
+
+Frozen research main is `21ca85cc4eb2058ea165ceedabeb60425532a54d`. I verified #787's Wave 340 head `3e8dc90ecb208ab22095091679f884473ee143d6` and read the exact published README and manifest at that head. Both Git blobs agree with the prior local seal. The maintainer separately reconstructed all 986 release paths at subtree `367cf27b502472b73dae3a78131ca7f36e78e23b` and head tree `4bf03c48fecd7e7c36e2c2577c2eed50fa20e5c1`. The prior local seal is `b8b32cc50b0b3f2228533d2905801944e57223a1`. The index retains priority chains #367, #356, #693 and #765–774.
+
+## #2748 · Full labeled second moment
+
+For \(s<t\), take \(h=t-s\), \(x=X-t\). Chamizo's signed sum runs over the norm of the smaller vector. Equation (1.2) gives \(8|2^{j+1}-3|\,2^{-j}\sigma_{-1}(d)\) per unit of interval length when \(h=2^jd\), \(d\) odd. Theorem 1.1 and Lemma 2.3 allow the unconditional choice \(\theta_0=7/64\). The four ranges then cost \(2/3,64/89,71/96,71/96\) in the common scale \(h,\lfloor x\rfloor\le X\), apart from \(\epsilon\). The second range uses \(h\le x^{64/89}\). For \(x<h\), the fourth bound \(h^{13/32}x^{1/3}\) controls \(h\le X\) without requiring a fixed-gap relative asymptotic. Beyond the nontrivial spectral range the trivial signed count and divisor main bound suffice, as explained in the paper. For \(0\le x<1\) only the \(k=0\) norm term can occur and it costs \(O_\epsilon(X^\epsilon)\). The same divisor bound charges the real endpoint adjustment. [Chamizo, equation (1.2), Theorem 1.1 and Lemma 2.3](https://link.springer.com/article/10.1007/s00009-021-01959-3)
+
+Each canonical nonboundary norm vector has eight signed, ordered images. Axes, diagonals and the origin contribute at most \(O_\epsilon(X^{1/2+\epsilon})\) to the pair count, by counting one special vector and then the representations of its paired norm. Dividing the signed coefficient by \(64\) therefore produces
+\[
+ F(h)=\frac18|2^{j+1}-3|2^{-j}\sigma_{-1}(d)=\frac18\sum_{q\mid h}b_q ,
+\quad
+ b_q=\begin{cases}1/q&q\text{ odd},\\-1/q&q\equiv2\bmod4,\\3/q&4\mid q.\end{cases}
+\]
+The finitely checked determinant route in `DETERMINANT.md` independently checks the fixed \(2\bmod4\) gaps. Its odd-coordinate parity chart is limited to that class. The elementary Kloosterman fourth moment at a prime and the prime-power root count supply \(q^{3/4+\epsilon}\) rectangle errors. The monotone cutoff at \(K\asymp T^{1/8}\) gives an error \(O_{\epsilon,H_0}(T^{15/8+\epsilon})\) for fixed \(H\le H_0\), with squared norm scale \(T^2\). The uniform all-gap theorem uses Chamizo.
+
+The finite identity sums \((Q_q-E)/N_X^2\) with the signed divisor weights, where \(E\) counts every equal-shift ordered pair. Both labels at shift 28 remain present. The one-axis bound fixes the other label and the exponent of 5, leaving at most one \(3\)-class modulo \(\operatorname{ord}_u3\) for \(q=3^vu\). Prime-product grouping bounds the order-weighted divisor envelope and justifies absolute convergence and the finite-prefix limit. The \(\kappa_q\) use joint residues, with \(\kappa_{21}=2/27\) versus \(\kappa_3\kappa_7=31/432\).
+
+There are \(O((\log X)^2(1+\log\log X))\) equal-shift pairs. For distinct labels, order the exponents \(c<c',d>d'\) and use \(c=v_3(5^{d-d'}-1)\), after which \(c,d,d'\) determine at most one \(c'\). Their \(O(X\log X)\) diagonal-norm correlation and the main-term replacement of \(X-\max(s,t)\) by \(X\) are both \(o(XN_X^2)\). The latter uses the original geometric shift sum \(O(X\log X)\). This gives \(N_X\sim(\log X)^2/(\log3\log5)\), \(\mathfrak C=\frac18\sum_q b_q\kappa_q\) and the full moment asymptotic. [Pinned proof](sources/2748/MOMENT.md) · [Finite replay](receipts/2748.txt)
+
+## #2752 · Rigorous enclosure and comparison
+
+All original shifts are even. For odd \(q\), reduction from the even residues modulo \(2q\) to residues modulo \(q\) is bijective, so \(\kappa_{2q}=\kappa_q\). This also pairs the finite counts with \(E\) removed. Combining the two signed divisor terms gives weights \(w(q)=1/16\) on odd \(q\), zero at \(2\bmod4\), and \(3/8\) on multiples of 4, in \(\sum_q w(q)\kappa_q/q\).
+
+The exact prefix uses \(M=4096\), and the order envelope uses \(U=16384,P=177147\). I recomputed the prefix by cyclic **difference autocorrelations** and their scalar product, separate from the pinned direct shift convolution. For smooth divisors of \(3^n-1\), I regrouped the signed Möbius sum by \(n\) via \(\sum_{d\le U/n}\mu(d)/d\) and rounded each signed rational upward. This independently reproduces the enclosure from the published divisibility recurrence. The odd-prime valuation lift, the exact dyadic geometric factor and the integer residual logarithm \(k_n\) all enter on their original ranges. For high orders, \(f(e)\le(2-2^{-e})/8\) applies to the full divisor mass of each product, giving the high-order payment \(3773/983040\). The factor \(3/2\) for powers of 3 applies to the complete order envelope. The finite envelope prefix is subtracted before adding the exact moment prefix. [Order antecedent](sources/2743/PROOF.md) · [Independent arithmetic](receipts/independent.txt)
+
+The directed constant interval is \(0.173417618558<\mathfrak C<0.184361195934\), with Cauchy–Schwarz factor between \(0.83646977\) and \(0.88925549\). Shrinking the tail with the high-order logarithmic bound gives relative moment error \(O(\log\log\log X/\log\log X)\). In the intermediate range \(T<q\le Y\), use the finite one-axis error summed with \(1/q\), and beyond \(Y=\exp(4\log X/\log\log X)\) use the pointwise divisor-count bound. The support lower limit follows from the ordinary first moment and Cauchy–Schwarz. Differencing at the two actual endpoints gives the same result on \((X,2X]\) because \(N_{2X}/N_X=1+O(1/\log X)\), with exact denominator \(\lfloor2X\rfloor-\lfloor X\rfloor\). This yields no numerical all-real onset.
+
+The inherited safe support bounds for #2634, #2631 and #2623 are \(84.7727818382720942\%\), \(89.1250663988996450\%\) and \(91.2038072242257870\%\) at their separate published onsets and beyond. All exceed the printed \(83.646977\%\) guarantee. The last two also exceed the upper endpoint for this particular Cauchy–Schwarz factor. The first lies within its enclosure. These comparisons are among guarantees and leave actual finite support fractions undetermined. The best-onset table is preserved byte for byte. [Pinned proof](sources/2752/PROOF.md) · [Directed replay](receipts/2752.txt)
+
+## #2751 · Both native signed \(j=13,s=1\) windows
+
+The exact fixed-\(U\) frame uses \(F=qp_3\), \(e=Fu\), \(k=N/e\) and the original positive-\(R\), negative-\(L\), high-\(t\) orientation. Both closed windows have stride \(32\cdot3^{27}\) and \(12{,}066{,}264{,}297{,}880\) native indices. Independently computed immediate neighbors exclude both outside endpoints. Original 27-rule and compressed six-rule projections give eight 17/19 onset classes and exact mask 32 per sign. Forward and reverse CRT recover the same 2,304 disjoint start classes modulo 323323 after 7/11/13. All remaining gates read both radicands and preserve the exact 17-adic normalization and unit lifts at \(41^2\).
+
+I built all four C++ programs and generated both complete ledgers. The packed engine intersects eight indexed masks in exact 256-bit words. The wheel engine uses the \(61\cdot79\cdot89\) CRT cycle and tests the other five gates directly in physical \(u\)-coordinates. Every inclusive clip and terminal product agrees. The separate streaming fold checks the two first/last addresses, clip partition, visits and words, every GMP product and gcd, and the byte digest of each path.
+
+| Native sign | Closed clips | Prefix visits | Wheel visits | Terminal count | Stock gcd |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 703 | 85,984,210,657 | 846,828,945 | 3,837,367 | 1 |
+| 17 | 703 | 85,984,210,657 | 846,828,906 | 3,838,845 | 1 |
+
+Each actual residual divisor would survive the necessary gates and divide \(R_1=R_{\rm stock}/(qp_2p_3)\). The unit gcd of each complete product precludes such a divisor. I also reconstructed the original in-height nonunit control against \(R_{\rm stock}/q\), where the gcd is \(55432752090077377\) and both actual signed radicands are nonsquares. The full checker repeats the two original anchors and both short endpoint controls. #2742 supplies the inherited 897 ledger count. I folded #2747's pinned 122-chunk ledger for the 72 \(s>1\) windows, including five inherited empties. It gives \(897-67=830\); the two independently replayed \(s=1\) intervals give \(830-2=828\). This is the original low-\(s\) sector only. [Full native log](receipts/2751.txt) · [Separate fold](receipts/2751-ledgers.txt) · [Antecedent fold](receipts/2747-fold.txt)
+
+## Portable replay
+
+`python3 -IB verify_bundle.py` verifies the immutable manifest, Git pins, graph and certificate scopes. Add `--run` for the exact independent arithmetic and earlier subset ledger fold, `--fold /path/to/ledgers` for a previously generated dual ledger, and `--d13` for the full dual native run and fold. Linux C++17 and GMP headers are required only for `--d13`. The large per-block ledgers are regenerated in temporary storage. Their committed digests and deterministic receipt are in the package. Timings in the transcript are observations for this executor. No GitHub changes were made.

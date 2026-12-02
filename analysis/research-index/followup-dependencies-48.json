@@ -1,0 +1,24 @@
+{
+  "previous": "followup-dependencies-47.json",
+  "edges": [
+    {
+      "from": 367,
+      "to": 1172,
+      "type": "mathematical_premise",
+      "scope": "same seeds and actual integer density transfer"
+    },
+    {
+      "from": 1170,
+      "to": 1172,
+      "type": "mathematical_premise",
+      "scope": "two-point envelope"
+    },
+    {
+      "from": 1167,
+      "to": 1173,
+      "type": "mathematical_premise",
+      "scope": "same native split and shifted-basepoint sign lemma"
+    }
+  ],
+  "not_git_ancestry": true
+}

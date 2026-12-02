@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/dc076fb1d8af/a303656-codex-audit/updates/wave-93/independent.py", line 118, in <module>
+    local()
+  File "/workspace/scratch/dc076fb1d8af/a303656-codex-audit/updates/wave-93/independent.py", line 56, in local
+    assert total==recurrence
+           ^^^^^^^^^^^^^^^^^
+AssertionError

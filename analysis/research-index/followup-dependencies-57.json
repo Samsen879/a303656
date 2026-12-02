@@ -1,0 +1,24 @@
+{
+  "previous": "followup-dependencies-56.json",
+  "edges": [
+    {
+      "from": 1203,
+      "to": 1215,
+      "type": "mathematical_premise",
+      "scope": "finite cover requires a truly permanent odd tour phase and inert multiplier primes are safe"
+    },
+    {
+      "from": 1213,
+      "to": 1219,
+      "type": "fixed_input",
+      "scope": "p17 branch coordinates for same 11 mutually exclusive physical balls"
+    },
+    {
+      "from": 1219,
+      "to": 1225,
+      "type": "mathematical_premise",
+      "scope": "p18 actual nonempty ensures minimal joint empty layer p19"
+    }
+  ],
+  "not_git_ancestry": true
+}

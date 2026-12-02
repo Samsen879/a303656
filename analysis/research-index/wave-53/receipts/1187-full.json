@@ -1,0 +1,28 @@
+{
+  "argv": [
+    "timeout",
+    "420s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "-u",
+    "sources/1187/k57p16.py",
+    "inputs/family16_child.py",
+    "inputs/raw_k51.py",
+    "inputs/replay9_p16.py",
+    "inputs/replay9_p15.py",
+    "inputs/771",
+    "0"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 150.99013,
+  "stdout": {
+    "path": "receipts/1187-full.stdout",
+    "sha256": "77e2971b35f25aea383314bdde0d9ddd5bdceae38785ab9edb7122dc00495719"
+  },
+  "stderr": {
+    "path": "receipts/1187-full.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

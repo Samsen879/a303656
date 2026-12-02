@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/dc076fb1d8af/a303656-codex-audit/updates/wave-77/native-address-targeted-fixed.py", line 37, in <module>
+    exec(compile(s,str(prior),"exec"),{"__file__":str(prior),"__name__":"__main__"})
+  File "/workspace/scratch/dc076fb1d8af/a303656-codex-audit/updates/wave-77/sources/prior/1293-motion.py", line 93, in <module>
+  File "<K57 p16>", line 130, in <module>
+  File "<string>", line 165, in <module>
+  File "<string>", line 119
+    s=s.replace('def fourteenth(Q, X, V, B, D, H, U, shift, q0, N, chi, raw, F, a, ctl, ev):',"def fourteenth(Q, X, V, B, D, H, U, shift, q0, N, chi, raw, F, a, ctl, ev):
+                                                                                              ^
+SyntaxError: unterminated string literal (detected at line 119)

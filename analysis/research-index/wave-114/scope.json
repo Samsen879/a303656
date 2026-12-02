@@ -1,0 +1,74 @@
+{
+  "wave": 114,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "best": {
+    "pr": 1529,
+    "head": "dde725a74d7c85258f0a086ea28888298dd135af",
+    "overall_numerator": "224202027299178",
+    "fixed_mod216_numerator": "226886965867679",
+    "denominator": "1000000000000000000",
+    "worst_classes": [
+      71,
+      179
+    ],
+    "status": "inherited"
+  },
+  "results": {
+    "1532": {
+      "head": "7a74cd9083dffd959d1cfa9c0b6c5495832b12eb",
+      "guarantee": "min(rows,columns)<=6",
+      "sharp_shape": [
+        7,
+        7
+      ],
+      "fano_parity_rank": 3,
+      "fano_signed_rank": 4,
+      "angle_corrections": "delete only freely adjustable full split-prime support; subgroup quotients require separate analysis",
+      "dependency": [
+        1526
+      ]
+    },
+    "1536": {
+      "head": "491a4a7758028f943aa34b23ae99133882349410",
+      "scope": "literal shared native target and projected split-prime support",
+      "valuations": 49,
+      "ones": 28,
+      "zeros": 21,
+      "verified_gaussian_labels": [
+        4
+      ],
+      "unresolved_norm_gates": 6,
+      "full_prime_rank": "open",
+      "dependency": [
+        1532
+      ]
+    },
+    "1538": {
+      "head": "c95763bc8bf54c20a6ac65ed95ec7d076554b3c0",
+      "scope": "h=17, r=457^a, a=1 mod 33, entire frozen orbit",
+      "veto_prime": 463,
+      "nonsquare": 171,
+      "old_period": 351285,
+      "seven_gate_count": 50736,
+      "eight_gate_count": 22197,
+      "other_phases": "open",
+      "tenth_positive": "open",
+      "dependencies": {
+        "comparison": [
+          1531,
+          1535
+        ],
+        "frozen_protection": [
+          1249,
+          1436
+        ]
+      }
+    }
+  },
+  "ancestry_asserted": false
+}

@@ -1,0 +1,34 @@
+{
+  "previous": "followup-dependencies-313.json",
+  "not_git_ancestry": true,
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "verified": {
+    "2478": "8b268a66ea9ce3e8e7ec9c44e4c498e52b53d52c",
+    "2479": "201bc274370f8e170f714b2a7bf677d70c39fce4"
+  },
+  "release_side_followups": {
+    "2478": [
+      "2471",
+      "2465",
+      "2464",
+      "2458",
+      "2451",
+      "2447",
+      "2418",
+      "wave-295"
+    ],
+    "2479": [
+      "2442",
+      "2466"
+    ]
+  },
+  "scope": {
+    "2478": "four distinct onsets and both strict moment caps at each",
+    "2479": "all literal (3,3) and genus four only for literal (3,4)"
+  },
+  "open": [
+    "genus five for H91 (3,4)",
+    "isolated rational H91 points",
+    "pointwise A303656"
+  ]
+}

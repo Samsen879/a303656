@@ -1,0 +1,7 @@
+# Earlier actual finite integer windows via signed clipping and bandwise control
+
+For every real X≥2^(2^68), the exceptional integer proportion in (X,2X] with denominator floor(2X)−floor(X) is strictly below **224.202340770387 ppm**. For every real X≥2^(2^69), the separate optimized fixed parameter choice gives **224.202035273588 ppm**. These are effective sufficient starts, not optimal-threshold claims or the pointwise conjecture.
+
+This separate draft extends #2214's audited weighted AP and raw-square inputs. The main addition is a conditional two-copy clipping bound on the literal history, weighted variance in the whole enlarged inert modulus, and nested band pooling with positive external-prime tail. The remaining band includes all added targets. Wave 262 independently verified the relevant conditional and monotonicity arguments, the numeric envelopes, and the physical denominator. Run `python3 -I -B verify.py` (not -O). Payments are 755763977 and 450267178 ticks. A tested s=67 allocation runs as a diagnostic only; it is above the benchmark.
+
+The initial standalone transcript used a nested numerical square-root enclosure whose inner scale was too coarse. This release uses a direct fourth-root integer enclosure, still rounding outward; a separate higher-precision nested computation reproduces exactly the same three payment totals. Neither the old inflated total nor an unverified s=67 claim is used.

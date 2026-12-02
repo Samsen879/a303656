@@ -1,0 +1,80 @@
+[
+  {
+    "number": 2497,
+    "url": "https://github.com/Samsen879/a303656/pull/2497",
+    "title": "A303656 H91: exclude both degree-(3,5) genus-five incidences",
+    "base": "main",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "head": "research/h91-degree35-genus-five",
+    "head_sha": "4dd12dc9239c8381bb9f3cba937588c7b59abaeb",
+    "draft": true,
+    "state": "open",
+    "changed_files": 4,
+    "body": "Self-contained proof and exact finite incidence replay for the frozen H91 degree-(3,5) genus-five rational-function identities. Includes the distinct 29-adic parent-disk obstruction for the non-shared poles and the additional genus-four triple-pole exclusion. The genus-four (2,1) pole pattern and isolated rational w1 remain open. No merge requested."
+  },
+  {
+    "number": 2500,
+    "url": "https://github.com/Samsen879/a303656/pull/2500",
+    "title": "A303656 Q4: exact closed-band zero-mode subtraction on Lk rays",
+    "base": "main",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "head": "research/q4-d65-zero-mode",
+    "head_sha": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "draft": true,
+    "state": "open",
+    "changed_files": 16,
+    "body": "An exact closed-interval finite geometric sum, full shared local gate counts, and both original heights give the positive near-mode main term and its negative counterpart. The remaining complete modes have the prescribed O(X^(-3/10+epsilon)) bound for the stated fixed-d same-q rays. Root checked 60 native exact controls per phase. The full angular and Boolean questions remain open. No merge requested."
+  },
+  {
+    "number": 2499,
+    "url": "https://github.com/Samsen879/a303656/pull/2499",
+    "title": "A303656 D=13: full-depth linked Cayley slopes at the three fixed-U anchors",
+    "base": "main",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "head": "research/d13-fixed-u-linked-slopes",
+    "head_sha": "1740be5f81c5ea919a38d8b7611e7f93dc769c1f",
+    "draft": true,
+    "state": "open",
+    "changed_files": 10,
+    "body": "Exact relative 13-adic slope identity and unique local graph for the original direction and unit norms. Root replay checks 26,364 lower slopes per literal anchor and the square-only wrong-orientation controls. Global realization in the Gaussian factor stock and remaining nonunit branches are not implied. No merge requested."
+  },
+  {
+    "number": 787,
+    "url": "https://github.com/Samsen879/a303656/pull/787",
+    "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+    "base": "main",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "head": "research/maintained-theorem-index",
+    "head_sha": "d5c04951c3554db1c0ad0b34d3eeff3418676ccc",
+    "draft": true,
+    "state": "open",
+    "changed_files": 12925,
+    "body": "Initial independent audit of #356, #367, #693, and every PR from #765 through #774. Includes a human-readable theorem index, machine-readable evidence/dependency graph, offline checker, and a short follow-up ledger. Reproducible checks are separated from source receipts. No paper claim is promoted and no original work is merged by this documentation-only draft."
+  },
+  {
+    "number": 2430,
+    "url": "https://github.com/Samsen879/a303656/pull/2430",
+    "title": "Complete a native smooth X^(3/20) band at every start",
+    "base": "main",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "head": "research/native-q4-smooth-band-full-modulus-completion",
+    "head_sha": "9527dedc8145ec36298878aa70c53e868ff3ee45",
+    "draft": true,
+    "state": "open",
+    "changed_files": 3,
+    "body": "Full determinant modulus aL with actual shared prime powers and corrected turning/bulk radius. Scoped smooth band in both phases at every start. Depends on #2276, #2409, #2415 and #2426."
+  },
+  {
+    "number": 2461,
+    "url": "https://github.com/Samsen879/a303656/pull/2461",
+    "title": "Pay the original Q4 exterior, transitions and high-gcd stationary modes",
+    "base": "main",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "head": "research/q4-actual-exterior-transition-and-high-gcd-payment",
+    "head_sha": "aab3606c0526db559b82fda3b76d6732b0764b07",
+    "draft": true,
+    "state": "open",
+    "changed_files": 6,
+    "body": "Retains both literal height endpoints, original g=6 and unrestricted hard q cutoff, original complete Brun sum, and both 216 phases. Exact portable checks cover shared/composite powers and partial powers. Nonstationary exterior plus narrow transitions save 13/4000; the stationary subset with actual angle gcd meeting X^(3/50) saves 23/4000. The low-gcd stationary part remains open. No full Boolean claim."
+  }
+]

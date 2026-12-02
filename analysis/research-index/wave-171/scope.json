@@ -1,0 +1,169 @@
+{
+  "wave": 171,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1808": {
+      "head": "29d2195f58ebfd541b200f7cb90ef5feb2fc8358",
+      "status": "verified independent entire capped Farey enumeration and exact signed bounds",
+      "counts": [
+        170454,
+        59053,
+        0
+      ],
+      "max_W_exponent": 212,
+      "strict_Z_V_U_exponents": [
+        1024,
+        1439,
+        1855
+      ],
+      "literal_C": "UNKNOWN"
+    },
+    "1809": {
+      "head": "f0320da89841c6c87b585ba6d24d5aa8f719e098",
+      "status": "verified full direct-quartic phase graph and unique minimum four-edge cover",
+      "graph_counts": [
+        63,
+        62,
+        54
+      ],
+      "minimum_edges": 4,
+      "number_minimum": 1,
+      "affine_states": 4
+    },
+    "1810": {
+      "head": "4ff5ba8ad8f1c61d34d16da545048a3d1634cea9",
+      "status": "verified actual inverse rectangles, uniform p-square tail and Hölder scale",
+      "representations": "Omega(Y)",
+      "distinct_scale": "Y/(log X)^(2 log 2 + epsilon)",
+      "open": [
+        "signed full-grid average",
+        "actual zero rate"
+      ],
+      "estermann_pdf_access": "publisher extract only; public Shparlinski completion and independent argument reviewed"
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1810,
+      "to": 1800,
+      "head": "f571ec81526e3c80813c526250b9deb0ea54a168",
+      "kind": "mathematical",
+      "scope": "true native quadratic coordinates"
+    },
+    {
+      "from": 1810,
+      "to": 1803,
+      "head": "4f17ee4b0f01211a51c824c094e6d7d59d176dd2",
+      "kind": "mathematical",
+      "scope": "corrected shifted moment"
+    },
+    {
+      "from": 1810,
+      "to": 1807,
+      "head": "008f1f827469c5e99e6894b66372e38fb040171f",
+      "kind": "mathematical",
+      "scope": "direction-tail predecessor"
+    },
+    {
+      "from": 1809,
+      "to": 1717,
+      "head": "c972c9a8812e44acecabd4c681f4ed5fe4a4e1c4",
+      "kind": "fixed replay input",
+      "scope": "protected constants"
+    },
+    {
+      "from": 1809,
+      "to": 1795,
+      "head": "2b0530f9198a7bde615080dd893cd2544f161471",
+      "kind": "mathematical",
+      "scope": "phase CRT"
+    },
+    {
+      "from": 1809,
+      "to": 1799,
+      "head": "752270fc650543a9d9caa9cb098bc2fb0da39b97",
+      "kind": "mathematical",
+      "scope": "fixed old character rows"
+    },
+    {
+      "from": 1809,
+      "to": 1806,
+      "head": "7cd8163051f78d93335b804e66ce759b161127cb",
+      "kind": "mathematical",
+      "scope": "32 formal supports"
+    },
+    {
+      "from": 1808,
+      "to": 1760,
+      "head": "b45635ee67324913df9a413d5e3c5f41344772e9",
+      "kind": "mathematical",
+      "scope": "literal companion primality"
+    },
+    {
+      "from": 1808,
+      "to": 1805,
+      "head": "283f85d5b6760ada615cbff8501a02f617e18bd3",
+      "kind": "mathematical",
+      "scope": "fixed-denominator descent"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "prs": [
+        1807,
+        1810
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1806,
+        1809
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1805,
+        1808
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "retained_asymptotic": {
+    "pr": 1529,
+    "caps_ppm_overall_fixed": [
+      "224.202027299178",
+      "226.886965867679"
+    ]
+  },
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN",
+  "frozen_H91": {
+    "positives": 9,
+    "negatives": 47,
+    "e73": "replayed"
+  }
+}

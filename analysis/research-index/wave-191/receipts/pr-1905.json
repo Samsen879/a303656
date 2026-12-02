@@ -1,0 +1,21 @@
+{
+  "id": "pr-1905",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1905/triple.py",
+    "sources/1905/h91_crossphase.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 19.102126,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1905.stdout",
+    "sha256": "775e1a69c9f9dad2c23c126b8ad4c2c4577379e5c61350941784aaf218bd3182"
+  },
+  "stderr": {
+    "path": "receipts/pr-1905.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

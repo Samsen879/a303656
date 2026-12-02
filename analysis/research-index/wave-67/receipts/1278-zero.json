@@ -1,0 +1,23 @@
+{
+  "id": "1278-zero",
+  "argv": [
+    "timeout",
+    "100s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "sources/1278/zero_compare.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 3.927991,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1278-zero.stdout",
+    "sha256": "d2a5d66e21797283c9da9001afe33244dd88f2f68cf334428035fe3f67052c70"
+  },
+  "stderr": {
+    "path": "receipts/1278-zero.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

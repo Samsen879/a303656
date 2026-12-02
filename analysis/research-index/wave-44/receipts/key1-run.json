@@ -1,0 +1,27 @@
+{
+  "command": [
+    "timeout",
+    "1100s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "capture.py",
+    "full",
+    "receipts/key1.charts",
+    "1",
+    "inputs/partition14.py",
+    "inputs/lift15_four.py",
+    "inputs/raw_k51.py",
+    "inputs/771"
+  ],
+  "exit_code": 124,
+  "seconds": 1100.009,
+  "output": "receipts/key1.stdout",
+  "stderr": "receipts/key1.stderr",
+  "sha256": "2f60ff5fe86d5dac0076c12ffd1660463ebebb06b9673063cf2765f55e5f3928",
+  "chart_side": "receipts/key1.charts",
+  "chart_side_sha256": "00813c739e3915029d471099f187182259c4d57f0529e7c3c830828e09b1ca85",
+  "wrapper_at_start": "capture-full.py",
+  "wrapper_sha256": "b78ecf198b652a1b3d2dc296813aa9c613ba07617459b61c33555318b15e2722"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "1204-basis16",
+  "argv": [
+    "timeout",
+    "480s",
+    "gen16"
+  ],
+  "cwd": ".",
+  "wall_seconds": 205.005097,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1204-basis16.stdout",
+    "sha256": "c8c9ee474f7afd4d0b6965dc560b79f57d142c0abb075cac1e2eeda2ccce5e78"
+  },
+  "stderr": {
+    "path": "receipts/1204-basis16.stderr",
+    "sha256": "121cc2cf54219674f2c238359cd947a1650f8ddf953562fe79d404112cb3bd7b"
+  }
+}

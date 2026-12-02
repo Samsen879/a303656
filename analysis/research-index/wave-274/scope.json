@@ -1,0 +1,46 @@
+{
+  "wave": 274,
+  "primary": [2310, 2313, 2311],
+  "proof_edges": [
+    [2310, 2271, "original D13 imported source"],
+    [2310, 2300, "norm and rational integrality helpers and symbolic original-product comparison"],
+    [2313, 2297, "immutable fixed stock and exact height interval"],
+    [2313, 2309, "distinct available-cofactor theorem"],
+    [2311, "frozen H91 E,S", "fixed ladder, exact Pell expansion and three rows"]
+  ],
+  "2310": {
+    "lean": "4.28.0",
+    "lean_commit": "7e01a1bf5c70fc6167d49c345d3bf80596e9a79b",
+    "negative_mutations_rejected": 2,
+    "norm_guard": "positive odd norm with primitive coordinates",
+    "denominator_support": "den(a) divides gcd(N,d,s), with d,t integral",
+    "center_parity_under_integral_minus": "d = t mod 2, once a,s,d,t are integral",
+    "full_extraction_extra_guards": ["a > 0", "gcd(N,d)=1", "d = t mod 2"],
+    "native_D13_compatibility": "symbolic center and both original products"
+  },
+  "2313": {
+    "native_tags": [998199323, 4009021531],
+    "one_exact_row_each": [956353, 5301533],
+    "inert_reads_per_point": 42,
+    "actual_numerator_bits": [304, 299],
+    "cap_bits": 305,
+    "available_order_1292_bits": 914,
+    "joint_base_square_and_divisor_counts": [[98,98,0],[4,4,0]],
+    "joint_denial_scope": "two supplied literal numerators only"
+  },
+  "2311": {
+    "exact_truth_tables": [["+++","---"],["++-","--+"]],
+    "incompatible_pin": "A+,C- before changing the B lift; each pair feasible",
+    "common_period": "397622200587208609104453811",
+    "B_even_repair": false,
+    "actual_odd_inert_valuation": [10079,1],
+    "tenth_literal": "unknown"
+  },
+  "effective_record": {"pr": 2219, "earliest_audited_s": 68, "cap_ppm": "224.202340770387"},
+  "s67_sufficient_unproved_primitive_remainder": 125842296,
+  "asymptotic_record": 2060,
+  "historical_priorities": [367,356,693,"765–774"],
+  "global_C_T": "unknown",
+  "global_zero_rate": "open",
+  "remote_writes": false
+}

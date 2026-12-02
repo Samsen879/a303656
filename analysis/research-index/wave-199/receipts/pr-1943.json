@@ -1,0 +1,21 @@
+{
+  "id": "pr-1943",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1943/cubic_anchor.py",
+    "sources/1943/h91_crossphase.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 19.771187,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1943.stdout",
+    "sha256": "9e25cc8c45a9f62f7b22c7da4495a1bfc48d2d299f4cd5f1c8101821a3c7f8c0"
+  },
+  "stderr": {
+    "path": "receipts/pr-1943.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

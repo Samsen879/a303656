@@ -1,0 +1,112 @@
+{
+  "audited_heads": [],
+  "dependency_heads": [
+    {
+      "pr": 2057,
+      "head": "44316a4502ed45df8908caa74749ac0c0664dcf1"
+    },
+    {
+      "pr": 1529,
+      "head": "dde725a74d7c85258f0a086ea28888298dd135af"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "accepted_asymptotic": {
+    "pr": 2056,
+    "head": "adbde2cf4290dd8c2b7bee74fcd436da6edc9ccc",
+    "overall_ppm": "224.201827084073",
+    "even_slice_ppm": "225.001625411569",
+    "odd_slice_ppm": "226.886806759915"
+  },
+  "accepted_effective": {
+    "pr": 2057,
+    "head": "44316a4502ed45df8908caa74749ac0c0664dcf1",
+    "rates": [
+      [
+        174,
+        "full",
+        "224.202369437801"
+      ],
+      [
+        178,
+        "full",
+        "224.202168635953"
+      ],
+      [
+        196,
+        "even",
+        "225.001963952546"
+      ],
+      [
+        192,
+        "odd",
+        "226.887155599480"
+      ]
+    ]
+  },
+  "record_head_refs": [
+    {
+      "pr": 1529,
+      "head": "dde725a74d7c85258f0a086ea28888298dd135af"
+    },
+    {
+      "pr": 1629,
+      "head": "f1834f55f37f11fee90d809ce113af5555fb6618"
+    }
+  ],
+  "proof_edges": [
+    [
+      1529,
+      "C2",
+      "frozen physical choices and pre-refund score"
+    ],
+    [
+      2056,
+      "C2",
+      "same analytic inverse-moment envelope and actual-integer asymptotic transfer"
+    ]
+  ],
+  "input_edges": [
+    [
+      2057,
+      "C2",
+      "remote pinned slice totals, byte-identical to #1592 file"
+    ]
+  ],
+  "git_ancestry_edges": [],
+  "candidate": {
+    "status": "independently reproduced, pending root acceptance",
+    "strict_ppm_full": "224.201585006408",
+    "strict_ppm_even": "225.001345387602",
+    "strict_ppm_odd": "226.886602299471",
+    "refund_ticks": 307629486708650255,
+    "strict_gap": 604838319,
+    "refund_vector_sha256": "9ca70635a4c3d3daae37364f520b342550b4a87c570bdc90cecd35bdf7e1212e"
+  }
+}

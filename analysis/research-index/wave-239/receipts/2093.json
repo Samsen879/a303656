@@ -1,0 +1,21 @@
+{
+  "id": "2093",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2093/verify.py",
+    "sources/2058/ten-receipts.json"
+  ],
+  "cwd": ".",
+  "wall_seconds": 6.342031,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/2093.stdout",
+    "sha256": "18690dca42a9c1921c0428c70c28c3f75732ccb01c20e4365808736cd313ef82"
+  },
+  "stderr": {
+    "path": "receipts/2093.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

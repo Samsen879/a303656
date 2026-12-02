@@ -1,0 +1,54 @@
+{
+  "wave": 116,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "disposition": "independent effective finite-window proof receipt",
+  "manuscript_sha256": "2bf3d5f12afac7a92616864d6215819a2c200db125d81c66c7f6042cb94e5ffa",
+  "replay_sha256": "8aa4888ee437ce62fcf15631dadc3502471ee93aa0541ba33408ecf9ce7c8f7a",
+  "finite": {
+    "for_all_real_X": "X >= 2^K",
+    "K_source": "sources/combined.md",
+    "classes": [
+      71,
+      179
+    ],
+    "modulus": 216,
+    "strict_cap_numerator": "226891950647694",
+    "denominator": "1000000000000000000",
+    "envelope_pr": 1529,
+    "envelope_numerator": "226886965867679",
+    "slack_numerator": "4984780015",
+    "pointwise": false
+  },
+  "constants": {
+    "mixed": "138 q^2/log X",
+    "lattice": "120 q^2/sqrt(X)+32 q^3/X",
+    "sampling": "q^3/X",
+    "slice_factor": 217
+  },
+  "best_asymptotic": {
+    "pr": 1529,
+    "overall_numerator": "224202027299178",
+    "fixed_mod216_numerator": "226886965867679",
+    "denominator": "1000000000000000000"
+  },
+  "dependencies": [
+    1534,
+    1529,
+    1484,
+    380,
+    376,
+    374,
+    367,
+    327,
+    222,
+    197,
+    1170,
+    "wave-115"
+  ],
+  "finite_test_scope": "controls only; independently reviewed analytic proof"
+}

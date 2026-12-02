@@ -1,0 +1,23 @@
+{
+  "id": "1275-residues",
+  "argv": [
+    "timeout",
+    "60s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "sources/1275/residues.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.193527,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1275-residues.stdout",
+    "sha256": "1de36678878ddd6ecfb321b9808b4c25ab4a1a4c68513a6a56ac074407388498"
+  },
+  "stderr": {
+    "path": "receipts/1275-residues.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

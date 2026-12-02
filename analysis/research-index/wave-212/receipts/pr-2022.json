@@ -1,0 +1,21 @@
+{
+  "id": "pr-2022",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2022/replay.py",
+    "sources/2022/protected.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 19.79453,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-2022.stdout",
+    "sha256": "69351b327641f9996d6da9225aea07da0e15ebc4a6a34801987571f25b45fb91"
+  },
+  "stderr": {
+    "path": "receipts/pr-2022.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "wave": 99,
+  "priority": [
+    367,
+    356,
+    693,
+    "765\u2013774"
+  ],
+  "best": {
+    "pr": 1447,
+    "head": "c51fd9bf2506a7582436644ca7a199e06b4ba7fd",
+    "state": "open draft at pin",
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883764869477,
+    "each_mod216_numerator": 227576261407869,
+    "slices": 216,
+    "worst_slices": [
+      23,
+      131
+    ],
+    "kind": "true integer exception limsup on X<n<=2X and each fixed mod-216 cell",
+    "effective_finite_threshold": false,
+    "prior": {
+      "pr": 1185,
+      "overall_numerator": 224883775765992,
+      "each_mod216_numerator": 227576280560369
+    },
+    "proof_inputs": [
+      212,
+      367,
+      1174,
+      1185,
+      1440
+    ],
+    "input_sha256": {
+      "replay": "ed24fce486e16634b514d7aae09830b81285b24501cab1c828f1a62e987948e1",
+      "refine": "ee1f6e20b215b1cf5517673d28381069f7451e8655054b8bbedcdee00e856e86",
+      "two_buckets": "c6328652db2cd7f86bbc11f20cb23aee653dd162c2cb83107cd6d787c576d147"
+    },
+    "output_sha256": {
+      "score_tables": "53e7b48081218b6e9afd8dce5751cbe88f0dec2b2b292ceddc29c900213d71dc",
+      "bucket_tables": "68014fc60d9299642cb51427d05ebd9b9345c7bb8f11debe2bfa471c15d12e95"
+    },
+    "certified_totals": {
+      "old_overall": "15641422393918328298680785",
+      "new_overall": "15641421636029034686665985",
+      "old_max_slice": "73280996071006191054645",
+      "new_max_slice": "73280989903780501662171",
+      "seed_addresses_per_slice": 3220063,
+      "positive_deduction_slices": 159
+    },
+    "strict_candidates_from_old_totals": [
+      23,
+      35,
+      95,
+      107,
+      131,
+      143,
+      203,
+      215
+    ],
+    "max_int64_correction_guard": 19834449935852398,
+    "slice_totals_file": "slice-totals.json"
+  },
+  "single_seed": {
+    "pr": 1448,
+    "head": "d8adafa748d368c556ddb663352ce7aed445d052",
+    "state": "open draft at pin",
+    "proof_inputs": [
+      357,
+      1174,
+      1440
+    ],
+    "seed": 566731091,
+    "phase": [
+      0,
+      5
+    ],
+    "p": [
+      43,
+      127,
+      883
+    ],
+    "active_addresses": 9387,
+    "triple_intersections": 441,
+    "proven_scope": "named seed only",
+    "global_change": false,
+    "deduction_scale": 1000000000000000,
+    "double_exact_floor": 2208908619,
+    "triple_sparse_lower_floor": 2303407756,
+    "gain_floor": 94499137,
+    "true_variance_upward_at_1e12": 75217916
+  }
+}

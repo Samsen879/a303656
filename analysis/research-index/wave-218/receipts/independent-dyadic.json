@@ -1,0 +1,19 @@
+{
+  "id": "independent-dyadic",
+  "argv": [
+    "python3",
+    "-B",
+    "independent_dyadic.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.071622,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-dyadic.stdout",
+    "sha256": "5822c2387e8bc7b75c4ad1d92cb625d4bef5d46f56a7f8bffa4c35058ee87a1c"
+  },
+  "stderr": {
+    "path": "receipts/independent-dyadic.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

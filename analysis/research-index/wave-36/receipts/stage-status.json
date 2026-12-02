@@ -1,0 +1,40 @@
+{
+  "k53-staged-2": {
+    "command": [
+      "timeout",
+      "150s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "screen-staged.py",
+      "../wave-33/sources/1074/k51.py",
+      "../wave-30/sources/1049/k50_batch.py",
+      "../wave-30/sources/1049/k50_979_pinned.py",
+      "../../evidence/771",
+      "2"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 10.403,
+    "both_lines_match": true
+  },
+  "k53-staged-3": {
+    "command": [
+      "timeout",
+      "150s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "screen-staged.py",
+      "../wave-33/sources/1074/k51.py",
+      "../wave-30/sources/1049/k50_batch.py",
+      "../wave-30/sources/1049/k50_979_pinned.py",
+      "../../evidence/771",
+      "3"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 12.661,
+    "both_lines_match": true
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "repository": "Samsen879/a303656",
+  "audit354": {
+    "head": "519b3caee89cce43eab4feebffeccdcc75f5bcd3",
+    "receipt_path": "analysis/r12_fixed68_native_hypergraph_statewise/replay_log.txt",
+    "receipt_blob": "c26066f6a0e42b1aa9690171b930d144fa3049f4",
+    "older_sources": [
+      {
+        "pr": 239,
+        "ref": "c89bbda84d9a7e1b7b16e2dff4fc7e80ec05e21a",
+        "path": "analysis/r12_joint_frontier_348437/anchor.py",
+        "git_blob": "c8bc7ae05c2b8e84fef2db3434b82d1a80744c8c",
+        "local": "evidence/356/stack/anchor.py"
+      },
+      {
+        "pr": 239,
+        "ref": "c89bbda84d9a7e1b7b16e2dff4fc7e80ec05e21a",
+        "path": "analysis/r12_joint_frontier_348437/catalog.py",
+        "git_blob": "9ae029da5bb94f7c6489a1b4cb2eec98c7b32ed5",
+        "local": "evidence/356/stack/catalog.py"
+      },
+      {
+        "pr": 239,
+        "ref": "c89bbda84d9a7e1b7b16e2dff4fc7e80ec05e21a",
+        "path": "analysis/r12_joint_frontier_348437/descend.py",
+        "git_blob": "1bcac9067545ecc7d55fbfd85d05671209878902",
+        "local": "evidence/356/stack/descend.py"
+      },
+      {
+        "pr": 239,
+        "ref": "c89bbda84d9a7e1b7b16e2dff4fc7e80ec05e21a",
+        "path": "analysis/r12_joint_frontier_348437/extend193.py",
+        "git_blob": "f23233974a4e47dcebaae99e395a47f64f16af8b",
+        "local": "evidence/356/stack/extend193.py"
+      },
+      {
+        "pr": 239,
+        "ref": "c89bbda84d9a7e1b7b16e2dff4fc7e80ec05e21a",
+        "path": "analysis/r12_joint_frontier_348437/frontier.py",
+        "git_blob": "e8d3fafe8003cef51f9deb2be6321adaced17204",
+        "local": "evidence/356/stack/frontier.py"
+      },
+      {
+        "pr": 239,
+        "ref": "c89bbda84d9a7e1b7b16e2dff4fc7e80ec05e21a",
+        "path": "analysis/r12_joint_frontier_348437/grid.py",
+        "git_blob": "4e3523593f70867ac105e472c0f5577893b274ab",
+        "local": "evidence/356/stack/grid.py"
+      },
+      {
+        "pr": 239,
+        "ref": "c89bbda84d9a7e1b7b16e2dff4fc7e80ec05e21a",
+        "path": "analysis/r12_joint_frontier_348437/mu.cpp",
+        "git_blob": "752d1a34459c51fefbebfd4cf2b674edb06d0479",
+        "local": "evidence/356/stack/mu.cpp"
+      },
+      {
+        "pr": 239,
+        "ref": "c89bbda84d9a7e1b7b16e2dff4fc7e80ec05e21a",
+        "path": "analysis/r12_joint_frontier_348437/old_caps.cpp",
+        "git_blob": "16ca67e5c214cce2b5ee2b0a5b01ec69dbad06f9",
+        "local": "evidence/356/stack/old_caps.cpp"
+      },
+      {
+        "pr": 239,
+        "ref": "c89bbda84d9a7e1b7b16e2dff4fc7e80ec05e21a",
+        "path": "analysis/r12_joint_frontier_348437/orders.py",
+        "git_blob": "2f4d6e19b72a71e1409564d32bbeda59eb4c94f4",
+        "local": "evidence/356/stack/orders.py"
+      },
+      {
+        "pr": 239,
+        "ref": "c89bbda84d9a7e1b7b16e2dff4fc7e80ec05e21a",
+        "path": "analysis/r12_joint_frontier_348437/replay.py",
+        "git_blob": "4f12fb0b29b8e6b5fd058a1f918a054657ba0df5",
+        "local": "evidence/356/stack/replay.py"
+      },
+      {
+        "pr": 239,
+        "ref": "c89bbda84d9a7e1b7b16e2dff4fc7e80ec05e21a",
+        "path": "analysis/r12_joint_frontier_348437/six_parent_rows.py",
+        "git_blob": "9c25886443ecb366080bf745a86018e28394888d",
+        "local": "evidence/356/stack/six_parent_rows.py"
+      },
+      {
+        "pr": 239,
+        "ref": "c89bbda84d9a7e1b7b16e2dff4fc7e80ec05e21a",
+        "path": "analysis/r12_joint_frontier_348437/support.py",
+        "git_blob": "db61e51d8921dc0e15c2a1ebabf70244533aa815",
+        "local": "evidence/356/stack/support.py"
+      },
+      {
+        "pr": 246,
+        "ref": "41285f8f0b1d94a2275d6179abc6776b793102c9",
+        "path": "analysis/r12_weighted_frontier_348477/frontier48.py",
+        "git_blob": "fd6bc1360133855d98996cd53cee21c0094cd766",
+        "local": "evidence/356/stack/frontier48.py"
+      },
+      {
+        "pr": 246,
+        "ref": "41285f8f0b1d94a2275d6179abc6776b793102c9",
+        "path": "analysis/r12_weighted_frontier_348477/menus50.py",
+        "git_blob": "9adf999dcb585ddca8d0dc3bc0d564bbcce868bb",
+        "local": "evidence/356/stack/menus50.py"
+      },
+      {
+        "pr": 246,
+        "ref": "41285f8f0b1d94a2275d6179abc6776b793102c9",
+        "path": "analysis/r12_weighted_frontier_348477/refine46.py",
+        "git_blob": "8fa4b76b0736299b3d972ab1b3f6b78556e1c9ab",
+        "local": "evidence/356/stack/refine46.py"
+      },
+      {
+        "pr": 246,
+        "ref": "41285f8f0b1d94a2275d6179abc6776b793102c9",
+        "path": "analysis/r12_weighted_frontier_348477/split.cpp",
+        "git_blob": "387a78b6c378981dd99e01852a87dab8278e270f",
+        "local": "evidence/356/stack/split.cpp"
+      },
+      {
+        "pr": 246,
+        "ref": "41285f8f0b1d94a2275d6179abc6776b793102c9",
+        "path": "analysis/r12_weighted_frontier_348477/weighted.py",
+        "git_blob": "28f903f0549c856d3786e4a93e7d50d29c5de3fb",
+        "local": "evidence/356/stack/weighted.py"
+      },
+      {
+        "pr": 270,
+        "ref": "294dc8a42316316ea367d7114272ead4bdc77d69",
+        "path": "analysis/r12_packed_anchor_348492/packed61.py",
+        "git_blob": "25b06d98919c49182cf2cd4308ca537e504780b7",
+        "local": "evidence/356/stack/packed61.py"
+      },
+      {
+        "pr": 270,
+        "ref": "294dc8a42316316ea367d7114272ead4bdc77d69",
+        "path": "analysis/r12_packed_anchor_348492/pair13.py",
+        "git_blob": "ae628b684f703c9070b5130e9147d1939f310d0b",
+        "local": "evidence/356/stack/pair13.py"
+      },
+      {
+        "pr": 270,
+        "ref": "294dc8a42316316ea367d7114272ead4bdc77d69",
+        "path": "analysis/r12_packed_anchor_348492/pair54.py",
+        "git_blob": "cf57a4f74d72c2f4148f1dc3597213fa49a104ef",
+        "local": "evidence/356/stack/pair54.py"
+      },
+      {
+        "pr": 270,
+        "ref": "294dc8a42316316ea367d7114272ead4bdc77d69",
+        "path": "analysis/r12_packed_anchor_348492/q11.py",
+        "git_blob": "49d0379d2b0efe4431511395a9a3a00cfb370597",
+        "local": "evidence/356/stack/q11.py"
+      },
+      {
+        "pr": 270,
+        "ref": "294dc8a42316316ea367d7114272ead4bdc77d69",
+        "path": "analysis/r12_packed_anchor_348492/q3.py",
+        "git_blob": "a1faeaab2ec2bbbd0761b2eeab046af7cd11fe30",
+        "local": "evidence/356/stack/q3.py"
+      },
+      {
+        "pr": 270,
+        "ref": "294dc8a42316316ea367d7114272ead4bdc77d69",
+        "path": "analysis/r12_packed_anchor_348492/triangle.py",
+        "git_blob": "9751e1e909dc98a79d737419ef0252972d0485d1",
+        "local": "evidence/356/stack/triangle.py"
+      },
+      {
+        "pr": 284,
+        "ref": "65d5117a24040702161b767e2d801157cd80e0e7",
+        "path": "analysis/research/r12_weighted_crt_348493/gate5.py",
+        "git_blob": "36de26cecbcf90f5304a497bebb25fb62c67ce83",
+        "local": "evidence/356/stack/gate5.py"
+      },
+      {
+        "pr": 284,
+        "ref": "65d5117a24040702161b767e2d801157cd80e0e7",
+        "path": "analysis/research/r12_weighted_crt_348493/joint62.py",
+        "git_blob": "5cd9e7326af1f716e07bb41912fc195c8fa042d2",
+        "local": "evidence/356/stack/joint62.py"
+      },
+      {
+        "pr": 287,
+        "ref": "7cccf0ea48d59cb28c5aa90e91f7c193e99b221f",
+        "path": "analysis/research/r12_disjoint_crt_348494/joint63.py",
+        "git_blob": "b3d457645b98c4f40b9fae53b53d1a301994e279",
+        "local": "evidence/356/stack/joint63.py"
+      },
+      {
+        "pr": 287,
+        "ref": "7cccf0ea48d59cb28c5aa90e91f7c193e99b221f",
+        "path": "analysis/research/r12_disjoint_crt_348494/tight10.py",
+        "git_blob": "431445b8fc159a04cf301c8318b25211a510fbe0",
+        "local": "evidence/356/stack/tight10.py"
+      },
+      {
+        "pr": 296,
+        "ref": "80b74231188cdd2dc04b76ea53b618736cb45e47",
+        "path": "analysis/research/r12_row151_cross_block_348495/joint64.py",
+        "git_blob": "0eb54c7ce59fd1001a5182de94d9128d9b7f0f49",
+        "local": "evidence/356/stack/joint64.py"
+      }
+    ],
+    "historical_table_pins": {
+      "evidence/356/stack/base.tsv": "76513661c9dcd24a2665b0aa2130ed9597fd7d8cb2e44e04656d3c84ab6fd668",
+      "evidence/356/stack/catalogue.tsv": "f63298bf4d170fb0d831f52ef9643eef1bed5635aaa2566f810fd2067d46b6fc"
+    },
+    "known_unused_generator_differences": [
+      "evidence/356/stack/replay.py",
+      "evidence/356/stack/six_parent_rows.py"
+    ],
+    "unused_generator_blob_differences": [
+      {
+        "local": "evidence/356/stack/replay.py",
+        "expected_git_blob": "4f12fb0b29b8e6b5fd058a1f918a054657ba0df5",
+        "actual_git_blob": "d58b8db0bfaa1e73babdeeb953947def63f91b97",
+        "included_in_phase_runtime": false
+      },
+      {
+        "local": "evidence/356/stack/six_parent_rows.py",
+        "expected_git_blob": "9c25886443ecb366080bf745a86018e28394888d",
+        "actual_git_blob": "2d6eeea2f5ba4d0d3351b6df619bc94a642a5736",
+        "included_in_phase_runtime": false
+      }
+    ]
+  },
+  "audit693": {
+    "head": "f563e903d1c083157a5ff3f94d906ce220a12cdf",
+    "census_sources": [
+      {
+        "ref": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+        "path": "analysis/r10_three_native_fifth_lift_censuses/replay.py",
+        "git_blob": "4c57415427658f58be4efb616a771a3ba3ca55af",
+        "local": "evidence/771/base205/replay.py"
+      },
+      {
+        "ref": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+        "path": "analysis/r10_three_native_fifth_lift_censuses/native.c",
+        "git_blob": "fff2cbc83b236d43009df540c4c1edce0d3d7ea4",
+        "local": "evidence/771/base205/native.c"
+      },
+      {
+        "ref": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+        "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/LICENSE",
+        "git_blob": "c28d96418895568b9e0b609b59fbd0a3426d3c79",
+        "local": "evidence/771/base205/frozen/LICENSE"
+      },
+      {
+        "ref": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+        "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/final_cpp_canonical.json",
+        "git_blob": "bdabf88c71afebf15d5d1afe687163e7bb321a13",
+        "local": "evidence/771/base205/frozen/final_cpp_canonical.json"
+      },
+      {
+        "ref": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+        "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/ramified.py",
+        "git_blob": "02c01b7acf71a29916fcf21407b3e48e46b1e25f",
+        "local": "evidence/771/base205/frozen/ramified.py"
+      }
+    ],
+    "merger_stack_sources": [
+      {
+        "pr": 217,
+        "ref": "8efc05583b5128af699a9a5e2e4b63e417edf0ac",
+        "path": "analysis/r11_seventh_native_rankzero/frozen/LICENSE",
+        "git_blob": "c28d96418895568b9e0b609b59fbd0a3426d3c79",
+        "local": "evidence/693/base/frozen/LICENSE"
+      },
+      {
+        "pr": 217,
+        "ref": "8efc05583b5128af699a9a5e2e4b63e417edf0ac",
+        "path": "analysis/r11_seventh_native_rankzero/frozen/final_cpp_canonical.json",
+        "git_blob": "bdabf88c71afebf15d5d1afe687163e7bb321a13",
+        "local": "evidence/693/base/frozen/final_cpp_canonical.json"
+      },
+      {
+        "pr": 217,
+        "ref": "8efc05583b5128af699a9a5e2e4b63e417edf0ac",
+        "path": "analysis/r11_seventh_native_rankzero/frozen/ramified.py",
+        "git_blob": "02c01b7acf71a29916fcf21407b3e48e46b1e25f",
+        "local": "evidence/693/base/frozen/ramified.py"
+      },
+      {
+        "pr": 217,
+        "ref": "8efc05583b5128af699a9a5e2e4b63e417edf0ac",
+        "path": "analysis/r11_seventh_native_rankzero/replay.py",
+        "git_blob": "4c57415427658f58be4efb616a771a3ba3ca55af",
+        "local": "evidence/693/base/replay.py"
+      },
+      {
+        "pr": 217,
+        "ref": "8efc05583b5128af699a9a5e2e4b63e417edf0ac",
+        "path": "analysis/r11_seventh_native_rankzero/seventh_rankzero.py",
+        "git_blob": "4de475369951765af090a5fb9275432faafd88bb",
+        "local": "evidence/693/base/seventh_rankzero.py"
+      },
+      {
+        "pr": 217,
+        "ref": "8efc05583b5128af699a9a5e2e4b63e417edf0ac",
+        "path": "analysis/r11_seventh_native_rankzero/sixth121.py",
+        "git_blob": "d688269f0d8f7d6806c74eb3afaa5960020d36df",
+        "local": "evidence/693/base/sixth121.py"
+      },
+      {
+        "pr": 236,
+        "ref": "e86145c38e15e218f4f20aa3be94fd864e6367a2",
+        "path": "analysis/r12_seventh_entire_parent_veto/audit_r12_parent.py",
+        "git_blob": "45b7515310282ed4a71cb00689670d2d075c0de9",
+        "local": "evidence/693/input-236"
+      },
+      {
+        "pr": 345,
+        "ref": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+        "path": "analysis/r12_index76_literal_first_failure/parent_ledger.txt",
+        "git_blob": "52fcfbed273e6c644e9a56e38ca04c03d4725c99",
+        "local": "evidence/693/input-345"
+      },
+      {
+        "pr": 666,
+        "ref": "661829a0ca8071185f6914f36d2856ba54cae45f",
+        "path": "analysis/r12-native-index76-eleven-parent-line/replay.py",
+        "git_blob": "8c83ce13a8b35386990ef435dce85c7e465d783d",
+        "local": "evidence/693/input-666"
+      },
+      {
+        "pr": 672,
+        "ref": "77a3a3bde2f909e2848ca9bf598cd157a926f4f9",
+        "path": "analysis/r12-native-index76-complete-sixth-census/replay.py",
+        "git_blob": "0816a960258a42f9d8963f73c07527190f54e556",
+        "local": "evidence/693/input-672"
+      },
+      {
+        "pr": 674,
+        "ref": "b67945a80c5614770cea5b53084124e883a544c1",
+        "path": "analysis/r12-native-index76-seventh-29-parent-classification/replay.py",
+        "git_blob": "e39b699c3a16e72fb35a2e82f80cdb676167e507",
+        "local": "evidence/693/input-674"
+      },
+      {
+        "pr": 678,
+        "ref": "04b01efe8ab8a6f492425bd8c0c4709f292e9dea",
+        "path": "analysis/r12-native-index76-eighth-ten-parent-classification/replay.py",
+        "git_blob": "b0fddac5f1bcae14d9ed74ffa37da1752ea92b26",
+        "local": "evidence/693/input-678"
+      },
+      {
+        "pr": 683,
+        "ref": "348845a94197d42828ab5c91713f10947f3d2d1a",
+        "path": "analysis/r12-index76-nine-layer-six-directions/replay.py",
+        "git_blob": "77c9f0afb52c5982601ebe81082eb96393b67f76",
+        "local": "evidence/693/input-683"
+      },
+      {
+        "pr": 686,
+        "ref": "4f3c4b59f0701c26c9d21ef93a6443c373bf71a2",
+        "path": "analysis/r12-index76-ten-layer-full-ten-parent-veto/replay.py",
+        "git_blob": "027b5be71f78498ed2366a2c0e0d7483763b7a71",
+        "local": "evidence/693/input-686"
+      }
+    ]
+  }
+}

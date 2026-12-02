@@ -1,0 +1,42 @@
+[
+  {
+    "pr": 1172,
+    "head": "cebc85a9a8349e70a95b64245d95b1f1a0f119b6",
+    "branch": "research/zero-event-grouped-winner-refund",
+    "draft": true,
+    "state": "open",
+    "title": "Tighten the actual zero-event cap by grouped winner integration"
+  },
+  {
+    "pr": 1170,
+    "head": "3254f64ae2f83e4646c9d096a2d64587186e79e4",
+    "branch": "research/zero-event-two-point-jensen-refund",
+    "draft": true,
+    "state": "open",
+    "title": "Tighten the original zero-event cap with a two-point Jensen envelope"
+  },
+  {
+    "pr": 367,
+    "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+    "branch": "research/r12-actual-216-slice-weighted-certificate",
+    "draft": true,
+    "state": "open",
+    "title": "Integrate weighted five-row certificate in all actual mod-216 slices"
+  },
+  {
+    "pr": 360,
+    "head": "d7a1466210eaf43da33272d3789c25fe0c2e765d",
+    "branch": "research/r12-lossless-selector-orbit-compression",
+    "draft": true,
+    "state": "open",
+    "title": "A303656: lossless selector grouping and weighted Gram orbit compression"
+  },
+  {
+    "pr": 787,
+    "head": "10fe6de3ebf96c0c4f00feb7d03738799c555a88",
+    "branch": "research/maintained-theorem-index",
+    "draft": true,
+    "state": "open",
+    "title": "Index A303656 theorems, proof dependencies, and replay coverage"
+  }
+]

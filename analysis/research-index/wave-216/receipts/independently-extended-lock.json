@@ -1,0 +1,19 @@
+{
+  "id": "independently-extended-lock",
+  "argv": [
+    "python3",
+    "-B",
+    "lock_endpoints.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 11.536893,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independently-extended-lock.stdout",
+    "sha256": "67f40b1735c4b09db09828872fa25c52c2c0775b657a24d75daa1c21faf02fd9"
+  },
+  "stderr": {
+    "path": "receipts/independently-extended-lock.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "previous": "followup-dependencies-321.json",
+  "not_git_ancestry": true,
+  "verified": [
+    {
+      "pr": 2509,
+      "head": "0f080d6ce18fb7edbc9380570bb4479024c2e6aa",
+      "scope": "h-only original #2509 valid, temporary metadata hold lifted after full audit; mh-only alternative weaker"
+    },
+    {
+      "pr": 2507,
+      "head": "3f702277185513c023eb7eab32cca9c040d5a4c7",
+      "scope": "All squarefree d≤106; all multiples of 71; remaining isolated rational open"
+    },
+    {
+      "pr": 2508,
+      "head": "2e7ee2d2978d25c82f12a9fa9e5a7e09b82481cf",
+      "scope": "Exact depth truncation with supplied modulus, not global stock"
+    }
+  ],
+  "release_side_followups": {
+    "2507": [
+      2505,
+      2504
+    ],
+    "2508": [
+      2492,
+      2488,
+      2484
+    ],
+    "2509": [
+      2502,
+      2494,
+      "wave-314",
+      "wave-292"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "pr-1979",
+  "argv": [
+    "python3",
+    "-B",
+    "sources/1979/ordinate_larger_sieve.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.196787,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1979.stdout",
+    "sha256": "667a5f6f85e2231edde8cf37823653586a16773db00ead93c0ce4cd248b5a22d"
+  },
+  "stderr": {
+    "path": "receipts/pr-1979.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

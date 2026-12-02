@@ -1,0 +1,61 @@
+[
+  {
+    "id": "compile22",
+    "command": [
+      "g++",
+      "-O2",
+      "-std=c++17",
+      "sources/1176/split22.cpp",
+      "-lgmpxx",
+      "-lgmp",
+      "-o",
+      "split22"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 1.559823,
+    "stdout": {
+      "path": "receipts/compile22.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "receipts/compile22.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "generate22",
+    "command": [
+      "split22"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 327.665887,
+    "stdout": {
+      "path": "receipts/generate22.stdout",
+      "sha256": "061f644e4e8170dca4629c6c37e48e0ef9ade0f46d933ca391485a0012c51d04"
+    },
+    "stderr": {
+      "path": "receipts/generate22.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "inverse22",
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1176/check22.py"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 11.344802,
+    "stdout": {
+      "path": "receipts/inverse22.stdout",
+      "sha256": "7c7e54df3df985b75cab9f48de43a214ce98940701f1e639c8de916a6c6e5423"
+    },
+    "stderr": {
+      "path": "receipts/inverse22.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+]

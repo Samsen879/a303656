@@ -1,0 +1,21 @@
+{
+  "previous": "followup-dependencies-66.json",
+  "edges": [
+    {
+      "from": 1262,
+      "to": 1275,
+      "kind": "strictly stronger bounded displacement limit on the same exact protected rephase"
+    },
+    {
+      "from": 1257,
+      "to": 1278,
+      "kind": "same source coefficient evaluation, different physical chart and recomputed motion map"
+    },
+    {
+      "from": 1258,
+      "to": 1278,
+      "kind": "same normalized p19 rule on second actual chart with different shifted coordinates"
+    }
+  ],
+  "not_git_ancestry": true
+}

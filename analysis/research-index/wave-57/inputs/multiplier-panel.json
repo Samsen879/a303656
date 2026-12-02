@@ -1,0 +1,439 @@
+{
+  "V": "30138638891714328829323292278209374737746522804601382916334238577087025817806351294414041199811340393908135430273271388800",
+  "factors": [
+    {
+      "p": 2,
+      "exponent": 7,
+      "gaussian_inert": false
+    },
+    {
+      "p": 3,
+      "exponent": 4,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "acc07b62f23f458923737c4cd4a66bd05d1e71eb4f384003baaf2dcc760d6349",
+      "class": "original fixed"
+    },
+    {
+      "p": 5,
+      "exponent": 2,
+      "gaussian_inert": false
+    },
+    {
+      "p": 7,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "b130d086e945005dccde9902a4f20b8c7c70a680a2d019523a5102dd7d031dfa",
+      "class": "original fixed"
+    },
+    {
+      "p": 11,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "5acbee0752c11980bf00bb451b17534bd703633f72fc5da12406f181be7ac88b",
+      "class": "original fixed"
+    },
+    {
+      "p": 13,
+      "exponent": 1,
+      "gaussian_inert": false
+    },
+    {
+      "p": 17,
+      "exponent": 1,
+      "gaussian_inert": false
+    },
+    {
+      "p": 19,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "5acbee0752c11980bf00bb451b17534bd703633f72fc5da12406f181be7ac88b",
+      "class": "original fixed"
+    },
+    {
+      "p": 23,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "5acbee0752c11980bf00bb451b17534bd703633f72fc5da12406f181be7ac88b",
+      "class": "original fixed"
+    },
+    {
+      "p": 29,
+      "exponent": 1,
+      "gaussian_inert": false
+    },
+    {
+      "p": 31,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "5acbee0752c11980bf00bb451b17534bd703633f72fc5da12406f181be7ac88b",
+      "class": "original fixed"
+    },
+    {
+      "p": 43,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "5acbee0752c11980bf00bb451b17534bd703633f72fc5da12406f181be7ac88b",
+      "class": "direct"
+    },
+    {
+      "p": 47,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "5acbee0752c11980bf00bb451b17534bd703633f72fc5da12406f181be7ac88b",
+      "class": "discriminant"
+    },
+    {
+      "p": 53,
+      "exponent": 1,
+      "gaussian_inert": false
+    },
+    {
+      "p": 61,
+      "exponent": 1,
+      "gaussian_inert": false
+    },
+    {
+      "p": 67,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "5acbee0752c11980bf00bb451b17534bd703633f72fc5da12406f181be7ac88b",
+      "class": "discriminant"
+    },
+    {
+      "p": 71,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "5acbee0752c11980bf00bb451b17534bd703633f72fc5da12406f181be7ac88b",
+      "class": "discriminant"
+    },
+    {
+      "p": 83,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 41,
+      "zero_count": 0,
+      "phase_values_sha256": "fe612bff95db8309cd9cba14d886a748db7fc145f2754617acd98f589c7ec1b4",
+      "class": "direct"
+    },
+    {
+      "p": 107,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "9f93b56e08632495f53ccf37f97e0207d910fc2a860da8ee650fac90e182547f",
+      "class": "discriminant"
+    },
+    {
+      "p": 113,
+      "exponent": 1,
+      "gaussian_inert": false
+    },
+    {
+      "p": 131,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "5acbee0752c11980bf00bb451b17534bd703633f72fc5da12406f181be7ac88b",
+      "class": "discriminant"
+    },
+    {
+      "p": 137,
+      "exponent": 1,
+      "gaussian_inert": false
+    },
+    {
+      "p": 151,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "26d51b37440ada7a3bf0db7b04dac54173dc1a8975ab775a0580a6887e4cea4c",
+      "class": "original lock"
+    },
+    {
+      "p": 163,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "89f4285370482f48a75a18fce754080be4f6764ff48618dad770c42d4dbee8c7",
+      "class": "original lock"
+    },
+    {
+      "p": 173,
+      "exponent": 1,
+      "gaussian_inert": false
+    },
+    {
+      "p": 179,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "5acbee0752c11980bf00bb451b17534bd703633f72fc5da12406f181be7ac88b",
+      "class": "direct"
+    },
+    {
+      "p": 211,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "26d51b37440ada7a3bf0db7b04dac54173dc1a8975ab775a0580a6887e4cea4c",
+      "class": "original lock"
+    },
+    {
+      "p": 227,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "07701a9e2a0dde7e42a30d629480dab786b96114d41dd8074281ca9148fea9ca",
+      "class": "original lock"
+    },
+    {
+      "p": 233,
+      "exponent": 1,
+      "gaussian_inert": false
+    },
+    {
+      "p": 239,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "8526d78753ac89a5fb9dd92960adefa27ad71d3754ddc25d4ced00c237db1b3c",
+      "class": "direct"
+    },
+    {
+      "p": 263,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "5acbee0752c11980bf00bb451b17534bd703633f72fc5da12406f181be7ac88b",
+      "class": "direct"
+    },
+    {
+      "p": 281,
+      "exponent": 1,
+      "gaussian_inert": false
+    },
+    {
+      "p": 283,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "12b4b3e784c6f408e3e62e5614fa03b1a13eca833a3571a51f204cd5abdbba86",
+      "class": "original lock"
+    },
+    {
+      "p": 293,
+      "exponent": 1,
+      "gaussian_inert": false
+    },
+    {
+      "p": 307,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "b8fc54524517da972978a6d8d3cb4fb2abd4ccb1a43ce90f8bad0d58354b07c5",
+      "class": "original lock"
+    },
+    {
+      "p": 331,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "10281118a80b5b73964f23638d47bec35a482629c6521f850bb3511f5aedca80",
+      "class": "original lock"
+    },
+    {
+      "p": 347,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "af3d0c437b5dbf2356fb0b71a254279281e6f4928e4db14f901dd4c6051d33e1",
+      "class": "original lock"
+    },
+    {
+      "p": 359,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "755e9895fec28efaeeb1a0e67c8ce79dac95145cddb8a96c3e52b3370d986c69",
+      "class": "original lock"
+    },
+    {
+      "p": 431,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "602d4563e691d8ba9f319a0c7ecb0cb707538b049f4d98ac0168117091e16280",
+      "class": "original lock"
+    },
+    {
+      "p": 443,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "888eb6f02bc852cc38fd414787029d12526d5875b64d13f63c4943ba21414ea8",
+      "class": "original lock"
+    },
+    {
+      "p": 463,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "7e3158074855f8f6f46724efabb385ce69a49fb97545d928efa9e8b458826d9f",
+      "class": "original lock"
+    },
+    {
+      "p": 467,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "b2fc15559ddc0657b7d9de50446cdd1529022e47707935df9b72609c350eda84",
+      "class": "original lock"
+    },
+    {
+      "p": 479,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "71b8a243ad4964b864958372cf2d469590dd92fafefaeee9b3a08d6a281b2a8e",
+      "class": "original lock"
+    },
+    {
+      "p": 487,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "43fadf45b699f7940cf08515a0227452b723510329973f4efff4ac01dad29728",
+      "class": "original lock"
+    },
+    {
+      "p": 563,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "805397b32245c89b44e3bc1798fd3d2fc8f834434b5c09810ceae054765d751c",
+      "class": "original lock"
+    },
+    {
+      "p": 587,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "cd9e37abc084d5ad3814d9fc1c92c213f84158d2ef665be8146e114539655db1",
+      "class": "original lock"
+    },
+    {
+      "p": 643,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "e08879c6c70c8b61fca168a236679d7a696817840c3205d4aebee7ae5fd95fd9",
+      "class": "original lock"
+    },
+    {
+      "p": 751,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "759004e617e5628a5f4ca7bf10418b811d5a65dab46dd266eceb47389079e5e8",
+      "class": "original lock"
+    },
+    {
+      "p": 787,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "5c92368ff25ce814fd2663fa4cf924f07bdb09b1dbf8ae00cf5b0b7563e80dc5",
+      "class": "original lock"
+    },
+    {
+      "p": 1051,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "f144cb81e4029db5f7c64a4fe6841dc884e0cde201eb20d36144b5ecc65aa45c",
+      "class": "original lock"
+    },
+    {
+      "p": 2143,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "c66211f18d469459a6cde8ac701f450283dfabf11ee2858c8714160bd228a0ff",
+      "class": "original lock"
+    },
+    {
+      "p": 2467,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "33e8be92304795a871362ad0465c4c22aec100b9e56613fb8ff248991b7928f7",
+      "class": "original lock"
+    },
+    {
+      "p": 4259,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 1,
+      "zero_count": 0,
+      "phase_values_sha256": "4b54a5f57e2b56c034b0f9ce1a405e93e61d979b2d396d7f830bb270137691e8",
+      "class": "original lock"
+    },
+    {
+      "p": 6883,
+      "exponent": 1,
+      "gaussian_inert": true,
+      "period": 37,
+      "zero_count": 0,
+      "phase_values_sha256": "baac4d6419827b6ce4558fcfb69868df860ede06717987215c89cd0fffaf04c0",
+      "class": "discriminant"
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+#!/usr/bin/env python3
+"""Fold the sixth native receipt spool and verify the five pinned predecessors."""
+from argparse import ArgumentParser
+from collections import Counter, defaultdict
+from contextlib import redirect_stdout
+from hashlib import sha256
+from io import StringIO
+from math import ceil, gcd, prod
+from pathlib import Path, PurePosixPath
+from runpy import run_path
+from types import SimpleNamespace
+from zipfile import ZipFile
+
+runner = run_path(str(Path(__file__).with_name("sixth.py")))
+CONT, CERT, FIRST, LAST, PLAN, WHOLE, HARD, TARGET = (
+    runner[name] for name in ("CONT", "CERT", "FIRST", "LAST", "PLAN", "WHOLE", "HARD", "TARGET"))
+base_plan, optional_decision = runner["base_plan"], runner["optional_decision"]
+
+FIFTH_AUDITOR = "9fc1dfebfd5dcd71d312a6481bacd50cd38db7cc787efbdbd7a74b5c9fb6a8f8"
+FIFTH_RUNNER = "11c2c6fef9cff53c52904fe5ab8b4f500bf25c7154f0aa7f22009c4b381f17e0"
+
+
+def sha(raw):
+    return sha256(raw).hexdigest()
+
+
+class ZipView:
+    """Read-only paths for replaying an exact archived predecessor."""
+    def __init__(self, z, path=PurePosixPath(".")):
+        self.z, self.path = z, PurePosixPath(path)
+
+    def __truediv__(self, name):
+        return ZipView(self.z, self.path / name)
+
+    @property
+    def parent(self):
+        return ZipView(self.z, self.path.parent)
+
+    @property
+    def name(self):
+        return self.path.name
+
+    def read_bytes(self):
+        return self.z.read(self.path.as_posix())
+
+    def is_file(self):
+        return self.path.as_posix() in self.z.namelist()
+
+    def glob(self, pattern):
+        for name in self.z.namelist():
+            path = PurePosixPath(name)
+            if not path.is_relative_to(self.path):
+                continue
+            rel = path.relative_to(self.path)
+            if "**/" in pattern:
+                match = rel.match(pattern) or (len(rel.parts) == 1 and rel.match(pattern.removeprefix("**/")))
+            else:
+                match = len(rel.parts) == 1 and rel.match(pattern)
+            if match:
+                yield ZipView(self.z, path)
+
+
+def predecessor(a):
+    assert sha(a.fifth.read_bytes()) == CONT
+    with ZipFile(a.fifth) as z:
+        sums = [line.split("  ", 1) for line in z.read("SHA256SUMS").decode().splitlines()]
+        names = [name for _, name in sums]
+        assert len(names) == len(set(names))
+        assert sorted(z.namelist()) == sorted([*names, "SHA256SUMS"])
+        assert all(sha(z.read(name)) == digest for digest, name in sums)
+        here = Path(__file__).resolve()
+        prev_runner = z.read("fifth.py")
+        prev_auditor = z.read("audit_fifth.py")
+        assert sha(prev_auditor) == FIFTH_AUDITOR and sha(prev_runner) == FIFTH_RUNNER
+        assert here.with_name("fifth.py").read_bytes() == prev_runner
+        w = {"__name__": "pinned_auditor", "__file__": str(here.with_name("audit_fifth.py"))}
+        exec(compile(prev_auditor, "pinned audit_fifth.py", "exec"), w)
+        assert z.read("rank.json") == a.rank.read_bytes() and z.read("sampled_harness.zip") == a.sample.read_bytes()
+        buf = StringIO()
+        args = SimpleNamespace(rank=a.rank, sample=a.sample, first=a.first, second=a.second,
+                               third=a.third, fourth=a.fourth, spools=ZipView(z) / "evidence", omit=None)
+        with redirect_stdout(buf):
+            w["audit"](args)
+        cert = z.read("range_certificate.json")
+        assert (sha(cert), buf.getvalue().encode()) == (CERT, cert)
+        n, _, plan, stock = w["predecessor"](args)
+    c = n["decode"](cert, CERT)
+    assert (c["key"], c["phase"], c["sealed_ranges"], c["verified_terminal"], c["whole_status"],
+            c["whole_gcd"], c["whole_missing_ranges"]) == ([1, 1], 10, [[0, FIRST]], 1481455069,
+                                                          "open", None, [[FIRST, WHOLE]])
+    return n, c, plan, stock
+
+
+def read_optional(n, path):
+    return n["read"](path) if path.is_file() else None
+
+
+def stage(a, n, row, stock, name, plan):
+    lo, hi = plan["admitted_range"]
+    root = a.spools / name
+    files = {f.name for f in root.glob("whole-*.json")}
+    count = len(files)
+    if files:
+        assert n["stock"](plan, n["read"](root / "stocks.json")) == stock
+    psha = sha(n["canonical"](plan))
+    rec, seen, product, per = n["collect"](row, plan, psha, (lo, hi), stock,
+                                           lambda f: (root / f).read_bytes(), files, a.omit)
+    assert seen == [i for i in range(lo, lo + count) if i != a.omit]
+    calibrate = min(runner["CALIBRATION_CLIPS"], hi - lo)
+    reserve = runner["PACKED_RESERVE_US"]
+    cal = read_optional(n, a.spools / f"{name}_calibration.json")
+    if cal:
+        batches = cal["batch_us"]
+        assert len(batches) == calibrate // 8 and min(batches) > 0 and count >= calibrate
+        exp = cal["elapsed_us"] + ((hi - lo - calibrate) // 8) * max(batches[1:]) + reserve
+        assert (cal["stage"], cal["range"], cal["projected_us"], cal["passes"],
+                cal["packed_endpoint_reserve_us"]) == (
+            name, [lo, lo + calibrate], exp, exp < TARGET * 10**6, reserve)
+    if count > calibrate:
+        assert cal and cal["passes"]
+    metrics = read_optional(n, a.spools / f"{name}_metrics.json")
+    wave = read_optional(n, a.spools / f"{name}_wave.json")
+    if metrics:
+        assert (metrics["stage"], metrics["range"], metrics["new_clips"], metrics["skipped_clips"],
+                metrics["calibration"]) == (name, [lo, hi], count, 0, cal)
+        assert 0 < metrics["elapsed_s"] < HARD and 0 < sum(metrics["rss_kib"]) / 1024 + 48 <= 272
+        if metrics["stop"] == "finished":
+            assert count == hi - lo
+        else:
+            assert count < hi - lo and metrics["stop"] in ("deadline_admission", "forecast_840_at_calibration")
+        if cal:
+            assert metrics["max_batch_us"] >= max(cal["batch_us"])
+    if wave:
+        assert wave["stage"] == name and 0 < wave["elapsed_s"] <= HARD
+        if metrics:
+            assert metrics["elapsed_s"] <= wave["elapsed_s"]
+    rec.update(plan_sha256=psha, wave=wave, calibration=cal, metrics=metrics)
+    return rec, seen, product, per, count
+
+
+def audit(a):
+    n, old, template, stock = predecessor(a)
+    start = n["read"](a.spools / "run_start.json")
+    assert start == dict(prior_sha256=CONT, prior_certificate_sha256=CERT, original_plan_sha256=PLAN,
+                         main=[FIRST, LAST], hard_seconds=HARD, forecast_seconds=TARGET, serial_workers=1,
+                         calibration_clips=runner["CALIBRATION_CLIPS"])
+    plan = n["read"](a.spools / "main_plan.json")
+    assert plan == base_plan(template, (FIRST, LAST), "main")
+    row = template["whole_windows"][0]
+    assert row["clips"] == WHOLE and row["key"] == [1, 1] and row["cover"] == old["cover"]
+    assert row["cover"]["blocks"] == [31] and stock[31].bit_length() == 3635
+    for seam in (FIRST, LAST):
+        assert n["bounds"](row, seam - 1)[-1][1] + n["F"] * row["native"][1] == n["bounds"](row, seam)[-1][0]
+    if a.omit is not None:
+        assert FIRST <= a.omit < LAST and (a.spools / "main" / f"whole-1-1-{a.omit:05d}.json").is_file()
+    r = stage(a, n, row, stock, "main", plan)
+    stages = [r]
+    decision = read_optional(n, a.spools / "extra_decision.json")
+    path = a.spools / "extra_plan.json"
+    if decision is not None:
+        main = r[0]
+        assert r[4] == LAST - FIRST and main["wave"]["return_code"] == 0 and main["metrics"]["stop"] == "finished"
+        spent = decision["elapsed_us"]
+        assert ceil(main["wave"]["elapsed_s"] * 10**6) <= spent < HARD * 10**6
+        assert decision == optional_decision(spent, main["metrics"]["max_batch_us"])
+        assert path.is_file() == (decision["admitted_batches"] >= 4)
+    else:
+        assert not path.is_file()
+    if path.is_file():
+        hi = min(WHOLE - (WHOLE - LAST) % 8, LAST + 8 * decision["admitted_batches"])
+        extra = n["read"](path)
+        assert extra == base_plan(template, (LAST, hi), "extra")
+        e = stage(a, n, row, stock, "extra", extra)
+        if e[0]["wave"]:
+            assert e[0]["wave"]["elapsed_s"] > r[0]["wave"]["elapsed_s"]
+        stages.append(e)
+    else:
+        assert not list((a.spools / "extra").glob("whole-*.json"))
+    included = list(range(FIRST)) + [i for x in stages for i in x[1]]
+    assert included == sorted(set(included)) and len(included) <= WHOLE
+    missing = sorted(set(range(WHOLE)) - set(included))
+    product = int(old["covered_product"], 16) * prod(x[2] for x in stages) % stock[31]
+    counts = Counter()
+    per = defaultdict(lambda: 1)
+    for tag, count, value in old["per_mask_products"]:
+        counts[tag] = count
+        per[tag] = int(value, 16)
+    for x in stages:
+        for tag, count, _ in x[0]["per_mask_products"]:
+            counts[tag] += count
+            per[tag] = per[tag] * x[3][tag] % stock[31]
+    assert product == prod(per.values()) % stock[31]
+    terminal = sum(counts.values())
+    assert terminal == old["verified_terminal"] + sum(x[0]["terminal"] for x in stages)
+    common = format(gcd(product, stock[31]), "x")
+    out = dict(key=[1, 1], phase=10, prior_sha256=CONT, prior_certificate_sha256=CERT,
+               original_plan_sha256=PLAN, cover=row["cover"], whole_clips=WHOLE,
+               whole_status="open" if missing else "complete", whole_gcd=None if missing else common,
+               sealed_ranges=n["intervals"](included), whole_missing_ranges=n["intervals"](missing),
+               verified_clips=len(included), verified_terminal=terminal,
+               covered_product=format(product, "x"), covered_product_gcd=common,
+               per_mask_products=[[tag, counts[tag], format(per[tag], "x")] for tag in sorted(per)],
+               main_range=r[0], extra_decision=decision, extra_range=stages[1][0] if len(stages) == 2 else None,
+               omitted_control_clip=a.omit)
+    print(n["canonical"](out).decode(), end="")
+
+
+if __name__ == "__main__":
+    assert __debug__
+    p = ArgumentParser(description=__doc__)
+    for name in ("rank", "sample", "first", "second", "third", "fourth", "fifth", "spools"):
+        p.add_argument("--" + name, required=True, type=Path)
+    p.add_argument("--omit", type=int)
+    p.add_argument("--predecessor-only", action="store_true")
+    a = p.parse_args()
+    if a.predecessor_only:
+        n, old, _, _ = predecessor(a)
+        print(n["canonical"](old).decode(), end="")
+    else:
+        audit(a)

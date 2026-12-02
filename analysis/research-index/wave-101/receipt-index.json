@@ -1,0 +1,98 @@
+[
+  {
+    "id": "independent-aggregation",
+    "argv": [
+      "python3",
+      "-u",
+      "-B",
+      "independent-aggregation.py",
+      "sources/pr-1454/triple_overlay.py",
+      "sources/pr-1447/screen.py",
+      "sources/pr-367/replay.py",
+      "sources/pr-1174/refine.py",
+      "sources/pr-1185/two_buckets.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 187.376429,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/independent-aggregation.stdout",
+      "sha256": "4fe21ad1041d5ec213e39e8b5922db21879ed6115becd3780112516bedebbae5"
+    },
+    "stderr": {
+      "path": "receipts/independent-aggregation.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  {
+    "id": "independent-four",
+    "argv": [
+      "python3",
+      "-I",
+      "-B",
+      "independent-four.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 0.505141,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/independent-four.stdout",
+      "sha256": "c3f38e9b53a35bb14688f6a19d9052602f609be6dc6c071bf1ab22cd69091231"
+    },
+    "stderr": {
+      "path": "receipts/independent-four.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pr-1454",
+    "argv": [
+      "python3",
+      "-u",
+      "-B",
+      "sources/pr-1454/triple_overlay.py",
+      "sources/pr-1447/screen.py",
+      "sources/pr-367/replay.py",
+      "sources/pr-1174/refine.py",
+      "sources/pr-1185/two_buckets.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 155.744032,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pr-1454.stdout",
+      "sha256": "298dcdd2a5e3e3aee5a5b5d65516e8b609e5872ae5112afec1e8974a8093cdf2"
+    },
+    "stderr": {
+      "path": "receipts/pr-1454.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  {
+    "id": "pr-1455",
+    "argv": [
+      "python3",
+      "-I",
+      "-B",
+      "sources/pr-1455/four.py",
+      "sources/pr-1455/verify.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 0.719413,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pr-1455.stdout",
+      "sha256": "5f71a320f5f9dfc7f29ab2a2eb6788864f8944a5a3ad7144c60bdd024c307f32"
+    },
+    "stderr": {
+      "path": "receipts/pr-1455.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+]

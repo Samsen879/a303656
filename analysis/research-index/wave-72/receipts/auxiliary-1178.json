@@ -1,0 +1,21 @@
+{
+  "id": "auxiliary-1178",
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "replay.py"
+  ],
+  "cwd": "sources/1178",
+  "wall_seconds": 1.485615,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/auxiliary-1178.stdout",
+    "sha256": "5d1ac60dc39155302db7797f12d07d5a4abbb65fe395aa255a3fd721808efcb8"
+  },
+  "stderr": {
+    "path": "receipts/auxiliary-1178.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

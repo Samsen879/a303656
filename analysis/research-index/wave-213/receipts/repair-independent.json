@@ -1,0 +1,19 @@
+{
+  "id": "repair-independent",
+  "argv": [
+    "python3",
+    "-B",
+    "repair_independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 5.078686,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/repair-independent.stdout",
+    "sha256": "7330018366697c2a0baf1af60b50644156c7927c82f72ee4ff76eb970c6f446b"
+  },
+  "stderr": {
+    "path": "receipts/repair-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

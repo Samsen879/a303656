@@ -1,0 +1,16 @@
+{
+  "key0": {
+    "exit_code": 1,
+    "seconds": 32.96,
+    "message": "TypeError: argument of type 'NoneType' is not iterable",
+    "recorded_stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "recorded_stderr_sha256": "42814f7d24256b1477f78b71a233f0b198811a27c85978bd5fc84fdcf2e4dbbd"
+  },
+  "key1": {
+    "exit_code": 1,
+    "seconds": 23.885,
+    "message": "TypeError: argument of type 'NoneType' is not iterable",
+    "recorded_stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "recorded_stderr_sha256": "42814f7d24256b1477f78b71a233f0b198811a27c85978bd5fc84fdcf2e4dbbd"
+  }
+}

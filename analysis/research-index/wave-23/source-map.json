@@ -1,0 +1,552 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline": {
+    "pr": 787,
+    "head": "be9b46b1d7f4e48f2d4d12fb940d3d6a7ff33cfe",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "file": "sources/787/FOLLOWUP.md",
+    "blob": "db8224e6240607b40ca72cdeeb939fc69c6dfd81"
+  },
+  "prs": [
+    {
+      "pr": 787,
+      "head": "be9b46b1d7f4e48f2d4d12fb940d3d6a7ff33cfe",
+      "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+      "branch": "research/maintained-theorem-index",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open",
+      "files": []
+    },
+    {
+      "pr": 999,
+      "head": "eeb2c04268e31f1e458d58eaee982744b4833d5c",
+      "title": "Obstruct equal-weight opposite-sign pairing with actual prime companion weights",
+      "branch": "research/native-companion-weight-no-equal-sign-pairing",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open",
+      "files": [
+        [
+          "analysis/native-companion-weight-no-equal-sign-pairing/README.md",
+          "0645e69669df0ac4e85b1370f353ab2cceaf6ef9"
+        ],
+        [
+          "analysis/native-companion-weight-no-equal-sign-pairing/replay-output.txt",
+          "e8058843a77756fe513bcbe8cf0cab0bb44ea993"
+        ],
+        [
+          "analysis/native-companion-weight-no-equal-sign-pairing/replay.mjs",
+          "c5b1cf35b2a103fc0e139fe4541b90da8d115e1e"
+        ]
+      ]
+    },
+    {
+      "pr": 1000,
+      "head": "86cb7efa9e72c083d0ebb5b35238df1aa42e9834",
+      "title": "Force synchronized high poles in the bounded native ordinary-height formulas",
+      "branch": "research/native-ordinary-height-high-pole-synchronization",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open",
+      "files": [
+        [
+          "analysis/native-ordinary-height-high-pole-synchronization/README.md",
+          "045b4f516c646a84f9f60635649ac3d25a7a7cb9"
+        ],
+        [
+          "analysis/native-ordinary-height-high-pole-synchronization/replay-output.txt",
+          "df3c174ed55993801102ebd76b6219e7a80afaf4"
+        ],
+        [
+          "analysis/native-ordinary-height-high-pole-synchronization/replay.py",
+          "385b1a5439bfd961cb0e5e80fccc1ac58adc026a"
+        ]
+      ]
+    },
+    {
+      "pr": 1001,
+      "head": "7b335b3de2a307073c8d84a3137e688f8fdd7bac",
+      "title": "Exclude a whole bounded transfer-digit interval for two original nearby roots",
+      "branch": "research/literal-rank7-nearby-root-transfer-lattice",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open",
+      "files": [
+        [
+          "analysis/literal-rank7-nearby-root-transfer-lattice/README.md",
+          "1038799812cc232fa772193a02f0572214c613ea"
+        ],
+        [
+          "analysis/literal-rank7-nearby-root-transfer-lattice/replay-output.txt",
+          "2ea00155b7b42e7ea7bee955cb33f39b6c1873b0"
+        ],
+        [
+          "analysis/literal-rank7-nearby-root-transfer-lattice/replay.py",
+          "55dab6a0b9b858f464286f4bfbce9589f9964c6c"
+        ]
+      ]
+    },
+    {
+      "pr": 1002,
+      "head": "d174c00f8b2bc3c5f6fcd73bd68aca13e141aeb9",
+      "title": "Recover a native carry from four mixed-precision slots with a selected-row lift",
+      "branch": "research/native-four-slot-selected-row15-reader",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open",
+      "files": [
+        [
+          "analysis/native-four-slot-selected-row15-reader/README.md",
+          "60671e30d2fa87cd1c892f69e9ab864e85f199f9"
+        ],
+        [
+          "analysis/native-four-slot-selected-row15-reader/read15.out",
+          "30e84e41fa9918dfc926632392d82bf78b5289ec"
+        ],
+        [
+          "analysis/native-four-slot-selected-row15-reader/read15.py",
+          "c10e1527b11f59cc0e0fb5ece483f837c6287f1a"
+        ],
+        [
+          "analysis/native-four-slot-selected-row15-reader/verify_read15.py",
+          "288477452ae7a91c66b5aba51bf83a0b6b7df7f9"
+        ]
+      ]
+    },
+    {
+      "pr": 1003,
+      "head": "9878a9f40a37030c778a3654750abf3e8c244125",
+      "title": "Remove nonprincipal companion frequencies without erasing the true four-read sign",
+      "branch": "research/native-partner-character-isolate-true-read-sign",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open",
+      "files": [
+        [
+          "analysis/native-partner-character-isolate-true-read-sign/README.md",
+          "c6f19ec38ff899ef34d56ab5aa50915e979c2320"
+        ],
+        [
+          "analysis/native-partner-character-isolate-true-read-sign/replay-output.txt",
+          "1ad3ed2a1b3a2c74189c4c5264631002de6e7041"
+        ],
+        [
+          "analysis/native-partner-character-isolate-true-read-sign/replay.mjs",
+          "a8b7262bfc43bf4afadfa3eb98ad73cc9798b0bf"
+        ]
+      ]
+    },
+    {
+      "pr": 1004,
+      "head": "0ae62aa69632e081642bf34385603036624e0b1e",
+      "title": "Close the original quadratic cY0 formula class by synchronized Gaussian factorization",
+      "branch": "research/native-quadratic-high-pole-complete-classification",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open",
+      "files": [
+        [
+          "analysis/native-quadratic-high-pole-complete-classification/README.md",
+          "513c15474a9a0d4911ab7e6794968116d23e24b4"
+        ],
+        [
+          "analysis/native-quadratic-high-pole-complete-classification/replay-output.txt",
+          "d3a39116d07b1f49f367ce85f91a504a3fd8e41d"
+        ],
+        [
+          "analysis/native-quadratic-high-pole-complete-classification/replay.py",
+          "544047c723540bb0d47c1d18fc71b1f36802b38d"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "pr": 999,
+      "path": "analysis/native-companion-weight-no-equal-sign-pairing/README.md",
+      "blob": "0645e69669df0ac4e85b1370f353ab2cceaf6ef9",
+      "head": "eeb2c04268e31f1e458d58eaee982744b4833d5c",
+      "file": "sources/999/README.md"
+    },
+    {
+      "pr": 999,
+      "path": "analysis/native-companion-weight-no-equal-sign-pairing/replay-output.txt",
+      "blob": "e8058843a77756fe513bcbe8cf0cab0bb44ea993",
+      "head": "eeb2c04268e31f1e458d58eaee982744b4833d5c",
+      "file": "sources/999/replay-output.txt"
+    },
+    {
+      "pr": 999,
+      "path": "analysis/native-companion-weight-no-equal-sign-pairing/replay.mjs",
+      "blob": "c5b1cf35b2a103fc0e139fe4541b90da8d115e1e",
+      "head": "eeb2c04268e31f1e458d58eaee982744b4833d5c",
+      "file": "sources/999/replay.mjs"
+    },
+    {
+      "pr": 1000,
+      "path": "analysis/native-ordinary-height-high-pole-synchronization/README.md",
+      "blob": "045b4f516c646a84f9f60635649ac3d25a7a7cb9",
+      "head": "86cb7efa9e72c083d0ebb5b35238df1aa42e9834",
+      "file": "sources/1000/README.md"
+    },
+    {
+      "pr": 1000,
+      "path": "analysis/native-ordinary-height-high-pole-synchronization/replay-output.txt",
+      "blob": "df3c174ed55993801102ebd76b6219e7a80afaf4",
+      "head": "86cb7efa9e72c083d0ebb5b35238df1aa42e9834",
+      "file": "sources/1000/replay-output.txt"
+    },
+    {
+      "pr": 1000,
+      "path": "analysis/native-ordinary-height-high-pole-synchronization/replay.py",
+      "blob": "385b1a5439bfd961cb0e5e80fccc1ac58adc026a",
+      "head": "86cb7efa9e72c083d0ebb5b35238df1aa42e9834",
+      "file": "sources/1000/replay.py"
+    },
+    {
+      "pr": 1001,
+      "path": "analysis/literal-rank7-nearby-root-transfer-lattice/README.md",
+      "blob": "1038799812cc232fa772193a02f0572214c613ea",
+      "head": "7b335b3de2a307073c8d84a3137e688f8fdd7bac",
+      "file": "sources/1001/README.md"
+    },
+    {
+      "pr": 1001,
+      "path": "analysis/literal-rank7-nearby-root-transfer-lattice/replay-output.txt",
+      "blob": "2ea00155b7b42e7ea7bee955cb33f39b6c1873b0",
+      "head": "7b335b3de2a307073c8d84a3137e688f8fdd7bac",
+      "file": "sources/1001/replay-output.txt"
+    },
+    {
+      "pr": 1001,
+      "path": "analysis/literal-rank7-nearby-root-transfer-lattice/replay.py",
+      "blob": "55dab6a0b9b858f464286f4bfbce9589f9964c6c",
+      "head": "7b335b3de2a307073c8d84a3137e688f8fdd7bac",
+      "file": "sources/1001/replay.py"
+    },
+    {
+      "pr": 1002,
+      "path": "analysis/native-four-slot-selected-row15-reader/README.md",
+      "blob": "60671e30d2fa87cd1c892f69e9ab864e85f199f9",
+      "head": "d174c00f8b2bc3c5f6fcd73bd68aca13e141aeb9",
+      "file": "sources/1002/README.md"
+    },
+    {
+      "pr": 1002,
+      "path": "analysis/native-four-slot-selected-row15-reader/read15.out",
+      "blob": "30e84e41fa9918dfc926632392d82bf78b5289ec",
+      "head": "d174c00f8b2bc3c5f6fcd73bd68aca13e141aeb9",
+      "file": "sources/1002/read15.out"
+    },
+    {
+      "pr": 1002,
+      "path": "analysis/native-four-slot-selected-row15-reader/read15.py",
+      "blob": "c10e1527b11f59cc0e0fb5ece483f837c6287f1a",
+      "head": "d174c00f8b2bc3c5f6fcd73bd68aca13e141aeb9",
+      "file": "sources/1002/read15.py"
+    },
+    {
+      "pr": 1002,
+      "path": "analysis/native-four-slot-selected-row15-reader/verify_read15.py",
+      "blob": "288477452ae7a91c66b5aba51bf83a0b6b7df7f9",
+      "head": "d174c00f8b2bc3c5f6fcd73bd68aca13e141aeb9",
+      "file": "sources/1002/verify_read15.py"
+    },
+    {
+      "pr": 1003,
+      "path": "analysis/native-partner-character-isolate-true-read-sign/README.md",
+      "blob": "c6f19ec38ff899ef34d56ab5aa50915e979c2320",
+      "head": "9878a9f40a37030c778a3654750abf3e8c244125",
+      "file": "sources/1003/README.md"
+    },
+    {
+      "pr": 1003,
+      "path": "analysis/native-partner-character-isolate-true-read-sign/replay-output.txt",
+      "blob": "1ad3ed2a1b3a2c74189c4c5264631002de6e7041",
+      "head": "9878a9f40a37030c778a3654750abf3e8c244125",
+      "file": "sources/1003/replay-output.txt"
+    },
+    {
+      "pr": 1003,
+      "path": "analysis/native-partner-character-isolate-true-read-sign/replay.mjs",
+      "blob": "a8b7262bfc43bf4afadfa3eb98ad73cc9798b0bf",
+      "head": "9878a9f40a37030c778a3654750abf3e8c244125",
+      "file": "sources/1003/replay.mjs"
+    },
+    {
+      "pr": 1004,
+      "path": "analysis/native-quadratic-high-pole-complete-classification/README.md",
+      "blob": "513c15474a9a0d4911ab7e6794968116d23e24b4",
+      "head": "0ae62aa69632e081642bf34385603036624e0b1e",
+      "file": "sources/1004/README.md"
+    },
+    {
+      "pr": 1004,
+      "path": "analysis/native-quadratic-high-pole-complete-classification/replay-output.txt",
+      "blob": "d3a39116d07b1f49f367ce85f91a504a3fd8e41d",
+      "head": "0ae62aa69632e081642bf34385603036624e0b1e",
+      "file": "sources/1004/replay-output.txt"
+    },
+    {
+      "pr": 1004,
+      "path": "analysis/native-quadratic-high-pole-complete-classification/replay.py",
+      "blob": "544047c723540bb0d47c1d18fc71b1f36802b38d",
+      "head": "0ae62aa69632e081642bf34385603036624e0b1e",
+      "file": "sources/1004/replay.py"
+    },
+    {
+      "pr": 787,
+      "head": "be9b46b1d7f4e48f2d4d12fb940d3d6a7ff33cfe",
+      "path": "analysis/research-index/FOLLOWUP.md",
+      "file": "sources/787/FOLLOWUP.md",
+      "blob": "db8224e6240607b40ca72cdeeb939fc69c6dfd81"
+    },
+    {
+      "pr": 787,
+      "head": "be9b46b1d7f4e48f2d4d12fb940d3d6a7ff33cfe",
+      "path": "analysis/research-index/README.md",
+      "file": "sources/787/initial-index.md",
+      "blob": "3fcf1916cb4835893fac41be99a329d7fc075bce"
+    },
+    {
+      "pr": 787,
+      "head": "be9b46b1d7f4e48f2d4d12fb940d3d6a7ff33cfe",
+      "path": "analysis/research-index/wave-22/README.md",
+      "file": "sources/787/wave-22.md",
+      "blob": "837dae44423ccc78f31493ac9ef54f5ff45180df"
+    },
+    {
+      "pr": 787,
+      "head": "be9b46b1d7f4e48f2d4d12fb940d3d6a7ff33cfe",
+      "path": "analysis/research-index/wave-22/coverage.json",
+      "file": "sources/787/published-p9-coverage.json",
+      "blob": "738585b5d559834d81bc1f414798b1444e63f657"
+    },
+    {
+      "pr": 894,
+      "head": "8a8888ec71cd0f214ae0f5cfb2344b912f42c66d",
+      "path": "analysis/boolean_native_signed_prime_pair_type_i/README.md",
+      "blob": "1d784ca4a3473a3b9cbf9c6b41addd3f7c81332f",
+      "file": "sources/894/README.md"
+    },
+    {
+      "pr": 948,
+      "head": "7aedba838a2c249d0624044b7012c4ae0b1306ae",
+      "path": "analysis/native-typeii-high-det-common-root-count/README.md",
+      "blob": "5a61153f7c1bc686977076e00e98719c4644a9cb",
+      "file": "sources/948/README.md"
+    },
+    {
+      "pr": 961,
+      "head": "06254d7020c16d30ec3877a46618d685c8e06f4b",
+      "path": "analysis/native-typeii-shoulder-composite-switch/README.md",
+      "blob": "0e6a46ba5574e92d9c6125689de9d782a7358a8d",
+      "file": "sources/961/README.md"
+    },
+    {
+      "pr": 925,
+      "head": "f747a34bf056d813c023861f1b43628575bcb219",
+      "path": "analysis/rank7-c-squared-isotropy-certificate/README.md",
+      "blob": "eddf0912b419c3368bf7b42709553bcd18f27633",
+      "file": "sources/925/README.md"
+    },
+    {
+      "pr": 771,
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+      "blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5",
+      "file": "sources/771/README.md"
+    },
+    {
+      "pr": 972,
+      "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "path": "analysis/native-j9-p13-complete-key-partition/README.md",
+      "blob": "2be1cafdb7521fca878b406a6e2673097757b13c",
+      "file": "sources/972/README.md"
+    },
+    {
+      "pr": 995,
+      "head": "21b39f9dadd34864f8c58d82a0e90c86f903e9e0",
+      "path": "analysis/native-small-crt-short-cofactor-relations/README.md",
+      "blob": "a26343f487eb8a0e3aa166bd18bc5713f4ace5ff",
+      "file": "sources/995/README.md"
+    },
+    {
+      "pr": 996,
+      "head": "4336937faf55414b39fdb51b8341966a97adc558",
+      "path": "analysis/native-half-power-low-denominator-gram-obstruction/README.md",
+      "blob": "340451f407303a5074edd78d2e6f04bae02a00f1",
+      "file": "sources/996/README.md"
+    },
+    {
+      "pr": 997,
+      "head": "f26fce9a9d4a4d0c3ba1dfa69a2ca8580e555113",
+      "path": "analysis/literal-rank7-projection-square-content/README.md",
+      "blob": "bc32808810ad05e38b58cfe25855247a7e0a9045",
+      "file": "sources/997/README.md"
+    },
+    {
+      "pr": 998,
+      "head": "3689ef9478e32e64101f6d8be71e1f6822993268",
+      "path": "analysis/native-k97-p14-mixed-precision-interpolation-veto/README.md",
+      "blob": "760d160048cecb52e5f3d82ec9e1555ba3423d73",
+      "file": "sources/998/README.md"
+    },
+    {
+      "pr": 345,
+      "head": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+      "path": "analysis/r12_index76_literal_first_failure/parent_ledger.txt",
+      "blob": "52fcfbed273e6c644e9a56e38ca04c03d4725c99",
+      "file": "sources/345/parent_ledger.txt"
+    },
+    {
+      "pr": 345,
+      "head": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+      "path": "analysis/r12_index76_literal_first_failure/plane_certificate.py",
+      "blob": "3550fec839034d88103aa7e2f75f036d67e552a4",
+      "file": "sources/345/plane_certificate.py"
+    },
+    {
+      "pr": 328,
+      "head": "cb3e8c8ad24e959ac97640fa5fc36b3d5ef0ae1a",
+      "path": "analysis/r12_native_q8_tenth/q8_tenth.py",
+      "blob": "97d6dcdb3b1027297048dd1f983f60e64c2a7413",
+      "file": "sources/328/q8_tenth.py"
+    },
+    {
+      "pr": 328,
+      "head": "cb3e8c8ad24e959ac97640fa5fc36b3d5ef0ae1a",
+      "path": "analysis/r12_native_q8_tenth/q8_tenth_root.log",
+      "blob": "66b698d4797d45ff4bc4fa7d642549c51f6f46dc",
+      "file": "sources/328/q8_tenth_root.log"
+    },
+    {
+      "pr": 328,
+      "head": "cb3e8c8ad24e959ac97640fa5fc36b3d5ef0ae1a",
+      "path": "analysis/r12_native_q8_tenth/README.md",
+      "blob": "a43b5bdaee10851d7824e090bd8d44755d098426",
+      "file": "sources/328/README.md"
+    },
+    {
+      "pr": 325,
+      "head": "865f6faa30d90e84b0fba9caa946b2aaaca4cf55",
+      "blob": "7aa7ca28bf1bd1ed152b3fa39f40c2881952559c",
+      "path": "analysis/research/r12_native_q8_ninth_transition/replay_log.txt",
+      "file": "sources/325/replay_log.txt"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/root.log",
+      "blob": "5456891355f59191c022a0e25de947308d2ce983",
+      "file": "sources/367/root.log"
+    },
+    {
+      "pr": 356,
+      "head": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+      "path": "analysis/r12_global_fixed68_fibre_discounts/README.md",
+      "blob": "3c08f8abb03c404e9f9b492847465843cb5289d8",
+      "file": "sources/356/README.md"
+    },
+    {
+      "pr": 693,
+      "head": "f563e903d1c083157a5ff3f94d906ce220a12cdf",
+      "path": "analysis/r12-index76-complete-19487171-parent-audit/proof.md",
+      "blob": "c865953ab2eb1c2b4d9f98cc16647fd79c722145",
+      "file": "sources/693/proof.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": 948,
+      "target": 999,
+      "role": "Actual lifted address"
+    },
+    {
+      "source": 961,
+      "target": 999,
+      "role": "Original window"
+    },
+    {
+      "source": 894,
+      "target": 999,
+      "role": "Original sign and gate"
+    },
+    {
+      "source": 995,
+      "target": 999,
+      "role": "Long-relation primitive finite scope"
+    },
+    {
+      "source": 996,
+      "target": 1000,
+      "role": "Low-denominator Gram obstruction"
+    },
+    {
+      "source": 925,
+      "target": 1001,
+      "role": "Literal rank7 instance"
+    },
+    {
+      "source": 997,
+      "target": 1001,
+      "role": "Comparison: literal nearby norm"
+    },
+    {
+      "source": 998,
+      "target": 1002,
+      "role": "Original mixed precision row read"
+    },
+    {
+      "source": 972,
+      "target": 1002,
+      "role": "Fixed K9 chart"
+    },
+    {
+      "source": 771,
+      "target": 1002,
+      "role": "Pinned coordinate arithmetic"
+    },
+    {
+      "source": 894,
+      "target": 1003,
+      "role": "Original fixed-modulus sign"
+    },
+    {
+      "source": 948,
+      "target": 1003,
+      "role": "Original lifted addresses"
+    },
+    {
+      "source": 999,
+      "target": 1003,
+      "role": "Comparison: exact fixed-address cancellation obstruction"
+    },
+    {
+      "source": 1000,
+      "target": 1004,
+      "role": "Synchronized-pole branch"
+    },
+    {
+      "source": 996,
+      "target": 1004,
+      "role": "Sparse half-power separation"
+    },
+    {
+      "source": 325,
+      "target": 328,
+      "role": "p9 certification"
+    },
+    {
+      "source": 328,
+      "target": 345,
+      "role": "Original tenth-layer plane ledger"
+    },
+    {
+      "source": 345,
+      "target": 693,
+      "role": "Frozen input, not generation"
+    }
+  ]
+}

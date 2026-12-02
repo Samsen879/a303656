@@ -1,0 +1,137 @@
+{
+  "index_anchor": "84149a700cf5c3a4e19d666d3ca15366e86eaa06",
+  "drafts": [
+    {
+      "pr": 1323,
+      "head": "2b7104e6813e25818cf7dbb5b8a852c00436ffe5",
+      "branch": "research/a303656-near-root-valuation-L2-transfer",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    },
+    {
+      "pr": 1321,
+      "head": "50f4546fdb5486a4e2651711126a98618b31fd0a",
+      "branch": "research/a303656-soft-root-small-crt-blindness",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    }
+  ],
+  "dependencies": [
+    {
+      "from": 1289,
+      "to": 1323,
+      "kind": "mathematical_predecessor",
+      "scope": "exact semiprime defect at U=4"
+    },
+    {
+      "from": 1292,
+      "to": 1323,
+      "kind": "mathematical_predecessor",
+      "scope": "three-form Selberg and inverse completion at fixed cofactor"
+    },
+    {
+      "from": 1315,
+      "to": 1323,
+      "kind": "comparison",
+      "scope": "conditional energy versus actual pair remains open"
+    },
+    {
+      "from": 1305,
+      "to": 1321,
+      "kind": "mathematical",
+      "scope": "two native families and selected root statistic, soft weight"
+    },
+    {
+      "from": 1314,
+      "to": 1321,
+      "kind": "mathematical_application",
+      "scope": "moving low-first-moment refinement, uses small primes disjoint from tested root panel"
+    }
+  ],
+  "git_compare": [
+    {
+      "from": 1289,
+      "to": 1323,
+      "head": "4433a1968168111cc6e9b8aaa41b43b7a9f291e1",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "from": 1292,
+      "to": 1323,
+      "head": "464030207cd2f3e1cab183ec2a1da009b22ba1c0",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "from": 1315,
+      "to": 1323,
+      "head": "aee90928fde726dfc6d19faafc5ed3eec56d4364",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "from": 1305,
+      "to": 1321,
+      "head": "88bb9ba900baea7dd1416ca1fc5d25d4890f9f0c",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "from": 1314,
+      "to": 1321,
+      "head": "1dc7ddde3dbbe771cad5e4a29ae1b75fbc3f721a",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "claims": {
+    "1321": {
+      "window": "actual integer window in fixed native mod7 child, compatible Q<=X^0.05 coprime to selected root primes",
+      "joint_actual_endpoint_error": "O(Q*k^r/X) for r distinct primes",
+      "complete_CRT_exact_blindness": true,
+      "actual_window_blindness": "uniform relative (1+o(1)) under tilt, not exact",
+      "CLT": "Z -> N(0,1) uniformly along cells",
+      "tilt": "0<=tau=o(lambda^(1/6)); E exp(-tau Z)=exp(tau^2/2)(1+o(1))",
+      "fixed_tau_normalized_likelihood_moments": "exp((q^2-q)*tau^2/2) for fixed q>0",
+      "growing_tau_shifted_tilt": "Z+tau -> N(0,1) and event Z<=-tau/2 becomes fully tilted while ordinary mass tends to zero",
+      "true_pair_covariance_identified": false
+    },
+    "1323": {
+      "window": "actual (X,2X], native mod216 cell, one fixed mod7 child, compatible fixed refinements allowed",
+      "range": "4<=U<=X^(1/1000); Y=sqrt(X)/U; B=1+log U",
+      "normalized_l2": "E[(S_Y-T_X)^2]/log X <= O(B^(3/2)/(log X)^2+B^3/(log X)^3+X^(-1/20))",
+      "false_pair_only": true,
+      "normalized_error_vanishes": "U=X^o(1) within range",
+      "noncoprime": "g=gcd(a,b)|h; a'=a/g; b'=b/g; h'=h/g; main-term density <=1/a'; gcd(h',a')=1 needed",
+      "endpoint_box_bound": "O(U^8*z^8*sqrt(q)*(log X)^2), z=X^0.01",
+      "summed_pair_endpoint_bound": "O(X^0.9)",
+      "true_pair_covariance_identified": false,
+      "zero_event_decided": false
+    }
+  },
+  "priority_evidence_scope": "Inherited unchanged for #367, #356, #693 and #765–774.",
+  "best": {
+    "historical_367": {
+      "overall_numerator": 224885250841757,
+      "every_mod216_slice_numerator": 227577731963248
+    },
+    "inherited_1185": {
+      "overall_numerator": 224883775765992,
+      "every_mod216_slice_numerator": 227576280560369
+    },
+    "denominator": "1000000000000000000"
+  }
+}

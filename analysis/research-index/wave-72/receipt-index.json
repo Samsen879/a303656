@@ -1,0 +1,112 @@
+{
+  "receipts": {
+    "auxiliary-1178": {
+      "id": "auxiliary-1178",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "replay.py"
+      ],
+      "cwd": "sources/1178",
+      "wall_seconds": 1.485615,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/auxiliary-1178.stdout",
+        "sha256": "5d1ac60dc39155302db7797f12d07d5a4abbb65fe395aa255a3fd721808efcb8"
+      },
+      "stderr": {
+        "path": "receipts/auxiliary-1178.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "floor-sum-1299": {
+      "id": "floor-sum-1299",
+      "argv": [
+        "timeout",
+        "90",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "verify.py"
+      ],
+      "cwd": "sources/1299",
+      "wall_seconds": 19.510602,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/floor-sum-1299.stdout",
+        "sha256": "631afebd52ae9675ed45a3c465efd10c0907b124b3ad10705bfc7810d1d090e1"
+      },
+      "stderr": {
+        "path": "receipts/floor-sum-1299.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "frozen-1301": {
+      "id": "frozen-1301",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "verify.py"
+      ],
+      "cwd": "sources/1301",
+      "wall_seconds": 0.021682,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/frozen-1301.stdout",
+        "sha256": "677c96df154cb4ead1104888fe88a54a6384c240b3d077e44b9fbdd63b8b2e24"
+      },
+      "stderr": {
+        "path": "receipts/frozen-1301.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "frozen-1302": {
+      "id": "frozen-1302",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "verify.py"
+      ],
+      "cwd": "sources/1302",
+      "wall_seconds": 0.285404,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/frozen-1302.stdout",
+        "sha256": "ffb9f4172c45282f4b8c39ac0c1adf902bef1afc21327f432b5a48756d047bfc"
+      },
+      "stderr": {
+        "path": "receipts/frozen-1302.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "independent": {
+      "id": "independent",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "check.py",
+        "--arithmetic"
+      ],
+      "cwd": ".",
+      "wall_seconds": 0.100054,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/independent.stdout",
+        "sha256": "6f7da8106ab8e111db007cf03cc02a6e6801cb940159ce047c3e9e173c12213c"
+      },
+      "stderr": {
+        "path": "receipts/independent.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "independent-1312",
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "independent-atlas.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.294044,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-1312.stdout",
+    "sha256": "866267c91a459c95cd2814a255d25089c87b9db1ea865f98030954d4cf42faaa"
+  },
+  "stderr": {
+    "path": "receipts/independent-1312.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

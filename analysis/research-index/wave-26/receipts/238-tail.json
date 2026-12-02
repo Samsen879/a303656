@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "-c",
+    "from runpy import run_path; run_path('sources/238/verify_228.py')['tail']()"
+  ],
+  "wall_s": 4.593301,
+  "exit_code": 0,
+  "stdout_sha256": "c23077ab429c8003840f998b0b6a62f50021a665592e77cefa5571cb8ececd31",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

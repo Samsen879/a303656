@@ -1,0 +1,145 @@
+{
+  "wave": 155,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1732": {
+      "head": "ad0896b5ae61317e986b3204f070158aad56ea41",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "reversible one-dimensional divisor reduction and necessary matched-center height obstruction",
+      "normalization_phase_Z_mod841": 319,
+      "allowed_y_mod841": [
+        399,
+        442
+      ],
+      "countercontrol_residual_mod841": 116,
+      "Z_bound": "Z<(14/25)|y|^(5/2)",
+      "scope": "positive frozen Z and original normalization, assuming equality to the matched center",
+      "superseded_for_named_slope_by": 1734
+    },
+    "1733": {
+      "head": "fc27c9ede689714aa39314533a660f6c53f79300",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "conditional local positivity including stated p height sector, with ordinary fixed-fiber extinction control",
+      "height_hypothesis": "a>=64, b>=2, p^3*a^12<=m^(4a+3b-8)",
+      "rollup_budget_strict_upper": "9999/10000",
+      "budget_millionth_floor": 999866,
+      "ordinary_control_primes": [
+        18523,
+        30871,
+        85751,
+        154351,
+        1500283,
+        4167451,
+        12502351
+      ],
+      "ordinary_control_fixed_fiber_size": 7,
+      "unpinned_and_actual_zero_rate": "open"
+    },
+    "1734": {
+      "head": "3f4daecaa66f763d23e83d3f58307d8c177e23e3",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "global for matched center on last slope under original normalization",
+      "slope": [
+        11252,
+        3016,
+        2017
+      ],
+      "combined_fixed_slope_center_exclusions": 8,
+      "character_modulus": 5,
+      "sheared_mod13": [
+        1,
+        4,
+        0,
+        12,
+        12
+      ],
+      "off_center_squares": "open",
+      "tenth_integer_positive": "open"
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1734,
+      "to": 1732,
+      "head": "ad0896b5ae61317e986b3204f070158aad56ea41",
+      "kind": "mathematical",
+      "scope": "integrality iff and exact integer factorization of the matched residual"
+    },
+    {
+      "from": 1734,
+      "to": 1730,
+      "head": "fdc2d59d96d9c6b535ea9b23191f47bfee84b3bd",
+      "kind": "mathematical_and_comparison",
+      "scope": "last slope and protected reference progression"
+    },
+    {
+      "from": 1734,
+      "to": 1724,
+      "head": "d9f153a1b825815b59851922fc4ac74500ba0cbe",
+      "kind": "comparison",
+      "scope": "earlier four matched-center exclusions"
+    },
+    {
+      "from": 1733,
+      "to": 1729,
+      "head": "cfa8674233bfd549d08a7d72ba9e4200adc405f1",
+      "kind": "mathematical",
+      "scope": "balanced subgroup intersection and previous mixed budgets"
+    },
+    {
+      "from": 1733,
+      "to": 1684,
+      "head": "0e4be2b37fc484d6853b79b950c81901f709e3b6",
+      "kind": "mathematical",
+      "scope": "fixed-array Haar conclusion via finite absorption"
+    },
+    {
+      "from": 1732,
+      "to": 1730,
+      "head": "fdc2d59d96d9c6b535ea9b23191f47bfee84b3bd",
+      "kind": "mathematical",
+      "scope": "last fixed slope, matched center, two phase addresses"
+    },
+    {
+      "from": 1732,
+      "to": "sources/1732/verify_frozen.py",
+      "kind": "frozen_replay_input",
+      "scope": "literal Pell progression and 48 rows"
+    },
+    {
+      "from": 1732,
+      "to": "sources/1732/verify_nine.py",
+      "kind": "frozen_replay_input",
+      "scope": "legacy nine positive and 47 negative controls"
+    },
+    {
+      "from": 1734,
+      "to": "sources/1734/verify_frozen.py",
+      "kind": "frozen_replay_input",
+      "scope": "literal Pell progression and 48 rows"
+    },
+    {
+      "from": 1734,
+      "to": "sources/1734/verify_nine.py",
+      "kind": "frozen_replay_input",
+      "scope": "legacy nine positive and 47 negative controls"
+    }
+  ],
+  "git_ancestry_audited": false,
+  "retained_asymptotic": 1529,
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}

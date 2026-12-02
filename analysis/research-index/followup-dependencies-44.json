@@ -1,0 +1,48 @@
+{
+  "previous": "followup-dependencies-43.json",
+  "edges": [
+    {
+      "from": 972,
+      "to": 1148,
+      "type": "frozen_replay_input",
+      "scope": "disjoint 211+211 complete old chart sets"
+    },
+    {
+      "from": 1061,
+      "to": 1148,
+      "type": "frozen_replay_input",
+      "scope": "fixed K5(0) p14"
+    },
+    {
+      "from": 1074,
+      "to": 1148,
+      "type": "original_equation_evaluator",
+      "scope": "fixed K5(1) p14 plus independent exact original rows"
+    },
+    {
+      "from": 1156,
+      "to": 1158,
+      "type": "mathematical_premise",
+      "scope": "true-window hard cutoff extends to shorter windows"
+    },
+    {
+      "from": 1158,
+      "to": 1161,
+      "type": "mathematical_premise",
+      "scope": "growing projected Gaussian covariance from pair-kernel remainder"
+    },
+    {
+      "from": 1159,
+      "to": 1162,
+      "type": "mathematical_premise",
+      "scope": "fixed ideal relative ray unit rigidity"
+    },
+    {
+      "from": 1151,
+      "to": 1160,
+      "type": "mathematical_comparison",
+      "scope": "scalar Pell necessity in proposed wider range; no independent full-model widening yet"
+    }
+  ],
+  "not_git_ancestry": true
+}

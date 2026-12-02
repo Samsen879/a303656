@@ -1,0 +1,21 @@
+{
+  "id": "pr-1455",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/pr-1455/four.py",
+    "sources/pr-1455/verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.719413,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1455.stdout",
+    "sha256": "5f71a320f5f9dfc7f29ab2a2eb6788864f8944a5a3ad7144c60bdd024c307f32"
+  },
+  "stderr": {
+    "path": "receipts/pr-1455.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "wave": 115,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "disposition": "independent analytic proof receipt",
+  "manuscript_sha256": "376c2171b5790c84cef4872e3cfc7d49b3f10a0198d41cece7ceae5a2a4a3759",
+  "manuscript_replay_sha256": "f51b336322e7e9cf0f43dcf45176c8349ae8255878045d8841f42eb6f538bf3a",
+  "shifted_bound": {
+    "range": "Y>=1, 0<=x<=Y, integer 1<=m<=Y",
+    "D": "1024^(2^257)",
+    "error": "10^28 D Y^(31/32)",
+    "origin_included": true
+  },
+  "raw_bound": {
+    "range": "C=log X>=9, T=floor(sqrt C)",
+    "error": "as in pinned proof.md; all constants verified",
+    "numeric_X0_certified": false,
+    "dependencies": [
+      197,
+      376
+    ]
+  },
+  "finite_controls": {
+    "literal_even_recurrences": 896,
+    "analytic_validation": false
+  },
+  "best": {
+    "pr": 1529,
+    "overall_numerator": "224202027299178",
+    "fixed_mod216_numerator": "226886965867679",
+    "denominator": "1000000000000000000",
+    "worst_classes": [
+      71,
+      179
+    ],
+    "status": "inherited"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "exact-independent",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "exact_independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 3.565197,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/exact-independent.stdout",
+    "sha256": "28ea7fd251c01c406ec53614b059c20834b92b457d08a58c4eca286ce013953d"
+  },
+  "stderr": {
+    "path": "receipts/exact-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

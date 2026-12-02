@@ -1,0 +1,70 @@
+{
+  "repository": "Samsen879/a303656",
+  "wave": 17,
+  "baseline_pr": 787,
+  "baseline_head": "f3c53a73d82a4e4f010985b0dbd15c48045811f7",
+  "source_map": "source-map.json",
+  "light_runs": "receipts/light-runs.json",
+  "required_prs": [962, 963, 964, 965],
+  "subsequent_draft": 966,
+  "results": {
+    "962": {
+      "class": "exact conditional criterion and explicit endpoint-norm family",
+      "endpoint_family": {"b_start": 27611, "b_step": 93953000248056, "size_lower_bound": "2^floor(C/4)", "control_mu": 762367325},
+      "exclude": "both possible square pairs on this marked ordinary-height endpoint-norm family",
+      "open": "early remainders' normhood on the family"
+    },
+    "963": {
+      "class": "conditional genus selection and finite replay",
+      "character": "For even Z, 31 not dividing D and C|D, if N(w)=C then w^240 mod 31 equals Jacobi(2H,C).",
+      "literal_protected_index": 6721,
+      "full_character": 1,
+      "genus": "for actual full-D witnesses, the good branch in #960",
+      "negative_gate_count": 47,
+      "minus27": {"modulus": 81, "residue": 54, "v3": 3},
+      "open": "whether the protected +10 is a norm"
+    },
+    "964": {
+      "class": "proved scoped Type II power saving",
+      "scope": "same genuine distinct Vaughan-prime interior branch, fixed original low-modulus class and nonzero q frequency; small-g reduction",
+      "large_g_cap_exponent": ".012",
+      "upper_conductor_exponent": ".050",
+      "bound": "O(V J^2 X^(-.005))",
+      "exponent_budget": "-.0085",
+      "open": "larger mixed conductors and full signed Type II at this PR"
+    },
+    "965": {
+      "class": "exact closed-form native witness for H and h1",
+      "starting_mu": 18329,
+      "preserved_mark_count": 6,
+      "inert_prime": 19427,
+      "initial_valuation": 1,
+      "repaired_valuation": 2,
+      "L": 42187560771154551408,
+      "height": "H < n < (1+L/2)H",
+      "native_replay": "exact modular inputs and finite smaller witness; native enormous coordinates defined in closed form",
+      "open": "the ordinary-height window for this repair and the second old early label at its target"
+    },
+    "966": {
+      "class": "scoped extension in a subsequent pinned draft",
+      "scope": "same genuine distinct Vaughan-prime interior branch; nonzero q frequency, g_* <= X^.012, fixed original low-modulus class",
+      "exclusive_lower_conductor_exponent": ".050",
+      "upper_conductor_exponent": ".160",
+      "bound": "O(V J^2 X^(-.005))",
+      "omitted_factor_margin": ".0073",
+      "open": "near-full conductors and full signed Type II"
+    }
+  },
+  "p13_followup": {
+    "frozen_previous_scope": {"active_p12": 121, "extinct_p13": 99, "known_live_p13": 2, "unclassified": 20},
+    "K9": "Completion reported by publisher; no immutable GitHub replay receipt pinned in this wave.",
+    "K5": "Publisher second implementation reported running; no immutable GitHub replay receipt pinned in this wave.",
+    "new_keys_certified_in_wave": 0
+  },
+  "preserved": {
+    "367": {"window_limsup": "224885250841757/10^18", "fixed_mod216_slice_limsup": "227577731963248/10^18"},
+    "356": {"physical_row_coverage": "348499/348511", "audited_phase_target_pairs": "4788/4788", "scope": "finite common CRT parent with joint 5/29 and conditional wings"},
+    "693": {"audit_parents": 19487171, "first_complete_extinction": "11^11", "scope": "fixed index76 seed; independent merger with pinned #345 input; #345 generation not independently completed"},
+    "765_774": "Original PR scopes, anchors, replay and gaps retained in anchored initial index."
+  }
+}

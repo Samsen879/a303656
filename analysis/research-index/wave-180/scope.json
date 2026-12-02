@@ -1,0 +1,219 @@
+{
+  "audited_heads": [
+    {
+      "number": 1847,
+      "head_sha": "eabf32eab66164c91675a65b58545accd99f0014",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 1849,
+      "head_sha": "b965b33b563fc7449200f736437ed46ad710c996",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 1848,
+      "head_sha": "e9bc09f14baabd1cf988fb7ba4b258fed05d10c5",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1836,
+      "head": "8306d295b0f6121e8dc806a4442c4ce76d715d7f",
+      "title": "Bound a moving-offset H91 cover by two real quadratic fields"
+    },
+    {
+      "pr": 1846,
+      "head": "b3beb90ac337fd169dbf1cc78abd87e0ca7d3c5e",
+      "title": "Exclude narrow rational-direction sectors for frozen H91 norms"
+    },
+    {
+      "pr": 1717,
+      "head": "c972c9a8812e44acecabd4c681f4ed5fe4a4e1c4",
+      "title": "Reduce fixed H91 affine residuals to a reversible one-dimensional integer sieve"
+    },
+    {
+      "pr": 1827,
+      "head": "a6a958165f17f4af568c47024d3010d37c24b3f8",
+      "title": "Native \u03ba: conditional true low-K Gram upper budget and zero-rate gap"
+    },
+    {
+      "pr": 1823,
+      "head": "81480a9bbe181cfd8256dfaab19f7d1d1e99db14",
+      "title": "Native \u03ba: positive proportion of true targets carry many low-K pairs"
+    },
+    {
+      "pr": 1844,
+      "head": "1deb78219b0244b25a1ae869ef94d140776c3d71",
+      "title": "Derive split odd-conductor 4-rank and dyadic-lift obstruction"
+    },
+    {
+      "pr": 1842,
+      "head": "8def905d6cc0f473a118c95b47873be0a4471a0d",
+      "title": "Reflect literal rank-7 anchors and derive the exact factor-extraction gate"
+    },
+    {
+      "pr": 1839,
+      "head": "1598f1a437cbf7583ee2f857e8993db79c812941",
+      "title": "Uniform rational-slope height cutoff for frozen H91 Pell covers"
+    },
+    {
+      "pr": 1830,
+      "head": "de991e477d96f30f94d581717be2d3f4989801a0",
+      "title": "H91: any fixed rational norm cover can meet only finitely many frozen exponents"
+    },
+    {
+      "pr": 1826,
+      "head": "37cc74d7efb4625b21ebbc62e2f78c91581e2870",
+      "title": "Fano Xi: exact joint clock-omission frontier and conditional infinite exclusion"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "pr": 1847,
+      "dependency": 1836,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1847,
+      "dependency": 1846,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1847,
+      "dependency": 1717,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 4
+    },
+    {
+      "pr": 1849,
+      "dependency": 1827,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1849,
+      "dependency": 1823,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1848,
+      "dependency": 1844,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1848,
+      "dependency": 1842,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ],
+  "edges": {
+    "1847": {
+      "method_context": [
+        1836,
+        1846
+      ],
+      "frozen_instance": [
+        1717
+      ]
+    },
+    "1849": {
+      "proof": [
+        1827,
+        1823
+      ],
+      "pinned_reading": [
+        1827
+      ]
+    },
+    "1848": {
+      "proof": [
+        1844
+      ],
+      "factoring_context": [
+        1842
+      ],
+      "pinned_reading": [
+        1844
+      ]
+    }
+  },
+  "results": {
+    "1847": {
+      "status": "constant norm, class-number regulator, heights and frozen cutoff checked",
+      "kernel_floor_power": 203,
+      "scope": "total squarefree kernel for every frozen W",
+      "single_prime_same_floor": false,
+      "known_odd_inert_fixture": [
+        1439,
+        389969
+      ]
+    },
+    "1849": {
+      "status": "shared-phase, Rankin and exact endpoint proof checked",
+      "physical_fixed_cell_rate": "O_Q(log log X / log X)",
+      "arithmetic_average_rate": "O_Q(sqrt(log log X) / log X)",
+      "fixture_gram": "529511/524880",
+      "scaled_endpoint": "-419957/874800",
+      "true_boolean_covariance": "open"
+    },
+    "1848": {
+      "status": "image and conditional extraction checked, literal kernel squares reproduced",
+      "conductor": 65,
+      "targets": [
+        5,
+        13
+      ],
+      "fourth_root_membership": "UNKNOWN",
+      "literal_factor_found": false,
+      "extracted_block_class_mod4": 1
+    }
+  }
+}

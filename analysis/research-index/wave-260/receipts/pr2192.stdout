@@ -1,0 +1,19 @@
+MODULI OK: anchor/GCD bit chains [630136, 511, 445, 445], [1260271, 612, 526, 511]
+QUOTIENT OK: 2 * [257, 769, 23041, 26881, 241921]; sign rows ['1111', '1011', '0110', '1100', '1011']; ambient rank 4
+PR 2168 d0=1: signs=['01', '1', '0', '', ''], ranks=(2, 2), children=0
+PR 2168 d0=3: signs=['', '', '01', '1', '0'], ranks=(2, 2), children=0
+PR 2172 d0=1: signs=['0', '01', '01', '1', '0'], ranks=(3, 3), children=2
+PR 2172 d0=3: signs=['1', '1', '1', '01', '01'], ranks=(3, 3), children=2
+REJECT OK proper divisor of G
+REJECT OK proper divisor of G2
+REJECT OK omitted quotient prime
+REJECT OK wrong ambient rank
+REJECT OK altered repeated sign row
+REJECT OK wrong signed axis
+REJECT OK wrong allowed sign
+REJECT OK wrong forced rank
+REJECT OK bad child lift
+REJECT OK posted raw root #1
+REJECT OK posted raw root #2
+CRT OK: both repaired roots reconstructed separately
+GF2 OK: repeated-row conflict and 128 coordinates, no bit-vector enumeration

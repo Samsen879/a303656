@@ -1,0 +1,157 @@
+{
+  "wave": 162,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1767": {
+      "head": "18faaec0d796c3995b104ea3b2bbe0051c6524e4",
+      "status": "verified oriented integral relative norm equivalence for positive even Z",
+      "auxiliary_positive_Z": 1188,
+      "actual_frozen_negative_phase": 712015,
+      "actual_negative_prime": 1439,
+      "new_protected_positives": 0
+    },
+    "1768": {
+      "head": "bd931397c559fbf0033a039c5bb6a225e0846134",
+      "status": "verified weak certificate implies saturated 3 mod 4 blocks",
+      "toy_split": [
+        23,
+        127
+      ],
+      "independent_saturation": [
+        12167,
+        127
+      ],
+      "literal_candidate_w": "UNKNOWN"
+    },
+    "1769": {
+      "head": "5585f687029d75e88a84d11bb6894dd22985128e",
+      "status": "verified native polylog moving first moment for fixed 0<B<1",
+      "slices": [
+        71,
+        179
+      ],
+      "residue_modulus": 216,
+      "allowed_classes": 473,
+      "forbidden_classes": 66,
+      "represented_points_tested_per_slice": 1617
+    },
+    "1771": {
+      "head": "da57c8c8020685941bb7dcae6ac63dfabe7453a2",
+      "status": "verified arbitrary fixed B > 0 at asymptotic, ineffective threshold",
+      "symbolic_independent_tests": 240,
+      "same_slices_as": 1769,
+      "open": [
+        "actual orthogonal pair residual",
+        "actual zero-rate improvement"
+      ]
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1769,
+      "to": 1765,
+      "head": "5b6f9b99106657f50c83059e9fb926ccbf3451c6",
+      "kind": "mathematical",
+      "scope": "native fixed coefficients and moving Gram"
+    },
+    {
+      "from": 1771,
+      "to": 1769,
+      "head": "5585f687029d75e88a84d11bb6894dd22985128e",
+      "kind": "mathematical",
+      "scope": "actual endpoints, native labels and truncation"
+    },
+    {
+      "from": 1771,
+      "to": 1765,
+      "head": "5b6f9b99106657f50c83059e9fb926ccbf3451c6",
+      "kind": "mathematical",
+      "scope": "fixed and dominating product tails, moving Gram"
+    },
+    {
+      "from": 1767,
+      "to": 1751,
+      "head": "187533823b2f02b30b00e483fdbb379cc853268b",
+      "kind": "mathematical",
+      "scope": "direct W(Z) normalized target"
+    },
+    {
+      "from": 1767,
+      "to": 1717,
+      "head": "c972c9a8812e44acecabd4c681f4ed5fe4a4e1c4",
+      "kind": "fixed replay input",
+      "scope": "two inherited byte-identical frozen Python files"
+    },
+    {
+      "from": 1768,
+      "to": 1760,
+      "head": "b45635ee67324913df9a413d5e3c5f41344772e9",
+      "kind": "mathematical",
+      "scope": "literal companion prime and actual sum-of-two-squares source"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "prs": [
+        1765,
+        1769
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1769,
+        1771
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1751,
+        1767
+      ],
+      "status": "diverged",
+      "ahead_by": 4,
+      "behind_by": 4,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1760,
+        1768
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 3,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "retained_asymptotic": {
+    "pr": 1529,
+    "caps_ppm_overall_fixed": [
+      "224.202027299178",
+      "226.886965867679"
+    ]
+  },
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}

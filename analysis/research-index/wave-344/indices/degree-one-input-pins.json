@@ -1,0 +1,110 @@
+[
+  {
+    "pr": 2761,
+    "ref": "5b10bd057c51dcbfc0fe87fe9ffe247f73ba025c",
+    "path": "analysis/frozen-signed-affine-conductor-tail/PROOF.md",
+    "file": "sources/2767/inputs/2761/PROOF.md",
+    "sha": "69dadcede24596fbd25fb5d9528e95f8f1bdddb3",
+    "size": 13920,
+    "sha256": "5c156aae3be7e9543b80335429fab1bf8bf0a7bd33e682ad614abc098a25bda9"
+  },
+  {
+    "pr": 2761,
+    "ref": "5b10bd057c51dcbfc0fe87fe9ffe247f73ba025c",
+    "path": "analysis/frozen-signed-affine-conductor-tail/verify.py",
+    "file": "sources/2767/inputs/2761/verify.py",
+    "sha": "faaff941ccdfff92574f61365d9388c2f0dc68b5",
+    "size": 6458,
+    "sha256": "a35960ee3139a8e71b1669f4574eb4214f44e7eb772e95a0130f0332221deb3c"
+  },
+  {
+    "pr": 2646,
+    "ref": "58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e",
+    "path": "analysis/l20-adaptive-signed-bonferroni/SIGNED_BONFERRONI_CAP.md",
+    "file": "sources/2767/inputs/2646/SIGNED_BONFERRONI_CAP.md",
+    "sha": "d4b256d298fffc3eb424a30ca3752ed46f5d933d",
+    "size": 5298,
+    "sha256": "387dc83f503f4be64685cf23270e4473b4190cf7f367dafada696399cf4146a0"
+  },
+  {
+    "pr": 2646,
+    "ref": "58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e",
+    "path": "analysis/l20-adaptive-signed-bonferroni/SIGNED_BONFERRONI_TRANSFER.md",
+    "file": "sources/2767/inputs/2646/SIGNED_BONFERRONI_TRANSFER.md",
+    "sha": "5865caa36578a154a70ae1f6860e14ca3ffa7b1a",
+    "size": 6613,
+    "sha256": "85f4e9ad4a451710c07b9a84964b1e893f620bca28c5027bffc1bc12b6f4495c"
+  },
+  {
+    "pr": 2646,
+    "ref": "58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e",
+    "path": "analysis/l20-adaptive-signed-bonferroni/SIGNED_BONFERRONI_STRICT_ROOT.txt",
+    "file": "sources/2767/inputs/2646/SIGNED_BONFERRONI_STRICT_ROOT.txt",
+    "sha": "7bde5e1c4c57a110f2d66eea91cbe3f356bd21ae",
+    "size": 1552,
+    "sha256": "d810c0df76a120282e7d2cce07fe8213a8456a6f1b6fba1265a9fcec706b47bb"
+  },
+  {
+    "pr": 2465,
+    "ref": "8c3ce0f59043957f4b956d0f3e1528f125435434",
+    "path": "analysis/native-window-2p28-signed-earlier-1850/README.md",
+    "file": "sources/2767/inputs/2465/README.md",
+    "sha": "8cf7b6f78377b4f31a475a4bf032fbff95416158",
+    "size": 9041,
+    "sha256": "5cae0dfd6258cff9bfb88888db4bb8f12c360da56a5dbd85f01ee4102fbe48f8"
+  },
+  {
+    "pr": 2529,
+    "ref": "3954415a46f0db6fdbf4cb9a6152d603aecb6073",
+    "path": "analysis/whole-window-L20-uniform-factor-one/ONE_THEOREM.md",
+    "file": "sources/2767/inputs/2529/ONE_THEOREM.md",
+    "sha": "f4f51370061add6ae4e8d6d7787a2f7650700bdd",
+    "size": 6536,
+    "sha256": "65ade92f4d518c8c844f9ffeee94b49795df36edac2c04090605525f96bd99c4"
+  },
+  {
+    "pr": 2591,
+    "ref": "4b9b3c246f5b4b3e413cc25006a74cd57d37baf7",
+    "path": "analysis/l20-exact-full-period-bit-onset/EXACT_FULL_Q.md",
+    "file": "sources/2767/inputs/2591/EXACT_FULL_Q.md",
+    "sha": "b1971247d0a14d12fe4864b895c1b70ad16f4bd2",
+    "size": 3101,
+    "sha256": "5680a0b70706264115f180d940736392fa110c30649f5a55182367a70ab9233a"
+  },
+  {
+    "pr": 2597,
+    "ref": "648a38209f34440024a3b74fd08f4af945a9e8f6",
+    "path": "analysis/l20-upper-base-five-whole-prime-thinning/THINNED_Q.md",
+    "file": "sources/2767/inputs/2597/THINNED_Q.md",
+    "sha": "bb98120df32c35c6f20fd42ce72c0559efd2a543",
+    "size": 4316,
+    "sha256": "5d92552450f89c630eaca60c35608f2ebee7b5fc536c6958fc99a0e4b8f2dbbd"
+  },
+  {
+    "pr": 2606,
+    "ref": "244af2fae57375acdca1f14cd390a8af69e0ded8",
+    "path": "analysis/l20-two-reservoir-thinning-ap-onset/TWO_RESERVOIRS.md",
+    "file": "sources/2767/inputs/2606/TWO_RESERVOIRS.md",
+    "sha": "7b79df95053879936f48dea2b11cfda220faa0bc",
+    "size": 5736,
+    "sha256": "d65818399aa07c1d2f84762af3edda7768c372f838031e92d03e109a71eb1ec6"
+  },
+  {
+    "pr": 2614,
+    "ref": "41e497556caf81b8e26b2140f234f1ab5981fb3b",
+    "path": "analysis/l20-retained-euler-saturation/RETAINED_SATURATION.md",
+    "file": "sources/2767/inputs/2614/RETAINED_SATURATION.md",
+    "sha": "4dd12499f12254d0cccbe3d5731cb6b635a3bddc",
+    "size": 4347,
+    "sha256": "308e1684c158fe81cd4253924d8b0b9d26f60817d1d1e0a6bda9cfbb10798a70"
+  },
+  {
+    "pr": 2623,
+    "ref": "6158cb21dc90a036e1ca2f34ae3afcf9071a33d4",
+    "path": "analysis/l20-protected-base3-extra-band/EXTRA_BASE3_BAND.md",
+    "file": "sources/2767/inputs/2623/EXTRA_BASE3_BAND.md",
+    "sha": "b998cad8383d8ec91e7200c79d406f4ddf560cc8",
+    "size": 4704,
+    "sha256": "3f04ce5dabd0c6d712bee9b735d07e63bdc28ec7a006274ef0654bf58dd52068"
+  }
+]

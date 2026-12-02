@@ -1,0 +1,4 @@
+native local density: 73 8/27 {(0, 972): 36, (64, 972): 16, (128, 972): 8}
+native local density: 181 8/27 {(0, 972): 36, (64, 972): 16, (128, 972): 8}
+PASS: exact local gates, positive correction, divisor/Brun budgets, actual integer matrices.
+Scope: finite certificates only; see O4_round4_proof.md for the uniform analytic proof.

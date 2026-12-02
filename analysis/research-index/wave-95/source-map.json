@@ -1,0 +1,109 @@
+{
+  "repository": "Samsen879/a303656",
+  "anchor": {
+    "pr": 787,
+    "head": "382b2603cfba3ee83be97ad9513031845daa5c0e"
+  },
+  "sources": [
+    {
+      "pr": 1422,
+      "head": "8247f3b26f73cdf89719f89153485ccbe34eee7f",
+      "git_blob": "e2fc5c5f27c47c8e9ce4714bf892385d97cbeebe",
+      "repository_path": "analysis/boole-native-bilinear-p3-lower-bound/README.md",
+      "local": "sources/pr-1422/README.md"
+    },
+    {
+      "pr": 1422,
+      "head": "8247f3b26f73cdf89719f89153485ccbe34eee7f",
+      "git_blob": "cfa2927320503d10875105e4f93580cda9d18923",
+      "repository_path": "analysis/boole-native-bilinear-p3-lower-bound/verify.py",
+      "local": "sources/pr-1422/verify.py"
+    },
+    {
+      "pr": 1418,
+      "head": "b5f571a6c7a1fdb9da277fc259643a88dc4ed158",
+      "git_blob": "dfb7f84d714b5a05cf25ccd4da6342d152e7b028",
+      "repository_path": "analysis/h91-pell250-native-crt-separator/README.md",
+      "local": "sources/pr-1418/README.md"
+    },
+    {
+      "pr": 1418,
+      "head": "b5f571a6c7a1fdb9da277fc259643a88dc4ed158",
+      "git_blob": "1cad41edae4b2979db315e3f6d4788664dba2cc7",
+      "repository_path": "analysis/h91-pell250-native-crt-separator/base_plane_verify.py",
+      "local": "sources/pr-1418/base_plane_verify.py"
+    },
+    {
+      "pr": 1418,
+      "head": "b5f571a6c7a1fdb9da277fc259643a88dc4ed158",
+      "git_blob": "cef21b9a9fda754747c2ce4e9ca0e37a50acd4f5",
+      "repository_path": "analysis/h91-pell250-native-crt-separator/verify.py",
+      "local": "sources/pr-1418/verify.py"
+    },
+    {
+      "pr": 1400,
+      "head": "97e535952ed09c24a4bb191fce80ea26f3c8bb20",
+      "git_blob": "ba283697aba8c9b637e538ab197fb8b0751058c9",
+      "repository_path": "analysis/h91-pell250-square-direction-plane/README.md",
+      "local": "sources/pr-1400/README.md"
+    },
+    {
+      "pr": 1400,
+      "head": "97e535952ed09c24a4bb191fce80ea26f3c8bb20",
+      "git_blob": "1cad41edae4b2979db315e3f6d4788664dba2cc7",
+      "repository_path": "analysis/h91-pell250-square-direction-plane/verify.py",
+      "local": "sources/pr-1400/verify.py"
+    },
+    {
+      "pr": 1402,
+      "head": "cfe42c28281e401825a260143b1f26a9ba33d732",
+      "git_blob": "639a1c8a782b49f74dccb13bbb7b282a55c23e9b",
+      "repository_path": "analysis/boole-one-prime-rough-eight-lower-bound/README.md",
+      "local": "sources/pr-1402/README.md"
+    },
+    {
+      "pr": 1405,
+      "head": "9e3ec25592e1bd6825d2a8adb22a58e0716ab7fc",
+      "git_blob": "a533f2979c5ef2886e9cd7f86238bfece68ce549",
+      "repository_path": "analysis/boole-native-weighted-p5-lower-bound/README.md",
+      "local": "sources/pr-1405/README.md"
+    },
+    {
+      "pr": 1398,
+      "head": "140771d0549bca93b95d6eb6a1e9ca71d7948659",
+      "git_blob": "f3ac7b73b9a23ef442afeab117e1b8bd3e507e21",
+      "repository_path": "analysis/boole-two-prime-actual-reference-normalization/README.md",
+      "local": "sources/pr-1398/README.md"
+    }
+  ],
+  "edges": [
+    [
+      1422,
+      1402,
+      "math",
+      "Original macro-box, clean gates, rough upper bound"
+    ],
+    [
+      1422,
+      1405,
+      "math",
+      "Richert weights and repeated-factor elimination"
+    ],
+    [
+      1422,
+      1398,
+      "math",
+      "Original affine readout and harmonic normalization"
+    ],
+    [
+      1418,
+      1400,
+      "frozen math",
+      "Literal evaluator and the Gram determinant parity test"
+    ]
+  ],
+  "git_ancestry": {
+    "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "relationship": "Separate one-commit draft heads on the same base."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "840",
+  "argv": [
+    "timeout",
+    "45s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "sources/840/check.py"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 0.054
+}

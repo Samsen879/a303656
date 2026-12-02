@@ -1,0 +1,84 @@
+{
+  "main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "heads": {
+    "2497": "4dd12dc9239c8381bb9f3cba937588c7b59abaeb",
+    "2500": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "2499": "1740be5f81c5ea919a38d8b7611e7f93dc769c1f"
+  },
+  "best_onsets_changed": false,
+  "2497": {
+    "degrees": [
+      3,
+      5
+    ],
+    "genus_five_types": [
+      "3 common odd poles",
+      "nonshared finite block 2I_3"
+    ],
+    "g4_triple_x_pole": "excluded",
+    "open": [
+      "genus-four (2,1) x-poles",
+      "isolated rational w1"
+    ],
+    "finite_checks": [
+      "literal S3 reductions",
+      "two twist traces",
+      "29-adic labels and D valuation",
+      "degree one through three unramified local patterns"
+    ]
+  },
+  "2500": {
+    "fixed_d": 65,
+    "L": 56160,
+    "phases": [
+      73,
+      181
+    ],
+    "near_boundary": "closed",
+    "original_window": "(Z,Z+H]",
+    "frequencies": "h'=Lk, k nonzero on fixed annular band",
+    "paired_error_exponent": "-3/10+epsilon",
+    "shared_counts": [
+      "64g",
+      36,
+      15,
+      48
+    ],
+    "local_normalization": "384/13",
+    "controls_per_phase": 60,
+    "open": [
+      "all angular modes",
+      "all Brun divisors",
+      "Boolean lower bound"
+    ]
+  },
+  "2499": {
+    "anchors": [
+      1198448091,
+      2104726299,
+      3116554459
+    ],
+    "levels": "every 13-adic depth",
+    "hypotheses": [
+      "unit raw corner norms",
+      "native 3-2i orientation",
+      "v13(a)=1 and b,d,t units"
+    ],
+    "finite_lower_actions_each": 26364,
+    "finite_precision": 4,
+    "further_independent_control_precision": 8,
+    "bins": [
+      21970,
+      4056,
+      312,
+      26
+    ],
+    "square_only_control_each": 2,
+    "replay_sha256": "b43bf9352120e14bd2f8d9b78ab3068c6005498da0f20c9688596a861883a9b3",
+    "open": [
+      "unproved nonunit branches",
+      "global Gaussian stock realization",
+      "new physical point"
+    ]
+  }
+}

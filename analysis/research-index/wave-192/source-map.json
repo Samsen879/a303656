@@ -1,0 +1,101 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1908,
+      "head": "2b238f65a83076cdfd1ebc6b2f95b8c1cf681306",
+      "path": "analysis/analysis/h91-exact-pairwise-gcd/README.md",
+      "local": "sources/1908/README.md",
+      "git_blob": "fff4891f1d9226aa3f04b5ebbf0de2cb8cbe3261",
+      "url": "https://github.com/Samsen879/a303656/blob/2b238f65a83076cdfd1ebc6b2f95b8c1cf681306/analysis/analysis/h91-exact-pairwise-gcd/README.md"
+    },
+    {
+      "pr": 1908,
+      "head": "2b238f65a83076cdfd1ebc6b2f95b8c1cf681306",
+      "path": "analysis/analysis/h91-exact-pairwise-gcd/h91_crossphase.py",
+      "local": "sources/1908/h91_crossphase.py",
+      "git_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523",
+      "url": "https://github.com/Samsen879/a303656/blob/2b238f65a83076cdfd1ebc6b2f95b8c1cf681306/analysis/analysis/h91-exact-pairwise-gcd/h91_crossphase.py"
+    },
+    {
+      "pr": 1908,
+      "head": "2b238f65a83076cdfd1ebc6b2f95b8c1cf681306",
+      "path": "analysis/analysis/h91-exact-pairwise-gcd/pair.py",
+      "local": "sources/1908/pair.py",
+      "git_blob": "a62a22ad7c2e34279f58d127e3277b58807a8955",
+      "url": "https://github.com/Samsen879/a303656/blob/2b238f65a83076cdfd1ebc6b2f95b8c1cf681306/analysis/analysis/h91-exact-pairwise-gcd/pair.py"
+    },
+    {
+      "pr": 1906,
+      "head": "be1866f1271e26f08ce8b3caa7303fdb4489fc41",
+      "path": "analysis/analysis/native-four-prime-valuation-support/README.md",
+      "local": "sources/1906/README.md",
+      "git_blob": "56af41ccf1f321bcef38ed6edd630ea011fce9b6",
+      "url": "https://github.com/Samsen879/a303656/blob/be1866f1271e26f08ce8b3caa7303fdb4489fc41/analysis/analysis/native-four-prime-valuation-support/README.md"
+    },
+    {
+      "pr": 1906,
+      "head": "be1866f1271e26f08ce8b3caa7303fdb4489fc41",
+      "path": "analysis/analysis/native-four-prime-valuation-support/check.js",
+      "local": "sources/1906/check.js",
+      "git_blob": "0ae8a847cad756cb1d1e40f5a72906e72da0450d",
+      "url": "https://github.com/Samsen879/a303656/blob/be1866f1271e26f08ce8b3caa7303fdb4489fc41/analysis/analysis/native-four-prime-valuation-support/check.js"
+    },
+    {
+      "pr": 1909,
+      "head": "b61ee3154615055bac43a4973e95f758fd5791ea",
+      "path": "analysis/analysis/native-deep-square-l2-tail/README.md",
+      "local": "sources/1909/README.md",
+      "git_blob": "3cb16e2b9aef79acae43dd104814655c2b70c825",
+      "url": "https://github.com/Samsen879/a303656/blob/b61ee3154615055bac43a4973e95f758fd5791ea/analysis/analysis/native-deep-square-l2-tail/README.md"
+    },
+    {
+      "pr": 1909,
+      "head": "b61ee3154615055bac43a4973e95f758fd5791ea",
+      "path": "analysis/analysis/native-deep-square-l2-tail/check.js",
+      "local": "sources/1909/check.js",
+      "git_blob": "1245b98fccbddb5ca4bb58b938297aba2c488f49",
+      "url": "https://github.com/Samsen879/a303656/blob/b61ee3154615055bac43a4973e95f758fd5791ea/analysis/analysis/native-deep-square-l2-tail/check.js"
+    },
+    {
+      "pr": 1905,
+      "head": "bb6c34ab133091b2beb8c7dc1e0fcefd06dbe8d6",
+      "path": "analysis/analysis/h91-arithmetic-progression-gcd/README.md",
+      "local": "sources/1905/README.md",
+      "git_blob": "a80e1a96ff4781e643c61cf366b2d20e8029560e",
+      "url": "https://github.com/Samsen879/a303656/blob/bb6c34ab133091b2beb8c7dc1e0fcefd06dbe8d6/analysis/analysis/h91-arithmetic-progression-gcd/README.md"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8",
+      "path": "analysis/analysis/h91-dyadic-depth-kernel-collisions/README.md",
+      "local": "sources/1885/README.md",
+      "git_blob": "227e017947944a72083e2afc85ba09b5b4cfeef0",
+      "url": "https://github.com/Samsen879/a303656/blob/c9582011c51795b6a010044e40f196e0923026f8/analysis/analysis/h91-dyadic-depth-kernel-collisions/README.md"
+    },
+    {
+      "pr": 1900,
+      "head": "7b7fadd2f3879a0328768238167df66a3ae69986",
+      "path": "analysis/analysis/native-b2-growing-7-adic-crossover/README.md",
+      "local": "sources/1900/README.md",
+      "git_blob": "4bd852b0d014573e7356e6f7697d650c2e5d1860",
+      "url": "https://github.com/Samsen879/a303656/blob/7b7fadd2f3879a0328768238167df66a3ae69986/analysis/analysis/native-b2-growing-7-adic-crossover/README.md"
+    },
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0",
+      "path": "analysis/analysis/native_kappa_one_direction_natural_order/README.md",
+      "local": "sources/1819/README.md",
+      "git_blob": "e45d73558d7b5bae05c69f27e60534d25e909068",
+      "url": "https://github.com/Samsen879/a303656/blob/8c3b4a873d7412de90402928f78a08020724ebb0/analysis/analysis/native_kappa_one_direction_natural_order/README.md"
+    },
+    {
+      "pr": 1869,
+      "path": "analysis/analysis/native-b2-centered-upper/README.md",
+      "head": "1139fabe31e1e172b92fd4a6ad20c92a6bea19ce",
+      "git_blob": "4647de02d725bca22257eab570eed73f33e1ae32",
+      "local": "sources/1869/README.md",
+      "url": "https://github.com/Samsen879/a303656/blob/1139fabe31e1e172b92fd4a6ad20c92a6bea19ce/analysis/analysis/native-b2-centered-upper/README.md"
+    }
+  ]
+}

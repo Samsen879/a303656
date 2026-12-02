@@ -1,0 +1,30 @@
+{
+  "previous": "followup-dependencies-52.json",
+  "edges": [
+    {
+      "from": 771,
+      "to": 1189,
+      "type": "fixed_input",
+      "scope": "original exact equations and stack, not interchangeable gauge"
+    },
+    {
+      "from": 1106,
+      "to": 1189,
+      "type": "fixed_input",
+      "scope": "predecessor 633 ancestry ledger, two repaired metadata hashes"
+    },
+    {
+      "from": 1187,
+      "to": 1194,
+      "type": "mathematical_premise",
+      "scope": "first and second fixed-chart p16 transport, not full family"
+    },
+    {
+      "from": 1180,
+      "to": 1185,
+      "type": "mathematical_premise",
+      "scope": "native marker 43 convex refund and regression score"
+    }
+  ],
+  "not_git_ancestry": true
+}

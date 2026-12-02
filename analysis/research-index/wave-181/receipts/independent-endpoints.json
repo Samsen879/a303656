@@ -1,0 +1,20 @@
+{
+  "id": "independent-endpoints",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-endpoints.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.082277,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-endpoints.stdout",
+    "sha256": "bdb4353c8e159ea4998964a34b24930cf894a734bc08e4ebd0d5c159b471c056"
+  },
+  "stderr": {
+    "path": "receipts/independent-endpoints.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

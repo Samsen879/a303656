@@ -1,0 +1,43 @@
+{
+  "wave": 81,
+  "anchor_787": "3c72e1ba228409511738f967492ee4a968f19988",
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_bound": {
+    "source_pr": 1185,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883775765992,
+    "each_mod216_numerator": 227576280560369,
+    "status": "unchanged"
+  },
+  "claims": [
+    {
+      "pr": 1356,
+      "head": "eb3597d892e0127ee07605cee99a1417219cb24d",
+      "status": "proof and frozen replay verified",
+      "limit_order": "X then H",
+      "cut": "6/25",
+      "factor": "5/(2 sqrt(6))",
+      "reference": "alpha E of the calibrated mixed moment",
+      "open": "uncut true Boolean-positive-sector cross"
+    },
+    {
+      "pr": 1359,
+      "head": "41015e056f27c94e59a21ab74e36f7bf4bd1fdb9",
+      "status": "proof and frozen replay verified, with explicit actual-pair tail argument",
+      "limit_order": "X then H",
+      "theta": {
+        "strict_lower": "6/25",
+        "strict_upper": "501/2000",
+        "cancellation": "1/4"
+      },
+      "slice": "e >= X^(1-theta)/9 and e < m/X^(6/25)",
+      "coefficient": "(1/(2 sqrt(theta)) - 5/(2 sqrt(6))) alpha E",
+      "open": "complement e < X^(3/4)/9 and true Boolean-positive-sector cross"
+    }
+  ]
+}

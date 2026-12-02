@@ -1,0 +1,26 @@
+[
+  {
+    "number": 2748,
+    "head_sha": "67cb0a88fd9d52148ff432d9dcbb0df08e3117b0",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "Identify the exact leading constant of the ordinary A303656 second moment",
+    "draft": true,
+    "body": "The full asymptotic for original labeled witnesses uses Chamizo's unconditional shifted-correlation theorem, an exact signed-to-canonical transfer, and a convergent joint collision coefficient with an explicit positive pairing. A separate elementary determinant note handles fixed gaps 2 mod 4. Root replay checks parity, both equal-shift labels, endpoint and coefficient identities; natural density and pointwise positivity remain open."
+  },
+  {
+    "number": 2752,
+    "head_sha": "58f46317fc04c9bb8d73e7a9086c0b9e0000d6ac",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "Certify the ordinary second-moment constant and its Cauchy\u2013Schwarz support fraction",
+    "draft": true,
+    "body": "Exact paired two-adic collision and weighted-order tail give 0.173417618558 < C < 0.184361195934 with normalization X times the square of the number of original labels. The resulting liminf support exceeds 83.646977% in both cumulative and dyadic windows. This is weaker than separate whole-window certificates and not a natural density or a conjecture proof. Root replay reproduces exact rational enclosures and an asymptotic decay rate."
+  },
+  {
+    "number": 2751,
+    "head_sha": "69901c3e507e809d24117ceadfb5caa97124d410",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "Close both original signed s=1 windows of the fixed-U j=13 phase",
+    "draft": true,
+    "body": "Dual exact packed-bitset and independent CRT-wheel checks match in all 1,406 closed blocks. Both full native terminal gcds are one, and a second input-mode root replay regenerates all byte proofs. Together with #2747 this closes the original low-s qp3 j=13 phase, with 828 other intervals unresolved. No global D13 assertion."
+  }
+]

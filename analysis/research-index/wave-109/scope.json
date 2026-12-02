@@ -1,0 +1,132 @@
+{
+  "wave": 109,
+  "original_priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_best": {
+    "pr": 1491,
+    "head": "8fc36471b3d8b48e5e61a4cb7991e8ab696d0a4c",
+    "overall_numerator": "224241204457099",
+    "fixed_mod216_numerator": "226929032918468",
+    "denominator": "1000000000000000000",
+    "worst_classes": [
+      23,
+      131
+    ],
+    "source": "../wave-108/scope.json",
+    "source_sha256": "992ea26f99c02a9a6c20e630b515ef465ec86d781cd0e16ede53316635c6f04a",
+    "status": "inherited"
+  },
+  "results": {
+    "1489": {
+      "head": "8079ea7c083f7506d8f6650507113b793284e3fe",
+      "status": "proved and exact controls independently replayed",
+      "H_min": 4,
+      "prime_band": "H^2 <= p < 2H^2",
+      "actual_order_band": "H < T_p <= 2H",
+      "gap_budget": "floor(sqrt(H))",
+      "qualifiers": "two native p-divisibility hits anywhere with positive qualifying gap; count is distinct odd-valuation indices in any length-H window",
+      "polynomials": {
+        "different": [
+          1,
+          -49284,
+          28164
+        ],
+        "same": [
+          1,
+          -28164,
+          2428856324
+        ]
+      },
+      "log_product_upper": "4D(D+1)log E + 2D log 4",
+      "max_hits_per_qualifying_prime": 8,
+      "window_bound": "8[4D(D+1)log E + 2D log 4]/(2 log H)",
+      "singleton": {
+        "prime": 6163,
+        "H": 64,
+        "order_beta_four": 1027,
+        "order_actual": 79,
+        "order_squared": 79,
+        "addresses": [
+          8
+        ],
+        "original_indices": [
+          8,
+          453547
+        ],
+        "valuations": [
+          1,
+          2
+        ],
+        "divided_units": [
+          5130,
+          1782
+        ],
+        "affine_lift": [
+          5130,
+          1531
+        ],
+        "first_bad_digit": 5741
+      },
+      "full_critical_band_tail": "open",
+      "dependencies": {
+        "proof": [
+          1481,
+          1485
+        ],
+        "fixed_executable": [
+          "sources/pr-1489/verify.py"
+        ]
+      }
+    },
+    "1498": {
+      "head": "4bf88a7bfc6182702ff144bf77435ebf76f921c7",
+      "status": "proved and exact controls independently replayed",
+      "scope": "for every c in K^{times 2} and integer m >= 1, 5W(cU^m) is not a Gaussian norm in K(U), also after finite odd-degree field extensions",
+      "K": "Q(sqrt(10))",
+      "polynomial_descending": [
+        1,
+        0,
+        356,
+        0,
+        49286,
+        0,
+        356,
+        0,
+        1
+      ],
+      "rational_norms": [
+        48576,
+        50000,
+        2428800000
+      ],
+      "isolated_integer_witness": "open",
+      "controls_5483": [
+        {
+          "u": 274,
+          "valuation": 1,
+          "unit": 2678
+        },
+        {
+          "u": 4895700,
+          "valuation": 2,
+          "unit": 4491
+        }
+      ],
+      "dependencies": {
+        "comparison_and_integer_gate": [
+          1494
+        ],
+        "physical_scope": [
+          1249,
+          1436
+        ],
+        "fixed_executable": []
+      }
+    }
+  },
+  "ancestry_asserted": false
+}

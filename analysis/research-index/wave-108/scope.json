@@ -1,0 +1,114 @@
+{
+  "wave": 108,
+  "original_priority": [
+    367,
+    356,
+    693,
+    "765\u2013774"
+  ],
+  "theorem": "Actual integer exception limsup on X<n<=2X, overall and in each fixed mod-216 class; all four variables nonnegative integers",
+  "finite_threshold": false,
+  "pointwise_representation": false,
+  "density_one": false,
+  "best_pr": 1491,
+  "denominator": "1000000000000000000",
+  "score_scale": "100000000000000000000",
+  "worst_classes": [
+    23,
+    131
+  ],
+  "selector": {
+    "eligibility_lists": 114,
+    "slices": 216,
+    "seeds_per_slice": 3220063,
+    "addresses": 695533608,
+    "tie_rule": "First eligible phase attaining the maximum; lexicographic phase order",
+    "covers_fallback_addresses": true,
+    "min_k": 1095,
+    "addresses_at_minimum": 18861,
+    "types": 4232,
+    "all_types_strictly_improved": true,
+    "histogram_sha256": "265555016f9e1546241563f1307c0c388a9a5d33f17f37914730942151e167f0",
+    "type_scores_sha256": "89b72f9944cd80c24d2516cb6ad49f88414fdad9f4db18d1d03d1f034246aa69"
+  },
+  "K7": "5599846886281208898725427468173385767431556053/5417061162504744415522843213079608981933593750",
+  "projections": {
+    "uniform": {
+      "sum": "15605533455183415082285829",
+      "max": "73112828084206636473566",
+      "overall_num": "224367784326871",
+      "fixed_num": "227054029949746"
+    },
+    "phase": {
+      "sum": "15603419038675158839417203",
+      "max": "73101348128125436733114",
+      "overall_num": "224337384408248",
+      "fixed_num": "227018378609753"
+    },
+    "single": {
+      "sum": "15596827041007300902755599",
+      "max": "73073037622202495818133",
+      "overall_num": "224242608288273",
+      "fixed_num": "226930459504061"
+    },
+    "pair": {
+      "sum": "15596729399831143504219462",
+      "max": "73072578252653946490432",
+      "overall_num": "224241204457099",
+      "fixed_num": "226929032918468"
+    }
+  },
+  "dependencies": {
+    "1491": {
+      "mathematical": [
+        1488,
+        1484,
+        1174,
+        208,
+        212,
+        238
+      ],
+      "frozen_executable_inputs": [
+        1488,
+        367
+      ],
+      "replaced_projection": 1488
+    },
+    "1488": {
+      "mathematical": [
+        1484,
+        1174,
+        208,
+        212,
+        238
+      ],
+      "frozen_executable_inputs": [
+        367
+      ],
+      "compared_overlays": [
+        1482,
+        1484
+      ],
+      "overlay_baseline": 1464
+    },
+    "independent": {
+      "frozen_input": [
+        166
+      ],
+      "reference_selector_contract": 367,
+      "K7_contract": 1484
+    },
+    "ancestry_asserted": false,
+    "prior_overlay_deductions_applied": []
+  },
+  "replays": {
+    "frozen_complete": [
+      1488,
+      1491
+    ],
+    "independent_complete_selector_and_reprojection": true,
+    "analytic_transfer": "Inherited, interface checked",
+    "native_control": "Literal independent enumeration",
+    "exact_pinned_vs_independent_type_scores": 4232
+  }
+}

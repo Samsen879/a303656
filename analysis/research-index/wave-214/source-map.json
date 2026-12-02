@@ -1,0 +1,253 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 2029,
+      "head": "76019fc44fa781e7c64ea85d79f32a854fa6dad3",
+      "path": "analysis/analysis/septic-primitive-numerator-square-at-t/README.md",
+      "local": "sources/2029/README.md",
+      "git_blob": "67d576c1eb68f4e188ef3a362c64028cc8bd8691",
+      "url": "https://github.com/Samsen879/a303656/blob/76019fc44fa781e7c64ea85d79f32a854fa6dad3/analysis/analysis/septic-primitive-numerator-square-at-t/README.md"
+    },
+    {
+      "pr": 2029,
+      "head": "76019fc44fa781e7c64ea85d79f32a854fa6dad3",
+      "path": "analysis/analysis/septic-primitive-numerator-square-at-t/rank7_theta_trace_corestriction.py",
+      "local": "sources/2029/rank7_theta_trace_corestriction.py",
+      "git_blob": "03555e4dbf95555877890268c62ecf78413c57df",
+      "url": "https://github.com/Samsen879/a303656/blob/76019fc44fa781e7c64ea85d79f32a854fa6dad3/analysis/analysis/septic-primitive-numerator-square-at-t/rank7_theta_trace_corestriction.py"
+    },
+    {
+      "pr": 2029,
+      "head": "76019fc44fa781e7c64ea85d79f32a854fa6dad3",
+      "path": "analysis/analysis/septic-primitive-numerator-square-at-t/replay.py",
+      "local": "sources/2029/replay.py",
+      "git_blob": "e9578f5708f77675aab6237bc60f3efe9e6ae84b",
+      "url": "https://github.com/Samsen879/a303656/blob/76019fc44fa781e7c64ea85d79f32a854fa6dad3/analysis/analysis/septic-primitive-numerator-square-at-t/replay.py"
+    },
+    {
+      "pr": 2035,
+      "head": "1ff3c928a6ae3fdcb7eb521c59fa76270fabde8d",
+      "path": "analysis/analysis/septic-q-t-derivative-truncation/README.md",
+      "local": "sources/2035/README.md",
+      "git_blob": "dd5c9422ad884defd25b0ef45fb2b81f222ffb9a",
+      "url": "https://github.com/Samsen879/a303656/blob/1ff3c928a6ae3fdcb7eb521c59fa76270fabde8d/analysis/analysis/septic-q-t-derivative-truncation/README.md"
+    },
+    {
+      "pr": 2035,
+      "head": "1ff3c928a6ae3fdcb7eb521c59fa76270fabde8d",
+      "path": "analysis/analysis/septic-q-t-derivative-truncation/rank7_theta_trace_corestriction.py",
+      "local": "sources/2035/rank7_theta_trace_corestriction.py",
+      "git_blob": "03555e4dbf95555877890268c62ecf78413c57df",
+      "url": "https://github.com/Samsen879/a303656/blob/1ff3c928a6ae3fdcb7eb521c59fa76270fabde8d/analysis/analysis/septic-q-t-derivative-truncation/rank7_theta_trace_corestriction.py"
+    },
+    {
+      "pr": 2035,
+      "head": "1ff3c928a6ae3fdcb7eb521c59fa76270fabde8d",
+      "path": "analysis/analysis/septic-q-t-derivative-truncation/replay.py",
+      "local": "sources/2035/replay.py",
+      "git_blob": "cb55e27366a8762856e4147e8e204f8e12f67e1c",
+      "url": "https://github.com/Samsen879/a303656/blob/1ff3c928a6ae3fdcb7eb521c59fa76270fabde8d/analysis/analysis/septic-q-t-derivative-truncation/replay.py"
+    },
+    {
+      "pr": 2031,
+      "head": "a17550ad8b667b2109e3390d66d5ebeb5f61b5cc",
+      "path": "analysis/analysis/h91-varying-squarefree-kernel-bound/README.md",
+      "local": "sources/2031/README.md",
+      "git_blob": "cee8893a2bd422c75ecdf1b6788f186825186e3d",
+      "url": "https://github.com/Samsen879/a303656/blob/a17550ad8b667b2109e3390d66d5ebeb5f61b5cc/analysis/analysis/h91-varying-squarefree-kernel-bound/README.md"
+    },
+    {
+      "pr": 2031,
+      "head": "a17550ad8b667b2109e3390d66d5ebeb5f61b5cc",
+      "path": "analysis/analysis/h91-varying-squarefree-kernel-bound/protected.py",
+      "local": "sources/2031/protected.py",
+      "git_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523",
+      "url": "https://github.com/Samsen879/a303656/blob/a17550ad8b667b2109e3390d66d5ebeb5f61b5cc/analysis/analysis/h91-varying-squarefree-kernel-bound/protected.py"
+    },
+    {
+      "pr": 2031,
+      "head": "a17550ad8b667b2109e3390d66d5ebeb5f61b5cc",
+      "path": "analysis/analysis/h91-varying-squarefree-kernel-bound/replay.py",
+      "local": "sources/2031/replay.py",
+      "git_blob": "3488fa2d3316de358ddfa4bf23be1c18e3c5837d",
+      "url": "https://github.com/Samsen879/a303656/blob/a17550ad8b667b2109e3390d66d5ebeb5f61b5cc/analysis/analysis/h91-varying-squarefree-kernel-bound/replay.py"
+    },
+    {
+      "pr": 2032,
+      "head": "407e5d897f0efbbee60fbf0c8259d106e38e139d",
+      "path": "analysis/analysis/h91-polynomial-kernel-obstruction/README.md",
+      "local": "sources/2032/README.md",
+      "git_blob": "51b5f075999b6559590679c38bd12fdd2e5b15ab",
+      "url": "https://github.com/Samsen879/a303656/blob/407e5d897f0efbbee60fbf0c8259d106e38e139d/analysis/analysis/h91-polynomial-kernel-obstruction/README.md"
+    },
+    {
+      "pr": 2032,
+      "head": "407e5d897f0efbbee60fbf0c8259d106e38e139d",
+      "path": "analysis/analysis/h91-polynomial-kernel-obstruction/protected.py",
+      "local": "sources/2032/protected.py",
+      "git_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523",
+      "url": "https://github.com/Samsen879/a303656/blob/407e5d897f0efbbee60fbf0c8259d106e38e139d/analysis/analysis/h91-polynomial-kernel-obstruction/protected.py"
+    },
+    {
+      "pr": 2032,
+      "head": "407e5d897f0efbbee60fbf0c8259d106e38e139d",
+      "path": "analysis/analysis/h91-polynomial-kernel-obstruction/replay.py",
+      "local": "sources/2032/replay.py",
+      "git_blob": "f98d3d47c7d82c2b6eef3ea502f816b01b95cd85",
+      "url": "https://github.com/Samsen879/a303656/blob/407e5d897f0efbbee60fbf0c8259d106e38e139d/analysis/analysis/h91-polynomial-kernel-obstruction/replay.py"
+    },
+    {
+      "pr": 2034,
+      "head": "afb4a93e0e01bf5e274768710c893144415ba139",
+      "path": "analysis/analysis/h91-rational-kernel-integrality/README.md",
+      "local": "sources/2034/README.md",
+      "git_blob": "bf934907a8b9774b5d6d2d64932c147bb9782b08",
+      "url": "https://github.com/Samsen879/a303656/blob/afb4a93e0e01bf5e274768710c893144415ba139/analysis/analysis/h91-rational-kernel-integrality/README.md"
+    },
+    {
+      "pr": 2034,
+      "head": "afb4a93e0e01bf5e274768710c893144415ba139",
+      "path": "analysis/analysis/h91-rational-kernel-integrality/protected.py",
+      "local": "sources/2034/protected.py",
+      "git_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523",
+      "url": "https://github.com/Samsen879/a303656/blob/afb4a93e0e01bf5e274768710c893144415ba139/analysis/analysis/h91-rational-kernel-integrality/protected.py"
+    },
+    {
+      "pr": 2034,
+      "head": "afb4a93e0e01bf5e274768710c893144415ba139",
+      "path": "analysis/analysis/h91-rational-kernel-integrality/replay.py",
+      "local": "sources/2034/replay.py",
+      "git_blob": "4adc42235b8035707b0f2779854ab1187bc56668",
+      "url": "https://github.com/Samsen879/a303656/blob/afb4a93e0e01bf5e274768710c893144415ba139/analysis/analysis/h91-rational-kernel-integrality/replay.py"
+    },
+    {
+      "pr": 2036,
+      "head": "105db45436c3239580515dfd484fc87ee2aad705",
+      "path": "analysis/analysis/d1-complementary-five-row-5301533/README.md",
+      "local": "sources/2036/README.md",
+      "git_blob": "2cb94ab8823b6a264e7084825261b187788d8041",
+      "url": "https://github.com/Samsen879/a303656/blob/105db45436c3239580515dfd484fc87ee2aad705/analysis/analysis/d1-complementary-five-row-5301533/README.md"
+    },
+    {
+      "pr": 2036,
+      "head": "105db45436c3239580515dfd484fc87ee2aad705",
+      "path": "analysis/analysis/d1-complementary-five-row-5301533/batch.cpp",
+      "local": "sources/2036/batch.cpp",
+      "git_blob": "6e7736adf7d2a184be9fee1d5b49ede42b9d6f34",
+      "url": "https://github.com/Samsen879/a303656/blob/105db45436c3239580515dfd484fc87ee2aad705/analysis/analysis/d1-complementary-five-row-5301533/batch.cpp"
+    },
+    {
+      "pr": 2036,
+      "head": "105db45436c3239580515dfd484fc87ee2aad705",
+      "path": "analysis/analysis/d1-complementary-five-row-5301533/five.py",
+      "local": "sources/2036/five.py",
+      "git_blob": "779a9d6ecee3516cab324a32c298b0bc4aac82e1",
+      "url": "https://github.com/Samsen879/a303656/blob/105db45436c3239580515dfd484fc87ee2aad705/analysis/analysis/d1-complementary-five-row-5301533/five.py"
+    },
+    {
+      "pr": 2036,
+      "head": "105db45436c3239580515dfd484fc87ee2aad705",
+      "path": "analysis/analysis/d1-complementary-five-row-5301533/joint.py",
+      "local": "sources/2036/joint.py",
+      "git_blob": "ea6eaa4e6635790b09f042b60842572f294d4ddc",
+      "url": "https://github.com/Samsen879/a303656/blob/105db45436c3239580515dfd484fc87ee2aad705/analysis/analysis/d1-complementary-five-row-5301533/joint.py"
+    },
+    {
+      "pr": 2036,
+      "head": "105db45436c3239580515dfd484fc87ee2aad705",
+      "path": "analysis/analysis/d1-complementary-five-row-5301533/q7.py",
+      "local": "sources/2036/q7.py",
+      "git_blob": "bb8337dadf4e87b2d304dc0f4c93c756766a6d7f",
+      "url": "https://github.com/Samsen879/a303656/blob/105db45436c3239580515dfd484fc87ee2aad705/analysis/analysis/d1-complementary-five-row-5301533/q7.py"
+    },
+    {
+      "pr": 2036,
+      "head": "105db45436c3239580515dfd484fc87ee2aad705",
+      "path": "analysis/analysis/d1-complementary-five-row-5301533/six.py",
+      "local": "sources/2036/six.py",
+      "git_blob": "292605c638829aeadadd84ed31dae4485714cb39",
+      "url": "https://github.com/Samsen879/a303656/blob/105db45436c3239580515dfd484fc87ee2aad705/analysis/analysis/d1-complementary-five-row-5301533/six.py"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417",
+      "path": "analysis/analysis/original_genus16_kummer_trace_wave201/theorem.md",
+      "local": "sources/1944/theorem.md",
+      "git_blob": "dec352be063b0ff91e64bd954d27374239f12a82",
+      "url": "https://github.com/Samsen879/a303656/blob/6a56d019fded8439dfdb6e48a10f8e3856c00417/analysis/analysis/original_genus16_kummer_trace_wave201/theorem.md"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417",
+      "path": "analysis/analysis/original_genus16_kummer_trace_wave201/rank7_theta_trace_corestriction.py",
+      "local": "sources/1944/rank7_theta_trace_corestriction.py",
+      "git_blob": "7530a61b5283e413bed35068d4fa7e9e0121039c",
+      "url": "https://github.com/Samsen879/a303656/blob/6a56d019fded8439dfdb6e48a10f8e3856c00417/analysis/analysis/original_genus16_kummer_trace_wave201/rank7_theta_trace_corestriction.py"
+    },
+    {
+      "pr": 2009,
+      "head": "e64dcf2b42957ec07996b9329e74fc1f03ea91fb",
+      "path": "analysis/analysis/septic-forced-negative-g-word/README.md",
+      "local": "sources/2009/README.md",
+      "git_blob": "3314975586c4b33fc9a91c295409fd825d906fd0",
+      "url": "https://github.com/Samsen879/a303656/blob/e64dcf2b42957ec07996b9329e74fc1f03ea91fb/analysis/analysis/septic-forced-negative-g-word/README.md"
+    },
+    {
+      "pr": 2024,
+      "head": "a6d35e7881e2931fa0fc9ec053e5051b75e8138e",
+      "path": "analysis/analysis/septic-global-two-square-denominator/README.md",
+      "local": "sources/2024/README.md",
+      "git_blob": "39bf04a3ef45d277e11982aed5595944478df15a",
+      "url": "https://github.com/Samsen879/a303656/blob/a6d35e7881e2931fa0fc9ec053e5051b75e8138e/analysis/analysis/septic-global-two-square-denominator/README.md"
+    },
+    {
+      "pr": 2025,
+      "head": "02f37da661b5aabe7299897462b2e6ee1d6a663f",
+      "path": "analysis/analysis/septic-odd-residual-signed-cubic-panel/README.md",
+      "local": "sources/2025/README.md",
+      "git_blob": "f75a543d54c6efe9922f63b12420ae8e93d49e26",
+      "url": "https://github.com/Samsen879/a303656/blob/02f37da661b5aabe7299897462b2e6ee1d6a663f/analysis/analysis/septic-odd-residual-signed-cubic-panel/README.md"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8",
+      "path": "analysis/analysis/h91-dyadic-depth-kernel-collisions/check.py",
+      "local": "sources/1885/check.py",
+      "git_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523",
+      "url": "https://github.com/Samsen879/a303656/blob/c9582011c51795b6a010044e40f196e0923026f8/analysis/analysis/h91-dyadic-depth-kernel-collisions/check.py"
+    },
+    {
+      "pr": 2027,
+      "head": "b7075e80e0883173092ab80053cfb136d918e35c",
+      "path": "analysis/analysis/d1-joint-repair-73-inert-11/README.md",
+      "local": "sources/2027/README.md",
+      "git_blob": "027223e383eaf8b9da48cee70b7d564ff33317ca",
+      "url": "https://github.com/Samsen879/a303656/blob/b7075e80e0883173092ab80053cfb136d918e35c/analysis/analysis/d1-joint-repair-73-inert-11/README.md"
+    },
+    {
+      "pr": 2027,
+      "head": "b7075e80e0883173092ab80053cfb136d918e35c",
+      "path": "analysis/analysis/d1-joint-repair-73-inert-11/five.py",
+      "local": "sources/2027/five.py",
+      "git_blob": "779a9d6ecee3516cab324a32c298b0bc4aac82e1",
+      "url": "https://github.com/Samsen879/a303656/blob/b7075e80e0883173092ab80053cfb136d918e35c/analysis/analysis/d1-joint-repair-73-inert-11/five.py"
+    },
+    {
+      "pr": 2027,
+      "head": "b7075e80e0883173092ab80053cfb136d918e35c",
+      "path": "analysis/analysis/d1-joint-repair-73-inert-11/six.py",
+      "local": "sources/2027/six.py",
+      "git_blob": "292605c638829aeadadd84ed31dae4485714cb39",
+      "url": "https://github.com/Samsen879/a303656/blob/b7075e80e0883173092ab80053cfb136d918e35c/analysis/analysis/d1-joint-repair-73-inert-11/six.py"
+    },
+    {
+      "pr": 2027,
+      "head": "b7075e80e0883173092ab80053cfb136d918e35c",
+      "path": "analysis/analysis/d1-joint-repair-73-inert-11/joint.py",
+      "local": "sources/2027/joint.py",
+      "git_blob": "ea6eaa4e6635790b09f042b60842572f294d4ddc",
+      "url": "https://github.com/Samsen879/a303656/blob/b7075e80e0883173092ab80053cfb136d918e35c/analysis/analysis/d1-joint-repair-73-inert-11/joint.py"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+MatrixCRT.lean: OK
+ProductCount.lean: OK
+Controls.lean: OK
+Audit.lean: OK
+Replay.lean: OK
+README.md: OK
+lean-toolchain: OK
+replay.sh: OK
+'JointCRT.join_split' depends on axioms: [propext]
+'JointCRT.split_join' depends on axioms: [propext]
+'JointCRT.scalar_eq_iff' depends on axioms: [propext]
+'JointCRT.matrix_join_split' depends on axioms: [propext]
+'JointCRT.matrix_split_join' depends on axioms: [propext]
+'JointCRT.reduce3_ops' depends on axioms: [propext]
+'JointCRT.reduce5_ops' depends on axioms: [propext]
+'JointCRT.det_reduce3' depends on axioms: [propext]
+'JointCRT.det_reduce5' depends on axioms: [propext]
+'JointCRT.decode_reduce3' depends on axioms: [propext]
+'JointCRT.decode_reduce5' depends on axioms: [propext]
+'JointCRT.norm_reduce3' depends on axioms: [propext]
+'JointCRT.norm_reduce5' depends on axioms: [propext]
+'JointCRT.constraints_iff' depends on axioms: [propext]
+'JointCRT.cartesian_length' depends on axioms: [propext]
+'JointCRT.mem_cartesian' depends on axioms: [propext, Quot.sound]
+'JointCRT.cartesian_unique' depends on axioms: [propext, Quot.sound]
+'JointCRT.filter_cartesian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointCRT.merge_member' depends on axioms: [propext, Quot.sound]
+'JointCRT.merge_unique' depends on axioms: [propext, Quot.sound]
+'JointCRT.merge_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointCRT.joint_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointCRT.matrices_once' depends on axioms: [propext, Quot.sound]
+'JointCRT.allJoint_once' depends on axioms: [propext, Quot.sound]
+'JointCRT.jointFiber_split' depends on axioms: [propext]
+'JointCRT.constrained_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointCRT.Controls.native206' depends on axioms: [propext]
+'JointCRT.Controls.native202' depends on axioms: [propext]
+'JointCRT.Controls.native206_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointCRT.Controls.native202_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointCRT.Controls.native86_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointCRT.Controls.primitive3' depends on axioms: [propext]
+'JointCRT.Controls.primitive5' depends on axioms: [propext]
+'JointCRT.Controls.primitive_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointCRT.Controls.native206_in_fiber' depends on axioms: [propext, Quot.sound]
+'JointCRT.Controls.native202_in_fiber' depends on axioms: [propext, Quot.sound]
+'JointCRT.Controls.primitive_iff' depends on axioms: [propext]
+PASS direct mod-15 enumeration of 50625 matrices
+PASS native filtered fibers 80, 16, 0
+PASS 2880 matrices with locally nonzero top rows at each fixed determinant

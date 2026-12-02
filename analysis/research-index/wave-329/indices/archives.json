@@ -1,0 +1,41 @@
+{
+  "D13_fixed_U_linked_slopes_13adic.zip": {
+    "file": "sources/2544/D13_fixed_U_linked_slopes_13adic.zip",
+    "sha256": "8f55ecc4f4918dd58c170077f5e61442e8c028e9904e857fcc20eb07ac4f87b2",
+    "members": {
+      "PROOF.md": "c5006a785ab93b41e3655b7dd9656f06c1e9864bc3e0bdeee9e7072c81c07e18",
+      "README.md": "8b2696dc8f098cfd0c50f1d7a15b8919f2f54c0cbeafddbf9ff0f7fd5979faf5",
+      "SHA256SUMS": "05b9253522450424802d6d937deacac017f2e3a553477c2656ba8b6522219493",
+      "axes.json": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88",
+      "compact_origin_certificate.py": "5fb789fa3101032aae095e337273e8fd9b17a96d58893e0e86c961705c38d15d",
+      "compact_stock.txt": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6",
+      "verify_axes.py": "f3093ab854e955aa8bd15d6e84f62e4d6536efb47d0397fef4ffb6de5869b364",
+      "verify_linked_slopes_13adic.py": "60f54da785f8887caf477af1d801cca7950eadaf8836b7e681c8bdfc1a012c61"
+    }
+  },
+  "D13_fixed_U_shallow_top_complement.zip": {
+    "file": "sources/2544/D13_fixed_U_shallow_top_complement.zip",
+    "sha256": "c686c22548706a5d53181d3f872c4e4558633696e5c46bac7bc1a76e72b8d88d",
+    "members": {
+      "PROOF.md": "e3d4269563ba8bc9530780d347db4d50360ef352b3b275c3a75ebdfe4ae629d8",
+      "README.md": "7e8fe9cbee34873f15ae589110412d82a07c36fbe9f63cc12a8be6ad02da2458",
+      "SHA256SUMS": "cd9fe296931e732f21d365f3416bea17f7e566e7a639b125b620d7f7b6dc6c7f",
+      "axes.json": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88",
+      "bridge_case.json": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6",
+      "shallow_case.json": "97a1a3291a8654d040e9718834e568912f3827c97cd428b5e2cc7861d343110c",
+      "verify_top_layer.py": "1f10c5926806393c185e5ad9565f4795238732184b6464d92fb98fb31eac5b5a"
+    }
+  },
+  "D13_fixed_U_common_order_bridge.zip": {
+    "file": "sources/2547/D13_fixed_U_common_order_bridge.zip",
+    "sha256": "47593b43b9001c0b91a80c76a91ccd1394d0e0c363806c3e520d0c57cd2a545e",
+    "members": {
+      "D13_fixed_U_linked_slopes_13adic.zip": "8f55ecc4f4918dd58c170077f5e61442e8c028e9904e857fcc20eb07ac4f87b2",
+      "D13_fixed_U_shallow_top_complement.zip": "c686c22548706a5d53181d3f872c4e4558633696e5c46bac7bc1a76e72b8d88d",
+      "PROOF.md": "239a1515df10f77649d8af4c5900fa768844032d6af0f54dc931dccfed9d1e3a",
+      "README.md": "d14ea2fd91de247b23fbd7f4ff2fe642d624a0bd6599d1767547ba96167dbdd9",
+      "SHA256SUMS": "3c12bebd7f0a18135c07d8b116b23298f3a7c9b8b213b74af9921799c50d30f6",
+      "verify_common_order_bridge.py": "e6e1114b4ef23d8281be51da0447d63d07b92d63b3dbf2e2d0900e8e5a645372"
+    }
+  }
+}

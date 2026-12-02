@@ -1,0 +1,144 @@
+{
+  "audited_heads": [],
+  "dependency_heads": [
+    {
+      "pr": 2063,
+      "head": "ade80b3df00823b1f638c37b96dda91706498397"
+    },
+    {
+      "pr": 2064,
+      "head": "a3464d3b0aeba194e59793c527b5a77b158a5b73"
+    },
+    {
+      "pr": 2060,
+      "head": "33075aeebf44e6392d59cb35d9ada86ae17f3936"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "record_head_refs": [
+    {
+      "pr": 1529,
+      "head": "dde725a74d7c85258f0a086ea28888298dd135af"
+    },
+    {
+      "pr": 1629,
+      "head": "f1834f55f37f11fee90d809ce113af5555fb6618"
+    }
+  ],
+  "accepted_asymptotic": {
+    "pr": 2060,
+    "head": "33075aeebf44e6392d59cb35d9ada86ae17f3936",
+    "overall_ppm": "224.201493278458",
+    "even_slice_ppm": "225.001243810654",
+    "odd_slice_ppm": "226.886520398753"
+  },
+  "accepted_effective": {
+    "pr": 2064,
+    "head": "a3464d3b0aeba194e59793c527b5a77b158a5b73",
+    "full_onset_exponent": 170,
+    "strict_full_ppm": "224.202354464165",
+    "inherited_other_effective_rows": {
+      "pr": 2057,
+      "head": "44316a4502ed45df8908caa74749ac0c0664dcf1",
+      "rates": [
+        [
+          174,
+          "full",
+          "224.202369437801"
+        ],
+        [
+          178,
+          "full",
+          "224.202168635953"
+        ],
+        [
+          196,
+          "even",
+          "225.001963952546"
+        ],
+        [
+          192,
+          "odd",
+          "226.887155599480"
+        ]
+      ]
+    }
+  },
+  "proof_edges": [
+    [
+      2060,
+      2064,
+      "per-seed joint inverse refund, inherited mean and physical multiplicities"
+    ],
+    [
+      2057,
+      2064,
+      "fixed periodic profile, shifted head, and actual-window budgets"
+    ],
+    [
+      "Wave 230",
+      "Hminus mod16",
+      "unique mod-4 row and sign-scoped exact witness"
+    ]
+  ],
+  "git_ancestry_edges": [],
+  "results": {
+    "2063": "verified actual Boolean norm-pair lower bound on stated fixed-M moving labels",
+    "2064": "verified strict finite actual-window cap, not a zero rate",
+    "Hminus": {
+      "mask": [
+        "ffff",
+        "8fd6",
+        "9710",
+        "18c6"
+      ],
+      "low_patterns": [
+        [
+          0,
+          0
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          20,
+          0
+        ],
+        [
+          27,
+          1
+        ]
+      ],
+      "mod16_classes": 33554432
+    },
+    "Hplus": "unresolved",
+    "literal_C_T": "UNKNOWN"
+  }
+}

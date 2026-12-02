@@ -1,0 +1,22 @@
+{
+  "id": "pr-1717",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1717/verify.py",
+    "sources/1717/verify_frozen.py",
+    "sources/1717/verify_nine.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.192973,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1717.stdout",
+    "sha256": "d01ab8bc1752d4f81ebeea6c7b3cf8eb58c448f335a622e06aceb7fbce3c46ee"
+  },
+  "stderr": {
+    "path": "receipts/pr-1717.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

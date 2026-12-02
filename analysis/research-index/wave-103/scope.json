@@ -1,0 +1,106 @@
+{
+  "wave": 103,
+  "priority": [
+    367,
+    356,
+    693,
+    "765\u2013774"
+  ],
+  "best": {
+    "pr": 1464,
+    "head": "e77824bdbf86e2c0d1175545f5f57a15c7c1f218",
+    "state": "open draft at pin",
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883760290295,
+    "each_mod216_numerator": 227576254883171,
+    "worst_slices": [
+      35,
+      143
+    ],
+    "slices": 216,
+    "eligibility_lists": 114,
+    "phases": 36,
+    "seed_addresses_per_slice": 3220063,
+    "improvements": 156,
+    "reduced_slices": 159,
+    "new_total": "15641421317531544207558399",
+    "max_slice": "73280987802786772131906",
+    "incremental_reduction": "13513706914306",
+    "baseline": {
+      "pr": 1454,
+      "head": "e7d1dd2a005b94fd5c7ad0e39f3054ce0fdde30f",
+      "row_file": "baseline-1454-slices.json",
+      "sha256": "9b0a6294411374fa9a803bdda8c286cc37918120886d8477c4ab09b0bc7161e4"
+    },
+    "executable_inputs": [
+      1454,
+      1447,
+      367,
+      1174,
+      1185
+    ],
+    "proof_inputs": [
+      212,
+      1448,
+      1455
+    ],
+    "finite_threshold": false,
+    "scope": "Actual integer exception limsup on X<n<=2X and each fixed residue modulo 216",
+    "physical_address_keys": 146
+  },
+  "five_marker": {
+    "pr": 1465,
+    "head": "2675acab942e39fe40e855d8ae8f5b58517d5a36",
+    "state": "open draft at pin",
+    "scope": "three actual winners",
+    "all_five_four_marker_choices": true,
+    "global_cap": false,
+    "rows": [
+      [
+        566731091,
+        11,
+        [
+          0,
+          5
+        ],
+        2334244403,
+        2336877449,
+        61176304
+      ],
+      [
+        511407899,
+        35,
+        [
+          0,
+          3
+        ],
+        2470820420,
+        2473689351,
+        66212761
+      ],
+      [
+        657836027,
+        35,
+        [
+          0,
+          9
+        ],
+        2470817933,
+        2473687093,
+        66218046
+      ]
+    ],
+    "adjacent_identity": "pointwise 1-m+(m-1)_+, arbitrary number of markers",
+    "numerical_control": [
+      9387,
+      388,
+      42,
+      9041
+    ],
+    "proof_inputs": [
+      357,
+      1448,
+      1454
+    ]
+  }
+}

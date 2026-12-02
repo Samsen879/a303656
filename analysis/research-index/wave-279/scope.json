@@ -1,0 +1,39 @@
+{
+  "wave": 279,
+  "publication": "local independent audit for #787",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "priority_prs": [367, 356, 693, "765–774"],
+  "2342": {
+    "head": "44805280456228a4caa32824da7bd8452514b7ab",
+    "status": "both physical-window theorems independently verified",
+    "denominator": "floor(2X)-floor(X)",
+    "s66": {
+      "domain": "every real X>=2^(2^66)",
+      "Z": "37*2^59",
+      "H3": 3481000000,
+      "H5": 1000000,
+      "independent_tail_upper_ceiling_at_1e24": 2879644237,
+      "payment_ticks": 755123149,
+      "strict_ppm": "224.202340129559"
+    },
+    "s67": {
+      "domain": "every real X>=2^(2^67)",
+      "Z": "19*2^61",
+      "H3": 1444000000,
+      "H5": 1225000000,
+      "independent_tail_upper_ceiling_at_1e24": 2946466828,
+      "payment_ticks": 697870091,
+      "strict_ppm": "224.202282876501"
+    },
+    "evidence_edges": [2059, 2138, 2214, 2219, 2284],
+    "endpoint_reserve_ticks": 2,
+    "old_cube_enumeration_repeated": false,
+    "prospective_joint_prime_power_filter_used": false
+  },
+  "other_records": {
+    "asymptotic_pr": 2060,
+    "s69": {"pr": 2219, "strict_ppm": "224.202035273588"}
+  },
+  "open": ["optimal onset", "global zero rate", "pointwise conjecture", "literal rank-7 C/T", "H91 tenth"],
+  "remote_writes": false
+}

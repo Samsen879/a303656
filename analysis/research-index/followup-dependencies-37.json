@@ -1,0 +1,30 @@
+{
+  "previous": "followup-dependencies-36.json",
+  "edges": [
+    {
+      "from": 1099,
+      "to": 1101,
+      "type": "mathematical_premise",
+      "scope": "3d pencil at 5^60000, new mixed denominator restricted quadratic model"
+    },
+    {
+      "from": 1100,
+      "to": 1103,
+      "type": "mathematical_premise",
+      "scope": "fixed leftover 7 projection obstruction survives growing 3-adic depth"
+    },
+    {
+      "from": 1100,
+      "to": 1104,
+      "type": "mathematical_continuation",
+      "scope": "growing inert-prime support true first-moment acceptance; covariance open"
+    },
+    {
+      "from": 1098,
+      "to": 1102,
+      "type": "mathematical_comparison",
+      "scope": "cross projection cancels odd parts rather than equal-depth rejection"
+    }
+  ],
+  "not_git_ancestry": true
+}

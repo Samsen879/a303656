@@ -1,0 +1,107 @@
+{
+  "audited_heads": [],
+  "dependency_heads": [
+    {
+      "pr": 1548,
+      "head": "635fd6d6e473fec8aa9da730e89c61599eefafb4"
+    },
+    {
+      "pr": 1592,
+      "head": "27496280c675f3af9ed72a1aeb078505c6a8a8a2"
+    },
+    {
+      "pr": 1629,
+      "head": "f1834f55f37f11fee90d809ce113af5555fb6618"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "record_head_refs": [
+    {
+      "pr": 1529,
+      "head": "dde725a74d7c85258f0a086ea28888298dd135af"
+    },
+    {
+      "pr": 1629,
+      "head": "f1834f55f37f11fee90d809ce113af5555fb6618"
+    }
+  ],
+  "status": "candidate independently reviewed, pending root audit and publication; no best-bound promotion",
+  "proof_edges": [
+    [
+      1548,
+      "P6",
+      "inherited effective spectral input and smooth/rough remainder"
+    ],
+    [
+      1629,
+      "P6",
+      "physical window comparison and effective incumbent"
+    ]
+  ],
+  "input_edges": [
+    [
+      1592,
+      "P6",
+      "remote-pinned 216 scores matched staged file"
+    ]
+  ],
+  "git_ancestry_edges": [],
+  "results": [
+    {
+      "scope": "full",
+      "s": 174,
+      "loss_ticks": 542353726,
+      "cap_ppm": "224.202369437801"
+    },
+    {
+      "scope": "full stronger",
+      "s": 178,
+      "loss_ticks": 341551878,
+      "cap_ppm": "224.202168635953"
+    },
+    {
+      "scope": "each even slice",
+      "s": 196,
+      "loss_ticks": 338540976,
+      "cap_ppm": "225.001963952546"
+    },
+    {
+      "scope": "each odd slice",
+      "s": 192,
+      "loss_ticks": 348839564,
+      "cap_ppm": "226.887155599480"
+    }
+  ],
+  "scope_limits": [
+    "the package scripts were never executed",
+    "inherited support and variance gates, independently rebuilt marker minima",
+    "physical selector counts and slopes reaggregated from supplied ledgers, not fully regenerated",
+    "fixed window theorem candidate, not finite prefix or Boolean correlation"
+  ]
+}

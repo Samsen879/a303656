@@ -1,0 +1,7 @@
+PASS #2825 positive-definite rational stationary point, exact contact, triangle vertices
+PASS #2825 directed full-triangle optimum [0.000031255556441, 0.000031255556442]; nonnegative triangle equals best axis
+PASS #2825 directed support increment 0.000193858928017; within-class floor 86.1586154199%; distinct-third surplus 0.000004183511158
+PASS #2822 exact mod25 tagged collision 1/320 vs 1/1280
+PASS #2829 both finite label, lattice, total-variation, prefix and tail ledgers at the stated large real cut
+PASS #2829 integer label counts, dyadic block counts, harmonic surcharge scaled 1e12 and rounded down [(1141715, 1013, 2940184076091), (1141719, 1013, 2940173767345)]
+SCOPE #2829 analytic C_epsilon is unpriced; the harmonic surcharge alone exceeds the frozen directed drop

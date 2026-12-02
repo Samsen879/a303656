@@ -1,0 +1,5 @@
+PASS #2830 independent exact 3-by-3 compression, both directions, five quadratic coefficients, candidate and replay value
+PASS #2834 mod-141941 negative control, physical cut 0 1135544 mod-13 shared cap 13/36
+PASS #2834 mod-141941 negative control, physical cut 1135544 2271089 mod-13 shared cap 97/276
+PASS #2834 same frozen weights, R=4096, T=floor(sqrt U)+1, k=4 and exact physical W
+PASS #2834 new upper bounds 0.000797406970 / 0.000797532160; >4700-fold arithmetic reduction; no onset

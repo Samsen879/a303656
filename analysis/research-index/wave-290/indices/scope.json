@@ -1,0 +1,16 @@
+{
+  "wave": 290,
+  "index_pr": {"number": 787, "observed_head": "f141d920f29da335af94902dcba660cb255e34f3"},
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "point": {"s": 63, "Z": 2594073385365405696, "H3": 1225000000, "H5": 1000000, "retained_5_17": [26, 14]},
+  "earlier_verified": {"strict_ppm": "224.203038063908", "payment_ticks": 1453057498, "denominator": "floor(2X)-floor(X)"},
+  "existing_tighter": [
+    {"s": 64, "strict_ppm": "224.202489201373", "audit_wave": 289},
+    {"s": 65, "strict_ppm": "224.202242748242", "pr": 2384, "head": "75c52451f57643be7a2be85b3c7004308b422262"}
+  ],
+  "tail_ceilings_at_1e24": [4741069701, 4739400856, 4741652487],
+  "matching_s64": {"conditional_tail_at_1e24": 243749979, "payment_ticks": 904194963, "next_tick": 904194964, "proved_at_s63": false},
+  "2390": {"head": "0988ab2bafd552088ca88094f7b1b6049eba6cca", "scope": "shared-row extension in previously proved critical-strip ranges", "full_boolean": false},
+  "priority_prs": [367, 356, 693, "765–774"],
+  "remote_writes": false
+}

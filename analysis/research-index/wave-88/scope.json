@@ -1,0 +1,41 @@
+{
+  "wave": 88,
+  "anchor_787": "c72bf422ff0470177e149cec561a605b006781a0",
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_bound": {
+    "source_pr": 1185,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883775765992,
+    "each_mod216_numerator": 227576280560369,
+    "status": "unchanged"
+  },
+  "claims": [
+    {
+      "pr": 1387,
+      "head": "1c982836da4b5683264c2ac459255d872d6ddae5",
+      "scope": "Primes <=500000, p not 1 mod 8, omitting 3, for the literal frozen Pell progression",
+      "candidate_count": 5180,
+      "equal_order_count": 70,
+      "positions": 314,
+      "period_bit_length": 27178,
+      "digest": "3c5a8ce4af87b17251fb61dd093a9730197b7dd9a3fbc29859bcbf34f396575d",
+      "general": "exact order necessary on the described CRT class; equality requires further local checking",
+      "open": "Covering by arbitrary finite panels of larger primes"
+    },
+    {
+      "pr": 1385,
+      "head": "b6ac8ef1d5482dd0f4bd12192e40198122616659",
+      "domain": "Original fixed mod-1512 cell, original prime box, distinct labels, true norm cofactor; small complete inert part D square, S<K, and largest inert prime <=m/K",
+      "proof": "Exact row identities independently replayed; analytic absolute bounds independently re-derived using Selberg and actual labels, unconditional in the stated sector",
+      "large_square": "O(Y^(-1/4))+o(1) uniform",
+      "moving_cut": "O(1/log X)+o(1)",
+      "repeated_rough": "o(1)",
+      "open": "Signed mean of the resulting rough kernel and full Boolean mixed moment"
+    }
+  ]
+}

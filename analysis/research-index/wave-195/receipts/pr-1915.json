@@ -1,0 +1,21 @@
+{
+  "id": "pr-1915",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1915/joint_power.py",
+    "sources/1915/h91_crossphase.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 20.2744,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1915.stdout",
+    "sha256": "0a30cf131b4400dc64d66e4c84d124b7e8e65c172b4b4903ab5010aa5b344b26"
+  },
+  "stderr": {
+    "path": "receipts/pr-1915.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

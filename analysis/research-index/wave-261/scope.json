@@ -1,0 +1,24 @@
+{
+  "wave":261,
+  "predecessor":260,
+  "audited_heads":{
+    "2208":"fa6b291ebb65291bbbb120656569456d04495863",
+    "2204":"ef3cd820c59c868ec2452d6875523d780340beff"
+  },
+  "M1":{
+    "baseline":"21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "archive_sha256":"02be91f7e76103346812abc443721ae5b8983769c0c2aefc780e23940ee6ad55",
+    "manifest_sha256":"816773f92636644272b14d55924856ed7be35d50bdd803a01bc27f2c5ada9042",
+    "files":136,"onset_log2":"2^70","strict_ppm":"224.202350191918",
+    "payment_ticks":[765185499,765185508],
+    "AP_distribution_checks":32,
+    "scope":"every real X on stated half-line; actual whole-window integer denominator",
+    "dependencies":[166,327,1548,2057,2059,2138]
+  },
+  "2208":{"digits":88152,"height_ratio_floor_1e18":1372835111331906903,"U_tag":2228068315,
+          "rows":7,"physical_valuations":49,"inert_tests":42,"proof_scope":"literal D=1 coordinate witness"},
+  "2204":{"bands":108,"pools":96,"ticks":783904668,"scope":"separate s75 band calculation and exact gate replay"},
+  "historical_priority":[367,356,693,"765–774"],
+  "best_asymptotic_pr":2060,
+  "open":["smaller sufficient onset","pointwise conjecture","global zero rate","literal C/T","H91 tenth","full true Boolean pair estimate"]
+}

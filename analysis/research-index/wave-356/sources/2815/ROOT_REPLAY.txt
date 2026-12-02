@@ -1,0 +1,3 @@
+Rows [0,1232) and [1232,2469) exactly 2469 / 473174391 / gcd1.
+Packed fixtures 0,1231,1232,2468 only. Omit 1232 -> open null gcd with missing [1232,1233).
+Both cold folds and public prereq refreeze pass.

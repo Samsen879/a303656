@@ -1,0 +1,39 @@
+{
+  "wave":259,
+  "predecessor":258,
+  "audited_heads":{
+    "2181":"27d4ae9e33bab59dcfd5d139e68f0b7846b558bb",
+    "2186":"258bf186dfca91993be821e9ab7716cf8f9b84d0",
+    "2193":"cdbd05d34fb9800dea0734b0c98103e35389c902",
+    "2190":"c5b1bdd2e022df377cc4345cf5b1a5e23a5097b0"
+  },
+  "archive":{
+    "pr":2138,
+    "head":"4bbe1026c11baefb0046abb09367da3cc0f48341",
+    "manifest_sha256":"0c2bdc29f116359eb7f7ae07d38b55a12820f7e851ab8a2d9d9969e40f50e667",
+    "files":12,
+    "inherited_wave":258
+  },
+  "dependencies":{
+    "2181":{"proof":[2138,2177],"replay":"all inert cores, disjoint bands, exact grid ceilings"},
+    "2186":{"proof":[2138,2181],"replay":"complete-to-literal raw overlap, short mass at logZ=50.8, three exact ticks"},
+    "2193":{"proof":[2138,327,2186],"replay":"raw bill retained, unclipped martingale, independent tilted panel and three exact ticks"},
+    "2190":{"proof":["Granville–Shao Cor. 7.1","Granville–Koukoulopoulos Thm. 1"],"scope":"all inert-squarefree signed d=e=1 terms on the fixed native cell for 2α1<β0 and β1<1"}
+  },
+  "controls":{
+    "2181":{"cores":32296486,"core_mass_ticks":9582433514834,"short_mass_at_51_13_lower":"15.571632726739","passing_ticks":784379618,"adjacent_failing_ticks":784744738},
+    "2186":{"short_mass_at_50_8_lower":"15.523766871203","payment_ticks":783532513,"adjacent_test_ticks":786716743,"pure_s75":862623018,"pure_s75_without_signed":775076160},
+    "2193":{"panel_B":"2^34","tilted_mass_upper":174,"ordinary_mass_upper":14,"panel_variance_coefficient":36,"payment_ticks":781957879,"adjacent_test_ticks":785387582,"pure_s75":829877690,"pure_s75_gap":45446299,"room":784431391},
+    "2190":{"fixture_n":1420476748665713339219,"fixture_v":21201145502473319659,"ineligible_v":21201145525863218879,"projection_test_modulus":1848}
+  },
+  "effective":{
+    "earliest_verified":{"pr":2193,"onset_log2":"141*2^68","whole_window_ppm_strict_upper":"224.202366964289"},
+    "2186":{"onset_log2":"75*2^69","whole_window_ppm_strict_upper":"224.202368538923"},
+    "2181":{"onset_log2":"1335*2^65","whole_window_ppm_strict_upper":"224.202369386028"},
+    "later_tighter":[{"pr":2177,"onset_log2":"11*2^72","whole_window_ppm_strict_upper":"224.202366534310"},{"pr":2138,"s76_ppm":"224.202358692674","s77_ppm":"224.202201611838"}]
+  },
+  "best_asymptotic_pr":2060,
+  "historical_priority":[367,356,693,"765–774"],
+  "protected_h91":"9/47/e73",
+  "open":["pure s75 actual onset","pointwise conjecture","global zero rate","full true Boolean pair estimate","literal C/T","H91 tenth"]
+}

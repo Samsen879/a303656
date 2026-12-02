@@ -1,0 +1,101 @@
+{
+  "wave": 153,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1725": {
+      "head": "f48ad00c14bf6ec8a676d6fafbbbe0e26c7e076e",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "exact integral equivalence and Gaussian extraction conditional on a square discriminant",
+      "primitive_charts": 18,
+      "small_control_k": "1/5",
+      "small_control_two_square": [
+        -19,
+        15
+      ],
+      "independent_square_cases": 620,
+      "independent_even_S_cases": 160,
+      "literal_square_discriminant": "UNKNOWN"
+    },
+    "1726": {
+      "head": "de9b5eba88bab0ad8b6cbc7808cc530d03f4a44f",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "conditional arbitrary finite-panel local positivity under mixed order classes",
+      "slices_mod216": [
+        71,
+        179
+      ],
+      "combined_block_budget": "8885/9016",
+      "toy_prime": 55903,
+      "toy_simultaneous_wieferich": false,
+      "toy_order": [
+        3993,
+        9317
+      ],
+      "toy_root_hits": [
+        1,
+        0
+      ],
+      "integer_zero_rate": "open"
+    },
+    "1728": {
+      "head": "b980649229d287c37b49b221a9a112a9a68f6f93",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "common finite primitive local solvability across the 18 charts",
+      "same_finite_existence": true,
+      "counts_can_differ": true,
+      "independent_lift_panels": 72,
+      "positive_control_global_charts": [
+        6
+      ],
+      "negative_control_modulus": 49,
+      "literal_two_squares": "UNKNOWN"
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1725,
+      "to": 1721,
+      "head": "f3d135b90b48c4f46b50f9062ca1e313ee864b7a",
+      "kind": "mathematical",
+      "scope": "same literal witness and strict displacement bound"
+    },
+    {
+      "from": 1726,
+      "to": 1723,
+      "head": "8a065331095b6d68db7f6432045c4584c1eee80c",
+      "kind": "mathematical",
+      "scope": "earlier single-block classes and ordinary repair"
+    },
+    {
+      "from": 1726,
+      "to": 1684,
+      "head": "0e4be2b37fc484d6853b79b950c81901f709e3b6",
+      "kind": "mathematical",
+      "scope": "separate fixed-array Haar consequence via finite absorption"
+    },
+    {
+      "from": 1728,
+      "to": 1725,
+      "head": "f48ad00c14bf6ec8a676d6fafbbbe0e26c7e076e",
+      "kind": "mathematical",
+      "scope": "18 oriented primitive equations"
+    }
+  ],
+  "git_ancestry_audited": false,
+  "retained_asymptotic": 1529,
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}

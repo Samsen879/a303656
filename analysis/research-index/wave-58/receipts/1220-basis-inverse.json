@@ -1,0 +1,25 @@
+{
+  "id": "1220-basis-inverse",
+  "argv": [
+    "timeout",
+    "300s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "sources/1220/basis-inverse.py",
+    "16",
+    "inputs/basis16.txt"
+  ],
+  "cwd": ".",
+  "wall_seconds": 2.177498,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1220-basis-inverse.stdout",
+    "sha256": "c1617298c338fd83145fceb0e405041bd638c6425b1456e3872e3b074a8eb3de"
+  },
+  "stderr": {
+    "path": "receipts/1220-basis-inverse.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

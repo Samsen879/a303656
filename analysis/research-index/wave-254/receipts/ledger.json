@@ -1,0 +1,20 @@
+{
+  "id": "ledger",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "s75-ledger.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.038933,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/ledger.stdout",
+    "sha256": "a7ea4d0363cb0467a4f416db2bb00a203e8e5f4cf718ccfabd1496a1a473e77d"
+  },
+  "stderr": {
+    "path": "receipts/ledger.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

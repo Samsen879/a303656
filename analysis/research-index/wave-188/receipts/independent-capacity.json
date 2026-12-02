@@ -1,0 +1,20 @@
+{
+  "id": "independent-capacity",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-capacity.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.06626,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-capacity.stdout",
+    "sha256": "b58a4543e0355109937560e149d7afee6a08fcda113b4fa01290fff2d2122f8e"
+  },
+  "stderr": {
+    "path": "receipts/independent-capacity.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

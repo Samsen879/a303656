@@ -1,0 +1,133 @@
+{
+  "repository": "Samsen879/a303656",
+  "anchor": {
+    "pr": 787,
+    "head": "b6714128dcf7dfc1a68ab61c95226543f09ac376"
+  },
+  "sources": [
+    {
+      "pr": 1363,
+      "head": "bb84c1e0876f11bb623c92847b61e522798db320",
+      "git_blob": "27ff4f965d9c54eea8ddde522f486cb04bd830cc",
+      "repository_path": "analysis/r12_cofactor_large_sieve_complement/README.md",
+      "local": "sources/pr-1363/README.md"
+    },
+    {
+      "pr": 1363,
+      "head": "bb84c1e0876f11bb623c92847b61e522798db320",
+      "git_blob": "67efa0db56614ef8e625ca968d8a4b932f28dc0c",
+      "repository_path": "analysis/r12_cofactor_large_sieve_complement/verify.py",
+      "local": "sources/pr-1363/verify.py"
+    },
+    {
+      "pr": 1366,
+      "head": "4d0f1b7f56e607285d61231b24e43e9198eb0052",
+      "git_blob": "bcaf9f61e078af51bb9cbec049037cac075572f2",
+      "repository_path": "analysis/r12_conductor_average_near_root/README.md",
+      "local": "sources/pr-1366/README.md"
+    },
+    {
+      "pr": 1366,
+      "head": "4d0f1b7f56e607285d61231b24e43e9198eb0052",
+      "git_blob": "d4227e6cedb5394cab444c17e621ae354f14f4fb",
+      "repository_path": "analysis/r12_conductor_average_near_root/verify.py",
+      "local": "sources/pr-1366/verify.py"
+    },
+    {
+      "pr": 1356,
+      "head": "eb3597d892e0127ee07605cee99a1417219cb24d",
+      "git_blob": "1ea5b17c9eacf1cd7dc37461b7327a9c657a0698",
+      "repository_path": "analysis/r12_prime_window_hard_short_divisor_main/README.md",
+      "local": "sources/pr-1356/README.md"
+    },
+    {
+      "pr": 1359,
+      "head": "41015e056f27c94e59a21ab74e36f7bf4bd1fdb9",
+      "git_blob": "b6b8a7d4b26cd81b1372a1e64c1cc3ea0dd112fc",
+      "repository_path": "analysis/r12_moving_complement_divisor_slice/README.md",
+      "local": "sources/pr-1359/README.md"
+    },
+    {
+      "pr": 1345,
+      "head": "d867fa608feb89f353cf4d4aeb8b96caf9ca3203",
+      "git_blob": "efe1b07aff1f8d5d2749a13e3d1bc3b4e7262535",
+      "repository_path": "analysis/r12_signed_lower_sector_negative_cross/README.md",
+      "local": "sources/pr-1345/README.md"
+    },
+    {
+      "pr": 1329,
+      "head": "96410585712a8c8cd1a7bb2a8a39d4fbbba4d4f6",
+      "git_blob": "e2fb60e9847c4806967ec335d0bcfc2920a24d4e",
+      "repository_path": "analysis/r12_signed_divisor_pair_energy/README.md",
+      "local": "sources/pr-1329/README.md"
+    },
+    {
+      "pr": 1315,
+      "head": "aee90928fde726dfc6d19faafc5ed3eec56d4364",
+      "git_blob": "6b92e726060b664a73504efcb68acb2728aada13",
+      "repository_path": "analysis/r12_actual_boolean_conditional_martingale/README.md",
+      "local": "sources/pr-1315/README.md"
+    },
+    {
+      "pr": 1305,
+      "head": "88bb9ba900baea7dd1416ca1fc5d25d4890f9f0c",
+      "git_blob": "6359f2260ac9d356f35d694e4782d78599672bcb",
+      "repository_path": "analysis/r12_soft_weight_positive_proportion/README.md",
+      "local": "sources/pr-1305/README.md"
+    }
+  ],
+  "edges": [
+    [
+      1363,
+      1359,
+      "math",
+      "moving complementary endpoints and the 1/4 normalization"
+    ],
+    [
+      1363,
+      1356,
+      "math",
+      "uniform signed local factor and fixed-H comparison"
+    ],
+    [
+      1366,
+      1363,
+      "math",
+      "previous address/large-sieve estimate and narrower certified slice"
+    ],
+    [
+      1366,
+      1356,
+      "math",
+      "same local factor and calibrated ramp"
+    ],
+    [
+      1366,
+      1345,
+      "math",
+      "actual P box, restricted v sub-boxes and their fixed CRT limits"
+    ],
+    [
+      1366,
+      1329,
+      "math",
+      "calibrated projection concentration"
+    ],
+    [
+      1366,
+      1305,
+      "audit math",
+      "true-pair inert tail used in Wave 81"
+    ],
+    [
+      1345,
+      1315,
+      "math",
+      "E from the frozen CRT profile"
+    ]
+  ],
+  "git_ancestry": {
+    "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "relationship": "Both audited drafts are separate one-commit children of this base."
+  }
+}

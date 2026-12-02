@@ -1,0 +1,157 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline_pr": 787,
+  "baseline_head": "33b752dd3f924969b9fe3e6617ff58f7231bc944",
+  "source_map": "source-map.json",
+  "independent_light_runs": "receipts/light-runs.json",
+  "pell": {
+    "prs": [
+      848,
+      851,
+      855
+    ],
+    "status": "cover-specific proof and finite local controls",
+    "dyadic_cover_survivors": [
+      2,
+      10
+    ],
+    "inherited_negative_gates_replayed": 47,
+    "literal_raw_plus10_veto": {
+      "k": 0,
+      "prime": 302851,
+      "valuation": 1
+    },
+    "chart_veto": {
+      "p": 1319,
+      "modulus": 659,
+      "classes": [
+        52,
+        161
+      ]
+    },
+    "literal_raw_plus2_veto_at_1319": {
+      "k": 52,
+      "valuation": 1
+    },
+    "even_valuation_control": 660370,
+    "even_valuation_control_period": 1146502499,
+    "open": [
+      "protected +2/+10 witnesses",
+      "raw integer norm at k=660370",
+      "global rational point of a locally soluble moving cover"
+    ]
+  },
+  "residual": {
+    "prs": [
+      847,
+      852
+    ],
+    "status": "necessary residue obstructions",
+    "no_simultaneous_axis_marks": [
+      103,
+      131,
+      151
+    ],
+    "inverse_shallow_depth_d": [
+      1,
+      11
+    ],
+    "inverse_words": 2037443,
+    "inverse_outer_allowed": 433672,
+    "inverse_uniformly_excluded": 1603771,
+    "projection_minimum": 113,
+    "projected_control_cofactor": 22,
+    "projected_control_depth": 2875661,
+    "projected_control_modulus": 5569200,
+    "open": [
+      "actual normalized inverse residue",
+      "feasibility at B=113",
+      "ordinary-height target existence"
+    ]
+  },
+  "boolean": {
+    "prs": [
+      849,
+      850,
+      854
+    ],
+    "status": "asymptotic packet deletion, orthogonal positive components and convergent fixed-modulus projection",
+    "base_conductor": 105840,
+    "axes_normalization": "sqrt(log X)/M_X",
+    "axis_constants": "kappa_H=5*K*J_H/21; kappa_L=K*J_L/21",
+    "positive_component_bounds_divided_by_kappa_H_kappa_L": {
+      "11": "1/2722500",
+      "11x23": "2/53247486875"
+    },
+    "open": [
+      "orthogonal signed remainder",
+      "aggregate signed covariance",
+      "pi/2 improvement"
+    ]
+  },
+  "p18": {
+    "pr": 853,
+    "p17_chart_exhaustion_pr": 845,
+    "status": "exact finite count on one specified source chart",
+    "index": 14,
+    "j": 9,
+    "twist": 1,
+    "x0": 1,
+    "labels": [
+      1740,
+      1722,
+      1688,
+      1362
+    ],
+    "alpha": [
+      1,
+      47,
+      9,
+      0
+    ],
+    "first_key": [
+      8,
+      10,
+      3,
+      0,
+      5
+    ],
+    "center": [
+      41,
+      32,
+      3,
+      0,
+      5
+    ],
+    "intersection": [
+      6,
+      2
+    ],
+    "p16_blocks": 21,
+    "p17_nonintersection_blocks_extinct": 20,
+    "p17_roots_formula": "10*11^41",
+    "branches": 10,
+    "roots_per_branch_formula": "11^43",
+    "liftable_p17_roots": "37404343444773513889164757053633818566810",
+    "roots": "6024006916124219185363873288244780114003317310",
+    "ledger_sha256": "871990a2dcae546c7fa7a008a26e4c9737775b2e5f54bdda80346039ff8697f3",
+    "dense_evidence": [
+      "published fixed-head transcript",
+      "parent attests independent full ten-branch replay with matching ledger SHA-256"
+    ],
+    "independent_this_wave": [
+      "original-coordinate 33-row positive and negative controls",
+      "receipt lines, slopes, and count arithmetic"
+    ],
+    "open": [
+      "11^19",
+      "infinite lift",
+      "other source charts and the global index14/j9 count"
+    ]
+  },
+  "a303656_record_pr": 367,
+  "a303656_limsup_bounds": {
+    "window": "224885250841757/10^18",
+    "fixed_mod216_slice": "227577731963248/10^18"
+  }
+}

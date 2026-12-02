@@ -1,0 +1,28 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline_pr": 787,
+  "baseline_head": "3dfbe5baca3f7497d6eb182a8394b3795621aa61",
+  "source_map": "source-map.json",
+  "light_runs": "receipts/light-runs.json",
+  "results": {
+    "913":{"scope":"opaque interval-product quotient recovery","precision_exponent_sum_gt":"2^414 on at least one side","rank7":"UNKNOWN"},
+    "914":{"scope":"matched interior rectangle with post-Cauchy-Schwarz indicator","conductor":"each of the four single primes","saving":"H(E/c)^2 X^-1/250 on representative box","open":"crossing rectangles, zero frequency, mixed conductors and global Type II"},
+    "915":{"scope":"near-turning complementary ordinary-height sector inside two critical disks","inverse_ribbon_half_width":50,"control_target":302288487620,"open":"native enumeration, separate small-k case, existence"},
+    "916":{"scope":"fixed polynomial gcd probes from three-square witnesses; seven literal probes give unit gcds","rank7":"UNKNOWN"},
+    "917":{"scope":"same matched interior rectangle","conductors":["K1","K2"],"saving":"H(E/c)^2 (log X)^-A for arbitrary fixed A","open":"cross-side and global Type II"},
+    "918":{"scope":"cross-side ell1*ell2","result":"three background components canceled with log savings","open":"two moving divisibility conditions with original signed weights"},
+    "919":{"scope":"primitive perpendicular lattice exact equivalence and Gaussian recovery","first_pivots":[86,76,83],"rank7":"UNKNOWN"},
+    "920":{"scope":"inverse cycles in specified critical disks and central V^2*T<=10^6*g^3 region","cycle_candidate_cap":1,"center_target_cap_all_signed_cofactors":1,"control_target":3113314,"open":"actual native magnitude and full leaf"},
+    "921":{"scope":"large gcd in the true cross-side core","absolute_bound":"H(E/c)^2 X^epsilon/Z","open":"signed average on small gcd"},
+    "922":{"scope":"opposite squared ideals above 3 relate the three literal lattice classes","rank7":"UNKNOWN"},
+    "923":{"scope":"near short ratios in representative small-gcd box, including nonzero deviations","parameters":{"B":"X^.100","T":"X^.150","Z":"X^.060"},"absolute_saving":"H(E/c)^2 X^-1/100","open":"signed complement with true weights"}
+  },
+  "preserved": {
+    "367":{"window_limsup":"224885250841757/10^18","fixed_mod216_slice_limsup":"227577731963248/10^18"},
+    "356":{"physical_row_coverage":"348499/348511","audited_phase_target_pairs":"4788/4788","scope":"finite common CRT parent, original joint 5/29 and finite wings"},
+    "693":{"audit_parents":19487171,"first_complete_extinction":"11^11","scope":"fixed index76 seed; #345 frozen ledger used, independent full regeneration unfinished"},
+    "765_774":"Original PR scopes and certificates retained in anchored initial index.",
+    "911":{"precision":16,"charts_covered":11,"charts_at_named_p13_key":211,"roots_per_chart":"31*11^39","ledger_sha256":"d14dfd2a569ff2ee047c237dac1a371cdc7cf1c8c0d3a861cd49655485ca1083","status":"prior publisher dense replay and wave-12 raw controls passed"}
+  },
+  "pending": {"j9_deeper_eleven":"parent independent replay in progress; no success recorded","j9_other_200":"parent independent replay in progress; no success recorded"}
+}

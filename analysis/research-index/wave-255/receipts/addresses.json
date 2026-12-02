@@ -1,0 +1,21 @@
+{
+  "id": "addresses",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "addresses-independent.py",
+    "/workspace/shared/a303656_web2_1125/N6/evidence/n6"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.526707,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/addresses.stdout",
+    "sha256": "a1a99155b00e118220af243bf520cbf5911a28616f8a8937bb5a45c170b394f3"
+  },
+  "stderr": {
+    "path": "receipts/addresses.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

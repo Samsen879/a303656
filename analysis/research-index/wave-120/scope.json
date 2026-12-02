@@ -1,0 +1,64 @@
+{
+  "wave": 120,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1568": {
+      "head": "a282681cb5074c9c661148806dddf17e9f5cdd1d",
+      "conditions": [
+        "0<|j|<=eta Z^(1/3)",
+        "b^2|j|<=eta^3 Z"
+      ],
+      "sign_checks": [
+        181,
+        -699
+      ],
+      "old_box": {
+        "b": "999999999999999989",
+        "j": 9,
+        "congruence_only": true,
+        "inert_factor_of_r": 3
+      },
+      "integer_coverage": "O(sqrt(Z))",
+      "uncovered_rational_nonslope": "Omega(sqrt(Z)) lower bound",
+      "scope": "fixed h and compact range; no witness decision"
+    },
+    "1570": {
+      "head": "0155da9e8987db279fc98d9f25f44f226682d66a",
+      "scope": "event-local true-window first moment",
+      "fixed_slice_requirement": "sg measurable modulo Q_a, e.g. 216 divides Q_a",
+      "native_event_cost_ticks": [
+        36861865407,
+        32162731251,
+        36763307341,
+        30648521541
+      ],
+      "refund_tick": 3538261849,
+      "numerical_ppm_update": false
+    }
+  },
+  "retained_finite": {
+    "pr": 1560,
+    "head": "376fa9986285fa1a6bc3cbc0725478ebe3096f89",
+    "overall_ppm": "224.21",
+    "fixed_mod216_ppm": "226.89",
+    "threshold": "2^(Q^4), Q=2^(2*w^2), w=2^400"
+  },
+  "dependencies": {
+    "1560": [
+      "wave-117"
+    ],
+    "1568": [
+      1563
+    ],
+    "1570": [
+      208,
+      1534
+    ]
+  },
+  "tenth_positive": "open"
+}

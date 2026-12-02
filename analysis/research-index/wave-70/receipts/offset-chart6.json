@@ -1,0 +1,24 @@
+{
+  "id": "offset-chart6",
+  "argv": [
+    "timeout",
+    "330",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "motion-audit.py",
+    "6"
+  ],
+  "cwd": ".",
+  "wall_seconds": 79.162138,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/offset-chart6.stdout",
+    "sha256": "f8d083e3f9abc83d4eee7e777e010cdac0fa6a914c0618c9ad2dee808408e2eb"
+  },
+  "stderr": {
+    "path": "receipts/offset-chart6.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

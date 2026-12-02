@@ -1,0 +1,20 @@
+{
+  "id": "certificate-controls",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "certificate-controls.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 12.903238,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/certificate-controls.stdout",
+    "sha256": "ac6469386c66b9e1dece386fa24e361fca2ba1c32ebdd6302b89a9e6e7db46c2"
+  },
+  "stderr": {
+    "path": "receipts/certificate-controls.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

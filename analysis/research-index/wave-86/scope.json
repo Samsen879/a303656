@@ -1,0 +1,75 @@
+{
+  "wave": 86,
+  "anchor_787": "02d49aa93a4d49e43c3a08abb1d7c377282d72b8",
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_bound": {
+    "source_pr": 1185,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883775765992,
+    "each_mod216_numerator": 227576280560369,
+    "status": "unchanged"
+  },
+  "claims": [
+    {
+      "pr": 1380,
+      "head": "b39df5d6bd19b53208cd101753025298aff9c88f",
+      "scope": "All row differences divisible by T, original cubic support and coefficient bounds, nonzero T slice with real quadratic maximal gcd of high degree two, native ordinary height and positive multiplier.",
+      "analytic": "Open-low-set globalization and gcd division force rank five versus rank at most three; reduced support stage works for either sign of D.",
+      "controls": {
+        "original_target": 1131,
+        "changed_third_low_square": "z²",
+        "restoring_original_error": "R*(w²-z²)"
+      },
+      "open": "High-degree-one quadratics, cubic gcd and row differences not all divisible by T."
+    },
+    {
+      "pr": 1379,
+      "head": "c6d2c564f14d58ae19b109a04fb15f93bb6a1550",
+      "scope": "Globally integer-valued on Z_p^d, p prime >=5, degree <=p+1, r_i>=1; output as a function modulo p^(p+2) using deterministic value queries.",
+      "count": "W+E+h+binom(h,2)",
+      "source_cases": [
+        78,
+        47,
+        22,
+        88
+      ],
+      "independent_extra_cases": [
+        {
+          "p": 5,
+          "radii": [
+            1,
+            6
+          ],
+          "E": 1,
+          "count": 8
+        },
+        {
+          "p": 5,
+          "radii": [
+            7,
+            1
+          ],
+          "E": 1,
+          "count": 7
+        },
+        {
+          "p": 5,
+          "radii": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "E": 0,
+          "count": 200
+        }
+      ],
+      "native_claim": false
+    }
+  ]
+}

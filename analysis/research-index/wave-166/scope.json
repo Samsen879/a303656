@@ -1,0 +1,194 @@
+{
+  "wave": 166,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1788": {
+      "head": "7f3655cf935e7e40ddaaca6b3ecf0a7f9948943d",
+      "status": "verified true divisibility antichain and guarded exact certificate",
+      "small_counts": [
+        313638,
+        1627,
+        4,
+        0
+      ],
+      "large_counts": [
+        67839,
+        321,
+        0
+      ],
+      "new_Fano_rows": 0
+    },
+    "1789": {
+      "head": "42b6d5ef50b9fecdadd47598e48813c59154e2d5",
+      "status": "verified actual window-matched pointwise parity obstruction and progression sieve",
+      "hidden_primes": [
+        [
+          6947,
+          6983
+        ],
+        [
+          83,
+          291983
+        ]
+      ],
+      "open": [
+        "actual signed finite-branch pair average"
+      ]
+    },
+    "1790": {
+      "head": "1c04e1216feb73e143fe54ba984afd9f4b552047",
+      "status": "verified coupled cyclotomic characters and two fixed all-height families excluded",
+      "literal_prime": 669637,
+      "original_C": "UNKNOWN"
+    },
+    "1791": {
+      "head": "53eadbfe6d0d6a59ab72b6b17abf3dafde4fba6d",
+      "status": "frozen whole verifier replay and actual-coset proof review; no second full enumeration",
+      "active_split_primes": 543,
+      "smooth_cutoff": 400000,
+      "excluded_suborbit_prime": 65267,
+      "frozen_positives": 9,
+      "frozen_negatives": 47
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1788,
+      "to": 1776,
+      "head": "5fe5eb9ebc3a32c25d7a5a4c068c55a3ad8e8b99",
+      "kind": "mathematical",
+      "scope": "actual coordinates and oriented Cornacchia"
+    },
+    {
+      "from": 1788,
+      "to": 1780,
+      "head": "38be41ee48066ba4f70f3c3d229f8cd2134753cc",
+      "kind": "mathematical",
+      "scope": "seven complete physical roots"
+    },
+    {
+      "from": 1788,
+      "to": 1784,
+      "head": "6d1c3ec70568ef0290b3536e747bd16bafd7be3a",
+      "kind": "mathematical",
+      "scope": "late-row decoder"
+    },
+    {
+      "from": 1789,
+      "to": 1774,
+      "head": "032b298c55a94cfb487944c96f76c9ff4de5f30a",
+      "kind": "mathematical",
+      "scope": "native pair upper sieve"
+    },
+    {
+      "from": 1789,
+      "to": 1787,
+      "head": "e61f96387cd602d85f6259ab4e3137bc4be09dd4",
+      "kind": "mathematical",
+      "scope": "square extraction progression"
+    },
+    {
+      "from": 1790,
+      "to": 1773,
+      "head": "c7549ee251bf823c4407f8a0e66197a43ffb9b20",
+      "kind": "mathematical",
+      "scope": "literal squareclass split"
+    },
+    {
+      "from": 1790,
+      "to": 1777,
+      "head": "13736e858c0bd11a36979db900726252b33ba4e4",
+      "kind": "mathematical",
+      "scope": "literal 669637 support and dyadic gate"
+    },
+    {
+      "from": 1790,
+      "to": 1786,
+      "head": "1e5698304e66fbc0214faf7b398a4a311213c240",
+      "kind": "mathematical",
+      "scope": "literal primitive Pythagorean descent"
+    },
+    {
+      "from": 1791,
+      "to": 1717,
+      "head": "c972c9a8812e44acecabd4c681f4ed5fe4a4e1c4",
+      "kind": "fixed replay input",
+      "scope": "frozen track"
+    },
+    {
+      "from": 1791,
+      "to": 1751,
+      "head": "187533823b2f02b30b00e483fdbb379cc853268b",
+      "kind": "mathematical",
+      "scope": "literal W"
+    },
+    {
+      "from": 1791,
+      "to": 1758,
+      "head": "ca2c5174dcec85cd410a5e023f46185c52e71c65",
+      "kind": "mathematical",
+      "scope": "exact coset and phase orders"
+    },
+    {
+      "from": 1791,
+      "to": 1785,
+      "head": "81e7c741df56d7b5ca98fdc4558bc1f007b5b249",
+      "kind": "mathematical",
+      "scope": "common Jacobi and old actual panel"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "prs": [
+        1784,
+        1788
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1787,
+        1789
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1786,
+        1790
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "retained_asymptotic": {
+    "pr": 1529,
+    "caps_ppm_overall_fixed": [
+      "224.202027299178",
+      "226.886965867679"
+    ]
+  },
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}

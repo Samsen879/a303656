@@ -1,0 +1,18 @@
+ancestor {"ancestors": 16, "example": [[[398, 214, 38, 7, 5], [0, 0], [80, 50, 8, 0, 0], [15, 1, 0, 0, 0, 0], [9, 0, 0, 0], [61, 0, 9, 0, 0, 0, 0]], [[8, 4, 4, 6, 6, 1, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0]], [4, 5], [10, 5, 10, 2, 2, 4, 5, 0, 0, 0, 0], 1, [6, 6, 1]], "exception": [[398, 214, 38, 7, 5], [0, 0], [66, 30, 6, 0, 0], [8, 1, 0, 0, 0, 0], [10, 0, 0, 0], [39, 0, 6, 0, 0, 0, 0]], "passing_blocks": 3146, "screen_sha256": "fcf3e0155de574c708f5b6a47552dbb8525496c3c399a48e382a25663fa0fc40", "screens": 176, "synthetic_partial_zero_count": 242}
+k52 {"charts": 211, "key": [2, 5, 5, 7, 5], "old_address_sha256": "30848cf8f59dda76cf390bae6b114fef6356c2cbf286aeb39f7fbd8e72de1785", "p13": 5365010670994083680571408360947409261, "p14": 958293096518990851705873941043511054191, "sha256": "696946f4ce8f4597866c404a5c108b596f98db12d237a38c343cadeea4889124"}
+original [{"V": [19762113054, 648101272, 121276853, 23627336, 2272759], "V_mod_11": [2, 5, 5, 7, 5], "alpha": [1, 47, 9, 0], "children": 0, "modulus_power": 14, "nonzero_digits": [[14, 6], [15, 7]], "physical_sha256": "c0c4d499eb7b8c6882f4a9b4925aa6e92b3ef83fa3a906a41c871036585030c5", "ranks": [27, 28], "zero_gradient_rows": [14, 15]}, {"V": [20778989068, 648101272, 121276853, 23627336, 501198], "V_mod_11": [2, 5, 5, 7, 5], "alpha": [1, 47, 9, 0], "children": 161051, "modulus_power": 14, "nonzero_digits": [], "physical_sha256": "fc9e869aef8d66586c6b5102af41020c3f54af7512096b658348f28f61998076", "ranks": [27, 27], "zero_gradient_rows": []}]
+g2 staged originals [{"V": [12035345269, 285823169, 53481796, 10440129, 188292], "V_mod_11": [2, 5, 5, 7, 5], "alpha": [1, 47, 9, 0], "children": 0, "modulus_power": 14, "nonzero_digits": [[14, 5], [15, 8], [28, 10]], "physical_sha256": "3100c3568b63a8dd04d031c2b90bc2f90fe570cdc551e39a8341bdb18f4a5c9e", "ranks": [27, 28], "zero_gradient_rows": [14, 15, 28]}, {"V": [790397142878, 8475236027, 1585837170, 309543538, 5604131], "V_mod_11": [2, 5, 5, 7, 5], "alpha": [1, 47, 9, 0], "children": 161051, "modulus_power": 14, "nonzero_digits": [], "physical_sha256": "3f4414fff4b4f8cbffb3ffda20430665715e4028c39112d1a873fd8268ff49e9", "ranks": [27, 27], "zero_gradient_rows": []}]
+hybrid {"orders": [3, 5, 9, 11, 15, 21], "uniform_mass": "1042/10395", "unit_lane_fraction": "521/3465"}
+kernel {"depth": 4, "energy": "48/49", "full_limit": "48/49", "p": 7, "valuation": 0}
+kernel {"depth": 4, "energy": "384/343", "full_limit": "384/343", "p": 7, "valuation": 1}
+kernel {"depth": 4, "energy": "2736/2401", "full_limit": "2736/2401", "p": 7, "valuation": 2}
+kernel {"depth": 4, "energy": "19200/16807", "full_limit": "19200/16807", "p": 7, "valuation": 3}
+kernel {"depth": 3, "energy": "120/121", "full_limit": "120/121", "p": 11, "valuation": 0}
+kernel {"depth": 3, "energy": "1440/1331", "full_limit": "1440/1331", "p": 11, "valuation": 1}
+kernel {"depth": 3, "energy": "15960/14641", "full_limit": "15960/14641", "p": 11, "valuation": 2}
+cylinder {"label_residue": 8, "positive": 2458, "slice": 10, "zero": 4474}
+cylinder {"label_residue": 4, "positive": 5198, "slice": 14, "zero": 7214}
+posterior {"E_A2": "15143/571725", "alarms": 0, "decoupled": "15143/571725", "fibers": 77, "q": 11, "refinement_values": 539, "slice": 10}
+posterior {"E_A2": "146617/5526549", "alarms": 0, "decoupled": "1316095/49738941", "fibers": 133, "q": 19, "refinement_values": 931, "slice": 10}
+posterior {"E_A2": "15143/571725", "alarms": 0, "decoupled": "15143/571725", "fibers": 77, "q": 11, "refinement_values": 539, "slice": 14}
+posterior {"E_A2": "146579/5526549", "alarms": 0, "decoupled": "1316095/49738941", "fibers": 133, "q": 19, "refinement_values": 931, "slice": 14}

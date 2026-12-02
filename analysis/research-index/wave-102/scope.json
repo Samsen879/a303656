@@ -1,0 +1,101 @@
+{
+  "wave": 102,
+  "priority": [
+    367,
+    356,
+    693,
+    "765\u2013774"
+  ],
+  "best": {
+    "pr": 1454,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883760290489,
+    "each_mod216_numerator": 227576254883743
+  },
+  "claims": [
+    {
+      "pr": 1456,
+      "head": "5a214d95550c151866768f4adf7a1d187ea1379b",
+      "baseline_pr": 1451,
+      "native_J": 78013467072450,
+      "total_groups": 4846,
+      "one_index_per_group": true,
+      "integer_candidates": 0,
+      "boxes": [
+        [
+          "small",
+          954,
+          2312
+        ],
+        [
+          "B661",
+          2519,
+          3307
+        ],
+        [
+          "B101",
+          351,
+          3959,
+          117
+        ],
+        [
+          "B197",
+          479,
+          3970,
+          94
+        ],
+        [
+          "B257",
+          543,
+          3976,
+          90
+        ]
+      ],
+      "b401": {
+        "J": 24,
+        "delta": 745058059692383,
+        "counts": [
+          7257806,
+          2,
+          1,
+          0
+        ],
+        "excluded_middle_C": "-14901161193841645"
+      },
+      "open": "Unrestricted ordinary-height native three-label target."
+    },
+    {
+      "pr": 1453,
+      "head": "e57141b9f7e4037af3de5b2054d418d462643bd8",
+      "dependencies": [
+        213,
+        1400
+      ],
+      "relative_kummer_groups": [
+        "(Z/125)^3",
+        "(Z/49)^3"
+      ],
+      "intersection": "L\u2229J=F",
+      "denominator_population": "Primes split completely in F with p=3 mod 4, gcd(p-1,2M)=350, eta in G_p^7",
+      "counts": [
+        3840,
+        288,
+        48
+      ],
+      "mixed": 4176,
+      "conditional_prime_density": "4176/937890625",
+      "additional_outer_nonempty_condition": "4176/19189625",
+      "index_density_claim": false,
+      "numeric_control": {
+        "p": 271847185751,
+        "branches": [
+          4,
+          0
+        ],
+        "outer_roots": 2,
+        "actual_roots": 0,
+        "mixed": false
+      }
+    }
+  ]
+}

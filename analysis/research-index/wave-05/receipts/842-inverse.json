@@ -1,0 +1,14 @@
+{
+  "name": "842-inverse",
+  "argv": [
+    "timeout",
+    "45s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "sources/842/check_inverse_residues.py"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 0.057
+}

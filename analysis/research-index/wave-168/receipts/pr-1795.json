@@ -1,0 +1,20 @@
+{
+  "id": "pr-1795",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1795/verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.032962,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1795.stdout",
+    "sha256": "d2695c0212de047e1e5e7ba351d6883c5653f06d3d75f36e92a3692fc7d32c50"
+  },
+  "stderr": {
+    "path": "receipts/pr-1795.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

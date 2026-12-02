@@ -1,0 +1,119 @@
+{
+  "wave": 158,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1742": {
+      "head": "bef6eb44190124961a17d465e071209ac060f88d",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "conditional half-class certificate and primitive reconstruction with square content",
+      "literal_half_coefficient_bits": 418,
+      "known_denominator_prime": 39929,
+      "inert_residue": 26585,
+      "control_recoveries": [
+        [
+          4,
+          5
+        ],
+        [
+          35,
+          56
+        ]
+      ],
+      "literal_half_class": "UNKNOWN",
+      "literal_T": "UNKNOWN"
+    },
+    "1750": {
+      "head": "5c80a0bbc09d5fa9101e25abf4681c7202795f29",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "true-window multiplicity-preserving all inert high-tail moment and thresholded zero transfer",
+      "slices_mod216": [
+        71,
+        179
+      ],
+      "control_X": 131072,
+      "control_H": 500,
+      "control_rows": [
+        [
+          303,
+          25,
+          5
+        ],
+        [
+          303,
+          41,
+          13
+        ]
+      ],
+      "first_order_retained": true,
+      "truncated_count_low_tail": "open",
+      "new_global_cap": false
+    },
+    "1751": {
+      "head": "187533823b2f02b30b00e483fdbb379cc853268b",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "all-height integer normalized equivalence for every even positive Z",
+      "auxiliary_positive_Z": 1188,
+      "auxiliary_x_w_s_t": [
+        155,
+        146,
+        8663,
+        8160
+      ],
+      "phase205_p": 1439,
+      "phase205_valuation": 1,
+      "phase205_Z_mod_p_squared": 1847142,
+      "phase205_W_mod_p_squared": 397164,
+      "norm_square_frozen_tenth": "open"
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1750,
+      "to": 1323,
+      "kind": "comparison",
+      "scope": "earlier restricted valuation-error bridge; current proof uses actual windows and all inert primes"
+    },
+    {
+      "from": 1750,
+      "to": 1560,
+      "kind": "comparison",
+      "scope": "retained true-integer bounds are independent of this thresholded bridge"
+    },
+    {
+      "from": 1751,
+      "to": "sources/1751/verify_frozen.py",
+      "kind": "frozen_replay_input",
+      "scope": "literal Pell progression, 48 named rows and e73"
+    },
+    {
+      "from": 1751,
+      "to": "sources/1751/verify_nine.py",
+      "kind": "frozen_replay_input",
+      "scope": "nine existing positive integer identities and 47 negative blocks"
+    },
+    {
+      "from": 1742,
+      "to": 1725,
+      "head": "f48ad00c14bf6ec8a676d6fafbbbe0e26c7e076e",
+      "kind": "mathematical_and_comparison",
+      "scope": "same literal C witness and primitive versus ordinary coordinate extraction"
+    }
+  ],
+  "git_ancestry_audited": false,
+  "retained_asymptotic": 1529,
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}

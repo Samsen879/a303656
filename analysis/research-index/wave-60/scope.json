@@ -1,0 +1,214 @@
+{
+  "index_anchor": "7282f936821c0e06f9d646c20ed1a87274ea6b74",
+  "pr_heads": {
+    "213": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+    "367": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+    "1187": "560804f8f2eeae956db3e53719b70c3d4423c588",
+    "1202": "24b98b4009dd3ce32e7c61235ccdedc3be0b14dc",
+    "1227": "4b1b75c0fa0277bd32c7f2de12d661acbd72b9f1",
+    "1230": "ae1f5419f30792e312b6e22451c14d4f2a390200",
+    "1231": "3eb30c928d444e14992c7613c44db4c4571bde92",
+    "1232": "d20e193c0445c60402ac6ad795ef017c37d7b704",
+    "1233": "2f8f410f009d18d522ab2570ad570356510a0bf4",
+    "1234": "f70b58aa513248825975f1fe406ba1f7f09af705",
+    "1235": "f4d46b8270bd259d9f92406904f82aa5f3e1ee52",
+    "1236": "eda2fd017a7c981d1f031e34a9ff9a67806f0e42",
+    "1237": "8506bd5f8d2c616d6337f5b4c686f6c5b01eac12"
+  },
+  "dependencies": [
+    {
+      "from": 367,
+      "to": 1237,
+      "kind": "mathematical",
+      "role": "fixed seed periods and uniform starter lower bound"
+    },
+    {
+      "from": 1202,
+      "to": 1237,
+      "kind": "mathematical",
+      "role": "private CRT order block method"
+    },
+    {
+      "from": 1232,
+      "to": 1237,
+      "kind": "mathematical",
+      "role": "retained core, finite extinction and conditional entry equivalence"
+    },
+    {
+      "from": 1231,
+      "to": 1236,
+      "kind": "mathematical",
+      "role": "Pell unit, t+2 square packet and old progression"
+    },
+    {
+      "from": 213,
+      "to": 1236,
+      "kind": "fixed_input_for_independent_check",
+      "role": "original unit and three original gate residues"
+    },
+    {
+      "from": 1227,
+      "to": 1233,
+      "kind": "mathematical",
+      "role": "first ball and 21-node carry combination"
+    },
+    {
+      "from": 1187,
+      "to": 1233,
+      "kind": "mathematical",
+      "role": "first chart/domain and original base positive control"
+    },
+    {
+      "from": 771,
+      "to": 1233,
+      "kind": "fixed_input",
+      "role": "rankzero_sixth.py and its repository relative evaluator data"
+    },
+    {
+      "from": 1230,
+      "to": 1234,
+      "kind": "mathematical",
+      "role": "pure allocation, projections and final rank obstruction"
+    },
+    {
+      "from": 1234,
+      "to": 1235,
+      "kind": "comparison",
+      "role": "adjacent assumptions; no joint complete native classification"
+    }
+  ],
+  "git_compare": [
+    {
+      "base_pr": 1232,
+      "head_pr": 1237,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1202,
+      "head_pr": 1237,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1231,
+      "head_pr": 1236,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1227,
+      "head_pr": 1233,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1187,
+      "head_pr": 1233,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1230,
+      "head_pr": 1234,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1234,
+      "head_pr": 1235,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "claims": {
+    "1233": {
+      "status": "complete finite coefficient replay plus partial independent raw transverse evaluations",
+      "physical_balls": 23,
+      "additional_balls": 22,
+      "selected_chart": "2f9780f7c818d35ec2dcd3328c319f8b78c7cf88e5cd41e27c85396cb79b1b2f",
+      "same_quotient_address_multiplicity": 4,
+      "all_p16_positive": true,
+      "first_empty_exponent": 17,
+      "raw_sample_count": 132,
+      "raw_sample_ball_count": 6,
+      "center_generation_replayed": false,
+      "whole_chart": false
+    },
+    "1234": {
+      "status": "scoped formal proof and finite leading-form tests",
+      "scope": "homogeneous Y-affine irreducible early rows, v^2|R, positive x^2 coefficient, nonsquare branch"
+    },
+    "1235": {
+      "status": "scoped formal proof and finite leading-form tests",
+      "scope": "unaligned reducible Y-affine early rows, original bounded native model when anchor reads x, unbounded formal statement for x-independent anchor"
+    },
+    "1236": {
+      "status": "common actual integer progression and exact four negative gates",
+      "offset": 2,
+      "progression": [
+        "91826586756062007552",
+        "164752620771587045080"
+      ],
+      "t_divisible_by": 28224,
+      "all_sixteen_mod_p_squared_values_replayed": true,
+      "gate_primes": [
+        103,
+        2467,
+        4259,
+        163
+      ],
+      "replacement": {
+        "from": 563,
+        "to": 103
+      },
+      "full_47_gates": false
+    },
+    "1237": {
+      "status": "conditional inverse moments, exact finite obstruction and weighted continuation",
+      "first_half_capacity_obstruction_since": 96,
+      "first_cutoff": 631,
+      "terminal_core": [
+        43,
+        127,
+        211,
+        631
+      ],
+      "terminal_min_capacity": "4/7",
+      "order_independence": "first block intersection theorem and exhaustive 15 terminal subsets",
+      "starter_s0_lower": "82/315 in the original five-row model, all phases and targets",
+      "core631_lower": "42991616/10150725585",
+      "open": [
+        "complete prefix same quantitative threshold",
+        "infinitely many qualifying cutoffs",
+        "integer transfer"
+      ]
+    }
+  },
+  "priority_evidence_scope": "Inherited unchanged for #367, #356, #693 and #765–774.",
+  "best": {
+    "historical_367": {
+      "overall_numerator": 224885250841757,
+      "every_mod216_slice_numerator": 227577731963248
+    },
+    "inherited_1185": {
+      "overall_numerator": 224883775765992,
+      "every_mod216_slice_numerator": 227576280560369
+    },
+    "denominator": "1000000000000000000"
+  }
+}

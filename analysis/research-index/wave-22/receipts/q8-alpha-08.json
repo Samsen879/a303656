@@ -1,0 +1,24 @@
+{
+  "alpha": 8,
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "-u",
+    "q8_resume.py",
+    "--input-root",
+    "../../..",
+    "phase",
+    "--alpha",
+    "8",
+    "--output",
+    "q8-checkpoints"
+  ],
+  "exit_code": 0,
+  "timeout_seconds": 85,
+  "wall_seconds": 6.989797,
+  "stdout_sha256": "c8af78c64149bcf1b93335d57102d15305aed02ac5d53dcff0ce595af36c2f51",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "checkpoint_sha256": "ef28e7837baf8cd3448fb410f68074c3465e6b60b96deeb6ea476c5ad9557083"
+}

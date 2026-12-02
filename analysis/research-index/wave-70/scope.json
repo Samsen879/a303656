@@ -1,0 +1,121 @@
+{
+  "index_anchor": "7987f401d5838d23cd60efd6e22ae6d993960d3f",
+  "drafts": [
+    {
+      "pr": 1292,
+      "head": "464030207cd2f3e1cab183ec2a1da009b22ba1c0",
+      "branch": "research/r12-integer-semiprime-defect-second-moment",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    },
+    {
+      "pr": 1293,
+      "head": "c7b625e16a4896206a1cbe47c14af7f3a8578a66",
+      "branch": "research/r12-k57-eleven-zero-chart-transport",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    }
+  ],
+  "dependencies": [
+    {
+      "from": 1289,
+      "to": 1292,
+      "kind": "mathematical",
+      "head": "4433a1968168111cc6e9b8aaa41b43b7a9f291e1",
+      "role": "exact two-inert-prime defect and same actual target law; no imported source"
+    },
+    {
+      "from": 1257,
+      "to": 1293,
+      "kind": "executable_frozen_input",
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "role": "frozen original coordinates, raw evaluator and coefficient pipeline; manifest matched"
+    }
+  ],
+  "git_compare": [
+    {
+      "base_pr": 1289,
+      "head_pr": 1292,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1257,
+      "head_pr": 1293,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "claims": {
+    "1292": {
+      "status": "proof audited; frozen and independent literal controls",
+      "cutoff": "sqrt(X)/4",
+      "target_cells": {
+        "parent": "X<n<=2X, n=11 mod216",
+        "children": "add n=a mod7 for any one fixed a=0,...,6"
+      },
+      "factorial_moment": "E[E_X*(E_X-1)] = O(1)",
+      "probability": "P(S_X>=K and T_X=0) <= O(1)/(K*(K-1)), uniformly in integer K>=2 for the eight fixed cells",
+      "finite_sieve_divergence_proved": false,
+      "moving_modulus_proved": false,
+      "K1_proved": false
+    },
+    "1293": {
+      "status": "finite coefficient/physical-motion evidence; see receipt-index.json for replay coverage",
+      "system": {
+        "chart_index": 14,
+        "j": 9,
+        "twist": 1,
+        "physical_key": "K5(7)",
+        "scope": "eleven designated zero-address images only"
+      },
+      "ambient_keys": 14641,
+      "ambient_at18": 7986,
+      "actual_reached_keys": 14551,
+      "actual_at18_live_keys": 7937,
+      "actual_at19_live_keys": 0,
+      "seventh_zero_address": {
+        "zero_based_index": 6,
+        "reached": 1241,
+        "at18": 677,
+        "ambient_missing": 90,
+        "ambient_live_missing": 49
+      },
+      "numerical_raw_controls": 11,
+      "exhaustive_per_key_original_raw_replay": false,
+      "whole_K5_7_proved": false,
+      "integer_Gram_proved": false,
+      "replay": {
+        "all_11_numeric_transports": true,
+        "all_11_original_parameter_motion": true,
+        "all_11_raw_representatives": true,
+        "per_reached_key_raw_evaluation": false,
+        "seventh_offset": [
+          0,
+          0
+        ],
+        "seventh_sigma": 4
+      }
+    }
+  },
+  "priority_evidence_scope": "Inherited unchanged for #367, #356, #693 and #765\u2013774.",
+  "best": {
+    "historical_367": {
+      "overall_numerator": 224885250841757,
+      "every_mod216_slice_numerator": 227577731963248
+    },
+    "inherited_1185": {
+      "overall_numerator": 224883775765992,
+      "every_mod216_slice_numerator": 227576280560369
+    },
+    "denominator": "1000000000000000000"
+  }
+}

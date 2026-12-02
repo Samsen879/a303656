@@ -1,0 +1,20 @@
+{
+  "id": "factor-independent",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "factor_independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 99.446137,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/factor-independent.stdout",
+    "sha256": "507cbee591727c3772c3d1cbaa12c021aa058dda31af350cc10d16f83b5a497f"
+  },
+  "stderr": {
+    "path": "receipts/factor-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

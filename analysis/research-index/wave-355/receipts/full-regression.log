@@ -1,0 +1,102 @@
+Wave 355 offline regression on the immutable sources and supplied ZIP receipts
+No native engine was run. All exit statuses below were zero.
+=== Independent arithmetic: exact bounds, native sample and complete/omission folds ===
+PASS #2810 independent ordered occurrence enumeration [898, 5912, 3654, 9312, 960] repeat 1200 / 960; pair control 7308
+PASS #2810 auxiliary native 12-label cuts [[108295, 648448, 427392, 1150272, 142848], [1105683, 7688256, 4727616, 21614208, 6753792]]
+PASS signed cover ledger 67 excluded / 5 empty / 2 open; #2818 only [0,960) of (1,1)
+PASS both signs exact finite denominators, bounds, 27-rule cover and stock orders
+PASS #2808 22 signed receipts / 3898884 addresses, 13 local reads, tags, physical hashes and modular atoms
+PASS #2811 fold 2469 473179263 1 [] 322e793b01c7425d4dd783f49299423cd29eca58303bf5df33d47e4c086f6b05
+PASS #2811 fold 2468 472988093 None [[1232, 1233]] d6beaf837e05971438742b7bd17cbf8a679a6855ef2b9f7782610527da3ec7dc
+PASS #2811 exact denominator 751523345253473997563299418129 index/u/e bounds [0, 517429804303189] [8053430344943689971615862769, 8226630297288346811272322513] [6052340913597920907742166707503343907943305716684014739201, 6182504721181719693056491108288894273165246310735327038177] index denominator 517429804303190 affine span (u,E) 173199952344656839656459744 130163807583798785314324400785550365221940594051312298976
+=== Separate published offline comparators ===
+AUDITED_BYTES_AND_NUMERICAL_ATOMS 22 [(1, 1948753), (17, 1950131)] 3898884
+PASS pinned #2808 projection bytes (timing estimate only)
+PASS pinned #2811 reference complete 322e793b01c7425d4dd783f49299423cd29eca58303bf5df33d47e4c086f6b05 41b041cd1ae7bf71942b37d98f3ef30c313a0418691f7dfeb7085719e834438f
+PASS pinned #2811 reference omission1232 d6beaf837e05971438742b7bd17cbf8a679a6855ef2b9f7782610527da3ec7dc 287cc6cadb809aa48c9b73f9d0899a1ba251ca626a4dfaf977a26120e37e6eaf
+=== Lean 4.28.0 cold compile, complete axiom audit, and executable fixture ===
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Weighted.lean: OK
+Partition.lean: OK
+Fourth.lean: OK
+Patterns.lean: OK
+Coefficients.lean: OK
+Contraction.lean: OK
+LabelQuartic.lean: OK
+Controls.lean: OK
+Audit.lean: OK
+Replay.lean: OK
+README.md: OK
+replay.sh: OK
+lean-toolchain: OK
+REUSED-CUBE.sha256: OK
+Weighted.lean: OK
+Partition.lean: OK
+'LabelCube.pointwise_partition' depends on axioms: [propext]
+'LabelCube.repeated_placements' depends on axioms: [propext]
+'LabelCube.distinct_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelCube.exactlyTwo_3' depends on axioms: [propext, Quot.sound]
+'LabelCube.distinct_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelCube.allEqual_group' depends on axioms: [propext, Quot.sound]
+'LabelCube.placement_group' depends on axioms: [propext, Quot.sound]
+'LabelCube.direct_total' depends on axioms: [propext, Quot.sound]
+'LabelCube.exact_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelCube.label_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelCube.multiplicity_counts' depends on axioms: [propext]
+'LabelCube.groupWeight_from_multiplicity' depends on axioms: [propext, Quot.sound]
+'LabelCube.oriented_sum' depends on axioms: [propext, Quot.sound]
+'LabelCube.sum_nil' does not depend on any axioms
+'LabelCube.sum_cons' does not depend on any axioms
+'LabelCube.sum_congr' depends on axioms: [propext, Quot.sound]
+'LabelCube.sum_zero' depends on axioms: [propext]
+'LabelCube.sum_add' depends on axioms: [propext, Quot.sound]
+'LabelCube.sum_scale' depends on axioms: [propext]
+'LabelCube.sum_swap' depends on axioms: [propext, Quot.sound]
+'LabelCube.order3_expand' depends on axioms: [propext, Quot.sound]
+'LabelCube.order3_add' depends on axioms: [propext, Quot.sound]
+'LabelCube.order3_congr' depends on axioms: [Quot.sound]
+'LabelCube.order3_swap12' depends on axioms: [propext, Quot.sound]
+'LabelCube.order3_swap23' depends on axioms: [propext, Quot.sound]
+'LabelCube.order3_one' depends on axioms: [propext, Quot.sound]
+'LabelCube.support_mem' depends on axioms: [propext]
+'LabelCube.support_nodup' depends on axioms: [propext]
+'LabelCube.sum_pick' depends on axioms: [propext, Quot.sound]
+'LabelCube.group_sum' depends on axioms: [propext, Quot.sound]
+'LabelCube.order3_group' depends on axioms: [propext, Quot.sound]
+'LabelFourth.order4_add' depends on axioms: [propext, Quot.sound]
+'LabelFourth.order4_congr' depends on axioms: [Quot.sound]
+'LabelFourth.order4_expand' depends on axioms: [propext, Quot.sound]
+'LabelFourth.order4_one' depends on axioms: [propext, Quot.sound]
+'LabelFourth.order4_swap12' depends on axioms: [propext, Quot.sound]
+'LabelFourth.order4_swap23' depends on axioms: [propext, Quot.sound]
+'LabelFourth.order4_swap34' depends on axioms: [propext, Quot.sound]
+'LabelFourth.order4_group' depends on axioms: [propext, Quot.sound]
+'LabelFourth.pointwise_patterns' depends on axioms: [propext]
+'LabelFourth.pair_orders' depends on axioms: [propext, Quot.sound]
+'LabelFourth.singleton_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelFourth.minimum_placements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelFourth.increasing4_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelFourth.order3_above' depends on axioms: [propext, Quot.sound]
+'LabelFourth.minimum_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelFourth.threeOne_4' depends on axioms: [propext, Quot.sound]
+'LabelFourth.twoTwo_6' depends on axioms: [propext, Quot.sound]
+'LabelFourth.twoOneOne_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelFourth.distinct4_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelFourth.allEqual4_contract' depends on axioms: [propext, Quot.sound]
+'LabelFourth.tripleFirst_contract' depends on axioms: [propext, Quot.sound]
+'LabelFourth.increasingPairs_contract' depends on axioms: [propext, Quot.sound]
+'LabelFourth.increasingSingles_contract' depends on axioms: [propext, Quot.sound]
+'LabelFourth.direct_total' depends on axioms: [propext, Quot.sound]
+'LabelFourth.exact_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelFourth.label_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelFourth.exact_partition_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelFourth.Fixture.retained_copies' does not depend on any axioms
+'LabelFourth.Fixture.direct_values' does not depend on any axioms
+'LabelFourth.Fixture.grouped_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelFourth.Fixture.total_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelFourth.Fixture.repeated_role_countercontrol' depends on axioms: [propext]
+'LabelFourth.Fixture.double_pair_countercontrol' depends on axioms: [propext]
+(4), (3,1), (2,2), (2,1,1), (1,1,1,1) = { same := 898, tripleSingle := 5912, twoPairs := 3654, pairSingles := 9312, allDistinct := 960 }
+Total = 20736. Two shift-28 labels contribute weight 5.
+Selected (2,1,1) count with repeated 28 = 1200, repeated 8 = 960.
+(2,2) count = 3654. Erroneous ordered-pair count = 7308.

@@ -1,0 +1,269 @@
+{
+  "audited_heads": [
+    {
+      "number": 1845,
+      "head_sha": "bef4258d50a3189662efe5081425b7cf0ba04409",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 1846,
+      "head_sha": "b3beb90ac337fd169dbf1cc78abd87e0ca7d3c5e",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 1844,
+      "head_sha": "1deb78219b0244b25a1ae869ef94d140776c3d71",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1838,
+      "head": "30d41dffaf2a2a5cd11d35bb094e2e05bfdeae09",
+      "title": "Candidate strict native pair-moment decrement below \u03c0/2"
+    },
+    {
+      "pr": 1832,
+      "head": "989ab7cbd424cac09bab9773fdaf62406ea56df7",
+      "title": "Isolate two negligible loss classes of the native Selberg square"
+    },
+    {
+      "pr": 1827,
+      "head": "a6a958165f17f4af568c47024d3010d37c24b3f8",
+      "title": "Native \u03ba: conditional true low-K Gram upper budget and zero-rate gap"
+    },
+    {
+      "pr": 1823,
+      "head": "81480a9bbe181cfd8256dfaab19f7d1d1e99db14",
+      "title": "Native \u03ba: positive proportion of true targets carry many low-K pairs"
+    },
+    {
+      "pr": 1560,
+      "head": "376fa9986285fa1a6bc3cbc0725478ebe3096f89",
+      "title": "Prove effective finite-window exception bounds in all 216 classes and overall"
+    },
+    {
+      "pr": 1843,
+      "head": "0542aa6516f63a451055ac76ff3ffb2fc06c75eb",
+      "title": "Prove an off-axis restriction for every frozen H91 Gaussian representation"
+    },
+    {
+      "pr": 1836,
+      "head": "8306d295b0f6121e8dc806a4442c4ce76d715d7f",
+      "title": "Bound a moving-offset H91 cover by two real quadratic fields"
+    },
+    {
+      "pr": 1717,
+      "head": "c972c9a8812e44acecabd4c681f4ed5fe4a4e1c4",
+      "title": "Reduce fixed H91 affine residuals to a reversible one-dimensional integer sieve"
+    },
+    {
+      "pr": 1842,
+      "head": "8def905d6cc0f473a118c95b47873be0a4471a0d",
+      "title": "Reflect literal rank-7 anchors and derive the exact factor-extraction gate"
+    },
+    {
+      "pr": 1829,
+      "head": "0ae9fdfb06552f1cf8ea9b7584dc08596f955cb2",
+      "title": "Rank 7: exact odd-quotient separation survives the entire 2-primary projection"
+    },
+    {
+      "pr": 1839,
+      "head": "1598f1a437cbf7583ee2f857e8993db79c812941",
+      "title": "Uniform rational-slope height cutoff for frozen H91 Pell covers"
+    },
+    {
+      "pr": 1830,
+      "head": "de991e477d96f30f94d581717be2d3f4989801a0",
+      "title": "H91: any fixed rational norm cover can meet only finitely many frozen exponents"
+    },
+    {
+      "pr": 1826,
+      "head": "37cc74d7efb4625b21ebbc62e2f78c91581e2870",
+      "title": "Fano Xi: exact joint clock-omission frontier and conditional infinite exclusion"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "pr": 1845,
+      "dependency": 1838,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1845,
+      "dependency": 1832,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1845,
+      "dependency": 1827,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1845,
+      "dependency": 1823,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1845,
+      "dependency": 1560,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 4
+    },
+    {
+      "pr": 1846,
+      "dependency": 1843,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1846,
+      "dependency": 1836,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1846,
+      "dependency": 1717,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 4
+    },
+    {
+      "pr": 1844,
+      "dependency": 1842,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1844,
+      "dependency": 1829,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ],
+  "edges": {
+    "1845": {
+      "proof": [
+        1838,
+        1832,
+        1827,
+        1823
+      ],
+      "benchmark": [
+        1560
+      ],
+      "pinned_reading": [
+        1827,
+        1838
+      ]
+    },
+    "1846": {
+      "method": [
+        1843,
+        1836
+      ],
+      "frozen_instance": [
+        1717
+      ],
+      "pinned_reading": [
+        1843
+      ]
+    },
+    "1844": {
+      "comparison": [
+        1842,
+        1829
+      ]
+    }
+  },
+  "results": {
+    "1845": {
+      "status": "analytical ceiling and exact constants independently verified",
+      "both_orientation_caps": [
+        "<0.543",
+        "<=8/45"
+      ],
+      "switch_k_log_cutoff": "1/3",
+      "remaining_saving_lower_bounds": [
+        "0.0275",
+        "0.3927"
+      ],
+      "equal_label_subtraction": 0,
+      "fixture_scaled_weights": [
+        283637,
+        28784
+      ],
+      "fixed_cells_only": true,
+      "new_global_zero_rate_bound": false
+    },
+    "1846": {
+      "status": "all three field cases and thresholds independently checked",
+      "direction_norm_max": 1000000,
+      "transverse_double_log_exponents": [
+        198,
+        204
+      ],
+      "global_angular_exclusion": false
+    },
+    "1844": {
+      "status": "relative class-group and rank proof independently checked",
+      "literal_ambiguous_lifts": 32,
+      "literal_sign_vectors": 8,
+      "fixed_negative_places": [
+        5,
+        13
+      ],
+      "downstairs_square_test": "UNKNOWN",
+      "includes_nonmaximal_base": true
+    }
+  }
+}

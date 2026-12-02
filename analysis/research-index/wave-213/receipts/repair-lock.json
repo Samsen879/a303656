@@ -1,0 +1,21 @@
+{
+  "id": "repair-lock",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "run-repair.py",
+    "lock"
+  ],
+  "cwd": ".",
+  "wall_seconds": 8.506738,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/repair-lock.stdout",
+    "sha256": "31a095e6dcc7d7767b7c3e0e2c6f894761fe947fe5c3ea438dc40d356df26d3b"
+  },
+  "stderr": {
+    "path": "receipts/repair-lock.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

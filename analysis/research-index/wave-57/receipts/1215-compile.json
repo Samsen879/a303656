@@ -1,0 +1,23 @@
+{
+  "id": "1215-compile",
+  "argv": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-Wno-narrowing",
+    "sources/1215/verify.cpp",
+    "-o",
+    "panel"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.687148,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1215-compile.stdout",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "receipts/1215-compile.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

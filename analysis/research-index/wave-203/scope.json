@@ -1,0 +1,258 @@
+{
+  "audited_heads": [
+    {
+      "number": 1962,
+      "head_sha": "f6d0d592ecf8cdd69fbb465776a7a8afb8b650b7",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1965,
+      "head_sha": "ba36a2e07e98bb27482c17ec7a8b77e887e8a27e",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1964,
+      "head_sha": "5edcb36ccd40530af7bfcb15580d60a45e04897d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1963,
+      "head_sha": "5f3557778f82204c73121a6a24a055d6cefc1b84",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1960,
+      "head": "9ae1972b4ff16fc3fb5c33917a7bafcce83b1cea"
+    },
+    {
+      "pr": 1954,
+      "head": "5186af2b81f7077200d14777b3e27422564ced89"
+    },
+    {
+      "pr": 1961,
+      "head": "22f83cb11de3027263b80479f9009b6d69379ea3"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417"
+    },
+    {
+      "pr": 1955,
+      "head": "4059bed75b4390e4bfc35f267e86974b33a75fae"
+    },
+    {
+      "pr": 1959,
+      "head": "8071825d70e5c737a80d8ac0f50d4a3b791b7dbb"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1953,
+      "head": "989fe758897a7db6b7923e23c95e0800ca81c5cc"
+    },
+    {
+      "pr": 1958,
+      "head": "2e76eb5a9a82e71e56b55be1a9a661f7711b4ef0"
+    },
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "pr": 1962,
+      "dep": 1960,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1962,
+      "dep": 1954,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1962,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1965,
+      "dep": 1961,
+      "status": "diverged",
+      "ahead_by": 4,
+      "behind_by": 3
+    },
+    {
+      "pr": 1965,
+      "dep": 1944,
+      "status": "diverged",
+      "ahead_by": 4,
+      "behind_by": 4
+    },
+    {
+      "pr": 1964,
+      "dep": 1955,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "pr": 1964,
+      "dep": 1959,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "pr": 1964,
+      "dep": 1885,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1963,
+      "dep": 1953,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1963,
+      "dep": 1958,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "edges": {
+    "1962": {
+      "cofactor_normalization_and_tail": [
+        1960,
+        1954
+      ],
+      "label_geometry": [
+        1819
+      ]
+    },
+    "1965": {
+      "joint_projection": [
+        1961
+      ],
+      "branch_input": [
+        1944
+      ]
+    },
+    "1964": {
+      "split_layer_math": [
+        1955,
+        1959
+      ],
+      "protected_input": [
+        1885
+      ]
+    },
+    "1963": {
+      "literal_shelves_and_catalogue": [
+        1953,
+        1958
+      ]
+    }
+  },
+  "results": {
+    "1962": {
+      "shared_modulus": "M*b*d",
+      "one_prime_switch": "weighted maximal BV and dimension-one sieve",
+      "balanced_box": [
+        "1/5",
+        "1/4"
+      ],
+      "relative_upper_envelope": "<=2/3",
+      "signed_second_prime_discrepancy": "open"
+    },
+    "1965": {
+      "aligned_support_bits": 9887,
+      "omega_bits": 9776,
+      "required_subset": "odd-support primes p with (p/7)=-1",
+      "projected_veto_prime": 43,
+      "aligned_local_control": [
+        173,
+        20902
+      ],
+      "literal_T": "UNKNOWN"
+    },
+    "1964": {
+      "exceptions": "m*b^2 > 2^(n/16)",
+      "crt_dimension": 96,
+      "full_no_exception_assignments": 16,
+      "protected": [
+        9,
+        47,
+        73
+      ]
+    },
+    "1963": {
+      "scope_order_set": [
+        5168,
+        15504,
+        46512,
+        139536
+      ],
+      "minus_cases": 7,
+      "formal_products": 5,
+      "opposite_order_passes": 81555,
+      "opposite_height_passes": 0,
+      "second_full_engine": false
+    }
+  },
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ]
+}

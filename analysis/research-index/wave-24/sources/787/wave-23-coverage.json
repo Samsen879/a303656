@@ -1,0 +1,95 @@
+{
+  "stage": "q8_tenth",
+  "phases": 11,
+  "singular_charts": 121,
+  "earlier_vetoes": 968,
+  "p10_rejected_planes": 242,
+  "p10_gap_4": 121,
+  "p10_gap_5": 121,
+  "distinct_free_addresses_mod_11_4": 29282,
+  "p9_roots": 46450308839775616282003535592618262,
+  "p10_roots": 0,
+  "p9_digest": "575411b5a7a340ffcd7b87e1d1554c3a2a4e0d8c9211a82c6ae4716ff80ad807",
+  "p10_digest": "903e20e3417e6e4f8c5689e238cc9b740c69746a39e6d92384a4a23d697736e5",
+  "wall_sum_seconds": 47.05807,
+  "slowest_seconds": 4.98297,
+  "files": [
+    {
+      "alpha": 0,
+      "p9_sha256": "e24a6c09a624208b6a0f986dfdb048c246d3e57a94009e9cb07745b5d86effa1",
+      "p10_sha256": "da9ef05c2ad3dc299299f33dfd5e1742f3ceb543a67fa1f699fc8b4cd2a14e44",
+      "p10_original_singleton_digest": "b0ef6f193a2c1da6d5654159945786b7f5f5ce88c04ea714d687d711cd45ae3e",
+      "wall_seconds": 4.98297
+    },
+    {
+      "alpha": 1,
+      "p9_sha256": "3d313a9794563b2f91fafecf017e582282cc10e32035ec8a6475f7fbfacdbff5",
+      "p10_sha256": "38bd86058e3a16ad4c20d8fafc708e5a076f6023efbcb4cf9767b5d3fb243008",
+      "p10_original_singleton_digest": "8ead6ae603b43630a3ec56d4c5566c6f5e31696125de75bc7bd18fb0dfbd54b0",
+      "wall_seconds": 3.979483
+    },
+    {
+      "alpha": 2,
+      "p9_sha256": "954a3f083d63cc37f28e3ad038aa49a3705fdc974e5c37b5b91dfdf78ae0f054",
+      "p10_sha256": "12930f789cf333d8c71f9932dfc1f05df0f430261adb96c0a1b41056f2f2b939",
+      "p10_original_singleton_digest": "4910954e6d5565fab0178fcb875732f4ceec114a16f9713e7ec5a7458ca4b4d7",
+      "wall_seconds": 4.086726
+    },
+    {
+      "alpha": 3,
+      "p9_sha256": "fc66f727074b3b16c68d1fc57d8ca6eaedfae4d5dd04cc43791d1cd6c9d4528f",
+      "p10_sha256": "82323802c3bd618a7174c7eb1d3271d13101767ec67b1baead54ab91b371cb47",
+      "p10_original_singleton_digest": "10fe1ded7abd25c9d7c7bc97ae9b9d97b7794b7f54f94bf7c2da4014ec5707b4",
+      "wall_seconds": 4.025952
+    },
+    {
+      "alpha": 4,
+      "p9_sha256": "2547873a7e16b9e0e372abf1d5e190ff34110d8f9864203d296e1c6f64b84536",
+      "p10_sha256": "fb2ec86beffba6614a27f3ccbb4167bab42623b80fb59626e35bbde6fb6322fc",
+      "p10_original_singleton_digest": "f38df37474ae90d32db01e495bb3ed5a77396a3560b445e6eb9f7919b7c17b07",
+      "wall_seconds": 4.328497
+    },
+    {
+      "alpha": 5,
+      "p9_sha256": "bb5799f801a70688617f0ec8bcf8c141d174ab5c9c772ec9d67fa1bce4e4d9bd",
+      "p10_sha256": "0b32abf930da4fb8244c39ff565ef1bf9cf9b2433e43d4925c03c6e98bfa20d7",
+      "p10_original_singleton_digest": "13328f3956abc79e31c70ce08c302ce47c6be22135d1cf9c5e7fdbdbdcd2b3a0",
+      "wall_seconds": 4.332768
+    },
+    {
+      "alpha": 6,
+      "p9_sha256": "65cc81349d42f5eaee05fb62f789ef82f2c10e43fbe368092bbb2350360876b4",
+      "p10_sha256": "6bcbbf9f4c2257d2a2ffd6dc10001c75ac6c435c4926e7bdf482b1457cd65739",
+      "p10_original_singleton_digest": "c7a8f9c00bbca3911cfa8335f7e1aa92a67ea1890559475089678c6149cf59bf",
+      "wall_seconds": 4.435883
+    },
+    {
+      "alpha": 7,
+      "p9_sha256": "fef5d35eafdd4dda2739c0754e2dbd85dcd20ad269bb1aa9bdb75211198ee8b4",
+      "p10_sha256": "d235e7ee8648ca1f75538914edbe3f96f605798330008d10053ed614e52bc1e6",
+      "p10_original_singleton_digest": "78b26d966abc8dcbd63f20715af189bc815ae087bb22e7ba306f6e3c91211f3b",
+      "wall_seconds": 4.386832
+    },
+    {
+      "alpha": 8,
+      "p9_sha256": "ef28e7837baf8cd3448fb410f68074c3465e6b60b96deeb6ea476c5ad9557083",
+      "p10_sha256": "18e86d4e3307dc785941aef245135904439aaa234b6cf04e42f3fa3a0078cf3a",
+      "p10_original_singleton_digest": "e646369146d94231e49548f045ec42a4a92cac622d0530378262f40f7f7d0ad3",
+      "wall_seconds": 4.137299
+    },
+    {
+      "alpha": 9,
+      "p9_sha256": "8add07c766c0dafe23ab30d9a3f8fc640b52233f0f6062c9c4d79a1cc045fabf",
+      "p10_sha256": "9b381b6f4c68a6a7f73d6a7f09d62d10a1a311d371808768c3f513c2a510df72",
+      "p10_original_singleton_digest": "4a65e4273afab64d7fd25e27f3246c1678730fcf988aeec80aa49edffe717102",
+      "wall_seconds": 4.43579
+    },
+    {
+      "alpha": 10,
+      "p9_sha256": "7baf34e2d110779a3271c0a06a876b49bb955f13a91eef6808d320e8b9c0e1e7",
+      "p10_sha256": "51e75e437d0e1953e9b92c77002bdf5ead8352470ce681410442a1f25e2a9884",
+      "p10_original_singleton_digest": "c478f8ae7c2bbc54a026ffe38acebf185a5e793756f43b08d7b44d0c9b1c573f",
+      "wall_seconds": 3.92587
+    }
+  ]
+}

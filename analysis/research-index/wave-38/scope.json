@@ -1,0 +1,52 @@
+{
+  "wave":38,
+  "extends":["../wave-30/progress.json","../wave-34/scope.json","../wave-35/scope.json","../wave-37/scope.json"],
+  "1098":{
+    "head":"66783d0e9475138dd33614a513a0f1127b89f053",
+    "scope":"odd D; two unit Gaussian projections of norm -1; fixed odd E and finite depth budget; unequal captured 2-primary depths isolate split support",
+    "mixed":{"E":111,"captured":351649,"initial_root_modulus":593,"lifted_root":228382,
+             "complete_primitive_pair":[368,465],"complement":161},
+    "same_positive_depth_countercontrols":{"split_593":2,"inert_161":[3,3],
+      "scope":"all words with odd total exponent in the two chosen projections have gcd 1"},
+    "literal":{"C_bits":832,"projections":9,"E":15015,"depths":[0,1,2,3,4],"all_saturated_gcds":1}
+  },
+  "1102":{
+    "head":"13128648064369c49b0ccdb3ff6e19c9d99b5b05",
+    "scope":"locked odd/even projective exponent rectangle; product tree detects saturated union of collision supports",
+    "mixed":{"rectangle":[8,8],"unique_zero_based_pair":[5,6],"raw_pair_gcd":593,
+             "saturated":351649,"root":123267,"complement":161,"common_odd_order":37},
+    "literal":{"selected_projection_indices":[0,3],"rectangle":[8,8],"saturated":1},
+    "independent":"full naive matrix enumeration on both exact inputs; digit lift and primitive coordinate sieve; frozen product tree replay matched",
+    "unrestricted_C":"UNKNOWN"
+  },
+  "1103":{
+    "head":"e2bbd475d1b7e98daf88edfe0bdf27e28b7bc0e8",
+    "true_support":"full double support group in each r=10,14 mod24, axes and duplicate labels kept",
+    "fixed_parameters":"gcd(M,30)=1, t>=1+v3(ord_(16M)(5)); Qstar=16M3^t",
+    "moving_Q":"Q=16M3^k<=X/10 and k>=t; pointwise actual-fiber mean error O_(M,t)(L+Q sqrt(L)+Q L^2/X)",
+    "omitted7_lower_bound":"for M=t=1 and Q=o(L), normalized unequal-label residual liminf >=67/23814 or 1/294",
+    "limit":"3-adic precision growth only, no growing inert support theorem"
+  },
+  "1104":{
+    "head":"b712b9633b229be36fb72d007673d2940ad88423",
+    "true_scope":"complete labelled core or given double support block, actual integer fibers; finite Q_j<=X/10",
+    "moving_Q":"largest j with Q_j^3<=floor(log_2 X), j*defect<=1, fallback 48; each fixed inert prime eventually included; no prescribed rate",
+    "full_depth_option":"Q_j=16 product_{i<=j} p_i^j, conditional local weights at actual finite depths",
+    "mean_error":"normalized by M_X B_X/X; O(defect+L^-1/2+Q norm_inf(beta_Q)/L+Q sqrt(L)/X)",
+    "fixed_window_controls":{"X":4096,"B_X":1084,"Q":[48,336,3696],
+      "defects":["248/813","5440/5691","107608/20867"],"accepted_by_growth_rule":false},
+    "signed_covariance":"exact finite CRT identity, independently checked selected true fibers; no unequal-label o(L^3) bound, no conditional near-zero result"
+  },
+  "relationships":[
+    {"from":1098,"to":1094,"kind":"projective depth predecessor"},
+    {"from":1102,"to":1098,"kind":"saturation and root lift reused; new collision algorithm"},
+    {"from":1103,"to":1100,"kind":"mod48 support and omitted-7 lower bound"},
+    {"from":1104,"to":1100,"kind":"actual Boolean support and fixed projection"},
+    {"from":1104,"to":1103,"kind":"retains actual endpoints, changes growing support contract"}
+  ],
+  "preserved_priority":{"367":["224885250841757/10^18","227577731963248/10^18 fixed mod216"],
+    "356":["348499/348511","4788/4788","finite joint 5/29 and admissible wings"],
+    "693":"19487171 in fixed index-76 twist-one x0=1 mod121 scope extinguished at 11^11",
+    "765-774":"keep original labels, height, gauge and review scope"},
+  "later_K5_family_result":"not audited in this wave"
+}

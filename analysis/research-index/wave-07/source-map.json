@@ -1,0 +1,581 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline": {
+    "pr": 787,
+    "head": "4f48bc4494f9e136947b391d90ab378ceea53410",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "blob": "c5e4f056bfd93a417ec588fd4aed6b4374910c27",
+    "file": "sources/787/FOLLOWUP.md"
+  },
+  "prs": {
+    "787": {
+      "number": 787,
+      "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+      "head_sha": "4f48bc4494f9e136947b391d90ab378ceea53410",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "files": [
+        "analysis/research-index/FOLLOWUP.md"
+      ]
+    },
+    "856": {
+      "number": 856,
+      "title": "Bound moving Pythagorean-ratio +2 parameters at protected Pell heights",
+      "head_sha": "010194d3ffeb20a7b4430a16474dbda223efcf73",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "files": [
+        "analysis/pell250_moving_pythagorean_height_bound/README.md",
+        "analysis/pell250_moving_pythagorean_height_bound/check.py"
+      ]
+    },
+    "857": {
+      "number": 857,
+      "title": "Reduce power-of-five negative Pell solutions to the fundamental one",
+      "head_sha": "c60d3db62485bfdba3bd4e3318e48c80e66699a6",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "files": [
+        "analysis/marked_triple_fundamental_pell_power5/README.md",
+        "analysis/marked_triple_fundamental_pell_power5/check.py"
+      ]
+    },
+    "858": {
+      "number": 858,
+      "title": "Isolate the positive physical-height component of native Boolean covariance",
+      "head_sha": "cafbd408233728472639549d4a535f2df5195e2b",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "files": [
+        "analysis/boolean_native_physical_height_projection/README.md",
+        "analysis/boolean_native_physical_height_projection/check_constant.py"
+      ]
+    },
+    "859": {
+      "number": 859,
+      "title": "Uniformly truncate true Boolean residual covariance on growing short partitions",
+      "head_sha": "3672b1cb8cd42e3cb8d54498b8d919a271af685e",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "files": [
+        "analysis/boolean_native_uniform_moment_truncation/README.md",
+        "analysis/boolean_native_uniform_moment_truncation/check_controls.py"
+      ]
+    },
+    "860": {
+      "number": 860,
+      "title": "Build a cyclotomic trace certificate for a protected raw +2 veto",
+      "head_sha": "7d9ec264b377e9c59832680a9bc0186219d170be",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "files": [
+        "analysis/pell250_plus2_cyclotomic_raw_veto/README.md",
+        "analysis/pell250_plus2_cyclotomic_raw_veto/check.py"
+      ]
+    },
+    "861": {
+      "number": 861,
+      "title": "Prove a factorization-free escape from any finite collection of movable trace shells",
+      "head_sha": "622e2543e0b458ac5e4f38237d9367f86f235b39",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "files": [
+        "analysis/pell250_finite_cyclotomic_shell_escape/README.md",
+        "analysis/pell250_finite_cyclotomic_shell_escape/check.py"
+      ]
+    },
+    "862": {
+      "number": 862,
+      "title": "Exclude an infinite residual Pell family that passes all six native finite marks",
+      "head_sha": "818067b40ae7c2b49156de0cdf4346430b6eb700",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "files": [
+        "analysis/marked_triple_residual_fundamental_coefficient_13/README.md",
+        "analysis/marked_triple_residual_fundamental_coefficient_13/check.py"
+      ]
+    },
+    "863": {
+      "number": 863,
+      "title": "Transfer infinitely many fundamental Pell coefficients while preserving native marks",
+      "head_sha": "cc3ad3023a3e430474d0d70dec9d25640fa124e6",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "files": [
+        "analysis/marked_triple_congruence_preserving_pell_transfer/README.md",
+        "analysis/marked_triple_congruence_preserving_pell_transfer/check.py"
+      ]
+    },
+    "864": {
+      "number": 864,
+      "title": "Test the unique locked Pell trace orientation without a discrete logarithm",
+      "head_sha": "169ec42b15574d8a1dc7cc656f269074cd90aa4b",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "files": [
+        "analysis/pell250_locked_trace_orientation/README.md",
+        "analysis/pell250_locked_trace_orientation/check.py"
+      ]
+    },
+    "865": {
+      "number": 865,
+      "title": "Give an explicit native depth-one lift and a matching failed cancellation",
+      "head_sha": "fb48f21bc7c41176a4779379b2948915cce89a89",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "files": [
+        "analysis/marked_triple_depth_one_explicit_lift/README.md",
+        "analysis/marked_triple_depth_one_explicit_lift/check.py"
+      ]
+    },
+    "866": {
+      "number": 866,
+      "title": "Improve one native positive short-line subband by moving the high prime",
+      "head_sha": "83609bd97a8afa21b5a1a7794db190fd93a53be9",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "files": [
+        "analysis/boolean_moving_prime_shortline_kernel/README.md",
+        "analysis/boolean_moving_prime_shortline_kernel/check.py"
+      ]
+    },
+    "867": {
+      "number": 867,
+      "title": "Reduce the exact protected raw +2 norm to four discriminant \u221271 forms",
+      "head_sha": "dfc40a53f99b1f3bc5c2375abb58dc06133371a7",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "files": [
+        "analysis/pell250_raw_plus2_binary_form_vouchers/README.md",
+        "analysis/pell250_raw_plus2_binary_form_vouchers/check.py"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "pr": 787,
+      "head": "4f48bc4494f9e136947b391d90ab378ceea53410",
+      "path": "analysis/research-index/FOLLOWUP.md",
+      "blob": "c5e4f056bfd93a417ec588fd4aed6b4374910c27",
+      "file": "sources/787/FOLLOWUP.md"
+    },
+    {
+      "pr": 856,
+      "head": "010194d3ffeb20a7b4430a16474dbda223efcf73",
+      "path": "analysis/pell250_moving_pythagorean_height_bound/README.md",
+      "blob": "6a87bfeb4053ccbed698ca8e9ab2b0076967b8a5",
+      "file": "sources/856/README.md"
+    },
+    {
+      "pr": 856,
+      "head": "010194d3ffeb20a7b4430a16474dbda223efcf73",
+      "path": "analysis/pell250_moving_pythagorean_height_bound/check.py",
+      "blob": "ba68f9433a7ece01e6ee5144e5959beff424c8a4",
+      "file": "sources/856/check.py"
+    },
+    {
+      "pr": 857,
+      "head": "c60d3db62485bfdba3bd4e3318e48c80e66699a6",
+      "path": "analysis/marked_triple_fundamental_pell_power5/README.md",
+      "blob": "cff95dfeed2139642a6e5aad7e093e6a76b5f680",
+      "file": "sources/857/README.md"
+    },
+    {
+      "pr": 857,
+      "head": "c60d3db62485bfdba3bd4e3318e48c80e66699a6",
+      "path": "analysis/marked_triple_fundamental_pell_power5/check.py",
+      "blob": "9c3b23cc272e2b525dd230dc97ecc16003aa4c5a",
+      "file": "sources/857/check.py"
+    },
+    {
+      "pr": 858,
+      "head": "cafbd408233728472639549d4a535f2df5195e2b",
+      "path": "analysis/boolean_native_physical_height_projection/README.md",
+      "blob": "49aee91ea19367e88d9513743ef8fa0b044446ce",
+      "file": "sources/858/README.md"
+    },
+    {
+      "pr": 858,
+      "head": "cafbd408233728472639549d4a535f2df5195e2b",
+      "path": "analysis/boolean_native_physical_height_projection/check_constant.py",
+      "blob": "2bc043448f576160eca638f864d8e8c1838471ed",
+      "file": "sources/858/check_constant.py"
+    },
+    {
+      "pr": 859,
+      "head": "3672b1cb8cd42e3cb8d54498b8d919a271af685e",
+      "path": "analysis/boolean_native_uniform_moment_truncation/README.md",
+      "blob": "fa2a13219a7ec6e267887a8ff5385fd914315272",
+      "file": "sources/859/README.md"
+    },
+    {
+      "pr": 859,
+      "head": "3672b1cb8cd42e3cb8d54498b8d919a271af685e",
+      "path": "analysis/boolean_native_uniform_moment_truncation/check_controls.py",
+      "blob": "d1884b19910140020b2f28b637c3ad3dbb0c914e",
+      "file": "sources/859/check_controls.py"
+    },
+    {
+      "pr": 860,
+      "head": "7d9ec264b377e9c59832680a9bc0186219d170be",
+      "path": "analysis/pell250_plus2_cyclotomic_raw_veto/README.md",
+      "blob": "096607b07b589bb051125a905129d5744b455a26",
+      "file": "sources/860/README.md"
+    },
+    {
+      "pr": 860,
+      "head": "7d9ec264b377e9c59832680a9bc0186219d170be",
+      "path": "analysis/pell250_plus2_cyclotomic_raw_veto/check.py",
+      "blob": "1ca6922d37ab49471c9b2b6a5e8f6fa211f58b90",
+      "file": "sources/860/check.py"
+    },
+    {
+      "pr": 861,
+      "head": "622e2543e0b458ac5e4f38237d9367f86f235b39",
+      "path": "analysis/pell250_finite_cyclotomic_shell_escape/README.md",
+      "blob": "6200f31143ac3b5f3cd446287e310a5fd6767bbf",
+      "file": "sources/861/README.md"
+    },
+    {
+      "pr": 861,
+      "head": "622e2543e0b458ac5e4f38237d9367f86f235b39",
+      "path": "analysis/pell250_finite_cyclotomic_shell_escape/check.py",
+      "blob": "cf661af859d47d6dbf283856175d3568089f4691",
+      "file": "sources/861/check.py"
+    },
+    {
+      "pr": 862,
+      "head": "818067b40ae7c2b49156de0cdf4346430b6eb700",
+      "path": "analysis/marked_triple_residual_fundamental_coefficient_13/README.md",
+      "blob": "241d09b2943370a6a3c287668788eaf2d400e738",
+      "file": "sources/862/README.md"
+    },
+    {
+      "pr": 862,
+      "head": "818067b40ae7c2b49156de0cdf4346430b6eb700",
+      "path": "analysis/marked_triple_residual_fundamental_coefficient_13/check.py",
+      "blob": "b0ebf1ffa39006e235bc540773a3378f24beec0f",
+      "file": "sources/862/check.py"
+    },
+    {
+      "pr": 863,
+      "head": "cc3ad3023a3e430474d0d70dec9d25640fa124e6",
+      "path": "analysis/marked_triple_congruence_preserving_pell_transfer/README.md",
+      "blob": "f9c657adc183f0a5a64e6d785bad8b53237c61af",
+      "file": "sources/863/README.md"
+    },
+    {
+      "pr": 863,
+      "head": "cc3ad3023a3e430474d0d70dec9d25640fa124e6",
+      "path": "analysis/marked_triple_congruence_preserving_pell_transfer/check.py",
+      "blob": "6b1abdbc2154a97a96b3b84cb24cb632739ada64",
+      "file": "sources/863/check.py"
+    },
+    {
+      "pr": 864,
+      "head": "169ec42b15574d8a1dc7cc656f269074cd90aa4b",
+      "path": "analysis/pell250_locked_trace_orientation/README.md",
+      "blob": "ff1b33340ae9c0a38ed170c6148bb215833816c6",
+      "file": "sources/864/README.md"
+    },
+    {
+      "pr": 864,
+      "head": "169ec42b15574d8a1dc7cc656f269074cd90aa4b",
+      "path": "analysis/pell250_locked_trace_orientation/check.py",
+      "blob": "c9c070ec231c94c85c8f604fcd54c397bde4b57e",
+      "file": "sources/864/check.py"
+    },
+    {
+      "pr": 865,
+      "head": "fb48f21bc7c41176a4779379b2948915cce89a89",
+      "path": "analysis/marked_triple_depth_one_explicit_lift/README.md",
+      "blob": "bbfefbc48230b138c461b412094b60e32cebb6fe",
+      "file": "sources/865/README.md"
+    },
+    {
+      "pr": 865,
+      "head": "fb48f21bc7c41176a4779379b2948915cce89a89",
+      "path": "analysis/marked_triple_depth_one_explicit_lift/check.py",
+      "blob": "407eafc65262668e6c927f341e30c8b51fe23ddb",
+      "file": "sources/865/check.py"
+    },
+    {
+      "pr": 866,
+      "head": "83609bd97a8afa21b5a1a7794db190fd93a53be9",
+      "path": "analysis/boolean_moving_prime_shortline_kernel/README.md",
+      "blob": "ac37aa673f1c72c692b905f3b31808b672fa1a35",
+      "file": "sources/866/README.md"
+    },
+    {
+      "pr": 866,
+      "head": "83609bd97a8afa21b5a1a7794db190fd93a53be9",
+      "path": "analysis/boolean_moving_prime_shortline_kernel/check.py",
+      "blob": "1a86aec6d4a14e63e8f90229dd3e9f4e62dc463d",
+      "file": "sources/866/check.py"
+    },
+    {
+      "pr": 867,
+      "head": "dfc40a53f99b1f3bc5c2375abb58dc06133371a7",
+      "path": "analysis/pell250_raw_plus2_binary_form_vouchers/README.md",
+      "blob": "312e4472813150f624f26327ffbb4487c39211ff",
+      "file": "sources/867/README.md"
+    },
+    {
+      "pr": 867,
+      "head": "dfc40a53f99b1f3bc5c2375abb58dc06133371a7",
+      "path": "analysis/pell250_raw_plus2_binary_form_vouchers/check.py",
+      "blob": "5b3105fa37200bdcd1a83cb24fec5d48d403a719",
+      "file": "sources/867/check.py"
+    }
+  ],
+  "upstream": [
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/README.md",
+      "title": "Certify a Pell family with nine positives and all 47 H91 negatives",
+      "blob": "b81a73883b5e858e1da5987cd62f9fb2a3d1fc76",
+      "file": "sources/213/README.md"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "title": "Integrate weighted five-row certificate in all actual mod-216 slices",
+      "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+      "file": "sources/367/README.md"
+    },
+    {
+      "pr": 553,
+      "head": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+      "path": "analysis/native-boolean-pair-sieve-pi-gap/README.md",
+      "title": "Identify the exact pi-over-two gap in native Boolean pair sieving",
+      "blob": "079cabbcc4ced68809462225839fc6199dcd8245",
+      "file": "sources/553/README.md"
+    },
+    {
+      "pr": 831,
+      "head": "bbcf13b18c15484feeefabdc94f13a0f45e3bd4b",
+      "path": "analysis/marked-triple-native-pole-depth-rotation/README.md",
+      "title": "Construct actual integer targets at all pole depths using one Gaussian rotation",
+      "blob": "a068dfdbe54882c3be2501de812d2578f502b0f8",
+      "file": "sources/831/README.md"
+    },
+    {
+      "pr": 848,
+      "head": "5cf1ba2901850f094cfef3e5430b0e801e44eabc",
+      "path": "analysis/pell250_single_affine_cover_selection/README.md",
+      "title": "Select the two viable protected Pell-250 affine square covers",
+      "blob": "3cae60e9790752c508be20816ca61d87828f5e35",
+      "file": "sources/848/README.md"
+    },
+    {
+      "pr": 851,
+      "head": "b5518494b39c485890a78b6eb71bb9b6fc744ec0",
+      "path": "analysis/pell250_moving_cover_genus_one/README.md",
+      "title": "Identify the Pell-250 moving cover\u2019s genus-one and local tests",
+      "blob": "fd185942078ec82386680ab988ea7ee9c5b6e80a",
+      "file": "sources/851/README.md"
+    },
+    {
+      "pr": 852,
+      "head": "dbe1a07958b9f40e344bf9b66325c334da916aea",
+      "path": "analysis/marked_triple_residual_square_cube_obstruction/README.md",
+      "title": "Exclude square and cube residual Gaussian norms at every native pole depth",
+      "blob": "ce5452a44dc9dcc3981a5c50d61b3c06e8eb43a2",
+      "file": "sources/852/README.md"
+    },
+    {
+      "pr": 854,
+      "head": "6ac125b0732c0fe17ab36686b1de8599833cda6d",
+      "path": "analysis/boolean_fixed_inert_projection_series/README.md",
+      "title": "Sum the shared-address fixed inert projection and certify a mixed 11\u00d723 mode",
+      "blob": "10e70d5fa97246620667db7c4f319a7685a3d529",
+      "file": "sources/854/README.md"
+    },
+    {
+      "pr": 855,
+      "head": "0a73e11ebcb6cac96455f000c42ab868b384b92a",
+      "path": "analysis/pell250_moving_plus2_local_image_1319/README.md",
+      "title": "Separate moving +2 chart failure from raw norm parity at 1319",
+      "blob": "962f2ea9fecb9073ecf9ea4961478dc79ce7f705",
+      "file": "sources/855/README.md"
+    },
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "title": "Certify a Pell family with nine positives and all 47 H91 negatives",
+      "blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "file": "sources/213/verify_nine.py"
+    }
+  ],
+  "prior_wave_pins": [
+    {
+      "pr": 851,
+      "head": "1015240bcdc150fcbf624d8e885cfc4d38749cba",
+      "path": "analysis/pell250_moving_cover_genus_one/README.md",
+      "title": "Identify the Pell-250 moving cover\u2019s genus-one and local tests",
+      "blob": "5cba07d432d4f995dae819d2f43da9d1f2de70ee"
+    },
+    {
+      "pr": 855,
+      "head": "ce095a7e389a30de5f0c51ca0f3c137cfbf034b5",
+      "path": "analysis/pell250_moving_plus2_local_image_1319/README.md",
+      "title": "Separate moving +2 chart failure from raw norm parity at 1319",
+      "blob": "b2c266d65b9077f351273fdb217f85ff98e11fac"
+    }
+  ],
+  "edges": [
+    {
+      "source": 213,
+      "target": 856,
+      "role": "protected progression"
+    },
+    {
+      "source": 848,
+      "target": 856,
+      "role": "inherited negative-gate certificate"
+    },
+    {
+      "source": 851,
+      "target": 856,
+      "role": "moving genus-one +2 chart before the additional Pythagorean restriction"
+    },
+    {
+      "source": 831,
+      "target": 857,
+      "role": "native pole equation and parameterization"
+    },
+    {
+      "source": 852,
+      "target": 857,
+      "role": "residual norm baseline"
+    },
+    {
+      "source": 857,
+      "target": 862,
+      "role": "fundamental-coefficient approach; #862 also supplies independent parity arguments"
+    },
+    {
+      "source": 862,
+      "target": 863,
+      "role": "seed, six finite reads, and fundamental coefficient cutoff"
+    },
+    {
+      "source": 831,
+      "target": 865,
+      "role": "general unrestricted-height existence already established"
+    },
+    {
+      "source": 857,
+      "target": 865,
+      "role": "depth-one fundamental-coefficient comparison"
+    },
+    {
+      "source": 553,
+      "target": 858,
+      "role": "native window, weights and label blocks"
+    },
+    {
+      "source": 854,
+      "target": 858,
+      "role": "fixed inert projection and empty mask"
+    },
+    {
+      "source": 553,
+      "target": 859,
+      "role": "native counts, shared order bounds and weights"
+    },
+    {
+      "source": 858,
+      "target": 859,
+      "role": "application to growing physical-height partition"
+    },
+    {
+      "source": 553,
+      "target": 866,
+      "role": "native normalization, positive short-line baseline and sieve budgets"
+    },
+    {
+      "source": 854,
+      "target": 866,
+      "role": "full shared-address fixed projection coefficient"
+    },
+    {
+      "source": 213,
+      "target": 860,
+      "role": "protected progression"
+    },
+    {
+      "source": 855,
+      "target": 860,
+      "role": "even-valuation CRT class at 1319"
+    },
+    {
+      "source": 860,
+      "target": 861,
+      "role": "trace polynomial, order-37 shell, worked hit"
+    },
+    {
+      "source": 861,
+      "target": 864,
+      "role": "locked-shell distinction"
+    },
+    {
+      "source": 213,
+      "target": 867,
+      "role": "protected progression; the form equivalence does not require the trace-shell machinery"
+    },
+    {
+      "source": 851,
+      "target": 867,
+      "role": "chart comparison only"
+    },
+    {
+      "source": 856,
+      "target": 867,
+      "role": "same off-orbit raw norm control"
+    }
+  ],
+  "edge_scope": "Mathematical or contextual relations, not Git ancestry; each light script is standalone."
+}

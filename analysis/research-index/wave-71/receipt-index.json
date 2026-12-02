@@ -1,0 +1,89 @@
+{
+  "receipts": {
+    "cross-1296": {
+      "id": "cross-1296",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "cross.py"
+      ],
+      "cwd": "sources/1296",
+      "wall_seconds": 1.565043,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/cross-1296.stdout",
+        "sha256": "a278f3a2540dd074720f62fbe8652d72df70b7c8f5e43037085d5f8afbd17b5f"
+      },
+      "stderr": {
+        "path": "receipts/cross-1296.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "height-1296": {
+      "id": "height-1296",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "height.py"
+      ],
+      "cwd": "sources/1296",
+      "wall_seconds": 0.025615,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/height-1296.stdout",
+        "sha256": "189e9fd880806b0e11cd939a13df5d364f76a21c094ecbd244b6a17614292394"
+      },
+      "stderr": {
+        "path": "receipts/height-1296.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "independent": {
+      "id": "independent",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "check.py",
+        "--arithmetic"
+      ],
+      "cwd": ".",
+      "wall_seconds": 2.211008,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/independent.stdout",
+        "sha256": "8e7ca3acb47ec69aae19d5a365a5fd2617042cb4a0ad907b07f30addb104885e"
+      },
+      "stderr": {
+        "path": "receipts/independent.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "maynard-1297": {
+      "id": "maynard-1297",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "verify.py"
+      ],
+      "cwd": "sources/1297",
+      "wall_seconds": 0.018381,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/maynard-1297.stdout",
+        "sha256": "e281b7fb2ba5331894c3cf54a3014e643c20ff00c74341faecf86abb9808d966"
+      },
+      "stderr": {
+        "path": "receipts/maynard-1297.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  }
+}

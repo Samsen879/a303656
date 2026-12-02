@@ -1,0 +1,41 @@
+{
+  "wave": 283,
+  "local_for": 787,
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "priority_prs": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "source_heads": {
+    "2214": "538f323a0cb45a67421905ebdae3b4b61383e5e6",
+    "2219": "829974319f71a3ece53c681ed93c103d74a78942",
+    "2342": "44805280456228a4caa32824da7bd8452514b7ab"
+  },
+  "s66": {
+    "status": "verified with corrected base-3 band-order statement",
+    "strict_ppm": "224.202280465631",
+    "ratio_numerator": 224202280465631,
+    "ratio_denominator_scale": "10^18",
+    "starts": "every real X>=2^(2^66)",
+    "window_denominator": "floor(2X)-floor(X)",
+    "payment_ticks": 695459221,
+    "tick_saving": 59663928,
+    "reserve_ticks": 2,
+    "shared_order_note": "actual order can quadruple; frozen positive band envelope doubles",
+    "ap_modulus_bits": 25813
+  },
+  "s65": {
+    "status": "open; separate lower obstruction number not verified from pinned s=66 inputs"
+  },
+  "inherited": {
+    "previous_wave": 282,
+    "s69": {
+      "pr": 2219,
+      "strict_ppm": "224.202035273588"
+    },
+    "asymptotic_pr": 2060
+  },
+  "remote_writes": false
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "1196-original",
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "uniform_haar_tail.py"
+    ],
+    "cwd": "sources/1196",
+    "wall_seconds": 0.49175,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/1196-original.stdout",
+      "sha256": "ddab2ed86210f0a6ec7e8b38703dff46b18564f220a32a3fe95c334748c54fd0"
+    },
+    "stderr": {
+      "path": "receipts/1196-original.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "213-original",
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "verify_nine.py"
+    ],
+    "cwd": "sources/213",
+    "wall_seconds": 0.065026,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/213-original.stdout",
+      "sha256": "395caaab7f85b143527b68f841c023d9b8b265c4d4bf9520490f22443010a6ea"
+    },
+    "stderr": {
+      "path": "receipts/213-original.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "1192-original",
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "verify_sparse.py"
+    ],
+    "cwd": "sources/1192",
+    "wall_seconds": 0.059952,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/1192-original.stdout",
+      "sha256": "4699f398e532e9a0ae354e2952d38af4f1c9f1433416bcf007b93a7996e9d0ba"
+    },
+    "stderr": {
+      "path": "receipts/1192-original.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "938-original",
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "verify.py"
+    ],
+    "cwd": "sources/938",
+    "wall_seconds": 0.015361,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/938-original.stdout",
+      "sha256": "33e263a231e9ecc2e7499fc1e95c6d9de05b12b739c5c90786de511d2315c50b"
+    },
+    "stderr": {
+      "path": "receipts/938-original.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+]

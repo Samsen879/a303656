@@ -1,0 +1,19 @@
+{
+  "id": "collision-independent",
+  "argv": [
+    "python3",
+    "-B",
+    "collision_independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.265675,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/collision-independent.stdout",
+    "sha256": "33862b2ed28b69320d4518764ae3bc94ff51d1524994f91dcd6f93ce7716773e"
+  },
+  "stderr": {
+    "path": "receipts/collision-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

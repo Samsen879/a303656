@@ -1,0 +1,35 @@
+{
+  "repository":"Samsen879/a303656",
+  "baseline_pr":787,
+  "baseline_head":"d3a72fb153a9b9ce796b9832c6d0c461caef65fe",
+  "source_map":"source-map.json",
+  "light_runs":"receipts/light-runs.json",
+  "results":{
+    "952":{"status":"fixed-modulus reflection fails the true second division; actual shoulder square open"},
+    "953":{
+      "scope":{"index":14,"j":9,"twist":1,"x0":1,"labels":[1740,1722,1688,1362],"alpha":[1,47,9,0],"precision":13},
+      "published_full_replay_exit":0,"new_extinct_keys":88,"previous_947_extinct_keys":11,"combined_extinct_keys":99,
+      "p12_active_keys":121,"known_p13_live_keys":2,"unclassified_p13_active_keys":20,
+      "row29_by_family":{"1":10,"2":2,"3":10,"5":10,"6":3,"8":2,"9":8,"10":6},
+      "published_row_ledger_sha256":"e97f30b940061047fd352c4a35d77c3ac8328d1b85fef431b96bb57a40dfdebb",
+      "published_all_gate_sha256":"414f31304517a1c3174e63a2f341c35144453b2142e1939ab22a51a3c810db88",
+      "published_stdout_sha256":"d03f24e2d07c6d09b45ea1a2e361c3fc92238726614e4d304b76742e657e8ad0",
+      "local_raw_controls":8,"local_scope":"raw verification and exact key coverage/readback; dense full replay cited"
+    },
+    "954":{"status":"squareclass-2 first-column divisibility and literal protected height bound; +10 remains open","negative_gates_replayed":47},
+    "955":{"status":"at shell mu=32045, neither early coordinate can be supported on 2,3,5,13; norm open"},
+    "956":{"status":"absolute X^-1/100 saving for designated shared Vaughan prime contribution; nonsynchronous remainder open"},
+    "957":{"status":"bounded quartic half-trace family excluded by height bound under square leading condition; +10 remains open","negative_gates_replayed":47},
+    "958":{"status":"signed full progression background paid; sparsely occupied prime sign sum remains"},
+    "959":{"status":"conditional Gaussian orientation criterion; no two-square density or native witness","formal_filter_fraction":"14655805/16693248","shell_mu":32045},
+    "960":{"status":"prescribed branch may fail; unconditioned +10 open","mod31_pairs":32,"genus_excluded":16,"all_depth_good_branches":16},
+    "961":{"status":"exact composite switch and periodic density cancellation; actual occupied sum unresolved; direct Weil deficit >=.116"}
+  },
+  "protected_minus27":{"expression":"2t-27","modulus":81,"residue":54,"valuation_3":3},
+  "preserved":{
+    "367":{"window_limsup":"224885250841757/10^18","fixed_mod216_slice_limsup":"227577731963248/10^18"},
+    "356":{"physical_row_coverage":"348499/348511","audited_phase_target_pairs":"4788/4788","scope":"finite common CRT parent, original joint 5/29 and finite wings"},
+    "693":{"audit_parents":19487171,"first_complete_extinction":"11^11","scope":"fixed index76 seed; #345 frozen ledger used, independent full regeneration unfinished"},
+    "765_774":"Original PR scopes and certificates retained in anchored initial index."
+  }
+}

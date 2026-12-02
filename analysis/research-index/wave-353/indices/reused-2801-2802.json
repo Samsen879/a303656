@@ -1,0 +1,74 @@
+[
+  {
+    "pr": 2801,
+    "ref": "c12cc329815f1f8e89dd8158813fb521c175497e",
+    "path": "analysis/lean-triple-rank-two-full-pivot/Basis.lean",
+    "file": "sources/2803/Basis.lean",
+    "blob": "4df80d731cf85856c7d6c31f080cb45a1ba8b8e5",
+    "sha256": "fbc79333d80c64503f8b42c63587f0acfe031d8bd6eef03005a9accf5b70e688",
+    "size": 3593
+  },
+  {
+    "pr": 2801,
+    "ref": "c12cc329815f1f8e89dd8158813fb521c175497e",
+    "path": "analysis/lean-triple-rank-two-full-pivot/Chart.lean",
+    "file": "sources/2803/Chart.lean",
+    "blob": "5882e13865badf86509980fe487e670ead61a5e2",
+    "sha256": "83627b91acc1614172581a3444a34c7ef29fa232c88ba5404e0ea32bf1c838ff",
+    "size": 4963
+  },
+  {
+    "pr": 2801,
+    "ref": "c12cc329815f1f8e89dd8158813fb521c175497e",
+    "path": "analysis/lean-triple-rank-two-full-pivot/Filtered.lean",
+    "file": "sources/2803/Filtered.lean",
+    "blob": "1d4126883990d43ee1f01b64196b6f44be1e588f",
+    "sha256": "e025c6e74d843145ed3e1792fcf45a29e872d9a5f930010db157a73b0ddb6c84",
+    "size": 4844
+  },
+  {
+    "pr": 2801,
+    "ref": "c12cc329815f1f8e89dd8158813fb521c175497e",
+    "path": "analysis/lean-triple-rank-two-full-pivot/Geometry.lean",
+    "file": "sources/2803/Geometry.lean",
+    "blob": "9a116929202fe2e3cba6a2eca2c43938aca00610",
+    "sha256": "f744901f819b3924c2e004d160346bb0269bfcb5a46045fab99fa09c05412783",
+    "size": 6544
+  },
+  {
+    "pr": 2801,
+    "ref": "c12cc329815f1f8e89dd8158813fb521c175497e",
+    "path": "analysis/lean-triple-rank-two-full-pivot/Pivot.lean",
+    "file": "sources/2803/Pivot.lean",
+    "blob": "9c831ed73f2e0c57af56c52bcc998e55b7f7f54b",
+    "sha256": "74b5edf2fe58cf84188d0024287f25ed21d517f67aa982a1f88d1873572ce375",
+    "size": 6779
+  },
+  {
+    "pr": 2801,
+    "ref": "c12cc329815f1f8e89dd8158813fb521c175497e",
+    "path": "analysis/lean-triple-rank-two-full-pivot/RankOne.lean",
+    "file": "sources/2803/RankOne.lean",
+    "blob": "9e67745820aa86312c86bb1d66cc49d0668cc0cb",
+    "sha256": "066c1ed4f79e901f8677a23bc3ab35d3b3e00c69cb1f367d6b5a283010f548ff",
+    "size": 4145
+  },
+  {
+    "pr": 2802,
+    "ref": "e4c61bab55977dc17265de6605c2e5bc82a7168a",
+    "path": "analysis/ordinary-third-moment-repeat-terms/PROOF.md",
+    "file": "sources/2805/REPEAT_INPUT.md",
+    "blob": "50bb7efd563358637af53a3cd7123b7dd2304a20",
+    "sha256": "a8169c67d79c62bdaee6bc62fb9dc967dc1d8301d2d827f4ffcd8684009bc725",
+    "size": 13696
+  },
+  {
+    "pr": 2802,
+    "ref": "e4c61bab55977dc17265de6605c2e5bc82a7168a",
+    "path": "analysis/ordinary-third-moment-repeat-terms/verify.py",
+    "file": "sources/2805/repeat_input.py",
+    "blob": "316a9932977c0c15bacbcef9a777a95b4fd7b723",
+    "sha256": "8cb5a369141746fb136206f05b35ed4b63affb00c14d1583675195df428fd47a",
+    "size": 7399
+  }
+]

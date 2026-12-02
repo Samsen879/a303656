@@ -1,0 +1,38 @@
+{
+  "wave": 121,
+  "priority": [367, 356, 693, "765–774"],
+  "results": {
+    "1573": {
+      "head": "9e375ca99ef114cc9600740542b736d4536847f7",
+      "group": "C2^27 semidirect S27",
+      "cyclotomic_intersection": "Q",
+      "jacobi_G_F_B": [-1, 1, -1],
+      "sample_signed_cycles_at_19": {"1": "+", "3": "-", "5": "+", "18": "-"},
+      "literal_C": "UNKNOWN",
+      "proof": "independent derivation plus frozen Python and independent exact controls",
+      "pari_gp": "source pinned; runtime unavailable",
+      "mathematical_inputs": {"1550": "c2f2ce3f426aa7ae109272e050f66b530c74f2d5"}
+    },
+    "1576": {
+      "head": "9a80f6e12618a2b99bc0c317c306647593ea32d8",
+      "representatives": 89,
+      "labels": [1, 2, 3, 5, 6, 7],
+      "common_displacement_lower_bound": "U/2^21 per representative",
+      "proof": "verified with sharper six-row deletion bound 3q/128",
+      "independent_native_negative_gates": 24,
+      "independent_anchor_indices": [0, 1, 73, 88],
+      "exhaustive_displacement_enumeration": false,
+      "second_norm": "open",
+      "fixed_inputs": {"1549": "676ac0b00e54582e531b3f82c065b1c0479dce18"}
+    }
+  },
+  "retained_finite": {
+    "pr": 1560,
+    "head": "376fa9986285fa1a6bc3cbc0725478ebe3096f89",
+    "overall_ppm": "224.21",
+    "fixed_mod216_ppm": "226.89",
+    "threshold": "2^(Q^4), Q=2^(2*w^2), w=2^400"
+  },
+  "git_ancestry_audited": false,
+  "global_bound_changed": false
+}

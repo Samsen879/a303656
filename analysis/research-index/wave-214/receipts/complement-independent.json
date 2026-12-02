@@ -1,0 +1,19 @@
+{
+  "id": "complement-independent",
+  "argv": [
+    "python3",
+    "-B",
+    "complement_independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 4.076257,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/complement-independent.stdout",
+    "sha256": "77e6d03e9f8e8f21f8d91c268b9616fd6df4b6bdb42f9bd82aca35bb2fc441a9"
+  },
+  "stderr": {
+    "path": "receipts/complement-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

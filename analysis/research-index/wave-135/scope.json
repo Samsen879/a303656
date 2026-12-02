@@ -1,0 +1,40 @@
+{
+  "wave": 135,
+  "priority": [367,356,693,"765–774"],
+  "results": {
+    "1654": {
+      "head": "e07430aeef06eb63971046e06a72bae35cd52b08",
+      "status": "proof and full fixed-side enumeration independently verified",
+      "original_exponents": true,
+      "norm_labels": ["H","h2"],
+      "U_low32": 608661275,
+      "strict_height": true,
+      "marker_primes": [73,1181,29,53],
+      "U_mod_marker_squared": [1607,1328626,88,953],
+      "inert_panel": [7,11,19,23,31,101399],
+      "inert_reads_passing": 42,
+      "stage_counts": [11748,7,5,5,2,1],
+      "depth_countercontrol_U_low32": 4242056219,
+      "depth_countercontrol_first_residual_mod53_squared": 0,
+      "open": "all seven original Fano rows"
+    },
+    "1651": {
+      "head": "8aa8c5f077f7e5fbfb8e933421590e0c2ea4afec",
+      "status": "odd local representation verified; local Picard classification verified with independent analytic repair",
+      "pinned_proof_gap": "odd constant valuation alone cannot establish local Picard nonvanishing",
+      "repair": "normalized discriminant form at ordinary Gauss valuation; independently checked gcd gives squarefree G mod every p dividing C",
+      "known_inert_primes_verified": [3,7,863],
+      "excluded_scope": ["p=2", "global Picard membership", "literal C factorization or sum of squares"]
+    }
+  },
+  "dependency_edges": [
+    {"from":1654,"to":1644,"kind":"mathematical","scope":"primitive Gaussian direction and vertex identity"},
+    {"from":1651,"to":1642,"kind":"frozen_input","scope":"literal auxiliary coefficient equality"},
+    {"from":1651,"to":1642,"kind":"mathematical","scope":"discriminant descent, divisor comparison and norm constant"},
+    {"from":1651,"to":"CT–Parimala–Suresh Theorem 3.1","kind":"mathematical","scope":"all-discrete-valuations isotropy transfer over odd p"}
+  ],
+  "git_ancestry_audited": false,
+  "retained_asymptotic": 1529,
+  "retained_effective": {"pr":1629,"threshold":"2^(2^328)","caps_ppm_even_odd_overall":["225.002196400802","226.887315867680","224.202377299180"]},
+  "literal_rank7_C": "UNKNOWN"
+}

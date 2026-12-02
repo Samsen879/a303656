@@ -1,0 +1,26 @@
+[
+  {
+    "number": 2765,
+    "head_sha": "9b18e294fa932f42e32f5589b74e75bf52d26995",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "Extend the nonsingular mod-3 determinant twist to wide gaps",
+    "draft": true,
+    "body": "Strengthens #2763: for odd H and 3 not dividing H, the same exact canonical local coefficients hold with uniform error O_epsilon((1+Y+H)^(15/16+epsilon)). Gives a power saving throughout H <= (1+Y)^(16/15-delta) for each fixed delta in (0,1/15). Replaces the restrictive pivot cutoff with tie counting, the true Frobenius region and determinant slice volume, and averaged gcd in completed sums. Root verified the proof and exact replay, including ties, both physical endpoints and both shift-28 labels. Does not cover singular H, even H, the full ordinary aggregate, or a pointwise theorem."
+  },
+  {
+    "number": 2766,
+    "head_sha": "2a4026858f64a70815dd7cc30d2b08644bd3c13c",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "Exclude four original j=11 windows with a resumable dual replay",
+    "draft": true,
+    "body": "Four new original nonempty windows (1649,1), (3281,17), (6529,1), (13073,17) are excluded. Both exact engines matched all 2,974,064 addresses and masks and per-mask products in 18 fully committed clips. Independent whole-batch cold regeneration and merge matched receipt c99d4247c43151a766bbbb475e97054fd49cd6026b005763425907d077372e45. The public directory adapter was separately verified for full merge and partial regeneration. Missing clips never give closure and conflicting duplicate receipts are rejected. Source inputs are exact pins from #2757 and #2764, not duplicates; 63 other nonempty j=11 windows remain open."
+  },
+  {
+    "number": 2767,
+    "head_sha": "7fd8b698f2bde28bc2878f742ce936a6373f1f6f",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "Isolate and bound the frozen degree-one signed pairing",
+    "draft": true,
+    "body": "After cancelling completed exponent cycles inside the complete augmented low projection, the native degree-one pairing has an undoubled absolute bound below 15559390726488/10^18 on the #2646 interval. At the actual frozen prime 81944351 a primitive 4p mode survives even when the fresh-prime marginal is complete. A separate finite marked mod-7 control has both signs. The result does not meet the residual allowance even with zero clipping; no cap changes. Root verified all byte-pinned inputs and a clean offline replay. Supersets of the proof's scope are not asserted."
+  }
+]

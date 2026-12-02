@@ -1,0 +1,62 @@
+{
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "previous_wave_315_seal": "a70ad6e14abb4c20c84f6b5bac9104d686376469",
+  "official_index_pr": 787,
+  "official_index_readback": "8ea15c75675c5dc7457be1116285949ed059e330",
+  "heads": {
+    "2485": "fca0f3d31af9a43bb4e709f089752aec8c670666",
+    "2486": "a76615a1291b3ec2643b3cdf9d13b218b736dd11",
+    "2481": "cb97c0bcad5ef1eb648716b5a598ddcf295d48dd",
+    "2482": "061d6fa9b7daa7d2c044ad7f30ebdeddadfd8775",
+    "2478": "8b268a66ea9ce3e8e7ec9c44e4c498e52b53d52c",
+    "2479": "201bc274370f8e170f714b2a7bf677d70c39fce4",
+    "2471": "5f6bea481e55b672afe5d4f53107ffa1e69c2f06",
+    "2465": "8c3ce0f59043957f4b956d0f3e1528f125435434",
+    "2464": "7a17d31d63a3491045ef627e0dc6ffeddf24155a",
+    "2458": "b47e67001f17c4e5400e8b85d1ca285d15ec04dc",
+    "2451": "0dc12f4712bfa07476bee56361e3f3ae01a406a9",
+    "2447": "a1065924c09af4357b73e061a7fbf021cc13e2eb",
+    "2418": "147a9b88e92c170be877ff265f33582a32a116a2"
+  },
+  "edges": {
+    "2485": [
+      "2478: positive linked/large tail decomposition and exact base runner",
+      "2481: layer-dependent adjoined-LCM bound and later comparison",
+      "2471 and 2464: signed two-moment low scan and frozen original selector",
+      "2458 and 2451: raw/terminal payments, fixed physical scaling and modulus checks",
+      "2447, 2418, wave-295: actual inert same-anchor order-group and posterior proofs",
+      "wave-292: full low deep powers and effective prime domains",
+      "wave-308: literal weighted raw square and shifted endpoint accounting"
+    ],
+    "2486": [
+      "2478: positive linked/large tail decomposition and exact base runner",
+      "2481: layer-dependent LCM factor and later comparison",
+      "2471 and 2464: frozen selector and direct low-degree ledger",
+      "2458 and 2451: physical bridge, signed envelopes and reservoir bounds",
+      "2447, 2418, wave-295: true anchor reservoir and moment bounds",
+      "2485: earlier tradeoff comparison only, separate terminal cutoff"
+    ]
+  },
+  "official_blob_pins": {
+    "sources/index-787/LATEST.md": "588dc0f3aa4ac54fedda7174fcebfa499525947e",
+    "sources/index-787/README.md": "471560e3cfb133a32c3cc402fa77bc5a92715b29",
+    "sources/index-787/audit.json": "8a2a1c339a384e768b689cef942e1d0bc077dc6c",
+    "sources/index-787/followup-dependencies-313.json": "dc2d307c3f78886521103dad0ff2dd62263ff9aa",
+    "sources/index-787/verify_index.py": "07cf03b80224a6491bf89cd85914c99ffa6e44aa"
+  },
+  "antecedent_blobs": {
+    "sources/wave-311/sources/2464/low_degree.py": "f8bc6e23414bbf303220727415a24207a264c1b7",
+    "sources/wave-313/sources/2471/low_degree.py": "ec4acb8b67f8c7400385b34226ce4ccb6db77f6e"
+  },
+  "shared_base_blob": "9557809b8362db39f6f1eaf769fd758848519494",
+  "shared_base_sha256": "af096063b5f6b6ca8d46a9abd70fe632d3ac76a67fef7fbe844e5cd7b51626ae",
+  "archive_sha256": {
+    "sources/wave-309/manifest.json": "c50329a4e1a38dfa0a50dd9fbc417ffa43d00f4586c37c6a4a37ee05426703da",
+    "sources/wave-315/manifest.json": "c7ced92669bd6bee9c26e1170e0531edf92aea3452622d9596e3f7aaaaf9a7f3",
+    "sources/antecedents/LOW_PRIME_DEEP_TAIL.md": "89afe718be01b5916a8e24f94f101d8f04eecb52728268320489bfa626d6601c",
+    "sources/antecedents/WEIGHTED_RAW_BRIDGE_CANDIDATE.md": "88f5e83b199d9c49b250c280187077d920781c14d67de2675e7609014b237a44",
+    "sources/antecedents/expected-family.txt": "aa5d935c2138b19eff5ca8bb3cad8072ed8fb7ca5784770481d85d95497494bd",
+    "sources/antecedents/posterior-group-wave295.md": "c5a0db9e4ebb593260ae5be30545a5f025df6a88f556934d81569fdb2a44a353",
+    "sources/antecedents/prime-power-group-wave305.md": "0ec697e0c39c1ca683c2129607bfadb598152637897c917c45dfbf1f96a8eaec"
+  }
+}

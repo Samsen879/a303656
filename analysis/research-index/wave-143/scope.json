@@ -1,0 +1,21 @@
+{
+  "wave":143,
+  "priority":[367,356,693,"765–774"],
+  "results":{
+    "1686":{"head":"62aea272cf427f035ceebfe18b8a76f3ac98565a","status":"corrected octic exclusion independently verified","nonunit_test":"degree-19 component fixes parity, binary Frobenius includes zero in degree-eight component","mod4_unbranched":16,"mod8_per_even_positive_constant_layer":1024,"translated_mod4_rejected":28,"signed_false_positive_units":[7,7]},
+    "1687":{"head":"84417d39812a034fbc53ef814502c274512c8bb2","status":"shared mod-4 table and nonic exclusion independently verified","unbranched_types":[15,2,1],"translated_mod4_rejected":120,"remaining_rational_trace_degrees_if_exists":[10,16],"full_dyadic_image":"pinned #1655 replay passed"},
+    "1688":{"head":"370622f85ff8b6e9bc39fe51b7804d4591c49ba5","status":"ancestor support and finite depth reviewed; entire finite prime panel independently replayed","maximum_excluded_old_core_gates":11,"capacity_upper":"217/225","prime_bound":10000000,"inert_primes_checked":332397,"simultaneous_Wieferich_found":0,"unrestricted_finite_extinction":"open","true_integer_zero_rate":"open"}
+  },
+  "dependency_edges":[
+    {"from":1686,"to":1681,"kind":"proof_and_frozen_input","scope":"fixed J and prior degree, branch conventions"},
+    {"from":1686,"to":1678,"kind":"mathematical","scope":"even-degree cluster mechanisms with corrected Wave 141 sign"},
+    {"from":1687,"to":1686,"kind":"mathematical","scope":"shared mod-4 comparison and cubic ordinate disks"},
+    {"from":1687,"to":1655,"kind":"comparison_and_replay","scope":"unrestricted dyadic image"},
+    {"from":1688,"to":1684,"kind":"mathematical","scope":"zero limit iff finite absorption"},
+    {"from":1688,"to":1674,"kind":"mathematical","scope":"simultaneous Wieferich necessary gate and order lifting"}
+  ],
+  "git_ancestry_audited":false,
+  "retained_asymptotic":1529,
+  "retained_effective":{"pr":1629,"threshold":"2^(2^328)","caps_ppm_even_odd_overall":["225.002196400802","226.887315867680","224.202377299180"]},
+  "literal_rank7_C":"UNKNOWN"
+}

@@ -1,0 +1,117 @@
+{
+  "wave": 160,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1756": {
+      "head": "46ab8792948322cdea3e8b45e789dd320ae1bf2c",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "verified literal new rational prime and unique oriented Gaussian factor of the first block",
+      "factor": 2956614893,
+      "valuation_N1": 1,
+      "valuation_N2": 0,
+      "oriented_gaussian": [
+        10522,
+        -53347
+      ],
+      "cofactor_bits": [
+        110543,
+        110547
+      ],
+      "fixed_Xi": "UNKNOWN",
+      "actual_Fano_record": 5
+    },
+    "1757": {
+      "head": "bf585b44e016bafb48901fdac9b826e62ce73528",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "positive main-order orthogonal residual under moving modulus that reads 7 and misses 11",
+      "coefficient": "33191/40020750",
+      "scaling": "K^2/(log(3)*log(5))^2",
+      "conditions": [
+        "7 divides Q",
+        "11 does not divide Q",
+        "Q/gcd(Q,216)=o(T)",
+        "fixed A>0 and Y >= X/(log X)^A"
+      ],
+      "true_zero_rate": "open"
+    },
+    "1760": {
+      "head": "b45635ee67324913df9a413d5e3c5f41344772e9",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "independently verified primality of literal companion N",
+      "bits": 832,
+      "curve_steps": 38,
+      "terminal": 4595908526371,
+      "independent_terminal_base": 3,
+      "independent_finite_curve_checks": 26509,
+      "object": "N=C-2370^2",
+      "literal_C": "UNKNOWN"
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1756,
+      "to": 1752,
+      "head": "9a6f7d7665ea681de825aea0478210932127aae9",
+      "kind": "mathematical",
+      "scope": "quartic support and exact norm height interval"
+    },
+    {
+      "from": 1756,
+      "to": 1696,
+      "head": "7f5288704209da6595c2f10912434341874055fd",
+      "kind": "mathematical",
+      "scope": "native Gaussian block construction"
+    },
+    {
+      "from": 1760,
+      "to": 1742,
+      "head": "bef6eb44190124961a17d465e071209ac060f88d",
+      "kind": "comparison",
+      "scope": "literal companion of original-order half-class program"
+    },
+    {
+      "from": 1757,
+      "to": 1755,
+      "head": "1e0088e43c656b301b8274900ae07be0d6f4bf42",
+      "kind": "mathematical",
+      "scope": "actual mod-7 first-moment vector against normalized true count"
+    },
+    {
+      "from": 1757,
+      "to": 1754,
+      "head": "0d68875427ea72c08bd89aa00ae5426c84736e76",
+      "kind": "mathematical",
+      "scope": "single-label logarithmic short-window upper sieve"
+    },
+    {
+      "from": 1757,
+      "to": 1750,
+      "head": "5c80a0bbc09d5fa9101e25abf4681c7202795f29",
+      "kind": "mathematical",
+      "scope": "all inert high-tail arithmetic relaxation"
+    }
+  ],
+  "historical_correction": {
+    "pr": 1753,
+    "head": "5b3442d873271f1254a36671325b5e555535498b",
+    "readback_blob": "c7d883452b5590f9ae6cbd378dd721aa31b42f5a",
+    "scope": "README adds C=1 mod 8 for elimination and gives full ramified column in general"
+  },
+  "git_ancestry_audited": false,
+  "retained_asymptotic": 1529,
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}

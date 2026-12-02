@@ -1,0 +1,43 @@
+{
+  "wave": 82,
+  "anchor_787": "b6714128dcf7dfc1a68ab61c95226543f09ac376",
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_bound": {
+    "source_pr": 1185,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883775765992,
+    "each_mod216_numerator": 227576280560369,
+    "status": "unchanged"
+  },
+  "claims": [
+    {
+      "pr": 1363,
+      "head": "bb84c1e0876f11bb623c92847b61e522798db320",
+      "proof_status": "verified for stated v interval",
+      "theta_cut": "2/5",
+      "v": [
+        ".51",
+        ".58"
+      ],
+      "normalized_coefficient": "sqrt(5/8)-1 multiplying alpha_V*E",
+      "uniform_BV_exponent": "strictly below .255 across the whole sub-box; .29 only at the upper p extreme, with log slack",
+      "open": "smaller complement and other p sectors for this individual result"
+    },
+    {
+      "pr": 1366,
+      "head": "4d0f1b7f56e607285d61231b24e43e9198eb0052",
+      "proof_status": "verified for fixed nondecreasing piecewise-continuous theta and sufficiently large fixed B",
+      "theta": "6/25 < inf(theta) <= sup(theta) <= 1/2",
+      "scope": "whole original P box, p exponent .501 through .990, X then H",
+      "constant_at_half": "(1/sqrt(2)-5/(2*sqrt(6)))*alpha*E",
+      "frontier": "D on sqrt(X)/log(X)^B scale; T~sqrt(CP) gives no guaranteed saving",
+      "finite_control": "unpadded theta=v-.1 narrower e<X^(.6)/9 sub-slice; replay additionally computed full unpadded finite lists",
+      "open": "smaller complement and true Boolean mixed limit"
+    }
+  ]
+}

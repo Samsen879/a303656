@@ -1,0 +1,31 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+ClockLift.lean: OK
+ClockPower.lean: OK
+ClockTower.lean: OK
+CoupledClocks.lean: OK
+Cover2616.lean: OK
+H91.lean: OK
+Inert.lean: OK
+LocalObstruction.lean: OK
+MarkedClock.lean: OK
+MovingOffset.lean: OK
+NativeH91.lean: OK
+OddValuation.lean: OK
+Panel2616.lean: OK
+QuadraticClockLift.lean: OK
+README.md: OK
+replay.sh: OK
+ROOT_REPLAY.txt: OK
+'MovingOffset.CoupledClocks.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.NativeH91.address_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Coupled2616.pAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Coupled2616.qFrozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Coupled2616.markedValuationTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Coupled2616.earlierPanelCoarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Coupled2616.OriginalPanel.twoSquarePart' depends on axioms: [propext, Quot.sound]
+'H91Coupled2616.OriginalPanel.fiveUnitClass' depends on axioms: [propext]
+'H91Coupled2616.completeMarked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Coupled2616.coarseEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS full marked H91 residue class with the original earlier panel
+PASS exact odd caps at 199 and 6367 on complementary digits
+PASS coarse address has both valuations exactly two and retains the earlier panel

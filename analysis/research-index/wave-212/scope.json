@@ -1,0 +1,272 @@
+{
+  "audited_heads": [
+    {
+      "number": 2019,
+      "head_sha": "a60d11c849cbc40f4d03524ed44f2618d0540c5b",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 2022,
+      "head_sha": "4f6e79badee1b30c6456928e7a688e554f7df100",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 2018,
+      "head_sha": "e3b46ca1340deecab9bc0afe85e7a94977985aad",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 2024,
+      "head_sha": "a6d35e7881e2931fa0fc9ec053e5051b75e8138e",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "base": 2014,
+      "head": 2019,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1895,
+      "head": 2019,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1885,
+      "head": 2019,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "base": 2019,
+      "head": 2022,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1885,
+      "head": 2022,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "base": 2003,
+      "head": 2018,
+      "status": "diverged",
+      "ahead_by": 7,
+      "behind_by": 2
+    },
+    {
+      "base": 2012,
+      "head": 2018,
+      "status": "diverged",
+      "ahead_by": 7,
+      "behind_by": 7
+    },
+    {
+      "base": 2009,
+      "head": 2024,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1944,
+      "head": 2024,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 4
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "dependency_heads": [
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1895,
+      "head": "aec246536d64d0f530c54fbbade90a8cc75253ad"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417"
+    },
+    {
+      "pr": 2003,
+      "head": "0f47fd9bc0de8c54fb4b389749f537fc031b28e6"
+    },
+    {
+      "pr": 2006,
+      "head": "fa634f1668d0c0fcf05699e55f06e14c573e046e"
+    },
+    {
+      "pr": 2009,
+      "head": "e64dcf2b42957ec07996b9329e74fc1f03ea91fb"
+    },
+    {
+      "pr": 2012,
+      "head": "02997be3f9098094c1f7c31fd9e1b44695f62bf0"
+    },
+    {
+      "pr": 2014,
+      "head": "9b8ab093d222a715a1ae620f39c919eca4f80607"
+    }
+  ],
+  "proof_edges": [
+    [
+      1895,
+      2019,
+      "Pell determinant integrality and lower gap"
+    ],
+    [
+      2006,
+      2019,
+      "analytic expression and bidisk estimate"
+    ],
+    [
+      2019,
+      2022,
+      "ray nonrationality and finite residual order"
+    ],
+    [
+      2009,
+      2024,
+      "literal local panel construction"
+    ]
+  ],
+  "fixed_input_edges": [
+    [
+      1885,
+      2019,
+      "protected byte replay"
+    ],
+    [
+      1885,
+      2022,
+      "protected byte replay"
+    ],
+    [
+      1944,
+      2024,
+      "literal polynomial"
+    ],
+    [
+      2003,
+      2018,
+      "five-row coordinate data"
+    ],
+    [
+      2012,
+      2018,
+      "three large-row controls and fixed-axis setup"
+    ]
+  ],
+  "comparison_edges": [
+    [
+      2014,
+      2019,
+      "factor 130 on all frozen heights"
+    ]
+  ],
+  "results": {
+    "2019": {
+      "status": "proof_and_independent_nonsquare_ray_checks_pass",
+      "scope": "eventual for each finite rational R",
+      "ray_root_difference_at_least": "4p",
+      "first_nonzero_degree_at_most": "6(r+s)"
+    },
+    "2022": {
+      "status": "uniform_enclosures_and_exact_cutoff_pass",
+      "N": "800*(6R+5)^2",
+      "scope": "integral R>=1, rational upper slope by ceiling",
+      "quadratic_budget": "772 L^2+17 L < 800 L^2",
+      "at_E_R_star": "38064086244995605107100075179016755675899734915695057634442350170323411311214565369411825974148012621126149320494",
+      "protected_9_47_e73": true
+    },
+    "2018": {
+      "status": "fresh_focused_join_byte_equal_and_independent_literals_pass",
+      "three_distinct_tags": [
+        3574642075,
+        2964039003,
+        749130907
+      ],
+      "focus_records": 125106783,
+      "focus_joins": 134,
+      "focus_required_six_base_rows": 0,
+      "focus_near_miss": {
+        "tag": 318189851,
+        "reciprocal_addresses": [
+          34662954333,
+          36465101474
+        ],
+        "missing_row": 73,
+        "inert_fail": 11
+      },
+      "other_28_chamber_searches": "upstream counts only in this wave"
+    },
+    "2024": {
+      "status": "global_valuation_proof_and_independent_panel_pass",
+      "scope": "monic separable rational support coprime to H with actual ordinate",
+      "denominator_norm": "all inert exponents even, including 863",
+      "exceptional_depths": [
+        "0<a<2",
+        "a=2",
+        "a>2"
+      ],
+      "positive_numerator": "P(t) positive and its M-coprime part is a two-square norm",
+      "control_denominators": [
+        "1416199141317636315306772561",
+        "4248597423952908945920317683"
+      ]
+    }
+  },
+  "pending_prior": {
+    "1966": [
+      "uniform weighted gap tail",
+      "endpoint shoulder estimates"
+    ]
+  }
+}

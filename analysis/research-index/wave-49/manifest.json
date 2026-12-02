@@ -1,0 +1,109 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5187,
+      "sha256": "acc367939a42d3d803057aeaf8ce1cce730bef48a623f227ca968f0a8d039330"
+    },
+    {
+      "path": "check.py",
+      "bytes": 3960,
+      "sha256": "40b8f57d5bdf61d449b8cd02268c78052f85bb7664f8a4d25e716e706cb6437a"
+    },
+    {
+      "path": "p43-stop-loss.md",
+      "bytes": 1993,
+      "sha256": "64cdf7a21364494d5febaeeb346ba83eb3f9dccddfe24c972bd521caaad1dec0"
+    },
+    {
+      "path": "receipts/1167-baseline.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "receipts/1167-baseline.stdout",
+      "bytes": 43,
+      "sha256": "ff316171658251415ef1416752a07ed8f057f1e322361c8a14de35cfe394e1f9"
+    },
+    {
+      "path": "receipts/1173-original.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "receipts/1173-original.stdout",
+      "bytes": 111,
+      "sha256": "f0654f9f01289deed4d89db6dd2ac574ff0be295035a806536059eb251af1f04"
+    },
+    {
+      "path": "receipts/independent.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "receipts/independent.stdout",
+      "bytes": 395,
+      "sha256": "5eae4027bccd897d56df5594c6492c6e2ea024c23bf4b83cb02bf849aec92255"
+    },
+    {
+      "path": "receipts/runs.json",
+      "bytes": 1462,
+      "sha256": "cca5729785f13ecb9466648a75857bfa78b4aaa89a1927dd8d80e54050593d72"
+    },
+    {
+      "path": "scope.json",
+      "bytes": 1361,
+      "sha256": "31c1bac1ab1d635f946ee11dc7be5b15b25052146d5cebfca1bc405904050bea"
+    },
+    {
+      "path": "source-map.json",
+      "bytes": 3877,
+      "sha256": "4de592997b65c7fef08baf9b1d3a523503ed8e3e5d98a9a5b282adcc4b0cd0e2"
+    },
+    {
+      "path": "sources/1116/README.md",
+      "bytes": 5088,
+      "sha256": "264f30a325cec95f7506ff88a705978d0f43ec74d0ce549d275ded09e84556d6"
+    },
+    {
+      "path": "sources/1151/README.md",
+      "bytes": 12450,
+      "sha256": "b99690b11b4287a09ef01cd8a4b9ed0f00787300074b365b3646b47614d51891"
+    },
+    {
+      "path": "sources/1167/README.md",
+      "bytes": 13949,
+      "sha256": "b86cbb549afefc604072c04ba679c6733cefe11496ccf24a217901a77573ee54"
+    },
+    {
+      "path": "sources/1167/verify.py",
+      "bytes": 1538,
+      "sha256": "53122f2bc40aa8b890df02af9513ea6f4666e2a1e139ac796bf1667da09cc306"
+    },
+    {
+      "path": "sources/1170/README.md",
+      "bytes": 4218,
+      "sha256": "060408dc08a026ac105db0ffc6986614253d986372d7ce3733d243605d13b78a"
+    },
+    {
+      "path": "sources/1173/README.md",
+      "bytes": 2709,
+      "sha256": "069e5d26c74f127f78b7644deea8c8a67d7a7875fbc49e215c978f29f55461c3"
+    },
+    {
+      "path": "sources/1173/verify.py",
+      "bytes": 1939,
+      "sha256": "355b9db98c621c0e7871fc27bc358380551cca340346ffe15ebdabae00ebe933"
+    },
+    {
+      "path": "sources/340/README.md",
+      "bytes": 3371,
+      "sha256": "7bf3368374e349cec3bf7f1fb1ecb23f2da7af7090655597d355d60d8e44c1bf"
+    },
+    {
+      "path": "sources/367/README.md",
+      "bytes": 2957,
+      "sha256": "b934e69b6ef9726b74a8800e10002c75ae3150983462bbaf9e7733ed3801e709"
+    }
+  ]
+}

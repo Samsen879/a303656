@@ -1,0 +1,20 @@
+{
+  "id": "pr-1623",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1623/verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 1.146697,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1623.stdout",
+    "sha256": "fa13e80f3cdfde0747a1ab45f641bf63eda2aacfd5cd200b79d1e37879196c7c"
+  },
+  "stderr": {
+    "path": "receipts/pr-1623.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

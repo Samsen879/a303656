@@ -1,0 +1,70 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+EvenNorm.lean: OK
+Witnesses.lean: OK
+Bridge.lean: OK
+Power.lean: OK
+Offset.lean: OK
+Shell.lean: OK
+Cut.lean: OK
+Native.lean: OK
+Replay.lean: OK
+Audit.lean: OK
+README.md: OK
+REUSED-2782.sha256: OK
+lean-toolchain: OK
+replay.sh: OK
+EvenNorm.lean: OK
+Witnesses.lean: OK
+Bridge.lean: OK
+'DyadicShell.upPow_norm' depends on axioms: [propext, Quot.sound]
+'DyadicShell.downPow_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.down_up_pow' depends on axioms: [propext, Quot.sound]
+'DyadicShell.up_down_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.down_up_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.up_down_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.twice_doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.zero_up_pow' depends on axioms: [propext, Quot.sound]
+'DyadicShell.zero_down_pow' depends on axioms: [propext, Quot.sound]
+'DyadicShell.raise_slots' depends on axioms: [propext, Quot.sound]
+'DyadicShell.lower_slots' depends on axioms: [propext, Quot.sound]
+'DyadicShell.raise_two' depends on axioms: [propext, Quot.sound]
+'DyadicShell.down_up_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.up_down_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.scaled_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.dyadic_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.zero_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.residue15_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.unique_shell' does not depend on any axioms
+'DyadicShell.norms_same_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.norm_not_three' depends on axioms: [propext, Quot.sound]
+'DyadicShell.norm_two_mod_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.shell_two_empty_at_four_mod_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.partition_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.even_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.shell_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.down_up_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.up_down_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.up_cut_keeps_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.four_chart' depends on axioms: [propext, Quot.sound]
+'DyadicShell.four_cut_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.four_shell_cut_iff' depends on axioms: [propext]
+'DyadicShell.Controls.mem_byNorm' depends on axioms: [propext, Quot.sound]
+'DyadicShell.Controls.scan_mem' depends on axioms: [propext, Quot.sound]
+'DyadicShell.Controls.scan_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.Controls.native_shifts' does not depend on any axioms
+'DyadicShell.Controls.four_exhaustive' depends on axioms: [propext, Quot.sound]
+'DyadicShell.Controls.eight_exhaustive' depends on axioms: [propext, Quot.sound]
+'DyadicShell.Controls.native_floors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicShell.Controls.native_profiles' depends on axioms: [propext, Quot.sound]
+'DyadicShell.Controls.native_chart' depends on axioms: [propext, Quot.sound]
+'DyadicShell.Controls.endpoint_controls' depends on axioms: [propext, Quot.sound]
+'DyadicShell.Controls.no_round_toward_zero' does not depend on any axioms
+'EvenNorm.Pair.double_norm' depends on axioms: [propext, Quot.sound]
+'EvenNorm.Pair.twice_half_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenNorm.Pair.half_double' depends on axioms: [propext, Quot.sound]
+'EvenNorm.Pair.double_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenNorm.zero_fixed' depends on axioms: [propext, Quot.sound]
+'OddGapBridge.odd_norm_mod_four' depends on axioms: [propext, Quot.sound]
+PASS native gap 4 shells [4, 6, 0, 0] and gap 8 shells [3, 6, 4, 0]
+PASS two canonical doublings reproduce each residue-zero shell
+PASS zero atom included on (7,8] and excluded on (8,9]

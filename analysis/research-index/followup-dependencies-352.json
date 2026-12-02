@@ -1,0 +1,32 @@
+{
+  "previous": "followup-dependencies-351.json",
+  "not_git_ancestry": true,
+  "verified": [
+    2800,
+    2801,
+    2802
+  ],
+  "release_side_followups": [
+    {
+      "from": 2800,
+      "to": 2797,
+      "kind": "Signed primitive-pivot translated quadratic band and common determinant coordinates."
+    },
+    {
+      "from": 2801,
+      "to": 2797,
+      "kind": "Integer primitive-pivot formula, full parity and exact cut."
+    },
+    {
+      "from": 2801,
+      "to": 2798,
+      "kind": "Verbatim geometry, signed gap and floor-cut Lean input for the #2794 mathematical chart."
+    },
+    {
+      "from": 2802,
+      "to": 2794,
+      "kind": "Exact labelled cube split, originally repeated-side multiplicity and native shifts."
+    }
+  ],
+  "all_edges": "wave-352/index/followup-dependencies-352.json"
+}

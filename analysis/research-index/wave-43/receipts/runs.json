@@ -1,0 +1,110 @@
+{
+  "765": {
+    "command": [
+      "timeout",
+      "40s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/765/verify.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.022,
+    "output": "receipts/765.stdout",
+    "stderr": "receipts/765.stderr",
+    "sha256": "c09bb132b961a30df1c4cd1653aaaa203bd1c217121bf573bba0be53b6b38911"
+  },
+  "768": {
+    "command": [
+      "timeout",
+      "40s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/768/verify.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.051,
+    "output": "receipts/768.stdout",
+    "stderr": "receipts/768.stderr",
+    "sha256": "d108b4c211c1d21a3296b75e59790324a66bdc8a93a7e94ca16622cb34219e1d"
+  },
+  "1105": {
+    "command": [
+      "timeout",
+      "40s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1105/replay.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.382,
+    "output": "receipts/1105.stdout",
+    "stderr": "receipts/1105.stderr",
+    "sha256": "fdd6e21d3dadf05c279341e1d6b3bdf0e278d2533626c53edd86b41b0d5c3dd3"
+  },
+  "1110": {
+    "command": [
+      "timeout",
+      "40s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1110/replay.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.353,
+    "output": "receipts/1110.stdout",
+    "stderr": "receipts/1110.stderr",
+    "sha256": "a04351b4c9119f900b8cbacf81619461587129c1b550c857ff9b0aa214c186da"
+  },
+  "1116": {
+    "command": [
+      "bash",
+      "-o",
+      "pipefail",
+      "-c",
+      "cd split && python3 -I -S -B ../sources/1116/split_patch.py && g++ -O3 -std=c++17 qr20.cpp -lgmpxx -lgmp -o qr20 && timeout 240s ./qr20 | tee qr20_rounded.out | python3 -I -S -B ../sources/1116/check20.py"
+    ],
+    "exit_code": 0,
+    "seconds": 171.924,
+    "output": "receipts/1116.stdout",
+    "stderr": "receipts/1116.stderr",
+    "sha256": "b26947efaf90631921b79e93642a61734159c46a860c960c3257098ba08e06b1",
+    "rounded_matrix_sha256": "38a8d767040aa176df2a690f71340665aeb02945fa76166acc4fefe5d42dea59"
+  },
+  "1137": {
+    "command": [
+      "timeout",
+      "40s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1137/verify.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.227,
+    "output": "receipts/1137.stdout",
+    "stderr": "receipts/1137.stderr",
+    "sha256": "48c0db5089adc93dcde7470e2b44b03529a54d60a3081ff3b6186044620d6014"
+  },
+  "portable_checker": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "check.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.068,
+    "output": "receipts/check.stdout",
+    "sha256": "355265af1676a3f0ded216bbc52d8bc0df929058f43b7123182f3231101d3c75"
+  }
+}

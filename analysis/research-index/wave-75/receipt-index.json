@@ -1,0 +1,139 @@
+{
+  "receipts": {
+    "atlas-1312": {
+      "id": "atlas-1312",
+      "argv": [
+        "timeout",
+        "180",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "verify.py",
+        "--atlas-only"
+      ],
+      "cwd": "sources/1312/a303656-k57-merged-audit",
+      "wall_seconds": 52.581902,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/atlas-1312.stdout",
+        "sha256": "267fd4e80d073f9b20ecd15f4730fc4aab819bd932a1ae6cf4c4a950777f6d29"
+      },
+      "stderr": {
+        "path": "receipts/atlas-1312.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "charts-016": {
+      "id": "charts-016",
+      "argv": [
+        "timeout",
+        "450",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "verify.py",
+        "0",
+        "1",
+        "6"
+      ],
+      "cwd": "sources/1312/a303656-k57-merged-audit",
+      "wall_seconds": 331.911614,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/charts-016.stdout",
+        "sha256": "0bb9e0b49106cab5b5d0f9d5f399d24a55448a8e6ffc54ecb8693f955c6908a2"
+      },
+      "stderr": {
+        "path": "receipts/charts-016.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "constituent-1312": {
+      "id": "constituent-1312",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "independent-atlas.py",
+        "--constituents-only"
+      ],
+      "cwd": ".",
+      "wall_seconds": 0.260139,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/constituent-1312.stdout",
+        "sha256": "e8e0e301cd41560aa35dac6f2a6fbf32a578a11b8c9905f1282986b95323fd47"
+      },
+      "stderr": {
+        "path": "receipts/constituent-1312.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "frozen-1315": {
+      "id": "frozen-1315",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "verify.py"
+      ],
+      "cwd": "sources/1315",
+      "wall_seconds": 0.031622,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/frozen-1315.stdout",
+        "sha256": "7dd52cced1e099af7269f01cbec10630c372de80b59e6dbef6e0ec2a6f045e5d"
+      },
+      "stderr": {
+        "path": "receipts/frozen-1315.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "independent-1312": {
+      "id": "independent-1312",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "independent-atlas.py"
+      ],
+      "cwd": ".",
+      "wall_seconds": 0.294044,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/independent-1312.stdout",
+        "sha256": "866267c91a459c95cd2814a255d25089c87b9db1ea865f98030954d4cf42faaa"
+      },
+      "stderr": {
+        "path": "receipts/independent-1312.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "independent-1315": {
+      "id": "independent-1315",
+      "argv": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "independent-math.py"
+      ],
+      "cwd": ".",
+      "wall_seconds": 0.76643,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/independent-1315.stdout",
+        "sha256": "47d39d4aa212b0f2988973a008829d21ceb476ebf46bf02e49766cab4e0287b5"
+      },
+      "stderr": {
+        "path": "receipts/independent-1315.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  }
+}

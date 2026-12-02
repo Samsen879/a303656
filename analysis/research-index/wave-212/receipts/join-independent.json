@@ -1,0 +1,20 @@
+{
+  "id": "join-independent",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "join_independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 3.530438,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/join-independent.stdout",
+    "sha256": "079e22b6add66a495acd34d99b5550b2a8e3a5600e3a1bdb4bf8c289e82ab342"
+  },
+  "stderr": {
+    "path": "receipts/join-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

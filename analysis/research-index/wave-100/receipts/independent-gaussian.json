@@ -1,0 +1,20 @@
+{
+  "id": "independent-gaussian",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-gaussian.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.197482,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-gaussian.stdout",
+    "sha256": "3e1bb4ea74f4b63545f077c40aa69d8c2735658bc17e50fb3cba8fdb4b519e37"
+  },
+  "stderr": {
+    "path": "receipts/independent-gaussian.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

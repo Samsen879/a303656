@@ -1,0 +1,6 @@
+Native interior norm boundary: the 3-by-3 grid has no line crossings, and the discriminant marks its atom.
+Vertical exceptions, a whole horizontal grid line and reversed signed endpoints checked.
+  Closed upper cut, K=12: 0 inner boxes, 126 outer boxes, area gap 7/2.
+Native (4,14) at n=248: A=20, Q=400, gcd=5. Covers checked on both cuts.
+  Closed upper cut, K=15: 1 inner boxes, 171 outer boxes, area gap 136/45.
+Native (2,652) at n=2828: A=5, Q=25, gcd=5. Covers checked on both cuts.

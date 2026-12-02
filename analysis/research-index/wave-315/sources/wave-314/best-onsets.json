@@ -1,0 +1,62 @@
+{
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "exponent_unit": 1125899906842624,
+  "probability_scale": 1000000000000000000,
+  "denominator": "floor(2X)-floor(X)",
+  "earlier_family": {
+    "128": 224250412942824,
+    "256": 224230185413199,
+    "512": 224218457811241,
+    "1024": 224211611526510
+  },
+  "targeted": {
+    "1500": {
+      "safe": 224202812592282,
+      "physical": 224202580241489,
+      "pr": 2478,
+      "frontier": true
+    },
+    "1550": {
+      "safe": 224202785922251,
+      "physical": 224202557792269,
+      "pr": 2478,
+      "frontier": true
+    },
+    "1650": {
+      "safe": 224202747241310,
+      "physical": 224202526961693,
+      "pr": 2478,
+      "frontier": true
+    },
+    "1700": {
+      "safe": 224202692724034,
+      "physical": 224202475985529,
+      "pr": 2478,
+      "frontier": true
+    },
+    "1750": {
+      "safe": 224202741963693,
+      "physical": 224202528760549,
+      "pr": 2471,
+      "frontier": false
+    },
+    "1850": {
+      "safe": 224202754653025,
+      "physical": 224202547326727,
+      "pr": 2465,
+      "frontier": false
+    },
+    "2048": {
+      "safe": 224202653674856,
+      "physical": 224202458042366,
+      "pr": 2465,
+      "frontier": true
+    }
+  },
+  "historical_1700": {
+    "safe": 224202764025981,
+    "physical": 224202547287476,
+    "pr": 2471,
+    "frontier": true
+  }
+}

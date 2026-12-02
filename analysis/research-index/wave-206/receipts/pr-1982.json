@@ -1,0 +1,19 @@
+{
+  "id": "pr-1982",
+  "argv": [
+    "python3",
+    "-B",
+    "sources/1982/full_kummer_words.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 25.079792,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1982.stdout",
+    "sha256": "8c9f4327481311044a97d414ad2da9f8074e8a3b1b1c29044f0d9136b879ffd6"
+  },
+  "stderr": {
+    "path": "receipts/pr-1982.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

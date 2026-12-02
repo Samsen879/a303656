@@ -1,0 +1,107 @@
+{
+  "check": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "check.py"
+    ],
+    "cwd": ".",
+    "elapsed_seconds": 1.1292,
+    "exit_code": 0,
+    "stdout_sha256": "6b93eb041b0f21b061281b2dd34e0db1c571429fb7791b5621782a61c4c01b30"
+  },
+  "k52-join": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1081/join52.py",
+      "sources/1081/k52_g0.out",
+      "sources/1081/k52_g1.out",
+      "sources/1081/k52_g2.out",
+      "sources/1081/k52_g3.out",
+      "sources/1081/k52_g4.out",
+      "sources/1081/k52_g5.out"
+    ],
+    "cwd": ".",
+    "elapsed_seconds": 0.0341,
+    "exit_code": 0,
+    "stdout_sha256": "0e49913506eb7d5b1d996e3f9be7d8f4e3ca69f9e17374173098c67c6514a75c"
+  },
+  "k52-raw": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "../../../wave-35/sources/1081/raw_k52.py",
+      "../../../../evidence/771"
+    ],
+    "cwd": "../wave-29/sources/1021",
+    "elapsed_seconds": 0.3643,
+    "exit_code": 0,
+    "stdout_sha256": "4ec500fe0e8669e5046708c5a2d35e1c774911410b22bd484f41b1e8cfcc9c54"
+  },
+  "1084": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1084/replay.py"
+    ],
+    "cwd": ".",
+    "elapsed_seconds": 0.022,
+    "exit_code": 0,
+    "stdout_sha256": "cfdf2a3e809b92fe264085b92ae892e08334e7cf3b49cd018e2b4a088fe54e3b"
+  },
+  "1085": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1085/replay.py"
+    ],
+    "cwd": ".",
+    "elapsed_seconds": 0.0502,
+    "exit_code": 0,
+    "stdout_sha256": "2dc77e45f2c2cd5091b02f0c4b77807f1e39f41df83cd6869abf252ee1702413"
+  },
+  "1087": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1087/replay.py"
+    ],
+    "cwd": ".",
+    "elapsed_seconds": 0.0544,
+    "exit_code": 0,
+    "stdout_sha256": "bc619bb23c560cb717d86d248dc8161ca2e7bc8b77cba9dbfa1e270639224623"
+  },
+  "k52-g2-actual": {
+    "command": [
+      "timeout",
+      "210s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1081/k52.py",
+      "../wave-33/sources/1074/k51.py",
+      "../wave-30/sources/1049/k50_batch.py",
+      "../wave-30/sources/1049/k50_979_pinned.py",
+      "../../evidence/771",
+      "2"
+    ],
+    "cwd": ".",
+    "timeout_seconds": 210,
+    "exit_code": 124,
+    "stdout_sha256": "f2b183bee4a9b09d0d91b8e661cabd67c3dcaad582feb431fd85ad09801c53a1"
+  }
+}

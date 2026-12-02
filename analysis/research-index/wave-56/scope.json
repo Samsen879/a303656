@@ -1,0 +1,59 @@
+{
+  "wave": 56,
+  "index_head": "9a9f39e39859e33ffcace708fb5386d8e68ca638",
+  "corner": {
+    "pr": 1208,
+    "head": "da35eda2f008469b2f8093328681a91b63a4ed06",
+    "title": "Derive one p16 corner normal form across all eleven fixed K5(7) charts",
+    "body": "Exact shared coefficient jet controls eleven disjoint physical corner balls. Coefficient dependence may require the sixth digit and source quintic, but root support stays the same in these balls. No whole-key count."
+  },
+  "lattice": {
+    "pr": 1207,
+    "head": "0ec1acf33ccbee2747c926fec369e53618cfb9da",
+    "title": "Separate bounded native 5-adic scalar cancellation from ternary norm realizability",
+    "body": "Reproduced 16D and 19D exact separation and scalar pigeonhole feasibility across two digits of the mixed denominator. Full formula control exceeds coefficient bounds and stays noninteger."
+  },
+  "p16": {
+    "physical_balls": 11,
+    "newton_nodes": 252,
+    "roots_per_ball_at_p15": "11^34",
+    "roots_per_ball_at_p16": "11^37",
+    "whole_chart_count": false,
+    "whole_key_count": false,
+    "independent_raw_controls": 33
+  },
+  "boxes": {
+    "dim16": {
+      "depth": 280000,
+      "regeneration": "inherited same bytes from Wave 55; replay this wave of inverse check",
+      "independent_inverse": true
+    },
+    "dim19": {
+      "depth": 330000,
+      "regenerated_here": true,
+      "wall_seconds": 406.728229,
+      "sha256": "2a4f2d2896b7e8fe6a07d688f913be3da2d9a8ca385c9789717431bb6c9896a0",
+      "independent_inverse": true
+    },
+    "first_dim": 22,
+    "two_layer_dim": 44,
+    "scalar_Z5_square": true,
+    "all_three_rows_bounded": false,
+    "unbounded_control_integer_target": false
+  },
+  "priority_preserved": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "repository": "Samsen879/a303656",
+  "prs": [
+    {
+      "number": 1148,
+      "head_sha": "69fab42a1184b9f56f61fe4a5c09f734438ef55a",
+      "head": "research/native-k50-k51-full-p15",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Count both K5(0) and K5(1) completely modulo 11^15"
+    },
+    {
+      "number": 787,
+      "head_sha": "4f8c81f5bfa1334b6710184ffdb9b5a67c1d6681",
+      "head": "research/maintained-theorem-index",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Index A303656 theorems, proof dependencies, and replay coverage"
+    },
+    {
+      "number": 972,
+      "head_sha": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "head": "research/native-j9-p13-complete-key-partition",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Close the thirteenth-layer count for all 121 active native j=9 keys"
+    },
+    {
+      "number": 1061,
+      "head_sha": "afd420ae9135f3966ede50f2ea82d8b5445c80f2",
+      "head": "research/r12-fixed-j9-k50-p14-complete-1140",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Complete the K5(0) p14 census across both quartic gates and all 211 charts"
+    },
+    {
+      "number": 1074,
+      "head_sha": "745e4e4c7bee1dbcb5af14e307214faf79afcb09",
+      "head": "research/r12-fixed-j9-k51-p14-complete-1156",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Complete the K5(1) p14 census with a common tangent-kernel criterion"
+    },
+    {
+      "number": 928,
+      "head_sha": "5bc4a603eff652fece19ff0c295ffe0f817e247b",
+      "head": "research/index14-j9-other-200-charts-p14",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Census the other 200 native j9 source charts at 11^14"
+    },
+    {
+      "number": 934,
+      "head_sha": "ff269a59478da608ba1f7a957ba91199d824524e",
+      "head": "research/index14-j9-four-chart-p15-extinction",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Prove four specified native j9 charts extinct at 11^15"
+    },
+    {
+      "number": 771,
+      "head_sha": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "head": "research/r12-native-index12-thin-fourteenth-lifts",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Complete the thin index-12 fourteenth-lift census"
+    },
+    {
+      "number": 1118,
+      "head_sha": "c682e6f20d3a23bbf91889b13aa8cd3bcdcd697b",
+      "head": "research/fixed-j9-k5-p15-row29-cross-key",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Complete K5(8) at p15 and certify original-row gates on two K5(5) ancestors"
+    },
+    {
+      "number": 1134,
+      "head_sha": "de33a22ddb62f4663a8c91adaef82e2bfb907404",
+      "head": "research/native-k55-full-p15",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "title": "Count every fixed K5(5) branch modulo 11^15"
+    }
+  ],
+  "git_compares": [
+    {
+      "from": 972,
+      "to": 1148,
+      "base": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "head": "69fab42a1184b9f56f61fe4a5c09f734438ef55a",
+      "status": "diverged",
+      "common": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "from": 1061,
+      "to": 1148,
+      "base": "afd420ae9135f3966ede50f2ea82d8b5445c80f2",
+      "head": "69fab42a1184b9f56f61fe4a5c09f734438ef55a",
+      "status": "diverged",
+      "common": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "from": 1074,
+      "to": 1148,
+      "base": "745e4e4c7bee1dbcb5af14e307214faf79afcb09",
+      "head": "69fab42a1184b9f56f61fe4a5c09f734438ef55a",
+      "status": "diverged",
+      "common": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "from": 928,
+      "to": 1148,
+      "base": "5bc4a603eff652fece19ff0c295ffe0f817e247b",
+      "head": "69fab42a1184b9f56f61fe4a5c09f734438ef55a",
+      "status": "diverged",
+      "common": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "from": 934,
+      "to": 1148,
+      "base": "ff269a59478da608ba1f7a957ba91199d824524e",
+      "head": "69fab42a1184b9f56f61fe4a5c09f734438ef55a",
+      "status": "diverged",
+      "common": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "from": 771,
+      "to": 1148,
+      "base": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "head": "69fab42a1184b9f56f61fe4a5c09f734438ef55a",
+      "status": "diverged",
+      "common": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "from": 1118,
+      "to": 1148,
+      "base": "c682e6f20d3a23bbf91889b13aa8cd3bcdcd697b",
+      "head": "69fab42a1184b9f56f61fe4a5c09f734438ef55a",
+      "status": "diverged",
+      "common": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "from": 1134,
+      "to": 1148,
+      "base": "de33a22ddb62f4663a8c91adaef82e2bfb907404",
+      "head": "69fab42a1184b9f56f61fe4a5c09f734438ef55a",
+      "status": "diverged",
+      "common": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ]
+}

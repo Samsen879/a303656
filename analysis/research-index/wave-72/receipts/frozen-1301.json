@@ -1,0 +1,21 @@
+{
+  "id": "frozen-1301",
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "verify.py"
+  ],
+  "cwd": "sources/1301",
+  "wall_seconds": 0.021682,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/frozen-1301.stdout",
+    "sha256": "677c96df154cb4ead1104888fe88a54a6384c240b3d077e44b9fbdd63b8b2e24"
+  },
+  "stderr": {
+    "path": "receipts/frozen-1301.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

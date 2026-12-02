@@ -1,0 +1,20 @@
+{
+  "id": "n1-rectangle",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "archive/candidates/verify_rectangle_cube_independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.059984,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/n1-rectangle.stdout",
+    "sha256": "0fc3ba8bc78ef175997c05b3a6d16502bd7fd15e92d995840bbd459cf0ebcbb1"
+  },
+  "stderr": {
+    "path": "receipts/n1-rectangle.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

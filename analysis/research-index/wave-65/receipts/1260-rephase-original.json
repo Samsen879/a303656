@@ -1,0 +1,23 @@
+{
+  "id": "1260-rephase-original",
+  "argv": [
+    "timeout",
+    "120s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "verify_rephase.py"
+  ],
+  "cwd": "sources/1260",
+  "wall_seconds": 0.506543,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1260-rephase-original.stdout",
+    "sha256": "c25148925aaafb51aa30d1daa1902a5700f05f9d19bc807d9cc6efcb1703149c"
+  },
+  "stderr": {
+    "path": "receipts/1260-rephase-original.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

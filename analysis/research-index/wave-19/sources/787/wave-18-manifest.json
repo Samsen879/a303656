@@ -1,0 +1,114 @@
+{
+  "repository": "Samsen879/a303656",
+  "wave": 18,
+  "baseline_pr": 787,
+  "baseline_head": "2f63730abfe423c61ee12ba1cba149b0a109e8e2",
+  "source_map": "source-map.json",
+  "light_runs": "receipts/light-runs.json",
+  "results": {
+    "967": {
+      "scope": "Frozen Pell k=6721, D=(t+10)/10",
+      "result": "Low-degree resultant probe yields Gaussian factor 10+i with exact v_101(D)=1; D mod 101^2 is 505.",
+      "independent_replay": "Native factor, unprotected norm control, calibrated frozen k=0 inert control, and all 47 original negatives.",
+      "open": "Normhood of D/101 and protected +10."
+    },
+    "968": {
+      "scope": "Same true original h1 repair and six marks as #965; v_19427(n-h1)=2",
+      "M": 361932368792184,
+      "height_bound": "H < n < (1+0.51M)H",
+      "independent_replay": "Finite exact repair, tangent period and three elimination controls. Native coordinates use the proved symbolic construction.",
+      "open": "Ordinary height for this construction and a second early label at the same target."
+    },
+    "969": {
+      "scope": "Fixed gauge K9(1) = (1,4,0,8,9), p14",
+      "root_monomial": "231*11^38",
+      "total_roots": 864040333574268170839705887938941208893311,
+      "old_blocks": 1331,
+      "live_chart": 6,
+      "coefficient_ledger_sha256": "0ab8601c7102eeca1ebe60b355e3e662f3934e3d1fde40e8d8986bc4c79595a2",
+      "independent_replay": "Three original-coordinate controls and recomposition of all eleven printed chart summaries; publisher full coefficient replay cited.",
+      "open": "Other keys, p15 lifts and integer Gram points."
+    },
+    "970": {
+      "scope": "Original nonzero-q interior branch; far Ramanujan layers b*t>=X^.2028 within near-full conductors, including d=m.",
+      "bound": "O(V*J^2*X^(-.005))",
+      "independent_replay": "True double hit and opposite signed projection-only address.",
+      "open": "Signed short-layer cross-address average and full Type II."
+    },
+    "971": {
+      "scope": "Same C=D/101 at frozen Pell k=6721",
+      "result": "A supplied relative rational norm over Q(sqrt(31)) suffices, with denominator-squared Gaussian gcd; integral-only search misses the exact positive control even on its totally positive unit orbit.",
+      "independent_replay": "Non-Pell norm recovery, finite integral obstruction, frozen k=0 odd inert gate, and 47 original negatives.",
+      "open": "Rational witness or odd inert veto for the actual k=6721 quotient; protected +10."
+    },
+    "972": {
+      "gauge": {
+        "index": 14,
+        "j": 9,
+        "twist": 1,
+        "x0": 1,
+        "labels": [
+          1740,
+          1722,
+          1688,
+          1362
+        ],
+        "alpha": [
+          1,
+          47,
+          9,
+          0
+        ]
+      },
+      "active_p12": 121,
+      "extinct_p13": 99,
+      "live_p13": 22,
+      "unclassified_p13": 0,
+      "new_keys": 20,
+      "new_candidate_charts": 24420,
+      "root_monomial": "2541*11^33+231*11^36",
+      "total_roots": 7199844320474060299326830020391423228262,
+      "p12_sha256": "d3ae1b9b31104c8c0352d89cfc3ebb03333825e4914f8187ad9533fd9cd92cc2",
+      "cover13_sha256": "03e111f969d8929efc107d22036e6ec6ce5e75f5c78425515363dc0920acda5f",
+      "batches": {
+        "5": {
+          "keys": 10,
+          "charts": 12210,
+          "live_per_key": 211,
+          "n12_per_key": 23225154419887808141001767796309131,
+          "n13_per_key": 5365010670994083680571408360947409261,
+          "partition_sha256": "4d9260c1d0a5d1779c9a2f68313668022c69a6de776c0235cb1e108f0d7e45ab",
+          "dense_ledger_sha256": "ce61d7df87bce482d9432ee1ca2f5dd0006323fa74f029bc2aa1b59b87cc7cf3"
+        },
+        "9": {
+          "keys": 10,
+          "charts": 12210,
+          "live_per_key": 11,
+          "n12_per_key": 487728242817643970961037123722491751,
+          "n13_per_key": 649166291190284125349140411674636520581,
+          "partition_sha256": "2e503640917bfac687171c10518f261447249abcdd1dacbc00b6ce04e0920cd0",
+          "dense_ledger_sha256": "cc23839eae0249c47a84d8ce2c3e438de02e5b884071df330e8888dcb905682f"
+        }
+      },
+      "independent_replay": "Merge and four original-coordinate controls; independent recomposition of printed partition, p12 and p13 coverage digests. Both dense batch replays are fixed publisher receipts.",
+      "open": "Other gauges, full p14 and integer Gram points."
+    }
+  },
+  "preserved": {
+    "367": {
+      "window_limsup": "224885250841757/10^18",
+      "fixed_mod216_slice_limsup": "227577731963248/10^18"
+    },
+    "356": {
+      "physical_row_coverage": "348499/348511",
+      "audited_phase_target_pairs": "4788/4788",
+      "scope": "finite common CRT parent with joint 5/29 and conditional wings"
+    },
+    "693": {
+      "audit_parents": 19487171,
+      "first_complete_extinction": "11^11",
+      "scope": "fixed index76 seed; independent merger with pinned #345 input; #345 generation not independently completed"
+    },
+    "765_774": "Original PR scopes, anchors, replay and gaps retained in anchored initial index."
+  }
+}

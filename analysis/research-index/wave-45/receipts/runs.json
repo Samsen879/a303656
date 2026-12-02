@@ -1,0 +1,59 @@
+{
+  "1151": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1151/verify.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.239,
+    "output": "receipts/1151.stdout",
+    "sha256": "da2ad950417c43dcc85ccaf43bb98eb743460e3efc292751d59a55096a2bea29",
+    "stderr": "receipts/1151.stderr"
+  },
+  "1160": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1160/verify.py"
+    ],
+    "exit_code": 0,
+    "seconds": 1.449,
+    "output": "receipts/1160.stdout",
+    "sha256": "32407fcf88977906e278fe0943aabd8ee8d8de55f743a3cd19f9804f4dbb30e9",
+    "stderr": "receipts/1160.stderr"
+  },
+  "1116-readback": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1116/check20.py"
+    ],
+    "stdin": "inputs/split/qr20_rounded.out",
+    "exit_code": 0,
+    "seconds": 16.657,
+    "output": "receipts/1116-readback.stdout",
+    "stderr": "receipts/1116-readback.stderr",
+    "sha256": "b26947efaf90631921b79e93642a61734159c46a860c960c3257098ba08e06b1",
+    "mode": "frozen exact inverse acceptor only; the generator, congruences and determinant were executed in Wave 43"
+  },
+  "portable_bundle": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "check.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.077,
+    "output": "receipts/check.stdout",
+    "sha256": "86d97c60da77ee7d70f1078d56986ac043e5278bca75cac62cb54d79d48c7192"
+  }
+}

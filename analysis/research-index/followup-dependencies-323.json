@@ -1,0 +1,37 @@
+{
+  "previous": "followup-dependencies-322.json",
+  "not_git_ancestry": true,
+  "verified": [
+    {
+      "pr": 2512,
+      "head": "cf441978623a85f920a119e7c4840438c1e2859e",
+      "scope": "Constructs one common primitive pair with local roots at 2 and denominator primes only"
+    },
+    {
+      "pr": 2511,
+      "head": "7544befb79f8f4c97488541fe8d2d77f41e7905f",
+      "scope": "Genuine 3-primary D13 five-point divisor; wide box unknown"
+    },
+    {
+      "pr": 2510,
+      "head": "9cc8623a778f512cebb7834e184c819e10aa3291",
+      "scope": "Four native q rows; square additivity, not whole residual factor correlation"
+    }
+  ],
+  "release_side_followups": {
+    "2510": [
+      2500,
+      2495,
+      2491
+    ],
+    "2511": [
+      2506,
+      2503
+    ],
+    "2512": [
+      2507,
+      2505,
+      2504
+    ]
+  }
+}

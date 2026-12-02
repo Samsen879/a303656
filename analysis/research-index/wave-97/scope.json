@@ -1,0 +1,128 @@
+{
+  "wave": 97,
+  "anchor_787": "6e491c5e913325df0050ab5679138abef0a405bb",
+  "priority": [
+    367,
+    356,
+    693,
+    "765\u2013774"
+  ],
+  "global_bound": {
+    "source_pr": 1185,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883775765992,
+    "each_mod216_numerator": 227576280560369,
+    "status": "unchanged"
+  },
+  "claims": [
+    {
+      "pr": 1429,
+      "head": "60cab297b1cbd7a01bdfc351b2e16369e2e7d5e1",
+      "statement": "Complete bounded integer negative-Pell seed window for squarefree d>1 and delta>0. One native endpoint excluded.",
+      "status": [
+        "proof_checked",
+        "full_native_frozen_and_independent_replays"
+      ],
+      "seed_count": 10,
+      "grids": 9,
+      "boxes": 1134,
+      "rectangle_tests": 112266,
+      "independent_ellipse_tests": 1440,
+      "old_cf_counterfactual_tests": 432736700,
+      "seed_sha256": "715cb55b34dc4c7280339cff1094b15db4684dacc01e28589a1a4e3c31c31f61",
+      "x_max": "32219169671891525708815",
+      "control": {
+        "d": 661,
+        "delta": 11244,
+        "endpoints": [
+          [
+            1,
+            450
+          ],
+          [
+            25,
+            6
+          ]
+        ],
+        "native_base": 5,
+        "native_power": 78013467072450,
+        "n_cap": 1902767489573,
+        "last_live_depth": 21,
+        "last_live_exponent": 1340049190967,
+        "last_live_seed": [
+          -2130254537721640,
+          82857298498676
+        ],
+        "first_empty_depth": 22
+      },
+      "cf_crosscheck": {
+        "d": 661,
+        "delta": 1077,
+        "rows": 10,
+        "blocks": 42,
+        "tests": 3789870
+      },
+      "open": "Full original coefficient box, and no all-input polynomial bit-complexity bound.",
+      "dependencies": [
+        {
+          "pr": 1420,
+          "kind": "proof_input",
+          "role": "native norm plane, real height and period lifts"
+        },
+        {
+          "pr": 1424,
+          "kind": "proof_and_replay_input",
+          "role": "reduced seed window, CF comparison and integer unit"
+        }
+      ],
+      "repository_state": "open draft at pin"
+    },
+    {
+      "pr": 1433,
+      "head": "6e56e50b95ff348bebf790e2fac1bd9207735651",
+      "statement": "On the literal witness-conditional class, exact trace cap, effective 38 deficit and ineffective asymptotic deficit.",
+      "status": [
+        "proof_checked",
+        "frozen_arithmetic_replayed",
+        "independent_local_controls"
+      ],
+      "class": {
+        "residue": 18,
+        "modulus": 75688829
+      },
+      "effective_deficit": 38,
+      "asymptotic_deficit": "Z^(1/2-epsilon), for each 0<epsilon<1/2 and sufficiently large admissible indices with a witness",
+      "asymptotic_effective_threshold": false,
+      "least_local_odd_d": 39,
+      "open": "Integer two-square witness for t+25 on the frozen class.",
+      "dependencies": [
+        {
+          "pr": 213,
+          "kind": "proof_and_replay_input",
+          "role": "literal progression and original identities/gates"
+        },
+        {
+          "pr": 1411,
+          "kind": "proof_input",
+          "role": "reflection and lattice from actual witness"
+        },
+        {
+          "pr": 1419,
+          "kind": "proof_and_replay_input",
+          "role": "four-vector Gram and parity, off-orbit controls"
+        },
+        {
+          "pr": 1430,
+          "kind": "proof_and_replay_input",
+          "role": "joint first four trace vetoes"
+        },
+        {
+          "url": "https://annals.math.princeton.edu/1972/96-3/p06",
+          "kind": "proof_input",
+          "role": "real Subspace Theorem"
+        }
+      ],
+      "repository_state": "open draft at pin"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "preceding_local_seal": "1ae7cd093ba7c37270143e59182e1497d984dba6",
+  "previous": "followup-dependencies-317.json",
+  "not_git_ancestry": true,
+  "initial_encoded_heads": {
+    "2490": "c12df200919262266391639e12c8a817a282f5de",
+    "2494": "dc4ccb86df2476b7aa8678b02ce56e85f38f8ebe",
+    "2492": "78a96cb214ea2288d38c2da9855f1592b7cf2390"
+  },
+  "verified_utf8_heads": {
+    "2490": "4ae6bbf26b0931ebb69f97dd40c19e7ef0f44cc1",
+    "2494": "27c3d02b2f092f92af3135e89b62e49ed4288865",
+    "2492": "ac90cf8812f6580a39dccd65deb4dd8aa9a80460"
+  },
+  "all_12_payloads_byte_identical": true,
+  "official_index_head_readback": "6fc8892508a9e0ddcbdb533455989b9d98331dd1",
+  "edges": {
+    "2490": [
+      "2487/Wave 317 actual marked low-power tail and complete physical transfer",
+      "BMOR Theorem 1.2, Rosser\u2013Schoenfeld Theorem 8",
+      "Wave 279 split Mertens and inert Gaussian measure proof bytes",
+      "2478/Wave 314 two complete directed meshes and physical base code",
+      "2458/Wave 309 retained raw norm, literal signed shape and exact floor reserve"
+    ],
+    "2494": [
+      "2490 shared base low-Euler domain",
+      "Wave 279 order-filtered weighted interface",
+      "full actual cyclotomic order identity and support-dependent log-mass bounds",
+      "earlier physical and marked prerequisites inherited through 2490"
+    ],
+    "2492": [
+      "literal E,S and signed excluded-prime guard reproduced",
+      "2488/Wave 317 literal signed/primitive-order setup; its anchor gcds are a distinct certificate"
+    ]
+  },
+  "exact_source_pins": [
+    "../indices/blobs.json",
+    "../indices/utf8-readback.json",
+    "../indices/analytic-pins.json"
+  ]
+}

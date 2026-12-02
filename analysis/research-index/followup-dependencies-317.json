@@ -1,0 +1,33 @@
+{
+  "previous": "followup-dependencies-316.json",
+  "not_git_ancestry": true,
+  "verified": [
+    {
+      "pr": 2487,
+      "head": "024424a396531398b5701f376f81eaaae6fcbd08",
+      "restored_utf8_head": "714e8cba2162736845f222e4658fcf2a62877618",
+      "scope": "L=1 improved onset; latest follow-up also passes the driver path into the optional nested fallback, not a math change"
+    },
+    {
+      "pr": 2488,
+      "head": "69987b71a9e464952a4d26a00ef129dc76ce7e83",
+      "restored_utf8_head": "e508072ef1c26125a270adf90f608c4f17a4e01a",
+      "scope": "177 principal anchors and two spectral slices; not all top"
+    }
+  ],
+  "release_side_followups": {
+    "2487": [
+      2485,
+      2486,
+      "wave-314",
+      "wave-309",
+      "wave-292",
+      "wave-273"
+    ],
+    "2488": [
+      2484,
+      2480,
+      2476
+    ]
+  }
+}

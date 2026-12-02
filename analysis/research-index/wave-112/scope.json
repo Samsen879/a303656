@@ -1,0 +1,119 @@
+{
+  "wave": 112,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_best": {
+    "pr": 1520,
+    "head": "d94cb68f2e1ed41d6db1924a28d6455c13435d8a",
+    "scope": "actual integer exception limsup in X<n<=2X",
+    "overall_numerator": "224207779521084",
+    "fixed_mod216_numerator": "226891950647694",
+    "denominator": "1000000000000000000",
+    "worst_classes": [
+      23,
+      131
+    ],
+    "finite_threshold": false,
+    "transfer": [
+      208,
+      212,
+      238
+    ]
+  },
+  "cohorts": {
+    "prior_pr": 1513,
+    "disjoint_predicate": "Fixed winner; both require empty 7 and 19; 31 outside label image for #1513 and inside for #1520",
+    "prior": {
+      "scored": 7186,
+      "accepted": 5756,
+      "updated": 438233290,
+      "total": "15595071192610694971827036",
+      "ledger": "inputs/wave111-slice-totals.json",
+      "ledger_sha256": "2f32bc7e5bb429500dfc2a18318f70db0fda756797717e9db2c7eadf9660ca22"
+    },
+    "active": {
+      "scored": 110451,
+      "accepted": 103692,
+      "updated": 111310589,
+      "gain": "666609413930481337871",
+      "possible_gain": "718376541857050991055",
+      "worst_each": {
+        "updated": 903370,
+        "gain": "5252332395047339513",
+        "possible_gain": "5643365231363127385"
+      }
+    },
+    "combined_updated": 549543879,
+    "total_physical_occurrences": 695533608,
+    "full_right_classes": 7552,
+    "final_sum": "15594404583196764490489165",
+    "final_max": "73060637527846240190419"
+  },
+  "h91": {
+    "pr": 1519,
+    "head": "c4ab4de4e1f3cfb32ffdb9f2d7ec75fbf49cf288",
+    "proof": "independently verified by real multiplicative Matveev bound",
+    "range": "D=10r^2, integer r>=1 with log r<=10^80, k>=0 on frozen H91 orbit",
+    "control": {
+      "r": 185,
+      "D": 342250,
+      "L": 322124502121,
+      "residues": [
+        [
+          7,
+          2
+        ],
+        [
+          19,
+          5
+        ],
+        [
+          31,
+          20
+        ],
+        [
+          4259,
+          3210
+        ]
+      ]
+    },
+    "e73": {
+      "modulus": 18139081,
+      "residue": 17108403
+    },
+    "tenth_positive": "open"
+  },
+  "dependencies": {
+    "1519": {
+      "mathematical": [
+        1507
+      ],
+      "pinned_controls": [
+        1436,
+        1249
+      ]
+    },
+    "1520": {
+      "mathematical": [
+        1513,
+        1491,
+        1484,
+        1174,
+        208,
+        212,
+        238
+      ],
+      "pinned_executables": [
+        1491,
+        1488,
+        367
+      ],
+      "independent_prior_ledger": 1513
+    }
+  },
+  "ancestry_asserted": false
+}

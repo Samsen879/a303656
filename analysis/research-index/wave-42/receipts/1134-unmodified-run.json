@@ -1,0 +1,20 @@
+{
+  "command": [
+    "timeout",
+    "620s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "sources/1134/verify.py",
+    "inputs/partition14.py",
+    "inputs/lift15_four.py",
+    "inputs/raw_k51.py",
+    "inputs/771"
+  ],
+  "exit_code": 124,
+  "seconds": 620.01,
+  "output": "receipts/1134-unmodified.stdout",
+  "sha256": "5c6957fcce8b9fa33852eff5af88236de022887533b21fb59b39e29fe428ff3b",
+  "lines": 167
+}

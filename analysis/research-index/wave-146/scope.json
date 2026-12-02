@@ -1,0 +1,123 @@
+{
+  "wave": 146,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1695": {
+      "head": "1c4fe5a70e6f724f96250d538f2182751dc011f6",
+      "object": "actual rational reduced Mumford representatives of the fixed genus-16 Kummer class s_*",
+      "excluded_in_this_wave": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "degree_16_branched": "excluded",
+      "degree_16_unbranched_necessary_mod4": [
+        "10221020221010221",
+        "10222000020220001",
+        "11303011031320110",
+        "12210003022300011"
+      ],
+      "degree_16_mod8_g_only_per_row": 16384,
+      "unbranched_mod4_counts": [
+        39,
+        72,
+        83,
+        155,
+        190,
+        392
+      ],
+      "translated_mod4_counts": [
+        1,
+        1,
+        3,
+        3,
+        7,
+        7
+      ],
+      "dyadic_full_image_residual_valuations": [
+        11,
+        16,
+        26,
+        40
+      ],
+      "global_T": "UNKNOWN",
+      "rational_degree_16_existence": "open"
+    },
+    "1696": {
+      "head": "7f5288704209da6595c2f10912434341874055fd",
+      "object": "original exponent and fixed (r,s,h)=(104,153,185) Gaussian rectangle",
+      "known_split_prime_norms": [
+        353,
+        1093,
+        3557
+      ],
+      "G_strict_necessary_interval": [
+        "b^2/70000",
+        "b^2/14000"
+      ],
+      "split_min_strict_lower": "3^22610/12000",
+      "complete_whole_block_assignments_rejected_for_height": 32,
+      "inert_pass_masks": [
+        3,
+        21
+      ],
+      "full_crt_bits": 209,
+      "full_crt_integer_solution": "open",
+      "sixth_actual_row": "open"
+    },
+    "1697": {
+      "status": "outside completed audit"
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1695,
+      "to": 1690,
+      "kind": "mathematical",
+      "scope": "degree-ten stopping point and corrected unified near/far formulas"
+    },
+    {
+      "from": 1695,
+      "to": 1686,
+      "kind": "mathematical",
+      "scope": "corrected octic simple-far depth tests (only triggered at even degrees in the new panel)"
+    },
+    {
+      "from": 1695,
+      "to": 1687,
+      "kind": "mathematical",
+      "scope": "common g algebra and cubic disks"
+    },
+    {
+      "from": 1695,
+      "to": 1655,
+      "kind": "comparison_and_frozen_replay",
+      "scope": "full dyadic preimage, distinct from bounded rational traces"
+    },
+    {
+      "from": 1696,
+      "to": 1692,
+      "kind": "mathematical_and_frozen_replay",
+      "scope": "same native rectangle, (104,153,185) and separate 209-bit CRT control"
+    }
+  ],
+  "git_ancestry_audited": false,
+  "retained_asymptotic": 1529,
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}

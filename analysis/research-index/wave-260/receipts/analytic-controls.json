@@ -1,0 +1,20 @@
+{
+  "id": "analytic-controls",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "analytic-controls.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.094709,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/analytic-controls.stdout",
+    "sha256": "c813a2adf0fc898d219c607c645ff32727dc8d2fdb44265e824e9f120e128ec1"
+  },
+  "stderr": {
+    "path": "receipts/analytic-controls.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

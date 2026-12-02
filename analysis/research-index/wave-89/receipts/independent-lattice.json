@@ -1,0 +1,21 @@
+{
+  "id": "independent-lattice",
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "lattice-check.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 4.148956,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-lattice.stdout",
+    "sha256": "887d212bd2884ff5adaf0638ff1aae7a04ceee535ea60529962bb6953ae8a298"
+  },
+  "stderr": {
+    "path": "receipts/independent-lattice.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "wave": 297,
+  "maintainer_index": 787,
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "dependency_edges": {
+    "2419": [
+      1912,
+      2339,
+      2408,
+      2412,
+      2416
+    ],
+    "2420": [
+      2400,
+      2403,
+      2406,
+      2413
+    ],
+    "2421": [
+      2398,
+      2418
+    ],
+    "2422": [
+      2276,
+      2409,
+      2415
+    ]
+  },
+  "transitive_support": {
+    "H91_small_orders": {
+      "pr": 2393,
+      "head": "c242df1144535939abbc872b964a595ede199130"
+    },
+    "protected_fixture": {
+      "pr": 1939,
+      "head": "8533b1f43f34666b5a2f88700a3ab332e9ac614f"
+    }
+  },
+  "historical_priority_prs": [
+    367,
+    356,
+    693,
+    "765\u2013774"
+  ],
+  "whole_window_earliest": {
+    "wave": 292,
+    "s": 57
+  },
+  "D13_third_seven_row": "UNKNOWN",
+  "H91_full_B": "UNKNOWN",
+  "H91_tenth": "UNKNOWN",
+  "C_T": "UNKNOWN",
+  "every_start_Boolean_critical": "UNKNOWN",
+  "remote_writes": false
+}

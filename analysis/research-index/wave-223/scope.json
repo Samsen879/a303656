@@ -1,0 +1,160 @@
+{
+  "audited_heads": [],
+  "dependency_heads": [
+    {
+      "pr": 208,
+      "head": "44bbb5b97bad5ff75649cb48895be9ed92d0f390"
+    },
+    {
+      "pr": 212,
+      "head": "6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b"
+    },
+    {
+      "pr": 1529,
+      "head": "dde725a74d7c85258f0a086ea28888298dd135af"
+    },
+    {
+      "pr": 1943,
+      "head": "3106122a8e988b667a530abf5bb04967ee6ed72a"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "record_head_refs": [
+    {
+      "pr": 1529,
+      "head": "dde725a74d7c85258f0a086ea28888298dd135af"
+    },
+    {
+      "pr": 1629,
+      "head": "f1834f55f37f11fee90d809ce113af5555fb6618"
+    }
+  ],
+  "input_scope": "Two parent-supplied, unpublished manuscripts. No new PR head assigned.",
+  "proof_edges": [
+    [
+      208,
+      "C3",
+      "Haar projection and actual full Gaussian profile"
+    ],
+    [
+      212,
+      "C3",
+      "nonsplit terminal zeros"
+    ],
+    [
+      367,
+      "C3",
+      "frozen eligibility and live phase"
+    ],
+    [
+      1529,
+      "C3",
+      "literal parent caps and inherited phase floor"
+    ]
+  ],
+  "input_edges": [
+    [
+      1943,
+      "C4",
+      "pinned E and S and protected controls"
+    ]
+  ],
+  "comparison_edges": [
+    [
+      222,
+      "C3",
+      "preceding scalar test without parent caps"
+    ]
+  ],
+  "git_ancestry_edges": [],
+  "results": {
+    "C3": {
+      "Q0": {
+        "modulus": 332856,
+        "scope": "all 216 parent caps can saturate in relaxation",
+        "global_cost_upper": "1594950707264504155/6529350239342928460656",
+        "global_energy_lower": "551/285768"
+      },
+      "Qstar": {
+        "modulus": 1586215633700434968,
+        "scope": "saturation at 71 and 179 only, with zero allocation elsewhere",
+        "global_cost_upper": "8580619043945312497040271091/6109023640595035757656873416414768",
+        "global_energy_lower": "3875/679184872",
+        "conditional_energy_lower_59": "625/169796218",
+        "coarse_conditional_cost": "8580619043945312497040271091/56565033709213294052378457559396",
+        "active_atoms": 99
+      },
+      "unresolved": [
+        "localized conditional comparison",
+        "global saturation at Qstar",
+        "stronger relaxation with individual physical-address caps or omitted profiles"
+      ]
+    },
+    "C4": {
+      "degree_upper": 62208,
+      "prime_density_lower": "1/7776",
+      "scope": "two families of primes that cannot divide frozen W at any index",
+      "controls": {
+        "20431": {
+          "torus": "split",
+          "cube": [
+            1,
+            1
+          ],
+          "ninth": [
+            3,
+            3
+          ],
+          "frobenius_order": 6
+        },
+        "4211": {
+          "torus": "nonsplit",
+          "cube": [
+            1,
+            3
+          ],
+          "ninth": [
+            3,
+            9
+          ],
+          "frobenius_order": 18
+        }
+      },
+      "unresolved": [
+        "actual blocker density",
+        "literal tenth",
+        "global profinite pass"
+      ]
+    }
+  }
+}

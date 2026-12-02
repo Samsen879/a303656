@@ -1,0 +1,173 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1981,
+      "head": "a94ccbec67d73490110c2546029a27f6016febf1",
+      "path": "analysis/analysis/h91_anchor_pell_orbit_integer_crossings_wave209/check.py",
+      "local": "sources/1981/check.py",
+      "git_blob": "ad600c67943625ac258f2d82bea2074e73e9a9dd",
+      "url": "https://github.com/Samsen879/a303656/blob/a94ccbec67d73490110c2546029a27f6016febf1/analysis/analysis/h91_anchor_pell_orbit_integer_crossings_wave209/check.py"
+    },
+    {
+      "pr": 1981,
+      "head": "a94ccbec67d73490110c2546029a27f6016febf1",
+      "path": "analysis/analysis/h91_anchor_pell_orbit_integer_crossings_wave209/h91_crossphase.py",
+      "local": "sources/1981/h91_crossphase.py",
+      "git_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523",
+      "url": "https://github.com/Samsen879/a303656/blob/a94ccbec67d73490110c2546029a27f6016febf1/analysis/analysis/h91_anchor_pell_orbit_integer_crossings_wave209/h91_crossphase.py"
+    },
+    {
+      "pr": 1981,
+      "head": "a94ccbec67d73490110c2546029a27f6016febf1",
+      "path": "analysis/analysis/h91_anchor_pell_orbit_integer_crossings_wave209/theorem.md",
+      "local": "sources/1981/theorem.md",
+      "git_blob": "e520d1663a78782e9b7130c1c0170f2151c15a1d",
+      "url": "https://github.com/Samsen879/a303656/blob/a94ccbec67d73490110c2546029a27f6016febf1/analysis/analysis/h91_anchor_pell_orbit_integer_crossings_wave209/theorem.md"
+    },
+    {
+      "pr": 1979,
+      "head": "3c4ed0247fdef039c3c9ad9b45d1d4ba5ccc6d48",
+      "path": "analysis/analysis/original_t_ordinate_larger_sieve_wave209/ordinate_larger_sieve.py",
+      "local": "sources/1979/ordinate_larger_sieve.py",
+      "git_blob": "f6496004f28f4034103a63fc74533b7d5bb27dd1",
+      "url": "https://github.com/Samsen879/a303656/blob/3c4ed0247fdef039c3c9ad9b45d1d4ba5ccc6d48/analysis/analysis/original_t_ordinate_larger_sieve_wave209/ordinate_larger_sieve.py"
+    },
+    {
+      "pr": 1979,
+      "head": "3c4ed0247fdef039c3c9ad9b45d1d4ba5ccc6d48",
+      "path": "analysis/analysis/original_t_ordinate_larger_sieve_wave209/rank7_theta_binomial_joint.py",
+      "local": "sources/1979/rank7_theta_binomial_joint.py",
+      "git_blob": "3f4797dbd1e6c6e6ff6771b3ea17b37e146ae8b7",
+      "url": "https://github.com/Samsen879/a303656/blob/3c4ed0247fdef039c3c9ad9b45d1d4ba5ccc6d48/analysis/analysis/original_t_ordinate_larger_sieve_wave209/rank7_theta_binomial_joint.py"
+    },
+    {
+      "pr": 1979,
+      "head": "3c4ed0247fdef039c3c9ad9b45d1d4ba5ccc6d48",
+      "path": "analysis/analysis/original_t_ordinate_larger_sieve_wave209/rank7_theta_trace_corestriction.py",
+      "local": "sources/1979/rank7_theta_trace_corestriction.py",
+      "git_blob": "03555e4dbf95555877890268c62ecf78413c57df",
+      "url": "https://github.com/Samsen879/a303656/blob/3c4ed0247fdef039c3c9ad9b45d1d4ba5ccc6d48/analysis/analysis/original_t_ordinate_larger_sieve_wave209/rank7_theta_trace_corestriction.py"
+    },
+    {
+      "pr": 1979,
+      "head": "3c4ed0247fdef039c3c9ad9b45d1d4ba5ccc6d48",
+      "path": "analysis/analysis/original_t_ordinate_larger_sieve_wave209/theorem.md",
+      "local": "sources/1979/theorem.md",
+      "git_blob": "90251b0a22dd3262cda392c33a6e05c758cd85ee",
+      "url": "https://github.com/Samsen879/a303656/blob/3c4ed0247fdef039c3c9ad9b45d1d4ba5ccc6d48/analysis/analysis/original_t_ordinate_larger_sieve_wave209/theorem.md"
+    },
+    {
+      "pr": 1982,
+      "head": "6c1d3b1844d3346d795bbf80a2b1f2202c5bfcad",
+      "path": "analysis/analysis/original_t_eight_prime_kummer_panel_wave209/full_kummer_words.py",
+      "local": "sources/1982/full_kummer_words.py",
+      "git_blob": "ebb6e2c997aac069c62002b4ad8775790f2e9995",
+      "url": "https://github.com/Samsen879/a303656/blob/6c1d3b1844d3346d795bbf80a2b1f2202c5bfcad/analysis/analysis/original_t_eight_prime_kummer_panel_wave209/full_kummer_words.py"
+    },
+    {
+      "pr": 1982,
+      "head": "6c1d3b1844d3346d795bbf80a2b1f2202c5bfcad",
+      "path": "analysis/analysis/original_t_eight_prime_kummer_panel_wave209/rank7_theta_binomial_joint.py",
+      "local": "sources/1982/rank7_theta_binomial_joint.py",
+      "git_blob": "3f4797dbd1e6c6e6ff6771b3ea17b37e146ae8b7",
+      "url": "https://github.com/Samsen879/a303656/blob/6c1d3b1844d3346d795bbf80a2b1f2202c5bfcad/analysis/analysis/original_t_eight_prime_kummer_panel_wave209/rank7_theta_binomial_joint.py"
+    },
+    {
+      "pr": 1982,
+      "head": "6c1d3b1844d3346d795bbf80a2b1f2202c5bfcad",
+      "path": "analysis/analysis/original_t_eight_prime_kummer_panel_wave209/rank7_theta_trace_corestriction.py",
+      "local": "sources/1982/rank7_theta_trace_corestriction.py",
+      "git_blob": "03555e4dbf95555877890268c62ecf78413c57df",
+      "url": "https://github.com/Samsen879/a303656/blob/6c1d3b1844d3346d795bbf80a2b1f2202c5bfcad/analysis/analysis/original_t_eight_prime_kummer_panel_wave209/rank7_theta_trace_corestriction.py"
+    },
+    {
+      "pr": 1982,
+      "head": "6c1d3b1844d3346d795bbf80a2b1f2202c5bfcad",
+      "path": "analysis/analysis/original_t_eight_prime_kummer_panel_wave209/theorem.md",
+      "local": "sources/1982/theorem.md",
+      "git_blob": "a1d5c20d650b463e61ed5ab53d30884065881f59",
+      "url": "https://github.com/Samsen879/a303656/blob/6c1d3b1844d3346d795bbf80a2b1f2202c5bfcad/analysis/analysis/original_t_eight_prime_kummer_panel_wave209/theorem.md"
+    },
+    {
+      "pr": 1978,
+      "head": "9b86e7fe277185a3109d07d5c9d83c8c6188a48d",
+      "path": "analysis/analysis/fano_d1_reciprocal_third_row_exchange_scope_wave208/check.py",
+      "local": "sources/1978/check.py",
+      "git_blob": "681fd2afe125ab6b3c226f28330d736b64df336b",
+      "url": "https://github.com/Samsen879/a303656/blob/9b86e7fe277185a3109d07d5c9d83c8c6188a48d/analysis/analysis/fano_d1_reciprocal_third_row_exchange_scope_wave208/check.py"
+    },
+    {
+      "pr": 1978,
+      "head": "9b86e7fe277185a3109d07d5c9d83c8c6188a48d",
+      "path": "analysis/analysis/fano_d1_reciprocal_third_row_exchange_scope_wave208/theorem.md",
+      "local": "sources/1978/theorem.md",
+      "git_blob": "64e338dae29ba30e34ec157888755e2aa574fdb4",
+      "url": "https://github.com/Samsen879/a303656/blob/9b86e7fe277185a3109d07d5c9d83c8c6188a48d/analysis/analysis/fano_d1_reciprocal_third_row_exchange_scope_wave208/theorem.md"
+    },
+    {
+      "pr": 1975,
+      "head": "68c47d5a76a0a1f450bbb2b675232a8627bc96c5",
+      "path": "analysis/analysis/h91_four_height_determinant_wave208/theorem.md",
+      "local": "sources/1975/theorem.md",
+      "git_blob": "34f69fba543b530be2c306b4609cfc062499be73",
+      "url": "https://github.com/Samsen879/a303656/blob/68c47d5a76a0a1f450bbb2b675232a8627bc96c5/analysis/analysis/h91_four_height_determinant_wave208/theorem.md"
+    },
+    {
+      "pr": 1974,
+      "head": "17fe87ff2486b51b1cf2815649f039877b4f2248",
+      "path": "analysis/analysis/original_t_discriminant_depth_local_decision_wave208/theorem.md",
+      "local": "sources/1974/theorem.md",
+      "git_blob": "37bf098d212ea7a88b207613e1e56d018ac6e7bb",
+      "url": "https://github.com/Samsen879/a303656/blob/17fe87ff2486b51b1cf2815649f039877b4f2248/analysis/analysis/original_t_discriminant_depth_local_decision_wave208/theorem.md"
+    },
+    {
+      "pr": 1976,
+      "head": "125d384ab20fda26fb3a4861840e2188a63d551d",
+      "path": "analysis/analysis/original_t_compressed_local_character_tree_wave208/theorem.md",
+      "local": "sources/1976/theorem.md",
+      "git_blob": "50e6572a00e11d57e5ab3fad9e3e6cb7ebfec59e",
+      "url": "https://github.com/Samsen879/a303656/blob/125d384ab20fda26fb3a4861840e2188a63d551d/analysis/analysis/original_t_compressed_local_character_tree_wave208/theorem.md"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8",
+      "path": "analysis/analysis/h91-dyadic-depth-kernel-collisions/check.py",
+      "local": "sources/1885/check.py",
+      "git_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523",
+      "url": "https://github.com/Samsen879/a303656/blob/c9582011c51795b6a010044e40f196e0923026f8/analysis/analysis/h91-dyadic-depth-kernel-collisions/check.py"
+    },
+    {
+      "pr": 1971,
+      "head": "6dc2321aa21d3f65321e243f4560d0eb80e5f79d",
+      "path": "analysis/analysis/fano_d1_genuine_956353_witness_wave207/theorem.md",
+      "local": "sources/1971/theorem.md",
+      "git_blob": "6b8dc4ae5d873eb691cf42939de2448e3158429e",
+      "url": "https://github.com/Samsen879/a303656/blob/6dc2321aa21d3f65321e243f4560d0eb80e5f79d/analysis/analysis/fano_d1_genuine_956353_witness_wave207/theorem.md"
+    },
+    {
+      "pr": 1970,
+      "head": "f901d967addaafc495769a1337e910b289934668",
+      "path": "analysis/analysis/original_t_local_twist_catalog_exclusion_wave207/rank7_theta_binomial_joint.py",
+      "local": "sources/1970/rank7_theta_binomial_joint.py",
+      "git_blob": "8e6d6b914d44117b1576511e2e62143be1730799",
+      "url": "https://github.com/Samsen879/a303656/blob/f901d967addaafc495769a1337e910b289934668/analysis/analysis/original_t_local_twist_catalog_exclusion_wave207/rank7_theta_binomial_joint.py"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417",
+      "path": "analysis/analysis/original_genus16_kummer_trace_wave201/theorem.md",
+      "local": "sources/1944/theorem.md",
+      "git_blob": "dec352be063b0ff91e64bd954d27374239f12a82",
+      "url": "https://github.com/Samsen879/a303656/blob/6a56d019fded8439dfdb6e48a10f8e3856c00417/analysis/analysis/original_genus16_kummer_trace_wave201/theorem.md"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417",
+      "path": "analysis/analysis/original_genus16_kummer_trace_wave201/rank7_theta_trace_corestriction.py",
+      "local": "sources/1944/rank7_theta_trace_corestriction.py",
+      "git_blob": "7530a61b5283e413bed35068d4fa7e9e0121039c",
+      "url": "https://github.com/Samsen879/a303656/blob/6a56d019fded8439dfdb6e48a10f8e3856c00417/analysis/analysis/original_genus16_kummer_trace_wave201/rank7_theta_trace_corestriction.py"
+    }
+  ]
+}

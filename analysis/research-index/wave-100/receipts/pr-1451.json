@@ -1,0 +1,21 @@
+{
+  "id": "pr-1451",
+  "argv": [
+    "python3",
+    "-u",
+    "-I",
+    "-B",
+    "sources/pr-1451/replay.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 8.023608,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1451.stdout",
+    "sha256": "eb3b77b8e326761bd52ef8170e6c9751cef9e07e283356bc29e222a7a1cd8e5d"
+  },
+  "stderr": {
+    "path": "receipts/pr-1451.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

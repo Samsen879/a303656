@@ -1,0 +1,44 @@
+{
+  "repository": "Samsen879/a303656",
+  "wave": 22,
+  "baseline_pr": 787,
+  "baseline_head": "3964ed516ceeb8c329a64d5ca34571ccbc2a5833",
+  "source_map": "source-map.json",
+  "coverage": "coverage.json",
+  "light_runs": "receipts/light-runs.json",
+  "results": {
+    "995": {
+      "scope": "Named positive shoulder, four fixed distinct indices, small M_* <= X^.040 and pair |a u_i-b u_j| <= X^.025 for 1<=a,b<=X^.020.",
+      "result": "X^(-.005) absolute weighted saving in the short-relation sector. Same primitive address with M_*=1 admits opposite signs and unequal actual companion weights.",
+      "open": "Weighted sign average on the complement and full signed energy."
+    },
+    "996": {
+      "scope": "Six native ordinary-height coordinates as polynomials in six half powers divided by nonzero common polynomial in only Y1,Y2.",
+      "excluded_degree_and_log2_coefficient_caps": [[2,1,120000],[3,2,18000]],
+      "result": "Sparse power separation and ordinary height force a rank-four Gram matrix whose early rank-one removals cannot be two squares.",
+      "open": "Higher-degree or larger-coefficient families, high-variable denominators, and unrestricted integer ordinary height."
+    },
+    "997": {
+      "scope": "Literal rank7 projection with unit z, odd norm and inert p; projected quotient detects only input inert content.",
+      "literal_projection_gcds": [1,1,1,1],
+      "square_content_cofactor_minimum": 1121,
+      "open": "Literal C UNKNOWN; 1121 not certified as a divisor."
+    },
+    "998": {
+      "scope": "Complete p14 only for new K9(7) key (7,9,9,1,9), alongside covered i=0,1,2. Mixed-precision row 15 readout applies to all eleven keys.",
+      "surviving_chart": 4,
+      "transport": "s_old=6+4(s-4) mod 11",
+      "count": "231*11^38",
+      "p14_digest": "074caa548b30bbc3dc69bd8935c4e9e5fc2770aceae0d8ed9c9950f401dd0931",
+      "local": "Four raw controls replayed and finite prediction arithmetic recomputed. Publisher dense replay and full p13 coverage cited.",
+      "open": "Other keys at full p14, higher levels and integer Gram points."
+    }
+  },
+  "preserved": {
+    "367":{"window_limsup":"224885250841757/10^18","fixed_mod216_slice_limsup":"227577731963248/10^18"},
+    "356":{"physical_row_coverage":"348499/348511","audited_phase_target_pairs":"4788/4788"},
+    "693":{"audit_parents":19487171,"first_complete_extinction":"11^11","scope":"Independent merger with pinned #345 121-row input; complete independent #345 generation remains open."},
+    "765_774":"All original scopes, deps and replay evidence retained in the fixed initial index.",
+    "972":{"active":121,"extinct_p13":99,"live_p13":22}
+  }
+}

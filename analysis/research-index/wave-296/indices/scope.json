@@ -1,0 +1,73 @@
+{
+  "wave": 296,
+  "maintainer_index": 787,
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "edges": [
+    {
+      "from": "2411",
+      "depends_on": [
+        {
+          "number": 1939,
+          "head": "8533b1f43f34666b5a2f88700a3ab332e9ac614f",
+          "fixture_sha256": "5a1e64ef53410a871eaf9620fff63d2d1a570e44048910364d309854cf57fa70"
+        },
+        "Web Q2 original w1"
+      ],
+      "scope": "all frozen indices; same candidate"
+    },
+    {
+      "from": "2417",
+      "depends_on": [
+        "authenticated Web Q2 archive",
+        "uniform lambda=1 discriminant",
+        "same original H91 chart"
+      ],
+      "scope": "integer offsets and all local places"
+    },
+    {
+      "from": "2412",
+      "depends_on": [
+        {
+          "number": 2339,
+          "head": "541339a9b57c213cdcf2bb21b1c9ccc3a9db7b24"
+        },
+        {
+          "number": 1912,
+          "head": "f324e758c198af5167200ffcc394164373fe034c"
+        }
+      ],
+      "scope": "conditional positive-axis inverse"
+    },
+    {
+      "from": "2416",
+      "depends_on": [
+        {
+          "number": 2339,
+          "head": "541339a9b57c213cdcf2bb21b1c9ccc3a9db7b24"
+        },
+        {
+          "number": 1912,
+          "head": "f324e758c198af5167200ffcc394164373fe034c"
+        },
+        "P6 authenticated Cunningham stock"
+      ],
+      "scope": "two literal minus axes and exact 37-piece inventory"
+    }
+  ],
+  "rational_Kummer_image": "UNKNOWN",
+  "Cassels_Tate_pairing": "UNKNOWN",
+  "third_D13_seven_row": "UNKNOWN",
+  "H91_tenth": "UNKNOWN",
+  "C_T": "UNKNOWN",
+  "historical_priority_prs": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "earliest_whole_window": {
+    "wave": 292,
+    "s": 57
+  },
+  "remote_writes": false
+}

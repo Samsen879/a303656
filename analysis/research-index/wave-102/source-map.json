@@ -1,0 +1,82 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1453,
+      "head": "e57141b9f7e4037af3de5b2054d418d462643bd8",
+      "path": "analysis/h91-mixed-five-seven-exact-prime-density/README.md",
+      "git_blob": "fb589a8ea691483b3521b9f7f283fcc061622d42",
+      "local": "sources/pr-1453/README.md"
+    },
+    {
+      "pr": 1453,
+      "head": "e57141b9f7e4037af3de5b2054d418d462643bd8",
+      "path": "analysis/h91-mixed-five-seven-exact-prime-density/density.py",
+      "git_blob": "0810030ad5245b4d63135934f116a1f3ac38648b",
+      "local": "sources/pr-1453/density.py"
+    },
+    {
+      "pr": 1453,
+      "head": "e57141b9f7e4037af3de5b2054d418d462643bd8",
+      "path": "analysis/h91-mixed-five-seven-exact-prime-density/kummer.py",
+      "git_blob": "b0a87af63a7f8dfec06e07a05dc88936ec59ef1b",
+      "local": "sources/pr-1453/kummer.py"
+    },
+    {
+      "pr": 1453,
+      "head": "e57141b9f7e4037af3de5b2054d418d462643bd8",
+      "path": "analysis/h91-mixed-five-seven-exact-prime-density/verify.py",
+      "git_blob": "1cad41edae4b2979db315e3f6d4788664dba2cc7",
+      "local": "sources/pr-1453/verify.py"
+    },
+    {
+      "pr": 1456,
+      "head": "5a214d95550c151866768f4adf7a1d187ea1379b",
+      "path": "analysis/a303656-native-pell-rational-empty-seed-five-boxes/README.md",
+      "git_blob": "5af87a8dd2294c97bf1f811244fddc332d6ddbb7",
+      "local": "sources/pr-1456/README.md"
+    },
+    {
+      "pr": 1456,
+      "head": "5a214d95550c151866768f4adf7a1d187ea1379b",
+      "path": "analysis/a303656-native-pell-rational-empty-seed-five-boxes/b401_control.py",
+      "git_blob": "b3c2852ca1deab699c1db1a6b55ae11f6e851451",
+      "local": "sources/pr-1456/b401_control.py"
+    },
+    {
+      "pr": 1456,
+      "head": "5a214d95550c151866768f4adf7a1d187ea1379b",
+      "path": "analysis/a303656-native-pell-rational-empty-seed-five-boxes/baseline.py",
+      "git_blob": "f68d8b63307ea99ffc1b87a6456788d7c304e9f6",
+      "local": "sources/pr-1456/baseline.py"
+    },
+    {
+      "pr": 1456,
+      "head": "5a214d95550c151866768f4adf7a1d187ea1379b",
+      "path": "analysis/a303656-native-pell-rational-empty-seed-five-boxes/rational.py",
+      "git_blob": "0afef737e3a7b9dee25115e9b59fec61e97df4f3",
+      "local": "sources/pr-1456/rational.py"
+    },
+    {
+      "pr": 1451,
+      "head": "9d2cb9ac6aee9ee383dff40ec4216a554748e9d7",
+      "path": "analysis/a303656-native-pell-archimedean-stop-five-eight/replay.py",
+      "git_blob": "f68d8b63307ea99ffc1b87a6456788d7c304e9f6",
+      "local": "sources/pr-1451/replay.py"
+    },
+    {
+      "pr": 1400,
+      "head": "97e535952ed09c24a4bb191fce80ea26f3c8bb20",
+      "path": "analysis/h91-pell250-square-direction-plane/verify.py",
+      "git_blob": "1cad41edae4b2979db315e3f6d4788664dba2cc7",
+      "local": "sources/pr-1400/verify.py"
+    },
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "local": "sources/pr-213/verify_nine.py"
+    }
+  ]
+}

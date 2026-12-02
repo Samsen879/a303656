@@ -1,0 +1,160 @@
+[
+  {
+    "file": "sources/928/README.md",
+    "path": "analysis/index14-j9-other-200-charts-p14/README.md",
+    "head": "5bc4a603eff652fece19ff0c295ffe0f817e247b",
+    "pr": 928,
+    "blob": "e274bd83980b2b17bec27da94b0dac3a176acb06"
+  },
+  {
+    "file": "sources/928/partition14.py",
+    "path": "analysis/index14-j9-other-200-charts-p14/partition14.py",
+    "head": "5bc4a603eff652fece19ff0c295ffe0f817e247b",
+    "pr": 928,
+    "blob": "2b7d3835dfab88ffcfe8d2997c89b91a79f5d1b2"
+  },
+  {
+    "file": "sources/928/partition14_all.out",
+    "path": "analysis/index14-j9-other-200-charts-p14/partition14_all.out",
+    "head": "5bc4a603eff652fece19ff0c295ffe0f817e247b",
+    "pr": 928,
+    "blob": "0c3e022daf2f1d064b6f6015cd1a5f4c3d36480c"
+  },
+  {
+    "file": "sources/928/raw14_verify.py",
+    "path": "analysis/index14-j9-other-200-charts-p14/raw14_verify.py",
+    "head": "5bc4a603eff652fece19ff0c295ffe0f817e247b",
+    "pr": 928,
+    "blob": "25ea6a19fbe472d6d51a933eefce1828e39a5fe7"
+  },
+  {
+    "file": "sources/1106/README.md",
+    "path": "analysis/fixed-j9-k5-five-coefficient-ledgers/README.md",
+    "head": "9123eb4f8bb58ca4c9a6c2b4046e269e48c29f5f",
+    "pr": 1106,
+    "blob": "e6293aad363bbb746cfa85f1d8a00ff224b97140"
+  },
+  {
+    "file": "sources/1106/k5five.py",
+    "path": "analysis/fixed-j9-k5-five-coefficient-ledgers/k5five.py",
+    "head": "9123eb4f8bb58ca4c9a6c2b4046e269e48c29f5f",
+    "pr": 1106,
+    "blob": "2f741a13c74bdc55151c16b9a7bc8fbd9a78c43b"
+  },
+  {
+    "file": "sources/1106/receipts.txt",
+    "path": "analysis/fixed-j9-k5-five-coefficient-ledgers/receipts.txt",
+    "head": "9123eb4f8bb58ca4c9a6c2b4046e269e48c29f5f",
+    "pr": 1106,
+    "blob": "3aeb8d869c090da2f2bbbd7ae9f0aa883d3dfb69"
+  },
+  {
+    "file": "sources/1107/README.md",
+    "path": "analysis/hc-lt-signed-crt-two-tail-zones/README.md",
+    "head": "dd4b55f7fb0c6f6a3f56c2fc378480aab01c66d0",
+    "pr": 1107,
+    "blob": "d5c27e3fea997fc665a225a20e48f52175d7d9bc"
+  },
+  {
+    "file": "sources/1107/replay.py",
+    "path": "analysis/hc-lt-signed-crt-two-tail-zones/replay.py",
+    "head": "dd4b55f7fb0c6f6a3f56c2fc378480aab01c66d0",
+    "pr": 1107,
+    "blob": "e99cce44b21bf1a4b4c58a7aeae47925c354123b"
+  },
+  {
+    "file": "sources/1107/replay.txt",
+    "path": "analysis/hc-lt-signed-crt-two-tail-zones/replay.txt",
+    "head": "dd4b55f7fb0c6f6a3f56c2fc378480aab01c66d0",
+    "pr": 1107,
+    "blob": "2788bbcd6966231bf7b00bc4be50acd8e47f8559"
+  },
+  {
+    "file": "sources/1109/README.md",
+    "path": "analysis/hc-lt-signed-ramanujan-common-conductor/README.md",
+    "head": "2152765a3c3b835cc92d98142be4acf49d234e6b",
+    "pr": 1109,
+    "blob": "4dc688c8311a7c2a9b1105a9d52f238772162085"
+  },
+  {
+    "file": "sources/1109/replay.py",
+    "path": "analysis/hc-lt-signed-ramanujan-common-conductor/replay.py",
+    "head": "2152765a3c3b835cc92d98142be4acf49d234e6b",
+    "pr": 1109,
+    "blob": "bbc000e97cbed04b6f0c65969a63e57f4a73434b"
+  },
+  {
+    "file": "sources/1109/replay.txt",
+    "path": "analysis/hc-lt-signed-ramanujan-common-conductor/replay.txt",
+    "head": "2152765a3c3b835cc92d98142be4acf49d234e6b",
+    "pr": 1109,
+    "blob": "9bc790dc65ff4453c9933d7f6395292dee56c768"
+  },
+  {
+    "file": "sources/1108/README.md",
+    "path": "analysis/rank7-paired-reflection-polynomial-fold/README.md",
+    "head": "da5ae2692cb6e79fdcd1d6a94697c7dea6d38438",
+    "pr": 1108,
+    "blob": "785c3351ead96e249b49a8a7b7aa9170b0df3ae9"
+  },
+  {
+    "file": "sources/1108/replay.py",
+    "path": "analysis/rank7-paired-reflection-polynomial-fold/replay.py",
+    "head": "da5ae2692cb6e79fdcd1d6a94697c7dea6d38438",
+    "pr": 1108,
+    "blob": "1e0fc273558a84c660bf70b08b26d2a544905421"
+  },
+  {
+    "file": "sources/1108/replay.txt",
+    "path": "analysis/rank7-paired-reflection-polynomial-fold/replay.txt",
+    "head": "da5ae2692cb6e79fdcd1d6a94697c7dea6d38438",
+    "pr": 1108,
+    "blob": "5eb9b148e66da03e39ba65ec9b13a131563c2259"
+  },
+  {
+    "pr": 911,
+    "head": "549e015bfe61841ce75a34c28cef4d4053707cd0",
+    "path": "analysis/index14-j9-eleven-chart-p16/README.md",
+    "blob": "f30aba4295c8a00ee902382faa6291e751dfcbed",
+    "file": "sources/911/README.md"
+  },
+  {
+    "path": "analysis/native-index12-14-sixth-rank-zero/rankzero_sixth.py",
+    "head": "a940765311fdfbbdb1c9a964adacaa606fe69c95",
+    "blob": "657adb3ce7cd789a41e1f42b08ad89c96b9cb801",
+    "pr": 701,
+    "file": "inputs/raw-stack/sources/701/rankzero_sixth.py",
+    "inherited_wave": 29
+  },
+  {
+    "path": "analysis/r10_three_native_fifth_lift_censuses/replay.py",
+    "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+    "blob": "4c57415427658f58be4efb616a771a3ba3ca55af",
+    "pr": 205,
+    "file": "inputs/raw-stack/sources/205/replay.py",
+    "inherited_wave": 29
+  },
+  {
+    "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/ramified.py",
+    "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+    "blob": "02c01b7acf71a29916fcf21407b3e48e46b1e25f",
+    "pr": 205,
+    "file": "inputs/raw-stack/sources/205/frozen/ramified.py",
+    "inherited_wave": 29
+  },
+  {
+    "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/final_cpp_canonical.json",
+    "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+    "blob": "bdabf88c71afebf15d5d1afe687163e7bb321a13",
+    "pr": 205,
+    "file": "inputs/raw-stack/sources/205/frozen/final_cpp_canonical.json",
+    "inherited_wave": 29
+  },
+  {
+    "pr": 893,
+    "head": "27a293fbf6c93156a04ee8bd463256dd2e6d6041",
+    "path": "analysis/index14_j9_first_key_census_and_new_chart/README.md",
+    "blob": "bec7187e1456329570686cf02c16f207fbd77959",
+    "file": "sources/893/README.md"
+  }
+]

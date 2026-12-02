@@ -1,0 +1,115 @@
+{
+  "repository": "Samsen879/a303656",
+  "anchor": {
+    "pr": 787,
+    "head": "4ae9fc30f2a74ecdff8f88e12ba21b94e2a959a8"
+  },
+  "sources": [
+    {
+      "pr": 1354,
+      "head": "80c0751bff006ae7903d417785fbc02ab14933c7",
+      "git_blob": "73e61e2ff8a0c8bd14bb7ad2fe36695f15f32956",
+      "repository_path": "analysis/h91-pell250-plus25-divisors/README.md",
+      "local": "sources/pr-1354/README.md"
+    },
+    {
+      "pr": 1354,
+      "head": "80c0751bff006ae7903d417785fbc02ab14933c7",
+      "git_blob": "357a18610a690b8d171e41bebcd7a5eb94784717",
+      "repository_path": "analysis/h91-pell250-plus25-divisors/verify.py",
+      "local": "sources/pr-1354/verify.py"
+    },
+    {
+      "pr": 1346,
+      "head": "a3855a552af775659ab9faf82f01c0a56f376912",
+      "git_blob": "b9538d02bd2b5a7017009a7896fb51dd9ab33bfd",
+      "repository_path": "analysis/native-low-linear-onepair-rank-obstruction/README.md",
+      "local": "sources/pr-1346/README.md"
+    },
+    {
+      "pr": 1346,
+      "head": "a3855a552af775659ab9faf82f01c0a56f376912",
+      "git_blob": "a095b8fd5161a6d18585476337cef10e6f0d1802",
+      "repository_path": "analysis/native-low-linear-onepair-rank-obstruction/verify.py",
+      "local": "sources/pr-1346/verify.py"
+    },
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "git_blob": "b81a73883b5e858e1da5987cd62f9fb2a3d1fc76",
+      "repository_path": "analysis/r10_pell_nine_h91/README.md",
+      "local": "sources/pr-213/README.md"
+    },
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "git_blob": "1a218ae0ccf9b915da8679909f7bb9920ba418a9",
+      "repository_path": "analysis/r10_pell_nine_h91/independent.py",
+      "local": "sources/pr-213/independent.py"
+    },
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "repository_path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "local": "sources/pr-213/verify_nine.py"
+    },
+    {
+      "pr": 1339,
+      "head": "01c94390deec84980e04c956ab724f04d4cf9b8c",
+      "git_blob": "b4727ea9ab827eafca63f15e3e14e41a559233f8",
+      "repository_path": "analysis/native-one-denominator-first-order/README.md",
+      "local": "sources/pr-1339/README.md"
+    },
+    {
+      "pr": 1339,
+      "head": "01c94390deec84980e04c956ab724f04d4cf9b8c",
+      "git_blob": "fa42f4529ad57cb4f29469d14a3dc7da2bcf58bc",
+      "repository_path": "analysis/native-one-denominator-first-order/verify.py",
+      "local": "sources/pr-1339/verify.py"
+    }
+  ],
+  "dependencies": [
+    {
+      "pr": 1354,
+      "source": 213,
+      "kind": [
+        "mathematical",
+        "frozen input"
+      ],
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "use": "Literal Pell unit, CRT exponent, original 47 negative shifts and nine coordinate polynomial identities."
+    },
+    {
+      "pr": 1354,
+      "source": 1249,
+      "kind": [
+        "comparison"
+      ],
+      "head": "e36548b034989fec09e15981bd5f29442e407f73",
+      "use": "Separate +2 progression, not a source of new positives for #213."
+    },
+    {
+      "pr": 1346,
+      "source": 1339,
+      "kind": [
+        "mathematical"
+      ],
+      "head": "01c94390deec84980e04c956ab724f04d4cf9b8c",
+      "use": "First-order orthogonality and slice gcd reduction, rederived in audit."
+    },
+    {
+      "pr": 1346,
+      "source": 1342,
+      "kind": [
+        "comparison"
+      ],
+      "head": "17dfa23fdb412bc0f9cd73b312298fd0a1f065a8",
+      "use": "Separate common-T sign branch."
+    }
+  ],
+  "git_ancestry": {
+    "shared_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "observed": "Both audited heads are separate one-commit drafts based on this same main commit."
+  }
+}

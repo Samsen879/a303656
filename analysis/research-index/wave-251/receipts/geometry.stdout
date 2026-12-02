@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "all_rows_verified": 3802,
+  "covered_prefix": 35803,
+  "covered_rows": 3802,
+  "ordinary_moves": 2268,
+  "pencil_blocks": [
+    {
+      "ell": 23,
+      "rows": 33,
+      "survivors_lower": 133,
+      "total": 529
+    },
+    {
+      "ell": 19,
+      "rows": 28,
+      "survivors_lower": 115,
+      "total": 361
+    },
+    {
+      "ell": 17,
+      "rows": 28,
+      "survivors_lower": 2,
+      "total": 289,
+      "rule": "refined17_allunit"
+    },
+    {
+      "ell": 13,
+      "rows": 24,
+      "survivors_lower": 5,
+      "total": 169
+    }
+  ],
+  "survival_float": 1.492519524900756e-23,
+  "ordinary_cost_float": 0.1617250473935708,
+  "pencil_costs": [
+    {
+      "ell": 23,
+      "rows": 33,
+      "h": 133,
+      "gap": "371/529",
+      "cost_float": 0.001882253565014248
+    },
+    {
+      "ell": 19,
+      "rows": 28,
+      "h": 115,
+      "gap": "256/361",
+      "cost_float": 0.0012198029946385923
+    },
+    {
+      "ell": 17,
+      "rows": 28,
+      "h": 2,
+      "gap": "173/289",
+      "cost_float": 0.0034610659844416533
+    },
+    {
+      "ell": 13,
+      "rows": 24,
+      "h": 5,
+      "gap": "83/169",
+      "cost_float": 0.006142159267886587
+    }
+  ],
+  "total_cost_float": 0.1744303292055519,
+  "total_cost_upper": "7/40",
+  "exponential_majorant": "10769/9040",
+  "inverse_moment_upper": "6/5",
+  "phases": 36,
+  "seconds": 0,
+  "negative_controls": [
+    {
+      "ordinary_rejected": {
+        "axis": 2,
+        "ell": 7,
+        "e": 1
+      }
+    },
+    {
+      "ordinary_rejected": {
+        "axis": 0,
+        "ell": 15,
+        "e": 1
+      }
+    },
+    {
+      "ordinary_rejected": {
+        "axis": 0,
+        "ell": 7,
+        "e": 0
+      }
+    },
+    {
+      "pencil_rejected": 2
+    },
+    {
+      "pencil_rejected": 3
+    },
+    {
+      "pencil_rejected": 15
+    },
+    {
+      "pencil_rejected": 49
+    }
+  ],
+  "independence": "No producer import; trial-primality/order proof checks, orbit-id cosets and independent refined17 cyclic-subgroup/CRT replay."
+}

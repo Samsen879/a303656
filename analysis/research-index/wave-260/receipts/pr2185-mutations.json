@@ -1,0 +1,20 @@
+{
+  "id": "pr2185-mutations",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2185/test_cli.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 3.011378,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2185-mutations.stdout",
+    "sha256": "1a316f2ee9f3dee18d362e4628cc7b197175107168cab9c4012da1a7515823f3"
+  },
+  "stderr": {
+    "path": "receipts/pr2185-mutations.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

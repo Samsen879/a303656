@@ -1,0 +1,121 @@
+{
+  "audited_heads": [],
+  "dependency_heads": [
+    {
+      "pr": 208,
+      "head": "44bbb5b97bad5ff75649cb48895be9ed92d0f390"
+    },
+    {
+      "pr": 212,
+      "head": "6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60"
+    },
+    {
+      "pr": 1529,
+      "head": "dde725a74d7c85258f0a086ea28888298dd135af"
+    },
+    {
+      "pr": 1943,
+      "head": "3106122a8e988b667a530abf5bb04967ee6ed72a"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "record_head_refs": [
+    {
+      "pr": 1529,
+      "head": "dde725a74d7c85258f0a086ea28888298dd135af"
+    },
+    {
+      "pr": 1629,
+      "head": "f1834f55f37f11fee90d809ce113af5555fb6618"
+    }
+  ],
+  "proof_edges": [
+    [
+      208,
+      "localized_energy",
+      "full profile normalization and projection"
+    ],
+    [
+      212,
+      "localized_energy",
+      "terminal zero event conversion"
+    ],
+    [
+      1529,
+      "localized_energy",
+      "exact slice 71 cap and physical rows"
+    ],
+    [
+      "Wave 223",
+      "localized_energy",
+      "atom costs and refinement"
+    ]
+  ],
+  "input_edges": [
+    [
+      1943,
+      "signed_norm",
+      "literal E,S and protected 9/47/e73 fixture"
+    ]
+  ],
+  "git_ancestry_edges": [],
+  "results": {
+    "signed_norm": {
+      "status": "verified",
+      "scope": "at any literal frozen index, necessary and sufficient, both signs tested",
+      "R_bound": "9*R^2 <= 50*W-16",
+      "literal_veto": {
+        "t": 205,
+        "p": 1439,
+        "v_p_W": 1,
+        "W_over_p_mod_p": 276
+      },
+      "auxiliary_Z_controls": [
+        4,
+        12
+      ],
+      "pending": "existence of any new passing literal certificate"
+    },
+    "localized_energy": {
+      "status": "verified finite comparisons in slice 71",
+      "modulus": 1586215633700434968,
+      "exact": {
+        "lower cost": "2236502814904552284584070391107097542999991234426571287691264/22939754210954214534491015689445097135210537617594463515547039375",
+        "upper cost": "252101952621086782366757237747410271/2257472291250581836976196019745658579375",
+        "known energy": "19221728613526668129499575990412506702732294414746817047528006647745781551060497/1211480611863617908936851096696322751296990821665593188146606864677002564317125781250",
+        "remaining budget sufficient below": "79361720025106293676675053478268723942174801857949196297623016123029729237224436275802140412477485113275963828262469717/972232710552252887417613569520022095255091801311263085074416722599619378791084325051804666210997160767166611101105171093750"
+      },
+      "active_atoms": [
+        648,
+        666
+      ],
+      "pending": "conditional upper bound for residual energy. No terminal or actual integer cap change"
+    }
+  }
+}

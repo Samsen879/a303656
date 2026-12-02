@@ -1,0 +1,73 @@
+{
+  "repository": "Samsen879/a303656",
+  "audit_anchor": {
+    "pr": 787,
+    "head": "9bb06de9df39aacf2fda7ce59698b76867477d21"
+  },
+  "sources": [
+    {
+      "pr": 1223,
+      "head": "b52bc1bbd1921fcf0f0ac039c0df1385bb2e4693",
+      "path": "analysis/k57-p19-shared-double-branch-veto/README.md",
+      "local_path": "sources/1223/README.md",
+      "git_blob": "60cb1b86e3189677862d261d22eb47c5492e56d6",
+      "url": "https://github.com/Samsen879/a303656/blob/b52bc1bbd1921fcf0f0ac039c0df1385bb2e4693/analysis/k57-p19-shared-double-branch-veto/README.md"
+    },
+    {
+      "pr": 1223,
+      "head": "b52bc1bbd1921fcf0f0ac039c0df1385bb2e4693",
+      "path": "analysis/k57-p19-shared-double-branch-veto/verify.py",
+      "local_path": "sources/1223/verify.py",
+      "git_blob": "5052b91df4424c4a40b4eb7539e830b21a80daf3",
+      "url": "https://github.com/Samsen879/a303656/blob/b52bc1bbd1921fcf0f0ac039c0df1385bb2e4693/analysis/k57-p19-shared-double-branch-veto/verify.py"
+    },
+    {
+      "pr": 1225,
+      "head": "29be08f99524e4f43fc3e2174c75f49852911df7",
+      "path": "analysis/k57-p19-complete-corner-ball-extinction/README.md",
+      "local_path": "sources/1225/README.md",
+      "git_blob": "f3f5d61d96802b4577d0fc7f6b7f60a6cbfecd65",
+      "url": "https://github.com/Samsen879/a303656/blob/29be08f99524e4f43fc3e2174c75f49852911df7/analysis/k57-p19-complete-corner-ball-extinction/README.md"
+    },
+    {
+      "pr": 1225,
+      "head": "29be08f99524e4f43fc3e2174c75f49852911df7",
+      "path": "analysis/k57-p19-complete-corner-ball-extinction/verify.py",
+      "local_path": "sources/1225/verify.py",
+      "git_blob": "41663dfc7848e8c6857f35cd8cd6a48a3bf4ad29",
+      "url": "https://github.com/Samsen879/a303656/blob/29be08f99524e4f43fc3e2174c75f49852911df7/analysis/k57-p19-complete-corner-ball-extinction/verify.py"
+    },
+    {
+      "pr": 1220,
+      "head": "b4fcfa1c34006afe6dcaaa9cbf868599752687c2",
+      "path": "analysis/native-square-quotient-integrality-rigidity/README.md",
+      "local_path": "sources/1220/README.md",
+      "git_blob": "2d82fcc5a6157a4fc66e28b396be0ee9bf108ca2",
+      "url": "https://github.com/Samsen879/a303656/blob/b4fcfa1c34006afe6dcaaa9cbf868599752687c2/analysis/native-square-quotient-integrality-rigidity/README.md"
+    },
+    {
+      "pr": 1220,
+      "head": "b4fcfa1c34006afe6dcaaa9cbf868599752687c2",
+      "path": "analysis/native-square-quotient-integrality-rigidity/verify.py",
+      "local_path": "sources/1220/verify.py",
+      "git_blob": "00e09d3413a8665077ee25125b825f8f24c14202",
+      "url": "https://github.com/Samsen879/a303656/blob/b4fcfa1c34006afe6dcaaa9cbf868599752687c2/analysis/native-square-quotient-integrality-rigidity/verify.py"
+    },
+    {
+      "pr": 1208,
+      "head": "da35eda2f008469b2f8093328681a91b63a4ed06",
+      "path": "analysis/k57-p16-unified-eleven-corner-normal-form/verify.py",
+      "local_path": "inputs/p16.py",
+      "git_blob": "0d5a1f4cf98d941c8696487f67cc005cc250f57c",
+      "url": "https://github.com/Samsen879/a303656/blob/da35eda2f008469b2f8093328681a91b63a4ed06/analysis/k57-p16-unified-eleven-corner-normal-form/verify.py"
+    },
+    {
+      "pr": 1207,
+      "head": "0ec1acf33ccbee2747c926fec369e53618cfb9da",
+      "path": "analysis/native-cubic-scalar-two-layer-cancellation/verify.py",
+      "local_path": "sources/1220/basis-inverse.py",
+      "git_blob": "4b09b08b3c26a1617bfaaef5c8f28e19b9ffbe23",
+      "url": "https://github.com/Samsen879/a303656/blob/0ec1acf33ccbee2747c926fec369e53618cfb9da/analysis/native-cubic-scalar-two-layer-cancellation/verify.py"
+    }
+  ]
+}

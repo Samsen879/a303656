@@ -1,0 +1,314 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline": {
+    "pr": 787,
+    "head": "e0028c8bf9f635f677295666339786a913ad25a1",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "file": "sources/787/FOLLOWUP.md",
+    "blob": "7c31591ed9a276615202148555cf148efbbb2d32"
+  },
+  "sources": [
+    {
+      "pr": 367,
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "file": "sources/367/README.md"
+    },
+    {
+      "pr": 367,
+      "path": "analysis/.r12_weighted_integration/replay.py",
+      "blob": "1bb0fd8c8d1d50df52c90b35360d2cae679a22ed",
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "file": "sources/367/replay.py"
+    },
+    {
+      "pr": 367,
+      "path": "analysis/.r12_weighted_integration/root.log",
+      "blob": "5456891355f59191c022a0e25de947308d2ce983",
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "file": "sources/367/root.log"
+    },
+    {
+      "pr": 1018,
+      "path": "analysis/evidence/r12/native-double-anchor-cofactor-switch/README.md",
+      "blob": "3243382e1d5e96751ba3feb3df2901b21b183ae9",
+      "head": "cd0c82c1b66d61fc0df88bb5afeb18cc2e407fd8",
+      "file": "sources/1018/README.md"
+    },
+    {
+      "pr": 1018,
+      "path": "analysis/evidence/r12/native-double-anchor-cofactor-switch/replay.js",
+      "blob": "bed5dd60fa756523e4aca82981b0478aa5529adb",
+      "head": "cd0c82c1b66d61fc0df88bb5afeb18cc2e407fd8",
+      "file": "sources/1018/replay.js"
+    },
+    {
+      "pr": 208,
+      "head": "44bbb5b97bad5ff75649cb48895be9ed92d0f390",
+      "path": "analysis/r10_actual_gaussian_growing_profile/README.md",
+      "blob": "17fbb2a48d6519c7d12ebed5b759e6cdceb55915",
+      "file": "sources/208/README.md"
+    },
+    {
+      "pr": 212,
+      "head": "6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60",
+      "path": "analysis/r10_actual_sun_exception_density/README.md",
+      "blob": "fb33cf88510d34e332c9ef003e08c843a201f0c2",
+      "file": "sources/212/README.md"
+    },
+    {
+      "pr": 340,
+      "head": "c4a05897e65ca419d8560a741aecc8001ee9c2b9",
+      "path": "analysis/r12_five_row_capacity_majorization/README.md",
+      "blob": "9303da464ed136023072d6c5975b5ecb4848bba3",
+      "file": "sources/340/README.md"
+    },
+    {
+      "pr": 357,
+      "head": "7614d43e483b732b31262726feb8f69b39131615",
+      "path": "analysis/r12_weighted_crt_separator_spectrum/README.md",
+      "blob": "d3525fce56c711e9c72ee6f989c4defa4838e0cd",
+      "file": "sources/357/README.md"
+    },
+    {
+      "pr": 360,
+      "head": "d7a1466210eaf43da33272d3789c25fe0c2e765d",
+      "path": "analysis/r12_lossless_selector_orbit_compression/README.md",
+      "blob": "0d7ddd8bd90832a09be67d3d3549142f85b58d8e",
+      "file": "sources/360/README.md"
+    },
+    {
+      "pr": 1016,
+      "head": "86f233aee85e4c269a9508884d1a06507cfe95b8",
+      "path": "analysis/native-two-anchor-multipoint-fibre-selim/README.md",
+      "blob": "95735c4766a915aabbcb3beb070ad724152e6972",
+      "file": "sources/1016/README.md"
+    },
+    {
+      "pr": 787,
+      "head": "e0028c8bf9f635f677295666339786a913ad25a1",
+      "path": "analysis/research-index/README.md",
+      "file": "sources/787/initial-index.md",
+      "blob": "08f4130c6ed2413ac64806805d0430b6e4398e95"
+    },
+    {
+      "pr": 787,
+      "head": "e0028c8bf9f635f677295666339786a913ad25a1",
+      "path": "analysis/research-index/FOLLOWUP.md",
+      "file": "sources/787/FOLLOWUP.md",
+      "blob": "7c31591ed9a276615202148555cf148efbbb2d32"
+    },
+    {
+      "pr": 197,
+      "head": "9fdecea0dffc32192dba31318407beedea1d32eb",
+      "path": "analysis/r9_actual_gaussian_correlation/README.md",
+      "blob": "a6f88a0b1ef5ff325c396ce36267ca269a3bc629",
+      "file": "sources/197/README.md"
+    },
+    {
+      "pr": 238,
+      "head": "2fb236f820e5e9cea70e4fa71f9f661f1abf6f4a",
+      "path": "analysis/r12_joint_phase_228ppm/README.md",
+      "blob": "92e3c791e704bc905fa3d014f9f82232e0425cc1",
+      "file": "sources/238/README.md"
+    },
+    {
+      "pr": 238,
+      "head": "2fb236f820e5e9cea70e4fa71f9f661f1abf6f4a",
+      "path": "analysis/r12_joint_phase_228ppm/verify_228.py",
+      "blob": "a5541e1a8c5b6b76b4c8123ed3416d07ba7b7d27",
+      "file": "sources/238/verify_228.py"
+    },
+    {
+      "pr": 327,
+      "head": "1fb41d9aaa02ae0846f49dac903a61c83c8bdd8b",
+      "path": "analysis/r12_fully_fresh_second_moment/README.md",
+      "blob": "4c3d25c1f0bc321e8239a02cd74932dfbcbd8af4",
+      "file": "sources/327/README.md"
+    },
+    {
+      "pr": 327,
+      "head": "1fb41d9aaa02ae0846f49dac903a61c83c8bdd8b",
+      "path": "analysis/r12_fully_fresh_second_moment/verify_fresh.py",
+      "blob": "d92807b83bbb7a41797d0c9ff629bb40d874a9d9",
+      "file": "sources/327/verify_fresh.py"
+    },
+    {
+      "pr": 336,
+      "head": "386fddce3763d819c6a91f35ba5b55a6d20f45cf",
+      "path": "analysis/r12_actual_seed_43127/README.md",
+      "blob": "560018fee5b80908f2b79c7728d085de4b77193b",
+      "file": "sources/336/README.md"
+    },
+    {
+      "pr": 336,
+      "head": "386fddce3763d819c6a91f35ba5b55a6d20f45cf",
+      "path": "analysis/r12_actual_seed_43127/replay.py",
+      "blob": "d4caf36a96296388cfc86c4e53d0b0fd2831e9c9",
+      "file": "sources/336/replay.py"
+    },
+    {
+      "pr": 337,
+      "head": "6cd215bcbef5734aa36963a896fc4017042560fb",
+      "path": "analysis/r12_common_label_projection/README.md",
+      "blob": "1e540d224ec30453289967fa35c4e922130b316c",
+      "file": "sources/337/README.md"
+    },
+    {
+      "pr": 945,
+      "head": "7e1b6c6671bb8361b97166e7c7d3534fea8fa44f",
+      "path": "analysis/native-typeii-smoothed-high-det-far-roots/README.md",
+      "blob": "9c71d291d859c072af52960701306993cc13a966",
+      "file": "sources/945/README.md"
+    },
+    {
+      "pr": 948,
+      "head": "7aedba838a2c249d0624044b7012c4ae0b1306ae",
+      "path": "analysis/native-typeii-high-det-common-root-count/README.md",
+      "blob": "5a61153f7c1bc686977076e00e98719c4644a9cb",
+      "file": "sources/948/README.md"
+    },
+    {
+      "pr": 326,
+      "head": "d500629173b741501781f839e681b50d8471c9e7",
+      "path": "analysis/research/r12_combined_tail_226779ppm/README.md",
+      "blob": "cd8f714d144dd767b59954d2891a5e8a6f923ca1",
+      "file": "sources/326/README.md"
+    },
+    {
+      "pr": 326,
+      "head": "d500629173b741501781f839e681b50d8471c9e7",
+      "path": "analysis/research/r12_combined_tail_226779ppm/replay.py",
+      "blob": "1e552a9708734dcc67c9d92da0ba317e0b6ebd6b",
+      "file": "sources/326/replay.py"
+    },
+    {
+      "pr": 326,
+      "head": "d500629173b741501781f839e681b50d8471c9e7",
+      "path": "analysis/research/r12_combined_tail_226779ppm/replay_log.txt",
+      "blob": "6b5ce0a676e5a799d1e8a6ce8c6d18abecc0611a",
+      "file": "sources/326/replay_log.txt"
+    },
+    {
+      "pr": 166,
+      "commit": "e758a42be8f61cc3ee5091f3ee6e2b04a195aefe",
+      "path": "analysis/squarefree_zero_665/refined17_robust_independent.py",
+      "blob": "10a7eeb1650645c071424aed19eb797954012f7a",
+      "file": "sources/166/refined17_robust_independent.py"
+    },
+    {
+      "pr": 166,
+      "commit": "e758a42be8f61cc3ee5091f3ee6e2b04a195aefe",
+      "path": "analysis/squarefree_zero_665/independent_extension35803_check.py",
+      "blob": "430ddf6174911b6f5b65b130f3b10aaea6675f92",
+      "file": "sources/166/independent_extension35803_check.py"
+    },
+    {
+      "pr": 166,
+      "commit": "e758a42be8f61cc3ee5091f3ee6e2b04a195aefe",
+      "path": "analysis/squarefree_zero_665/sf35803_rows.json.gz",
+      "blob": "3dee594489885c80bd2a21f272f769574b6da26b",
+      "file": "sources/166/sf35803_rows.json.gz"
+    },
+    {
+      "pr": 166,
+      "commit": "e758a42be8f61cc3ee5091f3ee6e2b04a195aefe",
+      "path": "analysis/squarefree_zero_665/sf35803_extension_certificate.json.gz",
+      "blob": "ee2dc7d52234d83b98aa05c3bb99a8b4282c617c",
+      "file": "sources/166/sf35803_extension_certificate.json.gz"
+    }
+  ],
+  "edges": [
+    {
+      "source": 340,
+      "target": 367,
+      "role": "Joint capacity bound on shared conditional variance"
+    },
+    {
+      "source": 357,
+      "target": 367,
+      "role": "Weighted separator bound on the same variance"
+    },
+    {
+      "source": 337,
+      "target": 340,
+      "role": "Exact shared five-row moment"
+    },
+    {
+      "source": 238,
+      "target": 367,
+      "role": "Original joint seed selector and conditional inverse factor"
+    },
+    {
+      "source": 360,
+      "target": 367,
+      "role": "Exact coalescing, actual tie order and winner histograms"
+    },
+    {
+      "source": 197,
+      "target": 208,
+      "role": "Order-tail and true second moment"
+    },
+    {
+      "source": 208,
+      "target": 212,
+      "role": "Growing Gaussian L2 profile for fixed-slice transfer"
+    },
+    {
+      "source": 208,
+      "target": 367,
+      "role": "Growing Gaussian L2 profile"
+    },
+    {
+      "source": 212,
+      "target": 367,
+      "role": "Real-integer limsup transfer"
+    },
+    {
+      "source": 336,
+      "target": 367,
+      "role": "Frozen terminal envelope inputs and two-row control"
+    },
+    {
+      "source": 945,
+      "target": 1018,
+      "role": "Restricted positive shoulder exponent box"
+    },
+    {
+      "source": 948,
+      "target": 1018,
+      "role": "True outer target and lifted affine addresses"
+    },
+    {
+      "source": 1016,
+      "target": 1018,
+      "role": "Remaining single-point anchor fibres"
+    },
+    {
+      "source": 326,
+      "target": 327,
+      "role": "Linear variance budget, real order tail and freeze"
+    },
+    {
+      "source": 327,
+      "target": 367,
+      "role": "Actual frozen C0,D0,E0 terminal coefficients"
+    },
+    {
+      "source": 166,
+      "target": 238,
+      "role": "Verified inverse continuation inputs; fixed commit"
+    },
+    {
+      "source": 238,
+      "target": 326,
+      "role": "Full tail budget before finite decrements"
+    },
+    {
+      "source": 1018,
+      "target": 367,
+      "role": "Scope comparison only; no global weighted replacement or proof dependency"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "independent-caps",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent_caps.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.241009,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-caps.stdout",
+    "sha256": "6f758d4f976fb9540ddba374a25690fff9195cd2b1acc534f590bc70ca7ee995"
+  },
+  "stderr": {
+    "path": "receipts/independent-caps.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

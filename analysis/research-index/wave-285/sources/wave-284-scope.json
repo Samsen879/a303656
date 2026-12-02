@@ -1,0 +1,51 @@
+{
+  "wave": 284,
+  "local_for": 787,
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "priority_prs": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "source_heads": {
+    "2214": "538f323a0cb45a67421905ebdae3b4b61383e5e6",
+    "2219": "829974319f71a3ece53c681ed93c103d74a78942",
+    "2284": "2652960b5d2ea8c730a7632e836ae50dcace2c75",
+    "2342": "44805280456228a4caa32824da7bd8452514b7ab"
+  },
+  "parity": {
+    "status": "verified with old positive envelope only",
+    "starts": "every real X>=2^(2^66)",
+    "ratio_numerator": 224202270627260,
+    "ratio_denominator": "10^18",
+    "strict_ppm": "224.202270627260",
+    "denominator": "floor(2X)-floor(X)",
+    "payment": 685620850,
+    "savings_from_283": 9838371,
+    "savings_from_2342": 69502299,
+    "reserve": 2,
+    "v5Q": 27,
+    "composition": [
+      "actual endpoint comparison using F b",
+      "Haar projection and signed parity pairing",
+      "finite zero-column correction"
+    ],
+    "constant_mode_paid": true
+  },
+  "s65": {
+    "status": "open",
+    "difference": "19556992864/675",
+    "underlying_lower_invoice_verified": false
+  },
+  "earliest_onset_s": 66,
+  "inherited": {
+    "s69": {
+      "pr": 2219,
+      "strict_ppm": "224.202035273588"
+    },
+    "asymptotic_pr": 2060,
+    "preceding_wave": 283
+  },
+  "remote_writes": false
+}

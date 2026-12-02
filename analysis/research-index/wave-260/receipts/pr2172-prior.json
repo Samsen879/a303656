@@ -1,0 +1,20 @@
+{
+  "id": "pr2172-prior",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2172-prior/verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 3.075254,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2172-prior.stdout",
+    "sha256": "156178423b82b488712b5ea55857074b28d288cc65cf2191ce947652e3fe4490"
+  },
+  "stderr": {
+    "path": "receipts/pr2172-prior.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

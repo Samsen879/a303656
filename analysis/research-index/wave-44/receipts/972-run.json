@@ -1,0 +1,18 @@
+{
+  "command": [
+    "timeout",
+    "390s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "p13_atlas.py",
+    "inputs/771",
+    "0,1"
+  ],
+  "exit_code": 0,
+  "seconds": 250.082,
+  "output": "receipts/972.stdout",
+  "stderr": "receipts/972.stderr",
+  "sha256": "40edfe57bc65e53dd6b24404eae326e350689ae8110624184d4254a7c172c59e"
+}

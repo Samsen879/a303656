@@ -1,0 +1,40 @@
+{
+  "wave": 123,
+  "priority": [367, 356, 693, "765–774"],
+  "results": {
+    "1587": {
+      "head": "d26027dda73fb3bb813739fe07b0199862555b25",
+      "odd_slices": 108,
+      "binary_parity_correction": "3^c = -r mod 4; both parities already included",
+      "rows": 10,
+      "labels_per_row": 64,
+      "cubed_root_multiplier": "243/250 outside cube root",
+      "inverse_order": 2,
+      "proof_dependencies": [374, 380]
+    },
+    "1589": {
+      "head": "5f45b8662a3fa3c26a6478735cf025871f167276",
+      "proof_dependencies": [1560, 1587],
+      "frozen_table_source": "Wave 113 #1529",
+      "slices": 216,
+      "addresses_per_slice": 3220063,
+      "worst_slices": [71, 179],
+      "old_threshold_ppm_even_odd_overall": ["225.002008609137", "226.887123534181", "224.202187236599"],
+      "new_threshold_ppm_even_odd_overall": ["225.004953862798", "226.889986320740", "224.205091256709"],
+      "new_threshold": "2^(Q^4), Q=2^(2*w^2), w=3*2^364",
+      "scope": "all real X at or above the threshold, actual X<n<=2X, finite proportions"
+    },
+    "1584": {
+      "head": "e20a22e45a08e97661ee2805cc5c10f773e9d964",
+      "proof_dependencies": [1582],
+      "each_side": "at least Z^(39/40)/4096, primitive Gaussian supported local passes",
+      "slope_band": ["17/4", "19/4"],
+      "support_weighted_truncation": "O(1/log Z) through Z/(log Z)^4",
+      "full_relative_proportion": "open"
+    }
+  },
+  "retained_frozen_asymptotic": 1529,
+  "retained_effective_prior": 1560,
+  "literal_rank7_C": "UNKNOWN",
+  "tenth_witness": "open"
+}

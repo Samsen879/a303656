@@ -1,0 +1,24 @@
+{
+  "head": "cd96a1757fb400b9d32f0fa8b401b4eaf74df4c3",
+  "tree": "531f75be295fde5ccd268bd5a36faed1ecf4c4d5",
+  "subtree": "68dec35ffa389906b17d0a9521a03376abc6e84a",
+  "tree_path_count": 96,
+  "covered_paths": {
+    "README.md": "39a67dd7deb2d3b5da4e167b94b619cf602c3abd",
+    "manifest.json": "4c363a40fb258e2cb13ef18b41a8a8db5746a41e",
+    "index/best-onsets.md": "55deaaf410502bd77fe4db3dc9b4e913dbc81190",
+    "index/best-onsets.json": "2ef4f281486a93c0a94a143d5ffd642d15c33cde",
+    "index/certificates.json": "12827885d39bb687a9768f745af3ea1c730433e0",
+    "index/followup-dependencies-356.json": "99619f602a6aef2342c3304c0c923f656fc03d9b",
+    "independent_phase.py": "489f1c653af036c3beb399eeb92b720b68a1e28d",
+    "sources/2823/range_certificate.json": "2001bc5620c58b4610588e3cd0127bb8a8c81de8",
+    "sources/2823/evidence/plan.json": "10ff2fca5cc6186f8e7132cfcd4f10a5537c7595",
+    "sources/2818/compact.json": "f26ffa60452066f3bec9fe6054f7a577f6177353",
+    "sources/2818/evidence/plan.json": "5c27402dcc8d7d8c388f8fe0e8cd104d52872683",
+    "sources/2815/evidence/fold/stocks.json": "48f5960706e256a17291f96ea54f047ab6299e30",
+    "sources/index-355/sources/2785/exact.json": "040356e035b97eed7949557e5a011239ddfb40db",
+    "sources/index-355/sources/2764/exact.json": "59df0d6c6566f76914491c87090e0c39c9b0f40a",
+    "independent_native.py": "de51ef05616bf5364418e15423249abbbb675747"
+  },
+  "all_predecessor_blobs_matched": true
+}

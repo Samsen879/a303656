@@ -1,0 +1,20 @@
+{
+  "id": "pr2160-verify",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2160/verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.019719,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2160-verify.stdout",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "receipts/pr2160-verify.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "previous": "followup-dependencies-315.json",
+  "not_git_ancestry": true,
+  "verified": [
+    {
+      "pr": 2485,
+      "head": "fca0f3d31af9a43bb4e709f089752aec8c670666",
+      "scope": "L=2 earliest certificate as of this seal; safe/physical separate"
+    },
+    {
+      "pr": 2486,
+      "head": "a76615a1291b3ec2643b3cdf9d13b218b736dd11",
+      "scope": "L=93 earlier intermediate cap; safe/physical separate"
+    }
+  ],
+  "release_side_followups": {
+    "2485": [
+      2481,
+      2478,
+      "wave-309",
+      "wave-311",
+      "wave-314"
+    ],
+    "2486": [
+      2481,
+      2478,
+      "wave-309",
+      "wave-311",
+      "wave-314"
+    ]
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "initial_encoded_heads": {
+    "2490": "c12df200919262266391639e12c8a817a282f5de",
+    "2494": "dc4ccb86df2476b7aa8678b02ce56e85f38f8ebe",
+    "2492": "78a96cb214ea2288d38c2da9855f1592b7cf2390"
+  },
+  "verified_utf8_heads": {
+    "2490": "4ae6bbf26b0931ebb69f97dd40c19e7ef0f44cc1",
+    "2494": "27c3d02b2f092f92af3135e89b62e49ed4288865",
+    "2492": "ac90cf8812f6580a39dccd65deb4dd8aa9a80460"
+  },
+  "exponent_unit": 1125899906842624,
+  "probability_scale": 1000000000000000000,
+  "tail_scale": 1000000000000000000000000,
+  "integer_denominator": "floor(2X)-floor(X)",
+  "frozen_head_ticks": 224201585006408,
+  "reserve_ticks": 2,
+  "whole_window": {
+    "1/256": {
+      "pr": 2494,
+      "Z": 549755813888,
+      "H3": 1000000,
+      "H5": 1000000,
+      "terminal_projection": 549755813888,
+      "posterior_anchor_breakpoint": 1125899906842624,
+      "retained_depths": {
+        "5": 16,
+        "17": 9
+      },
+      "lattice_slack_strict_lower": 150501539223,
+      "directed_tail": [
+        169033779469587,
+        168760823191335
+      ],
+      "direct_signed": [
+        480804795258,
+        309942986080
+      ],
+      "payment": [
+        62510382403165,
+        62184222569029
+      ],
+      "outward_rows": [
+        [
+          3690276,
+          19807872564534,
+          21664640,
+          1881241129233,
+          39903479951128,
+          917763403356,
+          1
+        ],
+        [
+          3690276,
+          19807872564534,
+          21664640,
+          1881241129233,
+          39903479951128,
+          591603569221,
+          1
+        ]
+      ],
+      "paid_tail": 169033779469588,
+      "safe": 286711967409575,
+      "physical": 286385807575439
+    },
+    "11/1024": {
+      "pr": 2490,
+      "Z": 3298534883328,
+      "H3": 1000000,
+      "H5": 1000000,
+      "terminal_projection": 2199023255552,
+      "posterior_anchor_breakpoint": 1125899906842624,
+      "retained_depths": {
+        "5": 17,
+        "17": 10
+      },
+      "lattice_slack_strict_lower": 65844106046,
+      "directed_tail": [
+        51811090888618,
+        51709875183364
+      ],
+      "direct_signed": [
+        260729295887,
+        168074281863
+      ],
+      "payment": [
+        22784800219284,
+        22600730135738
+      ],
+      "outward_rows": [
+        [
+          3690276,
+          6480938222459,
+          1046856,
+          704141820501,
+          15081773692884,
+          517941746310,
+          1
+        ],
+        [
+          3690276,
+          6480938222459,
+          1046856,
+          704141820501,
+          15081773692884,
+          333871662764,
+          1
+        ]
+      ],
+      "paid_tail": 51811090888619,
+      "safe": 246986385225694,
+      "physical": 246802315142148
+    }
+  },
+  "conditional_architecture": {
+    "2490": {
+      "separate_size_certificate": "L<=9/1024",
+      "actual_lattice_given_original_inflation": "L<=7/1024"
+    },
+    "2494": {
+      "separate_size_certificate": "L<=1/512",
+      "required_additional_log_deduction_strict_lower": 69322977660
+    }
+  },
+  "uniform_Euler_comparator": {
+    "L": "1/256",
+    "upper": "339/10000",
+    "safe": 287799494599178,
+    "physical": 287471932703574
+  },
+  "support_sensitive_upper": [
+    "339/10000",
+    "257/10000",
+    "232/10000"
+  ],
+  "H91": {
+    "h": [
+      1,
+      13
+    ],
+    "bits": [
+      16838,
+      218865
+    ],
+    "unit_gcds": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "exact_scope": "at least one specified relative direction with order dividing 2475h",
+    "open": [
+      "remaining all-top phases",
+      "unrestricted stock",
+      "G9",
+      "H_B"
+    ]
+  }
+}

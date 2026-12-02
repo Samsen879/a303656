@@ -1,0 +1,26 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+ClockLift.lean: OK
+ClockPower.lean: OK
+H91.lean: OK
+H91Clock199.lean: OK
+Inert.lean: OK
+LocalObstruction.lean: OK
+MovingOffset.lean: OK
+OddControls.lean: OK
+OddValuation.lean: OK
+replay.sh: OK
+README.md: OK
+ROOT_REPLAY.txt: OK
+'MovingOffset.rejectOddIntegralTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.clearDenominators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.clearTargetDenominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.fractionExponent_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.OddCertificate.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuationControls.rejectsNegativeValuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Clock199.affine199' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Clock199.liftDigit199' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Clock199.rejectsOffset199' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Clock199.evenControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+  false = true
+is false
+PASS odd valuations, denominator removal, p=199 lifted clock, and mutation rejection

@@ -1,0 +1,105 @@
+{
+  "repository": "Samsen879/a303656",
+  "wave": 25,
+  "baseline_pr": 787,
+  "baseline_head": "e0028c8bf9f635f677295666339786a913ad25a1",
+  "coverage": "receipts/coverage.json",
+  "source_map": "source-map.json",
+  "light_runs": "receipts/light-runs.json",
+  "results": {
+    "1013": {
+      "scope": "Eight distinct reading primes, all far axes, fixed multiplicative-width bins and original gates.",
+      "paid": "O(V H W^2/log X) for any omitted conductor.",
+      "open": "True weighted full-conductor signed sum. Oblique near-collision lower bound applies only to the bare absolute kernel."
+    },
+    "1014": {
+      "scope": "One full fixed-gauge K9(5)=(5,0,6,7,9) p14 key.",
+      "count": "231*11^38",
+      "surviving_chart": 8,
+      "dense_blocks": 1331,
+      "zero_tail_polynomials": 5324,
+      "local": "Raw original-coordinate and truncation tests; dense coefficient result read from fixed publisher receipt.",
+      "open": "Other uncensused keys, higher layers and integer Gram points."
+    },
+    "1015": {
+      "scope": "h=86..90 principal-unit weights of a literal split prime and conditional line-lattice after a missing certified block.",
+      "zero_weight_multiplicity_caps": [
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "conditional_h90_widths": [
+        68,
+        97
+      ],
+      "open": "No missing certified prime found; original C UNKNOWN."
+    },
+    "1016": {
+      "scope": "Actual two-anchor primitive far-axis support, multi-point fibres, real bounded-width positive shoulder.",
+      "paid": "O(V H W^2 (loglog X)^2/log X).",
+      "open": "Weighted singleton-anchor signed term; finite four candidate points were not true eight-read hits."
+    },
+    "1017": {
+      "scope": "Original rows 28 and 29 on the same certified p10 integer section; K9(6) two raw controls.",
+      "result": "Sparse pivot-row corrections make the p10 read exact; the same p9 read can give (0,3) at a genuine root.",
+      "open": "Full K9(6) p14 and other uncensused keys."
+    }
+  },
+  "preserved": {
+    "367": {
+      "window_limsup": "224885250841757/10^18",
+      "fixed_mod216_slice_limsup": "227577731963248/10^18"
+    },
+    "356": {
+      "physical_row_coverage": "348499/348511",
+      "audited_phase_target_pairs": "4788/4788"
+    },
+    "693": {
+      "audit_parents": 19487171,
+      "first_complete_extinction": "11^11",
+      "scope": "Fixed index76 seed. Previously independently replayed merger uses the exact #345 121-row input."
+    },
+    "765_774": "Original proof, computation, conditional scopes, dependencies and replay gaps retained in pinned initial index."
+  },
+  "rebuild": {
+    "argv": [
+      "python3",
+      "-B",
+      "-u",
+      "rebuild.py",
+      "--input-root",
+      "../../..",
+      "--output",
+      "receipts"
+    ],
+    "exit_code": 0,
+    "mode": "Recomputed exact prefix and exact tail with 33 verified inherited late phase shards",
+    "q4_join": "receipts/q4-join.json",
+    "ledger": "receipts/parent_ledger.txt",
+    "coverage": {
+      "rows": 121,
+      "final_ledger_sha256": "022902ec79043ed8695c8555de9f36969f129aecb07963c4a454b61e7f392503",
+      "canonical_digest": "c7781f5eb5490bcb0a13ef09c1618901cdba23d404c401e67a502cc7f9d41a3e",
+      "q4_qualified_addresses": 121,
+      "first_failure_distribution": {
+        "6": 33,
+        "7": 44,
+        "8": 11,
+        "10": 22,
+        "11": 11
+      },
+      "reused": [
+        "Wave 22 q8 p9",
+        "Wave 23 q8 p10",
+        "Wave 24 signed q4 p11"
+      ],
+      "stages_seconds": {
+        "original prefix through q4_tenth": 203.857797,
+        "original cross-chart assertions, 121 rows and index1": 0.270633
+      },
+      "index1_original_assertions_passed": true
+    }
+  }
+}

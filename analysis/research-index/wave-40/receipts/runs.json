@@ -1,0 +1,158 @@
+{
+  "1111-key4": {
+    "command": [
+      "timeout",
+      "420s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1111/k5joint.py",
+      "../wave-33/sources/1074/k51.py",
+      "../wave-30/sources/1049/k50_batch.py",
+      "../wave-30/sources/1049/k50_979_pinned.py",
+      "../../evidence/771",
+      "../wave-33/sources/1074/raw_k51.py",
+      "4"
+    ],
+    "seconds": 176.675,
+    "exit_code": 0,
+    "portable_command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1111/k5joint.py",
+      "inputs/generator/k51.py",
+      "inputs/generator/k50_batch.py",
+      "inputs/generator/k50_979_pinned.py",
+      "inputs/generator/771",
+      "inputs/generator/raw_k51.py",
+      "4"
+    ],
+    "output": "receipts/key4.stdout",
+    "sha256": "f6d5014c2d72cceadcfae6ecec1241dba471313852f7dd9e48d30f2dbf2430c8",
+    "frozen_output": "sources/1111/k5joint_4.out",
+    "frozen_sha256": "19ef5ef1048cbc4f6f79ab45a3ea49fc15409a83df1018d8f9aeddbaeb93ce25",
+    "comparison": "matched all records; mixed term now printed"
+  },
+  "1111-key6": {
+    "command": [
+      "timeout",
+      "420s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1111/k5joint.py",
+      "../wave-33/sources/1074/k51.py",
+      "../wave-30/sources/1049/k50_batch.py",
+      "../wave-30/sources/1049/k50_979_pinned.py",
+      "../../evidence/771",
+      "../wave-33/sources/1074/raw_k51.py",
+      "6"
+    ],
+    "seconds": 172.486,
+    "exit_code": 0,
+    "portable_command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1111/k5joint.py",
+      "inputs/generator/k51.py",
+      "inputs/generator/k50_batch.py",
+      "inputs/generator/k50_979_pinned.py",
+      "inputs/generator/771",
+      "inputs/generator/raw_k51.py",
+      "6"
+    ],
+    "output": "receipts/key6.stdout",
+    "sha256": "bea0160ad82fc54d3331171d5e2c2b0eb736b358b19114d3a4a427235f6ff03f",
+    "frozen_output": "sources/1111/k5joint_6.out",
+    "frozen_sha256": "bea0160ad82fc54d3331171d5e2c2b0eb736b358b19114d3a4a427235f6ff03f",
+    "comparison": "byte match"
+  },
+  "old-all-keys-attempt": {
+    "command": [
+      "timeout",
+      "400s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "p13_atlas.py",
+      "../../evidence/771"
+    ],
+    "timeout_seconds": 400,
+    "exit_code": 124,
+    "output": "receipts/p13-atlas.stdout",
+    "sha256": "f89c015c41650e1be3f4f47b38ff80c4f4af0b94388577a30f94e27d0f4cab44",
+    "last_progress": "PROGRESS (3, 4, 1, 4, 5) 5200",
+    "matched_complete_old_ledgers": 0
+  },
+  "old-key6": {
+    "command": [
+      "timeout",
+      "260s",
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "p13_atlas.py",
+      "inputs/generator/771",
+      "6"
+    ],
+    "exit_code": 0,
+    "seconds": 94.403,
+    "output": "receipts/p13-key6.stdout",
+    "sha256": "e2f45d2d3de0769f0508f2d27614eccdcfcfa1322548abe15517b7293cd2c3ec",
+    "all_candidates": 1221,
+    "matched_active_rows": 211,
+    "all_candidate_digest": "92803e2d3240bcd9c4fb9cdfe8ac7fb6ddd34ca591692709532815a11b27653f",
+    "live_row_digest": "3a0dfe23b78d646802a60a9a9973f3cd7daf5e742b6c0e6af24f13af9fb10662"
+  },
+  "1114-frozen-replay": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1114/replay.py"
+    ],
+    "seconds": 0.333,
+    "exit_code": 0,
+    "output": "receipts/1114-frozen-replay.stdout",
+    "sha256": "a8e35ee0c5c81c307f69f663d7eb7da2f53854ae67b3b0d4d32d99f48afeeb65",
+    "frozen_output": "sources/1114/replay.txt",
+    "frozen_sha256": "a8e35ee0c5c81c307f69f663d7eb7da2f53854ae67b3b0d4d32d99f48afeeb65"
+  },
+  "1117-frozen-replay": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1117/replay.py"
+    ],
+    "seconds": 0.064,
+    "exit_code": 0,
+    "output": "receipts/1117-frozen-replay.stdout",
+    "sha256": "202f633a2eea8408cebbbc6648ce9328614c977f7e9031a65dbf57f57a4b406b",
+    "frozen_output": "sources/1117/replay.txt",
+    "frozen_sha256": "202f633a2eea8408cebbbc6648ce9328614c977f7e9031a65dbf57f57a4b406b"
+  },
+  "portable_checker": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "check.py"
+    ],
+    "seconds": 1.066,
+    "exit_code": 0,
+    "output": "receipts/check.stdout",
+    "sha256": "120ecbd8a64179f6a00af88faff9c4063ebbfcfeb7fb2e1a15bf36c62acada3a"
+  }
+}

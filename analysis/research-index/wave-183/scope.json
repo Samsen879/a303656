@@ -1,0 +1,189 @@
+{
+  "audited_heads": [
+    {
+      "number": 1862,
+      "head_sha": "77352e21aad0e91b3c249919f99ccc05c22a5993",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1864,
+      "head_sha": "ec95d5c33ed3cc3644b2d15cde301809e7312a11",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1860,
+      "head_sha": "8082dea8053018007bce685007710a69f235c079",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0"
+    },
+    {
+      "pr": 1827,
+      "head": "a6a958165f17f4af568c47024d3010d37c24b3f8"
+    },
+    {
+      "pr": 1854,
+      "head": "5e06891cca6e45c509b5d289a1da9252cdc63b32"
+    },
+    {
+      "pr": 1858,
+      "head": "a985eab72b172805fbdd35d9d0d0b3565bf18d5f"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "pr": 1862,
+      "dep": 1858,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1862,
+      "dep": 1854,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 3
+    },
+    {
+      "pr": 1864,
+      "dep": 1860,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1864,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1860,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1864,
+      "dep": 1827,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "edges": {
+    "1862": {
+      "fixed_frozen_orbit_input": [
+        1854
+      ],
+      "algebraic_predecessor": [
+        1858
+      ]
+    },
+    "1864": {
+      "native_input": [
+        1819
+      ],
+      "analytic_transfer_method": [
+        1860
+      ],
+      "upper_sieve_framework": [
+        1827
+      ]
+    },
+    "1860": {
+      "native_input": [
+        1819
+      ],
+      "upper_sieve_framework": [
+        1827
+      ]
+    }
+  },
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "results": {
+    "1862": {
+      "status": "proof and full independent orbit/matrix replay",
+      "conditional_on_W_two_squares": true,
+      "support_threshold_strict": 610000,
+      "active_primes": 806,
+      "address_multiplicities": {
+        "1": 47,
+        "2": 711,
+        "4": 48
+      },
+      "total_physical_addresses": 1661,
+      "last_prime": 609337,
+      "old_first_conflict": 585413,
+      "old_conflict_dependency_weight": 347,
+      "new_columns_detecting_old_conflict": 217,
+      "new_columns": 448,
+      "mixed_rank": 807,
+      "mask_columns": 425,
+      "mask_new_columns": 126,
+      "mask_sha256": "479400491eaff09f1a671c53c903af19c8cd13b7b2faa0065c468ce61ddda8e4"
+    },
+    "1864": {
+      "status": "analytic transfer audited; independent cyclic and physical controls",
+      "cutoff": "sqrt(T)*(log X)^(3/4-epsilon)",
+      "head_floor": "(log X)^2",
+      "ineffective_threshold": true,
+      "conditional_on_open_labels": true,
+      "omitted_conductor": 2783,
+      "omitted_energy_without_normalization": "12/203729515",
+      "full_residual_sign": "open",
+      "global_update": false
+    },
+    "1860": {
+      "status": "analytic squarefree predecessor audited; frozen fixtures replayed",
+      "cutoff": "sqrt(T)*(log X)^(3/4-epsilon)",
+      "ineffective_threshold": true,
+      "global_update": false
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ],
+  "next_order_five_pr": "deferred pending exact ID"
+}

@@ -1,0 +1,110 @@
+{
+  "wave": 110,
+  "original_priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_best": {
+    "pr": 1491,
+    "scope": "actual exception limsup on X<n<=2X",
+    "overall_numerator": "224241204457099",
+    "fixed_mod216_numerator": "226929032918468",
+    "denominator": "1000000000000000000",
+    "worst_classes": [
+      23,
+      131
+    ]
+  },
+  "protected": {
+    "positive_identities": 9,
+    "negative_blocks": 47,
+    "e73": {
+      "modulus": 18139081,
+      "congruence": "4259*4017",
+      "left": "2t+73"
+    },
+    "tenth_positive": "open",
+    "native_parity_samples": [
+      {
+        "u": 274,
+        "valuation": 1,
+        "status": "negative"
+      },
+      {
+        "u": 4895700,
+        "valuation": 2,
+        "status": "open"
+      }
+    ]
+  },
+  "results": {
+    "1503": {
+      "head": "f8de25b085076e2ad60d64d591cca2e5dc67415d",
+      "status": "proof and exact controls verified",
+      "scope": "every integer Z",
+      "class_number_L": 1,
+      "relative_unit_norm": -1,
+      "discriminant": 1936,
+      "balance_unit": "10+3sqrt(11)",
+      "full_D_bound": "floor((20sqrt(A^2+44)-2A)/11)",
+      "factor_slices": [
+        "D=2r^2",
+        "D=5r^2"
+      ],
+      "dependencies": {
+        "protected_data": [
+          1249,
+          1436,
+          1494
+        ]
+      }
+    },
+    "1507": {
+      "head": "1a678ed57fcb0b1f939a596c24b50d8a48a452b8",
+      "status": "proof and exact controls verified",
+      "scope": "every even integer Z",
+      "D_class_mod8": 2,
+      "forbidden_D_odd_prime": "p = 3 mod 4",
+      "D_valuation_at_2": 1,
+      "excluded_squareclass": "5r^2",
+      "positive_controls": [
+        {
+          "Z": 4,
+          "D": 58,
+          "C": 474,
+          "pair": [
+            99,
+            348
+          ]
+        },
+        {
+          "Z": 12,
+          "D": 10,
+          "C": 538,
+          "pair": [
+            624,
+            3163
+          ]
+        }
+      ],
+      "negative": {
+        "Z": 2,
+        "target": 8745,
+        "D_upper": 342,
+        "candidates_tested": 43
+      },
+      "dependencies": {
+        "mathematical": [
+          1503
+        ],
+        "protected_data": [
+          1249,
+          1436,
+          1494
+        ]
+      }
+    }
+  }
+}

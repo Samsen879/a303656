@@ -1,0 +1,20 @@
+{
+  "id": "all_odd",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "inputs/all_odd.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.021824,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/all_odd.stdout",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "receipts/all_odd.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

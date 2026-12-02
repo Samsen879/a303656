@@ -1,0 +1,66 @@
+{
+  "main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "preceding_local_seal": "510cbb5896741197ea25fa898ef9d13d9988df13",
+  "heads": {
+    "2510": "9cc8623a778f512cebb7834e184c819e10aa3291",
+    "2511": "7544befb79f8f4c97488541fe8d2d77f41e7905f",
+    "2512": "cf441978623a85f920a119e7c4840438c1e2859e"
+  },
+  "priority_prs": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "upstream_pins": {
+    "2491": "0c3a3cf954467c5250fb89ad509b1fff3f9cc67b",
+    "2507": "3f702277185513c023eb7eab32cca9c040d5a4c7",
+    "2417": "cdf158435189b039b8f066efa7a45e46e5708ffc",
+    "2506": "0ccb828540eb1e85cedc6cf26369148d2f00d094",
+    "2500": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "2509": "0f080d6ce18fb7edbc9380570bb4479024c2e6aa"
+  },
+  "edges": [
+    [
+      2510,
+      2491,
+      "Original fixed d=65 same-q construction and complete shared gates."
+    ],
+    [
+      2510,
+      2500,
+      "Related zero-mode subtraction, not an input to prime-square support."
+    ],
+    [
+      2511,
+      2506,
+      "Original 2/13 divisor, same native U and axes, and real determinant gap."
+    ],
+    [
+      2512,
+      2417,
+      "Literal vertical quartic and original w1 conic."
+    ],
+    [
+      2512,
+      2507,
+      "Earlier finite squarefree d and universal 71 exclusions, independently scoped."
+    ],
+    [
+      "onset-index",
+      2509,
+      "Same immutable head after correction notice on its metadata."
+    ]
+  ],
+  "unpublished_L19_audited": false,
+  "new_whole_window_proof_in_wave": false
+}

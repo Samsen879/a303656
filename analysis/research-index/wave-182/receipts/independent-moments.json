@@ -1,0 +1,20 @@
+{
+  "id": "independent-moments",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-moments.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 1.254817,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-moments.stdout",
+    "sha256": "52dc242dd935c8528adff9bb8ac33bc680286b1a8e1f814c610b703417ef0bf6"
+  },
+  "stderr": {
+    "path": "receipts/independent-moments.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

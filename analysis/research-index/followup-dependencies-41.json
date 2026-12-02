@@ -1,0 +1,30 @@
+{
+  "previous": "followup-dependencies-40.json",
+  "edges": [
+    {
+      "from": 972,
+      "to": 1118,
+      "type": "frozen_replay_input",
+      "scope": "old chart families and fingerprints"
+    },
+    {
+      "from": 1118,
+      "to": 1134,
+      "type": "mathematical_premise",
+      "scope": "22 of 211 K5(5) old charts; remaining 189 exactly checked in #1134"
+    },
+    {
+      "from": 972,
+      "to": 1134,
+      "type": "frozen_replay_input",
+      "scope": "partition overlap and completeness"
+    },
+    {
+      "from": 1115,
+      "to": 1121,
+      "type": "mathematical_premise",
+      "scope": "exact negative loop criterion leads to class-order reduction"
+    }
+  ],
+  "not_git_ancestry": true
+}

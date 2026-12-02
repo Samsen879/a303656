@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/dc076fb1d8af/a303656-codex-audit/updates/wave-77/native-address-targeted.py", line 37, in <module>
+    exec(compile(s,str(prior),"exec"),{"__file__":str(prior),"__name__":"__main__"})
+  File "/workspace/scratch/dc076fb1d8af/a303656-codex-audit/updates/wave-77/sources/prior/1293-motion.py", line 90, in <module>
+    exec(compile(z,"<K57 p16>","exec"),env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,101 @@
+{
+  "repository": "Samsen879/a303656",
+  "anchor": {
+    "pr": 787,
+    "head": "3c72e1ba228409511738f967492ee4a968f19988"
+  },
+  "sources": [
+    {
+      "pr": 1356,
+      "head": "eb3597d892e0127ee07605cee99a1417219cb24d",
+      "git_blob": "1ea5b17c9eacf1cd7dc37461b7327a9c657a0698",
+      "repository_path": "analysis/r12_prime_window_hard_short_divisor_main/README.md",
+      "local": "sources/pr-1356/README.md"
+    },
+    {
+      "pr": 1356,
+      "head": "eb3597d892e0127ee07605cee99a1417219cb24d",
+      "git_blob": "849c5bcb869d6b202b33148d75a65893a4f5139f",
+      "repository_path": "analysis/r12_prime_window_hard_short_divisor_main/verify.py",
+      "local": "sources/pr-1356/verify.py"
+    },
+    {
+      "pr": 1359,
+      "head": "41015e056f27c94e59a21ab74e36f7bf4bd1fdb9",
+      "git_blob": "b6b8a7d4b26cd81b1372a1e64c1cc3ea0dd112fc",
+      "repository_path": "analysis/r12_moving_complement_divisor_slice/README.md",
+      "local": "sources/pr-1359/README.md"
+    },
+    {
+      "pr": 1359,
+      "head": "41015e056f27c94e59a21ab74e36f7bf4bd1fdb9",
+      "git_blob": "0db866f13cf2ece709495d8876f138dcb1c4fc55",
+      "repository_path": "analysis/r12_moving_complement_divisor_slice/verify.py",
+      "local": "sources/pr-1359/verify.py"
+    },
+    {
+      "pr": 1345,
+      "head": "d867fa608feb89f353cf4d4aeb8b96caf9ca3203",
+      "git_blob": "efe1b07aff1f8d5d2749a13e3d1bc3b4e7262535",
+      "repository_path": "analysis/r12_signed_lower_sector_negative_cross/README.md",
+      "local": "sources/pr-1345/README.md"
+    },
+    {
+      "pr": 1329,
+      "head": "96410585712a8c8cd1a7bb2a8a39d4fbbba4d4f6",
+      "git_blob": "e2fb60e9847c4806967ec335d0bcfc2920a24d4e",
+      "repository_path": "analysis/r12_signed_divisor_pair_energy/README.md",
+      "local": "sources/pr-1329/README.md"
+    },
+    {
+      "pr": 1315,
+      "head": "aee90928fde726dfc6d19faafc5ed3eec56d4364",
+      "git_blob": "6b92e726060b664a73504efcb68acb2728aada13",
+      "repository_path": "analysis/r12_actual_boolean_conditional_martingale/README.md",
+      "local": "sources/pr-1315/README.md"
+    },
+    {
+      "pr": 1305,
+      "head": "88bb9ba900baea7dd1416ca1fc5d25d4890f9f0c",
+      "git_blob": "6359f2260ac9d356f35d694e4782d78599672bcb",
+      "repository_path": "analysis/r12_soft_weight_positive_proportion/README.md",
+      "local": "sources/pr-1305/README.md"
+    }
+  ],
+  "dependencies": [
+    {
+      "pr": 1356,
+      "parent": 1329,
+      "relation": "proof",
+      "role": "Harmonic signed asymptotic and calibrated projection concentration"
+    },
+    {
+      "pr": 1356,
+      "parent": 1345,
+      "relation": "proof and support",
+      "role": "Original positive box P_X, first-moment alpha and bounded actual L²"
+    },
+    {
+      "pr": 1356,
+      "parent": 1315,
+      "relation": "proof, transitive",
+      "role": "Fixed-CRT conditional mean and energy E"
+    },
+    {
+      "pr": 1359,
+      "parent": 1356,
+      "relation": "proof",
+      "role": "Hard cut, local factors and fixed-H reduction"
+    },
+    {
+      "pr": 1359,
+      "parent": 1305,
+      "relation": "audit proof of tail",
+      "role": "Actual valuation-one sieve and shared-order average on the marked q b² progression"
+    }
+  ],
+  "git_ancestry": {
+    "shared_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "relationship": "Both audited heads are sibling drafts, one commit ahead of their common base."
+  }
+}

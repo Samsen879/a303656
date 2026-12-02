@@ -1,0 +1,21 @@
+{
+  "id": "fourth",
+  "argv": [
+    "python3",
+    "-u",
+    "-I",
+    "-B",
+    "fourth.py"
+  ],
+  "cwd": "stack",
+  "wall_seconds": 99.10655,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/fourth.stdout",
+    "sha256": "7cb0d4539b06127f5d734a611b2b516925db717c1c0b4ca93ed09ff60f4a2d58"
+  },
+  "stderr": {
+    "path": "receipts/fourth.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,854 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline": {
+    "pr": 787,
+    "head": "28d3d2e9552d677d20753a2ffbb3c16d927f25fe",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "blob": "ab98fa82c561b69b91aa065fba60f3d0816c556d",
+    "file": "sources/787/FOLLOWUP.md"
+  },
+  "prs": {
+    "787": {
+      "number": 787,
+      "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+      "head_sha": "28d3d2e9552d677d20753a2ffbb3c16d927f25fe",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/research-index/FOLLOWUP.md"
+      ]
+    },
+    "924": {
+      "number": 924,
+      "title": "Reduce the central slope veto to an exact square-root digit block",
+      "head_sha": "528819b8f7c31bc8ed6165152804b7f3bda1d72d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-critical-archimedean-block/README.md",
+        "analysis/native-critical-archimedean-block/verify.py"
+      ]
+    },
+    "925": {
+      "number": 925,
+      "title": "Make the rank-seven C\u00b2 congruence a complete norm witness certificate",
+      "head_sha": "f747a34bf056d813c023861f1b43628575bcb219",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/rank7-c-squared-isotropy-certificate/README.md",
+        "analysis/rank7-c-squared-isotropy-certificate/verify.py"
+      ]
+    },
+    "926": {
+      "number": 926,
+      "title": "Identify the synchronized determinant left in native cross-side Type II",
+      "head_sha": "d46cd2840f133bde7d587105f631cf62e38a7b45",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-typeii-synchronized-determinant/README.md",
+        "analysis/native-typeii-synchronized-determinant/verify.js"
+      ]
+    },
+    "927": {
+      "number": 927,
+      "title": "Replace the central square-root gate by a streamable Pell division",
+      "head_sha": "37711178f2c0e0dba4f877c4044e7834c92e975e",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-critical-pell-streaming-gate/README.md",
+        "analysis/native-critical-pell-streaming-gate/verify.py"
+      ]
+    },
+    "928": {
+      "number": 928,
+      "title": "Census the other 200 native j9 source charts at 11^14",
+      "head_sha": "5bc4a603eff652fece19ff0c295ffe0f817e247b",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/index14-j9-other-200-charts-p14/README.md",
+        "analysis/index14-j9-other-200-charts-p14/partition14.py",
+        "analysis/index14-j9-other-200-charts-p14/partition14_all.out",
+        "analysis/index14-j9-other-200-charts-p14/raw14_verify.py"
+      ]
+    },
+    "929": {
+      "number": 929,
+      "title": "Quantify the conditional j-packing budget for synchronized Type II",
+      "head_sha": "6b213405283fb94f2f77f72265d0b76f6529ac80",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-typeii-j-synchronization-budget/README.md",
+        "analysis/native-typeii-j-synchronization-budget/verify.js"
+      ]
+    },
+    "930": {
+      "number": 930,
+      "title": "Classify exactly which rank-seven seeds lift modulo C\u00b2",
+      "head_sha": "746ebb31cba829512536a0d54f628c2c5ab7b894",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/rank7-singular-congruence-seeds/README.md",
+        "analysis/rank7-singular-congruence-seeds/verify.py"
+      ]
+    },
+    "931": {
+      "number": 931,
+      "title": "Reduce both native small-k dyadic gates to one shared quotient block",
+      "head_sha": "51b762d9ef99e60a04d46fe04aecca7bcecb72cb",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-small-k-dyadic-block/README.md",
+        "analysis/native-small-k-dyadic-block/verify.py"
+      ]
+    },
+    "932": {
+      "number": 932,
+      "title": "Convert the synchronized fixed-gcd Type II sum into internal signed squares",
+      "head_sha": "847e2fffd1f8fdd3d3c6bbaa5c6c2184a0d320bc",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-typeii-internal-mobius-square/README.md",
+        "analysis/native-typeii-internal-mobius-square/verify.js"
+      ]
+    },
+    "933": {
+      "number": 933,
+      "title": "Transfer exact norm certificates across three coprime Pell cofactors",
+      "head_sha": "f965f665f8ce92a20a7ddad5ea3cc20a7156f8ad",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/pell250-multi-cofactor-c-squared-transfer/README.md",
+        "analysis/pell250-multi-cofactor-c-squared-transfer/verify.py"
+      ]
+    },
+    "934": {
+      "number": 934,
+      "title": "Prove four specified native j9 charts extinct at 11^15",
+      "head_sha": "ff269a59478da608ba1f7a957ba91199d824524e",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/index14-j9-four-chart-p15-extinction/README.md",
+        "analysis/index14-j9-four-chart-p15-extinction/lift15_four.out",
+        "analysis/index14-j9-four-chart-p15-extinction/lift15_four.py",
+        "analysis/index14-j9-four-chart-p15-extinction/raw15_verify.py"
+      ]
+    },
+    "935": {
+      "number": 935,
+      "title": "Certify the projected small-k period and six-mark block interface",
+      "head_sha": "e7dc2e0e9da9530d8458ffbafe4d0c6d79495383",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-small-k-projected-period-contract/README.md",
+        "analysis/native-small-k-projected-period-contract/verify.py"
+      ]
+    },
+    "936": {
+      "number": 936,
+      "title": "Cancel the coarse f=11 projection of the native signed Type II square",
+      "head_sha": "f76fe77a5596204d368b74c5d442e4c35cf1ee83",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-typeii-f11-coarse-projection/README.md",
+        "analysis/native-typeii-f11-coarse-projection/verify.js"
+      ]
+    },
+    "937": {
+      "number": 937,
+      "title": "Verify the eleven same-ancestor j9 charts at 11^17",
+      "head_sha": "5834d4c21c23aabbc1d6e6732cf30292d81d18dd",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/index14-j9-eleven-chart-p17/README.md",
+        "analysis/index14-j9-eleven-chart-p17/family17_all.out",
+        "analysis/index14-j9-eleven-chart-p17/family17_child.py",
+        "analysis/index14-j9-eleven-chart-p17/raw17_verify.py"
+      ]
+    },
+    "938": {
+      "number": 938,
+      "title": "Rule out all translated torus power-map norm identities for Pell +10",
+      "head_sha": "4ab36ea0de50305b988cc0ecf96c81e462647204",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/pell250-plus10-torus-power-obstruction/README.md",
+        "analysis/pell250-plus10-torus-power-obstruction/verify.py"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "pr": 787,
+      "head": "28d3d2e9552d677d20753a2ffbb3c16d927f25fe",
+      "path": "analysis/research-index/FOLLOWUP.md",
+      "blob": "ab98fa82c561b69b91aa065fba60f3d0816c556d",
+      "file": "sources/787/FOLLOWUP.md"
+    },
+    {
+      "pr": 924,
+      "head": "528819b8f7c31bc8ed6165152804b7f3bda1d72d",
+      "path": "analysis/native-critical-archimedean-block/README.md",
+      "blob": "f35096b433634699b7eed3c2345e302ee8fec704",
+      "file": "sources/924/README.md"
+    },
+    {
+      "pr": 924,
+      "head": "528819b8f7c31bc8ed6165152804b7f3bda1d72d",
+      "path": "analysis/native-critical-archimedean-block/verify.py",
+      "blob": "f3656377fef70a11bf2b0ba80ddff584213c1224",
+      "file": "sources/924/verify.py"
+    },
+    {
+      "pr": 925,
+      "head": "f747a34bf056d813c023861f1b43628575bcb219",
+      "path": "analysis/rank7-c-squared-isotropy-certificate/README.md",
+      "blob": "eddf0912b419c3368bf7b42709553bcd18f27633",
+      "file": "sources/925/README.md"
+    },
+    {
+      "pr": 925,
+      "head": "f747a34bf056d813c023861f1b43628575bcb219",
+      "path": "analysis/rank7-c-squared-isotropy-certificate/verify.py",
+      "blob": "071348e14687d59b2efdde050756d4eac1709e6c",
+      "file": "sources/925/verify.py"
+    },
+    {
+      "pr": 926,
+      "head": "d46cd2840f133bde7d587105f631cf62e38a7b45",
+      "path": "analysis/native-typeii-synchronized-determinant/README.md",
+      "blob": "57a50325c2c8e7060ea95ce8b5aa4021b1562b0f",
+      "file": "sources/926/README.md"
+    },
+    {
+      "pr": 926,
+      "head": "d46cd2840f133bde7d587105f631cf62e38a7b45",
+      "path": "analysis/native-typeii-synchronized-determinant/verify.js",
+      "blob": "660c2eb2fbe2f8ad6b3eed90a3fdb230b273a887",
+      "file": "sources/926/verify.js"
+    },
+    {
+      "pr": 927,
+      "head": "37711178f2c0e0dba4f877c4044e7834c92e975e",
+      "path": "analysis/native-critical-pell-streaming-gate/README.md",
+      "blob": "600309d6688ff58e4a3cbbb4b126e20f74d66b62",
+      "file": "sources/927/README.md"
+    },
+    {
+      "pr": 927,
+      "head": "37711178f2c0e0dba4f877c4044e7834c92e975e",
+      "path": "analysis/native-critical-pell-streaming-gate/verify.py",
+      "blob": "f6276f6c327f7d51d5ac81fdd94e73d9a0dddaa8",
+      "file": "sources/927/verify.py"
+    },
+    {
+      "pr": 928,
+      "head": "5bc4a603eff652fece19ff0c295ffe0f817e247b",
+      "path": "analysis/index14-j9-other-200-charts-p14/README.md",
+      "blob": "e274bd83980b2b17bec27da94b0dac3a176acb06",
+      "file": "sources/928/README.md"
+    },
+    {
+      "pr": 928,
+      "head": "5bc4a603eff652fece19ff0c295ffe0f817e247b",
+      "path": "analysis/index14-j9-other-200-charts-p14/partition14.py",
+      "blob": "2b7d3835dfab88ffcfe8d2997c89b91a79f5d1b2",
+      "file": "sources/928/partition14.py"
+    },
+    {
+      "pr": 928,
+      "head": "5bc4a603eff652fece19ff0c295ffe0f817e247b",
+      "path": "analysis/index14-j9-other-200-charts-p14/partition14_all.out",
+      "blob": "0c3e022daf2f1d064b6f6015cd1a5f4c3d36480c",
+      "file": "sources/928/partition14_all.out"
+    },
+    {
+      "pr": 928,
+      "head": "5bc4a603eff652fece19ff0c295ffe0f817e247b",
+      "path": "analysis/index14-j9-other-200-charts-p14/raw14_verify.py",
+      "blob": "25ea6a19fbe472d6d51a933eefce1828e39a5fe7",
+      "file": "sources/928/raw14_verify.py"
+    },
+    {
+      "pr": 929,
+      "head": "6b213405283fb94f2f77f72265d0b76f6529ac80",
+      "path": "analysis/native-typeii-j-synchronization-budget/README.md",
+      "blob": "76544f32e851e596694a8c6185c86a1097309b23",
+      "file": "sources/929/README.md"
+    },
+    {
+      "pr": 929,
+      "head": "6b213405283fb94f2f77f72265d0b76f6529ac80",
+      "path": "analysis/native-typeii-j-synchronization-budget/verify.js",
+      "blob": "c88d15b2884a38c8521253bd6569da52b2128d34",
+      "file": "sources/929/verify.js"
+    },
+    {
+      "pr": 930,
+      "head": "746ebb31cba829512536a0d54f628c2c5ab7b894",
+      "path": "analysis/rank7-singular-congruence-seeds/README.md",
+      "blob": "d7fd2355a5f9009666842d17a8a8058947a10c4f",
+      "file": "sources/930/README.md"
+    },
+    {
+      "pr": 930,
+      "head": "746ebb31cba829512536a0d54f628c2c5ab7b894",
+      "path": "analysis/rank7-singular-congruence-seeds/verify.py",
+      "blob": "f4158e562036d372e14b60ad6590edf45e1174a9",
+      "file": "sources/930/verify.py"
+    },
+    {
+      "pr": 931,
+      "head": "51b762d9ef99e60a04d46fe04aecca7bcecb72cb",
+      "path": "analysis/native-small-k-dyadic-block/README.md",
+      "blob": "185e151895145e237808209da6a55eda35cffa30",
+      "file": "sources/931/README.md"
+    },
+    {
+      "pr": 931,
+      "head": "51b762d9ef99e60a04d46fe04aecca7bcecb72cb",
+      "path": "analysis/native-small-k-dyadic-block/verify.py",
+      "blob": "c6fcfc66b6c40cd8b7e33200bb6b829650dadbe8",
+      "file": "sources/931/verify.py"
+    },
+    {
+      "pr": 932,
+      "head": "847e2fffd1f8fdd3d3c6bbaa5c6c2184a0d320bc",
+      "path": "analysis/native-typeii-internal-mobius-square/README.md",
+      "blob": "c7c05ae98176798cb0228d42a5ed69d236df0392",
+      "file": "sources/932/README.md"
+    },
+    {
+      "pr": 932,
+      "head": "847e2fffd1f8fdd3d3c6bbaa5c6c2184a0d320bc",
+      "path": "analysis/native-typeii-internal-mobius-square/verify.js",
+      "blob": "f3b742f38e9b9a73c4d13b0932bb47ba6926ca4f",
+      "file": "sources/932/verify.js"
+    },
+    {
+      "pr": 933,
+      "head": "f965f665f8ce92a20a7ddad5ea3cc20a7156f8ad",
+      "path": "analysis/pell250-multi-cofactor-c-squared-transfer/README.md",
+      "blob": "60ceded2de3dc59b9fdf034fc6ca47f50b160cbb",
+      "file": "sources/933/README.md"
+    },
+    {
+      "pr": 933,
+      "head": "f965f665f8ce92a20a7ddad5ea3cc20a7156f8ad",
+      "path": "analysis/pell250-multi-cofactor-c-squared-transfer/verify.py",
+      "blob": "7171a95a0678edbde7ec0e332e89ddecc2129b8f",
+      "file": "sources/933/verify.py"
+    },
+    {
+      "pr": 934,
+      "head": "ff269a59478da608ba1f7a957ba91199d824524e",
+      "path": "analysis/index14-j9-four-chart-p15-extinction/README.md",
+      "blob": "e1c5c10c5bb76ddaa093ed620b1336e8ae58db2c",
+      "file": "sources/934/README.md"
+    },
+    {
+      "pr": 934,
+      "head": "ff269a59478da608ba1f7a957ba91199d824524e",
+      "path": "analysis/index14-j9-four-chart-p15-extinction/lift15_four.out",
+      "blob": "12cf4650f111db5835296669bc34fd08688f9bd4",
+      "file": "sources/934/lift15_four.out"
+    },
+    {
+      "pr": 934,
+      "head": "ff269a59478da608ba1f7a957ba91199d824524e",
+      "path": "analysis/index14-j9-four-chart-p15-extinction/lift15_four.py",
+      "blob": "5b0527836d97fa67fa5e58fbf4fe2d55abe2b82d",
+      "file": "sources/934/lift15_four.py"
+    },
+    {
+      "pr": 934,
+      "head": "ff269a59478da608ba1f7a957ba91199d824524e",
+      "path": "analysis/index14-j9-four-chart-p15-extinction/raw15_verify.py",
+      "blob": "f8ed4e6eb98e4b9efa8c279cf8705b358f852a5d",
+      "file": "sources/934/raw15_verify.py"
+    },
+    {
+      "pr": 935,
+      "head": "e7dc2e0e9da9530d8458ffbafe4d0c6d79495383",
+      "path": "analysis/native-small-k-projected-period-contract/README.md",
+      "blob": "1e9ceb971dbbe9435a6a2bbc43ed9e57ea90f2fe",
+      "file": "sources/935/README.md"
+    },
+    {
+      "pr": 935,
+      "head": "e7dc2e0e9da9530d8458ffbafe4d0c6d79495383",
+      "path": "analysis/native-small-k-projected-period-contract/verify.py",
+      "blob": "8cc41ed5a8b05f3949c0e3a8358708f07e093ad4",
+      "file": "sources/935/verify.py"
+    },
+    {
+      "pr": 936,
+      "head": "f76fe77a5596204d368b74c5d442e4c35cf1ee83",
+      "path": "analysis/native-typeii-f11-coarse-projection/README.md",
+      "blob": "8b7bc1ee83988b124798261945a832eae51fca43",
+      "file": "sources/936/README.md"
+    },
+    {
+      "pr": 936,
+      "head": "f76fe77a5596204d368b74c5d442e4c35cf1ee83",
+      "path": "analysis/native-typeii-f11-coarse-projection/verify.js",
+      "blob": "13ee12317444b31d843df09a02712f741fffc982",
+      "file": "sources/936/verify.js"
+    },
+    {
+      "pr": 937,
+      "head": "5834d4c21c23aabbc1d6e6732cf30292d81d18dd",
+      "path": "analysis/index14-j9-eleven-chart-p17/README.md",
+      "blob": "ddf975221bdf0e24ad520dde68f07671cbbf8264",
+      "file": "sources/937/README.md"
+    },
+    {
+      "pr": 937,
+      "head": "5834d4c21c23aabbc1d6e6732cf30292d81d18dd",
+      "path": "analysis/index14-j9-eleven-chart-p17/family17_all.out",
+      "blob": "cc64bc862ba59cb8e1f169eea3d987ab0bd3f122",
+      "file": "sources/937/family17_all.out"
+    },
+    {
+      "pr": 937,
+      "head": "5834d4c21c23aabbc1d6e6732cf30292d81d18dd",
+      "path": "analysis/index14-j9-eleven-chart-p17/family17_child.py",
+      "blob": "4c416c8400b5c2d4404118bd50b41534d582fcb2",
+      "file": "sources/937/family17_child.py"
+    },
+    {
+      "pr": 937,
+      "head": "5834d4c21c23aabbc1d6e6732cf30292d81d18dd",
+      "path": "analysis/index14-j9-eleven-chart-p17/raw17_verify.py",
+      "blob": "636e5cd964986fce392dfc957c6c482137a06c50",
+      "file": "sources/937/raw17_verify.py"
+    },
+    {
+      "pr": 938,
+      "head": "4ab36ea0de50305b988cc0ecf96c81e462647204",
+      "path": "analysis/pell250-plus10-torus-power-obstruction/README.md",
+      "blob": "9f47fa50ab3136ba4249ac3a8869419e65fa3adf",
+      "file": "sources/938/README.md"
+    },
+    {
+      "pr": 938,
+      "head": "4ab36ea0de50305b988cc0ecf96c81e462647204",
+      "path": "analysis/pell250-plus10-torus-power-obstruction/verify.py",
+      "blob": "07381a85865dba1d26d4439319dafe944efab273",
+      "file": "sources/938/verify.py"
+    }
+  ],
+  "upstream": [
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+      "file": "sources/367/README.md"
+    },
+    {
+      "pr": 771,
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+      "blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5",
+      "file": "sources/771/README.md"
+    },
+    {
+      "pr": 823,
+      "head": "7896126c753d181471896daba44da1cdc436b488",
+      "path": "analysis/index14-j9-p15-two-surviving-lines/replay9_p15.py",
+      "blob": "5e620d2e8cdeb65596b9f794338a175eef16c35f",
+      "file": "sources/823/replay9_p15.py"
+    },
+    {
+      "pr": 833,
+      "head": "31c36260cb30fd91de4d8035531cba12510c4f3d",
+      "path": "analysis/index14-j9-p16-two-line-slope/replay9_p16.py",
+      "blob": "416406bc95281a79ab5ce71d9963b79aaab31929",
+      "file": "sources/833/replay9_p16.py"
+    },
+    {
+      "pr": 851,
+      "head": "b5518494b39c485890a78b6eb71bb9b6fc744ec0",
+      "path": "analysis/pell250_moving_cover_genus_one/README.md",
+      "blob": "fd185942078ec82386680ab988ea7ee9c5b6e80a",
+      "file": "sources/851/README.md"
+    },
+    {
+      "pr": 886,
+      "head": "277e43b863b60df3eebdab0b19518c2f58b54fa9",
+      "path": "analysis/marked_triple_all_depth_small_k_contraction/README.md",
+      "blob": "406e5ed5da4f232f4cf97fdb8c1edc9d249ff5c1",
+      "file": "sources/886/README.md"
+    },
+    {
+      "pr": 893,
+      "head": "27a293fbf6c93156a04ee8bd463256dd2e6d6041",
+      "path": "analysis/index14_j9_first_key_census_and_new_chart/README.md",
+      "blob": "bec7187e1456329570686cf02c16f207fbd77959",
+      "file": "sources/893/README.md"
+    },
+    {
+      "pr": 905,
+      "head": "8cacc0a12caa83314eb35ae5bfcd79ba35edf794",
+      "path": "analysis/native-typeii-long-gap-completion/README.md",
+      "blob": "9200b07b97e206777cf73bc2eac3bef4f0e92389",
+      "file": "sources/905/README.md"
+    },
+    {
+      "pr": 911,
+      "head": "549e015bfe61841ce75a34c28cef4d4053707cd0",
+      "path": "analysis/index14-j9-eleven-chart-p16/README.md",
+      "blob": "f30aba4295c8a00ee902382faa6291e751dfcbed",
+      "file": "sources/911/README.md"
+    },
+    {
+      "pr": 911,
+      "head": "549e015bfe61841ce75a34c28cef4d4053707cd0",
+      "path": "analysis/index14-j9-eleven-chart-p16/family16_child.py",
+      "blob": "ce3a8d682394fb25331680c16eb62b2eeb27e717",
+      "file": "sources/911/family16_child.py"
+    },
+    {
+      "pr": 914,
+      "head": "61a00c1c4edd55893193ae9156985c3965232a97",
+      "path": "analysis/native-typeii-signed-prime-conductor/README.md",
+      "blob": "a9942da3da0f013d23e3032b8395c6fa69761fe4",
+      "file": "sources/914/README.md"
+    },
+    {
+      "pr": 918,
+      "head": "2bc8645c712d03771c1b1eb48c82814ae0cd8161",
+      "path": "analysis/native-typeii-crossside-ramanujan-core/README.md",
+      "blob": "1eb8b7971b0139581717043d271d2f2c3fcebf4c",
+      "file": "sources/918/README.md"
+    },
+    {
+      "pr": 920,
+      "head": "da2aa13c8906b22bbd6a741616962c40fbf35959",
+      "path": "analysis/native-critical-inverse-cycle-center/README.md",
+      "blob": "ce3c3974ff66387a781354c2a5d92487f1e588db",
+      "file": "sources/920/README.md"
+    },
+    {
+      "pr": 921,
+      "head": "fb37ed015fd0fa81bd0ef1aaa0578994229efb38",
+      "path": "analysis/native-typeii-crossside-gcd-tail/README.md",
+      "blob": "33d1dd65e3f477ae23bf5f71a492aeff034d9936",
+      "file": "sources/921/README.md"
+    },
+    {
+      "pr": 923,
+      "head": "e78579107e389aa2d651c006eb9161374a227103",
+      "path": "analysis/native-typeii-small-gcd-near-ratios/README.md",
+      "blob": "03e30288e22e56f22879f01b1709e0215392f6c7",
+      "file": "sources/923/README.md"
+    },
+    {
+      "pr": 787,
+      "head": "28d3d2e9552d677d20753a2ffbb3c16d927f25fe",
+      "path": "analysis/research-index/README.md",
+      "file": "sources/787/initial-index.md",
+      "blob": "5e6f0a6b49a934f136064b65b5ea67c4c31b8062"
+    },
+    {
+      "pr": 787,
+      "head": "28d3d2e9552d677d20753a2ffbb3c16d927f25fe",
+      "path": "analysis/research-index/wave-02/README.md",
+      "file": "sources/787/wave-02.md",
+      "blob": "d12947baf7729d7711b23ed2fcc0c6a66eb7a434"
+    },
+    {
+      "pr": 787,
+      "head": "28d3d2e9552d677d20753a2ffbb3c16d927f25fe",
+      "path": "analysis/research-index/wave-03/README.md",
+      "file": "sources/787/wave-03.md",
+      "blob": "dbc555c0cd3a766e5ffa28df603ae5f1b491b802"
+    }
+  ],
+  "stack": [
+    {
+      "pr": 205,
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/replay.py",
+      "git_blob": "4c57415427658f58be4efb616a771a3ba3ca55af",
+      "stack_file": "base205/replay.py"
+    },
+    {
+      "pr": 205,
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/final_cpp_canonical.json",
+      "git_blob": "bdabf88c71afebf15d5d1afe687163e7bb321a13",
+      "stack_file": "base205/frozen/final_cpp_canonical.json"
+    },
+    {
+      "pr": 205,
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/ramified.py",
+      "git_blob": "02c01b7acf71a29916fcf21407b3e48e46b1e25f",
+      "stack_file": "base205/frozen/ramified.py"
+    },
+    {
+      "pr": 701,
+      "head": "a940765311fdfbbdb1c9a964adacaa606fe69c95",
+      "path": "analysis/native-index12-14-sixth-rank-zero/rankzero_sixth.py",
+      "git_blob": "657adb3ce7cd789a41e1f42b08ad89c96b9cb801",
+      "stack_file": "rankzero_sixth.py"
+    },
+    {
+      "pr": 708,
+      "head": "3ec642672a9e187bcb4cf02bdd6abe3e30ee2245",
+      "path": "analysis/native-index12-14-seventh-rank-zero/rankzero_seventh.py",
+      "git_blob": "0aafc5845abb28b6088d0bae6bc26bb5a16c791e",
+      "stack_file": "rankzero_seventh.py"
+    },
+    {
+      "pr": 713,
+      "head": "266a948510c6a4ceed9a45a10cbbc10a40ac19d0",
+      "path": "analysis/native-index12-14-complete-eighth-lift/eighth.py",
+      "git_blob": "3f076f4bb9233be561e00101e32ef5b16414c8cf",
+      "stack_file": "eighth.py"
+    },
+    {
+      "pr": 717,
+      "head": "42f826956de6e4aaadccab7a69e16a527c1620cc",
+      "path": "analysis/native-index12-14-complete-ninth-lift/ninth.py",
+      "git_blob": "cad0f7681d242d16d6462a3d718e4a0172cf1a2a",
+      "stack_file": "ninth.py"
+    },
+    {
+      "pr": 723,
+      "head": "3b95ae00fb253016599eaced144a800a3818eba5",
+      "path": "analysis/native-index12-14-complete-tenth-lift/tenth.py",
+      "git_blob": "44436e1ebefe5b3e21df1ada378b01460c21a0de",
+      "stack_file": "tenth.py"
+    },
+    {
+      "pr": 730,
+      "head": "a45030e9105e5ba7a7ff1c7994b24d74ec065d5b",
+      "path": "analysis/native-index12-14-complete-eleventh-lift/eleventh.py",
+      "git_blob": "7f70b12f673a6f34a173f20d387adfe1ea67b904",
+      "stack_file": "eleventh.py"
+    },
+    {
+      "pr": 749,
+      "head": "b71615711242782f4b987dc31dbf36b6bd45b9be",
+      "path": "analysis/r12-native-index12-14-twelfth-lifts/twelfth.py",
+      "git_blob": "7f8f5747cb270c6bcbd64f706010236744e6b2cb",
+      "stack_file": "twelfth.py"
+    },
+    {
+      "pr": 771,
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/fourteenth.py",
+      "stack_file": "fourteenth.py",
+      "git_blob": "6280e4daa91fff48fbbc2ad431ccbf89c4eeaa42"
+    },
+    {
+      "pr": 756,
+      "head": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+      "path": "analysis/r12-native-index12-thirteenth-lifts/thirteenth.py",
+      "stack_file": "thirteenth.py",
+      "git_blob": "73f075b2d6a5a4140fd57f5d546f30cd480e8240"
+    }
+  ],
+  "edges": [
+    {
+      "source": 920,
+      "target": 924,
+      "role": "central candidate cap"
+    },
+    {
+      "source": 924,
+      "target": 927,
+      "role": "central block identity"
+    },
+    {
+      "source": 886,
+      "target": 931,
+      "role": "two native small-k possible roundings"
+    },
+    {
+      "source": 931,
+      "target": 935,
+      "role": "projected quotient and supplied-block interface"
+    },
+    {
+      "source": 925,
+      "target": 930,
+      "role": "seed-to-C\u00b2 lift"
+    },
+    {
+      "source": 925,
+      "target": 933,
+      "role": "certificate composition"
+    },
+    {
+      "source": 923,
+      "target": 926,
+      "role": "high-denominator signed complement"
+    },
+    {
+      "source": 905,
+      "target": 926,
+      "role": "original weights"
+    },
+    {
+      "source": 914,
+      "target": 926,
+      "role": "matched interior box"
+    },
+    {
+      "source": 926,
+      "target": 929,
+      "role": "synchronized determinant"
+    },
+    {
+      "source": 918,
+      "target": 932,
+      "role": "cross-side divisibility"
+    },
+    {
+      "source": 921,
+      "target": 932,
+      "role": "exact gcd identity"
+    },
+    {
+      "source": 923,
+      "target": 932,
+      "role": "pairwise deletions, separate"
+    },
+    {
+      "source": 932,
+      "target": 936,
+      "role": "internal squares"
+    },
+    {
+      "source": 914,
+      "target": 936,
+      "role": "matched interior screening"
+    },
+    {
+      "source": 905,
+      "target": 936,
+      "role": "unweighted outer measure"
+    },
+    {
+      "source": 893,
+      "target": 928,
+      "role": "211 source charts at named key"
+    },
+    {
+      "source": 911,
+      "target": 928,
+      "role": "eleven excluded from the complement"
+    },
+    {
+      "source": 771,
+      "target": 928,
+      "role": "frozen stack"
+    },
+    {
+      "source": 928,
+      "target": 934,
+      "role": "frozen p14 partition source"
+    },
+    {
+      "source": 771,
+      "target": 934,
+      "role": "frozen stack"
+    },
+    {
+      "source": 911,
+      "target": 937,
+      "role": "exact p16 eleven-chart source and launcher"
+    },
+    {
+      "source": 928,
+      "target": 937,
+      "role": "disjoint complement comparison"
+    },
+    {
+      "source": 833,
+      "target": 937,
+      "role": "frozen p16 source"
+    },
+    {
+      "source": 823,
+      "target": 937,
+      "role": "frozen p15 source"
+    },
+    {
+      "source": 771,
+      "target": 937,
+      "role": "frozen stack"
+    },
+    {
+      "source": 851,
+      "target": 938,
+      "role": "prior +10 raw veto and moving-cover comparison"
+    }
+  ],
+  "edge_scope": "Proof inputs, replay inputs and scope comparisons; no Git ancestry inference."
+}

@@ -1,0 +1,31 @@
+{
+  "thick": {
+    "argv": [
+      "python3",
+      "-u",
+      "-B",
+      "sources/947/new_keys13.py",
+      "../../evidence/771",
+      "thick"
+    ],
+    "wall_seconds": 60.166,
+    "exit_code": 0,
+    "stdout_sha256": "6df5cc7acdbff453cc64f6f9bfea826e86071ad2718a674d58a6d8e9225d8826",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "matches_fixed_stdout": true
+  },
+  "thin": {
+    "argv": [
+      "python3",
+      "-u",
+      "-B",
+      "sources/947/new_keys13.py",
+      "../../evidence/771"
+    ],
+    "wall_seconds": 30.793,
+    "exit_code": 0,
+    "stdout_sha256": "e5f466002d7e5c94a289dee35453e33bd1e54fd60f800480c5b8dee23ab11306",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "matches_fixed_stdout": true
+  }
+}

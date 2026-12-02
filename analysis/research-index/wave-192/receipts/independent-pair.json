@@ -1,0 +1,20 @@
+{
+  "id": "independent-pair",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-pair.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.054439,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-pair.stdout",
+    "sha256": "767b0d092504f380e9f4237aa850b497a2604c85f24c8b3668bd418db11f596b"
+  },
+  "stderr": {
+    "path": "receipts/independent-pair.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

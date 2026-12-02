@@ -1,0 +1,22 @@
+{
+  "id": "constituent-1312",
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "independent-atlas.py",
+    "--constituents-only"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.260139,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/constituent-1312.stdout",
+    "sha256": "e8e0e301cd41560aa35dac6f2a6fbf32a578a11b8c9905f1282986b95323fd47"
+  },
+  "stderr": {
+    "path": "receipts/constituent-1312.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

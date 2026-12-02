@@ -1,0 +1,90 @@
+[
+  {
+    "number": 1166,
+    "title": "Certify an explicit positive terminal Gaussian threshold",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "head": "research/terminal-gaussian-explicit-positive-threshold",
+    "head_sha": "1f9a86b048baf0c53bf019ec073605135f60cca1",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "url": "https://github.com/Samsen879/a303656/pull/1166"
+  },
+  {
+    "number": 367,
+    "title": "Integrate weighted five-row certificate in all actual mod-216 slices",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "head": "research/r12-actual-216-slice-weighted-certificate",
+    "head_sha": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "url": "https://github.com/Samsen879/a303656/pull/367"
+  },
+  {
+    "number": 238,
+    "title": "Certify actual-integer exception bounds of 228 ppm overall and 231 ppm per slice",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "head": "dot/r12-joint-phase-228ppm",
+    "head_sha": "2fb236f820e5e9cea70e4fa71f9f661f1abf6f4a",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "url": "https://github.com/Samsen879/a303656/pull/238"
+  },
+  {
+    "number": 374,
+    "title": "Make the finite Gaussian profile transfer quantitatively auditable",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "head": "research/r12-finite-slice-transfer-explicit-one-point",
+    "head_sha": "a0247aca327a327150169d6fefac1d7e8fad4c0a",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "url": "https://github.com/Samsen879/a303656/pull/374"
+  },
+  {
+    "number": 376,
+    "title": "Bound omitted Gaussian Fourier energy with explicit constants",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "head": "research/r12-explicit-reciprocal-order-tail",
+    "head_sha": "df3852b31db99d9a601c8759fdbfc0919dbe5885",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "url": "https://github.com/Samsen879/a303656/pull/376"
+  },
+  {
+    "number": 380,
+    "title": "Integrate split-kernel tails for a cube-root transfer bound",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "head": "research/r12-cube-root-finite-slice-transfer",
+    "head_sha": "f8485e63239610e94efaef24d263f73537dad0f9",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "url": "https://github.com/Samsen879/a303656/pull/380"
+  },
+  {
+    "number": 1161,
+    "title": "Bound the native Gaussian projected covariance by a growing-modulus tail",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "head": "research/gaussian-growing-modulus-signed-kernel-tail",
+    "head_sha": "47732c415a2b1be8342c25c896b3e8cdad3f13ce",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "url": "https://github.com/Samsen879/a303656/pull/1161"
+  },
+  {
+    "number": 787,
+    "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "head": "research/maintained-theorem-index",
+    "head_sha": "4e8823289f998cdd8c704c00fc0ea9317e46d241",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "url": "https://github.com/Samsen879/a303656/pull/787"
+  }
+]

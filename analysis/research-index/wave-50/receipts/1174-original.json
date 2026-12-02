@@ -1,0 +1,23 @@
+{
+  "argv": [
+    "python3",
+    "-u",
+    "-B",
+    "sources/1174/refine.py",
+    "sources/367/replay.py"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 79.243733,
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "stdout": {
+    "path": "receipts/1174-original.stdout",
+    "sha256": "a033410317f691f8313c6e94872f9e9c9089464eeee49bbd6b4c012a8b80bbee"
+  },
+  "stderr": {
+    "path": "receipts/1174-original.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "command": [
+    "timeout",
+    "540s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "-u",
+    "sources/1118/k5p15.py",
+    "5",
+    "inputs/partition14.py",
+    "inputs/lift15_four.py",
+    "inputs/raw_k51.py",
+    "inputs/771"
+  ],
+  "exit_code": 0,
+  "seconds": 433.076,
+  "sha256": "fe79cd53661a7eee1376f95d6b16d48d42d6d8f1bf4696faac39dcaef8c70bc5",
+  "frozen_sha256": "fe79cd53661a7eee1376f95d6b16d48d42d6d8f1bf4696faac39dcaef8c70bc5",
+  "frozen_equal": true,
+  "nlines": 137,
+  "last_short_line": "GROUP 5 (40, 25) ((500, 266, 48, 9, 5), (0, 0), (40, 26, 4, 0, 0), (23, 2, 0, 0, 0, 0), (8, 0, 0, 0), (25, 0, 9, 0, 0, 0, 0)) 0 77e729e30aec24bf76f44973d6e4a9883114c0c424aaf17987c2f7fca8b39675"
+}

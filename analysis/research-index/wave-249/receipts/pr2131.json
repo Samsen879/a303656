@@ -1,0 +1,19 @@
+{
+  "id": "pr2131",
+  "argv": [
+    "bash",
+    "-c",
+    "cd sources/2131 && python3 -B wave249_repeated_branch.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 3.621251,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2131.stdout",
+    "sha256": "df841149c0d528e48a059bf99fdbe3290f4d19f10137fe0bea1f32a6184f10bf"
+  },
+  "stderr": {
+    "path": "receipts/pr2131.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

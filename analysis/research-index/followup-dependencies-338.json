@@ -1,0 +1,31 @@
+{
+  "previous": "followup-dependencies-337.json",
+  "not_git_ancestry": true,
+  "verified": [
+    2685,
+    2694,
+    2692
+  ],
+  "release_side_followups": [
+    {
+      "from": 2685,
+      "to": 2661,
+      "kind": "parent-replay"
+    },
+    {
+      "from": 2694,
+      "to": 2690,
+      "kind": "same-onset-refinement"
+    },
+    {
+      "from": 2692,
+      "to": 2684,
+      "kind": "finite-truncation-tool"
+    },
+    {
+      "from": 2692,
+      "to": 2671,
+      "kind": "native-row"
+    }
+  ]
+}

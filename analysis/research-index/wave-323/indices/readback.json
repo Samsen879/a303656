@@ -1,0 +1,47 @@
+[
+  {
+    "number": 2510,
+    "head_sha": "9cc8623a778f512cebb7834e184c819e10aa3291",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "A303656 Q4: complete-support square addition and same-label phase controls",
+    "body": "Four actual q levels per phase have disjoint prime-square frequency support, so the exact quadratic mass adds under every hard prefix. Same-label native controls show both possible drift and explicit local-plus-endpoint locking within the original angle masks, not a full residual factor lower bound. Root replay passed both phases. No Boolean claim or merge request.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2510"
+  },
+  {
+    "number": 2511,
+    "head_sha": "7544befb79f8f4c97488541fe8d2d77f41e7905f",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "A303656 D=13: true 3-primary refinements of the joint determinant",
+    "body": "Checks the phase-specific 3-adic divisor and recombines the exact five-point caps across native phases. Both seven-row anchors are replayed, including sharp local controls. It tightens the large-box count but does not decide the remaining actual integer coordinates. No merge requested.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2511"
+  },
+  {
+    "number": 2512,
+    "head_sha": "cf441978623a85f920a119e7c4840438c1e2859e",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "A303656 H91: exact simultaneous denominator-prime criterion for local lifts",
+    "body": "A class-group and local-symbol characterization of when the same primitive positive Pell pair has local vertical roots at 2 and every prime dividing a reduced denominator. Includes all 41^j as exclusions, genuine 31^(2j) denominator-local escapes, and the d=9 control. No global rational exclusion or merge requested.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2512"
+  },
+  {
+    "number": 2509,
+    "head_sha": "0f080d6ce18fb7edbc9380570bb4479024c2e6aa",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "A303656: lower real-order cutoff and a complete L=1/65536 window bound",
+    "body": "**Recheck: the original caps at this exact draft head stand.** The withdrawn concern applied to a different partition by mh/H3². The original paper and code partition by h/H3, after bounding the a-dependent factor using m≥a≥H3 and the monotonic decrease of (log a+3)/a^(2/3). The complete tail and both scalers reproduced: 15980.622865971853 ppm safe and 15973.367278804984 ppm with the physical moment, for every real X ≥ 2^(2^34). This is a density statement, not a pointwise claim. No merge requested.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2509"
+  },
+  {
+    "number": 787,
+    "head_sha": "b08eaae5fa8d59a98cccf41aca3b53388c4e804f",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+    "body": "Initial independent audit of #356, #367, #693, and every PR from #765 through #774. Includes a human-readable theorem index, machine-readable evidence/dependency graph, offline checker, and a short follow-up ledger. Reproducible checks are separated from source receipts. No paper claim is promoted and no original work is merged by this documentation-only draft.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/787"
+  }
+]

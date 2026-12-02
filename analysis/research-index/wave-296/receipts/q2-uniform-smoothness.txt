@@ -1,0 +1,13 @@
+PASS independent sparse-polynomial derivation of both coefficient pairs
+PASS exact resultant identity at 13 points; polynomial degree bound 12
+PASS exact resultant identity at 277 points; polynomial degree bound 276
+G factor degree 4 multiplicity 1 projectively rootless mod 7
+G factor degree 6 multiplicity 1 projectively rootless mod 13
+P factor degree 2 multiplicity 1 projectively rootless mod 7
+P factor degree 4 multiplicity 13 projectively rootless mod 7
+P factor degree 6 multiplicity 1 projectively rootless mod 7
+P factor degree 22 multiplicity 1 projectively rootless mod 7
+P factor degree 88 multiplicity 1 projectively rootless mod 7
+PASS: for all rational lambda!=0, both resultants are nonzero.
+Thus every smooth nonsquare-infinity member R=lambda*XZ+e has no nonconstant Q-regular map to E minus O.
+Elapsed exact-certificate checks seconds 3.853

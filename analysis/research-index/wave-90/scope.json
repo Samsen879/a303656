@@ -1,0 +1,39 @@
+{
+  "wave": 90,
+  "anchor_787": "7ba780c3b747d3a1af9fddfbb72765060ffd54ec",
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_bound": {
+    "source_pr": 1185,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883775765992,
+    "each_mod216_numerator": 227576280560369,
+    "status": "unchanged"
+  },
+  "claims": [
+    {
+      "pr": 1399,
+      "head": "26de8ef410edab869f8543d1f50763d56fabfea9",
+      "scope": "Deterministic adaptive one-error correction, p prime>=5, field socle and full degree-2p integer-valued lattice on radii (1,p-1) mod p^(p-1)",
+      "adaptive": "2p+1 worst case, 2p on clean/zero path in exhibited decoder",
+      "fixed": "3p",
+      "independent_cases": {
+        "p": 5,
+        "full_ring_nonzero_first_stage_replacements": 6240
+      }
+    },
+    {
+      "pr": 1398,
+      "head": "140771d0549bca93b95d6eb6a1e9ca71d7948659",
+      "scope": "Fixed clean #1393 macro-box, actual original modulus 1512 target cells and two label families",
+      "labels": "2J per axis; 2J(2J-1) distinct ordered pairs",
+      "true_bound": "O(X log X) unconditionally",
+      "reference": "positive asymptotic coefficient for singular-series integral surrogate only",
+      "open": "Actual joint-prime lower bound or asymptotic, no added covariance conclusion"
+    }
+  ]
+}

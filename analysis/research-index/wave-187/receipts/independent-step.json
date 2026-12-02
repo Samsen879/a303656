@@ -1,0 +1,20 @@
+{
+  "id": "independent-step",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-step.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 16.62759,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-step.stdout",
+    "sha256": "4052ec5b6560eac1d80806f2822aa86990644d2297ad0833e0cda73d0b43ee9b"
+  },
+  "stderr": {
+    "path": "receipts/independent-step.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

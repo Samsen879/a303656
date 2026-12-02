@@ -1,0 +1,99 @@
+{
+  "wave": 151,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1719": {
+      "head": "b243d1227b5224da36adac39e0458d533be6f307",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "all total rational orthogonal maps of common denominator at most certified inclusive bound",
+      "inclusive_common_denominator": "2806474385268927406009174775046566925121225297437467744383806",
+      "bound_bits": 201,
+      "min_coordinate": 2370,
+      "chain_common_denominator": 3757,
+      "unbounded_descent": "open"
+    },
+    "1720": {
+      "head": "5778643d4bce7c29ad6c5c57e8d61ecbe2b8e277",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "special seed structural width and exact finite forest",
+      "unpinned_joint_cell_bound": "(J P)^2",
+      "unpinned_nonseed_block_bound": "floor(log2(J))",
+      "toy_seed": 947,
+      "toy_seed_is_real_special": false,
+      "toy_seed_lift_residues_mod_947_squared": [
+        322928,
+        611763
+      ],
+      "observed_joint_product_bound_cells": 98664489,
+      "conditioned_forest_peak_cells": 90601,
+      "additional_artificial_frontier_controls": 2500,
+      "actual_integer_zero_rate": "open"
+    },
+    "1721": {
+      "head": "f3d135b90b48c4f46b50f9062ca1e313ee864b7a",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "strict denominator-independent obstruction for genuine integral improvement of third coordinate",
+      "displacement_support_threshold_exponent": 275,
+      "quadratic_form_strict_threshold_exponent": 550,
+      "shortest_form_bits": 427,
+      "rational_example_denominator_bits": 397,
+      "rational_example_is_integral": false,
+      "integer_descent_existence": "open",
+      "literal_T": "UNKNOWN"
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1719,
+      "to": 1714,
+      "head": "daefe9265221d9df940905bd886a7297f44a6a8e",
+      "kind": "mathematical_and_embedded_input",
+      "scope": "literal ternary witness and distinction from joint root"
+    },
+    {
+      "from": 1720,
+      "to": 1715,
+      "head": "1ab028013c2afa61904736aff3f326dd97ca7d03",
+      "kind": "mathematical",
+      "scope": "protected ordinary repair closure"
+    },
+    {
+      "from": 1720,
+      "to": 1709,
+      "head": "cbdf80d4cf709906c1a3e2c7b73ce29fef1af453",
+      "kind": "mathematical",
+      "scope": "exact finite-depth support and witness reconstruction"
+    },
+    {
+      "from": 1720,
+      "to": 1694,
+      "head": "78c71d3165aeb4541abe9ff929a88aa732919f1a",
+      "kind": "comparison",
+      "scope": "previous unconditional 151-row guarantee on fixed Haar paths"
+    },
+    {
+      "from": 1721,
+      "to": 1719,
+      "head": "b243d1227b5224da36adac39e0458d533be6f307",
+      "kind": "mathematical_and_comparison",
+      "scope": "same literal coordinate and prior bounded denominator barrier"
+    }
+  ],
+  "git_ancestry_audited": false,
+  "retained_asymptotic": 1529,
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN"
+}

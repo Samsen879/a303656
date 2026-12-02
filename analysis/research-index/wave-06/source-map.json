@@ -1,0 +1,550 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline": {
+    "pr": 787,
+    "head": "33b752dd3f924969b9fe3e6617ff58f7231bc944",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "git_blob": "a5dd78674498a2e78552efc30eaa58d258feb041",
+    "file": "sources/787/FOLLOWUP.md"
+  },
+  "prs": {
+    "845": {
+      "title": "Classify the complete specified index14 j9 chart at 11^17",
+      "head_sha": "4db3f99855e621a6a9f2e9ab0aff5dddef1464ed",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "created_at": "2026-11-30T06:42:09Z"
+    },
+    "847": {
+      "title": "Rule out the simultaneous residual Gaussian axis at three native marks",
+      "head_sha": "60bc15985939fa4ac43c2f2b1d4bf35c0a2fa5a5",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "created_at": "2026-11-30T06:44:28Z"
+    },
+    "848": {
+      "title": "Select the two viable protected Pell-250 affine square covers",
+      "head_sha": "5cf1ba2901850f094cfef3e5430b0e801e44eabc",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "created_at": "2026-11-30T06:44:29Z"
+    },
+    "849": {
+      "title": "Control native signed Boolean covariance on prime-power frequency packets",
+      "head_sha": "43a5a582aeafd0f8cb3d2e47eada5ea2b69fb37b",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "created_at": "2026-11-30T06:44:59Z"
+    },
+    "850": {
+      "title": "Isolate a positive native Boolean covariance component outside the removed packets",
+      "head_sha": "95902d4091bc4fbf2c056fc7cfd945f5beb99000",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "created_at": "2026-11-30T06:47:42Z"
+    },
+    "851": {
+      "title": "Identify the Pell-250 moving cover\u2019s genus-one and local tests",
+      "head_sha": "1015240bcdc150fcbf624d8e885cfc4d38749cba",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "created_at": "2026-11-30T06:47:43Z"
+    },
+    "852": {
+      "title": "Exclude square and cube residual Gaussian norms at every native pole depth",
+      "head_sha": "dbe1a07958b9f40e344bf9b66325c334da916aea",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "created_at": "2026-11-30T06:50:50Z"
+    },
+    "853": {
+      "title": "Count every surviving index14 j9 hyperbola branch at 11^18",
+      "head_sha": "97287deacad4d04170515a453bd204f75fef8ebf",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "created_at": "2026-11-30T06:50:52Z"
+    },
+    "854": {
+      "title": "Sum the shared-address fixed inert projection and certify a mixed 11\u00d723 mode",
+      "head_sha": "6ac125b0732c0fe17ab36686b1de8599833cda6d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "created_at": "2026-11-30T06:51:47Z"
+    },
+    "855": {
+      "title": "Separate moving +2 chart failure from raw norm parity at 1319",
+      "head_sha": "ce095a7e389a30de5f0c51ca0f3c137cfbf034b5",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "created_at": "2026-11-30T06:51:48Z"
+    }
+  },
+  "sources": [
+    {
+      "pr": 845,
+      "head": "4db3f99855e621a6a9f2e9ab0aff5dddef1464ed",
+      "path": "analysis/index14_j9_p17_complete_chart_row29/README.md",
+      "git_blob": "786e4870ce713196d4c12e0eae882232790f4040",
+      "file": "sources/845/README.md"
+    },
+    {
+      "pr": 845,
+      "head": "4db3f99855e621a6a9f2e9ab0aff5dddef1464ed",
+      "path": "analysis/index14_j9_p17_complete_chart_row29/check29.py",
+      "git_blob": "4c1ebe356f604c334e4b607e08aa495dc8044ef0",
+      "file": "sources/845/check29.py"
+    },
+    {
+      "pr": 845,
+      "head": "4db3f99855e621a6a9f2e9ab0aff5dddef1464ed",
+      "path": "analysis/index14_j9_p17_complete_chart_row29/check29_raw.py",
+      "git_blob": "ffd928b7bf3696cbe55df093a37a3f320956f52a",
+      "file": "sources/845/check29_raw.py"
+    },
+    {
+      "pr": 845,
+      "head": "4db3f99855e621a6a9f2e9ab0aff5dddef1464ed",
+      "path": "analysis/index14_j9_p17_complete_chart_row29/replay-output.txt",
+      "git_blob": "c16bec6cb034fbfb594f6ba7d0c06327f45c1139",
+      "file": "sources/845/replay-output.txt"
+    },
+    {
+      "pr": 847,
+      "head": "60bc15985939fa4ac43c2f2b1d4bf35c0a2fa5a5",
+      "path": "analysis/marked_triple_residual_axis_cross_marks/README.md",
+      "git_blob": "af0a36c912e2c61167e5ae8939ab9abac0fe36e6",
+      "file": "sources/847/README.md"
+    },
+    {
+      "pr": 847,
+      "head": "60bc15985939fa4ac43c2f2b1d4bf35c0a2fa5a5",
+      "path": "analysis/marked_triple_residual_axis_cross_marks/check.py",
+      "git_blob": "dfb852afefb2d48a2b3b85adb4164b9bf719db01",
+      "file": "sources/847/check.py"
+    },
+    {
+      "pr": 848,
+      "head": "5cf1ba2901850f094cfef3e5430b0e801e44eabc",
+      "path": "analysis/pell250_single_affine_cover_selection/README.md",
+      "git_blob": "3cae60e9790752c508be20816ca61d87828f5e35",
+      "file": "sources/848/README.md"
+    },
+    {
+      "pr": 848,
+      "head": "5cf1ba2901850f094cfef3e5430b0e801e44eabc",
+      "path": "analysis/pell250_single_affine_cover_selection/check.py",
+      "git_blob": "491f22a9017fe3551ca14af11301c1e36e58c845",
+      "file": "sources/848/check.py"
+    },
+    {
+      "pr": 849,
+      "head": "43a5a582aeafd0f8cb3d2e47eada5ea2b69fb37b",
+      "path": "analysis/boolean_native_prime_power_frequency_packets/README.md",
+      "git_blob": "0aa587329b5287273507c7fa2f806e40822e0fd8",
+      "file": "sources/849/README.md"
+    },
+    {
+      "pr": 849,
+      "head": "43a5a582aeafd0f8cb3d2e47eada5ea2b69fb37b",
+      "path": "analysis/boolean_native_prime_power_frequency_packets/check.py",
+      "git_blob": "16ae904b09a585c4509fa1bb6726eea5465d9724",
+      "file": "sources/849/check.py"
+    },
+    {
+      "pr": 850,
+      "head": "95902d4091bc4fbf2c056fc7cfd945f5beb99000",
+      "path": "analysis/boolean_native_positive_11_projection/README.md",
+      "git_blob": "b96a675a6cdf92d3e6dae6d54b2022a61541d67d",
+      "file": "sources/850/README.md"
+    },
+    {
+      "pr": 850,
+      "head": "95902d4091bc4fbf2c056fc7cfd945f5beb99000",
+      "path": "analysis/boolean_native_positive_11_projection/check.py",
+      "git_blob": "cfaed3a5cdc8c90713bf2ec90fa19b857ce6e69b",
+      "file": "sources/850/check.py"
+    },
+    {
+      "pr": 851,
+      "head": "1015240bcdc150fcbf624d8e885cfc4d38749cba",
+      "path": "analysis/pell250_moving_cover_genus_one/README.md",
+      "git_blob": "5cba07d432d4f995dae819d2f43da9d1f2de70ee",
+      "file": "sources/851/README.md"
+    },
+    {
+      "pr": 851,
+      "head": "1015240bcdc150fcbf624d8e885cfc4d38749cba",
+      "path": "analysis/pell250_moving_cover_genus_one/check.py",
+      "git_blob": "eec416135537c537a41742be479c52a92fc430ad",
+      "file": "sources/851/check.py"
+    },
+    {
+      "pr": 852,
+      "head": "dbe1a07958b9f40e344bf9b66325c334da916aea",
+      "path": "analysis/marked_triple_residual_square_cube_obstruction/README.md",
+      "git_blob": "ce5452a44dc9dcc3981a5c50d61b3c06e8eb43a2",
+      "file": "sources/852/README.md"
+    },
+    {
+      "pr": 852,
+      "head": "dbe1a07958b9f40e344bf9b66325c334da916aea",
+      "path": "analysis/marked_triple_residual_square_cube_obstruction/check.py",
+      "git_blob": "80e99cbf6627335179e815463a9c8f752948c089",
+      "file": "sources/852/check.py"
+    },
+    {
+      "pr": 853,
+      "head": "97287deacad4d04170515a453bd204f75fef8ebf",
+      "path": "analysis/index14_j9_p18_hyperbola_branches/README.md",
+      "git_blob": "8e5dc01909a0721c325dac715437f82e9cca76a8",
+      "file": "sources/853/README.md"
+    },
+    {
+      "pr": 853,
+      "head": "97287deacad4d04170515a453bd204f75fef8ebf",
+      "path": "analysis/index14_j9_p18_hyperbola_branches/replay-output.txt",
+      "git_blob": "2cad1f26a7fdf53223543dca71b5a662366e3005",
+      "file": "sources/853/replay-output.txt"
+    },
+    {
+      "pr": 853,
+      "head": "97287deacad4d04170515a453bd204f75fef8ebf",
+      "path": "analysis/index14_j9_p18_hyperbola_branches/replay9_p18.py",
+      "git_blob": "0c9a32ea30c2caf575cc147c62a9f552ba5eb75b",
+      "file": "sources/853/replay9_p18.py"
+    },
+    {
+      "pr": 853,
+      "head": "97287deacad4d04170515a453bd204f75fef8ebf",
+      "path": "analysis/index14_j9_p18_hyperbola_branches/verify_raw.py",
+      "git_blob": "37903593fd71adee22908099be2d3d26dfd4a4a7",
+      "file": "sources/853/verify_raw.py"
+    },
+    {
+      "pr": 854,
+      "head": "6ac125b0732c0fe17ab36686b1de8599833cda6d",
+      "path": "analysis/boolean_fixed_inert_projection_series/README.md",
+      "git_blob": "10e70d5fa97246620667db7c4f319a7685a3d529",
+      "file": "sources/854/README.md"
+    },
+    {
+      "pr": 854,
+      "head": "6ac125b0732c0fe17ab36686b1de8599833cda6d",
+      "path": "analysis/boolean_fixed_inert_projection_series/check.py",
+      "git_blob": "5ce1fa4f83ddf390232314e3e073c5e6c1b37a3d",
+      "file": "sources/854/check.py"
+    },
+    {
+      "pr": 855,
+      "head": "ce095a7e389a30de5f0c51ca0f3c137cfbf034b5",
+      "path": "analysis/pell250_moving_plus2_local_image_1319/README.md",
+      "git_blob": "b2c266d65b9077f351273fdb217f85ff98e11fac",
+      "file": "sources/855/README.md"
+    },
+    {
+      "pr": 855,
+      "head": "ce095a7e389a30de5f0c51ca0f3c137cfbf034b5",
+      "path": "analysis/pell250_moving_plus2_local_image_1319/check.py",
+      "git_blob": "29e387ae76ec568d52904a9fb8fe0db718ece98c",
+      "file": "sources/855/check.py"
+    },
+    {
+      "pr": 787,
+      "head": "33b752dd3f924969b9fe3e6617ff58f7231bc944",
+      "path": "analysis/research-index/FOLLOWUP.md",
+      "git_blob": "a5dd78674498a2e78552efc30eaa58d258feb041",
+      "file": "sources/787/FOLLOWUP.md"
+    },
+    {
+      "pr": 839,
+      "head": "dd794f641d1804f32b78d16e15cf6cea6e12ca3d",
+      "path": "analysis/index14_j9_p17_two_blocks/replay9_p17.py",
+      "git_blob": "7e3688021418986dd94a4c7b648720effc733f29",
+      "file": "sources/839/replay9_p17.py"
+    },
+    {
+      "pr": 833,
+      "head": "31c36260cb30fd91de4d8035531cba12510c4f3d",
+      "path": "analysis/index14-j9-p16-two-line-slope/replay9_p16.py",
+      "git_blob": "416406bc95281a79ab5ce71d9963b79aaab31929",
+      "file": "sources/833/replay9_p16.py"
+    },
+    {
+      "pr": 823,
+      "head": "7896126c753d181471896daba44da1cdc436b488",
+      "path": "analysis/index14-j9-p15-two-surviving-lines/replay9_p15.py",
+      "git_blob": "5e620d2e8cdeb65596b9f794338a175eef16c35f",
+      "file": "sources/823/replay9_p15.py"
+    },
+    {
+      "pr": 553,
+      "head": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+      "path": "analysis/native-boolean-pair-sieve-pi-gap/README.md",
+      "git_blob": "079cabbcc4ced68809462225839fc6199dcd8245",
+      "file": "sources/553/README.md"
+    }
+  ],
+  "upstream": [
+    {
+      "pr": 205,
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/replay.py",
+      "git_blob": "4c57415427658f58be4efb616a771a3ba3ca55af",
+      "stack_file": "base205/replay.py"
+    },
+    {
+      "pr": 205,
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/final_cpp_canonical.json",
+      "git_blob": "bdabf88c71afebf15d5d1afe687163e7bb321a13",
+      "stack_file": "base205/frozen/final_cpp_canonical.json"
+    },
+    {
+      "pr": 205,
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/ramified.py",
+      "git_blob": "02c01b7acf71a29916fcf21407b3e48e46b1e25f",
+      "stack_file": "base205/frozen/ramified.py"
+    },
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c"
+    },
+    {
+      "pr": 701,
+      "head": "a940765311fdfbbdb1c9a964adacaa606fe69c95",
+      "path": "analysis/native-index12-14-sixth-rank-zero/rankzero_sixth.py",
+      "git_blob": "657adb3ce7cd789a41e1f42b08ad89c96b9cb801",
+      "stack_file": "rankzero_sixth.py"
+    },
+    {
+      "pr": 708,
+      "head": "3ec642672a9e187bcb4cf02bdd6abe3e30ee2245",
+      "path": "analysis/native-index12-14-seventh-rank-zero/rankzero_seventh.py",
+      "git_blob": "0aafc5845abb28b6088d0bae6bc26bb5a16c791e",
+      "stack_file": "rankzero_seventh.py"
+    },
+    {
+      "pr": 713,
+      "head": "266a948510c6a4ceed9a45a10cbbc10a40ac19d0",
+      "path": "analysis/native-index12-14-complete-eighth-lift/eighth.py",
+      "git_blob": "3f076f4bb9233be561e00101e32ef5b16414c8cf",
+      "stack_file": "eighth.py"
+    },
+    {
+      "pr": 717,
+      "head": "42f826956de6e4aaadccab7a69e16a527c1620cc",
+      "path": "analysis/native-index12-14-complete-ninth-lift/ninth.py",
+      "git_blob": "cad0f7681d242d16d6462a3d718e4a0172cf1a2a",
+      "stack_file": "ninth.py"
+    },
+    {
+      "pr": 723,
+      "head": "3b95ae00fb253016599eaced144a800a3818eba5",
+      "path": "analysis/native-index12-14-complete-tenth-lift/tenth.py",
+      "git_blob": "44436e1ebefe5b3e21df1ada378b01460c21a0de",
+      "stack_file": "tenth.py"
+    },
+    {
+      "pr": 730,
+      "head": "a45030e9105e5ba7a7ff1c7994b24d74ec065d5b",
+      "path": "analysis/native-index12-14-complete-eleventh-lift/eleventh.py",
+      "git_blob": "7f70b12f673a6f34a173f20d387adfe1ea67b904",
+      "stack_file": "eleventh.py"
+    },
+    {
+      "pr": 749,
+      "head": "b71615711242782f4b987dc31dbf36b6bd45b9be",
+      "path": "analysis/r12-native-index12-14-twelfth-lifts/twelfth.py",
+      "git_blob": "7f8f5747cb270c6bcbd64f706010236744e6b2cb",
+      "stack_file": "twelfth.py"
+    },
+    {
+      "pr": 771,
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+      "git_blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5"
+    },
+    {
+      "pr": 831,
+      "head": "bbcf13b18c15484feeefabdc94f13a0f45e3bd4b",
+      "path": "analysis/marked-triple-native-pole-depth-rotation/replay.py",
+      "git_blob": "2f70d291fb83c0cf4d86f95d84723d1a5556fcf8"
+    },
+    {
+      "pr": 842,
+      "head": "0ffa65d03b44fb06a7d81b8518fde74a7bdf50f9",
+      "path": "analysis/marked_triple_deep_unique_inverse_interface/README.md",
+      "git_blob": "ce29555381fd729115a9764d1c1d63732d2a09f4"
+    },
+    {
+      "pr": 842,
+      "head": "0ffa65d03b44fb06a7d81b8518fde74a7bdf50f9",
+      "path": "analysis/marked_triple_deep_unique_inverse_interface/check_deep_uniqueness.py",
+      "git_blob": "6dfbf32b394db4d96c4f6486836bf36c755fe38d"
+    },
+    {
+      "pr": 842,
+      "head": "0ffa65d03b44fb06a7d81b8518fde74a7bdf50f9",
+      "path": "analysis/marked_triple_deep_unique_inverse_interface/check_inverse_residues.py",
+      "git_blob": "c9edcad5d7f3c1ab45c624a0dcd103683ce28f4d"
+    },
+    {
+      "pr": 771,
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/fourteenth.py",
+      "stack_file": "fourteenth.py",
+      "git_blob": "6280e4daa91fff48fbbc2ad431ccbf89c4eeaa42"
+    },
+    {
+      "pr": 756,
+      "head": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+      "path": "analysis/r12-native-index12-thirteenth-lifts/thirteenth.py",
+      "stack_file": "thirteenth.py",
+      "git_blob": "73f075b2d6a5a4140fd57f5d546f30cd480e8240"
+    }
+  ],
+  "edges": [
+    {
+      "source": 831,
+      "target": 847,
+      "role": "native rotation and direction equations",
+      "type": "theorem_or_context_dependency"
+    },
+    {
+      "source": 842,
+      "target": 847,
+      "role": "normalized inverse and depth baseline",
+      "type": "theorem_or_context_dependency"
+    },
+    {
+      "source": 847,
+      "target": 852,
+      "role": "axis control and cofactor setup; residual norm proof uses the six marks",
+      "type": "theorem_or_context_dependency"
+    },
+    {
+      "source": 213,
+      "target": 848,
+      "role": "protected Pell progression and original negative gates",
+      "type": "theorem_or_context_dependency"
+    },
+    {
+      "source": 848,
+      "target": 851,
+      "role": "selected affine charts and 47-negative control",
+      "type": "theorem_or_context_dependency"
+    },
+    {
+      "source": 851,
+      "target": 855,
+      "role": "moving +2 genus-one descent",
+      "type": "theorem_or_context_dependency"
+    },
+    {
+      "source": 848,
+      "target": 855,
+      "role": "47-negative source; the published #847 cross-reference is stale",
+      "type": "theorem_or_context_dependency"
+    },
+    {
+      "source": 553,
+      "target": 849,
+      "role": "native Boolean correlation, normalization, support and rough two-point bound",
+      "type": "theorem_or_context_dependency"
+    },
+    {
+      "source": 849,
+      "target": 850,
+      "role": "packet removal with o(1) error",
+      "type": "theorem_or_context_dependency"
+    },
+    {
+      "source": 553,
+      "target": 850,
+      "role": "actual fixed-window projections",
+      "type": "theorem_or_context_dependency"
+    },
+    {
+      "source": 850,
+      "target": 854,
+      "role": "fixed blocks, empty mask and conductor normalization",
+      "type": "theorem_or_context_dependency"
+    },
+    {
+      "source": 845,
+      "target": 853,
+      "role": "p17 exhaustion of the other blocks in the same source chart",
+      "type": "certificate_scope_dependency"
+    },
+    {
+      "source": 839,
+      "target": 853,
+      "role": "operative p17 script",
+      "type": "replay_input"
+    },
+    {
+      "source": 833,
+      "target": 853,
+      "role": "operative p16 script",
+      "type": "replay_input"
+    },
+    {
+      "source": 823,
+      "target": 853,
+      "role": "operative p15 script",
+      "type": "replay_input"
+    },
+    {
+      "source": 771,
+      "target": 853,
+      "role": "frozen arithmetic stack",
+      "type": "replay_input"
+    },
+    {
+      "source": 756,
+      "target": 771,
+      "role": "stack script",
+      "type": "replay_input"
+    },
+    {
+      "source": 205,
+      "target": 771,
+      "role": "stack seed and data",
+      "type": "replay_input"
+    }
+  ],
+  "git_ancestry": "No ancestry inferred from the mathematical or input edges; see base_sha in the PR metadata."
+}

@@ -1,0 +1,103 @@
+{
+  "1023": {
+    "literal_interval_length": 1978330,
+    "block_lengths_new_control": [
+      8,
+      16,
+      32
+    ],
+    "successful_product_gcd_equals_n": 1022117,
+    "nonunit_batch_split_factor": 13
+  },
+  "1021-1040": {
+    "projective_cases": 133,
+    "admissible_rays_by_key": [
+      11,
+      11
+    ],
+    "common_ray": [
+      [
+        1,
+        2,
+        9
+      ]
+    ],
+    "weaker_shift_fifth_coefficient": 1771561,
+    "exact_Newton_nodes": 126
+  },
+  "1032": {
+    "signed_endpoint_windows_tested": 105,
+    "true_window_weight": 63,
+    "product_of_axis_sums": 48
+  },
+  "1051": {
+    "group_periods": [
+      40500,
+      96577,
+      77,
+      33263,
+      82861,
+      190747
+    ],
+    "tail_windows": [
+      [
+        296141150727,
+        296141150855,
+        0
+      ],
+      [
+        296141150726,
+        296141150854,
+        0
+      ]
+    ],
+    "tail_width": 129
+  },
+  "1058": {
+    "quadratic_control_counts": [
+      11,
+      22,
+      0
+    ],
+    "balanced_charts": 154,
+    "all_live_charts": 11,
+    "new": 772817013321766815891833823422186334025,
+    "covered": 209,
+    "total": 211,
+    "covered_subtotal": 896467735453249506434527235169736147469,
+    "fourth_degree_charts_open": 2
+  },
+  "1059": {
+    "literal_widths": [
+      7403528771379,
+      7403528771378
+    ],
+    "visits_independent_complete_count": [
+      7087091532,
+      7087089813
+    ],
+    "full_scan_square_tests_from_pinned_receipt": [
+      35524287,
+      35530073
+    ],
+    "full_scan_roots_from_pinned_receipt": 0,
+    "new_tail_windows_and_three_shards": [
+      [
+        7403528763186,
+        7403528771378,
+        7,
+        2,
+        2,
+        3
+      ],
+      [
+        7403528763185,
+        7403528771377,
+        5,
+        2,
+        2,
+        1
+      ]
+    ]
+  }
+}

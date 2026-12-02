@@ -1,0 +1,173 @@
+{
+  "stages": {
+    "972-key5": {
+      "command": [
+        "timeout",
+        "260s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "p13_atlas.py",
+        "inputs/771",
+        "5"
+      ],
+      "exit_code": 0,
+      "seconds": 100.622,
+      "output": "receipts/972-key5.stdout",
+      "sha256": "2d092562d36605321240233b77d94a4aca8d65ec5542bb45e48b93382e41ac42",
+      "lines": 18
+    },
+    "1106-key5": {
+      "command": [
+        "timeout",
+        "440s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "p14_blocks.py",
+        "inputs/k51.py",
+        "inputs/k50_batch.py",
+        "inputs/k50_979_pinned.py",
+        "inputs/771",
+        "inputs/raw_k51.py",
+        "5"
+      ],
+      "exit_code": 0,
+      "seconds": 170.594,
+      "output": "receipts/1106-key5.stdout",
+      "sha256": "79c53c3e42f698269a41ce7606271eaad1fdff8b154d0604bcd4c99a993fd09c"
+    },
+    "ambient": {
+      "command": [
+        "timeout",
+        "300s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "ambient_probe.py",
+        "inputs/partition14.py",
+        "inputs/lift15_four.py",
+        "inputs/raw_k51.py",
+        "inputs/771"
+      ],
+      "exit_code": 0,
+      "seconds": 262.563,
+      "output": "receipts/ambient.stdout",
+      "sha256": "f1e65d7b4dd121710767fc64ae253b9739a57f5bfa51763ecf85c728b0c9b6e9"
+    },
+    "1134-unmodified": {
+      "command": [
+        "timeout",
+        "620s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/1134/verify.py",
+        "inputs/partition14.py",
+        "inputs/lift15_four.py",
+        "inputs/raw_k51.py",
+        "inputs/771"
+      ],
+      "exit_code": 124,
+      "seconds": 620.01,
+      "output": "receipts/1134-unmodified.stdout",
+      "sha256": "5c6957fcce8b9fa33852eff5af88236de022887533b21fb59b39e29fe428ff3b",
+      "lines": 167
+    },
+    "1134-resume": {
+      "command": [
+        "timeout",
+        "480s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "resume_1134.py",
+        "receipts/1134-unmodified.stdout",
+        "inputs/partition14.py",
+        "inputs/lift15_four.py",
+        "inputs/raw_k51.py",
+        "inputs/771"
+      ],
+      "exit_code": 0,
+      "seconds": 362.063,
+      "output": "receipts/1134-resume.stdout",
+      "sha256": "8a86fa64ceac4aba29df9224797cd556f94a3e4aef575f5770603a375d4a09f4"
+    },
+    "1134": {
+      "mode": "byte-identical assembly from unmodified checkpoint and resumed frozen arithmetic",
+      "exit_code": 0,
+      "output": "receipts/1134.stdout",
+      "sha256": "f60964f13588558edd01130674780ea7e81f737e9f07c5ef14fe6f5c5b0c02dd",
+      "stage_receipts": [
+        "receipts/1134-unmodified-run.json",
+        "receipts/1134-resume-run.json"
+      ],
+      "components": [
+        "receipts/1134-prefix.stdout",
+        "receipts/1134-resume.stdout"
+      ],
+      "complete_fast_prefix": 158,
+      "complete_fast_resumed": 31
+    },
+    "portable_checker": {
+      "command": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "check.py"
+      ],
+      "exit_code": 0,
+      "seconds": 2.948,
+      "output": "receipts/check.stdout",
+      "sha256": "e23a6469b52da8eed4b780bf70a425e47ca8d0dfcfb03d4f477e5006abedf357"
+    }
+  },
+  "recovered_wrapper_diagnostics": {
+    "ambient": {
+      "command": [
+        "timeout",
+        "300s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "ambient_probe.py",
+        "inputs/partition14.py",
+        "inputs/lift15_four.py",
+        "inputs/raw_k51.py",
+        "inputs/771"
+      ],
+      "exit_code": 1,
+      "seconds": 0.046,
+      "output": "receipts/ambient-initial.stdout",
+      "sha256": "e5e97f065d3847faece4ddb5c3fa69e77940a28934e7301bebc209b87f85164c"
+    },
+    "1106": {
+      "command": [
+        "timeout",
+        "440s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "p14_blocks.py",
+        "inputs/k51.py",
+        "inputs/k50_batch.py",
+        "inputs/k50_979_pinned.py",
+        "inputs/771",
+        "inputs/raw_k51.py",
+        "5"
+      ],
+      "exit_code": 1,
+      "seconds": 13.024,
+      "output": "receipts/1106-initial.stdout",
+      "sha256": "f80cd773f7d90ef1530b3f964f4001c47d717335b363daa8b4f5034c60132507"
+    }
+  }
+}

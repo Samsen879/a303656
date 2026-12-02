@@ -1,0 +1,136 @@
+{
+  "913": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/913/verify.py"
+    ],
+    "wall_seconds": 0.0564,
+    "exit_code": 0,
+    "stdout_sha256": "ffa895b84884d0c9fc0f86478e098cdfcd9b2262baed220ab744103879edb53a",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "914": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/914/verify.py"
+    ],
+    "wall_seconds": 0.0445,
+    "exit_code": 0,
+    "stdout_sha256": "4283abacac9d71b858a8c7df87502176c3cc80c81f186477f45e208bd774eddd",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "915": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/915/verify.py"
+    ],
+    "wall_seconds": 0.3101,
+    "exit_code": 0,
+    "stdout_sha256": "9fd5634649842b2076ea224eab5fe24968c5bc7cfa52c97ad7c51ddfe7f02b08",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "916": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/916/verify.py"
+    ],
+    "wall_seconds": 0.0429,
+    "exit_code": 0,
+    "stdout_sha256": "7a5c1e5817ee2b5058f1730942a8fcf6a4c2f6df057edf426bb14011719c77fa",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "917": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/917/verify.py"
+    ],
+    "wall_seconds": 0.0374,
+    "exit_code": 0,
+    "stdout_sha256": "7346ff92fd4bba6e976f52c92f9005173e0255f9c8f6ea7a9aca8094041f64eb",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "918": {
+    "argv": [
+      "node",
+      "sources/918/verify.js"
+    ],
+    "wall_seconds": 0.1485,
+    "exit_code": 0,
+    "stdout_sha256": "49853ad62fac28144020cf2c12b2f913cee99ec7c926dbe54506cf67d0c2c275",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "919": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/919/verify.py"
+    ],
+    "wall_seconds": 0.0346,
+    "exit_code": 0,
+    "stdout_sha256": "9a0b1cd965f075f23bab0a1c112445097b29cf9054d31059af48565eb8ff3327",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "920": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/920/verify.py"
+    ],
+    "wall_seconds": 0.0869,
+    "exit_code": 0,
+    "stdout_sha256": "a4ca868b45a53fca3457085f8f8aef58cf893c6e3606896a83efffa66ce841f9",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "921": {
+    "argv": [
+      "node",
+      "sources/921/verify.js"
+    ],
+    "wall_seconds": 0.1495,
+    "exit_code": 0,
+    "stdout_sha256": "eda3748913b1a43bc6af4c0e51816c6ef003feed7a296959cbb494c4b4e91e21",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "922": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/922/verify.py"
+    ],
+    "wall_seconds": 0.0459,
+    "exit_code": 0,
+    "stdout_sha256": "5abbdf83db0bb43b9a15fc5954366a6ed989a671478494ed2becadd02d08d6ad",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "923": {
+    "argv": [
+      "node",
+      "sources/923/verify.js"
+    ],
+    "wall_seconds": 0.1427,
+    "exit_code": 0,
+    "stdout_sha256": "3f1d9f901f49e8252eca35441ab72d7c87ddeff9910ee6dad948284e31c4764d",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

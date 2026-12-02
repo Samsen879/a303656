@@ -1,0 +1,537 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline": {
+    "pr": 787,
+    "head": "3dfbe5baca3f7497d6eb182a8394b3795621aa61",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "blob": "641b003afebf2ede7758373a1faafa7d47519b11",
+    "file": "sources/787/FOLLOWUP.md"
+  },
+  "prs": {
+    "787": {
+      "number": 787,
+      "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+      "head_sha": "3dfbe5baca3f7497d6eb182a8394b3795621aa61",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/research-index/FOLLOWUP.md"
+      ]
+    },
+    "913": {
+      "number": 913,
+      "title": "Bound opaque interval-product recovery for the rank-seven CM gcd",
+      "head_sha": "e7676482a0daca6adf46c9a30475d50925d53c8d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/rank7-cm-opaque-product-oracle/README.md",
+        "analysis/rank7-cm-opaque-product-oracle/verify.py"
+      ]
+    },
+    "914": {
+      "number": 914,
+      "title": "Save a power on the native Type II single-prime conductor band",
+      "head_sha": "61a00c1c4edd55893193ae9156985c3965232a97",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-typeii-signed-prime-conductor/README.md",
+        "analysis/native-typeii-signed-prime-conductor/verify.py"
+      ]
+    },
+    "915": {
+      "number": 915,
+      "title": "Cover the native critical turning sector with an inverse ribbon",
+      "head_sha": "eafc99115c2e467bd60de469168f395c89c525a8",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-critical-inverse-turning-ribbon/README.md",
+        "analysis/native-critical-inverse-turning-ribbon/verify.py"
+      ]
+    },
+    "916": {
+      "number": 916,
+      "title": "Prove a fixed-polynomial probe obstruction at rank seven",
+      "head_sha": "6b537c1b4ad26e7051bcbb4db81ad327922feb38",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/rank7-fixed-polynomial-probe-obstruction/README.md",
+        "analysis/rank7-fixed-polynomial-probe-obstruction/verify.py"
+      ]
+    },
+    "917": {
+      "number": 917,
+      "title": "Cancel the two same-side Type II conductor classes",
+      "head_sha": "4a4fd91a89c391be6d1de9109cd5077cae4b85f7",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-typeii-same-side-conductors/README.md",
+        "analysis/native-typeii-same-side-conductors/verify.py"
+      ]
+    },
+    "918": {
+      "number": 918,
+      "title": "Reduce cross-side Type II conductors to a moving divisibility core",
+      "head_sha": "2bc8645c712d03771c1b1eb48c82814ae0cd8161",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-typeii-crossside-ramanujan-core/README.md",
+        "analysis/native-typeii-crossside-ramanujan-core/verify.js"
+      ]
+    },
+    "919": {
+      "number": 919,
+      "title": "Reduce rank seven to a primitive perpendicular lattice and exact recovery",
+      "head_sha": "7030ca37553e10a14faeb928372a5ae3d5b11f4a",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/rank7-perpendicular-gauss-descent/README.md",
+        "analysis/rank7-perpendicular-gauss-descent/verify.py"
+      ]
+    },
+    "920": {
+      "number": 920,
+      "title": "Bound inverse-cycle occupancy and isolate the native center candidate",
+      "head_sha": "da2aa13c8906b22bbd6a741616962c40fbf35959",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-critical-inverse-cycle-center/README.md",
+        "analysis/native-critical-inverse-cycle-center/verify.py"
+      ]
+    },
+    "921": {
+      "number": 921,
+      "title": "Truncate the large-gcd tail in native cross-side Type II",
+      "head_sha": "fb37ed015fd0fa81bd0ef1aaa0578994229efb38",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-typeii-crossside-gcd-tail/README.md",
+        "analysis/native-typeii-crossside-gcd-tail/verify.js"
+      ]
+    },
+    "922": {
+      "number": 922,
+      "title": "Relate the three rank-seven lattice forms by exact ideal neighbors",
+      "head_sha": "c970a36f2a4373fbaeaec74ec1b3ccd52dcff7c3",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/rank7-perpendicular-ideal-neighbors/README.md",
+        "analysis/rank7-perpendicular-ideal-neighbors/verify.py"
+      ]
+    },
+    "923": {
+      "number": 923,
+      "title": "Remove short-ratio neighborhoods in native small-gcd Type II",
+      "head_sha": "e78579107e389aa2d651c006eb9161374a227103",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-typeii-small-gcd-near-ratios/README.md",
+        "analysis/native-typeii-small-gcd-near-ratios/verify.js"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "pr": 787,
+      "head": "3dfbe5baca3f7497d6eb182a8394b3795621aa61",
+      "path": "analysis/research-index/FOLLOWUP.md",
+      "blob": "641b003afebf2ede7758373a1faafa7d47519b11",
+      "file": "sources/787/FOLLOWUP.md"
+    },
+    {
+      "pr": 913,
+      "head": "e7676482a0daca6adf46c9a30475d50925d53c8d",
+      "path": "analysis/rank7-cm-opaque-product-oracle/README.md",
+      "blob": "8ebe8021738217918d45a7012df812959884696b",
+      "file": "sources/913/README.md"
+    },
+    {
+      "pr": 913,
+      "head": "e7676482a0daca6adf46c9a30475d50925d53c8d",
+      "path": "analysis/rank7-cm-opaque-product-oracle/verify.py",
+      "blob": "2c33c0eec42f3e7a66aec1ab0b5e54198a043f48",
+      "file": "sources/913/verify.py"
+    },
+    {
+      "pr": 914,
+      "head": "61a00c1c4edd55893193ae9156985c3965232a97",
+      "path": "analysis/native-typeii-signed-prime-conductor/README.md",
+      "blob": "a9942da3da0f013d23e3032b8395c6fa69761fe4",
+      "file": "sources/914/README.md"
+    },
+    {
+      "pr": 914,
+      "head": "61a00c1c4edd55893193ae9156985c3965232a97",
+      "path": "analysis/native-typeii-signed-prime-conductor/verify.py",
+      "blob": "0de54c5722bdc61aec19aa6a994114dc5d155417",
+      "file": "sources/914/verify.py"
+    },
+    {
+      "pr": 915,
+      "head": "eafc99115c2e467bd60de469168f395c89c525a8",
+      "path": "analysis/native-critical-inverse-turning-ribbon/README.md",
+      "blob": "bd2acbdc058b8f2e8b332433232067c3be97bb5e",
+      "file": "sources/915/README.md"
+    },
+    {
+      "pr": 915,
+      "head": "eafc99115c2e467bd60de469168f395c89c525a8",
+      "path": "analysis/native-critical-inverse-turning-ribbon/verify.py",
+      "blob": "04863c78c145958462c428f25152fbc33c4abe96",
+      "file": "sources/915/verify.py"
+    },
+    {
+      "pr": 916,
+      "head": "6b537c1b4ad26e7051bcbb4db81ad327922feb38",
+      "path": "analysis/rank7-fixed-polynomial-probe-obstruction/README.md",
+      "blob": "c751baf12b6f3b4cc893b6abc4d77edf7b0bb69e",
+      "file": "sources/916/README.md"
+    },
+    {
+      "pr": 916,
+      "head": "6b537c1b4ad26e7051bcbb4db81ad327922feb38",
+      "path": "analysis/rank7-fixed-polynomial-probe-obstruction/verify.py",
+      "blob": "70a2a9257a0a9b717649009a80e46572d54a8369",
+      "file": "sources/916/verify.py"
+    },
+    {
+      "pr": 917,
+      "head": "4a4fd91a89c391be6d1de9109cd5077cae4b85f7",
+      "path": "analysis/native-typeii-same-side-conductors/README.md",
+      "blob": "5f774c2d2e4a53e0a1af3496fa10229545dce35a",
+      "file": "sources/917/README.md"
+    },
+    {
+      "pr": 917,
+      "head": "4a4fd91a89c391be6d1de9109cd5077cae4b85f7",
+      "path": "analysis/native-typeii-same-side-conductors/verify.py",
+      "blob": "731cce7be7f63bc326c975c17ccfda02cc994c7e",
+      "file": "sources/917/verify.py"
+    },
+    {
+      "pr": 918,
+      "head": "2bc8645c712d03771c1b1eb48c82814ae0cd8161",
+      "path": "analysis/native-typeii-crossside-ramanujan-core/README.md",
+      "blob": "1eb8b7971b0139581717043d271d2f2c3fcebf4c",
+      "file": "sources/918/README.md"
+    },
+    {
+      "pr": 918,
+      "head": "2bc8645c712d03771c1b1eb48c82814ae0cd8161",
+      "path": "analysis/native-typeii-crossside-ramanujan-core/verify.js",
+      "blob": "0836195b042d019a86868056b582b34e2ad7fd23",
+      "file": "sources/918/verify.js"
+    },
+    {
+      "pr": 919,
+      "head": "7030ca37553e10a14faeb928372a5ae3d5b11f4a",
+      "path": "analysis/rank7-perpendicular-gauss-descent/README.md",
+      "blob": "97ef62f1880b4f68d48b56a79b6c0e04258a459d",
+      "file": "sources/919/README.md"
+    },
+    {
+      "pr": 919,
+      "head": "7030ca37553e10a14faeb928372a5ae3d5b11f4a",
+      "path": "analysis/rank7-perpendicular-gauss-descent/verify.py",
+      "blob": "d2d0cc5c63409f4670f57511d29f149944cc0798",
+      "file": "sources/919/verify.py"
+    },
+    {
+      "pr": 920,
+      "head": "da2aa13c8906b22bbd6a741616962c40fbf35959",
+      "path": "analysis/native-critical-inverse-cycle-center/README.md",
+      "blob": "ce3c3974ff66387a781354c2a5d92487f1e588db",
+      "file": "sources/920/README.md"
+    },
+    {
+      "pr": 920,
+      "head": "da2aa13c8906b22bbd6a741616962c40fbf35959",
+      "path": "analysis/native-critical-inverse-cycle-center/verify.py",
+      "blob": "38b6fae8aa221239a261d96f544e2bebf7a799e1",
+      "file": "sources/920/verify.py"
+    },
+    {
+      "pr": 921,
+      "head": "fb37ed015fd0fa81bd0ef1aaa0578994229efb38",
+      "path": "analysis/native-typeii-crossside-gcd-tail/README.md",
+      "blob": "33d1dd65e3f477ae23bf5f71a492aeff034d9936",
+      "file": "sources/921/README.md"
+    },
+    {
+      "pr": 921,
+      "head": "fb37ed015fd0fa81bd0ef1aaa0578994229efb38",
+      "path": "analysis/native-typeii-crossside-gcd-tail/verify.js",
+      "blob": "a3c2a3d2c849f6c441fc42d72fc27365fbbdebec",
+      "file": "sources/921/verify.js"
+    },
+    {
+      "pr": 922,
+      "head": "c970a36f2a4373fbaeaec74ec1b3ccd52dcff7c3",
+      "path": "analysis/rank7-perpendicular-ideal-neighbors/README.md",
+      "blob": "dc99a82869c0f5db7c0043ee86dc236ff1d2febb",
+      "file": "sources/922/README.md"
+    },
+    {
+      "pr": 922,
+      "head": "c970a36f2a4373fbaeaec74ec1b3ccd52dcff7c3",
+      "path": "analysis/rank7-perpendicular-ideal-neighbors/verify.py",
+      "blob": "33c30190db823d079d288392f110081bd4bc0998",
+      "file": "sources/922/verify.py"
+    },
+    {
+      "pr": 923,
+      "head": "e78579107e389aa2d651c006eb9161374a227103",
+      "path": "analysis/native-typeii-small-gcd-near-ratios/README.md",
+      "blob": "03e30288e22e56f22879f01b1709e0215392f6c7",
+      "file": "sources/923/README.md"
+    },
+    {
+      "pr": 923,
+      "head": "e78579107e389aa2d651c006eb9161374a227103",
+      "path": "analysis/native-typeii-small-gcd-near-ratios/verify.js",
+      "blob": "e940566e52fa6ebcf844037627a33fbb46c5bf4c",
+      "file": "sources/923/verify.js"
+    }
+  ],
+  "upstream": [
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+      "file": "sources/367/README.md"
+    },
+    {
+      "pr": 553,
+      "head": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+      "path": "analysis/native-boolean-pair-sieve-pi-gap/README.md",
+      "blob": "079cabbcc4ced68809462225839fc6199dcd8245",
+      "file": "sources/553/README.md"
+    },
+    {
+      "pr": 893,
+      "head": "27a293fbf6c93156a04ee8bd463256dd2e6d6041",
+      "path": "analysis/index14_j9_first_key_census_and_new_chart/README.md",
+      "blob": "bec7187e1456329570686cf02c16f207fbd77959",
+      "file": "sources/893/README.md"
+    },
+    {
+      "pr": 902,
+      "head": "46a970c949327c1e1900a1e2fa76de0a86630e37",
+      "path": "analysis/native-critical-disk-depth-two/README.md",
+      "blob": "05a5436db2860dd37f4a088994b3f99a994a0bd0",
+      "file": "sources/902/README.md"
+    },
+    {
+      "pr": 904,
+      "head": "b104f90079583f5938be54cfdcc466180ce4da17",
+      "path": "analysis/native-critical-affine-floor-filter/README.md",
+      "blob": "a9a651b1337aa7c0851ad1f05b6de289c477dcf7",
+      "file": "sources/904/README.md"
+    },
+    {
+      "pr": 905,
+      "head": "8cacc0a12caa83314eb35ae5bfcd79ba35edf794",
+      "path": "analysis/native-typeii-long-gap-completion/README.md",
+      "blob": "9200b07b97e206777cf73bc2eac3bef4f0e92389",
+      "file": "sources/905/README.md"
+    },
+    {
+      "pr": 908,
+      "head": "dd2573a33a30138724ac09d7a2464956559a0cd4",
+      "path": "analysis/native-label-gram-completion-obstruction/README.md",
+      "blob": "d6259ba8c82aeeb1debc00a8d9565efc72a714ee",
+      "file": "sources/908/README.md"
+    },
+    {
+      "pr": 910,
+      "head": "a2d452f12f959b5911b5c52aa5fa4b0de6119160",
+      "path": "analysis/rank7-prime-blind-unsaturated-cm-gcd/README.md",
+      "blob": "e587a6350792f2b496858139f743718fd1df24cb",
+      "file": "sources/910/README.md"
+    },
+    {
+      "pr": 911,
+      "head": "549e015bfe61841ce75a34c28cef4d4053707cd0",
+      "path": "analysis/index14-j9-eleven-chart-p16/README.md",
+      "blob": "f30aba4295c8a00ee902382faa6291e751dfcbed",
+      "file": "sources/911/README.md"
+    },
+    {
+      "pr": 912,
+      "head": "d9f0771e2860a6e33eee47b928a7a8706519fb07",
+      "path": "analysis/native-critical-quotient-ribbon/README.md",
+      "blob": "793612c54d299b3baa7f30b9a44799cc94d11ba4",
+      "file": "sources/912/README.md"
+    },
+    {
+      "pr": 787,
+      "head": "3dfbe5baca3f7497d6eb182a8394b3795621aa61",
+      "path": "analysis/research-index/README.md",
+      "blob": "a369d3176ad602b6c75ac713820838a66c00265d",
+      "file": "sources/787/initial-index.md"
+    },
+    {
+      "pr": 787,
+      "head": "3dfbe5baca3f7497d6eb182a8394b3795621aa61",
+      "path": "analysis/research-index/wave-02/README.md",
+      "blob": "d12947baf7729d7711b23ed2fcc0c6a66eb7a434",
+      "file": "sources/787/wave-02.md"
+    },
+    {
+      "pr": 787,
+      "head": "3dfbe5baca3f7497d6eb182a8394b3795621aa61",
+      "path": "analysis/research-index/wave-03/README.md",
+      "blob": "dbc555c0cd3a766e5ffa28df603ae5f1b491b802",
+      "file": "sources/787/wave-03.md"
+    },
+    {
+      "pr": 787,
+      "head": "3dfbe5baca3f7497d6eb182a8394b3795621aa61",
+      "path": "analysis/research-index/wave-12/README.md",
+      "blob": "c3227e84900f12d8dbe462af23682de373fbcae6",
+      "file": "sources/787/wave-12.md"
+    },
+    {
+      "pr": 911,
+      "head": "549e015bfe61841ce75a34c28cef4d4053707cd0",
+      "path": "analysis/index14-j9-eleven-chart-p16/family16_j9.out",
+      "file": "sources/911/family16_j9.out",
+      "blob": "946005289f1119f5aaa053997c88562b03205d5b"
+    }
+  ],
+  "edges": [
+    {
+      "source": 910,
+      "target": 913,
+      "role": "same binomial numerator and unsaturated gcd"
+    },
+    {
+      "source": 553,
+      "target": 914,
+      "role": "original label and cutoff conventions"
+    },
+    {
+      "source": 905,
+      "target": 914,
+      "role": "long-gap residue and weights"
+    },
+    {
+      "source": 908,
+      "target": 914,
+      "role": "absolute completion comparison"
+    },
+    {
+      "source": 904,
+      "target": 915,
+      "role": "affine residue lifts"
+    },
+    {
+      "source": 912,
+      "target": 915,
+      "role": "complementary direct ribbon"
+    },
+    {
+      "source": 902,
+      "target": 920,
+      "role": "depth-two signed uniqueness"
+    },
+    {
+      "source": 915,
+      "target": 920,
+      "role": "inverse ribbon and affine unit"
+    },
+    {
+      "source": 905,
+      "target": 917,
+      "role": "same original weighted hard band"
+    },
+    {
+      "source": 914,
+      "target": 917,
+      "role": "four-prime CRT and matched interior window"
+    },
+    {
+      "source": 914,
+      "target": 918,
+      "role": "interior window"
+    },
+    {
+      "source": 917,
+      "target": 918,
+      "role": "same-side comparison"
+    },
+    {
+      "source": 918,
+      "target": 921,
+      "role": "two moving divisibility reads"
+    },
+    {
+      "source": 914,
+      "target": 923,
+      "role": "representative exponent box"
+    },
+    {
+      "source": 921,
+      "target": 923,
+      "role": "small gcd and its exact sign"
+    },
+    {
+      "source": 919,
+      "target": 922,
+      "role": "factor-free square-direction recovery and same literal lattices"
+    },
+    {
+      "source": 893,
+      "target": 911,
+      "role": "211-chart denominator and named p13 key"
+    }
+  ],
+  "edge_scope": "Proof, replay, and scope relations; no Git ancestry inference."
+}

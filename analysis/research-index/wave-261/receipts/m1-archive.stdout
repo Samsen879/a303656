@@ -1,0 +1,32 @@
+M1 archive: 136 manifest entries and exact inventory verified.
+PASS: 511 independent coefficient-partition pairs, 16165600 literal outcome combinations, at least 2 survivors in every case
+DONE: 114 eligibility patterns, 216 slices, 3220063 physical addresses, original first-max selector
+PASS verify_m1_s70.py
+component ceilings: [388487, 202535219, 1, 1288830, 800156, 560172810, 1]
+total payment ticks: 765185499 ; strict cap / 10^18: 224202350191909
+cstar = 5355177/1000000 ; t = 33920/48196593
+Frozen conservative strict cap / 10^18: 224202350191918
+PASS: every real X >= 2^(2^70), actual integer denominator.
+PASS agent_tail_new/verify_filtered_s70_candidate.py
+PASS: exact scalar assembly for independently audited s70 theorem
+Z= 350488137400481480704 H3= 9216000000 H5= 7744000000 eta= 99/100 w= 53/500
+component upward ticks: [388487, 202535219, 9, 1288830, 800156, 560172810, 1]
+total ticks= 765185508 strict cap ticks= 224202350191918
+cstar= 5355177/1000000 ; t= 33920/48196593
+inert mass lower> 13.140744562088214 Euler inflation bound< 0.003483278182230958
+PASS root_audit/check_cube_and_physical.py
+PASS root_audit/verify_sixth_moment.py
+PASS: independent coupon probabilities, pencil convolution, 511 direct-outcome cubes.
+PASS: literal mod-8 kappa and authenticated complete physical selector.
+M6 < 471/200; H6 < 403/5000; K6 < 19/100; Holder coefficient <137/20.
+Display only: 2.3548296135276265 0.08054196451257703 0.18966260316590758
+PASS agent_audit/verify_k11.py
+511 exact cube cases; 701 inert moves / 1914 primes; physical selector hash matches.
+M11 < 11067/50; H11 < 12683/500000; K11 < 1123/200 = 5.615.
+display only: {'M11': 221.3396297605264, 'H11': 0.025365258851428103, 'K11': 5.614337002955011}
+PASS agent_audit/verify_low_lifting_independent.py
+PASS root_weighted/verify_binned_inert_mass.py
+PASS root_weighted/verify_sparse_inert.py
+PASS agent_raw/verify_ap_main.py
+PASS agent_audit/source166/independent_extension35803_check.py
+Verified actual order and geometry rows: 3802

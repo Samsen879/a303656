@@ -1,0 +1,20 @@
+{
+  "id": "pr-1532",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/pr-1532/verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.053865,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1532.stdout",
+    "sha256": "761eba0e0bc00ecddea61828c5489616e2732b91501e87a8bab7e0d962ba6486"
+  },
+  "stderr": {
+    "path": "receipts/pr-1532.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

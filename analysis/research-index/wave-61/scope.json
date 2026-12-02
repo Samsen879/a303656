@@ -1,0 +1,145 @@
+{
+  "index_anchor": "4c33247ef8a2e7b1a824e472e68ed5276cec4112",
+  "pr_heads": {
+    "213": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+    "367": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+    "1202": "24b98b4009dd3ce32e7c61235ccdedc3be0b14dc",
+    "1236": "eda2fd017a7c981d1f031e34a9ff9a67806f0e42",
+    "1237": "8506bd5f8d2c616d6337f5b4c686f6c5b01eac12",
+    "1238": "2d68c40254f8ef809f2a524f742b5204527db109",
+    "1239": "f41e4ffa9c6e33febf2b1702a78852456dc6ebb2",
+    "1243": "d7a64e621292069cc73e7f5e248059626cbb3fe7"
+  },
+  "dependencies": [
+    {
+      "from": 1236,
+      "to": 1238,
+      "kind": "mathematical",
+      "role": "incoming integer Pell progression, four gates and 103 replacement"
+    },
+    {
+      "from": 213,
+      "to": 1238,
+      "kind": "fixed_input",
+      "role": "original 47-row panel, exactly copied verify_nine.py"
+    },
+    {
+      "from": 367,
+      "to": 1239,
+      "kind": "mathematical",
+      "role": "original protected phases and axis periods"
+    },
+    {
+      "from": 1202,
+      "to": 1239,
+      "kind": "mathematical",
+      "role": "private digit block method"
+    },
+    {
+      "from": 1237,
+      "to": 1239,
+      "kind": "comparison",
+      "role": "finite width 2 at 631 does not generalize"
+    },
+    {
+      "from": 1239,
+      "to": 1243,
+      "kind": "mathematical",
+      "role": "first axis cyclotomic order family"
+    },
+    {
+      "from": 367,
+      "to": 1243,
+      "kind": "mathematical",
+      "role": "original seed and common Haar readouts"
+    }
+  ],
+  "git_compare": [
+    {
+      "base_pr": 1236,
+      "head_pr": 1238,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1237,
+      "head_pr": 1239,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1202,
+      "head_pr": 1239,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1239,
+      "head_pr": 1243,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "claims": {
+    "1238": {
+      "status": "complete finite frozen replay and independently checked original orbit root intersections, two common progressions and all 40 final higher residue values",
+      "original_assigned_large_rows": 24,
+      "absent_mod_p_incoming": 17,
+      "original_joint_max": 30,
+      "final_joint_verified": 33,
+      "negative_rows_total": 47,
+      "original_small_count": 23,
+      "replacements": 3,
+      "scope": "only incoming #1236 progression for original assignment upper bound",
+      "open": [
+        "remaining 14 negative rows",
+        "full H=91 witness"
+      ]
+    },
+    "1239": {
+      "status": "infinite explicit theorem with full finite CRT replay and independent controls",
+      "ordinary_reader_treewidth": "unbounded after identical reader merging",
+      "selected_chain_fiber_survival_lower": "1/2",
+      "selected_chain_step_capacity": "1/3",
+      "finite_native_fiber": "41/81",
+      "global_retained_panel_survival_proved": false
+    },
+    "1243": {
+      "status": "infinite explicit selected-family theorem with full frozen and independent finite bridge replay",
+      "two_chain_survival": "1/3",
+      "two_chain_tail": "3^-K/2+7^-J/6",
+      "with_379_bridge_survival": "4/21 on each original live seed fiber",
+      "finite_grid": {
+        "initial": 63,
+        "after_head": 48,
+        "after_bridge": 42,
+        "first_axis_support": 8,
+        "second_axis_support": 6,
+        "nonproduct_minor_rank": 2
+      },
+      "fixed_opposite_axis_exact_interface": false,
+      "global_retained_panel_entry_proved": false,
+      "integer_transfer_proved": false
+    }
+  },
+  "priority_evidence_scope": "Inherited unchanged for #367, #356, #693 and #765–774.",
+  "best": {
+    "historical_367": {
+      "overall_numerator": 224885250841757,
+      "every_mod216_slice_numerator": 227577731963248
+    },
+    "inherited_1185": {
+      "overall_numerator": 224883775765992,
+      "every_mod216_slice_numerator": 227576280560369
+    },
+    "denominator": "1000000000000000000"
+  }
+}

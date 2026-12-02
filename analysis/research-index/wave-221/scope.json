@@ -1,0 +1,133 @@
+{
+  "audited_heads": [
+    {
+      "number": 2051,
+      "head_sha": "55e8b00501e8eb2b19574bd2230adad2ad864f74",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1943,
+      "head": "3106122a8e988b667a530abf5bb04967ee6ed72a"
+    }
+  ],
+  "input_scope": "three exact proof and control texts supplied inline in Wave 221; no separate repository head assigned",
+  "proof_edges": [
+    [
+      2051,
+      "numeric_panel",
+      "ascending-prime blocking criterion"
+    ],
+    [
+      2051,
+      "projected_orders",
+      "period-one reduction and literal addresses"
+    ],
+    [
+      "projected_orders",
+      "primitive_carry",
+      "exact trace identity and projected order"
+    ]
+  ],
+  "fixed_input_edges": [
+    [
+      1943,
+      2051,
+      "protected orbit fixture"
+    ],
+    [
+      1943,
+      "annex",
+      "same frozen parameters and original W"
+    ]
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "record_head_refs": [
+    {
+      "pr": 1529,
+      "head": "dde725a74d7c85258f0a086ea28888298dd135af"
+    },
+    {
+      "pr": 1629,
+      "head": "f1834f55f37f11fee90d809ce113af5555fb6618"
+    }
+  ],
+  "prior_rank_7": {
+    "necessary_min_D_v2": 9,
+    "residual_factor": "Y^2+Y+1",
+    "root_field": "unramified quadratic over Q_2",
+    "ordinate_v2": 3,
+    "scope": "same genuine support hypotheses"
+  },
+  "historical_five_row_inventory": 22,
+  "pending_prior": {
+    "1966": [
+      "uniform weighted gap tail",
+      "endpoint shoulder estimates"
+    ]
+  },
+  "results": {
+    "numeric_panel": {
+      "cutoff_inclusive": 65000,
+      "eligible": 1599,
+      "wieferich": [
+        191
+      ],
+      "blocking_primes": 0
+    },
+    "projected_orders": {
+      "orders": 110,
+      "prime_power_orders": 95,
+      "orders_le_128": 43,
+      "prime_cutoff": null,
+      "pre_address_gcd_nontrivial": 29,
+      "max_resultant_bits": 139692,
+      "scope": "period-one inert exclusions; test also covers every unremoved prime"
+    },
+    "primitive_carry": {
+      "scope": "arbitrary exact odd projected order above 1",
+      "nonsplit_11_divisible_orders": "inactive at period one",
+      "native_composite_control": {
+        "p": 20493839,
+        "j": 10246919,
+        "t": 146563283902348,
+        "b": 1,
+        "h": 1,
+        "v_p_W": 2
+      }
+    },
+    "tail": {
+      "status": "conditional only",
+      "already_blocked_branch_sampling": "uniform unused digits",
+      "profinite_completion": false,
+      "literal_tenth": false
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "preceding_local_seal": "bf3f20637346b3c24268c7d3ab3deb45b8f364a7",
+  "heads": {
+    "2507": "3f702277185513c023eb7eab32cca9c040d5a4c7",
+    "2508": "2e7ee2d2978d25c82f12a9fa9e5a7e09b82481cf",
+    "2509": "0f080d6ce18fb7edbc9380570bb4479024c2e6aa"
+  },
+  "upstream_pins": {
+    "2488": "69987b71a9e464952a4d26a00ef129dc76ce7e83",
+    "2492": "78a96cb214ea2288d38c2da9855f1592b7cf2390",
+    "2417": "cdf158435189b039b8f066efa7a45e46e5708ffc",
+    "2505": "e711f675d99c3e27aa4a1e0dec33c7a332468787",
+    "2478": "8b268a66ea9ce3e8e7ec9c44e4c498e52b53d52c",
+    "2502": "6cb8781e97b19db4f041d1abe27e6685752e1b25",
+    "wave-292-index": "46d03fe9fa1252e49dbd1503e18b4976f7698e02"
+  },
+  "observed_initial_index_head": "36e9eb25979bcf8f21a801d6e47461c50898940a",
+  "edges": [
+    [
+      2507,
+      2417,
+      "Literal conic and vertical equations"
+    ],
+    [
+      2507,
+      2505,
+      "Same unit and original pair of local screens"
+    ],
+    [
+      2508,
+      2488,
+      "Signed primitive spectral factoring and support"
+    ],
+    [
+      2508,
+      2492,
+      "Literal signed bad-prime guard"
+    ],
+    [
+      2509,
+      2478,
+      "Pinned direct low source, inherited endpoint scalers and physical moment"
+    ],
+    [
+      2509,
+      2502,
+      "Earlier audit of same fixed complete-modulus analytic transfer"
+    ],
+    [
+      2509,
+      "wave-292-index",
+      "Sparse polynomial, complete cofactor and missing-power lemmas"
+    ]
+  ],
+  "priority_prs": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "operative_onset_index_promoted": false
+}

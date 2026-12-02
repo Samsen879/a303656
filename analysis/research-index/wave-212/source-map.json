@@ -1,0 +1,197 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 2019,
+      "head": "a60d11c849cbc40f4d03524ed44f2618d0540c5b",
+      "path": "analysis/analysis/h91-structural-arbitrary-factor/README.md",
+      "local": "sources/2019/README.md",
+      "git_blob": "d820450fc9d0bec033f34a0224f161df8746514c",
+      "url": "https://github.com/Samsen879/a303656/blob/a60d11c849cbc40f4d03524ed44f2618d0540c5b/analysis/analysis/h91-structural-arbitrary-factor/README.md"
+    },
+    {
+      "pr": 2019,
+      "head": "a60d11c849cbc40f4d03524ed44f2618d0540c5b",
+      "path": "analysis/analysis/h91-structural-arbitrary-factor/protected.py",
+      "local": "sources/2019/protected.py",
+      "git_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523",
+      "url": "https://github.com/Samsen879/a303656/blob/a60d11c849cbc40f4d03524ed44f2618d0540c5b/analysis/analysis/h91-structural-arbitrary-factor/protected.py"
+    },
+    {
+      "pr": 2019,
+      "head": "a60d11c849cbc40f4d03524ed44f2618d0540c5b",
+      "path": "analysis/analysis/h91-structural-arbitrary-factor/replay.py",
+      "local": "sources/2019/replay.py",
+      "git_blob": "e78af82526b16e096290f13607b879dcb882b7c2",
+      "url": "https://github.com/Samsen879/a303656/blob/a60d11c849cbc40f4d03524ed44f2618d0540c5b/analysis/analysis/h91-structural-arbitrary-factor/replay.py"
+    },
+    {
+      "pr": 2022,
+      "head": "4f6e79badee1b30c6456928e7a688e554f7df100",
+      "path": "analysis/analysis/h91-effective-quadratic-spacing-cutoff/README.md",
+      "local": "sources/2022/README.md",
+      "git_blob": "0f1e2527d32eb103feb0791d36aaad5273a481e5",
+      "url": "https://github.com/Samsen879/a303656/blob/4f6e79badee1b30c6456928e7a688e554f7df100/analysis/analysis/h91-effective-quadratic-spacing-cutoff/README.md"
+    },
+    {
+      "pr": 2022,
+      "head": "4f6e79badee1b30c6456928e7a688e554f7df100",
+      "path": "analysis/analysis/h91-effective-quadratic-spacing-cutoff/protected.py",
+      "local": "sources/2022/protected.py",
+      "git_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523",
+      "url": "https://github.com/Samsen879/a303656/blob/4f6e79badee1b30c6456928e7a688e554f7df100/analysis/analysis/h91-effective-quadratic-spacing-cutoff/protected.py"
+    },
+    {
+      "pr": 2022,
+      "head": "4f6e79badee1b30c6456928e7a688e554f7df100",
+      "path": "analysis/analysis/h91-effective-quadratic-spacing-cutoff/replay.py",
+      "local": "sources/2022/replay.py",
+      "git_blob": "a9c5c11c9774ae678e392b9a4e2b9e2e6a159bcf",
+      "url": "https://github.com/Samsen879/a303656/blob/4f6e79badee1b30c6456928e7a688e554f7df100/analysis/analysis/h91-effective-quadratic-spacing-cutoff/replay.py"
+    },
+    {
+      "pr": 2018,
+      "head": "e3b46ca1340deecab9bc0afe85e7a94977985aad",
+      "path": "analysis/analysis/d1-joint-axis-extra-five-and-near-miss/README.md",
+      "local": "sources/2018/README.md",
+      "git_blob": "f73b46a5a76b758c9bc1cd26e597ef63ac93d447",
+      "url": "https://github.com/Samsen879/a303656/blob/e3b46ca1340deecab9bc0afe85e7a94977985aad/analysis/analysis/d1-joint-axis-extra-five-and-near-miss/README.md"
+    },
+    {
+      "pr": 2018,
+      "head": "e3b46ca1340deecab9bc0afe85e7a94977985aad",
+      "path": "analysis/analysis/d1-joint-axis-extra-five-and-near-miss/controls.receipt",
+      "local": "sources/2018/controls.receipt",
+      "git_blob": "802fadccba0e9941f79697beedec7a85f894e3ec",
+      "url": "https://github.com/Samsen879/a303656/blob/e3b46ca1340deecab9bc0afe85e7a94977985aad/analysis/analysis/d1-joint-axis-extra-five-and-near-miss/controls.receipt"
+    },
+    {
+      "pr": 2018,
+      "head": "e3b46ca1340deecab9bc0afe85e7a94977985aad",
+      "path": "analysis/analysis/d1-joint-axis-extra-five-and-near-miss/five.py",
+      "local": "sources/2018/five.py",
+      "git_blob": "779a9d6ecee3516cab324a32c298b0bc4aac82e1",
+      "url": "https://github.com/Samsen879/a303656/blob/e3b46ca1340deecab9bc0afe85e7a94977985aad/analysis/analysis/d1-joint-axis-extra-five-and-near-miss/five.py"
+    },
+    {
+      "pr": 2018,
+      "head": "e3b46ca1340deecab9bc0afe85e7a94977985aad",
+      "path": "analysis/analysis/d1-joint-axis-extra-five-and-near-miss/focus.receipt",
+      "local": "sources/2018/focus.receipt",
+      "git_blob": "b358ebe439bda53377354485270eef8850668c99",
+      "url": "https://github.com/Samsen879/a303656/blob/e3b46ca1340deecab9bc0afe85e7a94977985aad/analysis/analysis/d1-joint-axis-extra-five-and-near-miss/focus.receipt"
+    },
+    {
+      "pr": 2018,
+      "head": "e3b46ca1340deecab9bc0afe85e7a94977985aad",
+      "path": "analysis/analysis/d1-joint-axis-extra-five-and-near-miss/joint.cpp",
+      "local": "sources/2018/joint.cpp",
+      "git_blob": "9c6d47321e58efa525e9449760014f50bb1e873f",
+      "url": "https://github.com/Samsen879/a303656/blob/e3b46ca1340deecab9bc0afe85e7a94977985aad/analysis/analysis/d1-joint-axis-extra-five-and-near-miss/joint.cpp"
+    },
+    {
+      "pr": 2018,
+      "head": "e3b46ca1340deecab9bc0afe85e7a94977985aad",
+      "path": "analysis/analysis/d1-joint-axis-extra-five-and-near-miss/joint.py",
+      "local": "sources/2018/joint.py",
+      "git_blob": "ea6eaa4e6635790b09f042b60842572f294d4ddc",
+      "url": "https://github.com/Samsen879/a303656/blob/e3b46ca1340deecab9bc0afe85e7a94977985aad/analysis/analysis/d1-joint-axis-extra-five-and-near-miss/joint.py"
+    },
+    {
+      "pr": 2018,
+      "head": "e3b46ca1340deecab9bc0afe85e7a94977985aad",
+      "path": "analysis/analysis/d1-joint-axis-extra-five-and-near-miss/six.py",
+      "local": "sources/2018/six.py",
+      "git_blob": "292605c638829aeadadd84ed31dae4485714cb39",
+      "url": "https://github.com/Samsen879/a303656/blob/e3b46ca1340deecab9bc0afe85e7a94977985aad/analysis/analysis/d1-joint-axis-extra-five-and-near-miss/six.py"
+    },
+    {
+      "pr": 2024,
+      "head": "a6d35e7881e2931fa0fc9ec053e5051b75e8138e",
+      "path": "analysis/analysis/septic-global-two-square-denominator/README.md",
+      "local": "sources/2024/README.md",
+      "git_blob": "39bf04a3ef45d277e11982aed5595944478df15a",
+      "url": "https://github.com/Samsen879/a303656/blob/a6d35e7881e2931fa0fc9ec053e5051b75e8138e/analysis/analysis/septic-global-two-square-denominator/README.md"
+    },
+    {
+      "pr": 2024,
+      "head": "a6d35e7881e2931fa0fc9ec053e5051b75e8138e",
+      "path": "analysis/analysis/septic-global-two-square-denominator/rank7_theta_trace_corestriction.py",
+      "local": "sources/2024/rank7_theta_trace_corestriction.py",
+      "git_blob": "03555e4dbf95555877890268c62ecf78413c57df",
+      "url": "https://github.com/Samsen879/a303656/blob/a6d35e7881e2931fa0fc9ec053e5051b75e8138e/analysis/analysis/septic-global-two-square-denominator/rank7_theta_trace_corestriction.py"
+    },
+    {
+      "pr": 2024,
+      "head": "a6d35e7881e2931fa0fc9ec053e5051b75e8138e",
+      "path": "analysis/analysis/septic-global-two-square-denominator/replay.py",
+      "local": "sources/2024/replay.py",
+      "git_blob": "40c77835441b7944e3b106439583e2abb1793639",
+      "url": "https://github.com/Samsen879/a303656/blob/a6d35e7881e2931fa0fc9ec053e5051b75e8138e/analysis/analysis/septic-global-two-square-denominator/replay.py"
+    },
+    {
+      "pr": 2014,
+      "head": "9b8ab093d222a715a1ae620f39c919eca4f80607",
+      "path": "analysis/analysis/h91-general-trace-certifier-factor130/README.md",
+      "local": "sources/2014/README.md",
+      "git_blob": "66ad9bacd8100fa67df11d5ca9d0c5137b8130e6",
+      "url": "https://github.com/Samsen879/a303656/blob/9b8ab093d222a715a1ae620f39c919eca4f80607/analysis/analysis/h91-general-trace-certifier-factor130/README.md"
+    },
+    {
+      "pr": 2012,
+      "head": "02997be3f9098094c1f7c31fd9e1b44695f62bf0",
+      "path": "analysis/analysis/d1-sixth-frozen-axis-two-option-audit/README.md",
+      "local": "sources/2012/README.md",
+      "git_blob": "83ae0c2efba46f7bd473551096a8d7c95f9c401a",
+      "url": "https://github.com/Samsen879/a303656/blob/02997be3f9098094c1f7c31fd9e1b44695f62bf0/analysis/analysis/d1-sixth-frozen-axis-two-option-audit/README.md"
+    },
+    {
+      "pr": 2003,
+      "head": "0f47fd9bc0de8c54fb4b389749f537fc031b28e6",
+      "path": "analysis/analysis/d1-literal-five-row-factor-exchange/README.md",
+      "local": "sources/2003/README.md",
+      "git_blob": "b2f1817450eea1fd436373d0c41beb0fb870fa47",
+      "url": "https://github.com/Samsen879/a303656/blob/0f47fd9bc0de8c54fb4b389749f537fc031b28e6/analysis/analysis/d1-literal-five-row-factor-exchange/README.md"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8",
+      "path": "analysis/analysis/h91-dyadic-depth-kernel-collisions/check.py",
+      "local": "sources/1885/check.py",
+      "git_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523",
+      "url": "https://github.com/Samsen879/a303656/blob/c9582011c51795b6a010044e40f196e0923026f8/analysis/analysis/h91-dyadic-depth-kernel-collisions/check.py"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417",
+      "path": "analysis/analysis/original_genus16_kummer_trace_wave201/rank7_theta_trace_corestriction.py",
+      "local": "sources/1944/rank7_theta_trace_corestriction.py",
+      "git_blob": "7530a61b5283e413bed35068d4fa7e9e0121039c",
+      "url": "https://github.com/Samsen879/a303656/blob/6a56d019fded8439dfdb6e48a10f8e3856c00417/analysis/analysis/original_genus16_kummer_trace_wave201/rank7_theta_trace_corestriction.py"
+    },
+    {
+      "pr": 2006,
+      "head": "fa634f1668d0c0fcf05699e55f06e14c573e046e",
+      "path": "analysis/analysis/h91-gap-six-signed-cell-generator/README.md",
+      "local": "sources/2006/README.md",
+      "git_blob": "47d36950223e1a5fad8667553924f6646c42d322",
+      "url": "https://github.com/Samsen879/a303656/blob/fa634f1668d0c0fcf05699e55f06e14c573e046e/analysis/analysis/h91-gap-six-signed-cell-generator/README.md"
+    },
+    {
+      "pr": 2009,
+      "head": "e64dcf2b42957ec07996b9329e74fc1f03ea91fb",
+      "path": "analysis/analysis/septic-forced-negative-g-word/README.md",
+      "local": "sources/2009/README.md",
+      "git_blob": "3314975586c4b33fc9a91c295409fd825d906fd0",
+      "url": "https://github.com/Samsen879/a303656/blob/e64dcf2b42957ec07996b9329e74fc1f03ea91fb/analysis/analysis/septic-forced-negative-g-word/README.md"
+    },
+    {
+      "pr": 1895,
+      "head": "aec246536d64d0f530c54fbbade90a8cc75253ad",
+      "path": "analysis/analysis/h91-kernel-multiplicative-gap/README.md",
+      "local": "sources/1895/README.md",
+      "git_blob": "7ec9b6c922ff033dafe868d67169a5991083793d",
+      "url": "https://github.com/Samsen879/a303656/blob/aec246536d64d0f530c54fbbade90a8cc75253ad/analysis/analysis/h91-kernel-multiplicative-gap/README.md"
+    }
+  ]
+}

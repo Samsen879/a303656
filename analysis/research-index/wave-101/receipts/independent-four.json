@@ -1,0 +1,20 @@
+{
+  "id": "independent-four",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-four.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.505141,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-four.stdout",
+    "sha256": "c3f38e9b53a35bb14688f6a19d9052602f609be6dc6c071bf1ab22cd69091231"
+  },
+  "stderr": {
+    "path": "receipts/independent-four.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

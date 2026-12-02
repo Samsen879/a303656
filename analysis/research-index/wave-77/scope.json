@@ -1,0 +1,255 @@
+{
+  "index_anchor": "1e63a6c2058c7febb436c1bf18b8d9470c74de3d",
+  "drafts": [
+    {
+      "pr": 1327,
+      "head": "bb0612a3c4ea697f15940712109b93861b113657",
+      "branch": "research/a303656-valuation-depth-pair-truncation",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    },
+    {
+      "pr": 1324,
+      "head": "76543522d4aeb704cf3c4c571ce4eb16566171e7",
+      "branch": "research/k59-one-zero-address-full",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    }
+  ],
+  "dependencies": [
+    {
+      "from": 1305,
+      "to": 1327,
+      "kind": "mathematical",
+      "role": "two-row valuation-one Selberg and actual order average"
+    },
+    {
+      "from": 1323,
+      "to": 1327,
+      "kind": "comparison",
+      "role": "exact finite panel to true Boolean transfer differs from depth compression"
+    },
+    {
+      "from": 1321,
+      "to": 1327,
+      "kind": "comparison",
+      "role": "small CRT low-hit cells, not input to the compression estimate"
+    },
+    {
+      "from": 1189,
+      "to": 1324,
+      "kind": "native_chart_provenance",
+      "role": "same frozen chart fingerprint and q-label intersection at p15"
+    },
+    {
+      "from": 1308,
+      "to": 1324,
+      "kind": "frozen_executable",
+      "role": "fixed-key verify17 and original raw evaluator"
+    },
+    {
+      "from": 1319,
+      "to": 1324,
+      "kind": "mathematical_predecessor",
+      "role": "84-node line transport generalized to two physical directions"
+    },
+    {
+      "from": 1293,
+      "to": 1324,
+      "kind": "audit_only_adapter",
+      "role": "local attempt at independently recovering one original zero-address image; not published #1324 Git dependency"
+    },
+    {
+      "from": 1257,
+      "to": 1324,
+      "kind": "frozen_executable",
+      "role": "source17, raw stack and j=9 original-equation gauge"
+    }
+  ],
+  "git_compare": [
+    {
+      "from": 1189,
+      "to": 1324,
+      "head": "d409a1703d4ac3ad132f74802f4856b8a1b6ed1b",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "from": 1293,
+      "to": 1324,
+      "head": "c7b625e16a4896206a1cbe47c14af7f3a8578a66",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "from": 1308,
+      "to": 1324,
+      "head": "4c548147472c97e9be6af0427ffc3144aa87dba1",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "from": 1319,
+      "to": 1324,
+      "head": "d5a0f6cbae2c86ab145dd812fc5833a5a1f30cd8",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "from": 1305,
+      "to": 1327,
+      "head": "88bb9ba900baea7dd1416ca1fc5d25d4890f9f0c",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "from": 1321,
+      "to": 1327,
+      "head": "50f4546fdb5486a4e2651711126a98618b31fd0a",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "from": 1323,
+      "to": 1327,
+      "head": "2b7104e6813e25818cf7dbb5b8a852c00436ffe5",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "from": 1257,
+      "to": 1324,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "claims": {
+    "1324": {
+      "chart": "188cc9d9d9ebe5914968ccee5ed25711aa604321b49095474631ff806267c4d0",
+      "key_family": "K5(9), index14, j=9, twist=1, x0=1, alpha=(1,47,9,0)",
+      "zero_address": {
+        "q": [
+          21,
+          1,
+          0,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "label": [
+          9,
+          5
+        ]
+      },
+      "footprint_keys": 1331,
+      "weighted_nodes": 128,
+      "packet_digest": "45b599f4ffdc34ea2ffe6af392ec91666de0a2ea7791e5875ff641fd2284134b",
+      "first_empty_p17": 605,
+      "first_empty_p18": 0,
+      "first_empty_p19": 726,
+      "simple_two_branch_keys": 484,
+      "double_one_branch_keys": 242,
+      "branches": 1210,
+      "original_coordinate_counts": [
+        "11^40",
+        "10*11^41",
+        "10*11^43",
+        "0"
+      ],
+      "branch_ledger_digest": "c800426791f9f4cb22d05735f21d8b9e7c7c1c5bebd4739770cd220a916fa2bd",
+      "other_addresses_covered": false,
+      "integer_gram_decided": false,
+      "live_native_binding": {
+        "parent_origin": [
+          6,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "digit_columns": [
+          [
+            41,
+            9
+          ],
+          [
+            88,
+            0
+          ],
+          [
+            73,
+            3
+          ],
+          [
+            114,
+            0
+          ],
+          [
+            63,
+            5
+          ]
+        ],
+        "original_root_count_mod_11_16": "11^40",
+        "root_count_receipt_digest": "5ff56f18d9fb9e7325228eeb5b60f6c88f2d4f867baaea2745b398de5945490a",
+        "accepted_receipt": "native-address-retry",
+        "first_attempt_source_snapshot": "native-address-first-attempt.py"
+      }
+    },
+    "1327": {
+      "scope": "actual fixed compatible native cell, two exponent families, X^0.01<=Y<=2X, odd p-depths >=3",
+      "tau": "sum_p 1/b_p",
+      "xi": "sum_p (1/b_p)*(1/ord_{b_p}(3^6)+1/J)^(1/2)",
+      "normalized_pair_error": "O(tau+L*X^(-1/15))",
+      "normalized_difference_square": "O(tau^2+Xi+tau/sqrt(L)+L*X^(-1/15))",
+      "distinct_disjoint_marks": "O(tau_A*tau_B+L*X^(-1/15)) for off-diagonal labels",
+      "shared_mark": "requires b_p | (t-s)/9; cost reduced using actual order and Cauchy-Schwarz",
+      "independent_endpoint_bound": "O(X^0.06) per small forced progression; no reliance on exact Nowak sharp remainder",
+      "full_panel_covariance_proved": false,
+      "true_zero_events_decided": false
+    }
+  },
+  "priority_evidence_scope": "Inherited unchanged for #367, #356, #693 and #765\u2013774.",
+  "best": {
+    "historical_367": {
+      "overall_numerator": 224885250841757,
+      "every_mod216_slice_numerator": 227577731963248
+    },
+    "inherited_1185": {
+      "overall_numerator": 224883775765992,
+      "every_mod216_slice_numerator": 227576280560369
+    },
+    "denominator": "1000000000000000000"
+  }
+}

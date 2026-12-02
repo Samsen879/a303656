@@ -1,0 +1,19 @@
+{
+  "id": "rational",
+  "argv": [
+    "python3",
+    "-B",
+    "rational.py"
+  ],
+  "cwd": "sources/pr-1456",
+  "wall_seconds": 3.923926,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/rational.stdout",
+    "sha256": "f18b890e0b7fcb4f407199c130d5486c7ab0dd8291327a5af0706ab1817752bb"
+  },
+  "stderr": {
+    "path": "receipts/rational.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "pr-1691",
+  "argv": [
+    "node",
+    "sources/1691/check.js"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.12904,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1691.stdout",
+    "sha256": "018312fab2c14cd93780aa393afabeeb50ae75e7429168d94ad6788474449a58"
+  },
+  "stderr": {
+    "path": "receipts/pr-1691.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

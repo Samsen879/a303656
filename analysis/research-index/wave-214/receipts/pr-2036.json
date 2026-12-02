@@ -1,0 +1,19 @@
+{
+  "id": "pr-2036",
+  "argv": [
+    "python3",
+    "-B",
+    "run-complement.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 7.234391,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-2036.stdout",
+    "sha256": "655a22ed1676aa19a284cf47348b1a9a046bf3fdf508242bbba7d35ebe1a1c78"
+  },
+  "stderr": {
+    "path": "receipts/pr-2036.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "h91-regression",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1968/h91_crossphase.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 19.399271,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/h91-regression.stdout",
+    "sha256": "62d62c48e2518802aff46ca51e01257ad031a858817bfc1d013ae32127d2b0ac"
+  },
+  "stderr": {
+    "path": "receipts/h91-regression.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

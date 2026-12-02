@@ -1,0 +1,21 @@
+{
+  "id": "pr-1930",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1930/covers.py",
+    "sources/1930/h91_crossphase.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 20.183387,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1930.stdout",
+    "sha256": "50a0358253ea859e9bda79903641f1a8369c1f9f2aa6427f04e76e308ad25c60"
+  },
+  "stderr": {
+    "path": "receipts/pr-1930.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

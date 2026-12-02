@@ -1,0 +1,80 @@
+{
+  "973": {
+    "argv": [
+      "node",
+      "sources/973/replay.mjs"
+    ],
+    "wall_seconds": 0.096937,
+    "exit_code": 0,
+    "stdout_file": "receipts/973.stdout",
+    "stdout_sha256": "8951d4c05e5103559a66791fd504dc764813b45f825a110613151c227ebf9f83",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "974": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/974/replay.py"
+    ],
+    "wall_seconds": 0.021631,
+    "exit_code": 0,
+    "stdout_file": "receipts/974.stdout",
+    "stdout_sha256": "ff14841c6780d477ffa8746a00c3e5a65a0b52cec0d49dcc467646c40cedb575",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "975": {
+    "argv": [
+      "node",
+      "sources/975/replay.mjs"
+    ],
+    "wall_seconds": 0.071975,
+    "exit_code": 0,
+    "stdout_file": "receipts/975.stdout",
+    "stdout_sha256": "9596132d4878b89b1c1ee3c8ceed10877d48f42b2ff3ded3b6c62248b03c95c1",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "976": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/976/replay.py"
+    ],
+    "wall_seconds": 0.020539,
+    "exit_code": 0,
+    "stdout_file": "receipts/976.stdout",
+    "stdout_sha256": "2bf0da1efb8608bd15178a601a9d03205e139db8a5bf158d8bbb014bdc796ba5",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "977": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/977/verify.py"
+    ],
+    "wall_seconds": 0.709744,
+    "exit_code": 0,
+    "stdout_file": "receipts/977.stdout",
+    "stdout_sha256": "288544e949dafa10697e364f72570de0db42c768bafefee2c6a8db4fbf6270b5",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "978": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/978/depth.py"
+    ],
+    "wall_seconds": 0.62967,
+    "exit_code": 0,
+    "stdout_file": "receipts/978.stdout",
+    "stdout_sha256": "edd87ed020a0d70b9a5c21ca63929055a126b858bf4e5ed87bd4f6873f0be98b",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

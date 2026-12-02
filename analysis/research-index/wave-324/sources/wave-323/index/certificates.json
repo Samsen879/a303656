@@ -1,0 +1,282 @@
+{
+  "main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "heads": {
+    "2502": "6cb8781e97b19db4f041d1abe27e6685752e1b25",
+    "2498": "a0cfdc6b59540eedd24ccfb3a8a363ca72e85ab7",
+    "2501": "7e1b72ddaadb5a64f06d3d8aca61e39e89136757"
+  },
+  "integer_denominator": "floor(2X)-floor(X)",
+  "exponent_unit": 1125899906842624,
+  "probability_scale": 1000000000000000000,
+  "tail_scale": 1000000000000000000000000,
+  "frozen_head_ticks": 224201585006408,
+  "reserve_ticks": 2,
+  "whole_window": {
+    "1/1024": {
+      "pr": 2502,
+      "Z": 34359738368,
+      "H3": 1000000,
+      "H5": 40000,
+      "onset_exponent": 1099511627776,
+      "physical_terminal": 34359738368,
+      "posterior_anchor_breakpoint": 1125899906842624,
+      "retained_depths": {
+        "5": 15,
+        "17": 8
+      },
+      "lattice_slack_strict_lower": 11827494180,
+      "Euler_bounds": [
+        "979/10000",
+        "623/10000",
+        "587/10000"
+      ],
+      "tail_ceilings": [
+        18079954913690184,
+        8170825797391,
+        43655745685101,
+        18131781485172676
+      ],
+      "paid_tail": 18131781485172677,
+      "direct_signed": [
+        1104731257685,
+        712150982707
+      ],
+      "payment": [
+        1634443756866004,
+        1633723796906970
+      ],
+      "scaler_ceilings": [
+        [
+          3690276,
+          1464762743566373,
+          2885154513,
+          7317864714680,
+          160334386669624,
+          2025873070540,
+          1
+        ],
+        [
+          3690276,
+          1464762743566373,
+          2885154513,
+          7317864714680,
+          160334386669624,
+          1305913111506,
+          1
+        ]
+      ],
+      "safe": 1858645341872414,
+      "physical": 1857925381913380
+    }
+  },
+  "2498": {
+    "L": "1/512",
+    "Z": 8589934592,
+    "H3": 1000000,
+    "H5": 1000000,
+    "joint_prime": 12927091321,
+    "orders": [
+      558020,
+      725426,
+      7254260
+    ],
+    "necessary_any_Z_gcd_log": 61025174270,
+    "necessary_fixed_Z_R_log": 52434638382,
+    "short_mass_upper": 36855020123,
+    "long_mass_strict_lower": 15579618260,
+    "long_after_known_strict_lower": 15579618237,
+    "distinct_needed": 14177,
+    "above_5000000_strict_lower": 926985108,
+    "separate_sufficiency_invoice": 69612475893,
+    "new_cap": false,
+    "universal_impossibility": false
+  },
+  "2501": {
+    "tags": [
+      1694572635,
+      337744603
+    ],
+    "e": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "N_T": [
+      [
+        13,
+        34
+      ],
+      [
+        17,
+        2
+      ]
+    ],
+    "unavailable_depth_from": 19783,
+    "width_coefficients": [
+      1222,
+      494
+    ],
+    "scope": "native fixed U and reduced Gaussian denominator stock",
+    "open": [
+      "low-depth wide boxes",
+      "new physical witness",
+      "global fixed-U stock exhaustion"
+    ],
+    "standalone_replay_sha256": "9e1b5e33183144c1e29060368fbe7f1ae911337175af1aa22d3d06bd1060b07c"
+  },
+  "wave-321": {
+    "heads": {
+      "2504": "a6225250e69b7a5da69f1d61fe50d3d0bd745918",
+      "2505": "e711f675d99c3e27aa4a1e0dec33c7a332468787",
+      "2506": "0ccb828540eb1e85cedc6cf26369148d2f00d094"
+    },
+    "2504": {
+      "exact_degrees": [
+        3,
+        5
+      ],
+      "remaining_pole_pattern": [
+        2,
+        1
+      ],
+      "local_prime": 29,
+      "coarse_label_counts": [
+        24,
+        24,
+        24
+      ],
+      "ramification_budget": 8,
+      "lower_budgets": [
+        11,
+        9
+      ],
+      "other_degrees": false,
+      "isolated_rational_points": false
+    },
+    "2505": {
+      "literal_offset": 145136801226917022041956472894336429954,
+      "modulus": 6077,
+      "literal_class": 1179,
+      "full_periods": {
+        "59": 4,
+        "103": 8
+      },
+      "all_covered_offset_classes": 2352,
+      "fixed_even_odd_offset_classes": 728,
+      "nonintegral_rational_tau": false
+    },
+    "2506": {
+      "fixed_native_u": true,
+      "determinant_dyadic_factor": 16,
+      "local_prime": 13,
+      "real_chart_count": 8,
+      "axes_git_blob": "08803af8305d7f7917a19729838fd394c43eda70",
+      "e_by_anchor": {
+        "1694572635": 9,
+        "337744603": 7
+      },
+      "real_control_is_integer_witness": false,
+      "local_control_is_integer_witness": false,
+      "witness_count_in_certificate": 2,
+      "wide_box_exhausted": false,
+      "standalone_replay_sha256": "44697b3408d4659bb6485c891ed96bbe729888112b1f52a61cf46ae1550f9f99"
+    }
+  },
+  "wave-322": {
+    "heads": {
+      "2507": "3f702277185513c023eb7eab32cca9c040d5a4c7",
+      "2508": "2e7ee2d2978d25c82f12a9fa9e5a7e09b82481cf",
+      "2509": "0f080d6ce18fb7edbc9380570bb4479024c2e6aa"
+    },
+    "H91": {
+      "2507": {
+        "squarefree_limit": 106,
+        "nonempty_squarefree_cases": 12,
+        "signed_representatives": 25,
+        "uniform_prime": 71,
+        "nonintegral_tau_remaining": true
+      },
+      "2508": {
+        "exact_truncation": true,
+        "complete_support_modulus_supplied": false
+      }
+    },
+    "windows": {
+      "1/65536": {
+        "onset_exponent": 17179869184,
+        "Z": 5100273664,
+        "H3": 40000,
+        "H5": 10000,
+        "terminal": 4294967296,
+        "retained_depths": [
+          13,
+          7
+        ],
+        "ordinary_lattice_slack_strict_lower": 265229399,
+        "h_only_tail_paid": 116702716531544997,
+        "mh_tail_independent_upper": 131118741783635987,
+        "mh_tail_paid": 131118741875894122,
+        "h_only_safe": 15980622865971853,
+        "h_only_physical": 15973367278804984,
+        "mh_safe": 16956310997251468,
+        "mh_physical": 16949055410084600,
+        "denominator": "floor(2X)-floor(X)",
+        "scan_2_28_count": 7313707,
+        "low_signed": [
+          12730858853249,
+          8206955981931
+        ],
+        "math_audit_pass": true,
+        "same_head_release_hold": true
+      }
+    }
+  },
+  "wave-323": {
+    "heads": {
+      "2510": "9cc8623a778f512cebb7834e184c819e10aa3291",
+      "2511": "7544befb79f8f4c97488541fe8d2d77f41e7905f",
+      "2512": "cf441978623a85f920a119e7c4840438c1e2859e"
+    },
+    "2510": {
+      "d": 65,
+      "phases": [
+        73,
+        181
+      ],
+      "rows_per_phase": 4,
+      "label_modulus": 77,
+      "classes_per_label": 15,
+      "full_boolean": false,
+      "same_label_global_correlation_bound": false
+    },
+    "2511": {
+      "e3_at_balance": 113058,
+      "anchor_tags": [
+        1694572635,
+        337744603
+      ],
+      "e3": [
+        63968,
+        53810
+      ],
+      "whole_cap_decimal_digits": [
+        6660,
+        6660
+      ],
+      "new_integer_witnesses": 0,
+      "native_receipt_sha256": "6eba41898d184fafdad507dfafa923cdc7d0b2a0d9538c680758949c0f6b10a8"
+    },
+    "2512": {
+      "minimum_nonintegral_denominator_local_escape": 9,
+      "all_denominator_primes_plus_2": true,
+      "single_primitive_pell_pair": true,
+      "vertical_global_rational_solution": "UNKNOWN"
+    },
+    "2509_same_head_restored": true
+  }
+}

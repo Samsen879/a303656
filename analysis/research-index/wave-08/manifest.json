@@ -1,0 +1,60 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline_pr": 787,
+  "baseline_head": "5949d9fe385e4d938dea8bb1ca4f5c0db1dc0dbb",
+  "source_map": "source-map.json",
+  "light_runs": "receipts/light-runs.json",
+  "p19": {
+    "pr": 876,
+    "predecessor_prs": [845, 853],
+    "scope": {"index":14,"j":9,"twist":1,"x0":1,"labels":[1740,1722,1688,1362],"alpha":[1,47,9,0],"first_key":[8,10,3,0,5],"center":[41,32,3,0,5],"intersection":[6,2],"section":[4,6,1,0]},
+    "prime": 11,
+    "precision": 19,
+    "p18_branch_labels": [1,2,3,4,5,6,7,8,9,10],
+    "surviving_branches": [4,7],
+    "row29_digits_by_branch": [2,10,10,0,2,2,0,10,10,2],
+    "row30_and_row31_digits": [0,0],
+    "field_parameters": 24,
+    "field_free_exponent": 22,
+    "coordinate_weight_exponent": 23,
+    "root_count_per_surviving_branch": "72890483685103052142902866787761839379440139451",
+    "liftable_p18_parents_per_surviving_branch": "11^40",
+    "children_per_liftable_p18_parent": "11^5",
+    "total_roots": "145780967370206104285805733575523678758880278902",
+    "p18_ledger_sha256": "871990a2dcae546c7fa7a008a26e4c9737775b2e5f54bdda80346039ff8697f3",
+    "p19_ledger_sha256": "254aef2b71004b474e7557808f467c4f6dc16a07eb5948b00bcae03787ee2d5e",
+    "full_replay_evidence": {"origin":"parent audit; frozen dense replay, separately attested","exit_code":0,"matched_both_ledgers":true,"raw_33_row_controls_passed":true,"wall_seconds":null},
+    "local_controls": {"raw_negative_branch":1,"raw_positive_branch":4,"field_all_branches":true,"dense_replayed_locally":false},
+    "additional_published_raw_positive": {"branch":7,"coordinate_sha256":"66514f06609d2e8b8d2827e1a90f2f5717784146e094f2cb2363c1cc9fa7a665","coordinates_in_pinned_raw_script":false},
+    "open": ["11^20 on branches 4 and 7","compatible infinite lifts","other source charts or gauge/key totals"]
+  },
+  "formula_barriers": {
+    "prs":[872,875],
+    "status":"effective odd-core bounds for a fixed recipe or a reduced coefficient budget",
+    "fixed_recipe_caps":{"Y":74,"Y/35":1392986},
+    "H_exponents":{"general":16,"definite_parity":8},
+    "constant_C":3616305,
+    "sharpness":"large prime core with the modular root supplied",
+    "partial_only":{"protected_index":23,"modulus":5329,"root":4553,"reduced_coefficient_height":1}
+  },
+  "native_rounding": {
+    "pr":873,
+    "depth":1,
+    "interval":"|k| <= g^3/(1000*T^2)",
+    "interval_endpoint_gt":"10^11",
+    "excluded_cofactors":[2,12,14,22],
+    "possible_cofactors":[46,104],
+    "max_targets":2,
+    "native_roundings_and_lifts_evaluated":false
+  },
+  "boolean_endpoint": {
+    "pr":874,
+    "status":"signed geometric floor cancellation and full g=1 for this endpoint term",
+    "divisor_limit":"X^(1/8)",
+    "frequency_limit":"X^(1/160)",
+    "exponential_sum_saving":"X^(-1/200)",
+    "weighted_floor_saving":"X^(-1/250)",
+    "open":"joint true Boolean fluctuations, signed remainder and global constant"
+  },
+  "record": {"pr":367,"window_limsup":"224885250841757/10^18","fixed_mod216_slice_limsup":"227577731963248/10^18"}
+}

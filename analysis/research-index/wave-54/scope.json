@@ -1,0 +1,64 @@
+{
+  "wave": 54,
+  "index_head": "2ddf618f394d2743562917dfbc60a57ab8d8bc55",
+  "haar": {
+    "pr": 1196,
+    "head": "a07a687f4d8005384fd70cfd2f7aa38e45c0ae04",
+    "title": "Prove uniform L2 convergence of the native seed-conditioned Haar profile",
+    "body": "Exact two-address collision expansion gives squared tail O((1+log Y)^3/(s sqrt Y)) independently of final cutoff Z. Shared-prime collision control; no a.s. strict positivity or integer Boolean transfer claimed."
+  },
+  "lattice": {
+    "pr": 1192,
+    "head": "494dd8a07496d929fa3e91a038be92e9083f90f8",
+    "title": "Rule out infinitely many protected +10 targets from any fixed sparse formula",
+    "body": "Effective finite affine-lattice decomposition on one quadratic unit; nonconstant target directions would contradict the translated power-map obstruction. Native sparse positive protection and e=73 controls; no isolated target claim."
+  },
+  "haar_scope": {
+    "conditional_seed": true,
+    "shared_complete_addresses": true,
+    "absolute_constant": 42537150,
+    "terminal_cutoff_uniform": true,
+    "coarsening_condition": "sub-sigma algebra of retained targets",
+    "strict_positivity_proved": false,
+    "integer_boolean_transfer_proved": false
+  },
+  "lattice_scope": {
+    "same_fixed_norm_one_unit": true,
+    "finite_effective_affine_cosets": true,
+    "fixed_rational_formula": true,
+    "positive_tenth_certified": false,
+    "isolated_integer_target_ruled_out": false
+  },
+  "comparison": {
+    "haar": [
+      1193,
+      367
+    ],
+    "lattice": [
+      1191,
+      938,
+      213
+    ]
+  },
+  "priority_preserved": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "analytic_preexisting": {
+    "pr": 1185,
+    "global_ppm": "224.883775765992",
+    "fixed_mod216_ppm": "227.576280560369",
+    "changed": false
+  }
+}

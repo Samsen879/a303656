@@ -1,0 +1,50 @@
+{
+  "check": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "check.py"
+    ],
+    "elapsed_seconds": 0.2603,
+    "exit_code": 0,
+    "stdout_sha256": "2cc7629dd3243220f32ec22a8c7992adfc96f0757db4ddf8e1d489772efdf262"
+  },
+  "1077": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1077/hc_mod24.py"
+    ],
+    "elapsed_seconds": 0.1328,
+    "exit_code": 0,
+    "stdout_sha256": "56cebc1ae549e4753fb4dadb231e0c5f4e1c10707e447becb4099172869b720a"
+  },
+  "1078": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1078/replay.py"
+    ],
+    "elapsed_seconds": 0.0484,
+    "exit_code": 0,
+    "stdout_sha256": "273942fd99d615ad2f6237d1352d6fee9d430f20c15872fef80c9826b91ae218"
+  },
+  "1080": {
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1080/replay.py"
+    ],
+    "elapsed_seconds": 0.0333,
+    "exit_code": 0,
+    "stdout_sha256": "d4b2481cdc36f798110e9fccf3f21bc1b9f0d72f3e2a9529e11da27e13c3fd89"
+  }
+}

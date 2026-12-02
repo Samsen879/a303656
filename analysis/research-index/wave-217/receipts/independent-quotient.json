@@ -1,0 +1,19 @@
+{
+  "id": "independent-quotient",
+  "argv": [
+    "python3",
+    "-B",
+    "independent_quotient.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.669526,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-quotient.stdout",
+    "sha256": "6c3468c162d4110b0138d5753c4fc157dde972da0e040ae7ae9213c98d50f696"
+  },
+  "stderr": {
+    "path": "receipts/independent-quotient.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

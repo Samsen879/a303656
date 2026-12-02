@@ -1,0 +1,250 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "path": "analysis/index14_j9_first_key_census_and_new_chart/README.md",
+      "head": "27a293fbf6c93156a04ee8bd463256dd2e6d6041",
+      "blob": "bec7187e1456329570686cf02c16f207fbd77959",
+      "pr": 893,
+      "file": "sources/893/README.md"
+    },
+    {
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5",
+      "pr": 771,
+      "file": "sources/771/README.md"
+    },
+    {
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/replay-output.txt",
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "blob": "423c22681d31732d41507b230bc879a820101414",
+      "pr": 771,
+      "file": "sources/771/replay-output.txt"
+    },
+    {
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/verify_raw.py",
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "blob": "086c33d77cb6bc95e077998b03a58fc27d1d7076",
+      "pr": 771,
+      "file": "sources/771/verify_raw.py"
+    },
+    {
+      "path": "analysis/evidence/r12/fixed-j9-k94-p14-p15-probes/README.md",
+      "head": "a47c6d020559698ee230cc71a722cce2949cb4cd",
+      "blob": "85482fe0e392334d92de3dcff9018233cb20a2f4",
+      "pr": 1035,
+      "file": "sources/1035/README.md"
+    },
+    {
+      "path": "analysis/evidence/r12/fixed-j9-k94-p14-p15-probes/k94_low14.out",
+      "head": "a47c6d020559698ee230cc71a722cce2949cb4cd",
+      "blob": "b8c2db9a7a8b100b8ba57a104ab4b010fa83cc92",
+      "pr": 1035,
+      "file": "sources/1035/k94_low14.out"
+    },
+    {
+      "path": "analysis/evidence/r12/fixed-j9-k94-p14-p15-probes/raw_k94_p15.py",
+      "head": "a47c6d020559698ee230cc71a722cce2949cb4cd",
+      "blob": "5e192c8055a5cca2ee9d6e804dd7f2b66f627c70",
+      "pr": 1035,
+      "file": "sources/1035/raw_k94_p15.py"
+    },
+    {
+      "path": "analysis/evidence/r12/fixed-j9-k9-p14-complete/README.md",
+      "head": "f506a1bd9f8dcaa1d8adde6c229fdf9cab19fabc",
+      "blob": "b1c1d0776936e9a8fd59e4f9cf6b65ce5598edc0",
+      "pr": 1040,
+      "file": "sources/1040/README.md"
+    },
+    {
+      "path": "analysis/evidence/r12/fixed-j9-k9-p14-complete/k98_low14.out",
+      "head": "f506a1bd9f8dcaa1d8adde6c229fdf9cab19fabc",
+      "blob": "f1965a5cf083b3dafeb96fba9949465388d206b3",
+      "pr": 1040,
+      "file": "sources/1040/k98_low14.out"
+    },
+    {
+      "path": "analysis/evidence/r12/fixed-j9-k9-p14-complete/k99_low14.out",
+      "head": "f506a1bd9f8dcaa1d8adde6c229fdf9cab19fabc",
+      "blob": "b5e8ae8ebc5144e6d3a07bca711e8d0a383dfce0",
+      "pr": 1040,
+      "file": "sources/1040/k99_low14.out"
+    },
+    {
+      "path": "analysis/evidence/r12/fixed-j9-k9-p14-complete/k9_join.py",
+      "head": "f506a1bd9f8dcaa1d8adde6c229fdf9cab19fabc",
+      "blob": "9f862fecdba555bf85afca38c10cbd10eabb152b",
+      "pr": 1040,
+      "file": "sources/1040/k9_join.py"
+    },
+    {
+      "path": "analysis/evidence/r12/fixed-j9-k9-p14-complete/raw_k989_p14.py",
+      "head": "f506a1bd9f8dcaa1d8adde6c229fdf9cab19fabc",
+      "blob": "bbccb176d1b20511c77c5247f5c65774bae6f406",
+      "pr": 1040,
+      "file": "sources/1040/raw_k989_p14.py"
+    },
+    {
+      "path": "analysis/evidence/r12/fixed-j9-k96-p14-low-cache/read2829.py",
+      "head": "3ce0a22b16ce4e9125962b43b0f4a2715757f5c9",
+      "blob": "639a24f148b827bc3714a5abb5f4e680b244e95a",
+      "pr": 1021,
+      "file": "sources/1021/read2829.py"
+    },
+    {
+      "path": "analysis/evidence/r12/fixed-j9-k96-p14-low-cache/read15.py",
+      "head": "3ce0a22b16ce4e9125962b43b0f4a2715757f5c9",
+      "blob": "c10e1527b11f59cc0e0fb5ece483f837c6287f1a",
+      "pr": 1021,
+      "file": "sources/1021/read15.py"
+    },
+    {
+      "path": "analysis/native-index12-14-sixth-rank-zero/rankzero_sixth.py",
+      "head": "a940765311fdfbbdb1c9a964adacaa606fe69c95",
+      "blob": "657adb3ce7cd789a41e1f42b08ad89c96b9cb801",
+      "pr": 701,
+      "file": "sources/701/rankzero_sixth.py"
+    },
+    {
+      "path": "analysis/native-j9-p13-complete-key-partition/README.md",
+      "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "blob": "2be1cafdb7521fca878b406a6e2673097757b13c",
+      "pr": 972,
+      "file": "sources/972/README.md"
+    },
+    {
+      "path": "analysis/native-k50-p14-rank-one-ancestor/README.md",
+      "head": "a4977e47d2e4c4bf9b51eaf691948b38cd943738",
+      "blob": "52583b5409023fdb5ab565a40c08569be5c96686",
+      "pr": 979,
+      "file": "sources/979/README.md"
+    },
+    {
+      "path": "analysis/index14-j9-eleven-chart-p16/README.md",
+      "head": "549e015bfe61841ce75a34c28cef4d4053707cd0",
+      "blob": "f30aba4295c8a00ee902382faa6291e751dfcbed",
+      "pr": 911,
+      "file": "sources/911/README.md"
+    },
+    {
+      "path": "analysis/index14-j9-eleven-chart-p16/family16_j9.py",
+      "head": "549e015bfe61841ce75a34c28cef4d4053707cd0",
+      "blob": "b94133f0cb2605866151221f684c7e114363eb4e",
+      "pr": 911,
+      "file": "sources/911/family16_j9.py"
+    },
+    {
+      "path": "analysis/index14-j9-other-200-charts-p14/README.md",
+      "head": "5bc4a603eff652fece19ff0c295ffe0f817e247b",
+      "blob": "e274bd83980b2b17bec27da94b0dac3a176acb06",
+      "pr": 928,
+      "file": "sources/928/README.md"
+    },
+    {
+      "path": "analysis/index14-j9-four-chart-p15-extinction/README.md",
+      "head": "ff269a59478da608ba1f7a957ba91199d824524e",
+      "blob": "e1c5c10c5bb76ddaa093ed620b1336e8ae58db2c",
+      "pr": 934,
+      "file": "sources/934/README.md"
+    },
+    {
+      "path": "analysis/index14-j9-row29-p15-extinction-196/README.md",
+      "head": "1b300ad36b52526909b79203072d27640d91358a",
+      "blob": "503e24c2e62c13ba24ab9dd1d215e8f4485cecfa",
+      "pr": 951,
+      "file": "sources/951/README.md"
+    },
+    {
+      "path": "analysis/index14-j9-eleven-chart-p17/README.md",
+      "head": "5834d4c21c23aabbc1d6e6732cf30292d81d18dd",
+      "blob": "ddf975221bdf0e24ad520dde68f07671cbbf8264",
+      "pr": 937,
+      "file": "sources/937/README.md"
+    },
+    {
+      "path": "analysis/r10_three_native_fifth_lift_censuses/replay.py",
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "blob": "4c57415427658f58be4efb616a771a3ba3ca55af",
+      "pr": 205,
+      "file": "sources/205/replay.py"
+    },
+    {
+      "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/ramified.py",
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "blob": "02c01b7acf71a29916fcf21407b3e48e46b1e25f",
+      "pr": 205,
+      "file": "sources/205/frozen/ramified.py"
+    },
+    {
+      "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/final_cpp_canonical.json",
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "blob": "bdabf88c71afebf15d5d1afe687163e7bb321a13",
+      "pr": 205,
+      "file": "sources/205/frozen/final_cpp_canonical.json"
+    }
+  ],
+  "edges": [
+    {
+      "source": 205,
+      "target": 701,
+      "role": "fixed four label constants, common ungauged 32-row residual, canonical physical seeds and unit chart"
+    },
+    {
+      "source": 701,
+      "target": 771,
+      "role": "index 12 chart and x1=2 gauge; #749/#756 provide later proof layers"
+    },
+    {
+      "source": 701,
+      "target": 1021,
+      "role": "index 14 chart and x0=1 gauge"
+    },
+    {
+      "source": 1021,
+      "target": 1035,
+      "role": "p15 raw reconstruction inputs"
+    },
+    {
+      "source": 972,
+      "target": 1035,
+      "role": "fixed K9(4) p13 chart partition"
+    },
+    {
+      "source": 972,
+      "target": 1040,
+      "role": "fixed K9 p13 chart partition"
+    },
+    {
+      "source": 1035,
+      "target": 1040,
+      "role": "K9(4) p14 receipt and separate bounded p15 controls"
+    },
+    {
+      "source": 771,
+      "target": 1035,
+      "role": "shared source stack only; distinct gauge and physical seed"
+    },
+    {
+      "source": 893,
+      "target": 928,
+      "role": "K5(8) source chart census and 200-chart complement"
+    },
+    {
+      "source": 928,
+      "target": 934,
+      "role": "four charts checked at p15"
+    },
+    {
+      "source": 928,
+      "target": 951,
+      "role": "196 further charts checked at p15"
+    },
+    {
+      "source": 911,
+      "target": 937,
+      "role": "same-ancestor eleven charts through p17"
+    }
+  ],
+  "edges_are_git_ancestry": false
+}

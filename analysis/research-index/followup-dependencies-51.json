@@ -1,0 +1,24 @@
+{
+  "previous": "followup-dependencies-50.json",
+  "edges": [
+    {
+      "from": 1174,
+      "to": 1180,
+      "type": "fixed_input",
+      "scope": "frozen selector patch, exact old columns"
+    },
+    {
+      "from": 1179,
+      "to": 1182,
+      "type": "mathematical_premise",
+      "scope": "first support containing X0, with zero-anchor additional condition"
+    },
+    {
+      "from": 1181,
+      "to": 1183,
+      "type": "mathematical_premise",
+      "scope": "extend quaternion slice obstruction to pair and triple HNF contents"
+    }
+  ],
+  "not_git_ancestry": true
+}

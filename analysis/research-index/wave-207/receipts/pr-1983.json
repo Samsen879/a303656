@@ -1,0 +1,20 @@
+{
+  "id": "pr-1983",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1983/replay.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 4.75459,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1983.stdout",
+    "sha256": "169515477ff44f6c0571c9a3e3ba71ec655eeed4b798f58321c61570ff20834f"
+  },
+  "stderr": {
+    "path": "receipts/pr-1983.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

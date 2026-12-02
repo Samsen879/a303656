@@ -1,0 +1,114 @@
+{
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "heads": {
+    "1912": "f324e758c198af5167200ffcc394164373fe034c",
+    "2284": "2652960b5d2ea8c730a7632e836ae50dcace2c75",
+    "2342": "44805280456228a4caa32824da7bd8452514b7ab",
+    "2410": "6aadd657774f5c84799e8024a3a19c79b2af7476",
+    "2418": "147a9b88e92c170be877ff265f33582a32a116a2",
+    "2444": "1c8a93834c4f9e07e62276311122bf0cacac336f",
+    "2447": "a1065924c09af4357b73e061a7fbf021cc13e2eb",
+    "2451": "0dc12f4712bfa07476bee56361e3f3ae01a406a9",
+    "2452": "536cba6e192ab0228cac2ad6a3d0870db005309a",
+    "2453": "1e7a151faaf64f694856bfee10a4bea12791cecb",
+    "2454": "8bdbd352ff435cc8123aa605836df191a9aceb0d",
+    "2458": "b47e67001f17c4e5400e8b85d1ca285d15ec04dc",
+    "2459": "23b31e14c40457e82b1dc34e9b946f36a469b879",
+    "2456": "8f42861d772c7437d4c13918ef47d353b84c1fda"
+  },
+  "edges": {
+    "2458": [
+      "2454 (raw square)",
+      "2451 (caption and scaler path)",
+      "2447 (order-group factors)",
+      "2418 (posterior, both tail engines and physical moment)",
+      "2342 (full physical transfer)",
+      "2284 (convolution)",
+      "2410 (Q1 provenance)",
+      "wave-292 (smaller modulus family)"
+    ],
+    "2459": [
+      "2456 (same missed band)",
+      "2444 (original orientation)",
+      "1912 (fixed native chart)",
+      "2452 (strict subinterval)"
+    ],
+    "2456": [
+      "2453 (rational-center hypotheses)",
+      "2452 (contained span)"
+    ]
+  },
+  "source_index": "13e3868a4902346fa0ca3ebf5a20a24e4fd0848b",
+  "source_index_manifests": [
+    {
+      "wave": 292,
+      "git_blob": "2f4418ce4d40edaa32d9f2db7f2882e7b8ffe7d8",
+      "common_files": [
+        "README.md",
+        "boundary.py",
+        "constants.py",
+        "independent.py",
+        "indices/scope.json",
+        "receipts/boundary.txt",
+        "receipts/constants.txt",
+        "receipts/independent.txt",
+        "receipts/windows.txt",
+        "sources/COFACTOR_SELF_CONTAINED.md",
+        "sources/FULL_LCM_POWER_TAIL.md",
+        "sources/GLOBAL_ENERGY_AND_TAUBERIAN.md",
+        "sources/LOW_PRIME_DEEP_TAIL.md",
+        "sources/THREE_HALVES_BAND_INTERFACE.md",
+        "sources/UNIVERSAL_THREE_HALVES_CONVOLUTION.md",
+        "sources/expected-family.txt",
+        "sources/independent_s66_gate.py",
+        "sources/root_s66_window_replay.py",
+        "verify_bundle.py",
+        "window_family.py"
+      ]
+    },
+    {
+      "wave": 295,
+      "git_blob": "aa347a7d77a468145703591fe56264b1ffbd7801",
+      "common_files": [
+        "README.md",
+        "independent.py",
+        "indices/pins.json",
+        "indices/scope.json",
+        "receipts/group.txt",
+        "receipts/independent.txt",
+        "receipts/physical-moment.raw.json",
+        "receipts/signed-cap-table.txt",
+        "receipts/tail-independent.txt",
+        "receipts/tail.txt",
+        "receipts/window.txt",
+        "sources/README.md",
+        "sources/group-receipt.txt",
+        "sources/group.py",
+        "sources/hybrid-proof-wave294.md",
+        "sources/inherited-independent-tail.py",
+        "sources/posterior.json",
+        "sources/s62_tail.py",
+        "sources/tail-receipt.txt",
+        "sources/wave290/sources/independent_s66_gate.py",
+        "sources/wave290/sources/root_s66_window_replay.py",
+        "sources/wave290/window.py",
+        "sources/window-receipt.txt",
+        "sources/window.py",
+        "tail_audit.py",
+        "verify_bundle.py"
+      ]
+    },
+    {
+      "wave": 306,
+      "git_blob": "7c023700eb10c088966669f917c51bcadd6952cc",
+      "common_files": [
+        "receipts/2451.txt",
+        "sources/2451/replay.py"
+      ]
+    }
+  ],
+  "preceding_seals": {
+    "wave-308": "86826176232c3ccc110f8d46ede9210dda7e2b0c",
+    "wave-307": "7d1dac4bba70b11d0c507cd09ff63e374b8af8a2"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "wave": 169,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1800": {
+      "head": "f571ec81526e3c80813c526250b9deb0ea54a168",
+      "status": "verified native two-line lower bound and odd 3-adic positive-fraction subdomain",
+      "log_exponent": "3A+35",
+      "native_gap_valuation_3": 3,
+      "finite_hits": [
+        4,
+        4
+      ]
+    },
+    "1801": {
+      "head": "848a2aafb1f1754955e92dfc91b3afa17b35d053",
+      "status": "verified all 16 CRT base classes and explicit enumeration of affine lift classes",
+      "classes": 1854912,
+      "modulus": "6076394334140869",
+      "density": "192/628961218729",
+      "primes": [
+        9661,
+        115933,
+        4493
+      ],
+      "inert_countercontrol": 65267,
+      "new_frozen_positives": 0
+    },
+    "1803": {
+      "head": "4f17ee4b0f01211a51c824c094e6d7d59d176dd2",
+      "status": "verified against original Corollary 2 and full published 2014 erratum; upper bound only",
+      "exceptional_integer": "216^4*h^2",
+      "collision_count": "p-1-1_(v_p(h)=1)",
+      "log_exponent": "(4A+54)/3",
+      "finite_fourth_moments": [
+        27013120,
+        18049536
+      ],
+      "open": [
+        "signed pair average",
+        "actual zero rate"
+      ]
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1800,
+      "to": 1787,
+      "head": "e61f96387cd602d85f6259ab4e3137bc4be09dd4",
+      "kind": "mathematical",
+      "scope": "literal inert-free branch"
+    },
+    {
+      "from": 1800,
+      "to": 1789,
+      "head": "42b6d5ef50b9fecdadd47598e48813c59154e2d5",
+      "kind": "mathematical",
+      "scope": "native window"
+    },
+    {
+      "from": 1800,
+      "to": 1793,
+      "head": "f526a6571c3c6ed3c09562b68261e7a6687bacdb",
+      "kind": "mathematical",
+      "scope": "primitive lines"
+    },
+    {
+      "from": 1800,
+      "to": 1796,
+      "head": "4ccc95c025203d1b3feb44307290f2b9720f3578",
+      "kind": "mathematical",
+      "scope": "direction geometry"
+    },
+    {
+      "from": 1803,
+      "to": 1800,
+      "head": "f571ec81526e3c80813c526250b9deb0ea54a168",
+      "kind": "mathematical",
+      "scope": "native line representations"
+    },
+    {
+      "from": 1801,
+      "to": 1717,
+      "head": "c972c9a8812e44acecabd4c681f4ed5fe4a4e1c4",
+      "kind": "fixed replay input",
+      "scope": "protected input"
+    },
+    {
+      "from": 1801,
+      "to": 1751,
+      "head": "187533823b2f02b30b00e483fdbb379cc853268b",
+      "kind": "mathematical",
+      "scope": "literal W"
+    },
+    {
+      "from": 1801,
+      "to": 1791,
+      "head": "53eadbfe6d0d6a59ab72b6b17abf3dafde4fba6d",
+      "kind": "mathematical",
+      "scope": "old panel suborbit and inert negative"
+    },
+    {
+      "from": 1801,
+      "to": 1795,
+      "head": "2b0530f9198a7bde615080dd893cd2544f161471",
+      "kind": "mathematical",
+      "scope": "phase-conditioned lifts"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "prs": [
+        1796,
+        1800
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1800,
+        1803
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1795,
+        1801
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "retained_asymptotic": {
+    "pr": 1529,
+    "caps_ppm_overall_fixed": [
+      "224.202027299178",
+      "226.886965867679"
+    ]
+  },
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN",
+  "frozen_H91": {
+    "positives": 9,
+    "negatives": 47
+  }
+}

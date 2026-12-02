@@ -1,0 +1,21 @@
+{
+  "id": "1275-sieve",
+  "argv": [
+    "timeout",
+    "120s",
+    "bash",
+    "-c",
+    "set -e; build=$(mktemp -d); trap \"rm -rf -- $build\" EXIT; g++ -std=c++17 -O2 -Wall -Wextra -Werror sources/1275/sieve.cpp -o \"$build/sieve\"; python3 -I -S -B sources/1275/residues.py > \"$build/residues.tsv\"; \"$build/sieve\" < \"$build/residues.tsv\""
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.969408,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1275-sieve.stdout",
+    "sha256": "70d518290aba16fee6289e58572a094eecd9e04b6900b8804fa22d8c2910a919"
+  },
+  "stderr": {
+    "path": "receipts/1275-sieve.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "1301": {
+    "controls": [
+      {
+        "M": 941,
+        "u": 6,
+        "k": 1,
+        "n": 1,
+        "d": 965,
+        "gcd": 1,
+        "G": [
+          -1,
+          0
+        ],
+        "H": [
+          -2,
+          -31
+        ],
+        "oriented_result": [
+          -4,
+          31
+        ]
+      },
+      {
+        "M": 53,
+        "u": 6,
+        "k": 2,
+        "n": 1,
+        "d": 65,
+        "gcd": 1,
+        "G": [
+          -1,
+          0
+        ],
+        "H": [
+          -1,
+          -8
+        ],
+        "oriented_result": [
+          -5,
+          8
+        ]
+      },
+      {
+        "M": 13,
+        "u": 10,
+        "k": 5,
+        "n": 5,
+        "d": 25,
+        "gcd": 5,
+        "G": [
+          -2,
+          1
+        ],
+        "H": [
+          3,
+          -4
+        ],
+        "oriented_result": [
+          -8,
+          -7
+        ]
+      }
+    ],
+    "literal_quartic_classes": [
+      "1",
+      "1",
+      "-1",
+      "i",
+      "-i"
+    ],
+    "literal_even_support_mod3_and_mod8_joint_survivors": 0
+  },
+  "1302": {
+    "joint_roots": [
+      0,
+      0,
+      5,
+      3,
+      6,
+      5
+    ],
+    "window_length": 8193,
+    "window_survivors": 4470,
+    "joint_terms_checked": 8,
+    "hard_support_model": "6/11",
+    "even_bonferroni_order": 2,
+    "cutoffs": {
+      "60": {
+        "p_marginals": {
+          "19": "12696/480035",
+          "47": "29766/1187455",
+          "59": "5913/298127"
+        },
+        "conditioned_model_ratio": "15754731031097/11305927825200",
+        "actual_window_ratio": "2552048935954681776672237/1000414368536429847096100"
+      },
+      "1000": {
+        "p_marginals": {
+          "19": "4920/489269",
+          "47": "9840/1210297",
+          "59": "31995/1519309"
+        },
+        "conditioned_model_ratio": "16822756159631/11745075185712",
+        "actual_window_ratio": "10921233190119720140363991/4163050628762079290692369"
+      },
+      "60000": {
+        "p_marginals": {
+          "19": "0",
+          "47": "0",
+          "59": "0"
+        },
+        "conditioned_model_ratio": "52687/35424",
+        "actual_window_ratio": "8193/3008"
+      }
+    }
+  }
+}

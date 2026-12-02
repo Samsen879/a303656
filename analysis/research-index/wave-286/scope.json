@@ -1,0 +1,45 @@
+{
+  "wave": 286,
+  "local_for": 787,
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "priority_prs": [367, 356, 693, "765–774"],
+  "source_heads": {
+    "2214": "538f323a0cb45a67421905ebdae3b4b61383e5e6",
+    "2219": "829974319f71a3ece53c681ed93c103d74a78942",
+    "2342": "44805280456228a4caa32824da7bd8452514b7ab",
+    "2368": "a3a3fc37d5f402485d992be8f14a7edbeb44bc04",
+    "2372": "a17026663ac32f18791708419014479e58e0cc7e"
+  },
+  "conditional_s65": {
+    "status": "verified implication, omitted-tail hypothesis remains unproved",
+    "match_pr": 2368,
+    "not_the_parity_cap_pr": 2372,
+    "hypothesis": "B_Q<=1886/10^18",
+    "verified_coarse_upper": "4932686801/10^24",
+    "payment_ticks_at_hypothesis": 695458703,
+    "head_plus_payment_plus_reserve": 224202280465113,
+    "payment_at_1887_over_1e18": 695580716,
+    "benchmark_ticks": 695459221,
+    "strict_ppm_matched": "224.202280465631",
+    "arithmetic_margin_ticks": 518,
+    "window_denominator": "floor(2X)-floor(X)",
+    "local_rows": 7200,
+    "retained_depths_5_17": [27,15],
+    "primitive_dyadic_ratio": "47/40",
+    "weighted_AP_period_factor": 680,
+    "weighted_AP_two_modulus_bits": 25820
+  },
+  "inherited": {
+    "earliest_verified": {"pr": 2372, "s": 66, "strict_ppm": "224.202270627260"},
+    "later_tighter": {"pr": 2219, "s": 69, "strict_ppm": "224.202035273588"},
+    "asymptotic_pr": 2060
+  },
+  "open": [
+    "s=65 matching #2368 unconditionally",
+    "literal rank-7 C/T",
+    "H91 tenth",
+    "critical every-window Boolean lower bound",
+    "global zero rate"
+  ],
+  "remote_writes": false
+}

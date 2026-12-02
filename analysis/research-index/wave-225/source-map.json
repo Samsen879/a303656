@@ -1,0 +1,58 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 2054,
+      "head": "8d1399618e9551b372ded6ed5e26db00c54f824b",
+      "path": "analysis/analysis/h91_literal_signed_norm_test/README.md",
+      "local": "sources/2054/README.md",
+      "git_blob": "516a067862bfb0897213d15306abcfb770200284",
+      "url": "https://github.com/Samsen879/a303656/blob/8d1399618e9551b372ded6ed5e26db00c54f824b/analysis/analysis/h91_literal_signed_norm_test/README.md"
+    },
+    {
+      "pr": 2054,
+      "head": "8d1399618e9551b372ded6ed5e26db00c54f824b",
+      "path": "analysis/analysis/h91_literal_signed_norm_test/replay.py",
+      "local": "sources/2054/replay.py",
+      "git_blob": "84eb7090dd22bf4dae2aee9c9f172b80edaa9155",
+      "url": "https://github.com/Samsen879/a303656/blob/8d1399618e9551b372ded6ed5e26db00c54f824b/analysis/analysis/h91_literal_signed_norm_test/replay.py"
+    },
+    {
+      "pr": 1166,
+      "head": "1f9a86b048baf0c53bf019ec073605135f60cca1",
+      "path": "analysis/terminal-gaussian-explicit-positive-threshold/README.md",
+      "local": "sources/1166/README.md",
+      "git_blob": "d5556ba3f5bedd958e2abe5ac24e0beb3927b61b",
+      "url": "https://github.com/Samsen879/a303656/blob/1f9a86b048baf0c53bf019ec073605135f60cca1/analysis/terminal-gaussian-explicit-positive-threshold/README.md"
+    },
+    {
+      "pr": 1166,
+      "head": "1f9a86b048baf0c53bf019ec073605135f60cca1",
+      "path": "analysis/terminal-gaussian-explicit-positive-threshold/verify.py",
+      "local": "sources/1166/verify.py",
+      "git_blob": "73559c07caebb9d45b1e98bf0b966d9e0e12b0cd",
+      "url": "https://github.com/Samsen879/a303656/blob/1f9a86b048baf0c53bf019ec073605135f60cca1/analysis/terminal-gaussian-explicit-positive-threshold/verify.py"
+    },
+    {
+      "pr": 374,
+      "head": "a0247aca327a327150169d6fefac1d7e8fad4c0a",
+      "path": "analysis/.r12_finite_x_transfer/TRANSFER.md",
+      "local": "sources/374/TRANSFER.md",
+      "git_blob": "caa9ee90ba2ae01770d376d180ae34a1dcc00315",
+      "url": "https://github.com/Samsen879/a303656/blob/a0247aca327a327150169d6fefac1d7e8fad4c0a/analysis/.r12_finite_x_transfer/TRANSFER.md"
+    },
+    {
+      "pr": 1943,
+      "head": "3106122a8e988b667a530abf5bb04967ee6ed72a",
+      "path": "analysis/analysis/h91_fixed_anchor_cubic_spacing_wave201/h91_crossphase.py",
+      "local": "sources/1943/h91_crossphase.py",
+      "git_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523",
+      "url": "https://github.com/Samsen879/a303656/blob/3106122a8e988b667a530abf5bb04967ee6ed72a/analysis/analysis/h91_fixed_anchor_cubic_spacing_wave201/h91_crossphase.py"
+    }
+  ],
+  "supplied_inputs": {
+    "inputs/all_odd.py": "8ab639ec3c34484ea982b4e84d5ccca08f107946534e501737efd24571fe0d42",
+    "inputs/two_band.py": "43a959963d3611f3c1d603cb4a5644a111d053a66ad1d89084752e24187d2c37",
+    "inputs/theta.py": "8b501d131dfc02d3bffeff8cc126debd1d72bedd2676a00b683a3f4d96cbba75"
+  }
+}

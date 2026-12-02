@@ -1,0 +1,38 @@
+{
+  "verified_heads": {
+    "2497": "4dd12dc9239c8381bb9f3cba937588c7b59abaeb",
+    "2500": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "2499": "1740be5f81c5ea919a38d8b7611e7f93dc769c1f"
+  },
+  "previous": "followup-dependencies-318.json",
+  "preceding_local_seal": "b7241725be9840c7c458a6be6eaa72e2d0a20a75",
+  "not_git_ancestry": true,
+  "main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "official_readback": "d5c04951c3554db1c0ad0b34d3eeff3418676ccc",
+  "upstream_heads": {
+    "2430": "9527dedc8145ec36298878aa70c53e868ff3ee45",
+    "2461": "aab3606c0526db559b82fda3b76d6732b0764b07"
+  },
+  "edges": {
+    "2497": [
+      "literal cubic and two twists at 17 and 29",
+      "Kani optimal complementary cover; Morgan even-subset Weil pairing",
+      "Benedetto type-II degree and honest-direction rule; Riemann\u2013Hurwitz",
+      "2482 antecedent for the separate (3,4) scope only"
+    ],
+    "2500": [
+      "2430 exact original lattice and full-modulus Kloosterman",
+      "2461 original stationary ranges, exterior and hard cutoff",
+      "the archived d=65 same-q, slope and exact Fourier annexes"
+    ],
+    "2499": [
+      "actual signed axes and four archived inputs of D13_fixed_U_double_circle_middle.zip",
+      "split Gaussian arithmetic at 13, signed Hensel lifting and native orientation"
+    ]
+  },
+  "source_pins": [
+    "../indices/blobs.json",
+    "../indices/antecedent-pins.json",
+    "../indices/native-archive.json"
+  ]
+}

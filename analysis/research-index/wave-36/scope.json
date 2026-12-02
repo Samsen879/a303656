@@ -1,0 +1,73 @@
+{
+  "wave": 36,
+  "extends": ["../wave-30/progress.json","../wave-33/scope.json","../wave-35/scope.json"],
+  "1086": {
+    "head":"2e11cab01b367114586c94709e2b60e14539f8b9",
+    "literal_domain":"n=N/441=39929*C; x in [R-125*3^64*65536+1,R], x=3 mod 3^64, v5(y)=1",
+    "crt_mod125":[1,26,99,124], "descendants_mod3^71":2187,
+    "actual_addresses":262144, "cubic_affine_candidates":6655, "quartic_affine_candidates":2473,
+    "exact_modular_hits_in_ordinate_band":0, "relative_anticipated_width_lt":"1/80",
+    "independent":"full direct modular enumeration plus descendant arithmetic and nearby positive"
+  },
+  "1089": {
+    "head":"a700a4434e6e40b8a538e8c5592bf2cdc64c5ce6",
+    "domain":"four directed sectors of the same literal n, inherited parent certificate",
+    "essential_guards":["opposite Gaussian orientation at prime 39929","v5(Y)=1",
+      "both coordinates equal F_sigma(3,s*u) modulo 3^64",
+      "inclusive inverse strip S*ell<=-c*X+sigma*d*Y<=S*R"],
+    "directed_bounds":"0<5X<3R and sigma*Y>0",
+    "true_nearby_positive_candidates":[1464,2071],
+    "independent":"full source replay, no new target Hensel root needed; three dropped-guard arithmetic controls for each orientation on nonliteral norms",
+    "rank7_unrestricted_C":"UNKNOWN"
+  },
+  "1082": {
+    "head":"66d3859772a2662da1e9f9f75b66d332596b6a1e",
+    "scope":"native three-label QR first term in degree<=3 Gaussian integer numerators, common cY^2 denominator, input coefficient abs<=2^18000",
+    "proved":"nonreal QR allocations excluded by native formal-pencil argument",
+    "literal_height_rational_control_v5":"-40372790223720346856100",
+    "original_short_replay_matched":true
+  },
+  "1090": {
+    "head":"8339069efb09981b0caaaeade74a5f1d124d03a9",
+    "scope":"exclusion of final pure-real common nonzero vQ branch of #1082 on the literal model",
+    "kernel":{"dimension":10,"modulus":"5^170000","nonzero_short_max_norm_excluded":"2^39000",
+              "exact_rows_checked":10,"abs_det":"5^170000","exact_rows_stream_sha256":"26264fbe012bca804929cce376b721de9f48fa97b1c582908ccf8f1c49deef89"},
+    "rounded":{"usage":"exact inverse and perturbation only","inverse_infinity_norm_lt":"2^-400",
+               "sha256":"c050b3e4f7aa2282c63a19a2324093b88333193aec7d2b4b65a845b98a251aa5"},
+    "independent":"full generator, exact modular dot and integer determinant independently verified, rounded archive byte match, 924 log gaps independently checked",
+    "valuation_A_upper_exclusive":78013467664127,
+    "small_integer_control":791,
+    "others":"unrestricted ordinary-height integers outside this fixed polynomial model remain open"
+  },
+  "1092": {
+    "head":"88848a61ad31c50080dc84e3db813be9c9b333f4",
+    "domain":{"index":14,"j":9,"alpha":[1,47,9,0],"twist":1,"x0":1,
+              "key":[3,4,1,4,5],"center":[245,136,23,4,5],"level":14},
+    "p13_candidates":1221,"p13_nonempty":211,"p14_roots":"31*11^36","reduced_weight":"11^23",
+    "batches":[33,33,55,55,33,2],"m8_rows":176,"ancestors":16,
+    "ledger_sha256":"ec9765794fb7854517791db7d1166253065cc008a62175833600415f9ebe4bab",
+    "atlas_sha256":"aca8844fa597fcd28d21f78e8bbf898331410bed0e9337422eca4cf3dde264ef",
+    "index_exceptions":{"none_single_slot":[[9,6],[80,12],[94,0]],
+                      "none_single_slot_intercept_factorization":[[9,6],[94,0]],"valid_index":"u1+u2 mod11"},
+    "independent":"all 211 frozen rows and all 176 screen rows rejoined; atlas and four original controls; actual A/B carry stages regenerated; all dense generations inherited",
+    "staged_replays":{"2":{"seconds":10.403,"exit_code":0,"stop":"first COORD"},"3":{"seconds":12.661,"exit_code":0,"stop":"first COORD"}},
+    "full_coefficient_generation_reproduced":false
+  },
+  "relations":[
+    {"from":1089,"to":1086,"kind":"mathematical and actual certificate transport"},
+    {"from":1086,"to":1083,"kind":"previous CRT parent transport context"},
+    {"from":1090,"to":1082,"kind":"remaining literal QR branch"},
+    {"from":1082,"to":1075,"kind":"native pencil and coefficient cap"},
+    {"from":1092,"to":972,"kind":"fixed p13 domain and parent classes"},
+    {"from":1092,"to":1074,"kind":"frozen batch and raw input"},
+    {"from":1092,"to":1049,"kind":"frozen Schur input"},
+    {"from":1092,"to":979,"kind":"frozen ancestor input"},
+    {"from":1092,"to":1021,"kind":"frozen reader input"}
+  ],
+  "preserved_priority":{
+    "367":["224885250841757/10^18","227577731963248/10^18 fixed mod216"],
+    "356":["348499/348511","4788/4788","finite joint 5/29 and admissible wings"],
+    "693":"19,487,171 fixed index-76 twist-1 x0=1 mod-121 parents extinguished at 11^11",
+    "765-774":"original label, height, gauge and certificates by PR"
+  }
+}

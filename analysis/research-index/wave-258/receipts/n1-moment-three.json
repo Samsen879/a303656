@@ -1,0 +1,21 @@
+{
+  "id": "n1-moment-three",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "archive/agent_endpoint/short_coupon_moment_gate.py",
+    "3"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.902792,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/n1-moment-three.stdout",
+    "sha256": "45faa5f78deb083f129d546b41eb88548369672490d0d0257271b8d1aeb450fe"
+  },
+  "stderr": {
+    "path": "receipts/n1-moment-three.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "1215-independent-compile",
+  "argv": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "panel-independent.cpp",
+    "-o",
+    "panel-independent"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.730094,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1215-independent-compile.stdout",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "receipts/1215-independent-compile.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

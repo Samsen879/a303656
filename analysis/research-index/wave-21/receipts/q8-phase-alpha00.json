@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "-u",
+    "q8_resume.py",
+    "--input-root",
+    "../../..",
+    "phase",
+    "--alpha",
+    "0",
+    "--output",
+    "q8-checkpoints"
+  ],
+  "timeout_seconds": 85,
+  "exit_code": 0,
+  "wall_seconds": 7.088559,
+  "user_seconds": 6.962213,
+  "system_seconds": 0.073476
+}

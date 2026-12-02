@@ -1,0 +1,21 @@
+{
+  "alpha": 9,
+  "argv": [
+    "python3",
+    "-B",
+    "-u",
+    "q8_tenth_resume.py",
+    "--input-root",
+    "../../..",
+    "--output",
+    "p10-checkpoints",
+    "--alpha",
+    "9"
+  ],
+  "wall_seconds": 4.43579,
+  "timeout_seconds": 85,
+  "exit_code": 0,
+  "checkpoint_sha256": "9b381b6f4c68a6a7f73d6a7f09d62d10a1a311d371808768c3f513c2a510df72",
+  "stdout_sha256": "dd1adc0d9193e4c4f8d6dbb5c8a4f132c67ca48bca670c2133f4432285baf4ad",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

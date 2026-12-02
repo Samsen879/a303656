@@ -1,0 +1,128 @@
+[
+  {
+    "id": "height-independent",
+    "argv": [
+      "python3",
+      "-I",
+      "-B",
+      "height-independent.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 0.067775,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/height-independent.stdout",
+      "sha256": "dff1f075c613781458931660593d5d94a0bee5e554265ae8449072240bee9424"
+    },
+    "stderr": {
+      "path": "receipts/height-independent.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "independent",
+    "argv": [
+      "python3",
+      "-u",
+      "-I",
+      "-B",
+      "independent.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 98.400458,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/independent.stdout",
+      "sha256": "2248c054ed4abb5c7a47349100684357c147bce83c331f4f769506f32852e047"
+    },
+    "stderr": {
+      "path": "receipts/independent.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pinned-slices",
+    "argv": [
+      "python3",
+      "-u",
+      "-I",
+      "-B",
+      "pinned-slices.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 73.009058,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pinned-slices.stdout",
+      "sha256": "9e843549f1d65a33aced2b75f5b519fd1dec464e572422b612fdb7713587f9ea"
+    },
+    "stderr": {
+      "path": "receipts/pinned-slices.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pr-1249",
+    "argv": [
+      "python3",
+      "-I",
+      "-B",
+      "verify_nine.py"
+    ],
+    "cwd": "sources/pr-1249",
+    "wall_seconds": 0.035617,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pr-1249.stdout",
+      "sha256": "395caaab7f85b143527b68f841c023d9b8b265c4d4bf9520490f22443010a6ea"
+    },
+    "stderr": {
+      "path": "receipts/pr-1249.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pr-1519",
+    "argv": [
+      "python3",
+      "-I",
+      "-B",
+      "../pr-1519/height.py"
+    ],
+    "cwd": "sources/pr-1436",
+    "wall_seconds": 0.158712,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pr-1519.stdout",
+      "sha256": "42753ad7c22ca0c0d48d20619641f577933c0a42bd34d28ba392bfb64e8d327d"
+    },
+    "stderr": {
+      "path": "receipts/pr-1519.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pr-1520",
+    "argv": [
+      "python3",
+      "-u",
+      "-I",
+      "-B",
+      "sources/pr-1520/active31.py",
+      "sources/pr-1491/pair379.py",
+      "sources/pr-1488/phase379.py",
+      "sources/pr-367/replay.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 77.098414,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pr-1520.stdout",
+      "sha256": "a49af386d8eb84b5e71d7da81640efc7ac771aee5cd824fb1d7224e86316ba47"
+    },
+    "stderr": {
+      "path": "receipts/pr-1520.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+]

@@ -1,0 +1,11 @@
+PASS exact Q1/Q2 identities and resultant: only 11,41,1252721 outside 2,3,5.
+PASS 11 impossible, 1252721 smooth-point control, 41 unique bad residue e=4.
+PASS complete 2-adic eight-class point table; every e locally soluble at 3 and5.
+PROVED: every integer e is soluble at every place except possibly41.
+Combined with exact 41 criterion: everywhere local iff e!=4 mod41 or v_41(Delta_e) odd.
+PASS f_4 mod41 =17(x-13)^2(x-34)^2; 17 is a nonsquare.
+PASS node lift residues 41*(39-5k),41*(38-5k) for e=4+41k.
+PROVED: all integer e==4 mod41 except e==660 or988 mod1681 have C_e(Q_41)=empty.
+Actual negative control e=4; exact literal w1 is outside this exclusion.
+PASS complete local criterion controls: e4 v_41(Delta)=2 negative; e660/e988 v=3 with explicit Hensel points.
+PASS growing physical exclusion: e=4+410h<=Z_n^2, h not18/27 mod41; exact count and budget.

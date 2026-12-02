@@ -1,0 +1,20 @@
+{
+  "id": "baseline",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "baseline.py"
+  ],
+  "cwd": "sources/pr-1456",
+  "wall_seconds": 8.297043,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/baseline.stdout",
+    "sha256": "eb3b77b8e326761bd52ef8170e6c9751cef9e07e283356bc29e222a7a1cd8e5d"
+  },
+  "stderr": {
+    "path": "receipts/baseline.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "independent",
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "independent.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 0.07939,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/independent.stdout",
+      "sha256": "0c000a26f08b548644fc099f275b136263761f951ea21908333aec00a12a0040"
+    },
+    "stderr": {
+      "path": "receipts/independent.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pr-1400",
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "verify.py"
+    ],
+    "cwd": "sources/pr-1400",
+    "wall_seconds": 0.020382,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pr-1400.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "receipts/pr-1400.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pr-1402",
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "verify.py"
+    ],
+    "cwd": "sources/pr-1402",
+    "wall_seconds": 0.025213,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pr-1402.stdout",
+      "sha256": "9a3f66ac6fd42dd083b81e7fdb1fab6fbdea601caafe4d9dee8ffd02945c060e"
+    },
+    "stderr": {
+      "path": "receipts/pr-1402.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pr-1405",
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "verify.py"
+    ],
+    "cwd": "sources/pr-1405",
+    "wall_seconds": 0.022918,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pr-1405.stdout",
+      "sha256": "2af5c5a7d10dce771fabd89433e87a9644583a41f1d7f449db5642b12f7f6176"
+    },
+    "stderr": {
+      "path": "receipts/pr-1405.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pr-1407",
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "verify.py"
+    ],
+    "cwd": "sources/pr-1407",
+    "wall_seconds": 0.020311,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pr-1407.stdout",
+      "sha256": "6b5619f5b243540e686af1e3e77ecef4437b340de96e9f0c9652d05532dec58d"
+    },
+    "stderr": {
+      "path": "receipts/pr-1407.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+]

@@ -1,0 +1,141 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1606,
+      "head": "ffbead72da9317d2ebdb054982d0eea6259f4d26",
+      "path": "analysis/h91-shifted-half-index-bounded-gcd/README.md",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/ffbead72da9317d2ebdb054982d0eea6259f4d26/analysis/h91-shifted-half-index-bounded-gcd/README.md",
+      "local": "sources/1606/README.md",
+      "git_blob": "5d3c0d91ed939dcbcf51850520c56db569699a7c"
+    },
+    {
+      "pr": 1606,
+      "head": "ffbead72da9317d2ebdb054982d0eea6259f4d26",
+      "path": "analysis/h91-shifted-half-index-bounded-gcd/frozen_orbit.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/ffbead72da9317d2ebdb054982d0eea6259f4d26/analysis/h91-shifted-half-index-bounded-gcd/frozen_orbit.py",
+      "local": "sources/1606/frozen_orbit.py",
+      "git_blob": "19661330a49a575c1a3cc4d26bcbba85518138d8"
+    },
+    {
+      "pr": 1606,
+      "head": "ffbead72da9317d2ebdb054982d0eea6259f4d26",
+      "path": "analysis/h91-shifted-half-index-bounded-gcd/verify.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/ffbead72da9317d2ebdb054982d0eea6259f4d26/analysis/h91-shifted-half-index-bounded-gcd/verify.py",
+      "local": "sources/1606/verify.py",
+      "git_blob": "e0287f7578630e83fedb01aab14b04be23464e69"
+    },
+    {
+      "pr": 1611,
+      "head": "8da912004e3ccc7a095fe7be173df08cc91a3ff4",
+      "path": "analysis/h91-growing-shift-bounded-gcd-gaussian-exclusions/README.md",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/8da912004e3ccc7a095fe7be173df08cc91a3ff4/analysis/h91-growing-shift-bounded-gcd-gaussian-exclusions/README.md",
+      "local": "sources/1611/README.md",
+      "git_blob": "5efcc197658e7269e50a5dac782d6c3d646ac123"
+    },
+    {
+      "pr": 1611,
+      "head": "8da912004e3ccc7a095fe7be173df08cc91a3ff4",
+      "path": "analysis/h91-growing-shift-bounded-gcd-gaussian-exclusions/frozen_orbit.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/8da912004e3ccc7a095fe7be173df08cc91a3ff4/analysis/h91-growing-shift-bounded-gcd-gaussian-exclusions/frozen_orbit.py",
+      "local": "sources/1611/frozen_orbit.py",
+      "git_blob": "19661330a49a575c1a3cc4d26bcbba85518138d8"
+    },
+    {
+      "pr": 1611,
+      "head": "8da912004e3ccc7a095fe7be173df08cc91a3ff4",
+      "path": "analysis/h91-growing-shift-bounded-gcd-gaussian-exclusions/verify.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/8da912004e3ccc7a095fe7be173df08cc91a3ff4/analysis/h91-growing-shift-bounded-gcd-gaussian-exclusions/verify.py",
+      "local": "sources/1611/verify.py",
+      "git_blob": "2f95ed34619ba6072bd5de5f77f4b1ffcdde1fe6"
+    },
+    {
+      "pr": 1607,
+      "head": "a55201f05515869f21a0a708ccd73d79ce669c63",
+      "path": "analysis/compressed-actual-transfer-native-mod7-floor/README.md",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/a55201f05515869f21a0a708ccd73d79ce669c63/analysis/compressed-actual-transfer-native-mod7-floor/README.md",
+      "local": "sources/1607/README.md",
+      "git_blob": "39c96f2602c3a75d938ab81f21db5fc590c87777"
+    },
+    {
+      "pr": 1607,
+      "head": "a55201f05515869f21a0a708ccd73d79ce669c63",
+      "path": "analysis/compressed-actual-transfer-native-mod7-floor/verify.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/a55201f05515869f21a0a708ccd73d79ce669c63/analysis/compressed-actual-transfer-native-mod7-floor/verify.py",
+      "local": "sources/1607/verify.py",
+      "git_blob": "22fc81df6bdf0e34bfe7a22d03ee2712834e5519"
+    },
+    {
+      "pr": 1436,
+      "head": "76ae17fcfac7ba2e1adc0f8859d75855e63bb118",
+      "path": "analysis/h91-frozen-first48-trace-simultaneous/verify.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/76ae17fcfac7ba2e1adc0f8859d75855e63bb118/analysis/h91-frozen-first48-trace-simultaneous/verify.py",
+      "git_blob": "19661330a49a575c1a3cc4d26bcbba85518138d8",
+      "local": "sources/1436/verify.py"
+    },
+    {
+      "pr": "nine-and-47",
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/2d08e48a3a2934c05ec7d4d463ecd9a494d95916/analysis/r10_pell_nine_h91/verify_nine.py",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "local": "sources/nine-and-47/verify_nine.py"
+    },
+    {
+      "pr": 1592,
+      "head": "8c9a6b033fb9db4147df371751652188997a0be0",
+      "path": "analysis/multiplicative-order-double-exponential-threshold/README.md",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/8c9a6b033fb9db4147df371751652188997a0be0/analysis/multiplicative-order-double-exponential-threshold/README.md",
+      "local": "sources/1592/README.md",
+      "git_blob": "6a6a8d4c1a4fe10c4d1ae3ccc2bc6e2da77b7ae0"
+    },
+    {
+      "pr": 1592,
+      "head": "8c9a6b033fb9db4147df371751652188997a0be0",
+      "path": "analysis/multiplicative-order-double-exponential-threshold/slice-totals.json",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/8c9a6b033fb9db4147df371751652188997a0be0/analysis/multiplicative-order-double-exponential-threshold/slice-totals.json",
+      "local": "sources/1592/slice-totals.json",
+      "git_blob": "42790cb88b630338dfd5cc242bebc05e136724ae"
+    },
+    {
+      "pr": 1592,
+      "head": "8c9a6b033fb9db4147df371751652188997a0be0",
+      "path": "analysis/multiplicative-order-double-exponential-threshold/verify.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/8c9a6b033fb9db4147df371751652188997a0be0/analysis/multiplicative-order-double-exponential-threshold/verify.py",
+      "local": "sources/1592/verify.py",
+      "git_blob": "f9ccc0a34518d11fdf3db81deed51789608bec1d"
+    },
+    {
+      "pr": 1600,
+      "head": "66937315f98e40a73a6535236c5469b240a17d1d",
+      "path": "analysis/inert-within-bit-interaction-uniform-order-tail/README.md",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/66937315f98e40a73a6535236c5469b240a17d1d/analysis/inert-within-bit-interaction-uniform-order-tail/README.md",
+      "local": "sources/1600/README.md",
+      "git_blob": "b903f6b02d6e8c6e185cbd77a4597672fecd09c4"
+    },
+    {
+      "pr": 1600,
+      "head": "66937315f98e40a73a6535236c5469b240a17d1d",
+      "path": "analysis/inert-within-bit-interaction-uniform-order-tail/verify.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/66937315f98e40a73a6535236c5469b240a17d1d/analysis/inert-within-bit-interaction-uniform-order-tail/verify.py",
+      "local": "sources/1600/verify.py",
+      "git_blob": "3cac56194dfce2ca291c2fdc7e3ed7e3e49ea624"
+    },
+    {
+      "pr": 1604,
+      "head": "675b77bae90224be0d657e891b9163661e3f73b7",
+      "path": "analysis/inert-proxy-actual-gaussian-divisor-truncated-cross-moment/README.md",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/675b77bae90224be0d657e891b9163661e3f73b7/analysis/inert-proxy-actual-gaussian-divisor-truncated-cross-moment/README.md",
+      "local": "sources/1604/README.md",
+      "git_blob": "bc84d9ad11a7e2e11d73604e1578fd215c47529a"
+    },
+    {
+      "pr": 1604,
+      "head": "675b77bae90224be0d657e891b9163661e3f73b7",
+      "path": "analysis/inert-proxy-actual-gaussian-divisor-truncated-cross-moment/verify.js",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/675b77bae90224be0d657e891b9163661e3f73b7/analysis/inert-proxy-actual-gaussian-divisor-truncated-cross-moment/verify.js",
+      "local": "sources/1604/verify.js",
+      "git_blob": "b58f5679c4426e57243c32709f49474524c07755"
+    }
+  ]
+}

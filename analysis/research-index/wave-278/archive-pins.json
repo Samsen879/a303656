@@ -1,0 +1,25 @@
+{
+  "archive_paths": {
+    "shared": "/workspace/shared/a303656_web5/P6/source.zip"
+  },
+  "excerpts": {
+    "archive-excerpts/inner/SHA256SUMS.json": "c81cfe62493d0e75e28c9f9ecbf3f0951fedb56f67d13ef068e6349a4565efd9",
+    "archive-excerpts/inner/frozen_outputs/direct_reconstruction.json": "e0f7fabdbbad8637f42d22778db88fc723d9c8951e1b8218d2d3d70017fbd7ff",
+    "archive-excerpts/inner/manifest.json": "273f700523c0aa8959e1eb61f1c29ab62fbf21f7a4eb187490f1b35adb4537df",
+    "archive-excerpts/inner/results/refined_minus_cunningham.json": "f6b10d55be4b619137ab97b501d45a5800eed4f377aecbc4c60d7da39cb0b32c",
+    "archive-excerpts/inner/search_agent/seven_integer_run.out": "38e2a3102057a06abb99d85cdcc7a05524f555aa1c7190caf1273e2327504824",
+    "archive-excerpts/outer/P6_D13_research_report.md": "ea719eaac5d2a1076228a8e886719db0d5dde37c778c5962d8aa6b2025cefbbe",
+    "archive-excerpts/outer/SHA256SUMS.json": "7637d25954b66abf4f2eb327d73539c16e157bc92222f10ae8f0234f5481f46b",
+    "archive-excerpts/outer/audit_agent/seven_hits_failure_classification.json": "0f87313e87eacdfc071b40e283f3fafb63614a1be5f6e6d1cd432215361b6df7"
+  },
+  "inner": {
+    "member_manifest_count": 56,
+    "path": "P6_D13/search_agent/P6_D13_portable_seven_search.zip",
+    "sha256": "c71d200afffd21a73285cf4147d834cc49ef84e9aa71bba6026da27467d9c143"
+  },
+  "outer": {
+    "member_manifest_count": 159,
+    "name": "source.zip",
+    "sha256": "31b1f2e6764dc36ea7f1b47557000b5b22001070ebc30e086d0c318c206afdc8"
+  }
+}

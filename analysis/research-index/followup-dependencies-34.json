@@ -1,0 +1,36 @@
+{
+  "previous": "followup-dependencies-33.json",
+  "edges": [
+    {
+      "from": 1080,
+      "to": 1084,
+      "type": "mathematical_premise",
+      "scope": "joint projection and local first-moment precision"
+    },
+    {
+      "from": 1084,
+      "to": 1085,
+      "type": "mathematical_continuation",
+      "scope": "marked p sharpens full prime-power squared L2 tail"
+    },
+    {
+      "from": 1085,
+      "to": 1087,
+      "type": "mathematical_premise",
+      "scope": "marked collision budget controls stopped variation, not entrance"
+    },
+    {
+      "from": 1075,
+      "to": 1082,
+      "type": "mathematical_comparison",
+      "scope": "same original rank pencil, distinct cubic pole class"
+    },
+    {
+      "from": 1083,
+      "to": 1086,
+      "type": "mathematical_continuation",
+      "scope": "quartic parent transport, scoped finite not complete cofactor"
+    }
+  ],
+  "not_git_ancestry": true
+}

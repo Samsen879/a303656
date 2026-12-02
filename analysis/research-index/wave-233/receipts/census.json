@@ -1,0 +1,19 @@
+{
+  "id": "census",
+  "argv": [
+    "bash",
+    "-c",
+    "cd sources/2069 && python3 -B dyadic.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 5.560963,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/census.stdout",
+    "sha256": "8b567ccd35dd7262b4abb16e2c01c39c31cb509926345591bfc440fb12a633f8"
+  },
+  "stderr": {
+    "path": "receipts/census.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

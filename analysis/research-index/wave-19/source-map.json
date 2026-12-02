@@ -1,0 +1,585 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline": {
+    "pr": 787,
+    "head": "df4cd0695cfb72806df4bb8b52c81ae3900aa28b",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "file": "sources/787/FOLLOWUP.md",
+    "blob": "c76d2dfe60a1a1ac3335d5940cdae6cc837173ac"
+  },
+  "prs": {
+    "787": {
+      "number": 787,
+      "head": "df4cd0695cfb72806df4bb8b52c81ae3900aa28b",
+      "branch": "research/maintained-theorem-index",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+      "selected_files": []
+    },
+    "973": {
+      "number": 973,
+      "head": "99a95567646d3eadde658603a0116e905c9b8992",
+      "branch": "research/near-conductor-same-h-mobius-cancellation",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Cancel all proper near-conductor projection addresses exactly",
+      "selected_files": [
+        {
+          "path": "analysis/near-conductor-same-h-mobius-cancellation/README.md",
+          "blob": "122135622efa1238471e3211de5bc53be22bfb0d"
+        },
+        {
+          "path": "analysis/near-conductor-same-h-mobius-cancellation/replay-output.txt",
+          "blob": "52d12c8d4c7e30bd7193a5adfd944e7bda75c45c"
+        },
+        {
+          "path": "analysis/near-conductor-same-h-mobius-cancellation/replay.mjs",
+          "blob": "1c309138743c5ae3b13c48db38273a9edcf865d2"
+        }
+      ]
+    },
+    "974": {
+      "number": 974,
+      "head": "33041f3fb9b94028f2276349c28cb381420150b1",
+      "branch": "research/pell-relative-norm-sharp-denominator-four",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Give a sharp denominator-four criterion for the original Pell quotient",
+      "selected_files": [
+        {
+          "path": "analysis/pell-relative-norm-sharp-denominator-four/README.md",
+          "blob": "bc7c9cc88c54657db40d52511db939d1ed5b7037"
+        },
+        {
+          "path": "analysis/pell-relative-norm-sharp-denominator-four/replay-output.txt",
+          "blob": "4457129b9a3f29db13760ce79fb57c4145979807"
+        },
+        {
+          "path": "analysis/pell-relative-norm-sharp-denominator-four/replay.py",
+          "blob": "110115f7b31c83bb0fcf4fe241cba6a1166f7352"
+        }
+      ]
+    },
+    "975": {
+      "number": 975,
+      "head": "ffbbae824e5cd525ee0967144e0a07efd6ab01d9",
+      "branch": "research/native-four-address-equal-marginal-countercontrol",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Show that side marginals do not determine signed native CRT occupancy",
+      "selected_files": [
+        {
+          "path": "analysis/native-four-address-equal-marginal-countercontrol/README.md",
+          "blob": "08a471eecbee40b7d3ad6c7ac3a81c387fcf6de2"
+        },
+        {
+          "path": "analysis/native-four-address-equal-marginal-countercontrol/replay-output.txt",
+          "blob": "d64e41a10b7d78303e745e354cb8908a9c60cb16"
+        },
+        {
+          "path": "analysis/native-four-address-equal-marginal-countercontrol/replay.mjs",
+          "blob": "e1a28e19ecd658efe018a6f56ff23e801879cf44"
+        }
+      ]
+    },
+    "976": {
+      "number": 976,
+      "head": "1e932307fed9a0eb47eba000ea45f008f3a391a2",
+      "branch": "research/pell-frozen-quotient-two-binary-forms",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Reduce the frozen quotient to two small binary norm forms",
+      "selected_files": [
+        {
+          "path": "analysis/pell-frozen-quotient-two-binary-forms/README.md",
+          "blob": "4e8ec46f26aa1cfd5072f989965a84a759894102"
+        },
+        {
+          "path": "analysis/pell-frozen-quotient-two-binary-forms/replay-output.txt",
+          "blob": "3a1d60302e5db3c1da0cc019eb46cba9b1b1f84b"
+        },
+        {
+          "path": "analysis/pell-frozen-quotient-two-binary-forms/replay.py",
+          "blob": "cd84bf72a47723c0de339a4400b60339684b2e0e"
+        }
+      ]
+    },
+    "977": {
+      "number": 977,
+      "head": "4224b8303d2dbaf1aee765276e52f16404990582",
+      "branch": "research/native-coupled-gaussian-denominator-obstruction",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Give exact Gaussian division and ordinary-height denominator obstructions",
+      "selected_files": [
+        {
+          "path": "analysis/native-coupled-gaussian-denominator-obstruction/README.md",
+          "blob": "82e36742760374a0d4735ba42e4c003f65a274b0"
+        },
+        {
+          "path": "analysis/native-coupled-gaussian-denominator-obstruction/verify.py",
+          "blob": "8062191f924e731b1c2fa96d303f6dae61ab6bd9"
+        }
+      ]
+    },
+    "978": {
+      "number": 978,
+      "head": "754b7f60f1598629e7a08cfdafeaf963a24fb37e",
+      "branch": "research/native-coupled-inert-depth",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Track the common early endpoint\u2019s inert valuation at arbitrary depth",
+      "selected_files": [
+        {
+          "path": "analysis/native-coupled-inert-depth/README.md",
+          "blob": "16cc8f5cfd875a341ddbeb93f3d2ca50be4328ea"
+        },
+        {
+          "path": "analysis/native-coupled-inert-depth/depth.py",
+          "blob": "2106f74bbcb39a97a9fb8cd0ac4c0b4beaf3aa05"
+        },
+        {
+          "path": "analysis/native-coupled-inert-depth/replay-output.txt",
+          "blob": "e63717b301961d386892e6c2f08144d29f994d6d"
+        },
+        {
+          "path": "analysis/native-coupled-inert-depth/verify.py",
+          "blob": "8062191f924e731b1c2fa96d303f6dae61ab6bd9"
+        }
+      ]
+    },
+    "979": {
+      "number": 979,
+      "title": "Classify a fixed K5(0) ancestor and obstruct cross-family tail transport",
+      "head": "a4977e47d2e4c4bf9b51eaf691948b38cd943738",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "branch": "research/native-k50-p14-rank-one-ancestor",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        {
+          "path": "analysis/native-k50-p14-rank-one-ancestor/README.md",
+          "blob": "52583b5409023fdb5ab565a40c08569be5c96686"
+        },
+        {
+          "path": "analysis/native-k50-p14-rank-one-ancestor/k50_p14_ancestor.py",
+          "blob": "36da52bb307f0e7873a9b72cbe570ed1c4d2811d"
+        },
+        {
+          "path": "analysis/native-k50-p14-rank-one-ancestor/replay-output.txt",
+          "blob": "5a7c6e2fc20a653a5397bfcc9c988a9137adde7a"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "path": "analysis/near-conductor-same-h-mobius-cancellation/README.md",
+      "blob": "122135622efa1238471e3211de5bc53be22bfb0d",
+      "pr": 973,
+      "head": "99a95567646d3eadde658603a0116e905c9b8992",
+      "file": "sources/973/README.md"
+    },
+    {
+      "path": "analysis/near-conductor-same-h-mobius-cancellation/replay-output.txt",
+      "blob": "52d12c8d4c7e30bd7193a5adfd944e7bda75c45c",
+      "pr": 973,
+      "head": "99a95567646d3eadde658603a0116e905c9b8992",
+      "file": "sources/973/replay-output.txt"
+    },
+    {
+      "path": "analysis/near-conductor-same-h-mobius-cancellation/replay.mjs",
+      "blob": "1c309138743c5ae3b13c48db38273a9edcf865d2",
+      "pr": 973,
+      "head": "99a95567646d3eadde658603a0116e905c9b8992",
+      "file": "sources/973/replay.mjs"
+    },
+    {
+      "path": "analysis/pell-relative-norm-sharp-denominator-four/README.md",
+      "blob": "bc7c9cc88c54657db40d52511db939d1ed5b7037",
+      "pr": 974,
+      "head": "33041f3fb9b94028f2276349c28cb381420150b1",
+      "file": "sources/974/README.md"
+    },
+    {
+      "path": "analysis/pell-relative-norm-sharp-denominator-four/replay-output.txt",
+      "blob": "4457129b9a3f29db13760ce79fb57c4145979807",
+      "pr": 974,
+      "head": "33041f3fb9b94028f2276349c28cb381420150b1",
+      "file": "sources/974/replay-output.txt"
+    },
+    {
+      "path": "analysis/pell-relative-norm-sharp-denominator-four/replay.py",
+      "blob": "110115f7b31c83bb0fcf4fe241cba6a1166f7352",
+      "pr": 974,
+      "head": "33041f3fb9b94028f2276349c28cb381420150b1",
+      "file": "sources/974/replay.py"
+    },
+    {
+      "path": "analysis/native-four-address-equal-marginal-countercontrol/README.md",
+      "blob": "08a471eecbee40b7d3ad6c7ac3a81c387fcf6de2",
+      "pr": 975,
+      "head": "ffbbae824e5cd525ee0967144e0a07efd6ab01d9",
+      "file": "sources/975/README.md"
+    },
+    {
+      "path": "analysis/native-four-address-equal-marginal-countercontrol/replay-output.txt",
+      "blob": "d64e41a10b7d78303e745e354cb8908a9c60cb16",
+      "pr": 975,
+      "head": "ffbbae824e5cd525ee0967144e0a07efd6ab01d9",
+      "file": "sources/975/replay-output.txt"
+    },
+    {
+      "path": "analysis/native-four-address-equal-marginal-countercontrol/replay.mjs",
+      "blob": "e1a28e19ecd658efe018a6f56ff23e801879cf44",
+      "pr": 975,
+      "head": "ffbbae824e5cd525ee0967144e0a07efd6ab01d9",
+      "file": "sources/975/replay.mjs"
+    },
+    {
+      "path": "analysis/pell-frozen-quotient-two-binary-forms/README.md",
+      "blob": "4e8ec46f26aa1cfd5072f989965a84a759894102",
+      "pr": 976,
+      "head": "1e932307fed9a0eb47eba000ea45f008f3a391a2",
+      "file": "sources/976/README.md"
+    },
+    {
+      "path": "analysis/pell-frozen-quotient-two-binary-forms/replay-output.txt",
+      "blob": "3a1d60302e5db3c1da0cc019eb46cba9b1b1f84b",
+      "pr": 976,
+      "head": "1e932307fed9a0eb47eba000ea45f008f3a391a2",
+      "file": "sources/976/replay-output.txt"
+    },
+    {
+      "path": "analysis/pell-frozen-quotient-two-binary-forms/replay.py",
+      "blob": "cd84bf72a47723c0de339a4400b60339684b2e0e",
+      "pr": 976,
+      "head": "1e932307fed9a0eb47eba000ea45f008f3a391a2",
+      "file": "sources/976/replay.py"
+    },
+    {
+      "path": "analysis/native-coupled-gaussian-denominator-obstruction/README.md",
+      "blob": "82e36742760374a0d4735ba42e4c003f65a274b0",
+      "pr": 977,
+      "head": "4224b8303d2dbaf1aee765276e52f16404990582",
+      "file": "sources/977/README.md"
+    },
+    {
+      "path": "analysis/native-coupled-gaussian-denominator-obstruction/verify.py",
+      "blob": "8062191f924e731b1c2fa96d303f6dae61ab6bd9",
+      "pr": 977,
+      "head": "4224b8303d2dbaf1aee765276e52f16404990582",
+      "file": "sources/977/verify.py"
+    },
+    {
+      "path": "analysis/native-coupled-inert-depth/README.md",
+      "blob": "16cc8f5cfd875a341ddbeb93f3d2ca50be4328ea",
+      "pr": 978,
+      "head": "754b7f60f1598629e7a08cfdafeaf963a24fb37e",
+      "file": "sources/978/README.md"
+    },
+    {
+      "path": "analysis/native-coupled-inert-depth/depth.py",
+      "blob": "2106f74bbcb39a97a9fb8cd0ac4c0b4beaf3aa05",
+      "pr": 978,
+      "head": "754b7f60f1598629e7a08cfdafeaf963a24fb37e",
+      "file": "sources/978/depth.py"
+    },
+    {
+      "path": "analysis/native-coupled-inert-depth/replay-output.txt",
+      "blob": "e63717b301961d386892e6c2f08144d29f994d6d",
+      "pr": 978,
+      "head": "754b7f60f1598629e7a08cfdafeaf963a24fb37e",
+      "file": "sources/978/replay-output.txt"
+    },
+    {
+      "path": "analysis/native-coupled-inert-depth/verify.py",
+      "blob": "8062191f924e731b1c2fa96d303f6dae61ab6bd9",
+      "pr": 978,
+      "head": "754b7f60f1598629e7a08cfdafeaf963a24fb37e",
+      "file": "sources/978/verify.py"
+    },
+    {
+      "pr": 979,
+      "head": "a4977e47d2e4c4bf9b51eaf691948b38cd943738",
+      "path": "analysis/native-k50-p14-rank-one-ancestor/README.md",
+      "blob": "52583b5409023fdb5ab565a40c08569be5c96686",
+      "file": "sources/979/README.md"
+    },
+    {
+      "pr": 979,
+      "head": "a4977e47d2e4c4bf9b51eaf691948b38cd943738",
+      "path": "analysis/native-k50-p14-rank-one-ancestor/k50_p14_ancestor.py",
+      "blob": "36da52bb307f0e7873a9b72cbe570ed1c4d2811d",
+      "file": "sources/979/k50_p14_ancestor.py"
+    },
+    {
+      "pr": 979,
+      "head": "a4977e47d2e4c4bf9b51eaf691948b38cd943738",
+      "path": "analysis/native-k50-p14-rank-one-ancestor/replay-output.txt",
+      "blob": "5a7c6e2fc20a653a5397bfcc9c988a9137adde7a",
+      "file": "sources/979/replay-output.txt"
+    }
+  ],
+  "upstream": [
+    {
+      "pr": 787,
+      "head": "df4cd0695cfb72806df4bb8b52c81ae3900aa28b",
+      "path": "analysis/research-index/FOLLOWUP.md",
+      "file": "sources/787/FOLLOWUP.md",
+      "blob": "c76d2dfe60a1a1ac3335d5940cdae6cc837173ac"
+    },
+    {
+      "pr": 787,
+      "head": "df4cd0695cfb72806df4bb8b52c81ae3900aa28b",
+      "path": "analysis/research-index/README.md",
+      "file": "sources/787/initial-index.md",
+      "blob": "0107557a9078ec07e717a946ff2e08307ef5b51b"
+    },
+    {
+      "pr": 787,
+      "head": "df4cd0695cfb72806df4bb8b52c81ae3900aa28b",
+      "path": "analysis/research-index/wave-02/README.md",
+      "file": "sources/787/wave-02.md",
+      "blob": "d12947baf7729d7711b23ed2fcc0c6a66eb7a434"
+    },
+    {
+      "pr": 787,
+      "head": "df4cd0695cfb72806df4bb8b52c81ae3900aa28b",
+      "path": "analysis/research-index/wave-03/README.md",
+      "file": "sources/787/wave-03.md",
+      "blob": "dbc555c0cd3a766e5ffa28df603ae5f1b491b802"
+    },
+    {
+      "pr": 787,
+      "head": "df4cd0695cfb72806df4bb8b52c81ae3900aa28b",
+      "path": "analysis/research-index/wave-18/README.md",
+      "file": "sources/787/wave-18.md",
+      "blob": "faffe1948786e5b11b293cbf85312cdb5a4ec97d"
+    },
+    {
+      "pr": 787,
+      "head": "df4cd0695cfb72806df4bb8b52c81ae3900aa28b",
+      "path": "analysis/research-index/wave-18/manifest.json",
+      "file": "sources/787/wave-18-manifest.json",
+      "blob": "d9f9072f5f61f86a594f5b47d44f6b7ad3b4a880"
+    },
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/README.md",
+      "blob": "b81a73883b5e858e1da5987cd62f9fb2a3d1fc76",
+      "file": "sources/213/README.md"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+      "file": "sources/367/README.md"
+    },
+    {
+      "pr": 965,
+      "head": "d4e642ed72fbbfff87bbc4a571257710651c2285",
+      "path": "analysis/native-mu18329-marked-repair/README.md",
+      "blob": "24b6351d74cbcc6b1484767d23866ee0c0293177",
+      "file": "sources/965/README.md"
+    },
+    {
+      "path": "analysis/native-marked-tangent-elimination/README.md",
+      "blob": "6a760122be6a53bace95cff5e1f47f09ce68e282",
+      "pr": 968,
+      "head": "f652e0915c4a552cfb1007d19ac97e950df8d13e",
+      "file": "sources/968/README.md"
+    },
+    {
+      "path": "analysis/ramanujan-far-layer-near-full-conductor/README.md",
+      "blob": "b966c5b35a51a4f5d2997007be9db5724ea4e44e",
+      "pr": 970,
+      "head": "fec9086988f506a8bcc162407433bcf658da038a",
+      "file": "sources/970/README.md"
+    },
+    {
+      "path": "analysis/pell-frozen-quotient-relative-rational-norm/README.md",
+      "blob": "7a7ac7b93a57823fc9b1f260083700c27ffd3e97",
+      "pr": 971,
+      "head": "7f412ff04fe2956dd54bf4619a547f9e0f603a78",
+      "file": "sources/971/README.md"
+    },
+    {
+      "path": "analysis/native-j9-p13-complete-key-partition/README.md",
+      "blob": "2be1cafdb7521fca878b406a6e2673097757b13c",
+      "pr": 972,
+      "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "file": "sources/972/README.md"
+    },
+    {
+      "pr": 958,
+      "head": "71d98da9789cc42eb430faea99d7606e2880badc",
+      "path": "analysis/native-typeii-distinct-vaughan-sparse-occupancy/README.md",
+      "blob": "fd0f321cadbb34446110143892fefa8ec8dad1ab",
+      "file": "sources/958/README.md"
+    },
+    {
+      "pr": 961,
+      "head": "06254d7020c16d30ec3877a46618d685c8e06f4b",
+      "path": "analysis/native-typeii-shoulder-composite-switch/README.md",
+      "blob": "0e6a46ba5574e92d9c6125689de9d782a7358a8d",
+      "file": "sources/961/README.md"
+    },
+    {
+      "pr": 964,
+      "head": "822f82008d83686ec9aff242b7c1aa0769f69b03",
+      "path": "analysis/native-typeii-small-mixed-shoulder-conductors/README.md",
+      "blob": "5b0af557fe341e61a74d088a40a3e47336e21ba4",
+      "file": "sources/964/README.md"
+    },
+    {
+      "pr": 205,
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/README.md",
+      "blob": "66bd56f9f66655761a962ea81f842a64740add74",
+      "file": "sources/205/README.md"
+    },
+    {
+      "pr": 756,
+      "head": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+      "path": "analysis/r12-native-index12-thirteenth-lifts/README.md",
+      "blob": "9896c8b7b5ce5242bd3d095ec65581df27ccbd61",
+      "file": "sources/756/README.md"
+    },
+    {
+      "pr": 771,
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+      "blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5",
+      "file": "sources/771/README.md"
+    },
+    {
+      "path": "analysis/native-j9-k91-p14-complete/README.md",
+      "blob": "51b716aeb8ff791a6ed3307d6fbbf218f122f4b4",
+      "pr": 969,
+      "head": "0c806e49fafca8d5df77a1d50d8acce3a920390b",
+      "file": "sources/969/README.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": 961,
+      "target": 973,
+      "role": "Proof/control: native hard window and CRT reading"
+    },
+    {
+      "source": 964,
+      "target": 973,
+      "role": "Proof: mixed-conductor expansion"
+    },
+    {
+      "source": 970,
+      "target": 973,
+      "role": "Proof: split into short and far Ramanujan layers"
+    },
+    {
+      "source": 971,
+      "target": 974,
+      "role": "Proof: same frozen quotient and relative norm"
+    },
+    {
+      "source": 213,
+      "target": 974,
+      "role": "Replay: original 47 protected gates"
+    },
+    {
+      "source": 958,
+      "target": 975,
+      "role": "Proof: true occupancy and weighted progression background"
+    },
+    {
+      "source": 961,
+      "target": 975,
+      "role": "Proof: hard window and native addresses"
+    },
+    {
+      "source": 973,
+      "target": 975,
+      "role": "Proof: exact signed quantity under study"
+    },
+    {
+      "source": 974,
+      "target": 976,
+      "role": "Proof: denominator-four binary equation"
+    },
+    {
+      "source": 971,
+      "target": 976,
+      "role": "Proof: frozen quotient and original recovery target"
+    },
+    {
+      "source": 213,
+      "target": 976,
+      "role": "Replay: original 47 protected gates"
+    },
+    {
+      "source": 968,
+      "target": 977,
+      "role": "Proof: explicit short-tangent marked family"
+    },
+    {
+      "source": 965,
+      "target": 977,
+      "role": "Proof: original marked labels and first norm repair"
+    },
+    {
+      "source": 977,
+      "target": 978,
+      "role": "Proof and replay: Gaussian division and original marked label verifier"
+    },
+    {
+      "source": 968,
+      "target": 978,
+      "role": "Proof: inert tangent branch and exact valuation two"
+    },
+    {
+      "source": 205,
+      "target": 979,
+      "role": "Dense replay: original source data"
+    },
+    {
+      "source": 756,
+      "target": 979,
+      "role": "Dense replay: thirteenth-layer modules"
+    },
+    {
+      "source": 771,
+      "target": 979,
+      "role": "Dense replay: original arithmetic stack"
+    },
+    {
+      "source": 969,
+      "target": 979,
+      "role": "Comparison: fixed K9(1) tail and radical"
+    },
+    {
+      "source": 972,
+      "target": 979,
+      "role": "Scope: definitions and prior p13 counts"
+    }
+  ],
+  "edge_scope": "Proof, replay and comparison dependencies; no Git ancestry inference."
+}

@@ -1,0 +1,69 @@
+{
+  "wave": 35,
+  "extends": ["../wave-30/progress.json", "../wave-33/scope.json", "../wave-34/scope.json"],
+  "1081": {
+    "head": "d3fdcfba0ce621917feef85428e3d32042938b02",
+    "fixed_domain": {"index":14,"j":9,"twist":1,"x0":1,"alpha":[1,47,9,0],"key":[2,5,5,7,5],"center":[398,214,38,7,5],"p":11,"level":14},
+    "chart_counts": {"p13_candidates":1221,"p13_nonempty":211,"batches":[44,66,22,44,33,2]},
+    "roots": {"p13":"5365010670994083680571408360947409261","p14":"958293096518990851705873941043511054191", "p14_formula":"31*11^36","normalization":"11^23 per reduced field solution"},
+    "ledger_sha256":"696946f4ce8f4597866c404a5c108b596f98db12d237a38c343cadeea4889124",
+    "old_identity_sha256":"30848cf8f59dda76cf390bae6b114fef6356c2cbf286aeb39f7fbd8e72de1785",
+    "screen": {"rows":176,"ancestors":16,"nonzero_L":15,"all_zero":1,"passing_blocks":3146,"table_sha256":"fcf3e0155de574c708f5b6a47552dbb8525496c3c399a48e382a25663fa0fc40"},
+    "independent_audit": {
+      "all_211_receipt_rows_rejoined":true,
+      "all_176_screen_records_rechecked":true,
+      "original_controls":"same physical gauge and p13 parents; 27/28 veto and 27/27 pass",
+      "actual_batch2": {"timeout_seconds":210,"exit_code":124,"matched_cache_nodes":126,"original_points":2,"completed_chart_ledger":false},
+      "full_coefficient_generation_reproduced":false
+    },
+    "coverage_limit":"third complete fixed K5 p14 key after #1061 K5(0) and #1074 K5(1), remaining eight unresolved by these certificates"
+  },
+  "1084": {
+    "head":"da2a327bc566126cfde6d56a9a33c31dbb506bf5",
+    "target":"Haar on each of r=10,14 mod24; shared native exponent pair",
+    "low_full_prime_powers":[2,3,7,11,19,23,31,43],
+    "high_information":"mod p for every other inert prime",
+    "uniform_low_mass":"1042/10395",
+    "hybrid_conditional_near_zero":"given fixed full low target xi, P(F_B<kappa/(2P_Y)|xi)=O_B((loglog Y)^2/log Y)",
+    "full_squared_l2_tail":"O(Y^-1); superseded by #1085",
+    "proved":"almost-sure mixed local positivity"
+  },
+  "1085": {
+    "head":"4e6fc786486a2b5816e5865639ce8cc735fc8787",
+    "information":"F_Y is full powers up to Y and at 2,3, mod p for every remaining inert p",
+    "marked_bound":"sum over p>Y log(2t_p)/(p^2 t_p) with t_p=ord_p(3)",
+    "squared_l2_tail":"O(Y^-3/2)",
+    "l2_norm_tail":"O(Y^-3/4)",
+    "near_zero_reduction":"P(F_full=0)<=P(F_Y<=Y^-1/4)+O(Y^-1)",
+    "conditional_inverse":"condition on other-row posterior and N_p mod p; finite increment when a<1; arbitrary concentrated posterior can lose all mass"
+  },
+  "1087": {
+    "head":"251f5bee6787280482c377f7235a7b5a66affc45",
+    "conditioning":"reveal in deterministic order; one-step mean and variance given full read history; global collision moment before stop and averaged over original local target law",
+    "weighted_marked_tails":{"s=0":"O(Y^-1/2)","s=1":"O(Y^-3/2)","s=2":"O(Y^-5/2)"},
+    "conditional_mean":"E_-(D_p)=A_p/p; Var_-(D_p)<=A_p^2/p",
+    "high_concentration_joint_risk":"O(epsilon^-2*(delta^2*Y^-1/2+Y^-5/2)) for 0<delta<=1/2 and M_->=epsilon",
+    "dangerous_one_step_joint_risk":"O(epsilon^-2*Y^-5/2) on M_->=epsilon",
+    "stopped_downcrossing_joint_risk":"O(epsilon^-2*Y^-3/2) intersected with F_Y>=2epsilon",
+    "stopped_inverse_extra":"O(epsilon^-3*Y^-3/2) in the initial-event-weighted expectation",
+    "epsilon=Y^-1/4":{"danger":"O(Y^-2)","downcrossing":"O(Y^-1)","inverse_extra":"O(Y^-3/4)"},
+    "remaining_local_entrance":"P(F_Y<2Y^-1/4)->0 sufficient, or a.s. infinitely many dyadic Y with F_Y>=c(target)Y^-beta, fixed 0<beta<3/4",
+    "remaining_actual_boolean":"separate actual-integer orthogonal residual after conditionally averaging the native Boolean count; no o(X) conclusion"
+  },
+  "relationships":[
+    {"from":1081,"to":972,"kind":"predecessor parent domain and classes"},
+    {"from":1081,"to":1074,"kind":"fixed generator source input"},
+    {"from":1081,"to":1049,"kind":"Schur batch stack input"},
+    {"from":1081,"to":979,"kind":"fixed ancestor stack input"},
+    {"from":1081,"to":1021,"kind":"raw replay input"},
+    {"from":1084,"to":1080,"kind":"mathematical local projection"},
+    {"from":1085,"to":1084,"kind":"mathematical marked-tail sharpening"},
+    {"from":1087,"to":1085,"kind":"mathematical deleted-row collision and inverse bounds"}
+  ],
+  "preserved_priority":{
+    "367":["224885250841757/10^18","227577731963248/10^18 fixed mod216"],
+    "356":["348499/348511","4788/4788","finite joint 5/29 and admissible wings"],
+    "693":"19,487,171 fixed index 76 mod-121 parents extinguished at 11^11",
+    "765-774":"original label, height, gauge and certificates by PR"
+  }
+}

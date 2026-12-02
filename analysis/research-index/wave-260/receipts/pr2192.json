@@ -1,0 +1,22 @@
+{
+  "id": "pr2192",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "-O",
+    "sources/2192/persistence4.py",
+    "--self-test"
+  ],
+  "cwd": ".",
+  "wall_seconds": 3.25786,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2192.stdout",
+    "sha256": "736950e624fb5075e533b0a0afe5e583058fc5600d8e54db6665fbf87c8819db"
+  },
+  "stderr": {
+    "path": "receipts/pr2192.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

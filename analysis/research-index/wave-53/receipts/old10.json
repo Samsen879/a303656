@@ -1,0 +1,29 @@
+{
+  "argv": [
+    "timeout",
+    "840s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "-u",
+    "sources/1189/old57910.py",
+    "inputs/k5five.py",
+    "inputs/k51.py",
+    "inputs/k50_batch.py",
+    "inputs/k50_979_pinned.py",
+    "inputs/771",
+    "inputs/raw_k51.py",
+    "10"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 159.468782,
+  "stdout": {
+    "path": "receipts/old10.stdout",
+    "sha256": "38a5fd79ab478568a2909788a09c57ff18460225a6851db102e84af9c7fd8d21"
+  },
+  "stderr": {
+    "path": "receipts/old10.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "manuscript",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/all_slices_replay.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.019079,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/manuscript.stdout",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "receipts/manuscript.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

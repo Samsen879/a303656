@@ -1,0 +1,20 @@
+{
+  "id": "bridge",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "bridge-independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 3.438703,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/bridge.stdout",
+    "sha256": "44f8f75848bc4c6eacccc8a9c1374045602883586adc4b50fc9658277b565740"
+  },
+  "stderr": {
+    "path": "receipts/bridge.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

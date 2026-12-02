@@ -1,0 +1,19 @@
+{
+  "id": "export-lattice",
+  "argv": [
+    "timeout",
+    "180",
+    "build/export-lattice"
+  ],
+  "cwd": ".",
+  "wall_seconds": 5.428861,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/export-lattice.stdout",
+    "sha256": "6e6938d66f5888c64aa542b5e814475b57551c63c4a905522e8cac42ff68ed4a"
+  },
+  "stderr": {
+    "path": "receipts/export-lattice.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

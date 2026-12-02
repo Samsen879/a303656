@@ -1,0 +1,78 @@
+{
+  "1013": {
+    "argv": [
+      "node",
+      "sources/1013/replay.mjs"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 0.135899,
+    "stdout_sha256": "e42349507de93987ee014bb819005aa840c34294bb7975e630619159cc0879eb",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "1014": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1014/raw_k95_p14.py",
+      "sources/1014/k95_14.out"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 0.324232,
+    "stdout_sha256": "59456d85a2bf0fa1847856442c01fbbf7a094607a6239c15da826ed6c89bf621",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "1015": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1015/replay.py"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 0.011163,
+    "stdout_sha256": "70d472fcee4aeb71390388e9beab5b345dc35240eb3fefa0f45c2dba1577b726",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "1016": {
+    "argv": [
+      "node",
+      "sources/1016/replay.mjs"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 0.114228,
+    "stdout_sha256": "c9593294d172cc7408230956d005a684ed6dd5a226ae25135fadcecb2be66eec",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "1017-reader": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1017/read2829.py",
+      "sources/1002/read15.py",
+      "../../evidence/771"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 0.172726,
+    "stdout_sha256": "40a026a896e1bfe2b35bd464a397d831d0809b5b2de19cec442d078fbc857d14",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "1017-raw": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1017/verify_read2829.py",
+      "sources/1017/read2829.out"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 0.040057,
+    "stdout_sha256": "bae1a36542bbbec0102cf8bdbe2d533277da3f694cb291e01a98147d578ac17c",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

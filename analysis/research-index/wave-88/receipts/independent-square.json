@@ -1,0 +1,21 @@
+{
+  "id": "independent-square",
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "independent-square.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.878972,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-square.stdout",
+    "sha256": "cf25f8348fef88bbedaa48049aa5e382c17f168a9e1f292bcc1934c028831c5b"
+  },
+  "stderr": {
+    "path": "receipts/independent-square.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

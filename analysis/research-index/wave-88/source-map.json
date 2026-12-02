@@ -1,0 +1,115 @@
+{
+  "repository": "Samsen879/a303656",
+  "anchor": {
+    "pr": 787,
+    "head": "c72bf422ff0470177e149cec561a605b006781a0"
+  },
+  "sources": [
+    {
+      "pr": 1387,
+      "head": "1c982836da4b5683264c2ac459255d872d6ddae5",
+      "git_blob": "0c3fa5dd915a3217c0a927f81aa8af06b715630b",
+      "repository_path": "analysis/h91-pell250-order-cover-obstruction/README.md",
+      "local": "sources/pr-1387/README.md"
+    },
+    {
+      "pr": 1387,
+      "head": "1c982836da4b5683264c2ac459255d872d6ddae5",
+      "git_blob": "e438128f82bc9528da64838496e90af507670002",
+      "repository_path": "analysis/h91-pell250-order-cover-obstruction/verify.py",
+      "local": "sources/pr-1387/verify.py"
+    },
+    {
+      "pr": 1385,
+      "head": "b6ac8ef1d5482dd0f4bd12192e40198122616659",
+      "git_blob": "9f9671fd505f22ebb1bcdc0341bc882353ea1d09",
+      "repository_path": "analysis/boole-even-inert-square-reduction/README.md",
+      "local": "sources/pr-1385/README.md"
+    },
+    {
+      "pr": 1385,
+      "head": "b6ac8ef1d5482dd0f4bd12192e40198122616659",
+      "git_blob": "6d087678283578fcea0dbf5a28b46bc4f5f96fc4",
+      "repository_path": "analysis/boole-even-inert-square-reduction/verify.py",
+      "local": "sources/pr-1385/verify.py"
+    },
+    {
+      "pr": 1381,
+      "head": "acdbf34d7c61026af9f1374d9d4d64012147e2f9",
+      "git_blob": "fa48a79dfbc94b4b927b52302b60aa0c27418911",
+      "repository_path": "analysis/boole-small-inert-crossing/README.md",
+      "local": "sources/pr-1381/README.md"
+    },
+    {
+      "pr": 1382,
+      "head": "dc785152ac7d6956c95633b75e00da5ea69ac7ff",
+      "git_blob": "7719aeb2b4f09a41f61442685462b29e5df1fe3c",
+      "repository_path": "analysis/h91-pell250-infinite-class-subprogressions/README.md",
+      "local": "sources/pr-1382/README.md"
+    },
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "repository_path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "local": "sources/pr-213/verify_nine.py"
+    },
+    {
+      "pr": 1372,
+      "head": "340762fc40b6c962391ebad146b83563a0b74cc0",
+      "git_blob": "c3524b301ed1b1c3a71d0b04c2e9c3485b2f7599",
+      "repository_path": "analysis/r12_small_split_part_long_sector_removal/README.md",
+      "local": "sources/pr-1372/README.md"
+    },
+    {
+      "pr": 1305,
+      "head": "88bb9ba900baea7dd1416ca1fc5d25d4890f9f0c",
+      "git_blob": "6359f2260ac9d356f35d694e4782d78599672bcb",
+      "repository_path": "analysis/r12_soft_weight_positive_proportion/README.md",
+      "local": "sources/pr-1305/README.md"
+    },
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "repository_path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "local": "sources/pr-213/verify_nine.py"
+    }
+  ],
+  "edges": [
+    [
+      1387,
+      1382,
+      "math",
+      "Native beta orbit and necessary prime screen"
+    ],
+    [
+      1387,
+      213,
+      "frozen input",
+      "Literal beta and generalized CRT exponent"
+    ],
+    [
+      1385,
+      1381,
+      "math",
+      "Strict cutoff and actual small-inert part"
+    ],
+    [
+      1385,
+      1372,
+      "math",
+      "Actual prime-window sieve with norm cofactor weight"
+    ],
+    [
+      1385,
+      1305,
+      "math",
+      "Original label difference order average"
+    ]
+  ],
+  "git_ancestry": {
+    "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "relationship": "Two independent one-commit draft heads on this base."
+  }
+}

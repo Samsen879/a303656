@@ -1,0 +1,20 @@
+{
+  "id": "independent-energy",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent_energy.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.566647,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-energy.stdout",
+    "sha256": "6fc5e91828d7b366190c655077ac04d940d4ed3bcfe09c649bd5281cea47859e"
+  },
+  "stderr": {
+    "path": "receipts/independent-energy.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1513,
+      "head": "85255d93b871c9622987ca2ca99a7ae8f6c767de",
+      "path": "analysis/a303656-zero-event-three-row-certified-global-cohort/README.md",
+      "git_blob": "2b6a99662c9605be49259f4eb2c20efce3578be1",
+      "local": "sources/pr-1513/README.md"
+    },
+    {
+      "pr": 1513,
+      "head": "85255d93b871c9622987ca2ca99a7ae8f6c767de",
+      "path": "analysis/a303656-zero-event-three-row-certified-global-cohort/cohort379.py",
+      "git_blob": "3fc11b67c49942544e427473de804ec320cd576d",
+      "local": "sources/pr-1513/cohort379.py"
+    },
+    {
+      "pr": 1513,
+      "head": "85255d93b871c9622987ca2ca99a7ae8f6c767de",
+      "path": "analysis/a303656-zero-event-three-row-certified-global-cohort/replay_log.txt",
+      "git_blob": "6740f9d86bcd5944c31a1ce76a6895cf9e0e9c33",
+      "local": "sources/pr-1513/replay_log.txt"
+    },
+    {
+      "pr": 1512,
+      "head": "1232c1af64f3dd631730679eff2b07a6204faefb",
+      "path": "analysis/a303656-zero-event-three-row-certified-partial-budget/README.md",
+      "git_blob": "994dcda4cba26fa18c3c653b45a03307028edc38",
+      "local": "sources/pr-1512/README.md"
+    },
+    {
+      "pr": 1512,
+      "head": "1232c1af64f3dd631730679eff2b07a6204faefb",
+      "path": "analysis/a303656-zero-event-three-row-certified-partial-budget/budget379.py",
+      "git_blob": "0d9d01b47e72eb2f67b0100b1a8b16abcf05aa0e",
+      "local": "sources/pr-1512/budget379.py"
+    },
+    {
+      "pr": 1512,
+      "head": "1232c1af64f3dd631730679eff2b07a6204faefb",
+      "path": "analysis/a303656-zero-event-three-row-certified-partial-budget/replay_log.txt",
+      "git_blob": "092a9ad1005cfce279e6faaee41dada2c00a1062",
+      "local": "sources/pr-1512/replay_log.txt"
+    },
+    {
+      "pr": 1506,
+      "head": "6b44719f49b90ca9623af8f3520c28d4827c1179",
+      "path": "analysis/a303656-zero-event-seven-exact-single-row-CRT-projection/cell379.py",
+      "git_blob": "ff825b671d2082104b3229662187f56f2dc44d03",
+      "local": "sources/pr-1506/cell379.py"
+    },
+    {
+      "pr": 1488,
+      "head": "52a45c62a70c9ea889cac0c9e3dbee2237d4671d",
+      "path": "analysis/a303656-zero-event-paid-seven-actual-phase-winner/README.md",
+      "git_blob": "40e393eec127995c46b1691e1913855a9ee49752",
+      "local": "sources/pr-1488/README.md"
+    },
+    {
+      "pr": 1488,
+      "head": "52a45c62a70c9ea889cac0c9e3dbee2237d4671d",
+      "path": "analysis/a303656-zero-event-paid-seven-actual-phase-winner/phase379.py",
+      "git_blob": "c2621891f80ef371e7a91129ce34a6819be0f376",
+      "local": "sources/pr-1488/phase379.py"
+    },
+    {
+      "pr": 1488,
+      "head": "52a45c62a70c9ea889cac0c9e3dbee2237d4671d",
+      "path": "analysis/a303656-zero-event-paid-seven-actual-phase-winner/replay_log.txt",
+      "git_blob": "bfaf66cdeaaaca8b6568fa0f10093e73457b9971",
+      "local": "sources/pr-1488/replay_log.txt"
+    },
+    {
+      "pr": 1491,
+      "head": "8fc36471b3d8b48e5e61a4cb7991e8ab696d0a4c",
+      "path": "analysis/a303656-zero-event-paid-seven-two-row-capacity/README.md",
+      "git_blob": "84d804ae5fd2850d2d5b56ac225462bbb6e7720c",
+      "local": "sources/pr-1491/README.md"
+    },
+    {
+      "pr": 1491,
+      "head": "8fc36471b3d8b48e5e61a4cb7991e8ab696d0a4c",
+      "path": "analysis/a303656-zero-event-paid-seven-two-row-capacity/pair379.py",
+      "git_blob": "3d59c78cc0aa25f7b75b47d9b29752dde5776daa",
+      "local": "sources/pr-1491/pair379.py"
+    },
+    {
+      "pr": 1491,
+      "head": "8fc36471b3d8b48e5e61a4cb7991e8ab696d0a4c",
+      "path": "analysis/a303656-zero-event-paid-seven-two-row-capacity/replay_log.txt",
+      "git_blob": "f8db7d0a86d14cd42c8569b363069c5122cc0a71",
+      "local": "sources/pr-1491/replay_log.txt"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "git_blob": "1bb0fd8c8d1d50df52c90b35360d2cae679a22ed",
+      "path": "analysis/.r12_weighted_integration/replay.py",
+      "local": "sources/pr-367/replay.py"
+    },
+    {
+      "pr": 166,
+      "head": "e758a42be8f61cc3ee5091f3ee6e2b04a195aefe",
+      "path": "analysis/squarefree_zero_665/sf35803_extension_certificate.json.gz",
+      "git_blob": "ee2dc7d52234d83b98aa05c3bb99a8b4282c617c",
+      "local": "inputs/sf35803_extension_certificate.json.gz"
+    }
+  ]
+}

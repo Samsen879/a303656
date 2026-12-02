@@ -1,0 +1,21 @@
+{
+  "id": "pr-1895",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1895/gap.py",
+    "sources/1895/h91_crossphase.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 18.883985,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1895.stdout",
+    "sha256": "6e847a3902fc886ec30c3e5c934eab2944e4ce5945a4ba8201f8ba8a39228a95"
+  },
+  "stderr": {
+    "path": "receipts/pr-1895.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

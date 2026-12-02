@@ -1,0 +1,15 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'OriginalD13.coordinate_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.original_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.cross_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.trace_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.oriented_trace_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.ratio_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.offset_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'original_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sharp_digit_control' depends on axioms: [propext]
+'flipped_orientation_fails' depends on axioms: [propext]
+/tmp/tmp.kJNBOsbVqd/Mutation.lean:3:63: error: Tactic `decide` proved that the proposition
+/tmp/tmp.kJNBOsbVqd/Mutation.lean:5:75: error: Tactic `decide` proved that the proposition
+PASS: wrong original orientation and missing trace digit rejected
+exit=0

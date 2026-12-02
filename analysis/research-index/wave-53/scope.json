@@ -1,0 +1,80 @@
+{
+  "wave": 53,
+  "index_head": "578465805f2a1beee4e9ac2174f7ec92f6234351",
+  "primary": {
+    "pr": 1189,
+    "head": "d409a1703d4ac3ad132f74802f4856b8a1b6ed1b",
+    "title": "Complete the fixed-gauge K5 family at modulo 11^15",
+    "body": "All final 633 original charts replayed. Exactly 21\u00b711^38 roots per key, 231\u00b711^38 over eleven disjoint physical keys; 33 exact row-28 quadratic factor controls. No unrestricted or deeper lifting claim."
+  },
+  "chart": {
+    "pr": 1187,
+    "head": "560804f8f2eeae956db3e53719b70c3d4423c588",
+    "title": "Count one native K5(7) chart at p16 and verify its essential quintic carry",
+    "body": "All 21 former blocks replayed with 33-equation controls. Exact count 31\u00b711^39 in the one stated chart. Removing the fifth-order term falsely rejects its intersection block; no full-key extrapolation."
+  },
+  "analytic": {
+    "pr": 1185,
+    "head": "bed256cc8a54b7b67944029cbfbfc004016ff1e2",
+    "title": "Sharpen the true zero-event limsup with sparse joint marker pooling",
+    "body": "Full 216-slice replay with 809,028 unique profiles, 330,480 exact two-bucket evaluations, and all nine old columns reproduced. Strict global 224.883775765992 ppm and each fixed slice 227.576280560369 ppm; no finite threshold or zero density."
+  },
+  "family": {
+    "index": 14,
+    "j": 9,
+    "twist": 1,
+    "x0": 1,
+    "parameters": [
+      1,
+      47,
+      9,
+      0
+    ],
+    "labels": [
+      1740,
+      1722,
+      1688,
+      1362
+    ],
+    "keys": 11,
+    "roots_per_key": "21*11^38",
+    "roots_total": "231*11^38",
+    "p15_publisher_final_keys_charts": 633,
+    "independent_old_charts": 633,
+    "independent_p15_selected_charts": 5,
+    "p16_family_count": false,
+    "p15_publisher_only_charts": 628,
+    "independent_factor_charts": 3
+  },
+  "p16_chart": {
+    "only": "2f9780f7c818d35ec2dcd3328c319f8b78c7cf88e5cd41e27c85396cb79b1b2f",
+    "blocks": 21,
+    "roots": "31*11^39",
+    "quintic_drop_row28": 10
+  },
+  "prior_scope_preserved": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "analytic_replay": {
+    "coverage": "full all 216 slices",
+    "global_ppm": "224.883775765992",
+    "each_fixed_slice_ppm": "227.576280560369",
+    "worst": [
+      23,
+      131
+    ],
+    "finite_X0": false
+  }
+}

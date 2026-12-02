@@ -1,0 +1,33 @@
+{
+  "wave": 128,
+  "priority": [367,356,693,"765–774"],
+  "results": {
+    "1616": {
+      "head":"a164aa50b5a50b47ff4acd3345e9885ed4f685de",
+      "proof_dependencies":[1592,1607,1589,1560],
+      "effective_threshold":"2^(2^1209)",
+      "caps_ppm_even_odd_overall":["225.003356400802","226.888475867680","224.203537299180"],
+      "worst_slices":[71,179],
+      "soft_threshold":"2^-155",
+      "cross_payment":"2^-78",
+      "split5_coarse_high_increment":"335369/16669800, no full-reference subtraction"
+    },
+    "1612": {
+      "head":"de6757bbf6521de1d4f779b83d6b54453f736c45",
+      "three_component_conditions":["v3(s)=1","v3(s)<=0","v3(s)>=1"],
+      "scope":"fixed coefficient class mod 3, all rational slopes; opposite local control only"
+    },
+    "1617": {
+      "head":"383ec129848386fe8faab08578f0fe011fe22bb7",
+      "orientations":16,
+      "direct_lifts":12,
+      "corrected_lifts":4,
+      "scope":"one explicit balanced mod-3 section, all ternary levels and finite coefficient CRT with dyadic branch",
+      "independent_degenerate_determinant_valuations":[1,2],
+      "global_rational_solution":false
+    }
+  },
+  "retained_asymptotic":1529,
+  "literal_rank7_C":"UNKNOWN",
+  "git_ancestry_audited":false
+}

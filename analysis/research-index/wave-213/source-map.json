@@ -1,0 +1,245 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 2026,
+      "head": "2ac594a47ee7510637bbcc4b7d161c94b17a934a",
+      "path": "analysis/analysis/h91-collision-capacity-graph/README.md",
+      "local": "sources/2026/README.md",
+      "git_blob": "c526fc5aa59798b86874cce2bb704f7873b74367",
+      "url": "https://github.com/Samsen879/a303656/blob/2ac594a47ee7510637bbcc4b7d161c94b17a934a/analysis/analysis/h91-collision-capacity-graph/README.md"
+    },
+    {
+      "pr": 2026,
+      "head": "2ac594a47ee7510637bbcc4b7d161c94b17a934a",
+      "path": "analysis/analysis/h91-collision-capacity-graph/protected.py",
+      "local": "sources/2026/protected.py",
+      "git_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523",
+      "url": "https://github.com/Samsen879/a303656/blob/2ac594a47ee7510637bbcc4b7d161c94b17a934a/analysis/analysis/h91-collision-capacity-graph/protected.py"
+    },
+    {
+      "pr": 2026,
+      "head": "2ac594a47ee7510637bbcc4b7d161c94b17a934a",
+      "path": "analysis/analysis/h91-collision-capacity-graph/replay.py",
+      "local": "sources/2026/replay.py",
+      "git_blob": "aa0363dd44288743c94b034fb2a12cdddf145682",
+      "url": "https://github.com/Samsen879/a303656/blob/2ac594a47ee7510637bbcc4b7d161c94b17a934a/analysis/analysis/h91-collision-capacity-graph/replay.py"
+    },
+    {
+      "pr": 2028,
+      "head": "cb6a98d686a78efad51e8de19b6a6ad93107a01e",
+      "path": "analysis/analysis/h91-periodic-character-capacity/README.md",
+      "local": "sources/2028/README.md",
+      "git_blob": "1864de90812502ddb7e05efb2b0c2b77086462d3",
+      "url": "https://github.com/Samsen879/a303656/blob/cb6a98d686a78efad51e8de19b6a6ad93107a01e/analysis/analysis/h91-periodic-character-capacity/README.md"
+    },
+    {
+      "pr": 2028,
+      "head": "cb6a98d686a78efad51e8de19b6a6ad93107a01e",
+      "path": "analysis/analysis/h91-periodic-character-capacity/protected.py",
+      "local": "sources/2028/protected.py",
+      "git_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523",
+      "url": "https://github.com/Samsen879/a303656/blob/cb6a98d686a78efad51e8de19b6a6ad93107a01e/analysis/analysis/h91-periodic-character-capacity/protected.py"
+    },
+    {
+      "pr": 2028,
+      "head": "cb6a98d686a78efad51e8de19b6a6ad93107a01e",
+      "path": "analysis/analysis/h91-periodic-character-capacity/replay.py",
+      "local": "sources/2028/replay.py",
+      "git_blob": "4deab77da456945ff9851ac089716c5a0ac6576a",
+      "url": "https://github.com/Samsen879/a303656/blob/cb6a98d686a78efad51e8de19b6a6ad93107a01e/analysis/analysis/h91-periodic-character-capacity/replay.py"
+    },
+    {
+      "pr": 2027,
+      "head": "b7075e80e0883173092ab80053cfb136d918e35c",
+      "path": "analysis/analysis/d1-joint-repair-73-inert-11/README.md",
+      "local": "sources/2027/README.md",
+      "git_blob": "027223e383eaf8b9da48cee70b7d564ff33317ca",
+      "url": "https://github.com/Samsen879/a303656/blob/b7075e80e0883173092ab80053cfb136d918e35c/analysis/analysis/d1-joint-repair-73-inert-11/README.md"
+    },
+    {
+      "pr": 2027,
+      "head": "b7075e80e0883173092ab80053cfb136d918e35c",
+      "path": "analysis/analysis/d1-joint-repair-73-inert-11/controls.receipt",
+      "local": "sources/2027/controls.receipt",
+      "git_blob": "99a10fc4c42cb72b0797caa1f3285268c30f5826",
+      "url": "https://github.com/Samsen879/a303656/blob/b7075e80e0883173092ab80053cfb136d918e35c/analysis/analysis/d1-joint-repair-73-inert-11/controls.receipt"
+    },
+    {
+      "pr": 2027,
+      "head": "b7075e80e0883173092ab80053cfb136d918e35c",
+      "path": "analysis/analysis/d1-joint-repair-73-inert-11/five.py",
+      "local": "sources/2027/five.py",
+      "git_blob": "779a9d6ecee3516cab324a32c298b0bc4aac82e1",
+      "url": "https://github.com/Samsen879/a303656/blob/b7075e80e0883173092ab80053cfb136d918e35c/analysis/analysis/d1-joint-repair-73-inert-11/five.py"
+    },
+    {
+      "pr": 2027,
+      "head": "b7075e80e0883173092ab80053cfb136d918e35c",
+      "path": "analysis/analysis/d1-joint-repair-73-inert-11/fold.cpp",
+      "local": "sources/2027/fold.cpp",
+      "git_blob": "d09e0380557db08c83bf03407c93a4685690d915",
+      "url": "https://github.com/Samsen879/a303656/blob/b7075e80e0883173092ab80053cfb136d918e35c/analysis/analysis/d1-joint-repair-73-inert-11/fold.cpp"
+    },
+    {
+      "pr": 2027,
+      "head": "b7075e80e0883173092ab80053cfb136d918e35c",
+      "path": "analysis/analysis/d1-joint-repair-73-inert-11/joint.py",
+      "local": "sources/2027/joint.py",
+      "git_blob": "ea6eaa4e6635790b09f042b60842572f294d4ddc",
+      "url": "https://github.com/Samsen879/a303656/blob/b7075e80e0883173092ab80053cfb136d918e35c/analysis/analysis/d1-joint-repair-73-inert-11/joint.py"
+    },
+    {
+      "pr": 2027,
+      "head": "b7075e80e0883173092ab80053cfb136d918e35c",
+      "path": "analysis/analysis/d1-joint-repair-73-inert-11/lock.receipt",
+      "local": "sources/2027/lock.receipt",
+      "git_blob": "ef36ac19dcade6dcd7b26c4cc24fcfb5a3521c49",
+      "url": "https://github.com/Samsen879/a303656/blob/b7075e80e0883173092ab80053cfb136d918e35c/analysis/analysis/d1-joint-repair-73-inert-11/lock.receipt"
+    },
+    {
+      "pr": 2027,
+      "head": "b7075e80e0883173092ab80053cfb136d918e35c",
+      "path": "analysis/analysis/d1-joint-repair-73-inert-11/repair.py",
+      "local": "sources/2027/repair.py",
+      "git_blob": "67e01ac10c94fe054ea2b1722790521bac35b383",
+      "url": "https://github.com/Samsen879/a303656/blob/b7075e80e0883173092ab80053cfb136d918e35c/analysis/analysis/d1-joint-repair-73-inert-11/repair.py"
+    },
+    {
+      "pr": 2027,
+      "head": "b7075e80e0883173092ab80053cfb136d918e35c",
+      "path": "analysis/analysis/d1-joint-repair-73-inert-11/six.py",
+      "local": "sources/2027/six.py",
+      "git_blob": "292605c638829aeadadd84ed31dae4485714cb39",
+      "url": "https://github.com/Samsen879/a303656/blob/b7075e80e0883173092ab80053cfb136d918e35c/analysis/analysis/d1-joint-repair-73-inert-11/six.py"
+    },
+    {
+      "pr": 2025,
+      "head": "02f37da661b5aabe7299897462b2e6ee1d6a663f",
+      "path": "analysis/analysis/septic-odd-residual-signed-cubic-panel/README.md",
+      "local": "sources/2025/README.md",
+      "git_blob": "f75a543d54c6efe9922f63b12420ae8e93d49e26",
+      "url": "https://github.com/Samsen879/a303656/blob/02f37da661b5aabe7299897462b2e6ee1d6a663f/analysis/analysis/septic-odd-residual-signed-cubic-panel/README.md"
+    },
+    {
+      "pr": 2025,
+      "head": "02f37da661b5aabe7299897462b2e6ee1d6a663f",
+      "path": "analysis/analysis/septic-odd-residual-signed-cubic-panel/rank7_theta_trace_corestriction.py",
+      "local": "sources/2025/rank7_theta_trace_corestriction.py",
+      "git_blob": "03555e4dbf95555877890268c62ecf78413c57df",
+      "url": "https://github.com/Samsen879/a303656/blob/02f37da661b5aabe7299897462b2e6ee1d6a663f/analysis/analysis/septic-odd-residual-signed-cubic-panel/rank7_theta_trace_corestriction.py"
+    },
+    {
+      "pr": 2025,
+      "head": "02f37da661b5aabe7299897462b2e6ee1d6a663f",
+      "path": "analysis/analysis/septic-odd-residual-signed-cubic-panel/replay.py",
+      "local": "sources/2025/replay.py",
+      "git_blob": "c0e3dac23fe72ef6505a30a58d9bbe0fd8f4d8e7",
+      "url": "https://github.com/Samsen879/a303656/blob/02f37da661b5aabe7299897462b2e6ee1d6a663f/analysis/analysis/septic-odd-residual-signed-cubic-panel/replay.py"
+    },
+    {
+      "pr": 2021,
+      "head": "0e0cb3b625c255e43bc6da0408e31cc489ffe3c4",
+      "path": "analysis/analysis/native-shared-orientation-packet-principal/README.md",
+      "local": "sources/2021/README.md",
+      "git_blob": "cfedecaae023e08457e1a77c64b6971ed0969253",
+      "url": "https://github.com/Samsen879/a303656/blob/0e0cb3b625c255e43bc6da0408e31cc489ffe3c4/analysis/analysis/native-shared-orientation-packet-principal/README.md"
+    },
+    {
+      "pr": 2021,
+      "head": "0e0cb3b625c255e43bc6da0408e31cc489ffe3c4",
+      "path": "analysis/analysis/native-shared-orientation-packet-principal/replay.py",
+      "local": "sources/2021/replay.py",
+      "git_blob": "594701160304677b847fab835be3f365eff5dc50",
+      "url": "https://github.com/Samsen879/a303656/blob/0e0cb3b625c255e43bc6da0408e31cc489ffe3c4/analysis/analysis/native-shared-orientation-packet-principal/replay.py"
+    },
+    {
+      "pr": 2023,
+      "head": "2fdaea880cba0cb84a0b9f73506313ce28f79144",
+      "path": "analysis/analysis/native-short-window-empty-direction-veto/README.md",
+      "local": "sources/2023/README.md",
+      "git_blob": "092c440a17873a80efd0b7e0afb15535038764d8",
+      "url": "https://github.com/Samsen879/a303656/blob/2fdaea880cba0cb84a0b9f73506313ce28f79144/analysis/analysis/native-short-window-empty-direction-veto/README.md"
+    },
+    {
+      "pr": 2023,
+      "head": "2fdaea880cba0cb84a0b9f73506313ce28f79144",
+      "path": "analysis/analysis/native-short-window-empty-direction-veto/replay.py",
+      "local": "sources/2023/replay.py",
+      "git_blob": "d76ec4ecd01326ab7b78be3b3c6d97d3ca2f9b5b",
+      "url": "https://github.com/Samsen879/a303656/blob/2fdaea880cba0cb84a0b9f73506313ce28f79144/analysis/analysis/native-short-window-empty-direction-veto/replay.py"
+    },
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0",
+      "path": "analysis/analysis/native_kappa_one_direction_natural_order/README.md",
+      "local": "sources/1819/README.md",
+      "git_blob": "e45d73558d7b5bae05c69f27e60534d25e909068",
+      "url": "https://github.com/Samsen879/a303656/blob/8c3b4a873d7412de90402928f78a08020724ebb0/analysis/analysis/native_kappa_one_direction_natural_order/README.md"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8",
+      "path": "analysis/analysis/h91-dyadic-depth-kernel-collisions/check.py",
+      "local": "sources/1885/check.py",
+      "git_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523",
+      "url": "https://github.com/Samsen879/a303656/blob/c9582011c51795b6a010044e40f196e0923026f8/analysis/analysis/h91-dyadic-depth-kernel-collisions/check.py"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417",
+      "path": "analysis/analysis/original_genus16_kummer_trace_wave201/rank7_theta_trace_corestriction.py",
+      "local": "sources/1944/rank7_theta_trace_corestriction.py",
+      "git_blob": "7530a61b5283e413bed35068d4fa7e9e0121039c",
+      "url": "https://github.com/Samsen879/a303656/blob/6a56d019fded8439dfdb6e48a10f8e3856c00417/analysis/analysis/original_genus16_kummer_trace_wave201/rank7_theta_trace_corestriction.py"
+    },
+    {
+      "pr": 2018,
+      "head": "e3b46ca1340deecab9bc0afe85e7a94977985aad",
+      "path": "analysis/analysis/d1-joint-axis-extra-five-and-near-miss/README.md",
+      "local": "sources/2018/README.md",
+      "git_blob": "f73b46a5a76b758c9bc1cd26e597ef63ac93d447",
+      "url": "https://github.com/Samsen879/a303656/blob/e3b46ca1340deecab9bc0afe85e7a94977985aad/analysis/analysis/d1-joint-axis-extra-five-and-near-miss/README.md"
+    },
+    {
+      "pr": 2018,
+      "head": "e3b46ca1340deecab9bc0afe85e7a94977985aad",
+      "path": "analysis/analysis/d1-joint-axis-extra-five-and-near-miss/five.py",
+      "local": "sources/2018/five.py",
+      "git_blob": "779a9d6ecee3516cab324a32c298b0bc4aac82e1",
+      "url": "https://github.com/Samsen879/a303656/blob/e3b46ca1340deecab9bc0afe85e7a94977985aad/analysis/analysis/d1-joint-axis-extra-five-and-near-miss/five.py"
+    },
+    {
+      "pr": 2018,
+      "head": "e3b46ca1340deecab9bc0afe85e7a94977985aad",
+      "path": "analysis/analysis/d1-joint-axis-extra-five-and-near-miss/six.py",
+      "local": "sources/2018/six.py",
+      "git_blob": "292605c638829aeadadd84ed31dae4485714cb39",
+      "url": "https://github.com/Samsen879/a303656/blob/e3b46ca1340deecab9bc0afe85e7a94977985aad/analysis/analysis/d1-joint-axis-extra-five-and-near-miss/six.py"
+    },
+    {
+      "pr": 2022,
+      "head": "4f6e79badee1b30c6456928e7a688e554f7df100",
+      "path": "analysis/analysis/h91-effective-quadratic-spacing-cutoff/README.md",
+      "local": "sources/2022/README.md",
+      "git_blob": "0f1e2527d32eb103feb0791d36aaad5273a481e5",
+      "url": "https://github.com/Samsen879/a303656/blob/4f6e79badee1b30c6456928e7a688e554f7df100/analysis/analysis/h91-effective-quadratic-spacing-cutoff/README.md"
+    },
+    {
+      "pr": 2024,
+      "head": "a6d35e7881e2931fa0fc9ec053e5051b75e8138e",
+      "path": "analysis/analysis/septic-global-two-square-denominator/README.md",
+      "local": "sources/2024/README.md",
+      "git_blob": "39bf04a3ef45d277e11982aed5595944478df15a",
+      "url": "https://github.com/Samsen879/a303656/blob/a6d35e7881e2931fa0fc9ec053e5051b75e8138e/analysis/analysis/septic-global-two-square-denominator/README.md"
+    },
+    {
+      "pr": 2018,
+      "head": "e3b46ca1340deecab9bc0afe85e7a94977985aad",
+      "path": "analysis/analysis/d1-joint-axis-extra-five-and-near-miss/joint.py",
+      "local": "sources/2018/joint.py",
+      "git_blob": "ea6eaa4e6635790b09f042b60842572f294d4ddc",
+      "url": "https://github.com/Samsen879/a303656/blob/e3b46ca1340deecab9bc0afe85e7a94977985aad/analysis/analysis/d1-joint-axis-extra-five-and-near-miss/joint.py"
+    }
+  ]
+}

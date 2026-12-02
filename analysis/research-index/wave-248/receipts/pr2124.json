@@ -1,0 +1,19 @@
+{
+  "id": "pr2124",
+  "argv": [
+    "bash",
+    "-c",
+    "cd sources/2124 && python3 -B wave248_quadratic_collision.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 3.388905,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2124.stdout",
+    "sha256": "cb1dc518a3069da1cd82cca257542c61ecec90559a2fadccf340d009dd29220e"
+  },
+  "stderr": {
+    "path": "receipts/pr2124.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

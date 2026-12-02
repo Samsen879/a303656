@@ -1,0 +1,29 @@
+# Current targeted whole-window onset frontier
+
+Each row bounds the original exception density strictly for every real \(X\ge2^{L\cdot2^{50}}\), with denominator \(\lfloor2X\rfloor-\lfloor X\rfloor\). The safe column uses \(K_{42}<2/3\). The physical column uses the separate moment certificate \(K_{42}<277/1000\). Compare onset and cap within each moment column.
+
+| \(L\) | Safe (ppm) | Physical (ppm) | Certificate |
+|---:|---:|---:|---:|
+| 1/1048576 | 165706.945246989643 | 165674.827524350612 | #2519 |
+| 1/524288 | 99210.326245327394 | 99186.009420552719 | #2514 |
+| 1/65536 | 15980.622865971853 | 15973.367278804984 | #2509 |
+| 1/1024 | 1858.645341872414 | 1857.925381913380 | #2502 |
+| 1/256 | 286.711967409575 | 286.385807575439 | #2494 |
+| 11/1024 | 246.986385225694 | 246.802315142148 | #2490 |
+| 1 | 224.617400530436 | 224.602960745765 | #2487 |
+| 2 | 224.426685865578 | 224.416924055231 | #2485 |
+| 93 | 224.211827790019 | 224.210709441201 | #2486 |
+| 604 | 224.204412266320 | 224.204023823403 | #2481 |
+| 1500 | 224.202812592282 | 224.202580241489 | #2478 |
+| 1550 | 224.202785922251 | 224.202557792269 | #2478 |
+| 1650 | 224.202747241310 | 224.202526961693 | #2478 |
+| 1700 | 224.202692724034 | 224.202475985529 | #2478 |
+| 2048 | 224.202653674856 | 224.202458042366 | #2465 |
+
+The original loose family remains valid. The \(L=93\) row supersedes its \(128,256,512\) rows in both moment columns, and \(L=604\) supersedes its \(L=1024\) row. The \(L=1,92,603\) calculations concern their respective proof architectures. The pointwise conjecture remains open. [Exact current map](certificates.json) · [Preceding frontier](../sources/wave-315/index/best-onsets.json)
+
+The \(L=1\) onset is earlier, with a looser cap. The former \(L=1\) obstruction retained \(Z\ge3^{31}\), a condition removed by the new marked-tail proof. [Scope and replay](../README.md)
+
+The fractional onsets use the same exponent unit \(2^{50}\). The respective supports, Euler and lattice guards are in the [Wave 318 audit](../README.md). The physical-moment and safe columns are separate.
+
+Wave 320 certifies the earlier asymmetric point \(1/1024\). At \(1/512\), #2498 gives a necessary dual-reservoir lattice ledger without a new cap. The asymmetric \(1/1024\) row already covers that real range at its own looser cap. See the [Wave 320 proof audit](../README.md) for the separation.

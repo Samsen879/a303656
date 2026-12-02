@@ -1,0 +1,109 @@
+{
+  "repository": "Samsen879/a303656",
+  "anchor": {
+    "pr": 787,
+    "head": "cf89efc2c0002479d4c541c255fe050215f656d4"
+  },
+  "sources": [
+    {
+      "pr": 1382,
+      "head": "dc785152ac7d6956c95633b75e00da5ea69ac7ff",
+      "git_blob": "7719aeb2b4f09a41f61442685462b29e5df1fe3c",
+      "repository_path": "analysis/h91-pell250-infinite-class-subprogressions/README.md",
+      "local": "sources/pr-1382/README.md"
+    },
+    {
+      "pr": 1382,
+      "head": "dc785152ac7d6956c95633b75e00da5ea69ac7ff",
+      "git_blob": "c8c75981a618347868935fddd86de2ada3b20738",
+      "repository_path": "analysis/h91-pell250-infinite-class-subprogressions/verify.py",
+      "local": "sources/pr-1382/verify.py"
+    },
+    {
+      "pr": 1383,
+      "head": "c78ac1e64f6d591bf868a400e374f4ff7e4ea326",
+      "git_blob": "0f1ed68e1b330e93a915040ae28b8f9503d5f2fd",
+      "repository_path": "analysis/mixed-taylor-first-spill/README.md",
+      "local": "sources/pr-1383/README.md"
+    },
+    {
+      "pr": 1383,
+      "head": "c78ac1e64f6d591bf868a400e374f4ff7e4ea326",
+      "git_blob": "bdba5ad8f61795b0c830e6c700f48baafaeff642",
+      "repository_path": "analysis/mixed-taylor-first-spill/verify.cjs",
+      "local": "sources/pr-1383/verify.cjs"
+    },
+    {
+      "pr": 1376,
+      "head": "42ffd0b091f02b02a4945123f419770a9d91eb39",
+      "git_blob": "b8b08d31067e91544d793f3055445d3ab9de3179",
+      "repository_path": "analysis/h91-pell250-cf-4310/README.md",
+      "local": "sources/pr-1376/README.md"
+    },
+    {
+      "pr": 1376,
+      "head": "42ffd0b091f02b02a4945123f419770a9d91eb39",
+      "git_blob": "6181926c17f0d2d9d2a11cdae8a313dc78e62971",
+      "repository_path": "analysis/h91-pell250-cf-4310/verify.py",
+      "local": "sources/pr-1376/verify.py"
+    },
+    {
+      "pr": 1374,
+      "head": "576280ec11a7cc42479407a99e38429278a17866",
+      "git_blob": "400ee92d8c5dabda0ca2ed98239536fb970af3c9",
+      "repository_path": "analysis/h91-pell250-sixteen-joint-classes-excluded/README.md",
+      "local": "sources/pr-1374/README.md"
+    },
+    {
+      "pr": 1374,
+      "head": "576280ec11a7cc42479407a99e38429278a17866",
+      "git_blob": "73077fde80b179fc3682a6a07f03bf1f3efbcfd8",
+      "repository_path": "analysis/h91-pell250-sixteen-joint-classes-excluded/verify.py",
+      "local": "sources/pr-1374/verify.py"
+    },
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "repository_path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "local": "sources/pr-213/verify_nine.py"
+    },
+    {
+      "pr": 1379,
+      "head": "c6d2c564f14d58ae19b109a04fb15f93bb6a1550",
+      "git_blob": "0e847301cc54861ad4e9e3d31b99c020c532ac43",
+      "repository_path": "analysis/mixed-taylor-exact-query-count/README.md",
+      "local": "sources/pr-1379/README.md"
+    }
+  ],
+  "edges": [
+    [
+      1382,
+      213,
+      "frozen input",
+      "Literal beta and exponent CRT"
+    ],
+    [
+      1382,
+      1374,
+      "mathematical",
+      "Admissibility and centered norm-11 reduction"
+    ],
+    [
+      1382,
+      1376,
+      "mathematical",
+      "Preceding 35 classes and convergent completeness"
+    ],
+    [
+      1383,
+      1379,
+      "mathematical",
+      "Degree-p+1 block and optimal query argument"
+    ]
+  ],
+  "git_ancestry": {
+    "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "relationship": "Separate one-commit drafts on a common base."
+  }
+}

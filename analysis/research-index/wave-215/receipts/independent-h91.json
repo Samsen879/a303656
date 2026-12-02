@@ -1,0 +1,19 @@
+{
+  "id": "independent-h91",
+  "argv": [
+    "python3",
+    "-B",
+    "independent_h91.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 8.561596,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-h91.stdout",
+    "sha256": "fec80a8d027fda1d076eea6d96380080452e5ecbdf9e7d6847c37e7bfca9ef27"
+  },
+  "stderr": {
+    "path": "receipts/independent-h91.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

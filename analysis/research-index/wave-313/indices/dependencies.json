@@ -1,0 +1,50 @@
+{
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "preceding_wave_312_seal": "1d2629c520a50595508cf662dda0a634e845eab5",
+  "wave_309_archive_commit": "3e6806bbb1e4439e00f007d05ef9d2c1d31435e4",
+  "official_index_pr": 787,
+  "official_index_readback": "be3a2bc288735e9e795f7849850f5d22cedc3865",
+  "heads": {
+    "2471": "5f6bea481e55b672afe5d4f53107ffa1e69c2f06",
+    "2472": "ddf68e5b9bb6ab4c47325ad73d6ac65d0612da73",
+    "2465": "8c3ce0f59043957f4b956d0f3e1528f125435434",
+    "2466": "307bbd701387496aa770bca16444048a66396230",
+    "2464": "7a17d31d63a3491045ef627e0dc6ffeddf24155a",
+    "2458": "b47e67001f17c4e5400e8b85d1ca285d15ec04dc",
+    "2451": "0dc12f4712bfa07476bee56361e3f3ae01a406a9",
+    "2447": "a1065924c09af4357b73e061a7fbf021cc13e2eb",
+    "2418": "147a9b88e92c170be877ff265f33582a32a116a2",
+    "2461": "aab3606c0526db559b82fda3b76d6732b0764b07",
+    "2443": "86ad93170c2bc79e5696dd59cea9077197d1d6de",
+    "2431": "8d2fb4952f9117a4e8eaffd88c176b708471ed5d"
+  },
+  "edges": {
+    "2471": [
+      "2465 and 2464 (actual adaptive marks, linear low partition and high complement)",
+      "2458 and 2451 (two physical scalers, endpoint normalization and exact reservoir tags)",
+      "2447, 2418 and wave-295 (prime-order capacities and safe/physical moment certification)",
+      "wave-292 (independent earlier loose family, comparison only)"
+    ],
+    "2472": [
+      "2461 (original determinant-four physical chart and complementary stationary scope)",
+      "2443 and 2431 (literal signed hard endpoints and Brun half-atom convention)"
+    ]
+  },
+  "official_blob_pins": {
+    "sources/index-787/LATEST.md": "d5dd55e53217683fdbc65e922d45bf3f5a261c83",
+    "sources/index-787/README.md": "dc82955ce34bf10cf611851813000d953e7e1c03",
+    "sources/index-787/audit.json": "4f72943e6e8654c2636495ba2bf75afb12979c98",
+    "sources/index-787/followup-dependencies-311.json": "3252df980d725c1f687750743ad313161e9fb5d8",
+    "sources/index-787/verify_index.py": "07cf03b80224a6491bf89cd85914c99ffa6e44aa"
+  },
+  "antecedent_blobs": {
+    "sources/antecedents/2461/README.md": "6abd7c3a5805ed337ce2dd03702a77b5fd7a926c",
+    "sources/antecedents/2461/exterior.md": "1452073314317ca5ff6d824cb94574f62ea453a7",
+    "sources/antecedents/2431/README.md": "9fb3e7b67e1121588b903485eeb318f1f217bc8c",
+    "sources/antecedents/2443/README.md": "b1aa24fe3eb47e73fac16fc966b4cd1ac6a265d6"
+  },
+  "archive_sha256": {
+    "sources/wave-309/manifest.json": "c50329a4e1a38dfa0a50dd9fbc417ffa43d00f4586c37c6a4a37ee05426703da",
+    "sources/wave-312/manifest.json": "bfb5733d9ca4760080c4d8a870df33e90e75e324539cf2cfb0ceb4634ed0fe13"
+  }
+}

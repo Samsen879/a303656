@@ -1,0 +1,16 @@
+{
+  "mode": "byte-identical assembly from unmodified checkpoint and resumed frozen arithmetic",
+  "exit_code": 0,
+  "output": "receipts/1134.stdout",
+  "sha256": "f60964f13588558edd01130674780ea7e81f737e9f07c5ef14fe6f5c5b0c02dd",
+  "stage_receipts": [
+    "receipts/1134-unmodified-run.json",
+    "receipts/1134-resume-run.json"
+  ],
+  "components": [
+    "receipts/1134-prefix.stdout",
+    "receipts/1134-resume.stdout"
+  ],
+  "complete_fast_prefix": 158,
+  "complete_fast_resumed": 31
+}

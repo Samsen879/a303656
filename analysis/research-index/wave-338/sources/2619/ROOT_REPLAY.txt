@@ -1,0 +1,20 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'MovingOffset.exists_iff_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.rejectInert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Controls.marked11Rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Controls.actualInertRejected' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Controls.fixture_controls' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+PASS independent Pell fixture, nonsquare 11 mod 1954987, and both exact valuations
+OK offset=1995589395946 ordinate=6360495053733130 target=646120538074100
+OK offset=1995589395946 ordinate=6360495053733130 target=646120538074100
+OK offset=5/12 ordinate=3/2 target=19/4
+OK offset=-7/3 ordinate=1 target=-11
+OK offset=-1/3 ordinate=0 target=0
+OK offset=2 ordinate=7 target=9
+PASS Lean proofs, exact fixture replay, and CLI controls
+OK offset=1995589395946 ordinate=6360495053733130 target=646120538074100

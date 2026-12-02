@@ -1,0 +1,23 @@
+{
+  "id": "native-address-targeted",
+  "argv": [
+    "timeout",
+    "180",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "native-address-targeted.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.040391,
+  "exit_code": 1,
+  "stdout": {
+    "path": "receipts/native-address-targeted.stdout",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "receipts/native-address-targeted.stderr",
+    "sha256": "34297dd56d4893b65c517010a1bc5d676868b94ddb92f93f8ee6ca546d015614"
+  }
+}

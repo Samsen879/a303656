@@ -1,0 +1,308 @@
+[
+  {
+    "pr": 2690,
+    "ref": "861f2a00b58cdc32c7c99a04b51c533883082562",
+    "path": "analysis/q1-native-rank-prefix-reprice-at-79m/PROOF.md",
+    "sha": "2deba314f4f6362bddf2ca10ae3fb810d46b580c",
+    "file": "sources/2690/PROOF.md",
+    "size": 4695,
+    "sha256": "a01a07e9667e5422b5e093dda6cdc4106a78ac6d330dfe430cb7f3fe0b7b4025"
+  },
+  {
+    "pr": 2690,
+    "ref": "861f2a00b58cdc32c7c99a04b51c533883082562",
+    "path": "analysis/q1-native-rank-prefix-reprice-at-79m/RANK_PREFIX_ROOT_REPLAY.txt",
+    "sha": "33ea0f3da754d0babc623f1147b27eb023a27551",
+    "file": "sources/2690/RANK_PREFIX_ROOT_REPLAY.txt",
+    "size": 1557,
+    "sha256": "5e094f2661b28461841914f71f63536c57e3db7534d483f5f2943b71f23efe3b"
+  },
+  {
+    "pr": 2690,
+    "ref": "861f2a00b58cdc32c7c99a04b51c533883082562",
+    "path": "analysis/q1-native-rank-prefix-reprice-at-79m/README.md",
+    "sha": "ce9c4cf650fafaffbe20a9f8d803baa9cc7aa462",
+    "file": "sources/2690/README.md",
+    "size": 657,
+    "sha256": "eacfc425d31c4fd981562c6c7f5c7e79c1c7e656f7de74f5960ce7f5e2a877ca"
+  },
+  {
+    "pr": 2690,
+    "ref": "861f2a00b58cdc32c7c99a04b51c533883082562",
+    "path": "analysis/q1-native-rank-prefix-reprice-at-79m/SHA256SUMS",
+    "sha": "87100b2c13426de0c41d902c80f3ba63907e6fc0",
+    "file": "sources/2690/SHA256SUMS",
+    "size": 341,
+    "sha256": "9dbdf58328dabebabf06bfad5bbfc9d44d3ae876bacd74575a99fb86d220f3f4"
+  },
+  {
+    "pr": 2690,
+    "ref": "861f2a00b58cdc32c7c99a04b51c533883082562",
+    "path": "analysis/q1-native-rank-prefix-reprice-at-79m/replay_rank_prefix_reprice.py",
+    "sha": "7241234285973a016bd3f993471738bcf36f0993",
+    "file": "sources/2690/replay_rank_prefix_reprice.py",
+    "size": 4129,
+    "sha256": "9c69409b8531148856d7dcd2a558eb05506271a283552a39579a7b2b99fe91b2"
+  },
+  {
+    "pr": 2676,
+    "ref": "577032f38c4c11a93346d8f1514890f5564d2a72",
+    "path": "analysis/q1-residue-progression-window-79m/PROGRESSION.md",
+    "sha": "99fd9744b983e68e66e5dd4e8f9050b1ac2caa2b",
+    "file": "sources/2676/PROGRESSION.md",
+    "size": 5144,
+    "sha256": "35b829d5454645d4ceb02979bc46e7f60a3cdb8e2a5e67aaf9f88760e10f9270"
+  },
+  {
+    "pr": 2676,
+    "ref": "577032f38c4c11a93346d8f1514890f5564d2a72",
+    "path": "analysis/q1-residue-progression-window-79m/PROGRESSION_79_ROOT_REPLAY.txt",
+    "sha": "7460c3940231986bde2a4d721fefadbf2121952f",
+    "file": "sources/2676/PROGRESSION_79_ROOT_REPLAY.txt",
+    "size": 1557,
+    "sha256": "837e3016f35f54fddafffa59c1e8074658aecd262ccc21298ad0a2229380cdaf"
+  },
+  {
+    "pr": 2676,
+    "ref": "577032f38c4c11a93346d8f1514890f5564d2a72",
+    "path": "analysis/q1-residue-progression-window-79m/README.md",
+    "sha": "e73fe74ef8ce0269546afca3c2a65a4d0c88b70f",
+    "file": "sources/2676/README.md",
+    "size": 584,
+    "sha256": "8343009947aae821e677251611b3a6454bf3de91a19e40148361200e1a3cc2b7"
+  },
+  {
+    "pr": 2676,
+    "ref": "577032f38c4c11a93346d8f1514890f5564d2a72",
+    "path": "analysis/q1-residue-progression-window-79m/SHA256SUMS",
+    "sha": "6b5a6f4da7c23192b1a9c2a63a5ab4a20b9cbf21",
+    "file": "sources/2676/SHA256SUMS",
+    "size": 345,
+    "sha256": "038600ef73d1a690b362a8f035a5ef89f02a5f939ff80d7377e20ef5d68fbbed"
+  },
+  {
+    "pr": 2676,
+    "ref": "577032f38c4c11a93346d8f1514890f5564d2a72",
+    "path": "analysis/q1-residue-progression-window-79m/replay_progression_79.py",
+    "sha": "fd2f5fa1a50ec6d7318cd2b72d9fdda5a84e82d6",
+    "file": "sources/2676/replay_progression_79.py",
+    "size": 4174,
+    "sha256": "69f30e574aabcbbef04b1179c3c9d452b8440468ae5f82f07d20aada2d4ec24a"
+  },
+  {
+    "pr": 2672,
+    "ref": "1ec18f91187a5dcb67614612e64a34e0ce55e50a",
+    "path": "analysis/q1-weighted-heat-ap-window-98m/HEAT_AP.md",
+    "sha": "1a018a3a19dd474d4d3554e1037e8b7f0d9f9329",
+    "file": "sources/2672/HEAT_AP.md",
+    "size": 4871,
+    "sha256": "392755354b3dd2a20d8a8f960d89748e216810ff0e75108ee7ecb169771fcf70"
+  },
+  {
+    "pr": 2672,
+    "ref": "1ec18f91187a5dcb67614612e64a34e0ce55e50a",
+    "path": "analysis/q1-weighted-heat-ap-window-98m/HEAT_AP_98_ROOT_REPLAY.txt",
+    "sha": "b1841f6b15e2cca29964636ed4bc9c8b810e75c4",
+    "file": "sources/2672/HEAT_AP_98_ROOT_REPLAY.txt",
+    "size": 1553,
+    "sha256": "739c2155f599d1d2028b4aeacfa424013a79e9d27294f5e3850af4bf41f46930"
+  },
+  {
+    "pr": 2672,
+    "ref": "1ec18f91187a5dcb67614612e64a34e0ce55e50a",
+    "path": "analysis/q1-weighted-heat-ap-window-98m/README.md",
+    "sha": "e3550fb41b2c8ee616d4cd2b1c4271e44fe41635",
+    "file": "sources/2672/README.md",
+    "size": 880,
+    "sha256": "fbca73b41d979ca1b9b411fc87e1313f7abda400e425f8d859afa3ce1d045c19"
+  },
+  {
+    "pr": 2672,
+    "ref": "1ec18f91187a5dcb67614612e64a34e0ce55e50a",
+    "path": "analysis/q1-weighted-heat-ap-window-98m/SHA256SUMS",
+    "sha": "673fe7b34b8c4c8d988f0d09a29c08e3e4cd759f",
+    "file": "sources/2672/SHA256SUMS",
+    "size": 333,
+    "sha256": "0ca90c4d9791c7b2c72e27893175f79bfadd680927d06c1fda551a8ae6e962bd"
+  },
+  {
+    "pr": 2672,
+    "ref": "1ec18f91187a5dcb67614612e64a34e0ce55e50a",
+    "path": "analysis/q1-weighted-heat-ap-window-98m/replay_heat_ap_98.py",
+    "sha": "1d59fcc433b90583a4bfa8411cd4e9aa22da766e",
+    "file": "sources/2672/replay_heat_ap_98.py",
+    "size": 3586,
+    "sha256": "fe6cddd7777d1a9257f9cecae3b8069bfdfcadb1953512d5234a66cc1bef66eb"
+  },
+  {
+    "pr": 2664,
+    "ref": "e0a5681e04816f913dc3b4d0830bcee3dbdee4c3",
+    "path": "analysis/q1-first-cycle-window-125m/FIRST_CYCLE.md",
+    "sha": "08d2afc73aba3d023bb5d4c542794a05db99c97c",
+    "file": "sources/2664/FIRST_CYCLE.md",
+    "size": 5247,
+    "sha256": "4846911cac40ca79aeed6bde7d2da6d2415eb9775b2ec33f886e805196a8915c"
+  },
+  {
+    "pr": 2664,
+    "ref": "e0a5681e04816f913dc3b4d0830bcee3dbdee4c3",
+    "path": "analysis/q1-first-cycle-window-125m/FIRST_CYCLE_ROOT_REPLAY.txt",
+    "sha": "516d21b46adbb404f331953dbd57b506e019c032",
+    "file": "sources/2664/FIRST_CYCLE_ROOT_REPLAY.txt",
+    "size": 1557,
+    "sha256": "13eb8801633eb64946372cefa416a170c597e1d52e1022e6a21e67a201cba558"
+  },
+  {
+    "pr": 2664,
+    "ref": "e0a5681e04816f913dc3b4d0830bcee3dbdee4c3",
+    "path": "analysis/q1-first-cycle-window-125m/README.md",
+    "sha": "96b08f87840e1fc2526f8c8b71d6d2e058fde0a5",
+    "file": "sources/2664/README.md",
+    "size": 580,
+    "sha256": "b20a3a3b4b6da2200eb2575c7e251b916f0beadf2e884633eed3092a02859bf8"
+  },
+  {
+    "pr": 2664,
+    "ref": "e0a5681e04816f913dc3b4d0830bcee3dbdee4c3",
+    "path": "analysis/q1-first-cycle-window-125m/SHA256SUMS",
+    "sha": "1f86d6a03b12e63425870e68b6d836347df4885f",
+    "file": "sources/2664/SHA256SUMS",
+    "size": 339,
+    "sha256": "dc8a2bacff3531aaa6f76b4e38883a1d2af80e046999ffd3835d7259e9ea69e2"
+  },
+  {
+    "pr": 2664,
+    "ref": "e0a5681e04816f913dc3b4d0830bcee3dbdee4c3",
+    "path": "analysis/q1-first-cycle-window-125m/replay_first_cycle.py",
+    "sha": "af8adc9672ee4167c867845f8e2aed2587c10950",
+    "file": "sources/2664/replay_first_cycle.py",
+    "size": 4407,
+    "sha256": "a27be73da013baa0e91a567734c0ab81b07335756e55eb8618e63bd94c3897e7"
+  },
+  {
+    "pr": 2684,
+    "ref": "bcd7c3ab45ba8a0fbe691d253d06c405e8b855f9",
+    "path": "analysis/lean-finite-root-fiber-truncation/ClockLift.lean",
+    "sha": "17535368ba1305174fdff33fbeba176fd5f4f2f4",
+    "file": "sources/2684/ClockLift.lean",
+    "size": 4709,
+    "sha256": "f83166ef0130f017855f1bffbb5ff8dad165d6d5b41b2033fef35e85d7dbfa96"
+  },
+  {
+    "pr": 2684,
+    "ref": "bcd7c3ab45ba8a0fbe691d253d06c405e8b855f9",
+    "path": "analysis/lean-finite-root-fiber-truncation/ClockTower.lean",
+    "sha": "2958f640e1ca42e52b07cc2773df277656e877da",
+    "file": "sources/2684/ClockTower.lean",
+    "size": 7674,
+    "sha256": "360ccbf5f53164208e940db633ff8138a1a7613472bdabcefab907c66a2a471e"
+  },
+  {
+    "pr": 2684,
+    "ref": "bcd7c3ab45ba8a0fbe691d253d06c405e8b855f9",
+    "path": "analysis/lean-finite-root-fiber-truncation/PeriodicCounts.lean",
+    "sha": "77c1d3970ef6c31d5e2912bc8bc639c2af01058e",
+    "file": "sources/2684/PeriodicCounts.lean",
+    "size": 6970,
+    "sha256": "2e139a749ff023bf49f581ec5fd6b941d09bc08af1f0028993029ab146022bae"
+  },
+  {
+    "pr": 2684,
+    "ref": "bcd7c3ab45ba8a0fbe691d253d06c405e8b855f9",
+    "path": "analysis/lean-finite-root-fiber-truncation/README.md",
+    "sha": "65605eb678a3f2b167cde50b7cb93421733547ae",
+    "file": "sources/2684/README.md",
+    "size": 3235,
+    "sha256": "b69aa6d9c9eee9c29b6b4ff7749c53dafbeabcbbc711d15dceca56783a623710"
+  },
+  {
+    "pr": 2684,
+    "ref": "bcd7c3ab45ba8a0fbe691d253d06c405e8b855f9",
+    "path": "analysis/lean-finite-root-fiber-truncation/RootFiberTruncation.lean",
+    "sha": "80e6db80fce519886a0babfecee9b2a9cdbac830",
+    "file": "sources/2684/RootFiberTruncation.lean",
+    "size": 13305,
+    "sha256": "de23d7a13f5d1731859d8ec9bedb3fb55f746dc661ff4dc269f00fec2f99cd6e"
+  },
+  {
+    "pr": 2684,
+    "ref": "bcd7c3ab45ba8a0fbe691d253d06c405e8b855f9",
+    "path": "analysis/lean-finite-root-fiber-truncation/ValuationShells.lean",
+    "sha": "61abe7b8ebe475cd9f3a881806491be59f218e6d",
+    "file": "sources/2684/ValuationShells.lean",
+    "size": 11669,
+    "sha256": "8e4fb57e7f4b52a07598e811bdf3f2c73e3fae851388b1c12c4b41eae5afdad2"
+  },
+  {
+    "pr": 2675,
+    "ref": "29904fcc6a5617ee62c13419316db8863f382c44",
+    "path": "analysis/lean-exact-root-valuation-shells/README.md",
+    "sha": "4437f5970f640f5cd77e83a216b27c82379634a4",
+    "file": "sources/2675/README.md",
+    "size": 2872,
+    "sha256": "0a177deaaf101406da0dd5b3014c630b9193ca3112978acc81235e93f5a81f52"
+  },
+  {
+    "pr": 2671,
+    "ref": "316f0e4eb5443ab9b32cf3f19d9f6ee527dd1540",
+    "path": "analysis/offset-grid-overlapping-quotient-clock-727/PROOF.md",
+    "sha": "6cff1677c8167d274cb8a4095f8b431a35bd0abd",
+    "file": "sources/2671/PROOF.md",
+    "size": 13175,
+    "sha256": "dea25794b2a164bfcf2e478b186a8c756b74913259c996bcb2cff79dc224288c"
+  },
+  {
+    "pr": 2671,
+    "ref": "316f0e4eb5443ab9b32cf3f19d9f6ee527dd1540",
+    "path": "analysis/offset-grid-overlapping-quotient-clock-727/ROOT_REPLAY.txt",
+    "sha": "a3624753d2039129541167ac53e7a3e672f8842d",
+    "file": "sources/2671/ROOT_REPLAY.txt",
+    "size": 1089,
+    "sha256": "fa50380c450a70c63d7ab365dc952644a4abf7f2920a4124e4ba309b5864007b"
+  },
+  {
+    "pr": 2665,
+    "ref": "01fb2867484be2764a09c1cc99ae95222a9e437a",
+    "path": "analysis/d13-fixed-u-769-block-35/PROOF.md",
+    "sha": "63662cfff1224a48ad70e402e757ffac29812f41",
+    "file": "sources/2665/PROOF.md",
+    "size": 4859,
+    "sha256": "6292691abb0eb88ecec1f83f0c0b606319e64f7c92a0be3ab137b6ad1fd81b74"
+  },
+  {
+    "pr": 2669,
+    "ref": "16d73dcd852df4c1f3e426282439e6ebf032f69c",
+    "path": "analysis/d13-fixed-u-289-block-31/PROOF.md",
+    "sha": "10cfcc3d7c75ef877bf9c50207cf7162035bd05e",
+    "file": "sources/2669/PROOF.md",
+    "size": 5329,
+    "sha256": "ff56f763f7bae66fa2a58588b45b11e6fd309cc9c97caa89e68cb9b37975b94c"
+  },
+  {
+    "pr": 2674,
+    "ref": "7597b17e70d8cf484def8a6350433928854a27ee",
+    "path": "analysis/d13-fixed-u-769-block-30/PROOF.md",
+    "sha": "cd89efcde343431b5197182417eddf8d1831a3d1",
+    "file": "sources/2674/PROOF.md",
+    "size": 5191,
+    "sha256": "1a6c8463c5cc9b2acc9f85039753385750d280dfee1156c77c6900c4f03ed342"
+  },
+  {
+    "pr": 2677,
+    "ref": "b445011361f50e2adc16143e179179281ffcaf9e",
+    "path": "analysis/d13-fixed-u-769-block-29/PROOF.md",
+    "sha": "ef36428cc6c11eeb32a07215d27fba36db082e46",
+    "file": "sources/2677/PROOF.md",
+    "size": 3979,
+    "sha256": "7f79faad243827caad628eeb88853120b9d257b6db74bf6ddf03a661f6cc315a"
+  },
+  {
+    "pr": 2681,
+    "ref": "535a47a7d7e439d4e5a601897789b39cac54c1a0",
+    "path": "analysis/d13-fixed-u-193-block-30/PROOF.md",
+    "sha": "5bc3ef85181ea5ea06b79ea76045d9fe07badbc8",
+    "file": "sources/2681/PROOF.md",
+    "size": 4877,
+    "sha256": "5d7d286e104cd8eff6e6761cb592b14a1f138faad6c925bfb5955dcf44b282b4"
+  }
+]

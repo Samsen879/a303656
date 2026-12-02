@@ -1,0 +1,168 @@
+{
+  "audited_heads": [
+    {
+      "number": 2051,
+      "head_sha": "55e8b00501e8eb2b19574bd2230adad2ad864f74",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b"
+    },
+    {
+      "pr": 1529,
+      "head": "dde725a74d7c85258f0a086ea28888298dd135af"
+    },
+    {
+      "pr": 1943,
+      "head": "3106122a8e988b667a530abf5bb04967ee6ed72a"
+    },
+    {
+      "pr": 2039,
+      "head": "adf0dba770ae36912b2e30ada64239160ddd9614"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "base": 2039,
+      "head": 2051,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 3
+    },
+    {
+      "base": 367,
+      "head": 1529,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "record_head_refs": [
+    {
+      "pr": 1529,
+      "head": "dde725a74d7c85258f0a086ea28888298dd135af"
+    },
+    {
+      "pr": 1629,
+      "head": "f1834f55f37f11fee90d809ce113af5555fb6618"
+    }
+  ],
+  "prior_rank_7": {
+    "necessary_min_D_v2": 9,
+    "residual_factor": "Y^2+Y+1",
+    "root_field": "unramified quadratic over Q_2",
+    "ordinate_v2": 3,
+    "scope": "same genuine support hypotheses"
+  },
+  "historical_five_row_inventory": 22,
+  "pending_prior": {
+    "1966": [
+      "uniform weighted gap tail",
+      "endpoint shoulder estimates"
+    ]
+  },
+  "proof_edges": [
+    [
+      2039,
+      2051,
+      "refined from unit-slope branch CRT to ascending prime and exceptional carry"
+    ],
+    [
+      367,
+      "C3",
+      "frozen winner, tie order and five-row eligibility"
+    ]
+  ],
+  "fixed_input_edges": [
+    [
+      1943,
+      2051,
+      "SHA-pinned protected integer-orbit fixture"
+    ]
+  ],
+  "comparison_edges": [
+    [
+      1529,
+      "C3",
+      "actual integer zero cap remains unchanged"
+    ]
+  ],
+  "results": {
+    "2051": {
+      "status": "proof and replays pass",
+      "step_prime_divisors": 98,
+      "inert_step_prime_divisors": 74,
+      "step_inert_addresses": 75,
+      "local_repair": [
+        1439,
+        205,
+        1010400
+      ],
+      "scope": "finite-panel and profinite reduction; no all-prime actual witness"
+    },
+    "C3": {
+      "status": "independent proof passes in scoped fixed cells",
+      "cells": "above mod216 71,179 and 11; fixed finite additional inert refinements with nonempty live support",
+      "physical_cell_modulus": 695533608,
+      "kappa": "2949120/3220063",
+      "moment_scales": [
+        "pi*kappa*N",
+        "kappa*N*log(X)",
+        "O_a(N^2)"
+      ],
+      "asymptotic_true_hits": "positive cell fraction with B(n)>=b_a log(X)",
+      "residual_gap": "no first and second moment on original residual set; no Boolean lower-tail or ppm change",
+      "selected_weights": [
+        [
+          12,
+          4,
+          4,
+          2
+        ],
+        [
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          4,
+          0,
+          8
+        ]
+      ]
+    }
+  }
+}

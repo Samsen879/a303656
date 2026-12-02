@@ -1,0 +1,21 @@
+{
+  "id": "geometry",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "archive-replay.py",
+    "geometry"
+  ],
+  "cwd": ".",
+  "wall_seconds": 3.50797,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/geometry.stdout",
+    "sha256": "c928419bd98acfde761dce1e37a38497128c529afc681301ae6a1d08527287ba"
+  },
+  "stderr": {
+    "path": "receipts/geometry.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

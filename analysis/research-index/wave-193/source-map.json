@@ -1,0 +1,101 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1911,
+      "head": "47227e8c9805d8d4fcce2f5542850f5c63164dff",
+      "path": "analysis/analysis/h91-bounded-determinant-square-gate/README.md",
+      "local": "sources/1911/README.md",
+      "git_blob": "d7e8cf04d0a55e29fe5137a5e43f0a5abde85cd2",
+      "url": "https://github.com/Samsen879/a303656/blob/47227e8c9805d8d4fcce2f5542850f5c63164dff/analysis/analysis/h91-bounded-determinant-square-gate/README.md"
+    },
+    {
+      "pr": 1911,
+      "head": "47227e8c9805d8d4fcce2f5542850f5c63164dff",
+      "path": "analysis/analysis/h91-bounded-determinant-square-gate/determinant.py",
+      "local": "sources/1911/determinant.py",
+      "git_blob": "085d83aed0a46261a8c02bbbc2fccca8fa2789f7",
+      "url": "https://github.com/Samsen879/a303656/blob/47227e8c9805d8d4fcce2f5542850f5c63164dff/analysis/analysis/h91-bounded-determinant-square-gate/determinant.py"
+    },
+    {
+      "pr": 1911,
+      "head": "47227e8c9805d8d4fcce2f5542850f5c63164dff",
+      "path": "analysis/analysis/h91-bounded-determinant-square-gate/h91_crossphase.py",
+      "local": "sources/1911/h91_crossphase.py",
+      "git_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523",
+      "url": "https://github.com/Samsen879/a303656/blob/47227e8c9805d8d4fcce2f5542850f5c63164dff/analysis/analysis/h91-bounded-determinant-square-gate/h91_crossphase.py"
+    },
+    {
+      "pr": 1912,
+      "head": "f324e758c198af5167200ffcc394164373fe034c",
+      "path": "analysis/analysis/xi-71-block-exact-product-join/README.md",
+      "local": "sources/1912/README.md",
+      "git_blob": "547c8caea8761c015bfd542e2c5a16618f9a081e",
+      "url": "https://github.com/Samsen879/a303656/blob/f324e758c198af5167200ffcc394164373fe034c/analysis/analysis/xi-71-block-exact-product-join/README.md"
+    },
+    {
+      "pr": 1912,
+      "head": "f324e758c198af5167200ffcc394164373fe034c",
+      "path": "analysis/analysis/xi-71-block-exact-product-join/join.cpp",
+      "local": "sources/1912/join.cpp",
+      "git_blob": "b7fe64e70c3fd706086cc49e758df2437d9e8a39",
+      "url": "https://github.com/Samsen879/a303656/blob/f324e758c198af5167200ffcc394164373fe034c/analysis/analysis/xi-71-block-exact-product-join/join.cpp"
+    },
+    {
+      "pr": 1912,
+      "head": "f324e758c198af5167200ffcc394164373fe034c",
+      "path": "analysis/analysis/xi-71-block-exact-product-join/replay.py",
+      "local": "sources/1912/replay.py",
+      "git_blob": "0e5532821ac9cdf018e454f9f4d2921a5af611b7",
+      "url": "https://github.com/Samsen879/a303656/blob/f324e758c198af5167200ffcc394164373fe034c/analysis/analysis/xi-71-block-exact-product-join/replay.py"
+    },
+    {
+      "pr": 1907,
+      "head": "3ac8dff88a84e4425d444bc35d6cfae83bd349e4",
+      "path": "analysis/analysis/rank7-even-norm-factor-certificate/README.md",
+      "local": "sources/1907/README.md",
+      "git_blob": "ceb864318efef373517b1cb9bed0d41513f89c55",
+      "url": "https://github.com/Samsen879/a303656/blob/3ac8dff88a84e4425d444bc35d6cfae83bd349e4/analysis/analysis/rank7-even-norm-factor-certificate/README.md"
+    },
+    {
+      "pr": 1907,
+      "head": "3ac8dff88a84e4425d444bc35d6cfae83bd349e4",
+      "path": "analysis/analysis/rank7-even-norm-factor-certificate/check.py",
+      "local": "sources/1907/check.py",
+      "git_blob": "864d4c83104a9dc1304d09721655a9ddc2742fac",
+      "url": "https://github.com/Samsen879/a303656/blob/3ac8dff88a84e4425d444bc35d6cfae83bd349e4/analysis/analysis/rank7-even-norm-factor-certificate/check.py"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8",
+      "path": "analysis/analysis/h91-dyadic-depth-kernel-collisions/README.md",
+      "local": "sources/1885/README.md",
+      "git_blob": "227e017947944a72083e2afc85ba09b5b4cfeef0",
+      "url": "https://github.com/Samsen879/a303656/blob/c9582011c51795b6a010044e40f196e0923026f8/analysis/analysis/h91-dyadic-depth-kernel-collisions/README.md"
+    },
+    {
+      "pr": 1903,
+      "head": "00e018667dad77948bc3ddbfe8694db2616ec58a",
+      "path": "analysis/analysis/rank7-426bit-imaginary-norm-donor/README.md",
+      "local": "sources/1903/README.md",
+      "git_blob": "21b1a7f7c9269cc972cfd7390f8e5ac1efb570e8",
+      "url": "https://github.com/Samsen879/a303656/blob/00e018667dad77948bc3ddbfe8694db2616ec58a/analysis/analysis/rank7-426bit-imaginary-norm-donor/README.md"
+    },
+    {
+      "pr": 1883,
+      "head": "89664c2cb7a1d5bf57ed696e2027f79c365e609a",
+      "path": "analysis/analysis/xi-equal-norm-slope-decoder/README.md",
+      "local": "sources/1883/README.md",
+      "git_blob": "5f34179debac4859f687fd6aef68a9bc802ebcb6",
+      "url": "https://github.com/Samsen879/a303656/blob/89664c2cb7a1d5bf57ed696e2027f79c365e609a/analysis/analysis/xi-equal-norm-slope-decoder/README.md"
+    },
+    {
+      "pr": 1890,
+      "head": "f28a74fabbf85384d7a397c63cef55e0263278cb",
+      "path": "analysis/analysis/xi-accepted-slope-8017-exchanges/README.md",
+      "local": "sources/1890/README.md",
+      "git_blob": "33b368ec868af69b82924b9d28f6a260d2d90470",
+      "url": "https://github.com/Samsen879/a303656/blob/f28a74fabbf85384d7a397c63cef55e0263278cb/analysis/analysis/xi-accepted-slope-8017-exchanges/README.md"
+    }
+  ]
+}

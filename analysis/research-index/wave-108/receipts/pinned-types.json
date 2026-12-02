@@ -1,0 +1,21 @@
+{
+  "id": "pinned-types",
+  "argv": [
+    "python3",
+    "-u",
+    "-I",
+    "-B",
+    "pinned-types.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 19.537146,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pinned-types.stdout",
+    "sha256": "b7f368e2fbb2e887049175ce61d587452cb9a003a835df888fa98492b112cebe"
+  },
+  "stderr": {
+    "path": "receipts/pinned-types.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

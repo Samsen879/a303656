@@ -1,0 +1,200 @@
+{
+  "audited_heads": [
+    {
+      "number": 1889,
+      "head_sha": "13b1caeeaa70480fbb58dd4c852401a90879d7c4",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1887,
+      "head_sha": "eb76679242190da6c367978316e1a61d60ea57d0",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1891,
+      "head_sha": "940d04176846737e0d81dc11f11b94770b58fe70",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0"
+    },
+    {
+      "pr": 1864,
+      "head": "ec95d5c33ed3cc3644b2d15cde301809e7312a11"
+    },
+    {
+      "pr": 1869,
+      "head": "1139fabe31e1e172b92fd4a6ad20c92a6bea19ce"
+    },
+    {
+      "pr": 1877,
+      "head": "532fc46e442c046bf221250e744c6443d14b1d94"
+    },
+    {
+      "pr": 1884,
+      "head": "25d1c78cc104c9e1ca768fd6d675b97e7b2bb8b0"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "git_comparisons": [
+    {
+      "pr": 1889,
+      "dep": 1885,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1889,
+      "dep": 1877,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1887,
+      "dep": 1884,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1887,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1891,
+      "dep": 1869,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1891,
+      "dep": 1864,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1891,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "edges": {
+    "1889": {
+      "fixed_predecessor_input": [
+        1885
+      ],
+      "odd_character_rank": [
+        1877
+      ]
+    },
+    "1887": {
+      "specific_fixed_box": [
+        1884
+      ],
+      "native_input": [
+        1819
+      ]
+    },
+    "1891": {
+      "native_input": [
+        1819
+      ],
+      "prime_power_projection": [
+        1864
+      ],
+      "exact_square_strata": [
+        1869
+      ]
+    }
+  },
+  "results": {
+    "1889": {
+      "status": "proof and independent CRT/rank/dimension reconstruction",
+      "frozen_window": "94829*2^L",
+      "minimum_rank": "L+39",
+      "fixed_five_prime_density_upper": "128/94829",
+      "verified_rank_42_windows": 2,
+      "predecessor_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523"
+    },
+    "1887": {
+      "status": "proof and exact independent integral enclosure",
+      "specific_box_upper": "0.000001",
+      "draft_fixed_band_one_orientation_upper": "0.034",
+      "independent_integral_upper": "0.029787",
+      "benchmark_deduction_lower": "0.5705",
+      "global_update": false
+    },
+    "1891": {
+      "status": "proof and independent exact local/prime-product checks",
+      "raw_difference_upper_factor": "pi/2",
+      "centered_difference_factors": [
+        "-1",
+        "pi/2-1"
+      ],
+      "R_216_upper": "1.089",
+      "R_1512_upper": "1.0371",
+      "required_reduction_true_gram_lower": [
+        "0.442",
+        "0.514"
+      ],
+      "required_reduction_primitive_gram_lower": [
+        "0.4815",
+        "0.5334"
+      ],
+      "global_update": false
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ]
+}

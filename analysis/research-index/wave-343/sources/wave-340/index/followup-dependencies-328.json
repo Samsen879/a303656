@@ -1,0 +1,88 @@
+{
+  "main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "preceding_local_seal": "14a30b0aa89deae320f030d072962dc6e3789139",
+  "release_side": {
+    "pr": 787,
+    "head": "215f308a2f96fe38bcf9a18d750da06ed754731e",
+    "predecessor_paths_reported_by_root": 207
+  },
+  "heads": {
+    "2540": "c96fa5e31083d79e8959ffe832f8b2c4b85071ab",
+    "2535": "08a6ff896e1e994097b4d7a2354a4b9535b0362c",
+    "2537": "78d8be9484ffe0356a009d251a7aef6377ae15f9",
+    "2534": "a6dfd5201a8a124088aae25ce8f62b5ced0d17a2",
+    "2539": "42cbb9051f1cf4ae1fe3c17a75a5a08495b63a2c"
+  },
+  "upstream_pins": {
+    "2538": "9a4e8e4a72ba44035eb81fc7a92d5118b9386623",
+    "2529": "3954415a46f0db6fdbf4cb9a6152d603aecb6073",
+    "2532": "be7c103c537715266c8b89f3a8534f18f49f7c6c",
+    "2531": "36e269078a7ef5571fc3356dcafe33ec222f768d",
+    "2518": "547768fb3356c58cc5a501cda27ab31e6f5e8b53",
+    "wave-308": "46d03fe9fa1252e49dbd1503e18b4976f7698e02",
+    "2506": "0ccb828540eb1e85cedc6cf26369148d2f00d094"
+  },
+  "edges": [
+    [
+      2540,
+      2535,
+      "Prior disjoint retention masks and exact timing counts, with explicit removal of the overlapped high-8 first-cycle credit."
+    ],
+    [
+      2535,
+      2529,
+      "Fixed coefficient-one baseline for all cyclic states, plus unchanged whole-window transfer."
+    ],
+    [
+      2540,
+      2529,
+      "All-fiber cyclic fallback outside the targeted moduli."
+    ],
+    [
+      2540,
+      "wave-308",
+      "Actual cyclic and transient decomposition and weighted Gaussian prefix."
+    ],
+    [
+      2537,
+      2532,
+      "Exact shallow support mask, true bridge and nondivisor address used only to locate a band."
+    ],
+    [
+      2537,
+      2506,
+      "Original two seven-row axes and signed orientation."
+    ],
+    [
+      2537,
+      2518,
+      "Literal bridge coordinates and old wheel provenance."
+    ],
+    [
+      2534,
+      2531,
+      "Specified moving label, actual affine clocks and signed CRT."
+    ],
+    [
+      2539,
+      2538,
+      "Literal R, exact double-root splitting, torus shift and true endpoint addresses."
+    ]
+  ],
+  "priority_prs": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "edge_kind": "mathematical input or literal data provenance, separate from Git ancestry"
+}

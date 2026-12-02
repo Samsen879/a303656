@@ -1,0 +1,51 @@
+[
+  {
+    "number": 2507,
+    "head_sha": "3f702277185513c023eb7eab32cca9c040d5a4c7",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "A303656 H91: complete small squarefree denominator orbits and a uniform 71 gate",
+    "body": "For the literal isolated w1, all squarefree reduced denominators d≤106 are excluded by finite representatives followed by complete periodic infinite-Pell-orbit tests. All denominators divisible by 71 are excluded without squarefreeness and independently of the offset. No general rational exclusion or merge requested.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2507"
+  },
+  {
+    "number": 2508,
+    "head_sha": "2e7ee2d2978d25c82f12a9fa9e5a7e09b82481cf",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "A303656 H91: modular all-top gcd operator retaining complete depths",
+    "body": "Combines literal coarse physical and two spectral conditions, then removes full-depth support of every missing stock prime. A supplied modulus produces an exact truncated all-top retained gcd; it does not find a complete modulus. Includes true nesting and missing-address controls and independent trace polynomial checks. No merge requested.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2508"
+  },
+  {
+    "number": 2509,
+    "head_sha": "0f080d6ce18fb7edbc9380570bb4479024c2e6aa",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "A303656: lower real-order cutoff and a complete L=1/65536 window bound",
+    "body": "Retain the negative degree term in the elementary subgroup interpolation bound and pay the off-diagonal with an actual joint-order capacity. With full Q and Q_I, both real endpoints and integer denominator, every real X ≥ 2^(2^34) has safe cap 15980.622865971853 ppm and separate physical 15973.367278804984 ppm. Earlier but much looser; later caps remain in force on their own ranges. No pointwise claim or merge request.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2509"
+  },
+  {
+    "number": 787,
+    "head_sha": "36e9eb25979bcf8f21a801d6e47461c50898940a",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+    "body": "Initial independent audit of #356, #367, #693, and every PR from #765 through #774. Includes a human-readable theorem index, machine-readable evidence/dependency graph, offline checker, and a short follow-up ledger. Reproducible checks are separated from source receipts. No paper claim is promoted and no original work is merged by this documentation-only draft.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/787"
+  },
+  {
+    "number": 2502,
+    "head_sha": "6cb8781e97b19db4f041d1abe27e6685752e1b25",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "A303656: asymmetric order reservoirs yield a full L=1/1024 window bound",
+    "body": "At fixed Z=2^35, H3=10^6 and H5=40000, the complete asymmetric mixed tail, actual integer denominator, both endpoints and full moduli give a bound for every real X ≥ 2^(2^40). Root replay confirms safe 1858.645341872414 ppm and separate physical 1857.925381913380 ppm. Earlier but much looser than prior effective caps. No pointwise claim or merge request.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2502"
+  },
+  {
+    "same_head_notice": "**Correction in progress: do not use the 15980.622865971853 ppm or 15973.367278804984 ppm caps at this draft head.** The joint-order Abel tail undercharged a growing logarithmic companion factor. The previously verified #2502 is unaffected. A corrected tail and both scalers are being independently replayed before replacement. This draft is not a pointwise claim and must not be merged.",
+    "head_sha": "0f080d6ce18fb7edbc9380570bb4479024c2e6aa"
+  }
+]

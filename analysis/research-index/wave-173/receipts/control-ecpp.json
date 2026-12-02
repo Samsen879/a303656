@@ -1,0 +1,20 @@
+{
+  "id": "control-ecpp",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "check-neighbor-certificate.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 2.718815,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/control-ecpp.stdout",
+    "sha256": "f8f60c93a2a45da6f2a2d65e9f88d5184f03891fa3874dbd56900525db56358d"
+  },
+  "stderr": {
+    "path": "receipts/control-ecpp.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

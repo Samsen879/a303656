@@ -1,0 +1,19 @@
+{
+  "id": "1207-basis19",
+  "argv": [
+    "timeout",
+    "540s",
+    "gen19"
+  ],
+  "cwd": ".",
+  "wall_seconds": 406.728229,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1207-basis19.stdout",
+    "sha256": "2a4f2d2896b7e8fe6a07d688f913be3da2d9a8ca385c9789717431bb6c9896a0"
+  },
+  "stderr": {
+    "path": "receipts/1207-basis19.stderr",
+    "sha256": "c786fbfe11a1e3fe7f18c2aea99ba887b228c40e779167fa3131f8f24a586212"
+  }
+}

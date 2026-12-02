@@ -1,0 +1,21 @@
+{
+  "id": "pr-1474",
+  "argv": [
+    "python3",
+    "-u",
+    "-I",
+    "-B",
+    "sources/pr-1474/six.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 63.548188,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1474.stdout",
+    "sha256": "1d3cd9613c4628923d92920691107c6903c2686965d78788ee4537ce737c328d"
+  },
+  "stderr": {
+    "path": "receipts/pr-1474.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

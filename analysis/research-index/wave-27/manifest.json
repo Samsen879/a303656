@@ -1,0 +1,30 @@
+{
+  "wave": 27,
+  "result_pr": 356,
+  "sha256": {
+    "README.md": "2bed385254bdbc2be636d801f6dac8bb433a415cbb395d7e3a9e8e87d8da6627",
+    "check.py": "6a466de74a9aed66b96e36aaf54ed8d1008742bfea5e897381e60819b1def440",
+    "receipts/phase-index.json": "d574817ed96f9b26f4c522a8a17dc84308d12e5b7a12b9414e6dc7759ff1c0d4",
+    "receipts/physical.json": "a8b1b651d5d18558e99d6b7c79953a8a849c2d729588275af5a14ef6810acc72",
+    "receipts/physical.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipts/physical.stdout": "d87eadbb93b5879ebc2a1ccd298802e4f647f8792ca6a122bf14bf306b70b400",
+    "replay.py": "6f558cc1b9e083f5257d1f4cbb306202b79c321b94333c06366e4c1a628f07e6",
+    "scope.json": "87613c1e96fd890ea5a310089997ad85e850a95a793ade8bc2db4859a33c1b28",
+    "source-map.json": "d0aa3d8089bc5f32005c2c9609d511bea63a6ff280233b5c347c555288af8ca1",
+    "sources/239/README.md": "4e97262b67a98baa0c92f105b5a4394ffdded7ce039a4d34903c609c561cea19",
+    "sources/239/frontier.py": "ed14693904025e6598bc8c41f65281d3de005b8779c2f72c398e1bb9cd516f15",
+    "sources/239/orders.py": "6b7665d9aab5abd008dba4565ab5da1de909e0f114b50ba35dd41c825a5a95f6",
+    "sources/239/support.py": "9cfb6f0fea640a6217cb0fd66fa38089d5b31706100a5b5c17395573828ff405",
+    "sources/270/README.md": "580a9cdfc842b531ea6528b14a9d6594ae848963f3341dc2132ae1790026295d",
+    "sources/331/README.md": "79be08a119efcf3c4a120fb2af512bae3e793c11ae7cc66ca8a0a74fedb8bc84",
+    "sources/354/README.md": "9d6739539c5912b95ee345e9938f89d59693997263bfea5207b58b00909ff77a",
+    "sources/354/cert74.py": "ef077180443c0a72d1c94be51a99773bd7403c4e66939e7b8e25c059577d30af",
+    "sources/354/guarded74.py": "b724efded97e2dc044e6937522a07220be56def53d5b614be360ddc64b900d92",
+    "sources/354/replay_log.txt": "cd1e1efe22edea8b1e40a59e3caa9e4ccd145318cf65685c6657a9d08a6830d3",
+    "sources/354/residual74.py": "76bf97be28e22cb9288f982f849983264994442221a8ac87d6a2a75c86d264bf",
+    "sources/356/README.md": "fa466958a2b67e3ca9367170fa14fa6eb4609faca09147865bb25c3daaaaab83",
+    "sources/356/lift75.py": "a91526e9430687970c6446c33a88edda83ca6890d15a537274ad9de6e625f39e",
+    "sources/356/replay_log.txt": "102ba0eb8d4285d2b9c81093b73cf2c6bb9016f4fc25a144521a0695054a5572",
+    "sources/356/verify75.py": "b7bbaa38f3ae5cd35cd7c4581a34007f9295e06ee5a761417ef6fc8781cd8c0e"
+  }
+}

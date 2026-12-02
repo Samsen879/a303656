@@ -1,0 +1,20 @@
+{
+  "id": "pr2138",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2138/agent_threshold/verify_final_s76.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.023,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2138.stdout",
+    "sha256": "467909bd738ed4cd2a25c846f8af15bc92209237b536387bfe2960a74a6bdcd7"
+  },
+  "stderr": {
+    "path": "receipts/pr2138.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

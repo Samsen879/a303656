@@ -1,0 +1,21 @@
+{
+  "id": "dyadic",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "-c",
+    "import sys; sys.path.insert(0,\".\"); import dyadic"
+  ],
+  "cwd": ".",
+  "wall_seconds": 5.428729,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/dyadic.stdout",
+    "sha256": "8b567ccd35dd7262b4abb16e2c01c39c31cb509926345591bfc440fb12a633f8"
+  },
+  "stderr": {
+    "path": "receipts/dyadic.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

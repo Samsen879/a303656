@@ -1,0 +1,61 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'SevenRows.square' depends on axioms: [propext]
+'SevenRows.square_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.rational_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.certified_rows_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.value_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.nonnegative_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.signed_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.Native.recorded_rows' depends on axioms: [propext]
+'SevenRows.Native.rows_of_residues' depends on axioms: [propext]
+'SevenRows.Native.read_below_two' depends on axioms: [propext, Quot.sound]
+'SevenRows.Native.native_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenRows.Native.wrong_last_mark_zero' depends on axioms: [propext]
+'PrimeValuation.prime_of_trial' depends on axioms: [propext, Quot.sound]
+'PrimeValuation.dvd_iff_le' depends on axioms: [propext, Quot.sound]
+'PrimeValuation.mul' depends on axioms: [propext, Quot.sound]
+'SevenRows.Native.marks_prime' depends on axioms: [propext, Quot.sound]
+'SevenRows.Native.native_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeValuation.composite_failure' depends on axioms: [propext, Quot.sound]
+'LiteralU.proper_spec' depends on axioms: [propext, Quot.sound]
+'LiteralU.factor_checks' depends on axioms: [propext]
+'LiteralU.recurrence_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralU.exact_quotients' does not depend on any axioms
+'LiteralU.height' does not depend on any axioms
+'LiteralU.heads' does not depend on any axioms
+'LiteralU.wrong_denominator_remainder' does not depend on any axioms
+'SevenRows.Native.literal_residues' does not depend on any axioms
+'SevenRows.Native.literal_positivity' depends on axioms: [propext]
+'SevenRows.Native.literal_remainder_at_target' depends on axioms: [propext, Quot.sound]
+'SevenRows.Native.literal_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralGeometry.normPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralGeometry.parity_and_positive' does not depend on any axioms
+'LiteralGeometry.literal_norms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralGeometry.both_representations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralGeometry.wrong_sign_does_not_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralGeometry.signed_control' does not depend on any axioms
+'SevenRows.Native.inert_prime' depends on axioms: [propext, Quot.sound]
+'SevenRows.Native.square_mod' does not depend on any axioms
+'SevenRows.Native.inert_residues' depends on axioms: [propext]
+'SevenRows.Native.marked_valuations' depends on axioms: [propext, Quot.sound]
+'SevenRows.Native.replacement_fails' depends on axioms: [propext, Quot.sound]
+'SevenRows.Native.original_d1_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.coordinate_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.original_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.cross_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.trace_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.oriented_trace_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.ratio_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalD13.offset_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralD13Anchor.gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralD13Anchor.physical' does not depend on any axioms
+'LiteralD13Anchor.allocation' does not depend on any axioms
+'LiteralD13Anchor.marked_valuations' depends on axioms: [propext, Quot.sound]
+'LiteralD13Anchor.inert_nondivides' depends on axioms: [propext, Quot.sound]
+'LiteralD13Anchor.exact_five' depends on axioms: [propext, Quot.sound]
+'LiteralD13Anchor.missing_647_matters' does not depend on any axioms
+'LiteralD13Anchor.two_representations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralD13Anchor.lift_at_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+/tmp/tmp.0aLDGpRIsR/Unsplit.lean:8:2: error: Tactic `decide` proved that the proposition
+PASS: restoring 647 preserves a*b but fails the original coordinate gate
+exit=0

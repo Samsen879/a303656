@@ -1,0 +1,19 @@
+{
+  "id": "independent-cover",
+  "argv": [
+    "python3",
+    "-B",
+    "independent_cover.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.553775,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-cover.stdout",
+    "sha256": "3f6d00d5dd0e4b717836f03316cada46fbf006b561456a6cb304ff16c50cf3c4"
+  },
+  "stderr": {
+    "path": "receipts/independent-cover.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

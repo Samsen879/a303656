@@ -1,0 +1,54 @@
+[
+  {
+    "number": 2623,
+    "head_sha": "6158cb21dc90a036e1ca2f34ae3afcf9071a33d4",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Depends on #2614 and the exact inherited modulus. All-real X \u2265 2^769856518, safe 8.7961927757742130%, physical 8.7931423271211275%, original integer denominator and both endpoints. Root reproduced the independent cyclotomic/M\u00f6bius equality, protected exact whole-tower cut and both directed scalers. The stronger later cap remains unchanged. Does not solve A303656.",
+    "title": "Lower the verified whole-window onset with a protected base-3 conductor band"
+  },
+  {
+    "number": 2625,
+    "head_sha": "cff04cb66b33f498c675644a082c10a63cb4b800",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Depends on #2623. At every real X \u2265 2^640000000 the safe directed ceiling is 10.1171328983524011% and the physical directed ceiling 10.1137466861830714%, with the true floor denominator, both endpoints and all label multiplicities. Root replay verified exact modular projection, full signed-period bound and both scalers; separately checked complex-weight transfer from the residue-class proof. The cut charges the whole omitted Fourier tail and does not assume a full Q lattice period fit. The stronger later bounds remain unchanged.",
+    "title": "Use a mixed-conductor lattice split to reach an earlier all-real threshold"
+  },
+  {
+    "number": 2627,
+    "head_sha": "f3fd00fff029b3b4785a31c2983141f63e13ba79",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Depends on #2619 and #2613. Root clean replay verified generic rational denominator parity, rejection at arbitrary odd inert valuation and the exact H91 199 affine digit and even control with kernel proofs only. Original higher-depth H91 clock and exact full-grid CRT density are not part of this increment.",
+    "title": "Formalize arbitrary odd inert valuations and the first H91 lift at 199"
+  },
+  {
+    "number": 787,
+    "head_sha": "528a4007bfea1d4ff3dbcb77eb038ecfc2e9f482",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "title": "Index A303656 theorems, proof dependencies, and replay coverage"
+  },
+  {
+    "number": 2614,
+    "head_sha": "41e497556caf81b8e26b2140f234f1ab5981fb3b",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "title": "Tighten the earliest verified whole-window cap with retained Euler mass"
+  },
+  {
+    "number": 2619,
+    "head_sha": "5d71669b8f167aa55280aee3e49d715f471b3a87",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "title": "Formalize reusable moving-offset norm certificates in Lean 4"
+  },
+  {
+    "number": 2613,
+    "head_sha": "6ffb5474d89ae9382619792ad2ca43eea3d95543",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "title": "Add a joint p-adic valuation rule and the exact fourth H91 offset gate"
+  }
+]

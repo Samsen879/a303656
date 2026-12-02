@@ -1,0 +1,197 @@
+{
+  "index_anchor": "9bb06de9df39aacf2fda7ce59698b76867477d21",
+  "pr_heads": {
+    "1207": "0ec1acf33ccbee2747c926fec369e53618cfb9da",
+    "1208": "da35eda2f008469b2f8093328681a91b63a4ed06",
+    "1214": "8e368f5115820c2c70cfc3e6ac2c76a008d64edb",
+    "1216": "b35cc15c491b9cb0e0c505fbd7d94dbe7e4e121b",
+    "1219": "ef150f8a750c543f58219d5e3edb0001ff101ab7",
+    "1220": "b4fcfa1c34006afe6dcaaa9cbf868599752687c2",
+    "1223": "b52bc1bbd1921fcf0f0ac039c0df1385bb2e4693",
+    "1225": "29be08f99524e4f43fc3e2174c75f49852911df7",
+    "1213": "91c24091277d674a44ab28b799fff374c71d3dde"
+  },
+  "dependencies": [
+    {
+      "from": 1219,
+      "to": 1223,
+      "kind": "mathematical",
+      "role": "five surviving p18 branches, three doubles selected"
+    },
+    {
+      "from": 1216,
+      "to": 1225,
+      "kind": "mathematical",
+      "role": "two simple p18 branch conditions"
+    },
+    {
+      "from": 1219,
+      "to": 1225,
+      "kind": "mathematical",
+      "role": "previous positive layer and complete old coverage"
+    },
+    {
+      "from": 1223,
+      "to": 1225,
+      "kind": "mathematical",
+      "role": "three other p19 vetoes"
+    },
+    {
+      "from": 1223,
+      "to": 1225,
+      "kind": "fixed_executable_input",
+      "role": "inputs/p19.py"
+    },
+    {
+      "from": 1208,
+      "to": 1223,
+      "kind": "fixed_executable_input",
+      "role": "inputs/p16.py"
+    },
+    {
+      "from": 1207,
+      "to": 1220,
+      "kind": "mathematical",
+      "role": "16D, depth 280000, ten lower slots with six zeros"
+    },
+    {
+      "from": 1207,
+      "to": 1220,
+      "kind": "fixed_certificate_input",
+      "role": "inputs/basis16.txt"
+    },
+    {
+      "from": 1214,
+      "to": 1220,
+      "kind": "comparison",
+      "role": "old scaled family; no mathematical implication asserted"
+    },
+    {
+      "from": 1213,
+      "to": 1216,
+      "kind": "mathematical",
+      "role": "p17 partition and old y coordinates"
+    },
+    {
+      "from": 1213,
+      "to": 1219,
+      "kind": "mathematical",
+      "role": "p17 partition and old y coordinates"
+    },
+    {
+      "from": 1208,
+      "to": 1213,
+      "kind": "mathematical_and_fixed_input",
+      "role": "eleven physical centres, v coordinates and analytic evaluator"
+    }
+  ],
+  "git_compare": [
+    {
+      "base_pr": 1223,
+      "head_pr": 1225,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1219,
+      "head_pr": 1223,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1208,
+      "head_pr": 1223,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1207,
+      "head_pr": 1220,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1214,
+      "head_pr": 1220,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "corner_result": {
+    "status": "analytic reduction and full finite coefficient replay; independent sparse raw replay",
+    "modulus_base": 11,
+    "key": "K5(7)",
+    "index": 14,
+    "j": 9,
+    "twist": 1,
+    "x0": 1,
+    "alpha": [
+      1,
+      47,
+      9,
+      0
+    ],
+    "physical_ball_count": 11,
+    "empty_at_17": [
+      1,
+      2,
+      4,
+      6,
+      7,
+      8,
+      10
+    ],
+    "p18_surviving_balls": [
+      0,
+      3,
+      5,
+      9
+    ],
+    "p18_branch_count": 5,
+    "p18_per_branch": "4978518112499354698647829163838661251242411",
+    "roots_p18": "24892590562496773493239145819193306256212055",
+    "roots_p19": "0",
+    "first_common_empty_exponent": 19,
+    "p19_row_number_is_zero_based": true,
+    "p19_veto_row": 29,
+    "independent_p19_raw_sample_count": 70,
+    "independent_selected_isolated_residuals": 5,
+    "excluded_extensions": [
+      "whole chart",
+      "whole key",
+      "other keys",
+      "global integer target"
+    ]
+  },
+  "native_result": {
+    "status": "proof audited; full frozen symbolic verifier replay; frozen 16D inverse rechecked",
+    "excluded_extensions": [
+      "arbitrary nonsquare quotients",
+      "all fixed cubic parents",
+      "global integer target"
+    ],
+    "basis_generated_this_wave": false
+  },
+  "best": {
+    "historical_367": {
+      "overall_numerator": 224885250841757,
+      "every_mod216_slice_numerator": 227577731963248
+    },
+    "inherited_1185": {
+      "overall_numerator": 224883775765992,
+      "every_mod216_slice_numerator": 227576280560369
+    },
+    "denominator": "1000000000000000000"
+  },
+  "priority_evidence_scope": "Inherited unchanged for #356, #367, #693, and all #765\u2013774."
+}

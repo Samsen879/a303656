@@ -1,0 +1,56 @@
+{
+  "wave": 34,
+  "extends": ["../wave-30/progress.json", "../wave-32/scope.json", "../wave-33/scope.json"],
+  "definitions": "original integer window [X,2X], all labelled nonnegative exponent pairs h=3^c+5^d<=X/2; equal numeric shifts retain multiplicity",
+  "1077": {
+    "head": "3cc0f3c27c29ce8f1961d80a9111130e4c964345",
+    "relation": "follows #1071 moving cutoff X/2, separate from fixed-delta HC-LT",
+    "tiers": [
+      {"residues": "10,14 mod24 plus 16,116 mod120", "density": "1/10", "threshold": "1", "transfer_cost": "O(X/log X)"},
+      {"residues": "remaining 16,20 mod24", "density": "1/15", "threshold": "b_X -> infinity", "transfer_cost": "O(X/b_X) from O(X) bad labels"},
+      {"residues": "all others", "density": "5/6", "threshold": "b_X log X", "transfer_cost": "O(X/b_X) from O(X log X) bad labels"}
+    ],
+    "strict_even_gate": "h<n-X",
+    "pointwise_zero_leak_slices": "10,14 mod24; also 116 mod120",
+    "status": "proved conditional transfer; lower tails remain open"
+  },
+  "1078": {
+    "head": "c485b0ba578b8a365ee8c93a1c26e1fa3927c95f",
+    "fixed_true_Boolean": "r=10 or 14 mod24; first moment order log^(3/2); raw second moment order log^3; positive proportion",
+    "moving": {
+      "conditions": "fixed epsilon, even k>=2, A=3^k<=X^(1-epsilon), constructed congruences and restricted labels",
+      "original_modulus": "96A",
+      "quotient_modulus": 12,
+      "scope": "positive proportion with W >>_epsilon sqrt(log X), strengthened to log^(3/2)/A if A << log X",
+      "fixed_modulus_AR_distribution_only": true
+    },
+    "raw_bound_is_centered_estimate": false,
+    "unconditional_centered_target_equation_5": "refuted by #1080"
+  },
+  "1080": {
+    "head": "c773a97e265f10a03456b6aba54cafd92df0e1c4",
+    "evidence": "independent recurrence cycles and inclusion-exclusion target tables, plus exact true finite window",
+    "tables": "projections.json",
+    "mod7_energies_r10_r14": ["29/23814","43/23814"],
+    "mod77_mixed_energies_r10_r14": ["29/20010375","43/20010375"],
+    "fixed_Q": "each fixed Q misses an inert prime; strictly positive limit inferior of normalized actual residual",
+    "fixed_limit_projection_tail": "uniform O((log log Y)^2/log Y) for squarefree first moment projection energies after fixed integer limits",
+    "open": ["actual Boolean orthogonal residual along expanding nested moduli",
+             "near-zero mass of conditional first moments", "o(X) zero-event on either full slice"]
+  },
+  "relations": [
+    {"from":1077,"to":1071,"kind":"mathematical moving-cutoff transfer"},
+    {"from":1078,"to":1077,"kind":"pointwise zero-leak slices"},
+    {"from":1080,"to":1078,"kind":"refutes proposed unconditional covariance target; retains proved bounds"}
+  ],
+  "primary_external": [
+    {"author":"Nowak","url":"https://arxiv.org/pdf/math/0410010","location":"Lemma 1 and equations (4.3)-(4.8)"},
+    {"author":"Balog and Wooley","url":"https://doi.org/10.4153/CJM-2000-029-6","scope":"fixed-modulus input"}
+  ],
+  "preserved_priority": {
+    "367":["224885250841757/10^18","227577731963248/10^18 fixed mod216"],
+    "356":["348499/348511","4788/4788","finite joint 5/29 and admissible wings"],
+    "693":"19487171 fixed index-76 twist-1 x0=1 mod-121 parents extinguished at 11^11",
+    "765-774":"retain original height, labels, gauge, and certificates by item"
+  }
+}

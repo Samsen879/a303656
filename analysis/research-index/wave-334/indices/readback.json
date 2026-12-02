@@ -1,0 +1,49 @@
+[
+  {
+    "number": 2609,
+    "head_sha": "89e5fd2e6ff40f471ceafa8ba2a8b3cbec1731f9",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Extends #2606. Determinant-one residue classes cost N^3, with an audited weighted AP spectral exponent giving X^(-1/1600). Both strict scalers pass from X >= 2^837533784, safe 9.2029142686391517% and physical 9.1992319437238274%. Same thinned modulus, exact shifted endpoints, full denominator, diagonal and shortened reservoir transient independently scoped.",
+    "title": "Sharpen the original weighted AP estimate and reach the exact lattice onset"
+  },
+  {
+    "number": 2610,
+    "head_sha": "ccaf7da9141cbcf4eda09a0a6a26b4d51d6f6b35",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Adds an exact exclusion of every rational offset on the marked j=105 progression, even though the stated literal fixed-offset local panel passes, and rigorously counts a 2245/6912 exclusion from the joint 11/23/47 valuation gates over growing boxes of the native exponent grid. This fraction is not a density of H91 solutions. Depends on #2605. Root independently replayed the exact period, residue, valuation, and all 2,304 overlap cells. Reproduce with `python3 -I -B check_new.py`. Other rational-offset branches remain open.",
+    "title": "Prove H91 rational-offset exclusions at 23 and 47"
+  },
+  {
+    "number": 2612,
+    "head_sha": "825afd3ff6a694d90c60331a2d0895161dcc7d59",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Independent root replay exited zero after both CRT lanes and all 14 pieces, covering exactly 3,835,756,796 marked progression addresses in the stated positive-R, negative-L, high-t, 192-bit complement sector for fixed receiver 1694572635. Byte-pinned predecessor and both actual controls included. Not a global D=13 closure and not a new seven-row witness.",
+    "title": "Close the full fixed-U D=13 phase 47 in the stated bridge"
+  },
+  {
+    "number": 787,
+    "head_sha": "2bd30f104b2409db9baf5863c3e077d7bac72270",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "title": "Index A303656 theorems, proof dependencies, and replay coverage"
+  },
+  {
+    "number": 2606,
+    "head_sha": "244af2fae57375acdca1f14cd390a8af69e0ded8",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Extends #2591 and #2597. Exact 105,228,126-bit removed whole towers with independent guard, mixed supplement and strict full-window scalers. At X >= 2^849346562 safe cap is 9.1079074594042704%, physical 9.1042531058236638%. Protected grid, actual integer prefixes and both literal endpoints retained. This earlier looser point coexists with stronger later bounds; AP guard now limits this certificate.",
+    "title": "Reach the earlier L20 AP barrier by thinning both order reservoirs"
+  },
+  {
+    "number": 2605,
+    "head_sha": "9424aa427fd11efaf9a12e03e1082d667c40597c",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Extends #2602. Original moving offset has a square ordinate iff the positive offset-independent V is a sum of two squares; the oriented 31-power case has an integer offset iff the same condition holds. The true mod-11 Pell period forces v11(V)=1 on the entire j=100 indicated progression, independent of w. Exact positive control, no other branch closure.",
+    "title": "Exclude the full marked H91 progression for every rational offset"
+  }
+]

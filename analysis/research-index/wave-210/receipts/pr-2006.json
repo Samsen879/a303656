@@ -1,0 +1,21 @@
+{
+  "id": "pr-2006",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2006/replay.py",
+    "sources/2006/protected.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 19.290151,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-2006.stdout",
+    "sha256": "327b29b1df632f5c61610dc2b4807c166bdcf19153af328f7b972acc9ac20dbc"
+  },
+  "stderr": {
+    "path": "receipts/pr-2006.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

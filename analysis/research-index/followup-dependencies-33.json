@@ -1,0 +1,30 @@
+{
+  "previous": "followup-dependencies-32.json",
+  "edges": [
+    {
+      "from": 1077,
+      "to": 1078,
+      "type": "mathematical_premise",
+      "scope": "no-false-survivor slice identifies proposed lower-tail event"
+    },
+    {
+      "from": 1078,
+      "to": 1080,
+      "type": "mathematical_countercontrol",
+      "scope": "unconditional centered target (5) is false; correct second-moment order remains"
+    },
+    {
+      "from": 1076,
+      "to": 1079,
+      "type": "mathematical_comparison",
+      "scope": "quadratic screen outside affine-envelope model"
+    },
+    {
+      "from": 1074,
+      "to": 1081,
+      "type": "frozen_executable_input",
+      "scope": "same reader contract, distinct physical frozen key"
+    }
+  ],
+  "not_git_ancestry": true
+}

@@ -1,0 +1,85 @@
+{
+  "wave": 98,
+  "prior_verified_index_anchor": "6e491c5e913325df0050ab5679138abef0a405bb",
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_bound": {
+    "source_pr": 1185,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883775765992,
+    "each_mod216_numerator": 227576280560369,
+    "status": "unchanged"
+  },
+  "claims": [
+    {
+      "pr": 1436,
+      "head": "76ae17fcfac7ba2e1adc0f8859d75855e63bb118",
+      "repository_state": "open draft at pin",
+      "status": [
+        "proof_checked",
+        "frozen_replayed",
+        "independent_replayed"
+      ],
+      "denominator_population": "nonnegative k of the original #213 progression",
+      "parent_class": {
+        "residue": 18,
+        "modulus": 75688829
+      },
+      "traces": [
+        1,
+        48
+      ],
+      "variable_digit_bans": 22,
+      "constant_rows": 26,
+      "e73": {
+        "residue": 17108403,
+        "modulus": 18139081
+      },
+      "full_density": "40939319008164430147780934519914072666275840000/1417825634546569855834144456834663112283866189736480622104323521509342835011033696084035319811",
+      "prefix_density": "228/74529049073233",
+      "conditional_height_bound": "10Z^2+99-ceil(sqrt(972Z^2+4898))",
+      "open": "Actual +25 witness",
+      "proof_dependencies": [
+        213,
+        1419,
+        1430
+      ]
+    },
+    {
+      "pr": 1434,
+      "head": "66300dd3286810e938bd60a940e7662cab56aa15",
+      "repository_state": "open draft at pin",
+      "status": [
+        "proof_checked",
+        "frozen_replayed",
+        "full_independent_replayed"
+      ],
+      "denominator_population": "nonnegative k of the original #213 progression, no #1436 conditioning",
+      "prime_cutoff": 65000,
+      "inert_prime_count": 3257,
+      "active_factors": 103,
+      "root_lifts": 221,
+      "components": 92,
+      "sparse_join_attempts": 423,
+      "shared_first_digits": [
+        839,
+        25799
+      ],
+      "density_decimal": "0.88060599607096209026327511598506",
+      "density_sha256": "6eeef50ff9767ee43d0ac9e911db802ef0e0e5654505314015ccd7198b25274f",
+      "root_ledger_sha256": "24f8fbebc48ace5bfd5039f3df403ef8ddb58f1c1a8ad6ce81b346d8da756f3a",
+      "open": "Additional inert primes, all-prime survival and integer witness",
+      "proof_inputs": [
+        213,
+        1400
+      ],
+      "comparison": [
+        1431
+      ]
+    }
+  ]
+}

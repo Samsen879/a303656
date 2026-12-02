@@ -1,0 +1,82 @@
+{
+  "audit": "Wave 48",
+  "index_head": "10fe6de3ebf96c0c4f00feb7d03738799c555a88",
+  "primary": {
+    "pr": 1172,
+    "head": "cebc85a9a8349e70a95b64245d95b1f1a0f119b6",
+    "branch": "research/zero-event-grouped-winner-refund",
+    "draft": true,
+    "state": "open",
+    "title": "Tighten the actual zero-event cap by grouped winner integration"
+  },
+  "bounds_probability": {
+    "denominator": 1000000000000000000,
+    "global_numerator": 224884171609803,
+    "each_fixed_mod216_slice_numerator": 227576683615499,
+    "strict": true
+  },
+  "frozen_baselines": {
+    "p367": [
+      224885250841757,
+      227577731963248
+    ],
+    "p1170": [
+      224884420841757,
+      227576901963248
+    ]
+  },
+  "grouping": {
+    "slice_count": 216,
+    "addresses_per_slice": 3220063,
+    "right_signatures": 7552,
+    "distinct_eligible_lists": 114,
+    "winner_count_range": [
+      1095,
+      1575
+    ]
+  },
+  "refund": {
+    "probability_denominator": 1000000000000000000,
+    "global_numerator": 1079231954,
+    "uniform_slice_numerator": 1048347749,
+    "weakest_slices": [
+      18,
+      42,
+      66,
+      90,
+      114,
+      138,
+      162,
+      186,
+      210
+    ]
+  },
+  "old_worst_absolute_slices": [
+    23,
+    131
+  ],
+  "new_actual_maximizing_slice_determined": false,
+  "proof_inputs": [
+    367,
+    1170,
+    360,
+    340,
+    208,
+    212
+  ],
+  "finite_effective_X0": false,
+  "preserved_scope": [
+    356,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ]
+}

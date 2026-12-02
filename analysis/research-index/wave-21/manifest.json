@@ -1,0 +1,36 @@
+{
+  "repository": "Samsen879/a303656",
+  "wave": 21,
+  "baseline_head": "3487612e3e9f1982d89904646aa2a3475af400d5",
+  "audit_cutoff": 994,
+  "results": {
+    "985": {"scope":"Both actual indices fixed and shared, named positive shoulder","bound":"O(V (loglog X)^2/(log X)^2); large gcd tail O_eta(V X^(-eta+o(1)))","open":"Varying indices and signed whole energy"},
+    "987": {"scope":"Literal rank7 scale-free pairwise multiplicative invariants and directed determinant ratios","literal_sign_passes":4,"literal_tested_ratios":6,"literal_nontrivial_gcds":0,"open":"C UNKNOWN"},
+    "988": {"scope":"Specified ordinary real-height affine split-only slope family","result":"u must be Gaussian unit; J(a) divides fixed nonzero resultant R; at most 2^1100 X^(1/4) survive","open":"No native residual factorization or integer endpoint"},
+    "989": {"scope":"Exactly one shared side, three fixed distinct indices, named positive shoulder","bound":"O(V loglog X/(log X)^2); large gcd tail O(X^o(1)(VX^(-eta)+1))","open":"Varying indices and signed cancellation"},
+    "990": {"scope":"Specified rank7 integer reflection orbit and unit conic","orbit_points":12,"classes":155,"cut_product_gcd":1,"open":"C UNKNOWN, arbitrary integer sphere points outside the orbit"},
+    "991": {"scope":"Supplied finite batches for #988 resultant, with integer Cramer reconstruction","native_veto_mod41":[6,9],"small_replay_count":2000,"small_resultant_survivors":5,"small_actual_integer_parameters":[-4],"open":"Astronomical native cut; no complexity improvement for full native scan"},
+    "992": {"scope":"Four fixed distinct exponents, six-edge CRT compatibility, named positive shoulder","bound":"O_epsilon(X^epsilon(V X^(-eta)+1)) for M_* >= X^eta, 0<eta<.5256","open":"Primitive small-M_* signed term"},
+    "993": {"scope":"Full K9(2)=(2,3,7,5,9) at p14 in fixed gauge","root_count":"231*11^38","blocks":1331,"surviving_chart":0,"transport":"K9(2) s maps to old chart 6+2s mod 11","p14_digest":"70fea54e44506fe59539c918f35ed76e316d29af3075bea39f9e5b3f391d26d9","open":"Other keys, p15, integer Gram points"},
+    "994": {"scope":"Singular homogeneous conic norm certificate, including even inert content","precision":"p^(2k+1) after common p-depth k","positive":29057,"low_precision_false_positive":343,"open":"Literal C UNKNOWN; fixed scaled family fails, no integer sphere witness"}
+  },
+  "q8": {
+    "inputs":18,
+    "parent_anchor_git_blob":"52fcfbed273e6c644e9a56e38ca04c03d4725c99",
+    "probe":"receipts/q8-parent-alpha00.json",
+    "checkpoint":"q8-checkpoints/alpha-00.json",
+    "checkpoint_sha256":"e24a6c09a624208b6a0f986dfdb048c246d3e57a94009e9cb07745b5d86effa1",
+    "phase_receipt":"receipts/q8-phase-alpha00.json",
+    "committed":[0],
+    "pending":[1,2,3,4,5,6,7,8,9,10],
+    "coverage":"q8_ninth only; 121 blocks and 22 physical planes for alpha=0, with 2*11^32 p9 roots",
+    "next":"q8_ninth alpha=1; q8_tenth, cross-chart merge and full #345 regeneration not run"
+  },
+  "preserved": {
+    "367":{"window_limsup":"224885250841757/10^18","fixed_mod216_slice_limsup":"227577731963248/10^18"},
+    "356":{"physical_row_coverage":"348499/348511","audited_phase_target_pairs":"4788/4788","scope":"finite common CRT parent with joint 5/29 and conditional wings"},
+    "693":{"audit_parents":19487171,"first_complete_extinction":"11^11","scope":"fixed index76 seed and independent merger with pinned #345 input; generation remains incomplete"},
+    "765_774":"Original scopes, replays and proof dependencies in pinned initial index",
+    "972":{"keys":121,"extinct":99,"live":22,"cover13_sha256":"03e111f969d8929efc107d22036e6ec6ce5e75f5c78425515363dc0920acda5f"}
+  }
+}

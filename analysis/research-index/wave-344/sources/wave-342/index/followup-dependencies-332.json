@@ -1,0 +1,115 @@
+{
+  "main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "heads": {
+    "2584": "790918fb93e40cd8e42f7fdbad2f5449f56daa8a",
+    "2579": "3950c4be33fc185ce0783dd4af8f604df910d729",
+    "2585": "415b33a42f4ae7d56278ee5a464d7fbfd4c790f7",
+    "2577": "7029c9801df9c3a39e095af3d15313d963fb3e1e"
+  },
+  "upstream_pins": {
+    "2571": "587770ed33e91444e50910330107d05d0123a66a",
+    "2565": "51be68500087ab286989bbe6ce79082b4171fc79",
+    "2572": "a5e42aaea543c3f60ce631fd156bfad92eccd244",
+    "2564": "86c81807287d733f8674ce4cd77e1a486846dd1a",
+    "2560": "f325c17cc9fb90c74a129c3ffc346245afd73f85",
+    "2558": "ee2d3836eb073a375bb071ed6b11903d15fc1183",
+    "2556": "cf7ba210a0b9397fb3a311e0e6f4c9e3b0d9b95c",
+    "2559": "6b9f787a0537df6aead63e260c3a18f112a36e0a",
+    "2550": "a504a6f23a88e01c62ad47e672f1009bacb872a4",
+    "2554": "01a0df01913453e66928a741660418b629c04e9c"
+  },
+  "release_side": {
+    "pr": 787,
+    "head": "00a8345fcc541fa5a75bdc3f61f93bd2b9ed8c2f",
+    "tree_reported_by_root": "9b2b9c2084f4bb6626641c8211d5b480da089c92"
+  },
+  "preceding_local_seal": "a27052f0d9a45121a43f875513db3abd5ca96ab6",
+  "priority_prs": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "edges": [
+    [
+      2584,
+      2579,
+      "several-coset polynomial, power-minimum and inherited physical ledger"
+    ],
+    [
+      2579,
+      2571,
+      "cyclotomic anchor-conditioned cofactor plus previous joint-order price"
+    ],
+    [
+      2585,
+      2577,
+      "literal residual partition, q, known-part exclusion and high-phase antecedent"
+    ],
+    [
+      2577,
+      2572,
+      "fixed native shallow-axis theorem and original signed ranges"
+    ],
+    [
+      2571,
+      2565,
+      "actual anchor, common 707-prime panel and 12 quotient layers"
+    ],
+    [
+      2565,
+      2560,
+      "weighted hexagon capacity and complete original window"
+    ],
+    [
+      2560,
+      2558,
+      "normalized rectangle and separate Jensen antecedent"
+    ],
+    [
+      2560,
+      2556,
+      "joint-order capacity wrapper and gap payment"
+    ],
+    [
+      2558,
+      2556,
+      "preceding exact gap replay"
+    ],
+    [
+      2556,
+      2550,
+      "three native order capacities and full window replay"
+    ],
+    [
+      2572,
+      2564,
+      "signed native height and 49 shallow phases"
+    ],
+    [
+      2564,
+      2559,
+      "fixed-U complement, signed stock and mandatory block 25"
+    ],
+    [
+      2559,
+      2554,
+      "192-bit native order archive"
+    ]
+  ],
+  "unresolved": [
+    "pointwise A303656",
+    "onset 250*2^22 by this ledger",
+    "lower D13 mixed phases",
+    "unfrozen D13"
+  ]
+}

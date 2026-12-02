@@ -1,0 +1,22 @@
+{
+  "id": "n4",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "replay.py",
+    "N4",
+    "/workspace/shared/a303656_web2_1125/N4/portable-test"
+  ],
+  "cwd": ".",
+  "wall_seconds": 11.148574,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/n4.stdout",
+    "sha256": "8a5426335f4865fcafb346d767341d62a7a972eaf21a42860afc8a031813fa7d"
+  },
+  "stderr": {
+    "path": "receipts/n4.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

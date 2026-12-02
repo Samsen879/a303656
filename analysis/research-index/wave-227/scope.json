@@ -1,0 +1,89 @@
+{
+  "audited_heads": [],
+  "dependency_heads": [
+    {
+      "pr": 1684,
+      "head": "0e4be2b37fc484d6853b79b950c81901f709e3b6"
+    },
+    {
+      "pr": 2056,
+      "head": "adbde2cf4290dd8c2b7bee74fcd436da6edc9ccc"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "accepted_asymptotic": {
+    "pr": 2056,
+    "head": "adbde2cf4290dd8c2b7bee74fcd436da6edc9ccc",
+    "overall_ppm": "224.201827084073",
+    "even_slice_ppm": "225.001625411569",
+    "odd_slice_ppm": "226.886806759915"
+  },
+  "record_head_refs": [
+    {
+      "pr": 1529,
+      "head": "dde725a74d7c85258f0a086ea28888298dd135af"
+    },
+    {
+      "pr": 1629,
+      "head": "f1834f55f37f11fee90d809ce113af5555fb6618"
+    }
+  ],
+  "proof_edges": [
+    [
+      1684,
+      "P4 prime-order class",
+      "random local almost-sure result on fixed zero patterns"
+    ]
+  ],
+  "comparison_edges": [
+    [
+      2056,
+      "P4",
+      "accepted actual-integer asymptotic record, no P4 change"
+    ]
+  ],
+  "git_ancestry_edges": [],
+  "results": {
+    "mixed_depth": "sharp at finite free one-root cylinder placements with fixed external phases",
+    "prime_order": "complete unrestricted class, no finite extinction; finite support and profinite extension",
+    "native_pin": {
+      "cells": 49,
+      "parent_rejects": 42,
+      "reader_rejects": 7,
+      "six_reader_parent_valuation": 4,
+      "released_pins": "same target and eight local rows pass at (1,0)"
+    },
+    "unresolved": [
+      "all-inert extinction",
+      "fixed n representation",
+      "ordinary height transfer",
+      "true exception rate"
+    ]
+  }
+}

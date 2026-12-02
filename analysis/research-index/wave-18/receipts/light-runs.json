@@ -1,0 +1,105 @@
+{
+  "967": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/967/replay.py"
+    ],
+    "wall_seconds": 0.042406,
+    "exit_code": 0,
+    "stdout_file": "receipts/967.stdout",
+    "stdout_sha256": "b200cd9bb478a5aab2bbdb5e457f76af0dbadd7a7c01a4bb8413bf0d8737c809",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "968": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/968/replay.py"
+    ],
+    "wall_seconds": 0.023322,
+    "exit_code": 0,
+    "stdout_file": "receipts/968.stdout",
+    "stdout_sha256": "3a8b310c662d0aa0ad516249d938434be0cd35248aed02e31bad4d7d2c9999c1",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "969-raw": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/969/verify_raw.py",
+      "sources/969/replay-output.txt"
+    ],
+    "wall_seconds": 0.16734,
+    "exit_code": 0,
+    "stdout_file": "receipts/969-raw.stdout",
+    "stdout_sha256": "4f9086af1daec199c4666fb7baaaae3883678849cf6bc9db9e998f22a4bd8c73",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "970": {
+    "argv": [
+      "node",
+      "sources/970/replay.mjs"
+    ],
+    "wall_seconds": 0.252279,
+    "exit_code": 0,
+    "stdout_file": "receipts/970.stdout",
+    "stdout_sha256": "8e2d86566052a53e060bce92cd0681d5fe108a7ec1f454724984d8afd8166cc1",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "971": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/971/replay.py"
+    ],
+    "wall_seconds": 0.025853,
+    "exit_code": 0,
+    "stdout_file": "receipts/971.stdout",
+    "stdout_sha256": "2e0dbca095a61dc7a0dbac78709993889eee1defbdd9227778eefdc899175c46",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "972-raw": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/972/raw_remaining20.py",
+      "sources/972/remaining20_5.out",
+      "sources/972/remaining20_9.out"
+    ],
+    "wall_seconds": 0.255949,
+    "exit_code": 0,
+    "stdout_file": "receipts/972-raw.stdout",
+    "stdout_sha256": "fb182c45280805f112c583349cd9152bdfa5ea141c5f6ea9da093cc3b9c4ab08",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "972-merge": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/972/merge_j9_13.py",
+      "sources/972/remaining20_5.out",
+      "sources/972/remaining20_9.out",
+      "sources/972/new_keys13_thick.out",
+      "sources/972/new_keys13_thin.out",
+      "sources/972/thin88_keys13.out"
+    ],
+    "wall_seconds": 0.03335,
+    "exit_code": 0,
+    "stdout_file": "receipts/972-merge.stdout",
+    "stdout_sha256": "f6c5f65d32629598423f204201f71260d57a28d15c3462e17216e55a0f9ee694",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

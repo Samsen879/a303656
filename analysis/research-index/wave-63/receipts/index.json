@@ -1,0 +1,117 @@
+{
+  "runs_this_wave": [
+    {
+      "id": "1249-original",
+      "argv": [
+        "timeout",
+        "180s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/1249/verify.py"
+      ],
+      "cwd": ".",
+      "wall_seconds": 0.222104,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/1249-original.stdout",
+        "sha256": "a7687956b11f856b069c1bab8073b2c0f9f1a595867af55649a478453cfc51f4"
+      },
+      "stderr": {
+        "path": "receipts/1249-original.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "1250-original",
+      "argv": [
+        "timeout",
+        "180s",
+        "node",
+        "sources/1250/verify.js"
+      ],
+      "cwd": ".",
+      "wall_seconds": 0.152771,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/1250-original.stdout",
+        "sha256": "2291b7094ab32a4f4a1c3df2b911f4b599ad5dff4f1a654c21d99185763cd103"
+      },
+      "stderr": {
+        "path": "receipts/1250-original.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "1252-negative-original",
+      "argv": [
+        "timeout",
+        "180s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/1252/verify_negative.py"
+      ],
+      "cwd": ".",
+      "wall_seconds": 0.246136,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/1252-negative-original.stdout",
+        "sha256": "a7687956b11f856b069c1bab8073b2c0f9f1a595867af55649a478453cfc51f4"
+      },
+      "stderr": {
+        "path": "receipts/1252-negative-original.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "1252-original",
+      "argv": [
+        "timeout",
+        "180s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/1252/verify.py"
+      ],
+      "cwd": ".",
+      "wall_seconds": 0.013451,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/1252-original.stdout",
+        "sha256": "e540ee44c421fa7783a00f4b80caeb24c3a19c0b87a8e98e385a50d32e29a937"
+      },
+      "stderr": {
+        "path": "receipts/1252-original.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "independent",
+      "argv": [
+        "timeout",
+        "180s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "check.py",
+        "--ledger"
+      ],
+      "cwd": ".",
+      "wall_seconds": 0.549484,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/independent.stdout",
+        "sha256": "d42c8855222ca6c02270e3b6c13369d7ad4afecc327618d97c1216e5a423a375"
+      },
+      "stderr": {
+        "path": "receipts/independent.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ]
+}

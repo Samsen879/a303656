@@ -1,0 +1,20 @@
+{
+  "id": "independent-annex",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent_annex.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 3.132768,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-annex.stdout",
+    "sha256": "d0224a9d30c40b15538b18b8ac061ff73ea090a1ab807931945625eb350ceea6"
+  },
+  "stderr": {
+    "path": "receipts/independent-annex.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

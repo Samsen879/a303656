@@ -1,0 +1,79 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0",
+      "path": "analysis/analysis/native_kappa_one_direction_natural_order/README.md",
+      "local": "sources/1819/README.md",
+      "git_blob": "e45d73558d7b5bae05c69f27e60534d25e909068",
+      "url": "https://github.com/Samsen879/a303656/blob/8c3b4a873d7412de90402928f78a08020724ebb0/analysis/analysis/native_kappa_one_direction_natural_order/README.md"
+    },
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0",
+      "path": "analysis/analysis/native_kappa_one_direction_natural_order/verify.py",
+      "local": "sources/1819/verify.py",
+      "git_blob": "156364bda9d3864e9e7dd9016f77a0fd2be0ad55",
+      "url": "https://github.com/Samsen879/a303656/blob/8c3b4a873d7412de90402928f78a08020724ebb0/analysis/analysis/native_kappa_one_direction_natural_order/verify.py"
+    },
+    {
+      "pr": 1817,
+      "head": "701b4881ea030e9b5a306643b4d25d76790bec42",
+      "path": "analysis/analysis/rank7_exact_positive_norm_source_lattices/README.md",
+      "local": "sources/1817/README.md",
+      "git_blob": "e7b4e9b8a20db3acd8d81458d1e206fb567da850",
+      "url": "https://github.com/Samsen879/a303656/blob/701b4881ea030e9b5a306643b4d25d76790bec42/analysis/analysis/rank7_exact_positive_norm_source_lattices/README.md"
+    },
+    {
+      "pr": 1817,
+      "head": "701b4881ea030e9b5a306643b4d25d76790bec42",
+      "path": "analysis/analysis/rank7_exact_positive_norm_source_lattices/verify-neighbor.gp",
+      "local": "sources/1817/verify-neighbor.gp",
+      "git_blob": "419cd2a4930c8e5a9381db1befd3df54dd413612",
+      "url": "https://github.com/Samsen879/a303656/blob/701b4881ea030e9b5a306643b4d25d76790bec42/analysis/analysis/rank7_exact_positive_norm_source_lattices/verify-neighbor.gp"
+    },
+    {
+      "pr": 1817,
+      "head": "701b4881ea030e9b5a306643b4d25d76790bec42",
+      "path": "analysis/analysis/rank7_exact_positive_norm_source_lattices/verify.py",
+      "local": "sources/1817/verify.py",
+      "git_blob": "dbad77e2e3af828a14c0d7de8a8720475af55255",
+      "url": "https://github.com/Samsen879/a303656/blob/701b4881ea030e9b5a306643b4d25d76790bec42/analysis/analysis/rank7_exact_positive_norm_source_lattices/verify.py"
+    },
+    {
+      "pr": 1818,
+      "head": "d1db9b04d905df81d55c6caa91b8c6d0c636f522",
+      "path": "analysis/analysis/h91_sharp_finite_affine_slot_covers/README.md",
+      "local": "sources/1818/README.md",
+      "git_blob": "8285a2a57726a345c85defbd67655ebbf2bad979",
+      "url": "https://github.com/Samsen879/a303656/blob/d1db9b04d905df81d55c6caa91b8c6d0c636f522/analysis/analysis/h91_sharp_finite_affine_slot_covers/README.md"
+    },
+    {
+      "pr": 1818,
+      "head": "d1db9b04d905df81d55c6caa91b8c6d0c636f522",
+      "path": "analysis/analysis/h91_sharp_finite_affine_slot_covers/verify.py",
+      "local": "sources/1818/verify.py",
+      "git_blob": "58522cf35d5733fe99ec2ee99798db9452154285",
+      "url": "https://github.com/Samsen879/a303656/blob/d1db9b04d905df81d55c6caa91b8c6d0c636f522/analysis/analysis/h91_sharp_finite_affine_slot_covers/verify.py"
+    },
+    {
+      "pr": 1760,
+      "head": "b45635ee67324913df9a413d5e3c5f41344772e9",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "path": "analysis/analysis/kummer-companion-832-bit-ecpp-certificate/N_ecpp.json",
+      "local": "sources/1760/N_ecpp.json",
+      "git_blob": "21eaff36335d88d0d709f96446ddb49261f3ef19",
+      "url": "https://github.com/Samsen879/a303656/blob/b45635ee67324913df9a413d5e3c5f41344772e9/analysis/analysis/kummer-companion-832-bit-ecpp-certificate/N_ecpp.json"
+    },
+    {
+      "pr": 1760,
+      "head": "b45635ee67324913df9a413d5e3c5f41344772e9",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "path": "analysis/analysis/kummer-companion-832-bit-ecpp-certificate/verify.py",
+      "local": "sources/1760/verify.py",
+      "git_blob": "b9ddd7f4fa9ef8d3a5ac78a8f9f1412988b0a4de",
+      "url": "https://github.com/Samsen879/a303656/blob/b45635ee67324913df9a413d5e3c5f41344772e9/analysis/analysis/kummer-companion-832-bit-ecpp-certificate/verify.py"
+    }
+  ]
+}

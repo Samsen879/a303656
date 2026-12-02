@@ -1,0 +1,20 @@
+{
+  "id": "pr-1693",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1693/check.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.169864,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1693.stdout",
+    "sha256": "cb92843b3602559bad0711b5080aa1347a48801a89b1f39cb82b9914c2db55e3"
+  },
+  "stderr": {
+    "path": "receipts/pr-1693.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

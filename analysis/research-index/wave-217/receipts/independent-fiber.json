@@ -1,0 +1,19 @@
+{
+  "id": "independent-fiber",
+  "argv": [
+    "python3",
+    "-B",
+    "independent_fiber.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.031629,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-fiber.stdout",
+    "sha256": "39102d9b5ebc8b41284a682ea7807849fb5f13e308d5ff869d06d84631714f3d"
+  },
+  "stderr": {
+    "path": "receipts/independent-fiber.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

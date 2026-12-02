@@ -1,0 +1,5 @@
+fixed-U low-s qp3 j11 cumulative partition: 5 + 2 + 4 + 61 + 2 = 74 windows
+signed fold (1, 1) clips 1778 terminal 310876106 gcd 1 commitment 969d00e5cb7600e267bcf504c34bb3cbc7946cad1cccde00d3f708134aa788f0
+signed fold (1, 17) clips 1778 terminal 310870792 gcd 1 commitment 5ff12dd73b71e6c6008e68f9ae5ee7048500f5b8f29ecc3ebee1bcb7e5eae409
+byte-identical complete j11 two-sign merge c1d423f133ae7951995c0d33ff2d584cd21e16199d31d8c7295298d395fda7dc
+missing-scope control excludes completion of (1,17); absent [1500,1778)

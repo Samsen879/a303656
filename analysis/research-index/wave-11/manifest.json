@@ -1,0 +1,25 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline_pr": 787,
+  "baseline_head": "20fe735e5e51a809a7b023f5f1640a75725f40fe",
+  "source_map": "source-map.json",
+  "light_runs": "receipts/light-runs.json",
+  "results": {
+    "894": {"scope":"true weighted Vaughan Type I on the native signed prime-pair sum","bound":"O_A((log X)^-A) for fixed A>0","replay":"divided congruence and finite signed control","best_effect":"isolates Type II; global bound unchanged"},
+    "895": {"scope":"literal W0, supplied divisors and branch-specific depths","extra_digits_at_most":30,"replay":"integer thresholds and e=73","best_effect":"exact precision requirement; no upgrade from prime power to prime size"},
+    "896": {"scope":"literal W0, three short-order families","relations":[[9,20],[17107,28578],[1521,230]],"replay":"six gcds, four depth controls, e=73","best_effect":"excludes the named order families; no split or norm decision"},
+    "897": {"scope":"ordinary-height complementary |k|>g^3/(1000*T^2), all six cofactors and positive depths","bound":"(T/g)/60000 * 5^(-nu/100)","replay":"six literal projections and cubic coefficients/determinants","best_effect":"new bound in this scope, sharpened by #900"},
+    "898": {"scope":"literal W0, joint order of its full prime powers","order_lcm_gt":"10^336","replay":"opposite-sign CRT, saturation countercontrol and e=73","best_effect":"new joint-period lower bound; no saturated 3 mod 4 divisor found"},
+    "899": {"scope":"finite genuine Type II selected residue and short interval in both reorderings","modulus_scale_loss":"X^(31/300)","replay":"actual integer address and two exact primitive projections","best_effect":"method boundary; no sign for the complete Type II sum"},
+    "900": {"scope":"ordinary-height complementary |k|>g^3/(1000*T^2), all six cofactors and positive depths","bound":"(T/g)/3600 * 5^(-nu/40)","critical_centers_mod_5_to_6":[14332,1293],"replay":"two Hensel disks, exact quadratic valuations and combined count","best_effect":"improves #897 in the same scope; no target found"},
+    "901": {"scope":"fixed roots with unit denominators on literal W0","removed_mixed_crt_blocks":[5329,1739761],"replay":"uniform and prime-dependent root comparisons on removed factors","best_effect":"obstruction for the fixed method; W0 unresolved"},
+    "902": {"scope":"two critical disks, all cofactors","critical_centers_mod125":[82,43],"forced_depth":2,"ordinary_height":"at most one target per fixed absolute slope across both signs and all six cofactors","unrestricted_height":"integer examples by CRT for each disk and cofactor","replay":"depth residues, six native cells, signed collision control","best_effect":"tightens depth and conditional uniqueness; ordinary-height existence open"}
+  },
+  "preserved": {
+    "367": {"window_limsup":"224885250841757/10^18","fixed_mod216_slice_limsup":"227577731963248/10^18"},
+    "356": {"physical_row_coverage":"348499/348511","audited_phase_target_pairs":"4788/4788","scope":"finite common CRT parent, original joint 5/29 and finite wings"},
+    "693": {"audit_parents":19487171,"first_complete_extinction":"11^11","scope":"fixed index76 seed only; #345 fixed ledger consumed, full independent regeneration remains incomplete"},
+    "765_774": "Original PR-by-PR scopes and certificate statuses retained in the anchored initial index. No later PR is substituted for those entries."
+  },
+  "pending": {"pr":893,"coverage":"eleven j9 charts at 11^16","status":"parent full independent replay in progress; not certified in wave-11"}
+}

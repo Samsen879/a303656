@@ -1,0 +1,251 @@
+{
+  "audited_heads": [
+    {
+      "number": 1819,
+      "head_sha": "8c3b4a873d7412de90402928f78a08020724ebb0",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 1817,
+      "head_sha": "701b4881ea030e9b5a306643b4d25d76790bec42",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 1818,
+      "head_sha": "d1db9b04d905df81d55c6caa91b8c6d0c636f522",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1760,
+      "head": "b45635ee67324913df9a413d5e3c5f41344772e9",
+      "title": "Certify the literal 832-bit rank-7 companion N by exact ECPP"
+    },
+    {
+      "pr": 1805,
+      "head": "283f85d5b6760ada615cbff8501a02f617e18bd3",
+      "title": "Rank 7: factorization-free switch between Pell norm sources"
+    },
+    {
+      "pr": 1808,
+      "head": "29d2195f58ebfd541b200f7cb90ef5feb2fc8358",
+      "title": "Rank 7: exact simultaneous Farey exclusion for literal norm heights"
+    },
+    {
+      "pr": 1812,
+      "head": "bd318cd9201a2cdeb62aa1e5b988d5cfcd97d4dd",
+      "title": "Rank 7: exact fundamental-unit obstacle to the bounded-denominator upgrade"
+    },
+    {
+      "pr": 1717,
+      "head": "c972c9a8812e44acecabd4c681f4ed5fe4a4e1c4",
+      "title": "Reduce fixed H91 affine residuals to a reversible one-dimensional integer sieve"
+    },
+    {
+      "pr": 1791,
+      "head": "53eadbfe6d0d6a59ab72b6b17abf3dafde4fba6d",
+      "title": "H91: true frozen odd-inert branch and full-orbit smooth-kernel obstruction"
+    },
+    {
+      "pr": 1816,
+      "head": "651b675f3526d10dec0d1d990711c7c544078967",
+      "title": "H91: exact dual-inert veto across 5483 frozen affine maps"
+    },
+    {
+      "pr": 1803,
+      "head": "4f17ee4b0f01211a51c824c094e6d7d59d176dd2",
+      "title": "Native \u03ba: improve primitive-line deduplication with a short-window shifted moment"
+    },
+    {
+      "pr": 1810,
+      "head": "4ff5ba8ad8f1c61d34d16da545048a3d1634cea9",
+      "title": "Native \u03ba: remove the Y/X loss in genuine ordered representation mass"
+    },
+    {
+      "pr": 1814,
+      "head": "b502b67fbb540b99115a9829433fc207cced6870",
+      "title": "Native \u03ba: actual weighted tilt separates line mass from low-multiplicity support"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "pr": 1819,
+      "dependency": 1803,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1819,
+      "dependency": 1810,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1819,
+      "dependency": 1814,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1817,
+      "dependency": 1760,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "pr": 1817,
+      "dependency": 1805,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1817,
+      "dependency": 1808,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1817,
+      "dependency": 1812,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1818,
+      "dependency": 1717,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 4
+    },
+    {
+      "pr": 1818,
+      "dependency": 1791,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1818,
+      "dependency": 1816,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "edges": {
+    "1819": {
+      "proof": [
+        1803,
+        1810,
+        1814
+      ],
+      "frozen_executable_inputs": []
+    },
+    "1817": {
+      "proof": [
+        1760
+      ],
+      "prior_comparison": [
+        1805,
+        1808,
+        1812
+      ],
+      "frozen_executable_inputs": [
+        1760
+      ]
+    },
+    "1818": {
+      "proof": [
+        1717,
+        1791,
+        1816
+      ],
+      "frozen_executable_inputs": []
+    }
+  },
+  "results": {
+    "1819": {
+      "status": "analytic proof independently checked",
+      "slices": [
+        71,
+        179
+      ],
+      "modulus": 216,
+      "support_order": "Y/log X",
+      "window_floor": "X/(log X)^A",
+      "label_scope": "fixed positive fraction of specified four-exponent box",
+      "joint_K_band": "abs(K-log(log(X))) <= eta*log(log(X))",
+      "shared_subgroup_controls": 18,
+      "exhaustive_local_spaces": 332,
+      "theorem_low_K_fixture": false,
+      "signed_pair_coefficient": "open"
+    },
+    "1817": {
+      "status": "original and alternate full finite replay, independent PARI and ECPP",
+      "literal_bounds": [
+        "abs(D)>2^218",
+        "d>2^223"
+      ],
+      "literal_counts": [
+        1759211,
+        760111
+      ],
+      "distinct_control_ecpp_steps": 31,
+      "pari_version": "2.17.2",
+      "pari_package_sha256": "136f0438decc835e42ba75d19033ed0c14ff77659db9f31f58163747839bc697"
+    },
+    "1818": {
+      "status": "sharp slot proof checked, published verifier and independent digit walks replayed",
+      "primes": [
+        5483,
+        65267
+      ],
+      "periods": [
+        2741,
+        32633
+      ],
+      "minimum_slots": 1073364636,
+      "tries_at_most": 3,
+      "first_digit_states": 141500,
+      "scope": "two gates only"
+    }
+  },
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  }
+}

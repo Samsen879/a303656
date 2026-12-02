@@ -1,0 +1,184 @@
+{
+  "wave": 32,
+  "extends": [
+    "../wave-30/progress.json",
+    "../wave-30/dependencies.json",
+    "../wave-31/tools.json"
+  ],
+  "pr1061": {
+    "head": "afd420ae9135f3966ede50f2ea82d8b5445c80f2",
+    "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "domain": {
+      "index": 14,
+      "j": 9,
+      "twist": 1,
+      "x0": 1,
+      "alpha": [
+        1,
+        47,
+        9,
+        0
+      ],
+      "key": [
+        0,
+        7,
+        2,
+        2,
+        5
+      ],
+      "key_label": "K5(0)",
+      "p": 11,
+      "power": 14
+    },
+    "partition": {
+      "p13_candidates": 1221,
+      "p13_empty": 1010,
+      "p13_nonempty": 211,
+      "by_pr": {
+        "979": 11,
+        "1049": 33,
+        "1058": 165,
+        "1061": 2
+      }
+    },
+    "original_weight_per_reduced_root": "11^23",
+    "root_count": "958293096518990851705873941043511054191",
+    "root_count_formula": "31*11^36",
+    "quartic_blocks": {
+      "charts": [
+        20,
+        40
+      ],
+      "per_chart": 1331,
+      "passed_per_chart": 121,
+      "original_roots_per_passed_block": "11^34"
+    },
+    "verification": {
+      "independent": [
+        "46 visible C14 rows and unique addresses",
+        "15 disjoint m8 ancestor selectors",
+        "partition cardinalities and total mass",
+        "two new and two old canonical single-chart hashes",
+        "two original 32+gauge positive controls and two vetoes",
+        "publisher raw entry replay using pinned #1021 reader with #771 stack"
+      ],
+      "pinned": {
+        "quartic_projected_block_sha256": {
+          "20": "8fca97685eb78fe551e372712b575503970e553cce5ceaa23dc112bf18f8d858",
+          "40": "025cc306e358b6482b79e5b92bf4810cf211d3deacc70113b80432aab38849c4"
+        },
+        "old_address_sha256": "311ce20585802246662d972585b44b7341093fc3ce03a867909dbf7e83d5a315",
+        "complete_p14_sha256": "2f2ed557c37256ac15cfa0fb7ecbd8ff63bbcf778c47b0fdd8698b36192ff74a"
+      },
+      "pending_here": [
+        "165 verbose #1058 C14 rows for full canonical join",
+        "2,662 dense gate inputs and bank payloads reused via fixed receipts"
+      ],
+      "coverage_ceiling": "only K5(0), p14",
+      "attempted_no_certificate": {
+        "chart": 20,
+        "bank": 2,
+        "timeout_seconds": 40,
+        "exit_code": 124
+      }
+    }
+  },
+  "dependencies": [
+    {
+      "from": 1061,
+      "to": 972,
+      "kind": "mathematical domain and pinned parent classes"
+    },
+    {
+      "from": 1061,
+      "to": 979,
+      "kind": "frozen ancestor script and 11 row inputs"
+    },
+    {
+      "from": 1061,
+      "to": 1049,
+      "kind": "frozen batch algorithm and 33 row inputs"
+    },
+    {
+      "from": 1061,
+      "to": 1058,
+      "kind": "165 prior rows, only compact receipt available to Wave 32"
+    },
+    {
+      "from": 1061,
+      "to": 771,
+      "kind": "publisher verifier stack input, no cross-gauge theorem"
+    },
+    {
+      "from": "wave32_raw",
+      "to": 701,
+      "kind": "frozen coordinate reconstruction for index 14"
+    },
+    {
+      "from": "wave32_raw",
+      "to": 205,
+      "kind": "frozen modular evaluator input"
+    },
+    {
+      "from": 1062,
+      "to": 1056,
+      "kind": "two-channel mathematical reduction"
+    },
+    {
+      "from": 1066,
+      "to": 1062,
+      "kind": "same native analytic slice and left release"
+    },
+    {
+      "from": 1061,
+      "to": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "kind": "Git PR base"
+    },
+    {
+      "from": 1066,
+      "to": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "kind": "Git PR base"
+    },
+    {
+      "from": 1071,
+      "to": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "kind": "HC-A and HC-LT mathematical definitions and fixed proof archive"
+    }
+  ],
+  "hclt": {
+    "status": "open",
+    "success": "exists kappa>0: lim_delta_down_0 limsup_X bad_fraction(kappa,delta,X)=0",
+    "refutation": "forall kappa>0 exists eta>0 forall delta0>0 exists fixed delta in (0,delta0] forall X0 exists X>=X0 with bad_fraction>=eta",
+    "scale": "fixed delta first; threshold kappa*(log X)^(3/2); divide bad count by X",
+    "closest_control": {
+      "pr": 1066,
+      "head": "d1049f9d94e45ce24dd97d7a992b19111cf64203",
+      "scope": "one full fixed native slice, left-read primes in [104001,171500]",
+      "verifies": "no within-fixed-product cancellation of read signatures; literal CRT and height vetoes",
+      "does_not_give": "outer signed asymptotic, centered variance or HC-LT"
+    },
+    "conditional_implication": "HC-A plus HC-LT implies |E_X|=o(X)",
+    "nearest_global_reduction": {
+      "pr": 1071,
+      "head": "7f3cd6f9d4f903bdd59868144fff7201ea992336",
+      "sharp_fixed_delta_bad_tail": "K*artanh(sqrt(delta))/(log(3)*log(5)) times X*(log X)^(3/2)",
+      "fixed_delta_transfer": "HC-LT iff a positive (log X)^(3/2) lower bound off o(X) for the true labelled count, allowing smaller fixed threshold",
+      "moving_cutoff_bad_tail": "(3/(4*log(3)*log(5)))*X*log X",
+      "moving_cutoff_conditional_target": "exists a_X -> infinity: count(U at z=X/2 < a_X*log X)=o(X); implies |E_X|=o(X)",
+      "open": "both fixed-delta HC-LT and the moving-cutoff lower tail"
+    }
+  },
+  "preserved_priority": {
+    "367": [
+      "224885250841757/10^18",
+      "227577731963248/10^18 fixed mod216"
+    ],
+    "356": [
+      "348499/348511",
+      "4788/4788",
+      "finite joint 5/29 and admissible wings"
+    ],
+    "693": "19487171 index-76 twist-1 x0=1 parents extinguished at 11^11",
+    "765-774": "retain each original result and scope"
+  }
+}

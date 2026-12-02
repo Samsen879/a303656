@@ -1,0 +1,20 @@
+{
+  "id": "pr-1829",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1829/verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 19.17278,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1829.stdout",
+    "sha256": "32041e275a4f1196564c5596f415da49fb850268cabdb78ec1d2a04bd64aa86a"
+  },
+  "stderr": {
+    "path": "receipts/pr-1829.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

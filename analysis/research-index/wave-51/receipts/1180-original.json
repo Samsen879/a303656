@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "python3",
+    "-u",
+    "-B",
+    "sources/1180/convex43.py",
+    "sources/367/replay.py",
+    "sources/1174/refine.py"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 108.546571,
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "stdout": {
+    "path": "receipts/1180-original.stdout",
+    "sha256": "ae2ec0cb0bd8245f01d18bd630bd100c6b8c2573d45f97ecccae972825bdc974"
+  },
+  "stderr": {
+    "path": "receipts/1180-original.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "index_anchor": "c7c78fb30d96f4159fd7f12fe21bd189045a2566",
+  "pr_heads": {
+    "367": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+    "1246": "3bb63b646df559520ad2567b4c12e3265e19bc16",
+    "1249": "e36548b034989fec09e15981bd5f29442e407f73",
+    "1250": "47da158be9d513d039d7795ce4d7b510bc967634",
+    "1256": "60b81b4d7416ecd81bbdb4211999370a461d562f",
+    "1260": "7ef4d99814e876bcbb59c9b96300b4f3fd1198b3",
+    "1264": "ccef54f7cc074321603331a7c8938d8de60d1865",
+    "1267": "fc911746c1c9dac866131654361faabae4b2557a",
+    "1269": "1284280aee2ac3116012961ecb2c63f28bcad81c",
+    "1270": "17a43c231e68b086b553d6b5459e572ba2561456"
+  },
+  "dependencies": [
+    {
+      "from": 367,
+      "to": 1267,
+      "kind": "mathematical",
+      "role": "original seed and actual exponent axes"
+    },
+    {
+      "from": 1264,
+      "to": 1267,
+      "kind": "mathematical_and_comparison",
+      "role": "prior selected 463 separator and old 98-point lower bound"
+    },
+    {
+      "from": 1246,
+      "to": 1267,
+      "kind": "comparison",
+      "role": "different infinite Kummer selection compared with original incidence graph"
+    },
+    {
+      "from": 1267,
+      "to": 1270,
+      "kind": "mathematical",
+      "role": "centered inverse identity and 331 correction in full released panel"
+    },
+    {
+      "from": 1264,
+      "to": 1270,
+      "kind": "mathematical_and_comparison",
+      "role": "selected separator motivating full released posterior"
+    },
+    {
+      "from": 1250,
+      "to": 1270,
+      "kind": "comparison",
+      "role": "finite full-panel fixed-fiber example at a distinct cutoff and fiber"
+    },
+    {
+      "from": 1249,
+      "to": 1269,
+      "kind": "fixed_executable_and_mathematical_input",
+      "role": "47 original negative panel and exact source unit"
+    },
+    {
+      "from": 1260,
+      "to": 1269,
+      "kind": "mathematical_and_fixed_audit_input",
+      "role": "actual rephased Pell target at all protected finite moduli"
+    }
+  ],
+  "git_compare": [
+    {
+      "base_pr": 1264,
+      "head_pr": 1267,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1246,
+      "head_pr": 1267,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1267,
+      "head_pr": 1270,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1264,
+      "head_pr": 1270,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1260,
+      "head_pr": 1269,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1249,
+      "head_pr": 1269,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "literature": [
+    {
+      "url": "https://www.numdam.org/item/PMIHES_1981__54__123_0.pdf",
+      "role": "qualitative Chebotarev for each fixed Kummer field"
+    },
+    {
+      "url": "https://arxiv.org/abs/1807.00508",
+      "role": "related effective least-prime reference; not a uniform estimate used here"
+    }
+  ],
+  "claims": {
+    "1267": {
+      "status": "full frozen and independent finite replay plus structural proof audit",
+      "first_mod11_failure_in_stated_extension": 331,
+      "sharp_surviving_cells": [
+        98,
+        96
+      ],
+      "grid_cells": 121,
+      "original_incidence_treewidth_unbounded": true,
+      "single_axis_worst_product_limitation": true,
+      "conditional_inverse_formula_verified": true,
+      "full_path_positivity_decided": false
+    },
+    "1269": {
+      "status": "frozen literal construction and independent exact verification against original Pell residues with independent stronger nonquartic control",
+      "t_decimal_digits": 1100,
+      "E_decimal_digits": 367,
+      "same_integer_norm_offsets": [
+        4,
+        9
+      ],
+      "original_negative_gates": 47,
+      "new_prime": 1009,
+      "E_valuation_at_1009": 1,
+      "nonquartic_check": "(5t+81) mod 13 = 6 nonsquare",
+      "protected_Pell_witness": false,
+      "H91_proved": false
+    },
+    "1270": {
+      "status": "full frozen and independent replay on literal complete released retained rows",
+      "old_retained_rows": 19,
+      "fixed_target_43": 3,
+      "p": 463,
+      "live_box_lower": 282,
+      "atom_upper": "5/282",
+      "inverse_increment_upper": "6931293/255869337817",
+      "profiles_at_419": 361,
+      "includes_not_yet_released_rows": false,
+      "full_path_positivity_decided": false
+    }
+  },
+  "priority_evidence_scope": "Inherited unchanged for #367, #356, #693 and #765–774.",
+  "best": {
+    "historical_367": {
+      "overall_numerator": 224885250841757,
+      "every_mod216_slice_numerator": 227577731963248
+    },
+    "inherited_1185": {
+      "overall_numerator": 224883775765992,
+      "every_mod216_slice_numerator": 227576280560369
+    },
+    "denominator": "1000000000000000000"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "previous": "followup-dependencies-49.json",
+  "edges": [
+    {
+      "from": 367,
+      "to": 1174,
+      "type": "fixed_input",
+      "scope": "original selector and physical seeds"
+    },
+    {
+      "from": 1174,
+      "to": 1180,
+      "type": "fixed_input",
+      "scope": "source patch and old score digests"
+    },
+    {
+      "from": 1177,
+      "to": 1180,
+      "type": "mathematical_premise",
+      "scope": "convex envelope restricted to marker 43; not joint example"
+    },
+    {
+      "from": 1173,
+      "to": 1179,
+      "type": "mathematical_premise",
+      "scope": "return to already excluded denominator range"
+    }
+  ],
+  "not_git_ancestry": true
+}

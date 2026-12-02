@@ -1,0 +1,19 @@
+{
+  "id": "pr2118",
+  "argv": [
+    "bash",
+    "-c",
+    "cd sources/2118 && python3 -B wave246_paired_resultant.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 4.716144,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2118.stdout",
+    "sha256": "ac5f2627e8d1f13035e54c7ac55486a49d556302b4a44b8aee15f3b3fe6e34b8"
+  },
+  "stderr": {
+    "path": "receipts/pr2118.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

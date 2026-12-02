@@ -1,0 +1,20 @@
+{
+  "id": "1232-original",
+  "argv": [
+    "timeout",
+    "180s",
+    "node",
+    "sources/1232/prune.js"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.230331,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1232-original.stdout",
+    "sha256": "f579975db4ee078422243295eb80bb4a6b6c775f391cdc5d2cbc0b50375d4534"
+  },
+  "stderr": {
+    "path": "receipts/1232-original.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

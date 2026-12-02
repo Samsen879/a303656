@@ -1,0 +1,34 @@
+{
+  "previous": "followup-dependencies-312.json",
+  "not_git_ancestry": true,
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "verified": {
+    "2471": "5f6bea481e55b672afe5d4f53107ffa1e69c2f06",
+    "2472": "ddf68e5b9bb6ab4c47325ad73d6ac65d0612da73"
+  },
+  "release_side_followups": {
+    "2471": [
+      "2465",
+      "2464",
+      "2458",
+      "2451",
+      "2447",
+      "2418",
+      "wave-295",
+      "wave-292"
+    ],
+    "2472": [
+      "2461",
+      "2443",
+      "2431"
+    ]
+  },
+  "scope": {
+    "2471": "four strict real whole-window caps on two separate onsets",
+    "2472": "exact combined character only"
+  },
+  "pending": [
+    "new sharp 1500 release",
+    "2472 candidate asymptotic and every-start Boolean theorem"
+  ]
+}

@@ -1,0 +1,52 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Ordered.lean: OK
+LocalMass.lean: OK
+Ordinary.lean: OK
+Divisor.lean: OK
+Replay.lean: OK
+Audit.lean: OK
+README.md: OK
+lean-toolchain: OK
+replay.sh: OK
+'ValuationProduct.sum_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.sum_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.ordered_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.mem_depths' depends on axioms: [propext, Quot.sound]
+'ValuationProduct.depth_one_excluded' depends on axioms: [propext, Quot.sound]
+'ValuationProduct.shallow_depths' depends on axioms: [propext, Quot.sound]
+'ValuationProduct.depths_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.choices_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.choices_unique' depends on axioms: [propext, Quot.sound]
+'ValuationProduct.bounded_choices_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.nonneg_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.powerSum_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.powerSum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.geom_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.local_mass_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.coeff_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.coeff_as_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.row_sum_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.local_shallow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.coeff_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.product_geom_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.finite_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.finite_term_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.Ordinary.base_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.Ordinary.base_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.Ordinary.ordinary_delta' depends on axioms: [propext, Quot.sound]
+'ValuationProduct.Ordinary.ordinary_valid' depends on axioms: [propext, Quot.sound]
+'ValuationProduct.Ordinary.residue_valid' depends on axioms: [propext, Quot.sound]
+'ValuationProduct.Ordinary.shallow_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.Ordinary.misplaced_level_one_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.Ordinary.fixture_depths' does not depend on any axioms
+'ValuationProduct.Ordinary.high_local_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.Ordinary.fixture_valid' depends on axioms: [propext, Quot.sound]
+'ValuationProduct.Ordinary.high_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.Ordinary.high_choice_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.Ordinary.divisorScale_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.Ordinary.divisorWeight_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.Ordinary.divisor_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationProduct.Ordinary.divisor_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS gap 20250, valuations (4,3), common residue 2
+PASS raw local masses 13/121 and 67/117
+PASS direct divisor sum, grouped divisor sum and ordered expansion equal 871/121500

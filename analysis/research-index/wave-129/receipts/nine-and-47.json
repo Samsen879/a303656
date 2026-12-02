@@ -1,0 +1,20 @@
+{
+  "id": "nine-and-47",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/nine-and-47/verify_nine.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.024731,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/nine-and-47.stdout",
+    "sha256": "395caaab7f85b143527b68f841c023d9b8b265c4d4bf9520490f22443010a6ea"
+  },
+  "stderr": {
+    "path": "receipts/nine-and-47.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

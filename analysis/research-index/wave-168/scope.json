@@ -1,0 +1,178 @@
+{
+  "wave": 168,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1795": {
+      "head": "2b0530f9198a7bde615080dd893cd2544f161471",
+      "status": "verified allowed-subset necessary relaxation and true disjoint phase addresses",
+      "primes": [
+        95441,
+        126457
+      ],
+      "period": 1193,
+      "addresses": [
+        [
+          457,
+          561
+        ],
+        [
+          1136
+        ]
+      ],
+      "actual_valuations": [
+        1,
+        1
+      ],
+      "new_frozen_positives": 0
+    },
+    "1797": {
+      "head": "7be732f24d1603975350111d0fe41ebe7e67bfda",
+      "status": "verified fixed-prefix primitive square-class independence modulo 100000-smooth support",
+      "rows": 4096,
+      "primitive_classes": 3585,
+      "duplicates": 511,
+      "rough_private_bits": [
+        348,
+        429
+      ],
+      "control_factors": [
+        7,
+        11
+      ],
+      "literal_C": "UNKNOWN"
+    },
+    "1799": {
+      "head": "752270fc650543a9d9caa9cb098bc2fb0da39b97",
+      "status": "verified via direct quartic roots, original Pell coset, independent rank and mask reconstruction",
+      "generators": 672,
+      "active_below_boundary": 676,
+      "ranks": [
+        671,
+        672
+      ],
+      "mask_weight": 336,
+      "sharp_family_cutoff": 504820,
+      "first_conflict": 504821,
+      "open": [
+        "other character generators",
+        "tenth frozen positive"
+      ]
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1799,
+      "to": 1717,
+      "head": "c972c9a8812e44acecabd4c681f4ed5fe4a4e1c4",
+      "kind": "fixed replay input",
+      "scope": "frozen constants"
+    },
+    {
+      "from": 1799,
+      "to": 1751,
+      "head": "187533823b2f02b30b00e483fdbb379cc853268b",
+      "kind": "mathematical",
+      "scope": "literal W"
+    },
+    {
+      "from": 1799,
+      "to": 1791,
+      "head": "53eadbfe6d0d6a59ab72b6b17abf3dafde4fba6d",
+      "kind": "mathematical",
+      "scope": "shared divisors and active-coset precedent"
+    },
+    {
+      "from": 1797,
+      "to": 1794,
+      "head": "3111359570714262ce70f4849e163a3f3157d3b5",
+      "kind": "mathematical",
+      "scope": "four frozen continued fraction prefixes"
+    },
+    {
+      "from": 1795,
+      "to": 1717,
+      "head": "c972c9a8812e44acecabd4c681f4ed5fe4a4e1c4",
+      "kind": "fixed replay input",
+      "scope": "protected input"
+    },
+    {
+      "from": 1795,
+      "to": 1751,
+      "head": "187533823b2f02b30b00e483fdbb379cc853268b",
+      "kind": "mathematical",
+      "scope": "literal W and target"
+    },
+    {
+      "from": 1795,
+      "to": 1785,
+      "head": "81e7c741df56d7b5ca98fdc4558bc1f007b5b249",
+      "kind": "mathematical",
+      "scope": "shared Pell characters"
+    },
+    {
+      "from": 1795,
+      "to": 1791,
+      "head": "53eadbfe6d0d6a59ab72b6b17abf3dafde4fba6d",
+      "kind": "mathematical",
+      "scope": "exact actual phase context"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "prs": [
+        1791,
+        1799
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1794,
+        1797
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1785,
+        1795
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "retained_asymptotic": {
+    "pr": 1529,
+    "caps_ppm_overall_fixed": [
+      "224.202027299178",
+      "226.886965867679"
+    ]
+  },
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN",
+  "frozen_H91": {
+    "positives": 9,
+    "negatives": 47
+  }
+}

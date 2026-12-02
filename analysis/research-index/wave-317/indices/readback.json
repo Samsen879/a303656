@@ -1,0 +1,47 @@
+[
+  {
+    "number": 2487,
+    "url": "https://github.com/Samsen879/a303656/pull/2487",
+    "title": "A303656: extend the marked deep-power tail and certify whole-window onset L=1",
+    "base": "main",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "head": "research/whole-window-deep-power-onset-1",
+    "head_sha": "024424a396531398b5701f376f81eaaae6fcbd08",
+    "draft": true,
+    "state": "open",
+    "changed_files": 7,
+    "additions": 7,
+    "deletions": 0,
+    "body": "For every real X \u2265 2^(2^50), retain the complete Q, Q_I, both endpoint floors, and the integer denominator. Exact root replay gives the safe cap 224.617400530436 ppm and the separate physical-moment cap 224.602960745765 ppm. The onset is earlier and the constants are looser than #2485. The complete marked tail now applies to every Z \u2265 1 via actual prime-power orders. This is not a pointwise result. Includes proof, pinned drivers, exact replay receipts and SHA-256 manifest. No merge requested."
+  },
+  {
+    "number": 2488,
+    "url": "https://github.com/Samsen879/a303656/pull/2488",
+    "title": "A303656 H91: verify spectral slices and exact anchor antichains",
+    "base": "main",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "head": "research/h91-complete-support-spectral-antichains",
+    "head_sha": "69987b71a9e464952a4d26a00ef129dc76ce7e83",
+    "draft": true,
+    "state": "open",
+    "changed_files": 8,
+    "additions": 8,
+    "deletions": 0,
+    "body": "The standalone GMP replay verifies two literal spectral slices and the 83/37/57 exact antichain frontiers, with full depth and all physical labels retained for the selected spectral cofactors. The full stock and all-top block remain open. Frozen repo base; no merge requested."
+  },
+  {
+    "number": 787,
+    "url": "https://github.com/Samsen879/a303656/pull/787",
+    "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+    "base": "main",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "head": "research/maintained-theorem-index",
+    "head_sha": "e1c2aa91b5352a0a64edd5f99809345e8980afba",
+    "draft": true,
+    "state": "open",
+    "changed_files": 12616,
+    "additions": 911797,
+    "deletions": 0,
+    "body": "Initial independent audit of #356, #367, #693, and every PR from #765 through #774. Includes a human-readable theorem index, machine-readable evidence/dependency graph, offline checker, and a short follow-up ledger. Reproducible checks are separated from source receipts. No paper claim is promoted and no original work is merged by this documentation-only draft."
+  }
+]

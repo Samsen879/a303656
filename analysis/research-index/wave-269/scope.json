@@ -1,0 +1,22 @@
+{
+  "wave": 269,
+  "heads": {
+    "2254": "b903914f5120be4b8b58143d221d12e69020d4ed",
+    "2260": "dd41e70b09bc88daff4786f93bf47e6ab58260e8",
+    "2265": "7b67c78d4a3b08cf8b1a46478410799dce9fa880",
+    "2262": "55fb1d35b62eba2239b39e6b576a9f89d937dde7",
+    "2266": "d7d40e06dbc71826067de02d7885fc21f5b9c9a6",
+    "2263": "877bf95d3baf00530a8e5a387a6f40c2c3582335",
+    "2267": "914ae995213c9dddea13dead8145af8de0905129"
+  },
+  "proof_edges": [[2265,2254,"exact literal input and linear independence"],[2265,2260,"exact signed geometry"],[2262,2252,"divisor projection and exact phase"],[2262,2253,"squarefree support"],[2262,2221,"inherited physical Fourier convention"],[2263,2255,"corrected 17-tower charge"],[2267,2263,"inherited disjoint limiting ceiling"]],
+  "fixed_D1": {"lean":"4.28.0","exit":0,"compiled_modules":9,"inert_reads_lean":42,"inert_reads_python":42,"marked_valuations":49,"representations":2,"substitution_47":{"exponent":13260,"rejected":true,"residue_mod_47_squared":1833}},
+  "projected_endpoints": {"independent_checks":173,"shared_factor_native_checks":20,"large_r_removal":"complete discrepancies only","full_signed_covariance":"open"},
+  "mixed_slope": {"certified_ecpp_stages":43,"large_factor_bits":1085,"leaf_bits":59,"support_character_products":[1,1,1,1,1,1,1,1],"target_character_product":-1,"scope":"one exact frozen integer progression","literal_C":"unknown"},
+  "energy": {"conditional_disjoint_ticks":417919676,"certificate_gap_ticks":368843436,"proper_limiting_ticks":4718464,"proper_with_prefix_ticks":6024520,"sufficient_missing_primitive_ticks":27545774,"s67":"open"},
+  "effective_record":{"pr":2219,"earliest_audited_s":68,"cap_ppm":"224.202340770387"},
+  "asymptotic_record":2060,
+  "historical_priorities":[367,356,693,"765–774"],
+  "pointwise_conjecture":"open",
+  "remote_writes":false
+}

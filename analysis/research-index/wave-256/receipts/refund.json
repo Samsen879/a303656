@@ -1,0 +1,20 @@
+{
+  "id": "refund",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "refund-independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.089652,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/refund.stdout",
+    "sha256": "2dca033e5b9013a98c34c1d03f3f4757073b266c4e77507c0baa8b26e26b427d"
+  },
+  "stderr": {
+    "path": "receipts/refund.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 208,
+      "head": "44bbb5b97bad5ff75649cb48895be9ed92d0f390",
+      "path": "analysis/r10_actual_gaussian_growing_profile/README.md",
+      "local": "sources/208/README.md",
+      "git_blob": "17fbb2a48d6519c7d12ebed5b759e6cdceb55915",
+      "url": "https://github.com/Samsen879/a303656/blob/44bbb5b97bad5ff75649cb48895be9ed92d0f390/analysis/r10_actual_gaussian_growing_profile/README.md"
+    },
+    {
+      "pr": 212,
+      "head": "6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60",
+      "path": "analysis/r10_actual_sun_exception_density/README.md",
+      "local": "sources/212/README.md",
+      "git_blob": "fb33cf88510d34e332c9ef003e08c843a201f0c2",
+      "url": "https://github.com/Samsen879/a303656/blob/6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60/analysis/r10_actual_sun_exception_density/README.md"
+    },
+    {
+      "pr": 1529,
+      "head": "dde725a74d7c85258f0a086ea28888298dd135af",
+      "path": "analysis/crt-three-row-all-physical-addresses/README.md",
+      "local": "sources/1529/README.md",
+      "git_blob": "604937f094193dcb258c3a05e557719049984e05",
+      "url": "https://github.com/Samsen879/a303656/blob/dde725a74d7c85258f0a086ea28888298dd135af/analysis/crt-three-row-all-physical-addresses/README.md"
+    },
+    {
+      "pr": 1943,
+      "head": "3106122a8e988b667a530abf5bb04967ee6ed72a",
+      "path": "analysis/analysis/h91_fixed_anchor_cubic_spacing_wave201/h91_crossphase.py",
+      "local": "sources/1943/h91_crossphase.py",
+      "git_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523",
+      "url": "https://github.com/Samsen879/a303656/blob/3106122a8e988b667a530abf5bb04967ee6ed72a/analysis/analysis/h91_fixed_anchor_cubic_spacing_wave201/h91_crossphase.py"
+    }
+  ],
+  "supplied_inputs": [
+    {
+      "local": "inputs/signed.py",
+      "sha256": "7824d344999579912aeba35bd5b394a5b476fa41b8dc2cd0b250fcad34cda964",
+      "scope": "Unpublished signed norm replay, runs protected fixture"
+    },
+    {
+      "local": "inputs/localized.py",
+      "sha256": "c983a49873b0ea5186d8eb61d6778aa1ac771f33f66e2a15e66244809a8d5345",
+      "scope": "Unpublished localized slice 71 finite calculation"
+    }
+  ]
+}

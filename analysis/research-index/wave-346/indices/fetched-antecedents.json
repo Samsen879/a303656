@@ -1,0 +1,74 @@
+[
+  {
+    "pr": 2743,
+    "ref": "6f5aad1815b826f6b96ba0c25ba2a1d3d728b1b4",
+    "path": "analysis/ordinary-support-local-series-density/PROOF.md",
+    "file": "sources/2743/PROOF.md",
+    "blob": "4d17a74f35852086014afa27c403118abcd875c0",
+    "sha256": "cc8f7369df7738280a6ba4dde80586ffb912c6460eef62427751a6aeb07c5390",
+    "size": 13079
+  },
+  {
+    "pr": 2743,
+    "ref": "6f5aad1815b826f6b96ba0c25ba2a1d3d728b1b4",
+    "path": "analysis/ordinary-support-local-series-density/ROOT_REPLAY.txt",
+    "file": "sources/2743/ROOT_REPLAY.txt",
+    "blob": "2704ca654ae36d40ece218849a167d2dc145cf5b",
+    "sha256": "43a520f55822794a7ca3a5db85682e47bfe1847fee07faa5b98691ed20f73f00",
+    "size": 825
+  },
+  {
+    "pr": 2743,
+    "ref": "6f5aad1815b826f6b96ba0c25ba2a1d3d728b1b4",
+    "path": "analysis/ordinary-support-local-series-density/SHA256SUMS",
+    "file": "sources/2743/SHA256SUMS",
+    "blob": "307e39763b3e3f321ce9dce8fc36d243cf430ebc",
+    "sha256": "cd244cd91da719c6fdf8b82b4c958c02942c20edf01c5aa4d53945b7ea27d293",
+    "size": 233
+  },
+  {
+    "pr": 2743,
+    "ref": "6f5aad1815b826f6b96ba0c25ba2a1d3d728b1b4",
+    "path": "analysis/ordinary-support-local-series-density/verify.py",
+    "file": "sources/2743/verify.py",
+    "blob": "0a12792f21f843daeead681c5022c765360d0608",
+    "sha256": "fe1b2c4ecca65b6e93460a04459ead28ae1ff3c5e56c450fd0aabb88286037ab",
+    "size": 10446
+  },
+  {
+    "pr": 2756,
+    "ref": "e43bb6bc8115d115b83d3fcafde35556eb500bfc",
+    "path": "analysis/ordinary-moment-mod60-residue-estimator/PROOF.md",
+    "file": "sources/2756/PROOF.md",
+    "blob": "c20e8e11dc3695e076ede8a3d922a109b51dc59e",
+    "sha256": "a0419b5effb172b1c2fa2f7ecaea8e494a17a58c8e29b03b571bef02c4e9a201",
+    "size": 13347
+  },
+  {
+    "pr": 2756,
+    "ref": "e43bb6bc8115d115b83d3fcafde35556eb500bfc",
+    "path": "analysis/ordinary-moment-mod60-residue-estimator/certify_moment_upper.py",
+    "file": "sources/2756/certify_moment_upper.py",
+    "blob": "ce3a2e5620947c95cbb54b00b4160384ebc05d48",
+    "sha256": "e7219ccc5bca61795926c2e64ab731e3dc147340b194d6c5272ebe4840addf80",
+    "size": 8115
+  },
+  {
+    "pr": 2760,
+    "ref": "4f0ba3c3a107296766860b8f52beadbfa458cf14",
+    "path": "analysis/ordinary-moment-odd-mod4-residue-budgets/PROOF.md",
+    "file": "sources/2760/PROOF.md",
+    "blob": "7dd61a9edf03b7805cab1451c265ea8d81ac1ac9",
+    "sha256": "731461b2cd03aad03257caac06eadc29f0ef654c26319574ca6a91616d21af9c",
+    "size": 13334
+  },
+  {
+    "pr": 2760,
+    "ref": "4f0ba3c3a107296766860b8f52beadbfa458cf14",
+    "path": "analysis/ordinary-moment-odd-mod4-residue-budgets/ROOT_REPLAY.txt",
+    "file": "sources/2760/ROOT_REPLAY.txt",
+    "blob": "cb977faf58bb1f6eec136bf501581903b1fb495a",
+    "sha256": "d8ff18f0ba8f67ec334bc332dbb5415bc84609a5240d5f31c724bf617aa7cf89",
+    "size": 1593
+  }
+]

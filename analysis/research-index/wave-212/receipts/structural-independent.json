@@ -1,0 +1,20 @@
+{
+  "id": "structural-independent",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "structural_independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 1.391493,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/structural-independent.stdout",
+    "sha256": "6f8a1b9d2fb8db491c2f5337a6d647ebc27125ed2d6e13cba00d2560e1df799a"
+  },
+  "stderr": {
+    "path": "receipts/structural-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

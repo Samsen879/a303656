@@ -1,0 +1,23 @@
+{
+  "id": "1231-original",
+  "argv": [
+    "timeout",
+    "180s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "sources/1231/pell2.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.189921,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1231-original.stdout",
+    "sha256": "305914ec5852e9bdbfaadca38524772bc100a8d3c31f653150d462c76d11ab0c"
+  },
+  "stderr": {
+    "path": "receipts/1231-original.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

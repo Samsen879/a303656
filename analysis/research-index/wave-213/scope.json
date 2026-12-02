@@ -1,0 +1,420 @@
+{
+  "audited_heads": [
+    {
+      "number": 2026,
+      "head_sha": "2ac594a47ee7510637bbcc4b7d161c94b17a934a",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 2028,
+      "head_sha": "cb6a98d686a78efad51e8de19b6a6ad93107a01e",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 2027,
+      "head_sha": "b7075e80e0883173092ab80053cfb136d918e35c",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 2025,
+      "head_sha": "02f37da661b5aabe7299897462b2e6ee1d6a663f",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 2021,
+      "head_sha": "0e0cb3b625c255e43bc6da0408e31cc489ffe3c4",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 2023,
+      "head_sha": "2fdaea880cba0cb84a0b9f73506313ce28f79144",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "base": 2022,
+      "head": 2026,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 2026,
+      "head": 2028,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1885,
+      "head": 2026,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "base": 1885,
+      "head": 2028,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "base": 2018,
+      "head": 2027,
+      "status": "diverged",
+      "ahead_by": 8,
+      "behind_by": 7
+    },
+    {
+      "base": 2024,
+      "head": 2025,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1944,
+      "head": 2025,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 4
+    },
+    {
+      "base": 1819,
+      "head": 2021,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "base": 2021,
+      "head": 2023,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417"
+    },
+    {
+      "pr": 2018,
+      "head": "e3b46ca1340deecab9bc0afe85e7a94977985aad"
+    },
+    {
+      "pr": 2022,
+      "head": "4f6e79badee1b30c6456928e7a688e554f7df100"
+    },
+    {
+      "pr": 2024,
+      "head": "a6d35e7881e2931fa0fc9ec053e5051b75e8138e"
+    }
+  ],
+  "proof_edges": [
+    [
+      2022,
+      2026,
+      "quadratic uniform fixed-slope cutoff"
+    ],
+    [
+      2026,
+      2028,
+      "inherited spacing successor and collision capacities"
+    ],
+    [
+      2018,
+      2027,
+      "source near miss and split catalog"
+    ],
+    [
+      1944,
+      2025,
+      "native branch word and cross-prime common sign requirement"
+    ],
+    [
+      1819,
+      2021,
+      "shared congruence method and bounded orientation multiplicity"
+    ],
+    [
+      2021,
+      2023,
+      "positive principal, signed weights, and address conditioning"
+    ]
+  ],
+  "fixed_input_edges": [
+    [
+      1885,
+      2026,
+      "identical protected-orbit byte replay"
+    ],
+    [
+      1885,
+      2028,
+      "identical protected-orbit byte replay"
+    ],
+    [
+      2018,
+      2027,
+      "byte-identical five.py, six.py and joint.py"
+    ],
+    [
+      1944,
+      2025,
+      "literal coefficients and evaluator identical modulo terminal newline"
+    ]
+  ],
+  "comparison_edges": [
+    [
+      2024,
+      2025,
+      "global denominator norm result; identical panel denominator is not a signed-word criterion"
+    ]
+  ],
+  "results": {
+    "2026": {
+      "status": "proof_from_inherited_spacing_and_finite_replays_pass",
+      "boundary": "all distinct through F(0), multiplicity at most 2 through F(F(0)), inclusive",
+      "arithmetic_separator": {
+        "p": 677,
+        "residues": [
+          231,
+          246
+        ]
+      },
+      "sharp_scope": "abstract spacing-compatible partitions",
+      "endpoints": {
+        "B": "117156700871473517452795211091161512795706914785525914220814074994961148557013219421309782173703115240",
+        "C": "870042057053668068142434682197916606054373872150315504813799473744700918024749834599745337905172607838516223769688191160580451626014230628890218105469795377704893979489965870153362239199130581109140639552077245271581256931919206689080051151003674595890901655413795129026"
+      }
+    },
+    "2028": {
+      "status": "proof_and_independent_boundary_replay_pass",
+      "common_period": 182561435173,
+      "new_pair_delay": 12,
+      "new_triple_local_delay": 9,
+      "triple_delay_digits": 171,
+      "triple_delay_prefix": "13367359195396447540",
+      "additional_separators": {
+        "457": [
+          27,
+          275
+        ],
+        "97": [
+          5,
+          85
+        ]
+      },
+      "scope": "at most one feasible start lost per capacity for P≤R(E)+1; finite inclusive improved arithmetic frontiers",
+      "endpoints": {
+        "B1": "117156700871473517452795211091161512795706914785525914220814074994961148557013219421309782173703115252",
+        "C1": "870042057053668068142434682197916606054373872150315504813799473744700918024749834599745337905172607972189815723652666567388073534302199737507620252340369440752054234112377230942373575155214958071014897740557139220543063689039269417116019820780539136825369546127649612830",
+        "C1_minus_C": "133673591953964475406807621908287969108617402146870574063047160254622411360789011335956084376961874258188479893948961806757120062728035968669776864540934467890713854483804"
+      }
+    },
+    "2027": {
+      "status": "six_controls_and_endpoints_lock_pass",
+      "all_inert_four_row_tags": [
+        821490395,
+        956629147,
+        444167003,
+        2399319451
+      ],
+      "control_inert_11_only": 378435099,
+      "five_row_inert_19_only": 1038281819,
+      "pinned_projected_plus": 435899,
+      "all_phase_projected_plus": 435935,
+      "locked_reciprocal_addresses": [
+        34662954333,
+        36465101474
+      ],
+      "phase_orders": [
+        22,
+        10,
+        34
+      ],
+      "phase_lcm": 1870,
+      "optional_full_projected_minus": 1596827068,
+      "optional_scope": "upstream counts and source only; full optional executable not rerun"
+    },
+    "2025": {
+      "status": "pinned_full_and_independent_complete_cubic_census_pass",
+      "order": [
+        "irreducible cubic",
+        "quadratic and linear",
+        "three distinct linears",
+        "double linear",
+        "triple linear"
+      ],
+      "columns": [
+        "ordinate-admissible",
+        "positive",
+        "negative"
+      ],
+      "census": {
+        "23": [
+          [
+            1979,
+            16,
+            9
+          ],
+          [
+            2144,
+            19,
+            17
+          ],
+          [
+            560,
+            3,
+            3
+          ],
+          [
+            352,
+            0,
+            0
+          ],
+          [
+            16,
+            0,
+            0
+          ]
+        ],
+        "31": [
+          [
+            5004,
+            10,
+            3
+          ],
+          [
+            3568,
+            8,
+            6
+          ],
+          [
+            560,
+            0,
+            1
+          ],
+          [
+            480,
+            0,
+            30
+          ],
+          [
+            16,
+            0,
+            1
+          ]
+        ],
+        "47": [
+          [
+            17277,
+            529,
+            548
+          ],
+          [
+            17094,
+            560,
+            502
+          ],
+          [
+            5456,
+            191,
+            151
+          ],
+          [
+            1518,
+            46,
+            0
+          ],
+          [
+            33,
+            1,
+            0
+          ]
+        ]
+      },
+      "coefficient_denominator": "1416199141317636315306772561",
+      "sign_words": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "scope": "necessary global same-sign test; compatible panel gives local feasibility"
+    },
+    "2021": {
+      "status": "conditional_principal_proof_and_controls_pass",
+      "scope": "fixed good gap budget, native geometry, both split-prime packet bands; actual joint nonprincipal lower bound open"
+    },
+    "2023": {
+      "status": "conditional_empty_sector_proof_and_controls_pass",
+      "scope": "X/log(X)^C1 ≤ Y=o(X/log(X)^2), fixed C1>2; empty-sector remainder only",
+      "occupied_fraction_upper": "O_epsilon(Y/X+X^(-.24+epsilon))",
+      "open": "positive occupied-direction compensation in the same signed remainder"
+    }
+  },
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "pending_prior": {
+    "1966": [
+      "uniform weighted gap tail",
+      "endpoint shoulder estimates"
+    ]
+  }
+}

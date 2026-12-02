@@ -1,0 +1,243 @@
+{
+  "existing_draft": {
+    "pr": 787,
+    "head": "51362249fbf62e05123d10c55a8f3953c94137b2"
+  },
+  "full_receipts_checked": {
+    "index12": {
+      "fixed_gauge": "x_1=2, twist one",
+      "thin_11_15_digest_reported": "f5e922fe7e8fe4b05fbf1602084dc85df94acc958b7bfabc235bb39db683132c",
+      "nonthin_original_parent_digests_recomputed": {
+        "14": "7ff184517d361b7f32fcbfc8ec36366320c9cde301335dd39dd7ab3a4476a136",
+        "15": "0a313b2e103a6a33e4b83a7583f29fac93edf3a86386a1231deb2fa4a6fe4d71",
+        "16": "a8b8edecd245c5d13d9db3f71cf47ead053760336b0ca04b9285eed9705ecbdd"
+      },
+      "surviving_parents_11_14": 14,
+      "surviving_parents_11_15": 11,
+      "roots_11_15": "7480868688954702777832951410726763713362",
+      "roots_11_16": "0",
+      "terminal_gates_reported": 2662,
+      "isolated_gates_rerun": 22,
+      "per_parent_receipt_digests_reported": [
+        {
+          "j": 0,
+          "key_receipt": "cdf5423e028194b512fe441e2ddbb6b176f14f19412870be628d778f04a870ce",
+          "terminal_receipt": "c08aca52e0ae1f3d1d5d9501f2245131a3ff4facab79bcc2b4f99044d62da421"
+        },
+        {
+          "j": 1,
+          "key_receipt": "b5d547c42c61cf738bb4a6df605d38a456caa675a81cc893d126fda095ddb4ab",
+          "terminal_receipt": "a477274125923da782903d399af7278d0528600e6d61ea27c829f19ea249524e"
+        },
+        {
+          "j": 10,
+          "key_receipt": "ca8f9af06ede84bd3cb29e0218d3c150782c4dea6e9c7e2c489ef635de0fc620",
+          "terminal_receipt": "c2a24a3c8ed9e9b673d24b75af41da224fa54fe6f62e419e92cb927e8932dd16"
+        },
+        {
+          "j": 2,
+          "key_receipt": "425e6d2c61afe48266e92fb0fffe5b29becc33427d8bc8494db7a4725dd36d8b",
+          "terminal_receipt": "ef9c481b8e079d143639c2f014b87847e748eea2a7c6f397e168cabfda849189"
+        },
+        {
+          "j": 3,
+          "key_receipt": "29a5a7ddbbbd9f44f7e5b2c297d7fe345727e4d868336f54a86c80f8121acc5b",
+          "terminal_receipt": "021f5b9e8fbea0e094de7783b674997f0702f154be5647a4ec4b6027efdb2b2d"
+        },
+        {
+          "j": 4,
+          "key_receipt": "05341984fa52bbc248a5d3f1363938f4699fffba5359f9325bb25aa4329c71c8",
+          "terminal_receipt": "c3b55e3f243fa828f10609a644b4adabd8e8e9283755052725c2e38593053430"
+        },
+        {
+          "j": 5,
+          "key_receipt": "f9a5f187228c863a37a33b10a8e9a020fc103db40afc6a01f85503f3877a6cc6",
+          "terminal_receipt": "cabad1d590bbc965e09085426b058414cd64c228f8b5f45875563b8f39537254"
+        },
+        {
+          "j": 6,
+          "key_receipt": "328462725dd5fb11fc51d92e023782a1ee5ac1052f5e9ed480edc34f88960cc7",
+          "terminal_receipt": "246bc0f4db6e571b72b5ed8736a211efa179e761abf9f91ea330cc61f67c0177"
+        },
+        {
+          "j": 7,
+          "key_receipt": "2311c35bced1eac145f634868f2a76e709b2e30b1e1ecacde5e6b479e9ef3dd3",
+          "terminal_receipt": "aa8698b5af2910cad3253200de013fa7254aaf955fd1ab5ea7ea54f7a26b7117"
+        },
+        {
+          "j": 8,
+          "key_receipt": "6c83f43e01b966d55542b25dd18ed3f9049910d7c07770f72b6a929310b2a820",
+          "terminal_receipt": "28a091bbb8abf0c74a1b10cdd446e6cb9b9410c85640da9e1ae5b60e49779f1c"
+        },
+        {
+          "j": 9,
+          "key_receipt": "dc399e03443e4eabec535dd44afba9fdc53c986189ec8ac3db16afe808b7e583",
+          "terminal_receipt": "6e6023323f31ad43b3c99d967aa98f0eb503a3c1d7f84c85424c1c3a5b3d3aa4"
+        }
+      ]
+    },
+    "index14_j9_one_chart": {
+      "blocks": 21,
+      "intersection": [
+        6,
+        2
+      ],
+      "roots_11_16": "1275488111466776823620518215528913213128221",
+      "liftable_parents_11_15": "7919777657181742576081602818541413671",
+      "children_per_parent": 161051,
+      "dense_census_rerun": false
+    }
+  },
+  "local_runs": [
+    {
+      "name": "779-raw",
+      "argv": [
+        "timeout",
+        "30s",
+        "python3",
+        "-u",
+        "-B",
+        "sources/779/verify_raw.py",
+        "evidence/771/twelfth.py",
+        "evidence/771/rankzero_sixth.py",
+        "evidence/771/rankzero_seventh.py",
+        "evidence/771/eighth.py",
+        "evidence/771/ninth.py",
+        "evidence/771/tenth.py",
+        "evidence/771/eleventh.py",
+        "evidence/771/base205"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.324,
+      "stdout_sha256": "1257ca9d8be7d273fb8beacbeedb46afd274fb12b5607469b4ccb08580b7f7cd"
+    },
+    {
+      "name": "802",
+      "argv": [
+        "timeout",
+        "30s",
+        "python3",
+        "-u",
+        "-B",
+        "sources/802/replay.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.07,
+      "stdout_sha256": "97a49001a5de0b97bdcc355263f7f79fd206ff6b449b2861915388701e73864a"
+    },
+    {
+      "name": "806",
+      "argv": [
+        "timeout",
+        "30s",
+        "python3",
+        "-u",
+        "-B",
+        "sources/806/replay.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 5.186,
+      "stdout_sha256": "a69c83bf21dcb44c790d69540be4c331626ce272bb4629d0a813d975553f8bdc"
+    },
+    {
+      "name": "807-raw",
+      "argv": [
+        "timeout",
+        "30s",
+        "python3",
+        "-u",
+        "-B",
+        "sources/807/p15_wide_raw.py",
+        "evidence/771/twelfth.py",
+        "evidence/771/rankzero_sixth.py",
+        "evidence/771/rankzero_seventh.py",
+        "evidence/771/eighth.py",
+        "evidence/771/ninth.py",
+        "evidence/771/tenth.py",
+        "evidence/771/eleventh.py",
+        "evidence/771/base205"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.273,
+      "stdout_sha256": "7472f888764fa7198ee0b23cbc94b782b5043854b0cb661314d33bc1394e658c"
+    },
+    {
+      "name": "826",
+      "argv": [
+        "timeout",
+        "30s",
+        "python3",
+        "-u",
+        "-B",
+        "sources/826/replay.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.043,
+      "stdout_sha256": "ec36699c11dde71ea877ce9b08e7a5d0eac3d2899ad9f1d922e1b6033ea358d0"
+    },
+    {
+      "name": "828",
+      "argv": [
+        "timeout",
+        "30s",
+        "python3",
+        "-u",
+        "-B",
+        "sources/828/replay.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.06,
+      "stdout_sha256": "62c86e555d26cb62802b8f9e3d04647bd3ed3a2fcab6a56c71c06dc90f7e6fe8"
+    },
+    {
+      "name": "831",
+      "argv": [
+        "timeout",
+        "30s",
+        "python3",
+        "-u",
+        "-B",
+        "sources/831/replay.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.05,
+      "stdout_sha256": "3ce3174d1bc3190448e4aa247161d0e4348015fc0f27382abd14f13900092ad0"
+    },
+    {
+      "name": "834",
+      "argv": [
+        "timeout",
+        "30s",
+        "python3",
+        "-u",
+        "-B",
+        "sources/834/replay.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.078,
+      "stdout_sha256": "edae0047ac66571899b15b07eae2332fff2589c927ac477e5b4c5e47e19e781b"
+    },
+    {
+      "name": "835-isolated",
+      "argv": [
+        "timeout",
+        "240s",
+        "python3",
+        "-u",
+        "-B",
+        "sources/835/check16.py",
+        "evidence/771",
+        "0",
+        "1,3,5,0,0"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 49.509,
+      "stdout_sha256": "05d6c64c11a91b08bcbc34430418098b16e70106437e8b29dc316352d8850ac0"
+    }
+  ],
+  "local_raw_and_arithmetic": {
+    "timing": "wall=0.482 user=0.173 sys=0.038",
+    "exit_code": 0,
+    "stdout_sha256": "fa6666801972219addec447dd8e332821c61da022f16dca1b26e9904e6187766"
+  }
+}

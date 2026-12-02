@@ -1,0 +1,21 @@
+{
+  "id": "join-controls",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "run-join.py",
+    "controls"
+  ],
+  "cwd": ".",
+  "wall_seconds": 8.626203,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/join-controls.stdout",
+    "sha256": "224f28f69937eaeb0d957f8e73c0943a5894939c6cb0fd5674b2ac9a9ab48b5a"
+  },
+  "stderr": {
+    "path": "receipts/join-controls.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,71 @@
+[
+  {
+    "id": "cover",
+    "argv": [
+      "python3",
+      "-u",
+      "-I",
+      "-B",
+      "cover.py"
+    ],
+    "cwd": "stack",
+    "wall_seconds": 24.472143,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/cover.stdout",
+      "sha256": "33a36711b70a3dc59bfa96cd18549a673a80a591d51c28c3f60926559e458027"
+    },
+    "stderr": {
+      "path": "receipts/cover.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  {
+    "id": "fourth",
+    "argv": [
+      "python3",
+      "-u",
+      "-I",
+      "-B",
+      "fourth.py"
+    ],
+    "cwd": "stack",
+    "wall_seconds": 99.10655,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/fourth.stdout",
+      "sha256": "7cb0d4539b06127f5d734a611b2b516925db717c1c0b4ca93ed09ff60f4a2d58"
+    },
+    "stderr": {
+      "path": "receipts/fourth.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  {
+    "id": "independent",
+    "argv": [
+      "python3",
+      "-u",
+      "-I",
+      "-B",
+      "independent.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 15.359163,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/independent.stdout",
+      "sha256": "ced6125ca33b2953e2e182adad1b27a756569bdfd38909847cacff8530162405"
+    },
+    "stderr": {
+      "path": "receipts/independent.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+]

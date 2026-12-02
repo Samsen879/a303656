@@ -1,0 +1,42 @@
+[
+  {
+    "number": 2560,
+    "head_sha": "f325c17cc9fb90c74a129c3ffc346245afd73f85",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Extends #2556 and #2558. Reusable arithmetic capacity for two multiplicatively independent integers via weighted collisions and a common randomly shifted log-coordinate grid. The hexagon reduces the order of the rounding loss to s^(1/2) and certifies coefficient 1.818. With both physical endpoints, mixed tail and exact integer denominator retained, both complete ledger replays pass: safe 8.7594332245356281%, physical 8.7562214522717250% at unchanged X >= 2^(2^30). Separate Jensen control included; no conjecture closure claim.",
+    "title": "Use a weighted hexagon to lower the exact L20 safe cap below 8.760%",
+    "draft": true
+  },
+  {
+    "number": 2558,
+    "head_sha": "ee2d3836eb073a375bb071ed6b11903d15fc1183",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "New reusable theorem: factor out a valuation-neutral common monomial before bounding the pairwise product on a balanced exponent rectangle. Coefficient 2.008 combined with actual lcm jump rebates yields safe 8.8882893306175443% and physical 8.8850775583536412% at unchanged X >= 2^(2^30). Full original denominator, phases, mixed tail and endpoints retained; exact independent replay attached. The same note supplies the stronger capacity coefficient 1.967 by convexity, not used for the numerical bounds here. Extends #2556.",
+    "title": "Normalize the joint-order Vandermonde and lower the L20 safe cap below 8.889%",
+    "draft": true
+  },
+  {
+    "number": 2556,
+    "head_sha": "cf7ba210a0b9397fb3a311e0e6f4c9e3b0d9b95c",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "True joint-order admissible bands, not another marginal independence assumption. Exact all-tail replay at unchanged X≥2^(2^30): safe 9.8454079827354866% and physical 9.8421962104715835%; original exact integer denominator and both physical endpoints. Includes actual h=m and h=2m prime controls and a strict coupling countermodel. Antecedent #2550. Not pointwise.",
+    "title": "A303656: actual maximum-order layers expose deterministic lcm gaps",
+    "draft": true
+  },
+  {
+    "number": 2559,
+    "head_sha": "6b9f787a0537df6aead63e260c3a18f112a36e0a",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "For the original fixed-U tag 1694572635, complete actual progression-product gcd checks exclude all residual primes through 4,230,241,392. This rules out the large-known-part slice s >= 2^160 and forces block 25 into k. A reusable weighted support bound from the two original squares fully rejects 9,297 of 24,162 other actual stock addresses. Four exact lanes close a further known-part case. Both genuine D=13 seven-row controls replayed; remaining internal factors and other branches are open. Exact pinned parent and root replay included. Extends #2554.",
+    "title": "Exclude the D=13 large-known-part branch with both square constraints",
+    "draft": true
+  },
+  {
+    "number": 787,
+    "head_sha": "2bbf4f456a25165dd5c7fa79d5304d77eff38d85",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Initial independent audit of #356, #367, #693, and every PR from #765 through #774. Includes a human-readable theorem index, machine-readable evidence/dependency graph, offline checker, and a short follow-up ledger. Reproducible checks are separated from source receipts. No paper claim is promoted and no original work is merged by this documentation-only draft.",
+    "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+    "draft": true
+  }
+]

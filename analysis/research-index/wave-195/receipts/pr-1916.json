@@ -1,0 +1,21 @@
+{
+  "id": "pr-1916",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1916/check.py",
+    "--harvest"
+  ],
+  "cwd": ".",
+  "wall_seconds": 19.4311,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1916.stdout",
+    "sha256": "864c67d5d0980e4ec76bc5856b707a3fe51c64a758719a90c9b63bf42830b16d"
+  },
+  "stderr": {
+    "path": "receipts/pr-1916.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

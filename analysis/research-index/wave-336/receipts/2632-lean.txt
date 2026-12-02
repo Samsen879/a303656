@@ -1,0 +1,30 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Check.lean: OK
+GlobalControls.lean: OK
+H91.lean: OK
+H91TwoSquares.lean: OK
+LocalObstruction.lean: OK
+MovingOffset.lean: OK
+NormComposition.lean: OK
+TwoSquareDescent.lean: OK
+README.md: OK
+replay.sh: OK
+ROOT_REPLAY.txt: OK
+'MovingOffset.composeNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.realWithSign_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.descendTwoSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.rationalSquares_iff_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.h91_iff_twoSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.h91TwoSquareCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalControls.realPositiveFromSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalControls.realPositiveToSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalControls.nonH91Descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK offset=-21626500051414/5174582341 ordinate=8785721470/5384581 V=6461205380741
+OK offset=1995589395946 ordinate=6360495053733130 target=646120538074100
+OK offset=124481/119271 ordinate=679770/479 V=301141
+OK offset=5/12 ordinate=3/2 target=19/4
+PASS exit 1 for h91 7969 504 two-squares 1765775 1828455
+PASS exit 1 for h91 7969 504 integral 1995589395946 6360495053733131
+PASS exit 1 for h91 0 0 two-squares 0 0
+PASS exit 2 for h91 7969 504 two-squares 1765775 1828454/1
+PASS global H91 equivalence, two-step descent, and CLI controls

@@ -1,0 +1,658 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline": {
+    "pr": 787,
+    "head": "b851a0d438b5f301a3936d5f7771b3be7c4ce655",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "blob": "8190de0c0cf863c0e2fc40082e29ff06dcde50e8",
+    "file": "sources/787/FOLLOWUP.md"
+  },
+  "prs": {
+    "787": {
+      "number": 787,
+      "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+      "head_sha": "b851a0d438b5f301a3936d5f7771b3be7c4ce655",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/research-index/FOLLOWUP.md"
+      ]
+    },
+    "903": {
+      "number": 903,
+      "title": "Certify native and equal-normalized Gaussian comparison limits",
+      "head_sha": "c26935a4e08e1b4277bad361adec26fea5420cb6",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/pell-literal-gaussian-comparison-rotations/README.md",
+        "analysis/pell-literal-gaussian-comparison-rotations/replay.py"
+      ]
+    },
+    "904": {
+      "number": 904,
+      "title": "Add an exact affine filter for critical slope and quotient cells",
+      "head_sha": "b104f90079583f5938be54cfdcc466180ce4da17",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-critical-affine-floor-filter/README.md",
+        "analysis/native-critical-affine-floor-filter/verify.py"
+      ]
+    },
+    "905": {
+      "number": 905,
+      "title": "Reduce native Type II to long-gap four-prime dispersion",
+      "head_sha": "8cacc0a12caa83314eb35ae5bfcd79ba35edf794",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-typeii-long-gap-completion/README.md",
+        "analysis/native-typeii-long-gap-completion/verify.py"
+      ]
+    },
+    "906": {
+      "number": 906,
+      "title": "Certify an elliptic half-translation obstruction at rank seven",
+      "head_sha": "a726ad665964d1213534760e7a7522348d7bc96a",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/rank7-marked-elliptic-halves/README.md",
+        "analysis/rank7-marked-elliptic-halves/verify.py"
+      ]
+    },
+    "907": {
+      "number": 907,
+      "title": "Show a prefix-only real hull barrier for critical slope cells",
+      "head_sha": "95ec7565071fc5f943635bac28df426e8a580498",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-critical-prefix-hull-barrier/README.md",
+        "analysis/native-critical-prefix-hull-barrier/verify.py"
+      ]
+    },
+    "908": {
+      "number": 908,
+      "title": "Isolate the native label Gram obstruction for absolute completion",
+      "head_sha": "dd2573a33a30138724ac09d7a2464956559a0cd4",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-label-gram-completion-obstruction/README.md",
+        "analysis/native-label-gram-completion-obstruction/verify.py"
+      ]
+    },
+    "909": {
+      "number": 909,
+      "title": "Explain the CM binomial support and odd-inert tail correction",
+      "head_sha": "21035ffc0cdfdf8ac6bc3f8a86c17a7b8e89ef3b",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/rank7-cm-binomial-tail/README.md",
+        "analysis/rank7-cm-binomial-tail/verify.py"
+      ]
+    },
+    "910": {
+      "number": 910,
+      "title": "Give a prime-blind odd-inert certificate from one unsaturated gcd",
+      "head_sha": "a2d452f12f959b5911b5c52aa5fa4b0de6119160",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/rank7-prime-blind-unsaturated-cm-gcd/README.md",
+        "analysis/rank7-prime-blind-unsaturated-cm-gcd/verify.py"
+      ]
+    },
+    "911": {
+      "number": 911,
+      "title": "Certify all eleven same-ancestor j9 charts at 11^16",
+      "head_sha": "549e015bfe61841ce75a34c28cef4d4053707cd0",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/index14-j9-eleven-chart-p16/README.md",
+        "analysis/index14-j9-eleven-chart-p16/family16_child.py",
+        "analysis/index14-j9-eleven-chart-p16/family16_j9.out",
+        "analysis/index14-j9-eleven-chart-p16/family16_j9.py",
+        "analysis/index14-j9-eleven-chart-p16/raw_verify.py"
+      ]
+    },
+    "912": {
+      "number": 912,
+      "title": "Retain slope\u2013quotient correlation with certified critical ribbons",
+      "head_sha": "d9f0771e2860a6e33eee47b928a7a8706519fb07",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-critical-quotient-ribbon/README.md",
+        "analysis/native-critical-quotient-ribbon/verify.py"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "pr": 787,
+      "head": "b851a0d438b5f301a3936d5f7771b3be7c4ce655",
+      "path": "analysis/research-index/FOLLOWUP.md",
+      "blob": "8190de0c0cf863c0e2fc40082e29ff06dcde50e8",
+      "file": "sources/787/FOLLOWUP.md"
+    },
+    {
+      "pr": 903,
+      "head": "c26935a4e08e1b4277bad361adec26fea5420cb6",
+      "path": "analysis/pell-literal-gaussian-comparison-rotations/README.md",
+      "blob": "cc71ba61549f43419a3ba6bdb35968b51f846c49",
+      "file": "sources/903/README.md"
+    },
+    {
+      "pr": 903,
+      "head": "c26935a4e08e1b4277bad361adec26fea5420cb6",
+      "path": "analysis/pell-literal-gaussian-comparison-rotations/replay.py",
+      "blob": "832bb9d0d33c358f34b5fda7e8fd483093fa7310",
+      "file": "sources/903/replay.py"
+    },
+    {
+      "pr": 904,
+      "head": "b104f90079583f5938be54cfdcc466180ce4da17",
+      "path": "analysis/native-critical-affine-floor-filter/README.md",
+      "blob": "a9a651b1337aa7c0851ad1f05b6de289c477dcf7",
+      "file": "sources/904/README.md"
+    },
+    {
+      "pr": 904,
+      "head": "b104f90079583f5938be54cfdcc466180ce4da17",
+      "path": "analysis/native-critical-affine-floor-filter/verify.py",
+      "blob": "90bdc69da91ec5566146df7ba18560e9bcacb80b",
+      "file": "sources/904/verify.py"
+    },
+    {
+      "pr": 905,
+      "head": "8cacc0a12caa83314eb35ae5bfcd79ba35edf794",
+      "path": "analysis/native-typeii-long-gap-completion/README.md",
+      "blob": "9200b07b97e206777cf73bc2eac3bef4f0e92389",
+      "file": "sources/905/README.md"
+    },
+    {
+      "pr": 905,
+      "head": "8cacc0a12caa83314eb35ae5bfcd79ba35edf794",
+      "path": "analysis/native-typeii-long-gap-completion/verify.py",
+      "blob": "b51b6de122fd45efde4a1bda362d12fe6a04d800",
+      "file": "sources/905/verify.py"
+    },
+    {
+      "pr": 906,
+      "head": "a726ad665964d1213534760e7a7522348d7bc96a",
+      "path": "analysis/rank7-marked-elliptic-halves/README.md",
+      "blob": "dfb34921581ab494f556302050ce9494bcc69cc5",
+      "file": "sources/906/README.md"
+    },
+    {
+      "pr": 906,
+      "head": "a726ad665964d1213534760e7a7522348d7bc96a",
+      "path": "analysis/rank7-marked-elliptic-halves/verify.py",
+      "blob": "276dd1ddf68c7afa00539e8333609f403d4334f7",
+      "file": "sources/906/verify.py"
+    },
+    {
+      "pr": 907,
+      "head": "95ec7565071fc5f943635bac28df426e8a580498",
+      "path": "analysis/native-critical-prefix-hull-barrier/README.md",
+      "blob": "6f895541cb2d39bc0662e95fb0dc01914f5e6388",
+      "file": "sources/907/README.md"
+    },
+    {
+      "pr": 907,
+      "head": "95ec7565071fc5f943635bac28df426e8a580498",
+      "path": "analysis/native-critical-prefix-hull-barrier/verify.py",
+      "blob": "6de0dec186f6df8bdfab09ee63855bd8f9a39750",
+      "file": "sources/907/verify.py"
+    },
+    {
+      "pr": 908,
+      "head": "dd2573a33a30138724ac09d7a2464956559a0cd4",
+      "path": "analysis/native-label-gram-completion-obstruction/README.md",
+      "blob": "d6259ba8c82aeeb1debc00a8d9565efc72a714ee",
+      "file": "sources/908/README.md"
+    },
+    {
+      "pr": 908,
+      "head": "dd2573a33a30138724ac09d7a2464956559a0cd4",
+      "path": "analysis/native-label-gram-completion-obstruction/verify.py",
+      "blob": "3b199c05906c8038946511245281dfd9d8620cc4",
+      "file": "sources/908/verify.py"
+    },
+    {
+      "pr": 909,
+      "head": "21035ffc0cdfdf8ac6bc3f8a86c17a7b8e89ef3b",
+      "path": "analysis/rank7-cm-binomial-tail/README.md",
+      "blob": "4d2e842d1b67632f46b7df974ee65983339c6a22",
+      "file": "sources/909/README.md"
+    },
+    {
+      "pr": 909,
+      "head": "21035ffc0cdfdf8ac6bc3f8a86c17a7b8e89ef3b",
+      "path": "analysis/rank7-cm-binomial-tail/verify.py",
+      "blob": "5989bda5c229453f7303279631bb9c967c5d7764",
+      "file": "sources/909/verify.py"
+    },
+    {
+      "pr": 910,
+      "head": "a2d452f12f959b5911b5c52aa5fa4b0de6119160",
+      "path": "analysis/rank7-prime-blind-unsaturated-cm-gcd/README.md",
+      "blob": "e587a6350792f2b496858139f743718fd1df24cb",
+      "file": "sources/910/README.md"
+    },
+    {
+      "pr": 910,
+      "head": "a2d452f12f959b5911b5c52aa5fa4b0de6119160",
+      "path": "analysis/rank7-prime-blind-unsaturated-cm-gcd/verify.py",
+      "blob": "28fcf328bc46b9e6a7a8848a7e64d77fcbcdfc0c",
+      "file": "sources/910/verify.py"
+    },
+    {
+      "pr": 911,
+      "head": "549e015bfe61841ce75a34c28cef4d4053707cd0",
+      "path": "analysis/index14-j9-eleven-chart-p16/README.md",
+      "blob": "f30aba4295c8a00ee902382faa6291e751dfcbed",
+      "file": "sources/911/README.md"
+    },
+    {
+      "pr": 911,
+      "head": "549e015bfe61841ce75a34c28cef4d4053707cd0",
+      "path": "analysis/index14-j9-eleven-chart-p16/family16_child.py",
+      "blob": "ce3a8d682394fb25331680c16eb62b2eeb27e717",
+      "file": "sources/911/family16_child.py"
+    },
+    {
+      "pr": 911,
+      "head": "549e015bfe61841ce75a34c28cef4d4053707cd0",
+      "path": "analysis/index14-j9-eleven-chart-p16/family16_j9.out",
+      "blob": "946005289f1119f5aaa053997c88562b03205d5b",
+      "file": "sources/911/family16_j9.out"
+    },
+    {
+      "pr": 911,
+      "head": "549e015bfe61841ce75a34c28cef4d4053707cd0",
+      "path": "analysis/index14-j9-eleven-chart-p16/family16_j9.py",
+      "blob": "b94133f0cb2605866151221f684c7e114363eb4e",
+      "file": "sources/911/family16_j9.py"
+    },
+    {
+      "pr": 911,
+      "head": "549e015bfe61841ce75a34c28cef4d4053707cd0",
+      "path": "analysis/index14-j9-eleven-chart-p16/raw_verify.py",
+      "blob": "b2f71319ffa87dfd59bca677b4f2487db3c93c40",
+      "file": "sources/911/raw_verify.py"
+    },
+    {
+      "pr": 912,
+      "head": "d9f0771e2860a6e33eee47b928a7a8706519fb07",
+      "path": "analysis/native-critical-quotient-ribbon/README.md",
+      "blob": "793612c54d299b3baa7f30b9a44799cc94d11ba4",
+      "file": "sources/912/README.md"
+    },
+    {
+      "pr": 912,
+      "head": "d9f0771e2860a6e33eee47b928a7a8706519fb07",
+      "path": "analysis/native-critical-quotient-ribbon/verify.py",
+      "blob": "d22d8a9cafd2cb352d99e8462e503bee3c7af7ba",
+      "file": "sources/912/verify.py"
+    }
+  ],
+  "upstream": [
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+      "file": "sources/367/README.md"
+    },
+    {
+      "pr": 553,
+      "head": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+      "path": "analysis/native-boolean-pair-sieve-pi-gap/README.md",
+      "blob": "079cabbcc4ced68809462225839fc6199dcd8245",
+      "file": "sources/553/README.md"
+    },
+    {
+      "pr": 771,
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+      "blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5",
+      "file": "sources/771/README.md"
+    },
+    {
+      "pr": 823,
+      "head": "7896126c753d181471896daba44da1cdc436b488",
+      "path": "analysis/index14-j9-p15-two-surviving-lines/replay9_p15.py",
+      "blob": "5e620d2e8cdeb65596b9f794338a175eef16c35f",
+      "file": "sources/823/replay9_p15.py"
+    },
+    {
+      "pr": 833,
+      "head": "31c36260cb30fd91de4d8035531cba12510c4f3d",
+      "path": "analysis/index14-j9-p16-two-line-slope/replay9_p16.py",
+      "blob": "416406bc95281a79ab5ce71d9963b79aaab31929",
+      "file": "sources/833/replay9_p16.py"
+    },
+    {
+      "pr": 878,
+      "head": "7b3b8f0af4850465b6cb435eadffae7f569bbd39",
+      "path": "analysis/pell250_plus2_coprime_donor_blocks/README.md",
+      "blob": "7e53c7d9afe964114885f255c3380eba477441b9",
+      "file": "sources/878/README.md"
+    },
+    {
+      "pr": 880,
+      "head": "3cd98bb4cc34bd398eca08dc7a2bb2c45fae8fca",
+      "path": "analysis/index14_j9_p20_fixed_chart_extinction/README.md",
+      "blob": "905b9844575a4773415baeada41bb0cedc2f6d71",
+      "file": "sources/880/README.md"
+    },
+    {
+      "pr": 893,
+      "head": "27a293fbf6c93156a04ee8bd463256dd2e6d6041",
+      "path": "analysis/index14_j9_first_key_census_and_new_chart/README.md",
+      "blob": "bec7187e1456329570686cf02c16f207fbd77959",
+      "file": "sources/893/README.md"
+    },
+    {
+      "pr": 894,
+      "head": "8a8888ec71cd0f214ae0f5cfb2344b912f42c66d",
+      "path": "analysis/boolean_native_signed_prime_pair_type_i/README.md",
+      "blob": "1d784ca4a3473a3b9cbf9c6b41addd3f7c81332f",
+      "file": "sources/894/README.md"
+    },
+    {
+      "pr": 898,
+      "head": "da9d296b546585e3e4d2d7d13be847903835628c",
+      "path": "analysis/pell250_literal_joint_order_and_saturated_veto/README.md",
+      "blob": "0068dc1f1cb9a6cbcc6b9fa2e0497020271b7f99",
+      "file": "sources/898/README.md"
+    },
+    {
+      "pr": 899,
+      "head": "138352bb4b9e6657b31b5c4b3bd166256d0873ec",
+      "path": "analysis/boolean_native_type_ii_primitive_barrier/README.md",
+      "blob": "bdd049b15bf2ce7d536846b71bd0d040e0ab00fd",
+      "file": "sources/899/README.md"
+    },
+    {
+      "pr": 900,
+      "head": "995ffbc161ff824e91e8e18701eeea05d5a52119",
+      "path": "analysis/marked_triple_quadratic_critical_disk_thinning/README.md",
+      "blob": "bcee443af9dc19d7e9e922bf3d5b2a8f77c9a34f",
+      "file": "sources/900/README.md"
+    },
+    {
+      "pr": 901,
+      "head": "474b812063d02031cdd8c739d0b51f5aa06903fa",
+      "path": "analysis/pell250_uniform_quartic_root_comparison_barrier/README.md",
+      "blob": "0fa0cef23e53a377aba54a60d3af08698da06261",
+      "file": "sources/901/README.md"
+    },
+    {
+      "pr": 902,
+      "head": "46a970c949327c1e1900a1e2fa76de0a86630e37",
+      "path": "analysis/native-critical-disk-depth-two/README.md",
+      "blob": "05a5436db2860dd37f4a088994b3f99a994a0bd0",
+      "file": "sources/902/README.md"
+    },
+    {
+      "pr": 787,
+      "head": "b851a0d438b5f301a3936d5f7771b3be7c4ce655",
+      "path": "analysis/research-index/README.md",
+      "file": "sources/787/initial-index.md",
+      "blob": "ec914452aff46ad29677a2b5ebbf6e1460f266ea"
+    },
+    {
+      "pr": 787,
+      "head": "b851a0d438b5f301a3936d5f7771b3be7c4ce655",
+      "path": "analysis/research-index/wave-02/README.md",
+      "file": "sources/787/wave-02.md",
+      "blob": "d12947baf7729d7711b23ed2fcc0c6a66eb7a434"
+    },
+    {
+      "pr": 787,
+      "head": "b851a0d438b5f301a3936d5f7771b3be7c4ce655",
+      "path": "analysis/research-index/wave-03/README.md",
+      "file": "sources/787/wave-03.md",
+      "blob": "dbc555c0cd3a766e5ffa28df603ae5f1b491b802"
+    }
+  ],
+  "stack": [
+    {
+      "pr": 205,
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/replay.py",
+      "git_blob": "4c57415427658f58be4efb616a771a3ba3ca55af",
+      "stack_file": "base205/replay.py"
+    },
+    {
+      "pr": 205,
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/final_cpp_canonical.json",
+      "git_blob": "bdabf88c71afebf15d5d1afe687163e7bb321a13",
+      "stack_file": "base205/frozen/final_cpp_canonical.json"
+    },
+    {
+      "pr": 205,
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/ramified.py",
+      "git_blob": "02c01b7acf71a29916fcf21407b3e48e46b1e25f",
+      "stack_file": "base205/frozen/ramified.py"
+    },
+    {
+      "pr": 701,
+      "head": "a940765311fdfbbdb1c9a964adacaa606fe69c95",
+      "path": "analysis/native-index12-14-sixth-rank-zero/rankzero_sixth.py",
+      "git_blob": "657adb3ce7cd789a41e1f42b08ad89c96b9cb801",
+      "stack_file": "rankzero_sixth.py"
+    },
+    {
+      "pr": 708,
+      "head": "3ec642672a9e187bcb4cf02bdd6abe3e30ee2245",
+      "path": "analysis/native-index12-14-seventh-rank-zero/rankzero_seventh.py",
+      "git_blob": "0aafc5845abb28b6088d0bae6bc26bb5a16c791e",
+      "stack_file": "rankzero_seventh.py"
+    },
+    {
+      "pr": 713,
+      "head": "266a948510c6a4ceed9a45a10cbbc10a40ac19d0",
+      "path": "analysis/native-index12-14-complete-eighth-lift/eighth.py",
+      "git_blob": "3f076f4bb9233be561e00101e32ef5b16414c8cf",
+      "stack_file": "eighth.py"
+    },
+    {
+      "pr": 717,
+      "head": "42f826956de6e4aaadccab7a69e16a527c1620cc",
+      "path": "analysis/native-index12-14-complete-ninth-lift/ninth.py",
+      "git_blob": "cad0f7681d242d16d6462a3d718e4a0172cf1a2a",
+      "stack_file": "ninth.py"
+    },
+    {
+      "pr": 723,
+      "head": "3b95ae00fb253016599eaced144a800a3818eba5",
+      "path": "analysis/native-index12-14-complete-tenth-lift/tenth.py",
+      "git_blob": "44436e1ebefe5b3e21df1ada378b01460c21a0de",
+      "stack_file": "tenth.py"
+    },
+    {
+      "pr": 730,
+      "head": "a45030e9105e5ba7a7ff1c7994b24d74ec065d5b",
+      "path": "analysis/native-index12-14-complete-eleventh-lift/eleventh.py",
+      "git_blob": "7f70b12f673a6f34a173f20d387adfe1ea67b904",
+      "stack_file": "eleventh.py"
+    },
+    {
+      "pr": 749,
+      "head": "b71615711242782f4b987dc31dbf36b6bd45b9be",
+      "path": "analysis/r12-native-index12-14-twelfth-lifts/twelfth.py",
+      "git_blob": "7f8f5747cb270c6bcbd64f706010236744e6b2cb",
+      "stack_file": "twelfth.py"
+    },
+    {
+      "pr": 771,
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/fourteenth.py",
+      "stack_file": "fourteenth.py",
+      "git_blob": "6280e4daa91fff48fbbc2ad431ccbf89c4eeaa42"
+    },
+    {
+      "pr": 756,
+      "head": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+      "path": "analysis/r12-native-index12-thirteenth-lifts/thirteenth.py",
+      "stack_file": "thirteenth.py",
+      "git_blob": "73f075b2d6a5a4140fd57f5d546f30cd480e8240"
+    }
+  ],
+  "edges": [
+    {
+      "source": 878,
+      "target": 903,
+      "role": "literal Pell branch and removed blocks"
+    },
+    {
+      "source": 898,
+      "target": 903,
+      "role": "saturated divisor criterion"
+    },
+    {
+      "source": 901,
+      "target": 903,
+      "role": "prior uniform comparison limit"
+    },
+    {
+      "source": 900,
+      "target": 904,
+      "role": "critical disks"
+    },
+    {
+      "source": 902,
+      "target": 904,
+      "role": "depth-two cancellation"
+    },
+    {
+      "source": 553,
+      "target": 905,
+      "role": "actual label phase and weights"
+    },
+    {
+      "source": 894,
+      "target": 905,
+      "role": "signed Type I reduction"
+    },
+    {
+      "source": 899,
+      "target": 905,
+      "role": "primitive conductor boundary"
+    },
+    {
+      "source": 900,
+      "target": 907,
+      "role": "disks"
+    },
+    {
+      "source": 902,
+      "target": 907,
+      "role": "depth two"
+    },
+    {
+      "source": 904,
+      "target": 907,
+      "role": "one-box floor-sum filter"
+    },
+    {
+      "source": 553,
+      "target": 908,
+      "role": "original window and labels"
+    },
+    {
+      "source": 905,
+      "target": 908,
+      "role": "same weighted non-diagonal addresses and absolute completion"
+    },
+    {
+      "source": 906,
+      "target": 909,
+      "role": "same literal rank-7 C, complementary arithmetic route"
+    },
+    {
+      "source": 909,
+      "target": 910,
+      "role": "CM tail and unsaturated gcd refinement"
+    },
+    {
+      "source": 893,
+      "target": 911,
+      "role": "parent key and 211 charts"
+    },
+    {
+      "source": 880,
+      "target": 911,
+      "role": "higher-precision exclusion of one chart"
+    },
+    {
+      "source": 771,
+      "target": 911,
+      "role": "frozen arithmetic stack"
+    },
+    {
+      "source": 823,
+      "target": 911,
+      "role": "frozen p15 script"
+    },
+    {
+      "source": 833,
+      "target": 911,
+      "role": "frozen p16 script"
+    },
+    {
+      "source": 904,
+      "target": 912,
+      "role": "affine residues and floor sums"
+    },
+    {
+      "source": 907,
+      "target": 912,
+      "role": "rectangular hull limitation"
+    }
+  ],
+  "edge_scope": "Proof inputs, replay inputs, and scope comparisons; no Git ancestry inference."
+}

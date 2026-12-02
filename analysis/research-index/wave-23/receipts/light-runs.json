@@ -1,0 +1,89 @@
+{
+  "999": {
+    "argv": [
+      "node",
+      "sources/999/replay.mjs"
+    ],
+    "wall_seconds": 0.167772,
+    "exit_code": 0,
+    "stdout_sha256": "7b4ee481e3b118f62023b1c8dca2e527765dc06e5b2a84d99ffe7223cac5bfbd",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "1000": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1000/replay.py"
+    ],
+    "wall_seconds": 0.103904,
+    "exit_code": 0,
+    "stdout_sha256": "2270da40d7c088f37133b2a5c9b320c3a0efaef3d6a4338fe3f14393b0fa8f8f",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "1001": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1001/replay.py"
+    ],
+    "wall_seconds": 7.104916,
+    "exit_code": 0,
+    "stdout_sha256": "19b857cab4a2d002e035f7c354171fb70bf3389f4da9b8193bfe072d11d7e473",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "1002-reader": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1002/read15.py",
+      "../../evidence/771"
+    ],
+    "wall_seconds": 0.198047,
+    "exit_code": 0,
+    "stdout_sha256": "39a9c64a8bd7f0f3c2b48c640632d8fa3a9f0f53d5dbe26d5504c5291333fc48",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "1002-raw": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1002/verify_read15.py",
+      "../../evidence/771"
+    ],
+    "wall_seconds": 0.177017,
+    "exit_code": 0,
+    "stdout_sha256": "23932d0f7e8d13cbc823cc1832cd6cf23ccca8a00ebc62db24dd2f0e25c539eb",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "1003": {
+    "argv": [
+      "node",
+      "sources/1003/replay.mjs"
+    ],
+    "wall_seconds": 0.157778,
+    "exit_code": 0,
+    "stdout_sha256": "bd8e19cf263897d111375276071612a21ac3cdbcfac32402f84fd233a07ff6f4",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "1004": {
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1004/replay.py"
+    ],
+    "wall_seconds": 0.038525,
+    "exit_code": 0,
+    "stdout_sha256": "f900d4bd3f92d074c6b2f54b1360183f48e5a951a780f583435e21287fa06a91",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

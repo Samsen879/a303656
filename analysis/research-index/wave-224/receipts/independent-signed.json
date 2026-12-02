@@ -1,0 +1,20 @@
+{
+  "id": "independent-signed",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent_signed.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.053626,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-signed.stdout",
+    "sha256": "a2f2dfb831c55141bafbf479f4a3e576ff9e4d9e75c1be94138124b666a5bb18"
+  },
+  "stderr": {
+    "path": "receipts/independent-signed.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,6 @@
+PASS f_4 mod41 =17(x-13)^2(x-34)^2; 17 is a nonsquare.
+PASS node lift residues 41*(39-5k),41*(38-5k) for e=4+41k.
+PROVED: all integer e==4 mod41 except e==660 or988 mod1681 have C_e(Q_41)=empty.
+Actual negative control e=4; exact literal w1 is outside this exclusion.
+PASS complete local criterion controls: e4 v_41(Delta)=2 negative; e660/e988 v=3 with explicit Hensel points.
+PASS growing physical exclusion: e=4+410h<=Z_n^2, h not18/27 mod41; exact count and budget.

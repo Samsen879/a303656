@@ -1,0 +1,17 @@
+{
+  "id": "pr-1333",
+  "argv": [
+    "build/lattice"
+  ],
+  "cwd": ".",
+  "wall_seconds": 4.936945,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1333.stdout",
+    "sha256": "fc818a30799245657798216381b95b1c02caaecba5e53684586a40696325b0c4"
+  },
+  "stderr": {
+    "path": "receipts/pr-1333.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

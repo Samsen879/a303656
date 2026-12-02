@@ -1,0 +1,20 @@
+{
+  "id": "n6-full",
+  "argv": [
+    "python3",
+    "-B",
+    "n6-replay.py",
+    "/workspace/shared/a303656_web2_1125/N6/evidence/n6"
+  ],
+  "cwd": ".",
+  "wall_seconds": 161.163507,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/n6-full.stdout",
+    "sha256": "8738722698b5706aacfc2bd19c4b0df19b4b889d019bc9f6679b2d3252096122"
+  },
+  "stderr": {
+    "path": "receipts/n6-full.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

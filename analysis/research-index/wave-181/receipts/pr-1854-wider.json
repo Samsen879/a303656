@@ -1,0 +1,20 @@
+{
+  "id": "pr-1854-wider",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1854/wider-check.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 15.000231,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1854-wider.stdout",
+    "sha256": "90c003508f81c866c2ec25dfafece230588a8478e17691b03f1ecf39393d53f4"
+  },
+  "stderr": {
+    "path": "receipts/pr-1854-wider.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

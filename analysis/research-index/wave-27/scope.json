@@ -1,0 +1,381 @@
+{
+  "physical_rows": {
+    "fixed_panel": [
+      53,
+      61,
+      89,
+      101,
+      167,
+      179,
+      191,
+      223,
+      239,
+      283,
+      311,
+      431,
+      607,
+      659,
+      683,
+      739,
+      743,
+      827,
+      947,
+      971,
+      1063,
+      1163,
+      1223,
+      1231,
+      1259,
+      1279,
+      1291,
+      1423,
+      1559,
+      1607,
+      1747,
+      1787,
+      1831,
+      1847,
+      2011,
+      2131,
+      2243,
+      2371,
+      2671,
+      2687,
+      2699,
+      3067,
+      3083,
+      3187,
+      3299,
+      3319,
+      3359,
+      3539,
+      3739,
+      3943,
+      4243,
+      4423,
+      4451,
+      4463,
+      4483,
+      4583,
+      5051,
+      5147,
+      5479,
+      5519,
+      5531,
+      6143,
+      6163,
+      6263,
+      6791,
+      7879,
+      8731,
+      9091
+    ],
+    "covered": 348499,
+    "denominator": 348511,
+    "cutoff": 5000000,
+    "cutoff_inclusive": true,
+    "min_prime": 5,
+    "row_key": "one per prime p, 5 <= p <= cutoff",
+    "physical_moduli": {
+      "p mod 4 = 3": "p",
+      "p mod 4 = 1": "p^2"
+    },
+    "label": "3^(c+2x)+5^(d+18y) mod m_p, with eventual second term zero for p=5",
+    "inherited_prefix": 348431,
+    "formerly_frozen": 80,
+    "panel_size": 68,
+    "compared_331": 348498,
+    "gaps": [
+      37,
+      41,
+      47,
+      59,
+      83,
+      103,
+      107,
+      139,
+      367,
+      439,
+      499,
+      523
+    ]
+  },
+  "schema_version": 1,
+  "result_pr": 356,
+  "theorem": {
+    "for_every": [
+      "phase (c,d) in {0,1} × {0,…,17}",
+      "arbitrary forbidden residues independently assigned modulo their physical moduli",
+      "arbitrary finite set of requested additional qualified wing rows, read before choosing a parent"
+    ],
+    "exists": "one common CRT parent and nonnegative lifted exponents x,y (y >= 1 for the eventual row 5)",
+    "simultaneous": [
+      "covered physical rows",
+      "joint 5/29 sign gate",
+      "requested qualified finite wings"
+    ],
+    "open": [
+      "unbounded simultaneous witness for infinite wings",
+      "all physical rows through cutoff",
+      "uniform exponent height relative to a prescribed integer",
+      "genuine two-square representation",
+      "global exception rate from this certificate"
+    ]
+  },
+  "corner_cover": {
+    "units": "native phase and a complete literal target pair (target7,target19)",
+    "denominator": 4788,
+    "phase_count": 36,
+    "target_pairs_per_phase": 133,
+    "pair_moduli": [
+      7,
+      19
+    ],
+    "crt_coordinate": "n mod 133 encodes the two row targets only",
+    "inherited_354": 4785,
+    "prior_independent_runs": {
+      "35_full_phases": 4655,
+      "phase_1_0_prior": 130,
+      "phase_1_0_last_three": 3
+    },
+    "fixed_356": [
+      {
+        "n_mod_133": 34,
+        "menu": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        "minimum": 758629527
+      },
+      {
+        "n_mod_133": 109,
+        "menu": [
+          [
+            2,
+            5,
+            7
+          ]
+        ],
+        "minimum": 186136245
+      },
+      {
+        "n_mod_133": 130,
+        "menu": [
+          [
+            5,
+            7,
+            8
+          ]
+        ],
+        "minimum": 159624310
+      }
+    ],
+    "phase_of_fixes": [
+      1,
+      0
+    ],
+    "margin_scale": 1000000000000,
+    "anchors": {
+      "target_domains": [
+        11,
+        151
+      ],
+      "raw_pairs": 1661,
+      "distinct_equal_charge_profiles": 313,
+      "third_row_modulus": 163,
+      "profile_states_per_final_corner": 51019,
+      "represented_literal_states_per_final_corner": 270743
+    },
+    "exact_repair": {
+      "corner": 130,
+      "anchor_targets": [
+        10,
+        0
+      ],
+      "row163_targets": [
+        13,
+        42,
+        48,
+        70,
+        148,
+        154
+      ],
+      "joined_caps": {
+        "71": "4/175",
+        "131": "152/21125",
+        "491": "587/300125"
+      }
+    }
+  },
+  "sign_gate": {
+    "rows": [
+      5,
+      29
+    ],
+    "physical_moduli": [
+      25,
+      841
+    ],
+    "quantifier": "for every literal pair of forbidden targets, at least one common sign avoids both rows on the selected parent",
+    "shared_sign": "same orientation of the first term 3^(c+2x) on both rows, lifted jointly",
+    "opposing_orientation_bad_event": {
+      "numerator": 87,
+      "denominator": 206045,
+      "coordinates": [
+        5,
+        203,
+        203
+      ],
+      "meaning": "uniform odd exponent coordinate charge before block discounts, not integer density"
+    },
+    "exact_conditional_control": {
+      "phase": [
+        1,
+        0
+      ],
+      "anchor_rows": [
+        11,
+        151
+      ],
+      "anchor_targets": [
+        10,
+        0
+      ],
+      "block_alive": "525/625",
+      "max_stripe_alive": "120/125",
+      "opposing_targets": [
+        3,
+        4
+      ],
+      "orientation_hits": 87,
+      "joined": "72/177625"
+    }
+  },
+  "finite_wings": {
+    "qualifier": {
+      "largest_index": "q = largest prime dividing either exact physical axis period",
+      "depth": "e = max(v_q(a_p),v_q(b_p))",
+      "condition": "q > 101 and p < 2*q^(e+1)"
+    },
+    "cutoff_applies_to": "finite benchmark and frozen hard core, independent of additional qualified wing size bound",
+    "denominator": null,
+    "completion": "release high bridge digits above the cutoff depth threshold, then restore requested finite groups in increasing (q,e)",
+    "freshness": "a digit used to restore a row cannot be assumed fresh merely because the row prime is new",
+    "countercontrol": {
+      "p": 5062103,
+      "q": 139,
+      "e": 2,
+      "frozen_rows": [
+        347779,
+        22271
+      ],
+      "literal_target": 969766
+    }
+  },
+  "certificates": {
+    "239-frontier": [
+      "sources/239/orders.py",
+      "sources/239/support.py",
+      "sources/239/frontier.py",
+      "receipts/physical.stdout"
+    ],
+    "239-wings": [
+      "sources/239/README.md",
+      "receipts/physical.stdout"
+    ],
+    "239-joint-sign": [
+      "sources/239/README.md",
+      "sources/356/verify75.py"
+    ],
+    "270-packing": [
+      "sources/270/README.md"
+    ],
+    "331-fixed-67": [
+      "sources/331/README.md"
+    ],
+    "354-covered-corners": [
+      "sources/354/replay_log.txt",
+      "receipts/phase-index.json"
+    ],
+    "354-guarded74": [
+      "sources/354/guarded74.py"
+    ],
+    "354-residual74": [
+      "sources/354/residual74.py"
+    ],
+    "356-final-corners": [
+      "sources/356/lift75.py",
+      "sources/356/verify75.py",
+      "sources/356/replay_log.txt"
+    ],
+    "356-finite-controls": [
+      "receipts/physical.json",
+      "receipts/physical.stdout",
+      "replay.py"
+    ]
+  },
+  "replay_provenance": {
+    "this_wave": [
+      "independent physical catalogue, prefix and restoration-group recomputation",
+      "row 223 reselection and frozen high-digit controls",
+      "independent sign stripe enumeration",
+      "readback and consistency checks of old phase receipts"
+    ],
+    "carried": [
+      "Wave 02 35 complete phase replays with fresh output digests",
+      "first audit phase (1,0) 130 corners and #356 three final corners"
+    ],
+    "initial_audit_source": "deliverables/audit.json → replays.356",
+    "initial_successful_replays": [
+      {
+        "pr": 354,
+        "entry": "cert74.py zero",
+        "phase": [
+          1,
+          0
+        ],
+        "count": 130,
+        "wall_seconds": 74.68,
+        "exit_code": 0
+      },
+      {
+        "pr": 356,
+        "entry": "verify75.py",
+        "phase": [
+          1,
+          0
+        ],
+        "count": 3,
+        "wall_seconds": 71.672,
+        "exit_code": 0
+      }
+    ]
+  },
+  "preserved_priority": {
+    "367": {
+      "global_numerator": 224885250841757,
+      "fixed_mod216_numerator": 227577731963248,
+      "denominator": 1000000000000000000,
+      "evidence": "updates/wave-26"
+    },
+    "693": {
+      "fixed_seed_index": 76,
+      "parent_count": 19487171,
+      "first_empty_precision": 11,
+      "prime": 11,
+      "evidence": "updates/wave-25"
+    },
+    "765-774": {
+      "evidence": "original fixed theorem index",
+      "scope": "same ten pinned priority scopes"
+    }
+  }
+}

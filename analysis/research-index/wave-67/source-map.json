@@ -1,0 +1,270 @@
+{
+  "repository": "Samsen879/a303656",
+  "index_anchor": "863d669cda889acc68109686fcd9e0128b2dcc79",
+  "sources": [
+    {
+      "pr": 1275,
+      "git_blob": "b940197506d0c1289740aaf1577584ebff0e8430",
+      "path": "analysis/r12_pell_100m_displacement_sieve/README.md",
+      "head": "866b67951dffea916d1927203ecb63bc00ecedba",
+      "url": "https://github.com/Samsen879/a303656/blob/866b67951dffea916d1927203ecb63bc00ecedba/analysis/r12_pell_100m_displacement_sieve/README.md",
+      "local_path": "sources/1275/README.md"
+    },
+    {
+      "pr": 1275,
+      "git_blob": "a8e1f464ee3a22b3df34c95c841ff00c00ccba94",
+      "path": "analysis/r12_pell_100m_displacement_sieve/verify47.py",
+      "head": "866b67951dffea916d1927203ecb63bc00ecedba",
+      "url": "https://github.com/Samsen879/a303656/blob/866b67951dffea916d1927203ecb63bc00ecedba/analysis/r12_pell_100m_displacement_sieve/verify47.py",
+      "local_path": "sources/1275/verify47.py"
+    },
+    {
+      "pr": 1275,
+      "git_blob": "a623a976cfacff0200aa48924c6d4c7e8252883a",
+      "path": "analysis/r12_pell_100m_displacement_sieve/residues.py",
+      "head": "866b67951dffea916d1927203ecb63bc00ecedba",
+      "url": "https://github.com/Samsen879/a303656/blob/866b67951dffea916d1927203ecb63bc00ecedba/analysis/r12_pell_100m_displacement_sieve/residues.py",
+      "local_path": "sources/1275/residues.py"
+    },
+    {
+      "pr": 1275,
+      "git_blob": "6fb4709af40bf08b2a170525c3290f943b05a76f",
+      "path": "analysis/r12_pell_100m_displacement_sieve/sieve.cpp",
+      "head": "866b67951dffea916d1927203ecb63bc00ecedba",
+      "url": "https://github.com/Samsen879/a303656/blob/866b67951dffea916d1927203ecb63bc00ecedba/analysis/r12_pell_100m_displacement_sieve/sieve.cpp",
+      "local_path": "sources/1275/sieve.cpp"
+    },
+    {
+      "pr": 1278,
+      "git_blob": "3e93e693e8d34cbd16a612565098ec8bfdd11897",
+      "path": "analysis/r12_k57_second_chart_extinction/README.md",
+      "head": "a8063c43bf1d85a4c68d17cf4d82c002b648b210",
+      "url": "https://github.com/Samsen879/a303656/blob/a8063c43bf1d85a4c68d17cf4d82c002b648b210/analysis/r12_k57_second_chart_extinction/README.md",
+      "local_path": "sources/1278/README.md"
+    },
+    {
+      "pr": 1278,
+      "git_blob": "d41abe45edbe08f779f28e7c102dcfb7335876f9",
+      "path": "analysis/r12_k57_second_chart_extinction/verify.py",
+      "head": "a8063c43bf1d85a4c68d17cf4d82c002b648b210",
+      "url": "https://github.com/Samsen879/a303656/blob/a8063c43bf1d85a4c68d17cf4d82c002b648b210/analysis/r12_k57_second_chart_extinction/verify.py",
+      "local_path": "sources/1278/verify.py"
+    },
+    {
+      "pr": 1278,
+      "git_blob": "ad8a858824fcb91d26eca9f659aca3d9ebce5bef",
+      "path": "analysis/r12_k57_second_chart_extinction/second16.py",
+      "head": "a8063c43bf1d85a4c68d17cf4d82c002b648b210",
+      "url": "https://github.com/Samsen879/a303656/blob/a8063c43bf1d85a4c68d17cf4d82c002b648b210/analysis/r12_k57_second_chart_extinction/second16.py",
+      "local_path": "sources/1278/second16.py"
+    },
+    {
+      "pr": 1278,
+      "git_blob": "3596c46f9edb976feb9e51cf2c59fe74b4bc9394",
+      "path": "analysis/r12_k57_second_chart_extinction/second17.py",
+      "head": "a8063c43bf1d85a4c68d17cf4d82c002b648b210",
+      "url": "https://github.com/Samsen879/a303656/blob/a8063c43bf1d85a4c68d17cf4d82c002b648b210/analysis/r12_k57_second_chart_extinction/second17.py",
+      "local_path": "sources/1278/second17.py"
+    },
+    {
+      "pr": 1278,
+      "git_blob": "da966bbcf9ddcc2fc95d32d9687b6b10c1823db8",
+      "path": "analysis/r12_k57_second_chart_extinction/zero_compare.py",
+      "head": "a8063c43bf1d85a4c68d17cf4d82c002b648b210",
+      "url": "https://github.com/Samsen879/a303656/blob/a8063c43bf1d85a4c68d17cf4d82c002b648b210/analysis/r12_k57_second_chart_extinction/zero_compare.py",
+      "local_path": "sources/1278/zero_compare.py"
+    },
+    {
+      "pr": 1278,
+      "git_blob": "1df4a2a185a1bdcf11d93e839b23f7a61f1287ea",
+      "path": "analysis/r12_k57_second_chart_extinction/ZERO-REPLAY.txt",
+      "head": "a8063c43bf1d85a4c68d17cf4d82c002b648b210",
+      "url": "https://github.com/Samsen879/a303656/blob/a8063c43bf1d85a4c68d17cf4d82c002b648b210/analysis/r12_k57_second_chart_extinction/ZERO-REPLAY.txt",
+      "local_path": "sources/1278/ZERO-REPLAY.txt"
+    },
+    {
+      "pr": 1278,
+      "git_blob": "fa65dc0891c53e7a8197006b8223a8f0e7d0719f",
+      "path": "analysis/r12_k57_second_chart_extinction/REPLAY.txt",
+      "head": "a8063c43bf1d85a4c68d17cf4d82c002b648b210",
+      "url": "https://github.com/Samsen879/a303656/blob/a8063c43bf1d85a4c68d17cf4d82c002b648b210/analysis/r12_k57_second_chart_extinction/REPLAY.txt",
+      "local_path": "sources/1278/REPLAY.txt"
+    },
+    {
+      "pr": 1278,
+      "git_blob": "442c2ab9eac75d78100bebd599eccae123bdb0ce",
+      "path": "analysis/r12_k57_second_chart_extinction/SHA256SUMS",
+      "head": "a8063c43bf1d85a4c68d17cf4d82c002b648b210",
+      "url": "https://github.com/Samsen879/a303656/blob/a8063c43bf1d85a4c68d17cf4d82c002b648b210/analysis/r12_k57_second_chart_extinction/SHA256SUMS",
+      "local_path": "sources/1278/SHA256SUMS"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/REPLAY.txt",
+      "local_path": "sources/1278/frozen-1257/REPLAY.txt",
+      "git_blob": "162bac1ef9947b9367050b00688d5aac93138e70",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/REPLAY.txt"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/SHA256SUMS",
+      "local_path": "sources/1278/frozen-1257/SHA256SUMS",
+      "git_blob": "d002c19d586fe7780e49b96fd19b99dfdb89606e",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/SHA256SUMS"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/frozen/771/base205/frozen/LICENSE",
+      "local_path": "sources/1278/frozen-1257/frozen/771/base205/frozen/LICENSE",
+      "git_blob": "c28d96418895568b9e0b609b59fbd0a3426d3c79",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/frozen/771/base205/frozen/LICENSE"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/frozen/771/base205/frozen/final_cpp_canonical.json",
+      "local_path": "sources/1278/frozen-1257/frozen/771/base205/frozen/final_cpp_canonical.json",
+      "git_blob": "bdabf88c71afebf15d5d1afe687163e7bb321a13",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/frozen/771/base205/frozen/final_cpp_canonical.json"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/frozen/771/base205/frozen/ramified.py",
+      "local_path": "sources/1278/frozen-1257/frozen/771/base205/frozen/ramified.py",
+      "git_blob": "02c01b7acf71a29916fcf21407b3e48e46b1e25f",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/frozen/771/base205/frozen/ramified.py"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/frozen/771/base205/replay.py",
+      "local_path": "sources/1278/frozen-1257/frozen/771/base205/replay.py",
+      "git_blob": "4c57415427658f58be4efb616a771a3ba3ca55af",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/frozen/771/base205/replay.py"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/frozen/771/eighth.py",
+      "local_path": "sources/1278/frozen-1257/frozen/771/eighth.py",
+      "git_blob": "3f076f4bb9233be561e00101e32ef5b16414c8cf",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/frozen/771/eighth.py"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/frozen/771/eleventh.py",
+      "local_path": "sources/1278/frozen-1257/frozen/771/eleventh.py",
+      "git_blob": "7f70b12f673a6f34a173f20d387adfe1ea67b904",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/frozen/771/eleventh.py"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/frozen/771/fourteenth.py",
+      "local_path": "sources/1278/frozen-1257/frozen/771/fourteenth.py",
+      "git_blob": "6280e4daa91fff48fbbc2ad431ccbf89c4eeaa42",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/frozen/771/fourteenth.py"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/frozen/771/ninth.py",
+      "local_path": "sources/1278/frozen-1257/frozen/771/ninth.py",
+      "git_blob": "cad0f7681d242d16d6462a3d718e4a0172cf1a2a",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/frozen/771/ninth.py"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/frozen/771/rankzero_seventh.py",
+      "local_path": "sources/1278/frozen-1257/frozen/771/rankzero_seventh.py",
+      "git_blob": "0aafc5845abb28b6088d0bae6bc26bb5a16c791e",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/frozen/771/rankzero_seventh.py"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/frozen/771/rankzero_sixth.py",
+      "local_path": "sources/1278/frozen-1257/frozen/771/rankzero_sixth.py",
+      "git_blob": "657adb3ce7cd789a41e1f42b08ad89c96b9cb801",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/frozen/771/rankzero_sixth.py"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/frozen/771/tenth.py",
+      "local_path": "sources/1278/frozen-1257/frozen/771/tenth.py",
+      "git_blob": "44436e1ebefe5b3e21df1ada378b01460c21a0de",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/frozen/771/tenth.py"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/frozen/771/thirteenth.py",
+      "local_path": "sources/1278/frozen-1257/frozen/771/thirteenth.py",
+      "git_blob": "73f075b2d6a5a4140fd57f5d546f30cd480e8240",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/frozen/771/thirteenth.py"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/frozen/771/twelfth.py",
+      "local_path": "sources/1278/frozen-1257/frozen/771/twelfth.py",
+      "git_blob": "7f8f5747cb270c6bcbd64f706010236744e6b2cb",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/frozen/771/twelfth.py"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/frozen/family16_child.py",
+      "local_path": "sources/1278/frozen-1257/frozen/family16_child.py",
+      "git_blob": "ce3a8d682394fb25331680c16eb62b2eeb27e717",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/frozen/family16_child.py"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/frozen/raw_k51.py",
+      "local_path": "sources/1278/frozen-1257/frozen/raw_k51.py",
+      "git_blob": "3e98b667f3f8989df3708614ccddc61d318e8967",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/frozen/raw_k51.py"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/frozen/replay9_p15.py",
+      "local_path": "sources/1278/frozen-1257/frozen/replay9_p15.py",
+      "git_blob": "5e620d2e8cdeb65596b9f794338a175eef16c35f",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/frozen/replay9_p15.py"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/frozen/replay9_p16.py",
+      "local_path": "sources/1278/frozen-1257/frozen/replay9_p16.py",
+      "git_blob": "416406bc95281a79ab5ce71d9963b79aaab31929",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/frozen/replay9_p16.py"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/source16.py",
+      "local_path": "sources/1278/frozen-1257/source16.py",
+      "git_blob": "2a553571340f528fd9b3061f6e480d8c32f879e1",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/source16.py"
+    },
+    {
+      "pr": 1257,
+      "head": "5ca006afa733aeb48bb4d1990635299043b100a7",
+      "path": "analysis/r12_k57_first_chart_ordinary/source17.py",
+      "local_path": "sources/1278/frozen-1257/source17.py",
+      "git_blob": "5d4d097b6cfe3cf3af3ff8eea136d8276be6f085",
+      "url": "https://github.com/Samsen879/a303656/blob/5ca006afa733aeb48bb4d1990635299043b100a7/analysis/r12_k57_first_chart_ordinary/source17.py"
+    }
+  ]
+}

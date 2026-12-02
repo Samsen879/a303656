@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "timeout",
+    "420s",
+    "python3",
+    "-u",
+    "-B",
+    "sources/1185/two_buckets.py",
+    "sources/367/replay.py",
+    "sources/1174/refine.py"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 152.908999,
+  "stdout": {
+    "path": "receipts/1185-full.stdout",
+    "sha256": "836831446da8895b1f31b1e38be7b0bf53fffcf17361c64221d9ff24b406cb28"
+  },
+  "stderr": {
+    "path": "receipts/1185-full.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "wave": 287,
+  "local_for": 787,
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "priority_prs": [367, 356, 693, "765–774"],
+  "source_heads": {
+    "2214": "538f323a0cb45a67421905ebdae3b4b61383e5e6",
+    "2219": "829974319f71a3ece53c681ed93c103d74a78942",
+    "2342": "44805280456228a4caa32824da7bd8452514b7ab",
+    "2368": "a3a3fc37d5f402485d992be8f14a7edbeb44bc04",
+    "2372": "a17026663ac32f18791708419014479e58e0cc7e"
+  },
+  "other_provenance_only": {
+    "2377": "65e4db52972d113e712adf074f79ff0a909829a3",
+    "2381": "3c992de2406662dcf2d19ffd60b5bdd313a8939d"
+  },
+  "tails_at_1e24": {
+    "clock_only_independent": 1775069970,
+    "four_supplied": 1635120103,
+    "four_independent": 1634410760,
+    "ten_supplied": 1577360025,
+    "ten_independent": 1577614992,
+    "includes_retained_prime_powers": true
+  },
+  "strict_caps_s65": {
+    "four_plain_split5": "224.202272783652",
+    "four_split5_parity": "224.202258360072",
+    "four_split17": "224.202249816270",
+    "ten_plain_split5": "224.202265141692",
+    "ten_split5_parity": "224.202250718111",
+    "ten_split17": "224.202242748242"
+  },
+  "all_real_minimum": "2^(2^65)",
+  "physical_denominator": "floor(2X)-floor(X)",
+  "known_later_tighter": {"pr": 2219, "s": 69, "strict_ppm": "224.202035273588"},
+  "asymptotic_pr": 2060,
+  "open": ["s=64", "literal rank-7 C/T", "H91 tenth", "critical every-window Boolean lower bound", "global zero rate"],
+  "remote_writes": false
+}

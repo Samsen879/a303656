@@ -1,0 +1,23 @@
+{
+  "id": "floor-sum-1299",
+  "argv": [
+    "timeout",
+    "90",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "verify.py"
+  ],
+  "cwd": "sources/1299",
+  "wall_seconds": 19.510602,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/floor-sum-1299.stdout",
+    "sha256": "631afebd52ae9675ed45a3c465efd10c0907b124b3ad10705bfc7810d1d090e1"
+  },
+  "stderr": {
+    "path": "receipts/floor-sum-1299.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

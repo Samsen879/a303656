@@ -1,0 +1,293 @@
+{
+  "audited_heads": [
+    {
+      "number": 1983,
+      "head_sha": "253ea0fdef76804baf745bed3e18c347d3aa2cff",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1984,
+      "head_sha": "cdf42348daea86b7df8df39639d03b82d6784955",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1987,
+      "head_sha": "15a0d65fac6b1218209e25d0064e7049b26a5916",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1989,
+      "head_sha": "2e7f93fad20969dc85a2a169f03ddba7ab3b3a8f",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "base": 1971,
+      "head": 1983,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "base": 1978,
+      "head": 1983,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "base": 1944,
+      "head": 1984,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 4
+    },
+    {
+      "base": 1982,
+      "head": 1984,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 4
+    },
+    {
+      "base": 1974,
+      "head": 1984,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 4
+    },
+    {
+      "base": 1984,
+      "head": 1987,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 3
+    },
+    {
+      "base": 1985,
+      "head": 1989,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "base": 1981,
+      "head": 1989,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 3
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417"
+    },
+    {
+      "pr": 1971,
+      "head": "6dc2321aa21d3f65321e243f4560d0eb80e5f79d"
+    },
+    {
+      "pr": 1974,
+      "head": "17fe87ff2486b51b1cf2815649f039877b4f2248"
+    },
+    {
+      "pr": 1978,
+      "head": "9b86e7fe277185a3109d07d5c9d83c8c6188a48d"
+    },
+    {
+      "pr": 1981,
+      "head": "a94ccbec67d73490110c2546029a27f6016febf1"
+    },
+    {
+      "pr": 1982,
+      "head": "6c1d3b1844d3346d795bbf80a2b1f2202c5bfcad"
+    },
+    {
+      "pr": 1985,
+      "head": "b288d384b1d82e279a2ae1b20c078a266111a84a"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "proof_edges": [
+    [
+      1944,
+      1984,
+      "designated rational Kummer word and literal odd coordinate"
+    ],
+    [
+      1984,
+      1987,
+      "split-prime norm principle and undeformed all-depth obstruction"
+    ],
+    [
+      1985,
+      1989,
+      "effective fixed-denominator predecessor and Pell norm reduction"
+    ]
+  ],
+  "fixed_input_edges": [
+    [
+      1944,
+      1984,
+      "vendored literal corestriction data"
+    ],
+    [
+      1944,
+      1987,
+      "literal G and J coefficients"
+    ]
+  ],
+  "comparison_edges": [
+    [
+      1971,
+      1983,
+      "two-row fixed anchor, exact common U digest"
+    ],
+    [
+      1978,
+      1983,
+      "earlier exact exchange restriction with a fixed minus divisor and reads"
+    ],
+    [
+      1974,
+      1984,
+      "discriminant local machinery unnecessary at 7"
+    ],
+    [
+      1982,
+      1984,
+      "finite split-word panel versus all-good-split condition"
+    ],
+    [
+      1981,
+      1989,
+      "fixed-anchor finite result versus uniform denominator exclusion"
+    ]
+  ],
+  "results": {
+    "1983": {
+      "status": "pinned_and_independent_full_fixture_pass",
+      "height": "25+B^2 < 25+U^2 <= 2*(25+B^2)",
+      "three_rows": [
+        [
+          480404379,
+          [
+            73,
+            53,
+            5301533
+          ]
+        ],
+        [
+          1038762907,
+          [
+            29,
+            53,
+            5301533
+          ]
+        ],
+        [
+          4291840475,
+          [
+            29,
+            53,
+            956353
+          ]
+        ],
+        [
+          4155156891,
+          [
+            29,
+            53,
+            956353
+          ]
+        ]
+      ],
+      "two_row_controls": [
+        3882827227,
+        2839633499
+      ],
+      "per_target_row_reads": 49,
+      "per_target_inert_reads": 42
+    },
+    "1984": {
+      "status": "proof_and_replay_passed",
+      "chart": "monic irreducible X^7-k, designated class, all rational k",
+      "odd_support_resultant_square": true,
+      "surviving_7_adic_ordinate_necessary_residues": [
+        1,
+        3,
+        4
+      ],
+      "sextic_norm_residues": [
+        6,
+        5,
+        5
+      ],
+      "global_original_class": "open"
+    },
+    "1987": {
+      "status": "proof_and_replay_passed_with_explicit_coprimality_bridge",
+      "chart": "irreducible X^7+7a(X-t)+7b(X-t)^2-k, a,b in Q intersect Z7",
+      "ramified_component_degrees": [
+        7,
+        6,
+        5,
+        4
+      ],
+      "coefficient_controls": 147,
+      "general_norm_ratio_scope": "monic squarefree rational support coprime to H, realizing designated full word",
+      "text_clarification": "State the G irreducibility degree argument (already replayed) before using the norm-ratio criterion; G(t) has v7=2."
+    },
+    "1989": {
+      "status": "proof_and_replay_passed",
+      "condition": "2^78 b^4 (log n)^3 > n necessary for each anchored square",
+      "excluded_fixed_denominator_through": "10^49",
+      "excluded_growing_denominator": "n^(43/200)",
+      "exceptional_squareclasses": [
+        1,
+        10
+      ],
+      "unanchored": "open"
+    }
+  }
+}

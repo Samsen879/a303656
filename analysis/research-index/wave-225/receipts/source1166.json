@@ -1,0 +1,20 @@
+{
+  "id": "source1166",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1166/verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.037067,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/source1166.stdout",
+    "sha256": "ff9cf5806501843a7155d6c91b1f152db598ff975634a57a81018189f6e1ffd4"
+  },
+  "stderr": {
+    "path": "receipts/source1166.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

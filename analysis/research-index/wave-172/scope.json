@@ -1,0 +1,187 @@
+{
+  "wave": 172,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "results": {
+    "1811": {
+      "head": "228a46e38da647ffcd60c325fa28f307298f5519",
+      "status": "complete independent local replay of frozen --order; alternate integer indices verified",
+      "order_replay_seconds": 48.372433,
+      "order_replay_exit": 0,
+      "bound": 67108864,
+      "counts": [
+        247188,
+        247010
+      ],
+      "hits": [
+        0,
+        0
+      ],
+      "ladders": [
+        15,
+        15
+      ],
+      "original_factors": [
+        1093,
+        353,
+        3557,
+        2956614893
+      ],
+      "union_index": 750980182568
+    },
+    "1813": {
+      "head": "b25d2783289f3dbdfbe8d26ceb76c4ec47ac45d1",
+      "status": "verified affine nonzero resultants and literal doubling/tripling gcd; factor-2 exponent correction in proof prose",
+      "literal_gcds": [
+        1,
+        1
+      ],
+      "proof_correction": "Inverting a trace root gives root-of-unity exponent 2(c±a), not c±a; outcome unchanged."
+    },
+    "1814": {
+      "head": "b502b67fbb540b99115a9829433fc207cced6870",
+      "status": "verified split-prime weighted tilt, strict low-mass savings and matching conditional mass band",
+      "low_cap": "L",
+      "strict_saving": "1/16",
+      "band_power": "2 log 2",
+      "missed_actual_low_K": [
+        2,
+        3
+      ],
+      "open": [
+        "unweighted natural-order bound",
+        "signed pair average"
+      ]
+    }
+  },
+  "dependency_edges": [
+    {
+      "from": 1813,
+      "to": 1717,
+      "head": "c972c9a8812e44acecabd4c681f4ed5fe4a4e1c4",
+      "kind": "fixed replay input",
+      "scope": "protected arithmetic"
+    },
+    {
+      "from": 1813,
+      "to": 1751,
+      "head": "187533823b2f02b30b00e483fdbb379cc853268b",
+      "kind": "mathematical",
+      "scope": "literal W"
+    },
+    {
+      "from": 1813,
+      "to": 1791,
+      "head": "53eadbfe6d0d6a59ab72b6b17abf3dafde4fba6d",
+      "kind": "mathematical",
+      "scope": "Pell trace precedent"
+    },
+    {
+      "from": 1813,
+      "to": 1806,
+      "head": "7cd8163051f78d93335b804e66ce759b161127cb",
+      "kind": "mathematical",
+      "scope": "504821 smooth boundary"
+    },
+    {
+      "from": 1814,
+      "to": 1803,
+      "head": "4f17ee4b0f01211a51c824c094e6d7d59d176dd2",
+      "kind": "mathematical",
+      "scope": "corrected Henriot upper bound"
+    },
+    {
+      "from": 1814,
+      "to": 1810,
+      "head": "4ff5ba8ad8f1c61d34d16da545048a3d1634cea9",
+      "kind": "mathematical",
+      "scope": "actual native representation mass"
+    },
+    {
+      "from": 1811,
+      "to": 1752,
+      "head": "9a6f7d7665ea681de825aea0478210932127aae9",
+      "kind": "mathematical",
+      "scope": "quartic support"
+    },
+    {
+      "from": 1811,
+      "to": 1756,
+      "head": "46ab8792948322cdea3e8b45e789dd320ae1bf2c",
+      "kind": "mathematical",
+      "scope": "known literal factor"
+    },
+    {
+      "from": 1811,
+      "to": 1784,
+      "head": "6d1c3ec70568ef0290b3536e747bd16bafd7be3a",
+      "kind": "mathematical",
+      "scope": "literal rho placement"
+    },
+    {
+      "from": 1811,
+      "to": 1804,
+      "head": "0943b5fba0a6b525801e6f917ea7fc30675fcd54",
+      "kind": "mathematical",
+      "scope": "height cutoff and actual candidate factor requirement"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "prs": [
+        1806,
+        1813
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1810,
+        1814
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "prs": [
+        1804,
+        1811
+      ],
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "retained_asymptotic": {
+    "pr": 1529,
+    "caps_ppm_overall_fixed": [
+      "224.202027299178",
+      "226.886965867679"
+    ]
+  },
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": [
+      "225.002196400802",
+      "226.887315867680",
+      "224.202377299180"
+    ]
+  },
+  "literal_rank7_C": "UNKNOWN",
+  "frozen_H91": {
+    "positives": 9,
+    "negatives": 47,
+    "e73": "replayed"
+  }
+}

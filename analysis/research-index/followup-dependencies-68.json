@@ -1,0 +1,21 @@
+{
+  "previous": "followup-dependencies-67.json",
+  "edges": [
+    {
+      "from": 1279,
+      "to": 1282,
+      "kind": "zero-event small mass converted to necessary remaining-core state complexity"
+    },
+    {
+      "from": 1282,
+      "to": 1284,
+      "kind": "always superpolynomial exact retained CRT core for this peel class"
+    },
+    {
+      "from": 1281,
+      "to": 1285,
+      "kind": "class relation excludes denominator 5"
+    }
+  ],
+  "not_git_ancestry": true
+}

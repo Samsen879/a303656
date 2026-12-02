@@ -1,0 +1,19 @@
+{
+  "id": "pr-1944-finite",
+  "argv": [
+    "python3",
+    "-B",
+    "sources/1944/rank7_theta_good_reduction.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.128979,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1944-finite.stdout",
+    "sha256": "5a22b7afb9f823eb91802bb43753ca8f194ccd5333a81eeeb14a1a640d26c8f8"
+  },
+  "stderr": {
+    "path": "receipts/pr-1944-finite.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

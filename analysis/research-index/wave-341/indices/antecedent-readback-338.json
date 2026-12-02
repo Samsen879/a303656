@@ -1,0 +1,98 @@
+[
+  {
+    "number": 2690,
+    "title": "Improve the actual 79-million onset cap using rank-sensitive prefix repricing",
+    "head_sha": "861f2a00b58cdc32c7c99a04b51c533883082562",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Root cold exact runs verify safe 66.5815743233922120% at the same actual onset. The old directed rank increments receive one replaced rebate, not an additional independent rebate; the two genuine period/transient negative controls are checked. Earlier physical endpoints and baseline definitions preserved, and existing later bounds remain. Draft only."
+  },
+  {
+    "number": 2671,
+    "title": "Certify the native 727 clock with overlapping quotient periods",
+    "head_sha": "316f0e4eb5443ab9b32cf3f19d9f6ee527dd1540",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Root cold replay and sealed receipt are byte-identical, with component count and original-label count in sync. Actual 223/727 shared quotient factor gives compatible and incompatible rows and refutes a marginal product shortcut. Eight-gate limit 3294472486645412593127/8634721927602497126400 is an exponent-rectangle result only. Frozen base after #2663, small draft."
+  },
+  {
+    "number": 2665,
+    "title": "Close D13 fixed-U block (769,35) with 96 exact native products",
+    "head_sha": "01fb2867484be2764a09c1cc99ae95222a9e437a",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Root all-window direct integer-product recomputation and four old-engine full-window comparisons passed. All literal signed phases and endpoints retained, with 400,873,832 tagged modular addresses distinct from 7,981,288,411 ledger addresses removed. Five pairs remain open. Byte-pinned compressed exact window receipts. Frozen base, draft only."
+  },
+  {
+    "number": 2669,
+    "title": "Close D13 fixed-U block (289,31) by two full CRT product paths",
+    "head_sha": "16d73dcd852df4c1f3e426282439e6ebf032f69c",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Both cold exact engines agree at all 48 native windows including six signed phases, actual endpoints and original controls. Exact prefilter visits 77,632,734 and product addresses 238,992 are distinct from the original ledger reduction; four actual pairs remain open. Draft only."
+  },
+  {
+    "number": 2674,
+    "title": "Close D13 fixed-U block (769,30) after double replay of 24 windows",
+    "head_sha": "7597b17e70d8cf484def8a6350433928854a27ee",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Original j=1,2,3 phases and true finite endpoints. Two complete CRT enumerations and independent accumulation agree in every window; actual ledger decrease is 48,331,135,373, not the 247,992,251 filter visits or 271,772 modular product addresses. Three true pairs remain. Draft only."
+  },
+  {
+    "number": 2677,
+    "title": "Close D13 fixed-U block (769,29) after double replay of 24 windows",
+    "head_sha": "b445011361f50e2adc16143e179179281ffcaf9e",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Both exact CRT orientations and independent accumulators agreed in all 24 original windows. Preserve all actual heights, endpoints, original seven-row positives and qp3 nonsquare controls. Ledger reduction is 111,738,037,746; this branch brings the then-open count to two pairs. Frozen-base draft only."
+  },
+  {
+    "number": 2681,
+    "title": "Close D13 fixed-U pair (193,30) with two exact residue paths",
+    "head_sha": "535a47a7d7e439d4e5a601897789b39cac54c1a0",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Independent root cold replay of all 24 raw windows, 1084493 actual product entries and both native control sets. Ledger decrease 192573280318 leaves the one still-open true pair (17,31), not all of D13. Draft only."
+  },
+  {
+    "number": 2672,
+    "title": "Move the strict whole-window onset to 98 million using weighted heat-kernel unfolding",
+    "head_sha": "1ec18f91187a5dcb67614612e64a34e0ce55e50a",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Uses the exact congruence heat-kernel row sum with multiplicities. Actual weighted AP main term is unchanged and the nonconstant term pays square root of the congruence index. Root numeric replay verifies both strict ceilings; safe under 70.370% from 2^98000000, tighter later caps kept. The two original endpoints and integer denominator are retained. Not a conjecture proof. Frozen base, draft only."
+  },
+  {
+    "number": 2664,
+    "title": "Move the actual whole-window onset earlier with a first-cycle refund",
+    "head_sha": "e0a5681e04816f913dc3b4d0830bcee3dbdee4c3",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Pure mathematics. The exact capped Fourier transfer now uses genuine first/completed cycles at the retained base-5 conductors rather than assuming every cycle complete. Root replay of both strict scalers passed. Safe 51.6158409832937872% applies from 2^125000000, and the earlier published tighter caps still take over at their later endpoints. Uniform onset-freezing justification and actual first-cycle control included. Not a conjecture solution; draft on frozen base."
+  },
+  {
+    "number": 2675,
+    "title": "Formalize exact finite valuation-shell and endpoint counts",
+    "head_sha": "29904fcc6a5617ee62c13419316db8863f382c44",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Cold root Lean 4.28.0 Std kernel replay passed for compatible digit lifts, full and partial half-open quotient windows, cap conditions and Taylor integration. Positive control 6/2/1 and exact endpoint/zero countercontrols retained. No infinite-grid or sequence-density claim. Draft only."
+  },
+  {
+    "number": 2684,
+    "title": "Formalize finite periodic truncation over certified root fibers",
+    "head_sha": "bcd7c3ab45ba8a0fbe691d253d06c405e8b855f9",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Cold Lean 4.28.0 Std pass and exact 3/4/1 sharp control with both endpoints. The zero-cap witness is handled rather than discarded. This is a finite tool, no inferred sequence density. Frozen-base draft."
+  },
+  {
+    "number": 2676,
+    "title": "Reach the earlier true window onset with signed residue-progression transfer",
+    "head_sha": "577032f38c4c11a93346d8f1514890f5564d2a72",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Both strict root scaler runs passed, with safe cap 93.8276768130129418% from 2^79000000. The useful method is the uniform harmonic bound for summing primitive Gaussian modes along actual signed-weight residue classes, with full Q/Q_I and both exact endpoints. This weaker cap does not replace stronger later bounds. Frozen-base draft only."
+  }
+]

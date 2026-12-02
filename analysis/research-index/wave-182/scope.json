@@ -1,0 +1,319 @@
+{
+  "audited_heads": [
+    {
+      "number": 1858,
+      "head_sha": "a985eab72b172805fbdd35d9d0d0b3565bf18d5f",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1859,
+      "head_sha": "7bc52bcf9fdad25b615e630f7bc6bb692a31c615",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1856,
+      "head_sha": "b4c60411ffcc8c9efc45d05c11eb9231d540f682",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1817,
+      "head": "8c209a445b3770c64c4413b9a0d89ef1b345df41",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "Rank 7: two exact literal square-norm lattice exclusions",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "pr": 1760,
+      "head": "b45635ee67324913df9a413d5e3c5f41344772e9",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "Certify the literal 832-bit rank-7 companion N by exact ECPP",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "pr": 1854,
+      "head": "5e06891cca6e45c509b5d289a1da9252cdc63b32",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "Extend the frozen H91 squarefree-kernel prime certificate to 578692",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "pr": 1847,
+      "head": "eabf32eab66164c91675a65b58545accd99f0014",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "Bound every frozen H91 squarefree kernel via a constant Pell norm",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "pr": 1853,
+      "head": "834effd77f44fb339eb9fb274539a4ee5b7c8956",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "Detect genuine native false/false mass with a signed endpoint test",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "pr": 1827,
+      "head": "a6a958165f17f4af568c47024d3010d37c24b3f8",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "Native κ: conditional true low-K Gram upper budget and zero-rate gap",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "pr": 1845,
+      "head": "bef4258d50a3189662efe5081425b7cf0ba04409",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "Bound the entire true-axis single-mark subtraction budget",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "pr": 1860,
+      "head": "8082dea8053018007bce685007710a69f235c079",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "Transfer true native κ mixed moments beyond the square-root conductor range",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "pr": 1839,
+      "head": "1598f1a437cbf7583ee2f857e8993db79c812941",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "Uniform rational-slope height cutoff for frozen H91 Pell covers",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "pr": 1830,
+      "head": "de991e477d96f30f94d581717be2d3f4989801a0",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "H91: any fixed rational norm cover can meet only finitely many frozen exponents",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "pr": 1826,
+      "head": "37cc74d7efb4625b21ebbc62e2f78c91581e2870",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "title": "Fano Xi: exact joint clock-omission frontier and conditional infinite exclusion",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0",
+      "title": "Native κ: one Gaussian direction sieve gives natural-order true low-K pair support",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true
+    }
+  ],
+  "git_comparisons": [
+    {
+      "pr": 1858,
+      "dependency": 1854,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 3
+    },
+    {
+      "pr": 1859,
+      "dependency": 1760,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 3
+    },
+    {
+      "pr": 1859,
+      "dependency": 1817,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 4
+    },
+    {
+      "pr": 1856,
+      "dependency": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1856,
+      "dependency": 1853,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1856,
+      "dependency": 1827,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "edges": {
+    "1858": {
+      "fixed_replay_input": [
+        1854
+      ],
+      "proof_predecessor": [
+        1854
+      ],
+      "separate_total_size_theorem": [
+        1847
+      ]
+    },
+    "1859": {
+      "fixed_replay_input": [
+        1760
+      ],
+      "arithmetic_input": [
+        1760
+      ],
+      "bounded_predecessor": [
+        1817
+      ],
+      "published_theorem": "Fouvry–Klüners, Lemma 8 and Proposition 5"
+    },
+    "1856": {
+      "fixed_normalization_reading": [
+        1827
+      ],
+      "native_domain": [
+        1819
+      ],
+      "original_cutoff_comparison": [
+        1853
+      ],
+      "analytical_background": [
+        1827,
+        1845
+      ]
+    }
+  },
+  "results": {
+    "1858": {
+      "status": "full independent replay and proof audit",
+      "rows_including_mod5_anchor": 769,
+      "active_split_primes": 768,
+      "columns": [
+        4928,
+        2800,
+        2801
+      ],
+      "old_ranks": [
+        767,
+        768
+      ],
+      "extended_ranks": [
+        768,
+        768
+      ],
+      "dependencies": [
+        [
+          578581,
+          408,
+          0
+        ],
+        [
+          578693,
+          378,
+          1
+        ]
+      ],
+      "new_column_dependency_reads": [
+        0,
+        1
+      ],
+      "new_column": 26957863112990890544619927881,
+      "support_threshold_strict": 578693,
+      "conditional_on_W_two_squares": true,
+      "period": 144673,
+      "addresses": [
+        44417,
+        109817
+      ],
+      "published_mask_sha256": "31b63c43ab58363a2c83448a0f976f808996f8b614fb9083d0eac47f019f9b8a",
+      "extended_mask_sha256": "11bf6bca0b2491dda23a69723c6c298a4c2d37a019123aeacc991027d5ccb6e6"
+    },
+    "1859": {
+      "status": "proof audit, ECPP replay and independent control",
+      "negative_integral_pell": "excluded at all heights",
+      "literal_quartic_signs_conditional": [
+        -1,
+        1
+      ],
+      "positive_extraction_fails_iff": "C a^2 - N b^2 = 1 has positive integer solution",
+      "positive_equation": "open",
+      "C_and_T": "UNKNOWN"
+    },
+    "1856": {
+      "status": "uniform lower-order proof audited and independent finite endpoints replayed",
+      "physical_cells_mod216": [
+        71,
+        179
+      ],
+      "valuation_marks": [
+        1,
+        1
+      ],
+      "p_log_power_band": [
+        2,
+        3
+      ],
+      "q_X_power_band": [
+        "3/25",
+        "4/25"
+      ],
+      "scale": "C_hM T log(log X)/(log X)^2",
+      "main_order_deduction": "open",
+      "global_update": false
+    }
+  },
+  "backlog": [
+    1860,
+    1839,
+    1830,
+    1826
+  ]
+}

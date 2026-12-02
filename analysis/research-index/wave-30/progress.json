@@ -1,0 +1,217 @@
+{
+  "wave": 30,
+  "status_dimensions": {
+    "replay": "独立重跑与固定回执可同时存在，按所覆盖的环节定",
+    "logic": "已证明、有限范围、带条件与开放"
+  },
+  "priority": [
+    {
+      "pr": 367,
+      "claim_class": "proved_asymptotic_upper_bound",
+      "scope": "真整数 X<n≤2X；逐格分母为该固定模216格内整数数",
+      "denominator": 1000000000000000000,
+      "numerators": [
+        224885250841757,
+        227577731963248
+      ],
+      "worst_slices": [
+        23,
+        131
+      ],
+      "verification": {
+        "independent_rerun": "Wave26 两套数值、逆矩、完整尾；本轮重算最终舍入",
+        "fixed_input": "Wave26 固定解析转移"
+      },
+      "open": "无有效有限阈值；零密度、极限和点态未定"
+    },
+    {
+      "pr": 356,
+      "claim_class": "finite_certificate",
+      "scope": "固定 S67+223；五百万以内模 p 或 p² 逐素数物理行、全部36相位的模7/19目标",
+      "physical": [
+        348499,
+        348511
+      ],
+      "corners": 4788,
+      "sign": "共同 5/29",
+      "conditions": "翼为 q>101、p<2q^(e+1) 的任意有限请求",
+      "verification": {
+        "independent_rerun": "初轮+Wave02 全36相位；Wave27 驱动物理行重建；本轮只复算总数"
+      },
+      "open": "12缺行、全部惯性行、指定高度及真整数范数"
+    },
+    {
+      "pr": 693,
+      "claim_class": "fixed_seed_finite_certificate",
+      "scope": "index 76、twist=1、x0=1、原四标签，全部 mod121 父点",
+      "parents": 19487171,
+      "first_empty_modulus_power": 11,
+      "verification": {
+        "independent_rerun": "Wave02 完整合并；Wave22–25 实跑分片和 #345 原账本重建",
+        "fixed_input": "#345 原121行输入；本轮只复验其统计和 canonical 摘要"
+      },
+      "open": "其他种子、所有 gauge 和整数 Gram"
+    },
+    {
+      "pr": 1040,
+      "claim_class": "fixed_gauge_finite_certificate",
+      "scope": "index14、j=9、twist=1、x0=1，K9 全十一键",
+      "p14_per_key": 864040333574268170839705887938941208893311,
+      "p14_total": 9504443669316949879236764767328353297826421,
+      "p15_points": {
+        "key": 4,
+        "children": [
+          0,
+          161051
+        ],
+        "evidence_pr": 1035
+      },
+      "verification": {
+        "independent_rerun": "Wave29 原33行六点和合并；本轮仅再次合并",
+        "fixed_receipt": "完整稠密账本及逐键摘要"
+      },
+      "open": "K9全族p15，整数Gram"
+    },
+    {
+      "pr": 1049,
+      "claim_class": "fixed_gauge_partial_count",
+      "scope": "同一 index14/j9 gauge，K5(0) 的四个祖系；低缓存读器十键 i≠8",
+      "new_charts": 33,
+      "covered_p13_live_charts": 44,
+      "total_p13_live_charts": 211,
+      "p14_new": 92738041598612017907020058810662360083,
+      "p14_subtotal": 123650722131482690542693411747549813444,
+      "remaining_charts": 167,
+      "verification": {
+        "independent_rerun": "Wave30 两个原33行点、33图账本摘要及权重求和",
+        "fixed_receipt": "全33图低缓存和高精度密集证据"
+      },
+      "open": "余167图、K5全集p14、全键p15"
+    },
+    {
+      "pr": 1051,
+      "claim_class": "literal_rank7_finite_exclusion",
+      "scope": "原 N=441·39929·C；h=83 两根类完整闭区间；有表示才推出各坐标 v5≤82",
+      "depth": 83,
+      "addresses": 592282301711,
+      "exact_checks": 2844727,
+      "solutions": 0,
+      "verification": {
+        "independent_rerun": "Wave30 原 N、双根、两闭区间、组周期、各8192项短原式与改 N 正控",
+        "fixed_receipt": "发布端两类全扫描 0 解，整轮未重跑"
+      },
+      "open": "更低深度与原 C 可表示性 UNKNOWN"
+    }
+  ],
+  "original_765_to_774": [
+    {
+      "pr": 765,
+      "claim_class": "proved",
+      "scope": "共享 Gaussian 对角图构造同目标的三个原始整数平方和和无限四次族，保留六处标记。",
+      "result": "因子 1591；首点 H<n₀<10^84·9^C<H²，H=3^C+5^C。",
+      "open": "普通高度三重目标开放。",
+      "verification": "historical_independent_controls"
+    },
+    {
+      "pr": 766,
+      "claim_class": "proved",
+      "scope": "受保护的第一 Pell-29 实际指数类，同一目标用亏格一选参同时给 +9,+16。",
+      "result": "八项 {0,5,9,16,17,18,26,29}，47 负门，2t+73≡17108403 (mod 4259²)。",
+      "open": "原 Pell-250 九正族的第十项开放。",
+      "verification": "historical_independent_controls"
+    },
+    {
+      "pr": 767,
+      "claim_class": "proved",
+      "scope": "B=4,220，固定 a≡B (mod 432) 的 mod 432·343 子单元；重复标签计重。对 log(X)·E(T²)/|Λ|² 取 limsup。",
+      "result": "相对相同架构只读单根的筛，上界常数至少降 (2/a★)·234/527725；两个子单元联合 11/31 一阶事件 436/76725。",
+      "open": "全局例外率及 #553 原归一化上界仍由各自链给出。",
+      "verification": "historical_independent_controls"
+    },
+    {
+      "pr": 768,
+      "claim_class": "proved",
+      "scope": "本原移动方向给同目标两个早标签实际范数，保留六处标记。",
+      "result": "H<n<2H，且 n−H<10^28·5^(C/2)·3^(C/4)；第三余量有确切两平方条件和一组奇 23 赋值否决。",
+      "open": "通过 23 的局部正控尚未给第三范数。",
+      "verification": "historical_independent_controls"
+    },
+    {
+      "pr": 769,
+      "claim_class": "proved",
+      "scope": "原 #553 切片 4 mod 216、每对一个 mod 432 活跃纤维、同支持的完整奇赋值局部均值饱和。",
+      "result": "同一主常数 πℋ/32；真实端点误差 O(X/log⁸X)，每对原生计数。",
+      "open": "同支持更小的真实首项需要额外有符号端点估计。",
+      "verification": "historical_independent_controls"
+    },
+    {
+      "pr": 770,
+      "claim_class": "proved",
+      "scope": "旧 Pell-29 相位整类排除 +13；新实指数类去掉 23、43、59 三个阻断，仍保八正、47 负门、原 e=73。",
+      "result": "+4、+13 同目标正控 t=444365752646088000，属于筛外，t+36 为范数且 e=73 余数错误。",
+      "open": "新类 +13 及 +4 仍待判定。",
+      "verification": "historical_independent_controls"
+    },
+    {
+      "pr": 771,
+      "claim_class": "finite",
+      "scope": "index 12 模 121 三个 thin 父球 α=(8,5+2j,j,0)，j=0,1,6，原 33 行。",
+      "result": "每球 4·11^29 个 mod 11^14 根，合计 19035711566057898892973240458692。",
+      "open": "其余 11 个父球另审；#779 另报这三个父球在 11^15 灭绝。",
+      "verification": "historical_full_thin_census_and_wave29_raw"
+    },
+    {
+      "pr": 772,
+      "claim_class": "proved",
+      "scope": "原直接 norm-one 有理参数族，统一 +9,+16 与统一 +4 或 +13 互斥。",
+      "result": "两个 2-同源下降均 rank 0；新受保护 Pell-29 类 +1、+20 分别由 31、47 精确赋值 1 排除。",
+      "open": "隔离整数与移动参数仍开放；+4、+13 未定。",
+      "verification": "historical_independent_controls"
+    },
+    {
+      "pr": 773,
+      "claim_class": "proved",
+      "scope": "原 #553 有序对固定 7、11 单素数支持，真实端点周期 5929；归一化端点为 (U−U_CRT)/M_X²→ℰ(r)/32。",
+      "result": "r=1 的 ℰ∈(−0.0985512,−0.0985510)；r=2 的 ℰ∈(0.0203722,0.0203724)。X=2561760 的有限上界 1249478→1249459。",
+      "open": "端点收益阶 O(log X/X)，全硬截止未投影余项仍开放。",
+      "verification": "historical_independent_controls"
+    },
+    {
+      "pr": 774,
+      "claim_class": "proved",
+      "scope": "另一条本原方向的完整整数三重目标和无限族；固定 k,s 下因子乘积、奇偶、原同余和因子和窗口给精确充要条件。",
+      "result": "因子 45086，s=491678100994，H<n<10^30·3^(2(K+U))；该固定 s 无 n≤2H。",
+      "open": "普通高度三重目标需可增长方向满足短窗与六处同余。",
+      "verification": "historical_independent_controls"
+    }
+  ],
+  "conditional": [
+    {
+      "id": "P-007",
+      "category": "conditional",
+      "implication": "HC-A + HC-LT => o(X) actual exceptions",
+      "open": "完整幸存者下尾 HC-LT 未成立",
+      "path": "docs/THEOREM_INDEX.md"
+    },
+    {
+      "id": "C-001",
+      "category": "conditional",
+      "implication": "explicit fixed CRW(Q,E) => explicit finite reduction",
+      "open": "无已知适用的固定参数 Q,E",
+      "path": "docs/THEOREM_INDEX.md"
+    }
+  ],
+  "additional_open": [
+    "原三个幂标签在普通高度保持六标记的整数三元组",
+    "原保护 Pell-250 同族第十个正项",
+    "实际 Boolean 的完整有符号 Type II 主项/误差",
+    "#771 和 index14 两 gauge 一般桥接等价未建立"
+  ],
+  "wave_links": {
+    "25": "../wave-25/README.md",
+    "26": "../wave-26/README.md",
+    "27": "../wave-27/README.md",
+    "28": "../wave-28/README.md",
+    "29": "../wave-29/README.md"
+  }
+}

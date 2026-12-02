@@ -1,0 +1,260 @@
+{
+  "audited_heads": [
+    {
+      "number": 1823,
+      "head_sha": "81480a9bbe181cfd8256dfaab19f7d1d1e99db14",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 1822,
+      "head_sha": "26772e2de726033dafdc93a78b7ddca3a6377918",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 1824,
+      "head_sha": "3c597a575de335423b40420bee15fd1d4d9aae62",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1787,
+      "head": "e61f96387cd602d85f6259ab4e3137bc4be09dd4",
+      "title": "Native second moment: reduce to bounded inert square-factor branches"
+    },
+    {
+      "pr": 1814,
+      "head": "b502b67fbb540b99115a9829433fc207cced6870",
+      "title": "Native \u03ba: actual weighted tilt separates line mass from low-multiplicity support"
+    },
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0",
+      "title": "Native \u03ba: one Gaussian direction sieve gives natural-order true low-K pair support"
+    },
+    {
+      "pr": 1717,
+      "head": "c972c9a8812e44acecabd4c681f4ed5fe4a4e1c4",
+      "title": "Reduce fixed H91 affine residuals to a reversible one-dimensional integer sieve"
+    },
+    {
+      "pr": 1751,
+      "head": "187533823b2f02b30b00e483fdbb379cc853268b",
+      "title": "Reduce all-height normalized H91 coordinates to one direct two-square norm"
+    },
+    {
+      "pr": 1767,
+      "head": "18faaec0d796c3995b104ea3b2bbe0051c6524e4",
+      "title": "Represent the direct H91 polynomial by an integral relative-norm criterion"
+    },
+    {
+      "pr": 1818,
+      "head": "d1db9b04d905df81d55c6caa91b8c6d0c636f522",
+      "title": "H91: sharp finite affine-slot cover for two exact inert gates"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "pr": 1823,
+      "dependency": 1787,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1823,
+      "dependency": 1814,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1823,
+      "dependency": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1822,
+      "dependency": 1717,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 4
+    },
+    {
+      "pr": 1822,
+      "dependency": 1751,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 4
+    },
+    {
+      "pr": 1822,
+      "dependency": 1767,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 4
+    },
+    {
+      "pr": 1822,
+      "dependency": 1818,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1824,
+      "dependency": 1717,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 4
+    },
+    {
+      "pr": 1824,
+      "dependency": 1751,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 4
+    },
+    {
+      "pr": 1824,
+      "dependency": 1822,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "edges": {
+    "1823": {
+      "proof": [
+        1819
+      ],
+      "context": [
+        1787,
+        1814
+      ],
+      "pinned_reading_inputs": [
+        1819
+      ]
+    },
+    "1822": {
+      "application": [
+        1751
+      ],
+      "frozen_instance": [
+        1717,
+        1818
+      ],
+      "context": [
+        1767
+      ]
+    },
+    "1824": {
+      "proof": [
+        1822
+      ],
+      "frozen_instance": [
+        1717
+      ],
+      "application": [
+        1751
+      ]
+    }
+  },
+  "results": {
+    "1823": {
+      "status": "analytic proof checked with verified #1819 dependency",
+      "slices": [
+        71,
+        179
+      ],
+      "modulus": 216,
+      "window_floor": "X/(log X)^A",
+      "collision_moment": "uniform for each fixed B > 0",
+      "per_pattern_log_powers": [
+        "3",
+        "9/2",
+        "9/2",
+        "6"
+      ],
+      "pairs_at_positive_proportion": "Theta((log X)^3)",
+      "per_family": "Theta((log X)^(3/2))"
+    },
+    "1822": {
+      "status": "exact proof and finite replay checked",
+      "critical_primes": [
+        11,
+        3,
+        2
+      ],
+      "norm_panel": [
+        0,
+        48
+      ],
+      "frozen_primes": [
+        5483,
+        65267,
+        1439
+      ],
+      "frozen_valuations": [
+        2,
+        2,
+        1
+      ],
+      "frozen_reads": [
+        53873413888,
+        139443940495415,
+        389969
+      ]
+    },
+    "1824": {
+      "status": "exact proof and finite replay checked",
+      "frozen_nonsquares": [
+        [
+          5,
+          2
+        ],
+        [
+          53,
+          35
+        ]
+      ],
+      "scope": "Pell-14 auxiliary family on all frozen phases",
+      "same_branch_gap": [
+        "Z_next > 600 Z^3",
+        "e_next >= 3e"
+      ]
+    }
+  }
+}

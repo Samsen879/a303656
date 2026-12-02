@@ -1,0 +1,210 @@
+{
+  "runs_this_wave": [
+    {
+      "id": "1275-independent",
+      "argv": [
+        "timeout",
+        "120s",
+        "bash",
+        "-c",
+        "set -e; build=$(mktemp -d); trap \"rm -rf -- $build\" EXIT; g++ -std=c++17 -O2 -Wall -Wextra -Werror independent-sieve.cpp -o \"$build/sieve\"; python3 -I -S -B independent-residues.py > \"$build/residues.tsv\"; cmp \"$build/residues.tsv\" receipts/1275-residues.stdout; \"$build/sieve\" < \"$build/residues.tsv\""
+      ],
+      "cwd": ".",
+      "wall_seconds": 1.851015,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/1275-independent.stdout",
+        "sha256": "590e4a521879bb0ead396400350d2d72632b98d5897b190c4dfbebc72eba3dd1"
+      },
+      "stderr": {
+        "path": "receipts/1275-independent.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "1275-residues",
+      "argv": [
+        "timeout",
+        "60s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/1275/residues.py"
+      ],
+      "cwd": ".",
+      "wall_seconds": 0.193527,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/1275-residues.stdout",
+        "sha256": "1de36678878ddd6ecfb321b9808b4c25ab4a1a4c68513a6a56ac074407388498"
+      },
+      "stderr": {
+        "path": "receipts/1275-residues.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "1275-sieve",
+      "argv": [
+        "timeout",
+        "120s",
+        "bash",
+        "-c",
+        "set -e; build=$(mktemp -d); trap \"rm -rf -- $build\" EXIT; g++ -std=c++17 -O2 -Wall -Wextra -Werror sources/1275/sieve.cpp -o \"$build/sieve\"; python3 -I -S -B sources/1275/residues.py > \"$build/residues.tsv\"; \"$build/sieve\" < \"$build/residues.tsv\""
+      ],
+      "cwd": ".",
+      "wall_seconds": 0.969408,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/1275-sieve.stdout",
+        "sha256": "70d518290aba16fee6289e58572a094eecd9e04b6900b8804fa22d8c2910a919"
+      },
+      "stderr": {
+        "path": "receipts/1275-sieve.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "1278-entry",
+      "argv": [
+        "timeout",
+        "30s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/1278/verify.py"
+      ],
+      "cwd": ".",
+      "wall_seconds": 0.038988,
+      "exit_code": 1,
+      "stdout": {
+        "path": "receipts/1278-entry.stdout",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "receipts/1278-entry.stderr",
+        "sha256": "3c66c4f04b37051a182c3f79671f3da1a63d9d4fa7fa3effbeab3674c46ac2f7"
+      }
+    },
+    {
+      "id": "1278-independent",
+      "argv": [
+        "timeout",
+        "120s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "check.py",
+        "--ledger"
+      ],
+      "cwd": ".",
+      "wall_seconds": 35.410489,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/1278-independent.stdout",
+        "sha256": "b14663d5889521f8b2f375cec1eda179e2fb3ea42f563de96d9e3277fed3352e"
+      },
+      "stderr": {
+        "path": "receipts/1278-independent.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "1278-ordinary",
+      "argv": [
+        "timeout",
+        "240s",
+        "bash",
+        "-c",
+        "python3 -I -S -B -u sources/1278/second16.py && : "
+      ],
+      "cwd": ".",
+      "wall_seconds": 140.462693,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/1278-ordinary.stdout",
+        "sha256": "1e680dc57cc4dcedc2c45b831993c3352cc0fa9d5db0e4433851247f57d6b9ec"
+      },
+      "stderr": {
+        "path": "receipts/1278-ordinary.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "1278-parameters-fresh",
+      "argv": [
+        "timeout",
+        "90s",
+        "bash",
+        "-c",
+        "python3 -I -S -B sources/1278/second17.py < receipts/1278-ordinary.stdout"
+      ],
+      "cwd": ".",
+      "wall_seconds": 4.393978,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/1278-parameters-fresh.stdout",
+        "sha256": "67234d1e9219c822de1f23afd29284a47029ec72a282a3558b326bb6a06cb149"
+      },
+      "stderr": {
+        "path": "receipts/1278-parameters-fresh.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "1278-parameters",
+      "argv": [
+        "timeout",
+        "90s",
+        "bash",
+        "-c",
+        "python3 -I -S -B sources/1278/second17.py < sources/1278/REPLAY.txt"
+      ],
+      "cwd": ".",
+      "wall_seconds": 3.963673,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/1278-parameters.stdout",
+        "sha256": "67234d1e9219c822de1f23afd29284a47029ec72a282a3558b326bb6a06cb149"
+      },
+      "stderr": {
+        "path": "receipts/1278-parameters.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "1278-zero",
+      "argv": [
+        "timeout",
+        "100s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/1278/zero_compare.py"
+      ],
+      "cwd": ".",
+      "wall_seconds": 3.927991,
+      "exit_code": 0,
+      "stdout": {
+        "path": "receipts/1278-zero.stdout",
+        "sha256": "d2a5d66e21797283c9da9001afe33244dd88f2f68cf334428035fe3f67052c70"
+      },
+      "stderr": {
+        "path": "receipts/1278-zero.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "1278_frozen_publish_manifest_differences": {
+    "README.md": {
+      "expected": "789df2df1cd7b746797fbc449cf24878cd1685aebeaeb6e0fcf7ff646fe2859e",
+      "actual": "b6240f7a56a4b3e3cb5df5bfcf5613568865a9affedadb4d6e987d8f43442c8e"
+    }
+  },
+  "1278_workaround": "unmodified numerical children via ordinary stdout and separate zero path",
+  "1275_original_and_independent_stage_counts_match": 28
+}

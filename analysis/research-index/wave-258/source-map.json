@@ -1,0 +1,74 @@
+{
+  "sources": [
+    {
+      "pr": 2177,
+      "head": "bba66a3b2a1338b27049aa470c37b37ffc6240db",
+      "path": "analysis/n1-real-effective-onset-11-times-2pow72/README.md",
+      "local": "sources/2177/README.md",
+      "git_blob": "e5a6892a127800fcd203b4a75f6c7cfd17480e08"
+    },
+    {
+      "pr": 2177,
+      "head": "bba66a3b2a1338b27049aa470c37b37ffc6240db",
+      "path": "analysis/n1-real-effective-onset-11-times-2pow72/verify.py",
+      "local": "sources/2177/verify.py",
+      "git_blob": "ccfda727d65fe5c0f790e0063175b3dba09955a7"
+    },
+    {
+      "pr": 2173,
+      "head": "2f732c8c3af8bee10669599954a763a04a1de59d",
+      "path": "analysis/n1-s75-native-clock-conditioned-projections/README.md",
+      "local": "sources/2173/README.md",
+      "git_blob": "5384f3e8bcba2f3d108f8d0aac96988a1c1fc859"
+    },
+    {
+      "pr": 2173,
+      "head": "2f732c8c3af8bee10669599954a763a04a1de59d",
+      "path": "analysis/n1-s75-native-clock-conditioned-projections/verify_middle.py",
+      "local": "sources/2173/verify_middle.py",
+      "git_blob": "f5e1325f19eb97bc7197106cfd61464e19d3dde1"
+    },
+    {
+      "pr": 2173,
+      "head": "2f732c8c3af8bee10669599954a763a04a1de59d",
+      "path": "analysis/n1-s75-native-clock-conditioned-projections/verify_shell.py",
+      "local": "sources/2173/verify_shell.py",
+      "git_blob": "d065c84b9d7e74b19be6c78a8dee4e4388bcc99c"
+    },
+    {
+      "pr": 2176,
+      "head": "ae1c65feb468b702cd77bad436aa716686c76f8a",
+      "path": "analysis/n3-all-four-exact-signed-size-sectors/README.md",
+      "local": "sources/2176/README.md",
+      "git_blob": "cb8f9d4dbf047af73675a3ce557d75c9be6c5f6a"
+    },
+    {
+      "pr": 2176,
+      "head": "ae1c65feb468b702cd77bad436aa716686c76f8a",
+      "path": "analysis/n3-all-four-exact-signed-size-sectors/verify.py",
+      "local": "sources/2176/verify.py",
+      "git_blob": "48d1b277b52f5ee34071d19ab71d2d82459b3965"
+    },
+    {
+      "pr": 2167,
+      "head": "9af43f038adeecaab883c8c6355e5968dc243d10",
+      "path": "analysis/n1-s75-short-and-asymmetric-orbit-sectors/README.md",
+      "local": "sources/2167/README.md",
+      "git_blob": "6934ab53a7d5d4256d00b69dd751e84562c2a6b2"
+    },
+    {
+      "pr": 2167,
+      "head": "9af43f038adeecaab883c8c6355e5968dc243d10",
+      "path": "analysis/n1-s75-short-and-asymmetric-orbit-sectors/verify.py",
+      "local": "sources/2167/verify.py",
+      "git_blob": "0d7bda3f84cab44e74f7b26eadd5f4cfe158194b"
+    },
+    {
+      "pr": 2149,
+      "head": "969a58dd52abc88bfd08b899a76a217fcd85bb63",
+      "path": "analysis/literal-C-prime-power-bridge-exclusions/verify.py",
+      "git_blob": "dd241bcdc44860a98ac9d59a1c4e1f049bac52b6",
+      "local": "dependencies/2149-verify.py"
+    }
+  ]
+}

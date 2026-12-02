@@ -1,0 +1,31 @@
+{
+  "verified_heads": {
+    "2487": "024424a396531398b5701f376f81eaaae6fcbd08",
+    "2488": "69987b71a9e464952a4d26a00ef129dc76ce7e83"
+  },
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "preceding_local_seal": "46c64fa3a4caa7281718c2f343a18873693fab41",
+  "previous_followup": "followup-dependencies-316.json",
+  "not_git_ancestry": true,
+  "remote_index_head_observed": "e1c2aa91b5352a0a64edd5f99809345e8980afba",
+  "edges": {
+    "2487": [
+      "2138 at pinned wave-273: complete I(K) cofactor lemma and I(1)",
+      "wave-292: marked multiplicity, two actual coefficient systems and joint order tail",
+      "wave-308: finite weighted raw bridge and c/Z replacement",
+      "2458 / wave-309: physical split charges, terminal mass and both scalers",
+      "2447, 2418 / wave-295: actual posterior and shared-order grouping",
+      "2464, 2471: exact original adaptive signed degree and two moment ledgers",
+      "2478 / wave-314: base cap, linked/large joint tail, frozen executable readback",
+      "2485: shorter physical terminal with separate anchor cutoff, later comparison"
+    ],
+    "2488": [
+      "packed spectral-slices.md: literal F, orders, guard and two existing spectral slices",
+      "exact GMP source anchors: literal E, S, signed trace and norm",
+      "5/11 order separation in the marked primitive factorization; explicit signed guard"
+    ]
+  },
+  "exact_pr_readback": "../indices/blobs.json",
+  "public_analytic_blob_pins": "../indices/analytic-pins.json",
+  "inherited_executable_pins": "../sources/wave-309/manifest.json"
+}

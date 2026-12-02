@@ -1,0 +1,70 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline_pr": 787,
+  "baseline_head": "4f48bc4494f9e136947b391d90ab378ceea53410",
+  "source_map": "source-map.json",
+  "replay_receipts": "receipts/light-runs.json",
+  "residual_pell": {
+    "prs": [857, 862, 863],
+    "status": "proved reductions and excluded infinite families; finite projection controls",
+    "direction_test": "fundamental norm-minus-one unit in Z[sqrt(D)], D=B or 5B by depth parity; at most one absolute direction per parity",
+    "near_square_log_gap_index": "2054759297846869940908",
+    "short_fundamental_coefficient_threshold": "y < 4D-3",
+    "first_family_coefficients": [1, 13],
+    "marked_family_index_class": [57, 12480],
+    "formal_marked_depth": 146496,
+    "mark_moduli": [64, 27, 103, 127, 131, 151],
+    "normalized_marks": [16, 2, 0, 73, 0, 0],
+    "A_control": [5, 26, 59, 75, 47, 75],
+    "transferred_B_residue": 201369819077,
+    "open": "other residual norms and existence of an ordinary-height marked target"
+  },
+  "boolean": {
+    "prs": [858, 859, 866],
+    "status": "positive height projection, uniform moment bounds, scoped positive short-line upper bound",
+    "window": "X < n <= 2X, n = 4 mod 216",
+    "labels": ["X^(1/2) < t <= X^(3/4)", "s <= X^(1/4)"],
+    "axis_normalization": "sqrt(log X)/M_X",
+    "base_conductor": 105840,
+    "height_projection_scale": "(log X)^-2",
+    "normalized_scaled_height_lower_bound_at_Q": "1221615631/108673245000000",
+    "tail_bound": "O(T^(2-r)) for fixed r,R,theta and nonempty cell sizes at least X^theta",
+    "better_positive_subband": ["(0.69,0.70]", "(0.19,0.20]"],
+    "squared_kernel_ratio_upper": "2160/2401",
+    "open": ["signed bounded residual", "coprimality restoration for the centered estimate", "new global pi/2 bound"]
+  },
+  "protected_raw_plus2": {
+    "prs": [860, 861, 864, 867],
+    "status": "raw odd-valuation obstructions and exact reformulation; no protected witness",
+    "order37_raw_veto": {"prime":14207,"index_class":[58,1051318],"valuation":1},
+    "joint_index_class": [887172806406562,1205338714243682],
+    "joint_valuations": {"1319":2,"14207":1},
+    "order37_whole_shell_exponent": 40,
+    "complete_locked_orders": [13,17,29],
+    "named_locked_controls": [47,53],
+    "binary_forms_discriminant": -71,
+    "binary_forms": [[1,1,18],[2,1,9],[3,1,6],[4,3,5]],
+    "off_orbit_trace": 20001,
+    "off_orbit_recovered_pair": [7750061,-34931259]
+  },
+  "distinct_pythagorean_chart": {
+    "pr": 856,
+    "status": "necessary bound for restricted moving cover",
+    "required_complement": "4-(m/n)^2 is a rational square",
+    "Y_squared_upper_factor_for_n4": 7422,
+    "fixed_trace_genus": 3
+  },
+  "explicit_unrestricted_height": {
+    "pr": 865,
+    "prior_existence_pr": 831,
+    "depth": 1,
+    "direction": 26669166643202,
+    "ordinary_height_excluded_slope_range": "|s| < 2^100"
+  },
+  "record": {
+    "pr": 367,
+    "window_limsup": "224885250841757/10^18",
+    "fixed_mod216_slice_limsup": "227577731963248/10^18"
+  },
+  "p19_status": "independent verification in progress; no wave-07 certification"
+}

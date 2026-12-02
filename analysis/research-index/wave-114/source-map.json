@@ -1,0 +1,82 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1532,
+      "head": "7a74cd9083dffd959d1cfa9c0b6c5495832b12eb",
+      "path": "analysis/gaussian-angle-six-exact-fano-obstruction/README.md",
+      "git_blob": "21a5a8b200fc77a0cdd6e6eecdfa4a8c7a4fbf0e",
+      "local": "sources/pr-1532/README.md"
+    },
+    {
+      "pr": 1532,
+      "head": "7a74cd9083dffd959d1cfa9c0b6c5495832b12eb",
+      "path": "analysis/gaussian-angle-six-exact-fano-obstruction/verify.py",
+      "git_blob": "d9a1781c48c4a314d34bb18f8afc6aad85383b7a",
+      "local": "sources/pr-1532/verify.py"
+    },
+    {
+      "pr": 1536,
+      "head": "491a4a7758028f943aa34b23ae99133882349410",
+      "path": "analysis/native-fano-valuation-support-crt/README.md",
+      "git_blob": "4c501ea23c5c65d64edfd26e6a284ba10cf484db",
+      "local": "sources/pr-1536/README.md"
+    },
+    {
+      "pr": 1536,
+      "head": "491a4a7758028f943aa34b23ae99133882349410",
+      "path": "analysis/native-fano-valuation-support-crt/verify.py",
+      "git_blob": "1fc68d0b7abdae493ae9c56df2bef287f5b045bf",
+      "local": "sources/pr-1536/verify.py"
+    },
+    {
+      "pr": 1538,
+      "head": "c95763bc8bf54c20a6ac65ed95ec7d076554b3c0",
+      "path": "analysis/h91-protected-463-veto-457-corridor/README.md",
+      "git_blob": "ac3abaf6ff4aa193ff55fbb9e6e4e28f5de37e1c",
+      "local": "sources/pr-1538/README.md"
+    },
+    {
+      "pr": 1538,
+      "head": "c95763bc8bf54c20a6ac65ed95ec7d076554b3c0",
+      "path": "analysis/h91-protected-463-veto-457-corridor/check.py",
+      "git_blob": "d289937931d4afe455aee9195444686b0918386c",
+      "local": "sources/pr-1538/check.py"
+    },
+    {
+      "pr": 1526,
+      "head": "9c59521d374fa51fe08ece893977b251fdb0de9c",
+      "path": "analysis/gaussian-angle-support-minimum-three/README.md",
+      "git_blob": "5fd5763fdbd69318f27f22eccc06fdabaa7a9894",
+      "local": "sources/pr-1526/README.md"
+    },
+    {
+      "pr": 1531,
+      "head": "bda36586df6162963da2eee548cac043bfe12a2e",
+      "path": "analysis/h91-four-coordinate-padic-subspace/README.md",
+      "git_blob": "c9af611417e5be7ed6f0fa08d7c29e3b7f3dea2f",
+      "local": "sources/pr-1531/README.md"
+    },
+    {
+      "pr": 1535,
+      "head": "cd74f9dcd4631bea6392725fbe06ad5606062dc9",
+      "path": "analysis/h91-effective-two-point-gap-sharp-457-tail/README.md",
+      "git_blob": "8e143f60c39e18af727616e97c9b6c33162edcfe",
+      "local": "sources/pr-1535/README.md"
+    },
+    {
+      "pr": 1436,
+      "head": "76ae17fcfac7ba2e1adc0f8859d75855e63bb118",
+      "path": "analysis/h91-frozen-first48-trace-simultaneous/verify.py",
+      "git_blob": "19661330a49a575c1a3cc4d26bcbba85518138d8",
+      "local": "sources/pr-1436/verify.py"
+    },
+    {
+      "pr": 1249,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "local": "sources/pr-1249/verify_nine.py"
+    }
+  ]
+}

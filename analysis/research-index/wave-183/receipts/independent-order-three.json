@@ -1,0 +1,20 @@
+{
+  "id": "independent-order-three",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-order-three.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 11.421173,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-order-three.stdout",
+    "sha256": "ddebdb48c8f621720f13dea5ee055094e59fe4fc65a051b048cde61d930ec24a"
+  },
+  "stderr": {
+    "path": "receipts/independent-order-three.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

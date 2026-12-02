@@ -1,0 +1,102 @@
+{
+  "sources": [
+    {
+      "pr": 2069,
+      "head": "4be58b63764a8265a4545e881b6640b5403d7e68",
+      "path": "analysis/hminus-exact-dyadic-degree16-and-mod16-law/README.md",
+      "local": "sources/2069/README.md",
+      "git_blob": "9d6528ee8fc9ac059e1638e7c9d212ce7185b4fc"
+    },
+    {
+      "pr": 2069,
+      "head": "4be58b63764a8265a4545e881b6640b5403d7e68",
+      "path": "analysis/hminus-exact-dyadic-degree16-and-mod16-law/degree16_base.py",
+      "local": "sources/2069/degree16_base.py",
+      "git_blob": "deed29feef06c4def7843c4ec60891a538305440"
+    },
+    {
+      "pr": 2069,
+      "head": "4be58b63764a8265a4545e881b6640b5403d7e68",
+      "path": "analysis/hminus-exact-dyadic-degree16-and-mod16-law/dyadic.py",
+      "local": "sources/2069/dyadic.py",
+      "git_blob": "94afa930f688ec7dca1e41af519de285febd47e1"
+    },
+    {
+      "pr": 2069,
+      "head": "4be58b63764a8265a4545e881b6640b5403d7e68",
+      "path": "analysis/hminus-exact-dyadic-degree16-and-mod16-law/original-paired-parity.md",
+      "local": "sources/2069/original-paired-parity.md",
+      "git_blob": "70d48a9340f67f691d3ad19eed05927388025684"
+    },
+    {
+      "pr": 2069,
+      "head": "4be58b63764a8265a4545e881b6640b5403d7e68",
+      "path": "analysis/hminus-exact-dyadic-degree16-and-mod16-law/receipts/dyadic.stdout",
+      "local": "sources/2069/receipts/dyadic.stdout",
+      "git_blob": "e2936edb55e882e474ff0c3b35bf602173b81ff4"
+    },
+    {
+      "pr": 2069,
+      "head": "4be58b63764a8265a4545e881b6640b5403d7e68",
+      "path": "analysis/hminus-exact-dyadic-degree16-and-mod16-law/sources/1699/check.py",
+      "local": "sources/2069/sources/1699/check.py",
+      "git_blob": "d4579fcc4f01e1f903c522fc3b8c77690799dc11"
+    },
+    {
+      "pr": 2069,
+      "head": "4be58b63764a8265a4545e881b6640b5403d7e68",
+      "path": "analysis/hminus-exact-dyadic-degree16-and-mod16-law/sources/mod16/classifier.py",
+      "local": "sources/2069/sources/mod16/classifier.py",
+      "git_blob": "d5786c5b67866d9ea913ece40a67599288cbb5c4"
+    },
+    {
+      "pr": 2069,
+      "head": "4be58b63764a8265a4545e881b6640b5403d7e68",
+      "path": "analysis/hminus-exact-dyadic-degree16-and-mod16-law/sources/root/verify.py",
+      "local": "sources/2069/sources/root/verify.py",
+      "git_blob": "873008b34adcfad252fadcf39b7d37a355f551cd"
+    },
+    {
+      "pr": 2070,
+      "head": "67a06ab778ef69ccecd09a57b05ce02700ea4e08",
+      "path": "analysis/h91-gaussian-coprime-allocation-eleven-step/README.md",
+      "local": "sources/2070/README.md",
+      "git_blob": "ddf425d3ba29ddea3f519e4b0e44c968bceb89d9"
+    },
+    {
+      "pr": 2070,
+      "head": "67a06ab778ef69ccecd09a57b05ce02700ea4e08",
+      "path": "analysis/h91-gaussian-coprime-allocation-eleven-step/verify.py",
+      "local": "sources/2070/verify.py",
+      "git_blob": "29b66b064d9c15d8f74f7f22d3b0c73a6ee40848"
+    },
+    {
+      "pr": 2071,
+      "head": "9815ef66edf088c8929361b1db4b2e8c63354833",
+      "path": "analysis/native-thirteen-inert-panel-fourteen-class-cover/README.md",
+      "local": "sources/2071/README.md",
+      "git_blob": "dbdf96a9caf7578348c40de3a1a92171517a2f79"
+    },
+    {
+      "pr": 2071,
+      "head": "9815ef66edf088c8929361b1db4b2e8c63354833",
+      "path": "analysis/native-thirteen-inert-panel-fourteen-class-cover/verify.py",
+      "local": "sources/2071/verify.py",
+      "git_blob": "62be6f87f213e061f54b0feeba105ab2758567bd"
+    },
+    {
+      "pr": 1911,
+      "head": "47227e8c9805d8d4fcce2f5542850f5c63164dff",
+      "path": "analysis/analysis/h91-bounded-determinant-square-gate/h91_crossphase.py",
+      "local": "sources/1911/h91_crossphase.py",
+      "git_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417",
+      "path": "analysis/analysis/original_genus16_kummer_trace_wave201/theorem.md",
+      "local": "sources/1944/theorem.md",
+      "git_blob": "dec352be063b0ff91e64bd954d27374239f12a82"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "positive_offsets": [
+    0,
+    1,
+    5,
+    13,
+    16,
+    17,
+    18,
+    26,
+    29
+  ],
+  "identity_method": "exact sparse rational quotient arithmetic; no samples",
+  "negative_forms": 47,
+  "prime_square_gates": 24,
+  "small_gates": 23,
+  "e73_residue": 17108403,
+  "quantifier": "every ordinary original t>=0"
+}

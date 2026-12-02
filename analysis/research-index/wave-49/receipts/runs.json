@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1173-original",
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1173/verify.py"
+    ],
+    "elapsed_s": 0.297474,
+    "exit_code": 0,
+    "stdout": {
+      "file": "receipts/1173-original.stdout",
+      "sha256": "f0654f9f01289deed4d89db6dd2ac574ff0be295035a806536059eb251af1f04"
+    },
+    "stderr": {
+      "file": "receipts/1173-original.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "independent",
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "check.py"
+    ],
+    "elapsed_s": 0.085064,
+    "exit_code": 0,
+    "stdout": {
+      "file": "receipts/independent.stdout",
+      "sha256": "5eae4027bccd897d56df5594c6492c6e2ea024c23bf4b83cb02bf849aec92255"
+    },
+    "stderr": {
+      "file": "receipts/independent.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "1167-baseline",
+    "argv": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "sources/1167/verify.py"
+    ],
+    "elapsed_s": 0.222284,
+    "exit_code": 0,
+    "stdout": {
+      "file": "receipts/1167-baseline.stdout",
+      "sha256": "ff316171658251415ef1416752a07ed8f057f1e322361c8a14de35cfe394e1f9"
+    },
+    "stderr": {
+      "file": "receipts/1167-baseline.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+]

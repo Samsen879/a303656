@@ -1,0 +1,281 @@
+{
+  "audited_heads": [
+    {
+      "number": 2006,
+      "head_sha": "fa634f1668d0c0fcf05699e55f06e14c573e046e",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 2009,
+      "head_sha": "e64dcf2b42957ec07996b9329e74fc1f03ea91fb",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 2008,
+      "head_sha": "f4ce8cc5b05c34ec028b86b9ef051a0ba3a2a3ea",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 2010,
+      "head_sha": "fde5bfac7551db99522a63baeed6cacb42195782",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "base": 2001,
+      "head": 2006,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1885,
+      "head": 2006,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "base": 2004,
+      "head": 2009,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1984,
+      "head": 2009,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1944,
+      "head": 2009,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 4
+    },
+    {
+      "base": 2005,
+      "head": 2008,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "base": 1999,
+      "head": 2008,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "base": 2002,
+      "head": 2008,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "base": 2008,
+      "head": 2010,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "dependency_heads": [
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417"
+    },
+    {
+      "pr": 1984,
+      "head": "cdf42348daea86b7df8df39639d03b82d6784955"
+    },
+    {
+      "pr": 1990,
+      "head": "a6d04a54a591807946c50057c2ab83f4041dc738"
+    },
+    {
+      "pr": 1993,
+      "head": "88318bdacb32f147c059c0a0c8e2f8bc073bc36d"
+    },
+    {
+      "pr": 1999,
+      "head": "dcf425d93470bb1cf538e50beaa0295fdede3227"
+    },
+    {
+      "pr": 2001,
+      "head": "2d65adf5dbb093ca0806c035fa056d9ffe791b3b"
+    },
+    {
+      "pr": 2002,
+      "head": "6ac55f6b5c51725c970103f0516c16e4dec1104a"
+    },
+    {
+      "pr": 2004,
+      "head": "9cb8396082a99926a2a78fbdbff5a7f60e3f99d3"
+    },
+    {
+      "pr": 2005,
+      "head": "ad80df44b06a11c67060ca83c8e08e7e84e15249"
+    }
+  ],
+  "proof_edges": [
+    [
+      2001,
+      2006,
+      "earlier spacing and signed trace subtraction"
+    ],
+    [
+      1984,
+      2009,
+      "global split-prime word and sextic resultant"
+    ],
+    [
+      2004,
+      2009,
+      "simple and repeated branch derivative norm"
+    ],
+    [
+      2005,
+      2008,
+      "twisted local curve correlation"
+    ],
+    [
+      1999,
+      2008,
+      "lattice area and coprimality"
+    ],
+    [
+      2002,
+      2008,
+      "principal decomposition"
+    ],
+    [
+      2008,
+      2010,
+      "p-class method whose diagonal is bounded below"
+    ]
+  ],
+  "fixed_input_edges": [
+    [
+      1885,
+      2006,
+      "byte-identical protected replay"
+    ],
+    [
+      1944,
+      2009,
+      "literal G,J coefficients"
+    ]
+  ],
+  "results": {
+    "2006": {
+      "status": "independent_uniform_cell_certificate_pass",
+      "new_range": "4n < ell <= 5n",
+      "same_kernel": "n_prime > 6n",
+      "frozen": "t_prime > 6t+5E/S",
+      "cuts": [
+        "17/4",
+        "13/3",
+        "9/2",
+        "14/3",
+        "19/4",
+        "5"
+      ],
+      "cells_new": 12,
+      "cells_total": 36,
+      "n_large_min": 16,
+      "small_original_products": 120,
+      "unit_gap_lower_integers": [
+        -29348372192,
+        -41,
+        -1,
+        29348372191
+      ],
+      "prior_band_replay_scope": "generated 2<ell/n<=4 at n>=16",
+      "protected_9_47_e73": true
+    },
+    "2009": {
+      "status": "proof_and_native_controls_pass",
+      "forced_global_G_ratio": "-S(gamma)/S(t) is a square in Q(gamma)",
+      "p7_integral_part": "X-2 required",
+      "p11_six_outer": "excluded by two positive G signs where negative needed",
+      "local_control_denominator": 153782990459329,
+      "passing_11_outer_depths": [
+        2,
+        4
+      ],
+      "failing_11_outer_depths": [
+        1,
+        2,
+        3
+      ],
+      "literal_T_C": "open"
+    },
+    "2008": {
+      "status": "phase_curve_and_exponents_verified_conditional_on_inherited_smooth_window",
+      "candidate_signed_range": "all eligible f <= X^(.27-eta)",
+      "prime_power_loss": "average O(F) for s2^(1/4)",
+      "pending": "uniform native endpoint and direction smoothing transfer and full signed estimate",
+      "Boolean_lower_bound": false
+    },
+    "2010": {
+      "status": "conditional_proof_method_diagonal_cost_checked",
+      "range": ".27 < beta < .28",
+      "diagonal_cost": "Y X^(2 beta-.54)/(log X)^3 on specified native weighted interior box",
+      "pending": "application of inherited positive endpoint window uniformly in native directions",
+      "lower_bound_for_actual_signed_sum": false,
+      "Boolean_lower_bound": false
+    }
+  },
+  "pending_prior": {
+    "1966": [
+      "uniform weighted gap tail",
+      "endpoint shoulder estimates"
+    ]
+  }
+}

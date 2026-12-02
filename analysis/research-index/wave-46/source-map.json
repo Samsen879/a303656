@@ -1,0 +1,133 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 208,
+      "head": "44bbb5b97bad5ff75649cb48895be9ed92d0f390",
+      "path": "analysis/r10_actual_gaussian_growing_profile/README.md",
+      "git_blob": "17fbb2a48d6519c7d12ebed5b759e6cdceb55915",
+      "local_path": "sources/208/README.md",
+      "url": "https://github.com/Samsen879/a303656/blob/44bbb5b97bad5ff75649cb48895be9ed92d0f390/analysis/r10_actual_gaussian_growing_profile/README.md"
+    },
+    {
+      "pr": 238,
+      "head": "2fb236f820e5e9cea70e4fa71f9f661f1abf6f4a",
+      "path": "analysis/r12_joint_phase_228ppm/README.md",
+      "git_blob": "92e3c791e704bc905fa3d014f9f82232e0425cc1",
+      "local_path": "sources/238/README.md",
+      "url": "https://github.com/Samsen879/a303656/blob/2fb236f820e5e9cea70e4fa71f9f661f1abf6f4a/analysis/r12_joint_phase_228ppm/README.md"
+    },
+    {
+      "pr": 238,
+      "head": "2fb236f820e5e9cea70e4fa71f9f661f1abf6f4a",
+      "path": "analysis/r12_joint_phase_228ppm/verify_228.py",
+      "git_blob": "a5541e1a8c5b6b76b4c8123ed3416d07ba7b7d27",
+      "local_path": "sources/238/verify_228.py",
+      "url": "https://github.com/Samsen879/a303656/blob/2fb236f820e5e9cea70e4fa71f9f661f1abf6f4a/analysis/r12_joint_phase_228ppm/verify_228.py"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "git_blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+      "local_path": "sources/367/README.md",
+      "url": "https://github.com/Samsen879/a303656/blob/71d8af2349acfc9cd77a1e15d98aafa6a711441b/analysis/.r12_weighted_integration/README.md"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/replay.py",
+      "git_blob": "1bb0fd8c8d1d50df52c90b35360d2cae679a22ed",
+      "local_path": "sources/367/replay.py",
+      "url": "https://github.com/Samsen879/a303656/blob/71d8af2349acfc9cd77a1e15d98aafa6a711441b/analysis/.r12_weighted_integration/replay.py"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/root.log",
+      "git_blob": "5456891355f59191c022a0e25de947308d2ce983",
+      "local_path": "sources/367/root.log",
+      "url": "https://github.com/Samsen879/a303656/blob/71d8af2349acfc9cd77a1e15d98aafa6a711441b/analysis/.r12_weighted_integration/root.log"
+    },
+    {
+      "pr": 374,
+      "head": "a0247aca327a327150169d6fefac1d7e8fad4c0a",
+      "path": "analysis/.r12_finite_x_transfer/README.md",
+      "git_blob": "4e36e4471651daa10aa1d048215c1cf3c1235fa3",
+      "local_path": "sources/374/README.md",
+      "url": "https://github.com/Samsen879/a303656/blob/a0247aca327a327150169d6fefac1d7e8fad4c0a/analysis/.r12_finite_x_transfer/README.md"
+    },
+    {
+      "pr": 374,
+      "head": "a0247aca327a327150169d6fefac1d7e8fad4c0a",
+      "path": "analysis/.r12_finite_x_transfer/TRANSFER.md",
+      "git_blob": "caa9ee90ba2ae01770d376d180ae34a1dcc00315",
+      "local_path": "sources/374/TRANSFER.md",
+      "url": "https://github.com/Samsen879/a303656/blob/a0247aca327a327150169d6fefac1d7e8fad4c0a/analysis/.r12_finite_x_transfer/TRANSFER.md"
+    },
+    {
+      "pr": 374,
+      "head": "a0247aca327a327150169d6fefac1d7e8fad4c0a",
+      "path": "analysis/.r12_finite_x_transfer/finite_projection.py",
+      "git_blob": "0b7347db3c0b996ce3c3365f5740be82253e36d0",
+      "local_path": "sources/374/finite_projection.py",
+      "url": "https://github.com/Samsen879/a303656/blob/a0247aca327a327150169d6fefac1d7e8fad4c0a/analysis/.r12_finite_x_transfer/finite_projection.py"
+    },
+    {
+      "pr": 376,
+      "head": "df3852b31db99d9a601c8759fdbfc0919dbe5885",
+      "path": "analysis/.r12_explicit_order_tail/README.md",
+      "git_blob": "238c0c9782cb84086c41c8b1f20dbe775384c641",
+      "local_path": "sources/376/README.md",
+      "url": "https://github.com/Samsen879/a303656/blob/df3852b31db99d9a601c8759fdbfc0919dbe5885/analysis/.r12_explicit_order_tail/README.md"
+    },
+    {
+      "pr": 376,
+      "head": "df3852b31db99d9a601c8759fdbfc0919dbe5885",
+      "path": "analysis/.r12_explicit_order_tail/replay.py",
+      "git_blob": "f95bc02de18a38e50da21eada44d2917416c7e7c",
+      "local_path": "sources/376/replay.py",
+      "url": "https://github.com/Samsen879/a303656/blob/df3852b31db99d9a601c8759fdbfc0919dbe5885/analysis/.r12_explicit_order_tail/replay.py"
+    },
+    {
+      "pr": 380,
+      "head": "f8485e63239610e94efaef24d263f73537dad0f9",
+      "path": "analysis/.r12_cube_root/README.md",
+      "git_blob": "ba0d10766ebe11e82b2e0250e6c88530cee471be",
+      "local_path": "sources/380/README.md",
+      "url": "https://github.com/Samsen879/a303656/blob/f8485e63239610e94efaef24d263f73537dad0f9/analysis/.r12_cube_root/README.md"
+    },
+    {
+      "pr": 380,
+      "head": "f8485e63239610e94efaef24d263f73537dad0f9",
+      "path": "analysis/.r12_cube_root/replay.py",
+      "git_blob": "f7d19b87234406af6802dd9d1b68771ad5226a42",
+      "local_path": "sources/380/replay.py",
+      "url": "https://github.com/Samsen879/a303656/blob/f8485e63239610e94efaef24d263f73537dad0f9/analysis/.r12_cube_root/replay.py"
+    },
+    {
+      "pr": 1161,
+      "head": "47732c415a2b1be8342c25c896b3e8cdad3f13ce",
+      "path": "analysis/gaussian-growing-modulus-signed-kernel-tail/README.md",
+      "git_blob": "112c2f93c451342d0e0f34e160de7d9dd579520b",
+      "local_path": "sources/1161/README.md",
+      "url": "https://github.com/Samsen879/a303656/blob/47732c415a2b1be8342c25c896b3e8cdad3f13ce/analysis/gaussian-growing-modulus-signed-kernel-tail/README.md"
+    },
+    {
+      "pr": 1166,
+      "head": "1f9a86b048baf0c53bf019ec073605135f60cca1",
+      "path": "analysis/terminal-gaussian-explicit-positive-threshold/README.md",
+      "git_blob": "d5556ba3f5bedd958e2abe5ac24e0beb3927b61b",
+      "local_path": "sources/1166/README.md",
+      "url": "https://github.com/Samsen879/a303656/blob/1f9a86b048baf0c53bf019ec073605135f60cca1/analysis/terminal-gaussian-explicit-positive-threshold/README.md"
+    },
+    {
+      "pr": 1166,
+      "head": "1f9a86b048baf0c53bf019ec073605135f60cca1",
+      "path": "analysis/terminal-gaussian-explicit-positive-threshold/verify.py",
+      "git_blob": "73559c07caebb9d45b1e98bf0b966d9e0e12b0cd",
+      "local_path": "sources/1166/verify.py",
+      "url": "https://github.com/Samsen879/a303656/blob/1f9a86b048baf0c53bf019ec073605135f60cca1/analysis/terminal-gaussian-explicit-positive-threshold/verify.py"
+    }
+  ]
+}

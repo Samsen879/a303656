@@ -1,0 +1,540 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline": {
+    "pr": 787,
+    "head": "d3a72fb153a9b9ce796b9832c6d0c461caef65fe",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "blob": "d6eb247333109fcc3a3ef5bc8fa7853cc350fd55",
+    "file": "sources/787/FOLLOWUP.md"
+  },
+  "prs": {
+    "787": {
+      "number": 787,
+      "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+      "head_sha": "d3a72fb153a9b9ce796b9832c6d0c461caef65fe",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/research-index/FOLLOWUP.md"
+      ]
+    },
+    "952": {
+      "number": 952,
+      "title": "Separate fixed-mod sign reflection from the true shoulder square",
+      "head_sha": "b7a96f4489690c27361227839f2a3ddf89654d85",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-typeii-shoulder-sign-reflection/README.md",
+        "analysis/native-typeii-shoulder-sign-reflection/verify.js"
+      ]
+    },
+    "953": {
+      "number": 953,
+      "title": "Certify 88 further thin native j9 keys extinct at 11^13",
+      "head_sha": "41ffa020d3f11039056fb6010ca4d1617d7723b6",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/index14-j9-88-thin-keys-p13/README.md",
+        "analysis/index14-j9-88-thin-keys-p13/raw_thin88_verify.py",
+        "analysis/index14-j9-88-thin-keys-p13/thin88_keys13.out",
+        "analysis/index14-j9-88-thin-keys-p13/thin88_keys13.py"
+      ]
+    },
+    "954": {
+      "number": 954,
+      "title": "Factor the squareclass-2 Pell +10 column test and certify a protected size bound",
+      "head_sha": "439f633f51554a3289e3e73dd85bcc10b77f28b6",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/pell-plus10-squareclass-column-divisors/README.md",
+        "analysis/pell-plus10-squareclass-column-divisors/verify.py"
+      ]
+    },
+    "955": {
+      "number": 955,
+      "title": "Exclude smooth coordinate constructions for the first unresolved marked bottom shell",
+      "head_sha": "f1d3b9d5c2ef4bcbb759607cc201f09ecedb477b",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-bottom-shell-coordinate-support/README.md",
+        "analysis/native-bottom-shell-coordinate-support/verify.py"
+      ]
+    },
+    "956": {
+      "number": 956,
+      "title": "Remove a moving shared-Vaughan-prime part of the native shoulder square",
+      "head_sha": "5045b740716bb406b8807172ae8b8ee34de56e65",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-typeii-shared-vaughan-shoulder/README.md",
+        "analysis/native-typeii-shared-vaughan-shoulder/verify.js"
+      ]
+    },
+    "957": {
+      "number": 957,
+      "title": "Bound quartic half-trace certificates for an isolated protected Pell +10 point",
+      "head_sha": "7b4d6151f1d7381d9297edbb7c15dbbbf283ae0f",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/pell-plus10-halftrace-quartic-height/README.md",
+        "analysis/pell-plus10-halftrace-quartic-height/verify.py"
+      ]
+    },
+    "958": {
+      "number": 958,
+      "title": "Isolate the sparse occupied read primes in a distinct-Vaughan shoulder branch",
+      "head_sha": "71d98da9789cc42eb430faea99d7606e2880badc",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-typeii-distinct-vaughan-sparse-occupancy/README.md",
+        "analysis/native-typeii-distinct-vaughan-sparse-occupancy/verify.js"
+      ]
+    },
+    "959": {
+      "number": 959,
+      "title": "Classify Gaussian orientation relations for three literal marked remainders",
+      "head_sha": "8f378ca9545926a55bbcba1ad2fdea298305fbab",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-three-gaussian-orientation-certificate/README.md",
+        "analysis/native-three-gaussian-orientation-certificate/verify.py"
+      ]
+    },
+    "960": {
+      "number": 960,
+      "title": "Classify determinant-31 local completions of protected Pell +10 branches",
+      "head_sha": "583a332a5f0e39e26a4d29f241585af182edbaaa",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/pell-plus10-determinant31-local-genus/README.md",
+        "analysis/pell-plus10-determinant31-local-genus/verify.py"
+      ]
+    },
+    "961": {
+      "number": 961,
+      "title": "Preserve both moduli in the native shoulder divisor switch",
+      "head_sha": "06254d7020c16d30ec3877a46618d685c8e06f4b",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "selected_files": [
+        "analysis/native-typeii-shoulder-composite-switch/README.md",
+        "analysis/native-typeii-shoulder-composite-switch/verify.js"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "pr": 787,
+      "head": "d3a72fb153a9b9ce796b9832c6d0c461caef65fe",
+      "path": "analysis/research-index/FOLLOWUP.md",
+      "blob": "d6eb247333109fcc3a3ef5bc8fa7853cc350fd55",
+      "file": "sources/787/FOLLOWUP.md"
+    },
+    {
+      "pr": 952,
+      "head": "b7a96f4489690c27361227839f2a3ddf89654d85",
+      "path": "analysis/native-typeii-shoulder-sign-reflection/README.md",
+      "blob": "646674f1fc6c08be46b4ac339eef59841495580a",
+      "file": "sources/952/README.md"
+    },
+    {
+      "pr": 952,
+      "head": "b7a96f4489690c27361227839f2a3ddf89654d85",
+      "path": "analysis/native-typeii-shoulder-sign-reflection/verify.js",
+      "blob": "b75fd073d11c76d312e5c6258d9acd3b486190ea",
+      "file": "sources/952/verify.js"
+    },
+    {
+      "pr": 953,
+      "head": "41ffa020d3f11039056fb6010ca4d1617d7723b6",
+      "path": "analysis/index14-j9-88-thin-keys-p13/README.md",
+      "blob": "d11e937b5a994c7e614f6d6f207778b7781b6838",
+      "file": "sources/953/README.md"
+    },
+    {
+      "pr": 953,
+      "head": "41ffa020d3f11039056fb6010ca4d1617d7723b6",
+      "path": "analysis/index14-j9-88-thin-keys-p13/raw_thin88_verify.py",
+      "blob": "4a4d02ac454351ce5ae813dda8567cadbe18ba8c",
+      "file": "sources/953/raw_thin88_verify.py"
+    },
+    {
+      "pr": 953,
+      "head": "41ffa020d3f11039056fb6010ca4d1617d7723b6",
+      "path": "analysis/index14-j9-88-thin-keys-p13/thin88_keys13.out",
+      "blob": "94eecdea86263820d644952590335a563ef3e931",
+      "file": "sources/953/thin88_keys13.out"
+    },
+    {
+      "pr": 953,
+      "head": "41ffa020d3f11039056fb6010ca4d1617d7723b6",
+      "path": "analysis/index14-j9-88-thin-keys-p13/thin88_keys13.py",
+      "blob": "0cf92eba9a9946796aba61376b1ed51f4ccc22e5",
+      "file": "sources/953/thin88_keys13.py"
+    },
+    {
+      "pr": 954,
+      "head": "439f633f51554a3289e3e73dd85bcc10b77f28b6",
+      "path": "analysis/pell-plus10-squareclass-column-divisors/README.md",
+      "blob": "b3f574257f27946e54428eb8df8adbcb4dafcfad",
+      "file": "sources/954/README.md"
+    },
+    {
+      "pr": 954,
+      "head": "439f633f51554a3289e3e73dd85bcc10b77f28b6",
+      "path": "analysis/pell-plus10-squareclass-column-divisors/verify.py",
+      "blob": "36461664a3d8f2ad1b3d27112b8769b71144fb61",
+      "file": "sources/954/verify.py"
+    },
+    {
+      "pr": 955,
+      "head": "f1d3b9d5c2ef4bcbb759607cc201f09ecedb477b",
+      "path": "analysis/native-bottom-shell-coordinate-support/README.md",
+      "blob": "14d1791d8c11a938aba2d777d8cc401fdc6679ed",
+      "file": "sources/955/README.md"
+    },
+    {
+      "pr": 955,
+      "head": "f1d3b9d5c2ef4bcbb759607cc201f09ecedb477b",
+      "path": "analysis/native-bottom-shell-coordinate-support/verify.py",
+      "blob": "2da10018fb360629321e3fe5aa67e0ddf1bcb2e2",
+      "file": "sources/955/verify.py"
+    },
+    {
+      "pr": 956,
+      "head": "5045b740716bb406b8807172ae8b8ee34de56e65",
+      "path": "analysis/native-typeii-shared-vaughan-shoulder/README.md",
+      "blob": "3967817eb6ffde6aaf051114783907c5b9e4005d",
+      "file": "sources/956/README.md"
+    },
+    {
+      "pr": 956,
+      "head": "5045b740716bb406b8807172ae8b8ee34de56e65",
+      "path": "analysis/native-typeii-shared-vaughan-shoulder/verify.js",
+      "blob": "82e21b88be818742672c400f838f1985fc9aee6f",
+      "file": "sources/956/verify.js"
+    },
+    {
+      "pr": 957,
+      "head": "7b4d6151f1d7381d9297edbb7c15dbbbf283ae0f",
+      "path": "analysis/pell-plus10-halftrace-quartic-height/README.md",
+      "blob": "3d7d1b7676423b534a89bdc778f6cb1f5994c70d",
+      "file": "sources/957/README.md"
+    },
+    {
+      "pr": 957,
+      "head": "7b4d6151f1d7381d9297edbb7c15dbbbf283ae0f",
+      "path": "analysis/pell-plus10-halftrace-quartic-height/verify.py",
+      "blob": "8ccc777ec1f32e9f72449130656c81127cba583f",
+      "file": "sources/957/verify.py"
+    },
+    {
+      "pr": 958,
+      "head": "71d98da9789cc42eb430faea99d7606e2880badc",
+      "path": "analysis/native-typeii-distinct-vaughan-sparse-occupancy/README.md",
+      "blob": "fd0f321cadbb34446110143892fefa8ec8dad1ab",
+      "file": "sources/958/README.md"
+    },
+    {
+      "pr": 958,
+      "head": "71d98da9789cc42eb430faea99d7606e2880badc",
+      "path": "analysis/native-typeii-distinct-vaughan-sparse-occupancy/verify.js",
+      "blob": "ce06e38a82a3cd653128199f8979b1061376c251",
+      "file": "sources/958/verify.js"
+    },
+    {
+      "pr": 959,
+      "head": "8f378ca9545926a55bbcba1ad2fdea298305fbab",
+      "path": "analysis/native-three-gaussian-orientation-certificate/README.md",
+      "blob": "3b837a6c00d9b4bb6576cab086a1ff8e086ac204",
+      "file": "sources/959/README.md"
+    },
+    {
+      "pr": 959,
+      "head": "8f378ca9545926a55bbcba1ad2fdea298305fbab",
+      "path": "analysis/native-three-gaussian-orientation-certificate/verify.py",
+      "blob": "b2c89a9d417539f6cdaaf38b5b3a59638aa758c2",
+      "file": "sources/959/verify.py"
+    },
+    {
+      "pr": 960,
+      "head": "583a332a5f0e39e26a4d29f241585af182edbaaa",
+      "path": "analysis/pell-plus10-determinant31-local-genus/README.md",
+      "blob": "e8eb40875af810272a7a5c1629940ac2a6cca529",
+      "file": "sources/960/README.md"
+    },
+    {
+      "pr": 960,
+      "head": "583a332a5f0e39e26a4d29f241585af182edbaaa",
+      "path": "analysis/pell-plus10-determinant31-local-genus/verify.py",
+      "blob": "dcf0bb1226d29c09daa7f38ae296edec2c7f17bf",
+      "file": "sources/960/verify.py"
+    },
+    {
+      "pr": 961,
+      "head": "06254d7020c16d30ec3877a46618d685c8e06f4b",
+      "path": "analysis/native-typeii-shoulder-composite-switch/README.md",
+      "blob": "0e6a46ba5574e92d9c6125689de9d782a7358a8d",
+      "file": "sources/961/README.md"
+    },
+    {
+      "pr": 961,
+      "head": "06254d7020c16d30ec3877a46618d685c8e06f4b",
+      "path": "analysis/native-typeii-shoulder-composite-switch/verify.js",
+      "blob": "f346d937d846ae3e04b75ec0d50a6f229b630bf0",
+      "file": "sources/961/verify.js"
+    }
+  ],
+  "upstream": [
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/README.md",
+      "blob": "b81a73883b5e858e1da5987cd62f9fb2a3d1fc76",
+      "file": "sources/213/README.md"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+      "file": "sources/367/README.md"
+    },
+    {
+      "pr": 771,
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+      "blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5",
+      "file": "sources/771/README.md"
+    },
+    {
+      "pr": 893,
+      "head": "27a293fbf6c93156a04ee8bd463256dd2e6d6041",
+      "path": "analysis/index14_j9_first_key_census_and_new_chart/README.md",
+      "blob": "bec7187e1456329570686cf02c16f207fbd77959",
+      "file": "sources/893/README.md"
+    },
+    {
+      "pr": 944,
+      "head": "d669ab5a11e316de76fec5dac84d72a8d1370936",
+      "path": "analysis/pell250-plus10-determinant31/README.md",
+      "blob": "aeb37cdd65966d25c461fb38580d9a464cbd6a16",
+      "file": "sources/944/README.md"
+    },
+    {
+      "pr": 947,
+      "head": "5e27493ba6f30d36f8c69532f7e3593c2d635d22",
+      "path": "analysis/index14-j9-new-thick-eleven-thin-p13/README.md",
+      "blob": "3fb9b35fa23ea6fb957e7bac74bd07c5646c70ad",
+      "file": "sources/947/README.md"
+    },
+    {
+      "pr": 947,
+      "head": "5e27493ba6f30d36f8c69532f7e3593c2d635d22",
+      "path": "analysis/index14-j9-new-thick-eleven-thin-p13/new_keys13_thin.out",
+      "blob": "917541d9ff549baca398b37b2b70e9acff5bfb62",
+      "file": "sources/947/new_keys13_thin.out"
+    },
+    {
+      "pr": 948,
+      "head": "7aedba838a2c249d0624044b7012c4ae0b1306ae",
+      "path": "analysis/native-typeii-high-det-common-root-count/README.md",
+      "blob": "5a61153f7c1bc686977076e00e98719c4644a9cb",
+      "file": "sources/948/README.md"
+    },
+    {
+      "pr": 949,
+      "head": "e9e3c8fbb1e9f8e13665871c590c1127836f14ae",
+      "path": "analysis/pell250-plus10-aligned-trace-bound/README.md",
+      "blob": "0ceae1fb212e73d231d20d4ca036cf3343e18bb7",
+      "file": "sources/949/README.md"
+    },
+    {
+      "pr": 950,
+      "head": "d2db845a15b711623bb42bdc314076a2138d14c5",
+      "path": "analysis/native-three-remainder-shared-prime-cover/README.md",
+      "blob": "42fbad46bc101dfd6e716a7a7d88468b25addf3f",
+      "file": "sources/950/README.md"
+    },
+    {
+      "pr": 787,
+      "head": "d3a72fb153a9b9ce796b9832c6d0c461caef65fe",
+      "path": "analysis/research-index/README.md",
+      "file": "sources/787/initial-index.md",
+      "blob": "1b6fc0503bceb32e96345da012524e1ba2254df3"
+    },
+    {
+      "pr": 787,
+      "head": "d3a72fb153a9b9ce796b9832c6d0c461caef65fe",
+      "path": "analysis/research-index/wave-02/README.md",
+      "file": "sources/787/wave-02.md",
+      "blob": "d12947baf7729d7711b23ed2fcc0c6a66eb7a434"
+    },
+    {
+      "pr": 787,
+      "head": "d3a72fb153a9b9ce796b9832c6d0c461caef65fe",
+      "path": "analysis/research-index/wave-03/README.md",
+      "file": "sources/787/wave-03.md",
+      "blob": "dbc555c0cd3a766e5ffa28df603ae5f1b491b802"
+    },
+    {
+      "pr": 936,
+      "head": "f76fe77a5596204d368b74c5d442e4c35cf1ee83",
+      "path": "analysis/native-typeii-f11-coarse-projection/README.md",
+      "blob": "8b7bc1ee83988b124798261945a832eae51fca43",
+      "file": "sources/936/README.md"
+    },
+    {
+      "pr": 946,
+      "head": "a00e15153d5f370481bbe458adb46bebf46f59b8",
+      "path": "analysis/native-marked-bottom-height-strip/README.md",
+      "blob": "efdc7d79044b4616a29da0e6ea9f7df3ccac59fc",
+      "file": "sources/946/README.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": 948,
+      "target": 952,
+      "role": "original high-band shoulder"
+    },
+    {
+      "source": 947,
+      "target": 953,
+      "role": "prior eleven thin keys and thick comparison"
+    },
+    {
+      "source": 893,
+      "target": 953,
+      "role": "121 active p12 keys and named p13 key"
+    },
+    {
+      "source": 771,
+      "target": 953,
+      "role": "frozen arithmetic stack"
+    },
+    {
+      "source": 944,
+      "target": 954,
+      "role": "two determinant-31 classes"
+    },
+    {
+      "source": 949,
+      "target": 954,
+      "role": "literal protected index and size comparison"
+    },
+    {
+      "source": 213,
+      "target": 954,
+      "role": "47 original protected negative gates"
+    },
+    {
+      "source": 950,
+      "target": 955,
+      "role": "next native bottom shell"
+    },
+    {
+      "source": 948,
+      "target": 956,
+      "role": "lifted shoulder roots"
+    },
+    {
+      "source": 952,
+      "target": 956,
+      "role": "true side square"
+    },
+    {
+      "source": 944,
+      "target": 957,
+      "role": "determinant-31 family"
+    },
+    {
+      "source": 954,
+      "target": 957,
+      "role": "different first-column family; comparison"
+    },
+    {
+      "source": 213,
+      "target": 957,
+      "role": "47 original protected negative gates"
+    },
+    {
+      "source": 956,
+      "target": 958,
+      "role": "distinct Vaughan-prime remainder"
+    },
+    {
+      "source": 950,
+      "target": 959,
+      "role": "formal marked shell progression"
+    },
+    {
+      "source": 955,
+      "target": 959,
+      "role": "same unresolved boundary"
+    },
+    {
+      "source": 944,
+      "target": 960,
+      "role": "two integral determinant-31 classes"
+    },
+    {
+      "source": 958,
+      "target": 961,
+      "role": "remaining actual occupied-prime variable"
+    },
+    {
+      "source": 936,
+      "target": 952,
+      "role": "Original Vaughan weights and fixed-modulus density cancellation"
+    },
+    {
+      "source": 946,
+      "target": 955,
+      "role": "Certified lower strip preceding the first unresolved shell"
+    }
+  ],
+  "edge_scope": "Proof inputs, replay inputs, and scope comparisons; no Git ancestry inference."
+}

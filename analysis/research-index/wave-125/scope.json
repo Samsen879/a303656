@@ -1,0 +1,44 @@
+{
+  "wave": 125,
+  "priority": [367,356,693,"765–774"],
+  "results": {
+    "1596": {
+      "head": "8a81baa7fe8360ea6e97b963cee7155e6f27da8d",
+      "conditional_periods": [48,80],
+      "old_fiber_refinement": [6,10],
+      "fibers_per_parity": 30,
+      "labels_per_fiber": 64,
+      "eventual_p5_label": "3^c",
+      "inverse_cube_root_multiplier_euler": "9333/10000",
+      "inverse_cube_root_multiplier_exact": "938/1000",
+      "floor_linear_ratio": "605463451/733373625",
+      "applied_threshold": "2^(Q^4), Q=2^(2*w^2), w=17*2^361",
+      "caps_ppm_even_odd_overall": ["225.005090738971","226.889993808493","224.205163438672"],
+      "proof_dependencies": [374,380,1560,1587,1589]
+    },
+    "1598": {
+      "head": "6cb57050abd910b70269545c0eec1df4f358c1f5",
+      "slices": [71,179],
+      "scope": "fixed finite complete-coordinate CRT tree and fixed predictor relative-square certificate",
+      "growth": "Omega((epsilon log(1/epsilon))^(-1/2)) in average log leaf modulus",
+      "finite_bit_energy": "7709/7862580",
+      "finite_within_bit_residual": "104697589/238825867500",
+      "actual_control": {"points":152,"label_occurrences":76,"gaussian_sum":28600,"weighted_sum":"17955980/627"},
+      "proof_dependencies": [208],
+      "full_profile_compressed_transfer": "open"
+    },
+    "1594": {
+      "head": "45e8b43b2c4f8a30378826d2f15a4c9b360ed32c",
+      "mod4_survivor_counts": [0,0,0,1],
+      "degree16_dyadic_rank": 34,
+      "literal_rank7_C": "UNKNOWN"
+    }
+  },
+  "retained_best_effective": {
+    "pr": 1592,
+    "threshold": "2^(2^1280)",
+    "caps_ppm_even_odd_overall": ["225.004953862798","226.889986320740","224.205091256709"]
+  },
+  "retained_asymptotic": 1529,
+  "git_ancestry_audited": false
+}

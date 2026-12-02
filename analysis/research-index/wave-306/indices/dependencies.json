@@ -1,0 +1,45 @@
+{
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "heads": {
+    "2418": "147a9b88e92c170be877ff265f33582a32a116a2",
+    "2447": "a1065924c09af4357b73e061a7fbf021cc13e2eb",
+    "2276": "e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb",
+    "2426": "50a287b71ecffef52020d9122a8ffcc5bffb0024",
+    "2431": "8d2fb4952f9117a4e8eaffd88c176b708471ed5d",
+    "2434": "b2852387ddf900fea27db3a20647af1c517be889",
+    "2448": "d5923ef66ca0378d8e1f03a1afc1e4437b897597",
+    "2420": "f114a172b1f23b048bc62409c18197a8b41dd33c",
+    "2438": "3e923bc7d785e3475c79b75a23926353aed23c5f",
+    "2445": "e9b35bbfda673d9c722c7a28a0c292e5795b37f7",
+    "2449": "fa37e137088e8cf79b007d0fc39e0ccc1d5bf8c8",
+    "2450": "1d39955777f9a2c59d39433bf30fe69882592367",
+    "2451": "0dc12f4712bfa07476bee56361e3f3ae01a406a9"
+  },
+  "edges": {
+    "2451": [
+      "2418",
+      "2447",
+      "wave-292",
+      "wave-295",
+      "wave-305 (alternate group algorithm)"
+    ],
+    "2450": [
+      "2276",
+      "2426",
+      "2431",
+      "2434",
+      "2448"
+    ],
+    "2449": [
+      "2420",
+      "2438",
+      "2445"
+    ]
+  },
+  "audited_seals": {
+    "wave-292": "4d8e424ce0a577305ae78f3a4cf0f9dd9f0b8268",
+    "wave-295": "6c7c43c34fbf6c31c0ff6ac212e91c40549230bf",
+    "wave-305": "653ffc6ae22374e927c06e8c22ed86f46439e1c9"
+  },
+  "wave_295_published": "b754e803649e66853b1575b303769a31a875fd7d"
+}

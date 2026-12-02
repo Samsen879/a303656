@@ -1,0 +1,731 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline": {
+    "pr": 787,
+    "head": "3487612e3e9f1982d89904646aa2a3475af400d5",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "file": "sources/787/FOLLOWUP.md",
+    "blob": "9bf26d4009608d42d9f1666eb162c784bbec8644"
+  },
+  "prs": {
+    "787": {
+      "pr": 787,
+      "head": "3487612e3e9f1982d89904646aa2a3475af400d5",
+      "branch": "research/maintained-theorem-index",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+      "files": []
+    },
+    "985": {
+      "pr": 985,
+      "head": "1e920661a7cd982b056c916e0718d321fcccc573",
+      "branch": "research/native-four-read-two-shared-index-saving",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Bound four native prime reads when both actual exponent indices are shared",
+      "files": [
+        [
+          "analysis/native-four-read-two-shared-index-saving/README.md",
+          "1042e1ab46df88768840e1ec538a44926f49516f"
+        ],
+        [
+          "analysis/native-four-read-two-shared-index-saving/replay-output.txt",
+          "30207efc0210d53600b6ef2af9ee0e7c9cd12577"
+        ],
+        [
+          "analysis/native-four-read-two-shared-index-saving/replay.mjs",
+          "1b596749b733ac8a6ef1ce26960ebc4399bb47c0"
+        ]
+      ]
+    },
+    "987": {
+      "pr": 987,
+      "head": "a135fd9b8b37bb83fb520cb50ce085ff8681a5f1",
+      "branch": "research/literal-rank7-directed-cross-ratio",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Generate rank-seven seed candidates by directed rather than pairwise Gram data",
+      "files": [
+        [
+          "analysis/literal-rank7-directed-cross-ratio/README.md",
+          "12b1e93fec3ce8f3c09c977fb6dff8da44c43cd4"
+        ],
+        [
+          "analysis/literal-rank7-directed-cross-ratio/replay-output.txt",
+          "31f3199c21591e4ebd136e9d00e7a40e2785f0e3"
+        ],
+        [
+          "analysis/literal-rank7-directed-cross-ratio/replay.py",
+          "3086cf9938b1be2f0ca76b801f3d4f552ccadecf"
+        ]
+      ]
+    },
+    "988": {
+      "pr": 988,
+      "head": "5ceccce46079bc1c8d52eabc07ef7b83f755d96d",
+      "branch": "research/native-ordinary-height-fixed-resultant-gate",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Compress a native ordinary-height slope family into one fixed resultant",
+      "files": [
+        [
+          "analysis/native-ordinary-height-fixed-resultant-gate/README.md",
+          "fb51c8911a3c5d01106b4a8c17992499aa7451ae"
+        ],
+        [
+          "analysis/native-ordinary-height-fixed-resultant-gate/replay-output.txt",
+          "4e5c4243c6681caa6f498adcc426b57241fadf72"
+        ],
+        [
+          "analysis/native-ordinary-height-fixed-resultant-gate/replay.py",
+          "6798bb793a88a43d553ac5f0e25c0dc36dcfc1f5"
+        ]
+      ]
+    },
+    "989": {
+      "pr": 989,
+      "head": "97819fd0e9bc4acd814434c40b7b72234db9c10d",
+      "branch": "research/native-four-read-one-shared-index",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Bound the four-read hard-window block with exactly one shared native index",
+      "files": [
+        [
+          "analysis/native-four-read-one-shared-index/README.md",
+          "749fbb7c91cded171cdf29623d91c115ad54f6e1"
+        ],
+        [
+          "analysis/native-four-read-one-shared-index/replay-output.txt",
+          "391557c1153ffd01f73f38945fe60fd3ffeecb18"
+        ],
+        [
+          "analysis/native-four-read-one-shared-index/replay.mjs",
+          "dd75353bdbf7ab9ca39f770be3911750862c91c8"
+        ]
+      ]
+    },
+    "990": {
+      "pr": 990,
+      "head": "589f9570e8bf8f8a8ba684d064387ee85315db5e",
+      "branch": "research/literal-rank7-gram-cut-reflection-orbit",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Reduce the rank-seven seed to a conic cut and exhaust one integer reflection orbit",
+      "files": [
+        [
+          "analysis/literal-rank7-gram-cut-reflection-orbit/README.md",
+          "ac6d8c33a50eadbe7c802377eefcebd9151c4e11"
+        ],
+        [
+          "analysis/literal-rank7-gram-cut-reflection-orbit/replay-output.txt",
+          "d7b420256bee82b448e59f89e811362563866f01"
+        ],
+        [
+          "analysis/literal-rank7-gram-cut-reflection-orbit/replay.py",
+          "00e815ef337147cf65961bd0330794daa6878fe3"
+        ]
+      ]
+    },
+    "991": {
+      "pr": 991,
+      "head": "84ecee4828bec5746a4660c2ab91321f67b2a70b",
+      "branch": "research/native-resultant-lcm-batch-with-integral-check",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Batch resultant tests with one residue oracle per LCM block and separate exact reconstruction",
+      "files": [
+        [
+          "analysis/native-resultant-lcm-batch-with-integral-check/README.md",
+          "cdd993ba04442b0c58933a9cf5384a1d9e0910b1"
+        ],
+        [
+          "analysis/native-resultant-lcm-batch-with-integral-check/replay-output.txt",
+          "96dbf667bc84ecea8bc755e7ae19763af2771e5f"
+        ],
+        [
+          "analysis/native-resultant-lcm-batch-with-integral-check/replay.py",
+          "d72cc2845bcb8704ac275f80c711455d52b3a646"
+        ]
+      ]
+    },
+    "992": {
+      "pr": 992,
+      "head": "382e514cfd8e3bc47b6d2fbf00d37bf2e0f7155e",
+      "branch": "research/native-four-distinct-joint-edge-crt",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Control the four-distinct-index region with a large six-edge CRT modulus",
+      "files": [
+        [
+          "analysis/native-four-distinct-joint-edge-crt/README.md",
+          "4c9a2727cd3fb1b04ccbb6353a3ba4913f2283c1"
+        ],
+        [
+          "analysis/native-four-distinct-joint-edge-crt/replay-output.txt",
+          "85ed59c67b3600153e02890af90743b42424631d"
+        ],
+        [
+          "analysis/native-four-distinct-joint-edge-crt/replay.mjs",
+          "abe81cb8ed52ef6bcc687872c33eea71a7e6d53f"
+        ]
+      ]
+    },
+    "993": {
+      "pr": 993,
+      "head": "10cf923f26bc9ba2248113bb6fe19085616e5cfe",
+      "branch": "research/native-k92-p14-affine-chart-transport",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Classify K9(2) at p14 with a necessary chart relabeling",
+      "files": [
+        [
+          "analysis/native-k92-p14-affine-chart-transport/README.md",
+          "27d3f4b3c0a719b808b42f69bf950d6159fd021a"
+        ],
+        [
+          "analysis/native-k92-p14-affine-chart-transport/k92_14.out",
+          "dda83f950d0a87a05333e4c0eeabae15c47de9f6"
+        ],
+        [
+          "analysis/native-k92-p14-affine-chart-transport/k92_14.py",
+          "b30d5fbf96ee561a8e59c7d15c0b96370271937c"
+        ],
+        [
+          "analysis/native-k92-p14-affine-chart-transport/raw_k92_p14.py",
+          "5eb4c7a7b3a3409684f76d5eadcd3137d093fbb5"
+        ]
+      ]
+    },
+    "994": {
+      "pr": 994,
+      "head": "7f7a22107eeca6be34e056ba8f0cb26579be100b",
+      "branch": "research/literal-rank7-singular-homogeneous-conic",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "title": "Handle even inert factors in the rank-seven homogeneous conic certificate",
+      "files": [
+        [
+          "analysis/literal-rank7-singular-homogeneous-conic/README.md",
+          "d32a43edfd9174d6c71616387ac950dde962bd88"
+        ],
+        [
+          "analysis/literal-rank7-singular-homogeneous-conic/replay-output.txt",
+          "82ab8a64aa9b3d9c57d89e7f2b0c566e68e8649a"
+        ],
+        [
+          "analysis/literal-rank7-singular-homogeneous-conic/replay.py",
+          "efbbb633355e759709ee1534f28633b81a3214f4"
+        ]
+      ]
+    }
+  },
+  "sources": [
+    {
+      "pr": 985,
+      "path": "analysis/native-four-read-two-shared-index-saving/README.md",
+      "blob": "1042e1ab46df88768840e1ec538a44926f49516f",
+      "head": "1e920661a7cd982b056c916e0718d321fcccc573",
+      "file": "sources/985/README.md"
+    },
+    {
+      "pr": 985,
+      "path": "analysis/native-four-read-two-shared-index-saving/replay-output.txt",
+      "blob": "30207efc0210d53600b6ef2af9ee0e7c9cd12577",
+      "head": "1e920661a7cd982b056c916e0718d321fcccc573",
+      "file": "sources/985/replay-output.txt"
+    },
+    {
+      "pr": 985,
+      "path": "analysis/native-four-read-two-shared-index-saving/replay.mjs",
+      "blob": "1b596749b733ac8a6ef1ce26960ebc4399bb47c0",
+      "head": "1e920661a7cd982b056c916e0718d321fcccc573",
+      "file": "sources/985/replay.mjs"
+    },
+    {
+      "pr": 987,
+      "path": "analysis/literal-rank7-directed-cross-ratio/README.md",
+      "blob": "12b1e93fec3ce8f3c09c977fb6dff8da44c43cd4",
+      "head": "a135fd9b8b37bb83fb520cb50ce085ff8681a5f1",
+      "file": "sources/987/README.md"
+    },
+    {
+      "pr": 987,
+      "path": "analysis/literal-rank7-directed-cross-ratio/replay-output.txt",
+      "blob": "31f3199c21591e4ebd136e9d00e7a40e2785f0e3",
+      "head": "a135fd9b8b37bb83fb520cb50ce085ff8681a5f1",
+      "file": "sources/987/replay-output.txt"
+    },
+    {
+      "pr": 987,
+      "path": "analysis/literal-rank7-directed-cross-ratio/replay.py",
+      "blob": "3086cf9938b1be2f0ca76b801f3d4f552ccadecf",
+      "head": "a135fd9b8b37bb83fb520cb50ce085ff8681a5f1",
+      "file": "sources/987/replay.py"
+    },
+    {
+      "pr": 988,
+      "path": "analysis/native-ordinary-height-fixed-resultant-gate/README.md",
+      "blob": "fb51c8911a3c5d01106b4a8c17992499aa7451ae",
+      "head": "5ceccce46079bc1c8d52eabc07ef7b83f755d96d",
+      "file": "sources/988/README.md"
+    },
+    {
+      "pr": 988,
+      "path": "analysis/native-ordinary-height-fixed-resultant-gate/replay-output.txt",
+      "blob": "4e5c4243c6681caa6f498adcc426b57241fadf72",
+      "head": "5ceccce46079bc1c8d52eabc07ef7b83f755d96d",
+      "file": "sources/988/replay-output.txt"
+    },
+    {
+      "pr": 988,
+      "path": "analysis/native-ordinary-height-fixed-resultant-gate/replay.py",
+      "blob": "6798bb793a88a43d553ac5f0e25c0dc36dcfc1f5",
+      "head": "5ceccce46079bc1c8d52eabc07ef7b83f755d96d",
+      "file": "sources/988/replay.py"
+    },
+    {
+      "pr": 989,
+      "path": "analysis/native-four-read-one-shared-index/README.md",
+      "blob": "749fbb7c91cded171cdf29623d91c115ad54f6e1",
+      "head": "97819fd0e9bc4acd814434c40b7b72234db9c10d",
+      "file": "sources/989/README.md"
+    },
+    {
+      "pr": 989,
+      "path": "analysis/native-four-read-one-shared-index/replay-output.txt",
+      "blob": "391557c1153ffd01f73f38945fe60fd3ffeecb18",
+      "head": "97819fd0e9bc4acd814434c40b7b72234db9c10d",
+      "file": "sources/989/replay-output.txt"
+    },
+    {
+      "pr": 989,
+      "path": "analysis/native-four-read-one-shared-index/replay.mjs",
+      "blob": "dd75353bdbf7ab9ca39f770be3911750862c91c8",
+      "head": "97819fd0e9bc4acd814434c40b7b72234db9c10d",
+      "file": "sources/989/replay.mjs"
+    },
+    {
+      "pr": 990,
+      "path": "analysis/literal-rank7-gram-cut-reflection-orbit/README.md",
+      "blob": "ac6d8c33a50eadbe7c802377eefcebd9151c4e11",
+      "head": "589f9570e8bf8f8a8ba684d064387ee85315db5e",
+      "file": "sources/990/README.md"
+    },
+    {
+      "pr": 990,
+      "path": "analysis/literal-rank7-gram-cut-reflection-orbit/replay-output.txt",
+      "blob": "d7b420256bee82b448e59f89e811362563866f01",
+      "head": "589f9570e8bf8f8a8ba684d064387ee85315db5e",
+      "file": "sources/990/replay-output.txt"
+    },
+    {
+      "pr": 990,
+      "path": "analysis/literal-rank7-gram-cut-reflection-orbit/replay.py",
+      "blob": "00e815ef337147cf65961bd0330794daa6878fe3",
+      "head": "589f9570e8bf8f8a8ba684d064387ee85315db5e",
+      "file": "sources/990/replay.py"
+    },
+    {
+      "pr": 787,
+      "head": "3487612e3e9f1982d89904646aa2a3475af400d5",
+      "path": "analysis/research-index/FOLLOWUP.md",
+      "file": "sources/787/FOLLOWUP.md",
+      "blob": "9bf26d4009608d42d9f1666eb162c784bbec8644"
+    },
+    {
+      "pr": 787,
+      "head": "3487612e3e9f1982d89904646aa2a3475af400d5",
+      "path": "analysis/research-index/README.md",
+      "file": "sources/787/initial-index.md",
+      "blob": "73c3b08bf9e57ba8ee6e518cb5301ada10ee3e0a"
+    },
+    {
+      "pr": 787,
+      "head": "3487612e3e9f1982d89904646aa2a3475af400d5",
+      "path": "analysis/research-index/wave-20/README.md",
+      "file": "sources/787/wave-20.md",
+      "blob": "d2fc328331a4ba77c35e72cb79d34cdc15db27c7"
+    },
+    {
+      "pr": 787,
+      "head": "3487612e3e9f1982d89904646aa2a3475af400d5",
+      "path": "analysis/research-index/wave-20/priority-followup.md",
+      "file": "sources/787/wave-20-priority.md",
+      "blob": "1251f5b861063c4fb39553d3cd44aa1f6fb06194"
+    },
+    {
+      "pr": 991,
+      "path": "analysis/native-resultant-lcm-batch-with-integral-check/README.md",
+      "blob": "cdd993ba04442b0c58933a9cf5384a1d9e0910b1",
+      "head": "84ecee4828bec5746a4660c2ab91321f67b2a70b",
+      "file": "sources/991/README.md"
+    },
+    {
+      "pr": 991,
+      "path": "analysis/native-resultant-lcm-batch-with-integral-check/replay-output.txt",
+      "blob": "96dbf667bc84ecea8bc755e7ae19763af2771e5f",
+      "head": "84ecee4828bec5746a4660c2ab91321f67b2a70b",
+      "file": "sources/991/replay-output.txt"
+    },
+    {
+      "pr": 991,
+      "path": "analysis/native-resultant-lcm-batch-with-integral-check/replay.py",
+      "blob": "d72cc2845bcb8704ac275f80c711455d52b3a646",
+      "head": "84ecee4828bec5746a4660c2ab91321f67b2a70b",
+      "file": "sources/991/replay.py"
+    },
+    {
+      "pr": 992,
+      "path": "analysis/native-four-distinct-joint-edge-crt/README.md",
+      "blob": "4c9a2727cd3fb1b04ccbb6353a3ba4913f2283c1",
+      "head": "382e514cfd8e3bc47b6d2fbf00d37bf2e0f7155e",
+      "file": "sources/992/README.md"
+    },
+    {
+      "pr": 992,
+      "path": "analysis/native-four-distinct-joint-edge-crt/replay-output.txt",
+      "blob": "85ed59c67b3600153e02890af90743b42424631d",
+      "head": "382e514cfd8e3bc47b6d2fbf00d37bf2e0f7155e",
+      "file": "sources/992/replay-output.txt"
+    },
+    {
+      "pr": 992,
+      "path": "analysis/native-four-distinct-joint-edge-crt/replay.mjs",
+      "blob": "abe81cb8ed52ef6bcc687872c33eea71a7e6d53f",
+      "head": "382e514cfd8e3bc47b6d2fbf00d37bf2e0f7155e",
+      "file": "sources/992/replay.mjs"
+    },
+    {
+      "pr": 993,
+      "path": "analysis/native-k92-p14-affine-chart-transport/README.md",
+      "blob": "27d3f4b3c0a719b808b42f69bf950d6159fd021a",
+      "head": "10cf923f26bc9ba2248113bb6fe19085616e5cfe",
+      "file": "sources/993/README.md"
+    },
+    {
+      "pr": 993,
+      "path": "analysis/native-k92-p14-affine-chart-transport/k92_14.out",
+      "blob": "dda83f950d0a87a05333e4c0eeabae15c47de9f6",
+      "head": "10cf923f26bc9ba2248113bb6fe19085616e5cfe",
+      "file": "sources/993/k92_14.out"
+    },
+    {
+      "pr": 993,
+      "path": "analysis/native-k92-p14-affine-chart-transport/k92_14.py",
+      "blob": "b30d5fbf96ee561a8e59c7d15c0b96370271937c",
+      "head": "10cf923f26bc9ba2248113bb6fe19085616e5cfe",
+      "file": "sources/993/k92_14.py"
+    },
+    {
+      "pr": 993,
+      "path": "analysis/native-k92-p14-affine-chart-transport/raw_k92_p14.py",
+      "blob": "5eb4c7a7b3a3409684f76d5eadcd3137d093fbb5",
+      "head": "10cf923f26bc9ba2248113bb6fe19085616e5cfe",
+      "file": "sources/993/raw_k92_p14.py"
+    },
+    {
+      "pr": 994,
+      "head": "7f7a22107eeca6be34e056ba8f0cb26579be100b",
+      "path": "analysis/literal-rank7-singular-homogeneous-conic/README.md",
+      "blob": "d32a43edfd9174d6c71616387ac950dde962bd88",
+      "file": "sources/994/README.md"
+    },
+    {
+      "pr": 994,
+      "head": "7f7a22107eeca6be34e056ba8f0cb26579be100b",
+      "path": "analysis/literal-rank7-singular-homogeneous-conic/replay-output.txt",
+      "blob": "82ab8a64aa9b3d9c57d89e7f2b0c566e68e8649a",
+      "file": "sources/994/replay-output.txt"
+    },
+    {
+      "pr": 994,
+      "head": "7f7a22107eeca6be34e056ba8f0cb26579be100b",
+      "path": "analysis/literal-rank7-singular-homogeneous-conic/replay.py",
+      "blob": "efbbb633355e759709ee1534f28633b81a3214f4",
+      "file": "sources/994/replay.py"
+    }
+  ],
+  "upstream": [
+    {
+      "pr": 945,
+      "head": "7e1b6c6671bb8361b97166e7c7d3534fea8fa44f",
+      "path": "analysis/native-typeii-smoothed-high-det-far-roots/README.md",
+      "blob": "9c71d291d859c072af52960701306993cc13a966",
+      "file": "sources/945/README.md"
+    },
+    {
+      "pr": 948,
+      "head": "7aedba838a2c249d0624044b7012c4ae0b1306ae",
+      "path": "analysis/native-typeii-high-det-common-root-count/README.md",
+      "blob": "5a61153f7c1bc686977076e00e98719c4644a9cb",
+      "file": "sources/948/README.md"
+    },
+    {
+      "pr": 961,
+      "head": "06254d7020c16d30ec3877a46618d685c8e06f4b",
+      "path": "analysis/native-typeii-shoulder-composite-switch/README.md",
+      "blob": "0e6a46ba5574e92d9c6125689de9d782a7358a8d",
+      "file": "sources/961/README.md"
+    },
+    {
+      "path": "analysis/native-signed-crt-cross-address-energy/README.md",
+      "blob": "fe5e98a3e2a0472a032bb48468f7dad74f11bd6e",
+      "pr": 980,
+      "head": "68df6f88162b8b2e8c263afb7287a52dfda900a2",
+      "file": "sources/980/README.md"
+    },
+    {
+      "path": "analysis/literal-rank7-jacobi-seed-obstruction/README.md",
+      "blob": "bd4510cf170cf7aacc4898c3e7aaa9f37d93b37a",
+      "pr": 982,
+      "head": "a17db5e5e110c676e914521db20016ad9cbbe60b",
+      "file": "sources/982/README.md"
+    },
+    {
+      "path": "analysis/native-split-only-direction-joint-mod23-veto/README.md",
+      "blob": "f76abf0bf5d734b93c5b35eb84eeb3c2a506ef5a",
+      "pr": 983,
+      "head": "ddf8096c9a110a392e54fe88d7908f0b7e2b9ddf",
+      "file": "sources/983/README.md"
+    },
+    {
+      "path": "analysis/native-coupled-gaussian-content-split/README.md",
+      "blob": "202f439636d77d12ade410f912c624a353024319",
+      "pr": 981,
+      "head": "0ea2331c89613eee33be511531a6ca2ab04d5c79",
+      "file": "sources/981/README.md"
+    },
+    {
+      "pr": 925,
+      "head": "f747a34bf056d813c023861f1b43628575bcb219",
+      "path": "analysis/rank7-c-squared-isotropy-certificate/README.md",
+      "blob": "eddf0912b419c3368bf7b42709553bcd18f27633",
+      "file": "sources/925/README.md"
+    },
+    {
+      "pr": 986,
+      "head": "89f443459352529e1cb15593a65cbfe175cd57c0",
+      "path": "analysis/native-k9-0-1-fourteenth-transport/README.md",
+      "blob": "869a53d37d1ce215cd0f6b3f31abe6637c35f50a",
+      "file": "sources/986/README.md"
+    },
+    {
+      "pr": 972,
+      "head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "path": "analysis/native-j9-p13-complete-key-partition/merge_j9_13.out",
+      "blob": "36ec6993f92cb23d196289e30e4dba6e6f160164",
+      "file": "sources/972/merge_j9_13.out"
+    },
+    {
+      "pr": 345,
+      "head": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+      "path": "analysis/r12_index76_literal_first_failure/README.md",
+      "blob": "d3d70ca47dc0702495cc415eaef3a8db8dc44e9e",
+      "file": "sources/345/README.md"
+    },
+    {
+      "pr": 345,
+      "head": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+      "path": "analysis/r12_index76_literal_first_failure/parent_ledger.txt",
+      "blob": "52fcfbed273e6c644e9a56e38ca04c03d4725c99",
+      "file": "sources/345/parent_ledger.txt"
+    },
+    {
+      "pr": 693,
+      "head": "f563e903d1c083157a5ff3f94d906ce220a12cdf",
+      "path": "analysis/r12-index76-complete-19487171-parent-audit/audit.py",
+      "blob": "8c434e7b188358e981a81a14bfb50026aaaf22d8",
+      "file": "sources/693/audit.py"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/root.log",
+      "blob": "5456891355f59191c022a0e25de947308d2ce983",
+      "file": "sources/367/root.log"
+    },
+    {
+      "pr": 356,
+      "head": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+      "path": "analysis/r12_global_fixed68_fibre_discounts/README.md",
+      "blob": "3c08f8abb03c404e9f9b492847465843cb5289d8",
+      "file": "sources/356/README.md"
+    },
+    {
+      "pr": 328,
+      "head": "cb3e8c8ad24e959ac97640fa5fc36b3d5ef0ae1a",
+      "path": "analysis/r12_native_q8_tenth/q8_ninth.py",
+      "blob": "23757b912d54d329ab5ad2f7f739bb98e6d48224",
+      "file": "sources/328/q8_ninth.py"
+    },
+    {
+      "pr": 205,
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/README.md",
+      "blob": "66bd56f9f66655761a962ea81f842a64740add74",
+      "file": "sources/205/README.md"
+    },
+    {
+      "pr": 756,
+      "head": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+      "path": "analysis/r12-native-index12-thirteenth-lifts/README.md",
+      "blob": "9896c8b7b5ce5242bd3d095ec65581df27ccbd61",
+      "file": "sources/756/README.md"
+    },
+    {
+      "pr": 771,
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+      "blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5",
+      "file": "sources/771/README.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": 980,
+      "target": 985,
+      "role": "Proof: fixed two-index subblock of remaining CRT energy"
+    },
+    {
+      "source": 945,
+      "target": 985,
+      "role": "Proof: original positive shoulder"
+    },
+    {
+      "source": 948,
+      "target": 985,
+      "role": "Proof: lifted native addresses"
+    },
+    {
+      "source": 982,
+      "target": 987,
+      "role": "Proof: reduced Jacobi gate and literal Gram"
+    },
+    {
+      "source": 983,
+      "target": 988,
+      "role": "Proof/scope: modified ordinary-height split slope family"
+    },
+    {
+      "source": 981,
+      "target": 988,
+      "role": "Proof: Gaussian content and integer displacement"
+    },
+    {
+      "source": 985,
+      "target": 989,
+      "role": "Comparison: shared exponent cases"
+    },
+    {
+      "source": 945,
+      "target": 989,
+      "role": "Proof: original positive shoulder"
+    },
+    {
+      "source": 948,
+      "target": 989,
+      "role": "Proof: lifted affine address"
+    },
+    {
+      "source": 961,
+      "target": 989,
+      "role": "Proof: original hard window"
+    },
+    {
+      "source": 987,
+      "target": 990,
+      "role": "Proof: directed seed ratios"
+    },
+    {
+      "source": 925,
+      "target": 990,
+      "role": "Proof: literal C-squared certificate"
+    },
+    {
+      "source": 988,
+      "target": 991,
+      "role": "Proof: fixed resultant and reconstruction"
+    },
+    {
+      "source": 945,
+      "target": 992,
+      "role": "Proof: physical exponent box"
+    },
+    {
+      "source": 948,
+      "target": 992,
+      "role": "Proof: original lifted address"
+    },
+    {
+      "source": 989,
+      "target": 992,
+      "role": "Comparison: distinct vs shared exponent cases"
+    },
+    {
+      "source": 972,
+      "target": 993,
+      "role": "Coverage: earlier full p13 partition and targeted K9(2) census"
+    },
+    {
+      "source": 986,
+      "target": 993,
+      "role": "Proof/comparison: corrected K9 pair transport"
+    },
+    {
+      "source": 205,
+      "target": 993,
+      "role": "Dense replay: fixed data"
+    },
+    {
+      "source": 756,
+      "target": 993,
+      "role": "Dense replay: p13 modules"
+    },
+    {
+      "source": 771,
+      "target": 993,
+      "role": "Dense replay: coefficient stack"
+    },
+    {
+      "source": 328,
+      "target": 345,
+      "role": "Replay: exact q8 ninth-layer source"
+    },
+    {
+      "source": 345,
+      "target": 693,
+      "role": "Data: frozen parent ledger"
+    },
+    {
+      "source": 990,
+      "target": 994,
+      "role": "Proof: unit conic baseline"
+    },
+    {
+      "source": 925,
+      "target": 994,
+      "role": "Proof: original C-squared certificate"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "986ec832b6dcc5100bfdc097deedb60c98cc9835737cc66bdcde4c1e632f2fcf",
+      "bytes": 9145
+    },
+    {
+      "path": "check.py",
+      "sha256": "f259e92c8c1f94a99be071702f10d0ef008a253cc445baeab0e56fe641862dd8",
+      "bytes": 7912
+    },
+    {
+      "path": "receipts/1192-original.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "receipts/1192-original.stdout",
+      "sha256": "4699f398e532e9a0ae354e2952d38af4f1c9f1433416bcf007b93a7996e9d0ba",
+      "bytes": 359
+    },
+    {
+      "path": "receipts/1196-original.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "receipts/1196-original.stdout",
+      "sha256": "ddab2ed86210f0a6ec7e8b38703dff46b18564f220a32a3fe95c334748c54fd0",
+      "bytes": 234
+    },
+    {
+      "path": "receipts/213-original.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "receipts/213-original.stdout",
+      "sha256": "395caaab7f85b143527b68f841c023d9b8b265c4d4bf9520490f22443010a6ea",
+      "bytes": 329
+    },
+    {
+      "path": "receipts/938-original.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "receipts/938-original.stdout",
+      "sha256": "33e263a231e9ecc2e7499fc1e95c6d9de05b12b739c5c90786de511d2315c50b",
+      "bytes": 66
+    },
+    {
+      "path": "receipts/independent.json",
+      "sha256": "8506a317f731574a8576f37cc803cbc571423576666ce85e6eb24311fd37a5ba",
+      "bytes": 412
+    },
+    {
+      "path": "receipts/independent.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "receipts/independent.stdout",
+      "sha256": "11d83035818e9f582579532293dc761d1b35f9377b490ad86b89edaacb8ed3cc",
+      "bytes": 308
+    },
+    {
+      "path": "receipts/original-runs.json",
+      "sha256": "e83cc99c66ef0fd923b4bdb09c0f5001c7f247c47e1f9fe951d1b6f0cc164fad",
+      "bytes": 2057
+    },
+    {
+      "path": "scope.json",
+      "sha256": "6245761df7d8beda76899609cb214d46b1498fca58d293dda85073fc0652810a",
+      "bytes": 1880
+    },
+    {
+      "path": "source-map.json",
+      "sha256": "3e7fe5047977ef01bc6543c393e0aa24b4c04e4951bccf55efc0b5964600b7d4",
+      "bytes": 3946
+    },
+    {
+      "path": "sources/1191/README.md",
+      "sha256": "f9e43fe33136ef9d3ce1d927aaf19a1d1c7bc0e64ac80e2f44ebb79134f54764",
+      "bytes": 4599
+    },
+    {
+      "path": "sources/1192/README.md",
+      "sha256": "0b57385cd859d9d6da43fb1bdf8c438cd6fc7ca41f6210ea781cb81e84cac2ac",
+      "bytes": 4735
+    },
+    {
+      "path": "sources/1192/verify_nine.py",
+      "sha256": "17cc0683829590fd8f9afe92e7ec4e6ba2f9ed12a6315cdd18be67e2da082e06",
+      "bytes": 3212
+    },
+    {
+      "path": "sources/1192/verify_sparse.py",
+      "sha256": "849ec0596b90c403a5e851139d468d5449044919ea51ab459862166137677600",
+      "bytes": 392
+    },
+    {
+      "path": "sources/1193/README.md",
+      "sha256": "1f0eae0bc6e2c8bb55e7ac0951478988a45ad944d030f5858c8edecf01e65d83",
+      "bytes": 4551
+    },
+    {
+      "path": "sources/1196/README.md",
+      "sha256": "d4075e85a9daeb9974dec35b5eea58859390ad49b9760e444b019719387b617b",
+      "bytes": 5250
+    },
+    {
+      "path": "sources/1196/uniform_haar_tail.py",
+      "sha256": "93a741d9bcc63ca140bdbd12c402de27645b4a25cffef8f8b7b881047ed3527c",
+      "bytes": 2202
+    },
+    {
+      "path": "sources/213/verify_nine.py",
+      "sha256": "17cc0683829590fd8f9afe92e7ec4e6ba2f9ed12a6315cdd18be67e2da082e06",
+      "bytes": 3212
+    },
+    {
+      "path": "sources/938/README.md",
+      "sha256": "fe0c8147304ac22e7d109bb84994c6be0a4f56611000ac5d74a85c30d272c068",
+      "bytes": 3115
+    },
+    {
+      "path": "sources/938/verify.py",
+      "sha256": "327043cf78f468cbcc6953465842c726513273fe9b74b065ab1fe88b67f5779b",
+      "bytes": 1483
+    }
+  ]
+}

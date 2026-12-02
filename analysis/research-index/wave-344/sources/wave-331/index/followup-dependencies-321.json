@@ -1,0 +1,60 @@
+{
+  "main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "observed_index_head": "fcb70fed4ea9dddd1941cf2446bbec0fb0395384",
+  "verified_heads": {
+    "2504": "a6225250e69b7a5da69f1d61fe50d3d0bd745918",
+    "2505": "e711f675d99c3e27aa4a1e0dec33c7a332468787",
+    "2506": "0ccb828540eb1e85cedc6cf26369148d2f00d094"
+  },
+  "preceding_local_seal": "2edefb457db993e0a1a31eebaf28a2ba30e04868",
+  "upstream_pins": {
+    "2497": "4dd12dc9239c8381bb9f3cba937588c7b59abaeb",
+    "2501": "7e1b72ddaadb5a64f06d3d8aca61e39e89136757",
+    "1912": "f324e758c198af5167200ffcc394164373fe034c",
+    "2339": "541339a9b57c213cdcf2bb21b1c9ccc3a9db7b24",
+    "2417": "cdf158435189b039b8f066efa7a45e46e5708ffc"
+  },
+  "edges": [
+    [
+      2504,
+      2497,
+      "Frozen cubic/twist and genus incidence. Earlier two genus-five cases and triple-pole genus-four proof."
+    ],
+    [
+      2505,
+      2417,
+      "Literal conic and vertical equations. The Pell proof does not require local solvability results or the frozen Pell residue."
+    ],
+    [
+      2506,
+      1912,
+      "Native D=13 direction, ordinary height, roots, and marked/inert conditions for the controls."
+    ],
+    [
+      2506,
+      2339,
+      "Exactly two existing integer witnesses and the byte-identical axis fixtures."
+    ],
+    [
+      2506,
+      2501,
+      "Shared axes and separate fixed-U nonunit/width comparison. Not an input to the new joint divisor."
+    ]
+  ],
+  "preserved_priorities": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "new_whole_window_cap": false
+}

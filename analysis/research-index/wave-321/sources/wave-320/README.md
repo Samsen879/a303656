@@ -1,0 +1,63 @@
+# A303656 independent audit — Wave 320
+
+#2502 certifies an earlier whole-window onset at \(L=1/1024\). #2498 verifies a necessary lattice ledger for a different, symmetric \(L=1/512\) design. #2501 verifies the exact native nonunit stock and its width restriction. [Exact Git and SHA-256 source pins](indices/blobs.json) · [Draft readbacks](indices/readback.json) · [Certificate map](index/certificates.json)
+
+## #2502 — asymmetric full window
+
+Head **6cb8781e97b19db4f041d1abe27e6685752e1b25**. For every real \(X\ge2^{2^{40}}\), the original exception proportion on \((X,2X]\), with \(N_X=\lfloor2X\rfloor-\lfloor X\rfloor\), is strictly below **1858.645341872414 ppm** using \(K_{42}<2/3\). The separate physical \(K_{42}<277/1000\) certificate gives **1857.925381913380 ppm**. The tighter #2494 and #2490 bounds keep their later onsets. [Pinned proof and scope](sources/2502/README.md) · [Updated Pareto table](index/best-onsets.md)
+
+### Where the lower 5-axis gate enters
+
+For an actual unretained prime \(p>Z\), let \(a=\operatorname{ord}_p3\), \(b=\operatorname{ord}_p5\), \(m=\max(a,b)\), \(h=\operatorname{lcm}(a,b)\). The complete reservoirs force \(a>10^6\) and \(b>40000\). In the sparse range \(4(mh)^2\le p^3\), the larger subgroup alone pays \(m\ge10^6\); the joint size is \(m\le h\le m^2\). Thus \(z=(mh)^{1/3}\ge10^4\), the original floors give \(A/h\le.008\), and the least-block exponent and multiplicity stay below \(p\). The directed degree-per-multiplicity estimate is strictly below \(12z/5\). In the complementary range the original normalization of the Jacobi term gives \(3/p\). After the literal double zero-difference term, the admissible prime bound is
+\[
+ \rho(p)\le \frac1{aH_5}+\frac{12}{5a^{4/3}}+\frac3p.
+\]
+The \(40000\) gate serves the first term. The order-contradiction argument for omitted full prime powers uses \(L_3(10^6)\) alone. [Pinned max-axis rounding](sources/antecedents/wave-292-README.md) · [Finite-field identity and normalization](sources/antecedents/GLOBAL_ENERGY_AND_TAUBERIAN.md)
+
+### Complete conditional clock and dyadic Abel
+
+Separate the full \(p^\nu\) from a mixed modulus \(p^\nu d\). Prescribe the prime collision residues for all four exponents and fix the other three full exponent addresses. The free 3-exponent is uniform on the class determined by its order \(a\) at \(p\), even if the cofactor contains powers of 5. Its image on the actual \(d\) has \(k/\gcd(a,k)\) values for \(k=\operatorname{ord}_d3\), and the additive equality selects at most one. The weight \(f=\gcd(a,k)/k\) therefore multiplies the same event, giving \(\rho(p^\nu d)\le f\rho(p)\). The unconditioned bound \(1/k\) also holds. Subadditivity allows paying the first two terms by \(f\) and the \(3/p\) term by \(\min(3/p,1/k)\). A native exact control at \(13\cdot25\) attains the one-clock bound \(\rho=1/160\); the independent check includes the lifted \(13^2\cdot25\) case.
+
+The whole-cofactor sum follows by writing \(1/(k/\gcd(a,k))=\sum_{j\ge k/\gcd(a,k)}1/[j(j+1)]\). Each layer divides the complete \(L_{3^a}(j)\). Adjoining the low product of 1,915 primes gives log size between \(a\) and \(1.2aj^2\); the finite low Euler product exceeds \(37/5\). The exceptional-safe reciprocal-log term uses \(2.51\), with \(\log a>13\); summation by parts gives \(\sum\log j/[j(j+1)]\le1\). The cofactor coefficient is bounded by \((891/3700)(\log a+7/3)\) with all companion powers retained. [Cofactor input and exceptional integer](sources/antecedents/COFACTOR_SELF_CONTAINED.md) · [Rosser–Schoenfeld](https://denisevellachemla.eu/Rosser-Schoenfeld-1962.pdf)
+
+On the prime side, the actual \(a<2^{j+1}H_3\) panel divides \(L_3(2^{j+1}H_3)\) of log size below \(.34(2^{j+1}H_3)^2\). In the support packing bound this makes the logarithmic upper envelope grow by at most \(j\log4\). With the common multiplier \(Z/((Z-1)\log Z)\) outside, the upper cumulative mass takes the form \(B_0+B_1j\). For decreasing kernels \(g_j\), discrete Abel summation yields \(B_0g_0+B_1\sum_{j\ge1}g_j\). This uses the cumulative mass through \(j\), not a separate invoice for every nested panel. The two dyadic decay factors are \(1/2\) and \(2^{-4/3}<2/5\). The independent evaluator computes 90 Abel layers plus their exact positive geometric remainder and reproduces all four published ceilings.
+
+The \(3/p\) term uses the actual negative lower Abel endpoint at \(Z\), giving \(\sum_{p>Z}\log p/p^2<(2u-\ell)/Z\) with \(u=1.0001,\ell=.9999\). The exact cofactor factor is below \(1/2\) since \(\log Z>24\), hence \(3/(2Z)\). Every missing higher power may be covered by the complete \(53/(10\sqrt Z\log Z) I_{P_0}(H_3)\) upper; it can be restricted to retained primes to make the two anchor cases disjoint. The small primes in this bound use Rosser–Schoenfeld, with \(\sqrt Z>7481\). The large prime slopes use BMOR at the actual \(Z\ge8\cdot10^9\). [Complete retained-power lemma](sources/antecedents/FULL_LCM_POWER_TAIL.md) · [BMOR, Theorem 1.2](https://arxiv.org/pdf/1802.00085#page=5)
+
+| Directed ledger piece | Ceiling |
+|---|---:|
+| Unretained prime, conditional clock terms at \(10^{-24}\) | 18079954913690184 |
+| Missing higher powers at \(10^{-24}\) | 8170825797391 |
+| \(3/p\) term at \(10^{-24}\) | 43655745685101 |
+| Once-rounded complete tail at \(10^{-24}\) | 18131781485172676 |
+| Tail charged at \(10^{-24}\) | 18131781485172677 |
+| Direct low signed, safe / physical, at \(10^{-18}\) | 1104731257685 / 712150982707 |
+| Once-rounded whole payment, safe / physical, at \(10^{-18}\) | 1634443756866004 / 1633723796906970 |
+
+### Physical transfer
+
+The fixed modulus is \(Q=\operatorname{lcm}(q_Z,L_3(10^6),L_5(40000))\), with \(Z=2^{35}\), and the original full \(Q_I\). The independent totient sieve reproduces the two support budgets and proves separate ordinary, split, inert upper factors \(979,623,587\) over \(10^4\). The split and inert base Euler estimates remain in their verified \(\log Z>24\) domain. Complete support and all primary exponents are retained. First omitted orders on the marked panel and at 5,17 exceed the applicable reservoir thresholds, proving actual \(v_5(Q)=15,v_{17}(Q)=8\). The inherited \(26,14\) in the published guard stdout is a control from the frozen local table, not the new depth claim. The lattice slack with \(230\log 2\) exceeds \(11\,827\,494\,180\); the \(680m_0\) AP reserve and both literal cycling prefix floors pass at \(c\ge2^{39}\). The coefficient-7 diagonal controls repeated labels. [Independent arithmetic receipt](receipts/independent.txt)
+
+The signed physical projection ends at \(Z=2^{35}\); its remaining support factor is covered by \(587/10^4<47/500\). The separate posterior anchor breakpoint remains \(2^{50}\) on actual support. The retained groups through \(2^{24}\) are complete. The true reservoir tags \((1087,637,489)\) are within the earlier upper envelope, and both marked transients still appear. The inherited raw low marked-power bound applies throughout this Euler domain, separately from the new high tail. Every integral shift \(\sigma\) preserves the exact two endpoint floors at \(X-\sigma,2X-\sigma\) and their difference \(N_X\); the same multiset including repeated labels is used on both. Raw bounds and the fixed signed envelopes transport along the stated real half-line. Each scalar sums its seven payments before rounding and adds the frozen head and two reserves. The independent segmented scan reproduces both low signed invoices and the 7,313,707-prime order stream through \(2^{28}\). [Physical guards](receipts/2502-guards.txt) · [Both exact scalers](receipts/2502-scalar.txt) · [Independent order scan](receipts/independent-scan.txt)
+
+The \(L\le1/2048\) obstruction retains the full \(L_3(10^6)\) and \(Q<\sqrt X\) requirements. Its actual log \(>331\cdot10^9\) already exceeds the available log \(<193\cdot10^9\).
+
+## #2498 — actual necessary mass, separate sufficient invoice
+
+Head **a0cfdc6b59540eedd24ccfb3a8a363ca72e85ab7**. The exact identity \(Q=q_ZL_3L_5/(D_3D_5R)\) comes from factoring out the two retained gcds and the gcd of their remaining parts. At the fixed symmetric point \(Z=2^{33},H_3=H_5=10^6\), the full library logarithm lies in \((823148559056,823148559057)\), verified by a separate Möbius prefix/positive-tail evaluation. The order sieve at \(p\le2H\) reproduces the retained lower ledgers \(1627629.090585491,1606771.779141290\). The actual added prime \(12927091321\) has prime orders \(558020,725426\), joint order \(7254260\), and exactly one common added power by modular lifting. Both the exact trial-prime test and the order checks replayed. [Pinned lattice account](sources/2498/README.md) · [Exact replay](receipts/2498.txt)
+
+At \(L=1/512\), \(Q<\sqrt X\) requires \(\log\gcd(L_3,L_5)>61025174270\) regardless of \(Z\) in the symmetric configuration. At the stated \(Z\), since each \(D_a\mid q_Z\), the stronger relevant condition on added overlap is \(\log R>52434638382\). The Vandermonde upper over all joint layers of order \(\le4\cdot10^6\) is \(36855020123\). It follows from at least \(N(N-T)/(2T)\) unordered matching pairs for each \(p^\nu\), and the product of pair differences accounts for every counted depth. This leaves more than \(15579618260\) above the cutoff, or \(15579618237\) after the known added prime. That needs at least 14,177 distinct primes in the high-joint-order stock. Moving the threshold to \(5\cdot10^6\) still leaves more than \(926985108\). The \(\nu\ge2\) simple-lift exclusions follow from \(p^{\nu-1}k\le H\) for a normally lifting base; at \(\nu=2\) the small candidate orders are excluded by the exact 3- and 5-axis factorizations. This leaves open the simultaneous exceptional-lift case.
+
+The distinct sufficient certificate with \(230\log2\) reserve requires another \(69612475893\) log units at the stated conservative invoice. It is not the necessary threshold on the actual modulus. The unresolved large-order overlap leaves the symmetric design open and supplies no new cap. The asymmetric #2502 bound already applies on the \(L=1/512\) real range with its stated looser constants.
+
+## #2501 — actual nonunit inventory and signed width gap
+
+Head **7e1b72ddaadb5a64f06d3d8aca61e39e89136757**. Native \(t\equiv5b\bmod13\) and the unit widths force the nonzero split component \(i=-5\). On that component \(\pi=3+2i\) is a unit and \(\bar\pi\) is zero, so every raw norm allocation over 13 is entirely in \(\pi\), with exponent \(e_\pm=v_{13}(N_\pm)\). For two native points at the same \(U\), those exponents agree and cancel, thus their quotient is a 13-adic unit even on the nonunit raw branch. The signed common reduction and unit derivative then give the same all-depth graph as #2499.
+
+Reduced Gaussian denominator norms divide \(T_\pm=\operatorname{odd}(\operatorname{Norm}C_\pm/\gcd(\Re C_\pm,\Im C_\pm))\). Indeed a split pair with exponents \(a,b\) leaves \(\max(a,b)\) in that ratio, enough for either reduced orientation. Inert and ramified factors cancel in a reduced norm-one fraction. For two distinct native points neither corner quotient is the identity: a fixed lower determines the positive upper readings, and a fixed upper determines each lower sign by its unit residue mod 13. The nonzero Gaussian difference has norm at least \(q^2\) at depth \(q=13^k\). Adding the two transformed squared distances gives the literal width inequality with factor 26. The primitive Cayley coordinates give \(q^2+1\le2\min(T_-,T_+)\). The two exact native stocks reproduce norm exponents \((1,0),(0,0)\), ratios \((13,34),(17,2)\), and cutoff \(k\ge19783\). The actual conjugate-factor swap is integral and same-norm but gives zero transformed residue, failing the native direction. The 49 valuations, 42 inert tests, ordinary height and heads replay. Finite tests and the width theorem leave the low-depth broad stock open. [Native proof](sources/2501/PROOF.md) · [Exact receipt](receipts/2501.txt)
+
+The available ZIP has outer SHA-256 **3eb143f33ea11e3b15cf0fc358e10247618df886e4b1bda0b61935f3a2b5c7d7**, which differs from the optional ZIP pin in the script. Its inner axes are byte-identical to the committed and independently pinned axes. The standalone execution used those verified bytes. [Observed archive identity](indices/native-archive.json)
+
+## Reproduction and index
+
+The immutable inputs, both endpoints, original denominator, exact scalers and new Pareto row are all archived here. The independent finite and arithmetic controls complement the analytic proofs. Run **python3 -IB verify_bundle.py** to verify the manifest and receipts, or add **--run** to repeat the executable checks. [Dependency map](index/followup-dependencies-320.json)

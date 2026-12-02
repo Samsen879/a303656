@@ -1,0 +1,20 @@
+{
+  "id": "pr2149",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "dependencies/2149-verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.42061,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2149.stdout",
+    "sha256": "a1f77486de9050c48587b79a231d7d8dd4fa39ad6f2374bd1b08a3362016c4f4"
+  },
+  "stderr": {
+    "path": "receipts/pr2149.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

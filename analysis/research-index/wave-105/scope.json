@@ -1,0 +1,67 @@
+{
+  "wave": 105,
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "separate_global": {
+    "pr": 1464,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883760290295,
+    "each_mod216_numerator": 227576254883171
+  },
+  "claim": {
+    "pr": 1471,
+    "head": "cc6181ade68fb9237674a7408a985adf3510f2aa",
+    "state": "open draft at pin",
+    "dependencies": [
+      1463,
+      1466,
+      1400,
+      213
+    ],
+    "window": {
+      "lower": 0,
+      "upper_exclusive": 1000000000000
+    },
+    "panel": {
+      "condition": "p=3 mod 4, p<=65000",
+      "primes": 3257,
+      "active": 103,
+      "roots": 221,
+      "components": 92
+    },
+    "finite_union": 119394004187,
+    "max_t": 8,
+    "unique_max_index": 648098657296,
+    "witness_primes": [
+      823,
+      3547,
+      6163,
+      15139,
+      23059,
+      45307,
+      53359,
+      62639
+    ],
+    "total_moments": [
+      126540713949,
+      7408503009,
+      268463815,
+      6797767
+    ],
+    "positive_cover": {
+      "occurrences": 6809847,
+      "unique": 6308807,
+      "sha256": "1e91a6e975fd49e22b703e48ae759a4b5f7ecf952060044f8a98ad88cc945778"
+    },
+    "signed_singleton_stages": [
+      10975,
+      377551,
+      1184337
+    ],
+    "open": "Panel-external obstructions, eventual index density and remaining +25 witness question."
+  }
+}

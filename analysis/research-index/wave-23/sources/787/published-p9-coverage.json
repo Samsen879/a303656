@@ -1,0 +1,73 @@
+{
+  "stage": "q8_ninth",
+  "committed": 11,
+  "new": 10,
+  "inherited": 1,
+  "parents": 11,
+  "blocks": 1331,
+  "planes": 242,
+  "distinct_free_addresses_mod_11_4": 29282,
+  "roots_mod_11_9": 46450308839775616282003535592618262,
+  "canonical_digest": "575411b5a7a340ffcd7b87e1d1554c3a2a4e0d8c9211a82c6ae4716ff80ad807",
+  "new_phase_wall_sum_seconds": 68.932019,
+  "slowest_new_phase_seconds": 7.499906,
+  "files": [
+    {
+      "alpha": 0,
+      "sha256": "e24a6c09a624208b6a0f986dfdb048c246d3e57a94009e9cb07745b5d86effa1",
+      "origin": "wave-21"
+    },
+    {
+      "alpha": 1,
+      "sha256": "3d313a9794563b2f91fafecf017e582282cc10e32035ec8a6475f7fbfacdbff5",
+      "origin": "wave-22"
+    },
+    {
+      "alpha": 2,
+      "sha256": "954a3f083d63cc37f28e3ad038aa49a3705fdc974e5c37b5b91dfdf78ae0f054",
+      "origin": "wave-22"
+    },
+    {
+      "alpha": 3,
+      "sha256": "fc66f727074b3b16c68d1fc57d8ca6eaedfae4d5dd04cc43791d1cd6c9d4528f",
+      "origin": "wave-22"
+    },
+    {
+      "alpha": 4,
+      "sha256": "2547873a7e16b9e0e372abf1d5e190ff34110d8f9864203d296e1c6f64b84536",
+      "origin": "wave-22"
+    },
+    {
+      "alpha": 5,
+      "sha256": "bb5799f801a70688617f0ec8bcf8c141d174ab5c9c772ec9d67fa1bce4e4d9bd",
+      "origin": "wave-22"
+    },
+    {
+      "alpha": 6,
+      "sha256": "65cc81349d42f5eaee05fb62f789ef82f2c10e43fbe368092bbb2350360876b4",
+      "origin": "wave-22"
+    },
+    {
+      "alpha": 7,
+      "sha256": "fef5d35eafdd4dda2739c0754e2dbd85dcd20ad269bb1aa9bdb75211198ee8b4",
+      "origin": "wave-22"
+    },
+    {
+      "alpha": 8,
+      "sha256": "ef28e7837baf8cd3448fb410f68074c3465e6b60b96deeb6ea476c5ad9557083",
+      "origin": "wave-22"
+    },
+    {
+      "alpha": 9,
+      "sha256": "8add07c766c0dafe23ab30d9a3f8fc640b52233f0f6062c9c4d79a1cc045fabf",
+      "origin": "wave-22"
+    },
+    {
+      "alpha": 10,
+      "sha256": "7baf34e2d110779a3271c0a06a876b49bb955f13a91eef6808d320e8b9c0e1e7",
+      "origin": "wave-22"
+    }
+  ],
+  "q8_tenth": "not run in wave 22",
+  "full_plane_generator": "not run in wave 22"
+}

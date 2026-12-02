@@ -1,0 +1,264 @@
+{
+  "audited_heads": [
+    {
+      "number": 2046,
+      "head_sha": "e49ed1f3cb50bdc66a8afb18802d90b33fa4230e",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 2047,
+      "head_sha": "eb77774ad49fb176fb39a73fa577734a6be78661",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 2048,
+      "head_sha": "893d543ec6a7f99488eae478b5015093e38934c6",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 2049,
+      "head_sha": "9d93af1757e9f0834bb3fc4d8a705e2ccadfb297",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1943,
+      "head": "3106122a8e988b667a530abf5bb04967ee6ed72a"
+    },
+    {
+      "pr": 2003,
+      "head": "0f47fd9bc0de8c54fb4b389749f537fc031b28e6"
+    },
+    {
+      "pr": 2015,
+      "head": "3e51bf4536a4205e2e7daa0df780de673d02f24e"
+    },
+    {
+      "pr": 2018,
+      "head": "e3b46ca1340deecab9bc0afe85e7a94977985aad"
+    },
+    {
+      "pr": 2025,
+      "head": "02f37da661b5aabe7299897462b2e6ee1d6a663f"
+    },
+    {
+      "pr": 2036,
+      "head": "105db45436c3239580515dfd484fc87ee2aad705"
+    },
+    {
+      "pr": 2042,
+      "head": "513d25b441ef23870100ff59ac5073c71b3d44cb"
+    },
+    {
+      "pr": 2044,
+      "head": "21c73c77acab5435e9f1716f0d1ad1c30c7411fa"
+    },
+    {
+      "pr": 2045,
+      "head": "8ac3757cba2babe7b0d2d6e8ecec01487cbcd2c5"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "base": 2044,
+      "head": 2046,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 2045,
+      "head": 2047,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 3
+    },
+    {
+      "base": 2047,
+      "head": 2048,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "base": 2042,
+      "head": 2049,
+      "status": "diverged",
+      "ahead_by": 10,
+      "behind_by": 8
+    }
+  ],
+  "proof_edges": [
+    [
+      2044,
+      2046,
+      "mod-4 numerator classification, odd denominator exclusion, reciprocal sextic place"
+    ],
+    [
+      2045,
+      2047,
+      "constant-field and split-fiber framework"
+    ],
+    [
+      2047,
+      2048,
+      "first quotient and factor criterion"
+    ],
+    [
+      2042,
+      2049,
+      "refined factor catalog and original divisor geometry"
+    ],
+    [
+      2015,
+      2046,
+      "negative sign at depth eight on the integral quintic branch at 7"
+    ],
+    [
+      2025,
+      2046,
+      "negative sign at the linear integral branch at 31"
+    ]
+  ],
+  "fixed_input_edges": [
+    [
+      2044,
+      2046,
+      "byte-identical literal sextic coefficient source"
+    ],
+    [
+      1943,
+      2047,
+      "SHA-pinned protected orbit fixture"
+    ],
+    [
+      1943,
+      2048,
+      "SHA-pinned protected orbit fixture"
+    ],
+    [
+      2042,
+      2049,
+      "six byte-identical executable inputs"
+    ]
+  ],
+  "comparison_edges": [
+    [
+      2003,
+      2049,
+      "four disjoint 956353-profile witnesses"
+    ],
+    [
+      2018,
+      2049,
+      "three disjoint 956353-profile witnesses"
+    ],
+    [
+      2036,
+      2049,
+      "earlier 5301533-profile witness"
+    ]
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "pending_prior": {
+    "1966": [
+      "uniform weighted gap tail",
+      "endpoint shoulder estimates"
+    ]
+  },
+  "queued": {
+    "2050": "3ca9862431301bc68a3a429c9c16a9b96cc02bd5"
+  },
+  "results": {
+    "2046": {
+      "necessary_D_v2_min": 4,
+      "sextic_sign": 1,
+      "cluster_control_norm": [
+        8,
+        3
+      ],
+      "scope": "genuine actual signed ordinate support"
+    },
+    "2047": {
+      "bound": "k^5>400 Z^2",
+      "dyadic_parity": "k=2 mod 4",
+      "independent_residue_pairs": 2048,
+      "scope": "named quadratic cover only"
+    },
+    "2048": {
+      "bound": "k^29>(4Z)^12",
+      "excluded_parameter_divisor": 11,
+      "h_le_100_frozen_hits": 0,
+      "s_le_200_integral_hits": 0,
+      "off_orbit_ordinary_Z_mod10": 6
+    },
+    "2049": {
+      "physical_five_tags": [
+        1225315739,
+        3736872603,
+        2766101851,
+        2989376347,
+        3613619675,
+        3222208603,
+        315579931,
+        388822427,
+        3141217947,
+        3845331035,
+        3452382619,
+        393863515,
+        2316187163,
+        2985494043
+      ],
+      "exact_profile": [
+        73,
+        1181,
+        29,
+        53,
+        5301533
+      ],
+      "projected_pairs": 744,
+      "base_profile_counts": [
+        678,
+        66,
+        0
+      ],
+      "historical_plus_new_distinct_five_row_certificates": 22,
+      "scope": "two named plus body cosets and fixed 49-factor minus menu"
+    }
+  }
+}

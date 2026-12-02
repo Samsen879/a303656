@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "matrix-check.py"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 5.51865,
+  "stdout": {
+    "path": "receipts/matrix-independent.stdout",
+    "sha256": "fbdf922dac303326d01fcd9a4c5682c24ca7f4d30b40f6c8351fd916a033263c"
+  },
+  "stderr": {
+    "path": "receipts/matrix-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

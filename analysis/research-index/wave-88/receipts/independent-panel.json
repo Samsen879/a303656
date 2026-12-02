@@ -1,0 +1,21 @@
+{
+  "id": "independent-panel",
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "independent-panel.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 4.203776,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-panel.stdout",
+    "sha256": "e90d1c2b8f7d233d7b8f5609bb764ddce5839790bd9be26223a644d8d39ec7c4"
+  },
+  "stderr": {
+    "path": "receipts/independent-panel.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

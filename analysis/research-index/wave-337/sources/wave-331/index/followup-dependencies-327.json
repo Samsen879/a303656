@@ -1,0 +1,81 @@
+{
+  "main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "release_side": {
+    "pr": 787,
+    "head": "3febd6cdb5fadf04df0ca22f05cadb9de605ab24",
+    "predecessor_paths_reported_by_root": 194
+  },
+  "preceding_local_seal": "2da40fd076bd1c8ede47bf8ee59f01b0ab5cb4c9",
+  "heads": {
+    "2529": "3954415a46f0db6fdbf4cb9a6152d603aecb6073",
+    "2527": "ac606a9cb6eb40448b0bdc312c65a8e908291bdd",
+    "2532": "be7c103c537715266c8b89f3a8534f18f49f7c6c",
+    "2531": "36e269078a7ef5571fc3356dcafe33ec222f768d"
+  },
+  "upstream_pins": {
+    "2523": "a09c2be9e10c666dbb235cf2006a9b412f0662f7",
+    "2526": "9c6256023abadb4b874075004bc69ee6884b20ba",
+    "2518": "547768fb3356c58cc5a501cda27ab31e6f5e8b53",
+    "wave-308": "46d03fe9fa1252e49dbd1503e18b4976f7698e02",
+    "2506": "0ccb828540eb1e85cedc6cf26369148d2f00d094",
+    "2528": "708968e8caf3fe604f5d3ade3556a2dee090513d"
+  },
+  "priority_prs": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "edge_kind": "mathematical proof input or literal data provenance",
+  "edges": [
+    [
+      2529,
+      2526,
+      "Direct pinned predecessor, with two cyclic coefficient replacements and unchanged physical transfer."
+    ],
+    [
+      2529,
+      "wave-308",
+      "Weighted Gaussian prefix and preperiod decomposition."
+    ],
+    [
+      2527,
+      2506,
+      "Original two seven-row axes, physical orientation and exact fixed U."
+    ],
+    [
+      2527,
+      2518,
+      "Literal previous bridge boundaries and odd wheel coordinates only."
+    ],
+    [
+      2532,
+      2527,
+      "Shared bridge and coupled 3-adic square notation, not the deep exclusion certificate."
+    ],
+    [
+      2532,
+      2506,
+      "Same original receiving axes and fixed U."
+    ],
+    [
+      2531,
+      2528,
+      "Shared CRT selector, actual reflected diagonal and Poisson weights, not the all-label moment as a pointwise estimate."
+    ],
+    [
+      2528,
+      2523,
+      "Original native d=65 same-q Pell/phase and square-completion inputs."
+    ]
+  ]
+}

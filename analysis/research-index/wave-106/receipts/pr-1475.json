@@ -1,0 +1,21 @@
+{
+  "id": "pr-1475",
+  "argv": [
+    "python3",
+    "-u",
+    "-I",
+    "-B",
+    "sources/pr-1475/signed_six.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 165.573802,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1475.stdout",
+    "sha256": "ac18937c9f443939e996a8b6ef9435e817387f3016de76f3aba97f0d41d7ed2a"
+  },
+  "stderr": {
+    "path": "receipts/pr-1475.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

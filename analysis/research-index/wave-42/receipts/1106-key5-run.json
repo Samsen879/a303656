@@ -1,0 +1,21 @@
+{
+  "command": [
+    "timeout",
+    "440s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "p14_blocks.py",
+    "inputs/k51.py",
+    "inputs/k50_batch.py",
+    "inputs/k50_979_pinned.py",
+    "inputs/771",
+    "inputs/raw_k51.py",
+    "5"
+  ],
+  "exit_code": 0,
+  "seconds": 170.594,
+  "output": "receipts/1106-key5.stdout",
+  "sha256": "79c53c3e42f698269a41ce7606271eaad1fdff8b154d0604bcd4c99a993fd09c"
+}

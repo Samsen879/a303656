@@ -1,0 +1,20 @@
+{
+  "id": "pr2113-sign",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2113/verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.02114,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2113-sign.stdout",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "receipts/pr2113-sign.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

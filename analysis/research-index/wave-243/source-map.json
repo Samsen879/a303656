@@ -1,0 +1,53 @@
+{
+  "sources": [
+    {
+      "pr": 2101,
+      "head": "ca5e60b76f10632500aa6cf89e9c8b69fc53f198",
+      "path": "analysis/two-base-subgroup-energy-improved-marked-tail-exponent/README.md",
+      "local": "sources/2101/README.md",
+      "git_blob": "9a3074f29bf23bee61cdaac4bb28341b5c1a7f49"
+    },
+    {
+      "pr": 2101,
+      "head": "ca5e60b76f10632500aa6cf89e9c8b69fc53f198",
+      "path": "analysis/two-base-subgroup-energy-improved-marked-tail-exponent/verify.py",
+      "local": "sources/2101/verify.py",
+      "git_blob": "e7c9240bcfeebfa5061034eae2703019cc1ec1a9"
+    },
+    {
+      "pr": 2105,
+      "head": "06afc173d88093bfa503994d3f897089bd992b32",
+      "path": "analysis/raw-boolean-primitive-square-root-truncation/README.md",
+      "local": "sources/2105/README.md",
+      "git_blob": "995afc96f43be9e480b4c719ff1e72b8f94fa6fb"
+    },
+    {
+      "pr": 2105,
+      "head": "06afc173d88093bfa503994d3f897089bd992b32",
+      "path": "analysis/raw-boolean-primitive-square-root-truncation/verify.py",
+      "local": "sources/2105/verify.py",
+      "git_blob": "f6aaef2427a2b38e47f267c43c312f44603a4ebe"
+    },
+    {
+      "pr": 2106,
+      "head": "47331566e98efb4252ef3dbb841166d9720f6055",
+      "path": "analysis/actual-window-energy-start-100/README.md",
+      "local": "sources/2106/README.md",
+      "git_blob": "34c8e18ae57949aefbf818dddf5686d53257d602"
+    },
+    {
+      "pr": 2106,
+      "head": "47331566e98efb4252ef3dbb841166d9720f6055",
+      "path": "analysis/actual-window-energy-start-100/finite_threshold/verify_finite_final.py",
+      "local": "sources/2106/finite_threshold/verify_finite_final.py",
+      "git_blob": "e1a65619ed2e4f86c38c02c4c278c790142d2999"
+    },
+    {
+      "pr": 2106,
+      "head": "47331566e98efb4252ef3dbb841166d9720f6055",
+      "path": "analysis/actual-window-energy-start-100/verify.sh",
+      "local": "sources/2106/verify.sh",
+      "git_blob": "2594a019d60151aba864b7f92d2314832b5cba0b"
+    }
+  ]
+}

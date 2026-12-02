@@ -1,0 +1,20 @@
+{
+  "id": "independent-sectors",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sectors-independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.293274,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-sectors.stdout",
+    "sha256": "dbac7cddce815c9cc0df24369aa9cc81e6596f21d7f912f20ae2d256290e8d5d"
+  },
+  "stderr": {
+    "path": "receipts/independent-sectors.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

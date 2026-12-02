@@ -1,0 +1,19 @@
+{
+  "id": "residual-independent",
+  "argv": [
+    "python3",
+    "-B",
+    "residual_independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 3.931521,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/residual-independent.stdout",
+    "sha256": "5bc3afa430c71b0456f2e82bdfa750a8c88f69ccf82c3b96b0c25bbb17977d3b"
+  },
+  "stderr": {
+    "path": "receipts/residual-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

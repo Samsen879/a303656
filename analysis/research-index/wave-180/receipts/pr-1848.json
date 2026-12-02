@@ -1,0 +1,20 @@
+{
+  "id": "pr-1848",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1848/check.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.016236,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1848.stdout",
+    "sha256": "87eec92affde261d61cf986856f633711e12ad9e87a9fea8a2eeff82023a843e"
+  },
+  "stderr": {
+    "path": "receipts/pr-1848.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

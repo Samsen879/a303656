@@ -1,0 +1,21 @@
+{
+  "id": "n1-moment-two",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "archive/agent_endpoint/short_coupon_moment_gate.py",
+    "2"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.926568,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/n1-moment-two.stdout",
+    "sha256": "5d9c10168f9ff7b57b803642f4ebd79a3c8232e63cfd2dfe44aa1f5d66475e65"
+  },
+  "stderr": {
+    "path": "receipts/n1-moment-two.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

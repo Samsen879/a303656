@@ -1,0 +1,23 @@
+{
+  "id": "compile-export",
+  "argv": [
+    "g++",
+    "-O3",
+    "export-lattice.cc",
+    "-lgmpxx",
+    "-lgmp",
+    "-o",
+    "build/export-lattice"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.877817,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/compile-export.stdout",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "receipts/compile-export.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

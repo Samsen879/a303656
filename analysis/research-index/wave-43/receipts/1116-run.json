@@ -1,0 +1,15 @@
+{
+  "command": [
+    "bash",
+    "-o",
+    "pipefail",
+    "-c",
+    "cd split && python3 -I -S -B ../sources/1116/split_patch.py && g++ -O3 -std=c++17 qr20.cpp -lgmpxx -lgmp -o qr20 && timeout 240s ./qr20 | tee qr20_rounded.out | python3 -I -S -B ../sources/1116/check20.py"
+  ],
+  "exit_code": 0,
+  "seconds": 171.924,
+  "output": "receipts/1116.stdout",
+  "stderr": "receipts/1116.stderr",
+  "sha256": "b26947efaf90631921b79e93642a61734159c46a860c960c3257098ba08e06b1",
+  "rounded_matrix_sha256": "38a8d767040aa176df2a690f71340665aeb02945fa76166acc4fefe5d42dea59"
+}

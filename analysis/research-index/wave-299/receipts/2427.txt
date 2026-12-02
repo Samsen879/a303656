@@ -1,0 +1,9 @@
+993846107 13 40331 (996, 996, 9311, 26361, 1, 1) {'accepted': 1}
+1621374171 22623 40330 (996, 996, 9312, 26103, 1, 1) {'marked rows': 1}
+old trees b87adee5e5c012cdc2c55fddc473f68f3f75c7aa6bd8f6a49063c20439a105c6
+off-center folded ((12, 14), (16, 18)) cover (29127, 361) leaves (6711, 185) plan (1048, 48660, 6896, 0, 0, 0) verify (1048, 1048, 6896, 19061, 0, 0) verdict {} tree 1c2af3ec7d43158dd144f69b0195e97f8f5893dfcb752ecc7b2165aa5515d14f
+lost-band mutation rejected
+1694572635 folded ((19485, 19487), (19489, 19490)) cover (343, 2) leaves (179, 2) plan (49, 3810, 181, 0, 0, 0) verify (49, 53, 181, 539, 1, 1) verdict {'accepted': 1} tree 06c7523f3d6a338930930e85e173a239031a7fb534bdd14172adcd06d0cf7a12
+1694572635 sign 1 true order 19486 reflection 25734 rejected
+337744603 folded ((1430, 1432), (1434, 1435)) cover (341, 3) leaves (176, 3) plan (55, 3810, 179, 0, 0, 0) verify (55, 58, 179, 512, 1, 1) verdict {'accepted': 1} tree 7dee7553a19a8d34714e7a21444fec5e55854694b3fd76dd82ede04050bfd9f6
+337744603 sign -1 true order 43789 reflection 1431 rejected

@@ -1,0 +1,20 @@
+{
+  "id": "2091",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2091/verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.073867,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/2091.stdout",
+    "sha256": "647584dc7a157084f9adcfa88d0445f709849f34660c619a6713532f2a4c43e7"
+  },
+  "stderr": {
+    "path": "receipts/2091.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

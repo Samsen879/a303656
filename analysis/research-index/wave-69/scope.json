@@ -1,0 +1,124 @@
+{
+  "index_anchor": "2fca6836878aaef2a558e5e355153bb36009ef03",
+  "drafts": [
+    {
+      "pr": 1287,
+      "head": "db2dd539603c616d9f8ebd6cd9bb46dc23ff291c",
+      "branch": "research/r12-native-y2-irreducible-anchor",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    },
+    {
+      "pr": 1288,
+      "head": "8db3ca3551fb8ea062c7785c78feafe2e559356f",
+      "branch": "research/r12-integer-short-height-bridge-limit",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    },
+    {
+      "pr": 1289,
+      "head": "4433a1968168111cc6e9b8aaa41b43b7a9f291e1",
+      "branch": "research/r12-integer-long-semiprime-gap",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    }
+  ],
+  "dependencies": [
+    {
+      "from": 1288,
+      "to": 1289,
+      "kind": "mathematical_continuation",
+      "role": "shared actual integer phase and inert valuation parity; the short coverage estimate is not a prerequisite"
+    },
+    {
+      "from": 1220,
+      "to": 1287,
+      "kind": "control_coordinates",
+      "head": "b4fcfa1c34006afe6dcaaa9cbf868599752687c2",
+      "blob": "00e09d3413a8665077ee25125b825f8f24c14202",
+      "path": "analysis/native-square-quotient-integrality-rigidity/verify.py",
+      "role": "original integer substitution for example only; no imported code"
+    }
+  ],
+  "git_compare": [
+    {
+      "base_pr": 1288,
+      "head_pr": 1289,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    },
+    {
+      "base_pr": 1220,
+      "head_pr": 1287,
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 1,
+      "merge_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d"
+    }
+  ],
+  "claims": {
+    "1287": {
+      "status": "proved under explicit hypotheses; finite control replayed",
+      "hypotheses": [
+        "homogeneous cubics y^2 L_i+y Q_i+A_i",
+        "L_i in span_C(z,w)",
+        "v^2 divides R",
+        "v=0 anchor complex irreducible and not associate to conjugate"
+      ],
+      "conclusion": "(R/v^2)|_{v=0} in (z,w) and [x^2](R/v^2)=0",
+      "integer_control_target": false
+    },
+    "1288": {
+      "status": "proved short Boolean equivalence and coverage; both controls replayed",
+      "normalized_height": "positive odd m < q1*q2",
+      "native_R_height": "0<R<9*q1*q2",
+      "coverage": "O(H*(1+log(X/H))) for 1<=H<=X/2",
+      "square_stripping_coverage": "O(min(X,(log X)^2*sqrt(X*Z/log(2*Z)))) where Z=q1*q2-1",
+      "lower_coverage_after_other_inert_gates": false
+    },
+    "1289": {
+      "status": "proved first moment and conditional transfer; two exact finite panels independently checked",
+      "labels": "c even >=4, d>=5 and d=5 mod18, s=3^c+5^d<n, exponent pair multiplicity",
+      "cutoff": "sqrt(X)/4",
+      "constant": "(log(64/9)-1)/(12*log(3)*log(5))",
+      "unit": "false positive label counts per uniform actual integer target",
+      "denominators": [
+        "X/216+O(1)",
+        "X/1512+O(1) for each fixed mod-7 intersection"
+      ],
+      "mod7_low": [
+        0,
+        4,
+        5
+      ],
+      "mod7_low_ratio": "7/9",
+      "mod7_high": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "mod7_high_ratio": "7/6",
+      "transfer": "for any deterministic K_X -> infinity in any one of eight fixed cells, P(T_X=0, S_X>=K_X) <= (C_cell+o(1))/K_X; S_X -> infinity in probability suffices for T_X -> infinity in probability",
+      "sieve_lower_tail_proved": false,
+      "uniform_moving_moduli_proved": false
+    }
+  },
+  "priority_evidence_scope": "Inherited unchanged for #367, #356, #693 and #765–774.",
+  "best": {
+    "historical_367": {
+      "overall_numerator": 224885250841757,
+      "every_mod216_slice_numerator": 227577731963248
+    },
+    "inherited_1185": {
+      "overall_numerator": 224883775765992,
+      "every_mod216_slice_numerator": 227576280560369
+    },
+    "denominator": "1000000000000000000"
+  }
+}

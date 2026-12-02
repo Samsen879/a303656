@@ -1,0 +1,52 @@
+Wave 357 complete offline regression on immutable inputs
+All commands returned zero. No native engine was run.
+=== Independent third native cumulative fold, exact omission and separate plan hashes ===
+PASS #2827 5312 928882898 covered gcd 1 whole gcd null [[5312, 16001]] ddb637e95e496661b07d71c5932625a55e35015d31918f171b379b6d37a11bbd
+PASS #2827 5311 928708125 covered gcd 1 whole gcd null [[5280, 5281], [5312, 16001]] 6da77e40d8a0d0147ba3f7b13492438019a9538463ed998b1325693304e885ff
+PASS #2827 planned right lane remained 32 clips; forecasts 953576699 / 855194744; admitted serial forecast 764379371 us
+PASS #2827 exact covered/whole physical cuts ([0, 2920302883373055], [136908315864042726839619247105, 137885832651877013921639892385], [6052340913597920789361748724987367214658061275479739280385, 6095554248094076896506927375458407476717976272173216355745]) ([0, 8796306673154232], [136908315864042726839619247105, 139852715053901899473673810177], [6052340913597920789361748724987367214658061275479739280385, 6182504721181719855829565834248362226432457417391205794049])
+=== Published independent native comparator ===
+PASS #2827 archived independent comparator None ddb637e95e496661b07d71c5932625a55e35015d31918f171b379b6d37a11bbd
+PASS #2827 archived independent comparator 5280 6da77e40d8a0d0147ba3f7b13492438019a9538463ed998b1325693304e885ff
+=== Independent stationary/contact, cone control and finite arithmetic ===
+PASS #2825 positive-definite rational stationary point, exact contact, triangle vertices
+PASS #2825 directed full-triangle optimum [0.000031255556441, 0.000031255556442]; nonnegative triangle equals best axis
+PASS #2825 directed support increment 0.000193858928017; within-class floor 86.1586154199%; distinct-third surplus 0.000004183511158
+PASS #2822 exact mod25 tagged collision 1/320 vs 1/1280
+PASS #2829 both finite label, lattice, total-variation, prefix and tail ledgers at the stated large real cut
+PASS #2829 integer label counts, dyadic block counts, harmonic surcharge scaled 1e12 and rounded down [(1141715, 1013, 2940184076091), (1141719, 1013, 2940173767345)]
+SCOPE #2829 analytic C_epsilon is unpriced; the harmonic surcharge alone exceeds the frozen directed drop
+=== Published triangle and order-envelope arithmetic ===
+Synthetic plane 4/5 beats both axes 2/3. The signed tail can have both curvatures.
+Pinned weighted order recurrence verified.
+Best single-ray drop and nonnegative-cone optimum: [0.000030398046001, 0.000030398046002]
+Active tail type choices: ((0, 0, 0), (0, 2, 0), (4, 0, 0), (4, 2, 0))
+Plane coefficients: [-0.145498855289, -0.145498855288] [0.452247746242, 0.452247746243]
+Global optimum of the directed square-drop certificate: [0.000031255556441, 0.000031255556442]
+Mod-25 split-prime control at tags (8,28): joint 1/320, factored 1/1280.
+Both physical cuts, shifted zero block and distinct phase tags of shift 28 checked.
+Lower third surplus at the same mixed score: [0.000004183511158, 0.000004183511159]
+Mixed support increment on the full denominator: [0.000193858928017, 0.000193858928018]
+Extra over the single ray on the full denominator: [0.000005389369192, 0.000005389369193]
+Improved support floor within the class: [0.861586154199931, 0.861586154199932]
+=== Published finite first/second/tail and inherited order envelopes ===
+Synthetic perturbed support 507/1120 exceeds its coarse 2/5.
+Pinned order-envelope recurrence verified.
+Frozen published square drop: [0.000031255556441, 0.000031255556442]
+Native (0,75] checks: 12 original labels, two at 28, W=75.
+Native (75,150] checks: 18 original labels, two at 28, W=75.
+Actual initial window at X=2^2048+3/4, 1141715 labels.
+  Terminal-strip label TV: [0.000003503489, 0.000003503490]
+  Joint mod-25 label TV upper: [0.006281055145, 0.006281055146]
+  Weighted first-moment error upper: [0.000201911410, 0.000201911411]
+  Repeated-shift moment error per unit score: [0.012094666628, 0.012094666629]
+  Complete fixed-prefix error per unit score: [0.096185100706, 0.096185100707]
+  Signed tail surcharge per unit score (k=4): [2.940211896762, 2.940211896763]
+Actual dyadic window at X=2^2048+3/4, 1141719 labels.
+  Terminal-strip label TV: [0.000000000000, 0.000000000000]
+  Joint mod-25 label TV upper: [0.006277551656, 0.006277551657]
+  Weighted first-moment error upper: [0.000201959148, 0.000201959149]
+  Repeated-shift moment error per unit score: [0.024212787503, 0.024212787504]
+  Complete fixed-prefix error per unit score: [0.096182482500, 0.096182482501]
+  Signed tail surcharge per unit score (k=4): [2.940201587918, 2.940201587919]
+Pinned uniform unequal-shift error gives rate, with its constant left as a parameter.

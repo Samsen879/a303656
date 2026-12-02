@@ -1,0 +1,161 @@
+{
+  "stages": {
+    "972": {
+      "command": [
+        "timeout",
+        "390s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "p13_atlas.py",
+        "inputs/771",
+        "0,1"
+      ],
+      "exit_code": 0,
+      "seconds": 250.082,
+      "output": "receipts/972.stdout",
+      "stderr": "receipts/972.stderr",
+      "sha256": "40edfe57bc65e53dd6b24404eae326e350689ae8110624184d4254a7c172c59e"
+    },
+    "key0": {
+      "command": [
+        "timeout",
+        "1100s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "capture.py",
+        "full",
+        "receipts/key0.charts",
+        "0",
+        "inputs/partition14.py",
+        "inputs/lift15_four.py",
+        "inputs/raw_k51.py",
+        "inputs/771"
+      ],
+      "exit_code": 124,
+      "seconds": 1100.009,
+      "output": "receipts/key0.stdout",
+      "stderr": "receipts/key0.stderr",
+      "sha256": "54f019ee79a77e9410e3958c38a4b31d754b50dde481a2ec4e4e39812ab01ab3",
+      "chart_side": "receipts/key0.charts",
+      "chart_side_sha256": "9402a9a9a35ac37505d40b30acba4d9167c678962d04ef0f6d649b99641c6d81",
+      "wrapper_at_start": "capture-full.py",
+      "wrapper_sha256": "b78ecf198b652a1b3d2dc296813aa9c613ba07617459b61c33555318b15e2722"
+    },
+    "key1": {
+      "command": [
+        "timeout",
+        "1100s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "capture.py",
+        "full",
+        "receipts/key1.charts",
+        "1",
+        "inputs/partition14.py",
+        "inputs/lift15_four.py",
+        "inputs/raw_k51.py",
+        "inputs/771"
+      ],
+      "exit_code": 124,
+      "seconds": 1100.009,
+      "output": "receipts/key1.stdout",
+      "stderr": "receipts/key1.stderr",
+      "sha256": "2f60ff5fe86d5dac0076c12ffd1660463ebebb06b9673063cf2765f55e5f3928",
+      "chart_side": "receipts/key1.charts",
+      "chart_side_sha256": "00813c739e3915029d471099f187182259c4d57f0529e7c3c830828e09b1ca85",
+      "wrapper_at_start": "capture-full.py",
+      "wrapper_sha256": "b78ecf198b652a1b3d2dc296813aa9c613ba07617459b61c33555318b15e2722"
+    },
+    "selected0": {
+      "command": [
+        "timeout",
+        "390s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "capture.py",
+        "selected",
+        "receipts/selected0.charts",
+        "0a3d4b0f3f6256e4838389e2ce978ed82082500fbc656e23cdcabfe6bf8250cb",
+        "0",
+        "inputs/partition14.py",
+        "inputs/lift15_four.py",
+        "inputs/raw_k51.py",
+        "inputs/771"
+      ],
+      "exit_code": 0,
+      "seconds": 165.146,
+      "output": "receipts/selected0.stdout",
+      "stderr": "receipts/selected0.stderr",
+      "sha256": "fd40bd9626ef5bd51e03c00b273ea361246516ad3fec1f0f7d4f2cb15a6ae4d7",
+      "chart_side": "receipts/selected0.charts",
+      "chart_side_sha256": "74e0950fd3f63433ee880c578da0128cddc6f22f6745688574c2f455eb0d93ee",
+      "wrapper_at_start": "capture.py",
+      "wrapper_sha256": "5521d6a9e04b1661b0eb5a761fe5bfc56ff8ed3bb496c458a55b38b78f3427b1"
+    },
+    "selected1": {
+      "command": [
+        "timeout",
+        "390s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "capture.py",
+        "selected",
+        "receipts/selected1.charts",
+        "09f8e5010b8af4eeb52fb3858a9d139c947ced80f313ab712a7b5346375d3c88",
+        "1",
+        "inputs/partition14.py",
+        "inputs/lift15_four.py",
+        "inputs/raw_k51.py",
+        "inputs/771"
+      ],
+      "exit_code": 0,
+      "seconds": 227.305,
+      "output": "receipts/selected1.stdout",
+      "stderr": "receipts/selected1.stderr",
+      "sha256": "456bac28508bb8cb89c84c53e935e6e3182bcaf459797811275f1ec96d87e024",
+      "chart_side": "receipts/selected1.charts",
+      "chart_side_sha256": "6bdd5c472a9a40799a290161ca3988b87b40c0732e2e3dabfc7795a18eb38caf",
+      "wrapper_at_start": "capture.py",
+      "wrapper_sha256": "5521d6a9e04b1661b0eb5a761fe5bfc56ff8ed3bb496c458a55b38b78f3427b1"
+    },
+    "checker": {
+      "command": [
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "check.py"
+      ],
+      "exit_code": 0,
+      "seconds": 7.294,
+      "output": "receipts/check.stdout",
+      "sha256": "e603ff7936a0d106fe2e75d64359434fb916e87b5425c7992f8362efd3ea3687"
+    }
+  },
+  "selector_recovery": {
+    "key0": {
+      "exit_code": 1,
+      "seconds": 32.96,
+      "message": "TypeError: argument of type 'NoneType' is not iterable",
+      "recorded_stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "recorded_stderr_sha256": "42814f7d24256b1477f78b71a233f0b198811a27c85978bd5fc84fdcf2e4dbbd"
+    },
+    "key1": {
+      "exit_code": 1,
+      "seconds": 23.885,
+      "message": "TypeError: argument of type 'NoneType' is not iterable",
+      "recorded_stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "recorded_stderr_sha256": "42814f7d24256b1477f78b71a233f0b198811a27c85978bd5fc84fdcf2e4dbbd"
+    }
+  }
+}

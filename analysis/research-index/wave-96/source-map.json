@@ -1,0 +1,103 @@
+{
+  "repository": "Samsen879/a303656",
+  "anchor": {
+    "pr": 787,
+    "head": "3cfd3240d3202ac113e09c77b4212587307494a3"
+  },
+  "sources": [
+    {
+      "pr": 1421,
+      "head": "62974d6f763d4958b5f69129171948ee373e99d5",
+      "git_blob": "62998e007a7636cb50525d75db8767dcbf47fda8",
+      "repository_path": "analysis/h91-pell250-sparse-crt-trie/README.md",
+      "local": "sources/pr-1421/README.md"
+    },
+    {
+      "pr": 1421,
+      "head": "62974d6f763d4958b5f69129171948ee373e99d5",
+      "git_blob": "1cad41edae4b2979db315e3f6d4788664dba2cc7",
+      "repository_path": "analysis/h91-pell250-sparse-crt-trie/base_plane_verify.py",
+      "local": "sources/pr-1421/base_plane_verify.py"
+    },
+    {
+      "pr": 1421,
+      "head": "62974d6f763d4958b5f69129171948ee373e99d5",
+      "git_blob": "750a578eaf59c91a1dfd2eacc3c4ac04ab395aba",
+      "repository_path": "analysis/h91-pell250-sparse-crt-trie/verify.py",
+      "local": "sources/pr-1421/verify.py"
+    },
+    {
+      "pr": 1424,
+      "head": "b41a4e980666c7ccad8bc2e921745c56354c65d5",
+      "git_blob": "7b1fc74bf05f1389dec595cb5b048a00ade78dc9",
+      "repository_path": "analysis/cubic-native-pell-compressed-seed/README.md",
+      "local": "sources/pr-1424/README.md"
+    },
+    {
+      "pr": 1424,
+      "head": "b41a4e980666c7ccad8bc2e921745c56354c65d5",
+      "git_blob": "088b230f82da493cd73aac0ba3eefe4e27f2a056",
+      "repository_path": "analysis/cubic-native-pell-compressed-seed/verify.py",
+      "local": "sources/pr-1424/verify.py"
+    },
+    {
+      "pr": 1420,
+      "head": "38c2894692ba01d312a71a850d3338d67be57862",
+      "git_blob": "8eddad03132877f85f081cb06bb1df852d363e7c",
+      "repository_path": "analysis/cubic-native-pell-independent-small-norm-box/README.md",
+      "local": "sources/pr-1420/README.md"
+    },
+    {
+      "pr": 1420,
+      "head": "38c2894692ba01d312a71a850d3338d67be57862",
+      "git_blob": "d8e44b338ab452a804e7f11970570688d414e04a",
+      "repository_path": "analysis/cubic-native-pell-independent-small-norm-box/verify.py",
+      "local": "sources/pr-1420/verify.py"
+    },
+    {
+      "pr": 1418,
+      "head": "b5f571a6c7a1fdb9da277fc259643a88dc4ed158",
+      "git_blob": "dfb7f84d714b5a05cf25ccd4da6342d152e7b028",
+      "repository_path": "analysis/h91-pell250-native-crt-separator/README.md",
+      "local": "sources/pr-1418/README.md"
+    },
+    {
+      "pr": 1400,
+      "head": "97e535952ed09c24a4bb191fce80ea26f3c8bb20",
+      "git_blob": "ba283697aba8c9b637e538ab197fb8b0751058c9",
+      "repository_path": "analysis/h91-pell250-square-direction-plane/README.md",
+      "local": "sources/pr-1400/README.md"
+    },
+    {
+      "pr": 1400,
+      "head": "97e535952ed09c24a4bb191fce80ea26f3c8bb20",
+      "git_blob": "1cad41edae4b2979db315e3f6d4788664dba2cc7",
+      "repository_path": "analysis/h91-pell250-square-direction-plane/verify.py",
+      "local": "sources/pr-1400/verify.py"
+    }
+  ],
+  "edges": [
+    [
+      1421,
+      1400,
+      "frozen math",
+      "Native evaluator and determinant"
+    ],
+    [
+      1421,
+      1418,
+      "math",
+      "Conditional tail and CRT separator"
+    ],
+    [
+      1424,
+      1420,
+      "math and replay",
+      "Negative norm reduction, old cap and original small coefficient box"
+    ]
+  ],
+  "git_ancestry": {
+    "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "relationship": "Separate one-commit draft heads based on the same base."
+  }
+}

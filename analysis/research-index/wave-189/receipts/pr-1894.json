@@ -1,0 +1,18 @@
+{
+  "id": "pr-1894",
+  "argv": [
+    "node",
+    "sources/1894/check.js"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.248969,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1894.stdout",
+    "sha256": "101e545bf7aa4bb93da149b0f8e3cf71b4d757f601f38370131a14a0cb427580"
+  },
+  "stderr": {
+    "path": "receipts/pr-1894.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

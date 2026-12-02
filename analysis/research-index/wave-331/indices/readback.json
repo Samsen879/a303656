@@ -1,0 +1,73 @@
+[
+  {
+    "number": 2571,
+    "head_sha": "587770ed33e91444e50910330107d05d0123a66a",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Extends #2565. Actual-anchor cyclotomic lcm layers plus a directed log-concavity bound reduce the retained cofactor bill without adding panel primes. Two fully replayed safe/physical bounds: 7.9173000499723070%, 7.9140882777084039%, at unchanged X >= 2^(2^30), with full Q/Q_I, integer denominator, physical endpoints, mixed cofactors and high powers. Two physical b=max(a,b) cutoff controls included.",
+    "title": "Lower the exact L20 safe cap below 7.918% by cyclotomic cofactor filtration",
+    "draft": true,
+    "files": [
+      "analysis/l20-cyclotomic-cofactor-filtration/CYCLOTOMIC_COFACTOR.md",
+      "analysis/l20-cyclotomic-cofactor-filtration/CYCLOTOMIC_COFACTOR_ROOT_REPLAY.txt",
+      "analysis/l20-cyclotomic-cofactor-filtration/CYCLOTOMIC_COFACTOR_SHA256SUMS",
+      "analysis/l20-cyclotomic-cofactor-filtration/replay_L20_cyclotomic_cofactor.py"
+    ]
+  },
+  {
+    "number": 2565,
+    "head_sha": "51be68500087ab286989bbe6ce79082b4171fc79",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Extends #2560. New fixed-anchor Euler exclusion (707 explicit primes, 12 initial quotient layers) retains all allowed prime powers and all other quotient layers. Exact common-anchor uniformity certificate and new monotone envelope give safe 8.2336241266076633%, physical 8.2304123543437603% at unchanged X >= 2^(2^30), with full original endpoints and denominator retained. Exact independent full replay attached.",
+    "title": "Use anchor-conditioned cofactor exclusions to lower the whole-window cap below 8.234%",
+    "draft": true,
+    "files": [
+      "analysis/l20-anchored-cofactor-exclusion/COFACTOR_EXCLUSION.md",
+      "analysis/l20-anchored-cofactor-exclusion/COFACTOR_EXCLUSION_ROOT_REPLAY.txt",
+      "analysis/l20-anchored-cofactor-exclusion/COFACTOR_EXCLUSION_SHA256SUMS",
+      "analysis/l20-anchored-cofactor-exclusion/replay_L20_cofactor_exclusion.py"
+    ]
+  },
+  {
+    "number": 2572,
+    "head_sha": "a5e42aaea543c3f60ce631fd156bfad92eccd244",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "All 49 shallow phases in the chosen fixed-U bridge now have at most one deep oriented axis from the two original squares and ordinary height. Two genuine divisors pass several joint local squares yet fail the recovered-axis gate and w|C; both original seven-row anchors replay. No full factor allocation closure. Extends #2564.",
+    "title": "Recover the unique original deep axis from each actual D=13 shallow divisor",
+    "draft": true,
+    "files": [
+      "analysis/d13-native-inverse-square-axis/PROOF.md",
+      "analysis/d13-native-inverse-square-axis/README.md",
+      "analysis/d13-native-inverse-square-axis/ROOT_REPLAY.txt",
+      "analysis/d13-native-inverse-square-axis/SHA256SUMS",
+      "analysis/d13-native-inverse-square-axis/pinned-parent.json",
+      "analysis/d13-native-inverse-square-axis/unpack_parent.py",
+      "analysis/d13-native-inverse-square-axis/verify_inverse_square_axis.py"
+    ]
+  },
+  {
+    "number": 2564,
+    "head_sha": "86c81807287d733f8674ce4cd77e1a486846dd1a",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Extends #2559. Actual 7,015,559 integer addresses in four progression sheets exclude v3(L)>=50, forcing v3(L)=v3(M)=j in 1 through 49 with uniquely signed allocation. The mandatory block-25 genus-one gate admits fewer than 30% of all integer addresses in this interval; it is not a bound on the divisor population. Preserves both original seven-row controls, full square predicates and exact predecessor bytes. The remaining internal factors are open.",
+    "title": "Restrict original fixed-U D=13 to shallow signed 3-adic phases",
+    "draft": true,
+    "files": [
+      "analysis/d13-fixed-u-signed-height-phase/PROOF.md",
+      "analysis/d13-fixed-u-signed-height-phase/README.md",
+      "analysis/d13-fixed-u-signed-height-phase/ROOT_REPLAY.txt",
+      "analysis/d13-fixed-u-signed-height-phase/SHA256SUMS",
+      "analysis/d13-fixed-u-signed-height-phase/pinned-parent.json",
+      "analysis/d13-fixed-u-signed-height-phase/unpack_parent.py",
+      "analysis/d13-fixed-u-signed-height-phase/verify_signed_height_phase.py"
+    ]
+  },
+  {
+    "number": 787,
+    "head_sha": "d4e2a02ec2ba95dbb0862670f99da4f692cf74cd",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Initial independent audit of #356, #367, #693, and every PR from #765 through #774. Includes a human-readable theorem index, machine-readable evidence/dependency graph, offline checker, and a short follow-up ledger. Reproducible checks are separated from source receipts. No paper claim is promoted and no original work is merged by this documentation-only draft.",
+    "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+    "draft": true,
+    "files": []
+  }
+]

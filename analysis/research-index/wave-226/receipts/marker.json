@@ -1,0 +1,20 @@
+{
+  "id": "marker",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "marker.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 7.797847,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/marker.stdout",
+    "sha256": "9224e406350853561d6e98c23b0e6b6fb2f53b2013bf9433bbb574b7fc3ca02c"
+  },
+  "stderr": {
+    "path": "receipts/marker.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

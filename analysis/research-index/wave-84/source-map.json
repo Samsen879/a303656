@@ -1,0 +1,102 @@
+{
+  "repository": "Samsen879/a303656",
+  "anchor": {
+    "pr": 787,
+    "head": "a0774bda628408553fe90a6423287a4352765c39"
+  },
+  "sources": [
+    {
+      "pr": 1374,
+      "head": "576280ec11a7cc42479407a99e38429278a17866",
+      "git_blob": "400ee92d8c5dabda0ca2ed98239536fb970af3c9",
+      "repository_path": "analysis/h91-pell250-sixteen-joint-classes-excluded/README.md",
+      "local": "sources/pr-1374/README.md"
+    },
+    {
+      "pr": 1374,
+      "head": "576280ec11a7cc42479407a99e38429278a17866",
+      "git_blob": "e0010a14bf7b95c8d98b51f406828d7905135698",
+      "repository_path": "analysis/h91-pell250-sixteen-joint-classes-excluded/root-replay.txt",
+      "local": "sources/pr-1374/root-replay.txt"
+    },
+    {
+      "pr": 1374,
+      "head": "576280ec11a7cc42479407a99e38429278a17866",
+      "git_blob": "73077fde80b179fc3682a6a07f03bf1f3efbcfd8",
+      "repository_path": "analysis/h91-pell250-sixteen-joint-classes-excluded/verify.py",
+      "local": "sources/pr-1374/verify.py"
+    },
+    {
+      "pr": 1373,
+      "head": "11aeffafe21489411f729ec52748328239f6aac6",
+      "git_blob": "c689cdad2f9b09d17d949f828c4077129d7b2209",
+      "repository_path": "analysis/native-all-high-linear-anchor-obstruction/README.md",
+      "local": "sources/pr-1373/README.md"
+    },
+    {
+      "pr": 1373,
+      "head": "11aeffafe21489411f729ec52748328239f6aac6",
+      "git_blob": "e841ad3bd392f233b7de061e8656b22c2a7db295",
+      "repository_path": "analysis/native-all-high-linear-anchor-obstruction/verify.py",
+      "local": "sources/pr-1373/verify.py"
+    },
+    {
+      "pr": 1360,
+      "head": "2f616f5f8935a4dd99528cec865f9c57485f412b",
+      "git_blob": "4c1beecc28d3467a3707c3b597cbbeb421e92bd1",
+      "repository_path": "analysis/h91-pell250-joint-coordinate-squareclass/README.md",
+      "local": "sources/pr-1360/README.md"
+    },
+    {
+      "pr": 213,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "repository_path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "local": "sources/pr-213/verify_nine.py"
+    },
+    {
+      "pr": 1365,
+      "head": "7830853a6627c947539c7ceb72061afc9bb1ed28",
+      "git_blob": "161dde89b37e0330e9694d02014f35d8d2201c0b",
+      "repository_path": "analysis/native-pure-triangle-equality-obstruction/README.md",
+      "local": "sources/pr-1365/README.md"
+    },
+    {
+      "pr": 1339,
+      "head": "01c94390deec84980e04c956ab724f04d4cf9b8c",
+      "git_blob": "b4727ea9ab827eafca63f15e3e14e41a559233f8",
+      "repository_path": "analysis/native-one-denominator-first-order/README.md",
+      "local": "sources/pr-1339/README.md"
+    }
+  ],
+  "edges": [
+    [
+      1374,
+      213,
+      "math and frozen input",
+      "Original beta and exact CRT constraints; e73 and historical nine positives"
+    ],
+    [
+      1374,
+      1360,
+      "math",
+      "Joint square-class necessity"
+    ],
+    [
+      1373,
+      1339,
+      "math",
+      "First-order slice gcd and orthogonality"
+    ],
+    [
+      1373,
+      1365,
+      "context",
+      "Previous boundary theorem for pure-high normals with all three components nonzero"
+    ]
+  ],
+  "git_ancestry": {
+    "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "relationship": "Separate one-commit draft heads on the same base."
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "audited_heads": [
+    {
+      "number": 2050,
+      "head_sha": "3ca9862431301bc68a3a429c9c16a9b96cc02bd5",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 2044,
+      "head": "21c73c77acab5435e9f1716f0d1ad1c30c7411fa"
+    },
+    {
+      "pr": 2046,
+      "head": "e49ed1f3cb50bdc66a8afb18802d90b33fa4230e"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "base": 2044,
+      "head": 2050,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 3
+    },
+    {
+      "base": 2046,
+      "head": 2050,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 3
+    }
+  ],
+  "proof_edges": [
+    [
+      2044,
+      2050,
+      "mod-4 classification, square hypotheses and literal sextic place"
+    ],
+    [
+      2046,
+      2050,
+      "positive sextic sign and denominator depth at least four"
+    ],
+    [
+      2050,
+      "independent_depth_eight_exclusion",
+      "depth-eight Newton shape and exact reciprocal F"
+    ]
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "historical_five_row_inventory": 22,
+  "pending_prior": {
+    "1966": [
+      "uniform weighted gap tail",
+      "endpoint shoulder estimates"
+    ]
+  },
+  "record_head_refs": [
+    {
+      "pr": 1529,
+      "head": "dde725a74d7c85258f0a086ea28888298dd135af"
+    },
+    {
+      "pr": 1629,
+      "head": "f1834f55f37f11fee90d809ce113af5555fb6618"
+    },
+    {
+      "pr": 1926,
+      "head": "aece94eef4bd639e8b622163dec95ee19c6757d9"
+    }
+  ],
+  "results": {
+    "2050": {
+      "pinned_claim_min_D_v2": 8,
+      "outer_degrees": [
+        3,
+        5
+      ],
+      "rho_mod8": 7,
+      "depth8_coefficient_v2": [
+        8,
+        5,
+        2
+      ],
+      "status": "proof and both pinned and independent controls pass"
+    },
+    "independent_depth_eight_exclusion": {
+      "necessary_min_D_v2": 9,
+      "residual_factor": "Y^2+Y+1",
+      "root_field": "unramified quadratic over Q_2",
+      "ordinate_v2": 3,
+      "scope": "same genuine support hypotheses"
+    },
+    "sparse_H91": {
+      "status": "queued until exact new proof and checker are available",
+      "reported_terms_per_coordinate": 231,
+      "prior_PR": 1926
+    }
+  }
+}

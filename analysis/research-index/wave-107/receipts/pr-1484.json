@@ -1,0 +1,22 @@
+{
+  "id": "pr-1484",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/pr-1484/paid379.py",
+    "inputs/sf35803_extension_certificate.json.gz",
+    "inputs/slice-totals.json"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.198014,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1484.stdout",
+    "sha256": "05dfcf2a0d4d8f75309df23ef749e014ef3a2318b10b86936ae7e355ac1edbb5"
+  },
+  "stderr": {
+    "path": "receipts/pr-1484.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

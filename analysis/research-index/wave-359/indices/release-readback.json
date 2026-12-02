@@ -1,0 +1,32 @@
+{
+  "head": "dc9c8cea699497ac265854badf39c458c999e623",
+  "tree": "221bc9210d512320ecec114b00d8e8e3aba6665e",
+  "subtree": "bd3b3b5a65a845f44b8f75491903dc0c24e77966",
+  "tree_path_count": 127,
+  "covered_paths": {
+    "README.md": "d43515c8c23dcdf8ee77d0d4910012460eb5fb76",
+    "manifest.json": "63846b7c4f819dadf351e930b32622ff1b1e28b7",
+    "index/best-onsets.md": "55deaaf410502bd77fe4db3dc9b4e913dbc81190",
+    "index/best-onsets.json": "2ef4f281486a93c0a94a143d5ffd642d15c33cde",
+    "index/certificates.json": "1a1bdfbfa44924726782acd4b3af35ec1bc83767",
+    "index/followup-dependencies-358.json": "b33a24a9d0feffcce8f5e3f6a2fd9a0249a60bb5",
+    "independent_native.py": "0fb10d2159d3e29fe58c4db496e30cd0b12874e2",
+    "sources/2831/range_certificate.json": "ec9c4079e41c1a3f4257d443930b76b1238a9ff7",
+    "sources/2831/evidence/omission5312.json": "2508be1946c312be382cf78db43f3b47f13bba12",
+    "sources/2831/evidence/optional_plan.json": "8665433f2e17720ee3aab96682cd2b4eaffeeba5",
+    "sources/2831/audit_fourth.py": "2f2439f8bd11949de69da36c834a2aa472512e42",
+    "sources/index-357/independent_native.py": "922f5347da36eef508a69c05191f6fd0bc11d0fe",
+    "sources/index-357/sources/2827/range_certificate.json": "49185c839db04410817643918291f49d4bac0178",
+    "sources/index-357/sources/2827/evidence/plan.json": "a06daccd552a979f52939fc4ca29f54804c3df33",
+    "sources/index-357/sources/2827/evidence/omission5280.json": "5b7ac4dbc5a373e2ea19cada1e4d3fdd6299a7f8",
+    "sources/index-357/sources/index-356/independent_native.py": "de51ef05616bf5364418e15423249abbbb675747",
+    "sources/index-357/sources/index-356/sources/2815/evidence/fold/stocks.json": "48f5960706e256a17291f96ea54f047ab6299e30",
+    "sources/index-357/sources/index-356/sources/2818/compact.json": "f26ffa60452066f3bec9fe6054f7a577f6177353",
+    "sources/index-357/sources/index-356/sources/2818/evidence/plan.json": "5c27402dcc8d7d8c388f8fe0e8cd104d52872683",
+    "sources/index-357/sources/index-356/sources/2823/range_certificate.json": "2001bc5620c58b4610588e3cd0127bb8a8c81de8",
+    "sources/index-357/sources/index-356/sources/2823/evidence/plan.json": "10ff2fca5cc6186f8e7132cfcd4f10a5537c7595",
+    "sources/index-357/sources/index-356/sources/index-355/sources/2785/exact.json": "040356e035b97eed7949557e5a011239ddfb40db",
+    "sources/index-357/sources/index-356/sources/index-355/sources/2764/exact.json": "59df0d6c6566f76914491c87090e0c39c9b0f40a"
+  },
+  "all_predecessor_blobs_matched": true
+}

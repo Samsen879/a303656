@@ -1,0 +1,20 @@
+{
+  "id": "reciprocal",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "reciprocal-independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.040179,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/reciprocal.stdout",
+    "sha256": "a868666e42ddd1518abe61bf36d7ea41c55cd5badc8500a3d39a5ea10163a8fa"
+  },
+  "stderr": {
+    "path": "receipts/reciprocal.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

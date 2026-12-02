@@ -1,0 +1,160 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1625,
+      "head": "642af7b9a6620411176f470f5a05f37e335095c5",
+      "path": "analysis/ranked-all-conductor-omitted-gaussian-energy/README.md",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/642af7b9a6620411176f470f5a05f37e335095c5/analysis/ranked-all-conductor-omitted-gaussian-energy/README.md",
+      "local": "sources/1625/README.md",
+      "git_blob": "263b01754684f40ab474b957a61eff04f9e4fa53"
+    },
+    {
+      "pr": 1625,
+      "head": "642af7b9a6620411176f470f5a05f37e335095c5",
+      "path": "analysis/ranked-all-conductor-omitted-gaussian-energy/verify.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/642af7b9a6620411176f470f5a05f37e335095c5/analysis/ranked-all-conductor-omitted-gaussian-energy/verify.py",
+      "local": "sources/1625/verify.py",
+      "git_blob": "403e827b469472b4c9072b1d26403617007b5dab"
+    },
+    {
+      "pr": 1623,
+      "head": "89f0c66d6466569d0f78b567adcbdd89265b5746",
+      "path": "analysis/native-fano-cyclotomic-double-norm-and-marker-boundary/README.md",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/89f0c66d6466569d0f78b567adcbdd89265b5746/analysis/native-fano-cyclotomic-double-norm-and-marker-boundary/README.md",
+      "local": "sources/1623/README.md",
+      "git_blob": "40b056832ccc37bc83d0a0488c3bd8b2c0fcb172"
+    },
+    {
+      "pr": 1623,
+      "head": "89f0c66d6466569d0f78b567adcbdd89265b5746",
+      "path": "analysis/native-fano-cyclotomic-double-norm-and-marker-boundary/verify.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/89f0c66d6466569d0f78b567adcbdd89265b5746/analysis/native-fano-cyclotomic-double-norm-and-marker-boundary/verify.py",
+      "local": "sources/1623/verify.py",
+      "git_blob": "6ed4b269baa0fe1ae8e96ef99301eb3cd74ab651"
+    },
+    {
+      "pr": 1616,
+      "head": "a164aa50b5a50b47ff4acd3345e9885ed4f685de",
+      "path": "analysis/actual-signed-soft-threshold-finite-window-cap/README.md",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/a164aa50b5a50b47ff4acd3345e9885ed4f685de/analysis/actual-signed-soft-threshold-finite-window-cap/README.md",
+      "local": "sources/1616/README.md",
+      "git_blob": "d77388e3d130d6330cfaa1bf17b03a62e97d15e4"
+    },
+    {
+      "pr": 1616,
+      "head": "a164aa50b5a50b47ff4acd3345e9885ed4f685de",
+      "path": "analysis/actual-signed-soft-threshold-finite-window-cap/verify.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/a164aa50b5a50b47ff4acd3345e9885ed4f685de/analysis/actual-signed-soft-threshold-finite-window-cap/verify.py",
+      "local": "sources/1616/verify.py",
+      "git_blob": "65377f1f0d3f7fd322a3dedf1ba7f22664355f9e"
+    },
+    {
+      "pr": 1607,
+      "head": "a55201f05515869f21a0a708ccd73d79ce669c63",
+      "path": "analysis/compressed-actual-transfer-native-mod7-floor/README.md",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/a55201f05515869f21a0a708ccd73d79ce669c63/analysis/compressed-actual-transfer-native-mod7-floor/README.md",
+      "local": "sources/1607/README.md",
+      "git_blob": "39c96f2602c3a75d938ab81f21db5fc590c87777"
+    },
+    {
+      "pr": 1607,
+      "head": "a55201f05515869f21a0a708ccd73d79ce669c63",
+      "path": "analysis/compressed-actual-transfer-native-mod7-floor/verify.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/a55201f05515869f21a0a708ccd73d79ce669c63/analysis/compressed-actual-transfer-native-mod7-floor/verify.py",
+      "local": "sources/1607/verify.py",
+      "git_blob": "22fc81df6bdf0e34bfe7a22d03ee2712834e5519"
+    },
+    {
+      "pr": 1592,
+      "head": "8c9a6b033fb9db4147df371751652188997a0be0",
+      "path": "analysis/multiplicative-order-double-exponential-threshold/README.md",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/8c9a6b033fb9db4147df371751652188997a0be0/analysis/multiplicative-order-double-exponential-threshold/README.md",
+      "local": "sources/1592/README.md",
+      "git_blob": "6a6a8d4c1a4fe10c4d1ae3ccc2bc6e2da77b7ae0"
+    },
+    {
+      "pr": 1592,
+      "head": "8c9a6b033fb9db4147df371751652188997a0be0",
+      "path": "analysis/multiplicative-order-double-exponential-threshold/slice-totals.json",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/8c9a6b033fb9db4147df371751652188997a0be0/analysis/multiplicative-order-double-exponential-threshold/slice-totals.json",
+      "local": "sources/1592/slice-totals.json",
+      "git_blob": "42790cb88b630338dfd5cc242bebc05e136724ae"
+    },
+    {
+      "pr": 1592,
+      "head": "8c9a6b033fb9db4147df371751652188997a0be0",
+      "path": "analysis/multiplicative-order-double-exponential-threshold/verify.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/8c9a6b033fb9db4147df371751652188997a0be0/analysis/multiplicative-order-double-exponential-threshold/verify.py",
+      "local": "sources/1592/verify.py",
+      "git_blob": "f9ccc0a34518d11fdf3db81deed51789608bec1d"
+    },
+    {
+      "pr": 1560,
+      "head": "376fa9986285fa1a6bc3cbc0725478ebe3096f89",
+      "path": "analysis/effective-real-window-all-216-class-bounds/README.md",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/376fa9986285fa1a6bc3cbc0725478ebe3096f89/analysis/effective-real-window-all-216-class-bounds/README.md",
+      "local": "sources/1560/README.md",
+      "git_blob": "87d56c8fde23155831551a9d5f07fcb81e9131f2"
+    },
+    {
+      "pr": 1560,
+      "head": "376fa9986285fa1a6bc3cbc0725478ebe3096f89",
+      "path": "analysis/effective-real-window-all-216-class-bounds/projection.md",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/376fa9986285fa1a6bc3cbc0725478ebe3096f89/analysis/effective-real-window-all-216-class-bounds/projection.md",
+      "local": "sources/1560/projection.md",
+      "git_blob": "81dc97e052746cc12478819bc2d1acc727f62865"
+    },
+    {
+      "pr": 1560,
+      "head": "376fa9986285fa1a6bc3cbc0725478ebe3096f89",
+      "path": "analysis/effective-real-window-all-216-class-bounds/verify.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/376fa9986285fa1a6bc3cbc0725478ebe3096f89/analysis/effective-real-window-all-216-class-bounds/verify.py",
+      "local": "sources/1560/verify.py",
+      "git_blob": "ced452c31942211db27a89c25aafb99f3627a472"
+    },
+    {
+      "pr": 1560,
+      "head": "376fa9986285fa1a6bc3cbc0725478ebe3096f89",
+      "path": "analysis/effective-real-window-all-216-class-bounds/verify_projection.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/376fa9986285fa1a6bc3cbc0725478ebe3096f89/analysis/effective-real-window-all-216-class-bounds/verify_projection.py",
+      "local": "sources/1560/verify_projection.py",
+      "git_blob": "2c70519bf4ed43887fa4ca33b830337f5926fdaa"
+    },
+    {
+      "pr": 376,
+      "head": "df3852b31db99d9a601c8759fdbfc0919dbe5885",
+      "path": "analysis/.r12_explicit_order_tail/README.md",
+      "git_blob": "238c0c9782cb84086c41c8b1f20dbe775384c641",
+      "local": "sources/pr-376.md",
+      "url": "https://github.com/Samsen879/a303656/blob/df3852b31db99d9a601c8759fdbfc0919dbe5885/analysis/.r12_explicit_order_tail/README.md"
+    },
+    {
+      "pr": 208,
+      "head": "44bbb5b97bad5ff75649cb48895be9ed92d0f390",
+      "path": "analysis/r10_actual_gaussian_growing_profile/README.md",
+      "git_blob": "17fbb2a48d6519c7d12ebed5b759e6cdceb55915",
+      "local": "sources/pr-208.md",
+      "url": "https://github.com/Samsen879/a303656/blob/44bbb5b97bad5ff75649cb48895be9ed92d0f390/analysis/r10_actual_gaussian_growing_profile/README.md"
+    },
+    {
+      "pr": 1549,
+      "head": "676ac0b00e54582e531b3f82c065b1c0479dce18",
+      "path": "analysis/native-fano-true-endpoint-ten-million-local-panel/verify.py",
+      "url": "https://raw.githubusercontent.com/Samsen879/a303656/676ac0b00e54582e531b3f82c065b1c0479dce18/analysis/native-fano-true-endpoint-ten-million-local-panel/verify.py",
+      "git_blob": "ac726a2939c21cbe8ebdc88c73ca3691a05ef862",
+      "local": "sources/1549/verify.py"
+    }
+  ],
+  "external_theorems": [
+    {
+      "name": "Rosser\u2013Schoenfeld Theorem 8, equation (3.29), y >= 286",
+      "doi": "10.1215/ijm/1255631807",
+      "scan": "https://oeis.org/A000720/a000720_810216366_1.jpg"
+    },
+    {
+      "name": "Dusart Theorem 6.12, independent stronger reciprocal product",
+      "url": "https://arxiv.org/pdf/1002.0442#page=11"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "predecessor-compressed",
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "predecessor-compressed.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 19.788384,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/predecessor-compressed.stdout",
+    "sha256": "331f441765d2dc83c8586d64fafa1eb12eafb40cc6ac31ec957171e7bf8aaee1"
+  },
+  "stderr": {
+    "path": "receipts/predecessor-compressed.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

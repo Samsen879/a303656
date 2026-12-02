@@ -1,0 +1,28 @@
+{
+  "wave": 292,
+  "maintainer_index": 787,
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "family_onsets": [57, 77],
+  "tail": "(21/10) Z^(-7/9) + 11/Z",
+  "strict_ppm_at_first_onset": "224.250412942824",
+  "s62_strict_ppm": "224.205204424172",
+  "s62_matching_wave290": {
+    "conditional_tail_numerator_at_1e24": 559602291,
+    "payment_ticks": 1453057498,
+    "payment_at_next_tail_unit": 1453057499,
+    "proven_tail_for_matching": false
+  },
+  "s62_coefficient_one_majorant_lower_numerator_at_1e24": 1684889512,
+  "separate_caps": [
+    {"s": 63, "ppm": "224.203038063908", "wave": 290},
+    {"s": 64, "ppm": "224.202331699700", "wave": 291},
+    {"s": 65, "ppm": "224.202112441697", "wave": 291},
+    {"s": 65, "ppm": "224.202242748242", "pr": 2384, "head": "75c52451f57643be7a2be85b3c7004308b422262"}
+  ],
+  "historical_priority_prs": [367, 356, 693, "765–774"],
+  "zero_exception_rate": false,
+  "pointwise": false,
+  "C_T": "UNKNOWN",
+  "H91_tenth": "UNKNOWN",
+  "remote_writes": false
+}

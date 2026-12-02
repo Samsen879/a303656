@@ -1,0 +1,187 @@
+{
+  "audited_heads": [
+    {
+      "number": 1899,
+      "head_sha": "174a9728f18a29935531cf6c9242ee1b23ba2caa",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1900,
+      "head_sha": "7b7fadd2f3879a0328768238167df66a3ae69986",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1897,
+      "head_sha": "fa852fcda120256ec473d1c5f6ace7622f155da1",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0"
+    },
+    {
+      "pr": 1869,
+      "head": "1139fabe31e1e172b92fd4a6ad20c92a6bea19ce"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1889,
+      "head": "13b1caeeaa70480fbb58dd4c852401a90879d7c4"
+    },
+    {
+      "pr": 1894,
+      "head": "83a334abd3e8271a04416ce13a2614b12b9a24c5"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "git_comparisons": [
+    {
+      "pr": 1899,
+      "dep": 1889,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "pr": 1899,
+      "dep": 1885,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "pr": 1900,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1900,
+      "dep": 1869,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1897,
+      "dep": 1894,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1897,
+      "dep": 1869,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "edges": {
+    "1899": {
+      "protected_input_and_dyadic_characters": [
+        1885
+      ],
+      "older_affine_and_window_rank": [
+        1889
+      ]
+    },
+    "1900": {
+      "native_input": [
+        1819
+      ],
+      "upper_sieve_context": [
+        1869
+      ]
+    },
+    "1897": {
+      "signed_restriction_predecessor": [
+        1894
+      ],
+      "square_extraction_context": [
+        1869
+      ]
+    }
+  },
+  "results": {
+    "1899": {
+      "status": "full independent mixed sign tables and CRT rank reconstruction",
+      "window": "94829*2^L",
+      "L_minimum": 3,
+      "minimum_rank": "L+43",
+      "finite_ranks": [
+        46,
+        47
+      ],
+      "mixed_rectangle_products": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "new_positive": false
+    },
+    "1900": {
+      "status": "analytic uniformity independently audited and finite physical controls replayed",
+      "growth": "7^(2k)<=(log X)^(1-epsilon)",
+      "epsilon": "fixed 0<epsilon<1",
+      "finite_error": "O((W/log X)*(log log X)^O(1))",
+      "stripped_order_uniform": true,
+      "per_good_even_target_hits": "gg (log X)^1.5/7^(2k)",
+      "depths_on_positive_base_proportion": "gg log log X",
+      "odd_exclusion_scope": "selected labels only",
+      "global_update": false
+    },
+    "1897": {
+      "status": "restriction proof and independent exact PSD and physical controls",
+      "operator_norm_squared": "G(B)",
+      "physical_band": "D<=B<=sqrt(T)/(log X)^2",
+      "avoidance_mean_condition": ">=1 for the same leading lower cost",
+      "leading_cost": "pi/2 times primitive pair kernel divided by log X",
+      "global_update": false
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ]
+}

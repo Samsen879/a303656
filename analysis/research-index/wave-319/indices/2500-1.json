@@ -1,0 +1,130 @@
+[
+  {
+    "pr": 2500,
+    "path": "analysis/q4-d65-zero-mode/PROOF.md",
+    "ref": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "blob": "7bf7d277703e771db4e34c892e3eee0094ebf740",
+    "sha256": "89d52cdb28f3e444e04386210fe90aea9a8814d9b20a5ce346b40ecca8bbdb4c",
+    "file": "sources/2500/PROOF.md"
+  },
+  {
+    "pr": 2500,
+    "path": "analysis/q4-d65-zero-mode/README.md",
+    "ref": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "blob": "33d47c0a49c07a652abee8c5178c6b948ebd4a24",
+    "sha256": "00d964f26bf4ff3ebe8a9a666df58f19c4b508637367e3fd48e638df794f761f",
+    "file": "sources/2500/README.md"
+  },
+  {
+    "pr": 2500,
+    "path": "analysis/q4-d65-zero-mode/REPLAY.txt",
+    "ref": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "blob": "d6f1521e99a27b3dc79345979d056d4c4ea78465",
+    "sha256": "9305223cb2fcd152cb7df82704cadd77cf1c7d4f45e13812f3c3e1f2033778e3",
+    "file": "sources/2500/REPLAY.txt"
+  },
+  {
+    "pr": 2500,
+    "path": "analysis/q4-d65-zero-mode/ROOT_REPLAY.txt",
+    "ref": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "blob": "2edc237a24d35f510c528e881afce25e627bbeb8",
+    "sha256": "5bd5b3ec20fbff111e2825932dbb540f89b8ff6e8e51c7d3301fb0864584edd1",
+    "file": "sources/2500/ROOT_REPLAY.txt"
+  },
+  {
+    "pr": 2500,
+    "path": "analysis/q4-d65-zero-mode/SHA256SUMS",
+    "ref": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "blob": "4f881fd8621c57561634799f99d8f8523d891b38",
+    "sha256": "c4ff4bd13a8fcdd94d5d60aabe8c97756a0715e822526e8fe4083fd1b384c29e",
+    "file": "sources/2500/SHA256SUMS"
+  },
+  {
+    "pr": 2500,
+    "path": "analysis/q4-d65-zero-mode/annex/BOUNDS.md",
+    "ref": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "blob": "8eed0d361797ea14f04ea438496bffc4491b8018",
+    "sha256": "4e819e4d44f917e2a2473c384e560c77777f89e1cf0ee7b8799c5bd64899d7ad",
+    "file": "sources/2500/annex/BOUNDS.md"
+  },
+  {
+    "pr": 2500,
+    "path": "analysis/q4-d65-zero-mode/annex/FOURIER-REPLAY.txt",
+    "ref": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "blob": "4ed608fedc8466b2fc5fbe5732ff962955765bfe",
+    "sha256": "6fbf353645130a44a243af1ad9c43bd95cf42514dc89a0f8153a02769bc14bec",
+    "file": "sources/2500/annex/FOURIER-REPLAY.txt"
+  },
+  {
+    "pr": 2500,
+    "path": "analysis/q4-d65-zero-mode/annex/README.md",
+    "ref": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "blob": "bf7e3a8b086f24c85018a0b8b9ecf2231b2c9060",
+    "sha256": "1dd60f04d3cc563875c5c5bbfe7b95f8e4ff5c325990149cb7d8b009baf6a771",
+    "file": "sources/2500/annex/README.md"
+  },
+  {
+    "pr": 2500,
+    "path": "analysis/q4-d65-zero-mode/annex/REPLAY.txt",
+    "ref": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "blob": "f7d6dc6e2aeadb89db279f98d1105d276c31b508",
+    "sha256": "813df4927a78c0a941c0c782e3a61ff8ee1f43feed4b62adf821cc05ae42479b",
+    "file": "sources/2500/annex/REPLAY.txt"
+  },
+  {
+    "pr": 2500,
+    "path": "analysis/q4-d65-zero-mode/annex/replay_fourier.py",
+    "ref": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "blob": "4ffe4bab93ed6bcdcd71f62f92371bb21f8fd218",
+    "sha256": "e7f24c5fa8c0b253bdaa74a79573706da7e257ef21f3fa32120c782523e9e0d2",
+    "file": "sources/2500/annex/replay_fourier.py"
+  },
+  {
+    "pr": 2500,
+    "path": "analysis/q4-d65-zero-mode/annex/replay_slopes.py",
+    "ref": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "blob": "a642e1f831a74516fc849d394df3233808a42c97",
+    "sha256": "742fe27eddd0b25901d44c234bf56027a1fdf0b195cb10ec968515476b63a34e",
+    "file": "sources/2500/annex/replay_slopes.py"
+  },
+  {
+    "pr": 2500,
+    "path": "analysis/q4-d65-zero-mode/replay.py",
+    "ref": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "blob": "2a45f98dc03a26b039fae4fa4df295bd3c3c61cb",
+    "sha256": "d5c45fa3363ec34a1575128bcaae83f98b6beb30c4dc30dd9103981539629d73",
+    "file": "sources/2500/replay.py"
+  },
+  {
+    "pr": 2500,
+    "path": "analysis/q4-d65-zero-mode/zero-mode/REPLAY.txt",
+    "ref": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "blob": "de9361da9785e27968c43e10ad1b961f8c336873",
+    "sha256": "7e986e8c7e411b3b99aa2b9af73cb33b47b562bf3ceb4ac190730c96f7c550d3",
+    "file": "sources/2500/zero-mode/REPLAY.txt"
+  },
+  {
+    "pr": 2500,
+    "path": "analysis/q4-d65-zero-mode/zero-mode/SEALED.md",
+    "ref": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "blob": "3b3793b16531f611c36784f8d7ef7494cc2ec031",
+    "sha256": "f68e6b72607bfbc2236c4b72dad81e74435fb2a18a252cdd282bef71875d9e85",
+    "file": "sources/2500/zero-mode/SEALED.md"
+  },
+  {
+    "pr": 2500,
+    "path": "analysis/q4-d65-zero-mode/zero-mode/check_short.py",
+    "ref": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "blob": "bee9acaeb59efbf757bc62ba7a48078d79b49aec",
+    "sha256": "fac4d2d0a00eb7e67927ca7c6d06208d0e02cc1ac5dba973f68628b50635c53a",
+    "file": "sources/2500/zero-mode/check_short.py"
+  },
+  {
+    "pr": 2500,
+    "path": "analysis/q4-d65-zero-mode/zero-mode/replay_zero.py",
+    "ref": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "blob": "d4bb3e7e607efeba995ab2b4a3c0ff00f229b933",
+    "sha256": "5b651d3432e232b7249c5dd5a1ae4b27102517c69819ab4ae64bdbf23fec2b39",
+    "file": "sources/2500/zero-mode/replay_zero.py"
+  }
+]

@@ -1,0 +1,271 @@
+{
+  "audited_heads": [
+    {
+      "number": 2042,
+      "head_sha": "513d25b441ef23870100ff59ac5073c71b3d44cb",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 2043,
+      "head_sha": "c54493ec26cdb67d6371bd3441500047797c8950",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 2044,
+      "head_sha": "21c73c77acab5435e9f1716f0d1ad1c30c7411fa",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    },
+    {
+      "number": 2045,
+      "head_sha": "8ac3757cba2babe7b0d2d6e8ecec01487cbcd2c5",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417"
+    },
+    {
+      "pr": 2009,
+      "head": "e64dcf2b42957ec07996b9329e74fc1f03ea91fb"
+    },
+    {
+      "pr": 2015,
+      "head": "3e51bf4536a4205e2e7daa0df780de673d02f24e"
+    },
+    {
+      "pr": 2024,
+      "head": "a6d35e7881e2931fa0fc9ec053e5051b75e8138e"
+    },
+    {
+      "pr": 2025,
+      "head": "02f37da661b5aabe7299897462b2e6ee1d6a663f"
+    },
+    {
+      "pr": 2029,
+      "head": "76019fc44fa781e7c64ea85d79f32a854fa6dad3"
+    },
+    {
+      "pr": 2034,
+      "head": "afb4a93e0e01bf5e274768710c893144415ba139"
+    },
+    {
+      "pr": 2036,
+      "head": "105db45436c3239580515dfd484fc87ee2aad705"
+    },
+    {
+      "pr": 2039,
+      "head": "adf0dba770ae36912b2e30ada64239160ddd9614"
+    },
+    {
+      "pr": 2041,
+      "head": "38b077a68217a64f1f6f80bea9f66667c6398054"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "base": 2036,
+      "head": 2042,
+      "status": "diverged",
+      "ahead_by": 8,
+      "behind_by": 6
+    },
+    {
+      "base": 2034,
+      "head": 2043,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1885,
+      "head": 2043,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "base": 2029,
+      "head": 2044,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 2009,
+      "head": 2044,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1944,
+      "head": 2044,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 4
+    },
+    {
+      "base": 2043,
+      "head": 2045,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    }
+  ],
+  "proof_edges": [
+    [
+      2036,
+      2042,
+      "actual anchor and refined plus stock"
+    ],
+    [
+      2039,
+      2043,
+      "two-prime exact period addresses"
+    ],
+    [
+      2041,
+      2043,
+      "three-prime exact addresses"
+    ],
+    [
+      2009,
+      2044,
+      "negative G-field ratio"
+    ],
+    [
+      2029,
+      2044,
+      "global numerator square"
+    ],
+    [
+      2024,
+      2044,
+      "denominator two-square norm"
+    ],
+    [
+      2015,
+      2044,
+      "signed depth restriction at 7"
+    ],
+    [
+      2025,
+      2044,
+      "positive linear residual sign at 47"
+    ],
+    [
+      2043,
+      2045,
+      "function-field divisor obstruction and specialization dominance"
+    ]
+  ],
+  "fixed_input_edges": [
+    [
+      2036,
+      2042,
+      "five byte-identical inherited executable blobs"
+    ],
+    [
+      1885,
+      2043,
+      "protected source bytes"
+    ],
+    [
+      1944,
+      2044,
+      "literal septic input"
+    ],
+    [
+      1885,
+      2045,
+      "protected source bytes"
+    ]
+  ],
+  "comparison_edges": [
+    [
+      2034,
+      2043,
+      "fixed rational kernel versus rational coordinate obstruction"
+    ]
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "pending_prior": {
+    "1966": [
+      "uniform weighted gap tail",
+      "endpoint shoulder estimates"
+    ]
+  },
+  "queued": {
+    "2046": "e49ed1f3cb50bdc66a8afb18802d90b33fa4230e"
+  },
+  "results": {
+    "2042": {
+      "coset_matches": 23640,
+      "reciprocal_plus_pairs": 45,
+      "minus_allocations": 2,
+      "height": 63,
+      "heads_and_5301533": 38,
+      "only_inert_passing_five_row": 465571739,
+      "unlocked_literal": 822513563,
+      "unlocked_full_joins": "upstream only"
+    },
+    "2043": {
+      "minimum_panel_step": 76998796081043,
+      "quadratic_offset": 489,
+      "extra_inert_control": [
+        26089,
+        1439,
+        1
+      ],
+      "rational_formula_scope": "fixed functions and t(n)/log(n) tending to infinity"
+    },
+    "2044": {
+      "mod4_primitive_forms": 8,
+      "necessary_D_v2": "2 or >=4",
+      "when_v2_D_is_2": "negative sextic sign and 16 divides P(t)",
+      "scope": "genuine signed support"
+    },
+    "2045": {
+      "unique_real_constant_quadratic_class": 11,
+      "norm_controls": 1166,
+      "example_cover": "Y^2=4Z^2+1",
+      "scope": "no K-split frozen specialization of example; general variable cover remains open"
+    }
+  }
+}

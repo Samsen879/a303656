@@ -1,0 +1,38 @@
+[
+  {
+    "pr": 2782,
+    "ref": "658a46cb3dcfbd1e6f7d36dd34559fc79d8c1724",
+    "path": "analysis/lean-odd-gap-doubling-physical-bridge/EvenNorm.lean",
+    "file": "sources/2806/EvenNorm.lean",
+    "sha256": "965ce41f4d862e491de58ddc933cd7e8fe7c6c19811783e2af3bb2c949c5053c",
+    "blob": "f206d0b5dabcf71df4526a005aef62ae86ddff34",
+    "size": 3301
+  },
+  {
+    "pr": 2782,
+    "ref": "658a46cb3dcfbd1e6f7d36dd34559fc79d8c1724",
+    "path": "analysis/lean-odd-gap-doubling-physical-bridge/Witnesses.lean",
+    "file": "sources/2806/Witnesses.lean",
+    "sha256": "6d52e1bf9e8ac975e5941d4f878987c905f6a3dc060a6fb11720d4de79fd441f",
+    "blob": "992ddbe937b80c040d62a5160ddc3768638a80aa",
+    "size": 8398
+  },
+  {
+    "pr": 2802,
+    "ref": "e4c61bab55977dc17265de6605c2e5bc82a7168a",
+    "path": "analysis/ordinary-third-moment-repeat-terms/verify.py",
+    "file": "sources/2807/repeat_input.py",
+    "blob": "316a9932977c0c15bacbcef9a777a95b4fd7b723",
+    "sha256": "8cb5a369141746fb136206f05b35ed4b63affb00c14d1583675195df428fd47a",
+    "size": 7399
+  },
+  {
+    "pr": 2780,
+    "ref": "cf7fb5fb16099c833336a05df4cc55a6c94533bf",
+    "path": "analysis/ordinary-joint-mod6-mod60-allocation-certificate/verify.py",
+    "file": "sources/2809/allocation_input.py",
+    "blob": "5c96daf68cb88005bf0831f02e95be8b153260d2",
+    "sha256": "ead4d62b37fee763d088f4db6799fede2f090dfba7d7e820b0dd3c9006cbd644",
+    "size": 5508
+  }
+]

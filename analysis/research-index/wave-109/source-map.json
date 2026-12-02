@@ -1,0 +1,82 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1489,
+      "head": "8079ea7c083f7506d8f6650507113b793284e3fe",
+      "path": "analysis/h91-actual-close-pair-dyadic-tail/README.md",
+      "git_blob": "a77a95bc1ac24e5689566473b424b5a9b829c378",
+      "local": "sources/pr-1489/README.md"
+    },
+    {
+      "pr": 1489,
+      "head": "8079ea7c083f7506d8f6650507113b793284e3fe",
+      "path": "analysis/h91-actual-close-pair-dyadic-tail/close_pair.py",
+      "git_blob": "7e5fc3e64b44e5ecc1c0a49848f23c6d6fe73eb3",
+      "local": "sources/pr-1489/close_pair.py"
+    },
+    {
+      "pr": 1489,
+      "head": "8079ea7c083f7506d8f6650507113b793284e3fe",
+      "path": "analysis/h91-actual-close-pair-dyadic-tail/verify.py",
+      "git_blob": "1cad41edae4b2979db315e3f6d4788664dba2cc7",
+      "local": "sources/pr-1489/verify.py"
+    },
+    {
+      "pr": 1498,
+      "head": "4bf88a7bfc6182702ff144bf77435ebf76f921c7",
+      "path": "analysis/h91-all-power-refinements-gaussian-norm-obstruction/README.md",
+      "git_blob": "e7ea51856d4b86bf7b6d4f854ab0be2738afb3e0",
+      "local": "sources/pr-1498/README.md"
+    },
+    {
+      "pr": 1498,
+      "head": "4bf88a7bfc6182702ff144bf77435ebf76f921c7",
+      "path": "analysis/h91-all-power-refinements-gaussian-norm-obstruction/squareclasses.py",
+      "git_blob": "c9811e39145b0cd97d95e7b428aa3f7f1cb0de61",
+      "local": "sources/pr-1498/squareclasses.py"
+    },
+    {
+      "pr": 1436,
+      "head": "76ae17fcfac7ba2e1adc0f8859d75855e63bb118",
+      "path": "analysis/h91-frozen-first48-trace-simultaneous/verify.py",
+      "git_blob": "19661330a49a575c1a3cc4d26bcbba85518138d8",
+      "local": "sources/pr-1436/verify.py"
+    },
+    {
+      "pr": 1249,
+      "head": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "local": "sources/pr-1249/verify_nine.py"
+    },
+    {
+      "pr": 1481,
+      "head": "6f5ca8e0b072dba0c17950f2b78fde849a332bfe",
+      "path": "analysis/h91-first-hit-reciprocal-resultant/README.md",
+      "git_blob": "14fbb4b587a14e9d0951f0e9bbd1068c6ee392f5",
+      "local": "sources/pr-1481/README.md"
+    },
+    {
+      "pr": 1485,
+      "head": "203ee76fc4f4bf2d68a8c704e67bafd955281ef6",
+      "path": "analysis/h91-oriented-pair-resultant-obstruction/README.md",
+      "git_blob": "caae45256160d62b15e16059a42ef4643955f3ad",
+      "local": "sources/pr-1485/README.md"
+    },
+    {
+      "pr": 1494,
+      "head": "e820ed444121c8cfdc6242f959fc28b76f3fc71c",
+      "path": "analysis/h91-first48-direct-5483-parity/README.md",
+      "git_blob": "3036325b11a30b99a3e38223d6103989bbfacfba",
+      "local": "sources/pr-1494/README.md"
+    },
+    {
+      "pr": 1494,
+      "head": "e820ed444121c8cfdc6242f959fc28b76f3fc71c",
+      "path": "analysis/h91-first48-direct-5483-parity/gate5483.py",
+      "git_blob": "1a5c623535f9a9d6347325543dbe7f6b7f8950dc",
+      "local": "sources/pr-1494/gate5483.py"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "2704": {
+    "mode": [
+      "full",
+      "hex"
+    ],
+    "transcript_byte_match": true,
+    "exit_code": 0
+  },
+  "2711": {
+    "phases": [
+      16,
+      17
+    ],
+    "exact_receipt_sha_match": true,
+    "fresh_CXX17_GMP": true,
+    "exit_code": 0
+  },
+  "2710": {
+    "transcript_byte_match": true,
+    "literal_controls": 4096,
+    "exit_code": 0
+  },
+  "independent": {
+    "exit_code": 0
+  }
+}

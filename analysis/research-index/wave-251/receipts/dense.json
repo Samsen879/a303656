@@ -1,0 +1,21 @@
+{
+  "id": "dense",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "archive-replay.py",
+    "dense"
+  ],
+  "cwd": ".",
+  "wall_seconds": 5.110017,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/dense.stdout",
+    "sha256": "51bf5b6b15bf2d4d9e03a16d2fcc7f95acc3842d4c8c3a666605096595ad5877"
+  },
+  "stderr": {
+    "path": "receipts/dense.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

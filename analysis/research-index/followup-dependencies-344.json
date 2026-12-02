@@ -1,0 +1,26 @@
+{
+  "previous": "followup-dependencies-343.json",
+  "not_git_ancestry": true,
+  "verified": [
+    2765,
+    2766,
+    2767
+  ],
+  "release_side_followups": [
+    {
+      "from": 2765,
+      "to": 2763,
+      "kind": "wide-nonsingular-determinant-correlation"
+    },
+    {
+      "from": 2766,
+      "to": 2764,
+      "kind": "native-j11-resumable-closure"
+    },
+    {
+      "from": 2767,
+      "to": 2761,
+      "kind": "signed-degree-one-projection-obstruction"
+    }
+  ]
+}

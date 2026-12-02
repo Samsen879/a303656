@@ -1,0 +1,11 @@
+{
+  "archive": "D13_fixed_U_high_quotient_divisor.zip",
+  "observed_zip_sha256": "33e621eed7abf17c53b2b4f157bb9c28c7bf75642de47a3ec78663d3f431173a",
+  "optional_producer_zip_pin": "76958abb0306e380992f18a69245893f4e376e1050a2f439d8bd6c23b5ee33a2",
+  "committed_inputs": [
+    "axes.json",
+    "bridge_case.json",
+    "cubic.json"
+  ],
+  "portable_basis": "git blobs"
+}

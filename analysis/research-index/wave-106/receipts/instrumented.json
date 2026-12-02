@@ -1,0 +1,21 @@
+{
+  "id": "instrumented",
+  "argv": [
+    "python3",
+    "-u",
+    "-I",
+    "-B",
+    "instrumented-workload.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 54.486744,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/instrumented.stdout",
+    "sha256": "2728239de157b615a95bd51e3697a473eaf83890671ae1e90ab9494905cd1c6e"
+  },
+  "stderr": {
+    "path": "receipts/instrumented.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

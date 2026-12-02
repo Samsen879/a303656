@@ -1,0 +1,20 @@
+{
+  "id": "independent-order-five",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-order-five.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 13.496381,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-order-five.stdout",
+    "sha256": "7989b14eef58f861e651a1fabd2b2e66746c3e6953718f9f896929df739ce1d2"
+  },
+  "stderr": {
+    "path": "receipts/independent-order-five.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

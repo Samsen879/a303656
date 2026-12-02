@@ -1,0 +1,24 @@
+{
+  "id": "1208-independent",
+  "argv": [
+    "timeout",
+    "240s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "corner-check.py",
+    "--ledger"
+  ],
+  "cwd": ".",
+  "wall_seconds": 5.669779,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1208-independent.stdout",
+    "sha256": "e6be4bba3fe273781da85bf5c1652a9c244d6d9d88313296f79d27ca85f26bfe"
+  },
+  "stderr": {
+    "path": "receipts/1208-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

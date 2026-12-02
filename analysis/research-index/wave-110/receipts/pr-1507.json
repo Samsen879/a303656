@@ -1,0 +1,20 @@
+{
+  "id": "pr-1507",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "verify.py"
+  ],
+  "cwd": "sources/pr-1507",
+  "wall_seconds": 0.013252,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr-1507.stdout",
+    "sha256": "b78f4c4a95adf25e0783056137b60aa6da1929bc0b6e9c9d65973ec0afbc0d8c"
+  },
+  "stderr": {
+    "path": "receipts/pr-1507.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

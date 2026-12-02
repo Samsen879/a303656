@@ -1,0 +1,20 @@
+{
+  "id": "n3-independent",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "n3-independent.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 22.494651,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/n3-independent.stdout",
+    "sha256": "6c01e8b17028d41af1c7afb690cc74c9d58d4c6a395fc377cf5115bcc60b3c55"
+  },
+  "stderr": {
+    "path": "receipts/n3-independent.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

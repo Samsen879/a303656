@@ -1,0 +1,4 @@
+PASS #2833 1620 standalone exact graph boxes; prime energy, unit lifts, pin gcd, closed singleton and explicit constants
+PASS #2833/#2836 native (4,14) n=248 M=(20, -7, -5, 2) A=20 Q=400 e=20 k=35 gcd=5 K=12 boxes/area=(0, 126, Fraction(7, 2)); both dyadic cuts and exact boundary hits
+PASS #2833/#2836 native (2,652) n=2828 M=(65, -26, 10, 1) A=5 Q=25 e=5 k=-5 gcd=5 K=15 boxes/area=(1, 171, Fraction(136, 45)); both dyadic cuts and exact boundary hits
+PASS #2836 true interior norm component without grid-line crossing; negative slope reverses exact flags

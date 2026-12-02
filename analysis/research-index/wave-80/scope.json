@@ -1,0 +1,55 @@
+{
+  "wave": 80,
+  "anchor_787": "4ae9fc30f2a74ecdff8f88e12ba21b94e2a959a8",
+  "priority": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "global_bound": {
+    "source_pr": 1185,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883775765992,
+    "each_mod216_numerator": 227576280560369,
+    "status": "unchanged"
+  },
+  "claims": [
+    {
+      "pr": 1354,
+      "head": "80c0751bff006ae7903d417785fbc02ab14933c7",
+      "status": "exact coordinate equivalence and finite certificate independently verified",
+      "coordinates": "x odd, X=50Z²+9, (X-x)/2=2b², 4|Z; b odd and b>=3",
+      "frozen_membership": "Z=w_{2(R+Mk)} with k>=0 required separately",
+      "negative_gate": {
+        "form": "2t+73",
+        "prime": 4259,
+        "exponent_residue": 40,
+        "exponent_period": 1209556,
+        "residue_mod_p_squared": 17108403,
+        "valuation": 1
+      },
+      "negative_count": 47,
+      "established_frozen_positives": 9,
+      "control": {
+        "b": 271,
+        "Z": 60,
+        "norm": 6480648025,
+        "coordinates": [
+          -17600,
+          78555
+        ],
+        "frozen": false
+      },
+      "open": "A +25 witness on the frozen progression and actual H91 (16,43)."
+    },
+    {
+      "pr": 1346,
+      "head": "a3855a552af775659ab9faf82f01c0a56f376912",
+      "status": "formal proof independently rederived; symbolic source replay and finite independent grid pass",
+      "domain": "Three independent high variables x,u,v, all differences divisible by T, unique T²-aligned pair, t!=0 in T=t*y+b*z+c*w, nonzero low-only linear slice gcd g, low-only nonzero D, original cubic y support and exact polynomial norm differences",
+      "conclusion": "Impossible in every aligned-pair position by a rank >=2 vs rank <=1 contradiction.",
+      "open": "Other gcd types, non-common-difference-divisor branches and unrestricted integer targets."
+    }
+  ]
+}

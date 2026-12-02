@@ -1,0 +1,84 @@
+[
+  {
+    "id": "independent",
+    "argv": [
+      "python3",
+      "-I",
+      "-B",
+      "independent.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 0.462889,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/independent.stdout",
+      "sha256": "01ae1174d4f4af29e33b63ca25ef319fd8d45027e6388ab30a465c35fd11e176"
+    },
+    "stderr": {
+      "path": "receipts/independent.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pr-1532",
+    "argv": [
+      "python3",
+      "-I",
+      "-B",
+      "sources/pr-1532/verify.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 0.053865,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pr-1532.stdout",
+      "sha256": "761eba0e0bc00ecddea61828c5489616e2732b91501e87a8bab7e0d962ba6486"
+    },
+    "stderr": {
+      "path": "receipts/pr-1532.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pr-1536",
+    "argv": [
+      "python3",
+      "-I",
+      "-B",
+      "sources/pr-1536/verify.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 0.015254,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pr-1536.stdout",
+      "sha256": "2ba7a39c3a773ec2e3df6e2619ca8fd7417dba13c0ae4c241e7671a2d98adc95"
+    },
+    "stderr": {
+      "path": "receipts/pr-1536.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "id": "pr-1538",
+    "argv": [
+      "python3",
+      "-I",
+      "-B",
+      "sources/pr-1538/check.py",
+      "sources/pr-1249/verify_nine.py",
+      "sources/pr-1436/verify.py"
+    ],
+    "cwd": ".",
+    "wall_seconds": 0.17574,
+    "exit_code": 0,
+    "stdout": {
+      "path": "receipts/pr-1538.stdout",
+      "sha256": "f9247d2ef081686151bcf9a5a34902b69ad801cf515a61836436f05bf100836e"
+    },
+    "stderr": {
+      "path": "receipts/pr-1538.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+]

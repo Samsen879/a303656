@@ -1,0 +1,22 @@
+CACHE14 126 503988d811b5ea48f0ebeffc0cb3fd33c6754de969a4030944948e07bc588990
+RAW False ((500, 266, 48, 9, 5), (0, 0), (40, 26, 4, 0, 0), (23, 2, 0, 0, 0, 0), (8, 0, 0, 0), (25, 0, 9, 0, 0, 0, 0)) (8, 0, 0, 0, 0, 0, 0, 0, 0) (20, 20, 10, 0, 0, 0, 0, 0, 0, 0, 0) (13609090115, 153741282, 26675708, 5251024, 147526) d3352fb58413e7c9d811ba2246e6dcae5e2ac0339364b85dec38105d849d1413 [(28, 9)]
+RAW True ((500, 266, 48, 9, 5), (0, 0), (40, 26, 4, 0, 0), (23, 2, 0, 0, 0, 0), (8, 0, 0, 0), (25, 0, 9, 0, 0, 0, 0)) (8, 0, 0, 0, 0, 0, 0, 0, 0) (12, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0) (3675611813, 56386255, 9523716, 1868832, 51694) 15ee19418c0e04be1917e7053a6e780b0bbd7fd6104a95e3e516186874af8bb8 []
+Traceback (most recent call last):
+  File "/workspace/scratch/dc076fb1d8af/a303656-codex-audit/updates/wave-42/p14_blocks.py", line 23, in <module>
+    exec(compile(s,str(path),'exec'),src)
+  File "/workspace/scratch/dc076fb1d8af/a303656-codex-audit/updates/wave-42/inputs/k5five.py", line 153, in <module>
+    e=z["env"]
+    ^^^^^^^^^^^
+  File "inputs/k51.py", line 116, in <module>
+    assert len(hi)==(211 if g<0 else (44,22,55,55,33,2)[g])
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<K5(1)>", line 314, in <module>
+  File "<string>", line 162, in <module>
+  File "<string>", line 47, in zero8
+  File "<string>", line 41, in nextblock
+  File "<string>", line 48, in tenth
+  File "<string>", line 74, in eleventh
+  File "<string>", line 53, in twelfth
+  File "<string>", line 86, in thirteenth
+  File "<K5(1)>", line 308, in inspect13
+NameError: name 'kept' is not defined

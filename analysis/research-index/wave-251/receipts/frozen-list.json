@@ -1,0 +1,20 @@
+{
+  "id": "frozen-list",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/2137/finite_cover_audit/verify_frozen_all.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.431184,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/frozen-list.stdout",
+    "sha256": "c6459c172120adc34cc315d304aa2014f7429e0ef4996fe269276f21e7de54e8"
+  },
+  "stderr": {
+    "path": "receipts/frozen-list.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

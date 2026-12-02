@@ -1,0 +1,21 @@
+{
+  "id": "maynard-1297",
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "verify.py"
+  ],
+  "cwd": "sources/1297",
+  "wall_seconds": 0.018381,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/maynard-1297.stdout",
+    "sha256": "e281b7fb2ba5331894c3cf54a3014e643c20ff00c74341faecf86abb9808d966"
+  },
+  "stderr": {
+    "path": "receipts/maynard-1297.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

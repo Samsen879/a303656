@@ -1,0 +1,26 @@
+[
+  {
+    "number": 2685,
+    "title": "Close the frozen signed fixed-U low-qp2 D13 ledger",
+    "head_sha": "6d340eb41fcb9b970efa89df73203bbc35acbc58",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "The last pair (17,31) is exactly excluded. Root independently rebuilt and double-replayed all 48 original residue windows over six signed phases, preserving genuine GMP 65-bit factors, exact original heights/endpoints, and original seven-row and qp3 nonsquare controls. Both complete residue engines agree. Reconciled previous draft evidence brings original ledger to zero. This is not a closure of all D=13. Frozen base, draft only."
+  },
+  {
+    "number": 2694,
+    "title": "Strengthen the 79-million true window bound via coupled rank-overlap accounting",
+    "head_sha": "a74a038a02ad03d3c5680544ce689cd680c47123",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Both root strict ledgers pass. The uniform joint cyclic cap and one directed baseline credit retain the original marginal rank refunds only after exact overlap repayment. A true retained-conductor countercontrol rejects dividing the threshold between marginals. Safe 57.7943593787326107% from 2^79000000; stronger later bounds unchanged. Frozen-base draft only."
+  },
+  {
+    "number": 2692,
+    "title": "Replay exact finite native 727 valuation counts in Lean",
+    "head_sha": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Root Lean 4.28.0 Std replay audited ordinary axioms. Fixed genuine row verifies lift digits 21/169 and shell counts 527802/726/1 with exact cap witness and endpoint tests. No sequence-density claim. Frozen-base draft."
+  }
+]

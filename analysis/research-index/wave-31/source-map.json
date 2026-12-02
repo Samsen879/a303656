@@ -1,0 +1,198 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1021,
+      "path": "analysis/evidence/r12/fixed-j9-k96-p14-low-cache/README.md",
+      "head": "3ce0a22b16ce4e9125962b43b0f4a2715757f5c9",
+      "blob": "9910fac76904f2bef25bbbea69bc0d5d1ead3fff",
+      "file": "sources/1021/README.md"
+    },
+    {
+      "pr": 1021,
+      "path": "analysis/evidence/r12/fixed-j9-k96-p14-low-cache/k96_low14.out",
+      "head": "3ce0a22b16ce4e9125962b43b0f4a2715757f5c9",
+      "blob": "0b28f43c694254d81dbb26b6a5e23e185f609364",
+      "file": "sources/1021/k96_low14.out"
+    },
+    {
+      "pr": 1023,
+      "path": "analysis/evidence/r12/rank7-block-gcd/README.md",
+      "head": "5530cdb9fd861fb5a5a98a63957d720d541bea1e",
+      "blob": "1f625a4d0d53b468d52922ad02c82f2210c25881",
+      "file": "sources/1023/README.md"
+    },
+    {
+      "pr": 1023,
+      "path": "analysis/evidence/r12/rank7-block-gcd/replay.py",
+      "head": "5530cdb9fd861fb5a5a98a63957d720d541bea1e",
+      "blob": "808bc1eea55a4c51dd24549d4c4060a7c2ad3177",
+      "file": "sources/1023/replay.py"
+    },
+    {
+      "pr": 1032,
+      "path": "analysis/evidence/r12/native-cross-group-staircase/README.md",
+      "head": "50d68dd51318fe703362ba7bc574f57a3de11f07",
+      "blob": "ebdd3fa741a3a33d7b2358bb808f11861b08d98e",
+      "file": "sources/1032/README.md"
+    },
+    {
+      "pr": 1032,
+      "path": "analysis/evidence/r12/native-cross-group-staircase/replay.mjs",
+      "head": "50d68dd51318fe703362ba7bc574f57a3de11f07",
+      "blob": "7ce3c19c0dcabfe282c089b9e679789bc4468e5b",
+      "file": "sources/1032/replay.mjs"
+    },
+    {
+      "pr": 1040,
+      "path": "analysis/evidence/r12/fixed-j9-k9-p14-complete/README.md",
+      "head": "f506a1bd9f8dcaa1d8adde6c229fdf9cab19fabc",
+      "blob": "b1c1d0776936e9a8fd59e4f9cf6b65ce5598edc0",
+      "file": "sources/1040/README.md"
+    },
+    {
+      "pr": 1040,
+      "path": "analysis/evidence/r12/fixed-j9-k9-p14-complete/k9_join.py",
+      "head": "f506a1bd9f8dcaa1d8adde6c229fdf9cab19fabc",
+      "blob": "9f862fecdba555bf85afca38c10cbd10eabb152b",
+      "file": "sources/1040/k9_join.py"
+    },
+    {
+      "pr": 1051,
+      "path": "analysis/evidence/r12/rank7-complete-83-wheel/README.md",
+      "head": "86f37689910c225ca9c353cd2b25568592efc8a5",
+      "blob": "0bef816491a1f365bea84ea5305501e7f3ccf856",
+      "file": "sources/1051/README.md"
+    },
+    {
+      "pr": 1051,
+      "path": "analysis/evidence/r12/rank7-complete-83-wheel/independent-replay.txt",
+      "head": "86f37689910c225ca9c353cd2b25568592efc8a5",
+      "blob": "fc1083dabce4abb0a28970f3a4092bab226f905d",
+      "file": "sources/1051/independent-replay.txt"
+    },
+    {
+      "pr": 1051,
+      "path": "analysis/evidence/r12/rank7-complete-83-wheel/wheel83.cpp",
+      "head": "86f37689910c225ca9c353cd2b25568592efc8a5",
+      "blob": "fdc2ec077ef4da00b0ee431b05d421ea08f57c79",
+      "file": "sources/1051/wheel83.cpp"
+    },
+    {
+      "pr": 1058,
+      "path": "analysis/evidence/r12/fixed-j9-k50-all-m8/README.md",
+      "head": "4fdeed5353503af244c6618720f853a111c9d99e",
+      "blob": "afa05d336efa822095f0bea27c3a4c35d506a818",
+      "file": "sources/1058/README.md"
+    },
+    {
+      "pr": 1058,
+      "path": "analysis/evidence/r12/fixed-j9-k50-all-m8/k50_m8.py",
+      "head": "4fdeed5353503af244c6618720f853a111c9d99e",
+      "blob": "c85880f6e2a0a01044e67fefffa2e8c85948913d",
+      "file": "sources/1058/k50_m8.py"
+    },
+    {
+      "pr": 1058,
+      "path": "analysis/evidence/r12/fixed-j9-k50-all-m8/m8-summary.txt",
+      "head": "4fdeed5353503af244c6618720f853a111c9d99e",
+      "blob": "a2af3bc78aa54647ff264dbbd6432bc9b767fce6",
+      "file": "sources/1058/m8-summary.txt"
+    },
+    {
+      "pr": 1058,
+      "path": "analysis/evidence/r12/fixed-j9-k50-all-m8/raw_k50_m8.py",
+      "head": "4fdeed5353503af244c6618720f853a111c9d99e",
+      "blob": "e5991e5a32d358f396c60e73765eb4adeda07b4d",
+      "file": "sources/1058/raw_k50_m8.py"
+    },
+    {
+      "pr": 1059,
+      "path": "analysis/evidence/r12/rank7-complete-82-crt-fibers/README.md",
+      "head": "d828cc3f172fded0f6ff39b207373a064505013b",
+      "blob": "8d0b0df51a2dd4e4cbd517262ad38dd5e246155a",
+      "file": "sources/1059/README.md"
+    },
+    {
+      "pr": 1059,
+      "path": "analysis/evidence/r12/rank7-complete-82-crt-fibers/fiber82.cpp",
+      "head": "d828cc3f172fded0f6ff39b207373a064505013b",
+      "blob": "afba7911e90ff80f59a199d11d5cd0d21dc99a97",
+      "file": "sources/1059/fiber82.cpp"
+    },
+    {
+      "pr": 1059,
+      "path": "analysis/evidence/r12/rank7-complete-82-crt-fibers/independent-replay.txt",
+      "head": "d828cc3f172fded0f6ff39b207373a064505013b",
+      "blob": "4eef93c573c709d7cbe34d19f640874f32c42959",
+      "file": "sources/1059/independent-replay.txt"
+    }
+  ],
+  "dependency_edges": [
+    {
+      "source": 972,
+      "source_head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "target": 1021,
+      "target_head": "3ce0a22b16ce4e9125962b43b0f4a2715757f5c9",
+      "type": "mathematical",
+      "role": "同一 gauge p13 全图名单"
+    },
+    {
+      "source": 1021,
+      "source_head": "3ce0a22b16ce4e9125962b43b0f4a2715757f5c9",
+      "target": 1040,
+      "target_head": "f506a1bd9f8dcaa1d8adde6c229fdf9cab19fabc",
+      "type": "fixed_input",
+      "role": "低缓存读器与 Newton 取样启动栈"
+    },
+    {
+      "source": 972,
+      "source_head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "target": 1040,
+      "target_head": "f506a1bd9f8dcaa1d8adde6c229fdf9cab19fabc",
+      "type": "mathematical",
+      "role": "固定每个 K9 下的 p13 图覆盖"
+    },
+    {
+      "source": 1049,
+      "source_head": "8af3bd5d1257523e744e05de37bac74f8a733d49",
+      "target": 1058,
+      "target_head": "4fdeed5353503af244c6618720f853a111c9d99e",
+      "type": "fixed_input",
+      "role": "k50_batch.py 与四行 Schur 读器"
+    },
+    {
+      "source": 979,
+      "source_head": "a4977e47d2e4c4bf9b51eaf691948b38cd943738",
+      "target": 1058,
+      "target_head": "4fdeed5353503af244c6618720f853a111c9d99e",
+      "type": "fixed_input",
+      "role": "原祖系入口与固定低层截面"
+    },
+    {
+      "source": 972,
+      "source_head": "496b2ef5fb8feb2979b846988f9d0d0327e3fef0",
+      "target": 1058,
+      "target_head": "4fdeed5353503af244c6618720f853a111c9d99e",
+      "type": "mathematical",
+      "role": "完整祖系、图地址及 p13 系数散列的确定"
+    },
+    {
+      "source": 1049,
+      "source_head": "8af3bd5d1257523e744e05de37bac74f8a733d49",
+      "target": 1058,
+      "target_head": "4fdeed5353503af244c6618720f853a111c9d99e",
+      "type": "mathematical",
+      "role": "已有 44 图小计用于无重叠加和"
+    },
+    {
+      "source": 1051,
+      "source_head": "86f37689910c225ca9c353cd2b25568592efc8a5",
+      "target": 1059,
+      "target_head": "d828cc3f172fded0f6ff39b207373a064505013b",
+      "type": "shared_data",
+      "role": "同一字面 N 和精确闭区间约化，h82 的两侧 CRT 是新算法"
+    }
+  ],
+  "edge_semantics": "数学或复验引用、同原数据。这些边不表示 Git ancestry；见 Wave 30 依赖图。"
+}

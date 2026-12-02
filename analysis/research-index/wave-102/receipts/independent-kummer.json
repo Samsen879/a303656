@@ -1,0 +1,20 @@
+{
+  "id": "independent-kummer",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "independent-kummer.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.102397,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-kummer.stdout",
+    "sha256": "aa2b94c14117045f6c2e6b019bc25bdfa8f2e561ae97083453846b301759fc57"
+  },
+  "stderr": {
+    "path": "receipts/independent-kummer.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

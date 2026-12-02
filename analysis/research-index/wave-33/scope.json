@@ -1,0 +1,186 @@
+{
+  "wave": 33,
+  "extends": [
+    "../wave-30/progress.json",
+    "../wave-31/tools.json",
+    "../wave-32/scope.json"
+  ],
+  "source_base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "1070": {
+    "head": "0feda194eccb19ba80106f2a7a66ab46b806df28",
+    "domain": "original N=3^540+5^270+7986363-3^113-5^200; after dividing both original coordinates by 21, any original coordinate divisible by 5^81",
+    "radius": "isqrt(N/441)",
+    "modulus": "5^162",
+    "root_classes": 2,
+    "last_addresses_in_root_order": [
+      185088219284469,
+      185088219284468
+    ],
+    "shards": 8,
+    "fixed_publisher_totals": {
+      "addresses": 370176438568939,
+      "crt_visits": 181965840108,
+      "exact_square_checks": 1776510908,
+      "hits": 0
+    },
+    "independent_audit": {
+      "ledger": "two direct digit lifts; gapless exact radius; eight count and scan receipts",
+      "crt_count_reexecuted": 8,
+      "literal_endpoint_scan": {
+        "addresses": 131074,
+        "local_crt_visits": [
+          14,
+          14
+        ],
+        "exact_hits": [
+          0,
+          0
+        ]
+      },
+      "frozen_cpp_full_control_suite": "matched benchmark semantics and synthetic positive/zero controls",
+      "full_fixed_shards_scanned": {
+        "completed": [
+          [
+            0,
+            0
+          ]
+        ],
+        "count": 1,
+        "addresses": 46272054821117,
+        "crt_visits": 22745727082,
+        "exact_square_checks": 222065309,
+        "hits": 0,
+        "scan_seconds": 282.007,
+        "exit_code": 0
+      },
+      "full_certificate_reproduced": false,
+      "remaining_frozen_full_square_scans": 7
+    },
+    "consequence": "if represented, both original coordinates are nonzero and have v5 <= 80",
+    "open": "representation below the covered h81 gate; original C representability remains UNKNOWN",
+    "dependencies": [
+      {
+        "pr": 1063,
+        "kind": "mod-37 bucket algorithm"
+      },
+      {
+        "pr": 1051,
+        "kind": "earlier h83 scoped comparison"
+      }
+    ]
+  },
+  "1074": {
+    "head": "745e4e4c7bee1dbcb5af14e307214faf79afcb09",
+    "domain": {
+      "index": 14,
+      "j": 9,
+      "twist": 1,
+      "x0": 1,
+      "alpha": [
+        1,
+        47,
+        9,
+        0
+      ],
+      "center": [
+        551,
+        292,
+        53,
+        10,
+        5
+      ],
+      "key": [
+        1,
+        6,
+        9,
+        10,
+        5
+      ],
+      "p": 11,
+      "power": 14
+    },
+    "parent_candidates": 1221,
+    "parent_empty": 1010,
+    "charted": 211,
+    "mod11_13_roots": "5365010670994083680571408360947409261",
+    "mod11_14_roots": "958293096518990851705873941043511054191",
+    "mod11_14_factorization": "31*11^36",
+    "weight": "11^23 original roots per reduced field solution",
+    "groups": {
+      "chart_counts": [
+        44,
+        22,
+        55,
+        55,
+        33,
+        2
+      ],
+      "mass_in_11_36": [
+        4,
+        2,
+        5,
+        15,
+        3,
+        2
+      ]
+    },
+    "old_nonempty_identity_sha256": "7e02e2fa4cebfed496ee41f6a351ac3e957cc10097a17c506c6d29f400859bd3",
+    "canonical_p14_sha256": "5acde32afc4a4951187c82c4b71994a508e7b6a687b86b1817a0a31988315855",
+    "independent_audit": {
+      "all_frozen_rows_rejoined": 211,
+      "original_controls": "independent rational and modular evaluation and published verifier; 27/28 veto and 27/27 pass",
+      "attempted_batch": 5,
+      "timeout_seconds": 140,
+      "exit_code": 124,
+      "actual_outputs": [
+        "126-node cache SHA matched",
+        "2 fresh original controls independently verified"
+      ],
+      "p14_charts_regenerated_with_final_receipt": 0,
+      "full_coefficient_certificate_reproduced": false
+    },
+    "scope_limit": "single fixed K5(1) key and level; no unresolved all-key or higher-level claim added",
+    "dependencies": [
+      {
+        "pr": 972,
+        "kind": "fixed p13 domain and classification"
+      },
+      {
+        "pr": 1049,
+        "kind": "batch and Schur code input"
+      },
+      {
+        "pr": 979,
+        "kind": "frozen ancestor script input"
+      },
+      {
+        "pr": 771,
+        "kind": "publisher raw replay stack; not a gauge equivalence"
+      },
+      {
+        "pr": 1021,
+        "kind": "published independent original-row reader"
+      }
+    ]
+  },
+  "1071": {
+    "head": "7f3cd6f9d4f903bdd59868144fff7201ea992336",
+    "status": "aggregate bad-tail asymptotic and conditional transfer verified for their stated scope",
+    "fixed_delta": "HC-LT open; equivalent to a true-pair-count lower bound at a fixed positive log^(3/2) threshold, with optional threshold shrink",
+    "moving_cutoff": "X/2; O(X log X) bad-labelled total does not establish the required superlogarithmic survivor lower tail",
+    "global_zero_density": "conditional, no update to #367"
+  },
+  "preserved_priority": {
+    "367": [
+      "224885250841757/10^18",
+      "227577731963248/10^18 fixed mod216"
+    ],
+    "356": [
+      "348499/348511",
+      "4788/4788",
+      "finite joint 5/29 and admissible wings"
+    ],
+    "693": "19487171 fixed index-76 twist-1 x0=1 mod-121 parents extinguished at 11^11",
+    "765-774": "retain original height, labels, gauge, and certificate scopes"
+  }
+}

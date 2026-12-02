@@ -1,0 +1,211 @@
+{
+  "audited_heads": [
+    {
+      "number": 1868,
+      "head_sha": "c9729b55b268e2b1632ab7c9c7dcf1d5a403d29e",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "number": 1869,
+      "head_sha": "1139fabe31e1e172b92fd4a6ad20c92a6bea19ce",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "number": 1865,
+      "head_sha": "eb857338b3575073e2d1087de4a6921070d4b473",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0"
+    },
+    {
+      "pr": 1827,
+      "head": "a6a958165f17f4af568c47024d3010d37c24b3f8"
+    },
+    {
+      "pr": 1854,
+      "head": "5e06891cca6e45c509b5d289a1da9252cdc63b32"
+    },
+    {
+      "pr": 1860,
+      "head": "8082dea8053018007bce685007710a69f235c079"
+    },
+    {
+      "pr": 1862,
+      "head": "77352e21aad0e91b3c249919f99ccc05c22a5993"
+    },
+    {
+      "pr": 1864,
+      "head": "ec95d5c33ed3cc3644b2d15cde301809e7312a11"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "pr": 1868,
+      "dep": 1862,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1868,
+      "dep": 1854,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 3
+    },
+    {
+      "pr": 1869,
+      "dep": 1864,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1869,
+      "dep": 1860,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1869,
+      "dep": 1827,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "pr": 1865,
+      "dep": 1819,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "edges": {
+    "1868": {
+      "fixed_orbit_input": [
+        1854
+      ],
+      "previous_matrix_family": [
+        1862
+      ]
+    },
+    "1869": {
+      "native_input": [
+        1819
+      ],
+      "sieve_normalization": [
+        1827
+      ],
+      "actual_prime_power_projection": [
+        1864
+      ],
+      "squarefree_transfer": [
+        1860
+      ]
+    },
+    "1865": {
+      "native_input": [
+        1819
+      ],
+      "true_inert_square_coordinates": [
+        1864
+      ]
+    }
+  },
+  "results": {
+    "1868": {
+      "status": "proof and full independent orbit/matrix replay",
+      "support_threshold_strict": 806177,
+      "conditional_on_W_two_squares": true,
+      "active_primes": 1020,
+      "physical_addresses": 2120,
+      "ranks": [
+        1020,
+        1021
+      ],
+      "extended_minor_determinant_mod_2": 1,
+      "minor_sha256": "4edbb305d7ed894b9944cc01b0cb78d10f1abbe0d92af2659309ef0a64c53861",
+      "last_active_prime": 806177,
+      "last_prime_addresses": [
+        86991,
+        104670
+      ],
+      "last_prime_period": 134363,
+      "mask_columns": 506,
+      "mask_sha256": "e6d96045c7e865404d6b1050f1c45e01af478c3b44e2a1d4bc728f6574d7c121",
+      "old_dependency_rows": 499,
+      "order_five_sign_counts": {
+        "negative": 335,
+        "positive": 337
+      }
+    },
+    "1869": {
+      "status": "analytic proof audited and independent exact valuation controls",
+      "functions": [
+        "b2",
+        "b2-kappa"
+      ],
+      "raw_upper_factor": "pi/2",
+      "centered_upper_factor": "pi/2-1",
+      "cutoff": "(log X)^2 <= D <= sqrt(T)*(log X)^(3/4-epsilon)",
+      "ineffective_threshold": true,
+      "scope": "71/179 mod216 and n=0 mod7 refinements",
+      "full_residual_sign": "open",
+      "global_update": false
+    },
+    "1865": {
+      "status": "proof audited with independent shared-period controls",
+      "shared_component": "strict negative",
+      "sigma_lower_bounds": {
+        "216": "377/53067",
+        "1512": "13/15125"
+      },
+      "full_covariance_sign": "open",
+      "global_update": false
+    }
+  },
+  "backlog": [
+    1839,
+    1830,
+    1826
+  ]
+}

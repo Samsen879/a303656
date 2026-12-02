@@ -1,0 +1,521 @@
+{
+  "main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "heads": {
+    "2704": "9742e40495cdebf8fd8c3569e4ed6daa804570b5",
+    "2711": "e0c65889a11fb6b9607a5a1c7978412f5f9f3c7e",
+    "2710": "1f7965b81a53d467d4b0ba72e9b7024e4fd08fed"
+  },
+  "upstream_pins": {
+    "2545": "b2dde4f8b091781936c7fc656dcfccc08d8316f8",
+    "2529": "3954415a46f0db6fdbf4cb9a6152d603aecb6073",
+    "2623": "6158cb21dc90a036e1ca2f34ae3afcf9071a33d4",
+    "2625": "cff04cb66b33f498c675644a082c10a63cb4b800",
+    "2627": "f3fd00fff029b3b4785a31c2983141f63e13ba79",
+    "2614": "41e497556caf81b8e26b2140f234f1ab5981fb3b",
+    "2619": "5d71669b8f167aa55280aee3e49d715f471b3a87",
+    "2613": "6ffb5474d89ae9382619792ad2ca43eea3d95543",
+    "2609": "89e5fd2e6ff40f471ceafa8ba2a8b3cbec1731f9",
+    "2610": "ccaf7da9141cbcf4eda09a0a6a26b4d51d6f6b35",
+    "2612": "825afd3ff6a694d90c60331a2d0895161dcc7d59",
+    "2605": "9424aa427fd11efaf9a12e03e1082d667c40597c",
+    "2606": "244af2fae57375acdca1f14cd390a8af69e0ded8",
+    "2602": "d8960315cc51d78c4080fa1846d15fa7d7b42083",
+    "2598": "a6ac56a20fb4149eeffcbd45b1b8fc13e2418f9b",
+    "1548": "635fd6d6e473fec8aa9da730e89c61599eefafb4",
+    "2214": "538f323a0cb45a67421905ebdae3b4b61383e5e6",
+    "2591": "4b9b3c246f5b4b3e413cc25006a74cd57d37baf7",
+    "2597": "648a38209f34440024a3b74fd08f4af945a9e8f6",
+    "2596": "d064260d7602b2f48067bf65a894e5630a738826",
+    "2594": "4e5a99771d7a782c6bed7683ef6dba7b910a1f7d",
+    "2584": "790918fb93e40cd8e42f7fdbad2f5449f56daa8a",
+    "2579": "3950c4be33fc185ce0783dd4af8f604df910d729",
+    "2585": "415b33a42f4ae7d56278ee5a464d7fbfd4c790f7",
+    "2577": "7029c9801df9c3a39e095af3d15313d963fb3e1e",
+    "2571": "587770ed33e91444e50910330107d05d0123a66a",
+    "2565": "51be68500087ab286989bbe6ce79082b4171fc79",
+    "2572": "a5e42aaea543c3f60ce631fd156bfad92eccd244",
+    "2564": "86c81807287d733f8674ce4cd77e1a486846dd1a",
+    "2560": "f325c17cc9fb90c74a129c3ffc346245afd73f85",
+    "2558": "ee2d3836eb073a375bb071ed6b11903d15fc1183",
+    "2556": "cf7ba210a0b9397fb3a311e0e6f4c9e3b0d9b95c",
+    "2559": "6b9f787a0537df6aead63e260c3a18f112a36e0a",
+    "2550": "a504a6f23a88e01c62ad47e672f1009bacb872a4",
+    "2554": "01a0df01913453e66928a741660418b629c04e9c",
+    "2637": "67ee32648cffd8ed4fd929fecf1aaf3f8f3c3b81",
+    "2631": "1e84cf071810714dfd7acfd4c1b49e6a8d959d3f",
+    "2634": "7d20c9f255b114afa703906c78d8859fb8d34a5f",
+    "2632": "a62d2ad5409f85180563ae8677077f6be5bfae42",
+    "2640": "d970ab8c9719799a5bf7c2be0d5dda3124a7f843",
+    "2653": "1803137066fc61285c21312976fee8ff3dec3ffd",
+    "2646": "58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e",
+    "2616": "66e3d3e65c8cc1379437f2ceebaf74aff706c432",
+    "2645": "645d514e3a2c2be137b3815d772237c0f5d99d73",
+    "2657": "340d8ee0b0a2eabca24c45c549d3f91524d92629",
+    "2651": "9b024475c3ed736dd49e7e53e2901e804bb5506e",
+    "2647": "797ad680a87079b4e990dc626afd9b59d29b52ab",
+    "2642": "cf3aabaab672106f114dbdc21ce9de8e3d9ed6c3",
+    "2658": "9010a66cb5956d2286cd872dc76d79b64fa88b98",
+    "2656": "950f431734c420dc5680647f21675e8593e74a05",
+    "2661": "18b5f97427a4cb0548f3a7394600efd14fd3c070",
+    "2690": "861f2a00b58cdc32c7c99a04b51c533883082562",
+    "2671": "316f0e4eb5443ab9b32cf3f19d9f6ee527dd1540",
+    "2665": "01fb2867484be2764a09c1cc99ae95222a9e437a",
+    "2669": "16d73dcd852df4c1f3e426282439e6ebf032f69c",
+    "2674": "7597b17e70d8cf484def8a6350433928854a27ee",
+    "2677": "b445011361f50e2adc16143e179179281ffcaf9e",
+    "2681": "535a47a7d7e439d4e5a601897789b39cac54c1a0",
+    "2672": "1ec18f91187a5dcb67614612e64a34e0ce55e50a",
+    "2664": "e0a5681e04816f913dc3b4d0830bcee3dbdee4c3",
+    "2675": "29904fcc6a5617ee62c13419316db8863f382c44",
+    "2684": "bcd7c3ab45ba8a0fbe691d253d06c405e8b855f9",
+    "2676": "577032f38c4c11a93346d8f1514890f5564d2a72",
+    "2685": "6d340eb41fcb9b970efa89df73203bbc35acbc58",
+    "2694": "a74a038a02ad03d3c5680544ce689cd680c47123",
+    "2692": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "2691": "34e9a45740dab59c18303239e30d568f2b555aa5",
+    "2698": "77709f056ad5154a0bcb567781df17bcbbe9fdfc",
+    "2705": "d43f42ab47513f8fd0bc8935dcaaf23964830d9d",
+    "2700": "67392b03c35e91d5f3cbad8f2707ef8eadd3134c"
+  },
+  "release_side": {
+    "pr": 787,
+    "head": "54269aff6614193a7b46634336c7691612dac87b",
+    "tree_reported_by_root": "ebf695af6dda57f49c89df0beb5c225dfe9f0c14",
+    "exact_paths_reported_by_root": 836,
+    "checked_readme_blob": "6bb8be3ae59b45513f79248b3a7f34d49d2f3536"
+  },
+  "preceding_local_seal": "2afc1efc5d5ee3d6d1628f0d0f8d55dc40b22751",
+  "priority_prs": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "edges": [
+    [
+      2704,
+      2698,
+      "pinned joint mass wrapper, same-conductor extra credit and complementary dyadic classes"
+    ],
+    [
+      2704,
+      2690,
+      "pinned rank increment extraction, inherited rounding and full raw-square bridge"
+    ],
+    [
+      2698,
+      2694,
+      "pinned one-baseline overlap transfer"
+    ],
+    [
+      2711,
+      2691,
+      "byte-pinned mixed-q-order caps ZIP and exact original stock"
+    ],
+    [
+      2711,
+      2700,
+      "original 1307 unresolved signed intervals and preceding 17/19 selection"
+    ],
+    [
+      2711,
+      2705,
+      "65 phase-19 and 69 phase-18 cuts used to reconcile the remaining ledger"
+    ],
+    [
+      2685,
+      2661,
+      "identical three ZIP archives and original six-pair starting ledger"
+    ],
+    [
+      2685,
+      2665,
+      "actual pivot cut (769,35)"
+    ],
+    [
+      2685,
+      2669,
+      "actual pivot cut (289,31)"
+    ],
+    [
+      2685,
+      2674,
+      "actual pivot cut (769,30)"
+    ],
+    [
+      2685,
+      2677,
+      "actual pivot cut (769,29)"
+    ],
+    [
+      2685,
+      2681,
+      "actual pivot cut (193,30), leaves literal (17,31)"
+    ],
+    [
+      2694,
+      2690,
+      "byte-pinned same-onset scaler and single repriced cumulative rank increments"
+    ],
+    [
+      2690,
+      2676,
+      "literal 79-million signed residue progression and actual window endpoints"
+    ],
+    [
+      2676,
+      2672,
+      "pinned heat-kernel weighted AP wrapper"
+    ],
+    [
+      2672,
+      2664,
+      "pinned original short conductor and first-cycle refunds"
+    ],
+    [
+      2664,
+      2646,
+      "pinned adaptive signed Bonferroni wrapper and original mod-p gate"
+    ],
+    [
+      2692,
+      2671,
+      "literal native 727 row, exact stride and original normalized quotient controls"
+    ],
+    [
+      2692,
+      2684,
+      "five identical Lean root-fiber truncation and finite count modules"
+    ],
+    [
+      2684,
+      2675,
+      "original finite valuation-shell tool"
+    ],
+    [
+      2692,
+      2656,
+      "identical Lean native quadratic clock and norm modules"
+    ],
+    [
+      2658,
+      2653,
+      "dyadic spacing antecedent, sharpened divisor count and tighter later continuation"
+    ],
+    [
+      2658,
+      2646,
+      "byte-pinned strict scaler parent, original survivor gate and complete signed Bonferroni transfer"
+    ],
+    [
+      2653,
+      2637,
+      "full weighted raw-square setup and later tighter cap"
+    ],
+    [
+      2653,
+      2646,
+      "prior strict Bonferroni transfer, preserved full moduli"
+    ],
+    [
+      2646,
+      2637,
+      "earlier raw-square and signed Gaussian framework"
+    ],
+    [
+      2646,
+      2623,
+      "strict scaler runtime, mixed tail and actual 24400-cut moduli"
+    ],
+    [
+      2656,
+      2616,
+      "original marked class, fixed offset, earlier panel and coarse escape"
+    ],
+    [
+      2656,
+      2645,
+      "nine byte-identical inherited Lean files"
+    ],
+    [
+      2656,
+      2640,
+      "original H91 moving-offset theorem lineage"
+    ],
+    [
+      2661,
+      2657,
+      "previous two block-33 pair cuts and eight-pair ledger"
+    ],
+    [
+      2661,
+      2651,
+      "previous literal 769 block-31 cut"
+    ],
+    [
+      2661,
+      2647,
+      "previous two block-30 cuts and legacy comparison framework"
+    ],
+    [
+      2661,
+      2642,
+      "previous shared interpolation block-29 cuts"
+    ],
+    [
+      2637,
+      2631,
+      "phase-mass and transient budgets, earlier weighted raw interface and real floor normalization"
+    ],
+    [
+      2637,
+      2634,
+      "wrapped dual-frequency signed transfer at the full projected period"
+    ],
+    [
+      2637,
+      2623,
+      "protected 24400-cut moduli and complete tail, exact runtime and eventual continuation"
+    ],
+    [
+      2637,
+      2545,
+      "oriented phase-fiber inequality before per-fiber sharpening"
+    ],
+    [
+      2634,
+      2631,
+      "mathematical phase input and byte-pinned runtime driver"
+    ],
+    [
+      2634,
+      2625,
+      "inherited unsplit square and raw mixed-conductor transfers"
+    ],
+    [
+      2631,
+      2625,
+      "full conductor split, original weighted AP and both physical endpoints"
+    ],
+    [
+      2631,
+      2623,
+      "exact replay operand and large-X continuation"
+    ],
+    [
+      2631,
+      2545,
+      "original directional and rounding/transient budgets"
+    ],
+    [
+      2545,
+      2529,
+      "coefficient-one two-valued convolution inequality"
+    ],
+    [
+      2632,
+      2619,
+      "three byte-identical Lean moving-offset modules"
+    ],
+    [
+      2632,
+      2605,
+      "literal global offset statement and original witness"
+    ],
+    [
+      2640,
+      2632,
+      "global rational iff and six byte-identical Lean modules"
+    ],
+    [
+      2640,
+      2627,
+      "two byte-identical Lean 31-adic lift and clock toolbox modules, general rather than p=199 control"
+    ],
+    [
+      2640,
+      2605,
+      "original oriented power-of-31 formulation and witness"
+    ],
+    [
+      2623,
+      2614,
+      "retained Euler, saturation and full two-reservoir starting modulus"
+    ],
+    [
+      2625,
+      2623,
+      "same protected modulus, inherited tail and large-X continuation"
+    ],
+    [
+      2625,
+      2214,
+      "original real-window and shaped residue transfer inputs"
+    ],
+    [
+      2627,
+      2619,
+      "four byte-identical Lean norm and denominator modules"
+    ],
+    [
+      2627,
+      2613,
+      "p=199 literal first clock and exact even address"
+    ],
+    [
+      2614,
+      2609,
+      "same onset, period, and analytic weighted-AP estimate"
+    ],
+    [
+      2609,
+      2606,
+      "same two-reservoir modulus and actual physical accounting"
+    ],
+    [
+      2609,
+      2214,
+      "weighted AP and spectral transfer antecedent"
+    ],
+    [
+      2214,
+      1548,
+      "pre-trace Gaussian shift, test class and smoothing"
+    ],
+    [
+      2606,
+      2591,
+      "full Q bit length and protected-support arithmetic"
+    ],
+    [
+      2610,
+      2605,
+      "literal offset polynomial and norm-based obstruction"
+    ],
+    [
+      2605,
+      2602,
+      "two original norm identities and p-adic obstructing controls"
+    ],
+    [
+      2602,
+      2598,
+      "literal native Pell and fixed-fibre controls"
+    ],
+    [
+      2612,
+      2594,
+      "fixed native stock, exact branch, denominator bound and exact interpolation source"
+    ],
+    [
+      2591,
+      2584,
+      "old adaptive Stepanov tail, physical and AP guards"
+    ],
+    [
+      2597,
+      2591,
+      "literal old Q, protected prime powers and signed prefix"
+    ],
+    [
+      2596,
+      2585,
+      "original native branch, residual stock and inherited phases"
+    ],
+    [
+      2594,
+      2596,
+      "same p2p3 branch, high phases and exact interpolation"
+    ],
+    [
+      2584,
+      2579,
+      "several-coset polynomial, power-minimum and inherited physical ledger"
+    ],
+    [
+      2579,
+      2571,
+      "cyclotomic anchor-conditioned cofactor plus previous joint-order price"
+    ],
+    [
+      2585,
+      2577,
+      "literal residual partition, q, known-part exclusion and high-phase antecedent"
+    ],
+    [
+      2577,
+      2572,
+      "fixed native shallow-axis theorem and original signed ranges"
+    ],
+    [
+      2571,
+      2565,
+      "actual anchor, common 707-prime panel and 12 quotient layers"
+    ],
+    [
+      2565,
+      2560,
+      "weighted hexagon capacity and complete original window"
+    ],
+    [
+      2560,
+      2558,
+      "normalized rectangle and separate Jensen antecedent"
+    ],
+    [
+      2560,
+      2556,
+      "joint-order capacity wrapper and gap payment"
+    ],
+    [
+      2558,
+      2556,
+      "preceding exact gap replay"
+    ],
+    [
+      2556,
+      2550,
+      "three native order capacities and full window replay"
+    ],
+    [
+      2572,
+      2564,
+      "signed native height and 49 shallow phases"
+    ],
+    [
+      2564,
+      2559,
+      "fixed-U complement, signed stock and mandatory block 25"
+    ],
+    [
+      2559,
+      2554,
+      "192-bit native order archive"
+    ]
+  ],
+  "shaped_source_sha256": "27c063b2793b3c0039a1312fc941ba165060ad55677f0bf4e35e8088149f7190",
+  "backlog": [
+    "newer variants outside the three exact Wave 339 proof heads"
+  ],
+  "unresolved": [
+    "pointwise A303656",
+    "distribution of ordinary witness counts",
+    "1035 open intervals in the original qp3 ledger and other D13 scopes",
+    "unfrozen H91 classes and sequence density"
+  ],
+  "public_definition": {
+    "pr": 2710,
+    "repo": "oeis/oeisdata",
+    "path": "seq/A303/A303656.seq",
+    "blob": "8b8f2f09641bdc7c8a770cc7101770742a201e27"
+  }
+}

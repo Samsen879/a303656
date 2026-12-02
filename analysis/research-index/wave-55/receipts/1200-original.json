@@ -1,0 +1,21 @@
+{
+  "id": "1200-original",
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "verify.py"
+  ],
+  "cwd": "sources/1200",
+  "wall_seconds": 0.070205,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/1200-original.stdout",
+    "sha256": "0258d1c73a17f87cd0eb48e9744c50cbff6cf7afbb15b68f9f886bfa29300718"
+  },
+  "stderr": {
+    "path": "receipts/1200-original.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

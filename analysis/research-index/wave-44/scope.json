@@ -1,0 +1,202 @@
+{
+  "wave": 44,
+  "baseline": {
+    "pr": 787,
+    "head": "4f8c81f5bfa1334b6710184ffdb9b5a67c1d6681"
+  },
+  "1148": {
+    "head": "69fab42a1184b9f56f61fe4a5c09f734438ef55a",
+    "domain": {
+      "index": 14,
+      "j": 9,
+      "twist": 1,
+      "x0": 1,
+      "alpha": [
+        1,
+        47,
+        9,
+        0
+      ],
+      "labels": [
+        1740,
+        1722,
+        1688,
+        1362
+      ],
+      "p": 11
+    },
+    "keys": [
+      {
+        "i": 0,
+        "residue": [
+          0,
+          7,
+          2,
+          2,
+          5
+        ],
+        "center": [
+          143,
+          84,
+          13,
+          2,
+          5
+        ]
+      },
+      {
+        "i": 1,
+        "residue": [
+          1,
+          6,
+          9,
+          10,
+          5
+        ],
+        "center": [
+          551,
+          292,
+          53,
+          10,
+          5
+        ]
+      }
+    ],
+    "published": {
+      "per_key": {
+        "p13_candidates": 1221,
+        "p13_live": 211,
+        "p15_extinct_charts": 200,
+        "p15_terminal_charts": 11,
+        "p14_roots": 958293096518990851705873941043511054191,
+        "p15_roots": 78549121234024379167245989812631018990301
+      },
+      "ordinary_row29_digits": [
+        2,
+        6,
+        7,
+        8,
+        10
+      ],
+      "passing_old_blocks_per_nonzero_digit": 484,
+      "p14_blocks": 3751,
+      "per_terminal_chart": {
+        "subblocks": 1331,
+        "empty": 1100,
+        "passing": 231,
+        "reduced_roots_per_passing_block": "11^13",
+        "original_coordinate_weight": "11^23",
+        "original_roots": "21*11^37"
+      }
+    },
+    "scope_limits": {
+      "separate_p15": [
+        "K5(5) #1134",
+        "K5(8) #1118"
+      ],
+      "whole_eleven_key_p14": "31*11^37",
+      "family_p15": "open",
+      "p16_and_beyond": "open",
+      "integer_Gram": "open"
+    },
+    "independent_old_address_overlap": 0,
+    "independent_old_coefficient_digest_overlap": 0,
+    "independent_p15": {
+      "key0": {
+        "exit_code": 124,
+        "seconds": 1100.009,
+        "main_charts": 159,
+        "main_terminal": 3,
+        "selector_charts": 1,
+        "selector_unique_addition": 1,
+        "verified_ordinary": 156,
+        "verified_terminal": 4,
+        "verified_distinct": 160,
+        "unreplayed": 51,
+        "verified_p14_passing_blocks": 2420,
+        "original_roots_in_verified_terminal_charts": 28563316812372501515362178113684006905564,
+        "full_published_stdout_match": false
+      },
+      "key1": {
+        "exit_code": 124,
+        "seconds": 1100.009,
+        "main_charts": 164,
+        "main_terminal": 11,
+        "selector_charts": 1,
+        "selector_unique_addition": 0,
+        "verified_ordinary": 153,
+        "verified_terminal": 11,
+        "verified_distinct": 164,
+        "unreplayed": 47,
+        "verified_p14_passing_blocks": 3124,
+        "original_roots_in_verified_terminal_charts": 78549121234024379167245989812631018990301,
+        "full_published_stdout_match": false
+      }
+    },
+    "archive_limit": "No complete original stdout blobs in pinned PR, timeline, or associated workflow artifacts.",
+    "unreplayed_chart_identities": "unreplayed-p15.json"
+  },
+  "dependencies_consumer_to_prerequisite": [
+    {
+      "from": 1148,
+      "to": 972,
+      "kind": "fixed old candidates and live addresses"
+    },
+    {
+      "from": 1148,
+      "to": 1061,
+      "kind": "K5(0) p14 chart proof and identity digest"
+    },
+    {
+      "from": 1148,
+      "to": 1074,
+      "kind": "K5(1) p14 chart proof and identity digest, original-equation source"
+    },
+    {
+      "from": 1148,
+      "to": 928,
+      "kind": "p14 reconstruction source"
+    },
+    {
+      "from": 1148,
+      "to": 934,
+      "kind": "p15 reconstruction source"
+    },
+    {
+      "from": 1148,
+      "to": 771,
+      "kind": "assembled replay stack, not its theorem gauge"
+    },
+    {
+      "from": 1148,
+      "to": 1118,
+      "kind": "separate K5(8) mathematical comparison only"
+    },
+    {
+      "from": 1148,
+      "to": 1134,
+      "kind": "separate K5(5) mathematical comparison only"
+    }
+  ],
+  "git_ancestry": "actual comparisons in pr-metadata.json",
+  "preserved_priority": {
+    "367": [
+      "224885250841757/10^18",
+      "227577731963248/10^18 fixed mod216"
+    ],
+    "356": [
+      "348499/348511",
+      "4788/4788",
+      "finite joint 5/29 and admissible wings"
+    ],
+    "693": {
+      "mod121_parents": 19487171,
+      "first_empty_modulus_power": 11
+    },
+    "765-774": "original individually audited scopes preserved"
+  },
+  "wave43": {
+    "files": 52,
+    "manifest_sha256": "e0a81617dce884ab47493abde7a65e64d89bdf7400e260ef9c3f273b745078ee",
+    "proof_sha256": "c9972fdb7b22417b485d8358ad35eddfad76acbdcb9cf1befe9f71de4323d83b"
+  }
+}

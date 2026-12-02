@@ -1,0 +1,23 @@
+{
+  "id": "pr2185-suite",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "-O",
+    "sources/2185/verify.py",
+    "sources/2185/samples.json",
+    "--suite"
+  ],
+  "cwd": ".",
+  "wall_seconds": 17.899163,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2185-suite.stdout",
+    "sha256": "2406486cbf1f3cc3774129e05fcd1fe7724ec355f1c40ce7f9d26395cba4df83"
+  },
+  "stderr": {
+    "path": "receipts/pr2185-suite.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "audited_heads": [
+    {
+      "number": 2014,
+      "head_sha": "9b8ab093d222a715a1ae620f39c919eca4f80607",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 2012,
+      "head_sha": "02997be3f9098094c1f7c31fd9e1b44695f62bf0",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 2015,
+      "head_sha": "3e51bf4536a4205e2e7daa0df780de673d02f24e",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 2013,
+      "head_sha": "b5720bca6444e40314e06f3f2c9374c2d48f814d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "base": 2006,
+      "head": 2014,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1885,
+      "head": 2014,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "base": 2003,
+      "head": 2012,
+      "status": "diverged",
+      "ahead_by": 7,
+      "behind_by": 2
+    },
+    {
+      "base": 1995,
+      "head": 2012,
+      "status": "diverged",
+      "ahead_by": 7,
+      "behind_by": 5
+    },
+    {
+      "base": 2009,
+      "head": 2015,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 2004,
+      "head": 2015,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1944,
+      "head": 2015,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 4
+    },
+    {
+      "base": 1819,
+      "head": 2013,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    },
+    {
+      "base": 2008,
+      "head": 2013,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "dependency_heads": [
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417"
+    },
+    {
+      "pr": 1995,
+      "head": "d6d2a8f96cd632c4f8d49f95dd8c9ce88e2d24ca"
+    },
+    {
+      "pr": 2003,
+      "head": "0f47fd9bc0de8c54fb4b389749f537fc031b28e6"
+    },
+    {
+      "pr": 2004,
+      "head": "9cb8396082a99926a2a78fbdbff5a7f60e3f99d3"
+    },
+    {
+      "pr": 2006,
+      "head": "fa634f1668d0c0fcf05699e55f06e14c573e046e"
+    },
+    {
+      "pr": 2008,
+      "head": "f4ce8cc5b05c34ec028b86b9ef051a0ba3a2a3ea"
+    },
+    {
+      "pr": 2009,
+      "head": "e64dcf2b42957ec07996b9329e74fc1f03ea91fb"
+    }
+  ],
+  "proof_edges": [
+    [
+      2006,
+      2014,
+      "previous uniform complex disc estimate and lower spacing bands"
+    ],
+    [
+      2009,
+      2015,
+      "forced G sign"
+    ],
+    [
+      2004,
+      2015,
+      "corrected repeated-branch characters"
+    ],
+    [
+      1819,
+      2013,
+      "prior hard orientation comparison"
+    ]
+  ],
+  "fixed_input_edges": [
+    [
+      1885,
+      2014,
+      "byte-identical protected replay"
+    ],
+    [
+      1944,
+      2015,
+      "literal G,J coefficients"
+    ],
+    [
+      2003,
+      2012,
+      "five-row addresses"
+    ]
+  ],
+  "comparison_edges": [
+    [
+      1995,
+      2012,
+      "earlier fixed plus family and bucket scheme"
+    ],
+    [
+      2008,
+      2013,
+      "unweighted signed-error candidate, no weighted positive implication"
+    ]
+  ],
+  "results": {
+    "2014": {
+      "status": "complete_125_band_pinned_and_instrumented_independent_check_pass",
+      "new_range": "4n < ell <= 129n for n>=256",
+      "same_kernel_frozen": "t_prime > 130t+129E/S",
+      "approved_band_counts_by_N": {
+        "64": 58,
+        "128": 61,
+        "256": 6
+      },
+      "accepted_cells_total": 1500,
+      "slice_windows_compared": 40321,
+      "feasible_slices": 18880,
+      "successful_genuine_recenterings": 0,
+      "synthetic_recentering_gaps": [
+        22,
+        23
+      ],
+      "last_band": [
+        129,
+        256,
+        12,
+        39,
+        152,
+        76,
+        0
+      ],
+      "ledger_sha256_before_last": "1409d07c1b83c1138bb351bf5a1ebf25d85d31b02d7d3d7f613ecf2f71091bf8",
+      "beyond_cap_and_small_new_bands": "open"
+    },
+    "2012": {
+      "status": "three_full_fresh_searches_byte_equal_and_independent_literal_controls",
+      "plus_projected": 606168,
+      "shelf_anchor_counts": [
+        26,
+        8,
+        8,
+        8
+      ],
+      "reciprocal_same_target_counts": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "5501_counts": [
+        312,
+        300,
+        280,
+        288,
+        355,
+        343,
+        314,
+        297
+      ],
+      "5301533_counts": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "three_control_tags": [
+        3856145243,
+        3453682843,
+        2542542235
+      ],
+      "simultaneous_axes": "open"
+    },
+    "2015": {
+      "status": "proof_and_independent_multiset_exhaustion_pass",
+      "survivors": 70,
+      "required_denominator_sign_counts": {
+        "-1": 35,
+        "1": 35
+      },
+      "depths": [
+        2,
+        8
+      ],
+      "odd_sextic_signs": [
+        1,
+        -1
+      ],
+      "local_only": true
+    },
+    "2013": {
+      "status": "multiplicity_and_truncation_pass_with_unmarked_scope_correction",
+      "cap_full": 50,
+      "truncation": "12*5^(-2K)*W0",
+      "packet_orientation_count_at_most": 2,
+      "existing_guarantee": "Boolean pair with left norm unmarked",
+      "right_unmarked": "requires such a retained row gate or a separate bound on marked right mass",
+      "weighted_first_moment": "open"
+    }
+  },
+  "pending_prior": {
+    "1966": [
+      "uniform weighted gap tail",
+      "endpoint shoulder estimates"
+    ]
+  }
+}

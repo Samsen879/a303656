@@ -1,0 +1,19 @@
+{
+  "id": "pr2109",
+  "argv": [
+    "bash",
+    "-c",
+    "cd sources/2109 && bash verify.sh"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.043643,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2109.stdout",
+    "sha256": "b7f5edd56d73026e023f0d08d029b21cc348b4293d24b2b6b0543512090c0d4f"
+  },
+  "stderr": {
+    "path": "receipts/pr2109.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

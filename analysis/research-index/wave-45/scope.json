@@ -1,0 +1,30 @@
+{
+  "wave":45,
+  "baseline":{"pr":787,"head":"d592bec725e01c006bb151dbef744c262a52c1c0"},
+  "native_mixed_bound":{
+    "status":"proved by independent widened two-scale reduction and shifted-basepoint sign test",
+    "denominator":"c*(Y0+ell1*Y1+ell2*Y2)",
+    "c":"integer with 0<|c|<=2*Y2",
+    "ell_i":"integers with |ell_i|<=64",
+    "gaussian_numerators":"degree <=3, each real and imaginary coefficient bounded by 2^18981",
+    "height_and_target":"one common integer n with H<n<=2H on three exact native labels",
+    "native_power_exponents":{"Y1":348075,"Y2":78013467420525},
+    "proved_implications":["cross norm differences give R*Delta_i","height and monomial separation give R=T^2*S(z,w) and c^2=S_native","lambda=0","shifted-basepoint sign argument gives S(z,0)=0","split valuation weights force S=D*w^2, in particular M=0","rank-three Schur difference contradicts all final affine norm pairs"],
+    "open":"general ordinary-height three-label integers, larger denominator window or other formula classes"
+  },
+  "1160":{"head":"a5888df454f66f432a08c8698da69d8627219cad","state":"full local shifted-lattice replay passed",
+    "native_r":"5^78013467072450","D":[2,3],"scope":"u^2=D*r^2+2*h*r+A, A<0, |h| and |A| bounded by M_*",
+    "relation_to_full_proof":"independent verified scalar theorem; stronger S(z,0)=0 removes the A<0 branch directly"},
+  "dependencies_consumer_to_prerequisite":[
+     {"from":"wave45","to":1151,"kind":"pinned native arithmetic and model"},
+     {"from":"wave45","to":1116,"kind":"split valuation kernel exact input; full regeneration Wave 43, inverse rechecked Wave 45"},
+     {"from":"wave45","to":765,"kind":"literal labels"},
+     {"from":"wave45","to":1160,"kind":"separate replay and scalar comparison"}
+  ],
+  "preserved_priority":{
+    "367":["224885250841757/10^18","227577731963248/10^18 fixed mod216"],
+    "356":["348499/348511","4788/4788","finite joint 5/29 and admissible wings"],
+    "693":{"mod121_parents":19487171,"first_empty_modulus_power":11},
+    "765-774":"individual prior scopes preserved"
+  }
+}

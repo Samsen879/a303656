@@ -1,0 +1,26 @@
+{
+  "previous": "followup-dependencies-339.json",
+  "not_git_ancestry": true,
+  "verified": [
+    2731,
+    2732,
+    2729
+  ],
+  "release_side_followups": [
+    {
+      "from": 2731,
+      "to": 2723,
+      "kind": "dual-native-product-phase"
+    },
+    {
+      "from": 2732,
+      "to": 2724,
+      "kind": "divisor-average-removes-loglog"
+    },
+    {
+      "from": 2729,
+      "to": 2725,
+      "kind": "orthogonal-gate-residual"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "pr2170",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "n6-replay.py",
+    "full",
+    "/workspace/shared/a303656_web2_1125/N6/evidence/n6",
+    "/workspace/shared/a303656_web2_1125/N6/source.zip"
+  ],
+  "cwd": ".",
+  "wall_seconds": 49.512782,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2170.stdout",
+    "sha256": "010dd176c1ff73ba76a0cd6164ed84d63c4031d3d6b3d047cc3478fbe9d5e122"
+  },
+  "stderr": {
+    "path": "receipts/pr2170.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

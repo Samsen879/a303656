@@ -1,0 +1,26 @@
+{
+  "previous": "followup-dependencies-341.json",
+  "not_git_ancestry": true,
+  "verified": [
+    2754,
+    2756,
+    2755
+  ],
+  "release_side_followups": [
+    {
+      "from": 2754,
+      "to": 2752,
+      "kind": "fixed-period-weight-estimator-ceiling"
+    },
+    {
+      "from": 2756,
+      "to": 2752,
+      "kind": "residue-conditioned-total-budget"
+    },
+    {
+      "from": 2755,
+      "to": 2646,
+      "kind": "frozen-payment-substitution-obstruction"
+    }
+  ]
+}

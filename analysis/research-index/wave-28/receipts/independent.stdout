@@ -1,0 +1,123 @@
+{
+  "coefficient_lift": {
+    "monomials": 924,
+    "minimum_log2_gap_strict_integer_lower_bound": 38647,
+    "numerator_monomials": 84,
+    "l1_multiplier_bound": 28228,
+    "coeff_exponent": 18000,
+    "native_half_power_exponents": [
+      [
+        10093197555930086714025,
+        0
+      ],
+      [
+        0,
+        10093197555930086714025
+      ],
+      [
+        10093197510896968151775,
+        0
+      ],
+      [
+        0,
+        348075
+      ],
+      [
+        10093197510896967803700,
+        0
+      ],
+      [
+        0,
+        78013467420525
+      ]
+    ],
+    "label_exponents": [
+      [
+        20186395111860173428050,
+        20186395111860173428050
+      ],
+      [
+        20186395021793936303550,
+        696150
+      ],
+      [
+        20186395021793935607400,
+        156026934841050
+      ]
+    ],
+    "rank_label_differences": [
+      4,
+      4
+    ],
+    "pencil_diagonal_at_Y0_zero": [
+      2,
+      -1,
+      -1,
+      -1,
+      -1
+    ]
+  },
+  "new_47_control": {
+    "old_modulus": 236531289143232,
+    "crt_modulus": 522497617717399488,
+    "L_residue": 520311211606632836,
+    "Y_residue": 415315666563507650,
+    "X_mod_47_squared": 1766,
+    "receiver_marks": [
+      [
+        512,
+        128
+      ],
+      [
+        243,
+        198
+      ],
+      [
+        1092727,
+        0
+      ],
+      [
+        2048383,
+        16129
+      ],
+      [
+        2248091,
+        0
+      ],
+      [
+        3442951,
+        0
+      ]
+    ],
+    "early_cubic_marks": [
+      [
+        103,
+        901765,
+        424360
+      ],
+      [
+        127,
+        16129,
+        1967738
+      ],
+      [
+        131,
+        257415,
+        1201270
+      ],
+      [
+        151,
+        684030,
+        820836
+      ]
+    ],
+    "normalized_third_mod_529": 262,
+    "normalized_third_mod_2209": 1833,
+    "physical_third_mod_2209": 2021,
+    "v23": 0,
+    "v47": 1,
+    "exact_height_comparisons": true,
+    "height_constant_power10": 36,
+    "construction": "exact root selector in README; CRT classes are representatives, not the full giant point"
+  }
+}

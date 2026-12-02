@@ -1,0 +1,450 @@
+{
+  "repository": "Samsen879/a303656",
+  "baseline": {
+    "pr": 787,
+    "head": "5949d9fe385e4d938dea8bb1ca4f5c0db1dc0dbb",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "blob": "5250b7305a586518b4c193b964d4bd82ee0d72a0",
+    "file": "sources/787/FOLLOWUP.md"
+  },
+  "prs": {
+    "787": {
+      "number": 787,
+      "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+      "head_sha": "5949d9fe385e4d938dea8bb1ca4f5c0db1dc0dbb",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "files": [
+        "analysis/research-index/FOLLOWUP.md"
+      ]
+    },
+    "853": {
+      "number": 853,
+      "title": "Count every surviving index14 j9 hyperbola branch at 11^18",
+      "head_sha": "97287deacad4d04170515a453bd204f75fef8ebf",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "files": [
+        "analysis/index14_j9_p18_hyperbola_branches/README.md",
+        "analysis/index14_j9_p18_hyperbola_branches/replay-output.txt",
+        "analysis/index14_j9_p18_hyperbola_branches/replay9_p18.py",
+        "analysis/index14_j9_p18_hyperbola_branches/verify_raw.py"
+      ]
+    },
+    "872": {
+      "number": 872,
+      "title": "Bound every fixed Pell rational odd-core root recipe by a norm determinant",
+      "head_sha": "be02e1e625924275be5ba6c70ee8cf6d85df629f",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "files": [
+        "analysis/pell250_odd_core_rational_recipe_norm_cap/README.md",
+        "analysis/pell250_odd_core_rational_recipe_norm_cap/check.py"
+      ]
+    },
+    "873": {
+      "number": 873,
+      "title": "Collapse the native depth-one small-k interval to two explicit roundings",
+      "head_sha": "26c231cf55cef758b30e35f5b6af86cda594daed",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "files": [
+        "analysis/marked_triple_depth_one_two_rounded_candidates/README.md",
+        "analysis/marked_triple_depth_one_two_rounded_candidates/check.py"
+      ]
+    },
+    "874": {
+      "number": 874,
+      "title": "Cancel the actual endpoint floor error on averaged high primes",
+      "head_sha": "ceed29ef74eda1ac71be2e152f5eafca7dd2a1f7",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "files": [
+        "analysis/boolean_native_endpoint_floor_cancellation/README.md",
+        "analysis/boolean_native_endpoint_floor_cancellation/check.py"
+      ]
+    },
+    "875": {
+      "number": 875,
+      "title": "Quantify the sharp coefficient growth for adaptive Pell odd-core root formulas",
+      "head_sha": "2a108d4fd0150e77177494f46f21fc20753e2c6c",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "files": [
+        "analysis/pell250_sharp_odd_root_coefficient_height/README.md",
+        "analysis/pell250_sharp_odd_root_coefficient_height/check.py"
+      ]
+    },
+    "876": {
+      "number": 876,
+      "title": "Classify the fixed index14 j9 chart at 11^19",
+      "head_sha": "b08c3eadf936b39021a070503f56cab9a1d895d0",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "base": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "files": [
+        "analysis/index14_j9_p19_two_surviving_branches/README.md",
+        "analysis/index14_j9_p19_two_surviving_branches/replay-output.txt",
+        "analysis/index14_j9_p19_two_surviving_branches/replay9_p19.py",
+        "analysis/index14_j9_p19_two_surviving_branches/verify_raw.py"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "pr": 787,
+      "head": "5949d9fe385e4d938dea8bb1ca4f5c0db1dc0dbb",
+      "path": "analysis/research-index/FOLLOWUP.md",
+      "blob": "5250b7305a586518b4c193b964d4bd82ee0d72a0",
+      "file": "sources/787/FOLLOWUP.md"
+    },
+    {
+      "pr": 853,
+      "head": "97287deacad4d04170515a453bd204f75fef8ebf",
+      "path": "analysis/index14_j9_p18_hyperbola_branches/README.md",
+      "blob": "8e5dc01909a0721c325dac715437f82e9cca76a8",
+      "file": "sources/853/README.md"
+    },
+    {
+      "pr": 853,
+      "head": "97287deacad4d04170515a453bd204f75fef8ebf",
+      "path": "analysis/index14_j9_p18_hyperbola_branches/replay-output.txt",
+      "blob": "2cad1f26a7fdf53223543dca71b5a662366e3005",
+      "file": "sources/853/replay-output.txt"
+    },
+    {
+      "pr": 853,
+      "head": "97287deacad4d04170515a453bd204f75fef8ebf",
+      "path": "analysis/index14_j9_p18_hyperbola_branches/replay9_p18.py",
+      "blob": "0c9a32ea30c2caf575cc147c62a9f552ba5eb75b",
+      "file": "sources/853/replay9_p18.py"
+    },
+    {
+      "pr": 853,
+      "head": "97287deacad4d04170515a453bd204f75fef8ebf",
+      "path": "analysis/index14_j9_p18_hyperbola_branches/verify_raw.py",
+      "blob": "37903593fd71adee22908099be2d3d26dfd4a4a7",
+      "file": "sources/853/verify_raw.py"
+    },
+    {
+      "pr": 872,
+      "head": "be02e1e625924275be5ba6c70ee8cf6d85df629f",
+      "path": "analysis/pell250_odd_core_rational_recipe_norm_cap/README.md",
+      "blob": "612d119e689f3bf6c57c2a18fde34e97dc2434f4",
+      "file": "sources/872/README.md"
+    },
+    {
+      "pr": 872,
+      "head": "be02e1e625924275be5ba6c70ee8cf6d85df629f",
+      "path": "analysis/pell250_odd_core_rational_recipe_norm_cap/check.py",
+      "blob": "f4527fdfe0446808cd7f54dbc1e586e46c650934",
+      "file": "sources/872/check.py"
+    },
+    {
+      "pr": 873,
+      "head": "26c231cf55cef758b30e35f5b6af86cda594daed",
+      "path": "analysis/marked_triple_depth_one_two_rounded_candidates/README.md",
+      "blob": "b917a0f014aaf1a146a7bd39994531d2df1abfa4",
+      "file": "sources/873/README.md"
+    },
+    {
+      "pr": 873,
+      "head": "26c231cf55cef758b30e35f5b6af86cda594daed",
+      "path": "analysis/marked_triple_depth_one_two_rounded_candidates/check.py",
+      "blob": "cb03027c98b8ff2a41c3cba8a07bdcfbe2eb6a3c",
+      "file": "sources/873/check.py"
+    },
+    {
+      "pr": 874,
+      "head": "ceed29ef74eda1ac71be2e152f5eafca7dd2a1f7",
+      "path": "analysis/boolean_native_endpoint_floor_cancellation/README.md",
+      "blob": "c62fb2aafbfa385093cc841e1a920faaf1f211cf",
+      "file": "sources/874/README.md"
+    },
+    {
+      "pr": 874,
+      "head": "ceed29ef74eda1ac71be2e152f5eafca7dd2a1f7",
+      "path": "analysis/boolean_native_endpoint_floor_cancellation/check.py",
+      "blob": "e489e7a587575814a94af76056f0f8fcd96df4f5",
+      "file": "sources/874/check.py"
+    },
+    {
+      "pr": 875,
+      "head": "2a108d4fd0150e77177494f46f21fc20753e2c6c",
+      "path": "analysis/pell250_sharp_odd_root_coefficient_height/README.md",
+      "blob": "b01c9cf635fdd380f2bf51cb75e3804ef857ba85",
+      "file": "sources/875/README.md"
+    },
+    {
+      "pr": 875,
+      "head": "2a108d4fd0150e77177494f46f21fc20753e2c6c",
+      "path": "analysis/pell250_sharp_odd_root_coefficient_height/check.py",
+      "blob": "5660a0c2dddc8530586b37d7ac3f6bffcb872437",
+      "file": "sources/875/check.py"
+    },
+    {
+      "pr": 876,
+      "head": "b08c3eadf936b39021a070503f56cab9a1d895d0",
+      "path": "analysis/index14_j9_p19_two_surviving_branches/README.md",
+      "blob": "d20471e90060839444fb77c00cc3f73e2ed4fbb6",
+      "file": "sources/876/README.md"
+    },
+    {
+      "pr": 876,
+      "head": "b08c3eadf936b39021a070503f56cab9a1d895d0",
+      "path": "analysis/index14_j9_p19_two_surviving_branches/replay-output.txt",
+      "blob": "77033482c05750512fb52519931f1cb9f937d8a7",
+      "file": "sources/876/replay-output.txt"
+    },
+    {
+      "pr": 876,
+      "head": "b08c3eadf936b39021a070503f56cab9a1d895d0",
+      "path": "analysis/index14_j9_p19_two_surviving_branches/replay9_p19.py",
+      "blob": "68cd8c33d144f4e0469a41ec5f16f06de950c2d1",
+      "file": "sources/876/replay9_p19.py"
+    },
+    {
+      "pr": 876,
+      "head": "b08c3eadf936b39021a070503f56cab9a1d895d0",
+      "path": "analysis/index14_j9_p19_two_surviving_branches/verify_raw.py",
+      "blob": "3cf355b2468a585369f55b7e538e0b44572397b6",
+      "file": "sources/876/verify_raw.py"
+    }
+  ],
+  "upstream": [
+    {
+      "pr": 845,
+      "head": "4db3f99855e621a6a9f2e9ab0aff5dddef1464ed",
+      "path": "analysis/index14_j9_p17_complete_chart_row29/README.md",
+      "file": "sources/845/README.md",
+      "blob": "786e4870ce713196d4c12e0eae882232790f4040"
+    },
+    {
+      "pr": 867,
+      "head": "dfc40a53f99b1f3bc5c2375abb58dc06133371a7",
+      "path": "analysis/pell250_raw_plus2_binary_form_vouchers/README.md",
+      "file": "sources/867/README.md",
+      "blob": "312e4472813150f624f26327ffbb4487c39211ff"
+    },
+    {
+      "pr": 865,
+      "head": "fb48f21bc7c41176a4779379b2948915cce89a89",
+      "path": "analysis/marked_triple_depth_one_explicit_lift/README.md",
+      "file": "sources/865/README.md",
+      "blob": "bbfefbc48230b138c461b412094b60e32cebb6fe"
+    },
+    {
+      "pr": 866,
+      "head": "83609bd97a8afa21b5a1a7794db190fd93a53be9",
+      "path": "analysis/boolean_moving_prime_shortline_kernel/README.md",
+      "file": "sources/866/README.md",
+      "blob": "ac37aa673f1c72c692b905f3b31808b672fa1a35"
+    },
+    {
+      "pr": 553,
+      "head": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+      "path": "analysis/native-boolean-pair-sieve-pi-gap/README.md",
+      "file": "sources/553/README.md",
+      "blob": "079cabbcc4ced68809462225839fc6199dcd8245"
+    },
+    {
+      "pr": 367,
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "file": "sources/367/README.md",
+      "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a"
+    },
+    {
+      "pr": 839,
+      "head": "dd794f641d1804f32b78d16e15cf6cea6e12ca3d",
+      "path": "analysis/index14_j9_p17_two_blocks/replay9_p17.py",
+      "file": "sources/839/replay9_p17.py",
+      "blob": "7e3688021418986dd94a4c7b648720effc733f29"
+    },
+    {
+      "pr": 833,
+      "head": "31c36260cb30fd91de4d8035531cba12510c4f3d",
+      "path": "analysis/index14-j9-p16-two-line-slope/replay9_p16.py",
+      "file": "sources/833/replay9_p16.py",
+      "blob": "416406bc95281a79ab5ce71d9963b79aaab31929"
+    },
+    {
+      "pr": 823,
+      "head": "7896126c753d181471896daba44da1cdc436b488",
+      "path": "analysis/index14-j9-p15-two-surviving-lines/replay9_p15.py",
+      "file": "sources/823/replay9_p15.py",
+      "blob": "5e620d2e8cdeb65596b9f794338a175eef16c35f"
+    },
+    {
+      "pr": 771,
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+      "file": "sources/771/README.md",
+      "blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5"
+    }
+  ],
+  "stack": [
+    {
+      "pr": 205,
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/replay.py",
+      "git_blob": "4c57415427658f58be4efb616a771a3ba3ca55af",
+      "stack_file": "base205/replay.py"
+    },
+    {
+      "pr": 205,
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/final_cpp_canonical.json",
+      "git_blob": "bdabf88c71afebf15d5d1afe687163e7bb321a13",
+      "stack_file": "base205/frozen/final_cpp_canonical.json"
+    },
+    {
+      "pr": 205,
+      "head": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/ramified.py",
+      "git_blob": "02c01b7acf71a29916fcf21407b3e48e46b1e25f",
+      "stack_file": "base205/frozen/ramified.py"
+    },
+    {
+      "pr": 701,
+      "head": "a940765311fdfbbdb1c9a964adacaa606fe69c95",
+      "path": "analysis/native-index12-14-sixth-rank-zero/rankzero_sixth.py",
+      "git_blob": "657adb3ce7cd789a41e1f42b08ad89c96b9cb801",
+      "stack_file": "rankzero_sixth.py"
+    },
+    {
+      "pr": 708,
+      "head": "3ec642672a9e187bcb4cf02bdd6abe3e30ee2245",
+      "path": "analysis/native-index12-14-seventh-rank-zero/rankzero_seventh.py",
+      "git_blob": "0aafc5845abb28b6088d0bae6bc26bb5a16c791e",
+      "stack_file": "rankzero_seventh.py"
+    },
+    {
+      "pr": 713,
+      "head": "266a948510c6a4ceed9a45a10cbbc10a40ac19d0",
+      "path": "analysis/native-index12-14-complete-eighth-lift/eighth.py",
+      "git_blob": "3f076f4bb9233be561e00101e32ef5b16414c8cf",
+      "stack_file": "eighth.py"
+    },
+    {
+      "pr": 717,
+      "head": "42f826956de6e4aaadccab7a69e16a527c1620cc",
+      "path": "analysis/native-index12-14-complete-ninth-lift/ninth.py",
+      "git_blob": "cad0f7681d242d16d6462a3d718e4a0172cf1a2a",
+      "stack_file": "ninth.py"
+    },
+    {
+      "pr": 723,
+      "head": "3b95ae00fb253016599eaced144a800a3818eba5",
+      "path": "analysis/native-index12-14-complete-tenth-lift/tenth.py",
+      "git_blob": "44436e1ebefe5b3e21df1ada378b01460c21a0de",
+      "stack_file": "tenth.py"
+    },
+    {
+      "pr": 730,
+      "head": "a45030e9105e5ba7a7ff1c7994b24d74ec065d5b",
+      "path": "analysis/native-index12-14-complete-eleventh-lift/eleventh.py",
+      "git_blob": "7f70b12f673a6f34a173f20d387adfe1ea67b904",
+      "stack_file": "eleventh.py"
+    },
+    {
+      "pr": 749,
+      "head": "b71615711242782f4b987dc31dbf36b6bd45b9be",
+      "path": "analysis/r12-native-index12-14-twelfth-lifts/twelfth.py",
+      "git_blob": "7f8f5747cb270c6bcbd64f706010236744e6b2cb",
+      "stack_file": "twelfth.py"
+    },
+    {
+      "pr": 771,
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/fourteenth.py",
+      "stack_file": "fourteenth.py",
+      "git_blob": "6280e4daa91fff48fbbc2ad431ccbf89c4eeaa42"
+    },
+    {
+      "pr": 756,
+      "head": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+      "path": "analysis/r12-native-index12-thirteenth-lifts/thirteenth.py",
+      "stack_file": "thirteenth.py",
+      "git_blob": "73f075b2d6a5a4140fd57f5d546f30cd480e8240"
+    }
+  ],
+  "edges": [
+    {
+      "source": 845,
+      "target": 876,
+      "role": "certificate scope: exhausts nonintersection p17 blocks"
+    },
+    {
+      "source": 853,
+      "target": 876,
+      "role": "p18 certificate and frozen replay input"
+    },
+    {
+      "source": 839,
+      "target": 876,
+      "role": "frozen p17 replay input"
+    },
+    {
+      "source": 833,
+      "target": 876,
+      "role": "frozen p16 replay input"
+    },
+    {
+      "source": 823,
+      "target": 876,
+      "role": "frozen p15 replay input"
+    },
+    {
+      "source": 771,
+      "target": 876,
+      "role": "frozen arithmetic stack"
+    },
+    {
+      "source": 867,
+      "target": 872,
+      "role": "odd-core voucher and Gaussian square-root recovery context"
+    },
+    {
+      "source": 872,
+      "target": 875,
+      "role": "trace field and norm obstruction"
+    },
+    {
+      "source": 865,
+      "target": 873,
+      "role": "comparison: unrestricted-height depth-one example"
+    },
+    {
+      "source": 866,
+      "target": 874,
+      "role": "native high/low prime bands and exact finite example"
+    },
+    {
+      "source": 553,
+      "target": 874,
+      "role": "native short-line weights and scope"
+    }
+  ],
+  "edge_scope": "Proof, replay input, and comparison edges; Git ancestry is not inferred."
+}

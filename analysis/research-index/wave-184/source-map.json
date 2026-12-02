@@ -1,0 +1,101 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1868,
+      "path": "analysis/analysis/h91-order-five-jacobi/README.md",
+      "head": "c9729b55b268e2b1632ab7c9c7dcf1d5a403d29e",
+      "git_blob": "3f7a75bf2f1ebc42fc7eda623689d92950377503",
+      "local": "sources/1868/README.md",
+      "url": "https://github.com/Samsen879/a303656/blob/c9729b55b268e2b1632ab7c9c7dcf1d5a403d29e/analysis/analysis/h91-order-five-jacobi/README.md"
+    },
+    {
+      "pr": 1868,
+      "path": "analysis/analysis/h91-order-five-jacobi/check.py",
+      "head": "c9729b55b268e2b1632ab7c9c7dcf1d5a403d29e",
+      "git_blob": "031253face4b871cbd270cc34d63a98c68e569c7",
+      "local": "sources/1868/check.py",
+      "url": "https://github.com/Samsen879/a303656/blob/c9729b55b268e2b1632ab7c9c7dcf1d5a403d29e/analysis/analysis/h91-order-five-jacobi/check.py"
+    },
+    {
+      "pr": 1869,
+      "path": "analysis/analysis/native-b2-centered-upper/README.md",
+      "head": "1139fabe31e1e172b92fd4a6ad20c92a6bea19ce",
+      "git_blob": "4647de02d725bca22257eab570eed73f33e1ae32",
+      "local": "sources/1869/README.md",
+      "url": "https://github.com/Samsen879/a303656/blob/1139fabe31e1e172b92fd4a6ad20c92a6bea19ce/analysis/analysis/native-b2-centered-upper/README.md"
+    },
+    {
+      "pr": 1869,
+      "path": "analysis/analysis/native-b2-centered-upper/check.js",
+      "head": "1139fabe31e1e172b92fd4a6ad20c92a6bea19ce",
+      "git_blob": "4591aa5c6df21bf5a2dc82462f3c61a575c63b4a",
+      "local": "sources/1869/check.js",
+      "url": "https://github.com/Samsen879/a303656/blob/1139fabe31e1e172b92fd4a6ad20c92a6bea19ce/analysis/analysis/native-b2-centered-upper/check.js"
+    },
+    {
+      "pr": 1865,
+      "path": "analysis/analysis/native-mixed-kappa-b2-shared-prime-sign/README.md",
+      "head": "eb857338b3575073e2d1087de4a6921070d4b473",
+      "git_blob": "6ef63f8077f356b4cd7aea4433721610ddf86f2c",
+      "local": "sources/1865/README.md",
+      "url": "https://github.com/Samsen879/a303656/blob/eb857338b3575073e2d1087de4a6921070d4b473/analysis/analysis/native-mixed-kappa-b2-shared-prime-sign/README.md"
+    },
+    {
+      "pr": 1865,
+      "path": "analysis/analysis/native-mixed-kappa-b2-shared-prime-sign/check.js",
+      "head": "eb857338b3575073e2d1087de4a6921070d4b473",
+      "git_blob": "610a880db3bb3460cd47e01fdfcc4a7c33353cee",
+      "local": "sources/1865/check.js",
+      "url": "https://github.com/Samsen879/a303656/blob/eb857338b3575073e2d1087de4a6921070d4b473/analysis/analysis/native-mixed-kappa-b2-shared-prime-sign/check.js"
+    },
+    {
+      "pr": 1862,
+      "path": "analysis/analysis/h91-order-three-phase-jacobi/README.md",
+      "head": "77352e21aad0e91b3c249919f99ccc05c22a5993",
+      "local": "sources/1862/README.md",
+      "git_blob": "e497142d8ad28a07aa73a2501ee8ce8a8eabac29",
+      "url": "https://github.com/Samsen879/a303656/blob/77352e21aad0e91b3c249919f99ccc05c22a5993/analysis/analysis/h91-order-three-phase-jacobi/README.md"
+    },
+    {
+      "pr": 1864,
+      "path": "analysis/analysis/native-true-two-square-conductor/README.md",
+      "head": "ec95d5c33ed3cc3644b2d15cde301809e7312a11",
+      "local": "sources/1864/README.md",
+      "git_blob": "5b0e3b9ea60702501a6c9ea27fcb0de6e63a3341",
+      "url": "https://github.com/Samsen879/a303656/blob/ec95d5c33ed3cc3644b2d15cde301809e7312a11/analysis/analysis/native-true-two-square-conductor/README.md"
+    },
+    {
+      "pr": 1860,
+      "path": "analysis/analysis/native-kappa-mixed-moment-conductor/README.md",
+      "head": "8082dea8053018007bce685007710a69f235c079",
+      "local": "sources/1860/README.md",
+      "git_blob": "4de442b5afbbb5c4f08fde06f44980a92a0a21e4",
+      "url": "https://github.com/Samsen879/a303656/blob/8082dea8053018007bce685007710a69f235c079/analysis/analysis/native-kappa-mixed-moment-conductor/README.md"
+    },
+    {
+      "pr": 1854,
+      "head": "5e06891cca6e45c509b5d289a1da9252cdc63b32",
+      "path": "analysis/analysis/h91-chebyshev-kernel-certificate/wider-check.py",
+      "local": "sources/1854/wider-check.py",
+      "git_blob": "66e1cea95e07b4bbb00829406f773a4f3b591ea7",
+      "url": "https://github.com/Samsen879/a303656/blob/5e06891cca6e45c509b5d289a1da9252cdc63b32/analysis/analysis/h91-chebyshev-kernel-certificate/wider-check.py"
+    },
+    {
+      "pr": 1827,
+      "head": "a6a958165f17f4af568c47024d3010d37c24b3f8",
+      "path": "analysis/analysis/native_low_k_conditional_gram_upper_budget/README.md",
+      "local": "sources/1827/README.md",
+      "git_blob": "8af5b37031b20ff3ce71e86962b67e403198b6f8",
+      "url": "https://github.com/Samsen879/a303656/blob/a6a958165f17f4af568c47024d3010d37c24b3f8/analysis/analysis/native_low_k_conditional_gram_upper_budget/README.md"
+    },
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0",
+      "path": "analysis/analysis/native_kappa_one_direction_natural_order/README.md",
+      "local": "sources/1819/README.md",
+      "git_blob": "e45d73558d7b5bae05c69f27e60534d25e909068",
+      "url": "https://github.com/Samsen879/a303656/blob/8c3b4a873d7412de90402928f78a08020724ebb0/analysis/analysis/native_kappa_one_direction_natural_order/README.md"
+    }
+  ]
+}

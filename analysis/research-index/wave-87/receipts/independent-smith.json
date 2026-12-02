@@ -1,0 +1,21 @@
+{
+  "id": "independent-smith",
+  "argv": [
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "independent-smith.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.627613,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-smith.stdout",
+    "sha256": "4a2ce291b97cbaa63581b5a155c224959edafcbd52cc5dde3652cccd69e27b00"
+  },
+  "stderr": {
+    "path": "receipts/independent-smith.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

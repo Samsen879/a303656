@@ -1,0 +1,48 @@
+{
+  "index_head": "cce7043cdb7f52b17708c6930f4da28ea01a5568",
+  "primary": {
+    "pr": 1170,
+    "sha": "3254f64ae2f83e4646c9d096a2d64587186e79e4",
+    "branch": "research/zero-event-two-point-jensen-refund",
+    "state": "open",
+    "draft": true,
+    "title": "Tighten the original zero-event cap with a two-point Jensen envelope",
+    "object": "limsup for actual zero events in X<n<=2X",
+    "global_strict_bound": "224884420841757/1000000000000000000",
+    "fixed_slice_strict_bound": "227576901963248/1000000000000000000",
+    "each_slice": "r mod 216, normalized by its own sample",
+    "uniform_strict_refund_lower_bound": "83/100000000000",
+    "proof_inputs": [
+      367,
+      238,
+      340,
+      208,
+      212
+    ]
+  },
+  "comparison": {
+    "pr": 1168,
+    "sha": "1688c420f7bd7e99ef9d942d4e4b1113c457a81e",
+    "branch": "research/terminal-gaussian-prime-cutoff-energy",
+    "state": "open",
+    "draft": true,
+    "title": "Strengthen positive Gaussian thresholds by a prime-cutoff energy bound",
+    "object": "positive lower tail of mean-one terminal Gaussian Haar profile",
+    "threshold": "7.2e-13",
+    "proof_base": 367
+  },
+  "preserved_priority_scope": [
+    356,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ]
+}

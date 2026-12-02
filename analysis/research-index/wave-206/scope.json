@@ -1,0 +1,280 @@
+{
+  "audited_heads": [
+    {
+      "number": 1981,
+      "head_sha": "a94ccbec67d73490110c2546029a27f6016febf1",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1979,
+      "head_sha": "3c4ed0247fdef039c3c9ad9b45d1d4ba5ccc6d48",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1982,
+      "head_sha": "6c1d3b1844d3346d795bbf80a2b1f2202c5bfcad",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    },
+    {
+      "number": 1978,
+      "head_sha": "9b86e7fe277185a3109d07d5c9d83c8c6188a48d",
+      "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "draft": true,
+      "state": "open"
+    }
+  ],
+  "git_comparisons": [
+    {
+      "base": 1975,
+      "head": 1981,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 3
+    },
+    {
+      "base": 1885,
+      "head": 1981,
+      "status": "diverged",
+      "ahead_by": 3,
+      "behind_by": 2
+    },
+    {
+      "base": 1974,
+      "head": 1979,
+      "status": "diverged",
+      "ahead_by": 4,
+      "behind_by": 4
+    },
+    {
+      "base": 1976,
+      "head": 1979,
+      "status": "diverged",
+      "ahead_by": 4,
+      "behind_by": 3
+    },
+    {
+      "base": 1970,
+      "head": 1979,
+      "status": "diverged",
+      "ahead_by": 4,
+      "behind_by": 4
+    },
+    {
+      "base": 1944,
+      "head": 1979,
+      "status": "diverged",
+      "ahead_by": 4,
+      "behind_by": 4
+    },
+    {
+      "base": 1944,
+      "head": 1982,
+      "status": "diverged",
+      "ahead_by": 4,
+      "behind_by": 4
+    },
+    {
+      "base": 1970,
+      "head": 1982,
+      "status": "diverged",
+      "ahead_by": 4,
+      "behind_by": 4
+    },
+    {
+      "base": 1971,
+      "head": 1978,
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 2
+    }
+  ],
+  "dependency_heads": [
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8"
+    },
+    {
+      "pr": 1944,
+      "head": "6a56d019fded8439dfdb6e48a10f8e3856c00417"
+    },
+    {
+      "pr": 1970,
+      "head": "f901d967addaafc495769a1337e910b289934668"
+    },
+    {
+      "pr": 1971,
+      "head": "6dc2321aa21d3f65321e243f4560d0eb80e5f79d"
+    },
+    {
+      "pr": 1974,
+      "head": "17fe87ff2486b51b1cf2815649f039877b4f2248"
+    },
+    {
+      "pr": 1975,
+      "head": "68c47d5a76a0a1f450bbb2b675232a8627bc96c5"
+    },
+    {
+      "pr": 1976,
+      "head": "125d384ab20fda26fb3a4861840e2188a63d551d"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765\u2013774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "proof_edges": [
+    [
+      1974,
+      1979,
+      "squarefree projected norm and exact literal formula"
+    ],
+    [
+      1944,
+      1982,
+      "designated rational Kummer word"
+    ],
+    [
+      1971,
+      1978,
+      "literal D=1 witness and exact reciprocal identity"
+    ]
+  ],
+  "fixed_input_edges": [
+    [
+      1885,
+      1981,
+      "protected H91 regression"
+    ],
+    [
+      1970,
+      1979,
+      "vendored joint norm and local polynomial source"
+    ],
+    [
+      1970,
+      1982,
+      "vendored norm and literal source"
+    ],
+    [
+      1944,
+      1979,
+      "vendored literal polynomial"
+    ],
+    [
+      1944,
+      1982,
+      "vendored literal polynomial"
+    ]
+  ],
+  "comparison_edges": [
+    [
+      1975,
+      1981,
+      "same anchor; prior at-most-three result"
+    ],
+    [
+      1976,
+      1979,
+      "different local problem; no character-tree necessity"
+    ]
+  ],
+  "results": {
+    "1981": {
+      "status": "proved_and_independently_recomputed",
+      "anchor": [
+        172,
+        181,
+        24244
+      ],
+      "t_interval_inclusive": [
+        0,
+        "10^100"
+      ],
+      "modular_roots": 432,
+      "representatives": 216,
+      "orientations": 432,
+      "crossings": 0,
+      "digest": "a5973bf2e8ee833c8e17d41fe1e87232e6ce2770220319590d283317e719f79c",
+      "different_anchor_or_larger_t": "open"
+    },
+    "1979": {
+      "status": "proof_passed",
+      "count": "O(B^(55/194))",
+      "height": "max(|a|,b) for reduced a/b,b>0",
+      "prime_class_error": "O(sqrt(p)) uniform over good primes for fixed source polynomial",
+      "finite_exception_classes_at_most": 36,
+      "p37_fixture": "local only, P(0)=0 mod 37",
+      "effective_exclusion_cutoff": false
+    },
+    "1982": {
+      "status": "proof_and_independent_panel_passed",
+      "forced_denominator": 12658413841,
+      "denominator_primes": [
+        29,
+        37,
+        41,
+        53,
+        61,
+        89
+      ],
+      "remaining_alternatives": {
+        "73": 1,
+        "97": 48
+      },
+      "good_odd_model_all_eight": true,
+      "simultaneous_witness_fails_at": 11,
+      "global_class": "open"
+    },
+    "1978": {
+      "status": "proof_and_pinned_replay_passed_with_independent_controls",
+      "D": 1,
+      "minus_address": 163183587,
+      "K": 769187901972169,
+      "bound": "2*abs(u-v)*min(u,v)<g*K*p, 16|g",
+      "exact_mod_p_squared_rows": [
+        29,
+        956353
+      ],
+      "third_row_height_candidates": {
+        "73": 579,
+        "1181": 1164,
+        "5501": 1248,
+        "53": 606,
+        "5301533": 625
+      },
+      "newly_split_actual_prime": 6529,
+      "conforming_exchanges": 0,
+      "larger_refined_catalogue_blocks": 21,
+      "global_candidate": "open"
+    }
+  }
+}

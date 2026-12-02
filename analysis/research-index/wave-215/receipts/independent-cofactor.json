@@ -1,0 +1,19 @@
+{
+  "id": "independent-cofactor",
+  "argv": [
+    "python3",
+    "-B",
+    "independent_cofactor.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 5.06446,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/independent-cofactor.stdout",
+    "sha256": "5d998cbe7ce8c1fe99426cb05fbbefd0bb867608960548908b39f534388e073a"
+  },
+  "stderr": {
+    "path": "receipts/independent-cofactor.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

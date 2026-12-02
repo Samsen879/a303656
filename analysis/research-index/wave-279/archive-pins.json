@@ -1,0 +1,51 @@
+{
+  "M1": {
+    "count": 136,
+    "excerpts": {
+      "MANIFEST.sha256": "816773f92636644272b14d55924856ed7be35d50bdd803a01bc27f2c5ada9042",
+      "agent_raw/EPSTEIN_HEIGHT_AP.md": "e89480705c0b25d8fb23adef3e5e3e059f209295420b063463e9f920397487e6",
+      "agent_raw/WEIGHTED_AP_BRIDGE_CANDIDATE.md": "697872f23c5e2cbfa4eeaa11a7bf99195c1b9a104e870233c4a1fc6bdec9de07",
+      "agent_raw/WEIGHTED_RAW_BRIDGE_CANDIDATE.md": "88f5e83b199d9c49b250c280187077d920781c14d67de2675e7609014b237a44",
+      "agent_tail_new/EPSTEIN_HEIGHT_AP_AUDIT.md": "6c94276af61ea4fc22b7a460ea7fec8a5c0a29445ea2af4ebc03a1a422fd9e1e",
+      "agent_tail_new/ORDER_FILTERED_WEIGHTED_INTERFACE.md": "20054e81f096dd143f67e17637eeb885061db661c84ba4a875e870f423e04a36",
+      "source2138/AP_MERTENS_REFINEMENT.md": "22e38021bc26cc8201fca44cf58753e0bcbaa64568235c784b04a573f4073365",
+      "source2138/agent_tail/INERT_SIGNED_PROJECTION.md": "0ee81fc53df9b00c4f2a50dff3c739ade4d570f21246e17b5a5469862accc230"
+    },
+    "manifest_sha256": "816773f92636644272b14d55924856ed7be35d50bdd803a01bc27f2c5ada9042",
+    "prefix": "A303656_round3/"
+  },
+  "P1": {
+    "count": 59,
+    "excerpts": {
+      "MANIFEST.sha256": "890f8a844ef251d11c5d88fe63f0c6afe384e01f0e987b5e410d89a38306234c",
+      "proofs/GLOBAL_ENERGY_AND_TAUBERIAN.md": "4c4199109bfe1d809232726d7e8a887096c5aa410e00030925d6c4b248f489e7",
+      "proofs/RANK_TWO_PACKING.md": "0da51f8d63da5c92659b671e0e0eed9109339f1203738df50e647bdc6d3a63b0",
+      "provenance/FROZEN_SOURCES.json": "be83b238ed29a6a25f501941b7aca04d3ef30426535b31a65b064986ce7fb4e7",
+      "sources/pr2219/PROOF.md": "0c325781f91b203f575d363166d985c01cc2a31a6ac771992797a11fb1810b56",
+      "sources/pr2284/COFACTOR_SELF_CONTAINED.md": "6c4eac4a4c8a5447dc6239eda900a7558bdf4d1f6936de966622bae6d271266c",
+      "sources/pr2284/QUOTIENT_LCM_AND_POWER_TAIL.md": "01d9b923e2e89306bd7d99ac6cfe3376d1f20c859e1544052961b218530bf50e",
+      "sources/pr2284/UNIVERSAL_THREE_HALVES_CONVOLUTION.md": "0d53a5f7eab9f82e6507d6987734d635d2ff05b42b6f1b72ac843b234e302139",
+      "verify/independent_s66_gate.py": "6c57305fe707e543cea1889a93330dbd6b223502f02667ed2fb213239bfa81a7",
+      "verify/verify_s66_quantile_tail.py": "16b15142da668947504c5108e5d804ad995aeecdc1768692b1aea5cfc075795b"
+    },
+    "manifest_sha256": "890f8a844ef251d11c5d88fe63f0c6afe384e01f0e987b5e410d89a38306234c",
+    "prefix": "A303656_round5_P1/"
+  },
+  "archive_path": "/workspace/shared/a303656_web5/P1/source.zip",
+  "nested_path": "provenance/A303656_round3_research_package.zip",
+  "nested_sha256": "02be91f7e76103346812abc443721ae5b8983769c0c2aefc780e23940ee6ad55",
+  "published_equality": {
+    "A303656_round5_P1_report_zh.md": true,
+    "README.md": false,
+    "proofs/JOINT_PRIME_POWER_FILTER.md": true,
+    "proofs/S66_TAUBERIAN_APPENDIX.md": true,
+    "proofs/SIGNED_ALLOCATION_DUAL_PROOF.md": true,
+    "proofs/THREE_HALVES_BAND_INTERFACE.md": true,
+    "proofs/UNIFORM_12_OVER_5_INTERSECTION.md": true,
+    "verify/independent_s67_gate.py": true,
+    "verify/root_s66_tail_certificate.py": true,
+    "verify/root_s66_window_replay.py": true,
+    "verify/root_tail_certificate.py": true
+  },
+  "sha256": "d7e26d79f95300f4d8b22cc96b648c3ce3ca34e2ae580b6f2056e1f2ab1e0822"
+}

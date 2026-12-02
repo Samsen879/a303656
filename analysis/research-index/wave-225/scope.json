@@ -1,0 +1,112 @@
+{
+  "audited_heads": [],
+  "dependency_heads": [
+    {
+      "pr": 374,
+      "head": "a0247aca327a327150169d6fefac1d7e8fad4c0a"
+    },
+    {
+      "pr": 1166,
+      "head": "1f9a86b048baf0c53bf019ec073605135f60cca1"
+    },
+    {
+      "pr": 1943,
+      "head": "3106122a8e988b667a530abf5bb04967ee6ed72a"
+    },
+    {
+      "pr": 2054,
+      "head": "8d1399618e9551b372ded6ed5e26db00c54f824b"
+    }
+  ],
+  "inherited": {
+    "priorities": [
+      "367",
+      "356",
+      "693",
+      "765–774"
+    ],
+    "literal_C_T": "UNKNOWN",
+    "global_zero_rate": "open",
+    "H91": [
+      9,
+      47,
+      73
+    ],
+    "asymptotic": {
+      "pr": 1529,
+      "overall_ppm": "224.202027299178",
+      "fixed_mod216_ppm": "226.886965867679"
+    },
+    "effective": {
+      "pr": 1629,
+      "threshold": "2^(2^328)",
+      "even_ppm": "225.002196400802",
+      "odd_ppm": "226.887315867680",
+      "overall_ppm": "224.202377299180"
+    }
+  },
+  "record_head_refs": [
+    {
+      "pr": 1529,
+      "head": "dde725a74d7c85258f0a086ea28888298dd135af"
+    },
+    {
+      "pr": 1629,
+      "head": "f1834f55f37f11fee90d809ce113af5555fb6618"
+    }
+  ],
+  "proof_edges": [
+    [
+      367,
+      "C1",
+      "original frozen selection and intercept"
+    ],
+    [
+      374,
+      "C1",
+      "same-phase finite inert conditional profile"
+    ],
+    [
+      1166,
+      "C1",
+      "finite inequality (2)"
+    ],
+    [
+      "C1 first cutoff",
+      "C1 second cutoff",
+      "same actual count, normalized convergence in probability"
+    ]
+  ],
+  "input_edges": [
+    [
+      1943,
+      2054,
+      "protected Pell lattice and frozen orbit"
+    ],
+    [
+      "Wave 224",
+      2054,
+      "same signed-norm proof and one-blank-line replay delta"
+    ]
+  ],
+  "git_ancestry_edges": [],
+  "results": {
+    "C1": {
+      "first_cutoff": "exp(T/(1000 log T))",
+      "second_cutoff": "exp(T/(1000 log log T))",
+      "slope_exact": "(162/5)*(3131932635744/2960479184375)",
+      "scope": "fixed actual mod-216 slices; all-odd finite cutoff and budgeted covers",
+      "centering": "2*Landau-Ramanujan constant/(sqrt(T)*P_W_odd)",
+      "centering_scope": "fixed physical residue cells, per-label first moment",
+      "unchecked": [
+        "signed off-diagonal estimate",
+        "actual last-band survival",
+        "growing or rare cell uniformity"
+      ]
+    },
+    "2054": {
+      "status": "draft pinned and source replay passed",
+      "scope": "remote counterpart to Wave 224 only"
+    }
+  }
+}

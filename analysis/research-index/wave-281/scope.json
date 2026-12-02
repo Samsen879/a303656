@@ -1,0 +1,81 @@
+{
+  "wave": 281,
+  "local_for": 787,
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "priority_prs": [
+    367,
+    356,
+    693,
+    "765–774"
+  ],
+  "chamber": {
+    "status": "verified independently",
+    "source": "delegated coprime and shared proof text, reconstructed in README",
+    "starts": "real X/3<=Z<=X, H=C X^(2/3), C>0 fixed",
+    "bulk": "uniform C1 smooth cutoff, s,A,Z-g^2A of stated bulk sizes",
+    "phases": [
+      73,
+      181
+    ],
+    "bound": "O_epsilon(H X^(-1/4+epsilon)(FK)^(3/2))",
+    "deeper_completion": "M=sq1, full Weil gcd",
+    "critical_example_exponent": "-1/28+epsilon",
+    "high_band": false,
+    "whole_window_boolean": false,
+    "exact_signed_weights": true,
+    "numeric_X0": false
+  },
+  "sources": {
+    "2341": {
+      "head": "02375213fdf29c98b6a377e68ec123abc017d367",
+      "checked": [
+        "finite replay",
+        "true Brun coefficients",
+        "both zero-mode endpoints and coefficient",
+        "every-window CRT construction under stated contraction premise"
+      ],
+      "other_spectral_claims_in_scope": false
+    },
+    "2346": {
+      "head": "89f5c7c5b79757626c8f3c776db6534e0119f6dd",
+      "checked": "finite exact and asymptotic individual paired sign",
+      "witness": 34179236461,
+      "h": 38961,
+      "phase": 181
+    }
+  },
+  "controls": {
+    "shared5": [
+      9066116881,
+      33499106461
+    ],
+    "zero_mode": "8/27",
+    "both_endpoint_signs": true
+  },
+  "inherited": {
+    "prior_wave": 280,
+    "earliest": {
+      "pr": 2342,
+      "onset_s": 66,
+      "strict_ppm": "224.202340129559"
+    },
+    "s67": {
+      "pr": 2342,
+      "strict_ppm": "224.202282876501"
+    },
+    "s69": {
+      "pr": 2219,
+      "strict_ppm": "224.202035273588"
+    },
+    "asymptotic_pr": 2060
+  },
+  "open": [
+    "signed high-frequency remainder",
+    "nonbulk remainder",
+    "critical every-window Boolean conjecture",
+    "global zero rate",
+    "literal rank-7 C/T",
+    "H91 tenth"
+  ],
+  "remote_writes": false
+}

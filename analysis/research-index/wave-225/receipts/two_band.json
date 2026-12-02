@@ -1,0 +1,20 @@
+{
+  "id": "two_band",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "inputs/two_band.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 0.036289,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/two_band.stdout",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "receipts/two_band.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "843",
+  "argv": [
+    "timeout",
+    "45s",
+    "python3",
+    "-I",
+    "-S",
+    "-B",
+    "sources/843/check_small_boxes.py"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 0.136
+}

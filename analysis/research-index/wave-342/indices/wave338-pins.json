@@ -1,0 +1,317 @@
+[
+  {
+    "pr": 2685,
+    "path": "analysis/d13-fixed-u-17-block-31-close-low-qp2/LEDGER_REPLAY.txt",
+    "ref": "6d340eb41fcb9b970efa89df73203bbc35acbc58",
+    "sha": "0972fa773305eada2cddea62875bf3f018b6cdd3",
+    "file": "sources/2685/LEDGER_REPLAY.txt",
+    "size": 159,
+    "sha256": "a83b8ece7aaa72398531826de17da1e222ac28a2583ed97343272c26d7923260"
+  },
+  {
+    "pr": 2685,
+    "path": "analysis/d13-fixed-u-17-block-31-close-low-qp2/PROOF.md",
+    "ref": "6d340eb41fcb9b970efa89df73203bbc35acbc58",
+    "sha": "f4a0469cd628875c89e2936045f81ec8ea2203bc",
+    "file": "sources/2685/PROOF.md",
+    "size": 4813,
+    "sha256": "a1a721145356fbc872adf6300beb644406788ee56227f06d08f0e11f1f6e69b3"
+  },
+  {
+    "pr": 2685,
+    "path": "analysis/d13-fixed-u-17-block-31-close-low-qp2/README.md",
+    "ref": "6d340eb41fcb9b970efa89df73203bbc35acbc58",
+    "sha": "3679c0190f6a7967b56c5ca77a0db3d5616420bd",
+    "file": "sources/2685/README.md",
+    "size": 1643,
+    "sha256": "6ce6635f4e597cd77c43a02d0a7f96fea6dc76c80c9184ce96fb1b99ee130f6c"
+  },
+  {
+    "pr": 2685,
+    "path": "analysis/d13-fixed-u-17-block-31-close-low-qp2/ROOT_REPLAY.txt",
+    "ref": "6d340eb41fcb9b970efa89df73203bbc35acbc58",
+    "sha": "a5ba75c62abd3ff70d1a61c475ca0e81eea7568f",
+    "file": "sources/2685/ROOT_REPLAY.txt",
+    "size": 17883,
+    "sha256": "c86a88b86942b9b0537195be96e2cd55a5926be1cd484cc4370aabb15b8be313"
+  },
+  {
+    "pr": 2685,
+    "path": "analysis/d13-fixed-u-17-block-31-close-low-qp2/SHA256SUMS",
+    "ref": "6d340eb41fcb9b970efa89df73203bbc35acbc58",
+    "sha": "826f9c7f95f3128c7b52e8b1143dea551b6b0a04",
+    "file": "sources/2685/SHA256SUMS",
+    "size": 996,
+    "sha256": "9675d80f69ce63bd070ff65a921da09bd43bec10872a83bb0dc01d2a09ed73e8"
+  },
+  {
+    "pr": 2685,
+    "path": "analysis/d13-fixed-u-17-block-31-close-low-qp2/block31_17_receipts.json",
+    "ref": "6d340eb41fcb9b970efa89df73203bbc35acbc58",
+    "sha": "f4a0c04703b3ab547c06c23eab2a41630f54cd3c",
+    "file": "sources/2685/block31_17_receipts.json",
+    "size": 67034,
+    "sha256": "1479e613caa58fcd800f8269276aef754c143d3f8cdaafff19489cbc28a47e07"
+  },
+  {
+    "pr": 2685,
+    "path": "analysis/d13-fixed-u-17-block-31-close-low-qp2/paired_crt_wide_product.cpp",
+    "ref": "6d340eb41fcb9b970efa89df73203bbc35acbc58",
+    "sha": "5f0c485d5e905f70423de7b4d96261e3c024838b",
+    "file": "sources/2685/paired_crt_wide_product.cpp",
+    "size": 6530,
+    "sha256": "a55551e77e4ef8a0be557327a342616a63ad364d209efa5bbc686f457181758d"
+  },
+  {
+    "pr": 2685,
+    "path": "analysis/d13-fixed-u-17-block-31-close-low-qp2/verify_ledger_chain.py",
+    "ref": "6d340eb41fcb9b970efa89df73203bbc35acbc58",
+    "sha": "2680a5fe13780f91188cc28ee0fe072f162c27d4",
+    "file": "sources/2685/verify_ledger_chain.py",
+    "size": 547,
+    "sha256": "6628a1581a21d94fbe42720d5c4247ac91c8cbc783937f372fcd45af48e372a3"
+  },
+  {
+    "pr": 2685,
+    "path": "analysis/d13-fixed-u-17-block-31-close-low-qp2/verify_qp2_block31_17.py",
+    "ref": "6d340eb41fcb9b970efa89df73203bbc35acbc58",
+    "sha": "35e4af509b764948c85c1c2789de3072240847c3",
+    "file": "sources/2685/verify_qp2_block31_17.py",
+    "size": 15163,
+    "sha256": "917d2ff8556e04d12fe2e8ba71b5e4479eaa187c30bf744582f5ed0ed56604ff"
+  },
+  {
+    "pr": 2694,
+    "path": "analysis/q1-joint-retained-prefix-at-79m/JOINT_RETAINED_ROOT_REPLAY.txt",
+    "ref": "a74a038a02ad03d3c5680544ce689cd680c47123",
+    "sha": "c07edb58ae6afe9a3ee460ba445f001c0cfb8059",
+    "file": "sources/2694/JOINT_RETAINED_ROOT_REPLAY.txt",
+    "size": 1557,
+    "sha256": "84d3081e56a6d37ea7fb97295d310fdedf62512ab418c29a12d02bfcf5063ddb"
+  },
+  {
+    "pr": 2694,
+    "path": "analysis/q1-joint-retained-prefix-at-79m/PROOF.md",
+    "ref": "a74a038a02ad03d3c5680544ce689cd680c47123",
+    "sha": "40a78badf4bd2ba091de01e6d5d7f6431bd6d75c",
+    "file": "sources/2694/PROOF.md",
+    "size": 4851,
+    "sha256": "1b0ef85298f9c10651bf769b2f70af36ec3604a655588a20ac108f3fb17d8bc1"
+  },
+  {
+    "pr": 2694,
+    "path": "analysis/q1-joint-retained-prefix-at-79m/README.md",
+    "ref": "a74a038a02ad03d3c5680544ce689cd680c47123",
+    "sha": "1155b584b0d47645af19d607c9a1b751c4a46dfc",
+    "file": "sources/2694/README.md",
+    "size": 701,
+    "sha256": "988dbb30c2cddeb93eb442e9c3a3c3969841f60651815db2aafaa8ab0d3b35c0"
+  },
+  {
+    "pr": 2694,
+    "path": "analysis/q1-joint-retained-prefix-at-79m/SHA256SUMS",
+    "ref": "a74a038a02ad03d3c5680544ce689cd680c47123",
+    "sha": "a7ac37ef5372b56740d124d9c2e9db0c5f4eb99e",
+    "file": "sources/2694/SHA256SUMS",
+    "size": 346,
+    "sha256": "c1ec73776f392236170413c2dacd17843f732c125cc1e24e5f4660c551c45713"
+  },
+  {
+    "pr": 2694,
+    "path": "analysis/q1-joint-retained-prefix-at-79m/replay_joint_retained_prefix.py",
+    "ref": "a74a038a02ad03d3c5680544ce689cd680c47123",
+    "sha": "f7b03d22a2b86aee7b6f0dfe8571ff37ce52e007",
+    "file": "sources/2694/replay_joint_retained_prefix.py",
+    "size": 3388,
+    "sha256": "663c1d91d34b4d22ad2beb2fde0d3e886dc2e49a729e26d9e47cc89521746e63"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/ClockLift.lean",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "17535368ba1305174fdff33fbeba176fd5f4f2f4",
+    "file": "sources/2692/ClockLift.lean",
+    "size": 4709,
+    "sha256": "f83166ef0130f017855f1bffbb5ff8dad165d6d5b41b2033fef35e85d7dbfa96"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/ClockPower.lean",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "fdeef8d555e359e4979128146da7c9f5c9b4fe0d",
+    "file": "sources/2692/ClockPower.lean",
+    "size": 4854,
+    "sha256": "353437b90d48527bbaa5b7285a5f8b33106479e53c824352a5811dc4f2bbbfdc"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/ClockTower.lean",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "2958f640e1ca42e52b07cc2773df277656e877da",
+    "file": "sources/2692/ClockTower.lean",
+    "size": 7674,
+    "sha256": "360ccbf5f53164208e940db633ff8138a1a7613472bdabcefab907c66a2a471e"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/H91.lean",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "c6ff1e9aff3410659df40c7e7e372d4cc92b452b",
+    "file": "sources/2692/H91.lean",
+    "size": 2424,
+    "sha256": "06b4db5f662293e0f85234c2055e073e476140e9466b97d245e803003eb158ff"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/Inert.lean",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "834b426eb0fc38006417ff8225ac07735173b864",
+    "file": "sources/2692/Inert.lean",
+    "size": 5675,
+    "sha256": "a1db34e546073c0dd74e44d11695288ae32bbe3aa82ed93b11a9be388344b1f0"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/LocalObstruction.lean",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "4562d90b826579666646db5993546fb475d754a2",
+    "file": "sources/2692/LocalObstruction.lean",
+    "size": 6448,
+    "sha256": "e3dbb08611513a8c0aad6592ecb34e386e6a16ab48f82bcf6f74dd5ae31af91f"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/MovingOffset.lean",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "ae82d0e6faa80c4e589f0b5ab9526feb5312fbe6",
+    "file": "sources/2692/MovingOffset.lean",
+    "size": 6204,
+    "sha256": "7b420328111a90174b7a747c9b1845de6dea36849475e2db92f919bcc58472d4"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/Native727.lean",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "1bcd81e7110a0f4518b9056212a6ad8cd30a8f17",
+    "file": "sources/2692/Native727.lean",
+    "size": 7103,
+    "sha256": "b32aafb6c2d10ab350191f880ae1f6297e71ead95d8fcb86b661007cc73938b2"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/Native727Audit.lean",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "e767ed53d0ca7499dddf42b5ec796abade4deed4",
+    "file": "sources/2692/Native727Audit.lean",
+    "size": 1095,
+    "sha256": "c034fd5771e79953dabd5e34cd62d6f394bbaad2e621fdee0df97120cfeeced5"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/Native727Counts.lean",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "4bbf3f9e6f673ad722585c46ada1c3199b4c859d",
+    "file": "sources/2692/Native727Counts.lean",
+    "size": 8925,
+    "sha256": "2ebf64fbd276d190ae8b3c328c50066ae994de90753d4b147586a3fe6ebdb1df"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/Native727Replay.lean",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "c02174760019d631cc1a5dec7168ee8565362314",
+    "file": "sources/2692/Native727Replay.lean",
+    "size": 1285,
+    "sha256": "20f8a0a424bf8463ff435125af432e6191cc4be830e5ae15237fd397a08fc2ed"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/NativeH91.lean",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "fe6d93d2c108df9553d37b025a685c00c3a69bc1",
+    "file": "sources/2692/NativeH91.lean",
+    "size": 8689,
+    "sha256": "6df6e1d1f38a9c2e22177a65ec0b3f808ece42925195ac4a91af4d4afdc131a5"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/OddValuation.lean",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "8aba9ba2070c7053d2b2f051715d02ba9c4c2780",
+    "file": "sources/2692/OddValuation.lean",
+    "size": 8977,
+    "sha256": "e97aaf4ae9a4747aea8b79cda492802911f1a02ea24ebd2bc8f948b25a60955d"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/PeriodicCounts.lean",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "77c1d3970ef6c31d5e2912bc8bc639c2af01058e",
+    "file": "sources/2692/PeriodicCounts.lean",
+    "size": 6970,
+    "sha256": "2e139a749ff023bf49f581ec5fd6b941d09bc08af1f0028993029ab146022bae"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/QuadraticClockLift.lean",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "7b1047dce7f44a628034be2969fad00b96bff07c",
+    "file": "sources/2692/QuadraticClockLift.lean",
+    "size": 9402,
+    "sha256": "64536efdedd344695f52162c784cf613084baae3b0e9d30b0049160ce6aba6b6"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/README.md",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "fbfa0e4c7f4d40d23f880db3e093b6790ab02c8f",
+    "file": "sources/2692/README.md",
+    "size": 3460,
+    "sha256": "285788ebc16c4fdcf9b414a6f28e258865deb00af8c1a123eafac625bdf29396"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/ROOT_REPLAY.txt",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "4e42fa6b8455fb6c417deb2015354af2ce7470f5",
+    "file": "sources/2692/ROOT_REPLAY.txt",
+    "size": 3025,
+    "sha256": "05c0a9f7d54ad2dd0fc82c870401b278698e6e2a244a3ce484f73c03a05cdb1a"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/RootFiberTruncation.lean",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "80e6db80fce519886a0babfecee9b2a9cdbac830",
+    "file": "sources/2692/RootFiberTruncation.lean",
+    "size": 13305,
+    "sha256": "de23d7a13f5d1731859d8ec9bedb3fb55f746dc661ff4dc269f00fec2f99cd6e"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/SHA256SUMS",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "ea5cb78bda3f90d3810644e02c75dd4b939a92c0",
+    "file": "sources/2692/SHA256SUMS",
+    "size": 1581,
+    "sha256": "c60ddfc6a3ca27db8a4d8cfd2d0df73532f52a3dfc91a44fba5cf563ce987ec7"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/ValuationShells.lean",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "61abe7b8ebe475cd9f3a881806491be59f218e6d",
+    "file": "sources/2692/ValuationShells.lean",
+    "size": 11669,
+    "sha256": "8e4fb57e7f4b52a07598e811bdf3f2c73e3fae851388b1c12c4b41eae5afdad2"
+  },
+  {
+    "pr": 2692,
+    "path": "analysis/lean-native-727-truncation-count/replay.sh",
+    "ref": "ace07147cf8b5ac45e723258b5c1a48510b466ef",
+    "sha": "78096fc008f621ad846a0644838cb894085ec8f9",
+    "file": "sources/2692/replay.sh",
+    "size": 1775,
+    "sha256": "04d780b64a602c25d81ea896186a13e17d4c5a8b02901e0a8de17f09c8473a81"
+  }
+]

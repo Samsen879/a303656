@@ -1,0 +1,101 @@
+{
+  "repository": "Samsen879/a303656",
+  "sources": [
+    {
+      "pr": 1899,
+      "head": "174a9728f18a29935531cf6c9242ee1b23ba2caa",
+      "path": "analysis/analysis/h91-mixed-dyadic-odd-phase-rank/README.md",
+      "local": "sources/1899/README.md",
+      "git_blob": "9f94156df120dbde9a7527d80fadb116d44ddf70",
+      "url": "https://github.com/Samsen879/a303656/blob/174a9728f18a29935531cf6c9242ee1b23ba2caa/analysis/analysis/h91-mixed-dyadic-odd-phase-rank/README.md"
+    },
+    {
+      "pr": 1899,
+      "head": "174a9728f18a29935531cf6c9242ee1b23ba2caa",
+      "path": "analysis/analysis/h91-mixed-dyadic-odd-phase-rank/h91_crossphase.py",
+      "local": "sources/1899/h91_crossphase.py",
+      "git_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523",
+      "url": "https://github.com/Samsen879/a303656/blob/174a9728f18a29935531cf6c9242ee1b23ba2caa/analysis/analysis/h91-mixed-dyadic-odd-phase-rank/h91_crossphase.py"
+    },
+    {
+      "pr": 1899,
+      "head": "174a9728f18a29935531cf6c9242ee1b23ba2caa",
+      "path": "analysis/analysis/h91-mixed-dyadic-odd-phase-rank/mixed.py",
+      "local": "sources/1899/mixed.py",
+      "git_blob": "7c2b595bfc5b49bb749a6ee4a5ed9c2c80091532",
+      "url": "https://github.com/Samsen879/a303656/blob/174a9728f18a29935531cf6c9242ee1b23ba2caa/analysis/analysis/h91-mixed-dyadic-odd-phase-rank/mixed.py"
+    },
+    {
+      "pr": 1900,
+      "head": "7b7fadd2f3879a0328768238167df66a3ae69986",
+      "path": "analysis/analysis/native-b2-growing-7-adic-crossover/README.md",
+      "local": "sources/1900/README.md",
+      "git_blob": "4bd852b0d014573e7356e6f7697d650c2e5d1860",
+      "url": "https://github.com/Samsen879/a303656/blob/7b7fadd2f3879a0328768238167df66a3ae69986/analysis/analysis/native-b2-growing-7-adic-crossover/README.md"
+    },
+    {
+      "pr": 1900,
+      "head": "7b7fadd2f3879a0328768238167df66a3ae69986",
+      "path": "analysis/analysis/native-b2-growing-7-adic-crossover/check.js",
+      "local": "sources/1900/check.js",
+      "git_blob": "ad3fa5a38bc0325542d9461e7044965a1eb17578",
+      "url": "https://github.com/Samsen879/a303656/blob/7b7fadd2f3879a0328768238167df66a3ae69986/analysis/analysis/native-b2-growing-7-adic-crossover/check.js"
+    },
+    {
+      "pr": 1897,
+      "head": "fa852fcda120256ec473d1c5f6ace7622f155da1",
+      "path": "analysis/analysis/native-sieve-sos-restriction-optimality/README.md",
+      "local": "sources/1897/README.md",
+      "git_blob": "6936b3b07f0c2472e724b7c0196a4b8991c51244",
+      "url": "https://github.com/Samsen879/a303656/blob/fa852fcda120256ec473d1c5f6ace7622f155da1/analysis/analysis/native-sieve-sos-restriction-optimality/README.md"
+    },
+    {
+      "pr": 1897,
+      "head": "fa852fcda120256ec473d1c5f6ace7622f155da1",
+      "path": "analysis/analysis/native-sieve-sos-restriction-optimality/check.js",
+      "local": "sources/1897/check.js",
+      "git_blob": "c667a92181509f303038f375d2477d724a19b0fd",
+      "url": "https://github.com/Samsen879/a303656/blob/fa852fcda120256ec473d1c5f6ace7622f155da1/analysis/analysis/native-sieve-sos-restriction-optimality/check.js"
+    },
+    {
+      "pr": 1894,
+      "head": "83a334abd3e8271a04416ce13a2614b12b9a24c5",
+      "path": "analysis/analysis/native-sieve-bandwidth-stop/README.md",
+      "local": "sources/1894/README.md",
+      "git_blob": "514e688d284317d0745fdc79327c783aee7c5605",
+      "url": "https://github.com/Samsen879/a303656/blob/83a334abd3e8271a04416ce13a2614b12b9a24c5/analysis/analysis/native-sieve-bandwidth-stop/README.md"
+    },
+    {
+      "pr": 1889,
+      "head": "13b1caeeaa70480fbb58dd4c852401a90879d7c4",
+      "path": "analysis/analysis/h91-growing-squareclass-rank/README.md",
+      "local": "sources/1889/README.md",
+      "git_blob": "e9c17d671a0d032d9c793e5f89f163e49b53a987",
+      "url": "https://github.com/Samsen879/a303656/blob/13b1caeeaa70480fbb58dd4c852401a90879d7c4/analysis/analysis/h91-growing-squareclass-rank/README.md"
+    },
+    {
+      "pr": 1819,
+      "head": "8c3b4a873d7412de90402928f78a08020724ebb0",
+      "path": "analysis/analysis/native_kappa_one_direction_natural_order/README.md",
+      "local": "sources/1819/README.md",
+      "git_blob": "e45d73558d7b5bae05c69f27e60534d25e909068",
+      "url": "https://github.com/Samsen879/a303656/blob/8c3b4a873d7412de90402928f78a08020724ebb0/analysis/analysis/native_kappa_one_direction_natural_order/README.md"
+    },
+    {
+      "pr": 1869,
+      "path": "analysis/analysis/native-b2-centered-upper/README.md",
+      "head": "1139fabe31e1e172b92fd4a6ad20c92a6bea19ce",
+      "git_blob": "4647de02d725bca22257eab570eed73f33e1ae32",
+      "local": "sources/1869/README.md",
+      "url": "https://github.com/Samsen879/a303656/blob/1139fabe31e1e172b92fd4a6ad20c92a6bea19ce/analysis/analysis/native-b2-centered-upper/README.md"
+    },
+    {
+      "pr": 1885,
+      "head": "c9582011c51795b6a010044e40f196e0923026f8",
+      "path": "analysis/analysis/h91-dyadic-depth-kernel-collisions/README.md",
+      "local": "sources/1885/README.md",
+      "git_blob": "227e017947944a72083e2afc85ba09b5b4cfeef0",
+      "url": "https://github.com/Samsen879/a303656/blob/c9582011c51795b6a010044e40f196e0923026f8/analysis/analysis/h91-dyadic-depth-kernel-collisions/README.md"
+    }
+  ]
+}

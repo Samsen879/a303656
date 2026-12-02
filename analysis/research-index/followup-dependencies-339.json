@@ -1,0 +1,26 @@
+{
+  "previous": "followup-dependencies-338.json",
+  "not_git_ancestry": true,
+  "verified": [
+    2704,
+    2711,
+    2710
+  ],
+  "release_side_followups": [
+    {
+      "from": 2704,
+      "to": 2694,
+      "kind": "same-onset-mod8-refinement"
+    },
+    {
+      "from": 2711,
+      "to": 2705,
+      "kind": "additional-exact-signed-phases"
+    },
+    {
+      "from": 2710,
+      "to": 2707,
+      "kind": "separate-full-maximal-order-theorem"
+    }
+  ]
+}

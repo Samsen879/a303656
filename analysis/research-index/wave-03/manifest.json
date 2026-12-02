@@ -1,0 +1,209 @@
+{
+  "prior_snapshot_verified": true,
+  "plane": {
+    "pr": 345,
+    "head": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+    "source_blob": "3550fec839034d88103aa7e2f75f036d67e552a4",
+    "expected_ledger_blob": "52fcfbed273e6c644e9a56e38ca04c03d4725c99",
+    "expected_canonical_sha256": "c7781f5eb5490bcb0a13ef09c1618901cdba23d404c401e67a502cc7f9d41a3e",
+    "stages": [
+      {
+        "pr": 303,
+        "ref": "e8b6d6509ae3d2e290f073ce3fc1bf8515738bf8",
+        "path": "analysis/research/r12_native_eleven_graph_closure/close_remaining.py",
+        "blob": "2a6fd7676c6d96b986f90215a18fa7884586ab8f"
+      },
+      {
+        "pr": 306,
+        "ref": "2ab434dd8cec99577ad8865dd6f40fa614944a7d",
+        "path": "analysis/research/r12_native_eleven_parent_exhaustion/bridge.py",
+        "blob": "63ea51bdcb948c53f08fc57c0272bdc6d4338790"
+      },
+      {
+        "pr": 310,
+        "ref": "fa180dc3c173cfe98d808a515fac86fe7d0400e9",
+        "path": "analysis/research/r12_native_seven_slice_transition/slice_transition.py",
+        "blob": "33f2d56322b57c2c852074df82c144221c2da2c0"
+      },
+      {
+        "pr": 314,
+        "ref": "49866e3e551c1ddd0ed73fa048fb050d6978286c",
+        "path": "analysis/research/r12_native_q4_q8_eighth_transition/eighth_transition.py",
+        "blob": "37e256d49885a92f7c6ebf06931f21fd753809ba"
+      },
+      {
+        "pr": 318,
+        "ref": "9f0f09a1d3f0cf4cad3a107f782923bac961d1e9",
+        "path": "analysis/research/r12_native_q7_eighth_q4_ninth/native_transition.py",
+        "blob": "60c94dd6721682b0ae820b48f2e0a7811c2a0c33"
+      },
+      {
+        "pr": 322,
+        "ref": "e63e042a7e1fc721ea8660c9e0d3a5daeedd48b4",
+        "path": "analysis/research/r12_native_q4_tenth_transition/q4_tenth.py",
+        "blob": "d364deb3af34236164eca773568058f852dbd481"
+      },
+      {
+        "pr": 328,
+        "ref": "cb3e8c8ad24e959ac97640fa5fc36b3d5ef0ae1a",
+        "path": "analysis/r12_native_q8_tenth/q8_ninth.py",
+        "blob": "23757b912d54d329ab5ad2f7f739bb98e6d48224"
+      },
+      {
+        "pr": 328,
+        "ref": "cb3e8c8ad24e959ac97640fa5fc36b3d5ef0ae1a",
+        "path": "analysis/r12_native_q8_tenth/q8_tenth.py",
+        "blob": "97d6dcdb3b1027297048dd1f983f60e64c2a7413"
+      },
+      {
+        "pr": 334,
+        "ref": "0501271ca7850cfe242b17009257970d3ff1ec0e",
+        "path": "analysis/r12_native_q4_eleventh/q4_eleventh.py",
+        "blob": "d4ac96fef5bae21f6859baa7f8d4d4130c8af485"
+      }
+    ],
+    "helper_refs": [
+      "8efc05583b5128af699a9a5e2e4b63e417edf0ac",
+      "1e540aa0d8d5b344e9da94a7fadb301ee5cb3005",
+      "d6d73bc88556c338a2cb0a2f2d46f4b102468f7c"
+    ],
+    "exit_code": 124,
+    "timing": "wall=660.009 user=240.296 sys=0.150",
+    "cpu_budget_seconds": 540,
+    "wall_budget_seconds": 660,
+    "completed_stages": [
+      {
+        "stage": "original-depth-5-and-6",
+        "event": "pass",
+        "wall_seconds": 101.263,
+        "cpu_seconds": 29.636
+      },
+      {
+        "stage": "bridge.py",
+        "event": "pass",
+        "wall_seconds": 18.556,
+        "cpu_seconds": 5.437
+      },
+      {
+        "stage": "close_remaining.py",
+        "event": "pass",
+        "wall_seconds": 100.573,
+        "cpu_seconds": 28.736
+      },
+      {
+        "stage": "slice_transition.py",
+        "event": "pass",
+        "wall_seconds": 99.844,
+        "cpu_seconds": 27.891
+      },
+      {
+        "stage": "eighth_transition.py",
+        "event": "pass",
+        "wall_seconds": 67.713,
+        "cpu_seconds": 29.74
+      },
+      {
+        "stage": "native_transition.py",
+        "event": "pass",
+        "wall_seconds": 80.648,
+        "cpu_seconds": 35.532
+      },
+      {
+        "stage": "q4_tenth.py",
+        "event": "pass",
+        "wall_seconds": 130.085,
+        "cpu_seconds": 57.214
+      }
+    ],
+    "remaining_stages": [
+      "q8_ninth.py",
+      "q8_tenth.py",
+      "q4-eleventh",
+      "cross-chart-ledger",
+      "index1-controls"
+    ],
+    "active_stage_at_end": "q8_ninth.py",
+    "stdout_sha256": "d7141fef96b2b806685dceebdc26bad7fd9f3aa6299fa0aced60e16c11e0b57f",
+    "input_blobs_checked": 18,
+    "ledger_regenerated": false,
+    "pinned_upstream": "The #217 frozen catalogue selects the native seed. Its generation lies outside this replay."
+  },
+  "fixed_replays": [
+    {
+      "pr": 788,
+      "head": "ef36010563602c700a1837b3ea691c1c38037287",
+      "path": "analysis/marked-triple-single-depth-determinant/replay_single_depth.py",
+      "blob": "eb2cebf75c879074a63996097197d483f4a8bd95",
+      "statement": "analysis/marked-triple-single-depth-determinant/single_depth_determinant.md",
+      "exit_code": 0,
+      "timing": "wall=3.082 user=0.890 sys=0.016",
+      "stdout_sha256": "8f8f28e09bd220f864c6463c323ed1eab5bb5d5830cae4edca179b9f84b4788d"
+    },
+    {
+      "pr": 789,
+      "head": "954408349d219eb5a7072b12f2ee1e9c612b57e8",
+      "path": "analysis/pell29-moving13-depth47/replay.py",
+      "blob": "5ed05e063a8665c1929fb7a102b9faf3bba82d5c",
+      "statement": "analysis/pell29-moving13-depth47/README.md",
+      "exit_code": 0,
+      "timing": "wall=0.104 user=0.020 sys=0.010",
+      "stdout_sha256": "e24d78204669252813265f9806df69aa748f6a005d29e0624233388b01566ef3"
+    },
+    {
+      "pr": 790,
+      "head": "1d8c37787b75439d50004eb399ffbb46aec6ff05",
+      "path": "analysis/boolean-mid-prime-target-kernel/replay.py",
+      "blob": "a5cc9e2c5c583e74c74ed1a5de27456417b8891f",
+      "statement": "analysis/boolean-mid-prime-target-kernel/README.md",
+      "exit_code": 0,
+      "timing": "wall=0.656 user=0.165 sys=0.028",
+      "stdout_sha256": "1ce02755fb58de24e7ad809b23b28d3fcee9769eea272384730b45c8e54db243"
+    },
+    {
+      "pr": 791,
+      "head": "3622d3783ed597ed450bf432796bbf93b114674d",
+      "path": "analysis/pell29-moving13-joint47-223/replay.py",
+      "blob": "63a70a041e2eace36349c2ff21b06e4a55aa56b4",
+      "statement": "analysis/pell29-moving13-joint47-223/README.md",
+      "exit_code": 0,
+      "timing": "wall=0.464 user=0.128 sys=0.004",
+      "stdout_sha256": "c445f2c2bbab410552d00d81edcda76e62ddb8d5a7106e223a45fb558358381d"
+    },
+    {
+      "pr": 792,
+      "head": "94ad50fe622390a783fe3c0c47fa6c35f33ca0a4",
+      "path": "analysis/boolean-mid-prime-omitted-prime-projection/replay.py",
+      "blob": "a3ccfa2e7aa293a2dbf32d8ed9cbfeae658ba213",
+      "statement": "analysis/boolean-mid-prime-omitted-prime-projection/README.md",
+      "exit_code": 0,
+      "timing": "wall=4.666 user=1.373 sys=0.008",
+      "stdout_sha256": "9da0545c45b192066977960584d30b83d0c85ca9d056f546b952a7759bd577f4"
+    },
+    {
+      "pr": 793,
+      "head": "19b2b3787c92f6e3585fc74d2d2a85c93271ee3e",
+      "path": "analysis/marked-triple-eight-phase-determinant/replay.py",
+      "blob": "1763d8af2073b60c1df565d14543512d460f08e6",
+      "statement": "analysis/marked-triple-eight-phase-determinant/README.md",
+      "exit_code": 0,
+      "timing": "wall=0.421 user=0.121 sys=0.006",
+      "stdout_sha256": "7d7f572e750cea515fe362b2a4bd8bcedda87e640858a3cf5e205f339997c950"
+    },
+    {
+      "pr": 794,
+      "head": "7bdeb5acec76c6d2ab1c3e18aa2e168e62bfbc11",
+      "path": "analysis/boolean-mid-prime-all-fixed-mixed-conductors/replay.py",
+      "blob": "cc5cbd1d6f4a73691be344ef13c2cf57df9f8b28",
+      "statement": "analysis/boolean-mid-prime-all-fixed-mixed-conductors/README.md",
+      "exit_code": 0,
+      "timing": "wall=0.364 user=0.098 sys=0.009",
+      "stdout_sha256": "f3bd8171c4fe8f43029df4004c96c7b1bc025ead249219032f2a9a123503ce16"
+    }
+  ],
+  "independent_arithmetic": {
+    "exit_code": 0,
+    "timing": "wall=0.064 user=0.014 sys=0.011",
+    "stdout_sha256": "2741744f05dece768c363ccda423a97996777e574408cb8d2d2195d3000f125d",
+    "source_sha256": "70c0409f5d2f34aca3749e4db9755dae18dd54043dbffe5a6961ee79a3a13b50"
+  }
+}

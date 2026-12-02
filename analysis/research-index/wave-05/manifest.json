@@ -1,0 +1,244 @@
+{
+  "baseline": {
+    "pr": 787,
+    "head": "37960c9b818d047503ce0f8fe09d749454616812",
+    "path": "analysis/research-index/FOLLOWUP.md",
+    "git_blob": "5ceb0aff63d16e5dd8bc93cceaa39d512977b50f"
+  },
+  "local_fixed_head_runs": [
+    {
+      "name": "837",
+      "argv": [
+        "timeout",
+        "45s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/837/replay.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.125,
+      "stdout_sha256": "f665f1dd20bf4e38f801c65a880995300d4da0e0230c24e85c27f4424213b080"
+    },
+    {
+      "name": "838",
+      "argv": [
+        "timeout",
+        "45s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/838/check.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.675,
+      "stdout_sha256": "77b977ad5d4b0b237744107cc677191ba402eaf5e96b2260e5599c61e0086ab9"
+    },
+    {
+      "name": "840",
+      "argv": [
+        "timeout",
+        "45s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/840/check.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.054,
+      "stdout_sha256": "8561398412114988d311cfd27aad7f7ed7dd083f7e4d784d2b800f2a282b6aa0"
+    },
+    {
+      "name": "841",
+      "argv": [
+        "timeout",
+        "45s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/841/check.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.134,
+      "stdout_sha256": "eb3a84de0fe6e13089ef459757db59f075baf1050a3d225a9995baab27ebbd65"
+    },
+    {
+      "name": "842-inverse",
+      "argv": [
+        "timeout",
+        "45s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/842/check_inverse_residues.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.057,
+      "stdout_sha256": "90891e86a35634df643ad430032e135136b90aa7d9ab0dc50a5507b99753b7a6"
+    },
+    {
+      "name": "842-unique",
+      "argv": [
+        "timeout",
+        "45s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/842/check_deep_uniqueness.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.114,
+      "stdout_sha256": "04ba00c1cb31ae9c3c8ca9b6cf70f560f6f3580e8af33550158b2bfccc182495"
+    },
+    {
+      "name": "843",
+      "argv": [
+        "timeout",
+        "45s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/843/check_small_boxes.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.136,
+      "stdout_sha256": "ebe83fc9923e536565d9b0f295197b5bff95ea73fb6831cfe42fb05c8297b4b8"
+    },
+    {
+      "name": "844",
+      "argv": [
+        "timeout",
+        "45s",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "sources/844/check.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.045,
+      "stdout_sha256": "9f3b81cae5b7c23b18ebf368a9d58a0f832d7a3c752846cb68f5d7259276051a"
+    }
+  ],
+  "local_independent_runs": {
+    "839-raw": {
+      "exit_code": 0,
+      "timing": "wall=0.111 user=0.102 sys=0.008",
+      "stdout_sha256": "34b59eef1c23df88077f9570e310f319c1a2759b83d222dd11d03df00721169f",
+      "entry": "python3 -B check_raw.py <fixed-771-stack>"
+    },
+    "standalone": {
+      "exit_code": 0,
+      "timing": "wall=0.025 user=0.021 sys=0.005",
+      "stdout_sha256": "f4883297bafa7fd4468615fe23f620f0af826653ce8a9a1714e7e4bfbc45184e",
+      "entry": "python3 -I -S -B check.py"
+    }
+  },
+  "exact_arithmetic": {
+    "837_842": {
+      "deep_depth_count": 3686160730287509154179,
+      "deep_start": 3686160730287510340781,
+      "effective_ceiling": 7372321460575019494959,
+      "inverse_class_counts": [
+        64,
+        16,
+        16,
+        32,
+        16,
+        64
+      ],
+      "real_ceiling": 7372321460575020681550
+    },
+    "838": {
+      "additional_density": "5068100343439097180273848461378517977962284916713223581660896580617476883997986003374933/610183608625220186612901478357289161882193191124514894894511199193105254901942130538155737088000",
+      "all_depths_density": "20124758749805375622687662673026412287608360812952749/51653139486155988786430640149625307940537524158464000",
+      "depth_two_density": "7340585732385911276718321536407452432661064532952830910712/18840688305482750123995607901288772007048453039894712026897",
+      "panel": [
+        [
+          3019,
+          151,
+          2
+        ],
+        [
+          4799,
+          5,
+          1
+        ],
+        [
+          12211,
+          71,
+          1
+        ],
+        [
+          14519,
+          11,
+          2
+        ],
+        [
+          15971,
+          121,
+          2
+        ],
+        [
+          19207,
+          291,
+          2
+        ],
+        [
+          21143,
+          881,
+          2
+        ],
+        [
+          40151,
+          239,
+          2
+        ],
+        [
+          54011,
+          491,
+          2
+        ],
+        [
+          326983,
+          5839,
+          2
+        ]
+      ]
+    },
+    "839": {
+      "children_per_parent": 161051,
+      "comparison_block_count": "0",
+      "intersection_count": "49785181124993546986478291638386612512424110",
+      "liftable_parents": "309126805328706726356733529368874533610"
+    },
+    "840": {
+      "covariances": [
+        "1/4",
+        "-1/4"
+      ],
+      "quotient_gcd": 1,
+      "raw_gcd": 17
+    },
+    "844": {
+      "height_coefficient": 22700
+    }
+  },
+  "published_839_receipt": {
+    "scope": "two blocks of one chart",
+    "dense_replay_rerun": false,
+    "stdout_sha256": "437de4b8e7ae3f0797055bcbe2813f693db7f0f2ad4653f3dca25463fdd05293",
+    "coefficient_digest_reported": "c8c6be5d3e1743ef289a5f5d02d23bfee8eb010718572ebc04a269ae87b822c4"
+  },
+  "native_normalized_inverse_evaluated": false,
+  "aggregate_boolean_sign_proved": false,
+  "pell250_tenth_positive_certified": false,
+  "record_367_changed": false
+}

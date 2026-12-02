@@ -1,0 +1,53 @@
+{
+  "wave": 132,
+  "priority": [367, 356, 693, "765–774"],
+  "results": {
+    "1633": {
+      "head": "9dd3a144dc608bf1f64814de79a1a398c56b23e6",
+      "status": "independent proof and executable controls; scaled integers in exact factored form",
+      "scaled": {
+        "exponent_bits": 1072,
+        "exponent_low32": 2758276697,
+        "integer_norm_labels": ["endpoint", "second"],
+        "strict_height": "25+3^(184756*s) < n < 2*(25+3^(184756*s))",
+        "marker_primes": [73, 1181, 29, 5501, 53, 956353, 5301533],
+        "valuations": ["1010101", "0110011", "1100110", "0001111", "1011010", "0111100", "1101001"],
+        "total_actual_marker_reads": 49,
+        "inert_panel": [3, 7, 11, 19, 23, 31],
+        "second_minus_half_mod53": 8
+      },
+      "original": {
+        "exponent": 1,
+        "integer_norm_labels": ["endpoint", "second"],
+        "strict_ordinary_height": true,
+        "marker_primes": [53],
+        "valuations": ["1011010"],
+        "total_actual_marker_reads": 7,
+        "U_low32": 660373851
+      },
+      "dependencies": [
+        {"pr": 1549, "role": "literal labels and marker definitions"},
+        {"pr": 1623, "role": "predecessor geometry and square-half comparison"}
+      ],
+      "outside_scope": ["original all-seven marker compatibility with the two norms", "all seven simultaneous integer norms", "private 26-marker panel"]
+    },
+    "1634": {
+      "head": "f1c68c2f87cf0106662be6a34e4ccb60883573cf",
+      "status": "independent local proof check and exact fixture replay",
+      "prime": 7,
+      "center": "5^10",
+      "depths": "all nonnegative",
+      "max_depth_tests": 16,
+      "negative_fixture_first_failing_depth": 3,
+      "open_scope": ["other centers", "global rational polynomial coordinates", "literal rank-7 C"]
+    }
+  },
+  "retained_asymptotic": 1529,
+  "retained_effective": {
+    "pr": 1629,
+    "threshold": "2^(2^328)",
+    "caps_ppm_even_odd_overall": ["225.002196400802", "226.887315867680", "224.202377299180"]
+  },
+  "literal_rank7_C": "UNKNOWN",
+  "git_ancestry_audited": false
+}

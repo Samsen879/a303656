@@ -1,0 +1,20 @@
+{
+  "id": "root1699",
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "sources/1699/check.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 3.895212,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/root1699.stdout",
+    "sha256": "d450702d643b98c8bcc9c5ee05ebc30b6a29adaae1e7bfec652689d92fef8906"
+  },
+  "stderr": {
+    "path": "receipts/root1699.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

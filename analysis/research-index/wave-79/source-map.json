@@ -1,0 +1,138 @@
+{
+  "repository": "Samsen879/a303656",
+  "audit_anchor": {
+    "pr": 787,
+    "head": "5dc2ce78146ab98e07f3976db832d6c2b0e6f188"
+  },
+  "sources": [
+    {
+      "pr": 1342,
+      "head": "17dfa23fdb412bc0f9cd73b312298fd0a1f065a8",
+      "git_blob": "7f846a7279b82e4049d32cfe0a11d16dc3cb08d1",
+      "repository_path": "analysis/native-common-T-complete-sign/README.md",
+      "local": "sources/pr-1342/README.md"
+    },
+    {
+      "pr": 1342,
+      "head": "17dfa23fdb412bc0f9cd73b312298fd0a1f065a8",
+      "git_blob": "a7c8342c12a412669db2a81d41769a7b64782b18",
+      "repository_path": "analysis/native-common-T-complete-sign/verify.py",
+      "local": "sources/pr-1342/verify.py"
+    },
+    {
+      "pr": 1345,
+      "head": "d867fa608feb89f353cf4d4aeb8b96caf9ca3203",
+      "git_blob": "efe1b07aff1f8d5d2749a13e3d1bc3b4e7262535",
+      "repository_path": "analysis/r12_signed_lower_sector_negative_cross/README.md",
+      "local": "sources/pr-1345/README.md"
+    },
+    {
+      "pr": 1345,
+      "head": "d867fa608feb89f353cf4d4aeb8b96caf9ca3203",
+      "git_blob": "fd010fba9908f4f3e3ff4cdbfdb922f8782da5db",
+      "repository_path": "analysis/r12_signed_lower_sector_negative_cross/verify.py",
+      "local": "sources/pr-1345/verify.py"
+    },
+    {
+      "pr": 1337,
+      "head": "cbd653b47cd9702d87d409f32b8dbcc35424f066",
+      "git_blob": "51782ebeded05445a26a186646f7e4f217579af4",
+      "repository_path": "analysis/r12_two_four_inert_box_cross_bound/README.md",
+      "local": "sources/pr-1337/README.md"
+    },
+    {
+      "pr": 1339,
+      "head": "01c94390deec84980e04c956ab724f04d4cf9b8c",
+      "git_blob": "b4727ea9ab827eafca63f15e3e14e41a559233f8",
+      "repository_path": "analysis/native-one-denominator-first-order/README.md",
+      "local": "sources/pr-1339/README.md"
+    },
+    {
+      "pr": 1341,
+      "head": "7ad8d5c0e8792bc3e204d42d5c8d3520c4cf2b46",
+      "git_blob": "20f84e29f97ba25cef7c4368c4e2554d8efde9d3",
+      "repository_path": "analysis/r12_superroot_inert_sign_and_endpoints/README.md",
+      "local": "sources/pr-1341/README.md"
+    },
+    {
+      "pr": 1315,
+      "head": "aee90928fde726dfc6d19faafc5ed3eec56d4364",
+      "git_blob": "6b92e726060b664a73504efcb68acb2728aada13",
+      "repository_path": "analysis/r12_actual_boolean_conditional_martingale/README.md",
+      "local": "sources/pr-1315/README.md"
+    },
+    {
+      "pr": 1329,
+      "head": "96410585712a8c8cd1a7bb2a8a39d4fbbba4d4f6",
+      "git_blob": "e2fb60e9847c4806967ec335d0bcfc2920a24d4e",
+      "repository_path": "analysis/r12_signed_divisor_pair_energy/README.md",
+      "local": "sources/pr-1329/README.md"
+    },
+    {
+      "pr": 1305,
+      "head": "88bb9ba900baea7dd1416ca1fc5d25d4890f9f0c",
+      "git_blob": "6359f2260ac9d356f35d694e4782d78599672bcb",
+      "repository_path": "analysis/r12_soft_weight_positive_proportion/README.md",
+      "local": "sources/pr-1305/README.md"
+    }
+  ],
+  "native_context": [
+    {
+      "pr": 765,
+      "head": "969d79bab53340ed6aaf46f2904207ccda1ddc07",
+      "relation": "scope comparison only"
+    },
+    {
+      "pr": 768,
+      "head": "6ba2498138db49cef716b33bf6accd800d060edc",
+      "relation": "scope comparison only"
+    },
+    {
+      "pr": 1333,
+      "head": "e9857927576a75cd542a8f32c775b89e84ad1f73",
+      "relation": "scope comparison only"
+    }
+  ],
+  "edges": [
+    [
+      1342,
+      1339,
+      "mathematical",
+      "Original T=t*y+b*z+c*w with t!=0, support, common branch and negative control"
+    ],
+    [
+      1345,
+      1315,
+      "mathematical",
+      "Fixed-CRT Boolean mean and energy"
+    ],
+    [
+      1345,
+      1329,
+      "mathematical",
+      "Signed projection concentration and signed-Boolean mixed limit"
+    ],
+    [
+      1345,
+      1341,
+      "mathematical",
+      "Pointwise positivity and support above sqrt(X) only"
+    ],
+    [
+      1345,
+      1305,
+      "mathematical",
+      "Valuation-one Selberg proof and shared-order average, reparameterized"
+    ],
+    [
+      1345,
+      1337,
+      "comparison",
+      "Two-box covariance is a distinct quantity"
+    ]
+  ],
+  "git_ancestry": {
+    "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "comparison": "Each audited head is one commit ahead of the same base. Each is a sibling of the other. The mathematical edges do not assert Git ancestry."
+  }
+}

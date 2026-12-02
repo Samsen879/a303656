@@ -1,0 +1,19 @@
+{
+  "id": "pr2133",
+  "argv": [
+    "bash",
+    "-c",
+    "cd sources/2133 && python3 -I -B verify.py"
+  ],
+  "cwd": ".",
+  "wall_seconds": 16.907544,
+  "exit_code": 0,
+  "stdout": {
+    "path": "receipts/pr2133.stdout",
+    "sha256": "cdf92540c1b4cbd5f315c8e1de51686fa2dd6efdf21037450b276950f0aa2c8b"
+  },
+  "stderr": {
+    "path": "receipts/pr2133.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

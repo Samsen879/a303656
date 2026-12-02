@@ -1,0 +1,129 @@
+{
+  "wave": 104,
+  "priority": [
+    367,
+    356,
+    693,
+    "765\u2013774"
+  ],
+  "best": {
+    "pr": 1464,
+    "denominator": 1000000000000000000,
+    "overall_numerator": 224883760290295,
+    "each_mod216_numerator": 227576254883171
+  },
+  "native": {
+    "mu": 32045,
+    "early_norm_status": "both unknown",
+    "fixed_labels": [
+      [
+        "20186395111860173428050",
+        "20186395111860173428050"
+      ],
+      [
+        "20186395021793936303550",
+        "696150"
+      ],
+      [
+        "20186395021793935607400",
+        "156026934841050"
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "pr": 1458,
+      "head": "e9fdd94158217e6c3b4e8e29bab6b72833c47d30",
+      "proof_inputs": [
+        765,
+        946
+      ],
+      "rank": 2,
+      "normalized_det_valuation": {
+        "131": 0,
+        "151": 0
+      },
+      "original_det_valuation": {
+        "131": 2,
+        "151": 2
+      },
+      "directions": {
+        "131": 66,
+        "151": 76
+      }
+    },
+    {
+      "pr": 1461,
+      "head": "0e5b4abd2cee5b091ae5608b0e61caf5e218e702",
+      "dependencies": [
+        1458,
+        765,
+        946
+      ],
+      "mu": [
+        "32045",
+        "199924424027428862852141"
+      ],
+      "local_direction_minima": [
+        [
+          1405,
+          1405
+        ],
+        [
+          157,
+          373
+        ]
+      ],
+      "local_defect_minima": [
+        [
+          105,
+          1345
+        ],
+        [
+          1,
+          321
+        ]
+      ],
+      "panels": [
+        [
+          2,
+          5,
+          131,
+          151
+        ],
+        [
+          2,
+          5,
+          103,
+          131,
+          151
+        ]
+      ]
+    },
+    {
+      "pr": 1467,
+      "head": "59e600e0dc59624af7174d6e5dcb80d107b20300",
+      "dependencies": [
+        1458,
+        1461,
+        765,
+        946
+      ],
+      "conditional_formula": "R1/g=ds^2 implies c_min=ds and E_min=(Delta/g)d when R1 and R2 are both integral Gaussian norms",
+      "exhaustive_finite_control_pairs": 2916,
+      "inert_norm_decision": false,
+      "native_minimum_denominator_known": false,
+      "full_batch_gcd_recomputed": true,
+      "F_bits": 908,
+      "least_defect_multiplier": 47,
+      "defect_lower_bits": 933,
+      "defect_sha256": "fbe3e4cbce413f0817416a0b28db2c47c7361dec1e0deb594c94124835a900d4",
+      "outward_exponents": [
+        "7438339405218720462491",
+        "46871357944725056243735"
+      ],
+      "exact_log2_certified_gap_floor": "39433018539506335781242",
+      "arithmetic_file": "native-arithmetic.json"
+    }
+  ]
+}
