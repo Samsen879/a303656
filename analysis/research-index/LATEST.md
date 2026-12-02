@@ -1,5 +1,14 @@
 # A303656 最新研究索引
 
+## Wave 359 | independent replays
+
+- #2833: exact determinant boxes with singular multipliers and explicit rectangle constants.
+- #2836: explicit wedge cover and curve contained in one original grid cell.
+- #2838: 8,472 original (1,1) clips cold-refolded, omission 6888 and whole gcd null.
+
+[Audit and replay](wave-359/README.md) · [Dependencies](followup-dependencies-359.json)
+
+
 ## Wave 358 | independent replays
 
 - #2830: finite Lean optimizer and regenerated pinned data; analytic premises are external.
