@@ -12928,6 +12928,73 @@
           "kind": "joint divisor expansion and order envelopes"
         }
       ]
+    },
+    {
+      "wave": 358,
+      "manifest": "wave-358/manifest.json",
+      "source_map": "wave-358/indices/immutable-pins.json",
+      "verified": [
+        2830,
+        2831,
+        2834
+      ],
+      "release_side_followups": [
+        {
+          "from": 2830,
+          "to": 2828,
+          "kind": "byte-identical generic upper-branch Lean tools"
+        },
+        {
+          "from": 2830,
+          "to": 2825,
+          "kind": "exact imported finite rational values; analytic premises remain external"
+        },
+        {
+          "from": 2831,
+          "to": 2827,
+          "kind": "5312-box predecessor including 32 immutable skipped receipts"
+        },
+        {
+          "from": 2831,
+          "to": 2823,
+          "kind": "exact second raw archive and plan"
+        },
+        {
+          "from": 2831,
+          "to": 2818,
+          "kind": "exact first raw archive and plan"
+        },
+        {
+          "from": 2831,
+          "to": 2785,
+          "kind": "original rank and physical endpoints"
+        },
+        {
+          "from": 2831,
+          "to": 2764,
+          "kind": "same original block-31 rank cover"
+        },
+        {
+          "from": 2834,
+          "to": 2829,
+          "kind": "same score, cutoffs, far-divisor term and physical denominators"
+        },
+        {
+          "from": 2834,
+          "to": 2825,
+          "kind": "the unique frozen mixed rational weight used in the finite estimate"
+        },
+        {
+          "from": 2834,
+          "to": 2792,
+          "kind": "order envelopes and positive local coefficient expansion"
+        },
+        {
+          "from": 2834,
+          "to": 2790,
+          "kind": "still-unpriced uniform unequal-shift analytic remainder"
+        }
+      ]
     }
   ]
 }

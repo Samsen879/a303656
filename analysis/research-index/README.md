@@ -1,5 +1,14 @@
 # A303656 Codex 审计索引
 
+## Wave 358 | independent replays
+
+- #2830: finite Lean optimizer and regenerated pinned data; analytic premises are external.
+- #2831: 6,888 cumulative original clips of (1,1), with covered gcd 1 and null whole gcd.
+- #2834: signed active-row cost reduced more than 4,700 times in the two fixed cuts; no onset.
+
+[Audit and replay](wave-358/README.md) · [Dependencies](followup-dependencies-358.json)
+
+
 ## Wave 357 | independent replays
 
 - #2825: exact contact and stationarity establish the directed score optimum on the declared triangle, not the unknown full matrix.
