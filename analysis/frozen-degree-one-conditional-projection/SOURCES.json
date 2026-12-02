@@ -1,0 +1,122 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "files": [
+    {
+      "file": "inputs/2761/PROOF.md",
+      "pr": 2761,
+      "head": "5b10bd057c51dcbfc0fe87fe9ffe247f73ba025c",
+      "path": "analysis/frozen-signed-affine-conductor-tail/PROOF.md",
+      "sha256": "5c156aae3be7e9543b80335429fab1bf8bf0a7bd33e682ad614abc098a25bda9",
+      "role": "Original normalization, Gaussian multiplier and separate higher-degree bound",
+      "url": "https://github.com/Samsen879/a303656/blob/5b10bd057c51dcbfc0fe87fe9ffe247f73ba025c/analysis/frozen-signed-affine-conductor-tail/PROOF.md"
+    },
+    {
+      "file": "inputs/2761/verify.py",
+      "pr": 2761,
+      "head": "5b10bd057c51dcbfc0fe87fe9ffe247f73ba025c",
+      "path": "analysis/frozen-signed-affine-conductor-tail/verify.py",
+      "sha256": "a35960ee3139a8e71b1669f4574eb4214f44e7eb772e95a0130f0332221deb3c",
+      "role": "Only the exact mark definitions are evaluated by the new replay",
+      "url": "https://github.com/Samsen879/a303656/blob/5b10bd057c51dcbfc0fe87fe9ffe247f73ba025c/analysis/frozen-signed-affine-conductor-tail/verify.py"
+    },
+    {
+      "file": "inputs/2646/SIGNED_BONFERRONI_CAP.md",
+      "pr": 2646,
+      "head": "58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e",
+      "path": "analysis/l20-adaptive-signed-bonferroni/SIGNED_BONFERRONI_CAP.md",
+      "sha256": "387dc83f503f4be64685cf23270e4473b4190cf7f367dafada696399cf4146a0",
+      "role": "Original caps, physical denominator, signed mixed error and p-level gate",
+      "url": "https://github.com/Samsen879/a303656/blob/58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e/analysis/l20-adaptive-signed-bonferroni/SIGNED_BONFERRONI_CAP.md"
+    },
+    {
+      "file": "inputs/2646/SIGNED_BONFERRONI_TRANSFER.md",
+      "pr": 2646,
+      "head": "58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e",
+      "path": "analysis/l20-adaptive-signed-bonferroni/SIGNED_BONFERRONI_TRANSFER.md",
+      "sha256": "85f4e9ad4a451710c07b9a84964b1e893f620bca28c5027bffc1bc12b6f4495c",
+      "role": "Original affine score, all-real transfer and reciprocal envelope",
+      "url": "https://github.com/Samsen879/a303656/blob/58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e/analysis/l20-adaptive-signed-bonferroni/SIGNED_BONFERRONI_TRANSFER.md"
+    },
+    {
+      "file": "inputs/2646/SIGNED_BONFERRONI_STRICT_ROOT.txt",
+      "pr": 2646,
+      "head": "58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e",
+      "path": "analysis/l20-adaptive-signed-bonferroni/SIGNED_BONFERRONI_STRICT_ROOT.txt",
+      "sha256": "d810c0df76a120282e7d2cce07fe8213a8456a6f1b6fba1265a9fcec706b47bb",
+      "role": "Original safe and physical scaler receipt",
+      "url": "https://github.com/Samsen879/a303656/blob/58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e/analysis/l20-adaptive-signed-bonferroni/SIGNED_BONFERRONI_STRICT_ROOT.txt"
+    },
+    {
+      "file": "inputs/2465/README.md",
+      "pr": 2465,
+      "head": "8c3ce0f59043957f4b956d0f3e1528f125435434",
+      "path": "analysis/native-window-2p28-signed-earlier-1850/README.md",
+      "sha256": "5cae0dfd6258cff9bfb88888db4bb8f12c360da56a5dbd85f01ee4102fbe48f8",
+      "role": "The inherited K32 moment, not the earlier source's different lambda",
+      "url": "https://github.com/Samsen879/a303656/blob/8c3ce0f59043957f4b956d0f3e1528f125435434/analysis/native-window-2p28-signed-earlier-1850/README.md"
+    },
+    {
+      "file": "inputs/2529/ONE_THEOREM.md",
+      "pr": 2529,
+      "head": "3954415a46f0db6fdbf4cb9a6152d603aecb6073",
+      "path": "analysis/whole-window-L20-uniform-factor-one/ONE_THEOREM.md",
+      "sha256": "65ade92f4d518c8c844f9ffeee94b49795df36edac2c04090605525f96bd99c4",
+      "role": "Coefficient-one theorem for two-level cyclic prefix mixtures",
+      "url": "https://github.com/Samsen879/a303656/blob/3954415a46f0db6fdbf4cb9a6152d603aecb6073/analysis/whole-window-L20-uniform-factor-one/ONE_THEOREM.md"
+    },
+    {
+      "file": "inputs/2529-audit/independent.py",
+      "pr": 2529,
+      "head": null,
+      "path": "a303656-codex-audit/updates/wave-327/independent.py",
+      "sha256": "5689578332eb97ca02cb33aef59ec539c8b0d0857acfe871c4ac5bb7a3c3ffaf",
+      "role": "Byte-pinned local Wave 327 independent standard-library Bernstein replay for #2529"
+    },
+    {
+      "file": "inputs/2591/EXACT_FULL_Q.md",
+      "pr": 2591,
+      "head": "4b9b3c246f5b4b3e413cc25006a74cd57d37baf7",
+      "path": "analysis/l20-exact-full-period-bit-onset/EXACT_FULL_Q.md",
+      "sha256": "5680a0b70706264115f180d940736392fa110c30649f5a55182367a70ab9233a",
+      "role": "Original modulus including the L3(27225) reservoir",
+      "url": "https://github.com/Samsen879/a303656/blob/4b9b3c246f5b4b3e413cc25006a74cd57d37baf7/analysis/l20-exact-full-period-bit-onset/EXACT_FULL_Q.md"
+    },
+    {
+      "file": "inputs/2597/THINNED_Q.md",
+      "pr": 2597,
+      "head": "648a38209f34440024a3b74fd08f4af945a9e8f6",
+      "path": "analysis/l20-upper-base-five-whole-prime-thinning/THINNED_Q.md",
+      "sha256": "5d92552450f89c630eaca60c35608f2ebee7b5fc536c6958fc99a0e4b8f2dbbd",
+      "role": "First whole-prime cut protects primes through 2^28",
+      "url": "https://github.com/Samsen879/a303656/blob/648a38209f34440024a3b74fd08f4af945a9e8f6/analysis/l20-upper-base-five-whole-prime-thinning/THINNED_Q.md"
+    },
+    {
+      "file": "inputs/2606/TWO_RESERVOIRS.md",
+      "pr": 2606,
+      "head": "244af2fae57375acdca1f14cd390a8af69e0ded8",
+      "path": "analysis/l20-two-reservoir-thinning-ap-onset/TWO_RESERVOIRS.md",
+      "sha256": "d65818399aa07c1d2f84762af3edda7768c372f838031e92d03e109a71eb1ec6",
+      "role": "Two-reservoir cut protects primes through 2^29",
+      "url": "https://github.com/Samsen879/a303656/blob/244af2fae57375acdca1f14cd390a8af69e0ded8/analysis/l20-two-reservoir-thinning-ap-onset/TWO_RESERVOIRS.md"
+    },
+    {
+      "file": "inputs/2614/RETAINED_SATURATION.md",
+      "pr": 2614,
+      "head": "41e497556caf81b8e26b2140f234f1ab5981fb3b",
+      "path": "analysis/l20-retained-euler-saturation/RETAINED_SATURATION.md",
+      "sha256": "308e1684c158fe81cd4253924d8b0b9d26f60817d1d1e0a6bda9cfbb10798a70",
+      "role": "Carries the two-reservoir modulus and original signed test",
+      "url": "https://github.com/Samsen879/a303656/blob/41e497556caf81b8e26b2140f234f1ab5981fb3b/analysis/l20-retained-euler-saturation/RETAINED_SATURATION.md"
+    },
+    {
+      "file": "inputs/2623/EXTRA_BASE3_BAND.md",
+      "pr": 2623,
+      "head": "6158cb21dc90a036e1ca2f34ae3afcf9071a33d4",
+      "path": "analysis/l20-protected-base3-extra-band/EXTRA_BASE3_BAND.md",
+      "sha256": "3f04ce5dabd0c6d712bee9b735d07e63bdc28ec7a006274ef0654bf58dd52068",
+      "role": "Final base-3 cut explicitly keeps 81944351",
+      "url": "https://github.com/Samsen879/a303656/blob/6158cb21dc90a036e1ca2f34ae3afcf9071a33d4/analysis/l20-protected-base3-extra-band/EXTRA_BASE3_BAND.md"
+    }
+  ]
+}
