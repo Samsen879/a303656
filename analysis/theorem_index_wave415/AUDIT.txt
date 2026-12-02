@@ -1,0 +1,144 @@
+A303656 theorem index | Wave 415 | Frozen H91 windows and exact boundary events
+
+Verified #3074 at cc5d51c83ec93b5742b30dbdb23f61cc3e8d31cf and
+#3082 at 7726d2e0f7a9b1063236f0d68c1e50fb6ed82fcb against
+frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+
+Scope. This is the supplied finite weighting of the 103 #1434 rows
+on the original signed Pell index. The comparison is to the product
+of the supplied component means. There is no theorem here about
+actual valuation-parity survival, an infinite tail, other widths,
+all shifts, or natural density.
+
+Original frozen rows and comparator
+  The immutable #1434 R,M specify the orbit with Pell unit
+  39480499+2496966 sqrt(250). For each of the original 3,257 primes
+  p=3 mod 4 up to 65000, solve 100(z^2)^2+36z^2+5=0 through its
+  discriminant -704, then solve u^2=1+250 z^2. The genuine Pell
+  step's order divides p-chi_p(250) by the norm-one torus, and
+  exact order follows by stripping prime divisors. The independent
+  replay reads all root addresses by baby-step giant-step from the
+  actual origin, then lifts each using the nonzero finite-difference
+  slope from one entire orbit turn modulo p^2. Thus it does not
+  import the producer's sequential orbit enumeration or derivative
+  calculation. All 103 nonempty rows and 221 root addresses match
+  the exact frozen ledger:
+    24f8fbebc48ace5bfd5039f3df403ef8ddb58f1c1a8ad6ce81b346d8da756f3a
+
+  Off its T-residue roots a row has factor one. On an unshared
+  root its factor is 1/(p+1). For either of the rows shared
+  with the other clocks, p=839 and 25799, the factor is zero
+  on a root outside the supplied lift and p/(p+1) at the
+  supplied lift. These are exactly the signed rows
+    1 - p/(p+1)*1_root
+  or
+    1 - 1_root + p/(p+1)*1_lift.
+  Distinct root residues guarantee one factor per row per location.
+  Factor scopes form 92 components over 102 clock primes. Using
+  union-find and an independent generalized CRT contraction for
+  their normalized integer factors, the frozen component ledger
+  and product of exact means match:
+    d39bd76fadb0601c1f4878d1b3135ff60dc9cab5b4496f2ae8f6cf79c8c27435
+    6eeef50ff9767ee43d0ac9e911db802ef0e0e5654505314015ccd7198b25274f
+
+Full native windows and closure
+  With D_i=1-F_i, the sum of D_j*prod_{l>j}F_l telescopes
+  to 1-prod_{j>=i}F_j. Coefficients of losses may themselves be
+  signed. A branch a mod m on inclusive [L,U] has signed quotient
+  bounds ceil((L-a)/m) and floor((U-a)/m). No integer contributes
+  in an empty branch. A singleton contributes the exact product
+  over every remaining row at its unique index, including any
+  shared lift. Multiplication by the suffix denominator preserves
+  exact division by all unused row factors.
+
+  The independent finite-window code expands raw rows directly,
+  retaining incompatible generalized CRT rejections. It does not
+  reuse the already contracted component window recursion. It
+  computes each suffix with an integer normalizer of unused row
+  denominators and closes both singleton and two-point branches
+  directly. The full original inclusive [-332904757,333015868]
+  window has width 665920626 and independently reproduces the exact
+  rational mean and discrepancy. Against the frozen comparator:
+    floor(10^24 * mean) = 880605872909112270246044
+    floor(10^24 * (mean-comparator)) = -123161849820017231
+  SHA-256 of the reduced mean's str(Fraction):
+    72a2bdabc10241d13c1f07fb16b05564558c4853f6bf85ab2a5017276acb4963
+  This direct run had 28,951 expansions, 1,162,649 empty closures,
+  56,946 singletons and 8,200 two-point closures. The short
+  [-407,219] direct pointwise control and empty and singleton
+  boundary controls agreed with the exact recurrence.
+
+  The reversal window at h=-2269919 and a second shifted full
+  window at h=3309356 were independently recomputed by the same
+  raw-row method. For the reversal, reduced mean and G hashes:
+    bde0dc3b0776a1cb6051a31d0a061dad5d348b5df40254681e89048e9a288238
+    0c197e6009b3aa5492ca6b71404bf9187d3bcee7a20bdb81c9db78251641abaf
+
+Full boundary sweep, tied events, and left reversal
+  Put G(h)=S(h)-665920626*comparator for the inclusive translated
+  window. The forward change is F(U+h+1)-F(L+h). The reverse
+  change has the entering lower point and leaving upper point
+  exchanged. Each root generates an arithmetic progression of
+  changes in its own boundary index. At any tied transition,
+  multiply every active row's factor on each side separately,
+  then subtract the two products. Use the actual boundary index
+  for the shared lift. Between event transitions all changes
+  are zero, which gives exact plateaus for the inclusive shifts.
+
+  Starting at an independently evaluated reversal window, the
+  entire signed shift range was independently swept in increasing
+  order in slabs of 2^17 transitions. This uses neither the paper's
+  heap nor its separate directions from zero. There are 511632
+  negative-side event transitions including the reversal and
+  2253430 nonnegative-side transitions. A native tied transition
+  at h=-2269711 removes F=1/11160 (row 11159) and adds
+  F=1/(824*33224) (rows 823 and 33223). The aggregate ties agree
+  with direct point products, and summing the individual losses
+  instead would give a different change.
+
+  Every certified integer shift -2269918 through 10000000 is
+  strictly negative. The complete maximizer interval is
+  [-2269918,-2269917]. The complete minimizer interval is
+  [3309353,3309356]; #3082 correctly names 3309353 as an
+  attaining point, and the independent replay identifies the
+  rest of that plateau. At shift 3309356 the independent full
+  raw-row window agrees exactly with the sweep minimum.
+
+  Directed ticks floor(10^15 G):
+    -2269919                     912148020791942
+    -2269918 and -2269917        -87785929009907
+    0                            -82016016131463862
+    3309353 through 3309356      -240935120817935219
+    10000000                    -163954823555492030
+  The reversal moving left from -2269918 adds index -335174676
+  with all factors one and removes index 330745950 with sole
+  active row 15139, residue 538 mod 757. The removal has weight
+  1/15140, so the exact increase is 15139/15140.
+
+Source pins and replay
+  #1434 66300dd3286810e938bd60a940e7662cab56aa15
+    analysis/h91-frozen65000-exact-sparse-density/base_plane_verify.py
+    c2bb20cafe56260538ed6d7effed32f68f7f690e59ef4a0a9559c0f12a7cd67c
+    analysis/h91-frozen65000-exact-sparse-density/verify.py
+    5b5c9761822afdbc707cf51290a250ffd69d44d3ec2797a380fef6559062f250
+  #3070 e951782d93600f9162262a7cd31e1035b27b2432
+    analysis/h91_signed_window_shared_crt_count/replay.py
+    immutable blob aec6c7ac2991fbaab9aa9c0697ee99667edbba48
+  #3074 cc5d51c83ec93b5742b30dbdb23f61cc3e8d31cf
+    analysis/h91_frozen_full_signed_window
+    replay.py f605a9efebfbeb784f54cfe3014c35cdfb21bc86fb1ca04282e95f7d1e692f41
+    replay.log 9bf3731d941d1723b245df1bb0bed0c1d06085a1385123b5544ea3bb011087df
+  #3082 7726d2e0f7a9b1063236f0d68c1e50fb6ed82fcb
+    analysis/h91_frozen_signed_boundary_shifts
+    replay.py be3c5d93c925f9a02768d259a6340c388f7fe343cc235ce00a01c3c10fcc9ef8
+    replay.log 54baefa1a3fd9bb1b41310a5b36527f7b37e3385aca10daef5a0e3ebb0667cd2
+  Both producer manifests were checked by exact source-byte readback.
+  The pinned #3074 log supplies comparison rationals. The pinned
+  #3082 log supplies comparison ticks. Fresh calculations above
+  were all performed by the independent verifier, including the
+  full shift sweep, not by executing the producer replays.
+  Portable replay, using the flat neighboring source files:
+    python3 -I -B independent.py --full-sweep
+  Without --full-sweep the original and reversal raw-row windows
+  are still recomputed. Historic priority pins #367, #356, #693,
+  and #765 through #774 and the explicit-onset frontier are intact.
