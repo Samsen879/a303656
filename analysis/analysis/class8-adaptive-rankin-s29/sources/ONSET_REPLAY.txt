@@ -1,0 +1,24 @@
+Native integer/half-integer endpoint controls and direct class-loss counts PASS.
+Local interval has left radius 2^2048/600 and right radius 2^2048/900.
+  cut 1, left endpoint slack / 2^2048 [0.00001896927742937, 0.00001896927742938]
+  cut 1, right endpoint slack / 2^2048 [0.00000739520335530, 0.00000739520335531]
+  cut 2, left endpoint slack / 2^2048 [0.00000358119309112, 0.00000358119309113]
+  cut 2, right endpoint slack / 2^2048 [0.00000126637827631, 0.00000126637827632]
+Both cuts exceed 85% within class 8 throughout the closed local interval.
+Growth-envelope constants and their dyadic-block start PASS.
+Frozen published square drop: [0.000031255556441, 0.000031255556442]
+Uniform ledger valid for every real X >= 2^(2^72) and both original cuts.
+  First-moment error at most [0.00000000000000355, 0.00000000000000356]
+  Prefix allowance at most [0.00000000000022737, 0.00000000000022738]
+  Physical repeat allowance at most [0.00000000000000000, 0.00000000000000001]
+  Finite order surplus allowance at most [0.00000000000000000, 0.00000000000000001]
+  Harmonic tail allowance at most [0.00000190734863281, 0.00000190734863282]
+  Far tail allowance at most [0.00000000000000000, 0.00000000000000001]
+  Unequal-shift analytic allowance at most [0.00000000000000000, 0.00000000000000001]
+  Limiting weighted second-moment cap [0.00226450560110540, 0.00226450560110541]
+  Uniform first-moment lower [0.00572686160810284, 0.00572686160810285]
+  Uniform weighted second-moment upper [0.00226641294996559, 0.00226641294996560]
+  Remaining relative-quotient margin [0.00002934820757555, 0.00002934820757556]
+  Certified full-denominator support [0.01447085972521472, 0.01447085972521473]
+  Certified class-8 support [0.86825158351209355, 0.86825158351209356]
+  Stronger published comparator on full denominator, upper [0.01435976923666865, 0.01435976923666866]
