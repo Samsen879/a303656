@@ -1,0 +1,29 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+ClockLift.lean: OK
+ClockTower.lean: OK
+ValuationShells.lean: OK
+ShellControls.lean: OK
+ShellReplay.lean: OK
+README.md: OK
+replay.sh: OK
+'MovingOffset.ValuationShells.countMod_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.ValuationShells.countMod_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.ValuationShells.rootPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.ValuationShells.shellPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.ValuationShells.shellWindowExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.ValuationShells.rootWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.ValuationShells.shellWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.ValuationShells.restrictToFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.ValuationShells.finiteRootFiberShells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.ValuationShells.finiteRootFiberShellsFromTaylor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ValuationShellControls.positiveControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationShellControls.capPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValuationShellControls.endpointControls' depends on axioms: [propext]
+'ValuationShellControls.capIsNotAnExactShell' depends on axioms: [propext, Quot.sound]
+[0,9) shell 1 / shell 2 / cap = 6 / 2 / 1
+[0,8) cap = 0
+[0,10) / [1,9) / [1,10) shell 1 = 7 / 5 / 6
+Equal root data through cap, terminal values = (0, 27)
+PASS finite root-fiber shell counts, kernel axiom audit, and executable controls
