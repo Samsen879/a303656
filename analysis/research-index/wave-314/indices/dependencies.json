@@ -1,0 +1,53 @@
+{
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "preceding_wave_313_seal": "ca648aa76da5070db5d83e78d1e89a6166872d0e",
+  "wave_309_archive_commit": "3e6806bbb1e4439e00f007d05ef9d2c1d31435e4",
+  "official_index_pr": 787,
+  "official_index_readback": "5ba0e1878c8a833a3d0cb76f2fbc301a4d1e35ec",
+  "heads": {
+    "2478": "8b268a66ea9ce3e8e7ec9c44e4c498e52b53d52c",
+    "2479": "201bc274370f8e170f714b2a7bf677d70c39fce4",
+    "2471": "5f6bea481e55b672afe5d4f53107ffa1e69c2f06",
+    "2472": "ddf68e5b9bb6ab4c47325ad73d6ac65d0612da73",
+    "2465": "8c3ce0f59043957f4b956d0f3e1528f125435434",
+    "2466": "307bbd701387496aa770bca16444048a66396230",
+    "2464": "7a17d31d63a3491045ef627e0dc6ffeddf24155a",
+    "2458": "b47e67001f17c4e5400e8b85d1ca285d15ec04dc",
+    "2451": "0dc12f4712bfa07476bee56361e3f3ae01a406a9",
+    "2447": "a1065924c09af4357b73e061a7fbf021cc13e2eb",
+    "2442": "9ddf4ab5b76575419e38788ed7a1ca7a4870e541",
+    "2418": "147a9b88e92c170be877ff265f33582a32a116a2"
+  },
+  "edges": {
+    "2478": [
+      "2471 (same literal anchor event, prior two-clock layer and physical transfer)",
+      "2465 and 2464 (degree cutoff, adaptive signed marks and high complement)",
+      "2458 and 2451 (physical windows, common endpoints, scalers and reservoir tags)",
+      "2447, 2418 and wave-295 (prime/order and safe/physical moment inputs)",
+      "wave-292 (inherited earlier loose family, comparison only)"
+    ],
+    "2479": [
+      "2442 (literal residual twists and independent nonisogeny)",
+      "2466 (literal marked cubic antecedent, separate degree-eleven scope)",
+      "Kani (optimal quotient and polarized complement)",
+      "Morgan §8 (hyperelliptic even subsets and Weil pairing)"
+    ]
+  },
+  "official_blob_pins": {
+    "sources/index-787/LATEST.md": "ae77baf6ad041d0f3af1a4ab30dd08b3687884a9",
+    "sources/index-787/README.md": "0a7e02d5f33a774b697ba4783e97607403d86a34",
+    "sources/index-787/audit.json": "a6c32736dad1b0eaf2cc6a0fa1afebbb79dea9e6",
+    "sources/index-787/followup-dependencies-312.json": "19192c05ee43609b3e9e11ae8b1166c1bc390a5c",
+    "sources/index-787/verify_index.py": "07cf03b80224a6491bf89cd85914c99ffa6e44aa"
+  },
+  "antecedent_blobs": {
+    "sources/antecedents/2442.md": "fc2b1fe2d2669aee7226bf42bb7bc92fd8b90db3",
+    "sources/antecedents/2466.md": "77c93c4ba317f87c1415f10bff1b98ed29631c8b",
+    "sources/wave-313/sources/2471/low_degree.py": "ec4acb8b67f8c7400385b34226ce4ccb6db77f6e"
+  },
+  "archive_sha256": {
+    "sources/wave-309/manifest.json": "c50329a4e1a38dfa0a50dd9fbc417ffa43d00f4586c37c6a4a37ee05426703da",
+    "sources/wave-311/sources/2464/low_degree.py": "f6b94fcec2a5b97432fe93425778fe27ad2e441f88751fc5046108fafb53f5df",
+    "sources/wave-313/manifest.json": "1cc1d0dd8e2cbb7fd41e030ab08d7dbdb276bf949345f21e1d7a66d7494d21e5"
+  }
+}

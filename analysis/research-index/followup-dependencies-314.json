@@ -1,0 +1,25 @@
+{
+  "previous": "followup-dependencies-313.json",
+  "not_git_ancestry": true,
+  "verified": [
+    "2478",
+    "2479"
+  ],
+  "release_side_followups": {
+    "2478": [
+      "2471",
+      "2465",
+      "2458",
+      "2418",
+      "2447",
+      "wave-295",
+      "wave-313"
+    ],
+    "2479": [
+      "2466",
+      "2442",
+      "2433",
+      "Kani complementary quotient and torsion"
+    ]
+  }
+}
