@@ -1,0 +1,13 @@
+import OrderControls
+
+#print axioms PrimewiseOrder.fermat_from_prime
+#print axioms PrimewiseOrder.inverse_reduction_sound
+#print axioms PrimewiseOrder.inverse_order_sound
+#print axioms PrimewiseOrder.prime_residue_of_order
+#print axioms D13NativeBlockOrders.six_original_orders_checked
+#print axioms D13NativeBlockOrders.native_primewise_order
+#print axioms D13NativeBlockOrders.native_residues
+#print axioms D13NativeBlockOrders.original_route_with_checked_residues
+#print axioms D13NativeBlockOrders.changed_inverse_control
+#print axioms D13NativeBlockOrders.omitted_order_prime_control
+#print axioms D13NativeBlockOrders.fermat_control
