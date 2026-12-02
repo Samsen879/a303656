@@ -1,0 +1,93 @@
+[
+  {
+    "number": 2490,
+    "url": "https://github.com/Samsen879/a303656/pull/2490",
+    "title": "A303656: certify the fractional whole-window onset L=11/1024",
+    "base": "main",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "head": "research/whole-window-onset-11-1024",
+    "head_sha": "c12df200919262266391639e12c8a817a282f5de",
+    "draft": true,
+    "state": "open",
+    "changed_files": 4,
+    "body": "An explicit split/inert Euler bridge and exact complete physical replay extend the Pareto frontier to all real X \u2265 2^(11\u00b72^40). Safe cap 246.986385225694 ppm; separate physical-moment cap 246.802315142148 ppm. Retains full Q and Q_I, exact floor denominator and both physical endpoints. Earlier onset, looser cap than #2487. The conditional architecture barriers below this point are not universal. No pointwise claim; no merge requested."
+  },
+  {
+    "number": 2494,
+    "url": "https://github.com/Samsen879/a303656/pull/2494",
+    "title": "A303656: support-sensitive Euler payment and exact L=1/256 window bound",
+    "base": "main",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "head": "research/whole-window-onset-1-256",
+    "head_sha": "dc4ccb86df2476b7aa8678b02ce56e85f38f8ebe",
+    "draft": true,
+    "state": "open",
+    "changed_files": 4,
+    "body": "The separated ordinary/split/inert added-prime support payments give a full integer-window onset for every real X \u2265 2^(2^42). Safe cap 286.711967409575 ppm, separate physical-moment cap 286.385807575439 ppm. Both full moduli, both physical endpoints and exact integer denominator remain. Earlier onset with looser cap than #2490. Root replay passed both directed tails, direct low scan and both scalers. No pointwise claim or merge request."
+  },
+  {
+    "number": 2492,
+    "url": "https://github.com/Samsen879/a303656/pull/2492",
+    "title": "A303656 H91: exact relative-order eliminant and a verified all-top subphase",
+    "base": "main",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "head": "research/h91-quadratic-relative-order-eliminant",
+    "head_sha": "78a96cb214ea2288d38c2da9855f1592b7cf2390",
+    "draft": true,
+    "state": "open",
+    "changed_files": 4,
+    "body": "A two-trace quadratic norm and exact integer factor selection produce 16,838- and 218,865-bit unit slices against both frozen signed reads. This excludes any phase whose specified relative direction has order dividing 2475h, for h=1 or 13, with all physical labels and exact depth preserved. It can meet but does not exhaust the all-top label. Independent GMP replay included. No merge requested."
+  },
+  {
+    "number": 787,
+    "url": "https://github.com/Samsen879/a303656/pull/787",
+    "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+    "base": "main",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "head": "research/maintained-theorem-index",
+    "head_sha": "6fc8892508a9e0ddcbdb533455989b9d98331dd1",
+    "draft": true,
+    "state": "open",
+    "changed_files": 12754,
+    "body": "Initial independent audit of #356, #367, #693, and every PR from #765 through #774. Includes a human-readable theorem index, machine-readable evidence/dependency graph, offline checker, and a short follow-up ledger. Reproducible checks are separated from source receipts. No paper claim is promoted and no original work is merged by this documentation-only draft."
+  },
+  {
+    "number": 2490,
+    "url": "https://github.com/Samsen879/a303656/pull/2490",
+    "title": "A303656: certify the fractional whole-window onset L=11/1024",
+    "base": "main",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "head": "research/whole-window-onset-11-1024",
+    "head_sha": "4ae6bbf26b0931ebb69f97dd40c19e7ef0f44cc1",
+    "draft": true,
+    "state": "open",
+    "changed_files": 4,
+    "body": "An explicit split/inert Euler bridge and exact complete physical replay extend the Pareto frontier to all real X \u2265 2^(11\u00b72^40). Safe cap 246.986385225694 ppm; separate physical-moment cap 246.802315142148 ppm. Retains full Q and Q_I, exact floor denominator and both physical endpoints. Earlier onset, looser cap than #2487. The conditional architecture barriers below this point are not universal. No pointwise claim; no merge requested."
+  },
+  {
+    "number": 2494,
+    "url": "https://github.com/Samsen879/a303656/pull/2494",
+    "title": "A303656: support-sensitive Euler payment and exact L=1/256 window bound",
+    "base": "main",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "head": "research/whole-window-onset-1-256",
+    "head_sha": "27c3d02b2f092f92af3135e89b62e49ed4288865",
+    "draft": true,
+    "state": "open",
+    "changed_files": 4,
+    "body": "The separated ordinary/split/inert added-prime support payments give a full integer-window onset for every real X \u2265 2^(2^42). Safe cap 286.711967409575 ppm, separate physical-moment cap 286.385807575439 ppm. Both full moduli, both physical endpoints and exact integer denominator remain. Earlier onset with looser cap than #2490. Root replay passed both directed tails, direct low scan and both scalers. No pointwise claim or merge request."
+  },
+  {
+    "number": 2492,
+    "url": "https://github.com/Samsen879/a303656/pull/2492",
+    "title": "A303656 H91: exact relative-order eliminant and a verified all-top subphase",
+    "base": "main",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "head": "research/h91-quadratic-relative-order-eliminant",
+    "head_sha": "ac90cf8812f6580a39dccd65deb4dd8aa9a80460",
+    "draft": true,
+    "state": "open",
+    "changed_files": 4,
+    "body": "A two-trace quadratic norm and exact integer factor selection produce 16,838- and 218,865-bit unit slices against both frozen signed reads. This excludes any phase whose specified relative direction has order dividing 2475h, for h=1 or 13, with all physical labels and exact depth preserved. It can meet but does not exhaust the all-top label. Independent GMP replay included. No merge requested."
+  }
+]

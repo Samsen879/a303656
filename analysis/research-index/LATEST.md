@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 318.** Independent replay of #2494 (L=1/256, 286.711967409575 ppm safe) and #2490 (L=11/1024, 246.986385225694 ppm safe), both full integer windows and complete moduli. Independently certifies #2492 relative-direction J1/J13 unit slices, not full all-top. The restored UTF-8 heads match the decoded original artifacts. See the [sealed evidence](wave-318/README.md).
+
 **Wave 317.** Independent native-prime-order audit of #2487 (L=1; 224.617400530436 ppm safe), and GMP replay of two spectral slices and 177 selected H91 anchors in #2488. Original audited heads are pinned; current standalone heads restore runnable UTF-8, and #2487 additionally passes the fallback driver path. No whole-stock, all-top or pointwise claim. See the [sealed evidence](wave-317/README.md).
 
 **Wave 316.** Independent complete-window audits of #2485 and #2486 for all real X, retaining the literal floor denominator, both full moduli and both directed tails. At L=2: 224.426685865578 ppm safe; at L=93: 224.211827790019 ppm safe. Later onsets keep tighter caps. See the [sealed evidence](wave-316/README.md).

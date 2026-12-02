@@ -11383,6 +11383,49 @@
           2476
         ]
       }
+    },
+    {
+      "wave": 318,
+      "manifest": "wave-318/manifest.json",
+      "source_map": "wave-318/indices/analytic-pins.json",
+      "verified": [
+        {
+          "pr": 2494,
+          "head": "27c3d02b2f092f92af3135e89b62e49ed4288865",
+          "scope": "L=1/256 with separate ordinary/split/inert added-prime bills; full-window bound, not pointwise"
+        },
+        {
+          "pr": 2490,
+          "head": "4ae6bbf26b0931ebb69f97dd40c19e7ef0f44cc1",
+          "scope": "L=11/1024 later tighter point"
+        },
+        {
+          "pr": 2492,
+          "head": "ac90cf8812f6580a39dccd65deb4dd8aa9a80460",
+          "scope": "Relative direction J1/J13 partial phase only"
+        }
+      ],
+      "release_side_followups": {
+        "2490": [
+          2487,
+          "wave-314",
+          "wave-309",
+          "wave-279"
+        ],
+        "2492": [
+          2488,
+          2484,
+          2480,
+          2476
+        ],
+        "2494": [
+          2490,
+          2487,
+          "wave-314",
+          "wave-309",
+          "wave-279"
+        ]
+      }
     }
   ]
 }

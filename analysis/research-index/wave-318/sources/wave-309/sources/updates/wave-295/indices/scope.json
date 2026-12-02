@@ -1,0 +1,20 @@
+{
+  "wave": 295,
+  "maintainer_index": 787,
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "audited_pr": {"number":2418,"head":"147a9b88e92c170be877ff265f33582a32a116a2"},
+  "physical_transfer": {"number":2396,"head":"6ca48f0817086158227438a5e0b4a74ee1748143"},
+  "posterior_input": {"number":2401,"head":"68329d6782048a6c3bcc5ae673f1425a5381cce5"},
+  "whole_window_denominator": "floor(2X)-floor(X)",
+  "caps_ppm": {"s62_safe":"224.202763260644","s63_safe":"224.202340482210","s62_tight":"224.202660650116","s63_tight":"224.202269980891"},
+  "whole_window_s62_tail_1e24": 1458936283,
+  "s62_zero_tail_ticks": [976697880,874087352],
+  "independent_earliest": {"wave":292,"s":57,"ppm":"224.250412942824"},
+  "independent_tighter_later": {"wave":294,"s":64,"ppm":"224.202051958329"},
+  "historical_priority_prs": [367,356,693,"765–774"],
+  "pointwise": "UNKNOWN",
+  "zero_rate": "UNKNOWN",
+  "C_T": "UNKNOWN",
+  "H91_tenth": "UNKNOWN",
+  "remote_writes": false
+}
