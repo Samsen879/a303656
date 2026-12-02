@@ -1,0 +1,110 @@
+A303656 independent theorem index | Wave 384
+D=13 fixed-U mixed qp3, j=9, sign (1,17)
+
+Result
+#2968 closes the allocation with the smaller prime in block 31.
+Sixteen exact intervals partition all 4016943376 progression
+addresses, with complete numeric product gcd 1. The allocations
+with smaller prime in block 30 or 33 and the original signed
+window remain open. Wave 383's #2965 snapshot had a 1593835503-address
+gap and a null whole-branch gcd. It remains an accurate older snapshot.
+
+Source pins and dependencies
+Samsen879/a303656 #2968 at f5627d0e43a83b5bd25fe0f29c7759d389a0a5cc,
+analysis/d13-j9-block31-smaller-factor-closure. All 13 files fetched
+at that commit agree byte for byte with the local source archive
+and directory, and with their Git blob IDs and SHA-256 values.
+D13_j9_factor_close_source.zip SHA-256
+8d6427695172841801b5434a03e0bf87e6361d9dc7b45704b2888023c37372f2
+Public SHA256SUMS
+d825a69348c7712229ab46543516b4126864958b4482a868d797226e2a96ef16
+
+#2957 71b9bf73d04458f783ba9549efe8ff7236ca5084 (reduction and seed)
+#2959 0214473acb7c2a61a2797c97ac031005a5b6e5a6 (far-end tile)
+#2961 e142ea6e4113f22de9214ebcde0561ff7a99bd0d (two full tiles)
+#2965 e0dc76f49930db9d5169bdc71b38ff8ddf8a61f9 (six full tiles)
+#2964 1773e69d7b3f01dcdee56e5e953bc67aa8da24a1 (conditional Lean bridge)
+Wave 383 checked the signed factor reduction and cold-replayed
+the Lean bridge. Its whole-window theorem requires authenticated
+complete unit reports for all three blocks. #2947 supplies stock
+provenance from j=10. That earlier closure supplies no j=9 coverage.
+This audit rechecked the five compact source archives, the stock
+archive/member, the exact 3635-bit block-31 modulus, and its
+primewise order 5168 tests.
+
+Seed preimage and unit
+I cold-compiled #2957's exact published C++ source, SHA-256
+f882f65610fe05f9fffa3a17b6dcb2bb88fbf1bbe6b1532baf635d117c5a2608,
+then ran one bounded degree-4096 seed call at the original start
+and stride, under a 30-second timeout and 128 MiB address-space cap.
+This evaluates 4096 full groups plus 17 terms. I recovered the
+numeric residue and independently verified its range, gcd 1 and
+canonical 909-byte lowercase hexadecimal ASCII hash
+cb87598c3673f1a59c27786365bbe3ce3d50c937237e97e34df29d6c9e37fc97.
+There is no prefix or trailing newline in the hashed bytes.
+Adding a newline or uppercasing changes the digest. The public
+receipt contains the hash only. This is a cold replay of the
+producer's seed algorithm with independent encoding and gcd checks.
+
+Coverage and controls
+p(i)=296728570193+93024*i. The lower floor is 296728550909.
+The smaller-factor ceiling is isqrt(139852715053901899673197607380)
+=373968869097284. The last factor is 373968869086193 and the next
+factor is 373968869179217. Checked all 16 starts and ends and all
+15 joins, where the last factor and next first are spaced by 93024.
+
+label       first index   end (exclusive)     count
+initial               0          16777233     16777233
+first/0        16777233         285212689    268435456
+first/1       285212689         553648145    268435456
+six/0         553648145         822083601    268435456
+six/1         822083601        1090519057    268435456
+six/2        1090519057        1358954513    268435456
+six/3        1358954513        1627389969    268435456
+six/4        1627389969        1895825425    268435456
+six/5        1895825425        2164260881    268435456
+close/0      2164260881        2432696337    268435456
+close/1      2432696337        2701131793    268435456
+close/2      2701131793        2969567249    268435456
+close/3      2969567249        3238002705    268435456
+close/4      3238002705        3506438161    268435456
+close/5      3506438161        3758096384    251658223
+far-end      3758096384        4016943376    258846992
+
+Shortened close/5 runs from factor 326479632059057 through
+349889886502385 inclusive; next is the far-end first factor
+349889886595409. It has 15359 degree-16384 groups plus 16367
+terms. Its four exact mod-4 retile lengths are 62914556,
+62914556,62914556,62914555, with remainders 8188,8188,8188,8187
+at degree 8192. All scalar seams include the actual tails.
+
+Checked 72 numeric unit residues including the seed, and
+independently calculated 142 scalar seams totaling 1470702 counted
+terms. Each main tile residue equals the product of its four
+complete disjoint retile residues. The interior products come
+from existing authenticated receipts. No later interpolation
+grids or native clips were rerun. Both full and omitted report
+bytes matched. Omitting close/5 leaves exactly
+[3506438161,3758096384) open and 3765285153 addresses covered.
+The other fifteen rows are byte-identical. The partial product
+still has gcd 1, and the whole-branch gcd becomes null.
+
+A genuine smaller factor in block 31 would divide the block
+modulus and an addressed factor in the full progression. The
+numeric unit excludes that allocation. A larger block-31 factor
+need not lie inside this square-root range. No whole signed-window
+closure, new onset or global result follows.
+
+SHA-256
+full fold 70b765d6cba439f8b32982845fe764e2158e32fd6ae733776a50d29a289141c7
+omit-short fold 111e0f2aa447f8ffe0fd1a5deb7da0d83b503e1d88b831e66b989cad3ec6d967
+shortened receipt 8485cb88cc4b882e3781cbf367ebb5eb1e9f4f23bd5040634878aab9d594751a
+published six-new-tile product 79c2b6d6eaca78b9932f1ecfaa1a742feb666bfa741c2c950f0beab1cfb21323
+independent all-16 numeric fold 1124585e75e026b1e681433a5542a2430821944ccd7fdb06009bcd6adb63bb15
+local seed stdout 7a6217bac0932e4d8b750aaa4d3a52c1cd6f513db709985703878716fb376b8f
+public manifest dc25696da6a3bbbb24e9c856ed6ab25eb2c2db975aa2dedd9e7cc0c6213bba00
+verify.py 1e69d00a77dcc9194830790bac59483a9e6c1bc0d6fd40110a0efd5fd46845ab
+replay.log 569fae6188bdaafde916f3dddf0e002b7646438a478b1ed21a1086f1339c48f6
+
+Replay from scratch: python -IB wave384-input/verify.py
+Historic #367/#356/#693/#765-774 and onset frontier unchanged.
