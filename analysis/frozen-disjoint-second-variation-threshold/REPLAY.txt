@@ -1,0 +1,5 @@
+input byte hashes 8
+zero control: 7/7 excluded, means 16048/21609 18586/21609 mean B 0
+persistent control: 43/43 cross, range 47/441 1/9 mean B 265519/2446227
+undoubled deficit at 1e-18 scale 15847906944337
+PASS: exact leave-two-out cells, ordered-label moments, active switch and both controls
