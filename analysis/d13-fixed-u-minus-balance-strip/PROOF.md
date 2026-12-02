@@ -1,1 +1,74 @@
-IyDlm7rlrpogVSDnmoTotJ/ot7Pnq6/ngrnmlbTmlbDmnaHluKbor4HkuaYKCiMjIOWOn+aWueeoi+S4juerr+eCueWPguaVsAoK5L+d5oyB5Y6f5p2l55qEIEQ9MTMg5pWw5o2uIEI9M145MjM3OOOAgUM9M14yMjYxMOOAgUE9KEItQykvMuOAgVM9KEIrQykvMu+8jOS7peWPiiBhYj1B44CBZHQ9U+OAguayv+eUqOS4pOS4quWOn+acieacieespuWPt+mrmOaWr+S5mOenr+OAgeaZrumAmumrmOW6puOAgVE9NTMwMTUzMyDnmoTljp/ooYzjgIHkuKTkuKogaGVhZHMg5ZKM5YWo6YOoIDQyIOS4quaDsOaAp+ajgOafpeOAgue7meWumuS4gOS4quWunumZhemUmueCueeahOeyvuehriBV77yM6K6wClxbCkc9MjYoVStCKSxccXVhZCBEX0E9KGItMTNhKV4yLFxxdWFkCk09YisxM2EsXHF1YWQgTj10KzEzZCAuClxdCuabv+S7o+i9tOWvueeahOato+WSjOa7oei2syBcKE0nXjIrTideMj1HXCnjgILlroPnmoTotJ/ot7Pnq6/ngrnot53nprvlj6/ku6XlhpnmiJAKXFsKRT1cRGVsdGErRF9BPU0nXjItNTJBXGdlMC4KXF0K5omA5LulIFwoXERlbHRhPS1EX0FcKSDlr7nlupTotJ/ovbTliJrlpb3lubPooaHvvJvov5nph4zogIPlr5/pnaDov5Hov5nkuKrlh6DkvZXnq6/ngrnnmoTkuKXmoLzmnInpmZDlrZDljLrjgIIKCuato+WSjOW/hemhu+S4uiAyIOaooSA044CC6LSf6L2055qEIFwodl8yKGEpPTAsNFwpIOWcqOWOn+mrmOaWr+WdkOagh+WIhuWtkOS4ree7meWHuuWlh+aVsO+8m1wodl8yKGEpPTJcKSDnu5nlh7rmqKEgMTI4IOaAu+i/uSA1OO+8jOi/neiDjCA2NC1oZWFkIOaJgOmcgOeahCA2MuOAgui/memHjOS9v+eUqOWOn+adpeeahOWlh+aVsOato+i9tOi/ueaBkuetieW8jyBcKDE2OWReMisoUy9kKV4yPTI2XGJtb2QxMjhcKeOAguWcqOWJqeS9meeahCBcKHZfMihhKT0xLDNcKSDmg4XlhrXkuIvvvIzotJ/ovbTmraPlkozkuLogMiDmqKEgNO+8m+ato+i9tOWboCBTPTEg5qihIDTvvIzkuJQgZOOAgXQg6YO95Li65aWH5pWw77yM5Lmf5pyJIFwoTidcZXF1aXYyXGJtb2Q0XCnjgILov5nkupvorrror4HkuI3pmZDliLbku7vkuIDovbTnmoQgMy1hZGljIGRlcHRo44CCCgrku6QgXChtXzBcKSDkuLrkuI3lsI/kuo4gXChcc3FydHs1MkF9XCkg55qE5pyA5bCPIDIg5qihIDQg5pW05pWw77yM5LukIFwobl8wXCkg5Li65LiN5aSn5LqOIFwoXHNxcnR7Ry01MkF9XCkg55qE5pyA5aSnIDIg5qihIDQg5pW05pWw44CC5Lu75L2V5Y6f55Sf5YCZ6YCJ6YO96IO95ZSv5LiA5YaZ5oiQClxbCk0nPW1fMCs0eCxccXF1YWQgTic9bl8wLTR5LFxxcXVhZCB4LHlcZ2UwIC4KXF0K5LukIFwoRD0oRy1tXzBeMi1uXzBeMikvOFwp44CC5a6D5piv5pW05pWw77yM5Zug5Li65ZCE5q2j5ZKM5bmz5pa55Li6IDQg5qihIDMy77yMRyDkuLogOCDmqKEgMzLjgILku6PlhaXnsr7noa7lubPmlrnlkozlvI/lvpfliLDluKbmiKrot53nmoTnrYnlvI8KXFsKbV8weC1uXzB5PUQtMih4XjIreV4yKS4gXHRhZ3sxfQpcXQoKIyMg5peg6YCQ54K55omr5o+P55qE5b+F6KaB5p2h5bimCgrlm7rlrprpnZ7otJ/mlbTmlbAgS+OAguimgeimhuebliBcKDBcbGUgeFxsZSBLXCnvvIzku6QKXFsKWT1cbGVmdFxsZmxvb3IKXGZyYWN7bl8wLVxsY2VpbFxzcXJ0e0ctKG1fMCs0SyleMn1ccmNlaWx9ezR9ClxyaWdodFxyZmxvb3IgLgpcXQrmnKzljIXnmoTmiYDmnIkgSyDpg73mu6HotrPmoLnlj7fph4/kuLrmraPvvIzkuJQgWSDpnZ7otJ/jgILnlLHkuo7lubPmlrnlkoznmoQgXChNJ1wpIOWinuWkp+aXtiBcKE4nXCkg5YeP5bCP77yM5pW05Liq5Yy66Ze05Lit55qE55yf6Kej6YO95ruh6LazIFwoMFxsZSB5XGxlIFlcKeOAguWboOatpCAoMSkg57uZ5Ye65b+F6KaB5p2h5bimClxbCkw9RC0yKEteMitZXjIpXCBcbGVcIG1fMHgtbl8weVwgXGxlXCBEIC4KXF0K5p2h5bim5Li656m65Y2z5o6S6Zmk5pW05Liq56uv54K55Yy644CC5p2h5bim6Z2e56m65pe277yM5Y+q5a+55YW25Lit5pyJ6ZmQ55qE57K+56Gu57O75pWw54K55aSN5p+l5byPICgxKeOAggoK5p2h5bim5pyJ5Lik56eN54us56uL6K6h5pWw5pa55byP44CC5a+557uZ5a6a5pW05pWw6ZiI5YC8IGXvvIzmu6HotrMgXChtXzB4LW5fMHlcZ2UgZVwpIOeahOWAmemAiSB5IOaVsOaYrwpcWwpcbWF4XCFcbGVmdCgwLFxtaW5cIVxsZWZ0KFkrMSwKMStcbGVmdFxsZmxvb3JcZnJhY3ttXzB4LWV9e25fMH1ccmlnaHRccmZsb29yXHJpZ2h0KVxyaWdodCkuClxdCuS4pOS4quaIquaWreeCueWIhuWIq+eUsSBcKG1fMHhcZ2UgZVwpIOWSjCBcKG1fMHhcZ2UgZStuXzBZXCkg5Yaz5a6a44CC5Lit6Ze05LiA5q615Y+q6ZyA5LiA5qyhIGZsb29yLXN1beOAguWwhumYiOWAvCBMIOeahOiuoeaVsOWHj+WOu+mYiOWAvCBEKzEg55qE6K6h5pWw77yM5bCx5b6X5Yiw5a6M5pW05p2h5bim54K55pWw44CC5qyn5Yeg6YeM5b6X6YCS5o6o5YWI5LuOIGHjgIFiIOaPkOWHuuaVtOWVhu+8jOeEtuWQjuWcqCAwPD1hLGI8bSDnmoTnuqbljJbmg4XlvaLvvIzku6QgYW4rYj1tbicrYifjgILmjInmsLTlubPnur/orqHmlbDnu5nlh7oKXFsKXHN1bV97aj0wfV57bi0xfVxsZWZ0XGxmbG9vclxmcmFje2FqK2J9e219XHJpZ2h0XHJmbG9vcgo9XHN1bV97aj0wfV57bictMX1cbGVmdFxsZmxvb3JcZnJhY3ttaitiJ31hXHJpZ2h0XHJmbG9vciAuClxdCuiLpSBuJz0wIOWwseebtOaOpee7k+adn+OAguatpOmAkuaOqOS5n+aUr+aMgeWOn+Wni+aIqui3neS4uui0n+eahOaDheW9ouOAggoK6buY6K6k5aSN6aqM55So5ZCM5LiA5p2h5bim55qE5LqM57u05pW05pWw5qC85p6a5Li+77yM5Lul6YG/5YWN5aSa5qyh5beo5pW05pWwIGZsb29yLXN1beOAguWPliBcKG1fMC9uXzBcKSDnmoTnm7jpgrvmnInnkIbpgLzov5EgXChwXzAvcV8wLHBfMS9xXzFcKe+8jOWFtuihjOWIl+W8j+e7neWvueWAvOS4uiAx77yb5b6X5Yiw5qC85Z+6ClxbCihxX2ksXCBtXzBxX2ktbl8wcF9pKSxccXF1YWQgaT0wLDEKXF0K5LqO5Z2Q5qCHIFwoKHgsTF94KVwp77yM5YW25LitIFwoTF94PW1fMHgtbl8weVwp44CC6KGM5YiX5byP57ud5a+55YC85oGw5Li6IFwobl8wXCnvvIzlm6DmraTlrozmlbTnlJ/miJAgXChMX3hcZXF1aXYgbV8weFxibW9kIG5fMFwpIOeahOagvOOAguS4pOezu+aVsOeahOaegeWAvOmAmui/h+WkluaOpeefqeW9ouWbm+S4quinkueyvuehruaxguW+l++8m+WGjeS7pSBcKDBcbGUgeVxsZSBZXCkg5ZKM5Y6f5p2h5bim6YCQ57O75pWw6KOB5Ymq44CC6L+e5YiG5pWw5Zyo6L+Z6YeM5LuF55So5LqO6YCJ5Y+W55+t5qC85Z+677yM5oiq6Led5LiO5p2h5bim5p2l6Ieq6LSf56uv54K55pa556iLICgxKeOAguWPr+mAieeahCAtLWZsb29yLXN1bSDkvJrni6znq4vph43nrpfmr4/kuKrplJrngrnnmoTmnIDnu4jpnZ7nqbrlpJbmnaHluKbngrnmlbDjgILlsI/mlbTmlbDmjqfliLbliIbliKvmoLjlr7nkuoYgMTQwNDAg5LiqIGZsb29yLXN1beOAgTUyMDAg5Liq6KOB5Ymq6K6h5pWw5ZKMIDUyMDAg5Liq5qC85p6a5Li+44CCCgojIyDkuInkuKrlrp7pmYXplJrngrnnmoTkuKXmoLzlrZDljLoKCuWPluacgOWQjuS4gOS4quepuuadoeW4pueahOS6jOi/m+WItuWwuuW6pu+8jOW5tuWujOaVtOWkjeafpeS4i+S4gOaho+adoeW4puOAguS7pCBLX3Ug5piv5LiL5LiA5qGj5bC65bqm44CC5Y6f6Lez5Yy655qE6K6k6K+B55WM5Li6ClxbCi1EX0FcbGVcRGVsdGFcbGUgLURfQStFX3UsXHFxdWFkCkVfdT0obV8wKzRLX3UpXjItNTJBLgpcXQrlnKjkuInkuKrplJrngrnkuIrvvIzkuIvkuIDmoaPmnaHluKbliIbliKvlj6rmnIkgMeOAgTEw44CBMSDkuKrmlbTmlbDngrnvvIzlhajpg6jkuI3mu6HotrMgKDEp44CCCgp8IOWOn+eUnyBRIOmUmueCuSB8IOepuuadoeW4piBLIOeahCBsb2cyIHwg5bey5aSN5p+l55qEIEtfdSDnmoQgbG9nMiB8IOS4i+S4gOaho+adoeW4pueCueaVsCB8IEVfdSDkvY3plb8gfAp8LS0tfC0tLTp8LS0tOnwtLS06fC0tLTp8CnwgMTE5ODQ0ODA5MSB8IDI0NDAyIHwgMjQ0MDMgfCAxIHwgOTc2MTcgfAp8IDIxMDQ3MjYyOTkgfCAyNDQwMyB8IDI0NDA0IHwgMTAgfCA5NzYxOCB8CnwgMzExNjU1NDQ1OSB8IDI0NDAyIHwgMjQ0MDMgfCAxIHwgOTc2MTcgfAoK5aSN6aqM5qOA5p+l5LqG5ZCE6LSf56uv54K55Yy65LiO5Y6f5Lit5aSuIEZhcmV5IOepuuWMuuS4peagvOWIhuemu+OAguato+W5s+ihoeerr+eCueWMheOAgeWFtuaJq+aPj+eql+WPo+WSjOivgeS5puWdh+S/neaMgeWOn+agt+OAguS4ieS4qumUmueCueWdh+aMieWOn+WdkOagh+mHjeW7uu+8jOmqjOivgeS4pOiMg+aVsOWPiuWFtuacieespuWPt+W3ruOAgeS4pOS4qiBoZWFkc+OAgeaZrumAmumrmOW6puOAgeWOnyBRIOeyvuehrui1i+WAvOWSjOWFqOmDqCA0MiDkuKrmg7DmgKfmtYvor5XvvJvljp/mnaXkuKTkuKrkuIPooYzlrp7nianmjqfliLbkuZ/ku43lj6/lpI3pqozjgILov5nph4zmsqHmnInlr7nmlrDlhoXnm7jkvY3mt7HluqbmiJbmlrnlkJHkvZzpop3lpJblgYforr7jgILkuInkuKrlm7rlrpogVSDnmoTlhbbkvZnot7PljLrku43mmK/mnInpmZDogIzlt6jlpKfnmoTmlbTmlbDljLrpl7TjgILmnKzor4Hkuablj6rmjpLpmaTmraTlpITnu5nlrprlrZDljLrvvIzlr7nljrvmjonlm7rlrprnu7TmlbDmiJbljLrpl7TnlYznmoTml6DnlYzmjqjlub/kuI3kvZznu5PorrrjgIIK
+# 固定 U 的负跳端点整数条带证书
+
+## 原方程与端点参数
+
+保持原来的 D=13 数据 B=3^92378、C=3^22610、A=(B-C)/2、S=(B+C)/2，以及 ab=A、dt=S。沿用两个原有有符号高斯乘积、普通高度、Q=5301533 的原行、两个 heads 和全部 42 个惰性检查。给定一个实际锚点的精确 U，记
+\[
+G=26(U+B),\quad D_A=(b-13a)^2,\quad
+M=b+13a,\quad N=t+13d .
+\]
+替代轴对的正和满足 \(M'^2+N'^2=G\)。它的负跳端点距离可以写成
+\[
+E=\Delta+D_A=M'^2-52A\ge0.
+\]
+所以 \(\Delta=-D_A\) 对应负轴刚好平衡；这里考察靠近这个几何端点的严格有限子区。
+
+正和必须为 2 模 4。负轴的 \(v_2(a)=0,4\) 在原高斯坐标分子中给出奇数；\(v_2(a)=2\) 给出模 128 总迹 58，违背 64-head 所需的 62。这里使用原来的奇数正轴迹恒等式 \(169d^2+(S/d)^2=26\bmod128\)。在剩余的 \(v_2(a)=1,3\) 情况下，负轴正和为 2 模 4；正轴因 S=1 模 4，且 d、t 都为奇数，也有 \(N'\equiv2\bmod4\)。这些论证不限制任一轴的 3-adic depth。
+
+令 \(m_0\) 为不小于 \(\sqrt{52A}\) 的最小 2 模 4 整数，令 \(n_0\) 为不大于 \(\sqrt{G-52A}\) 的最大 2 模 4 整数。任何原生候选都能唯一写成
+\[
+M'=m_0+4x,\qquad N'=n_0-4y,\qquad x,y\ge0 .
+\]
+令 \(D=(G-m_0^2-n_0^2)/8\)。它是整数，因为各正和平方为 4 模 32，G 为 8 模 32。代入精确平方和式得到带截距的等式
+\[
+m_0x-n_0y=D-2(x^2+y^2). \tag{1}
+\]
+
+## 无逐点扫描的必要条带
+
+固定非负整数 K。要覆盖 \(0\le x\le K\)，令
+\[
+Y=\left\lfloor
+\frac{n_0-\lceil\sqrt{G-(m_0+4K)^2}\rceil}{4}
+\right\rfloor .
+\]
+本包的所有 K 都满足根号量为正，且 Y 非负。由于平方和的 \(M'\) 增大时 \(N'\) 减小，整个区间中的真解都满足 \(0\le y\le Y\)。因此 (1) 给出必要条带
+\[
+L=D-2(K^2+Y^2)\ \le\ m_0x-n_0y\ \le\ D .
+\]
+条带为空即排除整个端点区。条带非空时，只对其中有限的精确系数点复查式 (1)。
+
+条带有两种独立计数方式。对给定整数阈值 e，满足 \(m_0x-n_0y\ge e\) 的候选 y 数是
+\[
+\max\!\left(0,\min\!\left(Y+1,
+1+\left\lfloor\frac{m_0x-e}{n_0}\right\rfloor\right)\right).
+\]
+两个截断点分别由 \(m_0x\ge e\) 和 \(m_0x\ge e+n_0Y\) 决定。中间一段只需一次 floor-sum。将阈值 L 的计数减去阈值 D+1 的计数，就得到完整条带点数。欧几里得递推先从 a、b 提出整商，然后在 0<=a,b<m 的约化情形，令 an+b=mn'+b'。按水平线计数给出
+\[
+\sum_{j=0}^{n-1}\left\lfloor\frac{aj+b}{m}\right\rfloor
+=\sum_{j=0}^{n'-1}\left\lfloor\frac{mj+b'}a\right\rfloor .
+\]
+若 n'=0 就直接结束。此递推也支持原始截距为负的情形。
+
+默认复验用同一条带的二维整数格枚举，以避免多次巨整数 floor-sum。取 \(m_0/n_0\) 的相邻有理逼近 \(p_0/q_0,p_1/q_1\)，其行列式绝对值为 1；得到格基
+\[
+(q_i,\ m_0q_i-n_0p_i),\qquad i=0,1
+\]
+于坐标 \((x,L_x)\)，其中 \(L_x=m_0x-n_0y\)。行列式绝对值恰为 \(n_0\)，因此完整生成 \(L_x\equiv m_0x\bmod n_0\) 的格。两系数的极值通过外接矩形四个角精确求得；再以 \(0\le y\le Y\) 和原条带逐系数裁剪。连分数在这里仅用于选取短格基，截距与条带来自负端点方程 (1)。可选的 --floor-sum 会独立重算每个锚点的最终非空外条带点数。小整数控制分别核对了 14040 个 floor-sum、5200 个裁剪计数和 5200 个格枚举。
+
+## 三个实际锚点的严格子区
+
+取最后一个空条带的二进制尺度，并完整复查下一档条带。令 K_u 是下一档尺度。原跳区的认证界为
+\[
+-D_A\le\Delta\le -D_A+E_u,\qquad
+E_u=(m_0+4K_u)^2-52A.
+\]
+在三个锚点上，下一档条带分别只有 1、10、1 个整数点，全部不满足 (1)。
+
+| 原生 Q 锚点 | 空条带 K 的 log2 | 已复查的 K_u 的 log2 | 下一档条带点数 | E_u 位长 |
+|---|---:|---:|---:|---:|
+| 1198448091 | 24402 | 24403 | 1 | 97617 |
+| 2104726299 | 24403 | 24404 | 10 | 97618 |
+| 3116554459 | 24402 | 24403 | 1 | 97617 |
+
+复验检查了各负端点区与原中央 Farey 空区严格分离。正平衡端点包、其扫描窗口和证书均保持原样。三个锚点均按原坐标重建，验证两范数及其有符号差、两个 heads、普通高度、原 Q 精确赋值和全部 42 个惰性测试；原来两个七行实物控制也仍可复验。这里没有对新内相位深度或方向作额外假设。三个固定 U 的其余跳区仍是有限而巨大的整数区间。本证书只排除此处给定子区，对去掉固定维数或区间界的无界推广不作结论。
