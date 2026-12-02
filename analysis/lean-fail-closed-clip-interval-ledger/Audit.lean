@@ -1,0 +1,32 @@
+import LedgerControls
+
+#print axioms ClipLedger.check_chain_iff
+#print axioms ClipLedger.chain_start_le_stop
+#print axioms ClipLedger.clip_bounds
+#print axioms ClipLedger.chain_ordered_disjoint
+#print axioms ClipLedger.chain_coverage
+#print axioms ClipLedger.chain_unique
+#print axioms ClipLedger.ordered_perm
+#print axioms ClipLedger.whole_check_iff
+#print axioms ClipLedger.coverage_sound
+#print axioms ClipLedger.coverage_end_unique
+#print axioms ClipLedger.whole_sound
+#print axioms ClipLedger.every_clip
+#print axioms ClipLedger.every_index_exactly_once
+#print axioms ClipLedger.Controls.ordered_full
+#print axioms ClipLedger.Controls.ordered_original
+#print axioms ClipLedger.Controls.ordered_prefix
+#print axioms ClipLedger.Controls.ordered_prefix_original
+#print axioms ClipLedger.Controls.full_accepted
+#print axioms ClipLedger.Controls.prefix_accepted_for_prefix
+#print axioms ClipLedger.Controls.prefix_coverage
+#print axioms ClipLedger.Controls.prefix_cannot_cover_full
+#print axioms ClipLedger.Controls.omission_rejected
+#print axioms ClipLedger.Controls.prefix_excludes_cut
+#print axioms ClipLedger.Controls.full_contains_cut
+#print axioms ClipLedger.Controls.stretched_geometry
+#print axioms ClipLedger.Controls.stretched_omission_rejected
+#print axioms ClipLedger.Controls.overlap_rejected
+#print axioms ClipLedger.Controls.gap_rejected
+#print axioms ClipLedger.Controls.empty_control
+#print axioms ClipLedger.Controls.duplicate_key_rejected
