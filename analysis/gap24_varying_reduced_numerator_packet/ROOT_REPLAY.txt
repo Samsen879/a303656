@@ -1,0 +1,5 @@
+s-pivot q=3675, Q=18375, D=65, k=7: gcd(k,q)=7 and Weil coefficient gcd 3 -> 21
+t-pivot q=4970, Q=24850, D=65, k=7: gcd(k,q)=7 and Weil coefficient gcd 2 -> 14
+PASS: mixed D=65 marks, both signs and phases, original harmonics and optional signs
+PASS: exact shared-pivot surd expansion, nonreduced control, both endpoint atoms
+PASS: both packet schedules save X^(1/120) before logarithms
