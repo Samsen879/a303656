@@ -1,0 +1,11 @@
+import BaselineNative
+
+#print axioms D13PrimeFloor.inherited_source_threshold
+#print axioms D13PrimeFloor.inherited_of_power_cover
+#print axioms D13PrimeFloor.inherited_of_candidate_block_floors
+#print axioms D13PrimeFloor.inherited32_kernel
+#print axioms D13PrimeFloor.inherited33_kernel
+#print axioms D13PrimeFloor.inherited35_kernel
+#print axioms D13PrimeFloor.inherited_for_original_candidate
+#print axioms D13PrimeFloor.inherited_omission_control
+#print axioms D13PrimeFloor.inherited_raw35_control
