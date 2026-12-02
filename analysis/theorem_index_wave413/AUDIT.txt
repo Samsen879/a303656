@@ -1,0 +1,166 @@
+A303656 theorem index | Wave 413 | Complete two-sided physical localization
+
+Verified #3076 at d124b1bc12e8955c6e9c625a02f187e5cd63c29a against
+frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+
+Scope
+  H=C X^(2/3), B=H/log log X, L=1+log X, v=X^beta with fixed
+  0<beta<1/87. For the original bulk a0<=Z-H, each phase
+  73 or 181 mod 216, and every real X/3<=Z<=X, the complete
+  signed smoothed nonzero spectrum with both signs together,
+  for any distinct eligible denominators D=pq with distinct
+  split primes p,q<=v, has bound
+    O_C,beta((H(1+log L)/L) sum_D 1/D).
+  The two literal physical endpoint profiles are the ones from
+  #2353. There is no completion-product cutoff on D here.
+  Clipped intervals, one frequency sign alone, the actual zero
+  harmonic, turning rows and the full pointwise Boolean theorem
+  remain outside the certificate.
+
+Exact zero corrections
+  Project k=ell*u for ell|D, r=D/ell, M=108r, with u nonzero.
+  Each projected class a keeps the original phase and survivor
+  gate. Its factor is
+    c_ell = mu(ell)*y(D)*P_D(A)*product_{p|ell}(R_p(A)/p).
+  The exact finite nonzero sum over both signs on that class is
+    (1/M) sum_{u!=0} hat(f_i)(u/M)*e(u*(x+a)/M)
+      = sum_{j=a mod M} f_i(x+j) - 2F_i/M.
+  The continuous periodization is absolutely convergent, and its
+  Fourier coefficients have genuine compact support. With
+  K_alpha original phase marks mod 108, exactly
+  K_alpha*product_{p|r} R_p(A) projected classes occur by CRT.
+  Consequently the negative subtracted mean, with factor c_ell,
+  is -mu(ell) times the same exact quantity at every projection:
+    2F_i*K_alpha*y(D)*P_D(A)*product_{p|D} R_p(A)/(108D).
+  The four signs (1,-1,-1,1) cancel at each endpoint separately
+  for each fixed row and D. If K_alpha or any root count vanishes,
+  the same identity applies. This cancellation concerns the four
+  corrections created by inversion. The original zero harmonic
+  remains a separate quantity. Both complete frequency signs
+  are needed for that physical inversion.
+
+Literal #2353 kernel and the physical tail
+  Use D_t(u)=t*sinc(tu)^2 and
+    J_lambda(u)=(2D_(16lambda)(u)-D_(8lambda)(u))*sinc(lambda*u)^8.
+  The first Fourier factor is a flat tent, equal to one on
+  [-8lambda,8lambda], linear to zero at ±16lambda. Convolve it
+  with the probability density of eight uniforms of width lambda,
+  supported on [-4lambda,4lambda]. This proves transform in [0,1],
+  exact plateau on [-4lambda,4lambda], and zero at and beyond
+  ±20lambda. Thus J_lambda has integral one. The disk convolution
+  f_i has integral 2F_i, which is the mean in inversion.
+
+  The displayed physical J_lambda gives pointwise absolute decay
+  lambda*(1+lambda|u|)^(-10), by using both squared sinc terms and
+  the eighth power. Integration yields a tail (1+lambda*w)^(-9).
+  For w=||x+j|-F_i|, the literal displacement satisfies
+    1+|m(j)-Y_i|/B <= (1+lambda_i*w)^2
+  by the linear and quadratic terms of the exact lambda_i. The
+  physical tail is therefore bounded by (1+d_i/B)^(-9/2).
+  The two closed disks give the literal indicator of
+  Z<m(j)<=Z+H. This explicitly includes upper equality and
+  excludes lower equality. Each exact atom is already covered by
+  the constant-sized tail in its corresponding convolution
+  comparison. No extra harmonic or atom charge is introduced.
+
+Surviving fixed-resultant estimate
+  A selected row and shift map injectively to the ordered signed
+  pairs representing m and m+24. The inverse half sum/difference
+  recovers the original scaled top and shifted bottom. Only after
+  this selection may the phase be dropped in a positive count.
+  Each surviving split prime divides exactly one norm since it
+  does not divide 24. For assignment r=ab and m=m0+r*u, the
+  two primitive forms are b*u+m0/a and a*u+(m0+24)/b. Their
+  resultant is 24, the product discriminant is 24^2 and its
+  coefficient height is O(r). At primes dividing 24r the product
+  has one root; elsewhere it has two. In particular there is
+  no fixed prime divisor. Inserting the assigned primes into
+  r_2 costs at most 4 from the split Euler factors.
+
+  The true surviving modulus satisfies r<=v^2=X^(2beta).
+  Uniform Corollary 3 uses height x0 comparable to X/r,
+  x0/r>>X^(1-4beta), and length at least B/r, whose ratio to
+  (X/r)^(1/4) is at least a constant times
+  X^(5/12-3beta/2)/log log X. Choose the short exponent 1/4.
+  The two harmonic factors are O(log X) each, canceling the
+  two-root sieve factor. A physical interval of length Y>=B
+  therefore costs O(Y/r). This applies also to r=1. Longer
+  comparable intervals can be split into intervals shorter than
+  their starting heights.
+
+  The literal window costs O(H/r). Summing the endpoint tails
+  out to X/100 costs O(B/r) using widths 2^j B and kernel
+  2^(-9j/2). Beyond X/100, the ungated divisor estimate costs
+  O(X^(1+epsilon)(B/X)^(9/2)), since the remote dyadic sum
+  converges; at epsilon=1/8 this is O(X^(-3/8)/(log log X)^(9/2)).
+  A possible norm zero contributes a bounded tail. Both remote
+  terms fit O(B/r) uniformly throughout the true surviving range.
+  The signed optional coefficient bound from #3032/#3071 is
+  O((1+log L)/L) per native row, and the omitted-prime absolute
+  cost is O(r/D). After exact cancellation this yields the
+  claimed H(1+log L)/(L D) per denominator.
+
+One q-dyad and the log-wide constants
+  Let q lie in [X^b,2X^b) with fixed 0<b<beta. For
+  P0=exp((log L)^3) and p in [P0,P0^(1+delta)], delta>0 fixed,
+  the two ranges are eventually disjoint and both primes are
+  individually <=v. The q reciprocal mass is asymptotic to
+  log(2)/(2b log X) by fixed-modulus PNT and partial summation.
+  Split Mertens gives p reciprocal mass approaching
+  log(1+delta)/2. Multiplying gives distinct-D mass asymptotic
+  to log(1+delta)*log(2)/(4b log X). This now yields
+  O(H(1+log L)/L^2) for the complete joint spectrum.
+
+  With all eligible p<=v in that one q-dyad, write T for the
+  total eligible prime reciprocal sum, U for the q reciprocal
+  sum, and V for the q reciprocal square sum. For distinct
+  unordered products the exact mass is TU-(U^2+V)/2, removing
+  the diagonal and the duplicate off-diagonal products inside
+  the dyad. Since T=(1/2)log log v+O(1), the leading mass is
+  log(2)*log log v/(4b log X). This gives
+  O(H(1+log L)^2/L^2)=o(H/log v). No conclusion of the same
+  order is taken for an arbitrary union of q-dyads.
+
+Independent native control and source integrity
+  Distinct pair (5,13), primitive top (s,2), and initial bottom
+  (s-3,2), with s=1 mod 216 and mod 5, s=4 mod 13 and s near
+  2^400. In both phases the actual root counts are (2,3), and
+  there are 2,4,6,12 classes at survivors 1,5,13,65. At each
+  separate endpoint the four exact means are nonzero and equal
+  up to Mobius signs. Dropping the fourth leaves a nonzero mean.
+  The finite projected phases were matched mode by mode for
+  both signs, and both physical equality atoms were checked.
+  Divided forms were checked at each literal atom for every
+  survivor. Exact outward log bounds realize the original
+  relation B=H/log log X at some real Z<X<3Z.
+
+  A separate numerical control integrates the physical sinc kernel
+  directly over the rational lattice intervals, using ordinary
+  floating elementary evaluations and analytical Simpson/tail
+  error bounds. At all four endpoints the result agrees with the
+  independently evaluated finite complete spectrum. Under unit
+  common row factor, the packet values are approximately
+  +2.198482060385 in phase 73 and -1.367300089973 in phase 181.
+  The exact CRT, canceling means and atom checks do not depend
+  on these numerical evaluations.
+
+  #3076 analysis/gap24_both_signs_full_spectrum_localization
+    PROOF.md SHA-256 bc6238147cc589568e781b1c7fd2804163c1283027cde2e95ed8a838aaca3c8e
+    replay.py SHA-256 5f948ee561e1c49970f2d8c92cac8426396c071fbf532f6dad52bcd49906e1e0
+    exact producer stdout SHA-256 57dce44442c4bc98916f1705f3b882ee34d216110fe3b3b3b9e42706e4d60067
+  Cold producer stdout matches byte for byte. All source manifest
+  hashes passed. Independent replay:
+    python3 -I -B wave413-input/independent.py
+  #2353 a1b996637cd56b0de19fe82d7cece9bebefa1d55
+    immutable README SHA-256 d105349bff68e429921e9b80c168f30294d365436fcd8c2bd898b59c3f032c2a
+  #3071 4e0f7d6ceb5ba49deac66dca6392199f9cbab2d1 (Wave 412)
+  #3039 ac0d2d706367cb8e181bb64ebb42244d54df0749 (fixed resultant)
+  #3032 a963c7a587165003ef1a90d2931259d1d5b2578d (signed Brun)
+  #3029 a5c7544a5d0cf779ea6e2ae7da4ba677259ac7d8 (exact phase projection)
+  Nair-Tenenbaum, Corollary 3:
+    https://tenenb.perso.math.cnrs.fr/PPP/ShortSums.pdf#page=7
+  Williams, Mertens in arithmetic progressions:
+    https://www.sciencedirect.com/science/article/pii/0022314X74900328
+  Fixed-modulus PNT: https://kskedlaya.org/ant/chapter-5.html
+  Historic priority pins #367, #356, #693 and #765 through #774
+  and the explicit-onset frontier are unchanged.
