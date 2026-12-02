@@ -1,0 +1,15 @@
+D13 seven rows: v3(a)=0, v3(d)=19486; all 49 exact cells, 42 inert tests and both norms PASS
+D13 seven rows: v3(a)=22610, v3(d)=21179; all 49 exact cells, 42 inert tests and both norms PASS
+{"status": "PROVED_ORIGINAL_D13_SEVEN", "minus_phase": 0, "plus_phase": 19486, "all_49_exact_valuations": [[1, 0, 1, 0, 1, 0, 1], [0, 1, 1, 0, 0, 1, 1], [1, 1, 0, 0, 1, 1, 0], [0, 0, 0, 1, 1, 1, 1], [1, 0, 1, 1, 0, 1, 0], [0, 1, 1, 1, 1, 0, 0], [1, 1, 0, 1, 0, 0, 1]], "all_42_inert": true, "z": [3, -2], "both_original_norms": true, "heads": [27, 2], "ordinary_height": true, "U_mod_2_32": 1694572635, "floor_1e18_n_over_H": 1975165424043182580, "U_hex_sha256": "484b230801f38866727421baad031c45c6cd2df93d028325244f9c6b20de3adf"}
+{"status": "PROVED_ORIGINAL_D13_SEVEN", "minus_phase": 22610, "plus_phase": 21179, "all_49_exact_valuations": [[1, 0, 1, 0, 1, 0, 1], [0, 1, 1, 0, 0, 1, 1], [1, 1, 0, 0, 1, 1, 0], [0, 0, 0, 1, 1, 1, 1], [1, 0, 1, 1, 0, 1, 0], [0, 1, 1, 1, 1, 0, 0], [1, 1, 0, 1, 0, 0, 1]], "all_42_inert": true, "z": [3, -2], "both_original_norms": true, "heads": [27, 2], "ordinary_height": true, "U_mod_2_32": 337744603, "floor_1e18_n_over_H": 1962447964874440035, "U_hex_sha256": "5c52d5d29f916e42b0380f4663e05027505869de21eb0dc2dd2f8259081ede3f"}
+ORIGIN_CONTROL 42623835 (5501, 956353, 5301533) (27, 2) 42 inert and both signed norms height False
+AUTHENTICATED_SPLIT 29 (1326817, 1175) 52ccf2db4140d6dd446cbc32570c0ec547e99611f25cefff1115fb90e4e27a3e 7fb505f99d3bcce1867e71354f023ad13a625d0199fa542b433e3e4ad9b15746
+CONTROLS [(1694572635, '484b230801f38866727421baad031c45c6cd2df93d028325244f9c6b20de3adf'), (337744603, '5c52d5d29f916e42b0380f4663e05027505869de21eb0dc2dd2f8259081ede3f')] (42623835, False, (5501, 956353, 5301533)) (3486667867, False, (956353, 5301533)) 29314ee53e5eb352622b09a5f0bcdd9a84008963560b7373d548933401593f6b
+CHART_CONTROLS (36720, 334)
+TWO_CIRCLE (1198448091, False, 146419, (2, 11))
+MIDDLE (1198448091, True, 146419, True, (97616, 97618), (73206, 73210), ('e6e4583f459fdc4f0770a4fd157201426457e7d344320c6374d5bc5f772b4294', 'e14d495064c292042b8f6f046edab8f93c270caf46f3ff0edbd26eca72b67a23'), '8cbcaa47057a02e46509872979617611dcbca8a55e7eeb038bb53e5e1e386f6b')
+TWO_CIRCLE (2104726299, False, 146419, (2, 11))
+MIDDLE (2104726299, True, 146419, True, (97616, 97616), (73206, 73210), ('7adc87dd746e1326fc96e9413b6678b971fcea3ef1ab26675aba9b76a65e32df', '83bb320501b2c06ba94e9452ba3d211031a51312bc6cf7bf2417a78e286df274'), 'bf4b18241806e3e50b20a08d632123e9cba87916f599725f5dc13185f969413b')
+TWO_CIRCLE (3116554459, False, 146419, (10, 6))
+MIDDLE (3116554459, True, 146419, True, (97616, 97616), (73206, 73210), ('4d8512c0d92d4f28c1e45733e6a7dd2b6832c983bb126ec705ac9c892c907eb1', 'a06945fa2b8e21033d12f31ff88b8d04723ba7582ba7b48b39089066a80ea4d2'), '956bfb716ddff64f58617e42e866b18b9f1937c4be59a4a730622f22603974db')
+MIDDLE_LEDGER cedf90528669eec02f627b3fd5e0e1a6d877eebaf579a77b04be9752c6a0ef5a 0d384bdc93fc39002d2338a48ff61c3dc0566d83b560020f8c1c7fed304d7315
