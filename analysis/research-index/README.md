@@ -1,5 +1,14 @@
 # A303656 Codex 审计索引
 
+## Wave 353 | independent replays
+
+- #2803: Lean common-base lattice equivalence and native true/false projected points, 55 declarations.
+- #2804: exactly 1,059 pinned receipts close original j10 (193,1); omission at split 530 reopens, four nonempty left at this historical release.
+- #2805: sharp full and distinct third-moment order on both original windows plus mod-9 upper conditioning, no limiting coefficient.
+
+[Audit and replay](wave-353/README.md) · [Dependencies](followup-dependencies-353.json)
+
+
 ## Wave 352 | independent replays
 
 - #2800: signed common-base norm lookup with exact lattice and deterministic work bounds; no bulk asymptotic.

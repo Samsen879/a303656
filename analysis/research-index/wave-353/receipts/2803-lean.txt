@@ -1,0 +1,82 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Geometry.lean: OK
+RankOne.lean: OK
+Filtered.lean: OK
+Basis.lean: OK
+Pivot.lean: OK
+Chart.lean: OK
+Lattice.lean: OK
+Companion.lean: OK
+Transfer.lean: OK
+Projected.lean: OK
+Controls.lean: OK
+Replay.lean: OK
+Audit.lean: OK
+README.md: OK
+REUSED-2797.sha256: OK
+lean-toolchain: OK
+replay.sh: OK
+Geometry.lean: OK
+RankOne.lean: OK
+Filtered.lean: OK
+Basis.lean: OK
+Pivot.lean: OK
+Chart.lean: OK
+'CommonProjection.lattice_mod' depends on axioms: [propext]
+'CommonProjection.project_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.project_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.project_unproject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.unproject_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.unproject_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.project_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.project_image_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.project_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.project_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.project_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.image_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.image_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.projection_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.inverse_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.rho_class_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.lattice_iff_rho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.base_projects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.base_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.recover_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.from_to_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.to_from_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.shear_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.shear_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.shear_rho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.shear_unproject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.shear_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.shear_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.companion_is_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.numerator_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.shifted_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.shifted_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.parameters_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.circle_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.circle_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.chart_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.chart_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.cut_rho_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.collect_restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.restore_collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.from_to_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.to_from_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.toOld_full_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.Controls.native_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.Controls.native_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.Controls.native_false_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.Controls.native_rho_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.Controls.native_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonProjection.Controls.native_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Basis.vector_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Basis.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Pivot.full_of_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.rebuild_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.norm_dot_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.floor_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS native n=102 reconstructs both shift-28 labels with a=-18 and b=30
+PASS (30,50) lifts and (30,-50) fails the lattice class on the same circle
+PASS shifted companion preserves the inverse and full signed parity
