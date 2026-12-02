@@ -1,0 +1,231 @@
+"""Single streaming receipt fold over eight immutable original (1,17) slices."""
+from hashlib import sha256
+from math import gcd
+from pathlib import Path
+from runpy import run_path
+from zipfile import ZipFile
+
+HERE=Path(__file__).resolve()
+assert sha256(HERE.with_name("sign17.py").read_bytes()).hexdigest()==(
+    "918d85ad53cc2ac5fb9c0b77933c95bffa73366aaae10522b91f0ea0843fb056")
+P=run_path(str(HERE.with_name("sign17.py")))
+canonical,decode,sha=(P[key] for key in ("canonical","decode","sha"))
+START=5360
+SEAM="15ff7038e795010eb6ec7237ab26f1b1842c599064dea2c7207cc16507f98b15"
+AUDIT="9c80e2debfaa64c2d63d396d932ecc2d35b3b9849c144c178e1fa65b998b03eb"
+PINS={
+ "prior":("54fe66eb9048515bbac772400c9e99f2a5c01e3a8063b360484214b2690beb76",
+          "5b85406a983edb7b9f10d803687e193524f2019e91d297daf872ca5aeef24f95"),
+ "second":("c21ab37df327e94c4cf96954893d7c135ff7d7b14c841c0f446e7a28beb354e9",
+           "6ff04fde950745938cd6612b8390a05f84964df3da513a703901a0ca105d6cb2"),
+ "third":("dada96fc56e315f3b5f30ab61ff264f88fc3478769f28cd3d32f655b3539c316",
+          "06882cbe34eabca0f1462ad70fda1637eef91b24ec071d63e19611dfbdc8f75b"),
+ "fourth":("af2a059f8081094fe9f4c6e418f00639287e5f469d49193a844495b71c9449cc",
+           "3b7779dd41fb37e4698ba9f25fd64dccedfd009dc780b256f08b8e0cc79c735c"),
+ "fifth":("e697665f32bc81d7a4db773e9552aac9dc22d658085c62dae411f926f180cb30",
+          "41db70276ea96f601642e8aa1a1671db3bd7507e968b7b3e52c1e445448b044c"),
+}
+THIRD,CERT=PINS["fifth"]
+ADJACENT="9457070cf84674a690951d534f14456a055c1cfb8e9bb75b03e5bf61b79f8ca0"
+SLICES={
+ "prior":(("evidence",0,960),),
+ "second":(("evidence/main",960,1000),("evidence/main",1000,1040),("evidence/main",1040,2336)),
+ "third":(("evidence/tail",2336,2400),("evidence/next",2400,3440)),
+ "fourth":(("evidence",3440,4800),),
+ "fifth":(("evidence",4800,5360),),
+}
+
+
+def digest(source):
+    h=sha256()
+    while data:=source.read(1<<16):
+        h.update(data)
+    return h.hexdigest()
+
+
+def file_sha(path):
+    with path.open("rb") as source:
+        return digest(source)
+
+
+def member(folder,i):
+    return f"{folder}/clips/whole-1-17-{i:05d}.json"
+
+
+def anchor(raw,q,name):
+    return {k:q[k] for k in ("clip","index","u","e")} | dict(member=name,receipt_file_sha256=sha(raw))
+
+
+def cold_helpers(z):
+    source=z.read("audit_sign17.py")
+    assert sha(source)==AUDIT
+    scope={"__name__":"trusted_original_sign_audit",
+           "__file__":str(HERE.with_name("audit_sign17.py"))}
+    exec(compile(source,"<pinned original signed audit>", "exec"),scope)
+    return scope
+
+
+def prefix(route,base,block):
+    row=base["whole_windows"][0]
+    assert (route["route"],route["physical"],route["native"],route["prefix_visits"])==(
+        base["route"],row["physical"],row["native"],row["visits"][0])
+    assert sha(format(block,"x").encode())==route["stock31_sha256"]
+    tags=dict(route["tags"])
+    assert tags and len(tags)==len(route["tags"]) and all(0<=x<323 and v==32 for x,v in tags.items())
+    all_gates=dict(route["gate_data"])
+    assert len(all_gates)==len(route["gate_data"])
+    assert all(rs==sorted(set(rs)) and all(0<=r<p for r in rs) for p,rs in all_gates.items())
+    assert set(row["order"]) | {7,11,13,17,19} <= all_gates.keys()
+    gates={p:set(all_gates[p]) for p in (7,11,13,17,19)}
+    a,b,n=row["native"]
+    word=P["WORD"]
+    starts=[x for x in range(word) if x%323 in tags and all((a+b*x)%p in rs for p,rs in gates.items())]
+    assert len(starts)==route["starts"]==2304 and sha(canonical(starts))==route["starts_sha256"]
+    assert sum(1+(n-1-x)//word for x in starts)==route["prefix_visits"]
+    return starts
+
+
+def check(a):
+    assert file_sha(a.sample)==P["SAMPLE"]
+    assert file_sha(HERE.with_name("native_compare.py"))==P["COMPARE"]
+    with ZipFile(a.sample) as sample:
+        sample_plan=sample.read("evidence/plan.json")
+    canonical_base=P["build_plan"](a.rank.read_bytes(),sample_plan,a.ledger.read_bytes())
+    row=canonical_base["whole_windows"][0]
+    assert P["named_bounds"](row,16000)["positions"]==213650946234
+    word=P["WORD"]
+    stride=canonical_base["route"]["exponent_stride"]
+    ledger=decode(a.ledger.read_bytes())["after"]
+    fold_hash=sha256()
+    pieces=[]
+    manifests={}
+    sources={}
+    product=1
+    count=total=0
+    packed=[]
+    previous=None
+    for label,slices in SLICES.items():
+        path=getattr(a,label)
+        ah,ch=PINS[label]
+        assert file_sha(path)==ah
+        with ZipFile(path) as z:
+            cert_raw=z.read("range_certificate.json")
+            assert sha(cert_raw)==ch
+            cert=decode(cert_raw)
+            manifest=z.read("SHA256SUMS")
+            manifests[label]=sha(manifest)
+            pairs=[x.split("  ",1) for x in manifest.decode().splitlines()]
+            sums={name:pin for pin,name in pairs}
+            assert len(sums)==len(pairs) and sorted(z.namelist())==sorted([*sums,"SHA256SUMS"])
+            required={member(folder,i) for folder,lo,hi in slices for i in range(lo,hi)}
+            aliases={member("evidence_probe/main",i):member("evidence/main",i)
+                     for i in range(960,1000)} if label=="second" else {}
+            receipt_names={n for n in sums if n.rsplit("/",1)[-1].startswith("whole-")}
+            assert receipt_names==required|aliases.keys()
+            assert all(sums[src]==sums[dst] for src,dst in aliases.items())
+            for name,pin in sums.items():
+                if name not in required:
+                    with z.open(name) as asset:
+                        assert digest(asset)==pin
+            for name,path in (("rank.json",a.rank),("sampled_harness.zip",a.sample),
+                              ("baseline_ledger.json",a.ledger)):
+                if name in sums:
+                    assert sums[name]==file_sha(path)
+            if label=="prior":
+                assert sha(z.read("sign17.py"))==file_sha(HERE.with_name("sign17.py"))
+                helper=cold_helpers(z)
+                stock,route=(decode(z.read(f"evidence/{k}.json")) for k in ("stocks","signed_route"))
+                block=helper["verify_stock"](stock,canonical_base["stock_blocks"])[31]
+                starts=prefix(route,canonical_base,block)
+            elif label in ("fourth","fifth"):
+                assert [decode(z.read(f"evidence/{k}.json")) for k in ("stocks","signed_route")]==[stock,route]
+            if label=="fifth":
+                raw_seam=z.read("seam_index.json")
+                assert sha(raw_seam)==SEAM
+            sources[label]=dict(archive_sha256=ah,certificate_sha256=ch)
+            archive_terms,archive_product=0,1
+            archive_fold=sha256()
+            for folder,lo,hi in slices:
+                assert lo==count<hi
+                raw_plan=z.read(f"{folder}/plan.json")
+                covered_plan=decode(raw_plan)
+                ph=sha(raw_plan)
+                for k in ("whole_windows","stock_blocks","route","anchors","literal_control","phase","rank_sha256","engine_source_sha256"):
+                    assert covered_plan[k]==canonical_base[k]
+                if count==0:
+                    assert covered_plan==canonical_base
+                plan_span=[a for a,b in covered_plan["clip_ranges"] if a<=lo and hi<=b]
+                assert len(plan_span)==1
+                terms=0
+                commitment=sha256()
+                for i in range(lo,hi):
+                    name=member(folder,i)
+                    raw=z.read(name)
+                    rn=sha(raw)
+                    assert rn==sums[name]
+                    box=decode(raw)
+                    q=box["receipt"]
+                    assert box["sha256"]==sha(canonical(q))
+                    t,v=helper["verify_receipt"](row,covered_plan,ph,block,q,i)
+                    l,u=q["index"]
+                    visits=words=0
+                    for s in starts:
+                        j=l+(s-l)%word
+                        if j<=u:
+                            hits=1+(u-j)//word
+                            visits+=hits
+                            words+=(hits+255)//256
+                    assert (visits,words)==(q["visits"][0],q["visits"][3])
+                    if previous:
+                        assert previous["index"][1]+1==l and previous["e"][1]+stride==q["e"][0]
+                    previous=q
+                    if q["packed_reference"]:
+                        packed.append(i)
+                    terms+=t
+                    archive_product=archive_product*v%block
+                    token=bytes.fromhex(rn)
+                    commitment.update(token)
+                    archive_fold.update(token)
+                    fold_hash.update(token)
+                    if i==lo:
+                        first=anchor(raw,q,name)
+                pieces.append(dict(archive=label,range=[lo,hi],plan_sha256=ph,terminal=terms,
+                                   receipts_sha256=commitment.hexdigest(),first=first,last=anchor(raw,q,name)))
+                archive_terms+=terms
+                count=hi
+            total+=archive_terms
+            product=product*archive_product%block
+            assert (cert["key"],cert["phase"],cert["sealed_ranges"],cert["verified_clips"],
+                    cert["verified_terminal"],cert["packed_reference_clips"],cert["last_included"],
+                    cert["covered_product"],cert["covered_product_gcd"],cert["per_mask_products"])==(
+                        [1,17],10,[[0,count]],count,total,packed,P["named_bounds"](row,count-1),
+                        format(product,"x"),format(gcd(product,block),"x"),[[32,total,format(product,"x")]])
+            assert (cert["whole_status"],cert["whole_gcd"],cert["whole_clips"],cert["whole_excluded"],
+                    cert["whole_missing_ranges"],cert["route"],cert["j10_ledger"],cert["omitted_control_clip"])==(
+                        "open",None,16001,False,[[count,16001]],canonical_base["route"],ledger,None)
+            if label in ("prior","second","fourth","fifth"):
+                stage={"prior":cert,"second":cert.get("main"),"fourth":cert.get("stage"),"fifth":cert.get("stage")}[label]
+                assert archive_fold.hexdigest()==stage["receipts_sha256"]
+                assert archive_terms==stage["verified_terminal"]
+                if label in ("fourth","fifth"):
+                    assert stage["covered_product"]==format(archive_product,"x")
+        # The ZIP closes here. Only its summaries survive to the following archive.
+    assert (count,total,ph)==(START,937281189,ADJACENT)
+    assert cert["stage"]["packed_reference_clips"]==[4800,5359]
+    assert cert["stage"]["end_control"]["receipt_sha256"]==pieces[-1]["last"]["receipt_file_sha256"]
+    measured=cert["stage"]["metrics"]["batch_us"]
+    assert len(measured)==70 and cert["stage"]["metrics"]["max_batch_us"]==max(measured)
+    assert cert["stage"]["metrics"]["stop"]=="finished"
+    indexed=decode(raw_seam)
+    compare_sources={key:src for key,src in sources.items() if key!="fifth"}
+    compare_sources["current"]={"certificate_sha256":CERT}
+    assert indexed==dict(key=[1,17],range=[0,START],stock31_sha256=route["stock31_sha256"],
+                         exponent_stride=stride,sources=compare_sources,
+                         segments=[p|{"archive":"current" if p["archive"]=="fifth" else p["archive"]} for p in pieces])
+    report=dict(archive_sha256=THIRD,certificate_sha256=CERT,range=[0,START],terminal=total,
+                sources=sources,manifests_sha256=manifests,authenticated_plans=pieces,
+                ordered_receipts_sha256=fold_hash.hexdigest(),seam_index_sha256=SEAM,
+                stock31_sha256=route["stock31_sha256"],method="sequential ZIP and receipt fold",
+                measured=dict(batches=len(measured),max_batch_us=max(measured),
+                              timings_sha256=sha(canonical(measured)),clip_range=[4800,5360]))
+    return cert,covered_plan,stock,route,report
