@@ -1,0 +1,26 @@
+[
+  {
+    "number": 2704,
+    "head_sha": "9742e40495cdebf8fd8c3569e4ed6daa804570b5",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Both root strict scalers passed, safe 53.4178578502167097% and physical 53.4068352042085318%. Preserves unequal actual phase masses and the genuine nonzero rounding cross-term, exact denominator/endpoints, full Q and literal labels. Stronger later bounds stay valid. Frozen-base draft.",
+    "title": "Apply the original mod-8 conditional bulk payment at the 79-million onset"
+  },
+  {
+    "number": 2711,
+    "head_sha": "e0c65889a11fb6b9607a5a1c7978412f5f9f3c7e",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Eliminates 138 additional signed fixed-U low-s intervals while retaining the original height and endpoint atom controls. The j16 packed bitmaps are compared to an independent C++ enumerator. Both full receipts were byte-identical on root cold replay. Broader ledger: 1,035 intervals still open.",
+    "title": "Close D13 qp3 phases j=16 and j=17 by exact index-class union"
+  },
+  {
+    "number": 2710,
+    "head_sha": "1f7965b81a53d467d4b0ba72e9b7024e4fd08fed",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Self-contained proof of limsup log(max(1,a(N))) log log N / log N = log 2. A split-prime product plus each of the two literal 28 shifts supplies the lower construction; a uniform divisor bound over all original shifts gives a matching upper bound. The elementary Gaussian lattice argument is not a prime-number-theorem assumption. Root replay checks 4096 explicit original witnesses and complete small-input witness sets. This describes the largest counts along a sparse subsequence, not pointwise positivity or prevalence.",
+    "title": "Prove the maximal-order constant of the ordinary A303656 witness count"
+  }
+]

@@ -1,5 +1,14 @@
 # A303656 Codex 审计索引
 
+## Wave 339 | independent replays
+
+- #2704: exact unequal mod-8 phase overlap and strict 53.4178578502167097% safe cap at the original 79-million onset.
+- #2711: j=16 and j=17 completely rechecked; 1,035 other low-s qp3 signed intervals remained at this frontier.
+- #2710: exact log 2 maximal-order constant proved, independent check of the 4,096 explicit witness construction. Not pointwise positivity.
+
+[Audit and replay](wave-339/README.md) · [Dependencies](followup-dependencies-339.json)
+
+
 ## Wave 338 | independent replays
 
 - #2685: zero remains in the exact signed low-qp2 fixed-U ledger after 48 native windows; not all D13.

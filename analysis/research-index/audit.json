@@ -11984,6 +11984,33 @@
           "kind": "native-row"
         }
       ]
+    },
+    {
+      "wave": 339,
+      "manifest": "wave-339/manifest.json",
+      "source_map": "wave-339/indices/antecedent-pins.json",
+      "verified": [
+        2704,
+        2711,
+        2710
+      ],
+      "release_side_followups": [
+        {
+          "from": 2704,
+          "to": 2694,
+          "kind": "same-onset-mod8-refinement"
+        },
+        {
+          "from": 2711,
+          "to": 2705,
+          "kind": "additional-exact-signed-phases"
+        },
+        {
+          "from": 2710,
+          "to": 2707,
+          "kind": "separate-full-maximal-order-theorem"
+        }
+      ]
     }
   ]
 }

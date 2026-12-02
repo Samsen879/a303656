@@ -1,0 +1,51 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+ClockLift.lean: OK
+ClockTower.lean: OK
+ValuationShells.lean: OK
+PeriodicCounts.lean: OK
+RootFiberTruncation.lean: OK
+MovingOffset.lean: OK
+H91.lean: OK
+LocalObstruction.lean: OK
+Inert.lean: OK
+OddValuation.lean: OK
+ClockPower.lean: OK
+QuadraticClockLift.lean: OK
+NativeH91.lean: OK
+Native727.lean: OK
+Native727Counts.lean: OK
+Native727Audit.lean: OK
+Native727Replay.lean: OK
+README.md: OK
+replay.sh: OK
+'A303656.Native727.nativeState' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native727.scaledNative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native727.nativePositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native727.prime727' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native727.residueCorrect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native727.strideSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native727.slopeResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native727.firstTwoDigits' does not depend on any axioms
+'A303656.Native727.root0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native727.root1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native727.root2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native727.normalizedResidues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native727.denominatorUnit' does not depend on any axioms
+'A303656.Native727.capExactThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native727.literalAddresses' does not depend on any axioms
+'A303656.Native727.completeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native727.nativeTolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native727.exactCapWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native727.firstPeriodMaskCertified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native727.exactCanonicalPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native727.exactCanonicalCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native727.endpointCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native727.exactFirstTwoSamples' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fixed native row j = 99, n = 581 + 550341792*k
+Lift digits = 21, 169, cap index = 122884, cap native n = 67628200768709
+25*V residue quotients at the three witnesses = (404, (274, 223))
+First block k in [0,528529)
+Exact valuation one / two / cap = 527802 / 726 / 1
+True odd count = 527803
+Odd counts ending at k = 122884 and k = 122885 = (122715, 122716)
+PASS native 727 finite counts and truncation bound, kernel axiom audit, and executable controls
