@@ -1,0 +1,20 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Pinned upstream sources checked, including identical stock data and common gate definitions
+Pinned p2 certificate data reproduced byte for byte
+'D13StockSource.forced_prime_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13StockSource.prime_of_two_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13StockSource.prime_of_trial_cover' depends on axioms: [propext, Quot.sound]
+'D13StockSource.archived_p2_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13StockSource.changed_p2_residue_rejected' does not depend on any axioms
+'D13StockSource.complementary_allocation_iff' depends on axioms: [propext, Quot.sound]
+'D13StockSource.p2_row_separation' depends on axioms: [propext]
+'D13StockSource.native_row_before_p2_root' depends on axioms: [propext, Quot.sound]
+'D13StockSource.native_row_avoids_p2' depends on axioms: [propext, Quot.sound]
+'D13StockSource.native_row_coprime_p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13StockSource.reduced_stock_of_source_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13StockSource.native_stock_iff_complement_allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13StockSource.native_stock_from_known_part_and_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13StockSource.native_stock_from_candidate_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13StockSource.physical_cut_without_row_control' depends on axioms: [propext]
+'D13StockSource.original_first_row_control' does not depend on any axioms
+Lean 4.28.0 verified 16 declaration axiom checks
