@@ -1,6 +1,6 @@
 # Exact source assembly
 
-Obtain and assemble the [pinned #2933 source](https://github.com/Samsen879/a303656/tree/e7b7ee868cf39c9e11a409b7293096ff95d4d521/analysis/class8-signed-parity-compare-onset-116355) according to
+Obtain and assemble the [pinned #2933 source](https://github.com/Samsen879/a303656/tree/e7b7ee868cf39c9e11a409b7293096ff95d4d521/analysis/class8-signed-parity-comparator-onset-116355) according to
 that increment's README. Then use its exact assembled directory:
 
 ```sh
