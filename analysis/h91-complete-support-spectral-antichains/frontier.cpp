@@ -1,1 +1,78 @@
-I2luY2x1ZGUgPGFycmF5PgojaW5jbHVkZSA8Y2Fzc2VydD4KI2luY2x1ZGUgPGdtcHh4Lmg+CiNpbmNsdWRlIDxpb3N0cmVhbT4KI2luY2x1ZGUgPHN0cmluZz4KI2luY2x1ZGUgPHZlY3Rvcj4KdXNpbmcgWj1tcHpfY2xhc3M7CnVzaW5nIFI9c3RkOjphcnJheTxaLDI+OwoKY29uc3QgWiBFKCI0MTcyNzU5MDI1NTk5NDE1MjM5NTk3NDg5NjYyNzU3NDg3NzYyNzMzNDkwMjEyODI2NzYxMTkyODEwMDMxMjAwNjk3MjQxOTE3MTY0NDE0NTYyNDM0MjExMTA1NDEyNDY5NzQ3MDg0MDU2MDg0NzA4MTQ2NzEwMjg2OTUzMzk4NTExOTYxNzU2Mzk1MzI5NDY4MTA5MzA0ODU1NTIyMDM3MzI0NzYzNjQyNjI4OTIwODA5MTI5MzMxMjI1MjQ2OTcyNjQ2NjcxNzk4NDUzMDEzNTEyNDQyMDE4NDkxOTQwNjc4NjExMiIpOwpjb25zdCBaIFMoIjEzNTU3MjQ5MjQzODM1MTAyNjU0OTYyODgxMzY1NjMyNzQxMzk3MzI4OTc1MDEwMDQxNzYyMDcwNzE0MjAwNjExOTg0OTA2MTY5MzgzMzQ5MDk0OTU2OTAyNjU3Nzc2MDQ0NDE2NDYzMTU0MTcwMjU1Mzg5OTgwMDE3MzQwMTYyOTE2MDE4NjMxMjQ2NjU4NjkyNjk0MDA1MzEwNzcxNzE5Njk3MTU5Mzg1NjUyNzA2NDQ3NDI3MzA1NDM3NjA4NDg3NDMwNDc4MTExMjQxMjk5NzUzNDA1NjYzMjA4NzAwMTcyMTA4NDgzNDYwMTc0NDAwIik7CgpaIG1vZChjb25zdCBaJiB4LGNvbnN0IFomIG0pIHsKICAgIFogcjsgbXB6X21vZChyLmdldF9tcHpfdCgpLHguZ2V0X21wel90KCksbS5nZXRfbXB6X3QoKSk7IHJldHVybiByOwp9ClogZ2coY29uc3QgWiYgYSxjb25zdCBaJiBiKSB7CiAgICBaIHI7IG1wel9nY2Qoci5nZXRfbXB6X3QoKSxhLmdldF9tcHpfdCgpLGIuZ2V0X21wel90KCkpOyByZXR1cm4gcjsKfQpaIHRyYWNlKGNvbnN0IFomIG4sY29uc3QgWiYgbSkgewogICAgWiBhPTIsYj0zODsKICAgIGZvcihhdXRvIGk9bXB6X3NpemVpbmJhc2Uobi5nZXRfbXB6X3QoKSwyKTtpLS0+MDspIHsKICAgICAgICBaIGM9bW9kKGEqYi0zOCxtKTsKICAgICAgICBpZihtcHpfdHN0Yml0KG4uZ2V0X21wel90KCksaSkpIHthPWM7Yj1tb2QoYipiLTIsbSk7fQogICAgICAgIGVsc2Uge2I9YzthPW1vZChhKmEtMixtKTt9CiAgICB9CiAgICByZXR1cm4gYTsKfQpSIG11bChjb25zdCBSJiB4LGNvbnN0IFImIHkpIHsKICAgIFogYT14WzBdKnlbMF0sYj14WzFdKnlbMV07CiAgICByZXR1cm4ge2EtNDkyODQqYiwoeFswXSt4WzFdKSooeVswXSt5WzFdKS1hLTM1NypifTsKfQpSIEQodW5zaWduZWQgbG9uZyBuLGNvbnN0IFImIHQpIHsKICAgIFIgYT17MiwwfSxiPXQ7CiAgICBmb3IoYXV0byBpPW1wel9zaXplaW5iYXNlKFoobikuZ2V0X21wel90KCksMik7aS0tPjA7KSB7CiAgICAgICAgUiB6PW11bChhLGIpOwogICAgICAgIHo9e3pbMF0tdFswXSx6WzFdLXRbMV19OwogICAgICAgIGlmKChuPj5pKSYxKSB7YT16O2I9bXVsKGIsYik7YlswXS09Mjt9CiAgICAgICAgZWxzZSB7Yj16O2E9bXVsKGEsYSk7YVswXS09Mjt9CiAgICB9CiAgICByZXR1cm4gYTsKfQpaIHBsdXNub3JtKGNvbnN0IFImIHgpIHsKICAgIFogYT14WzBdKzEsYj14WzFdOwogICAgcmV0dXJuIGEqYS0zNTYqYSpiKzQ5Mjg0KmIqYjsKfQppbnQgbWFpbihpbnQgYXJnYyxjaGFyKiogYXJndikgewogICAgY29uc3QgWiBnPWdnKEUsUyksQz1TLyg2NTcqZyksZD1DLzI3NSxuPTE1KmcqQzsKICAgIGFzc2VydChnPT02MDA4MzY1NDQgJiYgUz09NjU3KmcqQyAmJiBDPT0yNzUqZCAmJiBnZyhkLDMzMCk9PTEpOwogICAgY29uc3QgWiBndWFyZD0yTCozKjUqNyoxMSoxOSoyMyozMSpDOwogICAgYXNzZXJ0KGdnKHRyYWNlKG4sZ3VhcmQpLTEsZ3VhcmQpPT0xKTsKCiAgICBjb25zdCB1bnNpZ25lZCBsb25nIGE9YXJnYz4xID8gc3RkOjpzdG91bChhcmd2WzFdKSA6IDE7CiAgICBhc3NlcnQoYTw9Mik7CiAgICBjb25zdCB1bnNpZ25lZCBsb25nIEI9MVVMPDwxOCwgc2NhbGU9YT09MiA/IDUgOiAxLCB1PWE9PTAgPyAxMSA6IDU7CiAgICBjb25zdCB1bnNpZ25lZCBsb25nIGNhcD1CLyhhPT0wID8gNDgwIDogYT09MSA/IDE5MiA6IDk2MCk7CiAgICBzdGQ6OnZlY3Rvcjx1bnNpZ25lZCBsb25nPiBkaXZpc29ycyxmcm9udGllcjsKICAgIGZvcih1bnNpZ25lZCBsb25nIGg9MTtoPD1jYXA7KytoKQogICAgICAgIGlmKGQlaD09MCkgZGl2aXNvcnMucHVzaF9iYWNrKGgpOwogICAgZm9yKGF1dG8gaDpkaXZpc29ycykgewogICAgICAgIGJvb2wgbWF4aW1hbD10cnVlOwogICAgICAgIGZvcihhdXRvIGs6ZGl2aXNvcnMpIGlmKGs+aCAmJiBrJWg9PTApIG1heGltYWw9ZmFsc2U7CiAgICAgICAgaWYobWF4aW1hbCkgZnJvbnRpZXIucHVzaF9iYWNrKGgpOwogICAgfQoKICAgIHN0ZDo6Y291dDw8ImJyYW5jaCAiPDxhPDwiIGNhcCAiPDxjYXA8PCIgY291bnQgIjw8ZGl2aXNvcnMuc2l6ZSgpCiAgICAgICAgICAgICA8PCIgZnJvbnRpZXIgIjw8ZnJvbnRpZXIuc2l6ZSgpPDwiXG4iOwogICAgZm9yKGF1dG8gaDpmcm9udGllcikgewogICAgICAgIGNvbnN0IFIgeT1EKDMqc2NhbGUqaCx7MCwxfSk7CiAgICAgICAgY29uc3QgWiBsb3c9cGx1c25vcm0oeSksaGlnaD1wbHVzbm9ybShEKHUseSkpOwogICAgICAgIGFzc2VydChoaWdoJWxvdz09MCk7CiAgICAgICAgY29uc3QgWiBRPWhpZ2gvbG93OwogICAgICAgIGNvbnN0IGF1dG8gYml0cz1tcHpfc2l6ZWluYmFzZShRLmdldF9tcHpfdCgpLDIpOwogICAgICAgIGFzc2VydChiaXRzPD1CKTsKICAgICAgICBjb25zdCBaIHE9Z2coUSx0cmFjZShuLFEpLTEpOwogICAgICAgIGFzc2VydChxPT0xKTsKICAgICAgICBzdGQ6OmNvdXQ8PGg8PCIgIjw8Yml0czw8IiAiPDxxPDwiXG4iOwogICAgfQp9Cg==
+#include <array>
+#include <cassert>
+#include <gmpxx.h>
+#include <iostream>
+#include <string>
+#include <vector>
+using Z=mpz_class;
+using R=std::array<Z,2>;
+
+const Z E("41727590255994152395974896627574877627334902128267611928100312006972419171644145624342111054124697470840560847081467102869533985119617563953294681093048555220373247636426289208091293312252469726466717984530135124420184919406786112");
+const Z S("13557249243835102654962881365632741397328975010041762070714200611984906169383349094956902657776044416463154170255389980017340162916018631246658692694005310771719697159385652706447427305437608487430478111241299753405663208700172108483460174400");
+
+Z mod(const Z& x,const Z& m) {
+    Z r; mpz_mod(r.get_mpz_t(),x.get_mpz_t(),m.get_mpz_t()); return r;
+}
+Z gg(const Z& a,const Z& b) {
+    Z r; mpz_gcd(r.get_mpz_t(),a.get_mpz_t(),b.get_mpz_t()); return r;
+}
+Z trace(const Z& n,const Z& m) {
+    Z a=2,b=38;
+    for(auto i=mpz_sizeinbase(n.get_mpz_t(),2);i-->0;) {
+        Z c=mod(a*b-38,m);
+        if(mpz_tstbit(n.get_mpz_t(),i)) {a=c;b=mod(b*b-2,m);}
+        else {b=c;a=mod(a*a-2,m);}
+    }
+    return a;
+}
+R mul(const R& x,const R& y) {
+    Z a=x[0]*y[0],b=x[1]*y[1];
+    return {a-49284*b,(x[0]+x[1])*(y[0]+y[1])-a-357*b};
+}
+R D(unsigned long n,const R& t) {
+    R a={2,0},b=t;
+    for(auto i=mpz_sizeinbase(Z(n).get_mpz_t(),2);i-->0;) {
+        R z=mul(a,b);
+        z={z[0]-t[0],z[1]-t[1]};
+        if((n>>i)&1) {a=z;b=mul(b,b);b[0]-=2;}
+        else {b=z;a=mul(a,a);a[0]-=2;}
+    }
+    return a;
+}
+Z plusnorm(const R& x) {
+    Z a=x[0]+1,b=x[1];
+    return a*a-356*a*b+49284*b*b;
+}
+int main(int argc,char** argv) {
+    const Z g=gg(E,S),C=S/(657*g),d=C/275,n=15*g*C;
+    assert(g==600836544 && S==657*g*C && C==275*d && gg(d,330)==1);
+    const Z guard=2L*3*5*7*11*19*23*31*C;
+    assert(gg(trace(n,guard)-1,guard)==1);
+
+    const unsigned long a=argc>1 ? std::stoul(argv[1]) : 1;
+    assert(a<=2);
+    const unsigned long B=1UL<<18, scale=a==2 ? 5 : 1, u=a==0 ? 11 : 5;
+    const unsigned long cap=B/(a==0 ? 480 : a==1 ? 192 : 960);
+    std::vector<unsigned long> divisors,frontier;
+    for(unsigned long h=1;h<=cap;++h)
+        if(d%h==0) divisors.push_back(h);
+    for(auto h:divisors) {
+        bool maximal=true;
+        for(auto k:divisors) if(k>h && k%h==0) maximal=false;
+        if(maximal) frontier.push_back(h);
+    }
+
+    std::cout<<"branch "<<a<<" cap "<<cap<<" count "<<divisors.size()
+             <<" frontier "<<frontier.size()<<"\n";
+    for(auto h:frontier) {
+        const R y=D(3*scale*h,{0,1});
+        const Z low=plusnorm(y),high=plusnorm(D(u,y));
+        assert(high%low==0);
+        const Z Q=high/low;
+        const auto bits=mpz_sizeinbase(Q.get_mpz_t(),2);
+        assert(bits<=B);
+        const Z q=gg(Q,trace(n,Q)-1);
+        assert(q==1);
+        std::cout<<h<<" "<<bits<<" "<<q<<"\n";
+    }
+}
