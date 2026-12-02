@@ -1,0 +1,18 @@
+window=(5,7] labels=(0, 0),(0, 1) shifts=2,6 H=2 chart=even canonical=[1, 0, 0] signed=20 local=['1/6', '2/3', '1/6']
+window=(5,7] labels=(0, 0),(0, 1) shifts=2,6 H=2 chart=odd canonical=[0, 1, 0] signed=16 local=['1/6', '2/3', '1/6']
+n=19 canonical pair is odd-chart, its signed lifts split 32-32
+window=(5,180] labels=(0, 0),(0, 1) shifts=2,6 H=2 chart=even canonical=[7, 13, 3] signed=1060 local=['1/6', '2/3', '1/6']
+window=(5,180] labels=(0, 0),(0, 1) shifts=2,6 H=2 chart=odd canonical=[2, 11, 3] signed=704 local=['1/6', '2/3', '1/6']
+window=(13,300] labels=(0, 0),(2, 1) shifts=2,14 H=6 chart=even canonical=[22, 21, 0] signed=2336 local=['1/2', '1/2', '0']
+window=(13,300] labels=(0, 0),(2, 1) shifts=2,14 H=6 chart=odd canonical=[14, 12, 0] signed=1520 local=['1/2', '1/2', '0']
+window=(81,300] labels=(2, 0),(4, 0) shifts=10,82 H=36 chart=even canonical=[24, 7, 28] signed=3012 local=['6/13', '1/13', '6/13']
+window=(81,300] labels=(2, 0),(4, 0) shifts=10,82 H=36 chart=odd canonical=[13, 3, 7] signed=1280 local=['6/13', '1/13', '6/13']
+window=(26,53] labels=(1, 1),(1, 2) shifts=8,28 H=10 chart=even canonical=[3, 2, 2] signed=232 local=['2/3', '1/6', '1/6']
+window=(26,53] labels=(1, 1),(1, 2) shifts=8,28 H=10 chart=odd canonical=[1, 0, 1] signed=144 local=['2/3', '1/6', '1/6']
+window=(26,53] labels=(1, 1),(3, 0) shifts=8,28 H=10 chart=even canonical=[3, 2, 2] signed=232 local=['2/3', '1/6', '1/6']
+window=(26,53] labels=(1, 1),(3, 0) shifts=8,28 H=10 chart=odd canonical=[1, 0, 1] signed=144 local=['2/3', '1/6', '1/6']
+H=2 canonical coefficient even=3/32 odd=1/16 total=5/32
+H=6 canonical coefficient even=1/8 odd=1/12 total=5/24
+H=10 canonical coefficient even=9/80 odd=3/40 total=3/16
+H=36 canonical coefficient even=13/64 odd=13/144 total=169/576
+PASS both parity charts, rotated wedges, mod-3 lifts, windows and labelled copies
