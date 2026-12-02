@@ -1,5 +1,14 @@
 # 发布时增补
 
+## Wave 347 | independent replays
+
+- #2778: six ordinary mod-6 aggregate moments on both integer windows.
+- #2780: coupled relaxed moment estimator gives support liminf at least 87.9200648842%, no explicit onset.
+- #2781: both remaining signs close original fixed-U low-s qp3 j=11, 74 windows total in this domain only; all 3,556 external clips were independently refolded.
+
+[Audit and replay](wave-347/README.md) · [Dependencies](followup-dependencies-347.json)
+
+
 ## Wave 346 | independent replays
 
 - #2776: all three ordinary mod-3 second moments with directed brackets, asymptotic lower support limit above 87.494055%; no explicit onset.
