@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 333.** Independent full and thinned modulus reconstruction for #2597/#2591, exact mixed-cofactor additive supplement, original integer denominator and onset frontier; D=13 #2596/#2594 complete fixed phase j=48 and p2p3 allocation. See [wave 333](wave-333/README.md) and [edges](followup-dependencies-333.json).
+
 **Wave 332.** Independent audit of adaptive Stepanov #2584/#2579, full earlier onset `2^(251·2^22)` and all true integer-prefix payments, plus #2585/#2577 complete original D=13 phase 49 and literal factor assignments. See [wave 332](wave-332/README.md) and [dependencies](followup-dependencies-332.json).
 
 **Wave 331.** Independently audited #2571/#2565 actual-anchor cyclotomic and finite-layer filtration, exact tail and denominators, plus #2572/#2564 original D=13 signed-phase and unique-axis results. The pinned L20 bounds are safe 7.9173000499723070%, physical 7.9140882777084039%; identical onset. See [wave 331](wave-331/README.md) and [dependencies](followup-dependencies-331.json).

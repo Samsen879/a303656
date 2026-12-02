@@ -1,0 +1,41 @@
+[
+  {
+    "number": 2591,
+    "head_sha": "4b9b3c246f5b4b3e413cc25006a74cd57d37baf7",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Extends #2584. Literal Q bit length 523,994,786 via exact cyclotomic reservoirs and GMP LCM; both strict integer scalers give safe 7.3532908954712705%, physical 7.3500360690373099% for every X >= 2^1047990034. Both original endpoints, denominator and tail retained. At 249*2^22 the literal full-period guard actually fails, independently of its old upper bounds.",
+    "title": "Compute the full L20 modulus exactly and certify an earlier lattice onset"
+  },
+  {
+    "number": 2597,
+    "head_sha": "648a38209f34440024a3b74fd08f4af945a9e8f6",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Extends #2591. All protected factors remain, the complete removed prime towers have exact bit length 13,395,334 and the directed mixed-conductor supplement is charged separately. Both strict scalers pass from X >= 2^1021199368; safe 7.5564593819597235%, physical 7.5531578997952331%. Original Q_I construction, both shifted endpoints and integer denominators preserved. The tighter later caps are unchanged.",
+    "title": "Advance the L20 onset by deleting and paying exact upper-base-five towers"
+  },
+  {
+    "number": 2596,
+    "head_sha": "d064260d7602b2f48067bf65a894e5630a738826",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "Extends #2585. Exact interpolation over the actual residual composite advances the same signed bridge: all 426,195,200 j=48 progression addresses and all 150,935,554 q-mixed j=36 quotient addresses closed. Also supplies 605,924 exact p2p3 high-phase quotient checks. Both native anchors replayed; j=47 is still open.",
+    "title": "Close the literal D=13 j=48 phase with exact modular interpolation"
+  },
+  {
+    "number": 2594,
+    "head_sha": "4e5a99771d7a782c6bed7683ef6dba7b910a1f7d",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "body": "The low-phase exact order and ordinary-height reduction leads to 295 lanes and 176,288,660 actual quotient checks for j\u22646, with both native witness controls preserved. Together with the byte-pinned high-phase interpolation, this closes the full p2p3 inclusion class in the selected fixed-U branch. No j=47 exclusion.",
+    "title": "Close the original D=13 fixed-U mixed p2p3 allocation"
+  },
+  {
+    "number": 787,
+    "head_sha": "5ee297184643b84b510efcf3246d41db7d120af3",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "title": "Index A303656 theorems, proof dependencies, and replay coverage"
+  }
+]
