@@ -1,0 +1,15 @@
+X=107/4 m=15 integer window=(26,53] labels=12 repeats28=[(1, 2), (3, 0)]
+integer capacity=27, occupied classes=15, first=147, second=837, even second=469
+X=107/4 m=60 integer window=(26,53] labels=12 repeats28=[(1, 2), (3, 0)]
+integer capacity=27, occupied classes=27, first=147, second=837, even second=469
+X=67 m=60 integer window=(67,134] labels=18 repeats28=[(1, 2), (3, 0)]
+integer capacity=67, occupied classes=60, first=442, second=3282, even second=1882
+mod 15 first proportions=16/225,7/120,7/120,7/75,7/120,2/45,7/75,7/120,7/120,7/75,2/45,7/120,7/75,7/120,7/120
+mod 15 constrained classes=[3, 6, 9, 12] capacity=4/15 first-moment mass=28/75
+mod 60 first profile value:multiplicity=1/90:16,7/480:16,4/225:8,13/720:8,7/300:8,13/450:4
+mod 60 constrained capacity=7/15, remaining first-moment mass=37/90, mandatory second-moment coefficient=4157/5400
+mod 3 support lower certificate [0.845255624759, 0.845255624760]
+mod 15 support lower certificate [0.850334010568, 0.850334010569]
+mod 60 support lower certificate [0.863702246569, 0.863702246570]
+mod 60 support certificate exceeds 86.370224%
+PASS endpoints, repeated labels, exact parity reductions, and conditional capacity inequalities
