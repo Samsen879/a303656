@@ -1,1 +1,74 @@
-IyBFZmZlY3RpdmUgb25zZXQgTD0xLzI1NiB2aWEgc3VwcG9ydC1zZW5zaXRpdmUgRXVsZXIgcGF5bWVudAoKKirmiormlrDlop7ntKDmlbDnmoTmma7pgJrjgIHliIboo4LjgIHmg7DmgKcgRXVsZXIg6LS555So5YiG5byA5ZCO77yM5pW056qX5aSN6aqM6YCa6L+H5LqGIFwoTD0xLzI1Nlwp44CCKiog5Zyo5Ya757uT55qE54mp55CG6L6T5YWl5LiL77yM5a+55q+P5Liq5a6e5pWwIFwoWFxnZSAyXnsyXns0Mn19XCnvvIxBMzAzNjU2IOW8guW4uOWcqCBcKChYLDJYXVwpIOWGheeahOavlOS+i++8jOS7pSBcKFxsZmxvb3IyWFxyZmxvb3ItXGxmbG9vciBYXHJmbG9vclwpIOS4uuWIhuavje+8jOS4peagvOS9juS6ju+8mgoKfCDnn6novpPlhaUgfCDkuIrnlYwgfAp8LS0tfC0tLTp8Cnwg5a6J5YWoIFwoS197NDJ9PDIvM1wpIHwgKioyODYuNzExOTY3NDA5NTc1IHBwbSoqIHwKfCDniannkIYgXChLX3s0Mn08Mjc3LzEwMDBcKSB8ICoqMjg2LjM4NTgwNzU3NTQzOSBwcG0qKiB8Cgrov5nmmK/mm7Tml6nnmoTotbfngrnvvIzmlbDlgLzkuIrnlYzovoPmnb7jgIJcKDExLzEwMjRcKSDngrnnmoTovoPntKfkuIrnlYzku43pmZDkuo7lroPoh6rlt7HnmoTotbfngrnvvIzni6znq4vlrqHorqHnirbmgIHkuZ/ljZXliJfjgILmlrDngrnnmoTkuKTlpZflrozmlbTlsL7lkozjgIFcKDJeezI4fVwpIOacieespuWPt+aJq+aPj+WPiuS4pOWll+aVtOeql+iuoeeul+Wdh+W3sui3keWujOOAggoKIyMjIOecn+WunuS6pOWPoOS4juWIhue+pOS4iueVjAoK5LukIFwoZV97YSxwfT12X3AoTF9hKEhfYSkpXCnjgIFcKGVfe1oscH09dl9wKHFfWilcKeOAguWujOaVtOaooeaVsOeahOWHgOaWsOWinumHj+mAkOe0oOaVsOeyvuehruetieS6jgpcWwogdl9wKFEvcV9aKQogPSAoZV97MyxwfS1lX3taLHB9KV8rKyhlX3s1LHB9LWVfe1oscH0pXysKIC0oXG1pbihlX3szLHB9LGVfezUscH0pLWVfe1oscH0pXysgLgpcXQrmnIDlkI7kuIDpobnmmK/kuKTovrnlhbHlkIzmlrDlop7nmoTntKDluYLjgILnm7jlupTlnLDvvIzlnKggRXVsZXIg6LSm5pys5Lit5Y+q5a+5IFwocD5aXCkg55qE55yf5a6e5pSv5pKR5Y+W5bm26ZuG77yM5YWx5ZCM57Sg5pWw5Y+q6K6h5LiA5qyh44CC5LiA5Liq5Y+v55u05o6l5p6a5Li+55qE5o6n5Yi25pivIFwoWj0zNyxIXzM9SF81PTM1XCnjgILliIboo4LntKDmlbAgXCg0MVwpIOeahOS4pOmYtuaYryBcKDgsMjBcKe+8jOaDsOaAp+e0oOaVsCBcKDcxXCkg55qE5Lik6Zi25pivIFwoMzUsNVwp44CC5Lik6ICF5ZyoIFwoKHFfWixMXzMsTF81LFEpXCkg5Lit55qE6LWL5YC86YO95oGw5Li6IFwoKDAsMSwxLDEpXCnjgIIKCuWchuWIhuaMh+agh+iDveeyvuehrui/vei4quaVtOS4que0oOW5guOAguWvuSBcKHBcbm1pZCBhXCnvvIzmr5TovoMgXCh2X3AoYV5uLTEpXCkg55qE5Lik56eN57qm5pWw5bGV5byA5bm25Y+N5ryU77yM5b6X5YiwClxbCiB2X3BcUGhpX2QoYSk9XCNce1xudVxnZTE6XG9wZXJhdG9ybmFtZXtvcmR9X3twXlxudX0oYSk9ZFx9LgpcXQrlm6DmraQgXChMX2EoSCk9XHByb2Rfe2RcbGUgSH1cUGhpX2QoYSlcKeOAguiLpSBcKHBcZXF1aXYzXGJtb2Q0XCnvvIzlhbbku7vmhI/ntKDluYLkuIrnmoTpmLbpg73mlbTpmaQgXChwXntcbnUtMX0ocC0xKVwp77yM5omA5Lul5omA5pyJ5oOw5oCn6LSh54yu6YO95p2l6IeqIFwoNFxubWlkIGRcKSDnmoTlnIbliIbmjIfmoIfjgILov5nljIXmi6zpq5jotYvlgLzlubPlj7DjgILliKnnlKggXChcbG9nXFBoaV9kKGEpPFx2YXJwaGkoZClcbG9nIGErMVwp77yM5ZyoIFwoSF8zPUhfNT0xMF42XCkg5b6X5YiwClxbCiBcYmVnaW57YWxpZ25lZH0KIFxsb2coUS9xX1opJjxLXzA9MTAyOTI5OTA3OTI4NzQxLzEyNSxcXAogXHN1bV97XHN1YnN0YWNre3A+WixcIHBcbWlkIFFcXHBcZXF1aXYzKDQpfX1cbG9nIHAKICY8S19JPTM0MzA5OTYzMzY5NTUxNy81MDAgLgogXGVuZHthbGlnbmVkfQpcXQrkuKTkuKrmlbTmlbDlupXmlbDliIbliKvkuLogXChcc3VtX3tkXGxlMTBeNn1cdmFycGhpKGQpPTMwMzk2MzU1MjM5MlwpIOWSjCBcKFxzdW1fe2RcbGUxMF42LFwsNFxubWlkIGR9XHZhcnBoaShkKT0yNTMzMDI3OTM0MjZcKeOAguacrOasoeaVsOWAvOivgeS5puaXoOmcgOeMnOa1i+Wkp+e0oOaVsOWunumZheebuOS6pOWkmuWwkeOAguS4iumdoueahOeyvuehruS6pOWPoOW8j+WFgeiuuOS7peWQjuaKiuS7u+S4gOW3suivgeWFseWQjOe0oOW5guebtOaOpeaJo+WFpeaZtuagvOi0puacrOOAggoK6L+b5LiA5q2l77yM6K6+5p+Q5LiA57G75paw5aKe57Sg5pWw55qE5a+55pWw5oC76YeP6Iez5aSaIFwoSydcKe+8jOS4lOivpeexu+eahOe0oOaVsOWvueaVsOiuoeaVsOa7oei2syBcKHxcdGhldGFfe1xtYXRoY2FsIEN9KHQpLWR0fFxsZVxlcHNpbG9uIHRcKSDlr7nmiYDmnIkgXCh0XGdlIFpcKSDmiJDnq4vjgILnnJ/lrp7mlrDlop7pm4blkIjlnKggXCh0XCkg5YmN55qE5a+55pWw6LSo6YeP6Iez5aSaIFwoXG1pbihLJywoZCtcZXBzaWxvbikodC1aKSsyXGVwc2lsb24gWilcKeOAgueUqCBcKHReey0yfVwpIOenr+WIhuWNs+W+lwpcWwogXHN1bV97XHN1YnN0YWNre3A+WixcIHBcbWlkIFFcXHBcaW5cbWF0aGNhbCBDfX1cZnJhYzF7cC0xfQogXGxlCiBcZnJhY3tafXsoWi0xKVxsb2cgWn0KIFxsZWZ0WzJcZXBzaWxvbisoZCtcZXBzaWxvbikKIFxsb2dcIVxsZWZ0KDErXGZyYWN7Syd9eyhkK1xlcHNpbG9uKVp9XHJpZ2h0KVxyaWdodF0uClxdCui/meWvueW5tumbhuebtOaOpeaIkOeri++8jOWMheWQq+S4pOW6k+aWsOWinue0oOaVsOWujOWFqOebuOS6pOeahOaDheW9ouOAguWcqCBcKFo9Ml57Mzl9XCkg5aSE77yM5pmu6YCa44CB5YiG6KOC44CB5oOw5oCn5LiJ57G75YiG5Yir5Y+WIFwoKEsnLGQpPShLXzAsMSksKEtfMCwxLzIpLChLX0ksMS8yKVwp77yM5b6X5Yiw5Lil5qC85LiK55WMClxbCiAoXG9tZWdhX3tccm0gYWxsfSxcb21lZ2Ffe1xybSBzcGxpdH0sXG9tZWdhX3tccm0gaW5lcnR9KQogPCgzMzksMjU3LDIzMikvMTAwMDAgLgpcXQrmma7pgJrpmaTmlbDlkozjgIHlubPmlrnliIboo4Llm6DlrZDjgIHmg7DmgKfmnInnrKblj7fotKjph4/liIbliKvmlK/ku5ggXCgxLygxLVxvbWVnYV97XHJtIGFsbH0pXCnjgIFcKDEvKDEtMlxvbWVnYV97XHJtIHNwbGl0fSlcKeOAgVwoMS8oMS1cb21lZ2Ffe1xybSBpbmVydH0pXCnjgILlkIzkuIDngrnoi6XkuInogIXlhajnlKjlt7Lor4HmmI7nmoTmma7pgJrkuIrnlYwgXCgzMzkvMTAwMDBcKe+8jOS4pOWll+iuoeeul+e7meWHuiAyODcuNzk5NDk0NTk5MTc4IOWSjCAyODcuNDcxOTMyNzAzNTc0IHBwbeOAguWIhue+pOacrOi6q+WcqOebuOWQjOi1t+eCueiKguecgeS6hue6piAqKjEuMDg3NSoqIOWSjCAqKjEuMDg2MSBwcG0qKuOAgiBbQk1PUiDntKDmlbDorqHmlbDovpPlhaVdKGh0dHBzOi8vYXJ4aXYub3JnL3BkZi8xODAyLjAwMDg1I3BhZ2U9NSkgwrcgW+WujOaVtOaooeaVsOeahCBFdWxlciDkvKDpgJJdKGh0dHBzOi8vZ2l0aHViLmNvbS9TYW1zZW44NzkvYTMwMzY1Ni9ibG9iLzQ2ZDAzZmU5ZmExMjUyZTQ5ZGJkMTUwM2UxOGI0OTc2Zjc2OThlMDIvYW5hbHlzaXMvcmVzZWFyY2gtaW5kZXgvd2F2ZS0yNzkvYXJjaGl2ZS1leGNlcnB0cy9NMS9hZ2VudF90YWlsX25ldy9PUkRFUl9GSUxURVJFRF9XRUlHSFRFRF9JTlRFUkZBQ0UubWQpCgojIyMg5pW056qX5LuY5qy+5Y+K5LiL5LiA6Zqc56KNCgrlrozmlbQgXChRXCkg5LiO5Y6fIFwoUV9JXCkg6YO95L+d55WZ44CC5pm25qC85L2Z6YeP5Lil5qC85aSn5LqOIFwoMTUwNTAxNTM5MjIzXCnvvIxcKHZfNShRKT0xNixcIHZfezE3fShRKT05XCnjgILmnInnrKblj7fnu4jngrnlj5YgXCgyXnszOX09Wlwp77yM5LmL5ZCO55qE55yf5a6e5oOw5oCn5pSv5pKR5Y+q5p2l6Ieq5Lik5bqT77yM5bey5YyF5ZCr5Zyo5LiK6L+wIFwoMjMyLzEwMDAwXCkg5YaF44CC5q+P5Liq5pW05pWw5qCH562+IFwoXHNpZ21hXCkg6YO95L+d55WZ5Y6f6YeN5pWw5Y+K5Lik5Liq5a6e6ZmF56uv54K5IFwoWC1cc2lnbWEsMlgtXHNpZ21hXCnjgILlhbbmpbzlsYLlt67mgbDnrYnkuo7ljp/mlbTmlbDliIbmr43jgIIKCnwg5aSN6aqMIHwg57K+56Gu5YC8IHwKfC0tLXwtLS06fAp8IOS4pOWll+WujOaVtOWwvuS4iueVjO+8jFwoMTBeey0yNH1cKSDljZXkvY0gfCAxNjkwMzM3Nzk0Njk1ODcgLyAxNjg3NjA4MjMxOTEzMzUgfAp8IOWwvuWSjOWunumZheS7mOasvu+8jFwoMTBeey0yNH1cKSDljZXkvY0gfCAxNjkwMzM3Nzk0Njk1ODggfAp8IOS9juauteacieespuWPt+S7mOasvu+8jOWuieWFqCAvIOeJqeeQhu+8jFwoMTBeey0xOH1cKSDljZXkvY0gfCA0ODA4MDQ3OTUyNTggLyAzMDk5NDI5ODYwODAgfAp8IOWPquWPluaVtOS4gOasoeeahOaAu+S7mOasvu+8jOWuieWFqCAvIOeJqeeQhu+8jFwoMTBeey0xOH1cKSDljZXkvY0gfCA2MjUxMDM4MjQwMzE2NSAvIDYyMTg0MjIyNTY5MDI5IHwKCuWvueW9k+WJjeWchuWIhuS4iuWMhemAgueUqOeahOaJgOaciSBcKEhfMyxIXzVcZ2UxMF42LFwgWlxnZThcY2RvdDEwXjlcKe+8jOiLpeimgeWBmuWIsCBcKExcbGUxLzUxMlwp77yM5LuF5pS55ZaEIEV1bGVyIOi0ueeUqOW3sue7j+aXoOaViOOAguWNs+S9v+aKiiBcKFpcKSDpmY3oh7PlhYHorrjkuIvpmZDvvIzlnKjmmbbmoLzkuIrljIUgXCgxLjAwMVorS18wKzIzMFxsb2cgMlwpIOmHjOS7jemhu+WPpuaJoyAqKui2hei/hyBcKDY5eyx9MzIyeyx9OTc3eyx9NjYwXCkqKuOAguWPr+aJo+eahOWunumZhemHj+aciea4healmueahOWumuS5ieOAguiuviBcKERfYT1cZ2NkKHFfWixMX2EpXCnvvIzliJkKXFsKIFE9XGZyYWN7cV9aIExfM0xfNX17RF8zRF81XCxcZ2NkKExfMy9EXzMsTF81L0RfNSl9IC4KXF0K6L+Z57uZ5Ye65LiL5LiA5q2l6ZyA6KaB6K6k6K+B55qE5L+d55WZ5pSv5pKR5LiO5YWx5ZCM5paw5aKe57Sg5bmC5oC76YeP44CC6K+l5beu6aKd57qm5p2f55qE5piv5b2T5YmN5pm25qC85LiK5YyF44CCCgoKIyMgSW5kZXBlbmRlbnQgYnJpZGdlIGNoZWNrcwoKRm9yIGJhc2VzIGEgPj0gMyB0aGUgY3ljbG90b21pYyBib3VuZCBmb2xsb3dzIGZyb20gTcO2Yml1cyBpbnZlcnNpb246IHRoZSBhYnNvbHV0ZSBlcnJvciB2ZXJzdXMgz4YobikgbG9nIGEgaXMgYm91bmRlZCBieSBzdW1fe2o+PTF9IC1sb2coMS1hXigtaikpIDw9ICgzLzIpLyhhLTEpIDw9IDMvNC4gVGhlIHAtcHJpbWFyeSBpZGVudGl0eSBmcm9tIG9yZGVyIGNvdW50aW5nIGNvdmVycyBwPTIgYXMgd2VsbC4gRm9yIHRoZSBwYWNraW5nIGJvdW5kIG9uZSBtYXkgZG9taW5hdGUgdGhlIHN1cHBvcnQgY291bnRpbmcgZnVuY3Rpb24gYnkgMs61WiArIG1pbihLJywgKGQrzrUpKHQtWikpOyBpdHMgaW50ZWdyYWwgYWdhaW5zdCB0XigtMikgaXMgMs61ICsgKGQrzrUpIGxvZygxK0snLygoZCvOtSlaKSkuIFNpbmNlIHA+WiwgMS8ocC0xKSA8PSBaIGxvZyBwIC8gKChaLTEpIHAgbG9nIFopLCBzbyB0aGlzIGludGVncmFsIGJvdW5kcyB0aGUgY29tcGxldGUgc3VwcG9ydC4gUHJpbWUgcG93ZXJzIGFyZSBzdGlsbCByZXRhaW5lZCBpbiB0aGUgbW9kdWxpOyBvbmx5IHRoZSB0aHJlZSBkaXN0aW5jdCBFdWxlciBmYWN0b3IgY2hhcmdlcyB1c2Ugc3VwcG9ydCBwYWNraW5nLgoKVGhlIFtMPTExLzEwMjQgcG9pbnRdKGh0dHBzOi8vZ2l0aHViLmNvbS9TYW1zZW44NzkvYTMwMzY1Ni9wdWxsLzI0OTApIHJlbWFpbnMgdGhlIHRpZ2h0ZXIgbGF0ZXIgY2VydGlmaWNhdGUuIFRoZSB3aW5kb3cgYm91bmQgaXMgbm90IGEgcG9pbnR3aXNlIHJlc3VsdC4gUmVwbGF5IHdpdGggYHB5dGhvbjMgLUIgcmVwbGF5XzFfMjU2LnB5IC9wYXRoL3RvL2FuYWx5c2lzL3Jlc2VhcmNoLWluZGV4YCBhZ2FpbnN0IHRoZSBbcGlubmVkIGluZGV4XShodHRwczovL2dpdGh1Yi5jb20vU2Ftc2VuODc5L2EzMDM2NTYvdHJlZS80NmQwM2ZlOWZhMTI1MmU0OWRiZDE1MDNlMThiNDk3NmY3Njk4ZTAyL2FuYWx5c2lzL3Jlc2VhcmNoLWluZGV4KS4KCg==
+# Effective onset L=1/256 via support-sensitive Euler payment
+
+**把新增素数的普通、分裂、惰性 Euler 费用分开后，整窗复验通过了 \(L=1/256\)。** 在冻结的物理输入下，对每个实数 \(X\ge 2^{2^{42}}\)，A303656 异常在 \((X,2X]\) 内的比例，以 \(\lfloor2X\rfloor-\lfloor X\rfloor\) 为分母，严格低于：
+
+| 矩输入 | 上界 |
+|---|---:|
+| 安全 \(K_{42}<2/3\) | **286.711967409575 ppm** |
+| 物理 \(K_{42}<277/1000\) | **286.385807575439 ppm** |
+
+这是更早的起点，数值上界较松。\(11/1024\) 点的较紧上界仍限于它自己的起点，独立审计状态也单列。新点的两套完整尾和、\(2^{28}\) 有符号扫描及两套整窗计算均已跑完。
+
+### 真实交叠与分群上界
+
+令 \(e_{a,p}=v_p(L_a(H_a))\)、\(e_{Z,p}=v_p(q_Z)\)。完整模数的净新增量逐素数精确等于
+\[
+ v_p(Q/q_Z)
+ = (e_{3,p}-e_{Z,p})_++(e_{5,p}-e_{Z,p})_+
+ -(\min(e_{3,p},e_{5,p})-e_{Z,p})_+ .
+\]
+最后一项是两边共同新增的素幂。相应地，在 Euler 账本中只对 \(p>Z\) 的真实支撑取并集，共同素数只计一次。一个可直接枚举的控制是 \(Z=37,H_3=H_5=35\)。分裂素数 \(41\) 的两阶是 \(8,20\)，惰性素数 \(71\) 的两阶是 \(35,5\)。两者在 \((q_Z,L_3,L_5,Q)\) 中的赋值都恰为 \((0,1,1,1)\)。
+
+圆分指标能精确追踪整个素幂。对 \(p\nmid a\)，比较 \(v_p(a^n-1)\) 的两种约数展开并反演，得到
+\[
+ v_p\Phi_d(a)=\#\{\nu\ge1:\operatorname{ord}_{p^\nu}(a)=d\}.
+\]
+因此 \(L_a(H)=\prod_{d\le H}\Phi_d(a)\)。若 \(p\equiv3\bmod4\)，其任意素幂上的阶都整除 \(p^{\nu-1}(p-1)\)，所以所有惰性贡献都来自 \(4\nmid d\) 的圆分指标。这包括高赋值平台。利用 \(\log\Phi_d(a)<\varphi(d)\log a+1\)，在 \(H_3=H_5=10^6\) 得到
+\[
+ \begin{aligned}
+ \log(Q/q_Z)&<K_0=102929907928741/125,\\
+ \sum_{\substack{p>Z,\ p\mid Q\\p\equiv3(4)}}\log p
+ &<K_I=343099633695517/500 .
+ \end{aligned}
+\]
+两个整数底数分别为 \(\sum_{d\le10^6}\varphi(d)=303963552392\) 和 \(\sum_{d\le10^6,\,4\nmid d}\varphi(d)=253302793426\)。本次数值证书无需猜测大素数实际相交多少。上面的精确交叠式允许以后把任一已证共同素幂直接扣入晶格账本。
+
+进一步，设某一类新增素数的对数总量至多 \(K'\)，且该类的素数对数计数满足 \(|\theta_{\mathcal C}(t)-dt|\le\epsilon t\) 对所有 \(t\ge Z\) 成立。真实新增集合在 \(t\) 前的对数质量至多 \(\min(K',(d+\epsilon)(t-Z)+2\epsilon Z)\)。用 \(t^{-2}\) 积分即得
+\[
+ \sum_{\substack{p>Z,\ p\mid Q\\p\in\mathcal C}}\frac1{p-1}
+ \le
+ \frac{Z}{(Z-1)\log Z}
+ \left[2\epsilon+(d+\epsilon)
+ \log\!\left(1+\frac{K'}{(d+\epsilon)Z}\right)\right].
+\]
+这对并集直接成立，包含两库新增素数完全相交的情形。在 \(Z=2^{39}\) 处，普通、分裂、惰性三类分别取 \((K',d)=(K_0,1),(K_0,1/2),(K_I,1/2)\)，得到严格上界
+\[
+ (\omega_{\rm all},\omega_{\rm split},\omega_{\rm inert})
+ <(339,257,232)/10000 .
+\]
+普通除数和、平方分裂因子、惰性有符号质量分别支付 \(1/(1-\omega_{\rm all})\)、\(1/(1-2\omega_{\rm split})\)、\(1/(1-\omega_{\rm inert})\)。同一点若三者全用已证明的普通上界 \(339/10000\)，两套计算给出 287.799494599178 和 287.471932703574 ppm。分群本身在相同起点节省了约 **1.0875** 和 **1.0861 ppm**。 [BMOR 素数计数输入](https://arxiv.org/pdf/1802.00085#page=5) · [完整模数的 Euler 传递](https://github.com/Samsen879/a303656/blob/46d03fe9fa1252e49dbd1503e18b4976f7698e02/analysis/research-index/wave-279/archive-excerpts/M1/agent_tail_new/ORDER_FILTERED_WEIGHTED_INTERFACE.md)
+
+### 整窗付款及下一障碍
+
+完整 \(Q\) 与原 \(Q_I\) 都保留。晶格余量严格大于 \(150501539223\)，\(v_5(Q)=16,\ v_{17}(Q)=9\)。有符号终点取 \(2^{39}=Z\)，之后的真实惰性支撑只来自两库，已包含在上述 \(232/10000\) 内。每个整数标签 \(\sigma\) 都保留原重数及两个实际端点 \(X-\sigma,2X-\sigma\)。其楼层差恰等于原整数分母。
+
+| 复验 | 精确值 |
+|---|---:|
+| 两套完整尾上界，\(10^{-24}\) 单位 | 169033779469587 / 168760823191335 |
+| 尾和实际付款，\(10^{-24}\) 单位 | 169033779469588 |
+| 低段有符号付款，安全 / 物理，\(10^{-18}\) 单位 | 480804795258 / 309942986080 |
+| 只取整一次的总付款，安全 / 物理，\(10^{-18}\) 单位 | 62510382403165 / 62184222569029 |
+
+对当前圆分上包适用的所有 \(H_3,H_5\ge10^6,\ Z\ge8\cdot10^9\)，若要做到 \(L\le1/512\)，仅改善 Euler 费用已经无效。即使把 \(Z\) 降至允许下限，在晶格上包 \(1.001Z+K_0+230\log 2\) 里仍须另扣 **超过 \(69{,}322{,}977{,}660\)**。可扣的实际量有清楚的定义。设 \(D_a=\gcd(q_Z,L_a)\)，则
+\[
+ Q=\frac{q_Z L_3L_5}{D_3D_5\,\gcd(L_3/D_3,L_5/D_5)} .
+\]
+这给出下一步需要认证的保留支撑与共同新增素幂总量。该差额约束的是当前晶格上包。
+
+
+## Independent bridge checks
+
+For bases a >= 3 the cyclotomic bound follows from Möbius inversion: the absolute error versus φ(n) log a is bounded by sum_{j>=1} -log(1-a^(-j)) <= (3/2)/(a-1) <= 3/4. The p-primary identity from order counting covers p=2 as well. For the packing bound one may dominate the support counting function by 2εZ + min(K', (d+ε)(t-Z)); its integral against t^(-2) is 2ε + (d+ε) log(1+K'/((d+ε)Z)). Since p>Z, 1/(p-1) <= Z log p / ((Z-1) p log Z), so this integral bounds the complete support. Prime powers are still retained in the moduli; only the three distinct Euler factor charges use support packing.
+
+The [L=11/1024 point](https://github.com/Samsen879/a303656/pull/2490) remains the tighter later certificate. The window bound is not a pointwise result. Replay with `python3 -B replay_1_256.py /path/to/analysis/research-index` against the [pinned index](https://github.com/Samsen879/a303656/tree/46d03fe9fa1252e49dbd1503e18b4976f7698e02/analysis/research-index).
+
