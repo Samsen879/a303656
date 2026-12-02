@@ -1,0 +1,29 @@
+All three source manifests and contents verified.
+Positive prefix, joint pair budget and underlying source manifests verified.
+Exact typed Rankin divisor and forward-difference controls PASS.
+B in [4096,8191]: conductor cap 2^49, pair analytic sum below 2^-93.
+Exact primorial controls (758, 5779, 5783, 8190, 8202).
+B in [8192,16383]: conductor cap 2^54, pair analytic sum below 2^-339.
+Exact primorial controls (1386, 11491, 11497, 16380, 16393).
+At B=2048 this finite-support completion majorant exceeds 2^24 using the literal polynomial factor.
+Window (0,180], W=180: gap 20 cancels exactly; gap 120 has a surviving atom.
+Window (180,361], W=181: gap 20 cancels exactly; gap 8 has a surviving atom.
+Zero atom, separately labelled shift 28 and asymmetric interval controls PASS.
+Native far-divisor adverse sign and both literal availability denominators PASS.
+B=8192 carried: support [0.837424098316168771, 0.837424098316168772], room [-0.000082616719682816, -0.000082616719682815], comparison [-0.000009790035207488, -0.000009790035207487].
+B=8192 typed split only: support [0.860551406046858625, 0.860551406046858626], room [-0.000019585362304983, -0.000019585362304982], comparison [0.000001090162466299, 0.000001090162466300].
+B=8192 both: support [0.876376507750444155, 0.876376507750444156], room [0.000021627503732392, 0.000021627503732393], comparison [0.000001090162466299, 0.000001090162466300].
+mixed signed prefix [0.000040834526270807, 0.000040834526270808] -> [0.000040834526270807, 0.000040834526270808].
+mixed signed near+far [0.000016360950031802, 0.000016360950031803] -> [0.000005564832575594, 0.000005564832575595].
+mixed signed type cut exponents [(90, 1, 3), (93, 1, 3), (87, 1, 3), (99, 1, 3), (93, 1, 3), (102, 1, 3), (96, 1, 3), (105, 1, 3)].
+unweighted prefix [0.001593166376894980, 0.001593166376894981] -> [0.001593166376894980, 0.001593166376894981].
+unweighted near+far [0.000086511689225719, 0.000086511689225720] -> [0.000028537254813412, 0.000028537254813413].
+unweighted type cut exponents [(81, 1, 3), (93, 1, 3), (87, 1, 3), (99, 1, 3), (93, 1, 3), (102, 1, 3), (96, 1, 3), (105, 1, 3)].
+direct weighted prefix [0.000054580439166333, 0.000054580439166334] -> [0.000013367573128958, 0.000013367573128959].
+direct weighted near+far [0.000094947630929972, 0.000094947630929973] -> [0.000031916273552139, 0.000031916273552140].
+direct weighted type cut exponents [(84, 1, 3), (93, 1, 3), (87, 1, 3), (99, 1, 3), (93, 1, 3), (102, 1, 3), (96, 1, 3), (105, 1, 3)].
+B=16383: support [0.887204294876269890, 0.887204294876269891], comparison [0.000037044165039295, 0.000037044165039296].
+B=16384 pinned bridge: support [0.871549351650573942, 0.871549351650573943], comparison [0.000031834352959909, 0.000031834352959910].
+B=4096 signed room after retaining the prefix alone and granting zero other costs [-0.000099000890068756, -0.000099000890068755]
+Both literal cuts pass throughout q=13 and at every later pinned scale.
+For every real X >= 2^8192, strict finite comparison holds and support within class 8 exceeds 87.15493516%.
