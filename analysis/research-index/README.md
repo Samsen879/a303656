@@ -1,5 +1,14 @@
 # A303656 Codex 审计索引
 
+## Wave 362 | independent replays
+
+- #2850: independently refolded 13,120 original clips and omission 11528; whole gcd null at this prefix.
+- #2851: Lean and independent CRT original rule incidence, both edges and all eight lanes.
+- #2854: selected original-scale signed divisor histograms and exact cuts; full 4096-divisor benchmark is a pinned readback in this audit.
+
+[Audit and replay](wave-362/README.md) · [Dependencies](followup-dependencies-362.json)
+
+
 ## Wave 361 | independent replays
 
 - #2846: independently refolded 11,528 original clips and omission control; whole gcd null.
