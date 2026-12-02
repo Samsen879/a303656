@@ -1,0 +1,46 @@
+Native (0,188] ordered distinct pair at 28, actual marked norm count and W=188 PASS
+Native (188,377] ordered distinct pair at 28, actual marked norm count and W=189 PASS
+Native (0,94] ordered distinct pair at 28, actual marked norm count and W=94 PASS
+Native (94,188] ordered distinct pair at 28, actual marked norm count and W=94 PASS
+Positive and near-miss valuation controls, all 60 even residue slopes and q=25 analytic start PASS
+Exact prefix total divisor weight [0.303438848482974627, 0.303438848482974628]
+Exact prefix coefficient before 2 B_S [221.126500780790285286, 221.126500780790285287]
+Frozen published square drop: [0.000031255556441, 0.000031255556442]
+Block floor q=25, uniform envelope for X >= 2^(2^25) on both cuts.
+  First-moment absolute error [0.000001435478528340, 0.000001435478528341]
+  Weighted repeat self good [0.000000000185227750, 0.000000000185227751]
+  Weighted repeat self transient [0.000000000000000266, 0.000000000000000267]
+  Weighted repeat distinct good [0.000000000000001415, 0.000000000000001416]
+  Weighted repeat distinct transient [0.000000000000000665, 0.000000000000000666]
+  Weighted repeat total [0.000000000185230096, 0.000000000185230097]
+  Weighted prefix [0.000000423483357392, 0.000000423483357392]
+  Weighted finite order surplus [0.000000092445707414, 0.000000092445707415]
+  Weighted typed harmonic [0.000001287749258637, 0.000001287749258638]
+  Weighted far reciprocal [0.000000204201543846, 0.000000204201543847]
+  Weighted unequal-shift analytic [0.000000000000000000, 0.000000000000000001]
+  Weighted second-moment upper [0.002266513666202789, 0.002266513666202790]
+  Total room at 86.8% before finite allowances [0.000001427880361784, 0.000001427880361785]
+  Room at 86.8% with repeats set to zero [-0.000000579999505506, -0.000000579999505505]
+  Room at 86.8% with all allowances [-0.000000580184735602, -0.000000580184735601]
+  Actual finite relative-quotient margin [0.000011624724911652, 0.000011624724911653]
+  Class-8 lower support certificate [0.867777808376798332, 0.867777808376798333]
+Block floor q=26, uniform envelope for X >= 2^(2^26) on both cuts.
+  First-moment absolute error [0.000000717739264170, 0.000000717739264171]
+  Weighted repeat self good [0.000000000092613701, 0.000000000092613702]
+  Weighted repeat self transient [0.000000000000000066, 0.000000000000000067]
+  Weighted repeat distinct good [0.000000000000000381, 0.000000000000000382]
+  Weighted repeat distinct transient [0.000000000000000166, 0.000000000000000167]
+  Weighted repeat total [0.000000000092614315, 0.000000000092614316]
+  Weighted prefix [0.000000208247328247, 0.000000208247328247]
+  Weighted finite order surplus [0.000000046222853707, 0.000000046222853708]
+  Weighted typed harmonic [0.000000692984533487, 0.000000692984533488]
+  Weighted far reciprocal [0.000000102100771923, 0.000000102100771924]
+  Weighted unequal-shift analytic [0.000000000000000000, 0.000000000000000001]
+  Weighted second-moment upper [0.002265555249207082, 0.002265555249207083]
+  Total room at 86.8% before finite allowances [0.000001996030690650, 0.000001996030690651]
+  Room at 86.8% with repeats set to zero [0.000000946475203286, 0.000000946475203287]
+  Room at 86.8% with all allowances [0.000000946382588970, 0.000000946382588971]
+  Actual finite relative-quotient margin [0.000021435565074777, 0.000021435565074778]
+  Class-8 lower support certificate [0.868362586649570222, 0.868362586649570223]
+Both cuts clear 86.8% for every real X >= 2^(2^26).
+At q=25 the unchanged nonrepeat ledger falls short even with zero repeat cost.
