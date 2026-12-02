@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Wave 324 independently verifies whole-window safe caps of 9.9210326245327394% at X ≥ 2^(2^31) (#2514) and 18.4498461410617448% at X ≥ 2^(2^30) (#2516), with the original integer denominator and physical endpoints. #2515 verifies the short Fricke depth covering method, not the existence or absence of an all-top obstruction. See [the audit](wave-324/README.md).
+
 **Wave 323.** Independent verification of #2512's same-pair denominator-local criterion, #2511's three-adic D13 determinant, and #2510's four-level native square additivity. No full rational witness, wide-box result, or full critical Boolean result is asserted. The #2509 restored source head and exact prior caps remain unchanged. See the [sealed evidence](wave-323/README.md).
 
 **Wave 322.** Independently confirms #2509's original h-only bound (15980.622865971853 ppm safe, 15973.367278804984 ppm physical), same unchanged source head. The historical temporary caution recorded in the seal has since been lifted; the mh-only alternative is looser, not required. The wave also audits #2507's denominator families and #2508's supplied-modulus depth truncation, not global closure. See the [sealed evidence](wave-322/README.md).

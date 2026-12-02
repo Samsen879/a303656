@@ -1,0 +1,38 @@
+[
+  {
+    "number": 2514,
+    "head_sha": "71f5c9051912e39cefdfbf152922a9ce47a0da98",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "A303656: split-domain Euler factors and a complete L=2^-19 window bound",
+    "body": "For every real X ≥ 2^(2^31), the full physical integer window has safe density below 9.9210326245327394% and physical-moment density below 9.9186009420552719%. Both actual endpoints and full moduli are retained. Root verified both scales, exact tail and direct low order block. Later onsets have substantially better numerical caps. No pointwise claim or merge request.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2514"
+  },
+  {
+    "number": 2516,
+    "head_sha": "2c29fae0a17b53d3c19eb76e68eba39b643f6395",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "A303656: retain actual powers below the old 3-axis floor and certify L=2^-20",
+    "body": "A truncated companion integral handles H3=27225, full moduli, both literal endpoints and integer denominator. For all real X ≥ 2^(2^30) the safe cap is 18.4498461410617448%, physical cap 18.4466343687978417%. Both independent root scalers and native low scan match. Earlier but looser; not pointwise. No merge requested.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2516"
+  },
+  {
+    "number": 2515,
+    "head_sha": "c68edd0d39e43f2674e7620a0c38e3e96b2e2e7e",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "A303656 H91: short Fricke norm cover of the genuine all-top depth",
+    "body": "A deterministic relation box and its nonzero Fricke norms preserve complete common depths, lowering each candidate size to O(d^(1/3)) bits. The table still has O(d) entries and no all-top unit or existence result follows. Root replay includes the actual same-prime positive and negative depth controls. No merge requested.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2515"
+  },
+  {
+    "number": 787,
+    "head_sha": "ea7e051f8881dd625bda58d035ed822315b6ed01",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+    "body": "Initial independent audit of #356, #367, #693, and every PR from #765 through #774. Includes a human-readable theorem index, machine-readable evidence/dependency graph, offline checker, and a short follow-up ledger. Reproducible checks are separated from source receipts. No paper claim is promoted and no original work is merged by this documentation-only draft.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/787"
+  }
+]
