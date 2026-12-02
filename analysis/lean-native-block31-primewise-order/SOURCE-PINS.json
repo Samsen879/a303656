@@ -1,0 +1,32 @@
+{
+  "publication": "c8b6c985ea87c28908af6020c6e45ed57683cbc3",
+  "raw_archive": "D13_fixed_U_qp3_j10_s1_sixth_raw.zip",
+  "raw_sha256": "aa6e1e36006dd4f6077a83d7574f83a6bd09ee75802c33436965c2af4adea852",
+  "members": {
+    "PUBLIC_INPUTS.txt": "1537bd51806d535f2fed4300577b08a7efb7648abf8c43787b680f42c2a4c431",
+    "rank.json": "0c8c35419738761524413d84f8f146609fe2962bc8c500039ab818be6f77fa52",
+    "evidence/main_plan.json": "d5f093d527097a26d1029cedaa5cf4fc22122318968050413c314220711aecbd",
+    "evidence/main/stocks.json": "4cb1119d4a020b7610ef6ba7f856a23a6bff0769622f1d2ddfd2bd3b38822eaa"
+  },
+  "order_source_pr": 2764,
+  "order_source_sha256": "d608a6eb21adf7ea06e57a0210100645d3eda3ad0ee31db0eb434ed143a73d90",
+  "block": 31,
+  "phase": 10,
+  "modulus_bits": 3635,
+  "modulus_hex_sha256": "380397cb0f38077d82629e5a4682119f398a4444f67d867fa671cebc8e84029c",
+  "base": 3,
+  "exponent": 5168,
+  "order_factors": [
+    2,
+    2,
+    2,
+    2,
+    17,
+    19
+  ],
+  "reduced_hex_sha256": {
+    "2": "197c34e1ff1c4543c7d4162effa575945d938a2e994f5394ea10f0cee40566d1",
+    "17": "8093c64978255d6c5352c811b8c4221608fc6e11529aa9b2cc0e18f78b481a6c",
+    "19": "6eb8da72e654ae6c3bc1fc86566beeae00c2a9242ec2b76834350fa8b68c58f9"
+  }
+}
