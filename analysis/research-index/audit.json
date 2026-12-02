@@ -12851,6 +12851,83 @@
           "kind": "ledger relation, separate signed window"
         }
       ]
+    },
+    {
+      "wave": 357,
+      "manifest": "wave-357/manifest.json",
+      "source_map": "wave-357/indices/immutable-pins.json",
+      "verified": [
+        2825,
+        2827,
+        2829
+      ],
+      "release_side_followups": [
+        {
+          "from": 2825,
+          "to": 2822,
+          "kind": "same phase law and signed ray inputs, now full positivity triangle"
+        },
+        {
+          "from": 2825,
+          "to": 2792,
+          "kind": "joint matrix and directed order envelopes"
+        },
+        {
+          "from": 2825,
+          "to": 2790,
+          "kind": "uniform native fixed-pair theorem"
+        },
+        {
+          "from": 2825,
+          "to": 2802,
+          "kind": "negligible repeated numerical shifts"
+        },
+        {
+          "from": 2827,
+          "to": 2823,
+          "kind": "exact 3840-clip cumulative predecessor and its raw second archive"
+        },
+        {
+          "from": 2827,
+          "to": 2818,
+          "kind": "first 960 clips with original separate plan"
+        },
+        {
+          "from": 2827,
+          "to": 2808,
+          "kind": "original engine and sampled controls, no new native execution"
+        },
+        {
+          "from": 2827,
+          "to": 2764,
+          "kind": "same original block 31 support"
+        },
+        {
+          "from": 2827,
+          "to": 2785,
+          "kind": "original signed rank and affine endpoints"
+        },
+        {
+          "from": 2829,
+          "to": 2825,
+          "kind": "frozen positive stationary-point weights"
+        },
+        {
+          "from": 2829,
+          "to": 2822,
+          "kind": "finite labelled controls and signed envelope"
+        },
+        {
+          "from": 2829,
+          "to": 2790,
+          "kind": "uniform unequal-shift error, analytic constant not priced"
+        },
+        {
+          "from": 2829,
+          "to": 2792,
+          "kind": "joint divisor expansion and order envelopes"
+        }
+      ]
     }
   ]
 }

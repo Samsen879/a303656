@@ -1,5 +1,14 @@
 # A303656 最新研究索引
 
+## Wave 357 | independent replays
+
+- #2825: exact contact and stationarity establish the directed score optimum on the declared triangle, not the unknown full matrix.
+- #2827: 5,312 cumulative clips of (1,1), covered gcd 1 and whole gcd null, with exact omission control.
+- #2829: independent finite arithmetic and explicit remaining onset obstruction.
+
+[Audit and replay](wave-357/README.md) · [Dependencies](followup-dependencies-357.json)
+
+
 ## Wave 356 | independent replays
 
 - #2815: independently refolded all 2,469 immutable (17,17) receipts; exact whole gcd 1 and omission null.
