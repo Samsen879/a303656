@@ -1,0 +1,70 @@
+"""Directed class-8 moment budgets at an exact lower integer bit length."""
+
+from dataclasses import dataclass
+from fractions import Fraction as F
+
+from mass_prefix import retained_mass_charge
+from phase_bounds import first_cost, prefix_charge, tail_cost
+from repeat_uniform import TINY, repeat_cost
+
+TARGET = F(217, 250)
+
+
+@dataclass(frozen=True)
+class EndpointBudget:
+    support: F
+    slack: F
+    margin: F
+    weighted_first: F
+    unweighted_first_upper: F
+    raw_prefix: F
+    deletion: F
+    weighted_charges: dict
+
+
+def endpoint_budget(B, inputs, limiting_prefix, split):
+    """Uniform for either cut with this B in blocks 18 through 21."""
+    q = B.bit_length() - 1
+    assert 18 <= q <= 21
+    weights, scores, bases, rows, clocks = inputs
+    cutoff, far_cap = split
+    f, m, _, _, _ = first_cost(q, weights, log_floor=B)
+    f0, _, m0, _, _ = first_cost(q, (F(1),) * 8, log_floor=B)
+    assert f == f0 == F(7, 480) and 0 < m <= m0
+    raw, deletion, prefix = retained_mass_charge(q, scores[2], limiting_prefix, clocks, log_floor=B)
+
+    errors = []
+    for k, (score, row) in enumerate(zip(scores, rows)):
+        _, order, near = tail_cost(q, row, cutoff, log_floor=B)
+        size = max(abs(s) for entries in score for s in entries)
+        errors.append({
+            "prefix": prefix if k == 2 else prefix_charge(q, score, clocks, log_floor=B),
+            "physical repeat": sum(repeat_cost(q, score, log_floor=B).values()),
+            "phasewise order": sum(order.values()),
+            "typed harmonic": sum(near.values()),
+            "far reciprocal": F(3, 4) * size * far_cap,
+            "unequal-shift analytic": TINY,
+        })
+
+    D, Z, V = bases
+    drop = D - sum(errors[0].values())
+    unweighted = Z + sum(errors[1].values())
+    weighted = V + sum(errors[2].values())
+    assert unweighted > 0 and weighted > 0
+    comparison = drop - unweighted * max(F(0), 1 - (m / m0)**2)
+    norm = 60 * m**2 / (1 + F(1, 2**40))
+    return EndpointBudget(norm / weighted, norm / TARGET - weighted, comparison, m, m0,
+                          raw, deletion, errors[2])
+
+
+def first_passing_bit_length(evaluate, lo, hi):
+    """Find the adjacent failing and passing envelopes of a monotone ledger."""
+    assert evaluate(lo).slack <= 0 < evaluate(hi).slack
+    while hi - lo > 1:
+        mid = (lo + hi) // 2
+        if evaluate(mid).slack > 0:
+            hi = mid
+        else:
+            lo = mid
+    assert hi == lo + 1
+    return lo, hi
