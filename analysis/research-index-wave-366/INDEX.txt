@@ -1,0 +1,81 @@
+A303656 independent theorem index | Wave 366
+
+#2885 verified at d6e3bd2c6de7cfe1dd281085f32576d045dcea3d.
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Published #787 92cbc829fb5eb88adaf74e267c6c582bba410749.
+Priority chains #367, #356, #693, #765-774 retain attribution and scope.
+Wave 363 remains independently replayed locally and held from publication.
+
+Class 8, both literal integer cuts
+For every real X >= 2^1402086, the fixed score certifies strictly over
+86.8% witness support within 8 mod 60 separately on (0,floor X] and
+(floor X,floor 2X]. Its actual finite weighted quotient exceeds
+the finite unweighted quotient on each cut. The cut uses its own
+B=floor(log2 U), W=U-L, and class count
+J=floor((U-8)/60)-floor((L-8)/60). Eligible labels retain their
+multiplicity. J <= W/60+1 and W >= U/2 give the advertised support
+normalization. At X=2^1402086-1/4, the cuts have B=1402085 and
+1402086, with widths 2^1402086-1 and 2^1402086. At the onset both
+widths are 2^1402086 and the cuts have B=1402086 and 1402087.
+Integer availability counts a right-endpoint atom once and excludes
+an integer at the open lower endpoint. The native n=8, shifts 6 and 8
+control retains the zero norm and gives exactly this distinction.
+
+Independent rational recomputation, all enclosures times 10^-18
+
+B        Room versus 86.8%       Support proportion                  Relative margin
+1402085  [-1493391,-1493390]      [867999999428202543,867999999428202544] [14428345318322,14428345318323]
+1402086  [1149027,1149028]        [868000000439946046,868000000439946047] [14428357777507,14428357777508]
+
+The negative room applies to the declared ledger. It gives no upper
+bound on actual support below the onset. Independently recovered
+inverse-B polynomials for both first moments and the prefix, order,
+harmonic and repeat allowances. Both direct blocks q=20 and q=21 use
+the same cutoff 2^560, reciprocal charge cap 2^-28 and repeat factor 11.
+All error coefficients are nonnegative. Maxima in the order and repeat
+bounds preserve their monotonic direction. The retained-prefix excess
+is A+(10/B+25/B^2)(P+A), where A is the nonnegative raw axis error and P
+is the positive limiting prefix energy. The weighted first lower bound
+is positive already at B=2^20 and increases. The unweighted first upper
+bound decreases, and both second upper bounds are positive and decrease.
+Thus the support and the room increase, and the relative test increases:
+D_lo - Z_hi*max(0,1-(m_v^-/m_0^+)^2).
+The coefficient argument applies through B=2^22-1. An independent
+integer bisection recovers exactly the two adjacent integers above.
+
+No-gap bridge
+  B=2^21, direct: support >0.868422066036856043, comparison positive.
+  B=2^22, carried #2881: support >0.868714451360418653.
+  B=2^23, carried #2878: support >0.868240808490216098.
+  B=2^24 and up, carried #2877: support >0.868262142587199827.
+All carried tests have positive quotient margin by their blockwise
+bounds. I checked literal half-scale transitions and quarter-offset
+integer floors at each seam. Each cut chooses its own applicable
+integer block. The bridge does not require monotonicity across
+different ledgers.
+
+Immutable provenance and bounded checks
+#2881 05418c8c71787b4f2ba3fb958c49f4f2840240c9 (retained prefix).
+#2878 3bb4ef2afbfca5ab4855ad0c20876961ba416f86 (short Rankin split).
+#2877 c12f476fa2e8f32dd8d866915b1a5b2b3dedbf26 (higher-block bridge).
+#2885 endpoint_budget.py Git blob 50b93c2278203682db915a6da695283e52a66f72.
+#2885 manifest SHA-256 c648de6e40a6a8ef2079eecbab3fd19c7a8d04204e2d75b637cf4fe96645d6cd.
+Published verifier output matched its pinned receipt byte for byte.
+Receipt SHA-256 ede62b7c08ab65920c88b4d930e07c7aa8bd2d00cc2da8dde4a7359130fa81ed.
+Independent receipt SHA-256 cc82e9e223c34711b2ee3618d234d0827be8e22a4c7de2cf361e9846dfa6d7bc.
+This audit reuses the pinned primitive kernel and inherited analytic
+bounds and recomputes the new integer-B contraction and comparisons.
+
+Separate global and native scopes
+The audited #2384 global s=65 exception-density cap at
+75c52451f57643be7a2be85b3c7004308b422262 applies to all classes with
+denominator floor(2X)-floor(X). Its scope and the global frontier
+remain separate. The pointwise conjecture remains open.
+The #2884 j=10 sign (1,17) compact metadata at
+f9c2b5e2e034fe09702c9ab3fd83f08d25c77e66 extends the recorded
+prefix 6392 to 7320. It records 1280009502 terminal records, covered
+gcd 1, whole gcd null, and [7320,16001) still open. Omit-6392 adds
+[6392,6393). Native ledger: 68 nonempty excluded, five empty, one open.
+Metadata SHA-256 fb79c1517fdccb453499b76e35097038229b4a7e71c7e91f73960a23b663d2bf.
+The native status is metadata readback. No native sweep, archive scan,
+repository edit, or remote write was performed.
