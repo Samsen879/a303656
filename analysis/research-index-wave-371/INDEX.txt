@@ -1,0 +1,89 @@
+A303656 independent theorem index | Wave 371
+
+Verified #2905 at 0b4ecfac7ffad59610e327ef150637c4522e46ae,
+ordinary source subtree f392c54b1f0b82ff98f2d81e9d119f7521e8214f.
+Direct antecedent #2901 abcad7c9f7f7648eae00bb44e38af6c96dec5b22,
+source subtree b99fa0841095e8f548f100de4c31fabaad00bdda.
+#2896 e5f5ee9c89a80cbbc119f7afe74525af57583a0d supplies the projected
+prefix. The carried higher bridge includes #2885
+d6e3bd2c6de7cfe1dd281085f32576d045dcea3d. Frozen main is
+21ca85cc4eb2058ea165ceedabeb60425532a54d. Priorities #367, #356, #693
+and #765-774 retain attribution and scope. Wave 363 remains held.
+
+On the literal cuts (0,floor X] and (floor X,floor(2X)], write W=U-L.
+For eligible s, smooth availability equals 1-(s-L)_+/W and is at least
+1-s/U. Multiplying by the nonnegative marked density g and summing
+over the N eligible labeled shifts gives a lower bound. Since N<=M,
+the same nonnegative numerator divided by all M labels is a lower
+bound too. That numerator is the clipped raw sum. Replacing clipping
+by 1-s/U decreases it, keeping the deletion and availability charge
+together. The inherited lattice allowance transports this smooth
+bound to the integer sum, including the atom at s=U. The negative
+weight control gives -1/2 eligible versus -1/4 raw affine and excludes
+using this step directly on the signed first difference.
+
+Independent arithmetic rebuilt all 3,600 norm pairs modulo 60 and
+the fifteen marked entries. I used each actual terminal rotation and
+computed signed deviations by counting complete and partial exponent
+cycles with the head. At scale 10^-18 the largest base-3 and base-5
+terminal constants are [31897437185226791,31897437185226792] and
+[24396393870820994,24396393870820995]. The opposite-axis positive
+remainder numerators are [30594153926506474,30594153926506475] and
+[23092094255065378,23092094255065379]. The two directed raw linear
+losses vanish. The raw product coefficient is in
+[159516051605936424,159516051605936425]. The opposite-axis surcharge
+is (25/6)*((3/2)*e3+(5/4)*e5)/B^2 and both singleton heads cost at
+most 4/U. The geometric average shortcut fails its two-state control
+(9/8 versus 3/4). Small exact cuts include X=723/4, with W=180,181
+and 19,23 eligible labels out of 20,24 respectively. Both copies of
+shift 28 and their tags remain. The independent lower moment retains
+the old one as a fallback and uses only the new numerator for support.
+
+Directed enclosures in units of 10^-18
+
+ B       support ledger room         finite quotient comparator
+378559   [-4662240,-4662239]          [16239384554543,16239384554544]
+378560   [2166137,2166138]            [16239424296217,16239424296218]
+
+The old support room at 378560 is [-177248418432,-177248418431].
+The new first lower gain is [223885999717,223885999718]. Both
+registrations of the quotient comparator agree at the same bit lengths
+and the weighted second ledger is carried unchanged. The certified
+support lower bound at 378560 is bracketed between
+0.868000000829389952 and 0.868000000829389953.
+
+Nonnegative inverse-B errors preserve within-block monotonicity.
+Later q=19 and q=20 starts pass, and the old q=21 bridge passes.
+Quarter-offset controls preserve the true W, the class-8 count
+floor((U-8)/60)-floor((L-8)/60), and the included upper endpoint.
+For every real X>=2^378560 the certificate gives strictly over
+86.8% represented within 8 mod 60 and strict improvement of each
+actual finite weighted quotient. The adjacent miss is a failure of
+this sufficient support ledger. The comparator-only #2901 onset
+2^182299 still applies. The q=18 floor diagnostic with only the
+typed near charge and the first upper available is negative, in
+[-77988723528,-77988723527] at scale 10^-18. Its scope is the frozen
+ledger. The global s=65 density result and the pointwise conjecture
+retain their separate scopes.
+
+The public pin audit matched all 74 #2901 and 14 #2905 ordinary Git
+blobs. The overlay assembled 80 manifest-listed files: 69 unchanged
+predecessor paths and 11 increment paths, including five byte-exact
+predecessor aliases. All SHA-256 entries pass. The documented standard-
+library verifier reproduced the 19,267-byte public transcript exactly.
+The independent arithmetic used the previously audited primitive
+kernels, scores and analytic allowances. It matched 21 directed
+enclosures without calling the #2905 geometry or endpoint tester.
+
+#2901 source manifest SHA-256
+2593d38a71e2f49ae88d6a5baab0c5f89f7a627c96a4c6488f2a42d55c280884
+#2905 assembled-source manifest SHA-256
+f65d39a18b0d34b2d007987719aecfe102f15421fe61ed61d8efe4dd7a0da8dc
+#2905 public replay and fresh replay SHA-256
+32b4a63b0ecbbe7f54734abb9b29aefa324f796052ef82450098c31c804b5064
+Independent scratch output SHA-256
+6469e398d64af4d87fd28f3187731ecfed32f8f1515dc9ce42b8bbf862a033ad
+Local independent replay entry from workspace:
+python3 -IB wave371-input/independent.py wave364-input wave370-input
+
+No native sweep, archive publication or GitHub write.
