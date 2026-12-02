@@ -1,0 +1,21 @@
+{
+  "previous": "followup-dependencies-333.json",
+  "not_git_ancestry": true,
+  "verified": [
+    2609,
+    2610,
+    2612
+  ],
+  "release_side_followups": {
+    "2609": [
+      2606
+    ],
+    "2610": [
+      2605
+    ],
+    "2612": [
+      2594,
+      2596
+    ]
+  }
+}

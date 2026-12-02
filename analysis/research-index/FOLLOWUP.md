@@ -1,5 +1,7 @@
 # 发布时增补
 
+Wave 334: replayed the all-real weighted AP onset with literal endpoints and denominator (#2609), the marked rational-offset veto and joint grid (#2610), and the full serial fixed-U D=13 phase-47 certificate (#2612). The full serial success is separate from the killed partial parallel run.
+
 **Wave 333.** Independent full and thinned modulus reconstruction for #2597/#2591, exact mixed-cofactor additive supplement, original integer denominator and onset frontier; D=13 #2596/#2594 complete fixed phase j=48 and p2p3 allocation. See [wave 333](wave-333/README.md) and [edges](followup-dependencies-333.json).
 
 **Wave 332.** Independent audit of adaptive Stepanov #2584/#2579, full earlier onset `2^(251·2^22)` and all true integer-prefix payments, plus #2585/#2577 complete original D=13 phase 49 and literal factor assignments. See [wave 332](wave-332/README.md) and [dependencies](followup-dependencies-332.json).

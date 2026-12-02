@@ -1,0 +1,23 @@
+Launcher exit 1; native subprocess received SIGKILL.
+Traceback (most recent call last):
+  File "/workspace/scratch/dc076fb1d8af/a303656-stage-d13-phase47_full/verify_phase47.py", line 126, in <module>
+    results=heavy.result()+light.result()
+            ^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/dc076fb1d8af/a303656-stage-d13-phase47_full/verify_phase47.py", line 90, in check_jobs
+    return [check_job(job) for job in jobs]
+            ^^^^^^^^^^^^^^
+  File "/workspace/scratch/dc076fb1d8af/a303656-stage-d13-phase47_full/verify_phase47.py", line 83, in check_job
+    value,hits=run_lane(m,a+offset*b,b,count,D)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 92, in run_lane
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/workspace/scratch/dc076fb1d8af/a303656-wave-334-build/phase47-worker']' died with <Signals.SIGKILL: 9>.
