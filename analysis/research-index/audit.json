@@ -11466,6 +11466,44 @@
           2461
         ]
       }
+    },
+    {
+      "wave": 320,
+      "manifest": "wave-320/manifest.json",
+      "source_map": "wave-320/indices/analytic-pins.json",
+      "verified": [
+        {
+          "pr": 2502,
+          "head": "6cb8781e97b19db4f041d1abe27e6685752e1b25",
+          "scope": "L=1/1024 asym tail and full integer window; safe and physical distinct"
+        },
+        {
+          "pr": 2498,
+          "head": "a0cfdc6b59540eedd24ccfb3a8a363ca72e85ab7",
+          "scope": "L=1/512 necessary joint mass in symmetric architecture only"
+        },
+        {
+          "pr": 2501,
+          "head": "7e1b72ddaadb5a64f06d3d8aca61e39e89136757",
+          "scope": "Nonunit 13 stock and genuine gap, not wide-box closure"
+        }
+      ],
+      "release_side_followups": {
+        "2498": [
+          2494
+        ],
+        "2501": [
+          2499,
+          2496,
+          2493
+        ],
+        "2502": [
+          2494,
+          2490,
+          "wave-292",
+          "wave-314"
+        ]
+      }
     }
   ]
 }

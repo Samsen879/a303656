@@ -1,0 +1,38 @@
+[
+  {
+    "number": 2502,
+    "head_sha": "6cb8781e97b19db4f041d1abe27e6685752e1b25",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "At fixed Z=2^35, H3=10^6 and H5=40000, the complete asymmetric mixed tail, actual integer denominator, both endpoints and full moduli give a bound for every real X \u2265 2^(2^40). Root replay confirms safe 1858.645341872414 ppm and separate physical 1857.925381913380 ppm. Earlier but much looser than prior effective caps. No pointwise claim or merge request.",
+    "title": "A303656: asymmetric order reservoirs yield a full L=1/1024 window bound",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2502"
+  },
+  {
+    "number": 2498,
+    "head_sha": "a0cfdc6b59540eedd24ccfb3a8a363ca72e85ab7",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Exact second-generation library logs, an actual jointly added prime, and a short-joint-order mass bound at the fixed Z=2^33 point. The calculation leaves a strict genuine large-joint-order budget; it is not a proof that L=1/512 is impossible and introduces no new density cap. No merge requested.",
+    "title": "A303656: certify native order-overlap and the L=1/512 lattice requirement",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2498"
+  },
+  {
+    "number": 2501,
+    "head_sha": "7e1b72ddaadb5a64f06d3d8aca61e39e89136757",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Extends the linked 13-adic slopes to actual nonunit Gaussian anchors with the fixed original direction and gives a gap using the true denominator stock. Includes both literal seven-row controls, the physically rejected conjugate-factor swap, and root replay. Does not settle the low-depth wide box. No merge requested.",
+    "title": "A303656 D=13: nonunit Gaussian stock and full-depth slope gap",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2501"
+  },
+  {
+    "number": 787,
+    "head_sha": "7ef3480096210fc55deac5b14680b746b2f58667",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Initial independent audit of #356, #367, #693, and every PR from #765 through #774. Includes a human-readable theorem index, machine-readable evidence/dependency graph, offline checker, and a short follow-up ledger. Reproducible checks are separated from source receipts. No paper claim is promoted and no original work is merged by this documentation-only draft.",
+    "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/787"
+  }
+]

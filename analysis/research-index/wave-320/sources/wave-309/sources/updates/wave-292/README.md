@@ -1,0 +1,54 @@
+# Wave 292: 21 earlier-onset whole-window certificates
+
+The closed tail and the physical transfer pass for every integer \(57\le s\le77\), each on its own range of real \(X\ge2^{2^s}\). In particular the \(s=57\) cap is **224.250412942824 ppm**, and the \(s=62\) cap is **224.205204424172 ppm**. Probabilities use \(\lfloor2X\rfloor-\lfloor X\rfloor\). The two byte-pinned scalers agreed on the unrounded-sum ceiling and final numerator at all 21 onsets. [All exact rows](receipts/windows.txt)
+
+| \(s\) | Strict cap in ppm |
+|---:|---:|
+| 57 | 224.250412942824 |
+| 59 | 224.218457811241 |
+| 61 | 224.207586914184 |
+| 62 | 224.205204424172 |
+| 63 | 224.203784064258 |
+| 64 | 224.202931294210 |
+| 65 | 224.202415659784 |
+| 66 | 224.202101665407 |
+| 77 | 224.201592732759 |
+
+The separate Wave 290 cap of 224.203038063908 ppm applies from \(s=63\). The Wave 291 Q1 enhanced caps, 224.202331699700 ppm at \(s=64\) and 224.202112441697 ppm at \(s=65\), are also tighter at their respective onsets. The audit retains the separate #2384 record at \(s=65\) and the #367, #356, #693 and #765–774 priority scopes. This family concerns positive exception-rate bounds. A zero rate, the pointwise conjecture, original \(C/T\), and an H91 tenth witness remain open. [Frozen #2384](https://github.com/Samsen879/a303656/tree/75c52451f57643be7a2be85b3c7004308b422262/analysis/r6_s65_whole_window_marked_exponent_clock)
+
+## Exact sparse-polynomial domain
+
+Use \(Z=2^{s-2}\), \(H_3=\lfloor Z^{1/4}\rfloor^2\), \(H_5=\lfloor(9Z/100)^{1/4}\rfloor^2\), and the complete \(Q=\operatorname{lcm}(q_Z,L_3(H_3),L_5(H_5))\). For the sparse-polynomial proof let \(m\ge10^6\) be the larger real subgroup size, \(m\le h\le m^2\) the joint size, and \(z=(mh)^{1/3}\). Keep \(A=\lfloor .8z\rfloor\), \(M=\lfloor1.6z\rfloor\), \(B_0=\lfloor h/A\rfloor\) and \(C_0=1+\lfloor(MA+M(M-1)/2)/(AB_0)\rfloor\). Since \(z\ge10^4\), \(A\ge.7999z\), \(M\ge1.5999z\), \(A\le m\), \(AB_0\le h\) and \(A/h\le.008\). The maximal exponent of a sparse block is strictly below \(z^3/A+A<(4/3)z^2\). If \(4(mh)^2\le p^3\), this is below \(p\), and also \(M<p\). Thus sparse exponents are distinct in the field and the least-block falling-factorial Vandermonde test at \(1\) is valid. There are strictly more unknowns than derivative constraints, the auxiliary polynomial is nonzero, and the indicated multiplicity is valid in characteristic \(p\).
+
+Divide the degree bound by \(Mz\). Its three terms are bounded in sum by
+\[
+ \frac1{.7999\cdot1.5999}+\frac{.8}{1.5999\cdot10^4}
+       +\frac{1.6}{.992}<\frac{12}{5}.
+\]
+When \(4(mh)^2>p^3\), the same normalized Jacobi estimate costs \(3/p\) after the true \(1/(ab)\) diagonal, where \(a,b\) are the two actual prime orders. The frozen kernel \(1/(ab)+(12/5)/(mh)^{2/3}+3/p\) therefore applies down to the new minimum order. [Frozen sparse proof and complementary Jacobi normalization](sources/GLOBAL_ENERGY_AND_TAUBERIAN.md)
+
+## Complete conditional clock and unmarked integral
+
+At an unretained prime \(p\), condition on the actual collision classes of all four exponents modulo the prime clocks. Fix any three full addresses, and let the remaining 3-exponent run over a uniform coset of size \(k/\gcd(a,k)\) modulo the coprime full cofactor, where \(a=\operatorname{ord}_p3\), \(k=\operatorname{ord}_m3\). The equality specifies at most one image. Dropping the extra \(p\)-power condition is legitimate even when the cofactor contains powers of 5. The usual unconditional \(1/k\) bound holds as well, so the \(3/p\) term may still be charged by the original cofactor minimum, once. All \(p^\nu\) contribute \(1/(p-1)\); positivity permits extending the cofactor set after taking the conditional bound.
+
+For clock level \(j\), \(k/\gcd(a,k)\le j\) implies the cofactor divides \(3^{ai}-1\) for some \(i\le j\). The product of the cyclotomic values through \(j\) contains their LCM. With \(S(j)=\sum_{i\le j}\varphi(i)\), its log after adjoining the low-prime product is at most \(a\log3\,S(j)+j+37000<1.1aS(j)\). The additive \(j\) follows by bounding the absolute logarithm correction in each cyclotomic factor by \(\sum_{d\ge1}-\log(1-3^{-ad})<1\). Also the containing integer includes \(3^a-1>e^a\), so its log-log exceeds \(\log a>19\). Trial division independently confirms 1,914 inert low-panel primes, log of the augmented product below 37000, and its Euler factor above \(37/5\). In the totient bound use \(e^\gamma<891/500\) and the exceptional-safe reciprocal-log constant below \(2.51\). Monotonicity on the domain precedes substitution of the upper log size. The exact weights \(1/[j(j+1)]\), \(S(j)\le j^2\) and \(\sum_{j\ge1}\log j/[j(j+1)]\le1\) give the full cofactor coefficient \(\alpha\log a+\beta\), with \(\alpha=891/3700\) and \(\beta=(21/10)\alpha+133/7400\). [Rosser–Schoenfeld, Theorems 15–16](https://projecteuclid.org/journals/illinois-journal-of-mathematics/volume-6/issue-1/Approximate-formulas-for-some-functions-of-prime-numbers/10.1215/ijm/1255631807.full)
+
+For log mass at most \(q\) of primes above \(Z\), the running mass is bounded by \(\min(q,ux-\ell Z)\) at \(x\ge Z\), with \(u=1.0001,\ell=.9999\), using BMOR modulo 4 and adding the prime 2. The negative term at the actual lower Abel endpoint retains \(\ell Z\). Extending this comparison down to \(\ell Z/u\) gives the upper CDF \(K_Z\log(1+q/(\ell Z))\), with \(K_Z=uZ/((Z-1)\log Z)\). Apply the inherited marginal order capacities, using the common quantile \(q\). Each kernel is a product of decreasing positive functions, since \(x\mapsto(\alpha\log x+\beta)x^{-e}\) decreases for \(e=1,2/3\) in this domain. In the subgroups kernel first use \(\log a\le\log m\). This is an upper bound for the actual joint order law under arbitrary dependence. [BMOR theorem 1.2](https://arxiv.org/pdf/1802.00085) · [Order capacities and positive CDF comparison](sources/GLOBAL_ENERGY_AND_TAUBERIAN.md)
+
+Put \(q=\ell Zt\). Relax the complete decreasing kernel to the lower quantiles before bounding \(\log \max(H_3,\sqrt{q/A_3})\le \frac12\log Z+.55+\frac12\log_+t\), where \(A_3=167/500\). For the non-diagonal denominator use \(m\ge\sqrt{q/A_3}\), \(h\ge(q/3.91)^{2/3}\), giving \(Z^{-7/9}\); the normalized integrals are bounded by \(275/56\) and \(81/49\) for \(1\) and \(\log_+t\). Its total coefficient is below \(2.082\). For the diagonal split at \(t=1\), using \(H_3H_5\ge .999\cdot.299 Z\) first and both square-root quantiles second. The two constant integrals are bounded by \(.694\), and the log-tail by \(1\). The resulting diagonal coefficient is below \(.369/Z\).
+
+The independent retained-power union uses \(53/(10\sqrt Z\log Z)\) and the full \(L_3(H_3)\), since any missing higher power has actual order greater than \(H_3\). With its frozen cofactor bound it costs below \(1.317/Z\). For the \(3/p\) component the previous proof extends to \(\log Z>38\) using the same Abel lower boundary and the exact coefficient \((15/37)[2^{55}/(2^{55}-1)](1.188+.688/38)1.0003<1/2\) for the \(1/p\) component. The inherited \(9/Z\) reserve is therefore valid. Adding gives the strict payable bound \(B_Q<(21/10)Z^{-7/9}+11/Z\). [Complete higher-power proof](sources/FULL_LCM_POWER_TAIL.md) · [Directed constants](constants.py)
+
+## Full modulus, marked bands and actual window
+
+The independent bound checks \(38<\log Z<52\), \(H_3\ge.999\sqrt Z\), \(H_5\ge.299\sqrt Z\), the full lattice log guard, the split/inert Euler and low-depth hypotheses, and the endpoint reserve at all 21 tuples. The minimum certified log-slack floor is \(260145346843428\). For each first omitted exponent \(j\) at 5 or 17, \(p^j>Z\) and the exact lifted order \((p-1)p^{j-1}\) exceeds \((4/5)Z>\sqrt Z\). Hence neither reservoir can restore the first omitted power where applicable. The 5-axis contributes no 5-power. The inert signed core is \(Q_I=216\prod_{p\mid Q,\ p\ge7,\ p\equiv3\bmod4}p\); adjoining \(64,5,17\) divides the full \(Q\). [Exact guard, depth and denominator replay](receipts/independent.txt)
+
+The existing larger-cycle \(7\lambda/5\) lemma applies using lower prefix lengths from \(a=.91c\), \(b=.621c\), with actual cycling losses three and one. Each bucket takes the minimum of the two enveloping estimates while retaining the conservative extra \(20/(3a^2)\) allowance in the raw mass normalization where the replay uses it. For the marked old estimates, comparison uses the uninflated cyclic pieces \(A,B\) with \(B/A\ge35/24\); the extra nonnegative 3-axis allowance stays on the upper-bound side. The split-5 and split-17 comparisons cost \(9/20\) and \(27/40\). The alternative branches scale by their Gaussian mass ratios \(1/5\) and \(141/1700\) and the actual one-step length allowance, both below the corresponding factors. This proves the comparison for each bucket minimum, preserving the 3- and 5-axis transients, full signed terminal mass and overflow. The raw split marks are transported with their respective omitted-tower charges. [Three-halves convolution and physical signed interface](sources/THREE_HALVES_BAND_INTERFACE.md)
+
+At each real \(X\) both shifted physical endpoints \(X-\sigma,2X-\sigma\) use the same literal multiset constructed at \(X\), including all duplicate labels. The weighted AP period \(680m_0\) fits the inherited reserve. The full raw modulus and the augmented signed modulus obey the inherited lattice bounds. Each endpoint main length is subtracted pairwise before averaging the error, with the exact final count \(\lfloor2X\rfloor-\lfloor X\rfloor\) and the two reserve ticks. The families use fixed \(Q,Z,H_3,H_5\) once \(s\) is chosen. The length lower bounds increase with \(X\); positive raw ledgers and the endpoint-valid signed band envelopes can be frozen at the left endpoint using the inherited monotonicity and reserves. No re-enumeration of the frozen low-history addresses is needed for this transport. [Pinned physical transfer](https://github.com/Samsen879/a303656/tree/44805280456228a4caa32824da7bd8452514b7ab)
+
+## Exact matching budget at \(s=62\)
+
+The zero-tail ledger is 1,366,974,214 ticks. The input \(559602291/10^{24}\) yields 1,453,057,498 ticks in both allocation replays, matching the separate \(s=63\) ceiling. The next input unit yields 1,453,057,499. At \(s=61\) zero tail already costs 2,186,886,139. The directed independent right sum at \(s=62\), on \([2^{28},2^{108}]\), gives \(1684889512/10^{24}\) as a downward number for the coefficient-one **order quantile majorant**. Accordingly changing its uniform cofactor coefficient alone cannot meet this ledger's matching budget. That lower bound says nothing about the true omitted tail or whether a different estimate can match the cap. [Exact boundary cases](receipts/boundary.txt) · [Independent lower sum](receipts/independent.txt)
+
+Replay with `python3 -IB verify_bundle.py` from this directory. All data and source hashes are sealed in the manifest.

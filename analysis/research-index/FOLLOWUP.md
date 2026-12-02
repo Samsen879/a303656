@@ -1,5 +1,7 @@
 # 发布时增补
 
+**Wave 320.** Independently verifies the asymmetric certificate #2502 from L=1/1024 (1858.645341872414 ppm safe), the exact necessary joint-mass budget #2498 for a different symmetric architecture, and the native nonunit stock gap #2501. The latter is not wide-box closure and the onset is not pointwise. See the [sealed evidence](wave-320/README.md).
+
 **Wave 319.** Independently verifies #2497 degree-(3,5) genus-five and genus-four triple poles, #2500 exact native closed-strip zero modes on specified paired rays, and #2499 oriented unit-norm 13-adic graph (independent precision 13^8). No isolated, all-angle, Boolean or global-integer claim. See the [sealed evidence](wave-319/README.md).
 
 **Wave 318.** Independent replay of #2494 (L=1/256, 286.711967409575 ppm safe) and #2490 (L=11/1024, 246.986385225694 ppm safe), both full integer windows and complete moduli. Independently certifies #2492 relative-direction J1/J13 unit slices, not full all-top. The restored UTF-8 heads match the decoded original artifacts. See the [sealed evidence](wave-318/README.md).
