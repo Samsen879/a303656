@@ -1,0 +1,20 @@
+{
+  "repository": "Samsen879/a303656",
+  "publish_pr": 2852,
+  "head": "92c222db65aeb79157985c1f0de3eccb0677ce10",
+  "directory": "analysis/d13-j10-s1-sign1-prefix-14656",
+  "certificate": {
+    "file": "range_certificate.json",
+    "sha256": "295449cda85a81114e692c0cf2e39a9a82e74fcfb66dfce4e1e9ffa25bb502da",
+    "git_blob": "75eb2da59e79db9db94907e7675abe96b0296421"
+  },
+  "rank": {
+    "file": "rank.json",
+    "sha256": "0c8c35419738761524413d84f8f146609fe2962bc8c500039ab818be6f77fa52",
+    "git_blob": "040356e035b97eed7949557e5a011239ddfb40db"
+  },
+  "proof_sources": {
+    "D13-native-low-s-route-incidence.zip": "4e1157d52943143cb2a1f805949ae251ca15e0beb1f5ba08ba7bc1809dd8f122",
+    "D13-native-block31-primewise-order.zip": "aee89fa97ffb863a917e9ba29f80babebfa3ff9adb7c9bf6784e33c956e84f9f"
+  }
+}
