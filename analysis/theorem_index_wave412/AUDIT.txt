@@ -1,0 +1,165 @@
+A303656 theorem index | Wave 412 | Unbalanced split-semiprime envelope
+
+Verified #3071 at 4e0f7d6ceb5ba49deac66dca6392199f9cbab2d1 against
+frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+
+Scope and bound
+  For distinct eligible split-prime products D=pq<=X^kappa with
+  p,q<=v=X^beta, fixed 0<beta<1/87 and 0<kappa<1/72, the original
+  signed smoothed bulk packet obeys
+    O(H(1+log L) sum_D 1/D + X^(23/36+epsilon) sum_D D).
+  Here H=C X^(2/3), B=H/log log X, and L=1+log X. The sum is over
+  distinct denominators. The estimate applies to all original nonzero
+  harmonics in the set, every magnitude clip and either open sign,
+  separately in phases 73 and 181 mod 216, for every real Z in
+  [X/3,X]. The bulk restriction is a0<=Z-H. Both original physical
+  cuts remain closed upper disk minus closed lower disk. The zero
+  harmonic, turning rows, other denominator types and pointwise
+  Boolean conclusion remain outside this certificate.
+
+Signed extraction when the primes lie in different bins
+  For each original bin j let s_j be its count of marked variables
+  and let e_k be elementary sums of its actual optional root
+  weights. Starting from prod U_j - sum_i V_i prod_{j!=i} U_j,
+  extract the coefficient of the two marked variables with
+    U_j^(s_j)=(-1)^s_j sum_{k<m_j-s_j} (-1)^k e_k,
+    V_j^(s_j)=e_(m_j-s_j),
+    m_j=13+2j.
+  This uses the unique coefficient in each disjoint bin. If two
+  primes occupy different bins, each of those bins has s_j=1.
+  The U factors each acquire their own sign; the V factors keep
+  the displayed positive coefficient, including when V is in a
+  marked bin. The outer subtraction stays in place.
+
+  The exact line counts give t_p=y_p R_p/p<=8/15 and sum t_p<=4
+  in each bin. For its physical Euler product Q_j, Q_j>=exp(-60/7).
+  Bonferroni at the shifted cutoff bounds the truncation and
+  correction relative to Q_j by
+    E_j=exp(60/7)*4^(11+2j)/(11+2j)!.
+  This remains valid for either parity of m_j-s_j and is summable.
+  Thus signed coefficient extraction costs only an absolute factor
+  on the optional Euler product. The original split Mertens bound
+  yields W_g(A)/L, uniformly in the two marked primes, because
+  dropping p,q in the product costs at most (1-2/5)^(-2).
+  The exceptional integer A(gA-n)(gA+n) is nonzero and of size
+  O(X^3) on the original rows. Its large prime tail and the
+  fixed-modulus product give W_g<<1+log L and W_g<<V_g.
+
+Original projected support and weights
+  For ell|D, k=ell*u has projected r=D/ell and true period 108r.
+  It keeps the original phase and the gate r|m(m+24); the lift
+  weight is exactly mu(ell) product_{p|ell} R_p/p. The normalized
+  surviving coefficient uses 1/(108r). Each projected list comes
+  from an open sign of k, so zero stays excluded before applying
+  #3066's exact swept-period cancellation. The first harmonic has
+  magnitude 1/(108r) even when that harmonic cancels between
+  Mobius terms in the full reduced numerator sum. Thus activity
+  gives S>>B/r with r the survivor. Replacing r by the input D
+  can certify nonexistent support in the full-removal piece.
+
+  The absolute omitted-prime weight is O(r/D) since R_p<=4.
+  Near the actual endpoint the marked count on length Y>>H costs
+  O(Y/r), including at r=1. Prime assignments divide the literal
+  norms separately. The two resulting linear forms have fixed
+  resultant 24 and product coefficient height O(r), with no fixed
+  prime divisor. Nair-Tenenbaum applies because the parameter
+  has size X/r and length at least H/r; X/r>>r and H/r>>
+  (X/r)^(1/4) under the product guard. No comparison between
+  p and q is used. The O(r/D) weight therefore gives exactly a
+  1/D reciprocal payment, after the signed coefficient extraction.
+  The central near shell includes the original representatives
+  within 2Delta even on a multi-period sweep. The independent
+  count of physical shells in #3058/#3066 continues to apply.
+
+  In the small-top branch the top-box side is >>X^(1/6-kappa)/G,
+  so it contains every modulus of the X^o(1) expansion of V_g.
+  Its top count is O(U^2/X), with no large-box boundary loss.
+  The completed zero term has the survivor denominator r. The
+  same holds on the large-top branch above and below its pivot
+  switch; the inflated affine width has X/(U K^2)<=L^-2 and
+  is fully paid. The main terms after weighting and summing
+  are O(H(1+log L)/D) per input D.
+
+Exact shared modulus and power margin
+  With d=gcd(Q_0,r), retain dQ_0 for the inverse class and the
+  extra companion digit even when p^2 or q^2 divides Q_0.
+  At most O(r) branches occur per pivot. On the stratum d,
+  sum_{Q_0<=Y,gcd(Q_0,r)=d} sqrt(dQ_0)<=Y^(3/2)/sqrt(d).
+  This uses only multiples of d and remains uniform for unequal
+  p,q, or for an empty stratum. The small-top bound after the
+  kernel is O(H X^(-1/4+epsilon)r). On the large-top branch,
+  both estimates match at w=X^(-1/18) with error
+  O(X^(23/36+epsilon) r). The bounded number of survivors
+  gives sum_{r|D}r<=4D. Summing distinct integer products up
+  to X^kappa costs O(X^(2kappa)) in the D sum. The remaining
+  margin against X^(2/3) is 1/36-2kappa>0, after choosing a
+  sufficiently small epsilon and absorbing the polylogarithms.
+
+Growing family and exact log-wide reciprocal limitation
+  With J=floor(sqrt(log L)), P0=exp((log L)^3), and Q0=X^(beta/2),
+  the J by J dyadic union has reciprocal mass
+  O(J^2/((log L)^3 L))=O(1/(L(log L)^2)). Its factors split
+  into disjoint lower and upper sets, so products are distinct.
+  This example uses kappa=beta as in the source. For smaller
+  preassigned kappa, use any fixed upper-scale exponent
+  b<min(beta,kappa); the same calculation gives ratio X^(b-o(1))
+  and respects the original product cutoff.
+
+  The separate log-wide family keeps p in [P0,P0^(1+delta)]
+  and q in a single dyad at X^b, with delta>0 fixed. For an
+  arbitrarily preassigned kappa choose 0<b<min(beta,kappa);
+  kappa=beta allows the source's 0<b<beta. Split Mertens gives
+  the p reciprocal sum (1/2)log(1+delta)+o(1).
+  The fixed-modulus prime number theorem and partial summation
+  give the q reciprocal sum asymptotic to log(2)/(2b log X).
+  Therefore the actual reciprocal mass of the distinct products
+  is asymptotic to log(1+delta)*log(2)/(4b log X). This is
+  a limitation of the reciprocal allowance: its principal bill
+  is then of order H(1+log L)/L. The calculation gives no lower
+  bound on the actual signed packet.
+
+Independent exact controls
+  Primitive top (s,2), initial bottom (s-3,2), p=17 and q=1009,
+  X=2^1440, beta=1/96, kappa=1/80 and v=32768. Both native
+  phases and numerator signs passed for all four shared-pivot
+  strata, with exact depth two at each shared prime. At both
+  endpoints, for survivors (1,17,1009,D), the first harmonics
+  respectively are inactive, outer, plateau, plateau. Additional
+  original rows put the full-removal first harmonic on both
+  plateaus. The two literal atom controls are (1,0).
+  The false coarse shifts +108972 and +1836 preserve the
+  determinant, phase and other prime but fail the shared
+  gate at 17 and 1009 respectively. Their bad m residues are
+  14 and 225, and the corresponding extra digits change.
+
+  The independent signed replay evaluates all 1746 split primes
+  in the original bins on literal row weights, compares four
+  0/1 corner evaluations with the shifted mixed coefficient,
+  and verifies that changing the marked V signs changes the
+  result. Both marked-bin V corrections are nonzero, with
+  bin(p)=1 and bin(q)=0. The finite unequal-dyad audit sums
+  16 distinct products with exact reciprocal mass
+  31687019811168/16756295498893613.
+
+Immutable pins and replays
+  #3071 analysis/gap24_unbalanced_semiprime_envelope
+    PROOF.md SHA-256 1a024e9d4303d2ce9a16d69b168ea5add6dc08d3607066f26be7eee3f034fc3e
+    replay.py SHA-256 a35184aa2d5ad0ae57108ffe7a5f4d5418088f890af4cc3e7d59406c53e6dc4b
+    Exact producer stdout SHA-256 eec48bdf684e5712c012180261e056d8820c6799d55b63920d624c4ddf60b484
+  All four producer manifest checks passed and cold stdout
+  matched byte for byte. Independent run:
+    python3 -I -B wave412-input/independent.py
+  #3066 6d807438f67e87e01c70657f0e652c2429ac0e2e (Wave 411)
+  #3062 6b060c3cdd301d9a0aef3e6f5158d8e5b915f388 (Wave 410)
+  #3058 e0357cd5461c5734fddc17a440846d15025556fb (Wave 410)
+  #3039 ac0d2d706367cb8e181bb64ebb42244d54df0749 (near and CRT)
+  #3032 a963c7a587165003ef1a90d2931259d1d5b2578d (signed extraction)
+  #3029 a5c7544a5d0cf779ea6e2ae7da4ba677259ac7d8 (projection)
+  #2353 a1b996637cd56b0de19fe82d7cece9bebefa1d55 (physical cuts)
+  #2276 e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb (Brun support)
+  Nair-Tenenbaum Corollary 3:
+    https://tenenb.perso.math.cnrs.fr/PPP/ShortSums.pdf#page=7
+  Williams fixed-modulus Mertens: https://doi.org/10.1016/0022-314X(74)90032-8
+  Fixed-modulus PNT: https://kskedlaya.org/ant/chapter-5.html
+  Historic priority pins #367, #356, #693 and #765 through #774
+  and the explicit-onset frontier are unchanged.
