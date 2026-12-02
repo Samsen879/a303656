@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 331.** Independently audited #2571/#2565 actual-anchor cyclotomic and finite-layer filtration, exact tail and denominators, plus #2572/#2564 original D=13 signed-phase and unique-axis results. The pinned L20 bounds are safe 7.9173000499723070%, physical 7.9140882777084039%; identical onset. See [wave 331](wave-331/README.md) and [dependencies](followup-dependencies-331.json).
+
 **Wave 330.** Independent checks of weighted hexagon #2560, antecedents #2558 and #2556, and exact fixed-U support costs #2559. Hexagon safe 8.7594332245356281%, physical 8.7562214522717250%, unchanged integer-window onset. See [wave 330](wave-330/README.md) and [dependencies](followup-dependencies-330.json). This is a pinned audit snapshot, not a project-wide maximum.
 
 **Wave 329.** Independently reproduced the exact #2550/#2545 joint-order L20 ledger (safe ≤9.8747708766831993%, physical ≤9.8715591044192962% from the same integer-window onset), and the original #2544/#2547 fixed-U assignments and two-sided divisor threshold. See [wave 329](wave-329/README.md) and [the dependency edges](followup-dependencies-329.json). These are the Wave 329 pins, not a claim of latest project-wide limits.
