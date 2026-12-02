@@ -1,0 +1,56 @@
+[
+  {
+    "number": 2526,
+    "head_sha": "9c6256023abadb4b874075004bc69ee6884b20ba",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "A303656: improve periodic-prefix convolution to uniform 9/8 using actual fibers",
+    "body": "Corrected the proof at r=n/m by splitting the exact last minimum at n=1/2. Coefficient 1 for two first-cycle prefixes (any finite additive group), 9/8 uniformly, and coefficient 1 for the exact mod-349 projection family. The new window bound uses only 9/8: independently replayed safe 14.2057755979009377% and physical 14.2025638256370346% with unchanged onset X≥2^(2^30), exact integer denominator and both physical endpoints. Projected conductor refunds are not claimed. Antecedent #2525 exact `f80235311247d6516660e1efd8da9a675b10e5e4`. No pointwise claim.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2526"
+  },
+  {
+    "number": 2525,
+    "head_sha": "f80235311247d6516660e1efd8da9a675b10e5e4",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "A303656: prove a stronger universal periodic-prefix convolution bound",
+    "body": "Coefficient (1+sqrt(2))/2 for arbitrary finite-additive-group periodic lists with distinct states; 4,661 finite original controls do not substitute for the proof. Full exact reruns at unchanged X≥2^(2^30) give 14.6628532315616190% safe and 14.6596414592977160% physical, with integer denominator, complete mixed moduli and both physical endpoints. Exact antecedent #2522 head 1290a63049479107becce46ea919f0506308a8c4. No pointwise assertion.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2525"
+  },
+  {
+    "number": 2522,
+    "head_sha": "1290a63049479107becce46ea919f0506308a8c4",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "A303656: lower the same-onset whole-window cap using certified odd-part rank",
+    "body": "Frozen real onset X ≥ 2^(2^30), both physical endpoints, true floor(2X)−floor(X) denominator. Certified odd-prime support and axis-base stripping lower the safe cap to 16.2771122972403193% and the physical cap to 16.2739005249764162%. Root independently reran both inherited full scalers, including the AP guards, tail, and physical signed interval. Antecedent #2519 exact head 89619c6ec9d5c84193bcf66fdb7f328b1ce90a54. No pointwise claim or merge.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2522"
+  },
+  {
+    "number": 2524,
+    "head_sha": "0af85b722b1eac34c04fef5a048cc684b9787caf",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "D=13: remove the four possible divisors in the high-quotient annulus",
+    "body": "Literal fixed-U positive-R high-t channel only. All actual k in (K+2^5500,K+2^7627] fail exact divisibility, independently certified by a quartic primitive reduction and by Sturm with zero roots. With #2521 (exact f66263a4b7ee8ac8e23f636e8d57935fe1df19e4) the full specified interval [K,K+2^7627] is closed, not the entire bridge. No new anchor. Root revalidated archive and exact receipt `5e760d01744ca8bda3e2196609d5b7111d18b2e859d20fedf05b76c1ce01e47d`.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2524"
+  },
+  {
+    "number": 2521,
+    "head_sha": "f66263a4b7ee8ac8e23f636e8d57935fe1df19e4",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "D=13: certify a high-quotient divisor exclusion by a fixed-dimensional lattice",
+    "body": "Pure number theory for the literal fixed-U positive-R high-t bridge only. A checked cubic excludes all divisors of the exact N0 in [K,K+2^5500]; a separate pigeonhole argument gives at most four divisors up to K+2^7627, without identifying them. Earlier interior strips are context, not prerequisites. The two supplied original seven-row anchors independently replay, with no new witness and no global exclusion. Root reproduced SHA256SUMS and receipt `7022c3e335c5790703db2827eb13bfd2c40a346d42c666f30f78ac6a9c97e930` from the archive.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2521"
+  },
+  {
+    "number": 787,
+    "head_sha": "9968ea02cb44b90dd2f93df83fca976d856d068f",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+    "body": "Initial independent audit of #356, #367, #693, and every PR from #765 through #774. Includes a human-readable theorem index, machine-readable evidence/dependency graph, offline checker, and a short follow-up ledger. Reproducible checks are separated from source receipts. No paper claim is promoted and no original work is merged by this documentation-only draft.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/787"
+  }
+]

@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Wave 326 independently verifies the corrected 9/8 proof and 14.2057755979009377% safe whole-window cap at X ≥ 2^(2^30) in #2526, its #2525 and #2522 antecedents, and the genuine #2524 annulus combined with #2521. The newest #2529 factor-one and #2527 deep phase are separate later results. See [the audit](wave-326/README.md).
+
 Wave 325 independently checks #2519 at unchanged real onset, #2521's initially closed divisor-free interval and separate four-candidate cap, and #2520's two actual order-221 exclusions. Scoped to individual certificates. Stronger #2522, #2524 and #2525 are queued separately. See [the audit](wave-325/README.md).
 
 Wave 324 independently verifies whole-window safe caps of 9.9210326245327394% at X ≥ 2^(2^31) (#2514) and 18.4498461410617448% at X ≥ 2^(2^30) (#2516), with the original integer denominator and physical endpoints. #2515 verifies the short Fricke depth covering method, not the existence or absence of an all-top obstruction. See [the audit](wave-324/README.md).
