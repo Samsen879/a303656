@@ -12065,6 +12065,33 @@
           "kind": "remaining-native-j13-low-s-windows"
         }
       ]
+    },
+    {
+      "wave": 342,
+      "manifest": "wave-342/manifest.json",
+      "source_map": "wave-342/indices/new-antecedent-pins.json",
+      "verified": [
+        2754,
+        2756,
+        2755
+      ],
+      "release_side_followups": [
+        {
+          "from": 2754,
+          "to": 2752,
+          "kind": "fixed-period-weight-estimator-ceiling"
+        },
+        {
+          "from": 2756,
+          "to": 2752,
+          "kind": "residue-conditioned-total-budget"
+        },
+        {
+          "from": 2755,
+          "to": 2646,
+          "kind": "frozen-payment-substitution-obstruction"
+        }
+      ]
     }
   ]
 }

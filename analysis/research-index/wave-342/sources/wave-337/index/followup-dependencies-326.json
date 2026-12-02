@@ -1,0 +1,78 @@
+{
+  "main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "release_side": {
+    "pr": 787,
+    "head": "9968ea02cb44b90dd2f93df83fca976d856d068f",
+    "predecessor_paths_reported_by_root": 174
+  },
+  "preceding_local_seal": "269824928fe02b0a893aa002b996005d2603c671",
+  "heads": {
+    "2526": "9c6256023abadb4b874075004bc69ee6884b20ba",
+    "2525": "f80235311247d6516660e1efd8da9a675b10e5e4",
+    "2522": "1290a63049479107becce46ea919f0506308a8c4",
+    "2524": "0af85b722b1eac34c04fef5a048cc684b9787caf"
+  },
+  "upstream_pins": {
+    "2518": "547768fb3356c58cc5a501cda27ab31e6f5e8b53",
+    "wave-308": "46d03fe9fa1252e49dbd1503e18b4976f7698e02",
+    "2515": "c68edd0d39e43f2674e7620a0c38e3e96b2e2e7e",
+    "2516": "2c29fae0a17b53d3c19eb76e68eba39b643f6395",
+    "2508": "2e7ee2d2978d25c82f12a9fa9e5a7e09b82481cf",
+    "2506": "0ccb828540eb1e85cedc6cf26369148d2f00d094",
+    "2519": "89619c6ec9d5c84193bcf66fdb7f328b1ce90a54",
+    "2521": "f66263a4b7ee8ac8e23f636e8d57935fe1df19e4"
+  },
+  "priority_prs": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "edge_kind": "mathematical input or byte provenance; not Git ancestry",
+  "edges": [
+    [
+      2526,
+      2525,
+      "Previous periodic-prefix and whole-window scalers, unchanged transient terms."
+    ],
+    [
+      2525,
+      2522,
+      "The ranked actual-divisor bounds and the two frozen physical window scalers."
+    ],
+    [
+      2522,
+      2519,
+      "Same-onset retained-prefix baseline and full-tail / signed endpoint transfer."
+    ],
+    [
+      2522,
+      "wave-308",
+      "Positive Abel refund and exact weighted Gaussian prefix formula."
+    ],
+    [
+      2524,
+      2521,
+      "Literal tag, bridge, K and lower closed interval. Quartic proves the distinct outer annulus."
+    ],
+    [
+      2521,
+      2506,
+      "Original native signed-axis geometry and two seven-row anchor data."
+    ],
+    [
+      2521,
+      2518,
+      "Center and bridge byte provenance only."
+    ]
+  ]
+}

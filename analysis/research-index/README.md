@@ -1,5 +1,14 @@
 # A303656 Codex 审计索引
 
+## Wave 342 | independent replays
+
+- #2754: fixed positive parity and periodic weight ceilings for the scalar Cauchy–Schwarz estimator; support itself unchanged.
+- #2756: modulo-60 conditioning and a shared total moment give asymptotic support lower limit above 86.370224%; not a density limit or explicit onset.
+- #2755: the frozen replacement payment cannot improve either #2646 cap; both exact scaler interfaces and the low-history norm obstruction reproduced.
+
+[Audit and replay](wave-342/README.md) · [Dependencies](followup-dependencies-342.json)
+
+
 ## Wave 341 | independent replays
 
 - #2748: exact leading ordinary labeled second moment, with duplicated shifts.

@@ -1,0 +1,26 @@
+[
+  {
+    "number": 2754,
+    "head_sha": "713bf7c482d2982e753b7cb78eca9e5875a9a5a8",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "Bound fixed periodic reweighting for the ordinary second moment",
+    "draft": true,
+    "body": "Extends the exact ordinary witness moment in #2748 and #2752 to fixed positive periodic exponent-label weights. The finite parity energy matrix proves a ceiling below 88.927% for fixed 2-by-2 parity tables; residue support gives a ceiling below 89.1864% for any fixed positive periodic table. These bound the limiting scalar Cauchy\u2013Schwarz guarantee, not the representable set, and do not rule out scale-dependent weights or another estimator. Large pure parity biases are certified worse than uniform; the limiting sign of the small perturbation is unresolved. Both labels of shift 28 are preserved. Root verified the source ZIP checksum, all text seals, and an independent standard-library replay byte-for-byte. Main remains unchanged."
+  },
+  {
+    "number": 2756,
+    "head_sha": "e43bb6bc8115d115b83d3fcafde35556eb500bfc",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "Improve the ordinary second-moment bound by conditioning modulo 60",
+    "draft": true,
+    "body": "Uses the exact joint modulo-60 first-moment profile (including the shared parity of the exponent in the mod-4 and mod-5 shift distributions) and optimizes the classwise Cauchy\u2013Schwarz lower bounds under one joint total second-moment budget. Proves liminf >86.370224% in initial and literal dyadic windows, up from the 83.646977% scalar guarantee with the same certificate. This is a different estimator from #2754; not the overall strongest project bound, not an explicit-onset bound, not a density limit, and not pointwise. No new twisted correlation is assumed. Both standalone replays ran independently and matched byte-for-byte."
+  },
+  {
+    "number": 2755,
+    "head_sha": "140ed0722cb0c1ba4562f2060b9c8a47da99db46",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "Certify the frozen #2646 payment substitution obstruction",
+    "draft": true,
+    "body": "The current centered-envelope replacement needs favorable low-history pairing above 0.00219 (Safe) or 0.00221 (Physical), while the projected norm gives absolute value below 0.00068. Therefore this replacement cannot improve either original cap on the pinned interval, even if granted maximal low credit; sharper signed centered estimates are not ruled out. Includes literal window endpoints, exact floor denominator, repeated shift control, directed arithmetic, and upstream pins. Root cold extraction verified archive hashes, standalone arithmetic, and both recorded original scaler interfaces."
+  }
+]
