@@ -1,0 +1,126 @@
+{
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "heads": {
+    "2485": "fca0f3d31af9a43bb4e709f089752aec8c670666",
+    "2486": "a76615a1291b3ec2643b3cdf9d13b218b736dd11"
+  },
+  "denominator": "floor(2X)-floor(X)",
+  "exponent_unit": 1125899906842624,
+  "probability_scale": 1000000000000000000,
+  "tail_scale": 1000000000000000000000000,
+  "inherited_head": 224201585006408,
+  "reserves": 2,
+  "moment_order": [
+    "safe K42 < 2/3",
+    "physical K42 < 277/1000"
+  ],
+  "whole_window": {
+    "2": {
+      "pr": 2485,
+      "Z": 703687441776640,
+      "H3": 12960000,
+      "H5": 5290000,
+      "terminal_projection": 562949953421312,
+      "posterior_anchor_breakpoint": 1125899906842624,
+      "retained_depths": {
+        "5": 21,
+        "17": 12
+      },
+      "lattice_slack_strict_lower": 6211630109666,
+      "directed_tail": [
+        639833137094,
+        638419522328
+      ],
+      "direct_signed": [
+        10755578423,
+        6933277541
+      ],
+      "paid_tail": 639833137095,
+      "payment": [
+        225100859168,
+        215339048821
+      ],
+      "ceilings": {
+        "safe": [
+          3690276,
+          82800807586,
+          35,
+          4433644218,
+          110395289717,
+          27467427337,
+          1
+        ],
+        "physical": [
+          3690276,
+          82800807586,
+          35,
+          4433644218,
+          110395289717,
+          17705616991,
+          1
+        ]
+      },
+      "safe": 224426685865578,
+      "physical": 224416924055231
+    },
+    "93": {
+      "pr": 2486,
+      "Z": 36028797018963968,
+      "H3": 23522500,
+      "H5": 7290000,
+      "terminal_projection": 1125899906842624,
+      "posterior_anchor_breakpoint": 1125899906842624,
+      "retained_depths": {
+        "5": 23,
+        "17": 13
+      },
+      "lattice_slack_strict_lower": 13586337792767,
+      "directed_tail": [
+        31405524961,
+        31326436893
+      ],
+      "direct_signed": [
+        985105320,
+        635014928
+      ],
+      "paid_tail": 31405524962,
+      "payment": [
+        10242783609,
+        9124434791
+      ],
+      "ceilings": {
+        "safe": [
+          3690276,
+          4080408753,
+          1,
+          105739215,
+          2906210681,
+          3146734685,
+          1
+        ],
+        "physical": [
+          3690276,
+          4080408753,
+          1,
+          105739215,
+          2906210681,
+          2028385867,
+          1
+        ]
+      },
+      "safe": 224211827790019,
+      "physical": 224210709441201
+    }
+  },
+  "architecture_only": {
+    "1": {
+      "retained_minimum_Z": 617673396283947,
+      "strict_excess_lower": 223000000000000
+    },
+    "92": {
+      "retained_minimum_Z": 36028797018963968,
+      "strict_excess_lower": 126134222311256
+    }
+  },
+  "preceding_certificate": "sources/wave-315/index/certificates.json"
+}

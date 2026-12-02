@@ -1,0 +1,16 @@
+# Current targeted whole-window onset frontier
+
+Each row bounds the original exception density strictly for every real \(X\ge2^{L\cdot2^{50}}\), with denominator \(\lfloor2X\rfloor-\lfloor X\rfloor\). The safe column uses \(K_{42}<2/3\). The physical column uses the separate moment certificate \(K_{42}<277/1000\). Compare onset and cap within each moment column.
+
+| \(L\) | Safe (ppm) | Physical (ppm) | Certificate |
+|---:|---:|---:|---:|
+| 2 | 224.426685865578 | 224.416924055231 | #2485 |
+| 93 | 224.211827790019 | 224.210709441201 | #2486 |
+| 604 | 224.204412266320 | 224.204023823403 | #2481 |
+| 1500 | 224.202812592282 | 224.202580241489 | #2478 |
+| 1550 | 224.202785922251 | 224.202557792269 | #2478 |
+| 1650 | 224.202747241310 | 224.202526961693 | #2478 |
+| 1700 | 224.202692724034 | 224.202475985529 | #2478 |
+| 2048 | 224.202653674856 | 224.202458042366 | #2465 |
+
+The original loose family remains valid. The \(L=93\) row supersedes its \(128,256,512\) rows in both moment columns, and \(L=604\) supersedes its \(L=1024\) row. The \(L=1,92,603\) calculations concern their respective proof architectures. The pointwise conjecture remains open. [Exact current map](certificates.json) · [Preceding frontier](../sources/wave-315/index/best-onsets.json)

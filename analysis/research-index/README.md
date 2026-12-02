@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+**Wave 317.** Independent native-prime-order audit of #2487 (L=1; 224.617400530436 ppm safe), and GMP replay of two spectral slices and 177 selected H91 anchors in #2488. Original audited heads are pinned; current standalone heads restore runnable UTF-8, and #2487 additionally passes the fallback driver path. No whole-stock, all-top or pointwise claim. See the [sealed evidence](wave-317/README.md).
+
 **Wave 316.** Independent complete-window audits of #2485 and #2486 for all real X, retaining the literal floor denominator, both full moduli and both directed tails. At L=2: 224.426685865578 ppm safe; at L=93: 224.211827790019 ppm safe. Later onsets keep tighter caps. See the [sealed evidence](wave-316/README.md).
 
 **Wave 315.** Exact replay of #2481: full integer windows from L=604, with separate conservative and physical moments; L=603 fails only under the held architecture. Independent genus-five audit #2482 and prior #2479 exclude the (3,4) function-identity family, not isolated rational w1. See the [sealed evidence](wave-315/README.md).

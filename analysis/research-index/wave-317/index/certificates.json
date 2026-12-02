@@ -1,0 +1,131 @@
+{
+  "heads": {
+    "2487": "024424a396531398b5701f376f81eaaae6fcbd08",
+    "2488": "69987b71a9e464952a4d26a00ef129dc76ce7e83"
+  },
+  "main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "exponent_unit": 1125899906842624,
+  "probability_scale": 1000000000000000000,
+  "tail_scale": 1000000000000000000000000,
+  "denominator": "floor(2X)-floor(X)",
+  "head_ticks": 224201585006408,
+  "reserve_ticks": 2,
+  "whole_window": {
+    "1": {
+      "pr": 2487,
+      "safe": 224617400530436,
+      "physical": 224602960745765,
+      "frontier": true,
+      "Z": 281474976710656,
+      "H3": 15210000,
+      "H5": 5290000,
+      "terminal_projection": 281474976710656,
+      "posterior_anchor_breakpoint": 1125899906842624,
+      "depths": {
+        "2": 48,
+        "3": 30,
+        "5": 20,
+        "17": 11
+      },
+      "lattice_slack_strict_lower": 17000000000000,
+      "directed_tail": [
+        1169808622668,
+        1167406573217
+      ],
+      "paid_tail": 1169808622669,
+      "direct_signed": [
+        16479531711,
+        10623079372
+      ],
+      "payment": [
+        415815524026,
+        401375739355
+      ],
+      "outward_ceilings": [
+        [
+          3690276,
+          151234977618,
+          178,
+          8749549545,
+          215197067076,
+          40630239335,
+          1
+        ],
+        [
+          3690276,
+          151234977618,
+          178,
+          8749549545,
+          215197067076,
+          26190454664,
+          1
+        ]
+      ]
+    }
+  },
+  "deep_low": {
+    "threshold": "each N_p=e_p+1, e_p>=0",
+    "gaussian_affine": [
+      "335694/5",
+      "331072717/400"
+    ],
+    "pi_squared_correlation_affine": [
+      "1790496/5",
+      "110359023/25"
+    ],
+    "at_Z_ceils": [
+      45446,
+      242608
+    ]
+  },
+  "H91": {
+    "frontiers": [
+      [
+        1365,
+        102,
+        83,
+        254971
+      ],
+      [
+        273,
+        40,
+        37,
+        253475
+      ],
+      [
+        546,
+        63,
+        57,
+        249266
+      ]
+    ],
+    "slices": [
+      [
+        25,
+        1073,
+        1204330
+      ],
+      [
+        11,
+        6409,
+        2997262
+      ]
+    ],
+    "merged": [
+      102,
+      41,
+      64
+    ],
+    "scope": "all depths and physical labels for selected spectral cofactors",
+    "open": [
+      "all-top block",
+      "unrestricted stock"
+    ]
+  },
+  "packaging": {
+    "committed": "base64 ASCII",
+    "decoded_manifests": true,
+    "frozen_base_path": "sources/wave-314/sources/2478/replay.py",
+    "bare_driver_fallback": "missing __file__"
+  }
+}
