@@ -1,0 +1,68 @@
+A303656 independent theorem index | Wave 365
+Frozen main: 21ca85cc4eb2058ea165ceedabeb60425532a54d
+Published #787: 92cbc829fb5eb88adaf74e267c6c582bba410749
+Priority chains #367, #356, #693, #765-774 continue. Wave 363 remains
+independently replayed locally and held from publication.
+
+#2878 | 3bb4ef2afbfca5ab4855ad0c20876961ba416f86 | verified
+I enumerated the 19 dyadic support counts directly. The large-prime bit
+budget yields at most 798915 distinct primes at or above 2^21. The directed
+log2 Euler bound is in [41.681272648049569772,41.681272648049569773].
+Rankin at alpha=1/8 and T=2^560 gives strict reciprocal tail <2^-28
+for 0<h<2^(2^24). The shorter near range and far charge give the
+q=23 support enclosure [0.868240808490216098,0.868240808490216099]
+and positive weighted-versus-finite-unweighted margin >0.00002852831155327.
+The previous q=23 ledger falls below 86.8%. #2877 at
+c12f476fa2e8f32dd8d866915b1a5b2b3dedbf26 supplies the higher-block bridge.
+
+#2881 | 05418c8c71787b4f2ba3fb958c49f4f2840240c9 | verified
+With retained label mass kappa=N/M, the nonnegative weighted prefix is
+bounded by kappa^-2 times the raw energy. Here kappa^-1 <= 1+5/B.
+I independently obtained limiting prefix energy in
+[0.002014895907334616,0.002014895907334617]. At q=22 the raw excess is
+<1.47145120529e-7 and the retained-mass increase is <4.804239878e-9,
+replacing the 3.304676337248e-6 TV surcharge. The total new prefix
+charge is <1.51949360406e-7. The q=22 support enclosure is
+[0.868714451360418653,0.868714451360418654], with positive relative
+quotient margin. The retained-mass restriction is used for the
+one-signed weighted energy. The signed-score comparison keeps its old
+prefix charges. A two-label signed control has raw mean zero and
+retained mean one. An independent native control at n=8 with shifts
+6 and 8 counts the right endpoint once, including norm zero. The
+smooth length is zero and the adjacent cut excludes that lower endpoint.
+In the #2878 native gap, dropping the large factor 12207031 loses at
+least 1/12207031 from the reciprocal sum above 2^21.
+
+Literal scope
+Each cut (0,floor X] or (floor X,floor 2X] selects q from its own U.
+The moments divide by W=U-L. Support divides by the exact class count
+floor((U-8)/60)-floor((L-8)/60). I checked the two onset boundaries and
+the staggered transitions 22/23 and 23/24 with exact integers.
+The q=22 result is locally >86.87144513%. The q=23 and higher bridge
+gives the uniform >86.82408084% class-8 support on both cuts for every
+real X >= 2^(2^22). The independently audited global s=65 exception
+cap in #2384 (75c52451f57643be7a2be85b3c7004308b422262) concerns all
+classes on (X,2X] and retains its exact global denominator and scope.
+
+The separate #2880 native j=10 sign (1,17) metadata at
+97c0ee6170b9292799bee2e9fd94d2827c7b4e07 reports [0,6392),
+1117736825 terminal records, covered gcd 1, whole gcd null, and
+[6392,16001) still open. Omit-5360 adds [5360,5361). The ledger
+remains 68 nonempty exclusions, five empty, and one nonempty open.
+Certificate SHA-256 080c93dc2853e57da9cfd950497dc1e094fc4d8c530d90f0854ce98c159f8b8f.
+This is an immutable metadata readback. Native archives were not
+opened and the cumulative products were not recomputed.
+
+Provenance and bounded replay
+Both pinned producer verifiers matched their receipts byte for byte.
+Exact source and receipt data were checked against Git blobs. I reused
+the previously audited frozen weights, primitive kernels and analytic
+inputs, and recomputed the new arithmetic independently. The #2881
+embedded Rankin proof predates #2878's smooth/endpoint wording
+clarification. The predecessor manifests differ only on PROOF.md.
+The shared arithmetic and receipt bytes match, and the far-price proof
+uses merely that either availability multiplier lies in [0,1].
+#2878 receipt SHA-256 048743e1730818d31ab9cb094cb45ce6fc912cbc9fb21b326186f05f499d2a25
+#2881 receipt SHA-256 97e6280beb1b248a1d333b1df2f69af60a0443875320f6617ac06020f6e234a8
+Independent local transcript SHA-256 d8f8e68d7f5f3668306d9db1fbf432d68f4ed31d8bf1846acc79bc25d1ab475a
+Repository and CI files were left unchanged. No remote writes.
