@@ -1,5 +1,14 @@
 # A303656 最新研究索引
 
+## Wave 352 | independent replays
+
+- #2800: signed common-base norm lookup with exact lattice and deterministic work bounds; no bulk asymptotic.
+- #2801: Lean exact full modulus 2|b| and negative-determinant control, 53 audited declarations.
+- #2802: repeated numerical shifts contribute smaller terms in the ordinary cube, with corrected theorem assumptions and 400 independent joint-prime densities.
+
+[Audit and replay](wave-352/README.md) · [Dependencies](followup-dependencies-352.json)
+
+
 ## Wave 351 | independent replays
 
 - #2796 and #2798: finite Lean Frobenius swap and rank-one geometry, 42 and 51 declaration checks.

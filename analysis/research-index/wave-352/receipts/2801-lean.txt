@@ -1,0 +1,72 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Geometry.lean: OK
+RankOne.lean: OK
+Filtered.lean: OK
+Basis.lean: OK
+Pivot.lean: OK
+Chart.lean: OK
+Controls.lean: OK
+Replay.lean: OK
+Audit.lean: OK
+README.md: OK
+REUSED-2794.sha256: OK
+lean-toolchain: OK
+replay.sh: OK
+Geometry.lean: OK
+RankOne.lean: OK
+Filtered.lean: OK
+'RankTwoPivot.Basis.dual_dot_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Basis.dual_perp' depends on axioms: [propext]
+'RankTwoPivot.Basis.dual_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Basis.dual_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Basis.vector_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Basis.coordinates_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Basis.recover_dot_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Basis.recover_dot_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Basis.recover_dot_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Basis.A_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Basis.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Basis.dot_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Basis.vector_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Basis.eta_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Basis.eta_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Basis.det_from_dots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.abs_divides' depends on axioms: [propext, Quot.sound]
+'RankTwoPivot.full_signed' depends on axioms: [propext, Quot.sound]
+'RankTwoPivot.signed_divisor_nonzero' depends on axioms: [propext]
+'RankTwoPivot.Pivot.ofFirstCheck' depends on axioms: [propext, Quot.sound]
+'RankTwoPivot.Pivot.first_divides' does not depend on any axioms
+'RankTwoPivot.Pivot.first_quotient' depends on axioms: [propext, Quot.sound]
+'RankTwoPivot.Pivot.active_iff_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Pivot.full_implies_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Pivot.v₀_exact' depends on axioms: [propext, Quot.sound]
+'RankTwoPivot.Pivot.first_iff_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Pivot.second_iff_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Pivot.full_of_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Pivot.recover_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Pivot.recover_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Pivot.full_iff_integral_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Pivot.recovered_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Pivot.dV_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Pivot.read_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Pivot.triple_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Basis.in_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Pivot.cut_iff_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Pivot.cut_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.rebuild_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.from_to_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.to_from_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Controls.endpoint_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Controls.endpoint_open_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Controls.endpoint_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Controls.negative_b_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Controls.parity_false_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoPivot.Controls.endpoint_candidate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.parallel_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.line_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.parameter_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.line_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.norm_dot_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.floor_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS native b=-2 has a=1 with signed quotient -1 and rejects reduced root a=0
+PASS both shift-28 labels at the included endpoint and the empty open cut
