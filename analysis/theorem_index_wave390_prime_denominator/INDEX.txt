@@ -1,0 +1,135 @@
+A303656 independent theorem index, Wave 390
+Original gap-24 signed prime-denominator Fourier family
+
+Verified #2992 at c85e7801a414ab6fa9806d8c30060dc4a070da31. Uniformly for
+each eligible split p <= v = X^beta, each sign, each original phase
+73 or 181 mod 216, and every real start X/3 <= Z <= X, the individual
+complex xi = +/-1/p sum is O_C(X^(7/12)(1+log X)^14). Here H=C X^(2/3),
+C>0 fixed and 0<beta<1/87. The result covers the two literal endpoint
+transforms and the original smoothed transforms for fixed 0<eta<2/3
+and X^eta <= B <= H. The full remaining signed series and pointwise
+critical-window Boolean lower bound are open. Wave 389's separate-adverse
+obstruction and integer modes are distinct results. Historical priorities
+#367, #356, #693 and #765 through #774, and the explicit-onset frontier,
+carry forward.
+
+Source map and SHA-256 fingerprints
+  #2992 c85e7801a414ab6fa9806d8c30060dc4a070da31
+    analysis/gap24_prime_denominator_signed_pointwise
+    PROOF.md 882c0c6032997114141e197fe6297fdcd7404d6c3d589e52f25f3445ed34cb9c
+    SOURCES.md 0965d99a8c3fff21aad2cbce9e0edaad7c04b3ead54d1aec3e43093a7b42b49a
+    SHA256SUMS.txt 2de1cd81e570c564b38753636a7e71042440b765ad4dd70ebceb1f6fc0d2e048
+    replay.py b0537bd7aa74c98049326d3c10c06566c40cd2541e44679319d50ed88488aee3
+    ROOT_REPLAY.txt 1426901b01997fb57568534d6863e798442c0823bf2e92412a771b2bb225cae6
+  #2989 2bc7b4cf8f52618bdb0e607c0966060b660b6823, integer-mode antecedent
+    PROOF.md f8011c4c37c57ce3e9be69bf2874e2b0cf57202340b2680341af678018f4b5bb
+  #2986 bdb0976ed119f054bd2a3aacf9599fc510e3d90f, exact reduced-frequency CRT
+    PROOF.md a5c1d6a6f5476b708d09abbe529c4d63ca75ed576d87215821b16d02638ac62d
+  #2276 e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb, original Brun polynomial
+    O4_round4_proof.md 826870b57d485686f15f59ce73e39c9add15a55005a757398e21a9fe44a26775
+  #2353 a1b996637cd56b0de19fe82d7cece9bebefa1d55, cutoff and endpoints
+    README.md d105349bff68e429921e9b80c168f30294d365436fcd8c2bd898b59c3f032c2a
+  Composite Kloosterman bound, equation (1.4), https://doi.org/10.1112/jlms.70291
+
+Active mark and normalization. In the canonical determinant row, let
+n=6/g, sb-tc=n, A=s^2+t^2, x=(sc+tb)/A, and a=g^2 A+n^2/A-12.
+A bottom shift k gives m=a+A(x+k)^2. Since p does not divide 108,
+the divisors carrying xi=epsilon/p are exactly d=pf, with (p,f)=1
+and harmonic h=108 epsilon f. The phase gate is mod 108 in k, since
+m(k+108)-m(k) is a multiple of 216. Its density is the count on the
+mod-216 determinant line divided by 216, equal to the mod-108 fraction.
+The line is a translate of the span of (s,t), and the target phase
+selects even first bottom coordinate. It gives a bounded function mod
+216 of the top row. For each active bottom mark mod p, CRT gives the
+exact factor 1/p, the same base gate density, and the optional factors
+y(r) R_r(A)/r. The active exponential uses a determinant lift in that
+mark. A second lift differs by a multiple of p bottom shifts and gives
+the same exponential. Thus the original signs rho_v(pf) stay in the
+optional sum, with the common y(p) and exact exponential left visible.
+
+Pivot and shared digit. For signed pivot a_piv=s or t, let q=|a_piv|,
+sigma=sign(a_piv), and u be the other coordinate. Direct substitution
+of the determinant into x gives c/s+nu/(sA) or b/t-nu/(tA). The
+correction has variation O(q^-2) after exponentiation over |u|<=q.
+If p does not divide q, CRT at pq splits the main phase into the
+constant of the active bottom c or b mod p and an inverse modulo q
+with coefficient -epsilon sigma n pbar or +epsilon sigma n pbar.
+Here pbar is modulo q. The other coordinate may be zero mod p.
+If p divides q, replace b by b_* or c by c_* in the determinant before
+reducing modulo pq. The product of the pivot with the discarded
+multiple of p is zero mod pq, even at higher q valuations. This gives
+inverse coefficients epsilon sigma(s b_*-n) and epsilon sigma(n+t c_*)
+respectively, at modulus pq. Each is congruent to a signed n mod q
+and is a unit at p. Thus gcd(N,pq)=gcd(n,q) <= 6, with no valuation
+restriction. The inverse of u exists mod pq since gcd(u,q)=1.
+Reduction of the mark modulo q would erase the extra digit.
+
+Completion and payment. Fix u mod p and an active bottom mark. There
+are at most four marks in each residue, so the total 4p branches are
+paid by the same 1/p from CRT. For each branch the residue indicator
+has normalized Fourier L1 norm one, and the bounded base gate has
+norm at most 216. For an optional split r the exact number of roots is
+4-2*[A=0]-[gA=n]-[gA=-n] modulo r. The two norm targets have disjoint
+roots. Their discriminants divided by four are -(gA-n)^2 and -(gA+n)^2.
+At A=0, (sc+tb)^2+n^2=A(c^2+b^2) makes both equations nonconstant linear.
+As A=q^2+u^2, each exceptional set has at most two u residues regardless
+of r dividing q. This gives L1 norm at most 12 per r, hence total
+O((1+log X)^12) by the squarefree twelve-fold divisor harmonic bound.
+For any rational or real twist theta, the interval modulation
+completed on Q=q or pq has Fourier L1 norm O(log(2Q)), by the geometric
+sum sorted by distance to the Q-grid. No coprimality between the twist
+denominator and Q is needed. In the unshared case a q+1 endpoint
+interval splits once. Weil--Estermann and the bounded gcd give a
+prefix bound O(sqrt(q) tau(q) w_p(q)(1+log X)) where w_p(q)=sqrt(p)
+on p|q and one elsewhere, using tau(pq)<=2 tau(q).
+
+Both ends and the pivot sum. A<sqrt(X) has O(sqrt(X)) rows. The disk
+transform is O(p), canceled by the active 1/p there since each row
+has at most four marks; the optional divisor sum costs log^4.
+For A>=sqrt(X), the smoothing multiplier is exactly one at these
+frequencies, either because A>=B makes lambda>=1 or because A<B
+implies a=o(X) and lambda>=sqrt(A(Y-a))/B >>_C X^(1/12).
+A disk with no positive radius has zero Lebesgue transform.
+With F_i=sqrt((Y_i-a)_+/A), Y_i=Z+iH, the difference F_1-F_0 is
+A^(-1/2) times a function of a that rises to sqrt(H) at Z and falls
+to zero at Z+H. Both F_i decrease on this sector. Averaging cosine
+on the segment between F_0 and F_1 gives variation O(sqrt(X)/q).
+Thus the total sup-plus-variation costs are
+O(H/(q sqrt(X))*(1+sqrt(X)/q)) for q<=sqrt(X/216) and O(sqrt(H)/q)
+above it. In the first case Z-a is comparable to X and rationalizing
+the root difference supplies the improved bound. This handles both
+turns while taking the difference first.
+
+For weighted tau(q)/sqrt(q), the p|q part after q=pk is at most
+2 sum_{k<=T/p} tau(k)/sqrt(k). For weighted tau(q)/q^(3/2) above L,
+it is at most (2/p) sum_{k>=max(1,L/p)} tau(k)/k^(3/2). The ordinary
+divisor summatory bound handles both, including L<p. This gives
+uniformly the same bounds sqrt(T)(1+log(2T)) and
+L^(-1/2)(1+log(2L)) as the unweighted-by-w_p sums. Partial summation
+then yields H X^(-1/4), H X^(-1/8), and sqrt(H) X^(1/4) before the
+logarithms; the largest exponent is 7/12. Summing the specified
++/-1/p family costs at most 2 X^beta such terms and is still
+o(H/log v), since 1/12-beta>0. The argument pays only this family.
+
+The literal (Z,Z+H] is the closed upper disk minus the closed lower
+disk. Discrete equality can occur only at integral Y, and the signed
+atom in the full sum is O_delta(X^delta) by the two-square representation
+counts and absolute divisor bound. The singleton has sharp Lebesgue
+integral zero. No physical jump is assigned to an individual frequency.
+The inherited O(B/log v) smoothing comparison is also for the full sum.
+
+Exact replay. All five Git blob IDs and the SHA manifest verified. The
+cold pinned replay matched ROOT_REPLAY.txt byte for byte. Independently
+generated bottom marks by field-line enumeration for p=5 and 13.
+Both pivot charts at valuation exactly two, signed pivots, primitive
+inverse coefficients, retained CRT weights for both phases, and the
+lost-digit negative control passed. For example, at p=13 and s=-169,
+the four distinct pivot digits 167,336,674,2026 mod 2197 all reduce to
+167 mod 169. The separate unshared p=13 example has (s,t)=(29,26).
+A cyclotomic replay checks the non-grid twist 1/625 at modulus 125
+with both inverse signs. An enlarged native p=13 row meets the literal
+p<=X^(1/100) condition at C=1 and supplies both real turning controls
+and both atom directions in both phases. These finite controls check
+the algebra and endpoints, and the uniform bounds are analytic.
+  wave390-input/independent.py SHA-256 d82ee5518edd018831f7e8b600d6d40aac54e70d0f68e1c53ced3d9d2900ed11
+  wave390-input/independent.log SHA-256 818168a52a991b4482d84a95fdc20849cfd0a2fa61e7849363b5cbf2b9445505
