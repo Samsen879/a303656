@@ -1,0 +1,151 @@
+A303656 independent theorem index, Wave 391
+Uniform aggregate of original signed squarefree denominator modes
+
+Verified #2995 at 662d5ef29cc97e7508f94fc05f5f4d2734faf74a. For
+H=C X^(2/3), v=X^beta, fixed C>0 and 0<beta<1/87, the total of the absolute
+individual signed complex modes xi=+1/D and -1/D for eligible squarefree
+D in (1,Y] is O_C(X^(1/3) Y L^7 + X^(7/12) sqrt(Y) L^29), L=1+log X.
+This is uniform over all real X/3<=Z<=X and separately for each original
+phase 73,181 mod 216. It applies to sharp and inherited smoothed disk
+coefficients for fixed 0<eta<2/3 and X^eta<=B<=H. The original d support
+ends at v^29, so Y may be clamped there. For Y=X^(1/6)/L^64 this packet
+is o(H/log v). The estimate treats numerators +1 and -1. The other
+retained frequencies and the pointwise Boolean lower bound remain open.
+Historical priority #367, #356, #693 and #765 through #774 and the
+explicit-onset frontier carry forward.
+
+Immutable sources and SHA-256 fingerprints
+  #2995 662d5ef29cc97e7508f94fc05f5f4d2734faf74a
+    analysis/gap24_squarefree_denominator_packet
+    PROOF.md 87c41f9f5ef0e8611a46dc84d09ff1f529984b7da45557e25a4872fe48d7c7a8
+    ROOT_REPLAY.txt e29fd90d58ffb1ab0a87f6a0adbc1f197a8e95d01f2e0f17881f561da4b7ab8a
+    SHA256SUMS.txt a3206ed52dbd6c9cd7f974a8ba5dd88ed2c8d5e217d708ac20a8947839bec3b3
+    SOURCES.md c90e0fab019ab75d74171743f34d5647b7cd8625ff8548525867abad46f51259
+    replay.py 50c6d999c3ad839bdcd25db4d8c41ceeb341a16efcd385feeeaae75f8088dd8a
+  #2992 c85e7801a414ab6fa9806d8c30060dc4a070da31, prime-denominator antecedent
+    PROOF.md 882c0c6032997114141e197fe6297fdcd7404d6c3d589e52f25f3445ed34cb9c
+  #2986 bdb0976ed119f054bd2a3aacf9599fc510e3d90f, reduced-frequency CRT
+    PROOF.md a5c1d6a6f5476b708d09abbe529c4d63ca75ed576d87215821b16d02638ac62d
+  #2276 e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb, original signed weights
+    O4_round4_proof.md 826870b57d485686f15f59ce73e39c9add15a55005a757398e21a9fe44a26775
+  #2353 a1b996637cd56b0de19fe82d7cece9bebefa1d55, original endpoint cutoff
+    README.md d105349bff68e429921e9b80c168f30294d365436fcd8c2bd898b59c3f032c2a
+  Composite Kloosterman bound, equation (1.4), https://doi.org/10.1112/jlms.70291
+
+Exact active split. In the canonical chart n=6/g, sb-tc=n,
+A=s^2+t^2, x=(sc+tb)/A, and a0=g^2 A+n^2/A-12. Bottom shifts
+give m=a0+A(x+k)^2. D is coprime to 108, so the harmonic appears
+precisely at d=Df, h=108 epsilon f. The squarefree support forces
+gcd(D,f)=1. CRT preserves the mod-108 phase fraction, the 1/D
+normalized active bottom-character sum, and the optional signed factor
+sum_f rho_v(Df) prod_{p|f} y(p) R_p(A)/p. Lift choices differ by
+multiples of D in k. Thus they give the same active character for
+either sign and the same sharp or smoothed endpoint factors.
+
+For the signed larger pivot sigma q and its other coordinate u, put
+a=gcd(D,q), m0=D/a, Q=aq. Squarefreeness is what makes gcd(m0,Q)=1.
+The signed pivot-bottom coordinate z is c in the s chart or b in the
+t chart, with inverse coefficient before the CRT factor
+K_a=s b_*-n or n+t c_*. The determinant gives z=K_a ubar mod Q.
+Multiplying the discarded bottom digit, a multiple of a, by the
+signed pivot loses a multiple of Q exactly. This includes pivots
+with higher powers of shared primes. K_a is congruent to +/-n mod q
+and is a unit at every prime of a. Hence gcd(K_a,Q)=gcd(n,q).
+The CRT factors are e(epsilon sigma m0bar K_a ubar/Q) and
+e(epsilon sigma Qbar z_*/m0), along with the smooth correction of
+variation O(q^-2). The correction comes from x=c/s+nu/(sA) or
+x=b/t-nu/(tA), respectively. Unit multipliers give
+gcd(N,Q)=gcd(n,q) <=6 for the two numerators in scope.
+
+Fourier norm and completion. Sum the coprime marks with their exact
+normalized complex weights on u mod m0. The resulting function has
+sup norm <=4^omega(m0)/m0. Normalized Parseval and Cauchy-Schwarz
+give Fourier L1 norm <=4^omega(m0)/sqrt(m0). Only the shared side
+needs residue branches: at most a*4^omega(a), each with factor 1/a.
+Their residue indicators have L1 norm one. The base phase fraction
+is a mod-216 bounded periodic function, and the optional root-count
+polynomial costs O(L^12). At p the three exceptions of
+R_p(A)=4-2*[A=0]-[gA=n]-[gA=-n] each involve at most two residues
+of fixed-pivot u, giving Fourier norm <=12. This holds for the
+periodic extension even at a nonprimitive pair. The twelve-fold
+divisor harmonic sum bounds the optional expansion absolutely.
+On each branch, real twists complete at the actual Q, with at most
+three intervals of at most Q points. The normalized twist expansion
+costs O(log(2Q)) by the geometric sum sorted by distance to the
+frequency grid. Composite Weil--Estermann then costs sqrt(Q) tau(Q)
+times a bounded gcd factor. The fixed-pivot prefix bound is
+O(4^omega(D) L^13 (a/sqrt(D)) sqrt(q) tau(aq)). In particular
+sqrt(a)/sqrt(m0)=a/sqrt(D), with neither a missing normalization
+nor an extra count of the coprime residue classes.
+
+Physical cutoff and both pivot sums. Use A_*=4(1+C)^2 X^(1/3).
+Small rows cost O_C(X^(1/3) L^4 4^omega(D)), by O(D) transforms
+against the active 1/D, and O_C(X^(1/3)) rows. Above the cutoff
+the inherited multiplier equals one at the desired frequency.
+For A>=B this follows from lambda>=1. For A<B, a0<=9B+36=o(X)
+and Y_i-a0>=X/6 at both nonempty disks. Thus
+lambda>=sqrt(A_*(X/6))/B>=2(1+C)/(C sqrt(6)), enough for the
+plateau. An empty disk or singleton has zero Lebesgue transform.
+The pivot range is >=sqrt(A_*/2) and O_C(sqrt(X)), since both
+disks vanish past g^2 A>Z+H+12.
+
+Taking the difference of the actual positive-part radii first
+gives sup-plus-variation O(sqrt(H)/q) through both turns.
+Below q=sqrt(X/216) both radii are away from their turns and
+rationalizing the root difference improves this to O(H/(q sqrt(X))).
+The cosine average has bounded sup norm and variation O(sqrt(X)/q)
+by monotonicity of both endpoint radii. Multiply by the smooth phase.
+This gives the exact small- and large-pivot variation used in
+partial summation, without differentiating a turning root.
+
+For each fixed a, widen the actual gcd stratum to a|q only after
+taking the nonnegative bound. In (6), q=ak gives
+tau(aq)=tau(a^2 k)<=3^omega(a) tau(k). The lower power sum has
+prefactor sqrt(a) and ends at T/a. It vanishes for T<a and otherwise
+costs sqrt(T) times the log and 3^omega(a). The upper power tail
+has prefactor a^(-1/2) and starts at max(1,R/a). If R>=a it costs
+R^(-1/2) times the log and 3^omega(a). If R<a, the convergent tail
+costs a^(-1/2)<=R^(-1/2). These two estimates absorb the a in the
+prefix bound while retaining higher-shared-prime tau factors.
+
+Bookkeeping and strict saving. The three exponents after partial
+summation are those of H X^(-1/4), H X^(-1/12), and sqrt(H) X^(1/4).
+The outer terms give 5/12 and 7/12, and the middle gives 7/12.
+Summing 3^omega(a) over a|D gives 4^omega(D). The large-row
+weight is therefore 16^omega(D)/sqrt(D) with L^14. The small
+weight is 4^omega(D) with L^4. On squarefree D these are the
+tau_16 and tau_4 weights, respectively. Their denominator sums
+are O(sqrt(Y)(1+log Y)^15) and O(Y(1+log Y)^3), using the tuple
+bound and partial summation with no extra logarithm. Since
+Y<=v^29 suffices, the final exponents are L^29 and L^7.
+At the specified packet cap the contributions are X^(1/2) L^-57
+and X^(2/3) L^-3. The ratio of the latter to H/log v is O(L^-2).
+The physical integer window is closed upper disk minus closed
+lower disk. A signed equality atom is charged once in the full
+literal expression, at most O_delta(X^delta) when the endpoint
+is integral, by the original representation and divisor bounds.
+The inherited O(B/log v) replacement also concerns the full
+signed expression. It is unnecessary for comparing these sharp
+and smoothed packet coefficients individually.
+
+Independent exact controls. Recomputed all five Git blobs and the
+manifest at the pinned head. The cold public replay matched its
+transcript byte for byte. Independent Python enumerated native
+field marks and direct progression histograms at D=1105=5*13*17.
+It covered a=1,5,13,65,221,1105, including both pivot charts at
+a=65 and a valuation-two pivot. At q=325, all 48 active marks
+decomposed into 12 shared lift digits and four coprime marks.
+Reducing those 12 digits modulo q collapses them to one. Both
+complex signs passed exact rational and histogram reconstruction.
+With optional prime 29 the genuine degree-three and degree-four
+terms contract by 511/551, with phase fractions and 1/d included.
+An enlarged native a=65 row was checked at actual eligibility
+beta=1/100 and C=1, including both turning positions and sharp
+equality inclusion or exclusion in each phase. The proof's
+bounded gcd step cannot just be reused for all coprime numerators:
+D=1105, q=4096 and numerator 4096 already make that gcd 4096.
+
+Local standard-library replay, wave391-input/independent.py
+  SHA-256 19f9d1c1f233071e332a3b30e47a95cafa8cd7b905d7694d7d8478dda4df5a8c
+Local exact transcript, wave391-input/independent.log
+  SHA-256 35fb58fb522a60b4400c39900704cafc380e4608a6a65e4c2189474f78597f35
