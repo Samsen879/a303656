@@ -11504,6 +11504,45 @@
           "wave-314"
         ]
       }
+    },
+    {
+      "wave": 321,
+      "manifest": "wave-321/manifest.json",
+      "source_map": "wave-321/indices/antecedent-pins.json",
+      "verified": [
+        {
+          "pr": 2504,
+          "head": "a6225250e69b7a5da69f1d61fe50d3d0bd745918",
+          "scope": "Completes fixed degree (3,5) function identities, not isolated w1"
+        },
+        {
+          "pr": 2505,
+          "head": "e711f675d99c3e27aa4a1e0dec33c7a332468787",
+          "scope": "All nonnegative integral tau; other rational tau remain"
+        },
+        {
+          "pr": 2506,
+          "head": "0ccb828540eb1e85cedc6cf26369148d2f00d094",
+          "scope": "True D13 five-point divisor and same-real-chart gap; wide box open"
+        }
+      ],
+      "release_side_followups": {
+        "2504": [
+          2497,
+          2482,
+          2479
+        ],
+        "2505": [
+          2504,
+          2497
+        ],
+        "2506": [
+          2503,
+          2501,
+          2499,
+          2496
+        ]
+      }
     }
   ]
 }

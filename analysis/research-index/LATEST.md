@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 321.** Independently verifies the final degree-(3,5) function exclusion #2504, the nonnegative integral tau exclusion for literal w1 #2505, and the actual D13 cross-stock determinant #2506. Noninteger tau, the D13 wide box, and the pointwise conjecture remain open. The onset frontier in this audit is unchanged. See the [sealed evidence](wave-321/README.md).
+
 **Wave 320.** Independently verifies the asymmetric certificate #2502 from L=1/1024 (1858.645341872414 ppm safe), the exact necessary joint-mass budget #2498 for a different symmetric architecture, and the native nonunit stock gap #2501. The latter is not wide-box closure and the onset is not pointwise. See the [sealed evidence](wave-320/README.md).
 
 **Wave 319.** Independently verifies #2497 degree-(3,5) genus-five and genus-four triple poles, #2500 exact native closed-strip zero modes on specified paired rays, and #2499 oriented unit-norm 13-adic graph (independent precision 13^8). No isolated, all-angle, Boolean or global-integer claim. See the [sealed evidence](wave-319/README.md).

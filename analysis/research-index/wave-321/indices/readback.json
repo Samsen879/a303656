@@ -1,0 +1,38 @@
+[
+  {
+    "number": 2504,
+    "head_sha": "a6225250e69b7a5da69f1d61fe50d3d0bd745918",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "The last (2,1) genus-four pole pattern is excluded at 29 by a finite hole classification, re-centered pole-disk contradiction and full ramification budget. Combined with #2497 this closes the literal degree-(3,5) rational-function families, not isolated w1 or other degrees. No merge requested.",
+    "title": "A303656 H91: close the degree-(3,5) genus-four even-pole family",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2504"
+  },
+  {
+    "number": 2505,
+    "head_sha": "e711f675d99c3e27aa4a1e0dec33c7a332468787",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "For the literal w1, the Pell parameter of integral tau must be both odd modulo the period at 59 and even at 103, an exact contradiction covering all indices and both signs. A finite exhaustive offset replay verifies 2,352 reusable classes. Nonintegral rational tau remains open. No merge requested.",
+    "title": "A303656 H91: exclude all nonnegative integral tau on the literal w1 branch",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2505"
+  },
+  {
+    "number": 2506,
+    "head_sha": "0ccb828540eb1e85cedc6cf26369148d2f00d094",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Across Gaussian allocations and residue addresses, the exact two-circle five-point divisor and analytic determinant bound give a joint height-box cap. Root replay covers both true seven-row anchors and the direction controls. It does not close the wide box. No merge requested.",
+    "title": "A303656 D=13: joint five-point determinant and fixed-U height-box gap",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2506"
+  },
+  {
+    "number": 787,
+    "head_sha": "fcb70fed4ea9dddd1941cf2446bbec0fb0395384",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Initial independent audit of #356, #367, #693, and every PR from #765 through #774. Includes a human-readable theorem index, machine-readable evidence/dependency graph, offline checker, and a short follow-up ledger. Reproducible checks are separated from source receipts. No paper claim is promoted and no original work is merged by this documentation-only draft.",
+    "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/787"
+  }
+]
