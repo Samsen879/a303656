@@ -1,0 +1,117 @@
+A303656 independent theorem index | Wave 374
+
+#2922 verified at 9a003260cc4424e583fe96ef3a05330f6f409987,
+ordinary source subtree 8ea893b0e7fd990c56b93e1e3e146b6fbbda27a8.
+Direct assembled antecedent #2916 0dd80953b6d25a2c67ffbdf1c83ac5e0a4af7d56.
+First-digit #2911 88bb4741e99d2fbc7ddd538653e12347e487d74b and
+clipped first #2905 0b4ecfac7ffad59610e327ef150637c4522e46ae
+carry the earlier finite formulas. Frozen main
+21ca85cc4eb2058ea165ceedabeb60425532a54d. Priorities #367, #356,
+#693 and #765-774 retain their scope. Wave 363 remains held.
+
+Let J record divisibility by 7,11,13,17 for each near denominator.
+For a fixed mandatory factor f, write that cell as r=f_J*n,
+where f_J=f*product(J) and n avoids the forbidden type primes
+and the optional primes absent from J. A present prime can occur to
+any higher exponent. The cells are disjoint. The relative density of
+the four singleton marks counted separately is 6288/17017, their
+union is 5497/17017, and the excess is exactly 791/17017.
+
+I rederived all 128 density/lower-mass cases. Inclusion-exclusion
+gives counting discrepancy at most D=2^s for s forbidden primes.
+Partial summation on (4096/f_J,2^255/f_J] bounds the reciprocal
+error by 2D/4096 after division by f_J. This yields the exact
+directed lower L_J=max(0,d_J*(56/81)*243-2D/4096), where d_J is
+the density relative to all denominators. An independent finite
+control assigns every admissible r in (4096,65536] to one exact
+cell and encloses its reciprocal from both sides on a 2^50 grid.
+All sixteen cells in each of the eight types pass that control.
+
+For a screen A contained in J, the source congruence uses a single
+positive exponent modulo f*product(A), preserving true phases and
+positive heads. I rebuilt 48 screen/type profiles by counting
+actual joint target phases and residues and using source phase
+bitsets with one common source d. For tag 28 and d=6, c=1 mod 4:
+the compulsory mod-25 test requires c=1 mod 20, while mod 11
+requires c=5 mod 20. Both pass separately and their conjunction
+fails. The unequal positive case 3^21+5^12 against 28 passes
+modulo 275. These controls distinguish one joint read from
+intersecting independent existence flags.
+
+In each exact cell k_J is the minimum of its available coefficient
+bounds, including baseline K0. The paid charge has the form
+(U-sum L_J)*K0+sum L_J*k_J over nonempty signatures, before the
+typed scalar. The lower masses are disjoint and their sum is at
+most U. The prior mod-13 charge remains a per-type fallback.
+There is no second saving on an already paid portion of a cell.
+
+At r=17017 the actual labels (1,2) and (241,2) give a positive
+unequal collision and a full four-prime signature, with one
+reciprocal 1/17017. Setting baseline cost 1 and each singleton
+cost zero makes the correct charge zero, whereas adding four
+overlapping discounts gives -3/17017. With the actual frozen
+coefficients at B=212282, adding all four singleton reductions
+overshoots even the best applicable saving by [1393404,1393405]
+in units of 10^-18 for that one reciprocal and type scalar.
+With t=3^241+25 and X=t+7/4, the integer endpoints are t+1,
+2t+3. This pair has availability two and then the full second width.
+
+Typewise savings against pinned mod-13 at B=212282, scale 10^-18
+
+(0,0,0) [101822416856,101822416857]
+(0,0,2) [3306393903,3306393904]
+(0,2,0) [16662964067,16662964068]
+(0,2,2) [55780941,55780942]
+(4,0,0) [61584624016,61584624017]
+(4,0,2) [1442948612,1442948613]
+(4,2,0) [7029578498,7029578499]
+(4,2,2) [0,0]
+
+Directed enclosures in units of 10^-18
+
+ B       support ledger room         finite quotient comparator
+212281   [-4122466,-4122465]          [4432674064294,4432674064295]
+212282   [8424079,8424080]            [4432800931651,4432800931652]
+
+At the passing integer, the old near charge is
+[1752100520786,1752100520787] and the new charge is
+[1560195813889,1560195813890]. At B=182299 the support room is
+[-441300212069,-441300212068], and the two genuine joins add
+[5467686325,5467686326] over disjoint singleton screens.
+The first lower, actual finite comparison and every other weighted
+charge are unchanged. Nonnegative combinations and minima of
+decreasing coefficients preserve within-block monotonicity. Later
+q=18,19,20 block starts and the carried q=21 bridge pass.
+
+For every real X>=2^212282, each of (0,floor X] and
+(floor X,floor(2X)] has strictly over 86.8% represented within
+8 mod 60 and a strictly improved actual finite weighted quotient.
+The moment width is W=U-L and the class denominator is
+floor((U-8)/60)-floor((L-8)/60). The passing lower fraction is in
+[0.868000003225591017,0.868000003225591018]. Quarter-offset controls
+recover both literal floors. The preceding failure concerns this
+fixed support certificate. The global s=65 result and the pointwise
+A303656 conjecture keep their separate scopes.
+
+All 12 public increment blobs matched Git hashes. The #2922 overlay
+checked 101 files including four byte-exact predecessor aliases and
+reproduced the published 17,970-byte transcript exactly. Independent
+arithmetic reused the already audited first-moment, signed endpoint
+and locality inputs. It independently checked the new cell masses,
+six screens per type, both counters, eight typewise savings and 30
+public directed enclosures without importing the new verifier.
+
+SHA-256 assembled #2916 manifest
+be2f2f0a4c1e8956616aea52c69fe9da9023fb2e6e011e233b83e6eac21617f7
+SHA-256 assembled #2922 manifest
+23ac5827ce94379e868816408d25e7e7cf3ec68fbe9a4018f47394579f985898
+SHA-256 #2922 published and fresh replay
+d0e11165b1a12c1693dec3a0652e5de3d2dac7c37336bcc3d92f341e8c112bfa
+SHA-256 independent checker
+cd0a6e2a8d383cf0926540acc4a603673a64b30c3988fa008e05e3ff89541cad
+SHA-256 independent scratch transcript
+538369e0a5d51ca9feb461e4a19f123715011fbf31e313fa6510dec953fe0dd5
+Local replay entry:
+python3 -IB -u wave374-input/independent.py wave364-input wave370-input
+
+Plain-text delta. No native sweep, archive, or GitHub change.
