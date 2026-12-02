@@ -1,5 +1,7 @@
 # 发布时增补
 
+**Wave 322.** Independently confirms #2509's original h-only bound (15980.622865971853 ppm safe, 15973.367278804984 ppm physical), same unchanged source head. The historical temporary caution recorded in the seal has since been lifted; the mh-only alternative is looser, not required. The wave also audits #2507's denominator families and #2508's supplied-modulus depth truncation, not global closure. See the [sealed evidence](wave-322/README.md).
+
 **Wave 321.** Independently verifies the final degree-(3,5) function exclusion #2504, the nonnegative integral tau exclusion for literal w1 #2505, and the actual D13 cross-stock determinant #2506. Noninteger tau, the D13 wide box, and the pointwise conjecture remain open. The onset frontier in this audit is unchanged. See the [sealed evidence](wave-321/README.md).
 
 **Wave 320.** Independently verifies the asymmetric certificate #2502 from L=1/1024 (1858.645341872414 ppm safe), the exact necessary joint-mass budget #2498 for a different symmetric architecture, and the native nonunit stock gap #2501. The latter is not wide-box closure and the onset is not pointwise. See the [sealed evidence](wave-320/README.md).
