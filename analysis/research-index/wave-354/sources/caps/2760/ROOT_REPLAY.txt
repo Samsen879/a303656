@@ -1,0 +1,24 @@
+X=107/4 physical interval=(26,53] n mod 4=1 full=277 half=110 odd=167
+X=107/4 physical interval=(26,53] n mod 4=3 full=344 half=143 odd=201
+both shift-28 labels retained at odd n=29 and even n=28
+odd global tail upper [0.0052829478273128, 0.0052829478273129]
+class 1 lower certificate [0.0435099989910165, 0.0435099989910166]
+class 3 lower certificate [0.0435068025129218, 0.0435068025129219]
+odd prefix difference [0.0000031964780947, 0.0000031964780948]
+allocated even budget [0.0920614466020000, 0.0920614466020000]
+class 1 upper budget [0.0461514729050473, 0.0461514729050474]
+class 3 upper budget [0.0461482764269526, 0.0461482764269527]
+group=even active=8 cold mass=47/150 mandatory coefficient=98/375
+scaled slope lower [1.0712050527742327, 1.0712050527742328]
+scaled slope upper [1.0712050527742329, 1.0712050527742330]
+group=1 mod 4 active=9 cold mass=1/15 mandatory coefficient=847/3600
+scaled slope lower [0.9599103204469462, 0.9599103204469463]
+scaled slope upper [0.9599103204469466, 0.9599103204469467]
+group=3 mod 4 active=9 cold mass=1/15 mandatory coefficient=847/3600
+scaled slope lower [0.9595994043406626, 0.9595994043406627]
+scaled slope upper [0.9595994043406631, 0.9595994043406632]
+previous certificate using the same total and odd caps [0.8647631629682868, 0.8647631629682869]
+certified gain from the odd subdivision alone [0.0000000036448883, 0.0000000036448884]
+subdivided support lower certificate [0.8647631666131752, 0.8647631666131753]
+support lower certificate exceeds 86.476316661%
+PASS exact odd projections, directed tails, and sharp constrained allocation

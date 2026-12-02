@@ -12600,6 +12600,83 @@
           "kind": "Two exact repeat-term files, negligible repeat contributions and actual gap envelope."
         }
       ]
+    },
+    {
+      "wave": 354,
+      "manifest": "wave-354/manifest.json",
+      "source_map": "wave-354/indices/immutable-pins.json",
+      "verified": [
+        2806,
+        2807,
+        2809
+      ],
+      "release_side_followups": [
+        {
+          "from": 2806,
+          "to": 2802,
+          "kind": "Exact repeated, designated repeated-side, and distinct labelled cube formula."
+        },
+        {
+          "from": 2806,
+          "to": 2782,
+          "kind": "Byte-identical EvenNorm and Witnesses Lean modules."
+        },
+        {
+          "from": 2807,
+          "to": 2802,
+          "kind": "Byte-identical finite repeat helpers and antecedent label-collision framework."
+        },
+        {
+          "from": 2809,
+          "to": 2780,
+          "kind": "Byte-identical first-profile and overlapping cap allocation input."
+        },
+        {
+          "from": 2809,
+          "to": 2792,
+          "kind": "All 60 outward-directed second intervals."
+        },
+        {
+          "from": 2809,
+          "to": 2788,
+          "kind": "All 15 outward-directed class intervals."
+        },
+        {
+          "from": 2809,
+          "to": 2760,
+          "kind": "Two directed odd-mod-4 cap pairs."
+        },
+        {
+          "from": 2809,
+          "to": 2778,
+          "kind": "Six directed class cap pairs."
+        },
+        {
+          "from": 2809,
+          "to": 2776,
+          "kind": "Three directed class cap pairs."
+        },
+        {
+          "from": 2809,
+          "to": 2759,
+          "kind": "Parity intervals and total upper bound."
+        },
+        {
+          "from": 2809,
+          "to": 2802,
+          "kind": "Vanishing exact all-equal third budget after normalization."
+        },
+        {
+          "from": 2809,
+          "to": 2805,
+          "kind": "Upper-only third moment context and scope of the additional lower input."
+        },
+        {
+          "from": 2809,
+          "to": 2807,
+          "kind": "Finite off-diagonal fourth budget supporting clipping."
+        }
+      ]
     }
   ]
 }

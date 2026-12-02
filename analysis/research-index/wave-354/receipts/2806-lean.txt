@@ -1,0 +1,64 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Weighted.lean: OK
+Partition.lean: OK
+Window.lean: OK
+EvenNorm.lean: OK
+Witnesses.lean: OK
+Controls.lean: OK
+Replay.lean: OK
+Audit.lean: OK
+README.md: OK
+REUSED-2782.sha256: OK
+lean-toolchain: OK
+replay.sh: OK
+EvenNorm.lean: OK
+Witnesses.lean: OK
+'LabelCube.sum_congr' depends on axioms: [propext, Quot.sound]
+'LabelCube.sum_zero' depends on axioms: [propext]
+'LabelCube.sum_add' depends on axioms: [propext, Quot.sound]
+'LabelCube.sum_scale' depends on axioms: [propext]
+'LabelCube.sum_swap' depends on axioms: [propext, Quot.sound]
+'LabelCube.order3_expand' depends on axioms: [propext, Quot.sound]
+'LabelCube.order3_add' depends on axioms: [propext, Quot.sound]
+'LabelCube.order3_congr' depends on axioms: [Quot.sound]
+'LabelCube.order3_swap12' depends on axioms: [propext, Quot.sound]
+'LabelCube.order3_swap23' depends on axioms: [propext, Quot.sound]
+'LabelCube.order3_one' depends on axioms: [propext, Quot.sound]
+'LabelCube.support_mem' depends on axioms: [propext]
+'LabelCube.support_nodup' depends on axioms: [propext]
+'LabelCube.sum_pick' depends on axioms: [propext, Quot.sound]
+'LabelCube.group_sum' depends on axioms: [propext, Quot.sound]
+'LabelCube.order3_group' depends on axioms: [propext, Quot.sound]
+'LabelCube.pointwise_partition' depends on axioms: [propext]
+'LabelCube.repeated_placements' depends on axioms: [propext]
+'LabelCube.distinct_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelCube.exactlyTwo_3' depends on axioms: [propext, Quot.sound]
+'LabelCube.distinct_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelCube.allEqual_group' depends on axioms: [propext, Quot.sound]
+'LabelCube.placement_group' depends on axioms: [propext, Quot.sound]
+'LabelCube.direct_total' depends on axioms: [propext, Quot.sound]
+'LabelCube.exact_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelCube.label_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelCube.multiplicity_counts' depends on axioms: [propext]
+'LabelCube.groupWeight_from_multiplicity' depends on axioms: [propext, Quot.sound]
+'LabelCube.oriented_sum' depends on axioms: [propext, Quot.sound]
+'LabelCube.mem_integerWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelCube.window_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelCube.window_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelCube.Controls.normPairs_exact' depends on axioms: [propext, Quot.sound]
+'LabelCube.Controls.normPairs_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelCube.Controls.native_eligible' depends on axioms: [propext, Quot.sound]
+'LabelCube.Controls.native_norm_cover' depends on axioms: [propext, Quot.sound]
+'LabelCube.Controls.actual_labels' does not depend on any axioms
+'LabelCube.Controls.native_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelCube.Controls.atom_28' depends on axioms: [propext, Quot.sound]
+'LabelCube.Controls.atom_window' depends on axioms: [propext, Quot.sound]
+'LabelCube.Controls.orientations_52' depends on axioms: [propext, Quot.sound]
+'LabelCube.Controls.native_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelCube.Controls.source_cut_28' depends on axioms: [propext, Quot.sound]
+'LabelCube.Controls.unequal_weight_control' depends on axioms: [propext]
+'EvenNorm.mem_pairs' depends on axioms: [propext, Quot.sound]
+'EvenNorm.pairs_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS integer cuts (0,26] and (26,53] give (70,468,252) and (333,2460,2166)
+PASS two distinct shift-28 labels contribute eight ordered zero-norm choices at the included endpoint
+PASS native mixed orientations at n=52 contribute 12 and 6

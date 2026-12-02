@@ -1,5 +1,14 @@
 # A303656 Codex 审计索引
 
+## Wave 354 | independent replays
+
+- #2806: Lean finite cubic grouping and actual integer-cut controls, all 46 declarations.
+- #2807: fourth-power Euler factors, diagonal asymptotic, off-diagonal lower order and rare tail.
+- #2809: exact coupled historical moment floor 89.7087968368% and conditional clipping threshold; later #2813 improves this route.
+
+[Audit and replay](wave-354/README.md) · [Dependencies](followup-dependencies-354.json)
+
+
 ## Wave 353 | independent replays
 
 - #2803: Lean common-base lattice equivalence and native true/false projected points, 55 declarations.
