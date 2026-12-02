@@ -1,0 +1,9 @@
+g=1 (s,t)=(435,2) s-pivot: q=435, u=2, p=5 marked roots 3, phase gate counts (18, 18)
+g=1 (s,t)=(867,650) s-pivot: q=867, u=650, p=5 marked roots 3, phase gate counts (18, 18)
+g=1 (s,t)=(3,650) t-pivot: q=650, u=3, p=5 marked roots 3, phase gate counts (18, 18)
+g=1 (s,t)=(435,866) t-pivot: q=866, u=435, p=5 marked roots 3, phase gate counts (18, 18)
+g=3 (s,t)=(-1,-2) t-pivot: q=2, u=-1, p=5 marked roots 2, phase gate counts (4, 4)
+g=1 (s,t)=(-435,-2) s-pivot: q=435, u=-2, p=5 marked roots 3, phase gate counts (18, 18)
+native q=435: marked lifts 432, 1737, 2172 mod 2175 all reduce to 432 mod 435
+PASS: exact optional CRT, both signed lifts, and the extra active digit at 5 | q
+PASS: original real starts, upper and lower endpoint equality in both phases
