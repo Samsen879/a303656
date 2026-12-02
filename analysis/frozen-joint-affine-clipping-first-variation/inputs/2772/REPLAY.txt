@@ -1,0 +1,5 @@
+input byte hashes 6
+n, switch, common, disjoint 12 1 11161307527/57498215796000 -857791019/28749107898000
+n, switch, common, disjoint 116 1 16111610987/201243755286000 8056596757/201243755286000
+n, switch, common, disjoint 146 0 0 0
+PASS: 133 corners, both active disjoint signs, inactive switch, both common bounds
