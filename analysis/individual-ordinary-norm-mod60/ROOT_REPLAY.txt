@@ -1,0 +1,29 @@
+Gap 4, k=2 mod 4: normalized count 1/4 at modulus 4 and zero at modulus 8.
+v2=1: canonical coefficients per odd divisor factor 1/32 0 1/32 0
+v2=2: canonical coefficients per odd divisor factor 1/32 1/8 0 0
+v2=3: canonical coefficients per odd divisor factor 1/64 1/8 1/16 0
+v2=4: canonical coefficients per odd divisor factor 5/128 1/8 1/16 0
+v2=5: canonical coefficients per odd divisor factor 13/256 1/8 1/16 0
+v2=6: canonical coefficients per odd divisor factor 29/512 1/8 1/16 0
+v2=7: canonical coefficients per odd divisor factor 61/1024 1/8 1/16 0
+v2=8: canonical coefficients per odd divisor factor 125/2048 1/8 1/16 0
+Gap 2: simultaneous lift modulus 60 verified all 60 masses.
+Gap 4: simultaneous lift modulus 120 verified all 60 masses.
+Gap 8: simultaneous lift modulus 240 verified all 60 masses.
+Gap 30: simultaneous lift modulus 900 verified all 60 masses.
+Gap 180: simultaneous lift modulus 5400 verified all 60 masses.
+Gap 600: simultaneous lift modulus 18000 verified all 60 masses.
+Both pivot parities with D=1,3,5,15 checked in one mod-60 chart count.
+Both supported represented classes have 8 of the 16 mod-4 matrix classes.
+Labels (0, 2), (1, 2), shifts 26,28, cut (107/4,255/4]: canon. counts by (n-t) mod 4 = (4, 0, 3, 0)
+Labels (1, 0), (1, 1), shifts 4,8, cut (27/4,175/4]: canon. counts by (n-t) mod 4 = (4, 6, 0, 0)
+Labels (0, 0), (0, 1), shifts 2,6, cut (19/4,167/4]: canon. counts by (n-t) mod 4 = (4, 6, 0, 0)
+Labels (0, 0), (2, 0), shifts 2,10, cut (35/4,183/4]: canon. counts by (n-t) mod 4 = (3, 6, 4, 0)
+Labels (2, 0), (0, 2), shifts 10,26, cut (99/4,247/4]: canon. counts by (n-t) mod 4 = (4, 7, 5, 0)
+Labels (0, 0), (2, 2), shifts 2,34, cut (131/4,279/4]: canon. counts by (n-t) mod 4 = (5, 5, 4, 0)
+Labels (0, 2), (4, 1), shifts 26,86, cut (339/4,487/4]: canon. counts by (n-t) mod 4 = (3, 9, 0, 0)
+Labels (0, 2), (4, 3), shifts 26,206, cut (819/4,967/4]: canon. counts by (n-t) mod 4 = (5, 9, 0, 0)
+Labels (1, 2), (1, 4), shifts 28,628, cut (2507/4,2655/4]: canon. counts by (n-t) mod 4 = (0, 12, 4, 0)
+Labels (0, 2), (1, 2), shifts 26,28, cut (27,28]: canon. counts by (n-t) mod 4 = (1, 0, 0, 0)
+Labels (0, 2), (3, 0), shifts 26,28, cut (27,28]: canon. counts by (n-t) mod 4 = (1, 0, 0, 0)
+Both shift-28 labels, ordered reversal, exact halving cuts, and odd-gap doubling passed.
