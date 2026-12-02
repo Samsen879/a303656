@@ -1,0 +1,184 @@
+A303656 theorem index | Wave 410 | Affine bottom pivots and whole-plateau pairing
+
+Verified the scoped analytic bound in #3062 at
+6b060c3cdd301d9a0aef3e6f5158d8e5b915f388 and its #3058 whole-plateau
+input at e0357cd5461c5734fddc17a440846d15025556fb against frozen main
+21ca85cc4eb2058ea165ceedabeb60425532a54d.
+
+Scope. Set H=C X^(2/3), G=log log X, B=H/G, L=1+log X, and
+P=X^(beta/2), 0<beta<1/87. For each phase 73 or 181 mod 216,
+each numerator sign, and each real X/3<=Z<=X, the bound is
+O_C,beta(H(1+log L)/L^2)=o(H/log v) for every clipped magnitude
+interval [a,b) with a>=X^(1/6). It covers the original smoothed
+signed component in the bulk a0<=Z-H for the complete balanced
+block of distinct split primes P<=p<q<=2P, D=pq. The physical
+comparison uses the two endpoints of (Z,Z+H]. The earlier #3058
+cutoff is X^(11/12)/(256B). Lower frequencies, turning rows,
+other denominator families and the pointwise Boolean theorem
+remain open in this audit.
+
+Affine discrepancy and exact local classes
+  In the determinant sigma*Q*t_*-u*z=n', require gcd(u,Q)=1.
+  For a surviving squarefree r|D set d=gcd(r,Q), e=r/d, M=dQ.
+  Prescribing z modulo e and t_* modulo d is necessary and
+  sufficient for all marked digits, when the prescribed marks
+  are the ones on the actual local determinant lines. Use
+    z=z_*+e*z',
+    z' = inverse(e)*((sigma*Q*t0-n')*inverse(u)-z_*) mod M.
+  Modulo e the determinant reads the companion because Q is a
+  unit. Modulo d it reads z because u is a unit. The congruence
+  modulo dQ enforces the chosen companion digit even when a
+  shared prime already divides Q to higher valuation. The
+  resulting inverse coefficient gamma has
+  gcd(gamma,M)=gcd(n',Q) since primes of d do not divide n'.
+
+  For affine real endpoints, reducing to the inverse class
+  gives endpoint fractional parts and a possible integer
+  atom. For [L(u),H(u)] after scaling, the closed count is
+  floor(H)-floor(L)+1_{L is integral}. Apply ordinary
+  Erdős–Turán at M, use interval discrepancy for the integral
+  of the fractional part, and shrink an interval to zero for
+  the atom. The same bound covers other endpoint conventions.
+  The actual class u=a mod r is expanded on Z/r first. This
+  converts it to real linear twists, also when r does not
+  divide M. Split |u|<=Q into at most three intervals of length
+  <=M, then complete each of those twisted intervals modulo M.
+  Its normalized Fourier l1 cost is O(log(2M)), uniformly in
+  the real slope by the geometric sum. The Kloosterman bound
+  retains sqrt(M*gcd(h,M)*|n'|). The h^-1 sum costs at most
+  tau(M)*(1+log M) by divisors. This gives a uniform
+  O_epsilon(X^epsilon sqrt(M)) discrepancy for that affine
+  branch. The trivial modulus M=1 satisfies the same estimate.
+  This explains the required placement of the completion in
+  the proof; a class mod r need not be M-periodic.
+
+  The determinant line has at most four marks at each split
+  prime; at an isotropic pivot norm the varying norm is linear
+  since its dot product with a determinant-line point has
+  square -n'^2. Thus there are O(r) branches per pivot and O(1)
+  per actual u. For each d|r, only multiples of d occur:
+    sum_{Q<=Y,gcd(Q,r)=d} sqrt(dQ) <= Y^(3/2)/sqrt(d).
+  Summing the at most four d's proves the total
+  O_epsilon(X^epsilon r Y^(3/2)). The extra companion digits
+  remain in the modulus. The top-pivot V_g expansion has
+  polylogarithmic Fourier cost. Its weighted annular main
+  uses O(|I|+X^(1/2+o(1))) from the shifted lattice cells,
+  and the error is absorbed since U^2/X>>X^(2/3)/G^2.
+
+Tangent allowance and matching the pivots
+  An active endpoint at the new lower edge has
+  S=sqrt(A R0)>>X^(5/6)/G because
+  lambda0=(S/B)*(1+sqrt(B/R0)), R0>=H and lambda1<=sqrt(2)lambda0.
+  On the small-norm branch A is comparable to U^2/X and the
+  radius is O(X/U). On the large-norm branch A is comparable
+  to X, U>>X^(5/6) and the radius is O(U/X). For completed
+  large-norm widths w<X^(-1/18), the actual shifted bottom
+  primitive pivot has Q=O(sqrt(X)*w) after dividing out h|n.
+  This follows from w>=min(c,U/X) and the exact norm
+  A(x+j)^2+n^2/A; the original gate is tested before enlargement.
+
+  With y=u/Q and eta=n'/Q the signed roots of
+  z^2+(yz+eta)^2=A have second derivatives O(sqrt(X)) for
+  |y|<=1 and A comparable to X. The radial length at fixed y
+  is O(U^2/X^(3/2)). Divide into K=ceil(L sqrt(X/U)) pieces and
+  pad the tangent lines by O(sqrt(X)/K^2). The padded length
+  times sum_Q O(Q)/(rQ) is O((U^2/X+X/K^2)*w/r); the
+  angular discrepancy is O_epsilon(X^(3/4+epsilon)w^(3/2)Kr).
+  Each u is assigned to one piece. The tangent padding is paid
+  as a separate positive main term. After weighting it has
+  X/(U K^2)<=L^-2; allowing O(L) widths and O(L) norm groups
+  still fits the claimed bill. The remaining main terms use
+  sum_U U/X=O(1), with a geometric 1/w sum for the small-norm
+  radius. For w>=X^(-1/18) use the top completion in the
+  large-norm branch; use it on all completed small-norm widths.
+  The top rounding term is absorbed because Q>>X^(1/3)/G,
+  the radius envelope is >>X^(-1/6), and r<=4X^beta.
+
+  After the geometric factor H/(Uw), the top error on the
+  large-norm branch has exponent 3/4-1/6+1/18=23/36.
+  The bottom error has exponent 3/4-1/6+1/12-1/36=23/36
+  using K=O(L X^(1/12)). The actual prime and omitted-cofactor
+  sums cost at most P^4 in the error, with fewer factors in the
+  one-prime and empty-survivor projections. The margin at
+  beta=1/87 is 5/1044 before choosing epsilon. The small-norm
+  error is smaller. For main terms each surviving prime or
+  omitted prime supplies one reciprocal factor and the signed
+  extracted Brun polynomial supplies L^-1. This is after taking
+  the actual signed coefficients, with the original phase.
+
+Whole-interval pairing, physical near counts, and endpoint atoms
+  For a fixed projected mark and one disk sign epsilon, the
+  interval [a,b) intersected with |xi|<4lambda0 has consecutive
+  projected numerators of the chosen sign. Use the same lower
+  lattice representative throughout, then integrate the finite
+  Fourier sum from 0 to Delta=F1-F0 with shift epsilon*t. Its
+  normalized envelope is min(lambda0,1/dist(theta+epsilon*t,
+  (108r)Z)). Since Delta=o(1) and lambda0*Delta=O(G), the full
+  integral is O(log(2+G)). When delta0>=2Delta it improves to
+  O(H/(S*delta0)). Away from the common plateau the clipped
+  literal profiles, divided by xi, have variation plus sup norm
+  O(1/lambda0); each active endpoint keeps its sign and mark.
+
+  At a possible crossing delta0<=2Delta, the integer's exact
+  displacement is at most 4S*Delta+4A*Delta^2=O(H), using
+  R0>=H. Put that mark in the same central physical slab even
+  if outside the geometric near range. All other selected near
+  marks have displacement O(S*delta). Pool norm groups before
+  counting since (top,shift) injects into the pair of literal
+  ordered signed representations and the mark is determined by
+  the shift. At each surviving prime split by m or m+24, which
+  are disjoint divisibility conditions. On each CRT progression
+  the divided forms are primitive and have resultant 24 and
+  height O(r). Their product has no fixed prime divisor. The
+  actual height X/r and length >=const*H/r meet the
+  Nair–Tenenbaum Corollary 3 hypotheses with delta=1 and short
+  exponent 1/4. The two harmonic factors are each O(log X),
+  offsetting the two-root sieve factor. This gives O(Y/r) per
+  physical slab of length Y. The center and O(L) outer slabs
+  give the claimed near bill. The two signs of the plateau
+  identity keep their original disk coefficients.
+  
+  For #3058 alone the lower edge gives U>>X^(11/12) and
+  far widths >>X^(-1/12), giving the inherited far error
+  exponent 13/16+2/3-11/12+1/12=31/48. An endpoint value
+  at m=Z+H is included while m=Z is excluded, as the difference
+  of the two closed disks. Any separate equality-atom charge is
+  made once in the full literal comparison. The packet bound
+  itself is for the smoothed spectral component.
+
+Exact independent controls
+  The different native pair p=17, q=29 uses X=17^384 and a
+  negative primitive pivot -Q with v17(Q)=2. Both phases are
+  obtained with the actual same-phase residue classes. Each true
+  mark reads (m mod 17,m mod 29)=(0,5). A shift preserving
+  the determinant, phase, unshared mod-29 gate and coarse Q class
+  changes it to (9,5). It also changes the mod-17 companion
+  from 4 to 5, so modulus 17Q rejects the false coarse lift.
+  Both physical cuts give (1,0) and a genuine real start makes
+  the paired plateau cross the mark. Exact elliptic or analytic
+  inference is not taken from finite data. The separate affine
+  finite model used real slope sqrt(2), exact integer square
+  roots and the actual u residue class; 38,412 class entries and
+  149,492 marked points agreed with direct determinant counting.
+
+Immutable source map and independent replay
+  #3062 analysis/gap24_affine_bottom_pivot at 6b060c3cdd301d9a0aef3e6f5158d8e5b915f388
+    PROOF.md a87a329da1371843b98d6d4dbc47714cfbb0f394bb6404e589422bb92cd29402
+    replay.py 979470655fa8cdb44803492bd1ed8751343b1cb4b2c2b9cd39df5b6e4f266002
+  #3058 analysis/gap24_pooled_displacement_power_cutoff at e0357cd5461c5734fddc17a440846d15025556fb
+    PROOF.md 331ac02b347281ca042e33f037339f39ab7298c54e74a7a1b29eb54d8321b49e
+    replay.py 66382fc5addf8b0dbb07bea5bc70c3476d37985b753116a52efee397804450f8
+  #3054 annular counts 8afff655f5a3aa97f33b0d493dc263dbdce3ddbe
+  #3039 marked completion and divided forms ac0d2d706367cb8e181bb64ebb42244d54df0749
+  #3032 signed Brun extraction a963c7a587165003ef1a90d2931259d1d5b2578d
+  #3029 exact projected numerator a5c7544a5d0cf779ea6e2ae7da4ba677259ac7d8
+  #2353 literal smoothing a1b996637cd56b0de19fe82d7cece9bebefa1d55
+  Primary tools: Martin–Sitar, Eq. (1), https://doi.org/10.1112/S0025579310001580
+    Nair–Tenenbaum, Cor. 3,
+    https://tenenb.perso.math.cnrs.fr/PPP/ShortSums.pdf#page=7,
+    and the arbitrary-modulus Weil bound, Eq. (1.4) in
+    https://londmathsoc.onlinelibrary.wiley.com/doi/full/10.1112/jlms.70291.
+  Both pinned source manifests checked and both producer programs
+  reproduced their exact stdout. Run the separate audit with
+  python3 -I -B wave410-input/independent.py. Historic pins #367,
+  #356, #693, #765 through #774 and the onset frontier are unchanged.
