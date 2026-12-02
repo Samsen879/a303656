@@ -1,0 +1,69 @@
+{
+  "main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "preceding_local_seal": "1a62be0f8f85ab7bd6b6811181b60d7f083ab119",
+  "release_side": {
+    "pr": 787,
+    "head": "8772e4632025ae34794a50e62d364a8fdc8daf2c",
+    "predecessor_paths_reported_by_root": 219
+  },
+  "heads": {
+    "2550": "a504a6f23a88e01c62ad47e672f1009bacb872a4",
+    "2545": "b2dde4f8b091781936c7fc656dcfccc08d8316f8",
+    "2547": "0707812f268b955517a61137c0e67ed5c82e499e",
+    "2544": "4f3862b71e3b85a3b34a63da11623f4a19aca651"
+  },
+  "upstream_pins": {
+    "2540": "c96fa5e31083d79e8959ffe832f8b2c4b85071ab",
+    "2537": "78d8be9484ffe0356a009d251a7aef6377ae15f9",
+    "2516": "2c29fae0a17b53d3c19eb76e68eba39b643f6395",
+    "2499": "1740be5f81c5ea919a38d8b7611e7f93dc769c1f"
+  },
+  "priority_prs": [
+    356,
+    367,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "edges": [
+    [
+      2550,
+      2545,
+      "Exact directed phase and projection ledger, actual endpoints and denominator."
+    ],
+    [
+      2550,
+      2516,
+      "Original full omitted tail decomposition and conditional cofactor transfer, Z=2^26,H3=27225,H5=10000."
+    ],
+    [
+      2545,
+      2540,
+      "Matched projection and fixed-onset physical predecessors, with overlapping high and short mod-8 credits removed."
+    ],
+    [
+      2547,
+      2544,
+      "Old empty/whole face and exact factor stock, signed wheel and immutable parent archive."
+    ],
+    [
+      2544,
+      2537,
+      "Closed physical bridge, native anchors and original fixed-U coordinate clocks."
+    ],
+    [
+      2544,
+      2499,
+      "Literal compact stock only, no atomicity for unproved residual blocks."
+    ]
+  ],
+  "edge_kind": "mathematical proof and literal data provenance"
+}

@@ -1,5 +1,7 @@
 # 发布时增补
 
+Wave 337 independently reproduced both denominator-pair earlier-onset scalers, the Lean coupling and coarse (2,2) control, and 31 complete legacy D13 products. Original integer denominators, finite scopes, six then-open pairs and all historical priority chains preserved.
+
 Wave 336: independently replayed the full weighted raw square with exact endpoints and denominator (#2637); clean Lean rational iff and oriented power-of-31 integer upgrade with the true mirrored countercontrol (#2632, #2640).
 
 Wave 335: independent exact earlier whole-window band and conductor-transfer replays (#2623, #2625), preserving original supports, two physical endpoints and literal denominator, plus clean Lean kernel odd-valuation and p=199 first-lift certificate (#2627), including deliberate invalid witness.
