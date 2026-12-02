@@ -1,0 +1,421 @@
+#!/usr/bin/env python3
+"""Exact shared-shift products for two native qp2 pairs on block 29."""
+from collections import defaultdict
+from hashlib import sha256
+from io import BytesIO
+from math import gcd, isqrt
+from pathlib import Path
+from subprocess import run
+from zipfile import ZipFile
+import sys
+
+if len(sys.argv)<6:
+    raise SystemExit("usage: verify.py periodic.zip split.zip legacy periodic batch [--compare] [--plan-only]")
+periodic_file,split_file,legacy_binary,periodic_binary,batch_binary=(Path(x).resolve() for x in sys.argv[1:6])
+options=set(sys.argv[6:])
+assert options<={"--compare","--plan-only"}
+raw_zip=periodic_file.read_bytes()
+assert sha256(raw_zip).hexdigest()=="eaa5c23e112b79eba5f5fd30c860d4efe21d62bb55980b7f435cb5603a84c1c6"
+with ZipFile(BytesIO(raw_zip)) as bundle:
+    psource=bundle.read("verify_qp2_periodic_mask.py").decode()
+psource=psource[:psource.index("\nkey=(3281,32)")]
+args0=sys.argv
+sys.argv=[args0[0],str(split_file),str(legacy_binary),str(periodic_binary)]
+exec(psource)
+sys.argv=args0
+assert FROZEN_REPOSITORY=="Samsen879/a303656"
+assert FROZEN_MAIN=="21ca85cc4eb2058ea165ceedabeb60425532a54d"
+
+keys=((6529,33),(13073,33))
+modulus=res[33]
+assert modulus.bit_length()==4074 and orders[33]==8208
+gate=61
+P=11*41*gate
+WIDTH=960
+WORD_CAP=112491*32
+bsize=modulus.bit_length()
+base_words=(2*bsize+63)//64
+tmax=WORD_CAP//(2*base_words)
+WORDS=(2*bsize+tmax.bit_length()+63)//64
+CAP=WORD_CAP//WORDS
+assert (WORDS,CAP,P)==(128,28122,27511)
+assert N%gate and g%gate and H%gate and B>gate
+
+def read_for(s,p):
+    assert gcd(F*s,p)==1
+    sq={x*x%p for x in range(p)}
+    return tuple(u for u in range(1,p) if all(x in sq for x in paired(F*s*u,p)))
+
+ok={s:read_for(s,gate) for s,_ in keys}
+reference=(1,2,8,16,22,27,34,39,45,53,59,60)
+assert read_for(769,gate)==reference
+for s,_ in keys:
+    assert set(ok[s])=={769*u*pow(s,-1,gate)%gate for u in reference}
+    alpha=g*N*pow(F*s,-1,gate)%gate
+    beta=13*H*F*s%gate
+    L,M=sigma%gate,(sigma+52*A)%gate
+    for u in range(1,gate):
+        t=alpha*pow(u,-1,gate)-beta*u
+        assert paired(F*s*u,gate)==((L-t*t)%gate,(M-t*t)%gate)
+    assert all(all(paired(F*s*u,gate)) for u in ok[s])
+    print("B33_GATE",s,alpha,beta,L,M,ok[s],flush=True)
+
+parts={k:sorted(row for row in unresolved if row[:2]==k) for k in keys}
+assert [tuple((r[2],r[3]) for r in rows) for rows in parts.values()]==[((1,1),),((1,17),)]
+
+def selected_count(n,mask,period):
+    return sum(1+(n-1-off)//period for off in mask if off<n)
+
+def raw_mask(row):
+    s,i,j,side,a,b,n=row
+    assert (s,i) in keys and gcd(b,P)==1 and B<=a<=a+b*(n-1)<B**2
+    assert b%19==0 and N%19 and gcd(F*s,19)==1
+    q19=paired(F*s*a,19)
+    assert all(x in {u*u%19 for u in range(1,19)} for x in q19)
+    mask=tuple(x for x in range(P) if F*s*(a+b*x)%11 in read11
+               and F*s*(a+b*x)%41 in read41 and (a+b*x)%gate in ok[s])
+    assert len(mask)==WIDTH
+    crt=set()
+    for old_line in after[s,i]:
+        if old_line[:4]!=row[:4]: continue
+        for u in ok[s]:
+            term=intersect_class(*old_line[-3:],u,gate)
+            if term: crt.add(term)
+    assert crt=={(a+b*x,P*b,1+(n-1-x)//P) for x in mask if x<n}
+    return mask
+
+def geometries(period,width):
+    d=2
+    while width*d+2<=CAP:
+        c=min(width*d+1,CAP-width*d-1)
+        yield period*d*c,d,c
+        d*=2
+
+def schedule(n,period,width):
+    shapes=tuple(geometries(period,width))
+    span,best,c0=max(shapes)
+    off=0
+    windows=[]
+    while n-off>span:
+        take=span if n-off>=span+period*best else span-period*best
+        assert take>0
+        windows.append((off,take,best))
+        off+=take
+    rem=n-off
+    d=next(d for _,d,c in shapes if 1<=rem//(period*d)<=c)
+    windows.append((off,rem,d))
+    return windows
+
+span,best,c0=max(geometries(P,WIDTH))
+jobs=[]
+labels={}
+for rows in parts.values():
+    for row in rows:
+        s,i,j,side,a,b,n=row
+        mask=raw_mask(row)
+        labels[s]=(j,side,a,b,n,mask)
+        windows=schedule(n,P,WIDTH)
+        end=0
+        for offset,length,d in windows:
+            assert offset==end and offset%P==0
+            jobs.append((s,j,offset,a+b*offset,b,length,d,mask))
+            end+=length
+        assert end==n
+assert len({x[:3] for x in jobs})==len(jobs)
+expected_counts={s:selected_count(n,m,P) for s,(j,side,a,b,n,m) in labels.items()}
+groups=defaultdict(list)
+for job in jobs: groups[job[6],job[5]//(P*job[6])].append(job)
+batches=[]
+for geometry,group in sorted(groups.items(),reverse=True):
+    left=[job for job in group if job[0]==6529]
+    right=[job for job in group if job[0]==13073]
+    paired_n=min(len(left),len(right))
+    batches.extend(tuple(x) for x in zip(left[:paired_n],right[:paired_n]))
+    more=left[paired_n:]+right[paired_n:]
+    batches.extend(tuple(more[k:k+2]) for k in range(0,len(more),2))
+assert sorted(x[:3] for b in batches for x in b)==sorted(x[:3] for x in jobs)
+cross=[batch for batch in batches if len({job[0] for job in batch})>1]
+assert cross and all(left[7]!=right[7] for left,right in cross)
+baseline_counts={s:len(schedule(n,451,80)) for s,(j,side,a,b,n,m) in labels.items()}
+assert (len(jobs),len(batches),len(cross))==(23,13,7)
+assert expected_counts=={6529:2798315225,13073:1397552209}
+assert baseline_counts=={6529:91,13073:46}
+print("B33_PLAN",P,WIDTH,WORDS,CAP,best,c0,span,expected_counts,len(jobs),
+      len(batches),len(cross),baseline_counts,flush=True)
+
+# Check the complete previously counted 17/19 projection independently.
+stride_path=split_file.with_name("D13_fixed_U_qp2_stride_saturation.zip")
+stride_bytes=stride_path.read_bytes()
+assert sha256(stride_bytes).hexdigest()=="0b6147be7a918606ff1a67396cb55fc1ac285f8abe243a54bccd77ec60836461"
+with ZipFile(BytesIO(stride_bytes)) as archive:
+    stride_source=archive.read("verify_qp2_stride_saturation.py").decode()
+audit_scope=dict(globals())
+projection_models={}
+audit_scope["projection_models"]=projection_models
+body=stride_source[stride_source.index("\ndef vp("):]
+needle="\n    kept=0\n"
+assert body.count(needle)==1
+body=body.replace(needle,"\n    projection_models[tuple(rows)]=(tuple(divisions),tuple(terminal))\n    kept=0\n")
+exec(body,audit_scope)
+exact_ledger=audit_scope["exact_ledger"]
+preclosed={(3281,29),(13073,29),(3281,32),(13073,32),(6529,30),(13073,30),(769,31)}
+remaining=set(exact_ledger)-preclosed
+old_total=sum(exact_ledger[k][1][2] for k in remaining)
+old_cuts={k:exact_ledger[k][1][2] for k in keys}
+assert len(remaining)==10 and set(keys)<=remaining
+assert old_total==1152006381449
+assert old_cuts=={(6529,33):5066992902,(13073,33):4178955151}
+print("B33_LEDGER",old_total,old_cuts,old_total-sum(old_cuts.values()),flush=True)
+
+# Exact intersection of the new mask with each original all-depth 17 projection.
+# The terminal leaves contain at most a singleton on each old CRT progression.
+joint={}
+for s,i in keys:
+    assert exact_ledger[s,i][0]==17
+    divisions,terminal=projection_models[tuple(after[s,i])]
+    count=0
+    hit_control=[]
+    for row in after[s,i]:
+        a,b,n=row[-3:]
+        for u,m in divisions:
+            branch=intersect_class(a,b,n,u,m)
+            if branch:
+                count+=sum(x[2] for v in ok[s]
+                           if (x:=intersect_class(*branch,v,gate)))
+        for u,m in terminal:
+            branch=intersect_class(a,b,n,u,m)
+            if branch:
+                ell,_,num_terms=branch
+                assert num_terms==1
+                if ell%gate not in ok[s]:
+                    continue
+                e=F*s*ell
+                assert EL<=e<=EU
+                numerator=sigma*e*e-(g*N-13*H*e*e)**2
+                assert numerator>0
+                d17=audit_scope["vp"](numerator,17)
+                accepted=d17%2==0 and audit_scope["square0"](numerator//17**d17,17)
+                count+=int(accepted)
+                assert gcd(ell,modulus)==1
+                hit_control.append((ell,d17,int(accepted)))
+    assert 0<count<=min(expected_counts[s],old_cuts[s,i])
+    joint[s,i]=count
+    print("B33_JOINT17_61",s,i,count,len(divisions),len(terminal),len(hit_control),
+          sum(x[2] for x in hit_control),flush=True)
+    if hit_control:
+        assert s==6529 and len(hit_control)==16
+        assert [x for x in hit_control if x[2]]==[(62237544506435809,8,1)]
+        print("B33_TERMINAL_CONTROLS",s,tuple(hit_control),flush=True)
+
+
+assert joint=={(6529,33):996785461,(13073,33):822089535}
+# Evaluate the literal flat-mask alternative on the all-unit 17 branch.
+# It is a plan only. The worker's seeding loop has exactly w*(w+1) factors.
+alt_s=13073
+u17,z17=projection_models[tuple(after[alt_s,33])]
+assert len(u17)==10 and all(m==17 for _,m in u17) and not z17
+_,_,a,b,n,mask61=labels[alt_s]
+assert gcd(b,17*P)==1
+width_alt=WIDTH*len(u17)
+set_mask61=set(mask61)
+set17={u for u,_ in u17}
+masked17=tuple(r for r in range(P*17) if (a+b*r)%17 in set17
+               and r%P in set_mask61)
+assert len(masked17)==width_alt and selected_count(n,masked17,P*17)==joint[alt_s,33]
+count_alt=len(schedule(n,P*17,width_alt))
+count_actual=len(schedule(n,P,WIDTH))
+seed_alt=count_alt*width_alt*(width_alt+1)
+seed_actual=count_actual*WIDTH*(WIDTH+1)
+assert (count_alt,count_actual,seed_alt,seed_actual)==(5,8,460848000,7380480)
+print("B33_FLAT17_PLAN",width_alt,count_alt,seed_alt,WIDTH,count_actual,seed_actual,flush=True)
+
+if "--plan-only" in options: sys.exit(0)
+
+wrapper='''import sys
+from resource import RUSAGE_CHILDREN, getrusage
+from subprocess import run
+run([sys.argv[1]],check=True)
+u=getrusage(RUSAGE_CHILDREN)
+print("MEASURE",u.ru_maxrss,u.ru_utime+u.ru_stime,file=sys.stderr)
+'''
+assert sys.platform.startswith("linux")
+def measured(binary,payload):
+    t=perf_counter()
+    child=run([sys.executable,"-c",wrapper,str(binary)],input=payload,
+              text=True,capture_output=True,check=True)
+    kind,rss,cpu=child.stderr.strip().splitlines()[-1].split()
+    assert kind=="MEASURE"
+    return child.stdout.splitlines(),int(rss),float(cpu),perf_counter()-t
+
+def batch_input(mod,p,d,width,lane):
+    lines=[f"{mod} {p} {d} {width} {len(lane)}"]
+    for a,b,n,mask in lane:
+        lines.extend((f"{a} {b} {n}"," ".join(map(str,mask))))
+    return "\n".join(lines)+"\n"
+
+def read_batch(lines,mod,count):
+    hits=defaultdict(list)
+    data={}
+    for line in lines[:-1]:
+        fields=line.split()
+        tag,id0=fields[:2]
+        idx=int(id0)
+        assert 0<=idx<count
+        if tag=="HIT":
+            hits[idx].append(tuple(map(int,fields[2:])))
+        else:
+            assert tag=="END" and idx not in data
+            k,g,val=fields[2:]
+            residue=int(val,16)
+            assert 0<=residue<mod and gcd(residue,mod)==int(g)
+            assert bool(hits[idx])==(int(g)!=1)
+            data[idx]=(int(k),residue,tuple(hits[idx]))
+    assert set(data)==set(range(count))
+    assert lines[-1].startswith("WORK ")
+    return [data[k] for k in range(count)],tuple(map(int,lines[-1].split()[1:]))
+
+# Check independent raw gcd witnesses on both a full block and a tail, in one
+# reused-kernel invocation on a real residue inventory before q removal.
+test_mod=v["red"][29]
+test_lanes=[(q-7*orders[29],orders[29],15,(1,3)),
+            (q-13*orders[29],orders[29],15,(1,3))]
+o,_,_,_=measured(batch_binary,batch_input(test_mod,4,2,2,test_lanes))
+got,_=read_batch(o,test_mod,2)
+assert got==[direct_small(test_mod,a,b,n,4,mask) for a,b,n,mask in test_lanes]
+assert tuple(x[2] for x in got)==(((7,q),),((13,q),))
+print("SHARED_REAL_GCD_CONTROLS",tuple(x[2] for x in got),flush=True)
+
+def geometry_counts(d,c):
+    h=1
+    p,iv,kern,inp=0,1,0,0
+    while h<d:
+        deg=WIDTH*h
+        count=c if h*2==d else 2*deg+1
+        # Right shift has inverse prefix and inverse lambda. Left has only one.
+        p+=1
+        iv+=2
+        kern+=deg+count
+        inp+=2*deg+1+count
+        extra=count-deg-1
+        if extra>0:
+            p+=1
+            iv+=1
+            kern+=deg+extra
+            inp+=2*deg+1+extra
+        h*=2
+    return p,iv,kern,inp
+
+def validate(job,result):
+    s,j,offset,a,b,n,d,mask=job
+    count,z,hits=result
+    assert count==selected_count(n,mask,P)
+    assert tuple(sorted(hits))==hits
+    for r,divisor in hits:
+        assert 0<=r<n and r%P in mask
+        ell=a+b*r
+        assert divisor==gcd(ell,modulus) and divisor>1
+        if divisor!=ell: continue
+        assert B<=ell<B**2 and modulus%ell==0
+        e=F*s*ell
+        k,rem=divmod(N,e)
+        assert not rem and EL<=e<=EU and lo<=k<=hi and gcd(e,R)==F*ell
+        R0=g*k-13*H*e
+        L2=sigma-R0**2
+        M2=L2+52*A
+        isq=lambda x:x>=0 and isqrt(x)**2==x
+        print("ACTUAL_B33_HIT",s,j,offset+r,ell,e,R0>0,isq(L2),isq(M2),flush=True)
+        assert not (R0>0 and isq(L2) and isq(M2))
+
+def native_group(batch):
+    d=batch[0][6]
+    c=batch[0][5]//(P*d)
+    assert all(job[6]==d and job[5]//(P*d)==c for job in batch)
+    maxden=max(d,WIDTH*d//2,WIDTH*d*d//2+d//4,d//2+d*(c-1))
+    assert maxden<B and WORDS*(WIDTH*d+1+c)<=WORD_CAP
+    lanes=[(a,b,n,mask) for _,_,_,a,b,n,_,mask in batch]
+    lines,rss,cpu,wall=measured(batch_binary,batch_input(modulus,P,d,WIDTH,lanes))
+    results,stats=read_batch(lines,modulus,len(batch))
+    p,iv,kern,inp=geometry_counts(d,c)
+    assert stats[:6]==(p,iv,kern,p*len(batch),inp*len(batch),WIDTH*d+1+c)
+    for job,r in zip(batch,results):
+        validate(job,r)
+    return results,stats,rss,cpu,wall
+
+def old(job):
+    s,j,offset,a,b,n,d,mask=job
+    payload=f"fold {modulus} {a} {b} {n} {P} {d} {WIDTH}\n"+" ".join(map(str,mask))+"\n"
+    lines,rss,cpu,wall=measured(periodic_binary,payload)
+    tag,ct,g0,hexz=lines[-2].split()
+    assert tag=="END" and lines[-1].startswith("WORK ")
+    z=int(hexz,16)
+    assert 0<=z<modulus and gcd(z,modulus)==int(g0)
+    hits=tuple(tuple(map(int,row.split()[1:])) for row in lines[:-2])
+    assert bool(hits)==(gcd(z,modulus)!=1)
+    result=(int(ct),z,hits)
+    validate(job,result)
+    dims=tuple(map(int,lines[-1].split()[1:]))
+    return result,dims,rss,cpu,wall
+
+def hd(z):
+    return sha256(format(z,"x").encode()).hexdigest()
+
+for s,(j,side,a,b,n,mask) in sorted(labels.items()):
+    size=5*P+691
+    direct=direct_small(modulus,a,b,size,P,mask)
+    lines,_,_,_=measured(batch_binary,batch_input(modulus,P,2,WIDTH,[(a,b,size,mask)]))
+    got,_=read_batch(lines,modulus,1)
+    assert got==[direct] and not direct[2]
+    print("B33_PREFIX",s,j,side,direct[0],hd(direct[1]),flush=True)
+
+expected_windows=[[[196008960,"c70d96dcfeac91dce6079053059ddcbccba9ba03bbcda2369315c03a9ae0fbaf"],[196008960,"8c76b02ce966570b877891ea04ed6048e66c999b853cafe65e6be399884499f6"]],[[196008960,"9566506ee46fca437e58d22f7f7fcf21446a478468cda435da7274f01ec150fc"],[196008960,"36995f917b5a61ef6999ea85d9c7e724b2003939b793546000c6947dcd22c4b2"]],[[196008960,"217ea61f2f715619fd43d6298278e813a09473c0af10d97b2934696da6fb76b5"],[196008960,"d92409a733d81da4f1f06fcd2c08773ed82e11583334805fe1834393e80a8ec2"]],[[196008960,"6dc207dd0fbd337a9a5db53e337e3e98bc8a4c063d08b4972cb2fff832f2ab0c"],[196008960,"b771c619cd107196deff88abc492bd478c7a7e6ef13f88b22962621b91dfe073"]],[[196008960,"0c865ffb8796be904e39737a97b229a3afed30f7bce7f7e8f60ff1453c893b5c"],[196008960,"e6274b9a03d52ba0b53652b13733ae261812cf7d7ea5865316ef3aa3137ce6fe"]],[[196008960,"095b8b900a5fe618f0185fa1dfd23439155f1e0fddf4857d7f259b6344776da4"],[196008960,"c177d72ceb025c7b1a743eacbdcd11231be8103550a0c4936140f8702211aa89"]],[[196008960,"f57170476783a3598755ba181c5cd2185ea80c203289e385446ff7ead72acac5"],[196008960,"e855d79dcf5c0ccfbe4b15f3b0391177a94280d16be54dc60050452654d29575"]],[[196008960,"c45c29020ba3d51de12afb110dfcd10fd62871c7d4598680b6499fa7bd154915"],[196008960,"ff4ca24b1f5d315c964b339ea018bf33bad2e667c7f212f07010db0cd066102c"]],[[196008960,"89f23125c28976bf94837a4cc26a8aa0dc5c4ec989e99073f7bf33e07afb047d"],[196008960,"2e0583a0490f507cbb5ef7faad4f7bbac1faa6b7efff8a094cf22472de1321f4"]],[[196008960,"346b6c0021cefe942dd0fcfdd38c1c6b185adab6b360af09d296c4034d75a316"],[196008960,"96d5328108b001a18314a0b3a4c9532b9644fe4e8796fc0a4435f271abb5e741"]],[[196008960,"668dc8879c3674c4d3bb0d9a4d3a03c0aa778f3909b2a40dda970f882c449097"]],[[54189785,"63274ca2e6b96efc5251f914e3cd5f50ab09a6f0c32ff3a76c629c6264e6e61c"]],[[25489489,"7ccbf1ce37bda435b750d59292152f2acecec99e06cbb80a58bfe7b5d22d0cdd"]]]
+merged=[]
+ac=[0,0,0]
+bc=[0,0,0]
+rss1=cpu1=wall1=0
+max_words=0
+for idx,batch in enumerate(batches):
+    result,w,rss,cpu,wall=native_group(batch)
+    assert [(r[0],hd(r[1])) for r in result]==[tuple(x) for x in expected_windows[idx]]
+    merged+=list(zip(batch,result))
+    for t in range(3):
+        ac[t]+=w[t]
+        bc[t]+=w[t]*len(batch)
+    max_words=max(max_words,WORDS*w[5])
+    rss1=max(rss1,rss)
+    cpu1+=cpu
+    wall1+=wall
+    print("B33_BATCH",idx,tuple(job[:3] for job in batch),
+          tuple((x[0],hd(x[1]),gcd(x[1],modulus),len(x[2])) for x in result),
+          w,rss,round(cpu,4),round(wall,3),flush=True)
+
+totals={addr:[0,1] for addr in labels}
+for (s,j,*_),r in merged:
+    totals[s][0]+=r[0]
+    totals[s][1]=totals[s][1]*r[1]%modulus
+    assert not r[2]
+assert {k:t[0] for k,t in totals.items()}==expected_counts
+whole_residue=1
+for v in totals.values():
+    assert gcd(v[1],modulus)==1
+    whole_residue=whole_residue*v[1]%modulus
+assert gcd(whole_residue,modulus)==1
+assert hd(whole_residue)=="52deec28519621a8beba20d0bc0ca730be91bd8242356bd91d3ee43bff9a07fe"
+assert {s:hd(v[1]) for s,v in totals.items()}=={
+    6529:"83f9f9fa0a9842686bd60f9d88646a8714a84f9a189335b2890dcfc5266e3022",
+    13073:"6d9d53d0bf7d3d215f2399df7887cd96192680e33cbb6f712c403bcd971bfaee"}
+assert ac==[99,162,788755] and bc==[179,292,1456795] and max_words==3599616
+print("B33_PRODUCT",sum(expected_counts.values()),hd(whole_residue),
+      {k:(v[0],hd(v[1])) for k,v in sorted(totals.items())}, ac,bc,max_words,
+      rss1,round(cpu1,4),round(wall1,3),flush=True)
+compare=merged if "--compare" in options else [
+    (job,ans) for job,ans in merged if job[:3] in {x[:3] for x in cross[0]}]
+cpu0=wall0=rss0=0
+for job,ans in compare:
+    comparison,w,rss,cpu,wall=old(job)
+    assert ans==comparison,(job[:3],hd(ans[1]),hd(comparison[1]))
+    assert w[0]==geometry_counts(job[6],job[5]//(P*job[6]))[0]
+    cpu0+=cpu
+    wall0+=wall
+    rss0=max(rss0,rss)
+print("B33_OLD_AGREEMENT",len(compare),rss0,round(cpu0,4),round(wall0,3),flush=True)
+print("B33_CLOSED",keys,sum(expected_counts.values()),sum(old_cuts.values()),old_total-sum(old_cuts.values()),flush=True)
