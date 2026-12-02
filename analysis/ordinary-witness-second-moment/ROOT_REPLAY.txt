@@ -1,0 +1,10 @@
+PASS X=7: four moment parts (10, 0, 0, 10)
+PASS X=28: four moment parts (81, 2, 2, 202)
+PASS X=29: four moment parts (85, 4, 4, 210)
+PASS X=64: four moment parts (280, 34, 44, 1096)
+PASS X=128: four moment parts (682, 118, 118, 3326)
+PASS X=256: four moment parts (1779, 462, 266, 12022)
+PASS M=8, X=576: 12 ordered distinct-shift label pairs, 288 constructed ordered witness pairs
+PASS M=24, X=5184: 132 ordered distinct-shift label pairs, 23568 constructed ordered witness pairs
+PASS M=48, X=20736: 132 ordered distinct-shift label pairs, 96214 constructed ordered witness pairs
+PASS low-cross-exponent tests on 1 equal-shift collision and two higher lifts
