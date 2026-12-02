@@ -1,0 +1,8 @@
+root-count histogram {2: 94, 4: 8, 1: 1} common period bits depths 1,2,5 [1205, 2658, 7089]
+frozen width base bits 7089 width selection (19, 749, 0)
+exiting ((1439, 5, 159),) entering flat ((1439, 5, 159),) entering turn ((1439, 6, 436),)
+flat width bits 7099 shifts 358024 candidates {1: {(1439, 1), (1439, 0)}} lifts 17 extrema (0, 0) runs [(-123456, 234567, 0)]
+turn width bits 7098 shifts 358024 candidates {1: {(1439, 1), (1439, 0)}} lifts 17 extrema (0, 1) runs [(-123456, 0, 0), (1, 234567, 1)]
+partial sync width bits 7098 shifts 358024 candidates {1: {(1439, 1)}} lifts 18 extrema (0, 1) runs [(-123456, 0, 0), (1, 234567, 1)]
+original width tame synchronization 0 of 103
+unsynchronized actual pair 1000000003000054 3000000003000055 ((823, 1, 419),) ()
