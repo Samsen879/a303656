@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 328 independently verifies #2540's 13.1258958085481423% safe cap with literal cycles and #2535 phase rebates, #2537's true c=289 bridge slice, #2534's full shared-power diagonal veto where the specified gate holds, and #2539's actual right-endpoint nonsquare. The newer #2545 and #2547 remain a separate audit. See [the audit](wave-328/README.md).
+
 Wave 327 independently verifies the general factor-one convolution and both original-window scalars in #2529, #2527's two deep residue classes in one full fixed-U channel, #2532's separate shallow countercontrols, and #2531's original-center label budget in the gcd=29 stratum. This does not establish a pointwise resolution or close general shallow phases. See [the audit](wave-327/README.md).
 
 Wave 326 independently verifies the corrected 9/8 proof and 14.2057755979009377% safe whole-window cap at X ≥ 2^(2^30) in #2526, its #2525 and #2522 antecedents, and the genuine #2524 annulus combined with #2521. The newest #2529 factor-one and #2527 deep phase are separate later results. See [the audit](wave-326/README.md).

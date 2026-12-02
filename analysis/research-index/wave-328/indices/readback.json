@@ -1,0 +1,50 @@
+[
+  {
+    "number": 2540,
+    "head_sha": "c96fa5e31083d79e8959ffe832f8b2c4b85071ab",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Exact product-fiber criterion and first-cycle coefficients, native retained/omitted routes, and overlap corrections. Full independent two-scaler replay gives 13.1258958085481423% safe and 13.1226840362842392% physical at unchanged X≥2^(2^30), same physical endpoints and integer denominator. Exact antecedent #2535 `08a6ff896e1e994097b4d7a2354a4b9535b0362c`. Not pointwise.",
+    "title": "A303656: matched exponent-CRT and first-cycle fibers lower the fixed-onset cap",
+    "draft": true
+  },
+  {
+    "number": 2535,
+    "head_sha": "08a6ff896e1e994097b4d7a2354a4b9535b0362c",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Finite exact retained-conductor accounting for the disjoint 8/11/13 projection classes with literal cycle/timing checks. Strict same-onset X≥2^(2^30) safe 13.4900192578932078% and physical 13.4868074856293048% on the original actual integer denominator and endpoints. Complete mixed Q,Q_I and other payments are unchanged. The case with both axes in the first circle is explicitly excluded from these discounts. Exact antecedent #2529 `3954415a46f0db6fdbf4cb9a6152d603aecb6073`.",
+    "title": "A303656: refund certified projection fibers only after literal cycle completion",
+    "draft": true
+  },
+  {
+    "number": 2537,
+    "head_sha": "78d8be9484ffe0356a009d251a7aef6377ae15f9",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Fixed-U native tag 1694572635, R>0 and high t. For r=1 with c<1153 only c=289 remains. Its true complement residue forces 64 quotient intervals in the certified separate strip; 62 non-square discriminants and two sharp leading gaps are proven. The exact remaining bridge support threshold for c=289 is separate; no blanket shallow closure. Root reproduced both true anchors and complete receipt 78f06560706006304ad694f5423e852ff326e369e64c600c12fc17f1ff0c5036. Antecedent #2532.",
+    "title": "D=13: exact highest-order complement reduction in a shallow bridge stratum",
+    "draft": true
+  },
+  {
+    "number": 2534,
+    "head_sha": "a6dfd5201a8a124088aae25ce8f62b5ced0d17a2",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Keeps each actual valuation, proves incompatible odd-prime stationary gates vanish at every frequency of that specified diagonal. Both true phases checked with the 59-adic (2,2) and (3,2) zero fixtures, and original failure controls (2,1) and J≡1. Remaining labels, independent projection and zero-frequency deductions not paid. Derived from the same-q pure-number-theory lane; antecedent #2531.",
+    "title": "Q4 d=65: exact local veto for full shared prime powers at the actual label",
+    "draft": true
+  },
+  {
+    "number": 2539,
+    "head_sha": "42cbb9051f1cf4ae1fe3c17a75a5a08495b63a2c",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "The paired norm for the true step (7,44)→(7,50044) has negative Jacobi; endpoints are +1 and -1, and both independently pass 2,5,7,31,59,103 square checks. Hence literal right endpoint rejected. The left composite square is still unknown. Any general norm rotation requires verified actual orbit reachability. Exact antecedent #2538.",
+    "title": "H91: a native Cayley-edge square-class test and exact new rejection",
+    "draft": true
+  },
+  {
+    "number": 787,
+    "head_sha": "215f308a2f96fe38bcf9a18d750da06ed754731e",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Initial independent audit of #356, #367, #693, and every PR from #765 through #774. Includes a human-readable theorem index, machine-readable evidence/dependency graph, offline checker, and a short follow-up ledger. Reproducible checks are separated from source receipts. No paper claim is promoted and no original work is merged by this documentation-only draft.",
+    "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+    "draft": true
+  }
+]
