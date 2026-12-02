@@ -12677,6 +12677,83 @@
           "kind": "Finite off-diagonal fourth budget supporting clipping."
         }
       ]
+    },
+    {
+      "wave": 355,
+      "manifest": "wave-355/manifest.json",
+      "source_map": "wave-355/indices/immutable-pins.json",
+      "verified": [
+        2808,
+        2810,
+        2811
+      ],
+      "release_side_followups": [
+        {
+          "from": 2808,
+          "to": 2785,
+          "kind": "frozen rank, worker inputs and exact affine bounds"
+        },
+        {
+          "from": 2808,
+          "to": 2764,
+          "kind": "derived six scan, original support proof and stock orders"
+        },
+        {
+          "from": 2808,
+          "to": 2757,
+          "kind": "literal D13 limbs and local coefficient setup, packed reference"
+        },
+        {
+          "from": 2808,
+          "to": 2781,
+          "kind": "exact antecedent completed j11 stage"
+        },
+        {
+          "from": 2808,
+          "to": 2787,
+          "kind": "original j10 driver and stage ledger"
+        },
+        {
+          "from": 2808,
+          "to": 2804,
+          "kind": "prior signed fold used for sample-plan scope"
+        },
+        {
+          "from": 2810,
+          "to": 2806,
+          "kind": "byte-identical Weighted.lean and Partition.lean"
+        },
+        {
+          "from": 2811,
+          "to": 2808,
+          "kind": "both bounded engines and eleven same-sign sample controls"
+        },
+        {
+          "from": 2811,
+          "to": 2785,
+          "kind": "frozen complete rank counts and mask/clip shape"
+        },
+        {
+          "from": 2811,
+          "to": 2764,
+          "kind": "primitive-order stock and modulus cover"
+        },
+        {
+          "from": 2811,
+          "to": 2757,
+          "kind": "original native affine chart and masks"
+        },
+        {
+          "from": 2811,
+          "to": 2781,
+          "kind": "closed j11 input"
+        },
+        {
+          "from": 2811,
+          "to": 2787,
+          "kind": "original native j10 offline fold support"
+        }
+      ]
     }
   ]
 }

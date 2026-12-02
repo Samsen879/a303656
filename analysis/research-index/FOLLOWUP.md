@@ -1,5 +1,14 @@
 # 发布时增补
 
+## Wave 355 | independent replays
+
+- #2808: exact replay of 22 bounded sampled native receipts, not a whole-window seal.
+- #2810: Lean finite fourth partition, 64 declarations and independent exact fixture enumeration.
+- #2811: 2,469 immutable native receipts refolded for (17,1), and exact omission control; no full native rerun.
+
+[Audit and replay](wave-355/README.md) · [Dependencies](followup-dependencies-355.json)
+
+
 ## Wave 354 | independent replays
 
 - #2806: Lean finite cubic grouping and actual integer-cut controls, all 46 declarations.
