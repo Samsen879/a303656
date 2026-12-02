@@ -1,0 +1,9 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Block 31: 818545 terms through 4230241392, transfer=1, archived transcript SHA-256 99f621138e874aa5518874f929cea14d91e227be91d8b699f8d01c995eb48fae
+Block 31: 101 proof files
+Block 31 kernel lane complete
+'D13PrimeFloor.inherited31_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.inherited31_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.inherited31_exact_window' does not depend on any axioms
+'D13PrimeFloor.inherited31_omitted_tail_rejected' depends on axioms: [propext, Quot.sound]
+Lean 4.28.0 verified 4 declaration axiom checks
