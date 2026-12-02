@@ -1,1 +1,77 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJJbmRlcGVuZGVudCB2ZXJpZmllciBvZiB0aGUgbGl0ZXJhbCBEPTEzIHdpdG5lc3MgYXhlczsgbm8gc2VhcmNoIG9yIGdlbmVyYXRvciBpbXBvcnQuIiIiCmltcG9ydCBqc29uCmZyb20gaGFzaGxpYiBpbXBvcnQgc2hhMjU2CmZyb20gbWF0aCBpbXBvcnQgcHJvZApmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCmRlZiBwaGlfYXRfMyhuKToKICAgIHBzLCBsZWZ0LCBwID0gW10sIG4sIDIKICAgIHdoaWxlIHAqcCA8PSBsZWZ0OgogICAgICAgIGlmIGxlZnQgJSBwID09IDA6CiAgICAgICAgICAgIHBzLmFwcGVuZChwKQogICAgICAgICAgICB3aGlsZSBsZWZ0ICUgcCA9PSAwOgogICAgICAgICAgICAgICAgbGVmdCAvLz0gcAogICAgICAgIHAgKz0gMQogICAgaWYgbGVmdCA+IDE6CiAgICAgICAgcHMuYXBwZW5kKGxlZnQpCiAgICBhYm92ZSwgYmVsb3cgPSBbXSwgW10KICAgIGZvciBtYXNrIGluIHJhbmdlKDEgPDwgbGVuKHBzKSk6CiAgICAgICAgZCA9IHByb2QocSBmb3IgayxxIGluIGVudW1lcmF0ZShwcykgaWYgKG1hc2sgPj4gaykgJiAxKQogICAgICAgIChiZWxvdyBpZiBtYXNrLmJpdF9jb3VudCgpICYgMSBlbHNlIGFib3ZlKS5hcHBlbmQoMyoqKG4vL2QpLTEpCiAgICB2LCByID0gZGl2bW9kKHByb2QoYWJvdmUpLCBwcm9kKGJlbG93KSkKICAgIGFzc2VydCBub3QgcgogICAgcmV0dXJuIHYKCkIsIEMgPSAzKio5MjM3OCwgMyoqMjI2MTAKQSwgUyA9IChCLUMpLy8yLCAoQitDKS8vMgpIID0gMjUrQipCCkUgPSAoMjA3NDgsNDUyMjAsMTMyNjAsMTg0NzU2LDE1NzA4LDIwMDIwLDEyNTQwKQpGID0gKDczLDExODEsMjksNTUwMSw1Myw5NTYzNTMsNTMwMTUzMykKSSA9ICg3LDExLDE5LDIzLDMxLDEwMTM5OSkKcmVmcyA9IFsoMCwxOTQ4NiwxNjk0NTcyNjM1LDE5NzUxNjU0MjQwNDMxODI1ODApLAogICAgICAgICgyMjYxMCwyMTE3OSwzMzc3NDQ2MDMsMTk2MjQ0Nzk2NDg3NDQ0MDAzNSldCmF4ZXM9anNvbi5sb2FkcyhQYXRoKF9fZmlsZV9fKS53aXRoX25hbWUoImF4ZXMuanNvbiIpLnJlYWRfdGV4dCgpKQphc3NlcnQgbGVuKGF4ZXMpID09IGxlbihyZWZzKQpucz1zZXQoKQpmb3Igcm93LChrLGUsdGFnLGhlaWdodCkgaW4gemlwKGF4ZXMscmVmcyk6CiAgICBhPWludChyb3dbImFfaGV4Il0sMTYpCiAgICBkPXJvd1sicSJdKjMqKmUqcHJvZChwaGlfYXRfMyhqKSBmb3IgaiBpbiByb3dbIkoiXSkKICAgIHMscnM9ZGl2bW9kKEEsYSkKICAgIHQscnQ9ZGl2bW9kKFMsZCkKICAgIGFzc2VydCBhPjAgYW5kIGQ+MCBhbmQgbm90IHJzIGFuZCBub3QgcnQKICAgIGZvciB2LGogaW4gKChhLGspLChkLGUpKToKICAgICAgICB3LCByZW09ZGl2bW9kKHYsMyoqaikKICAgICAgICBhc3NlcnQgbm90IHJlbSBhbmQgdyUzICE9IDAKICAgIEwsIFIgPSBzLTEzKmEsIHQtMTMqZAogICAgeCxyeD1kaXZtb2QoMypMKzIqUiwyNikKICAgIHkscnk9ZGl2bW9kKDMqUi0yKkwsMjYpCiAgICBhc3NlcnQgbm90IHJ4IGFuZCBub3QgcnkgYW5kICg2KngtNCp5LDQqeCs2KnkpPT0oTCxSKQogICAgVT1CKzIqKHgqeCt5KnkpCiAgICBhc3NlcnQgMjYqVT09MTY5KihhKmErZCpkKStzKnMrdCp0CiAgICB4cCx5cD14KzMqYSx5LTIqYQogICAgeHEseXE9eCsyKmQseSszKmQKICAgIHhyLHlyPXhwKzIqZCx5cCszKmQKICAgIGFzc2VydCAyKih4cCp4cCt5cCp5cCk9PVUtQwogICAgYXNzZXJ0IDIqKHhxKnhxK3lxKnlxKT09VStDCiAgICBhc3NlcnQgMiooeHIqeHIreXIqeXIpPT1VK0IKICAgIHUxLHYxID0gMiooeCp4ci15KnlyKSwgMiooeCp5cit5KnhyKQogICAgdTIsdjIgPSAyKih4cCp4cS15cCp5cSksIDIqKHhwKnlxK3lwKnhxKQogICAgbj0yNStVKlUKICAgIGFzc2VydCAyNStCKkIrdTEqdTErdjEqdjEgPT0gbiA9PSAyNStDKkMrdTIqdTIrdjIqdjIKICAgIGFzc2VydCAodTItdTEsdjItdjEpPT0oMjQqYSpkLDEwKmEqZCkKICAgIGFzc2VydCBIPG48PTIqSCBhbmQgKFUlNjQsVSUzKT09KDI3LDIpCiAgICBmb3IgaSxiIGluIGVudW1lcmF0ZShFLDEpOgogICAgICAgIGZvciBqLHAgaW4gZW51bWVyYXRlKEYsMSk6CiAgICAgICAgICAgIHEyPXAqcAogICAgICAgICAgICByZXNpZHVlPShwb3coVSwyLHEyKS1wb3coMyxiLHEyKSklcTIKICAgICAgICAgICAgYml0PShpJmopLmJpdF9jb3VudCgpJjEKICAgICAgICAgICAgYXNzZXJ0IChyZXNpZHVlJXA9PTAgYW5kIHJlc2lkdWUhPTApIGlmIGJpdCBlbHNlIChyZXNpZHVlJXAhPTApCiAgICAgICAgZm9yIHAgaW4gSToKICAgICAgICAgICAgYXNzZXJ0IHBvdyhVLDIscCkhPXBvdygzLGIscCkKICAgIGFzc2VydCBVJTIqKjMyPT10YWcgYW5kIDEwKioxOCpuLy9IPT1oZWlnaHQKICAgIGFzc2VydCBzaGEyNTYoZm9ybWF0KFUsJ3gnKS5lbmNvZGUoKSkuaGV4ZGlnZXN0KCk9PXJvd1siZXhwZWN0ZWRfVV9oZXhfc2hhMjU2Il0KICAgIG5zLmFkZChuKQogICAgcHJpbnQoZiJEMTMgc2V2ZW4gcm93czogdjMoYSk9e2t9LCB2MyhkKT17ZX07IGFsbCA0OSBleGFjdCBjZWxscywgNDIgaW5lcnQgdGVzdHMgYW5kIGJvdGggbm9ybXMgUEFTUyIpCmFzc2VydCBsZW4obnMpPT0yCgo=
+#!/usr/bin/env python3
+"""Independent verifier of the literal D=13 witness axes; no search or generator import."""
+import json
+from hashlib import sha256
+from math import prod
+from pathlib import Path
+
+def phi_at_3(n):
+    ps, left, p = [], n, 2
+    while p*p <= left:
+        if left % p == 0:
+            ps.append(p)
+            while left % p == 0:
+                left //= p
+        p += 1
+    if left > 1:
+        ps.append(left)
+    above, below = [], []
+    for mask in range(1 << len(ps)):
+        d = prod(q for k,q in enumerate(ps) if (mask >> k) & 1)
+        (below if mask.bit_count() & 1 else above).append(3**(n//d)-1)
+    v, r = divmod(prod(above), prod(below))
+    assert not r
+    return v
+
+B, C = 3**92378, 3**22610
+A, S = (B-C)//2, (B+C)//2
+H = 25+B*B
+E = (20748,45220,13260,184756,15708,20020,12540)
+F = (73,1181,29,5501,53,956353,5301533)
+I = (7,11,19,23,31,101399)
+refs = [(0,19486,1694572635,1975165424043182580),
+        (22610,21179,337744603,1962447964874440035)]
+axes=json.loads(Path(__file__).with_name("axes.json").read_text())
+assert len(axes) == len(refs)
+ns=set()
+for row,(k,e,tag,height) in zip(axes,refs):
+    a=int(row["a_hex"],16)
+    d=row["q"]*3**e*prod(phi_at_3(j) for j in row["J"])
+    s,rs=divmod(A,a)
+    t,rt=divmod(S,d)
+    assert a>0 and d>0 and not rs and not rt
+    for v,j in ((a,k),(d,e)):
+        w, rem=divmod(v,3**j)
+        assert not rem and w%3 != 0
+    L, R = s-13*a, t-13*d
+    x,rx=divmod(3*L+2*R,26)
+    y,ry=divmod(3*R-2*L,26)
+    assert not rx and not ry and (6*x-4*y,4*x+6*y)==(L,R)
+    U=B+2*(x*x+y*y)
+    assert 26*U==169*(a*a+d*d)+s*s+t*t
+    xp,yp=x+3*a,y-2*a
+    xq,yq=x+2*d,y+3*d
+    xr,yr=xp+2*d,yp+3*d
+    assert 2*(xp*xp+yp*yp)==U-C
+    assert 2*(xq*xq+yq*yq)==U+C
+    assert 2*(xr*xr+yr*yr)==U+B
+    u1,v1 = 2*(x*xr-y*yr), 2*(x*yr+y*xr)
+    u2,v2 = 2*(xp*xq-yp*yq), 2*(xp*yq+yp*xq)
+    n=25+U*U
+    assert 25+B*B+u1*u1+v1*v1 == n == 25+C*C+u2*u2+v2*v2
+    assert (u2-u1,v2-v1)==(24*a*d,10*a*d)
+    assert H<n<=2*H and (U%64,U%3)==(27,2)
+    for i,b in enumerate(E,1):
+        for j,p in enumerate(F,1):
+            q2=p*p
+            residue=(pow(U,2,q2)-pow(3,b,q2))%q2
+            bit=(i&j).bit_count()&1
+            assert (residue%p==0 and residue!=0) if bit else (residue%p!=0)
+        for p in I:
+            assert pow(U,2,p)!=pow(3,b,p)
+    assert U%2**32==tag and 10**18*n//H==height
+    assert sha256(format(U,'x').encode()).hexdigest()==row["expected_U_hex_sha256"]
+    ns.add(n)
+    print(f"D13 seven rows: v3(a)={k}, v3(d)={e}; all 49 exact cells, 42 inert tests and both norms PASS")
+assert len(ns)==2
+
