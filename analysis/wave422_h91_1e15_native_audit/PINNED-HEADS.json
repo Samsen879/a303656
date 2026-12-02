@@ -1,0 +1,31 @@
+{
+  "head": "f1d83c0889a83cd81a60580e54d9700f7fc2b960",
+  "directory": "analysis/h91_frozen_literal_parity_1e15",
+  "blobs": {
+    "PROOF.md": "a747f799a70eac3a4ca6e4b7e783da3d925118dc",
+    "ROOT_REPLAY.txt": "3917c3780ca2ddaabacb6b82cb88abdc651416a3",
+    "SHA256SUMS.txt": "cd96831cb9c17fc6973873fa45ec7d31e6af77bc",
+    "h91_compressed_odd_shell_union.py": "050035a8a50b0e43642b89ac410d5481a6dd4872",
+    "h91_full_window_1e15.py": "e1297a41f3eb48465da2c476ad22e596f3253263"
+  },
+  "dependencies": {
+    "1434": {
+      "head": "66300dd3286810e938bd60a940e7662cab56aa15",
+      "directory": "analysis/h91-frozen65000-exact-sparse-density",
+      "sha256": {
+        "base_plane_verify": "c2bb20cafe56260538ed6d7effed32f68f7f690e59ef4a0a9559c0f12a7cd67c",
+        "verify": "5b5c9761822afdbc707cf51290a250ffd69d44d3ec2797a380fef6559062f250"
+      }
+    },
+    "3097": {
+      "head": "e264883c59c04638e28fc9e201e2d6470ce96f9a",
+      "directory": "analysis/h91_variable_depth_wide_parity"
+    },
+    "Wave 416 roots": {
+      "sha256": "f78f25c309b4d17614b5ced3cd2668c616f6fe2cc1e3ea4e1ac137dc679d626c"
+    },
+    "Wave 420 prior_roots": {
+      "sha256": "863baffdb340304351aae7fcf2fc50a9c9cbbb169cad5e417464ea62500ac990"
+    }
+  }
+}
