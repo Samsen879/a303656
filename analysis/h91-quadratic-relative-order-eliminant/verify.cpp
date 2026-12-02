@@ -1,1 +1,64 @@
-I2luY2x1ZGUgPGFycmF5PgojaW5jbHVkZSA8Y2Fzc2VydD4KI2luY2x1ZGUgPGdtcHh4Lmg+CiNpbmNsdWRlIDxpb3N0cmVhbT4KI2luY2x1ZGUgPHN0cmluZz4KdXNpbmcgWj1tcHpfY2xhc3M7CnVzaW5nIFI9c3RkOjphcnJheTxaLDI+OwoKY29uc3QgWiBFKCI0MTcyNzU5MDI1NTk5NDE1MjM5NTk3NDg5NjYyNzU3NDg3NzYyNzMzNDkwMjEyODI2NzYxMTkyODEwMDMxMjAwNjk3MjQxOTE3MTY0NDE0NTYyNDM0MjExMTA1NDEyNDY5NzQ3MDg0MDU2MDg0NzA4MTQ2NzEwMjg2OTUzMzk4NTExOTYxNzU2Mzk1MzI5NDY4MTA5MzA0ODU1NTIyMDM3MzI0NzYzNjQyNjI4OTIwODA5MTI5MzMxMjI1MjQ2OTcyNjQ2NjcxNzk4NDUzMDEzNTEyNDQyMDE4NDkxOTQwNjc4NjExMiIpOwpjb25zdCBaIFMoIjEzNTU3MjQ5MjQzODM1MTAyNjU0OTYyODgxMzY1NjMyNzQxMzk3MzI4OTc1MDEwMDQxNzYyMDcwNzE0MjAwNjExOTg0OTA2MTY5MzgzMzQ5MDk0OTU2OTAyNjU3Nzc2MDQ0NDE2NDYzMTU0MTcwMjU1Mzg5OTgwMDE3MzQwMTYyOTE2MDE4NjMxMjQ2NjU4NjkyNjk0MDA1MzEwNzcxNzE5Njk3MTU5Mzg1NjUyNzA2NDQ3NDI3MzA1NDM3NjA4NDg3NDMwNDc4MTExMjQxMjk5NzUzNDA1NjYzMjA4NzAwMTcyMTA4NDgzNDYwMTc0NDAwIik7CgpaIG1vZChjb25zdCBaJiB4LGNvbnN0IFomIG0pIHsKICAgIFogcjsKICAgIG1wel9tb2Qoci5nZXRfbXB6X3QoKSx4LmdldF9tcHpfdCgpLG0uZ2V0X21wel90KCkpOwogICAgcmV0dXJuIHI7Cn0KWiBnZyhjb25zdCBaJiBhLGNvbnN0IFomIGIpIHsKICAgIFogcjsKICAgIG1wel9nY2Qoci5nZXRfbXB6X3QoKSxhLmdldF9tcHpfdCgpLGIuZ2V0X21wel90KCkpOwogICAgcmV0dXJuIHI7Cn0KWiB0cmFjZShjb25zdCBaJiBuLGNvbnN0IFomIHQsY29uc3QgWiYgbSkgewogICAgWiBhPTIsYj10OwogICAgZm9yKGF1dG8gaT1tcHpfc2l6ZWluYmFzZShuLmdldF9tcHpfdCgpLDIpO2ktLT4wOykgewogICAgICAgIFogYz1tb2QoYSpiLXQsbSk7CiAgICAgICAgaWYobXB6X3RzdGJpdChuLmdldF9tcHpfdCgpLGkpKSB7YT1jO2I9bW9kKGIqYi0yLG0pO30KICAgICAgICBlbHNlIHtiPWM7YT1tb2QoYSphLTIsbSk7fQogICAgfQogICAgcmV0dXJuIGE7Cn0KUiBtdWwoY29uc3QgUiYgeCxjb25zdCBSJiB5KSB7CiAgICBjb25zdCBaIHQ9eFsxXSp5WzFdOwogICAgcmV0dXJuIHt4WzBdKnlbMF0tMjgxNjQqdCwgeFswXSp5WzFdK3hbMV0qeVswXSs0OTI4NCp0fTsKfQpaIEsodW5zaWduZWQgbikgewogICAgY29uc3QgUiB0PXswLDF9OwogICAgUiBwcmV2PXsyLDB9LCBjdXJyPXQ7CiAgICBaIGE9MSxiPTA7CiAgICBhc3NlcnQobiUyPT0xKTsKICAgIGZvcih1bnNpZ25lZCBpPTE7aTw9KG4tMSkvMjsrK2kpewogICAgICAgIGErPWN1cnJbMF07IGIrPWN1cnJbMV07CiAgICAgICAgY29uc3QgUiBuZXh0PW11bCh0LGN1cnIpOwogICAgICAgIHByZXY9e25leHRbMF0tcHJldlswXSxuZXh0WzFdLXByZXZbMV19OwogICAgICAgIHByZXYuc3dhcChjdXJyKTsKICAgIH0KICAgIFogcj1hKmErNDkyODQqYSpiKzI4MTY0KmIqYjsKICAgIHJldHVybiByPj0wP3I6LXI7Cn0KaW50IG1haW4oKSB7CiAgICBjb25zdCBaIGc9Z2coRSxTKSwgQz1TLyg2NTcqZyksIGQ9Qy8yNzU7CiAgICBjb25zdCBaIG49MTUqZypkLCBndWFyZD0yTCozKjUqNyoxMSoxOSoyMyozMSpDOwogICAgYXNzZXJ0KGc9PTYwMDgzNjU0NCAmJiBTPT02NTcqZypDICYmIEM9PTI3NSpkICYmIGdnKGQsMzMwKT09MSk7CiAgICBhc3NlcnQoZ2codHJhY2UoMjc1Km4sMzgsZ3VhcmQpLTEsZ3VhcmQpPT0xKTsKICAgIGZvcih1bnNpZ25lZCBoIDogezFVLDEzVX0pIHsKICAgICAgICBhc3NlcnQoZCVoPT0wKTsKICAgICAgICBjb25zdCBaIG51bWVyYXRvcj1LKDI0NzUqaCkqSyg5KmgpLCBkZW5vbWluYXRvcj1LKDIyNSpoKSpLKDk5KmgpOwogICAgICAgIGFzc2VydChudW1lcmF0b3IlZGVub21pbmF0b3I9PTApOwogICAgICAgIGNvbnN0IFogSj1udW1lcmF0b3IvZGVub21pbmF0b3IsIFRkPXRyYWNlKG4sMzgsSik7CiAgICAgICAgY29uc3QgWiBnZD1nZyhKLFRkLTEpLCBnYz1nZyhKLHRyYWNlKDI3NSxUZCxKKS0xKTsKICAgICAgICBjb25zdCBhdXRvIGJpdHM9bXB6X3NpemVpbmJhc2UoSi5nZXRfbXB6X3QoKSwyKTsKICAgICAgICBhc3NlcnQoYml0cz09KGg9PTE/MTY4Mzg6MjE4ODY1KSAmJiBnZD09MSAmJiBnYz09MSk7CiAgICAgICAgc3RkOjpjb3V0PDxoPDwiICI8PGJpdHM8PCIgIjw8Z2Q8PCIgIjw8Z2M8PHN0ZDo6ZW5kbDsKICAgIH0KfQo=
+#include <array>
+#include <cassert>
+#include <gmpxx.h>
+#include <iostream>
+#include <string>
+using Z=mpz_class;
+using R=std::array<Z,2>;
+
+const Z E("41727590255994152395974896627574877627334902128267611928100312006972419171644145624342111054124697470840560847081467102869533985119617563953294681093048555220373247636426289208091293312252469726466717984530135124420184919406786112");
+const Z S("13557249243835102654962881365632741397328975010041762070714200611984906169383349094956902657776044416463154170255389980017340162916018631246658692694005310771719697159385652706447427305437608487430478111241299753405663208700172108483460174400");
+
+Z mod(const Z& x,const Z& m) {
+    Z r;
+    mpz_mod(r.get_mpz_t(),x.get_mpz_t(),m.get_mpz_t());
+    return r;
+}
+Z gg(const Z& a,const Z& b) {
+    Z r;
+    mpz_gcd(r.get_mpz_t(),a.get_mpz_t(),b.get_mpz_t());
+    return r;
+}
+Z trace(const Z& n,const Z& t,const Z& m) {
+    Z a=2,b=t;
+    for(auto i=mpz_sizeinbase(n.get_mpz_t(),2);i-->0;) {
+        Z c=mod(a*b-t,m);
+        if(mpz_tstbit(n.get_mpz_t(),i)) {a=c;b=mod(b*b-2,m);}
+        else {b=c;a=mod(a*a-2,m);}
+    }
+    return a;
+}
+R mul(const R& x,const R& y) {
+    const Z t=x[1]*y[1];
+    return {x[0]*y[0]-28164*t, x[0]*y[1]+x[1]*y[0]+49284*t};
+}
+Z K(unsigned n) {
+    const R t={0,1};
+    R prev={2,0}, curr=t;
+    Z a=1,b=0;
+    assert(n%2==1);
+    for(unsigned i=1;i<=(n-1)/2;++i){
+        a+=curr[0]; b+=curr[1];
+        const R next=mul(t,curr);
+        prev={next[0]-prev[0],next[1]-prev[1]};
+        prev.swap(curr);
+    }
+    Z r=a*a+49284*a*b+28164*b*b;
+    return r>=0?r:-r;
+}
+int main() {
+    const Z g=gg(E,S), C=S/(657*g), d=C/275;
+    const Z n=15*g*d, guard=2L*3*5*7*11*19*23*31*C;
+    assert(g==600836544 && S==657*g*C && C==275*d && gg(d,330)==1);
+    assert(gg(trace(275*n,38,guard)-1,guard)==1);
+    for(unsigned h : {1U,13U}) {
+        assert(d%h==0);
+        const Z numerator=K(2475*h)*K(9*h), denominator=K(225*h)*K(99*h);
+        assert(numerator%denominator==0);
+        const Z J=numerator/denominator, Td=trace(n,38,J);
+        const Z gd=gg(J,Td-1), gc=gg(J,trace(275,Td,J)-1);
+        const auto bits=mpz_sizeinbase(J.get_mpz_t(),2);
+        assert(bits==(h==1?16838:218865) && gd==1 && gc==1);
+        std::cout<<h<<" "<<bits<<" "<<gd<<" "<<gc<<std::endl;
+    }
+}
