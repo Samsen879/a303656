@@ -1,0 +1,38 @@
+[
+  {
+    "number": 2519,
+    "head_sha": "89619c6ec9d5c84193bcf66fdb7f328b1ce90a54",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "A303656: certify a retained-period refund at the unchanged L=2^-20 onset",
+    "body": "Actual conductor period bounds and right-end weighted mass give same-onset safe cap 16.5706945246989643%, physical cap 16.5674827524350612%. Both complete scalers, the original full physical base, and one-band comparison replay exactly. The numerator improves #2516 without moving the onset. Not pointwise; no merge requested.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2519"
+  },
+  {
+    "number": 2521,
+    "head_sha": "f66263a4b7ee8ac8e23f636e8d57935fe1df19e4",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "D=13: certify a high-quotient divisor exclusion by a fixed-dimensional lattice",
+    "body": "Pure number theory for the literal fixed-U positive-R high-t bridge only. A checked cubic excludes all divisors of the exact N0 in [K,K+2^5500]; a separate pigeonhole argument gives at most four divisors up to K+2^7627, without identifying them. Earlier interior strips are context, not prerequisites. The two supplied original seven-row anchors independently replay, with no new witness and no global exclusion. Root reproduced SHA256SUMS and receipt `7022c3e335c5790703db2827eb13bfd2c40a346d42c666f30f78ac6a9c97e930` from the archive.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2521"
+  },
+  {
+    "number": 2520,
+    "head_sha": "c07c337a7855367c1498ff94daa45a764426cda3",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "A303656 H91: Fricke covering limits and explicit folded order-221 exclusion",
+    "body": "A pure-order model shows why the generic Fricke box height and row-count scales cannot simply be shrunk. Separately, two actual quadratic-norm gcds exclude both folded relative directions of order dividing 221 on the true matched all-top blocks. Exact controls preserve depth 1 and 2. This is not a universal lower bound or full all-top exclusion. No merge requested.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/2520"
+  },
+  {
+    "number": 787,
+    "head_sha": "0a9d8640f49c035fb106c7fbc079941eed287286",
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "title": "Index A303656 theorems, proof dependencies, and replay coverage",
+    "body": "Initial independent audit of #356, #367, #693, and every PR from #765 through #774. Includes a human-readable theorem index, machine-readable evidence/dependency graph, offline checker, and a short follow-up ledger. Reproducible checks are separated from source receipts. No paper claim is promoted and no original work is merged by this documentation-only draft.",
+    "draft": true,
+    "url": "https://github.com/Samsen879/a303656/pull/787"
+  }
+]

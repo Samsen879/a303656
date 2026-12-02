@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Wave 325 independently checks #2519 at unchanged real onset, #2521's initially closed divisor-free interval and separate four-candidate cap, and #2520's two actual order-221 exclusions. Scoped to individual certificates. Stronger #2522, #2524 and #2525 are queued separately. See [the audit](wave-325/README.md).
+
 Wave 324 independently verifies whole-window safe caps of 9.9210326245327394% at X ≥ 2^(2^31) (#2514) and 18.4498461410617448% at X ≥ 2^(2^30) (#2516), with the original integer denominator and physical endpoints. #2515 verifies the short Fricke depth covering method, not the existence or absence of an all-top obstruction. See [the audit](wave-324/README.md).
 
 **Wave 323.** Independent verification of #2512's same-pair denominator-local criterion, #2511's three-adic D13 determinant, and #2510's four-level native square additivity. No full rational witness, wide-box result, or full critical Boolean result is asserted. The #2509 restored source head and exact prior caps remain unchanged. See the [sealed evidence](wave-323/README.md).
