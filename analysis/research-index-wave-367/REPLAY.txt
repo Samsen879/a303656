@@ -1,0 +1,22 @@
+p=11 order=12 A index=11 roots=(3, 9)
+p=23 order=24 A index=1 roots=(6, 18)
+p=47 order=48 A index=38 roots=(7, 17, 31, 41)
+p=199 order=99 A index=45 roots=(16, 41, 58, 83)
+p=6367 order=6368 A index=549 roots=(671, 2513, 3855, 5697)
+L-step tangent coefficients 17 37 normalized determinant 2 base-row determinant 150
+47 L-step coefficient 33 6367 L*199-step coefficient 5203
+free first-digit matches 199, 199, intersection 1
+fixed r=62 first-digit addresses (36,36); fixed r=0 (86,45)
+actual fixed-j controls preserve valuations (2,1) and (2,0)
+base flags 47,199,qeligible (0, 0, 0) 175264
+base flags 47,199,qeligible (0, 0, 1) 21280
+base flags 47,199,qeligible (0, 1, 0) 7424
+base flags 47,199,qeligible (0, 1, 1) 896
+base flags 47,199,qeligible (1, 0, 0) 19296
+base flags 47,199,qeligible (1, 0, 1) 3040
+base flags 47,199,qeligible (1, 1, 0) 768
+base flags 47,199,qeligible (1, 1, 1) 128
+surviving mass on qeligible base addresses 1601087/22809600
+four-prime veto density 8030773/22809600
+five-prime veto density 185219030023/525546455040
+strict gain 10194120929/28905055027200
