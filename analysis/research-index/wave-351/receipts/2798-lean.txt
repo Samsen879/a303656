@@ -1,0 +1,63 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Geometry.lean: OK
+RankOne.lean: OK
+Filtered.lean: OK
+Controls.lean: OK
+Replay.lean: OK
+Audit.lean: OK
+README.md: OK
+lean-toolchain: OK
+replay.sh: OK
+'RankOneLine.Vec.add_sub' depends on axioms: [propext, Quot.sound]
+'RankOneLine.Vec.norm_nonneg' depends on axioms: [propext, Quot.sound]
+'RankOneLine.Vec.norm_zero' depends on axioms: [propext, Quot.sound]
+'RankOneLine.primitive_norm_pos' depends on axioms: [propext, Quot.sound]
+'RankOneLine.norm_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.multiple_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.parallel_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.dot_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.parallel_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.parallel_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.multiple_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.parallel_multiple_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.norm_dot_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.affine_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.affine_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.affine_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.line_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.parameter_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.line_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.line_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.wedge_affine' does not depend on any axioms
+'RankOneLine.normalized_direction_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.Gaps.factorizations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.Gaps.cross_of_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.Gaps.divisor_and_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.Gaps.second_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.Gaps.signed_quotients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.Gaps.certificate_unique' depends on axioms: [propext, Quot.sound]
+'RankOneLine.Gaps.realizes_iff_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.Gaps.realizes_on_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.Gaps.unique_line_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.Gaps.nontrivial_of_distinct_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.follows_rebuild' does not depend on any axioms
+'RankOneLine.physical_norms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.floor_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.zero_in_window' depends on axioms: [propext]
+'RankOneLine.exact_line_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.rebuild_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.decode_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.encode_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.Controls.native_shifts' does not depend on any axioms
+'RankOneLine.Controls.ray_vectors' depends on axioms: [propext, Quot.sound]
+'RankOneLine.Controls.ray_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.Controls.ray_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.Controls.ray_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.Controls.ray_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.Controls.atom_vectors' depends on axioms: [propext]
+'RankOneLine.Controls.atom_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.Controls.native_zero_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankOneLine.Controls.native_labeled_zero28' depends on axioms: [propext]
+'RankOneLine.Controls.native_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS shifts 2, 8, 10 with the n=28 ray witness and inverse z=3
+PASS zero atoms at n=10 and n=28 with closed-right and open-left cuts

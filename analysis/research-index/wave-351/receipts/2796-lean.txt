@@ -1,0 +1,59 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+MatrixCRT.lean: OK
+ProductCount.lean: OK
+Determinant.lean: OK
+Physical.lean: OK
+Swap.lean: OK
+Offset.lean: OK
+CRT60.lean: OK
+Controls.lean: OK
+Replay.lean: OK
+Audit.lean: OK
+README.md: OK
+lean-toolchain: OK
+replay.sh: OK
+'FrobSwap.flip_involutive' depends on axioms: [propext]
+'FrobSwap.flip_good' depends on axioms: [propext]
+'FrobSwap.flip_det' depends on axioms: [propext]
+'FrobSwap.flip_frob8' depends on axioms: [propext, Quot.sound]
+'FrobSwap.frob_supported' does not depend on any axioms
+'FrobSwap.diag_forced' does not depend on any axioms
+'FrobSwap.anti_forced' does not depend on any axioms
+'FrobSwap.diag_flip_via_forced' depends on axioms: [propext]
+'FrobSwap.anti_flip_via_forced' depends on axioms: [propext]
+'FrobSwap.swap_inverse_2' depends on axioms: [propext, Quot.sound]
+'FrobSwap.swap_inverse_6' depends on axioms: [propext, Quot.sound]
+'FrobSwap.join60_split' depends on axioms: [propext]
+'FrobSwap.split60_join' depends on axioms: [propext]
+'FrobSwap.scalar60_eq' depends on axioms: [propext]
+'FrobSwap.joinM60_split' depends on axioms: [propext]
+'FrobSwap.splitM60_join' depends on axioms: [propext]
+'FrobSwap.det_to4' depends on axioms: [propext]
+'FrobSwap.det_to15' depends on axioms: [propext]
+'FrobSwap.flip60_split' depends on axioms: [propext]
+'FrobSwap.flip60_involutive' depends on axioms: [propext]
+'FrobSwap.flip60_det' depends on axioms: [propext]
+'FrobSwap.pinned_iff_product' depends on axioms: [propext]
+'FrobSwap.swap60_inverse_2' depends on axioms: [propext, Quot.sound]
+'FrobSwap.swap60_inverse_6' depends on axioms: [propext, Quot.sound]
+'FrobSwap.product_count60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobSwap.scaleTop_frob8' depends on axioms: [propext]
+'FrobSwap.scaleTop_good' depends on axioms: [propext]
+'FrobSwap.square8_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobSwap.frob8_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobSwap.read_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobSwap.flip_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobSwap.Controls.four_each_pattern' does not depend on any axioms
+'FrobSwap.Controls.product_fibers_each' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobSwap.Controls.parity_countercontrol' depends on axioms: [propext]
+'FrobSwap.Controls.primitive_countercontrol' depends on axioms: [propext]
+'FrobSwap.Controls.native_labels' does not depend on any axioms
+'FrobSwap.Controls.native_charts' depends on axioms: [propext, Quot.sound]
+'JointCRT.filter_cartesian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointCRT.cartesian_length' depends on axioms: [propext]
+'JointCRT.matrices_once' depends on axioms: [propext, Quot.sound]
+'Mod3Twist.frobenius' depends on axioms: [propext, Quot.sound]
+'Mod3Twist.frob_excess' depends on axioms: [propext, Quot.sound]
+PASS four classes of each Frobenius residue per type and odd determinant modulo 4
+PASS mod-60 swap preserves the determinant and odd pins, including the primitive filter
+PASS both shift-28 labels at offsets 0 and 2 for the native shifts 26 and 28

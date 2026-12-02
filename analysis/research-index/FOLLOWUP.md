@@ -1,5 +1,14 @@
 # 发布时增补
 
+## Wave 351 | independent replays
+
+- #2796 and #2798: finite Lean Frobenius swap and rank-one geometry, 42 and 51 declaration checks.
+- #2797: exact compressed root bands and restricted small-pivot bound; generic discrepancy remains open.
+- #2799: 1,056 external raw pins and exact complete folds for three native j10 windows, with omission controls. At this pinned PR stage five nonempty remain.
+
+[Audit and replay](wave-351/README.md) · [Dependencies](followup-dependencies-351.json)
+
+
 ## Wave 350 | independent replays
 
 - #2793: exact dyadic shells and physical endpoint preservation, 49 Lean declarations.

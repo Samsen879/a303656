@@ -1,0 +1,63 @@
+{
+  "previous": "followup-dependencies-350.json",
+  "not_git_ancestry": true,
+  "verified": [
+    2796,
+    2797,
+    2798,
+    2799
+  ],
+  "release_side_followups": [
+    {
+      "from": 2796,
+      "to": 2790,
+      "kind": "Finite odd-half-gap interface and retained odd-layer context."
+    },
+    {
+      "from": 2796,
+      "to": 2789,
+      "kind": "Two byte-identical mod-15 CRT and finite product-count modules."
+    },
+    {
+      "from": 2797,
+      "to": 2794,
+      "kind": "Exact common-base determinant split and integral primitive pivot."
+    },
+    {
+      "from": 2798,
+      "to": 2794,
+      "kind": "Original signed rank-one divisor and canonical line chart."
+    },
+    {
+      "from": 2799,
+      "to": 2785,
+      "kind": "Immutable 74-window rank, signed progressions and exact cover edges."
+    },
+    {
+      "from": 2799,
+      "to": 2787,
+      "kind": "Eight earlier exclusions and pinned public-tree driver."
+    },
+    {
+      "from": 2799,
+      "to": 2795,
+      "kind": "52 earlier disjoint whole exclusions, exact antecedent result."
+    },
+    {
+      "from": 2799,
+      "to": 2764,
+      "kind": "Exact stock-block allocation and original height constraints."
+    },
+    {
+      "from": 2799,
+      "to": 2757,
+      "kind": "Original native masks, packed reference and signed controls."
+    },
+    {
+      "from": 2799,
+      "to": 2781,
+      "kind": "Pinned sealed j11 input required by the native rank driver."
+    }
+  ],
+  "all_edges": "wave-351/index/followup-dependencies-351.json"
+}
