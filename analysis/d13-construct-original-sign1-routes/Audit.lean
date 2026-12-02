@@ -1,0 +1,17 @@
+import RouteControls
+
+#print axioms D13FactorRoute.at_most_two_primes
+#print axioms D13FactorRoute.prime_divides_list_factor
+#print axioms D13FactorRoute.orderFloor_le_of_residue
+#print axioms D13FactorRoute.product_residue_at_gcd
+#print axioms D13FactorRoute.pair_entry_mem_either
+#print axioms D13FactorRoute.mem_eq_of_label_eq
+#print axioms D13FactorRoute.original_signed_progression
+#print axioms D13FactorRoute.original_cube_cut
+#print axioms D13FactorRoute.native_factor_bounds
+#print axioms D13FactorRoute.native_stock_identity
+#print axioms D13FactorRoute.original_prime_has_entry
+#print axioms D13FactorRoute.original_route_from_prime_factors
+#print axioms D13FactorRoute.cube_boundary_mutation
+#print axioms D13FactorRoute.gcd_not_lcm_control
+#print axioms D13FactorRoute.repeated_block_control
