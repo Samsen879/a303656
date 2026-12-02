@@ -11877,6 +11877,28 @@
           2596
         ]
       }
+    },
+    {
+      "wave": 335,
+      "manifest": "wave-335/manifest.json",
+      "source_map": "wave-335/indices/antecedent-pins.json",
+      "verified": [
+        2623,
+        2625,
+        2627
+      ],
+      "release_side_followups": {
+        "2623": [
+          2614
+        ],
+        "2625": [
+          2623
+        ],
+        "2627": [
+          2619,
+          2613
+        ]
+      }
     }
   ]
 }

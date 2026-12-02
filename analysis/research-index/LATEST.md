@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+Wave 335: independent exact earlier whole-window band and conductor-transfer replays (#2623, #2625), preserving original supports, two physical endpoints and literal denominator, plus clean Lean kernel odd-valuation and p=199 first-lift certificate (#2627), including deliberate invalid witness.
+
 Wave 334: replayed the all-real weighted AP onset with literal endpoints and denominator (#2609), the marked rational-offset veto and joint grid (#2610), and the full serial fixed-U D=13 phase-47 certificate (#2612). The full serial success is separate from the killed partial parallel run.
 
 **Wave 333.** Independent full and thinned modulus reconstruction for #2597/#2591, exact mixed-cofactor additive supplement, original integer denominator and onset frontier; D=13 #2596/#2594 complete fixed phase j=48 and p2p3 allocation. See [wave 333](wave-333/README.md) and [edges](followup-dependencies-333.json).
