@@ -1,0 +1,11 @@
+# Literal H91 full-top progression exclusion
+
+This exact package addresses only good-prime support of the two original full-top caps. Neither full stock rank nor the characteristic-zero rational-offset problem is decided.
+
+Let d=S/(657·275·gcd(E,S)), λ=(3+√10)^2, and m=5 or 25. At a good full-top prime the physical trace gate requires λ^(1728d) to have order 6. The two selected reciprocal roots have α^(3d), β^(3d) of orders 3m, 33. For each q|d, the full-top deletion condition forbids lowering the corresponding exponent by q. The elementary identity ord(u^k)=ord(u)/gcd(ord(u),k) therefore gives exact orders 10368d, 9md, and 99d, respectively: primes dividing the final small order have the maximal required exponent automatically, and any remaining q factor is forced by the deletion. The two reciprocal trace roots are separately Frobenius-fixed, since Frobenius cannot exchange roots whose same exponent 3d reads distinct exact orders 3m and 33.
+
+All three units then have orders dividing one of p−1, p+1. Their orders share a factor of 3, so all must choose the same sign. The p+1 case forces p≡−1 mod 8 and mod 5, hence both 2 and 5 and their product 10 are squares modulo p. The physical λ would then be split and have order dividing p−1, a contradiction. In the p−1 case physical λ is a square, so 20736d divides p−1. Taking the lcm with 9md and 99d gives the required B_m=20736·11m·d dividing p−1.
+
+For p≤1+16384 B_5, the verifier enumerates the entire necessary progression of m=5. It removes only exact small-prime multiples, none of which can equal the small divisor since all progression values exceed it. All 8,452 remaining integers fail the original signed gate D_(15gd)(38)≡1 mod p. The m=25 progression is a subset, so this excludes both block caps throughout the stated interval, all ninth phases and all lift depths. Excluded bad reduction primes are outside the caps by definition.
+
+The actual coarse physical control at p=2073601 hits the original signed and physical rows but also hits the deletion at 13, which removes it from the primitive support. This control does not claim a full-top spectral hit. Run `python3 -B verify_interval.py`; the cold replay receipt is included.
