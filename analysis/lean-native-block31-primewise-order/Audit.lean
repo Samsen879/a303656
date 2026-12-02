@@ -1,0 +1,32 @@
+import Proofs
+
+#print axioms ReceiptFold.modProduct_exact
+#print axioms PrimewiseOrder.prime_factor_exists
+#print axioms PrimewiseOrder.prime_divisor_eq
+#print axioms PrimewiseOrder.prime_divides_mul
+#print axioms PrimewiseOrder.checkPrime_iff
+#print axioms PrimewiseOrder.prime_divisor_mem_product
+#print axioms PrimewiseOrder.checked_factorization_support
+#print axioms PrimewiseOrder.power_multiple
+#print axioms PrimewiseOrder.power_remainder
+#print axioms PrimewiseOrder.least_period_dvd
+#print axioms PrimewiseOrder.exact_order_of_prime_steps
+#print axioms PrimewiseOrder.one_mod_divisor
+#print axioms PrimewiseOrder.divides_sub_one_of_residue_one
+#print axioms PrimewiseOrder.exact_order_of_stock
+#print axioms PrimewiseOrder.ExactOrder.least_positive
+#print axioms PrimewiseOrder.powMod_exact
+#print axioms PrimewiseOrder.normalized_minus_one_exact
+#print axioms PrimewiseOrder.gcd_normalized_minus_one
+#print axioms PrimewiseOrder.checkStockCertificate_sound
+#print axioms PrimewiseOrder.square_step_exact
+#print axioms PrimewiseOrder.power_by_bits_exact
+#print axioms PrimewiseOrder.check_power_sound
+#print axioms PrimewiseOrder.check_reduction_sound
+#print axioms PrimewiseOrder.check_binary_stock_sound
+#print axioms NativeBlock31.exact_inputs
+#print axioms NativeBlock31.exact_power_rows
+#print axioms NativeBlock31.block31_accepted
+#print axioms NativeBlock31.block31_primewise_order
+#print axioms NativeBlock31.omitted_prime_rejected
+#print axioms NativeBlock31.changed_residue_rejected
