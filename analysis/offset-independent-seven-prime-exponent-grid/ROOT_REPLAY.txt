@@ -1,0 +1,9 @@
+PASS native source identity, complete modular orbits, unit slopes, binomial steps
+PASS two exact counts agree on 36 nonzero gate masks
+  through 199: 8030773/22809600 (35.207864%)
+  through 223: 2589858893/7153090560 (36.206153%)
+  through 331: 8307354578891/22398927667200 (37.088180%)
+  through 367: 9867084317489899/26067872019087360 (37.851514%)
+PASS 223: j=99, n=62 gives v=1, n=4402734398 gives v=2
+PASS 331: j=99, n=7 gives v=1, n=5630419879 gives v=2
+PASS 367: j=99, n=169 gives v=1, n=5418750121 gives v=2
