@@ -1,0 +1,30 @@
+{
+  "previous": "followup-dependencies-314.json",
+  "not_git_ancestry": true,
+  "verified": [
+    {
+      "pr": 2481,
+      "head": "cb97c0bcad5ef1eb648716b5a598ddcf295d48dd",
+      "scope": "L=604 full-window cap; L=603 obstruction for fixed architecture only"
+    },
+    {
+      "pr": 2482,
+      "head": "061d6fa9b7daa7d2c044ad7f30ebdeddadfd8775",
+      "scope": "Genus-five (3,4) function identities only; isolated w1 not excluded"
+    }
+  ],
+  "release_side_followups": {
+    "2481": [
+      2471,
+      2465,
+      2464,
+      2458,
+      2451,
+      2447,
+      2418
+    ],
+    "2482": [
+      2479
+    ]
+  }
+}

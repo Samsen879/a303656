@@ -1,5 +1,7 @@
 # A303656 最新研究索引
 
+**Wave 315.** Exact replay of #2481: full integer windows from L=604, with separate conservative and physical moments; L=603 fails only under the held architecture. Independent genus-five audit #2482 and prior #2479 exclude the (3,4) function-identity family, not isolated rational w1. See the [sealed evidence](wave-315/README.md).
+
 **Wave 314** ([sealed replay](wave-314/README.md)): independent #2478 verifies all four exact effective points and real integer-window denominator. #2479 excludes (3,3) and the genus-four (3,4) identity. Wave 315 independently seals #2481 and #2482; separately verified earlier #2485 and #2486 are queued for Wave 316.
 
 **Wave 313** ([sealed portable evidence](wave-313/README.md)): independent #2471 replay verifies safe and physical original-window bounds at their literal onsets, and #2472 verifies exact combined characters at the two endpoint signs without any asymptotic assertion. [#2478](https://github.com/Samsen879/a303656/pull/2478) has a separately root-verified earlier 1500 onset and is queued for independent Wave 314; the Wave 313 best-onset table records only its own sealed scope.

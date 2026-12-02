@@ -1,0 +1,52 @@
+{
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "preceding_wave_314_seal": "750e97303b0812510d0e680751cc797833b90d0f",
+  "wave_313_seal": "ca648aa76da5070db5d83e78d1e89a6166872d0e",
+  "official_index_pr": 787,
+  "official_index_readback": "8ea15c75675c5dc7457be1116285949ed059e330",
+  "heads": {
+    "2481": "cb97c0bcad5ef1eb648716b5a598ddcf295d48dd",
+    "2482": "061d6fa9b7daa7d2c044ad7f30ebdeddadfd8775",
+    "2478": "8b268a66ea9ce3e8e7ec9c44e4c498e52b53d52c",
+    "2479": "201bc274370f8e170f714b2a7bf677d70c39fce4",
+    "2471": "5f6bea481e55b672afe5d4f53107ffa1e69c2f06",
+    "2465": "8c3ce0f59043957f4b956d0f3e1528f125435434",
+    "2464": "7a17d31d63a3491045ef627e0dc6ffeddf24155a",
+    "2458": "b47e67001f17c4e5400e8b85d1ca285d15ec04dc",
+    "2451": "0dc12f4712bfa07476bee56361e3f3ae01a406a9",
+    "2447": "a1065924c09af4357b73e061a7fbf021cc13e2eb",
+    "2418": "147a9b88e92c170be877ff265f33582a32a116a2"
+  },
+  "edges": {
+    "2481": [
+      "2471 (same anchor event and 95-mark comparison)",
+      "2465 and 2464 (degree cutoff, adaptive marks and signed high complement)",
+      "2458 and 2451 (physical windows, scalers and reservoir budgets)",
+      "2447, 2418 and wave-295 (actual prime/order and safe/physical moment inputs)",
+      "wave-292 (explicit prime guard, sparse subgroup domain and earlier loose family)",
+      "2478 (tighter later comparison only)"
+    ],
+    "2482": [
+      "2479 (literal cubic and twist, earlier genus exclusions)",
+      "Stacks 0EXT and 0BQ8 (tame base change and subgroup action on unramified fibers)"
+    ]
+  },
+  "official_blob_pins": {
+    "sources/index-787/LATEST.md": "588dc0f3aa4ac54fedda7174fcebfa499525947e",
+    "sources/index-787/README.md": "471560e3cfb133a32c3cc402fa77bc5a92715b29",
+    "sources/index-787/audit.json": "8a2a1c339a384e768b689cef942e1d0bc077dc6c",
+    "sources/index-787/followup-dependencies-313.json": "dc2d307c3f78886521103dad0ff2dd62263ff9aa",
+    "sources/index-787/verify_index.py": "07cf03b80224a6491bf89cd85914c99ffa6e44aa"
+  },
+  "antecedent_blobs": {
+    "sources/wave-313/sources/2471/two_clock_tail.py": "0c989dc813a57d73edc9b6bca9320b6494208ee2",
+    "sources/wave-313/sources/2471/low_degree.py": "ec4acb8b67f8c7400385b34226ce4ccb6db77f6e",
+    "sources/wave-313/sources/2471/invoice.py": "b9bb9f8678d0f957cc022a9ee1beb9bd1e79b018",
+    "sources/wave-314/sources/2478/README.md": "5fe3c0c3278130fcfcd5a0e4cbfcb7ef6cafa16b",
+    "sources/wave-314/sources/2479/README.md": "22d4fa350c43c94cbe7bd1693fc947e42160fbee"
+  },
+  "archive_sha256": {
+    "sources/wave-309/manifest.json": "c50329a4e1a38dfa0a50dd9fbc417ffa43d00f4586c37c6a4a37ee05426703da",
+    "sources/wave-314/manifest.json": "411efcbddaae609bf24a5f06bce1749de0ac2f8e109f1024267bb90d690a919a"
+  }
+}
