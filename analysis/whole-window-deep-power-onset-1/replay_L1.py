@@ -39,4 +39,4 @@ for old, new, count in (
 src, n = re.subn(r'str\(ROOT\),\s*"2",\s*"joint"', 'str(ROOT),"1","joint"', src)
 assert n == 1
 sys.argv = sys.argv[1:]
-exec(compile(src,str(p),"exec"),{"__name__":"audit"})
+exec(compile(src,str(p),"exec"),{"__name__":"audit","__file__":str(p.resolve())})
