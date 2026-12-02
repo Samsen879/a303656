@@ -1,0 +1,15 @@
+((0, 0), (0, 1), (1, 1)) shifts (2, 6, 8) cut (0,107/4]: rank one 0, rank two 1, |det|<=2 1.
+((0, 0), (0, 1), (1, 1)) shifts (2, 6, 8) cut (107/4,107/2]: rank one 0, rank two 1, |det|<=2 1.
+((0, 0), (1, 1), (2, 0)) shifts (2, 8, 10) cut (0,107/4]: rank one 2, rank two 1, |det|<=2 1.
+((0, 0), (1, 1), (2, 0)) shifts (2, 8, 10) cut (107/4,107/2]: rank one 2, rank two 0, |det|<=2 0.
+((1, 1), (0, 2), (1, 2)) shifts (8, 26, 28) cut (0,107/4]: rank one 0, rank two 0, |det|<=2 0.
+((1, 1), (0, 2), (1, 2)) shifts (8, 26, 28) cut (107/4,107/2]: rank one 0, rank two 2, |det|<=2 1.
+((1, 1), (0, 2), (3, 0)) shifts (8, 26, 28) cut (0,107/4]: rank one 0, rank two 0, |det|<=2 0.
+((1, 1), (0, 2), (3, 0)) shifts (8, 26, 28) cut (107/4,107/2]: rank one 0, rank two 2, |det|<=2 1.
+((0, 0), (1, 0), (1, 1)) shifts (2, 4, 8) cut (0,107/4]: rank one 0, rank two 1, |det|<=2 1.
+((0, 0), (1, 0), (1, 1)) shifts (2, 4, 8) cut (107/4,107/2]: rank one 0, rank two 0, |det|<=2 0.
+The zero-vector atom at 28 is present for both labels and absent at the open cut.
+Native rank-one sector matches the atom and the ray through k=200.
+Ordered triple totals by one, two, three numerical shifts: (233, 480, 78).
+Finite pair-product control at shifts (2, 4, 8): pair counts (2, 3, 7), triple zero.
+Native split-prime lift control: pair mass 24/25, triple mass 112/125 at all tested depths.
