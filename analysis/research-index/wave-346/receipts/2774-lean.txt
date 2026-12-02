@@ -1,0 +1,53 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Affine.lean: OK
+MatrixLift.lean: OK
+LiftChart.lean: OK
+Counts.lean: OK
+Tables.lean: OK
+Controls.lean: OK
+Audit.lean: OK
+Replay.lean: OK
+README.md: OK
+oracle.py: OK
+lean-toolchain: OK
+replay.sh: OK
+'SingularLift.affine_iff' depends on axioms: [propext, Quot.sound]
+'SingularLift.affineSolution_bounds' depends on axioms: [propext, Quot.sound]
+'SingularLift.affine_unique' depends on axioms: [propext, Quot.sound]
+'SingularLift.mod3_self_inverse' depends on axioms: [propext, Quot.sound]
+'SingularLift.determinant_expansion' depends on axioms: [propext, Quot.sound]
+'SingularLift.lift_reduce' depends on axioms: [propext, Quot.sound]
+'SingularLift.lift_high' depends on axioms: [propext, Quot.sound]
+'SingularLift.lift_split' depends on axioms: [propext]
+'SingularLift.lift_bounded' depends on axioms: [propext, Quot.sound]
+'SingularLift.high_bounded' depends on axioms: [propext, Quot.sound]
+'SingularLift.lift_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingularLift.zero_det_exclusion' depends on axioms: [propext, Quot.sound]
+'SingularLift.zero_cannot_lift_3' depends on axioms: [propext, Quot.sound]
+'SingularLift.zero_cannot_lift_6' depends on axioms: [propext, Quot.sound]
+'SingularLift.freeBijection' depends on axioms: [propext, Quot.sound]
+'SingularLift.derivative_fill' depends on axioms: [propext, Quot.sound]
+'SingularLift.solved_iff' depends on axioms: [propext, Quot.sound]
+'SingularLift.unitBijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingularLift.rankOne_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingularLift.rankOne_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingularLift.rankOne_27_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingularLift.liftable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingularLift.histogram_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingularLift.normBin9_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingularLift.vectorNormCounts' does not depend on any axioms
+'SingularLift.raw_and_liftable' does not depend on any axioms
+'SingularLift.rows_target3' does not depend on any axioms
+'SingularLift.rows_target6' does not depend on any axioms
+'SingularLift.matrixNormCounts' depends on axioms: [propext]
+'SingularLift.liftTotals' depends on axioms: [propext]
+'SingularLift.grouped_mod9' depends on axioms: [propext]
+'SingularLift.normBin9_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingularLift.normBin9_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingularLift.physicalBin9_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingularLift.negativeCofactorControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingularLift.physicalControls' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS raw mod-3 counts [1, 16, 16]; liftable [0, 16, 16]
+PASS det 3 and 6 mod 9 each have 864 lifts with norm bins [0, 144, 144, 0, 144, 144, 0, 144, 144]
+PASS affine controls for both targets with a negative cofactor
+Python verified all 81 base fibers for both targets and both norm tables

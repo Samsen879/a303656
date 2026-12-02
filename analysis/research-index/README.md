@@ -1,5 +1,14 @@
 # A303656 Codex 审计索引
 
+## Wave 346 | independent replays
+
+- #2776: all three ordinary mod-3 second moments with directed brackets, asymptotic lower support limit above 87.494055%; no explicit onset.
+- #2774: Lean mod-9 singular rank-one lifting, zero excluded, 36 axiom checks.
+- #2777: Lean even half-gap determinant charts, physical endpoints and the 32–32 native signed-orbit counterexample, 39 axiom checks.
+
+[Audit and replay](wave-346/README.md) · [Dependencies](followup-dependencies-346.json)
+
+
 ## Wave 345 | independent replays
 
 - #2770 and #2773: together with #2765/#2768, ordinary individual mod-3 pair correlation for every nonzero gap; no pointwise claim. Aggregate #2776 is a later separate result, not part of this replay.

@@ -1,0 +1,26 @@
+{
+  "previous": "followup-dependencies-345.json",
+  "not_git_ancestry": true,
+  "verified": [
+    2776,
+    2774,
+    2777
+  ],
+  "release_side_followups": [
+    {
+      "from": 2776,
+      "to": 2773,
+      "kind": "aggregate-ordinary-mod3-moment"
+    },
+    {
+      "from": 2774,
+      "to": 2768,
+      "kind": "formal-singular-rank-one-lifts"
+    },
+    {
+      "from": 2777,
+      "to": 2773,
+      "kind": "formal-even-half-gap-determinant-charts"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+physical integer window=(26,53] labels=12 equal-shift square contributions=[73, 56, 72]
+PASS exact availability lengths, finite grouped coefficients and both labels for shift 28
+base envelope tail [0.006367272588, 0.006367272589]
+deep envelope tail [0.002123243440, 0.002123243441]
+n mod 3=0 prefix=[0.095293024798, 0.095293024799] upper=[0.099537873190, 0.099537873191]
+n mod 3=1 prefix=[0.039024695549, 0.039024695550] upper=[0.042208741466, 0.042208741467]
+n mod 3=2 prefix=[0.039131175457, 0.039131175458] upper=[0.042315221374, 0.042315221375]
+group=0, active=12, remaining mass=32/225, floor coefficient=1558/3375, support=[0.310032323718, 0.310032323719]
+group=1, active=4, remaining mass=37/180, floor coefficient=169/2160, support=[0.282834574452, 0.282834574453]
+group=2, active=4, remaining mass=37/180, floor coefficient=169/2160, support=[0.282073651894, 0.282073651895]
+mod-60 support lower certificate with separate mod-3 budgets [0.874940550065, 0.874940550066]
+support lower certificate exceeds 87.494055%
+PASS joint local weights, directed moment bounds and classwise allocation

@@ -1,0 +1,52 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+SumDiff.lean: OK
+Charts.lean: OK
+Physical.lean: OK
+Controls.lean: OK
+Audit.lean: OK
+Replay.lean: OK
+README.md: OK
+lean-toolchain: OK
+replay.sh: OK
+'EvenHalfGap.SignedPair.parity_split' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.SumDiff.odd_not_even' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.Matrix.evenPair_sumDiff' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.Matrix.evenPair_via_sumDiff' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.Matrix.toEven_after' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.SumDiff.even_after' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.Matrix.even_dot' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.Matrix.even_squares' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.Matrix.odd_of_support' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.Matrix.support_of_odd' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.Matrix.support_iff_odd' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.parity_partition' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.even_half_gap_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenHalfGap.even_inverse_forward' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.even_forward_inverse' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.odd_inverse_forward' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.odd_forward_inverse' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.from_toCharts' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.to_fromCharts' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.point_excess' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.point_ge_lower' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.point_lower_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenHalfGap.even_frob' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.odd_frob' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.even_endpoint' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.odd_endpoint' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.even_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenHalfGap.odd_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenHalfGap.even_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenHalfGap.odd_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenHalfGap.Matrix.support_frob_mod4' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.odd_lower_absent' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.Controls.distinctSignedImages' does not depend on any axioms
+'EvenHalfGap.Controls.signedSplit' does not depend on any axioms
+'EvenHalfGap.Controls.signedMatrices' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.Controls.nativeEndpoint' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.Controls.labelledRoundtrip' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.Controls.nativeLabels' depends on axioms: [propext, Quot.sound]
+'EvenHalfGap.Controls.fractionalWindow' depends on axioms: [propext, Quot.sound]
+PASS both chart formulas and the exact lower endpoint
+PASS n=19 signed images: 32 even and 32 odd
+PASS separate native labels (1,2) and (3,0) for shift 28
