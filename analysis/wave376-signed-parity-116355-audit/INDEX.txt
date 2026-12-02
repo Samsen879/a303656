@@ -1,0 +1,129 @@
+A303656 independent theorem index | Wave 376
+
+#2933 verified at e7b7ee868cf39c9e11a409b7293096ff95d4d521,
+ordinary source subtree c7e6fb930512e32ac6eff4f1fd63543d62cb9b0b.
+Assembled antecedent #2927 ac9e5ca4edab075dba711b151858ebb687bda690.
+Disjoint near #2922 9a003260cc4424e583fe96ef3a05330f6f409987.
+Signed prefix and first ratio #2901 abcad7c9f7f7648eae00bb44e38af6c96dec5b22.
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d. Priorities #367,
+#356, #693 and #765-774 retain attribution and scope. Wave 363 stays held.
+
+Row accounting
+
+Use S_D=1-v_x*v_y for the mixed drop and S_Z=-1 for negative
+unweighted energy. For the exact nonnegative local kernel K and
+availability A in [0,1], set L=(-S*K)_+. Then A*S*K>=-A*L>=-L.
+This reduction is for the adverse tail only. The signed prefix
+still includes both signs and its original endpoint restrictions.
+
+For fixed target and positive source exponent d, eligible positive c
+form one interval of width n_d. The projected order ell of 3 bounds
+the hits by n_d/ell+1, including the possible single nonunit head.
+All hits have the source d parity. If Q_y,p is the maximum loss for
+target y in source parity p and R is the largest screened loss,
+the row costs at most (n_d/ell)*Q_y,p+R. The old screened or coarse
+near remainder dominates R. The four source phase masses per
+parity sum to at most 4a, with a=1/8+11/B, and each target phase
+mass is at most a. Summing the two parity maxima over targets
+gives Q_tau and order coefficient 4a^2*Q_tau. The old transient
+term 5T_tau/B remains. No phase-independence assertion is used.
+
+The independent checker evaluated 375 signed rows at five moduli
+on (0,180] and (180,361], with both signs observed. It retained
+two tags for shift 28 (28,52), actual shift 6 with tag 86, and the
+single included upper integer. In a synthetic signed control using
+the native collision (8,34) mod 13, the adverse height is positive
+in the actual odd source parity and zero in the even target parity.
+Substituting the target parity consequently loses a real term.
+For arrays (1,1,0,0) and (3/4,1/4,0,0), the correct quotient
+comparator is -1/32 despite identical positive support. Wrongly
+using the weighted second moment in the penalty, or dropping the
+square on the first ratio, makes that negative control pass.
+
+Exact comparator and earlier onset
+
+With D=Z-V and r_* a lower bound on m_v/m_0, the sufficient test is
+D_lo-Z_hi*max(0,1-r_*^2)>0. The new mixed order raises D_lo.
+The new unweighted order lowers Z_hi. The same first-ratio penalty
+is retained in all three ablations.
+
+Directed intervals below are scaled by 10^-18.
+
+ B          comparison mode    comparator margin
+116354      both               [-69721332,-69721331]
+116355      old                [-17855349486896,-17855349486895]
+116355      mixed only         [-6601340138,-6601340137]
+116355      both               [355698471,355698472]
+
+For the mixed score the limiting order saving lies in
+[17835645266560,17835645266561], and the uniform gain after paying
+the entire new finite order at B=65536 lies in
+[17712759599923,17712759599924]. For negative unweighted energy
+the corresponding values are exactly 68283875362500 for the
+limiting saving and [67719414753188,67719414753189] for the uniform
+gain. The positive unweighted gain is multiplied by the same
+nonnegative ratio penalty, so the transfer improves every old
+higher comparator. The q=21 short-split check gives the positive
+margin [46306008792413,46306008792414]. The old comparator's
+adjacent signs at 182298/182299 also replay.
+
+The q=16 guards use 32^4>=2^17, B+9<2^18 and
+54+5*18+104*32-B/16<=-624. The other unequal-shift exponent
+and the two lattice terms are also below their tiny allocations.
+The original short split is valid for the smaller physical gap
+bound. The uniform repeat count remains valid from the same
+valuation and label inequalities. The q=16 support calculation
+uses the coarse unfiltered near term. The public q=17 through
+q=20 diagnostic rows also use that coarse term. The higher
+support transfer can instead carry the stronger pinned #2927
+direct floors and bridge without changing either comparison score.
+
+Both literal cuts and scope
+
+Let M=2^116355 and j=(M-8)/60, which is an integer.
+At X=M-1/4 the widths are (M-1,M) and class counts are (j,j+1).
+At X=M the widths are (M,M) and class counts are (j+1,j).
+At X=M+3/4 the widths are (M,M+1) and class counts are (j+1,j).
+The general class denominator is floor((U-8)/60)-floor((L-8)/60)
+on each cut, with moment width W=U-L. The small native cuts
+(0,180] and (180,361] have three class members each and 19 and
+23 eligible labels, respectively.
+
+The uniform support lower is bracketed by
+[0.895156209256752901,0.895156209256752902].
+The independent margin over exactly 89.51562092% is
+[56752901,56752902] times 10^-18. All inherited higher direct
+support floor bounds exceed this target. Thus every real
+X>=2^116355 has strictly over 89.51562092% represented within
+8 mod 60 and strict finite weighted-quotient improvement on
+each original cut. The adjacent miss describes this comparator
+certificate. Separately, #2927 at X>=2^182299 guarantees the
+stronger uniform class-8 fraction strictly above 89.74272762%.
+The global s=65 result and the pointwise conjecture retain
+their separate scopes.
+
+Reassembly and exact replay scope
+
+All 18 #2933 public blobs matched immutable Git hashes. The
+#2933 plain overlay verified 117 files including seven exact
+predecessor aliases. Its fresh replay matched the published
+19,041-byte transcript byte for byte. The independent checker
+uses pinned original kernel, geometry, prefix and repeat
+primitives, independently rebuilt signed parity rows and the
+comparator, and matched 41 directed enclosures. It does not run
+a witness census at the enormous onset. The higher support floors
+are carried from the previously matched #2927 audit. No updates
+to #787, other GitHub refs, or the privacy gate were made.
+
+SHA-256 assembled #2927 manifest
+d8625d9d578ebed2bc55db08dcf5a9ba8617320b849966c27706232461b7a285
+SHA-256 assembled #2933 manifest
+089483615bfd95fc023647c152bfd44a46cbd18fd7e039c6a14e95325e2fde83
+SHA-256 #2933 published and fresh replay
+cde69ee7aa39b2f3349643d3117be566dade6b346baf26462c05ebbead333dcb
+SHA-256 independent checker
+41f8aa3898f022447c427c604fdbe9f98c48bc3544927935b1067b88150b51c7
+SHA-256 independent scratch transcript
+59161ce8304735f294ef8a26b9c3b8ce13c8d628bd0289ca573c091ad9b3c2d7
+Local replay entry:
+python3 -IB -u wave376-input/independent.py wave364-input wave370-input
