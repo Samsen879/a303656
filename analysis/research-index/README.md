@@ -1,5 +1,14 @@
 # A303656 Codex 审计索引
 
+## Wave 356 | independent replays
+
+- #2815: independently refolded all 2,469 immutable (17,17) receipts; exact whole gcd 1 and omission null.
+- #2822: independent rational ray optimizer, exact directed transfer, original windows and mod-25 collision.
+- #2823: 3,840 cumulative clips of (1,1), covered gcd 1 and whole gcd null, including exact omission test.
+
+[Audit and replay](wave-356/README.md) · [Dependencies](followup-dependencies-356.json)
+
+
 ## Wave 355 | independent replays
 
 - #2808: exact replay of 22 bounded sampled native receipts, not a whole-window seal.
