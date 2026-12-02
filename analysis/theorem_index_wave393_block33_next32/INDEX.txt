@@ -1,0 +1,133 @@
+A303656 independent theorem index, Wave 393
+D=13, original j=9 signed key (1,17), block-33 smaller-factor checkpoint
+
+Verified the exact #3001 continuation at 08bcccce3c09e63e5299ad3080d3f88ed10ae879.
+All 32 new compact receipts independently refold. They add 2,147,483,648
+lane addresses with product gcd 1. The cumulative covered unit product
+now spans 4,227,858,432 addresses, with 6,483,970,631 addresses left in
+the necessary smaller-factor lane cover. This is partial block-33
+coverage. The whole block-33 branch gcd is null and the original
+signed window remains open. Historical priority #367, #356, #693
+and #765 through #774 and the established explicit-onset frontier
+carry forward.
+
+Immutable provenance. All four public SHA manifests were pinned by
+their Git blobs, and their 125 listed entries verified in place.
+In total 26 selected Git blobs were directly compared with the
+local bytes, including the following manifests, engine, plans,
+folds, controls, and selected tile receipts.
+
+  #2988 23bdadf34e1cb363b71da8996e6250a1bf5afd5d
+    analysis/d13-j9-block33-eight-lanes-and-first-tile
+    SHA256SUMS a7e2314f0a888d452969ee946a2fd35e328bed92b34635cc7c95f40dc4026ffe
+    progression_seams.cpp 05195b57cbae3cf4d2556b9f56bae6c7cb83876806b9dac87335cd046f5b275f
+    tile.json 99f1a075f3649ba6f17c7832062958d057c70e69a42c76aa8eab67cfcfa334ef
+  #2991 fd82b364060fc7088691f68b7b1c86ac1e089604
+    analysis/d13_j9_factor33_six_tiles
+    SHA256SUMS e3b7eacee2a6b1015298a9d02e610f800f2a075dd5518ea1f917a21911ffcd8c
+    fold.json 0caa84b23b70de9513fb579f520508d85857a80018b0c473268cd0747bce279b
+    lanes.py cc3c7e8805c10ef96f1c667c9d1c7c6179507e4d7bc7c6a7d802ff5c52ab2d21
+    ancestor/progression_seams.cpp matches #2988 exactly.
+    Existing six-tile source distribution SHA-256
+    813bfca40c46d803647f19145d292d00cf4d46edc9d8e5b594a7673d04d681b1
+  #2996 e0245aa90e0752779e85f1c877278c81b6a7c7a9
+    analysis/d13_j9_factor33_round24
+    SHA256SUMS a601743bb3346e429c41d40175a5673140b30c30765b54ddbe4de05d8ca3d4cb
+    round24.py ce422bfecf24dccb9a508a98706e36f72e0f22bac3d43a68967301d442be15ef
+    fold.json cfb82443ccc8a6cff36ded2214c84b13a4ef014d678ee4606a51ce7423cba571
+    plan.json 95678ac40d3c3b48241d1878b3f9b9ab3db3e7f5167a3133d1cd75db688b212d
+    cursor.json 8032dd029ad8359738a52816ba44577b91a51aa1004d3fddcc6c4a4548392a78
+    measurements.json 353af55b34f4040fb97398ecaf0782d202d505638f59f7d3fe03f7810502333a
+  #3001 08bcccce3c09e63e5299ad3080d3f88ed10ae879
+    analysis/d13_j9_factor33_next32
+    SHA256SUMS cb8f222ca3f91a30fd78fa4beaab5212c4d8c05645f01470ce5226bf746c2fb1
+    checkpoint.py c78341b0b5c5c09c5ecfaf4fe2c9e8c748afcedcb8aed3f7e62963a592bca708
+    plan.json ec0f5e368edae90c1888418ce0152cee925018458ec58929785a776f02340de9
+    fold.json 0b8d7c53ffbc025756c1ecde0c1657e328bf4f19662b4c934b1cafac6b732443
+    omit.json 6441ee01148d8e904b8347a3efa91af55cc951014489680b164cc34201cb5d39
+    controls.json bb7e5d9c9fd8c6d502303586b4b3ec5405567a718afd20f14c7c7422718adcaa
+    tile-00.json 9ee9e42f2b56025e829885807f402590407380b2d91425bce2acc6edae9c316f
+    tile-31.json ca26407c3ac63dc84dccad9de320055c85b4274aefb1e0a726ef1f19c13ed590
+
+Arithmetic and coverage. Independently rebuilt the original dividend
+via the two cyclotomic factors, checked exact division and original
+stock ownership, and verified the inherited orders 5168 and 8208
+for blocks 31 and 33. The earlier closed block-30 and block-31
+smaller-factor branches enter as authenticated receipts. Their
+full products were not recomputed. The remaining allocation has
+x in block 33 and y in block 31, with e=F*x*y. The cofactor lower
+bound after the mod-27 join is 373968869365265, with residue 242897
+mod 279072. The independent CRT and height calculation reproduces
+all eight endpoints and the complete lane count 10,711,829,063.
+These are necessary factor addresses, with the signed and exact
+quotient constraints applying to any actual candidate.
+
+The degree-8192 primary tiles each cover 67,108,864 lane indices.
+The initial #2988 tile and #2991's six tiles precede the 24 from
+#2996. Their compact products refold to the exact carry-in of
+2,080,374,784 units with cursor lane 3, index 201326592, slot 6.
+For #3001 the independently derived order is
+(3,14,2,13,12,5,4,15), repeated four times. For each scheduled slot
+the audit checked the half-open lane interval, exact stride 279072,
+and the literal first and last factors x_lane+279072*lo and
+x_lane+279072*(hi-1). The intervals per lane advance as follows.
+
+  Lane  2   [335544320,603979776)
+  Lane 13   [268435456,536870912)
+  Lane 12   [268435456,536870912)
+  Lane  5   [268435456,536870912)
+  Lane  4   [268435456,536870912)
+  Lane 15   [268435456,536870912)
+  Lane  3   [201326592,469762048)
+  Lane 14   [201326592,469762048)
+
+Each interval consists of four disjoint adjacent tiles. All 63
+compact products from the four rounds gave numeric gcd 1,
+with the covered product hex digest
+87c57eaaea1e1b53526e1e279e4722726fe6258fd8816c40c4e57ee7c28b0b01.
+For every receipt the independent fold checked each of the four
+recorded retile residues and their product identity, as well as all
+receipt hashes. The published verifier independently replayed its
+scalar seam checks through the carry-in and matched the plan, full
+fold, omitted fold, and controls byte for byte. Dropping only tile
+00 reopens exactly lane 3 [201326592,268435456) in addition to
+the original remaining gaps, and changes the tally to 4,160,749,568
+covered and 6,551,079,495 remaining. The other seven lane ledgers
+stay identical. The published controls rejected both a duplicate
+and a changed scalar seam. The next complete cursor is lane 3,
+index 469762048, slot 6.
+
+Lease. #3001 pins the #2996 arithmetic source, exact prior fold,
+plan, measurements, and cursor. It binds the reused scheduler
+functions to the new 32-slot plan. The current schedule's lease
+is boot- and plan-bound. For an existing spool the driver uses
+the earlier of its stored monotonic deadline and the current
+invocation limit, and rejects a missing lease if receipts exist.
+An independent clone with the actual 17-tile prefix and an expired
+valid lease stopped before tile 17, lane 14 [335544320,402653184).
+A complete 32-tile clone with an expired lease returned without a
+new evaluation. A sentinel counted zero engine calls in both
+cases, and both the receipts and lease bytes were identical before
+and after. No new coverage arises from expiry or resume.
+
+Fresh numerical sample. Recompiled the pinned GMP C++17 source and
+ran only tiles 00 and 31. Each degree-8192 primary and all four
+degree-4096 retiles were evaluated under a 384 MiB address-space
+cap, for ten engine calls in total. Every product matched the
+published residue, the four products per tile multiplied back
+to the primary, and the audit separately multiplied both scalar
+seams for each of the ten evaluations. Tile 00 gives gcd 1 with
+primary product digest 11b6253431f51d190aa57bf1a591ee57c6ead0400cf1bb95e02985f74cbff2c4.
+Tile 31 gives gcd 1 with primary product digest
+22a6957f339079c1f14fd47cfff7dd9245a1f890046045a67dcafcca01d417c3.
+This is a fresh replay using the pinned arithmetic implementation.
+The other 30 new heavy tiles were verified through their compact
+receipts and seam checks rather than numerically rerun.
+
+Public-safe local reproductions, all under wave393-audit/
+  independent_fold.py SHA-256 0b5362bfd24d47a890b574dbe35fdac59fe2015dd76443c722eeda60dd52b8db
+  public_pins.json SHA-256 5830a3e603af6fc8f90292039d80a478e5d7d846e873edb0fed21be385ce35ef
+  replay_selected.py SHA-256 6446089309d257ec1c4a49f5e8952942be7b9d838c2074c1111367c5c1461c32
+  independent.log SHA-256 56787c821e8a877d9314de508749d68897111618ee0a57c3e248431b2c5f746b
+  numeric.log SHA-256 3450fbd2864865e094e7b96ebc7fca33fde106b9d458c0c97a7266c53d486917
+  public.log SHA-256 f341b48af751c675a8146b679e785dd0bffba76e38397b8a5955c2373bacfe4e
