@@ -1,0 +1,92 @@
+{
+  "publication": "c8b6c985ea87c28908af6020c6e45ed57683cbc3",
+  "raw": {
+    "name": "D13_fixed_U_qp3_j10_s1_sixth_raw.zip",
+    "sha256": "aa6e1e36006dd4f6077a83d7574f83a6bd09ee75802c33436965c2af4adea852",
+    "members": {
+      "PUBLIC_INPUTS.txt": "1537bd51806d535f2fed4300577b08a7efb7648abf8c43787b680f42c2a4c431",
+      "rank.json": "0c8c35419738761524413d84f8f146609fe2962bc8c500039ab818be6f77fa52",
+      "evidence/main_plan.json": "d5f093d527097a26d1029cedaa5cf4fc22122318968050413c314220711aecbd",
+      "evidence/main/stocks.json": "4cb1119d4a020b7610ef6ba7f856a23a6bff0769622f1d2ddfd2bd3b38822eaa"
+    }
+  },
+  "ancestry": {
+    "name": "D13_fixed_U_mixed_q_order_caps.zip",
+    "sha256": "0bee3ac31bb7f3f34269f966343ac4fc77e6232e593df69c0758ec9084ecc957",
+    "members": {
+      "mixed_source": {
+        "path": [
+          "D13_fixed_U_mixed_p2p3_low_complete.zip",
+          "D13_fixed_U_interpolated_phases.zip",
+          "D13_fixed_U_mixed_and_phase49.zip",
+          "verify_mixed_and_phase49.py"
+        ],
+        "sha256": "233f99a625f591e7f742f6304b6245c0c87a4733733f77f13960cabc82f215b6"
+      },
+      "weighted_source": {
+        "path": [
+          "D13_fixed_U_mixed_p2p3_low_complete.zip",
+          "D13_fixed_U_interpolated_phases.zip",
+          "D13_fixed_U_mixed_and_phase49.zip",
+          "D13_fixed_U_residual_classes.zip",
+          "D13_fixed_U_inverse_square_axis.zip",
+          "D13_fixed_U_signed_height_phase.zip",
+          "D13_fixed_U_weighted_complement.zip",
+          "verify_weighted_complement.py"
+        ],
+        "sha256": "6c85418e365c51f0495db8b228ce25e04c4f4c77cd4390daf6deafaf4800ac59"
+      },
+      "top_source": {
+        "path": [
+          "D13_fixed_U_mixed_p2p3_low_complete.zip",
+          "D13_fixed_U_interpolated_phases.zip",
+          "D13_fixed_U_mixed_and_phase49.zip",
+          "D13_fixed_U_residual_classes.zip",
+          "D13_fixed_U_inverse_square_axis.zip",
+          "D13_fixed_U_signed_height_phase.zip",
+          "D13_fixed_U_weighted_complement.zip",
+          "D13_fixed_U_192bit_order_factors.zip",
+          "D13_fixed_U_primitive_divisor_gap.zip",
+          "D13_fixed_U_common_order_bridge.zip",
+          "D13_fixed_U_shallow_top_complement.zip",
+          "verify_top_layer.py"
+        ],
+        "sha256": "1f10c5926806393c185e5ad9565f4795238732184b6464d92fb98fb31eac5b5a"
+      },
+      "axes": {
+        "path": [
+          "D13_fixed_U_mixed_p2p3_low_complete.zip",
+          "D13_fixed_U_interpolated_phases.zip",
+          "D13_fixed_U_mixed_and_phase49.zip",
+          "D13_fixed_U_residual_classes.zip",
+          "D13_fixed_U_inverse_square_axis.zip",
+          "D13_fixed_U_signed_height_phase.zip",
+          "D13_fixed_U_weighted_complement.zip",
+          "D13_fixed_U_192bit_order_factors.zip",
+          "D13_fixed_U_primitive_divisor_gap.zip",
+          "D13_fixed_U_common_order_bridge.zip",
+          "D13_fixed_U_shallow_top_complement.zip",
+          "axes.json"
+        ],
+        "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88"
+      },
+      "compact_stock": {
+        "path": [
+          "D13_fixed_U_mixed_p2p3_low_complete.zip",
+          "D13_fixed_U_interpolated_phases.zip",
+          "D13_fixed_U_mixed_and_phase49.zip",
+          "D13_fixed_U_residual_classes.zip",
+          "D13_fixed_U_inverse_square_axis.zip",
+          "D13_fixed_U_signed_height_phase.zip",
+          "D13_fixed_U_weighted_complement.zip",
+          "D13_fixed_U_192bit_order_factors.zip",
+          "D13_fixed_U_primitive_divisor_gap.zip",
+          "D13_fixed_U_common_order_bridge.zip",
+          "D13_fixed_U_linked_slopes_13adic.zip",
+          "compact_stock.txt"
+        ],
+        "sha256": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6"
+      }
+    }
+  }
+}
