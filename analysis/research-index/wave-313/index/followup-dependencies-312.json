@@ -1,0 +1,31 @@
+{
+  "previous": "followup-dependencies-311.json",
+  "not_git_ancestry": true,
+  "verified": {
+    "2465": "8c3ce0f59043957f4b956d0f3e1528f125435434",
+    "2466": "307bbd701387496aa770bca16444048a66396230"
+  },
+  "release_side_followups": {
+    "2465": [
+      "2464",
+      "2458",
+      "2451",
+      "2447",
+      "2418",
+      "2342",
+      "2284",
+      "wave-286"
+    ],
+    "2466": [
+      "2411",
+      "2417",
+      "2424",
+      "2433",
+      "2442"
+    ]
+  },
+  "scope": {
+    "2465": "four strict real whole-window caps on two separate onsets",
+    "2466": "literal local degree-eleven positive at 11, normal-form veto at 7"
+  }
+}

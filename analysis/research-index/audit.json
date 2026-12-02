@@ -11233,6 +11233,32 @@
           "2442"
         ]
       }
+    },
+    {
+      "wave": 313,
+      "manifest": "wave-313/manifest.json",
+      "source_map": "wave-313/indices/dependencies.json",
+      "verified": [
+        "2471",
+        "2472"
+      ],
+      "release_side_followups": {
+        "2471": [
+          "2465",
+          "2464",
+          "2458",
+          "2451",
+          "2447",
+          "2418",
+          "wave-295",
+          "wave-292"
+        ],
+        "2472": [
+          "2461",
+          "2443",
+          "2431"
+        ]
+      }
     }
   ]
 }

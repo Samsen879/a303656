@@ -1,0 +1,61 @@
+# Wave 313 independent A303656 audit
+
+Verified [#2471](https://github.com/Samsen879/a303656/pull/2471) at `5f6bea481e55b672afe5d4f53107ffa1e69c2f06` and the exact shared-character theorem in [#2472](https://github.com/Samsen879/a303656/pull/2472) at `ddf68e5b9bb6ab4c47325ad73d6ac65d0612da73`. Frozen main is `21ca85cc4eb2058ea165ceedabeb60425532a54d`. Wave 312 is preserved at seal `1d2629c520a50595508cf662dda0a634e845eab5`. [Blob pins](indices/blobs.json) · [Audited dependencies](indices/dependencies.json)
+
+## #2471 combined two-clock cofactor payments
+
+Each result is a strict bound on \(\#(\mathcal E\cap(X,2X])/(\lfloor2X\rfloor-\lfloor X\rfloor)\) for every real \(X\ge 2^{L\cdot2^{50}}\), where \(\mathcal E\) is the original four-term exception set and the two moment columns retain their own certification.
+
+| \(L\) | Safe \(K_{42}<2/3\), ppm | Physical \(K_{42}<.277\), ppm |
+|---:|---:|---:|
+| 1700 | 224.202764025981 | 224.202547287476 |
+| 1750 | 224.202741963693 | 224.202528760549 |
+| 1850, Wave 312 | 224.202754653025 | 224.202547326727 |
+| 2048, Wave 312 | 224.202653674856 | 224.202458042366 |
+
+The 1750 row improves both 1850 caps at an earlier onset, so 1850 remains a verified historical row off this local frontier. The 1700 physical row improves the 1850 physical cap by 39,251 probability ticks of \(10^{-18}\). Its safe companion is looser than the 1850 safe cap. The smaller 2048 caps require their own onset. The earlier loose \(s=57\) family keeps its original range. A new sharp 1500 row remains unaudited pending a complete release. [Best-onset table](index/best-onsets.md) · [Pinned Wave 312 scope](sources/wave-312/README.md)
+
+### Combined collision and complete layers
+
+Let \(p>Z\) be an omitted prime, \(a=\operatorname{ord}_p3\), \(b=\operatorname{ord}_p5\), \(p\nmid m\), \(m\) coprime to the recorded \(P_0\), and \(m'=m/5^{v_5(m)}\). Condition on the four actual exponent classes modulo their respective orders at \(p\), retaining only the collision rows. Then fix three whole exponent coordinates while leaving the fourth uniform in its prescribed class. The free base-3 coordinate has \(j_3=\operatorname{ord}_m3/\gcd(a,\operatorname{ord}_m3)\) distinct images on the full cofactor. The free base-5 coordinate instead has \(j_5=\operatorname{ord}_{m'}5/\gcd(b,\operatorname{ord}_{m'}5)\) images on its unit cofactor. The collision determines at most one image in either case. Both bounds concern the same event at \(p^\nu m\), so \(\rho(p^\nu m)\le\rho(p)/\max(j_3,j_5)\) for every \(\nu\ge1\). The base-5 argument can discard the nonunit part during its bound because the full cofactor survives in the base-3 bound. The finite checker reconstructs the actual orbits, including powers of 5 and higher anchor powers. It finds \(\rho(19\cdot13)=41/5832\), \(\rho(19)/4=77/5832\), and \(\rho(19\cdot25)=41/14580\). [Independent collision controls](receipts/independent-tail.txt)
+
+On the layer \(\max(j_3,j_5)\le n\) the full \(m\) divides one of \(3^{a i}-1\) with \(i\le n\). For a mark \(r\), if \(r\mid m\) and \(r\ne5\), its base orders divide the corresponding cofactor orders. Since \(a,b\mid p-1\), each compressed order \(d=\gcd(5040,\operatorname{ord}_r\text{ base})\) yields the necessary threshold \(d/\gcd(d,p-1)\). This follows prime by prime by subtracting the anchor valuation from the order valuation. For \(r=5\) only the base-3 constraint applies. Thus either clock can exclude a mark. The Euler factor \(r/(r-1)\) can then be removed from the containing integer's totient-ratio upper bound. All 95 marks, 1,152 reduced classes and 48 distinct threshold profiles were recomputed independently. The maximum threshold is **252**, so every exclusion disappears before the power mesh's 256-layer split and the atanh mesh's 512-layer split. The independent enumeration reproduces the exact positive superlevel decomposition and its 326 different resulting class counts. The threshold stream's SHA-256 is `67c1c0ccd156a6e329e04869c7a9b69fbeb5dd027285966d7b9aa21b333002a0`. [Exact layer replay](receipts/independent-tail.txt)
+
+Adjoin \(P_0\) and all marks to the cyclotomic container. Their product uses 26,619 bits. With \(A=3^a\), the error in the logarithm of each \(\Phi_j(A)\) is bounded by \(\sum_{d\ge1}A^{-d}/(1-A^{-d})<1\). The cyclotomic product contains the full lcm, including repeated prime factors. With \(S(n)=\sum_{i\le n}\varphi(i)\ge n\), the verified \(a>H_3\) guard gives \(\log M<1.1aS(n)\). Containment of \(3^{an}-1\) gives \(\log M>(2197/2000)H_3n\). Use the upper endpoint for the increasing term and the lower endpoint for the reciprocal term in the totient-ratio estimate. The chosen \(2.51\) covers the Rosser–Schoenfeld exceptional integer. Divide by the lower certified \(E_0=7453457874/10^9\), and introduce the residue-dependent Euler exclusions only after the full container bound. In the discrete tail \(\sum_{k>N}1/[k(k+1)]\), the reciprocal log-log term decreases, and \(\sum_{k>N}\log k/[k(k+1)]\le(\log(N+1)+1)/(N+1)\) by integrating \(\log x/x^2\) on the unit intervals. This proves both offset directions without assuming prime independence. [Rosser–Schoenfeld](https://doi.org/10.1215/ijm/1255631807)
+
+The positive superlevel AP sets use the unchanged modulus 5040. The BMOR theta upper and lower slopes are applied to the same residue set. The four decreasing order kernels use the same cumulative mass variable, and the \(p^{-1/2}\) factor stays in its own residue layer in the two mixed kernels. Existing joint-order and two marginal capacities still apply, since they concern the actual first-prime orders. The remaining fifth term still uses the inherited \(19/(4Z)\) bound and the original full single-order cofactor envelope; the retained-prime higher powers still use the original full lifted-order union. The two-clock correction affects the first four kernels. Summing all omitted-prime powers, with positive possible overlaps, remains a complete upper bound. [BMOR Theorem 1.2](https://arxiv.org/pdf/1802.00085) · [Pinned source driver](sources/2471/two_clock_tail.py)
+
+### Exact transport and receipts
+
+With \((H_3,H_5)=(17500^2,12500^2)\), use \(Z=34\cdot2^{54}\) at 1700 and \(35\cdot2^{54}\) at 1750. Both work with the complete \(Q=\operatorname{lcm}(q_Z,L_3(H_3),L_5(H_5))\), its full inert projection, the unchanged low history and marked cutoff through \(2^{28}\), with the high block starting above it. The first omitted powers of the two marks are \(5^{26},17^{15}\), and neither reservoir can contain them. The new terminal tags are \((1858,902,871)\) and \((1860,902,871)\), bounded coordinatewise by the archived \(s=62\) budgets \((1887,960,904)\). The two implied high-bucket caps use that existing table. Actual directed \(\log Z\) pays the Euler inflation and the \(47/500\) terminal mass bound with the \(60/50\) log ratio. The lattice slacks exceed 6,961,544,947,297,650 and 8,439,485,607,512,291 respectively with the \(230\log 2\) allowance included. The lower cycle-length and weighted AP guards, the score supremum 128, and the two conversion and periodic-head reserves pass. [Pinned guard receipt](receipts/2471-guards.txt) · [Independent guards](receipts/independent-tail.txt)
+
+At each fixed \(X\), the signed test uses the actual adaptive switch and literal label rectangle, with duplicates retained. The same rectangle is used at the shifted endpoints \(X-\sigma,2X-\sigma\). Their continuous difference is \(X\), and both floor differences are exactly \(N_X=\lfloor2X\rfloor-\lfloor X\rfloor\). The inherited endpoint-valid prime-band caps can be frozen at the appropriate onset while the physical score and prefixes vary with \(X\). The independently segmented sieve reproduced all 7,313,707 actual fresh orders and the same stream hash as Wave 312. Both separate physical and safe rows were evaluated at both lengths. [Independent order stream](receipts/independent-scan.txt) · [Frozen transfer](sources/wave-312/README.md)
+
+| \(L\) | Two complete tail ceilings at \(10^{24}\) | Tail charged at \(10^{24}\) | Direct signed, safe / physical | High signed, safe / physical | Once-rounded payment, safe / physical |
+|---:|---:|---:|---:|---:|---:|
+| 1700 | 2792953735 / 2800411762 | 2800411763 | 159062551 / 102533793 | 450778123 / 290568376 | 1179019571 / 962281066 |
+| 1750 | 2749764897 / 2743222589 | 2750000000 | 156131797 / 100644586 | 443761341 / 286045408 | 1156957283 / 943754139 |
+
+The scaled tail ceilings come from the atanh and power meshes in that order. At 1700 it is the power mesh that gives the larger ceiling, and its value is paid with an extra unit on the \(10^{24}\) scale. The direct/high columns are signed row ceilings, and the final payment is the ceiling of the unrounded sum, in probability ticks of \(10^{-18}\). Both scalers agree on every outward component. Both caps add the frozen head \(224201585006408\) and two endpoint/normalization reserve ticks. [All four tail receipts](receipts/) · [Both window scalers](receipts/2471-invoice.txt)
+
+## #2472 exact shared \(5/8\) character
+
+Use the original determinant-four row \(ae-bc=4\) with \(\gcd(a,b)=1\), \(a=fu>0\), and \(8\mid L\). The prime powers supported on primes of \(L\) are entirely in \(f\). For fixed \(t=8b-5a\ne0\), put \(M=|t|\), \(\sigma=\operatorname{sgn}(t)\). The separate proof uses the determinant directly:
+\[
+ Mc+32\sigma=\sigma(8(4+bc)-5ac)=\sigma a(8e-5c).
+\]
+It follows that \(Q_c=(Mc_f+32\sigma)/f\) is integral for any allowed \(c_f\bmod fL\), and \(Q_c\bar u\equiv \sigma(8e-5c)\pmod{LM}\). The inverse exists as \(u\) is coprime to \(L\) and \(\gcd(u,M)=\gcd(u,8b)=1\). Therefore
+\[
+ e_{aL}(h'c)=e_{LM}(h'Q_c\bar u)\,e(-32\sigma h'/(aLM)).
+\]
+This direct identity independently gives the character cancellation that the draft establishes by CRT and inverse reciprocity. At \(t=0\), primitivity forces the sole \((a,b)=(8,5)\).
+
+Fixing \(u\bmod8L\), \(f\), and \(t\) fixes \(a,b\bmod fL\); integration at this modulus includes \(f\mid4+bc_f\) and the genuine quotient for \(e\bmod L\). Varying the representative \(c_f\) changes \(Q_c\) by a multiple of \(LM\). With \(M=M_sM_o\), where \(M_s\) contains all \(L\)-supported prime powers, the \(LM_s\)-character is periodic in the \(u=u_0+8Lj\) parameter modulo \(M_s\). For the independent \(M_o\)-character, \(fQ_c\equiv32\sigma\bmod M_o\) makes \(Q_c\) a unit. This identifies the new step \(8fL\) in \(a\) with \(O(L)\) possible residue classes. The physical gate remains at \(fL\); the long controls distinguish allowed and rejected roots even when all roots agree modulo \(f\).
+
+The independent verifier checks 7,825 exact signed congruences, including the \(u=1\) and \(t=0\) cases. It rebuilds the four native rows, both \(73,181\bmod216\) phases and both \(f=5^2,5^{25}\) choices. It reproduces the original two Gaussian norms \(m,m+24\), full \(65\)-gate, hard angular ranges, square-root stationary signs at both actual endpoints by exact rational squaring, and the original signed atoms \(+11/150,-11/150\). The \(5^{25}\) points exceed the old \(f\le X^{7/1000}\) cutoff. This proves the **exact cancellation and progression reduction**. Candidate asymptotic cancellation in this sector, the unpaid low-gcd stationary interior, and the critical every-start Boolean theorem remain open. [Pinned algebra](sources/2472/README.md) · [Independent exact controls](receipts/independent-character-final.txt) · [Prior physical decomposition](sources/antecedents/2461/README.md)
+
+## Index and replay
+
+The official #787 readback was pinned to `be3a2bc288735e9e795f7849850f5d22cedc3865` and still led with Wave 311. The local index overlay preserves that entire prior text and appends the previously sealed Wave 312 and this Wave 313. The rows are recorded with their scopes and dependency edges. This package leaves the official draft and main untouched. [Local publisher overlay](index/) · [Immutable readback](sources/index-787/)
+
+Run `python3 -IB verify_bundle.py` for the seal manifest, exact overlay checks, all four tail replays, both window scalers and independent arithmetic/physical controls. Add `--full` to rerun both \(2^{28}\) prime-order scans. The package uses the Python standard library and contains the archived inputs.
