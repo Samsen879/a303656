@@ -1,0 +1,123 @@
+A303656 independent theorem index | Wave 386
+Coupled terminal-mark signed prefix, class 8 mod 60
+
+Verified scope
+#2976 gives a strictly larger actual finite weighted Cauchy-Schwarz
+quotient than the unweighted one on each original cut for every
+real X >= 2^4096. From every real X >= 2^6144, both cuts also have
+support strictly greater than 87.04178480% among their class-8 integers.
+The carried direct bound gives 85.64742629% at the floor B=4096.
+The comparator's earlier start is a separate guarantee. Neither
+start is asserted to be minimal. All results here concern class 8.
+
+Exact provenance
+Samsen879/a303656 #2976 at 4fa2e2498a6950b401cd64a0b82f40b8e56b983c
+analysis/class8-terminal-mark-joint-signed-4096
+All seven public paths were read at the immutable head and checked
+against their Git blob IDs and SHA-256 manifest. Manifest SHA-256
+cfa6a027e02530ca808e95db0104928b2ebef79c6f3c9e36c3245acb607febc7.
+The exact public verifier ran offline on the intact sources and its
+transcript matched byte for byte. Dependencies include
+#2972 2bf5d805c45d6b1613f7f7298ffa2747bcea1299
+#2967 1a2d2433952577eb08a02be0fea971c5c6022020
+and the previously pinned #2962/#2955 and #2952/#2847/#2863.
+Their manifest chain was verified in the Wave 385 common parent.
+The new marked rows, terminal estimate and endpoint evaluations
+were independently recomputed using the pinned inherited payments.
+
+Why the common normalization is valid
+R is the sum of the raw signed prefix integrals over all retained
+divisors. The raw label rectangle has M0 labels and the eligible
+set N, so kappa=N/M0 is common to all terms. Prior linear and
+balanced higher-deviation bounds certify R >= P0-Eraw(B).
+I computed P0 directly by contracting the stationary prefix matrix
+and checked equality with the adjusted basis plus the limiting
+common-order allowance. At B=4096:
+  P0 in [0.000078752892946943,0.000078752892946944]
+  P0-Eraw in [0.000074815974243988,0.000074815974243989].
+This lower bound stays positive while Eraw decreases.
+For the restricted signed expression kappa^-2*(R-Loss), use
+kappa^-2*R >= R only after forming the whole signed R. The omitted
+quantity is bounded above by a nonnegative positive-loss cap, to
+which (1+5/B)^2 applies. Individual signed rows and divisors can
+be negative. The argument requires no sign for the final
+post-deletion sum. The previous equal-shift and repeat payments
+remain in place.
+
+Independent marked rows and terminal costs
+With p the period, h the head and n* the exact axis-length floor,
+each head is dominated by 1/n*. For stable index i the positive
+deviation peaks, if at all, at the earliest remainder j=i+1 that
+selects it. This gives mass 1/p+(p-h-i-1)_+/(p*n*).
+The length floors from U=2^4096 are 2585 and 1765. I regenerated the
+orbits, phase tags, actual mod-120 marks and mod-r arrays across
+1506 active divisors. Convolutions were calculated independently
+in the cyclic integer quotient with a checked no-carry radix,
+and checked against direct enumeration at 1,7,9,16,25. The maxima
+use one reachable residue shared by all opposing marks for that
+source. Across moduli they retain a common source tag and actual
+mark. The direction-specific maxima and terminal coefficients agree:
+  positive row cap in [0.000971190682314183,0.000971190682314184]
+  negative row cap in [0.001404735950096236,0.001404735950096237]
+  a in [0.009969676965835991,0.009969676965835992]
+  b in [0.010525356165469534,0.010525356165469535].
+Each deleted label lies on a terminal c=C or d=D strip. For
+availability the integer deficiency on the eligible square is
+(z-1-L)_+/W <= z/U <= (s+t)/U, with z=max(s,t).
+For each axis the deletion mean and reverse geometric sum use
+the same terminal phase before taking their maximum. The opposing
+remainder costs are 1+3/2 on the base-3 strip/availability sum
+and 1+5/4 on the base-5 one. The sparse zero-exponent contributions
+fit the 4/U allowance. The resulting directed boundary uses
+(1+5/B)^2*(a/B+b/B^2+2^-80). At B=4096 it is about 2.44057808e-6.
+Ablating terminal-phase coupling, with the improved common marked
+row max still in place, makes the comparator margin negative in
+[-0.000000969853034359,-0.000000969853034358].
+
+Actual marks, multiplicity and cut denominators
+The (0,1) label has shift and mark 6, with score tag 86. At r=1
+against the label of shift 8 its kernel is (1-v86*v8)/40 < 0.
+Replacing mark 6 by mark 86 makes that kernel zero.
+At X=723/4 the two (W,J,N) triples are (180,3,19) and (181,3,23),
+where J counts class-8 integers and N counts eligible original
+labels. Availability at z=8 is 173/180 and 181/181, respectively.
+The numerical shift 28 retains labels (1,2) and (3,0) with score
+tags 28 and 52. The top atom contributes one on each cut.
+An additional exact physical control uses X=743/4 with cuts
+(0,185] and (185,371]. The same two shifts give genuine joint
+representations at n=8 and n=368 respectively:
+  8-6=1^2+1^2 and 8-8=0^2+0^2,
+  368-6=1^2+19^2 and 368-8=6^2+18^2.
+Their (W,J,N) are (185,3,19) and (186,4,24).
+The widths are literal W=U-L and the class denominator is
+J=floor((U-8)/60)-floor((L-8)/60). First and pair means use
+W*N and W*N^2. Both label counts and class censuses were checked
+on either side of the large bit-length boundaries.
+
+Exact ledger outputs
+The comparison and direct lower enclosures below have units 10^-18.
+B      comparison margin                 direct support fraction
+4096   [1818668111425,1818668111426]      [856474262998748539,856474262998748540]
+6144   [32475679319144,32475679319145]    [870417848028336806,870417848028336807]
+8191   [40013897597548,40013897597549]    [877256444652805275,877256444652805276]
+8192   [1090162466299,1090162466300]      [876376507750444155,876376507750444156]
+At B=4096 the old signed prefix alone costs about 0.0001530701194,
+against 0.00000650311035 for the new prefix. With the old prefix
+frozen, the #2972 control still fails even with every other charge
+waived, in [-0.000099000890068756,-0.000099000890068755].
+The proof here improves the actual prefix, so that tail-only
+obstruction has no force against this new ledger.
+The other charges are unchanged. Nonincreasing fees and increasing
+first lower bounds propagate the checks within the block.
+At X=2^8191 the second cut already uses its own B=8192 bridge
+while the first uses B=8191. The #2972 uniform 87.15493516% bound
+from X=2^8192, its 87.63765077% own-early-block certificate and
+all stronger later floors retain their original scopes. The
+global frontier and #367/#356/#693/#765-774 are unchanged.
+
+Evidence SHA-256
+source-pins.txt 8514d2fc3035eb7589527efd78d310ccb5c61e042d1895034a7370f7ea348c0b
+cold-replay.log 31d827310a8625fe0235da55184a56d018f100892a8fd440f8be63e58cddc695
+independent.py 314c54ab52c1525cd8d5811207b4742ffc15055985c8ffac7db2af18b2502a40
+independent-checked.log bc93dde60eb33251442474fa61060fd7328b2cdee76bc73e9256dc6ec671b690
+Replay with python -IB -u wave386-input/independent.py.
