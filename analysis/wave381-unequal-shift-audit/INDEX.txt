@@ -1,0 +1,169 @@
+A303656 independent theorem index | Wave 381
+
+#2955 verified at 0571451cc33de8e93ded7e98639a5bc0d329b505,
+analysis/class8-joint-unequal-shift-onset. Its finite weighted quotient
+strictly exceeds the actual finite unweighted quotient on both original
+cuts for every real X >= 2^17668. At that onset the certified support
+within 8 mod 60 exceeds 85.37681836%. For every real X >= 2^21246
+the same comparison holds and the support exceeds 86.80023171%.
+The endpoints 17667 and 21245 fail their respective directed
+checks. This is a boundary of the certificate, with no assertion
+that actual comparison or support fails below it.
+
+Ordered counts and identical residuals
+
+Start from the original ordered exponent labels. For an unequal pair,
+retain its ordered coefficient, then sort its numeric shifts as s<t.
+A translated closed prefix has key (g,m,b,x): even numeric gap g,
+modulus m, residue b mod m, exact rational right endpoint x.
+It counts r(k)r(k+g) at 0<=k<=x and k=b mod m. Subtract the
+closed left prefix at the exact left endpoint. Negative endpoints
+are empty and zero may contribute one atom. Dropping a key field
+can identify different residuals. For example (2,15,0,0) has count
+one, while changing residue to 1, gap to 6, or endpoint to -1/2
+gives zero.
+
+The v2(t-s)=1 transform is direct mod 60. For larger valuation,
+the even offset 8-t selects P2 at offset 0 mod 4 and P1-P2 at
+offset 2 mod 4. Divide by the selected power of two and use mod 15.
+When a quotient gap is odd, doubling the gap, variable and endpoint
+is onto: at doubled gap 2 mod 4, two odd norms cannot both be
+represented. The map (a,b)->(b-a,b+a) gives r(2k)=r(k)
+for canonical witnesses, including zero.
+
+For identical keys sum the signed coefficients before multiplying
+by the residual interval. The signs at the two endpoints and in
+P1-P2 are retained. If the combined coefficient is A and the
+interval is [lo,hi], the extreme contributions are min(A*lo,A*hi)
+and max(A*lo,A*hi). These are sharp for the relaxed box of distinct
+keys. The two prefix lengths satisfy smooth-minus-integer
+availability = -1 when L<t<=U and zero otherwise. Multiply this
+by the original slope and signed coefficient, then add it exactly
+once before normalizing by (U-L)*N^2. Independent reconstruction
+of the two odd factors and dyadic coefficient verified that the
+transformed smooth slopes recover the original slope on every
+native ordered unequal pair. The actual error for D-lambda*Z can
+use signed coefficient 1-v_x*v_y-lambda directly. The whole-cut
+numeric certificate keeps the conservative separate-score charges.
+
+At X=723/4 the cuts are (0,180] and (180,361], with widths 180,181
+and 19,23 eligible original labels. For (s,t)=(6,26), the upper
+key on the first cut is (10,15,6,77), and on the second cut
+the keys are (10,15,6,77) and (10,15,6,335/2). Each key has
+equal and opposite contributions. The original slope is zero
+and there is no atom at n=t. The gap-120 control (6,126) has an
+atom at n=128 on the first cut, and the gap-8 control (2,10) has
+one at n=308 on the second. Their translated gaps are distinct.
+The shared numerical shift 28 has labels (1,2) and (3,0), with
+tags 28 and 52. I kept all four ordered occurrences with partner
+34 on the first cut and partner 52 on the second. The grouped
+signed contraction equals the fully ordered original sum on both
+cuts. At the separate (4,8) zero control, the atom survives on
+(0,8] and disappears on (8,17].
+
+Finite analytic gate
+
+For the refined odd chart at v2(t-s)=1, the two patterns have
+opposite odd supports. At fixed reduced determinant and odd-modulus
+class, each pattern has eight mod-4 choices. Its two freely chosen
+even entries split the squared norm evenly between 2 and 6 mod 8.
+Multiplying the top row by odd g and applying sectors leaves
+that norm residue unchanged. The required cutoff residue selects
+eight of sixteen across the two patterns. I enumerated the
+classes for each odd determinant and odd multiplier residue.
+Other noncancelled cases have at most two components with up to
+two unrefined charts each. Therefore the leading regular sum
+uses 8*8*2880 < 2^18. The minor charges retain their old caps.
+
+Each actual chart has J <= (t-s)/2 < U/2, so J<2^24976 on
+the new B span. In the divisor budget D(J), the local sum at
+p^e is bounded by extending i+j<=e to all nonnegative i,j.
+The resulting increasing function is (1+x)/(1-x)^4,
+x=p^(-3/4). Also sigma_{-1}(J)<=D(J) by retaining the d=1
+terms. Independent trial division and fourth-root bisection
+at grid 2^40 recover the initial 2008-prime cap ending at 17467.
+The primorial has 24969 bits and adjoining 17471 has 24983.
+The exact rational upper product at this grid lies between
+2^56 and 2^57. Thus repeated prime exponents are covered too.
+
+The pinned regular completion and wedge coefficients scale
+linearly with the sector/class count and respectively decrease
+from 2^50 and 2^31 to 2^49 and 2^30. The physical W>=U/2 and
+score bound 4 then give the two-sided normalized unequal-shift
+cap from the revised leading summand and the carried minor one.
+For 16384<=B<=24976 they are at most 2^-839 and 2^-2662,
+with sum below 2^-838. The first and repeat lattice terms
+separately fit 2^-80. The ledger conservatively still uses
+2^-80 in each score. At B=24976 the old, unrelaxed leading
+term uses (24985/32768)^5, about 0.25772, of its allowance.
+The old coarse failure was a property of that dyadic bound.
+
+Adjacent directed enclosures, in units of 10^-18
+
+B      comparison margin                  room at 86.8%
+17667  [-8140739665,-8140739664]            [-37772425684853,-37772425684852]
+17668  [229812579,229812580]                [-37757242693909,-37757242693908]
+21245  [20516492669250,20516492669251]     [-1194867594,-1194867593]
+21246  [20520348408318,20520348408319]     [6047452124,6047452125]
+
+Support lower-bound enclosures at 17668 and 21246 are
+[853768183604366098,853768183604366099] and
+[868002317120165103,868002317120165104]. All 18 independently
+recomputed numerical enclosures at the six published endpoints
+match the pinned output. Within q=floor(log2 B)=14, the charges
+have nonnegative inverse-power coefficients or fixed constants.
+The first-moment lower bounds increase and the upper bounds
+decrease. Thus the sufficient finite comparator and direct
+support tests improve up to the pinned half-line at 24977.
+
+For the literal cuts use W=U-L for the moments and
+floor((U-8)/60)-floor((L-8)/60) for the class census. I checked
+both onset floor jumps and the quarter-offset controls. At each
+integer threshold M=2^B the two widths are M,M and the two bit
+indices are B,B+1. At M-1/4 they are M-1,M and B-1,B. Each
+cut determines its own bound. The later floors at B=24977,
+50772,55669,116355,182299 remain 87.57666436%, 89.00191780%,
+89.08913625%, 89.51562092%, and 89.74272762%, with strict
+inequalities. All claims stay within the original class.
+
+Public pins and project-independent replay
+
+#2952 50f18e4e0f161d1bd3c81f340669e6bb199caace
+analysis/class8-shared-residual-onset-24977, assembled child
+a303656-shared-residual, 143 content digests
+SHA-256 409e45bf351e5165c6242b242676e8e9b94c23eb874d8f991cce4394de1bcb76
+#2847 7893cf39dac3cbde85cb23e86c667b197360842e
+analysis/explicit-unequal-shift-pair-error-ledger, child
+a303656-effective-pair-ledger, 25 content digests
+SHA-256 99aba60ead982465d08b3905a41154486736b99f1d48d5c0b9d06b7d7e6327fc
+#2863 e1ae490e76eab2aa512dcceebabf0ef25b8c5401
+analysis/class8-finite-stability-and-uniform-support-onset, child
+a303656-class8-onset, 20 content digests
+SHA-256 58c06aea2d6d9d80279e88e1a6640b37951bbf4d7f736879dff1765c0ac7b7ea
+
+All four PR refs matched their exact commits. Cold replay used a fresh
+common parent with the public ordinary files and these verbatim named
+children. The #2952 child must be assembled recursively at its corrected
+pin. Checking just the overlay, or substituting a different predecessor
+manifest, is insufficient. The standalone pair_budget.py needs only the
+standard library. The complete verify_joint.py needs all three assembled
+companions and assertions enabled. Run python3 -B verify_joint.py
+COMMON_PARENT from the new source directory. If using Python -I, explicitly
+add the pinned script directory via a wrapper before importing pair_budget.
+No local absolute project paths, raw archives, or network calls are
+needed once the public sources are staged. The standalone-directory
+negative test stopped at the missing #2952 manifest.
+
+#2955 manifest SHA-256
+f163e63a562686ee995824b264acbe326983791db0838a79549df62b67385ea1
+Cold output matched all 1973 published bytes, SHA-256
+ffce0dbe648391b1431f1ee72ca42fb022f71434c721c18184e76a3dcca7ea29
+Independent checker SHA-256
+878ca64dd3ea99753e9da11bbce2e580a667b0451f6101144fddd5df3831c8f9
+Independent transcript SHA-256
+b488171ccdf7ac033d2ca464d0287c3baca2e7389f6b62b538a94ed7d4c7a1a2
+Local replay: python3 -IB wave381-input/independent.py
+
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d. Priorities #367,
+#356, #693 and #765-774 retain scope. Global and prior fixed-D evidence
+are separate. No repository, #787, or privacy gate changes.
