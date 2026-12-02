@@ -1,0 +1,48 @@
+{
+  "head": "90f3e59a754a63cb30f8ba5b6c45889c35ba321b",
+  "directory": "analysis/gap24_macroscopic_across_row_mean",
+  "blobs": {
+    "PROOF.md": "fbe421a1734b3f019d591f719501b9757159fe47",
+    "SOURCES.md": "6387541542226d93767d9259c72e8b2b684c2a3b",
+    "ROOT_REPLAY.txt": "692019d7a65367eb054277ea65523287e986aceb",
+    "SHA256SUMS.txt": "84c74615900731a9ee4302edd1068412a5bfebc2",
+    "replay.py": "e0adafa8892114b5e7cce16816a44469c35b2f31"
+  },
+  "dependencies": {
+    "2353": {
+      "head": "a1b996637cd56b0de19fe82d7cece9bebefa1d55",
+      "path": "analysis/r6-critical-window-signed-endpoint-frequency-cutoff/README.md",
+      "blob": "d406f12c49810dd2e1d82810187b8c2b28db7915"
+    },
+    "3039": {
+      "head": "ac0d2d706367cb8e181bb64ebb42244d54df0749",
+      "path": "analysis/gap24_log_smoothing_two_prime_survivors/PROOF.md",
+      "blob": "051b14cb88e87a572ec611d3885d7c530709eecf"
+    },
+    "3062": {
+      "head": "6b060c3cdd301d9a0aef3e6f5158d8e5b915f388",
+      "path": "analysis/gap24_affine_bottom_pivot/PROOF.md",
+      "blob": "76e1235a3258aa0854ecf5e07e7fa56e4a3475f9"
+    },
+    "3066": {
+      "head": "6d807438f67e87e01c70657f0e652c2429ac0e2e",
+      "path": "analysis/gap24_all_nonzero_balanced_bulk/PROOF.md",
+      "blob": "bfc179f184ce589c1775844395565660077058fe"
+    },
+    "3076": {
+      "head": "d124b1bc12e8955c6e9c625a02f187e5cd63c29a",
+      "path": "analysis/gap24_both_signs_full_spectrum_localization/PROOF.md",
+      "blob": "c7fa069f97e2b165601f71f4aa08378a226d9935"
+    },
+    "3080": {
+      "head": "74a26c37bf13db41edd97b161033ebdb28d311b4",
+      "path": "analysis/gap24_fixed_rank_physical_localization/PROOF.md",
+      "blob": "e432de1cd21d680e2a839b2f67a153ff914e6b45"
+    },
+    "3092": {
+      "head": "d7d3615b041e8bff950fdd47752bbbe0b0cf4fcd",
+      "path": "analysis/gap24_native_low_occupancy_obstruction/PROOF.md",
+      "blob": "48aaceac9bb24682cdbec3cf879a8413d3e528f7"
+    }
+  }
+}
