@@ -1,0 +1,34 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+MovingOffset.lean: OK
+LocalObstruction.lean: OK
+Inert.lean: OK
+H91.lean: OK
+OddValuation.lean: OK
+ClockLift.lean: OK
+ClockPower.lean: OK
+H91Clock199.lean: OK
+ClockTower.lean: OK
+QuadraticClockLift.lean: OK
+H91Depth199.lean: OK
+DepthControls.lean: OK
+README.md: OK
+replay.sh: OK
+'H91Clock199.affine199' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Clock199.liftDigit199' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Clock199.rejectsOffset199' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Clock199.evenControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.ClockLift.RootClass.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.ClockLift.rootClassThrough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.ClockLift.rootClassThroughFromOrigin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.ClockLift.strideThrough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.ClockLift.quarticClock_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Depth199.actualRootClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Depth199.actualPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Depth199.scaledResidue_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthControls.row4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthControls.originalEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthControls.deeperEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthControls.wrongThirdDigit_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS p=199 lifted roots 165, 12105, 2229761, 569632889
+PASS exact valuations 2 at t=165 and 4 at t=2229761
+PASS wrong third digit t=2269362 has valuation 3 and rules out rational offsets

@@ -12011,6 +12011,33 @@
           "kind": "separate-full-maximal-order-theorem"
         }
       ]
+    },
+    {
+      "wave": 340,
+      "manifest": "wave-340/manifest.json",
+      "source_map": "wave-340/indices/new-antecedent-pins.json",
+      "verified": [
+        2731,
+        2732,
+        2729
+      ],
+      "release_side_followups": [
+        {
+          "from": 2731,
+          "to": 2723,
+          "kind": "dual-native-product-phase"
+        },
+        {
+          "from": 2732,
+          "to": 2724,
+          "kind": "divisor-average-removes-loglog"
+        },
+        {
+          "from": 2729,
+          "to": 2725,
+          "kind": "orthogonal-gate-residual"
+        }
+      ]
     }
   ]
 }

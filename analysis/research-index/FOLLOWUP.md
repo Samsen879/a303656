@@ -1,5 +1,14 @@
 # 发布时增补
 
+## Wave 340 | independent replays
+
+- #2731: 74 exact j=15 windows, 69 additional signed exclusions.
+- #2732: ordinary second moment of order X(log X)^4 and an elementary positive lower support bound from X=5.
+- #2729: disjoint fresh-gate residual strictly below 1/9500 on the pinned interval; predictor and low-history pairings are separate.
+
+[Audit and replay](wave-340/README.md) · [Dependencies](followup-dependencies-340.json)
+
+
 ## Wave 339 | independent replays
 
 - #2704: exact unequal mod-8 phase overlap and strict 53.4178578502167097% safe cap at the original 79-million onset.

@@ -1,0 +1,49 @@
+[
+  {
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Depends on #2634, #2631 and the pinned #2623 modulus. Root strict replay gives all real X\u22652^293000000 safe ceiling 20.1406632677868988%, physical 20.1353924148355917%, with the full moduli, both endpoints, actual integer denominator and original label multiplicities. Fourier-limited square and paid tail replace the previous whole-period count; no primes removed. Later tighter caps remain.",
+    "draft": true,
+    "head_sha": "67ee32648cffd8ed4fd929fecf1aaf3f8f3c3b81",
+    "number": 2637,
+    "title": "Transfer the complete weighted raw square when its modulus exceeds X"
+  },
+  {
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Depends on #2625 and the exact #2623 modulus. At every real X \u2265 2^584240000 the two strict directed ceilings are safe 10.8749336011003550% and physical 10.8713694269877228%. Root reproduced the noninteger-window complex control and both scalers. The original signed period, both endpoints and true denominator are retained; stronger later ceilings remain.",
+    "draft": true,
+    "head_sha": "1e84cf071810714dfd7acfd4c1b49e6a8d959d3f",
+    "number": 2631,
+    "title": "Weaken the base-5 phase guard while preserving both whole-window payments"
+  },
+  {
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Depends on #2631 and #2625. The controlled two-endpoint bound groups congruent odd dual norms before squaring; it retains the full signed modulus and every actual label multiplicity. Root recalculated the native noninteger window, exact nonvanishing alias control and both strict scalers. At all real X \u2265 2^394000000, safe ceiling 15.2272181617279058%, physical ceiling 15.2227649736611621%. The tighter later bounds remain valid.",
+    "draft": true,
+    "head_sha": "7d20c9f255b114afa703906c78d8859fb8d34a5f",
+    "number": 2634,
+    "title": "Extend signed lattice transfer past the square-root period and lower the whole-window onset"
+  },
+  {
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Depends on #2619 and the original #2605 formulation. A clean root Lean 4.28.0 replay verified the full iff for all integer a,b with d\u22600, compositional norm identity, centered-residue descent, actual H91 certificates and deliberate mutations. Axiom audit uses only standard Lean axioms. The oriented 31-power upgrade to integer offsets is separate.",
+    "draft": true,
+    "head_sha": "a62d2ad5409f85180563ae8677077f6be5bfae42",
+    "number": 2632,
+    "title": "Formalize the global rational-offset iff in Lean by two-square descent"
+  },
+  {
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "body": "Depends on #2632, #2627, and the paper theorem #2605. Root clean Lean 4.28.0 verifies the literal hypotheses of primitivity, d=31^(2j), and a=8b mod 31, including j=0, every positive 31-adic depth, and actual native positive and mirrored negative controls. Standard Lean axioms only. The theorem is an iff under these hypotheses, not a solution of A303656 or the H91 global existence question.",
+    "draft": true,
+    "head_sha": "d970ab8c9719799a5bf7c2be0d5dda3124a7f843",
+    "number": 2640,
+    "title": "Kernel-check the full oriented H91 integer-offset upgrade at powers of 31"
+  },
+  {
+    "base_sha": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "draft": true,
+    "head_sha": "002534e0628950da00191f9c786c4fe233985bd3",
+    "number": 787,
+    "title": "Index A303656 theorems, proof dependencies, and replay coverage"
+  }
+]
