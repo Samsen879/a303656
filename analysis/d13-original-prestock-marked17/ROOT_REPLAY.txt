@@ -1,0 +1,24 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Pinned archived scope, native literals and saved mixed-divisor identity checked
+Pinned phase-10 inheritance, exact stock/square predicates and local gate source checked
+  line 144: gcd(e,R)==F*u
+  line 151: return e,isq(L2),isq(M2)
+  line 98: h=vp(E,17)
+  line 64: F*B**3>EU
+'D13Eligibility.native_mark_constants' depends on axioms: [propext]
+'D13Eligibility.once_mask_exact' does not depend on any axioms
+'D13Eligibility.seventeen_dvd_of_square_zero' depends on axioms: [propext, Quot.sound]
+'D13Eligibility.once_gate_before_stock' depends on axioms: [propext, Quot.sound]
+'D13Eligibility.unscaled_masks_exact' does not depend on any axioms
+'D13Eligibility.zero_gate_before_stock' depends on axioms: [propext, Quot.sound]
+'D13Eligibility.twice_gate_before_stock' depends on axioms: [propext, Quot.sound]
+'D13Eligibility.all_marks_before_stock' depends on axioms: [propext, Quot.sound]
+'D13Eligibility.marked_once_local_controls' depends on axioms: [propext, Quot.sound]
+'D13Eligibility.raw_mark_is_at_most_two' depends on axioms: [propext, Quot.sound]
+'D13Eligibility.ordinary_qp3_gate_of_raw_unit' depends on axioms: [propext, Quot.sound]
+'D13Eligibility.local_nonzero_marks_survive' depends on axioms: [propext, Quot.sound]
+'D13Eligibility.archived_mixed_passes_local_pair' depends on axioms: [propext, Quot.sound]
+'D13Eligibility.archived_mixed_mod23' does not depend on any axioms
+'D13Eligibility.archived_mixed_exact_squares_fail' depends on axioms: [propext, Quot.sound]
+'D13Eligibility.seventeen_mark_divides_allocation_gcd' depends on axioms: [propext, Quot.sound]
+Lean 4.28.0 verified 16 declaration axiom checks

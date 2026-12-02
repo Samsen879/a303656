@@ -1,0 +1,18 @@
+import ArchivedControls
+
+#print axioms D13Eligibility.native_mark_constants
+#print axioms D13Eligibility.once_mask_exact
+#print axioms D13Eligibility.seventeen_dvd_of_square_zero
+#print axioms D13Eligibility.once_gate_before_stock
+#print axioms D13Eligibility.unscaled_masks_exact
+#print axioms D13Eligibility.zero_gate_before_stock
+#print axioms D13Eligibility.twice_gate_before_stock
+#print axioms D13Eligibility.all_marks_before_stock
+#print axioms D13Eligibility.marked_once_local_controls
+#print axioms D13Eligibility.raw_mark_is_at_most_two
+#print axioms D13Eligibility.ordinary_qp3_gate_of_raw_unit
+#print axioms D13Eligibility.local_nonzero_marks_survive
+#print axioms D13Eligibility.archived_mixed_passes_local_pair
+#print axioms D13Eligibility.archived_mixed_mod23
+#print axioms D13Eligibility.archived_mixed_exact_squares_fail
+#print axioms D13Eligibility.seventeen_mark_divides_allocation_gcd
