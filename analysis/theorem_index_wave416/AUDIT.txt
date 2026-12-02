@@ -1,0 +1,108 @@
+A303656 Wave 416 — H91 literal finite-panel parity
+
+Status: independently verified for the three displayed inclusive windows on the
+literal #1434 residue class and its frozen prime panel. #3087 exact input head
+49b636f4ecf29a4345a6c44a9f54ee54a5df1482.
+Source directory: analysis/h91_literal_finite_parity.
+
+Original interval                Depth-two pass   Depth-three   Remove   Literal pass
+[-332904757, 333015868]            586413643        30            28       586413615
+[-335174675, 330745950]            586413718        30            28       586413690
+[-335174676, 330745949]            586413719        30            28       586413691
+
+Each interval contains exactly 665920626 integer indices. These are literal
+Boolean valuations at the 3257 primes p=3 mod 4, p<=65000, for
+W(z)=100*z^4+36*z^2+5 and Z(k) the second coordinate of
+(39480499+2496966*sqrt(250))^(2*(R+M*k)). R and M are the original literal
+integers from #1434. Conjugation handles negative exponents since the unit
+has norm one. The weighted statistics from #3074/#3082 are separate objects.
+
+Independent proof and arithmetic
+
+- I reconstructed the full panel from the prime bound. Solving the quadratic
+  in Z^2 over each field and then u^2=1+250*Z^2 gives all possible Pell
+  pairs at a zero. The norm-one group order divides p-1 or p+1 according
+  to whether 250 splits; testing the prime factors gives the actual
+  order T_p of the orbit step. Baby-step giant-step against the actual
+  origin gives precisely 103 active rows and 221 root residues.
+- For an e-th root a modulo m=T_p*p^(e-1), the next-depth step is
+  (g,h)=(1,0) modulo p^e. In particular, raising the step to p raises
+  its congruence depth by at least one by binomial expansion. Write its
+  next digit as (g_1,h_1)=((g-1)/p^e,h/p^e). At the Pell pair (u,z) of
+  a, the slope of W divided by p^e is
+  (400*z^3+72*z)*(g_1*z+h_1*u) modulo p. This slope was a unit for each
+  of the 221 branches at every step through depth four. Negative
+  t gives the same affine rule via the inverse step; I checked the
+  backwards difference and the chosen root by direct modular powers.
+  All 221 absolute first lifts match both the original period residue
+  and the original lift digit modulo p.
+- The full row graph with periods p*T_p has the same 92 components as
+  the integrated-support graph. The independent count expands
+  1-C_1+C_2 on the original rows. Grouping terms by their first
+  nonconstant atom gives a signed sum over exact generalized CRT
+  classes. For k=a+m*q it uses ceil((L-a)/m)<=q<=floor((U-a)/m).
+  For at most three surviving q it evaluates the remaining row
+  factors directly. This calculation gives all three depth-two counts.
+- I extended every first lift twice, then intersected the depth-three
+  and depth-four classes with the union [-335174676,333015868].
+  The ten live depth-three classes contain 30 mutually distinct k,
+  all in the common intersection. The counts by prime (p:count) are
+  823:19, 839:5, 1439:2, 2203:1, 3547:2, and 3947:1.
+  For every depth-four class, the point immediately below the upper
+  hull endpoint lies below the lower hull endpoint. Thus no index in
+  these windows can have a panel valuation at least four.
+- Direct signed modular exponentiation at every candidate against
+  each of the 103 active p, modulo p^4, checks the literal valuation
+  without using its lifted residue as the test. Exactly two candidates
+  already fail. At k=-2165118 the positive depths are (2203,1) and
+  (3547,3). At k=324444950 they are (2203,3) and (6163,1).
+  Each of the other 28 has precisely one odd depth, equal to three,
+  and passes depth two. This proves the exact subtraction in each row.
+- Moving the right adjacent interval one index left inserts
+  -335174676, which has no panel roots, and removes 330745950, whose
+  only root is at 15139 with W residue 4491*15139 modulo 15139^2.
+  Thus the literal count rises by one. Independently computed floors
+  at 10^15 of literal count minus width times the integrated comparator
+  are -6162928615570389 and -5162928615570389, in right then left order.
+  The corresponding integrated weighted discrepancies have floors
+  -87785929009907 and 912148020791942, so only the weighted discrepancy
+  reverses sign. The central literal count minus the integrated weighted
+  sum has floor 853087515893473 at 10^15.
+
+Pins and replay
+
+#1434 66300dd3286810e938bd60a940e7662cab56aa15
+  analysis/h91-frozen65000-exact-sparse-density/base_plane_verify.py
+  analysis/h91-frozen65000-exact-sparse-density/verify.py
+  Literal R,M, panel and integrated comparator.
+#3074 cc5d51c83ec93b5742b30dbdb23f61cc3e8d31cf
+  analysis/h91_frozen_full_signed_window/replay.py
+  Original weighted window and the producer's exact replay dependency.
+#3082 7726d2e0f7a9b1063236f0d68c1e50fb6ed82fcb
+  analysis/h91_frozen_signed_boundary_shifts/replay.py
+  Supplies adjacent windows and the weighted reversal for comparison.
+  SHA256 be3c5d93c925f9a02768d259a6340c388f7fe343cc235ce00a01c3c10fcc9ef8.
+  The two integrated endpoints were recomputed here. The full earlier
+  shift sweep belongs to Wave 415.
+#3087 49b636f4ecf29a4345a6c44a9f54ee54a5df1482
+  Git blobs README.md 8ccf66933a7a90e65a3b71e3f430c86d38735730,
+  replay.py c52bf700fa6c0ec410617e05fae6522d7c951a74,
+  replay.log 3832d98b65f2be86f57cc94dfa6e7c563298fd0a,
+  SHA256SUMS d56f7dc18c35521c8ac1c45098e7b7c75464a357.
+
+From this source directory:
+  sha256sum -c SHA256SUMS.txt
+  python3 -I -B independent.py | cmp independent.log -
+  set -o pipefail
+  python3 -I -B producer3087.py . producer3074.py | cmp 3087-published.log -
+
+The independent routine reuses the pinned Wave 415 root reconstruction and
+weighted comparator arithmetic, and independently verifies all absolute
+lifts by a derivative. The published replay was also run and matched its
+log byte for byte. Only flat files were saved in standalone scratch.
+
+The finite result applies only to the three windows on this pinned orbit
+and prime panel. Valuations outside the panel, natural density, and the
+global A303656 problem remain open under this certificate. Existing
+priority lines #367, #356, #693 and #765–774 and the onset frontier are
+unaffected. No remote writes.
