@@ -1,1 +1,223 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFeGFjdCBmaXhlZC1kPTY1IGNvbnRyb2xzLiBQeXRob24gc3RhbmRhcmQgbGlicmFyeSBvbmx5LiIiIgpmcm9tIGZyYWN0aW9ucyBpbXBvcnQgRnJhY3Rpb24gYXMgRgpmcm9tIGl0ZXJ0b29scyBpbXBvcnQgY291bnQKZnJvbSBtYXRoIGltcG9ydCBnY2QsIGlzcXJ0CgpHID0gMjE2ICogNjUKTCA9IDQgKiBHCkogPSBHICogKCgxMCoqNjAgKyBHIC0gMSkgLy8gRykKTEVWRUxTID0gKC0xMCoqMzQsIDAsIDEwKiozNCkKCgpkZWYgcm9vdCh2YWx1ZSwgZGVncmVlKToKICAgIGxvdywgaGlnaCA9IDAsIDEgPDwgKCh2YWx1ZS5iaXRfbGVuZ3RoKCkgKyBkZWdyZWUgLSAxKSAvLyBkZWdyZWUpCiAgICB3aGlsZSBoaWdoIC0gbG93ID4gMToKICAgICAgICBtaWQgPSAobG93ICsgaGlnaCkgLy8gMgogICAgICAgIGlmIG1pZCoqZGVncmVlIDw9IHZhbHVlOgogICAgICAgICAgICBsb3cgPSBtaWQKICAgICAgICBlbHNlOgogICAgICAgICAgICBoaWdoID0gbWlkCiAgICByZXR1cm4gbG93CgoKZGVmIG1hZ25pdHVkZTIoeik6CiAgICByZXR1cm4gelswXSoqMiArIHpbMV0qKjIKCgpkZWYgcHJvZHVjdCh6LCB3KToKICAgIHJldHVybiB6WzBdKndbMF0gLSB6WzFdKndbMV0sIHpbMF0qd1sxXSArIHpbMV0qd1swXQoKCmRlZiBhZGRfc2NhbGVkKHosIHcsIHNjYWxlKToKICAgIHJldHVybiB6WzBdICsgc2NhbGUqd1swXSwgelsxXSArIHNjYWxlKndbMV0KCgpkZWYgZGlzdGFuY2VfdG9faW50ZWdlcih4KToKICAgIHJldHVybiBhYnMoeCAtICh4ICsgRigxLCAyKSkuX19mbG9vcl9fKCkpCgoKZGVmIGdhdGUoYSwgQiwgQywgcGhhc2UpOgogICAgYXNzZXJ0IGdjZChhLCBCKSA9PSAxIGFuZCAoNCArIEIqQykgJSBhID09IDAKICAgIEUgPSAoNCArIEIqQykgLy8gYQogICAgYXNzZXJ0IEMgJSA0ID09IEUgJSA0ID09IDAKICAgIGhlaWdodCA9IDkqKGEqYSArIEIqQikgKyAoQypDICsgRSpFKS8vNCAtIDEyCiAgICByZXR1cm4gaGVpZ2h0ICUgMjE2ID09IHBoYXNlIGFuZCBoZWlnaHQqKGhlaWdodCsyNCkgJSA2NSA9PSAwCgoKZGVmIGR1YWwoYSwgQiwgQywgQSk6CiAgICBmbGlwID0gYQogICAgd2hpbGUgKGNvbW1vbiA6PSBnY2QoZmxpcCwgMipBKkwpKSA+IDE6CiAgICAgICAgZmxpcCAvLz0gY29tbW9uCiAgICBrZWVwID0gYSpMIC8vIGZsaXAKICAgIGlmIGZsaXAgPT0gMToKICAgICAgICByZXR1cm4gQiAlIChhKkwpLCBDICUgKGEqTCkKICAgIGludmVyc2UgPSBwb3coa2VlcCwgLTEsIGZsaXApCgogICAgZGVmIHJlc3RvcmUob2xkLCBuZXcpOgogICAgICAgIHJldHVybiAob2xkICsga2VlcCooKG5ldy1vbGQpKmludmVyc2UgJSBmbGlwKSkgJSAoYSpMKQoKICAgIEJzID0gcmVzdG9yZShCLCAtNCpwb3coQSpCLCAtMSwgZmxpcCkpCiAgICBDcyA9IHJlc3RvcmUoQywgLTQqcG93KEJzLCAtMSwgZmxpcCkpCiAgICByZXR1cm4gQnMsIENzCgoKZGVmIGNoZWNrX2xvY2FsKGEsIGIsIGMsIGUsIHBoYXNlLCBBLCBnKToKICAgIGFzc2VydCBnY2QoYSwgTCkgPT0gZyBhbmQgKGMvLzQpICUgMiA9PSAxCiAgICAjIFBoeXNpY2FsIGFuZCByZWZsZWN0ZWQgc2VlZCwgd2l0aCB0aGUgZW50aXJlIHNhbWUtcGhhc2Ugb3JiaXQuCiAgICBmb3IgQiwgQyBpbiAoKGIsIGMpLCAoLWIsIC1jKSk6CiAgICAgICAgZm9yIGogaW4gcmFuZ2UoMzIpOgogICAgICAgICAgICBhc3NlcnQgZ2F0ZShhLCBCK2oqYSpMLy8zMiwgQytqKmEqTC8vOCwgcGhhc2UpCiAgICAgICAgYXNzZXJ0IG5vdCBnYXRlKGEsIEIrYSpMLy8zMiwgQywgcGhhc2UpCiAgICAgICAgYXNzZXJ0IGdhdGUoYSwgQithKkwvLzMyLCBDLCAyNTQtcGhhc2UpCiAgICBhc3NlcnQgbm90IGdhdGUoYSwgYiwgYys0KmEsIHBoYXNlKQogICAgQnMsIENzID0gZHVhbChhLCBiLCBjLCBBKQogICAgRXMgPSAoNCtCcypDcykvL2EKICAgIGFzc2VydCAoQnMtYikgJSBhIGFuZCBnYXRlKGEsIEJzLCBDcywgcGhhc2UpCiAgICBhc3NlcnQgYWxsKCh4LXkpICUgTCA9PSAwIGZvciB4LHkgaW4gKChCcyxiKSwgKENzLGMpLCAoRXMsZSkpKQogICAgYXNzZXJ0IChDcytBKkJzLWMtQSpiKSAlIChhKkwpID09IDAKICAgIGFzc2VydCBkdWFsKGEsIEJzLCBDcywgQSkgPT0gKGIgJSAoYSpMKSwgYyAlIChhKkwpKQoKICAgICMgTm9uLUwgY2xhc3MgaCcgPSBnTC81IChtb2QgZ0wpLiBUaGUgb25seSBub25jb25zdGFudCBsb2NhbAogICAgIyBjb21wb25lbnQgb2YgdGhlIHNoYXJlZCBhZGRpdGl2ZSBjaGFyYWN0ZXIgaXMgYXQgNS4KICAgIGJpbnMgPSBbMF0qNQogICAgZm9yIEIgaW4gcmFuZ2UoNSk6CiAgICAgICAgZm9yIEMgaW4gcmFuZ2UoNSk6CiAgICAgICAgICAgIEUgPSAoNCtCKkMpKnBvdyhhLCAtMSwgNSkgJSA1CiAgICAgICAgICAgIG0gPSA5KihhKmErQipCKSArIChDKkMrRSpFKSpwb3coNCwgLTEsIDUpLTEyCiAgICAgICAgICAgIGlmIG0qKG0rMjQpICUgNSA9PSAwOgogICAgICAgICAgICAgICAgYmluc1soQytBKkIpICUgNV0gKz0gMQogICAgYXNzZXJ0IHN1bShiaW5zKSA9PSAxNSBhbmQgbGVuKHNldChiaW5zKSkgPiAxCiAgICAjIFRoZSBhY3R1YWwgcGh5c2ljYWwgZmliZXIgaGFzIGEgbm9uZW1wdHkgcHJvcGVyIHNldCBvZiByb290cyBhdCA1LgogICAgcm9vdHMgPSBbXQogICAgZm9yIGsgaW4gcmFuZ2UoNSk6CiAgICAgICAgQywgRSA9IGMrNCprKmEsIGUrNCprKmIKICAgICAgICBtID0gOSooYSphK2IqYikrKEMqQytFKkUpLy80LTEyCiAgICAgICAgaWYgbSoobSsyNCkgJSA1ID09IDA6CiAgICAgICAgICAgIHJvb3RzLmFwcGVuZChrKQogICAgYXNzZXJ0IDAgaW4gcm9vdHMgYW5kIGxlbihyb290cykgPCA1CgoKZGVmIHJlcGxheShwaGFzZSwgcmVzaWR1ZSwgZywgbiwgbSwgVSwgcCwgUCwgTik6CiAgICBsYW1fbWluID0gSioqMjAgLy8gKDEwKio4KnAqVVswXSkKICAgIHIwID0gLShuKlVbMF0rbSpVWzFdKSpwb3coTiwgLTEsIFApICUgUAogICAgYmFzZSA9IHIwK1AqKChyZXNpZHVlLXIwKSAlIEcpCiAgICBsYW0wID0gbGFtX21pbisoYmFzZS1sYW1fbWluKSAlIChQKkcpCgogICAgZGVmIHJvd3Moaik6CiAgICAgICAgVyA9IGFkZF9zY2FsZWQoKG4sbSksIFUsIGxhbTAraipQKkcpCiAgICAgICAgcSA9IFAqbWFnbml0dWRlMihXKQogICAgICAgIHJlc3VsdCA9IFtdCiAgICAgICAgZm9yIHNpZ24gaW4gKDEsLTEpOgogICAgICAgICAgICBhLGIgPSBwcm9kdWN0KChwLHNpZ24pLCBXKQogICAgICAgICAgICBudW0gPSBwcm9kdWN0KChwLHNpZ24pLCBhZGRfc2NhbGVkKFUsVywtc2lnbipwKk4pKQogICAgICAgICAgICBhc3NlcnQgYWxsKHggJSBQID09IDAgZm9yIHggaW4gbnVtKQogICAgICAgICAgICBjLGUgPSAoNCp4Ly9QIGZvciB4IGluIG51bSkKICAgICAgICAgICAgaGVpZ2h0ID0gOSpxICsgKGMqYytlKmUpLy80IC0gMTIKICAgICAgICAgICAgYXNzZXJ0IGEqZS1iKmMgPT0gNCBhbmQgYSphK2IqYiA9PSBxIGFuZCBnYXRlKGEsYixjLHBoYXNlKQogICAgICAgICAgICBhc3NlcnQgKDMqYS1lLy8yKSoqMiArICgzKmIrYy8vMikqKjIgPT0gaGVpZ2h0CiAgICAgICAgICAgIGFzc2VydCAoMyphK2UvLzIpKioyICsgKDMqYi1jLy8yKSoqMiA9PSBoZWlnaHQrMjQKICAgICAgICAgICAgcmVzdWx0LmFwcGVuZCgoYSxiLGMsZSxoZWlnaHQpKQogICAgICAgIHJldHVybiBxLHJlc3VsdAoKICAgIGRhdGEgPSB7ajpyb3dzKGopIGZvciBqIGluIExFVkVMU30KICAgIHEwLGJhc2VzID0gZGF0YVswXQogICAgbTAsbTEgPSAoclstMV0gZm9yIHIgaW4gYmFzZXMpCiAgICB4ID0gcm9vdCgyNCpxMCwzKQogICAgWCxIID0geCoqMyx4KioyCiAgICBhc3NlcnQgMCA8IG0xLW0wIDwgSCBhbmQgMTMqKjIwMDAgPD0gWCA8IDE3KioyMDAwCiAgICBUID0gcm9vdChYKioxOSwyMCkKICAgIHFMLHFDLHFSID0gcTAtMypULy8xMCoqNSxxMC0yKlQvLzEwKio1LHEwLVQvLzEwKio1CiAgICBzY2FsZSA9IDEgPDwgKDQqWC5iaXRfbGVuZ3RoKCkpCiAgICBndWFyZCA9IEwqcm9vdChYLDYpCgogICAgZGVmIGRlcHRocyhxLFkpOgogICAgICAgIGRlcHRoID0gRihZKS05KnErMTItRig0LHEpCiAgICAgICAgYXNzZXJ0IGRlcHRoID4gMAogICAgICAgIGFzc2VydCAyKioyMCpYKioxOSA8ICgxMDAqZGVwdGgpKioyMCA8IDYqKjIwKlgqKjE5CiAgICAgICAgcmFkID0gNCpkZXB0aC9xCiAgICAgICAgdCA9IGlzcXJ0KHJhZC5udW1lcmF0b3Iqc2NhbGUqKjIvL3JhZC5kZW5vbWluYXRvcikKICAgICAgICByZXR1cm4gZGVwdGgsRih0LHNjYWxlKSxGKHQrMSxzY2FsZSkKCiAgICBkZWYgc2xvcGVzKGEsYixZKToKICAgICAgICBxID0gYSphK2IqYgogICAgICAgIGRlcHRoLGxvLGhpID0gZGVwdGhzKHEsWSkKICAgICAgICBudW1lcmF0b3IgPSA0KmEqYiooKDktRig0LHEqcSkpL3ErZGVwdGgvKHEqcSkpCiAgICAgICAgZ2FtbWEgPSBGKDQscSktRig4KmIqYixxKnEpCiAgICAgICAgcmV0dXJuIG51bWVyYXRvci9oaSxudW1lcmF0b3IvbG8sZ2FtbWEKCiAgICBhID0gYmFzZXNbMF1bMF0KICAgIHNsb3BlID0gc2xvcGVzKGEsaXNxcnQocUMtYSphKSxtMClbMF0uX19mbG9vcl9fKCkKICAgIEQwID0gc2xvcGUrKDUtc2xvcGUpJTEwCiAgICBhbHBoYSA9IDIqc3VtKEYoYixhKSBmb3IgYSxiLCpfIGluIGJhc2VzKQogICAgRCA9IG1heCgoRDAsRDArMzApLGtleT1sYW1iZGEgdjpkaXN0YW5jZV90b19pbnRlZ2VyKHYqYWxwaGEpKQogICAgYXNzZXJ0IEQgJSAxMCA9PSA1IGFuZCBkaXN0YW5jZV90b19pbnRlZ2VyKEQqYWxwaGEpID4gRigxLDgpCgogICAgTSA9IGcqTAogICAgZnJlcXVlbmN5X3NwZWNzID0gKChMLDApLChMLEwvLzgpLChNLE0vLzUpKQogICAgZnJlcXVlbmNpZXMgPSBbXQogICAgZm9yIG1vZHVsdXMscmVzaWQgaW4gZnJlcXVlbmN5X3NwZWNzOgogICAgICAgIGggPSBuZXh0KG1vZHVsdXMqaytyZXNpZCBmb3IgayBpbiBjb3VudCgzKkwqcm9vdChYLDUpLy8oNCptb2R1bHVzKSkKICAgICAgICAgICAgICAgICBpZiBhbGwoZ2NkKGEsKG1vZHVsdXMqaytyZXNpZCkqRCkqKjIwIDwgWAogICAgICAgICAgICAgICAgICAgICAgICBmb3IgXyxycyBpbiBkYXRhLnZhbHVlcygpIGZvciBhLCpfIGluIHJzKSkKICAgICAgICBhc3NlcnQgaCAlIDQgPT0gMCBhbmQgTCoqNSpYIDwgKDIqaCkqKjUgPCAoMipMKSoqNSpYCiAgICAgICAgZnJlcXVlbmNpZXMuYXBwZW5kKGgpCiAgICBhc3NlcnQgZnJlcXVlbmNpZXNbMF0gJSBMID09IDAKICAgIGFzc2VydCBmcmVxdWVuY2llc1sxXSAlIEwgPT0gTC8vOCBhbmQgZnJlcXVlbmNpZXNbMV0gJSAzMiAhPSAwCiAgICBhc3NlcnQgZnJlcXVlbmNpZXNbMl0gJSBMICE9IDAgYW5kIGZyZXF1ZW5jaWVzWzJdICUgMzIgPT0gMAoKICAgIGRlbHRhID0gRig4KnAqTixQKQogICAgZm9yIGosKHEscnMpIGluIGRhdGEuaXRlbXMoKToKICAgICAgICBhc3NlcnQgWCA8IDMyKnEgPD0gMipYIGFuZCBxUiA8IHEKICAgICAgICBhc3NlcnQgRigocnNbMV1bMF0qcnNbMV1bMl0rcnNbMV1bMV0qcnNbMV1bM10pCiAgICAgICAgICAgICAgICAgLShyc1swXVswXSpyc1swXVsyXStyc1swXVsxXSpyc1swXVszXSkscSkgPT0gZGVsdGEKICAgICAgICBmb3IgaSwoYSxiLGMsZSxoZWlnaHQpIGluIGVudW1lcmF0ZShycyk6CiAgICAgICAgICAgIGNoZWNrX2xvY2FsKGEsYixjLGUscGhhc2UsKC0xIGlmIGk9PTAgZWxzZSAxKSpELGcpCiAgICAgICAgICAgIGZvciBaLGF0b21zIGluICgobTAtSCwoMSwwKSksKG0xLUgsKDAsMSkpLChtMCwoLTEsMCkpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgKG0xLCgwLC0xKSksKEYobTApLUYoMSwzKSwoMCwwKSkpOgogICAgICAgICAgICAgICAgYXNzZXJ0IFggPD0gMypaIGFuZCBaK0ggPD0gWAogICAgICAgICAgICAgICAgYXNzZXJ0IHR1cGxlKGludChtPT1aK0gpLWludChtPT1aKSBmb3IgKl8sbSBpbiBycykgPT0gKAogICAgICAgICAgICAgICAgICAgIGF0b21zIGlmIGo9PTAgZWxzZSAoMCwwKSkKICAgICAgICAgICAgICAgIF8sbG8wLGhpMCA9IGRlcHRocyhxLFopCiAgICAgICAgICAgICAgICBfLGxvMSxoaTEgPSBkZXB0aHMocSxaK0gpCiAgICAgICAgICAgICAgICBlcnIgPSBtYXgoYWJzKGxvMCtsbzEtZGVsdGEpLGFicyhoaTAraGkxLWRlbHRhKSkKICAgICAgICAgICAgICAgIGFzc2VydCAoMTAwKmVycikqKjUqWCA8IDEKICAgICAgICAgICAgICAgIGZvciBZIGluIChaLForSCk6CiAgICAgICAgICAgICAgICAgICAgYkwsYlIgPSBpc3FydChxTC1hKmEpLGlzcXJ0KHFSLWEqYSkKICAgICAgICAgICAgICAgICAgICBhc3NlcnQgWCA8IDMyKihhKmErYkwqYkwpIDwgMzIqKGEqYStiUipiUikgPCAzMipxCiAgICAgICAgICAgICAgICAgICAgXyxoaWdoLGdsID0gc2xvcGVzKGEsYkwsWSkKICAgICAgICAgICAgICAgICAgICBsb3csXyxnciA9IHNsb3BlcyhhLGJSLFkpCiAgICAgICAgICAgICAgICAgICAgZm9yIGggaW4gZnJlcXVlbmNpZXM6CiAgICAgICAgICAgICAgICAgICAgICAgIGFzc2VydCBoKihELWhpZ2gtYWJzKGdsKSkgPiBndWFyZAogICAgICAgICAgICAgICAgICAgICAgICBhc3NlcnQgaCoobG93LUQtYWJzKGdyKSkgPiBndWFyZAogICAgZm9yIGEsYixjLGUsaGVpZ2h0IGluIGJhc2VzOgogICAgICAgICMgVGhlIDItYWRpYyBwaGFzZSBmb3JjZXMgZWFjaCBvcmlnaW5hbCBwaHlzaWNhbCBsaWZ0IGluZGV4IGV2ZW4uCiAgICAgICAgYXNzZXJ0IGFsbChrJTI9PTAgZm9yIGsgaW4gcmFuZ2UoOCkgaWYgZ2F0ZShhLGIsYys0KmsqYSxwaGFzZSkpCiAgICAjIEZpeGVkIHJlc2lkdWUgbW9kIGcgbGVhdmVzIGEgY29tcGxldGUgTC1jeWNsZS4gVGhlIHRyYW5zZm9ybSBpcwogICAgIyBub256ZXJvIGF0IGg9MCAobW9kIEwpIGFuZCBoYXMgZXhhY3QgdW5pZm9ybSBtdWx0aXBsaWNpdGllcyBvdGhlcndpc2UuCiAgICBmb3IgaCBpbiBmcmVxdWVuY2llczoKICAgICAgICBiaW5zID0gWzBdKkwKICAgICAgICBmb3IgaiBpbiByYW5nZShMKToKICAgICAgICAgICAgYmluc1toKmogJSBMXSArPSAxCiAgICAgICAgYXNzZXJ0IChzdW0oYm9vbChuKSBmb3IgbiBpbiBiaW5zKT09MSkgPT0gKGglTD09MCkKICAgIHByaW50KGYicGhhc2Uge3BoYXNlfTogMzItb3JiaXRzLCBkdWFsLCB0aHJlZSBoIGNsYXNzZXMsIGhhcmQgcSBhbmQgbGl0ZXJhbCBlbmRzIHBhc3NlZCIpCgoKZGVmIG1haW4oKToKICAgIG4sbSA9IDEsMAogICAgZm9yIF8gaW4gcmFuZ2UoMTA3KToKICAgICAgICBuLG0gPSAyKm4rMyptLG4rMiptCiAgICBVID0gMypuKzMqbSxuKzMqbQogICAgYXNzZXJ0IG4qVVsxXS1tKlVbMF0gPT0gMQogICAgTiA9IG1hZ25pdHVkZTIoVSkKICAgIHAgPSBKKk4KICAgIFAgPSBwKnArMQogICAgZm9yIHBoYXNlLHJlcyxnIGluICgoNzMsNTcsMiksKDE4MSwzLDQpKToKICAgICAgICByZXBsYXkocGhhc2UscmVzLGcsbixtLFUscCxQLE4pCiAgICBhc3NlcnQgRigxLDUpK0YoMyw0KS0xID09IC1GKDEsMjApCiAgICBhc3NlcnQgRigxLDUpK0YoMSwyKS0xID09IC1GKDMsMTApCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQoK
+#!/usr/bin/env python3
+"""Exact fixed-d=65 controls. Python standard library only."""
+from fractions import Fraction as F
+from itertools import count
+from math import gcd, isqrt
+
+G = 216 * 65
+L = 4 * G
+J = G * ((10**60 + G - 1) // G)
+LEVELS = (-10**34, 0, 10**34)
+
+
+def root(value, degree):
+    low, high = 0, 1 << ((value.bit_length() + degree - 1) // degree)
+    while high - low > 1:
+        mid = (low + high) // 2
+        if mid**degree <= value:
+            low = mid
+        else:
+            high = mid
+    return low
+
+
+def magnitude2(z):
+    return z[0]**2 + z[1]**2
+
+
+def product(z, w):
+    return z[0]*w[0] - z[1]*w[1], z[0]*w[1] + z[1]*w[0]
+
+
+def add_scaled(z, w, scale):
+    return z[0] + scale*w[0], z[1] + scale*w[1]
+
+
+def distance_to_integer(x):
+    return abs(x - (x + F(1, 2)).__floor__())
+
+
+def gate(a, B, C, phase):
+    assert gcd(a, B) == 1 and (4 + B*C) % a == 0
+    E = (4 + B*C) // a
+    assert C % 4 == E % 4 == 0
+    height = 9*(a*a + B*B) + (C*C + E*E)//4 - 12
+    return height % 216 == phase and height*(height+24) % 65 == 0
+
+
+def dual(a, B, C, A):
+    flip = a
+    while (common := gcd(flip, 2*A*L)) > 1:
+        flip //= common
+    keep = a*L // flip
+    if flip == 1:
+        return B % (a*L), C % (a*L)
+    inverse = pow(keep, -1, flip)
+
+    def restore(old, new):
+        return (old + keep*((new-old)*inverse % flip)) % (a*L)
+
+    Bs = restore(B, -4*pow(A*B, -1, flip))
+    Cs = restore(C, -4*pow(Bs, -1, flip))
+    return Bs, Cs
+
+
+def check_local(a, b, c, e, phase, A, g):
+    assert gcd(a, L) == g and (c//4) % 2 == 1
+    # Physical and reflected seed, with the entire same-phase orbit.
+    for B, C in ((b, c), (-b, -c)):
+        for j in range(32):
+            assert gate(a, B+j*a*L//32, C+j*a*L//8, phase)
+        assert not gate(a, B+a*L//32, C, phase)
+        assert gate(a, B+a*L//32, C, 254-phase)
+    assert not gate(a, b, c+4*a, phase)
+    Bs, Cs = dual(a, b, c, A)
+    Es = (4+Bs*Cs)//a
+    assert (Bs-b) % a and gate(a, Bs, Cs, phase)
+    assert all((x-y) % L == 0 for x,y in ((Bs,b), (Cs,c), (Es,e)))
+    assert (Cs+A*Bs-c-A*b) % (a*L) == 0
+    assert dual(a, Bs, Cs, A) == (b % (a*L), c % (a*L))
+
+    # Non-L class h' = gL/5 (mod gL). The only nonconstant local
+    # component of the shared additive character is at 5.
+    bins = [0]*5
+    for B in range(5):
+        for C in range(5):
+            E = (4+B*C)*pow(a, -1, 5) % 5
+            m = 9*(a*a+B*B) + (C*C+E*E)*pow(4, -1, 5)-12
+            if m*(m+24) % 5 == 0:
+                bins[(C+A*B) % 5] += 1
+    assert sum(bins) == 15 and len(set(bins)) > 1
+    # The actual physical fiber has a nonempty proper set of roots at 5.
+    roots = []
+    for k in range(5):
+        C, E = c+4*k*a, e+4*k*b
+        m = 9*(a*a+b*b)+(C*C+E*E)//4-12
+        if m*(m+24) % 5 == 0:
+            roots.append(k)
+    assert 0 in roots and len(roots) < 5
+
+
+def replay(phase, residue, g, n, m, U, p, P, N):
+    lam_min = J**20 // (10**8*p*U[0])
+    r0 = -(n*U[0]+m*U[1])*pow(N, -1, P) % P
+    base = r0+P*((residue-r0) % G)
+    lam0 = lam_min+(base-lam_min) % (P*G)
+
+    def rows(j):
+        W = add_scaled((n,m), U, lam0+j*P*G)
+        q = P*magnitude2(W)
+        result = []
+        for sign in (1,-1):
+            a,b = product((p,sign), W)
+            num = product((p,sign), add_scaled(U,W,-sign*p*N))
+            assert all(x % P == 0 for x in num)
+            c,e = (4*x//P for x in num)
+            height = 9*q + (c*c+e*e)//4 - 12
+            assert a*e-b*c == 4 and a*a+b*b == q and gate(a,b,c,phase)
+            assert (3*a-e//2)**2 + (3*b+c//2)**2 == height
+            assert (3*a+e//2)**2 + (3*b-c//2)**2 == height+24
+            result.append((a,b,c,e,height))
+        return q,result
+
+    data = {j:rows(j) for j in LEVELS}
+    q0,bases = data[0]
+    m0,m1 = (r[-1] for r in bases)
+    x = root(24*q0,3)
+    X,H = x**3,x**2
+    assert 0 < m1-m0 < H and 13**2000 <= X < 17**2000
+    T = root(X**19,20)
+    qL,qC,qR = q0-3*T//10**5,q0-2*T//10**5,q0-T//10**5
+    scale = 1 << (4*X.bit_length())
+    guard = L*root(X,6)
+
+    def depths(q,Y):
+        depth = F(Y)-9*q+12-F(4,q)
+        assert depth > 0
+        assert 2**20*X**19 < (100*depth)**20 < 6**20*X**19
+        rad = 4*depth/q
+        t = isqrt(rad.numerator*scale**2//rad.denominator)
+        return depth,F(t,scale),F(t+1,scale)
+
+    def slopes(a,b,Y):
+        q = a*a+b*b
+        depth,lo,hi = depths(q,Y)
+        numerator = 4*a*b*((9-F(4,q*q))/q+depth/(q*q))
+        gamma = F(4,q)-F(8*b*b,q*q)
+        return numerator/hi,numerator/lo,gamma
+
+    a = bases[0][0]
+    slope = slopes(a,isqrt(qC-a*a),m0)[0].__floor__()
+    D0 = slope+(5-slope)%10
+    alpha = 2*sum(F(b,a) for a,b,*_ in bases)
+    D = max((D0,D0+30),key=lambda v:distance_to_integer(v*alpha))
+    assert D % 10 == 5 and distance_to_integer(D*alpha) > F(1,8)
+
+    M = g*L
+    frequency_specs = ((L,0),(L,L//8),(M,M//5))
+    frequencies = []
+    for modulus,resid in frequency_specs:
+        h = next(modulus*k+resid for k in count(3*L*root(X,5)//(4*modulus))
+                 if all(gcd(a,(modulus*k+resid)*D)**20 < X
+                        for _,rs in data.values() for a,*_ in rs))
+        assert h % 4 == 0 and L**5*X < (2*h)**5 < (2*L)**5*X
+        frequencies.append(h)
+    assert frequencies[0] % L == 0
+    assert frequencies[1] % L == L//8 and frequencies[1] % 32 != 0
+    assert frequencies[2] % L != 0 and frequencies[2] % 32 == 0
+
+    delta = F(8*p*N,P)
+    for j,(q,rs) in data.items():
+        assert X < 32*q <= 2*X and qR < q
+        assert F((rs[1][0]*rs[1][2]+rs[1][1]*rs[1][3])
+                 -(rs[0][0]*rs[0][2]+rs[0][1]*rs[0][3]),q) == delta
+        for i,(a,b,c,e,height) in enumerate(rs):
+            check_local(a,b,c,e,phase,(-1 if i==0 else 1)*D,g)
+            for Z,atoms in ((m0-H,(1,0)),(m1-H,(0,1)),(m0,(-1,0)),
+                            (m1,(0,-1)),(F(m0)-F(1,3),(0,0))):
+                assert X <= 3*Z and Z+H <= X
+                assert tuple(int(m==Z+H)-int(m==Z) for *_,m in rs) == (
+                    atoms if j==0 else (0,0))
+                _,lo0,hi0 = depths(q,Z)
+                _,lo1,hi1 = depths(q,Z+H)
+                err = max(abs(lo0+lo1-delta),abs(hi0+hi1-delta))
+                assert (100*err)**5*X < 1
+                for Y in (Z,Z+H):
+                    bL,bR = isqrt(qL-a*a),isqrt(qR-a*a)
+                    assert X < 32*(a*a+bL*bL) < 32*(a*a+bR*bR) < 32*q
+                    _,high,gl = slopes(a,bL,Y)
+                    low,_,gr = slopes(a,bR,Y)
+                    for h in frequencies:
+                        assert h*(D-high-abs(gl)) > guard
+                        assert h*(low-D-abs(gr)) > guard
+    for a,b,c,e,height in bases:
+        # The 2-adic phase forces each original physical lift index even.
+        assert all(k%2==0 for k in range(8) if gate(a,b,c+4*k*a,phase))
+    # Fixed residue mod g leaves a complete L-cycle. The transform is
+    # nonzero at h=0 (mod L) and has exact uniform multiplicities otherwise.
+    for h in frequencies:
+        bins = [0]*L
+        for j in range(L):
+            bins[h*j % L] += 1
+        assert (sum(bool(n) for n in bins)==1) == (h%L==0)
+    print(f"phase {phase}: 32-orbits, dual, three h classes, hard q and literal ends passed")
+
+
+def main():
+    n,m = 1,0
+    for _ in range(107):
+        n,m = 2*n+3*m,n+2*m
+    U = 3*n+3*m,n+3*m
+    assert n*U[1]-m*U[0] == 1
+    N = magnitude2(U)
+    p = J*N
+    P = p*p+1
+    for phase,res,g in ((73,57,2),(181,3,4)):
+        replay(phase,res,g,n,m,U,p,P,N)
+    assert F(1,5)+F(3,4)-1 == -F(1,20)
+    assert F(1,5)+F(1,2)-1 == -F(3,10)
+
+
+if __name__ == "__main__":
+    main()
+
