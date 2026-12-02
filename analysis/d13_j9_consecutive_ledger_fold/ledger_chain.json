@@ -1,0 +1,46 @@
+{
+  "source_commit": "cefb860bab290dc1027ddd1b105f6b87d5943462",
+  "steps": [
+    {
+      "id": "3059",
+      "commit": "fd450f7bbdf1a590ee185e00951e71cecff76214",
+      "receipt_sha256": "3245971b2dcd24f65b12105c00c1eab8a2f8b85f335b8ad58c70042db306d985",
+      "before": 38,
+      "after": 36,
+      "retire": [
+        [
+          222241,
+          1
+        ],
+        [
+          443713,
+          17
+        ]
+      ]
+    },
+    {
+      "id": "3061",
+      "commit": "cefb860bab290dc1027ddd1b105f6b87d5943462",
+      "receipt_sha256": "e273beab8747f2d04fe92c5a284d470523f30929f9e2c3bf64bc450f3a0d900f",
+      "before": 36,
+      "after": 34,
+      "retire": [
+        [
+          318257,
+          17
+        ],
+        [
+          149873,
+          17
+        ]
+      ]
+    }
+  ],
+  "max_keys": 2,
+  "max_stock_tests": 30000,
+  "translated_unit_gates": [
+    29,
+    53,
+    43
+  ]
+}
