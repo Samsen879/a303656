@@ -1,0 +1,25 @@
+AffineReduction.lean: OK
+ArchivedData.lean: OK
+Audit.lean: OK
+Controls.lean: OK
+UpstreamCertKernel.lean: OK
+README.md: OK
+lean-toolchain: OK
+replay.sh: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+D13-original-f28-certificate.zip: OK
+Both upstream source members match the pinned f[28] bundle.
+'D13TopCert.checked_step_reduces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13TopCert.checked_mul_reduces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13TopCert.checked_row_reduces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13TopCert.prime_annihilator_exact' depends on axioms: [propext, Quot.sound]
+'D13TopCert.first_archived_modulus' does not depend on any axioms
+'D13TopCert.first_archived_row_reduces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13TopCert.tangent_and_chord_controls' does not depend on any axioms
+'D13TopCert.vertical_and_infinity_preserve_suffix' does not depend on any axioms
+'D13TopCert.synthetic_scalar_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13TopCert.wrong_inverse_rejected' does not depend on any axioms
+'D13TopCert.nonunit_chord_mutation' does not depend on any axioms
+'D13TopCert.nonunit_tangent_mutation' does not depend on any axioms
+'D13TopCert.bounded_cyclic_order_control' depends on axioms: [propext, Quot.sound]
+Cold Lean replay passed with 13 audited declarations.
