@@ -1,0 +1,119 @@
+A303656 independent theorem index | Wave 370
+
+#2901 verified at abcad7c9f7f7648eae00bb44e38af6c96dec5b22.
+Source tree 6445f9fdd6ca20635bd1772e9d105d9175203bc8.
+Direct mathematical antecedent #2896 e5f5ee9c89a80cbbc119f7afe74525af57583a0d.
+The higher-range bridge includes #2885 d6e3bd2c6de7cfe1dd281085f32576d045dcea3d.
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Published #787 92cbc829fb5eb88adaf74e267c6c582bba410749.
+Historical priorities #367, #356, #693 and #765-774 retain attribution
+and scope. Wave 363 remains independently replayed locally and held.
+
+Verified transfer on the two literal cuts
+
+For real X use (L,U]=(0,floor X] and (floor X,floor(2X)] and
+W=U-L, separately on each cut. The support fraction's class count is
+floor((U-8)/60)-floor((L-8)/60). Retain all original labeled shifts
+s=3^c+5^d with s<=U, including repeated numerical values with different
+tags. For an eligible pair put z=max(s,t). Its integer availability is
+A_int=((U-z+1)_+-(L-z+1)_+)/W. In particular z=U contributes exactly
+one available integer. Its deficiency is (z-1-L)_+/W<=z/U<=(s+t)/U.
+
+Let mu be the raw rectangle law, E eligibility, nu=mu conditioned on
+E, kappa=mu(E), and A=1_(s!=t)*A_int. For each signed divisor kernel K,
+the restricted expectation is kappa^(-2) times E_mu^2(K) minus
+kappa^(-2) times E_mu^2((1-1_E^2*A)K). The latter multiplier is the sum
+of deletion, availability on the eligible square, and the available
+part of eligible equal shifts. Hence an upper adverse loss uses only
+positive K there. With raw positive and negative row bounds P and N,
+the three losses before the separate repeat charge are
+(kappa^(-2)-1)*N, kappa^(-2)*2*(1-kappa)*P, and
+kappa^(-2)*2*kappa*(mean eligible shift)/U*P. The old repeat allowance
+remains in the physical second moments. The signed restriction itself
+also subtracts positive equal-shift mass before estimating the drop.
+The coefficient bound used there is 2*S_plus times the ordered repeat
+fraction. A two-label signed control makes the raw expectation zero
+and the retained value -1, detecting loss of the negative correction.
+
+Use kappa^(-1)<=1+5/B and the independently bounded geometric mean
+shift/U<=45/(8B)+275/(24B^2)<=6/B. Thus the positive deletion and
+availability coefficients are at most (1+5/B)^2*10/B and
+(1+5/B)^2*12/B. On each complete opposing phase the collision fixes a
+value on either uniform projected axis, with periods ell3/gcd(4,ell3)
+and ell5/gcd(2,ell5). The opposing phase mass 1/8 multiplies the
+smaller reciprocal. Maximize compatible positive and negative rows
+separately and add their actual head/remainder total-variation
+allowances. Independent order reduction and row arithmetic processed
+all 1,506 admitted divisors through 4096. The replay also checks both
+signs, actual preperiod tags, and repeat and availability controls on
+(0,180] and (180,361] at the same real X=723/4. Direct canonical square
+counting independently verifies the exact finite quotient comparison
+identity there. The actual quotient differences have opposite signs
+on those small cuts.
+
+For first moments, center the actual marked table g=(1-v)*rho and
+use only its negative part in the availability cost for the upper
+difference Delta^+ >= m0-mv. The lower directed ratio is
+r=max(mv_lower/m0_upper, 1-Delta^+/m0_lower). The replay verified
+positive moment denominators and the strict sufficient comparison
+D_lower-Z_upper*max(0,1-r^2)>0 for actual finite m_v^2/V versus m0^2/Z.
+The inherited positive support calculation is unchanged. The q=17
+extension checks the original analytic allowances, including
+54+5*19+104*32=3477 <= 2^17/32. Nonnegative inverse-B errors give
+within-block monotonicity. Independent checks of later block starts
+through q=20 and the carried q=21 join account for repeat-factor jumps.
+
+Adjacent exact enclosures, each scaled by 10^-18
+
+ B       finite quotient margin             room versus 86.8%
+182298   [-107071196,-107071195]              [-3192055222690,-3192055222689]
+182299   [65214903,65214904]                  [-3192022871328,-3192022871327]
+404539   [17205419702893,17205419702894]       [-4747649,-4747648]
+404540   [17205454493277,17205454493278]       [1631716,1631717]
+
+At B=404540 the negative normalization bracket is
+[54608456310,54608456311], the positive deleted endpoints bracket
+[28398905184,28398905185], the positive integer availability bracket
+[34078686221,34078686222], and the positive equal shifts bracket
+[12877558,12877559], all at the same scale. The old #2896 comparison
+bracket is [-24439986471667,-24439986471666]. Coupling only first
+moments leaves [-24079264058951,-24079264058950]. Using only the signed
+restriction gives [16844732080562,16844732080563].
+
+The new comparator passes on both cuts for every real X>=2^182299.
+For every real X>=2^404540 the new proof additionally certifies
+strictly more than 86.8% witness support within 8 mod 60 on both cuts.
+The old #2896 comparison needed X>=2^720822 while its support-only
+onset was already 2^404540. Quarter-offset tests check the actual
+integer floors for each cut. Neighbor failures delimit the fixed
+sufficient certificates. The global s=65 result and the pointwise
+A303656 question remain distinct.
+
+Immutable inputs and replay scope
+
+All 74 files of the #2901 source directory match the pinned Git
+blobs and its SHA-256 manifest. Its canonical producer replay
+matched ROOT_REPLAY.txt byte for byte. The independent calculation
+uses pinned earlier primitive kernels, scores, and analytic allowances.
+The new signed rows, first-moment coupling, availability arithmetic,
+and adjacent tests were reconstructed independently. Fifteen directed
+integer enclosures match the producer transcript exactly.
+
+#2901 manifest SHA-256
+2593d38a71e2f49ae88d6a5baab0c5f89f7a627c96a4c6488f2a42d55c280884
+#2901 PROOF.md SHA-256
+f056d554a4cf566b7d6a17acb428877fe567e13dfe5daea1b9877d026336299b
+#2901 verifier signed_endpoint_verify.py SHA-256
+b15ca49a5dd3bdb771c95d9140ce8e54f45f59175f01c4730a48b90074ab24d1
+#2901 verifier output SHA-256
+cc59660e663a2d3c847c2c3c641fb1622e177ef3411164374a6d9d106d3f5dad
+#2896 embedded manifest SHA-256
+316f6a9b0de8e25f93884d01bd0f6ea5458d62d8fd29afbb9590367500b4223e
+Independent scratch verifier wave370-input/independent.py SHA-256
+33f692edb49786139bb2995a00db27176ad4fd63a4ea2b5a2f36660f19014fe6
+
+Local replay entry from the workspace
+python3 -IB wave370-input/independent.py "$PWD/wave364-input" "$PWD/wave370-input"
+
+Plain-text delta only. No native scan, archive publication, CI
+change, or GitHub write.
