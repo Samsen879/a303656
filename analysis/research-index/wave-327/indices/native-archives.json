@@ -1,0 +1,27 @@
+{
+  "2527": {
+    "name": "D13_fixed_U_bridge_deep_phase.zip",
+    "sha256": "8bcf4cb647329f2cadfa266b4a67be93f4b553b88bc7ae519f5e4c7897959e28",
+    "entries": {
+      "PROOF.md": "c1cb417f39b575b4c49ab6133d32fba46a35e57ab30ac31c34964f4c72a2bc36",
+      "README.md": "b674d0a41d33ad91d52e7613f78cc413caf903d195988508ba5fb5893bf0f892",
+      "SHA256SUMS": "bfb6123f14fc3712d5ac56a676f195a085ed0edc178f2e01ff28470af0b73cf5",
+      "axes.json": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88",
+      "bridge_case.json": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6",
+      "deep.json": "ed05f57c0c4af9f6122b461fbeb69a38302a606af347665091ba6eae9a88671a",
+      "verify_bridge_deep_phase.py": "d9189e1758867f1c97f613a377f1628782e8255e9e88d68ab57590ec956c0147"
+    }
+  },
+  "2532": {
+    "name": "D13_fixed_U_bridge_shallow_support.zip",
+    "sha256": "e945a28b48d4d03b30ab639a7484b75581682cab548b3ad5d9142a5b65f1a804",
+    "entries": {
+      "PROOF.md": "8c1a6ae3e546dc42b1db1a729e9e48a5953869ee7b98ea8b9a54d4a89b05ffb5",
+      "README.md": "82760bd046b32bcab7500977788cccb1f38ca6bf63161a389728cca5ea519109",
+      "SHA256SUMS": "60adb5cb5243cd7adf56d9e6ddab28f6f51bf1b83916033f1251665ad7c79293",
+      "axes.json": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88",
+      "bridge_case.json": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6",
+      "verify_shallow_support.py": "619d90e81dcbe15774671b2f2e8ed85969ad7968cda0f0d7a7b11f6b50ddb13d"
+    }
+  }
+}

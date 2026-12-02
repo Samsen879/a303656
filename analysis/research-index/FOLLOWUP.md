@@ -1,5 +1,7 @@
 # 发布时增补
 
+Wave 327 independently verifies the general factor-one convolution and both original-window scalars in #2529, #2527's two deep residue classes in one full fixed-U channel, #2532's separate shallow countercontrols, and #2531's original-center label budget in the gcd=29 stratum. This does not establish a pointwise resolution or close general shallow phases. See [the audit](wave-327/README.md).
+
 Wave 326 independently verifies the corrected 9/8 proof and 14.2057755979009377% safe whole-window cap at X ≥ 2^(2^30) in #2526, its #2525 and #2522 antecedents, and the genuine #2524 annulus combined with #2521. The newest #2529 factor-one and #2527 deep phase are separate later results. See [the audit](wave-326/README.md).
 
 Wave 325 independently checks #2519 at unchanged real onset, #2521's initially closed divisor-free interval and separate four-candidate cap, and #2520's two actual order-221 exclusions. Scoped to individual certificates. Stronger #2522, #2524 and #2525 are queued separately. See [the audit](wave-325/README.md).
