@@ -84,7 +84,7 @@ Run from the unpacked directory with Lean 4.28.0 on PATH, or supply the
 known binary directly.
 
 ```sh
-LEAN=/tmp/h91-norm-lean.IDANvPff/lean-4.28.0-linux/bin/lean bash replay.sh
+bash replay.sh
 ```
 
 The script checks source digests, compiles in a fresh temporary directory,
