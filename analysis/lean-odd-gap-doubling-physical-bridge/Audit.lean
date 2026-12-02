@@ -1,0 +1,33 @@
+import Controls
+
+#print axioms EvenNorm.Pair.double_norm
+#print axioms OddGapBridge.odd_norm_mod_four
+#print axioms OddGapBridge.doubled_point_even
+#print axioms OddGapBridge.doubled_point_even_of_odd_gap
+#print axioms OddGapBridge.doubled_integer_even
+#print axioms OddGapBridge.doubled_mod3
+#print axioms OddGapBridge.doubled_mod6
+#print axioms OddGapBridge.doubled_window
+#print axioms OddGapBridge.Occurrence.double_slots
+#print axioms OddGapBridge.Occurrence.half_slots
+#print axioms OddGapBridge.Occurrence.double_valid
+#print axioms OddGapBridge.Occurrence.whole_even
+#print axioms OddGapBridge.Occurrence.half_valid
+#print axioms OddGapBridge.Occurrence.half_double
+#print axioms OddGapBridge.Occurrence.double_half
+#print axioms OddGapBridge.forward
+#print axioms OddGapBridge.inverse
+#print axioms OddGapBridge.inverse_forward
+#print axioms OddGapBridge.forward_inverse
+#print axioms OddGapBridge.Controls.scan_mem
+#print axioms OddGapBridge.Controls.nativeShifts
+#print axioms OddGapBridge.Controls.nativeEnd
+#print axioms OddGapBridge.Controls.nativeHalfEnd
+#print axioms OddGapBridge.Controls.nativeSameCut
+#print axioms OddGapBridge.Controls.halfRows_exhaustive
+#print axioms OddGapBridge.Controls.wholeRows_exhaustive
+#print axioms OddGapBridge.Controls.nativeOccurrenceMaps
+#print axioms OddGapBridge.Controls.nativeAddresses
+#print axioms OddGapBridge.Controls.nativeProfiles
+#print axioms OddGapBridge.Controls.nativeZeroLabels
+#print axioms OddGapBridge.Controls.evenGapOddPoint
