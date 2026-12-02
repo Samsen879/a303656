@@ -11426,6 +11426,46 @@
           "wave-279"
         ]
       }
+    },
+    {
+      "wave": 319,
+      "manifest": "wave-319/manifest.json",
+      "source_map": "wave-319/indices/antecedent-pins.json",
+      "verified": [
+        {
+          "pr": 2497,
+          "head": "4dd12dc9239c8381bb9f3cba937588c7b59abaeb",
+          "scope": "Both genus-five (3,5) incidence types and genus-four triple pole only, at this audited head"
+        },
+        {
+          "pr": 2500,
+          "head": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+          "scope": "Exact fixed-d paired zero mode only"
+        },
+        {
+          "pr": 2499,
+          "head": "1740be5f81c5ea919a38d8b7611e7f93dc769c1f",
+          "scope": "D13 oriented unit norm 13-adic map, no global companion asserted"
+        }
+      ],
+      "release_side_followups": {
+        "2497": [
+          2482,
+          2479
+        ],
+        "2499": [
+          2496,
+          2493,
+          2489,
+          2477
+        ],
+        "2500": [
+          2495,
+          2491,
+          2430,
+          2461
+        ]
+      }
     }
   ]
 }

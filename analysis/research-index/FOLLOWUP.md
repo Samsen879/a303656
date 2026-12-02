@@ -1,5 +1,7 @@
 # 发布时增补
 
+**Wave 319.** Independently verifies #2497 degree-(3,5) genus-five and genus-four triple poles, #2500 exact native closed-strip zero modes on specified paired rays, and #2499 oriented unit-norm 13-adic graph (independent precision 13^8). No isolated, all-angle, Boolean or global-integer claim. See the [sealed evidence](wave-319/README.md).
+
 **Wave 318.** Independent replay of #2494 (L=1/256, 286.711967409575 ppm safe) and #2490 (L=11/1024, 246.986385225694 ppm safe), both full integer windows and complete moduli. Independently certifies #2492 relative-direction J1/J13 unit slices, not full all-top. The restored UTF-8 heads match the decoded original artifacts. See the [sealed evidence](wave-318/README.md).
 
 **Wave 317.** Independent native-prime-order audit of #2487 (L=1; 224.617400530436 ppm safe), and GMP replay of two spectral slices and 177 selected H91 anchors in #2488. Original audited heads are pinned; current standalone heads restore runnable UTF-8, and #2487 additionally passes the fallback driver path. No whole-stock, all-top or pointwise claim. See the [sealed evidence](wave-317/README.md).
