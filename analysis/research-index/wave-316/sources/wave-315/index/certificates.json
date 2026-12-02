@@ -1,0 +1,154 @@
+{
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "heads": {
+    "2481": "cb97c0bcad5ef1eb648716b5a598ddcf295d48dd",
+    "2482": "061d6fa9b7daa7d2c044ad7f30ebdeddadfd8775"
+  },
+  "probability_scale": 1000000000000000000,
+  "tail_scale": 1000000000000000000000000,
+  "exponent_unit": 1125899906842624,
+  "denominator": "floor(2X)-floor(X)",
+  "moment_order": [
+    "safe K42<2/3",
+    "physical K42<277/1000"
+  ],
+  "full_reference_modulus": "lcm(q_Z,L_3(H3),L_5(H5))",
+  "whole_window": {
+    "604": {
+      "Z": 235392245367308288,
+      "H3": 12250000,
+      "H5": 3240000,
+      "directed_tail": [
+        9564071723,
+        9565409937
+      ],
+      "paid_tail": 9565409938,
+      "direct_signed": [
+        304836763,
+        196502086
+      ],
+      "payment": [
+        2827259910,
+        2438816993
+      ],
+      "safe": 224204412266320,
+      "physical": 224204023823403,
+      "lattice_slack_strict_lower": 2168792254022,
+      "tags": [
+        1814,
+        753,
+        692
+      ],
+      "retained_depths": {
+        "5": 24,
+        "17": 14
+      }
+    }
+  },
+  "prior_joint": {
+    "1500": {
+      "Z": 558446353793941504,
+      "H3": 210250000,
+      "H5": 100000000,
+      "directed_tail": [
+        2618270991,
+        2612014328
+      ],
+      "paid_tail": 2618270992,
+      "low_signed": [
+        171936356,
+        110832437
+      ],
+      "payment": [
+        1227585872,
+        995235079
+      ],
+      "safe": 224202812592282,
+      "physical": 224202580241489
+    },
+    "1550": {
+      "Z": 576460752303423488,
+      "H3": 210250000,
+      "H5": 100000000,
+      "directed_tail": [
+        2558731505,
+        2552608255
+      ],
+      "paid_tail": 2558731506,
+      "low_signed": [
+        168463456,
+        108593754
+      ],
+      "payment": [
+        1200915841,
+        972785859
+      ],
+      "safe": 224202785922251,
+      "physical": 224202557792269
+    },
+    "1650": {
+      "Z": 621496748577128448,
+      "H3": 156250000,
+      "H5": 90250000,
+      "directed_tail": [
+        2537128996,
+        2530939346
+      ],
+      "paid_tail": 2537128997,
+      "low_signed": [
+        162065902,
+        104469797
+      ],
+      "payment": [
+        1162234900,
+        941955283
+      ],
+      "safe": 224202747241310,
+      "physical": 224202526961693
+    },
+    "1700": {
+      "Z": 612489549322387456,
+      "H3": 306250000,
+      "H5": 156250000,
+      "directed_tail": [
+        2214451434,
+        2209333824
+      ],
+      "paid_tail": 2214451435,
+      "low_signed": [
+        159062551,
+        102533793
+      ],
+      "payment": [
+        1107717624,
+        890979119
+      ],
+      "safe": 224202692724034,
+      "physical": 224202475985529
+    }
+  },
+  "603_architecture": {
+    "requirements": [
+      "log Z>40",
+      "Q contains full q_Z",
+      "Q<sqrt(X) at onset"
+    ],
+    "strict_excess_lower": 64985604126676
+  },
+  "H91": {
+    "new_excluded": "genus five for literal (3,4) square and nonsquare K",
+    "combined_excluded": [
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "open": [
+      "isolated rational points"
+    ]
+  }
+}

@@ -1,5 +1,7 @@
 # 发布时增补
 
+**Wave 316.** Independent complete-window audits of #2485 and #2486 for all real X, retaining the literal floor denominator, both full moduli and both directed tails. At L=2: 224.426685865578 ppm safe; at L=93: 224.211827790019 ppm safe. Later onsets keep tighter caps. See the [sealed evidence](wave-316/README.md).
+
 **Wave 315.** Exact replay of #2481: full integer windows from L=604, with separate conservative and physical moments; L=603 fails only under the held architecture. Independent genus-five audit #2482 and prior #2479 exclude the (3,4) function-identity family, not isolated rational w1. See the [sealed evidence](wave-315/README.md).
 
 **Wave 314** ([sealed replay](wave-314/README.md)): independent #2478 verifies all four exact effective points and real integer-window denominator. #2479 excludes (3,3) and the genus-four (3,4) identity. Wave 315 independently seals #2481 and #2482; separately verified earlier #2485 and #2486 are queued for Wave 316.
