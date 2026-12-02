@@ -1,0 +1,29 @@
+{
+  "source_commit": "896956bbf1075da08bfb6fada2eab87cee6bb840",
+  "tail": {
+    "id": "3078",
+    "commit": "896956bbf1075da08bfb6fada2eab87cee6bb840",
+    "receipt_sha256": "a268311ed07af70fe1263221aa5b8984bc0c05c6fa0956c4ad147d347242d307",
+    "before": 28,
+    "after": 26,
+    "retire": [
+      [
+        40801,
+        1
+      ],
+      [
+        74593,
+        1
+      ]
+    ]
+  },
+  "max_keys": 2,
+  "max_stock_tests": 30000,
+  "baseline_primes": [
+    29,
+    53,
+    43,
+    59
+  ],
+  "trial_prime": 67
+}
