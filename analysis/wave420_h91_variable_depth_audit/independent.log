@@ -1,0 +1,49 @@
+Rebuilt 3257 frozen primes, 103 active rows and all 221 absolute first lifts
+Raw-row depth two 880606035919 880606034165 1761212070084 signed recursion stats {0: 1723431, 1: 3198289, 2: 558563, 3: 289972}
+Branch splits {2: 221, 3: 81, 4: 4} stops (negative depth denotes singleton) {-4: 7, -3: 28, 3: 112, 4: 70, 5: 4}
+Established shells count physical sites / reports 85771 85771
+In-window overlaps shell and depth-one failure / shell and stopped singleton 9126 0
+Stopped singleton -896847556503 [(30671, 3)] literal positive depths [(30671, (3, 6313))] remains in uncertainty True
+Stopped singleton -831920695398 [(29879, 3)] literal positive depths [(6163, (1, 3008)), (29879, (3, 3755))] remains in uncertainty False
+Stopped singleton -822989624089 [(3547, 4)] literal positive depths [(3547, (4, 2525))] remains in uncertainty True
+Stopped singleton -730939737396 [(38971, 3)] literal positive depths [(38971, (3, 8431))] remains in uncertainty True
+Stopped singleton -682218432308 [(49603, 3)] literal positive depths [(49603, (3, 11209))] remains in uncertainty True
+Stopped singleton -610990239351 [(45307, 3)] literal positive depths [(45307, (3, 36351))] remains in uncertainty True
+Stopped singleton -513823405143 [(24203, 3)] literal positive depths [(24203, (3, 18145))] remains in uncertainty True
+Stopped singleton -470745976080 [(23159, 3)] literal positive depths [(23159, (3, 12613))] remains in uncertainty True
+Stopped singleton -449441776004 [(29879, 3)] literal positive depths [(29879, (3, 29213))] remains in uncertainty True
+Stopped singleton -404656113984 [(40283, 3)] literal positive depths [(40283, (3, 40158))] remains in uncertainty True
+Stopped singleton -354971920228 [(17483, 3)] literal positive depths [(17483, (3, 3421))] remains in uncertainty True
+Stopped singleton -334286176457 [(1439, 4)] literal positive depths [(1439, (4, 1405))] remains in uncertainty True
+Stopped singleton -318292094202 [(63823, 3)] literal positive depths [(839, (1, 731)), (63823, (3, 44950))] remains in uncertainty False
+Stopped singleton -299591391636 [(49603, 3)] literal positive depths [(49603, (3, 3639))] remains in uncertainty True
+Stopped singleton -250911654147 [(52067, 3)] literal positive depths [(3547, (1, 1923)), (52067, (3, 5611))] remains in uncertainty False
+Stopped singleton -138718352017 [(42403, 3)] literal positive depths [(42403, (3, 26634))] remains in uncertainty True
+Stopped singleton -130929511456 [(30671, 3)] literal positive depths [(30671, (3, 10867))] remains in uncertainty True
+Stopped singleton -90965766336 [(28579, 3)] literal positive depths [(28579, (3, 18221))] remains in uncertainty True
+Stopped singleton -66701081202 [(40759, 3)] literal positive depths [(40759, (3, 2400))] remains in uncertainty True
+Stopped singleton -46071038469 [(51683, 3)] literal positive depths [(51683, (3, 9213))] remains in uncertainty True
+Stopped singleton 57988850541 [(1439, 4)] literal positive depths [(1439, (4, 1103))] remains in uncertainty True
+Stopped singleton 144537441803 [(17483, 3)] literal positive depths [(17483, (3, 5686))] remains in uncertainty True
+Stopped singleton 242780509456 [(30347, 3)] literal positive depths [(30347, (3, 20523))] remains in uncertainty True
+Stopped singleton 279178241567 [(2203, 4)] literal positive depths [(2203, (4, 832))] remains in uncertainty True
+Stopped singleton 296570960484 [(31531, 3)] literal positive depths [(31531, (3, 1651))] remains in uncertainty True
+Stopped singleton 330329327569 [(32003, 3)] literal positive depths [(32003, (3, 27406))] remains in uncertainty True
+Stopped singleton 503455065476 [(1523, 4)] literal positive depths [(1523, (4, 316))] remains in uncertainty True
+Stopped singleton 541459360418 [(43543, 3)] literal positive depths [(29243, (1, 18192)), (43543, (3, 34923))] remains in uncertainty False
+Stopped singleton 603838264712 [(15959, 3)] literal positive depths [(15959, (3, 8573))] remains in uncertainty True
+Stopped singleton 610371749861 [(1523, 4)] literal positive depths [(1523, (4, 799))] remains in uncertainty True
+Stopped singleton 618712056135 [(15959, 3)] literal positive depths [(15959, (3, 14412))] remains in uncertainty True
+Stopped singleton 687095193745 [(28087, 3)] literal positive depths [(1523, (1, 922)), (28087, (3, 14413))] remains in uncertainty False
+Stopped singleton 794845040356 [(18947, 3)] literal positive depths [(18947, (3, 7525))] remains in uncertainty True
+Stopped singleton 804584977082 [(1439, 4)] literal positive depths [(1439, (4, 1418))] remains in uncertainty True
+Stopped singleton 833206767526 [(35363, 3)] literal positive depths [(35363, (3, 32415))] remains in uncertainty True
+Literal negative and nonnegative counts 880605997603 880605995813
+Signed controls -334286176457 {1439: (4, 1405)} 603838264712 {15959: (3, 8573)} mirror valuation 0
+Separate true overlap control -24216941466781337 p,q 823 839 all positive depths {823: (3, 239), 839: (3, 411)}
+Signed inclusive boundary -1000000000000 optimistic 0 literal 0 values {839: (1, 34)}
+Signed inclusive boundary 0 optimistic 1 literal 1 values {}
+Signed inclusive boundary 1000000000000 optimistic 0 literal 0 values {3547: (1, 2035), 6163: (1, 945)}
+depth two 1761212070084 settled odd 76645 unresolved 30
+interval 1761211993409 1761211993439 exact 1761211993416
+PASS: independent frozen-row wide finite literal parity
