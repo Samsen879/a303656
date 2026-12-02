@@ -1,1 +1,42 @@
-aW1wb3J0IHJlCmltcG9ydCBzeXMKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpwID0gUGF0aChzeXMuYXJndlsxXSkKc3JjID0gcC5yZWFkX3RleHQoKQpzcmMsIG4gPSByZS5zdWJuKAogICAgciIyOlwoNVwqMlwqXCo0NywzNjAwLDIzMDAsW1xzXFNdKj82MjExNjMwMTA5NjY2XCksIiwKICAgICIxOigyKio0OCwzOTAwLDIzMDAsMTE2OTgwODYyMjY2OSwoMTE2OTgwODYyMjY2OCwxMTY3NDA2NTczMjE3KSwiCiAgICAiKDE2NDc5NTMxNzExLDEwNjIzMDc5MzcyKSwoNDE1ODE1NTI0MDI2LDQwMTM3NTczOTM1NSksMTcwMDAwMDAwMDAwMDApLCIsCiAgICBzcmMsCikKYXNzZXJ0IG4gPT0gMQpmb3Igb2xkLCBuZXcsIGNvdW50IGluICgKICAgICgiMzQ8emw8enU8MzUiLCIzMzx6bDx6dTwzNCIsMSksCiAgICAoIlo+PTMqKjMxIGFuZCAyKio0OTw9WjwyKio1MCIsIlo9PTIqKjQ4IGFuZCBaPj00MDAwMCIsMSksCiAgICAoIigyLTM0KStGKDg5LDM3NSkqMzQiLCIoMi0zMykrRig4OSwzNzUpKjMzIiwxKSwKICAgICgiICAgIGFzc2VydCBGKDk5OTksMTAwMDApKjMqKjMxLTIqKjQ5KnUyPjIyMyoxMCoqMTJcbiIsIiIsMSksCiAgICAoIiAgICBwNDkscDUwPTIqKjQ5LDIqKjUwXG4iCiAgICAgIiAgICBhc3NlcnQgRihwNTAtWiwyKS1GKHA1MCtaLDg0MCozNCktSz4xNCoxMCoqMTNcbiIsIiIsMSksCiAgICAoIjM3KioyLDkqMioqNTAiLCIzNyoqMiw5KjIqKjQ5IiwxKSwKICAgICgiMjQwLDIqKjUwIiwiMjQwLDIqKjQ5IiwxKSwKICAgICgiICAgIGVsLGVyLGVyaGk9NDkqbDIsemwsenVcbiIKICAgICAiICAgIGVycj0oRigzLDIpL2VsKioyK0YoMSwyKS9lcioqMisxL2VsLTEvZXJoaSkvODQwXG4iCiAgICAgIiAgICBhc3NlcnQgZXJyPEYoNCwxMDAwMDApIiwiICAgIGFzc2VydCBLLyhaKnpsKTxGKDQ3LDUwMCkiLDEpLAogICAgKCIoKDUsMjEsKDMsKSksKDE3LDEyLCgzLDUpKSkiLCIoKDUsMjAsKDMsKSksKDE3LDExLCgzLDUpKSkiLDEpLAogICAgKCJORVdUQUlMPXsyOig2Mzk4MzMxMzcwOTQsNjM4NDE5NTIyMzI4KSwxNTAwOiIsCiAgICAgIk5FV1RBSUw9ezE6KDExNjk4MDg2MjI2NjgsMTE2NzQwNjU3MzIxNyksMTUwMDoiLDEpLAogICAgKCJORVdQQVk9ezI6KDIyNTEwMDg1OTE2OCwyMTUzMzkwNDg4MjEpLDE1MDA6IiwKICAgICAiTkVXUEFZPXsxOig0MTU4MTU1MjQwMjYsNDAxMzc1NzM5MzU1KSwxNTAwOiIsMSksCiAgICAoImxuKHp1Lyg0OSpsMikpWzFdLzIrZXJyK0svKFoqemwpIiwiSy8oWip6bCkiLDEpLAogICAgKCJjPj0yKio1MCIsImM+PTIqKjQ5IiwyKSwKICAgICgiWiA+PSAzKiozMSIsIlogPj0gNDAwMDAiLDEpLAogICAgKCJaPj0zKiozMSIsIlo+PTQwMDAwIiwxKSwKICAgICgicmFuZ2UoNDEsOTkpIiwicmFuZ2UoNDEsOTcpIiwyKSwKKToKICAgIGFzc2VydCBzcmMuY291bnQob2xkKSA9PSBjb3VudCwgb2xkCiAgICBzcmMgPSBzcmMucmVwbGFjZShvbGQsbmV3KQpzcmMsIG4gPSByZS5zdWJuKHInc3RyXChST09UXCksXHMqIjIiLFxzKiJqb2ludCInLCAnc3RyKFJPT1QpLCIxIiwiam9pbnQiJywgc3JjKQphc3NlcnQgbiA9PSAxCnN5cy5hcmd2ID0gc3lzLmFyZ3ZbMTpdCmV4ZWMoY29tcGlsZShzcmMsc3RyKHApLCJleGVjIikseyJfX25hbWVfXyI6ImF1ZGl0In0pCg==
+import re
+import sys
+from pathlib import Path
+
+p = Path(sys.argv[1])
+src = p.read_text()
+src, n = re.subn(
+    r"2:\(5\*2\*\*47,3600,2300,[\s\S]*?6211630109666\),",
+    "1:(2**48,3900,2300,1169808622669,(1169808622668,1167406573217),"
+    "(16479531711,10623079372),(415815524026,401375739355),17000000000000),",
+    src,
+)
+assert n == 1
+for old, new, count in (
+    ("34<zl<zu<35","33<zl<zu<34",1),
+    ("Z>=3**31 and 2**49<=Z<2**50","Z==2**48 and Z>=40000",1),
+    ("(2-34)+F(89,375)*34","(2-33)+F(89,375)*33",1),
+    ("    assert F(9999,10000)*3**31-2**49*u2>223*10**12\n","",1),
+    ("    p49,p50=2**49,2**50\n"
+     "    assert F(p50-Z,2)-F(p50+Z,840*34)-K>14*10**13\n","",1),
+    ("37**2,9*2**50","37**2,9*2**49",1),
+    ("240,2**50","240,2**49",1),
+    ("    el,er,erhi=49*l2,zl,zu\n"
+     "    err=(F(3,2)/el**2+F(1,2)/er**2+1/el-1/erhi)/840\n"
+     "    assert err<F(4,100000)","    assert K/(Z*zl)<F(47,500)",1),
+    ("((5,21,(3,)),(17,12,(3,5)))","((5,20,(3,)),(17,11,(3,5)))",1),
+    ("NEWTAIL={2:(639833137094,638419522328),1500:",
+     "NEWTAIL={1:(1169808622668,1167406573217),1500:",1),
+    ("NEWPAY={2:(225100859168,215339048821),1500:",
+     "NEWPAY={1:(415815524026,401375739355),1500:",1),
+    ("ln(zu/(49*l2))[1]/2+err+K/(Z*zl)","K/(Z*zl)",1),
+    ("c>=2**50","c>=2**49",2),
+    ("Z >= 3**31","Z >= 40000",1),
+    ("Z>=3**31","Z>=40000",1),
+    ("range(41,99)","range(41,97)",2),
+):
+    assert src.count(old) == count, old
+    src = src.replace(old,new)
+src, n = re.subn(r'str\(ROOT\),\s*"2",\s*"joint"', 'str(ROOT),"1","joint"', src)
+assert n == 1
+sys.argv = sys.argv[1:]
+exec(compile(src,str(p),"exec"),{"__name__":"audit"})
