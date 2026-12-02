@@ -1,0 +1,164 @@
+[
+  {
+    "pr": 2719,
+    "path": "analysis/d13-fixed-u-cross-phase-compression/PROOF.md",
+    "ref": "c42976d300689c1856d59dd350be30a519c54f29",
+    "sha": "ce27c0d647a302d358207c406014b4dca576c6c5",
+    "sha256": "d9af0058208bc55b994dff6dc6607a7d61282177a95d70f4dee7749421a2c295",
+    "size": 7505,
+    "file": "sources/2719/PROOF.md"
+  },
+  {
+    "pr": 2719,
+    "path": "analysis/d13-fixed-u-cross-phase-compression/README.md",
+    "ref": "c42976d300689c1856d59dd350be30a519c54f29",
+    "sha": "ce5125fafb52f1bf03bd6b583b96ca60fa22688d",
+    "sha256": "07ecd2ea985c79662b62bdae974472b4516cf5ec3a1bb4679e75fa9783376ac6",
+    "size": 1241,
+    "file": "sources/2719/README.md"
+  },
+  {
+    "pr": 2719,
+    "path": "analysis/d13-fixed-u-cross-phase-compression/fast_progression.cpp",
+    "ref": "c42976d300689c1856d59dd350be30a519c54f29",
+    "sha": "c8536c90e91cc83213f985014fb63d0cfa04b825",
+    "sha256": "f882f65610fe05f9fffa3a17b6dcb2bb88fbf1bbe6b1532baf635d117c5a2608",
+    "size": 5607,
+    "file": "sources/2719/fast_progression.cpp"
+  },
+  {
+    "pr": 2723,
+    "path": "analysis/d13-six-rule-subset-products/PROOF.md",
+    "ref": "306a588462100a801f228ba64fd4c118b3957a44",
+    "sha": "c2cbdd1cfc2236cfd5ac7391926bd629b78cfc52",
+    "sha256": "1154c6c027a8cbd41fe8c449d4c6fffd7049ae1386f4399f004134ac6807ee7b",
+    "size": 7554,
+    "file": "sources/2723/PROOF.md"
+  },
+  {
+    "pr": 2723,
+    "path": "analysis/d13-six-rule-subset-products/README.md",
+    "ref": "306a588462100a801f228ba64fd4c118b3957a44",
+    "sha": "2775d2d2d12e4e586c886e5f89f66787c62e010f",
+    "sha256": "a5fe520748aa77e596d528e067d04d2d75a33d4bfbe6b7bff0dd92d186ee3886",
+    "size": 1248,
+    "file": "sources/2723/README.md"
+  },
+  {
+    "pr": 2723,
+    "path": "analysis/d13-six-rule-subset-products/ROOT_REPLAY.txt",
+    "ref": "306a588462100a801f228ba64fd4c118b3957a44",
+    "sha": "cc017f332cefdb5a41b6926f5084ee6d1d70fd20",
+    "sha256": "ca6043cc9190a797682d0f63cdfc6b8b6d68230f5a93e4f1a2d3e862a9f0dc81",
+    "size": 1825,
+    "file": "sources/2723/ROOT_REPLAY.txt"
+  },
+  {
+    "pr": 2723,
+    "path": "analysis/d13-six-rule-subset-products/fast_progression.cpp",
+    "ref": "306a588462100a801f228ba64fd4c118b3957a44",
+    "sha": "c8536c90e91cc83213f985014fb63d0cfa04b825",
+    "sha256": "f882f65610fe05f9fffa3a17b6dcb2bb88fbf1bbe6b1532baf635d117c5a2608",
+    "size": 5607,
+    "file": "sources/2723/fast_progression.cpp"
+  },
+  {
+    "pr": 2723,
+    "path": "analysis/d13-six-rule-subset-products/qp3_band_products_receipt.json",
+    "ref": "306a588462100a801f228ba64fd4c118b3957a44",
+    "sha": "c3341b650335b63f9219798ad1380907779c6442",
+    "sha256": "5f9ce42c3903b7f0d31dd4dc8045c9f2b14e22fd4cbe6c94c26a5c8d670c692d",
+    "size": 20340,
+    "file": "sources/2723/qp3_band_products_receipt.json"
+  },
+  {
+    "pr": 2725,
+    "path": "analysis/ordered-label-anchored-clipping-payment/PROOF.md",
+    "ref": "ec7285fb647db215f294d293898b375bc93462f3",
+    "sha": "e6ae01fa48a3deaa48c00a75a06ac6e979022916",
+    "sha256": "e4b1f7e2e1b6748b7973106626f89d6fbab923ca1645a99dd7aa9dc6f653d9ce",
+    "size": 7329,
+    "file": "sources/2725/PROOF.md"
+  },
+  {
+    "pr": 2725,
+    "path": "analysis/ordered-label-anchored-clipping-payment/README.md",
+    "ref": "ec7285fb647db215f294d293898b375bc93462f3",
+    "sha": "9f8a6d93b68cdcaa98f31138289d2e89e87f11f9",
+    "sha256": "4bd326690ed56fc5dd35ab2945b3ba8486ef9e18c1bd4816e494ac704d7df7e0",
+    "size": 710,
+    "file": "sources/2725/README.md"
+  },
+  {
+    "pr": 2725,
+    "path": "analysis/ordered-label-anchored-clipping-payment/ROOT_REPLAY.txt",
+    "ref": "ec7285fb647db215f294d293898b375bc93462f3",
+    "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+    "file": "sources/2725/ROOT_REPLAY.txt"
+  },
+  {
+    "pr": 2725,
+    "path": "analysis/ordered-label-anchored-clipping-payment/verify.py",
+    "ref": "ec7285fb647db215f294d293898b375bc93462f3",
+    "sha": "4efd33efecf3ce5137992df5dc60962258465605",
+    "sha256": "ca8c198412f4666e561e368a148163ab116bcfd7f57948b70a0231367d7ee9e7",
+    "size": 2559,
+    "file": "sources/2725/verify.py"
+  },
+  {
+    "pr": 2717,
+    "path": "analysis/ordinary-first-witness-moment/PROOF.md",
+    "ref": "5f7969455279d816bf6641ea7e84dd5457ff14df",
+    "sha": "c59a391f5f161adf1c34eabd77e917df98979bda",
+    "sha256": "667b51844142e9e7ff783623be97330e78d84e948faaac726b359f5351a622ad",
+    "size": 8086,
+    "file": "sources/2717/PROOF.md"
+  },
+  {
+    "pr": 2717,
+    "path": "analysis/ordinary-first-witness-moment/ROOT_REPLAY.txt",
+    "ref": "5f7969455279d816bf6641ea7e84dd5457ff14df",
+    "sha": "9d6a3011d399e5364a06ddcda6f4511f6ccc890b",
+    "sha256": "575e1668fb06bf3931241977c6aabf526ab8e1eaa431b9c1ec3d309ef25264c2",
+    "size": 197,
+    "file": "sources/2717/ROOT_REPLAY.txt"
+  },
+  {
+    "pr": 2717,
+    "path": "analysis/ordinary-first-witness-moment/verify.py",
+    "ref": "5f7969455279d816bf6641ea7e84dd5457ff14df",
+    "sha": "f23f84afa465a7291caad387cee9e7d5abe9a51b",
+    "sha256": "47b0b23645d6341f43b0e4e9f1b140bfa848a480b1247e49acd2160c2a9ac54d",
+    "size": 2814,
+    "file": "sources/2717/verify.py"
+  },
+  {
+    "pr": 2716,
+    "path": "analysis/whole-window-retained-coordinate-clipping/PROOF.md",
+    "ref": "107de8a1b35d428b8102c4b747c79633e4a25dbd",
+    "sha": "46b78e46ab3e56cc3b83ab5415bc4962742fd3d0",
+    "sha256": "8ccd76fdec702d70504cfad5a1182788e0e85b031a31b4ed4e883ad810a00afe",
+    "size": 5544,
+    "file": "sources/2716/PROOF.md"
+  },
+  {
+    "pr": 2716,
+    "path": "analysis/whole-window-retained-coordinate-clipping/README.md",
+    "ref": "107de8a1b35d428b8102c4b747c79633e4a25dbd",
+    "sha": "5c5908a7836361270c006287791edb225ef4ef65",
+    "sha256": "06001f37f8d7a0422ce0acffde85b182e677720c405cb79d6b5a0b73e2effa8c",
+    "size": 651,
+    "file": "sources/2716/README.md"
+  },
+  {
+    "pr": 2716,
+    "path": "analysis/whole-window-retained-coordinate-clipping/verify.py",
+    "ref": "107de8a1b35d428b8102c4b747c79633e4a25dbd",
+    "sha": "f1d610f34ee9692d0efb2421f38904fbd6ae6abf",
+    "sha256": "5deacd6289992d5f2912fafde3075b6b4182e39f043bb4f943f968882b90ce78",
+    "size": 1975,
+    "file": "sources/2716/verify.py"
+  }
+]

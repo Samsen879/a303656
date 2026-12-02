@@ -1,5 +1,14 @@
 # 发布时增补
 
+## Wave 344 | independent replays
+
+- #2765: wide nonsingular mod-3 ordinary pair correlation; no all-gap aggregate.
+- #2766: all 18 paired clips and four signed window folds independently matched, partial-run resume controls retained.
+- #2767: the degree-one envelope cannot pay the frozen residual; primitive 4p mode and native controls reproduced; no cap change.
+
+[Audit and replay](wave-344/README.md) · [Dependencies](followup-dependencies-344.json)
+
+
 ## Wave 343 | independent replays
 
 - #2757: j=12 complete signed native phase; both independent ledger folds match all three output hashes.

@@ -12119,6 +12119,33 @@
           "kind": "formal-canonical-parity-transfer"
         }
       ]
+    },
+    {
+      "wave": 344,
+      "manifest": "wave-344/manifest.json",
+      "source_map": "wave-344/indices/new-antecedent-pins.json",
+      "verified": [
+        2765,
+        2766,
+        2767
+      ],
+      "release_side_followups": [
+        {
+          "from": 2765,
+          "to": 2763,
+          "kind": "wide-nonsingular-determinant-correlation"
+        },
+        {
+          "from": 2766,
+          "to": 2764,
+          "kind": "native-j11-resumable-closure"
+        },
+        {
+          "from": 2767,
+          "to": 2761,
+          "kind": "signed-degree-one-projection-obstruction"
+        }
+      ]
     }
   ]
 }
