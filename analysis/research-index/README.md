@@ -1,5 +1,7 @@
 # A303656 Codex 审计索引
 
+Wave 336: independently replayed the full weighted raw square with exact endpoints and denominator (#2637); clean Lean rational iff and oriented power-of-31 integer upgrade with the true mirrored countercontrol (#2632, #2640).
+
 Wave 335: independent exact earlier whole-window band and conductor-transfer replays (#2623, #2625), preserving original supports, two physical endpoints and literal denominator, plus clean Lean kernel odd-valuation and p=199 first-lift certificate (#2627), including deliberate invalid witness.
 
 Wave 334: replayed the all-real weighted AP onset with literal endpoints and denominator (#2609), the marked rational-offset veto and joint grid (#2610), and the full serial fixed-U D=13 phase-47 certificate (#2612). The full serial success is separate from the killed partial parallel run.
