@@ -1,0 +1,130 @@
+A303656 independent theorem index | Wave 378
+
+#2941 verified at 4d05f77d773019b366e55716d08aa0b2c35b90e3.
+Public root tree 7a806b0b71abf31a8f88c879f8fa40172a6da401.
+Proof subtree 045283d21e5e856ac2ba04d57ee30c6c732f3718 at
+analysis/class8-common-order-onset-50772. All 12 ordinary Git blobs matched.
+The direct #2938 input is bf9ad05576b1070702067fb7384946058225e968,
+subtree 8b9fa7d91d0ae1ddeffc36b2590485b5248de88a. Its sole change from
+a14188946ab9277871b73c39d3215bb6617b7c5a is the README link to the exact
+#2933 path analysis/class8-signed-parity-comparator-onset-116355 at
+e7b7ee868cf39c9e11a409b7293096ff95d4d521. All 18 pinned files read back.
+The stronger later #2927 proof is ac9e5ca4edab075dba711b151858ebb687bda690.
+
+Both literal cuts pass the strict weighted-versus-finite-unweighted
+comparison for every real X >= 2^50772, with strictly more than
+89.00191780% represented inside 8 mod 60 in each cut. The thresholds
+2^55669, 2^116355 and 2^182299 retain the independently stronger floors
+89.08913625%, 89.51562092% and 89.74272762% respectively. These are
+finite guarantees for this residue class. The global s=65 result is
+separate. The adjacent failure has only the scope of this certificate.
+
+Common-order transport
+
+For each modulus r, stripping its 3-primary factor gives a common
+order ell = ord_(r/3^v3(r))(3) in both directions. Fixing either label
+leaves a congruence on the other label's positive c-interval in each
+eligible d-row. At most width/ell+1 solutions occur in that row,
+including the possible single nonunit head. Thus for a block with
+source parity p and target parity q the same nonnegative collision
+matrix has row cap f_x*(N_q/(N*ell)+D_q/N) and column cap
+f_y*(N_p/(N*ell)+D_p/N). Here the f's are original good-tag masses
+normalized by the actual eligible total N. Each unequal pair can
+carry its literal integer availability in [0,1]. For
+a = 1/8+11/B, masses are at most a and N_p/N,N_q/N <= 4a.
+The row-count term is at most 1/(2C)+1/(2CD) <= 1/B using N >= CD,
+C >= 3B/5 and D >= 2B/5 for B >= 40. Both marginal caps are therefore
+4a^2/ell+a/B.
+
+For each ordered block I built the actual signed kernel at its original
+marks. Only its adverse part L enters the tail invoice. The packed
+prefix keeps both signs. For a matrix with both marginal caps c_*,
+divide by c_*. The common sum of row and column deficits permits
+completion to a doubly stochastic matrix by their normalized outer
+product, with the zero-deficit case already complete. Since L is
+nonnegative the completed objective majorizes the original objective.
+Its maximum is the maximal permutation cost. I also independently
+enumerated all 24 permutations per block and verified an exact dual
+with nonnegative potentials from simple paths. This covered 64
+original ordered blocks and their 64 compulsory-mask versions.
+Example for type (0,0,0), in order 00, 01, 10, 11, the mixed costs
+are enclosed by [16205488388127209,16205488388127210],
+[21684157890269617,21684157890269618], the same interval, and zero,
+in units of 10^-18. The ordered synthetic costs 8 and 17 require
+25 in total, while doubling the first direction would pay only 16.
+
+The compulsory modulus mask uses actual positive heads and a joint
+cycle of the two phase conditions. It leaves every matching maximum
+equal to its unmasked value. The exact extra saving is zero. The
+limiting common-order savings are [4978027660343,4978027660344]
+for the mixed charge and [18250229176562,18250229176563] for the
+unweighted charge in units of 10^-18. Subtracting the entire new
+finite charge at B=32768 leaves positive uniform gains of at least
+4758922720202 and 17218910573080 in those units. The nonnegative
+multiplier max(0,1-r_*^2) preserves this comparison throughout the
+inherited higher bridge. An independent calculation also checked its
+higher boundary values through 2^21. The inherited first moments,
+signed r=1 prefix, transient costs, coarse harmonic and far charges,
+repeat terms and direct weighted support charge are retained.
+
+Exact comparison and support enclosures, units of 10^-18
+
+B=50771, full comparison        [-790162380,-790162379]
+B=50772, full comparison        [335957302,335957303]
+B=50772, previous comparison    [-4999239474354,-4999239474353]
+B=50772, only mixed improvement  [-3940638126,-3940638125]
+B=50772, unmasked improvement   [335957302,335957303]
+B=50772, support floor           [890019178056779141,890019178056779142]
+B=50772, above 89.00191780%       [56779141,56779142]
+B=55669, previous comparison    [144469166,144469167]
+B=55669, full comparison        [4997821898355,4997821898356]
+
+The old signs at 55668/55669 were also recovered. At the new pass
+boundary the complete mixed raw linear term is
+[47629592815079,47629592815080] in these units, including the r>1
+part [47569050920624,47569050920625]. The support floor uses the
+inherited direct lower bound at the new start and the stronger
+previous bridge from 55669 onward.
+
+Original endpoint census
+
+Use (0,floor(X)] and (floor(X),floor(2X)] with each cut's own width
+U-L, original labels and B=floor(log2 U). The class denominator is
+floor((U-8)/60)-floor((L-8)/60). For M=2^50772 and J=(M-16)/60,
+the exact widths at X=M-1/4, M and M+3/4 are (M-1,M), (M,M) and
+(M,M+1), all with census (J+1,J). At X=M+18 it is (J+1,J+1).
+For the first cut X=M-9 and M-8 give counts J and J+1. At the
+native fixture X=723/4 the widths are 180 and 181, the original
+eligible label counts are 19 and 23, and each class census is 3.
+Direct enumeration checked both marginals and exact availability in
+80 native ordered matrices, both mixed signs, the two shift-28 tags
+28 and 52, and preperiod shift 6/tag 86. The large-scale counts were
+computed by exact integer formulas.
+
+Replay and scope
+
+Cold assembly verified 132 file digests, then reproduced every byte
+of the 17,780-byte public transcript. The separate standard-library
+checker matched 40 directed enclosures exactly and derived its new
+matching costs without importing the #2941 implementation. Its frozen
+numeric imports are the audited Wave 377 and prior projected-order
+ledgers. From the workspace root the local independent invocation is
+python3 -IB -u wave378-input/independent.py wave364-input wave370-input
+with the pinned upstream assembly and Wave 377 inputs present.
+
+SHA256 #2941 assembled manifest
+bcfc48b12b26dfac48b7d13a2f3711585696730b1537222a170af23f714b6ee8
+SHA256 #2941 public and regenerated transcript
+04f342dfd0f23f43d566eca0b8a8a19d67574411eb55db5002e7b6d6b39dc4e8
+SHA256 #2941 common_order.py
+ad9260dcf0d2eda0e2a5bafa2e1cdc996d7e40bd747b87b8fe0ff80cd1d92542
+SHA256 #2938 assembled manifest
+43fa37538afdb6849c5747eac02593eb812b308fc3544ca4ec1dfdeff2bcf3c0
+SHA256 independent checker
+cdc8a362a3c4554a545a1ef7e7257cd9e59f66198ba867a59bd70898095b7760
+SHA256 independent receipt
+5e7c08e2b7cdaf84342c1cc8bb312e935b77752a5e6b5679820e3877f1609e20
+
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d. Priorities #367,
+#356, #693 and #765-774 retain their existing scopes. Wave 363 remains
+held. This delta leaves #787 and its privacy gate untouched.
