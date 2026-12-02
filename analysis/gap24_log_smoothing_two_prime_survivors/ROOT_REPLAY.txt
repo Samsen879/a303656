@@ -1,0 +1,11 @@
+phase 73: a=221, b=1; true CRT path, resultant 24 and literal endpoints
+phase 73: a=13, b=17; true CRT path, resultant 24 and literal endpoints
+phase 73: a=17, b=13; true CRT path, resultant 24 and literal endpoints
+phase 73: a=1, b=221; true CRT path, resultant 24 and literal endpoints
+phase 181: a=221, b=1; true CRT path, resultant 24 and literal endpoints
+phase 181: a=13, b=17; true CRT path, resultant 24 and literal endpoints
+phase 181: a=17, b=13; true CRT path, resultant 24 and literal endpoints
+phase 181: a=1, b=221; true CRT path, resultant 24 and literal endpoints
+far completion: both pivot charts, both phases, all four overlap strata, exact signed intervals and extra-digit loss
+far obstruction: genuine full mark beyond XD/16 and same-phase one-prime false positive
+PASS: eight native divisibility paths, two-prime harmonic signs and exact far controls
