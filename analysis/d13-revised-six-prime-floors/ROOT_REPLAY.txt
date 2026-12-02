@@ -1,0 +1,34 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+archived reduced block 29 identity passed (1013 bits)
+archived reduced block 30 identity passed (1351 bits)
+archived reduced block 31 identity passed (3635 bits)
+archived reduced block 32 identity passed (3557 bits)
+archived reduced block 33 identity passed (4074 bits)
+archived reduced block 35 identity passed (21879 bits)
+pinned byte-exact native extraction passed
+29: first=4230241921 count=392333 last=5190670657 first_uncovered=5190673105
+30: first=4230241777 count=351035 last=5190670801 first_uncovered=5190673537
+31: first=4230245729 count=185842 last=5190672017 first_uncovered=5190677185
+32: first=4230246817 count=130777 last=5190665761 first_uncovered=5190673105
+33: first=4230247249 count=117011 last=5190665329 first_uncovered=5190673537
+Block 31 complete
+Block 32 complete
+Block 30 complete
+Block 29 complete
+Block 33 complete
+'D13PrimeFloor.power_chunk_sound' depends on axioms: [propext, Quot.sound]
+'D13PrimeFloor.power_cover_sound' depends on axioms: [propext, Quot.sound]
+'D13PrimeFloor.floor_of_power_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.floor29_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.floor30_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.floor31_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.floor32_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.floor33_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.block35_revised_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.five_remaining_block_floors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.six_revised_prime_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.original_route_with_inherited_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.original_sign1_geometry' does not depend on any axioms
+'D13PrimeFloor.removed_factor_control' depends on axioms: [propext]
+'D13PrimeFloor.window29_omitted_tail_rejected' depends on axioms: [propext, Quot.sound]
+Lean 4.28.0 kernel replay and 15 declaration axiom checks passed
