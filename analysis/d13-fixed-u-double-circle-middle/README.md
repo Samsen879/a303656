@@ -1,0 +1,1 @@
+解包后运行 `sha256sum -c SHA256SUMS` 和 `python3 -B verify_double_circle_middle.py`。PROOF.md 给出两个原生 Gaussian 圆的完备图表、交换中段和剩余整数门。四个冻结输入来自 D13_fixed_U_minus_balance_strip.zip，SHA-256 b5f8a431dd14415b8496074378c0b1290f8357a2598fb4e08e1d2f1107287f6b。原中央 Farey 邻分数在本包直接复算，旧端点包保持未改。
