@@ -1,5 +1,14 @@
 # A303656 最新研究索引
 
+## Wave 349 | independent replays
+
+- #2790: fixed-pair mod-60, both pivot parities at v2=1, mod-8 native negative control.
+- #2791: finite Lean ordered depth expansion, 39 declaration checks, exact fixture 871/121500.
+- #2792: all sixty aggregate directed classes reproduced and support liminf at least 89.58281042% on both original windows, no finite onset.
+
+[Audit and replay](wave-349/README.md) · [Dependencies](followup-dependencies-349.json)
+
+
 ## Wave 348 | independent replays
 
 - #2787: eight original nonempty j10 windows excluded, with complete dual replay and missing-clip control. The historical ledger after this release leaves sixty nonempty, separate from the later batch.

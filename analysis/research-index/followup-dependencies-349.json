@@ -1,0 +1,57 @@
+{
+  "previous": "followup-dependencies-348.json",
+  "not_git_ancestry": true,
+  "verified": [
+    2790,
+    2791,
+    2792
+  ],
+  "release_side_followups": [
+    {
+      "from": 2790,
+      "to": 2784,
+      "kind": "Individual odd-prime CRT determinant proof and finite chart source."
+    },
+    {
+      "from": 2790,
+      "to": 2778,
+      "kind": "Exact norm-halving framework and the odd divided-gap transfer."
+    },
+    {
+      "from": 2791,
+      "to": 2788,
+      "kind": "Finite ordered valuation-factor and divisor convention."
+    },
+    {
+      "from": 2792,
+      "to": 2790,
+      "kind": "Fixed unequal-pair mod-60 main coefficient and uniform cut error."
+    },
+    {
+      "from": 2792,
+      "to": 2788,
+      "kind": "Positive joint odd valuation expansion and previous support comparator."
+    },
+    {
+      "from": 2792,
+      "to": 2776,
+      "kind": "Unchanged order arithmetic and directed mod-3 caps."
+    },
+    {
+      "from": 2792,
+      "to": 2778,
+      "kind": "Directed mod-6 caps."
+    },
+    {
+      "from": 2792,
+      "to": 2780,
+      "kind": "Unchanged finite mod-60 first profile and prior allocation input."
+    },
+    {
+      "from": 2792,
+      "to": 2743,
+      "kind": "High-order absolute envelope and convergence."
+    }
+  ],
+  "all_edges": "wave-349/index/followup-dependencies-349.json"
+}
