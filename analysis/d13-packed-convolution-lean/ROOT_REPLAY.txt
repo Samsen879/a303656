@@ -1,0 +1,36 @@
+Controls.lean: OK
+PackedConvolution.lean: OK
+WordSlots.lean: OK
+README.md: OK
+lean-toolchain: OK
+replay.sh: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'PackedConvolution.length_convolve' depends on axioms: [propext, Quot.sound]
+'PackedConvolution.pack_add' depends on axioms: [propext, Quot.sound]
+'PackedConvolution.pack_scale' depends on axioms: [propext]
+'PackedConvolution.pack_convolve' depends on axioms: [propext, Quot.sound]
+'PackedConvolution.coeff_convolve' depends on axioms: [propext, Quot.sound]
+'PackedConvolution.diagonal_comm' depends on axioms: [propext, Quot.sound]
+'PackedConvolution.diagonal_bound' depends on axioms: [propext, Quot.sound]
+'PackedConvolution.digit_pack' depends on axioms: [propext]
+'PackedConvolution.convolution_digits' depends on axioms: [propext, Quot.sound]
+'PackedConvolution.digit_convolution' depends on axioms: [propext, Quot.sound]
+'PackedConvolution.bitLength_bound' depends on axioms: [propext]
+'PackedConvolution.shift_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackedConvolution.slot_bits_cover' depends on axioms: [propext, Quot.sound]
+'PackedConvolution.engine_width_safe' depends on axioms: [propext, Quot.sound]
+'PackedConvolution.engine_digit' depends on axioms: [propext, Quot.sound]
+'PackedConvolution.pack_append' depends on axioms: [propext]
+'PackedConvolution.pack_bound' depends on axioms: [propext, Quot.sound]
+'PackedConvolution.pack_drop' depends on axioms: [propext]
+'PackedConvolution.pack_take' depends on axioms: [propext, Quot.sound]
+'PackedConvolution.engine_buffer_capacity' depends on axioms: [propext, Quot.sound]
+'PackedConvolution.pack_word_slots' depends on axioms: [propext]
+'PackedConvolution.pack_word_slice' depends on axioms: [propext, Quot.sound]
+'PackedConvolution.engine_buffer_mod' depends on axioms: [propext, Quot.sound]
+'PackedConvolutionControls.composite_width' does not depend on any axioms
+'PackedConvolutionControls.composite_ordinary' does not depend on any axioms
+'PackedConvolutionControls.composite_word_slice' depends on axioms: [propext, Quot.sound]
+'PackedConvolutionControls.composite_reduced_outputs' does not depend on any axioms
+'PackedConvolutionControls.insufficient_one_word' does not depend on any axioms
+Cold replay passed. Audited 28 declarations.
