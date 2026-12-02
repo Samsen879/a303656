@@ -1,1 +1,581 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFeGFjdCB0d28td2hvbGUtZmFjdG9yIEQxMyBoZWlnaHQgYW5kIENSVCBleGNsdXNpb24gZnJvbSA0MjYyMzgzNS4iIiIKZnJvbSBhc3QgaW1wb3J0IGxpdGVyYWxfZXZhbApmcm9tIGJpc2VjdCBpbXBvcnQgYmlzZWN0X2xlZnQsIGJpc2VjdF9yaWdodApmcm9tIGNvbGxlY3Rpb25zIGltcG9ydCBDb3VudGVyLCBkZWZhdWx0ZGljdApmcm9tIGZ1bmN0b29scyBpbXBvcnQgY2FjaGUKZnJvbSBoYXNobGliIGltcG9ydCBzaGEyNTYKZnJvbSBpdGVydG9vbHMgaW1wb3J0IGNvbWJpbmF0aW9ucywgcHJvZHVjdApmcm9tIG1hdGggaW1wb3J0IGdjZCwgaXNxcnQsIHByb2QKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZyb20gcnVucHkgaW1wb3J0IHJ1bl9wYXRoCmltcG9ydCBzeXMKZnJvbSB0aW1lIGltcG9ydCBwZXJmX2NvdW50ZXIKCnJvb3QgPSBQYXRoKHN5cy5hcmd2WzFdKSBpZiBsZW4oc3lzLmFyZ3YpPjEgZWxzZSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50CnBpbnM9ewogICAgImF4ZXMuanNvbiI6IjlmZGRkNjMyY2M5YTlhMWYxNGU4ZDFiYmQ4OWQ2NTY5ZmFlYWEwNThhODhjYmJkODhkYzIzZGFhMjA3MzNiODgiLAogICAgInZlcmlmeV9heGVzLnB5IjoiZjMwOTNhYjg1NGU5NTVhYThiZDE1ZDZlODRmNjJlNGQ2NTM2ZWZiNDdkMDM5N2ZlZjRmZmI2ZGU1ODY5YjM2NCIsCiAgICAiY29tcGFjdF9zdG9jay50eHQiOiI1YzcyMjY3ODUwZDQyZjBiNTNiYjExYmRjNjg2ZWE1YjJmZGRmNzAyZDVlM2MyNmE3YTliMzBjZmY2NjllYWY2IiwKICAgICJjb21wYWN0X29yaWdpbl9jZXJ0aWZpY2F0ZS5weSI6IjVmYjc4OWZhMzEwMTAzMmFhZTA5NWUzMzcyNzNlOGZkOWIxN2E5NmQ1ODg5M2UwZTg2Yzk2MTcwNWMzOGQxNWQifQpmb3Igayx2IGluIHBpbnMuaXRlbXMoKToKICAgIGFzc2VydCBzaGEyNTYoKHJvb3QvaykucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKT09dgpzcmM9cnVuX3BhdGgoc3RyKHJvb3QvInZlcmlmeV9heGVzLnB5IikpCkIsQyxBLFMsRSxGLEk9W3NyY1trXSBmb3IgayBpbiAiQiBDIEEgUyBFIEYgSSIuc3BsaXQoKV0KYXRvbXM9cnVuX3BhdGgoc3RyKHJvb3QvImNvbXBhY3Rfb3JpZ2luX2NlcnRpZmljYXRlLnB5IikpWyJhdG9tcyJdClAsUT1GWy0yOl0KYXNzZXJ0IGxlbihhdG9tcyk9PTE2OCBhbmQgMTYqMTMqNzMqUCpRKkMqcHJvZChxKipjIGZvciBxLGMgaW4gYXRvbXMpPT1BCmFzc2VydCBhbGwoZ2NkKGYsZyk9PTEgZm9yIGksKGYsYykgaW4gZW51bWVyYXRlKGF0b21zKSBmb3IgZyxiIGluIGF0b21zWzppXSkKbT0yMjYxMApWPWlzcXJ0KDIqQipCKzI1KQpIPTI2KihWLUIpCnN0b2NrPVsoaW50KHEsMTYpLGNhcCkgZm9yIHEsY2FwIGluIGxpdGVyYWxfZXZhbCgocm9vdC8iY29tcGFjdF9zdG9jay50eHQiKS5yZWFkX3RleHQoKSldCmFzc2VydCBDKnByb2QocSoqYyBmb3IgcSxjIGluIHN0b2NrKT09UwpkZWYgY29tcChpLHBhcnQpOgogICAgej0xCiAgICBmb3IgcSxjIGluIHBhcnQ6CiAgICAgICAgaSxlPWRpdm1vZChpLGMrMSkKICAgICAgICB6Kj1xKiplCiAgICBhc3NlcnQgbm90IGkKICAgIHJldHVybiB6CmQ9Y29tcCg1ODczNjQsc3RvY2tbOjE5XSkqY29tcCgxMzkyMTgsc3RvY2tbMTk6XSkKdCxyZW09ZGl2bW9kKFMsZCkKYXNzZXJ0IG5vdCByZW0gYW5kIGQlMwpXPTU1MDEKbWVudT1hdG9tc1s6NDRdCmV4dHJhPWF0b21zWzQ0OjQ4XQpmcmVlPXByb2QocSoqYyBmb3IgcSxjIGluIG1lbnUpCmV4dD1wcm9kKHEqKmMgZm9yIHEsYyBpbiBleHRyYSkKcmVmPWludChzcmNbImF4ZXMiXVswXVsiYV9oZXgiXSwxNikKcGl2b3Q9MTYqMTMqNzMqUCpRCm9mPXJlZi8vZ2NkKHJlZixwaXZvdCpmcmVlKQpyZixyZW09ZGl2bW9kKEEvL0MscGl2b3QqZnJlZSpvZikKYXNzZXJ0IG5vdCByZW0KYmFzZT1yZi8vZ2NkKHJmLGV4dCkKYXNzZXJ0IGV4dHJhPT1bKDU0MTYzLDEpLCg2MTU2MSwxKSwoNjg0NzcsMSksKDc4MDMxLDEpXQphc3NlcnQgKEEvL0MpJShiYXNlKnBpdm90KmZyZWUqZXh0KT09MAoKZSxtYXNrLGksaixrPTEsMTEsNTczMjUyMCw0MDI0NDgzLDIyNTcwCnI9cHJvZChxIGZvciBqLChxLF8pIGluIGVudW1lcmF0ZShleHRyYSkgaWYgKG1hc2s+PmopJjEpCmE9YmFzZSooMTMqMio3MyoqZSpQKlEpKnIqY29tcChpLG1lbnVbOjIyXSkqY29tcChqLG1lbnVbMjI6XSkqMyoqawpiLHJlbT1kaXZtb2QoQSxhKQphc3NlcnQgbm90IHJlbQpMMCxSMD1iLTEzKmEsdC0xMypkCngscng9ZGl2bW9kKDMqTDArMipSMCwyNikKeSxyeT1kaXZtb2QoMypSMC0yKkwwLDI2KQpVPUIrMiooeCp4K3kqeSkKYXNzZXJ0IHJ4PT1yeT09MCBhbmQgVSUyKiozMj09NDI2MjM4MzUKYXNzZXJ0IHNoYTI1Nihmb3JtYXQoVSwieCIpLmVuY29kZSgpKS5oZXhkaWdlc3QoKT09IjY1MjY2OWIzZTg5YzFkMDk3OTk2YWNhNjZjMGUzMmY5ZWYxMWI2YTk1ZjdiNTg0YzVmNTI0N2MyMTZjNTA4YTQiCmRlZiBiYW5kKEQsYnVkZ2V0KToKICAgIGo9aXNxcnQoYnVkZ2V0KQogICAgdz1qKmorNTIqRAogICAgcT1pc3FydCh3KQogICAgcmV0dXJuIChxKyhxKnE8dyktaisyNSkvLzI2LChxK2opLy8yNgpoMD1ILSgxMypkLXQpKioyCkwsUj1iYW5kKEEsaDApCkxhbGwsUmFsbD1iYW5kKEEsSCkKYXNzZXJ0ICgxMyphLWIpKioyPkggYW5kIGE8TGFsbDw9TDxSPD1SYWxsCgoKYXNzZXJ0IChVJTY0LFUlMyk9PSgyNywyKSBhbmQgKFUlUCxVJVEsVSVXKT09KDEsUS0xLFctMSkKYXNzZXJ0IDI2KlU9PTE2OSooYSphK2QqZCkrYipiK3QqdApkZWYgbXVsKHgseSxyLHMpOgogICAgcmV0dXJuIDIqKHgqci15KnMpLDIqKHgqcyt5KnIpCmdwPW11bCh4LHkseCszKmErMipkLHktMiphKzMqZCkKZ3E9bXVsKHgrMyphLHktMiphLHgrMipkLHkrMypkKQphc3NlcnQgc3VtKHYqdiBmb3IgdiBpbiBncCk9PVUqVS1CKkIgYW5kIHN1bSh2KnYgZm9yIHYgaW4gZ3EpPT1VKlUtQypDCmFzc2VydCB0dXBsZShyLXMgZm9yIHMsciBpbiB6aXAoZ3AsZ3EpKT09KDI0KmEqZCwxMCphKmQpCnJvd3M9W10KZm9yIGoscCBpbiBlbnVtZXJhdGUoRiwxKToKICAgIHJyPVsocG93KFUsMixwKnApLXBvdygzLGUscCpwKSklKHAqcCkgZm9yIGUgaW4gRV0KICAgIGlmIGFsbChyIGFuZCAociVwPT0wKT09Ym9vbCgoaSZqKS5iaXRfY291bnQoKSUyKSBmb3IgaSxyIGluIGVudW1lcmF0ZShyciwxKSk6CiAgICAgICAgcm93cy5hcHBlbmQocCkKYXNzZXJ0IHJvd3M9PVtXLFAsUV0gYW5kIGFsbChwb3coVSwyLHApIT1wb3coMyxlLHApIGZvciBlLHAgaW4gcHJvZHVjdChFLEkpKQphc3NlcnQgWzEwKio5KnovL2EgZm9yIHogaW4gKExhbGwsTCxSLFJhbGwpXT09WwogICAgMTg0ODE4Mzk3MDk2MTc5NjAsMTg0OTc5MTA3MjM5MDUyMzgsNjIwMjk1MzQyNDY1NDc1ODYsNjIwODM0NzI0NjYyNjg3OTBdCmFzc2VydCBzaGEyNTYoZiJ7TDp4fTp7Ujp4fSIuZW5jb2RlKCkpLmhleGRpZ2VzdCgpPT0iNWIwYWU3ZWE3ZjRjOGQ0ZjBjMjY5ZWE3ZGE3MTRjNjFkMGFhZDdkMmY1M2ViMDIyNjBjNTVhZDIyNTc5NzQ4YyIKYXNzZXJ0ICgxMyphLWIpKioyKjEwKio2Ly9IPT02OTI1MjcyOTIwNTkzOTQxMzgzMjAKYXNzZXJ0IGFsbChBJXA9PTAgYW5kIEElcCoqMiBhbmQgUyVwIGZvciBwIGluIChQLFEpKQphc3NlcnQgQSVXIGFuZCBTJVcgYW5kIChBJi1BKT09MTYgYW5kIEElMTM9PTAgYW5kIEElMTY5IGFuZCBTJTEzCnByaW50KCJPUklHSU5fQ09OVFJPTCIsVSUyKiozMix0dXBsZShyb3dzKSwoVSU2NCxVJTMpLCI0MiBpbmVydCBhbmQgYm90aCBzaWduZWQgbm9ybXMiLCJoZWlnaHQiLEI8VTw9VixmbHVzaD1UcnVlKQoKZGVmIHNxcnRtb2QoeCxwKToKICAgIHglPXAKICAgIGlmIHg9PTA6cmV0dXJuICgwLCkKICAgIGlmIHBvdyh4LChwLTEpLy8yLHApIT0xOnJldHVybiAoKQogICAgcSxzPXAtMSwwCiAgICB3aGlsZSBxJTI9PTA6CiAgICAgICAgcS8vPTIKICAgICAgICBzKz0xCiAgICB6PTIKICAgIHdoaWxlIHBvdyh6LChwLTEpLy8yLHApIT1wLTE6eis9MQogICAgYyxyLHQ9cG93KHoscSxwKSxwb3coeCwocSsxKS8vMixwKSxwb3coeCxxLHApCiAgICB3aGlsZSB0IT0xOgogICAgICAgIGksdz0wLHQKICAgICAgICB3aGlsZSB3IT0xOgogICAgICAgICAgICBpKz0xCiAgICAgICAgICAgIHc9dyp3JXAKICAgICAgICBnPXBvdyhjLDE8PChzLWktMSkscCkKICAgICAgICByLGM9cipnJXAsZypnJXAKICAgICAgICB0LHM9dCpjJXAsaQogICAgYXNzZXJ0IHIqciVwPT14CiAgICByZXR1cm4gdHVwbGUoc29ydGVkKChyLHAtcikpKQpmb3IgaixwIGluICgoNCxXKSwoNixQKSwoNyxRKSk6CiAgICBhc3NlcnQgYWxsKChwb3coMyxlLHApPT0xKT09Ym9vbCgoaSZqKS5iaXRfY291bnQoKSUyKSBmb3IgaSxlIGluIGVudW1lcmF0ZShFLDEpKQpUQVJHRVRTPShQLFEsVykKSj17cDpGLmluZGV4KHApKzEgZm9yIHAgaW4gVEFSR0VUU30KZGVmIHNoYShkYXRhKToKICAgIHJldHVybiBzaGEyNTYocmVwcihkYXRhKS5lbmNvZGUoKSkuaGV4ZGlnZXN0KCkKZGVmIGZlYXNpYmxlX2xpZnRzKHUsdixwKToKICAgICMgTWFwIG5vbnplcm8gcmF3IGQgcmVzaWR1ZXMgdG8gdGhlaXIgc2lnbiBhbmQgZXhjbHVkZWQgc2Vjb25kIGRpZ2l0cy4KICAgIHM9UyVwCiAgICBtcD0oMTY5KnUqdSt2KnYpJXAKICAgIHE9cCpwCiAgICBtcT0oMTY5KnUqdSt2KnYpJXEKICAgIHBvd2Vycz1bcG93KDMsZSxxKSBmb3IgZSBpbiBFXQogICAgcm9vdHM9e30KICAgIGZvciBzaWduIGluICgxLC0xKToKICAgICAgICBoPSgyNipzaWduLW1wKSVwCiAgICAgICAgZm9yIGRpc2MgaW4gc3FydG1vZChoKmgtNjc2KnMqcyxwKToKICAgICAgICAgICAgZm9yIHIgaW4gc3FydG1vZCgoaCtkaXNjKSpwb3coMzM4LC0xLHApLHApOgogICAgICAgICAgICAgICAgYXNzZXJ0IHIgYW5kIChtcCsxNjkqcipyKyhzKnBvdyhyLC0xLHApKSoqMiklcD09MjYqc2lnbiVwCiAgICAgICAgICAgICAgICB1MD0obXErMTY5KnIqcisoUyVxKnBvdyhyLC0xLHEpKSoqMikqcG93KDI2LC0xLHEpJXEKICAgICAgICAgICAgICAgIGRlcml2YXRpdmU9KDIqKDE2OSpyLXMqcypwb3cociwtMyxwKSkqcG93KDI2LC0xLHApKSVwCiAgICAgICAgICAgICAgICBzbG9wZT0yKnUwKmRlcml2YXRpdmUlcAogICAgICAgICAgICAgICAgZGlmZnM9Wyh1MCp1MC1lKSVxIGZvciBpLGUgaW4gZW51bWVyYXRlKHBvd2VycywxKQogICAgICAgICAgICAgICAgICAgICAgIGlmIChpJkpbcF0pLmJpdF9jb3VudCgpJTJdCiAgICAgICAgICAgICAgICBhc3NlcnQgYWxsKHglcD09MCBmb3IgeCBpbiBkaWZmcykgYW5kIGxlbihkaWZmcyk9PTQKICAgICAgICAgICAgICAgIGlmIHNsb3BlOgogICAgICAgICAgICAgICAgICAgIGJhZD10dXBsZShzb3J0ZWQoey0oeC8vcCkqcG93KHNsb3BlLC0xLHApJXAgZm9yIHggaW4gZGlmZnN9KSkKICAgICAgICAgICAgICAgIGVsaWYgYW55KHg9PTAgZm9yIHggaW4gZGlmZnMpOgogICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgICAgIGJhZD0oKQogICAgICAgICAgICAgICAgcm9vdHNbcl09c2lnbixiYWQKICAgIHJldHVybiByb290cwoKZGVmIGluZXJ0X3ByZWZpeCh1LHYscCk6CiAgICBzdj1TJXAKICAgIG0wPSgxNjkqdSp1K3YqdiklcAogICAgcGFpcnM9Wyh4LHN2KnBvdyh4LC0xLHApJXApIGZvciB4IGluIHJhbmdlKDEscCldCiAgICBpZiBzdj09MDoKICAgICAgICBwYWlycy5leHRlbmQoKDAseSkgZm9yIHkgaW4gcmFuZ2UocCkpCiAgICBiYWQ9e3BvdygzLGUscCkgZm9yIGUgaW4gRX0KICAgIHJldHVybiB0dXBsZShzb3J0ZWQoe3ggZm9yIHgseSBpbiBwYWlycyBpZgogICAgICAgKCgobTArMTY5KngqeCt5KnkpKnBvdygyNiwtMSxwKSkqKjIpJXAgbm90IGluIGJhZH0pKQoKQGNhY2hlCmRlZiBwb3dlcjMoayk6CiAgICByZXR1cm4gMyoqawoKYWNvcmUscmVtPWRpdm1vZChhLHBvd2VyMygyMjU3MCkpCmFzc2VydCBub3QgcmVtIGFuZCBhY29yZSUzCmRlZiBleGFjdF9lKHYscCk6CiAgICBlPTAKICAgIHdoaWxlIHYlcD09MDoKICAgICAgICBlKz0xCiAgICAgICAgdi8vPXAKICAgIHJldHVybiBlCmFzc2VydCBhbGwoZXhhY3RfZShhLHApPT0xIGZvciBwIGluICgyLDEzLDczLFAsUSkpCnBvd2Vycz1bZXhhY3RfZShhY29yZSxmKSBmb3IgZixjIGluIGF0b21zXQphc3NlcnQgYWxsKGU8PWMgZm9yIGUsKGYsYykgaW4gemlwKHBvd2VycyxhdG9tcykpCmFzc2VydCBhY29yZT09MioxMyo3MypQKlEqcHJvZChmKiplIGZvciBlLChmLGMpIGluIHppcChwb3dlcnMsYXRvbXMpKQphc3NlcnQgYWxsKCgxNjkqcipyKyhTKnBvdyhyLC0xLDEyOCkpKioyKSUxMjg9PTI2IGZvciByIGluIHJhbmdlKDEsMTI4LDIpKQpiY29yZSxyZW09ZGl2bW9kKGIscG93ZXIzKG0tMjI1NzApKQphc3NlcnQgbm90IHJlbSBhbmQgYWNvcmUqYmNvcmU9PUEvL0MKCmRlZiBsb3dlcihjb3JlLGN1dCk6CiAgICBsbyxoaT0xLG0KICAgIHdoaWxlIGxvPGhpOgogICAgICAgIGs9KGxvK2hpKS8vMgogICAgICAgIGlmIGNvcmUqcG93ZXIzKGspPGN1dDogbG89aysxCiAgICAgICAgZWxzZTogaGk9awogICAgcmV0dXJuIGxvCgpkZWYgc3F1YXJlZF9zaGFwZXMoYSxiLHApOgogICAgIyBFYWNoIG5vbnplcm8gc3F1YXJlIHJvb3QgeiByZXRhaW5zIHRoZSBVIHNpZ24gYW5kIHRoZSBmb3JiaWRkZW4gcC1hZGljIGRpZ2l0cy4KICAgIGludjI2PXBvdygyNiwtMSxwKnApCiAgICBxPXAqcAogICAgbXE9KDE2OSooYSVxKSoqMisoYiVxKSoqMiklcQogICAgcz1TJXEKICAgIE09bXElcAogICAgcm9vdHM9e30KICAgIGZvciBlcHMgaW4gKDEsLTEpOgogICAgICAgIHI9KDI2KmVwcy1NKSVwCiAgICAgICAgZm9yIGRpc2MgaW4gc3FydG1vZChyKnItNjc2KnMqcyxwKToKICAgICAgICAgICAgej0ocitkaXNjKSpwb3coMzM4LC0xLHApJXAKICAgICAgICAgICAgaWYgbm90IHogb3IgcG93KHosKHAtMSkvLzIscCkhPTE6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBVMD0obXErMTY5KnorcypzKnBvdyh6LC0xLHEpKSppbnYyNiVxCiAgICAgICAgICAgIGFzc2VydCBVMCVwPT1lcHMlcAogICAgICAgICAgICBzbG9wZT0yKlUwKigxNjktcypzKnBvdyh6LC0yLHApKSppbnYyNiVwCiAgICAgICAgICAgIGRpZmZzPVsoVTAqVTAtcG93KDMsZSxxKSklcSBmb3IgaSxlIGluIGVudW1lcmF0ZShFLDEpCiAgICAgICAgICAgICAgICAgICBpZiAoaSZKW3BdKS5iaXRfY291bnQoKSUyXQogICAgICAgICAgICBhc3NlcnQgbGVuKGRpZmZzKT09NCBhbmQgYWxsKHYlcD09MCBmb3IgdiBpbiBkaWZmcykKICAgICAgICAgICAgaWYgc2xvcGU6CiAgICAgICAgICAgICAgICBiYWQ9dHVwbGUoc29ydGVkKHstKHYvL3ApKnBvdyhzbG9wZSwtMSxwKSVwIGZvciB2IGluIGRpZmZzfSkpCiAgICAgICAgICAgIGVsaWYgMCBpbiBkaWZmczoKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICBiYWQ9KCkKICAgICAgICAgICAgcm9vdHNbel09KGVwcyxiYWQpCiAgICByZXR1cm4gcm9vdHMKCmRlZiBzcXVhcmVfZXhhY3QoZCxwLHNoYXBlcyk6CiAgICB6PWQqZCUocCpwKQogICAgcmV0dXJuIHolcCBpbiBzaGFwZXMgYW5kIHovL3Agbm90IGluIHNoYXBlc1t6JXBdWzFdCgpkZWYgY2hlY2tlZF9zcXVhcmVfc2hhcGVzKHUsdixwKToKICAgIHNxdT1zcXVhcmVkX3NoYXBlcyh1LHYscCkKICAgIHJhdz1mZWFzaWJsZV9saWZ0cyh1JShwKnApLHYlKHAqcCkscCkKICAgIGFzc2VydCBsZW4ocmF3KT09MipsZW4oc3F1KQogICAgYXNzZXJ0IHtyKnIlcDplcHMgZm9yIHIsKGVwcyxiYWQpIGluIHJhdy5pdGVtcygpfT09e3o6ZXBzIGZvciB6LChlcHMsYmFkKSBpbiBzcXUuaXRlbXMoKX0KICAgICMgUHVsbCBiYWNrIGl0cyBleGFjdCBiYWQgZGlnaXRzIHRocm91Z2ggKHIrcCpoKV4yLgogICAgZm9yIHIsKGVwcyxiYWQpIGluIHJhdy5pdGVtcygpOgogICAgICAgIHo9cipyJXAKICAgICAgICBvZmZzZXQ9KHIqci16KS8vcAogICAgICAgIGV4cGVjdGVkPXR1cGxlKHNvcnRlZCgoai1vZmZzZXQpKnBvdygyKnIsLTEscCklcCBmb3IgaiBpbiBzcXVbel1bMV0pKQogICAgICAgIGFzc2VydCBiYWQ9PWV4cGVjdGVkCiAgICByZXR1cm4gc3F1CnNwbGl0PTI5CmYsY2FwPXN0b2NrW3NwbGl0XQpxPTEzMjY4MTcKZyxycj1kaXZtb2QoZixxKQphc3NlcnQgY2FwPT0xIGFuZCBub3QgcnIgYW5kIDE8cTxnIGFuZCBnY2QocSxnKT09MQphc3NlcnQgYWxsKHElaSBmb3IgaSBpbiByYW5nZSgyLGlzcXJ0KHEpKzEpKQphc3NlcnQgc2hhMjU2KGZvcm1hdChmLCJ4IikuZW5jb2RlKCkpLmhleGRpZ2VzdCgpPT0iNTJjY2YyZGI0MTQwZDZkZDQ0NmNiYzMyNTcwYzBlYzU0N2U5OTYxMWYyNWNlZmZmMTExNWZiOTBlNGUyN2EzZSIKYXNzZXJ0IHNoYTI1Nihmb3JtYXQoZywieCIpLmVuY29kZSgpKS5oZXhkaWdlc3QoKT09IjdmYjUwNWY5OWQzYmNjZTE4NjdlNzEzNTRmMDIzYWQxM2E2MjVkMDE5OWZhNTQyYjQzM2UzZTRhZDliMTU3NDYiCmFzc2VydCBTJWY9PTAgYW5kIFMlKGYqZikhPTAKcHJpbnQoIkFVVEhFTlRJQ0FURURfU1BMSVQiLHNwbGl0LChxLGcuYml0X2xlbmd0aCgpKSxzaGEyNTYoZm9ybWF0KGYsIngiKS5lbmNvZGUoKSkuaGV4ZGlnZXN0KCksCiAgICAgIHNoYTI1Nihmb3JtYXQoZywieCIpLmVuY29kZSgpKS5oZXhkaWdlc3QoKSxmbHVzaD1UcnVlKQpsZWZ0X3N0b2NrPXN0b2NrWzoxOV0KcmlnaHRfc3RvY2s9c3RvY2tbMTk6c3BsaXRdK3N0b2NrW3NwbGl0KzE6XQphc3NlcnQgQypmKnByb2QodCoqZSBmb3IgdCxlIGluIGxlZnRfc3RvY2srcmlnaHRfc3RvY2spPT1TCmFzc2VydCBhbGwoZ2NkKHgseSk9PTEgZm9yIGksKHgsYykgaW4gZW51bWVyYXRlKHN0b2NrKSBmb3IgeSxiIGluIHN0b2NrWzppXSkKYXNzZXJ0IGFsbCh4JTMgZm9yIHgsYyBpbiBzdG9jaykKCm1vZHVsaT0oUCxRLDEzKQpEPXByb2QobW9kdWxpKQpjcnQ9W0QvL3AqcG93KEQvL3AsLTEscCkgZm9yIHAgaW4gbW9kdWxpXQphc3NlcnQgZ2NkKFMsRCpXKT09MQpkZWYga2V5KHpwLHpxLHNnbik6CiAgICByZXR1cm4gKGNydFswXSp6cCtjcnRbMV0qenErY3J0WzJdKnNnbiklRApkZWYgc2lnbmVkX3NxdWFyZV9rZXkoZCk6CiAgICByZXR1cm4ga2V5KGQqZCVQLGQqZCVRLGQlMTMpCgpkZWYgcmVwbGF5KHUsdixkZCk6CiAgICB0dCxyZW09ZGl2bW9kKFMsZGQpCiAgICBhc3NlcnQgbm90IHJlbSBhbmQgdSp2PT1BCiAgICBsbSxscD12LTEzKnUsdHQtMTMqZGQKICAgIHh4LHhyPWRpdm1vZCgzKmxtKzIqbHAsMjYpCiAgICB5eSx5cj1kaXZtb2QoMypscC0yKmxtLDI2KQogICAgYXNzZXJ0IHhyPT15cj09MAogICAgVT1CKzIqKHh4Knh4K3l5Knl5KQogICAgYXNzZXJ0IChVJTY0LFUlMyk9PSgyNywyKSBhbmQgMjYqVT09MTY5Kih1KnUrZGQqZGQpK3Yqdit0dCp0dAogICAgZ209bXVsKHh4LHl5LHh4KzMqdSsyKmRkLHl5LTIqdSszKmRkKQogICAgZ3A9bXVsKHh4KzMqdSx5eS0yKnUseHgrMipkZCx5eSszKmRkKQogICAgYXNzZXJ0IHN1bSh6KnogZm9yIHogaW4gZ20pPT1VKlUtQipCCiAgICBhc3NlcnQgc3VtKHoqeiBmb3IgeiBpbiBncCk9PVUqVS1DKkMKICAgIGFzc2VydCB0dXBsZShyLXMgZm9yIHIscyBpbiB6aXAoZ3AsZ20pKT09KDI0KnUqZGQsMTAqdSpkZCkKICAgIHZhbHM9W1UqVS0zKiplIGZvciBlIGluIEVdCiAgICBhc3NlcnQgYWxsKHZhbHVlPjAgZm9yIHZhbHVlIGluIHZhbHMpCiAgICBtYXRyaXg9dHVwbGUodHVwbGUoZXhhY3RfZSh2YWx1ZSxwKSBmb3IgcCBpbiBGKSBmb3IgdmFsdWUgaW4gdmFscykKICAgIG1hcmtlZD10dXBsZShwIGZvciBqLHAgaW4gZW51bWVyYXRlKEYsMSkgaWYgYWxsKAogICAgICAgIHJvd1tqLTFdPT1ib29sKChpJmopLmJpdF9jb3VudCgpJTIpIGZvciBpLHJvdyBpbiBlbnVtZXJhdGUobWF0cml4LDEpKSkKICAgIGZhaWxJPXR1cGxlKChpLHApIGZvciBpLHZhbHVlIGluIGVudW1lcmF0ZSh2YWxzLDEpIGZvciBwIGluIEkgaWYgdmFsdWUlcD09MCkKICAgIGZvciBwIGluIFRBUkdFVFM6CiAgICAgICAgc2g9Y2hlY2tlZF9zcXVhcmVfc2hhcGVzKHUsdixwKQogICAgICAgIGFzc2VydCBzcXVhcmVfZXhhY3QoZGQscCxzaCk9PShwIGluIG1hcmtlZCkKICAgIGFzc2VydCBkZCUxMz09KC0yKlMqcG93KDMqdiwtMSwxMykpJTEzCiAgICByZXR1cm4gVSUyKiozMiwgQjxVPD1WLCBtYXJrZWQsIG1hdHJpeCwgZmFpbEksIHNoYTI1Nihmb3JtYXQoVSwieCIpLmVuY29kZSgpKS5oZXhkaWdlc3QoKQoKZm9yIGF4aXMgaW4gKEEsUyk6CiAgICBsb3csaGlnaD1iYW5kKGF4aXMsSCkKICAgIGFzc2VydCAwPGxvdzw9aGlnaDw0KmxvdwoKZGVmIHByb3Blcl9mYWN0b3JfaW50ZXJ2YWwobG93LGhpZ2gsYmFja2JvbmUsZWxsKToKICAgIGNvbW1vbj1iYWNrYm9uZSpwb3dlcjMoZWxsKQogICAgcmV0dXJuIChsb3crY29tbW9uLTEpLy9jb21tb24saGlnaC8vY29tbW9uCgpxY29udHJvbHM9W10KZm9yIGRhdGEgaW4gc3JjWyJheGVzIl06CiAgICB1PWludChkYXRhWyJhX2hleCJdLDE2KQogICAgZGQ9ZGF0YVsicSJdKnBvd2VyMyhkYXRhWyJlbGwiXSkqcHJvZChzcmNbInBoaV9hdF8zIl0oaikgZm9yIGogaW4gZGF0YVsiSiJdKQogICAgZGMscmVtPWRpdm1vZChkZCxwb3dlcjMoZGF0YVsiZWxsIl0pKQogICAgYXNzZXJ0IG5vdCByZW0gYW5kIGRjJTMKICAgIGZvciBhdG9tLGNhcGFjaXR5IGluIHN0b2NrOgogICAgICAgIHdoaWxlIGRjJWF0b209PTA6CiAgICAgICAgICAgIGRjLy89YXRvbQogICAgICAgICAgICBjYXBhY2l0eS09MQogICAgICAgICAgICBhc3NlcnQgY2FwYWNpdHk+PTAKICAgIGFzc2VydCBkYz09MQogICAgdixyZW09ZGl2bW9kKEEsdSkKICAgIGFzc2VydCBub3QgcmVtCiAgICByPXJlcGxheSh1LHYsZGQpCiAgICBhc3NlcnQgclsxXSBhbmQgclsyXT09RiBhbmQgbm90IHJbNF0KICAgIHFjb250cm9scy5hcHBlbmQoKHJbMF0scls1XSkpCmFzc2VydCBbeFswXSBmb3IgeCBpbiBxY29udHJvbHNdPT1bMTY5NDU3MjYzNSwzMzc3NDQ2MDNdCm9yaWc9cmVwbGF5KGEsYixkKQphc3NlcnQgb3JpZ1swXT09NDI2MjM4MzUgYW5kIG5vdCBvcmlnWzFdIGFuZCBvcmlnWzJdPT0oVyxQLFEpIGFuZCBub3Qgb3JpZ1s0XQphMT1hY29yZSphdG9tc1sxMzldWzBdKnBvd2VyMygyMjQ2MikKYjEscmVtPWRpdm1vZChBLGExKTthc3NlcnQgbm90IHJlbQpkMT1jb21wKDEwMTEzMCxzdG9ja1s6MTldKSpjb21wKDIwNjQ4MCxzdG9ja1sxOTpdKSpwb3dlcjMobSkKaGFyZD1yZXBsYXkoYTEsYjEsZDEpCmFzc2VydCBoYXJkWzBdPT0zNDg2NjY3ODY3IGFuZCBub3QgaGFyZFsxXSBhbmQgaGFyZFsyXT09KFAsUSkgYW5kIG5vdCBoYXJkWzRdCmFzc2VydCB0dXBsZShzaWduZWRfc3F1YXJlX2tleShkMSklcCBmb3IgcCBpbiAoUCxRKSk9PXR1cGxlKHNpZ25lZF9zcXVhcmVfa2V5KC1kMSklcCBmb3IgcCBpbiAoUCxRKSkKYXNzZXJ0IHNpZ25lZF9zcXVhcmVfa2V5KC1kMSklMTMhPXNpZ25lZF9zcXVhcmVfa2V5KGQxKSUxMwpwcmludCgiQ09OVFJPTFMiLHFjb250cm9scyxvcmlnWzozXSxoYXJkWzozXSxzaGEoW29yaWdbM10saGFyZFszXV0pLGZsdXNoPVRydWUpCgoKCmZpeHR1cmVzPVsKICAgICMgTWludXMgYXRvbSwgZGVsdGEsIHBoYXNlLiBQbHVzIHBoYXNlLCBwcm9wZXIgY29tcG9uZW50LCBoYWxmIGluZGljZXMuCiAgICAoKDEsMSwyMjU4NCksMjI2MTAsMCwzMTMwMzAsNTU4OTAsMTE5ODQ0ODA5MSwKICAgICAiYmFkNjg3YWE2OTRkYzllMzljMGM0ZWUyYTViM2ZiZDYwYTgxMmZiNGIzYTg5ZjhmY2U2MDUxM2MyNmNmZjUyNCIpLAogICAgKCg1MCwxLDIyNTc1KSwwLDEsNjA3MTQ5LDcxNjM1LDIxMDQ3MjYyOTksCiAgICAgIjA5NGUzYjcxZGE2NGM0Y2E3NWVjZTE4MzVkY2FkODg1ZjEwMGIzYzkzZDMwMDBkMTNlMjY0ZmIyODEwMDAzNDkiKSwKICAgICgoNTYsMSwyMjU3NCksMCwxLDE3NTgyMiw3MTYyOSwzMTE2NTU0NDU5LAogICAgICIyMjAzZDIyZGM1Y2ZjMjczZmNiNWRkYTYyODBkNTc0NGFkNGQwOWZlZGZlOWMyM2I4ODNiNDE1ZjI3N2JjODU2IildCgoKZGVmIG5vcm0oeik6CiAgICByZXR1cm4gelswXSp6WzBdK3pbMV0qelsxXQoKZGVmIHRyYW5zZm9ybSh3KToKICAgIHgseT13CiAgICByZXR1cm4gKDYqeC00KnksNCp4KzYqeSkKCgpkZWYgZmFjZSh1LGRkKToKICAgIHYsdD1BLy91LFMvL2RkCiAgICBhc3NlcnQgdSp2PT1BIGFuZCBkZCp0PT1TCiAgICB6MSx6Mj12LTEzKnUsdC0xMypkZAogICAgeCxyPWRpdm1vZCgzKnoxKzIqejIsMjYpCiAgICB5LHM9ZGl2bW9kKDMqejItMip6MSwyNikKICAgIGFzc2VydCByPT1zPT0wIGFuZCB0cmFuc2Zvcm0oKHgseSkpPT0oejEsejIpCiAgICByZXR1cm4geCx5CgoKZnJvbSBjb2xsZWN0aW9ucyBpbXBvcnQgQ291bnRlcgpmcm9tIHRpbWUgaW1wb3J0IHBlcmZfY291bnRlcgoKZGVmIGNlaWxfc3FydChuKToKICAgIHE9aXNxcnQobikKICAgIHJldHVybiBxK2ludChxKnEhPW4pCgoKZGVmIGR5YWRpY19zdW1zKEcsbT01MTIpOgogICAgYXNzZXJ0IEElMzI9PTE2IGFuZCBTJTIKICAgIEF2PUEvLzE2CiAgICBtaW51cz1zZXQoKQogICAgZm9yIGggaW4gKDEsMyk6CiAgICAgICAgZm9yIHggaW4gcmFuZ2UoMSxtLDIpOgogICAgICAgICAgICB1PTIqKmgqeAogICAgICAgICAgICB2PTIqKig0LWgpKkF2KnBvdyh4LC0xLG0pJW0KICAgICAgICAgICAgbWludXMuYWRkKCgxMyp1K3YpJW0pCiAgICBwbHVzPXsoMTMqZCtTKnBvdyhkLC0xLG0pKSVtIGZvciBkIGluIHJhbmdlKDEsbSwyKX0KICAgIHNxX21pbnVzPXtxKnElbSBmb3IgcSBpbiBtaW51c30KICAgIHNxX3BsdXM9e3EqcSVtIGZvciBxIGluIHBsdXN9CiAgICByZXR1cm4gKHtxIGZvciBxIGluIG1pbnVzIGlmIChHLXEqcSklbSBpbiBzcV9wbHVzfSwKICAgICAgICAgICAge3EgZm9yIHEgaW4gcGx1cyBpZiAoRy1xKnEpJW0gaW4gc3FfbWludXN9KQoKZGVmIHNxX2dhdGUobixwLHBvd2VyKToKICAgIGlmIG4lcD09MDoKICAgICAgICByZXR1cm4gcG93ZXI9PTEgb3IgbiUocCpwKT09MAogICAgcmV0dXJuIHBvdyhuJXAsKHAtMSkvLzIscCk9PTEKCmRlZiBjcnRfZXh0ZW5kKHdvcmRzLEwscmVzLHApOgogICAgYXNzZXJ0IGdjZChMLHApPT0xCiAgICB6PXBvdyhMLC0xLHApCiAgICBvdXQ9c29ydGVkKHcrTCooKHItdykqeiVwKSBmb3IgdyBpbiB3b3JkcyBmb3IgciBpbiByZXMpCiAgICBhc3NlcnQgbGVuKG91dCk9PWxlbihzZXQob3V0KSk9PWxlbih3b3JkcykqbGVuKHJlcykKICAgIHJldHVybiBvdXQsTCpwCgpkZWYgcm9vdHNfb2Zfc3VtKE4sRCk6CiAgICBkZWx0YT1OKk4tNTIqRAogICAgaWYgZGVsdGE8MDpyZXR1cm4gKCksICJuZWdhdGl2ZSIKICAgIHJyPWlzcXJ0KGRlbHRhKQogICAgaWYgcnIqcnIhPWRlbHRhOnJldHVybiAoKSwgIm5vbnNxdWFyZSIKICAgIG91dD1zZXQoKQogICAgZm9yIHYgaW4gKE4tcnIsTitycik6CiAgICAgICAgcixyZW09ZGl2bW9kKHYsMjYpCiAgICAgICAgaWYgbm90IHJlbSBhbmQgcj4wIGFuZCBEJXI9PTAgYW5kIDEzKnIrRC8vcj09TjoKICAgICAgICAgICAgb3V0LmFkZChyKQogICAgcmV0dXJuIHR1cGxlKHNvcnRlZChvdXQpKSwgImludGVnZXIiIGlmIG91dCBlbHNlICJkaXZpc29yIgoKYXNzZXJ0IFMlMTMgYW5kIFMlMTI4PT0yNQphc3NlcnQgYWxsKCgxNjkqcipyKyhTKnBvdyhyLC0xLDEyOCkpKioyKSUxMjg9PTI2IGZvciByIGluIHJhbmdlKDEsMTI4LDIpKQpOMD1jZWlsX3NxcnQoNTIqUykKYXNzZXJ0IE4wKk4wPj01MipTPihOMC0xKSoqMiBhbmQgTjAqTjAhPTUyKlMKcHJpbWVzPXR1cGxlKHNvcnRlZCh7MywqRiwqSX0pKQphc3NlcnQgMTMgbm90IGluIHByaW1lcyBhbmQgYWxsKHAlMiBhbmQgYWxsKHAlaSBmb3IgaSBpbiByYW5nZSgyLGlzcXJ0KHApKzEpKSBmb3IgcCBpbiBwcmltZXMpCndoZWVsX3A9KDMsNywxMSwxOSkKc2NvcGVzPVtdCmRlcHRoX2xlZGdlcj1bXQpmcm9tIGl0ZXJ0b29scyBpbXBvcnQgY29tYmluYXRpb25zCmNvdmVyX3BhcnRzPVtdCmZvciAoaW5kZXgsYWRlbHRhLGswKSxlbGwscGFydCxpLGosdGFnLGV4cGVjdGVkIGluIGZpeHR1cmVzOgogICAgYWE9YWNvcmUqYXRvbXNbaW5kZXhdWzBdKiphZGVsdGEqcG93ZXIzKGswKQogICAgZGQ9Y29tcChpLGxlZnRfc3RvY2spKmNvbXAoaixyaWdodF9zdG9jaykqKHEsZylbcGFydF0qcG93ZXIzKGVsbCkKICAgIGJiLHR0PUEvL2FhLFMvL2RkCiAgICBhc3NlcnQgYWEqYmI9PUEgYW5kIGRkKnR0PT1TCiAgICB6ej1mYWNlKGFhLGRkKQogICAgVT1CKzIqbm9ybSh6eikKICAgIGN0cmw9cmVwbGF5KGFhLGJiLGRkKQogICAgYXNzZXJ0IGN0cmxbOjNdPT0odGFnLFRydWUsKFEsKSkgYW5kIG5vdCBjdHJsWzRdIGFuZCBjdHJsWzVdPT1leHBlY3RlZAogICAgRz0yNiooVStCKQogICAgSDA9MjYqKFUtQikKICAgIG9sZE49dHQrMTMqZGQKICAgIG9sZE09YmIrMTMqYWEKICAgIGFzc2VydCBvbGROKm9sZE4rb2xkTSpvbGRNPT1HCiAgICBkYSxkcz0oYmItMTMqYWEpKioyLCh0dC0xMypkZCkqKjIKICAgIGFzc2VydCBkYStkcz09SDAgYW5kIG9sZE4qb2xkTi01MipTPT1kcwoKICAgIGRlZiB0cmlwbGVzX21vZChwLHBvd2VyKToKICAgICAgICBtPXAqKnBvd2VyCiAgICAgICAgcmV0dXJuIChwLHBvd2VyLG0sNTIqUyVtLEclbSwoRy01MipBKSVtLE4wJW0pCgogICAgZGVmIGxvY2FsKHRlc3QsZDApOgogICAgICAgIHAscG93ZXIsbSxzLGcsYSxiPXRlc3QKICAgICAgICB0PShiK2QwKSVtCiAgICAgICAgdDI9dCp0JW0KICAgICAgICByZXR1cm4gc3FfZ2F0ZSh0Mi1zLHAscG93ZXIpIGFuZCBzcV9nYXRlKGctdDIscCxwb3dlcikgYW5kIHNxX2dhdGUoYS10MixwLHBvd2VyKQoKICAgIG1pbnVzX3dvcmRzLHBsdXNfd29yZHM9ZHlhZGljX3N1bXMoRykKICAgIHdvcmRzPXNvcnRlZChwbHVzX3dvcmRzKQogICAgYXNzZXJ0IG9sZE0lNTEyIGluIG1pbnVzX3dvcmRzCiAgICBhc3NlcnQgb2xkTiU1MTIgaW4gd29yZHMKICAgIGJhc2Vfd29yZHM9ZnJvemVuc2V0KHdvcmRzKQogICAgbW9kPTUxMgogICAgYmFzZV9zaXplcz1bbGVuKHdvcmRzKV0KICAgIGZvciBwIGluIHdoZWVsX3A6CiAgICAgICAgcmVzPVtyIGZvciByIGluIHJhbmdlKHApIGlmIGxvY2FsKCgqdHJpcGxlc19tb2QocCwxKVs6LTFdLDApLHIpXQogICAgICAgIHdvcmRzLG1vZD1jcnRfZXh0ZW5kKHdvcmRzLG1vZCxyZXMscCkKICAgICAgICBiYXNlX3NpemVzLmFwcGVuZChsZW4od29yZHMpKQogICAgYXNzZXJ0IG9sZE4lbW9kIGluIHdvcmRzCiAgICBvZmZzZXRzPXNvcnRlZCgoci1OMCklbW9kIGZvciByIGluIHdvcmRzKQogICAgdGVzdHM9W3RyaXBsZXNfbW9kKHAsMikgZm9yIHAgaW4gcHJpbWVzXQogICAgeDEzPU4wJTEzCiAgICBhc3NlcnQgKHgxMytvbGROLU4wKSUxMyBhbmQgYWxsKGxvY2FsKHosb2xkTi1OMCkgZm9yIHogaW4gdGVzdHMpCiAgICBzdGFtcD1wZXJmX2NvdW50ZXIoKQogICAgY291bnQ9Q291bnRlcigpCgogICAgIyBBIGZ1bGwgZmlyc3QgcGVyaW9kIG9mIHRoZSBDUlQgcHJvamVjdGlvbiwgb3JkZXJlZCBmcm9tIHRoZSBiYWxhbmNlIGVkZ2UuCgogICAgYmxvY2tzPXsxMzpzdW0oMTw8YyBmb3IgYyxqMCBpbiBlbnVtZXJhdGUob2Zmc2V0cykgaWYgKHgxMytqMCklMTM9PTApfQogICAgZm9yIGNoayBpbiB0ZXN0czoKICAgICAgICBwPWNoa1swXQogICAgICAgIGJsb2Nrc1twXT1zdW0oMTw8YyBmb3IgYyxqMCBpbiBlbnVtZXJhdGUob2Zmc2V0cykgaWYgbm90IGxvY2FsKGNoayxqMCkpCiAgICBjb3Zlcl9wYXJ0cy5hcHBlbmQoKGxlbihvZmZzZXRzKSxibG9ja3MpKQogICAgb2Zmc2V0X2hpdD1Ob25lCiAgICBmb3IgajAgaW4gb2Zmc2V0czoKICAgICAgICBjb3VudFsid2hlZWxfcmVhZHMiXSs9MQogICAgICAgIGlmICh4MTMrajApJTEzPT0wOgogICAgICAgICAgICBjb3VudFsxM10rPTEKICAgICAgICAgICAgY29udGludWUKICAgICAgICBmb3IgY2hrIGluIHRlc3RzOgogICAgICAgICAgICBpZiBub3QgbG9jYWwoY2hrLGowKToKICAgICAgICAgICAgICAgIGNvdW50W2Noa1swXV0rPTEKICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgZWxzZToKICAgICAgICAgICAgb2Zmc2V0X2hpdD1qMAogICAgICAgICAgICBicmVhawoKICAgICMgSW5kZXBlbmRlbnQgY2hlY2sgYnVpbGRzIHRoZSBwcm9qZWN0ZWQgd2hlZWwgYnkgY2xlYXJpbmcgcmVzaWR1ZSBzbGljZXMuCiAgICBiaXRtYXA9Ynl0ZWFycmF5KG1vZCkKICAgIGZvciByIGluIGJhc2Vfd29yZHM6CiAgICAgICAgejA9KHItTjApJTUxMgogICAgICAgIGJpdG1hcFt6MDo6NTEyXT1ieXRlcyhbMV0pKmxlbihyYW5nZSh6MCxtb2QsNTEyKSkKICAgIGZvciBwIGluIHdoZWVsX3A6CiAgICAgICAgY2hlY2s9dHJpcGxlc19tb2QocCwxKQogICAgICAgIGZvciBqIGluIHJhbmdlKHApOgogICAgICAgICAgICBpZiBub3QgbG9jYWwoY2hlY2ssaik6CiAgICAgICAgICAgICAgICBiaXRtYXBbajo6cF09Ynl0ZXMoWzBdKSpsZW4ocmFuZ2Uoaixtb2QscCkpCiAgICBhc3NlcnQgW2ogZm9yIGosdiBpbiBlbnVtZXJhdGUoYml0bWFwKSBpZiB2XT09b2Zmc2V0cwoKICAgIGlmIG9mZnNldF9oaXQgaXMgTm9uZToKICAgICAgICBhc3NlcnQgc3VtKHYgZm9yIGssdiBpbiBjb3VudC5pdGVtcygpIGlmIGshPSJ3aGVlbF9yZWFkcyIpPT1sZW4ob2Zmc2V0cykKICAgICAgICBsYXN0PU4wK21vZC0xCiAgICAgICAgbW9kZXM9KCJlbXB0eSIsImVtcHR5IikKICAgIGVsc2U6CiAgICAgICAgaGl0PU4wK29mZnNldF9oaXQKICAgICAgICBmcD1HLWhpdCpoaXQKICAgICAgICBhYV9yb290cyxhbW9kZT0oKSwgIm5vbnNxdWFyZSIKICAgICAgICBpZiBpc3FydChmcCkqKjI9PWZwOgogICAgICAgICAgICBhYV9yb290cyxhbW9kZT1yb290c19vZl9zdW0oaXNxcnQoZnApLEEpCiAgICAgICAgZGRfcm9vdHMsZG1vZGU9cm9vdHNfb2Zfc3VtKGhpdCxTKQogICAgICAgIGFzc2VydCBub3QgKGFhX3Jvb3RzIGFuZCBkZF9yb290cykKICAgICAgICBsYXN0PWhpdAogICAgICAgIG1vZGVzPShkbW9kZSxhbW9kZSkKICAgIHN0ZXBfdmFsdWU9bGFzdCpsYXN0LTUyKlMKICAgIGFzc2VydCBOMDw9bGFzdDxvbGROIGFuZCAwPHN0ZXBfdmFsdWU8ZHMKICAgIEs9MTw8KDI0NDA0IGlmIHRhZz09MTE5ODQ0ODA5MSBlbHNlIDI0NDAyKQogICAgZmFyZXlfcmlnaHQ9OCpvbGRNKksrMTYqSypLCiAgICBhc3NlcnQgMDxmYXJleV9yaWdodDxkcy1zdGVwX3ZhbHVlPD1kcwogICAgcm93PSh0YWcsYmFzZV9zaXplcyxtb2Qsb2Zmc2V0X2hpdCxkaWN0KGNvdW50KSxzdGVwX3ZhbHVlLmJpdF9sZW5ndGgoKSwKICAgICAgICAgbW9kZXMsc2hhKFtmb3JtYXQoeCwneCcpIGZvciB4IGluIChsYXN0LHN0ZXBfdmFsdWUpXSkpCiAgICBzY29wZXMuYXBwZW5kKHJvdykKICAgIHByaW50KCJQTFVTX0VORFBPSU5UIixyb3cscm91bmQocGVyZl9jb3VudGVyKCktc3RhbXAsMyksZmx1c2g9VHJ1ZSkKCiAgICAjIENvbmRpdGlvbmFsIHBoYXNlLWRlcHRoIGJvdW5kYXJ5LiBFaXRoZXIgdGhlIG1pbnVzIG9yIHRoZSBwbHVzIGlzIHRoZQogICAgIyB1bmlxdWUgaW50ZXJpb3IgYXhpcywgYW5kIG9uIHRoYXQgYXhpcyB0aGUgcG9zaXRpdmUgc3VtIGlzIDAgbW9kIDNeZGVwdGguCiAgICBtPTIyNjEwCiAgICBhc3NlcnQgQSUzKiptPT1TJTMqKm09PTAgYW5kIChBLy8zKiptKSUzIGFuZCAoUy8vMyoqbSklMwogICAgZGVwdGg9bWluKGswLG0tazApCiAgICBoZD0zKipkZXB0aAogICAgcGhhc2VfbW9kPTUxMipoZAogICAgTV9jYXA9aXNxcnQoRy01MipTKQogICAgcXBsdXMsbXA9Y3J0X2V4dGVuZChzb3J0ZWQocGx1c193b3JkcyksNTEyLCgwLCksaGQpCiAgICBxbWludXMsbW09Y3J0X2V4dGVuZChzb3J0ZWQobWludXNfd29yZHMpLDUxMiwoMCwpLGhkKQogICAgYXNzZXJ0IG1wPT1tbT09cGhhc2VfbW9kCiAgICBuZXh0Tj1OMCttaW4oKHItTjApJXBoYXNlX21vZCBmb3IgciBpbiBxcGx1cykKICAgIHByZXZNPU1fY2FwLW1pbigoTV9jYXAtciklcGhhc2VfbW9kIGZvciByIGluIHFtaW51cykKICAgIHdfcGx1cz1uZXh0TipuZXh0Ti01MipTCiAgICB3X21pbnVzPUctNTIqUy1wcmV2TSpwcmV2TQogICAgdz1taW4od19wbHVzLHdfbWludXMpCiAgICBhc3NlcnQgc3RlcF92YWx1ZTx3PGRzIGFuZCBkYT4wIGFuZCBwcmV2TT4wCiAgICBhc3NlcnQgZmFyZXlfcmlnaHQgPCBkcy13CiAgICBhc3NlcnQgbmV4dE4laGQ9PXByZXZNJWhkPT0wCiAgICBhc3NlcnQgbmV4dE4lNTEyIGluIHBsdXNfd29yZHMgYW5kIHByZXZNJTUxMiBpbiBtaW51c193b3JkcwogICAgYXNzZXJ0IGFsbCgobmV4dE4tciklcGhhc2VfbW9kPT0wIG9yIE4wKyhyLU4wKSVwaGFzZV9tb2Q+bmV4dE4gZm9yIHIgaW4gcXBsdXMpCiAgICBhc3NlcnQgYWxsKChwcmV2TS1yKSVwaGFzZV9tb2Q9PTAgb3IgTV9jYXAtKE1fY2FwLXIpJXBoYXNlX21vZDxwcmV2TSBmb3IgciBpbiBxbWludXMpCiAgICBibmQ9W10KICAgIGZvciB3aGljaCBpbiAoInBsdXMiLCJtaW51cyIpOgogICAgICAgIGlmIHdoaWNoPT0icGx1cyI6CiAgICAgICAgICAgIG4yPW5leHROKm5leHROCiAgICAgICAgICAgIG0yPUctbjIKICAgICAgICBlbHNlOgogICAgICAgICAgICBtMj1wcmV2TSpwcmV2TQogICAgICAgICAgICBuMj1HLW0yCiAgICAgICAgcnIsc3M9aXNxcnQobTIpLGlzcXJ0KG4yKQogICAgICAgIG5tPXJyKnJyPT1tMgogICAgICAgIG5wPXNzKnNzPT1uMgogICAgICAgIGFtPXJvb3RzX29mX3N1bShycixBKVsxXSBpZiBubSBlbHNlICJzdW1fbm9uc3F1YXJlIgogICAgICAgIGFwPXJvb3RzX29mX3N1bShzcyxTKVsxXSBpZiBucCBlbHNlICJzdW1fbm9uc3F1YXJlIgogICAgICAgIGFzc2VydCAoYW0sYXApIT0oImludGVnZXIiLCJpbnRlZ2VyIikKICAgICAgICBibmQuYXBwZW5kKCh3aGljaCxhbSxhcCkpCiAgICBkcj0odGFnLGRlcHRoLChuZXh0Ti1OMCkuYml0X2xlbmd0aCgpLChNX2NhcC1wcmV2TSkuYml0X2xlbmd0aCgpLAogICAgICAgIHdfcGx1cy5iaXRfbGVuZ3RoKCksd19taW51cy5iaXRfbGVuZ3RoKCksdy5iaXRfbGVuZ3RoKCksdHVwbGUoYm5kKSwKICAgICAgICBzaGEoW2Zvcm1hdCh4LCd4JykgZm9yIHggaW4gKG5leHROLHByZXZNLHdfcGx1cyx3X21pbnVzKV0pKQogICAgZGVwdGhfbGVkZ2VyLmFwcGVuZChkcikKICAgIHByaW50KCJERVBUSF9FTkRQT0lOVCIsZHIsZmx1c2g9VHJ1ZSkKYXNzZXJ0IGFsbChzWzJdPT0yMjQ3MTY4IGFuZCBzWzNdIGlzIE5vbmUgZm9yIHMgaW4gc2NvcGVzKQphc3NlcnQgc2hhKHNjb3Blcyk9PSI4NmZjOTUzZjFjYzljMDg1MTViMzYxMThlOWVmMWIyZDIxYzg2ZTgyYTBmY2E4NWJlZGI4ZTlhNWNjMTA4NzRmIgphc3NlcnQgc2hhKGRlcHRoX2xlZGdlcik9PSIzZGExNThiNjljMzQwMzJiNmUwNzUwMzA5OTJkNDg4MzFjMzRhYmY5MWEyNWRkMTBmYTIxYzIyOTc5NTNjYjcyIgpwcmludCgiRU5EUE9JTlRfTEVER0VSIixzaGEoc2NvcGVzKSxzaGEoZGVwdGhfbGVkZ2VyKSxmbHVzaD1UcnVlKQoKQ21hc2s9e30Kc2hpZnQ9MApmb3IgbjAsYmxvY2sgaW4gY292ZXJfcGFydHM6CiAgICBmb3IgcCxiaXRzIGluIGJsb2NrLml0ZW1zKCk6Q21hc2tbcF09Q21hc2suZ2V0KHAsMCl8KGJpdHM8PHNoaWZ0KQogICAgc2hpZnQrPW4wCm1hc2tfZnVsbD0oMTw8c2hpZnQpLTEKZm9yIGsgaW4gcmFuZ2UoMSxsZW4oQ21hc2spKzEpOgogICAgYW5zd2Vycz1bXQogICAgZm9yIGtzIGluIGNvbWJpbmF0aW9ucyhzb3J0ZWQoQ21hc2spLGspOgogICAgICAgIGNjPTAKICAgICAgICBmb3IgcCBpbiBrczpjY3w9Q21hc2tbcF0KICAgICAgICBpZiBjYz09bWFza19mdWxsOmFuc3dlcnMuYXBwZW5kKGtzKQogICAgaWYgYW5zd2VyczpicmVhawphc3NlcnQgc2hpZnQ9PTU0NzIgYW5kIGs9PTQgYW5kIGxlbihhbnN3ZXJzKT09NyBhbmQgYW5zd2Vyc1swXT09KDIzLDI5LDMxLDExODEpCnByaW50KCJFTkRQT0lOVF9DT01NT05fQ09WRVIiLHNoaWZ0LGssbGVuKGFuc3dlcnMpLGFuc3dlcnNbOjRdLGZsdXNoPVRydWUpCg==
+#!/usr/bin/env python3
+"""Exact two-whole-factor D13 height and CRT exclusion from 42623835."""
+from ast import literal_eval
+from bisect import bisect_left, bisect_right
+from collections import Counter, defaultdict
+from functools import cache
+from hashlib import sha256
+from itertools import combinations, product
+from math import gcd, isqrt, prod
+from pathlib import Path
+from runpy import run_path
+import sys
+from time import perf_counter
+
+root = Path(sys.argv[1]) if len(sys.argv)>1 else Path(__file__).resolve().parent
+pins={
+    "axes.json":"9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88",
+    "verify_axes.py":"f3093ab854e955aa8bd15d6e84f62e4d6536efb47d0397fef4ffb6de5869b364",
+    "compact_stock.txt":"5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6",
+    "compact_origin_certificate.py":"5fb789fa3101032aae095e337273e8fd9b17a96d58893e0e86c961705c38d15d"}
+for k,v in pins.items():
+    assert sha256((root/k).read_bytes()).hexdigest()==v
+src=run_path(str(root/"verify_axes.py"))
+B,C,A,S,E,F,I=[src[k] for k in "B C A S E F I".split()]
+atoms=run_path(str(root/"compact_origin_certificate.py"))["atoms"]
+P,Q=F[-2:]
+assert len(atoms)==168 and 16*13*73*P*Q*C*prod(q**c for q,c in atoms)==A
+assert all(gcd(f,g)==1 for i,(f,c) in enumerate(atoms) for g,b in atoms[:i])
+m=22610
+V=isqrt(2*B*B+25)
+H=26*(V-B)
+stock=[(int(q,16),cap) for q,cap in literal_eval((root/"compact_stock.txt").read_text())]
+assert C*prod(q**c for q,c in stock)==S
+def comp(i,part):
+    z=1
+    for q,c in part:
+        i,e=divmod(i,c+1)
+        z*=q**e
+    assert not i
+    return z
+d=comp(587364,stock[:19])*comp(139218,stock[19:])
+t,rem=divmod(S,d)
+assert not rem and d%3
+W=5501
+menu=atoms[:44]
+extra=atoms[44:48]
+free=prod(q**c for q,c in menu)
+ext=prod(q**c for q,c in extra)
+ref=int(src["axes"][0]["a_hex"],16)
+pivot=16*13*73*P*Q
+of=ref//gcd(ref,pivot*free)
+rf,rem=divmod(A//C,pivot*free*of)
+assert not rem
+base=rf//gcd(rf,ext)
+assert extra==[(54163,1),(61561,1),(68477,1),(78031,1)]
+assert (A//C)%(base*pivot*free*ext)==0
+
+e,mask,i,j,k=1,11,5732520,4024483,22570
+r=prod(q for j,(q,_) in enumerate(extra) if (mask>>j)&1)
+a=base*(13*2*73**e*P*Q)*r*comp(i,menu[:22])*comp(j,menu[22:])*3**k
+b,rem=divmod(A,a)
+assert not rem
+L0,R0=b-13*a,t-13*d
+x,rx=divmod(3*L0+2*R0,26)
+y,ry=divmod(3*R0-2*L0,26)
+U=B+2*(x*x+y*y)
+assert rx==ry==0 and U%2**32==42623835
+assert sha256(format(U,"x").encode()).hexdigest()=="652669b3e89c1d097996aca66c0e32f9ef11b6a95f7b584c5f5247c216c508a4"
+def band(D,budget):
+    j=isqrt(budget)
+    w=j*j+52*D
+    q=isqrt(w)
+    return (q+(q*q<w)-j+25)//26,(q+j)//26
+h0=H-(13*d-t)**2
+L,R=band(A,h0)
+Lall,Rall=band(A,H)
+assert (13*a-b)**2>H and a<Lall<=L<R<=Rall
+
+
+assert (U%64,U%3)==(27,2) and (U%P,U%Q,U%W)==(1,Q-1,W-1)
+assert 26*U==169*(a*a+d*d)+b*b+t*t
+def mul(x,y,r,s):
+    return 2*(x*r-y*s),2*(x*s+y*r)
+gp=mul(x,y,x+3*a+2*d,y-2*a+3*d)
+gq=mul(x+3*a,y-2*a,x+2*d,y+3*d)
+assert sum(v*v for v in gp)==U*U-B*B and sum(v*v for v in gq)==U*U-C*C
+assert tuple(r-s for s,r in zip(gp,gq))==(24*a*d,10*a*d)
+rows=[]
+for j,p in enumerate(F,1):
+    rr=[(pow(U,2,p*p)-pow(3,e,p*p))%(p*p) for e in E]
+    if all(r and (r%p==0)==bool((i&j).bit_count()%2) for i,r in enumerate(rr,1)):
+        rows.append(p)
+assert rows==[W,P,Q] and all(pow(U,2,p)!=pow(3,e,p) for e,p in product(E,I))
+assert [10**9*z//a for z in (Lall,L,R,Rall)]==[
+    18481839709617960,18497910723905238,62029534246547586,62083472466268790]
+assert sha256(f"{L:x}:{R:x}".encode()).hexdigest()=="5b0ae7ea7f4c8d4f0c269ea7da714c61d0aad7d2f53eb02260c55ad22579748c"
+assert (13*a-b)**2*10**6//H==692527292059394138320
+assert all(A%p==0 and A%p**2 and S%p for p in (P,Q))
+assert A%W and S%W and (A&-A)==16 and A%13==0 and A%169 and S%13
+print("ORIGIN_CONTROL",U%2**32,tuple(rows),(U%64,U%3),"42 inert and both signed norms","height",B<U<=V,flush=True)
+
+def sqrtmod(x,p):
+    x%=p
+    if x==0:return (0,)
+    if pow(x,(p-1)//2,p)!=1:return ()
+    q,s=p-1,0
+    while q%2==0:
+        q//=2
+        s+=1
+    z=2
+    while pow(z,(p-1)//2,p)!=p-1:z+=1
+    c,r,t=pow(z,q,p),pow(x,(q+1)//2,p),pow(x,q,p)
+    while t!=1:
+        i,w=0,t
+        while w!=1:
+            i+=1
+            w=w*w%p
+        g=pow(c,1<<(s-i-1),p)
+        r,c=r*g%p,g*g%p
+        t,s=t*c%p,i
+    assert r*r%p==x
+    return tuple(sorted((r,p-r)))
+for j,p in ((4,W),(6,P),(7,Q)):
+    assert all((pow(3,e,p)==1)==bool((i&j).bit_count()%2) for i,e in enumerate(E,1))
+TARGETS=(P,Q,W)
+J={p:F.index(p)+1 for p in TARGETS}
+def sha(data):
+    return sha256(repr(data).encode()).hexdigest()
+def feasible_lifts(u,v,p):
+    # Map nonzero raw d residues to their sign and excluded second digits.
+    s=S%p
+    mp=(169*u*u+v*v)%p
+    q=p*p
+    mq=(169*u*u+v*v)%q
+    powers=[pow(3,e,q) for e in E]
+    roots={}
+    for sign in (1,-1):
+        h=(26*sign-mp)%p
+        for disc in sqrtmod(h*h-676*s*s,p):
+            for r in sqrtmod((h+disc)*pow(338,-1,p),p):
+                assert r and (mp+169*r*r+(s*pow(r,-1,p))**2)%p==26*sign%p
+                u0=(mq+169*r*r+(S%q*pow(r,-1,q))**2)*pow(26,-1,q)%q
+                derivative=(2*(169*r-s*s*pow(r,-3,p))*pow(26,-1,p))%p
+                slope=2*u0*derivative%p
+                diffs=[(u0*u0-e)%q for i,e in enumerate(powers,1)
+                       if (i&J[p]).bit_count()%2]
+                assert all(x%p==0 for x in diffs) and len(diffs)==4
+                if slope:
+                    bad=tuple(sorted({-(x//p)*pow(slope,-1,p)%p for x in diffs}))
+                elif any(x==0 for x in diffs):
+                    continue
+                else:
+                    bad=()
+                roots[r]=sign,bad
+    return roots
+
+def inert_prefix(u,v,p):
+    sv=S%p
+    m0=(169*u*u+v*v)%p
+    pairs=[(x,sv*pow(x,-1,p)%p) for x in range(1,p)]
+    if sv==0:
+        pairs.extend((0,y) for y in range(p))
+    bad={pow(3,e,p) for e in E}
+    return tuple(sorted({x for x,y in pairs if
+       (((m0+169*x*x+y*y)*pow(26,-1,p))**2)%p not in bad}))
+
+@cache
+def power3(k):
+    return 3**k
+
+acore,rem=divmod(a,power3(22570))
+assert not rem and acore%3
+def exact_e(v,p):
+    e=0
+    while v%p==0:
+        e+=1
+        v//=p
+    return e
+assert all(exact_e(a,p)==1 for p in (2,13,73,P,Q))
+powers=[exact_e(acore,f) for f,c in atoms]
+assert all(e<=c for e,(f,c) in zip(powers,atoms))
+assert acore==2*13*73*P*Q*prod(f**e for e,(f,c) in zip(powers,atoms))
+assert all((169*r*r+(S*pow(r,-1,128))**2)%128==26 for r in range(1,128,2))
+bcore,rem=divmod(b,power3(m-22570))
+assert not rem and acore*bcore==A//C
+
+def lower(core,cut):
+    lo,hi=1,m
+    while lo<hi:
+        k=(lo+hi)//2
+        if core*power3(k)<cut: lo=k+1
+        else: hi=k
+    return lo
+
+def squared_shapes(a,b,p):
+    # Each nonzero square root z retains the U sign and the forbidden p-adic digits.
+    inv26=pow(26,-1,p*p)
+    q=p*p
+    mq=(169*(a%q)**2+(b%q)**2)%q
+    s=S%q
+    M=mq%p
+    roots={}
+    for eps in (1,-1):
+        r=(26*eps-M)%p
+        for disc in sqrtmod(r*r-676*s*s,p):
+            z=(r+disc)*pow(338,-1,p)%p
+            if not z or pow(z,(p-1)//2,p)!=1:
+                continue
+            U0=(mq+169*z+s*s*pow(z,-1,q))*inv26%q
+            assert U0%p==eps%p
+            slope=2*U0*(169-s*s*pow(z,-2,p))*inv26%p
+            diffs=[(U0*U0-pow(3,e,q))%q for i,e in enumerate(E,1)
+                   if (i&J[p]).bit_count()%2]
+            assert len(diffs)==4 and all(v%p==0 for v in diffs)
+            if slope:
+                bad=tuple(sorted({-(v//p)*pow(slope,-1,p)%p for v in diffs}))
+            elif 0 in diffs:
+                continue
+            else:
+                bad=()
+            roots[z]=(eps,bad)
+    return roots
+
+def square_exact(d,p,shapes):
+    z=d*d%(p*p)
+    return z%p in shapes and z//p not in shapes[z%p][1]
+
+def checked_square_shapes(u,v,p):
+    squ=squared_shapes(u,v,p)
+    raw=feasible_lifts(u%(p*p),v%(p*p),p)
+    assert len(raw)==2*len(squ)
+    assert {r*r%p:eps for r,(eps,bad) in raw.items()}=={z:eps for z,(eps,bad) in squ.items()}
+    # Pull back its exact bad digits through (r+p*h)^2.
+    for r,(eps,bad) in raw.items():
+        z=r*r%p
+        offset=(r*r-z)//p
+        expected=tuple(sorted((j-offset)*pow(2*r,-1,p)%p for j in squ[z][1]))
+        assert bad==expected
+    return squ
+split=29
+f,cap=stock[split]
+q=1326817
+g,rr=divmod(f,q)
+assert cap==1 and not rr and 1<q<g and gcd(q,g)==1
+assert all(q%i for i in range(2,isqrt(q)+1))
+assert sha256(format(f,"x").encode()).hexdigest()=="52ccf2db4140d6dd446cbc32570c0ec547e99611f25cefff1115fb90e4e27a3e"
+assert sha256(format(g,"x").encode()).hexdigest()=="7fb505f99d3bcce1867e71354f023ad13a625d0199fa542b433e3e4ad9b15746"
+assert S%f==0 and S%(f*f)!=0
+print("AUTHENTICATED_SPLIT",split,(q,g.bit_length()),sha256(format(f,"x").encode()).hexdigest(),
+      sha256(format(g,"x").encode()).hexdigest(),flush=True)
+left_stock=stock[:19]
+right_stock=stock[19:split]+stock[split+1:]
+assert C*f*prod(t**e for t,e in left_stock+right_stock)==S
+assert all(gcd(x,y)==1 for i,(x,c) in enumerate(stock) for y,b in stock[:i])
+assert all(x%3 for x,c in stock)
+
+moduli=(P,Q,13)
+D=prod(moduli)
+crt=[D//p*pow(D//p,-1,p) for p in moduli]
+assert gcd(S,D*W)==1
+def key(zp,zq,sgn):
+    return (crt[0]*zp+crt[1]*zq+crt[2]*sgn)%D
+def signed_square_key(d):
+    return key(d*d%P,d*d%Q,d%13)
+
+def replay(u,v,dd):
+    tt,rem=divmod(S,dd)
+    assert not rem and u*v==A
+    lm,lp=v-13*u,tt-13*dd
+    xx,xr=divmod(3*lm+2*lp,26)
+    yy,yr=divmod(3*lp-2*lm,26)
+    assert xr==yr==0
+    U=B+2*(xx*xx+yy*yy)
+    assert (U%64,U%3)==(27,2) and 26*U==169*(u*u+dd*dd)+v*v+tt*tt
+    gm=mul(xx,yy,xx+3*u+2*dd,yy-2*u+3*dd)
+    gp=mul(xx+3*u,yy-2*u,xx+2*dd,yy+3*dd)
+    assert sum(z*z for z in gm)==U*U-B*B
+    assert sum(z*z for z in gp)==U*U-C*C
+    assert tuple(r-s for r,s in zip(gp,gm))==(24*u*dd,10*u*dd)
+    vals=[U*U-3**e for e in E]
+    assert all(value>0 for value in vals)
+    matrix=tuple(tuple(exact_e(value,p) for p in F) for value in vals)
+    marked=tuple(p for j,p in enumerate(F,1) if all(
+        row[j-1]==bool((i&j).bit_count()%2) for i,row in enumerate(matrix,1)))
+    failI=tuple((i,p) for i,value in enumerate(vals,1) for p in I if value%p==0)
+    for p in TARGETS:
+        sh=checked_square_shapes(u,v,p)
+        assert square_exact(dd,p,sh)==(p in marked)
+    assert dd%13==(-2*S*pow(3*v,-1,13))%13
+    return U%2**32, B<U<=V, marked, matrix, failI, sha256(format(U,"x").encode()).hexdigest()
+
+for axis in (A,S):
+    low,high=band(axis,H)
+    assert 0<low<=high<4*low
+
+def proper_factor_interval(low,high,backbone,ell):
+    common=backbone*power3(ell)
+    return (low+common-1)//common,high//common
+
+qcontrols=[]
+for data in src["axes"]:
+    u=int(data["a_hex"],16)
+    dd=data["q"]*power3(data["ell"])*prod(src["phi_at_3"](j) for j in data["J"])
+    dc,rem=divmod(dd,power3(data["ell"]))
+    assert not rem and dc%3
+    for atom,capacity in stock:
+        while dc%atom==0:
+            dc//=atom
+            capacity-=1
+            assert capacity>=0
+    assert dc==1
+    v,rem=divmod(A,u)
+    assert not rem
+    r=replay(u,v,dd)
+    assert r[1] and r[2]==F and not r[4]
+    qcontrols.append((r[0],r[5]))
+assert [x[0] for x in qcontrols]==[1694572635,337744603]
+orig=replay(a,b,d)
+assert orig[0]==42623835 and not orig[1] and orig[2]==(W,P,Q) and not orig[4]
+a1=acore*atoms[139][0]*power3(22462)
+b1,rem=divmod(A,a1);assert not rem
+d1=comp(101130,stock[:19])*comp(206480,stock[19:])*power3(m)
+hard=replay(a1,b1,d1)
+assert hard[0]==3486667867 and not hard[1] and hard[2]==(P,Q) and not hard[4]
+assert tuple(signed_square_key(d1)%p for p in (P,Q))==tuple(signed_square_key(-d1)%p for p in (P,Q))
+assert signed_square_key(-d1)%13!=signed_square_key(d1)%13
+print("CONTROLS",qcontrols,orig[:3],hard[:3],sha([orig[3],hard[3]]),flush=True)
+
+
+
+fixtures=[
+    # Minus atom, delta, phase. Plus phase, proper component, half indices.
+    ((1,1,22584),22610,0,313030,55890,1198448091,
+     "bad687aa694dc9e39c0c4ee2a5b3fbd60a812fb4b3a89f8fce60513c26cff524"),
+    ((50,1,22575),0,1,607149,71635,2104726299,
+     "094e3b71da64c4ca75ece1835dcad885f100b3c93d3000d13e264fb281000349"),
+    ((56,1,22574),0,1,175822,71629,3116554459,
+     "2203d22dc5cfc273fcb5dda6280d5744ad4d09fedfe9c23b883b415f277bc856")]
+
+
+def norm(z):
+    return z[0]*z[0]+z[1]*z[1]
+
+def transform(w):
+    x,y=w
+    return (6*x-4*y,4*x+6*y)
+
+
+def face(u,dd):
+    v,t=A//u,S//dd
+    assert u*v==A and dd*t==S
+    z1,z2=v-13*u,t-13*dd
+    x,r=divmod(3*z1+2*z2,26)
+    y,s=divmod(3*z2-2*z1,26)
+    assert r==s==0 and transform((x,y))==(z1,z2)
+    return x,y
+
+
+from collections import Counter
+from time import perf_counter
+
+def ceil_sqrt(n):
+    q=isqrt(n)
+    return q+int(q*q!=n)
+
+
+def dyadic_sums(G,m=512):
+    assert A%32==16 and S%2
+    Av=A//16
+    minus=set()
+    for h in (1,3):
+        for x in range(1,m,2):
+            u=2**h*x
+            v=2**(4-h)*Av*pow(x,-1,m)%m
+            minus.add((13*u+v)%m)
+    plus={(13*d+S*pow(d,-1,m))%m for d in range(1,m,2)}
+    sq_minus={q*q%m for q in minus}
+    sq_plus={q*q%m for q in plus}
+    return ({q for q in minus if (G-q*q)%m in sq_plus},
+            {q for q in plus if (G-q*q)%m in sq_minus})
+
+def sq_gate(n,p,power):
+    if n%p==0:
+        return power==1 or n%(p*p)==0
+    return pow(n%p,(p-1)//2,p)==1
+
+def crt_extend(words,L,res,p):
+    assert gcd(L,p)==1
+    z=pow(L,-1,p)
+    out=sorted(w+L*((r-w)*z%p) for w in words for r in res)
+    assert len(out)==len(set(out))==len(words)*len(res)
+    return out,L*p
+
+def roots_of_sum(N,D):
+    delta=N*N-52*D
+    if delta<0:return (), "negative"
+    rr=isqrt(delta)
+    if rr*rr!=delta:return (), "nonsquare"
+    out=set()
+    for v in (N-rr,N+rr):
+        r,rem=divmod(v,26)
+        if not rem and r>0 and D%r==0 and 13*r+D//r==N:
+            out.add(r)
+    return tuple(sorted(out)), "integer" if out else "divisor"
+
+assert S%13 and S%128==25
+assert all((169*r*r+(S*pow(r,-1,128))**2)%128==26 for r in range(1,128,2))
+N0=ceil_sqrt(52*S)
+assert N0*N0>=52*S>(N0-1)**2 and N0*N0!=52*S
+primes=tuple(sorted({3,*F,*I}))
+assert 13 not in primes and all(p%2 and all(p%i for i in range(2,isqrt(p)+1)) for p in primes)
+wheel_p=(3,7,11,19)
+scopes=[]
+depth_ledger=[]
+from itertools import combinations
+cover_parts=[]
+for (index,adelta,k0),ell,part,i,j,tag,expected in fixtures:
+    aa=acore*atoms[index][0]**adelta*power3(k0)
+    dd=comp(i,left_stock)*comp(j,right_stock)*(q,g)[part]*power3(ell)
+    bb,tt=A//aa,S//dd
+    assert aa*bb==A and dd*tt==S
+    zz=face(aa,dd)
+    U=B+2*norm(zz)
+    ctrl=replay(aa,bb,dd)
+    assert ctrl[:3]==(tag,True,(Q,)) and not ctrl[4] and ctrl[5]==expected
+    G=26*(U+B)
+    H0=26*(U-B)
+    oldN=tt+13*dd
+    oldM=bb+13*aa
+    assert oldN*oldN+oldM*oldM==G
+    da,ds=(bb-13*aa)**2,(tt-13*dd)**2
+    assert da+ds==H0 and oldN*oldN-52*S==ds
+
+    def triples_mod(p,power):
+        m=p**power
+        return (p,power,m,52*S%m,G%m,(G-52*A)%m,N0%m)
+
+    def local(test,d0):
+        p,power,m,s,g,a,b=test
+        t=(b+d0)%m
+        t2=t*t%m
+        return sq_gate(t2-s,p,power) and sq_gate(g-t2,p,power) and sq_gate(a-t2,p,power)
+
+    minus_words,plus_words=dyadic_sums(G)
+    words=sorted(plus_words)
+    assert oldM%512 in minus_words
+    assert oldN%512 in words
+    base_words=frozenset(words)
+    mod=512
+    base_sizes=[len(words)]
+    for p in wheel_p:
+        res=[r for r in range(p) if local((*triples_mod(p,1)[:-1],0),r)]
+        words,mod=crt_extend(words,mod,res,p)
+        base_sizes.append(len(words))
+    assert oldN%mod in words
+    offsets=sorted((r-N0)%mod for r in words)
+    tests=[triples_mod(p,2) for p in primes]
+    x13=N0%13
+    assert (x13+oldN-N0)%13 and all(local(z,oldN-N0) for z in tests)
+    stamp=perf_counter()
+    count=Counter()
+
+    # A full first period of the CRT projection, ordered from the balance edge.
+
+    blocks={13:sum(1<<c for c,j0 in enumerate(offsets) if (x13+j0)%13==0)}
+    for chk in tests:
+        p=chk[0]
+        blocks[p]=sum(1<<c for c,j0 in enumerate(offsets) if not local(chk,j0))
+    cover_parts.append((len(offsets),blocks))
+    offset_hit=None
+    for j0 in offsets:
+        count["wheel_reads"]+=1
+        if (x13+j0)%13==0:
+            count[13]+=1
+            continue
+        for chk in tests:
+            if not local(chk,j0):
+                count[chk[0]]+=1
+                break
+        else:
+            offset_hit=j0
+            break
+
+    # Independent check builds the projected wheel by clearing residue slices.
+    bitmap=bytearray(mod)
+    for r in base_words:
+        z0=(r-N0)%512
+        bitmap[z0::512]=bytes([1])*len(range(z0,mod,512))
+    for p in wheel_p:
+        check=triples_mod(p,1)
+        for j in range(p):
+            if not local(check,j):
+                bitmap[j::p]=bytes([0])*len(range(j,mod,p))
+    assert [j for j,v in enumerate(bitmap) if v]==offsets
+
+    if offset_hit is None:
+        assert sum(v for k,v in count.items() if k!="wheel_reads")==len(offsets)
+        last=N0+mod-1
+        modes=("empty","empty")
+    else:
+        hit=N0+offset_hit
+        fp=G-hit*hit
+        aa_roots,amode=(), "nonsquare"
+        if isqrt(fp)**2==fp:
+            aa_roots,amode=roots_of_sum(isqrt(fp),A)
+        dd_roots,dmode=roots_of_sum(hit,S)
+        assert not (aa_roots and dd_roots)
+        last=hit
+        modes=(dmode,amode)
+    step_value=last*last-52*S
+    assert N0<=last<oldN and 0<step_value<ds
+    K=1<<(24404 if tag==1198448091 else 24402)
+    farey_right=8*oldM*K+16*K*K
+    assert 0<farey_right<ds-step_value<=ds
+    row=(tag,base_sizes,mod,offset_hit,dict(count),step_value.bit_length(),
+         modes,sha([format(x,'x') for x in (last,step_value)]))
+    scopes.append(row)
+    print("PLUS_ENDPOINT",row,round(perf_counter()-stamp,3),flush=True)
+
+    # Conditional phase-depth boundary. Either the minus or the plus is the
+    # unique interior axis, and on that axis the positive sum is 0 mod 3^depth.
+    m=22610
+    assert A%3**m==S%3**m==0 and (A//3**m)%3 and (S//3**m)%3
+    depth=min(k0,m-k0)
+    hd=3**depth
+    phase_mod=512*hd
+    M_cap=isqrt(G-52*S)
+    qplus,mp=crt_extend(sorted(plus_words),512,(0,),hd)
+    qminus,mm=crt_extend(sorted(minus_words),512,(0,),hd)
+    assert mp==mm==phase_mod
+    nextN=N0+min((r-N0)%phase_mod for r in qplus)
+    prevM=M_cap-min((M_cap-r)%phase_mod for r in qminus)
+    w_plus=nextN*nextN-52*S
+    w_minus=G-52*S-prevM*prevM
+    w=min(w_plus,w_minus)
+    assert step_value<w<ds and da>0 and prevM>0
+    assert farey_right < ds-w
+    assert nextN%hd==prevM%hd==0
+    assert nextN%512 in plus_words and prevM%512 in minus_words
+    assert all((nextN-r)%phase_mod==0 or N0+(r-N0)%phase_mod>nextN for r in qplus)
+    assert all((prevM-r)%phase_mod==0 or M_cap-(M_cap-r)%phase_mod<prevM for r in qminus)
+    bnd=[]
+    for which in ("plus","minus"):
+        if which=="plus":
+            n2=nextN*nextN
+            m2=G-n2
+        else:
+            m2=prevM*prevM
+            n2=G-m2
+        rr,ss=isqrt(m2),isqrt(n2)
+        nm=rr*rr==m2
+        np=ss*ss==n2
+        am=roots_of_sum(rr,A)[1] if nm else "sum_nonsquare"
+        ap=roots_of_sum(ss,S)[1] if np else "sum_nonsquare"
+        assert (am,ap)!=("integer","integer")
+        bnd.append((which,am,ap))
+    dr=(tag,depth,(nextN-N0).bit_length(),(M_cap-prevM).bit_length(),
+        w_plus.bit_length(),w_minus.bit_length(),w.bit_length(),tuple(bnd),
+        sha([format(x,'x') for x in (nextN,prevM,w_plus,w_minus)]))
+    depth_ledger.append(dr)
+    print("DEPTH_ENDPOINT",dr,flush=True)
+assert all(s[2]==2247168 and s[3] is None for s in scopes)
+assert sha(scopes)=="86fc953f1cc9c08515b36118e9ef1b2d21c86e82a0fca85bedb8e9a5cc10874f"
+assert sha(depth_ledger)=="3da158b69c34032b6e075030992d48831c34abf91a25dd10fa21c2297953cb72"
+print("ENDPOINT_LEDGER",sha(scopes),sha(depth_ledger),flush=True)
+
+Cmask={}
+shift=0
+for n0,block in cover_parts:
+    for p,bits in block.items():Cmask[p]=Cmask.get(p,0)|(bits<<shift)
+    shift+=n0
+mask_full=(1<<shift)-1
+for k in range(1,len(Cmask)+1):
+    answers=[]
+    for ks in combinations(sorted(Cmask),k):
+        cc=0
+        for p in ks:cc|=Cmask[p]
+        if cc==mask_full:answers.append(ks)
+    if answers:break
+assert shift==5472 and k==4 and len(answers)==7 and answers[0]==(23,29,31,1181)
+print("ENDPOINT_COMMON_COVER",shift,k,len(answers),answers[:4],flush=True)
