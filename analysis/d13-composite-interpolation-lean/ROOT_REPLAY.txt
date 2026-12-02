@@ -1,0 +1,44 @@
+CompositeInterpolation.lean: OK
+Controls.lean: OK
+Denominators.lean: OK
+EngineAlgebra.lean: OK
+ModularFold.lean: OK
+ProgressionInterpolation.lean: OK
+README.md: OK
+lean-toolchain: OK
+replay.sh: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'CompositeInterpolation.degree_const' depends on axioms: [propext, Quot.sound]
+'CompositeInterpolation.degree_weaken' depends on axioms: [propext, Quot.sound]
+'CompositeInterpolation.degree_add' depends on axioms: [propext, Quot.sound]
+'CompositeInterpolation.degree_scale' depends on axioms: [propext]
+'CompositeInterpolation.degree_sub' depends on axioms: [propext, Quot.sound]
+'CompositeInterpolation.degree_affine_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeInterpolation.congr_iff_emod' depends on axioms: [propext]
+'CompositeInterpolation.cancel_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeInterpolation.zero_on_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeInterpolation.factors_erase' depends on axioms: [propext, Quot.sound]
+'CompositeInterpolation.interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeInterpolation.basis_at_scaled_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeInterpolation.inverse_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeInterpolation.barycentric_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeInterpolation.degree_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeInterpolation.translated_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeInterpolation.nodal_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeInterpolation.factorial_inverse_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeInterpolation.factorial_weight_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeInterpolation.batch_inverse_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeInterpolation.rolling_factor_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeInterpolation.shift_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeInterpolation.shift_formula_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeInterpolation.progression_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeInterpolation.stage_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeInterpolationControls.valid_shift_mod35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeInterpolationControls.valid_output_values' does not depend on any axioms
+'CompositeInterpolationControls.nonunit_target' depends on axioms: [propext, Quot.sound]
+'CompositeInterpolationControls.nonunit_formula_fails' does not depend on any axioms
+'InterpolationDenominators.Shift.mem_batch_iff' depends on axioms: [propext, Quot.sound]
+'InterpolationDenominators.gcd_batch_iff' depends on axioms: [propext, Quot.sound]
+'InterpolationDenominators.units_iff_one_gcd' depends on axioms: [propext, Quot.sound]
+'InterpolationDenominators.units_of_divisor_floor' depends on axioms: [propext, Quot.sound]
+Cold replay passed. Audited 33 declarations.
