@@ -1,0 +1,78 @@
+A303656 independent theorem index | Wave 368
+
+#2892 verified at 5a5aaacdd381af29e6d714e8091ef9db98b8f08b.
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Published #787 92cbc829fb5eb88adaf74e267c6c582bba410749.
+Priority chains #367, #356, #693 and #765-774 retain attribution and scope.
+Wave 363 remains independently replayed locally and held from publication.
+
+Actual root orbits and lifts
+Using the original norm-one A^j B^n of Wave 367, I iterated each B orbit
+by the scalar recurrence X[h+2]=2*B[0]*X[h+1]-X[h]. The independent
+root test was 625*Q=x^4+88*x^2+3036 on x^2-10*y^2=1. The new data are:
+
+prime   B period   index of A     full zero labels       tangent of B^L/L-prime
+223     224        123            31 81 143 193         222
+331     332        201            14 152 180 318        171
+367     368        243            62 122 246 306        107
+
+Each A has full order too, since its index is coprime to the period.
+Here the last column is c in B^L=1+prime*c*sqrt(10) mod prime^2.
+I checked unit tangent derivatives at every simple root. The inherited
+199/6367 first-digit determinant remains 2 mod 199, and B^(199*L)
+has 6367 tangent coefficient 5203. The same step preserves the
+nonzero tangent coefficients at 47, 223, 331 and 367.
+After taking the first 199 digits, subsequent distinct-prime digits
+factor by coordinatewise CRT. Each successive lift at a simple root
+requires one more digit, so the conditional odd-valuation fraction
+is prime/(prime+1). Prime 23, also a factor of L, has exact valuation
+one on its root classes and needs no digit refinement.
+
+Independent residue histogram and count
+L=42333984=96*33*7*83*23. Over the 96-by-96 base, the 199,223,331,367
+label refinements 33,7,83,23 are pairwise coprime. Compatible root
+multiplicities were read from the actual orbit lists. The base masks
+E6367, E223, E331, E367 have sizes 1152,1152,4608,2304. The E6367/E223
+intersection has 288 cells, or 1/32 of the grid. Modulo 32 their
+coordinates are 5*j+n and -5*j+n. Any ordered pair from their shared
+odd four-element residue set has exactly two preimages, since
+gcd(10,32)=2. The even E331 and E367 masks are disjoint from both odd
+masks, and E367 is contained in E331.
+
+I independently totaled surviving mass by joint root-class
+histogram. The five-gate survival weights on E223, E331 and E367
+are respectively 450390129767/6423345561600, 2791493/7603200,
+and 2057183/11404800. Write them as S223, S331, S367. With the
+conditional veto fractions p223=223/(7*224), p331=2*331/(83*332),
+p367=367/(23*368), the independent inclusion-exclusion check gives
+a gain of S223*p223 + S331*p331 + S367*p367*(1-p331).
+This matches the direct sum of the full conditional survival products.
+
+  Five-prime veto density: 185219030023/525546455040.
+  Eight-prime veto density: 11377435322322697696459/30030946904083739443200.
+  Exact gain: 793589112527121796619/30030946904083739443200.
+  Eight-prime percentage: about 37.8857029006%.
+
+True valuation controls and scope
+Independent modular-cube evaluations recovered all eight valuations
+for the six literal j=0 exponents in REPLAY.txt. In each same-L pair
+one selected new prime changes from valuation one to two while the
+five older gates pass. The targeted leading units for the three pairs
+are (155,155), (312,13), and (337,187), respectively. These are
+fixed-j controls. The density applies to the eight vetoes on original
+exponent rectangles as both side lengths grow. At fixed valuation
+depth the conditions are periodic, and the omitted deeper lifts
+have geometrically vanishing upper density. There is no fixed-j
+density claim. The older #2885 physical-window result and the #2384
+global s=65 result retain their separate scopes. Rational-offset
+existence for the survivors and the A303656 pointwise question stay open.
+
+Provenance
+Antecedent #2887 ccc25c1303f9ac49d886e211a2e1f9256f8f5164 (Wave 367)
+supplies the original five-prime affine rank and norm scope.
+#2892 PROOF.md Git blob 80260fc94af8f84e63c7a94469dbb59554834933.
+#2892 verify.py Git blob 98860c04246fb10ea1e60d89678259ca3d628f81.
+#2892 source manifest SHA-256 669fea23ff9cce7fb5586a5c956bbbd4bc29a4bea6be0df379412c677a30fe5b.
+Bounded producer replay matched its pinned receipt byte for byte.
+The independent recurrence, histogram and valuations used no producer
+imports. No archives, CI changes, or repository writes.
