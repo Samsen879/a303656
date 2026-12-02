@@ -1,0 +1,11 @@
+H=9 modulus 27 exact matrix counts=(11664, 1944, 11664)
+H=27 modulus 81 exact matrix counts=(314928, 69984, 314928)
+X=28 labels=(2, 0),(1, 2) shifts=10,28 canonical=[0, 1, 0] signed=[0, 4, 0] local=(11664, 1944, 11664) ties=4
+X=82 labels=(1, 2),(4, 0) shifts=28,82 canonical=[0, 0, 0] signed=[0, 0, 0] local=(314928, 69984, 314928) ties=0
+X=160 labels=(2, 0),(1, 2) shifts=10,28 canonical=[10, 3, 8] signed=[368, 52, 416] local=(11664, 1944, 11664) ties=28
+X=160 labels=(2, 0),(3, 0) shifts=10,28 canonical=[10, 3, 8] signed=[368, 52, 416] local=(11664, 1944, 11664) ties=28
+X=500 labels=(1, 2),(4, 0) shifts=28,82 canonical=[23, 6, 21] signed=[1264, 240, 1152] local=(314928, 69984, 314928) ties=16
+X=500 labels=(3, 0),(4, 0) shifts=28,82 canonical=[23, 6, 21] signed=[1264, 240, 1152] local=(314928, 69984, 314928) ties=16
+H=9 integer window=(26,53] reduced k-window=(-1,2] signed=[64, 20, 32] two-copy canonical=[4, 4, 2] common=4
+H=27 integer window=(85,170] reduced k-window=(0,9] signed=[320, 48, 192] two-copy canonical=[12, 4, 8] common=4
+PASS intermediate zero pivots, terminal rank-one pivots, inert scaling, endpoints and labels

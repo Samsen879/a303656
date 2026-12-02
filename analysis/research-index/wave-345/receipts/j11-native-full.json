@@ -1,0 +1,20 @@
+{
+  "plan_sha256": "559cc9c24b002505a5d5ba1223957f4605b8defb1c74e42a620fd0ed87086275",
+  "selection_sha256": "e5fa4018c853e0edd52f115ceaea195556c16f4e08815b4d18fb9e34566344e3",
+  "compact_sha256": "f4bb051e0eefd5d3c86e2f8ba0139124e2c707340a5b89ac042c6d641f23d38e",
+  "merged_sha256": "4d2a04d2d05e8aec8fadecdc08579bb41e19c95b910634e2c76274a2284db0f0",
+  "clips": 876,
+  "terminal_addresses": 158240103,
+  "excluded_windows": 61,
+  "measurement": {
+    "deadline_reached": false,
+    "hard_as_cap_mib": 488,
+    "sampled_peak_rss_kib": 0,
+    "wall": 528.3993019970003,
+    "worker_statuses": [
+      0,
+      0
+    ]
+  },
+  "independent_fold": true
+}

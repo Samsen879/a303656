@@ -1,5 +1,13 @@
 # 发布时增补
 
+## Wave 345 | independent replays
+
+- #2770 and #2773: together with #2765/#2768, ordinary individual mod-3 pair correlation for every nonzero gap; no pointwise claim. Aggregate #2776 is a later separate result, not part of this replay.
+- #2771: all 61 formerly open non-s=1 native j11 windows; 876 paired clip commitments and every stock gcd independently verified. The two s=1 signs are outside this packet.
+
+[Audit and replay](wave-345/README.md) · [Dependencies](followup-dependencies-345.json)
+
+
 ## Wave 344 | independent replays
 
 - #2765: wide nonsingular mod-3 ordinary pair correlation; no all-gap aggregate.
