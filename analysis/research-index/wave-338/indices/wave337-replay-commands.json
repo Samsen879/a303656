@@ -1,0 +1,29 @@
+{
+  "2658": {
+    "mode": [
+      "full",
+      "hex"
+    ],
+    "exit_code": 0,
+    "transcript_byte_match": true
+  },
+  "2656": {
+    "lean": "4.28.0",
+    "clean_kernel_build": true,
+    "exit_code": 0
+  },
+  "2661": {
+    "mode": [
+      "--compare",
+      "--seed-worker"
+    ],
+    "exit_code": 0,
+    "legacy_window_matches": {
+      "32": 15,
+      "33": 16
+    }
+  },
+  "independent": {
+    "exit_code": 0
+  }
+}

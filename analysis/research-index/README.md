@@ -1,5 +1,14 @@
 # A303656 Codex 审计索引
 
+## Wave 338 | independent replays
+
+- #2685: zero remains in the exact signed low-qp2 fixed-U ledger after 48 native windows; not all D13.
+- #2694: strict safe cap 57.7943593787326107% for every real X ≥ 2^79000000, with conservative joint credit.
+- #2692: original 727 row and finite caps passed Lean. These are finite results, not natural density.
+
+[Audit and replay](wave-338/README.md) · [Dependencies](followup-dependencies-338.json)
+
+
 Wave 337 independently reproduced both denominator-pair earlier-onset scalers, the Lean coupling and coarse (2,2) control, and 31 complete legacy D13 products. Original integer denominators, finite scopes, six then-open pairs and all historical priority chains preserved.
 
 Wave 336: independently replayed the full weighted raw square with exact endpoints and denominator (#2637); clean Lean rational iff and oriented power-of-31 integer upgrade with the true mirrored countercontrol (#2632, #2640).
