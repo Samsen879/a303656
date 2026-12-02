@@ -1,0 +1,18 @@
+import ControlsSplit
+
+#print axioms D13StockSplit.coprime_of_below_prime_block
+#print axioms D13StockSplit.stock_support_iff
+#print axioms D13StockSplit.stock_gcd_after_forced
+#print axioms D13StockSplit.reduced_support_iff
+#print axioms D13Gaussian.Native.stock_block_identities
+#print axioms D13Gaussian.Native.original_row_phase
+#print axioms D13Gaussian.Native.sign1_complement_divisor
+#print axioms D13Gaussian.Native.original_sign1_stock_iff
+#print axioms D13Gaussian.Native.original_sign1_stock
+#print axioms D13Gaussian.Native.original_reduced_stock_iff
+#print axioms D13Gaussian.Native.original_sign1_reduced_stock_iff
+#print axioms D13Gaussian.Native.archived_mixed_stock_near_miss
+#print axioms D13Gaussian.Native.archived_sign1_forced_factor_near_miss
+#print axioms D13Gaussian.Native.archived_anchor_split_still_required
+#print axioms D13Gaussian.Native.structural_forced_factor_control
+#print axioms D13Gaussian.Native.composite_top_near_miss
