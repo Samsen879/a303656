@@ -1,0 +1,170 @@
+A303656 independent theorem index, Wave 389
+Gap-24 signed entry obstruction, exact CRT regrouping, and four integer modes
+
+Status. Verified both analytical arguments with the prerequisites below.
+The obstruction is uniform for every real start Z in [X/3,X], separately for
+alpha = 73 and 181 mod 216, at H = C X^(2/3), C > 0 fixed. The positive result
+bounds each of the four individual signed complex modes xi = +1,-1,+2,-2
+at h = 108 d xi over all original divisors and canonical rows. It applies to
+both sharp and original smoothed transforms, with v = X^beta, fixed
+0 < beta < 1/87, and X^eta <= B <= H, fixed 0 < eta < 2/3. The remaining
+frequency aggregate and the pointwise critical-window Boolean lower bound
+are open here. The finite-onset frontier and historical priority references
+#367, #356, #693 and #765 through #774 carry forward.
+
+Immutable source map
+  #2986 bdb0976ed119f054bd2a3aacf9599fc510e3d90f
+    analysis/mod216-gap24-capacity-obstruction-crt
+    PROOF.md SHA-256 a5c1d6a6f5476b708d09abbe529c4d63ca75ed576d87215821b16d02638ac62d
+    SHA256SUMS.txt SHA-256 2898f71cdadccea45f3bcd858e7ee6ea9e9a9c9989b7730d0f73d84586ea545d
+  #2989 2bc7b4cf8f52618bdb0e607c0966060b660b6823
+    analysis/mod216-gap24-four-signed-integer-modes
+    PROOF.md SHA-256 f8011c4c37c57ce3e9be69bf2874e2b0cf57202340b2680341af678018f4b5bb
+    SHA256SUMS.txt SHA-256 53fee289b6319eccd21aa4e2233b5d1451c2fa2b8042b9bf7f756bcb353046aa
+  #2276 e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb, actual signed Brun polynomial
+    O4_round4_proof.md SHA-256 826870b57d485686f15f59ce73e39c9add15a55005a757398e21a9fe44a26775
+  #2353 a1b996637cd56b0de19fe82d7cece9bebefa1d55, the exact endpoint smoothing
+    README.md SHA-256 d105349bff68e429921e9b80c168f30294d365436fcd8c2bd898b59c3f032c2a
+    verifies the inherited full signed O(B/log v) replacement, audited in Wave 282.
+  #2346 89f5c7c5b79757626c8f3c776db6534e0119f6dd is context only.
+  Arbitrary-modulus Kloosterman bound, equation (1.4)
+    https://doi.org/10.1112/jlms.70291
+
+1. Physical row and uniform separate-adverse mass (#2986)
+
+Let q_d = 108d, g in {1,3}, n = 6/g, A = s^2+t^2. The canonical row has
+gcd(s,t)=1, odd s, even t,c,b, and sb-tc=n. Write r=sc+tb, x0=r/A and
+a0=g^2 A+n^2/A-12. Translating (c,b) by k(s,t) gives both literal norms
+m(k)=a0+A(x0+k)^2 and m(k)+24. Translation by q_d changes m(k) by
+2q_d(r+Ak)+Aq_d^2, a multiple of 216d. Odd k fails the phase by m(k)=2
+mod 4. Both gates thus use the literal q_d residue set R[d,alpha].
+
+Each seed (s,t,c,b) = (3,2,654,438) or (11,8,2,2), respectively, has
+determinant 6, the given mod-216 phase, and m(0)=1 mod 5. Its mod-1080
+top classes admit exact even bottom lifts preserving these gates whenever
+gcd(s,t)=1, by solving the linear determinant equation after dividing
+by 1080. In the narrow box with scaled sides [0.7065,0.7070] and
+[0.7060,0.7064], write omega=(5/10000)(4/10000). Mobius inclusion-exclusion
+gives omega Z/1080^2 times the Euler product over p not dividing 1080,
+with error O(sqrt(Z) log(2Z)), from the two floor errors and the truncated
+1/k^2 sum. The product is at least 1/4 by the elementary reciprocal-square
+estimate. Hence there are at least omega Z/(8*1080^2) rows for large X.
+
+On the larger [0.706,0.707]^2 box, g=1 gives
+0.996872 Z <= A <= 0.999698 Z. For sufficiently large X the two exact
+radii F0,F1 obey 0<F0<F1<1/12 since H/Z <= 1/1000. Also
+F1-F0=H/(A(F1+F0)) >= 6H/Z. The original tent convolution has a plateau
+out to 4 lambda, where lambda >= sqrt(A/B). Both xi=1 and xi=2 lie there.
+Their real sharp disk differences Delta = 2 integral(F0,F1) cos(2 pi xi u) du
+are >= 6H/Z. This holds on both smoothed disks too. For any origin x0
+either |cos(2 pi x0)| >= 1/2 or cos(4 pi x0) <= -1/2. Select d=5 for the
+positive cosine and d=1 for the negative cosine. The genuine signed
+coefficients are -2/3 and 1, respectively. The chosen real Fourier pair is
+adverse by at least H/(135 Z), using the nonempty native gate and q_d <=540.
+The uniform lower constant omega/(8*1080^2*135) follows. This lower bound
+is a limitation of charging the row-divisor entries separately and applies
+even to more refined marks for those same entries.
+
+2. Common reduced frequencies (#2986)
+
+For xi=a/b in lowest terms put e=b/gcd(b,108). A divisor carries xi exactly
+when e divides d. In a nonempty block d=e f with e and f coprime and
+squarefree split. The character sees k mod 108e, so CRT applied to the
+normalized gate gives G[ef,alpha](xi)=G[e,alpha](xi) prod_{p|f}(r_p/p).
+Both physical endpoint transforms and the origin factor are common.
+The optional weight is exactly rho_v(ef) prod_{p|f}(y(p)r_p/p) times
+y(e)G[e,alpha](xi). The active character survives. At integer xi it is the
+marked phase density and the original signs assemble into the Brun
+polynomial. The d=1,5 ratios on the two seed families are 7/15 and 11/15.
+These are exact contractions, independent of a bound across the active
+characters or rows.
+
+3. Marked gate and shared-modulus completion (#2989)
+
+For integer xi the base density is mod 216 in (s,t). Unimodularity mod 216
+makes all bottom solutions a translate of the span of (s,t). Counting in
+that orbit with period 216 agrees with period 108. Extend by zero on
+wrong parity and nonunimodular classes. For a fixed pivot this is bounded
+by 1 and has normalized Fourier L1 norm at most 216. At a split p,
+r_p=4-2*[A=0]-[gA=n]-[gA=-n] mod p. When A is zero the identity
+r^2+n^2=A(c^2+b^2) keeps the linear coefficient nonzero. Otherwise the
+two discriminants divided by four are -(gA-n)^2 and -(gA+n)^2.
+The targets have disjoint roots because p does not divide 24.
+At A=q^2+u^2 each indicator selects at most two u residues, even if
+p divides q. One residue indicator has normalized Fourier L1 norm 1.
+The local bound is therefore 4+4+2+2=12. The full Fourier L1 cost is
+<=216 sum_{d<=v^29} tau_12(d)/d <=216(1+log(v^29))^12, using the
+squarefree support and |rho_v|, y(p) <=1.
+
+With q the absolute larger pivot and u the other coordinate, the exact
+inverse phase is e(N ubar/q)e(gamma(u)). The pivots give
+x0=c/s+nt/(sA) or x0=b/t-ns/(tA), so N has the respective signs
+-xi n sgn(s) or xi n sgn(t). It is nonzero with |N|<=12. The continuous
+factor e(gamma) has variation O(q^-2) on |u|<=q. For any real twist theta
+and any block with at most q integer points, its truncated modulation
+completed modulo q has Fourier L1 norm O(log(2q)) by the geometric sum
+bound and ordering the distances ||theta-j/q||. Extra points at a
+monotone-half boundary can be split off. The completed sums are
+K(j,N;q), bounded by sqrt(q) tau(q) gcd(j,N,q)^(1/2). Their gcd factor
+is at most sqrt(12). This uses the actual q, including when a rational
+twist denominator and the pivot share factors. Splitting the twist into
+CRT factors independent of that q would lack justification.
+
+4. Endpoint variation, exponent, and physical atoms (#2989)
+
+For A>=sqrt(X) the sharp and smoothed coefficients coincide at these
+four modes. For A>=B the multiplier plateau follows from lambda>=1.
+Otherwise a0<=9B+36=o(X), so lambda>=sqrt(A(Y-a0))/B is at least a constant
+times X^(1/12). Where an endpoint is empty, its transform contributes
+zero. Small A contributes O(sqrt(X)(1+log X)^4) directly, since each
+nonzero-frequency disk transform is bounded, r_p<=4, and there are
+O(sqrt(X)) rows.
+
+For the actual Y0=Z and Y1=Z+H write Fi=sqrt((Yi-a0)_+/A). On each half
+of the pivot interval both radii are monotone in A, and a0 increases.
+W=F1-F0=A^(-1/2) J(a0). The function J(a) equals
+sqrt((Z+H-a)_+)-sqrt((Z-a)_+). It rises to sqrt(H) at a=Z and falls to
+zero at a=Z+H. This handles both turns by total variation without
+differentiating their square roots. The sup-plus-variation for W is
+O(sqrt(H)/q). At q<=sqrt(X/216), the bound a0<=X/12+36 leaves
+Z-a0 comparable to X and gives O(H/(q sqrt(X))) by rationalizing J.
+The exact disk difference is 2W times the average of cosine on the affine
+interpolation from F0 to F1. That average has sup norm 1 and variation
+O(sqrt(X)/q). Including e(gamma), the resulting bounds are
+O(H/(q sqrt(X)) * (1+sqrt(X)/q)) in the nearer range and O(sqrt(H)/q)
+in the far range. The retained pivot sizes run from X^(1/4)/sqrt(2)
+to O(sqrt(X)). Composite completion, partial summation and
+sum_{q<=U} tau(q)<=U(1+log U) give, before the gate factor, at most
+O((1+log X)^2 (H X^(-1/4)+H X^(-1/8)+sqrt(H) X^(1/4))).
+The three powers are 5/12, 13/24 and 7/12. The four individual complex
+estimates are O_C(X^(7/12)(1+log X)^14)=o(H/log v).
+
+The true window subtracts the closed lower disk from the closed upper disk.
+A lower atom is excluded and an upper atom is included, at real endpoints.
+Only an integral endpoint Y can carry such an atom. Recovering the
+canonical matrix from the two representations is injective. Thus the
+combined signed atom magnitude is bounded by
+16 tau(Y)tau(Y+24)tau(Y(Y+24))=O_epsilon(X^epsilon).
+The disk's Lebesgue Fourier transform does not assign this discrete
+jump to any single mode. The inherited O(B/log v) compares the combined
+literal smoothing and is o(H/log v) for B=H/log log X. Taken together
+these results leave the full signed remainder and every-start Boolean
+positivity unresolved.
+
+Replay receipts. Recomputed Git blob IDs and SHA manifests for the five
+files at each exact head. Replayed each public standard-library verifier
+with python3 -I -B replay.py and compared complete stdout to ROOT_REPLAY.txt.
+Independent standard-library controls add six new exact determinant lifts
+(three cosine cases per phase), two actual endpoint turns and half-open
+atom directions, four pivot sign cases, split shared primes and rational
+CRT character histograms at denominators 20,108,540,260. Exact cyclotomic
+completion checks a non-grid twist 7/180 at q=60, including inverse
+coefficients -12,-6,6,12. Finite checks corroborate the algebra. The
+uniform estimates use the analytical derivations and pinned premises.
+
+Local replay fingerprints in wave389-input (SHA-256)
+  source-pins.txt e8f5ddceb3b58033f4146971114d9c6c915f16f56fb88d9f98f3f0f856d26465
+  2986-cold.log 61cce227a50b64b3e7531b625f616b25dae46a94856ac16eba00eac0119eb21a
+  2989-cold.log 73abc3f89a7d02e69cccb2a4e44f573a62e38c07b2a156be4b49b3ed66610ff0
+  independent.py aaf216d5398ed58ffa723c331eb158806ce9d72ad808c1cdaeb1ce304fac44d0
+  independent.log b3d59b7dd7612f863343b1d95188dd2a02d8118adcfc2b45bee0d5ed2f4318f9
