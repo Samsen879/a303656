@@ -1,0 +1,54 @@
+3257 panel primes, 103 rows, 221 root/first-lift pairs, 92 unchanged row components.
+All 221 depth-four classes miss the inclusive hull.
+Branch (p, root, lift2, lift3, period3, first, count, below4, above4) 823 42 81412 9999385 69764887 -269060163 9 -56639088859 777413142
+Branch (p, root, lift2, lift3, period3, first, count, below4, above4) 823 77 31389 49536485 69764887 -299287950 10 -32739960405 24676541596
+Branch (p, root, lift2, lift3, period3, first, count, below4, above4) 839 36 23081 28849443 294942899 -266093456 3 -14423352608 233033739653
+Branch (p, root, lift2, lift3, period3, first, count, below4, above4) 839 55 47402 142421507 294942899 -152521392 2 -19323809827 228133282434
+Branch (p, root, lift2, lift3, period3, first, count, below4, above4) 1439 685 941856 21634676 1488848399 21634676 1 -1080882302998 1061570543163
+Branch (p, root, lift2, lift3, period3, first, count, below4, above4) 1439 707 326414 1412611379 1488848399 -76237020 1 -2084463995620 57988850541
+Branch (p, root, lift2, lift3, period3, first, count, below4, above4) 2203 68 236049 324444950 1781127703 324444950 1 -2803170559572 1120653770137
+Branch (p, root, lift2, lift3, period3, first, count, below4, above4) 3547 109 629918 2476333055 2478498173 -2165118 1 -3685528948369 5105704071262
+Branch (p, root, lift2, lift3, period3, first, count, below4, above4) 3547 193 341003 2350267520 2478498173 -128230653 1 -822989624089 7968243395542
+Branch (p, root, lift2, lift3, period3, first, count, below4, above4) 3947 423 578512 30535095463 30736990157 -201894694 1 -29231079534001 92087820615678
+Literal -299287950 [(823, 3)] subtract one
+Literal -269060163 [(823, 3)] subtract one
+Literal -266093456 [(839, 3)] subtract one
+Literal -229523063 [(823, 3)] subtract one
+Literal -201894694 [(3947, 3)] subtract one
+Literal -199295276 [(823, 3)] subtract one
+Literal -159758176 [(823, 3)] subtract one
+Literal -152521392 [(839, 3)] subtract one
+Literal -129530389 [(823, 3)] subtract one
+Literal -128230653 [(3547, 3)] subtract one
+Literal -89993289 [(823, 3)] subtract one
+Literal -76237020 [(1439, 3)] subtract one
+Literal -59765502 [(823, 3)] subtract one
+Literal -20228402 [(823, 3)] subtract one
+Literal -2165118 [(2203, 1), (3547, 3)] previous failure
+Literal 9999385 [(823, 3)] subtract one
+Literal 21634676 [(1439, 3)] subtract one
+Literal 28849443 [(839, 3)] subtract one
+Literal 49536485 [(823, 3)] subtract one
+Literal 79764272 [(823, 3)] subtract one
+Literal 119301372 [(823, 3)] subtract one
+Literal 142421507 [(839, 3)] subtract one
+Literal 149529159 [(823, 3)] subtract one
+Literal 189066259 [(823, 3)] subtract one
+Literal 219294046 [(823, 3)] subtract one
+Literal 258831146 [(823, 3)] subtract one
+Literal 289058933 [(823, 3)] subtract one
+Literal 323792342 [(839, 3)] subtract one
+Literal 324444950 [(2203, 3), (6163, 1)] previous failure
+Literal 328596033 [(823, 3)] subtract one
+Independent small signed window control -29 47 63
+Adjacent endpoint atoms -335174676 survives; 330745950 fails at 15139 to depth one.
+CRT plan nodes -332904757 (23712, 52944, 7328, 3696)
+CRT plan nodes -335174675 (23707, 52937, 7338, 3706)
+CRT plan nodes -335174676 (23707, 52937, 7338, 3706)
+Literal minus integrated weighted sum, centre, floor at 10^15 853087515893473
+Literal minus integrated full-period comparator, right and left, floors at 10^15 -6162928615570389 -5162928615570389
+Integrated weighted discrepancy, right and left, floors at 10^15 -87785929009907 912148020791942
+-332904757 333015868 586413643 30 28 586413615
+-335174675 330745950 586413718 30 28 586413690
+-335174676 330745949 586413719 30 28 586413691
+Exact literal parity and adjacent endpoint controls passed.
