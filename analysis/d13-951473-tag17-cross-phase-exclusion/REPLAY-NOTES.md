@@ -1,0 +1,1 @@
+The immutable predecessor proof folders are #3181, #3178, #3175, #3170, #3167 and #3158, as listed in the original branch order. Both original signs are distinguished. The cold standard-library replay regenerated the entire canonical receipt, including the shallow/deep omission relation and every independently checked unit statement. No compiled output is included.
