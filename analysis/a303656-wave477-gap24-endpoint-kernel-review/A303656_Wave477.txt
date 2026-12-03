@@ -1,0 +1,118 @@
+A303656 Wave 477 — bounded #3362 endpoint and Fourier-max audit
+
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+#3362 pinned draft head 0ae866f0997f7dea450bb8274197b85f9e1c30e1.
+This is a separate audit of the H-long kernel and its absolute budget.
+It preserves Wave 476's distinct longer favorable-start result. The four
+published #3362 files matched their manifest and Git blobs, and the
+producer verifier reproduced EXPECTED.txt byte for byte.
+
+Native kernel and both atoms
+
+Use the actual determinant-six chart Qw-uz=6 and A=Q^2+u^2. The first
+physical norm is A+z^2+w^2-12 and the other is m+24. Substituting w
+gives m=a0+(A/Q^2)(z-zc)^2 with a0=A+36/A-12, zc=-6u/A.
+At real start t the sharp window is t<m<=t+H. Equivalently the start
+atom is [m-H,m), with the left endpoint admitted and the right
+endpoint excluded. The bulk condition t>=a0+H is automatic on the
+stated high-top range and [X/3,X] for large X. On the real H-long
+averaging interval [Z,Z+H], divide the exact overlap by H. The result
+is T((m-Z-H)/H), T(s)=max(0,1-|s|). At m=Z+2H there is a single
+sharp hit at t=Z+H, so its averaged mass is zero. At m=Z there is no
+sharp hit in this averaging interval. This distinction matters for
+the time atoms, even though both averaged masses vanish.
+
+Write Y*=Z+H and R=Y*-a0. Then R is comparable with X. The centers
+are zc plus or minus Q*sqrt(R/A) and their linear width is
+ell=HQ/(2*sqrt(A R)). At z=z_sign+s*ell the exact argument is
+sign*s+(H/(4R))*s^2. On its own side the union of the true and
+linear supports has |s|<=2, by rationalizing the difference of
+square roots. The two supports stay separated in the physical
+bottom variable. The 1-Lipschitz tent bounds the error by H/R.
+The actual native progression remains z=z_E+E*(nu+Pn), E=1080
+and P=qQ. Periodization at x=nu/P counts the exact branch. Keeping
+the actual nonshared root or the shared companion digit is essential.
+Using the inherited O(H/q) positive short count on the enlarged
+physical support and w_q^k <= const*(W/L)^k gives the announced
+O(H^2 W^k/(q X L^k)) error for each k=1,2. This step retains the
+original short-count and Brun-envelope hypotheses.
+
+The independent replay constructs twelve genuine anchored rows at
+q=53. For each of the two phases and all three residues 0,1,3, there
+is an integral row on each sign of z-zc. It checks both half-open
+time atoms by closed-disk subtraction, then moves the center by a
+rational displacement and checks the two exact tent remainders in
+the resulting real H-long interval. It also checks the literal
+progression and its periodized mass. This strengthens the finite
+producer control, which reflects its center in the real variable
+when testing the other linearized branch. The preceding analysis
+covers both branches without treating the reflected center as an
+integer. For the finite dyad X=337^600, the actual anchor test uses
+beta=1/600 and b=1/960. The old beta/b comment in the fixture is
+stale. This is a fixture documentation issue.
+
+Combined band and horizontal maximum
+
+In x=y/P, each tent has width parameter d=ell/(EP) comparable
+with delta0=H/(qX). The Fourier formula follows by representing the
+unit tent as a convolution of two interval indicators. Its two
+moving centers give the literal factor e(-h*x_plus)+e(-h*x_minus)
+multiplying d*sinc(pi*h*d)^2, with sinc here denoting sin(t)/t.
+At certain frequencies these contributions can cancel. For the
+exact and linearized kernels, positivity and the width bounds give
+L1=O(delta0) and squared L2 at least c*delta0, including when the
+two branches overlap after periodization. Total variation is O(1).
+The low-frequency squared mass is O(c1*delta0+delta0^2), and the
+high tail is O(delta0/c2). Thus the combined band from c1/delta0
+to c2/delta0 keeps a constant lower bound in absolute coefficient
+mass. There is no lower bound on each Fourier line.
+
+For the native nonshared-pivot subset choose one true noncollision
+anchor branch per u. These u are distinct modulo qQ. Discrete
+Parseval over k is therefore exact and gives max_k |C_Q(h,k)| at
+least the l2 norm of the actual coefficient array. Summing that
+norm over h and applying the triangle inequality in u gives at
+least const*sqrt(|U_Q|)/L for the first weights. The inherited
+pointwise weight lower bound and the primitive pivot census
+|U_Q| >> Q/W give >> X^(3/4)/(L sqrt(W)) after the pivot sum.
+The square weight variant replaces L by L^2. The absolute
+comparison to H/(qL) grows like q X^(1/12)/sqrt(W).
+
+The auxiliary k may be chosen separately for each h and Q. The
+physical expression already incorporates the true inverse phase
+e_(qQ)(h*nu), so it uses k=0 and still sums with signs across h and Q.
+The replay puts synthetic opposite coefficients on two genuine
+nonshared horizontal labels. The resulting value at k=0 is zero,
+whereas the maximum squared modulus is at least two by exact
+character orthogonality. This does not assert cancellation for
+the actual Brun-weighted coefficients.
+
+Scope and remaining estimate
+
+I found no actionable gap in the checked kernel and Parseval
+arguments under their inherited positive short-count and weight
+hypotheses. The separate source ray can supply a literal anchored
+hit at an allowed start for an eligible split prime outside the
+fixed bad primes. This is a single-hit statement without the
+quantitative middle-band comparison or distinct-value scale.
+The actual signed endpoint remainder bounds for both weights,
+and hence the H-long gap for favorable starts, remain open here.
+The scope mutations reject substituting the horizontal maximum
+for the true phase, claiming an H-long favorable-start gap, and
+claiming the full quantitative Boolean result.
+
+#3355 and #3138 match the proof's local content pins. The earlier
+#3301 local digest and the public head differ only by two link
+replacements, checked against the local proof. #3034 supplies the
+original positive progression count for these O(H)-length windows.
+The separate Wave 476 theorem table is unchanged.
+
+Portable replay
+
+    sha256sum -c A303656_Wave477_SHA256SUMS.txt
+    python3 -I -B A303656_Wave477_replay.py | cmp - A303656_Wave477_receipt.txt -
+
+The checker uses the Python standard library. An optional
+--source-root PATH validates exact downloaded bytes under
+PATH/<commit>/<path>. Finitary replay does not replace the analytic
+short-count, weight or completion premises.
