@@ -1,0 +1,49 @@
+check_high_s.py: OK
+check_owner35.py: OK
+check_multiprime_allocation.py: OK
+MULTIPRIME.receipt.json: OK
+check_p3_29triple.py: OK
+P3-29TRIPLE.receipt.json: OK
+check_p3_floor_transfer.py: OK
+P3-29TAG1-TAIL.receipt.json: OK
+check_p3_owner35_floor.py: OK
+P3-OWNER35-FLOOR.receipt.json: OK
+check_p3_order17.py: OK
+P3-ORDER17.receipt.json: OK
+check_p3_singleton33.py: OK
+P3-SINGLETON33.receipt.json: OK
+check_p3_pair33.py: OK
+P3-PAIR33.receipt.json: OK
+check_p3_triple33.py: OK
+P3-TRIPLE33.receipt.json: OK
+check_p3_mixed_floor.py: OK
+P3-MIXED-FLOOR.receipt.json: OK
+check_p3_joint23.py: OK
+check_p3_capacity30.py: OK
+P3-CAPACITY30.receipt.json: OK
+CanonicalLift.lean: OK
+check_p3_canonical31.py: OK
+SingletonMask.lean: OK
+MixedThreshold.lean: OK
+JointLift.lean: OK
+StockCapacity.lean: OK
+StockImage.lean: OK
+check_p3_image31.py: OK
+P3-IMAGE31.receipt.json: OK
+ImageTransfer.lean: OK
+lean-toolchain: OK
+check_p3_image_transfer31.py: OK
+P3-IMAGE-TRANSFER31.md: OK
+P3-IMAGE-TRANSFER31.receipt.json: OK
+replay-p3-image-transfer31.sh: OK
+P3Owner33Ledger.lean: OK
+check_p3_owner33_ledger.py: OK
+P3-OWNER33-LEDGER.receipt.json: OK
+replay-p3-owner33-ledger.sh: OK
+P3-OWNER33-LEDGER.md: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'P3Owner33Ledger.one_raised_floor_excludes' depends on axioms: [propext, Quot.sound]
+'P3Owner33Ledger.native_quotient' does not depend on any axioms
+'P3Owner33Ledger.native_threshold' does not depend on any axioms
+'P3Owner33Ledger.native_owner33' depends on axioms: [propext, Quot.sound]
+Exact original ledger, 11 inherited stages and owner-33 partition replayed.
