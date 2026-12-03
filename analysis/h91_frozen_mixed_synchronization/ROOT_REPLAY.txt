@@ -1,0 +1,7 @@
+width 2000000001619537 exact synchronized depths {823: 2, 6163: 1}
+high restores outgoing 1000000003371312 incoming 3000000004990849 ((6163, 1, 662),) ((6163, 2, 5823),) ((0, 0), 1, 0, (0, -1), 1, 1) (0, 1)
+unsynced veto survives outgoing 1000000017490745 incoming 3000000019110282 ((6163, 1, 662),) ((4519, 1, 3958), (6163, 2, 918)) ((0, 1), 1, 0, (0, 0), 0, 0) (1, 1)
+common low odd veto outgoing 1000000003000249 incoming 3000000004619786 ((4519, 1, 4036), (6163, 1, 1776)) ((6163, 1, 1114),) ((1, 0), 1, 0, (0, 0), 0, 0) (1, 0)
+third layer restores outgoing 1000000033180531 incoming 3000000034800068 ((823, 3, 477),) ((823, 2, 497),) ((0, 0), 0, 0, (1, 0), 1, 1) (0, 1)
+joint high repair outgoing 1010569204266370 incoming 3010569205885907 ((823, 3, 445), (6163, 1, 662)) ((823, 2, 497), (6163, 2, 4149)) ((0, 0), 1, 0, (0, -1), 1, 1) (0, 1)
+new batch -2048 2048 ungated unsynced deltas 684 gated differences 28 high candidate steps 1 exact high reads 1 literal nonzero steps 657 net -3
