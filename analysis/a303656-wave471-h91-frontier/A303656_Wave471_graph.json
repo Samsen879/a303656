@@ -1,0 +1,895 @@
+{
+  "wave": 471,
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "inherited_index": {
+    "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+    "path": "analysis/research-index/audit.json",
+    "priority_356": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+    "priority_367": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+    "priority_693": "f563e903d1c083157a5ff3f94d906ce220a12cdf",
+    "priority_765_774_graph_sha256": "0d6c8f97427726d190386e3d3b7b665a4b2f600933c9cad33fb44606d809c027"
+  },
+  "arrow": "result to required source or explicitly typed relation",
+  "original_norm_target": "Frozen six-allocation cofactor after T=aV+b/V, with a,b nonzero in the original base coefficient domain and c=4ab rational. K=Q(sqrt(10)), L=K(sqrt(11)). The norm is from L(V) to K(V). H=Q(sqrt(-11)) is the auxiliary trace field, not the base norm field.",
+  "strict_scope": "Both A signs close via #3315 and #3321. B signs equivalent. Delta=110 impossible by #3330 at 2. Delta=11 global B test remains open in this pinned set. This index neither launches nor adjudicates later delta=11 work.",
+  "next_obligation": {
+    "branch": "original B+, delta=11",
+    "description": "A genuine global decision must retain the original sign and x-square class, the ordinary reciprocal locus, and the square (X+m)/22 on the surviving quartic. Both local sets and the genus-one equation alone are insufficient."
+  },
+  "nodes": [
+    {
+      "id": "pr3289",
+      "kind": "frontier_step",
+      "pr": 3289,
+      "commit": "2473a2b74f5e1ce2d9e670780334dbc284414298",
+      "manifest_git_blob": "9a107f015cdd5ddafcbff6e0b0f71523d3995784",
+      "title": "Exact A+ joint lift and mixed denominator screen",
+      "conclusion": "Earlier four genus-three covers plus two lift tests. For reduced q-denominator prime to 55, d=1, minus part even, and nontrivial plus part has only primes 1 mod 4.",
+      "limit": "Necessary on the stated denominator subfamily. Genuine matched 31/89 local controls do not imply a rational lift.",
+      "evidence_this_turn": "Exact source and published receipt hashes independently read back; no producer execution or new proof certification."
+    },
+    {
+      "id": "pr3292",
+      "kind": "frontier_step",
+      "pr": 3292,
+      "commit": "3fb7d8847b1515d6371ca21d152a8b21db22062e",
+      "manifest_git_blob": "3c27bea3de82bf57c21db47b7eea1758371e8826",
+      "title": "Rank two on the auxiliary genus-one curve",
+      "conclusion": "Exact rank two of Y^2=X(X^2-208725) over Q and odd index of the displayed generator subgroup. Two square tests retain the original coupling.",
+      "limit": "Auxiliary rational points and local reduction fibres do not provide a frozen integer witness.",
+      "evidence_this_turn": "Exact source and published receipt hashes independently read back; no producer execution or new proof certification."
+    },
+    {
+      "id": "pr3297",
+      "kind": "frontier_step",
+      "pr": 3297,
+      "commit": "5e9512502e1cf9706d9aa093a66a27d705ae5266",
+      "manifest_git_blob": "1804cd78fbd290dc8cdee2824be0b04286e86576",
+      "title": "Genus-five and genus-17 connected covers",
+      "conclusion": "First pullback genus five, full A+ genus seventeen. The 2-primary reduction sieve leaves 32/128 simultaneous states, 24 with integrality at 7,17,31.",
+      "limit": "Finite necessary conditions on the same d and sign. Ordinary rational points are not counted by those local states.",
+      "evidence_this_turn": "Exact source and published receipt hashes independently read back; no producer execution or new proof certification."
+    },
+    {
+      "id": "pr3302",
+      "kind": "frontier_step",
+      "pr": 3302,
+      "commit": "d4a9e3e0fed3d02cd6d31a2f9ac3b9d2d917a82d",
+      "manifest_git_blob": "f259fd39df1e59ca29ece2d300ea4952c7560dd6",
+      "title": "Biquadratic quotients and restriction-of-scalars Prym",
+      "conclusion": "Intermediate genera 9,9,5. The mixed genus-five quotient is a signed-doubling square pullback. Its Prym is a Weil restriction of the indicated elliptic factor over Q(sqrt(-11)).",
+      "limit": "This identifies rank tasks but does not compute the ranks or give a point on an original lift.",
+      "evidence_this_turn": "Exact source and published receipt hashes independently read back; no producer execution or new proof certification."
+    },
+    {
+      "id": "pr3305",
+      "kind": "frontier_step",
+      "pr": 3305,
+      "commit": "92758376a231039df86b5bd4af3385849494b4ec",
+      "manifest_git_blob": "78022fcb66b012024d35c725665f8f79ddfca73a",
+      "title": "First number-field 2-isogeny descent",
+      "conclusion": "Exact rank one for d=1,11 over Q(sqrt(-11)); for d=10,110 the rigorous range is 1 to 3. Both companion images determined exactly.",
+      "limit": "The complete finite local screen is an upper bound until a class is represented. These are number-field ranks, not integer witnesses.",
+      "evidence_this_turn": "Exact source and published receipt hashes independently read back; no producer execution or new proof certification."
+    },
+    {
+      "id": "pr3310",
+      "kind": "frontier_step",
+      "pr": 3310,
+      "commit": "cd987520c364eaa27a96770858ce001745eb9ad7",
+      "manifest_git_blob": "753dee3fd68c3bf0a1ccfbfc125770adb8c02631",
+      "title": "Second number-field Prym rank via Cassels-Tate",
+      "conclusion": "Nontrivial alternating pairing on the remaining quotient by torsion forces exact rank one for d=10,110, without a finiteness assumption on Sha.",
+      "limit": "Applies to the exact Prym factor from the signed lift, not to the rational point set of the full cover by itself.",
+      "evidence_this_turn": "Exact source and published receipt hashes independently read back; no producer execution or new proof certification."
+    },
+    {
+      "id": "pr3315",
+      "kind": "frontier_step",
+      "pr": 3315,
+      "commit": "817c61d07cfa3f583de903ae9aa98111e8bd7a7e",
+      "manifest_git_blob": "a3a702706ea4699e8111d29dfd1ce3b7ac2e16c4",
+      "title": "No affine rational points on the four mixed quotients",
+      "conclusion": "All four mixed genus-five curves have exactly two rational points, both at infinity. Uses both exact ranks, valid reduction images and both formal logarithm lines.",
+      "limit": "A statement on the actual rational mixed curves. Transfer to the original reciprocal trace requires the ordinary A+ map.",
+      "evidence_this_turn": "Exact source and published receipt hashes independently read back; no producer execution or new proof certification."
+    },
+    {
+      "id": "pr3321",
+      "kind": "frontier_step",
+      "pr": 3321,
+      "commit": "821285987c931d2e518c64be4a7cbac23d8f7694",
+      "manifest_git_blob": "15b80b57073bfabc9c5c05c42a5f3410e50b3a75",
+      "title": "Both original A signs removed and exact B norm criterion",
+      "conclusion": "A+ transfers to the finite mixed curves and is excluded; the original elliptic torsion translation exchanges A+ and A-, and B+ and B-. After sign normalization, B+/delta square with delta=11 or 110 is necessary and sufficient for the fixed reciprocal function-field norm.",
+      "limit": "Conditional on the pinned no-affine-point theorem and original root-field normalization. The B square and integer specializations are separate.",
+      "evidence_this_turn": "Independent ordinary A-map, original torsion sign and exceptional-parameter arithmetic. Rank/tangent theorem, original root degree and factor-norm argument remain inherited."
+    },
+    {
+      "id": "pr3326",
+      "kind": "frontier_step",
+      "pr": 3326,
+      "commit": "a989a31c0d83c74176eb3c14975e476901fae758",
+      "manifest_git_blob": "9ed415f5e0ee7c4b506ab385f43d0118f90f81de",
+      "title": "Split-5 local classification for the exact B square equation",
+      "conclusion": "At both split places with one rational c: delta=11 permits integral classes 0 or 2 mod 5, or an even pole with leading unit 1 or 4; delta=110 requires odd pole depth and leading unit 2 or 3.",
+      "limit": "Hensel proves sufficiency for the local equation at the two places. There is no global B, norm, or integer consequence from local solubility alone.",
+      "evidence_this_turn": "Exact source and published receipt hashes independently read back; no producer execution or new proof certification."
+    },
+    {
+      "id": "pr3330",
+      "kind": "frontier_step",
+      "pr": 3330,
+      "commit": "651db035e06136ac4a80bd686e03343bfccd04d9",
+      "manifest_git_blob": "c41f5b44adcc06abd6b666fea1219d15aca7b6d1",
+      "title": "Dyadic exclusion of delta=110 and surviving delta=11 pullback",
+      "conclusion": "The exact signed original delta=110 B branch is impossible at 2. Delta=11 permits exactly c=2 mod 4 locally at 2. The genus-one pullback w^2=3036m^4-6160m^2+3125 retains the rational square test (X+m)/22.",
+      "limit": "This closes one global candidate via a local obstruction. The remaining branch still requires the original ordinary, sign and elliptic square-class scope, along with the square test. No global delta=11 or native integer witness is asserted.",
+      "evidence_this_turn": "Exact source and published receipt hashes independently read back; no producer execution or new proof certification."
+    },
+    {
+      "id": "pr3208",
+      "kind": "upstream_scope",
+      "pr": 3208,
+      "commit": "4cc514239eb6b380e43dfa6002b7a944dd4e380d",
+      "description": "Frozen even depth-two cofactor, corrected orientation and all six split allocations."
+    },
+    {
+      "id": "pr3250",
+      "kind": "upstream_scope",
+      "pr": 3250,
+      "commit": "a382917affdde82aea01d0a933ea8d7ef400fc3a",
+      "description": "Exact original root-field degrees and monomial norm obstruction for all positive exponents."
+    },
+    {
+      "id": "pr3253",
+      "kind": "upstream_scope",
+      "pr": 3253,
+      "commit": "c6a1ffa858200988daf50d4ace285fe98ca1fccc",
+      "description": "Reciprocal fibre and invariant-valuation obstruction for integral nonzero product, and odd-degree precomposition."
+    },
+    {
+      "id": "pr3258",
+      "kind": "upstream_scope",
+      "pr": 3258,
+      "commit": "f0b37adc336427e0e52bf4e4f107c23636a6b5a3",
+      "description": "Exact reciprocal trace-square criterion and denominator-complete finite exclusion up to 4096."
+    },
+    {
+      "id": "pr3262",
+      "kind": "upstream_scope",
+      "pr": 3262,
+      "commit": "b60ba69d30ad811ad1957bdff1f70f0e04778d69",
+      "description": "Elliptic model of the descended norm-square locus and local/global separation in a fixed coset."
+    },
+    {
+      "id": "pr3272",
+      "kind": "upstream_scope",
+      "pr": 3272,
+      "commit": "16df5db8ddfd4377b15939379cfe779ef4eec3ae",
+      "description": "Four original trace cosets and two distinct polar denominator conditions."
+    },
+    {
+      "id": "pr3279",
+      "kind": "upstream_scope",
+      "pr": 3279,
+      "commit": "0e9baf2d5ec2ef765343219fbf1fc1ea7e2ea481",
+      "description": "Unique A+ fourth-power twist gamma=-44+10s in the stated original scope."
+    },
+    {
+      "id": "pr3284",
+      "kind": "upstream_scope",
+      "pr": 3284,
+      "commit": "8b1e87302d2a2bce903480076d9501ea93d4cfaf",
+      "description": "Translated original A+ genus-three models and exact rational lift conditions."
+    },
+    {
+      "id": "frontier3330",
+      "kind": "index_frontier",
+      "description": "Among the exact listed sources through #3330, the ordinary original rational-c reciprocal norm has only B delta=11 outstanding. This describes the pinned inventory, not an assertion about later work."
+    },
+    {
+      "id": "original_integer",
+      "kind": "scope_boundary",
+      "description": "No newly completed frozen H91 integer witness or arbitrary-cofactor norm theorem. The historical nine marked positive identities, 47 negative gates and e=73 are inherited."
+    },
+    {
+      "id": "bridge471",
+      "kind": "fresh_bounded_audit",
+      "description": "Coefficientwise A-map identities, exact original elliptic sign and matching exceptional 89-pole, and new rational 2P adverse on the common elliptic quotient. No delta=11 global B work."
+    },
+    {
+      "id": "fisher",
+      "kind": "external_theory",
+      "url": "https://arxiv.org/pdf/1509.03234",
+      "description": "Fisher pushout pairing theorem invoked by #3310, recorded as an inherited proof input."
+    }
+  ],
+  "edges": [
+    {
+      "from": "pr3250",
+      "to": "pr3208",
+      "kind": "frozen_input",
+      "obligation": "Actual cofactor and orientation, not arbitrary integer cofactors."
+    },
+    {
+      "from": "pr3253",
+      "to": "pr3250",
+      "kind": "algebraic_input",
+      "obligation": "Original irreducibility, tower degrees and fixed-root fibre."
+    },
+    {
+      "from": "pr3253",
+      "to": "pr3208",
+      "kind": "frozen_input",
+      "obligation": "The coefficients of the same frozen branch."
+    },
+    {
+      "from": "pr3258",
+      "to": "pr3253",
+      "kind": "algebraic_input",
+      "obligation": "Actual reciprocal quadratic, original cofactor and field normalization."
+    },
+    {
+      "from": "pr3258",
+      "to": "pr3250",
+      "kind": "algebraic_input",
+      "obligation": "Actual root degrees and unit-root presentation at good primes."
+    },
+    {
+      "from": "pr3262",
+      "to": "pr3258",
+      "kind": "algebraic_input",
+      "obligation": "Descended norm-square equation and the real fibre-square obligation."
+    },
+    {
+      "from": "pr3272",
+      "to": "pr3262",
+      "kind": "algebraic_input",
+      "obligation": "Elliptic model for descended square."
+    },
+    {
+      "from": "pr3272",
+      "to": "pr3258",
+      "kind": "algebraic_input",
+      "obligation": "Trace-square test in the correct root field."
+    },
+    {
+      "from": "pr3279",
+      "to": "pr3272",
+      "kind": "algebraic_input",
+      "obligation": "A+ trace coset and second-pole condition."
+    },
+    {
+      "from": "pr3284",
+      "to": "pr3279",
+      "kind": "algebraic_input",
+      "obligation": "Unique A+ twist and coefficient orientation."
+    },
+    {
+      "from": "pr3289",
+      "to": "pr3284",
+      "kind": "algebraic_input",
+      "obligation": "Exact translated point, four genus-three curves and the ordinary locus."
+    },
+    {
+      "from": "pr3292",
+      "to": "pr3289",
+      "kind": "algebraic_input",
+      "obligation": "Original joint-lift quadrics, uv coupling and twist list."
+    },
+    {
+      "from": "pr3297",
+      "to": "pr3292",
+      "kind": "rank_premise",
+      "obligation": "Auxiliary rank two and odd-index subgroup for 2-primary reductions."
+    },
+    {
+      "from": "pr3297",
+      "to": "pr3284",
+      "kind": "algebraic_input",
+      "obligation": "Actual original elliptic translation and ordinary exclusions."
+    },
+    {
+      "from": "pr3302",
+      "to": "pr3297",
+      "kind": "algebraic_input",
+      "obligation": "Common cover, degree/ramification and Kummer square classes."
+    },
+    {
+      "from": "pr3302",
+      "to": "pr3284",
+      "kind": "algebraic_input",
+      "obligation": "Physical A+ elliptic parameters for the signed quotient."
+    },
+    {
+      "from": "pr3305",
+      "to": "pr3302",
+      "kind": "algebraic_input",
+      "obligation": "Actual restriction-of-scalars Prym factors, not an auxiliary rank guess."
+    },
+    {
+      "from": "pr3310",
+      "to": "pr3305",
+      "kind": "descent_premise",
+      "obligation": "Complete first descent and exact companion image."
+    },
+    {
+      "from": "pr3310",
+      "to": "pr3302",
+      "kind": "algebraic_input",
+      "obligation": "Identification of the d=10/110 factor in the exact mixed quotient."
+    },
+    {
+      "from": "pr3310",
+      "to": "fisher",
+      "kind": "theoretical_premise",
+      "obligation": "Cassels–Tate pushout formula; no assumption on finiteness of Sha."
+    },
+    {
+      "from": "pr3315",
+      "to": "pr3305",
+      "kind": "rank_premise",
+      "obligation": "Rank one for base d=1 and its d=11 isomorphic twist."
+    },
+    {
+      "from": "pr3315",
+      "to": "pr3310",
+      "kind": "rank_premise",
+      "obligation": "Rank one for base d=10 and its d=110 isomorphic twist."
+    },
+    {
+      "from": "pr3315",
+      "to": "pr3302",
+      "kind": "algebraic_input",
+      "obligation": "Actual mixed quotient and normalization of q."
+    },
+    {
+      "from": "pr3315",
+      "to": "pr3284",
+      "kind": "algebraic_input",
+      "obligation": "Ordinary original A+ exclusions for application to the lift."
+    },
+    {
+      "from": "pr3321",
+      "to": "pr3315",
+      "kind": "global_rational_premise",
+      "obligation": "Four exact mixed quotients have no affine rational points."
+    },
+    {
+      "from": "pr3321",
+      "to": "pr3258",
+      "kind": "algebraic_input",
+      "obligation": "Original trace-square and fixed fibre/norm criterion."
+    },
+    {
+      "from": "pr3321",
+      "to": "pr3272",
+      "kind": "algebraic_input",
+      "obligation": "Original elliptic norm root, its trace cosets and torsion translation."
+    },
+    {
+      "from": "pr3321",
+      "to": "pr3289",
+      "kind": "algebraic_input",
+      "obligation": "Separate L-square and half-sum tests in the secant."
+    },
+    {
+      "from": "pr3321",
+      "to": "pr3302",
+      "kind": "algebraic_input",
+      "obligation": "Signed mixed-product map and finite target quotient."
+    },
+    {
+      "from": "pr3321",
+      "to": "pr3208",
+      "kind": "frozen_input",
+      "obligation": "The literal cofactor and orientation in all six allocations."
+    },
+    {
+      "from": "pr3326",
+      "to": "pr3321",
+      "kind": "algebraic_input",
+      "obligation": "Exact original B square equation and two surviving twists."
+    },
+    {
+      "from": "pr3330",
+      "to": "pr3321",
+      "kind": "algebraic_input",
+      "obligation": "Signed original B+ criterion; no substitution of a descended-square surrogate."
+    },
+    {
+      "from": "pr3330",
+      "to": "pr3326",
+      "kind": "local_intersection",
+      "obligation": "Complementary split-5 local condition; dyadic exclusion is separate."
+    },
+    {
+      "from": "frontier3330",
+      "to": "pr3321",
+      "kind": "summary",
+      "obligation": "A-sign exclusion and exact reciprocal function-field norm bridge."
+    },
+    {
+      "from": "frontier3330",
+      "to": "pr3326",
+      "kind": "summary",
+      "obligation": "Local split-5 restrictions only."
+    },
+    {
+      "from": "frontier3330",
+      "to": "pr3330",
+      "kind": "summary",
+      "obligation": "Exclusion of delta=110 and surviving delta=11 obligation."
+    },
+    {
+      "from": "frontier3330",
+      "to": "original_integer",
+      "kind": "scope_boundary",
+      "obligation": "A theorem for a rational function field does not construct or classify arbitrary integer specializations."
+    },
+    {
+      "from": "bridge471",
+      "to": "pr3321",
+      "kind": "audit_target",
+      "obligation": "Audit of original A map and sign, not a rerun of the 2-primary tangent proof."
+    },
+    {
+      "from": "bridge471",
+      "to": "pr3289",
+      "kind": "audit_context",
+      "obligation": "Retains the separate L-square test under inversion."
+    }
+  ],
+  "source_pins": [
+    {
+      "node": "pr3289",
+      "commit": "2473a2b74f5e1ce2d9e670780334dbc284414298",
+      "path": "analysis/h91-Aplus-mixed-denominator-lift-obstruction/PROOF.md",
+      "git_blob": "ac35678eebc0b9c3c82fa209f49e1d338ad4b345",
+      "sha256": "b4e10c351ee3c63200f2231718533ac3fffa3a1ba6cae04e750af3e0b4decd4b",
+      "bytes": 3905
+    },
+    {
+      "node": "pr3289",
+      "commit": "2473a2b74f5e1ce2d9e670780334dbc284414298",
+      "path": "analysis/h91-Aplus-mixed-denominator-lift-obstruction/SHA256SUMS.txt",
+      "git_blob": "9a107f015cdd5ddafcbff6e0b0f71523d3995784",
+      "sha256": "7264d0dacd4442d4eab67e3adb9063d0e06832b88343ce463a65c11b1145404f",
+      "bytes": 233
+    },
+    {
+      "node": "pr3289",
+      "commit": "2473a2b74f5e1ce2d9e670780334dbc284414298",
+      "path": "analysis/h91-Aplus-mixed-denominator-lift-obstruction/verify.py",
+      "git_blob": "b0cbc0c9c6bf8aba8de3e8abc5902e767a2d0832",
+      "sha256": "da71f143c41bec3f3f7c770021a153a1c9057aa89a00ccd2b0fd0a28d09c9ed9",
+      "bytes": 1549
+    },
+    {
+      "node": "pr3289",
+      "commit": "2473a2b74f5e1ce2d9e670780334dbc284414298",
+      "path": "analysis/h91-Aplus-mixed-denominator-lift-obstruction/ROOT_REPLAY.txt",
+      "git_blob": "f2c9c21b73db66ea1badcd305782f7bac7b921b2",
+      "sha256": "9dd80e76059570e5747876f3fc02903e64caaaba4f810ab362188c8fe89bb7e4",
+      "bytes": 32
+    },
+    {
+      "node": "pr3292",
+      "commit": "3fb7d8847b1515d6371ca21d152a8b21db22062e",
+      "path": "analysis/h91-Aplus-joint-lift-rank-two/PROOF.md",
+      "git_blob": "31e7e33ab6d3b0d26325d805c99b31196773e2f8",
+      "sha256": "8976dcab4b9114ecff90867253c0564216dc234c9fd3bc42c6143fa26ae8f839",
+      "bytes": 3550
+    },
+    {
+      "node": "pr3292",
+      "commit": "3fb7d8847b1515d6371ca21d152a8b21db22062e",
+      "path": "analysis/h91-Aplus-joint-lift-rank-two/SHA256SUMS.txt",
+      "git_blob": "3c27bea3de82bf57c21db47b7eea1758371e8826",
+      "sha256": "f9e434736d7ae88ceb99b0fea90abf8db6da182bfd87961307feb7943c59f2ab",
+      "bytes": 233
+    },
+    {
+      "node": "pr3292",
+      "commit": "3fb7d8847b1515d6371ca21d152a8b21db22062e",
+      "path": "analysis/h91-Aplus-joint-lift-rank-two/verify.py",
+      "git_blob": "68b8f72b27aaf992dcc9cd4aff197113d9becc92",
+      "sha256": "08324565f9355e123d318e0285ffd9b8fe61fc3a02f6fbbace070bd84e191f06",
+      "bytes": 2167
+    },
+    {
+      "node": "pr3292",
+      "commit": "3fb7d8847b1515d6371ca21d152a8b21db22062e",
+      "path": "analysis/h91-Aplus-joint-lift-rank-two/ROOT_REPLAY.txt",
+      "git_blob": "143c6673f4333c8c30fd73101ba422917b187914",
+      "sha256": "4e8af21cf7abccd44ec3f571f4b1c333fc8a2d6a3f23a6615293c7658a0ff8a9",
+      "bytes": 70
+    },
+    {
+      "node": "pr3297",
+      "commit": "5e9512502e1cf9706d9aa093a66a27d705ae5266",
+      "path": "analysis/h91-Aplus-genus17-cover/PROOF.md",
+      "git_blob": "08d32d72212a60b96bd3be63b56a69521fc918e7",
+      "sha256": "9b11884dacdd7fa0b12f54bcb57334f923d01ab363ad6e31bf0f5bfeb194729d",
+      "bytes": 4244
+    },
+    {
+      "node": "pr3297",
+      "commit": "5e9512502e1cf9706d9aa093a66a27d705ae5266",
+      "path": "analysis/h91-Aplus-genus17-cover/SHA256SUMS.txt",
+      "git_blob": "1804cd78fbd290dc8cdee2824be0b04286e86576",
+      "sha256": "ba31108c5f8c34651856dd0643fb7ca1f55118c93b2a4211f121f5637272999a",
+      "bytes": 233
+    },
+    {
+      "node": "pr3297",
+      "commit": "5e9512502e1cf9706d9aa093a66a27d705ae5266",
+      "path": "analysis/h91-Aplus-genus17-cover/verify.py",
+      "git_blob": "b04b618296024f43d5754bdff172b2c4982ff84d",
+      "sha256": "2f14281cfbe41c083dd21c5d5214e4515f2e0512b54628eabb1f1600049df985",
+      "bytes": 3454
+    },
+    {
+      "node": "pr3297",
+      "commit": "5e9512502e1cf9706d9aa093a66a27d705ae5266",
+      "path": "analysis/h91-Aplus-genus17-cover/ROOT_REPLAY.txt",
+      "git_blob": "b6adb53ab5ca3b153574a1224b7ccd82ca4a7ae1",
+      "sha256": "2bbcee89cbf175f037a708297a073ba239bd40225971718c0c685f05a6416bb6",
+      "bytes": 59
+    },
+    {
+      "node": "pr3302",
+      "commit": "d4a9e3e0fed3d02cd6d31a2f9ac3b9d2d917a82d",
+      "path": "analysis/h91-genus17-rational-quotients/PROOF.md",
+      "git_blob": "1cc8747e35682329cfca41cc4fdde18228cfbdb5",
+      "sha256": "4fc468dba6a6f78d86b80b2f38095488bd2ced4a39ce99882b089b092d55b7f2",
+      "bytes": 6122
+    },
+    {
+      "node": "pr3302",
+      "commit": "d4a9e3e0fed3d02cd6d31a2f9ac3b9d2d917a82d",
+      "path": "analysis/h91-genus17-rational-quotients/SHA256SUMS.txt",
+      "git_blob": "f259fd39df1e59ca29ece2d300ea4952c7560dd6",
+      "sha256": "2c39b63ac0935b9914fa92ee7da1899388d46417e3982b829ef2af0d1d8a8376",
+      "bytes": 233
+    },
+    {
+      "node": "pr3302",
+      "commit": "d4a9e3e0fed3d02cd6d31a2f9ac3b9d2d917a82d",
+      "path": "analysis/h91-genus17-rational-quotients/verify.py",
+      "git_blob": "c793a13a58c9fd90141c20277d5bdf527ba45dda",
+      "sha256": "62f30bce6b0be0604c87f0f93e015d083c21b264b8898413c705001ee175e52c",
+      "bytes": 1350
+    },
+    {
+      "node": "pr3302",
+      "commit": "d4a9e3e0fed3d02cd6d31a2f9ac3b9d2d917a82d",
+      "path": "analysis/h91-genus17-rational-quotients/ROOT_REPLAY.txt",
+      "git_blob": "c4427868e34ff5a66aaf5238cdadea2ca64f314c",
+      "sha256": "ea8cc9a45de3f5c7f4ab6798cc58f35b7fe9b539ac5cc0361b9b8ee7a4a15563",
+      "bytes": 63
+    },
+    {
+      "node": "pr3305",
+      "commit": "92758376a231039df86b5bd4af3385849494b4ec",
+      "path": "analysis/h91-prym-number-field-2-isogeny-descent/PROOF.md",
+      "git_blob": "aac8ba1fe9d1e7c0197fa84e6fd12c7cc6af24e6",
+      "sha256": "c4515a225deb54862638c5d787f28fc3aa3b07057e6b90489abd1f4fe6ec75ff",
+      "bytes": 4853
+    },
+    {
+      "node": "pr3305",
+      "commit": "92758376a231039df86b5bd4af3385849494b4ec",
+      "path": "analysis/h91-prym-number-field-2-isogeny-descent/SHA256SUMS.txt",
+      "git_blob": "78022fcb66b012024d35c725665f8f79ddfca73a",
+      "sha256": "23dcbe707c11e2e13f9da71d52fd5140300289049b145b351607f70741f82370",
+      "bytes": 233
+    },
+    {
+      "node": "pr3305",
+      "commit": "92758376a231039df86b5bd4af3385849494b4ec",
+      "path": "analysis/h91-prym-number-field-2-isogeny-descent/verify.py",
+      "git_blob": "2685cad035772620f408de70dd70930570a85603",
+      "sha256": "367dc8c97c3b8328a09a9c88d22024a120764026027ddee72cbf3acae9576790",
+      "bytes": 3406
+    },
+    {
+      "node": "pr3305",
+      "commit": "92758376a231039df86b5bd4af3385849494b4ec",
+      "path": "analysis/h91-prym-number-field-2-isogeny-descent/ROOT_REPLAY.txt",
+      "git_blob": "609352decca1c9e331b8c17562714399cae0aa96",
+      "sha256": "9bfa3e30e26002745e58c698099642dfbefaef390a938c4978532515c03c35f8",
+      "bytes": 66
+    },
+    {
+      "node": "pr3310",
+      "commit": "cd987520c364eaa27a96770858ce001745eb9ad7",
+      "path": "analysis/h91-prym-d10-cassels-tate-obstruction/PROOF.md",
+      "git_blob": "42adbc311e5e10c52ff80d289d1855e41a7532a3",
+      "sha256": "4dd70dc3449607db7c87c7ae9b29e544c8e42c7674dc80e32efa2fa39839c985",
+      "bytes": 3760
+    },
+    {
+      "node": "pr3310",
+      "commit": "cd987520c364eaa27a96770858ce001745eb9ad7",
+      "path": "analysis/h91-prym-d10-cassels-tate-obstruction/SHA256SUMS.txt",
+      "git_blob": "753dee3fd68c3bf0a1ccfbfc125770adb8c02631",
+      "sha256": "1df6f517ff462ae347784d6734e207920d609719da492d01b0e2f01bada1b761",
+      "bytes": 233
+    },
+    {
+      "node": "pr3310",
+      "commit": "cd987520c364eaa27a96770858ce001745eb9ad7",
+      "path": "analysis/h91-prym-d10-cassels-tate-obstruction/verify.py",
+      "git_blob": "d8ef37496b099441d2e2ad73612ed5074fbc2e4d",
+      "sha256": "12648133dc8fdc8185445f1be1f4e58dde90744ebdafa86d899cc55994285d38",
+      "bytes": 2475
+    },
+    {
+      "node": "pr3310",
+      "commit": "cd987520c364eaa27a96770858ce001745eb9ad7",
+      "path": "analysis/h91-prym-d10-cassels-tate-obstruction/ROOT_REPLAY.txt",
+      "git_blob": "b5e8ca75be860883145faed9bcb4ccc2d081bd92",
+      "sha256": "97f44225404a1a34eda8418db7d3123028f94240c47c7e2e5f7c386d59bc9efb",
+      "bytes": 31
+    },
+    {
+      "node": "pr3315",
+      "commit": "817c61d07cfa3f583de903ae9aa98111e8bd7a7e",
+      "path": "analysis/h91-mixed-four-covers-rank-one-rational-points/PROOF.md",
+      "git_blob": "a54a6b53f259c1fca3a32ba94016afb7fc2a068f",
+      "sha256": "58ae9a986beb1f7dc602b0ce718f7ea56ac0b5228dac2fbf769e26dd91b95ca2",
+      "bytes": 6085
+    },
+    {
+      "node": "pr3315",
+      "commit": "817c61d07cfa3f583de903ae9aa98111e8bd7a7e",
+      "path": "analysis/h91-mixed-four-covers-rank-one-rational-points/SHA256SUMS.txt",
+      "git_blob": "a3a702706ea4699e8111d29dfd1ce3b7ac2e16c4",
+      "sha256": "52ece32d32d3a0b2da0a065c5273a69c9d30e026d7c14462b364aeb9a414f4cd",
+      "bytes": 233
+    },
+    {
+      "node": "pr3315",
+      "commit": "817c61d07cfa3f583de903ae9aa98111e8bd7a7e",
+      "path": "analysis/h91-mixed-four-covers-rank-one-rational-points/verify.py",
+      "git_blob": "6826a5f6fef6e5c542cde872bb01d7d47f95e902",
+      "sha256": "225e9113c30af2818af11d9cddcad3898b709ee6593346bc41420b1cd5c045ae",
+      "bytes": 3309
+    },
+    {
+      "node": "pr3315",
+      "commit": "817c61d07cfa3f583de903ae9aa98111e8bd7a7e",
+      "path": "analysis/h91-mixed-four-covers-rank-one-rational-points/ROOT_REPLAY.txt",
+      "git_blob": "8fd03e1fae9e184d374bfaa8c1afd60efa3350fc",
+      "sha256": "3ba9e7afb71137cb9ecc78c3f628167ff6b44482b9f61861388b90bd26937028",
+      "bytes": 390
+    },
+    {
+      "node": "pr3321",
+      "commit": "821285987c931d2e518c64be4a7cbac23d8f7694",
+      "path": "analysis/h91-original-reciprocal-norm-remaining-B/PROOF.md",
+      "git_blob": "f9754dc23c563fc9327f68234b0909f7202de8f4",
+      "sha256": "8c2fe049d7ef5c0eb00fc551f9111c74c61a85583e3fe7be65e412fbbc608b56",
+      "bytes": 8655
+    },
+    {
+      "node": "pr3321",
+      "commit": "821285987c931d2e518c64be4a7cbac23d8f7694",
+      "path": "analysis/h91-original-reciprocal-norm-remaining-B/SHA256SUMS.txt",
+      "git_blob": "15b80b57073bfabc9c5c05c42a5f3410e50b3a75",
+      "sha256": "8b2c30c313c41f64fbc77cbd7e2755c4c60734fd3f7b24a2d56cfde8c426415e",
+      "bytes": 233
+    },
+    {
+      "node": "pr3321",
+      "commit": "821285987c931d2e518c64be4a7cbac23d8f7694",
+      "path": "analysis/h91-original-reciprocal-norm-remaining-B/verify.py",
+      "git_blob": "66acc748ea44bd73dba8d79d9667a6890ae5261d",
+      "sha256": "26a5884db36000e56263d6c0551d03c7886fca9cf2fc245e0773c676a16cc01d",
+      "bytes": 4105
+    },
+    {
+      "node": "pr3321",
+      "commit": "821285987c931d2e518c64be4a7cbac23d8f7694",
+      "path": "analysis/h91-original-reciprocal-norm-remaining-B/ROOT_REPLAY.txt",
+      "git_blob": "7b164bcc516492ee31b95f69b63278f1077d88a2",
+      "sha256": "1c6e0aad0ed61fbf12b1c62c7e6b303c1c53471d592bde9c29f201d3ce5ddcd6",
+      "bytes": 478
+    },
+    {
+      "node": "pr3326",
+      "commit": "a989a31c0d83c74176eb3c14975e476901fae758",
+      "path": "analysis/h91-B-split-five-local-classification/PROOF.md",
+      "git_blob": "64747f7b162865e6736bc68defa68d2135d32c60",
+      "sha256": "79c96538b4110508d80b5215e8f33676f72efe59a2fa14d73f06ab7b66a837ee",
+      "bytes": 2737
+    },
+    {
+      "node": "pr3326",
+      "commit": "a989a31c0d83c74176eb3c14975e476901fae758",
+      "path": "analysis/h91-B-split-five-local-classification/SHA256SUMS.txt",
+      "git_blob": "9ed415f5e0ee7c4b506ab385f43d0118f90f81de",
+      "sha256": "65efe03b1c1cecbe8ddd0222ad913b744eb803e44f43c578704139d4f3dd9899",
+      "bytes": 233
+    },
+    {
+      "node": "pr3326",
+      "commit": "a989a31c0d83c74176eb3c14975e476901fae758",
+      "path": "analysis/h91-B-split-five-local-classification/verify.py",
+      "git_blob": "05800a305dbdfc0fef9693273dbde5b3c0596af5",
+      "sha256": "93b237de83a36080db2288017f5ba2efcea77f8d4478fc7b81e039da8105331a",
+      "bytes": 1804
+    },
+    {
+      "node": "pr3326",
+      "commit": "a989a31c0d83c74176eb3c14975e476901fae758",
+      "path": "analysis/h91-B-split-five-local-classification/ROOT_REPLAY.txt",
+      "git_blob": "9b0bc6a365d091be3c52ff282bded0753af15c92",
+      "sha256": "2ccf47516f306b9e72a69647237bdeb869a69d7d7ce1a64820f0e937b0926641",
+      "bytes": 80
+    },
+    {
+      "node": "pr3330",
+      "commit": "651db035e06136ac4a80bd686e03343bfccd04d9",
+      "path": "analysis/h91-B-dyadic-obstruction-and-genus-one/PROOF.md",
+      "git_blob": "9f01e4bcfce380730b67fdd83b810058dfc803e0",
+      "sha256": "a9f56fd220f196b7539878e93e544e1f7d43dd5166c9543dda721073cf230815",
+      "bytes": 3980
+    },
+    {
+      "node": "pr3330",
+      "commit": "651db035e06136ac4a80bd686e03343bfccd04d9",
+      "path": "analysis/h91-B-dyadic-obstruction-and-genus-one/SHA256SUMS.txt",
+      "git_blob": "c41f5b44adcc06abd6b666fea1219d15aca7b6d1",
+      "sha256": "e1db0a319731582082c8116146a7f67fc2995669ea9303742f730a9d96b989a6",
+      "bytes": 233
+    },
+    {
+      "node": "pr3330",
+      "commit": "651db035e06136ac4a80bd686e03343bfccd04d9",
+      "path": "analysis/h91-B-dyadic-obstruction-and-genus-one/verify.py",
+      "git_blob": "cb22e9853662b26bc71789ddbaf9c39493595f6b",
+      "sha256": "d16c28321563d0915bf35e6ab63383fb2420edf533af05ed60e1890e7b96c935",
+      "bytes": 2128
+    },
+    {
+      "node": "pr3330",
+      "commit": "651db035e06136ac4a80bd686e03343bfccd04d9",
+      "path": "analysis/h91-B-dyadic-obstruction-and-genus-one/ROOT_REPLAY.txt",
+      "git_blob": "2b61e4e68a98fbdcadc81945db65f658221e79f7",
+      "sha256": "7c8adb7e06393aeae2fe1732eea3aedb0ab29ab47c9c64163afb5c3ab0dc89b4",
+      "bytes": 224
+    },
+    {
+      "node": "pr3208",
+      "commit": "4cc514239eb6b380e43dfa6002b7a944dd4e380d",
+      "path": "analysis/h91-even-rational-chart-obstruction/REPLAY.md",
+      "git_blob": "d02de700109f70b531057f66821dddee0f800318",
+      "sha256": "1fda871b5175e8e8a65538509b62ed2bf4933e6d1164a90bf308f9de4092a4b3",
+      "bytes": 617
+    },
+    {
+      "node": "pr3208",
+      "commit": "4cc514239eb6b380e43dfa6002b7a944dd4e380d",
+      "path": "analysis/h91-even-rational-chart-obstruction/SHA256SUMS.txt",
+      "git_blob": "ca3e7f04c262558356ee83c6f9d9d9e24af09202",
+      "sha256": "81075c1a4ff0acac989e4de53d38947a45a38ed6d4663c37bb852c500c2288c1",
+      "bytes": 554
+    },
+    {
+      "node": "pr3250",
+      "commit": "a382917affdde82aea01d0a933ea8d7ef400fc3a",
+      "path": "analysis/h91-all-monomial-norm-obstruction/PROOF.md",
+      "git_blob": "8947b7a4f2476bcfb26ce838dc3cb33924ca32b8",
+      "sha256": "4be5bd67bc752710608d64ea94ca7241f080dce64ab80d704713b43cb294bba1",
+      "bytes": 4566
+    },
+    {
+      "node": "pr3250",
+      "commit": "a382917affdde82aea01d0a933ea8d7ef400fc3a",
+      "path": "analysis/h91-all-monomial-norm-obstruction/SHA256SUMS.txt",
+      "git_blob": "471e170344d236a16cfcfba1ee3e87a37ae52110",
+      "sha256": "c35762fb10d6f2f9f9959a82d841d8f8187f5af7307211df249f6c7b90fac383",
+      "bytes": 391
+    },
+    {
+      "node": "pr3253",
+      "commit": "c6a1ffa858200988daf50d4ace285fe98ca1fccc",
+      "path": "analysis/h91-reciprocal-quadratic-obstruction/PROOF.md",
+      "git_blob": "2f3694f42731d135833029c961bef8aa49e939c0",
+      "sha256": "ed2ed6a8a823a5c9276af7ec5c318d0b5cca60bc9538ad0de2e6a77d5123eeca",
+      "bytes": 3977
+    },
+    {
+      "node": "pr3253",
+      "commit": "c6a1ffa858200988daf50d4ace285fe98ca1fccc",
+      "path": "analysis/h91-reciprocal-quadratic-obstruction/SHA256SUMS.txt",
+      "git_blob": "9749e9b845998207961dc06e6f5e8ab9c2097a76",
+      "sha256": "891e8a3bfc70b1aa4fa66185c2628f9003e0d4443ff3a70717be1cf843163d19",
+      "bytes": 233
+    },
+    {
+      "node": "pr3258",
+      "commit": "f0b37adc336427e0e52bf4e4f107c23636a6b5a3",
+      "path": "analysis/h91-exact-rational-reciprocal-fibres/PROOF.md",
+      "git_blob": "0d70a535f1e663303ce648604bc5b31f60ebcf31",
+      "sha256": "c2002141939e6889aaf5900d740be0d03fa8015b9c7eb96657bcfd808abe0558",
+      "bytes": 4306
+    },
+    {
+      "node": "pr3258",
+      "commit": "f0b37adc336427e0e52bf4e4f107c23636a6b5a3",
+      "path": "analysis/h91-exact-rational-reciprocal-fibres/SHA256SUMS.txt",
+      "git_blob": "c725b3bed1a07a1cc98bcdc1df95bb7e6905e99a",
+      "sha256": "4b2082bfc532a992b06ade89c9755e57ac5bd841b892896d6f354efc8c876ba5",
+      "bytes": 233
+    },
+    {
+      "node": "pr3262",
+      "commit": "b60ba69d30ad811ad1957bdff1f70f0e04778d69",
+      "path": "analysis/h91-reciprocal-elliptic-local-obstruction/PROOF.md",
+      "git_blob": "f918a521a7611907a6ce8469eb2c064022768379",
+      "sha256": "841cf9829017f104e54198988ccdf5dacf01b05eff23c1ec2d5bd6292373f817",
+      "bytes": 3349
+    },
+    {
+      "node": "pr3262",
+      "commit": "b60ba69d30ad811ad1957bdff1f70f0e04778d69",
+      "path": "analysis/h91-reciprocal-elliptic-local-obstruction/SHA256SUMS.txt",
+      "git_blob": "63325c0cc64ca6091b5f3673c856ed546aca1704",
+      "sha256": "fe5e23df54107ff23bc5a95e430fa1cb58bbe0eb10709086ac331df7c4e7a056",
+      "bytes": 233
+    },
+    {
+      "node": "pr3272",
+      "commit": "16df5db8ddfd4377b15939379cfe779ef4eec3ae",
+      "path": "analysis/h91-reciprocal-isogeny-pole-conditions/PROOF.md",
+      "git_blob": "87dd2ff5a785d32ac08c1917ce5e5d35001f25fd",
+      "sha256": "ff8fef3ed8f48380bebe99505506e25494e51bb48fb2d8cdf01db08baa01859b",
+      "bytes": 7032
+    },
+    {
+      "node": "pr3272",
+      "commit": "16df5db8ddfd4377b15939379cfe779ef4eec3ae",
+      "path": "analysis/h91-reciprocal-isogeny-pole-conditions/SHA256SUMS.txt",
+      "git_blob": "da6f9a04fcd32185607ec347c589fb1f4df2e1c0",
+      "sha256": "c5b8b098df70ff226597c5d53796096e5b803276459d0c9807c4e9e98f9d3f2b",
+      "bytes": 400
+    },
+    {
+      "node": "pr3279",
+      "commit": "0e9baf2d5ec2ef765343219fbf1fc1ea7e2ea481",
+      "path": "analysis/h91-single-Aplus-fourth-power-twist/PROOF.md",
+      "git_blob": "6d38851f5938145acf0071d34693f6afe8c14692",
+      "sha256": "220c319ca99f3e0d00f05180dc20b34f1298796ddcf60aee355df0a8eaaf16ad",
+      "bytes": 4846
+    },
+    {
+      "node": "pr3279",
+      "commit": "0e9baf2d5ec2ef765343219fbf1fc1ea7e2ea481",
+      "path": "analysis/h91-single-Aplus-fourth-power-twist/SHA256SUMS.txt",
+      "git_blob": "8b0b74c6b39977911b35a797cc936f9882290ca0",
+      "sha256": "b4fb9180c97ff3614d36f3366e53c3368d6189dcaf7418a9f83e61f848faabf2",
+      "bytes": 233
+    },
+    {
+      "node": "pr3284",
+      "commit": "8b1e87302d2a2bce903480076d9501ea93d4cfaf",
+      "path": "analysis/h91-Aplus-genus-three-denominator-descent/PROOF.md",
+      "git_blob": "7a60dccd964374395b29b34e0131b1ea30d60b31",
+      "sha256": "007c867cfab58e94a00aa5d83a10739799d6fd7b28c0f7c5ee98e016bb6166ea",
+      "bytes": 4291
+    },
+    {
+      "node": "pr3284",
+      "commit": "8b1e87302d2a2bce903480076d9501ea93d4cfaf",
+      "path": "analysis/h91-Aplus-genus-three-denominator-descent/SHA256SUMS.txt",
+      "git_blob": "367d78084a654f657fc4b8eea1f1984aa3db6d7a",
+      "sha256": "0dbde5f4e9328184b95bdb8701f6b2af1ec693cc002c6c42b5c71d86b7b3c4dd",
+      "bytes": 233
+    }
+  ]
+}
