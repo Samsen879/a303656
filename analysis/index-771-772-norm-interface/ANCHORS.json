@@ -1,0 +1,109 @@
+{
+  "schema": "a303656.theorem-interface-delta.v1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "base_graph": {
+    "pr": 3328,
+    "commit": "8665f226d01d26ab98e57d6265552c8081f9e70c",
+    "blob": "354a51769980b72acbc16884e442a893636cb416"
+  },
+  "source_pins": [
+    {
+      "pr": 772,
+      "commit": "6eea0e8bcfcd3b7d58ae5cabb1b32c7721d5520d",
+      "path": "analysis/r12-pell-direct-fourth-positive-rank-zero-obstruction/README.md",
+      "blob": "6a99ef19608dac3ae7cbc2baf609df4056d23144"
+    },
+    {
+      "pr": 770,
+      "commit": "bb5e809b506b05692852c142f88338d964804f4b",
+      "path": "analysis/r12-pell29-third-offset-obstructions-and-second-phase/README.md",
+      "blob": "55645966517def896de9c0a368ac107e1df13f06"
+    },
+    {
+      "pr": 766,
+      "commit": "f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb",
+      "path": "analysis/r12-pell29-eight-positive-genus-one-selection/README.md",
+      "blob": "be2caf643fc73184970aa34067ab54bc8f44c8fd"
+    },
+    {
+      "pr": 771,
+      "commit": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+      "blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5"
+    },
+    {
+      "pr": 771,
+      "commit": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/verify_raw.py",
+      "blob": "086c33d77cb6bc95e077998b03a58fc27d1d7076"
+    }
+  ],
+  "edges": [
+    {
+      "from": 772,
+      "to": 770,
+      "type": "actual Pell progression and direct-parametric conditions",
+      "scope": "Second protected Pell-29 progression plus original rational direct-conic conditions. No #771 inputs."
+    },
+    {
+      "from": 770,
+      "to": 766,
+      "type": "Pell parameter and original protected labels",
+      "scope": "Pell-29 base eight-norm construction and shifted protected arithmetic."
+    },
+    {
+      "from": 772,
+      "to": 771,
+      "type": "no established mathematical dependency",
+      "scope": "No coefficient class, p-adic tail or parent count is imported; gauge x[1] is not the direct-conic scalar x."
+    }
+  ],
+  "confirmed": {
+    "pr771": {
+      "original_parents": [
+        [
+          8,
+          5,
+          0,
+          0
+        ],
+        [
+          8,
+          7,
+          1,
+          0
+        ],
+        [
+          8,
+          17,
+          6,
+          0
+        ]
+      ],
+      "modulus": "11^14",
+      "per_parent": "4*11^29",
+      "status": "published census inherited unchanged in this audit",
+      "carried_depth15_control": {
+        "manifest_sha256": "e0a364093da6c80d11fdec5e974f2f75c3ca4d2d14ca119966bbaaeeb6b954cb",
+        "scope": "one fixed positive depth-14 root class stops at depth 15; not replayed here"
+      }
+    },
+    "pr772": {
+      "scope": "Uniform rational function-field +4 and +13 exclusions under the direct +9,+16 parameter hypotheses. Actual second-phase valuation-one obstructions for +1 and +20. Isolated protected +4 and +13 remain unresolved."
+    },
+    "independent_control": {
+      "scope": "One rational parameter with both base uniform norms over Q and a +13 uniform norm over Q_11, but no +13 uniform norm over Q.",
+      "scalar": "182474397681687851811779132999/42034264643268630632933383944",
+      "valuation_11": -1,
+      "obstruction": "10-lambda is a unit nonsquare 2 mod 13; used as a rational square test, not a Q_13 Gaussian norm test",
+      "integral_interface": "No integral x mod 11 satisfies simultaneous square tests x^2+15, x^2+120, x^2+60."
+    }
+  },
+  "carried": {
+    "pr356": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+    "pr367": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+    "pr693": "f563e903d1c083157a5ff3f94d906ce220a12cdf",
+    "priority_panel": "all other #765–774 rows retain their pinned #3328 scope"
+  }
+}
