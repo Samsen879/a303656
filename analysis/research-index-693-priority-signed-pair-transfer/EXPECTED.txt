@@ -1,0 +1,4 @@
+PASS 11 exact original-parent keys, 121 signed packets, 1452 paired entries
+PASS 110 adjacent-chart and 110 adjacent-parent signed translations
+PASS absent old root, carry-swap and duplicate-parent controls
+Inherited signed ledger SHA256: cdbde5dec1bdf825a2668282d05f9e08faf522e1e02ee10b009808c5b298de59
