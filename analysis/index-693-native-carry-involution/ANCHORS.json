@@ -1,0 +1,86 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "sources": [
+    {
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "path": "analysis/research-index/wave-25/q4-inputs/alpha-00.json",
+      "git_blob": "714af50f4cddb95940fb095a4b377c4eb36fcd65",
+      "replay_filename": "alpha-00.json"
+    },
+    {
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "path": "analysis/research-index/wave-25/q4-inputs/alpha-01.json",
+      "git_blob": "07a7971bd1ee70d535d38d33528cdbb13eafda26",
+      "replay_filename": "alpha-01.json"
+    },
+    {
+      "commit": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+      "path": "analysis/r12_index76_literal_first_failure/parent_ledger.txt",
+      "git_blob": "52fcfbed273e6c644e9a56e38ca04c03d4725c99",
+      "replay_filename": "parent_ledger.txt"
+    },
+    {
+      "commit": "09c87f5e264e4c2196a28f172b654a3457799e3c",
+      "path": "analysis/research-index-693-priority-signed-pair-transfer/priority_graph_delta.json",
+      "git_blob": "b83bb8bbd2b2d5519221f18f8de468732b5c7b83",
+      "replay_filename": "priority_graph_delta.json"
+    },
+    {
+      "commit": "44429999186220fc7b837db4bc716f5b082fb73c",
+      "path": "analysis/research-index-693-alpha1-all-original-root-pairing/PROOF.md",
+      "git_blob": "54dd73f1aef9d1593f832b74df310dcb66cbf5fd"
+    },
+    {
+      "commit": "ec98405e849928ed43a7550ae9ee4decf4b9f7d7",
+      "path": "analysis/research-index-693-uniform-chart-transport/PROOF.md",
+      "git_blob": "fc70691fabd639f29697e372e5b05f119e5c717b"
+    },
+    {
+      "commit": "09c87f5e264e4c2196a28f172b654a3457799e3c",
+      "path": "analysis/research-index-693-priority-signed-pair-transfer/README.md",
+      "git_blob": "b58f8a7aaf2fe8cd9e59aac6701119e263d81c92"
+    },
+    {
+      "commit": "0501271ca7850cfe242b17009257970d3ff1ec0e",
+      "path": "analysis/r12_native_q4_eleventh/README.md",
+      "git_blob": "989f9da72f16d4ccc156646e8e423086fc36dc6a"
+    },
+    {
+      "commit": "f563e903d1c083157a5ff3f94d906ce220a12cdf",
+      "path": "analysis/r12-index76-complete-19487171-parent-audit/proof.md",
+      "git_blob": "c865953ab2eb1c2b4d9f98cc16647fd79c722145"
+    }
+  ],
+  "edges": [
+    {
+      "from": 3421,
+      "to": "centered conic and odd carry",
+      "status": "independent coefficient contraction and literal signed join",
+      "scope": "alpha=1, j=4; additionally authentic alpha=0,j=0 packet"
+    },
+    {
+      "from": 3408,
+      "to": "121 low-packet involutions",
+      "status": "inherited chart translations, fresh conjugation proof",
+      "scope": "only fixed index-76 q=4 chart family"
+    },
+    {
+      "from": 3426,
+      "to": "original modular root involutions",
+      "status": "inherited recoverable root tags and coverage, fresh relabel proof",
+      "scope": "mod 11^10; nonzero row 28 changes sign, and normalized representatives preserve other next digits"
+    },
+    {
+      "from": 334,
+      "to": 693,
+      "status": "inherited, unchanged",
+      "scope": "fixed native q=4 extinction at 11^11"
+    }
+  ],
+  "flags": {
+    "full_census_replayed": false,
+    "ambient_affine_transfer": false,
+    "norm_claim": false
+  }
+}
