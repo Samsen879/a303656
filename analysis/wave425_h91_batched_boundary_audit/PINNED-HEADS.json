@@ -1,0 +1,38 @@
+{
+  "repository": "Samsen879/a303656",
+  "pr": 3120,
+  "head": "b86c8cc531b9cf5bf3362c2d3719ddb48690bcbc",
+  "directory": "analysis/h91_frozen_batch_boundary_events",
+  "blobs": {
+    "PROOF.md": "aa100ef01263d42d8d715a6121ae5a13668ecd80",
+    "ROOT_REPLAY.txt": "9b73224758f7c0142a10f96fde3b671a9b4a148c",
+    "SHA256SUMS.txt": "ec04532bcc8915b430b25f3c239e5e41d1cb20a8",
+    "h91_boundary_event_sweep.py": "6ef340e439c972d5a444ac3735c5bc706b697875",
+    "h91_compressed_odd_shell_union.py": "050035a8a50b0e43642b89ac410d5481a6dd4872",
+    "h91_full_window_1e15.py": "e1297a41f3eb48465da2c476ad22e596f3253263",
+    "h91_thin_strip_update.py": "bf01ff824e23aae123ac159dff2abca58dff3b5e"
+  },
+  "dependencies": {
+    "1434": {
+      "head": "66300dd3286810e938bd60a940e7662cab56aa15",
+      "directory": "analysis/h91-frozen65000-exact-sparse-density",
+      "rows_sha256": "24f8fbebc48ace5bfd5039f3df403ef8ddb58f1c1a8ad6ce81b346d8da756f3a"
+    },
+    "3109": {
+      "head": "f1d83c0889a83cd81a60580e54d9700f7fc2b960",
+      "directory": "analysis/h91_frozen_literal_parity_1e15",
+      "full_window_blob": "e1297a41f3eb48465da2c476ad22e596f3253263",
+      "anchor_count": 1761211992153748,
+      "anchor_receipt_sha256": "0941f856d4037f5edd667c855039a31b225a4e23ade62f452c9baa7e66edf68c"
+    },
+    "3114": {
+      "head": "b2e43d4f7e3d90df5c93cd728c35ff74d59c93f1",
+      "directory": "analysis/h91_frozen_thin_strip_update",
+      "thin_strip_blob": "bf01ff824e23aae123ac159dff2abca58dff3b5e"
+    },
+    "independent_roots": {
+      "wave416_sha256": "f78f25c309b4d17614b5ced3cd2668c616f6fe2cc1e3ea4e1ac137dc679d626c",
+      "wave420_sha256": "863baffdb340304351aae7fcf2fc50a9c9cbbb169cad5e417464ea62500ac990"
+    }
+  }
+}
