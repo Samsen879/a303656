@@ -1,0 +1,18 @@
+# 本轮精确读回与小检查
+
+#3535 仅确认公布索引固定头及文件身份。#3536–#3543 共 41 个路径，逐一比较固定提交 Git blob、字节数及 SHA-256，八份 SHA256SUMS 均全部匹配。草稿元数据的 base 为同一冻结 main；本轮未写 GitHub。
+
+本轮没有执行已交付的完整冷复验、重算长表、重建 histogram 或重扫原物理 head。如下为独立的小检查输出，原 27 项 PASS 是前序冷收据的读回。
+
+3537 parent wrapper hash and Git blob match
+3538 source h91_first_joint_odd_veto.py d7a0c4783c59624f41eaf118a20f02a7b39c51389a949a92c0df725ba9f2754c
+3538 source h91_even_branch_rational_norm_obstruction.py 133203fd47861c1ea4b8e73fabd19018374b3acd50e7edcce99cce88ce69ec7a
+3540 comparison 71746499 702938533 and cold receipt 27 recorded PASS
+3542 old/current caps, exact public archive digest, F3514 newly excluded relative to #3522; G19096 already excluded; zeros open
+3541/43 exact-depth small controls, 60-return for 2/6 125371980 60 670980
+
+模 60 处的本轮 smoke 仅核对同一返回点的移位 2 与 6 精确赋值。原 #3543 的移位 34 在同点失败由 #3536 的既有数学论证承担。没有将该烟测记为原 JR3/JR4 联合证明。
+
+#3542 的相位对照按同一个 U 和两个相同的 t 端点核对。G/19096 在 #3522 的 G 下界 19097 下已经失败；“两个新纤维”指新陪集切出的标签，相位缩限相对于旧证书只对 F/3514 是决定性的。
+
+补：#3544 的 4 个固定提交文件与一个清单通过精确读回；合计 45 文件、9 清单。这不是新增一次重型冷复验。
