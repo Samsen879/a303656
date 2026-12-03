@@ -1,0 +1,147 @@
+A303656 Wave 457 — historical marked triples and ordinary height
+2026-12-03 UTC. Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Inherited #787 index head 92cbc829fb5eb88adaf74e267c6c582bba410749.
+All five linked heads and their proof/entry-point blobs were read at
+immutable commits. This is a bounded audit, with no census or search.
+
+Pinned antecedents
+#736 635ab49b1fdce9f64a2020a4ecaa85c707af7906
+https://github.com/Samsen879/a303656/tree/635ab49b1fdce9f64a2020a4ecaa85c707af7906/analysis/native-effective-tangent-map-marked-rational-gram
+README blob c202f6dff7c2e1d32050f6e4da15a4c28fa76940; replay.py blob
+00b76cb86ecd54341e90e7e5352fa333635fa992. Supplies the three original
+labels and six physical reads in a rational chart. The chart alone
+does not supply an integer target.
+
+#739 b4e43655ceb1c24aef96ca1e0f17896d27cf2865
+https://github.com/Samsen879/a303656/tree/b4e43655ceb1c24aef96ca1e0f17896d27cf2865/analysis/native-gaussian-original-scale-integer-gate
+README blob 16eeb134d97ba75a7811a5027bde50d98462e486; replay.py blob
+20c67e252b477b634d0e06e9b72a3ee01547b1fc. The old rational chart's
+three sums can be separately made integral by norm-one rotations
+exactly when the common target is integral. Its 23-adic denominator
+countercontrols preserve the six marks. The later integer charts
+carry the labels and marks, with separate coordinate constructions.
+These are comparison and original-input edges, not runtime imports.
+
+Shared exact notation
+C=20186395111860173428050, U=696150, V=156026934144900,
+P=103*127*131*151, R=(P+1)/2, S=6P, G=2S^2, K=C-UR.
+The unchanged H,h1,h2 are given by exponent pairs (C,C),
+(K+U,U), (K,U+V), since C-VR=U. Define delta_i=(H-hi)/G and
+T=delta_2-delta_1. On normalized coordinates (a,b) the actual
+integer pair is S(a+b,a-b); its squared norm is G(a^2+b^2).
+Modular division uses a modulus multiplied by the divisor before
+dividing. This applies to G, to the factor divisions, and to halves.
+The six anchor reads are 128 mod 512, 198 mod 243 and
+0,127^2,0,0 at the four prime cubes. The early next digits are
+(85,40), (1,122), (15,70), (30,36).
+
+#765 — complete shared-diagonal triple
+969d79bab53340ed6aaf46f2904207ccda1ddc07
+https://github.com/Samsen879/a303656/tree/969d79bab53340ed6aaf46f2904207ccda1ddc07/analysis/r12-marked-original-integer-triple-diagonal-construction
+README blob ee47037c32934ae4bc4ed728281255c7cd52de90; verify.py blob
+e438dfccbd5483dd22d48c7496803e0b8024f8cd. The committed verify.py
+ran exactly from GitHub bytes and passed. The independent checker
+recomputed the original-label gaps, CRT reads, both early Gaussian
+norms, the r-root and a 96-digit lift of the 5-adic root by individual
+digits. The source lifts by doubling. The unit derivative gives
+all remaining lifts abstractly at the specified enormous exponent.
+
+q=1591 divides odd T. Put u_1=(T/q-q)/2 and u_2=(T/q+q)/2,
+and B=4r*5^(C/2), r=445932687443, A=u_1^2-delta_1.
+The exact integral Y=(X^2-A-B^2)/(2B) makes the squared norm
+differences between (X,Y) and (u_i,Y+B) equal delta_i. The six
+reads are compatible with the actual CRT conditions. The giant
+integer target is specified by its CRT representative and formula;
+its digits were not materialized. The literal q=1 alternative
+is adverse: anchor norm zero mod 131^3 forces X=Y=0 mod 131
+because -1 is a nonsquare there. It then requires B^2=110 mod 131,
+also a nonsquare.
+
+Ordinary-height obstacle. Every receiver in the fixed-factor chart
+has n >= min(h1,h2)+G(|q|+|T/q|)^2/4, since the larger absolute
+early first coordinate is (|q|+|T/q|)/2. Exact native scales give
+3^K < GT < 3^(K+U) and 6K>5C. In particular
+n/H > (243/125)^(C/3)/(8Gq^2) > 3^(C/7) for q=1591:
+(243/125)^2>3, C>4200 and 3^100>8Gq^2 certify the last step.
+Changing the CRT representative cannot repair that height. A
+factor q compatible with all original marks must balance both |q|
+and |T/q| at O(sqrt(H)). With the remaining CRT constants fixed,
+such balance plus the original congruences suffices for the
+CRT-near-u_1 construction to have ordinary height. No balanced
+factor is supplied. The committed bound H<n_0<10^84*9^C<H^2 stands.
+
+#768 — two original early norms at ordinary height
+6ba2498138db49cef716b33bf6accd800d060edc
+https://github.com/Samsen879/a303656/tree/6ba2498138db49cef716b33bf6accd800d060edc/analysis/r12-marked-two-early-norms-ordinary-height
+README blob f3587731b9bf20e3e7e32b17a82922f6547a8c06; verify.py blob
+582235d95dc4b1e251e233f32eb79c178be97f9c. Committed replay passed.
+Fresh CRT join independently recovered the unchanged normalized L
+class and both Y classes, all six reads and the next digits.
+
+The actual early vectors are (X,Y),(X+1,L), with
+X=(T-1-L^2+Y^2)/2. Their squared norm difference is T.
+With d=sqrt(delta_1), pick L in its rigid class just above
+sqrt(T-1+2d)+M, M=236531289143232. Writing
+(L^2+1-T)/2=d+e gives M sqrt(T)<e<3M sqrt(T)<d/4.
+At Y^2=2e and 4e, respectively, the normalized anchor remainder
+m(Y)=(Y^2/2-d-e)^2+Y^2-delta_1 has opposite signs (+,-).
+Before the first positive root it decreases. The strict preceding
+point in each Y class has 0<n-H<10^28*5^(C/2)*3^(C/4)<H.
+The short-power inequalities certifying the scale are replayed
+without evaluating the huge powers defining the labels.
+
+The original n-H equals G*m(Y). At 23^2 the two literal normalized
+remainders are 262 and 276. The former is a 23-adic unit; the latter
+has exact 23-valuation one, which survives multiplication by G.
+Thus the first control only avoids this local obstruction and the
+second cannot be a third norm. The global two-square condition for
+the first control remains open. In particular the n<2H finding is
+a pair, not a triple.
+
+#774 — complete primitive-direction triple
+cc422d7177ff28206aba16b8946c4e8ad3fbbfa3
+https://github.com/Samsen879/a303656/tree/cc422d7177ff28206aba16b8946c4e8ad3fbbfa3/analysis/r12-marked-primitive-triple-factor-window
+README blob 46adbaa53c478362f280b486d876f8b87820ee2d; verify.py blob
+1fc4ad2d21af0942257c087cbf2843205303f7a1. Committed replay passed.
+Independent replay reconstructs all six physical reads in a single
+common modular factor-pair representation, then checks the original
+three norm differences. No factor search or giant exponent expansion.
+
+For the normalized order (anchor,early1,early2) use
+(X+k,V_0),(X,Y),(X+1,Y+s), X=A_s-sY, A_s=(T-1-s^2)/2.
+Then (Y+ks)^2-V_0^2=D(k,s)=delta_1+k(T-1)+k^2+k(k-1)s^2.
+Thus signed integer factors p*q=D, p=q mod 2, give the completion
+Y=(p+q)/2-ks, V_0=(q-p)/2, including the case D=0.
+The original p=45086, s=491678100994 and
+k=19329884290578324 mod 40318524394373376 give 2p|D. In the
+independent replay the period is exactly 2p*(64*27*P), so
+division by p followed by halving is safe across the full mark panel.
+The literal k is the first representative strictly above the larger
+real root of D(k,s), not the small residue k0. The discriminant
+is positive by T^2>16(1+s^2)*delta_1 and T>2(1+s^2).
+The vertex bound then gives D between 0 and 2*period*T for that k.
+The old explicit upper bound H<n<10^30*3^(2(K+U)) is retained.
+This fixed s cannot attain n<=2H for any k or factorization:
+n >= h1 + G*(T-1-s^2)^2/[4*(1+s^2)] > 2H by the native size checks.
+
+Exact remaining height gate. With d_s=1+s^2, z=p+q, a cap N
+requires and suffices for the height inequality
+G*(d_s*(z-2ks)-2s*A_s)^2 <= 4*(d_s*(N-h1)-G*A_s^2).
+The other requirements are the original physical reads, even z, and
+z^2-4D nonnegative square so the factor pair can be recovered.
+Flooring a real cap N is valid for these integer targets. A negative
+right side excludes the whole fixed-(k,s) row. The replay gives a
+small synthetic exact endpoint control: z=10 is allowed at N=66,
+excluded at N=65; an odd factor sum with square discriminant is
+rejected by parity, and a signed zero-product control also passes.
+These are formula controls. They are not proposed native witnesses.
+For n=O(H), the two early coordinates force
+|s| >= (T-1-2*sqrt(N/G))/(2*sqrt(N/G)) when positive, and the
+factor-sum window has length O(H/(G*T)). A growing, marked direction
+and a factor pair in that interval remain to be found. #774's
+construction does not resolve the third norm of #768's near-H pair.
+
+Reproduce the independent integer controls:
+python3 -I -B A303656_Wave457_controls.py
+All three immutable committed verify.py files are standalone.
+No historical status or onset frontier changes follow from this audit.
