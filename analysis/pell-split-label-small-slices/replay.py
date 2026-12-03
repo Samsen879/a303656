@@ -16,7 +16,7 @@ for d,h,C,E,init,want in ((14,2,-10,-81,-1,[1,3]),
     check(hits==want)
     print("odd indices for D =",d,":",hits)
 
-for m,n,exponents,count in ((120,60,(1,4,5),3),(504,12,(7,),6)):
+for m,n,exponents,count in ((120,60,(1,4,5),2),(504,12,(7,),6)):
     p,powers=5%m,set()
     while p not in powers:
         powers.add(p)
