@@ -1,0 +1,48 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "prior_positive_phase_only": {
+    "pull": 3542,
+    "head": "86182ce84185b1383a8d6238101a19df91be6f0e"
+  },
+  "original_inputs": [
+    {
+      "name": "axes.json",
+      "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+      "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+      "blob": "08803af8305d7f7917a19729838fd394c43eda70",
+      "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88"
+    },
+    {
+      "name": "bridge_case.json",
+      "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+      "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+      "blob": "a829f0be622dde75383a7dd86ec90de28efca9c5",
+      "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6"
+    },
+    {
+      "name": "compact_stock.txt",
+      "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+      "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/compact_stock.txt",
+      "blob": "c8f959b80ef76d16674253bab3a9664d87db6e0a",
+      "sha256": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6"
+    }
+  ],
+  "phase_reconstruction": {
+    "commit": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+    "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+    "sha256": "302690798d831228200d1a7672c903e2408d1f0070d21098e53674de989ad285"
+  },
+  "saturation_cells": {
+    "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+    "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/certificate.json",
+    "blob": "9c95a602c7dc679f9c131afee5f00427fdf1fcb0",
+    "sha256": "135f3ebf85a31fde1227ad47e459767402e9a66b4c18aaf929a8da2d042e9dcf"
+  },
+  "r9_control": {
+    "archive_sha256": "49163f6d67b893a63cbaf3abe982bfe61303f12c06b4f08dd6050be596fd24a3",
+    "archive_member": "receipts/independent_zero_phase_controls.json",
+    "sha256": "3d6c9b05824668e9b6ccdcbf2263c333fb275a4bd461947889b69f5d90482e6f",
+    "archive_needed": false
+  }
+}
