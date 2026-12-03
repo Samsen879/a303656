@@ -1,0 +1,136 @@
+A303656 Wave 452 — native D13 entry outside high t or H|d
+
+Scope. Fix the full original receiver 1694572635, identified by
+its archived integer digest. The second archived receiver is a
+separate control. Assume the literal positive axes a,b,d,t, both
+signs L<0<T and the original equations, as in Wave 451, before
+the high-t, H|d, closed L-bridge, marker, or square-depth guards.
+This proves a split of the exact axis problem in that scope.
+A witness-to-axis implication for a broader source remains open.
+
+1. Exact cell coordinates
+
+Put m=22610, g=3^m, B=3^92378, A=(B-g)/2, S=(B+g)/2,
+sigma=26(U-B), N0=S/g and H=f[34]f[36], N=N0/H. The pinned
+stock satisfies gcd(H,N)=1. Write L=b-13a, M=b+13a, T=t-13d.
+Keep ab=A, dt=S, L^2+T^2=sigma, M^2-L^2=52A.
+
+For any dt=S, let tau=v3(t), J=gcd(d,H), and strip both factors
+of 3. Since gcd(g,N0)=1 and gcd(H,N)=1, precisely
+    d=3^(m-tau) J e,  t=3^tau (H/J) k,  ek=N,
+    0<=tau<=m, J|H.
+Conversely each positive factorization ek=N in one such cell
+reconstructs the exact dt=S, tau and J. In particular tau=m is
+the old high-t guard and J=H is the old complement guard. Every
+divisor of H is allowed in the split. The four whole-block choices
+1,f[34],f[36],H below are sample cells.
+
+For this sigma, sigma=1 mod 3. Since v3(A)=m, put alpha=v3(a);
+v3(b)=m-alpha. The difference L is a unit precisely for alpha=0
+or m. Likewise T is a unit precisely for tau=0 or m. The first
+square equation forces exactly one of L and T to be a unit.
+Thus the whole outside-entry family has the following disjoint
+alternatives:
+  * tau=m, J proper: j=v3(L)>=1 and 0<alpha<m.
+  * tau=0, any J: j>=1 and 0<alpha<m.
+  * 0<tau<m, any J: j=0 and alpha is 0 or m.
+For interior tau unequal to m/2, v3(T)=min(tau,m-tau).
+At the midpoint the same minimum is a lower bound. This phase
+split uses no stock floor or marker assumption.
+
+Given a surviving factorization, put R=sigma-(t-13d)^2. The
+native lower and upper roots must be L=-sqrt(R), M=sqrt(R+52A).
+Require R>0, T>0, both squares and integer reconstructions
+a=(M-L)/26, b=(M+L)/2. These are also sufficient for the
+positive-axis equations since M>|L| and (M-L)(M+L)=52A.
+Any further source witness or orientation conditions are still
+required where the original interface asks for them.
+
+2. Exact signed cut in all cells
+
+On any inherited closed interval L0<=L<=L1<0 with
+sigma-L_i^2>0, the trace T=sqrt(sigma-L^2) is increasing and
+the unique real t>0 solving t-13S/t=T is
+    t(L)=(sqrt(sigma-L^2)+sqrt(sigma-L^2+52S))/2.
+Let t0=ceil(t(L0)), t1=floor(t(L1)), w=3^tau H/J. The exact
+integer k cut is
+    k0=max(1,ceil(t0/w)), k1=min(N,floor(t1/w)).
+An empty or reversed interval has no candidate. When nonempty,
+the equivalent integer e cut for ek=N is
+ceil(N/k1)<=e<=floor(N/k0). The checker uses integer square
+roots to bracket t(L) and then compares with its exact signed
+quadratic inequality. In particular it tests inclusion at a
+literal singleton endpoint for each independently rebuilt anchor.
+
+For the original narrow bridge, the bounds w<=t1 and wN>=t0
+give these exact *outer* tau ranges for four sample J:
+    1         0..124
+    f[34]     0..4732
+    f[36]     17881..22610
+    H         22489..22610
+The ranges pay only height. Divisibility and the squares can
+exclude addresses inside them.
+
+3. Actual outside anchor and first phase-9 projected cell
+
+The authenticated axes of receiver 1694572635 give
+(tau,J,j,alpha)=(3124,f[34],0,0); e=17 and k=1 mod 96.
+Both original squares and both Gaussian inverse integer cuts
+hold. This is an actual outside-entry cell at the same fixed
+receiver. Its L and t are strictly below the narrow old bridge.
+The independent receiver 337744603 gives
+(1431,f[34],0,22610), with e=1 and k=17 mod 96. The first
+anchor has f[28] in k; the second has it in e. Neither fails
+a source theorem confined to the original tight chart. The audit
+establishes no least realized cell for the broad signed family.
+
+At phase j=9 the low-t branch can only be tau=0. In that
+branch d is divisible by g and the exact necessary congruence is
+    ((H/J)k)^2 = sigma-3^18 mod 3^19.
+For the high-t branch it instead reads
+    (13Je)^2 = sigma-3^18 mod 3^19.
+For a literal square L^2 the residue 3^18 mod 3^19 is also
+sufficient for j=9. It is only a necessary square test when
+the square is unknown. These are the literal low/high variables.
+
+The first possible stock choice J=1 for tau=0 survives the
+old signed height and phase-9 congruence as a projection.
+The exact k cut is
+[234051456706615291639578074004352521644545954588664249134953,
+ 239085051015062348732344062528743825803410634621219113116878].
+The roots for t mod 3^19 are 566299870 and 595961597.
+The literal k|N tags are 1 or 17 mod 96 by the native order
+argument. Combining with these tags gives k mod 37192366944:
+    tag 1: 3909316993
+    tag 17: 21660435281.
+Each has 135339445215360077104696048042714862682891689652
+integer addresses before actual divisibility or the two squares
+are tested. Each first member really lies inside the inclusive
+t cut and fails k|N. Substituting the wrong high expression
+sigma-(13Hk)^2 on either low lane gives 1134077304 instead of
+3^18 mod 3^19. Also k1<f[28]; by the pinned prime certificate
+for f[28], any exact k in this cell places that block in e.
+This reverses the old height-based mandatory owner in the
+high-t/H chart and shows why old stock exclusion cannot be
+transplanted. The phase-9 low-t projected cell remains open
+at actual factorization and square level.
+
+4. Reproduction and provenance
+
+No native scan, old stock joins or new keys were run.
+The replay reconstructs the two axes, integer interval inequalities,
+all four sample stock bounds and both phase-9 local projections.
+The f[28] primality auxiliary is inherited from Wave 451, whose
+code SHA256 is 2b3843ba501940f635985fe1e062ba69ba9084c27d1301c1b6bc7f95ec54d19f.
+The new replay checks the exact f[28] size comparison only.
+
+  python3 -I -B A303656_Wave452.py PATH_TO_WAVE450 ORDER_CAPS_ZIP
+
+#2564 86c81807287d733f8674ce4cd77e1a486846dd1a old signed height and tag proof
+#3160 7f4fcbd2d1a17841103352d412e22f741f5f0928 formal entry
+#3230 ed8eef6311fb0dd96f67b0a7529bdfee2fa3d63 closed mixed qp3 phase-9 chart
+Composition helper SHA256 9c4a3b70a72ae77666c3de3b0f5779b3b3a9659edc67f1fc170e53d21350089b
+Caps ZIP SHA256 0bee3ac31bb7f3f34269f966343ac4fc77e6232e593df69c0758ec9084ecc957
+Nested complement SHA256 c686c22548706a5d53181d3f872c4e4558633696e5c46bac7bc1a76e72b8d88d
+axes.json SHA256 9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88
+bridge_case.json SHA256 a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6
