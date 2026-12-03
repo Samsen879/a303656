@@ -1,0 +1,90 @@
+{
+  "schema": "a303656.audit-index-delta.v1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "inherits_priority_map": {
+    "pr": 3328,
+    "commit": "8665f226d01d26ab98e57d6265552c8081f9e70c",
+    "blob": "354a51769980b72acbc16884e442a893636cb416"
+  },
+  "edge": {
+    "predecessor": 768,
+    "successor": 774,
+    "authority": 736,
+    "scope": "Exact original labels and six marks. On the #768 primitive direction, pass at p=23 and both strict height bounds do not ensure the #774 signed factor completion; one new actual valuation-one obstruction at p=47, with a same-L exact valuation-two local control.",
+    "sources": [
+      {
+        "pr": 736,
+        "commit": "635ab49b1fdce9f64a2020a4ecaa85c707af7906",
+        "path": "analysis/native-effective-tangent-map-marked-rational-gram/README.md",
+        "git_blob": "c202f6dff7c2e1d32050f6e4da15a4c28fa76940"
+      },
+      {
+        "pr": 768,
+        "commit": "6ba2498138db49cef716b33bf6accd800d060edc",
+        "path": "analysis/r12-marked-two-early-norms-ordinary-height/README.md",
+        "git_blob": "f3587731b9bf20e3e7e32b17a82922f6547a8c06"
+      },
+      {
+        "pr": 774,
+        "commit": "cc422d7177ff28206aba16b8946c4e8ad3fbbfa3",
+        "path": "analysis/r12-marked-primitive-triple-factor-window/README.md",
+        "git_blob": "46adbaa53c478362f280b486d876f8b87820ee2d"
+      }
+    ],
+    "controls": {
+      "crt_period": "24557388032717775936",
+      "l_residue": "5745287388780627716",
+      "y_residues": [
+        "22360215610694286146",
+        "7830335049914687618"
+      ],
+      "v47": [
+        1,
+        2
+      ],
+      "rem_47_cubed": [
+        103635,
+        94987
+      ],
+      "normalized_rem_529": 262
+    },
+    "inherited": "Published #768 and #774 constructions and their different choices of actual integer point. Earlier obstructions for fixed directions are not reconstructed here.",
+    "open": "The largest representatives in the original unrefined mod-529 classes, the existence of a third ordinary-height norm on other directions and the third norm of this valuation-two control."
+  },
+  "recorded_only": {
+    "pr": 367,
+    "commit": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+    "replay_blob": "1bb0fd8c8d1d50df52c90b35360d2cae679a22ed",
+    "score_scale": "100000000000000000000",
+    "controls": [
+      {
+        "target_residue": 23,
+        "phase": [
+          0,
+          8
+        ],
+        "seed_count": 1422,
+        "old_upper": "21953084081963511",
+        "weighted_bracket": [
+          "21950499218156643",
+          "21950499218157455"
+        ]
+      },
+      {
+        "target_residue": 131,
+        "phase": [
+          0,
+          1
+        ],
+        "seed_count": 1263,
+        "old_upper": "24717010002277452",
+        "weighted_bracket": [
+          "24710291254743306",
+          "24710291254744265"
+        ]
+      }
+    ],
+    "activity": "Imported previous independent per-seed results without re-running. Whole-window limsup retained under original analytic assumptions."
+  }
+}
