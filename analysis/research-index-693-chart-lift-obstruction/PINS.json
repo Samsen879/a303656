@@ -1,0 +1,54 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "target_pr": 693,
+  "target_head": "f563e903d1c083157a5ff3f94d906ce220a12cdf",
+  "review_reference": {
+    "pr": 3391,
+    "head": "b0af631abf2a2fd721cc4976e84af0b6e4b1b432"
+  },
+  "inputs": [
+    {
+      "local_path": ".r12_plane_certificate/sources/q4_tenth.py",
+      "commit": "e63e042a7e1fc721ea8660c9e0d3a5daeedd48b4",
+      "path": "analysis/research/r12_native_q4_tenth_transition/q4_tenth.py",
+      "git_blob": "d364deb3af34236164eca773568058f852dbd481"
+    },
+    {
+      "local_path": ".r12_plane_certificate/sources/q4_eleventh.py",
+      "commit": "0501271ca7850cfe242b17009257970d3ff1ec0e",
+      "path": "analysis/r12_native_q4_eleventh/q4_eleventh.py",
+      "git_blob": "d4ac96fef5bae21f6859baa7f8d4d4130c8af485"
+    },
+    {
+      "local_path": "a303656-codex-audit/evidence/693/base/replay.py",
+      "commit": "8efc05583b5128af699a9a5e2e4b63e417edf0ac",
+      "path": "analysis/r11_seventh_native_rankzero/replay.py",
+      "git_blob": "4c57415427658f58be4efb616a771a3ba3ca55af"
+    },
+    {
+      "local_path": "a303656-codex-audit/evidence/693/base/sixth121.py",
+      "commit": "8efc05583b5128af699a9a5e2e4b63e417edf0ac",
+      "path": "analysis/r11_seventh_native_rankzero/sixth121.py",
+      "git_blob": "d688269f0d8f7d6806c74eb3afaa5960020d36df"
+    },
+    {
+      "local_path": "a303656-codex-audit/evidence/693/base/frozen/ramified.py",
+      "commit": "8efc05583b5128af699a9a5e2e4b63e417edf0ac",
+      "path": "analysis/r11_seventh_native_rankzero/frozen/ramified.py",
+      "git_blob": "02c01b7acf71a29916fcf21407b3e48e46b1e25f"
+    },
+    {
+      "local_path": "a303656-codex-audit/evidence/693/base/frozen/final_cpp_canonical.json",
+      "commit": "8efc05583b5128af699a9a5e2e4b63e417edf0ac",
+      "path": "analysis/r11_seventh_native_rankzero/frozen/final_cpp_canonical.json",
+      "git_blob": "bdabf88c71afebf15d5d1afe687163e7bb321a13"
+    },
+    {
+      "local_path": "a303656-codex-audit/evidence/693/input-345",
+      "commit": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+      "path": "analysis/r12_index76_literal_first_failure/parent_ledger.txt",
+      "git_blob": "52fcfbed273e6c644e9a56e38ca04c03d4725c99"
+    }
+  ]
+}
