@@ -1,0 +1,322 @@
+{
+  "schema": "A303656 H91 scoped norm index delta v1",
+  "wave": 475,
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "inherited": {
+    "pr": 3343,
+    "commit": "8b788d401f3594acdf74fb157dca88683bb29670",
+    "manifest_sha256": "43512a48f097f0f433f5c25baf7a600d16277fbd8970f2b0937e7a59fe759b10",
+    "reviewed_graph_sha256": "afb08443933003f07e9262cc06e2cccbf973fd2b3a523375968bc17ee6d8400a",
+    "kind": "relative_function_field_exclusion",
+    "scope": "Fixed six-allocation reciprocal family T=aV+b/V with nonzero a,b in K=Q(sqrt(10)) and ab rational. The norm is L(V)/K(V) for L=K(sqrt(11)). Both A signs and the two surviving B square classes are excluded in that family. This is a different scope from classifying the values of the original integer cofactor."
+  },
+  "original": {
+    "kind": "frozen_integer_norm",
+    "norm_field": "Q(sqrt(11))",
+    "parameter": "u >= 0 integer on t=t0+T0*u and n=E+S*t",
+    "cofactor": "W/Q with W=100Z^4+36Z^2+5 and X+Z sqrt(250)=gamma^n",
+    "Q": "2775955681173477377734296349",
+    "Q_factors": "1621*(10079*1439*90227)^2",
+    "E": "41727590255994152395974896627574877627334902128267611928100312006972419171644145624342111054124697470840560847081467102869533985119617563953294681093048555220373247636426289208091293312252469726466717984530135124420184919406786112",
+    "S": "13557249243835102654962881365632741397328975010041762070714200611984906169383349094956902657776044416463154170255389980017340162916018631246658692694005310771719697159385652706447427305437608487430478111241299753405663208700172108483460174400",
+    "gamma": [
+      39480499,
+      2496966
+    ],
+    "t0": "64631324164245514393583497656027420890866667",
+    "T0": "280022543739129545452861894442299335787885807",
+    "frozen_positive_identities": 9,
+    "frozen_negative_gates": 47,
+    "exact_e": 73
+  },
+  "integer_results": [
+    {
+      "pr": 3348,
+      "commit": "74956b06f0d62bd14bab81f96b8ad44dab9b11fc",
+      "kind": "infinite_original_progression_nonnorm",
+      "progression": {
+        "class": "217561979186802",
+        "stride": "404051463271823",
+        "prime_valuations": [
+          [
+            5399,
+            1
+          ],
+          [
+            10531,
+            1
+          ]
+        ]
+      },
+      "scope": "Either inert prime excludes the required cofactor norm in all six allocations on this original u progression. At 10531 the obstruction is invisible after adjoining sqrt(10), because 11 is a square in that residue extension. The even/even control removes only those two local obstructions."
+    },
+    {
+      "pr": 3350,
+      "commit": "3f58ad0bc5b88163a4cce666756dba7e56a90d5a",
+      "kind": "locked_clock_coverage_and_conditional_panel_criterion",
+      "coverage": {
+        "universe": "original_locked_clock_u",
+        "event": "odd adjusted cofactor valuation at 5399 or 10531",
+        "numerator": 151544875253,
+        "denominator": 101041169099400,
+        "overlap_numerator": 56856869,
+        "complement_numerator": 100889624224147,
+        "approx_percent": "0.1499833",
+        "conjecture_density_claim": false
+      },
+      "panel": "For a finite inert panel, full cover is equivalent to a forced odd row on every reachable tame address. Keep every row with a reachable frozen W-valuation below its first native jump and odd parity after subtracting v_p(Q), and every ancestor along p divides the higher tame period. Dropping an unmarked nonancestor is compatible with larger-prime digits after smaller reads are fixed.",
+      "exponent_support": "51 inert primes dividing S and seven dividing T0, with no frozen odd mark after subtracting Q content. A full finite cover needs a reached odd Pell–Wieferich phase at an inert prime outside ST0. A congruence alone does not supply the mark.",
+      "survivor": {
+        "kind": "signed_local_survival_only",
+        "integer_norm_witness": false,
+        "progression_class": "11097626709264779216486",
+        "stride": "22973101116504351702187",
+        "normalizing_content": 56856869,
+        "modulus": "10613616319991922918028744",
+        "coordinates": [
+          "4925978926505699460561351",
+          "1168404913621012873837240"
+        ],
+        "restored_orientation_mod88": [
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "pr": 3354,
+      "commit": "10307b77ed0ff066ae7320108daacb34ac3cf5b0",
+      "kind": "positive_density_prime_class_no_mark",
+      "universe": "primes satisfying the stated Frobenius conditions",
+      "prime": 156511723,
+      "lower_prime": 10531,
+      "native_period_factors": [
+        10531,
+        2477
+      ],
+      "scope": "The locked exponent is a multiple of three, and all four raw quartic roots are noncubes. Thus this prime has adjusted valuation zero on the entire original clock and never marks the ancestor core. A genuine lower-prime tame read persists. Chebotarev gives positive prime density for the class, with no numerical prime density asserted in this index.",
+      "controls": {
+        "u": [
+          "1191",
+          "63365072170248"
+        ],
+        "W_mod_p": [
+          4890982,
+          28661272
+        ],
+        "lower_valuations": [
+          1,
+          2
+        ],
+        "persistence_stride": "723296046426301",
+        "unlocked_multiplier": 76667501
+      }
+    }
+  ],
+  "unresolved": [
+    "Global integer norm existence on any signed local surviving progression, with the original orientation, height and other gates.",
+    "Whether any eligible inert prime has a reachable frozen odd adjusted depth, and whether a finite panel covers the entire clock.",
+    "Classification of arbitrary original integer cofactors, a tenth frozen witness, and any statement about density or pointwise truth of A303656."
+  ],
+  "edges": [
+    [
+      3348,
+      3205,
+      "six_allocations_and_denominator"
+    ],
+    [
+      3348,
+      3208,
+      "exact_native_source_and_cofactor_identity"
+    ],
+    [
+      3350,
+      3348,
+      "locked_clock_and_simple_root_depth"
+    ],
+    [
+      3354,
+      3348,
+      "locked_clock_and_cofactor"
+    ],
+    [
+      3354,
+      3350,
+      "finite_panel_and_ancestor_scope"
+    ],
+    [
+      3350,
+      3343,
+      "scope_comparison_only"
+    ],
+    [
+      3348,
+      3343,
+      "scope_comparison_only"
+    ],
+    [
+      3354,
+      3343,
+      "scope_comparison_only"
+    ]
+  ],
+  "evidence": {
+    "source_files_verified": 18,
+    "producer_replays_matched": [
+      3348,
+      3350,
+      3354
+    ],
+    "independent": "Exact cubic no-mark at p*=156511723 and retained 10531 read, including true lower valuations, original stride, and raw off-clock root. Recompute coverage fraction and signed local norm congruence.",
+    "witness_mutation": "Promote the signed local survivor to an integer norm witness.",
+    "coverage_mutation": "Keep the exact fraction and relabel its denominator as a conjecture exception density.",
+    "pr3343_reviewed_anchor_replay": "Verified sealed ancestor and reran its portable checker byte for byte."
+  },
+  "source_ids": [
+    {
+      "pr": 3205,
+      "commit": "415d6ceed010e5618515f0c52597d6f111b4ee73",
+      "path": "analysis/h91-two-prime-unit-orbits/A303656_Wave446.txt",
+      "git_blob": "ab11a72a70fe002ae6d222f1b1d0f272471d8dee",
+      "sha256": "9fb307c8aca30ff057521172f2eec707acb18afe0c5e300d9617bb1f87e49364",
+      "bytes": 5736
+    },
+    {
+      "pr": 3208,
+      "commit": "4cc514239eb6b380e43dfa6002b7a944dd4e380d",
+      "path": "analysis/h91-even-rational-chart-obstruction/h91_first_joint_odd_veto.py",
+      "git_blob": "62db55876adee42d0aeea6c4d6c241c918a733d0",
+      "sha256": "d7a0c4783c59624f41eaf118a20f02a7b39c51389a949a92c0df725ba9f2754c",
+      "bytes": 9243
+    },
+    {
+      "pr": 3343,
+      "commit": "8b788d401f3594acdf74fb157dca88683bb29670",
+      "path": "analysis/a303656-wave471-h91-frontier/A303656_Wave471_reviewed.txt",
+      "git_blob": "56b596250594b7f914efb5af54a195e4afc56b3e",
+      "sha256": "14f083a1253201e8a08582956f0d5eede32bf0a11dbe41e26fa5a0e48b73c1f8",
+      "bytes": 6870
+    },
+    {
+      "pr": 3343,
+      "commit": "8b788d401f3594acdf74fb157dca88683bb29670",
+      "path": "analysis/a303656-wave471-h91-frontier/A303656_Wave471_reviewed_SHA256SUMS.txt",
+      "git_blob": "dd05c0f823f07c6dd9175e7d86b87f695d38389a",
+      "sha256": "43512a48f097f0f433f5c25baf7a600d16277fbd8970f2b0937e7a59fe759b10",
+      "bytes": 401
+    },
+    {
+      "pr": 3343,
+      "commit": "8b788d401f3594acdf74fb157dca88683bb29670",
+      "path": "analysis/a303656-wave471-h91-frontier/A303656_Wave471_reviewed_graph.json",
+      "git_blob": "f98db7ef16eaa34c0f436225d0e651ec37b9a404",
+      "sha256": "afb08443933003f07e9262cc06e2cccbf973fd2b3a523375968bc17ee6d8400a",
+      "bytes": 44023
+    },
+    {
+      "pr": 3343,
+      "commit": "8b788d401f3594acdf74fb157dca88683bb29670",
+      "path": "analysis/a303656-wave471-h91-frontier/A303656_Wave471_reviewed_receipt.txt",
+      "git_blob": "36fa58a3742fc5296033a78c3064d0a619705056",
+      "sha256": "ade18ebe9b32bd9bba06351724fb6430dc53150eef54a83e60c0b40b7743e896",
+      "bytes": 295
+    },
+    {
+      "pr": 3348,
+      "commit": "74956b06f0d62bd14bab81f96b8ad44dab9b11fc",
+      "path": "analysis/h91-native-double-obstruction-and-field-specialization/PROOF.md",
+      "git_blob": "148d1750a7f6744aaf28821e19fd166a2a3348d1",
+      "sha256": "3c4618b6f14aacd8138151294259ea790c2d76c7d4765743473f0b388f458229",
+      "bytes": 4082
+    },
+    {
+      "pr": 3348,
+      "commit": "74956b06f0d62bd14bab81f96b8ad44dab9b11fc",
+      "path": "analysis/h91-native-double-obstruction-and-field-specialization/EXPECTED.txt",
+      "git_blob": "18980bd6159e47ea2b109a2a5301e81274862b38",
+      "sha256": "e494ea5cdbf81bd8ccf05fe3cda66f0af3d508fe4591d779d1000f0d550d6cec",
+      "bytes": 665
+    },
+    {
+      "pr": 3348,
+      "commit": "74956b06f0d62bd14bab81f96b8ad44dab9b11fc",
+      "path": "analysis/h91-native-double-obstruction-and-field-specialization/verify.py",
+      "git_blob": "86dccdc91c9bdc7c09ccdb282e8d7c122086bdab",
+      "sha256": "ca52ca5c97f325c414bfb9d320bdf89ea1e9059f2b5c571ed7f2b946b4cb24e9",
+      "bytes": 3036
+    },
+    {
+      "pr": 3348,
+      "commit": "74956b06f0d62bd14bab81f96b8ad44dab9b11fc",
+      "path": "analysis/h91-native-double-obstruction-and-field-specialization/SHA256SUMS.txt",
+      "git_blob": "11e2fa7f0f64c76abb281e577491f789cabb7d0c",
+      "sha256": "7cd31d92896654e92ecec96482be116abd2ef3553bce90c12f8d15b4b150f760",
+      "bytes": 230
+    },
+    {
+      "pr": 3350,
+      "commit": "3f58ad0bc5b88163a4cce666756dba7e56a90d5a",
+      "path": "analysis/h91-locked-clock-exact-two-prime-and-panel-coverage/PROOF.md",
+      "git_blob": "e2e341b1bd4be30242d65c17bbe206855ec5c1ab",
+      "sha256": "a01655299a33a5267a48cfca1658c283110ba2f6a0743dda2269840147631dd5",
+      "bytes": 4572
+    },
+    {
+      "pr": 3350,
+      "commit": "3f58ad0bc5b88163a4cce666756dba7e56a90d5a",
+      "path": "analysis/h91-locked-clock-exact-two-prime-and-panel-coverage/EXPECTED.txt",
+      "git_blob": "06e37cb9f2800f613df24e91ded9947bd65b915d",
+      "sha256": "3623bb18859bb6e6c8cc0363891947e34399b3ec8c401b8e1c28adbf3d54c0dc",
+      "bytes": 551
+    },
+    {
+      "pr": 3350,
+      "commit": "3f58ad0bc5b88163a4cce666756dba7e56a90d5a",
+      "path": "analysis/h91-locked-clock-exact-two-prime-and-panel-coverage/verify.py",
+      "git_blob": "770b00a64da4b2751b28376b719f3fd344875f94",
+      "sha256": "27a5df67106b338c56271f06a2d2850d0ecc8cacf2bb9591528c9ebcbd3aa1ab",
+      "bytes": 3150
+    },
+    {
+      "pr": 3350,
+      "commit": "3f58ad0bc5b88163a4cce666756dba7e56a90d5a",
+      "path": "analysis/h91-locked-clock-exact-two-prime-and-panel-coverage/SHA256SUMS.txt",
+      "git_blob": "0698203d33587c8b9bf1be1704df3a8dc9cf961d",
+      "sha256": "c76a323227d9bf50b52432cbd3ced65bbe05df032398366dab3ac45dfe3fb050",
+      "bytes": 230
+    },
+    {
+      "pr": 3354,
+      "commit": "10307b77ed0ff066ae7320108daacb34ac3cf5b0",
+      "path": "analysis/h91-cubic-no-mark-with-live-lower-read/PROOF.md",
+      "git_blob": "e2014fb3b69fbbe3898a220b819281565b594cea",
+      "sha256": "6efa5e604e530ce2d0b6d35a979b5964370a2def93213f1d89f34cb77aa372d6",
+      "bytes": 3417
+    },
+    {
+      "pr": 3354,
+      "commit": "10307b77ed0ff066ae7320108daacb34ac3cf5b0",
+      "path": "analysis/h91-cubic-no-mark-with-live-lower-read/EXPECTED.txt",
+      "git_blob": "41c56f0e361b6d08ae03d62e3cf999e83d75d111",
+      "sha256": "ce4714009b570d2e17bdd36d1d3cfaa48dde5af7260d09da5d8c8625a927e00d",
+      "bytes": 243
+    },
+    {
+      "pr": 3354,
+      "commit": "10307b77ed0ff066ae7320108daacb34ac3cf5b0",
+      "path": "analysis/h91-cubic-no-mark-with-live-lower-read/verify.py",
+      "git_blob": "88fcf8a7c1fd0306c3a7152c22d27431b69e6529",
+      "sha256": "fa3e269aa55b67309266c96d4af3ea3314b40d7ddab90cd96bfd7ac9b28d8994",
+      "bytes": 2359
+    },
+    {
+      "pr": 3354,
+      "commit": "10307b77ed0ff066ae7320108daacb34ac3cf5b0",
+      "path": "analysis/h91-cubic-no-mark-with-live-lower-read/SHA256SUMS.txt",
+      "git_blob": "5fafa59faf705ec308a75101a8ac647f1f2078dc",
+      "sha256": "257652c2ad87b88985e3c4677f448217b1029a0d5c25f04243b2c00b84466035",
+      "bytes": 230
+    }
+  ],
+  "replay": "python3 -I -B A303656_Wave475_replay.py | cmp - A303656_Wave475_receipt.txt"
+}
