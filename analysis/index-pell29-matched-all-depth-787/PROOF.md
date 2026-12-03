@@ -1,0 +1,11 @@
+# Exact p=787 transfer between the two protected Pell-29 progressions
+Let η=9801+1820√29 and T(n)=500(3w_n)^4+180(3w_n)^2 where η^n=y_n+w_n√29. The pairs (R0,M0),(R1,M1) are the two original protected progressions of #770. The first matches the pair in #766.
+
+At p=787 the order of η modulo p is 131 (a prime), with η^131=1+225p√29 modulo p². Binomial expansion gives η^(131p^(e−1))=1+225p^e√29 modulo p^(e+1) and exact order 131p^(e−1) modulo p^e. Both steps M_i are units modulo this order. Thus the arguments of T match exactly at each depth by k0 = M0^(−1)(R1−R0+M1*k1) modulo 131p^(e−1).
+
+The original k roots modulo 131 are (29,105) and (2,98), respectively. At each root, increasing k by 131 changes the next p-digit by (397,390) and (157,630), respectively. The same unit slope is inherited under lifting: the perturbation of η^n by 131M_i p^(e−1) changes its √29 coefficient by 225M_i p^e y_n modulo p^(e+1). The first-order coefficient of T depends only on that perturbation and the root's residue modulo p. Each root therefore has exactly one continuing digit. The fraction of exponent indices with exact depth e is 2(p−1)/(131p^e); summing odd depths gives 787/51614 in each progression, using the geometric tail to justify the density. This is a one-prime obstruction, not a witness on the remaining rows or a density of integer targets.
+
+Native control: second index 1,058,875 has depth three. Transfer modulo 131p gives index 27,746, of depth two. At the correct precision 131p³ the index is 6,475,137,928, and both remainders equal 379p³ modulo p⁴. Both retain protected 2T+73; their separate protected T+36 reads are checked.
+
+## Replay
+Fetch the exact bytes of [#766 verify.py](https://raw.githubusercontent.com/Samsen879/a303656/f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb/analysis/r12-pell29-eight-positive-genus-one-selection/verify.py) and [#770 verify.py](https://raw.githubusercontent.com/Samsen879/a303656/bb5e809b506b05692852c142f88338d964804f4b/analysis/r12-pell29-third-offset-obstructions-and-second-phase/verify.py) as source766.py and source770.py. The replay authenticates their Git blob hashes, extracts only the native constants without executing either file, and checks the exact arithmetic independently. Run `python3 -I -B verify.py`.
