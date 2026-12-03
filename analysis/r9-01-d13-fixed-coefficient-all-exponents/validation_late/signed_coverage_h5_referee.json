@@ -1,0 +1,274 @@
+{
+  "status": "PASS_ALL_NONZERO_EXPONENTS_MOTHER_EXCLUSION",
+  "compared_ordinary_tables_at_primes": [
+    7,
+    11,
+    19,
+    23,
+    31,
+    43,
+    47,
+    59,
+    67,
+    71,
+    79,
+    83,
+    107,
+    127,
+    131,
+    139,
+    151,
+    163,
+    167,
+    179,
+    191,
+    199,
+    211,
+    223,
+    227,
+    239,
+    251
+  ],
+  "all_126132_signed_first_witness_assignments_identical": true,
+  "finite_certificate_remaining_exponents": [
+    -48271
+  ],
+  "height_n_48271_forces_h_below_9": true,
+  "primitive_norm_one_denominator_classification_below_9": "h odd; h=3,7 are inert and force a common divisor; hence h=1 or5",
+  "complete_h1_h5_phase_controls": [
+    {
+      "X": -1,
+      "Y": 0,
+      "h": 1,
+      "L_T_integral": true,
+      "beta_integral": true,
+      "negative_coordinate_remainders": [
+        0,
+        0
+      ],
+      "beta_remainders": [
+        0,
+        0
+      ],
+      "original_L_window": false,
+      "T_positive": false,
+      "original_lower_t_trace": false,
+      "original_upper_t_trace": true
+    },
+    {
+      "X": 0,
+      "Y": -1,
+      "h": 1,
+      "L_T_integral": true,
+      "beta_integral": true,
+      "negative_coordinate_remainders": [
+        0,
+        0
+      ],
+      "beta_remainders": [
+        0,
+        0
+      ],
+      "original_L_window": false,
+      "T_positive": true,
+      "original_lower_t_trace": true,
+      "original_upper_t_trace": false
+    },
+    {
+      "X": 0,
+      "Y": 1,
+      "h": 1,
+      "L_T_integral": true,
+      "beta_integral": true,
+      "negative_coordinate_remainders": [
+        0,
+        0
+      ],
+      "beta_remainders": [
+        0,
+        0
+      ],
+      "original_L_window": false,
+      "T_positive": false,
+      "original_lower_t_trace": false,
+      "original_upper_t_trace": true
+    },
+    {
+      "X": 1,
+      "Y": 0,
+      "h": 1,
+      "L_T_integral": true,
+      "beta_integral": true,
+      "negative_coordinate_remainders": [
+        0,
+        0
+      ],
+      "beta_remainders": [
+        0,
+        0
+      ],
+      "original_L_window": false,
+      "T_positive": true,
+      "original_lower_t_trace": false,
+      "original_upper_t_trace": true
+    },
+    {
+      "X": -4,
+      "Y": -3,
+      "h": 5,
+      "L_T_integral": false,
+      "beta_integral": false,
+      "negative_coordinate_remainders": [
+        1,
+        2
+      ],
+      "beta_remainders": [
+        3,
+        1
+      ],
+      "original_L_window": false,
+      "T_positive": true,
+      "original_lower_t_trace": false,
+      "original_upper_t_trace": true
+    },
+    {
+      "X": -4,
+      "Y": 3,
+      "h": 5,
+      "L_T_integral": true,
+      "beta_integral": true,
+      "negative_coordinate_remainders": [
+        0,
+        0
+      ],
+      "beta_remainders": [
+        0,
+        0
+      ],
+      "original_L_window": false,
+      "T_positive": false,
+      "original_lower_t_trace": false,
+      "original_upper_t_trace": true
+    },
+    {
+      "X": -3,
+      "Y": -4,
+      "h": 5,
+      "L_T_integral": true,
+      "beta_integral": true,
+      "negative_coordinate_remainders": [
+        0,
+        0
+      ],
+      "beta_remainders": [
+        0,
+        0
+      ],
+      "original_L_window": false,
+      "T_positive": true,
+      "original_lower_t_trace": false,
+      "original_upper_t_trace": true
+    },
+    {
+      "X": -3,
+      "Y": 4,
+      "h": 5,
+      "L_T_integral": false,
+      "beta_integral": false,
+      "negative_coordinate_remainders": [
+        2,
+        4
+      ],
+      "beta_remainders": [
+        1,
+        2
+      ],
+      "original_L_window": false,
+      "T_positive": false,
+      "original_lower_t_trace": false,
+      "original_upper_t_trace": true
+    },
+    {
+      "X": 3,
+      "Y": -4,
+      "h": 5,
+      "L_T_integral": false,
+      "beta_integral": false,
+      "negative_coordinate_remainders": [
+        3,
+        1
+      ],
+      "beta_remainders": [
+        4,
+        3
+      ],
+      "original_L_window": true,
+      "T_positive": true,
+      "original_lower_t_trace": true,
+      "original_upper_t_trace": true
+    },
+    {
+      "X": 3,
+      "Y": 4,
+      "h": 5,
+      "L_T_integral": true,
+      "beta_integral": true,
+      "negative_coordinate_remainders": [
+        0,
+        0
+      ],
+      "beta_remainders": [
+        0,
+        0
+      ],
+      "original_L_window": false,
+      "T_positive": false,
+      "original_lower_t_trace": false,
+      "original_upper_t_trace": true
+    },
+    {
+      "X": 4,
+      "Y": -3,
+      "h": 5,
+      "L_T_integral": true,
+      "beta_integral": true,
+      "negative_coordinate_remainders": [
+        0,
+        0
+      ],
+      "beta_remainders": [
+        0,
+        0
+      ],
+      "original_L_window": false,
+      "T_positive": true,
+      "original_lower_t_trace": false,
+      "original_upper_t_trace": true
+    },
+    {
+      "X": 4,
+      "Y": 3,
+      "h": 5,
+      "L_T_integral": false,
+      "beta_integral": false,
+      "negative_coordinate_remainders": [
+        4,
+        3
+      ],
+      "beta_remainders": [
+        2,
+        4
+      ],
+      "original_L_window": false,
+      "T_positive": false,
+      "original_lower_t_trace": false,
+      "original_upper_t_trace": true
+    }
+  ],
+  "single_remaining_exponent_eliminated_by_native_integrality_and_original_L_window": true,
+  "tail_63067_verified": true,
+  "theorem_scope": "All n!=0: no original physical integer mother axis on W=F_(1103/1000)(theta^n) W*. This is not a claim that every graph has no nonanchor rational coupling point.",
+  "no_dynamic_prime_panel_expansion": true,
+  "wall_seconds": 0.12125739500334021,
+  "cpu_seconds": 0.12122946700000001
+}
