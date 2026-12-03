@@ -1,0 +1,128 @@
+A303656 Wave 453 — low-t phase 9, tau=0, J=1, fixed receiver 1694572635
+
+Scope
+This is the literal Wave 452 low-t cell (tau,J)=(0,1) inside its
+old negative-L inclusive bridge, with T>0 and both original
+squares. No other J, receiver, phase, sign or witness-to-axis
+implication is covered. We exclude the fully factored stock
+branch, all residual cofactors through 2^48, and all allocations
+of five or more residual primes counted with multiplicity.
+
+Exact starting point
+Let g=3^22610, A=(3^92378-g)/2, S=(3^92378+g)/2, H=f34*f36,
+N=S/(gH), and sigma=26(U-3^92378). In this cell d=g e, t=H k,
+ek=N. Preserve T=t-13d, L=b-13a<0, M=b+13a>0 and ab=A.
+The exact cuts on k, from both literal signed endpoints, are
+[234051456706615291639578074004352521644545954588664249134953,
+ 239085051015062348732344062528743825803410634621219113116878].
+The two signed phase-9 classes are 3909316993 and 21660435281
+modulo Q=37192366944. They follow from t^2=sigma-3^18 mod 3^19
+and the respective unit-stock tags 1 and 17 mod 96. For an exact
+candidate the terminal test remains that R0=sigma-T^2>0 and
+R0+52A are both integer squares, with L=-sqrt(R0),
+M=sqrt(R0+52A), plus the integer tests (M-L)/26 and (M+L)/2.
+These reconstruct a,b and preserve their product. The checker
+applies these tests to actual exact divisors, never to a floored
+nonintegral quotient.
+
+The independently replayed 11-row certificate makes f28 a prime
+strictly above k_max, so f28 must divide e. The authentic identity
+is N=f28 D R, where D=P*q*p2*p3 and R=prod(R_i) across owners
+29,30,31,32,33,35. The factors f28,D,R are pairwise coprime.
+Consequently k=s*u, s|D, u|R, uniquely. D has 36 distinct primes,
+one of multiplicity two. The three literal markers have separate
+full p-1 Lucas certificates in the new checker.
+
+Fully factored branch and bounded residual
+Two prime-packet joins with different splits exhaust divisors of D
+in the closed height interval and both signed residue classes.
+There are 10,519 D-divisors in the interval, and zero hits in
+either class. In particular the exact native divisor
+237685399589062210150240082684573094316238411595495420519649
+has signed tag 1, v3(R0)=10 and actual nonsquare lower and upper
+radicands. It lies in the real height cut and misses phase nine.
+
+For 2<=u<=2^48, enumerate precisely the known shares s in the
+necessary closed interval [ceil(k_min/2^48),floor(k_max/2)],
+using divisor joins. For each s clip the u interval to
+[max(2,ceil(k_min/s)),min(2^48,floor(k_max/s))].
+Run both u progressions r*s^(-1) mod Q in this exact cut.
+The 6,691,508 nonempty height rows give respectively 14,541,239
+and 14,541,228 addresses. No address divides R. The inexpensive
+prefilter 3^69768=-1 mod u is necessary since R divides
+(3^69768+1)/2. Any passing address is checked by exact R%u.
+A separate direct modulo-R replay through 2^44 visits respectively
+1,072,203 and 1,072,059 addresses, with the same zero result.
+Both computations test whole tuples s,u with exact height. They
+do not assume that u is prime or squarefree.
+
+Consequently f25 must also divide e. If f25 divides k, s>=f25
+implies u<=3934 by the exact height. At least one of q,p2,p3
+must divide e, since allocating all three to k would imply
+u<=284801. These conclusions use both signed classes.
+
+Direct primitive-stock cutoff
+The archive proves for each R_i that every prime divisor has exact
+order o_i=ord_p(3), by checking 3^o_i=1 and unit-gcd at every
+proper-order prime quotient on the entire actual R_i. Thus any
+prime factor p<=2^42 occurs at 1+o_i*j for
+1<=j<=floor((2^42-1)/o_i). The GMP verifier computes the product
+of this AP modulo R_i. It may discard an address only when a
+prime <=127 divides it and the address exceeds 127, which
+holds since o_i>=2448. In this case the address is composite and
+cannot be the prime factor sought. The segmented sieve visits
+every j in the stated interval, with the last segment clipped.
+Its six stock gcds are one. No inherited residual prime floor,
+smoothness assumption, or chart-specific marker placement is
+needed for this calculation.
+
+Endpoint and ownership adverse. The archived, removed owner-29
+prime 689735055169 is a literal order-2448 address. Restoring it
+only for a countercontrol gives GCD 1 at cap 689735055168
+(281754515 addresses), and GCD 689735055169 at the inclusive
+next cap (281754516 addresses). The identical inclusive cap on
+the original reduced R29 gives GCD 1. This tests the last
+address and the distinction between original and reduced stock.
+
+Thus all residual prime factors exceed 2^42. Five occurrences
+already give u >= (2^42+1)^5 > k_max, even for repeated owners
+or repeated primes. In rank four s<=639018087, so every original
+marker is in e. The exact s menu has 131 divisors. An additional
+rank-four projection uses all owner multisets with repetition
+and keeps u=1 mod gcd(o_i) as well as the actual phase class.
+Inclusive interval clipping leaves 8,926 tag-1 and 8,131 tag-17
+rows. Reading both squares where the owner gcd fixes u modulo
+17 or 19 leaves 7,246 and 6,704 projected rows. At a prime p
+where u=1 mod p, the complementary d is evaluated modulo p
+as g*(N/p^v)/(s/p^v) using v=v_p(s). Dividing first is necessary
+when s is nonunit. These rows are projected and carry no
+divisibility or witness assertion.
+
+Open
+The current cell still has the residual cases 1<=Omega(u)<=4
+with u>2^48. For example s=1 with one residual prime has only
+owner 31 compatible with either phase class. The checker constructs
+both first exact owner/phase addresses in the true height and
+checks the local simultaneous squares at 17 and 19. Both addresses
+fail actual R31 divisibility. The full rank-1--4 survivor universe
+and the separate witness-to-axis implication remain open.
+
+Replay
+Pinned archive SHA256
+0bee3ac31bb7f3f34269f966343ac4fc77e6232e593df69c0758ec9084ecc957
+pinned handoff SHA256
+06d4d7c12beb249ae64c687eabfaa501b5a55bb66b1fbd0e8a681847c86f3e65
+Wave 452 checker SHA256
+af714d1a2051bb7937ba7e8ae5a81d607ee0ac5ae189c437d9b333ee2271c237
+Wave 451 checker SHA256
+2b3843ba501940f635985fe1e062ba69ba9084c27d1301c1b6bc7f95ec54d19f
+Pinned composition #3230 ed8eef6311fb0dd96f67b0a7529bdfee2fa3d63.
+The composition helper is loaded for archive and stock data only.
+
+g++ -O3 -std=c++17 A303656_Wave453_floor.cpp -o A303656_Wave453_floor -lgmpxx -lgmp
+python3 -I -B A303656_Wave453.py . --binary ./A303656_Wave453_floor
+python3 -I -B A303656_Wave453.py . --direct-control
+
+The full command is source-only plus the pinned prior inputs and
+a 64-bit GMP build. The direct-control command omits only the separate
+GMP floor replay and uses the smaller independent modulo-R range.
