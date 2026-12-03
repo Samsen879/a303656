@@ -1,0 +1,26 @@
+((11, 11), (22, 0), 1, 0)
+(true, false, true)
+(true, false, true)
+'FiniteResidue.pell_reduces' depends on axioms: [propext]
+'FiniteResidue.congruent_sound' depends on axioms: [propext, Quot.sound]
+'FiniteResidue.bezoutVeto' depends on axioms: [propext, Quot.sound]
+'FiniteResidue.rootFree_sound' depends on axioms: [propext, Quot.sound]
+'FiniteResidue.rootWitness_sound' does not depend on any axioms
+'FiniteResidue.rootFree_integer' depends on axioms: [propext, Quot.sound]
+'Native3525.exact_period' depends on axioms: [propext, Quot.sound]
+'Native3525.frozen_reduces' depends on axioms: [propext, Quot.sound]
+'Native3525.specialization' does not depend on any axioms
+'Native3525.quartic_place_residue' does not depend on any axioms
+'Native3525.remainder_checked' does not depend on any axioms
+'Native3525.bezout_checked' does not depend on any axioms
+'Native3525.root_free' depends on axioms: [propext, Quot.sound]
+'Native3525.bezout_excludes_canonical' depends on axioms: [propext, Quot.sound]
+'Native3525.altered_bezout_rejected' does not depend on any axioms
+'Native3525.altered_cubic_root' does not depend on any axioms
+'Native3525.altered_cubic_rejected' does not depend on any axioms
+'Native3525.marked_2605_clock' does not depend on any axioms
+'Native3525.marked_2605_residue' does not depend on any axioms
+'Native3525.marked_2605_source_readout' depends on axioms: [propext, Quot.sound]
+'Native3525.marked_2605_no_root' depends on axioms: [propext, Quot.sound]
+'Native3525.marked_2605_mutation_rejected' does not depend on any axioms
+'Native3525.marked_2605_mutant_root' does not depend on any axioms
