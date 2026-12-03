@@ -1,0 +1,5 @@
+r=2: H60 means and H1080 means 5/6 7/12
+r=2: true shell, cross, naive energy difference 53/800 -101/480 -851/2400
+actual r=2 doubled-window tail slots (4, 0, 1) shell correction +21/(400*N_2); same five physical cells
+r=23: the added conditional shell vanishes on all five targets
+real-window r=2 endpoints: 218 admitted at X=109, excluded at X=218
