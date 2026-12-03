@@ -1,0 +1,115 @@
+A303656 Wave 456 — bounded historical terminal replays
+2026-12-03 UTC. Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Inherited index #787 head 92cbc829fb5eb88adaf74e267c6c582bba410749.
+This delta adds two bounded checks. The full historical replays and
+their scopes remain recorded in #787.
+
+#693  f563e903d1c083157a5ff3f94d906ce220a12cdf
+https://github.com/Samsen879/a303656/tree/f563e903d1c083157a5ff3f94d906ce220a12cdf/analysis/r12-index76-complete-19487171-parent-audit
+
+Fresh signed terminal replay for the single q=4, alpha=0 parent.
+Use the zero-based original index-76 mod-11 seed, twist 1, x0=1,
+labels (1740,1722,1688,1362), and all 32 coordinates in their
+original order. The actual mod-121 parent is
+(1,7,34,28,53,37,22,11,70,41,115,71,79,84,99,110,
+ 51,83,13,49,13,84,99,110,47,10,53,28,13,117,99,110).
+
+I authenticated the 19 staging inputs by Git blob, reconstructed the
+selected second digit 1, and reran all 11 terminal charts for this
+parent with the pinned signed-packet and independent pivot hooks.
+The recomputed charts match the signed alpha-00 receipt byte for byte.
+For each chart I separately enumerated the 11^2 quotient grid and
+obtained its 12 roots. I checked translation invariance of the
+quadratic row in the two free directions by coefficient comparison
+and evaluated the terminal carry at all 11^2 free shifts of those
+roots, 15,972 evaluations across the 11 charts. Every carry was
+constant along its root fibre and nonzero.
+
+This recovers 12*11^35 = 33722924217677097420734566840240858212
+mod-11^10 roots and zero mod-11^11 roots for the selected parent.
+On a full native level-10 root, digest
+8631099fef63b55b134554dd1440f821278f94dcce2028585ac512c135eaa95a,
+the 33-row next-digit residual divided by 11^10 is zero except at
+zero-based row 28, where it is 4. An independent digit-difference
+Jacobian on the original 32 coordinates gives rank 25 and augmented
+rank 26. Thus this specific point really has no level-11 lift.
+The signed replay also retains its 56-point direct elimination control.
+The single-parent chart digest is
+fe9308c4e606896e511b049dd0e6a678d6ee710db75bed4b4f4fa91cf549bc1c.
+
+Scope: this is one of the final eleven parents in the historic audit.
+The other ten q=4 parents, the remaining cohorts and the 19,487,171
+parent merge remain inherited; no broad scan or integer Gram claim.
+
+Exact dependencies: native eleventh kernel #334
+0501271ca7850cfe242b17009257970d3ff1ec0e
+analysis/r12_native_q4_eleventh/q4_eleventh.py
+(Git blob d4ac96fef5bae21f6859baa7f8d4d4130c8af485);
+tenth chart #322 e63e042a7e1fc721ea8660c9e0d3a5daeedd48b4
+analysis/research/r12_native_q4_tenth_transition/q4_tenth.py
+(blob d364deb3af34236164eca773568058f852dbd481);
+#345 ec9f9f22838c46022cca6ce7fab209d5952a445a
+analysis/r12_index76_literal_first_failure/{plane_certificate.py,parent_ledger.txt}
+(blobs 3550fec839034d88103aa7e2f75f036d67e552a4 and
+52fcfbed273e6c644e9a56e38ca04c03d4725c99).
+The public Wave 25 q8-inputs.json maps every stage alias to its blob;
+the pinned signed alpha-00 receipt blob is
+714af50f4cddb95940fb095a4b377c4eb36fcd65.
+https://github.com/Samsen879/a303656/tree/92cbc829fb5eb88adaf74e267c6c582bba410749/analysis/research-index/wave-25
+
+#771  b5297aa0d37c536c679196bbed794c2ffc8abc77
+https://github.com/Samsen879/a303656/tree/b5297aa0d37c536c679196bbed794c2ffc8abc77/analysis/r12-native-index12-thin-fourteenth-lifts
+
+Fresh compact replay through the actual committed fourteenth.py
+(blob 6280e4daa91fff48fbbc2ad431ccbf89c4eeaa42). The wrapper selects
+j=0 of the thin family, alpha=(8,5,0,0), and stops after the first
+contributing terminal block. The chart input q0 there is
+(8,0,0,0,0,0,0,0,0). The 33 original rows, coordinate gauge x[1]=2,
+and rank triple (1,1,0) are retained. The gate is quadratic in 11
+variables. I formed the derivative coefficient span directly,
+took quotient pivots (0,1,4), and enumerated just the 11^3 quotient
+points. Exactly 11 pass, giving 11^9=2357947691 parameter roots.
+The inherited block multiplier 11^20 gives 11^29 =
+1586309297171491574414436704891 physical mod-11^14 roots for this
+one contributing block.
+
+The quadratic term changes the accepted set even here, where deleting
+it leaves the numerical count unchanged. At the adapted address
+(0,9,0,0,5,0,0,0,0,0,0) the genuine projected carry is (0,0,0,0);
+the linearized polynomial reads (5,0,0,0). The original-coordinate
+evaluation agrees with the genuine carry. Its coordinate digest is
+1e101dd37ac2ad1d01c0e4e93215f9250d84356a4d07008b36a99d06f1c049d1.
+Three raw carry controls retained all 33 rows modulo 11^13.
+In a separate compact verify_raw.py run, the two published positive
+witnesses were exact through 11^14 and both negative 11^13 witnesses
+failed the next digit in the original equations. These controls are
+additional to the one terminal block and do not exhaust any parent.
+
+Exact stack: #756 aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea
+analysis/r12-native-index12-thirteenth-lifts/thirteenth.py;
+#749 b71615711242782f4b987dc31dbf36b6bd45b9be
+analysis/r12-native-index12-14-twelfth-lifts/twelfth.py with
+rankzero_sixth.py, rankzero_seventh.py, eighth.py, ninth.py, tenth.py
+and eleventh.py; #205 532e78ebfe69eb8cc8380ba815dd1624a3e21106
+analysis/r10_three_native_fifth_lift_censuses/{replay.py,frozen/ramified.py,
+frozen/final_cpp_canonical.json}. All 17 files in the assembled Wave 53
+inputs/771 snapshot matched the published SHA-256 manifest, blob
+95b13f7f1acc5a6b05292572c3201293c6cbfaa7.
+https://github.com/Samsen879/a303656/tree/92cbc829fb5eb88adaf74e267c6c582bba410749/analysis/research-index/wave-53/inputs/771
+
+Scope: this run stops at one block. The historical three-parent
+4*11^29-per-parent census at mod 11^14, and its distinction from the
+other eleven index-12 parents and from deeper lifting, are unchanged.
+The stale README alias p14.py was not used.
+
+Local reproduction for the two bounded hooks:
+python3 -I -B A303656_Wave456_controls.py 693 a303656-wave456-693-stage
+python3 -I -B A303656_Wave456_controls.py 771 PATH_TO_WAVE53/inputs/771
+The first stage uses 19 files named by Wave 25 q8-inputs.json plus
+the #345 anchor alias input-345. Its audit_inputs directory contains
+the public q8-inputs.json, q8_resume.py, q4_eleventh_resume.py, and
+q4-inputs/alpha-00.json saved as alpha-00.json. The four compact
+#771 original-coordinate controls run from the pinned inputs/771 with:
+python3 -I -B verify_raw.py twelfth.py rankzero_sixth.py rankzero_seventh.py eighth.py ninth.py tenth.py eleventh.py base205
+
+No historical index or repository status is changed by this delta.
