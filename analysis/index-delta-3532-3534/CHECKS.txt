@@ -1,0 +1,13 @@
+# 本轮最短检查记录
+
+- GitHub 固定头回读仅覆盖新条目 #3532–#3534。23 个提交文件以精确 blob、长度和 SHA-256 核对，三个包的 SHA256SUMS 逐项匹配。
+- #3533 的 8 个输入 blob 与各自固定 SHA-256 相符。#3534 嵌入的三个源与 #3532 的 Git blob 和 SHA-256 完全相同。
+- 两份已发布日志分别有 14 和 15 条声明级公理报告，本轮读回日志与身份，未启动 Lean。没有重跑完整 CRT 投影、库存乘积或前一包。
+- #3532 的 R9-05 ZIP 和列出的 4 个内部文件均验证 SHA-256。短算术检查取原标签的字面指数、两个正 Pell 种子各前三项，并复算 n=16、74 与零坐标分界 n=32。
+- #3533 独立枚举模 17 的 8 个 owner digit，复核 8×4×4×2=256 以及 8 个所属计数之和 12,987。核对 75/2540 位字段、少一地址的拒绝字段、v17=3 的库存正控字段、原两切哈希与 h=2449 的两个继承摘要。收据中的实际 gcd 小于原下端点是前序完整冷复验结果。
+- #3534 独立枚举模 3、7 的两平方余数及固定系数单位，核对 p=5 和 k=7 的两个反控。
+
+3532: original ZIP and four source hashes; exact label, first orbit and n=16/74 checks; n=32 v=0 separates the scopes
+3533: 256 classes and 12,987 owner total; 75/2540 bit fields; omitted and v17=3 control fields; old cuts and h=2449 digests
+3534: exact 3/7 anisotropy residues and coefficient cancellation; p=5 and k=7 counterexamples
+orbit28 [704, 67232, 6586304] orbit34 [194, 13634, 1330754]
