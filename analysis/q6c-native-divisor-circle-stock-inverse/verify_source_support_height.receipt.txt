@@ -1,0 +1,77 @@
+{
+  "pins": {
+    "axes.json": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88",
+    "bridge_case.json": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6",
+    "compact_stock.txt": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6"
+  },
+  "receiver": 1694572635,
+  "source_supported_O2_orbit": {
+    "rotation": {
+      "complete_angles": 18,
+      "integer_points": 8,
+      "quadrant": [
+        [
+          0,
+          1,
+          1,
+          "below",
+          0,
+          3124
+        ],
+        [
+          -2647,
+          4416,
+          26507665,
+          "above",
+          0,
+          1
+        ]
+      ]
+    },
+    "reflection": {
+      "complete_angles": 18,
+      "integer_points": 8,
+      "quadrant": [
+        [
+          0,
+          1,
+          1,
+          "below",
+          0,
+          1
+        ],
+        [
+          -1,
+          2,
+          5,
+          "above",
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "angle_interval": [
+    "-13/24",
+    "-31/64"
+  ],
+  "external_norm_product": {
+    "26507665": {
+      "bits": 9879,
+      "digits": 2974,
+      "hex_sha256": "9d46141baa721c93894f30687ef6f74d734d478d4e962c5f0db84b70736ddeff"
+    },
+    "145818665165": {
+      "bits": 9867,
+      "digits": 2970,
+      "hex_sha256": "41f460c8c6f35e09a5d84abfbdfcae3945fe98e8bc7877b00db8ded0e42e0b60"
+    }
+  },
+  "deep_delta": "delta >= 3124",
+  "controls": [
+    "identity outside bridge",
+    "external 5501 circle: both extra squares 6 mod 11",
+    "Cayley (2,5): external matrix denominator 29"
+  ],
+  "scope": "Necessary product bounds and support-family exclusion; no D=13 witness or full closure."
+}

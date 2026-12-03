@@ -1,0 +1,16 @@
+input pins, two native square anchors, and 13-adic orientation: PASS
+gcd(sigma,A),gcd(sigma,S),gcd(sigma,H): 1378398580 1 1
+t endpoints SHA256: 5a21493be1eec9651aeba00aa72b5e931d6f92eb241d855eba391da88c9d2a69 182258dcf2cf08595543836c6755483a020558518c9a4b5753350d388b9b2bf9
+L endpoints SHA256: 8efb89f7e45f444583e4122099506d7a289cb732ec768b6cda33b72346f980bc 7c6b60a57a58105c82e72d88e1f07f8f9c68638c5b350c4de6c00fcaab39a559
+same-window crossing gap: 27*S < t0^2 <= t1^2 < 81*S
+native-anchor crossing gap: 9*S < t_anchor*t0 <= t_anchor*t1 < 27*S
+independent CRT error audit: H^2*3^245 <= width < H^2*3^246; 2*V1 < H^2
+literal negative control: J=f34 tau=4717 both radicands nonsquare mod 31 (11, 29) c=-14769
+literal negative control: J=f36 tau=17909 both radicands nonsquare mod 37 (8, 8) c=-1577
+relaxed circle control: v13(L)=v13(T)=1, so native 13-unit gate fails
+13-unit even-h circle control: native v2(L),v2(T) gate fails
+odd-h native circle control: all three local fields pass; both integer squares fail 6 mod11
+odd-h circle L,T SHA256: 5662c69ab5ef87ef11d736068b69703c0373223c48f99f7a45cee036d4d514ea c6ce60387fc2da478c78b665d2ee86dbca1857d6c7da88f0e0253f6b3b8adb04
+Native-filtered O2(Z[1/(A*S*5501)]) orbit: 32 canonical integer circles; one physical; both extra squares fail
+Native-filtered O2(Z[1/(A*S)]) suborbit: zero circles in original physical window
+All exact checks passed; no new D13 integer-square witness is asserted.

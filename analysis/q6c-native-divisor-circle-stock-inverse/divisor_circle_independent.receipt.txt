@@ -1,0 +1,41 @@
+{
+  "receiver_sha256": "484b230801f38866727421baad031c45c6cd2df93d028325244f9c6b20de3adf",
+  "C_sha256": "9c4ee83730577fe394147a703fd18a7cace0bd4023ce1649a666b88fa8baedaa",
+  "small_complete_controls": {
+    "norms": 4959,
+    "targets": 33634,
+    "nonprimitive": 1792
+  },
+  "literal_circle_controls": [
+    {
+      "h_bits": 146376,
+      "h_sha256": "f4bb55a54e26aa2b641b8950e9fe00d9f10396e39798e1430a25f8496dfac9e6",
+      "L_sha256": "0477ec5f2d5fb40e843154b6828d7e849992a1bd949d6ce4701c86acde20305a",
+      "T_sha256": "35e1fe791c4868e9c774668fcc37bae1391e65cefa192dcc65a4ad1ab2612426",
+      "original_axis": false
+    },
+    {
+      "h_bits": 146381,
+      "h_sha256": "7a27856ea799a29082b14d19e5cf426f52845984848e0e901c047401cec3e242",
+      "L_sha256": "89f9db1033a443e1f4657d39200300d122a618ee137e9e3f781f0c50bbd65377",
+      "T_sha256": "4fb59a9ee0f8e3e2f33ee82e2392f7facfd11335c0182d62b54a259c2fc9cc93",
+      "original_axis": false
+    },
+    {
+      "h_bits": 38,
+      "h_sha256": "055ba7df6e29c6f0294557647437ac38cc1373978233e690ae845ddb5caef42d",
+      "L_sha256": "5662c69ab5ef87ef11d736068b69703c0373223c48f99f7a45cee036d4d514ea",
+      "T_sha256": "c6ce60387fc2da478c78b665d2ee86dbca1857d6c7da88f0e0253f6b3b8adb04",
+      "original_axis": false
+    },
+    {
+      "h_bits": 66,
+      "h_sha256": "d6e2ffd87dd2187afb2023143d6cd169a6f8fdfe4a2d17a0b734db3922df413a",
+      "L_sha256": "1f07f14398bb97615834e3be81ec87664cfc0a57889f5a4a4292e813eb0f0b4d",
+      "T_sha256": "d1f9b591610cf164c5c44efcdca2954d2bf9e84d44b52e99284d1b846cda0290",
+      "original_axis": false
+    }
+  ],
+  "claim": "divisor parametrization audited; SourceCoverage remains OPEN",
+  "elapsed_seconds":  0
+}
