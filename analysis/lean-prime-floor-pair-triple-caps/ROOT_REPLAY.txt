@@ -1,0 +1,19 @@
+'PrimeFloorCaps.Upper.lower' does not depend on any axioms
+'PrimeFloorCaps.pair_product_floor' does not depend on any axioms
+'PrimeFloorCaps.triple_product_floor' does not depend on any axioms
+'PrimeFloorCaps.pair_one_raised' does not depend on any axioms
+'PrimeFloorCaps.triple_one_raised' depends on axioms: [propext]
+'PrimeFloorCaps.pair_certified_cap' does not depend on any axioms
+'PrimeFloorCaps.triple_certified_cap' does not depend on any axioms
+'PrimeFloorCaps.pair_floor_feasible' does not depend on any axioms
+'PrimeFloorCaps.triple_floor_feasible' does not depend on any axioms
+'PrimeFloorCaps.repeated_square_feasible' depends on axioms: [propext]
+'PrimeFloorCaps.repeated_triple_feasible' depends on axioms: [propext]
+'PrimeFloorCaps.cofactor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeFloorCaps.cofactor_from_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeFloorCaps.triple_cofactor_all_roles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeFloorCaps.prime_three' depends on axioms: [propext, Quot.sound]
+'PrimeFloorCaps.floor_three' depends on axioms: [propext, Quot.sound]
+'PrimeFloorCaps.equal_floor_controls' depends on axioms: [propext, Quot.sound]
+'PrimeFloorCaps.repeated_and_raised_controls' depends on axioms: [propext]
+'PrimeFloorCaps.cofactor_controls' does not depend on any axioms
