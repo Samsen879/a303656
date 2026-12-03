@@ -1,0 +1,3 @@
+carry 7: target gates (8,8), (10,8); increments (6,10), (6,7); all 33 rows pass modulo 11^10
+carry 5: distinct roots (7,7)->(7,6), normal 8->1; increments (6,5), (2,2); row 28 retains 5*11^10
+both controls: fixed-x modulo 11^9 rank 25 vs augmented rank 26
