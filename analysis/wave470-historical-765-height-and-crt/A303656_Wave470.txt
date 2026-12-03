@@ -1,0 +1,138 @@
+A303656 Wave 470 — #765 signed vertical CRT and exact height endpoints
+
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Wave 469 priority graph SHA-256
+0d6c8f97427726d190386e3d3b7b665a4b2f600933c9cad33fb44606d809c027.
+#765 immutable head 969d79bab53340ed6aaf46f2904207ccda1ddc07.
+Exact proof and committed verifier blobs:
+  ee47037c32934ae4bc4ed728281255c7cd52de90
+  e438dfccbd5483dd22d48c7496803e0b8024f8cd
+Original input edge #765 -> #736 at
+635ab49b1fdce9f64a2020a4ecaa85c707af7906, carrying the literal shifted
+labels and six physical marks. #739 at b4e43655ceb1c24aef96ca1e0f17896d27cf2865
+is a rational chart comparison. The original CRT existence and full
+precision 5-adic lift are inherited through the pinned #765 construction
+and Wave 457. This audit uses the shared-diagonal integer chart alone.
+
+Definitions
+
+C=20186395111860173428050, U=696150, V=156026934144900.
+P=103*127*131*151, R=(P+1)/2, G=72P^2, J=27P, K=C-UR.
+The unscaled original labels are H=3^C+5^C,
+h1=3^(K+U)+5^U, h2=3^K+5^(U+V). The latter two forms use C-VR=U.
+Write D=h1-h2, T=D/G, delta_i=(H-hi)/G, and A=u1^2-delta1.
+For any compatible nonzero signed factor q of T put
+  u1=(T/q-q)/2, u2=(T/q+q)/2.
+The receiver and earlier normalized vectors are (X,Y), (u1,Y+B),
+(u2,Y+B). The physical pair from each vector (a,b) is
+(6P*(a+b),6P*(a-b)). These give the actual n via the original labels.
+The completion equation is
+  X^2=u1^2+2BY+B^2-delta1.
+The literal q is 1591 and r=445932687443 with B=4r*5^(C/2).
+
+Signed CRT and actual negative control
+
+The arithmetic computes Z=Y+B modulo 8J from literal pow(3,exp,m)
+and pow(5,exp,m) values. For any odd panel modulus m read the exact
+formula Z=(X^2-A+B^2)/(2B) with 2B a unit. At 8, A=0 mod 64,
+B=4 mod 8 and X=4 mod 8 give Y=0 mod 8. The resulting atoms are
+
+    modulus  8   27   103  127   131   151
+    Z        4   17    38   39    57    50
+
+The modulus is 55,891,136,376. Both inverse CRT and an incremental
+CRT independently return the unique closest signed representative
++1,697,015,060. Its adjacent negative representative is
+-54,194,121,316. The least possible abs(Z) in this CRT projection
+is therefore exactly 1,697,015,060. This is a one-coordinate inverse
+CRT, not a decimal reconstruction of the enormous X_* or its ordinate.
+
+Reversing the sign of the closest representative preserves Z^2 and
+the dyadic read. It changes Y at 103 from 0 to 27. With the inherited
+receiver X=0 mod 103, the actual receiver read becomes
+  G*27^2 mod 103^3 = 169744 = 16*103^2
+instead of zero. Even if allowed to move X modulo 103 there is no
+compensating square. A separate negative check is the extremal
+projection Y=-B: the literal A and B force X^2=48 mod 64, a
+nonsquare. Thus this algebraic real minimum cannot supply integer
+coordinates. In particular every marked literal solution satisfies
+  n >= h2 + G*(u2^2 + 1697015060^2).
+Attainment of this last lower bound in the full chart is not asserted.
+
+Uniform height obstruction for the original vertical-shift family
+
+For b=abs(B)>0 reflect the signed coordinate Y when B<0, keeping
+the squared norms and equations. Fix w=u1^2. Nonnegativity of X^2
+gives Y >= (delta1-w-b^2)/(2b) in the reflected chart. The exact
+minimum of n in the real (X,Y) relaxation for this w is therefore
+  h1+G*[w+((b^2+delta1-w)/(2b))_+^2],
+where t_+=max(t,0). This is an equality for the real minimum:
+take Y=-b if it is allowed, and otherwise take the endpoint with X=0.
+When b^2>delta1 the displayed expression is strictly increasing in w
+on the active branch, with derivative (b^2-delta1+w)/(2b^2), and
+increases on the inactive branch with derivative 1. Hence all the
+signed factor choices, whether or not their mark tests pass, obey
+  n >= H + G*(b^2-delta1)^2/(4*b^2).
+
+In the whole subfamily B=4r*5^(C/2) for any signed nonzero integer r,
+b^2>2*delta1 since H<2*5^C and G>=1. Consequently
+  n-H > G*b^2/16 = G*r^2*5^C > (G*r^2/2)*H.
+Thus every such r and every factor choice fail the exact cap n<=2H.
+For the literal r the exact integer G*r^2 is
+958626630327987194878410033500128698489288. In particular n-2H
+is strictly greater than 10^41*H throughout that literal fixed-B
+chart. A balanced divisor cannot cure this obstruction at n<=2H.
+The ordinary O(H) question with an unspecified allowed constant
+is a distinct statement.
+
+Both strict endpoints of the chosen q=1591 near-CRT witness
+
+For the original X_* choose the representative u1<=X_*<u1+2BJ
+with its inherited CRT conditions. Write X_*=u1+2B e with
+0<=e<J, and eta=D/(2Gq). Then exactly
+  u1 = eta-q/2,
+  Y_* = 2u1*e + 2B*e^2 + delta1/(2B) - B/2 .
+In particular Y_*>-B/2 and Y_*+B>0, without making an assumption
+about the sign of Y_* itself.
+
+The literal size guards give
+  q/2 < eta/100,
+  2BJ < eta/100,
+  2BJ^2+delta1/(2B)+B/2 < eta/100.
+For completeness, 3^K<D<3^(K+U) follows from
+D=(3^U-1)3^K-(5^V-1)5^U and 2(U+V)<K-1. Writing R5=5^(C/2),
+the last expression is less than (8rJ^2+2r+1)*R5. Since
+6K>5C and C>6000, the ratio 3^K/R5 exceeds (243/125)^1000.
+The replay proves this last short-power bound exceeds
+200 G q (8rJ^2+2r+1). It also certifies the first inequality by
+3^1000>100 G q^2.
+
+Therefore X_* > (99/100)*eta, X_* < (101/100)*eta, and
+abs(Y_*) < (2J+1/100)*eta. Also H<G*eta^2/100 by the same
+short-power guard. Consequently the exact signed height gap obeys
+  D^2/(5Gq^2) < n0-2H < 11*D^2/q^2 .
+The upper bound follows from the exact check
+  ((101/100)^2+(2J+1/100)^2)/(4G) < 11.
+It also bounds n0-H. We have H < 3^(2K)/2 and q^2>22.
+This proves the new strict upper endpoint
+  H < n0 < 3^(2(K+U)) < 9^C < H^2 .
+Thus both original strict endpoint inequalities survive, with a
+smaller upper bound. The proof does not need to materialize the
+giant CRT representative or claim a new near-H triple.
+
+Index consequence and next obligation
+
+For a proposed n<=2H in this diagonal chart, write A0=H/G.
+The receiver and first early ordinate require
+  abs(B) <= sqrt(A0)+sqrt(A0+delta1).
+The literal nonzero integer r family lies outside this necessary
+interval. The next certificate must change that shift family,
+while still finding a balanced marked factor and an exact height
+representative. No factor search was attempted. The prior #774
+primitive chart and all other priority claims are unchanged.
+
+Replay:
+  python3 -I -B A303656_Wave470_replay.py --graph A303656_Wave469_graph.json
+The graph argument is optional. The new arithmetic is independent of
+the earlier executable. It uses only modular powers and short exact
+integer inequalities at the fixed literal parameters. No GitHub writes.
