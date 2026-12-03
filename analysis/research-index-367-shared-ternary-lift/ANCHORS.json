@@ -1,0 +1,45 @@
+{
+  "schema": "a303656.shared-adic-projection-reentry.v1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "pins": [
+    {
+      "pr": 208,
+      "commit": "44bbb5b97bad5ff75649cb48895be9ed92d0f390",
+      "path": "analysis/r10_actual_gaussian_growing_profile/README.md",
+      "blob": "17fbb2a48d6519c7d12ebed5b759e6cdceb55915",
+      "role": "actual Gaussian L2 and class-size error"
+    },
+    {
+      "pr": 212,
+      "commit": "6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60",
+      "path": "analysis/r10_actual_sun_exception_density/README.md",
+      "blob": "fb33cf88510d34e332c9ef003e08c843a201f0c2",
+      "role": "Haar zero projection and fixed-slice Portmanteau"
+    },
+    {
+      "pr": 367,
+      "commit": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+      "role": "integrated inequality and declared analytic scope"
+    }
+  ],
+  "inherits": {
+    "manifest_sha256": "69da6371e2dbd84517350ba27817a00d2c7438e18784dafb7e1ca0d7828c1db3",
+    "scope": "conditional L2 projection lemma"
+  },
+  "result": {
+    "Q_schedule_availability": "For T=9..18 the whole refinement H_lcm(216,Q) equals H_Q pointwise. At T=19 the native r=11 correction is positive, and at T>=27 it is zero tautologically.",
+    "actual_window": "X=2^(2^550), X<n<=2X",
+    "slice": 11,
+    "modulus": 232792560,
+    "refinement": 698377680,
+    "outer_cells_tested": 19,
+    "fixed_slice_denominator": "N_11=floor((2X-11)/216)-floor((X-11)/216)=3233230*A+2939603 with X=L*A+634954336",
+    "signed_block_mean_correction": "109817/(13783770*N_11)",
+    "squared_block_mean": "(A*6700482521/12990927549600+733485554437/1519938523303200)/N_11",
+    "Haar_full_slice_square_lower": "6700482521/42002656681193208000",
+    "open": "Unretained terminal Gaussian profile tail, finite physical Gaussian count error and effective onset. No new exception cap."
+  }
+}
