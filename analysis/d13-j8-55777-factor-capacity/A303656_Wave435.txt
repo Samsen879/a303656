@@ -1,0 +1,127 @@
+A303656 independent index | D13 j=8 (55777,1) capacity audit
+Source: original published capacity package, receiver 1694572635
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d
+
+Finding
+The published 111,463,108 ceiling is valid for the numerical candidates
+remaining after the inherited stock-specific covers, on this one original
+fixed-U signed key. The ceiling counts both size orientations and is not
+a stock-membership test or an exclusion. The independent checker also
+proves the optional tighter ceiling 90,642,892 from live-band spacing.
+
+Scope and authenticated predicates
+The positive-R, negative-L, high-t qp3 allocation excludes blocks 34
+and 36 from k. In this branch e=E*u, E=F*55777, and u divides the
+inherited residual stock. The exact E is 2465748095776648186005185390881249.
+Closed u heights are
+  2454565786328463820568365 through 2507354555711169472599774.
+The checker obtains them by ceil(EL/E) and floor(EU/E). It also checks the
+signed-trace inequalities at the two original e ends, reconstructs the
+frozen receiver and N, and reads both actual 17/19 gates. The 17 read
+cancels two powers: v17(E)=2. The reconstructed bands have phase
+u=2394525889 mod P, P=32*3^17=4132485216, and spacing 323*P.
+
+The inherited prime floor B=296728550909 and F*B^3>EU allow at most
+two primes with multiplicity. E<EL excludes u=1. Rechecking the full
+singleton and unordered allocation menu gives exactly (29,30), (29,33),
+(30,32), (32,33) on all 112 original bands, with no repeated blocks.
+Their original count is 4,429,408,447,586. The independently checked
+orientation limits fit the block-30 covers on all bands and the
+block-33 covers on 56. There are 56 live bands with r17 in {7,8,9,10},
+four remaining orientations per band, and precisely 2,214,704,223,792
+projected u values. The ordered orientation digest agrees byte-for-byte
+with the pinned predecessor. The original floor and stock support
+decomposition and the previously sealed unit covers are premises;
+their large native products were not regenerated.
+
+Why the stocks may share a numerical lane
+The modular power and gcd tests force exact orders 2448, 7344 and 8208
+at every prime dividing stocks 29, 32 and 33. They also establish
+pairwise disjoint ownership of the stocks. Every such prime is 1 mod
+12, so 3 is a quadratic residue and twice its order divides prime-1.
+Write X for the factor from stock 29 or 32 and Y for stock 33. The
+phase has XY=1 mod27 and Y=1 mod27. Hence both possible X factors are
+1 mod14688 (including stock 29, for which the order alone is weaker),
+while Y is 1 mod16416. Also X=1 mod17 and Y=1 mod19. On a given band
+one intersects X with r19 and Y with r17, giving equal lane step
+279072. Merging stocks 29 and 32 therefore merges only a numerical
+projection. An exact test must retain the actual stock membership.
+Disjoint ownership also excludes equal physical factors.
+
+A fixed factor is a unit modulo P and forces its partner's class
+modulo P by t/p. The base order classes have gcd 864 with P, and all
+three residues agree there. Thus the unfiltered partner lattices are
+exactly 17P for X and 19P for Y. Varying the band cannot move a partner
+to another class modulo these periods. It selects subsets of this
+one class through r19 or r17 and the individual closed height cuts.
+A fixed band's 323P period is not a legitimate spacing across bands.
+
+Inclusive capacity
+For a lane use C,D as the min first and max last compatible band
+products, and delta as the least positive compatible residue gap q-p.
+For at least k+1 distinct q values over a fixed p one necessarily has
+p*k*h <= D-C and p*(p+delta+k*h)<=D. Both inequalities are inclusive.
+For each p its number of partners is the sum of those nested layer
+indicators. Summing a bound on each indicator is exhaustive, and
+layers above floor((D-C)/(p0*h)) are empty. The proof uses the actual
+p<q orientation even when the two slots are interchanged.
+
+  X smaller: k=0,1,2 bound 64,550,653 + 18,842,066 + 1,978,150
+            = 85,370,869; larger-column bound 98,659,680.
+  Y smaller: k=0,1,2 bound 18,443,043 + 6,517,156 + 1,132,040
+            = 26,092,239; larger-column bound 345,308,840.
+
+The larger-column check uses q(q-delta)>=C and q<=floor(D/p0),
+and verifies that the closed real p interval has width strictly
+below the partner lattice step. Taking the smaller upper bound in
+each disjoint orientation gives 111,463,108.
+
+Fresh adverse column and the old floor
+Fix the smaller Y slot (stock 33 geometry). See
+the exact value and checks immediately below:
+  p = 296729886817.
+  q = 8276393417473, 8346645666145, 8416897914817.
+  live states = 213, 179, 145, respectively.
+The q differences are both 70,252,248,672 = 17P. All three products
+lie in the literal inclusive intervals, pass the actual signed
+phase and both native gates, and stay below the unrelated old
+(1,17) block-31 floor 373,968,869,179,217. That floor would incorrectly
+reject all three numerical pairs if used here. Each factor has gcd
+1 with the prescribed stock (both alternatives were checked for X),
+and every e has nonzero N mod e. They are genuine numerical controls
+and reach neither literal square equation.
+
+Optional refinement on exactly the same set
+If X is smaller, Y mod17 lies in {7,8,9,10}. One or two lattice steps
+19P change that residue by 5 or 10 modulo 17, neither of which
+occurs as a difference of two live residues. Two live partners
+would therefore be separated by at least 3*19P. The full height
+width is 52,788,769,382,705,652,031,409, strictly below
+B*(3*19P)=69,894,901,938,403,114,096,608. So there is at most one
+Y per fixed X, even before the individual height clips. Retain only
+the k=0 bound 64,550,653 in that orientation. The other orientation
+still has its original 26,092,239 allowance, giving 90,642,892.
+This refinement is arithmetic only and does not settle the key.
+
+Pins and replay
+Capacity manifest SHA256
+  877611bca99fea8069ee78d443bad38f50b993f1f013dab542f38b50a7f71b3a
+Capacity receipt SHA256
+  b985f44fa2c1de17d9f3027c37fdd3b5efdaac59bd9e98c1eaf364a0282be63c
+Predecessor replay / receipt SHA256
+  43bfadc9f83c4fed4cbb169bae966d2dc72f39449cb8f097f89d99b39f056280
+  04534d344c217d195b61535a768e7f7de2c750a2ad05261ac1a025be6ea7d93b
+Antecedents #2719 c42976d300689c1856d59dd350be30a519c54f29
+            #3021 afce35094cbf8d84491ebf1eda56d9ed6b516f84
+            #3016 1a43c693f52966548e453250017e3fd3d3be2db7
+Additional native byte pins are embedded in the standard-library checker.
+  python3 -I -B A303656_Wave435.py \
+    D13_j9_mixed1268081_sparse_work D13_qp3_j8_55777_cap \
+    D13_qp3_lower_phase_transfer
+The checker reads the pinned arithmetic sources and recalculates the
+bands and capacity. It does not import either capacity verifier, run
+a native enumeration engine, or traverse the factor addresses.
+
+These are independently established intermediate numerical bounds, not
+an exclusion by themselves. The subsequent complete stock-stream replay
+at #3167 (10bad4341637be1993edda8b26db736007cf74dd) closed this one key.
