@@ -1,0 +1,255 @@
+{
+  "github_raw_commit": "34e9a45740dab59c18303239e30d568f2b555aa5",
+  "wrapper_sha256": "5dc64f1850b87a687104b5c842fd6874f1999b12d23c7b8fd83e16b06716866c",
+  "input_sha256": {
+    "axes.json": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88",
+    "bridge_case.json": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6",
+    "compact_stock.txt": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6"
+  },
+  "U_hex_sha256": "484b230801f38866727421baad031c45c6cd2df93d028325244f9c6b20de3adf",
+  "Omega0_hex_sha256": "d6e4457b8cf815c6843824d69d556faf2b451e779e22c060538c9e9b2df04a07",
+  "physical_t_endpoints_hex_sha256": [
+    "5a21493be1eec9651aeba00aa72b5e931d6f92eb241d855eba391da88c9d2a69",
+    "182258dcf2cf08595543836c6755483a020558518c9a4b5753350d388b9b2bf9"
+  ],
+  "source_denominator_lower_bound": 29,
+  "fixed_prime_panel": {
+    "primes": [
+      3,
+      7,
+      11,
+      19,
+      23,
+      31,
+      43,
+      47,
+      59,
+      67,
+      71,
+      79,
+      83,
+      103,
+      107,
+      127,
+      131,
+      139,
+      151,
+      163,
+      167,
+      179,
+      191,
+      199,
+      211,
+      223,
+      227,
+      239,
+      251
+    ],
+    "P": "5315301274689538390141005286810134870531454394247194499",
+    "first_gap": 662551,
+    "accepted_count": 662549,
+    "first_witness_sha256": "ca3fe7d74e2abb41034e0dd337d7ecf50356f7fc8cf218ef36b36373b709ef7a",
+    "gap_reasons_and_ordinary_halfangles": {
+      "3": [
+        "divided_anchor"
+      ],
+      "7": [
+        "ordinary",
+        4
+      ],
+      "11": [
+        "ordinary",
+        6
+      ],
+      "19": [
+        "ordinary",
+        6
+      ],
+      "23": [
+        "ordinary",
+        22
+      ],
+      "31": [
+        "ordinary",
+        8
+      ],
+      "43": [
+        "ordinary",
+        2
+      ],
+      "47": [
+        "ordinary",
+        22
+      ],
+      "59": [
+        "ordinary",
+        27
+      ],
+      "67": [
+        "ordinary",
+        56
+      ],
+      "71": [
+        "divided_anchor"
+      ],
+      "79": [
+        "ordinary",
+        22
+      ],
+      "83": [
+        "ordinary",
+        66
+      ],
+      "103": [
+        "ordinary",
+        34
+      ],
+      "107": [
+        "ordinary",
+        44
+      ],
+      "127": [
+        "ordinary",
+        15
+      ],
+      "131": [
+        "ordinary",
+        89
+      ],
+      "139": [
+        "ordinary",
+        101
+      ],
+      "151": [
+        "ordinary",
+        28
+      ],
+      "163": [
+        "ordinary",
+        90
+      ],
+      "167": [
+        "ordinary",
+        77
+      ],
+      "179": [
+        "ordinary",
+        158
+      ],
+      "191": [
+        "ordinary",
+        83
+      ],
+      "199": [
+        "ordinary",
+        105
+      ],
+      "211": [
+        "ordinary",
+        161
+      ],
+      "223": [
+        "ordinary",
+        22
+      ],
+      "227": [
+        "ordinary",
+        211
+      ],
+      "239": [
+        "ordinary",
+        75
+      ],
+      "251": [
+        "ordinary",
+        139
+      ]
+    }
+  },
+  "height": {
+    "K29_bits": 1536103,
+    "K29_hex_sha256": "fb12bfa4083f0e52bf63ff7f49e26e23c8bc68794ab4b6fd5b32a6a92bc72671",
+    "natural_tail": 30146,
+    "lattice_tail": 662551
+  },
+  "controls": {
+    "phase": [
+      85407175557,
+      -118189244324,
+      145818665165
+    ],
+    "native_L_T_hex_sha256": [
+      "5662c69ab5ef87ef11d736068b69703c0373223c48f99f7a45cee036d4d514ea",
+      "c6ce60387fc2da478c78b665d2ee86dbca1857d6c7da88f0e0253f6b3b8adb04"
+    ],
+    "native_positive_trace_slack_hex_sha256": [
+      "0faf2e3276b2cc9bacbeb729c0b607eef6620ea748400618f46c187ffd12c434",
+      "cef9b18d5f2bb268f81a553ee07e11ef349754aefa5f48f92ebd75ba35d858a0"
+    ],
+    "actual_natural_n2_output": [
+      3802211268154676706005,
+      10094209538929033788468,
+      10786560005093759814493
+    ],
+    "independent_signed_collision_controls": [
+      {
+        "m": 1,
+        "coefficient": [
+          5711,
+          5505
+        ],
+        "common_phase": [
+          17679827,
+          -866436,
+          17701045
+        ]
+      },
+      {
+        "m": -1,
+        "coefficient": [
+          5505,
+          5711
+        ],
+        "common_phase": [
+          17679827,
+          866436,
+          17701045
+        ]
+      }
+    ],
+    "integer_circle_controls": [
+      {
+        "positive_circle_relative_phase": [
+          15,
+          8,
+          17
+        ],
+        "E_sign": -1,
+        "inverse_cut_remainders": [
+          4,
+          0,
+          20,
+          0
+        ],
+        "literal_t_gate": "above_t1",
+        "original_stock_status": "noninteger_d"
+      },
+      {
+        "positive_circle_relative_phase": [
+          15,
+          -8,
+          17
+        ],
+        "E_sign": 1,
+        "inverse_cut_remainders": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "literal_t_gate": "below_t0",
+        "original_stock_status": "negative_d"
+      }
+    ]
+  }
+}
