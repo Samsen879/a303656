@@ -1,0 +1,57 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "sources": [
+    {
+      "pr": 553,
+      "commit": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+      "path": "analysis/native-boolean-pair-sieve-pi-gap/README.md",
+      "git_blob": "079cabbcc4ced68809462225839fc6199dcd8245",
+      "replay_filename": "553-README.md"
+    },
+    {
+      "pr": 769,
+      "commit": "92c2a50c4eb015331ab439a556666e93cc0238c9",
+      "path": "analysis/r12-boolean-sieve-growing-precision-mean-saturation/README.md",
+      "git_blob": "0ab7cdcf60081d55b73048309ee34acd7a16a4de",
+      "replay_filename": "769-README.md"
+    },
+    {
+      "pr": 773,
+      "commit": "b80801c9f122165053593eb5f2f473e73171d472",
+      "path": "analysis/r12-native-sieve-signed-endpoint-refund/README.md",
+      "git_blob": "c08ffa438140ae0d73b2e56bc9beaebdf7c69b04",
+      "replay_filename": "773-README.md"
+    }
+  ],
+  "edges": [
+    {
+      "dependent": "joint conditional prime-power label refinement",
+      "source": 553,
+      "type": "actual phase support",
+      "scope": "odd original label exponents and parity-known low axes; conditional uniformity of 7 and 11 high digits"
+    },
+    {
+      "dependent": "fixed-pair two-active-prime target refinement",
+      "source": 769,
+      "type": "necessary gate and exact original pair",
+      "scope": "retain target high bits through local same-root union"
+    },
+    {
+      "dependent": "fixed-pair signed comparison after both refinements",
+      "source": 773,
+      "type": "old W and exact two-endpoint projection",
+      "scope": "correct Row-7 factor and adverse proxy only at Row 11; high-start average"
+    },
+    {
+      "dependent": "joint conditional prime-power label refinement",
+      "source": "single active 7 aggregate audit",
+      "type": "related scope only",
+      "manifest_sha256": "5674b1d9d872659ee035069ee4cc0a3fdfdb27591fb0817d9099a6e312e239c6"
+    }
+  ],
+  "limits": [
+    "No new label-family census or aggregate sign.",
+    "No leading constant, finite onset, density or #367 limit change."
+  ]
+}
