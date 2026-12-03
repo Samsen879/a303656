@@ -1,0 +1,129 @@
+A303656 Wave 455 — historical priority certificate audit
+2026-12-03 UTC. Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Inherited #787 index head 92cbc829fb5eb88adaf74e267c6c582bba410749.
+Exact historical graph and source paths:
+https://github.com/Samsen879/a303656/blob/92cbc829fb5eb88adaf74e267c6c582bba410749/analysis/research-index/audit.json
+
+Two fresh checks
+
+#367  71d8af2349acfc9cd77a1e15d98aafa6a711441b
+https://github.com/Samsen879/a303656/tree/71d8af2349acfc9cd77a1e15d98aafa6a711441b/analysis/.r12_weighted_integration
+Fresh full numerical replay. OPENBLAS_NUM_THREADS=1 python3 -u -B replay.py
+matched the pinned root.log byte for byte using Python 3.12.16 and NumPy
+2.3.5. Source blob 1bb0fd8c8d1d50df52c90b35360d2cae679a22ed; log blob
+5456891355f59191c022a0e25de947308d2ce983. Source SHA-256
+ed24fce486e16634b514d7aae09830b81285b24501cab1c828f1a62e987948e1.
+Recomputed 36 phase certificates, 7,552 lossless classes of 24,211
+right targets, all 216 literal slices and 3,220,063 seed addresses per
+slice. Directed upper numerators at scale 10^18 are 224885250841757
+for the whole window and 227577731963248 for every fixed mod-216 slice
+(worst residues 23 and 131). For real X the whole denominator is
+floor(2X)-floor(X); the slice denominator counts only that residue
+in the same half-open integer window. The respective lower rounding
+endpoints 224885250841748 and 227577731963238 enclose the certificate
+calculation, without providing lower bounds on the exception rate.
+Retained hypotheses and analytic inputs: same frozen selector, tie
+order, common-v five-row block and tail, one removal in K5, pointwise
+minimum of two upper bounds for the same conditional variance, and
+fixed-slice o(1) transfer to actual integers. The arithmetic replay
+leaves the transfer inherited. Exact predecessors #340
+c4a05897e65ca419d8560a741aecc8001ee9c2b9, #357
+7614d43e483b732b31262726feb8f69b39131615, #360
+d7a1466210eaf43da33272d3789c25fe0c2e765d, #208
+44bbb5b97bad5ff75649cb48895be9ed92d0f390 and #212
+6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60. This is a limsup result.
+A finite onset, pointwise representation, and a density limit remain open.
+Executable path resolves with its leading dot: analysis/.r12_weighted_integration/replay.py.
+
+#356  20b4b6ceca75cec0750a76140e3c2dfe3e7bf745
+https://github.com/Samsen879/a303656/tree/20b4b6ceca75cec0750a76140e3c2dfe3e7bf745/analysis/r12_global_fixed68_fibre_discounts
+Fresh independent physical reconstruction from pinned index Wave 27:
+https://github.com/Samsen879/a303656/tree/92cbc829fb5eb88adaf74e267c6c582bba410749/analysis/research-index/wave-27
+python3 -I -S -B replay.py matched receipts/physical.stdout exactly;
+python3 -I -S -B check.py passed all 15 pinned blobs and corner receipts.
+Replay blob 8a5830881c8a5dc8f01b5a15368aeeeab7438722; stdout blob
+6ceed936524574ce5f9524cdaf19225e1e7d16d5. Recomputed 348,499 retained
+of 348,511 physical rows for primes 5 through 5,000,000; inert rows read
+mod p, split rows mod p^2, and p=5 uses its eventual cycle. The 12 gaps
+are 37,41,47,59,83,103,107,139,367,439,499,523. Reran row 223's
+parent-reselection control, the qualified 5,062,103 wing adverse, and
+the joint 5/29 control. The actual 11/151 target (10,0) distinguishes the
+conditional stripe 24/25 from the whole-block fraction 21/25.
+Inherited corner evaluation: 4,785 in #354 at
+519b3caee89cce43eab4feebffecc75f5bcd3, plus #356's three phase-(1,0)
+corners 34,109,130 with minimum margins 758629527,186136245,159624310
+in units of 10^-12. Read back all 4,788 (=36*133) corner records; this
+audit did not repeat the native corner search. A target assignment and
+any required finite qualified wing are fixed before choosing one common
+parent and a shared 5/29 orientation. The wing needs q>101 and
+p<2*q^(e+1) for the specified order parameters. The proof leaves the
+unqualified and infinite wings, exponent height for prescribed n,
+and actual two-square representation open. The 68 CRT rows are the
+fixed core, distinct from the 348,499 covered physical rows.
+Original verify75.py is present (blob 72a7b0f6d45b7900fc2c8930ce11498e64f11d62).
+It requires #354's staged source stack plus C++17; cert74.py is not in
+the #356 tree. Use #354's pinned executable if running the native stack.
+The bounded index replays above require neither the stack nor that search.
+
+Inherited status and executable-path audit
+
+#693  f563e903d1c083157a5ff3f94d906ce220a12cdf
+https://github.com/Samsen879/a303656/tree/f563e903d1c083157a5ff3f94d906ce220a12cdf/analysis/r12-index76-complete-19487171-parent-audit
+One zero-based index-76 mod-11 seed, twist one, x0=1, four original
+labels (1740,1722,1688,1362), in the original 32 coordinates. Exact
+arithmetic on the published histogram gives successively 1,771,561,
+3,761, 1,332, 118, 54, 43, 43, 11, 0 parents surviving depths 3..11,
+starting from 11^7=19,487,171 mod-121 parents. The five late cohorts add
+to 1,332; equality of their complete coordinate keys is inherited from
+the audit, not inferred from the sum. The final eleven still have
+roots at 11^10. The closure depends on #205 at
+532e78ebfe69eb8cc8380ba815dd1624a3e21106 and the pinned #345 ledger
+at ec9f9f22838c46022cca6ce7fab209d5952a445a along with the late covers.
+No parent scan was rerun. Use committed audit.py, blob
+8c434e7b188358e981a81a14bfb50026aaaf22d8, or explicitly rename it to
+the README's audit76.py alias. The literal alias is absent at the head.
+Other seeds and integer Gram remain open.
+
+#765 969d79bab53340ed6aaf46f2904207ccda1ddc07
+One original marked triple and a family by a Gaussian diagonal, with
+H<n<10^84*9^C<H^2 at the displayed point. Ordinary-height triple open.
+#766 f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb
+First protected Pell-29 eight-positive family with 47 gates. Its
+uniform function-field boundary permits exceptional isolated integers.
+#767 923b5cc1d36d13f455233e2f0bdcf7439ab864d6
+Actual-window averaged colored-sieve constant improves over its own
+single-root comparator in the specified mod-(432*343) subcells,
+a=4 or 220 mod 432, with label multiplicities. Global exception bound unchanged.
+#768 6ba2498138db49cef716b33bf6accd800d060edc
+Two marked early norms at H<n<2H on a different chart. The 23-adic
+local pass for the third norm remains a local control.
+#769 92c2a50c4eb015331ab439a556666e93cc0238c9
+Same #553 support and normalization: growing precision keeps pi*Hcal/32
+and saturates the CRT local mean. Actual signed gain is a separate question.
+#770 bb5e809b506b05692852c142f88338d964804f4b
+Old Pell-29 phase excludes +13. Replacement still has eight positives
+and removes three blockers. Its +4 and +13 remain open.
+#771 b5297aa0d37c536c679196bbed794c2ffc8abc77
+Only j=0,1,6 of the three thin index-12 parents, with 4*11^29 roots
+each mod 11^14 and 19035711566057898892973240458692 total. Count
+rechecked arithmetically. The remaining eleven parents and any
+stronger lift assertion require separate certificates. The K9
+comparison preserves only the first 32 equations, not the native charts.
+The historical README's p14.py command is stale at this head (404).
+Use fourteenth.py with the stated pinned #756 stack; verify_raw.py is
+the separate raw control using the original #749 inputs. Both resolve.
+https://github.com/Samsen879/a303656/blob/b5297aa0d37c536c679196bbed794c2ffc8abc77/analysis/r12-native-index12-thin-fourteenth-lifts/fourteenth.py
+#772 6eea0e8bcfcd3b7d58ae5cabb1b32c7721d5520d
+Two rank-zero obstructions to uniform direct norm-one conic
+enrichment (+4 or +13); isolated protected integer values remain open.
+#773 b80801c9f122165053593eb5f2f473e73171d472
+Opposite lower-order signed endpoint corrections on two window
+progressions of the native fixed-7,11 panel. The finite saving concerns
+an upper bound on Boolean pair counts, and leaves the leading constant unchanged.
+#774 cc422d7177ff28206aba16b8946c4e8ad3fbbfa3
+Another full marked triple and exact factor-height criterion on its
+chart. Fixed direction cannot reach n<=2H; the ordinary-height triple is open.
+
+The ten pinned original proof texts and executable paths were read
+at the heads above. Their historical replay statuses are inherited.
+No certificate or onset frontier status is promoted by this delta.
