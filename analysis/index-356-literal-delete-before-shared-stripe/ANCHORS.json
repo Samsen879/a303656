@@ -1,0 +1,98 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "sources": [
+    {
+      "pr": 323,
+      "commit": "6558e876a6d3ea258d623357688dfecf2eb0de29",
+      "path": "analysis/research/r12_crt_join_phase_local_67/native67.py",
+      "git_blob": "b74123c5bd360f29317c16b081de5e52822c38d9",
+      "source_filename": "323-native67.py"
+    },
+    {
+      "pr": 323,
+      "commit": "6558e876a6d3ea258d623357688dfecf2eb0de29",
+      "path": "analysis/research/r12_crt_join_phase_local_67/crt_gate.py",
+      "git_blob": "8bdff931b7d29fb150938d289744b3bcaa85c892",
+      "source_filename": "323-crt_gate.py"
+    },
+    {
+      "pr": 331,
+      "commit": "2ee6df41e8c5c3a0a266b3557c4d94c7bc4a67e8",
+      "path": "analysis/r12_global_67_crt/README.md",
+      "git_blob": "dba418bca9baae32e84609442fe81ebb3bb473f8",
+      "source_filename": "331-README.md"
+    },
+    {
+      "pr": 331,
+      "commit": "2ee6df41e8c5c3a0a266b3557c4d94c7bc4a67e8",
+      "path": "analysis/r12_global_67_crt/guard67.py",
+      "git_blob": "746b95612fc96a26b6fca2aef04e565f15d88805",
+      "source_filename": "331-guard67.py"
+    },
+    {
+      "pr": 354,
+      "commit": "519b3caee89cce43eab4feebffeccdcc75f5bcd3",
+      "path": "analysis/r12_fixed68_native_hypergraph_statewise/guarded74.py",
+      "git_blob": "61a5a6a9306109101738187abf9cd5896308188e",
+      "source_filename": "354-guarded74.py"
+    },
+    {
+      "pr": 356,
+      "commit": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+      "path": "analysis/r12_global_fixed68_fibre_discounts/README.md",
+      "git_blob": "3c08f8abb03c404e9f9b492847465843cb5289d8",
+      "source_filename": "356-README.md"
+    },
+    {
+      "pr": 356,
+      "commit": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+      "path": "analysis/r12_global_fixed68_fibre_discounts/lift75.py",
+      "git_blob": "6a26ffc1cec537800aad1b37fb2eb282f05f8f76",
+      "source_filename": "356-lift75.py"
+    },
+    {
+      "pr": 356,
+      "commit": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+      "path": "analysis/r12_global_fixed68_fibre_discounts/verify75.py",
+      "git_blob": "72a7b0f6d45b7900fc2c8930ce11498e64f11d62",
+      "source_filename": "356-verify75.py"
+    }
+  ],
+  "edges": [
+    {
+      "from": 323,
+      "to": 331,
+      "status": "pinned inherited",
+      "scope": "Literal exponent row and phase; prior state-130 native mixed CRT baseline."
+    },
+    {
+      "from": 331,
+      "to": 356,
+      "status": "independent bounded replay",
+      "scope": "Shared x mod 5 and literal row-163 deletion on the same 31/271 union; selected original domains and targets for 34,109,130 at phase (1,0)."
+    },
+    {
+      "from": 354,
+      "to": 356,
+      "status": "pinned inherited",
+      "scope": "Original phase and state ledger interface. Global margin verification inherited."
+    }
+  ],
+  "unchanged_inherited": [
+    {
+      "pr": 3431,
+      "commit": "5fd2c7b05522ab86e4afdfc5a9b9922fd124594b",
+      "scope": "Fixed-wing release-depth audit."
+    },
+    {
+      "pr": 3426,
+      "commit": "ec98405e849928ed43a7550ae9ee4decf4b9f7d7",
+      "scope": "#693 fixed q=4 chart transport."
+    }
+  ],
+  "unproved_by_this_delta": [
+    "Full 4,788-corner census and score margins were not rerun.",
+    "No exponent-height bound or integer norm claim."
+  ]
+}
