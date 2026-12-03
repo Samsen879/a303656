@@ -1,0 +1,178 @@
+A303656 Wave 468 — #774 marked slope transfer and native factor obstruction
+
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Inherited theorem-index readback #787 92cbc829fb5eb88adaf74e267c6c582bba410749.
+The audit uses the exact #774 labels and checks a fresh obstruction.
+No giant prime-power value is expanded, and no factor search is run.
+
+Result for the #774 chart
+
+Use the original H=3^C+5^C, h1=3^(K+U)+5^U,
+h2=3^K+5^(U+W), T=(h1-h2)/G, delta1=(H-h1)/G,
+G=2*(6P)^2, P=103*127*131*151, K=C-U*(P+1)/2.
+Here (C,U,W)=(20186395111860173428050,696150,156026934144900).
+The #736 marks are literal norms relative to these unscaled labels.
+
+1. The #774 factor and marks transport to the full two-variable
+   congruence family. Write p=45086, s0=491678100994,
+   k0=19329884290578324, M=40318524394373376.
+   For every even s=s0 mod M and k=k0 mod M, the factor q=D(k,s)/p
+   is an even integer and the constructed target retains all six
+   anchor reads and all eight early digits. In particular one can
+   select s in [sqrt(T),sqrt(T)+M) in this very class, then select k
+   sufficiently far in its positive progression to make D>0.
+   This gives actual marked integer triples with s on that growing
+   scale. The negative-s congruence family also has representatives
+   of the same absolute scale.
+
+2. For any integer completion in the #774 chart with n<=2H
+   and T/2<=s^2<=2T, both signed factors have absolute values
+   strictly greater than sqrt(H/(G*T))/10 and hence greater than
+   10^100 at the literal exponents. In particular p=45086 is excluded
+   there regardless of factor ordering, sign, k or congruence class.
+   Both actual primitive directions selected in #768 lie in this
+   band. Thus neither #768 pair can use the frozen #774 factor at
+   near-H height, even though the local congruences can persist
+   after increasing the slope. This obstruction leaves open other
+   factorizations, other charts and the ordinary-height triple.
+
+Proof of the transfer and size bound
+
+The normalized vectors for (H,h1,h2) are (X+k,V0),(X,Y),(X+1,Y+s).
+The norm differences require X=A_s-sY, A_s=(T-1-s^2)/2, and
+  (Y+ks)^2-V0^2 = D(k,s)
+  D(k,s) = delta1 + k*(T-1-s^2) + (1+s^2)*k^2.
+Consequently p=Y+ks-V0 and q=Y+ks+V0 are signed factors with
+equal parity. Their signs enter the formula, so the proof makes
+no positivity assumption on either factor individually.
+
+For each m=64,27,103,127,131,151, the literal M is a multiple
+of 2*p*m. Replacing both variables by congruent integers preserves
+D modulo 2*p*m. Divide by p before halving. The residue of q
+modulo 2m and then both Y and V0 modulo m are unchanged. The
+integer A_s is also stable modulo m, because s^2 is fixed mod
+2m and T is odd. Thus all three normalized vectors are stable
+modulo m. After applying the actual Gaussian map
+(a,b) -> (S(a+b),S(a-b)), where S=6P, the norm is G(a^2+b^2).
+Its literal moduli are 512,243,103^3,127^3,131^3,151^3. The
+factor modulus is paid before each operation. The replay evaluates
+all the physical norm residues and original label differences at the
+given endpoint and three nontrivial signed translates in (s,k).
+The finite translates check the readout, while the modular argument
+proves it for every translate, including the growing representatives.
+
+Put A=H/G. The exact small-power tests give
+  3^K < G*T < 3^C < H/32,  and  3A/4 < delta1 < A.
+For the lower bound, G*T=(3^U-1)3^K-(5^W-1)5^U, and the
+subtracted term is below 3^(K-1) since 2(U+W)<K-1.
+For delta1 use h1<5^C/32+5^C/25<H/4.
+
+For T/2<=s^2<=2T, completing the square in k gives
+  D(k,s) >= delta1 - (T-1-s^2)^2/[4(1+s^2)]
+           >= delta1-2T > 11A/16.
+Indeed |T-1-s^2|<=T+1 and (T+1)^2/(2T)<=2T for T>=1.
+An actual n<=2H implies |X|,|Y|<=sqrt(2A) and
+|X+k|,|V0|<=sqrt(A), hence |k|< (1+sqrt(2))*sqrt(A).
+Both absolute factor values are at most
+  (1+sqrt(2))*(1+|s|)*sqrt(A) <= (1+sqrt(2))^2*sqrt(A*T)
+  < 6*sqrt(A*T).
+Dividing the lower bound on |pq| by this upper bound yields
+min(|p|,|q|)> (11/96)*sqrt(A/T)>sqrt(A/T)/10.
+The original powers give A/T>(5/3)^C. The strict integer check
+5^1000>10^202*3^1000 proves the stated literal 10^100 lower
+bound. The argument does not require primality of 22543.
+
+The two literal #768 directions
+
+Use the historical M_pair=236531289143232 and d=sqrt(delta1).
+The selected L has L0+M_pair<=L<L0+2M_pair with
+L0=sqrt(T-1+2d). Write e=(L^2+1-T)/2-d.
+The exact short checks give d<T/32, sqrt(T)>1024*max(M,M_pair),
+and d>12*M_pair*sqrt(T). For example 6K>5C and
+243^1000>2048*G*125^1000 imply d<T/32. The d-to-sqrt(T)
+comparison follows from delta1/T>(3/4)*(5/3)^C.
+Thus sqrt(T)<L<9*sqrt(T)/8 and
+M_pair*sqrt(T)<e<3*M_pair*sqrt(T)<d/4.
+
+In #768 the anchor remainder as a function of Y is
+  m(Y)=(Y^2/2-d-e)^2+Y^2-d^2.
+It is positive at Y^2=2e and negative at Y^2=4e. The latter
+value equals e*(e+4-2d), strictly negative at these sizes.
+It decreases before its first positive root Y*, and
+Y*^2<4e<12*M_pair*sqrt(T)<T/64. Both original nearest CRT
+representatives have 0<=Y<Y* and Y*-Y<=M_pair; both exist
+since Y*>M_pair. Therefore their actual common chart slopes
+s=L-Y lie between 7*sqrt(T)/8 and 9*sqrt(T)/8. These directions
+indeed belong to positive near-H pairs: the distance in the
+(X,Y) vector from its value at Y* is <5*M_pair^(3/2)*T^(1/4),
+so 0<n-H<15*G*M_pair^(3/2)*d*T^(1/4)<H.
+The last inequality follows by fourth powers and the displayed
+finite short-power check in the replay. This transfers their
+actual early geometry, not their unknown third norm, into the
+new negative conclusion.
+
+Scope, antecedents and historical audit status
+
+Base inputs and chart relations:
+  #736 635ab49b1fdce9f64a2020a4ecaa85c707af7906. Original labels and
+  physical marks from analysis/native-effective-tangent-map-marked-rational-gram.
+  #739 b4e43655ceb1c24aef96ca1e0f17896d27cf2865. Earlier rational chart
+  integrality comparison, not a runtime or construction premise.
+  #765 969d79bab53340ed6aaf46f2904207ccda1ddc07. Alternative common
+  diagonal triple. Its previous ordinary-height obstruction survives.
+  #768 6ba2498138db49cef716b33bf6accd800d060edc. Its two actual early
+  pairs sit at H<n<2H. This audit checks their slope/height bridge,
+  and inherits the separate local 23-adic controls from Wave 457.
+  #774 cc422d7177ff28206aba16b8946c4e8ad3fbbfa3. Endpoint audited here,
+  with an explicit new same-residue slope transfer and a native height
+  exclusion for the fixed factor. The old specific high-target bound
+  and factor-sum criterion are inherited from Wave 457.
+
+Remaining #765–774 audit disposition:
+  #765 remains Wave 457, no fresh diagonal check.
+  #766 f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb, Wave 458 protected
+       Pell-29 family and uniform cover comparison, inherited.
+  #767 923b5cc1d36d13f455233e2f0bdcf7439ab864d6, Wave 459 native
+       colored sieve in its stated physical subcells, inherited.
+  #768 fresh geometry bridge only, full prior receipt inherited.
+  #769 92c2a50c4eb015331ab439a556666e93cc0238c9, Wave 459 same-support
+       growing precision and CRT mean saturation, inherited.
+  #770 bb5e809b506b05692852c142f88338d964804f4b, Wave 458 scoped
+       offset obstructions and replacement phase, inherited.
+  #771 b5297aa0d37c536c679196bbed794c2ffc8abc77, Wave 456 native
+       index-12 terminal block with separate positive and negative
+       coordinates, inherited and unrelated to the marked triple.
+  #772 6eea0e8bcfcd3b7d58ae5cabb1b32c7721d5520d, Wave 458 two
+       uniform direct function-field obstructions, inherited.
+  #773 b80801c9f122165053593eb5f2f473e73171d472, Wave 459 finite signed
+       endpoint controls in its fixed panel, inherited.
+  #774 fresh slope transfer and fixed-factor obstruction, as above.
+
+Prior bounded audit text SHA-256:
+  Wave456 0240cbeae76a1f653413174aae7d4d36a9673947e3efbf5c19d3b1a3437a87d5
+  Wave457 33d4f467efbe5b8408d207c6ddde3ae543e05787c6e552c73587ddaea6a5910c
+  Wave458 948a4e44a9dac3dacd572814874e7123feb741f79757b6d595d87581eb849caa
+  Wave459 d8d899ed153bfe8da8d78de31fa52b8e12dd8b135f3ae9bcab885699aede0206
+These were read, not rerun. Earlier priority audits and explicit-onset
+claims receive no new credit from this marked-integer calculation.
+
+Exact public source readback, Git blob and SHA-256:
+736 README.md c202f6dff7c2e1d32050f6e4da15a4c28fa76940 7b6ded7a82a5c40f5ef548182466a95b7a31a57b842cb37559f61d7b6e44038a
+739 README.md 16eeb134d97ba75a7811a5027bde50d98462e486 5da8f45b78ced22362f6e3d9b370b84c05f715b0d5c83cdd66a8b0bc3b3f7bb9
+765 README.md ee47037c32934ae4bc4ed728281255c7cd52de90 4793f17b82c44b4ff7e915e89d0d623524e288e10ed932cc7921cbc6be3d228e
+765 verify.py e438dfccbd5483dd22d48c7496803e0b8024f8cd 3e70c189b28c19d29ef72b4c4b8e39e0327d989e418498c93bb2a65a1caecf81
+768 README.md f3587731b9bf20e3e7e32b17a82922f6547a8c06 1105af06befee73c4a507ecd5c4156846f67470faaae70faa4cbcd0b4cceba81
+768 verify.py 582235d95dc4b1e251e233f32eb79c178be97f9c cfb1925df13c3a4cfb731482946572762415c41c06a6ce6b15a43f9dd7b4e815
+774 README.md 46adbaa53c478362f280b486d876f8b87820ee2d dabdd34aa76db34138c3194787ef5f017d0c3b3870dd153ad81bd018877f240f
+774 verify.py 1fc4ad2d21af0942257c087cbf2843205303f7a1 097315dce7aadd6e5954eb317ef884248a55821a3a15779e63e438f7bea214ff
+
+Independent finite controls:
+anchor physical reads (128, 198, 0, 16129, 0, 0)
+early cube digits ((85, 40), (1, 122), (15, 70), (30, 36))
+literal positive and negative slope period controls agree
+literal size gates: 0<T<A/32, delta_1>3A/4, sqrt(T)>1024*max(M,M_pair)
+no fixed-factor 45086 at n<=2H for T/2<=s^2<=2T; both factors exceed 10^100
+both actual #768 directions lie between 7*sqrt(T)/8 and 9*sqrt(T)/8
+
+Run python3 -I -B A303656_Wave468_replay.py.
+No GitHub writes.
