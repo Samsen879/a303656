@@ -65,7 +65,7 @@ that a chosen input realizes one.
 
 ## Why even a joint resultant can confuse depth
 
-Write N_P(u)=det(T_u)=Res(P,u). If every prime of M exceeds 2d, then
+Write N_P(u)=det(T_u)=Res(P,u). Assume P has squarefree reduction at each prime dividing M and every such prime exceeds 2d. Then
 
     gcd(M^d, N_P(f+j*g+j^2*M) for j=0,...,2d) = product_j s_j.
 
@@ -78,6 +78,8 @@ test residues avoids every exclusion simultaneously. All evaluations
 have norm valuation at least sum_i d_i*h_i, and the selected one
 attains equality. The minimizing j can depend on p. The gcd computes
 the sum for each p independently.
+
+The squarefree hypothesis is necessary for this volume formula, not for the Smith quotient. For ramified P=X², f=X, g=0 and M=p^e with p>4, the Smith invariants are (1,p^e), while the norms of X+j²M are j⁴M² and the displayed resultant gcd is M².
 
 The linear family f+j*g without the M term can accumulate depth above
 the cutoff from a single component. The augmented identity corrects
