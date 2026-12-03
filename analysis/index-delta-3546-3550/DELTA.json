@@ -1,0 +1,351 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "predecessor": {
+    "pr": 3545,
+    "head": "863deb5e2eced5f6af36010ace2ac143e83d5ebb",
+    "path": "analysis/index-delta-3536-3544/INDEX.md",
+    "url": "https://github.com/Samsen879/a303656/blob/863deb5e2eced5f6af36010ace2ac143e83d5ebb/analysis/index-delta-3536-3544/INDEX.md"
+  },
+  "carry_priority": {
+    "prs": [
+      367,
+      356,
+      693,
+      765,
+      766,
+      767,
+      768,
+      769,
+      770,
+      771,
+      772,
+      773,
+      774
+    ],
+    "status": "inherited via #3545"
+  },
+  "entries": [
+    {
+      "pr": 3546,
+      "head": "9b8df23f62a2b172e35c97fa64afad0a18fb6490",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open draft",
+      "url": "https://github.com/Samsen879/a303656/tree/9b8df23f62a2b172e35c97fa64afad0a18fb6490/analysis/gap24-polylog-negative-discrete-tail",
+      "file_count": 4,
+      "label": "Gap-24 对数阈值",
+      "scope": "固定 C>0、0<ε≤1/100，所有充分大的实 X、各原实起点 Z∈[X/3,X]、相位 73 和 181 分别。H=C X^(2/3)，v=floor(X^(1/128))，D=v^29。对 (1+bitlength(v))^7≤B≤D 一致，原 b>B、保留全部允许 a 的几何绝对尾和开频带 X^(1/6)<t<X^(3/8) 的净离散尾均为 o(Ha_v)。",
+      "proof": "原窗双移位 Shiu–Cauchy 权覆盖 b₁b₂²≤X^(29/64)，正支撑留在绝对上界，常数谱为零，按 #3539 同投影扣项并保留双物理端点及边界原子。原 τ₃ 备用账为 log^12。",
+      "fresh": "公布 Python 有限 CRT、端点、native 矩阵及账本回放逐字匹配，另算 Shiu 指数余量和归一化对数指数。原谱论输入沿用。",
+      "open": [
+        "b≤(1+bitlength(v))^7 的有符号余池逐实窗下界",
+        "逐窗 Boolean",
+        "数值起点"
+      ],
+      "replay": "python3 -I -B replay.py | cmp - replay.out",
+      "dependencies": [
+        {
+          "pr": 3539,
+          "commit": "4013e990f32da8448badf6bc0c9c74fcaa89aec9",
+          "path": "analysis/r10-04-negative-discrete-support-tail/README.md",
+          "git_blob": "84705646e6a9986178f11ed4331bc02dc678b90b",
+          "sha256": "f7b1488667cbc11152930ae9d5dc4e6d04a71da8c4df98e57fc2ac9ec0ee22b0",
+          "role": "原字、两个端点和同投影谱扣项",
+          "status": "bytes verified this audit"
+        },
+        {
+          "pr": 3448,
+          "commit": "d0328d3716569b96133b33af497f290c303416d4",
+          "status": "inherited through #3539 and #3545",
+          "role": "有限算子"
+        },
+        {
+          "pr": 3455,
+          "commit": "85c17a187874eb83672d8a89fd085c77c9689ea9",
+          "status": "inherited through #3539 and #3545",
+          "role": "原相位及全 cusp 均方"
+        },
+        {
+          "pr": 3517,
+          "commit": "896cb0005bf29a26de1af2b73cefa206b06e67ac",
+          "status": "inherited through #3539 and #3545",
+          "role": "同一投影的连续谱扣除"
+        }
+      ]
+    },
+    {
+      "pr": 3547,
+      "head": "50de6b2b612bd9e2d025155ec7335ccd03150ca5",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open draft",
+      "url": "https://github.com/Samsen879/a303656/tree/50de6b2b612bd9e2d025155ec7335ccd03150ca5/analysis/lean-two-forbidden-pell-59-479",
+      "file_count": 9,
+      "label": "Pell 双根禁位 Lean 工具",
+      "scope": "Lean Std 4.28.0。对 gcd(k,d)=gcd(p,d)=1、合法根地址和两个不同禁用数字，沿 e+kt 得 t≤2d−1 且性质沿 d,p 公倍数平移保持。p|k 时有 t<d。原根类 59/移位10 为 11→40、17→18（模29），479/移位6 为 10→328、228→150（模239），界为 e+57k、e+477k。",
+      "proof": "内核化 Bézout 命中、二进制模幂语义、带符号仿射 lifted clock 和精确深度一。Lean 官方提交 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b。",
+      "fresh": "四个 #3541/#3544 源的内容哈希和已发布 25 条声明的公理输出读回。独立整数递推复算四根类全部相应高位及坏数字。本环境未执行 Lean 编译，源码交付的冷内核重建沿用。",
+      "open": [
+        "未列根类的穷尽",
+        "跨素数联合回返及实际阶数条件的机械化",
+        "移位 34 与一般 JR4"
+      ],
+      "replay": "bash replay.sh（官方 Lean 4.28.0，亦可设置 LEAN_BIN）",
+      "dependencies": [
+        {
+          "pr": 3541,
+          "commit": "02d0e9ebe002dbcf87b0a8b276990dae519ba23f",
+          "path": "analysis/jr3-shift6-479-two-root-certificate/PROOF.md",
+          "git_blob": "b8f3b6a5e4f9e3c82449c09f3a82a482237f19a4",
+          "sha256": "1f990b3bdc47b8f0511b00ce855320445774e76fc6c1a93a2881f615355c5880",
+          "role": "原轨道两根资料，跨素数组合仅既有数学结果",
+          "status": "bytes verified this audit"
+        },
+        {
+          "pr": 3541,
+          "commit": "02d0e9ebe002dbcf87b0a8b276990dae519ba23f",
+          "path": "analysis/jr3-shift6-479-two-root-certificate/replay.py",
+          "git_blob": "eead4e93ed31d9aabcb3420486539f1bfa00530f",
+          "sha256": "23820450f4a1058a8f68e8606c5cfb143d6a0c1db85c7523fa1371d8adf6e351",
+          "role": "原轨道两根资料，跨素数组合仅既有数学结果",
+          "status": "bytes verified this audit"
+        },
+        {
+          "pr": 3544,
+          "commit": "be1f46a91f2638798c0e97daebaa39e7cb7453cb",
+          "path": "analysis/jr4-native-joint-235-smooth-returns/PROOF.md",
+          "git_blob": "c94a8d60abe2f2cf0aa488d61072fc24b29b0cee",
+          "sha256": "b5bbe324babc11f64d24e7fb578011001aa11d859fc8ba6f599b3a12002f1042",
+          "role": "原轨道两根资料，跨素数组合仅既有数学结果",
+          "status": "bytes verified this audit"
+        },
+        {
+          "pr": 3544,
+          "commit": "be1f46a91f2638798c0e97daebaa39e7cb7453cb",
+          "path": "analysis/jr4-native-joint-235-smooth-returns/replay.py",
+          "git_blob": "585434e0483c4aa11389392488d259380c643130",
+          "sha256": "2b76bbf9cd0da41638296edef9a1bad31f13f8b59d350aa28ac50ddb22e81955",
+          "role": "原轨道两根资料，跨素数组合仅既有数学结果",
+          "status": "bytes verified this audit"
+        }
+      ]
+    },
+    {
+      "pr": 3548,
+      "head": "97bbab8012edd18c3a21ccbc563fe748a60f6bbe",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open draft",
+      "url": "https://github.com/Samsen879/a303656/tree/97bbab8012edd18c3a21ccbc563fe748a60f6bbe/analysis/d13-f34-zero-odd-component-saturation",
+      "file_count": 5,
+      "label": "D13 f34 零相位奇分量必要门",
+      "scope": "完整 U（146417 位）的 f34、τ=0、v3(a)=22609、v3(b)=1、s=1、w=k≡1 mod96，保留原整数库存、Gaussian 逆向、L/t 两闭裁切。任何原点的 E1/E3 商像均在各已知有理线全饱和外，且其无扭商类在模 5/7/17/19 下各非零。依赖已知五锚，若有原点则两商各秩≥2、genus-5 Jacobian 秩≥7。",
+      "proof": "八有限格与扭约化证出线饱和的奇像为零，完整 45220 分量仍含 22610。度八推拉与交叉项为零证全 Jacobian 的双奇像是两个椭圆奇像直积。任一个全局椭圆奇像为真子群即足以排除该子槽。",
+      "fresh": "以固定五源冷回放逐字匹配 receipt，另用直接配对剩余计数核对八格群阶及 9892 逆元。真库存局部 (2,2) 在两闭切内仍有模 11 非平方 2、7。",
+      "open": [
+        "各全局奇像是否满",
+        "其余原零相位及共同原整数点",
+        "一般 D13 / SourceCoverage"
+      ],
+      "replay": "python3 -I -B replay.py D13_INPUTS PHASE.py CERTIFICATE.json | cmp - receipt.json",
+      "dependencies": [
+        {
+          "pr": 3407,
+          "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+          "git_blob": "08803af8305d7f7917a19729838fd394c43eda70",
+          "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88",
+          "role": "原 stocks、两闭切与八饱和格，秩结论沿用五非挠锚",
+          "status": "bytes verified this audit"
+        },
+        {
+          "pr": 3407,
+          "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+          "git_blob": "a829f0be622dde75383a7dd86ec90de28efca9c5",
+          "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6",
+          "role": "原 stocks、两闭切与八饱和格，秩结论沿用五非挠锚",
+          "status": "bytes verified this audit"
+        },
+        {
+          "pr": 3407,
+          "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/compact_stock.txt",
+          "git_blob": "c8f959b80ef76d16674253bab3a9664d87db6e0a",
+          "sha256": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6",
+          "role": "原 stocks、两闭切与八饱和格，秩结论沿用五非挠锚",
+          "status": "bytes verified this audit"
+        },
+        {
+          "pr": 3469,
+          "commit": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "git_blob": "e85e328f1bcddcdcb90921cb0ca5321649f68dec",
+          "sha256": "302690798d831228200d1a7672c903e2408d1f0070d21098e53674de989ad285",
+          "role": "原 U、相位和闭裁切重构",
+          "status": "bytes verified this audit"
+        },
+        {
+          "pr": 3407,
+          "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/certificate.json",
+          "git_blob": "9c95a602c7dc679f9c131afee5f00427fdf1fcb0",
+          "sha256": "135f3ebf85a31fde1227ad47e459767402e9a66b4c18aaf929a8da2d042e9dcf",
+          "role": "原 stocks、两闭切与八饱和格，秩结论沿用五非挠锚",
+          "status": "bytes verified this audit"
+        },
+        {
+          "pr": 3542,
+          "commit": "86182ce84185b1383a8d6238101a19df91be6f0e",
+          "status": "inherited through #3545",
+          "role": "此前仅缩正相位，零相位为本证书新增必要门；两编号不混用"
+        }
+      ]
+    },
+    {
+      "pr": 3549,
+      "head": "f2538b26053cbdeecc53d18a5ce00294af55d7f7",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open draft",
+      "url": "https://github.com/Samsen879/a303656/tree/f2538b26053cbdeecc53d18a5ce00294af55d7f7/analysis/h91-native-local-degree-odd-transfer",
+      "file_count": 4,
+      "label": "H91 原固定值局部次数判据",
+      "scope": "对每个原冻结 u≥0，保留 V=W/[1621(10079·1439·90227)^2] 与 N+25=5Q₀V。在任意数域 F 有 r²−11s²=V 当且仅当对每个 p≡3 mod4 且 v_p(V) 奇及各 w|p，局部总次数 [F_w:Q_p] 为偶。",
+      "proof": "原钟保证 V≡11801 mod30360，本地未分歧二次范数门由 ef 奇偶决定；H=Q(√−11) 的奇相对次数不能抹去原障碍。对同一个 V，B₀ 与 Q(√3795) 同时可解等价于 Q 可解。原 e=73 保留。",
+      "fresh": "全量短标准库回放逐字匹配，核对 #3208 原两生产源只读取常数，1907 的原深一无穷进程、独立深二及偶扩域反控。",
+      "open": [
+        "H91 第十个原正见证",
+        "任何一般系数高度保证"
+      ],
+      "replay": "将 #3208 的两固定源放 inputs/，python3 -I -B replay.py | cmp - REPLAY.txt",
+      "dependencies": [
+        {
+          "pr": 3208,
+          "commit": "4cc514239eb6b380e43dfa6002b7a944dd4e380d",
+          "path": "analysis/h91-even-rational-chart-obstruction/h91_first_joint_odd_veto.py",
+          "git_blob": "62db55876adee42d0aeea6c4d6c241c918a733d0",
+          "sha256": "d7a0c4783c59624f41eaf118a20f02a7b39c51389a949a92c0df725ba9f2754c",
+          "role": "实际冻结整数钟和原分母，仅取常数",
+          "status": "bytes verified this audit"
+        },
+        {
+          "pr": 3208,
+          "commit": "4cc514239eb6b380e43dfa6002b7a944dd4e380d",
+          "path": "analysis/h91-even-rational-chart-obstruction/h91_even_branch_rational_norm_obstruction.py",
+          "git_blob": "951a22d425493534e33884ab918b00df262d1545",
+          "sha256": "133203fd47861c1ea4b8e73fabd19018374b3acd50e7edcce99cce88ce69ec7a",
+          "role": "实际冻结整数钟和原分母，仅取常数",
+          "status": "bytes verified this audit"
+        },
+        {
+          "pr": 3538,
+          "commit": "55e3e3cc500edd7ac2386ce7993df203b491d323",
+          "path": "analysis/r10-03-native-h91-four-integer-norm/PROOF.md",
+          "git_blob": "b35fdc016fc93d70d7562dbf6223056fa3306eae",
+          "sha256": "a5632b2244c8c19dea0a3e17cb3378e6b18160c0519b7191def386b08ad269e9",
+          "role": "实际范数等价与既有 9/47/e=73 范围",
+          "status": "bytes verified this audit"
+        }
+      ]
+    },
+    {
+      "pr": 3550,
+      "head": "955694f0ffd06e8650890ed85ce531b0ef8b64e3",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open draft",
+      "url": "https://github.com/Samsen879/a303656/tree/955694f0ffd06e8650890ed85ce531b0ef8b64e3/analysis/d13-f34-zero-p11-product",
+      "file_count": 5,
+      "label": "D13 f34 真库存同点 11-adic 门",
+      "scope": "先在 #3548 完整原支路以 r=uk 合成 A₀N 真因子并由两个 gcd 唯一恢复原因子；高层结论只在 k≡4,u≡1 mod11 同点子槽。D(r) 为 11-adic 平方当且仅当 r−ρ 为平方。固定 r 的当地可解允许选择当地 k，不证明任意指定 k 或 gcd 恢复的整数 k 可解。",
+      "proof": "保留两真实闭切、原根符号、库存及逆 Gaussian。11 中心顺次 4,92,939,7594,36876；其本身不可能来自原整点。10 个二位类及 5 个三位类排除，另有原 U 上的判别式互素门。普通平方为必要门，仍须回填真实 k²。",
+      "fresh": "以固定五源短冷回放逐字匹配。另直接枚举原库存方程 mod121/1331 而非判别式筛，复得两层排除，直接在所选 r 槽核对 mod11^5 唯一中心。",
+      "open": [
+        "选定槽剩余类",
+        "全 f34 零相位",
+        "D13 原整数点"
+      ],
+      "replay": "python3 -I -B replay.py D13_INPUTS PHASE.py PRIOR_3548_RECEIPT.json | cmp - receipt.json",
+      "dependencies": [
+        {
+          "pr": 3407,
+          "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+          "git_blob": "08803af8305d7f7917a19729838fd394c43eda70",
+          "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88",
+          "role": "原 U、轴、闭切与库存",
+          "status": "bytes verified this audit"
+        },
+        {
+          "pr": 3407,
+          "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+          "git_blob": "a829f0be622dde75383a7dd86ec90de28efca9c5",
+          "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6",
+          "role": "原 U、轴、闭切与库存",
+          "status": "bytes verified this audit"
+        },
+        {
+          "pr": 3407,
+          "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/compact_stock.txt",
+          "git_blob": "c8f959b80ef76d16674253bab3a9664d87db6e0a",
+          "sha256": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6",
+          "role": "原 U、轴、闭切与库存",
+          "status": "bytes verified this audit"
+        },
+        {
+          "pr": 3469,
+          "commit": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "git_blob": "e85e328f1bcddcdcb90921cb0ca5321649f68dec",
+          "sha256": "302690798d831228200d1a7672c903e2408d1f0070d21098e53674de989ad285",
+          "role": "原 U、相位和闭裁切重构",
+          "status": "bytes verified this audit"
+        },
+        {
+          "pr": 3548,
+          "commit": "97bbab8012edd18c3a21ccbc563fe748a60f6bbe",
+          "path": "analysis/d13-f34-zero-odd-component-saturation/receipt.json",
+          "git_blob": "b892b0c3842af9f1d82e7a16d0774f02c4123f5c",
+          "sha256": "fe50f88854d6eff7284e0692e8bccd7ebcee32c778c15d320ca0b35f60e550fe",
+          "role": "同一零相位原子槽及两原物理裁切",
+          "status": "bytes verified this audit"
+        }
+      ]
+    }
+  ],
+  "frontier": {
+    "denominator": "floor(2X)-floor(X)",
+    "scale": "1000000000000000000",
+    "quantifier": "each real X >= 2^E",
+    "comparison_status": "the pinned early/tight pair is unchanged",
+    "early": {
+      "pr": 3540,
+      "commit": "9a78e5f3399be5d05f06c37ad9ba36d08a96295c",
+      "E": "71682264748427796",
+      "cap_numerator": "224253923505229"
+    },
+    "tight": {
+      "pr": 3457,
+      "commit": "337cbdaaecc50d16d571f14977f977f8d46f3803",
+      "E": "(7/30)*2^77",
+      "cap_numerator": "224201500981391"
+    }
+  },
+  "audit": {
+    "changed_files": 27,
+    "predecessor_files_read": 4,
+    "upstream_rows": 14,
+    "unique_commit_paths": 44,
+    "manifests_matched": 5,
+    "cold_byte_equal": [
+      3546,
+      3548,
+      3549,
+      3550
+    ],
+    "lean": {
+      "pr": 3547,
+      "status": "published native-kernel log pinned; independent arithmetic smoke in this audit; compiler absent"
+    },
+    "unfinished_web_pro_included": false
+  }
+}
