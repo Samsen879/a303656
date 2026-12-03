@@ -1,0 +1,3 @@
+# Apply this small original-scope extension
+
+Copy the exact [#3143 baseline](https://github.com/Samsen879/a303656/tree/21e7ca7b201cb862f77e99412a73fde4f8620332/analysis/lean_d13_stock_ledger_resume_3134) and the exact [#3147 delta](https://github.com/Samsen879/a303656/tree/7715f45e11585491dab13880b0e72046fba07b94/analysis/lean_d13_ledger_resume_3144) into one clean directory, then overlay the files in this draft. Run `bash replay-original74.sh` using Lean Std 4.28.0. The included pins and extractor regenerate the early source ledger. The scope coverage and independent mathematical soundness of retirements are explicit hypotheses; this formalizes the history, not every arithmetic certificate.
