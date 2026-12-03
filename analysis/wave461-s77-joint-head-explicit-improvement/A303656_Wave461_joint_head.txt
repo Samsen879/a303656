@@ -1,0 +1,195 @@
+A303656 Wave 461 — direct joint-head transport at s=77
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Audit base #787 92cbc829fb5eb88adaf74e267c6c582bba410749.
+This is the narrow replay proposed in Wave 460.
+
+Result
+
+For every real X >= 2^(2^77), let E_X count the positive integers n
+in (X,2X] outside the representations a^2+b^2+3^c+5^d with
+a,b,c,d nonnegative integers. Then
+
+    E_X / (floor(2X)-floor(X)) < 224201501004809 / 10^18
+                               = 224.201501004809 ppm.
+
+The certified rounded payment is 7,726,349 ticks, with two separate
+reserve ticks. It is 91,727,949 ticks below the requested 99,454,298
+payment target. The prior Wave 292 strict numerator at this onset
+was 224201592732759, so the explicit cap improves by 91,727,950
+ticks. The #2060 strict limsup cap 224.201493278458 ppm stays
+stronger by 7,726,351 ticks. The much later original #2064 window
+proof certifies a different, looser finite cap. This audit changes
+only the s=77 cap. It gives no earlier onset or pointwise claim.
+
+Which head estimate is being transported
+
+Use the identical #1529 first-max physical chooser. A seed is the
+mod-216 slice together with the targets at 7,19,31,11,71. On its
+selected phase let k be the number of live exponent pairs in the
+native 315 x 5 box. Put M=7*19*31*11*71=3220063 and
+m=(k/1575)/(2268000/M). There are M equiprobable addresses per
+slice and 216 equiprobable slices in the complete CRT average.
+Every prime in the seven-marker panel (43,127,883,211,631,271,379)
+lies in the actual low inert history through 35801. That history
+and the seeds are contained in Q_I and the full Q at this point.
+
+Write s=S_Y, S_A for the actual terminal normalized survival,
+C,D,E for the three frozen continuation constants, A=1/(1-E),
+alpha=A-1, beta=A(C-D), and B(s)=A*s+beta. The complete history
+already fixes the phase, kappa and s. For every such history, the
+continuation certificate gives mean s and second moment at most
+s B(s), for every finite terminal inert set containing the low
+panel. Its unweighted zero-threshold conditional majorant is
+
+    Q0(s) = 1-s/B(s) = E + beta/[A(A s+beta)].
+
+This is stronger than merely having an upper estimate for the
+true zero rate. The Wave 292 head is the CRT expectation of this
+particular Q0. On a fixed seed write x=s/m, u=7/4 and
+r=beta/(A m). With the reciprocal budget a_inv >= E(1/x | seed)
+and theta=(u-1)/(u a_inv-1), the original inverse-envelope lemma
+bounds the conditional mean of Q0 by
+
+    E + r/[A(r+u)] * [1+(u-1)/(r+theta)].
+
+It is the z=0 formula in #2057 LOW_HEAD_PROOF.md, with the same
+A,beta,m,u as in the #2060 code. Its derivative with respect to
+a_inv is positive and equals
+
+    r*u*(u-1)^2 / {A*(r+u)*[u-1+r*(u*a_inv-1)]^2}.
+
+The #2060 seven-row convex refund lowers the reciprocal budget on
+each physical seed, while retaining the same bound K7 for the
+other continuation rows. The two new target reads use the same
+shared exponent law, and the fixed-seed aggregate keeps the
+original chooser and counts. The derivative at the frozen upper
+cap a_max is a lower bound on the slope across the interval of
+the refund. Hence its downward subtraction is certified from
+the #1529 physical score on each seed. This justifies the new
+upper bound for E Q0(S_Y) on the actual finite low-history space,
+without transferring any of #2064's shifted constant-threshold
+slope, raw loss, label cutoff, or separate signed test.
+
+Why the Wave 292 weights and constants remain admissible
+
+Write lambda=k0/cstar, k0=8/225,
+T=max(t,lambda*kappa*B(s)), a=1/T, z=T/(lambda*kappa) and
+g=(1-S_A/z)_+. Take the old split weights b5 and b17 and set
+a_mark=a*b5*b17. The Wave 286 pointwise profile gives
+a_mark H_Q >= a lambda kappa S_A, so that g+a_mark H_Q >= 1.
+The actual zero-event majorant remains
+
+    1_(Y_X=0) <= g^2+a_mark^2(Y_X-H_Q)^2-2 a_mark*g*(Y_X-H_Q).
+
+For U>=0 with conditional mean s and E U^2<=s B(s), the two-branch
+quadratic comparison gives
+
+    E (1-U/z)_+^2 <= Q0(s)+(s/B(s))*(1-B(s)/z)_+^2.
+
+For z<=B(s), dominate the clipped square by (1-U/B(s))^2.
+For z>=B(s), use the untruncated quadratic at z. The claimed
+bound is attained on the two-point law at 0 and B(s), so the
+role of the two terms is exact. Applying this before the head
+average gives the new joint-head bound plus the same floor
+increment Delta, paid by K11. In particular there is no new
+assumption about joint conditioning of continuation variance
+with the Jensen buckets. The partition into 43/127 buckets is
+used inside the proof of the average of Q0, and does not enter T,
+g, a_mark or the finite test norm. The raw weight a_mark^2,
+the signed function a_mark*g, the marked Gaussian periods,
+the entire mixed tail and all other payments are unchanged.
+
+At s=77 the unchanged full Q is lcm(q_Z,L_3(H3),L_5(H5)):
+Z=2^75, H3=194367238641, H5=58310175625. Q_I is the original
+216 times the product of retained inert primes p>=7. The actual
+retained depths at 5 and 17 are 32 and 18: the next powers exceed
+Z and their actual lifted orders exceed both reservoirs. The
+unchanged complete high-tail input is 2891533/(5*10^23).
+
+Endpoint and rounding scope
+
+The labels are the same literal multiset chosen at real X, with
+duplicates retained, in both shifted endpoint evaluations
+X-sigma and 2X-sigma for each integer label sigma. Their floor
+difference is exactly floor(2X)-floor(X). The weighted AP and
+lattice estimates still use both physical endpoints. At any
+X=m+tau, 0<=tau<1, the denominator is m+floor(2*tau) and differs
+from X by at most 1/2. The periodic head transfer uses the
+same function g^2 in [0,1], the same enclosing Q and the same
+s=77 reserve. The head comparison improves its bound without
+changing the physical function being averaged. The two existing
+reserve ticks therefore still cover the endpoint and head
+normalization. All positive error majorants and band envelopes
+have the same fixed reference and monotonic validity throughout
+the verified real half-line. The directed scalers round their
+unrounded sum once. On the original row both return the separate
+ceilings [3690276,833110,1,7414,5083,3190468,1] and the single
+ceiling 7726349. Changing only the head reproduces the same
+ledger and the numerator 224201493278458+7726349+2.
+
+Bounded independent controls
+
+I regenerated all eligible phases on native target 566731091,
+using the original seed order, literal exponents, and first-max
+tie rule. It gives slice 11, phase (0,5), k=1341 and kappa=2.
+The same labelled exponents modulo 63 and 7 give a true joint
+43/127 table with the correct marginals and a failure of the
+product-of-marginals control. The source occupancy buckets and
+independent direct min-energy subset expansion give single,
+bucketed and full inverse refunds 2404036, 2813928 and 2834935
+in units of 10^-12. For the full diagnostic the sum is made before
+the last division; if it is truncated separately for each
+of the 127 targets, the conservative diagnostic is 2834934.
+The bucketed value used by the original certificate agrees exactly.
+At the same native target, mod (64,5,17) reads are (19,1,0),
+tau_0=0, and the two split multipliers are 2/3 and 1.
+
+I read all 216 authenticated base slice score sums and the prior
+216-entry joint deduction vector, checked the common physical
+multiplicity, and reconstructed the exact aggregate. The old
+raw-score sum is 155940044968311763172 and the deduction sum is
+371429358573806366. The resulting numerator
+155939673538953189365634 is divided by 695533608 * 10^18.
+Its outward ceiling is 224201493278458, with integer remainder
+452050830 against the grid. This reuses the verified #2060
+full physical replay for the per-seed certificates. No full
+695,533,608-address enumeration was repeated.
+
+Exact source pins and replay
+
+#2060 33075aeebf44e6392d59cb35d9ada86ae17f3936
+https://github.com/Samsen879/a303656/tree/33075aeebf44e6392d59cb35d9ada86ae17f3936/analysis/shared-43-127-actual-window-224201493278458
+README blob fd5af71725d62422711a0ee9eada1a2db526a852
+verify.py blob 0160bf4865915bdabc8dcb6bbcc3f34e73642831
+replay.txt blob 68cec833570b3ab41427f30e6194680a2ff478b3
+sources/2057/slice-totals.json blob 42790cb88b630338dfd5cc242bebc05e136724ae
+score input SHA-256 7e588e3f8970a4279108586fc69b68e03690e377eec666512beba5e809665be8
+
+#2064 a3464d3b0aeba194e59793c527b5a77b158a5b73
+https://github.com/Samsen879/a303656/tree/a3464d3b0aeba194e59793c527b5a77b158a5b73/analysis/effective-actual-window-onset-170-joint-head
+README blob 55b7fbd4bed3d69c61eebc61fd0ec51b3d3a7ecb
+verify.py blob 99881385c13057fa4e85bac59985adc354564a0b
+
+#2057 44316a4502ed45df8908caa74749ac0c0664dcf1
+https://github.com/Samsen879/a303656/tree/44316a4502ed45df8908caa74749ac0c0664dcf1/analysis/analysis/pro_effective_window_174
+LOW_HEAD_PROOF.md blob 6bd7daca66e3ae6267efb6acd97221713ff4fa98
+ALL_43_MARKER_PROOF.md blob 2f861932442d340d24b0e067e86717a703eb9664
+
+Adaptive cone: source2138/agent_endpoint/ADAPTIVE_SOFT_SQUARE_PROOF.md
+in the pinned Web M1 source, SHA-256
+bbd14ebe68d9c97283920913ebcfe63ddd234f786d43429a35735c76f5e64e22.
+#2214 order-filtered interface 538f323a0cb45a67421905ebdae3b4b61383e5e6
+with ORDER_FILTERED_WEIGHTED_INTERFACE.md SHA-256
+20054e81f096dd143f67e17637eeb885061db661c84ba4a875e870f423e04a36.
+#2384 marked physical transport 75c52451f57643be7a2be85b3c7004308b422262.
+#787 Wave 292 at 92cbc829fb5eb88adaf74e267c6c582bba410749:
+https://github.com/Samsen879/a303656/tree/92cbc829fb5eb88adaf74e267c6c582bba410749/analysis/research-index/wave-292
+window_family.py blob 40ebd2a7b9816d9033bc153b9f018490ed221a46
+SHA-256 e0554461d2ae9f709543a3c8f5cd8ae65e32e2b260c52bef70091f9567039dc3.
+receipts/windows.txt blob a2b5923c88ab5ec236b7718f86e9b1d051809ff7.
+Both scaler source files are separately SHA-pinned by that wrapper.
+
+Run from the scratch root:
+    python3 -I -B A303656_Wave461_joint_head.py
+Optional --scores authenticates the original local JSON directly.
+Both scalers run at the same s=77 point only. No GitHub writes.
