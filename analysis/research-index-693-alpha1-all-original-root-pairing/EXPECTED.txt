@@ -1,0 +1,5 @@
+PASS full conic transport; no singular point, zero normal slope or zero carry
+PASS chart 4 / chart 5 digit cardinality 3065720383425190674612233349112805292
+PASS full precision pivot columns 6*e26 and 7*e27
+chart 4 root (4, 6, 0, 0) eta 2 pivot digits (7, 5) (3, 2) rows at 11^11 [(14, 2), (15, 9), (26, 6), (27, 7), (28, 4)]
+chart 5 root (6, 1, 0, 0) eta 0 pivot digits (5, 8) (5, 1) rows at 11^11 [(14, 2), (15, 9), (26, 6), (27, 7), (28, 4)]
