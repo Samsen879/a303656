@@ -1,0 +1,1898 @@
+{
+  "schema": "a303656.priority-audit-delta.v1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "attach_to": [
+    787,
+    3328
+  ],
+  "baselines": {
+    "historical_index": {
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "path": "analysis/research-index/audit.json",
+      "git_blob": "8afdc91cc6e74a9c65171342aae58a3ddbd59642",
+      "stage_as": "787/audit.json",
+      "pr": 787
+    },
+    "prior_priority_graph": {
+      "commit": "8665f226d01d26ab98e57d6265552c8081f9e70c",
+      "path": "analysis/wave469-priority-765-774-dependency-graph/A303656_Wave469_graph.json",
+      "git_blob": "354a51769980b72acbc16884e442a893636cb416",
+      "stage_as": "3328/A303656_Wave469_graph.json",
+      "pr": 3328
+    }
+  },
+  "arrow": "dependent -> premise; theorem edges only for premise kinds",
+  "fresh_status": "provenance_and_scope_only",
+  "theorem_engines_executed_in_delta": 0,
+  "no_global_promotion": true,
+  "owners": {
+    "356": {
+      "head": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+      "source": {
+        "commit": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+        "path": "analysis/r12_global_fixed68_fibre_discounts/README.md",
+        "git_blob": "3c08f8abb03c404e9f9b492847465843cb5289d8",
+        "stage_as": "356/README.md"
+      },
+      "kind": "common_parent_crt",
+      "result": "4,788 fixed native corners; 348,499 of 348,511 rows through five million; same parent and compatible finite wings.",
+      "historical_tier": "historical_partial",
+      "covered": "verify75.py passed three 51,019-state repairs; cert74.py all-phase timed out; cert74.py zero passed.",
+      "open": "Finite original family only. No exponent height for a given n, missing-row discharge, integer norm or global representation."
+    },
+    "367": {
+      "head": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "source": {
+        "commit": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+        "path": "analysis/.r12_weighted_integration/README.md",
+        "git_blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+        "stage_as": "367/README.md"
+      },
+      "kind": "actual_window_limsup",
+      "result": "Global 224885250841757/10^18; each fixed mod-216 slice 227577731963248/10^18. Both cuts X<n<=2X; denominators floor(2X)-floor(X) and floor((2X-r)/216)-floor((X-r)/216).",
+      "historical_tier": "historical_full_numerical",
+      "covered": "Historical 216-slice numerical replay passed. Analytic #208/#212 limiting transfer inherited.",
+      "open": "No explicit every-real finite onset, density limit, or pointwise statement."
+    },
+    "693": {
+      "head": "f563e903d1c083157a5ff3f94d906ce220a12cdf",
+      "source": {
+        "commit": "f563e903d1c083157a5ff3f94d906ce220a12cdf",
+        "path": "analysis/r12-index76-complete-19487171-parent-audit/proof.md",
+        "git_blob": "c865953ab2eb1c2b4d9f98cc16647fd79c722145",
+        "stage_as": "693/proof.md"
+      },
+      "kind": "fixed_seed_extinction",
+      "result": "Index 76, twist 1, x0=1, labels 1740/1722/1688/1362. All 11^7 original mod-121 parents classified; 11 survive at 11^10, none at 11^11 in this seed.",
+      "historical_tier": "historical_partial",
+      "covered": "Original published full ledger inherited. Historical independent audit.py timed out at #672; verify_fast.py and selected native controls passed.",
+      "open": "No new global scan, other seeds, or integer Gram result. No ambient affine identity."
+    },
+    "765": {
+      "head": "969d79bab53340ed6aaf46f2904207ccda1ddc07",
+      "source": {
+        "commit": "969d79bab53340ed6aaf46f2904207ccda1ddc07",
+        "path": "analysis/r12-marked-original-integer-triple-diagonal-construction/README.md",
+        "git_blob": "ee47037c32934ae4bc4ed728281255c7cd52de90",
+        "stage_as": "765/README.md"
+      },
+      "kind": "marked_integer_high_triple",
+      "result": "Original three norms with six marks and quartic family; fixed q=1591.",
+      "historical_tier": "historical_controls",
+      "covered": "Committed replay plus #3331 bounded signed inverse-CRT/height receipt.",
+      "open": "Fixed q=1591 misses ordinary height. Other factors and ordinary-height marked triple open."
+    },
+    "766": {
+      "head": "f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb",
+      "source": {
+        "commit": "f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb",
+        "path": "analysis/r12-pell29-eight-positive-genus-one-selection/README.md",
+        "git_blob": "be2caf643fc73184970aa34067ab54bc8f44c8fd",
+        "stage_as": "766/README.md"
+      },
+      "kind": "first_protected_pell",
+      "result": "Eight original offsets 0,5,9,16,17,18,26,29 with the first Pell-29 progression and 47 negative gates.",
+      "historical_tier": "historical_controls",
+      "covered": "Original finite controls passed; #3437 compares the literal paired progression without rescanning here.",
+      "open": "No new positive offset; original Pell-250 ninth-to-tenth question separate."
+    },
+    "767": {
+      "head": "923b5cc1d36d13f455233e2f0bdcf7439ab864d6",
+      "source": {
+        "commit": "923b5cc1d36d13f455233e2f0bdcf7439ab864d6",
+        "path": "analysis/r12-colored-boolean-actual-window-label-average/README.md",
+        "git_blob": "cea1f37748618b8482602227a89d9c5a8eb91199",
+        "stage_as": "767/README.md"
+      },
+      "kind": "colored_boolean_subcells",
+      "result": "Two 4/220 mod 432 subcells with fixed 432*343 targets; label-averaged exact-v=1 sieve upper gain at least (2/a_*)*234/527725 against same-architecture single-root.",
+      "historical_tier": "historical_controls",
+      "covered": "Wave459 native arithmetic and #3382 exact deletion closure; no new execution.",
+      "open": "No change to #553 leading coefficient or global exception density."
+    },
+    "768": {
+      "head": "6ba2498138db49cef716b33bf6accd800d060edc",
+      "source": {
+        "commit": "6ba2498138db49cef716b33bf6accd800d060edc",
+        "path": "analysis/r12-marked-two-early-norms-ordinary-height/README.md",
+        "git_blob": "f3587731b9bf20e3e7e32b17a82922f6547a8c06",
+        "stage_as": "768/README.md"
+      },
+      "kind": "ordinary_height_two_norms",
+      "result": "Two original marked early integer norms at H<n<2H; original third residual has separate local controls.",
+      "historical_tier": "historical_controls",
+      "covered": "Pinned original and #3322/#3478 bounded controls; no huge floor computation.",
+      "open": "Positive local passes do not settle the third norm. Native selectors' mod-103 quotient tests remain unresolved."
+    },
+    "769": {
+      "head": "92c2a50c4eb015331ab439a556666e93cc0238c9",
+      "source": {
+        "commit": "92c2a50c4eb015331ab439a556666e93cc0238c9",
+        "path": "analysis/r12-boolean-sieve-growing-precision-mean-saturation/README.md",
+        "git_blob": "0ab7cdcf60081d55b73048309ee34acd7a16a4de",
+        "stage_as": "769/README.md"
+      },
+      "kind": "odd_valuation_mean",
+      "result": "Full odd-valuation refinements give the same leading pi*Hcal/32; saturation within stated support; actual endpoint error distinct.",
+      "historical_tier": "historical_controls",
+      "covered": "Wave459 native v7=0,2,3 and literal endpoint controls.",
+      "open": "No smaller leading bound from positive CRT mean alone. New signed descendants are lower order."
+    },
+    "770": {
+      "head": "bb5e809b506b05692852c142f88338d964804f4b",
+      "source": {
+        "commit": "bb5e809b506b05692852c142f88338d964804f4b",
+        "path": "analysis/r12-pell29-third-offset-obstructions-and-second-phase/README.md",
+        "git_blob": "55645966517def896de9c0a368ac107e1df13f06",
+        "stage_as": "770/README.md"
+      },
+      "kind": "second_protected_pell",
+      "result": "Second Pell-29 phase preserves eight positives and 47 protections. The first phase has uniform +13 blockers 23,43,59; those do not transfer to the second.",
+      "historical_tier": "historical_controls",
+      "covered": "Original controls plus #3384/#3387/#3437 inherited; exact later subprogressions linked.",
+      "open": "Isolated protected +4/+13 outside named exclusions and global norm existence open."
+    },
+    "771": {
+      "head": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "source": {
+        "commit": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+        "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+        "git_blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5",
+        "stage_as": "771/README.md"
+      },
+      "kind": "thin_index12_depth14",
+      "result": "Exactly 4*11^29 roots in each of j=0,1,6 modulo 11^14, under original 33 rows and x[1]=2.",
+      "historical_tier": "historical_full_numerical",
+      "covered": "Historical #787 135.557 s fourteenth.py full pass; Wave456 later reran a terminal block plus raw controls only.",
+      "open": "#779 separately reports full three-parent depth-15 extinction; #3466 checks just one root class. Eleven other parents and integral Gram open."
+    },
+    "772": {
+      "head": "6eea0e8bcfcd3b7d58ae5cabb1b32c7721d5520d",
+      "source": {
+        "commit": "6eea0e8bcfcd3b7d58ae5cabb1b32c7721d5520d",
+        "path": "analysis/r12-pell-direct-fourth-positive-rank-zero-obstruction/README.md",
+        "git_blob": "6a99ef19608dac3ae7cbc2baf609df4056d23144",
+        "stage_as": "772/README.md"
+      },
+      "kind": "uniform_direct_pell",
+      "result": "Two rank-zero exclusions for uniform rational-function +4/+13 under the original direct +9/+16 hypotheses. Native isolated +1/+20 vetoes separate.",
+      "historical_tier": "historical_controls",
+      "covered": "Finite normalizations and local control; rank-zero proof computations remain inherited.",
+      "open": "An isolated protected integer or variable-ratio/global conic inference is not covered."
+    },
+    "773": {
+      "head": "b80801c9f122165053593eb5f2f473e73171d472",
+      "source": {
+        "commit": "b80801c9f122165053593eb5f2f473e73171d472",
+        "path": "analysis/r12-native-sieve-signed-endpoint-refund/README.md",
+        "git_blob": "c08ffa438140ae0d73b2e56bc9beaebdf7c69b04",
+        "stage_as": "773/README.md"
+      },
+      "kind": "signed_window_pair_family",
+      "result": "Fixed exact-v=1 {empty,7,11} support on original #553 ordered pairs. Opposite signed endpoint limits in adjacent Z mod 5929 progressions; literal counts.",
+      "historical_tier": "historical_controls",
+      "covered": "Wave459 312-pair finite comparators and receipts. Later #3486, #3490, #3493 each keep separate quantifiers.",
+      "open": "Endpoint order only; no full unprojected remainder, leading improvement, or finite onset."
+    },
+    "774": {
+      "head": "cc422d7177ff28206aba16b8946c4e8ad3fbbfa3",
+      "source": {
+        "commit": "cc422d7177ff28206aba16b8946c4e8ad3fbbfa3",
+        "path": "analysis/r12-marked-primitive-triple-factor-window/README.md",
+        "git_blob": "46adbaa53c478362f280b486d876f8b87820ee2d",
+        "stage_as": "774/README.md"
+      },
+      "kind": "marked_factor_window",
+      "result": "Second genuine marked integer triple with factor 45086. Fixed native factor window fails H<n<=2H.",
+      "historical_tier": "historical_controls",
+      "covered": "Original construction and #3322 marked-factor transfer. #3478 gives an algorithm-specific bottleneck only.",
+      "open": "Other factors, two unresolved floor quotient residues mod 103, and ordinary-height third norm remain open."
+    }
+  },
+  "recent": {
+    "3466": {
+      "head": "9fee1be9989d4a8e268925c820579cfa3fb6c0e7",
+      "kind": "single_literal_positive_successor",
+      "scope": "one j=0 root at 11^14",
+      "replay": "fixed root has no 11^15 child; original row 14 digit 5 invariant under 32 coordinate perturbations; 27 pivot rows alone give false acceptance",
+      "outside": "No new count over all roots; keep separate #779, other parents and integral Gram.",
+      "history": "earlier_independent_exact_bounded_replay",
+      "current": "exact_public_bytes_and_manifest_only",
+      "bundle": {
+        "ANCHORS.json": {
+          "commit": "9fee1be9989d4a8e268925c820579cfa3fb6c0e7",
+          "path": "analysis/index-771-positive-depth15-obstruction/ANCHORS.json",
+          "git_blob": "026def1068ea8900febca7bce84945c7737f3b8e",
+          "stage_as": "3466/ANCHORS.json"
+        },
+        "AUDIT.md": {
+          "commit": "9fee1be9989d4a8e268925c820579cfa3fb6c0e7",
+          "path": "analysis/index-771-positive-depth15-obstruction/AUDIT.md",
+          "git_blob": "bb4e354240ededc16c2a2c4cacddaabac089a395",
+          "stage_as": "3466/AUDIT.md"
+        },
+        "EXPECTED.txt": {
+          "commit": "9fee1be9989d4a8e268925c820579cfa3fb6c0e7",
+          "path": "analysis/index-771-positive-depth15-obstruction/EXPECTED.txt",
+          "git_blob": "e5691c5a6c52b0e827814e40e56306003f6f3f60",
+          "stage_as": "3466/EXPECTED.txt"
+        },
+        "SHA256SUMS.txt": {
+          "commit": "9fee1be9989d4a8e268925c820579cfa3fb6c0e7",
+          "path": "analysis/index-771-positive-depth15-obstruction/SHA256SUMS.txt",
+          "git_blob": "082ab2b3502475eec41d7a371db559e078ebad90",
+          "stage_as": "3466/SHA256SUMS.txt"
+        },
+        "verify.py": {
+          "commit": "9fee1be9989d4a8e268925c820579cfa3fb6c0e7",
+          "path": "analysis/index-771-positive-depth15-obstruction/verify.py",
+          "git_blob": "46c875c2133bb371b623c33b4003eba113f5762d",
+          "stage_as": "3466/verify.py"
+        }
+      },
+      "public_manifest_sha256": "e0a364093da6c80d11fdec5e974f2f75c3ca4d2d14ca119966bbaaeeb6b954cb",
+      "source_pins_inherited": [
+        {
+          "commit": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+          "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+          "git_blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5"
+        },
+        {
+          "commit": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+          "path": "analysis/r12-native-index12-thin-fourteenth-lifts/verify_raw.py",
+          "git_blob": "086c33d77cb6bc95e077998b03a58fc27d1d7076"
+        },
+        {
+          "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+          "path": "analysis/research-index/wave-53/inputs/771/rankzero_sixth.py",
+          "git_blob": "657adb3ce7cd789a41e1f42b08ad89c96b9cb801"
+        },
+        {
+          "commit": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+          "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/ramified.py",
+          "git_blob": "02c01b7acf71a29916fcf21407b3e48e46b1e25f"
+        },
+        {
+          "commit": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+          "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/final_cpp_canonical.json",
+          "git_blob": "bdabf88c71afebf15d5d1afe687163e7bb321a13"
+        },
+        {
+          "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+          "path": "analysis/research-index/wave-53/inputs/771/twelfth.py",
+          "git_blob": "7f8f5747cb270c6bcbd64f706010236744e6b2cb"
+        },
+        {
+          "commit": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+          "path": "analysis/r12-native-index12-thirteenth-lifts/thirteenth.py",
+          "git_blob": "73f075b2d6a5a4140fd57f5d546f30cd480e8240"
+        }
+      ]
+    },
+    "3470": {
+      "head": "36c2d76921e6ffc948da364349b838f38540d52a",
+      "kind": "pell_interface_negative",
+      "scope": "one actual rational direct parameter",
+      "replay": "both base norms over Q and all-depth +13 norm over Q_11, no uniform +13 norm over Q; no #771-to-#772 edge",
+      "outside": "Inherited rank-zero computations; no isolated protected integer conclusion.",
+      "history": "earlier_independent_exact_bounded_replay",
+      "current": "exact_public_bytes_and_manifest_only",
+      "bundle": {
+        "ANCHORS.json": {
+          "commit": "36c2d76921e6ffc948da364349b838f38540d52a",
+          "path": "analysis/index-771-772-norm-interface/ANCHORS.json",
+          "git_blob": "c090445016771e8e936ec0d952378563625cf179",
+          "stage_as": "3470/ANCHORS.json"
+        },
+        "AUDIT.md": {
+          "commit": "36c2d76921e6ffc948da364349b838f38540d52a",
+          "path": "analysis/index-771-772-norm-interface/AUDIT.md",
+          "git_blob": "c3466d32ec1eedf79fe47e2f4580a9eb5fb975a4",
+          "stage_as": "3470/AUDIT.md"
+        },
+        "EXPECTED.txt": {
+          "commit": "36c2d76921e6ffc948da364349b838f38540d52a",
+          "path": "analysis/index-771-772-norm-interface/EXPECTED.txt",
+          "git_blob": "482b57836743ca24d7b0063606f92247a111c35d",
+          "stage_as": "3470/EXPECTED.txt"
+        },
+        "SHA256SUMS.txt": {
+          "commit": "36c2d76921e6ffc948da364349b838f38540d52a",
+          "path": "analysis/index-771-772-norm-interface/SHA256SUMS.txt",
+          "git_blob": "d6227022f16fcd454651674d03540dd54ecc0603",
+          "stage_as": "3470/SHA256SUMS.txt"
+        },
+        "verify.py": {
+          "commit": "36c2d76921e6ffc948da364349b838f38540d52a",
+          "path": "analysis/index-771-772-norm-interface/verify.py",
+          "git_blob": "4365e4eb3af11b6736cf7c88b41af9be82b1c42a",
+          "stage_as": "3470/verify.py"
+        }
+      },
+      "public_manifest_sha256": "85e190aa8555d692953b771af774f1d08365afe31cf8ec01a5d2bcfef4a16f28",
+      "source_pins_inherited": [
+        {
+          "pr": 772,
+          "commit": "6eea0e8bcfcd3b7d58ae5cabb1b32c7721d5520d",
+          "path": "analysis/r12-pell-direct-fourth-positive-rank-zero-obstruction/README.md",
+          "git_blob": "6a99ef19608dac3ae7cbc2baf609df4056d23144"
+        },
+        {
+          "pr": 770,
+          "commit": "bb5e809b506b05692852c142f88338d964804f4b",
+          "path": "analysis/r12-pell29-third-offset-obstructions-and-second-phase/README.md",
+          "git_blob": "55645966517def896de9c0a368ac107e1df13f06"
+        },
+        {
+          "pr": 766,
+          "commit": "f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb",
+          "path": "analysis/r12-pell29-eight-positive-genus-one-selection/README.md",
+          "git_blob": "be2caf643fc73184970aa34067ab54bc8f44c8fd"
+        },
+        {
+          "pr": 771,
+          "commit": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+          "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+          "git_blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5"
+        },
+        {
+          "pr": 771,
+          "commit": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+          "path": "analysis/r12-native-index12-thin-fourteenth-lifts/verify_raw.py",
+          "git_blob": "086c33d77cb6bc95e077998b03a58fc27d1d7076"
+        }
+      ]
+    },
+    "3473": {
+      "head": "0ead66f1dc5cef9425e5fbac01665d176634604d",
+      "kind": "isolated_index_progressions",
+      "scope": "literal second Pell-29 phase k>=0",
+      "replay": "19207 and 1283 joint screens; 145152484890 + 4596605276511*j forces four inert odd valuations; exact index-density ledger",
+      "outside": "No norm determination for the complement or all indices.",
+      "history": "earlier_independent_exact_bounded_replay",
+      "current": "exact_public_bytes_and_manifest_only",
+      "bundle": {
+        "ANCHORS.json": {
+          "commit": "0ead66f1dc5cef9425e5fbac01665d176634604d",
+          "path": "analysis/index-pell29-plus13-signed-factors/ANCHORS.json",
+          "git_blob": "a895a4e75410e1239d4b4a6ea24cfe7a81934dd9",
+          "stage_as": "3473/ANCHORS.json"
+        },
+        "AUDIT.md": {
+          "commit": "0ead66f1dc5cef9425e5fbac01665d176634604d",
+          "path": "analysis/index-pell29-plus13-signed-factors/AUDIT.md",
+          "git_blob": "edc0f958c8a592a175f579266d8e54790f631be7",
+          "stage_as": "3473/AUDIT.md"
+        },
+        "EXPECTED.txt": {
+          "commit": "0ead66f1dc5cef9425e5fbac01665d176634604d",
+          "path": "analysis/index-pell29-plus13-signed-factors/EXPECTED.txt",
+          "git_blob": "0c184472cfd8af1da5c303424f2a9ffed01786ec",
+          "stage_as": "3473/EXPECTED.txt"
+        },
+        "SHA256SUMS.txt": {
+          "commit": "0ead66f1dc5cef9425e5fbac01665d176634604d",
+          "path": "analysis/index-pell29-plus13-signed-factors/SHA256SUMS.txt",
+          "git_blob": "4bd242abf65d6bf356e67c576a00a9d998a7f94e",
+          "stage_as": "3473/SHA256SUMS.txt"
+        },
+        "verify.py": {
+          "commit": "0ead66f1dc5cef9425e5fbac01665d176634604d",
+          "path": "analysis/index-pell29-plus13-signed-factors/verify.py",
+          "git_blob": "12298a15cafd457d5075a8500d204ebae19dc33a",
+          "stage_as": "3473/verify.py"
+        }
+      },
+      "public_manifest_sha256": "aec22e7857d263d77a600acf171a46937b34930d71e6bd144f5688cc2d4cb6ce",
+      "source_pins_inherited": [
+        {
+          "pr": 770,
+          "commit": "bb5e809b506b05692852c142f88338d964804f4b",
+          "path": "analysis/r12-pell29-third-offset-obstructions-and-second-phase/verify.py",
+          "git_blob": "af474c7cdaf217e6c86f197e7178444bcd9a735e"
+        },
+        {
+          "pr": 770,
+          "commit": "bb5e809b506b05692852c142f88338d964804f4b",
+          "path": "analysis/r12-pell29-third-offset-obstructions-and-second-phase/README.md",
+          "git_blob": "55645966517def896de9c0a368ac107e1df13f06"
+        },
+        {
+          "pr": 772,
+          "commit": "6eea0e8bcfcd3b7d58ae5cabb1b32c7721d5520d",
+          "path": "analysis/r12-pell-direct-fourth-positive-rank-zero-obstruction/README.md",
+          "git_blob": "6a99ef19608dac3ae7cbc2baf609df4056d23144"
+        },
+        {
+          "pr": 832,
+          "commit": "548ca920b096546a5fb179868ccaf018c66f6074",
+          "path": "analysis/pell29-newer-first-index-native-veto/README.md",
+          "git_blob": "d5a1e8d0f1b6f42e998207ecf7b64b9909260135"
+        },
+        {
+          "pr": 3384,
+          "commit": "66d59ad8496a6df9c4a77a21ea5b698d74dc7385",
+          "path": "analysis/a303656-audit-770-protected-pell-native-odd-depth/PROOF.md",
+          "git_blob": "7f278b24ca96154ba299e9b76e63a66386de4466"
+        },
+        {
+          "pr": 3387,
+          "commit": "96aaa3e2ba65d655c6ebd947ebb00b1ffc65eb39",
+          "path": "analysis/index-pell29-matched-all-depth-787/verify.py",
+          "git_blob": "d9f031d8cae845e40b3cd224cd4c37e5ae7b7bae"
+        }
+      ]
+    },
+    "3476": {
+      "head": "e3466f5c6bd42851e9e3c730e8e7f03e675a3680",
+      "kind": "two_local_ratio_tests",
+      "scope": "19207/1283 survivors on the same second phase",
+      "replay": "47/96 conditional pass per fixed ratio in either named disk; sharp three-ratio cover of only the dyadic and 47-adic tests",
+      "outside": "No all-prime, outside-disk, index-dependent-ratio or global conic conclusion.",
+      "history": "earlier_independent_exact_bounded_replay",
+      "current": "exact_public_bytes_and_manifest_only",
+      "bundle": {
+        "ANCHORS.json": {
+          "commit": "e3466f5c6bd42851e9e3c730e8e7f03e675a3680",
+          "path": "analysis/index-pell29-fixed-ratio-cover/ANCHORS.json",
+          "git_blob": "4dee172c0915ea23f3f609a405ab2210d4ce960d",
+          "stage_as": "3476/ANCHORS.json"
+        },
+        "AUDIT.md": {
+          "commit": "e3466f5c6bd42851e9e3c730e8e7f03e675a3680",
+          "path": "analysis/index-pell29-fixed-ratio-cover/AUDIT.md",
+          "git_blob": "3aaca70bf300e5a191847854bf53de6ad0ad2e73",
+          "stage_as": "3476/AUDIT.md"
+        },
+        "EXPECTED.txt": {
+          "commit": "e3466f5c6bd42851e9e3c730e8e7f03e675a3680",
+          "path": "analysis/index-pell29-fixed-ratio-cover/EXPECTED.txt",
+          "git_blob": "20f3c0a0f66ca4c9ecdd1896e90f5057c973bd60",
+          "stage_as": "3476/EXPECTED.txt"
+        },
+        "SHA256SUMS.txt": {
+          "commit": "e3466f5c6bd42851e9e3c730e8e7f03e675a3680",
+          "path": "analysis/index-pell29-fixed-ratio-cover/SHA256SUMS.txt",
+          "git_blob": "a8e13a34999c61e91b416b919699f7a60a7c20d9",
+          "stage_as": "3476/SHA256SUMS.txt"
+        },
+        "verify.py": {
+          "commit": "e3466f5c6bd42851e9e3c730e8e7f03e675a3680",
+          "path": "analysis/index-pell29-fixed-ratio-cover/verify.py",
+          "git_blob": "c57ec316a863beb4e745384e6a72b58484b8305f",
+          "stage_as": "3476/verify.py"
+        }
+      },
+      "public_manifest_sha256": "7609569e7eb3ecaf02f0c66b2631d74dc043d20c71371c90a1660a39cc1a6731",
+      "source_pins_inherited": [
+        {
+          "pr": 770,
+          "commit": "bb5e809b506b05692852c142f88338d964804f4b",
+          "path": "analysis/r12-pell29-third-offset-obstructions-and-second-phase/verify.py",
+          "git_blob": "af474c7cdaf217e6c86f197e7178444bcd9a735e"
+        },
+        {
+          "pr": 829,
+          "commit": "828ba33ae673639956040ec9e1e5cf28b2c1cc16",
+          "path": "analysis/pell29-aligned-fixed-multiplier-conic/README.md",
+          "git_blob": "31f739f4ef8e5e8ef8fadee8996b5bd1ad2f5c6b"
+        },
+        {
+          "pr": 830,
+          "commit": "d519abeb3faf8653d6f7fc16e91443c42c03ffd2",
+          "path": "analysis/pell29-aligned-defect-local-tests/README.md",
+          "git_blob": "7eafecc50cbed50befe71e2008e10da2c6d18f3c"
+        }
+      ]
+    },
+    "3478": {
+      "head": "d6535b1d8dd8e2f2537b350384e8d67a7e288fb1",
+      "kind": "floor_method_obstruction",
+      "scope": "fixed #768/#774 original selectors",
+      "replay": "consecutive binomial prefix with raw absolute tail: 14498595864249038 terms before first subunit tail; actual bounded 6 vs 10 mod103 control; mod8 rejects #773 transfer",
+      "outside": "No actual quotient digit computed; other algorithms and fixed norm remain open.",
+      "history": "earlier_independent_exact_bounded_replay",
+      "current": "exact_public_bytes_and_manifest_only",
+      "bundle": {
+        "ANCHORS.json": {
+          "commit": "d6535b1d8dd8e2f2537b350384e8d67a7e288fb1",
+          "path": "analysis/index-marked-factored-floor-threshold/ANCHORS.json",
+          "git_blob": "5b0c06210877272ce3047f138de6e2189fddce76",
+          "stage_as": "3478/ANCHORS.json"
+        },
+        "AUDIT.md": {
+          "commit": "d6535b1d8dd8e2f2537b350384e8d67a7e288fb1",
+          "path": "analysis/index-marked-factored-floor-threshold/AUDIT.md",
+          "git_blob": "78c16d5a8e033b55d620d1b457d85e34d3349c93",
+          "stage_as": "3478/AUDIT.md"
+        },
+        "EXPECTED.txt": {
+          "commit": "d6535b1d8dd8e2f2537b350384e8d67a7e288fb1",
+          "path": "analysis/index-marked-factored-floor-threshold/EXPECTED.txt",
+          "git_blob": "a495f690644ff61434d2c0bb9e95ae06e9475f70",
+          "stage_as": "3478/EXPECTED.txt"
+        },
+        "SHA256SUMS.txt": {
+          "commit": "d6535b1d8dd8e2f2537b350384e8d67a7e288fb1",
+          "path": "analysis/index-marked-factored-floor-threshold/SHA256SUMS.txt",
+          "git_blob": "c88b9cbf70d9e1b64ff56944c9aeba4a776c7c4e",
+          "stage_as": "3478/SHA256SUMS.txt"
+        },
+        "verify.py": {
+          "commit": "d6535b1d8dd8e2f2537b350384e8d67a7e288fb1",
+          "path": "analysis/index-marked-factored-floor-threshold/verify.py",
+          "git_blob": "e731ee311d85461785ec10fe997366907a03162b",
+          "stage_as": "3478/verify.py"
+        }
+      },
+      "public_manifest_sha256": "6795868f66f053da594362a41015016e296aec43f74647246b5cc941529d2dbd",
+      "source_pins_inherited": [
+        {
+          "pr": 773,
+          "commit": "b80801c9f122165053593eb5f2f473e73171d472",
+          "path": "analysis/r12-native-sieve-signed-endpoint-refund/README.md",
+          "git_blob": "c08ffa438140ae0d73b2e56bc9beaebdf7c69b04"
+        },
+        {
+          "pr": 736,
+          "commit": "635ab49b1fdce9f64a2020a4ecaa85c707af7906",
+          "path": "analysis/native-effective-tangent-map-marked-rational-gram/README.md",
+          "git_blob": "c202f6dff7c2e1d32050f6e4da15a4c28fa76940"
+        },
+        {
+          "pr": 768,
+          "commit": "6ba2498138db49cef716b33bf6accd800d060edc",
+          "path": "analysis/r12-marked-two-early-norms-ordinary-height/README.md",
+          "git_blob": "f3587731b9bf20e3e7e32b17a82922f6547a8c06"
+        },
+        {
+          "pr": 774,
+          "commit": "cc422d7177ff28206aba16b8946c4e8ad3fbbfa3",
+          "path": "analysis/r12-marked-primitive-triple-factor-window/README.md",
+          "git_blob": "46adbaa53c478362f280b486d876f8b87820ee2d"
+        }
+      ]
+    },
+    "3481": {
+      "head": "f66b2aa32cbe9331d843950fb84a3aac837ee13d",
+      "kind": "bounded_crt_charge",
+      "scope": "phase (1,0), roots 34/109/130 mod 133 only",
+      "replay": "eight sources, complete common CRT rectangles; preserve x mod5 after actual row-163 deletion",
+      "outside": "No all-4,788 rerun, full score, exponent-height bound or integer norm.",
+      "history": "earlier_independent_exact_bounded_replay",
+      "current": "exact_public_bytes_and_manifest_only",
+      "bundle": {
+        "ANCHORS.json": {
+          "commit": "f66b2aa32cbe9331d843950fb84a3aac837ee13d",
+          "path": "analysis/index-356-literal-delete-before-shared-stripe/ANCHORS.json",
+          "git_blob": "cb5c27c461175e3fd9fd71efe34b68cbce729ba6",
+          "stage_as": "3481/ANCHORS.json"
+        },
+        "AUDIT.md": {
+          "commit": "f66b2aa32cbe9331d843950fb84a3aac837ee13d",
+          "path": "analysis/index-356-literal-delete-before-shared-stripe/AUDIT.md",
+          "git_blob": "3d2418071c494ed88ae186efd7dcf6ba0617cef9",
+          "stage_as": "3481/AUDIT.md"
+        },
+        "EXPECTED.txt": {
+          "commit": "f66b2aa32cbe9331d843950fb84a3aac837ee13d",
+          "path": "analysis/index-356-literal-delete-before-shared-stripe/EXPECTED.txt",
+          "git_blob": "ae3eeec19cf20a3abc943e135831a9b32fcf28be",
+          "stage_as": "3481/EXPECTED.txt"
+        },
+        "SHA256SUMS.txt": {
+          "commit": "f66b2aa32cbe9331d843950fb84a3aac837ee13d",
+          "path": "analysis/index-356-literal-delete-before-shared-stripe/SHA256SUMS.txt",
+          "git_blob": "9b0fced20273583d81d93cccc54aa1abf84cabda",
+          "stage_as": "3481/SHA256SUMS.txt"
+        },
+        "verify.py": {
+          "commit": "f66b2aa32cbe9331d843950fb84a3aac837ee13d",
+          "path": "analysis/index-356-literal-delete-before-shared-stripe/verify.py",
+          "git_blob": "1871846a66966e9022424fe0b1cb6c118d714dc3",
+          "stage_as": "3481/verify.py"
+        }
+      },
+      "public_manifest_sha256": "d7e929d1fe7bbb995d525b16e04a60dba758571358cb2768e91467300ca87934",
+      "source_pins_inherited": [
+        {
+          "pr": 323,
+          "commit": "6558e876a6d3ea258d623357688dfecf2eb0de29",
+          "path": "analysis/research/r12_crt_join_phase_local_67/native67.py",
+          "git_blob": "b74123c5bd360f29317c16b081de5e52822c38d9"
+        },
+        {
+          "pr": 323,
+          "commit": "6558e876a6d3ea258d623357688dfecf2eb0de29",
+          "path": "analysis/research/r12_crt_join_phase_local_67/crt_gate.py",
+          "git_blob": "8bdff931b7d29fb150938d289744b3bcaa85c892"
+        },
+        {
+          "pr": 331,
+          "commit": "2ee6df41e8c5c3a0a266b3557c4d94c7bc4a67e8",
+          "path": "analysis/r12_global_67_crt/README.md",
+          "git_blob": "dba418bca9baae32e84609442fe81ebb3bb473f8"
+        },
+        {
+          "pr": 331,
+          "commit": "2ee6df41e8c5c3a0a266b3557c4d94c7bc4a67e8",
+          "path": "analysis/r12_global_67_crt/guard67.py",
+          "git_blob": "746b95612fc96a26b6fca2aef04e565f15d88805"
+        },
+        {
+          "pr": 354,
+          "commit": "519b3caee89cce43eab4feebffeccdcc75f5bcd3",
+          "path": "analysis/r12_fixed68_native_hypergraph_statewise/guarded74.py",
+          "git_blob": "61a5a6a9306109101738187abf9cd5896308188e"
+        },
+        {
+          "pr": 356,
+          "commit": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+          "path": "analysis/r12_global_fixed68_fibre_discounts/README.md",
+          "git_blob": "3c08f8abb03c404e9f9b492847465843cb5289d8"
+        },
+        {
+          "pr": 356,
+          "commit": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+          "path": "analysis/r12_global_fixed68_fibre_discounts/lift75.py",
+          "git_blob": "6a26ffc1cec537800aad1b37fb2eb282f05f8f76"
+        },
+        {
+          "pr": 356,
+          "commit": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+          "path": "analysis/r12_global_fixed68_fibre_discounts/verify75.py",
+          "git_blob": "72a7b0f6d45b7900fc2c8930ce11498e64f11d62"
+        }
+      ]
+    },
+    "3482": {
+      "head": "ab38540573ea1daefa6f659695d2483e3780c170",
+      "kind": "fixed_q4_involution",
+      "scope": "121 fixed q=4 charts by transport; two direct native chart checks",
+      "replay": "centered conic negates literal row-28 next digit; all-root involution mod 11^10 follows using #3408/#3426",
+      "outside": "No rescan of 121 or the parent census, no ambient affine identity or next lift.",
+      "history": "earlier_independent_exact_bounded_replay",
+      "current": "exact_public_bytes_and_manifest_only",
+      "bundle": {
+        "ANCHORS.json": {
+          "commit": "ab38540573ea1daefa6f659695d2483e3780c170",
+          "path": "analysis/index-693-native-carry-involution/ANCHORS.json",
+          "git_blob": "d31609c9b8a3c7f94b9966f062a723a4a5e7ac28",
+          "stage_as": "3482/ANCHORS.json"
+        },
+        "EXPECTED.txt": {
+          "commit": "ab38540573ea1daefa6f659695d2483e3780c170",
+          "path": "analysis/index-693-native-carry-involution/EXPECTED.txt",
+          "git_blob": "778850710062f514f05c7b351597c4954d3d5104",
+          "stage_as": "3482/EXPECTED.txt"
+        },
+        "PROOF.md": {
+          "commit": "ab38540573ea1daefa6f659695d2483e3780c170",
+          "path": "analysis/index-693-native-carry-involution/PROOF.md",
+          "git_blob": "5c492cc41205928286b7dee2f02d7eeb2e8cf2f4",
+          "stage_as": "3482/PROOF.md"
+        },
+        "SHA256SUMS.txt": {
+          "commit": "ab38540573ea1daefa6f659695d2483e3780c170",
+          "path": "analysis/index-693-native-carry-involution/SHA256SUMS.txt",
+          "git_blob": "3dc362c11480a19045d8eb68dd7c06e65dd27cc2",
+          "stage_as": "3482/SHA256SUMS.txt"
+        },
+        "verify.py": {
+          "commit": "ab38540573ea1daefa6f659695d2483e3780c170",
+          "path": "analysis/index-693-native-carry-involution/verify.py",
+          "git_blob": "3aabf764b7f0dbc45bb22f99b64e0d0f661d783a",
+          "stage_as": "3482/verify.py"
+        }
+      },
+      "public_manifest_sha256": "dc9d616692a12e36e751aa0ab5a7a444aea4dc7024eb67a48e2d3fe20dea28f6",
+      "source_pins_inherited": [
+        {
+          "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+          "path": "analysis/research-index/wave-25/q4-inputs/alpha-00.json",
+          "git_blob": "714af50f4cddb95940fb095a4b377c4eb36fcd65"
+        },
+        {
+          "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+          "path": "analysis/research-index/wave-25/q4-inputs/alpha-01.json",
+          "git_blob": "07a7971bd1ee70d535d38d33528cdbb13eafda26"
+        },
+        {
+          "commit": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+          "path": "analysis/r12_index76_literal_first_failure/parent_ledger.txt",
+          "git_blob": "52fcfbed273e6c644e9a56e38ca04c03d4725c99"
+        },
+        {
+          "commit": "09c87f5e264e4c2196a28f172b654a3457799e3c",
+          "path": "analysis/research-index-693-priority-signed-pair-transfer/priority_graph_delta.json",
+          "git_blob": "b83bb8bbd2b2d5519221f18f8de468732b5c7b83"
+        },
+        {
+          "commit": "44429999186220fc7b837db4bc716f5b082fb73c",
+          "path": "analysis/research-index-693-alpha1-all-original-root-pairing/PROOF.md",
+          "git_blob": "54dd73f1aef9d1593f832b74df310dcb66cbf5fd"
+        },
+        {
+          "commit": "ec98405e849928ed43a7550ae9ee4decf4b9f7d7",
+          "path": "analysis/research-index-693-uniform-chart-transport/PROOF.md",
+          "git_blob": "fc70691fabd639f29697e372e5b05f119e5c717b"
+        },
+        {
+          "commit": "09c87f5e264e4c2196a28f172b654a3457799e3c",
+          "path": "analysis/research-index-693-priority-signed-pair-transfer/README.md",
+          "git_blob": "b58f8a7aaf2fe8cd9e59aac6701119e263d81c92"
+        },
+        {
+          "commit": "0501271ca7850cfe242b17009257970d3ff1ec0e",
+          "path": "analysis/r12_native_q4_eleventh/README.md",
+          "git_blob": "989f9da72f16d4ccc156646e8e423086fc36dc6a"
+        },
+        {
+          "commit": "f563e903d1c083157a5ff3f94d906ce220a12cdf",
+          "path": "analysis/r12-index76-complete-19487171-parent-audit/proof.md",
+          "git_blob": "c865953ab2eb1c2b4d9f98cc16647fd79c722145"
+        }
+      ]
+    },
+    "3486": {
+      "head": "afb01d622da4b2722907d5fe15055d2c612fd32d",
+      "kind": "one_pair_high_starts",
+      "scope": "odd Q/P nested periods; one original pair in the numerical test",
+      "replay": "both physical cuts project under high-start averaging; independent mean-bar proxy reverses sign",
+      "outside": "No all-label aggregate or leading bound.",
+      "history": "earlier_independent_exact_bounded_replay",
+      "current": "exact_public_bytes_and_manifest_only",
+      "bundle": {
+        "ANCHORS.json": {
+          "commit": "afb01d622da4b2722907d5fe15055d2c612fd32d",
+          "path": "analysis/index-nested-prime-dual-endpoint/ANCHORS.json",
+          "git_blob": "d5e3741b464dc460e7f826c048fb9bafa7216326",
+          "stage_as": "3486/ANCHORS.json"
+        },
+        "EXPECTED.txt": {
+          "commit": "afb01d622da4b2722907d5fe15055d2c612fd32d",
+          "path": "analysis/index-nested-prime-dual-endpoint/EXPECTED.txt",
+          "git_blob": "3f3b52554f3359ee258d0dc92cf6a55f0527755e",
+          "stage_as": "3486/EXPECTED.txt"
+        },
+        "PROOF.md": {
+          "commit": "afb01d622da4b2722907d5fe15055d2c612fd32d",
+          "path": "analysis/index-nested-prime-dual-endpoint/PROOF.md",
+          "git_blob": "ec526dbecff196d18b35a2a21e94623ae463ef38",
+          "stage_as": "3486/PROOF.md"
+        },
+        "SHA256SUMS.txt": {
+          "commit": "afb01d622da4b2722907d5fe15055d2c612fd32d",
+          "path": "analysis/index-nested-prime-dual-endpoint/SHA256SUMS.txt",
+          "git_blob": "07a62086f0799ebb5785af2f69848d4a16c070b4",
+          "stage_as": "3486/SHA256SUMS.txt"
+        },
+        "verify.py": {
+          "commit": "afb01d622da4b2722907d5fe15055d2c612fd32d",
+          "path": "analysis/index-nested-prime-dual-endpoint/verify.py",
+          "git_blob": "e7e39fb39f4f50a4ab9dbf9ea19755ac0a3b3b48",
+          "stage_as": "3486/verify.py"
+        }
+      },
+      "public_manifest_sha256": "be6b287b07ab645de93708626dc97254589b3e143454fd1ed47152196a9092fb",
+      "source_pins_inherited": [
+        {
+          "pr": 553,
+          "commit": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+          "path": "analysis/native-boolean-pair-sieve-pi-gap/README.md",
+          "git_blob": "079cabbcc4ced68809462225839fc6199dcd8245"
+        },
+        {
+          "pr": 769,
+          "commit": "92c2a50c4eb015331ab439a556666e93cc0238c9",
+          "path": "analysis/r12-boolean-sieve-growing-precision-mean-saturation/README.md",
+          "git_blob": "0ab7cdcf60081d55b73048309ee34acd7a16a4de"
+        },
+        {
+          "pr": 773,
+          "commit": "b80801c9f122165053593eb5f2f473e73171d472",
+          "path": "analysis/r12-native-sieve-signed-endpoint-refund/README.md",
+          "git_blob": "c08ffa438140ae0d73b2e56bc9beaebdf7c69b04"
+        }
+      ]
+    },
+    "3490": {
+      "head": "ad6c937fdc1668933fbfac362693252861706cf4",
+      "kind": "one_prime_ordered_label_limit",
+      "scope": "original ordered labels, v7=3 hybrid, all 49 high classes",
+      "replay": "old 4,620 low bins reweighted; E floors at 10^12 -100307383914 and +22008308694; normalization E/32",
+      "outside": "No deeper histogram or huge pair census; no two-prime aggregate, leading constant, onset or density.",
+      "history": "earlier_independent_exact_bounded_replay",
+      "current": "exact_public_bytes_and_manifest_only",
+      "bundle": {
+        "ANCHORS.json": {
+          "commit": "ad6c937fdc1668933fbfac362693252861706cf4",
+          "path": "analysis/index-773-aggregate-v7-depth3/ANCHORS.json",
+          "git_blob": "bc055750c34c9b6f1455f1d956078a1b203ff151",
+          "stage_as": "3490/ANCHORS.json"
+        },
+        "EXPECTED.txt": {
+          "commit": "ad6c937fdc1668933fbfac362693252861706cf4",
+          "path": "analysis/index-773-aggregate-v7-depth3/EXPECTED.txt",
+          "git_blob": "21b0b1ec3082bbab05698608127a6f65056c8d74",
+          "stage_as": "3490/EXPECTED.txt"
+        },
+        "PROOF.md": {
+          "commit": "ad6c937fdc1668933fbfac362693252861706cf4",
+          "path": "analysis/index-773-aggregate-v7-depth3/PROOF.md",
+          "git_blob": "f574fd3fc5a2a36ac3c93c04c40090fe09123b08",
+          "stage_as": "3490/PROOF.md"
+        },
+        "SHA256SUMS.txt": {
+          "commit": "ad6c937fdc1668933fbfac362693252861706cf4",
+          "path": "analysis/index-773-aggregate-v7-depth3/SHA256SUMS.txt",
+          "git_blob": "0c8c84eb8dda3aed677c7ab1cb91b66c10988c85",
+          "stage_as": "3490/SHA256SUMS.txt"
+        },
+        "verify.py": {
+          "commit": "ad6c937fdc1668933fbfac362693252861706cf4",
+          "path": "analysis/index-773-aggregate-v7-depth3/verify.py",
+          "git_blob": "a44a76089895f29c8be6ab2ce30f35a53ee52f14",
+          "stage_as": "3490/verify.py"
+        }
+      },
+      "public_manifest_sha256": "5674b1d9d872659ee035069ee4cc0a3fdfdb27591fb0817d9099a6e312e239c6",
+      "source_pins_inherited": [
+        {
+          "pr": 553,
+          "commit": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+          "path": "analysis/native-boolean-pair-sieve-pi-gap/README.md",
+          "git_blob": "079cabbcc4ced68809462225839fc6199dcd8245"
+        },
+        {
+          "pr": 769,
+          "commit": "92c2a50c4eb015331ab439a556666e93cc0238c9",
+          "path": "analysis/r12-boolean-sieve-growing-precision-mean-saturation/README.md",
+          "git_blob": "0ab7cdcf60081d55b73048309ee34acd7a16a4de"
+        },
+        {
+          "pr": 773,
+          "commit": "b80801c9f122165053593eb5f2f473e73171d472",
+          "path": "analysis/r12-native-sieve-signed-endpoint-refund/README.md",
+          "git_blob": "c08ffa438140ae0d73b2e56bc9beaebdf7c69b04"
+        }
+      ]
+    },
+    "3493": {
+      "head": "d7893da11b1b9eb5a09835918e5224b040a8c334",
+      "kind": "two_prime_fixed_pair_high_starts",
+      "scope": "literal 7/11 label-clock product, then one fixed pair and averaged high starts",
+      "replay": "5,929 lifts; true target pass 606/847 vs 73926/102487; both actual endpoint sign reversals",
+      "outside": "No 4,620-bin replay, ordered-label two-prime aggregate, leading constant, onset or density.",
+      "history": "earlier_independent_exact_bounded_replay",
+      "current": "exact_public_bytes_and_manifest_only",
+      "bundle": {
+        "ANCHORS.json": {
+          "commit": "d7893da11b1b9eb5a09835918e5224b040a8c334",
+          "path": "analysis/index-773-two-active-prime-refinements/ANCHORS.json",
+          "git_blob": "437b12e99cb004a8f1c9d1f73ba0d9af03f92481",
+          "stage_as": "3493/ANCHORS.json"
+        },
+        "EXPECTED.txt": {
+          "commit": "d7893da11b1b9eb5a09835918e5224b040a8c334",
+          "path": "analysis/index-773-two-active-prime-refinements/EXPECTED.txt",
+          "git_blob": "4f519171787feccbefc60f70939f9c222a9e7773",
+          "stage_as": "3493/EXPECTED.txt"
+        },
+        "PROOF.md": {
+          "commit": "d7893da11b1b9eb5a09835918e5224b040a8c334",
+          "path": "analysis/index-773-two-active-prime-refinements/PROOF.md",
+          "git_blob": "227063f035d5a6c8e4e21daab5a9b940db627ae3",
+          "stage_as": "3493/PROOF.md"
+        },
+        "SHA256SUMS.txt": {
+          "commit": "d7893da11b1b9eb5a09835918e5224b040a8c334",
+          "path": "analysis/index-773-two-active-prime-refinements/SHA256SUMS.txt",
+          "git_blob": "6b92fe5a602480a864004b71429fb0cbde8f8c54",
+          "stage_as": "3493/SHA256SUMS.txt"
+        },
+        "verify.py": {
+          "commit": "d7893da11b1b9eb5a09835918e5224b040a8c334",
+          "path": "analysis/index-773-two-active-prime-refinements/verify.py",
+          "git_blob": "d81764d11c7b878300db491fd71960590e9fa7cb",
+          "stage_as": "3493/verify.py"
+        }
+      },
+      "public_manifest_sha256": "71c2bd8465cb66cf3f5355519d31630564f166ef7114373214013b45a59938fe",
+      "source_pins_inherited": [
+        {
+          "pr": 553,
+          "commit": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+          "path": "analysis/native-boolean-pair-sieve-pi-gap/README.md",
+          "git_blob": "079cabbcc4ced68809462225839fc6199dcd8245"
+        },
+        {
+          "pr": 769,
+          "commit": "92c2a50c4eb015331ab439a556666e93cc0238c9",
+          "path": "analysis/r12-boolean-sieve-growing-precision-mean-saturation/README.md",
+          "git_blob": "0ab7cdcf60081d55b73048309ee34acd7a16a4de"
+        },
+        {
+          "pr": 773,
+          "commit": "b80801c9f122165053593eb5f2f473e73171d472",
+          "path": "analysis/r12-native-sieve-signed-endpoint-refund/README.md",
+          "git_blob": "c08ffa438140ae0d73b2e56bc9beaebdf7c69b04"
+        }
+      ]
+    }
+  },
+  "linked": {
+    "779": {
+      "head": "bbaae6bf492f524cb6c687d3b21e324075b20e4e",
+      "status": "published_full_receipt_independent_raw_controls_only",
+      "scope": "The three #771 parents die at 11^15, published 132 gates/digest. #787 only reran 3 raw controls; no independent full rerun in this delta.",
+      "source": {
+        "commit": "bbaae6bf492f524cb6c687d3b21e324075b20e4e",
+        "path": "analysis/r12-native-index12-thin-fifteenth-extinction/README.md",
+        "git_blob": "06ec380b8075bfe46686f7b862bbc131bb7730f0",
+        "stage_as": "779/README.md"
+      },
+      "producer_receipt": {
+        "commit": "bbaae6bf492f524cb6c687d3b21e324075b20e4e",
+        "path": "analysis/r12-native-index12-thin-fifteenth-extinction/replay-output.txt",
+        "git_blob": "97ac78a3cb63a9ead7f8c3c8988526cb40149760",
+        "stage_as": "779/replay-output.txt"
+      }
+    },
+    "3265": {
+      "head": "444491634628036a00f78d066329dd412aab0771",
+      "status": "historical_bounded_replay",
+      "scope": "One #693 q=4 alpha=0 parent, all 11 terminal charts; one #771 terminal block and 4 raw controls.",
+      "source": {
+        "commit": "444491634628036a00f78d066329dd412aab0771",
+        "path": "analysis/wave456-native-terminal-certificate-audit/A303656_Wave456_historical.txt",
+        "git_blob": "9b7ef81f258b6c73312a2933161a41a1fa913358",
+        "stage_as": "3265/A303656_Wave456_historical.txt"
+      }
+    },
+    "3277": {
+      "head": "23dbd1a24128d98b8c2a3366253865b587a89d7b",
+      "status": "historical_bounded_replay",
+      "scope": "Native #767 joint 11/31, #769 exact depth windows, #773 312-pair finite signed sums.",
+      "source": {
+        "commit": "23dbd1a24128d98b8c2a3366253865b587a89d7b",
+        "path": "analysis/wave459-native-sieve-window-audit/A303656_Wave459_historical.txt",
+        "git_blob": "3557e71d65ab92a4c7ceb6b35afaee0eac750a80",
+        "stage_as": "3277/A303656_Wave459_historical.txt"
+      }
+    },
+    "3313": {
+      "head": "77b31c6bce8470f3fcb2de06a8ac9baa4c12bca9",
+      "status": "historical_bounded_replay",
+      "scope": "#367 exact rational weighted collision/selector controls; prior all-slice scalar replay retained.",
+      "source": {
+        "commit": "77b31c6bce8470f3fcb2de06a8ac9baa4c12bca9",
+        "path": "analysis/wave466-historical-367-native-audit/A303656_Wave466.txt",
+        "git_blob": "358e2de905e11a89cf4409d6ad7d934685ba8efe",
+        "stage_as": "3313/A303656_Wave466.txt"
+      }
+    },
+    "3317": {
+      "head": "6185e7ef5c3a01b4015bafb1236f6358918530d0",
+      "status": "historical_bounded_replay",
+      "scope": "#693 original native constructive and adverse signed terminal gate.",
+      "source": {
+        "commit": "6185e7ef5c3a01b4015bafb1236f6358918530d0",
+        "path": "analysis/wave467-historical-693-native-gate-audit/A303656_Wave467.txt",
+        "git_blob": "f90736152ba8f9c1ff13d36dbfbd2222fa0cc384",
+        "stage_as": "3317/A303656_Wave467.txt"
+      }
+    },
+    "3322": {
+      "head": "d2ba113de94a93e47612f6c76a67b1ae489bb4d2",
+      "status": "historical_bounded_replay",
+      "scope": "#768/#774 exact fixed-factor marked and height controls.",
+      "source": {
+        "commit": "d2ba113de94a93e47612f6c76a67b1ae489bb4d2",
+        "path": "analysis/wave468-historical-774-marked-factor-audit/A303656_Wave468.txt",
+        "git_blob": "4734eb92bafecc2110109bd73ea635b8e27a61a0",
+        "stage_as": "3322/A303656_Wave468.txt"
+      }
+    },
+    "3331": {
+      "head": "0277a767175d64f580d264c9d89fb90c4bd3d74d",
+      "status": "historical_bounded_replay",
+      "scope": "#765 signed inverse-CRT and height gap for literal q=1591.",
+      "source": {
+        "commit": "0277a767175d64f580d264c9d89fb90c4bd3d74d",
+        "path": "analysis/wave470-historical-765-height-and-crt/A303656_Wave470.txt",
+        "git_blob": "ddd8928d11162b334f563881a50b5a27e3e1f48e",
+        "stage_as": "3331/A303656_Wave470.txt"
+      }
+    },
+    "3349": {
+      "head": "2ea8b6f6370f1224b2da615f95d1d681de214437",
+      "status": "historical_bounded_replay",
+      "scope": "#356 corner-130 arithmetic through exact literal conditional stripe.",
+      "source": {
+        "commit": "2ea8b6f6370f1224b2da615f95d1d681de214437",
+        "path": "analysis/a303656-wave472-audit-356-corner130/A303656_Wave472.txt",
+        "git_blob": "8aabd5e25808a95768785a421acdcfab914b4333",
+        "stage_as": "3349/A303656_Wave472.txt"
+      }
+    },
+    "3376": {
+      "head": "f71dff972c1b56ce036f7768059b276661f5e695",
+      "status": "historical_bounded_replay",
+      "scope": "#367 dyadic averaging and actual first-max selector, not pointwise dyadic positivity.",
+      "source": {
+        "commit": "f71dff972c1b56ce036f7768059b276661f5e695",
+        "path": "analysis/a303656-audit-367-dyadic-selector-handoff/PROOF.md",
+        "git_blob": "2fc08ad1a3783c58ccc20ef103486e2cf8f133ce",
+        "stage_as": "3376/PROOF.md"
+      }
+    },
+    "3379": {
+      "head": "3ca5e186c41cc228bf6de14981dabd127e1b43b7",
+      "status": "historical_bounded_replay",
+      "scope": "#693 native q=4 cubic carry and original-coordinate check.",
+      "source": {
+        "commit": "3ca5e186c41cc228bf6de14981dabd127e1b43b7",
+        "path": "analysis/a303656-audit-693-last-eleven-native-cubic-carry/PROOF.md",
+        "git_blob": "a6e20c49f1286c553c87bc737fbaafceed9e8139",
+        "stage_as": "3379/PROOF.md"
+      }
+    },
+    "3382": {
+      "head": "ac345a08895c9f014b8970fa04e647c4c2e58ec9",
+      "status": "historical_bounded_replay",
+      "scope": "#767 -> #764 exact deletion closure.",
+      "source": {
+        "commit": "ac345a08895c9f014b8970fa04e647c4c2e58ec9",
+        "path": "analysis/a303656-audit-767-764-deletion-closure/PROOF.md",
+        "git_blob": "783aa6b7a0c9f110bbb0efc947eb733da7ae9b33",
+        "stage_as": "3382/PROOF.md"
+      }
+    },
+    "3384": {
+      "head": "66d59ad8496a6df9c4a77a21ea5b698d74dc7385",
+      "status": "historical_bounded_replay",
+      "scope": "Second protected phase: +4, not a +13 veto.",
+      "source": {
+        "commit": "66d59ad8496a6df9c4a77a21ea5b698d74dc7385",
+        "path": "analysis/a303656-audit-770-protected-pell-native-odd-depth/PROOF.md",
+        "git_blob": "7f278b24ca96154ba299e9b76e63a66386de4466",
+        "stage_as": "3384/PROOF.md"
+      }
+    },
+    "3387": {
+      "head": "96aaa3e2ba65d655c6ebd947ebb00b1ffc65eb39",
+      "status": "historical_bounded_replay",
+      "scope": "Exact all-depth 787 control for +8, not a +13 veto.",
+      "source": {
+        "commit": "96aaa3e2ba65d655c6ebd947ebb00b1ffc65eb39",
+        "path": "analysis/index-pell29-matched-all-depth-787/PROOF.md",
+        "git_blob": "6a20936b462638114c567253af6ca2bf48b0698b",
+        "stage_as": "3387/PROOF.md"
+      }
+    },
+    "3391": {
+      "head": "b0af631abf2a2fd721cc4976e84af0b6e4b1b432",
+      "status": "historical_bounded_replay",
+      "scope": "#693 distinct mixed-coordinate branch with exact carry.",
+      "source": {
+        "commit": "b0af631abf2a2fd721cc4976e84af0b6e4b1b432",
+        "path": "analysis/research-index-693-last-parent-mixed-digit/A303656_Wave484_status.json",
+        "git_blob": "7eb08046a510ca3e0543b4ece656d3958ec5ae02",
+        "stage_as": "3391/A303656_Wave484_status.json"
+      }
+    },
+    "3408": {
+      "head": "09c87f5e264e4c2196a28f172b654a3457799e3c",
+      "status": "historical_fixed_ledger_replay",
+      "scope": "#693 all 121 signed low root/carry tables joined to full #345 coordinate keys; not a new census.",
+      "source": {
+        "commit": "09c87f5e264e4c2196a28f172b654a3457799e3c",
+        "path": "analysis/research-index-693-priority-signed-pair-transfer/README.md",
+        "git_blob": "b58f8a7aaf2fe8cd9e59aac6701119e263d81c92",
+        "stage_as": "3408/README.md"
+      }
+    },
+    "3426": {
+      "head": "ec98405e849928ed43a7550ae9ee4decf4b9f7d7",
+      "status": "historical_transfer_plus_bounded_replay",
+      "scope": "#693 fixed q=4 all-root transport using 11 uniform-unit lines and inherited low-map/count premises.",
+      "source": {
+        "commit": "ec98405e849928ed43a7550ae9ee4decf4b9f7d7",
+        "path": "analysis/research-index-693-uniform-chart-transport/PROOF.md",
+        "git_blob": "fc70691fabd639f29697e372e5b05f119e5c717b",
+        "stage_as": "3426/PROOF.md"
+      }
+    },
+    "3431": {
+      "head": "5fd2c7b05522ab86e4afdfc5a9b9922fd124594b",
+      "status": "historical_bounded_replay",
+      "scope": "#356 q=163 fixed-wing depth-two release; #693 transfer recorded as inherited.",
+      "source": {
+        "commit": "5fd2c7b05522ab86e4afdfc5a9b9922fd124594b",
+        "path": "analysis/research-index-3426-356-wing-delta/AUDIT.md",
+        "git_blob": "26b22665b78077c750feddd7ce670b58ccf0501d",
+        "stage_as": "3431/AUDIT.md"
+      }
+    },
+    "3437": {
+      "head": "2a8ffee55ca64f9a26536c038b3a25d76b6b6d8a",
+      "status": "historical_bounded_replay",
+      "scope": "#770 two protected phases, 47 signed gates, eight uniform Gaussian norms; distinct +13 status.",
+      "source": {
+        "commit": "2a8ffee55ca64f9a26536c038b3a25d76b6b6d8a",
+        "path": "analysis/research-index-3431-pell29-delta/AUDIT.md",
+        "git_blob": "b013d9512144eba1943a9bd6f0f0e7c2e81d00e5",
+        "stage_as": "3437/AUDIT.md"
+      }
+    },
+    "3459": {
+      "head": "e2c04ef2cf67939d037408369eb0ba821568ae14",
+      "status": "historical_bounded_replay",
+      "scope": "#367 exact Haar projection at lcm(216,Q); Q=60,r=2 carry 53/800 plus physical 21/(400*N_2); no finite physical square-error proof.",
+      "source": {
+        "commit": "e2c04ef2cf67939d037408369eb0ba821568ae14",
+        "path": "analysis/research-index-367-conditional-haar-carry/AUDIT.md",
+        "git_blob": "dd2ac8d0264ea9f159edc17147bf51cad68e3b49",
+        "stage_as": "3459/AUDIT.md"
+      }
+    }
+  },
+  "source_heads": {
+    "195": "1bab811681ec2279aca78505611593deccd08411",
+    "205": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+    "208": "44bbb5b97bad5ff75649cb48895be9ed92d0f390",
+    "212": "6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60",
+    "236": "e86145c38e15e218f4f20aa3be94fd864e6367a2",
+    "238": "2fb236f820e5e9cea70e4fa71f9f661f1abf6f4a",
+    "322": "e63e042a7e1fc721ea8660c9e0d3a5daeedd48b4",
+    "323": "6558e876a6d3ea258d623357688dfecf2eb0de29",
+    "331": "2ee6df41e8c5c3a0a266b3557c4d94c7bc4a67e8",
+    "334": "0501271ca7850cfe242b17009257970d3ff1ec0e",
+    "337": "6cd215bcbef5734aa36963a896fc4017042560fb",
+    "340": "c4a05897e65ca419d8560a741aecc8001ee9c2b9",
+    "345": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+    "354": "519b3caee89cce43eab4feebffeccdcc75f5bcd3",
+    "357": "7614d43e483b732b31262726feb8f69b39131615",
+    "360": "d7a1466210eaf43da33272d3789c25fe0c2e765d",
+    "553": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+    "666": "661829a0ca8071185f6914f36d2856ba54cae45f",
+    "672": "77a3a3bde2f909e2848ca9bf598cd157a926f4f9",
+    "674": "b67945a80c5614770cea5b53084124e883a544c1",
+    "678": "04b01efe8ab8a6f492425bd8c0c4709f292e9dea",
+    "683": "348845a94197d42828ab5c91713f10947f3d2d1a",
+    "686": "4f3c4b59f0701c26c9d21ef93a6443c373bf71a2",
+    "736": "635ab49b1fdce9f64a2020a4ecaa85c707af7906",
+    "749": "b71615711242782f4b987dc31dbf36b6bd45b9be",
+    "756": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+    "764": "a0c63d024ca5f313fc2083fb0fe23157650f097f",
+    "829": "828ba33ae673639956040ec9e1e5cf28b2c1cc16",
+    "830": "d519abeb3faf8653d6f7fc16e91443c42c03ffd2",
+    "832": "548ca920b096546a5fb179868ccaf018c66f6074",
+    "3411": "1ea34d04ed8247b2bdab39a704e6b3024b0168e9",
+    "3421": "44429999186220fc7b837db4bc716f5b082fb73c"
+  },
+  "edges": [
+    {
+      "from": 356,
+      "to": 331,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 356,
+      "to": 354,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 331,
+      "to": 323,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 3349,
+      "to": 356,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3431,
+      "to": 356,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3481,
+      "to": 356,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3481,
+      "to": 331,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 3481,
+      "to": 3431,
+      "kind": "related"
+    },
+    {
+      "from": 367,
+      "to": 208,
+      "kind": "analytic_premise"
+    },
+    {
+      "from": 367,
+      "to": 212,
+      "kind": "analytic_premise"
+    },
+    {
+      "from": 367,
+      "to": 238,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 367,
+      "to": 340,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 367,
+      "to": 357,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 367,
+      "to": 360,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 3313,
+      "to": 367,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3376,
+      "to": 367,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3459,
+      "to": 208,
+      "kind": "analytic_premise"
+    },
+    {
+      "from": 3459,
+      "to": 212,
+      "kind": "analytic_premise"
+    },
+    {
+      "from": 3459,
+      "to": 367,
+      "kind": "audit_of"
+    },
+    {
+      "from": 693,
+      "to": 205,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 693,
+      "to": 345,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 345,
+      "to": 334,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 334,
+      "to": 322,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 3265,
+      "to": 693,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3265,
+      "to": 771,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3317,
+      "to": 693,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3379,
+      "to": 693,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3391,
+      "to": 693,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3408,
+      "to": 345,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 3426,
+      "to": 3408,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 3426,
+      "to": 334,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 3426,
+      "to": 693,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3482,
+      "to": 3426,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 3482,
+      "to": 3408,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 3482,
+      "to": 3421,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 3482,
+      "to": 693,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3482,
+      "to": 3411,
+      "kind": "negative_control_context"
+    },
+    {
+      "from": 3331,
+      "to": 765,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3322,
+      "to": 768,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3322,
+      "to": 774,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3478,
+      "to": 768,
+      "kind": "algebraic_premise"
+    },
+    {
+      "from": 3478,
+      "to": 774,
+      "kind": "algebraic_premise"
+    },
+    {
+      "from": 3478,
+      "to": 736,
+      "kind": "algebraic_premise"
+    },
+    {
+      "from": 3478,
+      "to": 773,
+      "kind": "negative_control_context"
+    },
+    {
+      "from": 774,
+      "to": 768,
+      "kind": "method"
+    },
+    {
+      "from": 774,
+      "to": 773,
+      "kind": "excluded_dependency"
+    },
+    {
+      "from": 770,
+      "to": 766,
+      "kind": "algebraic_premise"
+    },
+    {
+      "from": 772,
+      "to": 770,
+      "kind": "algebraic_premise"
+    },
+    {
+      "from": 772,
+      "to": 771,
+      "kind": "excluded_dependency"
+    },
+    {
+      "from": 3437,
+      "to": 770,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3384,
+      "to": 770,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3387,
+      "to": 770,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3470,
+      "to": 771,
+      "kind": "negative_control_context"
+    },
+    {
+      "from": 3470,
+      "to": 772,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3470,
+      "to": 3466,
+      "kind": "related"
+    },
+    {
+      "from": 3473,
+      "to": 770,
+      "kind": "algebraic_premise"
+    },
+    {
+      "from": 3473,
+      "to": 772,
+      "kind": "comparison"
+    },
+    {
+      "from": 3473,
+      "to": 832,
+      "kind": "algebraic_premise"
+    },
+    {
+      "from": 3473,
+      "to": 3384,
+      "kind": "negative_control_context"
+    },
+    {
+      "from": 3473,
+      "to": 3387,
+      "kind": "negative_control_context"
+    },
+    {
+      "from": 3476,
+      "to": 3473,
+      "kind": "screened_domain"
+    },
+    {
+      "from": 3476,
+      "to": 770,
+      "kind": "algebraic_premise"
+    },
+    {
+      "from": 3476,
+      "to": 829,
+      "kind": "algebraic_premise"
+    },
+    {
+      "from": 3476,
+      "to": 830,
+      "kind": "algebraic_premise"
+    },
+    {
+      "from": 767,
+      "to": 764,
+      "kind": "algebraic_premise"
+    },
+    {
+      "from": 3382,
+      "to": 767,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3382,
+      "to": 764,
+      "kind": "algebraic_premise"
+    },
+    {
+      "from": 769,
+      "to": 553,
+      "kind": "analytic_premise"
+    },
+    {
+      "from": 773,
+      "to": 553,
+      "kind": "analytic_premise"
+    },
+    {
+      "from": 773,
+      "to": 769,
+      "kind": "comparison"
+    },
+    {
+      "from": 3277,
+      "to": 767,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3277,
+      "to": 769,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3277,
+      "to": 773,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3486,
+      "to": 769,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 3486,
+      "to": 773,
+      "kind": "analytic_premise"
+    },
+    {
+      "from": 3490,
+      "to": 769,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 3490,
+      "to": 773,
+      "kind": "analytic_premise"
+    },
+    {
+      "from": 3490,
+      "to": 553,
+      "kind": "analytic_premise"
+    },
+    {
+      "from": 3490,
+      "to": 3486,
+      "kind": "related"
+    },
+    {
+      "from": 3493,
+      "to": 769,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 3493,
+      "to": 773,
+      "kind": "analytic_premise"
+    },
+    {
+      "from": 3493,
+      "to": 553,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 3493,
+      "to": 3486,
+      "kind": "related"
+    },
+    {
+      "from": 3493,
+      "to": 3490,
+      "kind": "related"
+    },
+    {
+      "from": 771,
+      "to": 756,
+      "kind": "runtime_premise"
+    },
+    {
+      "from": 771,
+      "to": 749,
+      "kind": "runtime_premise"
+    },
+    {
+      "from": 779,
+      "to": 771,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 3466,
+      "to": 771,
+      "kind": "audit_of"
+    },
+    {
+      "from": 3466,
+      "to": 779,
+      "kind": "comparison"
+    },
+    {
+      "from": 693,
+      "to": 236,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 693,
+      "to": 666,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 693,
+      "to": 672,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 693,
+      "to": 674,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 693,
+      "to": 678,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 693,
+      "to": 683,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 693,
+      "to": 686,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 340,
+      "to": 337,
+      "kind": "finite_premise"
+    },
+    {
+      "from": 212,
+      "to": 208,
+      "kind": "analytic_premise"
+    },
+    {
+      "from": 765,
+      "to": 736,
+      "kind": "algebraic_premise"
+    },
+    {
+      "from": 768,
+      "to": 736,
+      "kind": "algebraic_premise"
+    },
+    {
+      "from": 774,
+      "to": 736,
+      "kind": "algebraic_premise"
+    },
+    {
+      "from": 766,
+      "to": 195,
+      "kind": "algebraic_premise"
+    },
+    {
+      "from": 756,
+      "to": 749,
+      "kind": "runtime_premise"
+    },
+    {
+      "from": 749,
+      "to": 205,
+      "kind": "finite_premise"
+    }
+  ],
+  "guards": {
+    "limsup_pr367": {
+      "every_real_finite_onset": false,
+      "natural_density_limit": false
+    },
+    "cross_lane_dependencies_denied": [
+      [
+        772,
+        771
+      ],
+      [
+        774,
+        773
+      ]
+    ],
+    "pr771": {
+      "historical_depth14_full": true,
+      "pr779_full_depth15_independent": false,
+      "pr3466_checked_root_classes": 1
+    },
+    "pr3490": {
+      "aggregate_active_primes": [
+        7
+      ],
+      "ordered_label_limit": true
+    },
+    "pr3493": {
+      "aggregate_active_primes": [],
+      "tested_active_primes": [
+        7,
+        11
+      ],
+      "ordered_label_limit": false
+    },
+    "pr3478": {
+      "computed_native_mod103_digits": 0
+    },
+    "pr3482": {
+      "direct_chart_replays": 2,
+      "transported_charts": 121,
+      "full_parent_census_replayed": false
+    }
+  },
+  "runtime_pins": [
+    {
+      "commit": "bbaae6bf492f524cb6c687d3b21e324075b20e4e",
+      "path": "analysis/r12-native-index12-thin-fifteenth-extinction/fifteenth.py",
+      "git_blob": "16bbd654b52354a1600fbe2416f43f3733b88727",
+      "stage_as": "779/fifteenth.py"
+    },
+    {
+      "commit": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/fourteenth.py",
+      "git_blob": "6280e4daa91fff48fbbc2ad431ccbf89c4eeaa42",
+      "stage_as": "771/fourteenth.py"
+    },
+    {
+      "commit": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/verify_raw.py",
+      "git_blob": "086c33d77cb6bc95e077998b03a58fc27d1d7076",
+      "stage_as": "771/verify_raw.py"
+    },
+    {
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "path": "analysis/research-index/wave-53/inputs/771/rankzero_sixth.py",
+      "git_blob": "657adb3ce7cd789a41e1f42b08ad89c96b9cb801",
+      "stage_as": "787/rankzero_sixth.py"
+    },
+    {
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "path": "analysis/research-index/wave-53/inputs/771/twelfth.py",
+      "git_blob": "7f8f5747cb270c6bcbd64f706010236744e6b2cb",
+      "stage_as": "787/twelfth.py"
+    },
+    {
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "path": "analysis/research-index/wave-53/inputs/771/thirteenth.py",
+      "git_blob": "73f075b2d6a5a4140fd57f5d546f30cd480e8240",
+      "stage_as": "787/thirteenth.py"
+    },
+    {
+      "commit": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+      "path": "analysis/r12_index76_literal_first_failure/parent_ledger.txt",
+      "git_blob": "52fcfbed273e6c644e9a56e38ca04c03d4725c99",
+      "stage_as": "345/parent_ledger.txt"
+    },
+    {
+      "commit": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+      "path": "analysis/native-boolean-pair-sieve-pi-gap/README.md",
+      "git_blob": "079cabbcc4ced68809462225839fc6199dcd8245",
+      "stage_as": "553/README.md"
+    },
+    {
+      "commit": "44bbb5b97bad5ff75649cb48895be9ed92d0f390",
+      "path": "analysis/r10_actual_gaussian_growing_profile/README.md",
+      "git_blob": "17fbb2a48d6519c7d12ebed5b759e6cdceb55915",
+      "stage_as": "208/README.md"
+    },
+    {
+      "commit": "6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60",
+      "path": "analysis/r10_actual_sun_exception_density/README.md",
+      "git_blob": "fb33cf88510d34e332c9ef003e08c843a201f0c2",
+      "stage_as": "212/README.md"
+    }
+  ],
+  "stale_links": [
+    [
+      "#787 highest_pr_ref_observed=779",
+      "Historical snapshot field. Current #787 head was read separately; no update made."
+    ],
+    [
+      "#771/#779 p14.py/p15.py and .r12_eighth in prose",
+      "Actual public fourteenth.py and fifteenth.py. Preserve #3328's runtime order; assembled aliases are not origin pins."
+    ],
+    [
+      "#771 replay tier",
+      "Historical #787 full depth-14 pass and later Wave456 bounded reenactment are compatible; #779 producer report and independent raw controls stay distinct."
+    ],
+    [
+      "#3473 -> #3384/#3387",
+      "+4/+8 controls are context only, not +13 inputs."
+    ],
+    [
+      "#3493 -> #3490",
+      "Related; no two-prime ordered-label aggregate follows."
+    ],
+    [
+      "#367 finite carry",
+      "Haar projection plus finite target profile; no finite physical-count error bound."
+    ]
+  ],
+  "runtime_order_771": {
+    "historical_assembly": "analysis/research-index/wave-53/inputs/771",
+    "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+    "argv": [
+      "thirteenth.py",
+      "twelfth.py",
+      "rankzero_sixth.py",
+      "rankzero_seventh.py",
+      "eighth.py",
+      "ninth.py",
+      "tenth.py",
+      "eleventh.py",
+      "base205"
+    ],
+    "verified_origin_names": [
+      "fourteenth.py",
+      "fifteenth.py"
+    ]
+  },
+  "named_domains": {
+    "pr3490_Z_mod_5929": [
+      1,
+      2
+    ],
+    "pr3493_original_exponents": [
+      [
+        3,
+        19
+      ],
+      [
+        17,
+        21
+      ]
+    ],
+    "pr3473_veto_index": [
+      "145152484890",
+      "4596605276511"
+    ],
+    "pr3481_native_mod133": [
+      34,
+      109,
+      130
+    ],
+    "pr779_parent_j": [
+      0,
+      1,
+      6
+    ]
+  }
+}
