@@ -1,0 +1,50 @@
+{
+  "schema": "a303656.factored-floor-prefix-audit.v1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "pins": [
+    {
+      "pr": 773,
+      "commit": "b80801c9f122165053593eb5f2f473e73171d472",
+      "path": "analysis/r12-native-sieve-signed-endpoint-refund/README.md",
+      "blob": "c08ffa438140ae0d73b2e56bc9beaebdf7c69b04"
+    },
+    {
+      "pr": 736,
+      "commit": "635ab49b1fdce9f64a2020a4ecaa85c707af7906",
+      "path": "analysis/native-effective-tangent-map-marked-rational-gram/README.md",
+      "blob": "c202f6dff7c2e1d32050f6e4da15a4c28fa76940"
+    },
+    {
+      "pr": 768,
+      "commit": "6ba2498138db49cef716b33bf6accd800d060edc",
+      "path": "analysis/r12-marked-two-early-norms-ordinary-height/README.md",
+      "blob": "f3587731b9bf20e3e7e32b17a82922f6547a8c06"
+    },
+    {
+      "pr": 774,
+      "commit": "cc422d7177ff28206aba16b8946c4e8ad3fbbfa3",
+      "path": "analysis/r12-marked-primitive-triple-factor-window/README.md",
+      "blob": "46adbaa53c478362f280b486d876f8b87820ee2d"
+    }
+  ],
+  "edge": {
+    "proposed": "pr773 signed physical pair support -> pr774 marked integer factor window",
+    "actual": "No dependency found. The literal supports are disjoint, even before the unknown floor digits.",
+    "pr773_target_mod8": 4,
+    "pr774_target_mod8": 2,
+    "true_floor_endpoint": "pr768 to pr774 fixed original factor interface",
+    "previous_floor_bridge_manifest_sha256": "fd8ca543189d805b497e6d95af07083a5433d7e0687b8c1cf21db848b10eb66e"
+  },
+  "result": {
+    "candidate": "Take out the shared 3^K square, make the leading-radical binomial prefix termwise, and pay the omitted tail in absolute width. The rest of L0 may be known exactly.",
+    "first_retained_term_count_with_tail_below_one": "14498595864249038",
+    "prior_counts_raw_omission_larger_than": "104 times either native CRT period",
+    "reduced_radical_error_bound": "3^-1000000",
+    "bounded_fixture_quotient_mod_103": [
+      6,
+      10
+    ],
+    "unresolved": "Both native CRT quotient residue tests, and isolated integer norm existence in either fixed residual."
+  }
+}
