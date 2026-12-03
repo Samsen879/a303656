@@ -1,0 +1,147 @@
+A303656 Wave 467 — native index-76 priority audit
+
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Inherited theorem index #787 snapshot 92cbc829fb5eb88adaf74e267c6c582bba410749.
+This delta concerns the original four labels (1740,1722,1688,1362), twist one,
+the gauge x_0=1, and the zero-based mod-11 seed 76. All 32 variable coordinates
+and the 33 original equations are retained. Row numbers are zero-based.
+The whole-window density frontier is outside this certificate.
+
+Public provenance and cohort partition
+
+#693 at f563e903d1c083157a5ff3f94d906ce220a12cdf
+  analysis/r12-index76-complete-19487171-parent-audit/audit.py
+  Git blob 8c434e7b188358e981a81a14bfb50026aaaf22d8.
+  proof.md blob c865953ab2eb1c2b4d9f98cc16647fd79c722145.
+  The README alias audit76.py means the committed audit.py.
+#205 at 532e78ebfe69eb8cc8380ba815dd1624a3e21106 supplies the native
+  fifth census. #217 at 8efc05583b5128af699a9a5e2e4b63e417edf0ac supplies
+  analysis/r11_seventh_native_rankzero, the frozen input kit used by #693.
+#236, #666, #672, #674, #678, #683, #686 and the #345 plane complete the
+  latter layers. The literal fifth-positive key partition is 121 plane,
+  1 #236, 1,181 #666/#672, 19 #674, and 10 #678/#683/#686.
+  #666 j=0 is the same complete parent as #236. #666 j=8 belongs to the
+  #345 plane. The nine older #666 vetoes are already part of the 1,181.
+  These exact joins to the full fifth-layer receipt remain inherited.
+
+Pinned source map. Commit, Git blob and role/path:
+
+#236 e86145c38e15e218f4f20aa3be94fd864e6367a2  45b7515310282ed4a71cb00689670d2d075c0de9
+  analysis/r12_seventh_entire_parent_veto/audit_r12_parent.py
+#666 661829a0ca8071185f6914f36d2856ba54cae45f  8c83ce13a8b35386990ef435dce85c7e465d783d
+  analysis/r12-native-index76-eleven-parent-line/replay.py
+#672 77a3a3bde2f909e2848ca9bf598cd157a926f4f9  0816a960258a42f9d8963f73c07527190f54e556
+  analysis/r12-native-index76-complete-sixth-census/replay.py
+#674 b67945a80c5614770cea5b53084124e883a544c1  e39b699c3a16e72fb35a2e82f80cdb676167e507
+  analysis/r12-native-index76-seventh-29-parent-classification/replay.py
+#678 04b01efe8ab8a6f492425bd8c0c4709f292e9dea  b0fddac5f1bcae14d9ed74ffa37da1752ea92b26
+  analysis/r12-native-index76-eighth-ten-parent-classification/replay.py
+#683 348845a94197d42828ab5c91713f10947f3d2d1a  77c9f0afb52c5982601ebe81082eb96393b67f76
+  analysis/r12-index76-nine-layer-six-directions/replay.py
+#686 4f3c4b59f0701c26c9d21ef93a6443c373bf71a2  027b5be71f78498ed2366a2c0e0d7483763b7a71
+  analysis/r12-index76-ten-layer-full-ten-parent-veto/replay.py
+#345 ec9f9f22838c46022cca6ce7fab209d5952a445a
+  analysis/r12_index76_literal_first_failure/parent_ledger.txt
+  Git blob 52fcfbed273e6c644e9a56e38ca04c03d4725c99.
+  The 121 authenticated plane rows have counts 33,44,11,22,11
+  for first failure at powers 6,7,8,10,11. Their eleven q=4 parents
+  that reach 11^10 use #322 e63e042a7e1fc721ea8660c9e0d3a5daeedd48b4
+  and #334 0501271ca7850cfe242b17009257970d3ff1ec0e. Wave 456
+  checked the q=4, alpha=0 case. None of those eleven are in the
+  distinct #686 cohort audited here.
+#217 base/replay.py 4c57415427658f58be4efb616a771a3ba3ca55af,
+  sixth121.py d688269f0d8f7d6806c74eb3afaa5960020d36df,
+  seventh_rankzero.py 4de475369951765af090a5fb9275432faafd88bb,
+  frozen/ramified.py 02c01b7acf71a29916fcf21407b3e48e46b1e25f,
+  frozen/final_cpp_canonical.json bdabf88c71afebf15d5d1afe687163e7bb321a13.
+  The seed file stores the four labels reduced mod 11. The independent
+  original-equation evaluator uses the four full integer labels.
+
+Fresh third-layer calculation without the parent scan
+
+The independent replay evaluates the original convolution constraints
+over each literal modulus and uses its own mod-11 elimination. It finds
+25 pivot columns, leaving seven free digits on the mod-121 chart.
+The next obstruction is the left projection of F(x1+11*K*t)/11^2 mod 11.
+Since the original equations are polynomials over the local coefficient
+ring (the two scalar denominators are 11-units), the polynomial on this
+chart has degree at most two. Values at 0, the seven unit vectors, their
+doubles and their distinct pairwise sums determine all coefficients.
+The common translation kernel has dimension four and pivots (0,1,3)
+give a complementary grid. All 1,331 evaluations on this grid agree
+between the original residual and the extracted polynomial, and pass
+exactly when (3,-2,5,1,2,8,9).t=9 mod 11. It follows that exactly
+1,771,561 of the 19,487,171 mod-121 parents have third-layer lifts.
+This deduction uses 1,331 quotient values and the translation proof,
+with no enumeration over the 19 million original parent addresses.
+
+The actual positive t=(0,1,0,0,0,0,0) was lifted and checked in all 33
+original equations. The actual t=(0,1,0,7,0,0,0) would pass if the -2
+coefficient were changed to +2. Its augmented rank is 26 while the
+Jacobian rank is 25, so it has no mod-11^3 root. The exact eight-entry
+left residual is (8,3,7,0,0,0,0,3).
+
+Fresh bounded #686 replay and independent original-coordinate checks
+
+Executed the exact #686 source with the authenticated #683/#678
+dependencies and #217 input kit. The replay regenerated all 5,148
+weighted Newton nodes and all ten low-coordinate terminal certificates,
+matched the inherited ninth-layer section and witness digests, and
+returned N10=0. This is a bounded re-execution of the published kernel.
+The independent evaluator separately validates each original 33-row
+ninth-layer root, recomputes its full mod-121 parent from the affine
+chart, confirms the ten distinct keys are disjoint from the #345 plane,
+and finds rank 25 versus augmented rank 26 for every tenth-layer attempt.
+
+The special parent (3,4,7) has original row carries (0,10) on rows
+(30,31). The replay found a different ninth-layer root in each of
+the seven free seventh-digit directions from its published root.
+Here is the full scope of the new fibre check. Fix that original root
+x modulo 11^7 and consider y=x+11^7 d mod 11^9. The Jacobian mod 11
+forces the lower digit of d into its seven-dimensional kernel. For
+each of the seven kernel basis vectors the evaluator constructs a
+correction at 11^8, obtaining a lifted lower-digit generator. The
+seven independent kernel generators at 11^8 supply the upper digit
+choices. These generate every solution for d mod 11^2, giving precisely
+11^14 = 379749833583241 distinct ninth-layer roots in this fixed fibre.
+
+The derivative approximation is exact for these steps modulo
+11^10 because (11^7)^2 is already zero at that precision. Independent
+original evaluations on the 14 additive generators show that both
+tail carries are unchanged. The next-digit slope of row 31 vanishes
+in all 32 coordinates, so its carry 10 excludes every tenth-layer
+extension of the fibre, including any new top digit. Row 30 is zero
+throughout this fibre and alone would miss the obstruction. This
+independent fibre calculation does not enumerate the other ninth-layer
+roots in the parent. The full ten-parent conclusion at depth ten is
+credited to the bounded #686 kernel replay and its degree argument.
+
+Inherited conclusion and limits
+
+The historical first-failure counts at depths 3,4,5,6,7,8,9,10,11
+are 17,715,610 / 1,767,800 / 2,429 / 1,214 / 64 / 11 / 0 / 32 / 11.
+Only the third-layer split was independently recovered for the
+complete seed here. The prior cross-cohort merge to 1,332 exact keys
+and the other depths remain inherited, as do the other q=4 terminal
+branches. The #686 ten are among the 32 first failing at 11^10.
+The final eleven in #345 still have original roots at 11^10 and
+first fail at 11^11. No inference about other seed identities or
+an integer Gram is made. No A303656 pointwise or density credit is
+added. Priority records #356, #367 and #765 through #774 retain their
+separate scopes.
+
+The historic #693 digests are:
+  all first-failure bytes aa398a457fe0c9c50927529686c3bb921dc20559121c6001f38a67bc5eb81e60
+  late original parent keys 506a671b9a4aecd43682ef43c967d2e7ec0e71f920b7426a39660e8810b9d0af
+  chart plus all bytes 7a9e43c8ece873244277fcfd9cb119a2a6fe52cb8a229e25914cc9e52479e98e
+These three whole-ledger digests are pinned inherited receipts. The
+new replay regenerated the #686 record and witness digests
+f5c683e0e86a058018fc13b91ac4b49f24f8189e98816121b3fef9915e95936b and
+a47e63c6086a0fbdb43dc6779246ae4eed1113322e3a10ac610ca996cdae5eff.
+
+Run python3 -I -B A303656_Wave467_replay.py from scratch.
+The default reads the bounded terminal stdout and independently checks
+the actual coordinates and fibres. Add --fresh-kernel to regenerate the
+ten-parent stdout using the authenticated producer sources. Use --base
+for the frozen #217 directory and --plane for the exact #345 ledger
+when replaying away from this scratch directory. No remote writes.
