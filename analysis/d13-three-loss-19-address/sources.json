@@ -1,0 +1,83 @@
+{
+  "repository": "Samsen879/a303656",
+  "files": [
+    {
+      "local_path": "a303656-r7-02-three-loss-dyadic/replay.py",
+      "path": "analysis/d13-three-loss-dyadic-address/replay.py",
+      "commit": "b467e10a554ef34a5edb356af71d66cc4141d9fb",
+      "sha256": "2f9f4af04c6fbbb89d7d38470a2e33e60dc3f20768c8a806817e045af145d516"
+    },
+    {
+      "local_path": "a303656-r7-02-three-loss-dyadic/receipt.json",
+      "path": "analysis/d13-three-loss-dyadic-address/receipt.json",
+      "commit": "b467e10a554ef34a5edb356af71d66cc4141d9fb",
+      "sha256": "7a129955e08091a61cb64ccc559175f43e08a15a9897e57da5e496cbc13f001a"
+    },
+    {
+      "local_path": "a303656-r7-02-three-loss-compatibility/replay.py",
+      "path": "analysis/d13-three-loss-compatibility/replay.py",
+      "commit": "1d830b6e3a465e48a31ca501eefd60a1f7cf2659",
+      "sha256": "fd39aa5840e14f3a30ce6470a5385d32e67de57586756d6020ffd8778c786a0d"
+    },
+    {
+      "local_path": "a303656-r7-02-three-loss-compatibility/receipt.json",
+      "path": "analysis/d13-three-loss-compatibility/receipt.json",
+      "commit": "1d830b6e3a465e48a31ca501eefd60a1f7cf2659",
+      "sha256": "589816b036acf3555ac1f29f4294cc9e8ebda2eb4e2c316cf22b6822f5810cb5"
+    },
+    {
+      "local_path": "a303656-r7-02-phase-11305-signed-loss/receipt.json",
+      "path": "analysis/d13-phase-11305-signed-loss/receipt.json",
+      "commit": "df1215b1c801ea99c90993869759e8dfc6e9c8c8",
+      "sha256": "20b46e493dbfb85378a879624939e0fdbf6e52b9ec53710f8454a5a5b74ce6be"
+    },
+    {
+      "local_path": "a303656-r7-02-signed-retention-prime-cutoff/receipt.json",
+      "path": "analysis/d13-signed-retention-prime-cutoff/receipt.json",
+      "commit": "75576aba92b2df84aaddddbdee6887524b483d38",
+      "sha256": "357e17c80e1bdf5fa357a98e85e7d63b7f680457e67d794004c46d439e34c5d2"
+    },
+    {
+      "local_path": "a303656-r7-02-native-odd-local-obstruction/receipt.json",
+      "path": "analysis/r7-02-native-odd-local-obstruction/receipt.json",
+      "commit": "6f40823e2825a351fc315c12694af94c4d5cd5de",
+      "sha256": "00f8518196379b02a2b3b832b4c7b419701abc6cda20bc44ba37603a4fb91a3a"
+    },
+    {
+      "local_path": "a303656-r7-02-odd-index-bound/replay.py",
+      "path": "analysis/r7-02-synchronized-rational-span-odd-index/replay.py",
+      "commit": "086fe10c84594bcff53a1f1a035a562a93330561",
+      "sha256": "d009fcba599bd748ab4c8cc0b6049dabbdc29091159b8465253ad7744e454f53"
+    },
+    {
+      "local_path": "a303656-r7-02-odd-index-bound/receipt.json",
+      "path": "analysis/r7-02-synchronized-rational-span-odd-index/receipt.json",
+      "commit": "086fe10c84594bcff53a1f1a035a562a93330561",
+      "sha256": "7963c8beef278fb1f040aee28b3533063de1554bd54fbcbf92dcf2c2b7e1a220"
+    },
+    {
+      "local_path": "a303656-r7-02-synchronized-pr-candidate/replay.py",
+      "path": "analysis/r7-02-synchronized-integral-chamber/replay.py",
+      "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+      "sha256": "991efa114abb20eec8dad8ea90e275dce58f4db8f268ca9e5fbf39703cba071d"
+    },
+    {
+      "local_path": "a303656-r7-02-synchronized-pr-candidate/receipt.json",
+      "path": "analysis/r7-02-synchronized-integral-chamber/receipt.json",
+      "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+      "sha256": "25f3088f23ba18d56325787a67f86e05a612c2fade7d3eea547f6db933f6ca96"
+    },
+    {
+      "local_path": "a303656-r7-02-synchronized-pr-candidate/fixed_inputs/axes.json",
+      "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+      "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+      "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88"
+    },
+    {
+      "local_path": "a303656-r7-02-synchronized-pr-candidate/fixed_inputs/bridge_case.json",
+      "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+      "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+      "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6"
+    }
+  ]
+}
