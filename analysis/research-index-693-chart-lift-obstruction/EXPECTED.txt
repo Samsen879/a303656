@@ -1,0 +1,5 @@
+PASS row15 and 31-term row28 coefficient transport
+PASS row14 Delta=(1,7,10,7,5), slope=(8,2,2,4,9); M=0 obstruction
+PASS paired carry 7 on the full low tangent plane; native eta 3 -> 8
+PASS retaining later digits leaves rows14,15 each 8*11^9 modulo 11^10
+PASS fixed original-coordinate shift fails at first tangent digit; row3=9*11^5
