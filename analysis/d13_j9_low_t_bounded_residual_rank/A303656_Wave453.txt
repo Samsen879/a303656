@@ -116,7 +116,7 @@ Wave 452 checker SHA256
 af714d1a2051bb7937ba7e8ae5a81d607ee0ac5ae189c437d9b333ee2271c237
 Wave 451 checker SHA256
 2b3843ba501940f635985fe1e062ba69ba9084c27d1301c1b6bc7f95ec54d19f
-Pinned composition #3230 ed8eef6311fb0dd96f67b0a7529bdfee2fa3d63.
+Pinned composition #3230 ed8eef6311fb0dd96d3756247f3ff97250f2c59c.
 The composition helper is loaded for archive and stock data only.
 
 g++ -O3 -std=c++17 A303656_Wave453_floor.cpp -o A303656_Wave453_floor -lgmpxx -lgmp
