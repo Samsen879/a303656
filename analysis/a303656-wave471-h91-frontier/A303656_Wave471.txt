@@ -1,0 +1,172 @@
+A303656 Wave 471 — Original reciprocal H91 function-field frontier
+
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d
+Inherited theorem-index readback 92cbc829fb5eb88adaf74e267c6c582bba410749
+Historical #765–774 priority graph SHA-256
+0d6c8f97427726d190386e3d3b7b665a4b2f600933c9cad33fb44606d809c027
+
+The object is the frozen six-allocation H91 cofactor under T=aV+b/V with
+a,b nonzero in K=Q(sqrt(10)) and c=4ab rational. The norm is from L(V)
+to K(V), where L=K(sqrt(11)). The auxiliary trace field is H=Q(sqrt(-11)).
+The nine frozen positive identities, 47 negative gates and e=73 are
+inherited. The integer-witness problem and arbitrary integer cofactors
+remain separate. The priority audits #356/#367/#693 and #765–774 keep
+their existing status.
+
+Exact frontier
+
+#3289 2473a2b74f5e1ce2d9e670780334dbc284414298
+Exact A+ joint lift and mixed denominator screen.
+Earlier four genus-three covers plus two lift tests. For reduced q-denominator prime to 55, d=1, minus part even, and nontrivial plus part has only primes 1 mod 4.
+Scope. Necessary on the stated denominator subfamily. Genuine matched 31/89 local controls do not imply a rational lift.
+
+#3292 3fb7d8847b1515d6371ca21d152a8b21db22062e
+Rank two on the auxiliary genus-one curve.
+Exact rank two of Y^2=X(X^2-208725) over Q and odd index of the displayed generator subgroup. Two square tests retain the original coupling.
+Scope. Auxiliary rational points and local reduction fibres do not provide a frozen integer witness.
+
+#3297 5e9512502e1cf9706d9aa093a66a27d705ae5266
+Genus-five and genus-17 connected covers.
+First pullback genus five, full A+ genus seventeen. The 2-primary reduction sieve leaves 32/128 simultaneous states, 24 with integrality at 7,17,31.
+Scope. Finite necessary conditions on the same d and sign. Ordinary rational points are not counted by those local states.
+
+#3302 d4a9e3e0fed3d02cd6d31a2f9ac3b9d2d917a82d
+Biquadratic quotients and restriction-of-scalars Prym.
+Intermediate genera 9,9,5. The mixed genus-five quotient is a signed-doubling square pullback. Its Prym is a Weil restriction of the indicated elliptic factor over Q(sqrt(-11)).
+Scope. This identifies rank tasks but does not compute the ranks or give a point on an original lift.
+
+#3305 92758376a231039df86b5bd4af3385849494b4ec
+First number-field 2-isogeny descent.
+Exact rank one for d=1,11 over Q(sqrt(-11)); for d=10,110 the rigorous range is 1 to 3. Both companion images determined exactly.
+Scope. The complete finite local screen is an upper bound until a class is represented. These are number-field ranks, not integer witnesses.
+
+#3310 cd987520c364eaa27a96770858ce001745eb9ad7
+Second number-field Prym rank via Cassels-Tate.
+Nontrivial alternating pairing on the remaining quotient by torsion forces exact rank one for d=10,110, without a finiteness assumption on Sha.
+Scope. Applies to the exact Prym factor from the signed lift, not to the rational point set of the full cover by itself.
+
+#3315 817c61d07cfa3f583de903ae9aa98111e8bd7a7e
+No affine rational points on the four mixed quotients.
+All four mixed genus-five curves have exactly two rational points, both at infinity. Uses both exact ranks, valid reduction images and both formal logarithm lines.
+Scope. A statement on the actual rational mixed curves. Transfer to the original reciprocal trace requires the ordinary A+ map.
+
+#3321 821285987c931d2e518c64be4a7cbac23d8f7694
+Both original A signs removed and exact B norm criterion.
+A+ transfers to the finite mixed curves and is excluded; the original elliptic torsion translation exchanges A+ and A-, and B+ and B-. After sign normalization, B+/delta square with delta=11 or 110 is necessary and sufficient for the fixed reciprocal function-field norm.
+Scope. Conditional on the pinned no-affine-point theorem and original root-field normalization. The B square and integer specializations are separate.
+
+#3326 a989a31c0d83c74176eb3c14975e476901fae758
+Split-5 local classification for the exact B square equation.
+At both split places with one rational c: delta=11 permits integral classes 0 or 2 mod 5, or an even pole with leading unit 1 or 4; delta=110 requires odd pole depth and leading unit 2 or 3.
+Scope. Hensel proves sufficiency for the local equation at the two places. There is no global B, norm, or integer consequence from local solubility alone.
+
+#3330 651db035e06136ac4a80bd686e03343bfccd04d9
+Dyadic exclusion of delta=110 and surviving delta=11 pullback.
+The exact signed original delta=110 B branch is impossible at 2. Delta=11 permits exactly c=2 mod 4 locally at 2. The genus-one pullback w^2=3036m^4-6160m^2+3125 retains the rational square test (X+m)/22.
+Scope. This closes one global candidate via a local obstruction. The remaining branch still requires the original ordinary, sign and elliptic square-class scope, along with the square test. No global delta=11 or native integer witness is asserted.
+
+The graph contains 22 nodes, 39 typed edges and 56 immutable file pins.
+These cover proof, verifier, published receipt and manifest on each of
+the ten primary heads and proof and manifest on eight antecedents.
+For #3208 the proof entry is REPLAY.md. This wave recomputed the Git
+blob IDs and SHA-256s from read-back bytes and checked applicable
+manifest entries. An arrow points from a result to its source or a
+separately typed relation. The split-5 intersection is a companion
+restriction. The historical graph is linked by digest.
+
+Independent A-branch bridge
+
+The frozen A+ reductions through #3279, #3284 and #3289 are inherited.
+The arithmetic below verifies the last map in #3321, pinned at
+analysis/h91-original-reciprocal-norm-remaining-B/PROOF.md
+Git blob f9754dc23c563fc9327f68234b0909f7202de8f4
+SHA-256 8c2fe049d7ef5c0eb00fc551f9111c74c61a85583e3fe7be65e412fbbc608b56
+
+Let s^2=-11, k=3036, C=9487500, D(X)=X^2-6160X+C. The original
+elliptic curve is y^2=xD(x). The ordinary A+ lift gives X=r^2 with
+r=dq^2>0 and d in {1,10,11,110}. Let W^2=D(X), h=(W-r)/(X-k),
+e=h^2-1, M=h+re, R_e=1-44e and G=(X-k)e+2rh+89. Substituting
+W=r+h(X-k) gives three coefficientwise identities:
+
+    W^2-D(X) = (X-k)G
+    M^2-R_e^2-1100e^2 = eG
+    (X-3080-eps W)(h+eps)^2 - (eps M+R_e) = -eps(h+eps)G
+
+Here eps=+1 or -1. Since X is a rational square and k is
+nonsquare, G=0. Ordinary e!=0 ensures h+eps!=0. The original lift
+requires ell^2=L=abs(M) and L+R_e=2u_0^2 with eps=sgn(M).
+The second identity gives L+R_e>0, so z_0=u_0/(h+eps)!=0 and
+
+    2 z_0^2=X-3080-eps W,
+    d^2 q^4 z_0^2=z_0^4+3080z_0^2-275.
+
+In the mixed equation q=0 would require a rational root of a quadratic
+in z_0^2 with nonsquare discriminant C. If e=0, then h=+/-1 and G=0
+force r=89/2 in the positive-r branch, whose quotient by any permitted
+d has odd 89-valuation. The points over q=infinity use the inherited
+projective identification in #3315/#3321.
+
+For a finite mixed point, u=z_0+5s/z_0 has u^2=r^2-3080+10s.
+Let x_1=2d(u+r), y_1=2dq x_1. Then x_1!=0 and
+x_1^2+d^2(12320-40s)=4dr x_1, so the point lies on the exact
+number-field curve E_d with q=y_1/(2d x_1). This checks the
+orientation needed by #3315. The no-affine-point theorem and its
+rank and tangent inputs are inherited.
+
+On the original elliptic curve translation by T=(0,0) takes
+x'=C/x, y'=-Cy/x^2. With lambda=C/x^2, D(x')=lambda D(x) and
+D(x')-x'=lambda(D(x)-x), while x'^2-C-89y'=-lambda(x^2-C-89y).
+Consequently the original norm-root components
+
+    R=(x^2-C-89y)/(D(x)-x),  S=20y/D(x),  c=-RS/20
+
+both change sign, keeping c fixed. Both A traces exchange, as do
+both B traces. C=2500*3795 switches the required x-square classes
+(759 with 5, and 1 with 3795).
+
+In the descended norm equation (R+Ss)^2=c^2-alpha*c+1 where
+alpha=-178+40s, c=0 is outside ab!=0. At S^2=400 the coefficients
+force c=-4401/178. The original root field in #3258 uses square roots
+of 10,11,-11 and the radicals -176+40s,-180+40s of norms 48576 and
+50000. All are units at 89, giving an unramified place. The original
+u with u+1/u=alpha is a unit by its monic equation with unit constant
+term, so u-c has odd valuation -1 and fails the fibre square. The
+descended square does pass here. The exhaustion of exceptional norm
+data and the original conjugate-factor norm argument are inherited.
+
+Fresh adverse control
+
+Exact doubling of P=(3125,3125) gives 2P=(7921/4,-391689/8). The
+relaxed common quotient has r=89057759/1566756 and z_0=-4401/356.
+It satisfies the mixed-product identity with X=r^2, but r/d is
+nonsquare for every permitted d. The two genuine original elliptic
+lifts W=eps*(X-3080-2z_0^2) pass the half-sum product and fail the
+separate L-square test:
+  eps=+1   L=158778401/17833729
+  eps=-1   L=540427327559988734140001/12851670225038321217025
+The replay checks both torsion images and rejects flipping just one
+component of the norm root at the same c.
+
+Frontier
+
+The original A signs close using the verified mixed map and inherited
+no-affine theorem. The two B signs are equivalent. The original B
+square on the ordinary chart is a necessary and sufficient relative
+function-field norm test via the inherited root-field and factor
+argument. The local obstruction at 2 excludes the global delta=110
+candidate. Local sufficiency at 2 and at both places above 5 leaves
+the global delta=11 test open among these pins. A global conclusion
+still requires the original sign, ordinary locus, elliptic x-square
+class and nonzero rational square (X+m)/22 on the #3330 quartic.
+This wave leaves the ongoing global B work separate.
+
+Portable validation
+
+    sha256sum -c A303656_Wave471_SHA256SUMS.txt
+    python3 -I -B A303656_Wave471_verify.py | cmp A303656_Wave471_receipt.txt -
+
+The verifier uses Python standard library only. With --source-root
+PATH it also checks locally available bytes under PATH/<commit>/<path>.
+It does not run the producer scripts. The fresh arithmetic covers
+the stated bridge and adverse controls. Other theorem scopes are
+indexed from the pinned sources and their published receipts.
