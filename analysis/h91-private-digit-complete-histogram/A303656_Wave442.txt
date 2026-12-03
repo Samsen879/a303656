@@ -1,0 +1,108 @@
+A303656 independent theorem index | Wave 442
+#3192 H91 private digits and complete-period hit histogram
+
+Disposition
+Verified exact private-digit elimination at mixed positive odd caps
+on the complete CRT period, and exactly 32 supported hit patterns for
+the six frozen rows. The maximum is four simultaneous finite-cap hits.
+No clipped-window count, all-inert-prime density or new H91 norm
+witness follows.
+
+Immutable source map
+#3192 7105675dc25b0e9e5a4aaf3a650c84dd9380925a
+  analysis/h91-private-digit-complete-histogram
+  PROOF.md SHA256 a269382c21f94e930624f83cfd4854d6ae71aff9533b561efb19e189de29fd6b
+  h91_private_digits_hit_histogram.py SHA256
+  5955226c54e8aa62b018dfb5e75b0a3442a39d370e9d1327f3b0b834adc82042
+  ROOT_REPLAY.txt SHA256
+  19b724270c280f5d8bd2a0ba72e5a0ba2c82320fd9511f324a89fa623dddf500
+#3189 f1be285fa77c81c80b72655a0c58ee89ff3c87ee
+  Frozen incidence forest and exact per-row shell data.
+  h91_finite_crt_tree.py SHA256
+  8cf4db55e43d75b634630855c4d20b454ea3953d010da5a2af900138f9fd42eb
+Frozen Pell input h91_first_joint_odd_veto.py SHA256
+  d7a0c4783c59624f41eaf118a20f02a7b39c51389a949a92c0df725ba9f2754c
+Independent Wave 441 arithmetic helper SHA256
+  0f086bb28d03ecc68e301f40280bd433eea888107f9b22a2db7f00c61f4e5560
+The full local #3192 manifest and both pinned source transcripts were
+also verified, separately from the independent audit.
+
+Exactness at mixed caps
+For a prime p, find the largest A and second-largest B maximum read
+depths across distinct rows, counting ties and using B=0 when there is
+only one reader. Condition on the B low digits. If A>B then exactly one
+row reads above B. A term of its signed row with depth e needs the
+shared congruence at depth min(e,B). Once that test holds, it has
+p^(A-max(e,B)) private completions. This also handles e=0 with no
+restriction in this term, and A=B where there is no private block.
+Different rows' owned blocks are disjoint. Summation is distributive
+at fixed shared digits regardless of sign. Mixing caps changes the
+maxima but introduces no new probabilistic premise.
+
+The independent census uses a distinct conditional calculation:
+let S0 be the complete shared modulus and P_i the full private
+space for row i. For a term (c,a,m), test s=a modulo gcd(m,S0)
+and use weight c*P_i/(m/gcd(m,S0)). This reproduces the same CRT
+completion number prime by prime. Sum signed terms to obtain a pass
+count S_i, and use S_i for a pass and P_i-S_i for a hit. Weight
+shared cells by exact cardinality. The shared moduli are 10079 and
+197, both to depth one. This recomputes all 64 pattern masks, with
+precisely 32 positive. Native compression has 5 and 6 shared atoms
+and 15 signed terms. Those are state-entry counts.
+
+Why precisely 32 patterns at every positive finite odd cap
+Use u,v,w,a,b,c for the individual finite hit masses in row order
+10079,161263,1523,3547,13003,66587. The Pell lifts were reconstructed
+by the independent Wave 441 arithmetic. The two first-reader zero
+lifts 7390,1279 modulo 10079 are disjoint from the second reader's
+3013,5656. Hence intersection mass is g*v with g=2/5039,
+since the second-reader hit sees both original 5039 root classes
+and neither excluded zero lift. The four probabilities of the pair
+are 1-u-v+g*v, u-g*v, v-g*v, g*v. They are strictly positive:
+u>=g*(1-1/10079), u<g, and 0<v<2/10079. This works for independent
+odd caps on the two rows. The 1523 coordinate component has both
+positive pass and hit because 0<w<2/761.
+
+The actual tame reads at 197 in the last three rows are respectively
+{88,166}, {90,164}, {149}. The last row also reads 13, which
+does not create a new possible tame root. Thus at most one of
+these three rows can hit, every individual hit is positive, and
+1-a-b-c>0 from their tame-root mass bound. These are exactly four
+patterns in this component. The three components have disjoint CRT
+coordinates after this grouping, so the product 4*2*4 is exactly
+32, not merely an upper bound. At most 2+1+1=4 hits occur.
+The literal t=5827041445994061471712285 has valuation vector
+(1,1,1,1,0,0), independently verified.
+
+The complete densities multiply via the split components. With
+y=x-1 the hit-count polynomial is
+ (1+(u+v)*y+g*v*y^2)*(1+w*y)*(1+(a+b+c)*y).
+The checker compares all full histograms against the pinned transcript
+for caps (1,1,1,1,1,1), (3,3,3,3,3,3) and (1,3,1,3,1,3).
+It also uses an unseen mixed case (5,1,3,1,5,3) where 10079's
+owner genuinely has higher private digits than the second reader.
+The cap-one four-hit count is 319543634864615217001920.
+
+Failure controls
+Forgetting the native second reader at 10079 and independently
+averaging the linked rows substitutes u*v for g*v. At cap one
+this undercounts all-six passes by exactly
+5743251222436876067128637064/10079 on the original complete period.
+The bogus result is not even an integer count. A separate finite
+3-adic auxiliary control shows why a genuinely second read at
+depth two cannot be rounded down to one.
+
+In the original Pell progression, the two half-open integer windows
+[88,92) and [1465345582,1465345586) have the same shared trace,
+since their starting difference is 738*(197*10079). Yet at cap one
+their histograms (zero hits, one hit) are respectively (2,2) and
+(3,1). Specifically, the literal 3547 valuation at their first
+positions is 1 and 2. The second start was independently obtained
+by the 3547 Hensel-child CRT congruence while fixing both shared
+digits. The high private digits are not uniformly sampled by
+either clipped window, so complete-period weights cannot be
+used without a separate interval correction.
+
+Replay
+  python3 -I -B A303656_Wave442.py . PATH_TO_PINNED_A303656_Wave441.py
+The independent helper is available in #3189 at audited head c36d3817c6301b79673dc1ba02c0799021d21579.
