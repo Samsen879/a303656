@@ -1,0 +1,38 @@
+check_high_s.py: OK
+check_owner35.py: OK
+check_multiprime_allocation.py: OK
+check_p3_29triple.py: OK
+P3-29TRIPLE.receipt.json: OK
+check_p3_floor_transfer.py: OK
+P3-29TAG1-TAIL.receipt.json: OK
+check_p3_owner35_floor.py: OK
+check_p3_order17.py: OK
+check_p3_singleton33.py: OK
+P3-SINGLETON33.receipt.json: OK
+check_p3_pair33.py: OK
+P3-PAIR33.receipt.json: OK
+check_p3_triple33.py: OK
+P3-TRIPLE33.receipt.json: OK
+MixedThreshold.lean: OK
+check_p3_mixed_floor.py: OK
+P3-MIXED-FLOOR.receipt.json: OK
+JointLift.lean: OK
+lean-toolchain: OK
+check_p3_joint23.py: OK
+P3-JOINT23.md: OK
+P3-JOINT23.receipt.json: OK
+replay-p3-joint23.sh: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'MixedThreshold.product_mod' depends on axioms: [propext]
+'MixedThreshold.lower_of_table' depends on axioms: [propext]
+'MixedThreshold.reject_of_table' depends on axioms: [propext]
+'MixedThreshold.adversarial_labels' does not depend on any axioms
+'JointLift.first_residue' depends on axioms: [propext, Quot.sound]
+'JointLift.first_iff_nonempty' depends on axioms: [propext, Quot.sound]
+'JointLift.unique_in_short_window' depends on axioms: [propext, Quot.sound]
+'JointLift.project' depends on axioms: [propext]
+'JointLift.lower_joint' depends on axioms: [propext]
+'JointLift.owner30_split_control' depends on axioms: [propext, Quot.sound]
+'JointLift.native_signed_lift' depends on axioms: [propext, Quot.sound]
+'JointLift.native_upper23_control' does not depend on any axioms
+The same-factor joint residue table and conditional signed lifts replayed exactly.
