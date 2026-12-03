@@ -1,0 +1,19 @@
+# H91: signed relative-order rays separate first-lift digits
+
+Use the pinned native \(Y=\gamma^{2(A+Bu)}\), \(F(Y)=10000Y^2W\) and \(Q=1621C^2\) of [#3348](https://github.com/Samsen879/a303656/pull/3348). This complements the single-root tools [#3359](https://github.com/Samsen879/a303656/pull/3359), [#3363](https://github.com/Samsen879/a303656/pull/3363).
+
+**Relative first-lift lemma.** At a good original Pell prime, take two reached Hensel roots \(y_1,y_2\) with different reciprocal traces. Set \(Y_i/y_i=1+pe_i\bmod p^2\); nonzero \(e_i\) is equivalent to raw valuation one of \(W_i\). Put \(\xi=y_1/y_2,\eta=y_1y_2\) and \(x=\xi+\xi^{-1}\). The other companion trace is \(49284-x\); their sum is the product of the original reciprocal traces, and their product is the sum of their squares minus four, so both solve \(H(X)=X^2-49284X+28164\).
+
+Choose a signed relation \(\bar\xi^a=\bar\eta^b=\omega\ne\pm1\). Such a relation exists when the two residue orders share a divisor greater than two: the original torus is cyclic, and the two cyclic subgroups intersect in the corresponding subgroup. Write \(L_{a,b}=(D_a(x)-D_b(49284-x))/p\bmod p\) and \(R_{a,b}=((Y_1/Y_2)^a/(Y_1Y_2)^b-1)/p\bmod p\). Using the unit skew factor of the trace at \(\omega\), exact first-order expansion gives
+\[
+L_{a,b}/(\omega-\omega^{-1})=R_{a,b}-(a-b)e_1+(a+b)e_2.
+\]
+This applies over the split scalar ring or the nonsplit unramified quadratic ring. The first expansion is multiplicative, and the trace difference divided by the common residue ratio has coefficient \(\omega-\omega^{-1}\), so the formula retains the orientation even when this is an anti-invariant element.
+
+At a genuine Pell–Wieferich prime, every integral power of \(\gamma\) that reduces to 1 is 1 modulo \(p^2\). Then \(R_{a,b}=0\). The residue orders are coprime to \(p\), so CRT changes \(a,b\) to keep the signed relation while setting \(b=1\) and \(a=\pm1\bmod p\); the two resulting equations isolate \(2e_2\) and \(2e_1\). At first adjustable depth two outside \(Q\) either nonzero isolated digit is a genuine intrinsic odd mark. A zero digit does not settle deeper odd layers at higher first adjustable depth.
+
+**Fixed ray obstruction.** The exact integer \(\operatorname{Res}_X(H(X),D_a(X)-D_b(49284-X))\) is nonzero for positive fixed \(a,b\), since one real root of \(H\) lies in \((0,1)\), where positive Dickson iterates lie in \([-2,2]\), and the other lies above 2. A reached pair on the ray forces divisibility by \(p\); if the resultant has valuation exactly one then the matched spectral numerator has valuation exactly one. Thus any genuine depth-two Wieferich row on that ray supplies at least one mark under the stated original reach and denominator conditions. This does not produce such a prime.
+
+At 25799 the literal root pair from labels 103 and 5596 has both companion orders 12899 and relation \(\bar\xi^{2294}=\bar\eta\). The product of the two Hensel-root evaluations certifies the fixed-ray resultant modulo \(p^2\). The replay checks both signed isolating exponents, physical corrections, and two independent native sum-versus-quotient depth controls. Its scalar projection may negate individual orientation digits relative to the opposite projection but the signed identity remains exact. The original step has depth one; all these are controls, not intrinsic marks. At 10531 the companion product is 1 at reduction, outside the relative-order hypothesis. The replay instead detects the exact nonsplit inverse relation through \(p^2\), explains equal first digits via \(J(X)=X^2+356X+49284\), and shows that merely retaining the inverse relation modulo \(p\) does not fix the other first lift. The original integer norm remains unresolved.
+
+Run `python3 -I -B verify.py "$PINNED_NATIVE_SOURCE"` with the hash-pinned `h91_first_joint_odd_veto.py` from [#3208](https://github.com/Samsen879/a303656/pull/3208); stdout matches `EXPECTED.txt`.
