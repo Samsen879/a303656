@@ -1,0 +1,41 @@
+check_high_s.py: OK
+check_owner35.py: OK
+check_multiprime_allocation.py: OK
+MULTIPRIME.receipt.json: OK
+check_p3_29triple.py: OK
+P3-29TRIPLE.receipt.json: OK
+check_p3_floor_transfer.py: OK
+P3-29TAG1-TAIL.receipt.json: OK
+check_p3_owner35_floor.py: OK
+P3-OWNER35-FLOOR.receipt.json: OK
+check_p3_order17.py: OK
+P3-ORDER17.receipt.json: OK
+SingletonMask.lean: OK
+check_p3_singleton33.py: OK
+P3-SINGLETON33.receipt.json: OK
+PairThreshold.lean: OK
+NativePairData.lean: OK
+NativePairChecks.lean: OK
+lean-toolchain: OK
+check_p3_pair33.py: OK
+P3-PAIR33.md: OK
+P3-PAIR33.receipt.json: OK
+replay-p3-pair33.sh: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'SingletonMask.singleton_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonMask.lower_from_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonMask.singleton_height' depends on axioms: [propext]
+'SingletonMask.stock_reject_mod' depends on axioms: [propext, Quot.sound]
+'SingletonMask.native_mask1' depends on axioms: [propext, Quot.sound]
+'SingletonMask.native_mask3' depends on axioms: [propext, Quot.sound]
+'SingletonMask.native_from_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairThreshold.pair_from_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairThreshold.pair_height' depends on axioms: [propext]
+'PairThreshold.floor_from_cover' depends on axioms: [propext, Quot.sound]
+'PairThreshold.reject_by_thresholds' depends on axioms: [propext]
+'PairThreshold.spare_pair' depends on axioms: [propext, Quot.sound]
+'NativePairChecks.cap1_barriers' depends on axioms: [propext, Quot.sound]
+'NativePairChecks.cap3_barriers' depends on axioms: [propext, Quot.sound]
+'NativePairChecks.reject_cap1' depends on axioms: [propext, Quot.sound]
+'NativePairChecks.reject_cap3' depends on axioms: [propext, Quot.sound]
+The paired owner-33 thresholds and stock product replayed exactly.
