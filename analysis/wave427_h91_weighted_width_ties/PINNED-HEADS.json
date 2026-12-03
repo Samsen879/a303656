@@ -1,0 +1,29 @@
+{
+  "repository": "Samsen879/a303656",
+  "pr": 3131,
+  "head": "b7a1d332fe2428778cfe2a72fe3f07d597cee7d7",
+  "directory": "analysis/h91_width_lcm_weighted_optimum",
+  "blobs": {
+    "PROOF.md": "2e9c4d2cf7ea29c7fd186ee50f572e0f38c130b0",
+    "ROOT_REPLAY.txt": "fdc4355cae3d3ca9b5af49ecfa7ca8bfffd7bdd2",
+    "SHA256SUMS.txt": "1d96cb6a2ffc9dad19948430b8eaeade408f68d0",
+    "h91_compressed_odd_shell_union.py": "050035a8a50b0e43642b89ac410d5481a6dd4872",
+    "h91_width_lcm_optimum.py": "0ab35aeea914f05ce6ae570820ed8705258e0d52"
+  },
+  "dependencies": {
+    "1434": {
+      "head": "66300dd3286810e938bd60a940e7662cab56aa15"
+    },
+    "3107": {
+      "head": "5a2240b05400a9b49d0b37207cde79d550804f46",
+      "shared_engine_blob": "050035a8a50b0e43642b89ac410d5481a6dd4872"
+    },
+    "3126": {
+      "head": "9153c89373a5b994d14b859473044cc0e764701c"
+    },
+    "roots": {
+      "wave416_sha256": "f78f25c309b4d17614b5ced3cd2668c616f6fe2cc1e3ea4e1ac137dc679d626c",
+      "wave420_sha256": "863baffdb340304351aae7fcf2fc50a9c9cbbb169cad5e417464ea62500ac990"
+    }
+  }
+}
