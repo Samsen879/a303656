@@ -1,0 +1,13 @@
+published pinned blobs 9a05d4e98b4994b7d2ff48e85abf04fabc7c8c43 32 flat parts 10 canonical 72f3c5ba25bc20e647b631e748e1f34f3cde97571e1f99e4fecb3facb522acfc
+exact original scope transitions 74->54->53->50->38; closures (633313, 17) [(1260097, 1), (1260097, 17), (1268081, 17)]
+ordered ledger 74 54 50 38 10 8 remaining [(289, 1), (769, 1), (97, 1), (97, 17), (193, 1), (17, 1), (17, 17), (1, 1)] 90aa08e7a11caad8445b48b5663e1309d59ca14fa022b2d20ad6547caddf0c6f
+historical ordered 8->6->4 [(193, 1), (17, 1), (17, 17), (1, 1)] 91be0f154423e4e5078873466ee92bcf180169632667d0032640d229a27870ad
+fixed ordered frontier 6->4->2 [(17, 17), (1, 1)] 300c1753a58602e4b5f4aadd706f15c7f8c4fe7bc3585e96bc5f026a69ed1939
+same original key set 50->38 and continued ordered digest 300c1753a58602e4b5f4aadd706f15c7f8c4fe7bc3585e96bc5f026a69ed1939 2->0
+native depth one 20 8053430344943700739099589185 literal mod4913 (4395, 4046) normalized (9, 14) wrong (9, 0)
+new unit mod239 (Fraction(52, 239), 239) constants (185, 134, 207, 130) scope only (1,1)
+16 exact chunk geometry/base tallies {'base': 31826154982, 'group': 2066951276, 'terminal': 37849} 4 published short controls PASS
+last short tail native 286 139789486148904888235183136353 139852715053901889716876215201 5263314489355 109 fresh positive control 240013079636128 240013129636128 807 48 [25000000] mod239 positive [25000000]
+sealed-index exact scalar plus products [17, 17] 6327 6327 unit group gcd 1
+sealed-index exact scalar plus products [1, 1] 37849 8245 unit group gcd 1
+combined receipt byte-for-byte 72f3c5ba25bc20e647b631e748e1f34f3cde97571e1f99e4fecb3facb522acfc two true projections [{'key': [17, 17], 'sha256': 'ce993d4314a697f58f2c725ebe7c37a06113cceb226b032ecfd0120b5a8c7040'}, {'key': [1, 1], 'sha256': '0f6736ba5a684f15b8ac690fc031e0bf3db53038a989ee563cfdbcfa0d064a7d'}]
