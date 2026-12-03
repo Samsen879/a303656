@@ -1,0 +1,14 @@
+native seed slice, phase, survivors, kappa: 11 (0, 5) 1341 2
+single / bucket / full inverse refund ticks: 2404036 2813928 2834935
+same native split reads and multipliers: (19, 1, 0) 0 2/3 1
+head ceiling, seed multiplicity and remainder: 224201493278458 695533608 452050830
+direct guards 74 retained depths (31, 17) log slack floor 33973761056191003785 AP spare bits 2305843009213453508 inflation ceiling x10^12 7576148225
+literal onset exponent lengths 74 11798746824391779515551 8053897669501676437668 tail ceiling x10^24 29145684
+direct guards 73 retained depths (30, 17) log slack floor 17002505864501062459 AP spare bits 1152921504606606532 inflation ceiling x10^12 7682720071
+literal onset exponent lengths 73 5899373412195889757775 4026948834750838218834 tail ceiling x10^24 49970590
+two shifted endpoints and unchanged integer denominator, including duplicate 28
+both original ledgers, s 74 row ceilings [3690276, 4063535, 1, 56969, 37565, 10029682, 1] one payment 17878026 two reserves 2 strict numerator 224201511156486 old 224201602884436 split constant 220929/40000 absolute floor 1664/1988361
+both original ledgers, s 73 row ceilings [3690276, 6892183, 1, 112380, 73122, 14694097, 1] one payment 25462056 two reserves 2 strict numerator 224201518740516 old 224201610468466 split constant 5485329/1000000 absolute floor 41600/49367961
+guard-only checks below 73: every row s=57..72 passes
+first published-domain miss at s=56: Z 18014398509481984 scaled log Z 37429947750237046 37429947750237047 H3 134212225 scaled log H3 18714932873732953 18714932873732954
+prior W292 s=77 payment target and inherited payments at s=70,69: 99454298 84953488 131245722

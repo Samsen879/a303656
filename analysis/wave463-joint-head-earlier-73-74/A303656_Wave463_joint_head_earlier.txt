@@ -1,0 +1,181 @@
+A303656 Wave 463 — exact s=74 and s=73 joint-head windows
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Index evidence read at #787 92cbc829fb5eb88adaf74e267c6c582bba410749.
+Uses the Wave 461 proof of the conditional-head transfer and the
+Wave 462 exact-onset guards. The two new rows are separate from
+root's Wave 462 packaging.
+
+Exact every-real-window claims
+
+Let E be the positive integers without a representation
+a^2+b^2+3^c+5^d with nonnegative integral a,b,c,d. For every real
+X>=2^(2^s), the fraction of E in (X,2X] relative to the literal
+N_X=floor(2X)-floor(X) is strictly below the following numerator
+over 10^18.
+
+s    one payment    reserves     old W292 numerator   joint-head numerator
+74     17878026         2        224201602884436       224201511156486
+73     25462056         2        224201610468466       224201518740516
+
+These are 224.201511156486 ppm and 224.201518740516 ppm,
+respectively. Each improves its own pinned W292 row by exactly
+91,727,950 probability ticks. Both originally directed scalers
+agree with and without the joint head at both points. The
+former stronger s=76 and s=75 Wave 462 rows retain their
+own onsets. #3286's 224.201501004809 ppm from s=77 is still the
+tightest verified cap of these finite rows. The separate #2060
+strict limsup 224.201493278458 ppm specifies no finite onset.
+
+Fixed profiles, chooser, and thresholds
+
+Each row retains the original W292 modulus Q=lcm(q_Z,L_3(H3),L_5(H5))
+and its signed inert Q_I=216*prod(p|Q, p>=7, p=3 mod4).
+The tuples and exact retained marked depths are:
+
+s     Z                        H3            H5           v_5(Q) v_17(Q)
+74    4722366482869645213696   68719476736   20615790724    31      17
+73    2361183241434822606848   48591589225   14577423169    30      17
+
+Both q_Z contain every integer through 40000. Hence the same
+mod-216 selector, the five native seed primes 7,19,31,11,71, and
+all 1913 original low inert primes from 7 through 35801 are
+present in Q_I. The seven continuation rows used in the #2060
+head are contained in that same history. The CRT average has
+the same 695,533,608 seed-address multiplicity with the same
+first-max rule. The single native control again obtains
+(slice,phase,k,kappa)=(11,(0,5),1341,2) and all three joint
+refund diagnostics. Actual terminal inert sets can differ by
+row. The inherited conditional continuation moment inequality
+holds for each finite terminal set containing the fixed low
+history. In those hypotheses the only term replaced is the
+unweighted mean of Q0(S_Y). Wave 461 derives its exact reduction
+from the joint reciprocal moment proof, using the same physical
+seed and continuation law.
+
+At both new points the raw 2-depth is at least v_2(q_Z)=s-2.
+The existing mod-64 profile therefore marginalizes all higher
+dyadic lifts. The 5- and 17-primary retained depths in the table
+are exact. At the first omitted power the 3-order is (p-1)p^e,
+and at 17 the 5-order is the same. Exact modular order tests
+check the full order against each prime divisor of its group
+size. Those orders exceed both applicable reservoirs. At 5
+the base-5 reservoir adds no such power. The weighted AP
+period still divides 680m_0 and the augmented signed modulus
+8*5*17*Q_I divides Q.
+
+Conditioned on the full old history, write
+B(s_Y)=A*s_Y+beta for s_Y=S_Y and Q0=1-s_Y/B(s_Y).
+The terminal S_A has conditional mean s_Y and second moment
+at most s_Y*B(s_Y). Keeping the original
+T=max(t,lambda*kappa*B(s_Y)), z=T/(lambda*kappa),
+g=(1-S_A/z)_+, gives the two-branch upper bound
+
+    E(g^2 | old history)
+    <= Q0 + (s_Y/B(s_Y)) (1-B(s_Y)/z)_+^2.
+
+The new #2060 refund reduces the average of Q0 before padding
+it with the original floor penalty. The bucket refinement is
+used only for that average. The scalar T, raw marked weight
+(a*b5*b17)^2 and signed a*b5*b17*g depend on exactly their
+original inputs. At s=74 cstar=220929/40000 and t=1664/1988361.
+At s=73 cstar=5485329/1000000 and t=41600/49367961.
+The checker verifies each original t=(8/225)*(13/100)/cstar
+and exact equality of both cstar and t before and after the
+joint-head transfer. No scalar subtraction is used as a test
+of eligibility.
+
+Each row's raw omitted towers, signed floor and band terms
+are still paid. The direct rational ninth-root recomputation
+gives the original complete-tail ceilings 29145684/10^24
+at s=74 and 49970590/10^24 at s=73.
+
+Both physical endpoint reserves
+
+The tests verify C0/2-1.001Z-K-230log2>0 at each left endpoint,
+where C0=(693147/10^6)*2^s and K=.334H3^2+.49H5^2.
+The strict lower slack floors are 33973761056191003785 (74)
+and 17002505864501062459 (73). The Euler inflation at each row
+is below .01. The separate weighted AP reserve
+2^(s-13)>4*60011+400 holds with spare bits 2305843009213453508
+and 1152921504606606532. The actual bit length of 2*680*m_0
+is 25820. The directed onset label lengths (L3,L5) are:
+74 (11798746824391779515551,8053897669501676437668)
+73 (5899373412195889757775,4026948834750838218834).
+Both prefix-length and frozen signed transient inequalities pass.
+
+For every real X in the respective half-line the same literal
+label multiset is used at both endpoints, with both shift-28
+labels retained. For each integer shift sigma evaluate
+X-sigma and 2X-sigma. Their continuous distance is X and their
+integer count is exactly floor(2X)-floor(X). All labels are
+at most X^(.99)/2<=X/2, within the inherited AP and lattice
+domains. Writing X=m+tau gives N_X=m+floor(2tau) and
+|N_X-X|<=1/2. The exact quarter and half controls confirm
+both floor locations. The lattice guard gives Q/sqrt(X)<2^-230
+at the left endpoint and throughout either half-line. The
+periodic head residue error is bounded by Q/N_X<2^-220.
+Together with the exact N_X conversion, these fit the same
+f=1+10^-18 and two separate ticks. All W292 raw/error
+majorants retain their half-line monotonic domain and all
+signed bands retain their inherited frozen endpoint bounds.
+
+The individually rounded row ceilings are
+74 [3690276,4063535,1,56969,37565,10029682,1]
+73 [3690276,6892183,1,112380,73122,14694097,1].
+Both methods use one ceiling of the unrounded sum. The exact
+rational adjacent-pooling ledger agreed before and after the
+head replacement.
+
+First domain miss and separate numerical comparator
+
+Guard-only checks pass each authenticated W292 row s=57,...,72.
+These use the same direct native low-history, modulus, reserve,
+literal exponent-length, and paid-tail input guards. They are
+not additional directed scalar replays or new published caps.
+At s=56 the original parameter recipe has Z=2^54 below the
+W292 certified lower domain 2^55. The direct intervals are
+
+  37.429947750237046 < log Z < 37.429947750237047 < 38,
+  18.714932873732953 < log H3 < 18.714932873732954 < 19
+  (H3=134212225).
+
+The original explicit proof uses log Z>38 in its unmarked
+Abel payment and log a>19 from a>H3 in its cofactor-clock
+reciprocal-log correction. The numerical estimate
+(2.51/log(H3+1))>.133 exhibits why the lower order guard alone
+cannot justify its prior .133 coordinate bound at this row.
+This is the first failure of the published tail proof domain.
+It leaves the effective head transfer and alternative tail
+proofs at smaller parameters separate.
+
+A different question is the payment budget 99,454,298 ticks
+for beating the former W292 s=77 cap. On the authenticated old
+W292 receipts, s=70 has 84,953,488 ticks and s=69 has
+131,245,722. The latter misses that budget, despite eligibility
+for the original proof. This boundary is an arithmetic readback
+of the old ledger, with no new lower-onset scalar replay here.
+
+Immutable inputs and replay
+
+#3286 0589bedbea4f136589ead325322b30aaa39a92a6
+https://github.com/Samsen879/a303656/tree/0589bedbea4f136589ead325322b30aaa39a92a6/analysis/wave461-s77-joint-head-explicit-improvement
+Wave 461 proof blob 5fda95924282ad002080e5eeb0b58754f2cef916,
+replay blob 2fb455b01013e215767f7012b4d41fc76e1451da.
+The local Wave 461 replay matches the published manifest's
+63b805e31b18014465d7efd0281799b9f8b471ca603cb18689d3ab60c3042ab3.
+Wave 462 replay SHA-256
+335e43bd96ae1a85ce74fe7aff189313437df343c5e3ca525ee398bb840c2695.
+#2060 33075aeebf44e6392d59cb35d9ada86ae17f3936;
+#2064 a3464d3b0aeba194e59793c527b5a77b158a5b73;
+#2384 75c52451f57643be7a2be85b3c7004308b422262.
+#787 Wave 292 exact source:
+https://github.com/Samsen879/a303656/tree/92cbc829fb5eb88adaf74e267c6c582bba410749/analysis/research-index/wave-292
+window_family.py blob 40ebd2a7b9816d9033bc153b9f018490ed221a46.
+receipts/windows.txt blob a2b5923c88ab5ec236b7718f86e9b1d051809ff7.
+Both original directed scalers remain byte-pinned by that wrapper.
+
+From the scratch root, run
+    python3 -I -B A303656_Wave463_joint_head_earlier.py
+Optional --scores authenticates the local #2060 base-slice JSON.
+No GitHub writes. Other earlier onsets and the pointwise conjecture
+retain their respective proof status.
