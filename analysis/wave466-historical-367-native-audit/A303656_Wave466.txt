@@ -1,0 +1,140 @@
+A303656 Wave 466 — exact #367 priority chain
+
+Base main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Historical #787 index snapshot 92cbc829fb5eb88adaf74e267c6c582bba410749.
+Wave 465 effective frontier remains the numerical comparison snapshot.
+The audit over the original #367 chain here is separate from the prior #356
+conditional-stripe check. No GitHub writes.
+
+Pins and material obligations
+
+#238 2fb236f820e5e9cea70e4fa71f9f661f1abf6f4a supplies the first-max native
+five-row chooser. #337 6cd215bcbef5734aa36963a896fc4017042560fb supplies
+the shared-clock subset expansion. #340 c4a05897e65ca419d8560a741aecc8001ee9c2b9 supplies the
+capacity-filled upper bound for the exact five-row conditional variance.
+#357 7614d43e483b732b31262726feb8f69b39131615 adds the weighted orthogonal separator estimate.
+#360 d7a1466210eaf43da33272d3789c25fe0c2e765d proves multiplicity-preserving selector and
+singleton orbit compression. #367 71d8af2349acfc9cd77a1e15d98aafa6a711441b uses the tighter
+of the two variance bounds seed by seed with the same inverse budget.
+#208 44bbb5b97bad5ff75649cb48895be9ed92d0f390 and #212 6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60 supply
+actual Gaussian-profile and fixed-slice asymptotic transfer. They
+remain inherited analytical inputs to this audit.
+
+The original target rows are (7,19,31,11,71). Select the first maximizing
+eligible phase on the true 315 by 5 grid. For every retained (u,v) append
+the seven addresses (u,v+5j), j=0..6. Each appended address supplies all
+five labels, in row order (43,127,211,631,883). The experiment averages over
+independent target coordinates only. For a pair of labels at prime p,
+their joint survival normalized by ((p-1)/p)^2 is
+p*(p-2+1_{labels equal})/(p-1)^2. Multiplying these target averages and
+expanding gives 32 projection collisions. At each projection, capping
+individual bins by their actual unconditional capacity and filling the
+largest bins first gives a genuine majorization upper bound. The same
+post-selection lattice law enters the weighted certificate.
+
+On each shared h=u mod 21, coarse cells are u mod 63 and fine cells are
+(u mod 105,v mod 5). The block is a 3 by 25 CRT rectangle, so conditional
+expectations commute and multiply to the common projection. On the
+centered mass d, the three orthogonal components are Q_C, Q_F and Q_H.
+For positive w_i the squared norm of the map taking these components to
+their combined target vector is bounded using the target matrix
+sum_i Lambda^t Q_i Lambda / w_i. This follows by composing the map
+from (sqrt(w_i) Q_i d)_i to the targets with its adjoint. Symmetry gives
+the absolute-row-sum bound used for the weights (1,2,4). The phases and
+actual shared separator counts are necessary for the linear terms and the
+energy allocation. The 211 and 631 multipliers permute target labels and
+preserve h, giving the exact five-state orbits.
+
+For a normalized live block mass R of mean one and R>=ell>0, the
+identity 1/R=1-(R-1)+(R-1)^2/R gives E[1/R]<=1+V/ell.
+Both certified V refer to this same R and ell. #367 applies the
+pointwise minimum, paying the five old inverse factors once in K5.
+For one rounded linear component 2*Top-Mean, rounding every matrix
+entry downward by at most 1/A changes Top and Mean separately by
+amounts in [0,1/A], since each normalized mass sums to one. This gives
+the true interval [rounded-1/A, rounded+2/A]. The audit regenerates
+all three actual grid choices, each linear bracket and the final
+fixed-point score. It does not repeat the 216-slice numerical census.
+
+Independent directed native replay
+
+Direct literal enumeration and rational arithmetic at seed 566731091
+select phase (0,5), k=1341. The exact weighted bound is
+8443569536215234231674973/98767908235762305225436800000.
+Ceilings at 10^12 in the order actual variance, weighted upper, isotropic
+upper, old capacity upper are 75217916, 85488999, 85885204, 285220982.
+The three directed 10^20 score numerators are 23279227734141280 old,
+23274252639802489 lower enclosure, and 23274252639803387 upper enclosure.
+These exactly match the independent value in the source and the three
+published seed scores. The three grid scales are 10^14, 10^15, 10^15
+and the block lower support is 5407686363684509/5796623360354400.
+
+The native shared-law 43/127 collision at the same retained seed is
+23641/9790641. The false product of the two native marginals is
+22112180105/95856651190881. For the balanced 631 rectangle in the
+relaxed capacity space, u=(0,105,63,168), v=0, the actual target-2
+hits over the seven lifts are (1,0,0,0). Opposite-diagonal changes
+preserve the coarse and fine marginals and change this target by 1/7.
+This is a native-label interaction control on the relaxation, not an
+assertion that both opposite-diagonal perturbations are actual seeds.
+
+For two actual seeds 507953603 and 449176115, the original selector
+returns (0,5), k=1341 in both cases. Their squared separator counts
+are 86301 and 86337. A phase-and-mass-only cache fails even at the
+quadratic budget. At 211 and 631 the replay also compares the full
+linear maximum and the exact compressed one, with shifts 21 and 189
+and linear ceilings 904342 and 143079 at 10^12. Separate compact
+replays on the two remaining #357 native seeds match all four ceilings
+in their published receipts.
+
+Scope and modern comparison
+
+At the exact #367 head, the inherited whole-window upper limsup
+is 224885250841757/10^18. The bound uniform over fixed residue slices
+mod 216 is 227577731963248/10^18, with worst slices 23 and 131.
+For real X, the counts divide by
+  N_X = floor(2X)-floor(X)
+  N_r = floor((2X-r)/216)-floor((X-r)/216)
+respectively. The replay tests both endpoint atoms for each worst
+residue. The older check in Wave 455 had already replayed the complete
+numerical certificate. The new check makes a separate, bounded
+arithmetic verification and leaves the infinite transfer inherited.
+The lower end of a directed enclosure is an arithmetic bound on the
+certificate recipe, never a lower bound on the true exceptional share.
+The o(1) in the actual Gaussian and fixed-slice transfer supplies no
+explicit finite onset here.
+
+The later #2060 33075aeebf44e6392d59cb35d9ada86ae17f3936 refines the same
+native first-max seed law with a different reciprocal estimate on the
+43/127 reads. Its strict global limsup is below 224.201493278458 ppm.
+Wave 464 #3298 09475d827cd9ff056136e9a402255f65171618cf uses that
+modern Q0 head with its own full-modulus raw/signed errors and two
+physical endpoint reserves. Its finite table and Wave 465's 42-point
+envelope use no #367 scalar as a finite payment. The best indexed finite
+cap from #3286 at s=77 is 224.201501004809 ppm. The class-8 results use
+mod-60 class counts, a different scope from the historical mod-216
+limsup statement. No natural-density limit or pointwise conclusion.
+
+Readback fingerprints
+
+Columns are PR, file, Git blob SHA-1, SHA-256 of fetched UTF-8 bytes.
+340  replay.py  dcc67d0a202be68c9f65577be48d1db0fe82632a  738f31d1e05563fb58d8744039442b27fbe6481da9c0e457df06d78f81e379a6
+340  README.md  9303da464ed136023072d6c5975b5ecb4848bba3  7bf3368374e349cec3bf7f1fb1ecb23f2da7af7090655597d355d60d8e44c1bf
+357  replay.py  5710dfec997ff03f089729b4ad7677ade88ab2bb  9726431f27793bb9baa190cc994a022c9e3cd6d371c88cb96bef961236428195
+357  README.md  d3525fce56c711e9c72ee6f989c4defa4838e0cd  45b143549263eb62bc57af5e31be81dea437101fb2db17b1f2f59c5913593296
+360  replay.py  5f4e7a6be63a72606316a4993b4cc643e0954afb  9e2172334ed48b733e507d973587ee04c9ad551f1adb9be09754bca1de7dd0a6
+360  README.md  0d7ddd8bd90832a09be67d3d3549142f85b58d8e  71b1f5d0238b64891fd75a5d1f7f26560aa6aaa84fb20c929af1e91914af5740
+367  replay.py  1bb0fd8c8d1d50df52c90b35360d2cae679a22ed  ed24fce486e16634b514d7aae09830b81285b24501cab1c828f1a62e987948e1
+367  README.md  fc5fb53ec00a6bd12580458231ecf0391d9a9a8a  b934e69b6ef9726b74a8800e10002c75ae3150983462bbaf9e7733ed3801e709
+208  README.md  17fbb2a48d6519c7d12ebed5b759e6cdceb55915  0c9629ed1b0a3309bf9749ea8a57863a321d0aab8df318de8efc38903d4b08d0
+212  README.md  fb33cf88510d34e332c9ef003e08c843a201f0c2  7940d3df91bf16f3a00adc4b848fe37ba224220c6db9967d8fc320b0f300f25c
+357  published log  48afdfd982b26b7e0503b287a337dbebb665b6a4  7204d84044a7da8eb8faa6501c235b1ed958215a7e228909a46c0d6075ea2e4d
+360  published log  10a8cdb55b36cd1be93f814953151ce1fc76f824  98bef1d2cffdadd9109be717d5f77d7b45fb768e7300ce8fd2ca0d67cbb46bc6
+367  published log  5456891355f59191c022a0e25de947308d2ce983  59011f1c55521af651d8eac7b41baebfe0002d6bb3045be8ee455f0a727d9c71
+#3298 named proof text  ccea8eaa7b41bf0145f242d8b792c28d200f1a95  9eee0eae844ffe3173d68b69e3cce197ace67b4ca2922e673d023c4f8c61098d
+
+Replay: node A303656_Wave466_replay.js
+The code uses exact integers and rationals for the scores. The compact
+target-space coefficient arrays use exact signed integers on these
+p<=631 examples. The replay neither imports the producer executable
+nor attempts to regenerate the inherited all-slice grouped tables.
