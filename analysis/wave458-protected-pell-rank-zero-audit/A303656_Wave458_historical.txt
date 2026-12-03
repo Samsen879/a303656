@@ -1,0 +1,155 @@
+A303656 Wave 458 — historical protected Pell and direct rank-zero audit
+2026-12-03 UTC. Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Historical #787 index read at 92cbc829fb5eb88adaf74e267c6c582bba410749.
+Scope: #766, #770, #772. Bounded exact certificates, no full search.
+
+Exact predecessors and replay record
+
+#184 16fede18a64cf24b70648555b2ab71d2f2929e51
+https://github.com/Samsen879/a303656/commit/16fede18a64cf24b70648555b2ab71d2f2929e51
+Ancestor of the original length-91 gate via #195; metadata pin only.
+
+#195 1bab811681ec2279aca78505611593deccd08411
+https://github.com/Samsen879/a303656/tree/1bab811681ec2279aca78505611593deccd08411/analysis/r9_h91_six_positive_family
+README.md fb26f528f2da1ff231b5a6e967326fc559b25df2
+verify.js d0fb643e48e0aa75a6908a72041d104f6175e50c
+Committed verifier (node -) passed six coefficientwise identities and
+all 47 permanent negatives. Supplies the six base polynomial offsets
+in the later constructions.
+
+#213 2d08e48a3a2934c05ec7d4d463ecd9a494d95916
+https://github.com/Samsen879/a303656/tree/2d08e48a3a2934c05ec7d4d463ecd9a494d95916/analysis/r10_pell_nine_h91
+README.md b81a73883b5e858e1da5987cd62f9fb2a3d1fc76
+verify_nine.py ebc920debce3986c5b5f9635d5840f115e99684c
+independent.py 1a218ae0ccf9b915da8679909f7bb9920ba418a9
+The standard-library verifier freshly passed 9 integer identities and
+47 negatives. The additional SymPy verifier is pinned readback here.
+This is the inherited Pell-250 nine-offset family, using Z=2yw from
+y^2-250w^2=1. Its tenth offset and the full 16/43 configuration remain
+open in these sources.
+
+#763 231fb6aa5f07aaddc0c014d30c81f6292c3a3b4e
+https://github.com/Samsen879/a303656/tree/231fb6aa5f07aaddc0c014d30c81f6292c3a3b4e/analysis/r12-pell150-distinct-seven-positive-family
+README.md 92b01601c763950d8f82ac952aca3ad920321b1a
+replay.py 0f737b5610e1f01e23be876c2b30173865720c02
+Committed replay passed Pell-150's seven and the bounded translated
+power-cover tables for Pell-150 and Pell-250. This supplies the method
+and a disjoint comparison for #766. #213 is the nine-offset comparison.
+
+#766 f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb
+https://github.com/Samsen879/a303656/tree/f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb/analysis/r12-pell29-eight-positive-genus-one-selection
+README.md be2caf643fc73184970aa34067ab54bc8f44c8fd
+verify.py f0aea002e0460d446db6eb44d3884ccb5da651dc
+
+For every n=R+Mk with k>=0 on the first protected exponent class, use
+Y+W*sqrt(29)=(9801+1820*sqrt(29))^n, Z=3W, t=500Z^4+180Z^2.
+The six base identities and norms of 3(Y+iW)(Y+11iW) and
+2(Y+4iW)(2+5iZ) give {0,5,9,16,17,18,26,29} on each target. The
+genus-one parameter point (u,v)=(5,110) gives x=1 and lambda=29/9.
+Exact modular powers give 27 valuation-one gates and 20 inherited
+low-divisibility gates. In particular 2t+73 is 17108403 mod 4259^2.
+At p=23, Z=19 gives nonsquare right sides 7 and 22 for, respectively,
+the necessary Pell-150 and Pell-250 identities at the same Z^2.
+Monotonicity in Z^2 transfers this separation to literal targets t.
+
+The uniform eight-offset classification for 0<=h<=44 on the first
+frozen translated torus extends through arbitrary positive integer
+power covers. The independent checker enumerates Cayley addresses
+at the nine small panel primes and recovers 14013 odd-order points
+and the exact 37 excluded offsets. For each bad h a valuation-one
+witness mod p^2 persists on a p-adically open set. The translation
+is in odd torsion at these primes, so any 2-power cover admits a
+local preimage. Cayley parameter lifting and the open neighborhood
+let one avoid poles of a putative identity. For an odd cover degree,
+taking the field norm down from the cover gives an odd power of the
+base function as a Gaussian norm, so the function itself is a norm.
+This classifies uniform formulas on that torus and range. Individual
+integer values can have additional offsets.
+
+#770 bb5e809b506b05692852c142f88338d964804f4b
+https://github.com/Samsen879/a303656/tree/bb5e809b506b05692852c142f88338d964804f4b/analysis/r12-pell29-third-offset-obstructions-and-second-phase
+README.md 55645966517def896de9c0a368ac107e1df13f06
+verify.py af474c7cdaf217e6c86f197e7178444bcd9a735e
+
+Depends on #766 for the starting class, parameter criterion and
+coordinates. On the first class, t+13 has exact valuation one at
+23,43,59, with residues 9*23,21*43,3*59 modulo their squares.
+On the second protected class the same three residues are 13 mod p.
+The second class uses 719 for the t+36 gate, keeps all 47 negatives
+and the same 2t+73 remainder, and is disjoint from the first at 23.
+Removing these three obstructions does not establish a ninth norm.
+
+The specified 107 and 23 gate witnesses impose separate conditional
+direct-parameter obstructions to uniform +1 and +13, respectively.
+Literal square scans recover candidate x^2 classes
+{1,10,12,14,49,87,92} at 107 and {1,3,8} at 23. Every candidate
+fails the appropriate additional square test. The e=73 gate alone
+admits local squares at x^2=1 for +1 and x^2=33 for +13; a full
+one-prime lift check retains its original nonzero mod-p^2 residue.
+The difference-of-squares enumeration at fixed integer scale S=3
+recovers only the D=29 choice. The 107 and 23 obstructions require
+those exact gate primes on the actual integer Z; they do not
+independently exclude alternative witnesses or isolated values.
+
+#772 6eea0e8bcfcd3b7d58ae5cabb1b32c7721d5520d
+https://github.com/Samsen879/a303656/tree/6eea0e8bcfcd3b7d58ae5cabb1b32c7721d5520d/analysis/r12-pell-direct-fourth-positive-rank-zero-obstruction
+README.md 6a99ef19608dac3ae7cbc2baf609df4056d23144
+verify.py 8269b61101de89ba15c68e24f3884ccb5da651dc
+
+Depends on #770 for the direct criterion and second protected phase.
+Scope is the function field of Y^2=1+lambda*Z^2, rational lambda>0.
+At a simple zero Z^2=-q, its residue field must contain i for a
+Gaussian norm. The low real branch requires 1/q-lambda square,
+and the high branch lambda*q-1 square. For +9 and +16 the three
+relevant q are 3/10,3/50,1/5. The 3-adic branch comparisons exclude
+lambda>=10/3, including the branch endpoints. Then
+lambda=(30-x^2)/9, 0<x^2<30, and x^2+15,x^2+120 are rational squares.
+Conversely the low-branch squares give norm factors directly.
+
+Uniform +13 would force x^2+60 square, giving a point with X=x^2>0
+on V^2=X(X+15)(X+60). For uniform +4, the zero values are
+q=(9+-sqrt(61))/50. Their quadratic norm 1/125 rules out i in the
+zero field. The low branch forces a square in Q(sqrt(61)) of
+x^2+345/2+45*sqrt(61)/2. Taking its quadratic norm gives a point
+with X>0 on V^2=X(X^2+345X-1125).
+
+The independent checker tests all primitive (U,V) mod each specified
+prime power instead of normalizing one coordinate. For (a,b) of
+E:y^2=x(x^2+ax+b), the surviving cohomology square classes are:
+(75,900)       {-15,1}
+(-150,2025)    {1,15}
+(345,-1125)    {-5,1,3}
+(-690,123525)  {1,61}
+For (345,-1125), 3 together with the mandatory class -5 would
+force excluded -15, so 3 is deleted. The two isogenous pairs have
+image products at most 4, hence rank zero by the 2-isogeny descent
+formula. Direct finite-field point counts (8,12) at (7,13) and
+(4,10) at (7,11) give torsion bounds 4 and 2. The known 2-torsion
+attains these bounds and has no X>0. Thus neither uniform direct
+addition is possible. The descent formula is the standard one in
+Silverman–Tate, https://link.springer.com/chapter/10.1007/978-3-319-18588-0_3.
+
+Independent physical controls. Second-phase t+1 is 27*31 mod 31^2
+and t+20 is 3*47 mod 47^2 over the whole progression. Its t+4 and
+t+13 are units at the listed 27 gate rows, which leaves those two
+integer-offset problems open here. At n=1, Z=5460 and
+t=444365752646088000, +4 and +13 really have simultaneous integer
+coordinates (640162002,185898800) and (251872962,617191837).
+This point fails both protected progressions: t+36 is itself a
+norm (430672944,508808970), and 2t+73 is 8362993 mod 4259^2.
+
+Replay and index disposition
+
+The six committed entry points (#195, #213 standard library, #763,
+#766, #770, #772) each passed directly from their exact pinned bytes,
+with blob identity checked before execution. Proof edges are
+#772 -> #770 -> #766; #766 carries the #763 cover method and the
+#763/#213 comparison. These are mathematical dependencies. Their
+committed entry points have no project-local runtime imports.
+The historical index replay scope remains correct. The added
+independent replay checks finite arithmetic underlying the proofs:
+    python3 -I -B A303656_Wave458_controls.py
+No index status beyond these specific claims is changed. No offset
+count can be combined across distinct target families. This work does
+not determine a special protected +4 or +13, produce a tenth point
+in the original nine-offset family, or resolve the original H91 gate.
