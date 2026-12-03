@@ -1,0 +1,136 @@
+A303656 #3552–#3555 verification receipt
+
+Readback: 17 changed files, 4 baseline files, 5 external dependency files. All recorded Git blobs independently checked against decoded bytes; all four SHA256SUMS files cover and match the complete packages.
+All four standard-library commands below exited 0 with byte-identical stdout. These check finite certificates. The unbounded lifting and analytic estimates are proof obligations, distinct from the finite controls.
+
+Retrieve each TSV row from its exact public commit and path. For an existing clone, git -C REPO cat-file blob "$commit:$path" reads the bytes; authenticate with git hash-object --stdin and sha256sum. Stage the four new packages as directories 3552, 3553, 3554, 3555. Run with set -o pipefail:
+
+python3 -I -O -B 3552/replay.py | cmp - 3552/REPLAY.txt
+python3 -I -O -B 3553/replay.py 3552/table.txt | cmp - 3553/REPLAY.txt
+python3 -I -O -B 3554/replay.py | cmp - 3554/REPLAY.txt
+python3 -I -B 3555/replay.py | cmp - 3555/replay.out
+
+3552 4 manifest members; exact replay sha256 f20c7ea237ae105d7066aa103c8bfd27b9035b381800774800793c2abd87cc9c
+117 signed periods and exact valuations: +I=60, -I=57
+39 actual M=59 progressions and 39 synthetic clock controls: PASS
+M=59 first joint seed/step: 13897866053528270105241834 26026001352422703547557742
+B = 1359266284787604532251441845607838946870853324580963754839331520196934720192361507861824484014544352303013897277248957684300450029
+actual blocked-gate modulus B^2: digits 259 exact order digits 194
+3553 3 manifest members; exact replay sha256 b840b4d1313b9ee6a7e90bc3dcd8b34345b877d435ad68803162b2826364389d
+all-layer next digits: 42 24
+fixed four-shift clock: 1932378585632275800 5524251813097840812
+actual blocked-gate modulus: all 40 old gates; all 4 new units; bits 673886
+3554 3 manifest members; exact replay sha256 a01b52b11f840b06fe9c0ac927894de916d1e2f9136503a0f6de44cfd3f30da9
+exact real order 58; nonvacuous old pair: 12559288169148055746094529 64962706164 74253979334
+three exact solo tools; all-index 211 or 479 conflicts: PASS
+complete m=29 exclusion and complete locked m=53 exclusion: [29, 261, 2538051, 73652721, 133571506]
+971 frozen depth two and exact depth three at lower lock: PASS
+3555 3 manifest members; exact replay sha256 30bff2349385eefb553b7022190f7cecc0cbfe9f00c51e318b1a87967d56720e
+full regular SL2(F5): orthogonal ranks 5 and 9
+81 complete local states: exact selected words and signed source table
+literal Brun overflow outside the selected prefix at v=149
+original first shells: 64 and 128, with the exact local products
+native 73 (0, 0, 0) m bits 401814 weight 37/1485
+native 73 (0, 1, 0) m bits 401814 weight -4981/59400
+native 181 (0, 0, 0) m bits 401814 weight 37/1485
+native 181 (0, 1, 0) m bits 401814 weight -4981/59400
+same-level far margin, b=5 growth, nodal widths and reciprocal exponents
+
+#3555 written-proof notes. P(p) and r(p) count split primes, as in replay.py's prefix function. The §4 reference to the report's Q_T can be made explicit in the package: use the even sum sinc^4((t-T)/(2W)) + sinc^4((t+T)/(2W)), W=T^(3/4). Its Abel time radius is 2/W, and the integral of the positive center is 4πW/3, yielding the stated main coefficient under the printed inversion convention. The proof reads the original cusp identity from #3455. McCurley's full-modulus zero-free region used in the rough continuous estimate was checked in Kadiri, theorem 2.2, https://www.cs.uleth.ca/~kadiri/articles/explicit_zerofree_regions_for_dirichlet_l_functions.pdf .
+
+Independent scope controls. Save the Python block separately or extract it with the following command from the staged layout.
+sed -n '/^BEGIN PYTHON$/,/^END PYTHON$/p' CHECKS.txt | sed '1d;$d' | python3 -I -B - 3552/table.txt
+
+#3552: 120 distinct gate primes; ring replay 60/57; B 429 bits; ord_59(T)=58
+#3553: independently computed 42/24 in both embeddings at layers 1, 2, 4
+#3554: actual order 2m on y_m at m=2 through 14
+#3555: two signs under both small high-block controls; narrow-band/far margins 41/384 and 11/48
+
+BEGIN PYTHON
+from fractions import Fraction as F
+from itertools import product
+from math import gcd,isqrt,prod
+from pathlib import Path
+from sys import argv
+
+def coeffs(j, m):
+    def mul(x, y):
+        a,b=x
+        c,d=y
+        return (a*c+15*b*d)%m,(a*d+b*c)%m
+    z=(1,0)
+    for bit in bin(j)[2:]:
+        z=mul(z,z)
+        if bit=="1":
+            z=mul(z,(4,1))
+    return z
+
+def prime(p):
+    return p>1 and all(p%k for k in range(2,isqrt(p)+1))
+
+table=[[tuple(map(int,t.split("/"))) for t in line.split()]
+       for line in Path(argv[1]).read_text().splitlines()]
+hlist=[29,53,239]+[h for row in table for _,h,_,_ in row]
+assert len(hlist)==len(set(hlist))==120 and all(prime(h) for h in hlist)
+signs=[0,0]
+for row in table:
+    assert len({v for p,h,_,_ in row for v in (p,h)})==6
+    for shift,(p,h,a,d) in zip((2,6,10),row):
+        j=p*(a*pow(p,-1,h)%h)
+        x,y=coeffs(j,p*p)
+        assert (70*(x+3*y)**2+4-shift)%(p*p)==p*d!=0
+        x,y=coeffs(p*h,p*p)
+        assert y==0 and x in (1,p*p-1)
+        signs[x!=1]+=1
+B=29*prod(min(h for _,h,_,_ in row) for row in table)
+assert signs==[60,57] and (B.bit_length(),len(str(B)))==(429,130)
+assert coeffs(58,59)==(1,0) and all(coeffs(j,59)!=(1,0) for j in (1,2,29))
+print("#3552: 120 distinct gate primes; ring replay 60/57; B 429 bits; ord_59(T)=58")
+
+def root15(m):
+    p=53
+    r=next(x for x in range(p) if x*x%p==15)
+    q=p
+    while q<m:
+        r+=q*next(d for d in range(p) if ((r+q*d)**2-15)%(q*p)==0)
+        q*=p
+    return r
+
+for c in (1,2,4):
+    p=53
+    m=p**(c+1)
+    q=p**(c-1)
+    for tau,s,expect in ((34,8,42),(94,24,24)):
+        for sign in (-1,1):
+            x=(-tau+sign*s*root15(m))*pow(14,-1,m)%m
+            assert (7*x*x+tau*x+7)%m==0
+            y=pow(x,q,m)
+            C=pow(7,26*q,m)*pow(y,-26,m)*(pow(y,p,m)-1)*pow(y-1,-1,m)%m
+            assert (C+1)%m==p**c*expect
+print("#3553: independently computed 42/24 in both embeddings at layers 1, 2, 4")
+
+x,y=1,0
+for m in range(1,15):
+    x,y=4*x+15*y,x+4*y
+    if m>1:
+        assert coeffs(2*m,y)==(1,0)
+        assert all(coeffs(j,y)!=(1,0) for j in range(1,m+1) if (2*m)%j==0)
+print("#3554: actual order 2m on y_m at m=2 through 14")
+
+for a,b in ((13,17),(17,29)):
+    norm=prod(F(p,p-2) for p in (a,b))
+    def src(p,k):
+        c=F(p-2,2*p-1)
+        beta=F(p+1,p*(p-1))
+        z=F(2*(p+1),(2*p-1)*p*(p-1))
+        return ((F(1),1-z),(c,c*(1+beta)),(c,-c/p))[k]
+    for states in product(range(3),repeat=2):
+        cols=list(zip(*(src(p,k) for p,k in zip((a,b),states))))
+        val=norm*(prod(cols[0])-prod(cols[1]))
+        assert val>=-norm*F(a+1,a*(a-1))
+    assert norm*(prod(src(p,0)[0] for p in (a,b))-prod(src(p,0)[1] for p in (a,b)))>0
+    assert norm*(src(a,1)[0]*src(b,0)[0]-src(a,1)[1]*src(b,0)[1])<0
+assert F(1,3)-F(29,128)==F(41,384)
+assert F(2,3)-(F(1,2)+6*F(1,3)-F(11,2)*F(3,8))==F(11,48)
+print("#3555: two signs under both small high-block controls; narrow-band/far margins 41/384 and 11/48")
+END PYTHON
