@@ -1,0 +1,110 @@
+A303656 #3546–#3550 · verification receipt
+
+Readback: 27 changed files + 4 predecessor files + 14 dependency records; 44 unique commit/path pairs (the #3548 receipt appears twice). All blob IDs, byte counts and SHA-256 digests recorded in READBACK.tsv. All five draft manifests match every tracked package member. #3538/#3539/#3541/#3544 dependency bytes match the predecessor ledger.
+Each of the four Python comparisons below exited 0 with byte-identical stdout. They verify finite checks and source identity. The analytic proof, external theorems, and earlier large numerical work have their own scope.
+
+Retrieval: for each row obtain exactly commit:path from the public repository, e.g. git -C REPO cat-file blob "$commit:$path". Authenticate the commit before extraction. Hash the unmodified bytes with sha256sum and git hash-object --stdin and check their TSV row. For GitHub raw URLs, replace the repo/commit/path in https://raw.githubusercontent.com/Samsen879/a303656/COMMIT/PATH using the row.
+Arrange new package files in directories 3546, 3548, 3549, 3550. Arrange the #3407 axes.json, bridge_case.json, compact_stock.txt in d13/; copy its certificate.json to ./certificate.json. Keep the #3469 replay.py as ./phase.py and the two #3208 input files in 3549/inputs/.
+With Bash and set -o pipefail, from that directory:
+python3 -I -B 3546/replay.py | cmp - 3546/replay.out
+python3 -I -B 3548/replay.py d13 phase.py certificate.json | cmp - 3548/receipt.json
+python3 -I -B 3549/replay.py | cmp - 3549/REPLAY.txt
+python3 -I -B 3550/replay.py d13 phase.py 3548/receipt.json | cmp - 3550/receipt.json
+
+#3547: published LEAN_OUTPUT.txt has 25 declaration lines. The official Lean 4.28.0 binary is absent from the audit environment. On a compatible machine, run bash replay.sh within the byte-pinned #3547 package (SHA256SUMS authenticates inputs). The fresh integer recurrence below supplies only a finite native control.
+
+Independent arithmetic smoke output:
+#3547 59: two native roots; forbidden={11: [40], 17: [18]}; exact-depth-one 116/118
+#3547 479: two native roots; forbidden={10: [328], 228: [150]}; exact-depth-one 956/958
+#3546 uniform Shiu margins 1/32 and 3/64; normalized log exponent -1/2; far spectral margin 1/384
+#3548 eight orders by direct paired residue counts; inverse 9892; component 2 order 11305
+#3550 direct stock-equation enumeration mod121/1331; rejected [334, 455, 576, 818, 1181] ; direct center mod11^5 [36876]
+
+To repeat the independent smoke, run the block below with Python 3 from the same input layout. The #3469 phase script supplies the frozen receiver; the residue enumerations below do not execute the new draft checkers.
+BEGIN PYTHON
+from ast import literal_eval
+from fractions import Fraction as F
+from hashlib import sha256
+from json import loads
+from math import gcd, prod
+from pathlib import Path
+from runpy import run_path
+
+for p,d,s,rows in ((59,29,10,((11,40),(17,18))),
+                    (479,239,6,((10,328),(228,150)))):
+    mod=p*p
+    u=v=1
+    active=set()
+    failures={r:[] for r,_ in rows}
+    for j in range(p*d):
+        r=j%d
+        if r in failures:
+            rem=(70*u*u+4-s)%mod
+            assert rem%p==0
+            if rem==0:
+                failures[r].append(j%p)
+            else:
+                active.add((r,j%p))
+        u,v=(4*u+3*v)%mod,(5*u+4*v)%mod
+    assert failures=={r:[b] for r,b in rows} and len(active)==2*(p-1)
+    print(f"#3547 {p}: two native roots; forbidden={failures}; exact-depth-one {len(active)}/{2*p}")
+
+lam,theta,a,b=F(2,3),F(29,64),F(1,3),F(3,4)
+g=lambda t: (lam-t-a*(1-t), b*(lam-t)-(theta-t))
+assert tuple(min(x) for x in zip(g(F(0)),g(theta)))==(F(1,32),F(3,64))
+assert F(2)+F(7,2)+1-7==F(-1,2)
+assert F(2,3)-F(85,128)==F(1,384)
+print("#3546 uniform Shiu margins 1/32 and 3/64; normalized log exponent -1/2; far spectral margin 1/384")
+
+g=3**22610
+B=3**92378
+A,S=(B-g)//2,(B+g)//2
+a0, rem=divmod(A,g)
+assert not rem
+phase=run_path("phase.py")
+anchor=loads(Path("d13/axes.json").read_bytes())[0]
+U=phase["anchor"](anchor,A,S,B,g)[0]
+assert U.bit_length()==146417 and sha256(format(U,"x").encode()).hexdigest()==anchor["expected_U_hex_sha256"]
+stock=[int(h,16)**e for h,e in literal_eval(Path("d13/compact_stock.txt").read_text())]
+F0,G=stock[34],stock[36]
+N, rem=divmod(S,g*F0*G)
+assert not rem and gcd(a0,N)==1 and gcd(U,676*3*a0*N)==1
+
+alpha,beta,gamma=52*A,26*(U-B),26*(U-B)+52*S
+cells=loads(Path("certificate.json").read_bytes())
+for i,c,expected in ((1,beta,[(337,360),(89,84),(59,68),(491,456)]),
+                     (3,gamma,[(113,120),(59,56),(191,204),(661,684)])):
+    rows=[row for row in cells["odd"] if row[0]==i and row[1] in (5,7,17,19)]
+    assert [(p,n) for _,_,p,n,*_ in rows]==expected
+    for p,order in expected:
+        ycounts=[0]*p
+        for y in range(p):
+            ycounts[y*y%p]+=1
+        assert order==1+sum(ycounts[x*(x-alpha)*(x+c)%p] for x in range(p))
+assert 8*9892%11305==1 and gcd(2,11305)==1
+print("#3548 eight orders by direct paired residue counts; inverse 9892; component 2 order 11305")
+
+ap,bp,cp,dp,z=(13*(g//3))**2,(3*a0)**2,G**2,(13*g*F0*N)**2,26*U
+def stocks(m):
+    ar,br,cr,dr,zr=(x%m for x in (ap,bp,cp,dp,z))
+    k_pairs=[(k,pow(k,-1,m)) for k in range(4,m,11)]
+    out=[]
+    for r in range(4,m,11):
+        for k,ki in k_pairs:
+            u=r*ki%m
+            ui=pow(u,-1,m)
+            if (ar*u*u+br*ui*ui+cr*k*k+dr*ki*ki-zr)%m==0:
+                out.append(r)
+                break
+    return out
+assert stocks(121)==[92]
+good=stocks(1331)
+bad=sorted(set(range(92,1331,121))-set(good))
+assert bad==[334,455,576,818,1181]
+mod=11**5
+ar,br,cr,dr,zr=(x%mod for x in (ap,bp,cp,dp,z))
+roots=[r for r in range(4,mod,11)
+       if (zr*zr*r*r-4*(cr*r*r+br)*(dr+ar*r*r))%mod==0]
+assert roots==[36876]
+print("#3550 direct stock-equation enumeration mod121/1331; rejected",bad,"; direct center mod11^5",roots)
+END PYTHON
