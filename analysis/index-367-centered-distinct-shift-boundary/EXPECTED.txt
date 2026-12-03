@@ -1,0 +1,15 @@
+X=55/4, cuts=(13,27], N=14
+  actual off, raw group diag, centered group diag, centered 28: -952/3 1842 2132/3 0
+  height off, height group diag, height 28, raw-diagonal subtraction: 0 194/75 0 -7444/75
+X=14, cuts=(14,28], N=14
+  actual off, raw group diag, centered group diag, centered 28: -1072/3 1909 2162/3 8/3
+  height off, height group diag, height 28, raw-diagonal subtraction: 96/25 874/75 216/25 -7301/75
+X=111/4, cuts=(27,55], N=28
+  actual off, raw group diag, centered group diag, centered 28: -10846/5 8455 119357/30 3386/3
+  height off, height group diag, height 28, raw-diagonal subtraction: 192/25 8561/750 0 -301819/750
+X=28, cuts=(28,56], N=28
+  actual off, raw group diag, centered group diag, centered 28: -10582/5 8515 119033/30 3104/3
+  height off, height group diag, height 28, raw-diagonal subtraction: 864/125 8321/750 0 -11929/30
+  atom move [14] [28] actual (26,28) remove/add (Fraction(0, 1), Fraction(8, 3))
+  atom move [28] [56] actual (26,28) remove/add (Fraction(62, 5), Fraction(96, 5))
+PASS exact off-diagonal blocks, physical clocks, both endpoint updates
