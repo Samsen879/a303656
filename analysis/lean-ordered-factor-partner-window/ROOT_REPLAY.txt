@@ -1,0 +1,43 @@
+'ClippedCRT.bezout' depends on axioms: [propext, Quot.sound]
+'ClippedCRT.compatible_iff' depends on axioms: [propext, Quot.sound]
+'ClippedCRT.congruences_iff' depends on axioms: [propext, Quot.sound]
+'ClippedCRT.signed_clip_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.mem_indexInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.clip_length' depends on axioms: [propext]
+'ClippedCRT.clip_empty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.mem_clip_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.clip_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.Progression.mem_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.Progression.points_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.accept_iff' depends on axioms: [propext]
+'ClippedCRT.certificate_exists' depends on axioms: [propext, Quot.sound]
+'ClippedCRT.compose_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.compose_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.checked_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.product_dvd_of_subset' depends on axioms: [propext]
+'ClippedCRT.intersection_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.signed_control' depends on axioms: [propext]
+'ClippedCRT.incompatible_control' depends on axioms: [propext]
+'ClippedCRT.degenerate_control' does not depend on any axioms
+'ClippedCRT.unit_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.overlapping_tiles_control' does not depend on any axioms
+'PartnerWindow.base_endpoints_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.order_endpoints_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.ordered_endpoints_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.partner_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.both_weak_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.points_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.first_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.first_residue' depends on axioms: [propext, Quot.sound]
+'PartnerWindow.first_is_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.points_nonempty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.count' depends on axioms: [propext, Quot.sound]
+'PartnerWindow.exactly_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.wide_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.short_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.one_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.order_controls' does not depend on any axioms
+'PartnerWindow.endpoint_control' does not depend on any axioms
+'PartnerWindow.floor_control' does not depend on any axioms
+'PartnerWindow.width_controls' does not depend on any axioms
+'PartnerWindow.empty_control' does not depend on any axioms
