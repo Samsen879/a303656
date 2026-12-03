@@ -1,0 +1,88 @@
+{
+  "receiver": 1694572635,
+  "pins": {
+    "axes.json": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88",
+    "bridge_case.json": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6",
+    "compact_stock.txt": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6"
+  },
+  "smooth_projective_curve": true,
+  "genus": 5,
+  "branch_points": [
+    "0",
+    "beta",
+    "-alpha",
+    "gamma",
+    "infinity"
+  ],
+  "elliptic_character_maps": 5,
+  "character_map_degree": 8,
+  "natural_quotient_degree": 2,
+  "anchor_maps": "all five verified by exact products",
+  "partial_lift_7P": {
+    "original_x_over_sigma_bounds": [
+      "16831031266473882797/10^20",
+      "16831031266473882798/10^20"
+    ],
+    "actual_bridge": true,
+    "literal_integer_t_endpoints_as_strict_real_inequalities": true,
+    "actual_negative_Y": true,
+    "mod31_odd_multiple_chain": [
+      [
+        29,
+        4
+      ],
+      [
+        11,
+        27
+      ],
+      [
+        30,
+        16
+      ],
+      [
+        24,
+        30
+      ]
+    ],
+    "mod31_chord_denominators": [
+      8,
+      21,
+      8,
+      20
+    ],
+    "missing_V_square_mod31": 13,
+    "ternary_depth_T": 3124,
+    "ternary_unit_square_mod9": 7,
+    "physical_root_direction_mod13": 8,
+    "original_direction_mod13": 5,
+    "scope": "Rational L,T,M exist; V is irrational. No integer-axis or D=13 witness claim."
+  },
+  "infinite_coset": {
+    "family": "[7+60*k]P, k any integer",
+    "order_of_P_mod31": 20,
+    "cardinality_E_mod11": 12,
+    "P_is_nontorsion": "prime-to-11 torsion injection contradicts the mod-31 5-part",
+    "mother_quantifier": "Every original integer-axis solution has E1 projection outside this coset.",
+    "real_nonvacuity": "Infinitely many rational partial lifts lie in the same signed physical open arc.",
+    "ternary_depth_all_k": 3124,
+    "exclusion": "For every k, gamma+X([7+60*k]P) is 13 mod 31 with a 31-unit denominator."
+  },
+  "all_deep_layers": {
+    "larger_excluded_coset": "[7+20*k]P, k any integer",
+    "family_at_depth_a": "[3^a*(c_a+60*k)]P, a>=0, k any integer",
+    "c_a_by_a_mod4": [
+      7,
+      49,
+      43,
+      1
+    ],
+    "exact_ternary_depth": "3124+a",
+    "real_nonvacuity": "Every a-layer has infinitely many rational partial lifts in both signed height windows.",
+    "compatible_whole_block_phases": {
+      "f34": "tau=3124+a, 0<=a<=1608",
+      "f36": "tau=19486-a, 0<=a<=1605"
+    },
+    "scope": "Phase compatibility is necessary only; rational partial lifts are not assigned actual stock allocations."
+  },
+  "next_step": "Preserve common x, squareclasses, two signs, exact integrality and both stock allocations."
+}
