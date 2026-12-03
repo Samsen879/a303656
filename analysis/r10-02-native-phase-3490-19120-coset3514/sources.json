@@ -1,0 +1,55 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "original_input_commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+  "original_input_path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs",
+  "original_input_receipts": [
+    {
+      "name": "axes.json",
+      "bytes": 36967,
+      "git_blob": "08803af8305d7f7917a19729838fd394c43eda70",
+      "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88"
+    },
+    {
+      "name": "bridge_case.json",
+      "bytes": 82833,
+      "git_blob": "a829f0be622dde75383a7dd86ec90de28efca9c5",
+      "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6"
+    },
+    {
+      "name": "compact_stock.txt",
+      "bytes": 27997,
+      "git_blob": "c8f959b80ef76d16674253bab3a9664d87db6e0a",
+      "sha256": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6"
+    }
+  ],
+  "library_original_bundle": {
+    "name": "A303656_R10_02_PROOF_BUNDLE.zip",
+    "size_bytes": 7443966,
+    "sha256": "e389ef2a6f1e7333de00a559b6ea8ba694994659f8d89c9b7159d262c9a6c0f2"
+  },
+  "library_original_report": {
+    "name": "A303656_R10_02_REPORT_zh.md",
+    "sha256": "71e96c37d02c6564f36f96a5b34b4f1b96906522c366cdc2663f31b99f7a5d31"
+  },
+  "historical_3522": {
+    "commit": "afc435d09a8298159a741ddc5a7795967ec367af",
+    "path": "analysis/r9-02-d13-native-phase-bounds",
+    "sha256_of_manifest": "77528cf0a0e8e6baaa88d0ae93f6f993e7996b0bf86dcc23bffeadfb1f8f7bdd"
+  },
+  "historical_3528": {
+    "commit": "984d276f1a7dd1fc35797d9f6297f2ff1dfae9db",
+    "path": "analysis/r9-02-d13-jacobian-coset-3550",
+    "use": "intrinsic order comparison only"
+  },
+  "new_certificates": [
+    {
+      "internal_bundle_path": "zero_geometry/physical_signed_gap_F3491_3569.json",
+      "sha256": "35881ba7e53a940e397d60b70a76ce4289d2c1eb37d0f125a2a82c6bde7c010f"
+    },
+    {
+      "internal_bundle_path": "zero_geometry/physical_boxes_G3491_3569.json",
+      "sha256": "a88e50a036d6b2ef03e1369b26d115465ab56d0dc8fcf3712a1beaf375221635"
+    }
+  ]
+}
