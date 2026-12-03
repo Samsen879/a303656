@@ -1,0 +1,7 @@
+log2 X ceiling: 320*2^257-13856
+shift term exponent gap at ceiling: 433+99=532
+normalized critical moment: < ln(X)^2 < 2^532
+caps and certified fibre allocation verified
+#1554 symbolic K's first guard exceeds this ceiling by 28608
+fractional control: A mod 216=184, N=A+1
+slice index increments over floor(A/216) [(23, 1), (71, 1), (131, 1), (179, 0)]
