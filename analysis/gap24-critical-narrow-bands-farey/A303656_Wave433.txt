@@ -1,0 +1,154 @@
+A303656 independent index | Wave 433
+Scope: native gap-24 critical F3, two projected covariance sides
+Status: checked narrow-band and low-index removal, with the inherited b range recorded
+
+Dependency record (mathematical edges)
+#3155 fd6392849e4a26083553d5c20b7aa9f998251345
+  analysis/gap24-critical-narrow-bands-farey/PROOF.md
+  SHA256 128aca6bad4b120ec9c5b0ce8bc6647e528014fdd44c8a7be15b2b091101a31a
+#3150 55b1e9a1e56841a721e6e982fd326a1be29ae2c6
+  analysis/gap24_critical_exact_inverse_diagonal/PROOF.md
+  SHA256 2099df57f9ae0d28bfc7360f883b822f445df0b4f124d54baedf0b29d27c03f0
+#3145 879ae7b229c4e38abbaaadb4b91383475042ea5d
+  analysis/gap24_critical_common_pivot_and_anchor_tail/PROOF.md
+  SHA256 083712148c1d25c378e3f1a51af275ddfbf863131ea4f90a26cf0eb33f48f3cd
+#3106 c153f64423634d488cee8471364a8e9346dd98a5, optional Fourier norm
+  SHA256 c8390cc7a1efbbdf7723b443e578dcd272a0e9f74f4a5f5a0b61200f063a42bd
+#3092 d7d3615b041e8bff950fdd47752bbbe0b0cf4fcd, signed marked extraction
+  SHA256 7be351c6dc3fc8871019cca57ece6899dade0ffcdf4cd69354db4de0ccfcc991
+#3113 3228d51382f0d1e7d4722868ac775edf40dff9b3, critical positive counts
+  SHA256 088b8733bbb88ae0a72a6e080fd94a1b422cfe1b1a03088d61971e981b9cfad2
+#3145's locally pinned native F3 variance antecedent, per-anchor joint completion
+  Native F3 antecedent proof (local archival label)
+  SHA256 bd12853cbf2acac63fa43682afea123f5f4575c07c0fbb5f91a7dddd1c23d58a
+  Local source, separate from public Git commit attribution.
+Read chain: #3155 uses #3150's exact qd projection and #3145's pivot-domain
+exclusions, positive first moment and fixed-pivot bound for W_g. #3106
+supplies the original full-optional Fourier norm. #3092 supplies the actual
+signed weight and positivity. #3113 enters via #3145's native variance chain.
+
+1. Marked completion. Write Qw-uz=6, A=Q^2+u^2, and set M=qQ. The split
+anchor gates are the union of Q+delta*w = i(u-delta*z), with delta=+/-1
+and i^2=-1 mod q. Solving gives z=delta*i*Q-6/(u+iQ). A pole gives
+no point since q does not divide 6. Opposite norm choices are disjoint
+since their difference is 24. For the two branches of the same norm,
+a coincidence requires A=-6*delta mod q, hence at most two u's for
+each norm. Subtract one copy per coincidence.
+
+At each genuine phase mark z0 mod 1080, z=z0+1080*z'. The Q-digit is
+1080^(-1)*(-6/u-z0) and the q-digit comes from the branch formula.
+CRT splits the complete inverse phase after an additive twist in u.
+Its inverse coefficient is a unit times h in each factor. The
+composite Weil--Estermann bound at Q gives
+tau(Q)*sqrt(Q*gcd(h,Q)). The translated prime sum gives O(sqrt(q)) at
+q not dividing h and at most q otherwise; collision corrections
+fix u mod q. Thus the complete bound is
+O_eps(X^eps*sqrt(qQ*gcd(h,qQ))). This argument uses q coprime to Q,
+exactly as in the retained pair domain. At q|h and zero q-twist the
+q-factor is the number of true marks in a complete period,
+4(q-1) minus at most four collisions. There is no uniform O(sqrt(q))
+substitute in that case.
+
+For fixed Q the root count at any optional split prime p is
+4-2*[A=0]-[A=6]-[A=-6] mod p. Each indicated set in u has at most
+two members and they are disjoint. The normalized Fourier l1 norm of
+the count is at most 4+sqrt(12), including p|Q. The full optional
+multilinear polynomial therefore has Fourier norm <= product(1+8/p),
+a power of L, since the signed Brun coefficients have absolute value
+<=1. Multiplying by the literal factor 1-R_q(A)/q has bounded cost.
+Expand optional factors as real linear twists before completing;
+their periods need not divide qQ. An interval in u and an arbitrary
+real linear twist have O(log(2M)) discrete Fourier cost, uniformly
+in the twist. A fixed u mod 1080 indicator has norm 1. Thus no
+optional variables or phase digits are removed.
+
+2. Curved paired cuts. On x=u/Q the center is -6u/A and the radius
+in z is (1+x^2)^(-1/2)*sqrt(Y-[A+36/A-12]). On |x|<=2 the
+displayed top sector gives Y-a0 comparable to X. Boundary values and
+first x derivatives are O(sqrt(X)). The two strip widths and their
+first x derivatives are O(H/sqrt(X)) by one derivative in Y. In z'
+the left interval is [lower(Z+H),lower(Z)), the right
+(upper(Z),upper(Z+H)]. A literal lower atom is excluded and a literal
+upper atom included. For each exact discrete coefficient, comparison
+with the integral uses the union of the included unit cells and its
+sinc factor. For 0<|h|<=M/2 the two end slivers cost O(1), and the
+geometric bound O(M/|h|) times the sinc defect O((h/M)^2) is O(1).
+Multiplying by the original weights and summing at fixed Q leaves a
+rounding allowance O(1/(qL)).
+
+Let A_h=min(H/(qX),1/|h|). Both the integral between the actual
+ends and its fixed smooth extension have magnitude O(A_h) and
+first derivative O(A_h*(1+|h|/q)). For the long-mode bound use the
+two endpoint exponentials; for the short-mode derivative use
+width times the unit-interval parametrization. Splitting the
+Fourier series at 1+|h|/q and applying Parseval with the derivative
+above that point gives l1 norm O(A_h*sqrt(1+|h|/q)). The resulting
+per-mode bound is #3155 (3). It applies in either phase and for
+every real start. The fixed sector constants, H constant, corridor,
+b, beta and epsilon can enter the constants. The band centers and
+widths, d, Z and allowable masks contribute no extra factors.
+
+3. Independent P/N bill. At critical h the factor in front of the
+gcd square root is X^(1/12+eps)/sqrt(q). For positive slopes in a
+real interval of width w and upper endpoint a<1, write h/Q=n/c in
+lowest terms. A denominator c contributes O((sqrt(X)/c)^(3/2))
+after summing the sqrt(gcd) weights of its repeats. At c~D,
+spacing is at least 1/(4D^2). Summing (1+wD^2) times the repeat
+bound from D comparable to 1/a to D=O(sqrt(X)) gives
+O(wX+X^(3/4)*a^(3/2)). This includes closed singleton bins.
+
+For q not dividing h, use h/Q=q*xi, width P/sqrt(X), upper
+endpoint O(qX^-1/6). The bill per anchor is
+X^(7/12+eps)*(P/sqrt(q)+N*q).
+For q|h use h=q*k and k/Q=xi with width P/(q*sqrt(X)).
+The extra sqrt(q) cancels the preceding 1/sqrt(q), giving
+X^(7/12+eps)*(P/q+N). These are separate adverse cases. Summing the
+prime dyad and both signs gives the two power terms in (5); counting
+the O(P+N) integers per pivot for the rounding error gives
+X^(1/2)*(P+N)/L^2. They save against H/L^2 under (1), choosing
+epsilon<sigma. For the low packet |h|<=K the q|h sum starts at
+h=q on each anchor and contributes the K^(3/2) term, with no
+spurious positive term when K<q. Applying A_h<=H/(qX) gives the
+published low cut at K=X^(1/6-sigma).
+
+4. Both covariance sides. The CRT lift average modulo qd preserves
+the private digit and selects Q/d|h exactly. Subtract it before
+band removal; the band mask may depend on Q,q,d,h but must act
+outside the completed u sum. An arbitrary u- or mark-dependent
+mask is outside this estimate. #3150 gives |U^(d)_{Q,q}| << d/L.
+For fixed opposite Q, grouping partners by d|Q gives total
+projection error at most X^(1/2+b+o(1))/L^2, uniformly in that
+Q. #3145's first moment yields E_J sum |R| << H/L^2. Hence
+subtraction on either or both sides costs O(Bcal*H/L^2+Bcal^2)
+in the sum of absolute covariance differences, where Bcal is
+the uniform summed band bound. This controls both the product
+mean and the product of means, and works for the fixed ordered
+pair domain and variable d. The resulting error is o(H^2/L^4).
+
+Scope correction for index: #3155 writes 0<b<beta while naming
+the original native F3 sector. That sector and inherited
+covariance reductions use beta/2<b<beta, as stated by #3145
+and the locally pinned variance proof. Index the inherited
+conclusion with that restriction. The marked per-mode bound
+and the band and projection arithmetic themselves work for
+any fixed 0<b<beta. On a separately defined smaller-b coprime
+pair domain the same first-moment argument can use the
+unshared-anchor completion restricted to q coprime to its
+own pivot; the exponent is still 5/6+b<17/20. This does not
+transport the original variance decomposition to a new sector
+by citation alone. The remaining critical-band covariance,
+and the every-start Boolean lower bound, remain open. No
+claim about D13 or a change to the existing index priorities.
+
+Independent reproduction:
+  python3 -I -B A303656_Wave433.py
+  Optionally pass 3145=/path/to/PROOF.md etc. to check the local byte pins.
+The checker exhausts small residue fields at two primes, uses novel
+large native pivots with common divisor 13 and both physical phases,
+and checks the actual mode after the projection. A genuine and a
+false private digit coincide at the retained q-divisible frequency
+and separate at h+1. The exact complete q-counts are 158 and 206.
+It also tests singleton rational spacing, both physical endpoint
+atoms and the exact full finite Brun weight through an independent
+one-variable finite difference. This finite control is separate
+from the analytic proof and did not run the producer replay.
