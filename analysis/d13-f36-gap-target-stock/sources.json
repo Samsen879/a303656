@@ -1,0 +1,65 @@
+{
+  "repository": "Samsen879/a303656",
+  "files": [
+    {
+      "name": "axes.json",
+      "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+      "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+      "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88"
+    },
+    {
+      "name": "bridge_case.json",
+      "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+      "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+      "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6"
+    },
+    {
+      "name": "r8_phase.json",
+      "commit": "c2e74fc4eb0f6ba6e942072e59566cc992cd0160",
+      "path": "analysis/r8-02-d13-exact-phase-restrictions/REPLAY_RECEIPT.json",
+      "sha256": "63638a6f1e4d8b40ddde3676a2f862b4fbadfc8fba492f13459413e094262974"
+    },
+    {
+      "name": "r7_phase.json",
+      "commit": "df1215b1c801ea99c90993869759e8dfc6e9c8c8",
+      "path": "analysis/d13-phase-11305-signed-loss/receipt.json",
+      "sha256": "20b46e493dbfb85378a879624939e0fdbf6e52b9ec53710f8454a5a5b74ce6be"
+    },
+    {
+      "name": "r7_retention.json",
+      "commit": "75576aba92b2df84aaddddbdee6887524b483d38",
+      "path": "analysis/d13-signed-retention-prime-cutoff/receipt.json",
+      "sha256": "357e17c80e1bdf5fa357a98e85e7d63b7f680457e67d794004c46d439e34c5d2"
+    }
+  ],
+  "phase": {
+    "commit": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+    "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+    "sha256": "302690798d831228200d1a7672c903e2408d1f0070d21098e53674de989ad285"
+  },
+  "rectangle": {
+    "commit": "bcf0cbdd24ab45f72c4804686ed63e0e85b7cffe",
+    "path": "analysis/d13-primitive-stock-rectangle/replay.py",
+    "sha256": "4dd990e6080b5956c81cb20e32674cbcef5341ca29629ad862d578aa1c539488"
+  },
+  "outside17": {
+    "commit": "ef22cd488388df743cd7d8018076599ba6a6565d",
+    "path": "analysis/d13-f36-outside-17/replay.py",
+    "sha256": "fd5a1fe0e7226552f2fb65221b0a61207de56835a2b8338ad6435ebe5a8f68ee"
+  },
+  "odd_bound": {
+    "commit": "086fe10c84594bcff53a1f1a035a562a93330561",
+    "path": "analysis/r7-02-synchronized-rational-span-odd-index/receipt.json",
+    "sha256": "7963c8beef278fb1f040aee28b3533063de1554bd54fbcbf92dcf2c2b7e1a220"
+  },
+  "joint": {
+    "commit": "30bf7a3cd538a7c8f7fff42df684fe56bba31155",
+    "path": "analysis/d13-joint-depth-three-exclusion/replay.py",
+    "sha256": "3f17b9e7b232571ffe6db72460cb1c090eb2f519b867532f9445033ad39d911a"
+  },
+  "joint_receipt": {
+    "commit": "30bf7a3cd538a7c8f7fff42df684fe56bba31155",
+    "path": "analysis/d13-joint-depth-three-exclusion/receipt.json",
+    "sha256": "993d641a002cc691caa6ab12a6c40da43bb59b3d275ad23f14b319ee9e4ffa8f"
+  }
+}
