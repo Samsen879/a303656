@@ -1,0 +1,52 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "sources": [
+    {
+      "pr": 553,
+      "commit": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+      "path": "analysis/native-boolean-pair-sieve-pi-gap/README.md",
+      "git_blob": "079cabbcc4ced68809462225839fc6199dcd8245",
+      "replay_filename": "553-README.md"
+    },
+    {
+      "pr": 769,
+      "commit": "92c2a50c4eb015331ab439a556666e93cc0238c9",
+      "path": "analysis/r12-boolean-sieve-growing-precision-mean-saturation/README.md",
+      "git_blob": "0ab7cdcf60081d55b73048309ee34acd7a16a4de",
+      "replay_filename": "769-README.md"
+    },
+    {
+      "pr": 773,
+      "commit": "b80801c9f122165053593eb5f2f473e73171d472",
+      "path": "analysis/r12-native-sieve-signed-endpoint-refund/README.md",
+      "git_blob": "c08ffa438140ae0d73b2e56bc9beaebdf7c69b04",
+      "replay_filename": "773-README.md"
+    }
+  ],
+  "edges": [
+    {
+      "dependent": "shared-prime endpoint projection",
+      "source": 773,
+      "type": "analytic refinement",
+      "scope": "exact fixed-period physical endpoint sum over odd Q/P, including shared prime powers"
+    },
+    {
+      "dependent": "shared-prime endpoint native control",
+      "source": 769,
+      "type": "valuation premise",
+      "scope": "literal (3,19)/(17,21) and additional depth-three exclusion"
+    },
+    {
+      "dependent": "shared-prime endpoint native control",
+      "source": 553,
+      "type": "physical support premise",
+      "scope": "a=220 mod 432 within 4 mod 216; both literal shifted endpoints"
+    }
+  ],
+  "inherited_audit": "Wave 459 / #3277",
+  "limits": [
+    "No aggregate sign claim.",
+    "No new bound on the leading coefficient, density, or finite onset."
+  ]
+}
