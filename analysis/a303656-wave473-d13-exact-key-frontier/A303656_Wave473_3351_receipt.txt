@@ -1,0 +1,5 @@
+Rejected coherent 44-key mutation: #3342 has projection evidence only.
+Rejected same-count substitution: #3342 would remove (1649, 17) instead of (693617, 1).
+Rejected same-count substitution: #3351 would remove (443713, 17) instead of (693617, 1).
+45 -> 44: only (693617, 1) closes; (443713, 17) state 1 stays open.
+#3353 f34: exact S-side recovery; both original square tests fail; no ledger change.
