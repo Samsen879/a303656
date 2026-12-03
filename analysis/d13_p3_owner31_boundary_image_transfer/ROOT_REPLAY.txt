@@ -1,0 +1,84 @@
+check_high_s.py: OK
+check_owner35.py: OK
+check_multiprime_allocation.py: OK
+MULTIPRIME.receipt.json: OK
+check_p3_29triple.py: OK
+P3-29TRIPLE.receipt.json: OK
+check_p3_floor_transfer.py: OK
+P3-29TAG1-TAIL.receipt.json: OK
+check_p3_owner35_floor.py: OK
+P3-OWNER35-FLOOR.receipt.json: OK
+check_p3_order17.py: OK
+P3-ORDER17.receipt.json: OK
+check_p3_singleton33.py: OK
+P3-SINGLETON33.receipt.json: OK
+check_p3_pair33.py: OK
+P3-PAIR33.receipt.json: OK
+check_p3_triple33.py: OK
+P3-TRIPLE33.receipt.json: OK
+check_p3_mixed_floor.py: OK
+P3-MIXED-FLOOR.receipt.json: OK
+check_p3_joint23.py: OK
+check_p3_capacity30.py: OK
+P3-CAPACITY30.receipt.json: OK
+CanonicalLift.lean: OK
+check_p3_canonical31.py: OK
+SingletonMask.lean: OK
+MixedThreshold.lean: OK
+JointLift.lean: OK
+StockCapacity.lean: OK
+StockImage.lean: OK
+check_p3_image31.py: OK
+P3-IMAGE31.receipt.json: OK
+ImageTransfer.lean: OK
+lean-toolchain: OK
+check_p3_image_transfer31.py: OK
+P3-IMAGE-TRANSFER31.md: OK
+P3-IMAGE-TRANSFER31.receipt.json: OK
+replay-p3-image-transfer31.sh: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'MixedThreshold.product_mod' depends on axioms: [propext]
+'MixedThreshold.lower_of_table' depends on axioms: [propext]
+'MixedThreshold.reject_of_table' depends on axioms: [propext]
+'MixedThreshold.adversarial_labels' does not depend on any axioms
+'JointLift.first_residue' depends on axioms: [propext, Quot.sound]
+'JointLift.first_iff_nonempty' depends on axioms: [propext, Quot.sound]
+'JointLift.unique_in_short_window' depends on axioms: [propext, Quot.sound]
+'JointLift.project' depends on axioms: [propext]
+'JointLift.lower_joint' depends on axioms: [propext]
+'JointLift.owner30_split_control' depends on axioms: [propext, Quot.sound]
+'JointLift.native_signed_lift' depends on axioms: [propext, Quot.sound]
+'JointLift.native_upper23_control' does not depend on any axioms
+'StockCapacity.project_phase' depends on axioms: [propext]
+'StockCapacity.capacity' depends on axioms: [propext]
+'StockCapacity.prefix_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StockCapacity.prefix_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonMask.singleton_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonMask.lower_from_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonMask.singleton_height' depends on axioms: [propext]
+'SingletonMask.stock_reject_mod' depends on axioms: [propext, Quot.sound]
+'SingletonMask.native_mask1' depends on axioms: [propext, Quot.sound]
+'SingletonMask.native_mask3' depends on axioms: [propext, Quot.sound]
+'SingletonMask.native_from_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalLift.crt_class' depends on axioms: [propext, Quot.sound]
+'CanonicalLift.canonical_threshold' depends on axioms: [propext]
+'CanonicalLift.cap_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalLift.cap_entry_both_heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalLift.native_prefix_threshold' depends on axioms: [propext, Quot.sound]
+'CanonicalLift.native_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StockImage.image_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StockImage.canonical_of_prefix' depends on axioms: [propext]
+'StockImage.reverse_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StockImage.progression_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StockImage.image_stock_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StockImage.native_phase_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StockImage.native_reverse_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StockImage.native_stock_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ImageTransfer.reverse_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ImageTransfer.subprogression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ImageTransfer.transfer_stock_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ImageTransfer.native_29_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ImageTransfer.native_32_35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ImageTransfer.empty_conductor_tails' does not depend on any axioms
+'ImageTransfer.native_reuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Both reverse-window transfers and the inherited stock unit replayed.
