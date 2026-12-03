@@ -1,0 +1,3 @@
+Retrieve check_high_s.py and check_owner35.py from [#3169](https://github.com/Samsen879/a303656/pull/3169), check_multiprime_allocation.py and MULTIPRIME.receipt.json from [#3216](https://github.com/Samsen879/a303656/commit/fc6afd7c711441507f01941d410282b109597fa0), and check_p3_29triple.py plus P3-29TRIPLE.receipt.json from [#3220](https://github.com/Samsen879/a303656/commit/d1e1581e0138136512b9c064576f2aea35a1daec). Hashes are in P3-FLOOR-TRANSFER.SHA256. Supply the same original caps and signed handoff. This transfer is a short replay starting from the verified preceding product receipt, not a replacement for the product replay.
+
+Run bash replay-p3-floor-transfer.sh ORDER_CAPS_ZIP HANDOFF_JSON from this directory.
