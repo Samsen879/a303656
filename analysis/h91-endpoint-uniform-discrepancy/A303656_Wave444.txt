@@ -1,0 +1,55 @@
+A303656 independent theorem index Wave 444
+Draft #3199, immutable head 127cad992cbb4daba5389b35bb8a2e2e5489032d
+Signed six-row predecessor #3196, immutable head bd12745e71610544a4963fc626c4efee4a2a49d8
+
+For a block of modulus m and total signed weight C use the strict prefix
+G_m(s)=sum_{a<s} c_a-Cs/m. Its periodic extension makes the centered
+count on every inclusive integer interval [lo,hi] equal to the sum of
+G_m(hi+1)-G_m(lo). Conditioning the integer input modulo 197 restricts
+a block residue by gcd(m,197). An affine portion reaches its extrema
+at admissible endpoints. The audit checked the nearest admissible residue
+on each side of every jump and the boundary of [0,m-1]. It rebuilt the
+signed coefficients by expanding the six row factors. Summed block extrema
+give valid envelopes even when no single native input attains all of them.
+At fixed inclusive length N the ending prefix phase is r+N mod 197.
+
+Exact upper ceilings at six decimal places, both strict:
+cap                          unconditioned   conditioned
+(1,1,1,1,1,1)                304.427772      304.378736
+(3,3,3,3,3,3)               2117.566931     2117.517895
+(1,3,1,3,1,3)                819.113710      819.064674
+These verify the published strict 304.379, 2117.518 and 820 bounds.
+They are envelope bounds, with no assertion of optimality.
+
+The short CRT class has residue 1175107921 and step 36516630239.
+Its intersection with [0,107671037103) comprises exactly 1175107921,
+37691738160, 74208368399. Direct modular Pell arithmetic gives
+six-row valuations (2,0,0,0,0,0) and v_1439=1 at every point. The
+10079 units at depth two are 6247,2163,8158. After 100W is divided by
+10079^2 the units at 1439 are 295,210,125. The nonsquare 11 modulo
+10079 forces both oriented norm coordinates to be divisible by 10079.
+The remaining odd valuation at the inert 1439 rules out that norm equation.
+The original height and residue conditions are compatible necessary
+restrictions. The seven valuations persist on the separate verified
+long stride 1032198368578629288920039.
+
+The short CRT step preserves only its defining reads. Its 596th iterate
+21765086730365 lies outside the finite window and has v_1439=2
+with unit 1006, and v_1523=1 with unit 1205. The true signed modulus-197
+block contributes -1+4/197 to [88,88]; ending the prefix at 88 gives zero.
+The discrepancy theorem counts zero hits on a fixed finite prime panel.
+The three native false passes establish no global norm or density conclusion.
+
+Source pins SHA-256
+PROOF.md e0921814a6fc6123029bb97f417d96be231c94d13afc50f26cef9093934bdaea
+ROOT_REPLAY.txt a92cc276b540374c60de991540749e9032b60a42861c6bb7bf779570def8ee44
+h91_survivor_cell_uniform_discrepancy.py caa47858eb6b4d77b8381e488ee568ac086c3c5625163260da3da08ef38b6ee1
+h91_first_joint_odd_veto.py d7a0c4783c59624f41eaf118a20f02a7b39c51389a949a92c0df725ba9f2754c
+A303656_Wave441.py 0f086bb28d03ecc68e301f40280bd433eea888107f9b22a2db7f00c61f4e5560
+A303656_Wave443.py 7f41a13459ac5b8a3df4df58915493be6d9892019c4c1a13d61c31045800285f
+
+Independent replay from the scratch directory
+python3 -I -B A303656_Wave444.py . PATH_TO_PINNED_WAVE441 PATH_TO_PINNED_WAVE443
+
+The pinned producer manifest and transcript also pass a separate cold replay.
+The helpers are in #3189 at c36d3817c6301b79673dc1ba02c0799021d21579 and #3196 at 3d7a6996a468a1fa76e1ae4a5eb1e712217e202d, respectively.
