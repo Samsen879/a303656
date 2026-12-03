@@ -11,3 +11,5 @@ python3 -I -B replay.py | cmp ROOT_REPLAY.txt -
 python3 -I -B root_check.py | cmp ROOT_INDEPENDENT.txt -
 ```
 The second replay includes the original two marked phases and the physical endpoints. The third is an independent check of Farey multiplicities including a zero-width rational singleton, true anchor divisibility, and exact rational exponent margins. These control the proof ingredients without asserting a finite simulation establishes the theorem.
+
+The independent Wave 433 audit in this folder checks the exact pre-correction #3155 head, and the proof now carries its inherited beta/2 < b < beta covariance restriction. Reproduce the finite controls with `python3 -I -B A303656_Wave433.py`. For optional byte-pin verification use the pre-correction PROOF.md at fd6392849e4a26083553d5c20b7aa9f998251345, not this scope-corrected copy.
