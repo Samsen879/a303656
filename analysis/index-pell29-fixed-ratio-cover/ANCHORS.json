@@ -1,0 +1,56 @@
+{
+  "schema": "a303656.protected-pell29.fixed-ratio-cover.v1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "changed_edge": "pr772 -> pr770, isolated +13 on the literal second protected R+M*k",
+  "pins": [
+    {
+      "pr": 770,
+      "commit": "bb5e809b506b05692852c142f88338d964804f4b",
+      "path": "analysis/r12-pell29-third-offset-obstructions-and-second-phase/verify.py",
+      "blob": "af474c7cdaf217e6c86f197e7178444bcd9a735e"
+    },
+    {
+      "pr": 829,
+      "commit": "828ba33ae673639956040ec9e1e5cf28b2c1cc16",
+      "path": "analysis/pell29-aligned-fixed-multiplier-conic/README.md",
+      "blob": "31f739f4ef8e5e8ef8fadee8996b5bd1ad2f5c6b"
+    },
+    {
+      "pr": 830,
+      "commit": "d519abeb3faf8653d6f7fc16e91443c42c03ffd2",
+      "path": "analysis/pell29-aligned-defect-local-tests/README.md",
+      "blob": "7eafecc50cbed50befe71e2008e10da2c6d18f3c"
+    }
+  ],
+  "inherited": {
+    "case": "exact two-prime 19207/1283 screens from the signed-factor audit",
+    "manifest_sha256": "aec22e7857d263d77a600acf171a46937b34930d71e6bd144f5688cc2d4cb6ce",
+    "boundary": "No transfer from local tests to a global square or norm."
+  },
+  "result": {
+    "menu_domain": "Fixed rational r in Z_47, r=1886 or 1028 mod 47^2, restricted to 2-adic passes when used as a cover.",
+    "minimum_for_local_tests": 3,
+    "explicit_local_cover": [
+      1886,
+      208674,
+      196278
+    ],
+    "two_ratio_failure_lower_density_on_full_native_index": "1138641728123/55205129798784",
+    "actual_simultaneous_failure": {
+      "representative": "125544035050027197045186",
+      "period": "250218329233852420194219",
+      "both_prior_factor_valuations": 2,
+      "failed_ratios": [
+        1886,
+        208674
+      ],
+      "auxiliary_47_valuations": [
+        3,
+        3
+      ],
+      "third_ratio_local_pass": 196278
+    },
+    "scope": "Exact obstruction to the two-fixed-ratio cover and sharp cover size for these two local tests in the named disks. No isolated integer +13 witness and no new global residual obstruction inferred."
+  }
+}
