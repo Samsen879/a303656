@@ -1,0 +1,71 @@
+{
+  "schema": "a303656.protected-pell29-signed-plus13-delta.v1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "pins": [
+    {
+      "pr": 770,
+      "commit": "bb5e809b506b05692852c142f88338d964804f4b",
+      "path": "analysis/r12-pell29-third-offset-obstructions-and-second-phase/verify.py",
+      "blob": "af474c7cdaf217e6c86f197e7178444bcd9a735e"
+    },
+    {
+      "pr": 770,
+      "commit": "bb5e809b506b05692852c142f88338d964804f4b",
+      "path": "analysis/r12-pell29-third-offset-obstructions-and-second-phase/README.md",
+      "blob": "55645966517def896de9c0a368ac107e1df13f06"
+    },
+    {
+      "pr": 772,
+      "commit": "6eea0e8bcfcd3b7d58ae5cabb1b32c7721d5520d",
+      "path": "analysis/r12-pell-direct-fourth-positive-rank-zero-obstruction/README.md",
+      "blob": "6a99ef19608dac3ae7cbc2baf609df4056d23144"
+    },
+    {
+      "pr": 832,
+      "commit": "548ca920b096546a5fb179868ccaf018c66f6074",
+      "path": "analysis/pell29-newer-first-index-native-veto/README.md",
+      "blob": "d5a1e8d0f1b6f42e998207ecf7b64b9909260135"
+    },
+    {
+      "pr": 3384,
+      "commit": "66d59ad8496a6df9c4a77a21ea5b698d74dc7385",
+      "path": "analysis/a303656-audit-770-protected-pell-native-odd-depth/PROOF.md",
+      "blob": "7f278b24ca96154ba299e9b76e63a66386de4466"
+    },
+    {
+      "pr": 3387,
+      "commit": "96aaa3e2ba65d655c6ebd947ebb00b1ffc65eb39",
+      "path": "analysis/index-pell29-matched-all-depth-787/verify.py",
+      "blob": "d9f031d8cae845e40b3cd224cd4c37e5ae7b7bae"
+    }
+  ],
+  "changes_only": "pr772 -> pr770 exact protected second progression, isolated +13",
+  "edge": {
+    "inherits": "#770 47 signed protections and second R+M*k; #772 uniform function-field exclusions retained separately; #832 first-factor p=19207 branches",
+    "non_inputs": "#3384 is about +4, #3387 executable is about +8, so neither is an isolated +13 veto",
+    "new_second_factor": {
+      "prime": 1283,
+      "tame_order": 641,
+      "roots": [
+        196,
+        441
+      ],
+      "step_leading_digit": 350,
+      "odd_index_density": "1283/411522"
+    },
+    "joint": {
+      "both_odd_index_density": "24642581/1150106870808",
+      "either_odd_index_density": "11465142685/1150106870808",
+      "exact_four_or_more_inert_odd_valuation_progression": {
+        "offset": "145152484890",
+        "period": "4596605276511"
+      },
+      "even_19207_odd_1283_progression": {
+        "offset": "17299529299431198",
+        "period": "88286997545946777"
+      }
+    },
+    "open": "No conclusion on norm existence on the complement, or on the literal #832 first 19207-even k=1098525, and no exclusion of the whole second progression."
+  }
+}
