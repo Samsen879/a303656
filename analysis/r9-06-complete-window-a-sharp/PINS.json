@@ -1,0 +1,160 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "source_heads": {
+    "R8_B_and_interfaces_pr3457": "337cbdaaecc50d16d571f14977f977f8d46f3803",
+    "physical_head_pr2060": "33075aeebf44e6392d59cb35d9ada86ae17f3936",
+    "physical_transport_pr3286": "0589bedbea4f136589ead325322b30aaa39a92a6"
+  },
+  "public_sources": [
+    {
+      "commit": "337cbdaaecc50d16d571f14977f977f8d46f3803",
+      "path": "analysis/r8-06-complete-window-seven-thirtieths/README.md",
+      "sha256": "d35c3c7ebd616eef0b57b0e9d4de01cd8cab10ef7480177fc2c1098f70f11e39",
+      "git_blob": "2ef58795b21984a13322a6e07b6ca4cbc9258ef5",
+      "url": "https://github.com/Samsen879/a303656/blob/337cbdaaecc50d16d571f14977f977f8d46f3803/analysis/r8-06-complete-window-seven-thirtieths/README.md"
+    },
+    {
+      "commit": "337cbdaaecc50d16d571f14977f977f8d46f3803",
+      "path": "analysis/r8-06-complete-window-seven-thirtieths/SHA256SUMS",
+      "sha256": "9d5887a6f25f6823a7fcaf9220a94478a2f33f9a82303e6230847b521970fc58",
+      "git_blob": "bfb182346d50f5a3ec5425b223c88b4274bfda9a",
+      "url": "https://github.com/Samsen879/a303656/blob/337cbdaaecc50d16d571f14977f977f8d46f3803/analysis/r8-06-complete-window-seven-thirtieths/SHA256SUMS"
+    },
+    {
+      "commit": "337cbdaaecc50d16d571f14977f977f8d46f3803",
+      "path": "analysis/r8-06-complete-window-seven-thirtieths/POISSON_FULL_ENDPOINT.md",
+      "sha256": "d52c1a437736bf4ad0a4d691ebe739b7252d23ee9481377f056011712ffb6330",
+      "git_blob": "48368f738143e64221783fbeb7a752406b1794d2",
+      "url": "https://github.com/Samsen879/a303656/blob/337cbdaaecc50d16d571f14977f977f8d46f3803/analysis/r8-06-complete-window-seven-thirtieths/POISSON_FULL_ENDPOINT.md"
+    },
+    {
+      "commit": "337cbdaaecc50d16d571f14977f977f8d46f3803",
+      "path": "analysis/r8-06-complete-window-seven-thirtieths/ALL_REAL_X_MONOTONICITY.md",
+      "sha256": "42b4e622a21155d630686343660ecb2a060e5f906162de2972f773cbfef7ebcc",
+      "git_blob": "972661780caeb5651b70058c4c4ccae88387474c",
+      "url": "https://github.com/Samsen879/a303656/blob/337cbdaaecc50d16d571f14977f977f8d46f3803/analysis/r8-06-complete-window-seven-thirtieths/ALL_REAL_X_MONOTONICITY.md"
+    },
+    {
+      "commit": "337cbdaaecc50d16d571f14977f977f8d46f3803",
+      "path": "analysis/r8-06-complete-window-seven-thirtieths/SECTOR_NORM_PROOF.md",
+      "sha256": "e294bcfb40c2c37213c9aab6574d0b437e130fb3ee632ee9c0ff070eb39cb304",
+      "git_blob": "4336cfe676b55341c5ea3926c664e9cbf96851f8",
+      "url": "https://github.com/Samsen879/a303656/blob/337cbdaaecc50d16d571f14977f977f8d46f3803/analysis/r8-06-complete-window-seven-thirtieths/SECTOR_NORM_PROOF.md"
+    },
+    {
+      "commit": "337cbdaaecc50d16d571f14977f977f8d46f3803",
+      "path": "analysis/r8-06-complete-window-seven-thirtieths/JOINT_SELECTOR_PROOF.md",
+      "sha256": "62134124cbb4bb859142214520cee9c34435fa0a99ac4a4de32aad3ca324fb16",
+      "git_blob": "d4c295a6f92f97551526f88ba00fc28a4f9c0c55",
+      "url": "https://github.com/Samsen879/a303656/blob/337cbdaaecc50d16d571f14977f977f8d46f3803/analysis/r8-06-complete-window-seven-thirtieths/JOINT_SELECTOR_PROOF.md"
+    },
+    {
+      "commit": "33075aeebf44e6392d59cb35d9ada86ae17f3936",
+      "path": "analysis/shared-43-127-actual-window-224201493278458/sources/2057/slice-totals.json",
+      "sha256": "7e588e3f8970a4279108586fc69b68e03690e377eec666512beba5e809665be8",
+      "git_blob": "42790cb88b630338dfd5cc242bebc05e136724ae",
+      "url": "https://github.com/Samsen879/a303656/blob/33075aeebf44e6392d59cb35d9ada86ae17f3936/analysis/shared-43-127-actual-window-224201493278458/sources/2057/slice-totals.json"
+    },
+    {
+      "commit": "33075aeebf44e6392d59cb35d9ada86ae17f3936",
+      "path": "analysis/shared-43-127-actual-window-224201493278458/README.md",
+      "sha256": "823941b9d6845159c296c3c06debcfc47c4f93ea3254e4eeffe8d90593dc15d3",
+      "git_blob": "fd5af71725d62422711a0ee9eada1a2db526a852",
+      "url": "https://github.com/Samsen879/a303656/blob/33075aeebf44e6392d59cb35d9ada86ae17f3936/analysis/shared-43-127-actual-window-224201493278458/README.md"
+    },
+    {
+      "commit": "0589bedbea4f136589ead325322b30aaa39a92a6",
+      "path": "analysis/wave461-s77-joint-head-explicit-improvement/A303656_Wave461_joint_head.txt",
+      "sha256": "9a088aa1c97b0df5f5ffb2756a0d43946181e13168fcf0af4422f137a3342ef0",
+      "git_blob": "5fda95924282ad002080e5eeb0b58754f2cef916",
+      "url": "https://github.com/Samsen879/a303656/blob/0589bedbea4f136589ead325322b30aaa39a92a6/analysis/wave461-s77-joint-head-explicit-improvement/A303656_Wave461_joint_head.txt"
+    },
+    {
+      "commit": "33075aeebf44e6392d59cb35d9ada86ae17f3936",
+      "path": "analysis/shared-43-127-actual-window-224201493278458/replay.txt",
+      "sha256": "91f9fde7391241f97356e81b78b96cd5a3be62a15c6bb76622d8fd5ff0a7d38a",
+      "git_blob": "68cec833570b3ab41427f30e6194680a2ff478b3",
+      "url": "https://github.com/Samsen879/a303656/blob/33075aeebf44e6392d59cb35d9ada86ae17f3936/analysis/shared-43-127-actual-window-224201493278458/replay.txt"
+    },
+    {
+      "commit": "538f323a0cb45a67421905ebdae3b4b61383e5e6",
+      "path": "analysis/actual-weighted-raw-m1-effective-s70/README.md",
+      "sha256": "71010d6258c91c13e094884c37391c674ce9593212ce84a8a4aab26d65f0bf20",
+      "git_blob": "3264ce360bb17863556701e55615de008f57f9ff",
+      "url": "https://github.com/Samsen879/a303656/blob/538f323a0cb45a67421905ebdae3b4b61383e5e6/analysis/actual-weighted-raw-m1-effective-s70/README.md"
+    },
+    {
+      "commit": "829974319f71a3ece53c681ed93c103d74a78942",
+      "path": "analysis/actual-window-s68-bandwise-signed-clipping/PROOF.md",
+      "sha256": "0c325781f91b203f575d363166d985c01cc2a31a6ac771992797a11fb1810b56",
+      "git_blob": "483c98a4070b15db1ccaa0a24fd183544b81721c",
+      "url": "https://github.com/Samsen879/a303656/blob/829974319f71a3ece53c681ed93c103d74a78942/analysis/actual-window-s68-bandwise-signed-clipping/PROOF.md"
+    },
+    {
+      "commit": "4bbe1026c11baefb0046abb09367da3cc0f48341",
+      "path": "analysis/actual-whole-window-effective-start-76/FINAL_WINDOW_THEOREM.md",
+      "sha256": "e67b0715f805e624877bd83cc384f40929b72da72074dfb69a1dfb48769882e6",
+      "git_blob": "05788f046f9879077b499b0431c4ca763907e419",
+      "url": "https://github.com/Samsen879/a303656/blob/4bbe1026c11baefb0046abb09367da3cc0f48341/analysis/actual-whole-window-effective-start-76/FINAL_WINDOW_THEOREM.md"
+    },
+    {
+      "commit": "2977099a04aeffd9f1fb813377af2a198cb18408",
+      "path": "analysis/research-index/wave-286/README.md",
+      "sha256": "3db6c25cdb474bb82561334cdc00a1077bcc2580a01b92cd9356ff208d561204",
+      "git_blob": "9e0a953aa5c11f291aef1e0b4799d4009e438993",
+      "url": "https://github.com/Samsen879/a303656/blob/2977099a04aeffd9f1fb813377af2a198cb18408/analysis/research-index/wave-286/README.md"
+    },
+    {
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "path": "analysis/research-index/wave-292/README.md",
+      "sha256": "5382c7451b9cb9c8c141a97c79beff196bf315a6dbf03ca2aba2b90eceb579e5",
+      "git_blob": "ac8e2512c38ebc587aece754151982aaec952f66",
+      "url": "https://github.com/Samsen879/a303656/blob/92cbc829fb5eb88adaf74e267c6c582bba410749/analysis/research-index/wave-292/README.md"
+    },
+    {
+      "commit": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "path": "README.md",
+      "sha256": "c7d946e39b2f02a59dd2e2978eeec7244c453e532015ea8ccd9564f40d5f322f",
+      "git_blob": "d6c5a708256a01001c90b3585c3ce1e5deca63c6",
+      "url": "https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/README.md"
+    }
+  ],
+  "published_external": {
+    "url": "https://arxiv.org/pdf/1802.00085v3",
+    "use": "BMOR Theorem 1.2, (1.10)-(1.11), and Corollary 1.7"
+  },
+  "snapshot_source_zip_sha256": "875ae32fbd4465c068858fde7051a3c8bdd07b47d6ff8bca58d9f907f7dbd604",
+  "snapshot_input_sha256s": {
+    "audit/independent_ledger.py": "bad1263fd076d51f8fc474bd1f9f138b44e9550b2f7f7e9f188d27803e83477c",
+    "audit/independent_bands.py": "b62d838e2cbd45793b528a04f5e1c31b31ffd4bb87d7eee4febb14b009678f2c",
+    "audit/export_unmined.py": "05976bc0717eb5db6464986a35eb282529b26df9b58f3026cbff02edac084f92",
+    "audit/reprice_conditional.py": "0a476c99e5e7623a1d38dbaed825158b32ca5a43253930cbcc6778a513aa5b7c",
+    "h_only/verify_complete_gate.py": "9ca4d1bbda16cfcbbfb609f4d4fd35c291d12f1b898504d2b20ceb24cccb687e",
+    "audit/verify_qbar_scope.py": "32f8d3f5ea7bdb9ae42f5ae27054b0fea509f7da5a1b4b1b40acc658e0800ae7",
+    "audit/independent_marker.py": "16c62ea4b6a649210bf45a1967da9ad14287227a9885b90f52e7e67f7bffcc52",
+    "audit/independent_histogram.cpp": "38da3ff4ec2329fc268db3d449ff917afd3bfb4824465427c66670241b93004c",
+    "audit/independent_histogram.json": "0d21152551edfe47f13e96541e4927808d5ec6b44e76ade9ecbbb7ec9dfcaadc",
+    "audit/inputs/graph_allocation_literal.json": "0499fbd1c6cd610b74b8c3bb3747f2e81bd3b7ffc5060a9f14566c80092d9462",
+    "audit/inputs/joint_selector_exact_table.json.gz": "950d6c4b15223b92b0b3236a635de65017bc40ccb1a1842f42ee19c59f455558"
+  },
+  "reconstruction": {
+    "head_slices.json": "Scores and refunds extracted from the exact #2060 slice and replay files.",
+    "histogram.json": "Initial positive bins from the R9-06 snapshot, with runtime metadata removed. --cold regenerates every bin.",
+    "selector.json": "Lossless dictionary encoding of the frozen literal table, with the reconstructed original uncompressed SHA-256.",
+    "allocation.json": "Exact R9 rational allocation file.",
+    "python_sources": "Selected arithmetic routines from the authenticated R9 sources with unused command-line interfaces removed. The marker is reading the lossless decoded table in memory."
+  },
+  "inherited_obligations": {
+    "head_and_original_phase": "#2060 and #3286, head mean, chooser and joint refund. Only the 216-slice arithmetic is replayed.",
+    "adaptive_floor_and_history": "#2138, #2060 and #3457 joint selector, adaptive threshold and low-history moments.",
+    "ap_raw_diagonal": "#2214 with the original weighted AP main, #2138 and Waves 286 and 292 on marked complete raw cofactor and tower and diagonal charges.",
+    "signed_tail": "#2219 and #3457 sector proof, original Haar tail, bands, and terminal. The new graph substitution preserves this interface.",
+    "transport": "#3457 Poisson, sector comparison, and half-line results. The new endpoint and graph proofs are included in this draft."
+  },
+  "R8_A_comparison_provenance": {
+    "R8_snapshot_sha256": "47c7208b1ada32c3f9b49b405c9985d493ea8554e6aa4fb39dee0530aa0558f8",
+    "R9_snapshot_comparison_file": "REPORT.md",
+    "scope": "Prior A's exact exponent and cap are comparison inputs. Neither A nor B is repriced in this draft."
+  }
+}
