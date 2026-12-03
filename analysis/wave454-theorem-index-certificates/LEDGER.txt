@@ -1,0 +1,201 @@
+A303656 Wave 454 — theorem index and certificate ledger
+Snapshot 2026-12-03 UTC. Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Index draft #787 at 92cbc829fb5eb88adaf74e267c6c582bba410749.
+All six listed drafts were read at the exact heads below. Their 43 changed
+paths were authenticated by Git blob. The 41 local files matched directly;
+the two #3245 publication-only text files matched after hashing their
+read-back bytes in memory. A replay below refers to an execution in this
+audit. Inheritance refers to a cited premise or a predecessor certificate.
+Dependency arrows are mathematical or executable edges.
+
+#3230  ed8eef6311fb0dd96d3756247f3ff97250f2c59c
+https://github.com/Samsen879/a303656/tree/ed8eef6311fb0dd96d3756247f3ff97250f2c59c/analysis/d13-fixed-u-mixed-qp3-j9-composition
+Status: conditional exhaustion of the original mixed qp3 phase-9 chart
+for fixed receiver 1694572635, massive complement H|d, high t, original
+negative-L and positive-trace signs, and both literal height cuts.
+Fresh in this audit: the full composition output matches ROOT_REPLAY.txt.
+The two pure-stock joins cover 33 original prime-power packets, give zero
+in both phase-nine classes, and recover an exact j=2 control failing both
+integer squares. Multiplicity-aware allocation regenerates 74 signed
+low-s keys and 5,000 one-prime lanes in 12 high-s sectors. The inherited
+entry, stock exclusivity and residual-prime floor remain premises.
+Inherited exclusion certificates: #3021 afce35094cbf8d84491ebf1eda56d9ed6b516f84
+and #3153 9a05d4e98b4994b7d2ff48e85abf04fabc7c8c43 for low s;
+#3165 1f0739dbea3321160177e0a1657667fc3c20f785 and #3209
+835630dd9a1ac080bf4c58fe7262fc4a609f73d5 for high s. #3209 now has head
+9f12072d2b28dea0e8f67b0a7529bdfee2fa3d63; its proof and receipt read back
+with the same blobs 0963ef8e295dfb35e7767122ce0ef99bbf89a546 and
+01dbda0cb68e7ff298d5c859e20443ab9026287b at both commits.
+Entry #3160 7f4fcbd2d1a17841103352d412e22f741f5f0928. Byte inputs also
+pin #2691 34e9a45740dab59c18303239e30d568f2b555aa5 (archive locator),
+#3016 1a43c693f52966548e453250017e3fd3d3be2db7 (height handoff) and
+#2757 1f6e8c7e1b17e6c2e4c2aca395774fa748e42a10 (projection data).
+
+#3240  ea55c492c1e2bb84548fac458593c3899a6df6a5
+https://github.com/Samsen879/a303656/tree/ea55c492c1e2bb84548fac458593c3899a6df6a5/analysis/d13-partial-complement-low-t
+Status: exact signed-axis split via tau=v3(t), J=gcd(d,H), and ek=N.
+Interior tau forces j=v3(L)=0; phase-nine low t forces tau=0. The first
+J=1 projection has two exact residue classes and puts f28 in e.
+Fresh: replayed both genuine archived axes and all endpoint and projected
+controls byte for byte. Depends on #2564 86c81807287d733f8674ce4cd77e1a486846dd1a,
+#3160 above, and the inherited f28 prime certificate from #3236
+fad8d9ae2b86c030055841e1abd0b5cdedb43775. Only the size comparison is
+performed by #3240's checker.
+Citation repair in this ledger: the #3240 paper prints
+ed8eef6311fb0dd96f67b0a7529bdfee2fa3d63 for #3230; that ref fails readback.
+Use ed8eef6311fb0dd96d3756247f3ff97250f2c59c. The helper is anchored by
+SHA-256 9c4a3b70a72ae77666c3de3b0f5779b3b3a9659edc67f1fc170e53d21350089b
+and actual blob 16e3659d31701ebd7860064b2bcee8c3feec3efc.
+Separate local Wave 453 trims this outside cell to residual u>2^48 and
+one through four residual prime occurrences. The original integer squares
+and broader witness-to-axis implication remain open in that cell.
+
+#3245  56093b9de28373ca421e37ddd83a37fa6baf9540
+https://github.com/Samsen879/a303656/tree/56093b9de28373ca421e37ddd83a37fa6baf9540/analysis/d13-p3-owner33-coupled-pair
+Status: six original high-s F=p3 triple rows with two owner-33 factors
+are excluded by their product mask and coupled floors. 342 -> 336 open
+out of 485 projected rows. Both physical cuts and repeated factors stay.
+Fresh: reconstructed and matched the 5,061,200-address unit product in
+two traversal orders, both native Lean tables, and the threshold kernel
+at Lean 4.28.0. Full output and numerical receipt matched exactly.
+Inherited: #3239 at 07035d320aa9250b8d5247efe726ad4c0b64cd83 supplies
+the singleton prefixes. Earlier stock certificates remain inputs.
+In particular the genuine mask reads ab mod 17, not a or b individually.
+The omitted-address control tests completeness separately from unit gcd.
+
+#3249  303d10d3278df0ed9e14c3191d28cd96f2bdd000
+https://github.com/Samsen879/a303656/tree/303d10d3278df0ed9e14c3191d28cd96f2bdd000/analysis/d13_j9_p3_three_owner33
+Status: excludes the two final all-owner-33 rows (s=1886881 and 2547841,
+tag 1) of the same high-s F=p3 inventory. 336 -> 334 projected rows
+still open out of 485. Multiplicities, literal quotient, and two cuts
+are retained. Fresh: exact receipt and Lean 4.28.0 replay, including
+two traversals of 6,506,037 new addresses and omission control.
+Inherited: #3245 at the head above supplies the pair receipt and flat
+overlay; OrderedTrace.lean is from #3235
+1b4e553f896fffbe8c4bd8a19d7b24e0ff3bb10b. Exact witness-to-quotient,
+allocation, stock orders and predecessor floors remain premises. Lean
+checks the finite kernels and masks; the numerical stock folds replay
+separately. The open rows belong to F=p3, separate from #3230's F=qp3.
+
+F=p3 projected inventory, with predecessor certificates inherited:
+485 at #3216 fc6afd7c711441507f01941d410282b109597fa0; #3220
+d1e1581e0138136512b9c064576f2aea35a1daec supplies the first exclusion;
+431 at #3222 a788a4aa26d9605961487dc3616d5e56b440e309 (54 cumulative);
+430 at #3224 1d6bdcb432f4cb74a736c9d184751e47117b4929;
+366 at #3229 d27790026fb3fc0bfa599bce5fb4d12441b46212;
+352 at #3235; 342 at #3239; 336 at #3245; 334 at #3249.
+
+#3250  a382917affdde82aea01d0a933ea8d7ef400fc3a
+https://github.com/Samsen879/a303656/tree/a382917affdde82aea01d0a933ea8d7ef400fc3a/analysis/h91-all-monomial-norm-obstruction
+Status: over L=Q(sqrt(10),sqrt(11)), G(U^m) is irreducible for every
+positive integer m. The fixed factor has odd valuation in the required
+cofactor, obstructing a rational-function relative norm after any such
+monomial substitution for all six allocations of the frozen even branch.
+The original cofactor and orientation come from #3208
+4cc514239eb6b380e43dfa6002b7a944dd4e380d. The algebraic height reduction
+uses Voutier's theorem, https://arxiv.org/pdf/1211.3110#page=3.
+Fresh: witness generation and the separate verifier matched bytes, with
+550 prime exponents, 1,650 first Hensel lifts, rational height bounds and
+three classes of negative controls. Checked the root degree and the norm
+induction, where i in the root field absorbs the sign for exponent two.
+Arbitrary original integer cofactors and a tenth frozen witness remain
+outside this rational-function result.
+
+#3251  aaac3249ae5f394900181f35cc8973f78ef464f0
+https://github.com/Samsen879/a303656/tree/aaac3249ae5f394900181f35cc8973f78ef464f0/analysis/gap24-macroscopic-absolute-barrier
+Status: native high-top F3 angular partner incidence in phases 73 and
+181, uniform over norm offsets for the prescribed angle bands. On the
+averaged one-bottom complement with (log log X) X^(17/20) <= Delta <=
+X^(7/8), the absolute residual covariance is sharp remaining overlap
+plus mu^2 + o(mu^2), hence at least (2-o(1))mu^2. Disjoint macroscopic
+supports give a negative signed contribution. The sharp-overlap target
+(215/112) mu^2, the corresponding signed estimate and a pointwise
+Boolean theorem remain open.
+Fresh: exact finite replay of native marks, angular controls, both
+time atoms and exponent checks. Checked the centered overlap identity
+by summing the two signs separately. Asymptotics use inherited
+#3246 2a47a78af00bc152f243f45d0ef96e8571416bef (paid physical complement),
+#3138 bce5f7c549e553c146767cf6ebda51559988a974 (joint first count),
+#3092 d7d3615b041e8bff950fdd47752bbbe0b0cf4fcd (signed Brun weights),
+#3113 3228d51382f0d1e7d4722868ac775edf40dff9b3 (squared top weights)
+and #3080 74a26c37bf13db41edd97b161033ebdb28d311b4 (short survivor bound).
+The finite replay does not supply these analytic estimates.
+
+Historical priority continuity
+All thirteen live head IDs match the historical pins in the #787 audit
+graph. These entries retain their previous status and scope. No onset
+frontier changes follow from this delta.
+https://github.com/Samsen879/a303656/blob/92cbc829fb5eb88adaf74e267c6c582bba410749/analysis/research-index/audit.json
+https://github.com/Samsen879/a303656/blob/92cbc829fb5eb88adaf74e267c6c582bba410749/analysis/research-index/LATEST.md
+#367 71d8af2349acfc9cd77a1e15d98aafa6a711441b weighted 216 slices; retain
+proof edges #340/#357/#360/#208/#212.
+#356 20b4b6ceca75cec0750a76140e3c2dfe3e7bf745 fixed 68 CRT rows on 4,788
+native cases; retain input chain #354/#341/#338/#331/#335 and the
+conditional-strip 24/25 versus whole-block 21/25 distinction.
+#693 f563e903d1c083157a5ff3f94d906ce220a12cdf original 19,487,171-parent
+seed through depth 11; retain #205 and the #345 121-row data ancestry.
+#765 969d79bab53340ed6aaf46f2904207ccda1ddc07
+#766 f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb
+#767 923b5cc1d36d13f455233e2f0bdcf7439ab864d6
+#768 6ba2498138db49cef716b33bf6accd800d060edc
+#769 92c2a50c4eb015331ab439a556666e93cc0238c9
+#770 bb5e809b506b05692852c142f88338d964804f4b
+#771 b5297aa0d37c536c679196bbed794c2ffc8abc77
+#772 6eea0e8bcfcd3b7d58ae5cabb1b32c7721d5520d
+#773 b80801c9f122165053593eb5f2f473e73171d472
+#774 cc422d7177ff28206aba16b8946c4e8ad3fbbfa3
+Retain the ordinary-height and formula scopes of #765/#768, the
+#771/K9 first-32-row-only bridge, and all proof, code and comparison
+edge types in the pinned graph. Historical calculations were not rerun.
+
+Parent read-back and replay addendum, same UTC snapshot
+The statements above reflect the six heads at the beginning of this audit.
+The current p3-only triple ledger is 328 of 485 projected rows open after
+#3252, not 334. The two counters below are not part of that ledger.
+
+- #3240 prose pin repaired at 9287b525ef7a985d07bcafb238bbfa66b1a8bcbf;
+  the Wave 452 executable and replay receipt are unchanged.
+  https://github.com/Samsen879/a303656/commit/9287b525ef7a985d07bcafb238bbfa66b1a8bcbf
+- #3252 9ca2157b1dc937143b57fe137d0941f29126b627 extends #3249. A
+  labeled minimum over three separate owner floor tables, with the
+  original marked mod-17 square mask and both physical cuts, excludes
+  six mixed-owner rows (334 to 328). Lean and Python replay matched
+  the native threshold receipt; predecessor stock products were pinned
+  but not rerun. The adversarial owner swap and a neighboring survivor
+  distinguish the exact calculation from unordered floor pooling.
+  https://github.com/Samsen879/a303656/commit/9ca2157b1dc937143b57fe137d0941f29126b627
+- #3253 c6a1ffa858200988daf50d4ace285fe98ca1fccc uses the #3208 native
+  cofactor and #3250 root tower for a different nonmonomial family,
+  T=aU+b/U with nonzero integral ab, and odd-degree rational pullback.
+  The 24,999 gap-discriminant checks and two genuine finite-field
+  controls matched. Arbitrary original cofactors remain open.
+  https://github.com/Samsen879/a303656/commit/c6a1ffa858200988daf50d4ace285fe98ca1fccc
+- #3254 3044c14c7b1aa50b2efc4bde1b6649ac34760a93 extends #3240 with
+  #3236 and #3230 exact source pins. Separately for the outside-chart
+  low-t phase-9 cell (tau,J)=(0,1) and receiver 1694572635, all exact
+  factored-only and residual cofactors u<=2^48 are excluded. GMP cold
+  full and direct-prefix replays and restored-stock endpoint controls
+  passed. Six residual stocks have no prime <=2^42; one to four
+  prime occurrences above the cofactor cut remain.
+  https://github.com/Samsen879/a303656/commit/3044c14c7b1aa50b2efc4bde1b6649ac34760a93
+- #3255 57cfae75ce57912ddb99343a3e1a46cbcd4e1e68 extends the separate
+  shallow signed state 191 product-mask line, including #3248. Both
+  physical orientations of the equal odd multiplier shared unique
+  p+1-label subfamily are excluded by two exact unit-norm stock
+  calculations. Both signed controls, the stripped-stock control and
+  700 allowed labels replay. Distinct labels have a capacity interface
+  but are not closed. No complete signed key in the shallow ledger
+  was retired here.
+  https://github.com/Samsen879/a303656/commit/57cfae75ce57912ddb99343a3e1a46cbcd4e1e68
+- #3256 d497ab8e0a09f5b91965da6100daaa0be7fc8aae extends #3251 with
+  #3034, #3138 and #3246 dependencies. Original signed-vector angles
+  of width log(X)^(-a), a>log(2), produce o(mu^2) start-averaged
+  sharp overlap. The positive partner count is uniform in the actual
+  real start. Both phases, both anchor branches and both physical atoms
+  replay; analytic estimates use the corrected Henriot theorem.
+  The full sharp overlap and pointwise threshold remain open.
+  https://github.com/Samsen879/a303656/commit/d497ab8e0a09f5b91965da6100daaa0be7fc8aae
+
+No change to the existing onset frontier or to the historical priority
+pins. The new items distinguish replayed certificates from inherited
+assumptions and do not claim a new original frozen witness.
