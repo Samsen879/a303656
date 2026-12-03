@@ -1,0 +1,49 @@
+{
+  "schema": "a303656.conditional-gaussian-projection.v1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "pins": [
+    {
+      "pr": 208,
+      "commit": "44bbb5b97bad5ff75649cb48895be9ed92d0f390",
+      "path": "analysis/r10_actual_gaussian_growing_profile/README.md",
+      "blob": "17fbb2a48d6519c7d12ebed5b759e6cdceb55915",
+      "role": "actual Gaussian L2 and class-size error"
+    },
+    {
+      "pr": 212,
+      "commit": "6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60",
+      "path": "analysis/r10_actual_sun_exception_density/README.md",
+      "blob": "fb33cf88510d34e332c9ef003e08c843a201f0c2",
+      "role": "Haar zero projection and fixed-slice Portmanteau"
+    },
+    {
+      "pr": 367,
+      "commit": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+      "role": "integrated inequality and declared analytic scope"
+    }
+  ],
+  "follows": {
+    "prior_manifest_sha256": "9f74d15f0f8db04eaebdc40626d34cc22b8302f5248408da695d00f007b9c2ad",
+    "scope": "prior #367 physical denominator and target-law controls, inherited"
+  },
+  "result": {
+    "scope": "Haar L2 disintegration for arbitrary q and fixed progression d,r; exact physical target indexing and incomplete turn only. No uniform finite exception cap or onset.",
+    "carry": "E_r[(H-H_q)^2]=E_r[(H-H_lcm(d,q))^2]+E_r[(H_lcm(d,q)-H_q)^2]",
+    "native_control": {
+      "q": 60,
+      "d": 216,
+      "r": 2,
+      "refinement": 1080,
+      "shell": "53/800",
+      "cross": "-101/480",
+      "naive_difference": "-851/2400",
+      "finite_endpoints": "X<n<=2X, X=2^(2^64)",
+      "finite_shell": "53/800+21/(400*N_2)"
+    },
+    "negative_visibility": "same native shell vanishes in residue 23; old countercontrol there does not detect the squared-error carry",
+    "inherited": "existence of L2 Haar profile and Fourier energy from #208/#212; analytic integer transfer and #367 upper receipt with no new cap"
+  }
+}
