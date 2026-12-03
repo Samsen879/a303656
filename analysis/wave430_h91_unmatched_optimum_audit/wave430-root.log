@@ -1,0 +1,20 @@
+CRT compatible clauses 290 omitted necessarily synchronized root pairs 221
+integer guards numpy 2.3.5 intp 64 resonance sum 189114 largest int32 threshold 59323 CRT product bound 2052098048 largest period lcm 1003241527 pair+tail bound 51676971008
+independent endpoint floor 250017 components (125240, 132388, 7611)
+stage one 3407 fired 313 candidate 12975 true signature candidate 12975 empty signature passing 198 cache groups 3354
+independent direct parent checks [(1, 0), (13, 0), (72, 0), (103, 2), (197, 0), (246131, 0), (2000000006444778, 0), (1999999990000001, 0), (2000000010000001, 2)]
+recomputed survivor 1999999990414888 pairs/Gbar/lower/unmatched/reads/cost (5549, 54923, 129073, 132584, 54, 132638)
+recomputed survivor 1999999992017877 pairs/Gbar/lower/unmatched/reads/cost (5652, 54923, 128867, 132518, 54, 132572)
+recomputed survivor 1999999993620866 pairs/Gbar/lower/unmatched/reads/cost (5800, 54923, 128571, 132376, 54, 132430)
+recomputed survivor 1999999995223855 pairs/Gbar/lower/unmatched/reads/cost (5624, 54923, 128923, 132521, 55, 132576)
+recomputed survivor 1999999996826844 pairs/Gbar/lower/unmatched/reads/cost (4787, 60755, 118933, 122949, 60, 123009)
+recomputed survivor 1999999998429833 pairs/Gbar/lower/unmatched/reads/cost (5529, 54923, 129113, 132709, 57, 132766)
+recomputed survivor 2000000000032822 pairs/Gbar/lower/unmatched/reads/cost (5515, 54923, 129141, 132700, 57, 132757)
+recomputed survivor 2000000001635811 pairs/Gbar/lower/unmatched/reads/cost (5567, 54923, 129037, 132676, 54, 132730)
+recomputed survivor 2000000003238800 pairs/Gbar/lower/unmatched/reads/cost (5601, 54923, 128969, 132675, 50, 132725)
+recomputed survivor 2000000004841789 pairs/Gbar/lower/unmatched/reads/cost (5597, 54923, 128977, 132584, 58, 132642)
+recomputed survivor 2000000006444778 pairs/Gbar/lower/unmatched/reads/cost (6408, 54923, 127355, 131316, 54, 131370)
+recomputed survivor 2000000008047767 pairs/Gbar/lower/unmatched/reads/cost (5566, 54923, 129039, 132581, 54, 132635)
+recomputed survivor 2000000009650756 pairs/Gbar/lower/unmatched/reads/cost (5562, 54923, 129047, 132639, 55, 132694)
+stage-two rejection floor among stage-one widths 137471 exact first and second [(123009, 1999999996826844), (131370, 2000000006444778)]
+full-band proof for unmatched+reads, distinct from endpoint+reads
