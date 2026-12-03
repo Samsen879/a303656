@@ -1,0 +1,3 @@
+# D13: exclude the original shallow owner-33 diagonal pairs
+
+This is only the original fixed-U j=1 (222241,1) diagonal owner-33 part described in [#3217](https://github.com/Samsen879/a303656/pull/3217). The receiver and all literal original square differences are reconstructed. At p=q, exact square-root height cuts and owner order give the original progression classes. Opposite order CRT reproduces 4719 candidates; further necessary square masks leave exactly 76, whose stock gcd and direct p-squared tests exclude every candidate. Run python3 -I -B check.py ROOT with the pinned native overlay and the #3200 receipt named in the source. Distinct prime pairs and singleton paths are not retired.
