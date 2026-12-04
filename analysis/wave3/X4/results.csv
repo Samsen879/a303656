@@ -1,0 +1,59 @@
+instance,allowed_primes,cells,decision,certificate,solver,seconds
+control-beta-315,18,315,COVER,certificates/control-beta-315.json,PySAT CaDiCaL 1.9.5,0.807978
+control-erdos-24,6,24,COVER,certificates/control-erdos-24.json,PySAT CaDiCaL 1.9.5,0.090506
+negative-3-5-c00-n315,10,99225,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.005978
+negative-3-5-c01-n315,10,99225,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.003450
+negative-3-5-c10-n315,10,99225,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.003846
+negative-3-5-c11-n315,10,99225,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.006236
+negative-3-5-c00-n945,12,893025,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.007984
+negative-3-5-c01-n945,12,893025,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.007840
+negative-3-5-c10-n945,12,893025,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.007967
+negative-3-5-c11-n945,12,893025,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.007698
+negative-3-5-c00-n3465,18,12006225,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.142163
+negative-3-5-c01-n3465,18,12006225,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.275251
+negative-3-5-c10-n3465,18,12006225,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.108140
+negative-3-5-c11-n3465,18,12006225,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.270621
+negative-3-5-c00-n15015,20,225450225,UNSAT (exact fibre bound),bounds.json,exact fibre count,5.217699
+negative-3-5-c01-n15015,20,225450225,UNSAT (exact fibre bound),bounds.json,exact fibre count,4.146309
+negative-3-5-c10-n15015,20,225450225,UNSAT (exact fibre bound),bounds.json,exact fibre count,4.749078
+negative-3-5-c11-n15015,20,225450225,UNSAT (exact fibre bound),bounds.json,exact fibre count,4.731613
+cal-2-3-inert-n315,9,99225,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.002409
+cal-2-3-all-n315,9,99225,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.006413
+cal-2-3-inert-n945,11,893025,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.013523
+cal-2-3-all-n945,11,893025,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.009415
+cal-2-3-inert-n3465,17,12006225,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.304555
+cal-2-3-all-n3465,18,12006225,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.712024
+cal-2-3-inert-n15015,20,225450225,UNSAT (exact fibre bound),bounds.json,exact fibre count,1.334807
+cal-2-3-all-n15015,22,225450225,UNSAT (exact fibre bound),bounds.json,exact fibre count,6.896318
+cal-2-5-inert-n315,11,99225,COVER,certificates/cal-2-5-inert-n315.json,exact constant fibre,0.000121
+cal-2-5-all-n315,11,99225,COVER,certificates/cal-2-5-all-n315.json,exact constant fibre,0.000189
+cal-2-5-inert-n945,13,893025,COVER,certificates/cal-2-5-inert-n945.json,exact constant fibre,0.000149
+cal-2-5-all-n945,13,893025,COVER,certificates/cal-2-5-all-n945.json,exact constant fibre,0.000136
+cal-2-5-inert-n3465,18,12006225,COVER,certificates/cal-2-5-inert-n3465.json,exact constant fibre,0.000496
+cal-2-5-all-n3465,18,12006225,COVER,certificates/cal-2-5-all-n3465.json,exact constant fibre,0.000448
+cal-2-5-inert-n15015,22,225450225,COVER,certificates/cal-2-5-inert-n15015.json,exact constant fibre,0.003761
+cal-2-5-all-n15015,22,225450225,COVER,certificates/cal-2-5-all-n15015.json,exact constant fibre,0.003638
+cal-3-7-inert-n315,8,99225,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.013631
+cal-3-7-all-n315,12,99225,COVER,certificates/cal-3-7-all-n315.json,exact constant fibre,0.000198
+cal-3-7-inert-n945,10,893025,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.017276
+cal-3-7-all-n945,17,893025,COVER,certificates/cal-3-7-all-n945.json,exact constant fibre,0.000212
+cal-3-7-inert-n3465,16,12006225,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.070210
+cal-3-7-all-n3465,21,12006225,COVER,certificates/cal-3-7-all-n3465.json,exact constant fibre,0.000729
+cal-3-7-inert-n15015,18,225450225,UNSAT (exact fibre bound),bounds.json,exact fibre count,0.472964
+cal-3-7-all-n15015,24,225450225,COVER,certificates/cal-3-7-all-n15015.json,exact constant fibre,0.010471
+cal-5-7-inert-n315,9,99225,COVER,certificates/cal-5-7-inert-n315.json,exact constant fibre,0.000081
+cal-5-7-all-n315,12,99225,COVER,certificates/cal-5-7-all-n315.json,exact constant fibre,0.000081
+cal-5-7-inert-n945,11,893025,COVER,certificates/cal-5-7-inert-n945.json,exact constant fibre,0.000140
+cal-5-7-all-n945,16,893025,COVER,certificates/cal-5-7-all-n945.json,exact constant fibre,0.000181
+cal-5-7-inert-n3465,16,12006225,COVER,certificates/cal-5-7-inert-n3465.json,exact constant fibre,0.000757
+cal-5-7-all-n3465,21,12006225,COVER,certificates/cal-5-7-all-n3465.json,exact constant fibre,0.000941
+cal-5-7-inert-n15015,19,225450225,COVER,certificates/cal-5-7-inert-n15015.json,exact constant fibre,0.008515
+cal-5-7-all-n15015,24,225450225,COVER,certificates/cal-5-7-all-n15015.json,exact constant fibre,0.008225
+cal-7-13-inert-n315,9,99225,COVER,certificates/cal-7-13-inert-n315.json,exact constant fibre,0.000088
+cal-7-13-all-n315,12,99225,COVER,certificates/cal-7-13-all-n315.json,exact constant fibre,0.000096
+cal-7-13-inert-n945,11,893025,COVER,certificates/cal-7-13-inert-n945.json,exact constant fibre,0.000170
+cal-7-13-all-n945,15,893025,COVER,certificates/cal-7-13-all-n945.json,exact constant fibre,0.000181
+cal-7-13-inert-n3465,17,12006225,COVER,certificates/cal-7-13-inert-n3465.json,exact constant fibre,0.001211
+cal-7-13-all-n3465,20,12006225,COVER,certificates/cal-7-13-all-n3465.json,exact constant fibre,0.001135
+cal-7-13-inert-n15015,20,225450225,COVER,certificates/cal-7-13-inert-n15015.json,exact constant fibre,0.023256
+cal-7-13-all-n15015,31,225450225,COVER,certificates/cal-7-13-all-n15015.json,exact constant fibre,0.022345
