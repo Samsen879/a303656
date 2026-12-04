@@ -1,0 +1,66 @@
+A303656 independent audit for #3708–#3711 and #3713
+Baseline #3712 9adeb86b8866dcaaebb35bf30b349e260447108a
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d
+Six GitHub draft heads read twice, open and unmerged. All 37 cutoff paths matched API counts and each public manifest checked.
+Readback checked 12 additional public predecessor files. Cutoff, exact heads, maintenance exclusion and all typed dependency joins verified.
+No GitHub writes or later drafts read.
+
+Independent standalone Lean replay (fresh build; exit 0)
+  LEAN_BIN=lean bash replay.sh
+  Official Lean 4.28.0 Std, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, x86_64-unknown-linux-gnu, Release.
+  The included TerminalParity.lean matches the immutable #3705 source byte for byte.
+  CORE_OUTPUT.txt   11 rows SHA-256 4f66cdb3271299168b3bf10aa93f25789eb93c3b5a83a25de4884b5fa9d2801d
+  NATIVE_OUTPUT.txt  4 rows SHA-256 b1845f68b739dd07c81496a1b8b5e8b21bafc5b5794721aad231275b767a2e10
+
+Independent official Lean checkpoint output
+OddPrimeLift.lean: OK
+ExpResidualLift.lean: OK
+NativeOddLift59.lean: OK
+CORE_OUTPUT.txt: OK
+NATIVE_OUTPUT.txt: OK
+README.md: OK
+SOURCE_PINS.txt: OK
+replay.sh: OK
+lean-toolchain: OK
+prior/TerminalParity.lean: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'OddPrimeLift.binomial_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPrimeLift.odd_base_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPrimeLift.pow_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPrimeLift.exact_power_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPrimeLift.integral_unit_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPrimeLift.even_base_adverse' depends on axioms: [propext]
+'ExpResidualLift.pow_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExpResidualLift.normalized_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExpResidualLift.quadratic_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExpResidualLift.quadratic_positive_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExpResidualLift.nonsimple_adverse' depends on axioms: [propext]
+Cold replay passed for the odd-prime lift and normalized isometry.
+'NativeOddLift59.native_lift_reads' does not depend on any axioms
+'NativeOddLift59.native_p59_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeOddLift59.reduced_digit' does not depend on any axioms
+'NativeOddLift59.quadratic_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cold replay passed for the p=59 lift control.
+
+Independent arithmetic and immutable finite replay (exit 0)
+  python3 -I -B spotcheck.py --stage STAGE
+49 immutable files matched SHA-256 and Git blob.
+3708 receipt.txt byte identical sha256=603879b0058cfc5537571c28a42b3088479ce8179e5206acfbdecb367c09eca8
+3708 supplemental sha256=acd5d6450f5cc5804afe6f7e82734d2356bf296aa81136e2a9853ae29af65c3c Seven complete native shift-6 prime orbits exclude the exceptional/retained primes.
+3710 receipt.json byte identical sha256=3f98af860a7b293378de01df8790401b6de5cfa6b1805534c86a6e3295269c1a
+3711 receipt.txt byte identical sha256=d1475b3cb029557e0d913d3452e811587ffe590888f042741d7f2f25d6671fd8
+3713 receipt.txt byte identical sha256=1d0f928f91ed1aa17fa3976b2585c922966d75a1047e430fdfd65009c044e525
+3713 supplemental sha256=933de03f55d1b014d92cc2babb631b077687f94fce40d8205eb90a53531ded44 Both asymptotic CRT charts give the required alpha, v13 and nonvanishing at 5.
+Lean logs and bundled prerequisite bytes matched; the fresh kernel build uses pinned replay.sh.
+Pell: genuine E=460 gives indices 1,24379,1; the opposite-root control stays excluded.
+Pell: replacing actual E=12 by 1 loses the exterior-clock equality on the real 8723387 control.
+Lean native arithmetic cross-check: 59-adic depth rises from one to two; p=2 and the double-root controls differ.
+Gap-24: separate CRT chart samples, nonconstant degenerate quadratics, and exact sieve margin; rowwise only.
+D13: regenerated donor lattice radius and distinguished the fixed receiver from both own energies.
+D13: offset 2317 passes both local square gates but is not a zero-offset literal mate.
+
+External sieve parameter
+  The pinned draft cites https://gauss.math.yale.edu/~ho2/doc/Affine22.pdf#page=29 .
+  The original URL was not retrievable in the web reader. The published DHR parameter beta_4=9.0722... was corroborated by
+  https://academic.oup.com/imrn/article/2019/11/3498/4321716 .
+  The finite chart and exponent checks are separate from the asymptotic sieve and do not establish simultaneous alignment across rows.
