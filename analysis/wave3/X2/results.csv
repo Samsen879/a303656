@@ -1,0 +1,27 @@
+component,command,exit_code,runtime_s,key_values_claimed,key_values_observed,match
+C1,python3 scripts/verify_public_repository.py,0,7.374,exit 0,PASS; A303656 UNRESOLVED; frozen SHA-256 in log,MATCH
+C2,python3 analysis/triage_wave_2026_11_14/tools/replay.py,0,1.109,"29 C21 budgets, margin 2465867/878169600; 80/60/46; 33 C22 budgets; base 155932663/190512000; maximum 4238011529/4390848000 at (11,11); slack 152836471/4390848000",TRIAGE_REPLAY_PASS; all listed fractions and counts match,MATCH
+C2,python3 analysis/triage_wave_2026_11_14/tools/check_joint_wieferich.py,0,0.060,five named examples; none joint,"11,1006003: 3 only; 20771,40487,1645333507: 5 only; all 3 mod 4",MATCH
+C2,sha256sum -c SHA256SUMS,0,0.017,package SHA256SUMS,manifest passed,MATCH
+C2,python3 c21_frozen/verify.py,0,0.173,frozen summary; 29 budgets; margin 2465867/878169600,29 budgets and margin 2465867/878169600; exact frozen JSON equality,MATCH
+C2,python3 checks/c22_independent_budget.py,0,0.132,80/60/46; 33 budgets; base 155932663/190512000; maximum 4238011529/4390848000; slack 152836471/4390848000,"exact stated counts, fractions and 225-cell check for four parity pairs",MATCH
+C2,python3 checks/root_c21_check.py,0,0.161,29 budgets and frozen root C21 data,29 budgets; margin 2465867/878169600; frozen data match except seconds,MATCH
+C2,python3 checks/root_c22_check.py,0,0.198,33 budgets and frozen root C22 data,"33 budgets; maximum (11,11); exact frozen JSON equality",MATCH
+C2,python3 compare.py .work C2,0,0.131,all four regenerated JSONs match stable fields; 33 A2 budgets match,all four JSONs and all 33 A2 values checked; five primeness results checked,MATCH
+C3,sha256sum -c SHA256SUMS,0,0.013,package SHA256SUMS,manifest passed,MATCH
+C3,python3 analysis/acp_wave2_2026_11_16/tools/independent_checks.py,0,281.873,"ACP_INDEPENDENT_CHECKS_PASS; 18-prime cover; 19,789 primes through 473899; L4; class 00",independent named finite checks passed,MATCH
+C3,env 'AUDIT=$WORK/C3/analysis/triage_wave_2026_11_14/source/triage_packet' sh '$WORK/tmp/C3/acp/run_all.sh',1,684.492,ALL CERTIFICATES REPLAYED; A and R values; horizon and frontier; CP-SAT baselines,"exit 1; Killed at step 5, before any Theorem A output",MISMATCH
+C3,g++ -O3 -std=c++17 -Wall -Wextra -Wpedantic -o .work/exact-acp-histogram acp_exact_histogram.cpp,0,1.182,C++17 exact histogram compiles successfully,g++ exit 0,MATCH
+C3,python3 acp_theorem_a.py .work/C3/analysis/acp_wave2_2026_11_16/source/acp_packet/certs .work/exact-acp-histogram .work/tmp/C3/acp/exact-a,0,27.993,all exact A fields and per-prime contributions for four classes,four exact Theorem A certificate outputs match frozen data,MATCH
+C3,python3 src/verify_root_budget.py certs/weights_B32768.json 29 out/theoremR_haar_K29.json haar,0,0.835,"K=29 PASS; worst 0.995116 class 10 (13,13)","K=29 PASS; worst 0.995116 class 10 (13,13)",MATCH
+C3,python3 src/verify_root_budget.py certs/weights_B32768.json 146 out/theoremR_K146.json certs/nu_B16384_N45_c00.json certs/nu_B16384_N45_c01.json certs/nu_B16384_N45_c10.json certs/nu_B16384_N45_c11.json,0,73.120,"K=146 PASS; worst 0.998929 class 11 (83,83)","K=146 PASS; worst 0.998929 class 11 (83,83)",MATCH
+C3,python3 src/horizon.py out/horizon.json,0,0.856,19789 inert primes; threshold 473899,threshold 473899 and 19789 inert primes,MATCH
+C3,python3 src/frontier.py certs/weights_B32768.json out/frontier.json,0,253.426,L4 and census; exact local M=23 tiling,"L4, census and M=23 exact tiling",MATCH
+C3,python3 src/toy_1d.py certs/weights_B32768.json out/toy_1d.json,0,250.397,base 2 and beta-line coverings; alpha-line at N=315 infeasible; solver time limits,see C3 comparison for retained timeout outcomes,MATCH_WITH_UNKNOWN
+C3,python3 compare.py .work C3,0,0.620,"C3 catalogue, A/R, horizon, frontier and one-parameter controls",see C3 comparison for retained timeout outcomes,MATCH_WITH_UNKNOWN
+C4,python3 verify.py,0,2.192,literal endpoints and whole-modulus control; two q<=512 partials,11.043862848444503; 12.850736604971297; integer assertions passed,MATCH
+C4,python3 '$X2/exact_c4.py',0,2.130,"target 11.043862848 and 12.850736605, error <1/100000000",both exact rational errors <1/100000000; fractions in log,MATCH
+C5,python3 verify.py,0,0.385,q=24 to 120 increases normalized by pi^2: 11/288 and 319/57600,11/288 and 319/57600 exactly,MATCH
+C6,python3 verify.py,0,2.399,"216 cells; four kernel families; pushforward; {2:72,9:144}; bound","216 cells; 36 phases; kernel, pushforward and exact bound assertions passed",MATCH
+C7,python3 replay_665.py,0,51.867,"3,802 finite rows through 35803; 36 phases; 2x660776 tail rows; 10769/9040; exact upper <665/1000000",PASS; 330484 inert + 330292 split in each independent tail; exact upper in log,MATCH
+C7,python3 compare.py .work C7,0,0.120,both tail coefficients and requested tighter 664964/10^9,exact upper approx 0.0006649638527589817801; both coefficient enclosures passed,MATCH
