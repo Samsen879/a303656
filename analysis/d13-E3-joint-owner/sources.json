@@ -1,0 +1,37 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "published_upstream_head": "10735c66c4be74b6ab104a4b3ae01f8bc9554864",
+  "inputs": {
+    "axes": {
+      "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+      "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+      "blob": "08803af8305d7f7917a19729838fd394c43eda70",
+      "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88"
+    },
+    "bridge": {
+      "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+      "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+      "blob": "a829f0be622dde75383a7dd86ec90de28efca9c5",
+      "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6"
+    },
+    "phase": {
+      "commit": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+      "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+      "blob": "e85e328f1bcddcdcb90921cb0ca5321649f68dec",
+      "sha256": "302690798d831228200d1a7672c903e2408d1f0070d21098e53674de989ad285"
+    },
+    "upstream_receipt": {
+      "commit": "10735c66c4be74b6ab104a4b3ae01f8bc9554864",
+      "path": "analysis/d13-zero-gaussian-descent/receipt.json",
+      "blob": "0e9e92c1121891e6a962d1bb7d0f203fea81dbfe",
+      "sha256": "3089c0f955a22dc8ce7974020d7565ca672c078c229c2d7ae1a381d5a59105f2"
+    },
+    "stock": {
+      "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+      "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/compact_stock.txt",
+      "blob": "c8f959b80ef76d16674253bab3a9664d87db6e0a",
+      "sha256": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6"
+    }
+  }
+}
