@@ -1,0 +1,171 @@
+A303656 #3590–#3599 | fixed replay receipt
+
+Read 67 research files, five #3595 baseline files and 30 additional dependency paths. Independently hashed each as a Git blob and SHA-256. All nine full SHA256SUMS files, one compiled-dependency pin list, two source-pin files and two D13 source manifests matched. All 17 #3599 vendored .lean files match the pinned upstream blob, byte length and SHA-256.
+
+Reproduce by retrieving each exact commit:path listed in READBACK.tsv, e.g. git -C REPO cat-file blob "$commit:$path" in a clone with the relevant commit. Authenticate the bytes before staging. Run recipes from the respective pinned package directories with set -o pipefail. For D13, sources.json gives the five immutable runtime inputs.
+
+3590 byte match to replay.out; stdout SHA-256 62ab6f11e523a3f7990a495c472497841b4f935e90757d2844bbb8d6e2bade56; completed retry wall 43.13s
+python3 -I -B replay.py | cmp - replay.out
+phase=73 incidences=(13,14) boxes=(11427,42) no S2, r=17: marginals +,+, joint +
+phase=73 incidences=(13,15) boxes=(11427,42) no S2, r=17: marginals +,+, joint -
+phase=181 incidences=(13,14) boxes=(11427,42) no S2, r=17: marginals +,+, joint +
+phase=181 incidences=(13,15) boxes=(11427,42) no S2, r=17: marginals +,+, joint -
+Exact coupled overflow, tensor correction, and literal endpoints verified.
+
+3592 byte match to receipt.json; stdout SHA-256 c1d88470940c15b40c8219662696d4548cb30b2acb3df43c69a5260975c19ea0; completed retry wall 0.71s
+python3 -I -B replay.py AXES.json BRIDGE.json PHASE.py UPSTREAM.json STOCK.txt | cmp - receipt.json
+Exact JSON matched; do not reserialize the receipt before comparison.
+
+3593 byte match to REPLAY.txt; stdout SHA-256 0ca6afee895617b27622031262349169b70fe975b4791dc1d62050d3f8af3291
+python3 -I -B -O replay.py | cmp - REPLAY.txt
+trace=-94/7 a=1 absolute numerator=87
+trace=-94/7 a=2 absolute numerator=816423
+trace=-94/7 a=3 absolute numerator=544869781600680087
+trace=-34/7 a=1 absolute numerator=27
+trace=-34/7 a=2 absolute numerator=33963
+trace=-34/7 a=3 absolute numerator=40362638971227
+M=496 order=8 J=40 new p=3119 unit=2504
+M=496 order=8 J=2800 adverse p=647 unit=271 j mod 81=46
+M=27 order=9 J=2070 exact units (211,223)=(156,42)
+PASS
+
+3594 byte match to replay.out; stdout SHA-256 ae260d0c7bf46ae1709ef9aab91b923174e2be5fabff66b78019f452d1754eb4; completed retry wall 44.72s
+python3 -I -B replay.py | cmp - replay.out
+phase=73, incidences=(13,14), both negative primes in S=0, marginals=+,+, joint=+
+phase=73, incidences=(13,15), both negative primes in S=0, marginals=+,+, joint=-
+phase=181, incidences=(13,14), both negative primes in S=0, marginals=+,+, joint=+
+phase=181, incidences=(13,15), both negative primes in S=0, marginals=+,+, joint=-
+Both entire boxes (16478, 51), original b=85, the exact two-box correction and both endpoint margins verified.
+
+3596 byte match to REPLAY.txt; stdout SHA-256 055aad7c9a1f64240142348e24d2fd83515709318e77b577c34275789d5afa9d
+python3 -I -B -O replay.py | cmp - REPLAY.txt
+t=2 norm=3004 has no prime divisor congruent to -1 mod 64
+t=3 norm=9220996 has no prime divisor congruent to -1 mod 128
+t=4 norm=85094010262276 has no prime divisor congruent to -1 mod 256
+t=5 norm=7240990282353212060520863236 has no prime divisor congruent to -1 mod 512
+M=496 order=8 J=8 p=187623279681391 depth=1
+M=1905632 order=16 J=16 is a sum-of-squares control
+M=1905632 order=16 J=180304 has depth one at both 59 and 107
+M=6793157753 order=165792594 J=995938839669955896 L=1698035841187069296
+same-return units: s=2 at 211 -> 92, s=6 at 479 -> 221
+s=10 has parity-forced odd depth beyond all four blocked primes
+PASS
+
+3597 byte match to replay.out; stdout SHA-256 395c5565b64f928d72e4ff058a5ed0c6e63ea4f888894de643cfa80911ec9cb5
+python3 -I -B replay.py | cmp - replay.out
+phase=73 U=169 V=289 both S=2, resultant=5184, endpoints exact
+phase=73 U=289 V=169 both S=2, resultant=5184, endpoints exact
+phase=181 U=169 V=289 both S=2, resultant=5184, endpoints exact
+phase=181 U=289 V=169 both S=2, resultant=5184, endpoints exact
+Exact CRT, root powers, Euler factor comparison, and theorem margins verified.
+
+3598 byte match to receipt.json; stdout SHA-256 715ff4f80a68d24de32dce096bcf1eddc3892df7bb0b6b0e37ae4f8c96781437; completed retry wall 1.91s
+python3 -I -B replay.py AXES.json BRIDGE.json PHASE.py UPSTREAM.json STOCK.txt | cmp - receipt.json
+Exact JSON matched; do not reserialize the receipt before comparison.
+
+The initial parallel 40s caps on #3590 and #3594 elapsed. Both exact original replays completed on a 120s retry. The D13 staging retry included the original per-package sources.json. These were audit-side timing and staging limits.
+
+Lean: official 4.28.0 (Linux release commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b) is the expected executable. #3591: bash replay.sh DIR3580 DIR3584. #3599: bash replay.sh, self-contained 17 modules under deps/ and four top-level sources. The parent/root clean-source #3599 replay is complete per delegation. Public log and three exported declarations match the source. No new Lean compilation was run locally.
+
+The #3596 proof refers to j=180304 modulo the order in one control. The literal original index j=180304 has both odd depths; j=16 is the explicit adverse in the same modulus. A depth lock requires the higher prime-power clock, as in the proof's construction.
+The #3597 fixed-resultant specialization was checked against Nair–Tenenbaum's original Corollary 3. With y on the physical H/(UV) scale and UV≤X^(29/64), height and length margins 3/32 and 59/768 are strict. See https://www.researchgate.net/publication/226736759_Short_sums_of_certain_arithmetic_functions .
+
+Independent bounded controls (separate from the producer scripts):
+#3593 primitive norm rows; strict 13/14 uniform cap; native depth-four-order adverse confirmed
+#3596 independent actual phase, parity limit, two-inert witness and joint hard-shift controls
+#3590/#3594 independent half-vector sign reversal with positive one-box factors
+#3597 forced modulus exponent margins and removed-split-prime factor verified
+#3592 independent fixed-mask CRT products; counts are local unit addresses
+#3598 literal cube-neutral swap and exact-address boundary arithmetic
+#3599 independent final a=3 ordered mod-13 period and strict-boundary signed-root arithmetic
+
+Repeat the following from a directory containing the pinned #3592 receipt (pass its path as argv[1]).
+sed -n '/^BEGIN PYTHON$/,/^END PYTHON$/p' CHECKS.txt | sed '1d;$d' | python3 -I -B - /path/to/pinned/3592/receipt.json
+
+BEGIN PYTHON
+from fractions import Fraction as F
+from math import comb,gcd,prod
+import json,sys
+from pathlib import Path
+
+def pell(j,m=None):
+    x,y,a,b=1,0,4,1
+    def mul(a,b,c,d):
+        X,Y=a*c+15*b*d,a*d+b*c
+        return (X%m,Y%m) if m else (X,Y)
+    while j:
+        if j%2:x,y=mul(x,y,a,b)
+        a,b=mul(a,b,a,b)
+        j//=2
+    return x,y
+
+def R(j,s,m=None):
+    x,y=pell(j,m)
+    z=70*(x+3*y)**2+4-s
+    return z%m if m else z
+
+rows=[(-94,[(1,5,2),(1,490,179),(1,423788702,45015515)]),
+      (-34,[(3,1,0),(1,85,64),(1,3453460,1236053)])]
+for x,table in rows:
+    d=7
+    for e,r,s in table:
+        assert abs(x+d)==3**e*(r*r+s*s) and gcd(r,s)==1
+        x,d=x**3-3*x*d*d,d**3
+assert F(13*2,27)<1<=F(14*2,27)
+assert R(40,2,3119**2)==3119*2504 and R(2800,2,647**2)==647*271
+assert 2800%81==46 and pell(8,496)==(1,0) and pell(4,496)!=(1,0)
+print("#3593 primitive norm rows; strict 13/14 uniform cap; native depth-four-order adverse confirmed")
+
+for j in range(0,321,8):
+    assert R(j,10,256)==(192 if j%16 else 64)
+m=1905632
+assert pell(16,m)==(1,0) and pell(8,m)!=(1,0)
+assert R(16,10)==64*(60243580769454**2+193005690942395**2)
+assert pell(180304,m)==(1,0) and all(R(180304,10,p*p)%p==0 and R(180304,10,p*p)>0 for p in (59,107))
+j,m=995938839669955896,6793157753
+assert pell(j,m)==(1,0) and R(j,2,211**2)==92*211 and R(j,6,479**2)==221*479 and R(j,10,256)==192
+assert F(31,32)<1<=F(32,32)
+print("#3596 independent actual phase, parity limit, two-inert witness and joint hard-shift controls")
+
+def U(h,d):
+    return sum(F((-1)**i*comb(h,i),2**i) for i in range(d+1))
+for h0,h1 in [(13,14),(13,15)]:
+    lam=F(19,20)
+    A,B=U(h0,12),U(h1,14)
+    V,W=F(comb(h0,13),2**13),F(comb(h1,15),2**15)
+    assert lam*A-V>0 and lam*B-W>0
+    assert (lam*A*B-V*B-A*W>0)==(h1==14)
+print("#3590/#3594 independent half-vector sign reversal with positive one-box factors")
+
+p0=F(29,64)
+assert 1-2*p0==F(3,32)
+assert F(2,3)-p0-F(1,4)*(1-p0)==F(59,768)
+for p in (5,13,17,97,577):
+    assert F((p-1)**3,p*p*(p-2))<1
+print("#3597 forced modulus exponent margins and removed-split-prime factor verified")
+
+D=json.loads(Path(sys.argv[1]).read_bytes())
+t=D["table"]
+assert prod(r["p"]-1 for r in t)==42467328
+assert prod(r["allowed_unit_signals"] for r in t)==581760
+assert prod(r["both_coefficients"] for r in t)==14616
+print("#3592 independent fixed-mask CRT products; counts are local unit addresses")
+
+p=577
+chi=lambda b:pow(b,192,p)
+ratio=1920824407103*pow(1900434014834,-1,p)%p
+assert ratio==281 and 526*ratio%p==94 and chi(ratio)==1
+assert [chi(x) for x in (387,526,94,317)]==[213,363,363,213]
+print("#3598 literal cube-neutral swap and exact-address boundary arithmetic")
+
+x,y=2,1
+sh=[]
+for i in range(6):
+    sh.append(y)
+    x,y=(3*x-4*y)%13,(4*x+3*y)%13
+assert (x,y)==(2,1) and sh==[1,11,2,10,10,5]
+for a,b,r in ((2,2,30),(3,2,120),(6,2,2850),(3,1,0)):
+    s=3**a+5**b
+    assert (s>32)==(r!=0) and r*r==15*(s-4)*(s-32)
+print("#3599 independent final a=3 ordered mod-13 period and strict-boundary signed-root arithmetic")
+END PYTHON
