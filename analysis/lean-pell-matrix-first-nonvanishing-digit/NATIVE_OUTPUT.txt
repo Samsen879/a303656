@@ -1,0 +1,11 @@
+'NativePellDigit59.actual_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePellDigit59.seeded_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePellDigit59.phase8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePellDigit59.phase20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePellDigit59.even_phase_addresses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePellDigit59.matrix_digit_residues' does not depend on any axioms
+'NativePellDigit59.phase_digits' does not depend on any axioms
+'NativePellDigit59.phase_differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePellDigit59.terminal_odd_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePellDigit59.trace_digit_zero' does not depend on any axioms
+'NativePellDigit59.trace_not_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
