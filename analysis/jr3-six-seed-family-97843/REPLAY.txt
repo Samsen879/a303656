@@ -1,0 +1,16 @@
+p=97843, full order=48921, roots 48645 and 275
+shared factor 69 | 48645; reflected root 275 already fails modulo 3
+depth-one unit 47538 at j=0 mod 97843 and j=48645 mod 48921
+exponents=(1, 1, 1, 1, 1, 1)
+M=647722139473
+k=576381960
+J=2328235269612160403880
+L=20568495762599306805360
+shift 2 depth one at 211; shift 6 depth one at 97843; shift 10 odd depth by parity
+exponents=(2, 3, 4, 2, 3, 2)
+M=15445212958442889273972778829681
+k=13744075700188106835123066120
+J=20135942446219990528269628231298565863400
+L=21324548983346962138541191292820579425040
+shift 2 depth one at 211; shift 6 depth one at 97843; shift 10 odd depth by parity
+PASS
