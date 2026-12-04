@@ -1,0 +1,161 @@
+A303656 #3557–#3589 | exact readback and scoped receipt
+
+All 171 fixed paths decoded and checked against the Git blob SHA-1, with SHA-256 and bytes in READBACK.tsv. 21 complete manifests, six research source-pin files, five Lean dependency lists and four D13 sources.json files agree with the pinned bytes. The Lean archive digests are carried as published; portable recipes below use their public source-directory substitutes.
+
+The nine executed certificates (Python 3, from each package directory; standard flags below). For replay input retrieval use git -C REPO cat-file blob "$commit:$path" at the exact pin, or the equivalent immutable raw path. Authenticate Git blob and SHA-256 before running.
+
+3563 exit 0; no published stdout file; stdout SHA-256 b9136c71b2622d5731a7fa1fe158de3a1a6e8896046cfabb8d499b5ebab78c34
+python3 -I -O -B replay.py
+(34, 754) [2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 2, 1, 0]
+(274, 15874) [2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 2, 1, 0]
+(112, 5812) [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0]
+(52, 2032) [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0]
+all four infinite charts closed; three literal controls verified
+
+3566 exit 0; no published stdout file; stdout SHA-256 6513e31371decb8e644056d881f70da2ed6a1bba5a94f00ed15767c17aa0530c
+python3 -I -O -B replay.py INPUT_DIRECTORY (#3564 shift2/6/10.txt and #3565 low6.txt)
+native threshold bit lengths 2050, 2138, 2094; direct smooth rows verified
+
+3577 matched; stdout SHA-256 5a42ae75af12c3f15a5629004c9d7b317f174f5ed0ee2efe0340f0086de63314
+python3 -I -O -B replay.py | cmp - REPLAY.txt
+B=8000; common parameter and step: 4262527220391264393418970 22809589271695729709509861
+same full native return: depths (1,1,1), digits (3425,627,14099)
+B=122; p=251 passes quadratic gates but fails the native scalar gate
+B=600; p=2099 serves shift 6 and shift 10 on separate native returns
+
+3581 matched; stdout SHA-256 ffb0c3033dae73d7ad642edae72b6a15ba0866c43aee5462820a969349ba40f2
+python3 -I -O -B replay.py | cmp - REPLAY.txt
+Exact K3, K5 and K9 supports: PASS
+B=60, same actual full return; shifts 2 and 10, p=179,331, digits 37,52
+return parameter and step: 225797939 437672363
+B=20, p=107: exceptional nonsplit q=3 shift-6 depth one
+B=80, p=251 and 499: shared q=5 shape, but native residue gates fail
+B=1500, p=8191: nonsplit Mersenne shape but scalar order stays in k
+
+3583 matched; stdout SHA-256 f5139e5f0f1052a439a4de7ceace0987de963941f2f03f4666df58a541c8b9a8
+python3 -I -B replay.py AXES.json BRIDGE.json PHASE.py UPSTREAM.json | cmp - receipt.json
+JSON stdout byte-equal to the pinned receipt.
+
+3585 matched; stdout SHA-256 e4b8d4603c4a05875b7dd0fb26dc49bd48135e751a0e2559c72108672322e76e
+python3 -I -O -B replay.py | cmp - REPLAY.txt
+Exact split K3 and K9 supports: PASS
+p=103 fails cubic test; B=40, p=283, scalar order 141, shift 10 depth 1
+B=122, p=359 and 719: joint (1,1); exact (3,1) impossible for this pair
+
+3586 matched; stdout SHA-256 d1e63a932698e6dbe87d356766da7ef217ac604d41ee8efa959cdb8fcf586940
+python3 -I -B replay.py | cmp - replay.out
+phase=73 top=1727 S1=13 S2=0 r=109 S_r=0: sign +
+phase=73 top=1727 S1=14 S2=0 r=109 S_r=0: sign -
+phase=181 top=1727 S1=13 S2=0 r=109 S_r=0: sign +
+phase=181 top=1727 S1=14 S2=0 r=109 S_r=0: sign -
+Original whole-box overflow and both literal endpoint distances verified.
+
+3587 matched; stdout SHA-256 438b5f6e87ccc57c1d3c5483ba9f4870a50539f235a32daf4710672d3c86db2d
+python3 -I -B replay.py AXES.json BRIDGE.json PHASE.py UPSTREAM.json STOCK.txt | cmp - receipt.json
+JSON stdout byte-equal to the pinned receipt.
+
+3588 matched; stdout SHA-256 8b2e8eee3f3a10bc3d7cadf1a526a4f9e7e61d93fa3225c47123926efdb6139e
+python3 -I -B -O replay.py | cmp - REPLAY.txt
+s= 2 p=133499 h=66749 phase=37817 depth=1 unit=28610
+s= 6 p=819899 h=409949 phase=399523 depth=1 unit=520133
+s=10 p=940019 h=470009 phase=469872 depth=1 unit=10329
+p=6225299 passes the residue class and misses both original roots for s=6,10
+M=3220058340 ord_M(T)=66121740 J=59288076534762297582931349846929228398660 L=87498386351475678814467185135799323913540
+PASS: exact native controls
+
+The local runs had assertions enabled for all except #3566, which used the published -O recipe. The explicit check functions in the other Pell packages also run with -O. The prose recipes in DELTA.json preserve their published flags.
+Lean source directories in recipes are those at the exact heads in HEADS.tsv. DIR3568, DIR3573, DIR3574, DIR3580, DIR3584 correspond to those PR package paths. In #3580 its no-argument replay covers only its local core. No Lean build was run here. Archived kernel logs are prior evidence.
+For #3570 and #3578/#3583/#3587, sources.json specifies the exact public input paths. For #3570 use the three original input files in INPUTS, the #3469 script as PHASE.py and the #3550 receipt. The cited #3548 receipt records control provenance. For #3587, pass #3570 receipt as UPSTREAM.json.
+
+Analytic boundary checks. The #3588 identity is exact because (n−4)(n−32)(n−s)=70·42·d·u²v²z² on R_s=dz², giving (210 d u v z)² after multiplying by 15d. Its three distinct shifts give a nonsingular cubic in n. Lenstra’s 3.1 supplies the Artin assertion under the specified squarefree-radical-field GRH; the simultaneous lifting-density condition remains external and separate. The #3586 thresholds refer to the geometric top factor. Its joint sign realization forces all exterior S_r=0, so the factors g_r are positive. The exact disjoint open-band estimates are for the stated words.
+
+Independent exact checks below were run apart from the producers. They check the four final chart fibres and omitted-final mutation, both literal shared-digit returns, the geometric polynomial/mass arithmetic and the integer weight bound. Use the #3587 receipt as argv[1].
+sed -n '/^BEGIN PYTHON$/,/^END PYTHON$/p' CHECKS.txt | sed '1d;$d' | python3 -I -B - /path/to/pinned/3587/receipt.json
+
+#3563 four omitted-final controls survive earlier steps; full last fibres independently empty
+#3585 incompatible shared digits 303/55 vs 9/349; independent native depth 3 and joint (1,1)
+#3586 13/14 sign reference and two-block Bonferroni margin confirmed
+#3587 independent rational count has 2045 bits; two actual K endpoint lengths checked
+
+BEGIN PYTHON
+from fractions import Fraction as F
+from itertools import product
+from math import comb, factorial, gcd, lcm
+from pathlib import Path
+import json,sys
+
+def seq(seed,j,m):
+    p,q,r,d,e,f=(62,-1,-1080,1,0,0)
+    a,b=seed[1],seed[0]
+    while j:
+        if j%2:a,b=(p*a+q*b+r)%m,(d*a+e*b+f)%m
+        p,q,r,d,e,f=((p*p+q*d)%m,(p*q+q*e)%m,(p*r+q*f+r)%m,
+                     (d*p+e*d)%m,(d*q+e*e)%m,(d*r+e*f+f)%m)
+        j//=2
+    return b,a
+
+def orbit(read,base,stride):
+    vals=set()
+    i=base
+    x=read(i)
+    while x not in vals:
+        vals.add(x)
+        i+=stride
+        x=read(i)
+    assert x==read(base)
+    return vals
+
+for seed,(A,B,J),(a,b,j),pre,final in [
+ ((34,754),(831600,831600,526680),(6,2,1),(9,7,27,61,31,275,19,433,41,81,17,43,1321,37,151),125),
+ ((274,15874),(831600,831600,526680),(6,2,526678),(9,7,27,61,31,275,19,433,41,81,17,43,1321,37,151),125),
+ ((112,5812),(1080,2160,1260),(3,2,419),(8,61,7,31,27,275,19,41,433,81),1009),
+ ((52,2032),(1080,2160,1260),(3,2,840),(8,61,7,31,27,275,19,41,433,81),1009),
+]:
+    a,b=a+A,b+B
+    assert all((pow(3,a,m)+pow(5,b,m))%m==seq(seed,j,m)[0] for m in pre)
+    U=orbit(lambda n:pow(3,n,final),a,A)
+    V=orbit(lambda n:pow(5,n,final),b,B)
+    S=orbit(lambda n:seq(seed,n,final),j,J)
+    assert {(u+v)%final for u,v in product(U,V)}.isdisjoint(x for x,_ in S)
+print("#3563 four omitted-final controls survive earlier steps; full last fibres independently empty")
+
+def res(j,p,s,depth=1):
+    m=p**depth
+    x,y,a,b=1,0,4,1
+    while j:
+        if j%2:x,y=(x*a+15*y*b)%m,(x*b+y*a)%m
+        a,b=(a*a+15*b*b)%m,2*a*b%m
+        j//=2
+    return (70*(x+3*y)**2+4-s)%m
+
+assert [j for j in range(179) if res(j,359,2)==0]==[8,170]
+assert [j for j in range(359) if res(j,719,10)==0]==[9,349]
+f=[]
+for a in (8,170):
+    f.append(next(j%359 for j in range(a,179*359,179) if res(j,359,2,2)==0))
+assert f==[303,55] and not set(f)&{9,349}
+k=2*lcm(*range(1,123))
+assert res(9885800*k,359,2,4)%359**3==0 and res(9885800*k,359,2,4)!=0
+assert res(40924042*k,359,2,2)==293*359 and res(40924042*k,719,10,2)==301*719
+print("#3585 incompatible shared digits 303/55 vs 9/349; independent native depth 3 and joint (1,1)")
+
+for h in (13,14):
+    U=sum(F((-1)**i*comb(h,i),2**i) for i in range(13))
+    E13=F(comb(h,13),2**13)
+    assert (F(19,20)*U-E13>0)==(h==13)
+    assert U-E13==(F(1,2**13) if h==13 else 0)
+assert 1 - F(1,4) - F(150,1000) - 2*F(1,4)*F(150,1000)>F(1,2)
+assert F(3,2)**6/factorial(6)<F(1,32) and F(4)**20/factorial(20)<F(1,1000)
+print("#3586 13/14 sign reference and two-block Bonferroni margin confirmed")
+
+d=json.loads(Path(sys.argv[1]).read_text())
+x=F(9,10)
+P=x**(-7500)*(1+x**4+x**8)*(1+x**7)
+for r in d["count"]["blocks"]:
+    w=(16*r["d"]+1).bit_length()-1
+    assert (w,(r["bits"]-1)//w)==(r["weight"],r["capacity"])
+    P*=(1+x**w)**r["capacity"]
+assert (P.numerator//P.denominator).bit_length()==2045
+assert d["one_witness_per_k_combined"] and d["k_box_high_bits"]==[7501,7496]
+print("#3587 independent rational count has 2045 bits; two actual K endpoint lengths checked")
+END PYTHON
