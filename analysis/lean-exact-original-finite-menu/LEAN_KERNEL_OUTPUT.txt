@@ -1,0 +1,14 @@
+'A303656Menu.isqrt_spec' depends on axioms: [propext, Quot.sound]
+'A303656Menu.square_cutoff' depends on axioms: [propext, Quot.sound]
+'A303656Menu.twoSquares_correct' depends on axioms: [propext, Quot.sound]
+'A303656Menu.exponent_lt_cutoff' depends on axioms: [propext, Quot.sound]
+'A303656Menu.mem_menu' depends on axioms: [propext, Quot.sound]
+'A303656Menu.rowPass_correct' depends on axioms: [propext, Quot.sound]
+'A303656Menu.checkRows_correct' depends on axioms: [propext, Quot.sound]
+'A303656Menu.check_correct' depends on axioms: [propext, Quot.sound]
+'A303656Menu.represents_iff_residual' depends on axioms: [propext, Quot.sound]
+'A303656Menu.no_representation_iff_all_residuals_fail' depends on axioms: [propext, Quot.sound]
+'A303656Menu.pruneShifts_preserves' depends on axioms: [propext, Quot.sound]
+'A303656Menu.small_controls' does not depend on any axioms
+'A303656Menu.literal_endpoint_control' does not depend on any axioms
+'A303656Menu.repeated_value_control' depends on axioms: [propext, Quot.sound]
