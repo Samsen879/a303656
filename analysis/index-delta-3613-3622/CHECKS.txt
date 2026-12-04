@@ -1,0 +1,44 @@
+A303656 #3613–#3622 | bounded read-only audit
+
+Snapshot: 10 PR heads checked at frozen main, nine research drafts and baseline #3618
+Immutable retrieval: 54 snapshot/baseline files, 55 source dependency files, and one wrong-citation control
+PASS: all 110 returned bytes match their Git blob IDs; size and SHA-256 recorded
+PASS: all nine research manifests, and the #3599 and #3612 public dependency manifests
+PASS: both D13 sources.json files pin and match the same five original native inputs
+PASS: #3622 vendored InertSquareDescent.lean is byte-identical to #3534 (SHA-256 7cf960958df1ba6c5a843eef7232a9fdabc035b2d827a67cbf310293f57e06f1)
+PASS: #3617 pinned native #3557 proof and Python source byte hashes
+
+Fresh finite replays from immutable source (exit 0 and stdout byte-identical):
+PR    bytes  SHA-256                                                          expected
+3613    363  68a051ff015cbb25a151887468e425670d2e8c09dd4e5246a3595bc54502b0b0  REPLAY.txt
+3614    335  45fa85332ce0706ab2933b4699b130cdbd0f85edc6bd0219aebc96bd09c2c507  replay.out
+3615   5256  015ac77e90b9ba55d7d088eb72d336419c582e204c0de3d062529564b1ec6764  receipt.json
+3616    568  7a20a5ea7c532d7b7aa5bcfbcdc2aee1d8d35ce15021ecc8ab8d4c97c15544b4  REPLAY.txt
+3619    239  a2bc4ce6ed2183ddcc0fe3ebea360fc25bbaff73fa26bf304a4a11554cfaea18  replay.out
+3620    518  9df41eb46f76744344b1be19cca42aba5671d0b70c10ded28d2ff94880e66a04  REPLAY.txt
+3621   5631  1072540e7148a05fa669cb4d767e07a6cdedb01eb5278a8344637a90e8418d64  receipt.json
+
+Root cold Lean replay from immutable sources, recorded by the parent:
+#3617 PASS | Lean 4.28.0 Std | 13 axiom rows | LEAN_OUTPUT.txt SHA-256 5b17bc80b228c598adc0b276bae4801090f210bb40e6857caff9b0215b7a5fa4
+#3622 PASS | Lean 4.28.0 Std | 12 axiom rows | LEAN_OUTPUT.txt SHA-256 c95526beff832e13e376a694e4c35edefe4cc02cd0e379867522d53a7d984546
+This audit read the exact package and required public dependencies, checked the package and dependency manifests, verified the axiom receipts contain no sorryAx, and checked the #3622 vendored descent bytes. Lean was unavailable in this audit environment, so no second cold kernel run was performed here.
+
+Shortest recipes (from the named immutable package directories in HEADS.tsv):
+#3613, #3616, #3620   python3 -I -B -O replay.py | cmp - REPLAY.txt
+#3614, #3619          python3 -I -B replay.py | cmp - replay.out
+#3615, #3621          python3 -I -B replay.py AXES BRIDGE PHASE UPSTREAM STOCK | cmp - receipt.json
+                     Retrieve the five args at exact commits, using the path order in sources.json and verify their SHA-256.
+#3617                bash replay.sh CLASSIFICATION_DIR FRESHNESS_DIR
+#3622                bash replay.sh NESTED_DIR CLASSIFICATION_DIR FRESHNESS_DIR
+                     Directories refer to source-pinned #3617/#3599/#3612 Git trees. Require official Lean 4.28.0.
+                     Each shell command checks manifests, builds cold, and compares the recorded axiom log.
+Additional finite checks use only standard Python: python3 -I -B spotcheck.py
+
+Independent spotcheck stdout:
+matrix 724255744 93653760 283 59 9043385854385374857411840 92 47538 122
+matrix 2262016 36096 59 283 869154578442306432000 92 47538 20
+13-block: 8 fibres, 25 zero / 24 negative / 120 positive; total drift zero
+
+Negative dependency control: the #3620 citation at 2571fbc3b83be395bb1ad7b42331b9232271b44e returns 404 for the expected #3613 proof path. The commit itself is public, adding analysis/jr6-split-second-band-compatibility/SHA256SUMS, which was retrieved and SHA-256 checked. Use #3613 at f51c8ad3a333a011921a39f4a69c2a276e11da59 for the actual proof.
+
+Finite receipts audit their encoded controls. The geometric estimates remain analytic proofs. The Lean declaration receipts are attribution for the root cold runs. No later drafts were inspected for this delta.
