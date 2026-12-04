@@ -1,0 +1,15 @@
+# Frozen baseline
+21ca85cc4eb2058ea165ceedabeb60425532a54d  Samsen879/a303656 main
+
+# Byte-matched public primary source SHA-256
+f67a65089bedc9939500b56fd4d930703783db4749bf7ad6c58e0092f492c486  https://github.com/Samsen879/a303656/blob/c8d3c85d4701985c003dc958411d345ad4f88966/analysis/lean-odd-inert-norm-exclusion/OddInertNorm.lean
+9c71c0cb5cab5caaea1a364c7f7b1845c634a9d6d632a7adbda0ef1d2164259f  https://github.com/Samsen879/a303656/blob/fe85cc7da047d5754922c836209a894b5d95aa86/analysis/lean-inert-prime-reflection-freshness/prior/FreshnessLock3557.lean
+
+# Replay input archive SHA-256
+312004ce117b36c3549981ce3fec7927c6866d2d0f853337d7187906fdcc1ceb  A303656LeanOddInertNorm3557.zip
+cd42bb123d6f38e1dcd640947bf062808920e073617b8c9f9feed87441248d4f  A303656LeanInertPrimeFreshness3557.zip
+
+
+Public source directories can also be passed as `bash replay.sh NORM FRESHNESS`:
+- [Norm obstruction](https://github.com/Samsen879/a303656/tree/c8d3c85d4701985c003dc958411d345ad4f88966/analysis/lean-odd-inert-norm-exclusion)
+- [Reflected freshness](https://github.com/Samsen879/a303656/tree/fe85cc7da047d5754922c836209a894b5d95aa86/analysis/lean-inert-prime-reflection-freshness)
