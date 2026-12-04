@@ -1,0 +1,475 @@
+{
+  "schema": "a303656/index-delta/1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "baseline": {
+    "pr": 3618,
+    "head": "a2570d33d8148be0e96a1e78678f8987a73eb696",
+    "path": "analysis/index-delta-3600-3612",
+    "role": "maintenance only"
+  },
+  "cutoff": {
+    "first": 3613,
+    "last": 3622,
+    "research_count": 9,
+    "all_open_drafts": true,
+    "merged_to_frozen_main": false
+  },
+  "unchanged_priorities": [
+    367,
+    356,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "flagship": {
+    "pr": 3599,
+    "head": "f11183a12389ff8662b000f7310f55f533f279a4",
+    "scope": "Lean strict s=3^a+5^b>32 split-square classification: 34,52,754"
+  },
+  "carried_effective_window_frontier": {
+    "status": "unchanged by this snapshot; inherited from baseline chain",
+    "interval": "(X,2X]",
+    "denominator": "floor(2X)-floor(X)",
+    "scale": "1000000000000000000",
+    "comparison": [
+      {
+        "pr": 3540,
+        "head": "9a78e5f3399be5d05f06c37ad9ba36d08a96295c",
+        "onset_log2": "71682264748427796",
+        "cap_numerator": "224253923505229"
+      },
+      {
+        "pr": 3457,
+        "head": "337cbdaaecc50d16d571f14977f977f8d46f3803",
+        "onset_log2": "(7/30)*2^77",
+        "cap_numerator": "224201500981391"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "pr": 3613,
+      "head": "f51c8ad3a333a011921a39f4a69c2a276e11da59",
+      "package": "analysis/jr3-97843-sharp-full-order-class",
+      "family": "Pell hard returns",
+      "kind": "exact fixed-witness order classification",
+      "scope": "For actual full matrix order k, simultaneous exact depth one at 211 for shift 2 and 97843 for shift 6, and oddpart(R10)≡3 mod 4, occur iff v2(k)≤3 and gcd(k,53·709)=1. Includes both root orientations in necessity; j≡8 mod 16 is the successful construction.",
+      "open": "Other witnesses, arbitrary shift-10 mechanisms and the full original menu.",
+      "dependencies": [
+        {
+          "pr": 3544,
+          "head": "be1f46a91f2638798c0e97daebaa39e7cb7453cb",
+          "path": "analysis/jr4-native-joint-235-smooth-returns/PROOF.md",
+          "role": "original 211/59 witness source"
+        },
+        {
+          "pr": 3609,
+          "head": "747b12db9bcfdd43d3c2b2e5a167afd467b1d310",
+          "path": "analysis/jr3-six-seed-family-97843/PROOF.md",
+          "role": "prior tailored 97843 context; scoped six-base-family theorem retained"
+        }
+      ],
+      "replay": "python3 -I -B -O replay.py | cmp - REPLAY.txt",
+      "receipt": {
+        "mode": "this audit: finite producer replay independently executed",
+        "bytes": 363,
+        "sha256": "68a051ff015cbb25a151887468e425670d2e8c09dd4e5246a3595bc54502b0b0",
+        "receipt": "REPLAY.txt"
+      }
+    },
+    {
+      "pr": 3614,
+      "head": "d1f4251691601b623ca299b976b17953ad2c4b57",
+      "package": "analysis/gap24-fixed13-paired-rows",
+      "family": "Gap-24",
+      "kind": "analytic geometric short-row subfamily with finite native control",
+      "scope": "Six nonisotropic shear slots on u,3u,4u for primitive u≡(1,1) mod 2808, fixed b=13, a positive box-2 prime and none in (v/4,v]. Both α=73,181 mod 216 and real Z∈[X/3,X] at all sufficiently large real X; H=C X^(2/3), hard or originally smoothed Z,Z+H. Bound O((1+B)^2 D(1+log D)^5) for 1≤B≤X^(1/5).",
+      "open": "Other rows at this stage; full fixed-13 spectral and full Boolean comparisons.",
+      "dependencies": [
+        {
+          "pr": 3539,
+          "head": "4013e990f32da8448badf6bc0c9c74fcaa89aec9",
+          "path": "analysis/r10-04-negative-discrete-support-tail/README.md",
+          "role": "original signed word coefficients, local kernels and physical radial smoothing"
+        }
+      ],
+      "replay": "python3 -I -B replay.py | cmp - replay.out",
+      "receipt": {
+        "mode": "this audit: finite producer replay independently executed",
+        "bytes": 335,
+        "sha256": "45fa85332ce0706ab2933b4699b130cdbd0f85edc6bd0219aebc96bd09c2c507",
+        "receipt": "replay.out"
+      }
+    },
+    {
+      "pr": 3615,
+      "head": "e0cf958ff6b21982fd63ae3672e6db85485b6925",
+      "package": "analysis/d13-phi54-phi19-address-extrema",
+      "family": "D13",
+      "kind": "finite two-chart exact product/interval exclusion",
+      "scope": "Fixed receiver 1694572635; ordinary F=f34, τ=0 and G=f36, τ=22610, original signed inclusive L/t cuts, fixed K and owner stocks. Moves one prime from each Φ54 and Φ19. Twelve paired mod13/577 cells are excluded by exact height bounds.",
+      "open": "Hull overlap need not be attainable. Other donor combinations, zero-phase allocations and SourceCoverage.",
+      "dependencies": [
+        {
+          "pr": null,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+          "role": "pinned literal replay input / axes"
+        },
+        {
+          "pr": null,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+          "role": "pinned literal replay input / bridge"
+        },
+        {
+          "pr": null,
+          "head": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "role": "pinned literal replay input / phase"
+        },
+        {
+          "pr": 3570,
+          "head": "10735c66c4be74b6ab104a4b3ae01f8bc9554864",
+          "path": "analysis/d13-zero-gaussian-descent/receipt.json",
+          "role": "pinned literal replay input / upstream_receipt"
+        },
+        {
+          "pr": null,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/compact_stock.txt",
+          "role": "pinned literal replay input / stock"
+        },
+        {
+          "pr": 3601,
+          "head": "33f72353b4a2e7620034eb5530312963f066b01f",
+          "path": "analysis/d13-E3-bounded-whole-fiber/PROOF.md",
+          "role": "same E3 geometry / comparison"
+        },
+        {
+          "pr": 3611,
+          "head": "af3a2a00b9fa7a733775b6276bc96f1cb6823d7f",
+          "path": "analysis/d13-dual-partial-height/PROOF.md",
+          "role": "different paired compensation / comparison"
+        }
+      ],
+      "replay": "python3 -I -B replay.py AXES BRIDGE PHASE UPSTREAM STOCK | cmp - receipt.json",
+      "receipt": {
+        "mode": "this audit: finite producer replay independently executed",
+        "bytes": 5256,
+        "sha256": "015ac77e90b9ba55d7d088eb72d336419c582e204c0de3d062529564b1ec6764",
+        "receipt": "receipt.json"
+      }
+    },
+    {
+      "pr": 3616,
+      "head": "05dd7469b9b0ea73a08fa5681130f350768630e0",
+      "package": "analysis/jr3-high2-exact-59-return",
+      "family": "Pell hard returns",
+      "kind": "exact fixed-witness order classification",
+      "scope": "For actual k, 211/97843/59 at the selected shifts 2/6/10 simultaneously at exact depth one iff gcd(k,29·53·709)=1. No v2 cap; j≡0 mod 16; even inert parity gives another shift-10 inert factor. First power of 29 in M can be harmless; 29² forces a forbidden clock.",
+      "open": "Other choices of shift-10 witness, arbitrary M existence and full original menu.",
+      "dependencies": [
+        {
+          "pr": 3544,
+          "head": "be1f46a91f2638798c0e97daebaa39e7cb7453cb",
+          "path": "analysis/jr4-native-joint-235-smooth-returns/PROOF.md",
+          "role": "original 211/59 witness source"
+        },
+        {
+          "pr": 3613,
+          "head": "f51c8ad3a333a011921a39f4a69c2a276e11da59",
+          "path": "analysis/jr3-97843-sharp-full-order-class/PROOF.md",
+          "role": "tailored 97843 addresses and common lift"
+        }
+      ],
+      "source_archive_pins": [
+        {
+          "name": "JR10_dyadic_inert_full_returns.zip",
+          "sha256": "cf05aea7f70abd55a8446d2e19c0a76bafea4e84375457f53e999b0f2f605735",
+          "status": "stated source archive; not separately fetched"
+        }
+      ],
+      "replay": "python3 -I -B -O replay.py | cmp - REPLAY.txt",
+      "receipt": {
+        "mode": "this audit: finite producer replay independently executed",
+        "bytes": 568,
+        "sha256": "7a20a5ea7c532d7b7aa5bcfbcdc2aee1d8d35ce15021ecc8ab8d4c97c15544b4",
+        "receipt": "REPLAY.txt"
+      }
+    },
+    {
+      "pr": 3617,
+      "head": "0068f858c69aa084b13c7b4e2dc87563ed259612",
+      "package": "analysis/lean-common-split-lock-progression",
+      "family": "Lean Pell split locks",
+      "kind": "Lean 4.28.0 Std theorem; inherited root cold replay",
+      "scope": "Refines any supplied positive-stride full-return progression while preserving the full matrix returns and any supplied pointwise invariant; gives fixed pairwise-distinct fresh inert primes at odd exact depth for shifts 34, 52 and 754 at every refined point, with positive residuals. Leaves generic hard-lock existence and generic norm exclusion to separate arguments.",
+      "open": "Arbitrary source hard shifts 2, 6 and 10; full original growing menu. Archived mod-30 hard locks are preserved, and their original fixture is not the fresh-distinct conclusion.",
+      "dependencies": [
+        {
+          "pr": 3599,
+          "head": "f11183a12389ff8662b000f7310f55f533f279a4",
+          "path": "analysis/lean-complete-split-label-classification/SHA256SUMS",
+          "role": "Lean strict s>32 split-label classification and vendored dependency stack"
+        },
+        {
+          "pr": 3612,
+          "head": "fe85cc7da047d5754922c836209a894b5d95aa86",
+          "path": "analysis/lean-inert-prime-reflection-freshness/SHA256SUMS",
+          "role": "Lean unconditional protected reflection and odd-depth inert freshness"
+        },
+        {
+          "pr": 3557,
+          "head": "54b1bdd24365654e7fa53b13f489f51fc65e0533",
+          "path": "analysis/pell-split-fresh-52-754/PROOF.md",
+          "role": "archived native Pell origin/stride and residue control"
+        },
+        {
+          "pr": 3557,
+          "head": "54b1bdd24365654e7fa53b13f489f51fc65e0533",
+          "path": "analysis/pell-split-fresh-52-754/replay.py",
+          "role": "companion native source pinned by SOURCE_PINS"
+        }
+      ],
+      "replay": "bash replay.sh CLASSIFICATION_DIR FRESHNESS_DIR",
+      "receipt": {
+        "mode": "root cold Lean replay from the immutable sources, reported by parent",
+        "this_audit": "public source, dependency manifests and axiom receipt independently checked; no Lean executable available here",
+        "sha256": "5b17bc80b228c598adc0b276bae4801090f210bb40e6857caff9b0215b7a5fa4",
+        "bytes": 1199,
+        "receipt": "LEAN_OUTPUT.txt",
+        "axiom_rows": 13
+      }
+    },
+    {
+      "pr": 3619,
+      "head": "b5fcaf2ee58141804a147ea7d0116760f45dbe4c",
+      "package": "analysis/gap24-fixed13-complete-short-row-blocks",
+      "family": "Gap-24",
+      "kind": "analytic all-short-row geometric extension with finite native control",
+      "scope": "All nonisotropic primitive u of norm at most B and all eight gcd fibres d|24 for the same residual supports; 13×13 block cancellation before absolute word-coefficient summation. Hard or original smoothing at both Z,Z+H, uniform for each real Z∈[X/3,X], all sufficiently large real X and both phases. For 1≤B≤X^(1/4), bound O(D(1+log D)^5[(1+B)^2+(H/√X)(1+log(2+B))²]); power saving at B=X^(1/5) and o(Ha_v) for B≤X^(169/768−η).",
+      "open": "Isotropic short rows are the separate #3610 result. Long rows, full fixed-13 spectral band, full low pool and Boolean gap.",
+      "dependencies": [
+        {
+          "pr": 3539,
+          "head": "4013e990f32da8448badf6bc0c9c74fcaa89aec9",
+          "path": "analysis/r10-04-negative-discrete-support-tail/README.md",
+          "role": "original signed word coefficients, local kernels and physical radial smoothing"
+        },
+        {
+          "pr": 3614,
+          "head": "d1f4251691601b623ca299b976b17953ad2c4b57",
+          "path": "analysis/gap24-fixed13-paired-rows/README.md",
+          "role": "replaces the six-slot geometric bound on its containing primitive cut"
+        },
+        {
+          "pr": 3610,
+          "head": "745a25bf2f908d2d1d4ec26fd9d8377888a78f9f",
+          "path": "analysis/gap24-fixed13-isotropic-shear/README.md",
+          "role": "complementary isotropic short-row scope only"
+        }
+      ],
+      "replay": "python3 -I -B replay.py | cmp - replay.out",
+      "receipt": {
+        "mode": "this audit: finite producer replay independently executed",
+        "bytes": 239,
+        "sha256": "a2bc4ce6ed2183ddcc0fe3ebea360fc25bbaff73fa26bf304a4a11554cfaea18",
+        "receipt": "replay.out"
+      }
+    },
+    {
+      "pr": 3620,
+      "head": "abd54b4e265f6dc721da1138dbc590ea9bea55b0",
+      "package": "analysis/jr3-unbounded-29-clock-283",
+      "family": "Pell hard returns",
+      "kind": "exact fixed-witness order classification; non-nested advance",
+      "scope": "Replaces 59 by 283 for shift 10. For actual k the specified depth-one 211/97843/283 constellation exists iff gcd(k,47·53·709)=1. No v2 or v29 cap; includes M=2^a29^b (a≥0,b≥2) times arbitrary powers on the six legacy modulus bases. At 283 root 42 pays the shared 3-clock; 47² in M forces the new exclusion.",
+      "open": "The older 59 criterion still handles some 47-clock returns. Neither fixed-prime scheme closes the other witness choices, arbitrary M existence or the original full menu.",
+      "dependencies": [
+        {
+          "pr": 3544,
+          "head": "be1f46a91f2638798c0e97daebaa39e7cb7453cb",
+          "path": "analysis/jr4-native-joint-235-smooth-returns/PROOF.md",
+          "role": "original 211/59 witness source"
+        },
+        {
+          "pr": 3613,
+          "head": "f51c8ad3a333a011921a39f4a69c2a276e11da59",
+          "path": "analysis/jr3-97843-sharp-full-order-class/PROOF.md",
+          "role": "correct immutable 97843/211 predecessor; replaces wrong citation in published text"
+        },
+        {
+          "pr": 3616,
+          "head": "05dd7469b9b0ea73a08fa5681130f350768630e0",
+          "path": "analysis/jr3-high2-exact-59-return/PROOF.md",
+          "role": "prior exact 59 criterion and comparison"
+        }
+      ],
+      "citation_correction": {
+        "rejected": {
+          "pr": null,
+          "head": "2571fbc3b83be395bb1ad7b42331b9232271b44e",
+          "path": "analysis/jr6-split-second-band-compatibility/SHA256SUMS",
+          "role": "incorrect citation target; JR6 split-second-band manifest, not #3613 proof"
+        },
+        "correct": {
+          "pr": 3613,
+          "head": "f51c8ad3a333a011921a39f4a69c2a276e11da59",
+          "path": "analysis/jr3-97843-sharp-full-order-class/PROOF.md",
+          "role": "actual targeted proof"
+        }
+      },
+      "replay": "python3 -I -B -O replay.py | cmp - REPLAY.txt",
+      "receipt": {
+        "mode": "this audit: finite producer replay independently executed",
+        "bytes": 518,
+        "sha256": "9df41eb46f76744344b1be19cca42aba5671d0b70c10ded28d2ff94880e66a04",
+        "receipt": "REPLAY.txt"
+      }
+    },
+    {
+      "pr": 3621,
+      "head": "1383fd2bff5973549ae1286be9a5e4a471d2f109",
+      "package": "analysis/d13-native-triple-partial-convolution",
+      "family": "D13",
+      "kind": "finite native three-partial convolved exclusion",
+      "scope": "Same fixed receiver and F/G signed cuts; one partial transfer each from Φ54, Φ18 and Φ19 in each of eight donor modes. At 577, 28 paired state cells; physical interval rejects 24; joint original mod97 addresses remove the four remaining cells. The degree-24 gap control requires the union of cells.",
+      "open": "Different-receiver controls are not fixed-U witnesses. Whole receiver/zero-phase slots and SourceCoverage stay open.",
+      "dependencies": [
+        {
+          "pr": null,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+          "role": "pinned literal replay input / axes"
+        },
+        {
+          "pr": null,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+          "role": "pinned literal replay input / bridge"
+        },
+        {
+          "pr": null,
+          "head": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "role": "pinned literal replay input / phase"
+        },
+        {
+          "pr": 3570,
+          "head": "10735c66c4be74b6ab104a4b3ae01f8bc9554864",
+          "path": "analysis/d13-zero-gaussian-descent/receipt.json",
+          "role": "pinned literal replay input / upstream_receipt"
+        },
+        {
+          "pr": null,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/compact_stock.txt",
+          "role": "pinned literal replay input / stock"
+        },
+        {
+          "pr": 3615,
+          "head": "e0cf958ff6b21982fd63ae3672e6db85485b6925",
+          "path": "analysis/d13-phi54-phi19-address-extrema/PROOF.md",
+          "role": "same geometry and exact interval method; different donor chart, comparison rather than an assumed earlier exclusion"
+        },
+        {
+          "pr": 3606,
+          "head": "bf24595b96340421809f3ed350d1bbeadd5d9f82",
+          "path": "analysis/d13-partial-phi54-height/PROOF.md",
+          "role": "single partial donor exclusion; prior scoped D13 context"
+        }
+      ],
+      "replay": "python3 -I -B replay.py AXES BRIDGE PHASE UPSTREAM STOCK | cmp - receipt.json",
+      "receipt": {
+        "mode": "this audit: finite producer replay independently executed",
+        "bytes": 5631,
+        "sha256": "1072540e7148a05fa669cb4d767e07a6cdedb01eb5278a8344637a90e8418d64",
+        "receipt": "receipt.json"
+      }
+    },
+    {
+      "pr": 3622,
+      "head": "c8d3c85d4701985c003dc958411d345ad4f88966",
+      "package": "analysis/lean-odd-inert-norm-exclusion",
+      "family": "Lean Pell split locks",
+      "kind": "Lean 4.28.0 Std exact norm obstruction and composition; inherited root cold replay",
+      "scope": "For n≥0 and an ordinary prime p≡3 mod 4 at odd exact depth, proves no two integer squares; signed divisibility agrees with natAbs, and 0 is represented with no finite exact depth. Applies this conversion at every point of the #3617 common refinement to all strict split-square labels. Archival mod30 specialization retains BaseLocks at 2, 6 and 10.",
+      "open": "No new arbitrary hard-shift locks or full-menu result. The native specialization retains old hard locks rather than proving their universal availability.",
+      "dependencies": [
+        {
+          "pr": 3617,
+          "head": "0068f858c69aa084b13c7b4e2dc87563ed259612",
+          "path": "analysis/lean-common-split-lock-progression/SHA256SUMS",
+          "role": "supplies common progression and archival locks"
+        },
+        {
+          "pr": 3599,
+          "head": "f11183a12389ff8662b000f7310f55f533f279a4",
+          "path": "analysis/lean-complete-split-label-classification/SHA256SUMS",
+          "role": "Lean strict s>32 split-label classification and vendored dependency stack"
+        },
+        {
+          "pr": 3612,
+          "head": "fe85cc7da047d5754922c836209a894b5d95aa86",
+          "path": "analysis/lean-inert-prime-reflection-freshness/SHA256SUMS",
+          "role": "Lean unconditional protected reflection and odd-depth inert freshness"
+        },
+        {
+          "pr": 3534,
+          "head": "c0185726fa1a3a86807528d54c93e4b05550bd6e",
+          "path": "analysis/lean-inert-square-descent-source-veto/InertSquareDescent.lean",
+          "role": "byte-identical vendored exact descent"
+        },
+        {
+          "pr": 3532,
+          "head": "227bc53f95a05210b630802a1a7f68f43d9e251f",
+          "role": "transitive descent precursor; inherited pointer, not a fresh checkout"
+        }
+      ],
+      "replay": "bash replay.sh NESTED_DIR CLASSIFICATION_DIR FRESHNESS_DIR",
+      "receipt": {
+        "mode": "root cold Lean replay from the immutable sources, reported by parent",
+        "this_audit": "public source, dependency manifests and axiom receipt independently checked; no Lean executable available here",
+        "sha256": "c95526beff832e13e376a694e4c35edefe4cc02cd0e379867522d53a7d984546",
+        "bytes": 1042,
+        "receipt": "LEAN_OUTPUT.txt",
+        "axiom_rows": 12
+      }
+    }
+  ],
+  "readback": {
+    "snapshot_and_baseline": 54,
+    "dependency_and_negative_source": 56,
+    "total": 110
+  },
+  "verification": {
+    "byte_identical_finite": [
+      3613,
+      3614,
+      3615,
+      3616,
+      3619,
+      3620,
+      3621
+    ],
+    "root_cold_lean": [
+      3617,
+      3622
+    ],
+    "local_cold_lean": [],
+    "local_independent_spot_controls": [
+      "matrix order and two strict incomparability controls",
+      "direct incidence enumeration in all eight 13-row fibres; exponent ledger"
+    ]
+  }
+}
