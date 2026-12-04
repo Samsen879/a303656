@@ -1,0 +1,15 @@
+'Native3676.exact_full_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Native3676.crt_certificate' does not depend on any axioms
+'Native3676.actual_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Native3676.two_root_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Native3676.excludes_two_addresses' depends on axioms: [propext]
+'Native3676.native_prime' depends on axioms: [propext, Quot.sound]
+'Native3676.actual_no_two_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Native3676.lower_clock_control' does not depend on any axioms
+'NativePhase3676.modPow_correct' depends on axioms: [propext, Quot.sound]
+'NativePhase3676.scalar_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePhase3676.quadratic_of_shift6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePhase3676.character_reads' depends on axioms: [propext, Quot.sound]
+'NativePhase3676.excludes_forced_53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePhase3676.excludes_forced_211' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePhase3676.native_shift2_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
