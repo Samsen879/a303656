@@ -1,0 +1,65 @@
+{
+  "repository": "https://github.com/Samsen879/a303656",
+  "integration_branch": "wave3/integration",
+  "integration_commit": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "target_branch_in_task_file": "wave3/X3b-small-M-complete",
+  "github_context": [
+    {
+      "commit": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "path": "docs/THEOREM_INDEX.md",
+      "git_blob": "791ffb9ed0f719162480db034a137a1385d6b160",
+      "sha256": "0df13717c5cac294776d6902c40ffcae40d21504549b48fc46fd6b8fab62cdb2"
+    },
+    {
+      "commit": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "path": "docs/POST_FREEZE_THEOREM_AND_ROUTE_INDEX.md",
+      "git_blob": "6c7a77092a3d1112c563d74334bcda36929fc7f6",
+      "sha256": "864a4057a501807bcf8cfb1e5c7fc5ade0b7bfbc592a58f68a8bc64ef307f510"
+    },
+    {
+      "commit": "4548059e32dbbec29cc6bf597bea3591698a380c",
+      "path": "analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md",
+      "git_blob": "24fb710345467be98ab80130fc46262f68e21bdf",
+      "sha256": "b3e988d76118dadead3f097254e292aadbf197e2e6b5e489b009dc5f595062af"
+    },
+    {
+      "commit": "4548059e32dbbec29cc6bf597bea3591698a380c",
+      "path": "docs/ALMOST_ALL_ROUTE_HANDOFF.md",
+      "git_blob": "5881764d50c2f9b12ef7bbaa783298620bd53d29",
+      "sha256": "4654f4203e6e1c412fed6f9276de910c104623e6d12833d6fceaace1013b3af4"
+    }
+  ],
+  "attachment": {
+    "name": "a303656_wave3(1).zip",
+    "sha256": "c84fde096a7814c0f38ef69d351b219bef5a74b42176490151cef646563d3cc7",
+    "members_sha256": {
+      "a303656_wave3/codex/codex_common.md": "3fb04849fa136380c7460f1b714fc017a10dc343539eb360c8901450e28f7f8b",
+      "a303656_wave3/codex/X3_same_coset_census.md": "6ab6b02af82b6ad3e851e5b9f156f4326cdc6cdc2344061f0c083cd0cdacb7b2",
+      "a303656_wave3/codex/X3b_small_M_complete_check.md": "55ae9bce71831c16de82211f848eb5ebc8526b765ceff9bfcdceed879f80b738",
+      "a303656_wave3/manifest.json": "72632483ec43fd6c381d54f64c31e7d4c34160f65959bb63b79be8e87973f914",
+      "a303656_wave3/pilot/x3b_norm_pilot.py": "eb146f1be040c77c7768b30906b6c494886197431cd70b986c8360e3f980ed16",
+      "a303656_wave3/prompts/wave3_00_shared_context.txt": "8cc01858dd6ec5aab74b9a6f6d8c40a2fb7698523786008157652b4664f09df0"
+    }
+  },
+  "arithmetic_inputs": {
+    "prime_M_min": 5,
+    "prime_M_max": 211,
+    "prime_p_congruences": [
+      "p % M == 1",
+      "p % 4 == 3"
+    ],
+    "z_is_nonzero": true,
+    "pairs_are_ordered": true
+  },
+  "computational_dependency_on_pilot_or_upstream_code": false,
+  "reference_tool_packages": [
+    {
+      "file": "python_flint-0.8.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sha256": "af60dbed2b0e3bedef2875ff3a2b32afec12f7152595d65fcd674713ac09a208"
+    },
+    {
+      "file": "pari-gp_2.15.2-1_amd64.deb",
+      "sha256": "a9e75f6781f35af3044e4e3a726e01fde598343d1a380e3124a7466880bf5d27"
+    }
+  ]
+}
