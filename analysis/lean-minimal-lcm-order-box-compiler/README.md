@@ -1,0 +1,11 @@
+# Minimal lcm basis for a finite union of order boxes
+
+`OrderBox.lean` uses Lean 4.28.0 Std. A box admits an order k when each cap (q,C) allows k, meaning q^(C+1) does not divide k. `Cap.allows_iff` proves the equivalent bound on all dividing powers. The semantics works with arbitrary bases. For prime q and positive k it expresses the usual upper bound on valuation.
+
+`OrderBox.compile_correct` proves for every natural k that some compiled value divides k if and only if no input box admits k. `compile_minimal_lcm` proves that the result consists exactly of the divisibility-minimal lcms obtained by selecting one forbidden power per box. `compile_pairwise` proves duplicate-free incomparability under divisibility. The compiler works from right to left, dropping redundant multiples after every lcm join. The empty union produces [1]. A box with no caps makes the full union admit every order. The control with two powers of 2 checks the lcm rule and would reject naive multiplication.
+
+`Native3660.lean` encodes the published scalar phases and periods of shifts 2, 6, and 10. Lean checks the original table, the 48 oriented choices and 16 pairwise-compatible rows, and the local caps on the coprime factors of each period. It then proves that the caps implement the exact literal gcd test at every natural k by periodicity and coprime splitting. The kernel reduces the compiler to [4717, 709, 423, 11891, 1551]. `native_correct` gives the resulting classifier with basis 423, 709, 1551, 4717, 11891. The numerical controls check the three passing order values, the five isolated failures at twice each basis element, and the loss of the 3² cut for 1187 at phase 21.
+
+The native predicate is the pairwise scalar gcd criterion and the return-anchor gcd tests for these published rows. The source results identifying the actual Pell orders and phases, the lift to exact odd-depth residuals, and the p-adic terminal trace argument remain external. No new scalar phases or witness primes enter the replay.
+
+Run `bash replay.sh` from the extracted directory. It compiles both files in a clean temporary directory and compares the checked declaration audit and numerical reduction with `LEAN_OUTPUT.txt`. `LEAN_BIN` may name a direct official binary. The core alone replays with `lean OrderBox.lean`.
