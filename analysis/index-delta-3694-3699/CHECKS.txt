@@ -1,0 +1,69 @@
+A303656 independent audit for #3694–#3699
+Baseline #3700 2e825fd73887417fd96eb196f3d5c9753636a93c
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d
+Seven GitHub draft heads read twice, open and unmerged. All 43 cutoff paths matched API file counts and each published manifest checked.
+Readback checked 22 additional older public files. Full Lean input check verified 103 manifest entries in nine directories.
+Cutoff, exact heads, baseline exclusion and all dependency joins verified. No GitHub writes and no later drafts read.
+
+Independent full Lean replay (fresh build; exit 0)
+  LEAN_BIN=lean bash replay.sh UNIFORM NESTED CLASSIFICATION NORM FRESHNESS CLOCK FAMILY NATIVE LCM
+  Each positional name stands for the exact directory in SOURCE_PINS.txt.
+  Official Lean 4.28.0 Std, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, x86_64-unknown-linux-gnu, Release.
+  The audited declaration output matched both published logs byte for byte in the independent run and the separate root run.
+  CORE_OUTPUT.txt   12 rows SHA-256 df21ea771ce45c20bb05fdfc32c321c7c61cced8d78f1c7763c0f9768176ce54
+  NATIVE_OUTPUT.txt  8 rows SHA-256 6bfa9b0bc0a42b95be69ef27a4ffaaf95d64af534ca423df13f99d81d433f13f
+  Audited declarations depended on standard axioms only.
+
+Independent official Lean checkpoint output
+Matched all nine immutable Lean source-directory manifests, 103 entries.
+LockedOrbit.lean: OK
+EvenCofinal3682.lean: OK
+NativeLocked3682.lean: OK
+CORE_OUTPUT.txt: OK
+NATIVE_OUTPUT.txt: OK
+README.md: OK
+SOURCE_PINS.txt: OK
+replay.sh: OK
+lean-toolchain: OK
+DEPENDENCIES.sha256: OK
+prior/CongruenceJoin.lean: OK
+prior/ModPower3676.lean: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'LockedOrbit.locked_address_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LockedOrbit.locked_coset_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LockedOrbit.exterior_power' depends on axioms: [propext]
+'LockedOrbit.projected_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LockedOrbit.exterior_does_not_enlarge_overlap' depends on axioms: [propext, Quot.sound]
+'LockedOrbit.positive_locked_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LockedOrbit.exterior_saturation_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LockedOrbit.locked_power_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LockedOrbit.positive_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenCofinal3682.paid_overlap' depends on axioms: [propext, Quot.sound]
+'EvenCofinal3682.recover_locks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenCofinal3682.cofinal_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cold replay passed for the cyclic tests and even cofinal locks.
+'NativeLocked3682.base_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLocked3682.expanded_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLocked3682.inside_read' depends on axioms: [propext, Quot.sound]
+'NativeLocked3682.exterior_reads' depends on axioms: [propext, Quot.sound]
+'NativeLocked3682.expanded_exterior_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLocked3682.literal_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLocked3682.inner_only_is_insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLocked3682.exact_inner_order' depends on axioms: [propext, Quot.sound]
+Cold replay passed for the pinned native success and large-exterior obstruction.
+
+Independent arithmetic and immutable finite replay (exit 0)
+  python3 -I -B spotcheck.py --stage STAGE
+65 immutable source files matched SHA-256 and Git blob.
+3694 replay.out byte identical sha256=5132804ef1890d680a1bf2f295e6020ce467316373d7e87c82fe9af4fb003147
+3695 receipt.json byte identical sha256=332f5f11e2b4165ffd07b3530f67954d162d53e4b546e2f3fcb2b7ca409b3ef9
+3696 REPLAY.txt byte identical sha256=a5351abd102aed2c92b4c5c089ca6b6e62e69ec20c8bc9bb3e0b936681df6fa6
+3696 published supplemental sha256=b97b896ed6a8c4e5ded076762e39a02c26fadca4bce4a2153a3fb33af8e309a4 Independent 2x2 modular matrix reads match all three residues; forced 3-depth checked.
+576 CRT grid controls include the reflected exterior case and 9-clock boundary.
+3698 replay.out byte identical sha256=87b0a177006e8be5b849c85a169d0b9676b28b9dc88bf9f2c4e2ab1191e962cf
+3699 receipt.json byte identical sha256=a465fbcca07700ad60a89ae3cc8484165810ab7958343c76239211c04d815581
+Lean logs and vendored congruence source matched; kernel replay uses pinned replay.sh.
+Order 81, three depth-one units, and failure at 3k verified; high-3 panel gate 1468363815.
+Expanded native order: both true exterior phases fail after adjoining y_698471.
+Exact p=19 nonzero-frequency Gram verified; balanced parity is not uniform in the inverse phase.
+D13 exact 10/16 owner split for both donors; Euclidean recovery gives the native L² adverse at its unique address.
