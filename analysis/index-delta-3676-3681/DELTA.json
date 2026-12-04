@@ -1,0 +1,320 @@
+{
+  "schema": "a303656/index-delta/1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "baseline": {
+    "pr": 3680,
+    "head": "b93806b0f812f6c08a4f822b901fe635c7f5c26f",
+    "package": "analysis/index-delta-3670-3675",
+    "role": "maintenance baseline only; exact head returned by GitHub"
+  },
+  "cutoff": {
+    "first": 3676,
+    "last": 3681,
+    "research": 5,
+    "heads": "all six double-read as open, unmerged drafts"
+  },
+  "unchanged_priorities": [
+    367,
+    356,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "flagship": {
+    "pr": 3599,
+    "head": "f11183a12389ff8662b000f7310f55f533f279a4",
+    "scope": "original strict s>32 Lean split-square label classification"
+  },
+  "effective_frontier": {
+    "status": "inherited unchanged through #3680",
+    "interval": "(X,2X]",
+    "denominator": "floor(2X)-floor(X)",
+    "scale": "1000000000000000000",
+    "points": [
+      {
+        "pr": 3540,
+        "head": "9a78e5f3399be5d05f06c37ad9ba36d08a96295c",
+        "onset_log2": "71682264748427796",
+        "cap_numerator": "224253923505229"
+      },
+      {
+        "pr": 3457,
+        "head": "337cbdaaecc50d16d571f14977f977f8d46f3803",
+        "onset_log2": "(7/30)*2^77",
+        "cap_numerator": "224201500981391"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "pr": 3676,
+      "head": "3daff210294b711feb5217154ee7e7039be6e991",
+      "package": "analysis/jr3-even709-independent-53-phase-obstruction",
+      "family": "Pell",
+      "kind": "Kummer/Chebotarev local character independence and separate actual finite adverse",
+      "scope": "On the even locked 709 slice, for each r≥3,s,t≥1 the Kummer construction supplies infinitely many split inert rational primes with exact v₃(p−1),v₁₁(p−1),v₅₃(p−1) equal to (r,s,t), matching 27/11 characters and a nonmatching local 53 character in both orientations. The matching 53 character can be prescribed separately with the same primary exponents. The separate native split prime 4446926947 has actual full scalar phase and genuine depth-one shift-6/10 controls at full order 17794482, but both phases fail the forced mod-53 clock.",
+      "open": "Local character independence does not impose outside-cofactor smoothness or prove full scalar-orbit membership. The finite native control has a genuine orbit but is a distinct adverse; it is not a new smooth repair. Repaired finite panel unchanged.",
+      "dependencies": [
+        {
+          "pr": 3671,
+          "head": "78d3385c334352395aa145597a2cfb2c7afe6f95",
+          "path": "analysis/jr3-even709-smooth-mark-phase-pruning/PROOF.md",
+          "role": "literal even 709 phase and smooth-mark prerequisite"
+        }
+      ],
+      "evidence": {
+        "status": "locally executed, byte-identical published finite receipt",
+        "file": "REPLAY.txt",
+        "size": 201,
+        "sha256": "6c4b8d1ae0b8b7bf62d659a8ef6ee11af123b742cf367b32c7820e4dd7aaff01",
+        "command": "python3 -I -B -O replay.py | cmp - REPLAY.txt",
+        "supplemental": {
+          "command": "python3 -I -B independent.py",
+          "status": "locally executed finite square-class and forced character check",
+          "stdout_sha256": "e2b72fe8ddc540ed28a5758e744b1d618dc376aa8622ac67d9bd558bf4e52e38"
+        }
+      }
+    },
+    {
+      "pr": 3677,
+      "head": "6f6502bf5ccaf367ef7e2b86c9b38eb421d667ba",
+      "package": "analysis/gap24-signed-critical-short-start-rms",
+      "family": "Gap-24",
+      "kind": "shorter original real-start angular RMS",
+      "scope": "For B=X^(2/5), fixed angular block 1/2≤c/q≤3/4, B≤√Q≤2B and fixed masks, every I⊂[X/3,X] of length U≥X^(73/75+η), 0<η≤1/600, has original normalized RMS O(Ha_v X^(−η/400+ξ)). Original H, phases, endpoint floors, atoms and four disks survive. For U≥X^(39/40), bad-start threshold Ha_v X^(−1/480000) gives bad measure O(U X^(−1/240000+2ξ)) and consecutive-bad length O(X^(39/40−1/240000+2ξ)).",
+      "open": "Measure and consecutive interval bounds only, not isolated starts or all angles. No recurrence or positive-envelope inference from this signed RMS.",
+      "dependencies": [
+        {
+          "pr": 3670,
+          "head": "e0e457fb64a80d0d09527a3e2f945be66a941e5b",
+          "path": "analysis/gap24-fifth-transverse-crossing-strip/README.md",
+          "role": "exact fifth-transverse interior stationary phase"
+        },
+        {
+          "pr": 3674,
+          "head": "638149e93333f1e5ab0dbf280a8c58400069f087",
+          "path": "analysis/gap24-edge-and-full-fixed-angular-start-rms/README.md",
+          "role": "literal edge handling and long-start fixed-block RMS"
+        },
+        {
+          "pr": 3656,
+          "head": "bb589845af370f660a8a8860d521b2547c59aab9",
+          "path": "analysis/gap24-centred-short-start-gram-rms/README.md",
+          "role": "centered localized absolute Gram estimates"
+        }
+      ],
+      "evidence": {
+        "status": "locally executed, byte-identical published finite receipt",
+        "file": "replay.out",
+        "size": 186,
+        "sha256": "a892e5af2d055a54c13e88f9a0e482e44195176947d158797db407526e9f2b78",
+        "command": "python3 -I -B replay.py | cmp - replay.out"
+      }
+    },
+    {
+      "pr": 3678,
+      "head": "7e56ff680539c5a088e8c1aba18a5912c332e295",
+      "package": "analysis/lean-exact-native-pell-fundamental-order",
+      "family": "Lean",
+      "kind": "exact general native fundamental order and actual repair",
+      "scope": "Official Lean Std proves for all m≥2 and all j that the original full 2×2 matrix returns modulo y_m exactly when 2m divides j, hence exact least positive order 2m. The m=1 control has y₁=1 and return at index one. The source example proves exact order 23782 at y_11891 and literal j=529409247004, with depth-one positives at primes 211,23,107, units 92,6,13, and the three two-square exclusions.",
+      "open": "Only the native family of moduli y_m and the stated repair are certified. This does not claim minimality for all arbitrary moduli or the unrestricted conjecture.",
+      "dependencies": [
+        {
+          "pr": 3665,
+          "head": "9cf60a051188e4f2abd9511df1a614888743fa93",
+          "path": "analysis/jr3-isolated-11891-and-709-cylinder-repairs/PROOF.md",
+          "role": "analytic exact k=23782 example and original repair data"
+        },
+        {
+          "pr": 3665,
+          "head": "9cf60a051188e4f2abd9511df1a614888743fa93",
+          "path": "analysis/jr3-isolated-11891-and-709-cylinder-repairs/replay.py",
+          "role": "native repair numerical source"
+        },
+        {
+          "pr": 3646,
+          "head": "9143d0490c532cd59ec3b117e3fb4dc595344b7f",
+          "path": "analysis/lean-uniform-odd-depth-generalized-crt/SHA256SUMS",
+          "role": "signed generalized CRT",
+          "arg": "UNIFORM"
+        },
+        {
+          "pr": 3617,
+          "head": "0068f858c69aa084b13c7b4e2dc87563ed259612",
+          "path": "analysis/lean-common-split-lock-progression/SHA256SUMS",
+          "role": "verified binary Pell evaluator",
+          "arg": "NESTED"
+        },
+        {
+          "pr": 3599,
+          "head": "f11183a12389ff8662b000f7310f55f533f279a4",
+          "path": "analysis/lean-complete-split-label-classification/SHA256SUMS",
+          "role": "fixed classification source stack",
+          "arg": "CLASSIFICATION"
+        },
+        {
+          "pr": 3631,
+          "head": "e982c73fd2b6795592c032ac56d265cb161f2b14",
+          "path": "analysis/lean-exact-original-finite-menu/SHA256SUMS",
+          "role": "original finite menu",
+          "arg": "MENU"
+        },
+        {
+          "pr": 3635,
+          "head": "9081fefb8c5184e35d81a613f2eb11518f6532e1",
+          "path": "analysis/lean-sparse-inert-rejection-certificates/SHA256SUMS",
+          "role": "label-keyed sparse rejections",
+          "arg": "SPARSE"
+        },
+        {
+          "pr": 3622,
+          "head": "c8d3c85d4701985c003dc958411d345ad4f88966",
+          "path": "analysis/lean-odd-inert-norm-exclusion/SHA256SUMS",
+          "role": "odd inert norm exclusion",
+          "arg": "NORM"
+        },
+        {
+          "pr": 3612,
+          "head": "fe85cc7da047d5754922c836209a894b5d95aa86",
+          "path": "analysis/lean-inert-prime-reflection-freshness/SHA256SUMS",
+          "role": "exact lock and regeneration stack",
+          "arg": "FRESHNESS"
+        },
+        {
+          "pr": 3654,
+          "head": "9aca06e65f5ed86aedc0dd95250133bd81873514",
+          "path": "analysis/lean-native-1187-double-clock-period-transfer/SHA256SUMS",
+          "role": "native Pell period and lock transport",
+          "arg": "CLOCK"
+        },
+        {
+          "pr": 3663,
+          "head": "cd9f29f1788f537c10686d8ee3cb6eae20418c41",
+          "path": "analysis/lean-matrix-period-lift-3634-family/SHA256SUMS",
+          "role": "matrix period lifting source; matrix file separately matched to vendored copy",
+          "arg": "FAMILY"
+        },
+        {
+          "pr": 3666,
+          "head": "e72bb0c6e7125142293f25cd01272967736da28f",
+          "path": "analysis/lean-minimal-lcm-order-box-compiler/SHA256SUMS",
+          "role": "finite order-box compiler",
+          "arg": "ORDERBOX"
+        },
+        {
+          "pr": 3673,
+          "head": "f961a1380db39660091579df7ec1c759eb478cf2",
+          "path": "analysis/lean-improved-pell-panel-3665/SHA256SUMS",
+          "role": "formal exact digit repair at supplied return periods",
+          "arg": "REPAIR"
+        }
+      ],
+      "evidence": {
+        "status": "root independently cold-built official Lean 4.28.0 Std from pinned directories; this audit verified source pins, directory manifests, vendored matrix equality, and declaration logs",
+        "local_cold": false,
+        "toolchain": "Lean 4.28.0 Std",
+        "logs": [
+          {
+            "file": "CORE_OUTPUT.txt",
+            "axiom_rows": 12,
+            "sha256": "e811320b08735d4c15b3dd3bca494730db786edb012c82d3fa46d3a1a766541c"
+          },
+          {
+            "file": "REPAIR_OUTPUT.txt",
+            "axiom_rows": 5,
+            "sha256": "178a4046355cbcdb6b6df0c5960db6aace60a55886b2fd65df2d0563195ef5a6"
+          }
+        ],
+        "command": "bash replay.sh UNIFORM NESTED CLASSIFICATION MENU SPARSE NORM FRESHNESS CLOCK FAMILY ORDERBOX REPAIR",
+        "core_command": "bash replay.sh --core"
+      }
+    },
+    {
+      "pr": 3679,
+      "head": "4acb38568d4932b00ebeff7028c6f8c88dd2bb55",
+      "package": "analysis/d13-fixed-plus-direction-generator",
+      "family": "D13",
+      "kind": "fixed-plus generation and normalized ordered ownership",
+      "scope": "At fixed admissible U and literal supplied d,t on the native signed sheet, the single quadratic for P=b²+t² has at most one physical root, selected by v₁₃(P)=1 and the original orientation. Then exact divisions/cuts recover one possible minus pair without input norm or direction or factoring. For supplied product Q, signed exact division and disjoint ternary scale bands recover its coordinate, and gcds recover ordered ownership under stated conditions.",
+      "open": "No varying-plus inventory or general D13 closure. Exact #2217 reconstruction, swapped norm and wrong headed energy rejections, and 97-nonunit projected-product adverse at a separate own energy.",
+      "dependencies": [
+        {
+          "pr": 2217,
+          "head": "1d86172c73d27378b2fe492e37253ed31b9d05ba",
+          "path": "analysis/native-d13-five-row-boundary-956353/literal_five13.py",
+          "role": "literal original #2217 axes and fixed receiver, sole replay input"
+        },
+        {
+          "pr": 3675,
+          "head": "244576b075ff85bd4927f758a24b7f79c171ea90",
+          "path": "analysis/d13-reciprocal-joint-energy-decoder/PROOF.md",
+          "role": "preceding typed ordered reciprocal norm-pair decoder"
+        }
+      ],
+      "evidence": {
+        "status": "locally executed, byte-identical published finite receipt",
+        "file": "receipt.json",
+        "size": 396,
+        "sha256": "5d9c840f041792ac8e98c75e4a96a023f835a5f8715eb13dd1a9d9dbd3143b16",
+        "command": "python3 -I -B replay.py LITERAL_2217.py | cmp - receipt.json"
+      }
+    },
+    {
+      "pr": 3681,
+      "head": "f33a18ac1e67a66451713723a754421c27222a49",
+      "package": "analysis/gap24-positive-atom-persistence-barrier",
+      "family": "Gap-24",
+      "kind": "conditional positive-envelope atom bridge and separate physical barrier",
+      "scope": "With a known normalized L² bound S for the nonnegative genuine physical envelope on I of length U, padded starts satisfy O(S√(U/H)) pointwise and 2H-separated counts above T satisfy O((U/H)(S/T)²). Native fixed-13 determinant-24 positive packets in each phase show the √(U/H) factor is sharp for the positive comparison. Distinct sharp floor controls have an exact short overlap using the literal (Z,Z+H] endpoint convention.",
+      "open": "No small positive envelope is obtained and no signed-to-positive RMS inheritance. The positive subcollection does not force a spike or packing estimate for the full signed sum.",
+      "dependencies": [
+        {
+          "pr": 3677,
+          "head": "6f6502bf5ccaf367ef7e2b86c9b38eb421d667ba",
+          "path": "analysis/gap24-signed-critical-short-start-rms/README.md",
+          "role": "fixed angular signed RMS context, explicitly insufficient for the positive premise"
+        }
+      ],
+      "evidence": {
+        "status": "locally executed, byte-identical published finite receipt",
+        "file": "replay.out",
+        "size": 208,
+        "sha256": "c2de900ed65d84a3fbea84ecdf227867006004fa738161fcb71716bc363d08ac",
+        "command": "python3 -I -B replay.py | cmp - replay.out"
+      }
+    }
+  ],
+  "verification": {
+    "snapshot_and_baseline_files": 36,
+    "additional_pinned_files": 20,
+    "local_finite_replays": [
+      3676,
+      3677,
+      3679,
+      3681
+    ],
+    "local_supplemental": [
+      3676
+    ],
+    "root_cold_lean": [
+      3678
+    ],
+    "local_cold_lean": [],
+    "independent_controls": [
+      "finite native actual scalar phase and separate mod-53 failure",
+      "native Pell m=1 and small orders; published k=23782 minimal and depth-one repair from pair recursion",
+      "actual sharp overlaps 1/256 in both phases, independently solving quadratic row spacing",
+      "literal #2217 fixed-plus unique 13-divisible quadratic root"
+    ]
+  }
+}
