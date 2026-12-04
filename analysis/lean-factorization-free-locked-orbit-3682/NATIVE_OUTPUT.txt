@@ -1,0 +1,8 @@
+'NativeLocked3682.base_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLocked3682.expanded_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLocked3682.inside_read' depends on axioms: [propext, Quot.sound]
+'NativeLocked3682.exterior_reads' depends on axioms: [propext, Quot.sound]
+'NativeLocked3682.expanded_exterior_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLocked3682.literal_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLocked3682.inner_only_is_insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLocked3682.exact_inner_order' depends on axioms: [propext, Quot.sound]
