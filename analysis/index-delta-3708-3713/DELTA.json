@@ -1,0 +1,470 @@
+{
+  "schema": "a303656-theorem-index-delta-v1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "baseline": {
+    "pr": 3712,
+    "head": "9adeb86b8866dcaaebb35bf30b349e260447108a",
+    "path": "analysis/index-delta-3701-3707/INDEX.md",
+    "status": "maintenance readback only"
+  },
+  "cutoff": [
+    3708,
+    3713
+  ],
+  "research": [
+    3708,
+    3709,
+    3710,
+    3711,
+    3713
+  ],
+  "unchanged_priorities": [
+    367,
+    356,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "flagship": {
+    "pr": 3599,
+    "head": "f11183a12389ff8662b000f7310f55f533f279a4",
+    "scope": "original strict s>32 Lean split-square label classification"
+  },
+  "effective_frontier": {
+    "status": "inherited unchanged from #3712",
+    "interval": "(X,2X]",
+    "denominator": "floor(2X)-floor(X)",
+    "scale": "1000000000000000000",
+    "points": [
+      {
+        "pr": 3540,
+        "head": "9a78e5f3399be5d05f06c37ad9ba36d08a96295c",
+        "onset_log2": "71682264748427796",
+        "cap_numerator": "224253923505229"
+      },
+      {
+        "pr": 3457,
+        "head": "337cbdaaecc50d16d571f14977f977f8d46f3803",
+        "onset_log2": "(7/30)*2^77",
+        "cap_numerator": "224201500981391"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "pr": 3708,
+      "head": "9d2d2b8503aae3bf2c0356b8e1bd4f8783e2c9d1",
+      "state": "open-draft-unmerged",
+      "family": "Pell supported-arm oriented mixed traces",
+      "source": "https://github.com/Samsen879/a303656/blob/9d2d2b8503aae3bf2c0356b8e1bd4f8783e2c9d1/analysis/jr3-supported-arms-mixed-trace/PROOF.md",
+      "dependencies": [
+        {
+          "id": "3703",
+          "dimension": "theorem",
+          "use": "remaining arms and exact retained 211 or 179 and 283 clocks"
+        },
+        {
+          "id": "3693",
+          "dimension": "certificate",
+          "use": "native p=59 tied-depth control and reference periodic case"
+        }
+      ],
+      "scope": {
+        "arms": {
+          "A211": [
+            1593
+          ],
+          "A179": [
+            4037,
+            2815
+          ]
+        },
+        "support": "S={47,53} or {47,89}; eligible p and m|p-epsilon",
+        "true_exponents": "D is the full prime-to-S part of ambient N; C=rad(m), E=Dm/C, L=(2A+1)E",
+        "orientation": "scalar exact C order and all three trace equalities at one orientation",
+        "terminal": "selected depth via Hensel mixed trace, even when rational unmarked depth conflates the marks",
+        "finite_adverse": "24379, A=2157: two separate trace equalities hold, mixed one fails by 8890"
+      },
+      "remaining": "Uniform odd-depth repair on either actual supported arm remains open. Exterior-supported and alternative-address positives are controls.",
+      "replay": {
+        "status": "independent finite byte match",
+        "command": "python3 -I -B replay.py | cmp - receipt.txt",
+        "stdout_sha256": "603879b0058cfc5537571c28a42b3088479ce8179e5206acfbdecb367c09eca8",
+        "supplemental": "python3 -I -B check_small_primes.py"
+      }
+    },
+    {
+      "pr": 3709,
+      "head": "59bdac8672cb844d25a28f66ff1a183245efbb35",
+      "state": "open-draft-unmerged",
+      "family": "Formal odd-prime lifting and quadratic isometry",
+      "source": "https://github.com/Samsen879/a303656/blob/59bdac8672cb844d25a28f66ff1a183245efbb35/analysis/lean-odd-prime-lift-quadratic-isometry/README.md",
+      "dependencies": [
+        {
+          "id": "3705",
+          "dimension": "theorem",
+          "use": "TerminalParity.lean supplies final positive odd-depth consequence"
+        },
+        {
+          "id": "3705",
+          "dimension": "certificate",
+          "use": "bundled TerminalParity file byte-identical to independent immutable source"
+        },
+        {
+          "id": "3693",
+          "dimension": "certificate",
+          "use": "native p=59 order-29 square-root convention and lift fixture"
+        }
+      ],
+      "scope": {
+        "odd_power": "exact additional depth v_p(n) at an odd prime, with unit base of positive initial depth",
+        "quadratic_isometry": "integral R(t)=A(a^t)^2+B a^t+C, p^w|A+B+C, gcd(p,2A+B)=1",
+        "native": {
+          "p": 59,
+          "square_root_mod_p3": 115728,
+          "scalar_mod_p3": 473,
+          "p_power_mod_p3": 27849
+        },
+        "adverse": [
+          "p=2, a=3",
+          "non-simple (x-1)^2 along 4^t at p=3"
+        ]
+      },
+      "remaining": "Identification of the full algebraic Pell residual with the integral model and p-adic terminal trace remain external.",
+      "replay": {
+        "status": "independent standalone full official Lean cold build passed",
+        "toolchain": "Lean 4.28.0 Std commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b",
+        "command": "bash replay.sh",
+        "core": {
+          "rows": 11,
+          "sha256": "4f66cdb3271299168b3bf10aa93f25789eb93c3b5a83a25de4884b5fa9d2801d"
+        },
+        "native": {
+          "rows": 4,
+          "sha256": "b1845f68b739dd07c81496a1b8b5e8b21bafc5b5794721aad231275b767a2e10"
+        }
+      }
+    },
+    {
+      "pr": 3710,
+      "head": "0802b1c499687b558290f8934c795e63dcb5a824",
+      "state": "open-draft-unmerged",
+      "family": "D13 intrinsic donor lattice and variable trace family",
+      "source": "https://github.com/Samsen879/a303656/blob/0802b1c499687b558290f8934c795e63dcb5a824/analysis/d13-intrinsic-donor-trace-family/PROOF.md",
+      "dependencies": [
+        {
+          "id": "3699",
+          "dimension": "theorem",
+          "use": "arbitrary reciprocal owner splitting and physical cone"
+        },
+        {
+          "id": "3706",
+          "dimension": "theorem",
+          "use": "paired short coefficient elimination mechanism; variable donor-lattice form is new"
+        },
+        {
+          "id": "3706",
+          "dimension": "certificate",
+          "use": "older phase-1431 F bands are exact comparisons, not new-family inputs"
+        },
+        {
+          "id": "3695",
+          "dimension": "certificate",
+          "use": "authentic F1307 and G21323 controls"
+        },
+        {
+          "id": "2339",
+          "dimension": "certificate",
+          "use": "original receiver axes"
+        },
+        {
+          "id": "stock",
+          "dimension": "certificate",
+          "use": "exact native stock inputs"
+        }
+      ],
+      "scope": {
+        "fixed_receiver_tag": 337744603,
+        "F_donor_phase": 1307,
+        "F_own_energy_tag": 4254315355,
+        "G_control_phase": 21323,
+        "G_own_energy_tag": 4014114203,
+        "seed_cap": "2^4096",
+        "modulus_bits": 110583,
+        "V_bits": 19018,
+        "Q_bits": 19017,
+        "family": "unit reduced seed in the original negative-T chamber, x=169 mod 37*109, disjoint radius Q=floor(V/2); no fixed-U mate",
+        "native_local_pass_control_offset": 2317,
+        "upper_coverage_bits": 27210,
+        "method_barrier_bits": 34204
+      },
+      "remaining": "No estimate of seed or literal occupancy, no global D13 exclusion; the barrier only governs the stated norm criterion.",
+      "replay": {
+        "status": "independent finite byte match",
+        "command": "python3 -I -B replay.py AXES.json COMPACT_STOCK.txt | cmp - receipt.json",
+        "stdout_sha256": "3f98af860a7b293378de01df8790401b6de5cfa6b1805534c86a6e3295269c1a"
+      }
+    },
+    {
+      "pr": 3711,
+      "head": "813ef2e0d9f12e5ce14ee7aa9a46aa861dd3e730",
+      "state": "open-draft-unmerged",
+      "family": "Pell joint torsion and phase ideal index",
+      "source": "https://github.com/Samsen879/a303656/blob/813ef2e0d9f12e5ce14ee7aa9a46aa861dd3e730/analysis/jr3-supported-arms-quadratic-intersection/PROOF.md",
+      "dependencies": [
+        {
+          "id": "3708",
+          "dimension": "theorem",
+          "use": "same-root scalar locks and mixed-trace selected mark"
+        },
+        {
+          "id": "3708",
+          "dimension": "certificate",
+          "use": "native controls at 24379, 4451, 8723387 and 59"
+        },
+        {
+          "id": "3703",
+          "dimension": "theorem",
+          "use": "underlying supported-arm phase and saturation setting inherited through #3708"
+        }
+      ],
+      "scope": {
+        "ring": "Z[W]/(W^2+96W+3084)",
+        "index": "gcd of the six minors of [F,WF,G,WG] at fixed m,E,A. At eligible p, the equivalence uses actual E=Dm/rad(m) from its ambient torus.",
+        "scope_index_1": "m=53, E=460, A=1593 (required phase) and 2157 (opposite-root control) only for these fixed triples",
+        "native": {
+          "p": 24379,
+          "E": 460,
+          "indices": {
+            "1499": 24379,
+            "1593": 1,
+            "2157": 1
+          },
+          "opposite_roots": [
+            15471,
+            8812
+          ]
+        },
+        "exterior_adverse": "8723387 uses actual E=12; replacing by 1 fails",
+        "other_arm": "4451 uses E=50, both retained phases fail"
+      },
+      "remaining": "Index 1 does not exclude other E or labels and does not close either actual arm. Uniform odd-depth supported certificates remain open.",
+      "replay": {
+        "status": "independent finite byte match",
+        "command": "python3 -I -B replay.py | cmp - receipt.txt",
+        "stdout_sha256": "d1475b3cb029557e0d913d3452e811587ffe590888f042741d7f2f25d6671fd8"
+      }
+    },
+    {
+      "pr": 3713,
+      "head": "c3643d275b59e8ffd54703a71e42afe36cc09749",
+      "state": "open-draft-unmerged",
+      "family": "Gap-24 signed rowwise two-branch obstruction",
+      "source": "https://github.com/Samsen879/a303656/blob/c3643d275b59e8ffd54703a71e42afe36cc09749/analysis/gap24-joint-unit-two-branch-row-obstruction/README.md",
+      "dependencies": [
+        {
+          "id": "3707",
+          "dimension": "theorem",
+          "use": "exact g-filter and pg subtraction, native lift at address zero"
+        },
+        {
+          "id": "3629",
+          "dimension": "theorem",
+          "use": "physical endpoints, original smoothing and absolute virtual word envelope"
+        },
+        {
+          "id": "3539",
+          "dimension": "theorem",
+          "use": "original Brun polynomial and signed box-2 derivative"
+        },
+        {
+          "id": "DHR",
+          "dimension": "theorem",
+          "use": "external dimension-four lower-bound sieve"
+        }
+      ],
+      "scope": {
+        "finite": "two fixed CRT charts, finite actual signed Brun fixtures and equality atoms, finite lower bound 2/3 of row Cauchy–Schwarz factor",
+        "sieve": "asymptotic row selection by padding at most eight forbidden residues at split primes, dimension 4; D=X^(9/100), z=v/4 and s approaches 11.52>beta_4",
+        "asymptotic_row": "two native branches of a single row with equal signed weights; joint-unit nonzero group ratio (1+o(1))*sqrt(g-1); p-removal relative O(X^(-7/300+xi))",
+        "starts": "one common plateau for both branches of each constructed row; may depend on q"
+      },
+      "remaining": "No common-start or signed lower bound across multiple rows follows. Other rows can cancel. No unrestricted pointwise Boolean theorem.",
+      "replay": {
+        "status": "independent finite byte match",
+        "command": "python3 -I -B replay.py | cmp - receipt.txt",
+        "stdout_sha256": "1d0f928f91ed1aa17fa3976b2585c922966d75a1047e430fdfd65009c044e525",
+        "supplemental": "python3 -I -B check_charts.py"
+      }
+    }
+  ],
+  "antecedents": [
+    {
+      "id": "3703",
+      "head": "9e3f6df404a2d331906696315aab001e2d4978e3",
+      "files": [
+        {
+          "path": "analysis/jr3-high3-47-phase-repair/PROOF.md",
+          "git_blob": "3d7c8012571294cf40b617db75ca4d748b8c871c",
+          "sha256": "cad31796d37e46645f26469ed21e7e81fca5f0a20c0a0efc6cf72254f4b73fad"
+        }
+      ]
+    },
+    {
+      "id": "3693",
+      "head": "6e744ec9fcd032d9e8d9514288f56ec7552aa6e0",
+      "files": [
+        {
+          "path": "analysis/jr3-23squared-reciprocal29-repair/PROOF.md",
+          "git_blob": "9d117f1f11b8c983882c4a943a6004107d66bfbc",
+          "sha256": "de11ee1b50d8316afba7871b2dc4803d400de428e9c2221222b06a938d4a6a62"
+        }
+      ]
+    },
+    {
+      "id": "3705",
+      "head": "b2b2645e176c19b293f8ddaf0fc627a6b0f7f28a",
+      "files": [
+        {
+          "path": "analysis/lean-terminal-parity-reciprocal-depth-3693/TerminalParity.lean",
+          "git_blob": "4bfffac9ac1a752246b20bb7fa6b3d9af81ea5cb",
+          "sha256": "baca429c7dd83bdcabeac268cf78eacb5f55e8097ac9adff49149c01a9b59591"
+        }
+      ]
+    },
+    {
+      "id": "3699",
+      "head": "2b424ce3f17f77bf26f9af553313881f0c11e414",
+      "files": [
+        {
+          "path": "analysis/d13-wide-reversal-linear-address/PROOF.md",
+          "git_blob": "6fb4d6b344c4bddb32d38382f44700e8d65566a4",
+          "sha256": "a051ca82bf4ed95ee7356775eb701ee39afb048b9f18d063b67b6061057544af"
+        }
+      ]
+    },
+    {
+      "id": "3706",
+      "head": "222a5f1cf08908bb05d7ef0f1088b6c9cc0cbed8",
+      "files": [
+        {
+          "path": "analysis/d13-paired-short-coefficient-trace-bands/PROOF.md",
+          "git_blob": "3747a1a79afee1e7327744610c22e6e1e82dbbe8",
+          "sha256": "9645f838c8478981092c0a89637c0d9095594b44d3622db624d9f5b8f472871d"
+        },
+        {
+          "path": "analysis/d13-paired-short-coefficient-trace-bands/receipt.json",
+          "git_blob": "25cb7c0372faab2f6c0ac23f4b9bd07415ff0e0d",
+          "sha256": "50841fae3276418c54f44c2f1acd041dab068209a1f0809fd2085d21da32884b"
+        }
+      ]
+    },
+    {
+      "id": "3695",
+      "head": "771e450f0cb142b8af9cbaf8023d6f93a1c13d3a",
+      "files": [
+        {
+          "path": "analysis/d13-changed-core-owner-range-join/PROOF.md",
+          "git_blob": "91f09b998a85d0071be074093546fe9f7cb67718",
+          "sha256": "79ebdae2e211b638400b60e44108876b8b39089f6006f152cf0f536c685402c6"
+        }
+      ]
+    },
+    {
+      "id": "2339",
+      "head": "541339a9b57c213cdcf2bb21b1c9ccc3a9db7b24",
+      "files": [
+        {
+          "path": "analysis/r5-p6-original-d13-seven-two-middle-witnesses/axes.json",
+          "git_blob": "08803af8305d7f7917a19729838fd394c43eda70",
+          "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88"
+        }
+      ]
+    },
+    {
+      "id": "stock",
+      "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+      "files": [
+        {
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/compact_stock.txt",
+          "git_blob": "c8f959b80ef76d16674253bab3a9664d87db6e0a",
+          "sha256": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6"
+        }
+      ]
+    },
+    {
+      "id": "3708",
+      "head": "9d2d2b8503aae3bf2c0356b8e1bd4f8783e2c9d1",
+      "files": [
+        {
+          "path": "analysis/jr3-supported-arms-mixed-trace/PROOF.md",
+          "git_blob": "747f66182d57bedb1ebc8e151b55ac119d4da6d5",
+          "sha256": "63494ab8429c63144c48439f9de694bd627a03241a317aeb0fabf95974ee4fd3"
+        }
+      ]
+    },
+    {
+      "id": "3707",
+      "head": "62c97759e374b26f99f6c3402b5aebe2bc6f8f48",
+      "files": [
+        {
+          "path": "analysis/gap24-nonunit-shared-harmonic-projection/README.md",
+          "git_blob": "273dd01e514f0f4ae37962cb8f3ebf12d742cebf",
+          "sha256": "c6da2f04459ae36b7d002ec425d193ff571ae37e8b79e7b6e5ba9a256b2580ac"
+        }
+      ]
+    },
+    {
+      "id": "3629",
+      "head": "74095f57a0d9edd2a633903f39c5fac0a8294822",
+      "files": [
+        {
+          "path": "analysis/gap24-fixed13-critical-paired-shell/README.md",
+          "git_blob": "0d27cac7b96e03c6cebfa50490523d2fd00f7747",
+          "sha256": "95d426344f6588c537ec323bd4a2855605109de60e15a7102354af5499abaf3b"
+        }
+      ]
+    },
+    {
+      "id": "3539",
+      "head": "4013e990f32da8448badf6bc0c9c74fcaa89aec9",
+      "files": [
+        {
+          "path": "analysis/r10-04-negative-discrete-support-tail/README.md",
+          "git_blob": "84705646e6a9986178f11ed4331bc02dc678b90b",
+          "sha256": "f7b1488667cbc11152930ae9d5dc4e6d04a71da8c4df98e57fc2ac9ec0ee22b0"
+        }
+      ]
+    },
+    {
+      "id": "DHR",
+      "role": "external theorem",
+      "cited_source": "https://gauss.math.yale.edu/~ho2/doc/Affine22.pdf#page=29",
+      "readable_corroboration": "https://academic.oup.com/imrn/article/2019/11/3498/4321716",
+      "verified_parameter": "beta_4=9.0722...",
+      "limits": "DHR applied asymptotically; finite replays do not prove sieve main term."
+    }
+  ],
+  "verification": {
+    "snapshot_paths": 37,
+    "predecessor_paths": 12,
+    "heads_read_twice": true,
+    "all_snapshot_manifests": true,
+    "arithmetical_byte_matches": 4,
+    "supplemental_finite_replays": 2,
+    "official_lean_cold_replay": true,
+    "bundled_Lean_source_byte_match": true,
+    "no_sorry_axiom": true,
+    "additional_diagnostics": "spotcheck.py",
+    "github_writes": 0
+  }
+}
