@@ -1,0 +1,13 @@
+m=29: order-gcd=13747, exact carrier=1
+m=47: order-gcd=283, exact carrier=1
+m=1363: order-gcd=3890401, exact carrier=1
+m=9: order-gcd=521, exact carrier=1
+m=11: order-gcd=1, exact carrier=1
+m=99: order-gcd=162646301, exact carrier=1187
+Raw trace strong-gcd failure: 1187 divides K_27 and K_99 but misses K_9.
+M=3804710912, exact order=10467840, J=19957768089026388943065600, L=21948515196167894366799360
+Depth one at 211, 97843, 1187 on shifts 2, 6, 10 with even inert parity in shift 10.
+M=16356684057230650114048, exact order=45001882035667599360, J=1078435747087825552502869078352855040, L=94358004298499526267783781560027709440
+Depth one at 211, 97843, 1187 on shifts 2, 6, 10 with even inert parity in shift 10.
+Adverse M=102727194624, k=31403520; both 1187 roots blocked by 9.
+PASS
