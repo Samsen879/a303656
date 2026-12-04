@@ -1,0 +1,12 @@
+# Frozen baseline
+21ca85cc4eb2058ea165ceedabeb60425532a54d  Samsen879/a303656 main
+
+# SHA-256 dependencies and native source
+2c658747a83af239fd46a7c21db658fbe16a8c173d82830c5f334494b9057d4f  A303656LeanSplitLabels3563.zip
+cd42bb123d6f38e1dcd640947bf062808920e073617b8c9f9feed87441248d4f  A303656LeanInertPrimeFreshness3557.zip
+7b27ea09525472b34802827d6dc410fe52550978788e0c25640c084f61461891  https://github.com/Samsen879/a303656/blob/54b1bdd24365654e7fa53b13f489f51fc65e0533/analysis/pell-split-fresh-52-754/PROOF.md
+a278ab924f4cc6462e6ae8143648b3f85e461e53b05e85c56b69fbe617e5e34f  https://github.com/Samsen879/a303656/blob/54b1bdd24365654e7fa53b13f489f51fc65e0533/analysis/pell-split-fresh-52-754/replay.py
+
+# Published dep sources (unmerged fixed heads)
+f11183a12389ff8662b000f7310f55f533f279a4  #3599 analysis/lean-complete-split-label-classification/
+fe85cc7da047d5754922c836209a894b5d95aa86  #3612 analysis/lean-inert-prime-reflection-freshness/
