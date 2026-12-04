@@ -1,0 +1,10 @@
+[4717, 2127, 423, 1551]
+[4717, 99969, 19143, 423, 1551]
+(28, 36)
+'ImprovedPanel3665.no_same_prime' depends on axioms: [propext]
+'ImprovedPanel3665.same_prime_impossible' depends on axioms: [propext, Quot.sound]
+'ImprovedPanel3665.compiler_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ImprovedPanel3665.basis23_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ImprovedPanel3665.basisBoth_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ImprovedPanel3665.repair107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ImprovedPanel3665.isolated_cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
