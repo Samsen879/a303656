@@ -1,0 +1,6 @@
+Exact K3, K5 and K9 supports: PASS
+B=60, same actual full return; shifts 2 and 10, p=179,331, digits 37,52
+return parameter and step: 225797939 437672363
+B=20, p=107: exceptional nonsplit q=3 shift-6 depth one
+B=80, p=251 and 499: shared q=5 shape, but native residue gates fail
+B=1500, p=8191: nonsplit Mersenne shape but scalar order stays in k
