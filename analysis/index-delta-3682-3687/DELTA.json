@@ -1,0 +1,381 @@
+{
+  "schema": "a303656-theorem-index-delta-v1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "baseline": {
+    "pr": 3684,
+    "head": "f2872a8036b4f2423d140a4a295a850eb14b01f8",
+    "path": "analysis/index-delta-3676-3681/INDEX.md",
+    "status": "readback-verified only"
+  },
+  "cutoff": [
+    3682,
+    3687
+  ],
+  "unchanged_priorities": [
+    367,
+    356,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "flagship": {
+    "pr": 3599,
+    "head": "f11183a12389ff8662b000f7310f55f533f279a4",
+    "scope": "original strict s>32 Lean split-square label classification"
+  },
+  "effective_frontier": {
+    "status": "inherited unchanged from #3684",
+    "interval": "(X,2X]",
+    "denominator": "floor(2X)-floor(X)",
+    "scale": "1000000000000000000",
+    "points": [
+      {
+        "pr": 3540,
+        "head": "9a78e5f3399be5d05f06c37ad9ba36d08a96295c",
+        "onset_log2": "71682264748427796",
+        "cap_numerator": "224253923505229"
+      },
+      {
+        "pr": 3457,
+        "head": "337cbdaaecc50d16d571f14977f977f8d46f3803",
+        "onset_log2": "(7/30)*2^77",
+        "cap_numerator": "224201500981391"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "pr": 3682,
+      "head": "b9503110f22dd1e7956bdc02c77c4986ce549225",
+      "state": "open-draft-unmerged",
+      "family": "Pell-29 / finite menu",
+      "source": "https://github.com/Samsen879/a303656/blob/b9503110f22dd1e7956bdc02c77c4986ce549225/analysis/jr3-even709-exterior-descent-and-repair/PROOF.md",
+      "replay": {
+        "command": "python3 -I -B -O replay.py | cmp - REPLAY.txt",
+        "stdout_sha256": "cf744ba78916d8b075a8d840a6337225cea9605c0c2e5fccbfe8357f1093896a",
+        "status": "cold finite byte match this audit",
+        "additional_crt": true
+      },
+      "scope": {
+        "selected_prime": 65967792067,
+        "q": 698471,
+        "repair": "even 709 cofinal slice with q not dividing the actual full order k",
+        "remaining": "same slice, q | k",
+        "finite_basis": [
+          423,
+          1551,
+          4717,
+          19143,
+          5298357,
+          69825447399
+        ]
+      },
+      "remaining": "A compatible S-smooth odd-terminal mark covering the full cofinal slice is not supplied. Non-menu primes and n+2,6,10 coverage outside the stated failure panel are not decided.",
+      "dependencies": [
+        {
+          "id": "3676",
+          "role": "proof-context",
+          "use": "forced 27/11/53 coordinates and unchanged menu"
+        },
+        {
+          "id": "3665",
+          "role": "panel-antecedent",
+          "use": "old minimized obstruction basis"
+        },
+        {
+          "id": "3678",
+          "role": "theorem",
+          "use": "exact original matrix order at y_m"
+        }
+      ]
+    },
+    {
+      "pr": 3683,
+      "head": "6524857b9a69ac336f031cb02d6ed7af19c6b774",
+      "state": "open-draft-unmerged",
+      "family": "Gap-24 / positive shell envelope",
+      "source": "https://github.com/Samsen879/a303656/blob/6524857b9a69ac336f031cb02d6ed7af19c6b774/analysis/gap24-positive-cumulative-shell-envelope/README.md",
+      "replay": {
+        "command": "python3 -I -B replay.py | cmp - replay.out",
+        "stdout_sha256": "2585235b6cb0d983a4b1d82d896788ddec22d66ea2d8fd49991749c2833f8bd0",
+        "status": "cold finite byte match this audit",
+        "additional_crt": false
+      },
+      "scope": {
+        "B": "X^(2/5)",
+        "H": "C X^(2/3)",
+        "phases": [
+          73,
+          181
+        ],
+        "phase_modulus": 216,
+        "start": "I subset [X/3,X], U >= H; saving for U >= X^(7/10+eta)",
+        "saving": "normalized positive RMS factor X^(-min(1/20,eta/2)+xi)",
+        "edge": "real-start sqrt(s(s+1)); integer-start s+1"
+      },
+      "remaining": "Full-shell pointwise power saving, spectral and Boolean conclusions remain open.",
+      "dependencies": [
+        {
+          "id": "3629",
+          "role": "method",
+          "use": "uniform rational short-lag completion and the original determinant-24 geometry"
+        },
+        {
+          "id": "3539",
+          "role": "inherited-through-3629",
+          "use": "original fixed-13 kernel, words, masks and physical endpoints"
+        },
+        {
+          "id": "3681",
+          "role": "discharges-input",
+          "use": "supplies an independently proved positive envelope to the atom packing step"
+        }
+      ]
+    },
+    {
+      "pr": 3685,
+      "head": "79285aed2d5467ff095d22e6befde40186ccd9ac",
+      "state": "open-draft-unmerged",
+      "family": "D13 / original signed fixed receiver",
+      "source": "https://github.com/Samsen879/a303656/blob/79285aed2d5467ff095d22e6befde40186ccd9ac/analysis/d13-cross-phase-square-content/PROOF.md",
+      "replay": {
+        "command": "python3 -I -B replay.py AXES.json COMPACT_STOCK.txt | cmp - receipt.json",
+        "stdout_sha256": "de4ac727fcc23a0694255f79fe376c44fe1000dc202f9f4c19fc3dbed8cd9c26",
+        "status": "cold finite byte match this audit",
+        "additional_crt": false
+      },
+      "scope": {
+        "receiver_tag": 337744603,
+        "t_modulus": 109,
+        "t_exclusions": [
+          6,
+          25,
+          84,
+          103
+        ],
+        "phase_scope": "all original phases for the four literal classes, both F and G labels",
+        "new_controls": [
+          {
+            "phase": 1307,
+            "own_tag": 4254315355,
+            "disc_over_109_squared_mod_109": 46
+          },
+          {
+            "phase": 1536,
+            "own_tag": 1745584219,
+            "disc_over_109_squared_mod_109": 66
+          }
+        ],
+        "new_control_fixed_receiver_content": 436
+      },
+      "remaining": "Other plus classes, accepted literal minus completions and global D13 remain undecided. Own energies are separate.",
+      "dependencies": [
+        {
+          "id": "2339",
+          "role": "exact-native-input",
+          "use": "axis anchor two"
+        },
+        {
+          "id": "stock",
+          "role": "exact-arithmetic-input",
+          "use": "compact saturated stock, literal product"
+        },
+        {
+          "id": "3679",
+          "role": "context-only",
+          "use": "fixed-plus direction generator with a different native fixture"
+        }
+      ]
+    },
+    {
+      "pr": 3686,
+      "head": "47eb5c2d45cb16f43ea2eaa70195232f810cd7af",
+      "state": "open-draft-unmerged",
+      "family": "Pell-29 / finite menu",
+      "source": "https://github.com/Samsen879/a303656/blob/47eb5c2d45cb16f43ea2eaa70195232f810cd7af/analysis/jr3-698471-primitive25-repair/PROOF.md",
+      "replay": {
+        "command": "python3 -I -B -O replay.py | cmp - REPLAY.txt",
+        "stdout_sha256": "5ccfdd482b89e77a9d9bb4470d9a6c435b09d5da1ec5b76d2c36d26a2b84e524",
+        "status": "cold finite byte match this audit",
+        "additional_crt": true
+      },
+      "scope": {
+        "selected_prime": 932651,
+        "marked_order": 25,
+        "repair": "same 709 cofinal slice with q=698471 dividing k and 5 not dividing k",
+        "remaining": "same slice, 5*q | k",
+        "finite_basis": [
+          423,
+          1551,
+          4717,
+          95715,
+          26491785,
+          349127236995
+        ]
+      },
+      "remaining": "Finite 5-divisible exception is not an obstruction for all outside witness primes; fully smooth compatible mark still missing.",
+      "dependencies": [
+        {
+          "id": "3682",
+          "role": "proof-and-panel",
+          "use": "exterior descent, exact terminal criterion, predecessor basis"
+        },
+        {
+          "id": "3678",
+          "role": "theorem",
+          "use": "exact matrix order at y_m"
+        }
+      ]
+    },
+    {
+      "pr": 3687,
+      "head": "118ee900ee495df8dd117f92390061d11e63cb35",
+      "state": "open-draft-unmerged",
+      "family": "Gap-24 / large-square pointwise",
+      "source": "https://github.com/Samsen879/a303656/blob/118ee900ee495df8dd117f92390061d11e63cb35/analysis/gap24-prime-square-fullwidth-tail/README.md",
+      "replay": {
+        "command": "python3 -I -B replay.py | cmp - replay.out",
+        "stdout_sha256": "e7eeb9f87f826f99d5937aa05aa0c8016183f8ecebe30aed8fb3da0702a368d0",
+        "status": "cold finite byte match this audit",
+        "additional_crt": false
+      },
+      "scope": {
+        "B": "X^(2/5)",
+        "H": "C X^(2/3)",
+        "phases": [
+          73,
+          181
+        ],
+        "phase_modulus": 216,
+        "start": "each original real Z in [X/3,X], both literal endpoints",
+        "angle": "full native angular width on specified long-coordinate tail",
+        "tails": [
+          {
+            "when": "q=q0*r^2*d, d=1 and r>=X^(1/30+eta)",
+            "count": "O_xi(H X^(-eta+xi))"
+          },
+          {
+            "when": "r^2*d>=X^(2/25+eta)",
+            "count": "O_xi(H X^(-5*eta/12+xi))"
+          }
+        ],
+        "example": "exact square factor p^2 with p>=X^(1/26) in the d=1 branch gives X^(-1/195+xi)"
+      },
+      "remaining": "Original squarefree/light-square complement at this shell remains. Neither a full-shell pointwise bound nor a general Boolean result follows.",
+      "dependencies": [
+        {
+          "id": "3629",
+          "role": "method",
+          "use": "real endpoint rational short-lag completion"
+        },
+        {
+          "id": "3539",
+          "role": "inherited-through-3629",
+          "use": "original fixed-13 kernel, words, masks and physical endpoints"
+        },
+        {
+          "id": "3683",
+          "role": "arithmetic-envelope",
+          "use": "fixed-13 absolute coefficient and orbital-mean treatment; also an averaging comparator"
+        }
+      ]
+    }
+  ],
+  "antecedents": [
+    {
+      "id": "3665",
+      "head": "9cf60a051188e4f2abd9511df1a614888743fa93",
+      "path": "analysis/jr3-isolated-11891-and-709-cylinder-repairs/PROOF.md",
+      "git_blob": "65de6d07f2eb74fb6891b6560ce79c2708560748",
+      "sha256": "5b27a1ea323842ecf595857780a12a7256036a0848dde1da4e429a604dc8fa8f"
+    },
+    {
+      "id": "3676",
+      "head": "3daff210294b711feb5217154ee7e7039be6e991",
+      "path": "analysis/jr3-even709-independent-53-phase-obstruction/PROOF.md",
+      "git_blob": "f949be79cbad7997865dc3436108c86033a0e2b1",
+      "sha256": "bc5c492fb0ed0b36d60535b217fffc3815032ea270e0f8094516406c8aefd3b5"
+    },
+    {
+      "id": "3678",
+      "head": "7e56ff680539c5a088e8c1aba18a5912c332e295",
+      "path": "analysis/lean-exact-native-pell-fundamental-order/README.md",
+      "git_blob": "03f66132d016957b69cf4a653df14a4a54c36e28",
+      "sha256": "d71d1e976533aa5e2ca41b90ded90503212be0faab0ec5cf2d6377508f7d2db7"
+    },
+    {
+      "id": "3681",
+      "head": "f33a18ac1e67a66451713723a754421c27222a49",
+      "path": "analysis/gap24-positive-atom-persistence-barrier/README.md",
+      "git_blob": "c802ffbe4d41e868718efc748ca68e16dc370e75",
+      "sha256": "de96b5c2a65a1c428484029df054b67067a871f799c6002a11d870ca9983c597"
+    },
+    {
+      "id": "3629",
+      "head": "74095f57a0d9edd2a633903f39c5fac0a8294822",
+      "path": "analysis/gap24-fixed13-critical-paired-shell/README.md",
+      "git_blob": "0d27cac7b96e03c6cebfa50490523d2fd00f7747",
+      "sha256": "95d426344f6588c537ec323bd4a2855605109de60e15a7102354af5499abaf3b"
+    },
+    {
+      "id": "3539",
+      "head": "4013e990f32da8448badf6bc0c9c74fcaa89aec9",
+      "path": "analysis/r10-04-negative-discrete-support-tail/README.md",
+      "git_blob": "84705646e6a9986178f11ed4331bc02dc678b90b",
+      "sha256": "f7b1488667cbc11152930ae9d5dc4e6d04a71da8c4df98e57fc2ac9ec0ee22b0"
+    },
+    {
+      "id": "3679",
+      "head": "4acb38568d4932b00ebeff7028c6f8c88dd2bb55",
+      "path": "analysis/d13-fixed-plus-direction-generator/PROOF.md",
+      "git_blob": "26567deecd080a929d5b39e43381d8e7aa69f156",
+      "sha256": "28a7027e1b3d060d631c1fedf9eef784548ff192beee0cdd75de45388864f993"
+    },
+    {
+      "id": "2339",
+      "head": "541339a9b57c213cdcf2bb21b1c9ccc3a9db7b24",
+      "path": "analysis/r5-p6-original-d13-seven-two-middle-witnesses/axes.json",
+      "git_blob": "08803af8305d7f7917a19729838fd394c43eda70",
+      "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88"
+    },
+    {
+      "id": "stock",
+      "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+      "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/compact_stock.txt",
+      "git_blob": "c8f959b80ef76d16674253bab3a9664d87db6e0a",
+      "sha256": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6"
+    },
+    {
+      "id": "3682",
+      "head": "b9503110f22dd1e7956bdc02c77c4986ce549225",
+      "path": "analysis/jr3-even709-exterior-descent-and-repair/PROOF.md",
+      "git_blob": "ad53155b8990944ccb16dbd4a84c86febb18de9f",
+      "sha256": "882e71761a46c87d106014b683091ea611ef73f53a5ee995035409cdc29b7613"
+    },
+    {
+      "id": "3683",
+      "head": "6524857b9a69ac336f031cb02d6ed7af19c6b774",
+      "path": "analysis/gap24-positive-cumulative-shell-envelope/README.md",
+      "git_blob": "7071a44b1f725a70c9faa0469eee7080174ae55a",
+      "sha256": "cb0c5b964518f351cc36eb529df34cf9e5d460d3bcfb31eddb3166350834cbce"
+    }
+  ],
+  "verification": {
+    "snapshot_paths": 30,
+    "older_antecedent_paths": 9,
+    "heads_read_twice": true,
+    "canonical_finite_receipts_matched": 5,
+    "narrow_analytic_audit": "Pell cofinal and tail arithmetic, exact scope and physical inputs; legacy proofs not recertified",
+    "local_diagnostics": "spotcheck.py",
+    "github_writes": 0
+  }
+}
