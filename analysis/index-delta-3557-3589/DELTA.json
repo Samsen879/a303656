@@ -1,0 +1,1913 @@
+{
+  "repository": "Samsen879/a303656",
+  "cutoff": "2026-12-04 snapshot, exact PRs 3557 through 3589 inclusive",
+  "baseline": {
+    "pr": 3556,
+    "head": "e4bdc30dcc87a5cbc37433032a81eb45eb9f6719",
+    "path": "analysis/index-delta-3552-3555/INDEX.md",
+    "git_blob": "902556f6f561a060040f83f37b9bb713ae5ee5e3",
+    "sha256": "96de545fbe0ac646bc485a8300316c2d2bc4e552ac6f4f6098f25580d97275bd"
+  },
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "priority": {
+    "prs": [
+      367,
+      356,
+      693,
+      765,
+      766,
+      767,
+      768,
+      769,
+      770,
+      771,
+      772,
+      773,
+      774
+    ],
+    "status": "unchanged inherited pointers via #3556"
+  },
+  "entries": [
+    {
+      "pr": 3557,
+      "title": "Pell orbit: fresh odd valuations for split shifts 52 and 754",
+      "head": "54b1bdd24365654e7fa53b13f489f51fc65e0533",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "ordinary",
+      "source": "analysis/pell-split-fresh-52-754/PROOF.md",
+      "scope": "Unconditional reflection for each integral split s>32 on any fixed nonnegative-index progression, avoiding any finite prime set. The original 34, 52 and 754 can all be appended to locked hard shifts 2, 6 and 10 on the same full return.",
+      "boundary": "The equivalence of JR3 and the specified JR6 menu holds per modulus. Existence of an arbitrary JR3 return remains open.",
+      "recipe": "python3 -I -O -B replay.py",
+      "dependencies": [
+        {
+          "pr": 3536,
+          "head": "836925fcd701228b11ccfadc9731c90cf5fc2ea4",
+          "path": "analysis/r10-05-fresh-lr34-jr3-reduction/PROOF.md",
+          "role": "prior method for shift 34"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "source and pinned files read; executable not run",
+        "prior": "no separate stdout file in pinned subtree"
+      }
+    },
+    {
+      "pr": 3558,
+      "title": "Split Pell shifts: three-seed parametrization and qualitative label finiteness",
+      "head": "c3bef98c92001be945ee1c1ab7df1cb5714771d7",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "ordinary",
+      "source": "analysis/pell-split-label-parametrization/PROOF.md",
+      "scope": "Three complete Pell seeds for the split test, with qualitative S-unit finiteness of their intersection with original labels. Published exact scan has 33,474 shifts up to 10^10000 and three hits.",
+      "boundary": "The finite scan itself has no extrapolation beyond its height.",
+      "recipe": "python3 -I -O -B replay.py",
+      "dependencies": [
+        {
+          "pr": 3557,
+          "head": "54b1bdd24365654e7fa53b13f489f51fc65e0533",
+          "path": "analysis/pell-split-fresh-52-754/PROOF.md",
+          "role": "split square test and reflection"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "source and pinned files read; executable not run",
+        "prior": "no separate stdout file in pinned subtree"
+      }
+    },
+    {
+      "pr": 3559,
+      "title": "Split Pell labels: unbounded exponent gates and the odd-a slice for b=2",
+      "head": "daa1ac524b6d45545eb3ee2b945322316003e7c7",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "ordinary",
+      "source": "analysis/pell-split-label-exponent-gates/PROOF.md",
+      "scope": "Six full modular-period gates on unrestricted exponents; a=6 gives only 754. Odd a at b=2 gives only 52 by an elementary product-square argument.",
+      "boundary": "Even a at b=2 remained a pair of square equations at this stage.",
+      "recipe": "python3 -I -O -B replay.py",
+      "dependencies": [
+        {
+          "pr": 3558,
+          "head": "c3bef98c92001be945ee1c1ab7df1cb5714771d7",
+          "path": "analysis/pell-split-label-parametrization/PROOF.md",
+          "role": "three-seed parametrization"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "source and pinned files read; executable not run",
+        "prior": "no separate stdout file in pinned subtree"
+      }
+    },
+    {
+      "pr": 3560,
+      "title": "Split Pell labels: exact classification for b≤2 or a≤7",
+      "head": "58e6718cf266d75118f9d5afcbb27f0774f75fa9",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "ordinary",
+      "source": "analysis/pell-split-label-small-slices/PROOF.md",
+      "scope": "For original s=3^a+5^b>32 with b≤2 or a≤7, exactly (2,2),(3,2),(6,2). Oriented ideal reductions and the published BHV theorem discharge the unbounded indices.",
+      "boundary": "The exact three finite recurrences support the proof. They do not give the external cutoff by themselves.",
+      "recipe": "python3 -I -O -B replay.py",
+      "dependencies": [
+        {
+          "pr": 3558,
+          "head": "c3bef98c92001be945ee1c1ab7df1cb5714771d7",
+          "path": "analysis/pell-split-label-parametrization/PROOF.md",
+          "role": "Pell parametrization"
+        },
+        {
+          "pr": 3559,
+          "head": "daa1ac524b6d45545eb3ee2b945322316003e7c7",
+          "path": "analysis/pell-split-label-exponent-gates/PROOF.md",
+          "role": "exponent gates and the odd b=2 branch"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "source and pinned files read; executable not run",
+        "prior": "no separate stdout file in pinned subtree"
+      }
+    },
+    {
+      "pr": 3561,
+      "title": "Split Pell labels: complete b≤7154 slice via a squarefree parity invariant",
+      "head": "41e92f87753f128104eb7f2ca115d0dc9edd5a41",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "ordinary",
+      "source": "analysis/pell-split-label-b7154/PROOF.md",
+      "scope": "The squarefree invariant on both parities reduces the original low slice to full modular cycles and a proved height inequality. The only labels with b≤7154 or a≤7 are 34,52,754.",
+      "boundary": "The pinned 10^10000 calculation is used only after bounding the remaining branch. No independent long scan this turn.",
+      "recipe": "python3 -I -O -B replay.py",
+      "dependencies": [
+        {
+          "pr": 3558,
+          "head": "c3bef98c92001be945ee1c1ab7df1cb5714771d7",
+          "path": "analysis/pell-split-label-parametrization/PROOF.md",
+          "role": "height scan and seeds"
+        },
+        {
+          "pr": 3559,
+          "head": "daa1ac524b6d45545eb3ee2b945322316003e7c7",
+          "path": "analysis/pell-split-label-exponent-gates/PROOF.md",
+          "role": "exponent gates"
+        },
+        {
+          "pr": 3560,
+          "head": "58e6718cf266d75118f9d5afcbb27f0774f75fa9",
+          "path": "analysis/pell-split-label-small-slices/PROOF.md",
+          "role": "low slices"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "source and pinned files read; executable not run",
+        "prior": "no separate stdout file in pinned subtree"
+      }
+    },
+    {
+      "pr": 3562,
+      "title": "Split Pell labels: exclude all odd b with two complete modular cycles",
+      "head": "695148696c7979194a4d412b77b62f7e244604c7",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "ordinary",
+      "source": "analysis/pell-split-label-odd-b-closure/PROOF.md",
+      "scope": "Complete cycles exclude all odd b. For high even b the surviving masks are b≡2 mod 60 for even a, b≡2 or 22 mod 60 for odd a.",
+      "boundary": "The first masks above 7154 start at 7202 or 7162. These are candidates only.",
+      "recipe": "python3 -I -O -B replay.py",
+      "dependencies": [
+        {
+          "pr": 3560,
+          "head": "58e6718cf266d75118f9d5afcbb27f0774f75fa9",
+          "path": "analysis/pell-split-label-small-slices/PROOF.md",
+          "role": "low slices"
+        },
+        {
+          "pr": 3561,
+          "head": "41e92f87753f128104eb7f2ca115d0dc9edd5a41",
+          "path": "analysis/pell-split-label-b7154/PROOF.md",
+          "role": "parity routing and height boundary"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "source and pinned files read; executable not run",
+        "prior": "no separate stdout file in pinned subtree"
+      }
+    },
+    {
+      "pr": 3563,
+      "title": "Split Pell labels: complete classification by synchronized residue refinement",
+      "head": "4aa5f66b167ed03eefc2000f4f4ecaa66a6d4e60",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "ordinary",
+      "source": "analysis/pell-split-label-full-classification/PROOF.md",
+      "scope": "Complete ordinary classification for all a,b≥0 and s>32: the split square test holds exactly for (2,2),(3,2),(6,2), giving 34,52,754. Synchronized residues eliminate all four high charts with no exponent cutoff.",
+      "boundary": "The proof depends on ordinary low-slice arguments including BHV. It classifies the split test only; unrestricted JR3 and A303656 remain open.",
+      "recipe": "python3 -I -O -B replay.py",
+      "dependencies": [
+        {
+          "pr": 3560,
+          "head": "58e6718cf266d75118f9d5afcbb27f0774f75fa9",
+          "path": "analysis/pell-split-label-small-slices/PROOF.md",
+          "role": "ordinary low-slice proof"
+        },
+        {
+          "pr": 3561,
+          "head": "41e92f87753f128104eb7f2ca115d0dc9edd5a41",
+          "path": "analysis/pell-split-label-b7154/PROOF.md",
+          "role": "parity invariant"
+        },
+        {
+          "pr": 3562,
+          "head": "695148696c7979194a4d412b77b62f7e244604c7",
+          "path": "analysis/pell-split-label-odd-b-closure/PROOF.md",
+          "role": "high-chart routing"
+        },
+        {
+          "pr": 3557,
+          "head": "54b1bdd24365654e7fa53b13f489f51fc65e0533",
+          "path": "analysis/pell-split-fresh-52-754/PROOF.md",
+          "role": "reflection applicability (corollary)"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "exit 0; no published stdout file",
+        "stdout_sha256": "b9136c71b2622d5731a7fa1fe158de3a1a6e8896046cfabb8d499b5ebab78c34"
+      }
+    },
+    {
+      "pr": 3564,
+      "title": "Six Pell shifts: a high-order matching panel with 128-prime guarantee",
+      "head": "67d831f09d15a83376a3026936f91f243d9afcba",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "pell",
+      "source": "analysis/jr6-high-order-hall-panel/PROOF.md",
+      "scope": "Independent high-panel certificates for 326 rows. On any actual modulus, ≤128 distinct primes in the full order or M<B·W suffices for six specified shifts. B·W has 1868 bits.",
+      "boundary": "Hall supplies distinct high clocks and the original split-reflection step adds 34,52,754. Arbitrary returns not covered.",
+      "recipe": "python3 -I -O -B replay.py (keep shift2.txt, shift6.txt, shift10.txt beside it)",
+      "dependencies": [
+        {
+          "pr": 3552,
+          "head": "65c09bbd15bc01086754a79abbe3c0f91d626a6d",
+          "path": "analysis/jr4-forty-return-gates/PROOF.md",
+          "role": "old gates, B and odd-part bound"
+        },
+        {
+          "pr": 3557,
+          "head": "54b1bdd24365654e7fa53b13f489f51fc65e0533",
+          "path": "analysis/pell-split-fresh-52-754/PROOF.md",
+          "role": "split-reflection extension"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "source and pinned files read; executable not run",
+        "prior": "no separate stdout file in pinned subtree"
+      }
+    },
+    {
+      "pr": 3565,
+      "title": "Six Pell shifts: mixed high/low witnesses cover all 2048-bit moduli",
+      "head": "738eaab32a0f9b1fd0c5a126ce45bed7855bacac",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "pell",
+      "source": "analysis/jr6-mixed-prime-order-panel/PROOF.md",
+      "scope": "Mixed Hall permits ≤137 distinct primes in the full order or M<331·prod(H6)·prod(L6), covering all moduli with at most 2048 bits. A 2070-bit native mixed witness escapes the two separate panels.",
+      "boundary": "The prime-factor count is for the full order, not the modulus; the conclusion remains the six specified shifts.",
+      "recipe": "python3 -I -O -B replay.py INPUT_DIRECTORY (pinned #3552 table.txt and #3564 shift2/6/10.txt)",
+      "dependencies": [
+        {
+          "pr": 3552,
+          "head": "65c09bbd15bc01086754a79abbe3c0f91d626a6d",
+          "path": "analysis/jr4-forty-return-gates/PROOF.md",
+          "role": "old alternative gates and input table"
+        },
+        {
+          "pr": 3564,
+          "head": "67d831f09d15a83376a3026936f91f243d9afcba",
+          "path": "analysis/jr6-high-order-hall-panel/PROOF.md",
+          "role": "high panel and three input tables"
+        },
+        {
+          "pr": 3557,
+          "head": "54b1bdd24365654e7fa53b13f489f51fc65e0533",
+          "path": "analysis/pell-split-fresh-52-754/PROOF.md",
+          "role": "split reflection"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "source and pinned files read; executable not run",
+        "prior": "no separate stdout file in pinned subtree"
+      }
+    },
+    {
+      "pr": 3566,
+      "title": "Six Pell shifts: native prime-factor costs improve the modulus guarantee",
+      "head": "4d8f245afbd330944e7dad853af2d33b2a3a1d3c",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "pell",
+      "source": "analysis/jr6-native-factor-budget/PROOF.md",
+      "scope": "Native prime-power costs give all actual moduli of at most 2049 bits, with 2137 bits if all factors are <5079089253 and 2093 bits if all are <256956204449113. Retains all-size factor-count criteria; also covers every modulus supported below 98897 and squarefree ones supported below 197793.",
+      "boundary": "The 2137/2093 rows have different smoothness hypotheses. #3565's ≤137-distinct-order-primes guarantee is a separate axis.",
+      "recipe": "python3 -I -O -B replay.py INPUT_DIRECTORY (#3564 shift2/6/10.txt and #3565 low6.txt)",
+      "dependencies": [
+        {
+          "pr": 3564,
+          "head": "67d831f09d15a83376a3026936f91f243d9afcba",
+          "path": "analysis/jr6-high-order-hall-panel/PROOF.md",
+          "role": "high rows and original CRT"
+        },
+        {
+          "pr": 3565,
+          "head": "738eaab32a0f9b1fd0c5a126ce45bed7855bacac",
+          "path": "analysis/jr6-mixed-prime-order-panel/PROOF.md",
+          "role": "mixed obstruction and low6 input"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "exit 0; no published stdout file",
+        "stdout_sha256": "6513e31371decb8e644056d881f70da2ed6a1bba5a94f00ed15767c17aa0530c"
+      }
+    },
+    {
+      "pr": 3567,
+      "title": "Gap-24: pay low-pool words with seven top-dyad positive primes",
+      "head": "acf47bcd0b766f8e5f88ac2d4206cb37f1ff5c58",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "gap",
+      "source": "analysis/gap24-positive-dyad-low-pool/README.md",
+      "scope": "For each native real window and each phase, pays the full open-band low-pool subprojection having at least seven positive primes in the top dyad. Forced marks are chosen within original a,b words.",
+      "boundary": "Only the named subprojection is paid; the ≤6 complement is not closed here.",
+      "recipe": "python3 -I -B replay.py | cmp - replay.out",
+      "dependencies": [
+        {
+          "pr": 3539,
+          "head": "4013e990f32da8448badf6bc0c9c74fcaa89aec9",
+          "path": "analysis/r10-04-negative-discrete-support-tail/README.md",
+          "role": "same-projection subtraction and atoms"
+        },
+        {
+          "pr": 3546,
+          "head": "9b8df23f62a2b172e35c97fa64afad0a18fb6490",
+          "path": "analysis/gap24-polylog-negative-discrete-tail/README.md",
+          "role": "short progression estimates"
+        },
+        {
+          "pr": 3555,
+          "head": "3aed8070832c5965667485c36eb87c009539628b",
+          "path": "analysis/gap24-low-support-selected-projection/README.md",
+          "role": "separation from selected prefix"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "source and pinned files read; executable not run",
+        "prior": "published finite receipt read"
+      }
+    },
+    {
+      "pr": 3568,
+      "title": "Lean: synchronized residue refinement and one original high-chart exclusion",
+      "head": "92792fac6096d311fcee5e193dfdf754a65a33f8",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "lean",
+      "source": "analysis/lean-synchronized-residue-refinement/README.md",
+      "scope": "Std-only period and LCM-refinement kernel plus complete 11-stage (112,5812) chart; malformed ordered-period rejection.",
+      "boundary": "The reduction from original integer roots and other charts are outside this packet.",
+      "recipe": "bash replay.sh",
+      "dependencies": [
+        {
+          "pr": 3563,
+          "head": "4aa5f66b167ed03eefc2000f4f4ecaa66a6d4e60",
+          "path": "analysis/pell-split-label-full-classification/PROOF.md",
+          "role": "ordinary chart and data source"
+        }
+      ],
+      "file_pins": [
+        {
+          "pr": 3563,
+          "path": "analysis/pell-split-label-full-classification/PROOF.md",
+          "head": "4aa5f66b167ed03eefc2000f4f4ecaa66a6d4e60",
+          "sha256": "efd6073e64a7d2c7087329cde500506e65bd705a84a8a132cd6f1b883d5ed4dc",
+          "kind": "source-pin"
+        },
+        {
+          "pr": 3563,
+          "path": "analysis/pell-split-label-full-classification/replay.py",
+          "head": "4aa5f66b167ed03eefc2000f4f4ecaa66a6d4e60",
+          "sha256": "0ad84ca011bed5eccc8a3c4f887d0fb42333dc9b1d82c881775bd189eb90a57f",
+          "kind": "source-pin"
+        }
+      ],
+      "replay": {
+        "this_turn": "source, SHA-256 inputs and archived Lean output checked; no local kernel run",
+        "prior": "read back published Lean 4.28.0 cold log"
+      }
+    },
+    {
+      "pr": 3569,
+      "title": "JR6: native LCM return tower defeats fixed Hall clocks",
+      "head": "d60451eee997c05a936afb636c46af5f9a0eefb5",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "pell",
+      "source": "analysis/jr6-native-lcm-return-tower/PROOF.md",
+      "scope": "For even B≥8, explicit cofinal actual M_B of exact full order 2·lcm(1,…,B). All fixed panel clocks eventually fail on it; hard-shift local order/size restrictions increase. The split shifts still synchronize by reflection.",
+      "boundary": "This defeats fixed tables. It does not exclude fresh hard-shift witnesses.",
+      "recipe": "python3 -I -O -B replay.py | cmp - REPLAY.txt",
+      "dependencies": [
+        {
+          "pr": 3563,
+          "head": "4aa5f66b167ed03eefc2000f4f4ecaa66a6d4e60",
+          "path": "analysis/pell-split-label-full-classification/PROOF.md",
+          "role": "scope of split labels"
+        },
+        {
+          "pr": 3564,
+          "head": "67d831f09d15a83376a3026936f91f243d9afcba",
+          "path": "analysis/jr6-high-order-hall-panel/PROOF.md",
+          "role": "fixed high panel"
+        },
+        {
+          "pr": 3565,
+          "head": "738eaab32a0f9b1fd0c5a126ce45bed7855bacac",
+          "path": "analysis/jr6-mixed-prime-order-panel/PROOF.md",
+          "role": "fixed mixed panel"
+        },
+        {
+          "pr": 3566,
+          "head": "4d8f245afbd330944e7dad853af2d33b2a3a1d3c",
+          "path": "analysis/jr6-native-factor-budget/PROOF.md",
+          "role": "factor budget preserves rows"
+        },
+        {
+          "pr": 3557,
+          "head": "54b1bdd24365654e7fa53b13f489f51fc65e0533",
+          "path": "analysis/pell-split-fresh-52-754/PROOF.md",
+          "role": "split reflection on the tower"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "source and pinned files read; executable not run",
+        "prior": "published finite receipt read"
+      }
+    },
+    {
+      "pr": 3570,
+      "title": "D13: unique Gaussian gcd lift in two original zero-phase slots",
+      "head": "10735c66c4be74b6ab104a4b3ae01f8bc9554864",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "d13",
+      "source": "analysis/d13-zero-gaussian-descent/README.md",
+      "scope": "At each of the two fixed slots, each proposed positive small-side norm Y gives at most one original Gaussian lift, with original stocks and both closed cuts tested. Positive W≡128 mod169 excluded.",
+      "boundary": "No generation of all norms or closure of either slot.",
+      "recipe": "python3 -I -B replay.py INPUTS PHASE.py PRIOR_3550.json | cmp - receipt.json (original three #3407 inputs under INPUTS)",
+      "dependencies": [
+        {
+          "pr": 3550,
+          "head": "955694f0ffd06e8650890ed85ce531b0ef8b64e3",
+          "path": "analysis/d13-f34-zero-p11-product/receipt.json",
+          "role": "prior zero-phase gate and replay receipt"
+        },
+        {
+          "pr": 3548,
+          "head": "97bbab8012edd18c3a21ccbc563fe748a60f6bbe",
+          "path": "analysis/d13-f34-zero-odd-component-saturation/receipt.json",
+          "role": "local-control provenance"
+        },
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+          "role": "physical source bytes"
+        },
+        {
+          "pr": 3469,
+          "head": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "role": "phase reconstruction"
+        }
+      ],
+      "file_pins": [
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+          "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88",
+          "kind": "source_inputs"
+        },
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+          "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6",
+          "kind": "source_inputs"
+        },
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/compact_stock.txt",
+          "sha256": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6",
+          "kind": "source_inputs"
+        },
+        {
+          "pr": 3469,
+          "head": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "sha256": "302690798d831228200d1a7672c903e2408d1f0070d21098e53674de989ad285",
+          "kind": "phase_reconstruction"
+        },
+        {
+          "pr": 3548,
+          "head": "97bbab8012edd18c3a21ccbc563fe748a60f6bbe",
+          "path": "analysis/d13-f34-zero-odd-component-saturation/receipt.json",
+          "sha256": "fe50f88854d6eff7284e0692e8bccd7ebcee32c778c15d320ca0b35f60e550fe",
+          "kind": "prior_3548_receipt"
+        },
+        {
+          "pr": 3550,
+          "head": "955694f0ffd06e8650890ed85ce531b0ef8b64e3",
+          "path": "analysis/d13-f34-zero-p11-product/receipt.json",
+          "sha256": "671a038bd8b490a6c81c5425f9d0eada9a69a42f9cc4d013b4b1c8b1f04ad3cf",
+          "kind": "prior_3550_receipt"
+        }
+      ],
+      "replay": {
+        "this_turn": "source and pinned files read; executable not run",
+        "prior": "published finite receipt read"
+      }
+    },
+    {
+      "pr": 3571,
+      "title": "Gap-24: fixed-discriminant divisor estimate for two low-pool families",
+      "head": "f9f80df7234c9122941e0559dec9f89f74f219b4",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "gap",
+      "source": "analysis/gap24-one-to-six-positive-dyad/README.md",
+      "scope": "Using fixed-discriminant Nair–Tenenbaum, separately pays b=5 with one to six top-dyad positives and low b with exactly five or six top-dyad positives plus other allowed support. Absolute net O(Ha_v/(1+log X)) for each.",
+      "boundary": "The b=5 grouping has both per-matrix geometric signs. Full low pool and numerical onset remain open.",
+      "recipe": "python3 -I -B replay.py | cmp - replay.out",
+      "dependencies": [
+        {
+          "pr": 3567,
+          "head": "acf47bcd0b766f8e5f88ac2d4206cb37f1ff5c58",
+          "path": "analysis/gap24-positive-dyad-low-pool/README.md",
+          "role": "positive local majorant"
+        },
+        {
+          "pr": 3555,
+          "head": "3aed8070832c5965667485c36eb87c009539628b",
+          "path": "analysis/gap24-low-support-selected-projection/README.md",
+          "role": "native prefix/phase construction"
+        },
+        {
+          "pr": 3539,
+          "head": "4013e990f32da8448badf6bc0c9c74fcaa89aec9",
+          "path": "analysis/r10-04-negative-discrete-support-tail/README.md",
+          "role": "same-projection subtraction"
+        },
+        {
+          "pr": 3546,
+          "head": "9b8df23f62a2b172e35c97fa64afad0a18fb6490",
+          "path": "analysis/gap24-polylog-negative-discrete-tail/README.md",
+          "role": "forced CRT reduction"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "source and pinned files read; executable not run",
+        "prior": "published finite receipt read"
+      }
+    },
+    {
+      "pr": 3572,
+      "title": "JR6: exact shift-2 witness gate on the native tower",
+      "head": "d8919c48fe7272170d38d7ce349cd41079892cd0",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "pell",
+      "source": "analysis/jr6-shift2-first-band-gate/PROOF.md",
+      "scope": "Exact scalar hit and odd-depth criterion for shift 2 in the first open band on actual M_B. Excludes the whole q=3 subclass and constructs a conditional first-power class.",
+      "boundary": "No prime-existence proof in every band and no hard-shift synchronization.",
+      "recipe": "python3 -I -O -B replay.py | cmp - REPLAY.txt",
+      "dependencies": [
+        {
+          "pr": 3569,
+          "head": "d60451eee997c05a936afb636c46af5f9a0eefb5",
+          "path": "analysis/jr6-native-lcm-return-tower/PROOF.md",
+          "role": "native M_B and orders"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "source and pinned files read; executable not run",
+        "prior": "published finite receipt read"
+      }
+    },
+    {
+      "pr": 3573,
+      "title": "Lean: reusable chart adapter and even Pell chart exclusion",
+      "head": "92b8b693021d26ce8ad87e3abc1a04eeff895d2f",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "lean",
+      "source": "analysis/lean-even-chart-refinement/README.md",
+      "scope": "Reusable adapter and all 16 stages of original (274,15874) high chart. Both full-state and omitted-final negatives supplied.",
+      "boundary": "Ordinary integer chart routing remains external here.",
+      "recipe": "bash replay.sh DIR3568",
+      "dependencies": [
+        {
+          "pr": 3568,
+          "head": "92792fac6096d311fcee5e193dfdf754a65a33f8",
+          "path": "analysis/lean-synchronized-residue-refinement/README.md",
+          "role": "compiled modular kernel and source files"
+        },
+        {
+          "pr": 3563,
+          "head": "4aa5f66b167ed03eefc2000f4f4ecaa66a6d4e60",
+          "path": "analysis/pell-split-label-full-classification/PROOF.md",
+          "role": "ordinary chart source"
+        }
+      ],
+      "file_pins": [
+        {
+          "pr": 3568,
+          "path": "analysis/lean-synchronized-residue-refinement/SyncResidues.lean",
+          "head": "92792fac6096d311fcee5e193dfdf754a65a33f8",
+          "sha256": "de94d22bff95a46bceef7bcee1d9879d281b98b13a8866749298699333010218",
+          "kind": "replay-module"
+        },
+        {
+          "pr": 3568,
+          "path": "analysis/lean-synchronized-residue-refinement/Chart3563.lean",
+          "head": "92792fac6096d311fcee5e193dfdf754a65a33f8",
+          "sha256": "cf9920c4a7f36caa2661868928900ea065e408fc9c063ec4a59bf057ab0bcfee",
+          "kind": "replay-module"
+        },
+        {
+          "pr": 3568,
+          "path": "analysis/lean-synchronized-residue-refinement/SyncResidues.lean",
+          "head": "92792fac6096d311fcee5e193dfdf754a65a33f8",
+          "sha256": "de94d22bff95a46bceef7bcee1d9879d281b98b13a8866749298699333010218",
+          "kind": "source-pin"
+        },
+        {
+          "pr": 3568,
+          "path": "analysis/lean-synchronized-residue-refinement/Chart3563.lean",
+          "head": "92792fac6096d311fcee5e193dfdf754a65a33f8",
+          "sha256": "cf9920c4a7f36caa2661868928900ea065e408fc9c063ec4a59bf057ab0bcfee",
+          "kind": "source-pin"
+        },
+        {
+          "pr": 3563,
+          "path": "analysis/pell-split-label-full-classification/PROOF.md",
+          "head": "4aa5f66b167ed03eefc2000f4f4ecaa66a6d4e60",
+          "sha256": "efd6073e64a7d2c7087329cde500506e65bd705a84a8a132cd6f1b883d5ed4dc",
+          "kind": "source-pin"
+        },
+        {
+          "pr": 3563,
+          "path": "analysis/pell-split-label-full-classification/replay.py",
+          "head": "4aa5f66b167ed03eefc2000f4f4ecaa66a6d4e60",
+          "sha256": "0ad84ca011bed5eccc8a3c4f887d0fb42333dc9b1d82c881775bd189eb90a57f",
+          "kind": "source-pin"
+        }
+      ],
+      "replay": {
+        "this_turn": "source, SHA-256 inputs and archived Lean output checked; no local kernel run",
+        "prior": "read back published Lean 4.28.0 cold log"
+      }
+    },
+    {
+      "pr": 3574,
+      "title": "Lean: check all four Pell high-exponent chart cores",
+      "head": "7b6ad707785950808da40884390fe332a2469dba",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "lean",
+      "source": "analysis/lean-four-chart-cores/README.md",
+      "scope": "Completes all four high chart cores by adding (34,754) and (52,2032), with forged periods and missing-layer controls.",
+      "boundary": "The general original integer reduction is supplied in #3580.",
+      "recipe": "bash replay.sh DIR3568 DIR3573",
+      "dependencies": [
+        {
+          "pr": 3563,
+          "head": "4aa5f66b167ed03eefc2000f4f4ecaa66a6d4e60",
+          "path": "analysis/pell-split-label-full-classification/PROOF.md",
+          "role": "ordinary panels"
+        },
+        {
+          "pr": 3568,
+          "head": "92792fac6096d311fcee5e193dfdf754a65a33f8",
+          "path": "analysis/lean-synchronized-residue-refinement/README.md",
+          "role": "first chart and kernel"
+        },
+        {
+          "pr": 3573,
+          "head": "92b8b693021d26ce8ad87e3abc1a04eeff895d2f",
+          "path": "analysis/lean-even-chart-refinement/README.md",
+          "role": "second chart and adapter"
+        }
+      ],
+      "file_pins": [
+        {
+          "pr": 3568,
+          "path": "analysis/lean-synchronized-residue-refinement/SyncResidues.lean",
+          "head": "92792fac6096d311fcee5e193dfdf754a65a33f8",
+          "sha256": "de94d22bff95a46bceef7bcee1d9879d281b98b13a8866749298699333010218",
+          "kind": "replay-module"
+        },
+        {
+          "pr": 3568,
+          "path": "analysis/lean-synchronized-residue-refinement/Chart3563.lean",
+          "head": "92792fac6096d311fcee5e193dfdf754a65a33f8",
+          "sha256": "cf9920c4a7f36caa2661868928900ea065e408fc9c063ec4a59bf057ab0bcfee",
+          "kind": "replay-module"
+        },
+        {
+          "pr": 3573,
+          "path": "analysis/lean-even-chart-refinement/ChartAdapter.lean",
+          "head": "92b8b693021d26ce8ad87e3abc1a04eeff895d2f",
+          "sha256": "8b766a3ff5bf1e8fd2cffa17e508967ab9e5e54122ee1fd9ca3a3b178bc6fd85",
+          "kind": "replay-module"
+        },
+        {
+          "pr": 3573,
+          "path": "analysis/lean-even-chart-refinement/EvenChart3563.lean",
+          "head": "92b8b693021d26ce8ad87e3abc1a04eeff895d2f",
+          "sha256": "7bdbcbf34dfdd8bfbefc40c6a68a5c9316b95dfd95cb82f4d210f4a6cbaa14ca",
+          "kind": "replay-module"
+        },
+        {
+          "pr": 3563,
+          "path": "analysis/pell-split-label-full-classification/PROOF.md",
+          "head": "4aa5f66b167ed03eefc2000f4f4ecaa66a6d4e60",
+          "sha256": "efd6073e64a7d2c7087329cde500506e65bd705a84a8a132cd6f1b883d5ed4dc",
+          "kind": "source-pin"
+        },
+        {
+          "pr": 3563,
+          "path": "analysis/pell-split-label-full-classification/replay.py",
+          "head": "4aa5f66b167ed03eefc2000f4f4ecaa66a6d4e60",
+          "sha256": "0ad84ca011bed5eccc8a3c4f887d0fb42333dc9b1d82c881775bd189eb90a57f",
+          "kind": "source-pin"
+        },
+        {
+          "pr": 3568,
+          "path": "analysis/lean-synchronized-residue-refinement/SyncResidues.lean",
+          "head": "92792fac6096d311fcee5e193dfdf754a65a33f8",
+          "sha256": "de94d22bff95a46bceef7bcee1d9879d281b98b13a8866749298699333010218",
+          "kind": "source-pin"
+        },
+        {
+          "pr": 3568,
+          "path": "analysis/lean-synchronized-residue-refinement/Chart3563.lean",
+          "head": "92792fac6096d311fcee5e193dfdf754a65a33f8",
+          "sha256": "cf9920c4a7f36caa2661868928900ea065e408fc9c063ec4a59bf057ab0bcfee",
+          "kind": "source-pin"
+        },
+        {
+          "archive": "A303656LeanSyncResidues3563.zip",
+          "sha256": "ee598fb3c91857e3ef97e24beef02d3e0116272c7c8dd0dd9138b0ec2112b3f0",
+          "kind": "optional archive; pinned public source directory substituted"
+        },
+        {
+          "archive": "A303656LeanSyncEven3563.zip",
+          "sha256": "25fbfd139b74917623c03cf5a2a415ab4edb33d14c8b6854a64df7890c867742",
+          "kind": "optional archive; pinned public source directory substituted"
+        }
+      ],
+      "replay": {
+        "this_turn": "source, SHA-256 inputs and archived Lean output checked; no local kernel run",
+        "prior": "read back published Lean 4.28.0 cold log"
+      }
+    },
+    {
+      "pr": 3575,
+      "title": "JR6: shift-6 exact phase gate and first-band synchronization",
+      "head": "46fe9c0f5dc3fc0f3b8d080fa1fc70b190b098c6",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "pell",
+      "source": "analysis/jr6-shift6-first-band-synchronization/PROOF.md",
+      "scope": "Exact shift-6 scalar/valuation test on the native first band, including exceptional depth. Given eligible first-band witnesses for shifts 2 and 6, the distinct order primes make their locks compatible.",
+      "boundary": "Conditional on eligible primes for the same B. Exact depth (1,1) and (1,3) are finite native controls.",
+      "recipe": "python3 -I -O -B replay.py | cmp - REPLAY.txt",
+      "dependencies": [
+        {
+          "pr": 3569,
+          "head": "d60451eee997c05a936afb636c46af5f9a0eefb5",
+          "path": "analysis/jr6-native-lcm-return-tower/PROOF.md",
+          "role": "native tower"
+        },
+        {
+          "pr": 3572,
+          "head": "d8919c48fe7272170d38d7ce349cd41079892cd0",
+          "path": "analysis/jr6-shift2-first-band-gate/PROOF.md",
+          "role": "first-band shift-2 criterion (composition)"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "source and pinned files read; executable not run",
+        "prior": "published finite receipt read"
+      }
+    },
+    {
+      "pr": 3576,
+      "title": "Gap-24: one-sided signed regrouping with no top positives",
+      "head": "f164e9795d168a7b366285eb5cf6cb9fa4ebc5da",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "gap",
+      "source": "analysis/gap24-zero-top-signed-group/README.md",
+      "scope": "One-sided net ≥−O(Ha_v/(1+log ell)) for the zero-top singleton/two-exterior-negative groups with all exact prefix choices, ell=1+bitlength(v). Exterior singleton starts at ell(1+bitlength(ell)), pairs both ≥ell², product ≤floor(ell^6/2).",
+      "boundary": "This covers selected zero-top words only, even after grouping all prefix choices.",
+      "recipe": "python3 -I -B replay.py | cmp - replay.out",
+      "dependencies": [
+        {
+          "pr": 3539,
+          "head": "4013e990f32da8448badf6bc0c9c74fcaa89aec9",
+          "path": "analysis/r10-04-negative-discrete-support-tail/README.md",
+          "role": "original signed polynomial and subtraction"
+        },
+        {
+          "pr": 3546,
+          "head": "9b8df23f62a2b172e35c97fa64afad0a18fb6490",
+          "path": "analysis/gap24-polylog-negative-discrete-tail/README.md",
+          "role": "high/low boundary"
+        },
+        {
+          "pr": 3555,
+          "head": "3aed8070832c5965667485c36eb87c009539628b",
+          "path": "analysis/gap24-low-support-selected-projection/README.md",
+          "role": "prefix exactness"
+        },
+        {
+          "pr": 3567,
+          "head": "acf47bcd0b766f8e5f88ac2d4206cb37f1ff5c58",
+          "path": "analysis/gap24-positive-dyad-low-pool/README.md",
+          "role": "disjoint top-positive scope"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "source and pinned files read; executable not run",
+        "prior": "published finite receipt read"
+      }
+    },
+    {
+      "pr": 3577,
+      "title": "JR6: shift-10 first-band gate and exact triple selection",
+      "head": "a296087f64ff52ee92965d4d769453b6de6835f3",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "pell",
+      "source": "analysis/jr6-shift10-first-band-triple/PROOF.md",
+      "scope": "Exact scalar/depth gate for shift 10 in the first band. Given eligible primes and a distinct choice for shifts 6 and 10, CRT preserves the three exact odd depths on one full return.",
+      "boundary": "Finite B=8000 witness; B=600 separates the two roles of p=2099. Affine admissibility does not prove joint availability.",
+      "recipe": "python3 -I -O -B replay.py | cmp - REPLAY.txt",
+      "dependencies": [
+        {
+          "pr": 3569,
+          "head": "d60451eee997c05a936afb636c46af5f9a0eefb5",
+          "path": "analysis/jr6-native-lcm-return-tower/PROOF.md",
+          "role": "native tower"
+        },
+        {
+          "pr": 3572,
+          "head": "d8919c48fe7272170d38d7ce349cd41079892cd0",
+          "path": "analysis/jr6-shift2-first-band-gate/PROOF.md",
+          "role": "shift-2 gate"
+        },
+        {
+          "pr": 3575,
+          "head": "46fe9c0f5dc3fc0f3b8d080fa1fc70b190b098c6",
+          "path": "analysis/jr6-shift6-first-band-synchronization/PROOF.md",
+          "role": "shift-6 gate"
+        },
+        {
+          "pr": 3552,
+          "head": "65c09bbd15bc01086754a79abbe3c0f91d626a6d",
+          "path": "analysis/jr4-forty-return-gates/PROOF.md",
+          "role": "line-12 control provenance"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "matched",
+        "stdout_sha256": "5a42ae75af12c3f15a5629004c9d7b317f174f5ed0ee2efe0340f0086de63314"
+      }
+    },
+    {
+      "pr": 3578,
+      "title": "D13: factorization-free Gaussian transfer for two zero-phase slots",
+      "head": "1cd7a9009de85dfbfc590eb3a5f92eed81cc1483",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "d13",
+      "source": "analysis/d13-zero-gaussian-transfer/PROOF.md",
+      "scope": "Complete two-anchor Gaussian description for the two scoped slots, same-label separation and count below 2^18297 across their union. 48 exact true-norm residue exclusions.",
+      "boundary": "Still no efficient enumeration, original witness or slot closure.",
+      "recipe": "python3 -I -B replay.py AXES.json BRIDGE.json PHASE.py UPSTREAM.json | cmp - receipt.json",
+      "dependencies": [
+        {
+          "pr": 3570,
+          "head": "10735c66c4be74b6ab104a4b3ae01f8bc9554864",
+          "path": "analysis/d13-zero-gaussian-descent/README.md",
+          "role": "upstream receipt and original slots"
+        },
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+          "role": "axes and cuts"
+        },
+        {
+          "pr": 3469,
+          "head": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "role": "phase reconstruction"
+        }
+      ],
+      "file_pins": [
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+          "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88",
+          "kind": "axes"
+        },
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+          "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6",
+          "kind": "bridge"
+        },
+        {
+          "pr": 3469,
+          "head": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "sha256": "302690798d831228200d1a7672c903e2408d1f0070d21098e53674de989ad285",
+          "kind": "phase"
+        },
+        {
+          "pr": 3570,
+          "head": "10735c66c4be74b6ab104a4b3ae01f8bc9554864",
+          "path": "analysis/d13-zero-gaussian-descent/receipt.json",
+          "sha256": "3089c0f955a22dc8ce7974020d7565ca672c078c229c2d7ae1a381d5a59105f2",
+          "kind": "upstream_receipt"
+        }
+      ],
+      "replay": {
+        "this_turn": "source and pinned files read; executable not run",
+        "prior": "published finite receipt read"
+      }
+    },
+    {
+      "pr": 3579,
+      "title": "Gap-24: group the constant branch with one exterior top positive",
+      "head": "f4117550d9d5a59b1fb8adcbf1d503379b9d35b9",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "gap",
+      "source": "analysis/gap24-exterior-positive-constant-pair/README.md",
+      "scope": "For the singleton exterior-negative family with exact prefix, pairs the constant branch once per r with exactly one positive in any subset of the top dyad. Net ≥−O(Ha_v/(1+log ell)); new one-positive words alone cost O(Ha_v/[ell(1+log ell)]).",
+      "boundary": "Keep grouped constant words separate from the incremental exact-one charge.",
+      "recipe": "python3 -I -B replay.py | cmp - replay.out",
+      "dependencies": [
+        {
+          "pr": 3539,
+          "head": "4013e990f32da8448badf6bc0c9c74fcaa89aec9",
+          "path": "analysis/r10-04-negative-discrete-support-tail/README.md",
+          "role": "same-projection subtraction"
+        },
+        {
+          "pr": 3546,
+          "head": "9b8df23f62a2b172e35c97fa64afad0a18fb6490",
+          "path": "analysis/gap24-polylog-negative-discrete-tail/README.md",
+          "role": "reduced-class Shiu"
+        },
+        {
+          "pr": 3555,
+          "head": "3aed8070832c5965667485c36eb87c009539628b",
+          "path": "analysis/gap24-low-support-selected-projection/README.md",
+          "role": "exact prefix"
+        },
+        {
+          "pr": 3567,
+          "head": "acf47bcd0b766f8e5f88ac2d4206cb37f1ff5c58",
+          "path": "analysis/gap24-positive-dyad-low-pool/README.md",
+          "role": "prior marked/dyad controls"
+        },
+        {
+          "pr": 3576,
+          "head": "f164e9795d168a7b366285eb5cf6cb9fa4ebc5da",
+          "path": "analysis/gap24-zero-top-signed-group/README.md",
+          "role": "singleton family and already-paid constant branch"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "source and pinned files read; executable not run",
+        "prior": "published finite receipt read"
+      }
+    },
+    {
+      "pr": 3580,
+      "title": "Lean: original square condition excludes the high-exponent split-label region",
+      "head": "fe95d3b5dad425302201a5ca4b64ec66f71d1d82",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "lean",
+      "source": "analysis/lean-original-high-exponent-bridge/README.md",
+      "scope": "HighBridge3558.original_high_excluded proves the original signed-root equation impossible for all a≥8,b≥3 via integer descent and four routed charts. Both signs, ordered phase states and nonunit tails are checked.",
+      "boundary": "The command with no dependencies rebuilds the core only. The complete high theorem needs three exact source directories. Lower slices are separate.",
+      "recipe": "bash replay.sh DIR3568 DIR3573 DIR3574",
+      "dependencies": [
+        {
+          "pr": 3558,
+          "head": "c3bef98c92001be945ee1c1ab7df1cb5714771d7",
+          "path": "analysis/pell-split-label-parametrization/PROOF.md",
+          "role": "integer Pell input and seeds"
+        },
+        {
+          "pr": 3562,
+          "head": "695148696c7979194a4d412b77b62f7e244604c7",
+          "path": "analysis/pell-split-label-odd-b-closure/PROOF.md",
+          "role": "routing masks"
+        },
+        {
+          "pr": 3563,
+          "head": "4aa5f66b167ed03eefc2000f4f4ecaa66a6d4e60",
+          "path": "analysis/pell-split-label-full-classification/PROOF.md",
+          "role": "ordinary charts"
+        },
+        {
+          "pr": 3568,
+          "head": "92792fac6096d311fcee5e193dfdf754a65a33f8",
+          "path": "analysis/lean-synchronized-residue-refinement/README.md",
+          "role": "Lean kernel"
+        },
+        {
+          "pr": 3573,
+          "head": "92b8b693021d26ce8ad87e3abc1a04eeff895d2f",
+          "path": "analysis/lean-even-chart-refinement/README.md",
+          "role": "Lean adapter"
+        },
+        {
+          "pr": 3574,
+          "head": "7b6ad707785950808da40884390fe332a2469dba",
+          "path": "analysis/lean-four-chart-cores/README.md",
+          "role": "Lean four-chart closure"
+        }
+      ],
+      "file_pins": [
+        {
+          "pr": 3568,
+          "path": "analysis/lean-synchronized-residue-refinement/SyncResidues.lean",
+          "head": "92792fac6096d311fcee5e193dfdf754a65a33f8",
+          "sha256": "de94d22bff95a46bceef7bcee1d9879d281b98b13a8866749298699333010218",
+          "kind": "replay-module"
+        },
+        {
+          "pr": 3568,
+          "path": "analysis/lean-synchronized-residue-refinement/Chart3563.lean",
+          "head": "92792fac6096d311fcee5e193dfdf754a65a33f8",
+          "sha256": "cf9920c4a7f36caa2661868928900ea065e408fc9c063ec4a59bf057ab0bcfee",
+          "kind": "replay-module"
+        },
+        {
+          "pr": 3573,
+          "path": "analysis/lean-even-chart-refinement/ChartAdapter.lean",
+          "head": "92b8b693021d26ce8ad87e3abc1a04eeff895d2f",
+          "sha256": "8b766a3ff5bf1e8fd2cffa17e508967ab9e5e54122ee1fd9ca3a3b178bc6fd85",
+          "kind": "replay-module"
+        },
+        {
+          "pr": 3573,
+          "path": "analysis/lean-even-chart-refinement/EvenChart3563.lean",
+          "head": "92b8b693021d26ce8ad87e3abc1a04eeff895d2f",
+          "sha256": "7bdbcbf34dfdd8bfbefc40c6a68a5c9316b95dfd95cb82f4d210f4a6cbaa14ca",
+          "kind": "replay-module"
+        },
+        {
+          "pr": 3574,
+          "path": "analysis/lean-four-chart-cores/RemainingCharts3563.lean",
+          "head": "7b6ad707785950808da40884390fe332a2469dba",
+          "sha256": "cd4a969cb1f10d1a1f7e8cfe819581883015ce6506ad415e1dafb618ab47d58b",
+          "kind": "replay-module"
+        },
+        {
+          "pr": 3558,
+          "path": "analysis/pell-split-label-parametrization/PROOF.md",
+          "head": "c3bef98c92001be945ee1c1ab7df1cb5714771d7",
+          "sha256": "58bb815f1f7c1c52a4754ab436952322600c909634d0094fb19ec9b26663bb15",
+          "kind": "source-pin"
+        },
+        {
+          "pr": 3562,
+          "path": "analysis/pell-split-label-odd-b-closure/PROOF.md",
+          "head": "695148696c7979194a4d412b77b62f7e244604c7",
+          "sha256": "a5d1fbd916c9b981255e9774ba780b10c53b9d9575fbeb9a5d2f686fef715b3a",
+          "kind": "source-pin"
+        },
+        {
+          "pr": 3563,
+          "path": "analysis/pell-split-label-full-classification/PROOF.md",
+          "head": "4aa5f66b167ed03eefc2000f4f4ecaa66a6d4e60",
+          "sha256": "efd6073e64a7d2c7087329cde500506e65bd705a84a8a132cd6f1b883d5ed4dc",
+          "kind": "source-pin"
+        },
+        {
+          "pr": 3563,
+          "path": "analysis/pell-split-label-full-classification/replay.py",
+          "head": "4aa5f66b167ed03eefc2000f4f4ecaa66a6d4e60",
+          "sha256": "0ad84ca011bed5eccc8a3c4f887d0fb42333dc9b1d82c881775bd189eb90a57f",
+          "kind": "source-pin"
+        },
+        {
+          "pr": 3558,
+          "path": "analysis/pell-split-label-parametrization/replay.py",
+          "head": "c3bef98c92001be945ee1c1ab7df1cb5714771d7",
+          "sha256": "a81c6a6b5a8d835af93b99ae6e120cb137109b3a7c6950f50578be416e3f69e4",
+          "kind": "source-pin"
+        },
+        {
+          "pr": 3562,
+          "path": "analysis/pell-split-label-odd-b-closure/replay.py",
+          "head": "695148696c7979194a4d412b77b62f7e244604c7",
+          "sha256": "b93f4f8e9f4ad99325357012591b98c187985f2ae17ac50047e23a3374a34eb8",
+          "kind": "source-pin"
+        },
+        {
+          "archive": "A303656LeanSyncResidues3563.zip",
+          "sha256": "ee598fb3c91857e3ef97e24beef02d3e0116272c7c8dd0dd9138b0ec2112b3f0",
+          "kind": "optional archive; pinned public source directory substituted"
+        },
+        {
+          "archive": "A303656LeanSyncEven3563.zip",
+          "sha256": "25fbfd139b74917623c03cf5a2a415ab4edb33d14c8b6854a64df7890c867742",
+          "kind": "optional archive; pinned public source directory substituted"
+        },
+        {
+          "archive": "A303656LeanSyncRemaining3563.zip",
+          "sha256": "67ae89bd52cad5913beb82c27de01f86b36a627f9c59ec2113e19e4bddb3f4de",
+          "kind": "optional archive; pinned public source directory substituted"
+        }
+      ],
+      "replay": {
+        "this_turn": "source, SHA-256 inputs and archived Lean output checked; no local kernel run",
+        "prior": "read back published Lean 4.28.0 cold log"
+      }
+    },
+    {
+      "pr": 3581,
+      "title": "JR6: exact nonsplit second-band gate and cross-band synchronization",
+      "head": "722010c3158b218915c55775de75bd063615cd4a",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "pell",
+      "source": "analysis/jr6-nonsplit-second-band-gate/PROOF.md",
+      "scope": "Exact nonsplit second-band scalar and odd-depth criterion, with finite exceptions including q=3. Compatible cross-band CRT once the two eligible witnesses exist. Native B=60 uses p=179,331.",
+      "boundary": "Separate from the split second-band criterion and any unbounded prime supply.",
+      "recipe": "python3 -I -O -B replay.py | cmp - REPLAY.txt",
+      "dependencies": [
+        {
+          "pr": 3569,
+          "head": "d60451eee997c05a936afb636c46af5f9a0eefb5",
+          "path": "analysis/jr6-native-lcm-return-tower/PROOF.md",
+          "role": "native tower"
+        },
+        {
+          "pr": 3572,
+          "head": "d8919c48fe7272170d38d7ce349cd41079892cd0",
+          "path": "analysis/jr6-shift2-first-band-gate/PROOF.md",
+          "role": "first-band phase/depth gate"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "matched",
+        "stdout_sha256": "ffb0c3033dae73d7ad642edae72b6a15ba0866c43aee5462820a969349ba40f2"
+      }
+    },
+    {
+      "pr": 3582,
+      "title": "Gap-24: quadratic top-box positivity off square incidences",
+      "head": "1ad693ef52d96f811d6c7622bcbe6856a0d6eead",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "gap",
+      "source": "analysis/gap24-quadratic-top-box/README.md",
+      "scope": "On the same singleton exterior-negative family, zero/one/two top-dyad degrees regroup with factor ≥1/8 off square incidences. New exact-two words alone cost O(Ha_v/[ell²(1+log ell)]).",
+      "boundary": "The additional rare-square bound is geometric. The two-degree factor is distinct from the later all-degree sign.",
+      "recipe": "python3 -I -B replay.py | cmp - replay.out",
+      "dependencies": [
+        {
+          "pr": 3539,
+          "head": "4013e990f32da8448badf6bc0c9c74fcaa89aec9",
+          "path": "analysis/r10-04-negative-discrete-support-tail/README.md",
+          "role": "literal projections and subtraction"
+        },
+        {
+          "pr": 3546,
+          "head": "9b8df23f62a2b172e35c97fa64afad0a18fb6490",
+          "path": "analysis/gap24-polylog-negative-discrete-tail/README.md",
+          "role": "reduced-class Shiu"
+        },
+        {
+          "pr": 3555,
+          "head": "3aed8070832c5965667485c36eb87c009539628b",
+          "path": "analysis/gap24-low-support-selected-projection/README.md",
+          "role": "exact prefix"
+        },
+        {
+          "pr": 3579,
+          "head": "f4117550d9d5a59b1fb8adcbf1d503379b9d35b9",
+          "path": "analysis/gap24-exterior-positive-constant-pair/README.md",
+          "role": "prior zero/one payment"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "source and pinned files read; executable not run",
+        "prior": "published finite receipt read"
+      }
+    },
+    {
+      "pr": 3583,
+      "title": "D13: dual-norm stock quotient and native zero-phase interval exclusions",
+      "head": "3ddfad19ec6c50a94a2f06ef69a124dc0c5121e2",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "d13",
+      "source": "analysis/d13-dual-norm-stock-quotient/PROOF.md",
+      "scope": "Two exact stock congruences and a directed monotone dual-norm quotient give at most one phase address per quotient and label. Two inclusive endpoint subintervals are excluded, with genuine local-square controls.",
+      "boundary": "Neither full slot is closed.",
+      "recipe": "python3 -I -B replay.py AXES.json BRIDGE.json PHASE.py UPSTREAM.json | cmp - receipt.json",
+      "dependencies": [
+        {
+          "pr": 3570,
+          "head": "10735c66c4be74b6ab104a4b3ae01f8bc9554864",
+          "path": "analysis/d13-zero-gaussian-descent/README.md",
+          "role": "upstream receipt and original slots"
+        },
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+          "role": "axes and cuts"
+        },
+        {
+          "pr": 3469,
+          "head": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "role": "phase reconstruction"
+        }
+      ],
+      "file_pins": [
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+          "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88",
+          "kind": "axes"
+        },
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+          "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6",
+          "kind": "bridge"
+        },
+        {
+          "pr": 3469,
+          "head": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "sha256": "302690798d831228200d1a7672c903e2408d1f0070d21098e53674de989ad285",
+          "kind": "phase"
+        },
+        {
+          "pr": 3570,
+          "head": "10735c66c4be74b6ab104a4b3ae01f8bc9554864",
+          "path": "analysis/d13-zero-gaussian-descent/receipt.json",
+          "sha256": "3089c0f955a22dc8ce7974020d7565ca672c078c229c2d7ae1a381d5a59105f2",
+          "kind": "upstream_receipt"
+        }
+      ],
+      "replay": {
+        "this_turn": "matched",
+        "stdout_sha256": "f5139e5f0f1052a439a4de7ceace0987de963941f2f03f4666df58a541c8b9a8"
+      }
+    },
+    {
+      "pr": 3584,
+      "title": "Lean: classify b≤1 and verify other Pell low-exponent slices",
+      "head": "3819913e53a9c52816dd8b9edb83c6ab0826e255",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "lean",
+      "source": "analysis/lean-certified-low-exponent-slices/README.md",
+      "scope": "For s>32, b≤1 excluded unconditionally for all a; a=0,1,4,5,7 excluded, a=6 classified, a=3 with odd b excluded, and odd a at b=2 classified. Signed recurrence tables for three fixed 1..29 odd-index sequences checked.",
+      "boundary": "At this stage even a,b=2 and a=2,3 at even b>2 still require bridges. The BHV cutoff is external to the finite Lean tables.",
+      "recipe": "bash replay.sh DIR3580",
+      "dependencies": [
+        {
+          "pr": 3559,
+          "head": "daa1ac524b6d45545eb3ee2b945322316003e7c7",
+          "path": "analysis/pell-split-label-exponent-gates/PROOF.md",
+          "role": "ordinary low gates"
+        },
+        {
+          "pr": 3560,
+          "head": "58e6718cf266d75118f9d5afcbb27f0774f75fa9",
+          "path": "analysis/pell-split-label-small-slices/PROOF.md",
+          "role": "ordinary finite signed recurrences"
+        },
+        {
+          "pr": 3580,
+          "head": "fe95d3b5dad425302201a5ca4b64ec66f71d1d82",
+          "path": "analysis/lean-original-high-exponent-bridge/README.md",
+          "role": "two Lean core modules"
+        }
+      ],
+      "file_pins": [
+        {
+          "pr": 3580,
+          "path": "analysis/lean-original-high-exponent-bridge/PellReduction3558.lean",
+          "head": "fe95d3b5dad425302201a5ca4b64ec66f71d1d82",
+          "sha256": "5afde3907c14547caea02db2a7a2dcac1175c64cd8672445b6f7d9b7cfa5299f",
+          "kind": "replay-module"
+        },
+        {
+          "pr": 3580,
+          "path": "analysis/lean-original-high-exponent-bridge/PellPhases3558.lean",
+          "head": "fe95d3b5dad425302201a5ca4b64ec66f71d1d82",
+          "sha256": "6d5f60f5736137228216f6447ad1b56979fd1f1539edec43292551bb2511d8ce",
+          "kind": "replay-module"
+        },
+        {
+          "pr": 3559,
+          "path": "analysis/pell-split-label-exponent-gates/PROOF.md",
+          "head": "daa1ac524b6d45545eb3ee2b945322316003e7c7",
+          "sha256": "e282ac5402a6ae7e1aac3f9fbead50ac489c7f5bca335d8bfa0d1661a8144690",
+          "kind": "source-pin"
+        },
+        {
+          "pr": 3559,
+          "path": "analysis/pell-split-label-exponent-gates/replay.py",
+          "head": "daa1ac524b6d45545eb3ee2b945322316003e7c7",
+          "sha256": "5d59120d24a21464c8f1e3bcab4b74f108b6b1964a2f598912031f856c8bf81b",
+          "kind": "source-pin"
+        },
+        {
+          "pr": 3560,
+          "path": "analysis/pell-split-label-small-slices/PROOF.md",
+          "head": "58e6718cf266d75118f9d5afcbb27f0774f75fa9",
+          "sha256": "99d479590dda3b8873d59e0943bb1de20489c6b85b76262954f3a2bbcebff3cb",
+          "kind": "source-pin"
+        },
+        {
+          "pr": 3560,
+          "path": "analysis/pell-split-label-small-slices/replay.py",
+          "head": "58e6718cf266d75118f9d5afcbb27f0774f75fa9",
+          "sha256": "1279c77025dfaa93897357822c972613288f2dfd8e668b575477da39e89271b6",
+          "kind": "source-pin"
+        },
+        {
+          "archive": "A303656LeanPellHighBridge3558.zip",
+          "sha256": "dc1eed3bd701b65c901dbaf56a7619163153772a2c65ac702ec4c87dd4b03caf",
+          "kind": "optional archive; pinned public source directory substituted"
+        }
+      ],
+      "replay": {
+        "this_turn": "source, SHA-256 inputs and archived Lean output checked; no local kernel run",
+        "prior": "read back published Lean 4.28.0 cold log"
+      }
+    },
+    {
+      "pr": 3585,
+      "title": "JR6: split second-band classification and shared-digit compatibility",
+      "head": "2571fbc3b83be395bb1ad7b42331b9232271b44e",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "pell",
+      "source": "analysis/jr6-split-second-band-compatibility/PROOF.md",
+      "scope": "Split second band on actual even B≥10: p=2Q+1 or p=6Q+1 with exact scalar and attainable depth. Cubic character check is material. At B=122 witness p_F=359 equals q_S; prescribed shift-2 depth 3 conflicts with any 719 shift-10 hit, while the same pair attains joint depths (1,1).",
+      "boundary": "The overlap is a shared p-adic digit, not a shared scalar-order prime. It refutes unrestricted CRT for prescribed depths only; no prime supply theorem.",
+      "recipe": "python3 -I -O -B replay.py | cmp - REPLAY.txt",
+      "dependencies": [
+        {
+          "pr": 3569,
+          "head": "d60451eee997c05a936afb636c46af5f9a0eefb5",
+          "path": "analysis/jr6-native-lcm-return-tower/PROOF.md",
+          "role": "native tower"
+        },
+        {
+          "pr": 3577,
+          "head": "a296087f64ff52ee92965d4d769453b6de6835f3",
+          "path": "analysis/jr6-shift10-first-band-triple/PROOF.md",
+          "role": "first-band access"
+        },
+        {
+          "pr": 3581,
+          "head": "722010c3158b218915c55775de75bd063615cd4a",
+          "path": "analysis/jr6-nonsplit-second-band-gate/PROOF.md",
+          "role": "nonsplit comparison, no lift imported"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "matched",
+        "stdout_sha256": "e4b8d4603c4a05875b7dd0fb26dc49bd48135e751a0e2559c72108672322e76e"
+      }
+    },
+    {
+      "pr": 3586,
+      "title": "Gap-24: exact all-degree top-box regrouping and sharp sign change",
+      "head": "3e8cdbc6146daedd441bff37cf37f7c396c2498f",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "gap",
+      "source": "analysis/gap24-full-top-box/README.md",
+      "scope": "On one named singleton exterior-negative family, groups all original positive degrees ≤13 in the full top box. New high-dyad ≥3 and outer-box slices have disjoint net bounds of orders Ha_v/[ell³(1+log ell)] and Ha_v/(1+log ell). Off squares the top factor changes sign exactly between 13 and 14 single incidences; both signs of the full grouped geometric source are realized in each sufficiently large original real window and each phase.",
+      "boundary": "Sharp threshold concerns the geometric top factor. Whole-source realizations require S_r=0 for every exterior r. No sign of the full spectral net, no full low-pool or Boolean result.",
+      "recipe": "python3 -I -B replay.py | cmp - replay.out",
+      "dependencies": [
+        {
+          "pr": 3539,
+          "head": "4013e990f32da8448badf6bc0c9c74fcaa89aec9",
+          "path": "analysis/r10-04-negative-discrete-support-tail/README.md",
+          "role": "same-projection spectral subtraction"
+        },
+        {
+          "pr": 3546,
+          "head": "9b8df23f62a2b172e35c97fa64afad0a18fb6490",
+          "path": "analysis/gap24-polylog-negative-discrete-tail/README.md",
+          "role": "reduced-class Shiu"
+        },
+        {
+          "pr": 3555,
+          "head": "3aed8070832c5965667485c36eb87c009539628b",
+          "path": "analysis/gap24-low-support-selected-projection/README.md",
+          "role": "exact prefix and actual kernel"
+        },
+        {
+          "pr": 3576,
+          "head": "f164e9795d168a7b366285eb5cf6cb9fa4ebc5da",
+          "path": "analysis/gap24-zero-top-signed-group/README.md",
+          "role": "singleton word family"
+        },
+        {
+          "pr": 3579,
+          "head": "f4117550d9d5a59b1fb8adcbf1d503379b9d35b9",
+          "path": "analysis/gap24-exterior-positive-constant-pair/README.md",
+          "role": "degree 0/1 already paid"
+        },
+        {
+          "pr": 3582,
+          "head": "1ad693ef52d96f811d6c7622bcbe6856a0d6eead",
+          "path": "analysis/gap24-quadratic-top-box/README.md",
+          "role": "degree ≤2 baseline in disjoint identity"
+        }
+      ],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "matched",
+        "stdout_sha256": "d1e63a932698e6dbe87d356766da7ef217ac604d41ee8efa959cdb8fcf586940"
+      }
+    },
+    {
+      "pr": 3587,
+      "title": "D13: inverse stock-owner readback and factorization-free counting bound",
+      "head": "aba3d91214eea9b40bcf23bf2ee2d290532e1da9",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "d13",
+      "source": "analysis/d13-inverse-quotient-owners/PROOF.md",
+      "scope": "For the complete receiver 1694572635, F with tau=0 and G with tau=22610 and the fixed stock/endpoint conditions: the j² energy residue gives exact K² readback for a given minus owner; disjoint physical K boxes give at most one original tuple per K across both slots. A factorization-free weighted bound gives strictly fewer than 2^2045 candidate tuples.",
+      "boundary": "A true shallow-owner subclass is excluded even if deep stocks split freely. The count covers only these two slots, with no existence or closure assertion.",
+      "recipe": "python3 -I -B replay.py AXES.json BRIDGE.json PHASE.py UPSTREAM.json STOCK.txt | cmp - receipt.json",
+      "dependencies": [
+        {
+          "pr": 3570,
+          "head": "10735c66c4be74b6ab104a4b3ae01f8bc9554864",
+          "path": "analysis/d13-zero-gaussian-descent/README.md",
+          "role": "upstream replay receipt and original slots"
+        },
+        {
+          "pr": 3583,
+          "head": "3ddfad19ec6c50a94a2f06ef69a124dc0c5121e2",
+          "path": "analysis/d13-dual-norm-stock-quotient/PROOF.md",
+          "role": "directed dual-norm quotient (mathematical context)"
+        },
+        {
+          "pr": 3548,
+          "head": "97bbab8012edd18c3a21ccbc563fe748a60f6bbe",
+          "path": "analysis/d13-f34-zero-odd-component-saturation/receipt.json",
+          "role": "actual stock control provenance"
+        },
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+          "role": "axes, physical cuts and stock"
+        },
+        {
+          "pr": 3469,
+          "head": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "role": "phase reconstruction"
+        }
+      ],
+      "file_pins": [
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+          "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88",
+          "kind": "axes"
+        },
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+          "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6",
+          "kind": "bridge"
+        },
+        {
+          "pr": 3469,
+          "head": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "sha256": "302690798d831228200d1a7672c903e2408d1f0070d21098e53674de989ad285",
+          "kind": "phase"
+        },
+        {
+          "pr": 3570,
+          "head": "10735c66c4be74b6ab104a4b3ae01f8bc9554864",
+          "path": "analysis/d13-zero-gaussian-descent/receipt.json",
+          "sha256": "3089c0f955a22dc8ce7974020d7565ca672c078c229c2d7ae1a381d5a59105f2",
+          "kind": "upstream_receipt"
+        },
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/compact_stock.txt",
+          "sha256": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6",
+          "kind": "stock"
+        },
+        {
+          "pr": 3548,
+          "head": "97bbab8012edd18c3a21ccbc563fe748a60f6bbe",
+          "path": "analysis/d13-f34-zero-odd-component-saturation/receipt.json",
+          "sha256": "fe50f88854d6eff7284e0692e8bccd7ebcee32c778c15d320ca0b35f60e550fe",
+          "kind": "control_provenance"
+        }
+      ],
+      "replay": {
+        "this_turn": "matched",
+        "stdout_sha256": "438b5f6e87ccc57c1d3c5483ba9f4870a50539f235a32daf4710672d3c86db2d"
+      }
+    },
+    {
+      "pr": 3588,
+      "title": "JR3: fresh odd support and a conditional route to inert witnesses",
+      "head": "7f315ff77cd07d3244c3623d643d01e0e8b4b27f",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "pell",
+      "source": "analysis/jr3-fresh-odd-support-artin/PROOF.md",
+      "scope": "Unconditionally, for any finite P and every sufficiently large native index, each of 2,6,10 has a fresh odd-depth prime outside P. Siegel supplies finiteness of the exceptions, and the three primes are distinct. Conditionally, same-return exact depth-one inert primes follow from generalized Artin in each prescribed class and a separate simultaneous Wieferich-type upper-density hypothesis.",
+      "boundary": "The fresh Siegel primes can be split modulo 4. Artin tail requires the stated GRH or its explicit substitute, and GRH alone does not pay the separate depth-one density premise. No onset computed.",
+      "recipe": "python3 -I -B -O replay.py | cmp - REPLAY.txt",
+      "dependencies": [],
+      "file_pins": [],
+      "replay": {
+        "this_turn": "matched",
+        "stdout_sha256": "8b2e8eee3f3a10bc3d7cadf1a526a4f9e7e61d93fa3225c47123926efdb6139e"
+      }
+    },
+    {
+      "pr": 3589,
+      "title": "Lean: unconditional classification of the b=2 split-label slice",
+      "head": "f7e3b2bbf3121ca112e237754dd2ea18519e0739",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "family": "lean",
+      "source": "analysis/lean-unconditional-b2-closure/README.md",
+      "scope": "EvenB2Closure3560.b2_iff proves the b=2 slice for all a with s>32, yielding exactly a=2,3,6. Uses oriented norm division and the dyadic unit-index proof without BHV.",
+      "boundary": "Together with #3580/#3584 the remaining Lean branches are a=2 or a=3 with b>2 (the surviving cases are even b). Ordinary #3563 already covers them.",
+      "recipe": "bash replay.sh DIR3580 DIR3584",
+      "dependencies": [
+        {
+          "pr": 3580,
+          "head": "fe95d3b5dad425302201a5ca4b64ec66f71d1d82",
+          "path": "analysis/lean-original-high-exponent-bridge/README.md",
+          "role": "Lean descent modules"
+        },
+        {
+          "pr": 3584,
+          "head": "3819913e53a9c52816dd8b9edb83c6ab0826e255",
+          "path": "analysis/lean-certified-low-exponent-slices/README.md",
+          "role": "Lean low/odd-b2 toolkit"
+        },
+        {
+          "pr": 3560,
+          "head": "58e6718cf266d75118f9d5afcbb27f0774f75fa9",
+          "path": "analysis/pell-split-label-small-slices/PROOF.md",
+          "role": "ordinary b=2 antecedent"
+        }
+      ],
+      "file_pins": [
+        {
+          "pr": 3580,
+          "path": "analysis/lean-original-high-exponent-bridge/PellReduction3558.lean",
+          "head": "fe95d3b5dad425302201a5ca4b64ec66f71d1d82",
+          "sha256": "5afde3907c14547caea02db2a7a2dcac1175c64cd8672445b6f7d9b7cfa5299f",
+          "kind": "replay-module"
+        },
+        {
+          "pr": 3580,
+          "path": "analysis/lean-original-high-exponent-bridge/PellPhases3558.lean",
+          "head": "fe95d3b5dad425302201a5ca4b64ec66f71d1d82",
+          "sha256": "6d5f60f5736137228216f6447ad1b56979fd1f1539edec43292551bb2511d8ce",
+          "kind": "replay-module"
+        },
+        {
+          "pr": 3584,
+          "path": "analysis/lean-certified-low-exponent-slices/LowSlices3560.lean",
+          "head": "3819913e53a9c52816dd8b9edb83c6ab0826e255",
+          "sha256": "5fac76ac604a6cc34e94811c6f6d4b67f6083b98c4e94396f03ebd635bf0f6dc",
+          "kind": "replay-module"
+        },
+        {
+          "pr": 3584,
+          "path": "analysis/lean-certified-low-exponent-slices/LowSquareClasses.lean",
+          "head": "3819913e53a9c52816dd8b9edb83c6ab0826e255",
+          "sha256": "3280f5606f9aa6e53fcdd816ef468cbd4b05449e9d60ee87094bf78f650b8bd2",
+          "kind": "replay-module"
+        },
+        {
+          "pr": 3584,
+          "path": "analysis/lean-certified-low-exponent-slices/FiniteLehmer3560.lean",
+          "head": "3819913e53a9c52816dd8b9edb83c6ab0826e255",
+          "sha256": "22af05e63024f1a7aa82cf9fc72dd2ae14a8fd7fbdca997c0d7fef066a39eb50",
+          "kind": "replay-module"
+        },
+        {
+          "pr": 3580,
+          "path": "analysis/lean-original-high-exponent-bridge/PellReduction3558.lean",
+          "head": "fe95d3b5dad425302201a5ca4b64ec66f71d1d82",
+          "sha256": "5afde3907c14547caea02db2a7a2dcac1175c64cd8672445b6f7d9b7cfa5299f",
+          "kind": "source-pin"
+        },
+        {
+          "pr": 3580,
+          "path": "analysis/lean-original-high-exponent-bridge/PellPhases3558.lean",
+          "head": "fe95d3b5dad425302201a5ca4b64ec66f71d1d82",
+          "sha256": "6d5f60f5736137228216f6447ad1b56979fd1f1539edec43292551bb2511d8ce",
+          "kind": "source-pin"
+        },
+        {
+          "pr": 3580,
+          "path": "analysis/lean-original-high-exponent-bridge/SHA256SUMS",
+          "head": "fe95d3b5dad425302201a5ca4b64ec66f71d1d82",
+          "sha256": "9ab75d65455abfb2d8addb0488b712dbca7fdf1adaa46319a3cbe2678e62a975",
+          "kind": "source-pin"
+        },
+        {
+          "pr": 3560,
+          "path": "analysis/pell-split-label-small-slices/PROOF.md",
+          "head": "58e6718cf266d75118f9d5afcbb27f0774f75fa9",
+          "sha256": "99d479590dda3b8873d59e0943bb1de20489c6b85b76262954f3a2bbcebff3cb",
+          "kind": "source-pin"
+        },
+        {
+          "pr": 3560,
+          "path": "analysis/pell-split-label-small-slices/replay.py",
+          "head": "58e6718cf266d75118f9d5afcbb27f0774f75fa9",
+          "sha256": "1279c77025dfaa93897357822c972613288f2dfd8e668b575477da39e89271b6",
+          "kind": "source-pin"
+        },
+        {
+          "archive": "A303656LeanPellHighBridge3558.zip",
+          "sha256": "dc1eed3bd701b65c901dbaf56a7619163153772a2c65ac702ec4c87dd4b03caf",
+          "kind": "optional archive; pinned public source directory substituted"
+        },
+        {
+          "archive": "A303656LeanLowSlices3559_3560.zip",
+          "sha256": "4a2d3d184c74d52b34447424aff3776cf27c46341df0050aabff97be0097f0b1",
+          "kind": "optional archive; pinned public source directory substituted"
+        }
+      ],
+      "replay": {
+        "this_turn": "source, SHA-256 inputs and archived Lean output checked; no local kernel run",
+        "prior": "read back published Lean 4.28.0 cold log"
+      }
+    }
+  ],
+  "frontier": {
+    "ordinary": {
+      "prs": [
+        3563
+      ],
+      "result": "Original split square test fully classified above 32, unconditional ordinary theorem."
+    },
+    "lean": {
+      "prs": [
+        3580,
+        3584,
+        3589
+      ],
+      "result": "Original high range and complete b=2 covered; a=2,3 with b>2 remain in Lean."
+    },
+    "fixed_panel": {
+      "prs": [
+        3565,
+        3566
+      ],
+      "result": "≤137 distinct order primes; unrestricted actual moduli up to 2049 bits, or the separately stated smooth/counted variants."
+    },
+    "return_tower": {
+      "prs": [
+        3569,
+        3577,
+        3581,
+        3585
+      ],
+      "result": "Exact accessible phase, depth and compatible choices on named bands; fixed panels fail cofinally and availability remains open."
+    },
+    "fresh_support": {
+      "prs": [
+        3588
+      ],
+      "result": "Siegel unconditional fresh odd support; inert depth-one joint result conditional on Artin and independent lifting-density premise."
+    },
+    "gap24": {
+      "prs": [
+        3567,
+        3571,
+        3576,
+        3579,
+        3582,
+        3586
+      ],
+      "result": "Partial same-projection uniform real-window bills; 3586 is maximal for its named exterior-negative family only. Complete low pool and Boolean gate remain open."
+    },
+    "d13": {
+      "prs": [
+        3587
+      ],
+      "result": "<2^2045 for the two fixed zero-phase slots; scoped interval exclusions from #3583 still stand; neither slot nor SourceCoverage closed."
+    },
+    "finite_onset": "Inherited from #3556; no numerical update in audit range.",
+    "h91": "No update in audit range."
+  },
+  "analytic_sources": [
+    {
+      "pr": 3560,
+      "kind": "unconditional external theorem",
+      "name": "Bilu–Hanrot–Voutier primitive-divisor theorem, n>30",
+      "url": "https://doi.org/10.1515/crll.2001.080"
+    },
+    {
+      "pr": 3571,
+      "kind": "external short progression bound",
+      "name": "Nair–Tenenbaum Corollary 3"
+    },
+    {
+      "pr": 3586,
+      "kind": "unconditional fixed-modulus prime reciprocal asymptotic",
+      "url": "https://dlmf.nist.gov/27.11.E9"
+    },
+    {
+      "pr": 3588,
+      "kind": "unconditional external theorem",
+      "name": "Siegel on integral points"
+    },
+    {
+      "pr": 3588,
+      "kind": "conditional external theorem",
+      "name": "Lenstra theorem 3.1 generalized Artin under the specified GRH",
+      "url": "https://pub.math.leidenuniv.nl/~lenstrahw/PUBLICATIONS/1977d/art.pdf"
+    },
+    {
+      "pr": 3588,
+      "kind": "separate unresolved premise",
+      "name": "Simultaneous Wieferich-type upper density zero, or below the Artin supply in each class"
+    }
+  ],
+  "readback": {
+    "draft_files": 155,
+    "baseline_files": 4,
+    "additional_dependency_files": 12,
+    "unique_commit_paths": 171,
+    "manifests": {
+      "SHA256SUMS": 21,
+      "SOURCE_PINS.txt": 6,
+      "sources.json": 4,
+      "DEPENDENCIES.sha256": 5
+    },
+    "short_replays": [
+      3563,
+      3566,
+      3577,
+      3581,
+      3583,
+      3585,
+      3586,
+      3587,
+      3588
+    ],
+    "kernel_recompiled": false,
+    "unpublished_later_work_included": false
+  }
+}
