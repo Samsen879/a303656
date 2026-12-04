@@ -1,0 +1,222 @@
+{
+  "schema": "a303656/index-delta/1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "baseline": {
+    "pr": 3667,
+    "head": "0b3e4a7b42b7b449df5b0a79f7c6b74ed5fe1a83",
+    "package": "analysis/index-delta-3656-3663",
+    "role": "maintenance baseline only"
+  },
+  "cutoff": {
+    "first": 3664,
+    "last": 3669,
+    "research": 5,
+    "heads": "all six double-read open, unmerged drafts"
+  },
+  "unchanged_priorities": [
+    367,
+    356,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "flagship": {
+    "pr": 3599,
+    "head": "f11183a12389ff8662b000f7310f55f533f279a4",
+    "scope": "original strict s>32 Lean split-square label classification"
+  },
+  "effective_frontier": {
+    "status": "inherited unchanged through #3667",
+    "interval": "(X,2X]",
+    "denominator": "floor(2X)-floor(X)",
+    "scale": "1000000000000000000",
+    "points": [
+      {
+        "pr": 3540,
+        "head": "9a78e5f3399be5d05f06c37ad9ba36d08a96295c",
+        "onset_log2": "71682264748427796",
+        "cap_numerator": "224253923505229"
+      },
+      {
+        "pr": 3457,
+        "head": "337cbdaaecc50d16d571f14977f977f8d46f3803",
+        "onset_log2": "(7/30)*2^77",
+        "cap_numerator": "224201500981391"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "pr": 3664,
+      "head": "56141a06297afe5b83fae31b63227df837270f7e",
+      "package": "analysis/gap24-signed-proportional-native-crossings",
+      "family": "Gap-24",
+      "kind": "signed fixed proportional native subfamily",
+      "scope": "At B=X^(2/5), the native w≡6 mod 5M and w′≡8 mod 7M row pairs, with h:h′=3:4 and full multiplier dyad, save X^(−1/6) against their own entrywise-absolute principal Gram sum. Four inverse-dot phases are separated before start integration, keeping actual endpoint-paired branches, both physical ends, original smoothing and either phase.",
+      "open": "No sum over other harmonics or row families, no full signed norm Gram or pointwise Boolean conclusion.",
+      "dependencies": [
+        {
+          "pr": 3661,
+          "head": "dfb83b9b3512e77bf84b1c21252cd0271922e328",
+          "path": "analysis/gap24-endpoint-paired-absolute-gram-crossings/README.md",
+          "role": "absolute crossing comparison and original endpoint stationary-phase framework"
+        }
+      ],
+      "evidence": {
+        "status": "locally executed, byte-identical published finite receipt",
+        "file": "replay.out",
+        "size": 185,
+        "sha256": "a6c4ec25cc506fcc48c66bfaac7545bede5ed12cda5106461104a1c4af28f2ad",
+        "command": "python3 -I -B replay.py | cmp - replay.out"
+      }
+    },
+    {
+      "pr": 3665,
+      "head": "9cf60a051188e4f2abd9511df1a614888743fa93",
+      "package": "analysis/jr3-isolated-11891-and-709-cylinder-repairs",
+      "family": "Pell",
+      "kind": "exact finite-panel replacement and cofinal even-slice restriction",
+      "scope": "Keep S₂={211,179}, S₁₀={107,1187,283}; enlarge S₆ from {97843} first by 23 and then by 107. For every actual full order k, old obstruction basis {423,709,1551,4717,11891}, intermediate {423,1551,2127,4717}, repaired {423,1551,4717,19143,99969}. Repairs the isolated 11891 cylinder and the specified 709 slices. Separate even cofinal slice 3·47·89·709|k with 9,11,53∤k forces original phases 56 and 21; after paying clocks, excludes marked labels 3,9,11.",
+      "open": "The even hypothesis belongs to the cofinal structural restriction, not the replacement basis. Unsaturated or higher mixed labels and arbitrary witnesses remain open.",
+      "dependencies": [
+        {
+          "pr": 3660,
+          "head": "6af7972aadd02dda25e8da1d866ec3ff02036e53",
+          "path": "analysis/jr3-full-return-order-obstruction-basis/PROOF.md",
+          "role": "prior finite order-box basis, actual scalar and p-adic arithmetic"
+        }
+      ],
+      "evidence": {
+        "status": "locally executed, byte-identical published finite receipt",
+        "file": "REPLAY.txt",
+        "size": 327,
+        "sha256": "a933235476e1a3f30c0155a906fac98be8f360f6088321b88af8c82c87bf2686",
+        "command": "python3 -I -B -O replay.py | cmp - REPLAY.txt",
+        "supplemental": {
+          "command": "python3 -I -B independent.py",
+          "status": "locally executed; direct compatibility of three native panels through 100,000 orders",
+          "stdout_sha256": "b1692da1df244ba5111e24e5bb1e557891a77ad13a75d6b698f64d90c3af2797"
+        }
+      }
+    },
+    {
+      "pr": 3666,
+      "head": "e72bb0c6e7125142293f25cd01272967736da28f",
+      "package": "analysis/lean-minimal-lcm-order-box-compiler",
+      "family": "Lean",
+      "kind": "Stand-alone finite exponent-box minimal lcm compiler and old scalar panel",
+      "scope": "Official Lean Std proves exact divisibility coverage, minimal choice-lcm provenance and pairwise incomparability. Native3660 checks the supplied scalar inputs: 48 oriented choices, 16 compatible rows, old five-divisor basis and a lost-depth cap mutation.",
+      "open": "The original phase and order derivations, nonzero p-adic trace bound and transfer to odd-depth residues remain external. The kernel does not certify #3665’s repaired panel.",
+      "dependencies": [
+        {
+          "pr": 3660,
+          "head": "6af7972aadd02dda25e8da1d866ec3ff02036e53",
+          "path": "analysis/jr3-full-return-order-obstruction-basis/PROOF.md",
+          "role": "prior finite order-box basis, actual scalar and p-adic arithmetic"
+        },
+        {
+          "pr": 3660,
+          "head": "6af7972aadd02dda25e8da1d866ec3ff02036e53",
+          "path": "analysis/jr3-full-return-order-obstruction-basis/replay.py",
+          "role": "published old scalar phase, periods and valuation reference replay"
+        }
+      ],
+      "evidence": {
+        "status": "root independently cold-built official Lean from immutable source; local audit checked source pins, package manifest, replay shell syntax and raw axiom log",
+        "local_cold": false,
+        "toolchain": "Lean 4.28.0 Std",
+        "file": "LEAN_OUTPUT.txt",
+        "axiom_rows": 14,
+        "total_rows": 15,
+        "sha256": "6f12270e2b85ccca82df3b0cee741117f9053303988d1f9eecb36a448bf9b8cb",
+        "command": "bash replay.sh"
+      }
+    },
+    {
+      "pr": 3668,
+      "head": "b7c73c97a045fca9f290465f77b87586de213f25",
+      "package": "analysis/gap24-growing-proportional-resonant-crossings",
+      "family": "Gap-24",
+      "kind": "signed growing nonresonant / resonant native subfamilies",
+      "scope": "At B=X^(2/5), primitive ratios a≈P=X^(1/20), 4/3≤b/a≤3/2, with disjoint specified selectors and actual proportional harmonics, save X^(−7/60) nonresonantly and X^(−1/15) resonantly relative to the same-class absolute comparisons. Exact inverse-dot resonance is 5|a and 7|b; the resonant case uses the positive archimedean gap. The construction works up to a small constant times √X/B.",
+      "open": "The single-multiplier estimate does not provide thin-strip transverse completion, a full signed or weighted norm Gram estimate, or a pointwise bound.",
+      "dependencies": [
+        {
+          "pr": 3664,
+          "head": "56141a06297afe5b83fae31b63227df837270f7e",
+          "path": "analysis/gap24-signed-proportional-native-crossings/README.md",
+          "role": "native proportional crossing and original paired endpoint control"
+        },
+        {
+          "pr": 3661,
+          "head": "dfb83b9b3512e77bf84b1c21252cd0271922e328",
+          "path": "analysis/gap24-endpoint-paired-absolute-gram-crossings/README.md",
+          "role": "absolute crossing comparison and original endpoint stationary-phase framework"
+        }
+      ],
+      "evidence": {
+        "status": "locally executed, byte-identical published finite receipt",
+        "file": "replay.out",
+        "size": 219,
+        "sha256": "bab4060427736ba67e5fe929016d1d9905375376288d0895d20807e3977c6978",
+        "command": "python3 -I -B replay.py | cmp - replay.out"
+      }
+    },
+    {
+      "pr": 3669,
+      "head": "589f10b3ec5a9a12073842cbbc2fb07d873a950b",
+      "package": "analysis/d13-reciprocal-primitive-norms",
+      "family": "D13",
+      "kind": "exact reciprocal fixed-energy gates and a native local obstruction",
+      "scope": "For literal ab=A, dt=S axes, the primitive reciprocal norm moduli are coprime and their product exceeds the signed energy corridor. The two congruences together are equivalent to exact fixed energy in the directed endpoint domain, with literal stock and orientation kept. On fixed receiver #2217 tag 3605247835, label G at τ=22597 on L>0>T, both −1 slope roots 12 and 17 mod 29 are excluded across direction families.",
+      "open": "The own-energy transfer at tag 2459397019 passes both Jacobi aggregates +1 but has local sign −1 at 29 and compensating quotient sign −1. It is not a fixed-U witness. A second own-energy control at 197 also fails the aggregate checks. No global D13 closure.",
+      "dependencies": [
+        {
+          "pr": 2217,
+          "head": "1d86172c73d27378b2fe492e37253ed31b9d05ba",
+          "path": "analysis/native-d13-five-row-boundary-956353/literal_five13.py",
+          "role": "literal five-row native receiver, pinned original stock and signed axes"
+        }
+      ],
+      "evidence": {
+        "status": "locally executed, byte-identical published finite receipt",
+        "file": "receipt.json",
+        "size": 2489,
+        "sha256": "40f658631b4b5440d4781ccf431317b8bec9ee2ef1564d17b2d9867b3f7b3a32",
+        "command": "python3 -I -B replay.py LITERAL_2217.py | cmp - receipt.json"
+      }
+    }
+  ],
+  "verification": {
+    "snapshot_and_baseline_files": 33,
+    "additional_pinned_files": 4,
+    "local_finite_replays": [
+      3664,
+      3665,
+      3668,
+      3669
+    ],
+    "local_supplemental": [
+      3665
+    ],
+    "root_cold_lean": [
+      3666
+    ],
+    "local_cold_lean": [],
+    "independent_controls": [
+      "actual order 1418 rescued by 23 and actual order 38286 blocked; fresh genuine Pell moduli",
+      "odd/even scalar tests isolate locked 211 phase qualification",
+      "all mod-35 inverse-dot residue classes and exact savings exponents",
+      "actual #2217 own-energy transfer: Jacobi cancellation at 29 and nonzero fixed-energy gate"
+    ]
+  }
+}
