@@ -1,0 +1,63 @@
+A303656 independent audit for #3688–#3693
+Baseline #3692 b0b302fdb685a10d71777f27085304f62ad9b4d1
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d
+Six GitHub draft heads read twice, open and unmerged. All 37 cutoff paths matched the API file counts.
+Readback checked 21 additional older files. Full Lean input check verified 106 manifest entries in ten directories.
+Cutoff, exact heads, baseline exclusion and all dependency joins verified. No GitHub writes and no later drafts read.
+
+Independent full Lean replay (fresh build; exit 0)
+  LEAN_BIN=lean bash replay.sh UNIFORM NESTED CLASSIFICATION MENU SPARSE NORM FRESHNESS CLOCK FAMILY NATIVE
+  Each positional name stands for the exact directory in SOURCE_PINS.txt.
+  Official Lean 4.28.0 Std, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, x86_64-unknown-linux-gnu, Release.
+  Standalone core was also run separately (exit 0).
+  The full cold build compared both stdout logs against their published bytes. The root cold run independently matched the same expected logs.
+  CORE_OUTPUT.txt    9 axiom rows SHA-256 347815bd66cdde555b50af53ff0e4001898827fdb225c257ba46e68072db9eea
+  NATIVE_OUTPUT.txt 15 axiom rows SHA-256 eab38edd63ae6d931ac3d3273ee91f11880e18be18015c675d5bdc55d4e8ba3b
+  The audited declarations reported only standard axioms, or none.
+
+Cold Lean core checkpoint output
+'PellOrderLcm.returns_lcm' depends on axioms: [propext, Quot.sound]
+'PellOrderLcm.exact_of_fundamental' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellOrderLcm.fundamental_lcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellOrderLcm.returns_lcmList' depends on axioms: [propext, Quot.sound]
+'PellOrderLcm.fundamental_native_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellOrderLcm.withLocals_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellOrderLcm.realize_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellOrderLcm.realize_with_native_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellOrderLcm.incompatible_local_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cold replay passed for exact order lcm and even-order realization.
+
+Cold Lean native checkpoint output
+'Native3676.exact_full_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Native3676.crt_certificate' does not depend on any axioms
+'Native3676.actual_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Native3676.two_root_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Native3676.excludes_two_addresses' depends on axioms: [propext]
+'Native3676.native_prime' depends on axioms: [propext, Quot.sound]
+'Native3676.actual_no_two_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Native3676.lower_clock_control' does not depend on any axioms
+'NativePhase3676.modPow_correct' depends on axioms: [propext, Quot.sound]
+'NativePhase3676.scalar_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePhase3676.quadratic_of_shift6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePhase3676.character_reads' depends on axioms: [propext, Quot.sound]
+'NativePhase3676.excludes_forced_53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePhase3676.excludes_forced_211' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePhase3676.native_shift2_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cold replay passed for the literal #3676 modulus, progression and forced phase obstruction.
+
+Independent arithmetic and immutable finite replay (exit 0)
+  python3 -I -B spotcheck.py --stage STAGE
+58 immutable source files matched SHA-256 and Git blob.
+3689 REPLAY.txt byte identical sha256=ddd0c3e5c59a1dfe8bcd11df19cbebea677b6aba7031ca6a964eed5cbce7b7cd
+3690 receipt.json byte identical sha256=971d8ba3382ff3a21f54e48800db94c9e7c58bc21bbb2045a37f0bd09e528e65
+3691 replay.out byte identical sha256=b1edde1107649726d90b95e27adce7a929beba8714d7b97cfee82e54e246bed5
+3693 REPLAY.txt byte identical sha256=e0ab89a38ab9b89bbe2dc04197b902106d9640392b9fdc46d3ea3af9214fff26
+Lean log bytes and both vendored source files checked; kernel replay uses pinned replay.sh.
+Native #3676: true root meets the 27/11 phase but fails 53; two real depth-one units match.
+LCM adverse: local orders 4 and 6 give 12, and the combined modulus rejects 6.
+Pell k=1429326908257530: depth-one units 92,1897042743,236; multiplying k by 23 rejects both new phases.
+Pell k=32874518889923190: depth-one units 92,21,236; multiplying k by 29 rejects both new phases.
+Pell panel intersections reproduced; at p=59 rational depth 2 splits into two odd native depths.
+D13 independent CRT address counts 32/144 and 64/144 live; unit trace 54 is a signed veto.
+D13 saturation adverse: raw 8 is only part of the complete 2^4 stock.
+Squarefree CRT adverse: dropping the constant mod-p phase or one inverse p at v changes the phase.
