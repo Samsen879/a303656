@@ -1,0 +1,18 @@
+# Frozen baseline
+21ca85cc4eb2058ea165ceedabeb60425532a54d  Samsen879/a303656 main
+
+# Dependency archives by SHA-256
+9d7b55a7a7b2b25346da8cac4b025a7f6ade2494e4552c3d668911fe8466642e  A303656LeanNestedSplit3557.zip
+2c658747a83af239fd46a7c21db658fbe16a8c173d82830c5f334494b9057d4f  A303656LeanSplitLabels3563.zip
+cd42bb123d6f38e1dcd640947bf062808920e073617b8c9f9feed87441248d4f  A303656LeanInertPrimeFreshness3557.zip
+2ba71d9f4c778cf7002cd891d3248c4a392ce73128f9ecdb5ace85f83fe51f3a  A303656LeanInertSquareDescent3532.zip
+7cf960958df1ba6c5a843eef7232a9fdabc035b2d827a67cbf310293f57e06f1  A303656LeanInertSquareDescent3532.zip:/InertSquareDescent.lean
+
+# Original native source pinned by the nested bundle
+7b27ea09525472b34802827d6dc410fe52550978788e0c25640c084f61461891  https://github.com/Samsen879/a303656/blob/54b1bdd24365654e7fa53b13f489f51fc65e0533/analysis/pell-split-fresh-52-754/PROOF.md
+
+# Public exact sources
+0068f858c69aa084b13c7b4e2dc87563ed259612  #3617 analysis/lean-common-split-lock-progression/
+f11183a12389ff8662b000f7310f55f533f279a4  #3599 analysis/lean-complete-split-label-classification/
+fe85cc7da047d5754922c836209a894b5d95aa86  #3612 analysis/lean-inert-prime-reflection-freshness/
+c0185726fa1a3a86807528d54c93e4b05550bd6e  #3534 analysis/lean-inert-square-descent-source-veto/InertSquareDescent.lean
