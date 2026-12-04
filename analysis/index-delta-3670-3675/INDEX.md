@@ -1,0 +1,27 @@
+# A303656 theorem-index delta · #3670–#3675
+
+Five research drafts and the [#3672](https://github.com/Samsen879/a303656/blob/ac7086059967829f15ab7c81d9b29961efdb3f6b/analysis/index-delta-3664-3669/INDEX.md) maintenance baseline at `ac7086059967829f15ab7c81d9b29961efdb3f6b`. All six heads were read twice as open, unmerged drafts against frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. [Exact heads](HEADS.tsv) · [Dependency graph](DELTA.json) · [Immutable readbacks](READBACK.tsv) · [Verification receipts](CHECKS.txt)
+
+## Gap-24 start averages
+
+- [#3670](https://github.com/Samsen879/a303656/blob/e0e457fb64a80d0d09527a3e2f945be66a941e5b/analysis/gap24-fifth-transverse-crossing-strip/README.md) proves a signed principal Gram bound \(O(H^2X^{-1/1200+\xi})\) for the stated separated prime-norm pairs at \(B=X^{2/5}\). It pays all integer transverse harmonics in the exact interior crossing strip \(m_*\in[X/2,3X/4]\) that lie below the actual cutoff. The finite controls check 293,223 harmonics and the adjacent floor cuts, plus eight literal phase/branch atoms.
+- [#3674](https://github.com/Samsen879/a303656/blob/638149e93333f1e5ab0dbf280a8c58400069f087/analysis/gap24-edge-and-full-fixed-angular-start-rms/README.md) extends the separated crossing block through both physical start edges and obtains **full normalized start RMS on the fixed angular geometric block** \(1/2\le c/q\le3/4\), \(B\le\sqrt Q\le2B\), with fixed start-independent masks at \(B=X^{2/5}\). For either original phase the bound is \(O(Ha_vX^{-1/120000+\xi})\), with RMS normalization \(3/(2X)\) inside the square root. Close/equal norms, noncrossing and noncritical dyads are included. Other angular blocks, pointwise bounds, and full spectral or Boolean conclusions remain open.
+
+The #3674 replay certifies exact one-sided crossings at \(X/3\) and \(X\), with the half-line stationary term at the edge and 16 literal phase/branch atoms. The independent arithmetic check moved the transverse harmonic one integer to either side of each edge, verified which crossing falls outside, and constructed 16 different original phase and signed branch atoms. [Independent check](spotcheck.py)
+
+## Pell trace pruning and Lean repair routes
+
+- [#3671](https://github.com/Samsen879/a303656/blob/78d3385c334352395aa145597a2cfb2c7afe6f95/analysis/jr3-even709-smooth-mark-phase-pruning/PROOF.md) works on the even 709 cofinal locked slice and keeps the literal phase \(j\equiv20514\pmod{31482}\). Its opposite-branch analysis prunes infinitely many raw-trace indices by the primary clock depths. Compatible smooth-mark primes number \(O(\sqrt X(1+\log X)^{3/2})\). The separate, complete mark-33 certificate rejects that label from the forced clock despite two genuine odd-depth controls at other indices. Prime sparsity gives no density assertion for the represented integers, the original Pell indices or the full return orders.
+- [#3673](https://github.com/Samsen879/a303656/blob/f961a1380db39660091579df7ec1c759eb478cf2/analysis/lean-improved-pell-panel-3665/README.md) formally transfers both improved **scalar** panels of #3665 and proves two exact lifted repair routes for a supplied positive full return period and the stated order cuts. It keeps the exclusion of the same prime in both roles, the scalar bases \(\{423,1551,2127,4717\}\) and \(\{423,1551,4717,19143,99969\}\), and exact original depth one at shifts 2, 6 and 10 for the two routes. Its isolated-11891 repair is conditional on the stated cuts. Least-order claims and the cofinal trace arguments remain external.
+
+Root independently cold-built #3673 with official Lean 4.28.0 Std from the ten immutable source directories. This audit checked their public manifests, the source pins and the exact receipts: seven scalar axiom rows, eight digit axiom rows and three numerical rows. Lean was unavailable locally.
+
+## D13 ordered norm-pair decoder
+
+[#3675](https://github.com/Samsen879/a303656/blob/244576b075ff85bd4927f758a24b7f79c171ea90/analysis/d13-reciprocal-joint-energy-decoder/PROOF.md) decodes a **supplied ordered reciprocal norm pair** on the original #2217 G sheet, phase 22597 at fixed receiver 3605247835. After exact 13-adic saturation, the common rational residue gives at most one clipped plus energy. Acceptance still requires directed endpoints, signed integral reconstruction, literal stock, recomputed ordered norms and both full typed congruences.
+
+The native swapped pair recovers the same candidate energy but fails both typed checks. The two own-energy transfers at 2459397019 and 2408154075 lie outside the clipped fixed-target interval. At the second transfer’s own receiver, the genuine pair decodes, while a false address at the actual 97-nonunit passes the projected product and fails the typed minus gate. The independent check reproduced the swapped and nonunit defects directly from the pinned source. The original inventory remains unclassified.
+
+## Carried priorities and frontier
+
+The every-real \((X,2X]\) frontier carries forward with denominator \(\lfloor2X\rfloor-\lfloor X\rfloor\). At the earlier #3540 onset \(\log_2X\ge71682264748427796\), the strict numerator is 224253923505229 at scale \(10^{18}\), under its existing inputs. The later #3457 B onset is \(\log_2X\ge(7/30)2^{77}\), with tighter numerator 224201500981391. The original #3599 Lean classification and historic #367, #356, #693 and #765–774 statuses carry forward. [#3672](https://github.com/Samsen879/a303656/blob/ac7086059967829f15ab7c81d9b29961efdb3f6b/analysis/index-delta-3664-3669/INDEX.md)

@@ -1,0 +1,306 @@
+{
+  "schema": "a303656/index-delta/1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "baseline": {
+    "pr": 3672,
+    "head": "ac7086059967829f15ab7c81d9b29961efdb3f6b",
+    "package": "analysis/index-delta-3664-3669",
+    "role": "maintenance baseline only"
+  },
+  "cutoff": {
+    "first": 3670,
+    "last": 3675,
+    "research": 5,
+    "heads": "all six double-read as open, unmerged drafts"
+  },
+  "unchanged_priorities": [
+    367,
+    356,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "flagship": {
+    "pr": 3599,
+    "head": "f11183a12389ff8662b000f7310f55f533f279a4",
+    "scope": "original strict s>32 Lean split-square label classification"
+  },
+  "effective_frontier": {
+    "status": "inherited unchanged through #3672",
+    "interval": "(X,2X]",
+    "denominator": "floor(2X)-floor(X)",
+    "scale": "1000000000000000000",
+    "points": [
+      {
+        "pr": 3540,
+        "head": "9a78e5f3399be5d05f06c37ad9ba36d08a96295c",
+        "onset_log2": "71682264748427796",
+        "cap_numerator": "224253923505229"
+      },
+      {
+        "pr": 3457,
+        "head": "337cbdaaecc50d16d571f14977f977f8d46f3803",
+        "onset_log2": "(7/30)*2^77",
+        "cap_numerator": "224201500981391"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "pr": 3670,
+      "head": "e0e457fb64a80d0d09527a3e2f945be66a941e5b",
+      "package": "analysis/gap24-fifth-transverse-crossing-strip",
+      "family": "Gap-24",
+      "kind": "signed interior transverse principal Gram bound",
+      "scope": "At B=X^(2/5), separated prime-norm pairs Q=2p,R=2p′ in the original angular block, longitudinal h≈F0, every integer transverse harmonic in the exact hard crossing strip m*∈[X/2,3X/4] within the original cutoff. Fifth-derivative differencing gives normalized signed principal Gram O(H²X^(−1/1200+ξ)), uniform in actual native inverse-dot twists, keeping endpoints, branches, original phases and smoothing.",
+      "open": "This is the interior principal block only. Neither crossing edges nor the other blocks are covered by this result alone.",
+      "dependencies": [
+        {
+          "pr": 3661,
+          "head": "dfb83b9b3512e77bf84b1c21252cd0271922e328",
+          "path": "analysis/gap24-endpoint-paired-absolute-gram-crossings/README.md",
+          "role": "absolute Gram comparison and separated prime-norm crossing setup"
+        },
+        {
+          "pr": 3653,
+          "head": "dec6fd498e7bef3fb41318271643febc726e7bdb",
+          "path": "analysis/gap24-exact-norm-two-coordinate-start-rms/README.md",
+          "role": "exact-norm geometry, endpoints, and original coefficient envelope"
+        }
+      ],
+      "evidence": {
+        "status": "locally executed, byte-identical published finite receipt",
+        "file": "replay.out",
+        "size": 191,
+        "sha256": "10a88b0b792eed8e73b42c105674f375b093d67ff625c7fc689818d539f67a96",
+        "command": "python3 -I -B replay.py | cmp - replay.out"
+      }
+    },
+    {
+      "pr": 3671,
+      "head": "78d3385c334352395aa145597a2cfb2c7afe6f95",
+      "package": "analysis/jr3-even709-smooth-mark-phase-pruning",
+      "family": "Pell",
+      "kind": "infinite support pruning and prime sparsity; finite mark exclusion",
+      "scope": "Actual even 709 cofinal locked slice of #3665 forces j≡20514 mod 31482. For compatible m=3^A11^B53^C>1, the exact primary clock on the opposite mark gives raw-trace no-reuse below the stated 3/53 depths, and at matching 3-depth A>0 a hit must come from m. The surviving compatible rational primes satisfy O(√X(1+log X)^(3/2)). Exact cyclotomic factors and the two real depth-one controls exclude marked order 33 from this clock.",
+      "open": "Prime sparsity is relative to rational primes, without a density conclusion in n, actual indices or full return orders. The marked-33 rejection is separate; higher mixed labels and repaired finite-panel basis remain unchanged.",
+      "dependencies": [
+        {
+          "pr": 3665,
+          "head": "9cf60a051188e4f2abd9511df1a614888743fa93",
+          "path": "analysis/jr3-isolated-11891-and-709-cylinder-repairs/PROOF.md",
+          "role": "repaired finite panel, original clock data and separate even cofinal slice"
+        }
+      ],
+      "evidence": {
+        "status": "locally executed, byte-identical published finite receipt",
+        "file": "REPLAY.txt",
+        "size": 205,
+        "sha256": "3773dc6861329bd2381e976f5302a2e2d15eaebebb1baf50f21a50fe27af2e0e",
+        "command": "python3 -I -B -O replay.py | cmp - REPLAY.txt"
+      }
+    },
+    {
+      "pr": 3673,
+      "head": "f961a1380db39660091579df7ec1c759eb478cf2",
+      "package": "analysis/lean-improved-pell-panel-3665",
+      "family": "Lean",
+      "kind": "formal improved scalar panel and exact two repair digit bridges",
+      "scope": "Official Lean Std checks the #3665 scalar compiler for added shift-6 prime 23 and for added 23/107, with 96→28 and 144→36 row counts, same-prime exclusion, and exact scalar obstruction bases {423,1551,2127,4717} and {423,1551,4717,19143,99969}. Given positive full return k and the route-specific cuts, forms a common positive CRT index and certifies literal depth one and two-square exclusion for all three hard labels. First route 3,4717∤k; second 27,47,4717∤k. Isolated 11891 is covered with its stated cuts.",
+      "open": "Actual digit transfer covers the two named repaired routes. Exact fundamental order, broader root completeness, cofinal/cyclotomic trace results and the original conjecture are external.",
+      "dependencies": [
+        {
+          "pr": 3665,
+          "head": "9cf60a051188e4f2abd9511df1a614888743fa93",
+          "path": "analysis/jr3-isolated-11891-and-709-cylinder-repairs/PROOF.md",
+          "role": "repaired finite panel, original clock data and separate even cofinal slice"
+        },
+        {
+          "pr": 3665,
+          "head": "9cf60a051188e4f2abd9511df1a614888743fa93",
+          "path": "analysis/jr3-isolated-11891-and-709-cylinder-repairs/replay.py",
+          "role": "declared native arithmetic source hash"
+        },
+        {
+          "pr": 3666,
+          "head": "e72bb0c6e7125142293f25cd01272967736da28f",
+          "path": "analysis/lean-minimal-lcm-order-box-compiler/SHA256SUMS",
+          "role": "minimal-lcm compiler and old scalar table",
+          "arg": "ORDERBOX"
+        },
+        {
+          "pr": 3646,
+          "head": "9143d0490c532cd59ec3b117e3fb4dc595344b7f",
+          "path": "analysis/lean-uniform-odd-depth-generalized-crt/SHA256SUMS",
+          "role": "signed generalized CRT",
+          "arg": "UNIFORM"
+        },
+        {
+          "pr": 3617,
+          "head": "0068f858c69aa084b13c7b4e2dc87563ed259612",
+          "path": "analysis/lean-common-split-lock-progression/SHA256SUMS",
+          "role": "verified binary Pell state evaluator",
+          "arg": "NESTED"
+        },
+        {
+          "pr": 3599,
+          "head": "f11183a12389ff8662b000f7310f55f533f279a4",
+          "path": "analysis/lean-complete-split-label-classification/SHA256SUMS",
+          "role": "split classification source stack",
+          "arg": "CLASSIFICATION"
+        },
+        {
+          "pr": 3631,
+          "head": "e982c73fd2b6795592c032ac56d265cb161f2b14",
+          "path": "analysis/lean-exact-original-finite-menu/SHA256SUMS",
+          "role": "original finite menu",
+          "arg": "MENU"
+        },
+        {
+          "pr": 3635,
+          "head": "9081fefb8c5184e35d81a613f2eb11518f6532e1",
+          "path": "analysis/lean-sparse-inert-rejection-certificates/SHA256SUMS",
+          "role": "label-keyed sparse rejection",
+          "arg": "SPARSE"
+        },
+        {
+          "pr": 3622,
+          "head": "c8d3c85d4701985c003dc958411d345ad4f88966",
+          "path": "analysis/lean-odd-inert-norm-exclusion/SHA256SUMS",
+          "role": "odd inert norm exclusion",
+          "arg": "NORM"
+        },
+        {
+          "pr": 3612,
+          "head": "fe85cc7da047d5754922c836209a894b5d95aa86",
+          "path": "analysis/lean-inert-prime-reflection-freshness/SHA256SUMS",
+          "role": "exact depth/lock supporting stack",
+          "arg": "FRESHNESS"
+        },
+        {
+          "pr": 3654,
+          "head": "9aca06e65f5ed86aedc0dd95250133bd81873514",
+          "path": "analysis/lean-native-1187-double-clock-period-transfer/SHA256SUMS",
+          "role": "fixed 1187 period and digit transfer",
+          "arg": "CLOCK"
+        },
+        {
+          "pr": 3663,
+          "head": "cd9f29f1788f537c10686d8ee3cb6eae20418c41",
+          "path": "analysis/lean-matrix-period-lift-3634-family/SHA256SUMS",
+          "role": "matrix and prime-power period lifting",
+          "arg": "FAMILY"
+        }
+      ],
+      "evidence": {
+        "status": "root independently cold-built official Lean from all ten immutable public source directories; local audit checked contents, dependency manifests and logs",
+        "local_cold": false,
+        "toolchain": "Lean 4.28.0 Std",
+        "logs": [
+          {
+            "file": "SCALAR_OUTPUT.txt",
+            "axiom_rows": 7,
+            "numeric_rows": 3,
+            "sha256": "371f9d24047094d3a5257c3e2dd739deef98162b57e04803bae3d7924e547841"
+          },
+          {
+            "file": "DIGITS_OUTPUT.txt",
+            "axiom_rows": 8,
+            "numeric_rows": 0,
+            "sha256": "34f8abd6829e009b17283f19fcbf6a8658d3581a1658168c5f0603a3de5a0a2b"
+          }
+        ],
+        "command": "bash replay.sh ORDERBOX UNIFORM NESTED CLASSIFICATION MENU SPARSE NORM FRESHNESS CLOCK FAMILY",
+        "scalar_command": "bash replay.sh --scalar ORDERBOX"
+      }
+    },
+    {
+      "pr": 3674,
+      "head": "638149e93333f1e5ab0dbf280a8c58400069f087",
+      "package": "analysis/gap24-edge-and-full-fixed-angular-start-rms",
+      "family": "Gap-24",
+      "kind": "full normalized start RMS on one fixed angular geometric block",
+      "scope": "At B=X^(2/5) extends the separated prime-norm Gram estimate through both edges (formal m*∈[X/4,5X/4]). After close/equal norms, noncrossing and noncritical dyads, obtains (3/(2X)∫_[X/3,X]|Gα|²)^(1/2) ≪ Ha_v X^(−1/120000+ξ) on the fixed original fixed-13 geometric block 1/2≤c/q≤3/4, B≤√Q≤2B with start-independent masks. Both original phases, branches and physical endpoints are retained. Actual one-sided crossings occur at X/3 and X; each uses a half-line stationary term.",
+      "open": "The full result here refers to the stated angular block in normalized start RMS, without a pointwise, all-angle, spectral, or Boolean conclusion. No cancellation between distinct Brun supports or distinct gcd fibres is claimed.",
+      "dependencies": [
+        {
+          "pr": 3653,
+          "head": "dec6fd498e7bef3fb41318271643febc726e7bdb",
+          "path": "analysis/gap24-exact-norm-two-coordinate-start-rms/README.md",
+          "role": "exact-norm geometry, endpoints, and original coefficient envelope"
+        },
+        {
+          "pr": 3670,
+          "head": "e0e457fb64a80d0d09527a3e2f945be66a941e5b",
+          "path": "analysis/gap24-fifth-transverse-crossing-strip/README.md",
+          "role": "interior fifth-derivative signed crossing block"
+        }
+      ],
+      "evidence": {
+        "status": "locally executed, byte-identical published finite receipt",
+        "file": "replay.out",
+        "size": 286,
+        "sha256": "3a28c4931f2f77e13d8f050a5131b1d3e683c9ca581b5ee6cb685c3f7e658de6",
+        "command": "python3 -I -B replay.py | cmp - replay.out"
+      }
+    },
+    {
+      "pr": 3675,
+      "head": "244576b075ff85bd4927f758a24b7f79c171ea90",
+      "package": "analysis/d13-reciprocal-joint-energy-decoder",
+      "family": "D13",
+      "kind": "ordered reciprocal norm-pair decoder at the fixed receiver",
+      "scope": "On original #2217 L>0>T G sheet (tag 3605247835, τ=22597), verify v13(m₊)=1 and m₋ unit at 13 for genuine data. The exact typed pair gives Q=(m₊/13)m₋ and H≡KS²/D+169D/K mod Q, Q wider than the signed energy interval. The unique candidate decodes signed integer axes only after exact roots, scales, clipped endpoints, literal stock, ordered norms and both untouched full congruences pass.",
+      "open": "A swapped ordered pair gives the same product and energy but both typed checks fail. Distinct own energies 2459397019 and 2408154075 miss the fixed-target interval. At the latter own receiver positive reconstruction succeeds and a 97-nonunit address passes the projected product but fails the typed minus gate. The inventory of direction or norm pairs is not classified.",
+      "dependencies": [
+        {
+          "pr": 2217,
+          "head": "1d86172c73d27378b2fe492e37253ed31b9d05ba",
+          "path": "analysis/native-d13-five-row-boundary-956353/literal_five13.py",
+          "role": "literal #2217 G axes and receiver, immutable exact replay input"
+        },
+        {
+          "pr": 3669,
+          "head": "589f10b3ec5a9a12073842cbbc2fb07d873a950b",
+          "path": "analysis/d13-reciprocal-primitive-norms/PROOF.md",
+          "role": "preceding proof of exact reciprocal gates, coprimality, and the clipped energy bound"
+        }
+      ],
+      "evidence": {
+        "status": "locally executed, byte-identical published finite receipt",
+        "file": "receipt.json",
+        "size": 3183,
+        "sha256": "252da09e0d3d7fa2b2a8c9d51c4af99ce3724a0ee32d5785179e18d9c2600fb9",
+        "command": "python3 -I -B replay.py LITERAL_2217.py | cmp - receipt.json"
+      }
+    }
+  ],
+  "verification": {
+    "snapshot_and_baseline_files": 35,
+    "additional_pinned_files": 16,
+    "local_finite_replays": [
+      3670,
+      3671,
+      3674,
+      3675
+    ],
+    "root_cold_lean": [
+      3673
+    ],
+    "local_cold_lean": [],
+    "independent_controls": [
+      "one-step transverse integer perturbation on each exact #3674 physical edge and 16 alternative original phase/branch atoms",
+      "recomputed trace factor identity and missing split 9-clock for mark 33",
+      "native #2217 swapped typed norms share H but fail gates; alternate 97-nonunit false address passes projected product"
+    ]
+  }
+}
