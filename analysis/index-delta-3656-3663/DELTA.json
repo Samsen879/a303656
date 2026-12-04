@@ -1,0 +1,368 @@
+{
+  "schema": "a303656/index-delta/1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "baseline": {
+    "pr": 3659,
+    "head": "4431946d6d99ca458c5a188386c069dd5b9acec6",
+    "package": "analysis/index-delta-3641-3655",
+    "role": "maintenance baseline only"
+  },
+  "cutoff": {
+    "first": 3656,
+    "last": 3663,
+    "research": 7,
+    "heads": "all eight double-read and open, unmerged drafts"
+  },
+  "unchanged_priorities": [
+    367,
+    356,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "flagship": {
+    "pr": 3599,
+    "head": "f11183a12389ff8662b000f7310f55f533f279a4",
+    "scope": "original strict s>32 Lean split-square label classification"
+  },
+  "effective_frontier": {
+    "status": "inherited unchanged through #3659",
+    "interval": "(X,2X]",
+    "denominator": "floor(2X)-floor(X)",
+    "scale": "1000000000000000000",
+    "points": [
+      {
+        "pr": 3540,
+        "head": "9a78e5f3399be5d05f06c37ad9ba36d08a96295c",
+        "onset_log2": "71682264748427796",
+        "cap_numerator": "224253923505229"
+      },
+      {
+        "pr": 3457,
+        "head": "337cbdaaecc50d16d571f14977f977f8d46f3803",
+        "onset_log2": "(7/30)*2^77",
+        "cap_numerator": "224201500981391"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "pr": 3656,
+      "head": "bb589845af370f660a8a8860d521b2547c59aab9",
+      "package": "analysis/gap24-centred-short-start-gram-rms",
+      "family": "Gap-24",
+      "kind": "signed short-start RMS upper bound",
+      "scope": "Original fixed-13 angular block with literal endpoints and original smoothing in both phases. At B=X^(39/100), full normalized RMS saves for U≥X^(67/75+η), and on any I⊂[X/3,X] of length U≥X^(9/10) it saves X^(-1/300+ξ) relative to Ha_v. At B=X^(2/5) the guard alone saves on U≥X^(11/12+η); the stated principal budget saturates.",
+      "open": "Chebyshev is Lebesgue measure of exceptional real starts, not a bound at each start. No spectral or Boolean claim.",
+      "dependencies": [
+        {
+          "pr": 3653,
+          "head": "dec6fd498e7bef3fb41318271643febc726e7bdb",
+          "path": "analysis/gap24-exact-norm-two-coordinate-start-rms/README.md",
+          "role": "original exact norm and full composite sheet principal decomposition"
+        }
+      ],
+      "evidence": {
+        "status": "locally executed; byte-identical published finite receipt",
+        "file": "replay.out",
+        "size": 174,
+        "sha256": "14e4a42d9e3551d18d292d8ed6cfc942a00f729a8bfb6b44bf5a368587221635",
+        "command": "python3 -I -B replay.py | cmp - replay.out"
+      }
+    },
+    {
+      "pr": 3657,
+      "head": "39d3388fb800e8a3bcbd1aa7c50fdf7348cd9b69",
+      "package": "analysis/d13-clipped-oriented-ratio-divisor",
+      "family": "D13",
+      "kind": "exact signed clipping and reduced ratio scale",
+      "scope": "For exact proposed reduced direction t/b=u/v the shared scale gcd(b,t)=3^j. Directed integer endpoint divisions on the native negative-L sheet leave at most one scale; the ternary subgroup halves the earlier mod-169 ratio classes at the fixed reduced-denominator residues. Both #2339 anchors reconstruct (tags 1694572635 and 337744603), with phases 3124 and 1431 and scale exponents 3124 and 0.",
+      "open": "Locally admissible own-energy stock alternatives at 1415830363 and 1213578331 fail the exact fixed-target direction subgroup for either sign, even allowing phase and minus-axis changes. No existence across unspecified directions.",
+      "dependencies": [
+        {
+          "pr": 2339,
+          "head": "541339a9b57c213cdcf2bb21b1c9ccc3a9db7b24",
+          "path": "analysis/r5-p6-original-d13-seven-two-middle-witnesses/axes.json",
+          "role": "two literal signed receiver axes"
+        },
+        {
+          "pr": null,
+          "head": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "role": "pinned original phase and stock interface"
+        },
+        {
+          "pr": null,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/compact_stock.txt",
+          "role": "literal compact plus stock"
+        },
+        {
+          "pr": 3633,
+          "head": "a9431974d3505bf81a8e2d9e889744dc542e5fa8",
+          "path": "analysis/d13-return-plus-stock-provenance/replay.py",
+          "role": "native signed cuts and return-plus reconstruction"
+        },
+        {
+          "pr": 3652,
+          "head": "03bcb24d525ee11cb17a0aac6b3506000376a9ba",
+          "path": "analysis/d13-exact-oriented-13-ratio-image/replay.py",
+          "role": "oriented 13-adic ratio and signed prefix predecessor"
+        }
+      ],
+      "evidence": {
+        "status": "locally executed; byte-identical published finite receipt",
+        "file": "receipt.json",
+        "size": 2185,
+        "sha256": "43df7843ac57e92f249fc03e539d0021c896a9947d30b5080335f8e5c5a77b67",
+        "command": "python3 -I -B replay.py AXES PHASE STOCK RETURN_REPLAY ORIENTED_REPLAY | cmp - receipt.json"
+      }
+    },
+    {
+      "pr": 3658,
+      "head": "2d67e0eb913d09f9d39f49289274d86d1a32c473",
+      "package": "analysis/jr3-selectable-witness-exact-compatibility",
+      "family": "Pell",
+      "kind": "selectable exact signed witness graph",
+      "scope": "Fix oriented actual prime options and the full return clock. The deepest selected carrier fixes frozen digits, and remaining odd depth digits combine by CRT. For M_a=2^a lcm(y_11,y_23), the specified 211/179, 97843, 107/1187 panel fails on all actual orders although each candidate works alone. Admitting 283 permits the common 211/97843/283 route.",
+      "open": "Rejection is conditional on this finite panel. General witness existence outside the selected options remains open.",
+      "dependencies": [
+        {
+          "pr": 3655,
+          "head": "c735023e07e42905c288d8f2672ba211365a1b9d",
+          "path": "analysis/jr3-signed-orientation-graph/PROOF.md",
+          "role": "native signed orientation graph and frozen-digit lift"
+        }
+      ],
+      "evidence": {
+        "status": "locally executed; byte-identical published finite receipt",
+        "file": "REPLAY.txt",
+        "size": 152,
+        "sha256": "a8a76fe8dec2c519d6b49dd85c3c74010072b544d8a11ef0ee1a1afa84a3be8b",
+        "command": "python3 -I -B -O replay.py | cmp - REPLAY.txt"
+      }
+    },
+    {
+      "pr": 3660,
+      "head": "6af7972aadd02dda25e8da1d866ec3ff02036e53",
+      "package": "analysis/jr3-full-return-order-obstruction-basis",
+      "family": "Pell",
+      "kind": "exact finite-menu return-order obstruction basis",
+      "scope": "For every actual k=ord_M(T), the panel S2={211,179}, S6={97843}, S10={107,1187,283} is incompatible iff k is a multiple of at least one of 423, 709, 1551, 4717, 11891. General compiler caps prime-power exponents by scalar and odd-depth tests including a nonzero trace-integer terminal depth; then minimizes lcms. Native controls realize all five minimal failures and all three viable routes.",
+      "open": "The finite check over 25,000 orders tests the compiler rather than proving the unbounded-order theorem. Other witnesses, other menu rows and general nonrepresentation are outside the classification.",
+      "dependencies": [
+        {
+          "pr": 3658,
+          "head": "2d67e0eb913d09f9d39f49289274d86d1a32c473",
+          "path": "analysis/jr3-selectable-witness-exact-compatibility/PROOF.md",
+          "role": "selectable orientation/lift proof; exact pinned target for the cited pull request"
+        }
+      ],
+      "evidence": {
+        "status": "locally executed; byte-identical published finite receipt",
+        "file": "REPLAY.txt",
+        "size": 378,
+        "sha256": "26ef2bdf38141c07765b0d7c31a3aa5fe731e2256f58e26b7ed2c20c36eef57b",
+        "command": "python3 -I -B -O replay.py | cmp - REPLAY.txt",
+        "supplemental": {
+          "command": "python3 -I -B independent.py",
+          "status": "locally executed; 25,000 direct compatibility controls",
+          "stdout_sha256": "df253b7f10ce54234bf7d22dd5f89a731c51aecfb19c9f5f81b77ad998f996fc"
+        }
+      }
+    },
+    {
+      "pr": 3661,
+      "head": "dfb83b9b3512e77bf84b1c21252cd0271922e328",
+      "package": "analysis/gap24-endpoint-paired-absolute-gram-crossings",
+      "family": "Gap-24",
+      "kind": "entrywise-absolute principal Gram lower barrier",
+      "scope": "At B=X^(2/5), original full start interval [X/3,X] and either phase, the entrywise-absolute normalized principal Gram sum is ≫H²/(log X)² before outer sieve weights. The d=1 prime-norm subfamily pairs both literal endpoints, signs and branches and retains original four-disk averaging. Finite replay checks physical phase matrices and fixed-13 seed congruences separately; its literal h exceed the finite Vaaler cutoff.",
+      "open": "No lower bound for the signed Gram sum or signed Brun statistic, no individual-start bound, no bound for the conjecture. This describes the stated absolute comparison only.",
+      "dependencies": [
+        {
+          "pr": 3653,
+          "head": "dec6fd498e7bef3fb41318271643febc726e7bdb",
+          "path": "analysis/gap24-exact-norm-two-coordinate-start-rms/README.md",
+          "role": "original exact norm and full composite sheet principal decomposition"
+        },
+        {
+          "pr": 3656,
+          "head": "bb589845af370f660a8a8860d521b2547c59aab9",
+          "path": "analysis/gap24-centred-short-start-gram-rms/README.md",
+          "role": "earlier signed short-start upper budget and its separate saturation comparison"
+        }
+      ],
+      "evidence": {
+        "status": "locally executed; byte-identical published finite receipt",
+        "file": "replay.out",
+        "size": 158,
+        "sha256": "faef7855e272a2bc6066ec5de9b2cf9813ce35861b1085a835c87eb72b6316f4",
+        "command": "python3 -I -B replay.py | cmp - replay.out"
+      }
+    },
+    {
+      "pr": 3662,
+      "head": "cc05b189d3a01f9a28aa851d9f35cd1c0ea71cea",
+      "package": "analysis/d13-unfrozen-ternary-direction",
+      "family": "D13",
+      "kind": "unfrozen middle-plus ternary-direction uniqueness",
+      "scope": "For fixed U on the original signed middle-plus sheet L<0<T and 0<τ<22610, 1<t/b<3. Each multiplicative 3-power direction family has at most one candidate ratio; the literal 3-adic valuation, native head, directed cuts and actual products then recover at most one original integral phase and scale. Both #2339 anchors replay.",
+      "open": "Distinct 3-free families remain open. The literal own-energy tag 3392730843 has two internal real fixed-target clipped-energy roots, but none at the valid integral scale. Its own energy does not certify fixed-U existence.",
+      "dependencies": [
+        {
+          "pr": 2339,
+          "head": "541339a9b57c213cdcf2bb21b1c9ccc3a9db7b24",
+          "path": "analysis/r5-p6-original-d13-seven-two-middle-witnesses/axes.json",
+          "role": "two literal signed receiver axes"
+        },
+        {
+          "pr": null,
+          "head": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "role": "pinned original phase and stock interface"
+        },
+        {
+          "pr": null,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/compact_stock.txt",
+          "role": "literal compact plus stock"
+        },
+        {
+          "pr": 3633,
+          "head": "a9431974d3505bf81a8e2d9e889744dc542e5fa8",
+          "path": "analysis/d13-return-plus-stock-provenance/replay.py",
+          "role": "native signed cuts and return-plus reconstruction"
+        },
+        {
+          "pr": 3657,
+          "head": "39d3388fb800e8a3bcbd1aa7c50fdf7348cd9b69",
+          "path": "analysis/d13-clipped-oriented-ratio-divisor/replay.py",
+          "role": "same two native signed receiver chains and exact clipped-direction input"
+        }
+      ],
+      "evidence": {
+        "status": "locally executed; byte-identical published finite receipt",
+        "file": "receipt.json",
+        "size": 2334,
+        "sha256": "0c2fa890f607486a6b182502cc20721f9601987cbacfb3b937fece5629585c8b",
+        "command": "python3 -I -B replay.py AXES PHASE STOCK RETURN_REPLAY CLIPPED_REPLAY | cmp - receipt.json"
+      }
+    },
+    {
+      "pr": 3663,
+      "head": "cd9f29f1788f537c10686d8ee3cb6eae20418c41",
+      "package": "analysis/lean-matrix-period-lift-3634-family",
+      "family": "Lean",
+      "kind": "formal full native exponent family via certified periods",
+      "scope": "Official Lean Std proves a reusable entrywise 2×2 integer matrix prime-power period lift at positive starting depth (the algebraic lift does not require prime p). For every a≥0,b,c≥2 and M=2^a29^b47^c, certifies K=2^max(4,a−2)·3·5·29^(b−1)·47^(c−1) as a full matrix period, then one common positive progression with six original clock constraints and depth-one original shifts 2,6,10 at 211,97843,1187, excluding two-square representations there.",
+      "open": "Lean verifies that K is a period, without certifying minimality. Exact fundamental order belongs to the earlier analytic #3634 proof. Other original labels and the conjecture are still open.",
+      "dependencies": [
+        {
+          "pr": 3634,
+          "head": "99123f10574c2167e3d94fd974827c0db3ff23b1",
+          "path": "analysis/jr3-unpaid99-native-witness/PROOF.md",
+          "role": "native arithmetic all-exponent family, source also proving exact order"
+        },
+        {
+          "pr": 3646,
+          "head": "9143d0490c532cd59ec3b117e3fb4dc595344b7f",
+          "path": "analysis/lean-uniform-odd-depth-generalized-crt/SHA256SUMS",
+          "role": "signed generalized CRT and lock join",
+          "arg": "UNIFORM"
+        },
+        {
+          "pr": 3617,
+          "head": "0068f858c69aa084b13c7b4e2dc87563ed259612",
+          "path": "analysis/lean-common-split-lock-progression/SHA256SUMS",
+          "role": "verified binary Pell evaluator",
+          "arg": "NESTED"
+        },
+        {
+          "pr": 3599,
+          "head": "f11183a12389ff8662b000f7310f55f533f279a4",
+          "path": "analysis/lean-complete-split-label-classification/SHA256SUMS",
+          "role": "strict split-label classification stack",
+          "arg": "CLASSIFICATION"
+        },
+        {
+          "pr": 3631,
+          "head": "e982c73fd2b6795592c032ac56d265cb161f2b14",
+          "path": "analysis/lean-exact-original-finite-menu/SHA256SUMS",
+          "role": "original finite menu",
+          "arg": "MENU"
+        },
+        {
+          "pr": 3635,
+          "head": "9081fefb8c5184e35d81a613f2eb11518f6532e1",
+          "path": "analysis/lean-sparse-inert-rejection-certificates/SHA256SUMS",
+          "role": "label-keyed sparse rejection",
+          "arg": "SPARSE"
+        },
+        {
+          "pr": 3622,
+          "head": "c8d3c85d4701985c003dc958411d345ad4f88966",
+          "path": "analysis/lean-odd-inert-norm-exclusion/SHA256SUMS",
+          "role": "odd inert norm exclusion",
+          "arg": "NORM"
+        },
+        {
+          "pr": 3612,
+          "head": "fe85cc7da047d5754922c836209a894b5d95aa86",
+          "path": "analysis/lean-inert-prime-reflection-freshness/SHA256SUMS",
+          "role": "lock/freshness dependency stack",
+          "arg": "FRESHNESS"
+        },
+        {
+          "pr": 3654,
+          "head": "9aca06e65f5ed86aedc0dd95250133bd81873514",
+          "path": "analysis/lean-native-1187-double-clock-period-transfer/SHA256SUMS",
+          "role": "fixed base progression and marked 1187 clock controls",
+          "arg": "CLOCK"
+        }
+      ],
+      "evidence": {
+        "status": "root independently cold-compiled official Lean from eight exact public source directories; this audit checked primary source, selected dependency bytes, eight source manifest readbacks and the declaration log",
+        "local_cold": false,
+        "toolchain": "Lean 4.28.0 Std",
+        "file": "LEAN_OUTPUT.txt",
+        "rows": 25,
+        "sha256": "7c6522582ade643683b0dc14f6c2f2587aae12b0245b36c23574ae436cfc4a6a",
+        "command": "bash replay.sh UNIFORM NESTED CLASSIFICATION MENU SPARSE NORM FRESHNESS CLOCK"
+      }
+    }
+  ],
+  "verification": {
+    "snapshot_and_baseline_files": 44,
+    "additional_pinned_files": 22,
+    "local_finite_replays": [
+      3656,
+      3657,
+      3658,
+      3660,
+      3661,
+      3662
+    ],
+    "local_supplemental": [
+      3660
+    ],
+    "root_cold_lean": [
+      3663
+    ],
+    "local_cold_lean": [],
+    "independent_controls": [
+      "native orders 94 and 18 separately feasible, joined exact order 846 fails the panel",
+      "absolute Gram exponent and separate finite physical/seed residue and cutoff checks",
+      "signed short-start RMS exact threshold and worked margin"
+    ]
+  }
+}
