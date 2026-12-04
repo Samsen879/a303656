@@ -1,0 +1,35 @@
+pr	head	base	state	draft	merged	package_path	title
+3556	e4bdc30dcc87a5cbc37433032a81eb45eb9f6719	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/index-delta-3552-3555	Audit index: pin four final Pell and Gap-24 outcomes
+3557	54b1bdd24365654e7fa53b13f489f51fc65e0533	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/pell-split-fresh-52-754	Pell orbit: fresh odd valuations for split shifts 52 and 754
+3558	c3bef98c92001be945ee1c1ab7df1cb5714771d7	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/pell-split-label-parametrization	Split Pell shifts: three-seed parametrization and qualitative label finiteness
+3559	daa1ac524b6d45545eb3ee2b945322316003e7c7	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/pell-split-label-exponent-gates	Split Pell labels: unbounded exponent gates and the odd-a slice for b=2
+3560	58e6718cf266d75118f9d5afcbb27f0774f75fa9	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/pell-split-label-small-slices	Split Pell labels: exact classification for b≤2 or a≤7
+3561	41e92f87753f128104eb7f2ca115d0dc9edd5a41	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/pell-split-label-b7154	Split Pell labels: complete b≤7154 slice via a squarefree parity invariant
+3562	695148696c7979194a4d412b77b62f7e244604c7	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/pell-split-label-odd-b-closure	Split Pell labels: exclude all odd b with two complete modular cycles
+3563	4aa5f66b167ed03eefc2000f4f4ecaa66a6d4e60	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/pell-split-label-full-classification	Split Pell labels: complete classification by synchronized residue refinement
+3564	67d831f09d15a83376a3026936f91f243d9afcba	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/jr6-high-order-hall-panel	Six Pell shifts: a high-order matching panel with 128-prime guarantee
+3565	738eaab32a0f9b1fd0c5a126ce45bed7855bacac	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/jr6-mixed-prime-order-panel	Six Pell shifts: mixed high/low witnesses cover all 2048-bit moduli
+3566	4d8f245afbd330944e7dad853af2d33b2a3a1d3c	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/jr6-native-factor-budget	Six Pell shifts: native prime-factor costs improve the modulus guarantee
+3567	acf47bcd0b766f8e5f88ac2d4206cb37f1ff5c58	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/gap24-positive-dyad-low-pool	Gap-24: pay low-pool words with seven top-dyad positive primes
+3568	92792fac6096d311fcee5e193dfdf754a65a33f8	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/lean-synchronized-residue-refinement	Lean: synchronized residue refinement and one original high-chart exclusion
+3569	d60451eee997c05a936afb636c46af5f9a0eefb5	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/jr6-native-lcm-return-tower	JR6: native LCM return tower defeats fixed Hall clocks
+3570	10735c66c4be74b6ab104a4b3ae01f8bc9554864	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/d13-zero-gaussian-descent	D13: unique Gaussian gcd lift in two original zero-phase slots
+3571	f9f80df7234c9122941e0559dec9f89f74f219b4	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/gap24-one-to-six-positive-dyad	Gap-24: fixed-discriminant divisor estimate for two low-pool families
+3572	d8919c48fe7272170d38d7ce349cd41079892cd0	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/jr6-shift2-first-band-gate	JR6: exact shift-2 witness gate on the native tower
+3573	92b8b693021d26ce8ad87e3abc1a04eeff895d2f	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/lean-even-chart-refinement	Lean: reusable chart adapter and even Pell chart exclusion
+3574	7b6ad707785950808da40884390fe332a2469dba	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/lean-four-chart-cores	Lean: check all four Pell high-exponent chart cores
+3575	46fe9c0f5dc3fc0f3b8d080fa1fc70b190b098c6	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/jr6-shift6-first-band-synchronization	JR6: shift-6 exact phase gate and first-band synchronization
+3576	f164e9795d168a7b366285eb5cf6cb9fa4ebc5da	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/gap24-zero-top-signed-group	Gap-24: one-sided signed regrouping with no top positives
+3577	a296087f64ff52ee92965d4d769453b6de6835f3	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/jr6-shift10-first-band-triple	JR6: shift-10 first-band gate and exact triple selection
+3578	1cd7a9009de85dfbfc590eb3a5f92eed81cc1483	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/d13-zero-gaussian-transfer	D13: factorization-free Gaussian transfer for two zero-phase slots
+3579	f4117550d9d5a59b1fb8adcbf1d503379b9d35b9	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/gap24-exterior-positive-constant-pair	Gap-24: group the constant branch with one exterior top positive
+3580	fe95d3b5dad425302201a5ca4b64ec66f71d1d82	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/lean-original-high-exponent-bridge	Lean: original square condition excludes the high-exponent split-label region
+3581	722010c3158b218915c55775de75bd063615cd4a	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/jr6-nonsplit-second-band-gate	JR6: exact nonsplit second-band gate and cross-band synchronization
+3582	1ad693ef52d96f811d6c7622bcbe6856a0d6eead	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/gap24-quadratic-top-box	Gap-24: quadratic top-box positivity off square incidences
+3583	3ddfad19ec6c50a94a2f06ef69a124dc0c5121e2	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/d13-dual-norm-stock-quotient	D13: dual-norm stock quotient and native zero-phase interval exclusions
+3584	3819913e53a9c52816dd8b9edb83c6ab0826e255	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/lean-certified-low-exponent-slices	Lean: classify b≤1 and verify other Pell low-exponent slices
+3585	2571fbc3b83be395bb1ad7b42331b9232271b44e	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/jr6-split-second-band-compatibility	JR6: split second-band classification and shared-digit compatibility
+3586	3e8cdbc6146daedd441bff37cf37f7c396c2498f	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/gap24-full-top-box	Gap-24: exact all-degree top-box regrouping and sharp sign change
+3587	aba3d91214eea9b40bcf23bf2ee2d290532e1da9	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/d13-inverse-quotient-owners	D13: inverse stock-owner readback and factorization-free counting bound
+3588	7f315ff77cd07d3244c3623d643d01e0e8b4b27f	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/jr3-fresh-odd-support-artin	JR3: fresh odd support and a conditional route to inert witnesses
+3589	f7e3b2bbf3121ca112e237754dd2ea18519e0739	21ca85cc4eb2058ea165ceedabeb60425532a54d	open	true	false	analysis/lean-unconditional-b2-closure	Lean: unconditional classification of the b=2 split-label slice
