@@ -1,0 +1,760 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "cutoff": {
+    "first_pr": 3600,
+    "last_pr": 3612,
+    "later_drafts_included": false,
+    "day": "2026-12-04"
+  },
+  "baseline": {
+    "pr": 3602,
+    "head": "eb0325328e159878d584873222248612ebcfabb2",
+    "path": "analysis/index-delta-3590-3599/INDEX.md",
+    "sha256": "c63ffd3d289c0d32401913a385db85c06ff4900aa262466c7d3563c1c7b36c2c",
+    "prior_graph_sha256": "9f89a04b22125659fbc654c387481395278a64d1b6ad27c35fa0e9ae8ebdf674"
+  },
+  "flagship": {
+    "pr": 3599,
+    "head": "f11183a12389ff8662b000f7310f55f533f279a4",
+    "path": "analysis/lean-complete-split-label-classification/SplitLabels3563.lean",
+    "git_blob": "3a2671410d8aa0c943e915f5233703ad6c5ebea8",
+    "sha256": "5b433df6868be662ce5579d5847a456b74d78d2db3b7904c23effa9eff071def",
+    "scope": "Complete original split-label square classification over signed roots with strict s>32; roots and values unchanged."
+  },
+  "priorities": {
+    "unchanged": true,
+    "prs": [
+      367,
+      356,
+      693,
+      765,
+      766,
+      767,
+      768,
+      769,
+      770,
+      771,
+      772,
+      773,
+      774
+    ],
+    "from": 3602
+  },
+  "entries": [
+    {
+      "pr": 3600,
+      "head": "f00a5175a4b2ad3d7aa1f8d61f82e185c7fcefea",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open unmerged draft",
+      "family": "Pell hard shifts",
+      "title": "JR6: two normalized norm tests do not seed the shift-6 inert witness",
+      "proof": "analysis/jr6-shift6-norm-obstruction/PROOF.md",
+      "scope": "Original shift 6 has dyadic depth 2 and even inert parity. Two normalized native cyclic norm tests are equivalent to the ordinary two-square gate; neither test furnishes an initial inert witness. Six old witnesses are silent at full returns for the stated six-prime modulus family. The rational-function obstruction is about fixed phase/step, not integer specializations.",
+      "limits": "#3609 answers the family-specific existence question left open in this proof. The equivalences and negative controls remain in force.",
+      "recipe": "python3 -I -B -O replay.py | cmp - REPLAY.txt",
+      "dependencies": [
+        {
+          "pr": 3544,
+          "head": "be1f46a91f2638798c0e97daebaa39e7cb7453cb",
+          "path": "analysis/jr4-native-joint-235-smooth-returns/PROOF.md",
+          "git_blob": "c94a8d60abe2f2cf0aa488d61072fc24b29b0cee",
+          "sha256": "b5bbe324babc11f64d24e7fb578011001aa11d859fc8ba6f599b3a12002f1042",
+          "role": "proof_link"
+        },
+        {
+          "pr": 3596,
+          "head": "b116841e3f651e0b9e34f02033ed02ecd7ede402",
+          "path": "analysis/jr10-dyadic-inert-full-returns/PROOF.md",
+          "git_blob": "90416d9730d9bfe7f842d7b5f313dd5bd145d9d5",
+          "sha256": "3bef041190a86d01deaaa827b456b4a14c616895a500520eb5e8b472863bdaa9",
+          "role": "shift-10 parity input"
+        }
+      ],
+      "replay": {
+        "this_turn": "byte-identical",
+        "receipt": "REPLAY.txt",
+        "sha256": "4d7c9371950b0628e8025e46968bd291b77d7a8ddf27c3a53bf6d1ff9af99c6c",
+        "wall_seconds": 0.04
+      },
+      "archives": []
+    },
+    {
+      "pr": 3601,
+      "head": "33f72353b4a2e7620034eb5530312963f066b01f",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open unmerged draft",
+      "family": "D13",
+      "title": "D13: exact bounded-height whole-owner fiber in two E3 slots",
+      "proof": "analysis/d13-E3-bounded-whole-fiber/PROOF.md",
+      "scope": "At fixed original receiver 1694572635 and the two mixed E3 plus owners, keep exactly fourteen stated whole minus blocks and both directed cuts. There are six physical choices per slot and a four-element actual relative character image rather than the nine-element relaxation. The twelve candidates are excluded for fixed U, including one G row that needs an exact beta address.",
+      "limits": "Other partial or whole assignments and both complete slots remain open.",
+      "recipe": "python3 -I -B replay.py AXES.json BRIDGE.json PHASE.py UPSTREAM.json STOCK.txt | cmp - receipt.json",
+      "dependencies": [
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+          "git_blob": "08803af8305d7f7917a19729838fd394c43eda70",
+          "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88",
+          "role": "axes"
+        },
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+          "git_blob": "a829f0be622dde75383a7dd86ec90de28efca9c5",
+          "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6",
+          "role": "bridge"
+        },
+        {
+          "pr": 3469,
+          "head": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "git_blob": "e85e328f1bcddcdcb90921cb0ca5321649f68dec",
+          "sha256": "302690798d831228200d1a7672c903e2408d1f0070d21098e53674de989ad285",
+          "role": "phase"
+        },
+        {
+          "pr": 3570,
+          "head": "10735c66c4be74b6ab104a4b3ae01f8bc9554864",
+          "path": "analysis/d13-zero-gaussian-descent/receipt.json",
+          "git_blob": "0e9e92c1121891e6a962d1bb7d0f203fea81dbfe",
+          "sha256": "3089c0f955a22dc8ce7974020d7565ca672c078c229c2d7ae1a381d5a59105f2",
+          "role": "upstream_receipt"
+        },
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/compact_stock.txt",
+          "git_blob": "c8f959b80ef76d16674253bab3a9664d87db6e0a",
+          "sha256": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6",
+          "role": "stock"
+        },
+        {
+          "pr": 3598,
+          "head": "beeb1181c7b7fed814ee99f5b432b48cf8094562",
+          "path": "analysis/d13-E3-joint-owner/PROOF.md",
+          "git_blob": "4e29e81ce2625b933f6c915677006b66691e600d",
+          "sha256": "227a8db54511f1811a9384fc58d2dbeadc3b2c617ec3c54baab4887a671ff4fa",
+          "role": "mixed K provenance and exact beta gate"
+        },
+        {
+          "pr": 3587,
+          "head": "aba3d91214eea9b40bcf23bf2ee2d290532e1da9",
+          "path": "analysis/d13-inverse-quotient-owners/PROOF.md",
+          "git_blob": "316aa3fc3765a4c3a721bb06aff75cbdc366e2bd",
+          "sha256": "580bd55a14b0b14ef6f27ade8239cdb6b0072b7a2706ed15bdb5ea3ccf0606a0",
+          "role": "whole-owner coordinate context"
+        }
+      ],
+      "replay": {
+        "this_turn": "byte-identical",
+        "receipt": "receipt.json",
+        "sha256": "dedd3e30f50f85e3b0672f5107c1532d27692367529cace506abe9e232d7e896",
+        "wall_seconds": 2.05
+      },
+      "archives": []
+    },
+    {
+      "pr": 3603,
+      "head": "6469e21d7384054acfe8ab23f5ebe446c6658ca1",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open unmerged draft",
+      "family": "Gap-24",
+      "title": "Gap-24: signed two-tag projection covers a fixed word fraction",
+      "proof": "analysis/gap24-signed-two-tag-low-pool/README.md",
+      "scope": "The original two-tag word selection has 1<b≤ell^7, b≠5, ell=1+bitlength(v), no positive top-dyad prime and at least one positive in each of (v/4,v/2] and box 2. The exact signed regrouping and joint tilt give O(H/(1+log v)^2) for this subprojection, also for fixed b=13 in these same tagged words.",
+      "limits": "The positive fraction lower bound 1/[42 Σ_{j=0}^{13}39^j] is for counts of original nonzero words, not coefficient or spectral mass. Full low pool and Boolean gate remain open.",
+      "recipe": "python3 -I -B replay.py | cmp - replay.out",
+      "dependencies": [
+        {
+          "pr": 3539,
+          "head": "4013e990f32da8448badf6bc0c9c74fcaa89aec9",
+          "path": "analysis/r10-04-negative-discrete-support-tail/README.md",
+          "git_blob": "84705646e6a9986178f11ed4331bc02dc678b90b",
+          "sha256": "f7b1488667cbc11152930ae9d5dc4e6d04a71da8c4df98e57fc2ac9ec0ee22b0",
+          "role": "proof_link"
+        },
+        {
+          "pr": 3555,
+          "head": "3aed8070832c5965667485c36eb87c009539628b",
+          "path": "analysis/gap24-low-support-selected-projection/README.md",
+          "git_blob": "fd063338361640b40b6f95c99af77ce1437893b1",
+          "sha256": "ba1545af2fe31ce0cacf07312c49f29f19eb40faf8011087482e94dfea773b39",
+          "role": "proof_link"
+        },
+        {
+          "pr": 3546,
+          "head": "9b8df23f62a2b172e35c97fa64afad0a18fb6490",
+          "path": "analysis/gap24-polylog-negative-discrete-tail/README.md",
+          "git_blob": "813d8c1ad1d286c43bc4e6fb10b8a80cb9c1bddc",
+          "sha256": "867d2efe93cb6dbad8ef7de98078ca1a38544e81a678b2c32d349abb0091270a",
+          "role": "proof_link"
+        },
+        {
+          "pr": 3567,
+          "head": "acf47bcd0b766f8e5f88ac2d4206cb37f1ff5c58",
+          "path": "analysis/gap24-positive-dyad-low-pool/README.md",
+          "git_blob": "b611d0b6c49af04661808a913c99d623d5a393e5",
+          "sha256": "967ff20ab82e81d2db6bfaefd5878fc3be9df84ce3a6090b63e06af80837b91b",
+          "role": "proof_link"
+        },
+        {
+          "pr": 3597,
+          "head": "b1bca0489be1ed69e3c208aee2f82c8b10cd329e",
+          "path": "analysis/gap24-joint-progression-negative-boundary/README.md",
+          "git_blob": "83e15445f24400e24d30e1c8773484cef349ce18",
+          "sha256": "1b1a8b86206e1b74b8bf7afa3f0949216afef393f1fd1b57783eec6e339f2be9",
+          "role": "earlier two-negative slice and fixed-resultant comparison"
+        }
+      ],
+      "replay": {
+        "this_turn": "byte-identical",
+        "receipt": "replay.out",
+        "sha256": "7788e56e0d29dd54abfc2a735cd344fc1deed43a638f1f06eb33991ba272aa81",
+        "wall_seconds": 0.55
+      },
+      "archives": []
+    },
+    {
+      "pr": 3604,
+      "head": "999761474cec2785786f05e774b38f5395a3c150",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open unmerged draft",
+      "family": "Lean split reflection",
+      "title": "Lean: exact split reflection and valuation transfer",
+      "proof": "analysis/lean-split-reflection-freshness/README.md",
+      "scope": "The reusable integral split factorization, gcd bound, ordered signed reflection, copying a supplied return, and exact-depth transfer are formalized in Lean Std.",
+      "limits": "At this stage positive ordered-state return and a fresh odd inert prime were supplied inputs. #3612 discharges them for the signed starting-height theorem.",
+      "recipe": "bash replay.sh",
+      "dependencies": [
+        {
+          "pr": 3557,
+          "head": "54b1bdd24365654e7fa53b13f489f51fc65e0533",
+          "path": "analysis/pell-split-fresh-52-754/PROOF.md",
+          "git_blob": "6a2206a155d927adb908bd78e447899d602a06e3",
+          "sha256": "7b27ea09525472b34802827d6dc410fe52550978788e0c25640c084f61461891",
+          "role": "source_pin"
+        },
+        {
+          "pr": 3557,
+          "head": "54b1bdd24365654e7fa53b13f489f51fc65e0533",
+          "path": "analysis/pell-split-fresh-52-754/replay.py",
+          "git_blob": "343a3de9b776696da3eb5242ed30c1c274b1e68d",
+          "sha256": "a278ab924f4cc6462e6ae8143648b3f85e461e53b05e85c56b69fbe617e5e34f",
+          "role": "source_pin"
+        }
+      ],
+      "replay": {
+        "this_turn": "pinned source, manifests and declaration log checked; Lean unavailable locally",
+        "prior": "published independent clean-source cold replay"
+      },
+      "archives": []
+    },
+    {
+      "pr": 3605,
+      "head": "3ba63151612fdb7bda59cac0d51f785aac034fa8",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open unmerged draft",
+      "family": "Pell hard shifts",
+      "title": "JR6: exact joint norm criterion and signed integral lift",
+      "proof": "analysis/jr6-shift6-simultaneous-norms/PROOF.md",
+      "scope": "For the original shift-6 target and each fixed Gaussian g of correct norm, gives the simultaneous field-norm test. When the residual is an original sum of two squares, a field-compatible orientation can be chosen. The remaining maximal-order problem is expressed as a signed principal-ideal condition.",
+      "limits": "#3608 pays the integral-lift condition in the native domain. #3609 closes the same six-prime witness-existence question separately. The worked j=2 incompatibility and orientation repair remain valid.",
+      "recipe": "python3 -I -B -O replay.py | cmp - REPLAY.txt",
+      "dependencies": [
+        {
+          "pr": 3544,
+          "head": "be1f46a91f2638798c0e97daebaa39e7cb7453cb",
+          "path": "analysis/jr4-native-joint-235-smooth-returns/PROOF.md",
+          "git_blob": "c94a8d60abe2f2cf0aa488d61072fc24b29b0cee",
+          "sha256": "b5bbe324babc11f64d24e7fb578011001aa11d859fc8ba6f599b3a12002f1042",
+          "role": "proof_link"
+        },
+        {
+          "pr": 3600,
+          "head": "f00a5175a4b2ad3d7aa1f8d61f82e185c7fcefea",
+          "path": "analysis/jr6-shift6-norm-obstruction/PROOF.md",
+          "git_blob": "cc83ae7042bbea000227bf1b6b94d1565eb57825",
+          "sha256": "356b529b2e847b63991084682e5c17360eb9ed7b4332146685aca0e8a9a56ca2",
+          "role": "previous native norm tests and same open family"
+        }
+      ],
+      "replay": {
+        "this_turn": "byte-identical",
+        "receipt": "REPLAY.txt",
+        "sha256": "cc467f517fe3e56695b242eb4b8b8ef3e99cadfb18d4702b2ea97f185ebe9992",
+        "wall_seconds": 0.03
+      },
+      "archives": []
+    },
+    {
+      "pr": 3606,
+      "head": "bf24595b96340421809f3ed350d1bbeadd5d9f82",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open unmerged draft",
+      "family": "D13",
+      "title": "D13: exact height-envelope DP excludes partial Phi54 owner moves",
+      "proof": "analysis/d13-partial-phi54-height/PROOF.md",
+      "scope": "For the two fixed mixed plus owners, both proper splits of the actual Phi_54(3)=19441·19927 block are excluded with the specified eligible whole switches. Exact degree/residue DP uses rational min/max height envelopes and the native Gaussian gate.",
+      "limits": "The excluded isolated partial block does not preclude compensation by another partial block. #3611 analyzes two named compensations.",
+      "recipe": "python3 -I -B replay.py AXES.json BRIDGE.json PHASE.py UPSTREAM.json STOCK.txt | cmp - receipt.json",
+      "dependencies": [
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+          "git_blob": "08803af8305d7f7917a19729838fd394c43eda70",
+          "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88",
+          "role": "axes"
+        },
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+          "git_blob": "a829f0be622dde75383a7dd86ec90de28efca9c5",
+          "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6",
+          "role": "bridge"
+        },
+        {
+          "pr": 3469,
+          "head": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "git_blob": "e85e328f1bcddcdcb90921cb0ca5321649f68dec",
+          "sha256": "302690798d831228200d1a7672c903e2408d1f0070d21098e53674de989ad285",
+          "role": "phase"
+        },
+        {
+          "pr": 3570,
+          "head": "10735c66c4be74b6ab104a4b3ae01f8bc9554864",
+          "path": "analysis/d13-zero-gaussian-descent/receipt.json",
+          "git_blob": "0e9e92c1121891e6a962d1bb7d0f203fea81dbfe",
+          "sha256": "3089c0f955a22dc8ce7974020d7565ca672c078c229c2d7ae1a381d5a59105f2",
+          "role": "upstream_receipt"
+        },
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/compact_stock.txt",
+          "git_blob": "c8f959b80ef76d16674253bab3a9664d87db6e0a",
+          "sha256": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6",
+          "role": "stock"
+        },
+        {
+          "pr": 3601,
+          "head": "33f72353b4a2e7620034eb5530312963f066b01f",
+          "path": "analysis/d13-E3-bounded-whole-fiber/PROOF.md",
+          "git_blob": "841cc467c28dcb2981cdf916b042dba9e60d6540",
+          "sha256": "96e818c1c7efbbb9b14c68c8b59a91597d2bfd55e98a22807ba45c373aace55e",
+          "role": "bounded whole-owner seeds and stock"
+        }
+      ],
+      "replay": {
+        "this_turn": "byte-identical",
+        "receipt": "receipt.json",
+        "sha256": "9f1198674fd0db62100888249218eff487036e2eeb6d5277e795b575fcfb846c",
+        "wall_seconds": 1.94
+      },
+      "archives": []
+    },
+    {
+      "pr": 3607,
+      "head": "9fe8c6adbe8e4c3519ee680c47d5ff4dbae703f2",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open unmerged draft",
+      "family": "Gap-24",
+      "title": "Gap-24: remove one tag in a moving prefix slice; exact fixed-prime centering",
+      "proof": "analysis/gap24-no-top-tag-fixed-centering/README.md",
+      "scope": "For a single moving exact-prefix negative r with p0/2<r≤p0, no positives in the two top subdyads and a positive in box 2, obtains a uniform net O(Ha_v/[p0(1+log p0)])=o(Ha_v). Each such r is O(Ha_v/r²).",
+      "limits": "For fixed 13 in the residual selection, signed local mass is exactly zero, but an absolute truncated comparison term costs order Ha_v. This scale is a feature of that upper-bound expression; no physical lower bound or full fixed-13 little-oh is obtained.",
+      "recipe": "python3 -I -B replay.py | cmp - replay.out",
+      "dependencies": [
+        {
+          "pr": 3539,
+          "head": "4013e990f32da8448badf6bc0c9c74fcaa89aec9",
+          "path": "analysis/r10-04-negative-discrete-support-tail/README.md",
+          "git_blob": "84705646e6a9986178f11ed4331bc02dc678b90b",
+          "sha256": "f7b1488667cbc11152930ae9d5dc4e6d04a71da8c4df98e57fc2ac9ec0ee22b0",
+          "role": "proof_link"
+        },
+        {
+          "pr": 3546,
+          "head": "9b8df23f62a2b172e35c97fa64afad0a18fb6490",
+          "path": "analysis/gap24-polylog-negative-discrete-tail/README.md",
+          "git_blob": "813d8c1ad1d286c43bc4e6fb10b8a80cb9c1bddc",
+          "sha256": "867d2efe93cb6dbad8ef7de98078ca1a38544e81a678b2c32d349abb0091270a",
+          "role": "proof_link"
+        },
+        {
+          "pr": 3555,
+          "head": "3aed8070832c5965667485c36eb87c009539628b",
+          "path": "analysis/gap24-low-support-selected-projection/README.md",
+          "git_blob": "fd063338361640b40b6f95c99af77ce1437893b1",
+          "sha256": "ba1545af2fe31ce0cacf07312c49f29f19eb40faf8011087482e94dfea773b39",
+          "role": "proof_link"
+        },
+        {
+          "pr": 3603,
+          "head": "6469e21d7384054acfe8ab23f5ebe446c6658ca1",
+          "path": "analysis/gap24-signed-two-tag-low-pool/README.md",
+          "git_blob": "fc6fb769b2368cdac430724180c21f248dea2734",
+          "sha256": "4695cf259814e392ff8f2805abf5bbba484770d36107d6d4a2bf88a54a649fed",
+          "role": "two-tag and half-tilt antecedent"
+        }
+      ],
+      "replay": {
+        "this_turn": "byte-identical",
+        "receipt": "replay.out",
+        "sha256": "b1f2ba5a70d8d5409437c0ad4bcc216b083216922ada723f8eb7dcd8f65ea9be",
+        "wall_seconds": 0.16
+      },
+      "archives": []
+    },
+    {
+      "pr": 3608,
+      "head": "d5190972ba2fafe977c7d83b547fdd094ed104ac",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open unmerged draft",
+      "family": "Pell hard shifts",
+      "title": "JR6: every compatible shift-6 orientation lifts to the maximal order",
+      "proof": "analysis/jr6-shift6-maximal-integral-lift/PROOF.md",
+      "scope": "Ordinary and narrow class groups of Q(sqrt(273)) are C2 and C2². At every actual original index, every compatible pair of prescribed relative norms lifts integrally to the maximal order while holding both targets. Hence the maximal-integral relative norm condition for B is exactly equivalent to original two-square representability.",
+      "limits": "The dyadic repair uses valuation sum one in the native target. The lift supplies no fresh shift-6 inert witness; the witness for the six-prime class is from #3609.",
+      "recipe": "python3 -I -B -O replay.py | cmp - REPLAY.txt",
+      "dependencies": [
+        {
+          "pr": 3605,
+          "head": "3ba63151612fdb7bda59cac0d51f785aac034fa8",
+          "path": "analysis/jr6-shift6-simultaneous-norms/PROOF.md",
+          "git_blob": "c04183852b805f9a2481b51218084040ef0376f5",
+          "sha256": "3a2399089dae07b29e671530d7886032e59175cb94c437f2aa2e6ef39f29eb45",
+          "role": "field simultaneous-norm criterion preceding integral lift"
+        }
+      ],
+      "replay": {
+        "this_turn": "byte-identical",
+        "receipt": "REPLAY.txt",
+        "sha256": "67cb38f5ff0a6b9260e8af7d82b7f80c8b5c77cb0092afe895c828564956d048",
+        "wall_seconds": 0.08
+      },
+      "archives": []
+    },
+    {
+      "pr": 3609,
+      "head": "747b12db9bcfdd43d3c2b2e5a167afd467b1d310",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open unmerged draft",
+      "family": "Pell hard shifts",
+      "title": "JR3: one tailored witness closes the six-seed-silent modulus family",
+      "proof": "analysis/jr3-six-seed-family-97843/PROOF.md",
+      "scope": "For every M=23^e1·59^e2·67^e3·107^e4·139^e5·479^e6 with all e_i≥1, the exact order is K0∏p_i^(e_i−1), K0=576381960. An actual common returning progression retains shift 2 at depth one at 211 and shift 6 at depth one at 97843, while phase j=8 mod16 forces an odd-depth inert prime for shift 10. Locking the selected third prime and odd depth further refines the same progression.",
+      "limits": "The exact shared-order CRT (gcd with h=48921 is 3 or 69) is essential; root 48645 works, root 275 fails mod 3. This resolves the specific #3600/#3605 open existence claim for this family. Arbitrary moduli and the full original menu remain open.",
+      "recipe": "python3 -I -B -O replay.py | cmp - REPLAY.txt",
+      "dependencies": [
+        {
+          "pr": 3544,
+          "head": "be1f46a91f2638798c0e97daebaa39e7cb7453cb",
+          "path": "analysis/jr4-native-joint-235-smooth-returns/PROOF.md",
+          "git_blob": "c94a8d60abe2f2cf0aa488d61072fc24b29b0cee",
+          "sha256": "b5bbe324babc11f64d24e7fb578011001aa11d859fc8ba6f599b3a12002f1042",
+          "role": "proof_link"
+        },
+        {
+          "pr": 3569,
+          "head": "d60451eee997c05a936afb636c46af5f9a0eefb5",
+          "path": "analysis/jr6-native-lcm-return-tower/PROOF.md",
+          "git_blob": "26dc5cc6f0053ec545fb2e30048af44346af7344",
+          "sha256": "fa65d91ec9c1111d84863ee4faf3d3bc00f1493406c4c9a882bd7a3cc5817d53",
+          "role": "proof_link"
+        },
+        {
+          "pr": 3600,
+          "head": "f00a5175a4b2ad3d7aa1f8d61f82e185c7fcefea",
+          "path": "analysis/jr6-shift6-norm-obstruction/PROOF.md",
+          "git_blob": "cc83ae7042bbea000227bf1b6b94d1565eb57825",
+          "sha256": "356b529b2e847b63991084682e5c17360eb9ed7b4332146685aca0e8a9a56ca2",
+          "role": "closes same six-base-prime family left open"
+        },
+        {
+          "pr": 3596,
+          "head": "b116841e3f651e0b9e34f02033ed02ecd7ede402",
+          "path": "analysis/jr10-dyadic-inert-full-returns/PROOF.md",
+          "git_blob": "90416d9730d9bfe7f842d7b5f313dd5bd145d9d5",
+          "sha256": "3bef041190a86d01deaaa827b456b4a14c616895a500520eb5e8b472863bdaa9",
+          "role": "shift-10 common parity phase"
+        }
+      ],
+      "replay": {
+        "this_turn": "byte-identical",
+        "receipt": "REPLAY.txt",
+        "sha256": "4100c0f45c07875d332027bb290ff4b280abb631567877a024885a55b1a33a62",
+        "wall_seconds": 0.02
+      },
+      "archives": []
+    },
+    {
+      "pr": 3610,
+      "head": "745a25bf2f908d2d1d4ec26fd9d8377888a78f9f",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open unmerged draft",
+      "family": "Gap-24",
+      "title": "Gap-24: fixed-13 cancellation on isotropic short shear rows",
+      "proof": "analysis/gap24-fixed13-isotropic-shear/README.md",
+      "scope": "For residual fixed b=13 words, positive box-2 tag and no positives in either top subdyad, bottom-isotropic rows mod 13 of Euclidean length ≤R0 have exact 13-block cancellation and bound O((1+R0)² D(1+log D)^5). At R0=X^(1/5) the bound is O(Ha_v X^(-77/1920)(1+log X)^6). Both original physical endpoints and both phases are retained.",
+      "limits": "This is a geometric row partition only. The nonisotropic conditional complete-block means are nonzero. A spectral row cutoff, full fixed-13 net and full low pool are unresolved.",
+      "recipe": "python3 -I -B replay.py | cmp - replay.out",
+      "dependencies": [
+        {
+          "pr": 3539,
+          "head": "4013e990f32da8448badf6bc0c9c74fcaa89aec9",
+          "path": "analysis/r10-04-negative-discrete-support-tail/README.md",
+          "git_blob": "84705646e6a9986178f11ed4331bc02dc678b90b",
+          "sha256": "f7b1488667cbc11152930ae9d5dc4e6d04a71da8c4df98e57fc2ac9ec0ee22b0",
+          "role": "proof_link"
+        },
+        {
+          "pr": 3607,
+          "head": "9fe8c6adbe8e4c3519ee680c47d5ff4dbae703f2",
+          "path": "analysis/gap24-no-top-tag-fixed-centering/README.md",
+          "git_blob": "ded4fa1b6b5752d74af66e2f67db4b7c260567bb",
+          "sha256": "cf9697e1e9021e6214fa0c46227f4c67d0b05074a834d1ce4e9c95ee2ae9726f",
+          "role": "fixed-13 local centering and five-term comparison"
+        }
+      ],
+      "replay": {
+        "this_turn": "byte-identical",
+        "receipt": "replay.out",
+        "sha256": "959a55c43179e7d7d1c75f7b71101424d0843dcfa24090e0adda13c166e49354",
+        "wall_seconds": 0.1
+      },
+      "archives": []
+    },
+    {
+      "pr": 3611,
+      "head": "af3a2a00b9fa7a733775b6276bc96f1cb6823d7f",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open unmerged draft",
+      "family": "D13",
+      "title": "D13: dual partial-owner compensation and exact height exclusions",
+      "proof": "analysis/d13-dual-partial-height/PROOF.md",
+      "scope": "With the same fixed original U, F/G plus owners and stock restrictions, partial Phi_54 and Phi_18 owners can compensate the isolated degree gap. The exact join keeps degree 12, raw Gaussian residue and both original height cuts before applying E3. The 97 F and 228 G physical candidates in the stated two-block families are all excluded.",
+      "limits": "Exact beta is stronger than its cubic image. Other partial owners, full zero-phase slots and SourceCoverage remain open.",
+      "recipe": "python3 -I -B replay.py AXES.json BRIDGE.json PHASE.py UPSTREAM.json STOCK.txt | cmp - receipt.json",
+      "dependencies": [
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+          "git_blob": "08803af8305d7f7917a19729838fd394c43eda70",
+          "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88",
+          "role": "axes"
+        },
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+          "git_blob": "a829f0be622dde75383a7dd86ec90de28efca9c5",
+          "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6",
+          "role": "bridge"
+        },
+        {
+          "pr": 3469,
+          "head": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "git_blob": "e85e328f1bcddcdcb90921cb0ca5321649f68dec",
+          "sha256": "302690798d831228200d1a7672c903e2408d1f0070d21098e53674de989ad285",
+          "role": "phase"
+        },
+        {
+          "pr": 3570,
+          "head": "10735c66c4be74b6ab104a4b3ae01f8bc9554864",
+          "path": "analysis/d13-zero-gaussian-descent/receipt.json",
+          "git_blob": "0e9e92c1121891e6a962d1bb7d0f203fea81dbfe",
+          "sha256": "3089c0f955a22dc8ce7974020d7565ca672c078c229c2d7ae1a381d5a59105f2",
+          "role": "upstream_receipt"
+        },
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/compact_stock.txt",
+          "git_blob": "c8f959b80ef76d16674253bab3a9664d87db6e0a",
+          "sha256": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6",
+          "role": "stock"
+        },
+        {
+          "pr": 3601,
+          "head": "33f72353b4a2e7620034eb5530312963f066b01f",
+          "path": "analysis/d13-E3-bounded-whole-fiber/PROOF.md",
+          "git_blob": "841cc467c28dcb2981cdf916b042dba9e60d6540",
+          "sha256": "96e818c1c7efbbb9b14c68c8b59a91597d2bfd55e98a22807ba45c373aace55e",
+          "role": "bounded height and two fixed origin owners"
+        },
+        {
+          "pr": 3606,
+          "head": "bf24595b96340421809f3ed350d1bbeadd5d9f82",
+          "path": "analysis/d13-partial-phi54-height/PROOF.md",
+          "git_blob": "3470c65c3e9c6430214e5d70f12928b497d82a8d",
+          "sha256": "9de6254aac4706c4efde0873030caf8dade513d58f27bfdacce2e520ab0af479",
+          "role": "extends isolated partial Phi54 obstruction"
+        },
+        {
+          "pr": 3598,
+          "head": "beeb1181c7b7fed814ee99f5b432b48cf8094562",
+          "path": "analysis/d13-E3-joint-owner/PROOF.md",
+          "git_blob": "4e29e81ce2625b933f6c915677006b66691e600d",
+          "sha256": "227a8db54511f1811a9384fc58d2dbeadc3b2c617ec3c54baab4887a671ff4fa",
+          "role": "exact E3 owner addresses, not just cube image"
+        }
+      ],
+      "replay": {
+        "this_turn": "byte-identical",
+        "receipt": "receipt.json",
+        "sha256": "514fdb218cc456d2e1f7a9479024db59de200cc57cde8017b955bbad50998776",
+        "wall_seconds": 11.83
+      },
+      "archives": []
+    },
+    {
+      "pr": 3612,
+      "head": "fe85cc7da047d5754922c836209a894b5d95aa86",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "state": "open unmerged draft",
+      "family": "Lean split reflection",
+      "title": "Lean: unconditional reflected inert freshness from the original square condition",
+      "proof": "analysis/lean-inert-prime-reflection-freshness/README.md",
+      "scope": "FullStateReturn3557.fresh_from_original_square is the complete signed reflection freshness proof for a single shift. Given s>32, signed R with R²=15(s−4)(s−32), starting height strictly above s, stride k>0 and a finite forbidden list, it constructs an infinite e+k(i+hr) subprogression with positive residual and a fixed protected inert prime at exact odd depth.",
+      "limits": "The source supplies the positive ordered-state return ≤m² and the prime at odd exact depth that #3604 left as inputs. Protection covers common divisors and the forbidden list. This does not prove a hard-shift result or a whole-menu obstruction.",
+      "recipe": "bash replay.sh",
+      "dependencies": [
+        {
+          "pr": 3557,
+          "head": "54b1bdd24365654e7fa53b13f489f51fc65e0533",
+          "path": "analysis/pell-split-fresh-52-754/PROOF.md",
+          "git_blob": "6a2206a155d927adb908bd78e447899d602a06e3",
+          "sha256": "7b27ea09525472b34802827d6dc410fe52550978788e0c25640c084f61461891",
+          "role": "source_pin"
+        },
+        {
+          "pr": 3557,
+          "head": "54b1bdd24365654e7fa53b13f489f51fc65e0533",
+          "path": "analysis/pell-split-fresh-52-754/replay.py",
+          "git_blob": "343a3de9b776696da3eb5242ed30c1c274b1e68d",
+          "sha256": "a278ab924f4cc6462e6ae8143648b3f85e461e53b05e85c56b69fbe617e5e34f",
+          "role": "source_pin"
+        },
+        {
+          "pr": 3604,
+          "head": "999761474cec2785786f05e774b38f5395a3c150",
+          "path": "analysis/lean-split-reflection-freshness/FreshnessLock3557.lean",
+          "git_blob": "f5cd6c08dba0897e93ba08ee2baca645791f08a3",
+          "sha256": "9c71c0cb5cab5caaea1a364c7f7b1845c634a9d6d632a7adbda0ef1d2164259f",
+          "role": "vendored prior Lean source"
+        },
+        {
+          "pr": 3604,
+          "head": "999761474cec2785786f05e774b38f5395a3c150",
+          "path": "analysis/lean-split-reflection-freshness/ReflectionControls3557.lean",
+          "git_blob": "4b046aa6a5d043d66200d932ae603d64fa50be1d",
+          "sha256": "a302053afb82c2780a84889619830ad462f14a30b274b1c604690605fb0e3893",
+          "role": "vendored prior Lean source"
+        },
+        {
+          "pr": 3604,
+          "head": "999761474cec2785786f05e774b38f5395a3c150",
+          "path": "analysis/lean-split-reflection-freshness/SplitReflection3557.lean",
+          "git_blob": "33582191dda12cc41589cd0fb028a1571eb76f0e",
+          "sha256": "2dc2da7695347d6e811b6cf054c2b3b21a094d2fc24c8324b7523489b75c4f51",
+          "role": "vendored prior Lean source"
+        }
+      ],
+      "replay": {
+        "this_turn": "pinned source, manifests and declaration log checked; Lean unavailable locally",
+        "prior": "root completed original clean-source cold replay",
+        "declarations": 52
+      },
+      "archives": [
+        {
+          "name": "A303656LeanReflectionFreshness3557.zip",
+          "sha256": "ddbbe88f0771c77a0aee943c54a45aab46f136f90da8975849ad4ab8ed7c19c2",
+          "status": "published provenance pin; the required prior module bytes are vendored"
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "from": 3609,
+      "to": 3600,
+      "kind": "supersedes family-specific open sentence only"
+    },
+    {
+      "from": 3609,
+      "to": 3605,
+      "kind": "answers the same family-specific open witness question"
+    },
+    {
+      "from": 3608,
+      "to": 3605,
+      "kind": "denominator-removal completes integral orientation implication, not prime existence"
+    },
+    {
+      "from": 3612,
+      "to": 3604,
+      "kind": "discharges prior return and odd-inert-prime inputs for the complete signed single-shift theorem"
+    },
+    {
+      "from": 3610,
+      "to": 3607,
+      "kind": "geometric subfamily control, no spectral transfer"
+    },
+    {
+      "from": 3611,
+      "to": 3606,
+      "kind": "treats compensated two-block families beyond isolated partial obstruction"
+    }
+  ],
+  "frontier": {
+    "split_label": 3599,
+    "split_reflection_lean": 3612,
+    "three_hard_shifts_named_family": 3609,
+    "shift6_equivalence": 3608,
+    "gap24_new_signed_subprojections": [
+      3603,
+      3607
+    ],
+    "gap24_geometry_only": 3610,
+    "d13_owner_exclusions": [
+      3601,
+      3606,
+      3611
+    ],
+    "effective_full_window": "inherited via #3602; no new point"
+  },
+  "readback": {
+    "new_draft_files": 65,
+    "baseline_files": 5,
+    "dependency_files": 18,
+    "total": 88,
+    "manifests": {
+      "SHA256SUMS": 12,
+      "sources.json": 3,
+      "SOURCE_PINS.txt": 2
+    },
+    "vendored_lean_exact": 3,
+    "byte_equal_replays": [
+      3600,
+      3601,
+      3603,
+      3605,
+      3606,
+      3607,
+      3608,
+      3609,
+      3610,
+      3611
+    ],
+    "local_lean_compiled": false
+  },
+  "gap24_window": "For fixed C>0 and 0<epsilon<=1/100, uniformly over all sufficiently large real X and all original real starts Z in [X/3,X], with H=C X^(2/3), v=floor(X^(1/128)), D=v^29 and phases 73 and 181 mod 216 separately. The endpoints are Z and Z+H with the literal physical smoothing."
+}
