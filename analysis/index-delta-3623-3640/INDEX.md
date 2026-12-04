@@ -1,0 +1,48 @@
+# A303656 theorem-index delta · #3623–#3640
+
+Seventeen research drafts and the [#3628](https://github.com/Samsen879/a303656/blob/8f9221e575d87582367134880a143e4e8cfa8008/analysis/index-delta-3613-3622/INDEX.md) maintenance baseline at `8f9221e575d87582367134880a143e4e8cfa8008`. All 18 heads were read twice as open and unmerged against frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. [Exact heads](HEADS.tsv) · [dependency graph](DELTA.json) · [immutable readbacks](READBACK.tsv) · [verification receipts](CHECKS.txt)
+
+## Gap-24 geometry
+
+All rows below keep the stated residual fixed-13 words, the original phases 73 and 181 modulo 216, and both literal kernel endpoints \(Z,Z+H\). The full-shell estimates are for the nonisotropic geometric support, uniformly over original admissible real starts. The spectral comparison and the Boolean theorem remain open.
+
+| Draft | Exact effect |
+| --- | --- |
+| [#3623](https://github.com/Samsen879/a303656/blob/4a10abaa266bf178212c338a1a944fb80534784b/analysis/gap24-fixed13-longer-tangent-shells/README.md) | Tangent-strip inverse completion gives the support term \(X^\xi(HB/\sqrt X+X^{1/6}B^{4/3})\). Summing the original geometric dyads up to \(B\le X^{3/8-\eta}\) saves \(X^{-4\eta/3+\xi}\) relative to \(Ha_v\). |
+| [#3629](https://github.com/Samsen879/a303656/blob/74095f57a0d9edd2a633903f39c5fac0a8294822/analysis/gap24-fixed13-critical-paired-shell/README.md) | At \(B\asymp X^{3/8}\), short-lag completion, tangent exceptions and exact endpoint atoms give the margin \(1/216\) before \(X^\xi\). |
+| [#3632](https://github.com/Samsen879/a303656/blob/f4085148ad13ee0dd095d3e0c645888f2d87c895/analysis/gap24-fixed13-beyond-critical-shells/README.md) | Covers the entire stated nonisotropic shell at every fixed \(3/8\le\beta<25/66\), \(B\asymp X^\beta\), with saving \((25-66\beta)/42\) before \(X^\xi\). A fourth-root powerful-part moment removes the hard split, and the cutoff cost product describes a limit of that positive estimate. |
+| [#3636](https://github.com/Samsen879/a303656/blob/33116c33b6442735a2d4158eaa53510bd114dd27/analysis/gap24-paired-principal-endpoint-guard/README.md) | The paired principal and zero modes have a margin for \(25/66<\beta<43/102\). On a native positive-density row family the positive pointwise guard requires high Fourier mass even after smoothing. The lower comparison concerns the guard, and the nonzero remainder is still unpaid on the full shell. |
+| [#3638](https://github.com/Samsen879/a303656/blob/5cb4a505fa8584020137b72ee63611e9360a2db8/analysis/gap24-native-short-coordinate-fejer-remainder/README.md) | Pays the actual nonzero Fejér remainder, paired principal and zero mode at \(B=X^{2/5}\) on the wedge \(c\le X^{9/25}, q\asymp B\), with unit \(c,q\) on fixed native sheets modulo \(216\cdot13^2\). Saving \(3/400\), with hard prefixes and both branches. Longer \(c\) and nonunit sheets remain open. |
+
+#3632 names the right #3629 head, but its printed path `analysis/gap24-fixed13-critical-shell/README.md` returns 404 there. The link above uses the verified `analysis/gap24-fixed13-critical-paired-shell/README.md` at that same head.
+
+## Pell returns and marked ideals
+
+- [#3624](https://github.com/Samsen879/a303656/blob/b9fc2d1dff7228734ef33a0fbe254bd8357ce474/analysis/jr3-double-clock-quotient-obstructions/PROOF.md) retains native 211/97843 locks on \(2^a29^2 47^2\), rules out fixed seeds 59 and 283, and excludes the nine stated unpaid odd quotients once the 2-part is absorbed. [#3630](https://github.com/Samsen879/a303656/blob/d2faf8c617c8df894670f48725ec0077f159fb25/analysis/jr3-factor-free-unpaid-clock-gcd/PROOF.md) closes the leftover single-47 cofactor and excludes \(29^2,29\cdot47,47^2\) under the paid-order hypothesis using exact matrix-order gcd without factoring the large trace. Carrier, phase, and exact valuation are distinct tests.
+- [#3634](https://github.com/Samsen879/a303656/blob/99123f10574c2167e3d94fd974827c0db3ff23b1/analysis/jr3-unpaid99-native-witness/PROOF.md) uses quotient 99 and exact depth one at 1187 for shift 10, alongside 211 and 97843 for shifts 2 and 6, for every actual \(M=2^a29^b47^c\), \(a\ge0,\ b,c\ge2\). Empty carriers at 9 and 11 do not imply an empty carrier at 99. The independent check constructs a fresh native full return and shows what the extra factor 27 does to that same seed. Arbitrary moduli and the full menu remain open.
+- [#3640](https://github.com/Samsen879/a303656/blob/691faedfc177d95e339cf2b1ee6ef0a825a192b7/analysis/jr3-marked-quadratic-trace-ideals/PROOF.md) proves strong gcd on each of the two marked ideal branches in \(\mathcal O_{\mathbb Q(\sqrt{-55})}\) for all positive odd labels. Norming can identify opposite branches, with exact excess \((|A|+|B|-|A+B|)/2\). The native 1187 branches have local orders 99 and 27. This reusable ideal identity leaves a separate physical return-phase and exact-lift obligation for witnesses.
+
+## D13 signed cuts and stock certificates
+
+The first receiver (tag 1694572635) and the second receiver (tag 337744603) are separate. Each certificate preserves its signed physical cuts, literal \(ek=N\) and the named owner chart. Positive checks at a reconstructed point’s own energy carry only that scope.
+
+| Draft | Chart and counted outcome |
+| --- | --- |
+| [#3625](https://github.com/Samsen879/a303656/blob/948ad7733287d9b242d8722dc5899754e9c0f90f/analysis/d13-composable-interval-list-height/PROOF.md) | First receiver. Canonical interval-set product and exact terminal height query preserve gaps during regrouping. The F degree-24 gap survives all 42 groupings. The G same-key gap at 4343 mod 7501 defeats hull filling. Its relaxed adverse fails literal stock integrality and its actual positive is at a different receiver. |
+| [#3627](https://github.com/Samsen879/a303656/blob/b1be82df3e37e8655ea8526294af8b499e71e541/analysis/d13-lazy-signed-stock-certificates/PROOF.md) | First receiver, both three-donor F/G charts. The signed stock graph compares 82 literal assignments, rejects 74 by height and reconstructs eight. All eight own-energy Gaussian checks and seven own-energy ordinary heights survive. None satisfies both original fixed-receiver square equations. |
+| [#3633](https://github.com/Samsen879/a303656/blob/a9431974d3505bf81a8e2d9e889744dc542e5fa8/analysis/d13-return-plus-stock-provenance/PROOF.md) | Second receiver, \(F,\tau=1431\), fixed minus axis. The 577 owner changes the correct unit reciprocal. The exact signed \(T\) cuts narrow 19,446 to 29. Only the original #2339 anchor returns fixed \(U\). The other 28 are own-energy checks. |
+| [#3637](https://github.com/Samsen879/a303656/blob/fe060872093f04b546edbdc8ce96980973e75c52/analysis/d13-valuation-aware-split-plus-address/PROOF.md) | Both archived axes force the balanced 17² split already mod 17 at their fixed receivers. On the second receiver’s declared 21-unit-owner chart, 2,567 stock assignments narrow to seven, with only the old anchor reaching the fixed receiver. The two literal unsplit controls have their own different energies. A mutated pair passes raw modular product and trace but fails normalized prefixes and literal product. |
+
+These certificates leave simultaneous changes of both axes and original SourceCoverage open.
+
+## Lean source results
+
+Root cold-compiled all four packages from pinned public source directories with Lean 4.28.0 Std. This audit verified exact source and selected dependency byte pins, package manifests, and declaration logs. Lean was unavailable in this environment.
+
+- [#3626](https://github.com/Samsen879/a303656/blob/a81f762c03197af4e56dceff4648d7b0377cb65e/analysis/lean-literal-six-finite-split-list/README.md) proves the six literal positive nonsums at shifts 2, 6, 10, 34, 52 and 754 on the original archived mod-30 progression and its nested refinement. Its separate finite-list lift accepts exact split-square premises and a positive stride, retains order and repetitions, and adds pairwise distinct fresh marks.
+- [#3631](https://github.com/Samsen879/a303656/blob/e982c73fd2b6795592c032ac56d265cb161f2b14/analysis/lean-exact-original-finite-menu/README.md) gives an exact standalone decision procedure for each natural target and a separate symbolic archived pruning theorem. Zero residual and both original shift-28 labels remain. The huge archived complete menus were not executed.
+- [#3635](https://github.com/Samsen879/a303656/blob/9081fefb8c5184e35d81a613f2eb11518f6532e1/analysis/lean-sparse-inert-rejection-certificates/README.md) verifies supplied label-keyed odd inert rejection reasons. [#3639](https://github.com/Samsen879/a303656/blob/6ba333ece229b74ad8fa835a24c40c83b92e9fba/analysis/lean-shared-shift-rejection-rehydration/README.md) shares verified reasons by equal numerical shift and restores the requested exact labels with order and multiplicity. Full rejection requires separate coverage of every legal original label. At \(n=31\) rejecting both shift-28 labels leaves \(2^2+5^2+2\).
+
+## Carried frontier and priorities
+
+The indexed every-real \((X,2X]\) frontier keeps the exact denominator \(\lfloor2X\rfloor-\lfloor X\rfloor\). The earlier #3540 point is \(\log_2 X\ge71682264748427796\) with strict numerator 224253923505229 at scale \(10^{18}\), under its existing certificate inputs. The later #3457 B point starts at \(\log_2 X\ge(7/30)2^{77}\) and has tighter numerator 224201500981391. Both carry forward from the baseline. The #3599 strict split-label classification remains the Lean flagship. Historical #367, #356, #693 and #765–774 retain their prior indexed status. [#3628](https://github.com/Samsen879/a303656/blob/8f9221e575d87582367134880a143e4e8cfa8008/analysis/index-delta-3613-3622/INDEX.md)
