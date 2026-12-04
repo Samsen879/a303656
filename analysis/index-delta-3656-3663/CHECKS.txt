@@ -1,0 +1,40 @@
+A303656 #3656–#3663 | read-only immutable theorem and certificate audit
+
+PASS: eight open unmerged draft heads double-read against frozen main. #3659 is maintenance only.
+PASS: 66 exact Git blob identities, sizes and SHA-256 digests (44 cutoff/baseline, 22 additional pinned files).
+PASS: all eight package manifests, exact D13 input hashes, #3634 source pins, and primary Lean dependency hashes.
+
+Fresh published finite replays: exit 0 and stdout byte-identical.
+PR    bytes    SHA-256                                                            filename
+3656    174    14e4a42d9e3551d18d292d8ed6cfc942a00f729a8bfb6b44bf5a368587221635  replay.out
+3657   2185    43df7843ac57e92f249fc03e539d0021c896a9947d30b5080335f8e5c5a77b67  receipt.json
+3658    152    a8a76fe8dec2c519d6b49dd85c3c74010072b544d8a11ef0ee1a1afa84a3be8b  REPLAY.txt
+3660    378    26ef2bdf38141c07765b0d7c31a3aa5fe731e2256f58e26b7ed2c20c36eef57b  REPLAY.txt
+3661    158    faef7855e272a2bc6066ec5de9b2cf9813ce35861b1085a835c87eb72b6316f4  replay.out
+3662   2334    0c2fa890f607486a6b182502cc20721f9601987cbacfb3b937fece5629585c8b  receipt.json
+
+Reproduce in the corresponding immutable package directory, with set -o pipefail:
+#3656 python3 -I -B replay.py | cmp - replay.out
+#3657 python3 -I -B replay.py AXES PHASE STOCK RETURN_REPLAY ORIENTED_REPLAY | cmp - receipt.json
+#3658 python3 -I -B -O replay.py | cmp - REPLAY.txt
+#3660 python3 -I -B -O replay.py | cmp - REPLAY.txt
+#3661 python3 -I -B replay.py | cmp - replay.out
+#3662 python3 -I -B replay.py AXES PHASE STOCK RETURN_REPLAY CLIPPED_REPLAY | cmp - receipt.json
+#3660 additional python3 -I -B independent.py; 25,000 order controls, stdout SHA-256 df253b7f10ce54234bf7d22dd5f89a731c51aecfb19c9f5f81b77ad998f996fc.
+Resolve D13 input filenames at the exact commits in sources.json and DELTA.json. Both runs use the literal #2339 axes, not own-energy controls as fixed receivers.
+
+#3663 root PASS: independent cold official Lean 4.28.0 Std from all eight immutable public source directories, 25 axiom rows, LEAN_OUTPUT.txt SHA-256 7c6522582ade643683b0dc14f6c2f2587aae12b0245b36c23574ae436cfc4a6a.
+#3663 bash replay.sh UNIFORM NESTED CLASSIFICATION MENU SPARSE NORM FRESHNESS CLOCK
+This audit verified the eight public source-manifest readbacks, primary source and dependency SHA-256 pins, the package manifest and the axiom log. No sorry or sorryAx was present in the new source/log. No duplicate local Lean build was available.
+
+Independent exact arithmetic: python3 -I -B spotcheck.py
+native return order 94 admissible orientations 6 one exact witness ((211, 97843, 1187), 193958168092049871158, (92, 73724, 597))
+native return order 18 admissible orientations 3 one exact witness ((211, 97843, 283), 1451172758087351682, (92, 47538, 122))
+native return order 846 admissible orientations 0 one exact witness None
+physical phase, 4m mod 169, separate seed mod 169 [(73, 73, 52), (181, 143, 143), (73, 53, 52), (181, 54, 143)]
+finite Vaaler cutoff and literal harmonics 15650 37380096 50266008
+absolute Gram power exponent 4/3
+short-start signed RMS length threshold and worked margin 67/75 1/300
+
+The geometric replays check finite native identities and power arithmetic. The analytic estimates and stated method barrier remain in the pinned proofs.
+No GitHub writes, no Web Pro, no later drafts.
