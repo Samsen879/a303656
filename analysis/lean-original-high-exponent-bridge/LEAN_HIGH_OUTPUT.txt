@@ -1,0 +1,10 @@
+'HighBridge3558.project_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighBridge3558.transfer_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighBridge3558.oddB_receipt' does not depend on any axioms
+'HighBridge3558.even34_receipt' depends on axioms: [propext, Quot.sound]
+'HighBridge3558.even274_receipt' depends on axioms: [propext, Quot.sound]
+'HighBridge3558.odd112_receipt' depends on axioms: [propext, Quot.sound]
+'HighBridge3558.odd52_receipt' depends on axioms: [propext, Quot.sound]
+'HighBridge3558.omitted16' depends on axioms: [propext, Quot.sound]
+'HighBridge3558.original_high_to_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighBridge3558.original_high_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
