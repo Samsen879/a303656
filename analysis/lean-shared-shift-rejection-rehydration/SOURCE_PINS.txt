@@ -1,0 +1,20 @@
+# Frozen baseline
+21ca85cc4eb2058ea165ceedabeb60425532a54d  Samsen879/a303656 main
+
+# Byte-matched immutable primary source SHA-256
+4f5cea777d8ad39774c0d10ccaa36e8f6cfbed588508afec4ac54d66fea79bcf  https://github.com/Samsen879/a303656/blob/9081fefb8c5184e35d81a613f2eb11518f6532e1/analysis/lean-sparse-inert-rejection-certificates/A303656Sparse.lean
+a510a7bc7d3bfda9c620231c85b1fd8105670b26b858a5b204663c1a10a15d05  https://github.com/Samsen879/a303656/blob/e982c73fd2b6795592c032ac56d265cb161f2b14/analysis/lean-exact-original-finite-menu/A303656Menu.lean
+45b0b83bac6da3a35501edc351927dae1617af4f5b5a5d70a08b5dff5a90b12a  https://github.com/Samsen879/a303656/blob/227bc53f95a05210b630802a1a7f68f43d9e251f/analysis/lean-weighted-squareclass-transfer-28-34/OriginalSquareclass.lean
+
+# Replay input archive SHA-256
+96127bd423c0aa4dde7062994a61045a0ecdd35296165fb261218d38e4b257bd  A303656LeanSparseRejection.zip
+38c9a9058ff1e0f5a0a4706f13f2667c25ef82e317da0ea6163e40583486772e  A303656LeanFiniteMenu.zip
+312004ce117b36c3549981ce3fec7927c6866d2d0f853337d7187906fdcc1ceb  A303656LeanOddInertNorm3557.zip
+cd42bb123d6f38e1dcd640947bf062808920e073617b8c9f9feed87441248d4f  A303656LeanInertPrimeFreshness3557.zip
+
+
+Public pinned source directories are also accepted with `bash replay.sh SPARSE MENU NORM FRESHNESS`:
+- [SPARSE](https://github.com/Samsen879/a303656/tree/9081fefb8c5184e35d81a613f2eb11518f6532e1/analysis/lean-sparse-inert-rejection-certificates)
+- [MENU](https://github.com/Samsen879/a303656/tree/e982c73fd2b6795592c032ac56d265cb161f2b14/analysis/lean-exact-original-finite-menu)
+- [NORM](https://github.com/Samsen879/a303656/tree/c8d3c85d4701985c003dc958411d345ad4f88966/analysis/lean-odd-inert-norm-exclusion)
+- [FRESHNESS](https://github.com/Samsen879/a303656/tree/fe85cc7da047d5754922c836209a894b5d95aa86/analysis/lean-inert-prime-reflection-freshness)
