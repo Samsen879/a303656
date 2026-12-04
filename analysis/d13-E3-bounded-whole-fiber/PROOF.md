@@ -1,0 +1,143 @@
+# Exact physical fiber of fourteen whole D13 minus owners
+
+This certificate uses the complete \(U\) of tag 1694572635,
+frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d\), and the
+[original receipt at #3570](https://github.com/Samsen879/a303656/tree/10735c66c4be74b6ab104a4b3ae01f8bc9554864).
+The five exact public inputs and their byte pins are in `sources.json`.
+
+Put \(j=3^{22609},\,g=3j,\,B=3^{92378}\), \(A=(B-g)/2,\ S=(B+g)/2\),
+\(A_0=A/g,\ F=f_{34},\,G=f_{36}\), and \(N=S/(gFG)\).
+Use the actual mixed \(E_3=\Phi_{48}(3)\) plus owners from the two
+joint-owner controls. In the common notation \(Kz=N\) the fixed
+plus axes are \((d,t)=(gFz,GK)\) on \(F\), and \((GK,gFz)\) on \(G\).
+The respective literal \((e,k)\) are \((z,K)\) and \((K,z)\).
+The \(E_3\) parts of \(K\) are \(577\cdot769\) and 577, respectively.
+The replay retains the two real cuts, \(T>0\), the original Gaussian
+inverse, \(ab=A,\ dt=S,\ ek=N\), and both exact square differences.
+The full fixed receiver also requires its original ordinary height,
+two heads, 49 exact valuations and 42 inert checks.
+
+## The specified whole-owner chart
+
+For \(C_i=\Phi_i(3)\), take precisely these fourteen whole atoms:
+\[
+ I=\{36,54,72,108,513,612,1836,2584,4104,8721,11628,23256,34884,69768\}.
+\]
+Each divides \(A_0\), is \(1\bmod26\), and the fourteen are pairwise
+coprime. The replay checks these assertions by exact integer
+division and gcd. At the two seeds use the literal normalized
+minus owner
+\[
+ \alpha_0=(b_{\rm anchor}/g)\frac{668356}{1199641}\quad(F),
+ \qquad
+ \alpha_0=(b_{\rm anchor}/g)\frac{8411170}{1998097}\quad(G),
+ \qquad \beta_0=A_0/\alpha_0.
+\]
+The opposite source divisions are checked. In both seeds the
+selected beta owners are exactly
+\[
+ I_0=\{36,54,72,513,4104,34884,69768\}.
+\]
+Only the fourteen named blocks can switch owners. The two frozen
+cofactors of \(\alpha_0,\beta_0\) are left in their original places.
+This gives a precisely specified set of ordinary choices before
+applying height. Internal splits of these atoms and changes outside
+this pool are outside this certificate.
+
+Write \(C_i=3^{w_i}Q_i\), with \(w_i=\varphi(i)\).
+For a new beta owner subset \(J_0\subseteq I\), put
+\(\delta=\sum_{i\in J_0}w_i-\sum_{i\in I_0}w_i\).
+Then \(\beta/\beta_0\) is \(3^\delta\) times a product of
+one or \(Q_i\) for each added-side choice, and one or \(Q_i^{-1}\)
+for each removed-side choice. Taking the product of exact individual
+minima and maxima gives rational bounds, checked in the replay:
+\[
+ \frac{499}{500}\,3^\delta\ \le\ \frac{\beta}{\beta_0}\
+ \le\ \frac{127}{125}\,3^\delta .
+\]
+The original minus coordinate is
+\(L=3\beta-13jA_0/\beta\) on \(F\), and
+\(L=jA_0/\beta-39\beta\) on \(G\).
+It is strictly increasing on the former and decreasing on the latter.
+On each seed the two rational endpoints for \(\delta=0\) are
+inside the original closed \(L\) interval.
+The upper endpoint for \(\delta=-1\) and lower endpoint for
+\(\delta=1\) lie strictly outside on the appropriate sides.
+The plus cut is unchanged because \(K\) is fixed.
+Thus **physical height is exactly the degree equality**
+\[
+ \sum_{i\in J_0}w_i=32778
+\]
+on this chart. Every resulting whole transfer also retains the
+Gaussian inverse, since all moving factors are \(1\bmod26\).
+
+## Six and only six physical choices
+
+The index 69768 is forced because all other degrees sum to 29550.
+The index 54 is forced modulo 12. After removing these two,
+division by 12 gives target 1002. The smaller remaining degrees
+are \(1,2,3,27,16,108\), and the rest are multiples of 48.
+Reduction modulo 48 forces 27 and 108, rules out 16, and
+requires a total of 3 from \(1,2,3\).
+The residual total is 864. Dividing the large degrees by 48
+gives \(\{1,2,9,6,12,18\}\) with target 18, whose only subsets
+are \(\{18\},\{6,12\},\{1,2,9,6\}\).
+In original indices the six choices are therefore:
+
+- Always take \(54,513,4104,69768\).
+- Take either \(\{36,72\}\) or \(\{108\}\).
+- Take one of \(\{34884\}\), \(\{11628,23256\}\),
+  and \(\{1836,2584,8721,11628\}\).
+
+The replay independently checks the complete degree fiber by a
+two-half sum join. It reconstructs each of the six actual integer
+\(\alpha,\beta\) pairs on each label and checks both real endpoints,
+the Gaussian inverse, the quotient gcd owners, the signed square
+differences, and the two native simultaneous norm identities.
+Each row records its own reconstructed receiver heads separately.
+
+## Character image versus the relaxed subgroup
+
+At \(p=97,577,769\), let
+\(\chi_p(x)=x^{(p-1)/3}\bmod p\).
+The replacement \(\{36,72\}\to\{108\}\) has relative character
+\(\eta=(61,1,360)\).
+The large replacement \(\{34884\}\to\{11628,23256\}\) is neutral.
+The replacement with \(\{1836,2584,8721,11628\}\) has
+\(\xi=(1,363,408)\).
+Thus the **actual bounded-height relative image** is
+\[
+ \{1,\eta,\xi,\eta\xi\},
+ \qquad \text{multiplicities }(2,2,1,1).
+\]
+The abstract group generated by the fourteen individual characters
+is \(\langle\eta,\xi\rangle\) of order 9.
+The extra group elements are not supplied by these six physical
+choices. In particular the group relaxation permits \(\xi^2\).
+
+For \(F\), the seed cube value at 577 is 213 and the fixed plus
+signal requires 363. Among the actual choices it stays 213 or
+becomes 1. The relaxed coset would admit the full allowable tuple
+\((35,363,360)\) via \(\xi^2\). Thus all six real \(F\) choices
+are excluded at the cubic level even though the abstract group test
+passes. These six raw pairs have both heads of the original contract
+for their reconstructed receivers.
+
+For \(G\), exactly one real choice passes all three desired cubic
+classes. It uses both \(\eta\) and \(\xi\) and has
+\(\beta\bmod(97,577,769)=(83,338,401)\).
+At 577 the exact beta addresses are \(31,63,514,546\).
+Thus this actual choice fails the full E3 address, although it
+is in the compressed image. Its reconstructed receiver has 64-head
+17. The other five \(G\) choices already fail the cubic test.
+The fixed receiver is excluded for these two exact physical fibers.
+The larger original zero-phase slots and other stock charts remain open.
+
+## Offline replay
+
+Use the five byte-pinned inputs in `sources.json`.
+
+    python3 -I -B replay.py AXES.json BRIDGE.json PHASE.py UPSTREAM.json STOCK.txt | cmp - receipt.json
+
+Only the Python standard library is required. The replay uses the
+fourteen named whole owner atoms and the same three original E3 fields.
