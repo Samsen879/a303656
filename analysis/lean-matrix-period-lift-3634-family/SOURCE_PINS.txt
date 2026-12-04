@@ -1,0 +1,32 @@
+# Frozen baseline
+21ca85cc4eb2058ea165ceedabeb60425532a54d  Samsen879/a303656 main
+
+# Exact published #3634 source hashes
+05d503bda08bdb13c41d328e3e59fcfbbeac1191d6e080561679dc00f7634664  https://github.com/Samsen879/a303656/blob/99123f10574c2167e3d94fd974827c0db3ff23b1/analysis/jr3-unpaid99-native-witness/PROOF.md
+65c95fc289925729b10e38aedb6f72d1c6105d5263d6114e8d7f60aa208d384e  https://github.com/Samsen879/a303656/blob/99123f10574c2167e3d94fd974827c0db3ff23b1/analysis/jr3-unpaid99-native-witness/REPLAY.txt
+2e9644a8786d1ffbc1f760ce6ad5f4aeaff91d3f0465aaa934fd2fda52d96675  https://github.com/Samsen879/a303656/blob/99123f10574c2167e3d94fd974827c0db3ff23b1/analysis/jr3-unpaid99-native-witness/replay.py
+
+# Primary reusable source readback
+9d7b02d7c2a72d5c88d83710e3231ef812e0413826bd4dce4671703a61ddedcf  https://github.com/Samsen879/a303656/blob/9143d0490c532cd59ec3b117e3fb4dc595344b7f/analysis/lean-uniform-odd-depth-generalized-crt/UniformLockJoin.lean
+576784f331dd7f1d4be7a9d25a3c0391c1e87ddbf43181d31a2f2b917e237297  https://github.com/Samsen879/a303656/blob/9143d0490c532cd59ec3b117e3fb4dc595344b7f/analysis/lean-uniform-odd-depth-generalized-crt/CongruenceJoin.lean
+99f4ca7e466f063373f09d78a9189503a8893f363a1102c1621c6a1115d4caf2  https://github.com/Samsen879/a303656/blob/0068f858c69aa084b13c7b4e2dc87563ed259612/analysis/lean-common-split-lock-progression/PellBinary3557.lean
+4f5cea777d8ad39774c0d10ccaa36e8f6cfbed588508afec4ac54d66fea79bcf  https://github.com/Samsen879/a303656/blob/9081fefb8c5184e35d81a613f2eb11518f6532e1/analysis/lean-sparse-inert-rejection-certificates/A303656Sparse.lean
+
+# Replay archive SHA-256
+9aec7bb2a825da47e35a723c0154a3b092c0bed37103d3b552e964594a48d86a  A303656LeanUniformOddDepth.zip
+9d7b55a7a7b2b25346da8cac4b025a7f6ade2494e4552c3d668911fe8466642e  A303656LeanNestedSplit3557.zip
+2c658747a83af239fd46a7c21db658fbe16a8c173d82830c5f334494b9057d4f  A303656LeanSplitLabels3563.zip
+38c9a9058ff1e0f5a0a4706f13f2667c25ef82e317da0ea6163e40583486772e  A303656LeanFiniteMenu.zip
+96127bd423c0aa4dde7062994a61045a0ecdd35296165fb261218d38e4b257bd  A303656LeanSparseRejection.zip
+312004ce117b36c3549981ce3fec7927c6866d2d0f853337d7187906fdcc1ceb  A303656LeanOddInertNorm3557.zip
+cd42bb123d6f38e1dcd640947bf062808920e073617b8c9f9feed87441248d4f  A303656LeanInertPrimeFreshness3557.zip
+
+# Exact public source directories, in replay argument order
+UNIFORM https://github.com/Samsen879/a303656/tree/9143d0490c532cd59ec3b117e3fb4dc595344b7f/analysis/lean-uniform-odd-depth-generalized-crt
+NESTED https://github.com/Samsen879/a303656/tree/0068f858c69aa084b13c7b4e2dc87563ed259612/analysis/lean-common-split-lock-progression
+CLASSIFICATION https://github.com/Samsen879/a303656/tree/f11183a12389ff8662b000f7310f55f533f279a4/analysis/lean-complete-split-label-classification
+MENU https://github.com/Samsen879/a303656/tree/e982c73fd2b6795592c032ac56d265cb161f2b14/analysis/lean-exact-original-finite-menu
+SPARSE https://github.com/Samsen879/a303656/tree/9081fefb8c5184e35d81a613f2eb11518f6532e1/analysis/lean-sparse-inert-rejection-certificates
+NORM https://github.com/Samsen879/a303656/tree/c8d3c85d4701985c003dc958411d345ad4f88966/analysis/lean-odd-inert-norm-exclusion
+FRESHNESS https://github.com/Samsen879/a303656/tree/fe85cc7da047d5754922c836209a894b5d95aa86/analysis/lean-inert-prime-reflection-freshness
+CLOCK https://github.com/Samsen879/a303656/tree/9aca06e65f5ed86aedc0dd95250133bd81873514/analysis/lean-native-1187-double-clock-period-transfer
