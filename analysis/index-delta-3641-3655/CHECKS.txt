@@ -1,0 +1,50 @@
+A303656 #3641–#3655 | read-only index and exact finite verification
+
+PASS: 15 open, unmerged draft heads double-read against the frozen main. #3645 is maintenance only.
+PASS: 98 Git blob identities and byte SHA-256 digests computed (76 cutoff/baseline files and 22 additional pinned inputs).
+PASS: all 14 research package manifests, selected primary dependency pins and exact D13 replay input pins.
+
+Fresh finite replays: exit 0; stdout byte-identical to immutable published receipt.
+PR    bytes    SHA-256                                                            filename
+3641    135    5b51b5aea7d0f899b24db950490988114f3605aaf67ff1eb89d5a215ba5d305a  replay.out
+3642   3836    f0b801c7bd7e8f10c10bccc5f20938eec550d127e20539e9ae57c73f5c3ac8b9  receipt.json
+3643    155    323b4ebefd0fa68f71478c8b06759ef759156446e9d507348e283a66073e0d34  replay.out
+3644    266    3c0f1322e21a80af5fd70073e58f57dc0048249cdc3cefdee46ba79acfe3b042  REPLAY.txt
+3647    118    31b7249fe2dfb979870ebc3e165b7c363b38d323b33fa09a94e8ead30b111f36  replay.out
+3648    211    92deee9ca2580bf90ee5212d0afbe9669bc65087ea9db34c344165bad741f06c  REPLAY.txt
+3649   3082    aea080729c6b06078b51f10871aa168e0a5e2c4cacb1167235ef3867f5b24bb8  receipt.json
+3650    135    9a1047b2d105906de50950195f53f1038209efe4a7dceab150c2b55245a93171  replay.out
+3651    226    1fc0a503382563dffaa28b5b499a7019d7909bafc5cb322bd84df9b70d0e7ba1  REPLAY.txt
+3652   2430    be64b97ed3022fada1e41b521b8dd85093392d928d7cc73b30dfd4405fcff05b  receipt.json
+3653    142    161761530ba578cac82eae2a1985815df1c6078258f48c164e24e24c80d40352  replay.out
+3655    217    9948d0989b068533b57fe647ea0f1ec015f35c5d178a4927d3ae242344c40e04  REPLAY.txt
+
+Reproduction commands run in the immutable source directory from HEADS.tsv, with `set -o pipefail`:
+#3641 python3 -I -B replay.py | cmp - replay.out
+#3642 python3 -I -B replay.py --audit AXES PHASE STOCK LAZY RETURN MINUS_STOCK SPLIT | cmp - receipt.json
+#3643 python3 -I -B replay.py | cmp - replay.out
+#3644 python3 -I -B -O replay.py | cmp - REPLAY.txt
+#3647 python3 -I -B replay.py | cmp - replay.out
+#3648 python3 -I -B -O replay.py | cmp - REPLAY.txt
+#3649 python3 -I -B replay.py AXES PHASE RETURN_REPLAY MINUS_STOCK | cmp - receipt.json
+#3650 python3 -I -B replay.py | cmp - replay.out
+#3651 python3 -I -B -O replay.py | cmp - REPLAY.txt
+#3652 python3 -I -B replay.py AXES PHASE STOCK RETURN_REPLAY | cmp - receipt.json
+#3653 python3 -I -B replay.py | cmp - replay.out
+#3655 python3 -I -B -O replay.py | cmp - REPLAY.txt
+For D13, resolve each named input at the exact commit/path in sources.json and the predecessors recorded in DELTA.json. Interpreting AXES as the pinned #2339 axes file preserves the two distinct fixed receivers.
+
+Previously cold-executed by root with official Lean 4.28.0 Std and published source directories:
+#3646 PASS (root) | 25 axiom rows | 079df32cc0c60cc985dc6fca2f62d743599c1838bdfeb3b5cde3430ff577c355 | bash replay.sh NORM FRESHNESS
+#3654 PASS (root) | 21 axiom rows | 2181f3e0b4c077c0d028a508f01c57bbad0b34a172c85ee4300d292d87737681 | bash replay.sh UNIFORM NESTED CLASSIFICATION MENU SPARSE NORM FRESHNESS
+Use the public directory arguments in README.md and SOURCE_PINS.txt at each immutable head. Primary source pins and axiom logs were checked locally. No Lean executable was available for a duplicate local cold run.
+
+Additional self-contained exact checks: python3 -I -B spotcheck.py
+triangle 49044020354126606921105714113 [(46, (1,)), (22, (-1,)), (6, (1,))]
+same pair after deleting one return component 22 -1 688908179731442 47538 236
+same pair after deleting one return component 46 1 998547031344774 47538 236
+D13 binary image checked at depths 1..11; discriminant-only false positive modulo 19
+RMS exponents and H margins 53/80 77/120 1/240 1/40
+
+The geometry transcripts are finite controls of formulas and native endpoints. The geometric asymptotic arguments remain in the pinned proofs.
+Fixed cutoff only. No GitHub writes, Web Pro, or later draft results.
