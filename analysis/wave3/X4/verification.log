@@ -1,0 +1,7 @@
+PASS git ls-remote confirmed wave3/integration at 21ca85cc4eb2058ea165ceedabeb60425532a54d and PR #50 head at 4548059e32dbbec29cc6bf597bea3591698a380c
+PASS audit_inputs.py checked the original attachment and X4 brief, the four byte-identical pinned files, upstream SHA256SUMS and both normalized witnesses
+PASS audit_inputs.py repeated the same audit through git show in a fresh local Git object store
+PASS python3 verify_cover.py certificates/* verified 32 cover certificates (see cover_check.log)
+PASS python3 verify_results.py checked 58 instances, 32 COVER certificates, and 28 exact UNSAT proofs
+PASS verifier rejected uncovered, duplicate-prime, and composite-prime test certificates
+PASS clean-output replay matched certificates, instances.json, bounds.json, sat_stats.json, tool_versions.json, and results.csv apart from wall-clock timing

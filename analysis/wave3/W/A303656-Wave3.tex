@@ -1,0 +1,718 @@
+% !TeX program = xelatex
+% Single-file edition. Compile twice with XeLaTeX. No external data or figures.
+% Fonts: Latin Modern; Noto Serif CJK SC (FandolSong-Regular fallback).
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=25mm,bottom=26mm,left=29mm,right=29mm,headheight=14pt]{geometry}
+\usepackage{fontspec,amsmath,amsthm,unicode-math}
+\usepackage{booktabs,array,tabularx,fancyhdr,xcolor,hyperref}
+\setmainfont{Latin Modern Roman}
+\setmathfont{Latin Modern Math}
+\IfFontExistsTF{Noto Serif CJK SC}{\newfontfamily\zhfont{Noto Serif CJK SC}}{\newfontfamily\zhfont{FandolSong-Regular}}
+\definecolor{ink}{HTML}{193B50}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={Two squares and powers of three and five},pdfsubject={Frozen Wave 3 mathematical review draft}}
+\urlstyle{same}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Two squares and powers of three and five}\fancyhead[R]{\small A303656}
+\fancyfoot[L]{\footnotesize Wave 3 \enspace/\enspace review draft}\fancyfoot[R]{\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{2pt plus 0.5pt}
+\setcounter{tocdepth}{1}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\theoremstyle{definition}\newtheorem{conj}[thm]{Conjecture}
+\newcommand{\Z}{\mathbb Z}\newcommand{\F}{\mathbb F}\newcommand{\G}{\widehat{\mathbb Z}}
+\newcommand{\E}{\mathcal E}\newcommand{\W}{\mathcal W}
+\newcommand{\Haar}{H}\newcommand{\Ex}{\mathbb E}\newcommand{\Prb}{\mathbb P}
+\newcommand{\ord}{\operatorname{ord}}\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\supp}{\operatorname{supp}}\newcommand{\ind}{\mathbf1}
+\newcommand{\LP}{\mathrm{LP}}\newcommand{\POS}{\mathrm{POS}}
+\newcommand{\pin}[2]{\href{\csname pin#1\endcsname}{#2}}
+\newcommand{\source}[2]{\textup{\pin{#1}{[#2]}}}
+\newcommand{\loc}[1]{\textit{#1.}\enspace}
+\newcommand{\cardline}[2]{\par\noindent\textbf{#1}\quad #2\par}
+\raggedbottom
+% Immutable source locators follow.
+\expandafter\def\csname pin166\endcsname{https://github.com/Samsen879/a303656/blob/e758a42be8f61cc3ee5091f3ee6e2b04a195aefe/analysis/squarefree_zero_665/README.md}
+\expandafter\def\csname pin197\endcsname{https://github.com/Samsen879/a303656/blob/9fdecea0dffc32192dba31318407beedea1d32eb/analysis/r9_actual_gaussian_correlation/README.md}
+\expandafter\def\csname pin208\endcsname{https://github.com/Samsen879/a303656/blob/44bbb5b97bad5ff75649cb48895be9ed92d0f390/analysis/r10_actual_gaussian_growing_profile/README.md}
+\expandafter\def\csname pin212\endcsname{https://github.com/Samsen879/a303656/blob/6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60/analysis/r10_actual_sun_exception_density/README.md}
+\expandafter\def\csname pinFinite\endcsname{https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/docs/FINITE_COMPUTATIONS.md}
+\expandafter\def\csname pinV\endcsname{https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf}
+\expandafter\def\csname pinA2\endcsname{https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf}
+\expandafter\def\csname pinR1\endcsname{https://github.com/Samsen879/a303656/blob/fa27c5442f05935568fc614fd261ce3909920646/analysis/wave3/R1/card.md}
+\expandafter\def\csname pinR2\endcsname{https://github.com/Samsen879/a303656/blob/4812922ceaaca845b59d21f87cdb61acac6e1da2/analysis/wave3/R2/card.md}
+\expandafter\def\csname pinR3\endcsname{https://github.com/Samsen879/a303656/blob/d7100501ad1a6bce88999055966fcb2d01354c4d/analysis/wave3/R3/card.md}
+\expandafter\def\csname pinR4\endcsname{https://github.com/Samsen879/a303656/blob/4641caa8b62bd9abf8da5a14e8c7c31fcf3c8520/analysis/wave3/R4/card.md}
+\expandafter\def\csname pinR1rep\endcsname{https://github.com/Samsen879/a303656/blob/fa27c5442f05935568fc614fd261ce3909920646/analysis/wave3/R1/report.md}
+\expandafter\def\csname pinR2rep\endcsname{https://github.com/Samsen879/a303656/blob/4812922ceaaca845b59d21f87cdb61acac6e1da2/analysis/wave3/R2/report.md}
+\expandafter\def\csname pinR3rep\endcsname{https://github.com/Samsen879/a303656/blob/d7100501ad1a6bce88999055966fcb2d01354c4d/analysis/wave3/R3/report.md}
+\expandafter\def\csname pinR4rep\endcsname{https://github.com/Samsen879/a303656/blob/4641caa8b62bd9abf8da5a14e8c7c31fcf3c8520/analysis/wave3/R4/report.md}
+\expandafter\def\csname pinA2audit\endcsname{https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__a2_independent_audit.md}
+\expandafter\def\csname pinPSfix\endcsname{https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md}
+\expandafter\def\csname pinTyped\endcsname{https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__c21_typed_target_invariant.md}
+\expandafter\def\csname pinC21\endcsname{https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/c21_frozen/PROOF.md}
+\expandafter\def\csname pinTriage\endcsname{https://github.com/Samsen879/a303656/blob/d02d4ead2f4a93c640d17040f42cc0ee838a32f6/analysis/wave3/TRIAGE/report.md}
+\expandafter\def\csname pinStatus\endcsname{https://github.com/Samsen879/a303656/blob/d02d4ead2f4a93c640d17040f42cc0ee838a32f6/analysis/wave3/TRIAGE/STATUS.md}
+\expandafter\def\csname pinPR\endcsname{https://github.com/Samsen879/a303656/blob/4548059e32dbbec29cc6bf597bea3591698a380c/analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md}
+\expandafter\def\csname pinSC\endcsname{https://github.com/Samsen879/a303656/blob/75a9f606000b77cfa6592e15880e9d2fdc8e21af/analysis/wave3/N1a/REPORT.md}
+\expandafter\def\csname pinSCref\endcsname{https://github.com/Samsen879/a303656/blob/2e06e5c57bebe50bf911c9de83e01bdb0294f0bb/analysis/wave3/REF-N1a/card.md}
+\expandafter\def\csname pinL1\endcsname{https://github.com/Samsen879/a303656/blob/019498643646eb6b444a358b44be344a050aafc4/analysis/wave3/L1/REPORT.md}
+\expandafter\def\csname pinX2\endcsname{https://github.com/Samsen879/a303656/blob/ac33b20b8eec2ab8220ac62a9302a57cb6abe32a/analysis/wave3/X2/README.md}
+\expandafter\def\csname pinX2arch\endcsname{https://github.com/Samsen879/a303656/blob/ac33b20b8eec2ab8220ac62a9302a57cb6abe32a/analysis/wave3/X2/ARCHIVE.md}
+\expandafter\def\csname pinX2replay\endcsname{https://github.com/Samsen879/a303656/blob/ac33b20b8eec2ab8220ac62a9302a57cb6abe32a/analysis/wave3/X2/REPLAY.md}
+\expandafter\def\csname pinX3\endcsname{https://github.com/Samsen879/a303656/blob/2ac64dc2b1b939b3da19805a8491ef6cc2cba0d5/analysis/wave3/X3/README.md}
+\expandafter\def\csname pinX3b\endcsname{https://github.com/Samsen879/a303656/blob/76809c6124ce76df5aeb2e4321203299b9267979/analysis/wave3/X3b/certified.md}
+\expandafter\def\csname pinX4\endcsname{https://github.com/Samsen879/a303656/blob/0fe8040a8a56b8b5bbd995a981aa40ebc1c9d6cf/analysis/wave3/X4/README.md}
+\expandafter\def\csname pinX6\endcsname{https://github.com/Samsen879/a303656/blob/91708a29f7d3e3b53ec41498aa796ce13b238758/analysis/wave3/X6/LemmaL4.lean}
+\expandafter\def\csname pinCustody\endcsname{https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/SOURCE_CUSTODY.md}
+\expandafter\def\csname pinMain\endcsname{https://github.com/Samsen879/a303656/tree/21ca85cc4eb2058ea165ceedabeb60425532a54d}
+\expandafter\def\csname pinPRtree\endcsname{https://github.com/Samsen879/a303656/tree/4548059e32dbbec29cc6bf597bea3591698a380c}
+\expandafter\def\csname pinCatalogue\endcsname{https://github.com/Samsen879/a303656/blob/4548059e32dbbec29cc6bf597bea3591698a380c/analysis/acp_wave2_2026_11_16/source/acp_packet/certs/catalogue_B32768.json}
+\expandafter\def\csname pinBudget\endcsname{https://github.com/Samsen879/a303656/blob/4548059e32dbbec29cc6bf597bea3591698a380c/analysis/acp_wave2_2026_11_16/source/acp_packet/certs/theoremR_K146.json}
+\expandafter\def\csname pinSun\endcsname{https://arxiv.org/pdf/1701.05868v10}
+\expandafter\def\csname pinOEIS\endcsname{https://oeis.org/A303656}
+\expandafter\def\csname pinPS\endcsname{https://math.dartmouth.edu/~carlp/PDF/paper128.pdf}
+\expandafter\def\csname pinChamizo\endcsname{https://doi.org/10.1007/s00009-021-01959-3}
+\expandafter\def\csname pinBHKM\endcsname{https://arxiv.org/pdf/1109.6539v2}
+
+\begin{document}
+\thispagestyle{empty}
+\begin{center}
+{\small\sffamily Research note \quad$\cdot$\quad Frozen Wave 3 review draft}\\[10pt]
+{\LARGE\bfseries Two squares and powers of three and five}\\[5pt]
+{\large A conditional density-one theorem for Sun's conjecture}\\[10pt]
+{\small 4 December 2026}
+\end{center}
+\begin{center}\setlength{\fboxsep}{7pt}
+\fbox{\parbox{0.89\linewidth}{\centering\bfseries These arguments were produced and checked by AI systems; human review is pending}}
+\end{center}
+
+\begin{abstract}
+Let $\E$ consist of the integers $n>1$ that have no representation as $a^2+b^2+3^c+5^d$ with $a,b,c,d\ge0$. If at most 146 primes $p>3$ with $p\equiv3\bmod4$ satisfy $3^{p-1}\equiv5^{p-1}\equiv1\pmod {p^2}$, then $\#(\E\cap[2,x])=o(x)$. The proof relates a weighted count on ordinary integers to the support of a probability law on $\G$. For this law, almost-everywhere positivity is equivalent to positivity on every finite residue class. A finite zero would require at least 147 distinct primes of the indicated kind whose squares divide its modulus. We give the exact hypotheses of these implications, the finite certificates on which the last one depends, and the separate CRT condition that would produce integer counterexamples. The simultaneous prime-count hypothesis and the unrestricted fixed-target covering question remain open. An earlier unconditional upper limsup of $664964/10^9$ applies on real dyadic windows and within every fixed class modulo 216.
+\end{abstract}
+
+\section{The integer question}\label{sec:sun}
+\begin{conj}[Sun, Conjecture 4.1(i)]
+For every integer $n>1$ there exist $a,b,c,d\in\Z_{\ge0}$ such that
+\begin{equation}\label{eq:sun}
+n=a^2+b^2+3^c+5^d .
+\end{equation}
+\end{conj}
+Sun's sequence A303656 counts representations with $a\le b$. Ordering the square coordinates has no effect on existence. Allowing a zero exponent matters already at $n=2$, where both powers are $1$ and both squares vanish. The quantifier in the conjecture includes integers in arbitrarily thin exceptional sets. \source{Sun}{Sun, Conj.\ 4.1(i)} \source{OEIS}{A303656}
+
+There are two sources for the contiguous numerical range. Sun reported in 2022 that Jiao-Min Lin had verified $2\le n\le240\,000\,000\,000$. The frozen project record describes two independently written C++ scanners of the original representation covering
+\[
+240\,000\,000\,001\le n\le241\,600\,000\,000.
+\]
+The second interval contains $1\,600\,000\,000$ consecutive integers. Across five manifested datasets the record counts $1\,853\,000\,000$ distinct tested integers, all represented. The union of those datasets need not itself be an interval. Together the reported historical verification and the adjoining project scan give continuous coverage from 2 through $241\,600\,000\,000$. Their provenance is different. \source{OEIS}{Sun's July 2022 entry} \source{Finite}{frozen finite ledger, F-001}
+
+Call a prime $p>3$ \emph{inert} here when $p\equiv3\bmod4$, referring to $\mathbb Z[i]$. Define
+\begin{equation}\label{eq:W}
+\W=\{p>3:\ p\text{ prime},\ p\equiv3\bmod4,\
+       p^2\mid 3^{p-1}-1,\ p^2\mid 5^{p-1}-1\}.
+\end{equation}
+These are the inert primes \emph{joint-nonregular} for the two bases. For $b=3,5$ set $d_b=\ord_p b$. Since $p\nmid(p-1)/d_b$, lifting the exponent gives $v_p(b^{d_b}-1)=v_p(b^{p-1}-1)$. Thus membership of $\W$ is equivalently the failure of first-order lifting in both bases. For an inert $p>3$ at least one valuation is exactly one unless $p\in\W$.
+
+\begin{thm}[Conditional density one]\label{th:main}
+If $\#\W\le146$, the natural density of $\E$ is zero. Equivalently, under this hypothesis the number of integers $2\le n\le x$ admitting \eqref{eq:sun} is $x-o(x)$.
+\end{thm}
+
+The arithmetic input counts distinct primes, with no bound on their size. The argument proceeds from an arbitrary fixed modulus to an almost-everywhere statement on targets, and from there to ordinary integers. A congruence test at one large modulus would not suffice. Section~\ref{sec:V} gives the last transfer. Section~\ref{sec:model} constructs the law and proves the two finite-to-limit implications. Section~\ref{sec:consequences} assembles the proof and gives the integer obstruction with its different quantifiers. The covering problem in Section~\ref{sec:open} is open even after the local incidence bounds are imposed. Section~\ref{sec:evidence} records the separate unconditional estimate, reproducible finite checks and the two outstanding human review priorities.
+
+\section{From weighted counts to upper density}\label{sec:V}
+Write $r_2(t)=\#\{(a,b)\in\Z^2:a^2+b^2=t\}$, with $r_2(t)=0$ for $t<0$ and $r_2(0)=1$. Taking absolute values of $a,b$ preserves the positive support of this weight. For integer $X$ put
+\[
+ J_X=[X,2X]\cap\Z,\qquad
+ \|g\|_{2,X}^2=\frac1X\sum_{n\in J_X}|g(n)|^2.
+\]
+There are $X+1$ summands. Define $s(c,d)=3^c+5^d$, $D(y)=\{(c,d)\in\Z_{\ge0}^2:s(c,d)\le y\}$ and
+\begin{equation}\label{eq:ZX}
+ Z_X(n)=\frac{1}{|D(X/2)|}\sum_{(c,d)\in D(X/2)}r_2(n-s(c,d)).
+\end{equation}
+All limits involving this expression take $X$ sufficiently large that its denominator is positive. Equal values of $s$ from different exponent pairs carry their full multiplicities.
+
+\subsection{The analytic input}
+Let $G=\G$ carry Haar probability $H$. In the notation of Section~\ref{sec:model}, $f_q$ is the finite residue density of an eventual output law, multiplied by $\pi$, and $f_\infty$ is its $L^2(H)$ density with the same normalization. The following is the precise weighted input extracted from the reconstructed V proof.
+
+\begin{thm}[V, weighted approximation]\label{th:weighted}
+There exists a nonnegative $f_\infty\in L^2(G,H)$ of integral $\pi$. For every fixed $q\ge1$, $f_q=\Ex_H(f_\infty\mid n\bmod q)$, and
+\begin{equation}\label{eq:fixedV}
+ \lim_{\substack{X\to\infty\\ X\in\mathbb N}}\|Z_X-f_q\|_{2,X}^2
+       =\|f_\infty-f_q\|_{2,H}^2
+       =\|f_\infty\|_{2,H}^2-\|f_q\|_{2,H}^2 .
+\end{equation}
+In particular $f_{j!}\to f_\infty$ in $L^2$ and almost surely. For the growing-modulus version let $u=\log\log X$,
+\[
+ Y=\left\lfloor\frac{u}{16\log 2}\right\rfloor,\qquad
+ q_X=2^{\lceil\log_2Y\rceil}\lcm\{d\le Y:d\text{ odd}\}.
+\]
+As $X\to\infty$, for each fixed $0<\varepsilon<25/96$,
+\begin{equation}\label{eq:Q15}
+ q_X\le2(\log X)^{1/4},\qquad
+ \|Z_X-f_{q_X}\|_{2,X}^{\,2}
+       \ll_\varepsilon \frac{\log\log u}{\log u}.
+\end{equation}
+\end{thm}
+
+\begin{proof}[Proof and analytic source]
+The full proof is \source{V}{V, §§2--5, (11)--(19), (Q.1), (Q.14)--(Q.15)}, audited in \source{R1}{R1}. We give the moment calculation that fixes the analytic input and normalizations. For an integer $m=2^k m_0>0$ with $m_0$ odd, put
+\[
+ \kappa(m)=
+ \begin{cases}1&k=0,\\2-3/2^k&k\ge1,\end{cases}
+ \qquad \Gamma(m)=8\kappa(m)\sum_{d\mid m_0}d^{-1}.
+\]
+Chamizo's shifted correlation theorem, with the admissible spectral exponent $7/64$, gives, uniformly for $1\le m\le y$,
+\begin{equation}\label{eq:cham}
+ \sum_{0\le t\le y}r_2(t)r_2(t+m)
+       =y\Gamma(m)+O_\varepsilon(y^{71/96+\varepsilon}).
+\end{equation}
+Here $\kappa(2)=1/2$, so removing the dyadic dependence changes the constant. The indicated uniform specialization is derived in V, §2.1, from Theorem 1.1 and Lemma 2.3 of the published paper. \source{Chamizo}{Chamizo}
+
+For distinct shifts $2\le s'<s\le X/2$, set $m=s-s'$. The two prefix endpoints in the closed interval sum are $2X-s$ and $X-s-1$. Even the smaller is at least $m$, since $X-2s+s'-1\ge1$. Their difference is $X+1$. Subtraction in \eqref{eq:cham} and normalization by $X$ therefore give
+\[
+ \frac1X\sum_{n\in J_X}r_2(n-s)r_2(n-s')
+   =(1+1/X)\Gamma(m)+O_\varepsilon(X^{-25/96+\varepsilon}).
+\]
+This error survives averaging over exponent pairs with the same order of magnitude. Equal numerical shifts are handled separately. In the inner rectangle $3^c,5^d\le X/4$ their contribution to the normalized second moment is $O(1/\log X)$, using the collision bound and $\sum_{t\le y}r_2(t)^2=4y\log y+O(y)$ (V, §§2.3--2.4).
+
+For distinct shifts the odd divisors in $\Gamma$ can be composite. Here is the uniform integrability argument in V, Lemmas T1--T4. Write $d_0=d/5^{v_5(d)}$, with $\ord_1 5=1$. On a rectangle with $L_5$ consecutive exponents of 5, two independent random labels with shifts $s,s'$ satisfy
+\[
+ \Prb(d\mid s-s')\le (\ord_{d_0}5)^{-1}+L_5^{-1}.
+\]
+Indeed, after prescribing three of the four exponents, the fourth solves at most one congruence class modulo $\ord_{d_0}5$. The series $\sum_d(d\,\ord_{d_0}5)^{-1}$ converges. To see this, first take $(d,5)=1$. Each $d$ of order at most $T$ divides $P_T=\prod_{k\le T}(5^k-1)$. Thus their reciprocal sum is at most $\sigma_{-1}(P_T)\ll\log\log(3P_T)\ll\log(T+2)$. Partial summation gives convergence, and summing the omitted powers of 5 costs a factor $5/4$.
+
+Let $T_5(Y)$ be the tail of this series over $d>Y$. In the off-diagonal moment, sum first over $Y<d\le X^\delta$ using the displayed probability bound. The result is at most $T_5(Y)+(1+\delta\log X)/L_5$. For $d>X^\delta$ and $s\ne s'$, the divisor bound gives $\sum_{d\mid |s-s'|,\ d>X^\delta}1/d\ll_\delta X^{-\delta/2}$. Since $L_5\sim\log X/\log5$, take $X\to\infty$ first, then $\delta\downarrow0$, then $Y\to\infty$. This order of limits only needs the divisor estimate for fixed $\delta$.
+
+V, §4.1 identifies the resulting second moment $C$ with $\lim_{j\to\infty}\|f_{j!}\|_{2,H}^2$. At fixed $q$, counting lattice points in a disk in each pair of residue classes gives the progression mean: for $\beta_q(t)=q^{-1}\#\{a,b\bmod q:a^2+b^2\equiv t\bmod q\}$,
+\[
+ \sum_{\substack{0\le m\le y\\m\equiv t\bmod q}}r_2(m)
+       =\frac{\pi y}{q}\beta_q(t)+O_q(\sqrt y+1).
+\]
+Consequently the mixed moment of $Z_X$ against $f_q$ tends to $\|f_q\|_{2,H}^2$. Periodicity gives the same limit for the empirical second moment of $f_q$. Expansion of the square yields \eqref{eq:fixedV}. There are $O(\log X)$ labels between the rectangle and the curved domain in \eqref{eq:ZX}, compared with $\asymp(\log X)^2$ in the rectangle. Minkowski's inequality and the diagonal moment control that boundary in $L^2$. The uniform truncation estimates in V, §5 then give \eqref{eq:Q15}. The rate is for the \emph{squared} error.
+\end{proof}
+
+\subsection{Returning to the exceptional set}
+\begin{prop}[V, one-sided transfer]\label{th:V}
+For integer $X$ on the closed windows above,
+\[
+ \limsup_{X\to\infty}\frac{\#(\E\cap J_X)}{X}
+       \le H\{f_\infty=0\}.
+\]
+\end{prop}
+\begin{proof}
+An exception forces $Z_X(n)=0$. Fix $q$ and $\delta>0$. Where $f_q(n)>\delta$, such an $n$ contributes at least $\delta^2$ to the squared discrepancy. Equidistribution of residue classes for fixed $q$ and \eqref{eq:fixedV} give
+\[
+ \limsup_X X^{-1}\#(\E\cap J_X)
+ \le H(f_q\le\delta)+\delta^{-2}\|f_\infty-f_q\|_{2,H}^2.
+\]
+The first term is at most $H(f_\infty\le2\delta)+\delta^{-2}\|f_\infty-f_q\|_{2,H}^2$. Send $q=j!$ to infinity, then $\delta$ down to zero. Continuity of measure from above completes the proof. Strictly positive weighted counts can tend to zero. The corresponding native converse from positive Haar zero mass to positive upper exceptional density is open. \source{V}{V, §7} \source{R1}{R1}
+\end{proof}
+
+\begin{lem}[Dyadic to natural upper density]\label{th:dyadic}
+If $A\subseteq\mathbb N$ satisfies $\limsup_{m\to\infty}m^{-1}\#(A\cap[m,2m])\le\eta$ for integers $m$, then $\limsup_{x\to\infty}x^{-1}\#(A\cap[1,x])\le\eta$.
+\end{lem}
+\begin{proof}
+Fix $\delta>0$ and choose $m_0$ beyond which the closed-window count is at most $(\eta+\delta)m$. Write $B(N)=\#(A\cap[1,N])$. With $m=\lfloor N/2\rfloor\ge m_0$, the part above $m$ is covered by $[m,2m]$ and at most one further integer. Thus $B(N)\le B(m)+(\eta+\delta)m+1$. Iterate to the first $m<m_0$ (equivalently absorb the final $N<2m_0$ into the initial segment). The successive halves sum to at most $N$, and the number of endpoint errors is $O(\log N)$. Hence $B(N)\le 2m_0+(\eta+\delta)N+O(\log N)$. Take $N=\lfloor x\rfloor$, divide by $x$, and send $\delta$ to zero. This argument also controls upper limits along $x$ between powers of two.
+\end{proof}
+
+\section{The eventual model and finite obstructions}\label{sec:model}
+\subsection{One pair of exponents for all primes}
+For $b\in\{3,5\}$ let $T_b:G\to G$. Its coordinate at a prime $p\ne b$ is defined modulo $p^k$ by $b^{\,\gamma\bmod\ord_{p^k}b}$ for $\gamma\in G$. Its coordinate at $b$ is zero. These definitions are compatible under reduction. The latter convention is the eventual value modulo every $b^k$ of an ordinary power with increasing exponent. In particular $T_b(0)_b=0$, whereas the ordinary integer $b^0$ is $1$. Confusing these two conventions would change the integer obstruction.
+
+Take four independent Haar variables $\alpha,\beta,U,V$ on $G$. Write
+\[
+ S=T_3(\alpha)+T_5(\beta),\qquad
+ \mu=\operatorname{Law}(S),\qquad
+ \rho=\operatorname{Law}(S+U^2+V^2).
+\]
+The same $\alpha,\beta$ occur at all the primes. For instance, an order at one prime may have a factor 3, so a condition on that order reads a digit of the exponent that can also affect the target at 3. With $\mu_q$ the \emph{probability mass function} of $S\bmod q$, put
+\begin{align}
+ F_q(r)&=q\rho(r+qG)=\sum_{s\bmod q}\mu_q(s)\beta_q(r-s),\label{eq:fq}\\
+ &=\int_{G^2}\prod_{p^k\Vert q}\beta_{p^k}\bigl(r-S_p(\alpha,\beta)\bigr)\,dH(\alpha)dH(\beta),
+ \qquad f_q=\pi F_q.\nonumber
+\end{align}
+The product comes from CRT for the square variables \emph{conditional on} the exponents. Integrating each factor against a new pair of exponents would give a different model. Because $q^{-1}\sum_r\beta_q(r)=1$, the mean of $F_q$ is one. Cylinder consistency and the $L^2$ bound in Theorem~\ref{th:weighted} identify $\rho=F\,dH$ and $f_\infty=\pi F$: their integrals on every residue cylinder agree. This identifies V and A2 at the level of measures and constants. \source{A2}{A2, §§2--3} \source{V}{V, §§3--4}
+
+Define the two assertions
+\[
+ \LP:\quad F_q(r)>0\text{ for every }q\ge1,\ r\bmod q,\qquad
+ \POS:\quad H(F>0)=1 .
+\]
+At finite level the integrand in \eqref{eq:fq} is nonnegative and locally constant on the compact exponent space. It follows that positivity is equivalent to one compatible exponent pair with positive local norm factors everywhere, and hence to a positive-measure clopen set of such pairs. There are no exceptional individual exponent points hidden by this finite integral.
+
+\subsection{What A2 proves about the zero set}
+\begin{thm}[A2, corrected support theorem]\label{th:A2}
+Let $K=\supp\rho$. Regard $\{F_q=0\}$ as the union of the corresponding residue cylinders in $G$. Then
+\begin{align}
+ G\setminus K&=\bigcup_{q\ge1}\{F_q=0\} &&\text{pointwise},\label{eq:support}\\
+ \{F=0\}&=G\setminus K &&\text{up to an $H$-null set}.\label{eq:AE}
+\end{align}
+In particular $\LP\iff K=G\iff\POS$.
+\end{thm}
+\begin{proof}
+The residue cylinders form a countable base of the topology. A point outside the support has a zero-mass basic neighborhood, which proves \eqref{eq:support}. Since $F\ge0$, $F$ vanishes almost everywhere on their union. The reverse inclusion in \eqref{eq:AE} is the substantive assertion.
+
+\loc{Uniform conditional moment} Let $\mathcal F_P$ reveal the \emph{complete target coordinates} $x_p\in\Z_p$ for $p\le P$, and write $L_P=\Ex(F\mid\mathcal F_P)$. Theorems 10 and 11 of A2 supply
+\begin{equation}\label{eq:relative}
+       \Ex(F^2\mid\mathcal F_P)\le C_0 L_P^2\qquad(P\ge5)
+\end{equation}
+with $C_0$ independent of $P$ and the low coordinates. We recall why it is possible to normalize by the possibly small $L_P$. First condition on all \emph{exponent} coordinates below the cutoff, denoted by $\theta$. For a conductor $d$ relatively prime to $Q_P=\prod_{\ell\le P}\ell$, put $r_P(t)=\prod_{\ell>P}\ell^{v_\ell(t)}$. The conditional base-5 orbit has exactly $r_P(\ord_d5)$ equally likely points. Summing the squared Fourier transform of this probability over all $d$ numerators gives $d/r_P(\ord_d5)$. At primitive odd conductor $d$ the squared Fourier coefficient of the two-square noise is $d^{-2}$. Dropping the base-3 Fourier factor, whose absolute value is at most one, gives for the conditional high-coordinate density $g_\theta$
+\[
+ \|g_\theta\|_2^2\le\sum_{(d,Q_P)=1}\frac1{d\,r_P(\ord_d5)}\le C_0,
+\]
+with $\ord_1 5=1$ for the constant term. Conditioning on $\theta$ determines all low shift coordinates, because the orders at $p^k$ divide $p^{k-1}(p-1)$ for unit bases. The conditional output density at low target $x$ is a mixture of $g_\theta$ with nonnegative low-output likelihood weights $k_\theta(x)$. Their integral is $L_P(x)$. On $L_P(x)>0$, divide by this integral and apply Jensen in $L^2$ to the resulting probability mixture. On $L_P(x)=0$, nonnegativity gives vanishing. This yields the relative inequality \eqref{eq:relative}. \source{A2}{A2, Thms.\ 9--11} \source{A2audit}{frozen A2 audit, items 3--5}
+
+\loc{The corrected analytic source} The smooth-order input concerns
+$L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\ord_p b)\le y\}$ for fixed $b$. Pomerance--Shparlinski, Theorem 3, gives
+\[
+ L_b(x,y)\ll_b\frac{u\,\varrho(u/2)}{\log(2u)}\,\pi(x),\qquad
+ u=\frac{\log x}{\log y},\qquad
+ \exp\sqrt{\log x\,\log\log x}\le y\le x ,
+\]
+with $\varrho$ the Dickman function. The printed theorem on p.~344 uses base 2. The extension to a fixed integer base is on p.~346. The radical covers both factors. The corrected supporting shell sum ends at $\lfloor\log(y/z_0)\rfloor$ for $z_0=\exp((\log\log x)^2)$. Bounded $u$ is treated by the trivial bound with a uniform constant on the compact range. \source{PS}{Pomerance--Shparlinski} \source{PSfix}{frozen source correction, §§1--2}
+
+For clarity about uniformity, the correction applies the published estimate only up to $X_0=y^{8\log\log y}$ for large $y$. Above $X_0$, the product of primes of exact order $t$ divides $b^t-1$. This controls orders $t\le\sqrt{X_0}$. For larger smooth $t$ a Rankin estimate for $\sum\log(2t)/t$ supplies the remaining bound. Together these give $\sum_{p>y,\ P^+(\ord_p b)\le y}p^{-1}\ll_b1$ (with $p\nmid b$). For $T\ge1$, the rough conductors with $r_P(\ord_d5)\le T$ therefore satisfy
+\[
+ \sum_{\substack{(d,Q_P)=1\\r_P(\ord_d5)\le T}}\frac1d
+       \ll\max\left(1,\frac{\log T}{\log P}\right).
+\]
+The Euler-product majorant counts all powers of each allowed prime. Integration against $dT/T^2$ proves the bound uniform in $P$ used in \eqref{eq:relative}. The full tail estimates, including the finite ranges and bounded $y$, are supplied in \source{PSfix}{frozen correction, §§3--5}.
+
+\loc{Detection on complete coordinates} On $L_P>0$, conditional Cauchy--Schwarz gives
+\[
+ L_P^2=\Ex(F\ind_{\{F>0\}}\mid\mathcal F_P)^2
+    \le \Ex(F^2\mid\mathcal F_P)\Prb(F>0\mid\mathcal F_P).
+\]
+The conditional probability is consequently at least $C_0^{-1}$. As the prime cutoff grows, these conditional probabilities converge almost surely to $\ind_{\{F>0\}}$. At almost every point with $F=0$ there must be a cutoff with $L_P=0$. Conversely $L_P=0$ forces $F=0$ almost everywhere there. This proves detection on finitely many complete prime coordinates. Each such coordinate still contains infinitely many digits.
+
+\loc{Finite precision} Proposition 13 of A2 supplies a locally constant version of each $L_P$. For a finite prime set fix the two exponent residues modulo integers killing all relevant tame periods, with even periods chosen as needed at 2. Write the exponents as $a+M_3\gamma$, $b+M_5\delta$. At a unit-base prime the remaining primary variable sweeps an additive ball about the actual power at the fixed representative. The depths are finite by lifting the exponent. At its own prime the corresponding base contributes zero, and the other base still supplies a finite-depth ball. The two independent balls add to the larger ball. After the common residues have been fixed, different primes use independent remaining primary variables. Each conditional shift law is therefore invariant under a product of open additive subgroups. There are finitely many residue choices, so a common open subgroup works for their mixture and for its convolution with the norm noise. This proves local constancy of the finite-prime marginal. A zero of this version of $L_P$ lies in a zero-mass residue cylinder. Combining this with the previous paragraph yields \eqref{eq:AE}. A nonempty open cylinder has positive Haar measure, giving the stated equivalence. \source{A2}{A2, Thm.\ 12 and Prop.\ 13} \source{R2}{R2}
+\end{proof}
+
+\subsection{Local norm support at a fixed target}
+For an inert prime $p$ and precision $k\ge1$ one has
+\begin{equation}\label{eq:odd}
+ \beta_{p^k}(r)=0\iff v_p(r)<k\ \text{and }v_p(r)\text{ is odd}.
+\end{equation}
+Here $r\equiv0\bmod p^k$ always passes. Indeed $p\mid a^2+b^2$ forces $p\mid a,b$, allowing removal of $p^2$. A nonzero norm modulo $p$ has a nonsingular representation and lifts through every precision. At a split odd prime the transformation $(a,b)\mapsto(a+ib,a-ib)$ with $i^2=-1$ is invertible modulo $p^k$. Taking one coordinate to be a unit shows $\beta_{p^k}(r)\ge1-1/p$ for all $r$. Thus those factors may be discarded in a test for support. Their values can affect the mass. \source{R4}{R4, L1} \source{212}{\#212, split factors}
+
+\begin{lem}[Depth and center of an inert fibre]\label{lem:lift}
+For inert $p>3$ let $w=\min_{b=3,5}v_p(b^{p-1}-1)$. On fixing only the two tame exponents $a_0\bmod\ord_p3$ and $b_0\bmod\ord_p5$, the whole class fails at $A\bmod p^k$ precisely if $v_p(A-\tau)$ is odd and strictly less than $\min(k,w)$, where $\tau=\omega(3)^{a_0}+\omega(5)^{b_0}$ and $\omega$ denotes the Teichmüller lift. If $p\in\W$, then for each $z\bmod p$ there exists a \emph{single} lift $A_p\bmod p^2$ for which every exponent pair on $S_p\equiv z\bmod p$ has $v_p(A_p-S_p)=1$.
+\end{lem}
+\begin{proof}
+The principal unit part of each power varies with its own $p$-primary exponent, independently of the tame data. Its law is uniform on its principal-unit ball, hence additive Haar on the corresponding ball. Their sum is Haar on $\tau+p^w\Z_p$. Below depth $w$ the valuation is fixed. At depth $w$ or higher the ball meeting $A+p^k\Z_p$ has positive supporting mass, and when $k\le w$ congruence at depth $k$ suffices. This proves the strict cutoff using \eqref{eq:odd}. If $p\in\W$, both multiplicative orders modulo $p^2$ equal those modulo $p$. For a fixed sum $z\bmod p$ there are at most $p-1$ admissible ordered base-power pairs: the first unit determines the second. Each occupies one lift of $z$, including all parities collectively. Choose one of the $p$ lifts outside this list. Its residual is divisible by $p$ exactly once throughout the fibre. \source{R4rep}{R4 report, §2} \source{R3}{R3, H1}
+\end{proof}
+
+The center changes when other primes refine the exponents. On a common cell $\alpha=i+2(a+N_3U)$, $\beta=j+2(b+N_5V)$, where the $N_b$ contain the relevant tame half-periods, put
+\[
+ s_{p,0}=3^{i+2a}+5^{j+2b},\qquad
+ d_p=\min\{k,v_p(9^{N_3}-1),v_p(25^{N_5}-1)\}
+\]
+at inert $p>3$. Averaging the finite kernel over the resulting ball gives exactly $\beta_{p^{d_p}}(A-s_{p,0})$. This follows by lifting both square coordinates and averaging over the residual lifts. In particular a point with $S_p\equiv A\bmod p^2$ passes at depths 2 and 3, but valuation 3 fails at depth 4. The lift in Lemma~\ref{lem:lift} was chosen after $z$ and before the exponents. A previously prescribed lift has to be tested at its actual depth. \source{R4rep}{R4 report, eqs.\ (1)--(2)}
+
+\loc{The primes 2 and 3} On parity class $(i,j)=(\alpha,\beta)\bmod2$, the dyadic shift is Haar on $r_{ij}+8\Z_2$ with $(r_{00},r_{01},r_{10},r_{11})=(2,6,4,0)$. The generators are $9$ and $25$ in $1+8\Z_2$. For $k\ge3$ and $d=(A-r_{ij})\bmod8$, the conditional mean of the norm kernel, in order $d=0,\ldots,7$, is
+\[
+           (1,2,2,0,1,2,0,0).
+\]
+Thus a class survives precisely when $d\notin\{3,6,7\}$. For $k=2$ only $d\equiv3\bmod4$ fails, and all classes survive for $k\le1$. At a surviving parity there is a positive dyadic cylinder of allowed exponents. Some dyadic targets select precisely one whole $\alpha$ row, and every target preserves at least one whole row in the sense of positive support in both parities of $\beta$.
+
+At $3^k$ the shift is $5^\beta$. If $3\mid A$ or $A\not\equiv(-1)^\beta\bmod3$, all exponents in that parity pass and the kernel is $4/3$. Otherwise choose $\beta_0$ with $5^{\beta_0}\equiv A\bmod3^k$. At matched parity the failing exponents are exactly those with $v_3(\beta-\beta_0)$ even and $\le k-2$, by $v_3(25^t-1)=1+v_3(t)$. Their fraction in that parity is $\tfrac34(1-9^{-\lfloor k/2\rfloor})$, whereas the mean kernel is $1/3$. These quantities have different definitions. \source{R4rep}{R4 report, §3}
+
+For later use fix $m$ supported on inert $p>3$, set $q=2^\lambda3^\kappa m$ and $h=v_3(\ord_m25)$, with empty order one. For the projection of the \emph{same} $A$ the following depths suffice. \source{R2}{R2, small-prime cutoffs}
+\begin{center}
+\begin{tabular}{lcc}\toprule
+Quantity preserved & depth at 2 & depth at 3\\\midrule
+$F_q(A)$ & $\min(\lambda,3)$ & $\min(\kappa,h+1)$\\
+$F_q(A)>0$ & $\min(\lambda,3)$ & $\min(\kappa,2\lceil h/2\rceil)$\\\bottomrule
+\end{tabular}
+\end{center}
+Indeed, after fixing the odd exponent data, the second half-exponent varies as $v_0+Nt$ for $N=\ord_m25$ odd. The two valuations of $25^N-1$ are 3 at 2 and $h+1$ at 3. The same $t$ can realize the remaining digits at both primes by CRT. When $h$ is even, valuation exactly $h$ of the residual and the zero residue both pass, allowing the last ternary digit to be dropped in the support test. At $h=0$ the prime 3 can change the mass even though it drops out of that test.
+
+\subsection{The exact abstract covering problem}
+For $\alpha=i+2u$, $\beta=j+2v$, put $c=(i,j)$ and let $T$ be a finite set of distinct inert primes $p>3$. Write
+\[
+ h_3(p)=\ord_p9,\qquad h_5(p)=\ord_p25,\qquad
+ H_p=\max(h_3(p),h_5(p)),\qquad N_b=\lcm_{p\in T}h_b(p).
+\]
+The half-periods $h_b(p)$ are odd since $v_2(p-1)=1$. Use the convention that an empty least common multiple is one. On $D_T=\Z/N_3\Z\times\Z/N_5\Z$ the ordinary fibre of $z\in\F_p$ is the pullback
+\[
+  F_p^c(z)=\{(u,v)\in D_T:3^i9^u+5^j25^v=z\bmod p\}.
+\]
+Superscripted $F_p^c$ denotes a set of exponents. Subscripted $F_q$ without a superscript is a density on targets. An instance of ACP asks if $\bigcup_{p\in T}F_p^c(z_p)=D_T$. The global noncovering statement is
+\begin{equation}\tag{N}\label{eq:N}
+ \forall c\in\{0,1\}^2\quad\forall T\quad
+ \forall(z_p)\in\prod_{p\in T}\F_p\quad
+ \exists(u,v)\in D_T\quad\forall p\in T:\ (u,v)\notin F_p^c(z_p).
+\end{equation}
+A residue $z_p$ remains fixed wherever that prime occurs. A different avoiding pair for each prime does not satisfy the last quantifier. \source{PR}{\#50, §1.4} \source{R4}{R4}
+
+\begin{prop}[P1, forward direction and a two-class condition]\label{th:P1}
+If $f_q(A)=0$, then for a parity class $c$ the ordinary fibres with $p>3$ inert, $p^2\mid q$ and $z_p=A\bmod p$ cover the whole $D_T$. Consequently \eqref{eq:N} implies $\LP$. Conversely, in the auxiliary model in which each selected ordinary fibre can be realized in full as a bad local fibre by choosing its lift, coverage of \emph{both} classes $(i,0),(i,1)$ of the same row, with the \emph{same} target vector, suffices for a zero. This last implication applies to real primes if they have the required joint rigidity and the appropriate lifts can be chosen.
+\end{prop}
+\begin{proof}
+Split primes and inert primes of exponent one have positive norm factor at every residual. Choose a $\beta$ parity safe at 3 throughout, and then an $\alpha$ parity with positive dyadic support. The permitted dyadic cylinder fixes only primary data at 2. An ordinary avoider on this class prescribes compatible odd half-period residues simultaneously at every $p\in T$. CRT combines them with the dyadic cylinder, using the same exponents at every coordinate. Then every residual at $p\in T$ is a unit, and the whole integrand is positive on a clopen set. This contradicts $f_q(A)=0$.
+
+In the other direction, a dyadic target $A\equiv3\bmod4$ retains precisely row $i=0$, and $A\equiv1\bmod4$ retains row $i=1$. Choose the required row and take $3\mid A$ if a ternary component is included. At the odd primes use the common targets and lifts specified in the statement. Every exponent in the retained row now has a bad factor, and the other row already fails at 2. When $p\in\W$, Lemma~\ref{lem:lift} justifies the lift at once across both classes. For arbitrary inert primes the ordinary-fibre model grants this operation as an additional assumption. \source{PR}{\#50, P1} \source{R4}{R4, corrected scope}
+\end{proof}
+
+\loc{The missing compatibility in a single-class converse} The gap can be stated entirely at finite precision. Keep the inert prime powers $p>3$ with a common full target $y\bmod m$. For each $(i,j)$ let $W_{ij}(y)\subseteq\Z/3^h\Z$ be the labels $t=\beta\bmod3^h$ that occur for a \emph{joint} odd-prime survivor on that class. The half-exponent convention gives the same test after $t\mapsto j+2t$ on its parity, since 2 is a ternary unit. If small-prime targets and depths may be selected freely, a genuine zero over this $y$ is equivalent to the existence of $i,b\in\{0,1\}$ and one $L\bmod3^h$ satisfying
+\begin{equation}\label{eq:mates}
+ W_{i,1-b}(y)=\varnothing,\qquad
+ W_{ib}(y)\subseteq\{t\ne L:v_3(t-L)\ \text{even}\}.
+\end{equation}
+The set on the right is empty when $h=0$. To see the criterion, select row $i$ using modulus 4. A ternary unit target can kill labels of just its matching parity $b$. Choose its exponent center lifting $L$, to depth at least $h+1$ in the target. For $t\ne L$ the odd-prime data fixes $v_3(t-L)<h$ and hence fixes whether all lifts fail. For $t=L$ the higher ternary digits include a supporting choice. Conversely every dyadic target retains a whole row, all unmatched labels there pass at 3, and every killed matched label must obey this one-center rule. Prescribed small-prime data require testing all classes retained by that target with its given precision and center. An ordinary cover of one class by itself supplies neither sibling extinction nor the common bad lifts. The unrestricted native existential converse remains \emph{unjustified}. Its truth for the native bases is open. \source{R2}{R2, sibling criterion} \source{R4rep}{R4, P1}
+
+\subsection{Two bounded noncovering results}
+\begin{thm}[Theorem A, bounded half-periods]\label{th:A}
+For each of the four parity classes and every fixed choice of targets, a covering requires some $H_p\ge16384$. In particular it requires an inert prime $p\ge32771$.
+\end{thm}
+\begin{proof}
+The certificate uses a complete list of the 2,216 eligible primes with $H_p<16384$. The richness lemma proved in Section~\ref{sec:open} permits repeated deletion of every prime active at an order prime $\ell$ for which fewer than $\ell$ eligible primes remain active. Any hypothetical cover has an inclusion-minimal subcover, which survives every such deletion. This leaves 257 primes. The order primes remaining are $3,5,7,11,13,17,19,23,29$.
+
+On each parity use the certified probability measure on $(\Z/45\Z)^2$, extended by uniform Haar digits in the fibres and at other primes. Group the remaining primes by the prime divisors of $h_3h_5$: group $A$ uses only 3 and 5, group $D$ uses neither, and $C$ is the rest. The unions for $A$ and $D$ are independent under this measure. For group $B$ write $V_B$ for the sum of its certified upper bounds on the largest single-fibre masses. The four certificates give
+\[
+ \Prb(\text{covered})\le 1-(1-V_A)(1-V_D)+V_C<1 .
+\]
+The resulting upper bounds round to $0.6830,\ 0.7733,\ 0.7454,\ 0.7874$ in order $00,01,10,11$. The comparisons to one use exact rational arithmetic. Each certificate checks the same class-dependent measure against all target choices. Finally, $H_p$ is odd and divides $(p-1)/2$, which gives the prime bound. The larger catalogue at $H_p<32768$ alone gives no larger noncovering cutoff. \source{PR}{\#50, §§3.1--3.2} \source{X2}{X2, C3, four integer certificates}
+\end{proof}
+
+\begin{thm}[R(146)]\label{th:R}
+In the common eventual-power model the following three statements hold.
+\begin{enumerate}
+\item On every fixed parity class, at most 146 distinct inert primes $p>3$, each carrying one prescribed $z_p\bmod p$, leave positive Haar measure outside their ordinary fibres. This assertion allows regular primes.
+\item Let $Q,T$ be disjoint finite sets of inert primes $>3$. At every $q\in Q$, assume that at least one base is regular, and prescribe arbitrary $k_q\ge1$ and $x_q\bmod q^{k_q}$. Give each $p\in T$ one prescribed target $z_p\bmod p$, with $|T|\le146$. Allow arbitrary finite two-square norm data at 2 and 3. There is a clopen set of positive exponent measure on which all the norm factors are positive and $S_p\ne z_p\bmod p$ for every $p\in T$. There is no uniform bound on $|Q|$.
+\item If $f_m(A)=0$, at least 147 distinct primes $p\in\W$ satisfy $p^2\mid m$.
+\end{enumerate}
+\end{thm}
+
+\begin{proof}
+We detail the role of regular primes because part (3) does not follow merely by counting the fibres in part (1). The restored argument is \source{C21}{C21, §§2, 5--7}, \source{Typed}{typed target invariant} and \source{R3rep}{R3 report, H1/H2 and R(146)}, using the finite certificate of \source{PR}{\#50, §3.3}.
+
+\loc{Regular averaging (H2)} Let $q\in Q$ and condition on all exponent information except the $q$-primary coordinate of a regular base. Its principal power sweeps all lifts modulo $q^{k_q}$ of a fixed residue modulo $q$, so $x_q-S_q$ is uniform over the lifts of its fixed residue $r\bmod q$. Averaging $\beta_{q^{k_q}}$ gives exactly
+\[
+ \beta_q(r)=
+ \begin{cases}1/q&r=0,\\1+1/q&r\ne0.\end{cases}
+\]
+Indeed every square-coordinate pair modulo $q$ has $q^{2(k_q-1)}$ lifts, and the sum over residual lifts counts all of them. Hence a nonnegative integrable weight measurable with respect to the fixed coordinates may be multiplied by the factor and integrated, with lower bound $1/q$ times its former integral. This assertion requires that the weight has not already conditioned on the free primary coordinate.
+
+\loc{Induction on the largest order prime} For targets write $L_p=\lcm(\ord_p3,\ord_p5)$ and use the largest prime factor $M$ among their orders as pivot. With no targets, choose a good dyadic cylinder on a ternary-safe parity, then restore regular norms in increasing order by H2. The same initial choice works when $T$ is nonempty. For part (1) start instead with the prescribed parity and no small norm conditions. Events at the odd half-periods are then free of the dyadic digits. For regular norm primes above $M$, remove in decreasing order and restore in increasing order: smaller norm primes depend only on primary exponents at primes at most themselves, and none of the targets reads the larger free coordinate.
+
+Suppose $M>7$, and let $t$ be the number of targets with $P^+(L_p)=M$. When $t<M$, drop them. If $M\in Q$, replace its norm condition by the artificial unit target $S_M\ne x_M\bmod M$. This suffices since pointwise
+\[
+ \beta_{M^{k_M}}(x_M-S_M)\ge(1+1/M)\ind_{\{S_M\ne x_M\bmod M\}}.
+\]
+Its orders divide $M-1$. The new count is $|T|-t+\ind_{\{M\in Q\}}\le146$ and the largest target order prime decreases. The induction gives a positive lower-system success event. Use the \emph{whole event specified by the lower constraints}: its membership is independent of the $M$-primary digits. Each removed target hits at most $1/M$ of a full fresh fibre by the single-coordinate count in Lemma~\ref{lem:rich}. The fraction surviving their restoration is at least $1-t/M>0$. Restoring the larger regular factors by H2 preserves positivity. Artificial targets can be regular even when every original target was joint-nonregular. Deleting all regular primes from the target catalogue would invalidate this induction.
+
+\loc{Direct inequalities} For $t\ge M$, strengthen the remaining norm conditions to unit avoidances. Apply the parity-specific tilted probability measure of the certificate on the free odd coordinates, before conditioning on any lower odd event. This measure has bounded density relative to Haar. With $K=146$ the inequality for a row is
+\begin{equation}\label{eq:budget}
+ C_M+A_M(t)+I_M(K-t)<1 .
+\end{equation}
+Here $C_M$ pays once for each possible inert prime in $[7,M]$, including any norm prime or target in this range. The two other sums are the largest $t$ and $K-t$ admissible upper bounds on masses of fibres at primes $p>M$ with $P^+(L_p)=M$ and $P^+(L_p)<M$, respectively. For the base case $M\le7$ use $C_7$ and the largest $K$ costs among primes $p>7$ with $P^+(L_p)\le7$. For every out-of-catalogue prime $H_p\ge B=32768$, the ordinary Haar mass of a fibre is at most $1/H_p$: fix the other exponent and use the larger orbit. Thus each such slot may be charged $\tau=\|d\mu_c/dH_{\rm exp}\|_\infty/B$, where $\mu_c$ is the tilted measure on the parity class and $H_{\rm exp}$ its normalized Haar measure. Repeating this upper bound for as many slots as necessary covers all unknown primes. For clarity, write $x=h_3(p)$, $y=h_5(p)$, $g=\gcd(x,45)$ and $h=\gcd(y,45)$. Let $B_{ab}$ sum the integer measure table over cells congruent to $(a,b)\bmod(g,h)$, and let $B_*$ be the table total. The probability of a particular $(u,v)\bmod(x,y)$ is
+\[
+        \frac{gh}{xy}\,\frac{B_{u\bmod g,\,v\bmod h}}{B_*}.
+\]
+This follows by disintegrating the Haar digits over each compatible coarse cell. Summing these weights over the pairs with one sum $z$, then maximizing over $z$, yields the exact price wherever full enumeration is used. For other rows a density-ratio bound multiplied by a Haar cap is sufficient. The table distinguishes 1,655 Haar, 358 exactly enumerated tilted and 2,148 density-ratio prices in each parity. Their certified costs can exceed the actual maxima. \source{R3rep}{R3 report, normalization and outside slots}
+
+The complete list and its verification are described in Section~\ref{sec:evidence}. The 2,301 rows per parity consist of the base and all pairs
+\[
+        7<M\le146,\quad M\text{ prime},\qquad M\le t\le146.
+\]
+The strictest of all 9,204 comparisons has $(i,j)=(1,1)$ and $M=t=83$. With each summand rounded upward in units of $10^{-15}$ its slack is
+\[
+ 1-\frac{676366792725627+60478738914671+262083863174843}{10^{15}}
+    =\frac{1070605184859}{10^{15}}>0.
+\]
+This is slack in a direct inequality under a particular measure. Restoring arbitrary regular factors can cost further positive factors, so it gives no uniform lower bound on their final survivor mass. Absolute continuity gives positivity under Haar, and the finite exponent conditions make the success event clopen. This completes parts (1) and (2).
+
+\loc{Return to a fixed zero} In \eqref{eq:fq} discard split factors and first-power inert factors for the support test. Separate 2 and 3. Put in $T$ exactly the remaining joint-nonregular primes, retaining their prescribed reductions $A\bmod p$. All the others go in $Q$ with their full precisions. A unit residual at any $p\in T$ makes its norm factor positive for the \emph{specified} lift of $A$. If $|T|\le146$, part (2) therefore supplies positive mass for the integrand of the original $f_m(A)$. This proves (3). Historic intermediate versions give $\ge23$ from C22 and $\ge30$ from Haar-only budgets. The larger bound uses the tilted measures. None provides examples of the requisite primes. \source{R3}{R3, pure and genuine thresholds}
+\end{proof}
+
+\begin{prop}[Proposition H, a limitation of the sum of individual maxima]\label{th:horizon}
+On a fixed parity let $\nu$ be any probability measure on the common exponent quotient. Then
+\[
+  \sum_{p\in T}\max_z\nu(F_p^c(z))
+        \ \ge\ \sum_{p\in T}1/n_p\ \ge\ \sum_{p\in T}1/p,
+\]
+where $n_p$ is the number of nonempty fibres at $p$. For the 19,789 inert primes from 7 through 473899 the last sum exceeds one.
+\end{prop}
+\begin{proof}
+At each prime the $n_p$ fibres partition the space and $n_p\le p$. The numerical comparison, including the crossing at the last prime, is the integer computation in \source{PR}{\#50, §3.4, horizon.py} and \source{X2}{X2, C3}. A certificate requiring this sum of individual maxima to be strictly below one cannot work on that pool. In the fractional relaxation put weight $1/p$ on every residue at $p$. The weights at each prime sum to one, and at any point the trace containing it contributes $1/p$. The point therefore receives total weight at least one on this pool. The integral ACP allows one fixed target per prime. The inequality leaves possible arguments using overlaps, the geometry of specified targets or compatibility across fibres intact.
+\end{proof}
+
+\section{Two implications for ordinary integers}\label{sec:consequences}
+\subsection{Proof of the conditional density theorem}
+\begin{proof}[Proof of Theorem~\ref{th:main}]
+Assume $\#\W\le146$. For every $m$ and every $A\bmod m$ the number of primes from $\W$ whose squares divide $m$ is at most 146. By Theorem~\ref{th:R}(3), $f_m(A)>0$. This is $\LP$, including all residue classes at every finite precision. Theorem~\ref{th:A2} gives $\POS$, equivalently $H(f_\infty=0)=0$. Proposition~\ref{th:V} gives $\#(\E\cap[X,2X])=o(X)$ along integer $X$. Apply Lemma~\ref{th:dyadic} with $\eta=0$ to obtain the asserted natural density. \source{Triage}{Wave 3 STOP, T1}
+\end{proof}
+
+The dependency on $\#\W$ enters once, when excluding a finite zero at a completely arbitrary modulus. Even proving the same exclusion for every modulus built from one large prime table would leave other moduli to address. The typed restoration theorem places no fixed ceiling on how many regular prime powers those moduli can carry. A separate sufficient hypothesis for the same density conclusion is \eqref{eq:N}, by Proposition~\ref{th:P1}. The proof above requires neither that global noncovering assertion nor the single-class converse. The total cardinality of $\W$ has not been established.
+
+\subsection{The CRT obstruction with all exponent rows}
+\begin{prop}[Conditional integer obstruction]\label{th:CRT}
+Let $P$ be a finite set of distinct genuine joint-nonregular inert primes $p>5$ and prescribe one lift $A_p\bmod p^2$ at each. Suppose
+\begin{equation}\label{eq:crt}
+ \forall(c,d)\in\Z_{\ge0}^2\quad \exists p\in P:\quad
+        3^c+5^d\equiv A_p\bmod p,\qquad
+        3^c+5^d\not\equiv A_p\bmod p^2 .
+\end{equation}
+Put $M=\prod_{p\in P}p^2$ and let $A\bmod M$ be the CRT solution to $A\equiv A_p\bmod p^2$ for all $p\in P$. Every $n>1$ with $n\equiv A\bmod M$ lies in $\E$.
+\end{prop}
+\begin{proof}
+Given such $n$ and any proposed exponents $c,d$, choose $p$ from \eqref{eq:crt}. The integer $n-3^c-5^d$ has valuation exactly one at $p$. A negative residual cannot be a sum of squares, and a zero residual cannot have valuation one. For a positive residual, $p\equiv3\bmod4$ dividing $a^2+b^2$ forces $p\mid a,b$ and hence $p^2\mid a^2+b^2$. This contradicts the selected valuation. CRT makes one common progression work for all exponent pairs because the $A_p$ were fixed before that pair was chosen. \source{R4}{R4, integer CRT corollary}
+\end{proof}
+
+A finite eventual zero concerns exponents after the base-prime preperiod is removed. To see the distinction concretely, discard split factors for the support question. The remaining modulus can be written $3^C m$ with $(m,15)=1$. Every ordinary pair $c\ge C$, $d\ge0$ gives an eventual shift modulo this modulus. At 3 the first power is then zero, and at the other primes the bases are units. A finite zero on that class confines actual representations to $c<C$. For positive $C$ those rows still need a separate argument. Proposition~\ref{th:CRT} explicitly includes $c=0$ and $d=0$. No vector of fixed lifts satisfying \eqref{eq:crt} is supplied by the bounded results. \source{A2audit}{A2 audit, transient ordinary rows} \source{Triage}{TRIAGE, integer consequence}
+
+\section{The open fixed-target covering problem}\label{sec:open}
+\subsection{What an inclusion-minimal cover would require}
+Fix the parity, all primes and all targets of one instance. A cover is inclusion-minimal when deleting any one of its primes, keeping the other targets unchanged, destroys coverage. Every member of a minimal cover has a point covered by that member alone.
+
+\begin{lem}[L3, two counts]\label{lem:rich}
+In such a minimal cover let $\ell$ be any odd prime dividing a half-period, $j_b(p)=v_\ell(h_b(p))$ and $J_b=\max_{p\in T}j_b(p)$. For $T_\ell=\{p:\max(j_3(p),j_5(p))>0\}$,
+\[
+ \sum_{p\in T_\ell}\ell^{-\max(j_3(p),j_5(p))}\ge1.
+\]
+In particular $|T_\ell|\ge\ell$. Furthermore, for \emph{each} $b\in\{3,5\}$ with $J_b>0$, at least $\ell$ primes satisfy $j_b(p)=J_b$. The groups of primes attaining the two maxima can differ.
+\end{lem}
+\begin{proof}
+Removing all actives leaves a point missed by every inactive fibre. Keep its prime-to-$\ell$ data fixed. The entire remaining block $\Z/\ell^{J_3}\Z\times\Z/\ell^{J_5}\Z$ must be covered by actives. Conditional on the second coordinate, varying the first gives $\ell^{j_3(p)}$ distinct values with equal multiplicity. At most one meets the target. Reversing the coordinates as well gives the stated upper bound per trace, and the union bound gives the inequality.
+
+For the coordinatewise claim take a prime attaining $J_b$ and one of its private points. Vary only coordinate $b$ in the progression of $\ell$ points with step $N_b/\ell$. All lower-level primes are constant there and miss the private point. Each highest-level prime sees $\ell$ distinct powers and covers at most one point. This proves the second count. A diagonal progression varying both coordinates need not have this property. \source{R4rep}{R4 report, §4} \source{PR}{\#50, L3}
+\end{proof}
+
+\subsection{Local incidence and the same-coset bound}
+\begin{thm}[Same-coset estimate (SC)]\label{th:SC}
+Let $M>1$ be odd, let $p$ be prime with $M\mid p-1$, and let $H_M\le\F_p^\times$ have order $M$. For $u,z\in\F_p^\times$ the number of ordered pairs in $(uH_M)^2$ with sum $z$ is at most $(M+1)/2$. Equality occurs in general.
+\end{thm}
+This bound is a special case of Betsumiya, Hirasaka, Komatsu and Munemasa, \emph{Upper bounds on cyclotomic numbers}, Theorem 1.1(i). Upon division by $u$, write $w=z/u$. The ratio $r=x/y$ parametrizes solutions in $H_M^2$ by $r\in H_M$, $1+r\in wH_M$, with inverse $y=w/(1+r)$, $x=ry$. This is their cyclotomic number $(0,j)$ for $wH_M=C_j$. Their condition $p>3M/2-1$ follows from $p\ge2M+1$. The extraction and its internal sign-off include odd composite $M$. \source{BHKM}{Betsumiya et al., Thm.\ 1.1(i)} \source{SCref}{REF-N1a}
+
+\begin{proof}[Direct proof from the frozen SC report]
+Let $F_0=T^M-1$, $Q_0=(w-T)^M-1$ and let $G_0$ be their monic gcd. Both split with simple roots. Each common root determines exactly one ordered solution, so $N=\deg G_0$. Assume $N>0$. Write $A=F_0/G_0$, $B=Q_0/G_0$ and $d=M-N$. Then
+\[
+             A(w-T)^M-BT^M=A-B .
+\]
+After $d+1$ formal derivatives the two terms on the left give one common polynomial $D$. Both have degree $M+d\le2M-1<p$ before differentiation, so $D$ has degree exactly $M-1$. Its multiplicities at $w$ and at $0$ are each at least $M-(d+1)=N-1$. Since $w\ne0$, $2(N-1)\le M-1$. For $p=11$, $M=5$, $u=1$, $z=10$, the solutions $(1,9),(5,5),(9,1)$ attain the bound. \source{SC}{N1a, gcd-and-derivative proof}
+\end{proof}
+
+For distinct cosets $C,D$ of $H_M$ the bound used in L4, for odd \emph{prime} $M$ and $z\ne0$, is $(M-1)/2$. To see this, write $C^M=\{a\}$, $D^M=\{b\}$. Both sets of solution coordinates are roots of
+\[
+             T^M+(z-T)^M-a-b.
+\]
+This is a polynomial of degree $M-1$ with leading coefficient $Mz$, and the two sets are disjoint. Without disjointness the polynomial still bounds the count by $M-1$. For $C=D$ and $M\ge5$, Theorem~\ref{th:SC} also implies the older L4 bound $M-2$. At $M=3,p=7$, the ordered pairs $(1,2),(2,1)$ in the subgroup $\{1,2,4\}$ both sum to 3. At $z=0$ the answer is $M$ for $D=-C$ and zero otherwise. These statements concern one target in one field. \source{R4}{R4, L4} \source{X6}{X6, two formalized L4 statements}
+
+The frozen L1 report also gives a local refinement for odd \emph{prime} $M$. In its notation $e=(p-1)/M$ and $I=\ind_{\{z/u\in H_M\}}$. It obtains $2N+2I\le M+1$ and, for $e\ge4$, $5N\le2M+4-4I$. At $e=2$ the quadratic character formula is $N=(M-\chi(z/u))/2$. For $M\ge5$ equality in the uncorrected half bound occurs precisely at $e=2$ with $z/u$ a nonsquare. For $M=3$ the coset $-H_M$ can attain it at higher index. The five-column Wronskian proof and the distinctions between the published Mattarei and García--Voloch ranges are in L1. REF-N1a signed off on SC and its product-coset application. The stronger Wronskian calculation is reported separately and carries no inference in this note. \source{L1}{L1, proof and literature} \source{SCref}{REF-N1a, scope}
+
+\subsection{A full block, a projection, and a tiling}
+For transport to exponent space, the counted points must parametrize a \emph{true product} $C\times D$ bijectively on the same complete $M\times M$ block. On such a block a nonzero target at a prime with both coordinates active has occupancy at most $(M+1)/(2M^2)$ in the same-coset case. In the distinct-coset case the numerator improves to $M-1$. The following two native examples describe precisely what changes outside this setting. \source{SCref}{REF-N1a, native controls}
+\begin{itemize}
+\item At $p=7$, $M=3$, class $(0,1)$, the zero target gives
+$9^u+5\cdot25^v\equiv0\iff u\equiv1+2v\bmod3$. All three points on this line are hits.
+\item At $p=19$, class $(0,0)$, $z=2$, both half-periods equal 9. The whole $9\times9$ quotient contains five hits. Their projection modulo 3 has four points. The section $\{0,7,8\}\times\{0,4,2\}$ has three hits. On the terminal block $u\equiv v\equiv2\bmod3$ the count is two. The coordinate images on the displayed section are $\{1,4,17\}$. This set contains 1 and differs from the order-three subgroup $\{1,7,11\}$. Counting that section as a coset product would give a false bound.
+\end{itemize}
+
+\begin{prop}[Theorem F, qualified local tiling]\label{th:F}
+Fix prime-to-$M$ data on an entire fresh $M$-primary fibre, with $M$ an odd order prime. If exactly $M$ active ordinary traces cover that whole fibre, their normalized masses are $1/M$ and they are pairwise disjoint. On the first-level plane they consist of all $M$ parallel lines of a single direction. More generally, on a common first-level plane covered by $M+s$ traces, if $L$ are full lines and every other trace has at most $(M+1)/2$ points, then
+\[
+                   L\ge M-s-\left\lfloor\frac{2s}{M-1}\right\rfloor .
+\]
+\end{prop}
+\begin{proof}
+The trace estimate of Lemma~\ref{lem:rich} holds on every full primary fibre. With exactly $M$ actives, equality is required both in the bound $1/M$ for each and in the union bound. A level above one would give at most $1/M^2$. The remaining types of the two order valuations are $(1,0),(0,1),(1,1)$. For the first two, a full trace fixes one coordinate, giving a vertical or horizontal line. For $(1,1)$ the independent first-level digits run through two genuine cosets. The nonzero-target count is strictly less than $M$. With zero target the trace is empty or contains $M$ points, and in the latter case a multiplicative relation becomes an affine line in the exponent digits with nonzero slope. Pairwise disjoint affine lines in one plane are parallel. Conversely all $M$ parallel lines of one direction cover the plane. For the second assertion count points with multiplicity:
+\[
+                      M^2\le LM+(M+s-L)(M+1)/2 .
+\]
+Rearrangement and integrality give the claimed floor. \source{PR}{\#50, Theorem F} \source{SCref}{scoped §5.3}
+\end{proof}
+
+This describes equality on a specified whole fibre. The lower-coordinate choices at which vertical or sloped lines occur can differ from prime to prime. A proof of \eqref{eq:N} needs a common avoiding pair for every vector of fixed targets. A tiling on one fibre, a sparse lower projection, or a cover after changing $z_p$ at different lower points does not settle that question. No native integral covering of an entire parity plane has been certified in this record. The alternatives of finitely or infinitely many essential supports are likewise undecided. Essential supports must be counted after deleting redundant primes, since an arbitrary superset of a cover is again a cover. \source{Triage}{TRIAGE, T2}
+
+\section{Quantitative background and finite evidence}\label{sec:evidence}
+\subsection{The previously audited exceptional-density bound}
+\begin{thm}[Existing \#212 theorem, R1-audited]\label{th:212}
+For \emph{real} $X$, write $I_X=(X,2X]\cap\Z$ and $I_{X,b}=\{n\in I_X:n\equiv b\bmod216\}$. Unconditionally,
+\begin{align}
+ \forall b\bmod216,\qquad
+ \limsup_{X\to\infty}\frac{|\E\cap I_{X,b}|}{|I_{X,b}|}
+       &\le\frac{664964}{10^9},&
+ \limsup_{X\to\infty}\frac{|\E\cap I_X|}{|I_X|}
+       &\le\frac{664964}{10^9}.\label{eq:212}
+\end{align}
+The denominators are respectively
+$\lfloor(2X-b)/216\rfloor-\lfloor(X-b)/216\rfloor$
+and $\lfloor2X\rfloor-\lfloor X\rfloor$. Each fraction is taken once its denominator is positive.
+\end{thm}
+\begin{proof}[Proof from the immutable analytic and numerical inputs]
+The chain is \source{197}{\#197, integer correlation}, \source{208}{\#208, growing finite profile}, \source{166}{\#166, terminal estimate} and \source{212}{\#212, per-cell transfer}, with the two written repairs in \source{R1}{R1}. Unlike \eqref{eq:ZX}, here use all pairs with $s(c,d)\le2X$, counting signed ordered square representations with the convention at zero. Write $V_X$ for the sum of those counts divided by $(\log X)^2/(\log3\log5)$. On $I_X$ one has $V_X(n)=0$ exactly when $n\in\E$.
+
+\loc{First input, the real-integer moment} Put $P_d(s)=\Prb(S\equiv s\bmod d)$ and $\gamma_d=\sum_sP_d(s)^2$. The limiting second moment of $V_X$ is
+\[
+ 4\sum_{d\ {\rm odd}}\gamma_d/d+24\sum_{4\mid d}\gamma_d/d .
+\]
+The joint law is taken on the entire modulus. The two series converge by the order-tail estimate in \#197. For distinct labels $s<t$, $h=t-s$, and $S_+(y,h)=\sum_{1\le j\le y}r_2(j)r_2(j+h)$, the exact prefix identity is
+\[
+ \sum_{n\in I_X}r_2(n-s)r_2(n-t)
+    =S_+(2X-t,h)-S_+(X-t,h)+\ind_{\{X<t\le2X\}}r_2(h).
+\]
+If $0<y<1$ the positive prefix is empty and the error against $y\Gamma(h)$ is at most $\Gamma(h)\ll1+\log(2h)$. This case occurs at $X=9/4,t=4$. At $X=2,s=2,t=4$ both prefixes vanish, while the residual-zero term gives four. Here the larger exponent domain can have $h>y$. The fourth range of Chamizo's estimate is used in \#197. The normalized equal-value terms again vanish in the limit. \source{R1rep}{R1 report, real-prefix repair}
+
+\loc{Second input, a growing finite profile} Write $Q(X)=\lcm(1,\ldots,\max(1,\lfloor\sqrt{\log\log X}\rfloor))$. In \#208 the mean-square discrepancy between $V_X$ and $\pi F_{Q(X)}$ tends to zero on the actual half-open window. The conductor energy of the quadratic kernel has factors $1,0,4$ at odd $d$, $d\equiv2\bmod4$, $4\mid d$, respectively, in units of $d^{-2}$. The energy identity in the cited theorem matches the preceding physical second moment. The real residue-class weights differ from perfectly uniform weights by the discrepancy of interval counts. For a fixed cell $b$, eventually $216\mid Q(X)$ and the cell mean-square error is at most $216+o(1)$ times the total mean-square error. The actual residues on that cell differ from the uniform conditional law in total variation by $O(Q(X)/X)$. Thus the corresponding Haar $L^2$ limit can be used on each cell.
+
+\loc{Third input, comparison on a fixed phase} Denote by $F^-$ the conditional expectation of the mean-one limiting profile given all nonsplit coordinates (including 2). Section 1 of \#212 proves $\{F=0\}=\{F^-=0\}$ up to null sets by removing finite sets of split kernels, followed by conditional martingale convergence. Only finite products of their lower bounds $1-1/p$ enter this argument. Choose one phase $\phi=(c\bmod2,d\bmod18)$ as a function of $b\bmod216$ alone. A dyadic residual $1$ or $2\bmod8$ and a ternary residual that is a unit or has valuation exactly two give kernels $2$ and $4/3$. For example, when matching ternary parity is needed, one can arrange residual $9\bmod27$ since 5 generates the units. The phase has mass $1/36$. All primes still use the same two remaining exponent indices.
+
+For $p\ge5$ let $m_p=p$ for inert $p$ and $m_p=p^2$ for split $p$. In the squarefree model let $S_y^\phi$ be the surviving exponent mass through $y$, divided by $\prod_{5\le p\le y}(1-1/m_p)$ with primes in the product. Target residues are independent and uniform. The exponents are shared. Its martingale limit is $S_\infty^\phi$. Restricting the nonsplit integral to these survivors gives the finite comparison with coefficient $(2/27)\prod_{5\le p\le y}(1-p^{-2})$. The limit of that product over primes is $9/\pi^2$, hence
+\[
+ F^-\ \ge\ \frac{2}{3\pi^2}S_\infty^\phi
+ \quad\text{a.s.\ on cell }b,\qquad
+ H(F=0\mid b)\le\Prb(S_\infty^\phi=0).
+\]
+A single phase is fixed before seeing the higher targets. The estimate for its terminal zero probability is uniform over the 36 choices.
+
+\loc{Numerical input and analytic remainder} Write $\delta_y=\prod_{5\le p\le y}(1-1/m_p)$ over primes, $a_5=1/10$ and $a_p=1/\max(\ord_{m_p}9,\ord_{m_p}5^{18})$ for $p>5$. The latter bounds a phase-label atom by fixing the other exponent. At 5 the late $5$-power is zero. With $\mathcal G_y$ the target information revealed through $y$, the conditional variance bound of \#166 is
+\[
+ \operatorname{Var}(S_\infty^\phi\mid\mathcal G_y)\le S_y^\phi C_y,\qquad
+ C_y=\sum_{p>y}\frac{m_p a_p}{\delta_{p-}(m_p-1)^2},
+\]
+where $\delta_{p-}$ is the product before inserting $p$. On $S_y^\phi>0$, terminal extinction requires a deviation of size $S_y^\phi$ from the conditional mean. The conditional second-moment inequality gives $\Prb(S_\infty^\phi=0)\le C_y\Ex(1/S_y^\phi)$ whenever the inverse moment is finite. The all-target finite certificate through 35803 treats 3,802 prime rows and 36 phases. Conditional Jensen gives
+\[
+ \Ex(1/S_{35801}^\phi)\le\Ex(1/S_{35803}^\phi)<10769/9040.
+\]
+The separate coefficient interval $35801<p\le10^7$ includes 35803. Two implementations treat all 330,484 inert and 330,292 split rows there. The remaining infinite sum starts strictly above $10^7$ and is bounded analytically by the dyadic argument of \#166. For the logarithm premise its rational power check needs
+\[
+ e<\sum_{j=0}^{6}\frac1{j!}+\frac{1/7!}{1-1/8}
+       =\frac{31967}{11760}<\frac{2719}{1000},\qquad
+       (2719/1000)^{16}<10^7 .
+\]
+This justifies $\log(10^7)>16$. The outward roundings for the finite coefficient and split-product ratio are $11597226/10^{12}$ and $339970117/10^9$. Combined with the analytic remainder and inverse-moment majorant in \#212, they give a bound strictly below $664964/10^9$. The headline printed by the \#166 driver uses the looser $665/10^6$. Its exact enclosure supports the sharper quoted ceiling.
+
+Finally take $X\to\infty$ at a fixed positive threshold and then lower the threshold to zero, as in Proposition~\ref{th:V}, now on a fixed cell. The zero probability just obtained bounds the limiting upper exceptional fraction there. Since the number of cells is finite, weighting by their actual sizes gives the whole-window assertion. \source{R1}{R1, accepted \#212 theorem}
+\end{proof}
+
+The constant in \eqref{eq:212} is 664.964 per million. No explicit first window is known from this argument. For example, the first integer qualifying for V's parameter choice \eqref{eq:Q15} is $X=\lceil\exp(2^{48})\rceil$, with $Y=3$ and $q_X=12$. The separate family in \#208 first satisfies $216\mid Q(X)$ at $\log\log X=729$. Neither controls the small positive values of the limiting profile needed for a numerical onset. The later proposed quantitative audit R5 was not run. The present note retains \eqref{eq:212} solely as the earlier R1-audited result.
+
+\subsection{What was counted}
+For $B=32768$ form
+\[
+         G_B=\gcd\left(\prod_{\substack{1\le h<B\\h\ {\rm odd}}}
+                 (3^{2h}-1),\
+                 \prod_{\substack{1\le h<B\\h\ {\rm odd}}}(5^{2h}-1)\right).
+\]
+For an eligible inert $p$, $p\mid G_B$ iff $H_p<B$. Indeed $p\mid b^{2h}-1$ iff $h_b(p)\mid h$. The two bases can use different $h$. This makes completeness an order assertion even for primes far beyond a direct sieve range. Each product has 16,384 terms. The reconstructed gcd has 445,503 bits and 134,110 decimal digits. Its complete factorization has 5,709 distinct primes, total multiplicity 96,337 and cofactor one, yielding 4,161 eligible inert primes. In particular this list supplies no upper bound for $\#\W$. \source{R3rep}{R3 report, full gcd} \source{Catalogue}{immutable catalogue}
+
+For R(146) the integer measures and fibre bounds supply the following worst direct rows. Entries in the last two columns are integers in units of $10^{-15}$.
+\begin{center}
+\begin{tabular}{ccccr}\toprule
+Parity & $M$ & $t$ & upper budget & slack\\\midrule
+00 & 83 & 83 & 808939538897722 & 191060461102278\\
+01 & 83 & 83 & 986415753956080 & 13584246043920\\
+10 & 61 & 61 & 922261216015464 & 77738783984536\\
+11 & 83 & 83 & 998929394815141 & 1070605184859\\\bottomrule
+\end{tabular}
+\end{center}
+Rows marked \texttt{upper\_bound\_only} in the catalogue weights contribute certified caps. There are twelve such rows. At $p=38\,900\,867$, for example, the stored numerator 17,993 bounds four actual maxima $30,29,30,29$. The proof of \eqref{eq:budget} uses the direction of the inequalities. Proving all these costs attained is unnecessary and would be incorrect. \source{R3}{R3, price correction} \source{Budget}{R(146) certificate}
+
+Several finite checks answer different questions. Their domains are included to distinguish a numerical exclusion from a proof for all targets or all primes.
+\begin{itemize}
+\item The four Theorem A measures apply after the strict $H_p<16384$ cutoff and the 257-prime reduction. The original X2 quick command was killed at the Theorem A step. The bounded-memory integer histogram in the same archive verified all 257 contributions in each class. The failed run and its successful replacement are separately recorded. \source{X2}{X2, C3}
+\item X3 checked 579,174 distinct pairs in the union of three domains for odd primes $M$. They are $(M\le211,\ p\le10^7)$, $(M\le2000,\ k\le400)$ and $(M\le10^5,\ k=2)$. Here $p=kM+1$ is prime and $k\equiv2\bmod4$ in every domain. All 1,170 index-two pairs attain the half bound. Separately, the X3b resultant certificate covers \emph{every} admissible $p$ for the 45 prime orders $5\le M\le211$. The general SC estimate has the proof and attribution in Theorem~\ref{th:SC}. \source{X3}{X3, census} \source{X3b}{X3b, certified orders}
+\item X4 decided 58 specified instances, with 30 covers and 28 exclusions. The 16 native two-dimensional controls all gave exclusions. The positive controls include a one-dimensional $\beta$-line of period 315, which can be covered by 18 primes with $\alpha$ fixed. Separate time-limited tests in the original packet remain unknown for base 2 at periods 630 and 6930 and for the $\alpha$-line at period 3465. A timeout resolves neither side. \source{X4}{X4, instance domains} \source{X2}{X2, C3 solver outcomes}
+\end{itemize}
+
+\subsection{Short replays and provenance}
+The following commands are for local copies of the stated immutable trees, with Python assertions enabled. In the first group set \texttt{MAIN}, \texttt{PR50}, \texttt{P166} and \texttt{P212} to absolute checkout paths. Run this block in Bash. The full four numerical-chain SHAs are printed in the source register. Outputs of scripts which write beside their inputs belong in disposable local copies.
+\begin{small}\begin{verbatim}
+set -e
+test "$(git -C "$MAIN" rev-parse HEAD)" = \
+  21ca85cc4eb2058ea165ceedabeb60425532a54d
+test "$(git -C "$PR50" rev-parse HEAD)" = \
+  4548059e32dbbec29cc6bf597bea3591698a380c
+test "$(git -C "$P166" rev-parse HEAD)" = \
+  e758a42be8f61cc3ee5091f3ee6e2b04a195aefe
+test "$(git -C "$P212" rev-parse HEAD)" = \
+  6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60
+D="$MAIN/analysis/triage_wave_2026_11_14/source/triage_packet"
+P="$PR50/analysis/acp_wave2_2026_11_16/source/acp_packet"
+python3 "$D/c21_frozen/verify.py"
+python3 "$D/checks/c22_independent_budget.py"
+cd "$P"
+python3 src/verify_root_budget.py certs/weights_B32768.json \
+  146 /tmp/w3-r146.json certs/nu_B16384_N45_c{00,01,10,11}.json
+python3 src/horizon.py /tmp/w3-horizon.json
+python3 "$P166/analysis/squarefree_zero_665/replay_665.py"
+python3 "$P212/analysis/r10_actual_sun_exception_density/verify.py"
+\end{verbatim}\end{small}
+The tilted verifier uses NumPy. To check the Haar budgets with the same program, give it the weights file, then \texttt{29}, an output path and \texttt{haar}.
+
+For the four Theorem A certificates, start in the \pin{X2}{frozen X2 delivery directory}. Keep \texttt{P} set to the absolute PR packet path above. After unpacking, the Python driver compares each prime's integer histogram and the total against the \#50 certificate. \source{X2arch}{X2 archive} \source{X2replay}{X2 replay instructions}
+\par\smallskip\noindent\begin{minipage}{\linewidth}\small\begin{verbatim}
+bash unpack.sh
+g++ -O3 -std=c++17 acp_exact_histogram.cpp -o /tmp/w3-hist
+python3 acp_theorem_a.py "$P/certs" /tmp/w3-hist /tmp/w3-theorem-a
+\end{verbatim}\end{minipage}
+
+Two short checks isolate phase compatibility and incidence. With $y_7=9\bmod49$, $y_{43}=49\bmod1849$, $\alpha=6$, the two $\beta$ mates at $t=15$ can fail at different primes. Keeping the outputs and the tame cell fixed, the odd mate at $t=267$ survives. This is a replay of a failed inference from a matched pair to a whole class. The second check tests the four distinct counts at 19, all with the same target. \source{R2rep}{R2, native control} \source{SCref}{REF-N1a, transport control}
+\begin{small}\begin{verbatim}
+def residual(p, y, beta):
+    q = p*p
+    return (y - pow(3, 6, q) - pow(5, beta, q)) % q
+
+assert (residual(7, 9, 918), residual(43, 49, 15)) == (7, 1634)
+assert 267 % 21 == 15 % 21
+assert (residual(7, 9, 267), residual(43, 49, 267)) == (23, 0)
+
+S = {(u,v) for u in range(9) for v in range(9)
+     if (pow(9,u,19) + pow(25,v,19)) % 19 == 2}
+assert [len(S), len({(u%3,v%3) for u,v in S}),
+        sum(u in {0,7,8} and v in {0,4,2} for u,v in S),
+        sum(u%3 == v%3 == 2 for u,v in S)] == [5,4,3,2]
+\end{verbatim}\end{small}
+
+For this edition the original R1 and R3 replay packages were available. The R1 endpoint check and the frozen \#197, \#208, \#166 and \#212 drivers were executed. The catalogue gcd was rebuilt from both defining products and matched to the full factorization. The R3 counter, producer comparison and all-row audit checked both the original rational totals and the upward-rounded budgets. Both producer budget verifiers, the X2 Theorem A fallback and the Proposition H sum were run. The referee's separate Haar-only program also reproduced the $K=29$ inequalities from its own catalogue. These are numerical replays. The analytic arguments are supplied by the cited proofs and their recorded internal reviews. The original large R3 referee attachments are separate from the archived R3 text. The compact extraction receipt records the distinction.
+
+\subsection{Two claims for human review}
+\begin{enumerate}
+\item \textbf{A2, the passage from local positivity to positivity almost everywhere.}
+The pointwise cylinder/support statement is elementary. The assertions needing scrutiny are the constant in \eqref{eq:relative} uniform in the prime cutoff after conditioning on a common exponent history, the precise smooth-order range, and the change from complete low coordinates to finite precision in Proposition 13. Together they exclude a positive-measure zero set invisible on every finite quotient. \source{A2}{A2, Thms.\ 10--12, Prop.\ 13} \source{R2}{R2}
+\item \textbf{R(146), the genuine 147-prime obstruction.}
+The comparison should begin with fixed targets and arbitrary additional regular norm factors. Check the measurability condition in H2, the type of the artificial pivot target, the use of the whole lower success event, the coverage of out-of-catalogue primes, and the last passage back to the prescribed integrand in \eqref{eq:fq}. A correct ordinary noncovering computation on 146 fibres alone would leave this last theorem unproved. \source{R3rep}{R3, typed restoration and all-row audit}
+\end{enumerate}
+These are the two priorities identified at TRIAGE STOP. No external review has taken place. The verified scope carries no claim of priority. No result from the unrefereed N2a work is used.
+
+\subsection*{Source register}
+Each bracketed citation links to the specific proof or record used. The two structural trees are \pin{Main}{frozen main} and \pin{PRtree}{unmerged \#50}. They remain distinct. All Wave 3 reports are cited at the commits containing those reports. The preliminary triage outline is separate from this manuscript.
+\begin{itemize}
+\item \textbf{Decision and review.} \pin{Triage}{TRIAGE report} and \pin{Status}{STATUS}, then \pin{R1}{R1} (\pin{R1rep}{report}), \pin{R2}{R2} (\pin{R2rep}{report}), \pin{R3}{R3} (\pin{R3rep}{report}) and \pin{R4}{R4} (\pin{R4rep}{report}). Local incidence: \pin{SC}{N1a proof}, \pin{SCref}{REF-N1a card}, \pin{L1}{separate L1 note}.
+\item \textbf{Analytic and structural proofs.} \pin{V}{V, reconstructed 68-page proof}, \pin{A2}{A2, 40-page proof}, \pin{PSfix}{corrected smooth-order argument}, \pin{C21}{C21}, \pin{Typed}{typed invariant} and \pin{PR}{\#50 packet}. The frozen \pin{Custody}{custody register} gives the PDF payload digests. V's authenticated reconstruction is the source for its weighted estimate.
+\item \textbf{Numerical transfer.} Immutable heads for the four inputs, in logical order:
+\end{itemize}
+\begin{center}\small
+\begin{tabular}{ll}\toprule
+\pin{197}{\#197, correlations}&\texttt{9fdecea0dffc32192dba31318407beedea1d32eb}\\
+\pin{208}{\#208, growing modulus}&\texttt{44bbb5b97bad5ff75649cb48895be9ed92d0f390}\\
+\pin{166}{\#166, terminal estimate}&\texttt{e758a42be8f61cc3ee5091f3ee6e2b04a195aefe}\\
+\pin{212}{\#212, actual integers}&\texttt{6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60}\\\bottomrule
+\end{tabular}
+\end{center}
+\noindent\textbf{Published sources.}
+Z.-W. Sun, \emph{Restricted sums of four squares}, Int. J. Number Theory \textbf{15} (2019), 1863--1893, Conj.~4.1(i), and \pin{OEIS}{OEIS A303656}.
+F. Chamizo, \emph{The additive problem for the number of representations as a sum of two squares}, Mediterr. J. Math. \textbf{19} (2022), Art.~44, \pin{Chamizo}{Thm.~1.1 and Lem.~2.3}.
+C. Pomerance and I. E. Shparlinski, \emph{Smooth orders and cryptographic applications}, LNCS \textbf{2369} (2002), 338--348, \pin{PS}{Thm.~3 and p.~346}.
+K. Betsumiya, M. Hirasaka, T. Komatsu and A. Munemasa, \emph{Upper bounds on cyclotomic numbers}, Linear Algebra Appl.\ \textbf{438} (2013), 111--120, \pin{BHKM}{Thm.~1.1(i) in arXiv:1109.6539v2}.
+
+\clearpage
+\section*{RESULT CARD \quad{\zhfont 结论卡}}
+\addcontentsline{toc}{section}{RESULT CARD}
+{\zhfont\XeTeXlinebreaklocale "zh"\XeTeXlinebreakskip=0pt plus 1pt
+\cardline{摘要}{若同时满足 $3^{p-1}\equiv5^{p-1}\equiv1\bmod p^2$ 的惰性素数 $p>3$ 至多有 146 个，则几乎所有整数 $n>1$ 都能写成 $a^2+b^2+3^c+5^d$，其中四个变量均为非负整数。证明把有限模数上的正性接到极限分布，再用带权相关估计返回普通整数。该素数总数未知，逐整数猜想仍开放。}
+\medskip
+\cardline{精确证明链}{固定模数 $q$ 若出现真实零点，至少有 147 个不同的上述素数满足 $p^2\mid q$。因此在至多 146 个的假设下，每个模数的每个剩余类都有正质量。A2 给出 $\LP\iff\POS$，其中极限密度零集与支撑补集的等式按 Haar 几乎处处成立。V 在整数 $X$ 的闭区间 $[X,2X]$ 上以 $X$ 为分母控制例外比例。逐次二分得到 $\#(\E\cap[2,x])=o(x)$。}
+\medskip
+\cardline{已有无条件结果}{R1 核准的 \#212 上界是 $664964/10^9$。它分别约束实数 $X\to\infty$ 时整个 $(X,2X]$ 和每个固定模 216 类中的例外比例上极限，分母取相应实际整数个数。未给出有效起点。后续 R5 未运行。}
+\medskip
+\cardline{覆盖与整数反例}{普通单类覆盖是有限零点的必要后果。反向的已证充分条件要求同一行的两个类、同一组目标以及可实现的坏提升。原底数单类存在性逆命题缺乏证明，亦未被证伪。只有固定真实提升对每一对非负整数指数都给出至少一个恰一次整除的惰性素数，才能应用本文的 CRT 反例推论。尚无这样的清单。}
+\medskip
+\cardline{有限核验}{Theorem A 的范围是 $H_p<16384$。完整目录的范围是 $H_p<32768$。R(146) 的 9204 项预算中最小余量为 $1070605184859/10^{15}$，位于类 $11$、$M=t=83$。单个非零目标的同陪集界已有文献出处，搬到指数空间必须确有陪集乘积双射。一般 \textup{(N)}、无条件密度一与逐整数表示均未解决。}
+\medskip
+\cardline{外审状态}{全部复核均为项目内部 AI 复核。优先请人核查 A2 的局部到几乎处处桥梁，以及恢复任意多个有限正则条件以后，R(146) 是否确实推出真实零点的 147 素数门槛。目前尚无人类外审，也无新颖性认定。}
+}
+\end{document}
