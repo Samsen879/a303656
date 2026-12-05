@@ -20,9 +20,28 @@
 | Claim type | `HEURISTIC` | 0 |
 | Claim type | `UNKNOWN` | 0 |
 | Claim type | `NONE` | 0 |
-| Polarity | `POSITIVE` | 75 |
-| Polarity | `NEGATIVE` | 35 |
+| Polarity | `POSITIVE` | 78 |
+| Polarity | `NEGATIVE` | 32 |
 | Polarity | `NEUTRAL` | 1 |
+
+## §3.3 方向复核
+
+以 #3771 原 head `738372c0cc2b82e5f5d93ec96a281853267e3ff5` 为基线，按 PR 顺序逐条对照 111 条冻结原文和 ledger 引文。实际候选的必要条件、严格界及保留原窗口和原权的精确归约记为 `POSITIVE`。证明某个构造模型行不通或用反控否定某个估计步骤，记为 `NEGATIVE`。#972 的主产物是固定 gauge 的 `11^13` 完整 census，保留 `NEUTRAL`。#1051、#1059、#1070 在各自的完整根类中排除实际坐标候选，保留 `POSITIVE`，原 literal `C` 仍未决。
+
+| PR | 字段 | 旧值 | 新值 | 原文依据 |
+| --- | --- | --- | --- | --- |
+| #955 | `polarity` | `NEGATIVE` | `POSITIVE` | 正文 7–20 行从字面 `R1` 的同余推出任一真实表示的坐标估值及 Gaussian 因子分配，并排除任一坐标的素因子全部来自 `2,3,5,13` 的可能。这给 `μ=32045` 的任意表示加上必要约束，是否存在这种表示仍未决。 |
+| #961 | `polarity` | `NEGATIVE` | `POSITIVE` | 正文 16–35 行保留两个模数，将原整除式等价变为一条复合同余，恢复原窗口端点及两侧权，并消去原权和的周期密度项。第 48、62 行的 Weil 预算缺口和删掉整数性条件后的假命中是附带的方法限制，真实占用误差仍待估计。 |
+| #1000 | `polarity` | `NEGATIVE` | `POSITIVE` | 正文 11–22 行给出有界高位分母模型中实际整数解的必要结构：三组未消去极点深度同步，且每组首个未消去分子层须有至少二次的高位 `3` 幂项。排除低层线性只是该约束的一项推论，其余高位分支仍开放。 |
+
+重点复核后保留的 `NEGATIVE`：
+
+- #929 正文 40–50 行的 `0.505625` 是在有利系数分离及指定 completion factor 下的上界预算缺额。实际联合门的分离待证，真实 signed core 没有得到新上界。
+- #1004 正文 3、7–29 行借原生单项式间距，把字面范数差提升为形式恒等式，再以估值和 rank/inertia 矛盾封闭二次分子、共分母 `cY0` 的有界构造。三次分子与其他分母形状仍开放。
+- #1099 正文 1、3–10、48–73 行覆盖 `cY0²` 模型的低次与约去层，并和先前的三次首项排除合成完整的模型障碍。结论限于总次数至多 3、实虚系数绝对值至多 `2^18981` 的 Gaussian 分子。
+- #975 正文 3、29 行的两个硬窗单侧边际相同，真实加权符号相反。#999 正文 13–17、34–41 行由真实 companion product 固定等权项的符号，完整有限 fibre 也给出非零加权和。两者分别否定仅用边际的退耦与等权反号配对。
+
+字段级比较检出上述 3 条各有且仅有 1 个 `polarity` 差异。其余 108 条逐字节相同，232 条引文和每条的其余字段均相同。#955 的原 `notes` 仍沿用初稿的 method obstruction 表述。#1000 的精确分母范围以原正文 11–20 行的 `Y0^k Q_low(Y1,Y2)` 及其 degree、系数界为准。
 
 ## SPINE_CANDIDATE
 
@@ -43,15 +62,15 @@
 - #929 缺额只在有利系数分离与保留 completion factor 的条件预算下成立，故标 CONDITIONAL。
 - #935 主结果排除固定递推中的短周期捷径。191-bit 六标记接口的输入必须另经认证。
 - #948 窗内根估计已证，肩部的 (*) 尚未证。只按主结果标 PROVED。
-- #955 六个同余只否定 smooth-coordinate 构造族，真实 shell 的 norm status 仍是 UNKNOWN。
+- #955 六个同余给出真实 shell 任意表示的坐标必要条件，norm status 仍是 UNKNOWN。
 - #958 先记已证的背景消去和占用归约，同时记录逐 prime 绝对误差的范围限制。真实占用的有符号平均未证。
 - #959 已证关系排除是对实际表示的普遍约束。密度只针对 formal marked parameters，边界两个 early norms 仍 UNKNOWN。
-- #961 精确换元与密度消去成立。主判断保留删掉 integrality modulus 的实证假命中和 Weil 方法预算限制。
+- #961 精确换元和周期密度消去适用于原权和。删掉 integrality modulus 的实证假命中和 Weil 方法预算限制见方向复核。
 - #972 新补 20 键后得到固定 gauge 的完整 census。PR 内两种算法仍记 SELF_CHECK，方向为 NEUTRAL。
 - #977 119 是 general 必要下界。6000 的排除仅适用于 short-tangent family。
 - #981 较弱的旧门假设扩大后出现真实小正控。原生 t=113 仍被精确 content gate 否决。
 - #995 短关系区已证省幂。同址反号控制带真实不等权，长关系区仍需有符号估计。
-- #1000 所排除的是指定低层线性公式，仍可能存在真正高位分母或其他公式，因此标方法限制。
+- #1000 同步极点与首层次数是指定高位分母模型的必要条件，真正高位分母的剩余分支仍开放。
 - #1004 否定 cY0 的 bounded quadratic 公式模型，范围不包含任意实际整数坐标。
 - #1007 #1011 更正本项对照说明的目标变量 D′ 为 D。统计估计仍属近轴支撑。
 - #1009 两个排除 strata 的首极点均为三次。#1057 澄清不可约实二次因子后还有非实线性因子。
@@ -81,7 +100,7 @@
 
 === TASK CARD ===
 Task: K01-B34
-Result (one sentence): 按冻结证据完成 B34 的 ledger pass 1，共 111 条。
+Result (one sentence): 按冻结证据完成 B34 的 111 条 ledger pass 1，并复核全部方向标签。
 Exact scope (which PRs or files, how many): 冻结 `batches.json` 中 B34 的全部 111 个 PR，首项 #852、末项 #1202，产物仅 4 件。
 Validator result (errors / warnings): 0 errors / 0 warnings
 Mismatches / failures / UNKNOWN items: 无缺行、seed mismatch 或 UNKNOWN 主结论。#955、#959 的边界 early norm 与 #1051、#1059、#1067、#1070 的 literal C 仍未决，#1007 的复验说明更正在 #1011。
