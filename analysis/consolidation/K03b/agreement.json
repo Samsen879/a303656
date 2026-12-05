@@ -1,0 +1,148 @@
+{
+ "agreement": {
+  "claim_type": 0.9213,
+  "polarity": 0.8102,
+  "route": 0.8681,
+  "status": 0.6875
+ },
+ "compared": 432,
+ "mean_jaccard_depends_on": 0.6872,
+ "mean_jaccard_supersedes": 0.9843,
+ "n_disputes": 251,
+ "n_spine_disputes": 107,
+ "per_route": {
+  "ALGEBRAIC": {
+   "claim_type": 0.875,
+   "n": 24,
+   "polarity": 0.7083,
+   "route": 0.625,
+   "status": 0.7917
+  },
+  "BOOLEAN_SIEVE": {
+   "claim_type": 1.0,
+   "n": 30,
+   "polarity": 0.9,
+   "route": 0.9333,
+   "status": 0.7333
+  },
+  "CLASS8_Q4": {
+   "claim_type": 0.9091,
+   "n": 11,
+   "polarity": 1.0,
+   "route": 0.8182,
+   "status": 0.7273
+  },
+  "D13": {
+   "claim_type": 0.9,
+   "n": 40,
+   "polarity": 0.675,
+   "route": 1.0,
+   "status": 0.775
+  },
+  "EARLY_PHASES": {
+   "claim_type": 1.0,
+   "n": 8,
+   "polarity": 0.625,
+   "route": 1.0,
+   "status": 0.375
+  },
+  "GAP24": {
+   "claim_type": 1.0,
+   "n": 22,
+   "polarity": 0.9545,
+   "route": 1.0,
+   "status": 0.5909
+  },
+  "H91": {
+   "claim_type": 0.9483,
+   "n": 58,
+   "polarity": 0.7931,
+   "route": 0.9138,
+   "status": 0.7586
+  },
+  "LEAN": {
+   "claim_type": 0.9444,
+   "n": 18,
+   "polarity": 0.5556,
+   "route": 1.0,
+   "status": 0.8333
+  },
+  "LOCAL_POSITIVITY": {
+   "claim_type": 0.8462,
+   "n": 13,
+   "polarity": 1.0,
+   "route": 0.7692,
+   "status": 0.6154
+  },
+  "META": {
+   "claim_type": 0.8,
+   "n": 10,
+   "polarity": 1.0,
+   "route": 0.7,
+   "status": 0.8
+  },
+  "NATIVE_MISC": {
+   "claim_type": 0.92,
+   "n": 25,
+   "polarity": 0.8,
+   "route": 0.64,
+   "status": 0.96
+  },
+  "N_SERIES": {
+   "claim_type": 0.5,
+   "n": 4,
+   "polarity": 0.75,
+   "route": 1.0,
+   "status": 0.75
+  },
+  "OTHER": {
+   "claim_type": 1.0,
+   "n": 3,
+   "polarity": 0.6667,
+   "route": 0.0,
+   "status": 1.0
+  },
+  "PADIC_LIFTS": {
+   "claim_type": 0.9167,
+   "n": 24,
+   "polarity": 0.5,
+   "route": 0.9583,
+   "status": 0.7917
+  },
+  "PELL_JR": {
+   "claim_type": 1.0,
+   "n": 19,
+   "polarity": 0.7368,
+   "route": 0.8947,
+   "status": 0.7368
+  },
+  "POINTWISE": {
+   "claim_type": 1.0,
+   "n": 8,
+   "polarity": 0.75,
+   "route": 0.5,
+   "status": 0.625
+  },
+  "RANK7": {
+   "claim_type": 0.8667,
+   "n": 30,
+   "polarity": 0.8333,
+   "route": 0.9667,
+   "status": 0.6667
+  },
+  "TOOLING": {
+   "claim_type": 1.0,
+   "n": 3,
+   "polarity": 1.0,
+   "route": 1.0,
+   "status": 1.0
+  },
+  "TRANSFER_DENSITY": {
+   "claim_type": 0.9024,
+   "n": 82,
+   "polarity": 0.9512,
+   "route": 0.8415,
+   "status": 0.4268
+  }
+ }
+}
