@@ -1,0 +1,36 @@
+=== LANE W2 — STATE OF KNOWLEDGE ===
+Protocol L. Rounds: 10–12.
+
+INPUTS (root pastes them in round 1, in this order; items 1–3 and 5 are files on consolidation/integration, item 4 comes from the heads of PR #3736 and PR #3737):
+  1. analysis/consolidation/K04/SPINE_REPORT.md and K04/spine_table.md
+  2. analysis/consolidation/K03c/GATE_G1.md (ledger counts) and K03c/STATS.md
+  3. All K04b-*/README.md files (one line per route), then the ROUTE_SUMMARY_*.md files for the routes
+     TRANSFER_DENSITY, LOCAL_POSITIVITY and any route whose status is ACTIVE
+  4. analysis/wave3/TRIAGE/STATUS.md (from PR #3736) and the REFEREE CARD of PR #3737
+  5. analysis/consolidation/W3/card.md if it exists
+
+DELIVERABLE. Two files, STATE_OF_KNOWLEDGE.md (English, at most 6,000 words, for an outside number theorist) and
+STATE_OF_KNOWLEDGE_zh.md (the same content in Chinese, technical terms in English, for the owner). Sections:
+  1. The statement and what is verified numerically (exact ranges and sources).
+  2. Established unconditional results: exact statements, tags, source PRs, verification status.
+  3. Conditional results: each hypothesis, exactly where it is used, what is known about it.
+  4. Where the work is stuck: LP and the joint-nonregular prime count; the covering problem (N) and why Proposition H
+     rules out measure certificates; the converse direction; the pointwise statement. State each obstacle exactly.
+  5. Map of the lines of work: one table row per route (status, strongest result, disposition), from K04b.
+  6. Verification table: every spine result with its verification kind and references, and what still lacks an
+     outside or human check.
+  7. What would change the picture: concrete statements whose proof or refutation would move a section above.
+     Only restate obstacles; do not propose new proofs.
+
+RULES. Every claim cites its PR number and keeps its tag exactly as in the spine report. Never present a CONDITIONAL
+or FINITE result as PROVED. Numbers are copied exactly. No new mathematical claims. If inputs disagree with each
+other, say so in a "Discrepancies" subsection instead of resolving them by guesswork.
+
+CARD (last round):
+=== STATE CARD ===
+Inputs used:
+Unconditional results listed (count):
+Conditional results listed (count) and their hypotheses:
+Discrepancies found between inputs:
+Results still lacking an outside or human check:
+=== END CARD ===

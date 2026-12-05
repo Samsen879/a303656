@@ -1,0 +1,31 @@
+=== ROUND PROTOCOLS — CONSOLIDATION PHASE ===
+{i} is the current round, R the round budget from manifest.json.
+
+--- PROTOCOL P (packets; used by W1 adjudication) ---
+ROUND 1 — send: shared context + W1 lane file + the first packet + this line:
+"Round 1 of {R}. Decide every item of this packet in the output format of the lane file, then give the 3-line round summary."
+ROUNDS 2 .. R−1 — send NEXT PACKET: the next packet file + this line:
+"NEXT PACKET (round {i}/{R}). Same rules and format. If a decision here contradicts one you made in an earlier round, say which and correct the earlier one in a CORRECTIONS block."
+ROUND R (or when the packets run out) — send:
+"CLOSE. Output (1) a CORRECTIONS block if any, (2) a final count of decisions by field, (3) the DECISION CARD."
+Root collects all decision blocks of the session into analysis/consolidation/W1/decisions.jsonl (later corrections replace earlier lines for the same PR).
+
+--- PROTOCOL L (long writing or referee sessions; used by W2 and W3) ---
+ROUND 1 — send: shared context + lane file + its inputs + this line:
+"Round 1 of {R}. First restate your deliverable and list the inputs you have, then give the plan (at most 6 steps) and start step 1."
+ROUNDS 2 .. R−3 — send CONTINUE:
+"CONTINUE (round {i}/{R}). Start with a 3-line status: (1) what is done since last round; (2) open issues; (3) what you do this round. Then do it."
+ROUND ceil(R/2) — send MIDPOINT instead of CONTINUE:
+"MIDPOINT (round {i}/{R}). Audit your own output as a hostile referee: every statement has a source PR and the right tag; nothing is upgraded beyond its source; every number matches its source exactly. List and fix every problem, then continue."
+ROUND R−2 — send CONVERGE:
+"CONVERGE (round {i}/{R}). Open nothing new. Close or explicitly mark every open issue."
+ROUND R−1 — send FINAL:
+"FINAL. Output the complete deliverable as specified in the lane file."
+ROUND R — send CARD:
+"Output only the card specified in the lane file."
+
+CONTROL RULES FOR ROOT
+  Early stop: if a session states DELIVERABLE COMPLETE with a reason, skip to FINAL.
+  Plateau: two consecutive status lines with nothing under (1) -> send CONVERGE next.
+  Hygiene: never paste one session's unrefereed output into another running session, except the inputs a lane file names.
+=== END ROUND PROTOCOLS ===

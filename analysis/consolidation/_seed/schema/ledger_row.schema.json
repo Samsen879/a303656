@@ -1,0 +1,564 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "a303656-consolidation-ledger-row",
+ "title": "A303656 consolidation ledger row",
+ "description": "One row per PR. tools/validate_ledger.py enforces these rules plus cross-row checks and verbatim evidence quotes.",
+ "type": "object",
+ "additionalProperties": false,
+ "properties": {
+  "pr": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "title": {
+   "type": "string"
+  },
+  "url": {
+   "type": "string"
+  },
+  "state": {
+   "enum": [
+    "open",
+    "closed"
+   ]
+  },
+  "draft": {
+   "type": "boolean"
+  },
+  "merged": {
+   "type": "boolean"
+  },
+  "created_at": {
+   "type": "string"
+  },
+  "updated_at": {
+   "type": "string"
+  },
+  "base_ref": {
+   "type": "string"
+  },
+  "head_ref": {
+   "type": "string"
+  },
+  "head_sha": {
+   "type": "string",
+   "pattern": "^[0-9a-f]{40}$"
+  },
+  "merge_base": {
+   "type": "string",
+   "pattern": "^[0-9a-f]{40}$"
+  },
+  "n_files": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "primary_dir": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "main_doc": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "seed_route": {
+   "enum": [
+    "WAVE3",
+    "META",
+    "TOOLING",
+    "LEAN",
+    "EARLY_PHASES",
+    "LOCAL_POSITIVITY",
+    "TRANSFER_DENSITY",
+    "PELL_JR",
+    "H91",
+    "D13",
+    "GAP24",
+    "RANK7",
+    "PADIC_LIFTS",
+    "BOOLEAN_SIEVE",
+    "CLASS8_Q4",
+    "N_SERIES",
+    "ALGEBRAIC",
+    "POINTWISE",
+    "NATIVE_MISC",
+    "OTHER"
+   ]
+  },
+  "seed_method": {
+   "enum": [
+    "pattern",
+    "refs",
+    "none"
+   ]
+  },
+  "batch_id": {
+   "type": "string",
+   "pattern": "^B\\d{2}$"
+  },
+  "route": {
+   "enum": [
+    "META",
+    "TOOLING",
+    "LEAN",
+    "EARLY_PHASES",
+    "LOCAL_POSITIVITY",
+    "TRANSFER_DENSITY",
+    "PELL_JR",
+    "H91",
+    "D13",
+    "GAP24",
+    "RANK7",
+    "PADIC_LIFTS",
+    "BOOLEAN_SIEVE",
+    "CLASS8_Q4",
+    "N_SERIES",
+    "ALGEBRAIC",
+    "POINTWISE",
+    "NATIVE_MISC",
+    "OTHER"
+   ]
+  },
+  "route_proposal": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "maxLength": 60
+  },
+  "subroute": {
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 60
+  },
+  "headline": {
+   "type": "string",
+   "minLength": 20,
+   "maxLength": 240
+  },
+  "claim_type": {
+   "enum": [
+    "PROVED",
+    "CONDITIONAL",
+    "FINITE",
+    "OBSERVATIONAL",
+    "HEURISTIC",
+    "UNKNOWN",
+    "NONE"
+   ]
+  },
+  "conditions": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "polarity": {
+   "enum": [
+    "POSITIVE",
+    "NEGATIVE",
+    "NEUTRAL"
+   ]
+  },
+  "status": {
+   "enum": [
+    "SPINE_CANDIDATE",
+    "SUPPORTING",
+    "SUPERSEDED",
+    "DUPLICATE",
+    "DRIFT",
+    "ABANDONED",
+    "INFRA"
+   ]
+  },
+  "depends_on_prs": {
+   "type": "array",
+   "items": {
+    "type": "integer"
+   },
+   "maxItems": 12
+  },
+  "depends_on_external": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "supersedes": {
+   "type": "array",
+   "items": {
+    "type": "integer"
+   }
+  },
+  "superseded_by": {
+   "type": "array",
+   "items": {
+    "type": "integer"
+   }
+  },
+  "duplicate_of": {
+   "type": [
+    "integer",
+    "null"
+   ]
+  },
+  "drift_ref": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^#\\d+$"
+  },
+  "key_numbers": {
+   "type": "array",
+   "maxItems": 8,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "name",
+     "value"
+    ],
+    "properties": {
+     "name": {
+      "type": "string",
+      "maxLength": 80
+     },
+     "value": {
+      "type": "string",
+      "maxLength": 80
+     },
+     "unit": {
+      "type": "string",
+      "maxLength": 20
+     }
+    }
+   }
+  },
+  "verification": {
+   "enum": [
+    "NONE",
+    "SELF_CHECK",
+    "INDEPENDENT_REPLAY",
+    "REFEREED"
+   ]
+  },
+  "verification_refs": {
+   "type": "array",
+   "items": {
+    "type": [
+     "string",
+     "integer"
+    ]
+   }
+  },
+  "verify_cmd": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "maxLength": 300
+  },
+  "defects": {
+   "type": "array",
+   "maxItems": 6,
+   "items": {
+    "type": "string",
+    "maxLength": 200
+   }
+  },
+  "evidence": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "path",
+     "line",
+     "quote"
+    ],
+    "properties": {
+     "path": {
+      "type": "string"
+     },
+     "line": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "quote": {
+      "type": "string",
+      "minLength": 3
+     }
+    }
+   }
+  },
+  "confidence": {
+   "enum": [
+    "HIGH",
+    "MEDIUM",
+    "LOW"
+   ]
+  },
+  "notes": {
+   "type": "string",
+   "maxLength": 400
+  },
+  "classified_by": {
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 120
+  },
+  "pass": {
+   "enum": [
+    1,
+    2
+   ]
+  }
+ },
+ "required": [
+  "pr",
+  "title",
+  "url",
+  "state",
+  "draft",
+  "merged",
+  "created_at",
+  "updated_at",
+  "base_ref",
+  "head_ref",
+  "head_sha",
+  "merge_base",
+  "n_files",
+  "primary_dir",
+  "main_doc",
+  "seed_route",
+  "seed_method",
+  "batch_id",
+  "route",
+  "route_proposal",
+  "subroute",
+  "headline",
+  "claim_type",
+  "conditions",
+  "polarity",
+  "status",
+  "depends_on_prs",
+  "depends_on_external",
+  "supersedes",
+  "superseded_by",
+  "duplicate_of",
+  "drift_ref",
+  "key_numbers",
+  "verification",
+  "verification_refs",
+  "verify_cmd",
+  "defects",
+  "evidence",
+  "confidence",
+  "notes",
+  "classified_by",
+  "pass"
+ ],
+ "allOf": [
+  {
+   "if": {
+    "properties": {
+     "route": {
+      "const": "OTHER"
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "route_proposal": {
+      "type": "string",
+      "minLength": 1
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "claim_type": {
+      "const": "CONDITIONAL"
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "conditions": {
+      "minItems": 1
+     }
+    }
+   },
+   "else": {
+    "properties": {
+     "conditions": {
+      "maxItems": 0
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "status": {
+      "const": "INFRA"
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "claim_type": {
+      "const": "NONE"
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "claim_type": {
+      "const": "NONE"
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "polarity": {
+      "const": "NEUTRAL"
+     },
+     "status": {
+      "enum": [
+       "INFRA",
+       "DUPLICATE",
+       "ABANDONED"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "status": {
+      "const": "SUPERSEDED"
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "superseded_by": {
+      "minItems": 1
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "status": {
+      "const": "DUPLICATE"
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "duplicate_of": {
+      "type": "integer"
+     }
+    }
+   },
+   "else": {
+    "properties": {
+     "duplicate_of": {
+      "type": "null"
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "status": {
+      "const": "DRIFT"
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "drift_ref": {
+      "type": "string"
+     }
+    }
+   },
+   "else": {
+    "properties": {
+     "drift_ref": {
+      "type": "null"
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "status": {
+      "const": "SPINE_CANDIDATE"
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "claim_type": {
+      "enum": [
+       "PROVED",
+       "CONDITIONAL",
+       "FINITE"
+      ]
+     },
+     "confidence": {
+      "enum": [
+       "HIGH",
+       "MEDIUM"
+      ]
+     },
+     "evidence": {
+      "minItems": 2
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "verification": {
+      "enum": [
+       "INDEPENDENT_REPLAY",
+       "REFEREED"
+      ]
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "verification_refs": {
+      "minItems": 1
+     }
+    }
+   },
+   "else": {
+    "properties": {
+     "verification_refs": {
+      "maxItems": 0
+     }
+    }
+   }
+  }
+ ]
+}

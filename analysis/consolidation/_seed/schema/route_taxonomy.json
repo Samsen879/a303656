@@ -1,0 +1,273 @@
+{
+  "version": "consolidation-2026-12-05",
+  "note": "seed_patterns only pre-sort PRs into batches. First matching route wins; matching is case-insensitive. A pattern may start with dir:, ref:, title: or doc: to match only the primary analysis directory, the head branch, the PR title or the first 600 characters of the main document; without a prefix it matches all four joined. The classifier sets `route` from the content and may override the seed. A PR that fits no route gets OTHER plus a route_proposal.",
+  "focus_routes": [
+    "WAVE3",
+    "LOCAL_POSITIVITY",
+    "TRANSFER_DENSITY"
+  ],
+  "routes": [
+    {
+      "id": "WAVE3",
+      "name": "Wave 3 deliverables",
+      "description": "Outputs of the finite wave 3 (analysis/wave3/*) and its integration PR. Set `route` to the mathematical route the deliverable belongs to; WAVE3 is only a seed bucket.",
+      "seed_patterns": [
+        "dir:^analysis/wave3/",
+        "title:\\bwave ?3\\b",
+        "ref:^wave3/"
+      ]
+    },
+    {
+      "id": "META",
+      "name": "Indexes, audits, handoffs, write-ups",
+      "description": "Theorem or PR indexes, audit packets, status and handoff notes, write-ups and manuscripts, external referee reports. No new mathematical claim of its own.",
+      "seed_patterns": [
+        "dir:^analysis/(index|theorem[_-]?index|audit|handoff)[_-]",
+        "title:^(index|theorem index)\\b(?![- ]?\\d)",
+        "title:\\[audit\\]",
+        "title:handoff",
+        "title:referee report",
+        "dir:claude_referee",
+        "title:^index all ",
+        "title:theorem index wave",
+        "title:^record "
+      ]
+    },
+    {
+      "id": "TOOLING",
+      "name": "Tooling and infrastructure",
+      "description": "Repository tooling, CI, scripts, identity and packaging fixes, shared verifiers without a mathematical claim.",
+      "seed_patterns": [
+        "title:\\[(codex|tools)\\]",
+        "title:commit identity",
+        "title:\\bworkflow\\b",
+        "title:\\bci\\b"
+      ]
+    },
+    {
+      "id": "LEAN",
+      "name": "Lean formalization",
+      "description": "Lean 4 formalizations of any route.",
+      "seed_patterns": [
+        "dir:^analysis/lean",
+        "title:\\blean\\b",
+        "title:formaliz"
+      ]
+    },
+    {
+      "id": "EARLY_PHASES",
+      "name": "Early phases (AJT5, C1 phases A–I)",
+      "description": "The early AJT5 and C=1 phase work, most of it merged into main.",
+      "seed_patterns": [
+        "dir:(^analysis/|^analysis/analysis/|/|[_-])(ajt5|c1_)",
+        "title:\\bajt5\\b",
+        "title:\\bc ?= ?1\\b",
+        "title:\\bphase [a-i]\\b"
+      ]
+    },
+    {
+      "id": "LOCAL_POSITIVITY",
+      "name": "Local positivity, A2, ACP coverings, C21/R(146)",
+      "description": "LP and POS, the A2 zero-set theorem, the abstract covering problem (N), inert fibres, same-coset bounds, C21 (H1)/(H2), root budgets such as R(146), joint-nonregular (joint Wieferich) primes.",
+      "seed_patterns": [
+        "\\bacp\\b",
+        "covering problem",
+        "inert fib",
+        "same-coset",
+        "same coset",
+        "joint-nonregular",
+        "joint nonregular",
+        "wieferich",
+        "local positivity",
+        "r\\(146\\)",
+        "\\bc21\\b",
+        "\\bc22\\b",
+        "root budget",
+        "\\(h1\\)",
+        "\\(h2\\)",
+        "lane[_ ]a2",
+        "local extinction",
+        "finite extinction",
+        "simultaneous-wieferich",
+        "local positiv",
+        "local support",
+        "joint order"
+      ]
+    },
+    {
+      "id": "TRANSFER_DENSITY",
+      "name": "Transfer and exceptional density",
+      "description": "From local data to real integers: Gaussian correlation and second moments, growing finite profiles, the transfer theorem, squarefree terminal models, upper bounds on the exceptional density (ppm), effective windows and onsets.",
+      "seed_patterns": [
+        "ppm",
+        "per million",
+        "exception density",
+        "exceptional (set|density|fraction)",
+        "upper limiting",
+        "gaussian correlation",
+        "growing (finite )?profile",
+        "squarefree",
+        "five-row certificate",
+        "mod-216",
+        "effective window",
+        "onset",
+        "whole-window",
+        "real-window",
+        "dyadic window",
+        "strict asymptotic",
+        "actual sun",
+        "lane[_ ]v\\b",
+        "zero-event",
+        "inverse[- ]moment",
+        "haar positivity",
+        "actual[- ]window",
+        "second moment",
+        "jensen",
+        "exception proportion",
+        "no representation"
+      ]
+    },
+    {
+      "id": "PELL_JR",
+      "name": "Pell families and joint returns",
+      "description": "Pell-type families (Pell, Pell-29, Pell-250, Pell +k), joint returns JR3/JR6 and shift obstructions.",
+      "seed_patterns": [
+        "dir:(^analysis/|^analysis/analysis/|/|[_-])(pell|jr\\d)",
+        "title:\\bpell",
+        "title:\\bjr\\d",
+        "title:joint return"
+      ]
+    },
+    {
+      "id": "H91",
+      "name": "H91 line",
+      "description": "The H91 line (shift nine and its obstructions).",
+      "seed_patterns": [
+        "dir:(^analysis/|^analysis/analysis/|/|[_-])h91",
+        "title:\\bh91\\b"
+      ]
+    },
+    {
+      "id": "D13",
+      "name": "D13 line",
+      "description": "The D = 13 line (phases, windows, integer lifts, genus-two chambers).",
+      "seed_patterns": [
+        "dir:(^analysis/|^analysis/analysis/|/|[_-])d13",
+        "title:\\bd13\\b",
+        "title:\\bd ?= ?13\\b"
+      ]
+    },
+    {
+      "id": "GAP24",
+      "name": "Gap-24 line",
+      "description": "The gap-24 line (signed modes, native barriers, Brun weights).",
+      "seed_patterns": [
+        "dir:(^analysis/|^analysis/analysis/|/|[_-])gap[_-]?24",
+        "title:\\bgap[ -]?24\\b"
+      ]
+    },
+    {
+      "id": "RANK7",
+      "name": "Rank-7 and literal C",
+      "description": "Rank-seven fibres, literal C cofactors, elliptic obstructions.",
+      "seed_patterns": [
+        "dir:(^analysis/|^analysis/analysis/|/|[_-])(rank7|literal)",
+        "title:rank[ -]?(7|seven)",
+        "title:literal c\\b",
+        "title:elliptic"
+      ]
+    },
+    {
+      "id": "PADIC_LIFTS",
+      "name": "p-adic lift censuses (index-k fibres, K5, layer roots)",
+      "description": "Index-k fibre censuses, K5(j) counts, layer-by-layer root lifting modulo prime powers, Hasse jets.",
+      "seed_patterns": [
+        "dir:(^analysis/|^analysis/analysis/|/|[_-])(index\\d|k5|k9)",
+        "title:index[ -]?\\d+",
+        "title:\\bk5\\(",
+        "title:11\\^\\d",
+        "title:11[⁰-⁹]",
+        "title:layer (roots|lifts)",
+        "title:(ninth|tenth|eighth|seventh|sixth|fourteenth)[ -](layer|level|lift)",
+        "title:hasse jet",
+        "title:lift census",
+        "title:\\bk9\\(",
+        "title:census"
+      ]
+    },
+    {
+      "id": "BOOLEAN_SIEVE",
+      "name": "Boolean pair sieving and HC-LT",
+      "description": "Boolean pair sieving, true Boolean slices, HC-LT, balanced split routes, covariance and resonance bounds.",
+      "seed_patterns": [
+        "dir:(^analysis/|^analysis/analysis/|/|[_-])(boolean|boole|hc|true)[_-]",
+        "title:\\[boolean\\]",
+        "title:boolean",
+        "title:hc-lt",
+        "title:\\bhc\\b"
+      ]
+    },
+    {
+      "id": "CLASS8_Q4",
+      "name": "Class 8 and Q4 lines",
+      "description": "The class-8 and Q4 lines.",
+      "seed_patterns": [
+        "dir:(^analysis/|^analysis/analysis/|/|[_-])(class8|q4)",
+        "title:class[ -]?8\\b",
+        "title:\\bq4\\b"
+      ]
+    },
+    {
+      "id": "N_SERIES",
+      "name": "N1–N6 series",
+      "description": "The N1–N6 task series.",
+      "seed_patterns": [
+        "dir:^analysis/n\\d[_-]",
+        "title:^n\\d( tool)?:"
+      ]
+    },
+    {
+      "id": "ALGEBRAIC",
+      "name": "Gram, genus and rational-point lines",
+      "description": "Gram lines and deformations, genus and Kummer traces, Fano targets, septic or twist supports, rational substitutions and representatives, Cornacchia recovery, ramification seeds.",
+      "seed_patterns": [
+        "title:\\bgram\\b",
+        "title:\\bgenus\\b",
+        "title:kummer",
+        "title:\\bfano\\b",
+        "title:septic",
+        "title:twist support",
+        "title:rational (substitution|representative|ordinate|norm)",
+        "title:cornacchia",
+        "title:ramification",
+        "dir:(^analysis/|^analysis/analysis/|/|[_-])gram"
+      ]
+    },
+    {
+      "id": "POINTWISE",
+      "name": "Pointwise every-n attacks",
+      "description": "Direct attacks on the original every-n statement, constructive families, finite verification windows.",
+      "seed_patterns": [
+        "title:constructive",
+        "title:direct original",
+        "title:every[ -]n\\b",
+        "title:pointwise",
+        "title:original problem",
+        "title:exhaustive scan"
+      ]
+    },
+    {
+      "id": "NATIVE_MISC",
+      "name": "Native, ordinary, marked and other label-level lines",
+      "description": "Label-level work on native, ordinary, marked, original or fixed labels and moduli that does not belong to a named line above.",
+      "seed_patterns": [
+        "dir:(^analysis/|^analysis/analysis/|/|[_-])(native|ordinary|marked|fixed|original|evidence|research|r\\d+)[_-]",
+        "title:\\bnative\\b",
+        "title:\\bordinary\\b",
+        "title:\\bmarked\\b",
+        "title:\\boriginal\\b",
+        "title:\\bliteral\\b"
+      ]
+    }
+  ]
+}
