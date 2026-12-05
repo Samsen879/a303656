@@ -1,0 +1,69 @@
+# 复验 K02-P4
+
+从包含这四个交付文件的干净 checkout，在仓库根目录运行下列命令。分类是逐条人工判断，可用冻结脚本重新生成 skeleton 和 digest，再逐项核对。34 个确切 historical head 为冻结 digest 未覆盖的引文提供行文本。复验仅按指定 SHA 读取这些历史提交。
+
+```bash
+set -euo pipefail
+export PYTHONDONTWRITEBYTECODE=1
+S=analysis/consolidation/_seed
+task=analysis/consolidation/K02-P4
+seed=0edeb6280e93a646435948b27e6ac60c786fc49a
+git cat-file -e "$seed^{commit}"
+git diff --quiet "$seed" HEAD -- "$S"
+work="$(mktemp -d)"
+trap 'rm -f "$work/part.json" "$work/P4_digests.md" "$work/P4_skeleton.jsonl"; rmdir "$work"' EXIT
+cat > "$work/part.json" <<'PART'
+{"P4":[17,50,55,74,117,135,184,189,212,273,306,331,336,398,442,502,547,551,561,647,648,769,869,873,893,987,1048,1050,1099,1114,1184,1216,1253,1286,1307,1372,1379,1396,1448,1491,1550,1554,1572,1624,1661,1694,1735,1748,1760,1800,1816,1876,1900,1902,1903,1933,1968,2054,2060,2063,2149,2185,2214,2220,2249,2303,2312,2329,2349,2401,2448,2474,2487,2560,2620,2627,2682,2691,2724,2763,2788,2854,2887,2930,2981,3007,3046,3066,3130,3180,3230,3251,3264,3280,3286,3333,3381,3415,3460,3496,3503,3529,3556,3563,3606,3650,3708,3734]}
+PART
+python3 "$S/tools/extract_batch.py" --prs-file "$work/part.json" --part P4 --out "$work"
+
+while read -r pr sha; do
+    if ! git cat-file -e "$sha^{commit}" 2>/dev/null; then
+        git fetch --no-tags --depth=1 origin "$sha"
+    fi
+    git cat-file -e "$sha^{commit}"
+done <<'HEADS'
+212 6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60
+273 5576186f390bdcd64b360b320df1cde6566207ff
+306 2ab434dd8cec99577ad8865dd6f40fa614944a7d
+873 26c231cf55cef758b30e35f5b6af86cda594daed
+1184 d07e137d98833b8d54792b39885a4f200a249dd9
+1372 340762fc40b6c962391ebad146b83563a0b74cc0
+1379 c6d2c564f14d58ae19b109a04fb15f93bb6a1550
+1554 33b511ddb2d163010b53ed2c326597209340b4e0
+1968 b234c75775f76823e2985cb76930975633f1c698
+2063 ade80b3df00823b1f638c37b96dda91706498397
+2185 19ecea6ed4889adaa445ea0673fd0c3b9ccd9f6b
+2303 47303b22b6c44821727e479ee5fbe1982f7f6524
+2312 a387e7b9d8a8dc2bbe2db5533d932de112cc4ffb
+2474 0cc54cdb7312a7c9ff23b0b9f94bba8b72f9ea0e
+2560 f325c17cc9fb90c74a129c3ffc346245afd73f85
+2627 f3fd00fff029b3b4785a31c2983141f63e13ba79
+2682 a962fdba303747689836ced0a79daef45cc52710
+2724 6a04fc45d3a4ff4257bdd78d2d75b16669e05ff7
+2763 0460d18d1fe42ee99dad85ae5a0d3dd6fc7def33
+2788 9f65ef1cf94edd0835b197f8437d0322f8406419
+2854 9f2b50578a8b10b8f3ec6b04b96af3e2a280a687
+2981 b382c96b921f955832888b1ab9630adcca05c14e
+3007 a3d5e0cc6a34b57a5bf729436f15d5bc92153316
+3046 3017a9ce7a781eb3bb66760e99c730ac40f25167
+3066 6d807438f67e87e01c70657f0e652c2429ac0e2e
+3180 66532ad093f3509dd5708fcbebf01f5f36396e11
+3230 ed8eef6311fb0dd96d3756247f3ff97250f2c59c
+3251 aaac3249ae5f394900181f35cc8973f78ef464f0
+3286 0589bedbea4f136589ead325322b30aaa39a92a6
+3381 346505f1d767f72c5d56e10c124d87f16957285b
+3496 0dd876b080e980a7a934cb82a9870466ef4623d5
+3606 bf24595b96340421809f3ed350d1bbeadd5d9f82
+3708 9d2d2b8503aae3bf2c0356b8e1bd4f8783e2c9d1
+3734 d9f9a98f2657283e822c50981129b37e4ebd5d88
+HEADS
+
+python3 "$S/tools/validate_ledger.py" \
+    --seed "$S/seed/ledger_seed.jsonl.xz" --digests "$S/seed/digests.jsonl.xz" \
+    --prs-file "$work/part.json" --part P4 --repo . --strict "$task/rows_pass2.jsonl"
+(
+    cd "$task"
+    sha256sum -c SHA256SUMS
+)
+```
