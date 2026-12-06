@@ -1,0 +1,62 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+ClockLift.lean: OK
+ClockTower.lean: OK
+ClockPower.lean: OK
+QuadraticClockLift.lean: OK
+MovingOffset.lean: OK
+H91.lean: OK
+NativeH91.lean: OK
+LocalObstruction.lean: OK
+Inert.lean: OK
+OddValuation.lean: OK
+FiniteClockCRT.lean: OK
+OrdinaryRowBridge.lean: OK
+ValuationShells.lean: OK
+PeriodicCounts.lean: OK
+WeightedProfiles.lean: OK
+NativePair.lean: OK
+NativePairPeriods.lean: OK
+NativePairGates.lean: OK
+NativePairCounts.lean: OK
+NativePairAudit.lean: OK
+NativePairReplay.lean: OK
+README.md: OK
+replay.sh: OK
+'A303656.Native223727.scaledNative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.residueCorrect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.root223_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.root727_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.certifyDigit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.prime223' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.prime727' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.basePeriodExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.liftedPeriodExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.exactNativeCommonBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.exactNativeCommonLifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.digits223' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.digits727' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.jointCertified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.projectedOverlap' depends on axioms: [propext]
+'A303656.Native223727.incompatibleRejects' depends on axioms: [propext]
+'A303656.Native223727.jointAt49' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.jointAt140' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.localMarginal223' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.localMarginal727' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.marginalCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.jointResidueCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.nativeBlockCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.jointAnyCompleteWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.baseCounts' does not depend on any axioms
+'A303656.Native223727.productCountercontrols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.nativeWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.nativeWitnessResidues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.Native223727.incompatibleMarginalWitnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+Common native state periods at p and p^2 = 182 / 29506022
+Joint base classes for u = 7 and u = 1 = [49, 140] / []
+Local valuation-one counts, 223 / 727 = (444, 726)
+Common-block marginal counts on either row = (4196244, 323796)
+Joint counts by compatible base class = [161172, 161172]
+Common-block joint counts for u = 7 and u = 1 = 322344 / 0
+Native witness j = 11088, n = 77647, scaled residues = (21408, 294435)
+Both finite marginal-product countercontrols passed
+PASS native 223/727 common periods, valuation-one counts, and countercontrols, kernel axiom audit, and executable controls
