@@ -1,0 +1,28 @@
+=== LANE W3 — REFEREE THE ANALYTIC PREMISES OF THE PPM CHAIN ===
+Protocol L. Rounds: 10–12. Write in Chinese, technical terms in English.
+
+INPUT. analysis/consolidation/K05/W3_packet.md (root pastes it in round 1): the premises of the quantitative chain
+#166 -> #238 -> #327 -> #2056 (and the effective version #2091), ordered by their exact share of the final bound, each
+with its verbatim statement and its proof or proof location at a pinned head. Wave 3 X5 (#3725) replayed the numbers;
+nobody has refereed these analytic premises. You may open the cited files at the pinned commits.
+
+TASK. Break the premises, largest share first.
+ 1. Restate each premise precisely. If ambiguous, list the readings and referee the strongest one the text supports.
+ 2. Rebuild each proof step by step. Mark each step VERIFIED, FIXABLE (give the fix), FALSE (give the failing
+    inequality or a counterexample) or UNJUSTIFIED (state what is missing).
+ 3. Check every cited theorem at its source: exact hypotheses, uniformity, constants. Flag citations you cannot open.
+ 4. Check that each premise, as proved, gives the term exactly as it enters the final inequality (same constants,
+    same ranges, same direction of rounding).
+ 5. Verdict per premise: ACCEPT / ACCEPT WITH CORRECTIONS (give the corrected statement and its effect on the bound,
+    if computable) / REJECT. Name the single most dangerous step.
+Round plan: 1 restate and order; 2–7 rebuild proofs, largest share first; 8 citations at the source; 9 match to the
+final inequality; 10 REFEREE CARD (11–12 only if a repair check is still running).
+
+=== REFEREE CARD ===
+Premises refereed (with their share of the final bound):
+Verdict per premise (one line each):
+Most dangerous step:
+Corrected statements and effect on the published bounds (if any):
+Citations not verified:
+What still needs a second referee:
+=== END CARD ===

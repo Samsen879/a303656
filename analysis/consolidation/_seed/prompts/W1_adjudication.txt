@@ -1,0 +1,35 @@
+=== LANE W1 — ADJUDICATE LEDGER DISPUTES ===
+Protocol P (one packet per round). Rounds: up to 10 per session.
+
+INPUT. Packets from analysis/consolidation/K03b/packets/:
+  - W1_packet_NN.md: PRs where the blind second classification (pass 2) disagrees with pass 1 on route, status,
+    claim_type or polarity, or on spine membership. Each item shows the PR digest (main-document head, claim-marker
+    lines) and both rows. Spine disagreements come first.
+  - W1_xsup_NN.md: suspected replacements across batches ("#A may supersede #B"), with both PRs' digests.
+You may open the PR files at the pinned head SHA shown in each item.
+
+TASK. For each item decide the final values of the disputed fields, by the ledger rules in the shared context and in
+analysis/consolidation/_seed/schema/LEDGER_SPEC.md. Neither pass is presumed right. For W1_xsup items decide whether
+#A supersedes #B (status of #B SUPERSEDED with superseded_by [A]), whether #A depends on #B instead, or neither.
+
+Hard rules: SPINE_CANDIDATE needs claim_type PROVED, CONDITIONAL or FINITE and at least two verbatim evidence quotes;
+SUPERSEDED needs an explicit or evident replacement; DRIFT needs the PR that explicitly closed the line. When the
+material does not settle a question, choose the more conservative value (SUPPORTING over SPINE_CANDIDATE, the lower
+claim type) and say "UNSETTLED" in the reason.
+
+OUTPUT per round, in English:
+```jsonl
+{"pr": 1234, "decision": {"status": "SUPPORTING", "claim_type": "FINITE"}, "reason": "<= 40 words", "evidence": [{"path": "...", "line": 12, "quote": "<= 25 words verbatim"}], "session": "W1-S<k>"}
+```
+One line per item. "decision" holds only the fields you set (allowed: route, route_proposal, subroute, headline,
+claim_type, conditions, polarity, status, depends_on_prs, depends_on_external, supersedes, superseded_by,
+duplicate_of, drift_ref, key_numbers, verification, verification_refs, defects, confidence). Then a 3-line round
+summary: decisions by field, number UNSETTLED, anything that looks like a systematic misreading by pass 1 or pass 2.
+
+DECISION CARD (last round):
+=== DECISION CARD ===
+Session and packets covered:
+Decisions (count by field):
+UNSETTLED items (PR numbers):
+Systematic issues for root (at most 3 lines):
+=== END CARD ===

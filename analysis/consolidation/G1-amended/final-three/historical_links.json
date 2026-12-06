@@ -1,0 +1,68 @@
+[
+  {
+    "parent": 1819,
+    "target": 1803,
+    "verdict": "UNSETTLED",
+    "scope": "Parent names all three historical sources but proves the large-inert-factor removal using a different pair of forms and says it does not use high moments for deduplication. #1810 is confirmed separately; no sufficiently precise direct or newly authenticated #1803 operand is established here. Retain edge and blocker.",
+    "parent_source": {
+      "ref": "8c3b4a873d7412de90402928f78a08020724ebb0",
+      "path": "analysis/analysis/native_kappa_one_direction_natural_order/README.md",
+      "blob": "e45d73558d7b5bae05c69f27e60534d25e909068",
+      "line": 115,
+      "quote": "Dependencies: #1803, #1810, #1814"
+    },
+    "target_source": {
+      "ref": "4f17ee4b0f01211a51c824c094e6d7d59d176dd2",
+      "path": "analysis/analysis/native_kappa_uniform_shifted_weight_moment/README.md",
+      "blob": "19073271b957f979ad900274e58ef8f6eefb5174",
+      "line": 33,
+      "quote": "对目标索引 \\(u\\) 直接应用勘误后的 Henriot 推论 2"
+    },
+    "reclassified_as": "METHOD_PROVENANCE",
+    "scope_after_review": "The corrected short-interval moment method is historical; the numerical bound on filtered multiplicities is not used. The full r2 inert-tail majorant is #1810, and the unweighted marked bound is #1814."
+  },
+  {
+    "parent": 2773,
+    "target": 2765,
+    "verdict": "PROVENANCE_ONLY",
+    "scope": "Source of the general complete-sum argument; parent writes the full proof locally and adapts Fourier completion to new even and singular charts. It does not assume the predecessor’s odd-H, 3∤H theorem. Preserve the historical proof-source receipt; no warning waiver or ledger edit.",
+    "parent_source": {
+      "ref": "a4e56267fb257f807531df2977ebb01d36592f57",
+      "path": "analysis/ordinary-mod3-even-half-gap-canonical-charts/PROOF.md",
+      "blob": "9c984d34e87c3cdadccfd4caa14d840c091c747a",
+      "line": 63,
+      "quote": "fourth moment over both frequencies"
+    },
+    "target_source": {
+      "ref": "9b18e294fa932f42e32f5589b74e75bf52d26995",
+      "path": "analysis/ordinary-mod3-wide-gap-determinant-twist/PROOF.md",
+      "blob": "70c5507946c422bfbc365491fd7e0af9a93ec607",
+      "line": 64,
+      "quote": "fourth moment over both frequencies"
+    },
+    "reclassified_as": "PROOF_PROVENANCE",
+    "scope_after_review": "Locally re-proves the complete-sum estimate, then changes the parity and singular-prime charts. The odd-half-gap theorem is not an input."
+  },
+  {
+    "parent": 3661,
+    "target": 3656,
+    "verdict": "COMPARISON_ONLY",
+    "scope": "Parent explicitly contrasts the former upper-comparison saturation with its independent stationary-phase lower bound on the endpoint-paired absolute Gram. The actual inherited geometry is separately #3653. Preserve the comparison; no warning waiver or ledger edit.",
+    "parent_source": {
+      "ref": "dfb83b9b3512e77bf84b1c21252cd0271922e328",
+      "path": "analysis/gap24-endpoint-paired-absolute-gram-crossings/README.md",
+      "blob": "20771729d016d6da68a6cda76cd3d1e0224754fa",
+      "line": 3,
+      "quote": "alone was an upper-comparison limit"
+    },
+    "target_source": {
+      "ref": "bb589845af370f660a8a8860d521b2547c59aab9",
+      "path": "analysis/gap24-centred-short-start-gram-rms/README.md",
+      "blob": "8d040f4ebc125164942f36bccd9e3002082b4024",
+      "line": 70,
+      "quote": "The full principal budget does not"
+    },
+    "reclassified_as": "COMPARISON",
+    "scope_after_review": "Comparative previous upper-barrier context only; the geometry and Fourier degree come from retained #3653."
+  }
+]
