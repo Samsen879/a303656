@@ -1,0 +1,22 @@
+'OrientedNorm46.cancel_power' depends on axioms: [propext, Quot.sound]
+'OrientedNorm46.exact_division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientedNorm46.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientedNorm46.oriented_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientedNorm46.coeff_orbit' depends on axioms: [propext, Quot.sound]
+'OrientedNorm46.residual_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientedNorm46.signed_division_controls' does not depend on any axioms
+'DyadicQuadratic.gamma_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicQuadratic.shape_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicQuadratic.shape_pow_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicQuadratic.no_even_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenA2Closure3560.d46_square_shape' does not depend on any axioms
+'EvenA2Closure3560.plus_only_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenA2Closure3560.full_mod13_period' does not depend on any axioms
+'EvenA2Closure3560.minus_never' depends on axioms: [propext, Quot.sound]
+'EvenA2Closure3560.unit_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenA2Closure3560.residual_phase' depends on axioms: [propext, Quot.sound]
+'EvenA2Closure3560.residual_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenA2Closure3560.a2_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenA2Closure3560.a2_after_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenA2Closure3560.false_scalar_period' does not depend on any axioms
+'EvenA2Closure3560.recurrence_and_square_controls' does not depend on any axioms
