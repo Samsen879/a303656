@@ -1,0 +1,17 @@
+modulus cutoff 4096
+order cutoff 16384
+prime cutoff 177147
+maximum possible number of residual prime factors 1489
+K1 prefix [2.227448975651, 2.227448975652]
+K2 prefix [1.381381286646, 1.381381286647]
+order envelope prefix [3.024363613802, 3.024363613803]
+smooth sum [2.027531582774, 2.027531582775]
+low-order residual upper bound [0.016769507024, 0.016769507025]
+high-order upper bound 3773/122880 [0.030704752604, 0.030704752605]
+K1 tail upper bound [0.088145149801, 0.088145149802]
+K1 upper bound [2.315594125453, 2.315594125454]
+K2 upper bound [1.381402801206, 1.381402801207]
+2*K1+K2 upper bound [6.012591052112, 6.012591052113]
+support lower certificate [0.013429157693, 0.013429157694]
+support lower certificate exceeds 13429/1000000
+PASS local mass, joint CRT control, order mass, repeated labels, and parity geometry
