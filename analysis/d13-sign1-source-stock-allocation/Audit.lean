@@ -1,0 +1,18 @@
+import StockAllocation
+
+#print axioms D13StockSource.forced_prime_step
+#print axioms D13StockSource.prime_of_two_steps
+#print axioms D13StockSource.prime_of_trial_cover
+#print axioms D13StockSource.archived_p2_prime
+#print axioms D13StockSource.changed_p2_residue_rejected
+#print axioms D13StockSource.complementary_allocation_iff
+#print axioms D13StockSource.p2_row_separation
+#print axioms D13StockSource.native_row_before_p2_root
+#print axioms D13StockSource.native_row_avoids_p2
+#print axioms D13StockSource.native_row_coprime_p2
+#print axioms D13StockSource.reduced_stock_of_source_gcd
+#print axioms D13StockSource.native_stock_iff_complement_allocation
+#print axioms D13StockSource.native_stock_from_known_part_and_top
+#print axioms D13StockSource.native_stock_from_candidate_split
+#print axioms D13StockSource.physical_cut_without_row_control
+#print axioms D13StockSource.original_first_row_control

@@ -1,0 +1,28 @@
+{
+  "floors": {
+    "Upstream/BinaryCertificate.lean": "955a6ed2aa55df6d51e04dffd5b9147d259d1383ece1ca7d3407d8f5e0583da8",
+    "Upstream/Certificate.lean": "07c57a1e57d0dc7ec20a0335f3075923b66aaf5cb7629a9e6bb12a65864e3d2a",
+    "Upstream/Fermat.lean": "c480a92e8c98ccafdd6b24c026a080fdbfbda7f51dbf374ad4dd19052b2a527e",
+    "Upstream/IntervalChain.lean": "b727a1a8bfa245b680825f35204664520785488db716610fc125b27b50b6785e",
+    "Upstream/Ledger.lean": "6c2c2c353eed42944938ed9f1b0ae381aa55de4a2db7c6dc0616ac6cdec35e3b",
+    "Upstream/ModularFold.lean": "793cda5d0e360e0e06931fdbb8f70510d5fe92a8a9b31ebb803fc10283705479",
+    "Upstream/OrderBridge.lean": "bb8ab67e42ec84c8c1aff079514485a05b0c00040ce7b0e42d5bfbad5a87344e",
+    "Upstream/PrimeSupport.lean": "7fe569277612a1dc84794d01535ccd2adbac1403ae5d30074219dc9da063f643",
+    "Upstream/ReceiptContract.lean": "c42faef0657f6a3199b15c37343b4f30c645605bb766aeb59c125d22ca5901dc",
+    "Upstream/RouteKernel.lean": "0c941fc6683214764e4417f599fa990c34b361f1959f8a9214d1ef18bccda27a",
+    "Upstream/StockCover.lean": "c7d0beff843bbe441745722ee46e56935e2f6eb471eb9b233c6ebdaf752972fa",
+    "Upstream/StockData.lean": "5f073646dbe228e43f564218d777e85a36fe54068fd66931ef775584bc97047c"
+  },
+  "gaussian": {
+    "AnchorData.lean": "fd168b53b5dc89e6a0064879056acf8c1c24d0dcabf5dfb78f19ca28db29a87e",
+    "GateTable.lean": "ab46db46b3fb849f9e39d14f7c61559cd3b19dd42a5ed7e4a80a7f30b19b4ec3",
+    "Gaussian.lean": "38ddc16605b60cac284c00116851bc3ac0e0b2891e83404ac9f10c1c7a393d34",
+    "Kernel.lean": "6f1797ff9e425b92bdb1812a78b851873dbae10aaa5a36771c70c1682a499ef6",
+    "NativeAnchor.lean": "c1134022080e1f55ffc0c2cd3cd28ead0d61437ec43fc8921548e53bb7a6d765"
+  },
+  "stock": {
+    "NativeStock.lean": "04b7aa582e4815642cecb6127e87448d64fe73c075ba45c7fcc6a4da76198827",
+    "StockData.lean": "5f073646dbe228e43f564218d777e85a36fe54068fd66931ef775584bc97047c",
+    "StockSplit.lean": "78c8b595f8c38df4c25152d223b2a23c36151a5a4bebbe0f6a20408b8440f73f"
+  }
+}
