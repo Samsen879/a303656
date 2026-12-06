@@ -1,0 +1,9 @@
+ordered ledger 74 54 50 38 10 8 remaining [(289, 1), (769, 1), (97, 1), (97, 17), (193, 1), (17, 1), (17, 17), (1, 1)] 90aa08e7a11caad8445b48b5663e1309d59ca14fa022b2d20ad6547caddf0c6f
+gate selection (Fraction(42, 223), 223) among 31 native constants (205, 73, 161, 70)
+geometry [769, 17] live [21, 6693192321765] inherited [0, 0] gcd 1
+projection [769, 17] 629742148213046b1d398e72899d701a65afe9ad11649fdcd10614564f4aa6d1 numeric-order ablation ca7dd29c4857bdf4d1497fd4fe7f8d12cd04ad79353c22761facde63162934a8
+native gate control 1 286972326 u/e mod 223 (42, 49) radicands (220, 129)
+depth two 12775896869309057958576090108193 mod 17^3 at u=2 (2594, 2245) depth one (927, 578) allowed [1, 3, 5, 8, 9, 12, 14, 16]
+geometry [289, 17] live [17, 14417548726714] inherited [4, 3392364406286] gcd 1
+projection [289, 17] 94dd750e9fa91f372d7238cde9a0cbeb0454ef1931c21f54530d5e2e1f449c89 numeric-order ablation 5904d95d9d5c611969e21887af21b7a048fc1f13211256b71b354398e9cdbd57
+covered counts 48817 9400 untranslated counts [2937, 6305] direct old-gate addresses 19456 actual missing orientations [(31,), (31, 30), (31, 31), (31, 32), (31, 33), (31, 35), (32, 31), (33, 31), (35, 31)]
