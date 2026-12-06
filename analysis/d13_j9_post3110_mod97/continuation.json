@@ -1,0 +1,32 @@
+{
+  "source_commit": "39c4e50761baa8104e2f75a5a6f0cfc0b53c55fa",
+  "tail": {
+    "id": "3110",
+    "commit": "39c4e50761baa8104e2f75a5a6f0cfc0b53c55fa",
+    "receipt_sha256": "a30160104057de9308fcee417177bd32aac3f4c211a99eb38677f8a5cd182611",
+    "before": 14,
+    "after": 12,
+    "retire": [
+      [
+        1649,
+        17
+      ],
+      [
+        3281,
+        1
+      ]
+    ]
+  },
+  "max_keys": 2,
+  "max_stock_tests": 30000,
+  "baseline_primes": [
+    29,
+    53,
+    43,
+    59,
+    67,
+    71,
+    73
+  ],
+  "trial_prime": 97
+}
