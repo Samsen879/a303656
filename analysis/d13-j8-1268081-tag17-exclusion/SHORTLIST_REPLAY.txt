@@ -1,0 +1,362 @@
+[
+  {
+    "key": [
+      1268081,
+      17
+    ],
+    "original_allocations": [
+      [
+        30,
+        31
+      ],
+      [
+        31,
+        33
+      ]
+    ],
+    "old_live_orientations": [
+      [
+        31,
+        33
+      ],
+      [
+        33,
+        31
+      ]
+    ],
+    "old_live_band_orientations": 8,
+    "terms": 633639,
+    "removed": {
+      "inherited": 32
+    },
+    "lanes": 5,
+    "singleton_windows": 0,
+    "scanned_owners": [
+      31,
+      33
+    ]
+  },
+  {
+    "key": [
+      1260097,
+      17
+    ],
+    "original_allocations": [
+      [
+        30,
+        31
+      ],
+      [
+        31,
+        33
+      ]
+    ],
+    "old_live_orientations": [
+      [
+        31,
+        33
+      ],
+      [
+        33,
+        31
+      ]
+    ],
+    "old_live_band_orientations": 8,
+    "terms": 652456,
+    "removed": {
+      "inherited": 24
+    },
+    "lanes": 5,
+    "singleton_windows": 0,
+    "scanned_owners": [
+      31,
+      33
+    ]
+  },
+  {
+    "key": [
+      1260097,
+      1
+    ],
+    "original_allocations": [
+      [
+        30,
+        31
+      ],
+      [
+        31,
+        33
+      ]
+    ],
+    "old_live_orientations": [
+      [
+        31,
+        33
+      ],
+      [
+        33,
+        31
+      ]
+    ],
+    "old_live_band_orientations": 8,
+    "terms": 652457,
+    "removed": {
+      "inherited": 24
+    },
+    "lanes": 5,
+    "singleton_windows": 0,
+    "scanned_owners": [
+      31,
+      33
+    ]
+  },
+  {
+    "key": [
+      951473,
+      17
+    ],
+    "original_allocations": [
+      [
+        30,
+        31
+      ],
+      [
+        31,
+        33
+      ]
+    ],
+    "old_live_orientations": [
+      [
+        31,
+        33
+      ],
+      [
+        33,
+        31
+      ]
+    ],
+    "old_live_band_orientations": 12,
+    "terms": 2173659,
+    "removed": {
+      "inherited": 28
+    },
+    "lanes": 7,
+    "singleton_windows": 0,
+    "scanned_owners": [
+      31,
+      33
+    ]
+  },
+  {
+    "key": [
+      1155169,
+      1
+    ],
+    "original_allocations": [
+      [
+        29,
+        31
+      ],
+      [
+        31,
+        32
+      ]
+    ],
+    "old_live_orientations": [
+      [
+        29,
+        31
+      ],
+      [
+        31,
+        29
+      ],
+      [
+        31,
+        32
+      ],
+      [
+        32,
+        31
+      ]
+    ],
+    "old_live_band_orientations": 56,
+    "terms": 11011793,
+    "removed": {},
+    "lanes": 30,
+    "singleton_windows": 0,
+    "scanned_owners": [
+      29,
+      31,
+      32
+    ]
+  },
+  {
+    "key": [
+      222241,
+      1
+    ],
+    "original_allocations": [
+      [
+        29,
+        30
+      ],
+      [
+        29,
+        33
+      ],
+      [
+        30
+      ],
+      [
+        30,
+        30
+      ],
+      [
+        30,
+        31
+      ],
+      [
+        30,
+        32
+      ],
+      [
+        30,
+        33
+      ],
+      [
+        30,
+        35
+      ],
+      [
+        31,
+        33
+      ],
+      [
+        33,
+        35
+      ]
+    ],
+    "old_live_orientations": [
+      [
+        30
+      ]
+    ],
+    "old_live_band_orientations": 8,
+    "terms": 0,
+    "removed": {
+      "inherited": 760
+    },
+    "lanes": 0,
+    "singleton_windows": 8,
+    "scanned_owners": []
+  },
+  {
+    "key": [
+      633313,
+      17
+    ],
+    "original_allocations": [
+      [
+        29,
+        31
+      ],
+      [
+        30,
+        31
+      ],
+      [
+        31
+      ],
+      [
+        31,
+        31
+      ],
+      [
+        31,
+        32
+      ],
+      [
+        31,
+        33
+      ],
+      [
+        31,
+        35
+      ]
+    ],
+    "old_live_orientations": [
+      [
+        31
+      ],
+      [
+        31,
+        31
+      ]
+    ],
+    "old_live_band_orientations": 2,
+    "terms": 7447279,
+    "removed": {
+      "inherited": 90
+    },
+    "lanes": 4,
+    "singleton_windows": 1,
+    "scanned_owners": [
+      31
+    ]
+  },
+  {
+    "key": [
+      166753,
+      17
+    ],
+    "original_allocations": [
+      [
+        29,
+        31
+      ],
+      [
+        30,
+        31
+      ],
+      [
+        31
+      ],
+      [
+        31,
+        31
+      ],
+      [
+        31,
+        32
+      ],
+      [
+        31,
+        33
+      ],
+      [
+        31,
+        35
+      ]
+    ],
+    "old_live_orientations": [
+      [
+        31
+      ],
+      [
+        31,
+        31
+      ]
+    ],
+    "old_live_band_orientations": 2,
+    "terms": 26619675,
+    "removed": {
+      "inherited": 90
+    },
+    "lanes": 4,
+    "singleton_windows": 1,
+    "scanned_owners": [
+      31
+    ]
+  }
+]
