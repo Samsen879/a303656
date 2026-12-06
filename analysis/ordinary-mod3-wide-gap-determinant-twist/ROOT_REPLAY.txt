@@ -1,0 +1,11 @@
+X=4 labels=(0, 0),(1, 0) shifts=2,4 canonical=[0, 1, 0] signed=[0, 4, 0] local=[16, 4, 4] ties=4
+X=100 labels=(0, 0),(1, 0) shifts=2,4 canonical=[6, 3, 2] signed=[240, 68, 48] local=[16, 4, 4] ties=4
+X=102 labels=(1, 0),(0, 1) shifts=4,6 canonical=[3, 2, 6] signed=[68, 48, 240] local=[4, 4, 16] ties=4
+X=500 labels=(1, 0),(2, 1) shifts=4,14 canonical=[27, 8, 8] signed=[1504, 400, 360] local=[16, 4, 4] ties=16
+X=85/2 labels=(0, 2),(1, 2) shifts=26,28 canonical=[2, 1, 0] signed=[48, 4, 0] local=[16, 4, 4] ties=4
+X=85/2 labels=(0, 2),(3, 0) shifts=26,28 canonical=[2, 1, 0] signed=[48, 4, 0] local=[16, 4, 4] ties=4
+two-copy canonical counts=[4, 2, 0]
+physical window=(30,61] signed=[64, 32, 16] two-copy canonical=[4, 2, 2]
+X=160 labels=(1, 0),(2, 3) shifts=4,134 canonical=[1, 0, 3] signed=[32, 0, 48] local=[16, 4, 4] ties=16
+X=180 labels=(0, 0),(1, 2) shifts=2,28 canonical=[9, 5, 3] signed=[480, 152, 96] local=[16, 4, 4] ties=32
+PASS wide-gap, diagonal tie, overlarge fourth entry, both lifted branches, endpoints and labels
