@@ -1,0 +1,44 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+CertificateLedger.lean: OK
+J1Published.lean: OK
+J1Chain.lean: OK
+extract_j1_ledger.py: OK
+source-3158.json: OK
+atlas3303.json: OK
+atlas3303-source.py: OK
+receipt-3296.json: OK
+receipt-3300.json: OK
+receipt-3314.json: OK
+receipt-3318.json: OK
+receipt-3323.json: OK
+README.md: OK
+replay.sh: OK
+lean-toolchain: OK
+'CertificateLedger.check_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificateLedger.checked_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificateLedger.exact_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificateLedger.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificateLedger.exact_accounting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificateLedger.weighted_accounting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificateLedger.duplicate_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificateLedger.foreign_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificateLedger.omission_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificateLedger.promote_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificateLedger.promote_accounting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificateLedger.witness_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificateLedger.exhausted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificateLedger.witness_after_promotion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificateLedger.Examples.valid_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificateLedger.Examples.duplicate_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificateLedger.Examples.incomparable_scope_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J1Chain.class_only_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J1Chain.source_accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J1Chain.atlas_anchor' does not depend on any axioms
+'J1Chain.class_support' does not depend on any axioms
+'J1Chain.class_whole_unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J1Chain.class_target_control' depends on axioms: [propext]
+'J1Chain.exact_promotions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J1Chain.final_accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J1Chain.exact_timeline' does not depend on any axioms
+'J1Chain.scope_mutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J1Chain.every_witness_is_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
