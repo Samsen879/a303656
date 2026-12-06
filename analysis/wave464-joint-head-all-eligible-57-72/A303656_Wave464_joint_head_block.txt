@@ -1,0 +1,179 @@
+A303656 Wave 464 — complete joint-head block s=57 through s=72
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+The original numerical source is the accepted Wave 292 package at
+the #787 index readback 92cbc829fb5eb88adaf74e267c6c582bba410749.
+
+Uniform theorem
+
+Let E be the positive integers with no representation as
+a^2+b^2+3^c+5^d for nonnegative integers a,b,c,d. For each integer
+s in [57,72] and every real X>=2^(2^s),
+
+    # (E intersect (X,2X]) / (floor(2X)-floor(X)) < C_s/10^18,
+
+where C_s is the last column. Both original directed scalers were
+executed at every row with the old head and the joint head. The
+second column is the ceiling of the unrounded seven-term payment.
+Two separate reserve ticks are still included in both cap columns.
+
+s      payment     original C_s     joint-head C_s
+57   48827936414   224250412942824   224250321214874
+58   28600406789   224230185413199   224230093685249
+59   16872804831   224218457811241   224218366083291
+60   10026520100   224211611526510   224211519798560
+61    6001907774   224207586914184   224207495186234
+62    3619417762   224205204424172   224205112696222
+63    2199057848   224203784064258   224203692336308
+64    1346287800   224202931294210   224202839566260
+65     830653374   224202415659784   224202323931834
+66     516658997   224202101665407   224202009937457
+67     324101479   224201909107889   224201817379939
+68     205188426   224201790194836   224201698466886
+69     131245722   224201716252132   224201624524182
+70      84953488   224201669959898   224201578231948
+71      55778988   224201640785398   224201549057448
+72      37273505   224201622279915   224201530551965
+
+The cap is uniform in all real X on each row's half-line. The
+largest numerator is 224250321214874, so a single common statement
+for the whole block is strict 224.250321214874 ppm for every real
+X>=2^(2^57). For the sharper piecewise statement, at any such X one
+may take the largest integer s<=72 whose onset does not exceed X.
+The sixteen directed payments decrease strictly in s. This is an
+exact finite ordering across certified rows, with no interpolation
+of the fixed parameters or extrapolation past the block.
+
+Analytic transport across all sixteen rows
+
+At row s use the original tuple
+Z=2^(s-2), H3=floor(Z^(1/4))^2, H5=floor((9Z/100)^(1/4))^2.
+The raw Q is lcm(q_Z,L_3(H3),L_5(H5)). The signed Q_I is 216
+times the product of retained inert p>=7. Every q_Z contains all
+integers through 40000. It therefore contains the seed period,
+the full frozen low inert history through 35801, and the #2060
+joint 43/127 reads. The original first-max chooser sees exactly
+the same target coordinates in all rows. Its five seed moduli
+7,19,31,11,71 together with mod 216 give 695533608 equiprobable
+native addresses. All seven rows used in #2060's reciprocal
+estimate lie within that old low space. The continuation law
+applies to any finite retained inert terminal set containing it.
+
+Write s_Y=S_Y, B(s_Y)=A*s_Y+beta, Q0=1-s_Y/B(s_Y).
+The selected phase and old low history give conditional mean
+s_Y and second moment at most s_Y*B(s_Y) for the terminal S_A.
+The #2060 per-seed joint inverse refund is precisely a tighter
+bound for the CRT average of this Q0. The inverse-majorant and
+derivative calculation were verified in Wave 461 against the
+same physical first-max chooser. The independent native point
+566731091 returns phase (0,5), 1341 live pairs and kappa=2.
+The three refunds are 2404036, 2813928, 2834935 at 10^-12.
+The exact whole-window head numerator is the same
+224201493278458 on all sixteen Q, from the same physical
+score sum and the same row-specific seven-read reciprocal bound.
+This transfers the head rather than just inserting a subtraction
+into the whole finite payment.
+
+For each fixed row keep its own cstar, lambda=(8/225)/cstar,
+floor t with t/lambda=13/100, adaptive threshold
+T=max(t,lambda*kappa*B(s_Y)), a=1/T and z=T/(lambda*kappa).
+The conditional comparison for g=(1-S_A/z)_+ is
+
+    E(g^2 | old history) <= Q0+(s_Y/B(s_Y))*(1-B(s_Y)/z)_+^2.
+
+The second summand is precisely the existing K11 floor charge.
+The split weights give a_mark=a*b5*b17 and
+g+a_mark*H_Q>=1, so the same zero-event square majorizes the
+exception indicator with raw a_mark^2 and signed a_mark*g.
+The 43/127 buckets enter only the proof of E Q0. The old
+conditional variance history, marked weights, signed band
+norms, assumed tail ceiling, and raw and signed endpoint
+estimates remain the respective W292 quantities in each row.
+
+All sixteen retained 5- and 17-depths were checked using the
+actual first omitted lifted orders. The end pairs are (23,13)
+at s=57 and (30,17) at s=72. The next orders exceed both
+applicable reservoirs. The actual dyadic depth is at least
+s-2. The separated proof of the stronger mod-64 lift is
+therefore available throughout. A weighted AP period divides
+680m_0 and the signed marked modulus 8*5*17*Q_I divides Q.
+Each row's weighted AP and log-Q slack, Euler inflation, preperiod
+and actual finite-length inequalities were checked independently.
+The minimum exact directed log-slack floor in the block is
+260145346843428, at s=57. The rigorous ninth-root evaluator
+independently reproduces all sixteen paid ceilings of the
+original complete-tail expression (21/10)Z^(-7/9)+11/Z.
+
+At real X keep the fixed original labels from X, including
+both equal shift-28 labels, for each shifted physical endpoint
+X-sigma and 2X-sigma. The continuous length is X and the
+shifted integer count is N_X for every integral sigma. Writing
+X=m+tau gives N_X=m+floor(2tau) and |N_X-X|<=1/2. The scalar
+proofs pay both shifted endpoints and the same two normalization
+reserves. The original positive error envelopes for fixed Q,
+and its frozen band bounds, apply on each entire real half-line.
+Each row keeps that original half-line proof. This does not
+apply an asymptotic head bound to a finite physical denominator
+without its own transport and endpoint control.
+
+One Pareto advance to index
+
+Compare each new cap at its own onset against all already
+available indexed rows in each moment column. The checker does
+this with exact integer exponents and probability numerators,
+using the pinned targeted snapshot, W292, and the later
+#2410/#2451 and joint-head readbacks. The first improvement in
+both columns occurs at s=66. Rows s=57 through 65 improve their
+own old W292 entry, but earlier verified indexed caps already
+cover them. Rows 66 through 72 each improve the previously
+available cap at their own onset.
+
+Index the earliest new Pareto breakpoint at X>=2^(2^66),
+strict 224.202009937457 ppm. It is the first indexed guarantee
+below 224.20205 ppm. The previous best available there,
+#2410 from s=64, pays 224.202090733512 ppm in its safe column
+and 224.202051958329 ppm with the separate physical moment.
+The improvement is respectively 80796055 and 42020872 units
+of 10^-18. The older W292 s=67 row already clears the
+224.20205 ppm benchmark one onset later. #3291's s=75/76 rows
+and #3286's s=77 224.201501004809 ppm remain tighter later.
+The #2060 asymptotic cap remains separate. The new s=70 row
+also beats the historical W292 s=77 cap. The updated #3286
+cap is tighter and starts later.
+
+Proof domain and exact evidence
+
+There is no failed row in [57,72]. The prior s=56 countercheck
+still lies outside this proof's published lower log-Z and
+conditional-clock cofactor domain. The new theorem makes no
+claim there, about natural-density existence, or about
+pointwise representation.
+
+Original #2399 1952baa787555f4331a7e59edef341dacfe1c939.
+Numerical W292 source at immutable #787 snapshot
+https://github.com/Samsen879/a303656/tree/92cbc829fb5eb88adaf74e267c6c582bba410749/analysis/research-index/wave-292
+window_family.py Git blob 40ebd2a7b9816d9033bc153b9f018490ed221a46
+and receipts/windows.txt blob a2b5923c88ab5ec236b7718f86e9b1d051809ff7.
+The old source wrapper pins both base scaler files by SHA-256.
+Indexed targeted comparator wave-362/index/best-onsets.json at
+that same #787 snapshot has blob 2ef4f281486a93c0a94a143d5ffd642d15c33cde.
+#2410 6aadd657774f5c84799e8024a3a19c79b2af7476.
+#3286 0589bedbea4f136589ead325322b30aaa39a92a6:
+https://github.com/Samsen879/a303656/tree/0589bedbea4f136589ead325322b30aaa39a92a6/analysis/wave461-s77-joint-head-explicit-improvement
+#3291 243a3897ea4e89ff25c17128645666d227fd442f:
+https://github.com/Samsen879/a303656/tree/243a3897ea4e89ff25c17128645666d227fd442f/analysis/wave462-joint-head-earlier-windows
+The exact local Wave 461 helper is the #3286 published
+A303656_Wave461_joint_head.py, SHA-256
+63b805e31b18014465d7efd0281799b9f8b471ca603cb18689d3ab60c3042ab3.
+The exact Wave 462 guard/scaler wrapper is the #3291 published
+A303656_Wave462_joint_head_earlier.py, SHA-256
+335e43bd96ae1a85ce74fe7aff189313437df343c5e3ca525ee398bb840c2695.
+#2060 33075aeebf44e6392d59cb35d9ada86ae17f3936 provides the
+joint head and #2384 75c52451f57643be7a2be85b3c7004308b422262
+the inherited marked transport. Both are reused in the stated
+W292/461 scope. No native full seed or prime sweep was required.
+
+From the scratch root, run
+    python3 -I -B A303656_Wave464_joint_head_block.py
+Optional --scores checks the supplied local #2060 base-slice JSON.
+The independent finite replay covers all sixteen rows in one run.
+No GitHub writes.

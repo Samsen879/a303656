@@ -1,0 +1,55 @@
+native seed slice, phase, survivors, kappa: 11 (0, 5) 1341 2
+single / bucket / full inverse refund ticks: 2404036 2813928 2834935
+same native split reads and multipliers: (19, 1, 0) 0 2/3 1
+head ceiling, seed multiplicity and remainder: 224201493278458 695533608 452050830
+direct guards 57 retained depths (23, 13) log slack floor 260145346843428 AP spare bits 17592185803972 inflation ceiling x10^12 9917177943
+literal onset exponent lengths 57 90017294497617946 61446362834943210 tail ceiling x10^24 278805206334
+direct guards 58 retained depths (24, 13) log slack floor 519637651469030 AP spare bits 35184371848388 inflation ceiling x10^12 9740318959
+literal onset exponent lengths 58 180034588995235893 122892725669886420 tail ceiling x10^24 162591763186
+direct guards 59 retained depths (24, 13) log slack floor 1048271369550173 AP spare bits 70368743937220 inflation ceiling x10^12 9567856223
+literal onset exponent lengths 59 360069177990471786 245785451339772840 tail ceiling x10^24 94821295875
+direct guards 60 retained depths (24, 14) log slack floor 2085396414400425 AP spare bits 140737488114884 inflation ceiling x10^12 9403855104
+literal onset exponent lengths 60 720138355980943573 491570902679545681 tail ceiling x10^24 55299542204
+direct guards 61 retained depths (25, 14) log slack floor 4162325549497254 AP spare bits 281474976470212 inflation ceiling x10^12 9244826896
+literal onset exponent lengths 61 1440276711961887147 983141805359091362 tail ceiling x10^24 32251083228
+direct guards 62 retained depths (25, 14) log slack floor 8302873324777673 AP spare bits 562949953180868 inflation ceiling x10^12 9091200637
+literal onset exponent lengths 62 2880553423923774295 1966283610718182724 tail ceiling x10^24 18809323722
+direct guards 63 retained depths (26, 14) log slack floor 16674241521415340 AP spare bits 1125899906602180 inflation ceiling x10^12 8941462018
+literal onset exponent lengths 63 5761106847847548591 3932567221436365448 tail ceiling x10^24 10970016743
+direct guards 64 retained depths (26, 15) log slack floor 33334297902225794 AP spare bits 2251799813444804 inflation ceiling x10^12 8797316463
+literal onset exponent lengths 64 11522213695695097182 7865134442872730896 tail ceiling x10^24 6398024336
+direct guards 65 retained depths (27, 15) log slack floor 66597208791958458 AP spare bits 4503599627130052 inflation ceiling x10^12 8657853760
+literal onset exponent lengths 65 23044427391390194366 15730268885745461792 tail ceiling x10^24 3731541986
+direct guards 66 retained depths (27, 15) log slack floor 132755329043317774 AP spare bits 9007199254500548 inflation ceiling x10^12 8523111366
+literal onset exponent lengths 66 46088854782780388732 31460537771490923584 tail ceiling x10^24 2176376741
+direct guards 67 retained depths (27, 15) log slack floor 266003008626083621 AP spare bits 18014398509241540 inflation ceiling x10^12 8391690375
+literal onset exponent lengths 67 92177709565560777464 62921075542981847169 tail ceiling x10^24 1269353684
+direct guards 68 retained depths (28, 16) log slack floor 532028802453826584 AP spare bits 36028797018723524 inflation ceiling x10^12 8264536801
+literal onset exponent lengths 68 184355419131121554930 125842151085963694338 tail ceiling x10^24 740344141
+direct guards 69 retained depths (28, 16) log slack floor 1063766604435505823 AP spare bits 72057594037687492 inflation ceiling x10^12 8141227966
+literal onset exponent lengths 69 368710838262243109860 251684302171927388677 tail ceiling x10^24 431804057
+direct guards 70 retained depths (29, 16) log slack floor 2123360066011937587 AP spare bits 144115188075615428 inflation ceiling x10^12 8021804003
+literal onset exponent lengths 70 737421676524486219721 503368604343854777354 tail ceiling x10^24 251849780
+direct guards 71 retained depths (29, 16) log slack floor 4250988747018720458 AP spare bits 288230376151471300 inflation ceiling x10^12 7905394777
+literal onset exponent lengths 71 1474843353048972439443 1006737208687709554708 tail ceiling x10^24 146891938
+direct guards 72 retained depths (30, 17) log slack floor 8501900829929121469 AP spare bits 576460752303183044 inflation ceiling x10^12 7792461904
+literal onset exponent lengths 72 2949686706097944878887 2013474417375419109417 tail ceiling x10^24 85675304
+two shifted endpoints and unchanged integer denominator, including duplicate 28
+both original ledgers, s 57 row ceilings [3690276, 33614171296, 1, 5731232743, 2928807441, 6550034659, 1] one payment 48827936414 two reserves 2 strict numerator 224250321214874 old 224250412942824 split constant 967771/200000 absolute floor 8320/8709939
+both original ledgers, s 58 row ceilings [3690276, 19683924806, 1, 2916666340, 1515940958, 4480184410, 1] one payment 28600406789 two reserves 2 strict numerator 224230093685249 old 224230185413199 split constant 2440883/500000 absolute floor 20800/21967947
+both original ledgers, s 59 row ceilings [3690276, 11537466297, 1, 1483852681, 784179000, 3063616578, 1] one payment 16872804831 two reserves 2 strict numerator 224218366083291 old 224218457811241 split constant 2462147/500000 absolute floor 20800/22159323
+both original ledgers, s 60 row ceilings [3690276, 6768296298, 1, 754690398, 405421154, 2094421974, 1] one payment 10026520100 two reserves 2 strict numerator 224211519798560 old 224211611526510 split constant 620809/125000 absolute floor 5200/5587281
+both original ledgers, s 61 row ceilings [3690276, 3973516354, 1, 383726645, 209487316, 1431487184, 1] one payment 6001907774 two reserves 2 strict numerator 224207495186234 old 224207586914184 split constant 5008291/1000000 absolute floor 41600/45074619
+both original ledgers, s 62 row ceilings [3690276, 2334325370, 1, 195054224, 108187891, 978160003, 1] one payment 3619417762 two reserves 2 strict numerator 224205112696222 old 224205204424172 split constant 2524883/500000 absolute floor 20800/22723947
+both original ledgers, s 63 row ceilings [3690276, 1372154710, 1, 99122324, 55843658, 668246880, 1] one payment 2199057848 two reserves 2 strict numerator 224203692336308 old 224203784064258 split constant 5090897/1000000 absolute floor 41600/45818073
+both original ledgers, s 64 row ceilings [3690276, 806995129, 1, 50358860, 28810718, 456432818, 1] one payment 1346287800 two reserves 2 strict numerator 224202839566260 old 224202931294210 split constant 5131703/1000000 absolute floor 41600/46185327
+both original ledgers, s 65 row ceilings [3690276, 474827657, 1, 25578288, 14856780, 311700374, 1] one payment 830653374 two reserves 2 strict numerator 224202323931834 old 224202415659784 split constant 1293047/250000 absolute floor 10400/11637423
+both original ledgers, s 66 row ceilings [3690276, 279494346, 1, 12988586, 7657598, 212828194, 1] one payment 516658997 two reserves 2 strict numerator 224202009937457 old 224202101665407 split constant 5212361/1000000 absolute floor 41600/46911249
+both original ledgers, s 67 row ceilings [3690276, 164572646, 1, 6594002, 3945131, 145299426, 1] one payment 324101479 two reserves 2 strict numerator 224201817379939 old 224201909107889 split constant 2626111/500000 absolute floor 20800/23634999
+both original ledgers, s 68 row ceilings [3690276, 96932682, 1, 3346858, 2031605, 99187006, 1] one payment 205188426 two reserves 2 strict numerator 224201698466886 old 224201790194836 split constant 1058357/200000 absolute floor 8320/9525213
+both original ledgers, s 69 row ceilings [3690276, 57107338, 1, 1698359, 1045759, 67703992, 1] one payment 131245722 two reserves 2 strict numerator 224201624524182 old 224201716252132 split constant 333191/62500 absolute floor 2600/2998719
+both original ledgers, s 70 row ceilings [3690276, 33651597, 1, 861645, 538076, 46211896, 1] one payment 84953488 two reserves 2 strict numerator 224201578231948 old 224201669959898 split constant 134251/25000 absolute floor 80/92943
+both original ledgers, s 71 row ceilings [3690276, 19833361, 1, 437055, 276745, 31541554, 1] one payment 55778988 two reserves 2 strict numerator 224201549057448 old 224201640785398 split constant 2704371/500000 absolute floor 20800/24339339
+both original ledgers, s 72 row ceilings [3690276, 11690974, 1, 221644, 142280, 21528332, 1] one payment 37273505 two reserves 2 strict numerator 224201530551965 old 224201622279915 split constant 544717/100000 absolute floor 4160/4902453
+uniform block theorem: all sixteen rows verified; max cap numerator 224250321214874 min cap numerator 224201530551965
+first new nondominated indexed onset s=66 224202009937457 same-onset available comparison gains 80796055 42020872
