@@ -1,0 +1,5 @@
+PASS k=1, N=62: 2 selected-shift witnesses, 6 total
+PASS k=3, N=16382: 8 selected-shift witnesses, 31 total
+PASS s=1, k=21: 5 coprime blocks, 32 explicit witnesses
+PASS s=2, k=441: 10 coprime blocks, 1024 explicit witnesses
+PASS the k=17 coprimality countercontrol and an additional shift at N=62
