@@ -1,0 +1,204 @@
+A303656 Wave 417 — signed native low-occupancy row and growing-rank baseline
+
+Verified scope
+#3092 d7d3615b041e8bff950fdd47752bbbe0b0cf4fcd proves an obstruction on
+one explicitly constructible native row per phase and sufficiently large X.
+It provides a negative full two-sided row contribution of magnitude
+L^(-1)*(log L)^(gamma_nu+o(1)), nu=1,2, at the interior address and at
+either equality placement of the two original cuts. The full signed
+sum across rows remains open. The proof applies to the named family,
+ordinary bulk a0<=Z-H, original phases 73 and 181 mod 216, and original
+B=H/loglog X. No new physical onset, all-frequency Boolean bound, or
+inference about cancellation across rows.
+
+#3086 e661239db26fc8a3a5e6b96075d8c6e706d55027 proves a different
+bulk bound over its original high-occupancy (or empty) bin family.
+For fixed tau>=1 the sum of tau^omega(D) times |T_D| is
+O_{C,beta,b,tau}(H(1+log L)/L^2) uniformly at the original real start.
+T_D sums the full two-sided spectrum at D before taking its absolute
+value. The family contains supported ranks of order (log L)^2.
+
+Independent analytic review — #3092 first
+
+1. Extract the coefficient of the marked monomial in the actual
+   multilinear Brun polynomial after evaluating every remaining
+   variable at t_p=y_p*R_p/p. In the projection dropping ell|D the
+   physical row obtains
+   mu(ell)*y(D)*P_D*prod_{p|ell}(R_p/p)*prod_{p|D/ell}(I_p).
+   Its endpoint mean contains
+   2*F_i * K_phase * prod_{p|D}R_p/(108*D)
+   times mu(ell)*y(D)*P_D. This follows from the exact count of
+   K_phase*prod_{p|D/ell}R_p surviving classes mod 108*(D/ell).
+   Summing mu(ell) cancels the mean separately at each endpoint,
+   even when a local gate is empty. The common physical weight is
+   the upper smoothed disk minus the lower smoothed disk.
+
+   The surviving coefficient factors as P_D*prod_{p|D}h_p with
+   h_p=y_p*(I_p-R_p/p). Over one phase coset modulo 108, the D
+   lifts give a full CRT grid modulo D, so the product has zero
+   mean on that grid. The finite row cut does not run over such a
+   period. Substituting t_p+h_p*z_bin in the original polynomial
+   and retaining the stated degrees gives exactly the same family
+   of centered coefficients. It retains the single-bin correction.
+
+2. A marked bin's U factor is (-1)^s times the alternating
+   truncation at degree m_j-s-1. The V factor is e_{m_j-s},
+   without a (-1)^s factor. Bonferroni bounds their respective
+   error and correction by e_{m_j-s}. With s<=2 and normalizer
+   Q_j=prod_{unmarked p}(1-t_p), the relative errors are bounded by
+   E=sum_{j<10} 9/(11+2j)! + 2*3^9*4^31/31! < 227/10^9.
+   The first part uses t_p<=2/p+O(p^-2) and split Mertens for the
+   finitely many early bins, and the second uses sum t_p<=4,
+   t_p<=8/15 and -log(1-t_p)<=15*t_p/7. The original uniform
+   sum 2/p<3 for the bins also follows from the all-prime upper
+   estimate 1.25506*x/log x and partial summation for x>=8
+   on (sqrt(x),x]; below 8 only the split prime 5 can occur.
+   The normalized U product has error <= exp(E)-1 and the sum of
+   all normalized V corrections has absolute size <= E*exp(E).
+   Thus P_D has sign (-1)^omega(D), with magnitude between
+   1/2 and 2 times the unmarked product, uniformly in low occupancies.
+
+3. On (s,t;c,b)=(11+216z,8+216z;2,2) the determinant is 6 and the top is
+   primitive. At z=0 the phases of j=46,100 are 73,181 and their
+   mirror addresses have phases 209,101. The respective seed pairs
+   (m,m+24) are (395137,395161) and (1857781,1857805).
+   Imposing z=0 modulo the product of the split primes up to L^eta
+   makes every complete eligible later bin empty of hits at the same
+   address for all sufficiently large X, since these pairs are frozen.
+   For T=s+t the discriminant of m(j) in T is -(3*j^2-1)^2.
+   Every sufficiently large split q in the anchor dyad admits a
+   root, and the step 432 for T is invertible. CRT with one such q
+   keeps a spacing X^(b+o(1))=o(sqrt X). Choosing the native top
+   near sqrt(X/(4*(1+j^2))) gives m~X/2 with a fixed positive bulk
+   margin a0<=Z-H for all three cut placements.
+
+4. Every later centered factor at the selected address is negative.
+   Thus hit anchors all contribute negatively and misses positively,
+   regardless of parity of the later rank. On factoring the common
+   Euler product and nonnegative later bin masses, the chosen hit
+   contributes a fixed positive lower magnitude since R_q<=4 and
+   y_q>=1/2. There are O_b(1) hits by divisibility of the nonzero
+   product m(m+24)=O(X^2). All misses together have relative cost
+   O(sum_{X^b<=q<2X^b} 1/q)=O_b(1/L). This comparison keeps the
+   factor-of-two bounds on the actual P_D for every marked set, so
+   the sign persists on the whole anchor dyad.
+
+5. The exceptional set for local root count 4 consists of primes
+   dividing A(A-6)(A+6) here. The two quadratic discriminants in
+   the shift are -4(A-6)^2 and -4(A+6)^2 and their roots cannot
+   overlap at a split prime. At p|A the shift polynomial is a
+   nonconstant linear polynomial by determinant 6, giving two
+   roots across the two values. Below Y=L^eta the exceptional
+   primes come from 185*(185-6)*(185+6). From Y to L their harmonic
+   cost is bounded by the split Mertens estimate, and beyond L
+   the exceptional integer is O(X^3). The Euler product is
+   therefore comparable to 1/L. Every selected bin has true R_p=4
+   and limiting sum of t_p/(1-t_p) equal to log 2 uniformly. Its
+   square-weight sum is o(1), giving bin masses 1+log 2+o(1) and
+   1+log 2+(log 2)^2/2+o(1) for nu=1 and 2. The number of complete
+   bins is log_2(log(L^eta)/log((log L)^2))+O(1)
+   =(1+o(1))*log_2(log L). Taking logs gives the two stated exponents
+   gamma_1=log_2(1+log 2) and gamma_2=log_2(1+log 2+(log 2)^2/2).
+   This also gives the stated criterion via log(1+mass) on bounded
+   nonnegative bin masses.
+
+6. The literal #2353 kernel is even. Its mass is one because the
+   difference of triangular Fourier kernels equals one on the support
+   of the transform of the eighth sinc power. Its explicit factors
+   give |J_lambda(u)| << lambda*(1+lambda*|u|)^(-10). Integration
+   and the exact quadratic displacement d/B<=2*lambda*w+(lambda*w)^2
+   give the physical exponent 9/2, sharpening the convenient 4 in
+   #2353. At equality the touched disk contributes half its mass
+   up to its opposite-edge tail. The other cut is H away in the
+   physical coordinate, so contributes 0+o(1) or 1+o(1) as
+   appropriate. The paired kernel is therefore 1/2+o(1) at both
+   equality placements and 1+o(1) at the interior placement.
+   The original closed disks still give the sharp upper inclusion
+   and sharp lower exclusion. This sign claim at equality is for
+   the smoothed two-sided row contribution.
+
+   Every other address of the phase has displacement
+   >>_{j} X*(1+address^2) from both endpoints: the fixed mirror
+   address is ineligible and the leading squared displacement
+   dominates the linear term. Summing the tails costs
+   O((B/X)^(9/2)) per denominator. All denominators have size
+   <=2*X^b*Y^4, using the geometric log endpoints of the later bins.
+   The sum of other-address errors is O(X^(b+o(1))*(B/X)^(9/2)).
+   It is negligible compared with 1/L since b<1/87 and B<X^(2/3)
+   times a fixed constant. No total across rows enters this estimate.
+
+Independent baseline review — #3086
+
+The exact U and V extraction retains l_0=12 and l_j>=j+1. With
+sum t_p<=4 and Q_j>=exp(-60/7), the relative errors have a bounded
+sum by 4^(j+1)/(j+1)! from j>=3, with a constant cost for the early
+bins. This bounds |P_D| by a fixed constant times the unmarked
+Euler product, with no additional rank penalty. The generic
+exceptional integer A(gA-n)(gA+n) is nonzero in these phases and
+O_C(X^3); its small-prime exceptional ratio costs O(1+log L).
+The marked correction y_p/(1-2/p)<=10/9 is attained at p=5.
+
+The occupancy cap gives sum_{j>=1}(j+12)2^(-j)=14 and D<=v^15<X^1/4.
+For every surviving modulus r=a*b the true gated forms in the
+progression m=m0+r*z are B_1=b*z+m0/a and B_2=a*z+(m0+24)/b.
+Their resultant is 24, product discriminant is 24^2 and height
+is O(r). At primes dividing r one form has invertible slope while
+the other is a nonzero constant. At primes dividing 24 both
+slopes are units and the roots coincide. Elsewhere there are
+two distinct roots. There is no fixed prime divisor. In the
+Nair–Tenenbaum Corollary 3 progression, the height is at most
+O(X^1/4), the start is comparable to X/r and the length is at
+least B/r >> X^(5/12)/loglog X. With delta=1 and a fixed
+epsilon=1/64 the height and length conditions have slack.
+The two harmonic representation sums are O(log X) and cancel
+the two sieve logarithms. This leaves only the correction
+(p-1)/(p-2)<=4/3 for each p dividing r. Reinstating its
+representation factor costs at most 2 and the two possible
+norm assignments cost another 2. Thus a surviving modulus of
+rank h costs O((16/3)^h*H/r) including the literal window and
+the summable nearby shells. The far ungated tail also fits H/r.
+
+The complementary mean factors cost 4^(k-h)*r/D. The binomial
+sum is (28/3)^k and after the marked factor is (280/27)^k.
+Multiplying by tau^k is paid by an anchor reciprocal sum O(1/L)
+and the convergent product with bin costs
+sum_{s>=ceil(log_2(j+2))}(3*(280/27)*tau/2)^s/s!.
+The factorial tail eventually lies below 2/(j+2)^2. The
+original cap allows choosing j+1 primes in every bin with
+1<=j<=floor(0.5*log_2 L), where genuine split prime counts
+suffice and the original signed monomial is nonzero. This
+proves the growing-rank scope without treating the low
+occupancy obstruction as an obstruction to the total.
+
+Reproduction and source identity
+
+Both exact published replays matched their original outputs byte for byte.
+The independent Python checker uses V=4096 and anchor 113, with physical
+addresses 262 and 532. It enumerates actual roots, builds the determinant
+rows with CRT, divides the marked factors out of ordinary elementary
+polynomials, and computes the full dyad from separately signed hit and
+miss terms, including the cap and over-cap checks. At occupancies 0,1,2
+the miss/hit floors at 10^6 are 239266 in phase 73 and 253170 in phase 181.
+These are bounded native controls, not evaluations inside the eventual
+logarithmic bin domain. A separate native rank-four fixture at D=724217
+checks all 16 projections in either phase including true divided forms,
+full endpoint mean weights, and resultant and height.
+From the scratch root:
+  sha256sum -c wave417-input/SHA256SUMS.txt
+  set -o pipefail
+  python3 -I -B wave417-input/independent.py | cmp wave417-input/independent.log -
+  python3 -I -B wave417-input/3092-replay.py | cmp wave417-input/3092-ROOT_REPLAY.txt -
+  python3 -I -B wave417-input/3086-replay.py | cmp wave417-input/3086-ROOT_REPLAY.txt -
+
+Immutable source map
+#3092 d7d3615b041e8bff950fdd47752bbbe0b0cf4fcd, analysis/gap24_native_low_occupancy_obstruction.
+#3086 e661239db26fc8a3a5e6b96075d8c6e706d55027, analysis/gap24_summable_growing_rank.
+#3080 74a26c37bf13db41edd97b161033ebdb28d311b4, fixed-rank theorem and uniform surviving-form estimate.
+#3076 d124b1bc12e8955c6e9c625a02f187e5cd63c29a, exact projection, endpoint-wise mean and signed inversion.
+#2353 a1b996637cd56b0de19fe82d7cece9bebefa1d55, literal endpoint kernel.
+#2276 source branch resolved to e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb,
+  file O4_round4_proof.md, blob 52f3c1898f5b9fcb5c73882b682fa3b4d49ed2ce.
+Nair–Tenenbaum, Short sums of certain arithmetic functions, Corollary 3.
+  https://tenenb.perso.math.cnrs.fr/PPP/ShortSums.pdf#page=7
+
+Flat local audit only. No repository or remote writes.
