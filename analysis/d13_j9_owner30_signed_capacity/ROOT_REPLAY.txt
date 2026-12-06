@@ -1,0 +1,77 @@
+check_high_s.py: OK
+check_owner35.py: OK
+check_multiprime_allocation.py: OK
+MULTIPRIME.receipt.json: OK
+check_p3_29triple.py: OK
+P3-29TRIPLE.receipt.json: OK
+check_p3_floor_transfer.py: OK
+P3-29TAG1-TAIL.receipt.json: OK
+check_p3_owner35_floor.py: OK
+P3-OWNER35-FLOOR.receipt.json: OK
+check_p3_order17.py: OK
+P3-ORDER17.receipt.json: OK
+SingletonMask.lean: OK
+check_p3_singleton33.py: OK
+P3-SINGLETON33.receipt.json: OK
+check_p3_pair33.py: OK
+P3-PAIR33.receipt.json: OK
+OrderedTrace.lean: OK
+TripleMask.lean: OK
+check_p3_triple33.py: OK
+P3-TRIPLE33.receipt.json: OK
+MixedThreshold.lean: OK
+check_p3_mixed_floor.py: OK
+P3-MIXED-FLOOR.receipt.json: OK
+JointLift.lean: OK
+check_p3_joint23.py: OK
+P3-JOINT23.receipt.json: OK
+StockCapacity.lean: OK
+NativeCapacityData.lean: OK
+NativeCapacityChecks.lean: OK
+lean-toolchain: OK
+check_p3_capacity30.py: OK
+P3-CAPACITY30.md: OK
+P3-CAPACITY30.receipt.json: OK
+replay-p3-capacity30.sh: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'OrderedTrace.constant_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedTrace.trace_from_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedTrace.native_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedTrace.upper_nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedTrace.native_upper_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedTrace.native_reject_from_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonMask.singleton_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonMask.lower_from_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonMask.singleton_height' depends on axioms: [propext]
+'SingletonMask.stock_reject_mod' depends on axioms: [propext, Quot.sound]
+'SingletonMask.native_mask1' depends on axioms: [propext, Quot.sound]
+'SingletonMask.native_mask3' depends on axioms: [propext, Quot.sound]
+'SingletonMask.native_from_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleMask.clear_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleMask.marked_upper_clear17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleMask.reciprocal_from_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleMask.marked_from_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleMask.triple_barrier' depends on axioms: [propext]
+'TripleMask.spared_products' depends on axioms: [propext, Quot.sound]
+'MixedThreshold.product_mod' depends on axioms: [propext]
+'MixedThreshold.lower_of_table' depends on axioms: [propext]
+'MixedThreshold.reject_of_table' depends on axioms: [propext]
+'MixedThreshold.adversarial_labels' does not depend on any axioms
+'JointLift.first_residue' depends on axioms: [propext, Quot.sound]
+'JointLift.first_iff_nonempty' depends on axioms: [propext, Quot.sound]
+'JointLift.unique_in_short_window' depends on axioms: [propext, Quot.sound]
+'JointLift.project' depends on axioms: [propext]
+'JointLift.lower_joint' depends on axioms: [propext]
+'JointLift.owner30_split_control' depends on axioms: [propext, Quot.sound]
+'JointLift.native_signed_lift' depends on axioms: [propext, Quot.sound]
+'JointLift.native_upper23_control' does not depend on any axioms
+'StockCapacity.project_phase' depends on axioms: [propext]
+'StockCapacity.capacity' depends on axioms: [propext]
+'StockCapacity.prefix_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StockCapacity.prefix_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeCapacityChecks.pair_minima' depends on axioms: [propext, Quot.sound]
+'NativeCapacityChecks.owner30_cap' depends on axioms: [propext, Quot.sound]
+'NativeCapacityChecks.projected_phase' depends on axioms: [propext]
+'NativeCapacityChecks.repeated_prefix_empty' depends on axioms: [propext, Quot.sound]
+'NativeCapacityChecks.projected_prefix_unique' depends on axioms: [propext, Quot.sound]
+The signed owner-30 pair capacities and exact stock cover replayed.
