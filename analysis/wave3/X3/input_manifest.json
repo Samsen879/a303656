@@ -1,0 +1,27 @@
+{
+  "repository": "Samsen879/a303656",
+  "base_ref": "wave3/integration",
+  "base_commit": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "base_ref_verified_utc_date": "2026-12-04",
+  "archive": {
+    "filename": "a303656_wave3(1).zip",
+    "sha256": "c84fde096a7814c0f38ef69d351b219bef5a74b42176490151cef646563d3cc7",
+    "members": {
+      "a303656_wave3/codex/codex_common.md": "3fb04849fa136380c7460f1b714fc017a10dc343539eb360c8901450e28f7f8b",
+      "a303656_wave3/codex/X3_same_coset_census.md": "6ab6b02af82b6ad3e851e5b9f156f4326cdc6cdc2344061f0c083cd0cdacb7b2"
+    }
+  },
+  "scope": {
+    "domain": "odd prime M; prime p = k*M+1; k congruent to 2 modulo 4",
+    "small": {"M_inclusive_max": 211, "p_inclusive_max": 10000000},
+    "wide": {"M_inclusive_max": 2000, "k_inclusive_max": 400},
+    "index2": {"M_inclusive_max": 100000, "k": 2}
+  },
+  "verification_seed": 20261204,
+  "runtime": {
+    "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+    "python": "Python 3.12.16",
+    "python_zlib": "1.3.2",
+    "git": "2.56.1"
+  }
+}

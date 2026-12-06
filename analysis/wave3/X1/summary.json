@@ -1,0 +1,147 @@
+{
+  "analysis_directories_with_owners": 10500,
+  "analyzed_prs": 3715,
+  "base_shas": 50,
+  "c_packet_direct_targets": 3671,
+  "c_packet_paths": [
+    "analysis/triage_wave_2026_11_14/README.md",
+    "analysis/triage_wave_2026_11_14/REPRODUCE.md",
+    "analysis/triage_wave_2026_11_14/SOURCE_CUSTODY.md",
+    "analysis/triage_wave_2026_11_14/source/full_reports/A303656_L_Research_Report_2026-11-14.md",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/README.md",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/c21_frozen/PROOF.md",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/c21_frozen/certificate.json",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/c21_frozen/verification.json",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/checks/a2_agent__c22_independent_budgets.json",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/checks/c21_agent__c2_g6_replay_verified.json",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/checks/c22_independent_budget.json",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/checks/root_c21_results.json",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/checks/root_c22_results.json",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__a2_independent_audit.md",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__b_w4_cross_audit.md",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__c21_typed_target_invariant.md",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__c22_second_referee.md",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__c2_source_referee.md",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__e1_primitive_mp_lt_audit.md",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__e2_lp_dependency_audit.md",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__e2_unit_noise_support_audit.md",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__w6_weighted_zero_bridge.md",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/proofs/c21_agent__c22_independent_referee.md",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/proofs/c21_agent__primitive_unit_audit.md",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__e1_review.md",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__e1_unit_noise_interface.md",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__e2_unit_noise_second_referee.md",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__e3_second_referee.md",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__p2_second_referee.md",
+    "analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md"
+  ],
+  "c_packet_scope": {
+    "bytes": 484780,
+    "files": 31,
+    "path_matches": 4,
+    "sha_matches": 2
+  },
+  "c_packet_targets_by_evidence_kind": {
+    "mention": 0,
+    "path": 2,
+    "sha": 3670
+  },
+  "closure_sizes": {
+    "A": 6,
+    "B": 3713,
+    "C": 3713
+  },
+  "input_nodes": 3715,
+  "labels": {
+    "auxiliary": 1,
+    "index-or-audit": 1,
+    "needed-A": 6,
+    "needed-B": 3713,
+    "needed-C": 3713
+  },
+  "pr_text_scope": {
+    "bytes": 253850222,
+    "files": 21405,
+    "mention_matches": 334934,
+    "path_matches": 37695,
+    "sha_matches": 15593
+  },
+  "top_indegree": [
+    [
+      213,
+      147
+    ],
+    [
+      367,
+      136
+    ],
+    [
+      217,
+      121
+    ],
+    [
+      3407,
+      114
+    ],
+    [
+      208,
+      113
+    ],
+    [
+      787,
+      110
+    ],
+    [
+      3016,
+      106
+    ],
+    [
+      553,
+      101
+    ],
+    [
+      2339,
+      96
+    ],
+    [
+      771,
+      95
+    ]
+  ],
+  "unanalyzed": {},
+  "unique_edges": 209403,
+  "unique_evidence_locations": 386090,
+  "unresolved_tokens": [
+    [
+      "mention",
+      "1",
+      "number-absent-from-pr-inventory",
+      4
+    ],
+    [
+      "mention",
+      "2",
+      "number-absent-from-pr-inventory",
+      5
+    ],
+    [
+      "mention",
+      "4",
+      "number-absent-from-pr-inventory",
+      1
+    ],
+    [
+      "sha",
+      "76ae17fcfac7ba2e1adc0d40319296216",
+      "no-commit-with-prefix-in-frozen-history",
+      11
+    ],
+    [
+      "sha",
+      "76ae17fcfac7ba2e1adc0f885d75855e63bb118",
+      "no-commit-with-prefix-in-frozen-history",
+      31
+    ]
+  ]
+}
