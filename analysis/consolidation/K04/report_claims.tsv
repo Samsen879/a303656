@@ -1,0 +1,80 @@
+pr	summary_zh	quote_selector
+45	从有限种子出发，具有 witness continuity、正定二元有理二次型、固定 affine index maps 和固定复杂度的递推只落在零密度整数集上。单调、指数相关 carry 的特定扩展也有相应界。	2,3
+49	在指定的联合 Wieferich 素数至多 22 个的假设下，有限零集阈值、A2 等价关系与加权转移给出整数例外集密度为零。	analysis/triage_wave_2026_11_14/README.md:70,71,72
+50	在 ACP 的纯模型中，任何覆盖至少需要 147 个 fibres，并须用到至少一个达到门槛的最大 fibre。一般模型中的 fractional coverings 给出 measure certificate 的障碍。	0,1,2
+166	在真正共享指数的 squarefree CRT 模型中，精确 inverse moment 和可和的无限条件方差尾给出全部 36 个固定相位的 terminal zero-mass 界。	0,1
+197	两个原生指数族的真实 shifted Gaussian 第二矩收敛到按完整模数计的标签碰撞级数。这个极限同时适用于计入或去掉 equal-label diagonal 的版本。	0,1
+208	真实归一化加权 Gaussian count 在均方上逼近模数 lcm 缓慢增长的有限轮廓。结论针对加权量。	0
+212	squarefree terminal zero-mass 证书转移为真实整数例外密度的上界。总体及每个固定的 mod-216 类均低于 665 ppm。	0
+238	共同五行目标确定冻结相位，posterior-safe inverse moment 和 signed tail 给出渐近上界，总体严格低于 228 ppm，各固定 mod-216 切片严格低于 231 ppm。	0,3
+326	完整前缀 fibre 平均与真实先验原子界替换有限尾中的认证上界项，降低总体和最坏切片的真实例外密度上界。	0
+327	对 fully fresh rows 使用精确条件二阶矩，其余行保留线性付款，形成混合乘法与线性尾账，并降低真实整数例外密度上界。	2,3
+553	完整固定局部投影给出下界，真正的 Selberg 证书给出上界。二者采用同一 shared-phase 常数，主项恰差 π/2 倍。	2,3,4
+661	先按标签对汇总一个块的全部根和模数，再取绝对值，仍会损失 Boolean 第二矩的主阶。两个完全汇总的块在正比例真实配对上符号相反，覆盖原生底数与控制底数。	0,3
+769	允许 odd valuation 深度增长仍保留 Boolean 上界的原主项常数。局部均值饱和给出同一支撑上改变振幅所能达到的下限。	2,3
+1484	可独立移动的指数 digit 允许 379 行恰付款一次，从六行 inverse budget 得到可重用七行因子，并统一改进全部切片。	1,2
+1491	真实 pair-order capacity tables 改进每种冻结 winner，得到 two-row 方差基准和两条更小的渐近上界。	0,1,4
+1529	替换 three-row aggregate 计入各切片的每次物理地址出现，有限认证给出更紧的整数 limsup 上界和新的最坏切片。	0,1,4
+1548	显式一致的 Gaussian shift 误差与除数预算给出 finite-window transfer 所需的真实 raw second moment 输入。	0,1,4
+1629	Euler 加权周期预算把同一组真实整数整窗与所有切片上界推进至 X≥2^(2^328)。	1,3
+1664	两个原生 mod-216 切片的真实定模数条件均值收敛到 profinite L² 轮廓，具有多项式平方能量尾，任何固定模数外都有严格正能量。	0
+1674	在原生偶指数轮廓中，有限灭绝只能发生于同时 Wieferich 行，存活路径的极限为正恰对应 first-digit collision variance 可和。	2,3
+1684	对每个固定 zero-bit 序列，完整偶指数轮廓的碰撞尾可和，故极限为零在几乎处处意义下归结为原生 CRT 历史的有限灭绝。	0,3
+1694	全素数容量证书和 shared-ancestor compression 将原生偶指数轮廓的有限灭绝门槛提高到至少 152 条活跃同时 Wieferich 行。	0,2
+1765	任意支撑和幂深度的 inert conductor 固定首矩谱能量可和。按整个导子乘积截断有 stretched-exponential 尾，并给出 moving-window Gram 判据。	1,3
+1771	利用 Ramanujan 相消，原始对数短窗的真实 moving first moment 在每个固定对数导子幂上有逐频均方收敛。	0
+1819	在原始 mod-216 切片和四指数矩形内，每个小分裂素数只保留一个 Gaussian 方向。正比例的原生标签对上，真实低 K 命中经去重仍达 Y/log X 阶。	1,3,4
+1897	精确 CRT restriction norm 表明，近平方根尺度上 congruence-avoiding 地址的 sum-of-squares majorants 仍承担 π/2 主项，即使允许素数幂和 root contrasts。	3,4
+1944	原 genus-16 Picard 条件等价于一个指定的有理 Jacobian Kummer 类可由有理点实现。证书解决 trace 符号和有理 2-torsion half-lift 歧义。	0,4
+2056	在冻结物理计分器上采用 all-43 条件 refund 并恰扣一次，使真实整窗 limsup 严格低于 224.201827084073 ppm。	0,4
+2059	逐物理地址的 mod-43 refund 替代统一扣减，使真实整窗 limsup 严格低于 224.201585006408 ppm。	2,3
+2060	共享指数时钟下联合 mod-43 与 mod-127 refund 在全部物理 winners 上保持真实整窗 limsup 严格低于 224.201493278458 ppm。	0,1
+2063	修正的平方根 half-dimensional sieve 在固定 admissible progressions 上给出一致的真实两个 norm 下界，适用于指定的两个原生奇切片。	3,4
+2091	将高成本标记素数纳入 reference modulus 并计入全部成本，从充分指数 117 起给出严格的真实整窗界。	0,2
+2111	对逐对 Selberg squares 且端点误差按绝对值付款的证书，在原生 fibre 的 level X 上最优主项有 π/2 倍损失。	1,2
+2213	利用已发表的筛论输入，对每个固定 θ>5/6，两个原生相位的 gap-24 窗中都至少有 H/log X 阶的真实双两平方配对。	0
+2214	在 raw square 内保留 adaptive weight，对移位 Gaussian 相关按同余加权并支付完整混合尾账，给出充分指数 70 的真实整窗界。	2,3
+2219	对实际 inert history 采用 two-copy clipping 和嵌套分带 pooling，认证充分指数 68 和 69 的两条严格真实整窗上界。	0,1,3
+2276	对每个固定 θ>2/3，所有合格实窗内的两个原生 determinant-24 相位各有 H/log X 阶的无条件 Boolean 下界。	0
+2284	有限群两轴卷积控制不完整周期前缀，在充分指数 69 给出另一条真实整窗界。	0,2
+2339	原 #1912 的 D=13 middle-plus 族中有两个不同的正整数，均满足七条标记行、两种原表示、两个 head 以及完整的 inert checklist。	1,3
+2341	在每个合格的临界 gap-24 窗，满足指定收缩门槛的归一化真实 Brun 卷积幂都有一个实际双两平方配对作为逐点 minorant 的反例。	0,3
+2349	对原 B=S/g 的每个正因子，原生 three-trace 和 canonical two-trace 理想给出精确 scalar contractions，将 unit 条件归约为有界形式的系数恒等式。	1,3
+2401	原档案的独立审计与精确 replay 认证两个更强的真实整窗上界，并固定后续 transfer 可重用的 literal posterior moment。	0
+2487	按幂深度分账的 prime-power 界把 marked deep-power tail 扩展到全部 Z≥1，认证 L=1 起的原始真实整窗。	0,1,2
+2529	匹配容量、有限 Bernstein certificate 和凸归约表明，任意有限加法群上两值周期前缀的卷积系数 1 尖锐。	analysis/whole-window-L20-uniform-factor-one/ONE_THEOREM.md:5
+2556	真实最大轴阶切口带来的 joint-order 整除空档排除最坏耦合，在原有真实起点降低 early-window tail。	0,4
+2560	weighted-hexagon 容量界把 common-order 系数改进为 1.818，并在冻结 L20 起点认证较小的 safe 与 physical 整窗上界。	3,4
+2605	存在有理移动 offset 当且仅当与 offset 无关的正整数 V 是两整数平方和。V 的 11-adic valuation 为 1 排除整条原标记 progression。	0,2,3
+2646	对 mod-p 存活项读出并作 repeated-label signed Bonferroni transfer，分别给出提前的所有实起点上的严格 physical 与 safe 上界。	3,4,5
+2704	实际 mod-8 条件相位卷积降低 7900 万指数起点的例外上界，同时支付 phase rounding 交叉项。	2,3,4
+2748	原始移位标签上的绝对收敛联合碰撞级数给出普通第二矩严格为正的精确主项常数。	0,2
+2752	配对 2-adic 碰撞和 weighted-order 尾给出普通第二矩常数的双侧界，经 Cauchy–Schwarz 得到超过 83.646977% 的支持率 liminf。	2,3
+2773	两个 canonical parity charts 各自给出对所有偶数 half-gaps 一致的 mod-3 配对相关，与已知奇数情形组成可汇总的内核。	0,1,2
+2784	在固定奇 squarefree 模数和偶 gap 下，一次同时固定全部余类的 determinant count 得出联合局部份额。	1,2,3
+2790	精确 dyadic valuation 分情形与奇素数联合份额合成固定不等配对的完整 mod-60 系数，并有一致误差。	0,1,2
+2792	正的联合 dyadic 与 divisor 展开给出 60 个实际余类的矩极限，并对普通支持率给出向下认证的 liminf。	1,2
+2885	直接用整数 bit-length 评估冻结 class-eight ledger，找出首次通过的整个半线，保留两条原始 literal cuts。	0,1,2
+2981	在同一 marked collision fibre 上使用两种容量补上 direct-support 缺项，从 2^4096 起在两条原始切口同时成立严格比较。	1,2,3
+3066	signed sweep 抵消完整投影周期，并控制平衡 semiprime bulk 的全部非零谐波，包括任意裁剪的频率区间。	0,1,2
+3153	精确 stock 检查与针对 (1,1) 的新 mod-239 门排除最后两个 signed keys，关闭原 fixed-U low-s、j=9 的 74-key 有限范围。	0,1,2
+3164	存在 Gaussian 两平方见证等价于有明确高度界的定向标量平方检验，反向见证由 Gaussian gcd 构造。	0,3,4
+3230	给定原 fixed-U、mixed qp3、j=9 chart 的进入条件与存档 residual-prime floor，pure-stock 排除与固定的 low-s、high-s closure 共同穷尽该 chart。	analysis/d13-fixed-u-mixed-qp3-j9-composition/A303656_Wave450.txt:5,6,7,8,9
+3251	完整 macroscopic one-bottom 补集上的绝对残差协方差已超出可用 signed budget。窄角区仍有 incidence saving。	0,2,4
+3285	三个精确乘积覆盖新 owner-33 floor 以下所有合格的 prime-divisor 地址，排除原 state-191 stock allocation 上的所有配对。	0,1,2
+3286	经认证的原生联合 refund 在相同 s=77 充分起点降低原始真实整窗上界，也提供后续整窗沿用的 head。	analysis/wave461-s77-joint-head-explicit-improvement/A303656_Wave461_joint_head.txt:8,12,13
+3350	精确原生 lift 计数给出两素数 veto 密度，并证明完整覆盖原时钟的有限 panel 必须达到一个真正冻结的奇相位。	0,1,3
+3355	显式对数损失下的 anchor completion 缩短满足原始临界窗宽比较并有 distinct Boolean 下界的所有良好实起点之间的保证间距。	1,2,5
+3366	affine-strip 估计在较长区间一致计数不同 norm pairs，并在原窗宽上分别证明每个相位都有正比例的良好实起点。	2,3,5
+3381	least primitive origin 小于宏观尺度的行，对原始 signed weights 的临界混合均值仅有可忽略贡献，加入额外 pair masks 后亦然。	0,1
+3398	对 0<β<1/84 的规定截断，每个充分大的真实临界窗在各指定相位都含有原 signed Brun weight 为负的实际 norm pairs。	2,4,5,6
+3457	新的端点 transport 和 selector 证明连同完整 point-B replay，收紧全实窗上界，且比 two-sevenths certificate 的充分起点更早。	0,1,2
+3536	对每条原生 progression，shift 34 都可获得新的奇次 inert 支撑。对每个固定模数 JR4 等价于 JR3，可从原固定有限菜单移除 34。	1,3,4
+3540	共享 Parseval budget 与精确 mod-8 条件算子提前原始真实整窗的充分起点，并收紧相应 A-sharp 上界。	analysis/r10-06-shared-conductor-early-window/AUDIT.zh.md:5,6,7
+3563	在 s=3^a+5^b>32 的原始方程中，同步三重余类证书封闭高指数 charts。与低指数切片合并后，34、52、754 是全部严格 split labels。	0,2
+3569	各偶数 B≥8 的原生 cofinal tower 具有全阶 2·lcm(1,…,B)，避开任何固定 panel，并迫使 hard shifts 的奇次 inert 见证素数超过增长门槛。	analysis/jr6-native-lcm-return-tower/PROOF.md:21,36,84
+3570	任意给定正 norm 在两个原始 zero-phase slots 的每个支路至多有一个精确 Gaussian lift，由 signed stock、height 和 square 条件充要地刻画。	0,1,3
+3599	在严格 s>32 的原始平方方程中，仅有三对非负指数及对应带符号平方根。低、高指数情形均在 Lean 工件的声明范围内。	0,1,2
+3622	一般的奇次 inert valuation 阻碍整数两平方表示，并在一条 full-return progression 的 refinement 上排除全部 strict split residuals。	0,1,2
+3661	原生 prime-norm crossing 在配对物理端点、Fourier 符号与径向支路之后，仍给 entrywise-absolute Gram 成本以主阶下界。	2,4
+3678	每个原始 Pell 模数 y_m（m≥2）上全矩阵只在 2m 的倍数返回，并对一个实际原生模数给出精确最小阶。	1,2

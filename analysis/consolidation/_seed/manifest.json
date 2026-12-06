@@ -1,0 +1,1415 @@
+{
+ "name": "a303656-consolidation",
+ "prepared": "2026-12-05",
+ "repository": "https://github.com/Samsen879/a303656",
+ "base_commit": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+ "integration_branch": "consolidation/integration",
+ "seed_tag": "consolidation-seed",
+ "snapshot": {
+  "captured_utc": "2026-12-05T11:06Z",
+  "n_prs": 3734,
+  "pr_numbers": "1..3737 except 1, 2, 4",
+  "open": 3667,
+  "open_draft": 3664,
+  "merged": 66,
+  "main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "wave3_integration": "b8c83cdd85da440eb3ee5064b83f94a16f4ab3fa",
+  "note": "PRs opened after the snapshot are out of scope for this phase."
+ },
+ "concurrency": {
+  "web_pro": 4,
+  "codex": 6
+ },
+ "wip_open_prs_max": 12,
+ "codex_assembly": "send codex/codex_common.md, then the task's spec_file with every {{PLACEHOLDER}} replaced (K03 tasks: say which section to run)",
+ "web_pro_assembly": "prompts/C00_shared_context.txt + the lane file + the listed inputs, then follow the named protocol in prompts/C_round_protocols.txt",
+ "rules": [
+  "no new research tasks during this phase; pause the swarm",
+  "no task creates tasks; remainder batches R01.. from K03a are the only additions",
+  "one output PR per Codex task, against consolidation/integration; root merges after the acceptance checks (validator 0 errors and 0 warnings for ledger rows)",
+  "root commits each web Pro deliverable to its output_path in one PR",
+  "K02 sessions branch from tag consolidation-seed and never see pass-1 output",
+  "no labels, closing, or merging into main except at gates G2/G3 with the owner's approval"
+ ],
+ "route_groups": {
+  "G1": [
+   "TRANSFER_DENSITY",
+   "LOCAL_POSITIVITY",
+   "EARLY_PHASES",
+   "POINTWISE"
+  ],
+  "G2": [
+   "PELL_JR",
+   "H91",
+   "N_SERIES"
+  ],
+  "G3": [
+   "D13",
+   "GAP24",
+   "CLASS8_Q4",
+   "RANK7"
+  ],
+  "G4": [
+   "PADIC_LIFTS",
+   "BOOLEAN_SIEVE",
+   "ALGEBRAIC"
+  ],
+  "G5": [
+   "NATIVE_MISC",
+   "OTHER",
+   "LEAN",
+   "META",
+   "TOOLING"
+  ]
+ },
+ "tasks": [
+  {
+   "id": "K00",
+   "title": "Bootstrap consolidation/integration with the frozen seed",
+   "executor": "root_or_codex",
+   "spec_file": "codex/K00_bootstrap.md",
+   "depends_on": [],
+   "phase": "C1"
+  },
+  {
+   "id": "K05",
+   "title": "Premise map of the quantitative ppm chain",
+   "executor": "codex",
+   "spec_file": "codex/K05_ppm_premise_map.md",
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C1",
+   "priority": "high",
+   "timebox_hours": 6
+  },
+  {
+   "id": "K01-B01",
+   "title": "Ledger pass 1, batch B01 (18 PRs, WAVE3)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B01"
+   },
+   "n_prs": 18,
+   "routes": [
+    "WAVE3"
+   ],
+   "pr_range": [
+    3719,
+    3736
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C1",
+   "priority": "high",
+   "dispatch_order": 1,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B05",
+   "title": "Ledger pass 1, batch B05 (33 PRs, LOCAL_POSITIVITY)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B05"
+   },
+   "n_prs": 33,
+   "routes": [
+    "LOCAL_POSITIVITY"
+   ],
+   "pr_range": [
+    158,
+    2949
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C1",
+   "priority": "high",
+   "dispatch_order": 2,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B06",
+   "title": "Ledger pass 1, batch B06 (59 PRs, TRANSFER_DENSITY)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B06"
+   },
+   "n_prs": 59,
+   "routes": [
+    "TRANSFER_DENSITY"
+   ],
+   "pr_range": [
+    63,
+    501
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C1",
+   "priority": "high",
+   "dispatch_order": 3,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B07",
+   "title": "Ledger pass 1, batch B07 (59 PRs, TRANSFER_DENSITY)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B07"
+   },
+   "n_prs": 59,
+   "routes": [
+    "TRANSFER_DENSITY"
+   ],
+   "pr_range": [
+    568,
+    1548
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C1",
+   "priority": "high",
+   "dispatch_order": 4,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B08",
+   "title": "Ledger pass 1, batch B08 (59 PRs, TRANSFER_DENSITY)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B08"
+   },
+   "n_prs": 59,
+   "routes": [
+    "TRANSFER_DENSITY"
+   ],
+   "pr_range": [
+    1554,
+    2022
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C1",
+   "priority": "high",
+   "dispatch_order": 5,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B09",
+   "title": "Ledger pass 1, batch B09 (59 PRs, TRANSFER_DENSITY)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B09"
+   },
+   "n_prs": 59,
+   "routes": [
+    "TRANSFER_DENSITY"
+   ],
+   "pr_range": [
+    2031,
+    2263
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "high",
+   "dispatch_order": 6,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B10",
+   "title": "Ledger pass 1, batch B10 (59 PRs, TRANSFER_DENSITY)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B10"
+   },
+   "n_prs": 59,
+   "routes": [
+    "TRANSFER_DENSITY"
+   ],
+   "pr_range": [
+    2267,
+    2556
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "high",
+   "dispatch_order": 7,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B11",
+   "title": "Ledger pass 1, batch B11 (59 PRs, TRANSFER_DENSITY)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B11"
+   },
+   "n_prs": 59,
+   "routes": [
+    "TRANSFER_DENSITY"
+   ],
+   "pr_range": [
+    2565,
+    2885
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "high",
+   "dispatch_order": 8,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B12",
+   "title": "Ledger pass 1, batch B12 (55 PRs, TRANSFER_DENSITY)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B12"
+   },
+   "n_prs": 55,
+   "routes": [
+    "TRANSFER_DENSITY"
+   ],
+   "pr_range": [
+    2889,
+    3701
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "high",
+   "dispatch_order": 9,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B02",
+   "title": "Ledger pass 1, batch B02 (132 PRs, META)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B02"
+   },
+   "n_prs": 132,
+   "routes": [
+    "META"
+   ],
+   "pr_range": [
+    3,
+    3737
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 10,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B03",
+   "title": "Ledger pass 1, batch B03 (93 PRs, LEAN)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B03"
+   },
+   "n_prs": 93,
+   "routes": [
+    "LEAN"
+   ],
+   "pr_range": [
+    2239,
+    2950
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 11,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B04",
+   "title": "Ledger pass 1, batch B04 (92 PRs, LEAN)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B04"
+   },
+   "n_prs": 92,
+   "routes": [
+    "LEAN"
+   ],
+   "pr_range": [
+    2960,
+    3715
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 12,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B13",
+   "title": "Ledger pass 1, batch B13 (101 PRs, PELL_JR)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B13"
+   },
+   "n_prs": 101,
+   "routes": [
+    "PELL_JR"
+   ],
+   "pr_range": [
+    213,
+    889
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 13,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B14",
+   "title": "Ledger pass 1, batch B14 (101 PRs, PELL_JR)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B14"
+   },
+   "n_prs": 101,
+   "routes": [
+    "PELL_JR"
+   ],
+   "pr_range": [
+    891,
+    1648
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 14,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B15",
+   "title": "Ledger pass 1, batch B15 (101 PRs, PELL_JR)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B15"
+   },
+   "n_prs": 101,
+   "routes": [
+    "PELL_JR"
+   ],
+   "pr_range": [
+    1758,
+    3714
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 15,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B16",
+   "title": "Ledger pass 1, batch B16 (131 PRs, H91)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B16"
+   },
+   "n_prs": 131,
+   "routes": [
+    "H91"
+   ],
+   "pr_range": [
+    189,
+    1955
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 16,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B17",
+   "title": "Ledger pass 1, batch B17 (131 PRs, H91)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B17"
+   },
+   "n_prs": 131,
+   "routes": [
+    "H91"
+   ],
+   "pr_range": [
+    1959,
+    2626
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 17,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B18",
+   "title": "Ledger pass 1, batch B18 (131 PRs, H91)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B18"
+   },
+   "n_prs": 131,
+   "routes": [
+    "H91"
+   ],
+   "pr_range": [
+    2639,
+    3549
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 18,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B19",
+   "title": "Ledger pass 1, batch B19 (126 PRs, D13)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B19"
+   },
+   "n_prs": 126,
+   "routes": [
+    "D13"
+   ],
+   "pr_range": [
+    1672,
+    2838
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 19,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B20",
+   "title": "Ledger pass 1, batch B20 (126 PRs, D13)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B20"
+   },
+   "n_prs": 126,
+   "routes": [
+    "D13"
+   ],
+   "pr_range": [
+    2841,
+    3236
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 20,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B21",
+   "title": "Ledger pass 1, batch B21 (126 PRs, D13)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B21"
+   },
+   "n_prs": 126,
+   "routes": [
+    "D13"
+   ],
+   "pr_range": [
+    3238,
+    3716
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 21,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B22",
+   "title": "Ledger pass 1, batch B22 (70 PRs, GAP24)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B22"
+   },
+   "n_prs": 70,
+   "routes": [
+    "GAP24"
+   ],
+   "pr_range": [
+    2303,
+    3362
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 22,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B23",
+   "title": "Ledger pass 1, batch B23 (69 PRs, GAP24)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B23"
+   },
+   "n_prs": 69,
+   "routes": [
+    "GAP24"
+   ],
+   "pr_range": [
+    3366,
+    3717
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 23,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B24",
+   "title": "Ledger pass 1, batch B24 (120 PRs, RANK7)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B24"
+   },
+   "n_prs": 120,
+   "routes": [
+    "RANK7"
+   ],
+   "pr_range": [
+    174,
+    1577
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 24,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B25",
+   "title": "Ledger pass 1, batch B25 (119 PRs, RANK7)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B25"
+   },
+   "n_prs": 119,
+   "routes": [
+    "RANK7"
+   ],
+   "pr_range": [
+    1581,
+    2381
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 25,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B26",
+   "title": "Ledger pass 1, batch B26 (94 PRs, PADIC_LIFTS)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B26"
+   },
+   "n_prs": 94,
+   "routes": [
+    "PADIC_LIFTS"
+   ],
+   "pr_range": [
+    150,
+    648
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 26,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B27",
+   "title": "Ledger pass 1, batch B27 (93 PRs, PADIC_LIFTS)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B27"
+   },
+   "n_prs": 93,
+   "routes": [
+    "PADIC_LIFTS"
+   ],
+   "pr_range": [
+    652,
+    3260
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 27,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B28",
+   "title": "Ledger pass 1, batch B28 (80 PRs, BOOLEAN_SIEVE)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B28"
+   },
+   "n_prs": 80,
+   "routes": [
+    "BOOLEAN_SIEVE"
+   ],
+   "pr_range": [
+    266,
+    890
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 28,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B29",
+   "title": "Ledger pass 1, batch B29 (79 PRs, BOOLEAN_SIEVE)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B29"
+   },
+   "n_prs": 79,
+   "routes": [
+    "BOOLEAN_SIEVE"
+   ],
+   "pr_range": [
+    894,
+    2552
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 29,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B30",
+   "title": "Ledger pass 1, batch B30 (63 PRs, CLASS8_Q4)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B30"
+   },
+   "n_prs": 63,
+   "routes": [
+    "CLASS8_Q4"
+   ],
+   "pr_range": [
+    2414,
+    2985
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 30,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B31",
+   "title": "Ledger pass 1, batch B31 (105 PRs, ALGEBRAIC)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B31"
+   },
+   "n_prs": 105,
+   "routes": [
+    "ALGEBRAIC"
+   ],
+   "pr_range": [
+    117,
+    3526
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 31,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B32",
+   "title": "Ledger pass 1, batch B32 (111 PRs, NATIVE_MISC)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B32"
+   },
+   "n_prs": 111,
+   "routes": [
+    "NATIVE_MISC"
+   ],
+   "pr_range": [
+    73,
+    341
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 32,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B33",
+   "title": "Ledger pass 1, batch B33 (111 PRs, NATIVE_MISC)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B33"
+   },
+   "n_prs": 111,
+   "routes": [
+    "NATIVE_MISC"
+   ],
+   "pr_range": [
+    342,
+    847
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 33,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B34",
+   "title": "Ledger pass 1, batch B34 (111 PRs, NATIVE_MISC)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B34"
+   },
+   "n_prs": 111,
+   "routes": [
+    "NATIVE_MISC"
+   ],
+   "pr_range": [
+    852,
+    1202
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 34,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B35",
+   "title": "Ledger pass 1, batch B35 (111 PRs, NATIVE_MISC)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B35"
+   },
+   "n_prs": 111,
+   "routes": [
+    "NATIVE_MISC"
+   ],
+   "pr_range": [
+    1204,
+    1640
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 35,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B36",
+   "title": "Ledger pass 1, batch B36 (111 PRs, NATIVE_MISC)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B36"
+   },
+   "n_prs": 111,
+   "routes": [
+    "NATIVE_MISC"
+   ],
+   "pr_range": [
+    1644,
+    2080
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 36,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B37",
+   "title": "Ledger pass 1, batch B37 (107 PRs, NATIVE_MISC)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B37"
+   },
+   "n_prs": 107,
+   "routes": [
+    "NATIVE_MISC"
+   ],
+   "pr_range": [
+    2090,
+    3521
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 37,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B38",
+   "title": "Ledger pass 1, batch B38 (130 PRs, OTHER)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B38"
+   },
+   "n_prs": 130,
+   "routes": [
+    "OTHER"
+   ],
+   "pr_range": [
+    47,
+    535
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 38,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B39",
+   "title": "Ledger pass 1, batch B39 (130 PRs, OTHER)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B39"
+   },
+   "n_prs": 130,
+   "routes": [
+    "OTHER"
+   ],
+   "pr_range": [
+    538,
+    3499
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 39,
+   "timebox_hours": 4
+  },
+  {
+   "id": "K01-B40",
+   "title": "Ledger pass 1, batch B40 (69 PRs, EARLY_PHASES/N_SERIES/POINTWISE/TOOLING)",
+   "executor": "codex",
+   "spec_file": "codex/K01_ledger_batch.md",
+   "placeholders": {
+    "BATCH_ID": "B40"
+   },
+   "n_prs": 69,
+   "routes": [
+    "EARLY_PHASES",
+    "N_SERIES",
+    "POINTWISE",
+    "TOOLING"
+   ],
+   "pr_range": [
+    10,
+    3491
+   ],
+   "depends_on": [
+    "K00"
+   ],
+   "phase": "C2",
+   "priority": "normal",
+   "dispatch_order": 40,
+   "timebox_hours": 4
+  },
+  {
+   "id": "W3a",
+   "title": "Referee the analytic premises of the ppm chain (session a)",
+   "executor": "web_pro",
+   "prompt_files": [
+    "prompts/C00_shared_context.txt",
+    "prompts/W3_ppm_premises_referee.txt"
+   ],
+   "inputs": [
+    "analysis/consolidation/K05/W3_packet.md"
+   ],
+   "protocol": "L",
+   "rounds": {
+    "min": 10,
+    "max": 12
+   },
+   "depends_on": [
+    "K05"
+   ],
+   "phase": "C2",
+   "output_path": "analysis/consolidation/W3a/",
+   "ending": "REFEREE CARD"
+  },
+  {
+   "id": "W3b",
+   "title": "Referee the analytic premises of the ppm chain (session b, independent)",
+   "executor": "web_pro",
+   "prompt_files": [
+    "prompts/C00_shared_context.txt",
+    "prompts/W3_ppm_premises_referee.txt"
+   ],
+   "inputs": [
+    "analysis/consolidation/K05/W3_packet.md"
+   ],
+   "protocol": "L",
+   "rounds": {
+    "min": 10,
+    "max": 12
+   },
+   "depends_on": [
+    "K05"
+   ],
+   "phase": "C2",
+   "output_path": "analysis/consolidation/W3b/",
+   "ending": "REFEREE CARD",
+   "note": "Optional second referee if a web Pro slot is idle; never show it W3a's output."
+  },
+  {
+   "id": "K03a",
+   "title": "Merge pass 1, validate, remainders, cross-check sample",
+   "executor": "codex",
+   "spec_file": "codex/K03_merge_validate.md",
+   "section": "K03a",
+   "depends_on": [
+    "K01-B01",
+    "K01-B05",
+    "K01-B06",
+    "K01-B07",
+    "K01-B08",
+    "K01-B09",
+    "K01-B10",
+    "K01-B11",
+    "K01-B12",
+    "K01-B02",
+    "K01-B03",
+    "K01-B04",
+    "K01-B13",
+    "K01-B14",
+    "K01-B15",
+    "K01-B16",
+    "K01-B17",
+    "K01-B18",
+    "K01-B19",
+    "K01-B20",
+    "K01-B21",
+    "K01-B22",
+    "K01-B23",
+    "K01-B24",
+    "K01-B25",
+    "K01-B26",
+    "K01-B27",
+    "K01-B28",
+    "K01-B29",
+    "K01-B30",
+    "K01-B31",
+    "K01-B32",
+    "K01-B33",
+    "K01-B34",
+    "K01-B35",
+    "K01-B36",
+    "K01-B37",
+    "K01-B38",
+    "K01-B39",
+    "K01-B40"
+   ],
+   "phase": "C3",
+   "timebox_hours": 2
+  },
+  {
+   "id": "K02-P{k}",
+   "title": "Blind pass 2 on cross-check part P{k} (one task per part listed in K03a/crosscheck_parts.json, about 3-6 parts of at most 120 PRs)",
+   "executor": "codex",
+   "spec_file": "codex/K02_crosscheck.md",
+   "placeholders": {
+    "PART": "P{k}",
+    "PRS_JSON": "from analysis/consolidation/K03a/crosscheck_parts.json, key P{k}"
+   },
+   "branch_from": "tag consolidation-seed",
+   "depends_on": [
+    "K03a"
+   ],
+   "phase": "C3",
+   "timebox_hours": 4
+  },
+  {
+   "id": "K03b",
+   "title": "Agreement statistics and adjudication packets",
+   "executor": "codex",
+   "spec_file": "codex/K03_merge_validate.md",
+   "section": "K03b",
+   "depends_on": [
+    "K02-P*"
+   ],
+   "phase": "C3",
+   "timebox_hours": 1
+  },
+  {
+   "id": "W1",
+   "title": "Adjudicate disputes (one session per 10 packets, up to 4 in parallel)",
+   "executor": "web_pro",
+   "prompt_files": [
+    "prompts/C00_shared_context.txt",
+    "prompts/W1_adjudication.txt"
+   ],
+   "inputs": [
+    "analysis/consolidation/K03b/packets/*.md"
+   ],
+   "protocol": "P",
+   "rounds": {
+    "min": 1,
+    "max": 10
+   },
+   "sessions": "ceil(number of packets / 10)",
+   "depends_on": [
+    "K03b"
+   ],
+   "phase": "C3",
+   "output_path": "analysis/consolidation/W1/",
+   "ending": "DECISION CARD",
+   "root_action": "collect all decision lines into analysis/consolidation/W1/decisions.jsonl (later corrections win) and commit"
+  },
+  {
+   "id": "K03c",
+   "title": "Apply decisions, freeze the ledger, write GATE_G1.md",
+   "executor": "codex",
+   "spec_file": "codex/K03_merge_validate.md",
+   "section": "K03c",
+   "depends_on": [
+    "W1"
+   ],
+   "phase": "C3",
+   "timebox_hours": 2
+  },
+  {
+   "id": "G1",
+   "title": "Owner gate: accept the frozen ledger (or name routes to re-run)",
+   "executor": "owner",
+   "inputs": [
+    "analysis/consolidation/K03c/GATE_G1.md"
+   ],
+   "depends_on": [
+    "K03c"
+   ],
+   "phase": "C3"
+  },
+  {
+   "id": "K04",
+   "title": "Spine graph, SPINE_REPORT.md, integration plan",
+   "executor": "codex",
+   "spec_file": "codex/K04_spine_graph.md",
+   "depends_on": [
+    "G1"
+   ],
+   "phase": "C4",
+   "timebox_hours": 4
+  },
+  {
+   "id": "K04b-G1",
+   "title": "Route summaries G1",
+   "executor": "codex",
+   "spec_file": "codex/K04b_route_summaries.md",
+   "placeholders": {
+    "GROUP": "G1",
+    "ROUTES": "TRANSFER_DENSITY, LOCAL_POSITIVITY, EARLY_PHASES, POINTWISE"
+   },
+   "routes": [
+    "TRANSFER_DENSITY",
+    "LOCAL_POSITIVITY",
+    "EARLY_PHASES",
+    "POINTWISE"
+   ],
+   "depends_on": [
+    "G1"
+   ],
+   "phase": "C4",
+   "timebox_hours": 4
+  },
+  {
+   "id": "K04b-G2",
+   "title": "Route summaries G2",
+   "executor": "codex",
+   "spec_file": "codex/K04b_route_summaries.md",
+   "placeholders": {
+    "GROUP": "G2",
+    "ROUTES": "PELL_JR, H91, N_SERIES"
+   },
+   "routes": [
+    "PELL_JR",
+    "H91",
+    "N_SERIES"
+   ],
+   "depends_on": [
+    "G1"
+   ],
+   "phase": "C4",
+   "timebox_hours": 4
+  },
+  {
+   "id": "K04b-G3",
+   "title": "Route summaries G3",
+   "executor": "codex",
+   "spec_file": "codex/K04b_route_summaries.md",
+   "placeholders": {
+    "GROUP": "G3",
+    "ROUTES": "D13, GAP24, CLASS8_Q4, RANK7"
+   },
+   "routes": [
+    "D13",
+    "GAP24",
+    "CLASS8_Q4",
+    "RANK7"
+   ],
+   "depends_on": [
+    "G1"
+   ],
+   "phase": "C4",
+   "timebox_hours": 4
+  },
+  {
+   "id": "K04b-G4",
+   "title": "Route summaries G4",
+   "executor": "codex",
+   "spec_file": "codex/K04b_route_summaries.md",
+   "placeholders": {
+    "GROUP": "G4",
+    "ROUTES": "PADIC_LIFTS, BOOLEAN_SIEVE, ALGEBRAIC"
+   },
+   "routes": [
+    "PADIC_LIFTS",
+    "BOOLEAN_SIEVE",
+    "ALGEBRAIC"
+   ],
+   "depends_on": [
+    "G1"
+   ],
+   "phase": "C4",
+   "timebox_hours": 4
+  },
+  {
+   "id": "K04b-G5",
+   "title": "Route summaries G5",
+   "executor": "codex",
+   "spec_file": "codex/K04b_route_summaries.md",
+   "placeholders": {
+    "GROUP": "G5",
+    "ROUTES": "NATIVE_MISC, OTHER, LEAN, META, TOOLING"
+   },
+   "routes": [
+    "NATIVE_MISC",
+    "OTHER",
+    "LEAN",
+    "META",
+    "TOOLING"
+   ],
+   "depends_on": [
+    "G1"
+   ],
+   "phase": "C4",
+   "timebox_hours": 4
+  },
+  {
+   "id": "K07",
+   "title": "Label plan (no apply)",
+   "executor": "codex",
+   "spec_file": "codex/K07_labels_plan.md",
+   "depends_on": [
+    "G1"
+   ],
+   "phase": "C4",
+   "timebox_hours": 1
+  },
+  {
+   "id": "W2",
+   "title": "State of knowledge (English and Chinese)",
+   "executor": "web_pro",
+   "prompt_files": [
+    "prompts/C00_shared_context.txt",
+    "prompts/W2_state_of_knowledge.txt"
+   ],
+   "inputs": "listed in the lane file",
+   "protocol": "L",
+   "rounds": {
+    "min": 10,
+    "max": 12
+   },
+   "depends_on": [
+    "K04",
+    "K04b-G1",
+    "K04b-G2",
+    "K04b-G3",
+    "K04b-G4",
+    "K04b-G5"
+   ],
+   "phase": "C4",
+   "output_path": "analysis/consolidation/W2/",
+   "ending": "STATE CARD"
+  },
+  {
+   "id": "G2",
+   "title": "Owner gate: approve the spine list and integration_plan.json",
+   "executor": "owner",
+   "inputs": [
+    "analysis/consolidation/K04/SPINE_REPORT.md",
+    "analysis/consolidation/K04/integration_plan.json",
+    "analysis/consolidation/W2/STATE_OF_KNOWLEDGE_zh.md"
+   ],
+   "depends_on": [
+    "K04",
+    "W2"
+   ],
+   "phase": "C5"
+  },
+  {
+   "id": "K06",
+   "title": "Draft integration PR of the spine into main",
+   "executor": "codex",
+   "spec_file": "codex/K06_spine_integration.md",
+   "depends_on": [
+    "G2"
+   ],
+   "phase": "C5",
+   "timebox_hours": 4
+  },
+  {
+   "id": "G3",
+   "title": "Owner gate (optional): apply labels from K07",
+   "executor": "owner",
+   "inputs": [
+    "analysis/consolidation/K07/LABELS_PLAN.md"
+   ],
+   "depends_on": [
+    "K07"
+   ],
+   "phase": "C5"
+  }
+ ]
+}

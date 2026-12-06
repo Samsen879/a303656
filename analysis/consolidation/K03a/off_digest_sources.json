@@ -1,0 +1,3124 @@
+[
+  {
+    "pr": 3,
+    "head_sha": "9ae583fcaa7b0a46ed638d7ab25423b55e1a8f8d",
+    "path": "analysis/one_sided_strip_audit/results/REPORT.md",
+    "blob_oid": "7c546f907e8302015f99e0510067e4cc2a706ce2",
+    "sha256": "f28d988b8acc1ce5bc633a66da371a9096f83124b7eabbc769c27df6d1d7b152",
+    "evidence_lines": [
+      98
+    ]
+  },
+  {
+    "pr": 9,
+    "head_sha": "83adfb227c99db45d09fb79e1f251865cd99fb1f",
+    "path": "analysis/c1_minimal_saturated_coordinate_inverse/ABSTRACT_CLASSIFICATION.md",
+    "blob_oid": "b109035059afb618f0405684c9de43c94b4ff563",
+    "sha256": "00a7290af877d7410b2dbd497fe5cab80927ba98725461b7e55a2a588cb6abb2",
+    "evidence_lines": [
+      39,
+      54
+    ]
+  },
+  {
+    "pr": 39,
+    "head_sha": "4f21427ea91af3faa21090b434695fdca5701dff",
+    "path": "analysis/c1_b31_branching_phase_g/INTEGRATION.md",
+    "blob_oid": "9dc66debda49406d9eb04aef7439619ddf03b763",
+    "sha256": "6d91c2370fd1229917015a16fcf9940aa199a59cb3724974e5bcb2dfd37f5c36",
+    "evidence_lines": [
+      24,
+      27,
+      32
+    ]
+  },
+  {
+    "pr": 40,
+    "head_sha": "8fae2ac4c50176402470733e9b32bc37cb31d9c0",
+    "path": "analysis/c1_b31_squarehit_phase_g/INTEGRATION.md",
+    "blob_oid": "644f2f67b7977a314f6118e17086466788b94b5f",
+    "sha256": "b3832becdc83548b3deeb7dcf4967e1ffc4612eaaaf41650b70acd7d2e4d00cf",
+    "evidence_lines": [
+      48,
+      58,
+      69
+    ]
+  },
+  {
+    "pr": 41,
+    "head_sha": "6408dd8a162614f3c9f63e12326da6c83075a2b5",
+    "path": "analysis/constructive_n_gt_7_phase_i/ARCHITECTURE.md",
+    "blob_oid": "9f11f20f6f9c1fa3e7952ef95e2659b887be4017",
+    "sha256": "18edd34c77c759b31eb9b974f0b92cbffaec8420bbbd904ff9944d0f8e85e11d",
+    "evidence_lines": [
+      3,
+      9,
+      15
+    ]
+  },
+  {
+    "pr": 42,
+    "head_sha": "d01498ecef9fa9641280cdd287e4c1d19714c70e",
+    "path": "analysis/direct_original_problem_phase_i_k2/THEOREM_ASSETS.md",
+    "blob_oid": "c69dc9f2473f70dc48bbd072d499d99474d769ae",
+    "sha256": "006f58ca061d24026b149dab6fad1bd63e580e1f6fb4a1e042961f52662e6fae",
+    "evidence_lines": [
+      6
+    ]
+  },
+  {
+    "pr": 49,
+    "head_sha": "59ac2911af5c8d0c1e0b2a1ad570fa96c2b63d82",
+    "path": "analysis/triage_wave_2026_11_14/README.md",
+    "blob_oid": "2f496c905db12ca1339c658926d16b2371d1dea3",
+    "sha256": "2684b6ba2a723fbb8806308270bf086535d02d2b3f4181bf866746e5d489679c",
+    "evidence_lines": [
+      70,
+      72
+    ]
+  },
+  {
+    "pr": 52,
+    "head_sha": "10d9b86b5183aac65e4755d439ea018a17fa00f5",
+    "path": "analysis/ajt5_gate_certificates/README.md",
+    "blob_oid": "53c7633d7bd4f0dffa219f6ec406588735f62be7",
+    "sha256": "8542ada549b15478a73b7b2eacc69b1145408d2cbd1ad20c400e289bc40b1305",
+    "evidence_lines": [
+      77,
+      153
+    ]
+  },
+  {
+    "pr": 56,
+    "head_sha": "d9da25e4b6545cd3cc907ccfd893fbbab7808433",
+    "path": "analysis/ajt5_budget16/README.md",
+    "blob_oid": "0a0b06b54a0444be637b58994a1bd596975327a2",
+    "sha256": "4537785a46a558d50bbf8d25a77687c4098a3acd63fa7e0115f29060f22177e8",
+    "evidence_lines": [
+      29
+    ]
+  },
+  {
+    "pr": 61,
+    "head_sha": "ae4af9e002979234ef86968751b194e7ed26ed5f",
+    "path": "analysis/ajt5_overnight_2026_11_26/GAUSSIAN_GCD_TRANSFER_FAMILY.md",
+    "blob_oid": "8ef81178c6a1b37999fef5724f9c1dfb2990e0aa",
+    "sha256": "b410c3c1c4e85836a1a47c7c0e244cd28c988314814b231b0a64cbe8e086556b",
+    "evidence_lines": [
+      25
+    ]
+  },
+  {
+    "pr": 61,
+    "head_sha": "ae4af9e002979234ef86968751b194e7ed26ed5f",
+    "path": "analysis/ajt5_overnight_2026_11_26/GAUSSIAN_TRANSFER_DENOMINATOR.md",
+    "blob_oid": "d5fa7d4e0f8a3167d1b49b1ab7abd236d2045b7c",
+    "sha256": "b317fba8a70fe43be3c50aca68539a65384f3a1b7d2a5a4fce02c812824bb281",
+    "evidence_lines": [
+      8
+    ]
+  },
+  {
+    "pr": 62,
+    "head_sha": "7859f686acde51133b2bc018b7a0c0c3afc35c21",
+    "path": "analysis/four_square_lattice_generated_families.md",
+    "blob_oid": "c6018df2b2df3b28d1ce4223dba1ffd24fdd8b4f",
+    "sha256": "847a3b65d6fe44bdc73171a1922723a4b03a718d2cc46cff5ba57c8b84ae3f79",
+    "evidence_lines": [
+      66
+    ]
+  },
+  {
+    "pr": 67,
+    "head_sha": "06c2a7c4e909b280fbd1fba920e6cb2c63db77b0",
+    "path": "analysis/disjoint_progression_cofactor_coverage.md",
+    "blob_oid": "df9a7063e388af2575e516d80af89a6376ce5744",
+    "sha256": "52930041f5a7ee1c9fb0726c835db7cc7d389c2216b28f48223201fb51b57513",
+    "evidence_lines": [
+      100
+    ]
+  },
+  {
+    "pr": 71,
+    "head_sha": "02e6d40811c06fec8bce4b38177f3f38a7372665",
+    "path": "analysis/balanced_inert_semiprime_overlap.md",
+    "blob_oid": "59a7d6e87639d582f6af387a820ee2d898f28417",
+    "sha256": "d2d7286d8b2ecf045623375779ea4ca3cd7491abf613cb1387515ec0c46ff2d9",
+    "evidence_lines": [
+      267
+    ]
+  },
+  {
+    "pr": 77,
+    "head_sha": "bba7bb7beab63c669ad736c88c61c5d8522aa01d",
+    "path": "analysis/prime_square_stationary_completion.md",
+    "blob_oid": "dc1ce727ff6d5c9f0f98cc079531c0a7e0c77d37",
+    "sha256": "495f28f22f4d51f26e5ced9cb6a3d11cc4f7e8280697a39bf6d6228b9ee847b6",
+    "evidence_lines": [
+      166
+    ]
+  },
+  {
+    "pr": 80,
+    "head_sha": "90371ef1ee9448bbb8236c39eff530856edd4612",
+    "path": "analysis/full_grid_native_center_19_pins.md",
+    "blob_oid": "2fb4ea3ebfb171f544defada2c118a709a34e782",
+    "sha256": "c005f254185b50d313fc533134999b67eccb6406ecdde82299f5c5f2d41d77ca",
+    "evidence_lines": [
+      305,
+      327
+    ]
+  },
+  {
+    "pr": 82,
+    "head_sha": "82b586a742c9b3465335133a3078ffb18cdb4508",
+    "path": "analysis/dyadic_squarefree_deletion_robustness.md",
+    "blob_oid": "6b4e7e8877d079f739d0511c81c26982f8b0a4e1",
+    "sha256": "a1baa3c4e70c438bb1af7d569afb8a5ec4a29f516e0a634ff158ea919e46c081",
+    "evidence_lines": [
+      250
+    ]
+  },
+  {
+    "pr": 84,
+    "head_sha": "c8c3b838612eb31c22dc376fec31671bbc3d059a",
+    "path": "analysis/triple_positive_free_parameter.md",
+    "blob_oid": "b5c44a2c23e01e54e2838e70f215c62388fa7398",
+    "sha256": "5b7c8ae2d9bb5dd48382535d80bc1426e8e9c49b83144bd3adb32f68d6556cd8",
+    "evidence_lines": [
+      136,
+      138
+    ]
+  },
+  {
+    "pr": 150,
+    "head_sha": "94c1031cbc09270cbed869763f3997a6d463cc61",
+    "path": "analysis/r5_local_gram_normalization_simple_root/README.md",
+    "blob_oid": "a29120a5cb5375fc37be248858b75b7a22cd7772",
+    "sha256": "869bdc267a0b9b3f9bd51835ce26b3ef475149efa4b92e24a81b830008cb6743",
+    "evidence_lines": [
+      45
+    ]
+  },
+  {
+    "pr": 239,
+    "head_sha": "c89bbda84d9a7e1b7b16e2dff4fc7e80ec05e21a",
+    "path": "analysis/r12_joint_frontier_348437/README.md",
+    "blob_oid": "91890ef9ba59ac4ca94d0ac00729aa97fd318f0f",
+    "sha256": "4e97262b67a98baa0c92f105b5a4394ffdded7ce039a4d34903c609c561cea19",
+    "evidence_lines": [
+      27,
+      31
+    ]
+  },
+  {
+    "pr": 246,
+    "head_sha": "41285f8f0b1d94a2275d6179abc6776b793102c9",
+    "path": "analysis/r12_weighted_frontier_348477/README.md",
+    "blob_oid": "9f277fe4e1bfa83230b1d49dc3beabe0257e514f",
+    "sha256": "ab29498276b9f42af425dc277bc67c045b3e4dfb4d1dceb1f139040a423d9a37",
+    "evidence_lines": [
+      80,
+      86,
+      98
+    ]
+  },
+  {
+    "pr": 259,
+    "head_sha": "e1576c1d54447def5b690eac1b14c93a57dfa976",
+    "path": "analysis/r12_exact_shared_anchor_frontier54/README.md",
+    "blob_oid": "2c892a7d1c06f27684af07f9e74069b86f46d598",
+    "sha256": "ec3e7f219ea121c6ac324ec7d01d0fc0ea8b1e86e68d59b05d1a1e0425e9b0ab",
+    "evidence_lines": [
+      38
+    ]
+  },
+  {
+    "pr": 261,
+    "head_sha": "be0a396e28290507a0fb71ba51a0f3c677f604d8",
+    "path": "analysis/r12_original_row_ideal_certificate/README.md",
+    "blob_oid": "b226ef4c6849c260ba25f10fee4556fcff8ebff4",
+    "sha256": "a9ce46708f0b4e55759710773bfbd4216485dfd7e8fd501a554e5fdd67ab84ff",
+    "evidence_lines": [
+      49
+    ]
+  },
+  {
+    "pr": 306,
+    "head_sha": "2ab434dd8cec99577ad8865dd6f40fa614944a7d",
+    "path": "analysis/research/r12_native_eleven_parent_exhaustion/README.md",
+    "blob_oid": "3e9a4db2035bbb98154658593aace5928b6f24cf",
+    "sha256": "c3995042034f4e149ae43c04da3c7ede971cc7f5376ed09d1caee3b0d55fd420",
+    "evidence_lines": [
+      57
+    ]
+  },
+  {
+    "pr": 326,
+    "head_sha": "d500629173b741501781f839e681b50d8471c9e7",
+    "path": "analysis/research/r12_combined_tail_226779ppm/README.md",
+    "blob_oid": "cd8f714d144dd767b59954d2891a5e8a6f923ca1",
+    "sha256": "5d2cb2ca02b076cb9b286bbd49ef027dbca91db4b450372c5956a8f38b6e0899",
+    "evidence_lines": [
+      63
+    ]
+  },
+  {
+    "pr": 394,
+    "head_sha": "3f386ac28145f1f79182029b25ce48c0057cb578",
+    "path": "analysis/.r12_native_index7_fourth/README.md",
+    "blob_oid": "395b5f0000995e1675d76092c13e144ae45bddad",
+    "sha256": "b3edc6ea45e21b02479cee04eace139acc9da806aabd344b28335a177ddf5e4e",
+    "evidence_lines": [
+      63
+    ]
+  },
+  {
+    "pr": 463,
+    "head_sha": "1a4f8ff2caa2592182c7108855c38464877d7165",
+    "path": "analysis/three_disjoint_pell_conics/README.md",
+    "blob_oid": "afda5c738250202def830de0368bc54586f47267",
+    "sha256": "1f740407ac4d36bd49c5acbf15ba95be21616018dd0dce486aa07fedbcffa9a8",
+    "evidence_lines": [
+      49
+    ]
+  },
+  {
+    "pr": 551,
+    "head_sha": "03d8109057f8d45ed72438eae8ddbf021e021ffe",
+    "path": "analysis/h91-new-integral-pell-torus/README.md",
+    "blob_oid": "c5103b2d32455b47f1e1e34ae7d2c06da396aa8b",
+    "sha256": "843e87260717df63a76614d29b10a2f3dda4ce462ecc9ac0d819cd70070e3df5",
+    "evidence_lines": [
+      56
+    ]
+  },
+  {
+    "pr": 556,
+    "head_sha": "341a2e5b33b7b8020a66beb39e853ca4637b4217",
+    "path": "analysis/h91-unshielded-torus-cover-obstruction/README.md",
+    "blob_oid": "076bcd08500b9277e39270e65eb68136d3c338d0",
+    "sha256": "b2ef50408f0a1f89ffa32c65745262243ad5e95a8d822c4f017fc65ba329cce0",
+    "evidence_lines": [
+      58
+    ]
+  },
+  {
+    "pr": 569,
+    "head_sha": "5da62d4d8f4b96b52d18db49c1aacfd7f2bb08b2",
+    "path": "analysis/direct-plus4-pell-orbit-cosets/README.md",
+    "blob_oid": "499b9ab28253b1f50d411b8d60fbac3740ba961b",
+    "sha256": "b7acabc488f8809bf858d44c94dc8d64c5ba09c7cb8fcfce88cc9b28716395bd",
+    "evidence_lines": [
+      61
+    ]
+  },
+  {
+    "pr": 585,
+    "head_sha": "e545eb7ec49f4f7722feb1cd7a90cbc94764753a",
+    "path": "analysis/direct-plus4-isogeny-depth-two-screen/README.md",
+    "blob_oid": "3fb3868855d3076e1e9e5f76eaee41837599881f",
+    "sha256": "92257e2e261b8bd288bc353073e187350f3cbd123439c09901ed0a26984ee8ef",
+    "evidence_lines": [
+      51
+    ]
+  },
+  {
+    "pr": 625,
+    "head_sha": "6bde148b284c15a3baa4fe2c0b6dbdab2bab1aca",
+    "path": "analysis/true-fixed-split-positive-exponent-simplex/README.md",
+    "blob_oid": "a3fe9cb889207a3f066703b0458251c0f92417c1",
+    "sha256": "8103feb3a2c071a6b5830f78a80bfe162593c6df38ba51d3c7d073a3b01dd0a2",
+    "evidence_lines": [
+      81
+    ]
+  },
+  {
+    "pr": 687,
+    "head_sha": "04d14ffac51dfca66a714c802c5ea6d7ba103c1e",
+    "path": "analysis/r12-masked-boolean-sign-budget-mod7/proof.md",
+    "blob_oid": "0418f031da34611112109e77abea86abbd5391d3",
+    "sha256": "0b38f80f9adb9a70e97b609b88bb28478f7a3247dc93375b0367952c3db539ff",
+    "evidence_lines": [
+      73
+    ]
+  },
+  {
+    "pr": 707,
+    "head_sha": "8f466a413e6322bb1f348956727cde12f6cb8bff",
+    "path": "analysis/pell-plus9-regulator-both-determinant-branches/README.md",
+    "blob_oid": "2e4eec79ddd626e318d350fe3bbef7deee4e871a",
+    "sha256": "414a2c7d59714a96247e485af0d9b56126b612ef6cb41017471654455658072f",
+    "evidence_lines": [
+      23
+    ]
+  },
+  {
+    "pr": 887,
+    "head_sha": "b167fc0adfb2dd63f6d31d0e65bcbc1cad18b6ab",
+    "path": "analysis/pell250_literal_residual_chebotarev_compatibility/README.md",
+    "blob_oid": "bd082cfa2071b8736fb3b64c1b4afa3e3f69af2a",
+    "sha256": "c23168785a14b7a297b0284ec80520327543f68bf0dd77764684f6129c0d32de",
+    "evidence_lines": [
+      32
+    ]
+  },
+  {
+    "pr": 903,
+    "head_sha": "c26935a4e08e1b4277bad361adec26fea5420cb6",
+    "path": "analysis/pell-literal-gaussian-comparison-rotations/README.md",
+    "blob_oid": "cc71ba61549f43419a3ba6bdb35968b51f846c49",
+    "sha256": "637de89c83aa1d1bd2195015196d1ff346067fc38e80e1527b493648ae6795d2",
+    "evidence_lines": [
+      52
+    ]
+  },
+  {
+    "pr": 1091,
+    "head_sha": "32335d2da7cac3c5df8951f521801887d48946a2",
+    "path": "analysis/hc-lt-weighted-shared-conductors/README.md",
+    "blob_oid": "fc3b83df863dc8ed49fd3fc8657ee15235544ee1",
+    "sha256": "7985d3e75527ef214b8bbe7175653ab60e68bd49735d29e7c48274b1fb39e39e",
+    "evidence_lines": [
+      75
+    ]
+  },
+  {
+    "pr": 1170,
+    "head_sha": "3254f64ae2f83e4646c9d096a2d64587186e79e4",
+    "path": "analysis/zero-event-two-point-jensen-refund/README.md",
+    "blob_oid": "bfeee9541fe40799f35be691bc46b9723edde9c0",
+    "sha256": "060408dc08a026ac105db0ffc6986614253d986372d7ce3733d243605d13b78a",
+    "evidence_lines": [
+      68
+    ]
+  },
+  {
+    "pr": 1175,
+    "head_sha": "6a5e1e75e7f01ac8db980154152a6343ebf304b7",
+    "path": "analysis/native-k54-k56-full-p15/README.md",
+    "blob_oid": "08ff6e0f69eb231c25008838a0e6381a4e8f2f7c",
+    "sha256": "46ae051d6d9136d65f820ee23e8950bd8227c365084be25f801bc7edc04d3b80",
+    "evidence_lines": [
+      71
+    ]
+  },
+  {
+    "pr": 1198,
+    "head_sha": "8e0b34a09da65015932c2dbfb8420a39d1345d41",
+    "path": "analysis/native-haar-posterior-zero-criteria/README.md",
+    "blob_oid": "d922edbcae26794e0023c2dfef2f78258a027a11",
+    "sha256": "949e2d29aa84db2e3e7191a4c32277ac74da0723d982ff9f51a4ed0c19ebd8aa",
+    "evidence_lines": [
+      70
+    ]
+  },
+  {
+    "pr": 1228,
+    "head_sha": "10d5874bfd0acce8877eaafe83047e781d850cfe",
+    "path": "analysis/shared-haar-pair-order-uniform-interaction-tail/README.md",
+    "blob_oid": "98aaa553d6989cd6348ee5e63a42045950bcff9a",
+    "sha256": "da6ebcc5d6b325820299ad3bc007ad22ef9c68e7ff14b5e1e438e29b4fd7fdcd",
+    "evidence_lines": [
+      83
+    ]
+  },
+  {
+    "pr": 1230,
+    "head_sha": "ae1f5419f30792e312b6e22451c14d4f2a390200",
+    "path": "analysis/native-affine-nonsquare-hyperplane-obstruction/README.md",
+    "blob_oid": "7870bc41cdbbf61c0e909ba5ca84cac44004f409",
+    "sha256": "6c01e5fcf676ec5be66fa32754c21747b509b91b031b6b2cce6160b4432cc4da",
+    "evidence_lines": [
+      72,
+      78
+    ]
+  },
+  {
+    "pr": 1276,
+    "head_sha": "c7afa651449448c880c5572413d4b4756b5590bf",
+    "path": "analysis/r12_native_rotation_signed_gcd/README.md",
+    "blob_oid": "bdd9aec4c7487970a6fcb5fb795e74242a9be73d",
+    "sha256": "11363c74dcc67b9695c79fe4d37f55bd66907ba258b65125b7c1292bd4464ed5",
+    "evidence_lines": [
+      64
+    ]
+  },
+  {
+    "pr": 1279,
+    "head_sha": "f9df05a787283bcc82403145dcb414c9a9b00d69",
+    "path": "analysis/r12_haar_activation_order_martingale_tail/README.md",
+    "blob_oid": "5f00bf4bdcacc283990d5957e3bba2c1e105694d",
+    "sha256": "f7b0117faf7e81871a26254a9225091c2712209c5bc7d7400ae227f8511742a1",
+    "evidence_lines": [
+      79
+    ]
+  },
+  {
+    "pr": 1299,
+    "head_sha": "368b25ef134b97ed638ac0f2789be93a9868d791",
+    "path": "analysis/rank7-crossnorm-floor-sum/README.md",
+    "blob_oid": "98107bc010c37ffa0a1b8304dfbd06246c056a48",
+    "sha256": "7dd65670bdb4147092fe6d4764cfabba731db4cd5d1084357deec8bdf3c2bec0",
+    "evidence_lines": [
+      111
+    ]
+  },
+  {
+    "pr": 1302,
+    "head_sha": "40038d71b125e3affd2a13009ed34ea0ee09000b",
+    "path": "analysis/r12_maynard_fourth_moment_barrier/README.md",
+    "blob_oid": "c7655c1218826ef182caaadb17dab196be4dedda",
+    "sha256": "b4c5008be68ccc45270b420b94b1c6db27b71a27e46d3ffee7e15bf230fd15b3",
+    "evidence_lines": [
+      62
+    ]
+  },
+  {
+    "pr": 1307,
+    "head_sha": "f8fbd4d7ac5c1521fc339c782a345e0edd0e8385",
+    "path": "analysis/native-cubic-square-coefficient-rigidity/README.md",
+    "blob_oid": "9f0f271c2839d7a2126b83ea42f9bea0b37e20f1",
+    "sha256": "93bda774a794a74b6e5ac8856448f96f8420bc1bd37e165ad104871343cb906e",
+    "evidence_lines": [
+      61
+    ]
+  },
+  {
+    "pr": 1318,
+    "head_sha": "1fbecbe9083308a449a9c30acdecfabffb3e4e67",
+    "path": "analysis/r12_fixed_sieve_depth_nonidentifiability/README.md",
+    "blob_oid": "2494f19f27b57bf68f0aabfe5b04cd5e7c3f6872",
+    "sha256": "d19a6c0cdb6a381a1a2d411c70ca22c7244ec68afaa6fee1422aca650243f5b8",
+    "evidence_lines": [
+      74
+    ]
+  },
+  {
+    "pr": 1321,
+    "head_sha": "50f4546fdb5486a4e2651711126a98618b31fd0a",
+    "path": "analysis/r12_soft_root_small_crt_blindness/README.md",
+    "blob_oid": "f42a5300e02afdad5e8814870391e800092c47e0",
+    "sha256": "f03033e8c556d398c7f9270dc0d5d5e8c9269885573b5f507a549f40f661ee7f",
+    "evidence_lines": [
+      20
+    ]
+  },
+  {
+    "pr": 1327,
+    "head_sha": "bb0612a3c4ea697f15940712109b93861b113657",
+    "path": "analysis/r12_valuation_depth_pair_truncation/README.md",
+    "blob_oid": "f8518afb5a17a4f6b68b3a780f79be39e870483d",
+    "sha256": "1eeefe526b090d45c6c9b5ec3d430b1a38366a98c3fa3cf1fd4d198110ced3c8",
+    "evidence_lines": [
+      81
+    ]
+  },
+  {
+    "pr": 1330,
+    "head_sha": "535da167184be7bae9168926c0b812b23e9ee30e",
+    "path": "analysis/standalone-native-gate-d4/README.md",
+    "blob_oid": "ada1f222c6dd7c003de64d0bd7f9a33f355441fc",
+    "sha256": "d146848a98522128e91e107dc7650053b287c1d7af77b8dcd1fd973d901385a0",
+    "evidence_lines": [
+      80
+    ]
+  },
+  {
+    "pr": 1332,
+    "head_sha": "4b08be5359ce50d2ce0642e11b7f0e60f1f86128",
+    "path": "analysis/r12_signed_model_clipping_barrier/README.md",
+    "blob_oid": "8d6e9024c64430c6a488413addfb098bea91401c",
+    "sha256": "d54da79b49d76e3555739b6f98c3c816417d85df45b4b09fffa0d56237abd2c5",
+    "evidence_lines": [
+      72
+    ]
+  },
+  {
+    "pr": 1333,
+    "head_sha": "e9857927576a75cd542a8f32c775b89e84ad1f73",
+    "path": "analysis/native-aligned-model-integrality-exclusion/README.md",
+    "blob_oid": "52e4630fcbf3d9ce49feb0575fdc6138e0a98257",
+    "sha256": "0fa591cf9b7488bb8148b0eb3ee3310d6fae6fb3a4f8ce2e11457e1952072a0c",
+    "evidence_lines": [
+      114
+    ]
+  },
+  {
+    "pr": 1337,
+    "head_sha": "cbd653b47cd9702d87d409f32b8dbcc35424f066",
+    "path": "analysis/r12_two_four_inert_box_cross_bound/README.md",
+    "blob_oid": "51782ebeded05445a26a186646f7e4f217579af4",
+    "sha256": "64de42c9ee1cd36a182c017b5b74824359b9c8bb9e3683241a53c002892bd103",
+    "evidence_lines": [
+      71
+    ]
+  },
+  {
+    "pr": 1339,
+    "head_sha": "01c94390deec84980e04c956ab724f04d4cf9b8c",
+    "path": "analysis/native-one-denominator-first-order/README.md",
+    "blob_oid": "b4727ea9ab827eafca63f15e3e14e41a559233f8",
+    "sha256": "e3bdaf2ce12b758ea4c0fe8a297f04655426fc7290030aefec6b707c848b5293",
+    "evidence_lines": [
+      79,
+      81
+    ]
+  },
+  {
+    "pr": 1341,
+    "head_sha": "7ad8d5c0e8792bc3e204d42d5c8d3520c4cf2b46",
+    "path": "analysis/r12_superroot_inert_sign_and_endpoints/README.md",
+    "blob_oid": "20f84e29f97ba25cef7c4368c4e2554d8efde9d3",
+    "sha256": "695a71dad35ada8cc9fda9ca08c8e7df20bfe485e607634d25300131883b5027",
+    "evidence_lines": [
+      70,
+      76
+    ]
+  },
+  {
+    "pr": 1346,
+    "head_sha": "a3855a552af775659ab9faf82f01c0a56f376912",
+    "path": "analysis/native-low-linear-onepair-rank-obstruction/README.md",
+    "blob_oid": "b9538d02bd2b5a7017009a7896fb51dd9ab33bfd",
+    "sha256": "c85fa2bb80a4f957d1052b8ef49c5dfb82c33064ac8f0955d7437569d0190c07",
+    "evidence_lines": [
+      66
+    ]
+  },
+  {
+    "pr": 1349,
+    "head_sha": "bfb2a8bd48190f0b3606cdbf7bfa95909b3e2a71",
+    "path": "analysis/r12_log_profile_test_obstruction/README.md",
+    "blob_oid": "f3826043814cf4818297fa1a3a327691f004ac9a",
+    "sha256": "085089f1c373646d004bb3e2667567f2db5325f8401f866eb5d8447f1b61ee85",
+    "evidence_lines": [
+      73
+    ]
+  },
+  {
+    "pr": 1350,
+    "head_sha": "e01857b0c08705a94b85e9ce80d061d11c137613",
+    "path": "analysis/native-low-quadratic-gcd-obstruction/README.md",
+    "blob_oid": "bd4bf50412f086d40cfc67e5f6a6374e4f8565c6",
+    "sha256": "bc5e98f26fd3075af4e7cbd8c13d42b59209f64c5f4972fdceeaa03d6a5e8c56",
+    "evidence_lines": [
+      85
+    ]
+  },
+  {
+    "pr": 1351,
+    "head_sha": "f3ae83be0f813e53846994957f7796571f201504",
+    "path": "analysis/r12_small_cofactor_prime_norm_correlation/README.md",
+    "blob_oid": "0c142fac4bfcf451e8343d3942abdd88496aae8e",
+    "sha256": "ddceb80b5bd733195245f7ceeb953326415e62cfcb4a0abca96a8fffd3acc53c",
+    "evidence_lines": [
+      70,
+      80
+    ]
+  },
+  {
+    "pr": 1356,
+    "head_sha": "eb3597d892e0127ee07605cee99a1417219cb24d",
+    "path": "analysis/r12_prime_window_hard_short_divisor_main/README.md",
+    "blob_oid": "1ea5b17c9eacf1cd7dc37461b7327a9c657a0698",
+    "sha256": "05b3840f1687c76285cdbd12b3007bdb211328ff90841b8d97e08eaa37347a01",
+    "evidence_lines": [
+      74
+    ]
+  },
+  {
+    "pr": 1362,
+    "head_sha": "66eede760906fc92c2ae8f0905a8f733f9ed9e7d",
+    "path": "analysis/native-early-delta-height-obstruction/README.md",
+    "blob_oid": "c350e32e74342445243cff22297c724c4dadfe5f",
+    "sha256": "68b4b8e30d445548974475b60d363e6e46b13344ad38ebfeb3a3a54db3d5fabf",
+    "evidence_lines": [
+      69
+    ]
+  },
+  {
+    "pr": 1363,
+    "head_sha": "bb84c1e0876f11bb623c92847b61e522798db320",
+    "path": "analysis/r12_cofactor_large_sieve_complement/README.md",
+    "blob_oid": "27ff4f965d9c54eea8ddde522f486cb04bd830cc",
+    "sha256": "374f9734975939242a0ce604330207203549e926b261288a6d11b50725ec09e8",
+    "evidence_lines": [
+      75
+    ]
+  },
+  {
+    "pr": 1365,
+    "head_sha": "7830853a6627c947539c7ceb72061afc9bb1ed28",
+    "path": "analysis/native-pure-triangle-equality-obstruction/README.md",
+    "blob_oid": "161dde89b37e0330e9694d02014f35d8d2201c0b",
+    "sha256": "29130092bff362eb744b8bb6731cd9fac64487fcb8f78dc59aa4083fcc50dba3",
+    "evidence_lines": [
+      74
+    ]
+  },
+  {
+    "pr": 1366,
+    "head_sha": "4d0f1b7f56e607285d61231b24e43e9198eb0052",
+    "path": "analysis/r12_conductor_average_near_root/README.md",
+    "blob_oid": "bcaf9f61e078af51bb9cbec049037cac075572f2",
+    "sha256": "3d34e729793e7a26a67437f1cdca0eef06e8ef31e9c173677a9174a683d0300f",
+    "evidence_lines": [
+      85
+    ]
+  },
+  {
+    "pr": 1367,
+    "head_sha": "b6fdc223d974dcab6cbbe4a0315d9a5632290532",
+    "path": "analysis/padic-joint-quadratic-critical-fibers/README.md",
+    "blob_oid": "cd4b5a75366cddc4442a3dfe73c2c9d8cd379659",
+    "sha256": "9b2621a84075296b71073a0af596af59e23201196aadbcf070e11bd5a486b839",
+    "evidence_lines": [
+      51,
+      115
+    ]
+  },
+  {
+    "pr": 1369,
+    "head_sha": "0e307d548d1622a4d2cf0031f6d5112604c8c309",
+    "path": "analysis/native-dominant-x-anchor-obstruction/README.md",
+    "blob_oid": "9253fbc1539092eb35b7d713ff7267963abcaeff",
+    "sha256": "26e3352aa198039f27ddcda0037bb81dfd42808e0e6cc569226e9a0445429da7",
+    "evidence_lines": [
+      71
+    ]
+  },
+  {
+    "pr": 1370,
+    "head_sha": "e55210ef8a855d2dd8ddf3ec86d1002076de6430",
+    "path": "analysis/r12_delete_largest_inert_long_sector/README.md",
+    "blob_oid": "79c541dd85659bcd5f62b2ae09c46964f1fc2cb6",
+    "sha256": "72a82582c2bbeeed8e2342a8ebbba4a38931a8c2019d5116a01acc8203ae7b91",
+    "evidence_lines": [
+      65
+    ]
+  },
+  {
+    "pr": 1372,
+    "head_sha": "340762fc40b6c962391ebad146b83563a0b74cc0",
+    "path": "analysis/r12_small_split_part_long_sector_removal/README.md",
+    "blob_oid": "c3524b301ed1b1c3a71d0b04c2e9c3485b2f7599",
+    "sha256": "439dd7b6b626eddab9e5427c9164345a5646ddaf493af844f60a15febe0557d4",
+    "evidence_lines": [
+      61,
+      63
+    ]
+  },
+  {
+    "pr": 1373,
+    "head_sha": "11aeffafe21489411f729ec52748328239f6aac6",
+    "path": "analysis/native-all-high-linear-anchor-obstruction/README.md",
+    "blob_oid": "c689cdad2f9b09d17d949f828c4077129d7b2209",
+    "sha256": "9aac293cf1ee6e9f48ac78705e1438cf3f77b213974ac5d1c363d1220d2e7ac6",
+    "evidence_lines": [
+      73
+    ]
+  },
+  {
+    "pr": 1377,
+    "head_sha": "e6d29540804ccfe8ae0a70d29f247fad299807a8",
+    "path": "analysis/cubic-high-quadratic-anchor/README.md",
+    "blob_oid": "a2a82614fc3a4aa28ec35e9479ce4cd408377697",
+    "sha256": "5a8c7ee031600c279fc57e447a8e68a1a5ac344d3e1b7100c4a9546cc095d141",
+    "evidence_lines": [
+      64
+    ]
+  },
+  {
+    "pr": 1380,
+    "head_sha": "b39df5d6bd19b53208cd101753025298aff9c88f",
+    "path": "analysis/cubic-entire-highdegree2-ordinary/README.md",
+    "blob_oid": "d6a7c31198521a5c9c3c0b519b2a7d68d15d8bb4",
+    "sha256": "64ab70fee8d7d05c1892989e2ccb74d56b880d4149d5f5186f3e8030453c0ce9",
+    "evidence_lines": [
+      71
+    ]
+  },
+  {
+    "pr": 1390,
+    "head_sha": "cb1157878c5e4b4a04436fa313854adaa3a5d716",
+    "path": "analysis/cubic-aligned-nonunit-y-coefficient/README.md",
+    "blob_oid": "4b06b2301dfd34eacfcfbb32120c0ce190db43d3",
+    "sha256": "dd36b4c7a50a0c21863ffdeb0847fe6404cf39ca43fabbfeecc5414a8785f3e1",
+    "evidence_lines": [
+      79
+    ]
+  },
+  {
+    "pr": 1391,
+    "head_sha": "33e0d2bc2cc35357dfa8f37461deea93e9f42118",
+    "path": "analysis/mixed-taylor-optimal-literal-grid/README.md",
+    "blob_oid": "1ae742cab0593dba7c38a0897a284126e71fbc7e",
+    "sha256": "3514205dd9b0f93a1d7d3b67211136743ed45030813e586dfe905372675c1cd6",
+    "evidence_lines": [
+      49
+    ]
+  },
+  {
+    "pr": 1415,
+    "head_sha": "2fda6cac3886dbb79b3214266c21795a0a0a272e",
+    "path": "analysis/cubic-native-orthogonal-shifted-squarefree/README.md",
+    "blob_oid": "91647675182ec6d83aa517ac5813055fc207561d",
+    "sha256": "7d82394e23a7ce9bc0549f46efe9dbcc243d02ef9097c6f915e262b06bfa6ac8",
+    "evidence_lines": [
+      61
+    ]
+  },
+  {
+    "pr": 1428,
+    "head_sha": "0f6440572c8a834cbbd6e7e467f686a360ae8d28",
+    "path": "analysis/h91-crt-greedy-load-elimination/README.md",
+    "blob_oid": "9b6137dd253640b7d2c640ed95b909d9576592ab",
+    "sha256": "02bcade63bba53d785d212d6b0878c3edc150f3bf2e7cd12c56f0dbe175f5bd1",
+    "evidence_lines": [
+      30
+    ]
+  },
+  {
+    "pr": 1446,
+    "head_sha": "4378f3c99f10a37c1b0092312fd6432d5bc995a8",
+    "path": "analysis/h91-native-oriented-root-decoder-halving-barrier/README.md",
+    "blob_oid": "dd233dcac313aabd9fb99b6cbeaa1745b9c8c0b4",
+    "sha256": "b283b7fb39b0c0a465c61b41b51fd98a581289f2a8567b580abd9d96e9fd1e39",
+    "evidence_lines": [
+      45
+    ]
+  },
+  {
+    "pr": 1459,
+    "head_sha": "bb2fe00e11f4352751465431c34c8db27b23381a",
+    "path": "analysis/h91-nonsplit-mixed-prime-density/README.md",
+    "blob_oid": "c281d6e31655d4f5b95c77b7db876756f19b18c3",
+    "sha256": "fcf7814a36e5604d4937f821da3ff1244c1eac365c59e4c42de5dfd82a026fc3",
+    "evidence_lines": [
+      63
+    ]
+  },
+  {
+    "pr": 1461,
+    "head_sha": "0e5b4abd2cee5b091ae5608b0e61caf5e218e702",
+    "path": "analysis/a303656-native-three-tag-gaussian-slope-height/README.md",
+    "blob_oid": "d85b6ed00d9a0821f3640ad21e550a849ca744cb",
+    "sha256": "7ffe304fbf52179c98ac37bdb8f6350645fac02b8f16d4727f06156ed88ae8f3",
+    "evidence_lines": [
+      61
+    ]
+  },
+  {
+    "pr": 1467,
+    "head_sha": "59e600e0dc59624af7174d6e5dcb80d107b20300",
+    "path": "analysis/a303656-native-gaussian-minimal-denominator/README.md",
+    "blob_oid": "310b93a3ee5e6dd3b11fa6359c8c9765243cb80e",
+    "sha256": "824d1887565abf2adeb74b0288522a6da1103492c76d1b0676924759c96a3869",
+    "evidence_lines": [
+      67
+    ]
+  },
+  {
+    "pr": 1481,
+    "head_sha": "6f5ca8e0b072dba0c17950f2b78fde849a332bfe",
+    "path": "analysis/h91-first-hit-reciprocal-resultant/README.md",
+    "blob_oid": "14fbb4b587a14e9d0951f0e9bbd1068c6ee392f5",
+    "sha256": "960d78d33304ba6f7992bf788e4eeb66d3a897a6190dc17a8c9048bbfebfb064",
+    "evidence_lines": [
+      75
+    ]
+  },
+  {
+    "pr": 1489,
+    "head_sha": "8079ea7c083f7506d8f6650507113b793284e3fe",
+    "path": "analysis/h91-actual-close-pair-dyadic-tail/README.md",
+    "blob_oid": "a77a95bc1ac24e5689566473b424b5a9b829c378",
+    "sha256": "8ce87e2d23268950d3eaa5d5cbbedbfed10feb005fc171da0b17e1b05961eeec",
+    "evidence_lines": [
+      58
+    ]
+  },
+  {
+    "pr": 1525,
+    "head_sha": "484dd73aff20bd4b96d315e5ced9595833ec8f67",
+    "path": "analysis/h91-weighted-height-seven-gate-survivors/README.md",
+    "blob_oid": "867b9e09ace9b753d505271ff0ad2e9723e0d6bf",
+    "sha256": "c7285566c61a6c0e1ceb8c974e6b7c703271814f5e367fd786541e381a694bc1",
+    "evidence_lines": [
+      62
+    ]
+  },
+  {
+    "pr": 1534,
+    "head_sha": "85017e9e06975689683a3c1632d3874f609cc836",
+    "path": "analysis/finite-window-explicit-stop-raw-gaussian-gate/README.md",
+    "blob_oid": "d7aa75437c24c72bcc123d40de2be304076db008",
+    "sha256": "40612f9e23fdb64208f87f3630d72aa49ea99b04a319c8abd0c72cc815d449bf",
+    "evidence_lines": [
+      92
+    ]
+  },
+  {
+    "pr": 1548,
+    "head_sha": "635fd6d6e473fec8aa9da730e89c61599eefafb4",
+    "path": "analysis/actual-gaussian-shift-effective-raw-moment/README.md",
+    "blob_oid": "3c3591b31ea749a22415f3dbfa483834eb3fed33",
+    "sha256": "7acafc32eb0606751a69ad5fba17ed1a783539805e9bcb0854f6c75514dce679",
+    "evidence_lines": [
+      69,
+      101
+    ]
+  },
+  {
+    "pr": 1570,
+    "head_sha": "16b13e34d15efd24be96bcbeb36cee299bcebed5",
+    "path": "analysis/actual-window-event-local-moment-refund/README.md",
+    "blob_oid": "f7ddce985562e25d9dd7ac054d9e6a4e6a140b93",
+    "sha256": "1ecde20c529f134fb33d3991ae4f4f5d4e7eefa1b1a1be65bd6e2dddce6e6916",
+    "evidence_lines": [
+      89
+    ]
+  },
+  {
+    "pr": 1607,
+    "head_sha": "a55201f05515869f21a0a708ccd73d79ce669c63",
+    "path": "analysis/compressed-actual-transfer-native-mod7-floor/README.md",
+    "blob_oid": "39c96f2602c3a75d938ab81f21db5fc590c87777",
+    "sha256": "7a5b5d1e770140b070d27122f18ed36d2f2ab4e917a776728950e89d1c155fff",
+    "evidence_lines": [
+      62
+    ]
+  },
+  {
+    "pr": 1611,
+    "head_sha": "8da912004e3ccc7a095fe7be173df08cc91a3ff4",
+    "path": "analysis/h91-growing-shift-bounded-gcd-gaussian-exclusions/README.md",
+    "blob_oid": "5efcc197658e7269e50a5dac782d6c3d646ac123",
+    "sha256": "00be58328822eead370c0dbc852ccaa39e305a0a43cac5a573ab00284e198283",
+    "evidence_lines": [
+      83
+    ]
+  },
+  {
+    "pr": 1614,
+    "head_sha": "c4643d3dee2453de0fe7bd9a25b34739b4c1b0a0",
+    "path": "analysis/h91-mixed-shift-and-rational-pell-norm-obstruction/README.md",
+    "blob_oid": "59a019f9435520cfc785ee4f1da11aefba61a1a7",
+    "sha256": "43e71b86ed4a1d90841bfe199658ec0dcd7f7d1d4a39ab2e64d63d3e1ad5f1ce",
+    "evidence_lines": [
+      108
+    ]
+  },
+  {
+    "pr": 1636,
+    "head_sha": "3a78759a7b9a47a940bca3bae03c91238c4ce7a5",
+    "path": "analysis/h91-protected-mixed-quartic-genus-one-height-bound/README.md",
+    "blob_oid": "05cdc5113c2488a6b95a3d534208a1c89e06dcd1",
+    "sha256": "e4675bdce1a99ce3ee9d3315ee771eabfff5354267277670225387b5b9a6a81d",
+    "evidence_lines": [
+      64
+    ]
+  },
+  {
+    "pr": 1640,
+    "head_sha": "54cb364b01f80a03541b1fcf38ccfebd4c0b0b1b",
+    "path": "analysis/fano-native-rectangle-cyclotomic-one-block-obstruction/README.md",
+    "blob_oid": "bdd6074eb84ea480bca480d983b3e9fc76059212",
+    "sha256": "883ff58f8da470e601dc2333ce75c1f5896c5fd071cad71bfa910a21174f862f",
+    "evidence_lines": [
+      68,
+      70
+    ]
+  },
+  {
+    "pr": 1838,
+    "head_sha": "30d41dffaf2a2a5cd11d35bb094e2e05bfdeae09",
+    "path": "analysis/analysis/native-selberg-strict-pair-decrement/README.md",
+    "blob_oid": "58a6e0b7ae81af4d8a5510ffd7df3debf78c60ce",
+    "sha256": "36bd825194cc662a9b6eac60fe92e6ab8ded0f35c5366514d16bd47f666527f0",
+    "evidence_lines": [
+      99,
+      101
+    ]
+  },
+  {
+    "pr": 1869,
+    "head_sha": "1139fabe31e1e172b92fd4a6ad20c92a6bea19ce",
+    "path": "analysis/analysis/native-b2-centered-upper/README.md",
+    "blob_oid": "4647de02d725bca22257eab570eed73f33e1ae32",
+    "sha256": "708c962b17760bb7c16b13d040648cbf48a08d12a9f10270706d765502339995",
+    "evidence_lines": [
+      64,
+      66
+    ]
+  },
+  {
+    "pr": 1872,
+    "head_sha": "6c2eaed4dc4047e321e4ec389f6b2c3b4f4a6d3d",
+    "path": "analysis/analysis/native-phase-preserving-lag-average/README.md",
+    "blob_oid": "af9eae060c24092609df017efc6c09a405ceaec7",
+    "sha256": "8f24853b9f2be49acde962f351b00f6b66a51f686fb0d4250a0a17a12330f1e7",
+    "evidence_lines": [
+      74,
+      82
+    ]
+  },
+  {
+    "pr": 1947,
+    "head_sha": "e3945dbc38fadb06076435b54ab3923657648032",
+    "path": "analysis/analysis/native_nonroot_residual_information_barrier_wave202/theorem.md",
+    "blob_oid": "a5e0cc8beab5bedab5d9fa8a1489e6025157bcb2",
+    "sha256": "5cec5e87532be0e3df845ccbdf9a9086a3e6a3e0553ce8e45ee941369a781036",
+    "evidence_lines": [
+      79
+    ]
+  },
+  {
+    "pr": 1985,
+    "head_sha": "b288d384b1d82e279a2ae1b20c078a266111a84a",
+    "path": "analysis/analysis/h91-effective-anchored-pell-cutoff/README.md",
+    "blob_oid": "39f40b271a5e2bc97bc2e3876d6da4f104189095",
+    "sha256": "c2eaf815dc2ee522cf2bb031b44f74929129c0f4ab643748e82f410e65d885eb",
+    "evidence_lines": [
+      68
+    ]
+  },
+  {
+    "pr": 2004,
+    "head_sha": "9cb8396082a99926a2a78fbdbff5a7f60e3f99d3",
+    "path": "analysis/analysis/septic-complete-integral-7-adic-word/README.md",
+    "blob_oid": "83319649752a17d537955c9910c1f9af7b2b6f47",
+    "sha256": "e9edcbe3987ab2b9095a77009a87ca92889c97a3e82e32661a1aa2b7c2bcfb82",
+    "evidence_lines": [
+      43
+    ]
+  },
+  {
+    "pr": 2005,
+    "head_sha": "ad80df44b06a11c67060ca83c8e08e7e84e15249",
+    "path": "analysis/analysis/native-det-centered-prime-correlation/README.md",
+    "blob_oid": "9189eac5fc1680d25e33a583ea8e3e009f31fea3",
+    "sha256": "ba92e55207cb9ed131eb7cea8e07286acd2ef45b8c3e5aba98881cc4acca7d7b",
+    "evidence_lines": [
+      52
+    ]
+  },
+  {
+    "pr": 2070,
+    "head_sha": "67a06ab778ef69ccecd09a57b05ce02700ea4e08",
+    "path": "analysis/h91-gaussian-coprime-allocation-eleven-step/README.md",
+    "blob_oid": "ddf425d3ba29ddea3f519e4b0e44c968bceb89d9",
+    "sha256": "27ca2fa08fef0b061a2c9c0b84399e91cdbd656b05da677db9fb0cc88d409b71",
+    "evidence_lines": [
+      52
+    ]
+  },
+  {
+    "pr": 2074,
+    "head_sha": "7857dc92e8b6db7365f52d08a91048d789f37dd2",
+    "path": "analysis/h91-balanced-real-quadratic-ideal-allocation/README.md",
+    "blob_oid": "7a1c9729081d73f800209f79ae06948059745be1",
+    "sha256": "a7074590d1ec4ddbff10f80c917a40497b7d570ff1e2388e0cbd25208e610306",
+    "evidence_lines": [
+      49,
+      57
+    ]
+  },
+  {
+    "pr": 2078,
+    "head_sha": "bf74b09de9e8aab581c5278e959595b8ab17854f",
+    "path": "analysis/h91-stripped-centered-cofactor-root-and-multiplier-veto/README.md",
+    "blob_oid": "860f9560a36d464f8e3dca0e4279c5e12f0ec8e4",
+    "sha256": "ee80640368fceb764e1f999f5cfaa01e7523b51faf9a8f7791607b6cc9231c17",
+    "evidence_lines": [
+      53
+    ]
+  },
+  {
+    "pr": 2082,
+    "head_sha": "8453b1a8628192469571c00fc81a019cee24efb7",
+    "path": "analysis/h91-complementary-norm-inert-divisor-veto/README.md",
+    "blob_oid": "39f23f32d907d5e41afb4bad8ae6ac03a290b48a",
+    "sha256": "51362ea29b5361a7ba151b12f0b1a9140cdc135acc809164d3f38a97a63f88ad",
+    "evidence_lines": [
+      61
+    ]
+  },
+  {
+    "pr": 2087,
+    "head_sha": "3559721b48d45cc15be4dd66556ded05fb052cd0",
+    "path": "analysis/native-full-boolean-covariance-floor-exact-conditional-projection/README.md",
+    "blob_oid": "204049753d4885c590287016e891673f13419ff3",
+    "sha256": "fed32776ffc1944045f4e42a12443542ad9cfbe92aad0dad1385b0430b48d0b1",
+    "evidence_lines": [
+      56
+    ]
+  },
+  {
+    "pr": 2137,
+    "head_sha": "0d7b500bc26b6bd5dc51d258a8d1aa6817b26ba3",
+    "path": "analysis/h91-original-two-prime-progression-covers/fixed_divisor.md",
+    "blob_oid": "4bf5cf6f6c76323612f5f8dba674bdcf6315b3d8",
+    "sha256": "7a8f72b48d6092a2f3c3d9f85029d03678e963b029d247fade9f81542c14ee96",
+    "evidence_lines": [
+      16
+    ]
+  },
+  {
+    "pr": 2137,
+    "head_sha": "0d7b500bc26b6bd5dc51d258a8d1aa6817b26ba3",
+    "path": "analysis/h91-original-two-prime-progression-covers/two_platform.md",
+    "blob_oid": "ef86857a0b59900584a1a6e67b9cfde9c4111b98",
+    "sha256": "5b439d60c3a99640ea1dbf2a5573d79e8fdfde0cf7009fc305941c83eb629260",
+    "evidence_lines": [
+      14
+    ]
+  },
+  {
+    "pr": 2173,
+    "head_sha": "2f732c8c3af8bee10669599954a763a04a1de59d",
+    "path": "analysis/n1-s75-native-clock-conditioned-projections/README.md",
+    "blob_oid": "5384f3e8bcba2f3d108f8d0aac96988a1c1fc859",
+    "sha256": "3b7695c5934c50bdf0433e8dd7fac235eb278075d12b4d9124e31dd2d3512cbe",
+    "evidence_lines": [
+      59,
+      109
+    ]
+  },
+  {
+    "pr": 2185,
+    "head_sha": "19ecea6ed4889adaa445ea0673fd0c3b9ccd9f6b",
+    "path": "analysis/n3-proof-carrying-signed-ratio-verifier/README.md",
+    "blob_oid": "369231ece72355b0f100b0eefd35ae6d364ec8b9",
+    "sha256": "9f25df87e13928b6d91259eefdf1fde09b0898d5c2df35f33bd11e655236c045",
+    "evidence_lines": [
+      122
+    ]
+  },
+  {
+    "pr": 2191,
+    "head_sha": "591bcb4bf0dfac08155fc1699c83f5404c243075",
+    "path": "analysis/n3-known-multiplier-four-prime-address-sieve/README.md",
+    "blob_oid": "eeacbd48bd3e725601117d17bf1de998d6204953",
+    "sha256": "512feedd74a0156350bc21539b3adf604c165d38a516ca1748835f41e5ccfffb",
+    "evidence_lines": [
+      41
+    ]
+  },
+  {
+    "pr": 2212,
+    "head_sha": "36611e31fc0a300ec8af5f792f2a2d633b142b1f",
+    "path": "analysis/literal-rank7-signed-descent-all-sectors/LARGER_CAP.md",
+    "blob_oid": "fa15830636c01fa7c5ade1c458acfe88d8a7d61f",
+    "sha256": "6397b8997b1f1bcca4404d4b274224cee5578316ef55019422544ac14f934171",
+    "evidence_lines": [
+      3
+    ]
+  },
+  {
+    "pr": 2227,
+    "head_sha": "988af538a68bff5c46fb308cc74f4db44a0d1b94",
+    "path": "analysis/exact-rank-runs-across-divisor-head-signatures/README.md",
+    "blob_oid": "e59e16febde235d30a7f8fc0c37ba6d2e0e7f7ce",
+    "sha256": "dea628f746c7c248c6fa623a9cffd9d918549fae71dc9fcc052e2fe6b849c970",
+    "evidence_lines": [
+      67,
+      78,
+      81
+    ]
+  },
+  {
+    "pr": 2275,
+    "head_sha": "0402740eeb117251d37224532cb53dba191524bb",
+    "path": "analysis/web4-o3-literal-c-quaternion-gaussian-gates/A303656_O3_round4_report.md",
+    "blob_oid": "ddf985086b75d08c6c5e4cc886aafd24fe00f4d1",
+    "sha256": "ba2aeaa82425e1164bcd2400423d50ffc3c9eb9cbbec7f181b299f74c5a447e5",
+    "evidence_lines": [
+      32,
+      71,
+      121
+    ]
+  },
+  {
+    "pr": 2282,
+    "head_sha": "b373e90f46245e522a50d16955f1ae6e82d16c9a",
+    "path": "analysis/web4-o6-original-d13-plus-phase-obstructions/O6_D13_report.md",
+    "blob_oid": "a77e87a362dec6aee06f083ae77ce9ce66b105db",
+    "sha256": "b67d541bed42a9d414a68bbac6907dd24a451edebb2224e3a137aef95c869396",
+    "evidence_lines": [
+      90,
+      92
+    ]
+  },
+  {
+    "pr": 2283,
+    "head_sha": "8310f7120f25ad692a3c5f3cf4ef4314e45ec67b",
+    "path": "analysis/web4-o5-h91-ideal-elimination-depth-capacity/O5_H91_report_zh.md",
+    "blob_oid": "74d6821ec2a3770ca3d1fadf7edec16e68661943",
+    "sha256": "cc383e1ae2cd678907081c71c822bc28663ca1b5498591b8248c1169dac55fdc",
+    "evidence_lines": [
+      9
+    ]
+  },
+  {
+    "pr": 2285,
+    "head_sha": "8cca02420d64ac975a1d942ff9877f9f6a47f9c4",
+    "path": "analysis/web4-o2-h91-independent-pell-obstructions/fisher4462_proof.md",
+    "blob_oid": "b3a172c49c3c22483a166d1aab58c16c25611073",
+    "sha256": "30c9e0a787b4a52f379833e2cfc36f5143968889a7896d9084bbaf3575335203",
+    "evidence_lines": [
+      267
+    ]
+  },
+  {
+    "pr": 2303,
+    "head_sha": "47303b22b6c44821727e479ee5fbe1982f7f6524",
+    "path": "analysis/r5-o4-centered-split-prime-insertion/README.md",
+    "blob_oid": "11fa11590ffeb32db1af6037aac9b97ab01b931e",
+    "sha256": "03bb1f9f838c41f46d68e882fb8635ad54dd3662e5692a92f3641b756c7e1737",
+    "evidence_lines": [
+      103
+    ]
+  },
+  {
+    "pr": 2308,
+    "head_sha": "709c61f6f81878af9fa646b9c94c900c1027a2bc",
+    "path": "analysis/r5-o4-sharp-common-cover-diagonal/README.md",
+    "blob_oid": "ac20f72fc993e9ba36c307ae6ca2778f84842e9c",
+    "sha256": "4318a3c82dbc76dd8dda355407ccc975ab8c49dc0efa253a4da9c23006f1a17b",
+    "evidence_lines": [
+      61,
+      64
+    ]
+  },
+  {
+    "pr": 2331,
+    "head_sha": "e37f2624878d06e5f797431a24bd0d4d307bf843",
+    "path": "analysis/r5-s67-small-joint-order-stepanov/README.md",
+    "blob_oid": "346b69f04917a810e75d87f02ce8fffe87fc4eb1",
+    "sha256": "fd7f6d21a3cac9e94fbedee35784f256bc634c3b71239fcbbb89fdbd0c37dccc",
+    "evidence_lines": [
+      105
+    ]
+  },
+  {
+    "pr": 2389,
+    "head_sha": "fad437fd0b94095b02cb0108ccb96f82f627edbb",
+    "path": "analysis/r6_d13_lean_joint_ratio_height_marker_veto/JOINT.md",
+    "blob_oid": "471051d1b03ca8c3e279abaa315bd6c80b5fe58c",
+    "sha256": "e93646b62a893d5a40aff8c6e0bbeb8d956b8a15634a2c9cf87819690720a2c4",
+    "evidence_lines": [
+      3,
+      5
+    ]
+  },
+  {
+    "pr": 2466,
+    "head_sha": "307bbd701387496aa770bca16444048a66396230",
+    "path": "analysis/h91-marked-degree11-q11-lift-q7-obstruction/README.md",
+    "blob_oid": "77c93c4ba317f87c1415f10bff1b98ed29631c8b",
+    "sha256": "cd55945484afce3e9c7be1bef49253c915dcd39cf803282a14e61bea7e278465",
+    "evidence_lines": [
+      72
+    ]
+  },
+  {
+    "pr": 2474,
+    "head_sha": "0cc54cdb7312a7c9ff23b0b9f94bba8b72f9ea0e",
+    "path": "analysis/d13-signed-square-join-factor29/PROOF.md",
+    "blob_oid": "01a5fb671d8a5c9f937d04e8b24c6b769c9c066c",
+    "sha256": "59246a786a5e0bb1c1b0ab2340342baa3fb400b37995c037f01911ef07fb103d",
+    "evidence_lines": [
+      42,
+      65
+    ]
+  },
+  {
+    "pr": 2477,
+    "head_sha": "5cc164b05508ce528e9723491555baa701a339e2",
+    "path": "analysis/d13-phase-selector-three-prime-staging/PROOF.md",
+    "blob_oid": "c613e0f8f9afc4d54d5dae417204b4e6ea8d53f0",
+    "sha256": "3f7eeda6ebaaef91de4f625e2c616c659286a4e1cca4b7c0854ead326c1ab02c",
+    "evidence_lines": [
+      45,
+      47
+    ]
+  },
+  {
+    "pr": 2479,
+    "head_sha": "201bc274370f8e170f714b2a7bf677d70c39fce4",
+    "path": "analysis/h91-cubic-coordinate-genus-obstruction/README.md",
+    "blob_oid": "22d4fa350c43c94cbe7bd1693fc947e42160fbee",
+    "sha256": "d88dc19d51d35ae83b11f174cd25b5554d8839f4bb268fe607a1948daa507cb9",
+    "evidence_lines": [
+      88
+    ]
+  },
+  {
+    "pr": 2482,
+    "head_sha": "061d6fa9b7daa7d2c044ad7f30ebdeddadfd8775",
+    "path": "analysis/h91-cubic-quartic-genus-five-exclusion/README.md",
+    "blob_oid": "acd8bf429ae3ca4fabb927ad8ce162015576e947",
+    "sha256": "c63a7ede16cbeac7f8119ca33245101d47c297e2a59e51fa683534d214278ef3",
+    "evidence_lines": [
+      108
+    ]
+  },
+  {
+    "pr": 2484,
+    "head_sha": "19f037ed6abe79c5e6474651e8647e4ce1ec3558",
+    "path": "analysis/h91-exact-modular-content-rank16/README.md",
+    "blob_oid": "e1b237176fa9fafee825831b6921059692ffc4cb",
+    "sha256": "69515580c797f25f109da4eb1291da7974cc7e5d1a18fa55b5e452f1481c91c1",
+    "evidence_lines": [
+      68,
+      83
+    ]
+  },
+  {
+    "pr": 2489,
+    "head_sha": "b3e103e501cbd9cc1f19b52404ffbacfab5e2bc7",
+    "path": "analysis/d13-fixed-u-plus-balance-endpoint/PROOF.md",
+    "blob_oid": "f922601f9c9df3e8d98d9c62823c97ac8b36f0a0",
+    "sha256": "b7ab5d9988e9f703c77ce2a3d3ebc7b92a5c97112eaa26e544a786258080aeba",
+    "evidence_lines": [
+      33
+    ]
+  },
+  {
+    "pr": 2493,
+    "head_sha": "07f67bece5b210a1037cfe9c819110499e17f87b",
+    "path": "analysis/d13-fixed-u-minus-balance-strip/PROOF.md",
+    "blob_oid": "c5b16b88447366aa43fbe35f75cdfed8005f1809",
+    "sha256": "f2d79373d41321eca3b8cc4dee02615875870629e79f7de6b90592a696c3c3d2",
+    "evidence_lines": [
+      66
+    ]
+  },
+  {
+    "pr": 2495,
+    "head_sha": "d205833a3e85f1479471b054800c29d6373c04ef",
+    "path": "analysis/q4-d65-auxiliary-fourier/annex/BOUNDS.md",
+    "blob_oid": "8eed0d361797ea14f04ea438496bffc4491b8018",
+    "sha256": "4e819e4d44f917e2a2473c384e560c77777f89e1cf0ee7b8799c5bd64899d7ad",
+    "evidence_lines": [
+      16,
+      25
+    ]
+  },
+  {
+    "pr": 2496,
+    "head_sha": "5e299780620c744af1fdc9013562a4e40df5369a",
+    "path": "analysis/d13-fixed-u-double-circle-middle/PROOF.md",
+    "blob_oid": "79ddce001136dfbe174a26adbc469291f715b20a",
+    "sha256": "434d062497dbe313e23fb537e36135bcafcc65810b223068c37dc5439d3e83af",
+    "evidence_lines": [
+      82,
+      88
+    ]
+  },
+  {
+    "pr": 2499,
+    "head_sha": "1740be5f81c5ea919a38d8b7611e7f93dc769c1f",
+    "path": "analysis/d13-fixed-u-linked-slopes/PROOF.md",
+    "blob_oid": "6cf9febca8982fd351d3178de6d3a8dc7176f38d",
+    "sha256": "c5006a785ab93b41e3655b7dd9656f06c1e9864bc3e0bdeee9e7072c81c07e18",
+    "evidence_lines": [
+      50,
+      79
+    ]
+  },
+  {
+    "pr": 2500,
+    "head_sha": "bde6eb07ce02bb04887647ca30bbb76cc839d699",
+    "path": "analysis/q4-d65-zero-mode/zero-mode/SEALED.md",
+    "blob_oid": "3b3793b16531f611c36784f8d7ef7494cc2ec031",
+    "sha256": "f68e6b72607bfbc2236c4b72dad81e74435fb2a18a252cdd282bef71875d9e85",
+    "evidence_lines": [
+      10,
+      19
+    ]
+  },
+  {
+    "pr": 2501,
+    "head_sha": "7e1b72ddaadb5a64f06d3d8aca61e39e89136757",
+    "path": "analysis/d13-fixed-u-nonunit-stock/PROOF.md",
+    "blob_oid": "09bc09897b62b572d1aaf7b3b504284e4d3ddfae",
+    "sha256": "5ffa0af9a4dcdcfc742c325b4337bc07a35b1cdfffa396e5359dfb8822c78881",
+    "evidence_lines": [
+      113,
+      122
+    ]
+  },
+  {
+    "pr": 2503,
+    "head_sha": "945a163158e489fcd1229d18f54ef221d6c855ac",
+    "path": "analysis/d13-fixed-u-low-depth-blocks/PROOF.md",
+    "blob_oid": "7f8931dc020b1252e36fbe0c0422ee8d3a4cb748",
+    "sha256": "c1f348e36d4c25cc092803e5010b4851fee7fd46d7098f014d8cd6788218d8a2",
+    "evidence_lines": [
+      29,
+      83
+    ]
+  },
+  {
+    "pr": 2506,
+    "head_sha": "0ccb828540eb1e85cedc6cf26369148d2f00d094",
+    "path": "analysis/d13-fixed-u-joint-determinant/PROOF.md",
+    "blob_oid": "afddde114fb80cd9f1a94cfc5761969b9aef1826",
+    "sha256": "b25ec172f5a4858cffc5707a420b88931de586cc44a6ff87b52fde6ad7065a86",
+    "evidence_lines": [
+      136,
+      149
+    ]
+  },
+  {
+    "pr": 2511,
+    "head_sha": "7544befb79f8f4c97488541fe8d2d77f41e7905f",
+    "path": "analysis/d13-fixed-u-phase3-determinant/PROOF.md",
+    "blob_oid": "8fff08f8d00e496a1d3d34f301d7636bec664978",
+    "sha256": "68ad985235a1f938473b1a181b1a7d0ac10e9444ef2bcdc89ae6e658c783b90c",
+    "evidence_lines": [
+      132,
+      150
+    ]
+  },
+  {
+    "pr": 2513,
+    "head_sha": "2a320f2b034cd5f30667d7f7943558bd0e5ff5eb",
+    "path": "analysis/d13-fixed-u-interior-splices/PROOF.md",
+    "blob_oid": "1007374f30cebb0c58dd2846c0868682b798a2f0",
+    "sha256": "530a21c3993443b52987e7e876cadf4f20c91cd953dc0f7fde087d0853d7b286",
+    "evidence_lines": [
+      103,
+      126
+    ]
+  },
+  {
+    "pr": 2517,
+    "head_sha": "6f795b6412e3be63c93c9f4d820c5c4f58e561f1",
+    "path": "analysis/d13-fixed-u-interior-wheel-arcs/PROOF.md",
+    "blob_oid": "17b7bf13f4bdbaf07fec024c699eb76af1944f4f",
+    "sha256": "6f0ebaa6935d85639ea3309049886fa3a42f6f9dbc4e20daa4167e66770a89eb",
+    "evidence_lines": [
+      116,
+      136
+    ]
+  },
+  {
+    "pr": 2518,
+    "head_sha": "547768fb3356c58cc5a501cda27ab31e6f5e8b53",
+    "path": "analysis/d13-fixed-u-quotient-band/PROOF.md",
+    "blob_oid": "c3572f029d1d91e967a65c851693396ceaeea19b",
+    "sha256": "2f8a6afe9a18e3cfc52cd73bf40c397ba148f65e7be8e86a29f79e684574681d",
+    "evidence_lines": [
+      98
+    ]
+  },
+  {
+    "pr": 2521,
+    "head_sha": "f66263a4b7ee8ac8e23f636e8d57935fe1df19e4",
+    "path": "analysis/d13-high-quotient-lattice-divisor/PROOF.md",
+    "blob_oid": "1f717b5e10d9f77b8950fe1d9e5967c9cd4697a7",
+    "sha256": "35faa01eb905b229e88055cccf7cb5052d6a62307ad6e47edd1575b06da49986",
+    "evidence_lines": [
+      39
+    ]
+  },
+  {
+    "pr": 2524,
+    "head_sha": "0af85b722b1eac34c04fef5a048cc684b9787caf",
+    "path": "analysis/d13-high-quotient-lattice-annulus/PROOF.md",
+    "blob_oid": "849c7f8b85af4d92e5a499044033061288f487b3",
+    "sha256": "8b9b2634ba53ff7c8b97e983a515d4984b8a947f447d7311da3eb9738d8bf3a0",
+    "evidence_lines": [
+      15
+    ]
+  },
+  {
+    "pr": 2527,
+    "head_sha": "ac606a9cb6eb40448b0bdc312c65a8e908291bdd",
+    "path": "analysis/d13-full-bridge-deep-phase/PROOF.md",
+    "blob_oid": "9080e24cabb211a953b3a49d046acc11ab7643c2",
+    "sha256": "c1cb417f39b575b4c49ab6133d32fba46a35e57ab30ac31c34964f4c72a2bc36",
+    "evidence_lines": [
+      10
+    ]
+  },
+  {
+    "pr": 2532,
+    "head_sha": "be7c103c537715266c8b89f3a8534f18f49f7c6c",
+    "path": "analysis/d13-shallow-exact-divisor-support/PROOF.md",
+    "blob_oid": "e9f0257387f4e07d7d31a9e64cd906ae8c03cea6",
+    "sha256": "8c1a6ae3e546dc42b1db1a729e9e48a5953869ee7b98ea8b9a54d4a89b05ffb5",
+    "evidence_lines": [
+      17
+    ]
+  },
+  {
+    "pr": 2537,
+    "head_sha": "78d8be9484ffe0356a009d251a7aef6377ae15f9",
+    "path": "analysis/d13-shallow-top-complement/PROOF.md",
+    "blob_oid": "2a989d838db65126b8a993c85b2ebe24c2ae8dd9",
+    "sha256": "e3d4269563ba8bc9530780d347db4d50360ef352b3b275c3a75ebdfe4ae629d8",
+    "evidence_lines": [
+      100
+    ]
+  },
+  {
+    "pr": 2544,
+    "head_sha": "4f3862b71e3b85a3b34a63da11623f4a19aca651",
+    "path": "analysis/d13-common-order-whole-block-face/PROOF.md",
+    "blob_oid": "322caf9dce9ee4755d353c5fe909edd1a8c44b47",
+    "sha256": "239a1515df10f77649d8af4c5900fa768844032d6af0f54dc931dccfed9d1e3a",
+    "evidence_lines": [
+      121
+    ]
+  },
+  {
+    "pr": 2564,
+    "head_sha": "86c81807287d733f8674ce4cd77e1a486846dd1a",
+    "path": "analysis/d13-fixed-u-signed-height-phase/PROOF.md",
+    "blob_oid": "064f10b6450a9b624f7ed9a660c941a0b01bc0fe",
+    "sha256": "c91432fd2683d7f38da02d0f95465c00b450bec10d63bdfdc7d935568361d9fc",
+    "evidence_lines": [
+      76
+    ]
+  },
+  {
+    "pr": 2567,
+    "head_sha": "d00a1fb79f7d0bb7ae54371a1f65ab591a485a3d",
+    "path": "analysis/q4-native-inner-low-tag-core/LOW-TAG-CORE.md",
+    "blob_oid": "77a9a2d3a279e99ded2269da3e40d088e7fa81a6",
+    "sha256": "905334719b253c86649d44806c67b39ba47dc86d2919900ec2c03ad6fc56923d",
+    "evidence_lines": [
+      40,
+      62
+    ]
+  },
+  {
+    "pr": 2570,
+    "head_sha": "5b7d61de2bcf9d46fd38b2e1411ac6100b148f89",
+    "path": "analysis/q4-native-hard-smooth-inner-tag/HARD-SMOOTH.md",
+    "blob_oid": "048a10d45b2c3677bcce532a8d536cf88716897c",
+    "sha256": "39c25000b3052601f75fe6e764695722bef8ad648116599b64fce7eef6b88df3",
+    "evidence_lines": [
+      44,
+      45,
+      58
+    ]
+  },
+  {
+    "pr": 2572,
+    "head_sha": "a5e42aaea543c3f60ce631fd156bfad92eccd244",
+    "path": "analysis/d13-native-inverse-square-axis/PROOF.md",
+    "blob_oid": "be2673ff38c924c85cc8a3a3cb8beb417e87ce25",
+    "sha256": "105ad680484371d6fbf7466c623bf20128692a34ae3bdaa546026bcf99efe73e",
+    "evidence_lines": [
+      53
+    ]
+  },
+  {
+    "pr": 2574,
+    "head_sha": "6a49c8f6844dfe87e9557bde314d8bc323d8d71c",
+    "path": "analysis/q4-native-hard-hard-low-tag/HARD-HARD.md",
+    "blob_oid": "21898df9cacf6ead8354e87e0d912cb4896b69e7",
+    "sha256": "b8ff5425f8117c0603936ca4a6abda86b59d7a2cff6f10cc7cf6752f86209b3d",
+    "evidence_lines": [
+      42
+    ]
+  },
+  {
+    "pr": 2581,
+    "head_sha": "99a5da6d27999fb7886f895441847879ceb729f3",
+    "path": "analysis/q4-balanced-alias-native-period/BALANCED-DIAGONAL.md",
+    "blob_oid": "7395c8e3db5d3532e82704d70f56aa0e7e9ca0e8",
+    "sha256": "fe7eca9b2c9b65dae1d87bb13561e505f18d15e915635eee5eded0fc77ee64de",
+    "evidence_lines": [
+      43,
+      47
+    ]
+  },
+  {
+    "pr": 2587,
+    "head_sha": "e28996fe4e62886592c204026285a97eb5a1bcfa",
+    "path": "analysis/q4-balanced-coprime-incomplete-completion/COPRIME-COMPLETION.md",
+    "blob_oid": "df5adb47c4d827b423689d504a71e81a1f0d695d",
+    "sha256": "5c1c18e5c619cba6dc6b9238acd6fb38fe8ca2c54fb911d7a33dfa532015db40",
+    "evidence_lines": [
+      42
+    ]
+  },
+  {
+    "pr": 2592,
+    "head_sha": "42df9a957da6d3a9913bb4cf21006e517bca9e98",
+    "path": "analysis/q4-shared-translated-alias-completion/SHARED-COMPLETION.md",
+    "blob_oid": "986216282285b01cc7be7dd63db47aed8dca8b35",
+    "sha256": "d0f80545a7cbd1791e23bf83c718d782fbec8f3cc2e8a9ef69cffca1353dc380",
+    "evidence_lines": [
+      7,
+      13
+    ]
+  },
+  {
+    "pr": 2594,
+    "head_sha": "4e5a99771d7a782c6bed7683ef6dba7b910a1f7d",
+    "path": "analysis/d13-fixed-u-p2p3-allocation-closure/PROOF.md",
+    "blob_oid": "9efa6b7ffcc7e534e695d5448e40f50d5c20ff17",
+    "sha256": "768c31696f6c512f303c7f99d28940ab20292a3847cf79e29800be14d0286101",
+    "evidence_lines": [
+      20
+    ]
+  },
+  {
+    "pr": 2595,
+    "head_sha": "5454626ca0065f9c59015a96b505c71e69382eda",
+    "path": "analysis/q4-native-natural-width-endpoint-obstruction/NATURAL-TAG.md",
+    "blob_oid": "878dacdb6a8f9e6a38f3f1ee0f9e771d5e8a2575",
+    "sha256": "bea5172ed82a1947c4211b68e2875f4fa02f70be0ad263c3828999d9a5c69e5f",
+    "evidence_lines": [
+      69
+    ]
+  },
+  {
+    "pr": 2603,
+    "head_sha": "ffe31fbb63b6efd17e28bdb0dd3e5bb2530afc37",
+    "path": "analysis/q4-native-localized-unsigned-moment-obstruction/LOCAL-TRACE.md",
+    "blob_oid": "1a91c33b23497eb7dbeabf884b609870191905e0",
+    "sha256": "52aef8d5e7210ca9e2e32fc5467ca9940ad2c124103e65c8675f147ca09ac218",
+    "evidence_lines": [
+      86,
+      90
+    ]
+  },
+  {
+    "pr": 2612,
+    "head_sha": "825afd3ff6a694d90c60331a2d0895161dcc7d59",
+    "path": "analysis/d13-fixed-u-complete-j47/PROOF.md",
+    "blob_oid": "80eca2f318431ca79cce685abfc882a97522d0ed",
+    "sha256": "6dbbfc6c58409f4562af1b338be380118d949ab66baa3d91c37ed440779e864a",
+    "evidence_lines": [
+      3
+    ]
+  },
+  {
+    "pr": 2615,
+    "head_sha": "55c2109243887daeda78f9076d58390623bb9e0c",
+    "path": "analysis/q4-native-signed-dual-kernel/SIGNED-DUAL.md",
+    "blob_oid": "3e047918dbb0a75c496ce88414efe38ed1c382d6",
+    "sha256": "cc9399f293c7cc0f1ec43ea0ffca9dd0d9098122e0cb4bd91ed0bfa82c544a37",
+    "evidence_lines": [
+      5,
+      65
+    ]
+  },
+  {
+    "pr": 2618,
+    "head_sha": "91b67beb4b20bfab8264fada203788ad5fd229ae",
+    "path": "analysis/q4-native-signed-resonant-cell/RESONANT-CELL.md",
+    "blob_oid": "98981f2e98205328253030c4bf4da81cae091b8c",
+    "sha256": "095edaaadf5571dedf915bfb430dda95722afc7d3ecca76ac406983b46b3a47d",
+    "evidence_lines": [
+      7,
+      77,
+      79
+    ]
+  },
+  {
+    "pr": 2629,
+    "head_sha": "065b053910da1768e4b90dd41c01d6be0f16d8e0",
+    "path": "analysis/q4-order-zero-boundary-noncancellation/ORDER-ZERO.md",
+    "blob_oid": "dcc17f6a6564813b6145eb402c1c1407b90fd4d4",
+    "sha256": "5ad72585cc804857a749a416ee08e59f797c18a4db0969a334c600462c1da258",
+    "evidence_lines": [
+      5,
+      7
+    ]
+  },
+  {
+    "pr": 2633,
+    "head_sha": "d20c874d0ff51a23ba8d16e10b05dcbed198045b",
+    "path": "analysis/d13-fixed-u-qp2-stride-saturation/PROOF.md",
+    "blob_oid": "ee5e267fd80a6cd3f7daf1de9c192300a9515e7a",
+    "sha256": "caeb2785277dd7d09fa2f83a31fdb2b6f8115ea8feadea84812e022088df57c4",
+    "evidence_lines": [
+      117
+    ]
+  },
+  {
+    "pr": 2635,
+    "head_sha": "34ea08ae7b52d6a59bcfbb0900fffca5cebb4edb",
+    "path": "analysis/d13-fixed-u-qp2-periodic-mask-product/PROOF.md",
+    "blob_oid": "81d4d3e44c95b12d7100e6f17f17f31a5d9b4d84",
+    "sha256": "5cc8ede7f1fa6ff8438db6fc359b5b6f5d2525d18a1705279e74c3c510aaaad2",
+    "evidence_lines": [
+      77
+    ]
+  },
+  {
+    "pr": 2636,
+    "head_sha": "bb7068b14c46f11d97ffd2b0e6f179188c0273a0",
+    "path": "analysis/q4-signed-nearby-alias-transport/TRANSPORT.md",
+    "blob_oid": "3937d63d554b17423e24534750d5176905e31272",
+    "sha256": "2e0f9d082c689dec91183d7fb317bfaebd320f174d8e381ed35ed0b2d58ed837",
+    "evidence_lines": [
+      5,
+      72
+    ]
+  },
+  {
+    "pr": 2643,
+    "head_sha": "532f6c5d21e37d35855036e225a6e2633eede55f",
+    "path": "analysis/q4-native-two-alias-zero-mode/TRACE-CORRELATION.md",
+    "blob_oid": "1ed920d124643e97d0bec0f7de1fd9e52a703b69",
+    "sha256": "d4530b5c638cd5b32b1852510d357928a4038d55c8ebe8f2f18f9ec57d4303b4",
+    "evidence_lines": [
+      5
+    ]
+  },
+  {
+    "pr": 2647,
+    "head_sha": "797ad680a87079b4e990dc626afd9b59d29b52ab",
+    "path": "analysis/d13-fixed-u-qp2-shared-block30/PROOF.md",
+    "blob_oid": "4650fa2548278723b4ca3188442033cc8b561d07",
+    "sha256": "dea9c59c4f7fc7a3271d2a1753a2948cba13e7de9bd4223c26c55ecd74fe9e1e",
+    "evidence_lines": [
+      33
+    ]
+  },
+  {
+    "pr": 2650,
+    "head_sha": "2dc67b4de5370ba285fb5c60b379d58e5a45b0a0",
+    "path": "analysis/q4-nonzero-hard-mask-range/NONZERO-MASK.md",
+    "blob_oid": "f0c14e53f9b71ba1105cd7ac2cf60f5b973c784d",
+    "sha256": "81dfd9e6ae1071361b8a167b7953c208a9da737a3e92be233ae7a5f5f0d4e666",
+    "evidence_lines": [
+      7,
+      9
+    ]
+  },
+  {
+    "pr": 2652,
+    "head_sha": "94164f55fc43bdd71e0aa98fba5c7d0a78ae23b8",
+    "path": "analysis/q4-native-high-mask-stripe/HIGH-MASK.md",
+    "blob_oid": "1acd05efff28d2de1bad2ea9eb6364db86a7b0bc",
+    "sha256": "2e3aa7b12aa4c1f4b9cc2a48d5eeb3b3a97725614871d43277f7eb0bd466fd0f",
+    "evidence_lines": [
+      7,
+      64
+    ]
+  },
+  {
+    "pr": 2658,
+    "head_sha": "9010a66cb5956d2286cd872dc76d79b64fa88b98",
+    "path": "analysis/q1-denominator-pair-window-158m/DENOMINATOR_PAIRS.md",
+    "blob_oid": "edb5b937c8a54aa867f6596f46dd28c670e8c2d3",
+    "sha256": "5024937445beb1d186415fee9a396bdf0c219234d898308592a1810d893e24a6",
+    "evidence_lines": [
+      1,
+      5
+    ]
+  },
+  {
+    "pr": 2662,
+    "head_sha": "cecf38fc0430be7e1cc4ed102cadb0932d1489a4",
+    "path": "analysis/q4-dual-stripe-increment/DUAL-STRIPE.md",
+    "blob_oid": "1b6e7a63c5d80c6b06c0b9049cf26fd3b2815854",
+    "sha256": "6dddb260164849dedbdd1ce184ededb8393e32e9f9ca01f677293efa739829f2",
+    "evidence_lines": [
+      87
+    ]
+  },
+  {
+    "pr": 2664,
+    "head_sha": "e0a5681e04816f913dc3b4d0830bcee3dbdee4c3",
+    "path": "analysis/q1-first-cycle-window-125m/FIRST_CYCLE.md",
+    "blob_oid": "08d2afc73aba3d023bb5d4c542794a05db99c97c",
+    "sha256": "4846911cac40ca79aeed6bde7d2da6d2415eb9775b2ec33f886e805196a8915c",
+    "evidence_lines": [
+      1,
+      5
+    ]
+  },
+  {
+    "pr": 2669,
+    "head_sha": "16d73dcd852df4c1f3e426282439e6ebf032f69c",
+    "path": "analysis/d13-fixed-u-289-block-31/PROOF.md",
+    "blob_oid": "10cfcc3d7c75ef877bf9c50207cf7162035bd05e",
+    "sha256": "ff56f763f7bae66fa2a58588b45b11e6fd309cc9c97caa89e68cb9b37975b94c",
+    "evidence_lines": [
+      91
+    ]
+  },
+  {
+    "pr": 2672,
+    "head_sha": "1ec18f91187a5dcb67614612e64a34e0ce55e50a",
+    "path": "analysis/q1-weighted-heat-ap-window-98m/HEAT_AP.md",
+    "blob_oid": "1a018a3a19dd474d4d3554e1037e8b7f0d9f9329",
+    "sha256": "392755354b3dd2a20d8a8f960d89748e216810ff0e75108ee7ecb169771fcf70",
+    "evidence_lines": [
+      6
+    ]
+  },
+  {
+    "pr": 2676,
+    "head_sha": "577032f38c4c11a93346d8f1514890f5564d2a72",
+    "path": "analysis/q1-residue-progression-window-79m/PROGRESSION.md",
+    "blob_oid": "99fd9744b983e68e66e5dd4e8f9050b1ac2caa2b",
+    "sha256": "35b829d5454645d4ceb02979bc46e7f60a3cdb8e2a5e67aaf9f88760e10f9270",
+    "evidence_lines": [
+      5
+    ]
+  },
+  {
+    "pr": 2685,
+    "head_sha": "6d340eb41fcb9b970efa89df73203bbc35acbc58",
+    "path": "analysis/d13-fixed-u-17-block-31-close-low-qp2/PROOF.md",
+    "blob_oid": "f4a0469cd628875c89e2936045f81ec8ea2203bc",
+    "sha256": "a1a721145356fbc872adf6300beb644406788ee56227f06d08f0e11f1f6e69b3",
+    "evidence_lines": [
+      80,
+      83
+    ]
+  },
+  {
+    "pr": 2690,
+    "head_sha": "861f2a00b58cdc32c7c99a04b51c533883082562",
+    "path": "analysis/q1-native-rank-prefix-reprice-at-79m/PROOF.md",
+    "blob_oid": "2deba314f4f6362bddf2ca10ae3fb810d46b580c",
+    "sha256": "a01a07e9667e5422b5e093dda6cdc4106a78ac6d330dfe430cb7f3fe0b7b4025",
+    "evidence_lines": [
+      5
+    ]
+  },
+  {
+    "pr": 2691,
+    "head_sha": "34e9a45740dab59c18303239e30d568f2b555aa5",
+    "path": "analysis/d13-true-qp3-f20-fixed-u-closure/PROOF.md",
+    "blob_oid": "65a178214d7d82ed3f869f4ec462fe3d81eb9948",
+    "sha256": "8ca94433b5a76ab6d14947eb5ba8a96b6360708603a55c330e2503af73b6d054",
+    "evidence_lines": [
+      128
+    ]
+  },
+  {
+    "pr": 2696,
+    "head_sha": "b59d336bcc44e57c75d73ae2d2011b4add8238d6",
+    "path": "analysis/q4-two-atom-average-increment/TWO-ATOMS.md",
+    "blob_oid": "642717602a6f8a93c358db9d3c8e106c8d251ca0",
+    "sha256": "491fa1da45ea966244e15583fc4b597b5e05ac6130bd708f32d0d6cdf9e44a6a",
+    "evidence_lines": [
+      50
+    ]
+  },
+  {
+    "pr": 2700,
+    "head_sha": "67392b03c35e91d5f3cbad8f2707ef8eadd3134c",
+    "path": "analysis/d13-qp3-three-prime-height-interval-subfamilies/PROOF.md",
+    "blob_oid": "dc03f64f33a30aab1963654ad9f76d098849b927",
+    "sha256": "cb0e6cfc04faec98b2c6996b9e98e0b3e0cf1f28b59be76cdb054f144c9324f1",
+    "evidence_lines": [
+      109
+    ]
+  },
+  {
+    "pr": 2703,
+    "head_sha": "4e1a16ae25b44f5b731f720b29b94e7948d50d0b",
+    "path": "analysis/q4-joint-frequency-boundary-increment/JOINT-FREQUENCY-BOUNDARY.md",
+    "blob_oid": "da79d57dac9bf669259b4c2a9d7974cb96c732a9",
+    "sha256": "dd9f207a19529f2c8c048b215fdfaa639bacbe0ecefac6d7e119863e8bbfb03d",
+    "evidence_lines": [
+      50
+    ]
+  },
+  {
+    "pr": 2704,
+    "head_sha": "9742e40495cdebf8fd8c3569e4ed6daa804570b5",
+    "path": "analysis/q1-conditional-mod8-bulk-at-79m/PROOF.md",
+    "blob_oid": "bb4a9ad9aac65eb7c3fb76f5e3ba0198d8210629",
+    "sha256": "2862ca29044ccc23319129e2347aef72d7016fba116b7442a28677e25d08e5a6",
+    "evidence_lines": [
+      5,
+      12
+    ]
+  },
+  {
+    "pr": 2712,
+    "head_sha": "c85caa605f9bb788eb0d21aeea77af0c486ae73b",
+    "path": "analysis/q4-growing-private-conductor-boundary/GROWING-CONDUCTOR.md",
+    "blob_oid": "503eafb1d5bb60ba050bb08047a31325a72784a0",
+    "sha256": "9e4fef85d041b615c8e53880ebf34d30cdc05af705a9d6119696bdcae65367fa",
+    "evidence_lines": [
+      7,
+      47,
+      52
+    ]
+  },
+  {
+    "pr": 2713,
+    "head_sha": "47a1707429c6abf274ba1b8f0ee00b8c985de9d5",
+    "path": "analysis/whole-window-fresh-prime-covariance/PROOF.md",
+    "blob_oid": "ba7cc97ea0d013623cd832d41ebbdf6151a11a79",
+    "sha256": "97b7c3c36819f20fc52ace82a9ec6d0de79be7ef245fb73c9ad0015eabdf395c",
+    "evidence_lines": [
+      1,
+      3
+    ]
+  },
+  {
+    "pr": 2716,
+    "head_sha": "107de8a1b35d428b8102c4b747c79633e4a25dbd",
+    "path": "analysis/whole-window-retained-coordinate-clipping/PROOF.md",
+    "blob_oid": "46b78e46ab3e56cc3b83ab5415bc4962742fd3d0",
+    "sha256": "8ccd76fdec702d70504cfad5a1182788e0e85b031a31b4ed4e883ad810a00afe",
+    "evidence_lines": [
+      1
+    ]
+  },
+  {
+    "pr": 2725,
+    "head_sha": "ec7285fb647db215f294d293898b375bc93462f3",
+    "path": "analysis/ordered-label-anchored-clipping-payment/PROOF.md",
+    "blob_oid": "e6ae01fa48a3deaa48c00a75a06ac6e979022916",
+    "sha256": "e4b1f7e2e1b6748b7973106626f89d6fbab923ca1645a99dd7aa9dc6f653d9ce",
+    "evidence_lines": [
+      1
+    ]
+  },
+  {
+    "pr": 2741,
+    "head_sha": "65e5e7ad070d0a9b5da6c923918e6cd4e849a10c",
+    "path": "analysis/retained-predictor-one-cylinder/PROOF.md",
+    "blob_oid": "cdcd62f766eb95692877a1ab2e0727570a0fc717",
+    "sha256": "f0a7e84251e6f560b47de6342aa450540ea96eb1207e3d85c9d2cba7854ed6bb",
+    "evidence_lines": [
+      1,
+      5
+    ]
+  },
+  {
+    "pr": 2746,
+    "head_sha": "f348e1bb91508fd7799c47aedf462fd96d1f2cbc",
+    "path": "analysis/retained-predictor-tail-orthogonal-payment/PROOF.md",
+    "blob_oid": "51817b27e828665930ddfe54a52e789305843c1f",
+    "sha256": "25673de3187d7ad17dae9b7ec3f185744bd9156308a6dd1d994490386ad7df5b",
+    "evidence_lines": [
+      1
+    ]
+  },
+  {
+    "pr": 2748,
+    "head_sha": "67cb0a88fd9d52148ff432d9dcbb0df08e3117b0",
+    "path": "analysis/ordinary-second-moment-leading-constant/MOMENT.md",
+    "blob_oid": "2445bd92fdc7600fc9524e9e5396f9a1d11fd73b",
+    "sha256": "9284a16bf6e7de390b695caa6806b9e1e05ccc2381aa8d98e429bcc3c286452d",
+    "evidence_lines": [
+      12,
+      22
+    ]
+  },
+  {
+    "pr": 2749,
+    "head_sha": "9589229d99211729117aedf6f77d47af6c5c637c",
+    "path": "analysis/retained-low-order-joint-predictor-envelope/PROOF.md",
+    "blob_oid": "21d6451facfb0e0f3e0906b8aae9e1a6a13c748e",
+    "sha256": "0829e7d432e0e10c1fbf6caa0211140fec2a1f13ae65042fb39f50bed6d7d5f8",
+    "evidence_lines": [
+      1,
+      75
+    ]
+  },
+  {
+    "pr": 2755,
+    "head_sha": "140ed0722cb0c1ba4562f2060b9c8a47da99db46",
+    "path": "analysis/signed-window-payment-replacement-obstruction/PROOF.md",
+    "blob_oid": "65354cbdedf1568d47b43fa5ec6e46158587b35f",
+    "sha256": "26bfa8fbeebf3cc6630cd2b05c206e63727d88089801671e7d967a43c4953ed7",
+    "evidence_lines": [
+      86
+    ]
+  },
+  {
+    "pr": 2767,
+    "head_sha": "7fd8b698f2bde28bc2878f742ce936a6373f1f6f",
+    "path": "analysis/frozen-degree-one-conditional-projection/PROOF.md",
+    "blob_oid": "d78561ba295cdff7005be5af86aeccff115c7a04",
+    "sha256": "b8c00818d6c063b12d30d791ffa86c818a43dcbbd68cb02cb82812a4a712b587",
+    "evidence_lines": [
+      5,
+      7
+    ]
+  },
+  {
+    "pr": 2775,
+    "head_sha": "c8e2b8be60ff08fe00d0a9f79daad0004cae5521",
+    "path": "analysis/frozen-joint-affine-clipping-first-variation/PROOF.md",
+    "blob_oid": "ea7210e878514e5d078c5066e026872b74e6ce15",
+    "sha256": "b9ba76069d23612c7b4f57fe10aa5b787e1de8fd8a33879b3ae05e7cfda6abb9",
+    "evidence_lines": [
+      5,
+      7,
+      9
+    ]
+  },
+  {
+    "pr": 2779,
+    "head_sha": "0a606dfbddeffdd9337ce76bf2188b29966ebd3a",
+    "path": "analysis/frozen-disjoint-second-variation-threshold/PROOF.md",
+    "blob_oid": "152b7acc2a1229af37e109211961372bb2940066",
+    "sha256": "2ef8e1c1722594f2fd0aaf1dd29ecc7a05752e757427a5ab0472947907f5d6cb",
+    "evidence_lines": [
+      3,
+      5
+    ]
+  },
+  {
+    "pr": 2788,
+    "head_sha": "9f65ef1cf94edd0835b197f8437d0322f8406419",
+    "path": "analysis/aggregate-mod15-ordinary-norm-moments/PROOF.md",
+    "blob_oid": "e6426d9e906cf2376e8a798aca410b13eff1c074",
+    "sha256": "2375c8dd04331b68d1a67ae266c7d42cdd41465af1185ea4ea05aa4e0be6add0",
+    "evidence_lines": [
+      10,
+      123
+    ]
+  },
+  {
+    "pr": 2790,
+    "head_sha": "910235b00ee22e5b9322266679ee0b4531e167ae",
+    "path": "analysis/individual-ordinary-norm-mod60/PROOF.md",
+    "blob_oid": "f5a3cf2a659e684ba3d21977cf863b1ba47d8899",
+    "sha256": "356ff99ab9c2e5fcbe3e6095b0cdf05b768aa01233e431c91c624ed9bd27d0e1",
+    "evidence_lines": [
+      13,
+      17
+    ]
+  },
+  {
+    "pr": 2792,
+    "head_sha": "26832d368733bf1a9aab811764879591a6e2efd5",
+    "path": "analysis/aggregate-mod60-ordinary-norm-moments/PROOF.md",
+    "blob_oid": "5c656fd004d9065b86f81d5bf7f69bdf565412f8",
+    "sha256": "dc533cb64961f0fd081a69ad8e53444f873919c1b6f1f775432683c6cc670cfd",
+    "evidence_lines": [
+      5,
+      8
+    ]
+  },
+  {
+    "pr": 2819,
+    "head_sha": "b9d3f2ff6ff1bbea86fab379147f846687819e19",
+    "path": "analysis/eight-phase-directed-moment/PROOF.md",
+    "blob_oid": "3f638c6afe5fb2c88a7773870137c56d76d0e013",
+    "sha256": "e7039cb75458f61b3f15c4163887bfcc5520a3598453f4387327a8cef0bd5599",
+    "evidence_lines": [
+      85
+    ]
+  },
+  {
+    "pr": 2825,
+    "head_sha": "56b5ee79ad2493a6b79a790645b6267e2c804ef9",
+    "path": "analysis/phase-polygon-certificate-mod60-8/PROOF.md",
+    "blob_oid": "c6803ed9177de930fc3ceb4c05273d3c604c2e1c",
+    "sha256": "02a030c27748e6bf914250a7acf7cf62826ee524bedc320bd35cf68776387267",
+    "evidence_lines": [
+      80
+    ]
+  },
+  {
+    "pr": 2829,
+    "head_sha": "ce021cc1f470daadd988b0160204946336227942",
+    "path": "analysis/phase-score-explicit-finite-interface/PROOF.md",
+    "blob_oid": "6c6ce61f552e9175d62fff67318a74da269ad665",
+    "sha256": "4269b754613ae2f35d12f1c0cc931cfd35954b4bb592c3062c70d9edd4121d03",
+    "evidence_lines": [
+      112
+    ]
+  },
+  {
+    "pr": 2834,
+    "head_sha": "b7377fc110664ad44c3c802356f7c896a39f2775",
+    "path": "analysis/phase-active-signed-tail/PROOF.md",
+    "blob_oid": "bc0e516a6fb15f5595f877483d5b33dc6fb27d7e",
+    "sha256": "a559415eba9a2708b170ebfdcae0660bc8e9c7aee1c7097cbbc466ef58846429",
+    "evidence_lines": [
+      102
+    ]
+  },
+  {
+    "pr": 2836,
+    "head_sha": "a4f42760b491e5c8d1f4ae4b941833bd139808fa",
+    "path": "analysis/effective-canonical-wedge-cover/PROOF.md",
+    "blob_oid": "3c07504d905a047a152c43ef71db9d4c02960eb5",
+    "sha256": "f190a2b38ec6a72484ead0f79df4a392fe8f05826f090b3fdd2f09e3e43eeefc",
+    "evidence_lines": [
+      98
+    ]
+  },
+  {
+    "pr": 2854,
+    "head_sha": "9f2b50578a8b10b8f3ec6b04b96af3e2a280a687",
+    "path": "analysis/exact-signed-finite-divisor-prefix/PROOF.md",
+    "blob_oid": "58b6c726d9d94a9c3dbaa54d6d864e6de3f935f1",
+    "sha256": "b7ee938eaafa7e96281a46c151e0067811637cf5c728cc9e7f818fb35dd092b0",
+    "evidence_lines": [
+      214
+    ]
+  },
+  {
+    "pr": 2863,
+    "head_sha": "e1ae490e76eab2aa512dcceebabf0ef25b8c5401",
+    "path": "analysis/class8-finite-stability-and-uniform-support-onset/ROOT_REPLAY.txt",
+    "blob_oid": "3f102a48c60c098335a084b597ec98a7a7bbb70f",
+    "sha256": "de52e43a231bfc6821bfc6ce7f60dd3abce3412b5df586efaecd72f0ae7630f9",
+    "evidence_lines": [
+      23
+    ]
+  },
+  {
+    "pr": 2885,
+    "head_sha": "d6e3bd2c6de7cfe1dd281085f32576d045dcea3d",
+    "path": "analysis/class8-exact-bit-onset-1402086/PROOF.md",
+    "blob_oid": "a94023325e8025896554bdff01865c651f68c3d4",
+    "sha256": "560bdc6752892f495eb29311271be048659a88710cbf1c2828da9c8e35c82b40",
+    "evidence_lines": [
+      200,
+      203,
+      206
+    ]
+  },
+  {
+    "pr": 2886,
+    "head_sha": "61d088062908875456aa48c723a85d4194e86435",
+    "path": "analysis/research-index-wave-365/INDEX.txt",
+    "blob_oid": "6ab56c7f037bdf44711ae063d4222df8d86b4082",
+    "sha256": "24ca0739b4e6d94969e5ee0c9aae814440746491e8c9b6ede29c786354683ce4",
+    "evidence_lines": [
+      53,
+      57
+    ]
+  },
+  {
+    "pr": 2926,
+    "head_sha": "a6671c2b794c0ddfdb9c33e4f697ff60b6f7df00",
+    "path": "analysis/d13-sign1-source-stock-allocation/README.md",
+    "blob_oid": "768007602d364840753133674301ac25d5cfff31",
+    "sha256": "e6f95fda29c14c55160e28436c2651f36618863770d22540414a974d099e1c9b",
+    "evidence_lines": [
+      10
+    ]
+  },
+  {
+    "pr": 2967,
+    "head_sha": "1a2d2433952577eb08a02be0fea971c5c6022020",
+    "path": "analysis/class8-balanced-signed-prefix-16384/PROOF.md",
+    "blob_oid": "ef4fcd43a2f8385e8703043d4f78fd36b3cbd847",
+    "sha256": "37c2420508472605dc469e6306039a514b8b9bebf2fe13ba20f1accd0c40e2ca",
+    "evidence_lines": [
+      213,
+      230,
+      231,
+      232
+    ]
+  },
+  {
+    "pr": 2972,
+    "head_sha": "2bf5d805c45d6b1613f7f7298ffa2747bcea1299",
+    "path": "analysis/class8-earlier-block-8192/PROOF.md",
+    "blob_oid": "7bfef3b974c4d30d4faa900c34d74cf1c293c51f",
+    "sha256": "925adf66f367d9004807730b595d05e24e5ea0781499b1106aef2140f224b278",
+    "evidence_lines": [
+      223,
+      226,
+      228,
+      236
+    ]
+  },
+  {
+    "pr": 2976,
+    "head_sha": "4fa2e2498a6950b401cd64a0b82f40b8e56b983c",
+    "path": "analysis/class8-terminal-mark-joint-signed-4096/PROOF.md",
+    "blob_oid": "2cd72f9d4c4d2fd58609f1871654b4f4dc9c8a6a",
+    "sha256": "1b1a9ceb5e83137764e3ed2efe371b2b01b777840ad22416ea1e0fde27630a36",
+    "evidence_lines": [
+      240,
+      257,
+      264,
+      265
+    ]
+  },
+  {
+    "pr": 2978,
+    "head_sha": "a2ad8c9868ba4bd83e41dc01635f33f74c47ca41",
+    "path": "analysis/wave385-class8-split-signed-early-block-audit/INDEX.txt",
+    "blob_oid": "0fff64f2a811305f3ba188aa45bc1e931f504d24",
+    "sha256": "23790256d1e3b6ae439087904707781751593aebf4ec1c4e682697ff497cf5d2",
+    "evidence_lines": [
+      26,
+      130
+    ]
+  },
+  {
+    "pr": 2981,
+    "head_sha": "b382c96b921f955832888b1ab9630adcca05c14e",
+    "path": "analysis/class8-positive-double-fibre-4096/PROOF.md",
+    "blob_oid": "57a4aa1f1538d095e5fcb48fb8cae7a3873b5acf",
+    "sha256": "8ac2270bfcabe9b758cd228c259e08c8595f4a76b65963fd37758e5ecab649f8",
+    "evidence_lines": [
+      249,
+      259,
+      262
+    ]
+  },
+  {
+    "pr": 2983,
+    "head_sha": "7952ee4521344be2b8f20c3f6a6b0edc42688e0a",
+    "path": "analysis/wave386-class8-terminal-mark-audit/INDEX.txt",
+    "blob_oid": "4440e90e11ecead0e7722b0063370ef8197893a0",
+    "sha256": "4c9448c08d0795afba5de716aff3e8031617451065a85ec7ab38c3407e18abcf",
+    "evidence_lines": [
+      19,
+      25
+    ]
+  },
+  {
+    "pr": 2985,
+    "head_sha": "0ef67563dd1eb90e93ac0a0aee4d6c9cec4e3733",
+    "path": "analysis/wave387-class8-positive-double-fibre-audit/INDEX.txt",
+    "blob_oid": "17ba2ca3b140e8d764a850eb9713d5cf4bf852e7",
+    "sha256": "d52b8ac4893766c8705b871ab0ecbe622d17b26a2f64510b51797627227acc06",
+    "evidence_lines": [
+      18,
+      27
+    ]
+  },
+  {
+    "pr": 3112,
+    "head_sha": "8c72ad05899cbf2bf8432063c6ac3b13558e6fb0",
+    "path": "analysis/wave420_h91_variable_depth_audit/A303656_Wave420.txt",
+    "blob_oid": "a62ac17b4080c83645bc49deabb1f735efafbe0e",
+    "sha256": "628e77a9e71007a5586372c6154a9201602da36fd4067153d935d04b9c38acab",
+    "evidence_lines": [
+      6,
+      81
+    ]
+  },
+  {
+    "pr": 3115,
+    "head_sha": "fb7416cf3c908ef407e4048e4053c7d3a6055eb2",
+    "path": "analysis/wave422_h91_1e15_native_audit/AUDIT.txt",
+    "blob_oid": "1dc27b0b955f2775d102124d87bc46a4ced04365",
+    "sha256": "d62fa882b6454291450c7d4c2fbdd6183fa8f7588940cf5a16b4f1b35027c450",
+    "evidence_lines": [
+      15,
+      19
+    ]
+  },
+  {
+    "pr": 3127,
+    "head_sha": "0853111e07d2e4fdd9a0bd9ed8c0edd6e4ef760e",
+    "path": "analysis/gap24_full_five_label_regrouping/PROOF.md",
+    "blob_oid": "b7677c61800e4d0e4ce5a35e0f82d0ab126ef6ff",
+    "sha256": "d46b6232c5f6fa405be52ee40d755785ac5551ee4ab4ffb47a6bb94fded3f2b7",
+    "evidence_lines": [
+      62,
+      63
+    ]
+  },
+  {
+    "pr": 3128,
+    "head_sha": "9a2fc8695cc2f46963b090a2219dd9b681d7e2d9",
+    "path": "analysis/wave425_h91_batched_boundary_audit/AUDIT.txt",
+    "blob_oid": "a41929b6e71a346367aa35bbaca0f8714bca8f9a",
+    "sha256": "4e3a04bec98c6f47a4fc0ae25c6381635467bac473f9f7d7cee8056fdc0afcd1",
+    "evidence_lines": [
+      3,
+      11
+    ]
+  },
+  {
+    "pr": 3132,
+    "head_sha": "ca4b56c3dc01726c726a6a0629daf848607d4f17",
+    "path": "analysis/gap24_residue_zero_first_count_obstruction/PROOF.md",
+    "blob_oid": "219372f855459809b31d4618c892321c88b9c91a",
+    "sha256": "fa64607657200243a9c4629a994d85fed53aee8ca4faeb6f7813f91ae4569af5",
+    "evidence_lines": [
+      90
+    ]
+  },
+  {
+    "pr": 3137,
+    "head_sha": "150bb8a1e7d90864b512385abd6c75867d4082c3",
+    "path": "analysis/wave427_h91_weighted_width_ties/AUDIT.txt",
+    "blob_oid": "d3550d5b948374b0dda9e70a78fb2b6ecb9a1364",
+    "sha256": "a5474d4457a58851380c4903edde5bc61059a9b290a11a756dac6d6833ccf10b",
+    "evidence_lines": [
+      14,
+      15,
+      22
+    ]
+  },
+  {
+    "pr": 3163,
+    "head_sha": "5e2227c3a34c44e166333ae0e1dc80242d0d136b",
+    "path": "analysis/d13-j8-55777-factor-capacity/README.md",
+    "blob_oid": "d118110a89f1e3604d8d8f1f72f7f830a4826ae3",
+    "sha256": "684411ab7fe41a0963f4772466806a294a15b4ef4447457bf4746155be0c783c",
+    "evidence_lines": [
+      95,
+      97
+    ]
+  },
+  {
+    "pr": 3169,
+    "head_sha": "c359dbba9878c3a94ab051293ade6c359d9a4052",
+    "path": "analysis/d13-j9-high-s-owner35-tag17-exclusion/OWNER35.md",
+    "blob_oid": "0cdc71d1a49339bf07c089407b47ec0be493a978",
+    "sha256": "2657c818d5134ec38696b1dd9e36927f5f672284296cdcbe4ecb3b4a259f8782",
+    "evidence_lines": [
+      99,
+      103,
+      104
+    ]
+  },
+  {
+    "pr": 3205,
+    "head_sha": "415d6ceed010e5618515f0c52597d6f111b4ee73",
+    "path": "analysis/h91-two-prime-unit-orbits/h91_two_prime_unit_orbits.py",
+    "blob_oid": "adf8f4a3010e165644cdcd5493537f9c5bda5104",
+    "sha256": "589aa5ff370471057e96f5aadb6c5937a4f61aeaa69cbd8161cff5e49373cdc1",
+    "evidence_lines": [
+      31,
+      46,
+      49
+    ]
+  },
+  {
+    "pr": 3208,
+    "head_sha": "4cc514239eb6b380e43dfa6002b7a944dd4e380d",
+    "path": "analysis/h91-even-rational-chart-obstruction/h91_even_branch_rational_norm_obstruction.py",
+    "blob_oid": "951a22d425493534e33884ab918b00df262d1545",
+    "sha256": "133203fd47861c1ea4b8e73fabd19018374b3acd50e7edcce99cce88ce69ec7a",
+    "evidence_lines": [
+      48,
+      50,
+      54
+    ]
+  },
+  {
+    "pr": 3212,
+    "head_sha": "54096122a36e232acbe688f8cc6f0a439bed3dc2",
+    "path": "analysis/h91-ideal-root-lattice-reconstruction/h91_ideal_lattice_reconstruction.py",
+    "blob_oid": "d67527bead25442ece7b40b26ddde4f6c2528d1e",
+    "sha256": "a97ba608ade071c9f18e520d83deeca0b00caa119b0f22335534a029d4c378b0",
+    "evidence_lines": [
+      11,
+      31,
+      57
+    ]
+  },
+  {
+    "pr": 3215,
+    "head_sha": "4b911b203e6ce2f51141f500e41d252ad2db068b",
+    "path": "analysis/h91-all-depth-square-content-descent/h91_even_branch_content_descent.py",
+    "blob_oid": "a6d02d29642360206ec996cd3d90dcfef53ca40c",
+    "sha256": "0528171d7ae255dfcd1487f9e27b8198ebdb176820bce2044c0afc72d3940e5f",
+    "evidence_lines": [
+      23,
+      31,
+      35
+    ]
+  },
+  {
+    "pr": 3216,
+    "head_sha": "fc6afd7c711441507f01941d410282b109597fa0",
+    "path": "analysis/d13-high-s-multiprime-allocation/MULTIPRIME.md",
+    "blob_oid": "6b2c6f5734eae8d659656cd25d5fc777aa4c0ac2",
+    "sha256": "93659ab0a34aab8ee9a0347fa54fa384009e9e5cf8138a4807e56363125199ea",
+    "evidence_lines": [
+      107,
+      123,
+      137
+    ]
+  },
+  {
+    "pr": 3218,
+    "head_sha": "bc2d9b0627c3e0deff15031d232b9833edc58c5c",
+    "path": "analysis/h91-linked-2017-square-content/h91_linked_content_2017.py",
+    "blob_oid": "de3b152339e6dd3da5ec84ffb508187d7f7f2e91",
+    "sha256": "1baf211c39cca67c3eecb4bc850906a93dd7c5a8f102e79dfa32437eb3d2bf9c",
+    "evidence_lines": [
+      8,
+      11,
+      29
+    ]
+  },
+  {
+    "pr": 3225,
+    "head_sha": "cd93b7402a017abd1fec9013baf36f590e703c0d",
+    "path": "analysis/gap24-crossed-native-row-aggregate/PROOF.md",
+    "blob_oid": "ff69710c8c95ff2bb2489931511e19409ddd39ce",
+    "sha256": "59f04ffefaffdb98e1e1ebdd956a021daa71e7f379a2a700a0db83dafe3b31f5",
+    "evidence_lines": [
+      114,
+      116
+    ]
+  },
+  {
+    "pr": 3230,
+    "head_sha": "ed8eef6311fb0dd96d3756247f3ff97250f2c59c",
+    "path": "analysis/d13-fixed-u-mixed-qp3-j9-composition/A303656_Wave450.txt",
+    "blob_oid": "daf13f305edebe11fc15566c89d52a856c33755c",
+    "sha256": "7f74986940582992419b196d3c885111c1dac1377e04bd6cc443e3dd93d97dc2",
+    "evidence_lines": [
+      5,
+      47,
+      79,
+      87,
+      93
+    ]
+  },
+  {
+    "pr": 3236,
+    "head_sha": "fad8d9ae2b86c030055841e1abd0b5cdedb43775",
+    "path": "analysis/d13-literal-chart-entry-audit/A303656_Wave451.txt",
+    "blob_oid": "1c308dc08c090cddd70d804ec8df4028c7553168",
+    "sha256": "ccd6593eb6e55d14fe4be7f426e61fb4c32297e47200022c3350b3ebefea25cb",
+    "evidence_lines": [
+      39,
+      42,
+      92,
+      104
+    ]
+  },
+  {
+    "pr": 3240,
+    "head_sha": "b64865d10bf01cd48050417559159978c7085179",
+    "path": "analysis/d13-partial-complement-low-t/A303656_Wave452.txt",
+    "blob_oid": "052e884ad6e803d178f7712c0e70d43d8e317b30",
+    "sha256": "c35542d42e1d38aef768485cd4eef208088a096264fb25b37503b90ae6a9c566",
+    "evidence_lines": [
+      8,
+      36
+    ]
+  },
+  {
+    "pr": 3251,
+    "head_sha": "aaac3249ae5f394900181f35cc8973f78ef464f0",
+    "path": "analysis/gap24-macroscopic-absolute-barrier/PROOF.md",
+    "blob_oid": "134ad99b3652573bba514de508d6e81c14185da5",
+    "sha256": "c01513d283c92778e88e8229b0fb28d9143643635a4ea55d6782a9e2d55e7a7d",
+    "evidence_lines": [
+      125,
+      126
+    ]
+  },
+  {
+    "pr": 3260,
+    "head_sha": "e06b0fef4ec9931d30b18a7051d83452b59dfb04",
+    "path": "analysis/wave455-historical-priority-reaudit/HISTORICAL.txt",
+    "blob_oid": "d097e969112eb2d96cc3e901e4df65bdeed6a017",
+    "sha256": "1afd6a178c0c4c8ef0da24ef8c35121b662114ec951e2843b7e7817809cca6ab",
+    "evidence_lines": [
+      11,
+      40,
+      112
+    ]
+  },
+  {
+    "pr": 3273,
+    "head_sha": "53ca9da64bcec9bb263952403434f74821ebdacf",
+    "path": "analysis/gap24-private-anchor-phase-packets/PROOF.md",
+    "blob_oid": "c87f13913f24cb80d895d084270c15ffc261930f",
+    "sha256": "9d4d713ed7f6c5ff7fd349486b1345096dbbe5b7c12377cfe7792179efa22faa",
+    "evidence_lines": [
+      30
+    ]
+  },
+  {
+    "pr": 3308,
+    "head_sha": "5c2ebcb3439ab31a7bb0cdc3bc3a73e5d66a7bb3",
+    "path": "analysis/wave465-window-obligation-graph-and-356-audit/A303656_Wave465.txt",
+    "blob_oid": "18429d7a8742237b456be0d95f63ed692bfac521",
+    "sha256": "c5ebe9782d0edcdddd61e8aeefdb5ea0adea9a1f492f82d1aadc21db32bac09b",
+    "evidence_lines": [
+      61
+    ]
+  },
+  {
+    "pr": 3322,
+    "head_sha": "d2ba113de94a93e47612f6c76a67b1ae489bb4d2",
+    "path": "analysis/wave468-historical-774-marked-factor-audit/A303656_Wave468.txt",
+    "blob_oid": "4734eb92bafecc2110109bd73ea635b8e27a61a0",
+    "sha256": "8b9623e13630f86834c27bc1381a4408a27a5e074a930466671468526ba7e346",
+    "evidence_lines": [
+      5,
+      29,
+      31
+    ]
+  },
+  {
+    "pr": 3331,
+    "head_sha": "0277a767175d64f580d264c9d89fb90c4bd3d74d",
+    "path": "analysis/wave470-historical-765-height-and-crt/A303656_Wave470.txt",
+    "blob_oid": "ddd8928d11162b334f563881a50b5a27e3e1f48e",
+    "sha256": "0f7ef3a4e6dc1e027a61af7ce7fec2d7e001a7e7471a964b81ae3c5d1a363e18",
+    "evidence_lines": [
+      80,
+      113,
+      118
+    ]
+  },
+  {
+    "pr": 3334,
+    "head_sha": "a46ce6e35d304fe6fa76288665bd991d3c19202a",
+    "path": "analysis/q6c-d13-genus-five-synchronized-lifts/PROOF.md",
+    "blob_oid": "963842224dfbcffb394cd633ac59ea7aff2619a2",
+    "sha256": "68bf715543473881d6b9f141ff73445bd75be527ab343afb02232b30c70b3366",
+    "evidence_lines": [
+      390,
+      392
+    ]
+  },
+  {
+    "pr": 3346,
+    "head_sha": "e327106f092e12035ab3c0352e7bb139aec245c4",
+    "path": "analysis/a303656-gap24-dense-score-masks/PROOF.md",
+    "blob_oid": "4ae8a18b32e4f382c7a8768b1212149be774a5d3",
+    "sha256": "837062873c4963a6f3a4b24341aa569e4e22af98333bf333cd68bd9ce4073ecd",
+    "evidence_lines": [
+      44
+    ]
+  },
+  {
+    "pr": 3352,
+    "head_sha": "7d887a895b4cf0587303312ce7439e383d65a00d",
+    "path": "analysis/a303656-gap24-native-boolean-good-starts/PROOF.md",
+    "blob_oid": "2828737ed6f76d9e62a30637d58e26cc36eb5049",
+    "sha256": "754bad8ba64cc5eb8017e0816663b926606d5a92085e4bd1e310f74c748c1932",
+    "evidence_lines": [
+      35,
+      60
+    ]
+  },
+  {
+    "pr": 3370,
+    "head_sha": "588059487051de1681e5459f9d5ced544ca127ca",
+    "path": "analysis/a303656-gap24-two-phase-start-obstruction/PROOF.md",
+    "blob_oid": "e9d070af6e799841ea724fd40b4ca4d4ea6ab9c0",
+    "sha256": "25bb6858474568471584f598d6506b8f8a912872b0a02cd8906778cefee2f56f",
+    "evidence_lines": [
+      69
+    ]
+  },
+  {
+    "pr": 3396,
+    "head_sha": "fe8d3da8b0c0c4d186862b86743ada939f793f7c",
+    "path": "analysis/a303656-gap24-displacement-difference-energy/PROOF.md",
+    "blob_oid": "75b0591784766f55c1b44c170cfc299e919e5e1a",
+    "sha256": "56a9d0ee4fa59dd4e247ccfbe8177bbf126790185882f268ecfeff664f47d7e0",
+    "evidence_lines": [
+      61
+    ]
+  },
+  {
+    "pr": 3405,
+    "head_sha": "433c415a36c6502988b79edd1679bf8c0937a029",
+    "path": "analysis/a303656-gap24-consecutive-band-correlation/PROOF.md",
+    "blob_oid": "9ca3a354a5a33eceae3b27c951df7baddb555af0",
+    "sha256": "0d45eee2f06a2ca1f440ef3d28420f5777c71aa12c2e00df866bdae395f9d28f",
+    "evidence_lines": [
+      64
+    ]
+  },
+  {
+    "pr": 3410,
+    "head_sha": "cffaf89c089b2ab6c04b8c4700089500896ad97b",
+    "path": "analysis/a303656-gap24-transverse-displacement-jacobian/PROOF.md",
+    "blob_oid": "99a791c73991697bcbc1512435b91280a76030b6",
+    "sha256": "640872d79b10228e038873a67983298a0bda0307956b08c48ee65d0c0c4c633b",
+    "evidence_lines": [
+      65
+    ]
+  },
+  {
+    "pr": 3420,
+    "head_sha": "f79ae84aff64ff58531e2cdfd8412f999d9f1daf",
+    "path": "analysis/a303656-gap24-oriented-trace-energy/PROOF.md",
+    "blob_oid": "b796ff247e6fa367e0db25a5865c3e8bc7905277",
+    "sha256": "a4e98a312c90d0d85e49235f4f5b5ea81c96a1850d9e9dec6bbcc47f5caaca72",
+    "evidence_lines": [
+      78
+    ]
+  },
+  {
+    "pr": 3427,
+    "head_sha": "35ca7146a499ea6fc7e88a5ddac192d942e913dd",
+    "path": "analysis/a303656-gap24-original-window-reciprocal-loss/PROOF.md",
+    "blob_oid": "2eb857fa29aaebaa6167978ce438f50b770ced24",
+    "sha256": "bbfc9060375333b55bc8546ec2b46fd33bb799ef972fb70d06928908efdd895f",
+    "evidence_lines": [
+      86
+    ]
+  },
+  {
+    "pr": 3448,
+    "head_sha": "d0328d3716569b96133b33af497f290c303416d4",
+    "path": "analysis/r8-04-finite-steinberg-operator/PROOF.md",
+    "blob_oid": "ec7129dcbb60735286cae77bd44086bd64cdec17",
+    "sha256": "42fe4b27875faa27da5b21e4bfa354615ee96ee7d50c14705095b3c390a77929",
+    "evidence_lines": [
+      24,
+      117
+    ]
+  },
+  {
+    "pr": 3491,
+    "head_sha": "bb9e5da3498a5ed970661d0c88dd3c8cf520549b",
+    "path": "analysis/pointwise-shared-residual-certificate-dag/README.md",
+    "blob_oid": "c2482b63c2b1714dc0735a4ad1b606900b3f3d23",
+    "sha256": "c2e3ff1065660a17642fd7411730b8ceb1eb97a6e26e5d93aee884abc4fb0428",
+    "evidence_lines": [
+      85
+    ]
+  },
+  {
+    "pr": 3496,
+    "head_sha": "0dd876b080e980a7a934cb82a9870466ef4623d5",
+    "path": "analysis/pointwise-parametric-ap-certificates/README.md",
+    "blob_oid": "0a89b6369b6514d4ce02a7316bed51098db8c63d",
+    "sha256": "a9cac9ae3fb5b23589d9f9f5f3aaab274010635302ac28d76aecba09401aeb2e",
+    "evidence_lines": [
+      72,
+      83
+    ]
+  },
+  {
+    "pr": 3498,
+    "head_sha": "311f6fcdcf416d8edf29d5152803c36f87655b8e",
+    "path": "analysis/pointwise-growing-exponent-induction/README.md",
+    "blob_oid": "f9a6d7266c6c358675b3843ef63d01160bbf6b0c",
+    "sha256": "e1392ae8654fb2357cd5b3f8b75e079e5751cc6d4058595f167eb2bec2e18545",
+    "evidence_lines": [
+      108
+    ]
+  },
+  {
+    "pr": 3505,
+    "head_sha": "53435ccbf51a27bf3d52172116360eef6fc27aec",
+    "path": "analysis/native-h91-pell-phase-transfer-induction/README.md",
+    "blob_oid": "4aa68d1238cd8c556b00c396677018e87c49add2",
+    "sha256": "daff3ace2e8c78e1c5c6e84c60ea61360ebbfcdf56fe613e6aef91c11c71a52f",
+    "evidence_lines": [
+      81
+    ]
+  },
+  {
+    "pr": 3507,
+    "head_sha": "563de382a4336e1c1b9bad487c0940e353784150",
+    "path": "analysis/native-h91-quotient-lattice-1286/README.md",
+    "blob_oid": "374c3a7196536a306771994de3e948774b202865",
+    "sha256": "602065717bfaa4b3b15ad8aef8010faec132bad242053bf1810271ecc9e61c1f",
+    "evidence_lines": [
+      98,
+      113
+    ]
+  },
+  {
+    "pr": 3512,
+    "head_sha": "442a6ccee3f46a1c8bb07cdb9adab7bb275f7a7d",
+    "path": "analysis/native-h91-orbit-cosets-1948/README.md",
+    "blob_oid": "c8063fb7d5722bf141fa3cc3dd22699eabb810aa",
+    "sha256": "086b66b95d591ceaa79b12311659f8f36c0e6105a622318e1d6160a6d7e766d5",
+    "evidence_lines": [
+      76,
+      84,
+      100
+    ]
+  },
+  {
+    "pr": 3516,
+    "head_sha": "2479aa52d0b0eabbe06f847a96257ab14b5625ce",
+    "path": "analysis/h91-marked-pell-ideal-remainder-2605/README.md",
+    "blob_oid": "7a729112df8977e02fa3675a6634bf81dc2a698f",
+    "sha256": "a023c4f10f6abce4268a6d062916c02176839052fb53375ae166038ed4c78161",
+    "evidence_lines": [
+      91,
+      100,
+      109
+    ]
+  },
+  {
+    "pr": 3536,
+    "head_sha": "836925fcd701228b11ccfadc9731c90cf5fc2ea4",
+    "path": "analysis/r10-05-fresh-lr34-jr3-reduction/PROOF.md",
+    "blob_oid": "01031341852a178a22b5a00bede8fd914195d6cd",
+    "sha256": "9a06fd07e4c1c2b3d6ab8c9e2bff614bd95fadf2874c553ed42a0e1cd1351e36",
+    "evidence_lines": [
+      85,
+      89
+    ]
+  },
+  {
+    "pr": 3538,
+    "head_sha": "55e3e3cc500edd7ac2386ce7993df203b491d323",
+    "path": "analysis/r10-03-native-h91-four-integer-norm/PROOF.md",
+    "blob_oid": "b35fdc016fc93d70d7562dbf6223056fa3306eae",
+    "sha256": "a5632b2244c8c19dea0a3e17cb3378e6b18160c0519b7191def386b08ad269e9",
+    "evidence_lines": [
+      120,
+      185,
+      186,
+      187,
+      258
+    ]
+  },
+  {
+    "pr": 3543,
+    "head_sha": "fb4926999395df92fc1ebf6646d0a8d12ec1a91e",
+    "path": "analysis/jr3-shift2-signed-trace-and-joint-26/PROOF.md",
+    "blob_oid": "821e7b960fc700c977fae0302d46cf450a02bc20",
+    "sha256": "e8f0bb0f22619d5112f6ce9b0cc00c2037427f5dbd16cc1861d554b0c43ddf03",
+    "evidence_lines": [
+      161,
+      165,
+      167
+    ]
+  },
+  {
+    "pr": 3552,
+    "head_sha": "65c09bbd15bc01086754a79abbe3c0f91d626a6d",
+    "path": "analysis/jr4-forty-return-gates/PROOF.md",
+    "blob_oid": "1bce2e46289be05d57eaa59b4271705681d42834",
+    "sha256": "52c8eb9471a1d24649edd273d54759d50c67878f89004bf70a5af7a11250ebfa",
+    "evidence_lines": [
+      78,
+      86
+    ]
+  },
+  {
+    "pr": 3569,
+    "head_sha": "d60451eee997c05a936afb636c46af5f9a0eefb5",
+    "path": "analysis/jr6-native-lcm-return-tower/PROOF.md",
+    "blob_oid": "26dc5cc6f0053ec545fb2e30048af44346af7344",
+    "sha256": "fa65d91ec9c1111d84863ee4faf3d3bc00f1493406c4c9a882bd7a3cc5817d53",
+    "evidence_lines": [
+      84
+    ]
+  },
+  {
+    "pr": 3572,
+    "head_sha": "d8919c48fe7272170d38d7ce349cd41079892cd0",
+    "path": "analysis/jr6-shift2-first-band-gate/PROOF.md",
+    "blob_oid": "3be5423ca7f692b48149848602163a80e8327c0e",
+    "sha256": "2ddaf0eefe29836f0f9af8f30e05ca1803d35b2121b003a9c4d88ebce365907e",
+    "evidence_lines": [
+      103,
+      111,
+      134
+    ]
+  },
+  {
+    "pr": 3575,
+    "head_sha": "46fe9c0f5dc3fc0f3b8d080fa1fc70b190b098c6",
+    "path": "analysis/jr6-shift6-first-band-synchronization/PROOF.md",
+    "blob_oid": "65e18c9a2f40969921ffe288352674d52250da0d",
+    "sha256": "2adbfb3f56466a747093028e1dd1ce3c3ede115e8431db3fec5596e0c66e1c93",
+    "evidence_lines": [
+      128,
+      138,
+      146
+    ]
+  },
+  {
+    "pr": 3577,
+    "head_sha": "a296087f64ff52ee92965d4d769453b6de6835f3",
+    "path": "analysis/jr6-shift10-first-band-triple/PROOF.md",
+    "blob_oid": "a39efda98ff5fdd9638cf6b842c3274d1b619c05",
+    "sha256": "5f0373c8c3db4ab19901ad96bdf1919046e3b98868f16a430178121e68dc7eb6",
+    "evidence_lines": [
+      142,
+      144,
+      154
+    ]
+  },
+  {
+    "pr": 3581,
+    "head_sha": "722010c3158b218915c55775de75bd063615cd4a",
+    "path": "analysis/jr6-nonsplit-second-band-gate/PROOF.md",
+    "blob_oid": "76027448052408e0ec609eaa2b3381d901621b23",
+    "sha256": "ed52dbf7897cbfe5196ad47f6da6b636d9eda5069d980eea2f1dcd92b2baff7d",
+    "evidence_lines": [
+      203,
+      214
+    ]
+  },
+  {
+    "pr": 3585,
+    "head_sha": "2571fbc3b83be395bb1ad7b42331b9232271b44e",
+    "path": "analysis/jr6-split-second-band-compatibility/PROOF.md",
+    "blob_oid": "9b08fe5ecb35a151ed4b485efc9d0679d6737c71",
+    "sha256": "b727d34c331c330562fc5cd7f75c48afebdae67ec9df34b7bc98c0b564ecbb16",
+    "evidence_lines": [
+      170,
+      175
+    ]
+  },
+  {
+    "pr": 3588,
+    "head_sha": "7f315ff77cd07d3244c3623d643d01e0e8b4b27f",
+    "path": "analysis/jr3-fresh-odd-support-artin/PROOF.md",
+    "blob_oid": "f19d8c70322e4ecb7d3aada7d193368bab30b4a7",
+    "sha256": "7e16de9657e66072f44e85402aba3f85484a5f9a29d4f163ad8f7a16e49057dc",
+    "evidence_lines": [
+      82,
+      84
+    ]
+  },
+  {
+    "pr": 3593,
+    "head_sha": "b20bb6a62ffe39d960989d4a34cc4838858f5735",
+    "path": "analysis/jr2-inert-parity-full-returns/PROOF.md",
+    "blob_oid": "d54a5c7099e721dd11652235ccea4a7613f31b58",
+    "sha256": "4f7a8754b8c57c1e9ec20ed7ba80debdbfdb326d8b8d91416aeabe2a17e81fc1",
+    "evidence_lines": [
+      119
+    ]
+  },
+  {
+    "pr": 3596,
+    "head_sha": "b116841e3f651e0b9e34f02033ed02ecd7ede402",
+    "path": "analysis/jr10-dyadic-inert-full-returns/PROOF.md",
+    "blob_oid": "90416d9730d9bfe7f842d7b5f313dd5bd145d9d5",
+    "sha256": "3bef041190a86d01deaaa827b456b4a14c616895a500520eb5e8b472863bdaa9",
+    "evidence_lines": [
+      139
+    ]
+  },
+  {
+    "pr": 3600,
+    "head_sha": "f00a5175a4b2ad3d7aa1f8d61f82e185c7fcefea",
+    "path": "analysis/jr6-shift6-norm-obstruction/PROOF.md",
+    "blob_oid": "cc83ae7042bbea000227bf1b6b94d1565eb57825",
+    "sha256": "356b529b2e847b63991084682e5c17360eb9ed7b4332146685aca0e8a9a56ca2",
+    "evidence_lines": [
+      69,
+      83
+    ]
+  },
+  {
+    "pr": 3605,
+    "head_sha": "3ba63151612fdb7bda59cac0d51f785aac034fa8",
+    "path": "analysis/jr6-shift6-simultaneous-norms/PROOF.md",
+    "blob_oid": "c04183852b805f9a2481b51218084040ef0376f5",
+    "sha256": "3a2399089dae07b29e671530d7886032e59175cb94c437f2aa2e6ef39f29eb45",
+    "evidence_lines": [
+      116
+    ]
+  },
+  {
+    "pr": 3624,
+    "head_sha": "b9fc2d1dff7228734ef33a0fbe254bd8357ce474",
+    "path": "analysis/jr3-double-clock-quotient-obstructions/PROOF.md",
+    "blob_oid": "b89355f3d102d8ddcfde40f43ba8aa8cdc49f0d8",
+    "sha256": "b67f399f46424d328eac391336e4c632e2418ca9331efa51911e4d701ddecf8e",
+    "evidence_lines": [
+      209
+    ]
+  },
+  {
+    "pr": 3640,
+    "head_sha": "691faedfc177d95e339cf2b1ee6ef0a825a192b7",
+    "path": "analysis/jr3-marked-quadratic-trace-ideals/PROOF.md",
+    "blob_oid": "39fc44b42441e2a4982e1730e5fa0af4cb93aa61",
+    "sha256": "3a1493172c0d0a36a0e6394cb1b768af3eeebbed1017c7993d3302354a82c6a7",
+    "evidence_lines": [
+      64
+    ]
+  },
+  {
+    "pr": 3644,
+    "head_sha": "c66fd1bfb4cf502840a7834db3b98ecef9e65725",
+    "path": "analysis/jr3-primitive-frobenius-clock-bounds/PROOF.md",
+    "blob_oid": "67f03ba082384880164e4099f92afb6ed97e7c24",
+    "sha256": "8a3f748c3a53bd01987464361d878a83a7d3d8f9318f26c248bbdf84a14bba01",
+    "evidence_lines": [
+      158,
+      170
+    ]
+  },
+  {
+    "pr": 3648,
+    "head_sha": "0e4ae1261ab6791e2826e997721ccc4d210de0b9",
+    "path": "analysis/jr3-marked-quartic-octic-clock/PROOF.md",
+    "blob_oid": "c6e55344b65cbd96ec3393c18bec5520c27c9386",
+    "sha256": "bd526eff76ab2beb139f2d523ca56f633a941e9ed0c4eb35a834c0f50239082b",
+    "evidence_lines": [
+      176,
+      184,
+      195
+    ]
+  },
+  {
+    "pr": 3651,
+    "head_sha": "2f9f0546aa0f1de5c77e11617f7d35a79e0fd5f0",
+    "path": "analysis/jr3-joint-shift6-shift10-octic-clocks/PROOF.md",
+    "blob_oid": "37437b55c834c3acc74c7825736e38202eef40a7",
+    "sha256": "9d6642e97df7b0cb01428736752cc61dc5d9cb5e1652f4d0d33354482c405003",
+    "evidence_lines": [
+      185,
+      191,
+      203
+    ]
+  },
+  {
+    "pr": 3655,
+    "head_sha": "c735023e07e42905c288d8f2672ba211365a1b9d",
+    "path": "analysis/jr3-signed-orientation-graph/PROOF.md",
+    "blob_oid": "d671419abaca4d9cbf1fdd94c1a86e800d3890ae",
+    "sha256": "e0b506a60087f2eb13504d94c363c272bac685089f63d404aa81572621c43f3f",
+    "evidence_lines": [
+      89,
+      106,
+      108,
+      176
+    ]
+  },
+  {
+    "pr": 3658,
+    "head_sha": "2d67e0eb913d09f9d39f49289274d86d1a32c473",
+    "path": "analysis/jr3-selectable-witness-exact-compatibility/PROOF.md",
+    "blob_oid": "059a48126919f6a4a7a71affcf553f7dc625fdd6",
+    "sha256": "7807b9c92c5e499440e00017d5a365c0a5efe89a4e19d294812dda3a1b1a2aaa",
+    "evidence_lines": [
+      78,
+      82,
+      186,
+      197
+    ]
+  },
+  {
+    "pr": 3660,
+    "head_sha": "6af7972aadd02dda25e8da1d866ec3ff02036e53",
+    "path": "analysis/jr3-full-return-order-obstruction-basis/PROOF.md",
+    "blob_oid": "a131f6a276a44a6ed49b83824a3f4d2d5c2aaa56",
+    "sha256": "d3e3e7c25fa9289386153f2e513514d395ad646ded345028cb9189910681dbbf",
+    "evidence_lines": [
+      129,
+      139,
+      197
+    ]
+  },
+  {
+    "pr": 3665,
+    "head_sha": "9cf60a051188e4f2abd9511df1a614888743fa93",
+    "path": "analysis/jr3-isolated-11891-and-709-cylinder-repairs/PROOF.md",
+    "blob_oid": "65de6d07f2eb74fb6891b6560ce79c2708560748",
+    "sha256": "5b27a1ea323842ecf595857780a12a7256036a0848dde1da4e429a604dc8fa8f",
+    "evidence_lines": [
+      95,
+      101
+    ]
+  },
+  {
+    "pr": 3671,
+    "head_sha": "78d3385c334352395aa145597a2cfb2c7afe6f95",
+    "path": "analysis/jr3-even709-smooth-mark-phase-pruning/PROOF.md",
+    "blob_oid": "ce10f4188bef5f5ce13b8dea84366e1325b80a2a",
+    "sha256": "3292b04605495a598455dfe403f6ea9b3a20df426b30a5abd9589de4eec94dfb",
+    "evidence_lines": [
+      137,
+      205,
+      208
+    ]
+  },
+  {
+    "pr": 3676,
+    "head_sha": "3daff210294b711feb5217154ee7e7039be6e991",
+    "path": "analysis/jr3-even709-independent-53-phase-obstruction/PROOF.md",
+    "blob_oid": "f949be79cbad7997865dc3436108c86033a0e2b1",
+    "sha256": "bc5c492fb0ed0b36d60535b217fffc3815032ea270e0f8094516406c8aefd3b5",
+    "evidence_lines": [
+      211
+    ]
+  },
+  {
+    "pr": 3677,
+    "head_sha": "6f6502bf5ccaf367ef7e2b86c9b38eb421d667ba",
+    "path": "analysis/gap24-signed-critical-short-start-rms/README.md",
+    "blob_oid": "4af960f50f1ec80c1800fb18e3b2925c9bb83981",
+    "sha256": "81f56694f06357b129ce906d86ceeb500bef681bfb8e73ede0cc9cbbc60b8026",
+    "evidence_lines": [
+      43,
+      45
+    ]
+  },
+  {
+    "pr": 3682,
+    "head_sha": "b9503110f22dd1e7956bdc02c77c4986ce549225",
+    "path": "analysis/jr3-even709-exterior-descent-and-repair/PROOF.md",
+    "blob_oid": "ad53155b8990944ccb16dbd4a84c86febb18de9f",
+    "sha256": "882e71761a46c87d106014b683091ea611ef73f53a5ee995035409cdc29b7613",
+    "evidence_lines": [
+      177,
+      209,
+      226
+    ]
+  },
+  {
+    "pr": 3683,
+    "head_sha": "6524857b9a69ac336f031cb02d6ed7af19c6b774",
+    "path": "analysis/gap24-positive-cumulative-shell-envelope/README.md",
+    "blob_oid": "7071a44b1f725a70c9faa0469eee7080174ae55a",
+    "sha256": "cb0c5b964518f351cc36eb529df34cf9e5d460d3bcfb31eddb3166350834cbce",
+    "evidence_lines": [
+      47
+    ]
+  },
+  {
+    "pr": 3686,
+    "head_sha": "47eb5c2d45cb16f43ea2eaa70195232f810cd7af",
+    "path": "analysis/jr3-698471-primitive25-repair/PROOF.md",
+    "blob_oid": "bc83faa3d6ad2c8b6fa00987dfefaad77d3ba7e8",
+    "sha256": "1835952a83c6bb8d0532f24525cf69117483fb81d716bb52ebc57eb888107d7a",
+    "evidence_lines": [
+      147,
+      153,
+      200
+    ]
+  },
+  {
+    "pr": 3689,
+    "head_sha": "33cce3418addf80130555562ee1520eab7d98e0d",
+    "path": "analysis/jr3-698471-5-higher23-conductor/PROOF.md",
+    "blob_oid": "24fc7a60edb0436ac0b9168a486e35a2614c2e23",
+    "sha256": "37fe21d15774cff6f85f26ed643c8a131c8994635aa7c675f50a3baa81f4c126",
+    "evidence_lines": [
+      200,
+      215,
+      219
+    ]
+  },
+  {
+    "pr": 3693,
+    "head_sha": "6e744ec9fcd032d9e8d9514288f56ec7552aa6e0",
+    "path": "analysis/jr3-23squared-reciprocal29-repair/PROOF.md",
+    "blob_oid": "9d117f1f11b8c983882c4a943a6004107d66bfbc",
+    "sha256": "de11ee1b50d8316afba7871b2dc4803d400de428e9c2221222b06a938d4a6a62",
+    "evidence_lines": [
+      171,
+      173,
+      193
+    ]
+  },
+  {
+    "pr": 3696,
+    "head_sha": "7a3f365bb297fb8ad9c03108fdb97094d20e3641",
+    "path": "analysis/jr3-29-divisible-smooth81-uniform-repair/PROOF.md",
+    "blob_oid": "8546bf1132efe4e2643a00fd4fad3826395c151a",
+    "sha256": "cbcf65e0085414744a1fece84cba9a0120cff0478a099dd7977b034f303cb1f5",
+    "evidence_lines": [
+      48
+    ]
+  },
+  {
+    "pr": 3703,
+    "head_sha": "9e3f6df404a2d331906696315aab001e2d4978e3",
+    "path": "analysis/jr3-high3-47-phase-repair/PROOF.md",
+    "blob_oid": "3d7c8012571294cf40b617db75ca4d748b8c871c",
+    "sha256": "cad31796d37e46645f26469ed21e7e81fca5f0a20c0a0efc6cf72254f4b73fad",
+    "evidence_lines": [
+      118,
+      140
+    ]
+  },
+  {
+    "pr": 3708,
+    "head_sha": "9d2d2b8503aae3bf2c0356b8e1bd4f8783e2c9d1",
+    "path": "analysis/jr3-supported-arms-mixed-trace/PROOF.md",
+    "blob_oid": "747f66182d57bedb1ebc8e151b55ac119d4da6d5",
+    "sha256": "63494ab8429c63144c48439f9de694bd627a03241a317aeb0fabf95974ee4fd3",
+    "evidence_lines": [
+      72,
+      78,
+      189
+    ]
+  },
+  {
+    "pr": 3711,
+    "head_sha": "813ef2e0d9f12e5ce14ee7aa9a46aa861dd3e730",
+    "path": "analysis/jr3-supported-arms-quadratic-intersection/PROOF.md",
+    "blob_oid": "19391d0854acdbc48451903d600e8f41bfab82c6",
+    "sha256": "5c6c79828d330c7e2c678f0f6f3d446581941671f4e224465bbe68c3f453652e",
+    "evidence_lines": [
+      99,
+      112,
+      117
+    ]
+  },
+  {
+    "pr": 3714,
+    "head_sha": "b0f89911e89318fcfe427bf65e0b82e60a4a7684",
+    "path": "analysis/jr3-order53-joint-index-strong-divisibility/PROOF.md",
+    "blob_oid": "df29a543dafc2a666bd9a9ff5aac4994dfe52d98",
+    "sha256": "ae5ddd43b31ee277d8d00d596a4c8938c74af321c1c1f5996511bd12f041808d",
+    "evidence_lines": [
+      76,
+      96,
+      104
+    ]
+  },
+  {
+    "pr": 3717,
+    "head_sha": "8a31d50e4109813cd0dd5392a95dd1f811adebd4",
+    "path": "analysis/gap24-common-start-growing-native-row-mask/README.md",
+    "blob_oid": "51203405fc2b0be89a669b8ebbd8e34a0c48397f",
+    "sha256": "793a62b2c14ac4f0d46f9174750abd5342f7792383628a643d1eb14cef77af0a",
+    "evidence_lines": [
+      37
+    ]
+  },
+  {
+    "pr": 3729,
+    "head_sha": "4812922ceaaca845b59d21f87cdb61acac6e1da2",
+    "path": "analysis/wave3/R2/card.md",
+    "blob_oid": "7f1b90ff6d0d37b47e02f294a9272aec83a9b2b7",
+    "sha256": "a3769ba9e8b8fdbd7a8091efa39e29a7176d938acddcba6073a80049f77b5c1e",
+    "evidence_lines": [
+      22
+    ]
+  },
+  {
+    "pr": 3731,
+    "head_sha": "d7100501ad1a6bce88999055966fcb2d01354c4d",
+    "path": "analysis/wave3/R3/card.md",
+    "blob_oid": "e30478f09a1f95fafe02622cb3650e10a594feaf",
+    "sha256": "cb859cbb3e60cfa2db6f2636c7dd7eac13ef7eab71d009b09474312878033688",
+    "evidence_lines": [
+      18,
+      27
+    ]
+  },
+  {
+    "pr": 3734,
+    "head_sha": "d9f9a98f2657283e822c50981129b37e4ebd5d88",
+    "path": "analysis/wave3/W/A303656-Wave3.tex",
+    "blob_oid": "9c6b2e5b8a1e5c096d8c5e216e3d530d56537d11",
+    "sha256": "397e92c423b1e19a3d585d64f6a5f87709584bb923f88ecb50da193aaa8a7597",
+    "evidence_lines": [
+      119,
+      446
+    ]
+  },
+  {
+    "pr": 3736,
+    "head_sha": "b8c83cdd85da440eb3ee5064b83f94a16f4ab3fa",
+    "path": "analysis/wave3/W/A303656-Wave3.tex",
+    "blob_oid": "9c6b2e5b8a1e5c096d8c5e216e3d530d56537d11",
+    "sha256": "397e92c423b1e19a3d585d64f6a5f87709584bb923f88ecb50da193aaa8a7597",
+    "evidence_lines": [
+      119
+    ]
+  }
+]

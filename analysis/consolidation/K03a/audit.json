@@ -1,0 +1,77 @@
+{
+  "integrity": {
+    "batches": 40,
+    "rows": 3734,
+    "missing": 0,
+    "added_inverse_links": [
+      [
+        3268,
+        "superseded_by",
+        3285
+      ]
+    ]
+  },
+  "relations": {
+    "depends_on_prs": 4992,
+    "supersedes": 29,
+    "superseded_by": 29,
+    "spine_to_supporting_edges": 142,
+    "spines_with_supporting_dependencies": 61,
+    "depends_on_and_supersedes": [
+      [
+        1626,
+        1624
+      ]
+    ],
+    "supersession_targets_with_other_status": [
+      [
+        3285,
+        3268,
+        "SUPPORTING"
+      ]
+    ]
+  },
+  "evidence": {
+    "total": 8739,
+    "literal_digest": 8252,
+    "literal_head": 486,
+    "whitespace_only": 1,
+    "unresolved": 0,
+    "head_prs": 291,
+    "head_commits": 291,
+    "head_paths": 293,
+    "missing_blobs": 0,
+    "whitespace_only_details": [
+      {
+        "pr": 2926,
+        "line": 10,
+        "path": "analysis/d13-sign1-source-stock-allocation/README.md",
+        "quote": "rowU i divides stockR1 iff topBlock*knownP divides k.",
+        "source_line": "rowU i divides stockR1  iff  topBlock*knownP divides k."
+      }
+    ],
+    "unresolved_details": []
+  },
+  "supersession_candidates": {
+    "pairs": 46,
+    "mentions": 61,
+    "batches": 30,
+    "present_in_merged_ledger": [
+      [
+        3285,
+        3268
+      ]
+    ]
+  },
+  "sample": {
+    "total": 432,
+    "mandatory": 142,
+    "random": 290,
+    "parts": {
+      "P1": 108,
+      "P2": 108,
+      "P3": 108,
+      "P4": 108
+    }
+  }
+}
