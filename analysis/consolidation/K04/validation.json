@@ -1,0 +1,44 @@
+{
+  "frozen_seed_validator_scope": "Proposal B (includes all spine PRs)",
+  "frozen_seed_validator": {
+    "rows": 441,
+    "errors": 0,
+    "warnings": 0,
+    "status": {
+      "SPINE_CANDIDATE": 79,
+      "SUPPORTING": 361,
+      "INFRA": 1
+    },
+    "claim_type": {
+      "PROVED": 335,
+      "CONDITIONAL": 10,
+      "FINITE": 95,
+      "NONE": 1
+    }
+  },
+  "cycle_check": {
+    "final_ledger": {
+      "nodes": 3734,
+      "edges": 5000,
+      "cycles": 0
+    },
+    "spine_induced": {
+      "nodes": 79,
+      "edges": 55,
+      "cycles": 0
+    },
+    "closure_B": {
+      "nodes": 441,
+      "edges": 892,
+      "cycles": 0
+    }
+  },
+  "source_check": {
+    "exact_commits_for_both_plans_including_main": 445,
+    "spine_report_paragraphs_with_exact_git_blob_quotes": 79,
+    "spine_report_exact_git_blob_quotes": 187,
+    "g1_exact_exception_edges": 88,
+    "g1_exact_git_blob_endpoint_quotes": 176,
+    "w1_directed_pair_records": 46
+  }
+}
