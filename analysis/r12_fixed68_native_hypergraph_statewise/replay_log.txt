@@ -1,0 +1,51 @@
+(0, 0) covered 133 uncovered () minimum (190883783657, 101, (0, 3, 5, 6, 8))
+(0, 1) covered 133 uncovered () minimum (112758164444, 104, (1, 2, 4, 5, 8))
+(0, 2) covered 133 uncovered () minimum (237773512587, 68, (1, 4, 5, 7, 8))
+(0, 3) covered 133 uncovered () minimum (59778514949, 115, (0, 3, 4, 6, 7))
+(0, 4) covered 133 uncovered () minimum (230200902631, 52, (1, 2, 4, 7, 8))
+(0, 6) covered 133 uncovered () minimum (205195913217, 31, (0, 3, 5, 6, 8))
+(0, 8) covered 133 uncovered () minimum (213047627740, 47, (1, 4, 5, 7, 8))
+(0, 9) covered 133 uncovered () minimum (9912503434, 10, (0, 3, 4, 6, 7))
+(0, 10) covered 133 uncovered () minimum (230457755786, 59, (1, 2, 4, 7, 8))
+(0, 11) covered 133 uncovered () minimum (111092766948, 60, (1, 2, 4, 7, 8))
+(0, 12) covered 133 uncovered () minimum (228891416066, 73, (0, 3, 5, 6, 8))
+(0, 13) covered 133 uncovered () minimum (111411705529, 28, (0, 2, 3, 5, 8))
+(0, 14) covered 133 uncovered () minimum (200826183543, 33, (1, 4, 5, 7, 8))
+(0, 15) covered 133 uncovered () minimum (39323321913, 43, (0, 2, 3, 5, 6))
+(0, 16) covered 133 uncovered () minimum (207821380504, 108, (1, 2, 4, 7, 8))
+(1, 1) covered 133 uncovered () minimum (113615828473, 36, (1, 2, 4, 5, 8))
+(1, 2) covered 133 uncovered () minimum (75335546641, 119, (1, 2, 5, 7, 8))
+(1, 3) covered 133 uncovered () minimum (10359399185, 109, (1, 3, 4, 6, 7))
+(1, 4) covered 133 uncovered () minimum (75949398124, 57, (0, 2, 5, 6, 8))
+(1, 5) covered 133 uncovered () minimum (80332288415, 36, (0, 3, 4, 6, 7))
+(1, 7) covered 133 uncovered () minimum (91629964154, 85, (1, 2, 4, 5, 8))
+(1, 8) covered 133 uncovered () minimum (52956614309, 98, (1, 2, 5, 7, 8))
+(1, 10) covered 133 uncovered () minimum (74965539844, 64, (0, 2, 5, 6, 8))
+(1, 11) covered 133 uncovered () minimum (115991596496, 71, (0, 3, 4, 6, 7))
+(1, 13) covered 133 uncovered () minimum (112724846585, 29, (1, 2, 4, 5, 8))
+(1, 16) covered 133 uncovered () minimum (58830976612, 91, (0, 1, 3, 6, 7))
+(1, 17) covered 133 uncovered () minimum (92194796774, 50, (0, 3, 4, 6, 7))
+(0, 5) covered 133 uncovered () minimum (12201159164, 35, (0, 1, 7))
+(0, 7) covered 133 uncovered () minimum (28431930419, 6, (5, 7, 8))
+(0, 17) covered 133 uncovered () minimum (28225137304, 39, (1, 2, 4))
+(1, 14) covered 133 uncovered () minimum (50969914185, 0, (1, 2, 7, 8))
+hypergraph 0 7 3 3
+hypergraph 1 8 5/2 3
+hypergraph 2 8 5/2 3
+(1, 6) covered 133 uncovered () minimum (946948419, 53, (2, 2, 2, 4, 4, 5, 5, 5, 8, 8, 8))
+(1, 9) covered 133 uncovered () minimum (3772071170, 32, (0, 1, 3, 6))
+(1, 12) covered 133 uncovered () minimum (225544872, 6, (0, 3, 7))
+(1, 15) covered 133 uncovered () minimum (4831612682, 72, (2, 4, 5, 8))
+(1, 0) covered 128 uncovered (34, 41, 109, 118, 130) minimum (2303650499, 11, (2, 7, 8))
+common pair 34 (13, 31) -2131906219 native target 9405461468003061
+dual 34 (131,) 1 -2131906219
+statewise 41 ((0, 1, 6), (0, 6, 7)) (98257688, (10, 0, 150))
+dual 41 (9, 128) 7674393927/11696325847 -12793585245668507925/11696325847
+common pair 109 (22, 185) -2695068689 native target 39105236012402669
+dual 109 (70,) 1 -2695068689
+118 half (Fraction(132436859, 2), (10, 0, 43)) exact optimal left weight 5848162912/11696325837
+statewise 118 ((1, 3, 6), (3, 6, 7)) (1460641404, (10, 0, 43))
+dual 118 (87, 128) 2788845949/11696325837 774512345973911660/11696325837
+common pair 130 (22, 185) -3409035437 native target 23045409012775412
+dual 130 (42,) 1 -3409035437
+(1, 0) covered 130 uncovered (34, 109, 130) minimum (98257688, 41, ((0, 1, 6), (0, 6, 7)))
