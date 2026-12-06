@@ -1,0 +1,7 @@
+'NativeTerminal3693.literal_primitive_trace' depends on axioms: [propext]
+'NativeTerminal3693.native_reciprocal_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeTerminal3693.native_both_marked_odd' depends on axioms: [propext]
+'NativeTerminal3693.both_phases_frozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeTerminal3693.positive_phase8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeTerminal3693.positive_phase20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeTerminal3693.both_phases_locked' depends on axioms: [propext, Classical.choice, Quot.sound]
