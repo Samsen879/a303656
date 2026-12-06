@@ -1,0 +1,11 @@
+Wave 469 #765 source and frozen-input edge verified
+Z=Y+B CRT atoms [(4, 8), (17, 27), (38, 103), (39, 127), (57, 131), (50, 151)]
+nearest signed representative, period, preceding representative 1697015060 55891136376 -54194121316
+opposite sign: modulo-103 Y = 27 ; original receiver cube read 169744
+real endpoint Y=-B forces nonsquare X^2 mod 64 = 48
+literal G,J and G*r^2 4820708526852824712 6986392047 958626630327987194878410033500128698489288
+exact normalized upper coefficient 976193476689094282594501/96414170537056494240000 < 11
+all B=4*r*5^(C/2), r != 0: n>2H
+literal r: n-2H > 10^41*H for all factor choices
+literal near-CRT endpoint: D^2/(5Gq^2) < n0-2H < 11D^2/q^2
+literal n0 < 3^(2(K+U)) < 9^C < H^2
