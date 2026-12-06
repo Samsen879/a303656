@@ -1,0 +1,32 @@
+AnchorData.lean: OK
+Audit.lean: OK
+Controls.lean: OK
+Gaussian.lean: OK
+GateTable.lean: OK
+Kernel.lean: OK
+NativeAnchor.lean: OK
+README.md: OK
+SOURCE-PINS.json: OK
+extract_anchor.py: OK
+lean-toolchain: OK
+replay.sh: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Exact pinned anchor coordinates and native arithmetic reproduced.
+'D13Gaussian.oriented_traces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Gaussian.oriented_square_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Gaussian.quotient_from_products' depends on axioms: [propext, Quot.sound]
+'D13Gaussian.signed_phase_coprime' depends on axioms: [propext, Quot.sound]
+'D13Gaussian.positive_height_from_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Gaussian.witnesses_from_signed_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Gaussian.Native.exact_anchor_geometry' does not depend on any axioms
+'D13Gaussian.Native.exact_anchor_identity' depends on axioms: [propext]
+'D13Gaussian.Native.exact_anchor_traces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Gaussian.Native.original_stock_and_head' does not depend on any axioms
+'D13Gaussian.Native.original_sign1_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Gaussian.positive_layout' does not depend on any axioms
+'D13Gaussian.positive_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Gaussian.wrong_phase_layout' does not depend on any axioms
+'D13Gaussian.wrong_phase_rejected' depends on axioms: [propext, Quot.sound]
+'D13Gaussian.wrong_head_layout' does not depend on any axioms
+'D13Gaussian.wrong_head_rejected' depends on axioms: [propext, Quot.sound]
+Cold Lean replay passed with 17 audited declarations.
