@@ -1,0 +1,5 @@
+# Original D=13 fixed-U: close (769,35) with all 96 native windows
+
+The root replay recomputed all 96 complete modular products and compared the exact pinned residues. Four complete windows across the three original phases additionally agree with the old interpolation engine. The original signed seven-row controls and negative non-square qp3 controls remain unchanged. This closes this pair only. The modular superset enumerates 400,873,832 tagged addresses; the original ledger decreases by 7,981,288,411 and has five open pairs.
+
+Check `sha256sum -c SHA256SUMS`, then `python3 unpack_receipts.py`. For the three original non-retuned input archives, use the pinned [#2661 archive manifest and unpacker](https://github.com/Samsen879/a303656/tree/18b5f97427a4cb0548f3a7394600efd14fd3c070/analysis/d13-fixed-u-769-blocks-32-33) and copy their three generated ZIPs here. Then run the compiler and verifier commands in ORIGINAL-REPLAY.md (its first checksum line is already covered by this bundle). Full replay receipts and proof are included here.
