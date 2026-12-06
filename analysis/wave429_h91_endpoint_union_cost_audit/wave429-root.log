@@ -1,0 +1,21 @@
+native positive repair 1999999996448628 1000000004019995 3000000000468623 literal [((823, 2, 220),), ((823, 3, 501),)] G,U_out,U_in (0, 0, 0) repairs (0, 1) reads 1
+literal outgoing 125240 incoming floor 124777 row floor 132388 peak defect 7611 at left 2999999998717862 overlap sites 145266
+true signature lower bound 3407 3288 one survivor [1999999996826844] others 140171 winner lower 128507
+exact width 1999999990414888 row/endpoint/unmatched (109726, 142580, 132638) repair high/live/reads/net (59, 53, 54, 1) positive/negative (0, 53) signed sides (-26, -27) full right 125213 common union 53990 coincident 4971
+exact width 1999999992017877 row/endpoint/unmatched (109728, 142560, 132572) repair high/live/reads/net (58, 53, 54, 1) positive/negative (0, 53) signed sides (-26, -27) full right 125193 common union 53990 coincident 4994
+exact width 1999999993620866 row/endpoint/unmatched (109726, 142568, 132430) repair high/live/reads/net (59, 53, 54, 1) positive/negative (0, 53) signed sides (-26, -27) full right 125201 common union 53990 coincident 5069
+exact width 1999999995223855 row/endpoint/unmatched (109728, 142556, 132576) repair high/live/reads/net (58, 54, 55, 2) positive/negative (0, 54) signed sides (-26, -28) full right 125187 common union 53990 coincident 4990
+exact width 1999999996826844 row/endpoint/unmatched (121375, 131533, 123009) repair high/live/reads/net (67, 59, 60, 0) positive/negative (0, 58) signed sides (-29, -29) full right 125219 common union 59522 coincident 4262
+winner native multi-read [(1000000003426612, 2, (-1, 0))]
+exact width 1999999998429833 row/endpoint/unmatched (109728, 142612, 132766) repair high/live/reads/net (58, 56, 57, 4) positive/negative (0, 56) signed sides (-26, -30) full right 125239 common union 53990 coincident 4923
+exact width 2000000000032822 row/endpoint/unmatched (109726, 142555, 132757) repair high/live/reads/net (59, 56, 57, 4) positive/negative (0, 56) signed sides (-26, -30) full right 125182 common union 53990 coincident 4899
+exact width 2000000001635811 row/endpoint/unmatched (109726, 142536, 132730) repair high/live/reads/net (59, 53, 54, 1) positive/negative (0, 53) signed sides (-26, -27) full right 125169 common union 53990 coincident 4903
+exact width 2000000003238800 row/endpoint/unmatched (109728, 142627, 132725) repair high/live/reads/net (58, 49, 50, -3) positive/negative (0, 49) signed sides (-26, -23) full right 125268 common union 53990 coincident 4951
+native triple (1000000003002698, 1, 1, 1) [((6163, 1, 6096), (25799, 1, 14997)), ((6163, 1, 4345), (15139, 1, 2913))]
+native overlap control 1000000003013995 (2, 1, 1) [((2203, 1, 1944), (6163, 1, 3161), (10079, 1, 9283)), ((5987, 1, 1678), (6163, 1, 1410))]
+native overlap control 1000000003000325 (1, 1, 0) [((11839, 1, 1832),), ((41759, 1, 39022),)]
+exact width 2000000004841789 row/endpoint/unmatched (109726, 142560, 132642) repair high/live/reads/net (59, 57, 58, 5) positive/negative (0, 57) signed sides (-26, -31) full right 125185 common union 53990 coincident 4959
+exact width 2000000006444778 row/endpoint/unmatched (109722, 142596, 131370) repair high/live/reads/net (61, 53, 54, 1) positive/negative (0, 53) signed sides (-26, -27) full right 125229 common union 53990 coincident 5613
+exact width 2000000008047767 row/endpoint/unmatched (109728, 142531, 132635) repair high/live/reads/net (58, 53, 54, 1) positive/negative (0, 53) signed sides (-26, -27) full right 125164 common union 53990 coincident 4948
+exact width 2000000009650756 row/endpoint/unmatched (109726, 142600, 132694) repair high/live/reads/net (59, 54, 55, 2) positive/negative (0, 54) signed sides (-26, -28) full right 125231 common union 53990 coincident 4953
+verified primary all-width optimum; unmatched comparison among 13 only
