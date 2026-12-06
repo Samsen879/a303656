@@ -1,0 +1,264 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "predecessor": {
+    "pr": 3551,
+    "head": "cd7536a4a874e6ea3542cad5333f41ade9d19a25",
+    "path": "analysis/index-delta-3546-3550/INDEX.md",
+    "git_blob": "86c5745ef9b15b6d737b76e0793009fd1d530887",
+    "sha256": "6662bfc111041aeef5d92933b83740f2d9657db7ca5bb524639b7e95a2797f93"
+  },
+  "carry_priority": {
+    "prs": [
+      367,
+      356,
+      693,
+      765,
+      766,
+      767,
+      768,
+      769,
+      770,
+      771,
+      772,
+      773,
+      774
+    ],
+    "status": "inherited via #3551"
+  },
+  "entries": [
+    {
+      "pr": 3552,
+      "head": "65c09bbd15bc01086754a79abbe3c0f91d626a6d",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open draft",
+      "url": "https://github.com/Samsen879/a303656/tree/65c09bbd15bc01086754a79abbe3c0f91d626a6d/analysis/jr4-forty-return-gates",
+      "file_count": 5,
+      "name": "JR4 四十个互不重叠的返回门",
+      "proof": "对每个实际正整数模数 M，取完整返回阶 k=ord_M(T)，约定 ord₁(T)=1。四十门 H_i 各含三个素数。若某门的三个素数都不整除 k，则从原 Pell 轨道构成无穷非负指标进程，其上 T^j≡I mod M。原四移位 2、6、10、34 残差严格正，前三个在各自惰性素数处深度恰一，34 在另一个惰性素数处为固定奇深度。",
+      "boundary": "门的素数集合互不交叠，故 ω(k)≤39 足够，任意素因子幂次均可。令 B=∏ min H_i（130 个十进位、429 比特）。因 oddpart(k)≤M，每个实际 M<B 均有开启门。真实 M=B² 屏蔽全部四十门，仅说明此门法不覆盖该模数。",
+      "replay": "python3 -I -O -B replay.py | cmp - REPLAY.txt",
+      "new_check": "表中 117 个局部控制逐字回放，本轮另以二次环重算 +I/−I 数为 60/57、120 个不同门素数、B 位数及真实 ord₅₉(T)=58。",
+      "open": [
+        "所有返回阶的 JR4",
+        "原完整菜单"
+      ],
+      "numbers": {
+        "gate_count": 40,
+        "new_valuation_one_witnesses": 117,
+        "uniform_max_distinct_order_primes": 39,
+        "strict_modulus_cut": "1359266284787604532251441845607838946870853324580963754839331520196934720192361507861824484014544352303013897277248957684300450029",
+        "blocked_control": "M=B^2"
+      },
+      "dependencies": [
+        {
+          "pr": 3536,
+          "head": "836925fcd701228b11ccfadc9731c90cf5fc2ea4",
+          "path": "analysis/r10-05-fresh-lr34-jr3-reduction/PROOF.md",
+          "git_blob": "01031341852a178a22b5a00bede8fd914195d6cd",
+          "sha256": "9a06fd07e4c1c2b3d6ab8c9e2bff614bd95fadf2874c553ed42a0e1cd1351e36",
+          "role": "原 34 新惰性奇深度及同进程保留",
+          "status": "本轮字节读回"
+        },
+        {
+          "pr": 3544,
+          "head": "be1f46a91f2638798c0e97daebaa39e7cb7453cb",
+          "path": "analysis/jr4-native-joint-235-smooth-returns/PROOF.md",
+          "git_blob": "c94a8d60abe2f2cf0aa488d61072fc24b29b0cee",
+          "sha256": "b5bbe324babc11f64d24e7fb578011001aa11d859fc8ba6f599b3a12002f1042",
+          "role": "旧门与原四标签",
+          "status": "本轮字节读回"
+        }
+      ],
+      "replay_receipt": {
+        "path": "analysis/jr4-forty-return-gates/REPLAY.txt",
+        "sha256": "f20c7ea237ae105d7066aa103c8bfd27b9035b381800774800793c2abd87cc9c",
+        "byte_equal_this_audit": true
+      }
+    },
+    {
+      "pr": 3553,
+      "head": "abdf05a8b0dadf577e639b64abec0ec4151ad6a5",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open draft",
+      "url": "https://github.com/Samsen879/a303656/tree/abdf05a8b0dadf577e639b64abec0ec4151ad6a5/analysis/jr4-53-adic-next-digit",
+      "file_count": 4,
+      "name": "53 进各层下一位及四十门外实际族",
+      "proof": "对 τ=34,94 的原两二次根与每层 c≥1，中心化结果式因子 C 满足 (C+1)/53^c 分别为 42、24 mod 53，故 v₅₃(C+1)=c。另证同一点四移位的深一锁 3571、479、59、67，合并地址 R=1932378585632275800、周期 L=5524251813097840812，CRT 前提为 gcd(k,L)|R。",
+      "boundary": "每门选一个指定素数 h，取 G_h 为 T^h−I 的矩阵内容，实际 M₀=lcm_h G_h；所有 M=2^A M₀（A≥0）可接四锁，尽管原四十门全部关闭。统一 39 素因子保证保持原范围，高层原 Gaussian 奇赋值桥仍缺。",
+      "replay": "python3 -I -O -B replay.py table.txt | cmp - REPLAY.txt（table.txt 取 #3552 固定文件）",
+      "new_check": "回放确认 673886 位 M₀ 和四个非零原单位；本轮另算两嵌入 c=1,2,4 的下一位。全层量词由二项提升证明承担。",
+      "open": [
+        "统一 40 个不同素因子的门槛",
+        "更高层的原 Gaussian 奇深见证",
+        "一般 JR4"
+      ],
+      "numbers": {
+        "next_digits": {
+          "34": 42,
+          "94": 24
+        },
+        "v53_C_plus_1": "c for all c>=1",
+        "clock_address": "1932378585632275800",
+        "clock_period": "5524251813097840812",
+        "base_modulus_bits": 673886
+      },
+      "dependencies": [
+        {
+          "pr": 3544,
+          "head": "be1f46a91f2638798c0e97daebaa39e7cb7453cb",
+          "path": "analysis/jr4-native-joint-235-smooth-returns/PROOF.md",
+          "git_blob": "c94a8d60abe2f2cf0aa488d61072fc24b29b0cee",
+          "sha256": "b5bbe324babc11f64d24e7fb578011001aa11d859fc8ba6f599b3a12002f1042",
+          "role": "原 Pell 轨道与完整返回",
+          "status": "本轮字节读回"
+        },
+        {
+          "pr": 3552,
+          "head": "65c09bbd15bc01086754a79abbe3c0f91d626a6d",
+          "path": "analysis/jr4-forty-return-gates/table.txt",
+          "git_blob": "03abba3650a507b761231041733eb638811fe044",
+          "sha256": "ce05a8e5465c20027ff0a8b17d1e255ffe4483b81e6fe922848ac2e258bd9019",
+          "role": "40 门的对照及原表输入",
+          "status": "本轮字节读回"
+        }
+      ],
+      "replay_receipt": {
+        "path": "analysis/jr4-53-adic-next-digit/REPLAY.txt",
+        "sha256": "b840b4d1313b9ee6a7e90bc3dcd8b34345b877d435ad68803162b2826364389d",
+        "byte_equal_this_audit": true
+      }
+    },
+    {
+      "pr": 3554,
+      "head": "a57b5d934f12bf220728edd7c0458f85fc1aa64d",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open draft",
+      "url": "https://github.com/Samsen879/a303656/tree/a57b5d934f12bf220728edd7c0458f85fc1aa64d/analysis/jr4-29-clock-synchronization",
+      "file_count": 4,
+      "name": "实际偶阶、原锁同步及有限菜单判据",
+      "proof": "每个偶阶均实际可达，m≥2 时 M=y_m 的完整阶为 2m，阶 2 用 M=2。三个指定移位 10 的单行工具有各自精确可达域，却分别与原 211/479 的根相位冲突，冲突适用于所有非负指标。精确变动深度 E=v_p(y_{h_p})+v_p(D) 区分冻结与可提升的分支。",
+      "boundary": "对固定 211/479 锁，目标阶 v₂₉(k)=1 且 53,239∤k，有限移位 10 素数菜单统一同步当且仅当至少一原根分支通过 g_p|a、两旧相位及稳定奇深；失败时有实际偶阶反例。真商 m_p=29 全排，m_p=53 全排为锁定 211 的工具，m_p=239 只排一个候选。",
+      "replay": "python3 -I -O -B replay.py | cmp - REPLAY.txt",
+      "new_check": "真实 58 阶双锁、三个相位冲突、商 29/53 与 971 深度控制逐字回放；本轮另验 m=2…14 的真实阶 2m。",
+      "open": [
+        "其余实际商类",
+        "随 M 更换素数的同步",
+        "一般 JR4 与原完整菜单"
+      ],
+      "numbers": {
+        "target_order": "v29(k)=1 and 53,239 do not divide k",
+        "complete_quotients": [
+          29,
+          53
+        ],
+        "single_candidate_quotient": 239
+      },
+      "dependencies": [
+        {
+          "pr": 3544,
+          "head": "be1f46a91f2638798c0e97daebaa39e7cb7453cb",
+          "path": "analysis/jr4-native-joint-235-smooth-returns/PROOF.md",
+          "git_blob": "c94a8d60abe2f2cf0aa488d61072fc24b29b0cee",
+          "sha256": "b5bbe324babc11f64d24e7fb578011001aa11d859fc8ba6f599b3a12002f1042",
+          "role": "原 211/479 锁和相位",
+          "status": "本轮字节读回"
+        },
+        {
+          "pr": 3552,
+          "head": "65c09bbd15bc01086754a79abbe3c0f91d626a6d",
+          "path": "analysis/jr4-forty-return-gates/PROOF.md",
+          "git_blob": "1bce2e46289be05d57eaa59b4271705681d42834",
+          "sha256": "52c8eb9471a1d24649edd273d54759d50c67878f89004bf70a5af7a11250ebfa",
+          "role": "既有平滑模数族的覆盖比较",
+          "status": "本轮字节读回"
+        }
+      ],
+      "replay_receipt": {
+        "path": "analysis/jr4-29-clock-synchronization/REPLAY.txt",
+        "sha256": "a01b52b11f840b06fe9c0ac927894de916d1e2f9136503a0f6de44cfd3f30da9",
+        "byte_equal_this_audit": true
+      }
+    },
+    {
+      "pr": 3555,
+      "head": "3aed8070832c5965667485c36eb87c009539628b",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open draft",
+      "url": "https://github.com/Samsen879/a303656/tree/3aed8070832c5965667485c36eb87c009539628b/analysis/gap24-low-support-selected-projection",
+      "file_count": 4,
+      "name": "Gap-24 低负支撑所选子投影",
+      "proof": "固定 C>0、0<ε≤1/100，对所有充分大的实 X、每个原实起点 Z∈[X/3,X]、相位 73 与 181 分别。取原 H=CX^(2/3)、T=X/H、δ=ε/T、v=floor(X^(1/128))、D=v^29。只取 ab 整除所选 split 素数前缀 P(p) 且 b 含高段 [max(5,ceil(p^(3/4))),p] 的一个 split 素数的原字。保留双物理端点和原 Brun 归一化，合并相同 Laplace 特征空间后，原开带 X^(1/6)<t<X^(3/8) 的该子投影净值逐窗 ≥−o(Ha_v)。",
+      "boundary": "固定 b=5 的新总变差界只在 |t−T|<L_X（L_X=T a_v/[D(1+log D)^4(log X)^2]），界 O(Ha_v/(log X)^2)。两相位都有真实几何正负项与合并后谱系数的双号；单个非零中央谱原子的实际端点乘子可随起点取两号。窄带原子非空性、整个 b=5 开带、余下低池和全和符号仍开放。",
+      "replay": "python3 -I -B replay.py | cmp - replay.out",
+      "new_check": "有限投影秩 5/9，首壳 64/128 及原双号 401814 位样本逐字回放；本轮另算两个高段小块反控及 41/384、11/48 的幂差。谱存在性和逐窗估计来自分析证明。",
+      "open": [
+        "完整低负支撑池",
+        "b=5 全开带与窄带原子逐窗非空",
+        "合并物理净和的号",
+        "Boolean 结论及数值起点"
+      ],
+      "numbers": {
+        "phases": [
+          73,
+          181
+        ],
+        "base_phase_modulus": 216,
+        "selected_weight_bound": "-o(H a_v) for every native real start",
+        "b5_narrow_band_only": true,
+        "full_low_pool_closed": false
+      },
+      "dependencies": [
+        {
+          "pr": 3455,
+          "head": "85c17a187874eb83672d8a89fd085c77c9689ea9",
+          "path": "analysis/r8-04-gap24-continuous-spectrum-payments/LOCAL_SUPPORT_CONTINUOUS_PAYMENT.md",
+          "git_blob": "992aeb17e7967de26f51c8717a5dbbf2ddb41bba",
+          "sha256": "1e8c00d4d3ad7f5d302950bdd89233c5456df62115cd50e1db89988beb0eaf71",
+          "role": "原始行恒等式及 cusp 规范",
+          "status": "本轮字节读回"
+        },
+        {
+          "pr": 3539,
+          "head": "4013e990f32da8448badf6bc0c9c74fcaa89aec9",
+          "path": "analysis/r10-04-negative-discrete-support-tail/README.md",
+          "git_blob": "84705646e6a9986178f11ed4331bc02dc678b90b",
+          "sha256": "f7b1488667cbc11152930ae9d5dc4e6d04a71da8c4df98e57fc2ac9ec0ee22b0",
+          "role": "原同投影接口、字、端原子及连续谱宿主",
+          "status": "本轮字节读回"
+        },
+        {
+          "pr": 3546,
+          "head": "9b8df23f62a2b172e35c97fa64afad0a18fb6490",
+          "path": "analysis/gap24-polylog-negative-discrete-tail/README.md",
+          "git_blob": "813d8c1ad1d286c43bc4e6fb10b8a80cb9c1bddc",
+          "sha256": "867d2efe93cb6dbad8ef7de98078ca1a38544e81a678b2c32d349abb0091270a",
+          "role": "只作高/低分界",
+          "status": "本轮字节读回"
+        }
+      ],
+      "replay_receipt": {
+        "path": "analysis/gap24-low-support-selected-projection/replay.out",
+        "sha256": "30bff2349385eefb553b7022190f7cecc0cbfe9f00c51e318b1a87967d56720e",
+        "byte_equal_this_audit": true
+      }
+    }
+  ],
+  "audit": {
+    "draft_files": 17,
+    "predecessor_files_read": 4,
+    "external_dependency_files_read": 5,
+    "unique_commit_paths": 26,
+    "manifests_matched": 4,
+    "byte_equal_replays": [
+      3552,
+      3553,
+      3554,
+      3555
+    ],
+    "analytic_proofs_rerun": false,
+    "high_support_replayed": false,
+    "frontier": "inherited via #3551",
+    "unavailable_web_counted": false
+  }
+}
