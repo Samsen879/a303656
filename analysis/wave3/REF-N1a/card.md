@@ -1,0 +1,24 @@
+=== REFEREE CARD ===
+
+**Report refereed (lane, session id, date):** Wave 3 N1a，审稿会话 `W3-REF-N1a`，2026-12-04。**总判定 ACCEPT。** R2 达到 **TARGET REACHED**，R3 提交报告，R4 结卡。被审报告的完整 head 为 `75a9f606000b77cfa6592e15880e9d2fdc8e21af`，ACP packet #50 的核对 head 为 `4548059e32dbbec29cc6bf597bea3591698a380c`，frozen main 为 `21ca85cc4eb2058ea165ceedabeb60425532a54d`。R1、R2 有记录的墙钟区间合计 **9 分 33 秒**。R3、R4 未单独计时，平台没有可核验的净研究时长记录，不能认证 90 分钟。[固定 N1a 报告](https://github.com/Samsen879/a303656/blob/75a9f606000b77cfa6592e15880e9d2fdc8e21af/analysis/wave3/N1a/REPORT.md)
+
+**Claims and verdicts (one line each):**
+
+- **ACCEPT — Same-coset bound。** 对每个奇数 \(M>1\)、素数 \(p\) 满足 \(M\mid p-1\)、阶为 \(M\) 的子群 \(H\le\mathbb F_p^\times\) 及 \(u,z\in\mathbb F_p^\times\)，\((uH)^2\) 中满足 \(x+y=z\) 的有序对至多有 \((M+1)/2\) 个。包括 odd composite \(M\) 和指定的 inert-prime 范围。
+- **ACCEPT — Gcd-and-derivative proof。** 缩放后取 \(w=z/u\)，公共根数 \(N\) 等于 gcd 的次数。若 \(N>0\)，令 \(d=M-N\)，共同的 \(d+1\) 阶导数首项系数为 \((-1)^M\prod_{j=M}^{M+d}j\ne0\)，因 \(M+d\le2M-1<p\)。其次数恰为 \(M-1\)，在不同的 \(0,w\) 处各有至少 \(N-1\) 重根，故 \(2(N-1)\le M-1\)。[固定证明，第 11–17 行](https://github.com/Samsen879/a303656/blob/75a9f606000b77cfa6592e15880e9d2fdc8e21af/analysis/wave3/N1a/REPORT.md#L11-L17)
+- **ACCEPT — Attribution。** Betsumiya、Hirasaka、Komatsu、Munemasa，*Upper bounds on cyclotomic numbers*，Theorem 1.1(i)。取 \(q=p,\ k=M,\ C_0=H,\ C_j=wH\)，由 \(r=x/y\) 得 \(N=(0,j)\)。原定理要求特征 \(p>3k/2-1\)，此处 \(p\ge2M+1\) 已满足。数值上界已有出处。[原论文](https://arxiv.org/pdf/1109.6539)
+- **ACCEPT — Sharp in general。** \(p=11,M=5,u=1,z=10\) 恰有 \((1,9),(5,5),(9,1)\) 三个有序解，统一上界取等。等号无需对每组 \((M,p)\) 都能达到。
+- **ACCEPT — §5.3 的条件性 fibre transport。** 对奇素数 \(M\)，若完整 \(M\times M\) 指数乘积上的映射 \((s,t)\mapsto(X(s),Y(t))\) 双射到 \(A\times B\)，其中 \(A,B\) 是阶 \(M\) 子群的 cosets，则非零目标在 \(A=B\) 时至多命中 \((M+1)/2\) 点，占比至多 \((M+1)/(2M^2)\)；在 \(A\ne B\) 时至多命中 \((M-1)/2\) 点。[L4](https://github.com/Samsen879/a303656/blob/4548059e32dbbec29cc6bf597bea3591698a380c/analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L91-L102) · [§5.3](https://github.com/Samsen879/a303656/blob/4548059e32dbbec29cc6bf597bea3591698a380c/analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L253-L257)
+- **ACCEPT — Zero target；REJECT 将非零界延至零目标。** 零目标在 \(B=-A\) 时恰有 \(M\) 解，其余为 0。原底数 \(p=7,M=3,c=(0,1)\) 给出 \(9^a+5\cdot25^b\equiv0\iff a\equiv1+2b\pmod3\)，是一条完整的三点直线。
+- **REJECT — 将单块点界延至高层整层、低位投影或任意 lift 截面。** 原底数 \(p=19,M=3,c=(0,0),z=2\) 的两个指数周期均为 9。整个 \(9\times9\) quotient 有五解，模 3 投影有四点，截面 \(\{0,7,8\}\times\{0,4,2\}\) 有三解；合法 terminal block \(a\equiv b\equiv2\pmod3\) 恰有两解。四项使用同一目标。
+- **ACCEPT — §5.3 的局部直线数推论。** 在同一张 first-level 平面上，若 \(M+s\) 条 traces 覆盖全部 \(M^2\) 点，其中 \(L\) 条为完整直线、其余各至多有 \((M+1)/2\) 点，则 \(L\ge M-s-\lfloor2s/(M-1)\rfloor\)。当 \(s=0\) 时，全部 \(M\) 条线须平行。
+
+**Most dangerous step:** 从两个边际双射推断联合双射。必须核对每个值对在所数指数格点中恰有一个原像，并核对值域确为 coset。上述 \(p=19\) 截面甚至具有真正的坐标乘积，两个值映射也都双射到同一个集合 \(\{1,4,17\}\)，但该集合含 \(1\) 且不同于阶 3 子群 \(\{1,7,11\}\)，故三解可以同时出现。
+
+**Corrected statements (if any):** 固定 N1a 定理无需修订。§5.3 的点界须注明非零目标和 coset 乘积条件，非空零目标计作完整直线。另有一处 **FIXABLE** 的旧 packet 文字省略：L4 第 98 行的系数反证还需比较 \(T^{M-3}\) 项。N1a 的导数证明独立于该步骤。[L4 原文，第 93–102 行](https://github.com/Samsen879/a303656/blob/4548059e32dbbec29cc6bf597bea3591698a380c/analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L93-L102)
+
+**Citations not verified:** 无。指定报告、固定 packet 的 L4 与 §5.3，以及所引论文的定义和 Theorem 1.1(i) 均已核对原文。
+
+**What still needs a second referee:** N1a 指定局部结论没有遗留证明义务。**Global (N) 的兼容性仍开放。** 对每个固定 admissible parity class、每个有限 inert-prime 集 \(T\) 和每组预定目标 \((z_p)_{p\in T}\)，每个 \(z_p\) 须在所有 lower fibres 上保持固定，而避开全部目标的指数对须对所有 \(p\in T\) 共享。局部点数界没有完成这一同时选择。[ACP 原量词，第 54–59 行](https://github.com/Samsen879/a303656/blob/4548059e32dbbec29cc6bf597bea3591698a380c/analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L54-L59)
+
+=== END CARD ===

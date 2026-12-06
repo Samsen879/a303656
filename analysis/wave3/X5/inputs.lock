@@ -1,0 +1,245 @@
+{
+  "repository": "https://github.com/Samsen879/a303656.git",
+  "targets": [
+    {
+      "target": "#166",
+      "claimed": "664964/10^9",
+      "sources": [
+        {
+          "pr": 166,
+          "commit": "e758a42be8f61cc3ee5091f3ee6e2b04a195aefe",
+          "sha256": {
+            "analysis/squarefree_zero_665/EXPLICIT_TERMINAL_ZERO_BOUND.md": "fc8c5d26b51010ac361ce5c270416f15f069a4505bef6df8fed5af5a43b7ff49",
+            "analysis/squarefree_zero_665/LINEAR_CONDITIONAL_VARIANCE.md": "780650ba7a67d9cbc1e0acea76f06cfaec19bf96fd6b2a3cdd9e767b80558816",
+            "analysis/squarefree_zero_665/README.md": "5b9a2407bc5da29270cac66f417d55d47c572953337d51121dfab74eb56b84f6",
+            "analysis/squarefree_zero_665/canonical_control.json": "cc27dea5293930bbbc02dd73e5ef7bb617ae7fd1711cbad85a6976ffe5985d6d",
+            "analysis/squarefree_zero_665/canonical_control_independent.py": "7db9c939434e90eca8289e6634d6c054e1f8074a8d8b3472e75c9347b1017c51",
+            "analysis/squarefree_zero_665/explicit_native_tail.py": "8c3091801db48655b6dcea29da281e33d14424d1be0c1fa3355ec52191712adf",
+            "analysis/squarefree_zero_665/explicit_native_tail_independent.py": "66e8df3e8644454bb3af7770a27513d947cfb6a6531dd6c132ba97b39f7c4c2c",
+            "analysis/squarefree_zero_665/explicit_tail_verify.py": "4eee7275cc199b3b637c76f62f7853a557013e21295954a4706229cfb5bc62be",
+            "analysis/squarefree_zero_665/independent_extension35803_check.py": "b4027ed3ced64ea45084b1c8b685b8ea89ebf76eb382ff8c8d39cef40c5ba425",
+            "analysis/squarefree_zero_665/refined17_robust_independent.py": "970f4eaa9420e89d23a34b590733d239afd7b02fbdaa0c05ce1fdb1c731c86a4",
+            "analysis/squarefree_zero_665/replay_665.py": "5a95f7894a225966eb1e530b4dcc8c50b95e20a4029aeea445baffa90b54e0e3",
+            "analysis/squarefree_zero_665/sf35803_extension_certificate.json.gz": "3700141f7ecac7b7cc20e4e4f0a1e304e841a0b994e347ec8b8975cead04e540",
+            "analysis/squarefree_zero_665/sf35803_rows.json.gz": "e15f502ab1335979a25f939ef2f7083418e8b72d54478dc83e3533a13dbd5a28"
+          }
+        }
+      ],
+      "commands": [
+        {
+          "cwd": "analysis/squarefree_zero_665",
+          "argv": [
+            "python3",
+            "replay_665.py"
+          ]
+        }
+      ]
+    },
+    {
+      "target": "#238",
+      "claimed": "227803047565269/10^18 230534015944024/10^18",
+      "sources": [
+        {
+          "pr": 238,
+          "commit": "2fb236f820e5e9cea70e4fa71f9f661f1abf6f4a",
+          "sha256": {
+            "analysis/r12_joint_phase_228ppm/README.md": "6f93c4e25c4f668b90f05b42b8b29e84ff7cfd0a1e342f653790151f03c4243e",
+            "analysis/r12_joint_phase_228ppm/verify_228.py": "47f2a91d0abd80aa1ce734429297ed1765511aaf0b72f8ca947de3bba2fc38c2"
+          }
+        }
+      ],
+      "git_inputs": {
+        "commit": "e758a42be8f61cc3ee5091f3ee6e2b04a195aefe",
+        "files": [
+          "analysis/squarefree_zero_665/sf35803_rows.json.gz",
+          "analysis/squarefree_zero_665/sf35803_extension_certificate.json.gz",
+          "analysis/squarefree_zero_665/independent_extension35803_check.py",
+          "analysis/squarefree_zero_665/refined17_robust_independent.py"
+        ]
+      },
+      "analytic_inputs": [
+        {
+          "pr": 208,
+          "commit": "44bbb5b97bad5ff75649cb48895be9ed92d0f390"
+        },
+        {
+          "pr": 212,
+          "commit": "6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60"
+        }
+      ],
+      "commands": [
+        {
+          "cwd": "analysis/r12_joint_phase_228ppm",
+          "argv": [
+            "python3",
+            "verify_228.py",
+            "$REPO"
+          ]
+        }
+      ]
+    },
+    {
+      "target": "#1529",
+      "claimed": "224.202027299178 ppm",
+      "sources": [
+        {
+          "pr": 1529,
+          "commit": "dde725a74d7c85258f0a086ea28888298dd135af",
+          "sha256": {
+            "analysis/crt-three-row-all-physical-addresses/README.md": "6249e773c6a03d8481ca7926e06451e88fa2a68972b4beae4e8106a7a808ccb9",
+            "analysis/crt-three-row-all-physical-addresses/all_project379.py": "9d1e1d05f80025093346f1855792660a00ad1699c351791721bbe90a91ba4ef6",
+            "analysis/crt-three-row-all-physical-addresses/replay_log.txt": "ac032f15e6d3c188f6204c274e3c982e4c3782a007aa86a82d99c09ee8ca7d15"
+          }
+        },
+        {
+          "pr": 1491,
+          "commit": "8fc36471b3d8b48e5e61a4cb7991e8ab696d0a4c",
+          "sha256": {
+            "analysis/a303656-zero-event-paid-seven-two-row-capacity/pair379.py": "b6e962a09ca4ade407022366be640a65e44b8389d91897cacb584745e9324382"
+          }
+        },
+        {
+          "pr": 1488,
+          "commit": "52a45c62a70c9ea889cac0c9e3dbee2237d4671d",
+          "sha256": {
+            "analysis/a303656-zero-event-paid-seven-actual-phase-winner/phase379.py": "fa6920e7a11d98877c858f2c54823e4754c6369e8291fae9f056e92ef1058aec"
+          }
+        },
+        {
+          "pr": 367,
+          "commit": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+          "sha256": {
+            "analysis/.r12_weighted_integration/replay.py": "ed24fce486e16634b514d7aae09830b81285b24501cab1c828f1a62e987948e1"
+          }
+        }
+      ],
+      "analytic_inputs": [
+        {
+          "pr": 208,
+          "commit": "44bbb5b97bad5ff75649cb48895be9ed92d0f390"
+        },
+        {
+          "pr": 212,
+          "commit": "6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60"
+        },
+        {
+          "pr": 238,
+          "commit": "2fb236f820e5e9cea70e4fa71f9f661f1abf6f4a"
+        },
+        {
+          "pr": 1484,
+          "commit": "07fae0785f49e42c7834d71d8e4ace1ab4853c81"
+        }
+      ],
+      "commands": [
+        {
+          "cwd": "analysis/crt-three-row-all-physical-addresses",
+          "env": {
+            "OPENBLAS_NUM_THREADS": "1"
+          },
+          "argv": [
+            "python3",
+            "-I",
+            "all_project379.py",
+            "../a303656-zero-event-paid-seven-two-row-capacity/pair379.py",
+            "../a303656-zero-event-paid-seven-actual-phase-winner/phase379.py",
+            "../.r12_weighted_integration/replay.py"
+          ]
+        }
+      ],
+      "provenance_refs": [
+        {
+          "pr": 1520,
+          "commit": "d94cb68f2e1ed41d6db1924a28d6455c13435d8a"
+        },
+        {
+          "pr": 1522,
+          "commit": "71f50cfcac66c225b66aa1b789e0ac0027804eca"
+        }
+      ]
+    },
+    {
+      "target": "#2056",
+      "claimed": "224.201827084073 ppm",
+      "sources": [
+        {
+          "pr": 2056,
+          "commit": "adbde2cf4290dd8c2b7bee74fcd436da6edc9ccc",
+          "sha256": {
+            "analysis/analysis/pro_all43_strict_asymptotic/README.md": "fc13c4bbae2f5a270a36bfe690b35c8a345b5f9a53529ff29b279229888b48a0",
+            "analysis/analysis/pro_all43_strict_asymptotic/all43-proof.md": "911b48c308fb1cbc98c342e83d5a9d4905517684d58c9974d456239b5f6869c7",
+            "analysis/analysis/pro_all43_strict_asymptotic/independent-audit.md": "746610f7887ac8496e410be50565ee064508f7bffb6b01c29014c14a6fb04f9d",
+            "analysis/analysis/pro_all43_strict_asymptotic/marker.cpp": "e50ac3895d4d66e9ff43964a5fe68d1ab9cf66666e7b4dd1b42d7bf6762c6cf5",
+            "analysis/analysis/pro_all43_strict_asymptotic/projection-gate.md": "735f1469bb44fd36c56ff884c93d351b16686a2869f030c4681830748422d9f7",
+            "analysis/analysis/pro_all43_strict_asymptotic/replay.py": "2bd723cdb984cf3d57ed762553db1d0c8646bd2f50dde0647582f22fecefb481",
+            "analysis/analysis/pro_all43_strict_asymptotic/slice-totals.json": "7e588e3f8970a4279108586fc69b68e03690e377eec666512beba5e809665be8",
+            "analysis/analysis/pro_all43_strict_asymptotic/winner-counts.json": "4ec7472d1fb1a4a4cb372cbe19f2f136abaf8258840d115275a862baa2823b13"
+          }
+        },
+        {
+          "pr": 1592,
+          "commit": "27496280c675f3af9ed72a1aeb078505c6a8a8a2",
+          "sha256": {
+            "analysis/multiplicative-order-double-exponential-threshold/slice-totals.json": "7e588e3f8970a4279108586fc69b68e03690e377eec666512beba5e809665be8"
+          }
+        }
+      ],
+      "analytic_inputs": [
+        {
+          "pr": 208,
+          "commit": "44bbb5b97bad5ff75649cb48895be9ed92d0f390"
+        },
+        {
+          "pr": 212,
+          "commit": "6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60"
+        },
+        {
+          "pr": 1177,
+          "commit": "d287b230ec84ce2b5ee4de55316ba8538bb95ec4"
+        },
+        {
+          "pr": 1529,
+          "commit": "dde725a74d7c85258f0a086ea28888298dd135af"
+        }
+      ],
+      "commands": [
+        {
+          "cwd": "analysis/analysis/pro_all43_strict_asymptotic",
+          "argv": [
+            "cmp",
+            "slice-totals.json",
+            "../../multiplicative-order-double-exponential-threshold/slice-totals.json"
+          ]
+        },
+        {
+          "cwd": "analysis/analysis/pro_all43_strict_asymptotic",
+          "argv": [
+            "g++",
+            "-O3",
+            "-std=c++17",
+            "marker.cpp",
+            "-o",
+            "marker"
+          ]
+        },
+        {
+          "cwd": "analysis/analysis/pro_all43_strict_asymptotic",
+          "argv": [
+            "./marker"
+          ]
+        },
+        {
+          "cwd": "analysis/analysis/pro_all43_strict_asymptotic",
+          "env": {
+            "OPENBLAS_NUM_THREADS": "1"
+          },
+          "argv": [
+            "python3",
+            "-I",
+            "replay.py"
+          ]
+        }
+      ]
+    }
+  ]
+}
