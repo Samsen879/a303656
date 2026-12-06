@@ -1,0 +1,151 @@
+A303656 independent theorem index, Wave 392
+Varying reduced numerators in the original squarefree signed gap-24 packet
+
+Verified #3000 at a3983935d4ea6410f339b8fdf30ee6ced1f5c912.
+For fixed C>0, 0<beta<1/87 and 0<eta<2/3, use H=C X^(2/3), v=X^beta,
+L=1+log X, every real X/3<=Z<=X, and either original phase 73,181 mod 216.
+The estimates are sums of the absolute values of individual complex
+signed modes at reduced k/D, with eligible squarefree split D>1.
+The numerator and reduced-frequency cutoffs below cover both physical
+sharp transforms and smoothing with X^eta<=B<=H, uniformly. This
+prices the stated packets. Other reduced denominators, other higher
+modes, and the every-start Boolean lower bound remain open. Historical
+priorities #367, #356, #693 and #765 through #774, and the established
+explicit-onset frontier, carry forward.
+
+Immutable sources and SHA-256 fingerprints
+  #3000 a3983935d4ea6410f339b8fdf30ee6ced1f5c912
+    analysis/gap24_varying_reduced_numerator_packet
+    PROOF.md 77264227c9329a4e74d894a15e4d10297cccd49471730bacaa29b321fa80d1ab
+    ROOT_REPLAY.txt 1691809d4794dd39e08d075fbca2d182ab617ee2bef0f82c9515fc08deea7fa5
+    SHA256SUMS.txt 8507faeaf41f99366a25237fdf933d0db70c53ff5d76c3e1a6974cea3a1e7e12
+    SOURCES.md 36e638cf716a7d382dbfd457b6673bc975f89a1f50ba1da97167481ada7e54ed
+    replay.py c81de464086c4bc2a43c9981d76abb1eff33e0760727482d765b45bcc1440dfc
+  #2995 662d5ef29cc97e7508f94fc05f5f4d2734faf74a, exact marked squarefree antecedent
+    PROOF.md 87c41f9f5ef0e8611a46dc84d09ff1f529984b7da45557e25a4872fe48d7c7a8
+    replay.py 50c6d999c3ad839bdcd25db4d8c41ceeb341a16efcd385feeeaae75f8088dd8a
+  #2276 e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb, actual signed weights
+    O4_round4_proof.md 826870b57d485686f15f59ce73e39c9add15a55005a757398e21a9fe44a26775
+  #2353 a1b996637cd56b0de19fe82d7cece9bebefa1d55, original endpoint smoothing
+    README.md d105349bff68e429921e9b80c168f30294d365436fcd8c2bd898b59c3f032c2a
+  Composite Kloosterman bound, equation (1.4), https://doi.org/10.1112/jlms.70291
+
+Original weights and variable gcd. In the determinant-six chart let
+n=6/g, sb-tc=n, A=s^2+t^2, x=(sc+tb)/A, and a0=g^2 A+n^2/A-12.
+Bottom shifts j give m=a0+A(x+j)^2. The reduced frequency k/D with
+gcd(k,D)=1 appears at d=Df exactly, with h=108 kf. The original CRT
+factor is the mod-108 phase density, the active bottom-character sum
+normalized by 1/D, and the original optional signed sum over f
+with factors y(p)R_p(A)/p. The two root targets modulo any split p
+are disjoint, with the same local root count as Wave 391.
+
+At signed pivot sigma q, use a=gcd(D,q), Q=aq, m0=D/a. Squarefree D
+gives gcd(m0,Q)=1. The inverse coefficient before multiplication
+is K_a=s b_*-n in the s chart or n+t c_* in the t chart. It is
+congruent to a signed n modulo q. Each prime of a is coprime to
+k and n, so neither extra shared digits nor the CRT inverse of m0
+change the gcd at primes of a. The exact identity is
+gcd(k sigma inv(m0) K_a,Q)=gcd(kn,q)<=n gcd(k,q). It holds at every
+shared-pivot valuation and for both signs. The normalized coprime
+character has L1 Fourier norm <=4^omega(m0)/sqrt(m0) by Parseval,
+uniformly in k. The a-mark branches cost 4^omega(a) after their
+1/a normalization. The optional bound is O(L^12) and real twists
+complete modulo Q with one more logarithm. The resulting prefix
+bound is O(4^omega(D) L^13 (a/sqrt(D)) sqrt(q) tau(aq)
+sqrt(gcd(k,q))), in agreement with the inherited mark construction.
+
+Positive expansion and both tails. For p^j the J term is
+p^(j/2)-p^((j-1)/2), with J(1)=1. Multiplication gives
+sqrt(gcd(k,t))=sum_{d|gcd(|k|,t)} J(d), all J(d)>=0.
+For each fixed shared a, q=at and gcd(k,a)=1. Widen to all a|q
+after taking the positive bound, use tau(a^2t)<=3^omega(a) tau(t),
+and expand t=d ell. The prefix prefactor is sqrt(a/d) tau(d)J(d)
+before the ell^-1/2 sum. If ad>T there is no term. Otherwise
+the tau sum through T/(ad) leaves sqrt(T) tau(d)J(d)/d and
+the ordinary logarithm. The upper tail has prefactor
+a^-1/2 d^-3/2 tau(d)J(d). At ad<=R the ell^-3/2 tail from
+R/(ad) leaves R^-1/2 tau(d)J(d)/d and the ordinary logarithm.
+At ad>R the sum starts at one and converges. Its prefactor is
+already <=R^-1/2 tau(d)J(d)/d, so these divisors are retained.
+For G(k)=sum_{d||k|} tau(d)J(d)/d, summing via floor(K/d)
+gives <=K sum tau(d)J(d)/d^2 <=K zeta(3/2)^2. Thus numerator
+averaging costs a bounded mean even across the two cutoffs.
+
+Endpoint details. Write lambda=|k|/D and use
+A_*=4(1+C)^2 max(1,lambda^2 X^(1/3)). For A<A_* and
+lambda<=X^(1/12), both literal endpoint disks are in the bulk
+because A_*=O_C(X^(1/2)). The positive scales mu_i increase,
+and (mu_1-mu_0)/mu_0=O(H/X) by rationalizing the bulk square
+roots. The multiplier profile is bounded, Lipschitz, and supported
+where |lambda/mu_i|<=20. If one multiplier is nonzero, the larger
+scale mu_1 has lambda/mu_1<=20, so
+|lambda/mu_0-lambda/mu_1|=O(H/X). If both are zero the multiplier
+difference vanishes. Its product with the disk transform is
+O((H/X) min(sqrt(X/A),1/lambda)), at most O(H/sqrt(AX)).
+The unfiltered difference is also O(H/sqrt(AX)); bounded
+amplitudes give min(1/lambda,H/sqrt(AX)) for both differences.
+Summing A^-1/2 up to A_* costs sqrt(A_*), by a dyadic lattice count.
+
+For A>=A_* the original plateau contains the frequency at either
+nonempty endpoint. If A<X/108, the bulk term sqrt(A X/6)/B
+suffices. Otherwise sqrt(A/B) is of order at least X^(1/6),
+which is enough. Both endpoint radii F_i decrease with A for large
+X and A>=1. Their difference is A^-1/2 times the difference of
+the two positive-part square roots in a0. This inner function
+increases until a0=Z and decreases until a0=Z+H. For the bounded
+cutoff regime one may split the A interval once at A=n/g, since
+a0'(A)=g^2-n^2/A^2 can change sign there. This supplies at most
+two monotone pieces in the composition and leaves the variation
+bound unchanged. The difference costs sqrt(H)/q through the turns
+and H/(q sqrt(X)) in the smaller-q bulk. The cosine average on
+the segment adds variation O(lambda sqrt(X)/q). The smooth phase
+variation O(lambda/q^2) is bounded under the A_* cutoff. Both
+endpoint coefficients vanish once both disks are empty.
+
+Payments and exponents. Combine the endpoint variation and the
+two gcd-weighted pivot bounds. Summing 3^omega(a) over a|D
+gives 4^omega(D). The large-row per-mode charge is bounded by
+X^(7/12) L^14 tau_16(D) G(k)(1+lambda)/sqrt(D). Its middle pivot
+term uses H lambda/sqrt(max(1,lambda X^(1/6))) <=
+H X^(-1/12) sqrt(lambda). The small-row charge is
+L^4 tau_4(D)(X^(1/6)+lambda X^(1/3))/D. With
+K_D=min(K,Lambda D), only K_D>=1 contributes.
+The common numerator sum uses K_D+K_D^2/D by the mean of G(k)
+and the elementary unweighted count. Use K_D<=K for (A), then
+the two large-row terms cost K sqrt(Y) L^29 and K^2 L^14
+times X^(7/12). The smaller terms are X^(1/6) K L^8 and
+X^(1/3) K^2 L^4. For K=floor(X^(1/30)), Y=floor(X^(1/12)),
+the powers are 79/120, 13/20, 1/5, 2/5. Use K_D<=Lambda D for
+(B), giving X^(7/12) Lambda(1+Lambda) Y^(3/2) L^29 and
+(X^(1/6) Lambda+X^(1/3) Lambda^2) Y L^7. At Lambda=1 and
+Y=floor(X^(1/20)) the powers are 79/120, 13/60, 23/60.
+Both strict power gaps from H are 1/120 before logarithms.
+The original support already excludes D>v^29.
+
+For physical counts the lower closed disk is subtracted from
+the upper closed disk. Exact equality at the lower endpoint is
+excluded and exact equality at the upper one is included. A
+singleton's Lebesgue transform is zero. The full signed atom
+at a real endpoint is zero unless integral and is then
+O_delta(X^delta) by the two-square and divisor bounds. It is a
+single full-sum correction, as is the inherited O(B/log v)
+smoothing comparison. Neither is allocated to individual modes.
+
+Independent replay. Verified the five Git blob IDs and SHA manifest
+and reproduced the public ROOT_REPLAY.txt byte for byte. Native
+D=1105 exercises two shared primes and one coprime prime, with
+gcd(k,q)>1 at an unshared prime. At k=49 the new s and t charts
+q=15925 and 31850 have inverse gcd 49 and 98 versus 1 and 2
+at numerator 1. Both signed arguments and all 48 actual marks
+pass, as do the literal d=D and d=29D phase histograms, whose
+partial signed factor is 511/551. The nonreduced k=1183 retains
+gcd 1183 or 2366 versus 91 or 182 and its actual denominator
+reduces to 85. Exact symbolic surd folds cover ad>T and ad>R
+and the numerator mean rearrangement. Real enlarged native
+rows meet both actual schedules at beta=1/100 and C=1 and
+verify both turning controls and both endpoint directions in
+both phases. The finite controls supplement the analytic proof.
+
+Local reproducible controls
+  wave392-input/independent.py SHA-256 ed527fe90c480bda00780efd3d66ff3ac8a5ca228cca07231bfcd16189bf29b8
+  wave392-input/independent.log SHA-256 57207c93056678eeaad7d898fbb170a5ed8e7c739c33be9c0613b255139c397a
