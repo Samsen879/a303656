@@ -1,0 +1,5 @@
+# Exact coverage of the eleven designated original K5(7) charts
+
+This atlas covers only index 14, j=9, twist=1, x0=1 and the eleven specified chart fingerprints. It certifies an exhaustive 160,939-key image mod 11^4 of the original roots mod 11^16, with 146,388 ordinary keys and 14,551 zero-address keys, and a separate total of 341·11^39 original coordinate roots. It is not a statement for the entire parent j=9 or the whole conjecture. The seventh chart is the only chart with 112 missing ambient keys: 90 zero and 22 ordinary. Their sorted SHA256 is bb7a8da6be490f481cce2a35a993d751506edd61577394788094b8af35766cf9.
+
+The included replay packages are same-directory siblings. See `a303656-k57-merged-audit/README.md` to run all charts or just chart 6 and the mod-121 atlas. The root independently replayed all nine later ordinary charts, the eleven-chart index, and the actual seventh missing-key witnesses. The first two charts and zero images are frozen prior work #1257, #1258, #1278 and #1293.

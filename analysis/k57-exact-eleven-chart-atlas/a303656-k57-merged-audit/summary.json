@@ -1,0 +1,89 @@
+{
+  "scope": "index 14, j=9, K5(7), twist=1, x0=1, alpha=(1,47,9,0); eleven frozen charts",
+  "chart_columns": [
+    "index",
+    "ordinary_keys",
+    "zero_keys",
+    "sha256_python_repr_sorted_actual_keys"
+  ],
+  "charts": [
+    [
+      0,
+      13310,
+      1331,
+      "0734d2e7fe53bb6d9211acde781f8e90d4e85a5d2d03cbb78da86ca8b347cdc4"
+    ],
+    [
+      1,
+      13310,
+      1331,
+      "39cb21b6ef7a5184df794131f761098da2f6400de22038c26860bcf6c02ca206"
+    ],
+    [
+      2,
+      13310,
+      1331,
+      "c96c72a73d1ada40d472583be63fb744fba32e41e43a3c0ca0be51707d9bfa87"
+    ],
+    [
+      3,
+      13310,
+      1331,
+      "14185ef7868c3f88a994ef9874dfa8638e77b19ad518d8f1700304864966dc49"
+    ],
+    [
+      4,
+      13310,
+      1331,
+      "8add3c230419fa63cfc9fc4e3a99bd4974f4679c11ff47a2efb9351f323f8fdb"
+    ],
+    [
+      5,
+      13310,
+      1331,
+      "98c3c6c759823380a02f2309d89c2d60db00710daf319af1df4fc7fb622ed164"
+    ],
+    [
+      6,
+      13288,
+      1241,
+      "f82ee94e1c2d1feab5904ae3725ed2591361106d25276354219a461f6113c8c0"
+    ],
+    [
+      7,
+      13310,
+      1331,
+      "9859184a1a632b995f42d67206c24f2a6d472d42c455b8696c5f75ca26ee11b9"
+    ],
+    [
+      8,
+      13310,
+      1331,
+      "f5d8f4ebca5f8e93cc9391ed6fa76d329f11a00725200794a4cc631346603348"
+    ],
+    [
+      9,
+      13310,
+      1331,
+      "bc46d78fd801e0c24923af37225b5f3d951443c60c11b0dbc3b853635665ca5a"
+    ],
+    [
+      10,
+      13310,
+      1331,
+      "b2d14c7725ae96d22e65cf9aa83367f19138da3ae33642c30c8151375b0f846a"
+    ]
+  ],
+  "ordinary_keys": 146388,
+  "zero_keys": 14551,
+  "actual_keys": 160939,
+  "ambient_keys": 161051,
+  "holes": {
+    "ordinary": 22,
+    "zero": 90
+  },
+  "holes_sha256_python_repr_sorted_keys": "bb7a8da6be490f481cce2a35a993d751506edd61577394788094b8af35766cf9",
+  "chart_ledger_sha256_python_repr_sorted_tuples": "6283496c9de161ab6a094d32bd8aef8ee0bc49345c27ba2e9f9a913a4592a520",
+  "original_roots_mod_11_16": "14030369226134545059825700370818045344410431",
+  "atlas_sha256_python_repr_sorted_entries": "179bc9a173d8604ee1f3bf8016eecb5d252698a52addbd5d342a2f7acb4f4a89"
+}
