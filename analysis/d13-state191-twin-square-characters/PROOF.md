@@ -1,0 +1,11 @@
+# Two original square characters and a factorization-free state-191 filter
+
+Use the original fixed-U shallow j=1 state 191, signed (222241,1), preserving the exact quotient e=E*u with u=p*q and Q=N/E. Set a=gQ, b=13HE and Delta_± to the two original square radicands at trace squared (a-b)^2. If a nonzero genuine order label ell is reused by the other factor's plus-one half, then u=-1 modulo ell. Thus (a/u-bu)^2=(a-b)^2 modulo ell, forcing both nonzero character symbols (Delta_±/ell) to be +1. This applies in either physical direction; it does not apply to a label that has not been reused. The four observed sign combinations on actual prime labels show the two quadratic characters are distinct and neither suffices alone. Nonzero +1 reads admit local lifts, not a global solution.
+
+For j=v_ell(u+1) and lambda=v_ell(b^2-a^2), the exact identity T^2-(a-b)^2=(u^2-1)*(b^2-a^2/u^2) gives the fixed square radicands modulo ell^(j+min(j,lambda)). An odd valuation or nonsquare leading unit below this retained depth suffices to exclude.
+
+The original label 292021 yields (+,-), and so its entire one-way-reuse subcase is excluded. In contrast 266677 yields (+,+) but its exact projected power gcd against true stock equals one, which excludes it on separate grounds. Neither statement asserts full one-way closure.
+
+For arbitrary native u, with or without reused labels, let D_+=(u+1)/2 and D_-=odd(u-1). Remove all factors shared with each Delta separately by repeated gcd. The final odd D' divides u^2-1 and is coprime to Delta. Any actual integer square must give Jacobi symbol +1 modulo D'. This is a valid rejection test without factoring either odd part. The two actual phase-and-height-projected nonreuse controls in check.py are rejected by opposite pairs of signs on D_+. These are not true stock divisors.
+
+For replay supply the exact pinned axes.json from [this immutable source](https://github.com/Samsen879/a303656/blob/541339a9b57c213cdcf2bb21b1c9ccc3a9db7b24/analysis/r5-p6-original-d13-seven-two-middle-witnesses/axes.json), and run python3 -I -B check.py AXES_JSON. A surviving Jacobi symbol is not an integer square; all true stock, original exact quotient and physical obligations are retained.
