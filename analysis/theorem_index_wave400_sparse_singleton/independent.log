@@ -1,0 +1,12 @@
+addresses 387009786 incoming 68649185 nine 6343 all 5042
+CRT modulus 239835013864787 wheel dimensions (34757393, 73728) (6900259, 52800)
+nine min/max 228571 386960395 all min/max 228571 386960395
+old first candidate 1 failed at [31, 37, 61, 79, 89]
+first nine-only candidate 426235 failed at [7]
+first thirteen-only rejection 4921562 v mod 13 0
+fixed residues for v (17, 12) (19, 5) wrong u mod 17 1
+first fully gated u 216180711359387090449745 stock gcd 1 stock remainder 3815843587122968787197
+exact stock hits [] nonunits [] integral original quotients []
+candidate digest 864947f49e1ba91f56acd6822e726b971a8627e551f08c3bb032a8ef0e7bf8c3
+scalar stream digest 41abe24a51907c52837dda1a733ba99606e59bd34bf98df1a297f15376c6b296
+PASS inclusive wrap, four literal slices, exact divisor and partial-gcd controls
