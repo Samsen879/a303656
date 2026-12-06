@@ -1,0 +1,12 @@
+I=(26,53] labels=[(0, 2)],[(1, 2), (3, 0)] shifts=26,28 half-gap=1 even=[4, 4, 2] odd=[0, 0, 0]
+I=(26,53] labels=[(2, 0)],[(1, 2), (3, 0)] shifts=10,28 half-gap=9 even=[4, 4, 2] odd=[0, 0, 0]
+I=(26,53] labels=[(1, 1)],[(1, 2), (3, 0)] shifts=8,28 half-gap=10 even=[2, 2, 2] odd=[6, 2, 4]
+I=(26,53] labels=[(1, 2), (3, 0)],[(1, 2), (3, 0)] shifts=28,28 half-gap=0 even=[12, 8, 12] odd=[8, 4, 24]
+PASS physical half-cuts, odd-gap determinant matrices, and labelled equal shifts
+n mod 6=0 lower=[0.046535166084, 0.046535166085] upper=[0.048967503331, 0.048967503332]
+n mod 6=1 lower=[0.019114746826, 0.019114746827] upper=[0.020651139110, 0.020651139111]
+n mod 6=2 lower=[0.019963747605, 0.019963747606] upper=[0.021806506461, 0.021806506462]
+n mod 6=3 lower=[0.048751486545, 0.048751486546] upper=[0.050799377599, 0.050799377600]
+n mod 6=4 lower=[0.019905955366, 0.019905955367] upper=[0.021748697708, 0.021748697709]
+n mod 6=5 lower=[0.019163401468, 0.019163401469] upper=[0.020699793752, 0.020699793753]
+PASS positive tails after coefficientwise subtraction and directed interval intersection
