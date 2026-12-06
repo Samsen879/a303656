@@ -1,0 +1,9 @@
+same 47 signed gates in both phases: 27 explicit and 20 elementary
+t+36: old 23 | value, new value mod 23 = 13; new mod 719^2 = 436433
+2t+73 mod 4259^2 (both) = 17108403
+new edge residues 2t-31 mod 1447^2, 2t+89 mod 383^2 = 1590253 36002
+wrong-sign control 2t+31 mod 1447 = 62
+all 17 odd-order tests passed; odd exponent moduli: [3, 21, 33, 95, 253, 473, 2211, 5253, 5671]
+37 excluded offsets in 0..44; norm offsets: (0, 5, 9, 16, 17, 18, 26, 29)
+fixed shift mod 16 = 4; +13 torus witness (p,s,residue) = (23, 3, 230)
+physical seed control (unprotected): N=t+11 = 444365752646088011 in slice 11

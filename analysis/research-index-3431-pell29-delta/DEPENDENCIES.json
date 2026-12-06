@@ -1,0 +1,113 @@
+{
+  "schema": "a303656.audit-index-delta.v1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "pins": [
+    {
+      "pr": 239,
+      "commit": "c89bbda84d9a7e1b7b16e2dff4fc7e80ec05e21a",
+      "path": "analysis/r12_joint_frontier_348437/README.md",
+      "git_blob": "91890ef9ba59ac4ca94d0ac00729aa97fd318f0f"
+    },
+    {
+      "pr": 356,
+      "commit": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+      "path": "analysis/r12_global_fixed68_fibre_discounts/README.md",
+      "git_blob": "3c08f8abb03c404e9f9b492847465843cb5289d8"
+    },
+    {
+      "pr": 3431,
+      "commit": "5fd2c7b05522ab86e4afdfc5a9b9922fd124594b",
+      "path": "analysis/research-index-3426-356-wing-delta/DEPENDENCIES.json",
+      "git_blob": "a10a5022476790aaf36805b542c41c49030402b8"
+    },
+    {
+      "pr": 763,
+      "commit": "231fb6aa5f07aaddc0c014d30c81f6292c3a3b4e",
+      "path": "analysis/r12-pell150-distinct-seven-positive-family/README.md",
+      "git_blob": "92b01601c763950d8f82ac952aca3ad920321b1a"
+    },
+    {
+      "pr": 766,
+      "commit": "f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb",
+      "path": "analysis/r12-pell29-eight-positive-genus-one-selection/README.md",
+      "git_blob": "be2caf643fc73184970aa34067ab54bc8f44c8fd"
+    },
+    {
+      "pr": 766,
+      "commit": "f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb",
+      "path": "analysis/r12-pell29-eight-positive-genus-one-selection/verify.py",
+      "git_blob": "f0aea002e0460d446db6eb44d3884ccb5da651dc"
+    },
+    {
+      "pr": 770,
+      "commit": "bb5e809b506b05692852c142f88338d964804f4b",
+      "path": "analysis/r12-pell29-third-offset-obstructions-and-second-phase/README.md",
+      "git_blob": "55645966517def896de9c0a368ac107e1df13f06"
+    },
+    {
+      "pr": 770,
+      "commit": "bb5e809b506b05692852c142f88338d964804f4b",
+      "path": "analysis/r12-pell29-third-offset-obstructions-and-second-phase/verify.py",
+      "git_blob": "af474c7cdaf217e6c86f197e7178444bcd9a735e"
+    },
+    {
+      "pr": 367,
+      "commit": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "git_blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a"
+    },
+    {
+      "pr": 3328,
+      "commit": "8665f226d01d26ab98e57d6265552c8081f9e70c",
+      "path": "analysis/wave469-priority-765-774-dependency-graph/A303656_Wave469_graph.json",
+      "git_blob": "354a51769980b72acbc16884e442a893636cb416"
+    }
+  ],
+  "edges": [
+    {
+      "from": 239,
+      "to": 356,
+      "review": 3431,
+      "status": "inherited from a prior independent replay",
+      "scope": "All 36 phases and forbidden-residue assignments and every finite eligible requested wing set q>101, p<2 q^(e+1), before parent selection. The 4788 corner certificate is itself inherited.",
+      "control": {
+        "q": 163,
+        "depth": 2,
+        "retained": 54443,
+        "released": 478243,
+        "additional": 6854803,
+        "premature_step_hit": 19185
+      },
+      "public_review_manifest_sha256": "db91c6f7ef14c966633688e7e7ec354599f9282b4bc85275c79beadc2dc4747a"
+    },
+    {
+      "from": 766,
+      "to": 770,
+      "method": 763,
+      "status": "independent exact cold replay and lift proof",
+      "scope": "Fixed original Pell-29 torus; each fixed C=eta^(R+Mk) with k>=0 in the second published phase, every positive integer power m and offsets 0..44. Exactly eight uniform rational Gaussian norms. Each published physical phase retains its 47 signed nonnorm labels with its own stock witnesses.",
+      "bad_transport": {
+        "label": [
+          1,
+          36
+        ],
+        "old_prime": 23,
+        "new_mod_23": 13,
+        "new_prime": 719,
+        "new_mod_prime_squared": 436433
+      },
+      "unresolved": "Isolated integer Gaussian norm at +13 anywhere in the second full protected phase."
+    },
+    {
+      "from": 770,
+      "to": 367,
+      "status": "physical comparison only; dependency not established",
+      "scope": "The +9 norm supplies t+11 in the residue-11 slice of the literal half-open dyadic window. The analytic limsup and other slices belong to #367."
+    }
+  ],
+  "carried_index": [
+    "#765–774 from #3328",
+    "the independently checked #693 fixed q=4 closure remains at #3431; no new assertion in this delta"
+  ]
+}
