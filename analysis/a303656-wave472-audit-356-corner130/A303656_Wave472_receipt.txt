@@ -1,0 +1,9 @@
+Phase (1,0), target 130: legal (1,4,5,7,8), selected (5,7,8), extra ban x=4 mod 9.
+Common rectangle 2025 x 75, domain denominator 50625, weighted mixed grid 405 x 3 agrees.
+Literal (22,185) pair: row 31 x=14 mod 15, row 271 lifts (5,0),(11,1); overlap zero.
+t= 13: delta=0 cap=74/375 pair=(22,185) independence misses 832/74655 n=135243444374432503
+t= 42: delta=0 cap=2003/10125 pair=(22,185) independence misses 62816/5599125 n=23045409012775412
+t= 48: delta=0 cap=2003/10125 pair=(22,185) independence misses 62816/5599125 n=153069300459929424
+t= 70: delta=0 cap=2003/10125 pair=(22,185) independence misses 62816/5599125 n=3122393387808265
+t=148: delta=0 cap=74/375 pair=(22,185) independence misses 832/74655 n=155166459999399650
+t=154: delta=0 cap=74/375 pair=(22,185) independence misses 832/74655 n=114271848979730243
