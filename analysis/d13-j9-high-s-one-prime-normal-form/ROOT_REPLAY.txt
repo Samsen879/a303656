@@ -1,0 +1,18 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+receiver=1694572635 low_s=1588372 wide_s=471315330545295571
+owner CRT (label, modulus, tag-1 residue, tag-17 residue): [(29, 144, 49, 113), (30, 144, 49, 113), (31, 16, 1, 1), (32, 432, 49, 113), (33, 432, 49, 113), (35, 144, 49, 113)]
+archived exact divisor: e=6065816916062199861209125813070686788456503315399162885777 s=137213152757453504378975397521 u=1 tag=17 local-j=2 both-square-tests=reject
+'HighOnePrime.prime_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighOnePrime.prime_below_square_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighOnePrime.prime_owner' depends on axioms: [propext, Quot.sound]
+'HighOnePrime.owners_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighOnePrime.recovered_quotient' depends on axioms: [propext, Quot.sound]
+'HighOnePrime.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighOnePrime.owner_dvd_product' depends on axioms: [propext]
+'HighOnePrime.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighOnePrime.Checks.native_bounds' does not depend on any axioms
+'HighOnePrime.Checks.synthetic_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighOnePrime.Checks.synthetic_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighOnePrime.Checks.square_floor_sharp' depends on axioms: [propext, Quot.sound]
+'HighOnePrime.Checks.changed_upper_constant_rejected' does not depend on any axioms
+Cold replay passed. Audited 13 declarations.
