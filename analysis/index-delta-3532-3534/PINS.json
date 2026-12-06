@@ -1,0 +1,372 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "previous_index": {
+    "pr": 3531,
+    "head": "28e057f6af3839fd385c5bf532c90ed19c209b1c",
+    "index_blob": {
+      "path": "analysis/index-delta-3524-3530/INDEX.md",
+      "sha": "ff91671a4e7922a09aa58bfb114fb042cca01825",
+      "size": 7354
+    },
+    "manifest_blob": {
+      "path": "analysis/index-delta-3524-3530/SHA256SUMS.txt",
+      "sha": "8560b08b5295137daff1b795d4d4b1a31531d9d0",
+      "size": 231
+    },
+    "scope": "Antecedent identity only. No existing priority or whole-window status changed."
+  },
+  "scope": [
+    3532,
+    3533,
+    3534
+  ],
+  "precise_readback": {
+    "matched_commit_files": 23,
+    "matched_public_input_pins_3533": 8,
+    "vendored_equal_files_3534": 3,
+    "received_transcript_report_counts": {
+      "3532": 14,
+      "3534": 15
+    },
+    "mismatches": []
+  },
+  "entries": [
+    {
+      "pr": 3532,
+      "head": "227bc53f95a05210b630802a1a7f68f43d9e251f",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "root": "analysis/lean-weighted-squareclass-transfer-28-34",
+      "retrieve": "https://github.com/Samsen879/a303656/tree/227bc53f95a05210b630802a1a7f68f43d9e251f/analysis/lean-weighted-squareclass-transfer-28-34",
+      "blob_checks": [
+        {
+          "path": "analysis/lean-weighted-squareclass-transfer-28-34/LEAN_OUTPUT.txt",
+          "size": 1182,
+          "git_blob": "155927a51ad7fd7d1613757f645de7679835896e",
+          "sha256": "136d4d37d07ec2918185cbdc4dec63fc57143bba418a96854558a15edf13ec93"
+        },
+        {
+          "path": "analysis/lean-weighted-squareclass-transfer-28-34/NativeTransfer34.lean",
+          "size": 1457,
+          "git_blob": "c6122009df2dc34b225e6b1a4a6b4cd6df009981",
+          "sha256": "261e69416114ec1c1c86ef6e1d3f7da95888d11f6992d1c52eec60d49abc96dd"
+        },
+        {
+          "path": "analysis/lean-weighted-squareclass-transfer-28-34/OriginalSquareclass.lean",
+          "size": 5989,
+          "git_blob": "7ecd0689fb18d98c4cc0dd90de88555b2d929750",
+          "sha256": "45b0b83bac6da3a35501edc351927dae1617af4f5b5a5d70a08b5dff5a90b12a"
+        },
+        {
+          "path": "analysis/lean-weighted-squareclass-transfer-28-34/README.zh.md",
+          "size": 5279,
+          "git_blob": "b1214193e9ba1b7ac68a5f6acb85f052a9437f9a",
+          "sha256": "01373f0b722835d1aa5ad1dca9e3e506af2f283bf6b978c7dc8d5f6cfb636dcb"
+        },
+        {
+          "path": "analysis/lean-weighted-squareclass-transfer-28-34/SHA256SUMS",
+          "size": 588,
+          "git_blob": "eeadb85cb1b61b15c3af82cee182e2d49463bcbb",
+          "sha256": "d04fcdf5a6d8184c93236b8097cd507bf29412ddd26d222c8c6e96d1211a55af"
+        },
+        {
+          "path": "analysis/lean-weighted-squareclass-transfer-28-34/SquareclassTransfer.lean",
+          "size": 3062,
+          "git_blob": "405f4702605d9685239a22ae6aed124427771ce9",
+          "sha256": "e9eb5a0aab5652dc55a7a18de601cdea35896d573a6cd9fd0777db427fdfbaf3"
+        },
+        {
+          "path": "analysis/lean-weighted-squareclass-transfer-28-34/lean-toolchain",
+          "size": 25,
+          "git_blob": "4c685fa085fa1c66103533e992fc82c014a12142",
+          "sha256": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028"
+        },
+        {
+          "path": "analysis/lean-weighted-squareclass-transfer-28-34/replay.sh",
+          "size": 805,
+          "git_blob": "3f921c49d3729d6d28f88c1605ce7e19116cd5ea",
+          "sha256": "95f29aa9ce576e921efa38385e9249f303a909fd4bf1de212f8d28395b70b616"
+        }
+      ],
+      "scope": "Two original complete 7/42 layers: shifts 4,32 -> 28 (labels 1,2 and 3,0); shifts 82,26 -> 34 (label 2,2). Success labels and the specified positive Pell suborbits. The weighted lemma allows zero coordinates and uses a positive common weight.",
+      "proof_level": "Lean universal algebraic transfer and declared exact source/target and Pell growth lemmas. Positive 7-adic valuation interpretation for the new layer is external prose at this head.",
+      "prior_replay": "Independent complete cold Lean 4.28.0 compile and exact transcript from the release; not rerun for this delta.",
+      "fresh": "Package manifest, source archive and four source-file hashes, declaration reports, independent label and small native arithmetic controls.",
+      "replay": "bash replay.sh",
+      "edges": [
+        {
+          "role": "Original full 7/42 layer from audited local R9-05 evidence",
+          "archive": "A303656_R9_05.zip",
+          "sha256": "35de0a241df6e0da6a15bbef08643dc54522ba06c9e3e24554d36e242e7fad70",
+          "files": {
+            "R9_05_REPORT.zh.md": "305e5fe6130bc02436054952fd946e367e4abf519d43dac518d659afe99bbfcb",
+            "agents/audit/PELL_FAILURE_STRATUM.md": "71e7cd271a2513e77ff84f2fa2cb25a550fd768b94a5553c4dc6b02c24578120",
+            "replay_minimal.py": "4a9a1f5e9ebb1d79fddefb750324288d2aae9c2d7e84f4d9687cb459030e2da8",
+            "PROVENANCE.json": "13fafbe442f439900012c866f2acac7e31d702764d2970e881ab7a1dcae89301"
+          }
+        }
+      ],
+      "open": [
+        "all positive Pell orbit classification",
+        "generic failure-row implication",
+        "70/42 JR4",
+        "original conjecture"
+      ],
+      "toolchain": {
+        "Lean": "4.28.0",
+        "commit": "7e01a1bf5c70fc6167d49c345d3bf80596e9a79b",
+        "linux_release_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd"
+      }
+    },
+    {
+      "pr": 3533,
+      "head": "e72e8a4b5b8398b42f2529df9f100d7f8b9eede8",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "root": "analysis/d13-f36-gap-square-tail",
+      "retrieve": "https://github.com/Samsen879/a303656/tree/e72e8a4b5b8398b42f2529df9f100d7f8b9eede8/analysis/d13-f36-gap-square-tail",
+      "blob_checks": [
+        {
+          "path": "analysis/d13-f36-gap-square-tail/README.md",
+          "size": 5903,
+          "git_blob": "ad71dd6a5527b9b3a0725187e313ed866b16ee5f",
+          "sha256": "800f7c149601dc71ed31ec05f8cc830c18b884eebdcb9eea45203c06370ea555"
+        },
+        {
+          "path": "analysis/d13-f36-gap-square-tail/SHA256SUMS",
+          "size": 310,
+          "git_blob": "42f2da354d62eef2fce0f43ac4d2bc1c4537bf85",
+          "sha256": "0b4cacb1b6c03a7c4007de6948829b740983b661bdb84e3c5a4c3eb307276449"
+        },
+        {
+          "path": "analysis/d13-f36-gap-square-tail/receipt.json",
+          "size": 2328,
+          "git_blob": "2e2e69b9b4b5cd470db22baa217aff9e5880145b",
+          "sha256": "e87c034ac7540f289ea1051e948da07b94db3ab78cd9f0170995b1fdce04944a"
+        },
+        {
+          "path": "analysis/d13-f36-gap-square-tail/replay.py",
+          "size": 11609,
+          "git_blob": "2b52ad2091b15134e97bab423cdead174a7033b5",
+          "sha256": "acd111d8341d6ad9570e9d534e76ef1f808b607a34ed6acf2b710fbd95a80a7e"
+        },
+        {
+          "path": "analysis/d13-f36-gap-square-tail/sources.json",
+          "size": 2011,
+          "git_blob": "a3cfec206ba7381e0ad642d4f86ecead05c65154",
+          "sha256": "d1802f9ac07d20784a3fbd4f56f4f7e92e38e660b96a009b1b0555d34e2631a8"
+        }
+      ],
+      "scope": "Receiver 1694572635, f36 tau=19486, both original directed cuts and squares, two specified same-point line divisions, k=N/e. v17=4, v19>=5, v3>=7825, h is a nonzero square mod17 and a unit mod19.",
+      "proof_level": "Complete necessary projected CRT cover as a proof, with separate exact product-gcd certificate; the stock gcd lemma accounts for multiplicities.",
+      "prior_replay": "Independent cold replay of two full projections (256 CRT classes, 12,987 original candidate addresses), two products, end/omission/adverse controls, gcd 0x7b1596a390305acfb61 (75 bits). The old nonsquare tail was not traversed.",
+      "fresh": "All 8 input SHA-256 pins, independent digit owner set and owner sum from receipt, bit-length fields, omission control, v17=3 control fields, equality of original cuts and old h=2449 adverse digests. No new candidate enumeration or product-gcd run.",
+      "replay": "python3 -I -B replay.py INPUTS PHASE.py STOCK.py STOCK_RECEIPT.json TRANSFER_RECEIPT.json OUTSIDE17.py | cmp - receipt.json",
+      "edges": [
+        {
+          "pr": 3494,
+          "role": "original out-of-band stock-positive control",
+          "head": "ef22cd488388df743cd7d8018076599ba6a6565d"
+        },
+        {
+          "pr": 3508,
+          "role": "same-point signed gap identity",
+          "head": "30bf7a3cd538a7c8f7fff42df684fe56bba31155"
+        },
+        {
+          "pr": 3524,
+          "role": "frozen physical cuts and projected variable/interface",
+          "head": "39521e5718e0f693b936ea2c49044df5ba14890b"
+        },
+        {
+          "pr": 3530,
+          "role": "complementary nonsquare tail and fixed h=2449 projection control",
+          "head": "87432cc46409c72f3806e471114cec1bed757f86"
+        }
+      ],
+      "open": [
+        "uncovered lower-depth h classes, other ternary caps or phases",
+        "full original D13"
+      ],
+      "immutable_inputs": [
+        {
+          "role": "axes.json",
+          "ref": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+          "size": 36967,
+          "git_blob": "08803af8305d7f7917a19729838fd394c43eda70",
+          "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88"
+        },
+        {
+          "role": "bridge_case.json",
+          "ref": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+          "size": 82833,
+          "git_blob": "a829f0be622dde75383a7dd86ec90de28efca9c5",
+          "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6"
+        },
+        {
+          "role": "phase",
+          "ref": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "size": 10590,
+          "git_blob": "e85e328f1bcddcdcb90921cb0ca5321649f68dec",
+          "sha256": "302690798d831228200d1a7672c903e2408d1f0070d21098e53674de989ad285"
+        },
+        {
+          "role": "stock",
+          "ref": "39521e5718e0f693b936ea2c49044df5ba14890b",
+          "path": "analysis/d13-f36-gap-target-stock/replay.py",
+          "size": 10572,
+          "git_blob": "62f18d60800ebe464e6bdcfc3ef91704a5ffaf21",
+          "sha256": "3b3ee0a04e20c9890d499e1ea87b76f930cf784cc143816d17ee926e61c16207"
+        },
+        {
+          "role": "stock_receipt",
+          "ref": "39521e5718e0f693b936ea2c49044df5ba14890b",
+          "path": "analysis/d13-f36-gap-target-stock/receipt.json",
+          "size": 2122,
+          "git_blob": "500fdbe6681cda65b36e78103de3015c1ec223bc",
+          "sha256": "db2b749a3217bd87096fa1446b261bbf7fc9f3f50c9ac55ac0dce3eff647e448"
+        },
+        {
+          "role": "transfer_receipt",
+          "ref": "87432cc46409c72f3806e471114cec1bed757f86",
+          "path": "analysis/d13-f36-gap-signature-transfer/receipt.json",
+          "size": 1566,
+          "git_blob": "15f08e9f5cc8123b5b8cba5a8ba6c7dfc405cb0e",
+          "sha256": "b4cb4a7b98a7f4a6f64d9564335cbb617f228b143178f92326f2d4cdaaec003b"
+        },
+        {
+          "role": "outside17",
+          "ref": "ef22cd488388df743cd7d8018076599ba6a6565d",
+          "path": "analysis/d13-f36-outside-17/replay.py",
+          "size": 8324,
+          "git_blob": "e066aed20211ea2f254e83cd8c5dc196e8eca4a3",
+          "sha256": "fd5a1fe0e7226552f2fb65221b0a61207de56835a2b8338ad6435ebe5a8f68ee"
+        },
+        {
+          "role": "theorem_3508",
+          "ref": "30bf7a3cd538a7c8f7fff42df684fe56bba31155",
+          "path": "analysis/d13-joint-depth-three-exclusion/README.md",
+          "size": 7359,
+          "git_blob": "4b24c1d12f589a5116b85625044704c9a9ab5909",
+          "sha256": "10390cf47fd43e2977c4e2e4e796ab9fd1c67345df64f4722cde6bb032727e4e"
+        }
+      ]
+    },
+    {
+      "pr": 3534,
+      "head": "c0185726fa1a3a86807528d54c93e4b05550bd6e",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "root": "analysis/lean-inert-square-descent-source-veto",
+      "retrieve": "https://github.com/Samsen879/a303656/tree/c0185726fa1a3a86807528d54c93e4b05550bd6e/analysis/lean-inert-square-descent-source-veto",
+      "blob_checks": [
+        {
+          "path": "analysis/lean-inert-square-descent-source-veto/InertSquareDescent.lean",
+          "size": 3261,
+          "git_blob": "049d32634b75e2284aeeca31c8763d475adcb02a",
+          "sha256": "7cf960958df1ba6c5a843eef7232a9fdabc035b2d827a67cbf310293f57e06f1"
+        },
+        {
+          "path": "analysis/lean-inert-square-descent-source-veto/LEAN_OUTPUT.txt",
+          "size": 1134,
+          "git_blob": "2b364e589876466367dfd3328f20be1fced2023d",
+          "sha256": "b19cb16e42188ac1f3a861ca30c178fe826f12b8702517b67114ddba49eae619"
+        },
+        {
+          "path": "analysis/lean-inert-square-descent-source-veto/NativeSourceVeto.lean",
+          "size": 5676,
+          "git_blob": "5eb0d1ef2a3f60af5991606d5c93907820d1b3fb",
+          "sha256": "1cef8339e19fd9187213c87db84a48de4e10dc7c193789ccbd27a6cdf5cc5c55"
+        },
+        {
+          "path": "analysis/lean-inert-square-descent-source-veto/README.zh.md",
+          "size": 4365,
+          "git_blob": "228cbd2112a7b093cac43954447409ac38a01976",
+          "sha256": "982b06c550e501f8334042c30e395eb14445ccd8d9bae9bc30eff5a8f9599459"
+        },
+        {
+          "path": "analysis/lean-inert-square-descent-source-veto/SHA256SUMS",
+          "size": 793,
+          "git_blob": "c7016cfedb9c5bf78bbe3b9b6d05285928cb263e",
+          "sha256": "89453c4215a8d75a5cdf7dff311eeb5e272426e54a0b7e141643ba5657cbd910"
+        },
+        {
+          "path": "analysis/lean-inert-square-descent-source-veto/lean-toolchain",
+          "size": 25,
+          "git_blob": "4c685fa085fa1c66103533e992fc82c014a12142",
+          "sha256": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028"
+        },
+        {
+          "path": "analysis/lean-inert-square-descent-source-veto/replay.sh",
+          "size": 1041,
+          "git_blob": "2034dce3741d58e072b972a4c49e950fe4766399",
+          "sha256": "a7d0a272b79a5d39604fc23da13fb196caf69a9114bba22fe0708b8ee23de735"
+        },
+        {
+          "path": "analysis/lean-inert-square-descent-source-veto/upstream/NativeTransfer34.lean",
+          "size": 1457,
+          "git_blob": "c6122009df2dc34b225e6b1a4a6b4cd6df009981",
+          "sha256": "261e69416114ec1c1c86ef6e1d3f7da95888d11f6992d1c52eec60d49abc96dd"
+        },
+        {
+          "path": "analysis/lean-inert-square-descent-source-veto/upstream/OriginalSquareclass.lean",
+          "size": 5989,
+          "git_blob": "7ecd0689fb18d98c4cc0dd90de88555b2d929750",
+          "sha256": "45b0b83bac6da3a35501edc351927dae1617af4f5b5a5d70a08b5dff5a90b12a"
+        },
+        {
+          "path": "analysis/lean-inert-square-descent-source-veto/upstream/SquareclassTransfer.lean",
+          "size": 3062,
+          "git_blob": "405f4702605d9685239a22ae6aed124427771ce9",
+          "sha256": "e9eb5a0aab5652dc55a7a18de601cdea35896d573a6cd9fd0777db427fdfbaf3"
+        }
+      ],
+      "scope": "Anisotropy and cancellation with p>=2 and u>0. Original source vetoes for the two positive 7/42 layers; third 3/6 layer is conditional.",
+      "proof_level": "Lean strong induction on a positive square coordinate and original label-level failures plus target successes. Every natural lower bound has simultaneous instances in the two named positive 7/42 layers. No unboundedness claim for the 3/6 layer.",
+      "prior_replay": "Independent complete cold Lean 4.28.0 compile and byte transcript from the release; not rerun for this delta.",
+      "fresh": "Exact manifest and three vendored source identities, declaration reports, small anisotropy and unit-cancellation checks plus p=5, k=7 and n=32 adverse examples.",
+      "replay": "bash replay.sh",
+      "edges": [
+        {
+          "pr": 3532,
+          "head": "227bc53f95a05210b630802a1a7f68f43d9e251f",
+          "role": "Verbatim upstream success-label and growth lemmas",
+          "same_blobs": [
+            {
+              "upstream_path": "analysis/lean-weighted-squareclass-transfer-28-34/NativeTransfer34.lean",
+              "vendored_path": "analysis/lean-inert-square-descent-source-veto/upstream/NativeTransfer34.lean",
+              "git_blob": "c6122009df2dc34b225e6b1a4a6b4cd6df009981",
+              "sha256": "261e69416114ec1c1c86ef6e1d3f7da95888d11f6992d1c52eec60d49abc96dd"
+            },
+            {
+              "upstream_path": "analysis/lean-weighted-squareclass-transfer-28-34/OriginalSquareclass.lean",
+              "vendored_path": "analysis/lean-inert-square-descent-source-veto/upstream/OriginalSquareclass.lean",
+              "git_blob": "7ecd0689fb18d98c4cc0dd90de88555b2d929750",
+              "sha256": "45b0b83bac6da3a35501edc351927dae1617af4f5b5a5d70a08b5dff5a90b12a"
+            },
+            {
+              "upstream_path": "analysis/lean-weighted-squareclass-transfer-28-34/SquareclassTransfer.lean",
+              "vendored_path": "analysis/lean-inert-square-descent-source-veto/upstream/SquareclassTransfer.lean",
+              "git_blob": "405f4702605d9685239a22ae6aed124427771ce9",
+              "sha256": "e9eb5a0aab5652dc55a7a18de601cdea35896d573a6cd9fd0777db427fdfbaf3"
+            }
+          ]
+        }
+      ],
+      "open": [
+        "all Pell orbits",
+        "general inert criterion or cancellation-free composite extension",
+        "any failing source rows",
+        "70/42 JR4",
+        "original pointwise conjecture"
+      ],
+      "toolchain": {
+        "Lean": "4.28.0",
+        "commit": "7e01a1bf5c70fc6167d49c345d3bf80596e9a79b",
+        "linux_release_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd"
+      }
+    }
+  ],
+  "whole_window": "unchanged"
+}
