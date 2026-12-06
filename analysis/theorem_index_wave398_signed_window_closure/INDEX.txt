@@ -1,0 +1,133 @@
+A303656 independent theorem index, Wave 398
+Exact fixed-U signed exclusion, receiver 1694572635, D=13 j=9 key (1,17)
+
+Verified #3016 at 1a43c693f52966548e453250017e3fd3d3be2db7 and
+its clipped predecessor #3013 at eb0eb2a4eadad9ed71cbbe89a0e2977545cfc80d.
+The 160 compact block-33 receipts give full coverage of all eight
+necessary smaller-factor lanes and product gcd 1. Together with
+the authenticated block-30 and block-31 folds, this excludes the
+single original signed window above, conditional on its inherited
+proved residual-prime floor and stock allocation premises.
+The resulting contradiction is already at the necessary divisor
+stage. Other j=9 keys and general D=13 remain outside this closure.
+Historical chains #367, #356, #693 and #765 through #774, the
+explicit-onset frontier, and #787 carry forward.
+
+Immutable sources and SHA-256 fingerprints
+  #3016 1a43c693f52966548e453250017e3fd3d3be2db7
+    analysis/d13_j9_factor33_final_signed_window
+    SHA256SUMS 8759300e3e6a2d844b77aae64b0bece473d1a650a0dd64cf132ff241d1a1d6d7
+    plan.json 3a0ca42047383a981968a04b2d1636936135ba64bda0cc5f995bd1f3bc90db88
+    fold.json a0bb357eb751973d1b291b3f405669a180d9ecb7b478993f784d1f035cd7eb37
+    omit.json 2b49f956ff32ee91bacf497e2e5c25dc7c78d8b156d717fc67f59fe05ce1724f
+    handoff.json 06d4d7c12beb249ae64c687eabfaa501b5a55bb66b1fbd0e8a681847c86f3e65
+    tile-00.json 2f9eea2c165ddb8337c0d2d25f7e38748a8ba98437211a721a6488e4eac25254
+  #3013 eb0eb2a4eadad9ed71cbbe89a0e2977545cfc80d
+    analysis/d13_j9_factor33_from_6b6df01
+    SHA256SUMS e84b320e206d37ff2699b9939e70e6b4aa264d2593f3469fdfac67a969a8d248
+    plan.json 97f386d87d7c11e23f8d186b134cfbe64c7f1f4604b56ab9d7212ad8318e9950
+    fold.json 55197cba26a00dc4e628b0e29f8d565f86c0288072d7a2ecb63a07c46a0bcb14
+    omit.json f412952b982cf3cbe0d60abc68b96c849145a587e742bec1859a6e835a8dd61c
+    shortened.json 1456c422b68b01bfd80118f6cc500735dc37019dc78f0d2afa8d6ec3abddc6dd
+  Block-33 compact predecessor chain audited in Waves 393 and 395
+    #2988 23bdadf34e1cb363b71da8996e6250a1bf5afd5d
+    #2991 fd82b364060fc7088691f68b7b1c86ac1e089604
+    #2996 e0245aa90e0752779e85f1c877278c81b6a7c7a9
+    #3001 08bcccce3c09e63e5299ad3080d3f88ed10ae879
+    #3007 a3d5e0cc6a34b57a5bf729436f15d5bc92153316
+    #3010 74c86da46574743ff48cd1477424fcec8ce6be8f
+  Earlier factor-side references
+    #2957 71b9bf73d04458f783ba9549efe8ff7236ca5084, original allocation
+    #2968 f5627d0e43a83b5bd25fe0f29c7759d389a0a5cc, block 31
+    #2973 046e702b0f3e1a2a8c869c2c88cb297c33075eab, block-31 audit
+    #2980 15e4f72199a70dda3013a99d17bf88fdc5bd7acc, tighter signed hulls
+    #2984 588da7b3ceb1565da717af69d9551723bcea9454, block 30
+    #2990 b2b31d600a93dea6cf8a617055a0f21213c23a0c, block-30 audit
+    block-31 fold 70b765d6cba439f8b32982845fe764e2158e32fd6ae733776a50d29a289141c7
+    tightened bounds 3ae22285b41ccd1cd280a9a6d2657f60447c1a10f927375d51c738ca83cbd0ec
+    block-30 fold 0f96e242d239f9260adeeb20b594ff89efa262d5b597ccc5f29104e6dec55ce6
+
+Block-33 verification. Compared 31 newly selected Git blob IDs with
+the local bytes and verified both whole manifests. Independently
+rotated from the authenticated 127-receipt carry to reconstruct
+every new literal tile endpoint and stride. #3013 had 25 full tiles
+and seven clipped tiles, each with 63,910,217 addresses and four
+retile counts (15977555,15977554,15977554,15977554). Recomputed
+both scalar endpoints of every clipped primary and retile.
+The 159-receipt fold covers 10,647,918,847 addresses with one gap.
+Omitting its first clipped tile 18 adds exactly the lane-2 gap
+[1275068416,1338978633), leaving 127,820,433 addresses in two gaps.
+
+#3016 covers lane 14 [1275068416,1338978632). Its inclusive factors
+are 356132621793313 through 373968173313793 at stride 279072.
+There are 63,910,216 terms, with 7,801 degree-8192 groups and
+4,424 tail terms. Each of the four index classes has 15,977,554
+terms, with 3,900 degree-4096 groups and a 3,154-term tail.
+All 160 receipt IDs are distinct and both coverage and modular
+product were independently refolded. Each lane is covered from
+zero through its complete half-open upper bound, 1338978633
+except lane 14 at 1338978632. The total is 10,711,829,063.
+The covered unit product SHA-256 (lowercase hex without a newline)
+is 09579c5fbd561c896859f3711e8b44535e5315dddfdee14518648204244c44df.
+The final omission restores just the listed lane-14 gap, the exact
+predecessor product, and a null whole-branch gcd. Both published
+compact replays and the full signed-allocation handoff were
+byte-identical. Duplicate, padded-retile and corrupted scalar
+seam controls reject.
+
+Fresh numerical replay. Recompiled the pinned #2991 GMP engine,
+source SHA-256 05195b57cbae3cf4d2556b9f56bae6c7cb83876806b9dac87335cd046f5b275f.
+The final primary and four retiles were rerun under 384 MiB
+per engine. All five residues and both scalar seams of every
+call matched, and all five gcds were one. The primary digest is
+3d3df4168e133103355f4ea8afce20e5da3bea4020bd7e4b2ad28b0ea7df37ef.
+Earlier large products were checked through compact residues,
+coverage, and the published seam checks.
+
+Independent signed allocation and height. With the two pinned phase
+and stock archives, rebuilt N by the cyclotomic integer quotient
+and verified exact stock division and all six residual exact orders
+on pairwise coprime stocks. The original denominator is
+F=44207255603145529268429377537. The literal signed quotient window
+has start 136908315864042726528473562257, stride 37192366944 and
+length 79166760058388102, with the exact F-scaled e height enforced.
+The independently recomputed archived 17/19 projection count is
+1960786626833143. Enumerating the 323323 aligned residue classes
+against the first five original gates and all 27 order allocation
+rules leaves edges (30,31) and (31,33). Exact-order and quadratic
+reciprocity constraints give the doubled orders for the non-31
+factor and the block-31 class 56849 mod 93024. The 31 cover
+ends below the next admissible cofactor 373968869179217.
+The original signed height search verifies the tightened 30
+and 33 hull endpoints and excludes all larger projected pairs.
+The three smaller-factor covers have respectively 68,287,915,804
+(block 30), 4,016,943,376 (block 31), and 10,711,829,063
+(block 33) addresses. Each stock product gcd is one. Any genuine
+candidate would require e|N, e=F*x*y and k=N/e with a prime
+smaller factor in one of these covers, contradicting its unit
+product. The original two square conditions remain part of the target.
+
+Replay limits. The #3016 compact fold uses the immutable public
+predecessor chain and saved products. The original signed-allocation
+handoff also reads earlier original source/stock archives, which
+are not bundled in the public final delta. Phase projection SHA-256
+008c0c01e07e9a940d2c252018624489d565711eee608882e6ccb44cfc199741.
+Stock/gate archive SHA-256
+1e0fd451fb8047fe786066815058b35bd0460b83ab2aaad3f049df2d31b4cc1d.
+The prime floor 296728550909 comes from the authenticated
+0bee3ac31bb7f3f34269f966343ac4fc77e6232e593df69c0758ec9084ecc957
+proof archive. Its arithmetic consequence F*floor^3>EU, and the
+original floor threshold, were recomputed. The earlier prime
+exclusion products and mixed-prime ownership premises are inherited.
+The audit neither reruns any native full-window candidate scan nor
+makes a claim for the remaining keys.
+
+Public-safe checkers and transcripts under wave398-audit/
+  independent_final.py 3819b845c826881064c1d19ba78838470e94dd9611e67a5301db7c0c2c80c790
+  allocation.py e04ec3a1a69f7a79099dc90a440f0676e7144c92439191801dc7eba99e4fcb5c
+  replay_last.py ea0b1a2f6944c79170b0e858f6960938db6454be9d1464d6fd21cb29a17395e0
+  public-pins.json 973c94155dfa9c2f0b370bc31f31c35f9fb65b9e25fb30a002249bdd53ff28ef
+  independent.log d2ef673bcb99c4567f20d0c55fc6bd39f76629489594f270af4f0ac089b53b9f
+  allocation.log cc8368fcc486181164fb81b154beadc2480007b270f0e47bf6ac7b3d675bc849
+  numeric.log b410308042e095793bb4c9bddef268211dc9312a28d5e01ecb9b69255c72034d
+  public.log fcf4307c6bef06618747a2470499a4ab8ebda8cc0ec3f672b7991a931ca8869d
