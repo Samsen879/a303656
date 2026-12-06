@@ -1,0 +1,36 @@
+{
+  "count_17_17.json": {
+    "bytes": 285196,
+    "sha256": "650e3a20f72f3efc5b431aee3eefe7a2541d9a9fda8a78c6ba0517ffdc620ad6",
+    "parts": [
+      "count_17_17.json.b85.1",
+      "count_17_17.json.b85.2"
+    ]
+  },
+  "receipt_17_17.json": {
+    "bytes": 321345,
+    "sha256": "6046b60fb66b3cbc93af6e6adf0c631c5f817261ec7bd50ff00b2c774448d7c6",
+    "parts": [
+      "receipt_17_17.json.b85.1",
+      "receipt_17_17.json.b85.2"
+    ]
+  },
+  "terminal_checkpoint_1_1.json": {
+    "bytes": 593449,
+    "sha256": "5d41b40c98aa3443705264f7e471ab0857739c76069f9fbedd4c3dc92b5ab59c",
+    "parts": [
+      "terminal_checkpoint_1_1.json.b85.1",
+      "terminal_checkpoint_1_1.json.b85.2",
+      "terminal_checkpoint_1_1.json.b85.3",
+      "terminal_checkpoint_1_1.json.b85.4"
+    ]
+  },
+  "receipt.json": {
+    "bytes": 358134,
+    "sha256": "72f3c5ba25bc20e647b631e748e1f34f3cde97571e1f99e4fecb3facb522acfc",
+    "parts": [
+      "receipt.json.b85.1",
+      "receipt.json.b85.2"
+    ]
+  }
+}
