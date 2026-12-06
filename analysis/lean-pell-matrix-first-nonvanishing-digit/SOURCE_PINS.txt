@@ -1,0 +1,19 @@
+Upstream application: Samsen879/a303656 #3693
+Immutable head: 6e744ec9fcd032d9e8d9514288f56ec7552aa6e0
+PROOF.md: https://github.com/Samsen879/a303656/blob/6e744ec9fcd032d9e8d9514288f56ec7552aa6e0/analysis/jr3-23squared-reciprocal29-repair/PROOF.md
+PROOF.md SHA-256: de11ee1b50d8316afba7871b2dc4803d400de428e9c2221222b06a938d4a6a62
+The integer T, seed, literal shift-6 residual and mod-29 phases are encoded in NativePellDigit59.lean.
+
+Bundled prior source origins (archive SHA-256):
+19fcb8649ba695dd9090eb902c5ee3ac68fb9c257a99df24fa672cd9e27bfafd  A303656LeanPrimePowerFamily3634.zip
+2488605141683777f6db1d552e9ba55353503723c07203e1bd91e1845a3598ef  A303656LeanOddPrimeLift.zip
+
+Expected bundled source SHA-256:
+5b437fc096fded6976ed9c980f149b9ec201e219b987bf49f8f1b65b38a5ea76  prior/MatrixPowerLift.lean
+2e75c56c102c47b10c7ab46c90699dd534fee83c7056bb70034ab6af11c83fc4  prior/OddPrimeLift.lean
+baca429c7dd83bdcabeac268cf78eacb5f55e8097ac9adff49149c01a9b59591  prior/TerminalParity.lean
+
+Additional independently read sources:
+#3663 cd9f29f1788f537c10686d8ee3cb6eae20418c41 analysis/lean-matrix-period-lift-3634-family/MatrixPowerLift.lean
+#3709 59bdac8672cb844d25a28f66ff1a183245efbb35 analysis/lean-odd-prime-lift-quadratic-isometry/OddPrimeLift.lean
+#3705 b2b2645e176c19b293f8ddaf0fc627a6b0f7f28a analysis/lean-terminal-parity-reciprocal-depth-3693/TerminalParity.lean
