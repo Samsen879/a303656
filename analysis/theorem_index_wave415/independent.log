@@ -1,0 +1,15 @@
+Independent square roots, true orders and finite-difference lifts: 3257 primes, 103 rows, 221 roots, 92 components
+Original signed full-window mean and discrepancy reproduced from raw rows {'expansion': 28951, 'empty': 1162649, 'singleton': 56946, 'two-point': 8200}
+Full raw-row reversal window independently reproduced {'expansion': 28958, 'empty': 1162944, 'singleton': 56934, 'two-point': 8213}
+Reversal mean SHA-256 bde0dc3b0776a1cb6051a31d0a061dad5d348b5df40254681e89048e9a288238 G SHA-256 0c197e6009b3aa5492ca6b71404bf9187d3bcee7a20bdb81c9db78251641abaf
+Adjacent left step increases G by exactly 15139/15140
+Independent full sweep: {-1: 511632, 1: 2253430} with min intervals [(3309353, 3309356)] and max intervals [(-2269918, -2269917)]
+Simultaneous boundary rows at tied update (-2269711, [(11159, Fraction(1, 11160))], [(823, Fraction(1, 824)), (33223, Fraction(1, 33224))])
+Shift -2269919 G floor at 10^15 912148020791942
+Shift -2269918 G floor at 10^15 -87785929009907
+Shift -2269917 G floor at 10^15 -87785929009907
+Shift 0 G floor at 10^15 -82016016131463862
+Shift 3309353 G floor at 10^15 -240935120817935219
+Shift 10000000 G floor at 10^15 -163954823555492030
+An independent full window at shift 3309356 reproduces the minimum exactly
+Independent H91 frozen finite-window audit PASS
