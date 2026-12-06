@@ -1,4 +1,7 @@
-# G1 narrow dependency-policy audit (STOP; not passed)
+# G1 narrow dependency-policy audit
+
+**Current disposition:** [final three-edge review](final-three/review.md) and new receipts.
+The section below records the earlier blocked run and its unchanged receipts.
 
 Frozen W1 integration: `ed34698ca371652f536be4c72ad487fc2eb1c926` (#3786).
 Frozen seed: `0edeb6280e93a646435948b27e6ac60c786fc49a`.
