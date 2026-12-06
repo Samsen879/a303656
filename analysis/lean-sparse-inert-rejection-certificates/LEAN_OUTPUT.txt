@@ -1,0 +1,17 @@
+'A303656Sparse.primeTrial_correct' depends on axioms: [propext, Quot.sound]
+'A303656Sparse.depthTrial_correct' depends on axioms: [propext, Quot.sound]
+'A303656Sparse.verify_correct' depends on axioms: [propext, Quot.sound]
+'A303656Sparse.valid_on_menu' depends on axioms: [propext, Quot.sound]
+'A303656Sparse.valid_rejects_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656Sparse.zero_row' depends on axioms: [propext, Quot.sound]
+'A303656Sparse.negative_row' depends on axioms: [propext, Quot.sound]
+'A303656Sparse.findReason_sound' depends on axioms: [propext, Quot.sound]
+'A303656Sparse.findReason_complete' depends on axioms: [propext, Quot.sound]
+'A303656Sparse.verifyRows_correct' depends on axioms: [propext, Quot.sound]
+'A303656Sparse.verifyRows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656Sparse.keepUncertified_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656Sparse.no_representation_if_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656SparseControls.equal_shift_separate_labels' does not depend on any axioms
+'A303656SparseControls.zero_and_negative_controls' does not depend on any axioms
+'A303656SparseControls.adverse_assignments' does not depend on any axioms
+'A303656SparseControls.native_seed_unaffected' depends on axioms: [propext, Classical.choice, Quot.sound]
