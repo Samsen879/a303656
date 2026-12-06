@@ -1,0 +1,39 @@
+{
+  "repository": "Samsen879/a303656",
+  "integration_branch": "wave3/integration",
+  "integration_commit": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "source_pr": 50,
+  "source_commit": "4548059e32dbbec29cc6bf597bea3591698a380c",
+  "upstream_files": [
+    {
+      "snapshot": "REPORT.md",
+      "path": "analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md",
+      "sha256": "b3e988d76118dadead3f097254e292aadbf197e2e6b5e489b009dc5f595062af",
+      "git_blob": "24fb710345467be98ab80130fc46262f68e21bdf"
+    },
+    {
+      "snapshot": "independent_checks.py",
+      "path": "analysis/acp_wave2_2026_11_16/tools/independent_checks.py",
+      "sha256": "2498a2bb0ae72719bfc8d00ae205a6915ecd78d9c0dceaab2732a73c470c17fd",
+      "git_blob": "d881ab32bb5ea82550c33cda5e63c18b121821fd"
+    },
+    {
+      "snapshot": "toy_1d.json",
+      "path": "analysis/acp_wave2_2026_11_16/source/acp_packet/certs/toy_1d.json",
+      "sha256": "dc0716c6d3b76f6e56a48a9aad6094a497c0e1c3697f75dab066b3000634e974",
+      "git_blob": "216fac41e1bcaea910720431c38bc72a546d2ae6"
+    },
+    {
+      "snapshot": "upstream_SHA256SUMS",
+      "path": "analysis/acp_wave2_2026_11_16/SHA256SUMS",
+      "sha256": "3e7a27d779ddf69c265ab326fb88facf0b2089bdd5325188576926c85f7f795d",
+      "git_blob": "cac8e7e815352ef910b10bee42e2f1bef8650fc5"
+    }
+  ],
+  "attachment": {
+    "name": "a303656_wave3(1).zip",
+    "sha256": "c84fde096a7814c0f38ef69d351b219bef5a74b42176490151cef646563d3cc7",
+    "task_path": "a303656_wave3/codex/X4_toy_coverings.md",
+    "task_sha256": "37be1fed606ed6ba8b66402441c32380e86f6247b4b79904b0cfed1c35ec6802"
+  }
+}
