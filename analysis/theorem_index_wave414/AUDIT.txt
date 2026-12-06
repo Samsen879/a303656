@@ -1,0 +1,169 @@
+A303656 theorem index | Wave 414 | Rank-three and general-rank physical localization
+
+Verified #3080 at 74a26c37bf13db41edd97b161033ebdb28d311b4 against
+frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+
+Scope
+  For eligible squarefree D>1 with rank k, all split prime factors
+  <=v=X^beta, and D<=X^sigma with fixed beta<1/87 and sigma<2/3,
+  the complete original smoothed nonzero bulk spectrum with both
+  signs together is
+    O_C,beta,sigma((1+k)*[(280/27)*exp(88/7)]^k
+                  *H*(1+log L)/(L*D)).
+  The bound is uniform in k with the shown factor, in either
+  original phase 73 or 181 mod 216 and every real X/3<=Z<=X.
+  It retains H=C X^(2/3), B=H/log log X, L=1+log X and
+  the original bulk a0<=Z-H. Both physical endpoint disks
+  are evaluated in the original formula. The zero harmonic,
+  separate signs, clipping, turning and the full pointwise Boolean
+  statement remain outside the certificate.
+
+Original multibin cap and rank factor
+  #2276 has U_j=sum_{a<m_j}(-1)^a e_a, V_j=e_(m_j), with
+  m_j=13+2j. Its polynomial is one U product minus the sum
+  of copies with exactly one V replacing its U. Marking s_j
+  primes shifts the indices down by s_j and gives the U part
+  the extra sign (-1)^s_j. The marked V part keeps positive
+  e_(m_j-s_j), with the original outer minus sign. This is
+  valid when marks occupy any distinct original bins. An overcap
+  bin gives zero. One capped bin can contribute only through
+  its V term, and two capped bins force the full coefficient
+  to vanish, since there is only one original correction.
+
+  The original sum 2/p<=3 per bin follows from partial summation
+  on (u,u^2] using the Rosser-Schoenfeld upper bound. For u>=3
+  the bound is 1.25506*(1/log u+2 log 2)<3; for u<3 only the
+  split prime 5 can occur. The true root weights therefore
+  satisfy sum t_p<=4 and t_p<=8/15. The product Q_j of optional
+  factors (1-t_p) satisfies Q_j>=exp(-60/7). On unmarked bins,
+  even truncation and the e_m bound give relative excess at most
+  E_j=exp(60/7)*4^m_j/m_j!, a summable sequence. For a marked
+  bin the entire elementary mass is <=exp(4), so each shifted
+  factor is <=K*Q_j, K=exp(88/7), even at the cap. The one
+  correction sum costs at most the original unmarked factorial
+  sum plus k. Thus |P_D| is bounded with (1+k)K^k times the
+  true optional Euler product and an absolute constant.
+
+  Split primes off A(gA-n)(gA+n), n=6/g, have four roots.
+  The exceptional integer is nonzero on the native parity chart
+  and O(X^3); its primes above L have reciprocal mass
+  O(1/log L), while the smaller split primes cost O(1+log L)
+  by Mertens. The ordinary split Euler factor is O_beta(1/L).
+  Removing a marked p and including its y(p) cost at most
+  y(p)/(1-2/p)<=10/9. The inequality is equivalent to
+  (p-5)(11p-4)>=0. This gives (1+k)*(10K/9)^k for the
+  optional extraction with the stated logarithmic factor.
+
+  Original support also implies D<=v^29 whenever P_D is
+  nonzero: the U degree bounds contribute 28 in log_v(d),
+  and at most one V adds at most one. Each contributing d is
+  a multiple of D; beta<1/87 implies v^29<X^(1/3).
+  The analytical gate below verifies the stated wider numerical
+  sigma domain even if the original polynomial vanishes there.
+
+Uniform physical count up to r<=X^sigma
+  At survivor r, each of its h primes selects one of m,m+24
+  since no chosen prime divides 24. For r=ab the two divided
+  affine forms b*z+m0/a and a*z+(m0+24)/b are primitive.
+  Product height is O(r), because 0<=m0<r. The resultant
+  is 24 and the squarefree product discriminant is 24^2.
+  The Nair-Tenenbaum discriminant parameter really is fixed:
+  2 and 3 have roots, and no other primes divide the discriminant.
+  Each primitive linear form has at most one root per prime
+  power. The product has one root at primes dividing 24r
+  and two at other primes, with no fixed prime divisor.
+
+  In Corollary 3 the polynomial degree is two and the number
+  of primitive factors is two, independently of h. The start
+  is x1 comparable to X/r, the interval length >=const*B/r,
+  and the polynomial height is O(r). For any fixed sigma<2/3,
+  take delta=min(1,(1-sigma)/(2sigma)) and take
+  epsilon_NT=min(1/64,(2/3-sigma)/(32*(1-sigma))).
+  Then the ratios x1/(height^delta) and
+  (B/r)/(x1^(16epsilon_NT)) have respectively positive
+  uniform power exponents
+    1-sigma*(1+delta),
+    2/3-sigma-16epsilon_NT*(1-sigma).
+  The second ratio also has a divisor log log X, harmless
+  with the strict margin. Longer comparable physical intervals
+  can be partitioned to meet the upper length condition y<=x1.
+  The function r_2/4 is multiplicative, with all required
+  Nair-Tenenbaum weight bounds fixed by epsilon_NT and delta.
+
+  The two harmonic factors are O(log x1) each by the split
+  Euler product. The basic two-root sieve cancels them. A prime
+  dividing r changes the sieve by at most (p-1)/(p-2)<=4/3.
+  Multiply the 2^h assignments, the 2^h cost of restoring one
+  split prime per attachment to the two norm values, and this
+  sieve ratio to get (16/3)^h Y/r with constants independent
+  of h. This includes r=1.
+
+Physical inversion, atoms and summability
+  The original #2353 kernel has mass one and integrated tail
+  (1+lambda*w)^(-9). The closed convolution has mass 2F_i,
+  with the exact compact spectral support from #3076. At each
+  literal endpoint every projected mean is the same common
+  value times mu(ell), since the survivors contribute
+  K_alpha*product R_p and the omitted lifts contribute the
+  complementary product. All 2^k means cancel by sum mu(ell)=0.
+  That is a correction identity at each endpoint. It supplies
+  no estimate for the original unprojected zero harmonic.
+
+  The true closed upper disk minus closed lower disk gives
+  (Z,Z+H]. Each endpoint smoothing error is dominated by
+  (1+|m-Y_i|/B)^(-9/2), also at a literal atom. The physical
+  window and nearby absolute tails cost O((16/3)^h H/r).
+  Remote shells cost O_epsilon(X^(1+epsilon)(B/X)^(9/2)),
+  at epsilon=1/8 smaller than B/r uniformly for r<=X^sigma.
+  The omitted prime weights cost <=4^(k-h)*r/D. Summing
+  over the exact projections gives (4+16/3)^k=(28/3)^k.
+  Multiplying by (10K/9)^k yields (280K/27)^k.
+
+  At fixed rank k, choosing one prime in a single power dyad
+  X^b<=q<2X^b, 0<b<beta, costs O_b(1/L) in reciprocal mass.
+  The other k-1 distinct primes cost at most
+  O_k,beta((1+log L)^(k-1)) by split Mertens. Counting a
+  product once can only reduce this ordered upper sum, and
+  the cutoff only removes products. This proves the fixed
+  rank O(H(1+log L)^k/L^2)=o(H/log v) statement. Rank three
+  needs no additional cutoff since sigma=3beta is admissible.
+  No rank-growing summability follows from this calculation.
+
+Independent exact controls and source pins
+  At X=2^1440, v=2^15, beta=1/96, p triples (5,17,193) occupy
+  three different native bins (2,1,0). On the determinant
+  top (s,2), bottom seed (s-3,2), the exact local root counts
+  are (2,4,4) in both phases. Both literal atoms, all eight actual
+  prime allocations, all survivor divided forms, and eight
+  signed mean corrections at the two literal radii passed.
+  The original full-D zero coefficient is nonzero in the
+  control; cancellation is specific to the introduced means.
+
+  An independent collapsed-variable expansion of all 1746
+  split primes compares the true marked polynomial to the
+  shifted coefficient at rank three. It rejects changing the
+  marked correction signs, verifies a nonzero 13-mark cap
+  coefficient, rejects the overcap coefficient, and proves
+  exact zero when bins 0 and 1 are marked at their two caps.
+
+  #3080 analysis/gap24_fixed_rank_physical_localization
+    PROOF.md SHA-256 14946c3ce4aa1d412589326ea427fcba2db002266b7783a0e1098a59b40203a2
+    replay.py SHA-256 bbc654b9faec8f91fcb13e9075057575053c73d024d9d822395e26fe20adcf9b
+    exact stdout SHA-256 fa707c42ae943112051c2e72724587ec74bfaaa6e581af714a418de4d47ba1e7
+  All four manifest entries passed and cold stdout matched
+  byte for byte. Independent replay:
+    python3 -I -B wave414-input/independent.py
+  #3076 d124b1bc12e8955c6e9c625a02f187e5cd63c29a (Wave 413)
+  #3032 a963c7a587165003ef1a90d2931259d1d5b2578d (signed Brun)
+  #3039 ac0d2d706367cb8e181bb64ebb42244d54df0749 (fixed resultant)
+  #3029 a5c7544a5d0cf779ea6e2ae7da4ba677259ac7d8 (projection)
+  #2353 a1b996637cd56b0de19fe82d7cece9bebefa1d55 (literal kernel)
+  #2276 e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb, section 4
+    analysis/web4-o4-gap24-boolean-two-thirds/O4_round4_proof.md
+    SHA-256 826870b57d485686f15f59ce73e39c9add15a55005a757398e21a9fe44a26775
+  Nair-Tenenbaum, Theorem 1 and Corollary 3:
+    https://tenenb.perso.math.cnrs.fr/PPP/ShortSums.pdf#page=7
+  Rosser-Schoenfeld Corollary 1, inequality (3.6):
+    https://doi.org/10.1215/ijm/1255631807
+  Historic priority pins #367, #356, #693 and #765 through #774
+  and the explicit-onset frontier are unchanged.
