@@ -1,0 +1,1707 @@
+{
+  "schema": 1,
+  "integration": "ed34698ca371652f536be4c72ad487fc2eb1c926",
+  "ledger_sha256": "af44fecc5b102b94218d11a7be6ccf0857761afe286fc369fc6afc0b284aea3b",
+  "edges": [
+    {
+      "parent": 661,
+      "target": 631,
+      "verdict": "LOAD_BEARING",
+      "scope": "Long-variable inverse-phase cancellation is applied to the mixed-root core on actual subintervals.",
+      "parent_source": {
+        "ref": "f307bfd85f6d8f97173e1b71c0a49a83a0c9c834",
+        "path": "analysis/r12-cross-label-absolute-boolean-barrier/proof.md",
+        "blob": "fc242b2e5c0c5040c9949176e93f2de98b65b61b",
+        "line": 56,
+        "quote": "#631 的长变量 Vaughan–Weil 估计给出相对节省"
+      },
+      "target_source": {
+        "ref": "15b17c86cb1cd719113b8a039d00e4c89439f71b",
+        "path": "analysis/r12-singleton-full-simplex/proof.md",
+        "blob": "8417327d0ee9cc8972ac616371371c412b40e1bf",
+        "line": 33,
+        "quote": "Here is the squarefree Vaughan–Weil estimate"
+      }
+    },
+    {
+      "parent": 661,
+      "target": 642,
+      "verdict": "LOAD_BEARING",
+      "scope": "Actual pure-root refund uses the positive divisor-weight difference bound to pass to varying excluded support.",
+      "parent_source": {
+        "ref": "f307bfd85f6d8f97173e1b71c0a49a83a0c9c834",
+        "path": "analysis/r12-cross-label-absolute-boolean-barrier/proof.md",
+        "blob": "fc242b2e5c0c5040c9949176e93f2de98b65b61b",
+        "line": 58,
+        "quote": "#642 的正除子差分由未删素数"
+      },
+      "target_source": {
+        "ref": "209e96323b71e61545908a2b2a31421ac2ea83d0",
+        "path": "analysis/r12-native-pure-root-loglog-refund/proof.md",
+        "blob": "64074ec9c2dcf9e14ed598ff3b04b3cb388d2a8a",
+        "line": 44,
+        "quote": "V_h(y)-V_h(y/u)"
+      }
+    },
+    {
+      "parent": 1484,
+      "target": 367,
+      "verdict": "LOAD_BEARING",
+      "scope": "The original five-row conditional inverse budget is the input for constructing K6 and K7; no second subtraction.",
+      "parent_source": {
+        "ref": "07fae0785f49e42c7834d71d8e4ace1ab4853c81",
+        "path": "analysis/a303656-zero-event-paid-seven-marker-capacity/README.md",
+        "blob": "25cce65ea2a6e8f0716c12e4517864fcddb9a04d",
+        "line": 25,
+        "quote": "原 \\(K_5\\) 预算 #367"
+      },
+      "target_source": {
+        "ref": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+        "path": "analysis/.r12_weighted_integration/README.md",
+        "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+        "line": 5,
+        "quote": "conditional inverse factor K5 obtained by removing the five original factors once"
+      }
+    },
+    {
+      "parent": 1484,
+      "target": 1174,
+      "verdict": "LOAD_BEARING",
+      "scope": "The inherited two-point inverse envelope is used to evaluate the capacity subtraction at K5/K6; not the former published cap.",
+      "parent_source": {
+        "ref": "07fae0785f49e42c7834d71d8e4ace1ab4853c81",
+        "path": "analysis/a303656-zero-event-paid-seven-marker-capacity/README.md",
+        "blob": "25cce65ea2a6e8f0716c12e4517864fcddb9a04d",
+        "line": 47,
+        "quote": "原尖锐逆矩与两点包络 #1174"
+      },
+      "target_source": {
+        "ref": "4cdf769f052c159a84baeed12cc673a5a8f04725",
+        "path": "analysis/zero-event-conditional-marker-43/README.md",
+        "blob": "a95ad8077b1202625007f4afcddec693479a8ef2",
+        "line": 21,
+        "quote": "用原方差**上界**代入即可得到"
+      }
+    },
+    {
+      "parent": 1484,
+      "target": 1464,
+      "verdict": "LOAD_BEARING",
+      "scope": "The frozen four-marker scores and winner domain are the baseline for the uniform per-address deduction.",
+      "parent_source": {
+        "ref": "07fae0785f49e42c7834d71d8e4ace1ab4853c81",
+        "path": "analysis/a303656-zero-event-paid-seven-marker-capacity/README.md",
+        "blob": "25cce65ea2a6e8f0716c12e4517864fcddb9a04d",
+        "line": 54,
+        "quote": "#1464 每个旧分数都至少是同种子的"
+      },
+      "target_source": {
+        "ref": "e77824bdbf86e2c0d1175545f5f57a15c7c1f218",
+        "path": "analysis/a303656-zero-event-four-marker-156-full-projection/README.md",
+        "blob": "b86c82151736ec942d9be6f33bbae0feda91b98d",
+        "line": 9,
+        "quote": "四标记总体和"
+      }
+    },
+    {
+      "parent": 1484,
+      "target": 1482,
+      "verdict": "LOAD_BEARING",
+      "scope": "The sixth-row 271 removal is reused exactly once before applying the 379 factor.",
+      "parent_source": {
+        "ref": "07fae0785f49e42c7834d71d8e4ace1ab4853c81",
+        "path": "analysis/a303656-zero-event-paid-seven-marker-capacity/README.md",
+        "blob": "25cce65ea2a6e8f0716c12e4517864fcddb9a04d",
+        "line": 23,
+        "quote": "K_6=K_5"
+      },
+      "target_source": {
+        "ref": "8d09e58f9e8f091f3a61c77affbb75620ca06fca",
+        "path": "analysis/a303656-zero-event-paid-six-marker-271-transfer/README.md",
+        "blob": "3c3f28d389e6469a7365f62c90cbe35939c1f280",
+        "line": 14,
+        "quote": "本次只从 \\(K_5\\) 再除一次这个因子。"
+      }
+    },
+    {
+      "parent": 1491,
+      "target": 367,
+      "verdict": "LOAD_BEARING",
+      "scope": "The checker consumes the frozen physical selector and reuses the unchanged winning phase domain.",
+      "parent_source": {
+        "ref": "8fc36471b3d8b48e5e61a4cb7991e8ab696d0a4c",
+        "path": "analysis/a303656-zero-event-paid-seven-two-row-capacity/README.md",
+        "blob": "84d804ae5fd2850d2d5b56ac225462bbb6e7720c",
+        "line": 54,
+        "quote": "immutable `replay.py` from #367"
+      },
+      "target_source": {
+        "ref": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+        "path": "analysis/.r12_weighted_integration/README.md",
+        "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+        "line": 11,
+        "quote": "OPENBLAS_NUM_THREADS=1 python3 -u -B replay.py"
+      }
+    },
+    {
+      "parent": 1491,
+      "target": 1488,
+      "verdict": "LOAD_BEARING",
+      "scope": "The two-row refinement uses the earlier phase/live-count implementation directly at the pinned commit.",
+      "parent_source": {
+        "ref": "8fc36471b3d8b48e5e61a4cb7991e8ab696d0a4c",
+        "path": "analysis/a303656-zero-event-paid-seven-two-row-capacity/README.md",
+        "blob": "84d804ae5fd2850d2d5b56ac225462bbb6e7720c",
+        "line": 54,
+        "quote": "Use pinned [`phase379.py`]"
+      },
+      "target_source": {
+        "ref": "52a45c62a70c9ea889cac0c9e3dbee2237d4671d",
+        "path": "analysis/a303656-zero-event-paid-seven-actual-phase-winner/README.md",
+        "blob": "40e393eec127995c46b1691e1913855a9ee49752",
+        "line": 41,
+        "quote": "phase379.py"
+      }
+    },
+    {
+      "parent": 1529,
+      "target": 367,
+      "verdict": "LOAD_BEARING",
+      "scope": "Full physical-address aggregate imports the immutable selector/replay input, not the old aggregate bound.",
+      "parent_source": {
+        "ref": "dde725a74d7c85258f0a086ea28888298dd135af",
+        "path": "analysis/crt-three-row-all-physical-addresses/README.md",
+        "blob": "604937f094193dcb258c3a05e557719049984e05",
+        "line": 50,
+        "quote": "and [#367]"
+      },
+      "target_source": {
+        "ref": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+        "path": "analysis/.r12_weighted_integration/README.md",
+        "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+        "line": 11,
+        "quote": "OPENBLAS_NUM_THREADS=1 python3 -u -B replay.py"
+      }
+    },
+    {
+      "parent": 1529,
+      "target": 1488,
+      "verdict": "LOAD_BEARING",
+      "scope": "The checked replay input chain preserves the frozen phase/winner computation needed for the all-address aggregate.",
+      "parent_source": {
+        "ref": "dde725a74d7c85258f0a086ea28888298dd135af",
+        "path": "analysis/crt-three-row-all-physical-addresses/README.md",
+        "blob": "604937f094193dcb258c3a05e557719049984e05",
+        "line": 50,
+        "quote": "[#1488]"
+      },
+      "target_source": {
+        "ref": "52a45c62a70c9ea889cac0c9e3dbee2237d4671d",
+        "path": "analysis/a303656-zero-event-paid-seven-actual-phase-winner/README.md",
+        "blob": "40e393eec127995c46b1691e1913855a9ee49752",
+        "line": 41,
+        "quote": "phase379.py"
+      }
+    },
+    {
+      "parent": 1529,
+      "target": 1522,
+      "verdict": "LOAD_BEARING",
+      "scope": "Uses the earlier jointly coupled CRT projection, including the exact mod-31 subtraction that depends on the shared f and j coordinates; implemented inline, not importing the historical control-only Python driver.",
+      "parent_source": {
+        "ref": "dde725a74d7c85258f0a086ea28888298dd135af",
+        "path": "analysis/crt-three-row-all-physical-addresses/all_project379.py",
+        "blob": "a8cd972fd0bc535962df68d10591aabcd68c4bd2",
+        "line": 110,
+        "quote": "C[:,x::3,:] -="
+      },
+      "target_source": {
+        "ref": "71f50cfcac66c225b66aa1b789e0ac0027804eca",
+        "path": "analysis/crt-all-early-veto-projection/README.md",
+        "blob": "1583ccee1d9c7629cbe286837bf9911cd1defaba",
+        "line": 21,
+        "quote": "C_{127}(a,j)"
+      }
+    },
+    {
+      "parent": 1548,
+      "target": 376,
+      "verdict": "LOAD_BEARING",
+      "scope": "The effective raw bound uses the explicit small/large order-tail budget of #376 inside its finite-window error term.",
+      "parent_source": {
+        "ref": "635fd6d6e473fec8aa9da730e89c61599eefafb4",
+        "path": "analysis/actual-gaussian-shift-effective-raw-moment/README.md",
+        "blob": "3c3591b31ea749a22415f3dbfa483834eb3fed33",
+        "line": 75,
+        "quote": "是已显式认证的 #376 阶数尾。"
+      },
+      "target_source": {
+        "ref": "df3852b31db99d9a601c8759fdbfc0919dbe5885",
+        "path": "analysis/.r12_explicit_order_tail/README.md",
+        "blob": "238c0c9782cb84086c41c8b1f20dbe775384c641",
+        "line": 13,
+        "quote": "R_A^*(T)"
+      }
+    },
+    {
+      "parent": 1629,
+      "target": 380,
+      "verdict": "LOAD_BEARING",
+      "scope": "Uses the inherited conditional split-kernel/low-tail interface on each fixed slice. The new Euler-weighted proof does not import #380’s older numerical cube-root payment.",
+      "parent_source": {
+        "ref": "f1834f55f37f11fee90d809ce113af5555fb6618",
+        "path": "analysis/euler-weighted-physical-window-smaller-double-exponential-threshold/README.md",
+        "blob": "3ae60d5d66070aa451e25471e86dff5328057b71",
+        "line": 30,
+        "quote": "分裂核与固定切片接口"
+      },
+      "target_source": {
+        "ref": "f8485e63239610e94efaef24d263f73537dad0f9",
+        "path": "analysis/.r12_cube_root/README.md",
+        "blob": "ba0d10766ebe11e82b2e0250e6c88530cee471be",
+        "line": 5,
+        "quote": "In #374’s setting"
+      }
+    },
+    {
+      "parent": 1629,
+      "target": 1560,
+      "verdict": "LOAD_BEARING",
+      "scope": "Retains the frozen physical per-slice score/projection ingredient at the linked #1560 audit head; the old reference modulus and finite onset are not imported.",
+      "parent_source": {
+        "ref": "f1834f55f37f11fee90d809ce113af5555fb6618",
+        "path": "analysis/euler-weighted-physical-window-smaller-double-exponential-threshold/README.md",
+        "blob": "3ae60d5d66070aa451e25471e86dff5328057b71",
+        "line": 11,
+        "quote": "冻结分数与投影条件"
+      },
+      "target_source": {
+        "ref": "376fa9986285fa1a6bc3cbc0725478ebe3096f89",
+        "path": "analysis/effective-real-window-all-216-class-bounds/README.md",
+        "blob": "87d56c8fde23155831551a9d5f07fcb81e9131f2",
+        "line": 5,
+        "quote": "这是把 #1529 冻结证书转成有限窗结论"
+      }
+    },
+    {
+      "parent": 1629,
+      "target": 1592,
+      "parent_source": {
+        "ref": "f1834f55f37f11fee90d809ce113af5555fb6618",
+        "path": "analysis/euler-weighted-physical-window-smaller-double-exponential-threshold/README.md",
+        "blob": "3ae60d5d66070aa451e25471e86dff5328057b71",
+        "line": 43,
+        "quote": "保留 #1592 的实际长度加权标签测度、共同指数及乘法阶分割。"
+      },
+      "target_source": {
+        "ref": "27496280c675f3af9ed72a1aeb078505c6a8a8a2",
+        "path": "analysis/multiplicative-order-double-exponential-threshold/README.md",
+        "blob": "2716f4896cfe60e977b7f85b0c012fbedb1d8f21",
+        "line": 21,
+        "quote": "是带真实窗长度的有限标签测度"
+      },
+      "scope": "Reuse of the actual-length weighted label measure and order partition under the new mixed-coefficient bound.",
+      "verdict": "LOAD_BEARING"
+    },
+    {
+      "parent": 1629,
+      "target": 1616,
+      "verdict": "LOAD_BEARING",
+      "scope": "Directly uses the pointwise signed soft-threshold inequality including its linear and cross-term payments. New order cutoffs replace old numerical costs.",
+      "parent_source": {
+        "ref": "f1834f55f37f11fee90d809ce113af5555fb6618",
+        "path": "analysis/euler-weighted-physical-window-smaller-double-exponential-threshold/README.md",
+        "blob": "3ae60d5d66070aa451e25471e86dff5328057b71",
+        "line": 56,
+        "quote": "上一轮逐点证书的额外付款"
+      },
+      "target_source": {
+        "ref": "a164aa50b5a50b47ff4acd3345e9885ed4f685de",
+        "path": "analysis/actual-signed-soft-threshold-finite-window-cap/README.md",
+        "blob": "d77388e3d130d6330cfaa1bf17b03a62e97d15e4",
+        "line": 32,
+        "quote": "-\\frac2t f_t(V_X-H)"
+      }
+    },
+    {
+      "parent": 1629,
+      "target": 1625,
+      "verdict": "LOAD_BEARING",
+      "scope": "Uses the previous all-omitted-conductor decomposition and Gaussian weights, re-evaluating the three parts for new w. The old 1441/w is not a bound at the new w.",
+      "parent_source": {
+        "ref": "f1834f55f37f11fee90d809ce113af5555fb6618",
+        "path": "analysis/euler-weighted-physical-window-smaller-double-exponential-threshold/README.md",
+        "blob": "3ae60d5d66070aa451e25471e86dff5328057b71",
+        "line": 32,
+        "quote": "按精确 Gauss 权重的遗漏三分法"
+      },
+      "target_source": {
+        "ref": "642af7b9a6620411176f470f5a05f37e335095c5",
+        "path": "analysis/ranked-all-conductor-omitted-gaussian-energy/README.md",
+        "blob": "263b01754684f40ab474b957a61eff04f9e4fa53",
+        "line": 70,
+        "quote": "1441"
+      }
+    },
+    {
+      "parent": 1694,
+      "target": 1691,
+      "verdict": "LOAD_BEARING",
+      "scope": "Uses the shared-ancestor elimination step (replace all readers with one avoid-root constraint and restore conditionally); the original limit of ten active Wieferich gates is replaced by a new capacity bound.",
+      "parent_source": {
+        "ref": "78c71d3165aeb4541abe9ff929a88aa732919f1a",
+        "path": "analysis/analysis/native-ancestor-extinction-threshold-152/README.md",
+        "blob": "46f7a5059ccf593a4a23ba354e2d48f595d5abd9",
+        "line": 29,
+        "quote": "联合延拓比例至少"
+      },
+      "target_source": {
+        "ref": "01d29ebb02c095a59d8d868257895d7cca05dd7d",
+        "path": "analysis/analysis/native-batch-ancestor-no-extinction-ten/README.md",
+        "blob": "5b87603b4b0d3f8c8a0dc7db40899a44c44dccc6",
+        "line": 20,
+        "quote": "给定替换后的一组可行外部坐标"
+      }
+    },
+    {
+      "parent": 1771,
+      "target": 1769,
+      "verdict": "LOAD_BEARING",
+      "scope": "Uses the exact forced-square reduction of physical progression classes and endpoint transport; new primitive-frequency cancellation extends the exponent range, without citing the older estimate outside B<1.",
+      "parent_source": {
+        "ref": "da57c8c8020685941bb7dcae6ac63dfabe7453a2",
+        "path": "analysis/analysis/moving_first_moment_all_fixed_log_powers/README.md",
+        "blob": "8e57026cf0d610ebf897c0c48b345fdbe7bf39ee",
+        "line": 19,
+        "quote": "仍按上轮的规则抽取强制平方"
+      },
+      "target_source": {
+        "ref": "5585f687029d75e88a84d11bb6894dd22985128e",
+        "path": "analysis/analysis/native-polylog-moving-first-moment/README.md",
+        "blob": "c9f6a57f82ee787b6d995c49c255d8cfa2aefa02",
+        "line": 24,
+        "quote": "并将**两个实际端点**都除以"
+      }
+    },
+    {
+      "parent": 1819,
+      "target": 1810,
+      "verdict": "LOAD_BEARING",
+      "scope": "Reuses the earlier paired-shift inert-square removal estimate with actual translated and divided endpoints, not its previous multiplicity estimate.",
+      "parent_source": {
+        "ref": "8c3b4a873d7412de90402928f78a08020724ebb0",
+        "path": "analysis/analysis/native_kappa_one_direction_natural_order/README.md",
+        "blob": "e45d73558d7b5bae05c69f27e60534d25e909068",
+        "line": 106,
+        "quote": "若 \\(v_p(h)=1\\)"
+      },
+      "target_source": {
+        "ref": "4ff5ba8ad8f1c61d34d16da545048a3d1634cea9",
+        "path": "analysis/analysis/native_kappa_natural_representation_mass/README.md",
+        "blob": "3ca189e18165f15e4b6f134f4d9acb52207478a1",
+        "line": 50,
+        "quote": "两个原端点各自平移并除以"
+      }
+    },
+    {
+      "parent": 1819,
+      "target": 1814,
+      "verdict": "LOAD_BEARING",
+      "scope": "The typical-K concentration and upper bound use the earlier unweighted genuine pair estimate, not its failed weighted line truncation.",
+      "parent_source": {
+        "ref": "8c3b4a873d7412de90402928f78a08020724ebb0",
+        "path": "analysis/analysis/native_kappa_one_direction_natural_order/README.md",
+        "blob": "e45d73558d7b5bae05c69f27e60534d25e909068",
+        "line": 110,
+        "quote": "最后沿用已证的**无权**素因子标记界"
+      },
+      "target_source": {
+        "ref": "b502b67fbb540b99115a9829433fc207cced6870",
+        "path": "analysis/analysis/native_kappa_true_weight_tilt_obstruction/README.md",
+        "blob": "367105bb291d8a8bf8b406f152323de09d0c0f38",
+        "line": 28,
+        "quote": "B_nz^{K_n}"
+      }
+    },
+    {
+      "parent": 1944,
+      "target": 1642,
+      "verdict": "LOAD_BEARING",
+      "scope": "The Kummer reformulation takes the exact original genus-16 curve and Picard criterion as its input; it does not decide T or C.",
+      "parent_source": {
+        "ref": "6a56d019fded8439dfdb6e48a10f8e3856c00417",
+        "path": "analysis/analysis/original_genus16_kummer_trace_wave201/theorem.md",
+        "blob": "dec352be063b0ff91e64bd954d27374239f12a82",
+        "line": 5,
+        "quote": "The original class is"
+      },
+      "target_source": {
+        "ref": "207892f0ae12d3948dc48536156de7716e1f02d7",
+        "path": "analysis/rank7-fixed-quotient-genus16-picard-norm-reduction/README.md",
+        "blob": "1b2840e491602bb1e1d5c9e4cb8ab69639aea756",
+        "line": 18,
+        "quote": "T\\in(1-\\sigma)"
+      }
+    },
+    {
+      "parent": 2056,
+      "target": 367,
+      "verdict": "LOAD_BEARING",
+      "scope": "Transitive but genuine: the refund requires the original physical selector and #1529 feature/winner chain. #1529 pinned README line 50 explicitly imports #367 selector replay by hash. No use of the #367 older cap.",
+      "parent_source": {
+        "ref": "adbde2cf4290dd8c2b7bee74fcd436da6edc9ccc",
+        "path": "analysis/analysis/pro_all43_strict_asymptotic/projection-gate.md",
+        "blob": "70b32612b31646e8845c11dadc3c0506693b1a3a",
+        "line": 42,
+        "quote": "exactly the 1,337,344 features in #1529"
+      },
+      "target_source": {
+        "ref": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+        "path": "analysis/.r12_weighted_integration/README.md",
+        "blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+        "line": 5,
+        "quote": "same original seed selector"
+      }
+    },
+    {
+      "parent": 2056,
+      "target": 1177,
+      "verdict": "LOAD_BEARING",
+      "scope": "The all-43 reduction applies the old convex inverse lemma to newer conditional means; no earlier aggregate cap is borrowed.",
+      "parent_source": {
+        "ref": "adbde2cf4290dd8c2b7bee74fcd436da6edc9ccc",
+        "path": "analysis/analysis/pro_all43_strict_asymptotic/all43-proof.md",
+        "blob": "2f861932442d340d24b0e067e86717a703eb9664",
+        "line": 5,
+        "quote": "The convex inverse lemma itself is the prior project result in #1177;"
+      },
+      "target_source": {
+        "ref": "d287b230ec84ce2b5ee4de55316ba8538bb95ec4",
+        "path": "analysis/zero-event-joint-marker-convex-minorant/README.md",
+        "blob": "190935a2b21c6ce55b59c9afed39265e99ea63d8",
+        "line": 14,
+        "quote": "E(1/R)\\le 1+\\frac{V}{\\ell b}-E\\psi(E[R\\mid\\mathcal F])."
+      }
+    },
+    {
+      "parent": 2056,
+      "target": 1592,
+      "parent_source": {
+        "ref": "adbde2cf4290dd8c2b7bee74fcd436da6edc9ccc",
+        "path": "analysis/analysis/pro_all43_strict_asymptotic/README.md",
+        "blob": "4246b904a5015d08bc359437ce4ce9c3a20ae123",
+        "line": 5,
+        "quote": "The #1592 exact score input is compared byte for byte with pinned head"
+      },
+      "target_source": {
+        "ref": "27496280c675f3af9ed72a1aeb078505c6a8a8a2",
+        "path": "analysis/multiplicative-order-double-exponential-threshold/slice-totals.json",
+        "blob": "42790cb88b630338dfd5cc242bebc05e136724ae",
+        "line": 5,
+        "quote": "\"score\": \"713154680050359601\""
+      },
+      "scope": "The pre-refund score vector is the exact frozen data input, not a finite-onset lemma.",
+      "verdict": "LOAD_BEARING"
+    },
+    {
+      "parent": 2059,
+      "target": 1592,
+      "parent_source": {
+        "ref": "60f7891f82f381e59958a003c8b7a4dad67c67da",
+        "path": "analysis/profiled-mod43-global-224201585006408/README.md",
+        "blob": "0dd8ca763409f8a8b7634c2334b6493092ce42a3",
+        "line": 23,
+        "quote": "Its frozen score blob also matches the #1592 score file pinned in Wave 226 byte-for-byte."
+      },
+      "target_source": {
+        "ref": "27496280c675f3af9ed72a1aeb078505c6a8a8a2",
+        "path": "analysis/multiplicative-order-double-exponential-threshold/slice-totals.json",
+        "blob": "42790cb88b630338dfd5cc242bebc05e136724ae",
+        "line": 5,
+        "quote": "\"score\": \"713154680050359601\""
+      },
+      "scope": "The checker imports the original arithmetic score vector from #2057; its actual data bytes are identical to the #1592 pinned vector, not an inheritance of its onset or cap.",
+      "verdict": "LOAD_BEARING"
+    },
+    {
+      "parent": 2060,
+      "target": 1592,
+      "parent_source": {
+        "ref": "33075aeebf44e6392d59cb35d9ada86ae17f3936",
+        "path": "analysis/shared-43-127-actual-window-224201493278458/README.md",
+        "blob": "fd5af71725d62422711a0ee9eada1a2db526a852",
+        "line": 49,
+        "quote": "The frozen score input is copied byte-for-byte from #2057, matching #1592 and pinned by SHA-256 in the verifier."
+      },
+      "target_source": {
+        "ref": "27496280c675f3af9ed72a1aeb078505c6a8a8a2",
+        "path": "analysis/multiplicative-order-double-exponential-threshold/slice-totals.json",
+        "blob": "42790cb88b630338dfd5cc242bebc05e136724ae",
+        "line": 5,
+        "quote": "\"score\": \"713154680050359601\""
+      },
+      "scope": "The exact score vector consumed via #2057 is bit-for-bit the #1592 score input; preserve input provenance without inheriting any #1592 theorem.",
+      "verdict": "LOAD_BEARING"
+    },
+    {
+      "parent": 2487,
+      "target": 2485,
+      "verdict": "LOAD_BEARING",
+      "scope": "The L=1 replay consumes the predecessor’s exact L=2 runner, preserving native payment scaffolding while replacing the incompatible deep-power bound.",
+      "parent_source": {
+        "ref": "714e8cba2162736845f222e4658fcf2a62877618",
+        "path": "analysis/whole-window-deep-power-onset-1/README.md",
+        "blob": "ab76542f87b8c4b085c547de4315966f9cdbdfc5",
+        "line": 82,
+        "quote": "replay_L1.py replay_L2.py"
+      },
+      "target_source": {
+        "ref": "fca0f3d31af9a43bb4e709f089752aec8c670666",
+        "path": "analysis/whole-window-split-terminal-onset-2/README.md",
+        "blob": "b8d2828999a5a90bef5c711576eca76da2819351",
+        "line": 71,
+        "quote": "Use `python3 -B replay_L2.py"
+      }
+    },
+    {
+      "parent": 2529,
+      "target": 2526,
+      "verdict": "LOAD_BEARING",
+      "scope": "Uses the predecessor’s original finite-window decomposition and transient payments. The new coefficient-one finite group theorem has its own proof and replaces the old universal 9/8 payment.",
+      "parent_source": {
+        "ref": "3954415a46f0db6fdbf4cb9a6152d603aecb6073",
+        "path": "analysis/whole-window-L20-uniform-factor-one/ONE_THEOREM.md",
+        "blob": "f4f51370061add6ae4e8d6d7787a2f7650700bdd",
+        "line": 65,
+        "quote": "只将光滑遗漏循环项"
+      },
+      "target_source": {
+        "ref": "9c6256023abadb4b874075004bc69ee6884b20ba",
+        "path": "analysis/whole-window-L20-exact-fibers/FIBER_THEOREM.md",
+        "blob": "7eb9de2caad4654dd3c8a433d4a25b965a979903",
+        "line": 40,
+        "quote": "原瞬态混合证明可以原样接上"
+      }
+    },
+    {
+      "parent": 2556,
+      "target": 2550,
+      "verdict": "LOAD_BEARING",
+      "scope": "Uses the exact joint rearrangement in the same three capacities and the unchanged other window payments; only the nonzero shift component gets the actual-order gap refund.",
+      "parent_source": {
+        "ref": "cf7ba210a0b9397fb3a311e0e6f4c9e3b0d9b95c",
+        "path": "analysis/whole-window-L20-actual-lcm-gaps/ORDER_GAP_THEOREM.md",
+        "blob": "0e50d5fb125c12afa83dca93766c842627f1dbc3",
+        "line": 15,
+        "quote": "结论沿用冻结三容量证书"
+      },
+      "target_source": {
+        "ref": "a504a6f23a88e01c62ad47e672f1009bacb872a4",
+        "path": "analysis/whole-window-L20-joint-rank-tail/JOINT_RANK_THEOREM.md",
+        "blob": "367988197ff87b37948051d61f9f6961a77c0bb6",
+        "line": 33,
+        "quote": "三个容量如下"
+      }
+    },
+    {
+      "parent": 2560,
+      "target": 2558,
+      "verdict": "LOAD_BEARING",
+      "scope": "Exports the existing quantile/max-order replay framework to new joint-order coefficients; does not retain capacity 2.008 as the new bound.",
+      "parent_source": {
+        "ref": "f325c17cc9fb90c74a129c3ffc346245afd73f85",
+        "path": "analysis/l20-weighted-hexagon-joint-order/WEIGHTED_HEXAGON.md",
+        "blob": "05960990858167eacca851a4f5643284c3463f9c",
+        "line": 63,
+        "quote": "The same byte-pinned upstream directories and drivers"
+      },
+      "target_source": {
+        "ref": "ee2d3836eb073a375bb071ed6b11903d15fc1183",
+        "path": "analysis/l20-monomial-normalized-rectangle/NORMALIZED_RECTANGLE.md",
+        "blob": "f9c0335f79e9a05a68948952764715efe058e54f",
+        "line": 56,
+        "quote": "仍按实际 $m=\\max(a,b)$ 截层"
+      }
+    },
+    {
+      "parent": 2605,
+      "target": 2602,
+      "verdict": "LOAD_BEARING",
+      "scope": "Applies the original quartic identity and offset-independent necessary norm condition to a new full marked progression. The earlier narrow residue class is not the new claim.",
+      "parent_source": {
+        "ref": "9424aa427fd11efaf9a12e03e1082d667c40597c",
+        "path": "analysis/h91-complete-marked-progression-moving-offset/PROOF.md",
+        "blob": "2fddc0e9e3861aadcd5a44afad4a279b9d94e054",
+        "line": 15,
+        "quote": "100V=H^2+176d^2"
+      },
+      "target_source": {
+        "ref": "d8960315cc51d78c4080fa1846d15fa7d7b42083",
+        "path": "analysis/h91-native-dual-norm-offset-obstruction/PROOF.md",
+        "blob": "6a0ae946298a14941d0b252378a45396727fb819",
+        "line": 17,
+        "quote": "H^2+176d^2=100V"
+      }
+    },
+    {
+      "parent": 2646,
+      "target": 2623,
+      "verdict": "LOAD_BEARING",
+      "scope": "The exact hashed #2623 script is loaded and edited as the replay base; the earlier onset and additional polynomial signed charge are recomputed.",
+      "parent_source": {
+        "ref": "58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e",
+        "path": "analysis/l20-adaptive-signed-bonferroni/replay_signed_bonferroni.py",
+        "blob": "c4da1fe3d8bff1708d31d0ee3c71f5067e42e1ed",
+        "line": 34,
+        "quote": "4b8ccfa0fa72a03f1f329350a1894ebe861f8e328c7bfaba52b28f6f12f54355"
+      },
+      "target_source": {
+        "ref": "6158cb21dc90a036e1ca2f34ae3afcf9071a33d4",
+        "path": "analysis/l20-protected-base3-extra-band/replay_extra_band.py",
+        "blob": "d9b7bc6c828eb91a9c7251d7914e43e99d69709c",
+        "line": 118,
+        "quote": "ell = 2*(bits+231)"
+      }
+    },
+    {
+      "parent": 2646,
+      "target": 2637,
+      "verdict": "LOAD_BEARING",
+      "scope": "Uses the low-frequency raw-square split at the retained cutoff and proof of modular-to-physical squared control; adaptive mixed charge is added separately.",
+      "parent_source": {
+        "ref": "58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e",
+        "path": "analysis/l20-adaptive-signed-bonferroni/SIGNED_BONFERRONI_CAP.md",
+        "blob": "d4b256d298fffc3eb424a30ca3752ed46f5d933d",
+        "line": 49,
+        "quote": "The raw split at"
+      },
+      "target_source": {
+        "ref": "67ee32648cffd8ed4fd929fecf1aaf3f8f3c3b81",
+        "path": "analysis/l20-full-weighted-raw-square-split/RAW_SQUARE_SPLIT.md",
+        "blob": "ac26e0f1f4bc3457f28a66e68baf816090320da9",
+        "line": 66,
+        "quote": "raw_square_split.py"
+      }
+    },
+    {
+      "parent": 2704,
+      "target": 2690,
+      "verdict": "LOAD_BEARING",
+      "scope": "Loads and executes the byte-pinned rank-prefix replay, retaining the use of the two marginal rank increments.",
+      "parent_source": {
+        "ref": "9742e40495cdebf8fd8c3569e4ed6daa804570b5",
+        "path": "analysis/q1-conditional-mod8-bulk-at-79m/replay_mod8_conditional_bulk.py",
+        "blob": "c0ac609feba658720f81329230200d76524cdd8e",
+        "line": 21,
+        "quote": "9c69409b8531148856d7dcd2a558eb05506271a283552a39579a7b2b99fe91b2"
+      },
+      "target_source": {
+        "ref": "861f2a00b58cdc32c7c99a04b51c533883082562",
+        "path": "analysis/q1-native-rank-prefix-reprice-at-79m/replay_rank_prefix_reprice.py",
+        "blob": "7241234285973a016bd3f993471738bcf36f0993",
+        "line": 25,
+        "quote": "rank = pin"
+      }
+    },
+    {
+      "parent": 2704,
+      "target": 2698,
+      "verdict": "LOAD_BEARING",
+      "scope": "Loads the exact earlier same-conductor joint ledger as input, then reprices the shared cell rebate using the new mod-8 bound.",
+      "parent_source": {
+        "ref": "9742e40495cdebf8fd8c3569e4ed6daa804570b5",
+        "path": "analysis/q1-conditional-mod8-bulk-at-79m/replay_mod8_conditional_bulk.py",
+        "blob": "c0ac609feba658720f81329230200d76524cdd8e",
+        "line": 19,
+        "quote": "705f55a6636426146964b49bc6951af472ab776c1ab8db5faeb87cf1fad11e75"
+      },
+      "target_source": {
+        "ref": "77709f056ad5154a0bcb567781df17bcbbe9fdfc",
+        "path": "analysis/q1-joint-same-conductor-credit-at-79m/replay_joint_mass_prefix.py",
+        "blob": "bc63b989177b7ff8830a49a3ad8b7e5ae8774c7f",
+        "line": 25,
+        "quote": "delta = 1/A3"
+      }
+    },
+    {
+      "parent": 2752,
+      "target": 2743,
+      "verdict": "LOAD_BEARING",
+      "scope": "The weighted series uses the old order-envelope decomposition and its tail constants, separately from finite-window comparisons.",
+      "parent_source": {
+        "ref": "58f46317fc04c9bb8d73e7a9086c0b9e0000d6ac",
+        "path": "analysis/ordinary-moment-leading-constant-interval/PROOF.md",
+        "blob": "8eb1b961f56a71a3aa14e23b31a4ceea9f9f6464",
+        "line": 34,
+        "quote": "the unweighted order-tail formula are the ones from #2743."
+      },
+      "target_source": {
+        "ref": "6f5aad1815b826f6b96ba0c25ba2a1d3d728b1b4",
+        "path": "analysis/ordinary-support-local-series-density/PROOF.md",
+        "blob": "4d17a74f35852086014afa27c403118abcd875c0",
+        "line": 77,
+        "quote": "as an upper bound for all orders exceeding"
+      }
+    },
+    {
+      "parent": 2792,
+      "target": 2743,
+      "verdict": "LOAD_BEARING",
+      "scope": "The new ordinary aggregate imports the earlier dyadic divisor-product order tail as the explicit positive majorant; the dyadic-local factors are then independently adjusted.",
+      "parent_source": {
+        "ref": "26832d368733bf1a9aab811764879591a6e2efd5",
+        "path": "analysis/aggregate-mod60-ordinary-norm-moments/PROOF.md",
+        "blob": "5c656fd004d9065b86f81d5bf7f69bdf565412f8",
+        "line": 80,
+        "quote": "3773/122880"
+      },
+      "target_source": {
+        "ref": "6f5aad1815b826f6b96ba0c25ba2a1d3d728b1b4",
+        "path": "analysis/ordinary-support-local-series-density/PROOF.md",
+        "blob": "4d17a74f35852086014afa27c403118abcd875c0",
+        "line": 72,
+        "quote": "the integer \\(q\\) divides"
+      }
+    },
+    {
+      "parent": 2792,
+      "target": 2776,
+      "verdict": "LOAD_BEARING",
+      "scope": "The 60-class final Cauchy/tangent lower bound explicitly imposes inherited mod-3 caps on the very same moment vector. The 60 independent moment limits do not need that cap.",
+      "parent_source": {
+        "ref": "26832d368733bf1a9aab811764879591a6e2efd5",
+        "path": "analysis/aggregate-mod60-ordinary-norm-moments/PROOF.md",
+        "blob": "5c656fd004d9065b86f81d5bf7f69bdf565412f8",
+        "line": 89,
+        "quote": "U_j^{(3)}"
+      },
+      "target_source": {
+        "ref": "c93b4a5ab82d6ca38f82d427d6554d19de0cef3e",
+        "path": "analysis/ordinary-aggregate-mod3-leading-second-moments/PROOF.md",
+        "blob": "1b0568c189402a1290c18d8a4e2ab4ad5b2595d3",
+        "line": 115,
+        "quote": "C_j\\le U_j"
+      }
+    },
+    {
+      "parent": 2792,
+      "target": 2778,
+      "verdict": "LOAD_BEARING",
+      "scope": "The final lower support certificate explicitly constrains each mod-6 class by the old directed caps while keeping the original integer cuts.",
+      "parent_source": {
+        "ref": "26832d368733bf1a9aab811764879591a6e2efd5",
+        "path": "analysis/aggregate-mod60-ordinary-norm-moments/PROOF.md",
+        "blob": "5c656fd004d9065b86f81d5bf7f69bdf565412f8",
+        "line": 89,
+        "quote": "U_k^{(6)}"
+      },
+      "target_source": {
+        "ref": "672e6ac1a2852f451a1a8259c4df73301987ce0c",
+        "path": "analysis/ordinary-aggregate-mod6-conditioned-second-moments/PROOF.md",
+        "blob": "d2c496ba45f9f98a041e22bf4b3ea4aa2a9aeeb0",
+        "line": 7,
+        "quote": "six directed bounds"
+      }
+    },
+    {
+      "parent": 2792,
+      "target": 2788,
+      "verdict": "LOAD_BEARING",
+      "scope": "The joint mod-15 individual-input proof is copied byte-for-byte and supplies the odd weights in the joint mod-60 fixed-pair theorem; the old aggregate mod-15 cap is not imported.",
+      "parent_source": {
+        "ref": "26832d368733bf1a9aab811764879591a6e2efd5",
+        "path": "analysis/aggregate-mod60-ordinary-norm-moments/PAIR_INPUT.md",
+        "blob": "f5a3cf2a659e684ba3d21977cf863b1ba47d8899",
+        "line": 36,
+        "quote": "individual proof bundled as"
+      },
+      "target_source": {
+        "ref": "9f65ef1cf94edd0835b197f8437d0322f8406419",
+        "path": "analysis/aggregate-mod15-ordinary-norm-moments/INDIVIDUAL_INPUT.md",
+        "blob": "cc0fafd164cdd0cc558826da08a55e545f360777",
+        "line": 24,
+        "quote": "a single count with all residues simultaneously pinned"
+      }
+    },
+    {
+      "parent": 2885,
+      "target": 2881,
+      "verdict": "LOAD_BEARING",
+      "scope": "Requires the exact q=22 retained-mass proof and its source bundle while changing the monotone bit-onset arithmetic for both original cuts.",
+      "parent_source": {
+        "ref": "d6e3bd2c6de7cfe1dd281085f32576d045dcea3d",
+        "path": "analysis/class8-exact-bit-onset-1402086/SOURCES.md",
+        "blob": "8e2883fa8e649c223a73670817ef4e918b746884",
+        "line": 9,
+        "quote": "The pinned q=22 source manifest"
+      },
+      "target_source": {
+        "ref": "05418c8c71787b4f2ba3fb958c49f4f2840240c9",
+        "path": "analysis/class8-retained-mass-prefix-s22/PROOF.md",
+        "blob": "2362773f6fa484100af5bff0a6411be5fa23f965",
+        "line": 7,
+        "quote": "eligible when"
+      }
+    },
+    {
+      "parent": 2981,
+      "target": 2976,
+      "verdict": "LOAD_BEARING",
+      "scope": "Directly consumes the joint signed/terminal-row inputs via the pinned exact replay; new coverage is a separate search on those rows.",
+      "parent_source": {
+        "ref": "b382c96b921f955832888b1ab9630adcca05c14e",
+        "path": "analysis/class8-positive-double-fibre-4096/README.md",
+        "blob": "1481a1d0940334ac04648957c7d2635a9aeb978c",
+        "line": 2,
+        "quote": "Take the pinned [#2976]"
+      },
+      "target_source": {
+        "ref": "4fa2e2498a6950b401cd64a0b82f40b8e56b983c",
+        "path": "analysis/class8-terminal-mark-joint-signed-4096/README.md",
+        "blob": "d21c7982b9b7c8602324be9ce5624feb50c0decc",
+        "line": 5,
+        "quote": "verify_joint_rows.py"
+      }
+    },
+    {
+      "parent": 2981,
+      "target": 2972,
+      "verdict": "LOAD_BEARING",
+      "scope": "Indirect required replay operand: the directly imported #2976 runner requires the exact #2972 earlier-block directory; no earlier onset is asserted as the new result.",
+      "parent_source": {
+        "ref": "b382c96b921f955832888b1ab9630adcca05c14e",
+        "path": "analysis/class8-positive-double-fibre-4096/README.md",
+        "blob": "1481a1d0940334ac04648957c7d2635a9aeb978c",
+        "line": 2,
+        "quote": "its pinned public antecedents"
+      },
+      "target_source": {
+        "ref": "2bf5d805c45d6b1613f7f7298ffa2747bcea1299",
+        "path": "analysis/class8-earlier-block-8192/README.md",
+        "blob": "5217ddba2bdebe691067f75918ed39035a42aec4",
+        "line": 5,
+        "quote": "verify_earlier.py"
+      }
+    },
+    {
+      "parent": 3066,
+      "target": 3039,
+      "verdict": "LOAD_BEARING",
+      "scope": "Transfers the marked CRT pair count and fixed resultant 24 for physical near intervals, not the older smoothing cutoff.",
+      "parent_source": {
+        "ref": "6d807438f67e87e01c70657f0e652c2429ac0e2e",
+        "path": "analysis/gap24_all_nonzero_balanced_bulk/PROOF.md",
+        "blob": "bfc179f184ce589c1775844395565660077058fe",
+        "line": 49,
+        "quote": "fixed-resultant divided forms"
+      },
+      "target_source": {
+        "ref": "ac0d2d706367cb8e181bb64ebb42244d54df0749",
+        "path": "analysis/gap24_log_smoothing_two_prime_survivors/PROOF.md",
+        "blob": "051b14cb88e87a572ec611d3885d7c530709eecf",
+        "line": 55,
+        "quote": "Their resultant is \\(24\\)"
+      }
+    },
+    {
+      "parent": 3066,
+      "target": 3054,
+      "verdict": "LOAD_BEARING",
+      "scope": "Imports the squarefree top-weight expansion and bounded residue pairs at the original cutoff for the nonzero harmonic completion.",
+      "parent_source": {
+        "ref": "6d807438f67e87e01c70657f0e652c2429ac0e2e",
+        "path": "analysis/gap24_all_nonzero_balanced_bulk/PROOF.md",
+        "blob": "bfc179f184ce589c1775844395565660077058fe",
+        "line": 62,
+        "quote": "cutoff from #3054"
+      },
+      "target_source": {
+        "ref": "8afff655f5a3aa97f33b0d493dc263dbdce3ddbe",
+        "path": "analysis/gap24_norm_resolved_frequency/PROOF.md",
+        "blob": "26099c7d33c6b7fae65edc49c79840412b9c6b4d",
+        "line": 37,
+        "quote": "with coefficient"
+      }
+    },
+    {
+      "parent": 3066,
+      "target": 3058,
+      "verdict": "LOAD_BEARING",
+      "scope": "Directly uses the signed endpoint difference formula on its common plateau, and the separate exact profiles above it.",
+      "parent_source": {
+        "ref": "6d807438f67e87e01c70657f0e652c2429ac0e2e",
+        "path": "analysis/gap24_all_nonzero_balanced_bulk/PROOF.md",
+        "blob": "bfc179f184ce589c1775844395565660077058fe",
+        "line": 29,
+        "quote": "exact signed upper-minus-lower expression"
+      },
+      "target_source": {
+        "ref": "e0357cd5461c5734fddc17a440846d15025556fb",
+        "path": "analysis/gap24_pooled_displacement_power_cutoff/PROOF.md",
+        "blob": "beef30235ac679fe4d57fcfd11c4d454b7527c98",
+        "line": 27,
+        "quote": "difference on the common plateau is exactly"
+      }
+    },
+    {
+      "parent": 3066,
+      "target": 3062,
+      "verdict": "LOAD_BEARING",
+      "scope": "Uses the actual marked conductor and the earlier top/affine-bottom split including its error estimates on the large-norm branch.",
+      "parent_source": {
+        "ref": "6d807438f67e87e01c70657f0e652c2429ac0e2e",
+        "path": "analysis/gap24_all_nonzero_balanced_bulk/PROOF.md",
+        "blob": "bfc179f184ce589c1775844395565660077058fe",
+        "line": 71,
+        "quote": "all its errors from #3062 still apply verbatim"
+      },
+      "target_source": {
+        "ref": "6b060c3cdd301d9a0aef3e6f5158d8e5b915f388",
+        "path": "analysis/gap24_affine_bottom_pivot/PROOF.md",
+        "blob": "76e1235a3258aa0854ecf5e07e7fa56e4a3475f9",
+        "line": 15,
+        "quote": "whole-interval formula on the common plateau"
+      }
+    },
+    {
+      "parent": 3153,
+      "target": 3144,
+      "verdict": "LOAD_BEARING",
+      "scope": "Imports the pinned prior original census and the status of the two closed signed keys, retaining endpoint and normalized depth-one checks for remaining keys.",
+      "parent_source": {
+        "ref": "9a05d4e98b4994b7d2ff48e85abf04fabc7c8c43",
+        "path": "analysis/d13_j9_final_two_signed_keys/README.md",
+        "blob": "84b7039e9e05431693385abf1296c391a365a007",
+        "line": 70,
+        "quote": "uses the prior #3144 census"
+      },
+      "target_source": {
+        "ref": "b3031fab2bbddced4ebc673fb05d6ef6567f410f",
+        "path": "analysis/d13_j9_post3134_mod227/README.md",
+        "blob": "255f3aeb6b64e21d5df6a1fee2a30740617a2110",
+        "line": 19,
+        "quote": "Both signed keys are excluded"
+      }
+    },
+    {
+      "parent": 3230,
+      "target": 2691,
+      "verdict": "LOAD_BEARING",
+      "scope": "Consumes the upstream pinned order-caps archive via its exact transport wrapper. This is source arithmetic for the inherited floor and stock-owner partitions, not transplant of #2691’s f20-only closure.",
+      "parent_source": {
+        "ref": "ed8eef6311fb0dd96d3756247f3ff97250f2c59c",
+        "path": "analysis/d13-fixed-u-mixed-qp3-j9-composition/A303656_Wave450.py",
+        "blob": "16e3659d31701ebd7860064b2bcee8c3feec3efc",
+        "line": 422,
+        "quote": "caps=pin"
+      },
+      "target_source": {
+        "ref": "34e9a45740dab59c18303239e30d568f2b555aa5",
+        "path": "analysis/d13-true-qp3-f20-fixed-u-closure/pinned-parent.json",
+        "blob": "5a541a3eee71498db73adc02ffbef07018fcbc32",
+        "line": 3,
+        "quote": "sha256"
+      }
+    },
+    {
+      "parent": 3230,
+      "target": 2757,
+      "verdict": "LOAD_BEARING",
+      "scope": "The exact cross-phase projection archive is used by the j=9 low projection to check normalized residue gates. The historical j=12 closure is not taken as a j=9 proof.",
+      "parent_source": {
+        "ref": "ed8eef6311fb0dd96d3756247f3ff97250f2c59c",
+        "path": "analysis/d13-fixed-u-mixed-qp3-j9-composition/A303656_Wave450.py",
+        "blob": "16e3659d31701ebd7860064b2bcee8c3feec3efc",
+        "line": 425,
+        "quote": "proj=pin"
+      },
+      "target_source": {
+        "ref": "1f6e8c7e1b17e6c2e4c2aca395774fa748e42a10",
+        "path": "analysis/d13-complete-j12-dual-window/SHA256SUMS",
+        "blob": "aba878d23b77ff77fdac6c2df8c3c669a87fc871",
+        "line": 7,
+        "quote": "qp3_cross_phase_receipt.json.xz"
+      }
+    },
+    {
+      "parent": 3230,
+      "target": 3016,
+      "verdict": "LOAD_BEARING",
+      "scope": "Actual byte-pinned handoff operand supplies the original stock and signed menu; the composition remains limited to the exact mixed qp3 j=9 receiver.",
+      "parent_source": {
+        "ref": "ed8eef6311fb0dd96d3756247f3ff97250f2c59c",
+        "path": "analysis/d13-fixed-u-mixed-qp3-j9-composition/A303656_Wave450.py",
+        "blob": "16e3659d31701ebd7860064b2bcee8c3feec3efc",
+        "line": 423,
+        "quote": "06d4d7c12beb249ae64c687eabfaa501b5a55bb66b1fbd0e8a681847c86f3e65"
+      },
+      "target_source": {
+        "ref": "1a43c693f52966548e453250017e3fd3d3be2db7",
+        "path": "analysis/d13_j9_factor33_final_signed_window/handoff.json",
+        "blob": "995d7032c1ac0ba29830eae48c2ee0199d50f73b",
+        "line": 1,
+        "quote": "\"allocation_edges\""
+      }
+    },
+    {
+      "parent": 3230,
+      "target": 3021,
+      "verdict": "LOAD_BEARING",
+      "scope": "Imports the exact low-s scope/count ledger and its historical stock covers after regenerating its gates; not the final two key closures.",
+      "parent_source": {
+        "ref": "ed8eef6311fb0dd96d3756247f3ff97250f2c59c",
+        "path": "analysis/d13-fixed-u-mixed-qp3-j9-composition/A303656_Wave450.txt",
+        "blob": "daf13f305edebe11fc15566c89d52a856c33755c",
+        "line": 78,
+        "quote": "counts match #3021"
+      },
+      "target_source": {
+        "ref": "afce35094cbf8d84491ebf1eda56d9ed6b516f84",
+        "path": "analysis/d13_j9_low_s_exact_cover_transfer/README.md",
+        "blob": "264c22ffdd8a27190fb18f2f11ff2560cb0263fb",
+        "line": 5,
+        "quote": "74"
+      }
+    },
+    {
+      "parent": 3230,
+      "target": 3160,
+      "verdict": "LOAD_BEARING",
+      "scope": "Directly uses the conditional exact split e=F*s*u and the inherited source entry; does not settle general SourceCoverage.",
+      "parent_source": {
+        "ref": "ed8eef6311fb0dd96d3756247f3ff97250f2c59c",
+        "path": "analysis/d13-fixed-u-mixed-qp3-j9-composition/A303656_Wave450.txt",
+        "blob": "daf13f305edebe11fc15566c89d52a856c33755c",
+        "line": 16,
+        "quote": "This is the #3160 source entry"
+      },
+      "target_source": {
+        "ref": "7f4fcbd2d1a17841103352d412e22f741f5f0928",
+        "path": "analysis/d13-j9-source-coverage-audit/ScopeEntry.lean",
+        "blob": "12b25e5362ed37e1e6bb9e6e44f120a10f247981",
+        "line": 6,
+        "quote": "theorem"
+      }
+    },
+    {
+      "parent": 3230,
+      "target": 3165,
+      "verdict": "LOAD_BEARING",
+      "scope": "Uses the high-s one-prime normal-form interface after supplying the formerly missing pure-stock exclusion.",
+      "parent_source": {
+        "ref": "ed8eef6311fb0dd96d3756247f3ff97250f2c59c",
+        "path": "analysis/d13-fixed-u-mixed-qp3-j9-composition/A303656_Wave450.txt",
+        "blob": "daf13f305edebe11fc15566c89d52a856c33755c",
+        "line": 83,
+        "quote": "#3165 is applicable to exactly this range"
+      },
+      "target_source": {
+        "ref": "1f0739dbea3321160177e0a1657667fc3c20f785",
+        "path": "analysis/d13-j9-high-s-one-prime-normal-form/HIGH-S.md",
+        "blob": "191a29a7dc987137a0b9941887099837d1c2092d",
+        "line": 23,
+        "quote": "prime"
+      }
+    },
+    {
+      "parent": 3230,
+      "target": 3209,
+      "verdict": "LOAD_BEARING",
+      "scope": "Uses the genuine signed high-stock coverage receipt after independently reconstructing the 12 sector definitions and endpoints.",
+      "parent_source": {
+        "ref": "ed8eef6311fb0dd96d3756247f3ff97250f2c59c",
+        "path": "analysis/d13-fixed-u-mixed-qp3-j9-composition/A303656_Wave450.txt",
+        "blob": "daf13f305edebe11fc15566c89d52a856c33755c",
+        "line": 86,
+        "quote": "endpoints regenerate against #3209"
+      },
+      "target_source": {
+        "ref": "9f12072d2b28dea0e8f67b0a7529bdfee2fa3d63",
+        "path": "analysis/d13-high-s-one-prime-coverage/HIGH-S-COVERAGE.md",
+        "blob": "0963ef8e295dfb35e7767122ce0ef99bbf89a546",
+        "line": 48,
+        "quote": "12"
+      }
+    },
+    {
+      "parent": 3251,
+      "target": 3092,
+      "verdict": "LOAD_BEARING",
+      "scope": "Uses the original marked Brun sign and weight estimates to make the positive single-anchor weights in the historical physical-row comparison. It does not invoke the earlier low-occupancy counterexample.",
+      "parent_source": {
+        "ref": "aaac3249ae5f394900181f35cc8973f78ef464f0",
+        "path": "analysis/gap24-macroscopic-absolute-barrier/PROOF.md",
+        "blob": "134ad99b3652573bba514de508d6e81c14185da5",
+        "line": 16,
+        "quote": "Original Brun coefficients"
+      },
+      "target_source": {
+        "ref": "d7d3615b041e8bff950fdd47752bbbe0b0cf4fcd",
+        "path": "analysis/gap24_native_low_occupancy_obstruction/PROOF.md",
+        "blob": "48aaceac9bb24682cdbec3cf879a8413d3e528f7",
+        "line": 45,
+        "quote": "(-1)^{\\omega(D)}P_D(A)"
+      }
+    },
+    {
+      "parent": 3251,
+      "target": 3138,
+      "verdict": "LOAD_BEARING",
+      "scope": "Uses the earlier single-anchor first-count completion and its interval uniformity to localize the original mean at fixed top norm.",
+      "parent_source": {
+        "ref": "aaac3249ae5f394900181f35cc8973f78ef464f0",
+        "path": "analysis/gap24-macroscopic-absolute-barrier/PROOF.md",
+        "blob": "134ad99b3652573bba514de508d6e81c14185da5",
+        "line": 137,
+        "quote": "joint anchor completion is uniform"
+      },
+      "target_source": {
+        "ref": "bce5f7c549e553c146767cf6ebda51559988a974",
+        "path": "analysis/gap24_native_f3_joint_anchor_variance/PROOF.md",
+        "blob": "339f524ecc2681ef053c7a2c1020df4583e14d52",
+        "line": 5,
+        "quote": "a single complete sum for the actual anchor root branch"
+      }
+    },
+    {
+      "parent": 3251,
+      "target": 3246,
+      "verdict": "LOAD_BEARING",
+      "scope": "Uses the earlier paid-class variance decomposition for the longer-start reduction only. The new macroscopic absolute lower barrier is its own proof.",
+      "parent_source": {
+        "ref": "aaac3249ae5f394900181f35cc8973f78ef464f0",
+        "path": "analysis/gap24-macroscopic-absolute-barrier/PROOF.md",
+        "blob": "134ad99b3652573bba514de508d6e81c14185da5",
+        "line": 152,
+        "quote": "The prior exact variance partition extends the reduction"
+      },
+      "target_source": {
+        "ref": "2a47a78af00bc152f243f45d0ef96e8571416bef",
+        "path": "analysis/gap24-native-physical-covariance-complement/PROOF.md",
+        "blob": "ccc3e9504d99c5fd1f174b10768b49d40ce106d3",
+        "line": 11,
+        "quote": "full physical residuals of those rows"
+      }
+    },
+    {
+      "parent": 3350,
+      "target": 3208,
+      "verdict": "LOAD_BEARING",
+      "scope": "Actual audit replay uses the byte-pinned earlier H91 Pell valuation program. The earlier rational-chart obstruction is not used as a universal norm argument.",
+      "parent_source": {
+        "ref": "3f58ad0bc5b88163a4cce666756dba7e56a90d5a",
+        "path": "analysis/h91-locked-clock-exact-two-prime-and-panel-coverage/verify.py",
+        "blob": "770b00a64da4b2751b28376b719f3fd344875f94",
+        "line": 4,
+        "quote": "d7a0c4783c59624f41eaf118a20f02a7b39c51389a949a92c0df725ba9f2754c"
+      },
+      "target_source": {
+        "ref": "4cc514239eb6b380e43dfa6002b7a944dd4e380d",
+        "path": "analysis/h91-even-rational-chart-obstruction/h91_first_joint_odd_veto.py",
+        "blob": "62db55876adee42d0aeea6c4d6c241c918a733d0",
+        "line": 4,
+        "quote": "a simple Hensel row"
+      }
+    },
+    {
+      "parent": 3350,
+      "target": 3348,
+      "verdict": "LOAD_BEARING",
+      "scope": "Uses the original locked clock, denominator, and fixed control residues as the domain of the new all-panel statement; retains both prime vetoes as controls.",
+      "parent_source": {
+        "ref": "3f58ad0bc5b88163a4cce666756dba7e56a90d5a",
+        "path": "analysis/h91-locked-clock-exact-two-prime-and-panel-coverage/PROOF.md",
+        "blob": "e2e341b1bd4be30242d65c17bbe206855ec5c1ab",
+        "line": 3,
+        "quote": "and locked clock"
+      },
+      "target_source": {
+        "ref": "74956b06f0d62bd14bab81f96b8ad44dab9b11fc",
+        "path": "analysis/h91-native-double-obstruction-and-field-specialization/PROOF.md",
+        "blob": "148d1750a7f6744aaf28821e19fd166a2a3348d1",
+        "line": 5,
+        "quote": "Every \\(u=217561979186802"
+      }
+    },
+    {
+      "parent": 3355,
+      "target": 3092,
+      "verdict": "LOAD_BEARING",
+      "scope": "Uses the original sign and positive size of the singleton anchor coefficient used for positive counts and strips, not the multi-bin obstruction.",
+      "parent_source": {
+        "ref": "b8267c91eb5973d27beb1aac70e60b908d6a74db",
+        "path": "analysis/a303656-gap24-shorter-good-start-gaps/PROOF.md",
+        "blob": "c26bba0fc36a3c81968890f82cb7608888b8a3f6",
+        "line": 3,
+        "quote": "original positive Brun weight"
+      },
+      "target_source": {
+        "ref": "d7d3615b041e8bff950fdd47752bbbe0b0cf4fcd",
+        "path": "analysis/gap24_native_low_occupancy_obstruction/PROOF.md",
+        "blob": "48aaceac9bb24682cdbec3cf879a8413d3e528f7",
+        "line": 45,
+        "quote": "(-1)^{\\omega(D)}P_D(A)"
+      }
+    },
+    {
+      "parent": 3355,
+      "target": 3106,
+      "verdict": "LOAD_BEARING",
+      "scope": "Retains the graded-affine physical endpoint approximation in the regular high-top sector, using a modified number of pieces and positive strips. Does not use the signed mean theorem at a shorter scale.",
+      "parent_source": {
+        "ref": "b8267c91eb5973d27beb1aac70e60b908d6a74db",
+        "path": "analysis/a303656-gap24-shorter-good-start-gaps/PROOF.md",
+        "blob": "c26bba0fc36a3c81968890f82cb7608888b8a3f6",
+        "line": 69,
+        "quote": "positive strips of width"
+      },
+      "target_source": {
+        "ref": "c153f64423634d488cee8471364a8e9346dd98a5",
+        "path": "analysis/gap24_graded_affine_start_mean/PROOF.md",
+        "blob": "20ef3e63d6805c66bd7959dac3bebce4dbb6d693",
+        "line": 18,
+        "quote": "both endpoints have second derivatives"
+      }
+    },
+    {
+      "parent": 3355,
+      "target": 3113,
+      "verdict": "LOAD_BEARING",
+      "scope": "Uses the earlier fixed-resultant short survivor bound on the literal two separation edges; independently accounts for the new short-start means.",
+      "parent_source": {
+        "ref": "b8267c91eb5973d27beb1aac70e60b908d6a74db",
+        "path": "analysis/a303656-gap24-shorter-good-start-gaps/PROOF.md",
+        "blob": "c26bba0fc36a3c81968890f82cb7608888b8a3f6",
+        "line": 91,
+        "quote": "Fixed-resultant short count for the literal separation edges"
+      },
+      "target_source": {
+        "ref": "3228d51382f0d1e7d4722868ac775edf40dff9b3",
+        "path": "analysis/gap24_local_centered_second_moment/PROOF.md",
+        "blob": "ffceebe0044b99d91e5754b66140bb91742c5229",
+        "line": 59,
+        "quote": "uniform positive pair estimate for the two norm-separation edges"
+      }
+    },
+    {
+      "parent": 3355,
+      "target": 3132,
+      "verdict": "LOAD_BEARING",
+      "scope": "Carries the original exact 2:2:1 positive densities and physical residue structure into the new affine calculation, not the old averaging-length theorem.",
+      "parent_source": {
+        "ref": "b8267c91eb5973d27beb1aac70e60b908d6a74db",
+        "path": "analysis/a303656-gap24-shorter-good-start-gaps/PROOF.md",
+        "blob": "c26bba0fc36a3c81968890f82cb7608888b8a3f6",
+        "line": 120,
+        "quote": "Original residue-zero first densities"
+      },
+      "target_source": {
+        "ref": "ca4b56c3dc01726c726a6a0629daf848607d4f17",
+        "path": "analysis/gap24_residue_zero_first_count_obstruction/PROOF.md",
+        "blob": "219372f855459809b31d4618c892321c88b9c91a",
+        "line": 5,
+        "quote": "ratios \\(2:2:1\\)"
+      }
+    },
+    {
+      "parent": 3355,
+      "target": 3138,
+      "verdict": "LOAD_BEARING",
+      "scope": "Uses the earlier complete inverse sum, including actual pole/collision exclusions and anchor labels. New log-explicit pivot averaging changes the length requirement.",
+      "parent_source": {
+        "ref": "b8267c91eb5973d27beb1aac70e60b908d6a74db",
+        "path": "analysis/a303656-gap24-shorter-good-start-gaps/PROOF.md",
+        "blob": "c26bba0fc36a3c81968890f82cb7608888b8a3f6",
+        "line": 47,
+        "quote": "four rational branches from the joint anchor completion"
+      },
+      "target_source": {
+        "ref": "bce5f7c549e553c146767cf6ebda51559988a974",
+        "path": "analysis/gap24_native_f3_joint_anchor_variance/PROOF.md",
+        "blob": "339f524ecc2681ef053c7a2c1020df4583e14d52",
+        "line": 5,
+        "quote": "a single complete sum for the actual anchor root branch"
+      }
+    },
+    {
+      "parent": 3355,
+      "target": 3145,
+      "verdict": "LOAD_BEARING",
+      "scope": "Uses the shared-pivot companion-digit completion at q|Q on the actual marked rows, not the old covariance conclusion.",
+      "parent_source": {
+        "ref": "b8267c91eb5973d27beb1aac70e60b908d6a74db",
+        "path": "analysis/a303656-gap24-shorter-good-start-gaps/PROOF.md",
+        "blob": "c26bba0fc36a3c81968890f82cb7608888b8a3f6",
+        "line": 48,
+        "quote": "the native companion digit is retained"
+      },
+      "target_source": {
+        "ref": "879ae7b229c4e38abbaaadb4b91383475042ea5d",
+        "path": "analysis/gap24_critical_common_pivot_and_anchor_tail/PROOF.md",
+        "blob": "992c0096bca8bbf34f389f459d3807b50d587f91",
+        "line": 18,
+        "quote": "retain the full companion digit"
+      }
+    },
+    {
+      "parent": 3355,
+      "target": 3352,
+      "verdict": "LOAD_BEARING",
+      "scope": "Transfers the pointwise weight moment on the original H-window to distinct Boolean witnesses via Hölder, without importing the longer start-interval requirement.",
+      "parent_source": {
+        "ref": "b8267c91eb5973d27beb1aac70e60b908d6a74db",
+        "path": "analysis/a303656-gap24-shorter-good-start-gaps/PROOF.md",
+        "blob": "c26bba0fc36a3c81968890f82cb7608888b8a3f6",
+        "line": 108,
+        "quote": "the pinned pointwise weight moment"
+      },
+      "target_source": {
+        "ref": "7d887a895b4cf0587303312ce7439e383d65a00d",
+        "path": "analysis/a303656-gap24-native-boolean-good-starts/PROOF.md",
+        "blob": "2828737ed6f76d9e62a30637d58e26cc36eb5049",
+        "line": 48,
+        "quote": "2^t-3-t"
+      }
+    },
+    {
+      "parent": 3540,
+      "target": 3523,
+      "parent_source": {
+        "ref": "9a78e5f3399be5d05f06c37ad9ba36d08a96295c",
+        "path": "analysis/r10-06-shared-conductor-early-window/AUDIT.zh.md",
+        "blob": "8c37dae8f22d05c2f1252da66e4b2f8b196781f7",
+        "line": 41,
+        "quote": "在继承物理桥的六支中，仅两条"
+      },
+      "target_source": {
+        "ref": "f95b4c80d87dbfcd6bf4465fce33d6fda55d812f",
+        "path": "analysis/r9-06-complete-window-a-sharp/ENDPOINT.md",
+        "blob": "a02b406ef68776f168b737593f70519610c73679",
+        "line": 94,
+        "quote": "## Six priced branches on the literal window"
+      },
+      "scope": "Physical bridge inherits the D, periodic and AP budgets from pinned R9 while repricing only the two H branches. The old numerical finished cap is not an input.",
+      "verdict": "LOAD_BEARING"
+    },
+    {
+      "parent": 3563,
+      "target": 3560,
+      "verdict": "LOAD_BEARING",
+      "scope": "The historical full classification invokes the low-exponent branch directly; it does not reprove it there.",
+      "parent_source": {
+        "ref": "4aa5f66b167ed03eefc2000f4f4ecaa66a6d4e60",
+        "path": "analysis/pell-split-label-full-classification/PROOF.md",
+        "blob": "f60aebd9f9db7e5e2faaba0018f382a49fdd1199",
+        "line": 5,
+        "quote": "gives exactly those solutions if a≤7 or b≤2."
+      },
+      "target_source": {
+        "ref": "58e6718cf266d75118f9d5afcbb27f0774f75fa9",
+        "path": "analysis/pell-split-label-small-slices/PROOF.md",
+        "blob": "d284378c6896d97147b7c9480df0ac90a8351819",
+        "line": 3,
+        "quote": "square holds on the union b≤2 or a≤7 exactly for (2,2),(3,2),(6,2)."
+      }
+    },
+    {
+      "parent": 3563,
+      "target": 3561,
+      "verdict": "LOAD_BEARING",
+      "scope": "The remaining exponent range is decomposed into high-exponent Pell charts by the parity-dependent squarefree factors.",
+      "parent_source": {
+        "ref": "4aa5f66b167ed03eefc2000f4f4ecaa66a6d4e60",
+        "path": "analysis/pell-split-label-full-classification/PROOF.md",
+        "blob": "f60aebd9f9db7e5e2faaba0018f382a49fdd1199",
+        "line": 5,
+        "quote": "parity invariant, #3561"
+      },
+      "target_source": {
+        "ref": "41e92f87753f128104eb7f2ca115d0dc9edd5a41",
+        "path": "analysis/pell-split-label-b7154/PROOF.md",
+        "blob": "18723e1359b34eca789406ebad9fa9fec05a7e1b",
+        "line": 10,
+        "quote": "only (30,2) when both exponents are even, and only (3,5) when b is even and a is odd."
+      }
+    },
+    {
+      "parent": 3563,
+      "target": 3562,
+      "verdict": "LOAD_BEARING",
+      "scope": "The original proof closes odd b and restricts the remaining charts using the exact parity masks from #3562.",
+      "parent_source": {
+        "ref": "4aa5f66b167ed03eefc2000f4f4ecaa66a6d4e60",
+        "path": "analysis/pell-split-label-full-classification/PROOF.md",
+        "blob": "f60aebd9f9db7e5e2faaba0018f382a49fdd1199",
+        "line": 5,
+        "quote": "odd-b exclusion and masks, #3562"
+      },
+      "target_source": {
+        "ref": "695148696c7979194a4d412b77b62f7e244604c7",
+        "path": "analysis/pell-split-label-odd-b-closure/PROOF.md",
+        "blob": "be352da10ce8c435603abd5d0c07dce8eedda4c2",
+        "line": 3,
+        "quote": "No split label has odd b."
+      }
+    },
+    {
+      "parent": 3569,
+      "target": 3564,
+      "verdict": "LOAD_BEARING",
+      "scope": "The fixed-panel failure uses the high H_s row-clock range in #3564, not its coverage threshold.",
+      "parent_source": {
+        "ref": "d60451eee997c05a936afb636c46af5f9a0eefb5",
+        "path": "analysis/jr6-native-lcm-return-tower/PROOF.md",
+        "blob": "26dc5cc6f0053ec545fb2e30048af44346af7344",
+        "line": 95,
+        "quote": "every clock in the four pinned panels divides"
+      },
+      "target_source": {
+        "ref": "67d831f09d15a83376a3026936f91f243d9afcba",
+        "path": "analysis/jr6-high-order-hall-panel/PROOF.md",
+        "blob": "fdfc6781354a9072a5de4e52b861258fd0b31cdd",
+        "line": 7,
+        "quote": "and p≥100000."
+      }
+    },
+    {
+      "parent": 3569,
+      "target": 3565,
+      "verdict": "LOAD_BEARING",
+      "scope": "The fixed-panel failure uses the low row-clock range from #3565, not its bit threshold.",
+      "parent_source": {
+        "ref": "d60451eee997c05a936afb636c46af5f9a0eefb5",
+        "path": "analysis/jr6-native-lcm-return-tower/PROOF.md",
+        "blob": "26dc5cc6f0053ec545fb2e30048af44346af7344",
+        "line": 95,
+        "quote": "every clock in the four pinned panels divides"
+      },
+      "target_source": {
+        "ref": "738eaab32a0f9b1fd0c5a126ce45bed7855bacac",
+        "path": "analysis/jr6-mixed-prime-order-panel/PROOF.md",
+        "blob": "0c352a47ed9617396ea225a50a2da617fe4b2d1d",
+        "line": 7,
+        "quote": "The new 170 low rows have both primes p,h<50000"
+      }
+    },
+    {
+      "parent": 3570,
+      "target": 3550,
+      "verdict": "LOAD_BEARING",
+      "scope": "Imports the native zero phase and authentic signed stock to construct the new Gaussian bridge; does not claim closure outside the designated phase.",
+      "parent_source": {
+        "ref": "10735c66c4be74b6ab104a4b3ae01f8bc9554864",
+        "path": "analysis/d13-zero-gaussian-descent/README.md",
+        "blob": "be64353ddbb89493b649931b9b4773135d267bd9",
+        "line": 4,
+        "quote": "#3550 head"
+      },
+      "target_source": {
+        "ref": "955694f0ffd06e8650890ed85ce531b0ef8b64e3",
+        "path": "analysis/d13-f34-zero-p11-product/README.md",
+        "blob": "73a8ede9760592f0429d4dd9a5bbbb9bf7a908ad",
+        "line": 8,
+        "quote": "J=f34, tau=0"
+      }
+    },
+    {
+      "parent": 3599,
+      "target": 3580,
+      "verdict": "LOAD_BEARING",
+      "scope": "The Lean composition imports exclusion on a≥8 and b≥3.",
+      "parent_source": {
+        "ref": "f11183a12389ff8662b000f7310f55f533f279a4",
+        "path": "analysis/lean-complete-split-label-classification/README.md",
+        "blob": "98e1d4f43ae057261739bc7f29419830fbd2c428",
+        "line": 46,
+        "quote": "high exponents (#3580)"
+      },
+      "target_source": {
+        "ref": "fe95d3b5dad425302201a5ca4b64ec66f71d1d82",
+        "path": "analysis/lean-original-high-exponent-bridge/README.md",
+        "blob": "cb4945220ca5f9f64f68c0f4ea68a23155ef445f",
+        "line": 42,
+        "quote": "The final declaration original_high_excluded universally excludes"
+      }
+    },
+    {
+      "parent": 3599,
+      "target": 3584,
+      "verdict": "LOAD_BEARING",
+      "scope": "The a=3 residual used in the final Gaussian argument comes from the pinned low-slice module.",
+      "parent_source": {
+        "ref": "f11183a12389ff8662b000f7310f55f533f279a4",
+        "path": "analysis/lean-complete-split-label-classification/README.md",
+        "blob": "98e1d4f43ae057261739bc7f29419830fbd2c428",
+        "line": 18,
+        "quote": "The pinned #3584 reduction gives even b≥2"
+      },
+      "target_source": {
+        "ref": "3819913e53a9c52816dd8b9edb83c6ab0826e255",
+        "path": "analysis/lean-certified-low-exponent-slices/README.md",
+        "blob": "01cd787221ca234ded98fc64cb67088727ab72a6",
+        "line": 33,
+        "quote": "For a=3 it proves positive"
+      }
+    },
+    {
+      "parent": 3599,
+      "target": 3589,
+      "verdict": "LOAD_BEARING",
+      "scope": "The final split-label theorem imports the b=2 classification.",
+      "parent_source": {
+        "ref": "f11183a12389ff8662b000f7310f55f533f279a4",
+        "path": "analysis/lean-complete-split-label-classification/README.md",
+        "blob": "98e1d4f43ae057261739bc7f29419830fbd2c428",
+        "line": 47,
+        "quote": "b=2 (#3589)"
+      },
+      "target_source": {
+        "ref": "f7e3b2bbf3121ca112e237754dd2ea18519e0739",
+        "path": "analysis/lean-unconditional-b2-closure/README.md",
+        "blob": "92c787fdce2d6df30cda3547909d433430a1a923",
+        "line": 5,
+        "quote": "EvenB2Closure3560.b2_iff proves that"
+      }
+    },
+    {
+      "parent": 3599,
+      "target": 3591,
+      "verdict": "LOAD_BEARING",
+      "scope": "The final theorem imports the a=2 exclusion for b>2.",
+      "parent_source": {
+        "ref": "f11183a12389ff8662b000f7310f55f533f279a4",
+        "path": "analysis/lean-complete-split-label-classification/README.md",
+        "blob": "98e1d4f43ae057261739bc7f29419830fbd2c428",
+        "line": 48,
+        "quote": "(#3591)."
+      },
+      "target_source": {
+        "ref": "e936736734fd25c05d803677f23ccc48c0c6099c",
+        "path": "analysis/lean-unconditional-a2-closure/README.md",
+        "blob": "0721ae8454c90baaf9755700639ff86c842be9c4",
+        "line": 8,
+        "quote": "EvenA2Closure3560.a2_after_two proves that"
+      }
+    },
+    {
+      "parent": 3622,
+      "target": 3534,
+      "verdict": "LOAD_BEARING",
+      "scope": "Vendors and uses the exact anisotropic square descent in the original source-label veto, independently of the target progression transport.",
+      "parent_source": {
+        "ref": "c8d3c85d4701985c003dc958411d345ad4f88966",
+        "path": "analysis/lean-odd-inert-norm-exclusion/README.md",
+        "blob": "a82bb45a3b431287e3aec04a2aec3d51ee0624f9",
+        "line": 3,
+        "quote": "The descent module under"
+      },
+      "target_source": {
+        "ref": "c0185726fa1a3a86807528d54c93e4b05550bd6e",
+        "path": "analysis/lean-inert-square-descent-source-veto/InertSquareDescent.lean",
+        "blob": "049d32634b75e2284aeeca31c8763d475adcb02a",
+        "line": 12,
+        "quote": "theorem"
+      }
+    },
+    {
+      "parent": 3622,
+      "target": 3612,
+      "verdict": "LOAD_BEARING",
+      "scope": "Imports the reflected fresh-prime lemma to refine the return progression without reusing existing primes.",
+      "parent_source": {
+        "ref": "c8d3c85d4701985c003dc958411d345ad4f88966",
+        "path": "analysis/lean-odd-inert-norm-exclusion/README.md",
+        "blob": "a82bb45a3b431287e3aec04a2aec3d51ee0624f9",
+        "line": 25,
+        "quote": "Reflected freshness"
+      },
+      "target_source": {
+        "ref": "fe85cc7da047d5754922c836209a894b5d95aa86",
+        "path": "analysis/lean-inert-prime-reflection-freshness/README.md",
+        "blob": "94cda9882719f2e1c307f6d6ad23dd7896f0d2ff",
+        "line": 7,
+        "quote": "FreshWitness3557.fresh_at_reflected"
+      }
+    },
+    {
+      "parent": 3622,
+      "target": 3617,
+      "verdict": "LOAD_BEARING",
+      "scope": "Uses the exact nested split-lock module for simultaneous return-preserving obstructions with compatible existing labels.",
+      "parent_source": {
+        "ref": "c8d3c85d4701985c003dc958411d345ad4f88966",
+        "path": "analysis/lean-odd-inert-norm-exclusion/README.md",
+        "blob": "a82bb45a3b431287e3aec04a2aec3d51ee0624f9",
+        "line": 23,
+        "quote": "Nested split locks"
+      },
+      "target_source": {
+        "ref": "0068f858c69aa084b13c7b4e2dc87563ed259612",
+        "path": "analysis/lean-common-split-lock-progression/README.md",
+        "blob": "ecd2405af78b81279653096981bf80a23c2f82eb",
+        "line": 7,
+        "quote": "all_split_labels_on_returns"
+      }
+    },
+    {
+      "parent": 3661,
+      "target": 3653,
+      "verdict": "LOAD_BEARING",
+      "scope": "Reuses fixed-13 row, angular and Fourier conventions in deriving a lower bound on the entrywise-absolute endpoint-paired Gram. Transfers no signed RMS conclusion to this lower bound.",
+      "parent_source": {
+        "ref": "dfb83b9b3512e77bf84b1c21252cd0271922e328",
+        "path": "analysis/gap24-endpoint-paired-absolute-gram-crossings/README.md",
+        "blob": "20771729d016d6da68a6cda76cd3d1e0224754fa",
+        "line": 3,
+        "quote": "Use the fixed-13 residual geometry and Fourier degree"
+      },
+      "target_source": {
+        "ref": "dec6fd498e7bef3fb41318271643febc726e7bdb",
+        "path": "analysis/gap24-exact-norm-two-coordinate-start-rms/README.md",
+        "blob": "a3a40a3469343876b5c5a885bebead71d804e384",
+        "line": 7,
+        "quote": "with guard degree"
+      }
+    },
+    {
+      "parent": 3678,
+      "target": 3663,
+      "verdict": "LOAD_BEARING",
+      "scope": "Actual Lean import of the checked integral matrix library. The new native exact order is a separate proof, not a claim for the #3663 family.",
+      "parent_source": {
+        "ref": "7e56ff680539c5a088e8c1aba18a5912c332e295",
+        "path": "analysis/lean-exact-native-pell-fundamental-order/NativePellOrder.lean",
+        "blob": "9585b95003825e0a42da3a2176cf0a8e66ce78ac",
+        "line": 1,
+        "quote": "import MatrixPowerLift"
+      },
+      "target_source": {
+        "ref": "cd9f29f1788f537c10686d8ee3cb6eae20418c41",
+        "path": "analysis/lean-matrix-period-lift-3634-family/README.md",
+        "blob": "b9bd9e1d688e7a0503984ea870d8e4e746ef4ade",
+        "line": 3,
+        "quote": "MatrixPowerLift.lean"
+      }
+    },
+    {
+      "parent": 3678,
+      "target": 3673,
+      "verdict": "LOAD_BEARING",
+      "scope": "The repair module uses the improved Pell panel and its witness digits, conditional order requirements being discharged by the new exact native order.",
+      "parent_source": {
+        "ref": "7e56ff680539c5a088e8c1aba18a5912c332e295",
+        "path": "analysis/lean-exact-native-pell-fundamental-order/NativeOrderRepair3665.lean",
+        "blob": "29e5da4845397dccebc13d72a443ca335b2b62ef",
+        "line": 2,
+        "quote": "import RepairDigits3665"
+      },
+      "target_source": {
+        "ref": "f961a1380db39660091579df7ec1c759eb478cf2",
+        "path": "analysis/lean-improved-pell-panel-3665/README.md",
+        "blob": "fe1621ea692311a78ba4920d23c8f0b8fe6d5fab",
+        "line": 14,
+        "quote": "isolated 11891 cylinder"
+      }
+    }
+  ]
+}
