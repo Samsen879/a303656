@@ -1,0 +1,7 @@
+original 9 identities, 47 negative gates and exact e=73
+trace prefilter 191 1 2 [(91, 91), (126, 126)]
+trace prefilter 156511723 26085287 2 [(67367074, 156511722), (89144293, 1)]
+trace prefilter 3108319 518053 2 [(1520542, 2), (1587421, 2)]
+original depth1 vs held depth2 reads 5399 [(767, 928), (0, 1695)]
+original depth1 vs held depth2 reads 10531 [(3455, 1951), (0, 5406)]
+PASS: ambient/exact trace gap, original adjustable depth, and downstream held odd digit
