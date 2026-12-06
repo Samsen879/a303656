@@ -1,0 +1,57 @@
+-- Generated only from the pinned compact arithmetic metadata.
+import D13J9
+
+namespace D13Block33
+
+def sourceScale : Nat := 44207255603145529268429377537
+def sourcePhysicalLo : Nat := 6052340913597920775225260228174851431103096879347420921089
+def sourcePhysicalHi : Nat := 6182504721181719864649965336131991909024182184542026695705
+def sourceRawLo : Nat := 136908315864042726519841683356
+def sourceRawHi : Nat := 139852715053901899673197607380
+def sourcePivotResidue : Nat := 56849
+def sourcePivotStride : Nat := 93024
+def signedLo : Nat := 136908315864042726528473562257
+def signedHi : Nat := 139852715053901899646028895601
+def nativeStride : Nat := 37192366944
+def nativeCount : Nat := 79166760058388102
+def nativeResidue : Nat := 30776412785
+def oldPivotFloor : Nat := 373968869179217
+def cofactorFloor : Nat := 373968869365265
+def cofactorResidue : Nat := 242897
+def cofactorStride : Nat := 279072
+def hullLo : Nat := 296728557121
+def hullHi : Nat := 373968173576449
+def outerStride : Nat := 16416
+def oldCount : Nat := 22762636759
+def publishedTotal : Nat := 10711829063
+def publishedRemoved : Nat := 12050807696
+def wrongPhaseExponent : Nat := 6065816916062199861209125813070686788456503315399162885777
+def gates17 : List Nat := [2, 3, 4, 5, 12, 13, 14, 15]
+def gates19 : List Nat := [1, 2, 4, 5, 6, 8, 9, 10, 11, 13, 14, 15, 17, 18]
+
+inductive Lane where
+  | r2 | r13 | r12 | r5 | r4 | r15 | r3 | r14
+  deriving DecidableEq
+
+def lanes : List Lane := [.r2, .r13, .r12, .r5, .r4, .r15, .r3, .r14]
+
+structure LaneRow where
+  gate : Nat
+  residue : Nat
+  step : Nat
+  first : Nat
+  last : Nat
+  count : Nat
+  cofactorUpper : Nat
+
+def row : Lane → LaneRow
+  | .r2 => ⟨2, 229825, 279072, 296728557121, 373968173346625, 1338978633, 471315320678225777⟩
+  | .r13 => ⟨13, 246241, 279072, 296728573537, 373968173363041, 1338978633, 471315294603412529⟩
+  | .r12 => ⟨12, 16417, 279072, 296728622785, 373968173412289, 1338978633, 471315216379251857⟩
+  | .r5 => ⟨5, 82081, 279072, 296728688449, 373968173477953, 1338978633, 471315112080557009⟩
+  | .r4 => ⟨4, 131329, 279072, 296728737697, 373968173527201, 1338978633, 471315033856396337⟩
+  | .r15 => ⟨15, 147745, 279072, 296728754113, 373968173543617, 1338978633, 471315007781862161⟩
+  | .r3 => ⟨3, 180577, 279072, 296728786945, 373968173576449, 1338978633, 471314955632514737⟩
+  | .r14 => ⟨14, 196993, 279072, 296728803361, 373968173313793, 1338978632, 471314929557701489⟩
+
+end D13Block33
