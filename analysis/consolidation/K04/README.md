@@ -11,8 +11,9 @@
 | 方案内 PR | 79 | 441 |
 | 已在固定 main 的 PR | 2（#45、#49） | 2（#45、#49） |
 | 拟带入新增路径的 PR | 77 | 439 |
-| 以精确 head 单独列出的外部 PR | 78 | 0 |
-| 方案内加外部引用的不同 PR | 157 | 441 |
+| 直接外部依赖 PR（精确 head） | 78 | 0 |
+| 全部直接或间接外部依赖 PR（精确 head） | 362 | 0 |
+| 方案内加直接外部引用的不同 PR | 157 | 441 |
 | 拟新增 Git 路径 | 523 | 3,260 |
 | 按路径累计的 Git blob 字节 | 8,874,765 | 34,788,254 |
 | 不同 Git blob 对象 | 510 | 2,594 |
@@ -30,7 +31,7 @@
 [Integration plan](integration_plan.json) 逐项给出 PR、精确 commit、`verify_cmd`、新增路径、Git blob ID、mode、字节数和冲突数组。路径统计只计冻结 merge base 与精确 head 之间 `--no-renames` diff 的 `A` 状态。冲突同时检查同名路径和路径前缀上的文件与目录冲突。已在 main 的判定以 Git 祖先关系为准，并与 ledger 的 `merged` 字段核对。
 
 - 两案排除 #50 对 `README.md`、`STATUS.md` 和 `docs/POST_FREEZE_THEOREM_AND_ROUTE_INDEX.md` 的三项修改。#45 和 #49 的四项历史非新增记录另列。#45 当年的一项新增现已在固定 main 上出现后续版本，路径和两个 blob 在已纳入记录中明列。
-- A 为 78 个外部依赖 PR 记录精确 head。其 88 条出边全部落在 G1 的逐边例外。两案均记载 #2056 → #367 的 W1 决定，并按 G1 精确例外计数。W1 的其他匹配限于有向 PR 对和记录的处理范围。`UNREVIEWED` 表示该条 ledger 边在两份指定的审阅输入中均无有向匹配。
+- A 单列全部 362 个只引用、不带入的依赖及精确 head。其中 78 个是 spine 的直接外部依赖，另有 284 个仅间接可达；外部节点发出的依赖边及审定状态查 B。Spine 至外部节点的 88 条出边全部落在 G1 的逐边例外。两案均记载 #2056 → #367 的 W1 决定，并按 G1 精确例外计数。W1 的其他匹配限于有向 PR 对和记录的处理范围。`UNREVIEWED` 表示该条 ledger 边在两份指定的审阅输入中均无有向匹配。
 - B 有 361 个额外 `SUPPORTING` PR 和一个额外 `INFRA` PR。#2957 → #2951 是纳入该 `INFRA` PR 的 ledger 路径末边，分类为 `UNREVIEWED`。#3736 在两案中的纳入数均为零。
 - 两份方案并列保留供 G2 审阅。状态建议为保留冻结分类和 G1 例外。
 
@@ -43,7 +44,7 @@
 === TASK CARD ===
 Task: K04 spine、依赖图与两份并列 integration plans。
 Result (one sentence): 核对 79 个 spine 段落的 187 段原文，引入 G1、W1 及未审边凭据，并给出 A 和 B 的可重放增量清单。
-Exact scope (which PRs or files, how many): A 含 79 个 PR，另列 78 个外部依赖的精确 head。B 闭包含 441 个 PR。两者各有 2 个已在 main 的 PR。
+Exact scope (which PRs or files, how many): A 含 79 个 PR，另列 362 个外部依赖的精确 head（其中 78 个是直接依赖）。B 闭包含 441 个 PR。两者各有 2 个已在 main 的 PR。
 Validator result (errors / warnings): B 的 441 行通过冻结 validator strict 模式，0 errors / 0 warnings。全 ledger、spine 和 B 的 PR 图均无环。
 Mismatches / failures / UNKNOWN items: A/B 各有 51/791 条边未匹配 G1 或 W1。两案均有 3 条拟纳入 PR 中的非新增路径被排除。独立的全 ledger 旁查见 README。
 How to verify (one command): python3 analysis/consolidation/K04/replay_k04.py --fetch --check
