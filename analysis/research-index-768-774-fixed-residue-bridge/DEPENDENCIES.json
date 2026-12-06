@@ -1,0 +1,55 @@
+{
+  "schema": "a303656.fixed-third-residual-bridge.v1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "sources": [
+    {
+      "pr": 736,
+      "commit": "635ab49b1fdce9f64a2020a4ecaa85c707af7906",
+      "path": "analysis/native-effective-tangent-map-marked-rational-gram/README.md",
+      "git_blob": "c202f6dff7c2e1d32050f6e4da15a4c28fa76940"
+    },
+    {
+      "pr": 768,
+      "commit": "6ba2498138db49cef716b33bf6accd800d060edc",
+      "path": "analysis/r12-marked-two-early-norms-ordinary-height/README.md",
+      "git_blob": "f3587731b9bf20e3e7e32b17a82922f6547a8c06"
+    },
+    {
+      "pr": 774,
+      "commit": "cc422d7177ff28206aba16b8946c4e8ad3fbbfa3",
+      "path": "analysis/r12-marked-primitive-triple-factor-window/README.md",
+      "git_blob": "46adbaa53c478362f280b486d876f8b87820ee2d"
+    }
+  ],
+  "inherits": {
+    "scope": "prior 47-depth local replay, only the original and exact valuation-two controls",
+    "manifest_sha256": "9c7bb59cfb95baf81b3df186a74eac3fa1be51454a0c28612f5f244f41af5e43"
+  },
+  "normalized_third": "m=(X+1)^2-J=(n-H)/G; J=(H-h2)/G-L^2",
+  "observations": [
+    {
+      "case": "original unrefined positive-23 representative",
+      "period": "236531289143232",
+      "l": "178906780665668",
+      "y": "203254117135490",
+      "mod103_required": 20,
+      "reserve_crt_required": 1627832
+    },
+    {
+      "case": "fixed even-depth 47 representative",
+      "period": "24557388032717775936",
+      "l": "5745287388780627716",
+      "y": "7830335049914687618",
+      "mod103_required": 25,
+      "reserve_crt_required": 909309
+    }
+  ],
+  "first_query": "v-49u modulo 103, using the actual two floor-defined quotients and no substitute representative",
+  "combined_query": {
+    "form": "v-1732303*u",
+    "modulus": 2037443,
+    "semantics": "necessary for either integer norm; a mismatch excludes; equality leaves higher valuations and residual support"
+  },
+  "scope": "Exact formal floor bridge and newly replayed finite coefficients. Neither fixed original residual globally decided. Neither endpoint or any physical mark changed."
+}
