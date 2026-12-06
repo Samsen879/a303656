@@ -1,0 +1,168 @@
+A303656 independent theorem index | Wave 380
+
+#2952 verified at 50f18e4e0f161d1bd3c81f340669e6bb199caace.
+Root tree b5e21c507db876bb6cd2cb6742b1df084fdee92c.
+Proof subtree a30c92ee72d778fcd7d97ed5883a9fb8ae9feb08 at
+analysis/class8-shared-residual-onset-24977. All 20 public Git
+blobs matched. The direct antecedent is #2941 at
+4d05f77d773019b366e55716d08aa0b2c35b90e3, with its 132-file
+manifest SHA-256 bcfc48b12b26dfac48b7d13a2f3711585696730b1537222a170af23f714b6ee8.
+The corrected #2938 ancestor is bf9ad05576b1070702067fb7384946058225e968.
+The later stronger proofs also include #2933 at
+e7b7ee868cf39c9e11a409b7293096ff95d4d521 and #2927 at
+ac9e5ca4edab075dba711b151858ebb687bda690.
+
+For every real X >= 2^24977, each original integer cut has strictly
+more than 87.57666436% represented among its integers congruent to
+8 mod 60. On each cut the finite weighted Cauchy-Schwarz quotient
+strictly exceeds the finite unweighted quotient. The later thresholds
+2^50772, 2^55669, 2^116355 and 2^182299 retain their stronger floors
+89.00191780%, 89.08913625%, 89.51562092% and 89.74272762%.
+The claim is within the class. It does not read across to the
+global exception-density result, the global conjecture, or an
+optimal onset.
+
+Signed conditional remainder
+
+For each divisor r in the changed prefix, take M=lcm(120,r). Expand
+the four finite exponent laws as full-cycle law plus signed error.
+A degree-one term holds one exponent fixed and integrates the other
+three on their complete cycles. Its exact signed row G(e) uses
+(1-v_x*v_y) times the compatible local kernel and the true event
+r | (s-t). The tags x,y name the frozen weights. The marks and
+difference use the actual shifts even at a head. For example, the
+actual shift 6/tag 86 and shift 8 have raw kernel numerator 18 in
+type (0,0,0), in either orientation. Substituting 86 for 6 would
+produce zero. The even-shift dyadic factor is symmetric under a
+swap, as are the two odd factors, collision and score. The two
+orientations therefore have the same conditional row.
+
+With h the head, p the true period, mu the cycle mean and
+n=h+kp+j, the adverse numerator n*mu-sum_(e<n)G(e) reduces
+exactly to (h+j)*mu-sum_(e<h+j)G(e). Complete cycles contribute
+zero. Its entry is indexed by n mod p. Each signed entry first
+gets the positive original weight a_r. Add entries at the same p
+before taking any maximum. For one shared z=n mod 120, each p can
+only use indices u=z mod gcd(p,120). Maximizing each summed row
+over these eligible indices and then over z is an upper bound for
+the common-length sum. This argument leaves negative entries in
+the sum. Only after forming the combined cap can a negative
+upper cap be replaced by zero. Doubling for the orientations and
+using n_3>=3B/5 and n_5>=2B/5 gives the factors 10/3 and 5.
+No shared residue condition is imposed across the two bases.
+
+I checked the signed direction of the packed correlation. Its
+digit radix exceeds the largest shifted row entry times the
+nonnegative mass, so coefficients do not carry. Polynomial
+folding gives the cyclic indexing and the removed row minimum
+is restored against the original mass. The score is rounded
+down even when negative. The nonnegative kernel is at most 2,
+so the upper rounding error for a row is at most 2/2^32.
+The adverse bound uses this upper mean and the lower subtracted
+rows. The final ceiling at step 2^-44 uses the original positive
+divisor weight. The other prefix degrees, the exact r=1 charge,
+availability, eligibility, equal-shift, first moments and all
+tail charges stay as in the pinned accounting.
+
+Exact finite checks
+
+I independently rebuilt conditional rows for both axes at nine
+divisors using exact unrounded score and direct residue sums.
+The complete finite prefix contains 1,505 divisors with 590 base-3
+and 684 base-5 periods. At r=7 and r=13 the base-3 period is 12.
+Their adverse maxima occur at {2,6,10} and {4} respectively.
+The separate-minus-aligned gain before axis factors is
+[295143606235,295143606236] times 10^-18. Both of these particular
+rows have positive minima. A separate five-divisor control gives
+a negative combined signed bound and retains the negative entries.
+The full directed replay obtains the following r>1 coefficients
+of 1/B, in units of 10^-18:
+
+Previous clock charge [2415175853341965674,2415175853341965675]
+Directed, per divisor [266773777942338,266773777942339]
+Equal period grouped  [152537908491012,152537908491013]
+Shared n mod 120       [18649700450623,18649700450624]
+
+At the native X=723/4, literal cuts (0,180] and (180,361] use
+full-width denominators W=180,181 and original eligible counts
+19,23. The plain class values are (3,7,7) and (9,8,9). The exact
+unweighted quotients are 289/19260 and 338/20453. The differences
+weighted minus unweighted are [178046290,178046291] and
+[-164526276,-164526275] times 10^-12. These retain both labels of
+shift 28 with tags 28 and 52, and the genuine norm-zero witness.
+The unequal-pair availability count for z=max(s,t) is
+(U-z+1)_+-(L-z+1)_+, with one integer at z=U and zero at z=U+1.
+
+For M=2^24977 and J=(M-32)/60, the widths at real starts
+M-1/4, M, M+3/4 are (M-1,M), (M,M), (M,M+1).
+Their class counts are (J+1,J) in all three cases. At M+2 the
+counts are (J+1,J+1). In general use
+floor((U-8)/60)-floor((L-8)/60) for the class census and W=U-L
+for the moment quotients. W>=U/2 on both cuts follows directly
+from floor(2X)>=2*floor(X). The first cut has B=24976 at
+X=M-1/4 and B=24977 at X=M. The other cut has its own bit length.
+
+Analytic boundary and bridge
+
+At 24977<=B<=28560 the two summands of the unequal-shift remainder
+are bounded by 2^(-80-1/16) and strictly below 2^-85. The rational
+inequality (32/31)^16<2 puts their sum below 2^-80. Both terms
+also fit for 28561<=B<32768 under the ceiling 14. The first and
+repeat lattice remainders separately fit at 24977. The carried
+far bound applies because all gaps in the new block are below its
+2^(2^21) limit.
+
+At B=24976 the published exponent-1481 bound uses the full 2^-80
+allowance before the second summand, so that particular sufficient
+test does not certify. The actual first summand of the displayed
+analytic majorant is only (24985/32768)^5 of the allowance,
+in [0.257719389618,0.257719389619]. Keeping the polynomial factor
+also pays the second summand at this one boundary point. Thus the
+coarse noncertificate is no analytic obstruction or failed
+quotient test. This audit retains the published onset.
+
+The finite comparison uses D_lo-Z_hi*max(0,1-r_*^2), the
+sufficient directed margin derived from comparing the two actual
+quotients on the same cut. With the same first-moment ratio, the
+replacement increases that margin by (old r>1 charge-new charge)/B
+once, and leaves the direct support calculation identical. At
+B=24977 the old margin is [-65686313985256,-65686313985255],
+the new margin [31008933788356,31008933788357], and support lower
+bound [875766643665681781,875766643665681782], in units of 10^-18.
+The independent replay also recovers the old 50771/50772 signs.
+
+Within each q=floor(log2 B) block the invoices have nonnegative
+coefficients on inverse powers of B. The support lower bound
+increases, the first-moment deficit decreases, and the comparison
+penalty decreases. At B=32768 the directed support is already above
+0.883588821489731470. I checked positive margins at B=24977 and
+all tested block starts through q=21. Beyond the former onset,
+the positive replacement preserves the proved #2941 half-line
+and its later support floors without needing a new tail regime.
+
+Exact replay and scope
+
+Cold flat assembly verified all 143 manifest digests. The main
+17,333-byte and native 296-byte outputs reproduced byte for byte.
+The independent checker matched 15 directed enclosures. It
+recomputes the selected exact contraction rows, census and
+quotients, and re-evaluates the scalar bridge using the outward
+upper endpoint of the full shared-cap replay. The full 1,505-row
+numerical cap is a pinned cold replay, not a second independently
+implemented full contraction.
+
+SHA-256 assembled manifest
+409e45bf351e5165c6242b242676e8e9b94c23eb874d8f991cce4394de1bcb76
+SHA-256 main replay
+4748d63c93706719441bcd95d8da94f27de37a8b63260ec1b347682ed373e1c0
+SHA-256 native quotient replay
+00431aee914881083cb1dcd97c3452c99b99e3aad0d08d022fb1b3e80abc11e8
+SHA-256 independent checker
+3a2b12c7028f289611cb8ccbd4e4f01382e2905ac8e052543ea30cc3df2ecb8a
+SHA-256 independent receipt
+bb58e5f50b302f70d55daaff6800fc82f269b334e0ab41e8d2857e7d97226a2d
+Local replay: python3 -IB wave380-input/independent_integer.py wave380-input/assembled
+
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d. Historical
+priorities #367, #356, #693 and #765-774 retain their original scopes.
+No #787, repository or privacy gate changes.
