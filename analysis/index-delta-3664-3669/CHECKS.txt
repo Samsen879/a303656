@@ -1,0 +1,33 @@
+A303656 #3664–#3669 | read-only immutable theorem and certificate audit
+
+PASS: six open, unmerged draft heads double-read against frozen main. #3667 is maintenance only.
+PASS: 37 exact Git blob identities, byte counts and SHA-256 digests (33 cutoff/baseline, 4 extra immutable files).
+PASS: six package manifests including the baseline. The #3660 proof/replay pins, the literal #2217 SHA and Git blob, and the #3666 replay shell syntax were verified.
+
+Fresh published finite replays: all exit 0, byte-identical stdout.
+PR    bytes    SHA-256                                                            filename
+3664    185    a6c4ec25cc506fcc48c66bfaac7545bede5ed12cda5106461104a1c4af28f2ad  replay.out
+3665    327    a933235476e1a3f30c0155a906fac98be8f360f6088321b88af8c82c87bf2686  REPLAY.txt
+3668    219    bab4060427736ba67e5fe929016d1d9905375376288d0895d20807e3977c6978  replay.out
+3669   2489    40f658631b4b5440d4781ccf431317b8bec9ee2ef1564d17b2d9867b3f7b3a32  receipt.json
+
+Reproduce in the corresponding immutable package directory with set -o pipefail:
+#3664 python3 -I -B replay.py | cmp - replay.out
+#3665 python3 -I -B -O replay.py | cmp - REPLAY.txt
+#3668 python3 -I -B replay.py | cmp - replay.out
+#3669 python3 -I -B replay.py LITERAL_2217.py | cmp - receipt.json
+#3665 additionally python3 -I -B independent.py; three panels through 100,000 orders, stdout SHA-256 b1692da1df244ba5111e24e5bb1e557891a77ad13a75d6b698f64d90c3af2797.
+#3669 LITERAL_2217.py is the single exact source file in sources.json, at #2217 head 1d86172c73d27378b2fe492e37253ed31b9d05ba.
+
+#3666 root cold PASS: official Lean 4.28.0 Std, 14 declaration axiom rows and one numerical row, LEAN_OUTPUT.txt SHA-256 6f12270e2b85ccca82df3b0cee741117f9053303988d1f9eecb36a448bf9b8cb.
+Reproduce with bash replay.sh in the #3666 source directory. This audit checked the log and manifests. Lean was unavailable locally.
+
+Independent exact checks: python3 -I -B spotcheck.py
+Pass the exact LITERAL_2217.py path as an optional argument to recheck the native Jacobi cancellation.
+native full order 1418 old/intermediate/repaired (False, True, True) ((211, 23, 107), 125175467260, (92, 6, 13))
+native full order 38286 old/intermediate/repaired (False, False, False) None
+locked 211 phases in odd/even scalar tests [(56, 49), (56,)]
+complete mod-35 resonance classes and relative exponents 35 (Fraction(1, 6), Fraction(7, 60), Fraction(1, 15))
+own-energy Jacobi cancellation at 29: +1,+1, complement -1; fixed reciprocal gate fails
+
+Finite geometry controls do not evaluate the asymptotic Gram integrals. No later PRs or GitHub writes.
