@@ -1,0 +1,7 @@
+# Exclude the literal rank-7 residue class p ≡ −1 mod 2^383
+
+For the original positive 832-bit C, put L=2^383 and S=floor(sqrt(C)). If C has a prime divisor p≡−1 (mod L), then p≠C since C≡1 (mod 4). Either p≤S in the primary class, or the positive complementary divisor C/p≤S lies in the class −C (mod L), because p has inverse −1 modulo L. Compute the complete progression products over both positive residue classes up through S. Their term counts are respectively 8,042,423,219 and 8,042,423,220, and both gcds with C are one. This excludes every such prime divisor of C, including those above sqrt(C).
+
+The complementary class is essential: for C=31·11 and L=16, the primary progression up through 18 has gcd 1, while the complementary progression has gcd 11. The GMP replay uses exactly the modular interpolation argument of #2373 with literal initial terms, general step and separately enumerated tail. A separate small control compares it to the direct product. Run `g++ -std=c++17 -O2 verify.cpp -lgmpxx -lgmp -o replay && ./replay`. The independent root implementation passed both exact gcds in about 18 seconds.
+
+Together with #2373 and C≡1 mod 4, any negative two-square verdict would require at least one distinct odd-valuation inert prime p with (68,719,476,735<p≤S) and (2≤v_2(p+1)≤382). This leaves nearly all of the hard middle range. No actual factor or representation is found; original C remains UNKNOWN. Frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`.
