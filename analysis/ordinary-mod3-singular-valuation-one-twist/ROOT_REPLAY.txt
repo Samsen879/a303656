@@ -1,0 +1,8 @@
+X=8 labels=(0, 0),(1, 1) shifts=2,8 canonical=[0, 0, 0] signed=[0, 0, 0] local=[16, 16, 0] ties=0
+X=200 labels=(0, 0),(1, 1) shifts=2,8 canonical=[9, 10, 0] signed=[448, 496, 0] local=[16, 16, 0] ties=8
+X=500 labels=(1, 0),(2, 2) shifts=4,34 canonical=[27, 0, 28] signed=[1376, 0, 1536] local=[16, 0, 16] ties=16
+X=128 labels=(1, 0),(4, 2) shifts=4,106 canonical=[2, 0, 1] signed=[96, 0, 32] local=[16, 0, 16] ties=16
+X=135/2 labels=(1, 2),(2, 2) shifts=28,34 canonical=[3, 0, 2] signed=[112, 0, 64] local=[16, 0, 16] ties=8
+X=135/2 labels=(3, 0),(2, 2) shifts=28,34 canonical=[3, 0, 2] signed=[112, 0, 64] local=[16, 0, 16] ties=8
+physical window=(33,67] signed=[112, 0, 64] two-copy canonical=[6, 0, 4]
+PASS rank-one lifts modulo 9, forbidden residue, both gcd sectors, endpoints and labels
