@@ -1,0 +1,47 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+ConditionalBounds.lean: OK
+ConditionalTree.lean: OK
+ConditioningSelection.lean: OK
+RefinementState.lean: OK
+FiniteRefinement.lean: OK
+RefinementControls.lean: OK
+RefinementAudit.lean: OK
+RefinementReplay.lean: OK
+fixture.csv: OK
+check_fixture.py: OK
+README.md: OK
+lean-toolchain: OK
+replay.sh: OK
+'FiniteRefinement.positiveAtoms_exact' depends on axioms: [propext, Quot.sound]
+'FiniteRefinement.Job.interval_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteRefinement.Job.zero_ineligible' depends on axioms: [propext]
+'FiniteRefinement.Job.zero_unresolved' depends on axioms: [propext, Quot.sound]
+'FiniteRefinement.prunePossibleMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteRefinement.tiesCannotSeparate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteRefinement.retainedOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteRefinement.revealFacts' depends on axioms: [propext, Quot.sound]
+'FiniteRefinement.see_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteRefinement.revealSource' depends on axioms: [propext, Quot.sound]
+'FiniteRefinement.stepChoosesOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteRefinement.stepProgress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteRefinement.runBudgetComplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteRefinement.runComplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteRefinement.refinementCountBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteRefinement.exactMaximizersRetained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteRefinement.returnedScoresMaximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteRefinement.resultExactlyMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteRefinement.allZeroNoResult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteRefinement.Control.fixtureBinding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteRefinement.Control.modelTotals' depends on axioms: [propext, Quot.sound]
+'FiniteRefinement.Control.modelResult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteRefinement.Control.firstCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteRefinement.Control.bothMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteRefinement.Control.zeroResult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteRefinement.Control.boundaryReached' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteRefinement.Control.weakTieCountercontrol' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS exact maxima [10, 20], with scores 3/6 and 2/4
+PASS unresolved mass 8 = 7 revealed + 1 pruned, in 5 reveals
+PASS weak cutoff drops exact tie 20; strict cutoff preserves it
+PASS zero eligible mass produces no result
+REJECT fixture
+PASS clean build, 27 kernel axiom checks, and executable controls

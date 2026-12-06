@@ -1,0 +1,29 @@
+import RefinementControls
+
+#print axioms FiniteRefinement.positiveAtoms_exact
+#print axioms FiniteRefinement.Job.interval_sound
+#print axioms FiniteRefinement.Job.zero_ineligible
+#print axioms FiniteRefinement.Job.zero_unresolved
+#print axioms FiniteRefinement.prunePossibleMax
+#print axioms FiniteRefinement.tiesCannotSeparate
+#print axioms FiniteRefinement.retainedOverlap
+#print axioms FiniteRefinement.revealFacts
+#print axioms FiniteRefinement.see_nested
+#print axioms FiniteRefinement.revealSource
+#print axioms FiniteRefinement.stepChoosesOverlap
+#print axioms FiniteRefinement.stepProgress
+#print axioms FiniteRefinement.runBudgetComplete
+#print axioms FiniteRefinement.runComplete
+#print axioms FiniteRefinement.refinementCountBound
+#print axioms FiniteRefinement.exactMaximizersRetained
+#print axioms FiniteRefinement.returnedScoresMaximal
+#print axioms FiniteRefinement.resultExactlyMax
+#print axioms FiniteRefinement.allZeroNoResult
+#print axioms FiniteRefinement.Control.fixtureBinding
+#print axioms FiniteRefinement.Control.modelTotals
+#print axioms FiniteRefinement.Control.modelResult
+#print axioms FiniteRefinement.Control.firstCut
+#print axioms FiniteRefinement.Control.bothMaximum
+#print axioms FiniteRefinement.Control.zeroResult
+#print axioms FiniteRefinement.Control.boundaryReached
+#print axioms FiniteRefinement.Control.weakTieCountercontrol
