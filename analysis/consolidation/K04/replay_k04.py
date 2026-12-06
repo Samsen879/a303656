@@ -507,11 +507,21 @@ def generate(out, work, fetch):
     require(not b["external_dependency_prs"], "Proposal B is not closed under ledger PR edges")
     require(seed_graph["outside_dependencies"] == [entry["pr"] for entry in a["external_dependency_prs"]],
             "Seed graph and Plan A external dependency lists differ")
+    direct = {entry["pr"] for entry in a["external_dependency_prs"]}
+    reference_only = reached - spine
+    require(direct <= reference_only, "Direct external dependencies must sit in the full reference-only set")
+    a["external_transitive_dependency_prs"] = [
+        {"pr": pr, "head_sha": rows[pr]["head_sha"], "direct_from_spine": pr in direct}
+        for pr in sorted(reference_only)
+    ]
+    a["counts"]["external_transitive_dependency_prs"] = len(reference_only)
+    a["counts"]["external_indirect_only_dependency_prs"] = len(reference_only - direct)
     plan = {
         "schema": 1, "integration_source": SOURCE, "baseline_main": BASE,
         "input_sha256": {str(CONSOLIDATION / path): checksum for path, checksum in INPUTS.items()},
         "accounting": {
             "external_dependency_prs": "Unique direct out-of-scope endpoints of this proposal's ledger PR edges.",
+            "external_transitive_dependency_prs": "Plan A reference-only list: all frozen ledger PRs reachable from the spine and not in it. Their own edge reviews are in Plan B; listing does not propose merging them.",
             "already_on_main": "Exact head is an ancestor of the pinned baseline, independently checked against the ledger merged flag.",
             "path_selection": "Only A entries in git diff --no-renames --name-status <ledger merge_base> <ledger head_sha> for heads outside baseline ancestry.",
             "byte_totals": "Git blob object size per proposed PR/path; distinct blob object totals are also recorded.",
@@ -521,7 +531,7 @@ def generate(out, work, fetch):
             "wave3_unit": "If reached, #3736 includes the entire analysis/wave3/ tree as one PR unit.",
         },
         "proposals": {
-            "A": {"scope": "Spine with exact references to every direct external dependency PR", **a},
+            "A": {"scope": "Spine only, with exact references to all direct and indirect external dependency PRs", **a},
             "B": {"scope": "Full transitive closure of the spine under the final ledger PR edges", **b},
         },
     }
