@@ -1,0 +1,36 @@
+A303656 #3670–#3675 | read-only immutable theorem and certificate audit
+
+PASS: six open unmerged draft heads double-read against frozen main. #3672 is maintenance only.
+PASS: 51 exact Git blob identities, byte counts and SHA-256 digests (35 cutoff/baseline, 16 pinned immutable files).
+PASS: six package manifests, selected predecessor SHA-256 pins, and the exact literal #2217 input blob and SHA-256.
+
+Fresh published finite replays: all exit 0, byte-identical stdout.
+PR    bytes    SHA-256                                                            filename
+3670    191    10a88b0b792eed8e73b42c105674f375b093d67ff625c7fc689818d539f67a96  replay.out
+3671    205    3773dc6861329bd2381e976f5302a2e2d15eaebebb1baf50f21a50fe27af2e0e  REPLAY.txt
+3674    286    3a28c4931f2f77e13d8f050a5131b1d3e683c9ca581b5ee6cb685c3f7e658de6  replay.out
+3675   3183    252da09e0d3d7fa2b2a8c9d51c4af99ce3724a0ee32d5785179e18d9c2600fb9  receipt.json
+
+Reproduce in each immutable package directory with set -o pipefail:
+#3670 python3 -I -B replay.py | cmp - replay.out
+#3671 python3 -I -B -O replay.py | cmp - REPLAY.txt
+#3674 python3 -I -B replay.py | cmp - replay.out
+#3675 python3 -I -B replay.py LITERAL_2217.py | cmp - receipt.json
+#3675 LITERAL_2217.py is the exact input in sources.json at #2217 head 1d86172c73d27378b2fe492e37253ed31b9d05ba.
+
+Root cold PASS: #3673 official Lean 4.28.0 Std from ten pinned public source directories.
+SCALAR_OUTPUT.txt: 7 axiom rows, 3 numeric rows, SHA-256 371f9d24047094d3a5257c3e2dd739deef98162b57e04803bae3d7924e547841
+DIGITS_OUTPUT.txt: 8 axiom rows, 0 numeric rows, SHA-256 34f8abd6829e009b17283f19fcbf6a8658d3581a1658168c5f0603a3de5a0a2b
+bash replay.sh ORDERBOX UNIFORM NESTED CLASSIFICATION MENU SPARSE NORM FRESHNESS CLOCK FAMILY
+bash replay.sh --scalar ORDERBOX
+This audit read all ten public dependency manifests and checked both log byte hashes, the one scalar/nine digit archive pins, source pins and replay shell syntax. No local Lean executable was available.
+
+Independent exact checks: python3 -I -B spotcheck.py
+Pass the exact LITERAL_2217.py path as an optional argument to repeat the D13 typed swap and nonunit controls.
+left edge: one integer harmonic either side separates inside/outside; 8 independent physical atoms
+right edge: one integer harmonic either side separates inside/outside; 8 independent physical atoms
+mixed trace 33: inert factors both have split torus with 3-depth one, not the required 9-clock
+native decoder: same energy after typed swap; 97-nonunit projected equality passes a false address
+
+Finite geometry controls check atoms, arithmetic and exponents. They do not numerically integrate the asserted start RMS.
+No GitHub writes or later PRs.
