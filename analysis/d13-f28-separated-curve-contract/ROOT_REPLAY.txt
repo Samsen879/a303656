@@ -1,0 +1,36 @@
+CurveCount.lean: OK
+CurveContract.lean: OK
+ArchivedAttachment.lean: OK
+CachedAttachment.lean: OK
+CurveControls.lean: OK
+Audit.lean: OK
+AuditCached.lean: OK
+CACHE-PINS.sha256: OK
+README.md: OK
+UPSTREAM.md: OK
+lean-toolchain: OK
+replay.sh: OK
+Upstream/AffineReduction.lean: OK
+Upstream/CertData.lean: OK
+Upstream/CertKernel.lean: OK
+Upstream/CertSound.lean: OK
+Upstream/StockSplit.lean: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+CertChecks.olean: OK
+InverseData.olean: OK
+'D13TopCert.order_le_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13TopCert.curvePoints_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13TopCert.mem_curvePoints_iff' depends on axioms: [propext, Quot.sound]
+'D13TopCert.count_le_from_squared_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13TopCert.realized_order_le_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13TopCert.transfer_from_separate_contracts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13TopCert.archived_row_count' does not depend on any axioms
+'D13TopCert.archived_top_from_separate_contracts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13TopCert.five_point_curve_enumeration' does not depend on any axioms
+'D13TopCert.five_point_scalar_control' does not depend on any axioms
+'D13TopCert.five_point_order_fills_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13TopCert.omitted_point_mutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13TopCert.squared_excess_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13TopCert.archived_prime_with_verified_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exact eleven-row acceptance and leaf trial proof reused from the pinned cache.
+Cold source replay passed with 14 audited declarations.

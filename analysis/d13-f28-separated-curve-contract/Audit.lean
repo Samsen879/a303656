@@ -1,0 +1,16 @@
+import ArchivedAttachment
+import CurveControls
+
+#print axioms D13TopCert.order_le_of_cover
+#print axioms D13TopCert.curvePoints_nodup
+#print axioms D13TopCert.mem_curvePoints_iff
+#print axioms D13TopCert.count_le_from_squared_excess
+#print axioms D13TopCert.realized_order_le_count
+#print axioms D13TopCert.transfer_from_separate_contracts
+#print axioms D13TopCert.archived_row_count
+#print axioms D13TopCert.archived_top_from_separate_contracts
+#print axioms D13TopCert.five_point_curve_enumeration
+#print axioms D13TopCert.five_point_scalar_control
+#print axioms D13TopCert.five_point_order_fills_curve
+#print axioms D13TopCert.omitted_point_mutation
+#print axioms D13TopCert.squared_excess_endpoint
