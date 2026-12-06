@@ -1,8 +1,14 @@
 # G1 冻结账本：已批准的限定规则
 
-- 企洋批准限定规则放行。此提交记录三条分类修订后的 G1 账本；两个 owner spine 修订执行后，需以同目录最新报告和 SHA-256 为唯一的后续输入。
-- 账本 SHA-256：`588bf41270c30701a080d947b792c84ef518331ac3484d2baed7fc38ccf49dd8`。
-- 3,734 行：77 spine candidates、3,496 supporting、27 superseded、132 infra、1 duplicate、1 abandoned。77 条中 72 条 PROVED、4 条 FINITE、1 条 CONDITIONAL，均保持原标签。
+- 企洋批准限定规则放行。已用冻结 apply_decisions.py 应用两个 owner spine 修订。K04、K04b、K07 与 W2 的唯一账本为本目录 ledger.jsonl。
+- 账本 SHA-256：`33280214373a7a0e988c30490a9c6b68dfdf78ad0173ea2ec725169ee716f28c`。
+- 3,734 行：79 spine candidates、3,494 supporting、27 superseded、132 infra、1 duplicate、1 abandoned。79 条中 73 条 PROVED、4 条 FINITE、2 条 CONDITIONAL，均保持原标签。
 - 原版严格检查在 af44fecc… 原候选上如实返回 1：88 条状态依赖警告，0 结构或引文错误。三条改为方法来源/证明来源/比较后，原版严格仍报告 85 条；证据限定版逐条验证 85 条，返回 0，零阻断。全部回执放在本目录；例外证据详见已合并的 #3787。
 - 盲样本 432；状态一致 297/432（68.75%）、主张类型 398/432、路线 375/432、极性 350/432。GAP24、LOCAL_POSITIVITY、RANK7、TRANSFER_DENSITY 达复跑候选线；本次按批准范围不复跑。
 - 开放问题：LP 及共同非正则素数计数、(N)、逐点猜想。审计通过不代表数学结论已获人类审稿或猜想已解决。无需在此选 G2 方案。
+
+## 两项 owner 修订与复验
+- #49（已在 main）：CONDITIONAL，MEDIUM，三条逐字证据。保留 ≤22 同时 Wieferich 行的条件；#50 对一般 R(146) 另有 C21 (H1)/(H2) 及计算输入。#49 无新增 warning edge。
+- #2091：PROVED，HIGH，两条以上逐字证据。W3a ACCEPT WITH CORRECTIONS 保留每个实数 X≥2^(2^117) 的有效全窗 <224.202311948323 ppm。它是本轮专项复验的有效基准；全仓上 #2219 的 s=69 界同时更早、更紧，不将 #2091 写成全仓最优。#2060 已在 spine。#2091→#2057、#2077、#2085 三条新增警告均有固定源证据，见 G1-owner/new-exceptions.json。
+- 原版严格检查：最终账本 3,734 行，88 条状态警告（85 条既有 + 3 条新核）、零结构/引文错误、exit 1。限定校验：88 条精确例外逐条复验，零阻断，exit 0。旧原版和 85 条回执原样保留。
+- [79 条 spine 清单](SPINE_G1.tsv) 只列门槛和验证状态；未获人类审稿的仍未获。

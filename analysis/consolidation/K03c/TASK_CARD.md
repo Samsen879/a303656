@@ -1,4 +1,5 @@
 # TASK CARD
-Task: K03c / G1 narrow record. Rows: 3,734. Original strict exit: 1.
-Approved narrow exit: 0 with precisely 85 input-verified exceptions.
-Sources: K03a; W1; merged G1 audit #3787. Main untouched.
+Task: G1 owner changes and final freeze. Rows: 3,734. New spine: #49, #2091.
+Earlier strict receipt replayed byte-for-byte; final raw strict exit 1 with 88 warnings,
+scoped exit 0 with 88 exact exceptions and zero blockers.
+No main change. Downstream readers must verify the K03c final SHA.

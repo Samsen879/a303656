@@ -5,7 +5,7 @@ rows 3734 / seed 3734; missing 0; conflicts 0; derived inverse links 0
 | route | SPINE_CANDIDATE | SUPPORTING | SUPERSEDED | DUPLICATE | DRIFT | ABANDONED | INFRA | total |
 |---|---|---|---|---|---|---|---|---|
 | H91 | 4 | 554 | 3 | 0 | 0 | 0 | 0 | 561 |
-| TRANSFER_DENSITY | 36 | 358 | 8 | 0 | 0 | 0 | 0 | 402 |
+| TRANSFER_DENSITY | 38 | 356 | 8 | 0 | 0 | 0 | 0 | 402 |
 | D13 | 5 | 376 | 6 | 0 | 0 | 0 | 0 | 387 |
 | BOOLEAN_SIEVE | 8 | 287 | 0 | 0 | 0 | 0 | 0 | 295 |
 | NATIVE_MISC | 0 | 294 | 0 | 0 | 0 | 0 | 0 | 294 |

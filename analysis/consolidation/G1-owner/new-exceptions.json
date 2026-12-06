@@ -1,0 +1,62 @@
+[
+  {
+    "parent": 2091,
+    "target": 2057,
+    "verdict": "LOAD_BEARING",
+    "scope": "Inherited same-reference-modulus physical-square transfer, both endpoints, coefficient-24 tail/overflow accounting and all-43 alternative. No older onset carried over.",
+    "parent_source": {
+      "ref": "997ba505b28b4379bc48152b0cb01557d4a26d4d",
+      "path": "analysis/selected-marked-primes-reference-effective-window-117/README.md",
+      "blob": "9a85f62041a545fdd5c6408cf5612cce9aaaf2f3",
+      "line": 55,
+      "quote": "Both physical endpoints and the actual integer denominator are in the gate."
+    },
+    "target_source": {
+      "ref": "44316a4502ed45df8908caa74749ac0c0664dcf1",
+      "path": "analysis/analysis/pro_effective_window_174/FINITE_WINDOW_THEOREM.md",
+      "blob": "f811d24ac706ba3f13f7d49949cb967c8ecb1992",
+      "line": 207,
+      "quote": "+1000(qX^{-1/2}+q^2X^{-1}).\\tag{7}"
+    }
+  },
+  {
+    "parent": 2091,
+    "target": 2077,
+    "verdict": "LOAD_BEARING",
+    "scope": "Same-seed Hermite gap supplies the 23/4 soft threshold; not its older onset.",
+    "parent_source": {
+      "ref": "997ba505b28b4379bc48152b0cb01557d4a26d4d",
+      "path": "analysis/selected-marked-primes-reference-effective-window-117/README.md",
+      "blob": "9a85f62041a545fdd5c6408cf5612cce9aaaf2f3",
+      "line": 3,
+      "quote": "keeping the certified \\(23/4\\) soft threshold."
+    },
+    "target_source": {
+      "ref": "5f185f872d60bcf0a21708edd9cb3858251b1278",
+      "path": "analysis/quadratic-hermite-gap-effective-window-135/README.md",
+      "blob": "db2db9de78c5bc0ce5d75d573050cca9b625660f",
+      "line": 54,
+      "quote": "(225/8)t C_{\\rm sp}\\le(23/4)\\beta ."
+    }
+  },
+  {
+    "parent": 2091,
+    "target": 2085,
+    "verdict": "LOAD_BEARING",
+    "scope": "Far-tail estimate applied at Y with the actual strong cutoff and inherited deep-power accounting.",
+    "parent_source": {
+      "ref": "997ba505b28b4379bc48152b0cb01557d4a26d4d",
+      "path": "analysis/selected-marked-primes-reference-effective-window-117/README.md",
+      "blob": "9a85f62041a545fdd5c6408cf5612cce9aaaf2f3",
+      "line": 37,
+      "quote": "using the verified \\(s=123\\) estimate at \\(Y\\)."
+    },
+    "target_source": {
+      "ref": "e56e0dc5c71d01d79f741618a28e33866f2c753a",
+      "path": "analysis/refined-two-base-packed-deep-powers-effective-123/README.md",
+      "blob": "6adb2b80ea50396d0cb6dc20844c41d870cbf8f6",
+      "line": 34,
+      "quote": "**\\((113/20)Z^{-4/7}\\)** for the marked sum."
+    }
+  }
+]
