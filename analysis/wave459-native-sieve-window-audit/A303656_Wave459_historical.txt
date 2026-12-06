@@ -1,0 +1,148 @@
+A303656 Wave 459 — historical Boolean CRT mean and signed endpoints
+2026-12-03 UTC. Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Historical #787 index read at 92cbc829fb5eb88adaf74e267c6c582bba410749.
+Bounded independent audit. All five committed standard-library entry
+points below ran directly from exact pinned bytes and passed. The
+new checker uses separate finite arithmetic. No full historical sweep.
+
+Exact source identities and mathematical edges
+
+#553 d0fe6d7d58254808cf6b1e792a6a8f70dfb93614
+https://github.com/Samsen879/a303656/tree/d0fe6d7d58254808cf6b1e792a6a8f70dfb93614/analysis/native-boolean-pair-sieve-pi-gap
+README.md 079cabbcc4ced68809462225839fc6199dcd8245
+pair_sieve_gap.py 582e0bb41e6ad34edd4d1c3ea95691e0883c83fc
+Inherited normalization, pair support, tail estimates and projection
+gap for #769 and #773. Fresh pinned replay returned the H400 floor
+1046500848948 at scale 10^12 and the native active-step control.
+
+#764 a0c63d024ca5f313fc2083fb0fe23157650f097f
+https://github.com/Samsen879/a303656/tree/a0c63d024ca5f313fc2083fb0fe23157650f097f/analysis/r12-colored-boolean-sieve-exact-gram-denominator
+README.md cdf3a6e97deb821fb15c3d8aaa8180056c1adf05
+verify.py 5c883debe9774cd8ceb3521f09929628040ef851
+Supplies #767's local colored Gram formula and physical CRT count.
+Its distinct fixed-fibre control passed: 60787166982 targets and
+finite bounds 45671967416 and 45670326540. These are upper bounds.
+
+#767 923b5cc1d36d13f455233e2f0bdcf7439ab864d6
+https://github.com/Samsen879/a303656/tree/923b5cc1d36d13f455233e2f0bdcf7439ab864d6/analysis/r12-colored-boolean-actual-window-label-average
+README.md cea1f37748618b8482602227a89d9c5a8eb91199
+verify.py 9ce69c161ad91b83a6c849d3edc7fa81c6ed20a7
+
+For B=4 or 220 and any fixed a=B mod 432, the target fibre is
+a mod M, M=432*343, with exact census
+floor((2X-a)/M)-floor((X-a)/M). Use labels s<X in the specified
+mod-3 and mod-16 phases, keeping repeated labels. Divide the
+second moment by this actual target census and by |Lambda|^2,
+then multiply by log X. The single-root and intersection bounds
+are 2*E_B(R_j)/a_* in this same normalization. The common Euler
+constant a_* omits 3 and 7. It belongs to this exact-valuation-one
+sieve, not the complete odd-valuation mean of #769. The positive
+difference between the upper-bound constants is at least
+(2/a_*)*(234/527725).
+
+The independent atomic law at p=11, for genuine valuation-one
+overlap, is (110,2,9)/121 for zero, one, two forbidden reads.
+Direct least squares gives (slope,mean)=(10/19,2099/2299) for
+the sum of the two roots and (1,10/11) for their exact union.
+The coprime-label local mean is 101/121, giving normalized local
+difference 9/1919. Each actual label phase has collision 13/125
+mod 11 and exact first valuation 26/275. The joint first-valuation
+probability at 11 and 31 is 436/76725, distinct from the false
+marginal product 1508/383625. Independent literal X with a
+fractional part, using pairs (32,5312) and (8,78152), gives 1201
+targets in each respective subcell. Direct squared weights are
+395921/361 and 1092. Moving the upper cut below its final atom
+gives 1200 targets.
+
+The proof pays each CRT progression by its actual two floors.
+Tensor expansion gives O(K^(2+epsilon)) window error at K=X^theta,
+theta<1/2. Only after the X-limit does theta approach 1/2.
+Nonnegative divisor bounds and the shared-order tail allow the
+cutoff in colliding primes to be removed. One can bound the
+difference between the reciprocals of the full and frozen
+denominators by the full reciprocal times min(1,3*S_Y), then use
+the stated uniform second moment and first-moment S_Y tail.
+The improvement compares upper bounds on the same architecture.
+It gives no gain over an architecture already reading the exact
+union on the same support, and no global rate or #553 constant.
+
+#769 92c2a50c4eb015331ab439a556666e93cc0238c9
+https://github.com/Samsen879/a303656/tree/92c2a50c4eb015331ab439a556666e93cc0238c9/analysis/r12-boolean-sieve-growing-precision-mean-saturation
+README.md 0ab7cdcf60081d55b73048309ee34acd7a16a4de
+verify.py 5ee8f71cf59108053165c341e6d2ba8157e8efab
+
+Inherits #553's ordered labels <=2X and 4 mod 216 outer slice.
+A pair with max t_+ has one active 4 or 220 mod 432 fibre.
+Set u=(n-t_+)/4, h=|s-t|/4. The interval is
+(X-t_+)/4 < u <= (2X-t_+)/4 on the particular mod 108 class.
+The exact outer census uses modulus 216 and grows as X/216.
+The active census grows as X/432. Its factor 1/2 is separate from
+the eligible ordered-pair factor 1/32 in M_X^2, where
+M_X=(log X)^2/(log 3 log 5).
+
+At p=7 the independent checker sums allowed k residues directly
+on all three published native pairs (X=2^57), with true target
+counts 333599972397815, 333599972397815 and 333599972397814.
+The depth-one to depth-two passed counts are:
+v_7(h)=0: 251902019973859 -> 250234714822350
+v_7(h)=2: 292750996185837 -> 291083691034328
+v_7(h)=3: 292750996185837 -> 291778401514123
+The last pair's signed pass-minus-CRT-mean is 11/49 at the first
+depth and -11/343 at the second. A native target tested at both
+real endpoint cuts is included only on the proper half-open side.
+
+The full odd-valuation pass density is
+D_p(h)=(p-p^(-v_p(h)))/(p+1). The sparse finite union uses up to
+4r progressions, including the whole shared root at an odd
+valuation of the displacement. Its local error is bounded by
+2*p^(-2r)/(p+1). With the growing depths and half-level cutoff in
+the draft, squaring the progression expansion pays O(X/log^8 X)
+per active pair. At zero overlap the local denominator coefficient
+is 2/(p-1), giving G_*~log(K)/pi. The active 1/2 cancels the half
+level's factor 2, and the 1/32 produces the inherited upper
+constant pi*H/32, with H using shared exponent periods.
+
+The same-support CRT restriction norm is attained in the constant
+allowed block. For an allowed-variation block with prime set S,
+expanding prod D_p^(-1) as prod (1+g_p) injects its terms into the
+admissible denominator sum. The norm bound applies after summing
+squared amplitudes, even if their signs vary. This saturates the
+CRT mean with the pointwise majorant requirement on the locally
+allowed set. It leaves signed physical errors open. The inherited
+projection floor H/16 and factor pi/2 gap are separate statements.
+
+#773 b80801c9f122165053593eb5f2f473e73171d472
+https://github.com/Samsen879/a303656/tree/b80801c9f122165053593eb5f2f473e73171d472/analysis/r12-native-sieve-signed-endpoint-refund
+README.md c08ffa438140ae0d73b2e56bc9beaebdf7c69b04
+verify.py c02370176ce34cdbe6b5c42146f4e31971c9fe8c
+
+Uses #553's real labels and normalization. #769 is a comparison
+on the CRT-mean issue. Its growing-depth estimate is not needed
+for this fixed {empty,7,11} support at exact valuation one.
+For X=432Z and a=4 or 220, n=a+432k ranges over Z<=k<2Z.
+Pair-specific means use the actual union densities. Period 5929
+reduces the signed residual to the short cyclic sum r<=k<2r
+where Z=r mod 5929. At both source windows the fresh checker
+instead sums the full physical interval of each of 312 pairs:
+r=1 X=2561760, active census 5930, outer census 11860:
+floor(CRT) 1249478, floor(physical) 1249459, delta<-19.
+r=2 X=2562192, active census 5931, outer census 11862:
+floor(CRT) 1249689, floor(physical) 1249708, delta>18.
+
+The common-period signed limits were recomputed by exact atom
+tallies. Here CRT splitting is legitimate after checking the
+two actual pairs of prime-square axis orders (21,5) and (21,55)
+are coprime. This argument does not transfer to #767's 11/31.
+The floors of 10^8*E(r) are -9855116 and 2037227. In the
+unscaled signed residual divided by M_X^2 the limits are
+E(r)/32. Under #553's Boolean normalization this fixed-panel
+contribution is O(log X/X), with no change to the leading
+upper constant. The high-CRT-fibre averaging uses the
+invertibility of doubling on the new odd coprime period;
+it is a projected signed claim, not control of an arbitrary
+unprojected larger support.
+
+Reproduce new controls: python3 -I -B A303656_Wave459_controls.py
+The inherited proof and finite replay scope remain distinct.
+No dependency or conclusion here implies a sharp signed improvement
+from the unsigned CRT mean, a global rate, or a finite-onset update.
