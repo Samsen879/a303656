@@ -1,0 +1,1944 @@
+{
+  "schema": "A303656 scoped status map v1",
+  "wave": 473,
+  "base_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "scope": {
+    "receiver": 1694572635,
+    "j": 1,
+    "anchors": [
+      1694572635,
+      337744603
+    ],
+    "key_fields": [
+      "receiver",
+      "j",
+      "row",
+      "sign_tag"
+    ],
+    "key_encoding": "Row and sign_tag pairs below inherit receiver and j from this scope.",
+    "constraints": "fixed-U 1694572635; positive R, negative L, high t; original low-s q*p3; original blocks 34 and 36 out of k and F=q*p3. The closure ledger assumes original eligibility, stock, heights and arithmetic exclusion premises."
+  },
+  "baseline_3158": {
+    "empty": 5,
+    "nonempty_excluded": 14,
+    "open": 55,
+    "keys": [
+      [
+        [
+          1,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          1,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          17,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          17,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          97,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          97,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          193,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          193,
+          17
+        ],
+        "empty"
+      ],
+      [
+        [
+          289,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          289,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          577,
+          1
+        ],
+        "empty"
+      ],
+      [
+        [
+          577,
+          17
+        ],
+        "empty"
+      ],
+      [
+        [
+          769,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          769,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          1649,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          1649,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          3281,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          3281,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          6529,
+          1
+        ],
+        "excluded"
+      ],
+      [
+        [
+          6529,
+          17
+        ],
+        "empty"
+      ],
+      [
+        [
+          9809,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          9809,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          13073,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          13073,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          16417,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          16417,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          18721,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          18721,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          28033,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          28033,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          40801,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          40801,
+          17
+        ],
+        "excluded"
+      ],
+      [
+        [
+          55777,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          55777,
+          17
+        ],
+        "empty"
+      ],
+      [
+        [
+          55969,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          55969,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          74593,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          74593,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          110993,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          110993,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          111361,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          111361,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          148417,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          148417,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          149873,
+          1
+        ],
+        "excluded"
+      ],
+      [
+        [
+          149873,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          166753,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          166753,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          205633,
+          1
+        ],
+        "excluded"
+      ],
+      [
+        [
+          205633,
+          17
+        ],
+        "excluded"
+      ],
+      [
+        [
+          222241,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          222241,
+          17
+        ],
+        "excluded"
+      ],
+      [
+        [
+          279089,
+          1
+        ],
+        "excluded"
+      ],
+      [
+        [
+          279089,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          318257,
+          1
+        ],
+        "excluded"
+      ],
+      [
+        [
+          318257,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          443713,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          443713,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          633313,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          633313,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          651169,
+          1
+        ],
+        "excluded"
+      ],
+      [
+        [
+          651169,
+          17
+        ],
+        "excluded"
+      ],
+      [
+        [
+          693617,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          693617,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          951473,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          951473,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          1155169,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          1155169,
+          17
+        ],
+        "excluded"
+      ],
+      [
+        [
+          1260097,
+          1
+        ],
+        "open"
+      ],
+      [
+        [
+          1260097,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          1268081,
+          1
+        ],
+        "excluded"
+      ],
+      [
+        [
+          1268081,
+          17
+        ],
+        "open"
+      ],
+      [
+        [
+          1326817,
+          1
+        ],
+        "excluded"
+      ],
+      [
+        [
+          1326817,
+          17
+        ],
+        "excluded"
+      ]
+    ]
+  },
+  "inherited_six": [
+    [
+      951473,
+      1
+    ],
+    [
+      951473,
+      17
+    ],
+    [
+      1155169,
+      1
+    ],
+    [
+      1260097,
+      1
+    ],
+    [
+      1260097,
+      17
+    ],
+    [
+      1268081,
+      17
+    ]
+  ],
+  "start_3336": {
+    "inherited_retired": 25,
+    "open": 49
+  },
+  "atlas_3303_live": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      17
+    ],
+    [
+      17,
+      1
+    ],
+    [
+      17,
+      17
+    ],
+    [
+      97,
+      1
+    ],
+    [
+      97,
+      17
+    ],
+    [
+      193,
+      1
+    ],
+    [
+      289,
+      1
+    ],
+    [
+      289,
+      17
+    ],
+    [
+      769,
+      1
+    ],
+    [
+      769,
+      17
+    ],
+    [
+      1649,
+      1
+    ],
+    [
+      1649,
+      17
+    ],
+    [
+      3281,
+      1
+    ],
+    [
+      3281,
+      17
+    ],
+    [
+      9809,
+      1
+    ],
+    [
+      9809,
+      17
+    ],
+    [
+      13073,
+      1
+    ],
+    [
+      13073,
+      17
+    ],
+    [
+      16417,
+      1
+    ],
+    [
+      16417,
+      17
+    ],
+    [
+      18721,
+      1
+    ],
+    [
+      18721,
+      17
+    ],
+    [
+      28033,
+      1
+    ],
+    [
+      28033,
+      17
+    ],
+    [
+      40801,
+      1
+    ],
+    [
+      55777,
+      1
+    ],
+    [
+      55969,
+      1
+    ],
+    [
+      55969,
+      17
+    ],
+    [
+      74593,
+      1
+    ],
+    [
+      74593,
+      17
+    ],
+    [
+      110993,
+      1
+    ],
+    [
+      110993,
+      17
+    ],
+    [
+      111361,
+      1
+    ],
+    [
+      111361,
+      17
+    ],
+    [
+      148417,
+      17
+    ],
+    [
+      149873,
+      17
+    ],
+    [
+      166753,
+      1
+    ],
+    [
+      166753,
+      17
+    ],
+    [
+      222241,
+      1
+    ],
+    [
+      318257,
+      17
+    ],
+    [
+      443713,
+      1
+    ],
+    [
+      443713,
+      17
+    ],
+    [
+      633313,
+      1
+    ],
+    [
+      633313,
+      17
+    ],
+    [
+      693617,
+      1
+    ],
+    [
+      693617,
+      17
+    ]
+  ],
+  "timeline": [
+    {
+      "pr": 3296,
+      "role": "whole_key_exclusion",
+      "key": [
+        279089,
+        17
+      ],
+      "claims_whole_key": true,
+      "open_after": 48
+    },
+    {
+      "pr": 3300,
+      "role": "whole_key_exclusion",
+      "key": [
+        148417,
+        1
+      ],
+      "claims_whole_key": true,
+      "open_after": 47
+    },
+    {
+      "pr": 3314,
+      "role": "class_only",
+      "key": [
+        55969,
+        17
+      ],
+      "claims_whole_key": false,
+      "open_after": 47
+    },
+    {
+      "pr": 3318,
+      "role": "whole_key_exclusion",
+      "key": [
+        148417,
+        17
+      ],
+      "claims_whole_key": true,
+      "open_after": 46
+    },
+    {
+      "pr": 3323,
+      "role": "whole_key_exclusion",
+      "key": [
+        111361,
+        17
+      ],
+      "claims_whole_key": true,
+      "open_after": 45
+    },
+    {
+      "pr": 3338,
+      "role": "projection_only",
+      "key": [
+        633313,
+        17
+      ],
+      "claims_whole_key": false,
+      "open_after": 45
+    },
+    {
+      "pr": 3342,
+      "role": "projection_only",
+      "key": [
+        1649,
+        17
+      ],
+      "claims_whole_key": false,
+      "open_after": 45
+    },
+    {
+      "pr": 3345,
+      "role": "projection_only",
+      "key": [
+        74593,
+        17
+      ],
+      "claims_whole_key": false,
+      "open_after": 45
+    },
+    {
+      "pr": 3340,
+      "role": "conditional_tool",
+      "claims_whole_key": false,
+      "open_after": 45
+    },
+    {
+      "pr": 3347,
+      "role": "conditional_tool",
+      "claims_whole_key": false,
+      "open_after": 45
+    }
+  ],
+  "class_3314": {
+    "key": [
+      55969,
+      17
+    ],
+    "cleared_residue": 62017,
+    "remaining_class_count": 11,
+    "touched": 24,
+    "whole_key_excluded": false,
+    "components": [
+      [
+        [
+          17,
+          1
+        ],
+        18,
+        0
+      ],
+      [
+        [
+          17,
+          17
+        ],
+        15,
+        0
+      ],
+      [
+        [
+          97,
+          1
+        ],
+        15,
+        0
+      ],
+      [
+        [
+          97,
+          17
+        ],
+        15,
+        0
+      ],
+      [
+        [
+          289,
+          1
+        ],
+        15,
+        0
+      ],
+      [
+        [
+          289,
+          17
+        ],
+        18,
+        0
+      ],
+      [
+        [
+          769,
+          1
+        ],
+        15,
+        534
+      ],
+      [
+        [
+          1649,
+          17
+        ],
+        1,
+        0
+      ],
+      [
+        [
+          3281,
+          17
+        ],
+        12,
+        304
+      ],
+      [
+        [
+          9809,
+          1
+        ],
+        13,
+        0
+      ],
+      [
+        [
+          9809,
+          17
+        ],
+        12,
+        0
+      ],
+      [
+        [
+          13073,
+          17
+        ],
+        12,
+        304
+      ],
+      [
+        [
+          16417,
+          1
+        ],
+        12,
+        0
+      ],
+      [
+        [
+          16417,
+          17
+        ],
+        13,
+        0
+      ],
+      [
+        [
+          18721,
+          1
+        ],
+        12,
+        0
+      ],
+      [
+        [
+          18721,
+          17
+        ],
+        13,
+        0
+      ],
+      [
+        [
+          28033,
+          1
+        ],
+        15,
+        0
+      ],
+      [
+        [
+          28033,
+          17
+        ],
+        12,
+        0
+      ],
+      [
+        [
+          55969,
+          1
+        ],
+        15,
+        0
+      ],
+      [
+        [
+          55969,
+          17
+        ],
+        11,
+        0
+      ],
+      [
+        [
+          74593,
+          1
+        ],
+        11,
+        0
+      ],
+      [
+        [
+          74593,
+          17
+        ],
+        12,
+        0
+      ],
+      [
+        [
+          110993,
+          17
+        ],
+        11,
+        520
+      ],
+      [
+        [
+          166753,
+          17
+        ],
+        12,
+        0
+      ]
+    ]
+  },
+  "projections": [
+    {
+      "pr": 3338,
+      "key": [
+        633313,
+        17
+      ],
+      "whole_key_excluded": false,
+      "signed_keys_open": 45,
+      "band": 1,
+      "prime": 17,
+      "filter": "Nine residues mod 4913 within u=188 mod 289. Owner 31 singleton k=3 mod 17 or two-factor k+l=3 mod 17.",
+      "owner_shapes": [
+        [
+          31
+        ],
+        [
+          31,
+          31
+        ]
+      ],
+      "before": "16659502265431423",
+      "passing": "518808029027277",
+      "removed": "16140694236404146",
+      "units": "original signed u-addresses before stock membership"
+    },
+    {
+      "pr": 3342,
+      "key": [
+        1649,
+        17
+      ],
+      "whole_key_excluded": false,
+      "signed_keys_open": 45,
+      "prime": 4297,
+      "band_count": 6,
+      "excluded_e_residues": [
+        1339,
+        2958
+      ],
+      "filter": "Two singular e-classes with odd lower valuation in each band, exact finite inclusive signed counts.",
+      "owner_shapes": [
+        [
+          31,
+          33
+        ],
+        [
+          33,
+          31
+        ]
+      ],
+      "before": "19279559466767387201",
+      "passing": "19261691478382987399",
+      "removed": "17867988384399802",
+      "units": "original signed u-addresses before separate stock projections"
+    },
+    {
+      "pr": 3345,
+      "key": [
+        74593,
+        17
+      ],
+      "whole_key_excluded": false,
+      "signed_keys_open": 45,
+      "band": 1,
+      "prime": 41,
+      "excluded_e_residues": [
+        1,
+        19,
+        22,
+        40
+      ],
+      "filter": "Four common root classes with odd first-divergence depth one. The separate p=3 statement is a relative local-ball density.",
+      "owner_shapes": [
+        [
+          31
+        ],
+        [
+          31,
+          31
+        ]
+      ],
+      "before": "82796072409021609",
+      "passing": "68996727007518009",
+      "removed": "13799345401503600",
+      "units": "original signed u-addresses at the mod-41 gate before native stock tests",
+      "p3": {
+        "first_divergence": 22610,
+        "common_ball_density": "1/8 - 3^(-22610)"
+      }
+    }
+  ],
+  "formal_tools": [
+    {
+      "pr": 3340,
+      "role": "conditional_tool",
+      "kernel_receipt_declarations": 33,
+      "result": "Exact clipped CRT lifts for supplied ordered stock factors and both signs. A strict-width bound gives at most one per sign. Exact S-side recovery still uses the residual lcm/error strict bound and the literal 26/2 divisibilities."
+    },
+    {
+      "pr": 3347,
+      "role": "conditional_tool",
+      "kernel_receipt_declarations": 19,
+      "result": "Given dt=HN and unit hypotheses on H, exact common-stock trace-square gcd, cuts, peeling, and bounded positive S-side recovery. Imports byte-identical ClippedCRT.lean and SignedStockWindow.lean from #3340."
+    }
+  ],
+  "final": {
+    "open": 45,
+    "empty": 5,
+    "nonempty_excluded": 24,
+    "keys": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        17
+      ],
+      [
+        17,
+        1
+      ],
+      [
+        17,
+        17
+      ],
+      [
+        97,
+        1
+      ],
+      [
+        97,
+        17
+      ],
+      [
+        193,
+        1
+      ],
+      [
+        289,
+        1
+      ],
+      [
+        289,
+        17
+      ],
+      [
+        769,
+        1
+      ],
+      [
+        769,
+        17
+      ],
+      [
+        1649,
+        1
+      ],
+      [
+        1649,
+        17
+      ],
+      [
+        3281,
+        1
+      ],
+      [
+        3281,
+        17
+      ],
+      [
+        9809,
+        1
+      ],
+      [
+        9809,
+        17
+      ],
+      [
+        13073,
+        1
+      ],
+      [
+        13073,
+        17
+      ],
+      [
+        16417,
+        1
+      ],
+      [
+        16417,
+        17
+      ],
+      [
+        18721,
+        1
+      ],
+      [
+        18721,
+        17
+      ],
+      [
+        28033,
+        1
+      ],
+      [
+        28033,
+        17
+      ],
+      [
+        40801,
+        1
+      ],
+      [
+        55777,
+        1
+      ],
+      [
+        55969,
+        1
+      ],
+      [
+        55969,
+        17
+      ],
+      [
+        74593,
+        1
+      ],
+      [
+        74593,
+        17
+      ],
+      [
+        110993,
+        1
+      ],
+      [
+        110993,
+        17
+      ],
+      [
+        111361,
+        1
+      ],
+      [
+        149873,
+        17
+      ],
+      [
+        166753,
+        1
+      ],
+      [
+        166753,
+        17
+      ],
+      [
+        222241,
+        1
+      ],
+      [
+        318257,
+        17
+      ],
+      [
+        443713,
+        1
+      ],
+      [
+        443713,
+        17
+      ],
+      [
+        633313,
+        1
+      ],
+      [
+        633313,
+        17
+      ],
+      [
+        693617,
+        1
+      ],
+      [
+        693617,
+        17
+      ]
+    ]
+  },
+  "external_witness_obligations": [
+    "Original SourceCoverage and exact identification with this fixed-U, positive-R, negative-L, high-t low-s q*p3 j=1 branch. Other phases, orientations, stock charts and original source cases are outside this ledger.",
+    "An actual admissible original signed quotient in its closed integer height window with correct 3-adic/dyadic data, owner/allocation orientation and exact stock divisibility/order conditions. Projected addresses and local square passes do not certify any of these jointly.",
+    "Genuine integer circle point and physical endpoints/direction, positive a,b,d,t with ab=A and dt=S, exact residual equality, stock provenance, and the original integer divisibilities. An S-side pair alone does not supply the A side.",
+    "Both original integer square conditions R0=sigma-T^2=L^2 and R1=sigma-T^2+52A=M_A^2, in addition to the auxiliary V^2=T^2+52S and the original orientation, integrality and fixed-receiver checks."
+  ],
+  "evidence_level": "Exact pinned readbacks and independent data invariant only. Native stock scans, full arithmetic exclusion proofs, analytic local formulas and Lean builds were not rerun here.",
+  "nodes": [
+    {
+      "pr": 3038,
+      "commit": "cb142b18c2ef21124aa16a7814f331f4ce094673",
+      "role": "receiver_input"
+    },
+    {
+      "pr": 3158,
+      "commit": "40a449374cda7627e899ea4259c0c81f906e428b",
+      "role": "baseline_inventory"
+    },
+    {
+      "pr": 3285,
+      "commit": "d92dd047874722ffc07c0d06e0152343e672473d",
+      "role": "owner33_prime_floor"
+    },
+    {
+      "pr": 3296,
+      "commit": "290c034ea5a4ad49fbd3e0c8aee84af51458bab9",
+      "role": "whole_key_exclusion"
+    },
+    {
+      "pr": 3300,
+      "commit": "848372874450d3f24d4aa0ac7b5b35176455e3fc",
+      "role": "whole_key_exclusion"
+    },
+    {
+      "pr": 3303,
+      "commit": "3dc1eda803308c2e87b03056d1d9be390afb9d21",
+      "role": "projection_atlas_and_exact_47_anchor"
+    },
+    {
+      "pr": 3314,
+      "commit": "80fe0fad4245ba826a2c35a123bbd7e44c68dff3",
+      "role": "class_only"
+    },
+    {
+      "pr": 3318,
+      "commit": "010c2775406278920d79e4fc65dbf2b66d6d02e3",
+      "role": "whole_key_exclusion"
+    },
+    {
+      "pr": 3323,
+      "commit": "b142a5141593ee6ec7c29689f8146ae17dbccfdb",
+      "role": "whole_key_exclusion"
+    },
+    {
+      "pr": 3329,
+      "commit": "786a09904897261d94a8174170297047b35242db",
+      "role": "projection_only_overlay"
+    },
+    {
+      "pr": 3336,
+      "commit": "5e078854cbd4a4b656b5de63623d9589cba7e066",
+      "role": "formal_ledger"
+    },
+    {
+      "pr": 3337,
+      "commit": "8fcbe8146302cfdbd4dc849e9e5ee168fe914e4a",
+      "role": "original_Q6c_arithmetic_and_scope"
+    },
+    {
+      "pr": 3338,
+      "commit": "cf6848ebfaf0efc0c2e532165b667868e7e2936c",
+      "role": "projection_only"
+    },
+    {
+      "pr": 3340,
+      "commit": "19f16a8130d0c0929f8c4b8261d57045fe87a8ac",
+      "role": "conditional_tool"
+    },
+    {
+      "pr": 3342,
+      "commit": "9b0c259ad59e5412fea924075ee01b4194c3d651",
+      "role": "projection_only"
+    },
+    {
+      "pr": 3345,
+      "commit": "f1d04a83737148482d88799dd21f0f23b95cddb6",
+      "role": "projection_only"
+    },
+    {
+      "pr": 3347,
+      "commit": "e62e1f6b4f8cb1df43ad598d55db2fba57e20e1d",
+      "role": "conditional_tool"
+    }
+  ],
+  "edges": [
+    {
+      "result": 3336,
+      "dependency": 3158,
+      "kind": "inventory"
+    },
+    {
+      "result": 3336,
+      "dependency": 3303,
+      "kind": "exact_set_anchor"
+    },
+    {
+      "result": 3336,
+      "dependency": 3296,
+      "kind": "whole_proof_premise"
+    },
+    {
+      "result": 3336,
+      "dependency": 3300,
+      "kind": "whole_proof_premise"
+    },
+    {
+      "result": 3336,
+      "dependency": 3314,
+      "kind": "class_evidence"
+    },
+    {
+      "result": 3336,
+      "dependency": 3318,
+      "kind": "whole_proof_premise"
+    },
+    {
+      "result": 3336,
+      "dependency": 3323,
+      "kind": "whole_proof_premise"
+    },
+    {
+      "result": 3338,
+      "dependency": 3329,
+      "kind": "source_overlay_and_separate_projection"
+    },
+    {
+      "result": 3338,
+      "dependency": 3323,
+      "kind": "ledger_count_anchor"
+    },
+    {
+      "result": 3338,
+      "dependency": 3303,
+      "kind": "projection_inventory"
+    },
+    {
+      "result": 3338,
+      "dependency": 3314,
+      "kind": "class_evidence"
+    },
+    {
+      "result": 3342,
+      "dependency": 3338,
+      "kind": "source_overlay_and_ledger_count_anchor"
+    },
+    {
+      "result": 3342,
+      "dependency": 3303,
+      "kind": "projection_inventory"
+    },
+    {
+      "result": 3342,
+      "dependency": 3314,
+      "kind": "class_evidence"
+    },
+    {
+      "result": 3345,
+      "dependency": 3342,
+      "kind": "local_kernel_and_source_overlay"
+    },
+    {
+      "result": 3345,
+      "dependency": 3303,
+      "kind": "projection_inventory"
+    },
+    {
+      "result": 3345,
+      "dependency": 3314,
+      "kind": "class_evidence"
+    },
+    {
+      "result": 3338,
+      "dependency": 3158,
+      "kind": "scoped_baseline"
+    },
+    {
+      "result": 3338,
+      "dependency": 3038,
+      "kind": "receiver_reconstruction"
+    },
+    {
+      "result": 3338,
+      "dependency": 3285,
+      "kind": "stock_floor_premise"
+    },
+    {
+      "result": 3342,
+      "dependency": 3158,
+      "kind": "scoped_baseline"
+    },
+    {
+      "result": 3342,
+      "dependency": 3038,
+      "kind": "receiver_reconstruction"
+    },
+    {
+      "result": 3342,
+      "dependency": 3285,
+      "kind": "stock_floor_premise"
+    },
+    {
+      "result": 3345,
+      "dependency": 3158,
+      "kind": "scoped_baseline"
+    },
+    {
+      "result": 3345,
+      "dependency": 3038,
+      "kind": "receiver_reconstruction"
+    },
+    {
+      "result": 3345,
+      "dependency": 3285,
+      "kind": "stock_floor_premise"
+    },
+    {
+      "result": 3340,
+      "dependency": 3337,
+      "kind": "arithmetic_transfer"
+    },
+    {
+      "result": 3347,
+      "dependency": 3337,
+      "kind": "arithmetic_transfer"
+    },
+    {
+      "result": 3347,
+      "dependency": 3340,
+      "kind": "byte_identical_Lean_core_import"
+    }
+  ],
+  "source_ids": [
+    {
+      "pr": 3038,
+      "commit": "cb142b18c2ef21124aa16a7814f331f4ce094673",
+      "path": "analysis/d13_j9_951473_two_gates/replay.py",
+      "git_blob": "a0d5089c554c8e7ac705a9b3f708747f5770f9c4",
+      "sha256": "12ac5d2777da5790eebffa5285f259fdb5195f59add5de3f46ddb24189776c2b",
+      "bytes": 16120
+    },
+    {
+      "pr": 3285,
+      "commit": "d92dd047874722ffc07c0d06e0152343e672473d",
+      "path": "analysis/d13-complete-reduced-owner33-prime-floor/PROOF.md",
+      "git_blob": "1ee14d4d62d3c54d0dc0e7fb81a93e2917642a29",
+      "sha256": "8017512ed98964e0bd59c890b0d74a3561ffee228c33b68d9381154d78d7296e",
+      "bytes": 3493
+    },
+    {
+      "pr": 3296,
+      "commit": "290c034ea5a4ad49fbd3e0c8aee84af51458bab9",
+      "path": "analysis/d13-j1-279089-17-owner31/d13-j1-279089-17-owner31-receipt.json",
+      "git_blob": "2d03daea55d2ca1227be8b317bf12038afc62215",
+      "sha256": "c7fedb4c89248a55cd55208669d61e85b1f1b3fac698ce1d1f85904dcef26e73",
+      "bytes": 1404
+    },
+    {
+      "pr": 3300,
+      "commit": "848372874450d3f24d4aa0ac7b5b35176455e3fc",
+      "path": "analysis/d13-j1-148417-1-owner31/d13-j1-148417-1-owner31-receipt.json",
+      "git_blob": "02170d9b33406ea310d30e16e571b54cded5fcfe",
+      "sha256": "84709b20d7c31e86d191334dcee864e5198f0b47972bb36379703efb59a169e2",
+      "bytes": 3428
+    },
+    {
+      "pr": 3303,
+      "commit": "3dc1eda803308c2e87b03056d1d9be390afb9d21",
+      "path": "analysis/d13-j1-owner31-projection-atlas/d13-j1-owner31-projection-atlas.py",
+      "git_blob": "3f054139bdd39ea1ebdee94231a5d724cdcd4a68",
+      "sha256": "bb971db70890a74aa97538b81485855b047ec0e191d0dd78851f97c41a47135d",
+      "bytes": 18407
+    },
+    {
+      "pr": 3303,
+      "commit": "3dc1eda803308c2e87b03056d1d9be390afb9d21",
+      "path": "analysis/d13-j1-owner31-projection-atlas/d13-j1-owner31-projection-atlas-receipt.json",
+      "git_blob": "0aa2a0a67e2ceb30ed2dbeac9b1c234e860b4298",
+      "sha256": "5e189dc38853bc299f562b6e804bddefd78a7acd8afad1e23ecc7e8b60474e99",
+      "bytes": 50666
+    },
+    {
+      "pr": 3314,
+      "commit": "80fe0fad4245ba826a2c35a123bbd7e44c68dff3",
+      "path": "analysis/d13-j1-owner31-55969-17-tile/d13-j1-owner31-55969-17-tile-receipt.json",
+      "git_blob": "1eabe3921547985f0bb45f9c05399aec014c2ae3",
+      "sha256": "8b30122e6ad534670baffa06243a1488f8932cb55ab9ff4d18afe4db5bd99835",
+      "bytes": 14170
+    },
+    {
+      "pr": 3318,
+      "commit": "010c2775406278920d79e4fc65dbf2b66d6d02e3",
+      "path": "analysis/d13-j1-148417-17-local-order/d13-j1-148417-17-local-order-receipt.json",
+      "git_blob": "d37178b986a2bc21d1e3e54f7e39f418c7bbb196",
+      "sha256": "3e578500adf1ed05058a966209908e0395e9f0bf59f37c69f3751051c930b8a5",
+      "bytes": 3106
+    },
+    {
+      "pr": 3323,
+      "commit": "b142a5141593ee6ec7c29689f8146ae17dbccfdb",
+      "path": "analysis/d13-j1-111361-17-cross-owner-order/d13-j1-111361-17-cross-owner-order-receipt.json",
+      "git_blob": "545fcedf88e61bea8e26b0551962087e5bee55f1",
+      "sha256": "428acc2d8c633ac91d007ae4fc20439fe947e4fe330fe8734038fd09968bfe95",
+      "bytes": 4163
+    },
+    {
+      "pr": 3329,
+      "commit": "786a09904897261d94a8174170297047b35242db",
+      "path": "analysis/d13-j1-443713-17-capped-order/REPLAY.md",
+      "git_blob": "2fe22af0501d4e9412c77d8d9fbc148d3aae4ff8",
+      "sha256": "864a60dafd87cc273cd942084e9d893a356473de83dd62beba3dd6d7114f0bea",
+      "bytes": 786
+    },
+    {
+      "pr": 3336,
+      "commit": "5e078854cbd4a4b656b5de63623d9589cba7e066",
+      "path": "analysis/lean-original-j1-scoped-ledger-chain/README.md",
+      "git_blob": "c45ca6fa7f6f2eebc44fc7e133881ae0ba524588",
+      "sha256": "5818333b1dde94610545fc573ef9ee3a0cec6928eed8ef1b337c3c08c9660a51",
+      "bytes": 3005
+    },
+    {
+      "pr": 3336,
+      "commit": "5e078854cbd4a4b656b5de63623d9589cba7e066",
+      "path": "analysis/lean-original-j1-scoped-ledger-chain/J1Chain.lean",
+      "git_blob": "65ff24d0baf1fc6dcc30f9762fc74965a297434a",
+      "sha256": "42b473832cbd9f3123cb4256b1f6ec026fffc1564feb01dbb101d1f8b1141f85",
+      "bytes": 5392
+    },
+    {
+      "pr": 3336,
+      "commit": "5e078854cbd4a4b656b5de63623d9589cba7e066",
+      "path": "analysis/lean-original-j1-scoped-ledger-chain/J1Published.lean",
+      "git_blob": "e23ee7e7e71f63eda806bef5b4485c580c50575a",
+      "sha256": "85ed217217fba30ff72e904e3e49a5d66f9edf902920fa141db62c647358b550",
+      "bytes": 7136
+    },
+    {
+      "pr": 3336,
+      "commit": "5e078854cbd4a4b656b5de63623d9589cba7e066",
+      "path": "analysis/lean-original-j1-scoped-ledger-chain/CertificateLedger.lean",
+      "git_blob": "d869a93d1ad0a956f52dc3e8c7d3605015e35732",
+      "sha256": "885bd12084d910f962c54a05fc5005e476df53725c71331b3213d28ec5b77dd2",
+      "bytes": 9150
+    },
+    {
+      "pr": 3336,
+      "commit": "5e078854cbd4a4b656b5de63623d9589cba7e066",
+      "path": "analysis/lean-original-j1-scoped-ledger-chain/extract_j1_ledger.py",
+      "git_blob": "9e45138ffcfe55dd3c3d17fefe93ca94fd495e4c",
+      "sha256": "3837c05b511330ce04010114649cb9f0fc248e7c16d883fceee11fffbe507ba8",
+      "bytes": 7211
+    },
+    {
+      "pr": 3336,
+      "commit": "5e078854cbd4a4b656b5de63623d9589cba7e066",
+      "path": "analysis/lean-original-j1-scoped-ledger-chain/SHA256SUMS",
+      "git_blob": "3c9802c04b4703b42123292f36466558a6df0d88",
+      "sha256": "ca964e4dbb0847d444c9b72cd0910e91127c2b77ee3ecc9b3227bff4295099b2",
+      "bytes": 1241
+    },
+    {
+      "pr": 3336,
+      "commit": "5e078854cbd4a4b656b5de63623d9589cba7e066",
+      "path": "analysis/lean-original-j1-scoped-ledger-chain/ROOT_REPLAY.txt",
+      "git_blob": "dee166cd8f1ab9fcc6bb87f6d5bd74b0e7d0c0a3",
+      "sha256": "55bf6f6772679e07a5a28f8fedc53ba567fe54d0fbcf42924c0dd78f580d483c",
+      "bytes": 2903
+    },
+    {
+      "pr": 3337,
+      "commit": "8fcbe8146302cfdbd4dc849e9e5ee168fe914e4a",
+      "path": "analysis/q6c-native-divisor-circle-stock-inverse/PROOF.md",
+      "git_blob": "0a510226028d2838dacf07d6282ae0793257565c",
+      "sha256": "64b9e418faa9bbebaef9ecfda9b4e30a792cf91ecfe97a107658b157187f1dfd",
+      "bytes": 34754
+    },
+    {
+      "pr": 3338,
+      "commit": "cf6848ebfaf0efc0c2e532165b667868e7e2936c",
+      "path": "analysis/d13-j1-633313-17-valuation-sieve/REPLAY.md",
+      "git_blob": "e0dbf0868091989dd76c66ca3ec9116bc9615933",
+      "sha256": "3efe85ca23d49abb389f857b95c363d33a29d8de719c13e4b9e3db762cad06a5",
+      "bytes": 808
+    },
+    {
+      "pr": 3338,
+      "commit": "cf6848ebfaf0efc0c2e532165b667868e7e2936c",
+      "path": "analysis/d13-j1-633313-17-valuation-sieve/SHA256SUMS.txt",
+      "git_blob": "588fff2be24e877292959720a6912e6f77213910",
+      "sha256": "4471464048b64d71354388a4310474d875a2175db976c43193a6cb00dbbcf2a6",
+      "bytes": 290
+    },
+    {
+      "pr": 3338,
+      "commit": "cf6848ebfaf0efc0c2e532165b667868e7e2936c",
+      "path": "analysis/d13-j1-633313-17-valuation-sieve/d13-j1-633313-17-valuation-sieve.py",
+      "git_blob": "aa38d770f6dc6ab091e94aef083721af3db865aa",
+      "sha256": "531f4c4828d52441f449ed7471d89ae6b2f919e196ff8eeb4f5e46270d4f9112",
+      "bytes": 14484
+    },
+    {
+      "pr": 3338,
+      "commit": "cf6848ebfaf0efc0c2e532165b667868e7e2936c",
+      "path": "analysis/d13-j1-633313-17-valuation-sieve/d13-j1-633313-17-valuation-sieve-receipt.json",
+      "git_blob": "06c4383182c3cf7c1d0d7bf710d6879e73cf1d34",
+      "sha256": "9f3684ab30566534272e2b736c2d17a65f3c89074190045733fe4a2d08d2fb8c",
+      "bytes": 2503
+    },
+    {
+      "pr": 3340,
+      "commit": "19f16a8130d0c0929f8c4b8261d57045fe87a8ac",
+      "path": "analysis/lean-q6c-signed-stock-window/README.md",
+      "git_blob": "018c8c61d7616108f5387ed6ec46ebe5f0fcd846",
+      "sha256": "e92daa0318ff565d74f73b4e3888d2f9ee0938d473da6c859528813da34c2306",
+      "bytes": 4377
+    },
+    {
+      "pr": 3340,
+      "commit": "19f16a8130d0c0929f8c4b8261d57045fe87a8ac",
+      "path": "analysis/lean-q6c-signed-stock-window/SHA256SUMS",
+      "git_blob": "d3976332c56e2e94fa29f778ec927ff2175633ef",
+      "sha256": "21deed813a5593b293556fd34b9900de29e07bd81522676f1c2a5fc76ae776ed",
+      "bytes": 490
+    },
+    {
+      "pr": 3340,
+      "commit": "19f16a8130d0c0929f8c4b8261d57045fe87a8ac",
+      "path": "analysis/lean-q6c-signed-stock-window/SignedStockWindow.lean",
+      "git_blob": "3b6303637cacbe3eda9dff74da2fc14a62a17a89",
+      "sha256": "409e48a0afe86b3b2e426e9f7b35ad09ef24c56cb37344be40d96243333a55be",
+      "bytes": 18524
+    },
+    {
+      "pr": 3340,
+      "commit": "19f16a8130d0c0929f8c4b8261d57045fe87a8ac",
+      "path": "analysis/lean-q6c-signed-stock-window/ClippedCRT.lean",
+      "git_blob": "f2befc82cf03be132a673e48e8a1d441b80a8ce4",
+      "sha256": "a7513f46ee3e80072b3e0992d86a42e3ecc46852a9a69aa56e99b93c405faba7",
+      "bytes": 14058
+    },
+    {
+      "pr": 3340,
+      "commit": "19f16a8130d0c0929f8c4b8261d57045fe87a8ac",
+      "path": "analysis/lean-q6c-signed-stock-window/ToySignedStock.lean",
+      "git_blob": "d272af1e2577e3374f85d259d081150def1be03d",
+      "sha256": "29884fdfbcc47c6bc413d11d098eca3ef50f10636d0c2c1afd2ad5724ea9e2f0",
+      "bytes": 7145
+    },
+    {
+      "pr": 3342,
+      "commit": "9b0c259ad59e5412fea924075ee01b4194c3d651",
+      "path": "analysis/d13-j1-1649-17-square-density/REPLAY.md",
+      "git_blob": "a40ae7adaff217905a38084def47611e63ef7d57",
+      "sha256": "15a25b64b02cd20ec70f05f5d788763355006d204273fb410911b6ffc4da360d",
+      "bytes": 1021
+    },
+    {
+      "pr": 3342,
+      "commit": "9b0c259ad59e5412fea924075ee01b4194c3d651",
+      "path": "analysis/d13-j1-1649-17-square-density/SHA256SUMS.txt",
+      "git_blob": "aa7c04957852ab7a542038ba135b06f02519c1fb",
+      "sha256": "ddee10a14a190431c32f255960d4007f8bffc02903f3b07fc0cd719ae34c6a55",
+      "bytes": 284
+    },
+    {
+      "pr": 3342,
+      "commit": "9b0c259ad59e5412fea924075ee01b4194c3d651",
+      "path": "analysis/d13-j1-1649-17-square-density/d13-j1-1649-17-square-density.py",
+      "git_blob": "a7e47d5c9234d88d7b35f7201fefa642f52875cd",
+      "sha256": "a2c34c2a509987492d7425918fae7a60ca2705ee1e587cab3f2d5e749ac299a5",
+      "bytes": 17014
+    },
+    {
+      "pr": 3342,
+      "commit": "9b0c259ad59e5412fea924075ee01b4194c3d651",
+      "path": "analysis/d13-j1-1649-17-square-density/d13-j1-1649-17-square-density-receipt.json",
+      "git_blob": "a0f082176d99b8ae4982ce046f0ceea888f4fc1a",
+      "sha256": "e2433f064d96b8d025755ca3b417545618970f7c9d6bb56de027e6f7d450db03",
+      "bytes": 4018
+    },
+    {
+      "pr": 3345,
+      "commit": "f1d04a83737148482d88799dd21f0f23b95cddb6",
+      "path": "analysis/d13-j1-74593-17-joint-valuation/REPLAY.md",
+      "git_blob": "de816b246b9e55334b9235f7759973770290b65b",
+      "sha256": "72b1045de16436e426f9f379fbf111e197c064129659cc1e6efe9c8fc6a6f8ba",
+      "bytes": 820
+    },
+    {
+      "pr": 3345,
+      "commit": "f1d04a83737148482d88799dd21f0f23b95cddb6",
+      "path": "analysis/d13-j1-74593-17-joint-valuation/SHA256SUMS.txt",
+      "git_blob": "af51086605c3c219a8768d23646000bc3344a45d",
+      "sha256": "aa7d99a8b1c0075fa20cea8b327d27e0c4e31ad3e705deb68e8d1a59f3b165dc",
+      "bytes": 288
+    },
+    {
+      "pr": 3345,
+      "commit": "f1d04a83737148482d88799dd21f0f23b95cddb6",
+      "path": "analysis/d13-j1-74593-17-joint-valuation/d13-j1-74593-17-joint-valuation.py",
+      "git_blob": "e36d615229767951b90a753012e83a014b205f21",
+      "sha256": "06de5b8a3579d72ac9c92ae6ac824b2b752c39180b4b54255ee1b2665425e397",
+      "bytes": 11731
+    },
+    {
+      "pr": 3345,
+      "commit": "f1d04a83737148482d88799dd21f0f23b95cddb6",
+      "path": "analysis/d13-j1-74593-17-joint-valuation/d13-j1-74593-17-joint-valuation-receipt.json",
+      "git_blob": "45c2301169f2eef5867256fea0a37fbdfb897d90",
+      "sha256": "af84eedc89473fbac9374afdf408097da07489a7cab17033c7165135170b02df",
+      "bytes": 1583
+    },
+    {
+      "pr": 3347,
+      "commit": "e62e1f6b4f8cb1df43ad598d55db2fba57e20e1d",
+      "path": "analysis/lean-q6c-common-stock-trace-guard/README.md",
+      "git_blob": "8f090b2232d1f549aefb6d641b179ad172d89c3c",
+      "sha256": "19d0b7b5580b4cfdbc204b5ab65e7debcdcb33c0872e258922a99a75f6c8f589",
+      "bytes": 3414
+    },
+    {
+      "pr": 3347,
+      "commit": "e62e1f6b4f8cb1df43ad598d55db2fba57e20e1d",
+      "path": "analysis/lean-q6c-common-stock-trace-guard/SHA256SUMS",
+      "git_blob": "39ca3b4fdfbe93158f0ad63b01bafee2cbafd478",
+      "sha256": "8a3b771ada8506c568bbb35706862fe6f88d4a85ce31454baf64fe8b223ee747",
+      "bytes": 586
+    },
+    {
+      "pr": 3347,
+      "commit": "e62e1f6b4f8cb1df43ad598d55db2fba57e20e1d",
+      "path": "analysis/lean-q6c-common-stock-trace-guard/SignedStockWindow.lean",
+      "git_blob": "3b6303637cacbe3eda9dff74da2fc14a62a17a89",
+      "sha256": "409e48a0afe86b3b2e426e9f7b35ad09ef24c56cb37344be40d96243333a55be",
+      "bytes": 18524
+    },
+    {
+      "pr": 3347,
+      "commit": "e62e1f6b4f8cb1df43ad598d55db2fba57e20e1d",
+      "path": "analysis/lean-q6c-common-stock-trace-guard/ClippedCRT.lean",
+      "git_blob": "f2befc82cf03be132a673e48e8a1d441b80a8ce4",
+      "sha256": "a7513f46ee3e80072b3e0992d86a42e3ecc46852a9a69aa56e99b93c405faba7",
+      "bytes": 14058
+    },
+    {
+      "pr": 3347,
+      "commit": "e62e1f6b4f8cb1df43ad598d55db2fba57e20e1d",
+      "path": "analysis/lean-q6c-common-stock-trace-guard/CommonStockRecovery.lean",
+      "git_blob": "8b007a8da37f48dfe74c9aba89f0be681ea22149",
+      "sha256": "88e2965fa1cc9328e3b055e5063752f914ae7c4a47d4dae0b13260372b2d2269",
+      "bytes": 11836
+    },
+    {
+      "pr": 3347,
+      "commit": "e62e1f6b4f8cb1df43ad598d55db2fba57e20e1d",
+      "path": "analysis/lean-q6c-common-stock-trace-guard/CommonStockControls.lean",
+      "git_blob": "6bc90e54acc409e515ff65fd3a5dac5b6aa3c239",
+      "sha256": "76a9c3d51c36c7807f03fa7361690d6da35366743c211d3df8639babed93c928",
+      "bytes": 6686
+    },
+    {
+      "pr": 3158,
+      "commit": "40a449374cda7627e899ea4259c0c81f906e428b",
+      "path": "analysis/d13-qp3-lower-phase-factor-transfer/receipt.json",
+      "git_blob": "ebbf2f546836ef3ed1669228e9358dc8e37f76df",
+      "sha256": "04534d344c217d195b61535a768e7f7de2c750a2ad05261ac1a025be6ea7d93b",
+      "bytes": 129500
+    }
+  ],
+  "audit_receipt": {
+    "source_files_verified": 42,
+    "verifier": "A303656_Wave473_replay.py",
+    "independent_check": "Reconstructed the #3158 partition and #3303 exact live set from original bytes, applied four immutable whole-key receipts, matched exact Lean final list, and verified all three projection receipts and their integer subtotal identities.",
+    "mutation": "Relabel #3342 as a whole-key exclusion and change the final key set and totals consistently to 44 open, 25 nonempty exclusions and 5 empty. Rejected because source scope is projection only.",
+    "formal_builds_rerun": false,
+    "native_arithmetic_runs_rerun": false
+  }
+}
