@@ -1,0 +1,139 @@
+A303656 independent theorem index | Wave 377
+
+#2938 verified at proof commit a14188946ab9277871b73c39d3215bb6617b7c5a,
+ordinary source subtree c84d51a54d9c0ee73898e12b8443e5db64de0835.
+The exact #2933 antecedent is e7b7ee868cf39c9e11a409b7293096ff95d4d521
+at analysis/class8-signed-parity-comparator-onset-116355, source
+subtree c7e6fb930512e32ac6eff4f1fd63543d62cb9b0b. The pinned #2938
+README instead links class8-signed-parity-compare-onset-116355.
+That path is absent at the specified #2933 commit. The verified
+assembly used the exact comparator subtree and made no repo edits.
+The stronger later parity proof is #2927
+ac9e5ca4edab075dba711b151858ebb687bda690. Frozen main is
+21ca85cc4eb2058ea165ceedabeb60425532a54d. Priorities #367, #356,
+#693 and #765-774 retain scope. Wave 363 remains held.
+
+Ordered signed cancellation
+
+At r=1 I formed the full 15-by-15 signed marked matrix of pairs
+of original head/cycle labels. It is symmetric under transposing
+the two endpoints. Its kernel uses actual shifts modulo 120 and
+the original phase tags. I compared empirical one-axis
+contractions against the complete-cycle contraction for several
+lengths in each possible remainder class. Complete cycles cancel.
+The two 3-axis linear terms match, and the two 5-axis terms
+match. The two physical raw rectangles also pass a direct
+16-subset expansion into signed axis deviations: their degree-one
+parts agree with twice the two empirical one-axis differences.
+This retains the sign and order of the head and the first partial
+cycle together, with the outer divisor weight 1/16 applied once.
+
+The maximum signed loss numerator is in
+[14754398713243395,14754398713243396] times 10^-18 on the 3-axis,
+and exactly zero on the 5-axis. The ordered test head 0 and period
+(1,4) gives maximum 4, while reversing the period gives 5/2.
+The mark-alias test uses the genuine shift 6 with tag 86. Its
+unscaled kernel against shift 8 is 18, whereas replacing the
+actual shift by mark 86 makes the kernel zero.
+
+Coefficient intervals in units of 10^-18
+
+Old r=1 mixed linear    [3042346807379643983,3042346807379643984]
+New r=1 mixed linear    [3073833065259040,3073833065259041]
+New whole mixed linear  [2418249686407224715,2418249686407224716]
+
+Both ordered axis terms are paid twice, and C+1>=3B/5 and
+D+1>=2B/5 bound the two empirical lengths. The old undirected
+charges at modulus 120 are 20/3 and 15/2, with projected order
+one modulo 1. The subtraction removes precisely that r=1 charge.
+All r>1 linear bounds and every higher-degree bound are carried.
+The new full coefficient is positive.
+
+Physical endpoints
+
+At X=723/4 the literal cuts are (0,180] and (180,361], with
+widths 180,181 and 19,23 eligible labels out of 20,24 raw labels.
+I directly enumerated the r=1 restricted signed pairs on both cuts.
+For each eligible pair at z=max(s,t), its available integer
+fraction is ((U-z+1)_+-(L-z+1)_+)/W. I recovered the exact signed
+conditional identity from raw mass minus deletion, unavailable
+integer mass, and the available equal-shift mass. Positive
+deletion and availability were bounded separately, and negative
+normalization used the actual raw negative row cap. The raw and
+physical r=1 signed brackets below include the outer 1/16
+and are in units of 10^-18.
+
+ cut        raw                          physical
+(0,180]    [-146319725184341,-146319725184340] [-31017877698788,-31017877698787]
+(180,361]  [-167896599894518,-167896599894517] [-126205110597359,-126205110597358]
+
+At M=2^55669, M mod 60=32. Set j=(M-32)/60. For X=M-1/4, M,
+and M+3/4 the two class-8 counts are always (j+1,j), while
+the widths are respectively (M-1,M), (M,M), and (M,M+1).
+At X=M+2 the dyadic upper class integer enters and the counts
+are (j+1,j+1). At X=M-24 an initial-cut class integer enters
+relative to X=M-25. These are exact class census checks, not
+a witness enumeration at the enormous onset.
+
+Adjacent and higher-block checks
+
+ B         directed finite comparison margin, units of 10^-18
+55668      [-780890520,-780890519]
+55669      [144469166,144469167]
+65536      [7686291917236,7686291917237]
+116355     [26121046466503,26121046466504]
+
+At B=55669 without the improvement the margin is
+[-54595285201107,-54595285201106]. Disabling only the symmetry
+also recovers the prior comparator fail/pass at 116354/116355.
+The same first ratio, second caps, and physical signed endpoint
+charges remain in both computations. The comparator increases by
+exactly the saved coefficient divided by B. The earlier signed
+parity comparison is positive in the carried higher blocks.
+
+The q=15 proof uses 16^4>=2^16 and B+9<2^17. The first unequal
+shift error has exponent at most -245 at the block floor.
+The remaining unequal-shift and lattice errors fit the existing
+allowances. The inherited split covers the smaller gap bound.
+The new q=15 direct-support proof uses the coarse unfiltered near
+allowance. Monotonicity and the q=16 floor cover the part before
+the pinned #2933 range. At B=65536 the exact support bracket is
+[0.892192143116286653,0.892192143116286654]. The checked minimum
+with the later pinned floors is the new passing B=55669 value
+[0.890891362531438091,0.890891362531438092]. Its margin above
+exactly 89.08913625% is [31438091,31438092] times 10^-18.
+
+For every real X>=2^55669, each of (0,floor X] and
+(floor X,floor(2X)] therefore certifies strictly over
+89.08913625% represented within 8 mod 60 and a strictly better
+actual finite weighted quotient. Each moment uses W=U-L and
+the class denominator remains floor((U-8)/60)-floor((L-8)/60).
+The failed adjacent value applies to the directed ledger.
+The separate stronger guarantees remain more than 89.51562092%
+from X>=2^116355 (#2933) and more than 89.74272762% from
+X>=2^182299 (#2927). The pointwise A303656 conjecture stays open.
+
+Independent scope and integrity
+
+All 18 public #2938 proof blobs matched Git object hashes.
+The corrected-subtree assembly checked 126 ordinary files,
+including seven byte-identical predecessor aliases. Its fresh
+17,183-byte replay matches the public transcript byte for byte.
+The independent computation used pinned prior primitive
+kernels and analytic caps, independently formed the ordered
+signed contractions and endpoint transfer, and matched 35
+directed enclosures without importing the new producer code.
+No edits to #787, other GitHub files or refs, or privacy gate.
+
+SHA-256 assembled #2933 manifest
+089483615bfd95fc023647c152bfd44a46cbd18fd7e039c6a14e95325e2fde83
+SHA-256 assembled #2938 manifest
+43fa37538afdb6849c5747eac02593eb812b308fc3544ca4ec1dfdeff2bcf3c0
+SHA-256 #2938 published and fresh replay
+709659f2154a3dd8fd022693757c6dd845af81fb2709f023d6f8ac362cfac094
+SHA-256 independent checker
+69b6bccd93d09eb5bdd5d4684cd26f98a998dc744c5dd212a55c027dbcd8d938
+SHA-256 independent scratch transcript
+abff94ed2b9ac49ea5e809433bfe2f1add9a6fbcd03beadb766475fcf52ab121
+Local replay entry:
+python3 -IB -u wave377-input/independent.py wave364-input wave370-input
