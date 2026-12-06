@@ -1,0 +1,75 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+ConditionalBounds.lean: OK
+ConditionalTree.lean: OK
+ConditioningSelection.lean: OK
+RefinementState.lean: OK
+CertifiedPruning.lean: OK
+NativeOverlap.lean: OK
+NativeOverlapControls.lean: OK
+NativePruning.lean: OK
+NativePruningFixtures.lean: OK
+NativePruningControls.lean: OK
+NativePruningAudit.lean: OK
+NativePruningReplay.lean: OK
+native.model: OK
+valid.cert: OK
+wide.cert: OK
+forged.cert: OK
+changed-label.model: OK
+export_from_upstream.py: OK
+lean-toolchain: OK
+README.md: OK
+replay.sh: OK
+'ConditionalBounds.verifyCertificate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionalBounds.splitEligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionalBounds.splitSurviving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionalBounds.conditionalRecombine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionalBounds.BoundTree.recombineBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativeOverlap.literalProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativeOverlap.literalReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativeOverlap.projectionOnNativeBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativeOverlap.reductionOnEachPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativeOverlap.branchUnion' does not depend on any axioms
+'A303656.NativeOverlap.rowMembership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativeOverlap.sourceAgreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativeOverlap.nativeBranchValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativeOverlap.nativeUnionByRecombination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativeOverlap.nativeUnionExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativeOverlap.verifyNative_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeOverlapControls.exportIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeOverlapControls.originalLabelTamper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeOverlapControls.validBoundControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeOverlapControls.forgedBoundControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeOverlapControls.nestedRecombinationControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedPruning.refinementSpecializes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedPruning.strictWitness' depends on axioms: [propext, Quot.sound]
+'CertifiedPruning.preservesPossibleMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedPruning.tieCannotSeparate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativePruning.conditional_to_gross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativePruning.band_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativePruning.entries_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativePruning.exactSource_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativePruning.keepPossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativePruning.verify_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativePruning.Controls.parseControls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativePruning.Controls.nativeTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativePruning.Controls.exactControls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativePruning.Controls.wideControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativePruning.Controls.wideEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativePruning.Controls.widePossibleTie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativePruning.Controls.actualPhaseTie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativePruning.Controls.actualPhaseIntervalsCertified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A303656.NativePruning.Controls.changedLabelWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativePruning.Controls.rejectChangedIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativePruning.Controls.rejectForged' depends on axioms: [propext, Classical.choice, Quot.sound]
+conditional native.model with valid.cert KEEP [0]
+gross native.model with valid.cert KEEP [2]
+conditional native.model with wide.cert KEEP [0, 2]
+gross native.model with wide.cert KEEP [2]
+conditional changed-label.model with valid.cert REJECT model
+gross changed-label.model with valid.cert REJECT model
+conditional native.model with forged.cert REJECT bounds
+conditional reformatted.model with valid.cert REJECT model
+PASS native finite pruning, keep-ties, and input identity
