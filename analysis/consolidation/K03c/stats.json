@@ -75,9 +75,9 @@
    "INFRA": 8
   },
   "TRANSFER_DENSITY": {
-   "SPINE_CANDIDATE": 36,
+   "SPINE_CANDIDATE": 38,
    "SUPERSEDED": 8,
-   "SUPPORTING": 358
+   "SUPPORTING": 356
   }
  },
  "claim_type": {
@@ -92,7 +92,7 @@
  "derived_inverse_links": 0,
  "missing": [],
  "n_missing": 0,
- "overrides": 0,
+ "overrides": 2,
  "polarity": {
   "NEGATIVE": 1241,
   "NEUTRAL": 401,
