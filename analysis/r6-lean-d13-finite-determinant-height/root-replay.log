@@ -1,0 +1,25 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'D13Finite.reject_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Finite.finite_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Finite.from_original_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Finite.column_unique' depends on axioms: [propext, Quot.sound]
+'D13Finite.weighted_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Finite.product_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Finite.product_clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Original.real_stock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Original.tail_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Original.stock_boxes_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Original.primary_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Original.primary_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FiniteControl.toy_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FiniteControl.toy_bad_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FiniteControl.toy_clip_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FiniteControl.toy_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: exact band and literal-stock endpoint samples, no search
+Bad.lean:6:2: error: Tactic `decide` proved that the proposition
+  determinantPass 432 31017 24 13 18 31017 44475 = true
+is false
+Bad.lean:11:2: error: Tactic `decide` proved that the proposition
+  0 ≤ 44474 ∧ 44474 ^ 2 ≤ 2 * 31449 ^ 2 + 25 ∧ 2 * 31449 ^ 2 + 25 < (44474 + 1) ^ 2
+is false
+PASS: overheight allocation and inward ceiling rejected

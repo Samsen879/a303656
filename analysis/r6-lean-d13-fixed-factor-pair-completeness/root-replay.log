@@ -1,0 +1,20 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'D13FactorPair.ordered_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FactorPair.negative_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FactorPair.signed_residue' depends on axioms: [propext, Quot.sound]
+'D13FactorPair.recover_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FactorPair.recovered_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FactorPair.factor_pair_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FactorPair.ends_exists' depends on axioms: [propext, Quot.sound]
+'D13FactorPair.literal_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FactorPair.pair_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FactorPair.menu_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FactorPair.physical_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FactorPair.physical_menu_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FactorPairControl.small_rebuilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FactorPairControl.exact_bottom_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FactorPairControl.rejected_real_allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 26 ordered pairs, unique rational control; swapped sign and strict edge rejected
+PASS: no height at the negative allocation; power-stock chart rejected at small orientation/head gates
+PASS: swapped original phase mutation rejected by decidable arithmetic
+PASS: exact lower equality mutation rejected by decidable arithmetic

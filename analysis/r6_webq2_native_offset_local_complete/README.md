@@ -1,0 +1,5 @@
+# Original H91 integer offsets: complete local curve-solvability criterion
+
+For the native positive chart R=XZ+e, every integer offset has a point at each local place except possibly 41. There the exact discriminant/node-parity criterion and both directions are proved. The source also accounts for a growing family of actual frozen positive-height and mod-10 candidates that cannot have the required signed square. This is an all-local classification of curves, not a global point or common frozen index. Even the locally soluble w1's literal frozen lift is excluded separately by its own phase test; the rational Kummer question stays open.
+
+Root reran the exact resultant, all mod-prime branches and literal node controls independently. Source Web Pro R6 Q2 ZIP SHA-256 131fc16cf42c6a8ce6734b73a604e47ac0bd7f37081a9278246bcb4220b1c663. Run the two exact standard-library checkers in q2_global/. The proofs supply the universal quantifiers.

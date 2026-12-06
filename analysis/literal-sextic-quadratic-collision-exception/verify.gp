@@ -1,0 +1,36 @@
+U=Polrev([501228532251972,7584175557,22030,73357241204652567645542560]);
+V=Polrev([1005558538971546,1956284379,2214,-258332181548692548]);
+W=Polrev([6212112102,316809549,79153767]);
+Z=Polrev([6849037377,354927825,161030268]);
+t=5^10; g=(x+t)^27-(x+t)^20+3^540-3^113+7986363;
+J=U^2+V^2+x*(W^2+Z^2); h=-x*g*J;
+ck(b)=if(!b,error("check failed"));
+root(F,p,k,a)={for(j=1,k-1,a-=p^j*lift(Mod(subst(F,x,a)/p^j,p)/Mod(subst(F',x,a),p)));a%p^k};
+vzero(p,i)={my(q=root(x^2+1,p,3,i%p),r=root(J,p,3,0));[valuation(subst(U-q*V,x,r),p),valuation(subst(W+q*Z,x,r),p),valuation(r,p)]};
+ck(polcoef(J,0)==4*3^16*5^2*7^16*13*17*39929 && isprime(39929));
+ck(vzero(5,2)==[2,0,2] && vzero(5,-2)==[0,0,2]);
+ck(vzero(13,5)==[1,0,1] && vzero(13,-5)==[0,0,1]);
+ck(vzero(17,4)==[1,0,1] && vzero(17,-4)==[0,0,1]);
+ck(vzero(39929,-14772)==[1,0,1] && vzero(39929,14772)==[0,0,1]);
+
+p=39929; i=root(x^2+1,p,8,-14772%p); r=root(J,p,8,0);
+rho=(r%p^2)/p; sig0=root(g,p,2,0)/p;
+A=U+i*V; Ab=U-i*V; B=W+i*Z; Bb=W-i*Z;
+a=29144; b=38755; F=A+(a+b*x)*B; E=x*Bb-(a+b*x)*Ab;
+ck((F-1605*x^2*(x+217))*Mod(1,p)==0);
+ck(subst(E,x,-36287)%p==0 && subst(E',x,-36287)%p!=0);
+ck([rho,sig0,polcoef(F,2)%p,polcoef(E,1)%p]==[4386,889,28853,16507]);
+T=-Mod((subst(Ab,x,r)/p)*polcoef(F,2),p)/Mod(subst(B,x,r)*polcoef(E,1),p);
+v=[lift(T*rho),lift(T*(rho-sig0))];
+ck(v==[14521,38279] && apply(z->kronecker(z,p),v)==[1,1]);
+ck(kronecker(subst(h,x,-217)%p,p)==-1 && kronecker(subst(h,x,-36287)%p,p)==-1);
+
+z1=r+p^2; z2=p^2;
+s1=-subst(A,x,z1)/subst(B,x,z1); s2=-subst(A,x,z2)/subst(B,x,z2);
+dd=(s1-s2)/(z1-z2); cc=s2-dd*z2;
+ck(lift(Mod(cc,p))==a && lift(Mod(dd,p))==b);
+zz=root(x*Bb-(cc+dd*x)*Ab,p,6,0);
+unit(z,e)={my(v=subst(h,x,z));ck(valuation(v,p)==e);lift(Mod(v/p^e,p))};
+v=[unit(z1,4),unit(z2,4),unit(zz,6)];
+ck(v==[19246,24429,8095] && apply(z->kronecker(z,p),v)==[1,1,1]);
+print("PASS quadratic collision and zero-disc support");
