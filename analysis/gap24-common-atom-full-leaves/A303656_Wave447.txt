@@ -1,0 +1,114 @@
+A303656 independent theorem index, Wave 447
+#3207 immutable head 1586f7dfb41196b581e4e01e146b372283b71cc9
+Status: scoped common-atom coefficient and no-hit reduction verified.
+
+Pinned antecedents
+#3092 d7d3615b041e8bff950fdd47752bbbe0b0cf4fcd (true optional Brun marks)
+#3150 55b1e9a1e56841a721e6e982fd326a1be29ae2c6 (exact quotient mask)
+#3155 fd6392849e4a26083553d5c20b7aa9f998251345 (older literal bands)
+#3162 e56875afd10256632917a6b94893004bc860b581 (sharp prefixes)
+#3185 46ee6f4161ad17d4ebb81f1e32b134a1c5d2c2fa (separated tiles)
+#3193 14d0b3c86e00437d21df2a2c5068cf2714e025ce (exact rejected leaves)
+#3198 be49e52d4bb39c3f2a4d9dc72db12eef88c90836 (selected coherent packet)
+
+Shared atom and signed coefficient
+At an actual atom m the positive projected prefix hits one actual mark
+per row. Other true marks remain at distance at least a fixed multiple
+of Q in the reduced integer coordinate. The relative motion of that
+edge during J, including the time shifts 0,H, is o(1) native bottom
+steps. The common mark at time i hits at Z=m-iH. For starts
+(m-H-1/3, m-H, m-1/3, m) the actual contribution is (0,1,1,0).
+The original factor is the included upper disk minus the included
+lower disk. The lower equality is therefore excluded from the final
+physical window. The conjugated right factor is essential.
+
+For a terminal side length l, the actual common-mark geometric sum has
+envelope w min(l,H/(1+|Z+iH-m|)). Near the hit its phase is exactly
+linear to first order with physical frequency
+h/(2 E q sqrt(A(m-a0))). Passing from the frequency lattice to its
+integral cancels the frequency mesh in the amplitude w/(2*pi*i*h).
+No extra factor E, q, or four arises for the single physical lift.
+The other lifts contribute O(w/K) per leaf. The neutral subsequence
+h multiple of q contributes O(1/q) times the near envelope plus
+O(w/(qK)), because the common q-digit phase drops out. The h multiples
+of Q/d are absent for bounded d, since qK=o(sqrt X). The older #3155
+caps give O(X^(1/12)) total literal deleted labels from the union of its
+intervals, using the length cap plus their number. This costs
+O(w X^(-1/4)/q) per leaf.
+
+The common-hit tail beyond R H/l has squared L2 cost O(w^2 H l/R)
+on J. The limiting integral has the same tail to infinity.
+For R=X^(1/200), the local comparison costs relative supremum
+O(H R^2/(X l^2)+X^(-1/6)) from the floor, quadratic phase and
+denominator, and O((1+R)/(qK l)) from lattice replacement. Multiplication
+by sqrt(R) still gives a vanishing relative L2 error. The other marks
+and old holes pay sqrt(Delta/(H l))=O(X^(13/96)). The near tail,
+centered means and real-line extension therefore cost
+o(w w' H l/Delta) per leaf, also on clipped intervals. For the means,
+H log^2(X)/(l Delta) tends to zero. This proof keeps the original
+sharp endpoint atoms in the exact factors throughout.
+
+For a fixed time pair Plancherel gives the intersection integral
+e((i'-i)H omega)/omega^2 with prefactor w w'/(4 pi^2 Delta).
+The physical equality line differs from that time pair's central
+reference by O(H/X)=o(l); every square containing a line point remains
+rejected at each ancestor. There are O(1/l) rejected leaves, and each
+time pair covers the same physical overlap once up to measure-zero
+endpoints. The four signs then sum to
+2 - e(H omega) - e(-H omega) = |e(H omega)-1|^2.
+This proves the stated positive coefficient when the overlap contains
+the given nontrivial interval. Its native order is w w' H/Delta.
+The selected stationary pair alone is smaller by order qq' X^(1/2).
+The stationary comparison uses the genuine h=E h-flat aligned marks,
+unchanged weights, an O(X^(-11/12)) derivative match and curvature
+of order 1/(HX). Removing that pair preserves the common-atom
+main term. This does not compute the general cluster sum.
+
+No-hit scope and sharp adverse
+Only use no-hit on the bounded-gcd pair whose real disk targets stay
+a fixed positive fraction of one bottom step away from every base
+phase mark throughout J+[0,H]. For theta=(zeta-M)/(qQ), this gives
+distance(q theta,integers) bounded below and distance(theta,integers) bounded below
+by a constant/q, including the exact integer prefix. Two discrete
+Abel steps in h yield main boundary waveforms of sizes O(w/K) and
+O(w/(qK)) for the full and neutral strides, respectively, with errors
+O(w/K^2) and O(w/(qK^2)). With P intervals per side, both same-start
+and independent-start products differ by O(P^2 w w'/(K^3 l)) after
+all leaves. Their ratio to the selected stationary scale is
+O(P^2 qq' X^(-11/48)), which goes to zero at the older interval cap.
+Subtracting the selected pair now gives C_complement=-S+B+o(|S|).
+The exact centered boundary covariance B has the actual frequency
+interval endpoints, floors, marks, and both signs. Its bound at the
+selected scale is unresolved. No high-harmonic or omitted physical-edge
+bound is supplied outside the stated corridor. There is no conclusion
+on the full critical covariance or the pointwise Boolean lower bound.
+
+The independent native controls use anchors 29 and 41, C=1 and the
+original phases 73 and 181. They construct each row pair by Gaussian
+divisibility and exact quadratic inversion, recompute the marked
+Brun weights from physical root counts, and verify the half-open
+atomic counts, four time leaves and both literal deletions. The
+quotient deletion is empty by the original bounded-gcd mask. The
+old-band and neutral deletions are active. The exact bridge for
+the two atom times gives H/Delta times (1-H/Delta), with both signs.
+At the actual common hit q theta is an integer. A third of a unit
+before it the distance is exactly 1/Q. This is a native adverse to
+extending the no-hit lower bound. The separate no-hit controls
+bracket target shifts 50,25 inside quarter-step intervals and verify
+that the center shifts are absent from each original base phase.
+
+For the explicit overlap [2/5,1/2] in H*omega units the fixtures
+use C=1. The scaled analytic formula allows other fixed C.
+The #3207 embedded checker uses acceptance margin 32 while the
+#3193 embedded checker uses 8. Both choices give the same four
+leaves on the independent native controls, and the diagonal proof
+applies for either fixed margin.
+
+Source authentication and replay
+All three Git blobs and both SHA-256 manifest entries match the
+immutable head. The independent native verifier executes no producer
+code. The pinned producer code was run separately and matched the
+published transcript byte for byte.
+Proof SHA-256 23e92e175f093b489fc2cb5e80cb3d0824482f28173c1af930f8ee4e42c673b8
+Transcript SHA-256 ea4f4e09088cd27769dbf6817929c306e8ea6697ae4423aa49cb7a35cca0c5ed
+Independent command: python3 -I -B A303656_Wave447.py
