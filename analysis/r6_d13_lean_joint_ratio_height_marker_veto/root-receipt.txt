@@ -1,0 +1,33 @@
+PASS: reconstructed byte-exact original ratio-prune archive dd0dbb08f62349412e21ddc2d5ac8c4b0f696ba8581bbc01344939d769d7ca2e
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf  /tmp/a303656-lean4-4.28.0/lean-4.28.0-linux/bin/lean
+'D13Ratio.square_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Ratio.square_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Ratio.signed_output' depends on axioms: [propext, Quot.sound]
+'D13Ratio.reject_rows73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Ratio.reject_nonunit53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Ratio.lift_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Ratio.lift_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13RatioStock.literal' does not depend on any axioms
+'D13RatioStock.reject_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13RatioStock.marked_local' depends on axioms: [propext]
+'D13RatioStock.inert_local' depends on axioms: [propext]
+'D13RatioStock.heads' depends on axioms: [propext, Quot.sound]
+'D13RatioStock.nonunit_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13RatioStock.signed_controls' depends on axioms: [propext]
+PASS: 73 keeps 276 exact shell residue pairs and rejects all after the square-product check
+PASS: one CRT triple meets phase, heads, all shells, and all other square-product masks
+PASS: 53 nonunit opposition; exact local lift vs brute grids; signed unit/nonunit Gaussian controls
+PASS: literal tag 3368738971 retains both signed outputs and its exact five-row signature
+PASS: rejected restored unit square residue at 73 mutation
+PASS: rejected ignored odd nonunit square-product valuation mutation
+PASS: rejected reversed Gaussian gap mutation
+'D13JointKernel.exponentCRT' depends on axioms: [propext, Quot.sound]
+'D13JointKernel.material_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 73 keeps 276 exact shell residue pairs and rejects all after the square-product check
+PASS: one CRT triple meets phase, heads, all shells, and all other square-product masks
+PASS: 53 nonunit opposition; exact local lift vs brute grids; signed unit/nonunit Gaussian controls
+PASS: literal tag 3368738971 retains both signed outputs and its exact five-row signature
+height-admissible j 0 exact counts ((276, 0), (21988, 10994))
+height-admissible j 1 exact counts ((276, 138), (21988, 0))
+robust periods [1, 2, 3] [0, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 16, 17, 19, 20] joint [2, 3, 7, 8, 9, 13, 14, 19, 20, 25, 26, 27, 31, 33, 38, 39, 44, 49, 50, 51, 55, 56, 57, 61, 63]
