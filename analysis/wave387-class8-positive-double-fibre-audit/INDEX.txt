@@ -1,0 +1,128 @@
+A303656 independent theorem index | Wave 387
+Two-capacity positive collision fibres, class 8 mod 60
+
+Verified scope
+For every real X >= 2^4096, each of the two original integer cuts
+has support strictly above 86.89629375% among its class-8 integers.
+On each cut the actual finite weighted Cauchy-Schwarz quotient
+strictly exceeds the corresponding unweighted quotient. This is
+the #2981 certificate. Its support claim is class-specific.
+No pointwise mod-216 conclusion or new global bound follows.
+
+Immutable source and replay
+#2981 b382c96b921f955832888b1ab9630adcca05c14e
+analysis/class8-positive-double-fibre-4096
+All seven exact public files matched their Git blob IDs. The
+manifest SHA-256 is
+c0d6387b05931326d23be1f2dc7dead1ed4edca3eaaa18291c321c17d426a45d.
+The cold public verifier ran offline against the complete pinned
+dependency chain and matched ROOT_REPLAY.txt byte for byte.
+The immediate signed predecessor #2976 is
+4fa2e2498a6950b401cd64a0b82f40b8e56b983c with manifest SHA-256
+cfa6a027e02530ca808e95db0104928b2ebef79c6f3c9e36c3245acb607febc7.
+It is assembled in the prescribed a303656-joint-signed-rows
+directory. #2972 at 2bf5d805c45d6b1613f7f7298ffa2747bcea1299
+supplies the earlier-block schedule and the 8192 bridge.
+The underlying #2967/#2962/#2955 and #2952/#2847/#2863
+manifest chain passed again. I independently built the cover
+profiles and ledger without importing #2981's implementation.
+
+Same physical matrix, two capacities
+Fix the original positive base-5 exponents d,e and a residue
+z modulo the compulsory factor f|r. Retain eligible labels with
+c,c'>0 in the two rows. For a fixed source, the target equation
+is 3^c' = 3^c+5^d-5^e modulo r. In the 3-primary component
+a nonstable solution has a unique valuation and excludes the
+stable part. Otherwise all stable hits lie in one residue class
+modulo the exact eventual period ell. There are at most C/ell+1
+hits. Exchanging the ends gives the same bound on source hits.
+
+For each pair of tags I built H_xy from unequal original
+collisions in this common fibre by summing their physical
+availabilities. H is nonnegative. Both its row and column
+sums satisfy the two stated capacity inequalities on this
+same H. If u_x+v_y >= K_xy for the positive kernel, summing
+this inequality against H gives the directed bound from
+both marginal capacities. It needs no sign cancellation.
+For the one-sided ablation I kept the same residue fibres
+with zero source potentials and target column maxima.
+
+I enumerated both sides of each threshold vertex cover, checking
+the exact limiting cycle multiplicities including zeros. Each
+height increment covers every edge reaching its level. This
+proves feasibility for the summed potentials. No claim of a
+globally optimal transport dual is needed. I recomputed all
+eight joint and eight one-direction profiles by summing the
+combined function over the actual cycle records. The renaming
+of the dummy base-3 index is after the two separate sums.
+It does not identify any pair of labels or decouple mark and
+residue. The positive full rectangle enlargement keeps the
+eligible-label N^2 divisor. N>=CD follows from all labels with
+c<C,d<D, which have shift <=U/3+U/5. Positive heads cost finite
+variation even when they have zero cycle count. The variation
+bound per axis is (h-1+p/4)/n. The affine order dominance
+inequality passes at B=4096 and B=8191 for every type and
+both covers. This pays the 1/ell part from the old order
+ledger. Only the positive direct harmonic term changes.
+
+Marks, labels and exact cuts
+The integer interval availability numerator is
+max(0,U-max(L+1,z)+1), and its denominator is W=U-L.
+The class denominator is J=floor((U-8)/60)-floor((L-8)/60).
+At X=723/4 the (W,J,N) triples are (180,3,19) and (181,3,23).
+Both physical top singletons count. The shift-28 labels
+(1,2) and (3,0) retain their distinct score tags 28 and 52.
+The (0,1) label has actual mark 6 and tag 86. In the head
+kernel against 8, the unweighted local kernel is 18/720
+using mark 6 and zero if 86 is substituted. The head
+allowance and equal-shift repeats remain separate from the
+good-good cover. Good positive labels have their tag equal
+to their actual mark modulo 120.
+
+I checked every directed row and column sum of the actual H
+at native moduli 7,9,13,16,25,81,400,6643 on both cuts.
+The equal-tag shifts 28,268,628 show why the compulsory
+residue cannot be erased. The first two collide mod 16
+and the last misses. At X=628+3/4 the active pair has
+availability fractions 361/628 and 629/629. The true
+r=6643 pair 28,3^13+25 gives 1/1594348 and 1594349/1594349.
+The asymmetric 2x2 control charges 7 jointly versus 14
+using the columns alone, and 14 jointly when the source
+row capacity doubles.
+
+Recomputed arithmetic
+At B=4096, one direction costs
+[0.000024421462801299,0.000024421462801300] in the harmonic
+charge and leaves negative room at the 86.8% target,
+[-0.000000594819298248,-0.000000594819298247].
+Both capacities lower that charge to
+[0.000021324002394393,0.000021324002394394] and give room
+[0.000002502641108658,0.000002502641108659].
+This room is for direct support. The separate signed
+comparison was recomputed from the pinned #2976 coefficients
+and unchanged mixed and unweighted charges.
+
+B        Direct support fraction             Actual comparator margin
+4096     .868962937513485471 ..472            .000001818668111425 ..426
+6144     .878912678886683848 ..849            .000032475679319144 ..145
+8191     .883689272236784078 ..079            .000040013897597548 ..549
+8192     .876376507750444155 ..156            .000001090162466299 ..300
+
+Within the block the fixed-cutoff direct upper costs decrease,
+including the per-type minimum, and the inherited positive
+first lower bound increases. The signed comparison uses the
+independent predecessor proof. At X=2^8191 the first cut has
+B=8191 and the second uses B=8192. I checked the label counts,
+integer widths and class counts immediately below, at and above
+the relevant thresholds. The bridge uses the separate proven
+later bound, so the downward change in the displayed envelope
+is harmless. The stronger floors at 2^6144, 2^8192 and later
+scales retain their previously certified scopes. Historical
+#367/#356/#693/#765-774 and the global onset frontier are unchanged.
+
+SHA-256 evidence
+source-pins.txt 823fa252d3623ead7647294efceb87e41e79204421b4fc221b8c1bc7b1f840e9
+cold-replay.log 5d6148638b19ec5dcd53775f0e28b2c4aa2470eedc152efd5cd43c745ccaafa1
+independent.py 55b69b84abb88637dff31b4799893fcf1174ac42516e78045ecaa1f108ddbf68
+independent.log 98af851918cba7b8cebd4777e69477a425e63e215653bc083d0bb932679556a4
+Independent replay: python -IB -u wave387-input/independent.py
