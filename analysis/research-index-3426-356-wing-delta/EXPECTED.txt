@@ -1,0 +1,5 @@
+PASS 68 exact physical periods in P0,Q0; added 223=(111,37); joint 5/29 periodic
+PASS split row 89 rejects an odd-only period; literal values 2 -> 3862
+PASS q=163 depth 2: retained 54443, released 478243, above-cutoff qualified 6854803
+PASS correct digit 2 avoids four named targets; lower-step mutation hits 54443 at 19185
+phase (0,0), CRT target representative: 15195687787525180943
