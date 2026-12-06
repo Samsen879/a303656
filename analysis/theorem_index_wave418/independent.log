@@ -1,0 +1,31 @@
+Original keys 74, #3021 open 54, pinned sparse carry open 50; carry retires [(633313, 17), (1260097, 1), (1260097, 17), (1268081, 17)]
+Ledger 3035 50 -> 49 [(166753, 17)]
+Ledger 3038 49 -> 47 [(951473, 1), (951473, 17)]
+Ledger 3041 47 -> 45 [(1155169, 1), (74593, 17)]
+Ledger 3044 45 -> 43 [(693617, 1), (279089, 17)]
+Ledger 3048 43 -> 41 [(633313, 1), (148417, 1)]
+Ledger 3052 41 -> 39 [(148417, 17), (111361, 17)]
+Ledger 3056 39 -> 38 [(693617, 17)]
+Ledger 3059 38 -> 36 [(222241, 1), (443713, 17)] tests 13545
+Ledger 3061 36 -> 34 [(318257, 17), (149873, 17)] tests 17718
+Ledger 3063 34 -> 32 [(18721, 17), (16417, 17)] tests 20826
+Ledger 3068 32 -> 30 [(166753, 1), (9809, 1)] tests 12588
+Ledger 3073 30 -> 28 [(443713, 1), (110993, 1)] tests 19085
+Ledger 3078 28 -> 26 [(40801, 1), (74593, 1)] tests 26546
+Ledger 3079 26 -> 24 [(55969, 1), (55969, 17)] tests 11303
+Ledger 3085 24 -> 22 [(111361, 1), (28033, 1)] tests 21141
+Ledger 3091 22 -> 20 [(28033, 17), (110993, 17)] tests 25848
+Ledger 3094 20 -> 18 [(18721, 1), (55777, 1)] tests 11979
+Final keys in engine order [(16417, 1), (13073, 1), (9809, 17), (1649, 1), (1649, 17), (3281, 1), (13073, 17), (3281, 17), (769, 17), (289, 17), (289, 1), (769, 1), (97, 1), (97, 17), (193, 1), (17, 1), (17, 17), (1, 1)] SHA256 1615804268fbfb7023a61ad151f9f5ba2ed2b485645010d4f07f27e7481b9fd3
+All six current Git blob pins and both per-key projection digests agree
+Inherited stock progression endpoints and complete partitions PASS
+Mod 71 allowed e [3, 4, 6, 8, 10, 15, 16, 21, 25, 28, 29, 31, 40, 42, 43, 46, 50, 55, 56, 61, 63, 65, 67, 68]
+Independent geometry [18721, 1] live/inherited 17 4 inherited addresses 52368640214
+Native gate (18721, 1) E mod 71 32 depth mod 17 0 before/after 16735 5660 cover [31] unit group hash 8047b8c9368e1752b5d992585490129c6e3095b2a0b87cb3619882f0f1579fa1
+Actual untranslated controls {'reject_wrongly': (1, 13676746, 22, 65), 'admit_wrongly': (1, 109153005, 56, 17)}
+Independent geometry [55777, 1] live/inherited 56 56 inherited addresses 246078247084
+Genuine r=7 live edges: block 29 misses 32/33; block 32 misses 29/33; omitting this band loses 4394254413 addresses
+Native gate (55777, 1) E mod 71 28 depth mod 17 2 before/after 18519 6319 cover [33] unit group hash 5afbdb396a5bfd4448f31790b3f16c42ab573e39ba964b2674ef98a5f0dd0bd2
+Actual untranslated controls {'reject_wrongly': (7, 33597716, 70, 43), 'admit_wrongly': (7, 63693415, 67, 30)}
+Native nonsense gate control: actual e passes old filters; radicands (70,15); N mod e nonzero.
+Independent #3094 native census and all 11979 stock tests PASS
