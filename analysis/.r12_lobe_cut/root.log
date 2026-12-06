@@ -1,0 +1,7 @@
+family 2 profiles 6 of 9 cap 64 uncorrected cross 94
+family 12 profiles 36 of 531441 cap 154 uncorrected cross 184
+native cut (23, 43, 199, 179, 53) cap 29 ordinary only 23 certificate (((0,), (1,), (2,)), (3, 3, 1), 23, {1: 23}, {('A', 2): 29}, 3)
+native auto (463, 5531, 23, 67, 571) cap 130 certificate (((0,), (1,), (2,)), (2, 3, 1), 110, {0: 89, 1: 130}, {}, 5)
+seeded partitions 4500 fixed-label solves 3472
+panel PASS 55511151231259980715146697567373467712 {23: 2, 43: 2, 199: 1, 179: 1, 53: 1} survivors 19
+panel PASS 55511151231259980715153155506001589462 {463: 1, 5531: 1, 23: 2, 67: 2, 571: 1} survivors 17
