@@ -1,0 +1,6 @@
+Graph: 22 nodes, 39 typed edges, 56 source pins
+Three coefficientwise polynomial identities checked for both signs
+Native 2P control: eps=1, L=158778401/17833729, c=-7339741271837342785117/22154632640778241693404; both separate lift gates fail
+Native 2P control: eps=-1, L=540427327559988734140001/12851670225038321217025, c=2445815086855837687919070326164772005/75406786034638811143918953536286819804; both separate lift gates fail
+Common quotient data: r=89057759/1566756, z=-4401/356; torsion translation preserves c and swaps trace signs
+Exceptional c=-4401/178 passes the descended norm but is an odd unramified 89-pole

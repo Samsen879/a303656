@@ -1,0 +1,4 @@
+Reviewed graph: 25 nodes, 49 typed edges, 60 immutable source pins.
+E'(F_47): 40 points. Independent positive-m 15P' reduces to (0,0).
+Exceptional point: m+1 = 235 mod 47^2, v_47(g)=4, g/(m+1)^4 = 22 mod 47.
+Actual original x is square. Wrong original ordinate gives g = 46 mod 47 instead of 0.
