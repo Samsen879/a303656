@@ -1,0 +1,124 @@
+{
+  "title": "A303656 Wave 478",
+  "pr": 3366,
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "head": "19dad4590770741f1e084c2637477cedd0a15218",
+  "outcome": "verified scoped transfers with pinned inherited estimates",
+  "dependencies": {
+    "3106": "real affine twist, both endpoint atoms, shared companion inverse and Fourier extraction",
+    "3113": "literal short survivor counts and edge budget",
+    "3138": "nonshared-prime rational-branch and collision completion",
+    "3352": "pointwise true-anchor t-moment and original positive grouping",
+    "3355": "phase/CRT geometry, inherited full Brun weight and previous positive-proportion guarantee"
+  },
+  "endpoints": {
+    "direct_first_norm": "U<m<=V-24",
+    "direct_integer_slots": "floor(V-24)-floor(U)",
+    "H_time_atom": "[m-H,m)",
+    "H_start_measure": "V-U"
+  },
+  "phases": {
+    "values": [
+      73,
+      181
+    ],
+    "modulus": 216,
+    "mode": "separate"
+  },
+  "bounds": {
+    "direct_width": {
+      "X_power": "5/6+b",
+      "L_power": "28/3",
+      "quantifier": "uniform_at_longer_width"
+    },
+    "start_interval": {
+      "X_power": "5/6+b",
+      "L_power": "46/3",
+      "physical_width": "C X^(2/3)",
+      "quantifier": "positive_proportion_in_every_eligible_interval",
+      "middle_band_lower": "mu_J^2/16"
+    }
+  },
+  "open": [
+    "every original H-width start",
+    "simultaneous same-start favorable guarantee for both phases",
+    "Boolean order H/log v",
+    "numerical onset"
+  ],
+  "previous_independent_audit": "Wave 476 SHA256SUMS sha256 f26131c2d657340d6ec1754b7978bde203b6bf02f69a485436c22df90a81d067",
+  "pinned_producer_replay": "EXACT stdout bytes",
+  "source_files": [
+    {
+      "name": "PROOF.md",
+      "blob": "8289b05fbd1ca5a3f629f7bd6eab7067996876b5",
+      "commit": "19dad4590770741f1e084c2637477cedd0a15218",
+      "path": "analysis/a303656-gap24-log-scale-transfer-audit/PROOF.md",
+      "size": 13792,
+      "sha256": "c3004f8dbccd1a1d42cb25f0f8fb1e2f414e370863a29d5634a6fea5f8bf90ca"
+    },
+    {
+      "name": "verify.py",
+      "blob": "8dbe2e8f87d64e61a752937254b8e77c1cd72292",
+      "commit": "19dad4590770741f1e084c2637477cedd0a15218",
+      "path": "analysis/a303656-gap24-log-scale-transfer-audit/verify.py",
+      "size": 11142,
+      "sha256": "0ac039a31eeba75141e099d5df3ce0fa4ef9fc815bbe1511c3cae55f4f78064d"
+    },
+    {
+      "name": "EXPECTED.txt",
+      "blob": "4a4c94c0c854fd2bfb7513c70abb59ec5c44c7ea",
+      "commit": "19dad4590770741f1e084c2637477cedd0a15218",
+      "path": "analysis/a303656-gap24-log-scale-transfer-audit/EXPECTED.txt",
+      "size": 361,
+      "sha256": "2c732073441301a6a5e7febcd8cf65336b8ce54ee2bc0f9a9214eb13cb42eb6c"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "blob": "df345b88c30e4561f3d5da3c99a3185f019641c9",
+      "commit": "19dad4590770741f1e084c2637477cedd0a15218",
+      "path": "analysis/a303656-gap24-log-scale-transfer-audit/SHA256SUMS.txt",
+      "size": 230,
+      "sha256": "284104e281f714c93986354fddfe594e99b99fa9b6b1c1e27e705bf08ac11047"
+    },
+    {
+      "name": "3352",
+      "blob": "2828737ed6f76d9e62a30637d58e26cc36eb5049",
+      "sha256": "754bad8ba64cc5eb8017e0816663b926606d5a92085e4bd1e310f74c748c1932",
+      "commit": "7d887a895b4cf0587303312ce7439e383d65a00d",
+      "path": "analysis/a303656-gap24-native-boolean-good-starts/PROOF.md",
+      "size": 13949
+    },
+    {
+      "name": "3355",
+      "blob": "c26bba0fc36a3c81968890f82cb7608888b8a3f6",
+      "sha256": "c3850227bfdeea0b3c687f6eb173b91de9ae0035303b87cff719efa15e7db0bc",
+      "commit": "b8267c91eb5973d27beb1aac70e60b908d6a74db",
+      "path": "analysis/a303656-gap24-shorter-good-start-gaps/PROOF.md",
+      "size": 13311
+    },
+    {
+      "name": "3138",
+      "blob": "339f524ecc2681ef053c7a2c1020df4583e14d52",
+      "sha256": "bd12853cbf2acac63fa43682afea123f5f4575c07c0fbb5f91a7dddd1c23d58a",
+      "commit": "bce5f7c549e553c146767cf6ebda51559988a974",
+      "path": "analysis/gap24_native_f3_joint_anchor_variance/PROOF.md",
+      "size": 16966
+    },
+    {
+      "name": "3106",
+      "blob": "20ef3e63d6805c66bd7959dac3bebce4dbb6d693",
+      "sha256": "c8390cc7a1efbbdf7723b443e578dcd272a0e9f74f4a5f5a0b61200f063a42bd",
+      "commit": "c153f64423634d488cee8471364a8e9346dd98a5",
+      "path": "analysis/gap24_graded_affine_start_mean/PROOF.md",
+      "size": 16855
+    },
+    {
+      "name": "3113",
+      "blob": "ffceebe0044b99d91e5754b66140bb91742c5229",
+      "sha256": "088b8733bbb88ae0a72a6e080fd94a1b422cfe1b1a03088d61971e981b9cfad2",
+      "commit": "3228d51382f0d1e7d4722868ac775edf40dff9b3",
+      "path": "analysis/gap24_local_centered_second_moment/PROOF.md",
+      "size": 11783
+    }
+  ]
+}
