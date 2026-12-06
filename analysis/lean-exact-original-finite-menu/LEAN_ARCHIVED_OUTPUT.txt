@@ -1,0 +1,6 @@
+'ArchivedMenuPruning.target_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArchivedMenuPruning.excluded_shift_values' does not depend on any axioms
+'ArchivedMenuPruning.mem_pruned_menu' depends on axioms: [propext, Quot.sound]
+'ArchivedMenuPruning.archived_prune_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArchivedMenuPruning.archived_pruned_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArchivedMenuPruning.keeps_both_shift28_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
