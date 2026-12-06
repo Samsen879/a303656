@@ -1,0 +1,1197 @@
+{
+  "wave": 469,
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "index_snapshot": {
+    "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+    "path": "analysis/research-index/audit.json"
+  },
+  "arrow_direction": "dependent -> source",
+  "activity": "Provenance readback and graph validation only; no historical arithmetic, candidate search, or producer entry point was executed.",
+  "edge_types": {
+    "frozen_input": "Exact data, target labels, scope or prior ledger inherited from a pinned source.",
+    "algebraic_premise": "Specific local formula, identity or parameter criterion used in the result.",
+    "analytic_premise": "Specific analytic normalization, asymptotic estimate, or transfer used in the result.",
+    "runtime_input": "Producer execution reads an exact byte-pinned input; the index verifier does not execute it.",
+    "method": "Method reuse or chart analogy without inheriting an integer witness.",
+    "comparison": "Comparable historical result or a contrasting chart; no proof dependence.",
+    "audit_evidence": "Earlier scoped verification receipt; this is neither a proof premise nor a runtime dependency.",
+    "historical_link": "Provenance-only relation.",
+    "finite_count_premise": "Specific finite CRT or counting formula inherited by the target argument."
+  },
+  "nodes": [
+    {
+      "id": "pr765",
+      "kind": "priority",
+      "pr": 765,
+      "lane": "marked_triples",
+      "commit": "969d79bab53340ed6aaf46f2904207ccda1ddc07",
+      "title": "Shared-diagonal marked triple",
+      "conclusion": "One original unscaled integer triple and a quartic family with all six marks. Literal q=1591. A displayed target obeys H<n<10^84*9^C<H^2.",
+      "audit_scope": "Wave 457 committed standalone verifier and independent modular, height and 96-digit root checks. Higher 5-adic precision follows from the unit derivative.",
+      "open_scope": "The fixed q=1591 chart cannot reach ordinary height. A balanced marked divisor and a real height witness remain open.",
+      "activity_this_wave": "source and provenance check only"
+    },
+    {
+      "id": "pr766",
+      "kind": "priority",
+      "pr": 766,
+      "lane": "pell",
+      "commit": "f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb",
+      "title": "Protected Pell-29 phase and eight norms",
+      "conclusion": "Eight literal integer offsets on the first protected phase. The range 0..44 of its uniform translated-torus result is separate.",
+      "audit_scope": "Wave 458 committed verifier, exact modular gates and finite translated-power-cover controls.",
+      "open_scope": "Isolated integers can have other offsets; no ninth norm or H91 tenth follows.",
+      "activity_this_wave": "source and provenance check only"
+    },
+    {
+      "id": "pr767",
+      "kind": "priority",
+      "pr": 767,
+      "lane": "boolean",
+      "commit": "923b5cc1d36d13f455233e2f0bdcf7439ab864d6",
+      "title": "Colored exact-valuation-one pair sieve",
+      "conclusion": "Smaller leading upper bound for the specified label-averaged second moment on 4 and 220 mod 432, with target fixed modulo 432*343. Gain at least (2/a_*)*234/527725 against the single-root architecture.",
+      "audit_scope": "Wave 459 committed verifier, actual fractional-endpoint counts and independent local/common-order arithmetic.",
+      "open_scope": "The complete-exact-union architecture, global exception density and #553 leading constant are distinct.",
+      "activity_this_wave": "source and provenance check only"
+    },
+    {
+      "id": "pr768",
+      "kind": "priority",
+      "pr": 768,
+      "lane": "marked_triples",
+      "commit": "6ba2498138db49cef716b33bf6accd800d060edc",
+      "title": "Two early marked norms at ordinary height",
+      "conclusion": "The two early labels have integer norms at a common H<n<2H. Same L positive and negative local 23-adic controls have residues 262 and 276 mod 529 for the normalized third remainder.",
+      "audit_scope": "Wave 457 committed and independent physical replay. Wave 468 checks the two actual slope and height bridges.",
+      "open_scope": "A unit at 23 is only a local pass; the global third norm for the positive control is open. The other control is excluded by odd 23-valuation.",
+      "activity_this_wave": "source and provenance check only"
+    },
+    {
+      "id": "pr769",
+      "kind": "priority",
+      "pr": 769,
+      "lane": "boolean",
+      "commit": "92c2a50c4eb015331ab439a556666e93cc0238c9",
+      "title": "Growing odd-valuation precision and CRT mean saturation",
+      "conclusion": "On #553's literal support and normalization the leading bound remains pi*Hcal/32. The CRT mean is saturated under the stated same-support pointwise majorization requirement.",
+      "audit_scope": "Wave 459 committed replay and independent depth-one/depth-two native endpoint checks.",
+      "open_scope": "Signed physical improvements outside that mean argument and any global exception-rate change remain separate.",
+      "activity_this_wave": "source and provenance check only"
+    },
+    {
+      "id": "pr770",
+      "kind": "priority",
+      "pr": 770,
+      "lane": "pell",
+      "commit": "bb5e809b506b05692852c142f88338d964804f4b",
+      "title": "First-phase +13 obstruction and second protected phase",
+      "conclusion": "Entire first phase has valuation one at 23,43,59 for +13. The replacement phase drops those three blockers while keeping eight positives and the stated gates.",
+      "audit_scope": "Wave 458 committed and independent two-phase and exact one-prime checks.",
+      "open_scope": "No ninth norm is supplied for phase two; stated 107/23 extra gates are hypotheses of the direct-parameter obstructions.",
+      "activity_this_wave": "source and provenance check only"
+    },
+    {
+      "id": "pr771",
+      "kind": "priority",
+      "pr": 771,
+      "lane": "native_lift",
+      "commit": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "title": "Three thin index-12 parents through 11^14",
+      "conclusion": "At j=0,1,6 the published census has 4*11^29 roots per parent (19035711566057898892973240458692 total), on the original 33 rows and gauge x[1]=2.",
+      "audit_scope": "Wave 456 independently rechecked one contributing j=0 terminal block and the four published raw witnesses. The full three-parent census is inherited.",
+      "open_scope": "The other eleven index-12 parents, higher precision, and integer Gram claims require separate arguments.",
+      "activity_this_wave": "source and provenance check only"
+    },
+    {
+      "id": "pr772",
+      "kind": "priority",
+      "pr": 772,
+      "lane": "pell",
+      "commit": "6eea0e8bcfcd3b7d58ae5cabb1b32c7721d5520d",
+      "title": "Rank-zero obstruction for two direct Pell enrichments",
+      "conclusion": "Two rank-zero curves forbid uniform +4 and +13 in the specified direct norm-one function-field construction with the given base offsets.",
+      "audit_scope": "Wave 458 committed replay and independent primitive-pair finite descents, torsion counts and an unprotected isolated positive control.",
+      "open_scope": "No exclusion of isolated protected integers, other norm charts or a tenth H91 offset.",
+      "activity_this_wave": "source and provenance check only"
+    },
+    {
+      "id": "pr773",
+      "kind": "priority",
+      "pr": 773,
+      "lane": "boolean",
+      "commit": "b80801c9f122165053593eb5f2f473e73171d472",
+      "title": "Opposite signed endpoints on adjacent window progressions",
+      "conclusion": "On a fixed {empty,7,11} support at exact valuation one, one original progression has a negative signed residual and the adjacent one positive. Leading #553 coefficient is unchanged.",
+      "audit_scope": "Wave 459 committed and independent full physical sums on both control windows, plus the common-period limit.",
+      "open_scope": "No signed bound for arbitrary larger support, no improved leading coefficient or global exception bound.",
+      "activity_this_wave": "source and provenance check only"
+    },
+    {
+      "id": "pr774",
+      "kind": "priority",
+      "pr": 774,
+      "lane": "marked_triples",
+      "commit": "cc422d7177ff28206aba16b8946c4e8ad3fbbfa3",
+      "title": "Full marked primitive triple and factor-sum window",
+      "conclusion": "Distinct integer triple with p=45086 on the original labels, and an exact signed factor-sum condition at a height cap. The fixed native direction cannot attain n<=2H.",
+      "audit_scope": "Wave 457 committed and independent construction replay. Wave 468 preserves the six marks on a growing slope class and excludes the fixed factor for n<=2H on a band containing both #768 directions.",
+      "open_scope": "Other factorizations and a marked ordinary-height triple remain open.",
+      "activity_this_wave": "source and provenance check only"
+    },
+    {
+      "id": "pr184",
+      "kind": "upstream_source",
+      "commit": "16fede18a64cf24b70648555b2ab71d2f2929e51",
+      "title": "H91 gate lineage"
+    },
+    {
+      "id": "pr195",
+      "kind": "upstream_source",
+      "commit": "1bab811681ec2279aca78505611593deccd08411",
+      "title": "Six base offsets and the original 47 negative gates"
+    },
+    {
+      "id": "pr205",
+      "kind": "upstream_source",
+      "commit": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "title": "Original 33-row equations, labels, seed catalogue and frozen evaluator"
+    },
+    {
+      "id": "pr213",
+      "kind": "upstream_source",
+      "commit": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "title": "Pell-250 nine-offset comparison"
+    },
+    {
+      "id": "pr553",
+      "kind": "upstream_source",
+      "commit": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+      "title": "Actual Boolean pair support, normalization and shared-order tail"
+    },
+    {
+      "id": "pr736",
+      "kind": "upstream_source",
+      "commit": "635ab49b1fdce9f64a2020a4ecaa85c707af7906",
+      "title": "Original three labels and six native physical reads in the rational chart"
+    },
+    {
+      "id": "pr739",
+      "kind": "upstream_source",
+      "commit": "b4e43655ceb1c24aef96ca1e0f17896d27cf2865",
+      "title": "Separate original-scale rational integrality criterion"
+    },
+    {
+      "id": "pr749",
+      "kind": "upstream_source",
+      "commit": "b71615711242782f4b987dc31dbf36b6bd45b9be",
+      "title": "Twelfth-layer index-12/14 certificate and six-input runtime stack"
+    },
+    {
+      "id": "pr756",
+      "kind": "upstream_source",
+      "commit": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+      "title": "Index-12 thirteenth-layer census and thin-parent ledger"
+    },
+    {
+      "id": "pr763",
+      "kind": "upstream_source",
+      "commit": "231fb6aa5f07aaddc0c014d30c81f6292c3a3b4e",
+      "title": "Pell-150 seven offsets and translated-cover method"
+    },
+    {
+      "id": "pr764",
+      "kind": "upstream_source",
+      "commit": "a0c63d024ca5f313fc2083fb0fe23157650f097f",
+      "title": "Exact colored Gram denominator and one-fibre CRT bound"
+    },
+    {
+      "id": "kit771",
+      "kind": "runtime_kit",
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "title": "#771 Wave 53 portable byte pins"
+    },
+    {
+      "id": "wave455",
+      "kind": "audit_receipt",
+      "path": "A303656_Wave455_historical.txt",
+      "sha256": "1afd6a178c0c4c8ef0da24ef8c35121b662114ec951e2843b7e7817809cca6ab",
+      "title": "Prior Wave 455 bounded receipt"
+    },
+    {
+      "id": "wave456",
+      "kind": "audit_receipt",
+      "path": "A303656_Wave456_historical.txt",
+      "sha256": "0240cbeae76a1f653413174aae7d4d36a9673947e3efbf5c19d3b1a3437a87d5",
+      "title": "Prior Wave 456 bounded receipt"
+    },
+    {
+      "id": "wave457",
+      "kind": "audit_receipt",
+      "path": "A303656_Wave457_historical.txt",
+      "sha256": "33d4f467efbe5b8408d207c6ddde3ae543e05787c6e552c73587ddaea6a5910c",
+      "title": "Prior Wave 457 bounded receipt"
+    },
+    {
+      "id": "wave458",
+      "kind": "audit_receipt",
+      "path": "A303656_Wave458_historical.txt",
+      "sha256": "948a4e44a9dac3dacd572814874e7123feb741f79757b6d595d87581eb849caa",
+      "title": "Prior Wave 458 bounded receipt"
+    },
+    {
+      "id": "wave459",
+      "kind": "audit_receipt",
+      "path": "A303656_Wave459_historical.txt",
+      "sha256": "d8d899ed153bfe8da8d78de31fa52b8e12dd8b135f3ae9bcab885699aede0206",
+      "title": "Prior Wave 459 bounded receipt"
+    },
+    {
+      "id": "wave468",
+      "kind": "audit_receipt",
+      "path": "A303656_Wave468.txt",
+      "sha256": "8b9623e13630f86834c27bc1381a4408a27a5e074a930466671468526ba7e346",
+      "title": "Prior Wave 468 bounded receipt"
+    }
+  ],
+  "edges": [
+    {
+      "from": "pr765",
+      "to": "pr736",
+      "type": "frozen_input",
+      "detail": "The actual powers-label exponents and six marked target reads are carried to the integer diagonal chart."
+    },
+    {
+      "from": "pr765",
+      "to": "pr739",
+      "type": "comparison",
+      "detail": "Different rational integrality criterion; no use of the old rational Gram map as an integer chart."
+    },
+    {
+      "from": "pr739",
+      "to": "pr736",
+      "type": "frozen_input",
+      "detail": "Same original powers-label differences and marked rational coordinates."
+    },
+    {
+      "from": "pr768",
+      "to": "pr736",
+      "type": "frozen_input",
+      "detail": "The early pair is constructed for the same original labels and six marks."
+    },
+    {
+      "from": "pr768",
+      "to": "pr765",
+      "type": "comparison",
+      "detail": "Audits the old diagonal height obstruction before using a primitive two-coordinate chart."
+    },
+    {
+      "from": "pr774",
+      "to": "pr736",
+      "type": "frozen_input",
+      "detail": "The signed factor-pair completion retains exactly the original labels and native marks."
+    },
+    {
+      "from": "pr774",
+      "to": "pr768",
+      "type": "method",
+      "detail": "Specializes L to Y+s to describe an alternate primitive-direction chart; neither near-H target is asserted to complete."
+    },
+    {
+      "from": "pr774",
+      "to": "pr765",
+      "type": "comparison",
+      "detail": "Distinct full triple; the previous exponent and ordinary-height status do not improve."
+    },
+    {
+      "from": "pr195",
+      "to": "pr184",
+      "type": "historical_link",
+      "detail": "Historical H91 gate provenance, with no new replay of the earlier gate."
+    },
+    {
+      "from": "pr766",
+      "to": "pr195",
+      "type": "algebraic_premise",
+      "detail": "Six base identities and the protected negative-gate panel."
+    },
+    {
+      "from": "pr766",
+      "to": "pr763",
+      "type": "method",
+      "detail": "Translated power-cover comparison in the uniform offset discussion."
+    },
+    {
+      "from": "pr766",
+      "to": "pr213",
+      "type": "comparison",
+      "detail": "Pell-250 nine-offset family, with a different parameter and integer progression."
+    },
+    {
+      "from": "pr770",
+      "to": "pr766",
+      "type": "frozen_input",
+      "detail": "First Pell-29 progression and its eight-positive protected gate data."
+    },
+    {
+      "from": "pr770",
+      "to": "pr766",
+      "type": "algebraic_premise",
+      "detail": "Direct parameter conditions specialized to the extra-offset tests."
+    },
+    {
+      "from": "pr772",
+      "to": "pr770",
+      "type": "algebraic_premise",
+      "detail": "Direct parameter criterion feeding the two rank-zero arguments."
+    },
+    {
+      "from": "pr772",
+      "to": "pr770",
+      "type": "frozen_input",
+      "detail": "Second protected phase for the isolated-integer gate controls only."
+    },
+    {
+      "from": "pr767",
+      "to": "pr764",
+      "type": "algebraic_premise",
+      "detail": "Finite colored Gram optimum and exact-valuation-one local denominator."
+    },
+    {
+      "from": "pr767",
+      "to": "pr764",
+      "type": "finite_count_premise",
+      "detail": "Physical CRT progression setup; #767 itself supplies label averaging and the tail transfer."
+    },
+    {
+      "from": "pr769",
+      "to": "pr553",
+      "type": "frozen_input",
+      "detail": "Same actual ordered label support and outer/active target census."
+    },
+    {
+      "from": "pr769",
+      "to": "pr553",
+      "type": "analytic_premise",
+      "detail": "Shared-period order-tail framework and the original leading coefficient."
+    },
+    {
+      "from": "pr773",
+      "to": "pr553",
+      "type": "frozen_input",
+      "detail": "Same physical pair family and normalization for the fixed support control."
+    },
+    {
+      "from": "pr773",
+      "to": "pr769",
+      "type": "comparison",
+      "detail": "Same CRT mean question, but this fixed signed panel does not require the growing-depth proof."
+    },
+    {
+      "from": "pr771",
+      "to": "pr756",
+      "type": "runtime_input",
+      "detail": "fourteenth.py reads and hash-checks thirteenth.py, then extends its thin chart."
+    },
+    {
+      "from": "pr771",
+      "to": "pr756",
+      "type": "frozen_input",
+      "detail": "The same three thin parents and prior depth-13 ledger."
+    },
+    {
+      "from": "pr771",
+      "to": "pr749",
+      "type": "runtime_input",
+      "detail": "verify_raw.py uses twelfth.py and its frozen kernels directly."
+    },
+    {
+      "from": "pr756",
+      "to": "pr749",
+      "type": "runtime_input",
+      "detail": "thirteenth.py reads and hash-checks the exact twelfth.py."
+    },
+    {
+      "from": "pr756",
+      "to": "pr749",
+      "type": "frozen_input",
+      "detail": "Native depth-12 parent records and chart."
+    },
+    {
+      "from": "pr749",
+      "to": "pr205",
+      "type": "frozen_input",
+      "detail": "Frozen seed/label definitions and the original equation evaluator."
+    },
+    {
+      "from": "pr749",
+      "to": "kit771",
+      "type": "runtime_input",
+      "detail": "Ordered manifest for six transitive kernels and base205 frozen input."
+    },
+    {
+      "from": "pr765",
+      "to": "wave455",
+      "type": "audit_evidence",
+      "detail": "Baseline pin and historical scoped disposition."
+    },
+    {
+      "from": "pr766",
+      "to": "wave455",
+      "type": "audit_evidence",
+      "detail": "Baseline pin and historical scoped disposition."
+    },
+    {
+      "from": "pr767",
+      "to": "wave455",
+      "type": "audit_evidence",
+      "detail": "Baseline pin and historical scoped disposition."
+    },
+    {
+      "from": "pr768",
+      "to": "wave455",
+      "type": "audit_evidence",
+      "detail": "Baseline pin and historical scoped disposition."
+    },
+    {
+      "from": "pr769",
+      "to": "wave455",
+      "type": "audit_evidence",
+      "detail": "Baseline pin and historical scoped disposition."
+    },
+    {
+      "from": "pr770",
+      "to": "wave455",
+      "type": "audit_evidence",
+      "detail": "Baseline pin and historical scoped disposition."
+    },
+    {
+      "from": "pr771",
+      "to": "wave455",
+      "type": "audit_evidence",
+      "detail": "Baseline pin and historical scoped disposition."
+    },
+    {
+      "from": "pr772",
+      "to": "wave455",
+      "type": "audit_evidence",
+      "detail": "Baseline pin and historical scoped disposition."
+    },
+    {
+      "from": "pr773",
+      "to": "wave455",
+      "type": "audit_evidence",
+      "detail": "Baseline pin and historical scoped disposition."
+    },
+    {
+      "from": "pr774",
+      "to": "wave455",
+      "type": "audit_evidence",
+      "detail": "Baseline pin and historical scoped disposition."
+    },
+    {
+      "from": "pr765",
+      "to": "wave457",
+      "type": "audit_evidence",
+      "detail": "Earlier bounded evidence only; no producer or native controls executed in Wave 469."
+    },
+    {
+      "from": "pr766",
+      "to": "wave458",
+      "type": "audit_evidence",
+      "detail": "Earlier bounded evidence only; no producer or native controls executed in Wave 469."
+    },
+    {
+      "from": "pr767",
+      "to": "wave459",
+      "type": "audit_evidence",
+      "detail": "Earlier bounded evidence only; no producer or native controls executed in Wave 469."
+    },
+    {
+      "from": "pr768",
+      "to": "wave457",
+      "type": "audit_evidence",
+      "detail": "Earlier bounded evidence only; no producer or native controls executed in Wave 469."
+    },
+    {
+      "from": "pr768",
+      "to": "wave468",
+      "type": "audit_evidence",
+      "detail": "Earlier bounded evidence only; no producer or native controls executed in Wave 469."
+    },
+    {
+      "from": "pr769",
+      "to": "wave459",
+      "type": "audit_evidence",
+      "detail": "Earlier bounded evidence only; no producer or native controls executed in Wave 469."
+    },
+    {
+      "from": "pr770",
+      "to": "wave458",
+      "type": "audit_evidence",
+      "detail": "Earlier bounded evidence only; no producer or native controls executed in Wave 469."
+    },
+    {
+      "from": "pr771",
+      "to": "wave456",
+      "type": "audit_evidence",
+      "detail": "Earlier bounded evidence only; no producer or native controls executed in Wave 469."
+    },
+    {
+      "from": "pr772",
+      "to": "wave458",
+      "type": "audit_evidence",
+      "detail": "Earlier bounded evidence only; no producer or native controls executed in Wave 469."
+    },
+    {
+      "from": "pr773",
+      "to": "wave459",
+      "type": "audit_evidence",
+      "detail": "Earlier bounded evidence only; no producer or native controls executed in Wave 469."
+    },
+    {
+      "from": "pr774",
+      "to": "wave457",
+      "type": "audit_evidence",
+      "detail": "Earlier bounded evidence only; no producer or native controls executed in Wave 469."
+    },
+    {
+      "from": "pr774",
+      "to": "wave468",
+      "type": "audit_evidence",
+      "detail": "Earlier bounded evidence only; no producer or native controls executed in Wave 469."
+    }
+  ],
+  "source_byte_pins": [
+    {
+      "node": "pr765",
+      "commit": "969d79bab53340ed6aaf46f2904207ccda1ddc07",
+      "path": "analysis/r12-marked-original-integer-triple-diagonal-construction/README.md",
+      "git_blob": "ee47037c32934ae4bc4ed728281255c7cd52de90",
+      "sha256": "4793f17b82c44b4ff7e915e89d0d623524e288e10ed932cc7921cbc6be3d228e",
+      "bytes": 6682,
+      "role": "proof"
+    },
+    {
+      "node": "pr765",
+      "commit": "969d79bab53340ed6aaf46f2904207ccda1ddc07",
+      "path": "analysis/r12-marked-original-integer-triple-diagonal-construction/verify.py",
+      "git_blob": "e438dfccbd5483dd22d48c7496803e0b8024f8cd",
+      "sha256": "3e70c189b28c19d29ef72b4c4b8e39e0327d989e418498c93bb2a65a1caecf81",
+      "bytes": 2043,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr766",
+      "commit": "f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb",
+      "path": "analysis/r12-pell29-eight-positive-genus-one-selection/README.md",
+      "git_blob": "be2caf643fc73184970aa34067ab54bc8f44c8fd",
+      "sha256": "bfbf2e9b3f8fbd3f33f0a84b7a25909ad5122f3fb139af61f851873251363c8a",
+      "bytes": 7555,
+      "role": "proof"
+    },
+    {
+      "node": "pr766",
+      "commit": "f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb",
+      "path": "analysis/r12-pell29-eight-positive-genus-one-selection/verify.py",
+      "git_blob": "f0aea002e0460d446db6eb44d3884ccb5da651dc",
+      "sha256": "b1bc4c662fbd013af1d0f3b0cdc37c4be8446cc5a22fed9b8036c9f05a083f93",
+      "bytes": 3197,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr767",
+      "commit": "923b5cc1d36d13f455233e2f0bdcf7439ab864d6",
+      "path": "analysis/r12-colored-boolean-actual-window-label-average/README.md",
+      "git_blob": "cea1f37748618b8482602227a89d9c5a8eb91199",
+      "sha256": "bfa0f7eea7458e185cdeb7e0a87f8dda5c31252e4ffb72a52d57577423528726",
+      "bytes": 8565,
+      "role": "proof"
+    },
+    {
+      "node": "pr767",
+      "commit": "923b5cc1d36d13f455233e2f0bdcf7439ab864d6",
+      "path": "analysis/r12-colored-boolean-actual-window-label-average/verify.py",
+      "git_blob": "9ce69c161ad91b83a6c849d3edc7fa81c6ed20a7",
+      "sha256": "b2de1b6122a32fc1f1640694bb867d33d44e6611fd6c405a8c961457f390bdaf",
+      "bytes": 1184,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr768",
+      "commit": "6ba2498138db49cef716b33bf6accd800d060edc",
+      "path": "analysis/r12-marked-two-early-norms-ordinary-height/README.md",
+      "git_blob": "f3587731b9bf20e3e7e32b17a82922f6547a8c06",
+      "sha256": "1105af06befee73c4a507ecd5c4156846f67470faaae70faa4cbcd0b4cceba81",
+      "bytes": 7554,
+      "role": "proof"
+    },
+    {
+      "node": "pr768",
+      "commit": "6ba2498138db49cef716b33bf6accd800d060edc",
+      "path": "analysis/r12-marked-two-early-norms-ordinary-height/verify.py",
+      "git_blob": "582235d95dc4b1e251e233f32eb79c178be97f9c",
+      "sha256": "cfb1925df13c3a4cfb731482946572762415c41c06a6ce6b15a43f9dd7b4e815",
+      "bytes": 2834,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr769",
+      "commit": "92c2a50c4eb015331ab439a556666e93cc0238c9",
+      "path": "analysis/r12-boolean-sieve-growing-precision-mean-saturation/README.md",
+      "git_blob": "0ab7cdcf60081d55b73048309ee34acd7a16a4de",
+      "sha256": "1655fe58e634573081f76edc19d9e0e137f910b509defddfc4ca646fe42d4642",
+      "bytes": 7756,
+      "role": "proof"
+    },
+    {
+      "node": "pr769",
+      "commit": "92c2a50c4eb015331ab439a556666e93cc0238c9",
+      "path": "analysis/r12-boolean-sieve-growing-precision-mean-saturation/verify.py",
+      "git_blob": "5ee8f71cf59108053165c341e6d2ba8157e8efab",
+      "sha256": "25d9be2524c9b1dd35ccb44cb90d932960f1c8486665384a3fe1ba8885668f15",
+      "bytes": 1598,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr770",
+      "commit": "bb5e809b506b05692852c142f88338d964804f4b",
+      "path": "analysis/r12-pell29-third-offset-obstructions-and-second-phase/README.md",
+      "git_blob": "55645966517def896de9c0a368ac107e1df13f06",
+      "sha256": "d950bbf7cb91048edaf145f63ba5cbe93e94afc83d6da0ff2e62bdf3d9e0dd0b",
+      "bytes": 8142,
+      "role": "proof"
+    },
+    {
+      "node": "pr770",
+      "commit": "bb5e809b506b05692852c142f88338d964804f4b",
+      "path": "analysis/r12-pell29-third-offset-obstructions-and-second-phase/verify.py",
+      "git_blob": "af474c7cdaf217e6c86f197e7178444bcd9a735e",
+      "sha256": "0dae986329a130195734281a6762ff5e42682421ededfbad107be1fa887e9e42",
+      "bytes": 3676,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr771",
+      "commit": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+      "git_blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5",
+      "sha256": "b6f56fd6d47ebb65c68df5d5f6cdbcce445fe466d4454b69101d4c5fc34922f7",
+      "bytes": 4275,
+      "role": "proof"
+    },
+    {
+      "node": "pr771",
+      "commit": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/fourteenth.py",
+      "git_blob": "6280e4daa91fff48fbbc2ad431ccbf89c4eeaa42",
+      "sha256": "37a7a6eb0d6f22ca90677c4a603331df4236eda91382b90b7d312406211cf697",
+      "bytes": 3157,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr771",
+      "commit": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/verify_raw.py",
+      "git_blob": "086c33d77cb6bc95e077998b03a58fc27d1d7076",
+      "sha256": "ab84a5e557335d986b0265c758ba222bbd8f388933fb5dced58e51bb00501511",
+      "bytes": 637,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr772",
+      "commit": "6eea0e8bcfcd3b7d58ae5cabb1b32c7721d5520d",
+      "path": "analysis/r12-pell-direct-fourth-positive-rank-zero-obstruction/README.md",
+      "git_blob": "6a99ef19608dac3ae7cbc2baf609df4056d23144",
+      "sha256": "11b0a7302f03820bd0c2ef028553dfddf86075ae10e971830a614d51260f34dd",
+      "bytes": 7961,
+      "role": "proof"
+    },
+    {
+      "node": "pr772",
+      "commit": "6eea0e8bcfcd3b7d58ae5cabb1b32c7721d5520d",
+      "path": "analysis/r12-pell-direct-fourth-positive-rank-zero-obstruction/verify.py",
+      "git_blob": "8269b61101de89ba15c68e24b7802c0c89d4bc27",
+      "sha256": "c95815753f27a0d320fc62befab1c3bb5a9a67a9472c0aa1980c7cd326e5b678",
+      "bytes": 3235,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr773",
+      "commit": "b80801c9f122165053593eb5f2f473e73171d472",
+      "path": "analysis/r12-native-sieve-signed-endpoint-refund/README.md",
+      "git_blob": "c08ffa438140ae0d73b2e56bc9beaebdf7c69b04",
+      "sha256": "10b6a1e5089a0da3c7da63d0331b2fb711c2b2280db39b5401941b820ce62214",
+      "bytes": 7167,
+      "role": "proof"
+    },
+    {
+      "node": "pr773",
+      "commit": "b80801c9f122165053593eb5f2f473e73171d472",
+      "path": "analysis/r12-native-sieve-signed-endpoint-refund/verify.py",
+      "git_blob": "c02370176ce34cdbe6b5c42146f4e31971c9fe8c",
+      "sha256": "068678206f8c609b82f91fbd0962769434a8dcd8dce4dbfea0f00bf9f4a74963",
+      "bytes": 2588,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr774",
+      "commit": "cc422d7177ff28206aba16b8946c4e8ad3fbbfa3",
+      "path": "analysis/r12-marked-primitive-triple-factor-window/README.md",
+      "git_blob": "46adbaa53c478362f280b486d876f8b87820ee2d",
+      "sha256": "dabdd34aa76db34138c3194787ef5f017d0c3b3870dd153ad81bd018877f240f",
+      "bytes": 5770,
+      "role": "proof"
+    },
+    {
+      "node": "pr774",
+      "commit": "cc422d7177ff28206aba16b8946c4e8ad3fbbfa3",
+      "path": "analysis/r12-marked-primitive-triple-factor-window/verify.py",
+      "git_blob": "1fc4ad2d21af0942257c087cbf2843205303f7a1",
+      "sha256": "097315dce7aadd6e5954eb317ef884248a55821a3a15779e63e438f7bea214ff",
+      "bytes": 1663,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr184",
+      "commit": "16fede18a64cf24b70648555b2ab71d2f2929e51",
+      "path": "analysis/r8_short_window_90_and_gate_91/README.md",
+      "git_blob": "888cd1a0f98b4ea98c76c7ac590c1c5847ea7914",
+      "sha256": "184987e6ec202e5e01ac0d890ebffe8bc798559895ddeabc3f6bd6a09036b097",
+      "bytes": 3445,
+      "role": "proof"
+    },
+    {
+      "node": "pr184",
+      "commit": "16fede18a64cf24b70648555b2ab71d2f2929e51",
+      "path": "analysis/r8_short_window_90_and_gate_91/h91_gate.py",
+      "git_blob": "25c9ce9e6d4cdce849d8c53bb830c02700021423",
+      "sha256": "ff055ebbddf79e7a7fa2b19b29f7c73d888f1fbf2ae2f184dbafb832b101dde0",
+      "bytes": 2169,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr184",
+      "commit": "16fede18a64cf24b70648555b2ab71d2f2929e51",
+      "path": "analysis/r8_short_window_90_and_gate_91/short_bound.py",
+      "git_blob": "5449f70b0706a5938b220c79df29ec8dffe6c0dc",
+      "sha256": "cc3636d58bf045619d2cc983af8dfc4e267c1329a3214057ef205b80c99d2a9b",
+      "bytes": 2054,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr195",
+      "commit": "1bab811681ec2279aca78505611593deccd08411",
+      "path": "analysis/r9_h91_six_positive_family/README.md",
+      "git_blob": "fb26f528f2da1ff231b5a6e967326fc559b25df2",
+      "sha256": "1916cf32338e1c2877a6b65d78b6522edaa60eabdf7201faec09eed3e1ead378",
+      "bytes": 1129,
+      "role": "proof"
+    },
+    {
+      "node": "pr195",
+      "commit": "1bab811681ec2279aca78505611593deccd08411",
+      "path": "analysis/r9_h91_six_positive_family/verify.js",
+      "git_blob": "d0fb643e48e0aa75a6908a72041d104f6175e50c",
+      "sha256": "a9f6ec841be0f7f4db928e4410dbbec78bea7e38a1dde172ceaf698ce70ea801",
+      "bytes": 2497,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr205",
+      "commit": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/README.md",
+      "git_blob": "66bd56f9f66655761a962ea81f842a64740add74",
+      "sha256": "40816c3cd037f20d5cd6eaf9307efde0a62fc5321c90af33904429d02f5553d2",
+      "bytes": 2647,
+      "role": "proof"
+    },
+    {
+      "node": "pr205",
+      "commit": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/ramified.py",
+      "git_blob": "02c01b7acf71a29916fcf21407b3e48e46b1e25f",
+      "sha256": "277f20025fb32d7680c535985fa05588c589bcbc7a845840b0ed08a2f75b0d40",
+      "bytes": 910,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr205",
+      "commit": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/replay.py",
+      "git_blob": "4c57415427658f58be4efb616a771a3ba3ca55af",
+      "sha256": "bb4e27f261272c3e986d8712aba45461ff90b5120e5bc5b8910dc1839c2d5d0a",
+      "bytes": 11812,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr213",
+      "commit": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/README.md",
+      "git_blob": "b81a73883b5e858e1da5987cd62f9fb2a3d1fc76",
+      "sha256": "1a6d4ee3c46590518655e77fb4c950549865d2b5d3cfed6a1c03b9d83e80473f",
+      "bytes": 2185,
+      "role": "proof"
+    },
+    {
+      "node": "pr213",
+      "commit": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/independent.py",
+      "git_blob": "1a218ae0ccf9b915da8679909f7bb9920ba418a9",
+      "sha256": "e49cf3c55a0c3cc88840d085b918bbc1afc6a7c4104334f65ee989954684a635",
+      "bytes": 2301,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr213",
+      "commit": "2d08e48a3a2934c05ec7d4d463ecd9a494d95916",
+      "path": "analysis/r10_pell_nine_h91/verify_nine.py",
+      "git_blob": "ebc920debce3986c5b5f9635d5840f115e99684c",
+      "sha256": "17cc0683829590fd8f9afe92e7ec4e6ba2f9ed12a6315cdd18be67e2da082e06",
+      "bytes": 3212,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr553",
+      "commit": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+      "path": "analysis/native-boolean-pair-sieve-pi-gap/README.md",
+      "git_blob": "079cabbcc4ced68809462225839fc6199dcd8245",
+      "sha256": "99fe635d6f30047544f3796146e48a12504033151485f22fc2ab2b3cfc918973",
+      "bytes": 9435,
+      "role": "proof"
+    },
+    {
+      "node": "pr553",
+      "commit": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+      "path": "analysis/native-boolean-pair-sieve-pi-gap/pair_sieve_gap.py",
+      "git_blob": "582e0bb41e6ad34edd4d1c3ea95691e0883c83fc",
+      "sha256": "3ca5d99e2b53eb41c72e939f39b07076cb7eff0ffb283b4d971abd9ab239a5b8",
+      "bytes": 2055,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr736",
+      "commit": "635ab49b1fdce9f64a2020a4ecaa85c707af7906",
+      "path": "analysis/native-effective-tangent-map-marked-rational-gram/README.md",
+      "git_blob": "c202f6dff7c2e1d32050f6e4da15a4c28fa76940",
+      "sha256": "7b6ded7a82a5c40f5ef548182466a95b7a31a57b842cb37559f61d7b6e44038a",
+      "bytes": 6516,
+      "role": "proof"
+    },
+    {
+      "node": "pr736",
+      "commit": "635ab49b1fdce9f64a2020a4ecaa85c707af7906",
+      "path": "analysis/native-effective-tangent-map-marked-rational-gram/replay.py",
+      "git_blob": "00b76cb86ecd54341e90e7e5352fa333635fa992",
+      "sha256": "8719aaa69e1455143959a5c05caa6b796924248ba6e2d5fafe46c2c6bdc316a2",
+      "bytes": 3876,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr739",
+      "commit": "b4e43655ceb1c24aef96ca1e0f17896d27cf2865",
+      "path": "analysis/native-gaussian-original-scale-integer-gate/README.md",
+      "git_blob": "16eeb134d97ba75a7811a5027bde50d98462e486",
+      "sha256": "5da8f45b78ced22362f6e3d9b370b84c05f715b0d5c83cdd66a8b0bc3b3f7bb9",
+      "bytes": 6763,
+      "role": "proof"
+    },
+    {
+      "node": "pr739",
+      "commit": "b4e43655ceb1c24aef96ca1e0f17896d27cf2865",
+      "path": "analysis/native-gaussian-original-scale-integer-gate/replay.py",
+      "git_blob": "20c67e252b477b634d0e06e9b72a3ee01547b1fc",
+      "sha256": "1d6c749b3697c376138a162c49e3919586ce3ffb78438f58cbab84413c28dea2",
+      "bytes": 2755,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr749",
+      "commit": "b71615711242782f4b987dc31dbf36b6bd45b9be",
+      "path": "analysis/r12-native-index12-14-twelfth-lifts/README.md",
+      "git_blob": "57c0f45035f369e88533d6b4295e4e237446e9b7",
+      "sha256": "8167ba48ebb1f430ef7dac76caaecfd5abc07ed21366713d81bae7ee3a71f0ef",
+      "bytes": 5318,
+      "role": "proof"
+    },
+    {
+      "node": "pr749",
+      "commit": "b71615711242782f4b987dc31dbf36b6bd45b9be",
+      "path": "analysis/r12-native-index12-14-twelfth-lifts/twelfth.py",
+      "git_blob": "7f8f5747cb270c6bcbd64f706010236744e6b2cb",
+      "sha256": "5ee8e55418fa38d984d7c1ef73be5107e68b373d0c58155b491e56366f661c56",
+      "bytes": 9393,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr756",
+      "commit": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+      "path": "analysis/r12-native-index12-thirteenth-lifts/README.md",
+      "git_blob": "9896c8b7b5ce5242bd3d095ec65581df27ccbd61",
+      "sha256": "29555f6842cbc2494dae780068f619064ae6d83a405b3514e89a3da4d330041b",
+      "bytes": 5653,
+      "role": "proof"
+    },
+    {
+      "node": "pr756",
+      "commit": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+      "path": "analysis/r12-native-index12-thirteenth-lifts/thirteenth.py",
+      "git_blob": "73f075b2d6a5a4140fd57f5d546f30cd480e8240",
+      "sha256": "f80d1282da8164e0d910abbdc9f848d76318236eef9ae2f8edab30407a6e8916",
+      "bytes": 6963,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr763",
+      "commit": "231fb6aa5f07aaddc0c014d30c81f6292c3a3b4e",
+      "path": "analysis/r12-pell150-distinct-seven-positive-family/README.md",
+      "git_blob": "92b01601c763950d8f82ac952aca3ad920321b1a",
+      "sha256": "05be14f591ab0c69cf539d42f9f8c8d8936dfabc5ac0e3061bc4577dfd8c4d86",
+      "bytes": 7964,
+      "role": "proof"
+    },
+    {
+      "node": "pr763",
+      "commit": "231fb6aa5f07aaddc0c014d30c81f6292c3a3b4e",
+      "path": "analysis/r12-pell150-distinct-seven-positive-family/replay.py",
+      "git_blob": "0f737b5610e1f01e23be876c2b30173865720c02",
+      "sha256": "e54ff6d078cbd2fecff765bbe90d2a7fe2e194324dd3f7d9ecf290ca88e72e84",
+      "bytes": 4069,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "pr764",
+      "commit": "a0c63d024ca5f313fc2083fb0fe23157650f097f",
+      "path": "analysis/r12-colored-boolean-sieve-exact-gram-denominator/README.md",
+      "git_blob": "cdf3a6e97deb821fb15c3d8aaa8180056c1adf05",
+      "sha256": "9b1b07ffdfd1e216e5741f5e687d5426a94eae7732983f48ffc7c6f09242d79a",
+      "bytes": 7627,
+      "role": "proof"
+    },
+    {
+      "node": "pr764",
+      "commit": "a0c63d024ca5f313fc2083fb0fe23157650f097f",
+      "path": "analysis/r12-colored-boolean-sieve-exact-gram-denominator/verify.py",
+      "git_blob": "5c883debe9774cd8ceb3521f09929628040ef851",
+      "sha256": "f4b5094ba3c9703b6fce9a93be40d66f8a864d01bd449d20f035f5555a9d48b4",
+      "bytes": 2942,
+      "role": "entry_or_support"
+    },
+    {
+      "node": "kit771",
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "path": "analysis/research-index/wave-53/manifest.json",
+      "git_blob": "95b13f7f1acc5a6b05292572c3201293c6cbfaa7",
+      "sha256": "5628062b7f7101e9d1b1775dd811f040c32e62bc86554d648f76c196ac7633d9",
+      "bytes": 14718,
+      "role": "manifest"
+    },
+    {
+      "node": "kit771",
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "path": "analysis/research-index/wave-53/source-map.json",
+      "git_blob": "7f5b4077a57c37db091e0b6f58b40ad06a159be5",
+      "sha256": "e2da581820e1c20a175c4e50b0dd1676bd8a1f0efd8eb015f4c42a6a91b9e2f4",
+      "bytes": 12975,
+      "role": "manifest"
+    }
+  ],
+  "runtime_771": {
+    "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+    "path": "analysis/research-index/wave-53/inputs/771",
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 4275,
+        "sha256": "b6f56fd6d47ebb65c68df5d5f6cdbcce445fe466d4454b69101d4c5fc34922f7",
+        "role": "reference",
+        "origin": {
+          "commit": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+          "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+          "blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5"
+        },
+        "git_blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5"
+      },
+      {
+        "path": "base205/frozen/LICENSE",
+        "bytes": 1063,
+        "sha256": "03a31682cb6f978e89cdfac36f137a2f30de717bf4b7d5e7789c66b9f5e92fc0",
+        "role": "frozen_custody",
+        "origin": {
+          "commit": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+          "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/LICENSE",
+          "blob": "c28d96418895568b9e0b609b59fbd0a3426d3c79"
+        },
+        "git_blob": "c28d96418895568b9e0b609b59fbd0a3426d3c79"
+      },
+      {
+        "path": "base205/frozen/final_cpp_canonical.json",
+        "bytes": 19640,
+        "sha256": "9c630bd0d81a8ca9bcf25b1dc37384b2e4f58d2fcdf0056aee3e14ca3ed4c463",
+        "role": "runtime_input",
+        "origin": {
+          "commit": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+          "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/final_cpp_canonical.json",
+          "blob": "bdabf88c71afebf15d5d1afe687163e7bb321a13"
+        },
+        "git_blob": "bdabf88c71afebf15d5d1afe687163e7bb321a13"
+      },
+      {
+        "path": "base205/frozen/ramified.py",
+        "bytes": 910,
+        "sha256": "277f20025fb32d7680c535985fa05588c589bcbc7a845840b0ed08a2f75b0d40",
+        "role": "runtime_input",
+        "origin": {
+          "commit": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+          "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/ramified.py",
+          "blob": "02c01b7acf71a29916fcf21407b3e48e46b1e25f"
+        },
+        "git_blob": "02c01b7acf71a29916fcf21407b3e48e46b1e25f"
+      },
+      {
+        "path": "base205/native.c",
+        "bytes": 1248,
+        "sha256": "808bbe866ffa3a6d41cc8c2089b8f5de6dbe0f5cdd1438f1aa5b8fdc7bb51246",
+        "role": "frozen_custody",
+        "origin": {
+          "commit": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+          "path": "analysis/r10_three_native_fifth_lift_censuses/native.c",
+          "blob": "fff2cbc83b236d43009df540c4c1edce0d3d7ea4"
+        },
+        "git_blob": "fff2cbc83b236d43009df540c4c1edce0d3d7ea4"
+      },
+      {
+        "path": "base205/replay.py",
+        "bytes": 11812,
+        "sha256": "bb4e27f261272c3e986d8712aba45461ff90b5120e5bc5b8910dc1839c2d5d0a",
+        "role": "runtime_input",
+        "origin": {
+          "commit": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+          "path": "analysis/r10_three_native_fifth_lift_censuses/replay.py",
+          "blob": "4c57415427658f58be4efb616a771a3ba3ca55af"
+        },
+        "git_blob": "4c57415427658f58be4efb616a771a3ba3ca55af"
+      },
+      {
+        "path": "eighth.py",
+        "bytes": 9384,
+        "sha256": "8cd0c64899c9a28ed55f453a20c6032e0c711e8c04858699f119e620dd2ade11",
+        "role": "runtime_input",
+        "git_blob": "3f076f4bb9233be561e00101e32ef5b16414c8cf"
+      },
+      {
+        "path": "eleventh.py",
+        "bytes": 7633,
+        "sha256": "40d32615b1e46c39422ae523ed6bf7feaabf9a24fd2899bae2945179519acce5",
+        "role": "runtime_input",
+        "git_blob": "7f70b12f673a6f34a173f20d387adfe1ea67b904"
+      },
+      {
+        "path": "fourteenth.py",
+        "bytes": 3157,
+        "sha256": "37a7a6eb0d6f22ca90677c4a603331df4236eda91382b90b7d312406211cf697",
+        "role": "entry_point",
+        "origin": {
+          "commit": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+          "path": "analysis/r12-native-index12-thin-fourteenth-lifts/fourteenth.py",
+          "blob": "6280e4daa91fff48fbbc2ad431ccbf89c4eeaa42"
+        },
+        "git_blob": "6280e4daa91fff48fbbc2ad431ccbf89c4eeaa42"
+      },
+      {
+        "path": "ninth.py",
+        "bytes": 7903,
+        "sha256": "0f3f764823a14a95c71b61306c7d6db47a16c8d0bb12748e1ce070865ebdb511",
+        "role": "runtime_input",
+        "git_blob": "cad0f7681d242d16d6462a3d718e4a0172cf1a2a"
+      },
+      {
+        "path": "rankzero_seventh.py",
+        "bytes": 6116,
+        "sha256": "15c8e04193c19d72c3b0b31172ca11439176dbbeee0488c944c89b6f05b0e2c8",
+        "role": "runtime_input",
+        "git_blob": "0aafc5845abb28b6088d0bae6bc26bb5a16c791e"
+      },
+      {
+        "path": "rankzero_sixth.py",
+        "bytes": 7683,
+        "sha256": "ef5cd09985222458e0cb8cb6aa5ddddafd1b5224bfaf475ca5697396773c7ad5",
+        "role": "runtime_input",
+        "git_blob": "657adb3ce7cd789a41e1f42b08ad89c96b9cb801"
+      },
+      {
+        "path": "replay-output.txt",
+        "bytes": 1250,
+        "sha256": "d4d2d7c41f45db02849787a258177afe9584968a7f14af339c406419d93661de",
+        "role": "inherited_receipt",
+        "origin": {
+          "commit": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+          "path": "analysis/r12-native-index12-thin-fourteenth-lifts/replay-output.txt",
+          "blob": "423c22681d31732d41507b230bc879a820101414"
+        },
+        "git_blob": "423c22681d31732d41507b230bc879a820101414"
+      },
+      {
+        "path": "tenth.py",
+        "bytes": 8009,
+        "sha256": "374a3416ba650455447c153818b633e7a6f0ef0b4db80b23ddd2862d19b22061",
+        "role": "runtime_input",
+        "git_blob": "44436e1ebefe5b3e21df1ada378b01460c21a0de"
+      },
+      {
+        "path": "thirteenth.py",
+        "bytes": 6963,
+        "sha256": "f80d1282da8164e0d910abbdc9f848d76318236eef9ae2f8edab30407a6e8916",
+        "role": "runtime_input",
+        "origin": {
+          "commit": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+          "path": "analysis/r12-native-index12-thirteenth-lifts/thirteenth.py",
+          "blob": "73f075b2d6a5a4140fd57f5d546f30cd480e8240"
+        },
+        "git_blob": "73f075b2d6a5a4140fd57f5d546f30cd480e8240"
+      },
+      {
+        "path": "twelfth.py",
+        "bytes": 9393,
+        "sha256": "5ee8e55418fa38d984d7c1ef73be5107e68b373d0c58155b491e56366f661c56",
+        "role": "runtime_input",
+        "git_blob": "7f8f5747cb270c6bcbd64f706010236744e6b2cb"
+      },
+      {
+        "path": "verify_raw.py",
+        "bytes": 637,
+        "sha256": "ab84a5e557335d986b0265c758ba222bbd8f388933fb5dced58e51bb00501511",
+        "role": "entry_point",
+        "origin": {
+          "commit": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+          "path": "analysis/r12-native-index12-thin-fourteenth-lifts/verify_raw.py",
+          "blob": "086c33d77cb6bc95e077998b03a58fc27d1d7076"
+        },
+        "git_blob": "086c33d77cb6bc95e077998b03a58fc27d1d7076"
+      }
+    ],
+    "ordered_kernel_args": [
+      "rankzero_sixth.py",
+      "rankzero_seventh.py",
+      "eighth.py",
+      "ninth.py",
+      "tenth.py",
+      "eleventh.py",
+      "base205"
+    ],
+    "notes": "The committed entry is fourteenth.py. p14.py and .r12_eighth in the historical prose are aliases. The arithmetic census and raw guards are inherited, never launched here."
+  },
+  "next_obligation": {
+    "node": "pr765",
+    "kind": "open_integer_certificate",
+    "text": "Supply a nonzero signed divisor q of the literal odd T with balanced q and T/q, retain the original 2-, 5-, r-adic and six marking congruences, and certify a CRT representative inside the desired exact height cap. For N=2H, |q|+|T/q| <= 2*sqrt((2H-min(h1,h2))/G) is necessary, while the actual normalized receiver must also satisfy G*(X^2+Y^2)<=H.",
+    "notes": "This is a certificate target in #765's fixed diagonal chart. Balanced size and local roots alone do not certify the exact cap. The whole fixed factor q=1591 is already height-obstructed. #774's primitive-chart factor obstruction cannot decide this remaining diagonal gate."
+  },
+  "retained_outside_graph": {
+    "356": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+    "367": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+    "693": "f563e903d1c083157a5ff3f94d906ce220a12cdf"
+  },
+  "limits": "Four separate historical argument families. No change to the finite-onset frontier, class-8 support, H91 pointwise/norm claims, unrestricted Gram solvability or A303656 pointwise representation."
+}
