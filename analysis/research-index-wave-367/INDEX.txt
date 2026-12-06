@@ -1,0 +1,83 @@
+A303656 independent theorem index | Wave 367
+
+#2887 verified at ccc25c1303f9ac49d886e211a2e1f9256f8f5164.
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Published #787 92cbc829fb5eb88adaf74e267c6c582bba410749.
+Priority chains #367, #356, #693 and #765-774 retain their attribution
+and scope. Wave 363 remains independently replayed locally and held.
+
+Original H91 norm and affine rank
+Normalize by 31^j in the original orbit, so that
+x+y*sqrt(10)=((7969+2520*sqrt(10))/31)^j
+             *(39480499+12484830*sqrt(10))^n.
+For the normalized obstruction Q, set z=y^2/25. Then
+Q=100*z^2+36*z+5 and 625*Q=x^4+88*x^2+3036 by x^2-10*y^2=1.
+The #2605 identity forces Q to be a rational sqrt(11)-norm if a rational
+offset gives a rational ordinate. For 23,47,199,6367, 11 is a nonsquare,
+so these norms have even valuation. The root numerator at 11 and 23
+has valuation one from 3036, since x=0 at their roots. At 11, the leading
+unit 100*Q/11=16 modulo 11 is a square. A valuation-one rational
+sqrt(11)-norm has negative-square leading unit there, a disjoint class.
+
+Put p=199, q=6367, and L=42333984. I generated complete normalized
+matrix orbits and read off the order, A index, and zeros of the above
+quartic at each of the five primes. At q the four root labels are
+671,2513,3855,5697 for 549*j+n mod 6368. They are distinct mod 32.
+For j=j0+L*r and n=n0+L*s, an eligible q cell therefore has one affine
+root equation modulo p, with row (549,1). At a p-root base cell,
+A^L and B^L have tangent increments 17 and 37 modulo p after dividing
+by p. The derivative of Q along the norm-one tangent is nonzero,
+so the p^2-divisibility row is proportional to (17,37). The determinant
+17-37*549 is 2 mod 199. At base (3,178) the actual two equations are
+150+81*r-11*s=0 and 549*r+s=45 mod 199, with determinant 150.
+In the unrestricted first-digit grid each equation has 199 solutions
+and the intersection is the one pair (62,36) out of 199^2.
+
+Fixing j changes that event structure. At r=62 both equations choose
+s=36. At r=0 they choose s=86 and s=45, respectively. The independent
+higher-modulus evaluations give (v199,v6367)=(2,1) at (62,36) and (2,0)
+at (0,86). The unconditional grid formula cannot be substituted for
+the conditional law on those fixed-j slices. The actual marked-class
+cover from #2616 and its #2656 Lean replay retain their own scope.
+
+Exact density and higher lifts
+The n step L has unit tangent coefficient 33 at 47. After the first
+p-digits are fixed, L*p has unit tangent coefficient 5203 at q. The
+derivative is a unit at each simple root. Each extra power of a
+selected prime requires one next digit. Odd valuation from a root
+thus has fraction ell/(ell+1). Subsequent digits at distinct primes
+factor by coordinatewise CRT, and the omitted high-valuation tails
+have geometric bounds. On an eligible q base cell the veto fraction
+is q/[p*(q+1)], including the first p-digit cost. Independence from
+the p-valuation veto uses the affine determinant.
+
+An independent CRT count used j mod 96 and n mod 3168, detecting the
+p-root congruence explicitly on the lifted n addresses. Shifting j
+by 96 permutes the 33 n-lifts since gcd(96,99)=3 divides 45*96.
+After the 11 and 23 gates, the eight flag counts in REPLAY.txt
+receive factors 1/48 and 1/200 at the 47 and 199 root flags,
+respectively. The surviving mass in q-eligible base cells is
+1601087/22809600. Multiplying it by q/[p*(q+1)] gives the exact gain.
+
+Four-prime veto: 8030773/22809600.
+Five-prime veto: 185219030023/525546455040 (about 35.24313%).
+Strict gain: 10194120929/28905055027200 (about 0.03527 percentage points).
+These are densities of the specified vetoes on original exponent
+rectangles as both sides grow. Other local gates and rational-offset
+existence do not follow. The candidate eight-prime result remains
+unverified. The older class-8 physical-window certificate from #2885
+(Wave 366) continues to use its two literal real-X integer cuts.
+The global #2384 s=65 exception-density bound also retains its scope.
+
+Provenance
+#2887 PROOF.md Git blob 97f1941701c6120228e06e6fb996906a1698dfac.
+#2887 verify.py Git blob 143980f50bb894e45883f1f6604e723096b3ec2d.
+#2887 manifest SHA-256 693a1547a02c626427c823568740c41178861b9e1bf4859c19a62cb0e308a02c.
+The bounded producer replay matched its pinned stdout byte for byte.
+The independent calculation uses matrix orbit and CRT counting, without
+importing the producer verifier. Antecedents and audited scopes:
+  #2605 9424aa427fd11efaf9a12e03e1082d667c40597c (norm identity).
+  #2613 6ffb5474d89ae9382619792ad2ca43eea3d95543 (four-prime baseline).
+  #2616 66e3d3e65c8cc1379437f2ceebaf74aff706c432 (marked class).
+  #2656 950f431734c420dc5680647f21675e8593e74a05 (marked-class Lean scope).
+No archives, native search, or GitHub writes.
