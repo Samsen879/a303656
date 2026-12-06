@@ -1,0 +1,12 @@
+guard 25: (120, 95, 95, 95, 120)
+guard 125: (2960, 2345, 2345, 2345, 2955)
+native 34: deleted=(1, 1, 1, 1, 1) raw=(18, 18, 0, 0, 54) retained=(18, 18, 0, 0, 53)
+  25: rectangle=10230/50625, actual=682/3375, stripe_undercharge=59/3375, signed_deletion_error=14/91125
+  125: rectangle=252105/1265625, actual=16807/84375, stripe_undercharge=4319/253125, signed_deletion_error=349/2278125
+native 109: deleted=(2, 2, 2, 2, 2) raw=(18, 18, 0, 0, 54) retained=(18, 17, 0, 0, 52)
+  25: rectangle=10015/50625, actual=2003/10125, stripe_undercharge=176/10125, signed_deletion_error=-143/91125
+  125: rectangle=246805/1265625, actual=49361/253125, stripe_undercharge=859/50625, signed_deletion_error=-3523/2278125
+native 130: deleted=(2, 2, 2, 2, 2) raw=(18, 18, 0, 0, 54) retained=(18, 17, 0, 0, 52)
+  25: rectangle=10015/50625, actual=2003/10125, stripe_undercharge=176/10125, signed_deletion_error=-143/91125
+  125: rectangle=246805/1265625, actual=49361/253125, stripe_undercharge=859/50625, signed_deletion_error=-3523/2278125
+PASS bounded mixed-charge controls
