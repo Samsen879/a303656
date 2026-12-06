@@ -1,0 +1,40 @@
+import Transfer
+import Controls
+
+#print axioms SingularLift.affine_unique
+#print axioms SplitFive.split_inverse
+#print axioms SplitFive.norm_factors
+#print axioms SplitFive.isotropic_lines
+#print axioms SplitFive.decode_specs
+#print axioms SplitFive.encode_specs
+#print axioms SplitFive.all_vectors_once
+#print axioms SplitFive.all_matrices_once
+#print axioms SplitFive.hist_read
+#print axioms SplitFive.vectorProfile
+#print axioms SplitFive.nonzeroIsotropicCount
+#print axioms SplitFive.rankOneProfile
+#print axioms SplitFive.rawTable
+#print axioms SplitFive.vectorBin_formula
+#print axioms SplitFive.rawBin_formula
+#print axioms SplitFive.rankOneBin_formula
+#print axioms SplitFive.physical_class
+#print axioms SplitFive.norm_product
+#print axioms SplitFive.unitFibers
+#print axioms SplitFive.singularRankOneFibers
+#print axioms SplitFive.determinant_expansion
+#print axioms SplitFive.lift_congruence
+#print axioms SplitFive.zero_det_exclusion
+#print axioms SplitFive.zero_cannot_lift
+#print axioms SplitFive.zero_no_target5
+#print axioms SplitFive.zero_no_target10
+#print axioms SplitFive.unit_lift_digit
+#print axioms SplitFive.residue_det
+#print axioms SplitFive.liftable
+#print axioms SplitFive.unit_liftable
+#print axioms SplitFive.v5One_liftable
+#print axioms SplitFive.Controls.native_isotropic
+#print axioms SplitFive.Controls.native_lifts
+#print axioms SplitFive.Controls.native_deep
+#print axioms SplitFive.Controls.native_deep_lifts
+#print axioms SplitFive.Controls.native_unit
+#print axioms SplitFive.Controls.reducedTotals
