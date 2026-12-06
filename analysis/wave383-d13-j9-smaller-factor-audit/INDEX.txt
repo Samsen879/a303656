@@ -1,0 +1,183 @@
+A303656 independent theorem index | Wave 383
+D=13, fixed U, mixed qp3, receiver 1694572635, j=9, signed (s,sign)=(1,17)
+
+Status
+The smaller-factor reduction and the Lean implication passed. The
+published block-31 coverage through #2965 is [0,2164260881) and
+[3758096384,4016943376). The sole gap has 1593835503 addresses, and the
+whole-branch gcd is null. This signed window remains unresolved at
+this cut. The two smaller-factor branches assigned to blocks 30 and
+33 also remain separate. A later block-31 run is outside Wave 383.
+
+Immutable public source pins in Samsen879/a303656
+#2957 71b9bf73d04458f783ba9549efe8ff7236ca5084 analysis/d13-j9-smaller-factor-progression
+#2959 0214473acb7c2a61a2797c97ac031005a5b6e5a6 analysis/d13-j9-factor-block31-last-tile
+#2961 e142ea6e4113f22de9214ebcde0561ff7a99bd0d analysis/d13-j9-block31-two-full-factor-tiles
+#2964 1773e69d7b3f01dcdee56e5e953bc67aa8da24a1 analysis/d13-j9-smaller-factor-lean-cover
+#2965 e0dc76f49930db9d5169bdc71b38ff8ddf8a61f9 analysis/d13-j9-block31-six-factor-tiles
+
+Mathematical dependency graph
+  mixed qp3 fixed-U signed bridge + floor/multiplicity certificate
+    + genuine signed phase projection + two stock-seal members -> #2957
+  #2957 -> #2959 (shortened terminal tile) -> #2961 (two full tiles)
+  #2957 + #2959 + #2961 -> #2965 (six further full tiles)
+  #2957 + IntervalChain/ModularFold/PrimeSupport/OrderBridge/Fermat
+    -> #2964 (conditional formal exclusion interface)
+The historical j=10 closure #2947, b3504c69eaf7798572dece790247bc54cc5cc339,
+supplies the stock seal and an adverse j=10 endpoint control. Its j=10
+closure provides no j=9 coverage.
+
+Independent arithmetic and proof check
+The inherited physical cut is inclusive in e, with exact endpoints
+6052340913597920775225260228174851431103096879347420921089 and
+6182504721181719864649965336131991909024182184542026695705.
+For e=F*u, F=797493430081*55432752090077377=44207255603145529268429377537,
+the ceiling and floor give the inclusive u cut
+[136908315864042726519841683356,139852715053901899673197607380].
+The genuine sign requires e=17 mod 32 and e=772140047 mod 1162261467.
+The root residue was reduced from the archived signed root at its
+original precision. Solving these two congruences and clipping gives
+u=136908315864042726528473562257+37192366944*i for
+0<=i<79166760058388102. An authentic j=10 endpoint has the same mod-32
+sign and residue 1159560536 modulo 1162261467, so copying it to j=9 fails.
+
+I counted the eight archived 17/19 rows by intersecting the signed
+quotient progression with each old CRT address and its lower and upper
+cuts. The intersection counts sum to 1960786626833143. The gate lifts
+at 7,11,13 give 2304 distinct promoted residues modulo 323323 in i.
+The recovered mask SHA-256 is
+7e3454f18fd33f81c5f9fa5fcd6783d5b5019cdc278280d20ceaba22185d8349.
+The pre-clipping counts are 564142406121824 visits and 2203681275648
+words. With the authentic clip width, the word count is 2203709718528.
+These are counts in the projection, before extra gates and the literal
+divisor and two-square tests.
+
+The six stocks are pairwise coprime. The order of 3 at every prime
+divisor of blocks 29,30,31,32,33,35 is respectively
+2448,2736,5168,7344,8208,46512. For each stock M, I checked 3^O=1 mod M
+and gcd(3^(O/l)-1,M)=1 for every prime l dividing O. The latter prevents
+a proper order at any prime divisor of M. The certified residual prime
+floor B=296728550909 is inherited from the earlier pinned certificate.
+I checked its floor formula and F*B^3 above the physical upper endpoint.
+Thus there are at most two residual prime factors with multiplicity.
+Checking the 27 singleton and two-factor allocation conditions on the
+authenticated gate lanes leaves exactly (30,31) and (31,33). The actual
+factorization therefore has u=p*q, with p a block-31 prime and q a
+distinct prime in block 30 or 33.
+
+For outer q, its order is a multiple of 144. Hence q=1 mod 12 and
+quadratic reciprocity gives (3/q)=1. Euler's criterion forces its order
+to divide (q-1)/2. Thus q is 1 modulo twice the order, and in particular
+1 mod 9 and 32. The signed phases give p=5 mod 9 and p=17 mod 32.
+Since the block-31 order is 16*323, p=1 mod 323. The simultaneous class
+is p=56849 mod 93024. The smaller factor is unique and at most
+floor(sqrt(u_max))=373968869097284. The exact necessary progression
+supersets, obtained by strict neighboring endpoint tests, are:
+
+block   residue  step   first           last             count
+30      1        5472   296728551649    373968869095009   68288037381
+31      56849    93024  296728570193    373968869086193    4016943376
+33      1        16416  296728557121    373968869089537   22762679127
+
+The three counts sum to 95067659884. A genuine factor in a tested
+interval would divide both the full interval product and its stock.
+Therefore a genuine unit interval excludes that factor even when it
+is the larger member of a pair. The progression addresses are
+necessary conditions. A nonunit by itself would still require the
+complementary stock, divisibility, physical cut and both square tests.
+
+Independent receipt fold, all indices half-open
+#2957 [0,16777233) is the reported seed unit. Its last term is
+1857413799761 and the successor is 1857413892785, giving the reported
+complementary bound q<=75294319482130727. I checked the endpoint and
+four-way counts, and matched the deterministic local receipt to the
+public bytes. Both give the residue hash
+cb87598c3673f1a59c27786365bbe3ce3d50c937237e97e34df29d6c9e37fc97
+and report gcd 1, but carry no residue preimage. Thus the seed unit is
+authenticated as a reported result. Its numeric gcd was not separately
+recomputed in this receipt-only audit.
+
+#2959 [3758096384,4016943376) has 258846992 addresses: 15798 groups
+of 16384 plus 12560 tail terms. Its exact included factor endpoints
+are 349889886595409 and 373968869086193. The residue was available.
+Its gcd was recomputed as 1, and its first 16384 and final 28944 terms
+were independently multiplied to check both seam digests. The failed
+degree-32768 trial has no receipt and contributes zero coverage.
+Omitting the shortened tile leaves [16777233,4016943376) uncovered.
+
+#2961 adds [16777233,553648145) over two consecutive tiles of
+16384^2 terms. The inherited upper tile is disjoint. The normal fold
+and separate omissions 0 and 1 reproduced the three public JSON
+files byte for byte.
+
+#2965 adds [553648145,2164260881) over six more consecutive full
+tiles. For all eight full tiles, I independently checked each primary
+residue and all four retile residues against their hashes, gcd 1,
+and their literal start/stride/length. Exact multiplying of the four
+mod-4 classes gives the primary residue; all four classes partition
+their tile. The full-tile retile data use the same engine as the
+primary data. Independently computed scalar seams and refolding do
+not reproduce every interior product term. Across #2959, #2961 and
+#2965 I checked 41 numeric unit residues and 82 scalar seams spanning
+831760 counted terms.
+
+The #2965 normal and omit-2 reports match the public bytes. Omitting
+tile 2 adds exactly [1090519057,1358954513) to the real gap
+[2164260881,3758096384), increasing missing coverage to 1862270959.
+The six-tile combined unit hash is
+512a2d8b5d4b50e577055393a769184d07c31b0e99ed764ed140ea61cbe05ce4.
+The normal report still has native_window_status=unresolved and
+whole_branch_gcd=null. Even a later unit fold of all block-31 smaller
+factor addresses would need separate treatment of smaller factors
+from blocks 30 and 33 before proving this signed window empty.
+
+Lean scope and cold replay
+Lean 4.28.0 commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b
+cold-compiled all seven modules and evaluated Controls.lean with
+warnings treated as errors. All 25 declarations passed the axiom
+allowlist (propext, Classical.choice, Quot.sound). The public directory
+omits lean-toolchain even though replay.sh copies it. I supplied
+the marker from the authenticated local source archive. The cold
+output agrees with ROOT_REPLAY.txt after accounting for the archive
+manifest checking lean-toolchain and the public manifest checking that
+published transcript. Lean module and control bytes agree with both.
+
+CandidatePair assumes the original signed factorization, inclusive
+physical cut, signed residues, floors, membership, primality, exact
+orders and the outer half-period. The order checks, quadratic
+reciprocity and the pinned native bridge supply the mathematical inputs
+outside Lean. The exclusion theorem requires the source implication
+for every Original e plus the stock coprimality, reportAll and all
+three Authentic premises. reportUnit checks adjacency and complete
+coverage as well as the gcd of the claimed residues; Authentic
+separately binds each claimed residue to its exact interval product.
+The kernel controls retain the toy pair (5,13): removing the term 5
+leaves an authentic unit product of an incomplete branch, whereas
+putting it back gives gcd 5. The actual native prefix fails reportAll
+for every claimed residue. This is a checked conditional implication.
+
+Evidence fingerprints (SHA-256)
+Public #2957 expected.json 2eaf96622276432c4daf7059e678f885f2be17af9d99be0fbcacbb6c1cbb1ba5
+Public #2959 last.json c734c1d8e50eb1325b3dec8b597d819174a1e8a7e97365e6510f70289693461f
+Public #2961 fold.json db2722a96f819bfb7eb63da5b6cc08e78976532d075c06d959ffd3168ea8ff15
+Public #2964 ROOT_REPLAY.txt d64e6cf5c5535b6d70ee6b8d8d3a65fdcd8426d93e879aff84e3fdb600f4e100
+Public #2965 fold.json 89d45d9f931f753852687183826425a72e597e0934f829ea86c6bf556eefbbce
+Public #2965 omit-2.json 87ef60ae8f6d5ec934fffdadd8b8d74d8af8018cfe2089d97e61bd76fd710555
+wave383-input/source-pins.txt (41 public files) 69ac815f37a7215b2b927e54c021f36c61834f14fac25072a8891c353765fbb2
+wave383-input/independent.py 5ad46b5b204b7a141c826f32f7cf6eb461cd556edfdac8cfad63093a04a5bb89
+wave383-input/independent.log 12e60d5b25b0ef97d1b8997e13915c9a41cc9bd23d44274b6035235226b9464e
+wave383-input/lean-replay.log 2f5cd1eae9a3ae69c18551387619b5225cea0a0e06bd29389b1a7635ca2048a4
+
+Input archive SHA-256
+#2957 source 4556a8084ab91981bd24a9f22b99af66a77ce5fe2b1795999059982172f53fb0
+#2959 source c86b8c4b9a2aed3179fb9b4cae81858c18f7309bb4b9a6e07445b086b6fa052c
+#2961 source f1be3b765c10d5561af7c30b8809b433adf10e91743cf84699ba90afafdf0b86
+#2964 local source 23ce4d94c9f458b69514daa7604393cb02828da14d9cb1d221b9f142716989f7
+#2965 source 0bac049d681636f4ff36eea3a1ecc4a78b7943a6474b9c5dbb48123b34b17b34
+Phase projection 008c0c01e07e9a940d2c252018624489d565711eee608882e6ccb44cfc199741
+Original stock seal 1e0fd451fb8047fe786066815058b35bd0460b83ab2aaad3f049df2d31b4cc1d
+Prior mixed-q floor 0bee3ac31bb7f3f34269f966343ac4fc77e6232e593df69c0758ec9084ecc957
+
+Replay from scratch workspace: python -IB wave383-input/independent.py
+Historical priority chains #367, #356, #693 and #765-774 and the
+whole-window density and class-specific onset frontiers are unchanged.
