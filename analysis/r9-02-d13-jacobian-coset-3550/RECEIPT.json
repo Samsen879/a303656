@@ -1,0 +1,218 @@
+{
+  "phase_commit": "afc435d09a8298159a741ddc5a7795967ec367af",
+  "phase_manifest_sha256": "77528cf0a0e8e6baaa88d0ae93f6f993e7996b0bf86dcc23bffeadfb1f8f7bdd",
+  "U_hex_sha256": "484b230801f38866727421baad031c45c6cd2df93d028325244f9c6b20de3adf",
+  "t_endpoint_hex_sha256": [
+    "5a21493be1eec9651aeba00aa72b5e931d6f92eb241d855eba391da88c9d2a69",
+    "182258dcf2cf08595543836c6755483a020558518c9a4b5753350d388b9b2bf9"
+  ],
+  "global_rational_Jacobian_class": {
+    "Q_plus_hex_sha256": [
+      "c6f7c8667b400d18c478522f7a88cc1a813d4a2cf19a4b54cb5b4f4b2e25fd37",
+      "f227caa079e2c26f95498731feab7e66cc2d3c4fef472017f1d960bb8e09a0ab"
+    ],
+    "multiple": 515,
+    "anchor_component_pair": [
+      6248,
+      -6248
+    ],
+    "D_plus_component_pair": [
+      -6248,
+      -6248
+    ],
+    "component_pair": [
+      38120,
+      38120
+    ],
+    "modulus": 45220,
+    "representative_quotient_images_at_59": [
+      [
+        27,
+        52
+      ],
+      [
+        56,
+        0
+      ]
+    ]
+  },
+  "branch_replay": {
+    "prime": 59,
+    "parameter_residues": [
+      39,
+      56,
+      19
+    ],
+    "triples": 120,
+    "preserving_permutations": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        1,
+        0,
+        3,
+        2,
+        5,
+        4
+      ]
+    ]
+  },
+  "distinct_coordinate_sign_sets_mod_45220": {
+    "anchor": [
+      6248,
+      38972
+    ],
+    "r3710": [
+      7420,
+      37800
+    ],
+    "r3570": [
+      7140,
+      38080
+    ],
+    "r3550": [
+      7100,
+      38120
+    ]
+  },
+  "original_integer_fibres": [
+    {
+      "J": "f34",
+      "tau": 3550,
+      "r": 3550,
+      "L_M_mod_3": [
+        1,
+        1
+      ]
+    },
+    {
+      "J": "f36",
+      "tau": 19060,
+      "r": 3550,
+      "L_M_mod_3": [
+        2,
+        2
+      ]
+    }
+  ],
+  "phase_bounds": {
+    "f34": [
+      0,
+      3515
+    ],
+    "f36": [
+      19097,
+      22610
+    ]
+  },
+  "original_integer_fibres_excluded": true,
+  "stock_controls_with_local_lifts": [
+    {
+      "J": "f34",
+      "tau": 3550,
+      "stock_indices": [
+        29,
+        0,
+        2,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "strict_physical_endpoints": true,
+      "t_d_hex_sha256": [
+        "eab9f838cffbb0f3364b894e518ca95353582c46c05ebcb27e52859f36c4dfaa",
+        "6721910e7b16736d21a1f1190dc300717a2c41fa10a4cdda1b9b2a17066279d1"
+      ],
+      "local_components": [
+        38120,
+        38120
+      ],
+      "local_3_precision": 45224,
+      "local_L_M_T_mod_13": [
+        10,
+        10,
+        11
+      ],
+      "radicands_mod_11": [
+        2,
+        7
+      ],
+      "ordinary_square_roots": [
+        false,
+        false
+      ]
+    },
+    {
+      "J": "f36",
+      "tau": 19060,
+      "stock_indices": [
+        29,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        22,
+        23,
+        24
+      ],
+      "strict_physical_endpoints": true,
+      "t_d_hex_sha256": [
+        "3538158b5219f30723ad147bf6de702fd4dd4968bb6a010ff52387d57bee0ca5",
+        "ea2a9b2f0ee40adf887329489d0be7b36565022bef40bab0ff26de7d3ac05cb4"
+      ],
+      "local_components": [
+        38120,
+        38120
+      ],
+      "local_3_precision": 45224,
+      "local_L_M_T_mod_13": [
+        5,
+        5,
+        12
+      ],
+      "radicands_mod_11": [
+        2,
+        7
+      ],
+      "ordinary_square_roots": [
+        false,
+        false
+      ]
+    }
+  ],
+  "full_rational_curve_intersection": "open"
+}
