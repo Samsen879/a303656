@@ -1,0 +1,366 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "predecessor": {
+    "pr": 3499,
+    "head": "6ddd48e449570dff799bc9de7d4e8dcd55cd0fa5",
+    "index": "analysis/priority-index-3493-consolidated/INDEX.md",
+    "index_git_blob": "69d016ef97d1a1645784d417a3221e025e53fc05",
+    "manifest_git_blob": "e5e26e6c3410e1d22a6024808bf9da845be17b86",
+    "priority": [
+      367,
+      356,
+      693,
+      765,
+      766,
+      767,
+      768,
+      769,
+      770,
+      771,
+      772,
+      773,
+      774
+    ],
+    "scope": "unchanged; identity readback only without re-auditing original proofs"
+  },
+  "files_readback": 73,
+  "readback_mismatches": [],
+  "entries": [
+    {
+      "pr": 3517,
+      "title": "Bound the full original Gap-24 continuous band by CM descent",
+      "draft": true,
+      "state": "open",
+      "head": "896cb0005bf29a26de1af2b73cefa206b06e67ac",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "root": "analysis/r9-04-gap24-full-continuous-band",
+      "changed_paths": 3,
+      "scope": "Uniform on the open real continuous spectral band X^(1/6)<|t|<X^(3/8), each real Z in [X/3,X], phases 73 and 181 separately, H=C X^(2/3); includes continuous double-high.",
+      "claim": "O_C(a_v X^(215/384) (1+log X)^30)=o(H a_v).",
+      "fresh": "Exact replay passed: 60 HNFs, 16 Gaussian-prime transitions, 92,160 primitive-content checks and native adverse controls.",
+      "replay": "python3 -I -B independent_lattice_descent.py",
+      "deps": [
+        {
+          "pr": 3448,
+          "role": "finite local decomposition",
+          "commit": "d0328d3716569b96133b33af497f290c303416d4",
+          "path": "analysis/r8-04-finite-steinberg-operator/PROOF.md",
+          "git_blob": "ec7129dcbb60735286cae77bd44086bd64cdec17"
+        },
+        {
+          "pr": 3455,
+          "role": "all-cusp mean, original scalar and physical setting",
+          "commit": "85c17a187874eb83672d8a89fd085c77c9689ea9",
+          "path": "analysis/r8-04-gap24-continuous-spectrum-payments/LOCAL_SUPPORT_CONTINUOUS_PAYMENT.md",
+          "git_blob": "992aeb17e7967de26f51c8717a5dbbf2ddb41bba"
+        }
+      ],
+      "open": [
+        "real discrete spectrum on the band",
+        "every-start Boolean lower bound"
+      ],
+      "proof_source": {
+        "path": "analysis/r9-04-gap24-full-continuous-band/PROOF.md",
+        "git_blob": "f7907057840d042a8886c5dba75f08ef7fe69f55",
+        "sha256": "8e9575d114068ecd12624119171ec0656e79f6dfecc2e632971bb27eb4fb779a"
+      },
+      "proof_audit": "Published manual verification of CM contraction, lower-level descent, opposite-prime exclusion, physical endpoint transfer and inherited all-cusp mean. Delta rederived the exponent saving 41/384."
+    },
+    {
+      "pr": 3518,
+      "title": "Certify an outside-order coset gate on the frozen H91 clock",
+      "draft": true,
+      "state": "open",
+      "head": "1af02dcc4ade8139d208a819b53a20af6af2255e",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "root": "analysis/h91-frozen-clock-exterior-coset",
+      "changed_paths": 4,
+      "scope": "Fixed literal H91 clock and finite seven-row unit panel with original denominator. Outside rows with m_p>1 have at most two compatible v classes modulo k_p.",
+      "claim": "At p=66587, k_p=13; root powers 7446 and 21364 miss clock power 59868. The unlocked t=1725 gives exact odd valuation one.",
+      "fresh": "Native exact replay passed nine identities, 47 negative gates, e=73 and seven unit rows at j=131842838 mod 332781301; source fixture Git blob IDs agree.",
+      "replay": "python3 -I -B replay.py",
+      "deps": [
+        {
+          "role": "original Pell crossphase",
+          "commit": "8533b1f43f34666b5a2f88700a3ab332e9ac614f",
+          "path": "analysis/analysis/h91_kernel_gap_five_halves_wave199/h91_crossphase.py",
+          "git_blob": "4985c252c37bfb4090b4bb97bfccc45a3e86d523"
+        },
+        {
+          "role": "original veto fixture",
+          "commit": "4cc514239eb6b380e43dfa6002b7a944dd4e380d",
+          "path": "analysis/h91-even-rational-chart-obstruction/h91_first_joint_odd_veto.py",
+          "git_blob": "62db55876adee42d0aeea6c4d6c241c918a733d0"
+        }
+      ],
+      "open": [
+        "tenth norm witness",
+        "global square/norm certificate",
+        "unrestricted integer cofactors"
+      ],
+      "proof_source": {
+        "path": "analysis/h91-frozen-clock-exterior-coset/README.md",
+        "git_blob": "5918c195d7bb8468c598ed825c5ef71629abe34f",
+        "sha256": "3b140168a257df2498a34356d749d402c8dd3a0300d0d72ebb6b18c04d06c729"
+      },
+      "proof_audit": "Reciprocal quartic and inverse quotient-coset argument reviewed at the frozen hypotheses."
+    },
+    {
+      "pr": 3519,
+      "title": "Exclude every nonzero exponent in the fixed D13 coupling",
+      "draft": true,
+      "state": "open",
+      "head": "b1658309a62627db4650789dbb80bcbfb09a2c01",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "root": "analysis/r9-01-d13-fixed-coefficient-all-exponents",
+      "changed_paths": 17,
+      "scope": "Original fixed receiver tag 1694572635, both signed mother stock branches, c=1103/1000 and the specified Möbius graph family only, all nonzero integer exponents.",
+      "claim": "No original integer mother lift. The finite panel leaves -48271, rejected by native integrality. The primitive denominator proof handles the infinite tail.",
+      "fresh": "Authenticated raw fields, rebuilt and matched full constants, rechecked unrounded power thresholds and both signed physical T endpoints at the surviving phase (3-4i)/5; its L,T numerators have residues (3,1).",
+      "inherited_arithmetic": "27 usable characteristics and all 126,132 signed first-witness decisions at this head's public late receipt. Full table regeneration was not rerun for this index delta.",
+      "replay": "With the pinned public parent saved as parent.json: mkdir -p audit-output && python3 -B source_audit/verify_inputs.py --authenticated-parent parent.json --extract-to audit-output/inputs --constants audit-output/constants.json --receipt audit-output/sources.json && python3 -B replay_late.py --inputs audit-output/inputs --constants audit-output/constants.json --output-dir audit-output/late",
+      "deps": [
+        {
+          "role": "public raw archive manifest",
+          "sha256": "5dc64f1850b87a687104b5c842fd6874f1999b12d23c7b8fd83e16b06716866c",
+          "embedded_zip_sha256": "0bee3ac31bb7f3f34269f966343ac4fc77e6232e593df69c0758ec9084ecc957",
+          "commit": "34e9a45740dab59c18303239e30d568f2b555aa5",
+          "path": "analysis/d13-true-qp3-f20-fixed-u-closure/pinned-parent.json",
+          "git_blob": "5a541a3eee71498db73adc02ffbef07018fcbc32"
+        },
+        {
+          "role": "original raw field selection",
+          "commit": "8fcbe8146302cfdbd4dc849e9e5ee168fe914e4a",
+          "path": "analysis/q6c-native-divisor-circle-stock-inverse/extract_public_inputs.py",
+          "git_blob": "8d82f6c8ffc6574bdd5e93ac1f1d1f18a18b45fd"
+        }
+      ],
+      "open": [
+        "rational coupling at exceptional exponent or in tail",
+        "arbitrary coefficients, changes of graph, or independent positive-circle phases",
+        "general SourceCoverage"
+      ],
+      "documented_gap": "Archive-root replay.py and historical audit_r9_01.py are absent from this public subtree; use the actual public two-stage path.",
+      "proof_source": {
+        "path": "analysis/r9-01-d13-fixed-coefficient-all-exponents/coupling_descent/finite_exponent_coverage/FIXED_COEFFICIENT_ALL_EXPONENTS.md",
+        "git_blob": "e27280f65003e092bbcdda400f4c45bb3c05a59e",
+        "sha256": "a0bf89eea850abe7b227b795c77c978d4714f8ecde7aac50fa8341ffe125432a"
+      },
+      "proof_audit": "Pinned proof and audit distinguish rational section and integer chamber, both signed angular derivatives, primitive denominator growth, source and endpoint geometry."
+    },
+    {
+      "pr": 3520,
+      "title": "Classify fixed-support original failure certificates by eventual periodicity",
+      "draft": true,
+      "state": "open",
+      "head": "1ad1ef666fdc9ca95c5292d2df13c31e57bb25b8",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "root": "analysis/r9-05-fixed-cardinality-periodicity",
+      "changed_paths": 9,
+      "scope": "For each fixed K, complete original all-active-row failure certificates for one n with Q4 and at most K distinct inert primes, whose values may vary with n.",
+      "claim": "Effective eventual periodicity; the six-node direct K=2 tree gives an empty eventual residue union modulo 72 above generic height 27+5^3348203.",
+      "fresh": "Six-node tree regenerated exactly. Output write intercepted and compared to original adjacent JSON bytes.",
+      "replay": "python3 -B -O k2_tree_replay.py",
+      "deps": [
+        {
+          "role": "proof chain in same head",
+          "files": [
+            "FINITE_PALETTE_THEOREM.md",
+            "REDUCED_CONDUCTOR_THEOREM.md",
+            "FIXED_CARDINALITY_THEOREM.md",
+            "COMPILER_AND_RESIDUE_HEIGHT.md"
+          ]
+        }
+      ],
+      "open": [
+        "no computed universal exhaustion for arbitrary K",
+        "no uniform K",
+        "generic finite low range, independently resolved for K=2 by #3521"
+      ],
+      "proof_source": {
+        "path": "analysis/r9-05-fixed-cardinality-periodicity/FIXED_CARDINALITY_THEOREM.md",
+        "git_blob": "fc3af3614f6f897384504a82e671cc9e9691f761",
+        "sha256": "c80eff8133dda098c552c163d37d95a0398784c9c3872e1c5d0a665beb14d100"
+      },
+      "proof_audit": "Pinned mathematical audit checks same-n quantifier, Q4 and high-depth carries, nonunit 3 prefixes, exact repeat periods, and finite branching."
+    },
+    {
+      "pr": 3521,
+      "title": "Exclude every two-prime failure certificate at all original heights",
+      "draft": true,
+      "state": "open",
+      "head": "dbeb81e0db7b95ffcb73456d846873ef8ff1dc1b",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "root": "analysis/r9-05-uniform-two-inert-primes",
+      "changed_paths": 6,
+      "scope": "Every original n>1 and every chosen palette of at most two distinct inert primes, with Q4 allowed.",
+      "claim": "Some actual active row survives that palette and Q4. Above or at 3126 the proof uses 864 CRT classes; on 2..3125 it gives 3124 exact representations.",
+      "fresh": "Verified 864 CRT classes, 3,124 exact representations and four malformed-certificate rejections.",
+      "replay": "python3 -I -B -O verify_two_prime_linear_certificate.py",
+      "deps": [
+        {
+          "role": "related specialization, independent proof, no inherited execution input",
+          "pr": 3520,
+          "commit": "1ad1ef666fdc9ca95c5292d2df13c31e57bb25b8"
+        },
+        {
+          "role": "byte-pinned standalone input in this head",
+          "file": "two_prime_linear_certificate.json"
+        }
+      ],
+      "open": [
+        "pointwise representation",
+        "failure certificates with three or more inert primes"
+      ],
+      "proof_source": {
+        "path": "analysis/r9-05-uniform-two-inert-primes/UNIFORM_TWO_PRIME_CERTIFICATE.md",
+        "git_blob": "9b73e10eb8764b494f09be92759ecdd8b7b7d725",
+        "sha256": "5f0d3d35257537f93c8045789e30047563c373dc59742277d3996ab891f0b964"
+      },
+      "proof_audit": "Published audit checks exact integer Bezout necessity, literal activation and finite base. Surviving a palette alone leaves other primes possible."
+    },
+    {
+      "pr": 3522,
+      "title": "Sharpen the exact native D13 phase bounds by 57 per branch",
+      "draft": true,
+      "state": "open",
+      "head": "afc435d09a8298159a741ddc5a7795967ec367af",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "root": "analysis/r9-02-d13-native-phase-bounds",
+      "changed_paths": 14,
+      "scope": "Fixed full U, tag 1694572635, signed original chamber with exact e*k=N, both original endpoints actually used.",
+      "claim": "f34 tau<=3515 and f36 tau>=19097, improving each branch by 57.",
+      "fresh": "Verified byte manifest and cold native four-row computation with reconstructed U, exact trace endpoints, complete signed Taylor vectors, and bounds. Output matched RECEIPT.json byte for byte.",
+      "replay": "sha256sum -c SHA256SUMS && python3 -I -B verify.py",
+      "deps": [
+        {
+          "pr": 3456,
+          "role": "prior 57-weaker native phase bounds",
+          "commit": "c2e74fc4eb0f6ba6e942072e59566cc992cd0160",
+          "path": "analysis/r8-02-d13-exact-phase-restrictions/README.md",
+          "git_blob": "642eb4cd1f572d3b295759305bdd517ba0ea2510"
+        },
+        {
+          "role": "original signed chamber input",
+          "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+          "git_blob": "08803af8305d7f7917a19729838fd394c43eda70"
+        },
+        {
+          "role": "original signed chamber input",
+          "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+          "git_blob": "a829f0be622dde75383a7dd86ec90de28efca9c5"
+        },
+        {
+          "role": "original signed chamber input",
+          "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/compact_stock.txt",
+          "git_blob": "c8f959b80ef76d16674253bab3a9664d87db6e0a"
+        }
+      ],
+      "open": [
+        "tau=0 and tau=22610 endpoints",
+        "general witness SourceCoverage"
+      ],
+      "proof_source": {
+        "path": "analysis/r9-02-d13-native-phase-bounds/PROOF.md",
+        "git_blob": "0d1f3f250998f4965859eb00b701a71176ec3e8d",
+        "sha256": "6e7f3a3e989bdb866048dc092cb7fc968cf116b2dd8f5e1473375809ad44328a"
+      },
+      "proof_audit": "Published signed descent audit of four rows, recognizes F3570's sharper signed interval and exact contiguous original tau ranges."
+    },
+    {
+      "pr": 3523,
+      "title": "Certify the earlier A-sharp whole-window tradeoff",
+      "draft": true,
+      "state": "open",
+      "head": "f95b4c80d87dbfcd6bf4465fce33d6fda55d812f",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "root": "analysis/r9-06-complete-window-a-sharp",
+      "changed_paths": 20,
+      "scope": "Every real X>=2^71682264820174295, all integers in (X,2X], denominator floor(2X)-floor(X).",
+      "claim": "Strict cap numerator 224254626443762 at scale 10^18.",
+      "fresh": "Byte-matched public offline replay stdout matched EXPECTED.txt. Prior cold histogram replay came from the exact same files. Seven-charge sum ceiling 53133165302, with two reserve ticks.",
+      "replay": "python3 -I -B replay.py",
+      "deps": [
+        {
+          "pr": 3457,
+          "role": "R8 analytic interfaces and non-dominated B comparator",
+          "commit": "337cbdaaecc50d16d571f14977f977f8d46f3803",
+          "path": "analysis/r8-06-complete-window-seven-thirtieths/README.md",
+          "git_blob": "2ef58795b21984a13322a6e07b6ca4cbc9258ef5"
+        },
+        {
+          "pr": 2060,
+          "role": "physical head",
+          "commit": "33075aeebf44e6392d59cb35d9ada86ae17f3936"
+        },
+        {
+          "pr": 3286,
+          "role": "physical transport",
+          "commit": "0589bedbea4f136589ead325322b30aaa39a92a6"
+        },
+        {
+          "pr": 2214,
+          "role": "weighted AP",
+          "commit": "538f323a0cb45a67421905ebdae3b4b61383e5e6"
+        },
+        {
+          "pr": 2219,
+          "role": "signed test-tail framework",
+          "commit": "829974319f71a3ece53c681ed93c103d74a78942"
+        },
+        {
+          "pr": 2138,
+          "role": "adaptive threshold",
+          "commit": "4bbe1026c11baefb0046abb09367da3cc0f48341"
+        },
+        {
+          "wave": 286,
+          "role": "marked raw framework",
+          "commit": "2977099a04aeffd9f1fb813377af2a198cb18408"
+        },
+        {
+          "wave": 292,
+          "role": "complete-tail family",
+          "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749"
+        }
+      ],
+      "open": [
+        "original pointwise conjecture",
+        "no conclusion here on existence of a natural density",
+        "separate historic #367 behavior"
+      ],
+      "proof_source": {
+        "path": "analysis/r9-06-complete-window-a-sharp/PROOF.md",
+        "git_blob": "4e95361058f2544f7c185f0d0f400b73a23cd210",
+        "sha256": "258f1ad8e91296826c6445af1c959531a298c45afe37700aadbf3fb20999f3f7"
+      },
+      "proof_audit": "Previously independently derived original signed correction using X/N_X, both shifted endpoints and repeated shifts. H-only gate and full 62-band/63-tail price at fixed C0. Physical head, low-history, raw, weighted AP, original signed tails inherited."
+    }
+  ],
+  "frontier": {
+    "scope": "Pareto comparison of the three named finite whole-window points, not an exhaustive index across all proof methods",
+    "denominator": "floor(2X)-floor(X)",
+    "cap_scale": "1000000000000000000",
+    "old_A": {
+      "onset": "(2487/2500)*2^56",
+      "numerator": "224254633187828",
+      "status": "dominated by A-sharp"
+    },
+    "A_sharp": {
+      "pr": 3523,
+      "onset": "71682264820174295",
+      "numerator": "224254626443762"
+    },
+    "B": {
+      "pr": 3457,
+      "onset": "(7/30)*2^77",
+      "onset_ceiling": "35260336405426684262264",
+      "numerator": "224201500981391"
+    },
+    "historical_367": "same limiting scope as #3499; separate from effective onset"
+  }
+}
