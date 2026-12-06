@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "R_matches_complete_literal": true,
+  "odd_residue_matches_complete_literal": true,
+  "Fermat_residue_matches_complete_literal": true,
+  "fresh_GMP_odd_exponentiation": true,
+  "exact_following_squarings": 4,
+  "Fermat_residue_is_one": false,
+  "proved_actual_R_composite": true,
+  "base": 2,
+  "R_hex_sha256": "a0f276f2c644f57abc3f4a4a918fc44c63fe7c159d55c666268e47ae9146b9e2",
+  "Fermat_hex_sha256": "b31c26e6dc9e9b2c8b77c794ae5315cc752bf1eff1e1c6f2782448b1cdfbc9e6",
+  "factor_search_performed": false
+}
