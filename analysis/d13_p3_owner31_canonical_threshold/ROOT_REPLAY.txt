@@ -1,0 +1,37 @@
+check_high_s.py: OK
+check_owner35.py: OK
+check_multiprime_allocation.py: OK
+MULTIPRIME.receipt.json: OK
+check_p3_29triple.py: OK
+P3-29TRIPLE.receipt.json: OK
+check_p3_floor_transfer.py: OK
+P3-29TAG1-TAIL.receipt.json: OK
+check_p3_owner35_floor.py: OK
+P3-OWNER35-FLOOR.receipt.json: OK
+check_p3_order17.py: OK
+P3-ORDER17.receipt.json: OK
+check_p3_singleton33.py: OK
+P3-SINGLETON33.receipt.json: OK
+check_p3_pair33.py: OK
+P3-PAIR33.receipt.json: OK
+check_p3_triple33.py: OK
+P3-TRIPLE33.receipt.json: OK
+check_p3_mixed_floor.py: OK
+P3-MIXED-FLOOR.receipt.json: OK
+check_p3_joint23.py: OK
+check_p3_capacity30.py: OK
+P3-CAPACITY30.receipt.json: OK
+CanonicalLift.lean: OK
+lean-toolchain: OK
+check_p3_canonical31.py: OK
+P3-CANONICAL31.md: OK
+P3-CANONICAL31.receipt.json: OK
+replay-p3-canonical31.sh: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'CanonicalLift.crt_class' depends on axioms: [propext, Quot.sound]
+'CanonicalLift.canonical_threshold' depends on axioms: [propext]
+'CanonicalLift.cap_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalLift.cap_entry_both_heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalLift.native_prefix_threshold' depends on axioms: [propext, Quot.sound]
+'CanonicalLift.native_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+The exact canonical phase and cap breakpoints replayed.
