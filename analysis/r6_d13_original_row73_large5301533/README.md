@@ -1,0 +1,5 @@
+# D=13: two native row-73 witnesses with large row 5301533
+
+Two original physical points, K=70 and 49 modulo 73, use genuinely split plus divisors (including the proper factor 6529 in d and the complementary factor in S/d). Their tags are 1177936667 and 1175598171, with v3(d)=21645 and 18567. Their exact positive row sets are respectively (73,29,5301533) and (73,5301533). Both pass the original signed Gaussian norm identities, orientation, two heads, 42 inert tests, bounds and integer coordinates. The other large row 956353 fails in both. They are not seven-row points and do not replace the existing [#2339](https://github.com/Samsen879/a303656/pull/2339) original certificates.
+
+Run python3 verify_large.py in this directory. It uses only the standard library, fully reconstructs the literal integer coordinates and tests all 49 row slots. The sorted source stock is the same checked projection as in [#2383](https://github.com/Samsen879/a303656/pull/2383). This PR makes no claim about a larger enumerative family or terminal count.
