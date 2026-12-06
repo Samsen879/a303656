@@ -1,0 +1,29 @@
+Gaussian divisor and convolution controls PASS, including axis correction
+Direct mod-30 harmonic tail check PASS through 131072
+Frozen published square drop: [0.000031255556441, 0.000031255556442]
+Native (0,188] exact diagonal, ordered repeats, residues and zero atom PASS
+Native (188,377] exact diagonal, ordered repeats, residues and zero atom PASS
+Native (0,94] exact diagonal, ordered repeats, residues and zero atom PASS
+Native (94,188] exact diagonal, ordered repeats, residues and zero atom PASS
+Initial cut, N=1141715, W=2^2048+0, one distinct-label coincidence at 28.
+  drop diagonal allowance [0.00000034671696386, 0.00000034671696387]
+    diagonal remainder [0.0000000000000000000000000, 0.0000000000000000000000001]
+    exact zero atom sign -1
+  unweighted diagonal allowance [0.00000243606086923, 0.00000243606086924]
+    diagonal remainder [0.0000000000000000000000000, 0.0000000000000000000000001]
+    exact zero atom sign -1
+  weighted diagonal allowance [0.00000267619406487, 0.00000267619406488]
+    diagonal remainder [0.0000000000000000000000000, 0.0000000000000000000000001]
+    exact zero atom sign -1
+  direct weighted saving over two separate diagonal allowances [0.00000010658376822, 0.00000010658376823]
+Dyadic cut, N=1141719, W=2^2048+1, one distinct-label coincidence at 28.
+  drop diagonal allowance [0.00000034776312792, 0.00000034776312793]
+    diagonal remainder [0.0000000000000000000000000, 0.0000000000000000000000001]
+    exact zero atom sign 0
+  unweighted diagonal allowance [0.00000244390598765, 0.00000244390598766]
+    diagonal remainder [0.0000000000000000000000000, 0.0000000000000000000000001]
+    exact zero atom sign 0
+  weighted diagonal allowance [0.00000268458198014, 0.00000268458198015]
+    diagonal remainder [0.0000000000000000000000000, 0.0000000000000000000000001]
+    exact zero atom sign 0
+  direct weighted saving over two separate diagonal allowances [0.00000010708713543, 0.00000010708713544]
