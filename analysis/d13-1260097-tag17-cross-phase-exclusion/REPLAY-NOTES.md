@@ -1,0 +1,3 @@
+# Verified predecessor directories
+
+Use the exact [#3175](https://github.com/Samsen879/a303656/commit/2cb6ce779785bf0f99807fb88be72e2071fcf343), [#3170](https://github.com/Samsen879/a303656/commit/bd6de26c4293dbe64a3cabf44a4d06ecbd4e5f1c), [#3167](https://github.com/Samsen879/a303656/commit/10bad4341637be1993edda8b26db736007cf74dd), and [#3158](https://github.com/Samsen879/a303656/commit/40a449374cda7627e899ea4259c0c81f906e428b) proof folders in the directories specified by README.md. The independent cold run rebuilt the pinned C++17/GMP engine and returned exactly the full receipt bytes. The eight sign-17 phase exclusions are distinct from the merely preflighted sign-1 candidate.
