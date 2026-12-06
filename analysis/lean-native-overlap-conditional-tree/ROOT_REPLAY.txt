@@ -1,0 +1,38 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+ConditionalBounds.lean: OK
+ConditionalTree.lean: OK
+NativeOverlap.lean: OK
+NativeOverlapControls.lean: OK
+NativeReplay.lean: OK
+README.md: OK
+replay.sh: OK
+native.model: OK
+changed-label.model: OK
+valid.cert: OK
+forged.cert: OK
+export_from_upstream.py: OK
+'ConditionalBounds.verifyCertificate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionalBounds.splitEligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionalBounds.splitSurviving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionalBounds.conditionalRecombine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionalBounds.BoundTree.recombineBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativeOverlap.literalProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativeOverlap.literalReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativeOverlap.projectionOnNativeBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativeOverlap.reductionOnEachPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativeOverlap.branchUnion' does not depend on any axioms
+'A303656.NativeOverlap.rowMembership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativeOverlap.sourceAgreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativeOverlap.nativeBranchValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativeOverlap.nativeUnionByRecombination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativeOverlap.nativeUnionExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A303656.NativeOverlap.verifyNative_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeOverlapControls.exportIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeOverlapControls.originalLabelTamper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeOverlapControls.validBoundControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeOverlapControls.forgedBoundControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeOverlapControls.nestedRecombinationControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+native.model with valid.cert ACCEPT
+native.model with forged.cert REJECT bounds
+changed-label.model with valid.cert REJECT model
+PASS pinned native identity, finite branch union, nested bounds, and file controls
