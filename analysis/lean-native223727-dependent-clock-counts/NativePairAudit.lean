@@ -1,0 +1,31 @@
+import NativePairCounts
+
+#print axioms A303656.Native223727.scaledNative
+#print axioms A303656.Native223727.residueCorrect
+#print axioms A303656.Native223727.root223_iff
+#print axioms A303656.Native223727.root727_iff
+#print axioms A303656.Native223727.certifyDigit
+#print axioms A303656.Native223727.prime223
+#print axioms A303656.Native223727.prime727
+#print axioms A303656.Native223727.basePeriodExact
+#print axioms A303656.Native223727.liftedPeriodExact
+#print axioms A303656.Native223727.exactNativeCommonBase
+#print axioms A303656.Native223727.exactNativeCommonLifted
+#print axioms A303656.Native223727.digits223
+#print axioms A303656.Native223727.digits727
+#print axioms A303656.Native223727.jointCertified
+#print axioms A303656.Native223727.projectedOverlap
+#print axioms A303656.Native223727.incompatibleRejects
+#print axioms A303656.Native223727.jointAt49
+#print axioms A303656.Native223727.jointAt140
+#print axioms A303656.Native223727.localMarginal223
+#print axioms A303656.Native223727.localMarginal727
+#print axioms A303656.Native223727.marginalCounts
+#print axioms A303656.Native223727.jointResidueCounts
+#print axioms A303656.Native223727.nativeBlockCounts
+#print axioms A303656.Native223727.jointAnyCompleteWindow
+#print axioms A303656.Native223727.baseCounts
+#print axioms A303656.Native223727.productCountercontrols
+#print axioms A303656.Native223727.nativeWitness
+#print axioms A303656.Native223727.nativeWitnessResidues
+#print axioms A303656.Native223727.incompatibleMarginalWitnesses

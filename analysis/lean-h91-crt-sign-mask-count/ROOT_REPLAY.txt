@@ -1,0 +1,45 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+SignMasks.lean: OK
+H91Menu.lean: OK
+H91Counts.lean: OK
+Audit.lean: OK
+Replay.lean: OK
+menu.txt: OK
+valid.cert: OK
+false-marginals.cert: OK
+oracle.py: OK
+lean-toolchain: OK
+README.md: OK
+replay.sh: OK
+'SignMasks.convolve_represents' depends on axioms: [propext, Quot.sound]
+'SignMasks.survivors_count_once' depends on axioms: [propext, Quot.sound]
+'H91Menu.crt_residues' depends on axioms: [propext, Quot.sound]
+'H91Menu.crtGrid_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Menu.passes_congr' depends on axioms: [propext, Quot.sound]
+'H91Menu.crt_mask' depends on axioms: [propext, Quot.sound]
+'H91Counts.cellMasks8' depends on axioms: [propext, Quot.sound]
+'H91Counts.cellMasks9' depends on axioms: [propext, Quot.sound]
+'H91Counts.cellMasks5' depends on axioms: [propext, Quot.sound]
+'H91Counts.doubleSignWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Counts.certified8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Counts.certified9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Counts.certified5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Counts.joined_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Counts.survivors_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Counts.survivorSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Counts.bin_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Counts.gridTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Counts.survivorTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Counts.multiTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Counts.signIncidences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Counts.marginalCountercontrol' depends on axioms: [propext, Quot.sound]
+'H91Counts.pinnedMenu_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Counts.claimRows_exact' depends on axioms: [propext, Quot.sound]
+'H91Counts.verify_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Counts.alteredCertificateIsWellFormed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Counts.positiveControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H91Counts.falseMarginalsControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+ACCEPT 21600 addresses, 462 survivors, 18 multi-sign, 480 sign incidences
+REJECT exact joint mask counts
+REJECT source menu
+Python direct CRT matches Lean counts and confirms the same-marginals forgery

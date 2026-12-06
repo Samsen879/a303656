@@ -1,0 +1,30 @@
+import H91Counts
+
+#print axioms SignMasks.convolve_represents
+#print axioms SignMasks.survivors_count_once
+#print axioms H91Menu.crt_residues
+#print axioms H91Menu.crtGrid_unique
+#print axioms H91Menu.passes_congr
+#print axioms H91Menu.crt_mask
+#print axioms H91Counts.cellMasks8
+#print axioms H91Counts.cellMasks9
+#print axioms H91Counts.cellMasks5
+#print axioms H91Counts.doubleSignWitness
+#print axioms H91Counts.certified8
+#print axioms H91Counts.certified9
+#print axioms H91Counts.certified5
+#print axioms H91Counts.joined_sound
+#print axioms H91Counts.survivors_unique
+#print axioms H91Counts.survivorSpec
+#print axioms H91Counts.bin_exact
+#print axioms H91Counts.gridTotal
+#print axioms H91Counts.survivorTotal
+#print axioms H91Counts.multiTotal
+#print axioms H91Counts.signIncidences
+#print axioms H91Counts.marginalCountercontrol
+#print axioms H91Counts.pinnedMenu_exact
+#print axioms H91Counts.claimRows_exact
+#print axioms H91Counts.verify_sound
+#print axioms H91Counts.alteredCertificateIsWellFormed
+#print axioms H91Counts.positiveControl
+#print axioms H91Counts.falseMarginalsControl

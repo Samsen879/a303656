@@ -1,0 +1,1 @@
+解包后运行 `sha256sum -c SHA256SUMS` 和 `python3 -B verify_minus_balance_strip.py`。可选 `--floor-sum` 对三个最终外条带独立做完整 floor-sum 计数，较慢。PROOF.md 给出原方程、带截距的整数格及精确排除区间。四个冻结输入来自 D13_fixed_U_plus_balance_endpoint.zip，SHA-256 f6d2d9fd041c43e8b286eaea4527b2515e08934db0a32d5362a97e69d46788c9。原正端点包未改，也不重扫它的窗口。

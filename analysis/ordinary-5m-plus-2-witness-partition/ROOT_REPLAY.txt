@@ -1,0 +1,8 @@
+Class order: odd c | odd 3-valuation | closed boundary | c=0 interior | positive even c / odd d | positive even c / even d
+PASS m=1, N=7: 3 shifts, 2 witnesses
+  shifts (1, 0, 2, 0, 0, 0), witnesses (0, 0, 2, 0, 0, 0)
+PASS m=7, N=78127: 78 shifts, 23 witnesses
+  shifts (35, 15, 2, 6, 15, 5), witnesses (0, 0, 5, 3, 9, 6)
+PASS m=13, N=1220703127: 260 shifts, 72 witnesses
+  shifts (129, 54, 2, 12, 54, 9), witnesses (0, 0, 8, 23, 35, 6)
+PASS native v3=3 veto, v3=2 square witness, and a 7-adic obstruction outside the cover

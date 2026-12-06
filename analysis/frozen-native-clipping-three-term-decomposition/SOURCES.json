@@ -1,0 +1,65 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "heads": {
+    "2646": "58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e",
+    "2761": "5b10bd057c51dcbfc0fe87fe9ffe247f73ba025c",
+    "2767": "7fd8b698f2bde28bc2878f742ce936a6373f1f6f"
+  },
+  "files": [
+    {
+      "file": "inputs/2761/PROOF.md",
+      "pr": 2761,
+      "commit": "5b10bd057c51dcbfc0fe87fe9ffe247f73ba025c",
+      "path": "analysis/frozen-signed-affine-conductor-tail/PROOF.md",
+      "sha256": "5c156aae3be7e9543b80335429fab1bf8bf0a7bd33e682ad614abc098a25bda9",
+      "role": "Original clipping, posterior, pair-sum and safe moment normalization",
+      "url": "https://github.com/Samsen879/a303656/blob/5b10bd057c51dcbfc0fe87fe9ffe247f73ba025c/analysis/frozen-signed-affine-conductor-tail/PROOF.md"
+    },
+    {
+      "file": "inputs/2761/verify.py",
+      "pr": 2761,
+      "commit": "5b10bd057c51dcbfc0fe87fe9ffe247f73ba025c",
+      "path": "analysis/frozen-signed-affine-conductor-tail/verify.py",
+      "sha256": "a35960ee3139a8e71b1669f4574eb4214f44e7eb772e95a0130f0332221deb3c",
+      "role": "Exact mark functions used by the finite replay",
+      "url": "https://github.com/Samsen879/a303656/blob/5b10bd057c51dcbfc0fe87fe9ffe247f73ba025c/analysis/frozen-signed-affine-conductor-tail/verify.py"
+    },
+    {
+      "file": "inputs/2767/PROOF.md",
+      "pr": 2767,
+      "commit": "7fd8b698f2bde28bc2878f742ce936a6373f1f6f",
+      "path": "analysis/frozen-degree-one-conditional-projection/PROOF.md",
+      "sha256": "b8c00818d6c063b12d30d791ffa86c818a43dcbbd68cb02cb82812a4a712b587",
+      "role": "Frozen affine degree-one normalization and scope",
+      "url": "https://github.com/Samsen879/a303656/blob/7fd8b698f2bde28bc2878f742ce936a6373f1f6f/analysis/frozen-degree-one-conditional-projection/PROOF.md"
+    },
+    {
+      "file": "inputs/2767/REPLAY.txt",
+      "pr": 2767,
+      "commit": "7fd8b698f2bde28bc2878f742ce936a6373f1f6f",
+      "path": "analysis/frozen-degree-one-conditional-projection/REPLAY.txt",
+      "sha256": "da1e224ed59d975a56cc0d10959fbbbb5578e5450269fd2053793f05ea4ccad9",
+      "role": "Pinned affine ledger receipt",
+      "url": "https://github.com/Samsen879/a303656/blob/7fd8b698f2bde28bc2878f742ce936a6373f1f6f/analysis/frozen-degree-one-conditional-projection/REPLAY.txt"
+    },
+    {
+      "file": "inputs/2646/SIGNED_BONFERRONI_CAP.md",
+      "pr": 2646,
+      "commit": "58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e",
+      "path": "analysis/l20-adaptive-signed-bonferroni/SIGNED_BONFERRONI_CAP.md",
+      "sha256": "387dc83f503f4be64685cf23270e4473b4190cf7f367dafada696399cf4146a0",
+      "role": "Original safe cap, transfer charge and sign of physical square",
+      "url": "https://github.com/Samsen879/a303656/blob/58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e/analysis/l20-adaptive-signed-bonferroni/SIGNED_BONFERRONI_CAP.md"
+    },
+    {
+      "file": "inputs/2646/SIGNED_BONFERRONI_TRANSFER.md",
+      "pr": 2646,
+      "commit": "58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e",
+      "path": "analysis/l20-adaptive-signed-bonferroni/SIGNED_BONFERRONI_TRANSFER.md",
+      "sha256": "85f4e9ad4a451710c07b9a84964b1e893f620bca28c5027bffc1bc12b6f4495c",
+      "role": "Original full-modulus physical transfer and both endpoints",
+      "url": "https://github.com/Samsen879/a303656/blob/58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e/analysis/l20-adaptive-signed-bonferroni/SIGNED_BONFERRONI_TRANSFER.md"
+    }
+  ]
+}

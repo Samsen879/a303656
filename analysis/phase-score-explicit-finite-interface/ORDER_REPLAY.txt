@@ -1,0 +1,20 @@
+Synthetic perturbed support 507/1120 exceeds its coarse 2/5.
+Pinned order-envelope recurrence verified.
+Frozen published square drop: [0.000031255556441, 0.000031255556442]
+Native (0,75] checks: 12 original labels, two at 28, W=75.
+Native (75,150] checks: 18 original labels, two at 28, W=75.
+Actual initial window at X=2^2048+3/4, 1141715 labels.
+  Terminal-strip label TV: [0.000003503489, 0.000003503490]
+  Joint mod-25 label TV upper: [0.006281055145, 0.006281055146]
+  Weighted first-moment error upper: [0.000201911410, 0.000201911411]
+  Repeated-shift moment error per unit score: [0.012094666628, 0.012094666629]
+  Complete fixed-prefix error per unit score: [0.096185100706, 0.096185100707]
+  Signed tail surcharge per unit score (k=4): [2.940211896762, 2.940211896763]
+Actual dyadic window at X=2^2048+3/4, 1141719 labels.
+  Terminal-strip label TV: [0.000000000000, 0.000000000000]
+  Joint mod-25 label TV upper: [0.006277551656, 0.006277551657]
+  Weighted first-moment error upper: [0.000201959148, 0.000201959149]
+  Repeated-shift moment error per unit score: [0.024212787503, 0.024212787504]
+  Complete fixed-prefix error per unit score: [0.096182482500, 0.096182482501]
+  Signed tail surcharge per unit score (k=4): [2.940201587918, 2.940201587919]
+Pinned uniform unequal-shift error gives rate, with its constant left as a parameter.

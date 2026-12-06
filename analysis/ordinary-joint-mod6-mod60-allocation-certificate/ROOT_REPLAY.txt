@@ -1,0 +1,15 @@
+mod 6 class 0: budget 0.048738495591, floors 0, B=2/9, K=0
+mod 6 class 1: budget 0.020651139111, floors 4, B=1/15, K=169/2160
+mod 6 class 2: budget 0.021615427622, floors 0, B=5/36, K=0
+mod 6 class 3: budget 0.050799377600, floors 4, B=8/75, K=676/3375
+mod 6 class 4: budget 0.021557602356, floors 0, B=5/36, K=0
+mod 6 class 5: budget 0.020699793753, floors 4, B=1/15, K=169/2160
+mod 3 class 0: slope in capped class 3 < slope in class 0
+mod 3 class 1: slope in capped class 1 < slope in class 4
+mod 3 class 2: slope in capped class 5 < slope in class 2
+total 0.184061836033
+parity 0.091911525569 0.092150310464
+six independent caps violate all three mod-3 caps and the total cap
+mod-3-only support [0.874940550065, 0.874940550066]
+joint support [0.879200648842, 0.879200648843]
+gain in percentage points [0.4260098776681, 0.4260098776682]

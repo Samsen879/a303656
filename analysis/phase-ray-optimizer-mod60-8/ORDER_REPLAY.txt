@@ -1,0 +1,21 @@
+Ray controls: interior stationary point and a loss-envelope switch.
+Pinned order-envelope recurrence and four directed bounds verified.
+Directed total second-moment interval: [0.002093648800, 0.002315201650]
+even-even
+  Exact optimum step bracket: [0.426688219205, 0.426688219206]
+  Piece count: 1
+  Lower bound for centered mixed moment: [0.000055009574584, 0.000055009574585]
+  Lower bound for second-moment drop: [0.000023471937418, 0.000023471937419]
+  Lower third surplus: [0.000002493823103, 0.000002493823104]
+even-even versus even-odd
+  Exact optimum step bracket: [0.347023908352, 0.347023908353]
+  Piece count: 1
+  Lower bound for centered mixed moment: [0.000087596402638, 0.000087596402639]
+  Lower bound for second-moment drop: [0.000030398046001, 0.000030398046002]
+  Lower third surplus: [0.000004076113449, 0.000004076113450]
+Mod-25 split-prime control at tags (8,28): joint 1/320, factored 1/1280.
+Both physical cuts, shifted zero block and distinct phase tags of shift 28 checked.
+Class coarse support floor on the full denominator: [0.014165910308648, 0.014165910308649]
+Certified support increment: [0.000188469558824, 0.000188469558825]
+Improved class support floor on the full denominator: [0.014354379867472, 0.014354379867473]
+Improved support floor within the class (divide by class mass): [0.861262792048376, 0.861262792048377]

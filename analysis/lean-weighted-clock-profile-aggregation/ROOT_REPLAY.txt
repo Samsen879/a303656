@@ -1,0 +1,30 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+MovingOffset.lean: OK
+LocalObstruction.lean: OK
+Inert.lean: OK
+OddValuation.lean: OK
+ClockLift.lean: OK
+ClockTower.lean: OK
+FiniteClockCRT.lean: OK
+OrdinaryRowBridge.lean: OK
+WeightedProfiles.lean: OK
+WeightedControls.lean: OK
+ProfileReplay.lean: OK
+README.md: OK
+replay.sh: OK
+'MovingOffset.WeightedClocks.sumRange_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.WeightedClocks.sharedQuotientResidue' depends on axioms: [propext, Quot.sound]
+'MovingOffset.WeightedClocks.rowMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.WeightedClocks.weightedProfileAggregation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.WeightedClocks.weightedProfileAggregationFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.WeightedClocks.weightedProfileAggregationGrouped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MovingOffset.WeightedClocks.weightedCompleteBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedProfileControls.positiveControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedProfileControls.threeBlocksControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedProfileControls.noncoprimeCounterexample' does not depend on any axioms
+Coprime control, direct / by exact row / by profile = 72 / 72 / 72
+Three complete blocks = 216
+Noncoprime control, direct / marginal product = 2 / 1
+PASS weighted profile theorem, kernel axiom audit, and executable controls

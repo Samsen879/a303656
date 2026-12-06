@@ -1,0 +1,35 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+MovingOffset.lean: OK
+LocalObstruction.lean: OK
+H91.lean: OK
+NormComposition.lean: OK
+TwoSquareDescent.lean: OK
+H91TwoSquares.lean: OK
+ClockLift.lean: OK
+ClockPower.lean: OK
+Mod31.lean: OK
+OrientedOffset.lean: OK
+OffsetMatch.lean: OK
+Unit31.lean: OK
+UnitAction31.lean: OK
+Upgrade31.lean: OK
+Norm11Grid.lean: OK
+Norm11Descent.lean: OK
+H91Oriented31.lean: OK
+OrientedControls.lean: OK
+README.md: OK
+replay.sh: OK
+'MovingOffset.Norm11.euclideanRemainders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.Norm11.integralOfRational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.Oriented31.integerOffset_iff_twoSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.Oriented31.rationalOffset_iff_integerOffset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.Oriented31.integerOrdinate_iff_twoSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientedControls.realViaFullUpgrade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.ClockLift.squareLift31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.Unit31.stride_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.Unit31.normOnePower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.Unit31.signUnit_real11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.Oriented31.targetAtD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.Oriented31.upgradeFromIntegralNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientedControls.mirrorNoIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS full oriented integer-offset theorem, all-depth lifts, and real controls

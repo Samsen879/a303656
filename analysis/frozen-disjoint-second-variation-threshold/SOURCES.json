@@ -1,0 +1,85 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "heads": {
+    "2646": "58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e",
+    "2761": "5b10bd057c51dcbfc0fe87fe9ffe247f73ba025c",
+    "2767": "7fd8b698f2bde28bc2878f742ce936a6373f1f6f",
+    "2772": "45e42e90e8acdc05c073186b7481dfda9a003251",
+    "2775": "c8e2b8be60ff08fe00d0a9f79daad0004cae5521"
+  },
+  "files": [
+    {
+      "file": "inputs/2772/PROOF.md",
+      "pr": 2772,
+      "commit": "45e42e90e8acdc05c073186b7481dfda9a003251",
+      "path": "analysis/frozen-native-clipping-three-term-decomposition/PROOF.md",
+      "sha256": "4f5dfd21285c435668297e2f9be8802b989aa97b19d8ba2d83f854ee10b8307f",
+      "role": "Frozen clipping interpolation, first-variation sign and separate remainder",
+      "url": "https://github.com/Samsen879/a303656/blob/45e42e90e8acdc05c073186b7481dfda9a003251/analysis/frozen-native-clipping-three-term-decomposition/PROOF.md"
+    },
+    {
+      "file": "inputs/2761/PROOF.md",
+      "pr": 2761,
+      "commit": "5b10bd057c51dcbfc0fe87fe9ffe247f73ba025c",
+      "path": "analysis/frozen-signed-affine-conductor-tail/PROOF.md",
+      "sha256": "5c156aae3be7e9543b80335429fab1bf8bf0a7bd33e682ad614abc098a25bda9",
+      "role": "Original clipping, posterior, pair-sum and safe moment normalization",
+      "url": "https://github.com/Samsen879/a303656/blob/5b10bd057c51dcbfc0fe87fe9ffe247f73ba025c/analysis/frozen-signed-affine-conductor-tail/PROOF.md"
+    },
+    {
+      "file": "inputs/2761/verify.py",
+      "pr": 2761,
+      "commit": "5b10bd057c51dcbfc0fe87fe9ffe247f73ba025c",
+      "path": "analysis/frozen-signed-affine-conductor-tail/verify.py",
+      "sha256": "a35960ee3139a8e71b1669f4574eb4214f44e7eb772e95a0130f0332221deb3c",
+      "role": "Exact mark functions used by the finite replay",
+      "url": "https://github.com/Samsen879/a303656/blob/5b10bd057c51dcbfc0fe87fe9ffe247f73ba025c/analysis/frozen-signed-affine-conductor-tail/verify.py"
+    },
+    {
+      "file": "inputs/2767/PROOF.md",
+      "pr": 2767,
+      "commit": "7fd8b698f2bde28bc2878f742ce936a6373f1f6f",
+      "path": "analysis/frozen-degree-one-conditional-projection/PROOF.md",
+      "sha256": "b8c00818d6c063b12d30d791ffa86c818a43dcbbd68cb02cb82812a4a712b587",
+      "role": "Frozen affine degree-one normalization and scope",
+      "url": "https://github.com/Samsen879/a303656/blob/7fd8b698f2bde28bc2878f742ce936a6373f1f6f/analysis/frozen-degree-one-conditional-projection/PROOF.md"
+    },
+    {
+      "file": "inputs/2646/SIGNED_BONFERRONI_CAP.md",
+      "pr": 2646,
+      "commit": "58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e",
+      "path": "analysis/l20-adaptive-signed-bonferroni/SIGNED_BONFERRONI_CAP.md",
+      "sha256": "387dc83f503f4be64685cf23270e4473b4190cf7f367dafada696399cf4146a0",
+      "role": "Original safe cap, transfer charge and sign of physical square",
+      "url": "https://github.com/Samsen879/a303656/blob/58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e/analysis/l20-adaptive-signed-bonferroni/SIGNED_BONFERRONI_CAP.md"
+    },
+    {
+      "file": "inputs/2646/SIGNED_BONFERRONI_TRANSFER.md",
+      "pr": 2646,
+      "commit": "58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e",
+      "path": "analysis/l20-adaptive-signed-bonferroni/SIGNED_BONFERRONI_TRANSFER.md",
+      "sha256": "85f4e9ad4a451710c07b9a84964b1e893f620bca28c5027bffc1bc12b6f4495c",
+      "role": "Original full-modulus physical transfer and both endpoints",
+      "url": "https://github.com/Samsen879/a303656/blob/58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e/analysis/l20-adaptive-signed-bonferroni/SIGNED_BONFERRONI_TRANSFER.md"
+    },
+    {
+      "file": "inputs/2775/PROOF.md",
+      "pr": 2775,
+      "commit": "c8e2b8be60ff08fe00d0a9f79daad0004cae5521",
+      "path": "analysis/frozen-joint-affine-clipping-first-variation/PROOF.md",
+      "sha256": "b9ba76069d23612c7b4f57fe10aa5b787e1de8fd8a33879b3ae05e7cfda6abb9",
+      "role": "Joint affine and clipping first variation bound",
+      "url": "https://github.com/Samsen879/a303656/blob/c8e2b8be60ff08fe00d0a9f79daad0004cae5521/analysis/frozen-joint-affine-clipping-first-variation/PROOF.md"
+    },
+    {
+      "file": "inputs/2775/REPLAY.txt",
+      "pr": 2775,
+      "commit": "c8e2b8be60ff08fe00d0a9f79daad0004cae5521",
+      "path": "analysis/frozen-joint-affine-clipping-first-variation/REPLAY.txt",
+      "sha256": "e78f06fe7b24117dd1c528412e0f47a28121402e5ba9e84d0f0c926b8f1604e1",
+      "role": "Exact #2775 arithmetic receipt",
+      "url": "https://github.com/Samsen879/a303656/blob/c8e2b8be60ff08fe00d0a9f79daad0004cae5521/analysis/frozen-joint-affine-clipping-first-variation/REPLAY.txt"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Root ran sha256sum -c SHA256SUMS and python3 -B verify_two_factor.py from a clean extraction.
+Both physical seven-row controls and both out-of-height controls passed as advertised.
+Counts by move: 7120 exchange, 3159 both-add, 3916 both-remove. 1086 survived the local tests.
+Raw lookups 15988686848; certified bounded lookups 55035648; matching tuple count 0.
+Subset certificate hash 95520c6380b00c54efbc415fff51bef9536f00d9455d7c8a5b3d1b7205c52e7d.
+Empty result hash 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945.

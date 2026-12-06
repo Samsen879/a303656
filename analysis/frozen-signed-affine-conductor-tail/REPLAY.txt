@@ -1,0 +1,6 @@
+control 12: d_Z=2040961/10404000 center=-1011721310197/559010431350000 clip=6057059418419/4024875105720000
+control 86: d_Z=1120669/5508000 center=119142878131117/20124375528600000 clip=-2850155361839/591893397900000
+native threshold formula: both signs and both literal low representatives checked
+pair kernel < 553/100000000000, affine degree >=2 < 9/625000
+safe center tolerance 21311483782151; remaining affine-one+clip tolerance 6911483782151 (1e-18 ticks)
+PASS: marked adaptive control, affine conductor identity, and safe rational tail

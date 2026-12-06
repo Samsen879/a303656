@@ -1,0 +1,43 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+ClockLift.lean: OK
+ClockTower.lean: OK
+ValuationShells.lean: OK
+PeriodicCounts.lean: OK
+RootFiberTruncation.lean: OK
+TruncationControls.lean: OK
+TruncationReplay.lean: OK
+README.md: OK
+replay.sh: OK
+'MovingOffset.PeriodicTruncation.periodicPrefix' depends on axioms: [propext]
+'MovingOffset.PeriodicTruncation.periodicWindow' depends on axioms: [propext, Quot.sound]
+'MovingOffset.PeriodicTruncation.periodicTruncationBound' depends on axioms: [propext, Quot.sound]
+'MovingOffset.PeriodicTruncation.RootFiberUnion.shell_iff' depends on axioms: [propext, Quot.sound]
+'MovingOffset.PeriodicTruncation.RootFiberUnion.policySandwich' depends on axioms: [propext, Quot.sound]
+'MovingOffset.PeriodicTruncation.RootFiberUnion.shellCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.PeriodicTruncation.RootFiberUnion.zeroInCap' depends on axioms: [propext, Quot.sound]
+'MovingOffset.PeriodicTruncation.RootFiberUnion.lowerPeriodic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MovingOffset.PeriodicTruncation.RootFiberUnion.capPrefix_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MovingOffset.PeriodicTruncation.RootFiberUnion.capMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.PeriodicTruncation.RootFiberUnion.capWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingOffset.PeriodicTruncation.RootFiberUnion.truncationBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MovingOffset.PeriodicTruncation.RootFiberUnion.scaledTruncationBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TruncationControls.observedPolicy' depends on axioms: [propext, Quot.sound]
+'TruncationControls.twoGenuineRows' depends on axioms: [propext]
+'TruncationControls.explicitEndpointControl' depends on axioms: [propext]
+'TruncationControls.boundIsTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TruncationControls.scaledControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TruncationControls.zeroCounterexample' depends on axioms: [propext]
+Period / lower mass / cap mass = 36 / 4 / 2
+Left and right endpoint corrections (lower, cap) = (1, 1) / (0, 0)
+[12,45) lower / actual / cap = (3, (4, 1)), scaled deviation = 12
+[12,46) cap = 2
+[12,35) / [12,36) actual = (3, 4), value at 35 = 0
+PASS finite root-fiber truncation bound, kernel axiom audit, and executable controls

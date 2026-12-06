@@ -1,0 +1,8 @@
+Exact finite Möbius sums checked with real cuts and shared fixed factors.
+All reduced mod-15 classes and the four native mod-4 lifts have the pinned factors.
+Signed bounded-variation test keeps a singleton spike and all four endpoint conventions.
+Native (2,10), n=308, chart E: g=2, A=8, actual weight=4, exact physical endpoints.
+Native (4,14), n=248, chart O: g=1, A=20, actual weight=16, exact physical endpoints.
+Native (2,652), n=2828, chart O: g=13, A=5, actual weight=4, exact physical endpoints.
+Native (2,652), n=3548, chart O: g=5, A=16, actual weight=16, exact physical endpoints.
+Negative native controls: unit-only main factor gives 5/192 instead of 1/48, and division modulo 60 loses A=16.

@@ -1,0 +1,47 @@
+A303656 #2646 signed conductor increment
+Repository Samsen879/a303656. Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Read-only PR metadata checked on 2026-12-02. Pins are PR head commits.
+
+#2646 58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e
+https://github.com/Samsen879/a303656/pull/2646
+Original safe and physical strict caps at X >= 2^290000000, respectively
+203858810181591795/10^18 and 203805795756262130/10^18.
+Inputs used: p-level survivor gate with full Gaussian prime powers, mixed
+transfer, frozen raw/head moments, fresh reciprocal envelope and signed ledger.
+
+#2637 67ee32648cffd8ed4fd929fecf1aaf3f8f3c3b81
+https://github.com/Samsen879/a303656/pull/2637
+Later safe and physical strict caps at X >= 2^293000000, respectively
+201406632677868988/10^18 and 201353924148355917/10^18. No substitution.
+
+#2623 6158cb21dc90a036e1ca2f34ae3afcf9071a33d4
+https://github.com/Samsen879/a303656/pull/2623
+Original retained modulus inherited by #2637 and #2646.
+
+#2464 7a17d31d63a3491045ef627e0dc6ffeddf24155a
+https://github.com/Samsen879/a303656/pull/2464
+Adaptive switch keyed to the actual weighted low projection.
+
+#2465 8c3ce0f59043957f4b956d0f3e1528f125435434
+https://github.com/Samsen879/a303656/pull/2465
+Audited inverse-moment and native low-window dependencies.
+
+The #2646 repository paths are under analysis/l20-adaptive-signed-bonferroni/.
+The equivalent staged filenames are listed below.
+
+Original source bytes (SHA-256, then workspace path)
+387dc83f503f4be64685cf23270e4473b4190cf7f367dafada696399cf4146a0  a303656-stage-L20-ranked/SIGNED_BONFERRONI_CAP.md
+85f4e9ad4a451710c07b9a84964b1e893f620bca28c5027bffc1bc12b6f4495c  a303656-stage-L20-ranked/SIGNED_BONFERRONI_TRANSFER.md
+d810c0df76a120282e7d2cce07fe8213a8456a6f1b6fba1265a9fcec706b47bb  a303656-stage-L20-ranked/SIGNED_BONFERRONI_STRICT_ROOT.txt
+a6e9f1087eae97fea97db73e15ae2d0d317b23a539aa564f80d2bf7b14c021ab  a303656-stage-L20-ranked/replay_signed_bonferroni.py
+e4b1f7e2e1b6748b7973106626f89d6fbab923ca1645a99dd7aa9dc6f653d9ce  a303656-stage-anchored-ordered-second-moment/PROOF.md
+bbd14ebe68d9c97283920913ebcfe63ddd234f786d43429a35735c76f5e64e22  a303656-stage-low-order-predictor-joint-envelope/pinned/ADAPTIVE_SOFT_SQUARE_PROOF.md
+5c9dc063d4c2db222f0bc348f5dc4368887555b24a4cc5546a370ca9c24b49aa  a303656-codex-audit/updates/wave-284/README.md
+3db6c25cdb474bb82561334cdc00a1077bcc2580a01b92cd9356ff208d561204  a303656-codex-audit/updates/wave-286/README.md
+c582488206e5ce517d43a0885154771207640f252b30854abd77027a6cb5a8e5  a303656-codex-audit/updates/wave-311/README.md
+e50d2a0f0b8e0d520454a23c3d99deff79c0d0913e5599f2b83fd778a4731a10  /workspace/shared/a303656-stage-2646-substitution-obstruction/SHA256SUMS
+
+The anchored proof is cited solely for the posterior normalization. No unsigned
+envelope from #2746 or #2749 enters the new decomposition or its budget.
+The earlier substitution-obstruction verifier records the A interval and the
+once-rounded payment directly from the SHA-pinned original scaler.
