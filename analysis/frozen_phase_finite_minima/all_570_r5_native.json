@@ -1,0 +1,892 @@
+{
+  "N0_definition": "3**540+5**270+7986363",
+  "rank14_unitary_divisor": "15723313745064646743067",
+  "original_rank19": {
+    "x": "599897200366067856329526934199224695322220806134214082693321720455211399614784968069852428907134472952975626257745763245963297714",
+    "y": "286669866991340395471136606258910668277187414441475385063186268622794227145581448166532975043313964296564389381268813176748259071"
+  },
+  "same_G_positive_controls": [
+    {
+      "rank": 7,
+      "k": 1490,
+      "x": "464603190175228292791403061024773685030945986493114862673193802901198693565823029719220412301509832103565275877687152191928472800",
+      "y": "475605024497092135348261819375149161205664185065208164817574101631337471399657861911323060531527389255363295389833887835406415439",
+      "root_base": 3
+    },
+    {
+      "rank": 14,
+      "k": 1684808,
+      "x": "663422705715207629438192972085277819977802136593357503726484787487297909970092428031884950676567119666983659042434088406026800683",
+      "y": "43892791998139876731414853138682146904514474499317255513024024419998460439007645724937036912354469427834834359157465488438923348",
+      "root_base": 3
+    },
+    {
+      "rank": 19,
+      "k": 934313862,
+      "x": "663854381550991790838557217147948471559502510388215473414445543631100566730651782017542899814104702828519772559753046689787522841",
+      "y": "36791625995994904262945078736464911370502787900981392526554467153142647769320685869859553691854243324840219877422673849615134870",
+      "root_base": 2
+    }
+  ],
+  "old_partial_positive_control": {
+    "target": "3986581515945046019980668761362641508399495149167338279697265568162909137782032401293538633315905613878401403685086043315136673844851127138524253785416383077050337750920375517683732582537469128373515617143617704209539959310776485563881832174464046741904123485",
+    "rank": 33,
+    "x": "1949437722853003834448031470457669685704500370447304783821651882155332188459496803034611548401315761202552949618797555930111352747",
+    "y": "431594810745844152909876887818837803643922744625180863118219645668048397597044078339069530461295046617862865926850815120167251362"
+  },
+  "negative_partial": {
+    "target": "28978314725157678253972410849588949433812568478843927481582759837940946707883586932288560329247785451780682121837764968178006163945079176751249906720350987333567423937728385438449100975285982746526348653528264908736917768847070335051564463706901367954323101",
+    "negative_witnesses": [
+      {
+        "rank": 7,
+        "prime": 983,
+        "valuation": 1
+      },
+      {
+        "rank": 14,
+        "prime": 1511,
+        "valuation": 1
+      },
+      {
+        "rank": 19,
+        "prime": 1091,
+        "valuation": 1
+      },
+      {
+        "rank": 20,
+        "prime": 1823,
+        "valuation": 1
+      },
+      {
+        "rank": 22,
+        "prime": 2887,
+        "valuation": 1
+      },
+      {
+        "rank": 25,
+        "prime": 1087,
+        "valuation": 1
+      },
+      {
+        "rank": 28,
+        "prime": 4159,
+        "valuation": 1
+      },
+      {
+        "rank": 32,
+        "prime": 1627,
+        "valuation": 1
+      },
+      {
+        "rank": 33,
+        "prime": 2087,
+        "valuation": 1
+      },
+      {
+        "rank": 34,
+        "prime": 126079,
+        "valuation": 1
+      },
+      {
+        "rank": 36,
+        "prime": 2887,
+        "valuation": 1
+      },
+      {
+        "rank": 58,
+        "prime": 19927,
+        "valuation": 1
+      },
+      {
+        "rank": 59,
+        "prime": 4591,
+        "valuation": 1
+      },
+      {
+        "rank": 60,
+        "prime": 114691,
+        "valuation": 1
+      },
+      {
+        "rank": 61,
+        "prime": 19927,
+        "valuation": 1
+      },
+      {
+        "rank": 64,
+        "prime": 19927,
+        "valuation": 1
+      },
+      {
+        "rank": 65,
+        "prime": 1723,
+        "valuation": 1
+      },
+      {
+        "rank": 67,
+        "prime": 19927,
+        "valuation": 1
+      },
+      {
+        "rank": 68,
+        "prime": 41887,
+        "valuation": 1
+      },
+      {
+        "rank": 70,
+        "prime": 19927,
+        "valuation": 1
+      },
+      {
+        "rank": 71,
+        "unitary_divisor": "822278851"
+      },
+      {
+        "rank": 72,
+        "prime": 911,
+        "valuation": 1
+      },
+      {
+        "rank": 73,
+        "prime": 19927,
+        "valuation": 1
+      },
+      {
+        "rank": 74,
+        "prime": 4591,
+        "valuation": 1
+      },
+      {
+        "rank": 76,
+        "prime": 19927,
+        "valuation": 1
+      },
+      {
+        "rank": 87,
+        "prime": 4159,
+        "valuation": 1
+      },
+      {
+        "rank": 94,
+        "prime": 19531,
+        "valuation": 1
+      },
+      {
+        "rank": 97,
+        "prime": 1171,
+        "valuation": 1
+      },
+      {
+        "rank": 99,
+        "unitary_divisor": "54356892671"
+      },
+      {
+        "rank": 103,
+        "prime": 1511,
+        "valuation": 1
+      },
+      {
+        "rank": 104,
+        "prime": 3851,
+        "valuation": 1
+      },
+      {
+        "rank": 107,
+        "prime": 1823,
+        "valuation": 1
+      },
+      {
+        "rank": 109,
+        "prime": 31051,
+        "valuation": 1
+      },
+      {
+        "rank": 110,
+        "prime": 2024387,
+        "valuation": 1
+      },
+      {
+        "rank": 114,
+        "prime": 8779,
+        "valuation": 1
+      },
+      {
+        "rank": 115,
+        "prime": 3851,
+        "valuation": 1
+      },
+      {
+        "rank": 119,
+        "prime": 1847,
+        "valuation": 1
+      },
+      {
+        "rank": 120,
+        "prime": 1367,
+        "valuation": 1
+      },
+      {
+        "rank": 122,
+        "prime": 526139,
+        "valuation": 1
+      },
+      {
+        "rank": 124,
+        "prime": 2203,
+        "valuation": 1
+      },
+      {
+        "rank": 146,
+        "prime": 1171,
+        "valuation": 1
+      },
+      {
+        "rank": 149,
+        "prime": 2251,
+        "valuation": 1
+      },
+      {
+        "rank": 151,
+        "prime": 19927,
+        "valuation": 1
+      },
+      {
+        "rank": 158,
+        "prime": 57787,
+        "valuation": 1
+      },
+      {
+        "rank": 161,
+        "prime": 907,
+        "valuation": 1
+      },
+      {
+        "rank": 162,
+        "prime": 1327,
+        "valuation": 1
+      },
+      {
+        "rank": 163,
+        "prime": 911,
+        "valuation": 1
+      },
+      {
+        "rank": 165,
+        "prime": 4159,
+        "valuation": 1
+      },
+      {
+        "rank": 166,
+        "prime": 3079,
+        "valuation": 1
+      },
+      {
+        "rank": 167,
+        "prime": 4591,
+        "valuation": 1
+      },
+      {
+        "rank": 171,
+        "prime": 30871,
+        "valuation": 1
+      },
+      {
+        "rank": 176,
+        "prime": 887,
+        "valuation": 1
+      },
+      {
+        "rank": 177,
+        "prime": 1823,
+        "valuation": 1
+      },
+      {
+        "rank": 198,
+        "prime": 3258667,
+        "valuation": 1
+      },
+      {
+        "rank": 201,
+        "prime": 14843,
+        "valuation": 1
+      },
+      {
+        "rank": 202,
+        "prime": 983,
+        "valuation": 1
+      },
+      {
+        "rank": 204,
+        "prime": 1627,
+        "valuation": 1
+      },
+      {
+        "rank": 206,
+        "prime": 1223,
+        "valuation": 1
+      },
+      {
+        "rank": 208,
+        "prime": 8287,
+        "valuation": 1
+      },
+      {
+        "rank": 209,
+        "prime": 907,
+        "valuation": 1
+      },
+      {
+        "rank": 210,
+        "prime": 887,
+        "valuation": 1
+      },
+      {
+        "rank": 211,
+        "prime": 2851,
+        "valuation": 1
+      },
+      {
+        "rank": 213,
+        "prime": 1171,
+        "valuation": 1
+      },
+      {
+        "rank": 215,
+        "prime": 1223,
+        "valuation": 1
+      },
+      {
+        "rank": 216,
+        "prime": 14843,
+        "valuation": 1
+      },
+      {
+        "rank": 217,
+        "prime": 4051,
+        "valuation": 1
+      },
+      {
+        "rank": 218,
+        "prime": 114643,
+        "valuation": 1
+      },
+      {
+        "rank": 219,
+        "prime": 47287,
+        "valuation": 1
+      },
+      {
+        "rank": 222,
+        "prime": 2786363,
+        "valuation": 1
+      },
+      {
+        "rank": 226,
+        "prime": 1171,
+        "valuation": 1
+      },
+      {
+        "rank": 230,
+        "prime": 2851,
+        "valuation": 1
+      },
+      {
+        "rank": 234,
+        "prime": 16927,
+        "valuation": 1
+      },
+      {
+        "rank": 236,
+        "prime": 1063,
+        "valuation": 1
+      },
+      {
+        "rank": 240,
+        "prime": 18671,
+        "valuation": 1
+      },
+      {
+        "rank": 257,
+        "prime": 907,
+        "valuation": 1
+      },
+      {
+        "rank": 264,
+        "unitary_divisor": "15822011"
+      },
+      {
+        "rank": 266,
+        "prime": 49199,
+        "valuation": 1
+      },
+      {
+        "rank": 268,
+        "prime": 19927,
+        "valuation": 1
+      },
+      {
+        "rank": 269,
+        "unitary_divisor": "10886072767"
+      },
+      {
+        "rank": 276,
+        "prime": 2887,
+        "valuation": 1
+      },
+      {
+        "rank": 278,
+        "prime": 3079,
+        "valuation": 1
+      },
+      {
+        "rank": 282,
+        "prime": 1171,
+        "valuation": 1
+      },
+      {
+        "rank": 286,
+        "prime": 1723,
+        "valuation": 1
+      },
+      {
+        "rank": 287,
+        "prime": 1087,
+        "valuation": 1
+      },
+      {
+        "rank": 292,
+        "prime": 1223,
+        "valuation": 1
+      },
+      {
+        "rank": 293,
+        "prime": 19531,
+        "valuation": 1
+      },
+      {
+        "rank": 295,
+        "prime": 1171,
+        "valuation": 1
+      },
+      {
+        "rank": 296,
+        "prime": 145307,
+        "valuation": 1
+      },
+      {
+        "rank": 297,
+        "prime": 3079,
+        "valuation": 1
+      },
+      {
+        "rank": 298,
+        "unitary_divisor": "1495023407"
+      },
+      {
+        "rank": 300,
+        "prime": 5791,
+        "valuation": 1
+      },
+      {
+        "rank": 312,
+        "prime": 15287,
+        "valuation": 1
+      },
+      {
+        "rank": 319,
+        "prime": 14843,
+        "valuation": 1
+      },
+      {
+        "rank": 327,
+        "prime": 1208843,
+        "valuation": 1
+      },
+      {
+        "rank": 333,
+        "prime": 2203,
+        "valuation": 1
+      },
+      {
+        "rank": 339,
+        "prime": 54419,
+        "valuation": 1
+      },
+      {
+        "rank": 340,
+        "prime": 2251,
+        "valuation": 1
+      },
+      {
+        "rank": 341,
+        "prime": 1063,
+        "valuation": 1
+      },
+      {
+        "rank": 343,
+        "prime": 919,
+        "valuation": 1
+      },
+      {
+        "rank": 347,
+        "prime": 2851,
+        "valuation": 1
+      },
+      {
+        "rank": 349,
+        "prime": 4159,
+        "valuation": 1
+      },
+      {
+        "rank": 350,
+        "prime": 2239,
+        "valuation": 1
+      },
+      {
+        "rank": 354,
+        "prime": 31051,
+        "valuation": 1
+      },
+      {
+        "rank": 359,
+        "prime": 8623,
+        "valuation": 1
+      },
+      {
+        "rank": 360,
+        "prime": 919,
+        "valuation": 1
+      },
+      {
+        "rank": 364,
+        "prime": 29587,
+        "valuation": 1
+      },
+      {
+        "rank": 366,
+        "prime": 1103,
+        "valuation": 1
+      },
+      {
+        "rank": 368,
+        "unitary_divisor": "4815343699"
+      },
+      {
+        "rank": 370,
+        "prime": 94651,
+        "valuation": 1
+      },
+      {
+        "rank": 374,
+        "prime": 983,
+        "valuation": 1
+      },
+      {
+        "rank": 376,
+        "prime": 2887,
+        "valuation": 1
+      },
+      {
+        "rank": 407,
+        "prime": 755551,
+        "valuation": 1
+      },
+      {
+        "rank": 409,
+        "prime": 280451,
+        "valuation": 1
+      },
+      {
+        "rank": 410,
+        "unitary_divisor": "10684662187230907"
+      },
+      {
+        "rank": 412,
+        "prime": 755551,
+        "valuation": 1
+      },
+      {
+        "rank": 413,
+        "prime": 387631,
+        "valuation": 1
+      },
+      {
+        "rank": 414,
+        "prime": 1356143,
+        "valuation": 1
+      },
+      {
+        "rank": 417,
+        "prime": 755551,
+        "valuation": 1
+      },
+      {
+        "rank": 418,
+        "prime": 4051,
+        "valuation": 1
+      },
+      {
+        "rank": 419,
+        "unitary_divisor": "2321522443"
+      },
+      {
+        "rank": 420,
+        "prime": 1087,
+        "valuation": 1
+      },
+      {
+        "rank": 422,
+        "prime": 755551,
+        "valuation": 1
+      },
+      {
+        "rank": 423,
+        "prime": 83399,
+        "valuation": 1
+      },
+      {
+        "rank": 424,
+        "prime": 1367,
+        "valuation": 1
+      },
+      {
+        "rank": 425,
+        "prime": 1185703,
+        "valuation": 1
+      },
+      {
+        "rank": 427,
+        "prime": 755551,
+        "valuation": 1
+      },
+      {
+        "rank": 428,
+        "prime": 387631,
+        "valuation": 1
+      },
+      {
+        "rank": 430,
+        "prime": 1158683,
+        "valuation": 1
+      },
+      {
+        "rank": 432,
+        "prime": 755551,
+        "valuation": 1
+      },
+      {
+        "rank": 433,
+        "prime": 2203,
+        "valuation": 1
+      },
+      {
+        "rank": 434,
+        "prime": 1511,
+        "valuation": 1
+      },
+      {
+        "rank": 436,
+        "prime": 19927,
+        "valuation": 1
+      },
+      {
+        "rank": 440,
+        "prime": 4591,
+        "valuation": 1
+      },
+      {
+        "rank": 444,
+        "prime": 3923,
+        "valuation": 1
+      },
+      {
+        "rank": 446,
+        "prime": 2851,
+        "valuation": 1
+      },
+      {
+        "rank": 448,
+        "prime": 69763,
+        "valuation": 1
+      },
+      {
+        "rank": 450,
+        "prime": 919,
+        "valuation": 1
+      },
+      {
+        "rank": 464,
+        "prime": 23039,
+        "valuation": 1
+      },
+      {
+        "rank": 471,
+        "prime": 887,
+        "valuation": 1
+      },
+      {
+        "rank": 480,
+        "unitary_divisor": "26847183899"
+      },
+      {
+        "rank": 485,
+        "prime": 1627,
+        "valuation": 1
+      },
+      {
+        "rank": 490,
+        "prime": 1091,
+        "valuation": 1
+      },
+      {
+        "rank": 492,
+        "prime": 16319,
+        "valuation": 1
+      },
+      {
+        "rank": 495,
+        "prime": 3851,
+        "valuation": 1
+      },
+      {
+        "rank": 500,
+        "prime": 25411,
+        "valuation": 1
+      },
+      {
+        "rank": 501,
+        "prime": 40543,
+        "valuation": 1
+      },
+      {
+        "rank": 508,
+        "prime": 1091,
+        "valuation": 1
+      },
+      {
+        "rank": 509,
+        "unitary_divisor": "232407668460899226938641639"
+      },
+      {
+        "rank": 511,
+        "prime": 25411,
+        "valuation": 1
+      },
+      {
+        "rank": 512,
+        "prime": 3023,
+        "valuation": 1
+      },
+      {
+        "rank": 513,
+        "prime": 1723,
+        "valuation": 1
+      },
+      {
+        "rank": 514,
+        "prime": 2251,
+        "valuation": 1
+      },
+      {
+        "rank": 515,
+        "prime": 6659,
+        "valuation": 1
+      },
+      {
+        "rank": 517,
+        "prime": 3851,
+        "valuation": 1
+      },
+      {
+        "rank": 518,
+        "prime": 4019,
+        "valuation": 1
+      },
+      {
+        "rank": 522,
+        "prime": 25411,
+        "valuation": 1
+      },
+      {
+        "rank": 524,
+        "prime": 5167,
+        "valuation": 1
+      },
+      {
+        "rank": 526,
+        "prime": 5167,
+        "valuation": 1
+      },
+      {
+        "rank": 528,
+        "prime": 5167,
+        "valuation": 1
+      },
+      {
+        "rank": 532,
+        "prime": 5167,
+        "valuation": 1
+      },
+      {
+        "rank": 534,
+        "prime": 5167,
+        "valuation": 1
+      },
+      {
+        "rank": 536,
+        "prime": 5167,
+        "valuation": 1
+      },
+      {
+        "rank": 538,
+        "prime": 5167,
+        "valuation": 1
+      },
+      {
+        "rank": 540,
+        "prime": 5167,
+        "valuation": 1
+      },
+      {
+        "rank": 558,
+        "prime": 19531,
+        "valuation": 1
+      }
+    ],
+    "remaining_ranks": [
+      27,
+      30,
+      62,
+      69,
+      108,
+      112,
+      113,
+      117,
+      118,
+      157,
+      172,
+      191,
+      212,
+      223,
+      225,
+      274,
+      281,
+      290,
+      337,
+      342,
+      346,
+      348,
+      352,
+      355,
+      363,
+      486,
+      494,
+      504,
+      507,
+      510,
+      519,
+      521,
+      539
+    ]
+  }
+}
