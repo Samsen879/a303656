@@ -1,0 +1,37 @@
+A303656 #3676–#3681 | read-only immutable theorem and certificate audit
+
+PASS: six open unmerged draft heads double-read against frozen main. #3680 exact published maintenance head b93806b0f812f6c08a4f822b901fe635c7f5c26f.
+PASS: 56 exact Git blob identities, byte counts and SHA-256 digests (36 cutoff/baseline, 20 pinned predecessor files).
+PASS: six package manifests, selected pinned predecessor byte hashes, exact #2217 input SHA and Git blob, and vendored matrix source identity.
+
+Fresh published finite replays: all exit 0, byte-identical stdout.
+PR    bytes    SHA-256                                                            filename
+3676    201    6c4b8d1ae0b8b7bf62d659a8ef6ee11af123b742cf367b32c7820e4dd7aaff01  REPLAY.txt
+3677    186    a892e5af2d055a54c13e88f9a0e482e44195176947d158797db407526e9f2b78  replay.out
+3679    396    5d9c840f041792ac8e98c75e4a96a023f835a5f8715eb13dd1a9d9dbd3143b16  receipt.json
+3681    208    c2de900ed65d84a3fbea84ecdf227867006004fa738161fcb71716bc363d08ac  replay.out
+
+Reproduce in each immutable source package with set -o pipefail:
+#3676 python3 -I -B -O replay.py | cmp - REPLAY.txt
+#3677 python3 -I -B replay.py | cmp - replay.out
+#3679 python3 -I -B replay.py LITERAL_2217.py | cmp - receipt.json
+#3681 python3 -I -B replay.py | cmp - replay.out
+#3676 additionally python3 -I -B independent.py, stdout SHA-256 e2b72fe8ddc540ed28a5758e744b1d618dc376aa8622ac67d9bd558bf4e52e38. This checks finite square classes and prescribed characters.
+#3679 LITERAL_2217.py is the exact input in sources.json at #2217 head 1d86172c73d27378b2fe492e37253ed31b9d05ba.
+
+Root cold PASS: #3678 official Lean 4.28.0 Std from immutable public source directories.
+CORE_OUTPUT.txt: 12 axiom rows, SHA-256 e811320b08735d4c15b3dd3bca494730db786edb012c82d3fa46d3a1a766541c
+REPAIR_OUTPUT.txt: 5 axiom rows, SHA-256 178a4046355cbcdb6b6df0c5960db6aace60a55886b2fd65df2d0563195ef5a6
+bash replay.sh UNIFORM NESTED CLASSIFICATION MENU SPARSE NORM FRESHNESS CLOCK FAMILY ORDERBOX REPAIR
+bash replay.sh --core
+This audit read all eleven pinned dependency manifests, checked archive pins, exact source and log hashes and replay shell syntax. No local Lean executable was available.
+
+Independent exact checks: python3 -I -B spotcheck.py
+Pass the exact LITERAL_2217.py path as an optional argument to include the fixed-plus quadratic control.
+native isolated 53: actual phases (21, 10, 39) (5, 0, 13) forced (21, 10, 3)
+native Pell repair: exact order 23782 depth-one units [92, 6, 13]
+actual sharp overlap width 1/256, left included, right excluded, phase 73
+actual sharp overlap width 1/256, left included, right excluded, phase 181
+fixed plus selects the single 13-divisible norm, reflected root rejected
+
+Finite arithmetic checks do not simulate the infinite Chebotarev set or numerically integrate the asserted RMS. No later PRs or GitHub writes.
