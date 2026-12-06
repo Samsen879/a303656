@@ -1,0 +1,85 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "sources": [
+    {
+      "pr": 367,
+      "commit": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "path": "analysis/.r12_weighted_integration/README.md",
+      "git_blob": "fc5fb53ec00a6bd12580458231ecf0391d9a9a8a",
+      "replay_filename": "367-README.md"
+    },
+    {
+      "pr": 374,
+      "commit": "a0247aca327a327150169d6fefac1d7e8fad4c0a",
+      "path": "analysis/.r12_finite_x_transfer/README.md",
+      "git_blob": "4e36e4471651daa10aa1d048215c1cf3c1235fa3",
+      "replay_filename": "374-README.md"
+    },
+    {
+      "pr": 1548,
+      "commit": "635fd6d6e473fec8aa9da730e89c61599eefafb4",
+      "path": "analysis/actual-gaussian-shift-effective-raw-moment/README.md",
+      "git_blob": "3c3591b31ea749a22415f3dbfa483834eb3fed33",
+      "replay_filename": "1548-README.md"
+    },
+    {
+      "pr": 1548,
+      "commit": "635fd6d6e473fec8aa9da730e89c61599eefafb4",
+      "path": "analysis/actual-gaussian-shift-effective-raw-moment/proof-audit.md",
+      "git_blob": "e6f228a637a1a9c0611395c0f06bb898d77db8e5",
+      "replay_filename": "1548-proof-audit.md"
+    },
+    {
+      "pr": 1554,
+      "commit": "33b511ddb2d163010b53ed2c326597209340b4e0",
+      "path": "analysis/effective-real-window-worst-two-residue-classes/README.md",
+      "git_blob": "1161159a3e7fb00c043ec8e906822f58a44fbc3e",
+      "replay_filename": "1554-README.md"
+    },
+    {
+      "pr": 197,
+      "commit": "9fdecea0dffc32192dba31318407beedea1d32eb",
+      "path": "analysis/r9_actual_gaussian_correlation/README.md",
+      "git_blob": "a6f88a0b1ef5ff325c396ce36267ca269a3bc629",
+      "replay_filename": "197-README.md"
+    },
+    {
+      "pr": 3395,
+      "commit": "85326a30f1182ce91429689b61cb1697537bb9b2",
+      "path": "analysis/r7-06-complete-gauss-endpoint-transport/PROOF.md",
+      "git_blob": "5721f1446c89e8ccc1c6e795460ca1dcd929da9d",
+      "replay_filename": "3395-PROOF.md"
+    },
+    {
+      "pr": 3503,
+      "commit": "75fc37da3a9104c94288eb4198037b5515d198dd",
+      "path": "analysis/index-367-exact-finite-moment-threshold/PROOF.md",
+      "git_blob": "525838582e66720dc81490755eabfe467f9bd88a",
+      "replay_filename": "3503-PROOF.md"
+    }
+  ],
+  "criterion_pr": 3503,
+  "status": "exact quantitative insufficiency of the named literal additive budget",
+  "domain": {
+    "minimum": "e^9",
+    "maximum": "2^(320*2^257-13856)",
+    "d": [
+      1,
+      216
+    ],
+    "profile": "all eligible #374 mean lower envelopes"
+  },
+  "numerical_control": {
+    "real_X": "2^(2^77)+1/2",
+    "A_mod_216": 184,
+    "global": "A+1",
+    "slice_offsets": {
+      "23": 1,
+      "71": 1,
+      "131": 1,
+      "179": 0
+    }
+  },
+  "limited_to": "literal #1548/#1554 ambient raw bound combined with #374 cell lower means and #3503 discrete threshold; not an obstruction to other certificates"
+}
