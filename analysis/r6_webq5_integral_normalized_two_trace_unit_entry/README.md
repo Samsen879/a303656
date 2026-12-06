@@ -1,0 +1,5 @@
+# Original full H91 B: exact normalized unit-ideal entry
+
+Web Pro R6 Q5 turns the original two-trace test in the actual nonmaximal integer quadratic order into the scalar-1 normalized pair. This is an exact equality of integral ideals for every inverse-index representative and retains the actual origin (not a stationary shift). The two fixed P/K factors carry true certificates and can be removed by explicit division-free integer identities. The remaining variable order is unresolved: **full H_B is UNKNOWN**.
+
+Source archive Q5_H91_evidence.zip SHA-256 d03aef8327c8f02071b8359c31fff3ccb602dfc69fa12a7f1b5e7721ccfa244a. Root independently ran the native companion-matrix replay and full primary suite from the actual source archive. The proof establishes integer identities; finite controls alone are not a universal certificate. This draft includes the mathematical proof and independent normalized checker; the full source archive has the separate gate compiler and exact proof-aware positive/negative controls.
