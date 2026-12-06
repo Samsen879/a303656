@@ -1,0 +1,592 @@
+{
+  "schema": "a303656-theorem-index-delta-v1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "baseline": {
+    "pr": 3704,
+    "head": "964dc1637e47876087f6380c4599dfe1403b360d",
+    "path": "analysis/index-delta-3694-3699/INDEX.md",
+    "status": "maintenance readback only"
+  },
+  "cutoff": [
+    3701,
+    3707
+  ],
+  "research": [
+    3701,
+    3702,
+    3703,
+    3705,
+    3706,
+    3707
+  ],
+  "unchanged_priorities": [
+    367,
+    356,
+    693,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774
+  ],
+  "flagship": {
+    "pr": 3599,
+    "head": "f11183a12389ff8662b000f7310f55f533f279a4",
+    "scope": "original strict s>32 Lean split-square label classification"
+  },
+  "effective_frontier": {
+    "status": "inherited unchanged from #3704",
+    "interval": "(X,2X]",
+    "denominator": "floor(2X)-floor(X)",
+    "scale": "1000000000000000000",
+    "points": [
+      {
+        "pr": 3540,
+        "head": "9a78e5f3399be5d05f06c37ad9ba36d08a96295c",
+        "onset_log2": "71682264748427796",
+        "cap_numerator": "224253923505229"
+      },
+      {
+        "pr": 3457,
+        "head": "337cbdaaecc50d16d571f14977f977f8d46f3803",
+        "onset_log2": "(7/30)*2^77",
+        "cap_numerator": "224201500981391"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "pr": 3701,
+      "head": "b386dd78e90e9c1c73930bb0e26c0607332dbf31",
+      "state": "open-draft-unmerged",
+      "family": "Gap-24 distinct complementary prime correlation",
+      "source": "https://github.com/Samsen879/a303656/blob/b386dd78e90e9c1c73930bb0e26c0607332dbf31/analysis/gap24-distinct-complementary-prime-correlation/README.md",
+      "dependencies": [
+        {
+          "id": "3698",
+          "dimension": "theorem",
+          "use": "exact local CRT factors, common shared-prime structure"
+        },
+        {
+          "id": "3629",
+          "dimension": "theorem",
+          "use": "literal endpoint pair and smoothing"
+        },
+        {
+          "id": "3683",
+          "dimension": "theorem",
+          "use": "point-count and coefficient envelope for endpoint atoms"
+        }
+      ],
+      "scope": {
+        "family": "q=pgr with distinct primes at X^(7/125), X^(21/100), X^(67/500)",
+        "angular": "1/2<=c/q<=3/5",
+        "pointwise": "original real starts, phases 73 and 181, H=C X^(2/3), compatible unit CRT sheets",
+        "fixed_group": "p,g,W and A=h/r^2 mod g nonzero; p,r do not divide h_r",
+        "completion": "common interior ell-band 0.58..0.59 in displayed scaling",
+        "bound": "sqrt(BL)(||z||2+X^(-7/3000+xi)||z||1), L=X^(1/3), z independent of ell"
+      },
+      "remaining": "Unrestricted aggregation over p,g and all harmonic groups, other angular or completion bands, and the Boolean result remain open.",
+      "replay": {
+        "status": "independent finite byte match",
+        "command": "python3 -I -B replay.py | cmp - replay.out",
+        "stdout_sha256": "1d8e8d6d06091d7932ee8acb9122a436c02eead34105b0a15853fd2b428f2cb3"
+      }
+    },
+    {
+      "pr": 3702,
+      "head": "5bef0d573cb7bcd48008a4fa94a4a43bbd087242",
+      "state": "open-draft-unmerged",
+      "family": "D13 prescribed trace-fibre generator",
+      "source": "https://github.com/Samsen879/a303656/blob/5bef0d573cb7bcd48008a4fa94a4a43bbd087242/analysis/d13-whole-stock-trace-fibre-generator/PROOF.md",
+      "dependencies": [
+        {
+          "id": "3699",
+          "dimension": "theorem",
+          "use": "arbitrary reciprocal-owner parametrization and bounded height cone"
+        },
+        {
+          "id": "3699",
+          "dimension": "certificate",
+          "use": "native changed-core axis fixture"
+        },
+        {
+          "id": "2339",
+          "dimension": "certificate",
+          "use": "exact original axes anchor"
+        }
+      ],
+      "scope": {
+        "receiver_tag": 337744603,
+        "own_G_tag": 555970075,
+        "modulus_bits": 110583,
+        "bound": "At most two positive rational-square roots per imposed trace at native rectangle satisfying strict lifting inequality",
+        "native_fibres": [
+          "F/F trace: ratio 13 is nonliteral",
+          "F/G trace: 212139/6529 fails fixed-U integer signed-square test",
+          "G/F trace: original F-positive only"
+        ],
+        "generic_method": "rank-three reduction or pigeonhole small coefficients; replay uses split-input Euclidean method only"
+      },
+      "remaining": "Other prescribed traces were not enumerated. No new D13 representation or generic reduction benchmark.",
+      "replay": {
+        "status": "independent finite byte match",
+        "command": "python3 -I -B replay.py AXES.json | cmp - receipt.json",
+        "stdout_sha256": "01bb6a689dc5c4cf82ebc0f17e78dc23829b53ac280239ca393a3201a8076a56"
+      }
+    },
+    {
+      "pr": 3703,
+      "head": "9e3f6df404a2d331906696315aab001e2d4978e3",
+      "state": "open-draft-unmerged",
+      "family": "Pell high-3 cylinder repair",
+      "source": "https://github.com/Samsen879/a303656/blob/9e3f6df404a2d331906696315aab001e2d4978e3/analysis/jr3-high3-47-phase-repair/PROOF.md",
+      "dependencies": [
+        {
+          "id": "3696",
+          "dimension": "theorem",
+          "use": "exact previous finite-panel failure basis and the B high-3 cylinder"
+        },
+        {
+          "id": "3682",
+          "dimension": "theorem",
+          "use": "terminal lift and physical order-saturation method reused"
+        },
+        {
+          "id": "3697",
+          "dimension": "scope",
+          "use": "related formal locked-orbit core, not the certification of these new witnesses"
+        }
+      ],
+      "scope": {
+        "B": 1468363815,
+        "Q": 9110063,
+        "condition": "Outside intrinsic gates on B|k, new panel succeeds iff Q does not divide k or neither 53 nor 89 divides k",
+        "new_basis": [
+          423,
+          1551,
+          4717,
+          "708975003663228285",
+          "1190542930679760705"
+        ],
+        "new_native_witnesses": [
+          8723387,
+          623239367,
+          58963,
+          4451
+        ],
+        "odd_depth_47_adverse": 36830692343,
+        "uniform_arm_criterion": {
+          "even_with_89": "actual mark supported on {47,53}, compatible 211/283 scalar locks, odd terminal depth",
+          "even_with_53": "actual mark supported on {47,89}, compatible 179/283 scalar locks, odd terminal depth"
+        }
+      },
+      "remaining": "Both new nonintrinsic cylinders remain failures of this finite augmented panel. Uniform arm witnesses outside it and unrestricted A303656 remain open.",
+      "replay": {
+        "status": "independent finite byte match",
+        "command": "python3 -I -B -O replay.py | cmp - REPLAY.txt",
+        "stdout_sha256": "9f20fcfa91ebc808dc75e4f53a80d43d442b5336929bcb08260346d2e250137d"
+      }
+    },
+    {
+      "pr": 3705,
+      "head": "b2b2645e176c19b293f8ddaf0fc627a6b0f7f28a",
+      "state": "open-draft-unmerged",
+      "family": "Formal terminal parity and reciprocal depths",
+      "source": "https://github.com/Samsen879/a303656/blob/b2b2645e176c19b293f8ddaf0fc627a6b0f7f28a/analysis/lean-terminal-parity-reciprocal-depth-3693/README.md",
+      "dependencies": [
+        {
+          "id": "3693",
+          "dimension": "certificate",
+          "use": "p=59 literal primitive trace, two real phases and both depth-one controls"
+        },
+        {
+          "id": "UNIFORM",
+          "dimension": "certificate",
+          "use": "immutable build dependency for native Lean replay"
+        },
+        {
+          "id": "NESTED",
+          "dimension": "certificate",
+          "use": "immutable build dependency for native Lean replay"
+        },
+        {
+          "id": "CLASSIFICATION",
+          "dimension": "certificate",
+          "use": "immutable build dependency for native Lean replay"
+        },
+        {
+          "id": "NORM",
+          "dimension": "certificate",
+          "use": "immutable build dependency for native Lean replay"
+        },
+        {
+          "id": "FRESHNESS",
+          "dimension": "certificate",
+          "use": "immutable build dependency for native Lean replay"
+        },
+        {
+          "id": "CLOCK",
+          "dimension": "certificate",
+          "use": "immutable build dependency for native Lean replay"
+        }
+      ],
+      "scope": {
+        "terminal_odd_iff": "under stated congruence and normalized quotient isometry hypotheses, odd positive depth exists iff tau odd or s<=tau",
+        "reciprocal": "unordered depths {D/2,D/2} for D<=2w, otherwise {w,D-w}",
+        "native": {
+          "p": 59,
+          "phases": [
+            8,
+            20
+          ],
+          "seed_indices": [
+            472,
+            1180
+          ],
+          "hold_step": 3422,
+          "rational_depth": 2,
+          "marked_depths": [
+            1,
+            1
+          ],
+          "units": [
+            21,
+            30
+          ]
+        }
+      },
+      "remaining": "General isometry, p-adic trace identity and identification of rational primitive depth with the marked sum are external hypotheses; finite fixture arithmetic checked directly.",
+      "replay": {
+        "status": "independent full official Lean cold build passed",
+        "toolchain": "Lean 4.28.0 Std commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b",
+        "core": {
+          "command": "bash replay.sh --core",
+          "rows": 12,
+          "sha256": "d3766ecdf4cf50f7f3f82c3044a532e1539c162428ea10f1f4468b32260c94e2"
+        },
+        "native": {
+          "command": "bash replay.sh UNIFORM NESTED CLASSIFICATION NORM FRESHNESS CLOCK",
+          "rows": 7,
+          "sha256": "af397d047bf428d0e22f67210c8f75052e01dc891b6cde2be7df05e3c1a11166"
+        }
+      }
+    },
+    {
+      "pr": 3706,
+      "head": "222a5f1cf08908bb05d7ef0f1088b6c9cc0cbed8",
+      "state": "open-draft-unmerged",
+      "family": "D13 paired short coefficients on trace bands",
+      "source": "https://github.com/Samsen879/a303656/blob/222a5f1cf08908bb05d7ef0f1088b6c9cc0cbed8/analysis/d13-paired-short-coefficient-trace-bands/PROOF.md",
+      "dependencies": [
+        {
+          "id": "3702",
+          "dimension": "theorem",
+          "use": "whole-stock reciprocal quartic and authenticated factor splitting; band elimination is new"
+        },
+        {
+          "id": "3702",
+          "dimension": "certificate",
+          "use": "native F/G reciprocal fixture reused"
+        },
+        {
+          "id": "3699",
+          "dimension": "theorem",
+          "use": "arbitrary owner split and original height cone"
+        },
+        {
+          "id": "2339",
+          "dimension": "certificate",
+          "use": "exact original axes"
+        }
+      ],
+      "scope": {
+        "fixed_receiver_tag": 337744603,
+        "G_own_energy_tag": 555970075,
+        "modulus_bits": 110583,
+        "exclusions": [
+          {
+            "donor": "F",
+            "centre": "original F trace",
+            "radius_bits": 27284,
+            "reason": "ratio 13 nonliteral"
+          },
+          {
+            "donor": "F",
+            "centre": "trace of G plus axes evaluated at fixed U",
+            "radius_bits": 27263,
+            "reason": "ratio 212139/6529 fails exact fixed-U signed square"
+          }
+        ],
+        "F_bands_disjoint": true,
+        "adverse_centre_offset_bits": 110581,
+        "G_control": {
+          "radius_bits": 27266,
+          "centre": "original F trace at fixed U",
+          "result": "only existing F-positive at zero offset"
+        }
+      },
+      "remaining": "Two disjoint F bands only. The G own-energy fixture is separate and the G band is a control. Outside bands, no exclusions or receiver inventory.",
+      "replay": {
+        "status": "independent finite byte match",
+        "command": "python3 -I -B replay.py AXES.json | cmp - receipt.json",
+        "stdout_sha256": "50841fae3276418c54f44c2f1acd041dab068209a1f0809fd2085d21da32884b"
+      }
+    },
+    {
+      "pr": 3707,
+      "head": "62c97759e374b26f99f6c3402b5aebe2bc6f8f48",
+      "state": "open-draft-unmerged",
+      "family": "Gap-24 nonunit shared harmonic projection",
+      "source": "https://github.com/Samsen879/a303656/blob/62c97759e374b26f99f6c3402b5aebe2bc6f8f48/analysis/gap24-nonunit-shared-harmonic-projection/README.md",
+      "dependencies": [
+        {
+          "id": "3629",
+          "dimension": "theorem",
+          "use": "physical midpoint, endpoints and equality atoms, orbital mean, and squarefree virtual short-lag bound"
+        },
+        {
+          "id": "3701",
+          "dimension": "scope",
+          "use": "interior-unit-band comparison and original q=pgr scales; not a premise of nonunit projection"
+        },
+        {
+          "id": "3698",
+          "dimension": "scope",
+          "use": "prime-local balance background; not a signed aggregate input"
+        }
+      ],
+      "scope": {
+        "sheet": "(W,q)=1, q=pgr on stated scales, original signed coefficients combined at each virtual point",
+        "sectors": {
+          "p|h": "329/500",
+          "g|h": "17/30",
+          "pg|h": "17/30"
+        },
+        "union": "p|h or g|h, overlap by inclusion-exclusion; O_xi(a_v X^(329/500+xi))",
+        "cutoff": "fixed smooth critical band with full ell-completion reunited",
+        "unit_native_coefficient": "(1-1/p)(1-1/g)",
+        "prior_unit_aggregate_exponent": "2293/3000"
+      },
+      "remaining": "True joint-unit signed native lift remains open. No general all-frequency or pointwise Boolean result.",
+      "replay": {
+        "status": "independent finite byte match",
+        "command": "python3 -I -B replay.py | cmp - receipt.txt",
+        "stdout_sha256": "39aa9c7f10802a77381d16bc2ea6c1380fa84b8f001e989e2f6a1b7e155d6373"
+      }
+    }
+  ],
+  "antecedents": [
+    {
+      "id": "3698",
+      "head": "1da88e5889a54840fc080a2c2658b49d53179c68",
+      "files": [
+        {
+          "path": "analysis/gap24-shared-prime-kloosterman-balance/README.md",
+          "git_blob": "b3abb414c3b11db694ff606324cebe543e3c5b2c",
+          "sha256": "5e451ed8d887d34838c037b8e4e4402e8fe1c0ad352a18241796e61421dae57b"
+        }
+      ]
+    },
+    {
+      "id": "3629",
+      "head": "74095f57a0d9edd2a633903f39c5fac0a8294822",
+      "files": [
+        {
+          "path": "analysis/gap24-fixed13-critical-paired-shell/README.md",
+          "git_blob": "0d27cac7b96e03c6cebfa50490523d2fd00f7747",
+          "sha256": "95d426344f6588c537ec323bd4a2855605109de60e15a7102354af5499abaf3b"
+        }
+      ]
+    },
+    {
+      "id": "3683",
+      "head": "6524857b9a69ac336f031cb02d6ed7af19c6b774",
+      "files": [
+        {
+          "path": "analysis/gap24-positive-cumulative-shell-envelope/README.md",
+          "git_blob": "7071a44b1f725a70c9faa0469eee7080174ae55a",
+          "sha256": "cb0c5b964518f351cc36eb529df34cf9e5d460d3bcfb31eddb3166350834cbce"
+        }
+      ]
+    },
+    {
+      "id": "3699",
+      "head": "2b424ce3f17f77bf26f9af553313881f0c11e414",
+      "files": [
+        {
+          "path": "analysis/d13-wide-reversal-linear-address/PROOF.md",
+          "git_blob": "6fb4d6b344c4bddb32d38382f44700e8d65566a4",
+          "sha256": "a051ca82bf4ed95ee7356775eb701ee39afb048b9f18d063b67b6061057544af"
+        }
+      ]
+    },
+    {
+      "id": "2339",
+      "head": "541339a9b57c213cdcf2bb21b1c9ccc3a9db7b24",
+      "files": [
+        {
+          "path": "analysis/r5-p6-original-d13-seven-two-middle-witnesses/axes.json",
+          "git_blob": "08803af8305d7f7917a19729838fd394c43eda70",
+          "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88"
+        }
+      ]
+    },
+    {
+      "id": "3696",
+      "head": "7a3f365bb297fb8ad9c03108fdb97094d20e3641",
+      "files": [
+        {
+          "path": "analysis/jr3-29-divisible-smooth81-uniform-repair/PROOF.md",
+          "git_blob": "8546bf1132efe4e2643a00fd4fad3826395c151a",
+          "sha256": "cbcf65e0085414744a1fece84cba9a0120cff0478a099dd7977b034f303cb1f5"
+        }
+      ]
+    },
+    {
+      "id": "3682",
+      "head": "b9503110f22dd1e7956bdc02c77c4986ce549225",
+      "files": [
+        {
+          "path": "analysis/jr3-even709-exterior-descent-and-repair/PROOF.md",
+          "git_blob": "ad53155b8990944ccb16dbd4a84c86febb18de9f",
+          "sha256": "882e71761a46c87d106014b683091ea611ef73f53a5ee995035409cdc29b7613"
+        }
+      ]
+    },
+    {
+      "id": "3697",
+      "head": "d9b17eaaa0f6c77a181e0525943d491a60a071be",
+      "files": [
+        {
+          "path": "analysis/lean-factorization-free-locked-orbit-3682/README.md",
+          "git_blob": "b3aa0ac5baf7d7662888b8ca5ec462c218d60c95",
+          "sha256": "017eeb503fbda5ea7027b3d9727f41f88bc0c0be7b6be8674aa3cacd0720ffae"
+        }
+      ]
+    },
+    {
+      "id": "3693",
+      "head": "6e744ec9fcd032d9e8d9514288f56ec7552aa6e0",
+      "files": [
+        {
+          "path": "analysis/jr3-23squared-reciprocal29-repair/PROOF.md",
+          "git_blob": "9d117f1f11b8c983882c4a943a6004107d66bfbc",
+          "sha256": "de11ee1b50d8316afba7871b2dc4803d400de428e9c2221222b06a938d4a6a62"
+        },
+        {
+          "path": "analysis/jr3-23squared-reciprocal29-repair/replay.py",
+          "git_blob": "e262cecd54329b9b6b0fbd46326ec57468eefc90",
+          "sha256": "326c6dff5b4abc71e8d50e43d16d5214dc32900c3af298974b0b654733b253ed"
+        }
+      ]
+    },
+    {
+      "id": "UNIFORM",
+      "head": "9143d0490c532cd59ec3b117e3fb4dc595344b7f",
+      "files": [
+        {
+          "path": "analysis/lean-uniform-odd-depth-generalized-crt/SHA256SUMS",
+          "git_blob": "aacc5e382c66189762658ea1a5f2ff576279dd2c",
+          "sha256": "36d6841ebfdea1ced48564246ec2633a838fc2c169fc6c54c5709eadff21195a"
+        }
+      ]
+    },
+    {
+      "id": "NESTED",
+      "head": "0068f858c69aa084b13c7b4e2dc87563ed259612",
+      "files": [
+        {
+          "path": "analysis/lean-common-split-lock-progression/SHA256SUMS",
+          "git_blob": "f9581403cba6a8aa4d23e9c2f0a15f1748f3f68f",
+          "sha256": "c28eda4e7d40baa01816d3bb81e4332cbea541f1b53760817975109d5d8adc75"
+        }
+      ]
+    },
+    {
+      "id": "CLASSIFICATION",
+      "head": "f11183a12389ff8662b000f7310f55f533f279a4",
+      "files": [
+        {
+          "path": "analysis/lean-complete-split-label-classification/SHA256SUMS",
+          "git_blob": "1d57f13dd9aef77bb23fade6b9551887e7093c08",
+          "sha256": "9723819bf96866f8ca68ecdd416e94cefadcf1d342d86ff366d35d31abca9fa3"
+        }
+      ]
+    },
+    {
+      "id": "NORM",
+      "head": "c8d3c85d4701985c003dc958411d345ad4f88966",
+      "files": [
+        {
+          "path": "analysis/lean-odd-inert-norm-exclusion/SHA256SUMS",
+          "git_blob": "a03f505bb42fb513c69cf463b1a3f68ca054d2ef",
+          "sha256": "dda20fec96df112a60f2be4d4184bc5ec758b23f9897cb75f6368981cfe3944f"
+        }
+      ]
+    },
+    {
+      "id": "FRESHNESS",
+      "head": "fe85cc7da047d5754922c836209a894b5d95aa86",
+      "files": [
+        {
+          "path": "analysis/lean-inert-prime-reflection-freshness/SHA256SUMS",
+          "git_blob": "b033fa44f887f90dd42a49d3a5d5ea71874b1391",
+          "sha256": "e834ebcd81b9fbb26abcee6c71a4ad41343ba858f118211d945b8dafe7e3fc18"
+        }
+      ]
+    },
+    {
+      "id": "CLOCK",
+      "head": "9aca06e65f5ed86aedc0dd95250133bd81873514",
+      "files": [
+        {
+          "path": "analysis/lean-native-1187-double-clock-period-transfer/SHA256SUMS",
+          "git_blob": "90bea2b2e1dcce774a58923c87ed23307087f93e",
+          "sha256": "980425794342685ead54fba39fe684faed9931666ecd51d2a7ea6a7a0497295b"
+        }
+      ]
+    },
+    {
+      "id": "3702",
+      "head": "5bef0d573cb7bcd48008a4fa94a4a43bbd087242",
+      "files": [
+        {
+          "path": "analysis/d13-whole-stock-trace-fibre-generator/PROOF.md",
+          "git_blob": "40a4ade95779baff995377b2823fa0e7b5ad0d24",
+          "sha256": "c21fee396a9b5448a048b28c543c2f0897e468e777a394c49a293d94280596c7"
+        }
+      ]
+    },
+    {
+      "id": "3701",
+      "head": "b386dd78e90e9c1c73930bb0e26c0607332dbf31",
+      "files": [
+        {
+          "path": "analysis/gap24-distinct-complementary-prime-correlation/README.md",
+          "git_blob": "39db63aa64bb0bed466bc720f5f16bb1292492c4",
+          "sha256": "ddf539b23b5f1ad04ea95dc68fdd17b2d6edaf5f8f4e342765847d7e50e9cbe4"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "snapshot_paths": 40,
+    "predecessor_paths": 16,
+    "heads_read_twice": true,
+    "all_snapshot_manifests": true,
+    "arithmetical_byte_matches": 5,
+    "official_lean_cold_replay": true,
+    "lean_dependency_manifest_files": 6,
+    "lean_dependency_manifest_entries_verified": 72,
+    "no_sorry_axiom": true,
+    "additional_diagnostics": "spotcheck.py",
+    "github_writes": 0
+  }
+}

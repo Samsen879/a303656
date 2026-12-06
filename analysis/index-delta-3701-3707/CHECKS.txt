@@ -1,0 +1,61 @@
+A303656 independent audit for #3701–#3703 and #3705–#3707
+Baseline #3704 964dc1637e47876087f6380c4599dfe1403b360d
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d
+Seven GitHub draft heads read twice, open and unmerged. All 40 cutoff paths matched API counts and each public manifest checked.
+Readback checked 16 additional public predecessor files. Full Lean verified 72 source entries across six manifest-matched public inputs.
+Cutoff, exact heads, maintenance exclusion and all typed dependency joins verified. No GitHub writes or later drafts read.
+
+Independent full Lean replay (fresh build; exit 0)
+  LEAN_BIN=lean bash replay.sh UNIFORM NESTED CLASSIFICATION NORM FRESHNESS CLOCK
+  Positional names denote the exact public source directories in SOURCE_PINS.txt.
+  Official Lean 4.28.0 Std, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, x86_64-unknown-linux-gnu, Release.
+  Both published axiom logs matched fresh output byte for byte. The audited declarations report only standard axioms.
+  CORE_OUTPUT.txt   12 rows SHA-256 d3766ecdf4cf50f7f3f82c3044a532e1539c162428ea10f1f4468b32260c94e2
+  NATIVE_OUTPUT.txt  7 rows SHA-256 af397d047bf428d0e22f67210c8f75052e01dc891b6cde2be7df05e3c1a11166
+
+Independent official Lean checkpoint output
+TerminalParity.lean: OK
+ReciprocalDepth.lean: OK
+NativeTerminal3693.lean: OK
+CORE_OUTPUT.txt: OK
+NATIVE_OUTPUT.txt: OK
+README.md: OK
+SOURCE_PINS.txt: OK
+replay.sh: OK
+lean-toolchain: OK
+DEPENDENCIES.sha256: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'TerminalParity.positive_block_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalParity.isometry_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalParity.depth_unique' depends on axioms: [propext, Quot.sound]
+'TerminalParity.frozen_depth' depends on axioms: [propext, Quot.sound]
+'TerminalParity.scaled_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalParity.terminal_odd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalParity.saturated_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalParity.frozen_even_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalParity.odd_truncation_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReciprocalDepth.two_depth_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReciprocalDepth.depth_of_reciprocal_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReciprocalDepth.reciprocal_two_depths' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cold replay passed for terminal parity and reciprocal depths.
+'NativeTerminal3693.literal_primitive_trace' depends on axioms: [propext]
+'NativeTerminal3693.native_reciprocal_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeTerminal3693.native_both_marked_odd' depends on axioms: [propext]
+'NativeTerminal3693.both_phases_frozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeTerminal3693.positive_phase8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeTerminal3693.positive_phase20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeTerminal3693.both_phases_locked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cold replay passed for the exact p=59 reciprocal and two-phase controls.
+
+Independent arithmetic and immutable finite replay (exit 0)
+  python3 -I -B spotcheck.py --stage STAGE
+56 immutable source files matched SHA-256 and Git blob.
+3701 replay.out byte identical sha256=1d8e8d6d06091d7932ee8acb9122a436c02eead34105b0a15853fd2b428f2cb3
+3702 receipt.json byte identical sha256=01bb6a689dc5c4cf82ebc0f17e78dc23829b53ac280239ca393a3201a8076a56
+3703 REPLAY.txt byte identical sha256=9f20fcfa91ebc808dc75e4f53a80d43d442b5336929bcb08260346d2e250137d
+3706 receipt.json byte identical sha256=50841fae3276418c54f44c2f1acd041dab068209a1f0809fd2085d21da32884b
+3707 receipt.txt byte identical sha256=39aa9c7f10802a77381d16bc2ea6c1380fa84b8f001e989e2f6a1b7e155d6373
+Lean receipt bytes matched; kernel build uses pinned replay.sh.
+Gap-24: exact lift phases agree across two unit sheets and all tested addresses; the joint-unit native coefficient is nonzero.
+Pell: verified exact 47 alignment, older genuine odd-depth 47 obstruction, and p=59 terminal residues.
+D13: regenerated both F-band radii and disjointness; authenticated distinct own-U G control still fails at fixed U.
