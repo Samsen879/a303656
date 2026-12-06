@@ -1,0 +1,16 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'ScopeEntry.canonical_split' depends on axioms: [propext, Quot.sound]
+'ScopeEntry.exact_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScopeEntry.cap_from_residual_floor' depends on axioms: [propext, Quot.sound]
+'ScopeEntry.menu_complete' depends on axioms: [propext, Quot.sound]
+'ScopeEntry.routed_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScopeEntry.Checks.concrete_floor_bounds' does not depend on any axioms
+'ScopeEntry.Checks.low_cap_from_two' depends on axioms: [propext, Quot.sound]
+'ScopeEntry.Checks.stock_packets_value' does not depend on any axioms
+'ScopeEntry.Checks.bounded_inventory' depends on axioms: [propext, Quot.sound]
+'ScopeEntry.Checks.menu37_from_local_certificates' depends on axioms: [propext, Quot.sound]
+'ScopeEntry.Checks.native_admission' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScopeEntry.Checks.archived_exact_factor_shape' does not depend on any axioms
+'ScopeEntry.Checks.j9_failed_range_transfer' depends on axioms: [propext, Quot.sound]
+'ScopeEntry.Checks.synthetic_exact_split' depends on axioms: [propext, Quot.sound]
+Cold replay passed. Audited 14 declarations in ScopeChecks.axioms.
