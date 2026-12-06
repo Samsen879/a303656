@@ -1,0 +1,68 @@
+FactorRoute.lean: OK
+NativeFactorRoute.lean: OK
+RouteControls.lean: OK
+AttachRoute.lean: OK
+Audit.lean: OK
+AuditAttach.lean: OK
+CACHE-PINS.sha256: OK
+README.md: OK
+lean-toolchain: OK
+replay.sh: OK
+Upstream/IntervalChain.lean: OK
+Upstream/Ledger.lean: OK
+Upstream/ModularFold.lean: OK
+Upstream/PrimeSupport.lean: OK
+Upstream/ReceiptContract.lean: OK
+Upstream/RouteData.lean: OK
+Upstream/RouteKernel.lean: OK
+Upstream/StockCover.lean: OK
+Upstream/StockData.lean: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+BinaryCertificate.olean: OK
+Bridge.olean: OK
+BridgeControls.olean: OK
+Certificate.olean: OK
+Composition.olean: OK
+Controls17.olean: OK
+Data17.olean: OK
+FinalData.olean: OK
+FullProofs.olean: OK
+Gate17.olean: OK
+IntervalChain.olean: OK
+Kernel.olean: OK
+Ledger.olean: OK
+ModularFold.olean: OK
+Native.olean: OK
+NativeData.olean: OK
+OrderBridge.olean: OK
+OrderData.olean: OK
+OrderProofs.olean: OK
+PrimeSupport.olean: OK
+PublishedData.olean: OK
+ReceiptContract.olean: OK
+RouteData.olean: OK
+RouteKernel.olean: OK
+RouteProofs.olean: OK
+RunExpansion.olean: OK
+StockCover.olean: OK
+Window.olean: OK
+WindowData.olean: OK
+'D13FactorRoute.at_most_two_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FactorRoute.prime_divides_list_factor' depends on axioms: [propext, Quot.sound]
+'D13FactorRoute.orderFloor_le_of_residue' depends on axioms: [propext, Quot.sound]
+'D13FactorRoute.product_residue_at_gcd' depends on axioms: [propext, Quot.sound]
+'D13FactorRoute.pair_entry_mem_either' depends on axioms: [propext, Quot.sound]
+'D13FactorRoute.mem_eq_of_label_eq' depends on axioms: [propext, Quot.sound]
+'D13FactorRoute.original_signed_progression' depends on axioms: [propext]
+'D13FactorRoute.original_cube_cut' does not depend on any axioms
+'D13FactorRoute.native_factor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FactorRoute.native_stock_identity' does not depend on any axioms
+'D13FactorRoute.original_prime_has_entry' depends on axioms: [propext, Quot.sound]
+'D13FactorRoute.original_route_from_prime_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13FactorRoute.cube_boundary_mutation' depends on axioms: [propext, Quot.sound]
+'D13FactorRoute.gcd_not_lcm_control' depends on axioms: [propext]
+'D13FactorRoute.repeated_block_control' depends on axioms: [propext]
+'D13FactorRoute.original_inputs_agree' does not depend on any axioms
+'D13FactorRoute.original_allocation_from_factor_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+The new theorem supplies the exact previous NativeRouteAllocation proposition.
+Cold source replay passed with 17 audited declarations.
