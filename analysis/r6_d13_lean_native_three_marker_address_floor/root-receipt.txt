@@ -1,0 +1,13 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'D13Address.address_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Address.height_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Address.clip_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Address.scalar_controls' depends on axioms: [propext]
+'D13Address.fine_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Address.class_in_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+tag 1694572635 material (19485, 19486) rows [(19485, None, 0, 0, 0, 0), (19486, (0, 0), 21, 20, 1, 1)]
+literal U heads [2773, 635443969086, 10511969758460]
+adverse actual address (1938, 17548) U heads [802, 291589160642, 2390058313191] 73 row (1, 0, 1, 0, 1, 0, 2)
+tag 337744603 material (43789, 43790) rows [(43789, (22610, 22610), 2, 2, 1, 1), (43790, (22610, 22610), 0, 0, 0, 0)]
+literal U heads [5111, 515881673379, 10907289169673]
+PASS: restoring the exact-one marker at the adverse address fails
