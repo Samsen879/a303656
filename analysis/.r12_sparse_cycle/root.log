@@ -1,0 +1,5 @@
+Four-cycle cap 15; triangle pair-only 30 versus exact 32
+Actual branch 145 [(3, 16, 8)] triple test 16 20
+Branch caps {None: 149, 1108: 153, 1220: 169, 132: 161, 279: 165, 154: 169, 802: 165, 1068: 165, 1173: 157, 189: 161}
+Message counts [1608, 611] unmerged [3039, 1049] Cartesian 368640
+PASS: exact cap 169, certified panel mass 148

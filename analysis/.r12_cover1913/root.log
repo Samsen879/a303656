@@ -1,0 +1,14 @@
+rows, tail, components, largest and period digits: 1913 1903 278 1630 1135 1137
+observed sum and unobserved cap ranges x1e9: 398032894 512934878 556362882 1189606598
+window N and raw G2: 152 7538400
+unobserved? False positive lower bounds 152
+L range x1e15 (199027663473625, 709480109071920) U range x1e15 (1070577922508591, 1572280966301933)
+D box and optimized direct inf x1e15: (225581116625907, 6012240801596232) (1000000000000000, 1000000000000000)
+low counts: [5, 120, 152]
+sharp cells / positive cells 1790 1824
+relaxed profile max gap above L 547059232567
+marginals-only obstruction ratio x1e15 (1147248362596623, 1147248362596624)
+unobserved? True positive lower bounds 152
+L range x1e15 (32758338851993, 391847063609462) U range x1e15 (1070577922508591, 1572280966301933)
+D box and optimized direct inf x1e15: (225581116625907, 10169422663231057) (1000000000000000, 1000000000000000)
+low counts: [137, 152, 152]

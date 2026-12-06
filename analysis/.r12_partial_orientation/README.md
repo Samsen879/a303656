@@ -1,0 +1,9 @@
+# Recover an integral conic lift from a partial orientation
+
+Let N = H^2 - 4DT^2 be positive and odd with gcd(N, 2DT)=1. Suppose a^2+b^2 = Nh^2 with gcd(a,b,h)=1. Set g=gcd(a,b), Q=N/g^2, a'=a/g, b'=b/g. Since gcd(g,h)=1, g^2 divides N, and gcd(b',Q)=1 follows from gcd(a',b')=1. Then r = -a'/b' * H/(2T) mod Q is a root of -D. This step needs no factorization.
+
+On a coprime block decomposition of Q, flip signs independently and combine by CRT. Each root s defines an ideal of norm Q in the maximal order by evaluating sqrt(-D) at s (for the half-integral basis, evaluate (1+sqrt(-D))/2 at (1+s)/2). The Euclidean squared length under the complex embedding is the norm. The ideal is principal exactly when its shortest nonzero vector has norm Q: all nonzero ideal elements have norms divisible by Q, and equality is equivalent to generating the ideal. Rank-two Gauss reduction finds this shortest length. To obtain an integral conic lift, multiply a generator by g and check both the ray congruence X=H mod 2D and an even coefficient 2J.
+
+If r and -r both fail, any successful primitive orientation s at the same removed square must be neither r nor -r. At each odd prime power dividing Q, the unramified roots are the two signs, so gcd(Q,r-s) is a nontrivial coprime block. This is a necessary split, not a guarantee that the known blocks suffice. No ramified assertion is made.
+
+The standalone relaxed D=21 example has N=1945914265. Its Gaussian certificate selects a principal ideal but an odd coefficient. Splitting off 5 from the intact composite cofactor 389182853 and flipping only that sign changes the orientation to one with (X,J,S)=(42589,-1254,72). The replay verifies the resulting integer back-lift and the separate literal e=73 guard. This does not resolve either frozen cofactor or add a tenth actual Pell identity.

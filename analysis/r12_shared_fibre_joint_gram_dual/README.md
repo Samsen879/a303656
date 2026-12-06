@@ -1,0 +1,13 @@
+# Joint spectral Gram certificate for shared CRT moment increments
+
+This is an exact moment-region cut at one native seed, not an overall exception estimate. It connects the stepwise martingale region in [#344](https://github.com/Samsen879/a303656/pull/344) with a common capacity vector.
+
+For a fixed phase and seed, let z_i be the normalized surviving mass on one shared exponent fibre i, with 0<=z_i<=c_i and sum z_i=1. A finite prefix's terminal centered normalized survivor mass is a linear combination of the fibre functions. Its variance is z^T G z for their real symmetric Gram matrix. Differences or linear combinations of prefix variances use the same z and the corresponding symmetric matrix combination.
+
+Let e be uniform, Pi the orthogonal projection to the zero-sum subspace and gamma a nonnegative bound for the largest eigenvalue of Pi G Pi. An exact choice is the maximum absolute row sum of this symmetric matrix. Expanding around e and bounding the quadratic on the zero-sum subspace gives z^T G z <= 2 z^T G e - e^T G e + gamma (sum z_i^2-1/d). Then use z_i^2 <= c_i z_i. For the linear scores s_i = 2(Ge)_i + gamma c_i, the capacity-simplex dual is lambda + sum c_i max(s_i-lambda,0) for every lambda. Filling the best scores gives an attaining threshold for this linear upper bound. For equal capacities c the result simplifies to 2 sigma-e^TGe+gamma(c-1/d), where sigma=max z^TGe on the capacity simplex. This is a proof certificate, not a claim that its relaxed optimizer is a realized seed.
+
+In the actual first two rows 43 and 127 of the five-row block, orders (21,7),(63,7) permit 63 fibres indexed by u mod 63. Each row uses the same fresh v mod 7. The fixed actual seed n=566731091 selects (0,5) with k=1341 and at most 25 old cells per fibre, so c=25/1341. The joint new ceiling is 5281615671485/25563109019162904 (less than 2.06611e-4), compared with the old box-plus-budget ceiling about 2.75352e-4. It is also strictly less than the sum of the individually tightened Gram ceilings. The numerical improvement is about 25% for this direction, not a density improvement.
+
+An exact test vector 10^-9*(189000,28000,1000,100,3000) with third centered moment zero satisfies the old step boxes, total budget, old third-moment lower bound and both new individual marginal bounds, but violates the new joint cut. It is a relaxation witness, not the actual moment vector. The verifier separately computes the realized moments from the full label projections and rederives the same exact first-two variance via the 63-state Gram matrix.
+
+Run `python3 replay.py` with the standard library.

@@ -1,0 +1,21 @@
+# Exact odd-valuation covering cost of a 512-row interval
+
+Let $I=\{0,\ldots,511\}$. For each chosen prime $p>3$ with $p\equiv3\pmod4$, choose one free $p$-adic phase $\beta_p$. The prime covers $j$ when $v_p(j-\beta_p)$ is finite, positive, and odd. Write $\Pi_k$ for the product of the first $k$ such primes.
+
+* The smallest support has 241 primes, and the least product of chosen distinct primes is $\Pi_{241}$.
+* Take a legal Sun prefix $a_s\bmod(9\cdot2^s)$ with $s\ge4$, $a_s\equiv10\bmod16$, and $3\nmid a_s$. For any $h\ge s$ put $M_h=9\cdot 2^h$. Among congruences compatible with that prefix which force **every** positive member $a$ to yield nonnorms at all $a+jM_h$, $j\in I$, the least additional modulus is $(77\Pi_{241})^2$.
+* A separate witness verifier constructs a finite extension with 2,482 additional address bits, checking all 512 odd valuations, native finite label congruences, and a genuine later norm. This is an upper bound for the finite address task, not an optimal finite depth or a statement about an independently fixed target.
+
+## Why the search is complete
+
+There are 50 eligible primes less than 512. For $7$ the masks at finite precision are dominated by $C_7(r)\setminus C_{49}(r)$ plus the full surviving $C_{343}(r)$, where $C_q(r)$ is one residue fiber in $I$. For $11$ the corresponding extra fiber modulo $11^3$ contains at most one point; allow that point at every possible representative (it is harmless to overcount). At each other small prime allow the entire mod-$p$ fiber for the upper bound. Restricting 7 or 11 to valuation 1 removes the extra fiber entirely.
+
+At each search node of the C++ verifier, the current union size plus the sum of maximum fresh contributions of the remaining primes bounds any completion. For target $G$, if this upper bound is $G+\delta$, only branches whose fresh contribution is within $\delta$ of that prime's maximum can succeed. Reflecting $j\mapsto511-j$ preserves each mask family. The exhaustive eligible search rejects small-prime union 322, and rejects 321 when either of 7 or 11 is limited to valuation 1. The supplied actual phases attain 321.
+
+Each later prime covers at most one point. Given a cover omitting a small prime, replace a later prime by that small prime using a phase of valuation 1 at the later prime's covered point, or any phase if the later prime had no contribution. Repetition is valid and cannot increase the product. Thus at least $50+512-321=241$ primes are needed; using the first 241 with the exact phases attains it. In every 241-prime solution both 7 and 11 must contribute at valuation 3 (while inserting missing small primes, use only valuation 1 on a restricted prime: a single designated point can always be covered at valuation 1; thus the restricted search applies after replacement).
+
+For the infinite-class statement, a nonnorm at a fixed row must be forced at an inert prime by a fixed odd valuation **strictly below** the additional modulus precision. Otherwise there is a local sum-of-two-squares solution at every prime power dividing the full modulus: a split prime has no obstruction; at an inert prime an allowed nonzero valuation is even and the unit norm map is onto, with zero itself also allowed; at 3 it is a unit; at 2 use the fixed class $a+jM_h\equiv10\bmod16$ and take one coordinate 1. Combine coordinate residues by CRT and add a multiple of the modulus to a coordinate to get an actual large positive norm member, a contradiction. Phases in the row variable are interchangeable with congruences for $a$ because $M_h$ is a unit at each eligible prime. Hence precision is at least 4 for both 7 and 11 and at least 2 for all other primes in a minimum-cardinality solution. If 242 or more primes are used their minimum squared product is already greater, since the 242nd prime 3391 exceeds $7\cdot11$. The supplied phases attain the bound. This infinite CRT proof does not restrict the representative to a finite address range.
+
+## Reproduction
+
+`g++ -O3 -std=c++17 finite_cover.cpp -o finite_cover && ./finite_cover` checks the three exact searches and witness. `python3 finite_address.py` separately regenerates the finite address and a one-digit failure control; both programs are standalone.

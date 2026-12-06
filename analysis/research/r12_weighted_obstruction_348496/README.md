@@ -1,0 +1,10 @@
+# A weighted escape from the exact 65-row ledger obstruction
+
+On the same 180 original branches and 287 refined leaves, a single weighted law can certify **65** of the 80 formerly frozen rows. Relative to #296, omit 167 and include 283 and 3187. Thus this same periodic common-parent construction now covers 348,496 of 348,511 rows through five million, with 15 omissions, largest 523. The 5/29 event and finite allowed inherited wings remain part of the statement. This is not a height bound relative to a prescribed target.
+
+Before the refinement, the native (1,0) branch (1,5,7,8) at target 0 for row 151 left only the domain (5,7,8) viable for any 65-row set. Sorting its 80 charges gives slack 1,115,145,977 against the strict integer budget. The cheapest possible replacement of any omitted row or added outside row forces 63 rows in and 14 out, leaving just 167, 283 and 3187. The fixed selection must take two of these. Exact replay over the native (1,0), (1,6) and (1,14) branches eliminates all three possibilities in the old ledger. This is a joint combinatorial obstruction, not one obtained by optimizing single branches independently.
+
+For the pair 283,3187, only the (1,6) zero-row-151 case with original domain (1,2,5) is obstructed. Give the three x-mod-9 residues probabilities 2/8, 3/8, 3/8 and sample uniformly among the lifts of each selected residue. This keeps the law on the original allowed subdomain and changes only the 3-coordinate block. The conditional row-151 y-fibre argument and the 5/29 accounting survive. The failed margin −732,674,902 becomes +8,915,178,482. The full fixed selection has a minimum margin of 228,527,166 at (0,15). The same unchanged (1,0) branch excludes 66 in this fixed ledger, by at least 3,536,490,653.
+
+## Replay
+Stage the exact frozen catalogue and the pinned #284, #287 and #296 dependencies following [#296](https://github.com/Samsen879/a303656/pull/296). Add `joint65.py`. Run `python3 -B joint65.py` for the full exact test or use `--map` for the 287-leaf map. No solver is used.

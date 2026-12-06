@@ -1,0 +1,16 @@
+LP regression: rational mixed optimum 3/4, bad dual rejected
+literal audit: 2261 native pairs; all 36 sign caps reproduced
+native pressure: pair count 684000 for both laws; residue 8 is illegal
+native (1,9) inherited menu, 67 and with 223: ((8375768, (0, 3, 6, 7)), (-3679933383, (0, 3, 6, 7)))
+(1, 2, 5) native (1, 39, 58, 96, 115) legal (1, 2, 4, 5, 7)
+columns ((1, 1, 2, 2, 2, 5, 5, 5), (1, 2, 2, 2, 4, 5, 5, 5), (1, 2, 2, 2, 5, 5, 5, 7), (2, 2, 2, 4, 4, 5, 5, 5), (2, 2, 2, 4, 5, 5, 5, 7), (2, 2, 2, 5, 5, 5, 7, 7)) minima (-1457953702, 11438843081, 5289251871, -25083785857, 10137867848, -12306722623)
+primal (Fraction(0, 1), Fraction(1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)) optimum 11438843081 dual {(6, 0, 19): Fraction(1, 1)} transport {1: Fraction(1, 8), 2: Fraction(3, 8), 4: Fraction(1, 8), 5: Fraction(3, 8), 7: Fraction(0, 1)}
+dual rows (((6, 0, 19), (-1457953702, 11438843081, 5289251871, -22164230625, 10137867848, -12306722623)),)
+(1, 5, 8) native (3, 22, 60, 79, 117) legal (1, 4, 5, 7, 8)
+columns ((1, 1, 5, 5, 5, 8, 8, 8), (1, 4, 5, 5, 5, 8, 8, 8), (1, 5, 5, 5, 7, 8, 8, 8)) minima (-2971243176, 10326367153, 8497004984)
+primal (Fraction(0, 1), Fraction(1, 1), Fraction(0, 1)) optimum 10326367153 dual {(6, 0, 19): Fraction(1, 1)} transport {1: Fraction(1, 8), 4: Fraction(1, 8), 5: Fraction(3, 8), 7: Fraction(0, 1), 8: Fraction(3, 8)}
+dual rows (((6, 0, 19), (-2971243176, 10326367153, 8497004984)),)
+(1, 2, 7, 8) native (17, 36, 74, 93, 131) legal (1, 2, 4, 7, 8)
+columns ((1, 1, 2, 2, 2, 8, 8, 8), (1, 2, 2, 2, 4, 8, 8, 8), (1, 2, 2, 2, 7, 8, 8, 8)) minima (-2114602159, 10791259714, 10429741946)
+primal (Fraction(0, 1), Fraction(1, 1), Fraction(0, 1)) optimum 10791259714 dual {(6, 0, 142): Fraction(1, 1)} transport {1: Fraction(1, 8), 2: Fraction(3, 8), 4: Fraction(1, 8), 7: Fraction(0, 1), 8: Fraction(3, 8)}
+dual rows (((6, 0, 142), (-2114602159, 10791259714, 10429741946)),)
