@@ -1,0 +1,5 @@
+# Certify the complete fixed-allocation D13 factor-pair search in Lean
+
+Lean verifies the finite search is complete for every reduced denominator pair at a prescribed D=13 allocation. Both ordered orientations, exact strict lower/ordinary upper height, original phase equation and remaining caller gates are retained. The certified toy rational point recovers (D,E,U)=(1,5,14363); swapping sides fails the phase gate. There is no new literal three-axis witness or all-allocation classification. Fresh kernel replay rejected both false mutations.
+
+Replay on official [Lean 4.28.0](https://github.com/leanprover/lean4/releases/tag/v4.28.0) (commit `7e01a1bf5c70fc6167d49c345d3bf80596e9a79b`): `bash replay.sh "$(command -v lean)"`. A separate fresh kernel replay passed under the official Linux toolchain, SHA-256 `ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd`. Original portable source archive SHA-256 `968ea1f2cdb8acf9085662f87092a5f1f0eaada6209267079f070d634335f278`. Frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. The attached replay log records successful proof checks and expected rejection of deliberately false propositions.
