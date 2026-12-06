@@ -1,0 +1,157 @@
+A303656 theorem index | Wave 406 | First complementary balanced bulk band
+
+Verified #3047, exact head 801ef197eb21b2bdd0f68b0dd72a46dbe55dfe4e.
+Let H=C X^(2/3), G=log log X, B=H/G, L=1+log X, v=X^beta
+with fixed 0<beta<1/87, P=X^(beta/2), and N0=X/(256B).
+On original bulk rows a0<=Z-H, uniformly for real X/3<=Z<=X,
+the signed balanced semiprime block D=pq (distinct split primes
+in [P,2P]) costs O_C,beta(H/(LG)) in the original reduced band
+  N=N0/(2L) <= |xi| < 2N=N0/L.
+The bound applies separately in phases 73 and 181 mod 216 and
+for either integer-numerator sign, with the signed difference
+at the actual endpoints Z and Z+H. Any clipped subinterval
+of this band has the same bound.
+
+Paired variation and literal support
+  Put R_i=Z+iH-a0, F_i=sqrt(R_i/A), S=sqrt(A R_0).
+  Since H<=R_0 and R_1=R_0+H, rationalization gives
+  Delta=F_1-F_0=H/[S(1+sqrt(R_1/R_0))]<=H/(2S).
+  If S>=NH both endpoint plateaus contain the band:
+  4 lambda_i>=4S/B>=4NG>2N. Factoring out the LOWER
+  oscillation and keeping its sign moves that factor into
+  the geometric series. The remaining paired factor is
+    (e(epsilon xi Delta)-1)/xi
+         =2 pi i epsilon integral_0^Delta e(epsilon xi u) du.
+  Its sup norm is at most 2 pi Delta. Its derivative has
+  magnitude at most 2 pi^2 Delta^2, so on a signed clipped
+  band its variation is O(N Delta^2)=O(Delta).
+  Cutting the coefficient off adds at most two jumps of this
+  size. The 1/(2 pi i) and the disk-exponential signs are
+  unchanged. The normalized geometric prefix then pays
+    O((NH/S) min(1,1/(N delta_0))),
+  with the literal lower center and the genuine projected mark.
+
+  For S<NH, each endpoint instead uses its own multiplier.
+  The endpoint with 20 lambda_i<=N is zero. For an active
+  endpoint, the Lipschitz profile divided by xi has
+  sup-plus-variation O(1/N) because N/lambda_i<20.
+  Taking either sign and clipping works with the same bound.
+  This argument allows the upper endpoint to be active
+  by itself. On any dyadic S group [s0,2s0), after splitting
+  at NH if needed, the cost is controlled by
+  min(1,NH/s0). In a group crossing NH the two pieces cost
+  only a constant additional factor. The signs of the
+  original Mobius projections stay in the formula, using
+  the exact lift count and the same signed optional Brun
+  coefficient at both endpoints.
+
+Genuine active groups and physical localization
+  Here BN=X/(512L). If an endpoint is active,
+  sqrt(AB)=o(BN) and R_i<=2R_0 imply S>>_C BN.
+  Also S<<_C X, F_i<<_C L and the pivot Q>>_C sqrt(X)/L.
+  Thus there are O_C(1+log L) genuine dyadic groups.
+  The lower groups before NH occupy a total ratio O(G),
+  so they contribute O(1+log G) to the sum of min(1,NH/s0).
+  Above NH the same sum is bounded by a geometric series.
+  This gives O(1+log G) altogether. Each group satisfies
+  s0*min(1,NH/s0)<=NH.
+
+  At delta_i<=w<=c the actual integer m(j_i) is within
+  2 sqrt(A R_i)w+A w^2 of the actual relevant endpoint.
+  Within a group the enclosing interval has length
+  O_C(s0*w+X*w^2). Its length is at least a constant
+  times B when w>=1/N. The ordered signed norm pair
+  recovers the original shifted row and shift, so the
+  near count for surviving modulus r can retain every
+  true norm-divisibility gate. The audited divided forms
+  have resultant 24, fixed discriminant 24^2, height O(r),
+  parameter height X/r, and length at least B/r, which
+  exceeds (X/r)^(1/4) by a power. The no-fixed-prime
+  and weight-class checks from #3039 apply unchanged.
+  The resulting count O((s0*w+X*w^2)/r) includes r=1.
+  The pointwise optional bound W_g<<1+log L costs
+  (1+log L)/L. Surviving progressions and omitted-prime
+  lifts together give two reciprocal prime sums, hence
+  near incidence O((s0*w+X*w^2)(1+log L)/L^3).
+
+  For the far count, use each appropriate center on the
+  whole active set and discard attenuation only as a
+  positive majorant. Then |x+j_i|<=w+O_C(L) and the pivot
+  completion of #3042 still uses the fixed-width-for-Q
+  box with Q>>sqrt(X)/L and r=o(Q). The nonzero completion
+  error is independent of interval length because full
+  periods cancel. Keep the true one-prime gate, sum the
+  other prime reciprocally, and use the averaged exceptional
+  weight in the box. This gives O(X(w+L)/L^3) weighted far
+  incidence across all three types. The far estimate is used
+  at most once per endpoint center and exponential sign.
+  It is never multiplied by the number of S groups.
+
+Quadratic bill, total, and transition
+  The first bin at 1/N includes delta_i=0. Double w,
+  clipping at c and at 54r. For near annuli the kernel
+  bounds are O(1/(Nw)); the first bin has this factor one.
+  The linear displacement is charged on O(L) rings.
+  The quadratic displacement pays X times sum w, with
+  sum w=O_c(1), for each group before its attenuation.
+  Summing the actual group bounds gives
+    O(H(1+log L)^2/L^2
+       + X(1+log L)(1+log G)/(N L^3)).
+  The second term also fits O(H(1+log L)^2/L^2) since
+  X/N=512HL/G. Far rings have O(L) cardinality and bounded
+  reciprocal sum starting at c, giving O(X/(N L^2))
+  =O(H/(LG)). These bills prove the stated little-o.
+  Both sharp cuts remain closed upper disk minus closed
+  lower disk. Any equality atom is charged once in the
+  full physical formula, outside the band accounting.
+
+  The adjacent transition [N0/L,N0 sqrt(log L)/L) is not
+  fully supplied by either little-o conclusion. #3047
+  ends at its left edge. #3042 at its left edge provides
+  O(H/L), while its displayed high-tail little-o begins
+  at the right edge. Its more general K=o(L) version can
+  pay subranges starting asymptotically above N0/L.
+  The transition as a whole, smaller modes, other blocks,
+  turning rows and the complete Boolean estimate remain
+  unsettled by these two statements.
+
+Independent controls
+  The official manifest and transcript matched byte for byte.
+  The separate checker does not import the author code.
+  At X=2^1920 with split primes 1033 and 1049 it constructs
+  phase 73 at shift 20782 and phase 181 at shift 20736, using
+  opposite mixed prime assignments. It brackets the true logs
+  and both radii. Reduced native modes in the common plateau
+  have xi*Delta between .328851 and .328852 in phase 73
+  and .328123 and .328124 in phase 181. It also selects
+  the frequency so xi*(F0+F1) lies within 1/5 of an integer.
+  This makes the absolute FULL sine numerator difference
+  exceed one, confirming a nonvanishing normalized row
+  effect without claiming a whole-packet lower bound.
+  Separate native rows with shifts 6819058 and 6819012
+  put the lower support strictly below N and the upper
+  support above a genuine reduced mode in a clipped band.
+  Directed support-gap floors at scale 10^9 equal 10549
+  in both phases. Both equality-atom conventions pass.
+  The exact geometric ledger has 28 admissible S-scale
+  slots, nine below NH, and 621 near distance slots;
+  the upper attenuation tail is below two and the near
+  quadratic widths sum to less than 3c.
+
+Source pins and replays
+  #3047 head 801ef197eb21b2bdd0f68b0dd72a46dbe55dfe4e
+  analysis/gap24_first_complementary_signed_band
+    manifest SHA-256 08ed13f4921c20f8ea9a8ab1954e200195531bd90cb1b290b4c8602ac26737eb
+    proof SHA-256 d0827f71dad3f00a23e6e7ecff66b5cfaf82cb32acc318b571db9a1f86985e7c
+    replay SHA-256 385f55575e2a249ce4e63bd6145a36ef4c245831c454379fbda4a48cd07a94ef
+  #3042 head 630b01b6423638b0127076440c9d619bb151f595
+  #3039 head ac0d2d706367cb8e181bb64ebb42244d54df0749
+  #3029 head a5c7544a5d0cf779ea6e2ae7da4ba677259ac7d8
+  #3015 head 0779f9d0d83d06d347dc8846f01b396232f0fdf8
+  #2353 head a1b996637cd56b0de19fe82d7cece9bebefa1d55
+  Nair-Tenenbaum, Theorem 1 and Corollary 3
+  https://tenenb.perso.math.cnrs.fr/PPP/ShortSums.pdf
+  Published: python3 -I -B replay.py | cmp - ROOT_REPLAY.txt
+  Independent: python3 -I -B independent.py
+    checker SHA-256 50b24b6f1b2a4a3970fcff87a5313eba8ca30b1aa7221f07bb668f58d5f8d20e
+    log SHA-256 902a4c6f6259c43d22c7ad1ec8765d63780f157c73c28469adeedbe56d126b85
