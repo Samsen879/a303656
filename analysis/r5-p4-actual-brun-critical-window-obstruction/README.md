@@ -1,0 +1,7 @@
+# Actual critical-window Brun progress and a same-quantifier obstruction
+
+The literal phases remain 73 and 181 mod 216 and the fixed physical gap is 24. R5 P4 proves an every-window counterexample to using the normalized convolution power of the true finite Brun operator as a pointwise minorant. In each eligible physical window H=C X^(2/3), the determinant-24 seeds and CRT produce an actual paired sum-of-two-squares integer where the proposed normalized power is too large, for the stated v=X^β, 0<β<1/3 and contraction threshold. This refutes that proof method, not the Boolean counting conjecture.
+
+The signed zero-frequency contribution with true endpoints is affordable for fixed 0<β<1/87. The difference of the two phases descends to a cuspidal four-orbit character sector. Neither observation removes the unresolved signed nonzero-frequency estimate required for the every-window Boolean H/log X claim. The independent C3 audit rederived the exact finite Brun contraction, seed/CRT, zero-frequency estimate and phase descent. Run `python3 -I -B verify_p4_minimal.py` for exact arithmetic controls, not an asymptotic proof by experiment.
+
+Frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`; original verified archive SHA-256 `4d99cf6dd0ed57737f671e7d5d2b49481ad8e88670fa70f51589c5db0d0e4bed` and [source chat](https://chatgpt.com/g/g-p-6a44ad9acd008191a2070bebdc60b616-malun-wen/c/6b0eeb0d-7c98-83e8-b475-2cb8c13f0a1a).
