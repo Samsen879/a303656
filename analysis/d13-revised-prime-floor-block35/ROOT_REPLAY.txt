@@ -1,0 +1,16 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+pinned byte-exact native extraction passed
+'D13PrimeFloor.interval_sound' depends on axioms: [propext, Quot.sound]
+'D13PrimeFloor.unitCover_sound' depends on axioms: [propext, Quot.sound]
+'D13PrimeFloor.exclude_covered_residue' depends on axioms: [propext, Quot.sound]
+'D13PrimeFloor.cutoff_threshold' does not depend on any axioms
+'D13PrimeFloor.block35_progression_identity' depends on axioms: [propext, Quot.sound]
+'D13PrimeFloor.block35_interval_checked' does not depend on any axioms
+'D13PrimeFloor.block35_order_checked' depends on axioms: [propext]
+'D13PrimeFloor.block35_revised_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.original_two_factors_with_revised_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.revised_large_from_other_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.original_row_floors_below_physical_cut' does not depend on any axioms
+'D13PrimeFloor.original_route_with_partial_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.removed_factor_control' depends on axioms: [propext]
+Lean 4.28.0 kernel replay and 13 declaration axiom checks passed
