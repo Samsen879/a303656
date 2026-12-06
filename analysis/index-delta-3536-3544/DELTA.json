@@ -1,0 +1,639 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "predecessor": {
+    "pr": 3535,
+    "head": "af00a5999e262921ba62a1ee6ea33d4050857ef5",
+    "path": "analysis/index-delta-3532-3534/INDEX.md",
+    "git_blob": "10d713f8aba11d3eea7175be84715e34da5a07c7",
+    "scope": "仅固定前序身份；#367、#356、#693、#765–774 不变。"
+  },
+  "round_map": {
+    "R10_01": 3537,
+    "R10_02": 3542,
+    "R10_03": 3538,
+    "R10_04": 3539,
+    "R10_05": 3536,
+    "R10_06": 3540,
+    "continuations": [
+      3541,
+      3543
+    ]
+  },
+  "entries": [
+    {
+      "pr": 3536,
+      "title": "Prove fresh LR34 on every Pell progression and reduce JR4 to JR3",
+      "head": "836925fcd701228b11ccfadc9731c90cf5fc2ea4",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open draft",
+      "path": "analysis/r10-05-fresh-lr34-jr3-reduction",
+      "url": "https://github.com/Samsen879/a303656/tree/836925fcd701228b11ccfadc9731c90cf5fc2ea4/analysis/r10-05-fresh-lr34-jr3-reduction",
+      "file_count": 4,
+      "round": "R10-05",
+      "scope": "真实原 70/42 Pell 轨道任意非负指标进程、任意有限禁止素数支撑；移位 34 可有新惰性奇赋值。逐固定模数 JR4 等价移位 2/6/10 的 JR3。固定有限全层菜单可删 (2,2)，零残差成功和 28 双标签保留。",
+      "proof": "负指标反射、完整矩阵返回、一个或两个指标界及保留原失败的运输。",
+      "prior_replay": "前序独立重建无界证明及有限一／两点、矩阵周期、负残差运输控制。",
+      "this_readback": "4 文件和清单回读、核对结论量词；未执行原脚本。",
+      "replay": "python3 -I -O -B replay.py | cmp - REPLAY.txt",
+      "edges": [],
+      "open": [
+        "无条件 JR3/JR4",
+        "无限菜单删项",
+        "A303656 原猜想"
+      ]
+    },
+    {
+      "pr": 3537,
+      "title": "Exclude an order-varying rational coefficient lattice on the native D13 bridge",
+      "head": "58e761cef65884f25ba12ed5bb2a0aa5fc7e1ce0",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open draft",
+      "path": "analysis/r10-01-variable-coefficient-d13-exclusion",
+      "url": "https://github.com/Samsen879/a303656/tree/58e761cef65884f25ba12ed5bb2a0aa5fc7e1ce0/analysis/r10-01-variable-coefficient-d13-exclusion",
+      "file_count": 5,
+      "round": "R10-01",
+      "scope": "固定原 D13 整数母域、两有向端点；所有 n≥2 的指定本原 (r,s) 格 (n−1)r−(n+1)s≡0 mod P、|r|+|s|≤2 K29 n，s非零，r²不等于s²。",
+      "proof": "三分母交集、同一素数上分后两个锚和所有普通行、首次缺口起接整数高度。自然系数族在指定实际负圆源避开旧 1103/1000 有符号轨道，明确区别原完整点条件。",
+      "prior_replay": "前序冷验从原父 JSON 重建 662,549 个首见证，首个缺口 662551。",
+      "this_readback": "5 文件及清单，固定父包装 SHA-256 与 Git blob；未生成见证表。",
+      "replay": "python3 -I -B -O replay.py --parent-json /path/to/pinned-parent.json | diff -u RECEIPT.json -",
+      "edges": [
+        {
+          "role": "固定原始三文件的父包装",
+          "sha256": "5dc64f1850b87a687104b5c842fd6874f1999b12d23c7b8fd83e16b06716866c",
+          "commit": "34e9a45740dab59c18303239e30d568f2b555aa5",
+          "path": "analysis/d13-true-qp3-f20-fixed-u-closure/pinned-parent.json",
+          "git_blob": "5a541a3eee71498db73adc02ffbef07018fcbc32"
+        },
+        {
+          "pr": 3519,
+          "head": "b1658309a62627db4650789dbb80bcbfb09a2c01",
+          "role": "仅比较旧固定系数，不使用其证书表"
+        }
+      ],
+      "open": [
+        "一般 SourceCoverage",
+        "放宽有理和实域",
+        "原整数点存在性"
+      ]
+    },
+    {
+      "pr": 3538,
+      "title": "Give the actual H91 tenth-norm question an exact four-integer model",
+      "head": "55e3e3cc500edd7ac2386ce7993df203b491d323",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open draft",
+      "path": "analysis/r10-03-native-h91-four-integer-norm",
+      "url": "https://github.com/Samsen879/a303656/tree/55e3e3cc500edd7ac2386ce7993df203b491d323/analysis/r10-03-native-h91-four-integer-norm",
+      "file_count": 4,
+      "round": "R10-03",
+      "scope": "每个原冻结 u 的固定 Δ 整商、共轭互素及实际 V_u 实有理范数、原 N+25 整数两平方、带符号四整数模型逐点等价。",
+      "proof": "原分母完整保留；实二次整化和一次 Gaussian gcd 的显式积分输出需原本原性。",
+      "prior_replay": "前序原九正、47 负和字面 e=73、两符号输出、非本原反控，匹配 REPLAY.txt。",
+      "this_readback": "4 文件及清单、#3208 两生产源 Git blob/字节 SHA-256，固定 Δ 范数和原缩放烟测。未执行原脚本。",
+      "replay": "将两个 #3208 固定源放入 inputs/，然后 python3 -I -B replay.py | cmp - REPLAY.txt（保留 assertions）",
+      "edges": [
+        {
+          "commit": "4cc514239eb6b380e43dfa6002b7a944dd4e380d",
+          "path": "analysis/h91-even-rational-chart-obstruction/h91_first_joint_odd_veto.py",
+          "git_blob": "62db55876adee42d0aeea6c4d6c241c918a733d0",
+          "pr": 3208,
+          "role": "原冻结序列与 9/47/e73",
+          "sha256": "d7a0c4783c59624f41eaf118a20f02a7b39c51389a949a92c0df725ba9f2754c"
+        },
+        {
+          "commit": "4cc514239eb6b380e43dfa6002b7a944dd4e380d",
+          "path": "analysis/h91-even-rational-chart-obstruction/h91_even_branch_rational_norm_obstruction.py",
+          "git_blob": "951a22d425493534e33884ab918b00df262d1545",
+          "pr": 3208,
+          "role": "原整数范数和分母",
+          "sha256": "133203fd47861c1ea4b8e73fabd19018374b3acd50e7edcce99cce88ce69ec7a"
+        }
+      ],
+      "open": [
+        "原第十范数存在性",
+        "数域次数迁移或高度属本证书范围外"
+      ]
+    },
+    {
+      "pr": 3539,
+      "title": "Bound the true large-negative-support discrete Gap-24 tail",
+      "head": "4013e990f32da8448badf6bc0c9c74fcaa89aec9",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open draft",
+      "path": "analysis/r10-04-negative-discrete-support-tail",
+      "url": "https://github.com/Samsen879/a303656/tree/4013e990f32da8448badf6bc0c9c74fcaa89aec9/analysis/r10-04-negative-discrete-support-tail",
+      "file_count": 4,
+      "round": "R10-04",
+      "scope": "Gap-24 原两相位 73/181 各自、每个充分大实 X 和原实起点；实际两端点，原有符号 Brun 字，开频带上的 b>B、中 B_*(v)≤B≤D。",
+      "proof": "完整负正规化子余项，实际特征值先合并，按同投影扣 #3517 的连续项；仅大负支持离散尾 o(Ha_v)。",
+      "prior_replay": "前序有限精确代数、反控和幂次账本；未数值计算 Maass 谱。",
+      "this_readback": "4 文件及清单和三个外部固定文件的 Git blob；未运行原脚本。",
+      "replay": "python3 -I -B replay.py | cmp - replay.out",
+      "edges": [
+        {
+          "pr": 3448,
+          "role": "有限投影算子",
+          "commit": "d0328d3716569b96133b33af497f290c303416d4",
+          "path": "analysis/r8-04-finite-steinberg-operator/PROOF.md",
+          "git_blob": "ec7129dcbb60735286cae77bd44086bd64cdec17"
+        },
+        {
+          "pr": 3455,
+          "role": "原几何相位和全 cusp 均方",
+          "commit": "85c17a187874eb83672d8a89fd085c77c9689ea9",
+          "path": "analysis/r8-04-gap24-continuous-spectrum-payments/LOCAL_SUPPORT_CONTINUOUS_PAYMENT.md",
+          "git_blob": "992aeb17e7967de26f51c8717a5dbbf2ddb41bba"
+        },
+        {
+          "pr": 3517,
+          "role": "同投影连续谱扣项",
+          "commit": "896cb0005bf29a26de1af2b73cefa206b06e67ac",
+          "path": "analysis/r9-04-gap24-full-continuous-band/PROOF.md",
+          "git_blob": "f7907057840d042a8886c5dba75f08ef7fe69f55"
+        }
+      ],
+      "open": [
+        "剩余有符号谱池逐窗下界、符号和阶",
+        "整个原 Boolean 结论"
+      ]
+    },
+    {
+      "pr": 3540,
+      "title": "Improve the verified early whole-window point with shared conductor pricing",
+      "head": "9a78e5f3399be5d05f06c37ad9ba36d08a96295c",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open draft",
+      "path": "analysis/r10-06-shared-conductor-early-window",
+      "url": "https://github.com/Samsen879/a303656/tree/9a78e5f3399be5d05f06c37ad9ba36d08a96295c/analysis/r10-06-shared-conductor-early-window",
+      "file_count": 9,
+      "round": "R10-06",
+      "scope": "每个实 X≥2^71682264748427796，满足所钉 physical head、raw-square、加权 AP、test-tail 输入；字面 N_X=floor(2X)−floor(X)。",
+      "proof": "共享 Parseval 预算、实际 mod8 资格和同一测试尾约束，保留两个物理端点、28 双标签及整窗量词。",
+      "claim": {
+        "cap_numerator": "224253923505229",
+        "cap_denominator": "1000000000000000000",
+        "onset_binary_exponent": "71682264748427796",
+        "certified_log_floor": "49686359706524284",
+        "payment_ticks": "52430226769",
+        "reserve_ticks": 2,
+        "tail_bands": 62,
+        "tail_constraints": 63,
+        "pools": 54
+      },
+      "prior_replay": "前序独立完整冷运行 230 清单、27 阶段 PASS；短账本校验全部约束及池。原物理 head 仅重聚合 216 slices 和一个共享标签原目标，未重扫原物理全枚举。",
+      "this_readback": "9 文件及清单，cold receipt 27 项 PASS、七项单次上整总额和独立整数 Pareto 比较；未运行短账或完整冷程序。",
+      "replay": "python3 -I -B verify.py（拼回 3 段账本并校验后短验）",
+      "edges": [
+        {
+          "pr": 3523,
+          "head": "f95b4c80d87dbfcd6bf4465fce33d6fda55d812f",
+          "role": "上一早窗与原传递前提"
+        },
+        {
+          "pr": 3457,
+          "head": "337cbdaaecc50d16d571f14977f977f8d46f3803",
+          "role": "较晚较紧 B，仅对照"
+        },
+        {
+          "pr": 2060,
+          "head": "33075aeebf44e6392d59cb35d9ada86ae17f3936",
+          "role": "原共享 43/127 physical head"
+        },
+        {
+          "pr": 3286,
+          "head": "0589bedbea4f136589ead325322b30aaa39a92a6",
+          "role": "原物理传递证书"
+        },
+        {
+          "role": "低 Z 完整 raw 域、Wave 292",
+          "head": "92cbc829fb5eb88adaf74e267c6c582bba410749"
+        },
+        {
+          "pr": 2214,
+          "head": "538f323a0cb45a67421905ebdae3b4b61383e5e6",
+          "role": "加权 AP 和 M1 raw 输入"
+        }
+      ],
+      "source_inventory": {
+        "repo": "Samsen879/a303656",
+        "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+        "report": {
+          "title": "A303656_R10_06_Report.md",
+          "sha256": "8a81e0c3c2bef53771a28607c19f2304cd5661e1670381ced1a1f622a64e8a64"
+        },
+        "original_archive": {
+          "title": "A303656_R10_06_Replay.zip",
+          "sha256": "ee3194f0bbb03a7f403357a9121e3ffb307e72435f445b821825a40414251d37",
+          "manifest_entries": 230,
+          "cold_command": "python3 -I -B run_replay.py --cold --extended"
+        },
+        "R9": {
+          "pr": 3523,
+          "state": "open draft unmerged",
+          "head": "f95b4c80d87dbfcd6bf4465fce33d6fda55d812f",
+          "path": "analysis/r9-06-complete-window-a-sharp/"
+        },
+        "B": {
+          "pr": 3457,
+          "state": "open draft unmerged",
+          "head": "337cbdaaecc50d16d571f14977f977f8d46f3803",
+          "path": "analysis/r8-06-complete-window-seven-thirtieths/"
+        },
+        "head_sources": [
+          {
+            "file": "head_joint_README.md",
+            "git_blob_sha": "fd5af71725d62422711a0ee9eada1a2db526a852",
+            "url": "https://github.com/Samsen879/a303656/blob/33075aeebf44e6392d59cb35d9ada86ae17f3936/analysis/shared-43-127-actual-window-224201493278458/README.md"
+          },
+          {
+            "file": "head_joint_verify.py",
+            "git_blob_sha": "0160bf4865915bdabc8dcb6bbcc3f34e73642831",
+            "url": "https://github.com/Samsen879/a303656/blob/33075aeebf44e6392d59cb35d9ada86ae17f3936/analysis/shared-43-127-actual-window-224201493278458/verify.py"
+          },
+          {
+            "file": "head_joint_replay.txt",
+            "git_blob_sha": "68cec833570b3ab41427f30e6194680a2ff478b3",
+            "url": "https://github.com/Samsen879/a303656/blob/33075aeebf44e6392d59cb35d9ada86ae17f3936/analysis/shared-43-127-actual-window-224201493278458/replay.txt"
+          },
+          {
+            "file": "head_physical_transport.txt",
+            "git_blob_sha": "5fda95924282ad002080e5eeb0b58754f2cef916",
+            "url": "https://github.com/Samsen879/a303656/blob/0589bedbea4f136589ead325322b30aaa39a92a6/analysis/wave461-s77-joint-head-explicit-improvement/A303656_Wave461_joint_head.txt"
+          },
+          {
+            "file": "class8_4096_PROOF.md",
+            "git_blob_sha": "57a4aa1f1538d095e5fcb48fb8cae7a3873b5acf",
+            "url": "https://github.com/Samsen879/a303656/blob/b382c96b921f955832888b1ab9630adcca05c14e/analysis/class8-positive-double-fibre-4096/PROOF.md"
+          },
+          {
+            "file": "class8_182299_PROOF.md",
+            "git_blob_sha": "44ef1c7bedb5acb3cabf6e519c09948ea87f059b",
+            "url": "https://github.com/Samsen879/a303656/blob/ac9e5ca4edab075dba711b151858ebb687bda690/analysis/class8-parity-row-width-onset-182299/PROOF.md"
+          },
+          {
+            "file": "slice_totals.json",
+            "git_blob_sha": "42790cb88b630338dfd5cc242bebc05e136724ae",
+            "url": "https://github.com/Samsen879/a303656/blob/33075aeebf44e6392d59cb35d9ada86ae17f3936/analysis/shared-43-127-actual-window-224201493278458/sources/2057/slice-totals.json"
+          }
+        ],
+        "wave292_sources": [
+          {
+            "file": "README.md",
+            "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+            "repo_path": "analysis/research-index/wave-292/README.md",
+            "git_blob_sha1": "ac8e2512c38ebc587aece754151982aaec952f66",
+            "sha256": "5382c7451b9cb9c8c141a97c79beff196bf315a6dbf03ca2aba2b90eceb579e5",
+            "size": 10880
+          },
+          {
+            "file": "constants.py",
+            "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+            "repo_path": "analysis/research-index/wave-292/constants.py",
+            "git_blob_sha1": "9ffa05d47294ff966723a2c2862e52324b52a31c",
+            "sha256": "146d7abbb297dd03f97e74cf4dbb2c1eae89136cc056624cfd5a90c780c93aec",
+            "size": 1075
+          },
+          {
+            "file": "COFACTOR_SELF_CONTAINED.md",
+            "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+            "repo_path": "analysis/research-index/wave-292/sources/COFACTOR_SELF_CONTAINED.md",
+            "git_blob_sha1": "8978d5419f925e89c0dbe7c3644cf879670c7adf",
+            "sha256": "6c4eac4a4c8a5447dc6239eda900a7558bdf4d1f6936de966622bae6d271266c",
+            "size": 5424
+          },
+          {
+            "file": "FULL_LCM_POWER_TAIL.md",
+            "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+            "repo_path": "analysis/research-index/wave-292/sources/FULL_LCM_POWER_TAIL.md",
+            "git_blob_sha1": "d0dd3ed722c3b636f3bf265973317e95572435d5",
+            "sha256": "8d9704febb341a7090cfc9a0e4dac0b7a3b81ecde825333b9cc3c4be2ee6e051",
+            "size": 4018
+          },
+          {
+            "file": "GLOBAL_ENERGY_AND_TAUBERIAN.md",
+            "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+            "repo_path": "analysis/research-index/wave-292/sources/GLOBAL_ENERGY_AND_TAUBERIAN.md",
+            "git_blob_sha1": "b2841404053b0534b93e7d3b84148715b728b5cf",
+            "sha256": "4c4199109bfe1d809232726d7e8a887096c5aa410e00030925d6c4b248f489e7",
+            "size": 12748
+          },
+          {
+            "file": "LOW_PRIME_DEEP_TAIL.md",
+            "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+            "repo_path": "analysis/research-index/wave-292/sources/LOW_PRIME_DEEP_TAIL.md",
+            "git_blob_sha1": "687c7585ccc53fc515980b6d9ce94bd8a76f23cc",
+            "sha256": "89afe718be01b5916a8e24f94f101d8f04eecb52728268320489bfa626d6601c",
+            "size": 5854
+          },
+          {
+            "file": "THREE_HALVES_BAND_INTERFACE.md",
+            "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+            "repo_path": "analysis/research-index/wave-292/sources/THREE_HALVES_BAND_INTERFACE.md",
+            "git_blob_sha1": "a60e837e61196946064974ce91b12fd2875ae1f0",
+            "sha256": "186d3875a097c1d920964f00f5537e65f60c02d08098148a86dc21725ed12906",
+            "size": 6048
+          },
+          {
+            "file": "UNIVERSAL_THREE_HALVES_CONVOLUTION.md",
+            "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+            "repo_path": "analysis/research-index/wave-292/sources/UNIVERSAL_THREE_HALVES_CONVOLUTION.md",
+            "git_blob_sha1": "89d392ac549fa92474aec73e70716d29c71003e4",
+            "sha256": "0d53a5f7eab9f82e6507d6987734d635d2ff05b42b6f1b72ac843b234e302139",
+            "size": 8550
+          }
+        ],
+        "M1_raw_archive": {
+          "commit": "538f323a0cb45a67421905ebdae3b4b61383e5e6",
+          "repository_path": "analysis/actual-weighted-raw-m1-effective-s70/M1-source.zip",
+          "archive_sha256": "02be91f7e76103346812abc443721ae5b8983769c0c2aefc780e23940ee6ad55",
+          "archive_git_blob_sha1": "b4336fb326df59a9e4265e901aa5be4a8e35430c",
+          "members": [
+            {
+              "file": "WEIGHTED_RAW_BRIDGE_CANDIDATE.md",
+              "member": "A303656_round3/agent_raw/WEIGHTED_RAW_BRIDGE_CANDIDATE.md",
+              "sha256": "88f5e83b199d9c49b250c280187077d920781c14d67de2675e7609014b237a44"
+            },
+            {
+              "file": "LOW_MARKED_FINITE_BRIDGE.md",
+              "member": "A303656_round3/agent_tail_new/LOW_MARKED_FINITE_BRIDGE.md",
+              "sha256": "67c574084a29662dc543be8d4cdd815aba0507c270c23204ce021fd12e70a23b"
+            },
+            {
+              "file": "inner_projection_proof.md",
+              "member": "A303656_round3/source2057/inner_projection_proof.md",
+              "sha256": "c56a30175516da507c88d62e79e90b50d0665af43472ea907b087f1c46d18b29"
+            },
+            {
+              "file": "1548-proof.md",
+              "member": "A303656_round3/agent_raw/1548-proof.md",
+              "sha256": "0dfc297b4f893d5bda843f5061f473bb8367b9f39f4a026d3f7a8f426a2845ef"
+            }
+          ]
+        },
+        "prime_input": "https://arxiv.org/pdf/1802.00085",
+        "independent_cold_inputs": {
+          "audit/independent_joint_gram_receipt.json": "2983b76999fa833dea2aa472c911ead39b66587dff939c6c1a3381547483b397",
+          "audit/independent_full_R9_receipt.json": "81a08c7df0d9b42fc4b9ffd9abea19bdfc447e6a5c2af2c0fb196d316ed382b6",
+          "root/joint_tail_certificate_receipt.json": "0866a200769c59c61ad86ad7f9ad5fe5c5c919d80923c809eb4efb14ad1f88a3",
+          "endpoint/parseval_gate_receipt.json": "2a579ea55fd0c00fbc2a6104232df305bc32d4b9127e1b28cde3a99194ef1ea5"
+        }
+      },
+      "open": [
+        "全局 Pareto 完备性",
+        "点态原猜想",
+        "自然密度"
+      ]
+    },
+    {
+      "pr": 3541,
+      "title": "Prove a native shift-6 obstruction on every 239-coprime Pell progression",
+      "head": "02d0e9ebe002dbcf87b0a8b276990dae519ba23f",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open draft",
+      "path": "analysis/jr3-shift6-479-two-root-certificate",
+      "url": "https://github.com/Samsen879/a303656/tree/02d0e9ebe002dbcf87b0a8b276990dae519ba23f/analysis/jr3-shift6-479-two-root-certificate",
+      "file_count": 4,
+      "round": "R10 续推",
+      "scope": "原轨道 e+k 非负指标进程且 239∤k，有 j≤e+477k 使 v_479(n_j−6)=1；lcm(k,114481) 保持。",
+      "proof": "原 mod239 两根及不同的排除 lift，包含 479|k 的情况；固定返回若 239|ord_m(T) 则该素数为单位。",
+      "prior_replay": "前序完整有限根枚举、完整矩阵阶、实际精确深度控制。",
+      "this_readback": "4 文件及清单，本轮用独立模幂烟测原 j=2400 返回和 j=76968 偶深度。",
+      "replay": "python3 -I -B replay.py | cmp - REPLAY.txt（不要用 -O）",
+      "edges": [
+        {
+          "pr": 3536,
+          "head": "836925fcd701228b11ccfadc9731c90cf5fc2ea4",
+          "role": "原 70/42 轨道及完整矩阵返回"
+        }
+      ],
+      "open": [
+        "任意返回阶的移位 6",
+        "同点 2/6/10"
+      ]
+    },
+    {
+      "pr": 3542,
+      "title": "Tighten native D13 phase bounds and exclude the C3514 integer fibre",
+      "head": "86182ce84185b1383a8d6238101a19df91be6f0e",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open draft",
+      "path": "analysis/r10-02-native-phase-3490-19120-coset3514",
+      "url": "https://github.com/Samsen879/a303656/tree/86182ce84185b1383a8d6238101a19df91be6f0e/analysis/r10-02-native-phase-3490-19120-coset3514",
+      "file_count": 7,
+      "round": "R10-02",
+      "scope": "固定完整 146417 位 U、原两个有向端点、0≤tau≤22610；新证书只处理正深度 band。",
+      "proof": "新 F 奇商四区间（绝对界失败）和 G 严格高度证书，接 #3522 四旧向量；有向分量筛得非空有理陪集的两个整数纤维。",
+      "claim": {
+        "f34_max_tau": 3490,
+        "f36_min_tau": 19120,
+        "coset": "5726 D_+ + ker kappa",
+        "target": [
+          38192,
+          38192
+        ],
+        "integer_fibres": [
+          [
+            "F",
+            3514
+          ],
+          [
+            "G",
+            19096
+          ]
+        ],
+        "incremental_precision": "F/3514 needs the new bound; G/19096 already fails #3522 min 19097.",
+        "zero_phase_closed": false,
+        "rational_curve_intersection_closed": false
+      },
+      "prior_replay": "前序独立冷验两新全系数证书和四公开旧向量，134 内文件记录，核心旧脚本另跑四项；没有 --all。",
+      "this_readback": "7 文件及清单、原 ZIP SHA-256、#3522 manifest 与相同 U/端点、分量和两纤维 smoke；未重构系数。",
+      "replay": "python3 -I -B verify_r1002.py A303656_R10_02_PROOF_BUNDLE.zip --r9-public R9_PUBLIC | cmp - receipt.json",
+      "edges": [
+        {
+          "pr": 3522,
+          "role": "旧四向量与完整原相位界",
+          "commit": "afc435d09a8298159a741ddc5a7795967ec367af",
+          "path": "analysis/r9-02-d13-native-phase-bounds/SHA256SUMS",
+          "git_blob": "c88728d171fd829dddecef3d6f81656f0df356b1",
+          "sha256": "77528cf0a0e8e6baaa88d0ae93f6f993e7996b0bf86dcc23bffeadfb1f8f7bdd"
+        },
+        {
+          "pr": 3528,
+          "head": "984d276f1a7dd1fc35797d9f6297f2ff1dfae9db",
+          "role": "仅奇阶对照"
+        },
+        {
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs",
+          "role": "真实原输入数据"
+        }
+      ],
+      "source_inventory": {
+        "repository": "Samsen879/a303656",
+        "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+        "original_input_commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+        "original_input_path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs",
+        "original_input_receipts": [
+          {
+            "name": "axes.json",
+            "bytes": 36967,
+            "git_blob": "08803af8305d7f7917a19729838fd394c43eda70",
+            "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88"
+          },
+          {
+            "name": "bridge_case.json",
+            "bytes": 82833,
+            "git_blob": "a829f0be622dde75383a7dd86ec90de28efca9c5",
+            "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6"
+          },
+          {
+            "name": "compact_stock.txt",
+            "bytes": 27997,
+            "git_blob": "c8f959b80ef76d16674253bab3a9664d87db6e0a",
+            "sha256": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6"
+          }
+        ],
+        "library_original_bundle": {
+          "name": "A303656_R10_02_PROOF_BUNDLE.zip",
+          "size_bytes": 7443966,
+          "sha256": "e389ef2a6f1e7333de00a559b6ea8ba694994659f8d89c9b7159d262c9a6c0f2"
+        },
+        "library_original_report": {
+          "name": "A303656_R10_02_REPORT_zh.md",
+          "sha256": "71e96c37d02c6564f36f96a5b34b4f1b96906522c366cdc2663f31b99f7a5d31"
+        },
+        "historical_3522": {
+          "commit": "afc435d09a8298159a741ddc5a7795967ec367af",
+          "path": "analysis/r9-02-d13-native-phase-bounds",
+          "sha256_of_manifest": "77528cf0a0e8e6baaa88d0ae93f6f993e7996b0bf86dcc23bffeadfb1f8f7bdd"
+        },
+        "historical_3528": {
+          "commit": "984d276f1a7dd1fc35797d9f6297f2ff1dfae9db",
+          "path": "analysis/r9-02-d13-jacobian-coset-3550",
+          "use": "intrinsic order comparison only"
+        },
+        "new_certificates": [
+          {
+            "internal_bundle_path": "zero_geometry/physical_signed_gap_F3491_3569.json",
+            "sha256": "35881ba7e53a940e397d60b70a76ce4289d2c1eb37d0f125a2a82c6bde7c010f"
+          },
+          {
+            "internal_bundle_path": "zero_geometry/physical_boxes_G3491_3569.json",
+            "sha256": "a88e50a036d6b2ef03e1369b26d115465ab56d0dc8fcf3712a1beaf375221635"
+          }
+        ]
+      },
+      "open": [
+        "零相位整数纤维",
+        "整个有理曲线交",
+        "一般 SourceCoverage"
+      ]
+    },
+    {
+      "pr": 3543,
+      "title": "Audit shift-2 signed trace lifting and certify joint 2/6/34 returns on an infinite modulus family",
+      "head": "fb4926999395df92fc1ebf6646d0a8d12ec1a91e",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open draft",
+      "path": "analysis/jr3-shift2-signed-trace-and-joint-26",
+      "url": "https://github.com/Samsen879/a303656/tree/fb4926999395df92fc1ebf6646d0a8d12ec1a91e/analysis/jr3-shift2-signed-trace-and-joint-26",
+      "file_count": 4,
+      "round": "R10 续推",
+      "scope": "原 m 返回要求 gcd(ord_m(T),53*239)=1。该条件下有一个同点返回使原移位 2、6、34 都失败，包含全部 2/3/5 光滑 m。",
+      "proof": "211 的精确深度一正 CRT，479 的 #3541 两根提升保持同一进程，精炼后以 #3536 的 fresh LR34 保存并加入移位34。反向字面负迹需要直接根或反射根。",
+      "prior_replay": "前序有限精确控制含完整原模4反控：211 在该进程命中移位2只给精确深度2，同时移位34有深度1。",
+      "this_readback": "4 文件及清单，本轮独立模幂烟测真负控和模60返回同一点的 211/479 深度一；34 同点由既有证明承担，未重跑原脚本。",
+      "replay": "python3 -I -O -B replay.py | cmp - REPLAY.txt",
+      "edges": [
+        {
+          "pr": 3536,
+          "head": "836925fcd701228b11ccfadc9731c90cf5fc2ea4",
+          "role": "原完整轨道及最后加入 34"
+        },
+        {
+          "pr": 3541,
+          "head": "02d0e9ebe002dbcf87b0a8b276990dae519ba23f",
+          "role": "在同一返回进程锁移位6"
+        }
+      ],
+      "open": [
+        "移位10",
+        "不限制回返阶的移位2/6",
+        "无条件联合 JR3/JR4"
+      ]
+    },
+    {
+      "pr": 3544,
+      "head": "be1f46a91f2638798c0e97daebaa39e7cb7453cb",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open draft",
+      "path": "analysis/jr4-native-joint-235-smooth-returns",
+      "round": "R10 后续推进",
+      "scope": "若 gcd(ord_M(T),29*53*239)=1，含全部 2/3/5 光滑模数，则在同一无限完整返回进程上使 2、6、10、34 同时失败。",
+      "proof": "211 和 479 次序锁定，再用 59 的两个根类中不同的禁位锁 10，最后 #3536 补 34。前三项均为精确深度 1。",
+      "prior_replay": "前序冷复验：59 全部两根类、完整同模四项控制和 60 的精确深度反控。",
+      "this_readback": "4 个固定文件及清单；不重跑已完成的完整证明。",
+      "replay": "python3 -I -B replay.py | cmp - REPLAY.txt",
+      "open": [
+        "回返阶含 29、53 或 239 的情形",
+        "无条件 JR4",
+        "原猜想"
+      ],
+      "edges": [
+        {
+          "pr": 3536,
+          "head": "836925fcd701228b11ccfadc9731c90cf5fc2ea4",
+          "role": "原轨道及补 34"
+        },
+        {
+          "pr": 3541,
+          "head": "02d0e9ebe002dbcf87b0a8b276990dae519ba23f",
+          "role": "同进程锁 6"
+        },
+        {
+          "pr": 3543,
+          "head": "fb4926999395df92fc1ebf6646d0a8d12ec1a91e",
+          "role": "原移位 2 的正证书"
+        }
+      ]
+    }
+  ],
+  "readback": {
+    "committed_files": 45,
+    "manifests_verified": 9,
+    "changed_path_mismatches": [],
+    "heavy_replay_reruns": 0,
+    "scope_wording_correction": {
+      "pr": 3542,
+      "detail": "F/3514 gains exclusion relative to #3522; G/19096 was already below the old G lower bound 19097."
+    }
+  },
+  "early_window": {
+    "denominator": "floor(2X)-floor(X)",
+    "scale": "1000000000000000000",
+    "old_A_sharp": {
+      "pr": 3523,
+      "E": "71682264820174295",
+      "cap": "224254626443762",
+      "status": "dominated by #3540"
+    },
+    "R10_06": {
+      "pr": 3540,
+      "E": "71682264748427796",
+      "cap": "224253923505229"
+    },
+    "B": {
+      "pr": 3457,
+      "E": "(7/30)*2^77",
+      "ceil_E": "35260336405426684262264",
+      "cap": "224201500981391"
+    },
+    "improvements": {
+      "delta_E": "71746499",
+      "delta_cap_numerator": "702938533"
+    },
+    "scope": "三点的精确比较，不宣称全局完备。"
+  }
+}
