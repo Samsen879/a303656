@@ -1,0 +1,7 @@
+block 1 (8, 5, 0, 0) chart (8, 0, 0, 0, 0, 0, 0, 0, 0) ranks 1 1 0 d,m,degree 11 4 2 solutions 2357947691 derivative quotient (3, 11, 2357947691, (0, 1, 4)) lift_mass 1586309297171491574414436704891
+drop quadratic (2, 1, 2357947691, (0, 1))
+quadratic adverse (0, 9, 0, 0, 5, 0, 0, 0, 0, 0, 0) (5, 0, 0, 0)
+extra raw control (1, 4, 7, 10, 2, 5, 8, 0, 3, 6, 9) carry (10, 1, 0, 0) coordinate_sha 307881798c737eb21c4e42f35f2903444c286f1ac2f7d0434fdf12046917ea9c
+extra raw control (9, 7, 5, 3, 1, 10, 8, 6, 4, 2, 0) carry (8, 9, 0, 0) coordinate_sha 6368d2d67cc83aeca264bf40eeac402abd15b4f6b06a5a52207dc056f3c83ff2
+extra raw control (0, 9, 0, 0, 5, 0, 0, 0, 0, 0, 0) carry (0, 0, 0, 0) coordinate_sha 1e101dd37ac2ad1d01c0e4e93215f9250d84356a4d07008b36a99d06f1c049d1
+intentional stop after first contributing terminal block
