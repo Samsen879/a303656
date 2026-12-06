@@ -1,0 +1,24 @@
+check_high_s.py: OK
+check_owner35.py: OK
+check_multiprime_allocation.py: OK
+MULTIPRIME.receipt.json: OK
+check_p3_29triple.py: OK
+P3-29TRIPLE.receipt.json: OK
+check_p3_floor_transfer.py: OK
+P3-29TAG1-TAIL.receipt.json: OK
+check_p3_owner35_floor.py: OK
+P3-OWNER35-FLOOR.receipt.json: OK
+OrderedTrace.lean: OK
+lean-toolchain: OK
+check_p3_order17.py: OK
+P3-ORDER17.md: OK
+P3-ORDER17.receipt.json: OK
+replay-p3-order17.sh: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'OrderedTrace.constant_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedTrace.trace_from_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedTrace.native_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedTrace.upper_nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedTrace.native_upper_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedTrace.native_reject_from_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+The signed p3-only mod-17 obstruction replayed exactly.
