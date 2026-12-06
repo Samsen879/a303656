@@ -1,0 +1,152 @@
+A303656 theorem index | Wave 407 | Continuous balanced bulk range
+
+Verified new #3049 at f6ca59fdd2cc36381da34b1f614e66531ed0366a.
+With H=C X^(2/3), G=log log X, B=H/G, L=1+log X,
+v=X^beta for fixed 0<beta<1/87, and P=X^(beta/2), put
+N0=X/(256B), T_-=N0/(2L). For every T_-<=a<b<=infinity,
+the original signed contribution with a<=|xi|<b from every
+distinct split-prime denominator D=pq, p,q in [P,2P], is
+O_C,beta(H/(L G))=o(H/log v) on the original bulk rows.
+The quantifiers are all real starts X/3<=Z<=X, phases 73
+and 181 mod 216 separately, and either sign of the original
+integer numerator. The endpoints are Z and Z+H of (Z,Z+H].
+
+Uniform extension across the new transition
+  A low or transition band starts at N>=T_- and stops at
+  U<=2N, with N<=N0. The band may be clipped. At an active
+  endpoint 20 lambda_i>N, the identity
+  B lambda_i=sqrt(AB)+sqrt(A R_i) and sqrt(AB)=o(B T_-)
+  give S=sqrt(A R_0)>>BN, since R_0<=R_i<=2R_0 in bulk.
+  Together with S<<X this leaves O(1+log L) dyadic S groups.
+  This range includes bands starting at the bottom T_-.
+
+  For S>=NH, each literal multiplier equals one across the
+  entire parent band. With Delta=F_1-F_0<=H/(2S), factor
+  out the lower exponential and integrate
+    (e(epsilon*xi*Delta)-1)/xi
+           =2*pi*i*epsilon*integral_0^Delta e(epsilon*xi*t) dt.
+  The coefficient has sup norm O(Delta) and variation
+  O(N Delta^2)=O(Delta). Clipping adds at most two jumps of
+  this size. On S<NH, use the exact profile for each active
+  endpoint separately. The normalized geometric prefix at
+  distance delta is paid at 1 or NH/S times
+  min(1,1/(N delta)), with the actual center of that term.
+  Consequently each S group beginning at s carries
+  f_N(s)=min(1,NH/s), up to a fixed factor. Split a
+  threshold-crossing group if needed. The signed coefficients,
+  all Mobius signs and the CRT lift normalization are common
+  to the two endpoints and inherited unchanged.
+
+Near and far arithmetic
+  A near distance w yields the physical displacement
+  2 sqrt(A R_i)w+A w^2, bounded on the group by
+  O(s w+X w^2). The physical interval has length at least
+  a constant times B at w>=1/N since s>>BN. For surviving
+  r, the true divided forms have parameter height X/r,
+  coefficient height O(r) and discriminant 24^2. Their
+  length is at least B/r, and its ratio to (X/r)^(1/4)
+  is at least of order X^(5/12)/(r^(3/4)G). The
+  #3039 fixed-resultant uniform estimate therefore applies
+  all the way down to T_-. Retaining the physical residue
+  gate and both reciprocal prime payments gives near
+  incidence O((s w+X w^2)(1+log L)/L^3).
+  On distance doubling, sum the linear term on O(L) rings
+  and the quadratic term on the widths themselves, whose
+  sum is O(c), including the clipped bin. The group bill is
+    O((s L+X)(1+log L)*f_N(s)/(N L^3)).
+  The exact first bin includes delta=0. Summing s*f_N(s)
+  costs NH per group. The saturated groups from c BN to
+  NH account for O(1+log G) of the unscaled attenuation;
+  the rest are geometric. Thus the near band costs
+    O(H(1+log L)^2/L^2
+        +X(1+log L)(1+log G)/(N L^3)).
+
+  For the far count keep K_N=1+X/(BN), bounded by O(L)
+  but dependent on N. On active rows F_i<<K_N and the
+  largest top pivot is >>sqrt(X)/K_N, still much larger
+  than any r<=4P^2. The #3042 fixed bottom box has radius
+  O(Q(w+K_N)) at either literal center. Enlarging it affects
+  only the zero term since full periods cancel at nonzero
+  frequencies. The shared companion digit, the inverse
+  gcd and the averaged exceptional weight are retained
+  from #3039 and #3042. For one survivor, sum over the
+  omitted prime at fixed retained prime before completing.
+  For full removal use the weighted top average.
+  This gives far incidence O(X(w+K_N)/L^3) after
+  all groups, so there is no extra S-group factor.
+  On far rings sum 1/w from a fixed c geometrically.
+  The resulting expense is
+    O(X/(N L^2)+X^2/(B N^2 L^3)).
+  The second term is a genuine inverse-square frequency
+  cost, not a second logarithmic count of the enlarged box.
+
+Contiguous join
+  Use bands [2^j a,min(2^(j+1)a,b,N0)) below N0.
+  Each projected period 108r uses the integer magnitude
+  interval [ceil(108r N),ceil(108r U)) in the current band.
+  The upper integer ceiling is the next band's lower
+  ceiling, including a join exactly on a lattice point.
+  This applies before the signed Mobius recombination.
+  Neither sign receives an extra atom at a frequency join.
+  The last clipped band uses its LEFT scale N.
+  Over at most O(1+log L) bands, sum the constant near
+  allowance by the number of bands, both inverse-linear
+  costs using <=2/a, and the inverse-square cost using
+  <=4/(3a^2). At a=T_- the inverse-linear far scale is
+  512 H/(L G), the inverse-square far scale is
+  512^2 H/(L G), and the two near scales together
+  are o(H/(L G)). The same bounds hold for higher a.
+  Split once at N0 when needed. From N0 upward #3042
+  pays O(H/L^2) on the actual remaining interval,
+  including the infinite upper parameter by compact
+  endpoint support. No appeal to #3042 at its former
+  lower saving threshold is needed. This proves the
+  contiguous interval from T_- to infinity and every
+  clipped subinterval, closing [N0/L,N0 sqrt(log L)/L).
+  Both literal physical cuts retain closed upper disk
+  minus closed lower disk. Any physical equality-atom
+  allowance is charged once in the full signed formula.
+
+Independent checks
+  The official manifest and transcript reproduced exactly.
+  A separate checker with X=2^1920 used split primes
+  1061 and 1093 and directed bounds for the true logs.
+  It checked exact ceilings for the 12 low bands, including
+  the true new transition and the join to N0, on all four
+  projected lattices. At a separate exact-grid join, a
+  nonunit numerator is retained once per sign in the
+  unfiltered projected ranges and then cancels under the
+  signed Mobius identity. A native high-support example
+  has both cutoff-to-N0 ratios greater than 1478 and
+  verifies both endpoint terminal ceilings on all four grids.
+  Independently constructed mixed-gate rows switch from
+  paired to separate treatment at 2N0/L in both phases.
+  Their shifts are 13546 and 13500 and their S/(H*N0/L)
+  ratios are in (1.445,1.446) and (1.450,1.451).
+  Both endpoint multipliers remain on the plateau at the
+  switch. Candidate frequencies on both sides, exact
+  projected lift counts, both signs and both atom
+  conventions passed. The exact ledger also verified
+  the quadratic-width and inverse-square geometric sums.
+  No correction to the claimed bound was needed.
+  Scope is the specified balanced bulk block only. Other
+  blocks, lower frequencies, turning rows and the
+  pointwise Boolean claim remain outside this theorem.
+
+Pins and offline replay
+  #3049 f6ca59fdd2cc36381da34b1f614e66531ed0366a
+  analysis/gap24_signed_transition_continuous
+    manifest SHA-256 e32950812f183c68188ca537697ee661922edfe0ff8fda1198bc689c3bc1db00
+    proof SHA-256 7abf05f5264cc6c4617fb8f0fdcccfdd842819a43b661f3f212e4d26f4976d01
+    replay SHA-256 aea8116527f82c414d538fb3d659d1addc8be124bbc1bf3f0966fb87887a4a00
+  #3047 801ef197eb21b2bdd0f68b0dd72a46dbe55dfe4e
+  #3042 630b01b6423638b0127076440c9d619bb151f595
+  #3039 ac0d2d706367cb8e181bb64ebb42244d54df0749
+  #3029 a5c7544a5d0cf779ea6e2ae7da4ba677259ac7d8
+  #2353 a1b996637cd56b0de19fe82d7cece9bebefa1d55
+  Nair-Tenenbaum, Theorem 1 and Corollary 3
+  https://tenenb.perso.math.cnrs.fr/PPP/ShortSums.pdf
+  Published: python3 -I -B replay.py | cmp - ROOT_REPLAY.txt
+  Independent: python3 -I -B independent.py
+    checker SHA-256 1759d7367d424119ce313821dd9deb8d0cae4ebac0061814836b6afced7862bf
+    log SHA-256 233750ba73736dd7deecf180bcfe246448d33245c0ac1798fd511558d14df5b1
