@@ -1,0 +1,141 @@
+{
+  "U_hex_sha256": "484b230801f38866727421baad031c45c6cd2df93d028325244f9c6b20de3adf",
+  "t_endpoint_hex_sha256": [
+    "5a21493be1eec9651aeba00aa72b5e931d6f92eb241d855eba391da88c9d2a69",
+    "182258dcf2cf08595543836c6755483a020558518c9a4b5753350d388b9b2bf9"
+  ],
+  "raw_tau": {
+    "f34": [
+      0,
+      4732
+    ],
+    "f36": [
+      17881,
+      22610
+    ]
+  },
+  "remaining_tau": {
+    "f34": [
+      0,
+      3515
+    ],
+    "f36": [
+      19097,
+      22610
+    ]
+  },
+  "rows": [
+    {
+      "id": "F3516",
+      "r": [
+        3516,
+        3569
+      ],
+      "tau": [
+        3516,
+        3569
+      ],
+      "K": 38082,
+      "V": 79769,
+      "weighted_taylor_valuations": [
+        79769,
+        80275,
+        80904,
+        114246
+      ],
+      "parity": [
+        1,
+        1
+      ],
+      "height": "triangle",
+      "strict_binary_margin": 0,
+      "triangle_passes": true,
+      "selected_bound_hex_sha256": "918aecfbd75a20386e950a8aeacd3e9dab6ffb63962ff90d86205ef5e806e402",
+      "vector_sha256": "8be1e17813abcdd5145854df0d3bbdcb29b29e275d133de1ed1148828469819c"
+    },
+    {
+      "id": "F3570",
+      "r": [
+        3570,
+        4732
+      ],
+      "tau": [
+        3570,
+        4732
+      ],
+      "K": 35702,
+      "V": 78541,
+      "weighted_taylor_valuations": [
+        78541,
+        78543,
+        78544,
+        107106
+      ],
+      "parity": [
+        1,
+        1
+      ],
+      "height": "constant_interval",
+      "strict_binary_margin": 0,
+      "triangle_passes": false,
+      "selected_bound_hex_sha256": "1387eaa63cf3a2ab91ba6f289563817c977600c8de7493762a8cd0051811d7c7",
+      "vector_sha256": "294f8386bfafbe6746a9c6e6f7d5e08b634a41b04379e2f0b87ac4be766a0a40"
+    },
+    {
+      "id": "G3514",
+      "r": [
+        3514,
+        3567
+      ],
+      "tau": [
+        19043,
+        19096
+      ],
+      "K": 38086,
+      "V": 79724,
+      "weighted_taylor_valuations": [
+        79724,
+        80255,
+        80913,
+        114258
+      ],
+      "parity": [
+        1,
+        1
+      ],
+      "height": "triangle",
+      "strict_binary_margin": 2,
+      "triangle_passes": true,
+      "selected_bound_hex_sha256": "93fbd3bfb2b17e1a076c3e048b66c60265bb83935caca708bf48f308f7c56081",
+      "vector_sha256": "76f25cbe2e59d0aaffd3418a4c8b7b77b05d2660596cef23551afe6f26ef0954"
+    },
+    {
+      "id": "G3567",
+      "r": [
+        3567,
+        4729
+      ],
+      "tau": [
+        17881,
+        19043
+      ],
+      "K": 35762,
+      "V": 78567,
+      "weighted_taylor_valuations": [
+        78567,
+        78567,
+        78658,
+        107286
+      ],
+      "parity": [
+        1,
+        1
+      ],
+      "height": "triangle",
+      "strict_binary_margin": 21,
+      "triangle_passes": true,
+      "selected_bound_hex_sha256": "e0c0736cc82026f2285af014b7f74e4a6fef4bd9d157c4831ca930fb035d8f49",
+      "vector_sha256": "c8bec12749d644f10d3c8113227d872870b25c8d25929c82748dc6d2e91127e5"
+    }
+  ]
+}
