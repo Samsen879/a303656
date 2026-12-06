@@ -1,0 +1,181 @@
+A303656 theorem index | Wave 405 | Balanced bulk high-frequency range
+
+Verified #3042 at 630b01b6423638b0127076440c9d619bb151f595.
+Use H=C X^(2/3), B=H/log log X, L=1+log X, v=X^beta,
+0<beta<1/87 fixed, P=X^(beta/2), N0=X/(256B). The complete
+balanced block consists of D=pq for distinct split primes in [P,2P].
+On original bulk rows a0<=Z-H at every real X/3<=Z<=X, all reduced
+modes from that block in T<=|xi|<U, T>=N0/L and U>T, cost
+  O_C,beta(X(1+log L)/(T L^2))
+  = O_C,beta((H/L^2)*(N0/T)).
+This applies to each phase 73,181 mod 216, either numerator sign,
+each literal endpoint Y_i=Z+iH, and their signed difference.
+U=infinity is permitted.
+
+Edge activity and the small pivot
+  For a band starting at N>=N0/L, activity is 20 lambda_i>N
+  with lambda_i=sqrt(A/B)+sqrt(A R_i)/B. Both A and R_i
+  are O_C(X). Therefore sqrt(AB)<=BN/40 for sufficiently
+  large X, uniformly down to the bottom allowed band, since
+  BN>=X/(256L) and (L sqrt(AB))/X tends to zero. Activity
+  forces sqrt(A R_i)>BN/40. Putting K_N=1+X/(BN) bounds
+  F_i by O_C(K_N) and sqrt A below by c_C sqrt(X)/K_N,
+  where K_N=O(L). The largest pivot Q may be as small as
+  the sqrt(X)/L scale. The surviving modulus r0 is at most
+  4 X^beta, hence r0=o(Q) throughout. There is no need for
+  common activity at the two endpoints. If an endpoint is
+  inactive its exact multiplier contributes zero. A nonempty
+  band has N=O_C(X/B), bounding the entire retained range.
+
+  Project k=ell*u with r0=D/ell. The genuine mark keeps the
+  phase and surviving gates on period 108r0. Its normalized
+  weight is mu(ell)y(D)P_D(A) times product_{r|ell} R_r(A)/r.
+  These factors follow from exact CRT lift counts. After the
+  signed numerator sum and partial summation the kernel costs
+  O(min(1,1/(N delta))), with delta the distance from the
+  literal endpoint center to the nearest representative.
+  The physical profile divided by xi has sup norm plus total
+  variation O(1/N) on the actual dyadic band, including
+  clipped boundaries. This uses N<20 lambda_i on each
+  endpoint separately and the Lipschitz profile.
+
+Near projection
+  At delta<=w<=c, the literal displacement
+  2 sqrt(A R_i)w + A w^2 is O_C(Xw), including on the
+  small-pivot rows. The paired norms are at height comparable
+  to X, and the ordered Gaussian representation pair recovers
+  its matrix, row and shift. The positive count retaining
+  r0 is O_C(Xw/r0) by the audited fixed-resultant application
+  of Nair-Tenenbaum. This includes r0=1. For r0>1 assign
+  each surviving prime to the norm it actually divides,
+  with a*b=r0. Dividing the CRT class gives the pair
+  b u+m0/a, a u+(m0+24)/b, of resultant 24, discriminant
+  24^2 and height O(r0). The coprime primitive forms have
+  no fixed prime divisor. The new height x0 is comparable
+  to X/r0 and exceeds the coefficient requirement since
+  X/r0^2 tends to infinity. The length is at least a
+  constant times B/r0, because activity bounds N above
+  by O_C(X/B). Compared to x0^(1/4), the length ratio
+  grows at least as X^(5/12)/(r0^(3/4) log log X).
+  This preserves the primary Corollary 3 domain and
+  uniform fixed-discriminant constant. The row factor
+  W_g(A) is at most O_C(1+log L) pointwise. Each retained
+  prime is paid reciprocally by the progression estimate,
+  each omitted one reciprocally by the lift weight.
+  Summing the balanced block gives near incidence
+  O_C,beta(Xw(1+log L)/L^3) for every projection type.
+
+Far box and length-uniform completion
+  At distance at most w>=c, the original shift satisfies
+  |x+j|<=w+O_C(K_N). The pivot identity
+  x+j=z/(sigma Q)+n' u/(sigma Q A)
+  puts the bottom coordinate z in a fixed interval of length
+  O_C(Q(w+K_N)), independent of u once Q,w,N are fixed.
+  Keep |u|<=Q and both surviving norm gates as appropriate.
+  Active and phase restrictions can be dropped only after
+  taking this positive upper count. Apply the #3039
+  inverse congruence with modulus M=Q*(r0,Q), including
+  the shared companion digit. The omitted-prime sum
+  leaves the positive truncated weight V_g(A); this is
+  the weight used inside the enlarged box. Its top average
+  is O_C(X), and its fixed-Q periodic Fourier l1 norm is
+  L^O(1). The u-class mod r0 has l1 norm one. Complete
+  the linearly twisted |u|<=Q interval in at most three
+  pieces of length <=M, with O(log(2M)) cost on each.
+
+  The zero term for the bottom interval is
+  O((w+K_N)/r0+1/Q) on each branch. The r0=o(Q)
+  relation absorbs rounding. In every nonzero residue
+  frequency modulo M, a complete bottom period vanishes.
+  Thus its geometric Fourier coefficient bound is unchanged
+  for the larger interval. The retained inverse gcd satisfies
+  gcd(d,M)=gcd(n',Q), as in #3039, and the arbitrary-modulus
+  Weil-Estermann completion gives O_epsilon(X^(3/4+epsilon)
+  r0^(3/2)) after the branch and pivot sums. The upper
+  Q bound suffices for this error. Decreasing the lower
+  pivot bound does not enlarge it.
+
+  For r0=p, first sum the removed prime q at fixed p,
+  using |y(D)P_D(A)|<<V_g/L and R_q/q<=4/q. This leaves
+  O(V_g/L^2) on the surviving p mark. Applying completion
+  with r0=p supplies X(w+K_N)/p, and then summing 1/p
+  provides the third reciprocal logarithm. This uses the
+  averaged optional weight rather than the pointwise
+  extra factor 1+log L. For r0=pq the same third logarithm
+  follows from the product reciprocal sum and V_g/L.
+  Their unweighted block errors are O_epsilon(
+  X^(3/4+epsilon)*P^(5/2)) and O_epsilon(
+  X^(3/4+epsilon)*P^5), respectively. Both are power-small
+  at epsilon=1/32 and beta<1/87. Full removal has O_c(w)
+  candidate integers per row about the moving center,
+  two reciprocal lift weights, and the V_g top average.
+  Hence far incidence O_C,beta(X(w+K_N)/L^3) holds
+  for all three projected types.
+
+Exact distance and frequency sum
+  The first distance bin is at 1/N. For dyadic distance
+  bins from the fixed c to 54 r0, the geometric reciprocal
+  sum is <=2/w_first plus the final clipped reciprocal,
+  hence O_c(1). Splitting a crossing bin at c is harmless.
+  Therefore K_N is charged by K_N times a bounded sum,
+  while the w term is charged on O(L) bins. The far
+  expense is O(X(L+K_N)/(N L^3))=O(X/(N L^2)).
+  The near expense is O(X(1+log L)/(N L^2)).
+  Frequencies are covered exactly by the half-open bands
+  starting at 2^j T, ending at min(2^(j+1)T,U).
+  Their reciprocal left endpoints sum to <=2/T, including
+  the clipped terminal band. Literal support kills any
+  subsequent bands. This proves the asserted tail, not
+  just a union of selected nonempty bands.
+  T=N0 sqrt(log L)/L yields O(H/(L sqrt(log L))) throughout
+  the upper tail of the named block. T=N0/K with K=o(L)
+  also gives a saving. At T=N0/L only O(H/L) is proved.
+  The closed upper disk minus the closed lower disk is
+  preserved. A sharp integral equality atom is charged
+  once in the whole physical signed formula, separately
+  from these smoothed frequency estimates.
+
+Independent bounded controls
+  The published manifest and byte-for-byte transcript passed.
+  A separate standard-library checker uses X=2^960,
+  split primes 53,61 and K=600. It finds two different
+  native prime assignments and directed rational enclosures
+  for the actual log log X, B and both support edges.
+  At phases 73 and 181 the physical marked shifts are
+  586 and 640. Both radii are within 1/16 of x+j at the
+  two endpoints, with Q on the sqrt(X)/L scale and the
+  N0/K band inside both plateaus. For each phase an
+  additional strictly clipped band contains a genuine
+  reduced mode above the lower support edge and below
+  the upper one. The upper radius is irrational by the
+  3-adic valuation -1 of its square, confirming the
+  nonzero upper disk transform at this rational mode.
+  Floors of 1000 times the two support gaps are 110 and
+  101. Both signed atom checks and the exact clipped
+  distance and frequency reciprocal sums pass.
+  These finite checks do not supply the analytic bounds.
+
+Scope and pins
+  The result covers the complete high tail of the named
+  balanced bulk block above the stated saving cutoff.
+  Lower frequencies, other blocks, turning rows, and
+  the complete Boolean estimate remain open here.
+  #3042 analysis/gap24_balanced_log_frequency_width
+    exact head 630b01b6423638b0127076440c9d619bb151f595
+    manifest SHA-256 5cfc86539fe68d63576e1afeb6b6607c461569d50f47baa956ef5488bf36647a
+    proof SHA-256 eb8d069a8a7a1ed9932480fa0ec6f43fb486dddd0dbd0a6cf2496c0d8a91c539
+    replay SHA-256 cc97055daf83a923cd59d3bfffd3c05c8cda9fb3166c95cc372709163acda9bd
+  #3039 ac0d2d706367cb8e181bb64ebb42244d54df0749
+  #3034 c700edb53518c0878a865a13f8664a6e3f2a58a5
+  #3032 a963c7a587165003ef1a90d2931259d1d5b2578d
+  #3029 a5c7544a5d0cf779ea6e2ae7da4ba677259ac7d8
+  #3015 0779f9d0d83d06d347dc8846f01b396232f0fdf8
+  #2353 a1b996637cd56b0de19fe82d7cece9bebefa1d55
+  Nair-Tenenbaum, ShortSums.pdf, Theorem 1 and Corollary 3
+  https://tenenb.perso.math.cnrs.fr/PPP/ShortSums.pdf
+  Estermann bound as quoted in Tao-Teravainen, Section 3.5
+  https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/jlms.12663
+  Published replay python3 -I -B replay.py | cmp - ROOT_REPLAY.txt
+  Independent replay python3 -I -B independent.py
+    checker cb6831b711e83b89716d3ddfc22c46ce8a4fbe47ff4b7978752a613b47c9a435
+    log 35a20c7196a62ed20561efda7c7cb23181581dff736c803e653e61f79189460d
