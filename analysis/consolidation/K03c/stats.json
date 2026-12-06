@@ -1,0 +1,103 @@
+{
+ "by_route_status": {
+  "ALGEBRAIC": {
+   "SPINE_CANDIDATE": 1,
+   "SUPERSEDED": 2,
+   "SUPPORTING": 248
+  },
+  "BOOLEAN_SIEVE": {
+   "SPINE_CANDIDATE": 8,
+   "SUPPORTING": 287
+  },
+  "CLASS8_Q4": {
+   "SPINE_CANDIDATE": 2,
+   "SUPERSEDED": 1,
+   "SUPPORTING": 96
+  },
+  "D13": {
+   "SPINE_CANDIDATE": 5,
+   "SUPERSEDED": 6,
+   "SUPPORTING": 376
+  },
+  "EARLY_PHASES": {
+   "SUPPORTING": 46
+  },
+  "GAP24": {
+   "SPINE_CANDIDATE": 10,
+   "SUPPORTING": 164
+  },
+  "H91": {
+   "SPINE_CANDIDATE": 4,
+   "SUPERSEDED": 3,
+   "SUPPORTING": 554
+  },
+  "LEAN": {
+   "SPINE_CANDIDATE": 3,
+   "SUPPORTING": 191
+  },
+  "LOCAL_POSITIVITY": {
+   "SPINE_CANDIDATE": 4,
+   "SUPERSEDED": 1,
+   "SUPPORTING": 88
+  },
+  "META": {
+   "INFRA": 124
+  },
+  "NATIVE_MISC": {
+   "SUPPORTING": 294
+  },
+  "N_SERIES": {
+   "SUPERSEDED": 1,
+   "SUPPORTING": 39
+  },
+  "OTHER": {
+   "SUPPORTING": 18
+  },
+  "PADIC_LIFTS": {
+   "SUPERSEDED": 2,
+   "SUPPORTING": 238
+  },
+  "PELL_JR": {
+   "ABANDONED": 1,
+   "SPINE_CANDIDATE": 3,
+   "SUPPORTING": 174
+  },
+  "POINTWISE": {
+   "SPINE_CANDIDATE": 1,
+   "SUPPORTING": 66
+  },
+  "RANK7": {
+   "DUPLICATE": 1,
+   "SUPERSEDED": 3,
+   "SUPPORTING": 259
+  },
+  "TOOLING": {
+   "INFRA": 8
+  },
+  "TRANSFER_DENSITY": {
+   "SPINE_CANDIDATE": 36,
+   "SUPERSEDED": 8,
+   "SUPPORTING": 358
+  }
+ },
+ "claim_type": {
+  "CONDITIONAL": 152,
+  "FINITE": 856,
+  "NONE": 132,
+  "OBSERVATIONAL": 2,
+  "PROVED": 2591,
+  "UNKNOWN": 1
+ },
+ "conflicts": [],
+ "derived_inverse_links": 0,
+ "missing": [],
+ "n_missing": 0,
+ "overrides": 0,
+ "polarity": {
+  "NEGATIVE": 1241,
+  "NEUTRAL": 401,
+  "POSITIVE": 2092
+ },
+ "rows": 3734,
+ "seed": 3734
+}
