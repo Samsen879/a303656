@@ -1,0 +1,7 @@
+small exact cases 132 including prime powers, nonprimitive targets, nonprimitive origins, swapped parity
+actual primitive anchor: h=1, h_conjugate=C
+actual P7 controls: (mask,conjugate,h_bits,h_conjugate_bits,R7_in_h) [(22, True, 146381, 29, 'whole'), (42, True, 146376, 35, 'whole'), (81, False, 38, 146373, 'none'), (121, False, 66, 146345, 'none')]
+complete P7 support orbit: 512 points; exactly four physical; all original A and reverse S radicands fail
+proved dual denominator identity and original signed-angle constants; any full bridge axis splits R7 into r,s>1
+for trace depth >=3124, external factors have lower bounds of 9822 and 9815 bits
+single-divisor Gaussian-gcd inverse: complete on small prime-power norms; all four actual P7 points recovered exactly

@@ -1,0 +1,146 @@
+{
+  "AS_5501_orbit": {
+    "complete_native_filtered_integer_representatives": 32,
+    "full_original_axis": 0,
+    "in_physical_window": 1,
+    "obstruction": "M_A and V radicands both 6 mod 11"
+  },
+  "AS_orbit": {
+    "complete_native_filtered_integer_representatives": 16,
+    "in_physical_window": 0
+  },
+  "C_bits": 146410,
+  "C_hex_sha256": "9c4ee83730577fe394147a703fd18a7cace0bd4023ce1649a666b88fa8baedaa",
+  "V_endpoint_hex_sha256": [
+    "b969ebf398fc583de8f2ce58621507b2816a11f6ab3040013cfe709385deec08",
+    "54141feebf8355b4ef2ee223a9ac77be8f6ecab44294f32f6f1db77e03421717"
+  ],
+  "circle_control": {
+    "L_hex_sha256": "5662c69ab5ef87ef11d736068b69703c0373223c48f99f7a45cee036d4d514ea",
+    "T_hex_sha256": "c6ce60387fc2da478c78b665d2ee86dbca1857d6c7da88f0e0253f6b3b8adb04",
+    "h": 145818665165,
+    "p": -173798,
+    "q": 340019
+  },
+  "complementary_denominators": {
+    "deep_external_lower_bits": [
+      9822,
+      9815
+    ],
+    "deep_external_lower_hex_sha256": [
+      "d61732161ce128679b69c6e1e626711333f07c32138838103b79e634adbd168d",
+      "322c9aa0637886693c4ec097c50283e140501d21dedb7e6e5304439fb73ddb52"
+    ],
+    "product": "h*hbar=C",
+    "remaining_bits": 146328,
+    "remaining_hex_sha256": "a0f276f2c644f57abc3f4a4a918fc44c63fe7c159d55c666268e47ae9146b9e2"
+  },
+  "divisor_inverse": {
+    "all_divisors_enumerated": false,
+    "all_four_physical_circle_controls_rebuilt": true,
+    "factorization_required": false,
+    "parameter": "one exact positive divisor h of C"
+  },
+  "elapsed_seconds":  0,
+  "new_original_D13_witness": "NONE",
+  "original_controls": [
+    {
+      "J": 34,
+      "S_side": "PASS",
+      "V_sha256": "87339ebb0cf0002f6b03cc114632a6acafcaba3d1f63a39c0139e4f82b73a294",
+      "depth": 4717,
+      "modulus": 31,
+      "original_L_M_squares": "FAIL",
+      "residues": [
+        11,
+        29
+      ],
+      "tau": 4717
+    },
+    {
+      "J": 36,
+      "S_side": "PASS",
+      "V_sha256": "6cd3dc2bdbd26f8b09cb8762c179f3125f7718b293a1f463da1493ad8762b5d1",
+      "depth": 4701,
+      "modulus": 37,
+      "original_L_M_squares": "FAIL",
+      "residues": [
+        8,
+        8
+      ],
+      "tau": 17909
+    }
+  ],
+  "receiver_hex_sha256": "484b230801f38866727421baad031c45c6cd2df93d028325244f9c6b20de3adf",
+  "receiver_tag": 1694572635,
+  "seven_factor_orbit": {
+    "D7": 4928280609526098125606605,
+    "complete_native_filtered_integer_representatives": 512,
+    "controls": [
+      {
+        "L_hex_sha256": "5662c69ab5ef87ef11d736068b69703c0373223c48f99f7a45cee036d4d514ea",
+        "T_hex_sha256": "c6ce60387fc2da478c78b665d2ee86dbca1857d6c7da88f0e0253f6b3b8adb04",
+        "depth": 0,
+        "external_factor_one": "r",
+        "mask": 81,
+        "obstruction": [
+          11,
+          6,
+          6
+        ],
+        "reflection": false,
+        "sign": 1
+      },
+      {
+        "L_hex_sha256": "1f07f14398bb97615834e3be81ec87664cfc0a57889f5a4a4292e813eb0f0b4d",
+        "T_hex_sha256": "d1f9b591610cf164c5c44efcdca2954d2bf9e84d44b52e99284d1b846cda0290",
+        "depth": 1,
+        "external_factor_one": "r",
+        "mask": 121,
+        "obstruction": [
+          23,
+          11,
+          19
+        ],
+        "reflection": false,
+        "sign": 1
+      },
+      {
+        "L_hex_sha256": "89f9db1033a443e1f4657d39200300d122a618ee137e9e3f781f0c50bbd65377",
+        "T_hex_sha256": "4fb59a9ee0f8e3e2f33ee82e2392f7facfd11335c0182d62b54a259c2fc9cc93",
+        "depth": 0,
+        "external_factor_one": "s",
+        "mask": 22,
+        "obstruction": [
+          11,
+          10,
+          2
+        ],
+        "reflection": true,
+        "sign": 1
+      },
+      {
+        "L_hex_sha256": "0477ec5f2d5fb40e843154b6828d7e849992a1bd949d6ce4701c86acde20305a",
+        "T_hex_sha256": "35e1fe791c4868e9c774668fcc37bae1391e65cefa192dcc65a4ad1ab2612426",
+        "depth": 1,
+        "external_factor_one": "s",
+        "mask": 42,
+        "obstruction": [
+          11,
+          6,
+          6
+        ],
+        "reflection": true,
+        "sign": 1
+      }
+    ],
+    "full_original_axis": 0,
+    "in_physical_window": 4
+  },
+  "source_coverage": "OPEN",
+  "stock_crossing_width_exponent": 246,
+  "t_endpoint_hex_sha256": [
+    "5a21493be1eec9651aeba00aa72b5e931d6f92eb241d855eba391da88c9d2a69",
+    "182258dcf2cf08595543836c6755483a020558518c9a4b5753350d388b9b2bf9"
+  ]
+}
