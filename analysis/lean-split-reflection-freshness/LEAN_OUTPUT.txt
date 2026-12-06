@@ -1,0 +1,32 @@
+'SplitReflection3557.coprime_square_parts' depends on axioms: [propext, Quot.sound]
+'SplitReflection3557.split_of_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitReflection3557.factor_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitReflection3557.left_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitReflection3557.common_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitReflection3557.signed_reflection' depends on axioms: [propext, Quot.sound]
+'SplitReflection3557.reflected_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitReflection3557.native_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitReflection3557.reflected_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreshnessLock3557.depth_congr' depends on axioms: [propext, Quot.sound]
+'FreshnessLock3557.depth_unit_mul' depends on axioms: [propext, Quot.sound]
+'FreshnessLock3557.fresh_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreshnessLock3557.reflected_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreshnessLock3557.walk_red' depends on axioms: [propext]
+'FreshnessLock3557.lock_subprogression' depends on axioms: [propext, Quot.sound]
+'FreshnessLock3557.negative_address' depends on axioms: [propext, Quot.sound]
+'FreshnessLock3557.height_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreshnessLock3557.aligned_address' depends on axioms: [propext, Quot.sound]
+'FreshnessLock3557.copy_from_return' depends on axioms: [propext, Quot.sound]
+'FreshnessLock3557.reflected_congruence_from_return' depends on axioms: [propext, Quot.sound]
+'ReflectionControls3557.published_factors' does not depend on any axioms
+'ReflectionControls3557.basis121' does not depend on any axioms
+'ReflectionControls3557.published52_residue' depends on axioms: [propext]
+'ReflectionControls3557.published52_locked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectionControls3557.shallow_modulus_rejected' depends on axioms: [propext]
+'ReflectionControls3557.nonprimitive_rejected' depends on axioms: [propext]
+'ReflectionControls3557.reflected52_control' depends on axioms: [propext]
+'ReflectionControls3557.constructed_prime227' does not depend on any axioms
+'ReflectionControls3557.reflected52_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectionControls3557.reflected52_period' does not depend on any axioms
+'ReflectionControls3557.reflected52_copy_exists' depends on axioms: [propext, Quot.sound]
+'ReflectionControls3557.zero_factor_control' does not depend on any axioms
