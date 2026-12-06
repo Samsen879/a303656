@@ -1,0 +1,63 @@
+Block31Data.lean: OK
+Block31Proofs.lean: OK
+D13J9.lean: OK
+Fermat.lean: OK
+IntervalChain.lean: OK
+ModularFold.lean: OK
+OrderBridge.lean: OK
+PrimeSupport.lean: OK
+ProgressionExclusion.lean: OK
+Retiling.lean: OK
+README.md: OK
+lean-toolchain: OK
+replay.sh: OK
+export.py: OK
+inputs/block31.hex: OK
+inputs/close-0.json: OK
+inputs/close-1.json: OK
+inputs/close-2.json: OK
+inputs/close-3.json: OK
+inputs/close-4.json: OK
+inputs/close-5.json: OK
+inputs/far-end.json: OK
+inputs/first-0.json: OK
+inputs/first-1.json: OK
+inputs/fold.json: OK
+inputs/initial.json: OK
+inputs/omit-short.json: OK
+inputs/seed-exact.json: OK
+inputs/six-0.json: OK
+inputs/six-1.json: OK
+inputs/six-2.json: OK
+inputs/six-3.json: OK
+inputs/six-4.json: OK
+inputs/six-5.json: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'D13Block31Closure.stock_size' does not depend on any axioms
+'D13Block31Closure.full_chain' depends on axioms: [propext]
+'D13Block31Closure.full_manifest' does not depend on any axioms
+'D13Block31Closure.covers_exactly_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Block31Closure.known_units' does not depend on any axioms
+'D13Block31Closure.known_fold' does not depend on any axioms
+'D13Block31Closure.known_omitted_fold' does not depend on any axioms
+'D13Block31Closure.published_new_folds' does not depend on any axioms
+'D13Block31Closure.shortened_shape' does not depend on any axioms
+'D13Block31Closure.shortened_retile_fold' does not depend on any axioms
+'D13Block31Closure.exact_omission' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Block31Closure.omission_rejected' depends on axioms: [propext]
+'D13Block31Closure.exact_fold' depends on axioms: [propext, Quot.sound]
+'D13Block31Closure.exact_omitted_fold' depends on axioms: [propext, Quot.sound]
+'D13Block31Closure.full_gcd_iff_initial_gcd' depends on axioms: [propext, Quot.sound]
+'D13Block31Closure.full_gcd_of_initial_gcd' depends on axioms: [propext, Quot.sound]
+'D13Block31Closure.omitted_gcd_of_initial_gcd' depends on axioms: [propext, Quot.sound]
+'D13Block31Closure.report_of_initial_gcd' depends on axioms: [propext, Quot.sound]
+'D13Block31Closure.no_block31_factor_of_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Block31Closure.no_block31_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Block31Closure.no_native_pivot_smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13Block31Closure.seed_unit' does not depend on any axioms
+'D13Block31Closure.actual_full_fold' does not depend on any axioms
+'D13Block31Closure.actual_omitted_fold' does not depend on any axioms
+'D13Block31Closure.actual_full_report' depends on axioms: [propext, Quot.sound]
+'D13Block31Closure.actual_omission_rejected' depends on axioms: [propext]
+'D13Block31Closure.no_certified_block31_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cold replay passed. Audited 27 declarations.
