@@ -1,0 +1,40 @@
+{
+  "ancestry": {
+    "name": "D13_fixed_U_mixed_q_order_caps.zip",
+    "sha256": "0bee3ac31bb7f3f34269f966343ac4fc77e6232e593df69c0758ec9084ecc957",
+    "members": {
+      "compact_stock": {
+        "path": [
+          "D13_fixed_U_mixed_p2p3_low_complete.zip",
+          "D13_fixed_U_interpolated_phases.zip",
+          "D13_fixed_U_mixed_and_phase49.zip",
+          "D13_fixed_U_residual_classes.zip",
+          "D13_fixed_U_inverse_square_axis.zip",
+          "D13_fixed_U_signed_height_phase.zip",
+          "D13_fixed_U_weighted_complement.zip",
+          "D13_fixed_U_192bit_order_factors.zip",
+          "D13_fixed_U_primitive_divisor_gap.zip",
+          "D13_fixed_U_common_order_bridge.zip",
+          "D13_fixed_U_linked_slopes_13adic.zip",
+          "compact_stock.txt"
+        ],
+        "sha256": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6"
+      },
+      "prime_source": {
+        "path": [
+          "D13_fixed_U_mixed_p2p3_low_complete.zip",
+          "D13_fixed_U_interpolated_phases.zip",
+          "D13_fixed_U_mixed_and_phase49.zip",
+          "D13_fixed_U_residual_classes.zip",
+          "D13_fixed_U_inverse_square_axis.zip",
+          "D13_fixed_U_signed_height_phase.zip",
+          "D13_fixed_U_weighted_complement.zip",
+          "D13_fixed_U_192bit_order_factors.zip",
+          "verify_192bit_order_factors.py"
+        ],
+        "sha256": "f8d6964a8cf948890184ba6796534a14b300316816e443fdb3a65aba55b5ca50"
+      }
+    }
+  },
+  "previous_stock_bundle_sha256": "2a180a5d7f91c7adfda6e75a5f76c9b4f38aeaf386200cd9d1a7c58d2bc329d1"
+}
