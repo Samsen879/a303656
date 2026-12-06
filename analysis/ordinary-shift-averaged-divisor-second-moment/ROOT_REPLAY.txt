@@ -1,0 +1,10 @@
+PASS X=28: 9 labels, exact divisor expansion and axis bounds
+PASS X=29: 9 labels, exact divisor expansion and axis bounds
+PASS X=64: 12 labels, exact divisor expansion and axis bounds
+PASS X=256: 22 labels, exact divisor expansion and axis bounds
+PASS X=1024: 34 labels, exact divisor expansion and axis bounds
+PASS exact local cycles; kappa(21)=2/27 versus product 31/432
+PASS order grouping at four heights and effective bound arithmetic
+PASS X=28: 27 represented inputs and second moment 287
+PASS X=64: 63 represented inputs and second moment 1454
+PASS X=256: 255 represented inputs and second moment 14529
