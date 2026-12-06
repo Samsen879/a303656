@@ -1,0 +1,5 @@
+# Original mod-216 Q4: low-conductor payment and double-high signed obstruction
+
+The two actual Gaussian norm arguments have fixed gap 24; both real endpoints and all starts/each original phase retained. Web Q4 establishes complete shared-prime conductor and phase interface, low-conductor q-block l1 payment, and a true high-q/high-conductor negative variation residual. Scope is not the original Boolean lower bound or a proof of signed cross-q cancellation. An independent reconstruction sharpens the low-conductor bound from B(log X)^19 to B(log X)^18 by the exact divisor moment (ROOT_AUDIT.md); a separately specified smooth band is payable without resolving the remaining q-blocks.
+
+Source archive SHA-256 8d26b222c8dbb71b819bc421c452a718908eb9ea9e3d1951f0b280e7d3ed9fa9. Root native tests confirmed actual prime-power lifts, zero branches, exact half-endpoint corrections and finite controls. No replacement by R2, average starts or a weighted proxy is a Boolean certificate.

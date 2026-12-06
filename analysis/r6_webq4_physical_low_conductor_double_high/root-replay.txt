@@ -1,0 +1,8 @@
+PASS verify_all_conductors.py (0.14s)
+PASS verify_effective_conductor.py (0.79s)
+PASS conductor_sawtooth_check.py (2.37s)
+PASS verify_low_conductor_budget.py (0.06s)
+PASS brun_row_constants.py (0.02s)
+PASS verify_high_conductor_jump.py (0.03s)
+PASS sparse_rows_check.py (3.61s)
+All independent finite controls passed. SG and critical Boolean H/log X remain UNPROVED.
