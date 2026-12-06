@@ -1,0 +1,150 @@
+A303656 independent theorem index | Wave 439
+#3179 mixed and doubly neutral exact endpoint packets
+
+Disposition
+Verified the isolated mixed (both orders) and doubly neutral
+critical-band estimates O_epsilon(T X^(19/15+epsilon)/L^4) on
+the inherited pair domain and beta/2<b<beta<1/87. The proof
+works for true independently chosen real starts before centering.
+T<=X^(1/15-rho) gives a power saving. Larger offsets remain open
+in the aggregate. The farther-out adverse is a single endpoint
+pair, with no aggregate lower bound or Boolean consequence.
+
+Source pins
+#3179 593e5f6731a382f5ce84c3044e0112e625dfb93e
+  analysis/gap24-neutral-anchor-full-numerator-bands/PROOF.md
+  SHA256 a069cbc5a022c9de0dd47efad739553e415c48f926c36d12a837e7876402071d
+#3145 879ae7b229c4e38abbaaadb4b91383475042ea5d
+  SHA256 083712148c1d25c378e3f1a51af275ddfbf863131ea4f90a26cf0eb33f48f3cd
+#3150 55b1e9a1e56841a721e6e982fd326a1be29ae2c6
+  SHA256 2099df57f9ae0d28bfc7360f883b822f445df0b4f124d54baedf0b29d27c03f0
+#3162 e56875afd10256632917a6b94893004bc860b581
+  SHA256 07a0283dbf9fce6c11c0efd577401a4e12821f9c06acf7a406092e137b5461e1
+#3155 fd6392849e4a26083553d5c20b7aa9f998251345
+  SHA256 128aca6bad4b120ec9c5b0ce8bc6647e528014fdd44c8a7be15b2b091101a31a
+#3092 d7d3615b041e8bff950fdd47752bbbe0b0cf4fcd
+  The actual marked Brun weight and positive-hit bound.
+The proof uses the rectangular inverse mechanism checked independently
+in Wave 437. Optional far-pair replay uses the independent
+A303656_Wave437.py, checked at SHA256
+51c579ba05834fc27dc038974cacda56e34789a27ec4118c045abc35ee14f58a.
+
+Literal lift sum
+At an endpoint the bracket of the exact discrete prefix is
+e(h*(zeta_q-M)/(qQ))/(qQ*(e(h/(qQ))-1)), up to the fixed disk
+sign. Here M is the floor for an included integer and ceil-1
+for an excluded one. Taking h=q*k gives (1/q) times the
+corresponding pivot-only bracket. Any two true lifts of the
+same base mark differ by a multiple of Q. Thus the neutral
+factor is the actual R_q(A)*w_q(A)/q, multiplying that bracket.
+It is not justified to replace the lifts by independent phases
+or by a fixed count of four. The nonneutral phases retain the
+private digits. Across labels the same reduced frequency k is
+repeated and carries its actual weight and count.
+
+For all critical indices the geometric coefficient has
+supremum and variation O(W_*/(qK)). For full interval sums
+its envelope is W_* min(1,Q/(K*|t_q-M|)) with t_q the nearest
+actual lift. For neutrals it is W_*B/q with B measured at the
+nearest base address t0 modulo Q. Write t_q=t0+jQ. Then |j|=O(X^b).
+Every fixed j represents one actual determinant bottom and one
+integer norm between cX and O(X^(1+2b)). Only O_b(1) anchor
+labels can divide that norm product, and each label contributes
+at most one lift for that j. This is a bounded multiplicity
+argument, not an independence argument. Sum over j: the j=0
+envelope costs B, the nonzero j sum costs log(2X)/K. Hence the
+nonneutral full-minus-neutral absolute interval sums cost
+O_b(W_*B_*) over labels, while neutrals cost O(W_*B/L),
+where B_*=B+log(2X)/K.
+
+Row and independent-start bounds
+For each fixed start, the dyadic base distance RQ/K gives
+|m-Y|=O(RH) through the true determinant line and the exact
+endpoint floor error of at most one. The map to the two
+signed Gaussian representations is injective on the selected
+base addresses. Their divisor bound and a dyadic sum give
+sum B_* <= O_epsilon(H X^epsilon). On the partner side, fixing
+its pivot and phase digit leaves O(T) A' cells. At angle
+u'>=X^(1/2-1/15) the u' width is O(X^(7/30)), and the inverse
+width is O(X^(1/6)) in each of O(R) short boxes. Use the
+translated unit congruence modulo the entire pivot; the
+rectangular estimate contributes X^(1/10+epsilon) per box.
+The exact prefix changes the inverse-location center by
+O(1/Q'), within O(1/K), and remains exact in each phase.
+The weight 1/R cancels the number of boxes. With the pivots
+this yields TX^(3/5+epsilon). Both small angles also give
+TX^(3/5) partners, by fixing u' then bounding the Q' interval.
+Each side can use its own Z. Thus 2/3+3/5=19/15 applies
+uniformly to the two-real-start product kernel. For a mixed
+product there is one harmonic-anchor factor 1/L and both
+W_* weights; any extra logarithm versus L^-4 is absorbed
+by choosing a smaller epsilon in the divisor/box bounds.
+
+Exact projection and label diagonal
+Let n=Q/d. For a contiguous integer band, N_j is its count of
+multiples of j. The neutral count after projection is
+N_q-N_(qn), and the nonneutral count is N_1-N_q-N_n+N_(qn),
+using (q,n)=1. The deletion on the neutral reduced k is n|k
+at every anchor. Per lift the type-t correction costs
+W_* q^(t-1)*eta_d, where eta_d=K^-1+d/sqrt(X)+X^-1/4 includes
+the optional narrow holes. The same bound uses literal
+coefficients, not smooth rounding of the deleted indices.
+
+For fixed pair of rows, mutual coprimality is a separate label
+filter on each side. Distinct-anchor summation is the product
+of the two label sums minus the same-label products; it may also
+be done directly on the allowed labels. The unmasked envelopes
+are positive majorants after the interval sums, so they bound
+the diagonal as well, without claiming it cancels. For one
+correction, retain (5)/(6) on its partner and sum the correction
+labels. This gives TX^(7/6+b+o(1))/L^4 using eta_d<=O(X^-1/6).
+For two corrections, the eta_d^2 term X^-1/2 gives TX^(7/6)
+before label costs, using O(XHT) raw pairs. The d^2/X term
+uses O(X^(3/2)/d+XHT/d^2) pairs and sums to
+O(X^(1/2)*D0^2+HT*D0)=O(TX^(7/6)).
+At least one neutral correction leaves a harmonic 1/q factor,
+so distinct-label mixed products pay at most X^b (plus inverse
+logs). If one explicitly subtracts same labels, mixed corrections
+have sum 1/q and doubly-neutral ones sum 1/q^2; the same positive
+majorant already covers these terms. No extra X^b cost is
+required for the same-label subtraction. The small losses fit
+7/6+b<19/15.
+
+Centering uses the exact same masks for (Z,Z) and for every
+(Z,Z') in J x J. Finite frequency sums allow the product of
+means to be represented as the independent-start double
+average. The kernel estimate above bounds both averages with
+the same constants, so centering costs at most twice that
+bound. This is an integration identity, not an assertion that
+the residue phases or lifts themselves are independent.
+
+Independent native adverse and test scope
+At X=7^288 the new fixtures are on the original high-top
+geometry, with real half-open atoms and pivot gcd of 135 bits.
+For each of phases 73 and 181 a single literal endpoint norm
+hits both anchors 61 and 53. Their true lift counts are two
+and four respectively. Every lift has the same neutral phase
+at either integer prefix; the nonneutral 61 phases are
+distinct. The two anchors delete the same k when n|k. The
+fixture also has genuine active deleted and retained indices
+in critical intervals on both pivots. A same-atom two-real-
+start control has same-start average 1/2 and independent-start
+average 1/4, yielding covariance 1/4 for that atom indicator.
+The atom is an arithmetic demonstration of the centering
+identity, not a lower bound for the masked distinct-pivot sum.
+Likewise the positive same-label coefficient in a merged
+neutral product is explicitly removed in the replay.
+
+The optional farther-out check places genuine mixed and
+double-neutral pairs at |s| of order H X^(1/8), with both
+projection deletions and explicit prior-budget narrow holes
+around the matched indices. The exact opposite-sign derivative
+ratio bounds phase variation on J of length X^(7/8). This only
+confirms termwise coherence. It does not locate a positive
+aggregate after summing labels, edges or pairs.
+
+Reproduction
+  python3 -I -B A303656_Wave439.py gap24-neutral-anchor-pub/PROOF.md A303656_Wave437.py
+The last argument is optional and enables the farther-out controls.
+The local proof and exact GitHub proof have the same pinned bytes.
+No GitHub writes.
