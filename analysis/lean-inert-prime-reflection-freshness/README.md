@@ -1,0 +1,17 @@
+# Odd inert prime and reflection freshness
+
+Lean 4.28.0 Std only. The three proof modules and the new controls build from source. The three files from the preceding reflection/freshness bundle are included byte-for-byte under `prior/`.
+
+`InertPrime3557.odd_inert_prime` proves that for every natural number N with N ≡ 3 mod 4 there are an ordinary prime p ≡ 3 mod 4 and an odd natural number e with p^e dividing N and p^(e+1) failing to divide N. The signed interface `positive_integer` takes a positive integer and returns integer divisibility. The proof finds a prime by descending through a proper factor that is 3 mod 4, strips the entire power, and descends into the remaining cofactor whenever the exponent is even. Coprimality preserves the exact exponent found in the cofactor. The only enumerated residue table in the universal proof is 4 × 4.
+
+`FreshWitness3557.fresh_at_reflected` takes the original split, a height strictly above the shift, the reflected divisibility, and explicit coverage by F of prime divisors of 2abcd and the forbidden list. From the positive exact quotient q and 4F dividing q+1 it derives p coprime to 2abcd and excluded from the forbidden list. The coordinate gcd 1 comes from the native orbit theorem. It then transfers the odd exact depth to the residual. `fresh_on_progression` and `fresh_subprogression` expose the signed phase congruence and positive full-state returns as separate premises.
+
+`FullStateReturn3557.full_state_return` supplies a positive return h at every positive modulus m with h ≤ m². It encodes the two reduced coordinates into the m² addresses, uses an elementary finite collision proof, and cancels the common prefix with the inverse step. It establishes existence and an upper bound. It does not compute a minimal period. `fresh_from_original_square` composes this theorem with the original split reduction and explicit positive stride k. For any integer R with R² = 15(s−4)(s−32), s > 32, and s < height(orbit e), it yields i, prime p ≡ 3 mod 4 outside the supplied finite list, odd n and h > 0 such that the residual is positive and has exact depth n at every original address e + k(i + h r), r ∈ ℕ. The protection product in the wrapper is the positive common-factor bound times the forbidden product. It can contain repeated factors. The direct native control separately uses the original F = 330.
+
+Controls cover N = 63, where the prime 3 has exact depth two and 7 has depth one, and N = 27, where the depth at 3 is three. With q = 3 and F = 1, the congruence alone cannot supply a prime coprime to the common-factor bound 3. Modulo 3, the first state coordinate returns at one step but the second does not. The archived shift-52 reflection at index 659 retains the named prime 227 and depth one. The source-to-progression theorem is also invoked from s = 52 and R = 120.
+
+The arithmetic statements leave the square relation and starting height as explicit hypotheses. No enumeration of all admissible shifts or original Pell research claim is included.
+
+## Cold replay
+
+From the extracted directory, run `bash replay.sh` with Lean on PATH or set `LEAN_BIN` to the Lean 4.28.0 binary. The script checks all source hashes, builds from scratch in a temporary directory, and compares declaration-level outputs with `LEAN_OUTPUT.txt`. The audited declarations use at most `propext`, `Classical.choice`, and `Quot.sound`. The sources use no `sorry` or `native_decide`.
