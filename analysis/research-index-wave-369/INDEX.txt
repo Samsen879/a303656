@@ -1,0 +1,86 @@
+A303656 independent theorem index | Wave 369
+
+#2896 verified at e5f5ee9c89a80cbbc119f7afe74525af57583a0d.
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Published #787 92cbc829fb5eb88adaf74e267c6c582bba410749.
+The priority chains #367, #356, #693 and #765-774 retain attribution
+and scope. Wave 363 remains independently replayed locally and held.
+
+Projected-cycle lemma and independent prefix calculation
+The raw product expansion has four axes with bases 3,5,3,5, a joint
+clock modulo M=lcm(120,r), and collision congruence modulo r. Fix all
+other variables and integrate any remaining complete-cycle axis. Its
+projection to r is uniform on the actual local order e_r of the base
+modulo r with that base's powers stripped. A specified collision target
+then costs at most 1/e_r. Selecting the largest surviving e_r gives
+the stated bound. The same argument allows signed measures on the
+other axes by taking their absolute masses. Complete cycles retain
+the original phase tags, and the preperiod stays in the signed
+remainder. The condition gives one projection factor for a term.
+
+I derived the per-divisor coefficients directly. With the 3 and 5
+axis constants x,y and respective projected orders a,b, they are
+x^2/b+y^2/a+4*x*y/max(a,b), 2*x*y^2/a+2*x^2*y/b, and x^2*y^2.
+The last has no surviving cycle, so it is unchanged. Independent
+totient reduction recomputed all 1506 admitted divisor contributions
+through 4096. Direct orbit iteration checked both joint periods for
+147 of those divisors. REPLAY.txt records partial sums through 256
+and 1024 and the full sums through 4096. The latter have
+C2=1001.687570874472272716... and C3=709359.058878295076004839...
+in place of the old values near 492149.9237 and 997467754.9748.
+C4 agrees exactly. The independent local kernel bound also passed.
+
+Ambient-period negative control
+At r=7, M=840, the base-3 complete cycle has length 12, with
+projection length 6. Holding d=2 and the opposing shift at 28,
+the collision occurs at c=1 and c=7. Their genuine tags are
+28 and 52, with positive class-8 kernel numerators 80 and 36.
+The exact collision probability is 2/12=1/6, which refutes the
+substitute bound 1/12. For r=9, I checked that the complete
+3-cycle projects to a singleton and the actual head residues
+1 and 3 remain distinct.
+
+Two independent testers
+All enclosures in this table are multiplied by 10^-18.
+
+ B      room versus 86.8%              finite quotient margin
+404539  [-4747649,-4747648]            [-24440124181668,-24440124181667]
+404540  [1631716,1631717]              [-24439986471667,-24439986471666]
+720821  [1126683176442,1126683176443]  [-41161802,-41161801]
+720822  [1126685165681,1126685165682]  [2198242,2198243]
+
+Independent exact-rational bisection in blocks 18, 19 and 20 recovers
+404540 for the support-only tester and 720822 for the joint tester.
+All twelve adjacent ticks for room, comparison and support agree
+with the pinned receipts. The projected coefficients are nonnegative
+and enter positive inverse-B error terms. The first-moment lower
+bound is positive and increases within each block. Both errors and
+the unweighted first upper bound decrease. Directly checking each
+later block start accommodates the change in repeat multiplicity
+at q=20. The q=21 carried certificate passes both tests and joins
+the q=22 and q>=23 ranges already in the index.
+
+For every real X>=2^404540 this gives strictly over 86.8% within
+class 8 mod 60, on each of (0,floor X] and (floor X,floor 2X].
+For every real X>=2^720822 it additionally certifies strict
+improvement over the actual finite unweighted quotient on each cut.
+Each cut uses its own B=floor(log2 U), W=U-L, and class count
+floor((U-8)/60)-floor((L-8)/60). Literal quarter-offset floor checks
+passed at both thresholds. Adjacent failures are failures of these
+sufficient tests. The global s=65 exception-density result and
+the pointwise A303656 question retain their separate scopes.
+
+Provenance and bounded replay
+The #2896 source manifest SHA-256 is
+316f6a9b0de8e25f93884d01bd0f6ea5458d62d8fd29afbb9590367500b4223e.
+The projected_prefix.py Git blob is d1e2d998675cf2dcdf1ed6eba53b6ca4227591a2.
+The dyadic-support input manifest SHA-256 is
+8459b9963063eb8b81b6368e85272a1cad979a7c47f20decd35788e0420de56c.
+Its fixed cutoff 2^255 and strict reciprocal cap 2^-27 were checked
+by independent exact prime-bin arithmetic. The higher bridge includes
+#2885 d6e3bd2c6de7cfe1dd281085f32576d045dcea3d (Wave 366).
+The bounded producer verifier matched its stored receipt byte for byte.
+The independent calculation uses earlier audited primitive kernels,
+frozen weights and analytic allowances. It imports no producer
+projection or endpoint tester. No native scan, archive publication,
+CI change or repository write was performed.
