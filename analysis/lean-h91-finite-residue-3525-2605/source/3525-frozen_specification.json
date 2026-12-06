@@ -1,0 +1,520 @@
+{
+  "baseline": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "input_pr": 3208,
+  "input_head": "4cc514239eb6b380e43dfa6002b7a944dd4e380d",
+  "E": "41727590255994152395974896627574877627334902128267611928100312006972419171644145624342111054124697470840560847081467102869533985119617563953294681093048555220373247636426289208091293312252469726466717984530135124420184919406786112",
+  "S": "13557249243835102654962881365632741397328975010041762070714200611984906169383349094956902657776044416463154170255389980017340162916018631246658692694005310771719697159385652706447427305437608487430478111241299753405663208700172108483460174400",
+  "gamma_Qsqrt250": [
+    39480499,
+    2496966
+  ],
+  "positive_offsets": [
+    0,
+    1,
+    5,
+    13,
+    16,
+    17,
+    18,
+    26,
+    29
+  ],
+  "negative_certificates": [
+    {
+      "c": 1,
+      "j": 24,
+      "kind": "odd_inert_valuation",
+      "p": 3,
+      "valuation": 1,
+      "residue": 6,
+      "modulus": 9
+    },
+    {
+      "c": 1,
+      "j": 27,
+      "kind": "odd_inert_valuation",
+      "p": 3,
+      "valuation": 3,
+      "residue": 27,
+      "modulus": 81
+    },
+    {
+      "c": 1,
+      "j": 28,
+      "kind": "odd_inert_valuation",
+      "p": 7,
+      "valuation": 1,
+      "residue": 28,
+      "modulus": 49
+    },
+    {
+      "c": 1,
+      "j": 30,
+      "kind": "odd_inert_valuation",
+      "p": 3,
+      "valuation": 1,
+      "residue": 3,
+      "modulus": 9
+    },
+    {
+      "c": 1,
+      "j": 31,
+      "kind": "odd_inert_valuation",
+      "p": 31,
+      "valuation": 1,
+      "residue": 31,
+      "modulus": 961
+    },
+    {
+      "c": 1,
+      "j": 32,
+      "kind": "odd_inert_valuation",
+      "p": 2467,
+      "valuation": 1,
+      "residue": 2412726,
+      "modulus": 6086089
+    },
+    {
+      "c": 1,
+      "j": 34,
+      "kind": "odd_inert_valuation",
+      "p": 563,
+      "valuation": 1,
+      "residue": 56863,
+      "modulus": 316969
+    },
+    {
+      "c": 1,
+      "j": 36,
+      "kind": "odd_inert_valuation",
+      "p": 443,
+      "valuation": 1,
+      "residue": 112522,
+      "modulus": 196249
+    },
+    {
+      "c": 1,
+      "j": 37,
+      "kind": "odd_inert_valuation",
+      "p": 2143,
+      "valuation": 1,
+      "residue": 814340,
+      "modulus": 4592449
+    },
+    {
+      "c": 1,
+      "j": 38,
+      "kind": "odd_inert_valuation",
+      "p": 19,
+      "valuation": 1,
+      "residue": 38,
+      "modulus": 361
+    },
+    {
+      "c": 1,
+      "j": 39,
+      "kind": "odd_inert_valuation",
+      "p": 3,
+      "valuation": 1,
+      "residue": 3,
+      "modulus": 9
+    },
+    {
+      "c": 1,
+      "j": 40,
+      "kind": "odd_inert_valuation",
+      "p": 463,
+      "valuation": 1,
+      "residue": 147697,
+      "modulus": 214369
+    },
+    {
+      "c": 1,
+      "j": 41,
+      "kind": "odd_inert_valuation",
+      "p": 283,
+      "valuation": 1,
+      "residue": 48676,
+      "modulus": 80089
+    },
+    {
+      "c": 1,
+      "j": 42,
+      "kind": "odd_inert_valuation",
+      "p": 3,
+      "valuation": 1,
+      "residue": 6,
+      "modulus": 9
+    },
+    {
+      "c": 1,
+      "j": 43,
+      "kind": "two_adic_3mod4",
+      "v2": 0,
+      "residue": 3,
+      "modulus": 4
+    },
+    {
+      "c": 1,
+      "j": 44,
+      "kind": "odd_inert_valuation",
+      "p": 11,
+      "valuation": 1,
+      "residue": 44,
+      "modulus": 121
+    },
+    {
+      "c": 2,
+      "j": -31,
+      "kind": "odd_inert_valuation",
+      "p": 31,
+      "valuation": 1,
+      "residue": 930,
+      "modulus": 961
+    },
+    {
+      "c": 2,
+      "j": -27,
+      "kind": "odd_inert_valuation",
+      "p": 3,
+      "valuation": 3,
+      "residue": 54,
+      "modulus": 81
+    },
+    {
+      "c": 2,
+      "j": -23,
+      "kind": "odd_inert_valuation",
+      "p": 23,
+      "valuation": 1,
+      "residue": 506,
+      "modulus": 529
+    },
+    {
+      "c": 2,
+      "j": -19,
+      "kind": "odd_inert_valuation",
+      "p": 19,
+      "valuation": 1,
+      "residue": 342,
+      "modulus": 361
+    },
+    {
+      "c": 2,
+      "j": -15,
+      "kind": "odd_inert_valuation",
+      "p": 3,
+      "valuation": 1,
+      "residue": 3,
+      "modulus": 9
+    },
+    {
+      "c": 2,
+      "j": -11,
+      "kind": "odd_inert_valuation",
+      "p": 11,
+      "valuation": 1,
+      "residue": 110,
+      "modulus": 121
+    },
+    {
+      "c": 2,
+      "j": -7,
+      "kind": "odd_inert_valuation",
+      "p": 7,
+      "valuation": 1,
+      "residue": 42,
+      "modulus": 49
+    },
+    {
+      "c": 2,
+      "j": -3,
+      "kind": "odd_inert_valuation",
+      "p": 3,
+      "valuation": 1,
+      "residue": 6,
+      "modulus": 9
+    },
+    {
+      "c": 2,
+      "j": 1,
+      "kind": "odd_inert_valuation",
+      "p": 487,
+      "valuation": 1,
+      "residue": 200644,
+      "modulus": 237169
+    },
+    {
+      "c": 2,
+      "j": 5,
+      "kind": "odd_inert_valuation",
+      "p": 307,
+      "valuation": 1,
+      "residue": 27016,
+      "modulus": 94249
+    },
+    {
+      "c": 2,
+      "j": 9,
+      "kind": "odd_inert_valuation",
+      "p": 163,
+      "valuation": 1,
+      "residue": 21679,
+      "modulus": 26569
+    },
+    {
+      "c": 2,
+      "j": 13,
+      "kind": "odd_inert_valuation",
+      "p": 331,
+      "valuation": 1,
+      "residue": 78778,
+      "modulus": 109561
+    },
+    {
+      "c": 2,
+      "j": 17,
+      "kind": "odd_inert_valuation",
+      "p": 479,
+      "valuation": 1,
+      "residue": 159028,
+      "modulus": 229441
+    },
+    {
+      "c": 2,
+      "j": 21,
+      "kind": "odd_inert_valuation",
+      "p": 3,
+      "valuation": 1,
+      "residue": 3,
+      "modulus": 9
+    },
+    {
+      "c": 2,
+      "j": 25,
+      "kind": "odd_inert_valuation",
+      "p": 151,
+      "valuation": 1,
+      "residue": 15251,
+      "modulus": 22801
+    },
+    {
+      "c": 2,
+      "j": 29,
+      "kind": "odd_inert_valuation",
+      "p": 643,
+      "valuation": 1,
+      "residue": 345934,
+      "modulus": 413449
+    },
+    {
+      "c": 2,
+      "j": 33,
+      "kind": "odd_inert_valuation",
+      "p": 3,
+      "valuation": 1,
+      "residue": 6,
+      "modulus": 9
+    },
+    {
+      "c": 2,
+      "j": 37,
+      "kind": "odd_inert_valuation",
+      "p": 227,
+      "valuation": 1,
+      "residue": 23381,
+      "modulus": 51529
+    },
+    {
+      "c": 2,
+      "j": 41,
+      "kind": "odd_inert_valuation",
+      "p": 467,
+      "valuation": 1,
+      "residue": 49502,
+      "modulus": 218089
+    },
+    {
+      "c": 2,
+      "j": 45,
+      "kind": "odd_inert_valuation",
+      "p": 787,
+      "valuation": 1,
+      "residue": 487940,
+      "modulus": 619369
+    },
+    {
+      "c": 2,
+      "j": 49,
+      "kind": "odd_inert_valuation",
+      "p": 1051,
+      "valuation": 1,
+      "residue": 868126,
+      "modulus": 1104601
+    },
+    {
+      "c": 2,
+      "j": 53,
+      "kind": "odd_inert_valuation",
+      "p": 751,
+      "valuation": 1,
+      "residue": 188501,
+      "modulus": 564001
+    },
+    {
+      "c": 2,
+      "j": 57,
+      "kind": "odd_inert_valuation",
+      "p": 3,
+      "valuation": 1,
+      "residue": 3,
+      "modulus": 9
+    },
+    {
+      "c": 2,
+      "j": 61,
+      "kind": "odd_inert_valuation",
+      "p": 431,
+      "valuation": 1,
+      "residue": 140506,
+      "modulus": 185761
+    },
+    {
+      "c": 2,
+      "j": 65,
+      "kind": "odd_inert_valuation",
+      "p": 359,
+      "valuation": 1,
+      "residue": 84365,
+      "modulus": 128881
+    },
+    {
+      "c": 2,
+      "j": 69,
+      "kind": "odd_inert_valuation",
+      "p": 3,
+      "valuation": 1,
+      "residue": 6,
+      "modulus": 9
+    },
+    {
+      "c": 2,
+      "j": 73,
+      "kind": "odd_inert_valuation",
+      "p": 4259,
+      "valuation": 1,
+      "residue": 17108403,
+      "modulus": 18139081
+    },
+    {
+      "c": 2,
+      "j": 77,
+      "kind": "odd_inert_valuation",
+      "p": 7,
+      "valuation": 1,
+      "residue": 28,
+      "modulus": 49
+    },
+    {
+      "c": 2,
+      "j": 81,
+      "kind": "odd_inert_valuation",
+      "p": 347,
+      "valuation": 1,
+      "residue": 90220,
+      "modulus": 120409
+    },
+    {
+      "c": 2,
+      "j": 85,
+      "kind": "odd_inert_valuation",
+      "p": 211,
+      "valuation": 1,
+      "residue": 38824,
+      "modulus": 44521
+    },
+    {
+      "c": 2,
+      "j": 89,
+      "kind": "odd_inert_valuation",
+      "p": 587,
+      "valuation": 1,
+      "residue": 244779,
+      "modulus": 344569
+    }
+  ],
+  "native_cells": [
+    {
+      "label": "odd",
+      "t0": "767614310432095860928562190232390994260",
+      "period": "3103533795195778929287928163878875899541",
+      "reads": {
+        "10079": {
+          "depth": 2,
+          "leading_unit": 6247,
+          "modulus": 1023887723039
+        },
+        "1439": {
+          "depth": 2,
+          "leading_unit": 1006,
+          "modulus": 2979767519
+        },
+        "1621": {
+          "depth": 1,
+          "leading_unit": 1224,
+          "modulus": 2627641
+        },
+        "90227": {
+          "depth": 1,
+          "leading_unit": 80476,
+          "modulus": 8140911529
+        }
+      }
+    },
+    {
+      "label": "even",
+      "t0": "64631324164245514393583497656027420890866667",
+      "period": "280022543739129545452861894442299335787885807",
+      "reads": {
+        "10079": {
+          "depth": 2,
+          "leading_unit": 6247,
+          "modulus": 1023887723039
+        },
+        "1439": {
+          "depth": 2,
+          "leading_unit": 1006,
+          "modulus": 2979767519
+        },
+        "1621": {
+          "depth": 1,
+          "leading_unit": 1224,
+          "modulus": 2627641
+        },
+        "90227": {
+          "depth": 2,
+          "leading_unit": 79139,
+          "modulus": 734530024527083
+        }
+      }
+    }
+  ],
+  "blind_prime_controls": [
+    {
+      "p": 10531,
+      "u0": 1191,
+      "u_period": 27728123,
+      "depth": 1,
+      "normalized_unit": 2608
+    },
+    {
+      "p": 10531,
+      "u0": 16831327,
+      "u_period": 292004863313,
+      "depth": 2,
+      "normalized_unit": 8654
+    }
+  ],
+  "target_tenth_offset": 25,
+  "e": 73
+}
