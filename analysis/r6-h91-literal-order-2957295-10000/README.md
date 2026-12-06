@@ -1,0 +1,7 @@
+# Exact scalar closes H91 mixed order 2,957,295
+
+At the literal frozen m=3·5·11·17923 = 2,957,295, prove 10000∈J_m, hence H_m=1 by #2349. The canonical inversion uses g=600836544, c_m=800287. This is one of the four remaining orders in the 44,359,425 sublattice from #2361. The three still open there are 8,871,885, 14,786,475 and 44,359,425. The full B and the tenth witness are not settled.
+
+For each primitive real cyclotomic trace factor a_d=Ψ_d(T), use the actual reciprocal Dickson index r≡±c_m (mod d) in f2=D_c−T_g. The two norms and coefficient determinant in (a_d,f2) give an exact scalar of 5 at d=5 and 1 everywhere else. The original primitive sector m gives norm gcd 1. At d=11 the determinant removes the norm-only common factor 23. Integer extended gcd and exact coordinate division supply the sector ideal identities; multiplying gives 5∈(L_m,f2). Squaring and multiplying by N(T−2)=50000 gives M=1,250,000∈(f1,f2). With N_R(f2)=390000+QM, the exact scalar relation is 10000=(5+16Q)M−16N_R(f2).
+
+Run `g++ -std=c++17 -O2 verify.cpp -lgmpxx -lgmp -o replay && ./replay`. A separately written GMP replay constructed all primitive factors via smaller half identities and checked large residues using up to 11,175,310-bit moduli; it ran in about 28 seconds. It keeps the literal E,S with no cutoff on the physical primes. The old 9/47/e=73 gates remain unchanged. Frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`.
