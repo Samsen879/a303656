@@ -1,0 +1,136 @@
+A303656 Wave 451 — literal D13 chart-entry audit, read only
+
+The fixed-U mixed qp3 phase-9 composition is retained at #3230.
+This audit does not rerun its pure-stock joins, low-s filter, or high-s
+stock folds. It verifies arithmetic for the distinct p3-only triple
+row (29,30,35), s=1886881, tag 1 in #3229, and separate native controls.
+
+Entry versus exhaustion
+The source needs a genuine witness-to-axis implication, with both
+original integer squares, for the specific receiver. On the chosen
+positive-axis chart let B0=3^92378, g=3^22610, A=(B0-g)/2,
+S=(B0+g)/2, and let the exact axes satisfy ab=A and dt=S. Put
+L=b-13a, M=b+13a, T=t-13d, sigma=26(U-B0).
+The original equations are L^2+T^2=sigma and M^2-L^2=52A.
+The audited receiver, its original signed L interval with L<0,
+T>0, high-t gate g|t, and complement gate H|d are still
+actual chart-entry conditions. The composition does not force an
+arbitrary witness to satisfy these guards or choose that receiver.
+Here H=f[34]f[36], N0=S/g, N=N0/H, and gcd(N,H)=1.
+For an actual high-t quotient k=t/g with k*d=N0, H|d is equivalent
+to gcd(k,H)=1. Saying only that neither composite block fully divides
+k would be weaker. For a row with both high-t and complement gates,
+e=d/H and k=t/g are integers with e*k=N. Conversely these two
+identities reconstruct the original d,t in that same chart.
+
+On the signed L interval, T=sqrt(sigma-L^2)>0 and
+T(k)=g*k-13*N0/k is strictly increasing for k>0. The endpoint
+conditions give the exact inclusive cuts K_L<=k<=K_U.
+Original e cuts are exactly E_L=ceil(N/K_U), E_U=floor(N/K_L).
+For a literal divisor e the two intervals are equivalent. For a
+projection they are checked via cross multiplication rather than
+inventing k=N//e when the quotient is nonintegral.
+
+Two facts need not remain extra source assumptions after this entry.
+First, every prime p|N0=(3^69768+1)/2 is odd, p!=3, and has
+v2(ord_p(3))=4. Since p=1 mod 4, quadratic reciprocity gives
+(3/p)=(p/3). If p=1 mod 3 then 3 is a square and 32|p-1; if
+p=2 mod 3 then the exact 2-part of the order forces p=17 mod 32.
+Thus all literal e,k divisors have tags 1 or 17 mod 96. Here
+N=17 mod 96, so the complementary tags are opposite, not identical.
+Second, an independently evaluated 11-row elliptic certificate
+proves f[28] prime and f[28]>E_U; hence f[28] divides k, not e.
+At each elliptic row the unit denominator tests make reduction
+valid at every prime factor. The reduced point is nonzero and has
+certified prime order exceeding the Hasse bound at a putative
+least prime divisor <=sqrt(n). The chain ends at trial-certified
+201233. These facts do not select one marker branch.
+
+Exact marker and owner selector
+The original coprime stock identity is
+N=f[28]*P*Q0*product(R_i), Q0=q*p2*p3 with literal multiplicity one.
+For an exact e*k=N in the chart the complementary selectors are
+F=Q0/gcd(k,Q0), s=P/gcd(k,P), u_i=R_i/gcd(k,R_i).
+They equal gcd(e,Q0), gcd(e,P), gcd(e,R_i), respectively.
+Prime-by-prime, each modulus here occupies its full valuation in N.
+This gives the actual F and owner factors, including multiplicities,
+from the physical quotient. In particular F=p3 is precisely
+gcd(k,Q0)=q*p2. The mixed qp3 closure does not apply to it.
+This arithmetic selection still does not force the factor counts
+or j=9 for a new candidate. Those are the branch and phase guards.
+The inherited residual floor, exact stock orders, and pinned owner
+floor certificates are used only where stated. No global
+SourceCoverage implication, witness classification, or row-existence
+claim follows. Other receivers, signs, physical bridges, marker
+supports and square phases remain separate.
+
+Narrow next lemma: unique remaining factor from two genuine prefixes
+Take a literal surviving p3-only j=9 candidate with s=1886881, tag 1,
+and one prime a,b,c in owners 29,30,35, respectively. These are three
+named owner roles; no order a<=b<=c is imposed. Set E=p3*s.
+Then e=Eabc, k=f[28]*q*p2*(P/s)*(R29/a)*(R30/b)*(R35/c) times
+the other three R_i. Distinct owners and exact divisions make this
+the same k as in both original height cuts.
+
+The exact tag-1 e residue is 17824043425 mod 37192366944, since
+g*k and 52A vanish mod 3^19 and the lower square has depth 18.
+The complementary k residue is 7826478065 mod the same modulus.
+The u=abc residue is 29275938433, and simultaneous inclusive
+height cuts yield
+[57864530102867335684575745881425272,
+ 59108985375589096913509804196007684].
+The owner floors are 389539201969, 296728551649, 389539209313.
+The exact owner product CRT matches the surviving row in #3229.
+
+For each candidate prefix a,b in their real stocks, c must be in
+[max(L35,ceil(U_lo/(ab))),floor(U_hi/(ab))] and satisfy
+c=29275938433/(ab) mod 37192366944, c=1 mod 46512.
+A unit inverse exists because every factor is prime to 2 and 3.
+Incompatibility leaves no c. A compatible CRT lane has period
+12013134522912, whereas the interval has at most 10766357217
+integers by the two genuine prefix floors. Thus for any prefix
+there is at most one c to test for actual R35 divisibility.
+Both original exact squares and signs remain terminal requirements.
+This is a reduction for one named undischarged row, not a product
+exclusion or a scan of its prefix universe.
+
+Independent native countercontrols
+Both exact native positive-T, negative-L square anchors were rebuilt
+from their frozen axes. For tag 1694572635, v3(t)=3124, v3(L)=0,
+and the original L is below the chosen bridge. For 337744603 the
+corresponding valuations are 1431 and 0, and L is above it. Both
+have f[34]|d and gcd(d,f[36])=1. Both original squares are exact.
+Thus even a genuine fixed receiver and the two signs and equations
+do not force the high-t and H|d chart. These existing anchors are
+not counterexamples to a statement restricted to the selected bridge.
+
+The literal pure-q exact divisor
+6171786074026104821148274869221093214129258578226949286593
+has both original quotient and height cuts, e tag 1 and k tag 17,
+and local phase 1. The marker part is q, neither p2 nor p3.
+Both original radicands are nonsquares. This independently checks
+that exact in-height divisibility by itself cannot choose qp3 or j=9.
+
+A new p3-row projection uses exact primes
+441590132449, 329722369633, 403396157377.
+The unique-c interval for this prefix is [397415368788,405962325797],
+and the last prime is its unique CRT member. The tuple fits both
+real height cuts and the signed j=9 residue. It passes local reads
+at 11, the depth-one normalized 17 gate, 19 and 41. Its three
+actual owner gcds are 1, and the resulting e does not divide N.
+The mandatory block-25 characters are (+1,-1). This control is a
+projected address only and does not exclude the rest of the row.
+
+Pinned evidence and exact replay
+#2564 86c81807287d733f8674ce4cd77e1a486846dd1a signed entry
+#2577 7029c9801dfc3a39e095af3d15313d963fb3e1e literal pure-q control
+#3160 7f4fcbd2d1a17841103352d412e22f741f5f0928 original source interface
+#3216 fc6afd7c711441507f01941d410282b109597fa0 marker allocation
+#3229 d27790026fb3fc0bfa599bce5fb4d12441b46212 owner-35 floor and row
+#3230 ed8eef6311fb0dd96f67b0a7529bdfee2fa3d63 prior composition
+The caps and handoff remain byte pinned. The nested block-28
+certificate source has SHA-256
+f8d6964a8cf948890184ba6796534a14b300316816e443fdb3a65aba55b5ca50.
+The code extracts its certificate data without executing it.
+Run from the proof directory with exact predecessor inputs:
+python3 -I -B A303656_Wave451.py PATH_TO_WAVE450 ORDER_CAPS_ZIP HANDOFF_JSON OWNER35_RECEIPT
