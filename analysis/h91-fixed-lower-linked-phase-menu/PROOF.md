@@ -1,0 +1,11 @@
+# Exact phase menu for linked frozen H91 normalization
+
+Use the literal frozen t=t0+T0*u even branch of [#3218](https://github.com/Samsen879/a303656/commit/bc2d9b0627c3e0deff15031d232b9833edc58c5c). Write p=20278919, q=2017, C=10079*1439*90227, V=W/(1621*C^2). For each ell>=1, fix u to the verified control u*=307420308145306299905604 modulo 1009*q^ell. The q-step 1+1209*q*sqrt(250) modulo q^2 makes the entire native Pell pair fixed modulo q^(ell+1). Keep the native p-root 28441 modulo 457*q, which fixes u=203 modulo q. The two q-depth-two children instead project to 866 and 723, so the q-depth stays exactly one.
+
+The p-root has unit lift slope 8015758. For any h>=1 choose its exact-depth 2h child class modulo 457*q*p^(2h), excluding the one next child. This modulus shares exactly q with the lower lock and the labels agree mod q. Thus every positive h has infinitely many literal native u under the same full q-lock.
+
+In any complete certificate the p-part of square content is forced to be p^h. Removing it and either factor 46 +/- 3*sqrt(11) of norm q leaves B_h=V/(p^(2h)*q). The residue of B_h modulo q^ell is K*p^(-2h), with K fixed and a unit because the lock retains W modulo q^(ell+1). Since p-1=10054*q with q not dividing 10054, LTE gives the exact order of p^2 modulo q^ell as q^(ell-1). Therefore a fixed coordinate residue menu really needs at least q^(ell-1) different classes. Unit multiplication or changing the signed q allocation cannot identify distinct norm residues.
+
+The count is achieved locally: scale both coordinates of the explicit depth-two local pair by p^(1-h) modulo q^ell, and use CRT to keep (x,y)=(81,0) modulo 88 and preserve the original directional character. If varying additional square content g'_h is allowed, forcing one shared primitive residue class instead requires g'_(h2)/g'_(h1)=+/-p^(h1-h2) modulo q^ell. This is a necessary constraint, not an obstruction to arbitrary integer norms. A complete modulus root still requires all remaining factors, not just the split q factor. No frozen positive witness is claimed.
+
+Run python3 -I -B check.py to reproduce the exact source Pell control, two depth-two/depth-four normalized norm residues 2572761 and 59579, and the corresponding oriented finite pairs.
