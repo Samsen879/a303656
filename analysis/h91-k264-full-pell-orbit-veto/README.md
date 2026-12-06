@@ -1,0 +1,7 @@
+# The H91 k=264 chart misses every integer Pell input
+
+The quartic W(Z)=100Z^4+36Z²+5 has a real integer norm seed at Z=5108, with W(5108)=260916378²+371025². It comes from the k=264 chart B²−5276Z²=−68639, using the square (10Z²+2−k)² as the first component. The seed passes Z≡0 mod 4 and Z≡8 mod 25 but not Pell.
+
+**Exact global chart exclusion.** The coupled equations X²−250Z²=1 and B²−5276Z²=−68639 have no integer solution. The first equation gives X+5Z√10. By signs take X>0,Z≥0. Reduce by powers of 19+6√10 to a norm-one unit A+H√10 in [1,19+6√10). Monotonicity of (u−1/u)/(2√10) gives 0≤H<6; 1+10H² is nonsquare for H=1,…,5, so the reduced unit is 1. The coefficient of √10 in (19+6√10)^j is j(−1)^(j−1) mod 5 for j>0; thus j is a multiple of 5. Therefore all Z arise from powers of (39480499+2496966√250). Its full coefficient cycle modulo 19 is (1,0),(0,5),(18,0),(0,14), so Z² mod 19 is 0 or 6. The chart would require a square equal to 8 or 10 mod 19; both are impossible.
+
+This does not follow from inspecting all raw solutions over F_19: the real chart seed solves the two equations modulo 19 when X=3, but that Z is absent from the true Pell orbit. The independent finite replay `python3 -I check.py` checks the period, exact seed and both controls. Other k and other norm charts are not excluded. Accordingly, the tenth original H91 witness remains open and the original nine positives and 47 negatives are untouched.
