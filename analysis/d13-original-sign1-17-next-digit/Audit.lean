@@ -1,0 +1,19 @@
+import OnceLift
+import Controls
+
+#print axioms D13DigitLift.square289_iff
+#print axioms D13DigitLift.twice_lower_lift_criterion
+#print axioms D13DigitLift.once_accepted_upper_read_nonzero
+#print axioms D13DigitLift.once_next_reads_lift
+#print axioms D13DigitLift.native_twice_constants
+#print axioms D13DigitLift.twice_local_square_iff
+#print axioms D13DigitLift.normalized_twice_quotient_iff
+#print axioms D13DigitLift.normalized_twice_height_iff
+#print axioms D13DigitLift.twice_raw_congruences_iff
+#print axioms D13DigitLift.twice_complete_local_iff
+#print axioms D13DigitLift.exact_mark_two_digits
+#print axioms D13DigitLift.positive_native_address
+#print axioms D13DigitLift.negative_native_address
+#print axioms D13DigitLift.positive_native_local_control
+#print axioms D13DigitLift.negative_local_quotient_control
+#print axioms D13DigitLift.negative_native_local_control
