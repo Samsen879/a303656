@@ -1,0 +1,362 @@
+"""Recover all positive native integer axes from signed material products."""
+from math import gcd, isqrt
+
+
+def require(ok, reason):
+    if not ok:
+        raise ValueError(reason)
+
+
+def divide(num, den):
+    q,r = divmod(num,den)
+    require(r == 0, "inexact quotient")
+    return q
+
+
+def ceil(n,d):
+    return -((-n)//d)
+
+
+def first(last, good):
+    """First true index in [0,last] of an increasing predicate."""
+    lo,hi = 0,last+1
+    while lo<hi:
+        mid = (lo+hi)//2
+        if good(mid):
+            hi = mid
+        else:
+            lo = mid+1
+    return lo
+
+
+def powers_in(lo,hi,K,base=3):
+    return first(K,lambda e:base**e>=lo),first(K,lambda e:base**e>hi)-1
+
+
+class Axes:
+    def __init__(self,A,S,v,w):
+        require(min(A,S,v,w)>0 and v*w==A*S, "bad positive products")
+        self.g = gcd(v,S)
+        self.m = divide(v,self.g)
+        self.T = divide(S,self.g)
+        self.E = divide(A,self.m)  # failure rules out every integer allocation
+        require(gcd(self.m,self.T)==1, "bad normalized parts")
+        self.D = gcd(self.g,self.E)
+        K = first(self.D.bit_length(),lambda i:3**i>=self.D)
+        require(3**K==self.D, "common stock must be a pure power of 3")
+        self.K = K
+        self.L = 169*self.m**2+self.T**2
+        self.R = 169*self.g**2+self.E**2
+        self.M = self.L*self.R
+        require(self.M == (13*(A+S))**2+(169*v-w)**2, "raw product mismatch")
+        self.A,self.S,self.v,self.w = A,S,v,w
+
+    def factors(self,i):
+        require(0<=i<=self.K,"outside normalized factor stock")
+        j = 3**i
+        return (self.m*j,divide(self.g,j),divide(self.E,j),self.T*j)
+
+    def factor_band(self,bounds):
+        """Caller supplies intervals for a,d,s,t in that order, or None."""
+        low,high = 1,self.D
+        require(len(bounds)==4, "expected four factor intervals")
+        for lim,c,inc in zip(bounds,(self.m,self.g,self.E,self.T),(1,0,0,1)):
+            if lim is None:
+                continue
+            l,r = lim
+            require(0<l<=r,"invalid positive factor interval")
+            u,v = (ceil(l,c),r//c) if inc else (ceil(c,r),c//l)
+            low,high = max(low,u),min(high,v)
+        return powers_in(low,high,self.K)
+
+    def height_band(self,B,V):
+        require(B==self.A+self.S and V*V<=2*B*B+25<(V+1)**2,
+                "wrong native height floor")
+        require(self.M>(13*B)**2, "strict lower height needs nonzero determinant")
+        W = 26*V
+        disc = W*W-4*self.M
+        if disc<0:
+            return 1,0
+        z = isqrt(disc)
+        require(z*z<=disc<(z+1)**2, "bad discriminant certificate")
+        low,high = ceil(W-z,2*self.L),(W+z)//(2*self.L)
+        lo,hi = powers_in(low,high,self.K,9)
+        # Independent endpoint checks without square-root rounding.
+        def trace_gate(i):
+            p,q = self.L*9**i,divide(self.R,9**i)
+            return 26*B<p+q<=W
+        if lo<=hi:
+            require(trace_gate(lo) and trace_gate(hi), "invalid boundary")
+            require(lo==0 or not trace_gate(lo-1),"left endpoint lost")
+            require(hi==self.K or not trace_gate(hi+1),"right endpoint lost")
+            require(W*W>=9*self.M or lo==hi,"impossible native height width")
+        return lo,hi
+
+    def signed_class(self,rho):
+        require(rho%13==0 and self.T%13!=0, "unsigned or singular read")
+        require(pow(3,39,169)==1,"wrong phase period")
+        hits = []
+        for e in range(39):
+            j = pow(3,e,169)
+            if (self.E-8*self.T*j*j-rho*j)%169==0:
+                hits.append(e)
+        require(len(hits)<=1,"ambiguous signed class")
+        return hits[0] if hits else None
+
+    def clipped(self,bounds=(None,None,None,None),height=None,rho=None):
+        """Return all possible exponents as one clipped arithmetic progression."""
+        lo,hi = self.factor_band(bounds)
+        if height is not None:
+            h,k = self.height_band(*height)
+            lo,hi = max(h,lo),min(k,hi)
+        if rho is None:
+            return range(lo,hi+1)
+        e = self.signed_class(rho)
+        return range(0) if e is None else range(lo+(e-lo)%39,hi+1,39)
+
+"""Proof-carrying inversion of an unsigned material value, using integers only."""
+from math import isqrt
+
+
+def require(test, message):
+    if not test:
+        raise ValueError(message)
+
+
+def produce(c, H, N):
+    """N is the input material value after subtracting the known baseline."""
+    require(c > 0 and H > 0, "nonpositive input")
+    if N < 0:
+        return ("negative",)
+    r = isqrt(N)
+    if r*r != N:
+        return ("gap", r)
+    D = N+4*c*H
+    T = isqrt(D)
+    return ("roots" if T*T == D else "discriminant", r, T)
+
+
+def verify(c, H, N, cert):
+    """Return all (v,w,signed difference) with positive v*w=H."""
+    require(c > 0 and H > 0, "nonpositive input")
+    tag, *qs = cert
+    require(all(type(q) is int and q >= 0 for q in qs), "bad square-root type")
+    if tag == "negative":
+        require(not qs and N < 0, "false negative")
+        return ()
+    if tag == "gap":
+        require(len(qs) == 1 and qs[0]**2 < N < (qs[0]+1)**2, "bad first floor")
+        return ()
+    require(tag in ("discriminant","roots") and len(qs) == 2, "bad certificate")
+    r,T = qs
+    require(r*r == N, "bad first exact root")
+    D = N+4*c*H
+    if tag == "discriminant":
+        require(T*T < D < (T+1)**2, "bad second floor")
+        return ()
+    require(T*T == D and (T-r)%2 == 0, "bad second exact root")
+    hi,lo = (T+r)//2,(T-r)//2
+    require(hi >= lo > 0 and hi*lo == c*H, "bad reconstructed limbs")
+    pairs = {(X//c,Y,X-Y) for X,Y in ((hi,lo),(lo,hi)) if X%c == 0}
+    require(H%c == 0 or len(pairs)<=1, "asymmetric orientation failure")
+    return tuple(sorted(pairs))
+
+
+def native(candidates):
+    """Additional exact native shell, before distributing factors on axes."""
+    return tuple((v,w,I) for v,w,I in candidates if
+                 v%13 == 0 and v%169 != 0 and w%13 != 0)
+
+"""Exact composable native D=13 range gate. Python 3.10+, stdlib."""
+from collections import Counter
+from dataclasses import dataclass
+from math import isqrt
+
+
+E = (20748,45220,13260,184756,15708,20020,12540)
+MARKS = (73,1181,29,5501,53,956353,5301533)
+INERT = (7,11,19,23,31,101399)
+NS13 = (2,5,6,7,8,11)
+RES = tuple(b for b in range(52) if b%4==2 and b%13 in NS13)
+
+
+def need(x,message):
+    if not x:
+        raise ValueError(message)
+
+
+def ceil(n,d):
+    return -((-n)//d)
+
+
+def sqrt_up(n):
+    return 0 if n==0 else isqrt(n-1)+1
+
+
+def order3(n):
+    need(n!=0,"zero has no finite 3-order")
+    x=abs(n)
+    lo,hi=0,x.bit_length()
+    while lo<hi:
+        e=(lo+hi+1)//2
+        if x%3**e==0:
+            lo=e
+        else:
+            hi=e-1
+    return lo
+
+
+def union(intervals):
+    merged=[]
+    for lo,hi in sorted((lo,hi) for lo,hi in intervals if lo<=hi):
+        if merged and lo<=merged[-1][1]+1:
+            merged[-1]=(merged[-1][0],max(hi,merged[-1][1]))
+        else:
+            merged.append((lo,hi))
+    return tuple(merged)
+
+
+def folded_orders(K,orders):
+    need(all(0<=l<=h<=2*K for l,h in orders),"bad order interval")
+    a=[(max(1,l),min(K-1,h)) for l,h in orders]
+    b=[(2*K-min(2*K-1,h),2*K-max(K+1,l)) for l,h in orders]
+    return union(a+b)
+
+
+def count(lo,hi,b,m):
+    return max(0,(hi-b)//m-(lo-1-b)//m)
+
+
+@dataclass(frozen=True)
+class Run:
+    exponent: int
+    lo: int
+    hi: int
+    excluded: int
+
+    def count(self):
+        q=self.excluded
+        inv=pow(52,-1,q)
+        return sum(count(self.lo,self.hi,b,52)-
+                   count(self.lo,self.hi,b+52*((-b)*inv%q),52*q) for b in RES)
+
+    def values(self):
+        for b in RES:
+            first=self.lo+(b-self.lo)%52
+            for k in range(first,self.hi+1,52):
+                if k%self.excluded:
+                    yield (3**self.exponent)*k
+
+
+def code(U,p,e):
+    return (U*U-pow(3,e,p*p))%(p*p)
+
+
+def marked(U,i):
+    p=MARKS[i-1]
+    return all(((z%p==0)==bool((i&j).bit_count()%2)) and z!=0
+               for j,e in enumerate(E,1) for z in (code(U,p,e),))
+
+
+def oriented(a,d,s,t):
+    x,r=divmod(3*s+2*t-13*(3*a+2*d),26)
+    y,z=divmod(-2*s+3*t-13*(-2*a+3*d),26)
+    if r or z:
+        return None
+    B,C=a*s+d*t,d*t-a*s
+    U=B+2*(x*x+y*y)
+    def mul(x,y,v,w):
+        return 2*(x*v-y*w),2*(x*w+y*v)
+    f=mul(x,y,x+3*a+2*d,y-2*a+3*d)
+    g=mul(x+3*a,y-2*a,x+2*d,y+3*d)
+    need(26*U==169*(a*a+d*d)+s*s+t*t,"trace identity failed")
+    need(sum(z*z for z in f)==U*U-B*B and sum(z*z for z in g)==U*U-C*C,
+         "norm identity failed")
+    need((g[0]-f[0],g[1]-f[1])==(24*a*d,10*a*d),"signed difference failed")
+    return U
+
+
+class Gate:
+    def __init__(self,b=92378,K=22610):
+        need(type(b) is type(K) is int and b>K>0,"invalid stock power")
+        self.K=K
+        self.B,self.C=3**b,3**K
+        self.A,self.S=(self.B-self.C)//2,(self.B+self.C)//2
+        self.V=isqrt(2*self.B**2+25)
+        self.baseline=(13*self.B)**2
+        self.cap=(13*self.V)**2
+        self.H=self.A*self.S
+        need(self.S%2==1 and self.S%13!=0 and self.A%169!=0 and self.A%13==0
+             and self.H%169!=0,"native residue guards failed")
+        need(order3(self.A)==order3(self.S)==K,"wrong ternary stock")
+
+    def plan(self,material,orders):
+        lower,upper=material
+        need(lower<=upper,"reversed material interval")
+        lo,hi=max(1,lower-self.baseline),min(self.cap,upper)-self.baseline
+        folded=folded_orders(self.K,orders)
+        if lo>hi:
+            return ()
+        r0,r1=sqrt_up(lo),isqrt(hi)
+        need((r0-1)**2<lo<=r0**2 and r1**2<=hi<(r1+1)**2,"bad square floor")
+        return tuple(Run(a,ceil(r0,3**a),r1//3**a,3**(b-a+1)) for a,b in folded)
+
+    def check_magnitude(self,r,orders,panel,inert):
+        """Exact leaf gate. Caller certifies the material-range membership."""
+        N=r*r
+        D=N+676*self.H
+        T=isqrt(D)
+        if T*T!=D:
+            need(not verify(169,self.H,N,("discriminant",r,T)),"invalid floor rejection")
+            return "nonsquare discriminant",None
+        pairs=native(verify(169,self.H,N,("roots",r,T)))
+        if not pairs:
+            return "no native product",None
+        need(len(pairs)==1,"ambiguous native products")
+        v,w,_=pairs[0]
+        sigma=order3(v)
+        if not any(l<=sigma<=h for l,h in orders):
+            return "wrong order alias",None
+        a=Axes(self.A,self.S,v,w)
+        js=a.clipped(height=(self.B,self.V))
+        if not js:
+            return "no height allocation",None
+        need(len(js)==1,"ambiguous height fibre")
+        axes=a.factors(js.start)
+        U=oriented(*axes)
+        if U is None or (U%64,U%3)!=(27,2):
+            return "phase or heads",None
+        need(self.B<U<=self.V,"height inverse failed")
+        if inert and any(code(U,p,e)%p==0 for p in INERT for e in E):
+            return "inert rows",None
+        if not all(marked(U,i) for i in panel):
+            return "marked rows",None
+        return "accepted",(r,axes,U)
+
+    def check(self,material,orders,*,panel=range(1,8),inert=True,limit):
+        orders,panel=tuple(orders),tuple(panel)
+        need(type(limit) is int and limit>=0,"invalid replay limit")
+        need(all(i in range(1,8) for i in panel),"invalid marker index")
+        runs=self.plan(material,orders)
+        total=sum(r.count() for r in runs)
+        need(total<=limit,"exact projection count exceeds caller replay limit")
+        tally=Counter()
+        hits=[]
+        for run in runs:
+            for r in run.values():
+                reason,hit=self.check_magnitude(r,orders,panel,inert)
+                if hit is None:
+                    tally[reason]+=1
+                else:
+                    hits.append(hit)
+        need(total==len(hits)+sum(tally.values()),"lost candidate")
+        return total,dict(tally),tuple(hits)
+
+"""Deterministic range certificates for the native D=13 gate."""
+from collections import Counter
+from dataclasses import dataclass, replace
+from math import isqrt
+
+
+PRIMES = (5,7,11,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97)
+TAIL = tuple(q
