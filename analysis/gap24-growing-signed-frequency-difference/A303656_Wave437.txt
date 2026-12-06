@@ -1,0 +1,142 @@
+A303656 independent theorem index | Wave 437
+Growing-frequency critical-gap signed packet
+
+Disposition
+The pinned rectangular-box argument gives
+  O_epsilon(TD * X^(5/4+2b+epsilon) / L^4)
+in the stated isolated sector, under the inherited beta/2 < b < beta
+< 1/87 range. TD <= X^(1/12-2b-rho) leaves a genuine power margin.
+The separate farther-out native X^(1/8) coherence claim also holds
+after the specified earlier masks, at the level of individual
+principal endpoint pairs. It is outside that summed bound.
+
+Immutable source
+#3172 head 886f55b98c8e899ff20416ec5c01427368ee5d89, PROOF.md
+  SHA256 d025ac511cc6e714869dea721a379ba402881b86d0360ea06c102c499a25109e
+#3166 head 82e3ff5492efec9d267f3dbbf3ee6c2ce4069a6a
+  SHA256 4af9a4612bd44797474b4403108df352bcbbd0f77fd3b3c17dbb57dd805ee335
+  Inherited grouping on the uninterrupted shared-integer interval and
+  packet-local error framework. Use Wave 436; no new #3166 audit here.
+#3162 head e56875afd10256632917a6b94893004bc860b581
+  SHA256 07a0283dbf9fce6c11c0efd577401a4e12821f9c06acf7a406092e137b5461e1
+  Literal curved endpoint and exact derivative ratio.
+#3155 head fd6392849e4a26083553d5c20b7aa9f998251345
+  SHA256 128aca6bad4b120ec9c5b0ce8bc6647e528014fdd44c8a7be15b2b091101a31a
+  Narrow-band counts; scope clarification at d2d8a157f5fbbc8291f714800bba4999ac0cdcdd.
+#3150 head 55b1e9a1e56841a721e6e982fd326a1be29ae2c6
+  SHA256 2099df57f9ae0d28bfc7360f883b822f445df0b4f124d54baedf0b29d27c03f0
+  Exact common-mode projection. #3145 at 879ae7b229c4e38abbaaadb4b91383475042ea5d
+  supplies the native row and anchor domain. #3092 at d7d3615b041e8bff950fdd47752bbbe0b0cf4fcd
+  supplies the nonzero actual anchor-hit coefficient.
+
+Rectangle and literal localization
+If the side lengths are U,V, the two oriented bins have sizes
+N1~(nU/V^2)^(1/3) and N2~(nV/U^2)^(1/3). The stated balance conditions
+guarantee N1,N2>=1 and absorb ceilings. Pigeonholing their product
+gives a positive multiplier t. The three terms tUV, nU/N1, nV/N2
+are each O(n^(2/3)(UV)^(2/3)). The multiplied congruence is used
+only to count possible integer values, so a nonunit t causes no
+loss of genuine points. The complete-square factorization costs
+n^epsilon per possible value, with signs allowed. At value zero
+a shifted coordinate is fixed and its original unit condition
+fixes the partner modulo n. Since width <n, there is at most one
+point on each such line. No conditioning on common pivot primes
+or independence at a shared modulus is used.
+
+Fix first row, second pivot, and the genuine second 1080 digit.
+The window |s|<=HT permits O(T) cells of length H in A'. In one
+cell, the principal part of f'/Q' has derivative O(1/X) in A':
+  (Z+i'H-a0(A'))/A' = (Z+i'H+12)/A' - 1 - 36/A'^2.
+Throughout the inherited top sector its square root is separated
+from zero. The remaining center term is O(1/X) since u'<=Q'.
+Therefore replacing the center for the resonance-counting test
+costs O(H/X)=O(1/K). It does not replace the phase in the signed
+sum. The signed coefficient of zeta'/Q' is exactly +1 or -1;
+the circular interval is either translated or reflected and
+has width O(R X^(1/6)). Splitting at circle wrap and then at
+width X^(1/6) costs O(R) boxes.
+
+The actual unit equation uses the translated coordinate
+  u'*(zeta'+z0'*inverse(E)) = -6*inverse(E) mod Q'.
+E is a unit at the full native composite pivot, and -6/E is a
+unit as well. Translation adds one constant to the inverse
+coordinate without spreading the short interval. The unshifted
+zeta' may be nonunit. The first coordinate has width
+H/u' <= X^(5/24) on the regular side u'>=X^(11/24).
+For n~X^(1/2) and widths X^(5/24), X^(1/6), both balance tests
+hold with power slack. The rectangle bound is X^(1/12+epsilon)
+per box since (2/3)*(5/24+1/6)-1/6=1/12.
+
+The weighted signed numerator per cell is O(K*X^(1/12+o(1))).
+The two pivots and first angle cost X^(3/2), the private residue
+counts cancel qq', and the common integer denominator leaves
+1/K after the preceding weighted numerator. Thus
+3/2+1/12-1/3=5/4. The two small angles cost X^(11/12);
+the norm restriction gives O(HT/sqrt(X)) second pivots at a
+fixed first pivot and two angles. With D/K per row pair this
+also gives TD*X^(5/4) before the two anchor exponents.
+The true time edges, both original frequency sign choices,
+and the listed positive/negative disk signs remain in the
+constant phase or actual endpoint. The lower/dyadic range
+restrictions are on fixed row and private-index data, not
+on k-dependent holes or on Z-dependent data.
+
+Masks and threshold
+The additive proof from Wave 436 now has O(D) choices of the
+integer offset and O(XHT) admissible row pairs. The projection
+deletion costs TD*X^(1+delta+2b+o(1))/L^4. Earlier band holes
+cost at most TD*X^(1+1/12+2b+o(1))/L^4 by a literal index
+count, and coefficient rounding costs TD*X^(7/6+2b+o(1))/L^4.
+The smooth product-of-means allowance is
+TD*(H/Delta)^2*X^(4/3+2b+o(1))/L^4.
+All are below the main exponent. Both physical half-open atoms
+retain their #3162 convention. These are isolated-sector bills,
+not an application of full-row covariance estimates to an
+arbitrary spectral submask. Finally 5/4+1/12=4/3, leaving
+X^(-rho+epsilon) after imposing the stated TD cutoff.
+
+Farther-out native coherence
+Take A'-A of order H*X^(1/8) and separate the pivots. Varying
+the second native Gaussian progression over X^(1/100) steps
+changes the norm by only O(X^(1/2+1/100)); its fixed linear
+pivot slope makes the union of large gcd obstructions
+X^(o(1)). Thus d<X^(1/100) can be arranged. Retain actual
+primitive tops, true phase and anchor marks, and the inherited
+bulk. Match the other index to the real square-root ratio at
+Z*=X/2. Since A,A' are fixed small fractions of X, the numerator
+driving that ratio is
+  (A'-A)*(Z*+12-A'-A) + H*(i'*A'-i*A).
+Its first term dominates by a power. The required reduced-index
+difference is therefore of order K*(A'-A)/X = X^(1/8).
+It is stable under an O(X^(1/12)) integer rounding radius.
+
+The prior narrow bands remove O(X^(1/12)) indices per pivot
+and anchor. A sufficiently large fixed multiple of X^(1/12)
+around the match has a survivor after those holes and the two
+progression deletions for the anchor-neutral and common modes.
+The latter progressions have diverging periods. The left index
+can likewise be chosen in a fixed-length multiple of q*K.
+This proves survival for the permitted prior masks, not for
+an arbitrary unpriced deletion.
+
+For an exact match at the center, write t=Z+iH-a0 and
+t'=t-s. If t_* is t at the center, the squared derivative
+ratio differs from 1 by s*(t-t_*)/[t_* (t-s)] up to sign.
+Rationalization bounds the change across J. The rounded match
+adds O(X^(1/12)/(q' X)) to the derivative. At Delta=X^(7/8)
+the two integrated bounds are O(X^(-1/24-b)) and O(X^(-1/8)).
+Thus the normalized character average has modulus 1-o(1).
+Neither this pairwise statement nor the proved TD sector is
+a bound on the remaining whole covariance or Boolean lower bound.
+
+Independent replay
+  python3 -I -B A303656_Wave437.py a303656-gap24-growing-signed-difference/PROOF.md
+The exact composite rectangle n=13^2*17 has points (46,9) and
+(57,12), including an unshifted zero inverse digit. The native
+control uses a different pair of Gaussian rotations, original
+phases 73 and 181, and literal determinant/anchor marks. At
+three sizes it installs real prior-budget bands erasing the
+nearest-matching slots, then checks a surviving matched pair
+for each of the four time-offset choices, with variation below
+10^-8 on the full real interval. It does not rerun #3166 or
+claim an aggregate lower bound from these controls.
