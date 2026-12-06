@@ -1,0 +1,5511 @@
+{
+ "spine": [
+  45,
+  49,
+  50,
+  166,
+  197,
+  208,
+  212,
+  238,
+  326,
+  327,
+  553,
+  661,
+  769,
+  1484,
+  1491,
+  1529,
+  1548,
+  1629,
+  1664,
+  1674,
+  1684,
+  1694,
+  1765,
+  1771,
+  1819,
+  1897,
+  1944,
+  2056,
+  2059,
+  2060,
+  2063,
+  2091,
+  2111,
+  2213,
+  2214,
+  2219,
+  2276,
+  2284,
+  2339,
+  2341,
+  2349,
+  2401,
+  2487,
+  2529,
+  2556,
+  2560,
+  2605,
+  2646,
+  2704,
+  2748,
+  2752,
+  2773,
+  2784,
+  2790,
+  2792,
+  2885,
+  2981,
+  3066,
+  3153,
+  3164,
+  3230,
+  3251,
+  3285,
+  3286,
+  3350,
+  3355,
+  3366,
+  3381,
+  3398,
+  3457,
+  3536,
+  3540,
+  3563,
+  3569,
+  3570,
+  3599,
+  3622,
+  3661,
+  3678
+ ],
+ "outside_dependencies": [
+  367,
+  376,
+  380,
+  631,
+  642,
+  1174,
+  1177,
+  1464,
+  1482,
+  1488,
+  1522,
+  1560,
+  1592,
+  1616,
+  1625,
+  1642,
+  1691,
+  1769,
+  1810,
+  1814,
+  2057,
+  2077,
+  2085,
+  2485,
+  2526,
+  2550,
+  2558,
+  2602,
+  2623,
+  2637,
+  2690,
+  2691,
+  2698,
+  2743,
+  2757,
+  2776,
+  2778,
+  2788,
+  2881,
+  2972,
+  2976,
+  3016,
+  3021,
+  3039,
+  3054,
+  3058,
+  3062,
+  3092,
+  3106,
+  3113,
+  3132,
+  3138,
+  3144,
+  3145,
+  3160,
+  3165,
+  3208,
+  3209,
+  3246,
+  3348,
+  3352,
+  3523,
+  3534,
+  3550,
+  3560,
+  3561,
+  3562,
+  3564,
+  3565,
+  3580,
+  3584,
+  3589,
+  3591,
+  3612,
+  3617,
+  3653,
+  3663,
+  3673
+ ],
+ "nodes": [
+  {
+   "pr": 45,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "POINTWISE",
+   "headline": "A fixed-complexity witness-continuous rational recursion reaches a density-zero set of integers; a related bound also holds for monotone exponent-dependent carries.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [],
+   "merged": true,
+   "head_sha": "cae74bb74b3fe4d9af6ba3415e50492b78812b5b",
+   "url": "https://github.com/Samsen879/a303656/pull/45"
+  },
+  {
+   "pr": 49,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Combining the finite zero-set threshold, the A2 equivalence and weighted transfer gives density zero of integer exceptions if there are at most 22 joint Wieferich primes of the required class.",
+   "claim_type": "CONDITIONAL",
+   "conditions": [
+    "At most 22 primes p \u2261 3 mod 4 satisfy both 3^(p\u22121) \u2261 1 and 5^(p\u22121) \u2261 1 modulo p\u00b2."
+   ],
+   "key_numbers": [
+    {
+     "name": "hypothesis threshold",
+     "value": "22"
+    },
+    {
+     "name": "C22 eventual-power zero threshold",
+     "value": ">= 23"
+    },
+    {
+     "name": "C22 maximum replayed budget",
+     "value": "4238011529/4390848000"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [],
+   "merged": true,
+   "head_sha": "59ac2911af5c8d0c1e0b2a1ad570fa96c2b63d82",
+   "url": "https://github.com/Samsen879/a303656/pull/49"
+  },
+  {
+   "pr": 50,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "LOCAL_POSITIVITY",
+   "headline": "The ACP reduction gives a pure-model 147-fibre threshold and a maximum-fibre requirement; fractional coverings block measure certificates for the general problem.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "Theorem R pure-model threshold",
+     "unit": "fibres",
+     "value": "147"
+    },
+    {
+     "name": "Theorem A fibre-size threshold",
+     "value": "H_p \u2265 16384"
+    }
+   ],
+   "verification": "REFEREED",
+   "verification_refs": [
+    "#3731 wave3 R3",
+    "#3732 wave3 R4",
+    "#3737"
+   ],
+   "depends_on_prs": [],
+   "depends_on_external": [
+    "main:analysis/triage_wave_2026_11_14"
+   ],
+   "merged": false,
+   "head_sha": "4548059e32dbbec29cc6bf597bea3591698a380c",
+   "url": "https://github.com/Samsen879/a303656/pull/50"
+  },
+  {
+   "pr": 166,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "An exact inverse moment and a summable infinite conditional-variance tail bound terminal zero mass in all fixed phases of the common-exponent squarefree model.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "strict terminal zero mass ceiling",
+     "value": "<665/10^6"
+    },
+    {
+     "name": "inverse moment upper bound",
+     "value": "10769/9040"
+    },
+    {
+     "name": "fixed phases",
+     "value": "36"
+    }
+   ],
+   "verification": "INDEPENDENT_REPLAY",
+   "verification_refs": [
+    "#3725 wave3 X5"
+   ],
+   "depends_on_prs": [],
+   "depends_on_external": [
+    "Rosser\u2013Schoenfeld, inequalities (3.9) and (3.29)"
+   ],
+   "merged": false,
+   "head_sha": "e758a42be8f61cc3ee5091f3ee6e2b04a195aefe",
+   "url": "https://github.com/Samsen879/a303656/pull/166"
+  },
+  {
+   "pr": 197,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "The actual shifted Gaussian second moment converges to a series of whole-modulus label collision probabilities for both native exponential families.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [],
+   "verification": "REFEREED",
+   "verification_refs": [
+    "#3730 wave3 R1",
+    "#3737"
+   ],
+   "depends_on_prs": [],
+   "depends_on_external": [
+    "Chamizo 2022, Theorem 1.1"
+   ],
+   "merged": false,
+   "head_sha": "9fdecea0dffc32192dba31318407beedea1d32eb",
+   "url": "https://github.com/Samsen879/a303656/pull/197"
+  },
+  {
+   "pr": 208,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "The actual normalized weighted Gaussian count is approximated in mean square by the finite whole-modulus profile at a slowly growing least common multiple.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [],
+   "verification": "REFEREED",
+   "verification_refs": [
+    "#3730 wave3 R1",
+    "#3737"
+   ],
+   "depends_on_prs": [
+    197
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "44bbb5b97bad5ff75649cb48895be9ed92d0f390",
+   "url": "https://github.com/Samsen879/a303656/pull/208"
+  },
+  {
+   "pr": 212,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "The terminal squarefree zero-mass certificate transfers to an actual upper exception density below 665 per million in total and in every fixed mod-216 class.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "overall exception limsup",
+     "value": "664964/10^9"
+    },
+    {
+     "name": "per-slice exception limsup",
+     "value": "664964/10^9"
+    },
+    {
+     "name": "slice modulus",
+     "value": "216"
+    }
+   ],
+   "verification": "REFEREED",
+   "verification_refs": [
+    "#3730 wave3 R1",
+    "#3737"
+   ],
+   "depends_on_prs": [
+    166,
+    208
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60",
+   "url": "https://github.com/Samsen879/a303656/pull/212"
+  },
+  {
+   "pr": 238,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "A phase chosen from the common five-row target, with a posterior-safe inverse moment and a signed tail, yields sub-228 ppm overall and sub-231 ppm in each fixed slice.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "overall ceiling numerator",
+     "unit": "per 10^18",
+     "value": "227803047565269"
+    },
+    {
+     "name": "per-slice ceiling numerator",
+     "unit": "per 10^18",
+     "value": "230534015944024"
+    },
+    {
+     "name": "linear tail budget",
+     "value": "273/10^6"
+    },
+    {
+     "name": "common seed target count",
+     "value": "3220063"
+    }
+   ],
+   "verification": "INDEPENDENT_REPLAY",
+   "verification_refs": [
+    "#3725 wave3 X5"
+   ],
+   "depends_on_prs": [
+    166,
+    208,
+    212
+   ],
+   "depends_on_external": [
+    "Montgomery\u2013Vaughan, Brun\u2013Titchmarsh",
+    "Rosser\u2013Schoenfeld product bound"
+   ],
+   "merged": false,
+   "head_sha": "2fb236f820e5e9cea70e4fa71f9f661f1abf6f4a",
+   "url": "https://github.com/Samsen879/a303656/pull/238"
+  },
+  {
+   "pr": 326,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Complete-prefix fibre averaging and actual prior atom bounds replace certified upper summands across the finite tail, lowering the actual exception ceiling.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "overall ceiling",
+     "value": "226778648205542/10^{18}"
+    },
+    {
+     "name": "fixed-slice ceiling",
+     "value": "229497335790477/10^{18}"
+    },
+    {
+     "name": "new additive tail numerator",
+     "unit": "per 10^24",
+     "value": "271772074279126736580"
+    },
+    {
+     "name": "recomputed finite rows",
+     "value": "330,484"
+    },
+    {
+     "name": "exact selected rows",
+     "value": "66"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    166,
+    208,
+    212,
+    238
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "d500629173b741501781f839e681b50d8471c9e7",
+   "url": "https://github.com/Samsen879/a303656/pull/326"
+  },
+  {
+   "pr": 327,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Exact conditional second moments on fully fresh rows replace matched additive ledger costs, producing a mixed multiplicative-linear tail and a smaller actual density bound.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "overall ceiling",
+     "value": "226436847965759 / 10^18"
+    },
+    {
+     "name": "fixed-slice ceiling",
+     "value": "229147939726336 / 10^18"
+    },
+    {
+     "name": "fully fresh rows removed",
+     "value": "38,137"
+    }
+   ],
+   "verification": "INDEPENDENT_REPLAY",
+   "verification_refs": [
+    "#3725 wave3 X5"
+   ],
+   "depends_on_prs": [
+    208,
+    212,
+    238,
+    326
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "1fb41d9aaa02ae0846f49dac903a61c83c8bdd8b",
+   "url": "https://github.com/Samsen879/a303656/pull/327"
+  },
+  {
+   "pr": 553,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "BOOLEAN_SIEVE",
+   "headline": "The complete fixed-local projection lower bound and a genuine Selberg upper bound involve one shared-phase constant and differ by precisely a factor of pi over two.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "upper bound factor over projection lower bound",
+     "value": "\\pi/2"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [
+    "Nowak prime-power Selberg sieve",
+    "Balog\u2013Wooley two-square progression count"
+   ],
+   "merged": false,
+   "head_sha": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+   "url": "https://github.com/Samsen879/a303656/pull/553"
+  },
+  {
+   "pr": 661,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "BOOLEAN_SIEVE",
+   "headline": "Two fully grouped modulus blocks have opposite main-scale signs on positive proportions of actual pairs for both native bases and a separate control pair of bases.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    631,
+    642
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "f307bfd85f6d8f97173e1b71c0a49a83a0c9c834",
+   "url": "https://github.com/Samsen879/a303656/pull/661"
+  },
+  {
+   "pr": 769,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "BOOLEAN_SIEVE",
+   "headline": "Growing odd-valuation depth retains the original Boolean upper constant, and local mean saturation precludes lowering it by varying local amplitudes on the same support.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "unchanged upper constant",
+     "value": "\\pi\\mathcal H/32"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    553
+   ],
+   "depends_on_external": [
+    "Scalar Karamata Tauberian theorem"
+   ],
+   "merged": false,
+   "head_sha": "92c2a50c4eb015331ab439a556666e93cc0238c9",
+   "url": "https://github.com/Samsen879/a303656/pull/769"
+  },
+  {
+   "pr": 1484,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "An independently movable exponent digit permits row 379 to be paid once, establishing the reusable seven-row tail factor and a uniform all-slice improvement.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "overall upper bound",
+     "unit": "ppm",
+     "value": "224.448233498001"
+    },
+    {
+     "name": "fixed-slice upper bound",
+     "unit": "ppm",
+     "value": "227.140728090878"
+    },
+    {
+     "name": "paid row factor",
+     "value": "143829/143641"
+    },
+    {
+     "name": "uniform variance-envelope increment",
+     "value": "926977884/10^{12}"
+    },
+    {
+     "name": "phases",
+     "value": "36"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    166,
+    208,
+    212,
+    238,
+    367,
+    1174,
+    1464,
+    1482
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "07fae0785f49e42c7834d71d8e4ace1ab4853c81",
+   "url": "https://github.com/Samsen879/a303656/pull/1484"
+  },
+  {
+   "pr": 1491,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "True pair-order capacity tables tighten every frozen winner type, establish the two-row variance baseline and improve both asymptotic caps.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "overall upper bound",
+     "unit": "ppm",
+     "value": "224.241204457099"
+    },
+    {
+     "name": "fixed-slice upper bound",
+     "unit": "ppm",
+     "value": "226.929032918468"
+    },
+    {
+     "name": "strict winner types",
+     "value": "4,232"
+    },
+    {
+     "name": "joint capacity tables",
+     "value": "21"
+    },
+    {
+     "name": "nonempty row subsets",
+     "value": "127"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    208,
+    212,
+    367,
+    1488
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "8fc36471b3d8b48e5e61a4cb7991e8ab696d0a4c",
+   "url": "https://github.com/Samsen879/a303656/pull/1491"
+  },
+  {
+   "pr": 1529,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "A replacement three-row aggregate scores every frozen physical slice-address occurrence and certifies tighter integer limsup caps with the new worst slices.",
+   "claim_type": "FINITE",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "overall upper bound",
+     "unit": "ppm",
+     "value": "224.202027299178"
+    },
+    {
+     "name": "fixed-slice upper bound",
+     "unit": "ppm",
+     "value": "226.886965867679"
+    },
+    {
+     "name": "physical slice addresses",
+     "value": "695,533,608"
+    },
+    {
+     "name": "scoring signatures",
+     "value": "1,337,344"
+    },
+    {
+     "name": "rational controls",
+     "value": "108"
+    }
+   ],
+   "verification": "INDEPENDENT_REPLAY",
+   "verification_refs": [
+    "#3725 wave3 X5"
+   ],
+   "depends_on_prs": [
+    208,
+    212,
+    367,
+    1488,
+    1491,
+    1522
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "dde725a74d7c85258f0a086ea28888298dd135af",
+   "url": "https://github.com/Samsen879/a303656/pull/1529"
+  },
+  {
+   "pr": 1548,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "An explicit uniform Gaussian shift error and divisor budgets supply the effective actual raw second-moment input needed by the finite-window transfer.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "divisor constant",
+     "value": "1024^{\\,2^{257}}"
+    },
+    {
+     "name": "uniform shift error",
+     "value": "10^{28}D\\,Y^{31/32}"
+    },
+    {
+     "name": "raw shift error term",
+     "value": "10^{30}D X^{-1/32}"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    197,
+    376
+   ],
+   "depends_on_external": [
+    "Chamizo 2022, Propositions 2.2 and 3.4\u20133.5",
+    "Chamizo 1999, Section 2",
+    "Grigor\u2019yan\u2013Noguchi explicit hyperbolic heat kernel",
+    "Kim\u2013Sarnak, Appendix 2, Proposition 2"
+   ],
+   "merged": false,
+   "head_sha": "635fd6d6e473fec8aa9da730e89c61599eefafb4",
+   "url": "https://github.com/Samsen879/a303656/pull/1548"
+  },
+  {
+   "pr": 1629,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "An Euler-weighted period budget certifies the same strict all-slice and overall actual-window caps at X at least 2^(2^328).",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "threshold",
+     "value": "2^(2^328)"
+    },
+    {
+     "name": "order cutoff",
+     "value": "2^{140}"
+    },
+    {
+     "name": "overall cap",
+     "unit": "ppm",
+     "value": "224.202377299180"
+    },
+    {
+     "name": "odd cap",
+     "unit": "ppm",
+     "value": "226.887315867680"
+    },
+    {
+     "name": "even cap",
+     "unit": "ppm",
+     "value": "225.002196400802"
+    },
+    {
+     "name": "omitted energy bound",
+     "value": "557/w"
+    },
+    {
+     "name": "logarithmic modulus reduction",
+     "value": "2^{451}"
+    }
+   ],
+   "verification": "INDEPENDENT_REPLAY",
+   "verification_refs": [
+    "#787 Wave 131"
+   ],
+   "depends_on_prs": [
+    380,
+    1560,
+    1592,
+    1616,
+    1625
+   ],
+   "depends_on_external": [
+    "Rosser\u2013Schoenfeld explicit Mertens estimate",
+    "Chamizo shifted-correlation constants as pinned in the earlier stopping proof"
+   ],
+   "merged": false,
+   "head_sha": "f1834f55f37f11fee90d809ce113af5555fb6618",
+   "url": "https://github.com/Samsen879/a303656/pull/1629"
+  },
+  {
+   "pr": 1664,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "BOOLEAN_SIEVE",
+   "headline": "Actual fixed-modulus conditional means on the two mod-216 slices converge to a profinite L2 profile with polynomial squared energy tails and nonzero omitted energy at every fixed modulus.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "squared tail exponent condition",
+     "value": "0<\\rho<1/5"
+    }
+   ],
+   "verification": "NONE",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [
+    "Prachar, sums of two squares in fixed arithmetic progressions (1953), DOI 10.1002/mana.19530100103"
+   ],
+   "merged": false,
+   "head_sha": "ac355b91da74bad52030bc287cc7196a08e19565",
+   "url": "https://github.com/Samsen879/a303656/pull/1664"
+  },
+  {
+   "pr": 1674,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "LOCAL_POSITIVITY",
+   "headline": "In the native even-exponent profile, only simultaneous Wieferich rows can cause finite extinction, and surviving paths have positive limit exactly when the first-digit collision variance is summable.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "uniform deep-digit variance error",
+     "value": "\\frac{4}{p^2-1}"
+    }
+   ],
+   "verification": "NONE",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [
+    "Kabanov\u2013Liptser\u2013Shiryaev predictable Hellinger criterion"
+   ],
+   "merged": false,
+   "head_sha": "d424a6f1c64204019ff4058943373ab21f732656",
+   "url": "https://github.com/Samsen879/a303656/pull/1674"
+  },
+  {
+   "pr": 1684,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "LOCAL_POSITIVITY",
+   "headline": "For every fixed zero-bit sequence the complete even-profile collision tail is summable, reducing almost-sure zero of the limit to finite extinction on a native CRT history.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "full expected tail exponent",
+     "value": "-2/5"
+    },
+    {
+     "name": "entry exponent condition",
+     "value": "0<\\beta<1/3"
+    }
+   ],
+   "verification": "NONE",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "0e4be2b37fc484d6853b79b950c81901f709e3b6",
+   "url": "https://github.com/Samsen879/a303656/pull/1684"
+  },
+  {
+   "pr": 1694,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "LOCAL_POSITIVITY",
+   "headline": "An all-prime capacity certificate and shared-ancestor compression establish that finite extinction in the native even-exponent profile requires at least 152 active simultaneous Wieferich rows.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "first possible active special row count",
+     "value": "152"
+    },
+    {
+     "name": "guaranteed active special rows",
+     "value": "151"
+    },
+    {
+     "name": "capacity catalogue size",
+     "value": "192"
+    },
+    {
+     "name": "terminal specified rows paid",
+     "value": "171"
+    },
+    {
+     "name": "positive excess sum",
+     "value": "831517184916"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    1691
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "78c71d3165aeb4541abe9ff929a88aa732919f1a",
+   "url": "https://github.com/Samsen879/a303656/pull/1694"
+  },
+  {
+   "pr": 1765,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "The fixed local first-moment spectrum over inert conductors of arbitrary support and depth is summable, with a stretched-exponential product tail and a moving-window Gram criterion.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [],
+   "verification": "NONE",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [
+    "Tenenbaum, Introduction to Analytic and Probabilistic Number Theory, \u00a7\u00a7II.5 and II.8 (DOI 10.1090/gsm/163)"
+   ],
+   "merged": false,
+   "head_sha": "5b6f9b99106657f50c83059e9fb926ccbf3451c6",
+   "url": "https://github.com/Samsen879/a303656/pull/1765"
+  },
+  {
+   "pr": 1771,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Exact Ramanujan cancellation extends the genuine moving first-moment squared coefficient convergence to every fixed logarithmic conductor power, before summing frequency errors.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    1765,
+    1769
+   ],
+   "depends_on_external": [
+    "Tenenbaum, Introduction to Analytic and Probabilistic Number Theory, \u00a7\u00a7II.5 and II.8 (DOI 10.1090/gsm/163)",
+    "Siegel, lower bound for real Dirichlet L-functions"
+   ],
+   "merged": false,
+   "head_sha": "da57c8c8020685941bb7dcae6ac63dfabe7453a2",
+   "url": "https://github.com/Samsen879/a303656/pull/1771"
+  },
+  {
+   "pr": 1819,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "BOOLEAN_SIEVE",
+   "headline": "Restricting one Gaussian orientation at each small split prime gives bounded multiplicity and genuine low-K joint hits of order Y/log X on a positive fraction of native label pairs.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "label-pair fraction scale",
+     "value": "\\gg_{\\theta} L^4"
+    },
+    {
+     "name": "pair-hit scale",
+     "value": "Y/log X"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    1810,
+    1814
+   ],
+   "depends_on_external": [
+    "Weil bound for complete Kloosterman sums",
+    "lower-bound sieve fundamental lemma",
+    "Henriot, corrected Corollary 2"
+   ],
+   "merged": false,
+   "head_sha": "8c3b4a873d7412de90402928f78a08020724ebb0",
+   "url": "https://github.com/Samsen879/a303656/pull/1819"
+  },
+  {
+   "pr": 1897,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "BOOLEAN_SIEVE",
+   "headline": "The exact CRT restriction norm forces any near-square-root sum-of-squares majorant of congruence-avoiding addresses to keep the pi/2 main scale, even with prime powers and root contrasts.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "fa852fcda120256ec473d1c5f6ace7622f155da1",
+   "url": "https://github.com/Samsen879/a303656/pull/1897"
+  },
+  {
+   "pr": 1944,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "ALGEBRAIC",
+   "headline": "The original Picard condition is equivalent to realizing one rational Jacobian Kummer class, with the trace sign and the rational two-torsion half-lift ambiguity both resolved.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "required 2-primary order at 29",
+     "value": "32"
+    },
+    {
+     "name": "required 2-primary order at 37",
+     "value": "4"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    1642
+   ],
+   "depends_on_external": [
+    "Schaefer odd-degree Jacobian descent"
+   ],
+   "merged": false,
+   "head_sha": "6a56d019fded8439dfdb6e48a10f8e3856c00417",
+   "url": "https://github.com/Samsen879/a303656/pull/1944"
+  },
+  {
+   "pr": 2056,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "An all-43 conditioned refund on the frozen physical scorer gives a strict actual-window limsup below 224.201827084073 ppm.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "strict global limsup upper bound",
+     "unit": "ppm",
+     "value": "<224.201827084073"
+    },
+    {
+     "name": "strict even-slice upper bound",
+     "unit": "ppm",
+     "value": "225.001625411569"
+    },
+    {
+     "name": "strict odd-slice upper bound",
+     "unit": "ppm",
+     "value": "226.886806759915"
+    }
+   ],
+   "verification": "INDEPENDENT_REPLAY",
+   "verification_refs": [
+    "#3725 wave3 X5"
+   ],
+   "depends_on_prs": [
+    208,
+    212,
+    367,
+    1177,
+    1529,
+    1592
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "adbde2cf4290dd8c2b7bee74fcd436da6edc9ccc",
+   "url": "https://github.com/Samsen879/a303656/pull/2056"
+  },
+  {
+   "pr": 2059,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Address-by-address mod-43 refunding replaces the uniform deduction and gives a strict actual-window limsup below 224.201585006408 ppm.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "strict global limsup upper bound",
+     "unit": "ppm",
+     "value": "224.201585006408"
+    },
+    {
+     "name": "strict even-slice upper bound",
+     "unit": "ppm",
+     "value": "225.001345387602"
+    },
+    {
+     "name": "strict odd-slice upper bound",
+     "unit": "ppm",
+     "value": "226.886602299471"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    1529,
+    1592
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "60f7891f82f381e59958a003c8b7a4dad67c67da",
+   "url": "https://github.com/Samsen879/a303656/pull/2059"
+  },
+  {
+   "pr": 2060,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "A joint mod-43 and mod-127 refund with shared exponent clocks gives an actual-window limsup below 224.201493278458 ppm across all physical winners.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "strict global limsup upper bound",
+     "unit": "ppm",
+     "value": "<224.201493278458"
+    },
+    {
+     "name": "strict even-slice upper bound",
+     "unit": "ppm",
+     "value": "<225.001243810654"
+    },
+    {
+     "name": "strict odd-slice upper bound",
+     "unit": "ppm",
+     "value": "<226.886520398753"
+    },
+    {
+     "name": "physical winner occurrences",
+     "value": "695,533,608"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    1529,
+    1592
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "33075aeebf44e6392d59cb35d9ada86ae17f3936",
+   "url": "https://github.com/Samsen879/a303656/pull/2060"
+  },
+  {
+   "pr": 2063,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "BOOLEAN_SIEVE",
+   "headline": "A corrected square-root half-dimensional sieve gives a uniform true two-norm lower bound for moving native shifts on fixed admissible progressions.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "divisor level exponent",
+     "value": "0.505"
+    },
+    {
+     "name": "upper shift exponent boundary",
+     "value": "1/2"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [
+    "Granville\u2013Shao v2, Proposition 1.5 and Theorems 1.6 and 1.9",
+    "Ambrose, Theorem 2"
+   ],
+   "merged": false,
+   "head_sha": "ade80b3df00823b1f638c37b96dda91706498397",
+   "url": "https://github.com/Samsen879/a303656/pull/2063"
+  },
+  {
+   "pr": 2091,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Adding expensive marked primes to the reference modulus and paying its full costs gives a strict whole-window bound at sufficient exponent 117.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "sufficient onset",
+     "value": "2^(2^117)"
+    },
+    {
+     "name": "strict cap",
+     "unit": "ppm",
+     "value": "<224.202311948323"
+    },
+    {
+     "name": "transferable exponent",
+     "value": "32/51"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2057,
+    2060,
+    2077,
+    2085
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "997ba505b28b4379bc48152b0cb01557d4a26d4d",
+   "url": "https://github.com/Samsen879/a303656/pull/2091"
+  },
+  {
+   "pr": 2111,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "BOOLEAN_SIEVE",
+   "headline": "The optimal density main term for separate pairwise Selberg squares with absolute endpoint charges has a pi-over-two loss at level X on the native fibre.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "benchmark factor at level X",
+     "value": "\\(\\pi/2\\)"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "aeeab7e11c4711ee9c19a75d4ed8ed5ef94f727a",
+   "url": "https://github.com/Samsen879/a303656/pull/2111"
+  },
+  {
+   "pr": 2213,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "GAP24",
+   "headline": "A published-input sieve argument gives a positive-order count of actual simultaneous two-square pairs at gap 24 in both native phases for each fixed exponent above five-sixths.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "strict window exponent threshold",
+     "value": "5/6"
+    },
+    {
+     "name": "shift",
+     "value": "24"
+    },
+    {
+     "name": "phase modulus",
+     "value": "216"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [
+    "Tolev, circle problem in an arithmetic progression, Theorem (10)",
+    "Hooley's two-square progression input"
+   ],
+   "merged": false,
+   "head_sha": "279becedc20f4b8b3c21aa1f5827177aedee8070",
+   "url": "https://github.com/Samsen879/a303656/pull/2213"
+  },
+  {
+   "pr": 2214,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Congruence-weighted shifted Gaussian correlation with adaptive raw-square weight and a full mixed tail gives an actual whole-window cap from the sufficient exponent 70.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "sufficient onset",
+     "value": "2^(2^70)"
+    },
+    {
+     "name": "strict cap",
+     "unit": "ppm",
+     "value": "224.202350191918"
+    },
+    {
+     "name": "second sufficient onset",
+     "value": "2^(2^71)"
+    },
+    {
+     "name": "second strict cap",
+     "unit": "ppm",
+     "value": "224.202254723318"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [
+    "Rosser\u2013Schoenfeld, Theorem 15",
+    "Bennett\u2013Martin\u2013O\u2019Bryant\u2013Rechnitzer, explicit AP bounds",
+    "Cochrane\u2013Pinner, Theorem 2.1"
+   ],
+   "merged": false,
+   "head_sha": "538f323a0cb45a67421905ebdae3b4b61383e5e6",
+   "url": "https://github.com/Samsen879/a303656/pull/2214"
+  },
+  {
+   "pr": 2219,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Two-copy clipping and nested band pooling with the actual inert history certify the independently audited strict whole-window bounds at exponents 68 and 69.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "earliest sufficient onset",
+     "value": "2^(2^68)"
+    },
+    {
+     "name": "strict s=68 cap",
+     "unit": "ppm",
+     "value": "224.202340770387"
+    },
+    {
+     "name": "second sufficient onset",
+     "value": "2^(2^69)"
+    },
+    {
+     "name": "strict s=69 cap",
+     "unit": "ppm",
+     "value": "224.202035273588"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2214
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "829974319f71a3ece53c681ed93c103d74a78942",
+   "url": "https://github.com/Samsen879/a303656/pull/2219"
+  },
+  {
+   "pr": 2276,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "GAP24",
+   "headline": "Both native determinant-24 phases have a Boolean count of order H/log X from below in every eligible window above the critical exponent.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "threshold",
+     "value": "\u03b8>2/3"
+    },
+    {
+     "name": "determinant",
+     "value": "24"
+    },
+    {
+     "name": "phase modulus",
+     "value": "216"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [
+    "Petridis\u2013Risager disk transform and pretrace estimates",
+    "Sarnak principal-cover spectrum notes",
+    "Nair\u2013Tenenbaum Theorem 1"
+   ],
+   "merged": false,
+   "head_sha": "e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb",
+   "url": "https://github.com/Samsen879/a303656/pull/2276"
+  },
+  {
+   "pr": 2284,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "A finite-group two-axis convolution estimate controls incomplete periodic prefixes and supplies an independent physical whole-window bound from s=69.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "convolution coefficient",
+     "value": "3/2"
+    },
+    {
+     "name": "onset",
+     "value": "2^(2^69)"
+    },
+    {
+     "name": "stated strict cap",
+     "unit": "ppm",
+     "value": "224.202274000000"
+    },
+    {
+     "name": "tighter strict probability numerator",
+     "value": "224202273484065"
+    },
+    {
+     "name": "directed payment",
+     "unit": "ticks",
+     "value": "688477655"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2214
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "2652960b5d2ea8c730a7632e836ae50dcace2c75",
+   "url": "https://github.com/Samsen879/a303656/pull/2284"
+  },
+  {
+   "pr": 2339,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "D13",
+   "headline": "Two distinct native middle-plus integers realize all seven exact marked rows, both original representations, both heads and the complete inert checklist.",
+   "claim_type": "FINITE",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "first U mod 2^32",
+     "value": "1694572635"
+    },
+    {
+     "name": "second U mod 2^32",
+     "value": "337744603"
+    },
+    {
+     "name": "exact valuation cells",
+     "value": "49"
+    },
+    {
+     "name": "inert conditions",
+     "value": "42"
+    }
+   ],
+   "verification": "INDEPENDENT_REPLAY",
+   "verification_refs": [
+    "#2416",
+    "#2427"
+   ],
+   "depends_on_prs": [],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "541339a9b57c213cdcf2bb21b1c9ccc3a9db7b24",
+   "url": "https://github.com/Samsen879/a303656/pull/2339"
+  },
+  {
+   "pr": 2341,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "GAP24",
+   "headline": "In every eligible critical gap-24 window an actual two-square pair defeats the normalized true Brun convolution-power minorant under the stated contraction threshold.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "02375213fdf29c98b6a377e68ec123abc017d367",
+   "url": "https://github.com/Samsen879/a303656/pull/2341"
+  },
+  {
+   "pr": 2349,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "H91",
+   "headline": "The native three-trace and canonical two-trace ideals have exact scalar contractions at every divisor, reducing the unit condition to a bounded-form coefficient identity.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "full scalar target",
+     "value": "10000"
+    },
+    {
+     "name": "thickening control prime",
+     "value": "113"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "e0e5c24c3a2103f5664ce9d66754c6b117b4c60b",
+   "url": "https://github.com/Samsen879/a303656/pull/2349"
+  },
+  {
+   "pr": 2401,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Independent audit and exact archive replay certify two stronger physical window caps and a reusable literal posterior moment for later transfers.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "strict enhanced s=65 cap",
+     "unit": "ppm",
+     "value": "224.202112441697"
+    },
+    {
+     "name": "strict enhanced s=64 cap",
+     "unit": "ppm",
+     "value": "224.202331699700"
+    },
+    {
+     "name": "strict conservative s=65 cap",
+     "unit": "ppm",
+     "value": "224.202273929598"
+    },
+    {
+     "name": "archive gates",
+     "value": "27"
+    }
+   ],
+   "verification": "INDEPENDENT_REPLAY",
+   "verification_refs": [
+    "#787 Wave 291 independent exact archive and whole-window replay"
+   ],
+   "depends_on_prs": [
+    2059,
+    2214,
+    2219,
+    2284
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "68329d6782048a6c3bcc5ae673f1425a5381cce5",
+   "url": "https://github.com/Samsen879/a303656/pull/2401"
+  },
+  {
+   "pr": 2487,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "A depth-dependent prime-power bound extends the complete marked tail down to all cutoffs and certifies the original physical window from L=1.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "onset parameter",
+     "value": "L=1"
+    },
+    {
+     "name": "safe cap",
+     "unit": "ppm",
+     "value": "224.617400530436"
+    },
+    {
+     "name": "physical cap",
+     "unit": "ppm",
+     "value": "224.602960745765"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2401,
+    2485
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "714e8cba2162736845f222e4658fcf2a62877618",
+   "url": "https://github.com/Samsen879/a303656/pull/2487"
+  },
+  {
+   "pr": 2529,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Matching capacities, a finite Bernstein certificate and convex reduction give sharp coefficient one for two-level periodic prefixes in every finite additive group.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "sharp coefficient",
+     "value": "1"
+    },
+    {
+     "name": "Bernstein cells",
+     "value": "16"
+    },
+    {
+     "name": "checked coefficients",
+     "value": "1,652"
+    },
+    {
+     "name": "safe cap",
+     "unit": "%",
+     "value": "13.5052209385179120"
+    },
+    {
+     "name": "physical cap",
+     "unit": "%",
+     "value": "13.5020091662540089"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2526
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "3954415a46f0db6fdbf4cb9a6152d603aecb6073",
+   "url": "https://github.com/Samsen879/a303656/pull/2529"
+  },
+  {
+   "pr": 2556,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Divisibility gaps in true joint-order bands rule out a worst-case coupling and lower the full early-window tail at the existing real onset.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "safe cap",
+     "unit": "%",
+     "value": "9.8454079827354866"
+    },
+    {
+     "name": "physical cap",
+     "unit": "%",
+     "value": "9.8421962104715835"
+    },
+    {
+     "name": "omitted tail at 10^-24",
+     "value": "700506688793933886"
+    },
+    {
+     "name": "omitted nonzero shift at 10^-24",
+     "value": "668428397122488758"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2550
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "cf7ba210a0b9397fb3a311e0e6f4c9e3b0d9b95c",
+   "url": "https://github.com/Samsen879/a303656/pull/2556"
+  },
+  {
+   "pr": 2560,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "A weighted-hexagon capacity bound improves the joint-order coefficient to 1.818 and certifies smaller safe and physical L20 whole-window ceilings at the frozen onset.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "Jensen coefficient",
+     "value": "1.967"
+    },
+    {
+     "name": "weighted hexagon coefficient",
+     "value": "1.818"
+    },
+    {
+     "name": "safe numerator",
+     "unit": "1/10^18",
+     "value": "87594332245356281"
+    },
+    {
+     "name": "physical numerator",
+     "unit": "1/10^18",
+     "value": "87562214522717250"
+    },
+    {
+     "name": "onset",
+     "value": "2^{2^{30}}"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2556,
+    2558
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "f325c17cc9fb90c74a129c3ffc346245afd73f85",
+   "url": "https://github.com/Samsen879/a303656/pull/2560"
+  },
+  {
+   "pr": 2605,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "H91",
+   "headline": "A rational moving offset exists exactly when an offset-independent positive integer is a sum of two squares, and valuation one at 11 excludes the entire marked progression.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "excluded progression index",
+     "value": "j=100"
+    },
+    {
+     "name": "base progression address",
+     "value": "35100037"
+    },
+    {
+     "name": "obstruction",
+     "value": "v_{11}(V)=1"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2602
+   ],
+   "depends_on_external": [
+    "Minkowski ideal-class bound"
+   ],
+   "merged": false,
+   "head_sha": "9424aa427fd11efaf9a12e03e1082d667c40597c",
+   "url": "https://github.com/Samsen879/a303656/pull/2605"
+  },
+  {
+   "pr": 2646,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "A mod-p survivor read and repeated-label signed Bonferroni transfer certify separate physical and safe strict exception caps at the earlier all-real onset.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "physical exception ceiling",
+     "value": "20.3805795756262130%"
+    },
+    {
+     "name": "safe exception ceiling",
+     "value": "20.3858810181591795%"
+    },
+    {
+     "name": "base-two onset exponent",
+     "value": "290000000"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2623,
+    2637
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e",
+   "url": "https://github.com/Samsen879/a303656/pull/2646"
+  },
+  {
+   "pr": 2704,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Actual mod-eight conditional phase convolution tightens the 79-million-exponent exception ceiling while paying the phase-rounding cross term.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "all-real onset X",
+     "value": "2^79000000"
+    },
+    {
+     "name": "safe strict ceiling",
+     "value": "53.4178578502167097%"
+    },
+    {
+     "name": "physical strict ceiling",
+     "value": "53.4068352042085318%"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2690,
+    2698
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "9742e40495cdebf8fd8c3569e4ed6daa804570b5",
+   "url": "https://github.com/Samsen879/a303656/pull/2704"
+  },
+  {
+   "pr": 2748,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "The ordinary second moment has an exact positive leading constant given by a convergent joint collision series on the original shift labels.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "uniform signed-correlation error exponent",
+     "value": "71/96"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [
+    "Chamizo, Theorem 1.1, equation (1.2), and Lemma 2.3 (doi:10.1007/s00009-021-01959-3)"
+   ],
+   "merged": false,
+   "head_sha": "67cb0a88fd9d52148ff432d9dcbb0df08e3117b0",
+   "url": "https://github.com/Samsen879/a303656/pull/2748"
+  },
+  {
+   "pr": 2752,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Paired two-adic collisions and a weighted-order tail enclose the ordinary second-moment constant and give a Cauchy\u2013Schwarz support liminf above 83.646977 percent.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "leading constant lower",
+     "value": "0.173417618558"
+    },
+    {
+     "name": "leading constant upper",
+     "value": "0.184361195934"
+    },
+    {
+     "name": "strict Cauchy\u2013Schwarz support lower",
+     "value": "0.83646977"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2743
+   ],
+   "depends_on_external": [
+    "Chamizo, 2022, uniform shifted two-square correlation"
+   ],
+   "merged": false,
+   "head_sha": "58f46317fc04c9bb8d73e7a9086c0b9e0000d6ac",
+   "url": "https://github.com/Samsen879/a303656/pull/2752"
+  },
+  {
+   "pr": 2773,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Two canonical parity charts provide separate uniform mod-three pair correlations at every even half-gap, completing the aggregate-ready mod-three kernel alongside the odd cases.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "even-chart multiplier",
+     "value": "\\frac{3}{32}"
+    },
+    {
+     "name": "wide error exponent",
+     "value": "15/16"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "a4e56267fb257f807531df2977ebb01d36592f57",
+   "url": "https://github.com/Samsen879/a303656/pull/2773"
+  },
+  {
+   "pr": 2784,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "A single determinant count with simultaneously pinned residues gives the joint local shares for every fixed odd squarefree modulus and even gap.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "illustrated joint modulus",
+     "value": "15"
+    },
+    {
+     "name": "uniform error exponent",
+     "value": "15/16+epsilon"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "22fa31a1606c3303b36bd6314a504888d1668b92",
+   "url": "https://github.com/Samsen879/a303656/pull/2784"
+  },
+  {
+   "pr": 2790,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Exact dyadic valuation cases combine with the joint odd shares to give the full fixed unequal-pair modulo-sixty coefficient with uniform error.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "joint modulus",
+     "value": "60"
+    },
+    {
+     "name": "uniform error exponent",
+     "value": "15/16+epsilon"
+    },
+    {
+     "name": "native negative-control shifts",
+     "value": "4 and 8"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2784
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "910235b00ee22e5b9322266679ee0b4531e167ae",
+   "url": "https://github.com/Samsen879/a303656/pull/2790"
+  },
+  {
+   "pr": 2792,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "A positive joint dyadic and divisor expansion gives sixty actual residue moment limits and a directed lower bound for ordinary support.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "support liminf floor",
+     "value": "89.58281042%"
+    },
+    {
+     "name": "classes",
+     "value": "60"
+    },
+    {
+     "name": "native joint local fraction",
+     "value": "4/315"
+    },
+    {
+     "name": "incorrect product in native control",
+     "value": "19/840"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2743,
+    2776,
+    2778,
+    2788,
+    2790
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "26832d368733bf1a9aab811764879591a6e2efd5",
+   "url": "https://github.com/Samsen879/a303656/pull/2792"
+  },
+  {
+   "pr": 2885,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "CLASS8_Q4",
+   "headline": "A direct integer bit-length evaluation finds the first passing half-line in the fixed class-eight ledger and retains both literal cuts.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "all-real onset X",
+     "value": "2^1402086"
+    },
+    {
+     "name": "strict class support floor",
+     "value": "86.8%"
+    },
+    {
+     "name": "last failing adjacent ledger bit",
+     "value": "1402085"
+    },
+    {
+     "name": "first passing adjacent ledger bit",
+     "value": "1402086"
+    },
+    {
+     "name": "first-passing directed support lower endpoint",
+     "value": "0.868000000439946046"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2881
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "d6e3bd2c6de7cfe1dd281085f32576d045dcea3d",
+   "url": "https://github.com/Samsen879/a303656/pull/2885"
+  },
+  {
+   "pr": 2981,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "CLASS8_Q4",
+   "headline": "Two capacities on the same marked collision fibre close the direct-support gap and join the existing strict comparison from 2^4096 on both original cuts.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "joint onset exponent",
+     "value": "4096"
+    },
+    {
+     "name": "uniform class support floor",
+     "value": "86.89629375%"
+    },
+    {
+     "name": "two-capacity budget margin lower endpoint",
+     "value": "0.000002502641108658"
+    }
+   ],
+   "verification": "INDEPENDENT_REPLAY",
+   "verification_refs": [
+    "#2985"
+   ],
+   "depends_on_prs": [
+    2976,
+    2972
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "b382c96b921f955832888b1ab9630adcca05c14e",
+   "url": "https://github.com/Samsen879/a303656/pull/2981"
+  },
+  {
+   "pr": 3066,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "GAP24",
+   "headline": "A signed sweep cancels complete projected periods and bounds every nonzero harmonic of the balanced bulk semiprime block, including arbitrary clipped intervals.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "uniform order",
+     "value": "O(H(1+log L)/L^2)"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3039,
+    3054,
+    3058,
+    3062
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "6d807438f67e87e01c70657f0e652c2429ac0e2e",
+   "url": "https://github.com/Samsen879/a303656/pull/3066"
+  },
+  {
+   "pr": 3153,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "D13",
+   "headline": "The two remaining signed keys close, completing the fixed-U low-s j=9 ledger after exact stock tests and a new mod-239 gate for (1,1).",
+   "claim_type": "FINITE",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "scope keys",
+     "value": "74"
+    },
+    {
+     "name": "open keys",
+     "value": "zero"
+    },
+    {
+     "name": "stock tests",
+     "value": "14,572"
+    },
+    {
+     "name": "terminal chunks",
+     "value": "16"
+    },
+    {
+     "name": "mod-239 classes",
+     "value": "52"
+    }
+   ],
+   "verification": "INDEPENDENT_REPLAY",
+   "verification_refs": [
+    "#3156 (pinned terminal audit and individual stock gcds)"
+   ],
+   "depends_on_prs": [
+    3144
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "9a05d4e98b4994b7d2ff48e85abf04fabc7c8c43",
+   "url": "https://github.com/Samsen879/a303656/pull/3153"
+  },
+  {
+   "pr": 3164,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "H91",
+   "headline": "A Gaussian two-square witness is equivalent to an explicitly bounded oriented scalar square test, and a Gaussian gcd constructs the reverse witness.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "37f1eef3cb7d4a50e40096ea33fadbf121f9b2a6",
+   "url": "https://github.com/Samsen879/a303656/pull/3164"
+  },
+  {
+   "pr": 3230,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "D13",
+   "headline": "A fresh pure-stock exclusion and the pinned low- and high-s closures jointly exhaust the original fixed-U mixed qp3 j=9 chart under named premises.",
+   "claim_type": "CONDITIONAL",
+   "conditions": [
+    "Entry into original fixed-U receiver 1694572635 positive-trace, negative-lower-root, high-t mixed qp3 chart, phase j=9",
+    "Original witness-to-exact-quotient, signed tags, and authentic stock exclusion gcd(e,C)=1",
+    "Archived residual-prime floor B=296728550909"
+   ],
+   "key_numbers": [
+    {
+     "name": "packets",
+     "value": "33"
+    },
+    {
+     "name": "low-s keys",
+     "value": "74"
+    },
+    {
+     "name": "high-s sectors",
+     "value": "12"
+    },
+    {
+     "name": "high-s signed lanes",
+     "value": "5,000"
+    },
+    {
+     "name": "residual-prime floor",
+     "value": "296728550909"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2691,
+    2757,
+    3016,
+    3021,
+    3153,
+    3160,
+    3165,
+    3209
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "ed8eef6311fb0dd96d3756247f3ff97250f2c59c",
+   "url": "https://github.com/Samsen879/a303656/pull/3230"
+  },
+  {
+   "pr": 3251,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "GAP24",
+   "headline": "Absolute residual covariance in the full macroscopic one-bottom complement already exceeds the available signed budget, while narrow angular sectors admit an incidence saving.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "absolute residual floor",
+     "value": "(2-o(1))mu\u00b2"
+    },
+    {
+     "name": "overlap target coefficient",
+     "value": "215/112"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3092,
+    3138,
+    3246
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "aaac3249ae5f394900181f35cc8973f78ef464f0",
+   "url": "https://github.com/Samsen879/a303656/pull/3251"
+  },
+  {
+   "pr": 3285,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "D13",
+   "headline": "Three exact products cover every possible prime-divisor address below the new owner-33 floor, eliminating all pairs on the original state-191 stock allocation.",
+   "claim_type": "FINITE",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "prime-divisor floor",
+     "value": "800000008705"
+    },
+    {
+     "name": "complete progression addresses",
+     "value": "48,732,943"
+    },
+    {
+     "name": "progression modulus",
+     "value": "16416"
+    },
+    {
+     "name": "native smaller-factor ceiling",
+     "value": "793274254744"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "d92dd047874722ffc07c0d06e0152343e672473d",
+   "url": "https://github.com/Samsen879/a303656/pull/3285"
+  },
+  {
+   "pr": 3286,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "The verified shared native refund lowers the original global whole-window bound at the same s=77 threshold and supplies a head for later windows.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "onset",
+     "value": "X>=2^(2^77)"
+    },
+    {
+     "name": "strict cap",
+     "value": "224.201501004809 ppm"
+    },
+    {
+     "name": "payment ticks",
+     "value": "7,726,349"
+    },
+    {
+     "name": "improvement ticks",
+     "value": "91,727,950"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2060
+   ],
+   "depends_on_external": [
+    "Wave 292 original whole-window family, head transport and mixed-tail proof"
+   ],
+   "merged": false,
+   "head_sha": "0589bedbea4f136589ead325322b30aaa39a92a6",
+   "url": "https://github.com/Samsen879/a303656/pull/3286"
+  },
+  {
+   "pr": 3350,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "H91",
+   "headline": "Exact native lift counts give the two-prime veto density, and a finite panel can cover the original clock only if it reaches a genuinely frozen odd phase.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "two-prime veto density",
+     "value": "151544875253/101041169099400"
+    },
+    {
+     "name": "inert factors of S",
+     "value": "51"
+    },
+    {
+     "name": "inert factors of T0",
+     "value": "seven"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3208,
+    3348
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "3f58ad0bc5b88163a4cce666756dba7e56a90d5a",
+   "url": "https://github.com/Samsen879/a303656/pull/3350"
+  },
+  {
+   "pr": 3355,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "GAP24",
+   "headline": "Log-explicit anchor completion shortens the guaranteed gaps between real starts that simultaneously meet the original critical-width comparison and distinct Boolean lower bound.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "guaranteed interval length",
+     "value": "X^(5/6+b)(1+log X)^30"
+    },
+    {
+     "name": "common gap exponent",
+     "value": "169/200"
+    },
+    {
+     "name": "exponent margin",
+     "value": "1/5800"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3092,
+    3106,
+    3113,
+    3132,
+    3138,
+    3145,
+    3352
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "b8267c91eb5973d27beb1aac70e60b908d6a74db",
+   "url": "https://github.com/Samsen879/a303656/pull/3355"
+  },
+  {
+   "pr": 3366,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "GAP24",
+   "headline": "An affine-strip estimate gives a uniform count of distinct norm pairs in longer intervals and a positive proportion of favorable starts at the original width, separately in each phase.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "long interval logarithmic exponent",
+     "value": "28/3"
+    },
+    {
+     "name": "favorable-start interval logarithmic exponent",
+     "value": "46/3"
+    },
+    {
+     "name": "comparison threshold",
+     "value": "\\mu_J^2/16"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3355
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "19dad4590770741f1e084c2637477cedd0a15218",
+   "url": "https://github.com/Samsen879/a303656/pull/3366"
+  },
+  {
+   "pr": 3381,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "GAP24",
+   "headline": "Rows with a submacroscopic least primitive origin contribute a negligible fraction of the critical mixed mean, even with additional pair masks and the original signed weights.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "moment exponent",
+     "value": "1-1/k"
+    },
+    {
+     "name": "logarithmic error scale",
+     "value": "L^{-12}"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3366
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "346505f1d767f72c5d56e10c124d87f16957285b",
+   "url": "https://github.com/Samsen879/a303656/pull/3381"
+  },
+  {
+   "pr": 3398,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "GAP24",
+   "headline": "Every sufficiently large critical window contains actual norm pairs in each phase with negative original signed Brun weight at the prescribed growing cutoff.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "cutoff exponent ceiling",
+     "value": "1/84"
+    },
+    {
+     "name": "witness-count lower bound",
+     "value": "\\frac C{864}X^{1/6-14\\beta}"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2341
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "29a1ab1f97daf05f8bcf342268887bc92ef4c5ab",
+   "url": "https://github.com/Samsen879/a303656/pull/3398"
+  },
+  {
+   "pr": 3457,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "New endpoint transport and selector proofs, with a full point-B replay, tighten the all-real window cap and bring its onset earlier than the two-sevenths certificate.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "integer presentation of onset",
+     "value": "2^35260336405426684262264"
+    },
+    {
+     "name": "unrounded exponent",
+     "value": "(7/30)2^77"
+    },
+    {
+     "name": "strict fraction",
+     "value": "224201500981391/10^18"
+    },
+    {
+     "name": "cap improvement",
+     "value": "12,933"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2214,
+    2219,
+    3286
+   ],
+   "depends_on_external": [
+    "Wave 292 full mixed-tail theorem",
+    "A303656_R8_06_Replay.zip"
+   ],
+   "merged": false,
+   "head_sha": "337cbdaaecc50d16d571f14977f977f8d46f3803",
+   "url": "https://github.com/Samsen879/a303656/pull/3457"
+  },
+  {
+   "pr": 3536,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "PELL_JR",
+   "headline": "Fresh odd inert support for shift 34 on every actual progression makes JR4 equivalent to JR3 for each modulus and removes one fixed finite menu label.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "redundant shift",
+     "value": "34"
+    },
+    {
+     "name": "remaining hard shifts",
+     "value": "2, 6, 10"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "836925fcd701228b11ccfadc9731c90cf5fc2ea4",
+   "url": "https://github.com/Samsen879/a303656/pull/3536"
+  },
+  {
+   "pr": 3540,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "TRANSFER_DENSITY",
+   "headline": "A common Parseval budget and exact mod-8 operator advance the early global whole-window threshold and tighten the corresponding A-sharp cap.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "onset",
+     "value": "X>=2^71682264748427796"
+    },
+    {
+     "name": "strict cap",
+     "value": "224.253923505229 ppm"
+    },
+    {
+     "name": "cold replay stages",
+     "value": "27"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2060,
+    2214,
+    3286,
+    3523
+   ],
+   "depends_on_external": [
+    "Wave 292 raw-square, low-history, weighted AP and test-tail inputs",
+    "Bennett\u2013Martin\u2013O\u2019Bryant\u2013Rechnitzer, Corollary 1.7",
+    "R10-06 replay ZIP in SOURCES.json"
+   ],
+   "merged": false,
+   "head_sha": "9a78e5f3399be5d05f06c37ad9ba36d08a96295c",
+   "url": "https://github.com/Samsen879/a303656/pull/3540"
+  },
+  {
+   "pr": 3563,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "PELL_JR",
+   "headline": "Synchronized triple residues close the high-exponent charts and, with the low slices, prove that 34, 52 and 754 are the only original split labels above 32.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "complete split labels",
+     "value": "34,52,754"
+    },
+    {
+     "name": "high-exponent charts",
+     "value": "four"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3560,
+    3561,
+    3562
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "4aa5f66b167ed03eefc2000f4f4ecaa66a6d4e60",
+   "url": "https://github.com/Samsen879/a303656/pull/3563"
+  },
+  {
+   "pr": 3569,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "PELL_JR",
+   "headline": "An explicit cofinal tower has full order twice lcm(1,...,B), blocks every fixed panel, and forces any odd inert hard-shift witness beyond a growing threshold.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "tower full order",
+     "value": "2\u00b7lcm(1,\u2026,B)"
+    },
+    {
+     "name": "strict witness prime threshold",
+     "value": "2B-1"
+    },
+    {
+     "name": "replayed exact local orders",
+     "value": "9,592"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3563,
+    3564,
+    3565
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "d60451eee997c05a936afb636c46af5f9a0eefb5",
+   "url": "https://github.com/Samsen879/a303656/pull/3569"
+  },
+  {
+   "pr": 3570,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "D13",
+   "headline": "For either original zero-phase slot a given norm has at most one exact Gaussian lift, characterized by the signed stock, height and square conditions.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "local oriented exclusion modulus",
+     "value": "169"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3550
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "10735c66c4be74b6ab104a4b3ae01f8bc9554864",
+   "url": "https://github.com/Samsen879/a303656/pull/3570"
+  },
+  {
+   "pr": 3599,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "LEAN",
+   "headline": "The original square equation above the strict threshold has exactly three exponent pairs and their signed roots, with all low- and high-exponent cases proved.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "exponent pairs",
+     "value": "(2,2),(3,2),(6,2)"
+    },
+    {
+     "name": "strict shifts",
+     "value": "34,52,754"
+    },
+    {
+     "name": "signed roots",
+     "value": "\u00b130, \u00b1120, \u00b12850"
+    },
+    {
+     "name": "boundary shift",
+     "value": "32"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3580,
+    3584,
+    3589,
+    3591
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "f11183a12389ff8662b000f7310f55f533f279a4",
+   "url": "https://github.com/Samsen879/a303656/pull/3599"
+  },
+  {
+   "pr": 3622,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "LEAN",
+   "headline": "A general odd inert valuation obstructs a sum of two integer squares and excludes all strict split residuals on one refinement of a full-return progression.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "obstructed splits",
+     "value": "34, 52 and 754"
+    },
+    {
+     "name": "native origin",
+     "value": "347536890"
+    },
+    {
+     "name": "native step",
+     "value": "89256597474000"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3534,
+    3599,
+    3612,
+    3617
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "c8d3c85d4701985c003dc958411d345ad4f88966",
+   "url": "https://github.com/Samsen879/a303656/pull/3622"
+  },
+  {
+   "pr": 3661,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "GAP24",
+   "headline": "A native prime-norm crossing gives a lower bound on the absolute Gram cost even after the physical endpoints, Fourier signs and radial branches are paired.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "norm scale",
+     "value": "X^(2/5)"
+    },
+    {
+     "name": "absolute Gram lower scale",
+     "value": "H\u00b2/log\u00b2 X"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3653
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "dfb83b9b3512e77bf84b1c21252cd0271922e328",
+   "url": "https://github.com/Samsen879/a303656/pull/3661"
+  },
+  {
+   "pr": 3678,
+   "in_spine": true,
+   "status": "SPINE_CANDIDATE",
+   "route": "LEAN",
+   "headline": "At every original Pell modulus y_m with m at least two, the full matrix returns exactly at multiples of 2m, including an actual exact native order.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "minimal supported index",
+     "value": "m\u22652"
+    },
+    {
+     "name": "native exact order",
+     "value": "23782"
+    },
+    {
+     "name": "native index",
+     "value": "529409247004"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3663,
+    3673
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "7e56ff680539c5a088e8c1aba18a5912c332e295",
+   "url": "https://github.com/Samsen879/a303656/pull/3678"
+  },
+  {
+   "pr": 367,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Selecting the smaller of two five-row variance certificates for each literal seed improves the exact exceptional-density ceiling in the aggregate and every fixed slice.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "overall ceiling",
+     "value": "224885250841757/10^18"
+    },
+    {
+     "name": "fixed-slice ceiling",
+     "value": "227577731963248/10^18"
+    },
+    {
+     "name": "seed addresses per slice",
+     "value": "3,220,063"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    208,
+    212,
+    340,
+    357,
+    360
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+   "url": "https://github.com/Samsen879/a303656/pull/367"
+  },
+  {
+   "pr": 376,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "An explicit reciprocal-order tail bounds the Haar Fourier energy omitted by a finite Gaussian congruence profile for both native families.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    197,
+    208
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "df3852b31db99d9a601c8759fdbfc0919dbe5885",
+   "url": "https://github.com/Samsen879/a303656/pull/376"
+  },
+  {
+   "pr": 380,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Integrating conditional split-kernel inverse moments yields a cube-root loss in the actual squared-error input to a finite-window zero-event bound.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    374
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "f8485e63239610e94efaef24d263f73537dad0f9",
+   "url": "https://github.com/Samsen879/a303656/pull/380"
+  },
+  {
+   "pr": 631,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "BOOLEAN_SIEVE",
+   "headline": "Inverse-energy and composite Vaughan estimates give a power saving for the full fixed positive exponent simplex of selected singleton routes.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "power saving range",
+     "value": "\\delta<\\epsilon/24"
+    },
+    {
+     "name": "one versus one saving range",
+     "value": "\\delta<\\epsilon/640"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    604,
+    625
+   ],
+   "depends_on_external": [
+    "Vaughan identity",
+    "Weil prime-modulus bound",
+    "Fouvry\u2013Kowalski\u2013Michel trace-function bound"
+   ],
+   "merged": false,
+   "head_sha": "15b17c86cb1cd719113b8a039d00e4c89439f71b",
+   "url": "https://github.com/Samsen879/a303656/pull/631"
+  },
+  {
+   "pr": 642,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "BOOLEAN_SIEVE",
+   "headline": "All root assignments on the selected cores retain a negative main term, whose magnitude is reduced by explicit small-prime extension refunds.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "core tail magnitude",
+     "value": "-\\Theta(X/\\log X)"
+    },
+    {
+     "name": "extended-family tail magnitude",
+     "value": "-\\Theta(X/(\\log X\\log\\log X))"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    628,
+    634,
+    639
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "209e96323b71e61545908a2b2a31421ac2ea83d0",
+   "url": "https://github.com/Samsen879/a303656/pull/642"
+  },
+  {
+   "pr": 1174,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "A stop-loss correction using the exact marker-43 conditional mean sharpens the original five-row inverse moment and improves the full zero-event caps.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "overall upper bound",
+     "unit": "ppm",
+     "value": "224.883859964835"
+    },
+    {
+     "name": "fixed-slice upper bound",
+     "unit": "ppm",
+     "value": "227.576361000963"
+    },
+    {
+     "name": "marker",
+     "value": "43"
+    },
+    {
+     "name": "fixed slices",
+     "value": "216"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    212,
+    367,
+    1170
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "4cdf769f052c159a84baeed12cc673a5a8f04725",
+   "url": "https://github.com/Samsen879/a303656/pull/1174"
+  },
+  {
+   "pr": 1177,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "The largest convex minorant of the envelope gap gives a safe joint marker cut and an exact strict gain on the named native seed.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "seed address",
+     "value": "566731091"
+    },
+    {
+     "name": "old rounded score",
+     "value": "23274095035629925"
+    },
+    {
+     "name": "joint rounded score",
+     "value": "23274082968842353"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    367,
+    1174
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "d287b230ec84ce2b5ee4de55316ba8538bb95ec4",
+   "url": "https://github.com/Samsen879/a303656/pull/1177"
+  },
+  {
+   "pr": 1464,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "A frozen overlay uses 156 strict four-marker address improvements to reproject and reduce both asymptotic integer caps over all 216 slices.",
+   "claim_type": "FINITE",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "overall upper bound",
+     "unit": "ppm",
+     "value": "224.883760290295"
+    },
+    {
+     "name": "fixed-slice upper bound",
+     "unit": "ppm",
+     "value": "227.576254883171"
+    },
+    {
+     "name": "improved addresses",
+     "value": "156"
+    },
+    {
+     "name": "improved slices",
+     "value": "159"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    1454,
+    1455
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "e77824bdbf86e2c0d1175545f5f57a15c7c1f218",
+   "url": "https://github.com/Samsen879/a303656/pull/1464"
+  },
+  {
+   "pr": 1482,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "An early reveal of row 271 preserves the crossed conditional factors and gives both a native progression certificate and a tighter three-address all-slice overlay.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "overall upper bound",
+     "unit": "ppm",
+     "value": "224.883759935741"
+    },
+    {
+     "name": "fixed-slice upper bound",
+     "unit": "ppm",
+     "value": "227.576254529890"
+    },
+    {
+     "name": "moved factor",
+     "value": "73575/73441"
+    },
+    {
+     "name": "native progression cap",
+     "value": "23233606479743827/10^{20}"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    166,
+    208,
+    212,
+    238,
+    367,
+    1174,
+    1464,
+    1475
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "8d09e58f9e8f091f3a61c77affbb75620ca06fca",
+   "url": "https://github.com/Samsen879/a303656/pull/1482"
+  },
+  {
+   "pr": 1488,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Reprojecting by each frozen winner\u2019s phase and exact live count reduces the global caps and certifies the minimum live count over every physical address.",
+   "claim_type": "FINITE",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "overall upper bound",
+     "unit": "ppm",
+     "value": "224.242608288273"
+    },
+    {
+     "name": "fixed-slice upper bound",
+     "unit": "ppm",
+     "value": "226.930459504061"
+    },
+    {
+     "name": "physical slice addresses",
+     "value": "695,533,608"
+    },
+    {
+     "name": "winner types",
+     "value": "4,232"
+    },
+    {
+     "name": "minimum live count",
+     "value": "1095"
+    },
+    {
+     "name": "addresses at the minimum",
+     "value": "18,861"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    208,
+    212,
+    367,
+    1174,
+    1484
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "52a45c62a70c9ea889cac0c9e3dbee2237d4671d",
+   "url": "https://github.com/Samsen879/a303656/pull/1488"
+  },
+  {
+   "pr": 1522,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "A single early-veto CRT formula reproduces the frozen winner projections across the entire stated physical-address phase and checks a second winner control.",
+   "claim_type": "FINITE",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "phase 0,0 physical addresses",
+     "value": "3,220,063"
+    },
+    {
+     "name": "remaining first-two-row signatures",
+     "value": "10"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    367
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "71f50cfcac66c225b66aa1b789e0ac0027804eca",
+   "url": "https://github.com/Samsen879/a303656/pull/1522"
+  },
+  {
+   "pr": 1560,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "An order-truncated reference modulus yields effective actual-window caps for every mod-216 class and for the whole interval.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "threshold",
+     "value": "2^(Q^4)"
+    },
+    {
+     "name": "parameter",
+     "value": "2^400"
+    },
+    {
+     "name": "whole-window target",
+     "unit": "ppm",
+     "value": "224.21"
+    },
+    {
+     "name": "per-slice target",
+     "unit": "ppm",
+     "value": "226.89"
+    },
+    {
+     "name": "whole-window bound",
+     "unit": "ppm",
+     "value": "224.205027299178"
+    },
+    {
+     "name": "per-slice bound",
+     "unit": "ppm",
+     "value": "226.888965867679"
+    }
+   ],
+   "verification": "INDEPENDENT_REPLAY",
+   "verification_refs": [
+    "#787 Wave 117"
+   ],
+   "depends_on_prs": [
+    374,
+    376,
+    380,
+    1529,
+    1534,
+    1548
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "376fa9986285fa1a6bc3cbc0725478ebe3096f89",
+   "url": "https://github.com/Samsen879/a303656/pull/1560"
+  },
+  {
+   "pr": 1592,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Arithmetic period bounds remove an exponential layer from the sufficient real-window threshold while retaining the three relaxed caps from the previous certificate.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "threshold",
+     "value": "2^(2^1280)"
+    },
+    {
+     "name": "even cap",
+     "unit": "ppm",
+     "value": "225.004953862798"
+    },
+    {
+     "name": "odd cap",
+     "unit": "ppm",
+     "value": "226.889986320740"
+    },
+    {
+     "name": "overall cap",
+     "unit": "ppm",
+     "value": "224.205091256709"
+    }
+   ],
+   "verification": "INDEPENDENT_REPLAY",
+   "verification_refs": [
+    "#787 Wave 124"
+   ],
+   "depends_on_prs": [
+    197,
+    208,
+    376,
+    1529,
+    1534,
+    1560,
+    1589
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "27496280c675f3af9ed72a1aeb078505c6a8a8a2",
+   "url": "https://github.com/Samsen879/a303656/pull/1592"
+  },
+  {
+   "pr": 1616,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "The signed physical-window first moment improves all three effective exception caps via a soft threshold at a lower symbolic stopping threshold.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "threshold",
+     "value": "2^(2^1209)"
+    },
+    {
+     "name": "overall cap",
+     "unit": "ppm",
+     "value": "224.203537299180"
+    },
+    {
+     "name": "odd cap",
+     "unit": "ppm",
+     "value": "226.888475867680"
+    },
+    {
+     "name": "even cap",
+     "unit": "ppm",
+     "value": "225.003356400802"
+    }
+   ],
+   "verification": "INDEPENDENT_REPLAY",
+   "verification_refs": [
+    "#787 Wave 128"
+   ],
+   "depends_on_prs": [
+    1589,
+    1592
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "a164aa50b5a50b47ff4acd3345e9885ed4f685de",
+   "url": "https://github.com/Samsen879/a303656/pull/1616"
+  },
+  {
+   "pr": 1625,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "A dyadic and Euler-product decomposition bounds the complete omitted Gaussian energy and sharpens the actual finite-window caps at the same threshold.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "omitted energy bound",
+     "value": "1441/w"
+    },
+    {
+     "name": "old energy bound",
+     "value": "117180/w"
+    },
+    {
+     "name": "overall cap",
+     "unit": "ppm",
+     "value": "224.202377299180"
+    },
+    {
+     "name": "odd cap",
+     "unit": "ppm",
+     "value": "226.887315867680"
+    },
+    {
+     "name": "even cap",
+     "unit": "ppm",
+     "value": "225.002196400802"
+    },
+    {
+     "name": "threshold",
+     "value": "2^(2^1209)"
+    }
+   ],
+   "verification": "INDEPENDENT_REPLAY",
+   "verification_refs": [
+    "#787 Wave 130"
+   ],
+   "depends_on_prs": [
+    376,
+    1592,
+    1616
+   ],
+   "depends_on_external": [
+    "Rosser\u2013Schoenfeld Theorem 8 corollary"
+   ],
+   "merged": false,
+   "head_sha": "642af7b9a6620411176f470f5a05f37e335095c5",
+   "url": "https://github.com/Samsen879/a303656/pull/1625"
+  },
+  {
+   "pr": 1642,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "RANK7",
+   "headline": "The fixed sextic has a rational-function norm exactly when its genus-sixteen anti-invariant divisor class passes a Picard test and C is a Gaussian norm.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "genus",
+     "value": "16"
+    },
+    {
+     "name": "harmless extra prime",
+     "value": "863"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    1638
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "207892f0ae12d3948dc48536156de7716e1f02d7",
+   "url": "https://github.com/Samsen879/a303656/pull/1642"
+  },
+  {
+   "pr": 1691,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "LOCAL_POSITIVITY",
+   "headline": "Shared-ancestor compression proves that no finite native panel with at most ten active simultaneous Wieferich rows can go extinct, even with arbitrarily many ordinary rows.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "guaranteed active special rows",
+     "value": "\u5341\u6761"
+    },
+    {
+     "name": "terminal rejection bound",
+     "value": "\\frac{217}{225}<1"
+    },
+    {
+     "name": "maximum terminal rows",
+     "value": "\u5341\u4e8c\u6761"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "01d29ebb02c095a59d8d868257895d7cca05dd7d",
+   "url": "https://github.com/Samsen879/a303656/pull/1691"
+  },
+  {
+   "pr": 1769,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Actual endpoint counts establish a moving first-moment coefficient transfer for genuine and truncated counts up to conductor (log X)^B with fixed 0<B<1.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [],
+   "verification": "NONE",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [
+    "Tenenbaum, Introduction to Analytic and Probabilistic Number Theory, \u00a7\u00a7II.5 and II.8 (DOI 10.1090/gsm/163)",
+    "Siegel, lower bound for real Dirichlet L-functions"
+   ],
+   "merged": false,
+   "head_sha": "5585f687029d75e88a84d11bb6894dd22985128e",
+   "url": "https://github.com/Samsen879/a303656/pull/1769"
+  },
+  {
+   "pr": 1810,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "BOOLEAN_SIEVE",
+   "headline": "Inverse-rectangle completion removes the Y/X loss on a positive fraction of native pairs, and deduplication gives the claimed lower bound for distinct genuine targets.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "short-window mass scale",
+     "value": "\\gg Y"
+    },
+    {
+     "name": "deduplication exponent",
+     "value": "2\\log 2+\\epsilon"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    1800,
+    1803,
+    1807
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "4ff5ba8ad8f1c61d34d16da545048a3d1634cea9",
+   "url": "https://github.com/Samsen879/a303656/pull/1810"
+  },
+  {
+   "pr": 1814,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "BOOLEAN_SIEVE",
+   "headline": "Truncating to logarithmically many constructed lattice lines loses almost all representation mass; typical weighted mass occurs at a higher multiplicity scale.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "low-line mass saving exponent",
+     "value": "1/16"
+    },
+    {
+     "name": "weighted multiplicity exponent",
+     "value": "2 log 2"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    1803,
+    1810
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "b502b67fbb540b99115a9829433fc207cced6870",
+   "url": "https://github.com/Samsen879/a303656/pull/1814"
+  },
+  {
+   "pr": 2057,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "The finite shifted-Cantelli bridge pays complete mixed conductors and actual lattice endpoints to bound every real window from 2^(2^174).",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "first sufficient onset",
+     "value": "2^(2^174)"
+    },
+    {
+     "name": "strict first cap",
+     "unit": "ppm",
+     "value": "224.202369437801"
+    },
+    {
+     "name": "tighter cap onset",
+     "value": "2^(2^178)"
+    },
+    {
+     "name": "strict tighter cap",
+     "unit": "ppm",
+     "value": "224.202168635953"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    197,
+    208,
+    1529,
+    1548,
+    1592,
+    1629
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "44316a4502ed45df8908caa74749ac0c0664dcf1",
+   "url": "https://github.com/Samsen879/a303656/pull/2057"
+  },
+  {
+   "pr": 2077,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Absorbing the small-mean correction into the reciprocal majorant allows a 23/4 larger threshold and a certified actual-window onset at exponent 135.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "threshold multiplier",
+     "value": "23/4"
+    },
+    {
+     "name": "sufficient onset",
+     "value": "2^(2^135)"
+    },
+    {
+     "name": "strict cap",
+     "unit": "ppm",
+     "value": "224.202294756853"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2057,
+    2060,
+    2066,
+    2073
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "5f185f872d60bcf0a21708edd9cb3858251b1278",
+   "url": "https://github.com/Samsen879/a303656/pull/2077"
+  },
+  {
+   "pr": 2085,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Sharper marked-prime packing and added reference prime depths with unchanged prime support certify the real-window bound from exponent 123.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "sufficient onset",
+     "value": "2^(2^123)"
+    },
+    {
+     "name": "strict cap",
+     "unit": "ppm",
+     "value": "224.202367352581"
+    },
+    {
+     "name": "tighter gate exponent",
+     "value": "125"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2057,
+    2060,
+    2077,
+    2081
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "e56e0dc5c71d01d79f741618a28e33866f2c753a",
+   "url": "https://github.com/Samsen879/a303656/pull/2085"
+  },
+  {
+   "pr": 2485,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Separate terminal and anchor cutoffs preserve the literal signed projection and move the physical whole-window onset to L=2 with looser bounds.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "onset",
+     "value": "2^{2^{51}}"
+    },
+    {
+     "name": "safe cap",
+     "unit": "ppm",
+     "value": "224.426685865578"
+    },
+    {
+     "name": "physical cap",
+     "unit": "ppm",
+     "value": "224.416924055231"
+    },
+    {
+     "name": "terminal cutoff",
+     "value": "2^{49}"
+    },
+    {
+     "name": "anchor cutoff",
+     "value": "2^{50}"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2401,
+    2478
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "fca0f3d31af9a43bb4e709f089752aec8c670666",
+   "url": "https://github.com/Samsen879/a303656/pull/2485"
+  },
+  {
+   "pr": 2526,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Actual additive fibres give coefficient one on first-cycle prefixes and the mod-349 family, and uniform 9/8 pays the original fixed-onset whole window.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "uniform coefficient",
+     "value": "9/8"
+    },
+    {
+     "name": "first-cycle coefficient",
+     "value": "1"
+    },
+    {
+     "name": "special projection modulus",
+     "value": "349"
+    },
+    {
+     "name": "safe cap",
+     "unit": "%",
+     "value": "14.2057755979009377"
+    },
+    {
+     "name": "physical cap",
+     "unit": "%",
+     "value": "14.2025638256370346"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2525
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "9c6256023abadb4b874075004bc69ee6884b20ba",
+   "url": "https://github.com/Samsen879/a303656/pull/2526"
+  },
+  {
+   "pr": 2550,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Rearranging actual single-order, joint-order and prime capacities together lowers both L20 exception bounds below ten percent on every real dyadic window from the same cutoff.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "safe numerator",
+     "unit": "1/10^18",
+     "value": "98747708766831993"
+    },
+    {
+     "name": "physical numerator",
+     "unit": "1/10^18",
+     "value": "98715591044192962"
+    },
+    {
+     "name": "nonzero-displacement tail payment",
+     "unit": "1/10^24",
+     "value": "673005679032534044"
+    },
+    {
+     "name": "onset",
+     "value": "2^{2^{30}}"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2516,
+    2545
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "a504a6f23a88e01c62ad47e672f1009bacb872a4",
+   "url": "https://github.com/Samsen879/a303656/pull/2550"
+  },
+  {
+   "pr": 2558,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Removing a common monomial from the joint Vandermonde strengthens the exact safe and physical L20 caps at the same double-exponential onset.",
+   "claim_type": "FINITE",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "physical cap percent",
+     "value": "8.8850775583536412"
+    },
+    {
+     "name": "safe cap percent",
+     "value": "8.8882893306175443"
+    },
+    {
+     "name": "onset",
+     "value": "2^{2^{30}}"
+    },
+    {
+     "name": "used capacity coefficient",
+     "value": "2.008"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2556
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "ee2d3836eb073a375bb071ed6b11903d15fc1183",
+   "url": "https://github.com/Samsen879/a303656/pull/2558"
+  },
+  {
+   "pr": 2602,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "H91",
+   "headline": "The original primitive Pell branch forces an offset-independent sum-of-two-squares condition, vetoing a whole subprogression of the all-gates-positive address.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "exact veto prime",
+     "value": "1954987"
+    },
+    {
+     "name": "removed fraction of stated passing phase",
+     "value": "1/1559"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2598
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "d8960315cc51d78c4080fa1846d15fa7d7b42083",
+   "url": "https://github.com/Samsen879/a303656/pull/2602"
+  },
+  {
+   "pr": 2623,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "A protected base-three band removes additional full towers while keeping the marked factors and certifying an earlier all-real onset.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "all-real onset X",
+     "value": "2^769856518"
+    },
+    {
+     "name": "safe strict ceiling",
+     "value": "8.7961927757742130%"
+    },
+    {
+     "name": "physical strict ceiling",
+     "value": "8.7931423271211275%"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2614
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "6158cb21dc90a036e1ca2f34ae3afcf9071a33d4",
+   "url": "https://github.com/Samsen879/a303656/pull/2623"
+  },
+  {
+   "pr": 2637,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Low-frequency square transfer and a paid Fourier tail recover the full weighted raw square even when its modulus exceeds the window size.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "all-real onset X",
+     "value": "2^293000000"
+    },
+    {
+     "name": "safe strict ceiling",
+     "value": "20.1406632677868988%"
+    },
+    {
+     "name": "physical strict ceiling",
+     "value": "20.1353924148355917%"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2623,
+    2631,
+    2634
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "67ee32648cffd8ed4fd929fecf1aaf3f8f3c3b81",
+   "url": "https://github.com/Samsen879/a303656/pull/2637"
+  },
+  {
+   "pr": 2690,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "A completed-cycle conditional cap reprices each actual retained rank increment once and sharply lowers the ceiling at the same onset.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "all-real onset X",
+     "value": "2^79000000"
+    },
+    {
+     "name": "safe strict ceiling",
+     "value": "66.5815743233922120%"
+    },
+    {
+     "name": "physical strict ceiling",
+     "value": "66.5705516773840341%"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2676
+   ],
+   "depends_on_external": [
+    "Pinned replay_L20_ranked.py retained-rank input"
+   ],
+   "merged": false,
+   "head_sha": "861f2a00b58cdc32c7c99a04b51c533883082562",
+   "url": "https://github.com/Samsen879/a303656/pull/2690"
+  },
+  {
+   "pr": 2691,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "D13",
+   "headline": "Dual modular products and three literal divisor checks exclude the qp3 sector whose known part contains f20, where height allows at most one unknown prime.",
+   "claim_type": "FINITE",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "phase and order lanes",
+     "value": "83"
+    },
+    {
+     "name": "terminal factors in products",
+     "value": "7485"
+    },
+    {
+     "name": "direct divisor tests",
+     "value": "three"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2608
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "34e9a45740dab59c18303239e30d568f2b555aa5",
+   "url": "https://github.com/Samsen879/a303656/pull/2691"
+  },
+  {
+   "pr": 2698,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Counting both axis period bounds on each actual conductor certifies a joint rank credit beyond the separate marginal credits.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "all-real onset X",
+     "value": "2^79000000"
+    },
+    {
+     "name": "safe strict ceiling",
+     "value": "56.1775279270377071%"
+    },
+    {
+     "name": "physical strict ceiling",
+     "value": "56.1665052810295292%"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2458,
+    2694
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "77709f056ad5154a0bcb567781df17bcbbe9fdfc",
+   "url": "https://github.com/Samsen879/a303656/pull/2698"
+  },
+  {
+   "pr": 2743,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "A certified joint collision series and one-sided lattice pair correlation give an unconditional lower support density exceeding 1.3429 percent for ordinary witnesses.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "strict support lower bound",
+     "value": "13429/10^6"
+    },
+    {
+     "name": "prefix modulus cutoff",
+     "value": "4096"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "6f5aad1815b826f6b96ba0c25ba2a1d3d728b1b4",
+   "url": "https://github.com/Samsen879/a303656/pull/2743"
+  },
+  {
+   "pr": 2757,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "D13",
+   "headline": "Paired exact engines close the complete original low-s j=12 phase with stock gcd one in every signed window.",
+   "claim_type": "FINITE",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "closed signed windows",
+     "value": "74"
+    },
+    {
+     "name": "newly closed signed windows",
+     "value": "69"
+    },
+    {
+     "name": "closed blocks",
+     "value": "555"
+    },
+    {
+     "name": "terminal addresses",
+     "value": "87,012,084"
+    },
+    {
+     "name": "other inherited intervals",
+     "value": "759"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2691,
+    2719,
+    2753
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "1f6e8c7e1b17e6c2e4c2aca395774fa748e42a10",
+   "url": "https://github.com/Samsen879/a303656/pull/2757"
+  },
+  {
+   "pr": 2776,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Summing the individual even-gap residue formulas gives three convergent mod-three second moments and strengthens the ordinary classwise support bound.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "strict support liminf floor",
+     "value": "87.494055%"
+    },
+    {
+     "name": "previous strict floor",
+     "value": "86.476316661%"
+    },
+    {
+     "name": "classes",
+     "value": "3"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2743,
+    2760,
+    2765,
+    2768,
+    2770,
+    2773
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "c93b4a5ab82d6ca38f82d427d6554d19de0cef3e",
+   "url": "https://github.com/Samsen879/a303656/pull/2776"
+  },
+  {
+   "pr": 2778,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "Physical norm halving refines the mod-three result into six limiting second moments, with odd budgets obtained as signed coefficient differences.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "classes",
+     "value": "6"
+    },
+    {
+     "name": "class zero upper bound",
+     "value": "0.048967503332"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2743,
+    2759,
+    2765,
+    2768,
+    2770,
+    2773,
+    2776
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "672e6ac1a2852f451a1a8259c4df73301987ce0c",
+   "url": "https://github.com/Samsen879/a303656/pull/2778"
+  },
+  {
+   "pr": 2788,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "The joint mod-fifteen fixed-pair coefficients yield all fifteen limiting residue moments and improve the constrained ordinary support certificate.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "support liminf floor",
+     "value": "88.48644002%"
+    },
+    {
+     "name": "relaxation optimum bracket",
+     "value": "[0.8848644002, 0.8848644034]"
+    },
+    {
+     "name": "classes",
+     "value": "15"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2743,
+    2780,
+    2784
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "9f65ef1cf94edd0835b197f8437d0322f8406419",
+   "url": "https://github.com/Samsen879/a303656/pull/2788"
+  },
+  {
+   "pr": 2881,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "CLASS8_Q4",
+   "headline": "A nonnegative retained-mass prefix bound pays the q=22 block and bridges it to the already certified higher class-eight blocks.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "all-real onset X",
+     "value": "2^(2^22)"
+    },
+    {
+     "name": "strict uniform class support floor",
+     "value": "86.82408084%"
+    },
+    {
+     "name": "strict q=22 class support floor",
+     "value": "86.87144513%"
+    },
+    {
+     "name": "q=22 deletion allowance",
+     "value": "4.80424e-9"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2878
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "05418c8c71787b4f2ba3fb958c49f4f2840240c9",
+   "url": "https://github.com/Samsen879/a303656/pull/2881"
+  },
+  {
+   "pr": 2972,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "CLASS8_Q4",
+   "headline": "Typed near and far charges give both original cuts strict comparison from 2^8192 and a stronger support floor inside each cut\u2019s own early block.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "joint onset exponent",
+     "value": "8192"
+    },
+    {
+     "name": "uniform class support floor",
+     "value": "87.15493516%"
+    },
+    {
+     "name": "own early-block support floor",
+     "value": "87.63765077%"
+    }
+   ],
+   "verification": "INDEPENDENT_REPLAY",
+   "verification_refs": [
+    "#2978"
+   ],
+   "depends_on_prs": [
+    2967
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "2bf5d805c45d6b1613f7f7298ffa2747bcea1299",
+   "url": "https://github.com/Samsen879/a303656/pull/2972"
+  },
+  {
+   "pr": 2976,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "CLASS8_Q4",
+   "headline": "Coupling the terminal marks and using a common signed normalization moves the actual comparator to 2^4096 and the joint certificate to 2^6144.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "comparison onset exponent",
+     "value": "4096"
+    },
+    {
+     "name": "joint onset exponent",
+     "value": "6144"
+    },
+    {
+     "name": "joint class support floor",
+     "value": "87.04178480%"
+    },
+    {
+     "name": "new signed prefix lower endpoint",
+     "value": "0.000006503110353358"
+    }
+   ],
+   "verification": "INDEPENDENT_REPLAY",
+   "verification_refs": [
+    "#2983"
+   ],
+   "depends_on_prs": [
+    2972
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "4fa2e2498a6950b401cd64a0b82f40b8e56b983c",
+   "url": "https://github.com/Samsen879/a303656/pull/2976"
+  },
+  {
+   "pr": 3016,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "D13",
+   "headline": "The last lane-14 tile completes the block-33 fold; together the three whole factor covers exclude the original fixed-U j=9 signed window (1,17).",
+   "claim_type": "FINITE",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "new addresses",
+     "value": "63,910,216"
+    },
+    {
+     "name": "block 33 addresses",
+     "value": "10,711,829,063"
+    },
+    {
+     "name": "receipts",
+     "value": "160"
+    },
+    {
+     "name": "receiver",
+     "value": "1694572635"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2957,
+    2968,
+    2970,
+    2984,
+    2988,
+    3013
+   ],
+   "depends_on_external": [
+    "D13_fixed_U_mixed_q_order_caps.zip"
+   ],
+   "merged": false,
+   "head_sha": "1a43c693f52966548e453250017e3fd3d3be2db7",
+   "url": "https://github.com/Samsen879/a303656/pull/3016"
+  },
+  {
+   "pr": 3021,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "D13",
+   "headline": "Exact subset tests transfer the earlier unit covers to 14 more of the original 74 low-s keys, narrowing 43 of the 54 still open.",
+   "claim_type": "FINITE",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "total keys",
+     "value": "74"
+    },
+    {
+     "name": "prior closures",
+     "value": "1"
+    },
+    {
+     "name": "originally empty",
+     "value": "5"
+    },
+    {
+     "name": "new exclusions",
+     "value": "14"
+    },
+    {
+     "name": "open",
+     "value": "54"
+    },
+    {
+     "name": "narrowed",
+     "value": "43"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3016
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "afce35094cbf8d84491ebf1eda56d9ed6b516f84",
+   "url": "https://github.com/Samsen879/a303656/pull/3021"
+  },
+  {
+   "pr": 3039,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "GAP24",
+   "headline": "The two-prime surviving contribution has a logarithmic saving, completing one native balanced bulk band when combined with the two companion projection estimates.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "dyadic bound",
+     "value": "H/L\u00b2"
+    },
+    {
+     "name": "band scale",
+     "value": "N=X/(256B)"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3015,
+    3032,
+    3034
+   ],
+   "depends_on_external": [
+    "Nair\u2013Tenenbaum, Short sums of certain arithmetic functions, Corollary 3"
+   ],
+   "merged": false,
+   "head_sha": "ac0d2d706367cb8e181bb64ebb42244d54df0749",
+   "url": "https://github.com/Samsen879/a303656/pull/3039"
+  },
+  {
+   "pr": 3054,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "GAP24",
+   "headline": "Splitting by top and endpoint norms extends the balanced bulk signed bound to a cutoff that falls below the earlier threshold by a growing factor.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "extended cutoff",
+     "value": "N0 2^(-floor(sqrt(L)/(1+log L)))"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3039,
+    3047,
+    3049
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "8afff655f5a3aa97f33b0d493dc263dbdce3ddbe",
+   "url": "https://github.com/Samsen879/a303656/pull/3054"
+  },
+  {
+   "pr": 3058,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "GAP24",
+   "headline": "Pooling near marks by physical displacement after summing the signed interval yields a power-scale cutoff for clipped balanced bulk frequency intervals.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "cutoff power",
+     "value": "-1/12"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3054
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "e0357cd5461c5734fddc17a440846d15025556fb",
+   "url": "https://github.com/Samsen879/a303656/pull/3058"
+  },
+  {
+   "pr": 3062,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "GAP24",
+   "headline": "An affine bottom-pivot completion and shared-conductor incidence move the entire clipped balanced bulk bound down to the turning-scale frequency.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "lower cutoff",
+     "value": "X^(1/6)"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3054,
+    3058
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "6b060c3cdd301d9a0aef3e6f5158d8e5b915f388",
+   "url": "https://github.com/Samsen879/a303656/pull/3062"
+  },
+  {
+   "pr": 3092,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "GAP24",
+   "headline": "In each original phase a native critical-window row makes low-occupancy anchored contributions reinforce despite complete-period cancellation.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2276,
+    2353,
+    3032,
+    3076
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "d7d3615b041e8bff950fdd47752bbbe0b0cf4fcd",
+   "url": "https://github.com/Samsen879/a303656/pull/3092"
+  },
+  {
+   "pr": 3106,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "GAP24",
+   "headline": "A tangency-graded affine mesh improves the interval length needed for the original bulk signed mean while retaining the literal endpoint atoms.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "previous start length",
+     "value": "GX^(229/256)"
+    },
+    {
+     "name": "new start length",
+     "value": "GX^(17/20)"
+    },
+    {
+     "name": "signed mean",
+     "value": "O(H/(L\u00b2G))"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3062,
+    3099,
+    3102
+   ],
+   "depends_on_external": [
+    "Vaaler trigonometric approximation",
+    "Weil\u2013Estermann completion bound"
+   ],
+   "merged": false,
+   "head_sha": "c153f64423634d488cee8471364a8e9346dd98a5",
+   "url": "https://github.com/Samsen879/a303656/pull/3106"
+  },
+  {
+   "pr": 3113,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "GAP24",
+   "headline": "The original centered variance on short start intervals reduces to a middle band of distinct-row overlaps, with a native obstruction to uniform termwise saving.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "second moment",
+     "value": "O(H\u00b2/L\u2074)"
+    },
+    {
+     "name": "minimum start length",
+     "value": "X^(17/20)"
+    },
+    {
+     "name": "middle-band reduction error",
+     "value": "O(H\u00b2/(L\u2074 loglog X))"
+    }
+   ],
+   "verification": "INDEPENDENT_REPLAY",
+   "verification_refs": [
+    "#3119"
+   ],
+   "depends_on_prs": [
+    3080,
+    3092,
+    3099,
+    3106
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "3228d51382f0d1e7d4722868ac775edf40dff9b3",
+   "url": "https://github.com/Samsen879/a303656/pull/3113"
+  },
+  {
+   "pr": 3132,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "GAP24",
+   "headline": "Native first masses have a fixed residue ratio, but comparison models show that those masses and available short upper counts cannot determine the sign of the overlap correction.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "first-mass ratio",
+     "value": "2:2:1"
+    },
+    {
+     "name": "flat overlap ratio",
+     "value": "8"
+    },
+    {
+     "name": "pulsed overlap ratio",
+     "value": "24/11"
+    },
+    {
+     "name": "threshold",
+     "value": "4"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3092,
+    3106,
+    3113,
+    3127
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "ca4b56c3dc01726c726a6a0629daf848607d4f17",
+   "url": "https://github.com/Samsen879/a303656/pull/3132"
+  },
+  {
+   "pr": 3138,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "GAP24",
+   "headline": "A joint rational completion improves the single-anchor error and bounds normalized variance at a longer window scale, leaving separated pivots and distinct anchors at critical width.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "anchor-error exponent",
+     "value": "5/6"
+    },
+    {
+     "name": "long normalized variance bound",
+     "value": "9/112+o(1)"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3092,
+    3106,
+    3113,
+    3132
+   ],
+   "depends_on_external": [
+    "Weil bounds for complete rational exponential sums"
+   ],
+   "merged": false,
+   "head_sha": "bce5f7c549e553c146767cf6ebda51559988a974",
+   "url": "https://github.com/Samsen879/a303656/pull/3138"
+  },
+  {
+   "pr": 3144,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "D13",
+   "headline": "The exact mod-227 sieve and original depth-one and stock checks retire (193,1) and (17,1), leaving the final two keys.",
+   "claim_type": "FINITE",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "stock tests",
+     "value": "8,039"
+    }
+   ],
+   "verification": "INDEPENDENT_REPLAY",
+   "verification_refs": [
+    "#3151 (historical mod-227 replay)"
+   ],
+   "depends_on_prs": [
+    3134
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "b3031fab2bbddced4ebc673fb05d6ef6567f410f",
+   "url": "https://github.com/Samsen879/a303656/pull/3144"
+  },
+  {
+   "pr": 3145,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "GAP24",
+   "headline": "Large common pivot divisors and anchor-divisible pivots give only smaller-order absolute residual covariance, while a native example retains resonance at small shared digits.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "large common pivot threshold",
+     "value": "X^{1/6+\\delta}"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3080,
+    3106,
+    3113,
+    3138
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "879ae7b229c4e38abbaaadb4b91383475042ea5d",
+   "url": "https://github.com/Samsen879/a303656/pull/3145"
+  },
+  {
+   "pr": 3160,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "LEAN",
+   "headline": "Lean derives the exact factor split and signed menu entry under stated premises, locating the unproved low-s cutoff for a general source bridge.",
+   "claim_type": "CONDITIONAL",
+   "conditions": [
+    "Original witness-to-divisor and signed j=9 transfer",
+    "Exact stock split and coprimality, including gcd(e,C)=1",
+    "Low-s bound gcd(e,P) at most 1588372 and complete divisor menus, for menu membership"
+   ],
+   "key_numbers": [
+    {
+     "name": "low-s cutoff",
+     "value": "1588372"
+    },
+    {
+     "name": "single-prime s bound",
+     "value": "471315330545295571"
+    },
+    {
+     "name": "menu factors",
+     "value": "37"
+    },
+    {
+     "name": "menu keys",
+     "value": "74"
+    },
+    {
+     "name": "audit declarations",
+     "value": "14"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2757,
+    3016,
+    3021
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "7f4fcbd2d1a17841103352d412e22f741f5f0928",
+   "url": "https://github.com/Samsen879/a303656/pull/3160"
+  },
+  {
+   "pr": 3165,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "LEAN",
+   "headline": "The high-s complement reduces to exactly one residual prime per surviving original candidate, with a Lean-checked quotient and square interface.",
+   "claim_type": "CONDITIONAL",
+   "conditions": [
+    "Archived exact lower bound on every residual prime",
+    "Pure-F exclusion establishing u>1",
+    "Original fixed-U mixed qp3 signed source, disjoint stock and literal height conditions"
+   ],
+   "key_numbers": [
+    {
+     "name": "residual prime floor",
+     "value": "296728550909"
+    },
+    {
+     "name": "low-s threshold",
+     "value": "1588372"
+    },
+    {
+     "name": "high-s upper bound",
+     "value": "471315330545295571"
+    },
+    {
+     "name": "audited declarations",
+     "value": "13"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2691,
+    3016,
+    3021
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "1f0739dbea3321160177e0a1657667fc3c20f785",
+   "url": "https://github.com/Samsen879/a303656/pull/3165"
+  },
+  {
+   "pr": 3208,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "H91",
+   "headline": "An odd irreducible factor excludes fixed rational-function norm identities on the native even branch and yields a degree-and-height restriction on pointwise charts.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "orienting character residue",
+     "value": "3"
+    },
+    {
+     "name": "auxiliary field prime",
+     "value": "1721"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3205
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "4cc514239eb6b380e43dfa6002b7a944dd4e380d",
+   "url": "https://github.com/Samsen879/a303656/pull/3208"
+  },
+  {
+   "pr": 3209,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "D13",
+   "headline": "The final owner-29 tag-1 exclusion and eleven pinned sector receipts exhaust the original fixed-U j=9 high-s one-prime complement.",
+   "claim_type": "CONDITIONAL",
+   "conditions": [
+    "Original fixed-U j=9 mixed qp3 witness-to-exact-quotient interpretation",
+    "Inherited residual-prime floor B=296728550909",
+    "Inherited pure-stock exclusion yielding the one-prime normal form"
+   ],
+   "key_numbers": [
+    {
+     "name": "last-sector survivors",
+     "value": "96,170"
+    },
+    {
+     "name": "lane occurrences",
+     "value": "5,000"
+    },
+    {
+     "name": "address occurrences",
+     "value": "34,870,562,341"
+    },
+    {
+     "name": "surviving occurrences",
+     "value": "398,109"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3165,
+    3169,
+    3173,
+    3176,
+    3180,
+    3183,
+    3187,
+    3191,
+    3194,
+    3197,
+    3201,
+    3204
+   ],
+   "depends_on_external": [
+    "#2691 archived caps",
+    "#3016 pinned height handoff"
+   ],
+   "merged": false,
+   "head_sha": "9f12072d2b28dea0e8f67b0a7529bdfee2fa3d63",
+   "url": "https://github.com/Samsen879/a303656/pull/3209"
+  },
+  {
+   "pr": 3246,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "GAP24",
+   "headline": "Full physical residuals in short top-norm offset bands and all double-hit rows on short start intervals contribute smaller-order covariance.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "fixed-center extra width exponent",
+     "value": "1/9"
+    },
+    {
+     "name": "short-start exponent",
+     "value": "7/8"
+    },
+    {
+     "name": "remaining overlap threshold",
+     "value": "215/112"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3092,
+    3138,
+    3237
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "2a47a78af00bc152f243f45d0ef96e8571416bef",
+   "url": "https://github.com/Samsen879/a303656/pull/3246"
+  },
+  {
+   "pr": 3348,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "H91",
+   "headline": "A native arithmetic progression has two exact inert-prime vetoes, and the specialization formula separates a true field root from an integer-only obstruction.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "first inert prime",
+     "value": "5399"
+    },
+    {
+     "name": "second inert prime",
+     "value": "10531"
+    },
+    {
+     "name": "obstructed progression anchor",
+     "value": "217561979186802"
+    },
+    {
+     "name": "obstructed progression stride",
+     "value": "404051463271823"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3205,
+    3208,
+    3146
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "74956b06f0d62bd14bab81f96b8ad44dab9b11fc",
+   "url": "https://github.com/Samsen879/a303656/pull/3348"
+  },
+  {
+   "pr": 3352,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "GAP24",
+   "headline": "A positive measure of real starts in each phase gives a strict middle-band comparison and a critical-width lower bound on distinct Boolean norm pairs.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "middle-band comparison constant",
+     "value": "1/16"
+    },
+    {
+     "name": "Boolean lower-bound scale",
+     "value": "H/L^(1+2log 2+\u03b7)"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3034,
+    3092,
+    3113,
+    3127,
+    3132,
+    3256
+   ],
+   "depends_on_external": [
+    "Henriot, corrected Nair\u2013Tenenbaum bounds with discriminant uniformity",
+    "Hoeffding\u2019s inequality"
+   ],
+   "merged": false,
+   "head_sha": "7d887a895b4cf0587303312ce7439e383d65a00d",
+   "url": "https://github.com/Samsen879/a303656/pull/3352"
+  },
+  {
+   "pr": 3523,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "TRANSFER_DENSITY",
+   "headline": "The A-sharp transport trades a looser global exception cap for a much earlier all-real onset, tightening both coordinates of the old A point.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "onset",
+     "value": "X\u22652^71682264820174295"
+    },
+    {
+     "name": "strict cap",
+     "value": "224.254626443762 ppm"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    2060,
+    3286,
+    3457
+   ],
+   "depends_on_external": [
+    "Wave 292 low-history mixed-tail proof and exact floor geometry"
+   ],
+   "merged": false,
+   "head_sha": "f95b4c80d87dbfcd6bf4465fce33d6fda55d812f",
+   "url": "https://github.com/Samsen879/a303656/pull/3523"
+  },
+  {
+   "pr": 3534,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "LEAN",
+   "headline": "Exact positive-coordinate descent proves unbounded source-label failures together with the corresponding target successes on two original weighted Pell strata.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "weighted layer",
+     "value": "7/42"
+    },
+    {
+     "name": "first transfer",
+     "value": "(4,32)->28"
+    },
+    {
+     "name": "second transfer",
+     "value": "(82,26)->34"
+    },
+    {
+     "name": "separate transfer",
+     "value": "3/6"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3532
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "c0185726fa1a3a86807528d54c93e4b05550bd6e",
+   "url": "https://github.com/Samsen879/a303656/pull/3534"
+  },
+  {
+   "pr": 3550,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "D13",
+   "headline": "The two true stock divisors are recovered from their product, and on the designated residues an exact local equivalence reduces every discriminant-square test to one shift.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "excluded classes mod 121",
+     "value": "ten"
+    },
+    {
+     "name": "additional classes mod 1331",
+     "value": "five"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3548
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "955694f0ffd06e8650890ed85ce531b0ef8b64e3",
+   "url": "https://github.com/Samsen879/a303656/pull/3550"
+  },
+  {
+   "pr": 3560,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "PELL_JR",
+   "headline": "Quadratic ideals and the primitive-divisor theorem reduce two infinite low-exponent slices to exact recurrence checks, leaving precisely three labels in their union.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "surviving exponent pairs",
+     "value": "(2,2),(3,2),(6,2)"
+    },
+    {
+     "name": "last checked odd index",
+     "value": "29"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3558,
+    3559
+   ],
+   "depends_on_external": [
+    "Bilu\u2013Hanrot\u2013Voutier primitive-divisor theorem"
+   ],
+   "merged": false,
+   "head_sha": "58e6718cf266d75118f9d5afcbb27f0774f75fa9",
+   "url": "https://github.com/Samsen879/a303656/pull/3560"
+  },
+  {
+   "pr": 3561,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "PELL_JR",
+   "headline": "Parity-specific squarefree factors and complete scalar cycles reduce the bounded-b split-label problem to three surviving shifts, with no bound on a in that slice.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "b slice",
+     "value": "b\u22647154"
+    },
+    {
+     "name": "a slice",
+     "value": "a\u22647"
+    },
+    {
+     "name": "surviving shifts",
+     "value": "34, 52 and 754"
+    },
+    {
+     "name": "pinned height",
+     "value": "10^10000"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3558,
+    3559,
+    3560
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "41e92f87753f128104eb7f2ca115d0dc9edd5a41",
+   "url": "https://github.com/Samsen879/a303656/pull/3561"
+  },
+  {
+   "pr": 3562,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "PELL_JR",
+   "headline": "Complete modular cycles rule out every odd b in the original split-label equation and restrict the remaining even branches to explicit residue classes.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "even a next b",
+     "value": "7202"
+    },
+    {
+     "name": "odd a next b",
+     "value": "7162"
+    },
+    {
+     "name": "remaining residue modulus",
+     "value": "mod-60"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3560,
+    3561
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "695148696c7979194a4d412b77b62f7e244604c7",
+   "url": "https://github.com/Samsen879/a303656/pull/3562"
+  },
+  {
+   "pr": 3564,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "PELL_JR",
+   "headline": "A high-order Hall matching and the older low panel extend simultaneous six-shift obstructions to returns with at most 128 distinct order primes.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "high rows",
+     "value": "326"
+    },
+    {
+     "name": "distinct order-prime guarantee",
+     "value": "128"
+    },
+    {
+     "name": "modulus product threshold bits",
+     "value": "1868"
+    },
+    {
+     "name": "guaranteed modulus bits",
+     "value": "1867"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3552,
+    3557
+   ],
+   "depends_on_external": [
+    "Hall's marriage theorem"
+   ],
+   "merged": false,
+   "head_sha": "67d831f09d15a83376a3026936f91f243d9afcba",
+   "url": "https://github.com/Samsen879/a303656/pull/3564"
+  },
+  {
+   "pr": 3565,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "PELL_JR",
+   "headline": "Mixing disjoint high and low witnesses with the old gates covers all moduli through 2048 bits and returns with at most 137 distinct order primes.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "distinct order-prime guarantee",
+     "value": "137"
+    },
+    {
+     "name": "modulus guarantee bits",
+     "value": "2048"
+    },
+    {
+     "name": "new low rows",
+     "value": "170"
+    },
+    {
+     "name": "mixed-only control length",
+     "unit": "bits",
+     "value": "2070"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3552,
+    3557,
+    3564
+   ],
+   "depends_on_external": [
+    "Hall's marriage theorem"
+   ],
+   "merged": false,
+   "head_sha": "738eaab32a0f9b1fd0c5a126ce45bed7855bacac",
+   "url": "https://github.com/Samsen879/a303656/pull/3565"
+  },
+  {
+   "pr": 3580,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "LEAN",
+   "headline": "Signed normalization and complete integer descent route every original root in the high-exponent region into one of the four excluded residue charts.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "lower threshold on a",
+     "value": "a\u22658"
+    },
+    {
+     "name": "lower threshold on b",
+     "value": "b\u22653"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3568,
+    3573,
+    3574
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "fe95d3b5dad425302201a5ca4b64ec66f71d1d82",
+   "url": "https://github.com/Samsen879/a303656/pull/3580"
+  },
+  {
+   "pr": 3584,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "LEAN",
+   "headline": "The proof classifies all signed roots when b is at most one, closes further low-exponent cases and isolates the remaining equations with signed finite tables.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "finite table span",
+     "value": "1 through 29"
+    },
+    {
+     "name": "exact signed unit-term indices",
+     "value": "{1,3}, {1}, {1}"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3580
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "3819913e53a9c52816dd8b9edb83c6ab0826e255",
+   "url": "https://github.com/Samsen879/a303656/pull/3584"
+  },
+  {
+   "pr": 3589,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "LEAN",
+   "headline": "An elementary oriented norm descent and dyadic recurrence complete the original b=2 slice, leaving exactly three natural exponents a for shifts above 32.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "exact a values",
+     "value": "a=2,3,6"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3580,
+    3584
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "f7e3b2bbf3121ca112e237754dd2ea18519e0739",
+   "url": "https://github.com/Samsen879/a303656/pull/3589"
+  },
+  {
+   "pr": 3591,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "LEAN",
+   "headline": "The oriented norm-46 descent and full ordered period at 13 show that the original a=2 square condition above 32 occurs only at b=2.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "sole shift",
+     "value": "34"
+    },
+    {
+     "name": "descent norm",
+     "value": "46"
+    },
+    {
+     "name": "ordered period modulus",
+     "value": "13"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3580,
+    3584
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "e936736734fd25c05d803677f23ccc48c0c6099c",
+   "url": "https://github.com/Samsen879/a303656/pull/3591"
+  },
+  {
+   "pr": 3612,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "LEAN",
+   "headline": "An original strict split square yields a fresh odd-depth inert prime throughout a positive-stride refinement, using a proved positive ordered Pell state return.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "return bound",
+     "value": "h \u2264 m\u00b2"
+    },
+    {
+     "name": "native split",
+     "value": "52"
+    },
+    {
+     "name": "native retained prime",
+     "value": "227"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3604
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "fe85cc7da047d5754922c836209a894b5d95aa86",
+   "url": "https://github.com/Samsen879/a303656/pull/3612"
+  },
+  {
+   "pr": 3617,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "LEAN",
+   "headline": "Every positive-stride full-return progression has a refinement preserving prior invariants and locking all three strict split labels at distinct fresh inert primes.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "strict split labels",
+     "value": "34, 52 and 754"
+    },
+    {
+     "name": "native origin",
+     "value": "347536890"
+    },
+    {
+     "name": "native step",
+     "value": "89256597474000"
+    },
+    {
+     "name": "native return modulus",
+     "value": "30"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3599,
+    3612
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "0068f858c69aa084b13c7b4e2dc87563ed259612",
+   "url": "https://github.com/Samsen879/a303656/pull/3617"
+  },
+  {
+   "pr": 3653,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "GAP24",
+   "headline": "An exact squared-norm grouping controls nonzero guard harmonics at the larger row scale and the full fixed angular geometric block at a smaller row scale in start RMS.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "guard row exponent",
+     "value": "2/5"
+    },
+    {
+     "name": "guard absolute RMS exponent",
+     "value": "53/80"
+    },
+    {
+     "name": "full-block row exponent",
+     "value": "39/100"
+    },
+    {
+     "name": "full-block saving exponent",
+     "value": "-1/40"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "dec6fd498e7bef3fb41318271643febc726e7bdb",
+   "url": "https://github.com/Samsen879/a303656/pull/3653"
+  },
+  {
+   "pr": 3663,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "LEAN",
+   "headline": "An integral matrix period lift produces full returns and all three native depth-one square obstructions for every modulus in the specified exponent family.",
+   "claim_type": "PROVED",
+   "conditions": [],
+   "key_numbers": [
+    {
+     "name": "modulus family",
+     "value": "2^a\u00b729^b\u00b747^c"
+    },
+    {
+     "name": "return at 29 squared",
+     "value": "870"
+    },
+    {
+     "name": "return at 29 cubed",
+     "value": "25,230"
+    },
+    {
+     "name": "hard shifts",
+     "value": "2, 6, 10"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3654
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "cd9f29f1788f537c10686d8ee3cb6eae20418c41",
+   "url": "https://github.com/Samsen879/a303656/pull/3663"
+  },
+  {
+   "pr": 3673,
+   "in_spine": false,
+   "status": "SUPPORTING",
+   "route": "LEAN",
+   "headline": "Corrected finite scalar panels exclude same-prime collisions, and the two repaired routes yield actual hard-label depth-one locks given the required full-return period.",
+   "claim_type": "CONDITIONAL",
+   "conditions": [
+    "Supplied positive full-return period satisfying the stated coprimality and phase cuts",
+    "Pinned repaired route choices with distinct witness primes"
+   ],
+   "key_numbers": [
+    {
+     "name": "isolated cylinder",
+     "value": "11891"
+    },
+    {
+     "name": "colliding prime control",
+     "value": "107"
+    }
+   ],
+   "verification": "SELF_CHECK",
+   "verification_refs": [],
+   "depends_on_prs": [
+    3654,
+    3660,
+    3663,
+    3665,
+    3666
+   ],
+   "depends_on_external": [],
+   "merged": false,
+   "head_sha": "f961a1380db39660091579df7ec1c759eb478cf2",
+   "url": "https://github.com/Samsen879/a303656/pull/3673"
+  }
+ ]
+}
