@@ -1,0 +1,29 @@
+import Controls
+
+#print axioms D13AllDepth.shift_digit
+#print axioms D13AllDepth.unit_digit
+#print axioms D13AllDepth.square_unit_step
+#print axioms D13AllDepth.unit_square_at_each_depth
+#print axioms D13AllDepth.square_at_strip
+#print axioms D13AllDepth.square_gate_iff
+#print axioms D13AllDepth.unit_inverse_every_depth
+#print axioms D13AllDepth.square_at_visible_valuation
+#print axioms D13AllDepth.sum_complement_iff
+#print axioms D13AllDepth.native_upper_always_lifts
+#print axioms D13AllDepth.mark_two_quotient_at_depth
+#print axioms D13AllDepth.native_mark_two_every_depth
+#print axioms D13AllDepth.exact_source_implies_every_depth
+#print axioms D13AllDepth.lower_secant_identity
+#print axioms D13AllDepth.signed_lower_read
+#print axioms D13AllDepth.singular_secant_residue
+#print axioms D13AllDepth.singular_root_step
+#print axioms D13AllDepth.singular_roots_every_depth
+#print axioms D13AllDepth.same_branch_congruence_iff
+#print axioms D13AllDepth.singular_slope_switches_square
+#print axioms D13AllDepth.lower_read_reduce
+#print axioms D13AllDepth.every_local_depth_of_leading_read
+#print axioms D13AllDepth.original_phase_addresses
+#print axioms D13AllDepth.native_control_reads
+#print axioms D13AllDepth.original_controls_at_depth_three
+#print axioms D13AllDepth.new_third_digit_control
+#print axioms D13AllDepth.both_positive_addresses_at_every_depth
