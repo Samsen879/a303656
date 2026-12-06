@@ -1,0 +1,12 @@
+step	rc	seconds	command
+01_r146_K146_nu0	0	140	env EXACT=4000000 python3 -I /home/claude/a303656/analysis/claude_referee_2026_12_05/scripts/r146_fast.py /tmp/acp_certs_4548059/catalogue_B32768.json /tmp/acp_certs_4548059/weights_B32768.json 146 nu0 /tmp/acp_certs_4548059/nu_B16384_N45_c00.json /tmp/acp_certs_4548059/nu_B16384_N45_c01.json /tmp/acp_certs_4548059/nu_B16384_N45_c10.json /tmp/acp_certs_4548059/nu_B16384_N45_c11.json
+02_r146_K147_nu0_c11	0	39	env EXACT=4000000 CLS=11 python3 -I /home/claude/a303656/analysis/claude_referee_2026_12_05/scripts/r146_fast.py /tmp/acp_certs_4548059/catalogue_B32768.json /tmp/acp_certs_4548059/weights_B32768.json 147 nu0 /tmp/acp_certs_4548059/nu_B16384_N45_c00.json /tmp/acp_certs_4548059/nu_B16384_N45_c01.json /tmp/acp_certs_4548059/nu_B16384_N45_c10.json /tmp/acp_certs_4548059/nu_B16384_N45_c11.json
+03_r146_K146_c11_exact2e6	0	14	env EXACT=2000000 CLS=11 OUTTAG=_exact2e6 python3 -I /home/claude/a303656/analysis/claude_referee_2026_12_05/scripts/r146_fast.py /tmp/acp_certs_4548059/catalogue_B32768.json /tmp/acp_certs_4548059/weights_B32768.json 146 nu0 /tmp/acp_certs_4548059/nu_B16384_N45_c00.json /tmp/acp_certs_4548059/nu_B16384_N45_c01.json /tmp/acp_certs_4548059/nu_B16384_N45_c10.json /tmp/acp_certs_4548059/nu_B16384_N45_c11.json
+04_r146_haar_K29	0	118	python3 -I /home/claude/a303656/analysis/claude_referee_2026_12_05/scripts/r146_indep.py /tmp/acp_certs_4548059/catalogue_B32768.json 29 haar
+05_r146_haar_K30	0	119	python3 -I /home/claude/a303656/analysis/claude_referee_2026_12_05/scripts/r146_indep.py /tmp/acp_certs_4548059/catalogue_B32768.json 30 haar
+06_large_bruteforce	0	410	python3 -I /home/claude/a303656/analysis/claude_referee_2026_12_05/scripts/spot_large2.py
+07_large_todo	0	7	python3 -I /home/claude/a303656/analysis/claude_referee_2026_12_05/scripts/spot_large3.py
+08_large_fft_crosscheck	0	17	python3 -I /home/claude/a303656/analysis/claude_referee_2026_12_05/scripts/spot_fft.py todo_pairs.json
+09_large_exact_pairs	0	304	python3 -I /home/claude/a303656/analysis/claude_referee_2026_12_05/scripts/spot_exact_pairs.py todo_pairs.json
+10_catalogue_gcd	0	521	python3 -I /home/claude/a303656/analysis/claude_referee_2026_12_05/scripts/complete_gcd.py
+11_chain_checks	0	0	python3 -I /home/claude/a303656/analysis/claude_referee_2026_12_05/scripts/chain_checks.py
