@@ -1,0 +1,83 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "public_files": [
+    {
+      "id": "#3395",
+      "commit": "85326a30f1182ce91429689b61cb1697537bb9b2",
+      "git_blob": "5721f1446c89e8ccc1c6e795460ca1dcd929da9d",
+      "path": "analysis/r7-06-complete-gauss-endpoint-transport/PROOF.md",
+      "url": "https://github.com/Samsen879/a303656/blob/85326a30f1182ce91429689b61cb1697537bb9b2/analysis/r7-06-complete-gauss-endpoint-transport/PROOF.md"
+    },
+    {
+      "id": "#2219",
+      "commit": "829974319f71a3ece53c681ed93c103d74a78942",
+      "git_blob": "483c98a4070b15db1ccaa0a24fd183544b81721c",
+      "path": "analysis/actual-window-s68-bandwise-signed-clipping/PROOF.md",
+      "url": "https://github.com/Samsen879/a303656/blob/829974319f71a3ece53c681ed93c103d74a78942/analysis/actual-window-s68-bandwise-signed-clipping/PROOF.md"
+    },
+    {
+      "id": "#2214",
+      "commit": "538f323a0cb45a67421905ebdae3b4b61383e5e6",
+      "git_blob": "73f9040ca0136bb81114b3e5d9a97ab8e58676fa",
+      "path": "analysis/actual-weighted-raw-m1-effective-s70/INDEPENDENT_AUDIT.md",
+      "url": "https://github.com/Samsen879/a303656/blob/538f323a0cb45a67421905ebdae3b4b61383e5e6/analysis/actual-weighted-raw-m1-effective-s70/INDEPENDENT_AUDIT.md"
+    },
+    {
+      "id": "Wave 286",
+      "commit": "2977099a04aeffd9f1fb813377af2a198cb18408",
+      "git_blob": "9e0a953aa5c11f291aef1e0b4799d4009e438993",
+      "path": "analysis/research-index/wave-286/README.md",
+      "url": "https://github.com/Samsen879/a303656/blob/2977099a04aeffd9f1fb813377af2a198cb18408/analysis/research-index/wave-286/README.md"
+    },
+    {
+      "id": "Wave 292",
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "git_blob": "ac8e2512c38ebc587aece754151982aaec952f66",
+      "path": "analysis/research-index/wave-292/README.md",
+      "url": "https://github.com/Samsen879/a303656/blob/92cbc829fb5eb88adaf74e267c6c582bba410749/analysis/research-index/wave-292/README.md"
+    },
+    {
+      "id": "Wave 292 directed source",
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "git_blob": "395ed55278b15a888423fd8acbbb255abcd24b4b",
+      "path": "analysis/research-index/wave-292/sources/root_s66_window_replay.py",
+      "url": "https://github.com/Samsen879/a303656/blob/92cbc829fb5eb88adaf74e267c6c582bba410749/analysis/research-index/wave-292/sources/root_s66_window_replay.py"
+    },
+    {
+      "id": "#3286 transport",
+      "commit": "0589bedbea4f136589ead325322b30aaa39a92a6",
+      "git_blob": "5fda95924282ad002080e5eeb0b58754f2cef916",
+      "path": "analysis/wave461-s77-joint-head-explicit-improvement/A303656_Wave461_joint_head.txt",
+      "url": "https://github.com/Samsen879/a303656/blob/0589bedbea4f136589ead325322b30aaa39a92a6/analysis/wave461-s77-joint-head-explicit-improvement/A303656_Wave461_joint_head.txt"
+    },
+    {
+      "id": "#3286 receipt",
+      "commit": "0589bedbea4f136589ead325322b30aaa39a92a6",
+      "git_blob": "8cbe203e4801f69faaef138b88f9e76e975fcf4b",
+      "path": "analysis/wave461-s77-joint-head-explicit-improvement/ROOT_REPLAY.txt",
+      "url": "https://github.com/Samsen879/a303656/blob/0589bedbea4f136589ead325322b30aaa39a92a6/analysis/wave461-s77-joint-head-explicit-improvement/ROOT_REPLAY.txt"
+    },
+    {
+      "id": "#3308 receipt",
+      "commit": "5c2ebcb3439ab31a7bb0cdc3bc3a73e5d66a7bb3",
+      "git_blob": "9e7e122577b63234663a643d529dbd2f211df5b8",
+      "path": "analysis/wave465-window-obligation-graph-and-356-audit/ROOT_REPLAY.txt",
+      "url": "https://github.com/Samsen879/a303656/blob/5c2ebcb3439ab31a7bb0cdc3bc3a73e5d66a7bb3/analysis/wave465-window-obligation-graph-and-356-audit/ROOT_REPLAY.txt"
+    },
+    {
+      "id": "#2214 primary proof archive (link only)",
+      "commit": "538f323a0cb45a67421905ebdae3b4b61383e5e6",
+      "git_blob": "b4336fb326df59a9e4265e901aa5be4a8e35430c",
+      "sha256": "02be91f7e76103346812abc443721ae5b8983769c0c2aefc780e23940ee6ad55",
+      "path": "analysis/actual-weighted-raw-m1-effective-s70/M1-source.zip",
+      "url": "https://github.com/Samsen879/a303656/blob/538f323a0cb45a67421905ebdae3b4b61383e5e6/analysis/actual-weighted-raw-m1-effective-s70/M1-source.zip"
+    }
+  ],
+  "historical_transfer_commits": {
+    "#2060": "33075aeebf44e6392d59cb35d9ada86ae17f3936",
+    "#2064": "a3464d3b0aeba194e59793c527b5a77b158a5b73",
+    "#2193": "cdbd05d34fb9800dea0734b0c98103e35389c902",
+    "#2384": "75c52451f57643be7a2be85b3c7004308b422262"
+  }
+}

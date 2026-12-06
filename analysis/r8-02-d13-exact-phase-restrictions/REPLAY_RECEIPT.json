@@ -1,0 +1,470 @@
+{
+  "source_U_hex_sha256": "484b230801f38866727421baad031c45c6cd2df93d028325244f9c6b20de3adf",
+  "coverage": [
+    {
+      "branch": "F",
+      "original_physical_max_depth": 4732,
+      "certified_excluded_contiguous_depths": [
+        3573,
+        4732
+      ],
+      "necessary_max_remaining_depth": 3572,
+      "no_statement_below_this_depth": true
+    },
+    {
+      "branch": "G",
+      "original_physical_max_depth": 4729,
+      "certified_excluded_contiguous_depths": [
+        3571,
+        4729
+      ],
+      "necessary_max_remaining_depth": 3570,
+      "no_statement_below_this_depth": true
+    }
+  ],
+  "certificates": [
+    {
+      "branch": "F",
+      "depth_interval": [
+        3573,
+        3679
+      ],
+      "tau_interval": [
+        3573,
+        3679
+      ],
+      "K": 35730,
+      "degree": 4,
+      "power": 3,
+      "shift": 0,
+      "ambient_monomials": 22,
+      "proof_rows": 1,
+      "norm_bits": [
+        169860
+      ],
+      "modulus_power_bits": 169893,
+      "min_margin_bits": 33,
+      "exact_strict_binary_margin": 32,
+      "proof_mode": "finite_field_empty_zero_set_after_integer_height",
+      "independent_modular_contradiction": {
+        "prime": 2,
+        "q_nonzero_required": false,
+        "w_nonzero_required": true,
+        "z_required_square": true,
+        "points_tested": 2,
+        "surviving_pairs": []
+      },
+      "Si": 18,
+      "Sj": 72,
+      "all_original_endpoint_and_integer_conditions_retained": true,
+      "full_module_determinant_necessary_gate": null,
+      "full_triangular_support": false,
+      "conclusion": "No original simultaneous integer roots in the declared original stock depth interval.",
+      "file": "final_F3573_d4_s3_one_row.json",
+      "sha256": "9425ff7c40e6674096fecadde78386a488c89a6f8a0819b85a97186ce1e2730c"
+    },
+    {
+      "branch": "G",
+      "depth_interval": [
+        3571,
+        3679
+      ],
+      "tau_interval": [
+        18931,
+        19039
+      ],
+      "K": 35710,
+      "degree": 4,
+      "power": 3,
+      "shift": 0,
+      "ambient_monomials": 22,
+      "proof_rows": 1,
+      "norm_bits": [
+        169772
+      ],
+      "modulus_power_bits": 169798,
+      "min_margin_bits": 26,
+      "exact_strict_binary_margin": 25,
+      "proof_mode": "finite_field_empty_zero_set_after_integer_height",
+      "independent_modular_contradiction": {
+        "prime": 2,
+        "q_nonzero_required": false,
+        "w_nonzero_required": true,
+        "z_required_square": true,
+        "points_tested": 2,
+        "surviving_pairs": []
+      },
+      "Si": 18,
+      "Sj": 72,
+      "all_original_endpoint_and_integer_conditions_retained": true,
+      "full_module_determinant_necessary_gate": null,
+      "full_triangular_support": false,
+      "conclusion": "No original simultaneous integer roots in the declared original stock depth interval.",
+      "file": "final_G3571_d4_s3_one_row.json",
+      "sha256": "c568c79a22a637c5bfbfa939ac8fed056d3eb65d6db46a418edfbe889ba0247b"
+    },
+    {
+      "branch": "F",
+      "depth_interval": [
+        3710,
+        3804
+      ],
+      "tau_interval": [
+        3710,
+        3804
+      ],
+      "K": 37100,
+      "degree": 4,
+      "power": 2,
+      "shift": 0,
+      "ambient_monomials": 15,
+      "proof_rows": 1,
+      "norm_bits": [
+        117125
+      ],
+      "modulus_power_bits": 117605,
+      "min_margin_bits": 480,
+      "exact_strict_binary_margin": 479,
+      "proof_mode": "finite_field_empty_zero_set_after_integer_height",
+      "independent_modular_contradiction": {
+        "prime": 2,
+        "q_nonzero_required": false,
+        "w_nonzero_required": true,
+        "z_required_square": true,
+        "points_tested": 2,
+        "surviving_pairs": []
+      },
+      "Si": 7,
+      "Sj": 46,
+      "all_original_endpoint_and_integer_conditions_retained": true,
+      "full_module_determinant_necessary_gate": true,
+      "full_triangular_support": true,
+      "conclusion": "No original simultaneous integer roots in the declared original stock depth interval.",
+      "file": "power_F3710_d4_s2_t0_one_row.json",
+      "sha256": "ed5b627f00bd4b599d456051ab426381d477c6456479a13ca38bc2cd68cb0c0a"
+    },
+    {
+      "branch": "F",
+      "depth_interval": [
+        3805,
+        3981
+      ],
+      "tau_interval": [
+        3805,
+        3981
+      ],
+      "K": 37256,
+      "degree": 4,
+      "power": 1,
+      "shift": 1,
+      "ambient_monomials": 8,
+      "proof_rows": 1,
+      "norm_bits": [
+        59021
+      ],
+      "modulus_power_bits": 59050,
+      "min_margin_bits": 29,
+      "exact_strict_binary_margin": 28,
+      "proof_mode": "finite_field_empty_zero_set_after_integer_height",
+      "independent_modular_contradiction": {
+        "prime": 2,
+        "q_nonzero_required": false,
+        "w_nonzero_required": true,
+        "z_required_square": true,
+        "points_tested": 2,
+        "surviving_pairs": []
+      },
+      "Si": 2,
+      "Sj": 16,
+      "all_original_endpoint_and_integer_conditions_retained": true,
+      "full_module_determinant_necessary_gate": false,
+      "full_triangular_support": true,
+      "conclusion": "No original simultaneous integer roots in the declared original stock depth interval.",
+      "file": "power_F3805_d4_s1_t1_one_row.json",
+      "sha256": "554b97d60eb382199b3bd247bcf8e01bc061a2b4eb183f24a50cd0b146dfeaa7"
+    },
+    {
+      "branch": "F",
+      "depth_interval": [
+        3982,
+        4732
+      ],
+      "tau_interval": [
+        3982,
+        4732
+      ],
+      "K": 31856,
+      "degree": 3,
+      "power": 1,
+      "shift": 1,
+      "ambient_monomials": 7,
+      "proof_rows": 1,
+      "norm_bits": [
+        50483
+      ],
+      "modulus_power_bits": 50491,
+      "min_margin_bits": 8,
+      "exact_strict_binary_margin": 8,
+      "proof_mode": "finite_field_empty_zero_set_after_integer_height",
+      "independent_modular_contradiction": {
+        "prime": 2,
+        "q_nonzero_required": false,
+        "w_nonzero_required": true,
+        "z_required_square": true,
+        "points_tested": 2,
+        "surviving_pairs": []
+      },
+      "Si": 2,
+      "Sj": 11,
+      "all_original_endpoint_and_integer_conditions_retained": true,
+      "full_module_determinant_necessary_gate": true,
+      "full_triangular_support": true,
+      "conclusion": "No original simultaneous integer roots in the declared original stock depth interval.",
+      "file": "power_F3982_d3_s1_t1_one_row.json",
+      "sha256": "15c517e48d2711510b96de73a2a39f01d002e4528c4d7ff3a982174e0d75af6c"
+    },
+    {
+      "branch": "G",
+      "depth_interval": [
+        3708,
+        3802
+      ],
+      "tau_interval": [
+        18808,
+        18902
+      ],
+      "K": 37080,
+      "degree": 4,
+      "power": 2,
+      "shift": 0,
+      "ambient_monomials": 15,
+      "proof_rows": 1,
+      "norm_bits": [
+        117067
+      ],
+      "modulus_power_bits": 117541,
+      "min_margin_bits": 474,
+      "exact_strict_binary_margin": 474,
+      "proof_mode": "finite_field_empty_zero_set_after_integer_height",
+      "independent_modular_contradiction": {
+        "prime": 2,
+        "q_nonzero_required": false,
+        "w_nonzero_required": true,
+        "z_required_square": true,
+        "points_tested": 2,
+        "surviving_pairs": []
+      },
+      "Si": 7,
+      "Sj": 46,
+      "all_original_endpoint_and_integer_conditions_retained": true,
+      "full_module_determinant_necessary_gate": true,
+      "full_triangular_support": true,
+      "conclusion": "No original simultaneous integer roots in the declared original stock depth interval.",
+      "file": "power_G3708_d4_s2_t0_one_row.json",
+      "sha256": "11f2f2b57058db39b7af63f79c8ff0dcef39efd36571759316d93a0dccaf1934"
+    },
+    {
+      "branch": "G",
+      "depth_interval": [
+        3803,
+        3979
+      ],
+      "tau_interval": [
+        18631,
+        18807
+      ],
+      "K": 37260,
+      "degree": 4,
+      "power": 1,
+      "shift": 1,
+      "ambient_monomials": 8,
+      "proof_rows": 1,
+      "norm_bits": [
+        59024
+      ],
+      "modulus_power_bits": 59056,
+      "min_margin_bits": 32,
+      "exact_strict_binary_margin": 32,
+      "proof_mode": "finite_field_empty_zero_set_after_integer_height",
+      "independent_modular_contradiction": {
+        "prime": 2,
+        "q_nonzero_required": false,
+        "w_nonzero_required": true,
+        "z_required_square": true,
+        "points_tested": 2,
+        "surviving_pairs": []
+      },
+      "Si": 2,
+      "Sj": 16,
+      "all_original_endpoint_and_integer_conditions_retained": true,
+      "full_module_determinant_necessary_gate": false,
+      "full_triangular_support": true,
+      "conclusion": "No original simultaneous integer roots in the declared original stock depth interval.",
+      "file": "power_G3803_d4_s1_t1_one_row.json",
+      "sha256": "566c10852a163cd35cbb23fd4377eefb3fe9bb647c15f87707b30b47a8042386"
+    },
+    {
+      "branch": "G",
+      "depth_interval": [
+        3980,
+        4729
+      ],
+      "tau_interval": [
+        17881,
+        18630
+      ],
+      "K": 31840,
+      "degree": 3,
+      "power": 1,
+      "shift": 1,
+      "ambient_monomials": 7,
+      "proof_rows": 1,
+      "norm_bits": [
+        50458
+      ],
+      "modulus_power_bits": 50466,
+      "min_margin_bits": 8,
+      "exact_strict_binary_margin": 7,
+      "proof_mode": "finite_field_empty_zero_set_after_integer_height",
+      "independent_modular_contradiction": {
+        "prime": 2,
+        "q_nonzero_required": false,
+        "w_nonzero_required": true,
+        "z_required_square": true,
+        "points_tested": 2,
+        "surviving_pairs": []
+      },
+      "Si": 2,
+      "Sj": 11,
+      "all_original_endpoint_and_integer_conditions_retained": true,
+      "full_module_determinant_necessary_gate": true,
+      "full_triangular_support": true,
+      "conclusion": "No original simultaneous integer roots in the declared original stock depth interval.",
+      "file": "power_G3980_d3_s1_t1_one_row.json",
+      "sha256": "e085c743df610d1e3b9ef0108a44109305bf14df17e9711735962de1303fc4ef"
+    },
+    {
+      "branch": "F",
+      "depth_interval": [
+        3680,
+        3709
+      ],
+      "tau_interval": [
+        3680,
+        3709
+      ],
+      "K": 36800,
+      "degree": 4,
+      "power": 2,
+      "shift": 0,
+      "ambient_monomials": 12,
+      "proof_rows": 1,
+      "norm_bits": [
+        116637
+      ],
+      "modulus_power_bits": 116654,
+      "min_margin_bits": 17,
+      "exact_strict_binary_margin": 16,
+      "proof_mode": "finite_field_empty_zero_set_after_integer_height",
+      "independent_modular_contradiction": {
+        "prime": 2,
+        "q_nonzero_required": false,
+        "w_nonzero_required": true,
+        "z_required_square": true,
+        "points_tested": 2,
+        "surviving_pairs": []
+      },
+      "Si": 6,
+      "Sj": 27,
+      "all_original_endpoint_and_integer_conditions_retained": true,
+      "full_module_determinant_necessary_gate": null,
+      "full_triangular_support": false,
+      "conclusion": "No original simultaneous integer roots in the declared original stock depth interval.",
+      "file": "pullback_F3680_d4_s2_one_row.json",
+      "sha256": "4233771f138689aeab82cab8e20c4960ab1ed09c617e3badb4783604720df94b"
+    },
+    {
+      "branch": "G",
+      "depth_interval": [
+        3678,
+        3707
+      ],
+      "tau_interval": [
+        18903,
+        18932
+      ],
+      "K": 36780,
+      "degree": 4,
+      "power": 2,
+      "shift": 0,
+      "ambient_monomials": 12,
+      "proof_rows": 1,
+      "norm_bits": [
+        116578
+      ],
+      "modulus_power_bits": 116590,
+      "min_margin_bits": 12,
+      "exact_strict_binary_margin": 12,
+      "proof_mode": "finite_field_empty_zero_set_after_integer_height",
+      "independent_modular_contradiction": {
+        "prime": 2,
+        "q_nonzero_required": false,
+        "w_nonzero_required": true,
+        "z_required_square": true,
+        "points_tested": 2,
+        "surviving_pairs": []
+      },
+      "Si": 6,
+      "Sj": 27,
+      "all_original_endpoint_and_integer_conditions_retained": true,
+      "full_module_determinant_necessary_gate": null,
+      "full_triangular_support": false,
+      "conclusion": "No original simultaneous integer roots in the declared original stock depth interval.",
+      "file": "pullback_G3678_d4_s2_one_row.json",
+      "sha256": "fa6f8f92897969bb9b96c831dae8eb6a7ab1ffa35b0acdcf73f04f89d23bc3b8"
+    }
+  ],
+  "selected_global_coset": {
+    "representative": "-35[eta(Q_anchor)-infinity]",
+    "representative_is_rational_Jacobian_class": true,
+    "representative_is_not_asserted_to_be_a_curve_point": true,
+    "target_components": [
+      37800,
+      37800
+    ],
+    "all_original_phase_matches": [
+      {
+        "branch": "F",
+        "tau": 3710,
+        "depth": 3710,
+        "signs_mod3": [
+          1,
+          1
+        ]
+      },
+      {
+        "branch": "G",
+        "tau": 18900,
+        "depth": 3710,
+        "signs_mod3": [
+          2,
+          2
+        ]
+      }
+    ],
+    "automorphism_orbits_disjoint": true,
+    "good_reduction_counts_at_59": [
+      72,
+      60
+    ]
+  },
+  "additional_nonempty_global_cosets_excluded": {
+    "even_depths": [
+      3574,
+      4732
+    ],
+    "count": 580,
+    "representative": "((5363*r/2) mod 11305) Dplus",
+    "scope": "Original integer intersection only; no assertion of a rational curve point in each coset."
+  }
+}

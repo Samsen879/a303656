@@ -1,0 +1,52 @@
+{
+  "schema": "a303656.fixed-third-residual-precision.v1",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "sources": [
+    {
+      "pr": 736,
+      "commit": "635ab49b1fdce9f64a2020a4ecaa85c707af7906",
+      "path": "analysis/native-effective-tangent-map-marked-rational-gram/README.md",
+      "git_blob": "c202f6dff7c2e1d32050f6e4da15a4c28fa76940"
+    },
+    {
+      "pr": 768,
+      "commit": "6ba2498138db49cef716b33bf6accd800d060edc",
+      "path": "analysis/r12-marked-two-early-norms-ordinary-height/README.md",
+      "git_blob": "f3587731b9bf20e3e7e32b17a82922f6547a8c06"
+    },
+    {
+      "pr": 774,
+      "commit": "cc422d7177ff28206aba16b8946c4e8ad3fbbfa3",
+      "path": "analysis/r12-marked-primitive-triple-factor-window/README.md",
+      "git_blob": "46adbaa53c478362f280b486d876f8b87820ee2d"
+    }
+  ],
+  "restored_manifest_sha256": "9c7bb59cfb95baf81b3df186a74eac3fa1be51454a0c28612f5f244f41af5e43",
+  "inherited_floor_bridge": {
+    "manifest_sha256": "fd8ca543189d805b497e6d95af07083a5433d7e0687b8c1cf21db848b10eb66e",
+    "query": "v-49u mod 103",
+    "required_original": 20,
+    "required_refined": 25
+  },
+  "exponents": {
+    "C": "20186395111860173428050",
+    "U": 696150,
+    "W": 156026934144900,
+    "K": "20186395021793935607400"
+  },
+  "measured_mantissa_bits": [
+    128,
+    512,
+    2048,
+    8192,
+    32768
+  ],
+  "mathematical_model": "single connected interval with binary p-bit significand endpoints; necessary spacing for the first floor cell. No general floor-digit complexity lower bound.",
+  "floor_L0_binary_order": "15997339567143807659843",
+  "direct_5C_bit_length": "46871357944725056243800",
+  "mantissa_threshold_bits": {
+    "unrefined": "15997339567143807659797",
+    "refined": "15997339567143807659780"
+  },
+  "result": "Neither fixed floor residue or third norm was determined."
+}

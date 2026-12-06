@@ -1,0 +1,59 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "sources": [
+    {
+      "pr": 553,
+      "commit": "d0fe6d7d58254808cf6b1e792a6a8f70dfb93614",
+      "path": "analysis/native-boolean-pair-sieve-pi-gap/README.md",
+      "git_blob": "079cabbcc4ced68809462225839fc6199dcd8245",
+      "replay_filename": "553-README.md"
+    },
+    {
+      "pr": 769,
+      "commit": "92c2a50c4eb015331ab439a556666e93cc0238c9",
+      "path": "analysis/r12-boolean-sieve-growing-precision-mean-saturation/README.md",
+      "git_blob": "0ab7cdcf60081d55b73048309ee34acd7a16a4de",
+      "replay_filename": "769-README.md"
+    },
+    {
+      "pr": 773,
+      "commit": "b80801c9f122165053593eb5f2f473e73171d472",
+      "path": "analysis/r12-native-sieve-signed-endpoint-refund/README.md",
+      "git_blob": "c08ffa438140ae0d73b2e56bc9beaebdf7c69b04",
+      "replay_filename": "773-README.md"
+    }
+  ],
+  "edges": [
+    {
+      "dependent": "aggregate v7=3 endpoint correction",
+      "source": 769,
+      "type": "literal gate",
+      "scope": "exact valuation three is necessary to exclude; original native common-root pair control"
+    },
+    {
+      "dependent": "aggregate v7=3 endpoint correction",
+      "source": 773,
+      "type": "low amplitude and joint histogram",
+      "scope": "v7=v11=1 exclusion rows; exact physical endpoints and ordered-label normalization"
+    },
+    {
+      "dependent": "aggregate v7=3 endpoint correction",
+      "source": 553,
+      "type": "fixed-period label law and support",
+      "scope": "same mod-16 support, active 4/220 mod432, cut 2X, normalized ordered count"
+    },
+    {
+      "dependent": "aggregate v7=3 endpoint correction",
+      "source": "nested-prime two-endpoint audit",
+      "type": "related audit, not a premise",
+      "scope": "previous theorem averaged high starts at one fixed pair; present theorem averages labels in a fixed-period limit",
+      "manifest_sha256": "be6b287b07ab645de93708626dc97254589b3e143454fd1ed47152196a9092fb"
+    }
+  ],
+  "not_changed": [
+    "#553 leading coefficient",
+    "#367 limiting exception density",
+    "No explicit finite onset"
+  ]
+}

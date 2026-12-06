@@ -1,0 +1,69 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+ClippedCRT.lean: OK
+PartnerWindow.lean: OK
+IndexedProduct.lean: OK
+AtlasRows3303.lean: OK
+Atlas3303.lean: OK
+extract_atlas_rows.py: OK
+atlas3303.json: OK
+README.md: OK
+replay.sh: OK
+lean-toolchain: OK
+'ClippedCRT.bezout' depends on axioms: [propext, Quot.sound]
+'ClippedCRT.compatible_iff' depends on axioms: [propext, Quot.sound]
+'ClippedCRT.congruences_iff' depends on axioms: [propext, Quot.sound]
+'ClippedCRT.signed_clip_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.mem_indexInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.clip_length' depends on axioms: [propext]
+'ClippedCRT.clip_empty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.mem_clip_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.clip_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.Progression.mem_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.Progression.points_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.accept_iff' depends on axioms: [propext]
+'ClippedCRT.certificate_exists' depends on axioms: [propext, Quot.sound]
+'ClippedCRT.compose_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.compose_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.checked_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.product_dvd_of_subset' depends on axioms: [propext]
+'ClippedCRT.intersection_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.signed_control' depends on axioms: [propext]
+'ClippedCRT.incompatible_control' depends on axioms: [propext]
+'ClippedCRT.degenerate_control' does not depend on any axioms
+'ClippedCRT.unit_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedCRT.overlapping_tiles_control' does not depend on any axioms
+'PartnerWindow.base_endpoints_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.order_endpoints_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.ordered_endpoints_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.partner_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.both_weak_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.points_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.first_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.first_residue' depends on axioms: [propext, Quot.sound]
+'PartnerWindow.first_is_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.points_nonempty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.count' depends on axioms: [propext, Quot.sound]
+'PartnerWindow.exactly_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.wide_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.short_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.one_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartnerWindow.order_controls' does not depend on any axioms
+'PartnerWindow.endpoint_control' does not depend on any axioms
+'PartnerWindow.floor_control' does not depend on any axioms
+'PartnerWindow.width_controls' does not depend on any axioms
+'PartnerWindow.empty_control' does not depend on any axioms
+'IndexedProduct.flattened_nodup' depends on axioms: [propext, Quot.sound]
+'IndexedProduct.unit_of_dvd' depends on axioms: [propext, Quot.sound]
+'IndexedProduct.disjoint_unit' depends on axioms: [propext, Quot.sound]
+'IndexedProduct.clipped_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedProduct.common_factor_excluded' depends on axioms: [propext, Quot.sound]
+'IndexedProduct.clipped_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedProduct.repeated_values_control' depends on axioms: [propext, Quot.sound]
+'Atlas3303.bandCount_exact' depends on axioms: [propext, Quot.sound]
+'Atlas3303.shared_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atlas3303.named_counts' does not depend on any axioms
+'Atlas3303.shared_length' depends on axioms: [propext, Quot.sound]
+'Atlas3303.omitted_exact' depends on axioms: [propext, Quot.sound]
+'Atlas3303.omitted_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atlas3303.endpoint_role_control' does not depend on any axioms
+'Atlas3303.shared_unit_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

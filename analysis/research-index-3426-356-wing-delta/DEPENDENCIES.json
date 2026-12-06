@@ -1,0 +1,136 @@
+{
+  "schema": "a303656.audit-index-delta.v1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "q4_transport": {
+    "result": {
+      "pr": 3426,
+      "commit": "ec98405e849928ed43a7550ae9ee4decf4b9f7d7",
+      "path": "analysis/research-index-693-uniform-chart-transport/PROOF.md",
+      "git_blob": "fc70691fabd639f29697e372e5b05f119e5c717b"
+    },
+    "authority": {
+      "pr": 693,
+      "commit": "f563e903d1c083157a5ff3f94d906ce220a12cdf"
+    },
+    "quantifiers": "The 121 named q=4 charts of the eleven fixed index-76 mod-121 parents. Bijection of all original roots modulo 11^10 in these charts; row 28 next digit preserved; all 33 next digits match on unit-restored representatives.",
+    "dependencies": [
+      {
+        "pr": 334,
+        "commit": "0501271ca7850cfe242b17009257970d3ff1ec0e",
+        "status": "inherited",
+        "role": "original chart cover, rank-two gate, nonzero branch carries"
+      },
+      {
+        "pr": 345,
+        "commit": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+        "status": "inherited",
+        "role": "original 32-coordinate parent keys"
+      },
+      {
+        "pr": 3408,
+        "commit": "09c87f5e264e4c2196a28f172b654a3457799e3c",
+        "status": "inherited",
+        "role": "121-way signed low-label pairing"
+      },
+      {
+        "pr": 3421,
+        "commit": "44429999186220fc7b837db4bc716f5b082fb73c",
+        "status": "earlier local replay",
+        "role": "alpha=1 charts 4/5 digit restoration; full free digits must be reattached"
+      },
+      {
+        "pr": 3411,
+        "commit": "1ea34d04ed8247b2bdab39a704e6b3024b0168e9",
+        "status": "separate obstruction",
+        "role": "fixed-shift counterexample and unrepaired higher digits; no contradiction to chartwise re-solving"
+      }
+    ],
+    "reverify": {
+      "path": "analysis/research-index-693-uniform-chart-transport/verify.py",
+      "git_blob": "89402a50fe532f2ab82fbac3b3844b6898cce3d9",
+      "receipt_blob": "5be9d9bdaa1c58d0c246a1e7ee3a4d1fab365015",
+      "command": "python3 -I -B verify.py STAGED_ROOT",
+      "expect": "6*e26, 7*e27 on 11 polynomial parent lines; native common-seed row28 derivative zero",
+      "this_audit": "public proof, verifier and receipt bytes authenticated; polynomial or signed census not rerun"
+    },
+    "remains_open": "Other native seeds or charts; global coordinate identity. No lift modulo 11^11 on the fixed certified charts."
+  },
+  "oldest_scope_edge": {
+    "from": {
+      "pr": 356,
+      "commit": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+      "path": "analysis/r12_global_fixed68_fibre_discounts/README.md",
+      "git_blob": "3c08f8abb03c404e9f9b492847465843cb5289d8"
+    },
+    "to": {
+      "pr": 239,
+      "commit": "c89bbda84d9a7e1b7b16e2dff4fc7e80ec05e21a",
+      "path": "analysis/r12_joint_frontier_348437/README.md",
+      "git_blob": "91890ef9ba59ac4ca94d0ac00729aa97fd318f0f"
+    },
+    "intermediate": [
+      {
+        "pr": 270,
+        "commit": "294dc8a42316316ea367d7114272ead4bdc77d69",
+        "path": "analysis/r12_packed_anchor_348492/README.md",
+        "git_blob": "5d2d96bdbd33798b331d567c42ef6b3cb30d5345"
+      },
+      {
+        "pr": 331,
+        "commit": "2ee6df41e8c5c3a0a266b3557c4d94c7bc4a67e8",
+        "path": "analysis/r12_global_67_crt/README.md",
+        "git_blob": "dba418bca9baae32e84609442fe81ebb3bb473f8"
+      }
+    ],
+    "inherited": "#239 released-frontier coverage and #356 positive ledger on all 4,788 phase/target corners, including the inherited #354 4,785 corners.",
+    "newly_replayed": "All 68 physical moduli and true axis orders are periodic in the full frozen P0,Q0, including added 223 and the joint 5/29 constraint. At q=163 depth two, named retained/released/external rows and exact literal CRT targets exercise the proper restoration and premature-digit adverse.",
+    "quantifiers": "For each of 36 phases, each vector of assigned forbidden residues, and each finite requested set with q>101 and p<2*q^(e+1), the theorem supplies one common exponent pair after selecting the low parent and restoring the frontier. The numeric control fixes (0,0) and four explicit target residues.",
+    "controls": {
+      "row_223_axes": [
+        111,
+        37
+      ],
+      "odd_period_mutant": {
+        "p": 89,
+        "modulus": 7921,
+        "labels": [
+          2,
+          3862
+        ]
+      },
+      "wing": {
+        "q": 163,
+        "e": 2,
+        "retained": 54443,
+        "released": 478243,
+        "requested_above_cutoff": 6854803,
+        "lower_step_hit": 19185,
+        "crt_target": "15195687787525180943"
+      }
+    },
+    "open": "No extension to all omitted rows, arbitrary already frozen parents, an infinite simultaneous witness, prescribed-n exponent height or two-square representation."
+  },
+  "new_replay_inputs": [
+    {
+      "pr": 239,
+      "commit": "c89bbda84d9a7e1b7b16e2dff4fc7e80ec05e21a",
+      "path": "analysis/r12_joint_frontier_348437/support.py",
+      "git_blob": "db61e51d8921dc0e15c2a1ebabf70244533aa815",
+      "save_as": "support.py"
+    },
+    {
+      "pr": 239,
+      "commit": "c89bbda84d9a7e1b7b16e2dff4fc7e80ec05e21a",
+      "path": "analysis/r12_joint_frontier_348437/frontier.py",
+      "git_blob": "e8d3fafe8003cef51f9deb2be6321adaced17204",
+      "save_as": "frontier.py"
+    },
+    {
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "path": "analysis/research-index/wave-27/scope.json",
+      "git_blob": "4718551148af962e13109d518466c05e8936218b",
+      "save_as": "scope.json"
+    }
+  ]
+}

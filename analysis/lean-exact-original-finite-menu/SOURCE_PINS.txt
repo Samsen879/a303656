@@ -1,0 +1,19 @@
+# Immutable original statement and native input
+c7d946e39b2f02a59dd2e2978eeec7244c453e532015ea8ccd9564f40d5f322f  https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/README.md
+6294ad021e5a29696f9255668c632cc55d49ecdd62b17b4334f4fb5b429102fe  https://github.com/Samsen879/a303656/blob/a81f762c03197af4e56dceff4648d7b0377cb65e/analysis/lean-literal-six-finite-split-list/LiteralSix3557.lean
+2f83f4cb43f5f8307da95affce290c8e4fe6bc1408b93cbaa41a69d3e8323eda  https://github.com/Samsen879/a303656/blob/0068f858c69aa084b13c7b4e2dc87563ed259612/analysis/lean-common-split-lock-progression/NativeSplit3557.lean
+
+# Archived replay input SHA-256
+d3e2ece03f1d83501b2983bec2c1e673ae50ed451647642e2a7914054466d771  A303656LeanLiteralSixFiniteSplit3557.zip
+312004ce117b36c3549981ce3fec7927c6866d2d0f853337d7187906fdcc1ceb  A303656LeanOddInertNorm3557.zip
+9d7b55a7a7b2b25346da8cac4b025a7f6ade2494e4552c3d668911fe8466642e  A303656LeanNestedSplit3557.zip
+2c658747a83af239fd46a7c21db658fbe16a8c173d82830c5f334494b9057d4f  A303656LeanSplitLabels3563.zip
+cd42bb123d6f38e1dcd640947bf062808920e073617b8c9f9feed87441248d4f  A303656LeanInertPrimeFreshness3557.zip
+
+
+Public source directories are also accepted with `bash replay.sh --archived SIX NORM NESTED CLASSIFICATION FRESHNESS`:
+- [SIX](https://github.com/Samsen879/a303656/tree/a81f762c03197af4e56dceff4648d7b0377cb65e/analysis/lean-literal-six-finite-split-list)
+- [NORM](https://github.com/Samsen879/a303656/tree/c8d3c85d4701985c003dc958411d345ad4f88966/analysis/lean-odd-inert-norm-exclusion)
+- [NESTED](https://github.com/Samsen879/a303656/tree/0068f858c69aa084b13c7b4e2dc87563ed259612/analysis/lean-common-split-lock-progression)
+- [CLASSIFICATION](https://github.com/Samsen879/a303656/tree/f11183a12389ff8662b000f7310f55f533f279a4/analysis/lean-complete-split-label-classification)
+- [FRESHNESS](https://github.com/Samsen879/a303656/tree/fe85cc7da047d5754922c836209a894b5d95aa86/analysis/lean-inert-prime-reflection-freshness)

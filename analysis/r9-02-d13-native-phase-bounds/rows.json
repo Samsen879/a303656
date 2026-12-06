@@ -1,0 +1,69 @@
+{
+  "source_archive_sha256": "49163f6d67b893a63cbaf3abe982bfe61303f12c06b4f08dd6050be596fd24a3",
+  "rows": [
+    {
+      "id": "F3516",
+      "branch": "F",
+      "r0": 3516,
+      "rmax": 3569,
+      "K": 38082,
+      "P_degree": 5,
+      "V": 79769,
+      "margin": 0,
+      "height": "triangle",
+      "terms": 22,
+      "archive_file": "F3516_final.json",
+      "archive_certificate_sha256": "9c7a02ca2aaecce32add5440a73b7d33d2b2162ab63e8268eb4cfa9063046b1f",
+      "vector_sha256": "8be1e17813abcdd5145854df0d3bbdcb29b29e275d133de1ed1148828469819c",
+      "payload_sha256": "9e599bf039bc765d270d79fcd0f872a36b3c8fc0ac1683bbc6a02eb15dddf642"
+    },
+    {
+      "id": "F3570",
+      "branch": "F",
+      "r0": 3570,
+      "rmax": 4732,
+      "K": 35702,
+      "P_degree": 4,
+      "V": 78541,
+      "margin": 0,
+      "height": "constant_interval",
+      "terms": 22,
+      "archive_file": "F3570_full.json",
+      "archive_certificate_sha256": "abeee1e2329780585122ed347403519ff1c990a6db058a2b746cc09fc18c3b2f",
+      "vector_sha256": "294f8386bfafbe6746a9c6e6f7d5e08b634a41b04379e2f0b87ac4be766a0a40",
+      "payload_sha256": "28406c75f678014cd0b06d2a2935a6c4f6f0e3a112dc554078c4525cc886b747"
+    },
+    {
+      "id": "G3514",
+      "branch": "G",
+      "r0": 3514,
+      "rmax": 3567,
+      "K": 38086,
+      "P_degree": 5,
+      "V": 79724,
+      "margin": 2,
+      "height": "triangle",
+      "terms": 22,
+      "archive_file": "G3514_final.json",
+      "archive_certificate_sha256": "aa755a197d8e15b0d20530729415ebd1cc415dc6f43f3411b9d661ddf33c4528",
+      "vector_sha256": "76f25cbe2e59d0aaffd3418a4c8b7b77b05d2660596cef23551afe6f26ef0954",
+      "payload_sha256": "29eb3b1d93c9b35c180dcc9d1edeaab422a381fecdec304b3ba154e818ab02f1"
+    },
+    {
+      "id": "G3567",
+      "branch": "G",
+      "r0": 3567,
+      "rmax": 4729,
+      "K": 35762,
+      "P_degree": 5,
+      "V": 78567,
+      "margin": 21,
+      "height": "triangle",
+      "terms": 22,
+      "archive_file": "G3567_full.json",
+      "archive_certificate_sha256": "a30d9f6cbcd687beda679e4c97af62668bd8dafd8b40ec4f5a26a1a37e5293c0",
+      "vector_sha256": "c8bec12749d644f10d3c8113227d872870b25c8d25929c82748dc6d2e91127e5",
+      "payload_sha256": "e7e90979642e877b7e873de855f5ddfba71d3d6318109868468264372fa0285e"
+    }
+  ]
+}

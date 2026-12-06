@@ -1,0 +1,149 @@
+{
+  "wave": 484,
+  "target_scope": {
+    "pr": 693,
+    "commit": "f563e903d1c083157a5ff3f94d906ce220a12cdf",
+    "catalog_index": 76,
+    "twist": 1,
+    "gauge": "x0=1",
+    "coordinates": 32,
+    "original_rows": 33,
+    "labels": [
+      1740,
+      1722,
+      1688,
+      1362
+    ],
+    "q": 4,
+    "alpha": 10,
+    "beta": 1,
+    "coarse_chart": 10,
+    "root": [
+      10,
+      10,
+      0,
+      0
+    ],
+    "coarse_address": [
+      878,
+      1414,
+      76,
+      1401,
+      130,
+      10,
+      9
+    ]
+  },
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "reviewed": [
+    {
+      "pr": 3328,
+      "commit": "8665f226d01d26ab98e57d6265552c8081f9e70c",
+      "proof": "https://github.com/Samsen879/a303656/blob/8665f226d01d26ab98e57d6265552c8081f9e70c/analysis/wave469-priority-765-774-dependency-graph/A303656_Wave469.txt",
+      "blob": "719ad3283a3bb4dd7a802e09fb3748f74ecacbad",
+      "role": "typed historical provenance",
+      "activity": "exact readback; no repeat replay"
+    },
+    {
+      "pr": 3349,
+      "commit": "2ea8b6f6370f1224b2da615f95d1d681de214437",
+      "proof": "https://github.com/Samsen879/a303656/blob/2ea8b6f6370f1224b2da615f95d1d681de214437/analysis/a303656-wave472-audit-356-corner130/A303656_Wave472.txt",
+      "blob": "8aabd5e25808a95768785a421acdcfab914b4333",
+      "role": "corner-130 only",
+      "activity": "exact readback; no repeat replay"
+    },
+    {
+      "pr": 3376,
+      "commit": "f71dff972c1b56ce036f7768059b276661f5e695",
+      "proof": "https://github.com/Samsen879/a303656/blob/f71dff972c1b56ce036f7768059b276661f5e695/analysis/a303656-audit-367-dyadic-selector-handoff/PROOF.md",
+      "blob": "2fc08ad1a3783c58ccc20ef103486e2cf8f133ce",
+      "role": "dyadic averaging handoff only",
+      "activity": "exact readback; no repeat replay"
+    },
+    {
+      "pr": 3379,
+      "commit": "3ca5e186c41cc228bf6de14981dabd127e1b43b7",
+      "proof": "https://github.com/Samsen879/a303656/blob/3ca5e186c41cc228bf6de14981dabd127e1b43b7/analysis/a303656-audit-693-last-eleven-native-cubic-carry/PROOF.md",
+      "blob": "a6e20c49f1286c553c87bc737fbaafceed9e8139",
+      "role": "native one-dimensional precision and row omission",
+      "activity": "exact readback; no repeat replay"
+    },
+    {
+      "pr": 3382,
+      "commit": "ac345a08895c9f014b8970fa04e647c4c2e58ec9",
+      "proof": "https://github.com/Samsen879/a303656/blob/ac345a08895c9f014b8970fa04e647c4c2e58ec9/analysis/a303656-audit-767-764-deletion-closure/PROOF.md",
+      "blob": "783aa6b7a0c9f110bbb0efc947eb733da7ae9b33",
+      "role": "deletion closure and physical CRT mutant",
+      "activity": "exact readback; no repeat replay"
+    }
+  ],
+  "source_pins": {
+    "native_217": {
+      "commit": "8efc05583b5128af699a9a5e2e4b63e417edf0ac",
+      "blobs": {
+        "replay": "4c57415427658f58be4efb616a771a3ba3ca55af",
+        "sixth121": "d688269f0d8f7d6806c74eb3afaa5960020d36df",
+        "ramified": "02c01b7acf71a29916fcf21407b3e48e46b1e25f",
+        "catalog": "bdabf88c71afebf15d5d1afe687163e7bb321a13"
+      }
+    },
+    "tenth_322": {
+      "commit": "e63e042a7e1fc721ea8660c9e0d3a5daeedd48b4",
+      "blob": "d364deb3af34236164eca773568058f852dbd481"
+    },
+    "eleventh_334": {
+      "commit": "0501271ca7850cfe242b17009257970d3ff1ec0e",
+      "blob": "d4ac96fef5bae21f6859baa7f8d4d4130c8af485"
+    },
+    "parents_345": {
+      "commit": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+      "blob": "52fcfbed273e6c644e9a56e38ca04c03d4725c99"
+    },
+    "signed_receipt": {
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "path": "analysis/research-index/wave-25/q4-inputs/alpha-10.json",
+      "blob": "11cc473e5afc8623f9fe50263f0cd787b34f72b7"
+    }
+  },
+  "fresh_evidence": {
+    "quotient_polynomial_degree": 3,
+    "full_hyperplane_row28_terms": 31,
+    "normal_digit_dependence": false,
+    "native_degree_three_nodes": 10,
+    "branch_carry_28": 1,
+    "other_final_residual_rows": [
+      29,
+      30,
+      31
+    ],
+    "mixed_node_original_coordinate_sha256": "8a6a8a5c1d7458156b79ca5d61e412fec93b1773778fedbf25ac7c52e97af3fe",
+    "independent_original_jacobian_rank": 25,
+    "independent_original_augmented_rank": 26,
+    "adjacent_address_mutation": {
+      "chart_from": 9,
+      "chart_to": 10,
+      "copied": [
+        10,
+        1,
+        0,
+        0
+      ],
+      "row_15_gate": 10
+    },
+    "mixed_term_mutation": {
+      "fake": "1-u*v",
+      "matching_axis_nodes": 7,
+      "rejected_at": [
+        1,
+        1
+      ]
+    }
+  },
+  "limits": {
+    "branch_only": true,
+    "counts_for_other_branches": "inherited from signed ledger",
+    "complete_parent_merge": "inherited; not replayed",
+    "induction_between_charts": "unsupported by a single-branch cubic; requires a verified transport or separate coefficient identity",
+    "remote_write": false
+  }
+}

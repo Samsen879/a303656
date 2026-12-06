@@ -1,0 +1,21 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "published_upstream": "#3570 10735c66c4be74b6ab104a4b3ae01f8bc9554864",
+  "interval_predecessor": {
+    "file": "a303656-d13-interval-list-height/replay.py",
+    "sha256": "116eaa7fd1ee05c9d0b1f3e023502c437df09a578f31c4c44c745d4891fc3ee5"
+  },
+  "triple_predecessor": {
+    "replay_sha256": "446d1072a6d3e6cdc69c8e3d5b09bc94076c9fa2040a08d98cbcfb29a40db051",
+    "receipt_sha256": "1072540e7148a05fa669cb4d767e07a6cdedb01eb5278a8344637a90e8418d64",
+    "source_manifest_sha256": "944e59c69dc1da238366e11247d248979f29043fcf483df99d60aacba8d7bc75"
+  },
+  "original_input_order": [
+    "axes",
+    "bridge",
+    "phase",
+    "upstream_receipt",
+    "stock"
+  ]
+}

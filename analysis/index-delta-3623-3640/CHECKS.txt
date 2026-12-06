@@ -1,0 +1,64 @@
+A303656 #3623–#3640 | read-only index and bounded certificate audit
+
+PASS: 18 open unmerged heads re-read against frozen main, including baseline #3628.
+PASS: 120 immutable byte readbacks (95 cutoff/baseline and 25 additional pinned inputs).
+PASS: Git blob identity, byte counts and SHA-256 recorded. All 17 research package SHA256SUMS verified.
+PASS: SHA-256 declarations for fetched Lean primary files and D13 inputs, and the executable input checks for all four D13 audits.
+
+Local finite executions from exact source: exit 0 and byte-identical stdout.
+PR    bytes    SHA-256                                                            filename
+3623    293    5280c76135ac32cdf7adfc0e2c9fca31b52bf88f273539198ff3054a686d001e  replay.out
+3624    551    0f276978071d54b08310e66f6249c9cc15e1c09c3bc89067cea9cdfdca42e5c6  REPLAY.txt
+3625   2062    43b13c611f0d3142ee3ccd211f2d99e6c12218409f4754d3344b9af150cb0d3c  receipt.json
+3627  14235    0e11985fa03004faa1e11e454757d33d99901039aeec8adaac4c8a2cd289ff70  receipt.json
+3629    397    a6b89525eec11a3ded5c1fcede32a8bdafaf879739ec9c0c6c1a5f7a44156846  replay.out
+3630    541    a9b88fd644d994320dc44804b5dbcc2055cf203553bca739341acb03a3d7ceef  REPLAY.txt
+3632    318    216bdb61499fd9399c50df4783a3c15638ae0a0214dcedf34cef3197ca97bc47  replay.out
+3633  14521    e37e12f52dc3ac04979938124c222225cf34c7184b78fba1a86625a778678d30  receipt.json
+3634    788    65c95fc289925729b10e38aedb6f72d1c6105d5263d6114e8d7f60aa208d384e  REPLAY.txt
+3636     39    054a8f9b72a0da33aa38e67f0466eb6f9969d5aab04867c5681e38c9e1cbd218  replay.out
+3637   6107    9379bba9f1f1aea016349574e3933298745a4c484b0142ba27a571294461767a  receipt.json
+3638    123    93b99dc9be1ac8b4b0edd492964d529efd8c1d8304f8606225751a031d8e3c79  replay.out
+3640    243    50c6436685d14b7b6ccd0070d8d1123056535668faf7021312a96cbd6515aa02  REPLAY.txt
+
+Reproduction commands (start in each immutable package directory, with `set -o pipefail`):
+#3623 python3 -I -B replay.py | cmp - replay.out
+#3624 python3 -I -B -O replay.py | cmp - REPLAY.txt
+#3625 python3 -I -B replay.py THREE_REPLAY THREE_RECEIPT AXES BRIDGE PHASE UPSTREAM STOCK | cmp - receipt.json
+#3627 python3 -I -B replay.py --audit INTERVAL_REPLAY THREE_REPLAY THREE_RECEIPT AXES BRIDGE PHASE UPSTREAM STOCK | cmp - receipt.json
+#3629 python3 -I -B replay.py | cmp - replay.out
+#3630 python3 -I -B -O replay.py | cmp - REPLAY.txt
+#3632 python3 -I -B replay.py | cmp - replay.out
+#3633 python3 -I -B replay.py --audit AXES_P6 PHASE STOCK LAZY_REPLAY | cmp - receipt.json
+#3634 python3 -I -B -O replay.py | cmp - REPLAY.txt
+#3636 python3 -I -B replay.py | cmp - replay.out
+#3637 python3 -I -B replay.py --audit AXES_P6 PHASE STOCK LAZY_REPLAY RETURN_REPLAY | cmp - receipt.json
+#3638 python3 -I -B replay.py | cmp - replay.out
+#3640 python3 -I -B -O replay.py | cmp - REPLAY.txt
+For #3625 and #3627, keep #3621 replay.py, receipt.json and sources.json together. AXES, BRIDGE, PHASE, UPSTREAM, STOCK follow the five #3621 manifest entries. INTERVAL_REPLAY is #3625 replay.py.
+For #3633 and #3637, AXES_P6 is the literal #2339 axes.json, and LAZY_REPLAY and RETURN_REPLAY are #3627 and #3633 replay.py. Follow each exact sources.json pin.
+
+Previously executed by root: cold Lean 4.28.0 Std from the pinned source directories. This audit performed immutable primary source, selected dependency and axiom receipt checks. No local Lean executable was available.
+#3626 bash replay.sh NORM NESTED CLASSIFICATION FRESHNESS
+  PASS (root)    9 rows    aea40cb71a2c008e75963ce644dd5f777a338cfd15808691ba246eb4e6f61b4a  LEAN_OUTPUT.txt
+#3631 bash replay.sh | bash replay.sh --archived SIX NORM NESTED CLASSIFICATION FRESHNESS
+  PASS (root)    6 rows    1e60f808701bf5e350a9c0a0dff6c8143370b1989d06b8b2c7f3ab013ecad04b  LEAN_ARCHIVED_OUTPUT.txt
+  PASS (root)    14 rows    9da4d26305c0fe85be4a2a7f6eef4a28c0236ef5622e375a81039b27057a8715  LEAN_KERNEL_OUTPUT.txt
+#3635 bash replay.sh MENU NORM FRESHNESS
+  PASS (root)    17 rows    c80cff1840c9efdda88dc499b2feaa4da0f538b51695f2f7bb85557bbdd37237  LEAN_OUTPUT.txt
+#3639 bash replay.sh SPARSE MENU NORM FRESHNESS
+  PASS (root)    19 rows    947a07807f74ef46e5a1e0e65f02aa297289fa6ec5ea3b90f96be261fd032722  LEAN_OUTPUT.txt
+Use the immutable public directory arguments listed in the corresponding SOURCE_PINS.txt and README.md. #3631 has separate standalone and archive runs.
+
+Additional self-contained controls: python3 -I -B spotcheck.py
+native 1187 601555232874496 1655049246720 2521223949836698884408818749440 92 47538 236
+extra 27 16241991287611392 4965147740160 14763362737102556599111680 544 [21, 275]
+marked depths 9 0 0
+marked depths 32049 0 2
+marked depths 117513 2 0
+marked depths 352539 2 2
+geometric margins 1/630 3/400 principal gain -19/200
+
+The #3632 citation to #3629 at 74095f57a0d9edd2a633903f39c5fac0a8294822 returned 404 for its cited file. The correct file at the same head is analysis/gap24-fixed13-critical-paired-shell/README.md, included in the readback.
+Gap-24 finite controls reproduce endpoint, local, or completion identities; they do not establish an asymptotic estimate alone.
+Fixed cutoff only. No publication, Web Pro, later drafts, full archive menu runs or unrelated historical audit reruns.

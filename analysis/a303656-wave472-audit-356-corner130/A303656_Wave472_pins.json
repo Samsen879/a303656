@@ -1,0 +1,179 @@
+{
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "latest_index": {
+    "pr": 787,
+    "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+    "audit_json_blob": "8afdc91cc6e74a9c65171342aae58a3ddbd59642",
+    "scope": "Published #356 Wave 27 bounded reconstruction and inherited original 4,788-corner tally"
+  },
+  "historical_audits": [
+    {
+      "wave": 455,
+      "filename": "A303656_Wave455_historical.txt",
+      "sha256": "1afd6a178c0c4c8ef0da24ef8c35121b662114ec951e2843b7e7817809cca6ab",
+      "scope": "Repeat of public physical certificate, wing and bad sign-discount controls"
+    },
+    {
+      "wave": 465,
+      "filename": "A303656_Wave465.txt",
+      "sha256": "c5ebe9782d0edcdddd61e8aeefdb5ea0adea9a1f492f82d1aadc21db32bac09b",
+      "scope": "313 anchor profiles, separate ordinary-reader joins, shared 5/29 sign charge"
+    }
+  ],
+  "fixed_dependency": {
+    "pr": 354,
+    "commit": "519b3caee89cce43eab4feebffeccdcc75f5bcd3",
+    "previous_malformed_text": "519b3caee89cce43eab4feebffecc75f5bcd3"
+  },
+  "actual_dependencies": [
+    "#356 exact combined mixed score uses #354 legal domains and residual local count",
+    "#354 guarded74 imports #338 transport9, which imports #331 guard67",
+    "#331 guard67 uses #323 native67 and CRT join",
+    "Wave 472 recomputes the shared mixed part only. Original full corner margins, sign ledger, physical frontier and qualified wings are inherited."
+  ],
+  "sources": [
+    {
+      "pr": 356,
+      "commit": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+      "path": "analysis/r12_global_fixed68_fibre_discounts/README.md",
+      "git_blob": "3c08f8abb03c404e9f9b492847465843cb5289d8",
+      "sha256": "fa466958a2b67e3ca9367170fa14fa6eb4609faca09147865bb25c3daaaaab83",
+      "bytes": 3354
+    },
+    {
+      "pr": 356,
+      "commit": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+      "path": "analysis/r12_global_fixed68_fibre_discounts/lift75.py",
+      "git_blob": "6a26ffc1cec537800aad1b37fb2eb282f05f8f76",
+      "sha256": "a91526e9430687970c6446c33a88edda83ca6890d15a537274ad9de6e625f39e",
+      "bytes": 5919
+    },
+    {
+      "pr": 356,
+      "commit": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+      "path": "analysis/r12_global_fixed68_fibre_discounts/verify75.py",
+      "git_blob": "72a7b0f6d45b7900fc2c8930ce11498e64f11d62",
+      "sha256": "b7bbaa38f3ae5cd35cd7c4581a34007f9295e06ee5a761417ef6fc8781cd8c0e",
+      "bytes": 3341
+    },
+    {
+      "pr": 356,
+      "commit": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+      "path": "analysis/r12_global_fixed68_fibre_discounts/replay_log.txt",
+      "git_blob": "9355fd93901cb55a7581ee48fc7978f33fc28aca",
+      "sha256": "102ba0eb8d4285d2b9c81093b73cf2c6bb9016f4fc25a144521a0695054a5572",
+      "bytes": 615
+    },
+    {
+      "pr": 354,
+      "commit": "519b3caee89cce43eab4feebffeccdcc75f5bcd3",
+      "path": "analysis/r12_fixed68_native_hypergraph_statewise/README.md",
+      "git_blob": "51e0ad6a42ccf66562d15f522c74ea9c02ab2a52",
+      "sha256": "9d6739539c5912b95ee345e9938f89d59693997263bfea5207b58b00909ff77a",
+      "bytes": 3739
+    },
+    {
+      "pr": 354,
+      "commit": "519b3caee89cce43eab4feebffeccdcc75f5bcd3",
+      "path": "analysis/r12_fixed68_native_hypergraph_statewise/cert74.py",
+      "git_blob": "d2d06707e5583c616735f5114c3df4a1353079a4",
+      "sha256": "ef077180443c0a72d1c94be51a99773bd7403c4e66939e7b8e25c059577d30af",
+      "bytes": 4981
+    },
+    {
+      "pr": 354,
+      "commit": "519b3caee89cce43eab4feebffeccdcc75f5bcd3",
+      "path": "analysis/r12_fixed68_native_hypergraph_statewise/guarded74.py",
+      "git_blob": "61a5a6a9306109101738187abf9cd5896308188e",
+      "sha256": "b724efded97e2dc044e6937522a07220be56def53d5b614be360ddc64b900d92",
+      "bytes": 1458
+    },
+    {
+      "pr": 354,
+      "commit": "519b3caee89cce43eab4feebffeccdcc75f5bcd3",
+      "path": "analysis/r12_fixed68_native_hypergraph_statewise/residual74.py",
+      "git_blob": "4be5c650be6f43c3fc9bd0c3abdfe3e0508f6e7e",
+      "sha256": "76bf97be28e22cb9288f982f849983264994442221a8ac87d6a2a75c86d264bf",
+      "bytes": 4359
+    },
+    {
+      "pr": 338,
+      "commit": "ee0bb0e39c7ee47404e42790a997d2f990f21f5d",
+      "path": "analysis/r12_crt_transport_phase19/transport9.py",
+      "git_blob": "6cec1762c3fc6bf54f66f437bac524f524de628e",
+      "sha256": "bc986fe1073c55239e9d21e5c63f9ad9c476644364ceb924407385917f8541ac",
+      "bytes": 4867
+    },
+    {
+      "pr": 331,
+      "commit": "2ee6df41e8c5c3a0a266b3557c4d94c7bc4a67e8",
+      "path": "analysis/r12_global_67_crt/README.md",
+      "git_blob": "dba418bca9baae32e84609442fe81ebb3bb473f8",
+      "sha256": "79be08a119efcf3c4a120fb2af512bae3e793c11ae7cc66ca8a0a74fedb8bc84",
+      "bytes": 3843
+    },
+    {
+      "pr": 331,
+      "commit": "2ee6df41e8c5c3a0a266b3557c4d94c7bc4a67e8",
+      "path": "analysis/r12_global_67_crt/guard67.py",
+      "git_blob": "746b95612fc96a26b6fca2aef04e565f15d88805",
+      "sha256": "5a0029dddb1cc9efc3eb9cd3aafc7ac552a0276f9c05634ffe09f9c814d70130",
+      "bytes": 4087
+    },
+    {
+      "pr": 323,
+      "commit": "6558e876a6d3ea258d623357688dfecf2eb0de29",
+      "path": "analysis/research/r12_crt_join_phase_local_67/native67.py",
+      "git_blob": "b74123c5bd360f29317c16b081de5e52822c38d9",
+      "sha256": "7a60ef3d97771061d90d918f1edbd5a39bd176894de8e29b5fe93229705686a2",
+      "bytes": 6789
+    },
+    {
+      "pr": 323,
+      "commit": "6558e876a6d3ea258d623357688dfecf2eb0de29",
+      "path": "analysis/research/r12_crt_join_phase_local_67/crt_gate.py",
+      "git_blob": "8bdff931b7d29fb150938d289744b3bcaa85c892",
+      "sha256": "24f5b8417a303e7d9e64be4d2c7fde20357d0ff5f10003e228385c9397dd733d",
+      "bytes": 5375
+    },
+    {
+      "pr": 787,
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "path": "analysis/research-index/wave-27/README.md",
+      "git_blob": "c31a48ad0530ad78f38c3dfbbf820bf3e73eac9f",
+      "sha256": "2bed385254bdbc2be636d801f6dac8bb433a415cbb395d7e3a9e8e87d8da6627",
+      "bytes": 5799
+    },
+    {
+      "pr": 787,
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "path": "analysis/research-index/wave-27/replay.py",
+      "git_blob": "8a5830881c8a5dc8f01b5a15368aeeeab7438722",
+      "sha256": "6f558cc1b9e083f5257d1f4cbb306202b79c321b94333c06366e4c1a628f07e6",
+      "bytes": 9044
+    },
+    {
+      "pr": 787,
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "path": "analysis/research-index/wave-27/receipts/physical.stdout",
+      "git_blob": "6ceed936524574ce5f9524cdaf19225e1e7d16d5",
+      "sha256": "d87eadbb93b5879ebc2a1ccd298802e4f647f8792ca6a122bf14bf306b70b400",
+      "bytes": 2278
+    }
+  ],
+  "verified_predecessor_index_copies": [
+    {
+      "filename": "README.md",
+      "git_blob": "51e0ad6a42ccf66562d15f522c74ea9c02ab2a52"
+    },
+    {
+      "filename": "replay_log.txt",
+      "git_blob": "c26066f6a0e42b1aa9690171b930d144fa3049f4"
+    }
+  ],
+  "pr356_status": {
+    "draft_head": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+    "merged": false,
+    "github_test_merge": "c63b6c07d355dde29b9d79dcd8e4a964a1d00cbf"
+  }
+}

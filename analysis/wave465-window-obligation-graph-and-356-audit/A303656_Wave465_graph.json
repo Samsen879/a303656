@@ -1,0 +1,593 @@
+{
+  "wave": 465,
+  "identity": {
+    "repository": "Samsen879/a303656",
+    "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+    "comparison_index_commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+    "comparison_index_tree": "99f4d705925c8eb168ce25cb8ca101416146d855",
+    "comparison_wave362_subtree": "68845256588faeb7c0bc74d57d2030651bd8ea81",
+    "wave464_commit": "09475d827cd9ff056136e9a402255f65171618cf",
+    "wave464_subtree": "03546cef8cc617a3f21ffaf70cd6eb703a99f5be",
+    "wave464_manifest_blob": "7b46408ce784c5d39432f087d31d0a5384d78a00",
+    "wave464_manifest_sha256": "e78faec7a40511965e356266660346af5798ed94ebb90c1096acdcc73f375019",
+    "release_policy": "Draft readbacks at frozen heads. Wave 363 remains locally audited and held. This delta performs no remote writes."
+  },
+  "normalization": {
+    "window": "(X,2X]",
+    "true_integer_count": "floor(2X)-floor(X)",
+    "actual_endpoints": [
+      "X-sigma",
+      "2X-sigma"
+    ],
+    "scale": 1000000000000000000,
+    "scope": "Finite certified global strict caps in the pinned inventory",
+    "safe": "K42<2/3 where invoked",
+    "physical": "Includes separately audited K42 <= 276048209661/10^12 < .277 where invoked"
+  },
+  "local_inputs": {
+    "comparison_replay": {
+      "local": "A303656_Wave460_frontier.py",
+      "sha256": "07b10aa9d027efcca4d40a029998dfeccf5a3856058b5ab81263349c2101ab6c"
+    },
+    "indexed_onsets": {
+      "local": "a303656-codex-audit/updates/wave-362/index/best-onsets.json",
+      "sha256": "e3d3778998d5b967a48fe9ce59d175daab8a75ac64536904e0c76a8859318145",
+      "url": "https://github.com/Samsen879/a303656/blob/92cbc829fb5eb88adaf74e267c6c582bba410749/analysis/research-index/wave-362/index/best-onsets.json",
+      "git_blob": "2ef4f281486a93c0a94a143d5ffd642d15c33cde"
+    },
+    "w292_windows": {
+      "local": "a303656-codex-audit/updates/wave-292/receipts/windows.txt",
+      "sha256": "aa5d935c2138b19eff5ca8bb3cad8072ed8fb7ca5784770481d85d95497494bd",
+      "url": "https://github.com/Samsen879/a303656/blob/92cbc829fb5eb88adaf74e267c6c582bba410749/analysis/research-index/wave-292/receipts/windows.txt",
+      "git_blob": "a2b5923c88ab5ec236b7718f86e9b1d051809ff7"
+    },
+    "w292_scaler": {
+      "local": "a303656-codex-audit/updates/wave-292/window_family.py",
+      "sha256": "e0554461d2ae9f709543a3c8f5cd8ae65e32e2b260c52bef70091f9567039dc3",
+      "url": "https://github.com/Samsen879/a303656/blob/92cbc829fb5eb88adaf74e267c6c582bba410749/analysis/research-index/wave-292/window_family.py",
+      "git_blob": "40ebd2a7b9816d9033bc153b9f018490ed221a46"
+    },
+    "w464_scores": {
+      "local": "a303656-wave461-public-slice-input.json",
+      "sha256": "7e588e3f8970a4279108586fc69b68e03690e377eec666512beba5e809665be8"
+    },
+    "w461_root": {
+      "local": "a303656-wave461-index-pub/ROOT_REPLAY.txt",
+      "sha256": "864123f28f89756f53425a5fa3d8d66401bbc8b39cef00e0266eb206269c02e4",
+      "url": "https://github.com/Samsen879/a303656/blob/0589bedbea4f136589ead325322b30aaa39a92a6/analysis/wave461-s77-joint-head-explicit-improvement/ROOT_REPLAY.txt"
+    },
+    "w462_root": {
+      "local": "wave462-index-pub.vRY6l5/ROOT_REPLAY.txt",
+      "sha256": "d95bcffff248a2652f2f684a6d22c22cf12d685b9d5e1087e1b1e8191a3127fd",
+      "url": "https://github.com/Samsen879/a303656/blob/243a3897ea4e89ff25c17128645666d227fd442f/analysis/wave462-joint-head-earlier-windows/ROOT_REPLAY.txt"
+    },
+    "w463_root": {
+      "local": "wave463-index-pub.n5TDiG/ROOT_REPLAY.txt",
+      "sha256": "4c767c0b5c84e76fe6b4736d829c7a0dfab4d32f4b247e5b05fb39956774aa72",
+      "url": "https://github.com/Samsen879/a303656/blob/2dfb335db4ea98ace606eed383ee8d186c089d3a/analysis/wave463-joint-head-earlier-73-74/ROOT_REPLAY.txt",
+      "git_blob": "0c76e2203cc17ceedba134d0f1a5f638dd48a9fa"
+    },
+    "w464_root": {
+      "local": "wave464-index-pub.a2RyFt/ROOT_REPLAY.txt",
+      "sha256": "3d5f7c7bb17cefdaf71ecb3630db2e7654e3e13ab5b75e75b803c82b2cc1b22a",
+      "url": "https://github.com/Samsen879/a303656/blob/09475d827cd9ff056136e9a402255f65171618cf/analysis/wave464-joint-head-all-eligible-57-72/ROOT_REPLAY.txt",
+      "git_blob": "5e97f7d4dc19154ecf597abe37c2e835c33295c4"
+    },
+    "w464_code": {
+      "local": "A303656_Wave464_joint_head_block.py",
+      "sha256": "037861ff6ffef73f5006bd6df00894fed8cb9eeaf40d608a14f69b2a8262b4b9",
+      "url": "https://github.com/Samsen879/a303656/blob/09475d827cd9ff056136e9a402255f65171618cf/analysis/wave464-joint-head-all-eligible-57-72/A303656_Wave464_joint_head_block.py",
+      "git_blob": "208eb82e32cb33e08056830e1e70362ab1f4db10"
+    },
+    "w464_proof": {
+      "local": "A303656_Wave464_joint_head_block.txt",
+      "sha256": "9eee0eae844ffe3173d68b69e3cce197ace67b4ca2922e673d023c4f8c61098d",
+      "url": "https://github.com/Samsen879/a303656/blob/09475d827cd9ff056136e9a402255f65171618cf/analysis/wave464-joint-head-all-eligible-57-72/A303656_Wave464_joint_head_block.txt",
+      "git_blob": "ccea8eaa7b41bf0145f242d8b792c28d200f1a95"
+    }
+  },
+  "nodes": [
+    {
+      "id": "#331",
+      "status": "pinned source",
+      "commit": "2ee6df41e8c5c3a0a266b3557c4d94c7bc4a67e8",
+      "detail": "Fixed-67 common parent antecedent."
+    },
+    {
+      "id": "#354",
+      "status": "pinned source",
+      "commit": "519b3caee89cce43eab4feebffeccdcc75f5bcd3",
+      "detail": "Common-parent/qualified wing on fixed-68; inherited 4785/4788 states."
+    },
+    {
+      "id": "#1529",
+      "status": "pinned source",
+      "commit": "dde725a74d7c85258f0a086ea28888298dd135af",
+      "detail": "Native first-max chooser, base scores and seed space."
+    },
+    {
+      "id": "#2057",
+      "status": "pinned source",
+      "commit": "44316a4502ed45df8908caa74749ac0c0664dcf1",
+      "detail": "Frozen inverse majorant and continuation inputs."
+    },
+    {
+      "id": "#2060",
+      "status": "pinned source",
+      "commit": "33075aeebf44e6392d59cb35d9ada86ae17f3936",
+      "detail": "Seven-read inverse refund for the average of the same unweighted Q0."
+    },
+    {
+      "id": "#2064",
+      "status": "pinned source",
+      "commit": "a3464d3b0aeba194e59793c527b5a77b158a5b73",
+      "detail": "Precedent using a distinct physical test and payments."
+    },
+    {
+      "id": "#2214",
+      "status": "pinned source",
+      "commit": "538f323a0cb45a67421905ebdae3b4b61383e5e6",
+      "detail": "Weighted AP and physical lattice transfer."
+    },
+    {
+      "id": "#2219",
+      "status": "pinned source",
+      "commit": "829974319f71a3ece53c681ed93c103d74a78942",
+      "detail": "Original signed bands and allocation."
+    },
+    {
+      "id": "#2342",
+      "status": "pinned source",
+      "commit": "44805280456228a4caa32824da7bd8452514b7ab",
+      "detail": "Full-modulus transfer and complete joint-tail framework."
+    },
+    {
+      "id": "#2368",
+      "status": "pinned source",
+      "commit": "a3a3fc37d5f402485d992be8f14a7edbeb44bc04",
+      "detail": "Actual split-5 mark."
+    },
+    {
+      "id": "#2384",
+      "status": "pinned source",
+      "commit": "75c52451f57643be7a2be85b3c7004308b422262",
+      "detail": "Conditional actual exponent clock and full-window transport."
+    },
+    {
+      "id": "#2399",
+      "status": "pinned source",
+      "commit": "1952baa787555f4331a7e59edef341dacfe1c939",
+      "detail": "Original closed full-modulus 21-tuple family."
+    },
+    {
+      "id": "#3286",
+      "status": "pinned source",
+      "commit": "0589bedbea4f136589ead325322b30aaa39a92a6",
+      "detail": "Joint-head finite replacement at s=77."
+    },
+    {
+      "id": "#3291",
+      "status": "pinned source",
+      "commit": "243a3897ea4e89ff25c17128645666d227fd442f",
+      "detail": "Same physical scalers at s=75/76."
+    },
+    {
+      "id": "#3294",
+      "status": "pinned source",
+      "commit": "2dfb335db4ea98ace606eed383ee8d186c089d3a",
+      "detail": "Same physical scalers at s=73/74 and s=56 proof-domain failure."
+    },
+    {
+      "id": "#3298",
+      "status": "pinned source",
+      "commit": "09475d827cd9ff056136e9a402255f65171618cf",
+      "detail": "All sixteen exact s=57..72 rows."
+    },
+    {
+      "id": "#356",
+      "status": "historical certificate; bounded fresh local audit",
+      "detail": "All 4788 states remain inherited. Direct local replay of exact 11/151 profile and the three common-rectangle readers.",
+      "commit": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+      "path": "analysis/r12_global_fixed68_fibre_discounts",
+      "readme_blob": "3c08f8abb03c404e9f9b492847465843cb5289d8",
+      "lift75_blob": "6a26ffc1cec537800aad1b37fb2eb282f05f8f76",
+      "verify75_blob": "72a7b0f6d45b7900fc2c8930ce11498e64f11d62"
+    },
+    {
+      "id": "history.priority",
+      "status": "unchanged",
+      "detail": "All other original priority claims retain their scopes and inherited audit credits.",
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "path": "analysis/research-index/audit.json",
+      "heads": {
+        "367": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+        "693": "f563e903d1c083157a5ff3f94d906ce220a12cdf",
+        "765": "969d79bab53340ed6aaf46f2904207ccda1ddc07",
+        "766": "f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb",
+        "767": "923b5cc1d36d13f455233e2f0bdcf7439ab864d6",
+        "768": "6ba2498138db49cef716b33bf6accd800d060edc",
+        "769": "92c2a50c4eb015331ab439a556666e93cc0238c9",
+        "770": "bb5e809b506b05692852c142f88338d964804f4b",
+        "771": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+        "772": "6eea0e8bcfcd3b7d58ae5cabb1b32c7721d5520d",
+        "773": "b80801c9f122165053593eb5f2f473e73171d472",
+        "774": "cc422d7177ff28206aba16b8946c4e8ad3fbbfa3"
+      }
+    },
+    {
+      "id": "w286",
+      "status": "inherited local and transfer proof",
+      "detail": "Split-17 mod-64/5/17 profile, raw marked towers, signed mass charges and weighted AP. The old conditional s=65 numerical target does not enter.",
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "path": "analysis/research-index/wave-286",
+      "manifest_sha256": "72545851a3c756501bd17192d849ea1bd84aa759df1916a23dfd7e5d5949545d"
+    },
+    {
+      "id": "w289-290",
+      "status": "inherited",
+      "detail": "Per-bucket smaller cyclic envelope, both preperiod charges and full signed terminal mass.",
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "paths": [
+        "analysis/research-index/wave-289",
+        "analysis/research-index/wave-290"
+      ]
+    },
+    {
+      "id": "w292",
+      "status": "inherited proof; arithmetic checked",
+      "detail": "Original full Q and Q_I, complete mixed tail B_Q < (21/10)Z^(-7/9)+11/Z, weighted AP and lattice, raw/signed terms, and both exact scalers.",
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "path": "analysis/research-index/wave-292",
+      "manifest_sha256": "c158fcc4700e38d9371c464f2592af2956114186b707d11a8fde2cc2ccbd1fc8"
+    },
+    {
+      "id": "head",
+      "status": "mathematical compatibility and exact controls",
+      "detail": "Same unweighted Q0=1-S_Y/(A S_Y+beta), seed measure, selector and seven low reads. Upper CRT expectation 224201493278458/10^18. The joint 43/127 partition is used only to sharpen the reciprocal budget on that same probability space."
+    },
+    {
+      "id": "cone",
+      "status": "mathematical compatibility",
+      "detail": "Condition on the original history before averaging. The term beyond Q0 in the clipped-square inequality is the existing K11 floor payment. Marked weights preserve g+a_mark H_Q>=1."
+    },
+    {
+      "id": "raw_signed",
+      "status": "inherited",
+      "detail": "Complete raw/signed periods and tails, two marked omitted towers, both preperiods, overflow and terminal mass. Both sets of weights unchanged. The signed allocation includes the old and 3/2 branches, the smaller 7/(5b) cyclic bound, split ratios 9/20 and 27/40, and full terminal W_I."
+    },
+    {
+      "id": "endpoint",
+      "status": "inherited analytic bridge and fresh finite checks",
+      "detail": "Same label multiset from X including duplicate 28, both actual translated endpoints, full half-line, exact floor denominator and both reserves."
+    },
+    {
+      "id": "w464_arithmetic",
+      "status": "fresh byte-identical replay",
+      "detail": "Both exact directed scalers on every original row, with both heads. Cold exact stdout comparison against the immutable public receipt including #2060 low score sums."
+    },
+    {
+      "id": "w464_theorem",
+      "status": "verified by composition",
+      "detail": "Strict whole-window exception cap for every real X>=2^(2^s), for each fixed s=57..72."
+    },
+    {
+      "id": "w465_frontier",
+      "status": "fresh exact arithmetic",
+      "detail": "Exact incumbent comparisons and record lows using the pinned targeted snapshot, Wave 460 audited old comparison set, W292 and #3286/#3291/#3294."
+    },
+    {
+      "id": "scope.class8",
+      "status": "separate",
+      "detail": "Strict support inside residue class 8 modulo 60 on both original cuts. #2981 gives >86.89629375% from X>=2^4096. #2927 gives >89.74272762% from X>=2^182299.",
+      "heads": {
+        "2927": "ac9e5ca4edab075dba711b151858ebb687bda690",
+        "2981": "b382c96b921f955832888b1ab9630adcca05c14e"
+      }
+    },
+    {
+      "id": "scope.limsup",
+      "status": "separate",
+      "detail": "#2060 gives strict whole-window limsup below 224.201493278458 ppm. A finite onset at that number and existence of a natural-density limit remain uncertified here."
+    },
+    {
+      "id": "scope.pointwise",
+      "status": "open",
+      "detail": "The pointwise conjecture remains open."
+    },
+    {
+      "id": "scope.s56",
+      "status": "excluded proof domain",
+      "detail": "Published log Z>38 and log H3>19 fail. This is a certificate boundary."
+    },
+    {
+      "id": "history.fibre",
+      "status": "fresh independent local arithmetic",
+      "detail": "1661 anchor pairs, 313 full fibre profiles, three exact reader joins, and native 5/29 signed max stripe. Full main branch/corner search inherited."
+    }
+  ],
+  "edges": [
+    {
+      "from": "#2060",
+      "to": "#2057",
+      "kind": "requires"
+    },
+    {
+      "from": "#2060",
+      "to": "#1529",
+      "kind": "requires"
+    },
+    {
+      "from": "#2064",
+      "to": "#2060",
+      "kind": "requires"
+    },
+    {
+      "from": "head",
+      "to": "#2060",
+      "kind": "requires"
+    },
+    {
+      "from": "head",
+      "to": "#1529",
+      "kind": "requires"
+    },
+    {
+      "from": "head",
+      "to": "#2057",
+      "kind": "requires"
+    },
+    {
+      "from": "head",
+      "to": "#3286",
+      "kind": "requires"
+    },
+    {
+      "from": "cone",
+      "to": "head",
+      "kind": "requires"
+    },
+    {
+      "from": "cone",
+      "to": "w286",
+      "kind": "requires"
+    },
+    {
+      "from": "cone",
+      "to": "w292",
+      "kind": "requires"
+    },
+    {
+      "from": "#2399",
+      "to": "#2384",
+      "kind": "requires"
+    },
+    {
+      "from": "w292",
+      "to": "#2399",
+      "kind": "requires"
+    },
+    {
+      "from": "w292",
+      "to": "#2342",
+      "kind": "requires"
+    },
+    {
+      "from": "w292",
+      "to": "w289-290",
+      "kind": "requires"
+    },
+    {
+      "from": "w289-290",
+      "to": "#2219",
+      "kind": "requires"
+    },
+    {
+      "from": "w286",
+      "to": "#2368",
+      "kind": "requires"
+    },
+    {
+      "from": "w286",
+      "to": "#2214",
+      "kind": "requires"
+    },
+    {
+      "from": "w286",
+      "to": "#2219",
+      "kind": "requires"
+    },
+    {
+      "from": "raw_signed",
+      "to": "w292",
+      "kind": "requires"
+    },
+    {
+      "from": "raw_signed",
+      "to": "w286",
+      "kind": "requires"
+    },
+    {
+      "from": "endpoint",
+      "to": "#2214",
+      "kind": "requires"
+    },
+    {
+      "from": "endpoint",
+      "to": "#2342",
+      "kind": "requires"
+    },
+    {
+      "from": "endpoint",
+      "to": "w292",
+      "kind": "requires"
+    },
+    {
+      "from": "#3286",
+      "to": "#2060",
+      "kind": "requires"
+    },
+    {
+      "from": "#3286",
+      "to": "w292",
+      "kind": "requires"
+    },
+    {
+      "from": "#3291",
+      "to": "#3286",
+      "kind": "requires"
+    },
+    {
+      "from": "#3294",
+      "to": "#3291",
+      "kind": "requires"
+    },
+    {
+      "from": "#3298",
+      "to": "#3291",
+      "kind": "requires"
+    },
+    {
+      "from": "#3298",
+      "to": "w292",
+      "kind": "requires"
+    },
+    {
+      "from": "w464_arithmetic",
+      "to": "#3298",
+      "kind": "requires"
+    },
+    {
+      "from": "w464_theorem",
+      "to": "w464_arithmetic",
+      "kind": "requires"
+    },
+    {
+      "from": "w464_theorem",
+      "to": "cone",
+      "kind": "requires"
+    },
+    {
+      "from": "w464_theorem",
+      "to": "raw_signed",
+      "kind": "requires"
+    },
+    {
+      "from": "w464_theorem",
+      "to": "endpoint",
+      "kind": "requires"
+    },
+    {
+      "from": "w465_frontier",
+      "to": "w464_theorem",
+      "kind": "requires"
+    },
+    {
+      "from": "w465_frontier",
+      "to": "#3294",
+      "kind": "requires"
+    },
+    {
+      "from": "w465_frontier",
+      "to": "#3291",
+      "kind": "requires"
+    },
+    {
+      "from": "w465_frontier",
+      "to": "#3286",
+      "kind": "requires"
+    },
+    {
+      "from": "history.fibre",
+      "to": "#356",
+      "kind": "requires"
+    },
+    {
+      "from": "#356",
+      "to": "#354",
+      "kind": "requires"
+    },
+    {
+      "from": "#354",
+      "to": "#331",
+      "kind": "requires"
+    },
+    {
+      "from": "head",
+      "to": "#2064",
+      "kind": "precedent only"
+    },
+    {
+      "from": "#3298",
+      "to": "#3294",
+      "kind": "comparison and predecessor"
+    },
+    {
+      "from": "#356",
+      "to": "history.priority",
+      "kind": "scope preserved"
+    },
+    {
+      "from": "w465_frontier",
+      "to": "scope.class8",
+      "kind": "separate scope"
+    },
+    {
+      "from": "w465_frontier",
+      "to": "scope.limsup",
+      "kind": "separate scope"
+    },
+    {
+      "from": "w465_frontier",
+      "to": "scope.pointwise",
+      "kind": "separate scope"
+    },
+    {
+      "from": "w465_frontier",
+      "to": "scope.s56",
+      "kind": "separate scope"
+    }
+  ],
+  "comparison_pr_heads": {
+    "2064": "a3464d3b0aeba194e59793c527b5a77b158a5b73",
+    "2219": "829974319f71a3ece53c681ed93c103d74a78942",
+    "2342": "44805280456228a4caa32824da7bd8452514b7ab",
+    "2368": "a3a3fc37d5f402485d992be8f14a7edbeb44bc04",
+    "2372": "a17026663ac32f18791708419014479e58e0cc7e",
+    "2384": "75c52451f57643be7a2be85b3c7004308b422262",
+    "2410": "6aadd657774f5c84799e8024a3a19c79b2af7476",
+    "2418": "147a9b88e92c170be877ff265f33582a32a116a2",
+    "2447": "a1065924c09af4357b73e061a7fbf021cc13e2eb",
+    "2451": "0dc12f4712bfa07476bee56361e3f3ae01a406a9",
+    "2454": "8bdbd352ff435cc8123aa605836df191a9aceb0d",
+    "2458": "b47e67001f17c4e5400e8b85d1ca285d15ec04dc",
+    "2464": "7a17d31d63a3491045ef627e0dc6ffeddf24155a",
+    "2465": "8c3ce0f59043957f4b956d0f3e1528f125435434",
+    "2478": "8b268a66ea9ce3e8e7ec9c44e4c498e52b53d52c",
+    "2481": "cb97c0bcad5ef1eb648716b5a598ddcf295d48dd",
+    "2485": "fca0f3d31af9a43bb4e709f089752aec8c670666",
+    "2486": "a76615a1291b3ec2643b3cdf9d13b218b736dd11",
+    "2487": "024424a396531398b5701f376f81eaaae6fcbd08",
+    "2490": "4ae6bbf26b0931ebb69f97dd40c19e7ef0f44cc1",
+    "2494": "27c3d02b2f092f92af3135e89b62e49ed4288865",
+    "2502": "6cb8781e97b19db4f041d1abe27e6685752e1b25",
+    "2509": "0f080d6ce18fb7edbc9380570bb4479024c2e6aa",
+    "2584": "790918fb93e40cd8e42f7fdbad2f5449f56daa8a",
+    "2591": "4b9b3c246f5b4b3e413cc25006a74cd57d37baf7",
+    "2597": "648a38209f34440024a3b74fd08f4af945a9e8f6",
+    "2614": "41e497556caf81b8e26b2140f234f1ab5981fb3b",
+    "2623": "6158cb21dc90a036e1ca2f34ae3afcf9071a33d4",
+    "2625": "cff04cb66b33f498c675644a082c10a63cb4b800",
+    "2631": "1e84cf071810714dfd7acfd4c1b49e6a8d959d3f",
+    "2634": "7d20c9f255b114afa703906c78d8859fb8d34a5f",
+    "2637": "67ee32648cffd8ed4fd929fecf1aaf3f8f3c3b81",
+    "2646": "58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e",
+    "2653": "1803137066fc61285c21312976fee8ff3dec3ffd",
+    "2658": "9010a66cb5956d2286cd872dc76d79b64fa88b98",
+    "2664": "e0a5681e04816f913dc3b4d0830bcee3dbdee4c3",
+    "2704": "9742e40495cdebf8fd8c3569e4ed6daa804570b5"
+  },
+  "comparison_readback_notes": {
+    "2487": "Original audited head. Current 714e8cba2162736845f222e4658fcf2a62877618 refreshes replay manifest after fallback-path fix.",
+    "2490 and 2494": "Use the byte-identical UTF-8 readbacks recorded in Wave 318."
+  }
+}

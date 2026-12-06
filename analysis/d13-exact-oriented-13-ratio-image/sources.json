@@ -1,0 +1,29 @@
+{
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "inputs": {
+    "AXES": {
+      "commit": "541339a9b57c213cdcf2bb21b1c9ccc3a9db7b24",
+      "path": "analysis/r5-p6-original-d13-seven-two-middle-witnesses/axes.json",
+      "blob": "08803af8305d7f7917a19729838fd394c43eda70",
+      "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88"
+    },
+    "PHASE": {
+      "commit": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+      "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+      "blob": "e85e328f1bcddcdcb90921cb0ca5321649f68dec",
+      "sha256": "302690798d831228200d1a7672c903e2408d1f0070d21098e53674de989ad285"
+    },
+    "STOCK": {
+      "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+      "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/compact_stock.txt",
+      "blob": "c8f959b80ef76d16674253bab3a9664d87db6e0a",
+      "sha256": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6"
+    },
+    "RETURN_REPLAY": {
+      "package": "a303656-d13-return-plus-provenance",
+      "file": "replay.py",
+      "sha256": "4b3acc3df5702d054a1e74ed876e5998cc13d4030ff9a921dfa79e76e9f03381"
+    }
+  }
+}

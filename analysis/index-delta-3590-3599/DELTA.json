@@ -1,0 +1,805 @@
+{
+  "repository": "Samsen879/a303656",
+  "cutoff": {
+    "date": "2026-12-04",
+    "first_pr": 3590,
+    "last_pr": 3599,
+    "later_drafts_excluded": true
+  },
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "baseline": {
+    "pr": 3595,
+    "head": "ddd1264088acf4f9f099c34e6d5a96a6942995e4",
+    "source": "analysis/index-delta-3557-3589/INDEX.md",
+    "git_blob": "83c68b326830f0f7ff007764373a51f0128d944c",
+    "sha256": "13a8959ee0ac8dbf1283e32354fae731e2ffe299b971616b05f3eedd75918de7",
+    "graph": "analysis/index-delta-3557-3589/DELTA.json",
+    "graph_sha256": "542cfcfa115af42f84e2b60c89061ba90bbec33fd18974367740202e13eaa07e"
+  },
+  "priority": {
+    "unchanged": true,
+    "prs": [
+      367,
+      356,
+      693,
+      765,
+      766,
+      767,
+      768,
+      769,
+      770,
+      771,
+      772,
+      773,
+      774
+    ],
+    "inherited_via": 3595
+  },
+  "entries": [
+    {
+      "pr": 3590,
+      "head": "d6050da619025eac8bdae5d60686493c68a14dde",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open unmerged draft",
+      "family": "Gap-24",
+      "title": "Gap-24: coupled overflow reverses the two-box tensor sign",
+      "source": "analysis/gap24-coupled-top-next/README.md",
+      "scope": "One exterior negative r in the original growing singleton range, all prefix directions, and the two original positive Brun boxes. The exact joint factor is the product of the marginals minus the centered mixed overflow term. At native (13,15) single incidences and no square incidence, both marginals are positive and the joint geometry is negative in both phases at every sufficiently large real start.",
+      "limits": "New words with nonempty E1 in the upper dyad of box 1 cost O(Ha_v/[ell(1+log ell)]); those meeting its remainder cost O(Ha_v/[1+log ell]). The earlier top-only sector is E1 empty. The finite r=17 fixture is an original low-support word outside the asymptotic growing selector. No full low-pool or Boolean result.",
+      "recipe": "python3 -I -B replay.py | cmp - replay.out",
+      "dependency_edges": [
+        {
+          "pr": 3539,
+          "head": "4013e990f32da8448badf6bc0c9c74fcaa89aec9",
+          "path": "analysis/r10-04-negative-discrete-support-tail/README.md",
+          "git_blob": "84705646e6a9986178f11ed4331bc02dc678b90b",
+          "sha256": "f7b1488667cbc11152930ae9d5dc4e6d04a71da8c4df98e57fc2ac9ec0ee22b0",
+          "kind": "proof_link",
+          "scope": "wordwise same-projection estimates and original open-band atoms"
+        },
+        {
+          "pr": 3546,
+          "head": "9b8df23f62a2b172e35c97fa64afad0a18fb6490",
+          "path": "analysis/gap24-polylog-negative-discrete-tail/README.md",
+          "git_blob": "813d8c1ad1d286c43bc4e6fb10b8a80cb9c1bddc",
+          "sha256": "867d2efe93cb6dbad8ef7de98078ca1a38544e81a678b2c32d349abb0091270a",
+          "kind": "proof_link",
+          "scope": "forced-factor progression bound or comparison"
+        },
+        {
+          "pr": 3555,
+          "head": "3aed8070832c5965667485c36eb87c009539628b",
+          "path": "analysis/gap24-low-support-selected-projection/README.md",
+          "git_blob": "fd063338361640b40b6f95c99af77ce1437893b1",
+          "sha256": "ba1545af2fe31ce0cacf07312c49f29f19eb40faf8011087482e94dfea773b39",
+          "kind": "proof_link",
+          "scope": "literal prefix and full normalizer kernel"
+        },
+        {
+          "pr": 3586,
+          "head": "3e8cdbc6146daedd441bff37cf37f7c396c2498f",
+          "path": "analysis/gap24-full-top-box/README.md",
+          "git_blob": "cd610e8f9d32995454d5ba86abb7470bc0d31788",
+          "sha256": "ae06e189b25e74c7ad993f9331fc064fa71b4750e46613ff10c038288b5c6650",
+          "kind": "inherited single-box E1=empty",
+          "scope": "inherited single-box E1=empty"
+        }
+      ],
+      "alternative_archives": [],
+      "replay": {
+        "now": "stdout byte-identical",
+        "expected": "replay.out",
+        "sha256": "62ab6f11e523a3f7990a495c472497841b4f935e90757d2844bbb8d6e2bade56",
+        "retry_wall_seconds": 43.13
+      }
+    },
+    {
+      "pr": 3591,
+      "head": "e936736734fd25c05d803677f23ccc48c0c6099c",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open unmerged draft",
+      "family": "Lean split labels",
+      "title": "Lean: unconditional a=2 split-label classification",
+      "source": "analysis/lean-unconditional-a2-closure/README.md",
+      "scope": "Lean Std unconditionally closes all a=2 and s>32 with exactly b=2, label 34 and signed roots ±30. Uses oriented norm-46 division, a dyadic argument and the ordered mod-13 period.",
+      "limits": "The historical #3591 delta did not cover a=3 with b>2. #3599 now completes that branch. Root/prior cold evidence is read back; this audit did not compile Lean.",
+      "recipe": "bash replay.sh DIR3580 DIR3584",
+      "dependency_edges": [
+        {
+          "pr": 3560,
+          "head": "58e6718cf266d75118f9d5afcbb27f0774f75fa9",
+          "path": "analysis/pell-split-label-small-slices/PROOF.md",
+          "git_blob": "d284378c6896d97147b7c9480df0ac90a8351819",
+          "sha256": "99d479590dda3b8873d59e0943bb1de20489c6b85b76262954f3a2bbcebff3cb",
+          "kind": "source_pin",
+          "scope": "ordinary antecedent"
+        },
+        {
+          "pr": 3560,
+          "head": "58e6718cf266d75118f9d5afcbb27f0774f75fa9",
+          "path": "analysis/pell-split-label-small-slices/replay.py",
+          "git_blob": "ee6f1d4a33423d600d47505fa06e5ee18ee30b8d",
+          "sha256": "1279c77025dfaa93897357822c972613288f2dfd8e668b575477da39e89271b6",
+          "kind": "source_pin",
+          "scope": "ordinary antecedent"
+        },
+        {
+          "pr": 3580,
+          "head": "fe95d3b5dad425302201a5ca4b64ec66f71d1d82",
+          "path": "analysis/lean-original-high-exponent-bridge/PellReduction3558.lean",
+          "git_blob": "8ba41ffafcbfd61429e59d2e3f29297f14adc8a6",
+          "sha256": "5afde3907c14547caea02db2a7a2dcac1175c64cd8672445b6f7d9b7cfa5299f",
+          "kind": "source_pin",
+          "scope": "proved high-exponent bridge"
+        },
+        {
+          "pr": 3580,
+          "head": "fe95d3b5dad425302201a5ca4b64ec66f71d1d82",
+          "path": "analysis/lean-original-high-exponent-bridge/PellPhases3558.lean",
+          "git_blob": "d4bfb38b5138cf23e29e4203ba69e2f2c7e50bf8",
+          "sha256": "6d5f60f5736137228216f6447ad1b56979fd1f1539edec43292551bb2511d8ce",
+          "kind": "source_pin",
+          "scope": "proved high-exponent bridge"
+        },
+        {
+          "pr": 3584,
+          "head": "3819913e53a9c52816dd8b9edb83c6ab0826e255",
+          "path": "analysis/lean-certified-low-exponent-slices/LowSlices3560.lean",
+          "git_blob": "526697a647cb5c7cb0d03ca0b354630a75d22014",
+          "sha256": "5fac76ac604a6cc34e94811c6f6d4b67f6083b98c4e94396f03ebd635bf0f6dc",
+          "kind": "source_pin",
+          "scope": "checked low slices and necessary equations"
+        },
+        {
+          "pr": 3584,
+          "head": "3819913e53a9c52816dd8b9edb83c6ab0826e255",
+          "path": "analysis/lean-certified-low-exponent-slices/LowSquareClasses.lean",
+          "git_blob": "7d86543a3953aecb0432fe46f676877159852015",
+          "sha256": "3280f5606f9aa6e53fcdd816ef468cbd4b05449e9d60ee87094bf78f650b8bd2",
+          "kind": "source_pin",
+          "scope": "checked low slices and necessary equations"
+        },
+        {
+          "pr": 3584,
+          "head": "3819913e53a9c52816dd8b9edb83c6ab0826e255",
+          "path": "analysis/lean-certified-low-exponent-slices/FiniteLehmer3560.lean",
+          "git_blob": "7fac72bd5e1a5ece82291236ed62147db111ce91",
+          "sha256": "22af05e63024f1a7aa82cf9fc72dd2ae14a8fd7fbdca997c0d7fef066a39eb50",
+          "kind": "source_pin",
+          "scope": "checked low slices and necessary equations"
+        }
+      ],
+      "alternative_archives": [
+        {
+          "path": "A303656LeanPellHighBridge3558.zip",
+          "sha256": "dc1eed3bd701b65c901dbaf56a7619163153772a2c65ac702ec4c87dd4b03caf",
+          "status": "declared upstream archive pin; public source directories can replace archives"
+        },
+        {
+          "path": "A303656LeanLowSlices3559_3560.zip",
+          "sha256": "4a2d3d184c74d52b34447424aff3776cf27c46341df0050aabff97be0097f0b1",
+          "status": "declared upstream archive pin; public source directories can replace archives"
+        }
+      ],
+      "replay": {
+        "now": "public source and axiom receipt verified; Lean toolchain absent in this environment",
+        "prior": "published independent cold replay",
+        "declaration_lines": 22
+      }
+    },
+    {
+      "pr": 3592,
+      "head": "5e8e07549fbcc7c1c5303ff522625c37d2d7e315",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open unmerged draft",
+      "family": "D13",
+      "title": "D13: proper shallow-owner two-square sieve with true controls",
+      "source": "analysis/d13-E3-partial-owner/PROOF.md",
+      "scope": "On the fixed receiver U with tag 1694572635 and the original F/tau=0 and G/tau=22610 slots, the proper E3 owner sieve uses actual primes 97,577,769 of Phi_48(3). It excludes the 769 mask with K/769=322 mod769 and the 97 mask with K/97=56 mod97 in both labels.",
+      "limits": "For a fixed proper mask, 581760 of 42467328 local unit CRT addresses survive each label, 14616 both. Counts concern local addresses, not fractions of true stock divisors. Ordinary divisibility, both directed cuts and exact beta pairing remain.",
+      "recipe": "python3 -I -B replay.py AXES.json BRIDGE.json PHASE.py UPSTREAM.json STOCK.txt | cmp - receipt.json",
+      "dependency_edges": [
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+          "git_blob": "08803af8305d7f7917a19729838fd394c43eda70",
+          "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88",
+          "kind": "axes",
+          "scope": "pinned original axes, stock or directed cut"
+        },
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+          "git_blob": "a829f0be622dde75383a7dd86ec90de28efca9c5",
+          "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6",
+          "kind": "bridge",
+          "scope": "pinned original axes, stock or directed cut"
+        },
+        {
+          "pr": 3469,
+          "head": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "git_blob": "e85e328f1bcddcdcb90921cb0ca5321649f68dec",
+          "sha256": "302690798d831228200d1a7672c903e2408d1f0070d21098e53674de989ad285",
+          "kind": "phase",
+          "scope": "pinned phase reconstruction"
+        },
+        {
+          "pr": 3570,
+          "head": "10735c66c4be74b6ab104a4b3ae01f8bc9554864",
+          "path": "analysis/d13-zero-gaussian-descent/receipt.json",
+          "git_blob": "0e9e92c1121891e6a962d1bb7d0f203fea81dbfe",
+          "sha256": "3089c0f955a22dc8ce7974020d7565ca672c078c229c2d7ae1a381d5a59105f2",
+          "kind": "upstream_receipt",
+          "scope": "original D13 slot receipt"
+        },
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/compact_stock.txt",
+          "git_blob": "c8f959b80ef76d16674253bab3a9664d87db6e0a",
+          "sha256": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6",
+          "kind": "stock",
+          "scope": "pinned original axes, stock or directed cut"
+        },
+        {
+          "pr": 3587,
+          "head": "aba3d91214eea9b40bcf23bf2ee2d290532e1da9",
+          "path": "analysis/d13-inverse-quotient-owners/PROOF.md",
+          "git_blob": "316aa3fc3765a4c3a721bb06aff75cbdc366e2bd",
+          "sha256": "580bd55a14b0b14ef6f27ade8239cdb6b0072b7a2706ed15bdb5ea3ccf0606a0",
+          "kind": "original K and owner projection",
+          "scope": "original K and owner projection"
+        }
+      ],
+      "alternative_archives": [],
+      "replay": {
+        "now": "stdout byte-identical",
+        "expected": "receipt.json",
+        "sha256": "c1d88470940c15b40c8219662696d4548cb30b2acb3df43c69a5260975c19ea0",
+        "retry_wall_seconds": 0.71
+      }
+    },
+    {
+      "pr": 3593,
+      "head": "b20bb6a62ffe39d960989d4a34cc4838858f5735",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open unmerged draft",
+      "family": "Pell returns",
+      "title": "JR2: unconditional second odd inert prime via original parity",
+      "source": "analysis/jr2-inert-parity-full-returns/PROOF.md",
+      "scope": "Two independent shift-2 triggers at actual full return order k. If 3∤k, exact 3-depth one pairs with a second odd inert depth outside P (excluding 3) when sum_{a_p>=4} c_p/3^(a_p-1)<1, where a_p=v3(ord_p(T)) and c_p is 1 or 2 from the stated scalar-clock test. This includes unlimited a_p≤3 and up to 13 arbitrary extra primes. Separately if 53∤k, exact 211-depth one pairs with a second outside any finite inert P excluding 211 and having 53∤ord_p(T) for every p in P.",
+      "limits": "The exact finite union can improve the first sufficient bound on the specified progression. The p=647 control prevents extending universal a_p≤3 exclusion to a_p=4. The triggers have separate hypotheses and do not cover arbitrary panels, orders with both 3 and 53 dividing k, or shifts 6 and 10.",
+      "recipe": "python3 -I -B -O replay.py | cmp - REPLAY.txt",
+      "dependency_edges": [
+        {
+          "pr": 3544,
+          "head": "be1f46a91f2638798c0e97daebaa39e7cb7453cb",
+          "path": "analysis/jr4-native-joint-235-smooth-returns/PROOF.md",
+          "git_blob": "c94a8d60abe2f2cf0aa488d61072fc24b29b0cee",
+          "sha256": "b5bbe324babc11f64d24e7fb578011001aa11d859fc8ba6f599b3a12002f1042",
+          "kind": "proof_link",
+          "scope": "fixed actual seed provenance"
+        },
+        {
+          "pr": 3569,
+          "head": "d60451eee997c05a936afb636c46af5f9a0eefb5",
+          "path": "analysis/jr6-native-lcm-return-tower/PROOF.md",
+          "git_blob": "26dc5cc6f0053ec545fb2e30048af44346af7344",
+          "sha256": "fa65d91ec9c1111d84863ee4faf3d3bc00f1493406c4c9a882bd7a3cc5817d53",
+          "kind": "proof_link",
+          "scope": "different cofinal return tower (comparison)"
+        }
+      ],
+      "alternative_archives": [],
+      "replay": {
+        "now": "stdout byte-identical",
+        "expected": "REPLAY.txt",
+        "sha256": "0ca6afee895617b27622031262349169b70fe975b4791dc1d62050d3f8af3291",
+        "retry_wall_seconds": null
+      }
+    },
+    {
+      "pr": 3594,
+      "head": "7b5f39928d534ab5566b77290cc0af79c5ae8f49",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open unmerged draft",
+      "family": "Gap-24",
+      "title": "Gap-24: two smaller negative ranges and an exact coupled obstruction",
+      "source": "analysis/gap24-two-small-negative-ranges/README.md",
+      "scope": "Two exterior full-negative primes in distinct lower boxes and below the older singleton cutoff. Allow the original two-box positive degrees with at most four positives in the top dyad, and keep every prefix direction. For (1+log ell)^2≤P, 4P²≤Q, 2Q≤ell the stated signed net is O(Ha_v ell(1+log log ell)/[PQ log P log Q]).",
+      "limits": "The 13/15 tensor sign obstruction persists geometrically under the cut. The finite two-negative check uses p=5 within the prefix at that scale, so it tests the original identity rather than the asymptotic exterior selection. No whole-pool sign.",
+      "recipe": "python3 -I -B replay.py | cmp - replay.out",
+      "dependency_edges": [
+        {
+          "pr": 3539,
+          "head": "4013e990f32da8448badf6bc0c9c74fcaa89aec9",
+          "path": "analysis/r10-04-negative-discrete-support-tail/README.md",
+          "git_blob": "84705646e6a9986178f11ed4331bc02dc678b90b",
+          "sha256": "f7b1488667cbc11152930ae9d5dc4e6d04a71da8c4df98e57fc2ac9ec0ee22b0",
+          "kind": "proof_link",
+          "scope": "wordwise same-projection estimates and original open-band atoms"
+        },
+        {
+          "pr": 3546,
+          "head": "9b8df23f62a2b172e35c97fa64afad0a18fb6490",
+          "path": "analysis/gap24-polylog-negative-discrete-tail/README.md",
+          "git_blob": "813d8c1ad1d286c43bc4e6fb10b8a80cb9c1bddc",
+          "sha256": "867d2efe93cb6dbad8ef7de98078ca1a38544e81a678b2c32d349abb0091270a",
+          "kind": "proof_link",
+          "scope": "forced-factor progression bound or comparison"
+        },
+        {
+          "pr": 3555,
+          "head": "3aed8070832c5965667485c36eb87c009539628b",
+          "path": "analysis/gap24-low-support-selected-projection/README.md",
+          "git_blob": "fd063338361640b40b6f95c99af77ce1437893b1",
+          "sha256": "ba1545af2fe31ce0cacf07312c49f29f19eb40faf8011087482e94dfea773b39",
+          "kind": "proof_link",
+          "scope": "literal prefix and full normalizer kernel"
+        },
+        {
+          "pr": 3567,
+          "head": "acf47bcd0b766f8e5f88ac2d4206cb37f1ff5c58",
+          "path": "analysis/gap24-positive-dyad-low-pool/README.md",
+          "git_blob": "b611d0b6c49af04661808a913c99d623d5a393e5",
+          "sha256": "967ff20ab82e81d2db6bfaefd5878fc3be9df84ce3a6090b63e06af80837b91b",
+          "kind": "proof_link",
+          "scope": "disjoint marked-dyad slice"
+        },
+        {
+          "pr": 3590,
+          "head": "d6050da619025eac8bdae5d60686493c68a14dde",
+          "path": "analysis/gap24-coupled-top-next/README.md",
+          "git_blob": "35e49eadc9e0d6cbef930808d282e959101f6614",
+          "sha256": "552887b6f81320ae75cd4f2f92db16d6d0535e56909049a3ae5f3c1e18cc74d7",
+          "kind": "single-overflow tensor analogue",
+          "scope": "single-overflow tensor analogue"
+        }
+      ],
+      "alternative_archives": [],
+      "replay": {
+        "now": "stdout byte-identical",
+        "expected": "replay.out",
+        "sha256": "ae260d0c7bf46ae1709ef9aab91b923174e2be5fabff66b78019f452d1754eb4",
+        "retry_wall_seconds": 44.72
+      }
+    },
+    {
+      "pr": 3596,
+      "head": "b116841e3f651e0b9e34f02033ed02ecd7ede402",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open unmerged draft",
+      "family": "Pell returns",
+      "title": "JR10: unconditional dyadic inert witness and joint hard-shift class",
+      "source": "analysis/jr10-dyadic-inert-full-returns/PROOF.md",
+      "scope": "For actual full order k with v2(k)≤3, j=8 mod16 gives one odd-depth inert prime for shift 10. Allowed panels satisfy sum_{a_p>=10} 2^-(a_p-5)<1 for a_p=v2(ord_p(T)), including unlimited a_p≤9 plus 31 others. A distinct 59-seeded route for 29∤k yields two odd depths, avoiding finite P excluding 59 with 29∤ord_p(T) for every p in P, even at high v2(k).",
+      "limits": "The simultaneous three-hard-shift result needs v2(k)≤3 AND gcd(k,53·239)=1, including actual M=59^a283^b419^c971^d with a,b,c,d≥1. M=1905632, order 16, gives a two-square adverse at j=16 and a two-prime witness at j=180304. The latter depths hold on a strengthened progression, not every return modulo order 16. General 16·29|k, arbitrary panels and the full original menu remain open.",
+      "recipe": "python3 -I -B -O replay.py | cmp - REPLAY.txt",
+      "dependency_edges": [
+        {
+          "pr": 3544,
+          "head": "be1f46a91f2638798c0e97daebaa39e7cb7453cb",
+          "path": "analysis/jr4-native-joint-235-smooth-returns/PROOF.md",
+          "git_blob": "c94a8d60abe2f2cf0aa488d61072fc24b29b0cee",
+          "sha256": "b5bbe324babc11f64d24e7fb578011001aa11d859fc8ba6f599b3a12002f1042",
+          "kind": "proof_link",
+          "scope": "fixed actual seed provenance"
+        },
+        {
+          "pr": 3569,
+          "head": "d60451eee997c05a936afb636c46af5f9a0eefb5",
+          "path": "analysis/jr6-native-lcm-return-tower/PROOF.md",
+          "git_blob": "26dc5cc6f0053ec545fb2e30048af44346af7344",
+          "sha256": "fa65d91ec9c1111d84863ee4faf3d3bc00f1493406c4c9a882bd7a3cc5817d53",
+          "kind": "proof_link",
+          "scope": "different cofinal return tower (comparison)"
+        }
+      ],
+      "alternative_archives": [],
+      "replay": {
+        "now": "stdout byte-identical",
+        "expected": "REPLAY.txt",
+        "sha256": "055aad7c9a1f64240142348e24d2fd83515709318e77b577c34275789d5afa9d",
+        "retry_wall_seconds": null
+      }
+    },
+    {
+      "pr": 3597,
+      "head": "b1bca0489be1ed69e3c208aee2f82c8b10cd329e",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open unmerged draft",
+      "family": "Gap-24",
+      "title": "Gap-24: log-free joint progression bound at the small negative boundary",
+      "source": "analysis/gap24-joint-progression-negative-boundary/README.md",
+      "scope": "With L_ell=1+log ell, the two-negative/two-box, at-most-four-top-dyad subprojection is paid uniformly for 4L_ell≤P, 4P²≤Q, 2Q≤ell via the fixed-resultant Nair–Tenenbaum Corollary 3. Net O(Ha_v(1+log log ell)/[PQ log P log Q]); P=4L_ell,Q=8P² gives PQ=512L_ell³ and the claimed O(Ha_v/[L_ell³(1+log L_ell)]) example.",
+      "limits": "The disjoint improvement below #3594 uses 2P<L_ell². Subcollections may delete exterior choices and positive supports while retaining every exact prefix direction per selected exterior choice. Finite p=13,17 controls test both phases and both square-factor assignments. The full low pool, pointwise Boolean gate and numerical onset remain open.",
+      "recipe": "python3 -I -B replay.py | cmp - replay.out",
+      "dependency_edges": [
+        {
+          "pr": 3539,
+          "head": "4013e990f32da8448badf6bc0c9c74fcaa89aec9",
+          "path": "analysis/r10-04-negative-discrete-support-tail/README.md",
+          "git_blob": "84705646e6a9986178f11ed4331bc02dc678b90b",
+          "sha256": "f7b1488667cbc11152930ae9d5dc4e6d04a71da8c4df98e57fc2ac9ec0ee22b0",
+          "kind": "proof_link",
+          "scope": "wordwise same-projection estimates and original open-band atoms"
+        },
+        {
+          "pr": 3546,
+          "head": "9b8df23f62a2b172e35c97fa64afad0a18fb6490",
+          "path": "analysis/gap24-polylog-negative-discrete-tail/README.md",
+          "git_blob": "813d8c1ad1d286c43bc4e6fb10b8a80cb9c1bddc",
+          "sha256": "867d2efe93cb6dbad8ef7de98078ca1a38544e81a678b2c32d349abb0091270a",
+          "kind": "proof_link",
+          "scope": "forced-factor progression bound or comparison"
+        },
+        {
+          "pr": 3555,
+          "head": "3aed8070832c5965667485c36eb87c009539628b",
+          "path": "analysis/gap24-low-support-selected-projection/README.md",
+          "git_blob": "fd063338361640b40b6f95c99af77ce1437893b1",
+          "sha256": "ba1545af2fe31ce0cacf07312c49f29f19eb40faf8011087482e94dfea773b39",
+          "kind": "proof_link",
+          "scope": "literal prefix and full normalizer kernel"
+        },
+        {
+          "pr": 3567,
+          "head": "acf47bcd0b766f8e5f88ac2d4206cb37f1ff5c58",
+          "path": "analysis/gap24-positive-dyad-low-pool/README.md",
+          "git_blob": "b611d0b6c49af04661808a913c99d623d5a393e5",
+          "sha256": "967ff20ab82e81d2db6bfaefd5878fc3be9df84ce3a6090b63e06af80837b91b",
+          "kind": "proof_link",
+          "scope": "disjoint marked-dyad slice"
+        },
+        {
+          "pr": 3594,
+          "head": "7b5f39928d534ab5566b77290cc0af79c5ae8f49",
+          "path": "analysis/gap24-two-small-negative-ranges/README.md",
+          "git_blob": "6d9844c26007c717fad6677b9e977c8bab9b8733",
+          "sha256": "9e024c6ab5222ab6308c5307e20b796107437bce4cd1e7129dfe68d561033535",
+          "kind": "exact two-negative family and earlier Shiu rate",
+          "scope": "exact two-negative family and earlier Shiu rate"
+        }
+      ],
+      "alternative_archives": [],
+      "replay": {
+        "now": "stdout byte-identical",
+        "expected": "replay.out",
+        "sha256": "395c5565b64f928d72e4ff058a5ed0c6e63ea4f888894de643cfa80911ec9cb5",
+        "retry_wall_seconds": null
+      }
+    },
+    {
+      "pr": 3598,
+      "head": "beeb1181c7b7fed814ee99f5b432b48cf8094562",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open unmerged draft",
+      "family": "D13",
+      "title": "D13: cubic character transfer obstruction for actual joint owners",
+      "source": "analysis/d13-E3-joint-owner/PROOF.md",
+      "scope": "For the same fixed original receiver and slots, fix literal plus owner K and actual minus owners alpha0,beta0. A genuine transfer beta1=beta0·u/v, u|alpha0 and v|beta0, must satisfy the specified cubic character condition when the original phase and cuts still hold. Cube-neutral swaps preserve the p=577 obstruction at the cited whole and residue-changing controls.",
+      "limits": "This is a necessary fixed-owner transfer veto. The actual G control beta=317 passes the character test but fails the exact joint address. The raw controls have different full receivers from fixed U. The j² test and both complete slots remain open.",
+      "recipe": "python3 -I -B replay.py AXES.json BRIDGE.json PHASE.py UPSTREAM.json STOCK.txt | cmp - receipt.json",
+      "dependency_edges": [
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+          "git_blob": "08803af8305d7f7917a19729838fd394c43eda70",
+          "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88",
+          "kind": "axes",
+          "scope": "pinned original axes, stock or directed cut"
+        },
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+          "git_blob": "a829f0be622dde75383a7dd86ec90de28efca9c5",
+          "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6",
+          "kind": "bridge",
+          "scope": "pinned original axes, stock or directed cut"
+        },
+        {
+          "pr": 3469,
+          "head": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "git_blob": "e85e328f1bcddcdcb90921cb0ca5321649f68dec",
+          "sha256": "302690798d831228200d1a7672c903e2408d1f0070d21098e53674de989ad285",
+          "kind": "phase",
+          "scope": "pinned phase reconstruction"
+        },
+        {
+          "pr": 3570,
+          "head": "10735c66c4be74b6ab104a4b3ae01f8bc9554864",
+          "path": "analysis/d13-zero-gaussian-descent/receipt.json",
+          "git_blob": "0e9e92c1121891e6a962d1bb7d0f203fea81dbfe",
+          "sha256": "3089c0f955a22dc8ce7974020d7565ca672c078c229c2d7ae1a381d5a59105f2",
+          "kind": "upstream_receipt",
+          "scope": "original D13 slot receipt"
+        },
+        {
+          "pr": 3407,
+          "head": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+          "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/compact_stock.txt",
+          "git_blob": "c8f959b80ef76d16674253bab3a9664d87db6e0a",
+          "sha256": "5c72267850d42f0b53bb11bdc686ea5b2fddf702d5e3c26a7a9b30cff669eaf6",
+          "kind": "stock",
+          "scope": "pinned original axes, stock or directed cut"
+        },
+        {
+          "pr": 3592,
+          "head": "5e8e07549fbcc7c1c5303ff522625c37d2d7e315",
+          "path": "analysis/d13-E3-partial-owner/PROOF.md",
+          "git_blob": "fa41c5bee393329071f60748f9519f360f0933a1",
+          "sha256": "9d4909498f55c2bfa219b71833d6f00610f530c06a5cf0bf3c25d20d12749030",
+          "kind": "exact E3 plus-only addresses and proper masks",
+          "scope": "exact E3 plus-only addresses and proper masks"
+        },
+        {
+          "pr": 3587,
+          "head": "aba3d91214eea9b40bcf23bf2ee2d290532e1da9",
+          "path": "analysis/d13-inverse-quotient-owners/PROOF.md",
+          "git_blob": "316aa3fc3765a4c3a721bb06aff75cbdc366e2bd",
+          "sha256": "580bd55a14b0b14ef6f27ade8239cdb6b0072b7a2706ed15bdb5ea3ccf0606a0",
+          "kind": "inverse quotient with physical K owner",
+          "scope": "inverse quotient with physical K owner"
+        }
+      ],
+      "alternative_archives": [],
+      "replay": {
+        "now": "stdout byte-identical",
+        "expected": "receipt.json",
+        "sha256": "715ff4f80a68d24de32dce096bcf1eddc3892df7bb0b6b0e37ae4f8c96781437",
+        "retry_wall_seconds": 1.91
+      }
+    },
+    {
+      "pr": 3599,
+      "head": "f11183a12389ff8662b000f7310f55f533f279a4",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "status": "open unmerged draft",
+      "family": "Lean split labels",
+      "title": "Lean: complete unconditional split-label square classification",
+      "source": "analysis/lean-complete-split-label-classification/README.md",
+      "scope": "Completes the original signed split-label square classification for every natural a,b with s=3^a+5^b>32: exactly (2,2),(3,2),(6,2), hence s=34,52,754 and roots ±30,±120,±2850. The final a=3 slice uses oriented Gaussian division and ordered dyadic/mod-13 arguments. This closes all remaining Lean split-label gaps from #3595.",
+      "limits": "All 17 vendored Lean inputs match their immutable original bytes. Root cold compilation completed, and the 21-declaration published log was checked here. The s=32 control retains its zero root outside the strict theorem. A303656 and unrestricted joint return questions remain open.",
+      "recipe": "bash replay.sh",
+      "dependency_edges": [
+        {
+          "pr": 3568,
+          "head": "92792fac6096d311fcee5e193dfdf754a65a33f8",
+          "path": "analysis/lean-synchronized-residue-refinement/SyncResidues.lean",
+          "git_blob": "cfd751cc4a5ceaa76d14a715828660a2e47d3aa8",
+          "sha256": "de94d22bff95a46bceef7bcee1d9879d281b98b13a8866749298699333010218",
+          "kind": "source_pin",
+          "scope": "ordered chart kernel"
+        },
+        {
+          "pr": 3568,
+          "head": "92792fac6096d311fcee5e193dfdf754a65a33f8",
+          "path": "analysis/lean-synchronized-residue-refinement/Chart3563.lean",
+          "git_blob": "89d6979d8f22cb1b6ef89d9a53eb646b98d4c45b",
+          "sha256": "cf9920c4a7f36caa2661868928900ea065e408fc9c063ec4a59bf057ab0bcfee",
+          "kind": "source_pin",
+          "scope": "ordered chart kernel"
+        },
+        {
+          "pr": 3573,
+          "head": "92b8b693021d26ce8ad87e3abc1a04eeff895d2f",
+          "path": "analysis/lean-even-chart-refinement/ChartAdapter.lean",
+          "git_blob": "d6e4840f955661c5949aa28563ead20622036a20",
+          "sha256": "8b766a3ff5bf1e8fd2cffa17e508967ab9e5e54122ee1fd9ca3a3b178bc6fd85",
+          "kind": "source_pin",
+          "scope": "chart adapter"
+        },
+        {
+          "pr": 3573,
+          "head": "92b8b693021d26ce8ad87e3abc1a04eeff895d2f",
+          "path": "analysis/lean-even-chart-refinement/EvenChart3563.lean",
+          "git_blob": "96cc9d495f9935c01922aae596da1615e2edceb4",
+          "sha256": "7bdbcbf34dfdd8bfbefc40c6a68a5c9316b95dfd95cb82f4d210f4a6cbaa14ca",
+          "kind": "source_pin",
+          "scope": "chart adapter"
+        },
+        {
+          "pr": 3574,
+          "head": "7b6ad707785950808da40884390fe332a2469dba",
+          "path": "analysis/lean-four-chart-cores/RemainingCharts3563.lean",
+          "git_blob": "52ac378d026b644fbb92cc67dd0e16a6d66b996a",
+          "sha256": "cd4a969cb1f10d1a1f7e8cfe819581883015ce6506ad415e1dafb618ab47d58b",
+          "kind": "source_pin",
+          "scope": "remaining chart cores"
+        },
+        {
+          "pr": 3580,
+          "head": "fe95d3b5dad425302201a5ca4b64ec66f71d1d82",
+          "path": "analysis/lean-original-high-exponent-bridge/PellReduction3558.lean",
+          "git_blob": "8ba41ffafcbfd61429e59d2e3f29297f14adc8a6",
+          "sha256": "5afde3907c14547caea02db2a7a2dcac1175c64cd8672445b6f7d9b7cfa5299f",
+          "kind": "source_pin",
+          "scope": "proved high-exponent bridge"
+        },
+        {
+          "pr": 3580,
+          "head": "fe95d3b5dad425302201a5ca4b64ec66f71d1d82",
+          "path": "analysis/lean-original-high-exponent-bridge/PellPhases3558.lean",
+          "git_blob": "d4bfb38b5138cf23e29e4203ba69e2f2c7e50bf8",
+          "sha256": "6d5f60f5736137228216f6447ad1b56979fd1f1539edec43292551bb2511d8ce",
+          "kind": "source_pin",
+          "scope": "proved high-exponent bridge"
+        },
+        {
+          "pr": 3580,
+          "head": "fe95d3b5dad425302201a5ca4b64ec66f71d1d82",
+          "path": "analysis/lean-original-high-exponent-bridge/HighBridge3558.lean",
+          "git_blob": "8a23b4511d5c32c42f7726dbff135647c1add48a",
+          "sha256": "665239c5996bb3c0e3cdd13a8de79aa3d79a7508ee93cedcf334da250ac7f029",
+          "kind": "source_pin",
+          "scope": "proved high-exponent bridge"
+        },
+        {
+          "pr": 3584,
+          "head": "3819913e53a9c52816dd8b9edb83c6ab0826e255",
+          "path": "analysis/lean-certified-low-exponent-slices/LowSlices3560.lean",
+          "git_blob": "526697a647cb5c7cb0d03ca0b354630a75d22014",
+          "sha256": "5fac76ac604a6cc34e94811c6f6d4b67f6083b98c4e94396f03ebd635bf0f6dc",
+          "kind": "source_pin",
+          "scope": "checked low slices and necessary equations"
+        },
+        {
+          "pr": 3584,
+          "head": "3819913e53a9c52816dd8b9edb83c6ab0826e255",
+          "path": "analysis/lean-certified-low-exponent-slices/LowSquareClasses.lean",
+          "git_blob": "7d86543a3953aecb0432fe46f676877159852015",
+          "sha256": "3280f5606f9aa6e53fcdd816ef468cbd4b05449e9d60ee87094bf78f650b8bd2",
+          "kind": "source_pin",
+          "scope": "checked low slices and necessary equations"
+        },
+        {
+          "pr": 3584,
+          "head": "3819913e53a9c52816dd8b9edb83c6ab0826e255",
+          "path": "analysis/lean-certified-low-exponent-slices/FiniteLehmer3560.lean",
+          "git_blob": "7fac72bd5e1a5ece82291236ed62147db111ce91",
+          "sha256": "22af05e63024f1a7aa82cf9fc72dd2ae14a8fd7fbdca997c0d7fef066a39eb50",
+          "kind": "source_pin",
+          "scope": "checked low slices and necessary equations"
+        },
+        {
+          "pr": 3589,
+          "head": "f7e3b2bbf3121ca112e237754dd2ea18519e0739",
+          "path": "analysis/lean-unconditional-b2-closure/OrientedNorm14.lean",
+          "git_blob": "0fc004161dd93898d82e14d8a428e055a47a7ba8",
+          "sha256": "c36deff93159229fafd1d55d0d80777dbab602fa13d4e3251c2a319ff7c76f68",
+          "kind": "source_pin",
+          "scope": "proved b=2 slice"
+        },
+        {
+          "pr": 3589,
+          "head": "f7e3b2bbf3121ca112e237754dd2ea18519e0739",
+          "path": "analysis/lean-unconditional-b2-closure/D14TwoAdic.lean",
+          "git_blob": "385284513ca27501cefd86c5da1813d90ddaaec1",
+          "sha256": "195685d97c9ed91f38a03361dc86e2d301554b1b7b3e8aae1b9d622cf7a14e8f",
+          "kind": "source_pin",
+          "scope": "proved b=2 slice"
+        },
+        {
+          "pr": 3589,
+          "head": "f7e3b2bbf3121ca112e237754dd2ea18519e0739",
+          "path": "analysis/lean-unconditional-b2-closure/EvenB2Closure3560.lean",
+          "git_blob": "1784a3d835e5c4a4b7eeb5277f7a876dba646c94",
+          "sha256": "5e2f311febec26e70991b19b73c31ed12262fe81cfb91418dc0dc02ba999c201",
+          "kind": "source_pin",
+          "scope": "proved b=2 slice"
+        },
+        {
+          "pr": 3591,
+          "head": "e936736734fd25c05d803677f23ccc48c0c6099c",
+          "path": "analysis/lean-unconditional-a2-closure/OrientedNorm46.lean",
+          "git_blob": "2661086ee39745f0cf7ba192cf660d4a4a82f473",
+          "sha256": "36021f826539393bdaa7419aed12edf46e68fff5b2e5252ed6f7ebc1667ece14",
+          "kind": "source_pin",
+          "scope": "proved a=2 slice"
+        },
+        {
+          "pr": 3591,
+          "head": "e936736734fd25c05d803677f23ccc48c0c6099c",
+          "path": "analysis/lean-unconditional-a2-closure/DyadicQuadratic.lean",
+          "git_blob": "cbfa34b3971f9a681ec88ea397a60d271f66acc3",
+          "sha256": "8e8a19b93d0be1a246c6e088981731166ff9a9d3ebc7a97ef25206d312e8c8e2",
+          "kind": "source_pin",
+          "scope": "proved a=2 slice"
+        },
+        {
+          "pr": 3591,
+          "head": "e936736734fd25c05d803677f23ccc48c0c6099c",
+          "path": "analysis/lean-unconditional-a2-closure/EvenA2Closure3560.lean",
+          "git_blob": "b686579d13ea90c5875bcbe623df4188706fc563",
+          "sha256": "1fdad7ab958f3c237b20de338c7b4d622656de9401360f9e6825d54f44935d94",
+          "kind": "source_pin",
+          "scope": "proved a=2 slice"
+        },
+        {
+          "pr": 3563,
+          "head": "4aa5f66b167ed03eefc2000f4f4ecaa66a6d4e60",
+          "path": "analysis/pell-split-label-full-classification/PROOF.md",
+          "git_blob": "f60aebd9f9db7e5e2faaba0018f382a49fdd1199",
+          "sha256": "efd6073e64a7d2c7087329cde500506e65bd705a84a8a132cd6f1b883d5ed4dc",
+          "kind": "source_pin",
+          "scope": "ordinary complete classification antecedent"
+        },
+        {
+          "pr": 3560,
+          "head": "58e6718cf266d75118f9d5afcbb27f0774f75fa9",
+          "path": "analysis/pell-split-label-small-slices/PROOF.md",
+          "git_blob": "d284378c6896d97147b7c9480df0ac90a8351819",
+          "sha256": "99d479590dda3b8873d59e0943bb1de20489c6b85b76262954f3a2bbcebff3cb",
+          "kind": "source_pin",
+          "scope": "ordinary antecedent"
+        }
+      ],
+      "alternative_archives": [],
+      "replay": {
+        "now": "public source and axiom receipt verified; Lean toolchain absent in this environment",
+        "prior": "completed root clean-source replay (reported by root and recorded in published package)",
+        "declaration_lines": 21
+      }
+    }
+  ],
+  "frontier": {
+    "split_labels": {
+      "current": 3599,
+      "ordinary": 3563,
+      "retired_gap": "The remaining a=3, b>2 Lean slice is now closed."
+    },
+    "unconditional_native_returns": {
+      "shift2": 3593,
+      "shift10_and_hard_joint_class": 3596,
+      "all_orders_open": true
+    },
+    "gap24": {
+      "two_box_sign": 3590,
+      "two_negative_tensor": 3594,
+      "smaller_scoped_net": 3597,
+      "complete_low_pool_open": true
+    },
+    "d13": {
+      "local_proper_owner": 3592,
+      "fixed_owner_transfer": 3598,
+      "inherited_allocation_count": 3587,
+      "both_slots_open": true
+    },
+    "physical_numeric_frontier": "inherited via #3595; no new effective full-window point"
+  },
+  "external_theorems": {
+    "3597": {
+      "name": "Nair–Tenenbaum, Short sums of certain arithmetic functions, Corollary 3",
+      "url": "https://www.researchgate.net/publication/226736759_Short_sums_of_certain_arithmetic_functions"
+    }
+  },
+  "readback": {
+    "draft_files": 67,
+    "baseline_files": 5,
+    "additional_dependency_files": 30,
+    "total": 102,
+    "manifests": {
+      "SHA256SUMS": 9,
+      "DEPENDENCIES.sha256": 1,
+      "SOURCE_PINS.txt": 2,
+      "sources.json": 2
+    },
+    "vendored_lean_blobs_equal": 17,
+    "byte_equal_replays": [
+      3590,
+      3592,
+      3593,
+      3594,
+      3596,
+      3597,
+      3598
+    ],
+    "local_lean_replays": []
+  }
+}

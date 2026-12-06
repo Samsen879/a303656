@@ -1,0 +1,37 @@
+{
+  "repository": "Samsen879/a303656",
+  "files": [
+    {
+      "name": "axes.json",
+      "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+      "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+      "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88"
+    },
+    {
+      "name": "bridge_case.json",
+      "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+      "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+      "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6"
+    }
+  ],
+  "phase": {
+    "commit": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+    "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+    "sha256": "302690798d831228200d1a7672c903e2408d1f0070d21098e53674de989ad285"
+  },
+  "stock": {
+    "commit": "39521e5718e0f693b936ea2c49044df5ba14890b",
+    "path": "analysis/d13-f36-gap-target-stock/replay.py",
+    "sha256": "3b3ee0a04e20c9890d499e1ea87b76f930cf784cc143816d17ee926e61c16207"
+  },
+  "stock_receipt": {
+    "commit": "39521e5718e0f693b936ea2c49044df5ba14890b",
+    "path": "analysis/d13-f36-gap-target-stock/receipt.json",
+    "sha256": "db2b749a3217bd87096fa1446b261bbf7fc9f3f50c9ac55ac0dce3eff647e448"
+  },
+  "theorem_3508": {
+    "commit": "30bf7a3cd538a7c8f7fff42df684fe56bba31155",
+    "path": "analysis/d13-joint-depth-three-exclusion/README.md",
+    "sha256": "10390cf47fd43e2977c4e2e4e796ab9fd1c67345df64f4722cde6bb032727e4e"
+  }
+}

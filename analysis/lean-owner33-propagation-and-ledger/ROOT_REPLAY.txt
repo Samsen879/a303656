@@ -1,0 +1,43 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+PrimeFloorCaps.lean: OK
+Owner33Published.lean: OK
+Owner33Propagation.lean: OK
+PROOF-3285.md: OK
+P3-OWNER33-LEDGER.receipt.json: OK
+extract_published.py: OK
+README.md: OK
+replay.sh: OK
+lean-toolchain: OK
+'PrimeFloorCaps.Upper.lower' does not depend on any axioms
+'PrimeFloorCaps.pair_product_floor' does not depend on any axioms
+'PrimeFloorCaps.triple_product_floor' does not depend on any axioms
+'PrimeFloorCaps.pair_one_raised' does not depend on any axioms
+'PrimeFloorCaps.triple_one_raised' depends on axioms: [propext]
+'PrimeFloorCaps.pair_certified_cap' does not depend on any axioms
+'PrimeFloorCaps.triple_certified_cap' does not depend on any axioms
+'PrimeFloorCaps.pair_floor_feasible' does not depend on any axioms
+'PrimeFloorCaps.triple_floor_feasible' does not depend on any axioms
+'PrimeFloorCaps.repeated_square_feasible' depends on axioms: [propext]
+'PrimeFloorCaps.repeated_triple_feasible' depends on axioms: [propext]
+'PrimeFloorCaps.cofactor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeFloorCaps.cofactor_from_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeFloorCaps.triple_cofactor_all_roles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeFloorCaps.prime_three' depends on axioms: [propext, Quot.sound]
+'PrimeFloorCaps.floor_three' depends on axioms: [propext, Quot.sound]
+'PrimeFloorCaps.equal_floor_controls' depends on axioms: [propext, Quot.sound]
+'PrimeFloorCaps.repeated_and_raised_controls' depends on axioms: [propext]
+'PrimeFloorCaps.cofactor_controls' does not depend on any axioms
+'Owner33Propagation.pair_arithmetic' does not depend on any axioms
+'Owner33Propagation.signed_pair_smaller' depends on axioms: [propext]
+'Owner33Propagation.signed_pair_excluded' does not depend on any axioms
+'Owner33Propagation.triple_arithmetic' does not depend on any axioms
+'Owner33Propagation.triple_s_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Owner33Propagation.pack_unpack' depends on axioms: [propext]
+'Owner33Propagation.unpack_injective' depends on axioms: [propext]
+'Owner33Propagation.ascending_pairwise' depends on axioms: [propext, Quot.sound]
+'Owner33Propagation.packed_unique' depends on axioms: [propext, Quot.sound]
+'Owner33Propagation.packed_counts' does not depend on any axioms
+'Owner33Propagation.packed_markers' does not depend on any axioms
+'Owner33Propagation.marked_new_fields' depends on axioms: [propext, Quot.sound]
+'Owner33Propagation.allocated_s_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Owner33Propagation.new_marker_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

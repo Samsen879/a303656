@@ -1,0 +1,418 @@
+{
+  "schema": "A303656 original j=1 status delta v1",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "anchor": {
+    "status": "A303656_Wave473_status.json",
+    "status_sha256": "a10a7c81d451f6b7a267fd791241896196e3e75e3b20db7ea77d1ee2730d2df2",
+    "checker": "A303656_Wave473_replay.py",
+    "checker_sha256": "44948f22586ea826c9430e5d79b8ad3920588591c6fec8d41b67c95a60239f71",
+    "manifest_sha256": "b2836e7b1185b22750fbf580557f50cb646b3c5ff391e8942991ad8259ef3437"
+  },
+  "scope": {
+    "receiver": 1694572635,
+    "j": 1,
+    "anchors": [
+      1694572635,
+      337744603
+    ],
+    "unchanged": "Original Wave473 fixed-U positive-R, negative-L, high-t low-s qp3 chart and all original witness conditions."
+  },
+  "changes": [
+    {
+      "pr": 3351,
+      "head": "4199cd6cf05ed0efc8c2db3f6cd053f22441fce0",
+      "kind": "whole_key_exclusion",
+      "key": [
+        693617,
+        1
+      ],
+      "bands": [
+        35,
+        52,
+        69,
+        86,
+        103,
+        120,
+        154,
+        188,
+        222,
+        239,
+        256,
+        273,
+        290,
+        307
+      ],
+      "orientations": 56,
+      "crt_classes_with_orientation": 112,
+      "open_before": 45,
+      "open_after": 44
+    },
+    {
+      "pr": 3351,
+      "head": "4199cd6cf05ed0efc8c2db3f6cd053f22441fce0",
+      "kind": "partial_only",
+      "key": [
+        443713,
+        17
+      ],
+      "excluded_bands": [
+        18,
+        35,
+        52,
+        69,
+        77,
+        103,
+        120,
+        137,
+        205,
+        222,
+        229,
+        239,
+        273,
+        290,
+        305,
+        307
+      ],
+      "orientations": 55,
+      "crt_classes_with_orientation": 107,
+      "remaining_state": 1,
+      "surviving_owner_shapes": [
+        [
+          31
+        ],
+        [
+          29,
+          31
+        ],
+        [
+          31,
+          29
+        ],
+        [
+          31,
+          31
+        ],
+        [
+          31,
+          32
+        ],
+        [
+          32,
+          31
+        ],
+        [
+          31,
+          33
+        ]
+      ],
+      "open_before": 44,
+      "open_after": 44
+    },
+    {
+      "pr": 3353,
+      "head": "3db32ad09d58e2e614478c3efa588c4c4805144e",
+      "kind": "native_negative_witness_control",
+      "allocation": "f34",
+      "tau": 4717,
+      "k": 23229617,
+      "original_receiver_tag": 1694572635,
+      "exact_s_side": "PASS",
+      "swapped_f36_window": "empty for the swapped class of the same control",
+      "original_square_residues_mod31": [
+        11,
+        29
+      ],
+      "original_witness": "rejected by both original square conditions",
+      "open_before": 44,
+      "open_after": 44
+    }
+  ],
+  "final": {
+    "open": 44,
+    "empty": 5,
+    "nonempty_excluded": 25,
+    "removed_from_wave473": [
+      [
+        693617,
+        1
+      ]
+    ],
+    "retained_named_keys": [
+      [
+        693617,
+        17
+      ],
+      [
+        443713,
+        17
+      ],
+      [
+        1649,
+        17
+      ],
+      [
+        633313,
+        17
+      ],
+      [
+        74593,
+        17
+      ]
+    ],
+    "open_keys_sha256": "5eda6d06e2f398eb9cfac719dd77d4520d54f586ebd64bdb64c3809276959124",
+    "serialization": "Sorted [row,sign_tag] pairs, compact JSON with final LF."
+  },
+  "dependencies": [
+    {
+      "result": 3351,
+      "source": 3323,
+      "kind": "carried owner-31 order prefix in class 180881"
+    },
+    {
+      "result": 3351,
+      "source": 3329,
+      "kind": "carried owner-31 order prefixes in classes 87857 and 273905; prior closure of two state-1 orientations only"
+    },
+    {
+      "result": 3351,
+      "source": 3021,
+      "kind": "authenticated original-input or floor/receiver premise"
+    },
+    {
+      "result": 3351,
+      "source": 3158,
+      "kind": "authenticated original-input or floor/receiver premise"
+    },
+    {
+      "result": 3351,
+      "source": 3285,
+      "kind": "authenticated original-input or floor/receiver premise"
+    },
+    {
+      "result": 3351,
+      "source": 3038,
+      "kind": "authenticated original-input or floor/receiver premise"
+    },
+    {
+      "result": 3353,
+      "source": 3337,
+      "kind": "byte-identical original-control receipt"
+    },
+    {
+      "result": 3353,
+      "source": 2691,
+      "kind": "archived original control inputs"
+    },
+    {
+      "result": 3353,
+      "source": 3347,
+      "kind": "three byte-identical Lean module imports"
+    }
+  ],
+  "evidence": {
+    "pr3351": "Pinned published replay executed against its authenticated inputs and matched receipt bytes; earlier order scans used as carried premises.",
+    "pr3353": "Pinned source and manifest, verified original #3337 receipt and matching Lean imports. Archive exporter reproduced exactly 456140 bytes with the specified SHA-256; Lean compilation inherited from root receipt, not repeated.",
+    "pr3353_archive_sha256": "0bee3ac31bb7f3f34269f966343ac4fc77e6232e593df69c0758ec9084ecc957",
+    "pr3353_generated_lean_data_sha256": "9fdf22eb2ee4cecf496c91fbb6a70dc965efc0043abca8214eacff4d0dd9f27f",
+    "pr3353_generated_lean_data_bytes": 456140,
+    "pr3351_carried_prefixes": {
+      "87857": 1062207004049,
+      "180881": 1569812274161,
+      "273905": 1062207190097
+    },
+    "pr3351_max_owner31_upper": 679503718255,
+    "pr3351_omission": {
+      "state": 35,
+      "role": [
+        29,
+        31
+      ],
+      "owner": 31,
+      "class_mod279072": 87857,
+      "projected_pair": [
+        296729570881,
+        665199734993
+      ],
+      "actual_order_and_quotient": false
+    },
+    "negatives": [
+      "Keep Wave473's forged #3342 closure as a distinct negative at the old 45-key anchor. In the new ledger also replace #3351's correct subtraction by #3342's (1649,17): same total 44, wrong set. Check that making the partial key the only subtraction also fails."
+    ]
+  },
+  "usage": "Overlay this delta on the unchanged Wave473 files. Run A303656_Wave473_3351_replay.py. For source-backed receipt arithmetic add --source-dir DIRECTORY with exact #3351 files and optionally --carried-dir DIRECTORY for #3323 and #3329 receipts.",
+  "source_ids": [
+    {
+      "pr": 3351,
+      "commit": "4199cd6cf05ed0efc8c2db3f6cd053f22441fce0",
+      "path": "analysis/d13-j1-joined-floor-square/PROOF.md",
+      "git_blob": "59a7a066b9b77f03c54f5c48031730182eb66f0a",
+      "sha256": "87e710ef6470dbd7e67580d9db7ec8cea7ecb3fb0f7bd28af776c6e3d2d9e709",
+      "bytes": 5449
+    },
+    {
+      "pr": 3351,
+      "commit": "4199cd6cf05ed0efc8c2db3f6cd053f22441fce0",
+      "path": "analysis/d13-j1-joined-floor-square/SHA256SUMS",
+      "git_blob": "2f36ac2e067d1a2fda488745546857c7505ef558",
+      "sha256": "c9af8e623e4ae8931ddd7dcc9a2288e32f43beec7329aa1a8838aaab268c2d98",
+      "bytes": 230
+    },
+    {
+      "pr": 3351,
+      "commit": "4199cd6cf05ed0efc8c2db3f6cd053f22441fce0",
+      "path": "analysis/d13-j1-joined-floor-square/receipt.json",
+      "git_blob": "817cff85d5314218856b96a86ec06e316420b2d9",
+      "sha256": "a3f65b2fc16e78ca6c78b9cf7316d900c5c058b4e79895e5211bf57ef10893b8",
+      "bytes": 31911
+    },
+    {
+      "pr": 3351,
+      "commit": "4199cd6cf05ed0efc8c2db3f6cd053f22441fce0",
+      "path": "analysis/d13-j1-joined-floor-square/replay.py",
+      "git_blob": "dd619805e6b7aa6d99712b8d3160370ba8c17aaa",
+      "sha256": "c7421a3aba0bb1d576bccf077d257f26b117511f602914583e3af1ee023d69e2",
+      "bytes": 12950
+    },
+    {
+      "pr": 3323,
+      "commit": "b142a5141593ee6ec7c29689f8146ae17dbccfdb",
+      "path": "analysis/d13-j1-111361-17-cross-owner-order/d13-j1-111361-17-cross-owner-order-receipt.json",
+      "git_blob": "545fcedf88e61bea8e26b0551962087e5bee55f1",
+      "sha256": "428acc2d8c633ac91d007ae4fc20439fe947e4fe330fe8734038fd09968bfe95",
+      "bytes": 4163
+    },
+    {
+      "pr": 3329,
+      "commit": "786a09904897261d94a8174170297047b35242db",
+      "path": "analysis/d13-j1-443713-17-capped-order/d13-j1-443713-17-capped-order-receipt.json",
+      "git_blob": "5676fe3e761ed82a9eb76eb84f08a3156caff0e3",
+      "sha256": "aaf15afa0c45358110e1beaac4a2e66d6546b3bb4016a752e1a5eec99611fc8f",
+      "bytes": 2940
+    },
+    {
+      "pr": 3353,
+      "commit": "3db32ad09d58e2e614478c3efa588c4c4805144e",
+      "path": "analysis/lean-q6c-native-f34-signed-control/ClippedCRT.lean",
+      "git_blob": "f2befc82cf03be132a673e48e8a1d441b80a8ce4",
+      "sha256": "a7513f46ee3e80072b3e0992d86a42e3ecc46852a9a69aa56e99b93c405faba7",
+      "bytes": 14058
+    },
+    {
+      "pr": 3353,
+      "commit": "3db32ad09d58e2e614478c3efa588c4c4805144e",
+      "path": "analysis/lean-q6c-native-f34-signed-control/CommonStockRecovery.lean",
+      "git_blob": "8b007a8da37f48dfe74c9aba89f0be681ea22149",
+      "sha256": "88e2965fa1cc9328e3b055e5063752f914ae7c4a47d4dae0b13260372b2d2269",
+      "bytes": 11836
+    },
+    {
+      "pr": 3353,
+      "commit": "3db32ad09d58e2e614478c3efa588c4c4805144e",
+      "path": "analysis/lean-q6c-native-f34-signed-control/NativeF34.lean",
+      "git_blob": "8c6d359e03069bcdb95d8eb651305c3fcd09249c",
+      "sha256": "80c96c1004e921dfe42556bda307ba4a1780901def6d23c3c5a00f9884ad1536",
+      "bytes": 8351
+    },
+    {
+      "pr": 3353,
+      "commit": "3db32ad09d58e2e614478c3efa588c4c4805144e",
+      "path": "analysis/lean-q6c-native-f34-signed-control/README.md",
+      "git_blob": "36b8b7345e6d4c9288b34ef302abab52af0b1cc6",
+      "sha256": "64cadf016552fb7878b923a9c88c0add68f65adc6d2e2f85acd82a4d76ae8785",
+      "bytes": 3580
+    },
+    {
+      "pr": 3353,
+      "commit": "3db32ad09d58e2e614478c3efa588c4c4805144e",
+      "path": "analysis/lean-q6c-native-f34-signed-control/SHA256SUMS",
+      "git_blob": "86037cbfc2b9ddc8d3439330c14d1c0bac373d87",
+      "sha256": "fe21d4f0ab040daa6237271e1d2d30d234f56cff1a4619ec1f8ca754e53a6ae6",
+      "bytes": 749
+    },
+    {
+      "pr": 3353,
+      "commit": "3db32ad09d58e2e614478c3efa588c4c4805144e",
+      "path": "analysis/lean-q6c-native-f34-signed-control/SignedStockWindow.lean",
+      "git_blob": "3b6303637cacbe3eda9dff74da2fc14a62a17a89",
+      "sha256": "409e48a0afe86b3b2e426e9f7b35ad09ef24c56cb37344be40d96243333a55be",
+      "bytes": 18524
+    },
+    {
+      "pr": 3353,
+      "commit": "3db32ad09d58e2e614478c3efa588c4c4805144e",
+      "path": "analysis/lean-q6c-native-f34-signed-control/export_f34.py",
+      "git_blob": "c12b6357b7fbf6e76fe7738fb12847bd924d5a0f",
+      "sha256": "3965667194f922206c97f245b5338e2e43464c362c1ed0625513d0859519b12e",
+      "bytes": 5733
+    },
+    {
+      "pr": 3353,
+      "commit": "3db32ad09d58e2e614478c3efa588c4c4805144e",
+      "path": "analysis/lean-q6c-native-f34-signed-control/lean-toolchain",
+      "git_blob": "4c685fa085fa1c66103533e992fc82c014a12142",
+      "sha256": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028",
+      "bytes": 25
+    },
+    {
+      "pr": 3353,
+      "commit": "3db32ad09d58e2e614478c3efa588c4c4805144e",
+      "path": "analysis/lean-q6c-native-f34-signed-control/replay.sh",
+      "git_blob": "38769dfbee875930a89af20d97b75f359e8dd60a",
+      "sha256": "024958937279845724fd54606b73d1fe7c30c2928dafdd2447c32c9b167571b3",
+      "bytes": 1776
+    },
+    {
+      "pr": 3353,
+      "commit": "3db32ad09d58e2e614478c3efa588c4c4805144e",
+      "path": "analysis/lean-q6c-native-f34-signed-control/upstream-3337-receipt.json",
+      "git_blob": "ce9d1a7a1514ae4932ae30ab7a60b3379134b534",
+      "sha256": "0ef84c53bde3ca6b0e13d87ec3c965efa4201e8d5dbea47683494a55a9e8ad5c",
+      "bytes": 4358
+    },
+    {
+      "pr": 3337,
+      "commit": "8fcbe8146302cfdbd4dc849e9e5ee168fe914e4a",
+      "path": "analysis/q6c-native-divisor-circle-stock-inverse/verify_q6c.receipt.txt",
+      "git_blob": "ce9d1a7a1514ae4932ae30ab7a60b3379134b534",
+      "sha256": "0ef84c53bde3ca6b0e13d87ec3c965efa4201e8d5dbea47683494a55a9e8ad5c",
+      "bytes": 4358
+    },
+    {
+      "pr": 3337,
+      "commit": "8fcbe8146302cfdbd4dc849e9e5ee168fe914e4a",
+      "path": "analysis/q6c-native-divisor-circle-stock-inverse/SHA256SUMS.txt",
+      "git_blob": "0764a46cdd936b9a2592d2f92f8841d3cbb95bb0",
+      "sha256": "0d7b865301690c5e2bceb1c498fc2fff14a0dcb44212b4839deb256118205479",
+      "bytes": 1735
+    },
+    {
+      "pr": 2691,
+      "commit": "34e9a45740dab59c18303239e30d568f2b555aa5",
+      "path": "analysis/d13-true-qp3-f20-fixed-u-closure/README.md",
+      "git_blob": "424d635617be4f4b55b4e584f7f28cb380def985",
+      "sha256": "ba05de047f18b723b981d1e498b809346d85a376561251edb68b845fc61ef1e2",
+      "bytes": 1320
+    },
+    {
+      "pr": 3021,
+      "commit": "afce35094cbf8d84491ebf1eda56d9ed6b516f84",
+      "path": "analysis/d13_j9_low_s_exact_cover_transfer/INPUTS.md",
+      "git_blob": "8a071ea77b765a710997145938658bb5994c2871",
+      "sha256": "3d7a496a591d0ee81ea2d42c3e8168546ea39fab3ca7b0d711caa0e7997146b0",
+      "bytes": 4186
+    },
+    {
+      "pr": 3021,
+      "commit": "afce35094cbf8d84491ebf1eda56d9ed6b516f84",
+      "path": "analysis/d13_j9_low_s_exact_cover_transfer/replay.py",
+      "git_blob": "6bc5e3bad5c61ab395e551e7dc77ab54a52f2886",
+      "sha256": "811620391e0a8e869732f40bab56aae7f8cf370c6353854cf6a1496e5d036fb7",
+      "bytes": 17470
+    }
+  ],
+  "replay": {
+    "base": "python3 -I -B A303656_Wave473_3351_replay.py | cmp - A303656_Wave473_3351_receipt.txt",
+    "receipt_check": "python3 -I -B A303656_Wave473_3351_replay.py --source-dir PATH_TO_3351 --carried-dir PATH_TO_CARRIED_RECEIPTS",
+    "verified_additional_line": "Pinned #3351 arithmetic: all 112 recorded whole-key CRT classes fit the carried cover; 16 partial bands, seven state-1 arms remain."
+  }
+}

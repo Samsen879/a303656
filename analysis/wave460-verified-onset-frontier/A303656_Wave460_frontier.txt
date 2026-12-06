@@ -1,0 +1,285 @@
+A303656 Wave 460 — verified effective-onset frontier and scope
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Comparison uses the maintained #787 snapshot
+92cbc829fb5eb88adaf74e267c6c582bba410749. #3277's separate
+historical audit is preserved at 23dbd1a24128d98b8c2a3366253865b587a89d7b.
+This is a bounded inventory and two fresh compact comparisons.
+
+Global every-real-window bounds
+
+Let E be the positive integers with no representation
+a^2+b^2+3^c+5^d for a,b,c,d>=0 integral. Each next row gives a strict
+upper bound on # (E intersect (X,2X]) / N_X for every real X>=2^e,
+where N_X=floor(2X)-floor(X). The table's exact numerator scale is
+10^18, so divide a numerator by 10^12 for ppm. The early targeted
+table uses K42<2/3 (safe) or the separate verified physical moment
+K42<=276048209661/10^12<.277. The original W292 does not require
+that stronger moment. At each row use the full original label
+multiset selected at X, with repeats. At each integer translation
+sigma, both shifted endpoints are X-sigma and 2X-sigma. Their
+floor difference is exactly N_X, while the continuous length is X.
+The change from X to N_X is priced in the physical certificates.
+
+The lightweight merge removes any row dominated by an earlier or
+equal onset with a no-larger cap under the same moment column.
+These are the breakpoints among the verified/scoped rows assembled
+from the pinned index and the listed later and historical inputs.
+A stronger point from another proof would require its own receipt.
+
+                 e=X_log2      safe numerator  physical numerator    source
+                79000000  534178578502167097  534068352042085318  #2704
+               125000000  516158409832937872  516073153102527455  #2664
+               158000000  390237074019459976  390162281443674266  #2658
+               207800000  287432894434745035  287368832835741250  #2653
+               290000000  203858810181591795  203805795756262130  #2646
+               293000000  201406632677868988  201353924148355917  #2637
+               394000000  152272181617279058  152227649736611621  #2634
+               584240000  108749336011003550  108713694269877228  #2631
+               640000000  101171328983524011  101137466861830714  #2625
+               769856518   87961927757742130   87931423271211275  #2623
+               837533784   81892391673049866   81863289781211298  #2614
+              1021199368   75564593819597235   75531578997952331  #2597
+              1047990034   73532908954712705   73500360690373099  #2591
+              1052770304   73289409317385532   73256942266275122  #2584
+              1073741824   72217498159058219   72185380436419189  #2584
+             17179869184   15980622865971853   15973367278804984  #2509
+           1099511627776    1858645341872414    1857925381913380  #2502
+           4398046511104     286711967409575     286385807575439  #2494
+          12094627905536     246986385225694     246802315142148  #2490
+        1125899906842624     224617400530436     224602960745765  #2487
+        2251799813685248     224426685865578     224416924055231  #2485
+      104708691336364032     224211827790019     224210709441201  #2486
+      680043543732944896     224204412266320     224204023823403  #2481
+     1688849860263936000     224202812592282     224202580241489  #2478
+     1745144855606067200     224202785922251     224202557792269  #2478
+     1857734846290329600     224202747241310     224202526961693  #2478
+     1914029841632460800     224202692724034     224202475985529  #2478
+     2305843009213693952     224202653674856     224202458042366  #2465
+     9223372036854775808     224202339849087     224202269209584  #2451
+    18446744073709551616     224202090733512     224202051958329  #2410
+   147573952589676412928     224201909107889     224201909107889  W292
+   295147905179352825856     224201790194836     224201790194836  W292
+   590295810358705651712     224201716252132     224201716252132  W292
+  1180591620717411303424     224201669959898     224201669959898  W292
+  2361183241434822606848     224201640785398     224201640785398  W292
+  4722366482869645213696     224201622279915     224201622279915  W292
+  9444732965739290427392     224201610468466     224201610468466  W292
+ 18889465931478580854784     224201602884436     224201602884436  W292
+ 37778931862957161709568     224201597987026     224201597987026  W292
+ 75557863725914323419136     224201594807471     224201594807471  W292
+151115727451828646838272     224201592732759     224201592732759  W292
+
+The earliest indexed global onset is 2^79000000 (#2704), with
+53.4178578502167097% safe or 53.4068352042085318% using the measured
+moment. The lowest indexed finite cap is 224.201592732759 ppm from
+2^(2^77) (W292). The independently verified closed family gives all
+21 s=57..77 rows. Its loose first rows and later targeted replacements
+are valid at their own onsets. After 2^(2^64) the next undominated
+family point is s=67. #2514 at 2^(2^31) remains valid, but the earlier
+#2584 point at 2^(2^30) has tighter caps in both columns. #2465 at
+s=61 already beats #2447 at s=62 and the cited #2451/#2454 intermediate
+rows. #2451 returns to the frontier with its distinct s=63 moduli.
+
+The historical exact chain at s=66--69
+
+#2219 s=68 224.202340770387 ppm and s=69 224.202035273588 ppm were
+genuine every-real-window caps at their respective starts. Its
+s=67 test failed only that allocation. #2342 established s=67
+224.202282876501 ppm via the closed tail and s=66 224.202340129559
+ppm via the full integral/band transport. #2368 lowered the s=66
+cap to 224.202280465631 ppm, an exact decrease of 59663928 at scale
+10^18. It pays the full mixed moduli, split-5 telescope and actual
+signed endpoints. The 9/20 comparison is on the frozen upper
+envelope: the actual order can quadruple. The separate #2372 parity
+certificate lowers the same s=66 row to 224.202270627260 ppm.
+#2384 separately established 224.202242748242 ppm at s=65 under its
+complete anchored tail. None of these historic rows is on the
+combined Pareto frontier above. In particular the s=64 #2410
+safe row already improves them except #2219's s=69 row, which the
+W292 s=67 certificate beats earlier.
+
+Class 8 mod 60: two literal cuts, separate support scale
+
+For each real X the cuts are (0,floor X] and (floor X,floor(2X)].
+On (L,U], the moment width is W=U-L. The represented fraction is
+relative to J=floor((U-8)/60)-floor((L-8)/60), not W and not the
+global exception denominator. The label count retains both shift-28
+labels. The finite weighted Cauchy--Schwarz quotient comparison uses
+the actual finite unweighted quotient on the same cut. It compares
+two certificates for a support, not two different represented sets.
+
+B0 in X>=2^B0    strict fraction represented in that class on both cuts
+4096             >86.89629375% #2981, with joint finite comparison
+6144             >87.04178480% #2976 as published
+8192             >87.15493516% #2972 as published
+17668            >87.37479070% #2962
+24977            >87.57666436% #2952
+50772            >89.00191780% #2941
+55669            >89.08913625% #2938
+116355           >89.51562092% #2933
+182299           >89.74272762% #2927
+
+Simple stitched corollary, separate from the published rows:
+the #2981 directed lower support at cut bit-length B=6144 is
+.878912678886683848 and the same early-block bound is nondecreasing
+through B=8191. At B=8192 its inherited lower bridge is
+.876376507750444155. For 2^6144 <= X < 2^8192 both cuts are in
+these blocks or exactly the B=8192 successor. For X>=2^8192,
+#2972 supplies the weaker uniform .8715493516 floor. Thus the
+verified cutwise bounds also stitch to >87.15493516% on both cuts
+from 2^6144, with #2981's strict finite comparison. This uses no
+new fitted constants. #2972's stronger .8763765077 applies only
+when the particular U has B=floor(log2 U) in [8192,16383], hence
+for both cuts simultaneously through X<2^16383. #2967's 16384
+comparison and #2955's separate comparator/support onsets are
+superseded as joint onsets. They remain evidence for the carried
+branches, with their original independent quantifiers.
+
+Support, limsup, and natural density
+
+#2060 supplies the separate strict whole-window limsup cap
+224.201493278458 ppm, with no explicit onset in that theorem.
+That is 99454301 probability units at scale 10^18 below the
+lowest explicit cap above. #2064 did make the same joint head
+effective in the older #2057 shifted-Cantelli proof at s=170,
+with 224.202354464165 ppm. Its finite cap is dominated by the
+newer ledger. Its per-seed finite transport remains relevant.
+#2732 gives positive support on the cumulative [1,X] count from
+X=5 and does not supply a comparable explicit (X,2X] global point.
+The ordinary moment route's #2788, #2792, #2813 give lower support
+liminf 88.48644002%, 89.58281042%, 89.7361223691%, respectively,
+using their original aggregate partitions. They neither supply
+numerical onsets nor give the strongest global support bounds.
+Class-8 support implies a lower density bound relative to that
+class, not a uniform bound of the same size across all residues.
+A uniform global dyadic cap implies the corresponding upper
+natural-density bound by summing dyadic shells and discarding a
+fixed initial segment. The strict dyadic limsup of #2060 likewise
+implies a strict upper natural-density bound. These do not prove
+existence of the natural density, zero exceptions, or pointwise
+representability. Finite/p-adic H91 panel densities have another
+sample space entirely.
+
+Fresh bounded comparisons
+
+1. #2704 versus #2698 at e=79000000. Replayed the W339 independent
+mod-8 control only. The exact padded masses (7/16,9/16) and
+(9/20,11/20), squared-mass factor 1313/5120 and nonzero rounding
+cross term 7/230400 all pass. The exact high mass, signed refund and
+shifted-floor controls also pass. Adding the head and two reserve
+ticks to the authenticated one-ceiling payments gives the table's
+two numerators and decreases both by 27596700768209974 ticks from
+#2698. No repetition of the giant prior prime scans. Source receipt
+SHA-256 c2abf988ce109713834c83a26b21da85aeb5dba1b90e5b16ada0f0060e3bb89e.
+Public receipt blob a5a997897019d81bc9d0abac4f57030260fd1cd4.
+
+2. #2981 one versus two directions at B=4096. The bounded profile
+portion of the W387 independent checker rebuilt all eight joint
+and column-only covers, exact order guards, both physical W/J/N
+triples (180,3,19) and (181,3,23), and genuine overlap controls.
+I stopped a wider replay after a 45-second bound and reran the
+compact profile slice separately. Its directed scalar comparison
+uses the authenticated prior full receipt, so it does not regenerate
+the whole inherited analytic ledger. Subtracting the two near
+charges from the one-sided room gives a positive two-sided interval
+[2502641108657,2502641108660]/10^18, with the one-direction interval
+strictly negative. The prior signed quotient margin is independently
+positive in the receipt. Exact shifted floor/census checks run at
+6144, 8191, 8192 and 16383/16384 from both sides.
+Receipt SHA-256 5d6148638b19ec5dcd53775f0e28b2c4aa2470eedc152efd5cd43c745ccaafa1,
+public blob 35046a7368ece58489b733cfc47e2c5c83b8c142.
+
+Strongest next reproducible task
+
+Start at s=77 with W292's fixed Q, both scalar paths and all existing
+mixed-tail payments. Try #2064's per-seed finite conditioning with
+#2060's joint 43/127 head on the newer split-weighted selector.
+First check the native bucket at target 566731091, slice 11, phase
+(0,5), k=1341, against the actual retained weights and signed test.
+The pinned single, bucketed, full refunds there are
+2404036, 2813928, 2834935 at scale 10^-12. Prove that the raw and
+signed bounds and both physical endpoint payments remain valid for
+the new test. Then rerun only the s=77 scalers. The new head is
+91727950 ticks lower than W292's old head. If all other paid terms
+were unchanged, the arithmetic would be 224.201501004809 ppm.
+To beat the current explicit numerator at s=77, the complete
+rounded payment with the new head must be at most 99454298 ticks,
+leaving two further reserve ticks. The arithmetic is a target.
+The compatibility needed to enter that head in W292 is open.
+No native address sweep is needed for the first stage.
+
+Immutable ledger and source heads
+
+Official snapshot inputs under analysis/research-index, with exact
+Git blob IDs: wave-362/index/best-onsets.json
+2ef4f281486a93c0a94a143d5ffd642d15c33cde and
+wave-292/receipts/windows.txt a2b5923c88ab5ec236b7718f86e9b1d051809ff7.
+Commit permalink convention: https://github.com/Samsen879/a303656/tree/<head>.
+The #2487 early proof is audited at 024424a396531398b5701f376f81eaaae6fcbd08
+(decoded source); the head listed below is its later public readback.
+The #2938 proof is audited at a14188946ab9277871b73c39d3215bb6617b7c5a,
+with its predecessor-path clarification at the listed public head.
+#2664/#2653/#2646 are pinned inherited leading receipts in the
+combined table, rather than fresh independent full runs this turn.
+
+#2060  33075aeebf44e6392d59cb35d9ada86ae17f3936
+#2064  a3464d3b0aeba194e59793c527b5a77b158a5b73
+#2059  60f7891f82f381e59958a003c8b7a4dad67c67da
+#2219  829974319f71a3ece53c681ed93c103d74a78942
+#2342  44805280456228a4caa32824da7bd8452514b7ab
+#2368  a3a3fc37d5f402485d992be8f14a7edbeb44bc04
+#2372  a17026663ac32f18791708419014479e58e0cc7e
+#2384  75c52451f57643be7a2be85b3c7004308b422262
+#2410  6aadd657774f5c84799e8024a3a19c79b2af7476
+#2418  147a9b88e92c170be877ff265f33582a32a116a2
+#2447  a1065924c09af4357b73e061a7fbf021cc13e2eb
+#2451  0dc12f4712bfa07476bee56361e3f3ae01a406a9
+#2454  8bdbd352ff435cc8123aa605836df191a9aceb0d
+#2465  8c3ce0f59043957f4b956d0f3e1528f125435434
+#2478  8b268a66ea9ce3e8e7ec9c44e4c498e52b53d52c
+#2481  cb97c0bcad5ef1eb648716b5a598ddcf295d48dd
+#2485  fca0f3d31af9a43bb4e709f089752aec8c670666
+#2486  a76615a1291b3ec2643b3cdf9d13b218b736dd11
+#2487  714e8cba2162736845f222e4658fcf2a62877618
+#2490  4ae6bbf26b0931ebb69f97dd40c19e7ef0f44cc1
+#2494  27c3d02b2f092f92af3135e89b62e49ed4288865
+#2502  6cb8781e97b19db4f041d1abe27e6685752e1b25
+#2509  0f080d6ce18fb7edbc9380570bb4479024c2e6aa
+#2514  71f5c9051912e39cefdfbf152922a9ce47a0da98
+#2584  790918fb93e40cd8e42f7fdbad2f5449f56daa8a
+#2591  4b9b3c246f5b4b3e413cc25006a74cd57d37baf7
+#2597  648a38209f34440024a3b74fd08f4af945a9e8f6
+#2614  41e497556caf81b8e26b2140f234f1ab5981fb3b
+#2623  6158cb21dc90a036e1ca2f34ae3afcf9071a33d4
+#2625  cff04cb66b33f498c675644a082c10a63cb4b800
+#2631  1e84cf071810714dfd7acfd4c1b49e6a8d959d3f
+#2634  7d20c9f255b114afa703906c78d8859fb8d34a5f
+#2637  67ee32648cffd8ed4fd929fecf1aaf3f8f3c3b81
+#2646  58090ac5fdd5f11a5966d34c7b6c2cc4fc031f1e
+#2653  1803137066fc61285c21312976fee8ff3dec3ffd
+#2658  9010a66cb5956d2286cd872dc76d79b64fa88b98
+#2664  e0a5681e04816f913dc3b4d0830bcee3dbdee4c3
+#2698  77709f056ad5154a0bcb567781df17bcbbe9fdfc
+#2704  9742e40495cdebf8fd8c3569e4ed6daa804570b5
+#2732  add1ab4ca63213c4be5663031ad4aecd1a2631d5
+#2788  9f65ef1cf94edd0835b197f8437d0322f8406419
+#2792  26832d368733bf1a9aab811764879591a6e2efd5
+#2813  e22d96e20ee7a24acca77ec97621f44e2de02126
+#2927  ac9e5ca4edab075dba711b151858ebb687bda690
+#2933  e7b7ee868cf39c9e11a409b7293096ff95d4d521
+#2938  bf9ad05576b1070702067fb7384946058225e968
+#2941  4d05f77d773019b366e55716d08aa0b2c35b90e3
+#2952  50f18e4e0f161d1bd3c81f340669e6bb199caace
+#2955  0571451cc33de8e93ded7e98639a5bc0d329b505
+#2962  8264238d37e2731f1b3f561be5b7051e4739337e
+#2967  1a2d2433952577eb08a02be0fea971c5c6022020
+#2972  2bf5d805c45d6b1613f7f7298ffa2747bcea1299
+#2976  4fa2e2498a6950b401cd64a0b82f40b8e56b983c
+#2981  b382c96b921f955832888b1ab9630adcca05c14e
+
+Replay from the shared scratch directory:
+  python3 -I -B A303656_Wave460_frontier.py
+  python3 -I -B A303656_Wave460_frontier.py --profile
+The optional profile runs only the bounded cover comparison.
+Historical #367, #356, #693 and #765--774 retain their scope.
+No GitHub writes.

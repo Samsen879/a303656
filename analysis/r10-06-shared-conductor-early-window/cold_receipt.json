@@ -1,0 +1,171 @@
+{
+  "status": "PASS_R10_06_COMPLETE_OFFLINE_REPLAY",
+  "manifest_files": 230,
+  "start_utc": "2026-12-03T13:29:37.448454+00:00",
+  "finish_utc": "2026-12-03T13:30:28.235011+00:00",
+  "elapsed_seconds": 50.78657593900016,
+  "cold_histogram_rebuilt": true,
+  "R9_cap": 224254626443762,
+  "C": 49686359706524284,
+  "E": 71682264748427796,
+  "payment": 52430226769,
+  "cap": 224253923505229,
+  "ticks": [
+    1122620320,
+    36777963523,
+    1,
+    4082511376,
+    2095013306,
+    8352118245,
+    1
+  ],
+  "stages": [
+    {
+      "name": "literal_marker_and_R9_provenance",
+      "seconds": 4.172370232000048,
+      "status": "PASS"
+    },
+    {
+      "name": "cold_positive_histogram",
+      "seconds": 13.079980060000253,
+      "status": "PASS"
+    },
+    {
+      "name": "domain_guards_and_actual_difference_obstruction",
+      "seconds": 0.028820411000197055,
+      "status": "PASS"
+    },
+    {
+      "name": "complete_Parseval_endpoint",
+      "seconds": 0.03383312799996929,
+      "status": "PASS"
+    },
+    {
+      "name": "independent_conditional_SOS",
+      "seconds": 0.03461248000030537,
+      "status": "PASS"
+    },
+    {
+      "name": "native_pair_sum_Gram",
+      "seconds": 0.2231504279998262,
+      "status": "PASS"
+    },
+    {
+      "name": "third_conditional_Gram_check",
+      "seconds": 0.032262226000057126,
+      "status": "PASS"
+    },
+    {
+      "name": "mean5_identity_nonunit_and_zero",
+      "seconds": 2.037314778000109,
+      "status": "PASS"
+    },
+    {
+      "name": "literal_label_collisions",
+      "seconds": 0.05122903100027543,
+      "status": "PASS"
+    },
+    {
+      "name": "one_physical_head_address",
+      "seconds": 0.11147894099985933,
+      "status": "PASS"
+    },
+    {
+      "name": "R9_complete_independent_ledger",
+      "seconds": 14.801515032000225,
+      "status": "PASS"
+    },
+    {
+      "name": "R10_complete_independent_ledger",
+      "seconds": 14.617340468000293,
+      "status": "PASS"
+    },
+    {
+      "name": "all_63_tail_constraints_and_matching_dual",
+      "seconds": 0.05800142499992944,
+      "status": "PASS"
+    },
+    {
+      "name": "elementary_divisor_guards",
+      "seconds": 0.03938312100035546,
+      "status": "PASS"
+    },
+    {
+      "name": "native_complete_Parseval",
+      "seconds": 0.40702807799971197,
+      "status": "PASS"
+    },
+    {
+      "name": "dyadic_prefactor",
+      "seconds": 0.06000680699980876,
+      "status": "PASS"
+    },
+    {
+      "name": "actual_inert_phase_clock",
+      "seconds": 0.06474304099992878,
+      "status": "PASS"
+    },
+    {
+      "name": "method_parameter_ceiling",
+      "seconds": 0.024536708999676193,
+      "status": "PASS"
+    },
+    {
+      "name": "complete_energy_relaxation",
+      "seconds": 0.10455991099979656,
+      "status": "PASS"
+    },
+    {
+      "name": "nested_quotient_relaxation",
+      "seconds": 0.13099965700030225,
+      "status": "PASS"
+    },
+    {
+      "name": "first_max_phase_patterns",
+      "seconds": 0.028032500000335858,
+      "status": "PASS"
+    },
+    {
+      "name": "centered17_nonfactorization",
+      "seconds": 0.14360993699983737,
+      "status": "PASS"
+    },
+    {
+      "name": "signed_Ramanujan_countercontrol",
+      "seconds": 0.06998112400015088,
+      "status": "PASS"
+    },
+    {
+      "name": "independent_Ramanujan_countercontrol",
+      "seconds": 0.048420576999888,
+      "status": "PASS"
+    },
+    {
+      "name": "independent_KKT_saturation_gap",
+      "seconds": 0.03625612000041656,
+      "status": "PASS"
+    },
+    {
+      "name": "universal_eligible_operator",
+      "seconds": 0.21185849100038467,
+      "status": "PASS"
+    },
+    {
+      "name": "finite_energy_KKT",
+      "seconds": 0.07307040299974688,
+      "status": "PASS"
+    }
+  ],
+  "scope": "Replays named finite certificates and all scalar arithmetic. The written proofs carry all-real-window quantifiers. Original full head and cited analytic theorems remain explicit dependencies.",
+  "head_control": {
+    "target": 566731091,
+    "slice": 11,
+    "phase": [
+      0,
+      5
+    ],
+    "live_labels": 1341,
+    "physical_occurrences_verified": 1,
+    "full_695533608_occurrences_recomputed": false
+  }
+}

@@ -1,0 +1,399 @@
+{
+  "schema": "A303656 scoped critical Gap-24 theorem map v1",
+  "wave": 476,
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "scope": {
+    "phase_mod216": [
+      73,
+      181
+    ],
+    "phase_quantifier": "separately, with no common favorable starts across phases asserted",
+    "top": "primitive (Q,u) with Qw-uz=6, A=Q^2+u^2 in [X/10^6,X/1000]; where pinned, (Q,u)=(659,656) mod 1080 and 0<u<Q",
+    "anchor": "actual split q in [X^b,2X^b), with fixed beta/2<b<beta<1/87; true hits and original Brun weights",
+    "window": "H=C X^(2/3), C>0 fixed, actual physical (Z,Z+H]",
+    "start_domain": "J=[U,V] subset [X/3,X], Delta=V-U, real starts",
+    "normalization": "dZ/Delta on real starts; L=1+log X, W=1+log L, G=log log X, B=H/G",
+    "atom": "I_i=J intersect [m_i-H,m_i) intersect [A_i+36/A_i-12+H,infinity); m_i=Z excluded, m_i=Z+H included; same literal intervals in c_i=f_i-w_i*|I_i|/Delta",
+    "middle_band": "strict B<|m_i-m_j|<H-B, ordered same-residue positive pairs at distinct physical top rows and distinct anchors"
+  },
+  "results": [
+    {
+      "pr": 3335,
+      "kind": "signed_fixed_character",
+      "quantifier": "all_three_real_starts_on_pinned_signed_pool",
+      "start_range": "G X^(17/20) <= Delta <= X^(7/8)",
+      "native_mask": "m=3 mod 5, original coprime-pivot private distinct-anchor pool, fixed prescribed Legendre characters",
+      "claim": "Source-first primitive marked-vector transfer gives O_epsilon(mu^3 L W^3 X^(-b+epsilon)) for the centered mixed three-start form, including the full mixed square before the same-anchor block is removed.",
+      "does_not_cover": "Unsigned Boolean count, arbitrary dense masking, a different character family.",
+      "commit": "aa5bc6e9261a344e93f9635f87fbdb91523dfe9c"
+    },
+    {
+      "pr": 3339,
+      "kind": "signed_fixed_character_full_pivot",
+      "quantifier": "all_three_real_starts_on_pinned_signed_pool",
+      "start_range": "Delta>0 for the unnormalized H^3 L^(-5) W^3 bound; normalized mu^3 L W^3 form on the original Delta range",
+      "native_mask": "same m=3 mod 5 full private high-top pool, allowing own and cross pivot divisibility; bottom R=R0+t(Q,u)",
+      "claim": "Full-pivot extension retains both nonzero marked orientations, original centering and true companion CRT digit.",
+      "does_not_cover": "Unsigned Boolean count or arbitrary dense joint masking.",
+      "commit": "27b9220e9fd4c61c5b0782bac03a4a5d13e1bb2a"
+    },
+    {
+      "pr": 3346,
+      "kind": "signed_dense_score_mask",
+      "quantifier": "all_three_real_starts_on_pinned_signed_pool",
+      "start_range": "G X^(17/20) <= Delta <= X^(7/8)",
+      "native_mask": "m=3 mod 5 full private pool, distinct anchors, score strip |m_j+m_k-2m_i|<=H/4 after centering",
+      "claim": "A source-dependent interval in the combined integer partner score has O(log(2N)) separated coefficient cost for span <N. True dense strip inherits signed fixed-character savings with a log loss. A dense sign-selective submask yields a power lower bound on this separated cost.",
+      "does_not_cover": "Arbitrary dense interaction, uniform lower bound for the signed integral of the sign-selective submask, or unsigned Boolean positivity.",
+      "commit": "e327106f092e12035ab3c0352e7bb139aec245c4"
+    },
+    {
+      "pr": 3352,
+      "kind": "native_boolean_good_starts",
+      "quantifier": "positive_proportion_per_interval_per_phase",
+      "start_range": "Delta >= G X^(17/20) within the allowed start domain for the positive-proportion conclusion",
+      "native_mask": "unthinned actual anchor-hit pool, residues 0,1,3 mod 5 with multiplicities 2,2,1",
+      "claim": "On the same favorable starts, S_h-4S_m>=mu^2/16 and the original distinct Boolean count is >>_eta H/L^(1+2log(2)+eta) for fixed eta>0. Sign-blind selections limit inference from inherited profiles; an empty selected subpool does not establish an empty native Boolean window.",
+      "does_not_cover": "Every-start comparison, stronger H/log(v), or density of A303656 exceptions.",
+      "commit": "7d887a895b4cf0587303312ce7439e383d65a00d"
+    },
+    {
+      "pr": 3355,
+      "kind": "location_uniform_gap_of_good_starts",
+      "quantifier": "positive_proportion_per_interval_per_phase",
+      "start_range": "Delta >= X^(5/6+b) L^30 within the allowed start domain",
+      "native_mask": "same unthinned pool, exact first and squared Brun weights, shared companion digit at q|Q, all three residues",
+      "claim": "Every such interval of real starts contains a fixed positive fraction of good starts with the same critical-width H and same distinct Boolean lower bound. X^(169/200) is an eventual common gap bound through the strict b<1/87 margin.",
+      "does_not_cover": "Every start being good, a finite effective X onset, or the stronger H/log(v) rate.",
+      "commit": "b8267c91eb5973d27beb1aac70e60b908d6a74db"
+    }
+  ],
+  "edges": [
+    {
+      "result": 3335,
+      "dependency": 3290,
+      "kind": "prior fixed-character factorization"
+    },
+    {
+      "result": 3335,
+      "dependency": 3325,
+      "kind": "three-anchor spectral scope"
+    },
+    {
+      "result": 3339,
+      "dependency": 3335,
+      "kind": "core source-first operator extension"
+    },
+    {
+      "result": 3339,
+      "dependency": 3325,
+      "kind": "native coordinate repair for earlier packet"
+    },
+    {
+      "result": 3346,
+      "dependency": 3335,
+      "kind": "operator norm transfer"
+    },
+    {
+      "result": 3346,
+      "dependency": 3339,
+      "kind": "full-pivot signed base"
+    },
+    {
+      "result": 3352,
+      "dependency": 3339,
+      "kind": "sign-blind limitation only"
+    },
+    {
+      "result": 3355,
+      "dependency": 3352,
+      "kind": "pointwise weight-moment and distinct projection"
+    },
+    {
+      "result": 3355,
+      "dependency": 3138,
+      "kind": "joint single-anchor completion"
+    },
+    {
+      "result": 3355,
+      "dependency": 3106,
+      "kind": "graded affine real-atom and companion bound"
+    }
+  ],
+  "provenance": [
+    {
+      "pr": 3290,
+      "local_dependency_sha256": "e7ce8f943d00cbd3221c0be710507f6472f4500a3604a874882182d08dc04b6f",
+      "public_digest": "7b6ce21912e67d02772359758469b174f87ff9171502c83323889da93641df39",
+      "relation": "Compared the hash-matching local proof to the exact public bytes. Two publication edits replaced relative links with #3288 URLs, preserving the mathematical text."
+    },
+    {
+      "pr": 3325,
+      "local_dependency_sha256": "2d2020993f8e5f691eb9aab8c4c7f0825462ede22048c3bf518a8086af6c031e",
+      "public_digest": "9fb9a67f6c3ecca2dfa9158790d7e262914e74deed614a941fc746e6e5fa6ed6",
+      "relation": "Compared the hash-matching local proof to the exact public bytes. Two pin-table link replacements to #3319 and #3288 account for the digest change."
+    },
+    {
+      "pr": 3138,
+      "local_dependency_sha256": "bd12853cbf2acac63fa43682afea123f5f4575c07c0fbb5f91a7dddd1c23d58a",
+      "public_digest": "bd12853cbf2acac63fa43682afea123f5f4575c07c0fbb5f91a7dddd1c23d58a",
+      "relation": "Exact joint anchor completion matches the content pin in #3355 despite a different source directory name."
+    },
+    {
+      "pr": 3106,
+      "local_dependency_sha256": "c8390cc7a1efbbdf7723b443e578dcd272a0e9f74f4a5f5a0b61200f063a42bd",
+      "public_digest": "c8390cc7a1efbbdf7723b443e578dcd272a0e9f74f4a5f5a0b61200f063a42bd",
+      "relation": "Exact graded affine completion and real endpoint input, matched to the local linked source."
+    },
+    {
+      "role": "inherited native residue-zero first densities and comparison",
+      "local_path": "a303656-gap24-residue-zero-ratio-obstruction/PROOF.md",
+      "local_dependency_sha256": "fa64607657200243a9c4629a994d85fed53aee8ca4faeb6f7813f91ae4569af5"
+    },
+    {
+      "role": "inherited short companion count and square top envelope",
+      "local_path": "a303656-gap24-local-second-moment/PROOF.md",
+      "local_dependency_sha256": "088b8733bbb88ae0a72a6e080fd94a1b422cfe1b1a03088d61971e981b9cfad2"
+    },
+    {
+      "role": "inherited original Brun envelope",
+      "local_path": "a303656-gap24-private-anchor-phases/PROOF.md",
+      "local_dependency_sha256": "4302914a8411f5255017fcf2bd1dad8e3b82ab8c233c87a054aa84d29a3a6c00"
+    },
+    {
+      "role": "inherited fixed-divisor pivot averaging",
+      "local_path": "a303656-gap24-critical-common-pivot-tail/PROOF.md",
+      "local_dependency_sha256": "083712148c1d25c378e3f1a51af275ddfbf863131ea4f90a26cf0eb33f48f3cd"
+    }
+  ],
+  "exponent_ledger": {
+    "total_pivot_exponent": "3/4+b/2",
+    "affine_pieces_exponent": "1/12-b/2",
+    "per_anchor_error_exponent": "5/6",
+    "per_anchor_log_power": 24,
+    "mean_error_at_gap": "H/L^6",
+    "favorable_start_gap": "X^(5/6+b) L^30",
+    "common_eventual_exponent": "169/200",
+    "uniform_power_slack": "1/5800",
+    "older_cutoff": "(log log X) X^(17/20)",
+    "distinct_exponent": "1+(2^t-2)/(t-1) for t>1, plus an absorbable loglog factor"
+  },
+  "fixture": {
+    "proof_control": "Independent q=53 shared-pivot rows in both native phases, exact shifted disk atoms and clipped Fubini lengths.",
+    "V": 337,
+    "X_exponent": 600,
+    "H_exponent": 400,
+    "delta_exponent": 507,
+    "beta": "1/600",
+    "b": "1/960",
+    "old_comment_beta": "1/768",
+    "old_comment_b": "5/6144",
+    "parameter_note": "The #3355 verifier's beta/b comment was carried over from X=V^768. Its actual X=V^600, v=V and anchor comparison use beta=1/600 and b=1/960. The finite Delta=V^507 fixture remains below its own log-weighted asymptotic threshold and checks arithmetic only."
+  },
+  "audit": {
+    "producer_replays_matched": [
+      3335,
+      3339,
+      3346,
+      3352,
+      3355
+    ],
+    "independent": "Recomputed exponent/log budgets, literal determinant-six rows including shared companion digit, real endpoint atoms and clipped Fubini equality. No independent proof of the analytic premises, no finite numeric onset.",
+    "negative": "Reject promotion of #3352 or #3355 to every real start; interval-location uniformity cannot change that quantifier."
+  },
+  "source_ids": [
+    {
+      "pr": 3335,
+      "commit": "aa5bc6e9261a344e93f9635f87fbdb91523dfe9c",
+      "path": "analysis/a303656-gap24-source-first-legendre/PROOF.md",
+      "git_blob": "085118f1c2be476e243c2a91edd291ee6dbf0c44",
+      "sha256": "72f3369b653973b2a2cfe52d7476ee1e8d5ad2a966a868dc9bd1e6e43b1b4468",
+      "bytes": 11981
+    },
+    {
+      "pr": 3335,
+      "commit": "aa5bc6e9261a344e93f9635f87fbdb91523dfe9c",
+      "path": "analysis/a303656-gap24-source-first-legendre/ROOT_REPLAY.txt",
+      "git_blob": "bcb8bc312f688fcc52590d90735452c658dcb0d5",
+      "sha256": "d2cc413773cc2c8b92e61e4e5471791ba679c9d6aca4a6cefe218a253459773c",
+      "bytes": 265
+    },
+    {
+      "pr": 3335,
+      "commit": "aa5bc6e9261a344e93f9635f87fbdb91523dfe9c",
+      "path": "analysis/a303656-gap24-source-first-legendre/SHA256SUMS.txt",
+      "git_blob": "9abaaf71218d559c4aee3a54d1250751da77cddc",
+      "sha256": "6848fbf67c220c6763886cc61e3afe6f6ee7552dad677de1e3711a8536b007dc",
+      "bytes": 233
+    },
+    {
+      "pr": 3335,
+      "commit": "aa5bc6e9261a344e93f9635f87fbdb91523dfe9c",
+      "path": "analysis/a303656-gap24-source-first-legendre/verify.py",
+      "git_blob": "d981bb29657e22f42e772615061617e8c75bc38c",
+      "sha256": "20a44bed203f0f7082e2331f1cb5c3d3f7c33fca07796ae12a190db4d84876e4",
+      "bytes": 10531
+    },
+    {
+      "pr": 3339,
+      "commit": "27b9220e9fd4c61c5b0782bac03a4a5d13e1bb2a",
+      "path": "analysis/a303656-gap24-full-pivot-audit/EXPECTED.txt",
+      "git_blob": "2836e3e0cef07734e7453151a32bfcc0235f2f81",
+      "sha256": "1b5d0a52933403ef977a420aaa605b5ae372ad632fdf9aa57cc8ee328b1d27c1",
+      "bytes": 433
+    },
+    {
+      "pr": 3339,
+      "commit": "27b9220e9fd4c61c5b0782bac03a4a5d13e1bb2a",
+      "path": "analysis/a303656-gap24-full-pivot-audit/PROOF.md",
+      "git_blob": "e1a81656ec6f2607d00145499d058d41dd3fefd7",
+      "sha256": "78f8fca7ca3cb02a4cd85da7c6a2fe14d0725c70e8bd8367d4c90a0ac781025a",
+      "bytes": 13291
+    },
+    {
+      "pr": 3339,
+      "commit": "27b9220e9fd4c61c5b0782bac03a4a5d13e1bb2a",
+      "path": "analysis/a303656-gap24-full-pivot-audit/SHA256SUMS.txt",
+      "git_blob": "a5cd5160a28d4cbb73b95f15996027511ba78bf4",
+      "sha256": "a7e202368f5ea1a3150428c63f661a1d872f29036b2fe9c2549c4b4cf2a6112b",
+      "bytes": 230
+    },
+    {
+      "pr": 3339,
+      "commit": "27b9220e9fd4c61c5b0782bac03a4a5d13e1bb2a",
+      "path": "analysis/a303656-gap24-full-pivot-audit/verify.py",
+      "git_blob": "85039d5da057ede9486e18e950aafb61a6e96ed9",
+      "sha256": "b1adfbc4619f320972ce302604071650d0f363bcb6fc83fa76bb7dd4410e3eb3",
+      "bytes": 9528
+    },
+    {
+      "pr": 3346,
+      "commit": "e327106f092e12035ab3c0352e7bb139aec245c4",
+      "path": "analysis/a303656-gap24-dense-score-masks/EXPECTED.txt",
+      "git_blob": "23cf456d02f4d36f0aeba13566b3371513ef2408",
+      "sha256": "930872e6e28949229eef4075b99a9ee79fcb1a55e1583c5499867aaeb669b932",
+      "bytes": 302
+    },
+    {
+      "pr": 3346,
+      "commit": "e327106f092e12035ab3c0352e7bb139aec245c4",
+      "path": "analysis/a303656-gap24-dense-score-masks/PROOF.md",
+      "git_blob": "4ae8a18b32e4f382c7a8768b1212149be774a5d3",
+      "sha256": "837062873c4963a6f3a4b24341aa569e4e22af98333bf333cd68bd9ce4073ecd",
+      "bytes": 10459
+    },
+    {
+      "pr": 3346,
+      "commit": "e327106f092e12035ab3c0352e7bb139aec245c4",
+      "path": "analysis/a303656-gap24-dense-score-masks/SHA256SUMS.txt",
+      "git_blob": "c9147ca0f109d5558e471d4be65f80adae7fb9ee",
+      "sha256": "677bb33e846397475f03a58c437ae443890bd0aa3db98acfdf96c09c3731aeb3",
+      "bytes": 230
+    },
+    {
+      "pr": 3346,
+      "commit": "e327106f092e12035ab3c0352e7bb139aec245c4",
+      "path": "analysis/a303656-gap24-dense-score-masks/verify.py",
+      "git_blob": "a19c00d303fc94e01ac8092e0607f5433917c447",
+      "sha256": "4e87e869a8e7a0b8a2950d482efa1ed8153484d9b3a5ecc80cc824fea4f3215a",
+      "bytes": 9741
+    },
+    {
+      "pr": 3352,
+      "commit": "7d887a895b4cf0587303312ce7439e383d65a00d",
+      "path": "analysis/a303656-gap24-native-boolean-good-starts/EXPECTED.txt",
+      "git_blob": "55114d2c2039b906d198710d8d95af7a94214923",
+      "sha256": "34cc4d491ed5390fac592f854f4f8636d464e75df8e50492815e81e76f7c523d",
+      "bytes": 305
+    },
+    {
+      "pr": 3352,
+      "commit": "7d887a895b4cf0587303312ce7439e383d65a00d",
+      "path": "analysis/a303656-gap24-native-boolean-good-starts/PROOF.md",
+      "git_blob": "2828737ed6f76d9e62a30637d58e26cc36eb5049",
+      "sha256": "754bad8ba64cc5eb8017e0816663b926606d5a92085e4bd1e310f74c748c1932",
+      "bytes": 13949
+    },
+    {
+      "pr": 3352,
+      "commit": "7d887a895b4cf0587303312ce7439e383d65a00d",
+      "path": "analysis/a303656-gap24-native-boolean-good-starts/SHA256SUMS.txt",
+      "git_blob": "459eb6b3cc5c64b568785622f7c277cc3163317f",
+      "sha256": "0b411d023cceede5177a7a89589b3c617c8b72be286ac27c735bea58f01c6723",
+      "bytes": 230
+    },
+    {
+      "pr": 3352,
+      "commit": "7d887a895b4cf0587303312ce7439e383d65a00d",
+      "path": "analysis/a303656-gap24-native-boolean-good-starts/verify.py",
+      "git_blob": "c77fe497c201f9736d47ad5d3a8e44802cbc3378",
+      "sha256": "da270e5bdffc3d2ad02569a8eb6b91ff391ac7c99b402aa441274ac8488140cc",
+      "bytes": 6998
+    },
+    {
+      "pr": 3355,
+      "commit": "b8267c91eb5973d27beb1aac70e60b908d6a74db",
+      "path": "analysis/a303656-gap24-shorter-good-start-gaps/EXPECTED.txt",
+      "git_blob": "13d78dcb3e677f21aac497d3b656cc9b27e011f4",
+      "sha256": "0fd48d2eaad1bb447176932d4d8f3fa3367af6b4a93a5549093669d2951d3792",
+      "bytes": 304
+    },
+    {
+      "pr": 3355,
+      "commit": "b8267c91eb5973d27beb1aac70e60b908d6a74db",
+      "path": "analysis/a303656-gap24-shorter-good-start-gaps/PROOF.md",
+      "git_blob": "c26bba0fc36a3c81968890f82cb7608888b8a3f6",
+      "sha256": "c3850227bfdeea0b3c687f6eb173b91de9ae0035303b87cff719efa15e7db0bc",
+      "bytes": 13311
+    },
+    {
+      "pr": 3355,
+      "commit": "b8267c91eb5973d27beb1aac70e60b908d6a74db",
+      "path": "analysis/a303656-gap24-shorter-good-start-gaps/SHA256SUMS.txt",
+      "git_blob": "3843c3a0cefab5af70eb6005fbbe9a8eb6da39d3",
+      "sha256": "5b40e22b42b073fb03ed486a56994d8e2e48cf9f7d81a4c02b77d423d30130c5",
+      "bytes": 230
+    },
+    {
+      "pr": 3355,
+      "commit": "b8267c91eb5973d27beb1aac70e60b908d6a74db",
+      "path": "analysis/a303656-gap24-shorter-good-start-gaps/verify.py",
+      "git_blob": "4d017c365835007bfabab575b3dcb5b752317650",
+      "sha256": "0e0dcf8d8d4ad63833331f5b69635651255e656df804b6160497a89a5a0ca33e",
+      "bytes": 6328
+    },
+    {
+      "pr": 3290,
+      "commit": "4bc672ad710a171eb2c54ba8b6c2625535cdba68",
+      "path": "analysis/a303656-gap24-same-start-characters/PROOF.md",
+      "git_blob": "99eb4385a2b233e651d4b7566d7b112dd35181ba",
+      "sha256": "7b6ce21912e67d02772359758469b174f87ff9171502c83323889da93641df39",
+      "bytes": 23288
+    },
+    {
+      "pr": 3325,
+      "commit": "dfe76c459059e1b1d0d674ce31011ccd51e045c7",
+      "path": "analysis/a303656-gap24-three-anchor-crt/PROOF.md",
+      "git_blob": "0aafccdf110c50c927c3a5af0901c89bbcc34445",
+      "sha256": "9fb9a67f6c3ecca2dfa9158790d7e262914e74deed614a941fc746e6e5fa6ed6",
+      "bytes": 11933
+    },
+    {
+      "pr": 3138,
+      "commit": "bce5f7c549e553c146767cf6ebda51559988a974",
+      "path": "analysis/gap24_native_f3_joint_anchor_variance/PROOF.md",
+      "git_blob": "339f524ecc2681ef053c7a2c1020df4583e14d52",
+      "sha256": "bd12853cbf2acac63fa43682afea123f5f4575c07c0fbb5f91a7dddd1c23d58a",
+      "bytes": 16966
+    },
+    {
+      "pr": 3106,
+      "commit": "c153f64423634d488cee8471364a8e9346dd98a5",
+      "path": "analysis/gap24_graded_affine_start_mean/PROOF.md",
+      "git_blob": "20ef3e63d6805c66bd7959dac3bebce4dbb6d693",
+      "sha256": "c8390cc7a1efbbdf7723b443e578dcd272a0e9f74f4a5f5a0b61200f063a42bd",
+      "bytes": 16855
+    }
+  ],
+  "replay": "python3 -I -B A303656_Wave476_replay.py | cmp - A303656_Wave476_receipt.txt"
+}

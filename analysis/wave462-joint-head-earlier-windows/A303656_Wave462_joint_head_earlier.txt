@@ -1,0 +1,158 @@
+A303656 Wave 462 — two earlier Wave 292 joint-head windows
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Index evidence read at #787 92cbc829fb5eb88adaf74e267c6c582bba410749.
+Uses the audited Wave 461 conditional-head transport, tested separately
+on the fixed s=76 and s=75 Wave 292 parameter rows.
+
+Result and exact scope
+
+Let E count the positive integers without a representation as
+a^2+b^2+3^c+5^d with nonnegative integral a,b,c,d. For every real
+X>=2^(2^s), the exception count in (X,2X] divided by
+N_X=floor(2X)-floor(X) is strictly below the indicated numerator
+over 10^18.
+
+s   one payment    reserve   old W292 numerator   joint-head numerator
+76    9801061         2      224201594807471       224201503079521
+75   12980616         2      224201597987026       224201506259076
+
+The new caps are 224.201503079521 ppm and 224.201506259076 ppm,
+respectively. Each improves its same-onset W292 row by exactly
+91,727,950 probability ticks. The stricter Wave 461 s=77 cap
+224.201501004809 ppm starts later. The distinct #2060 strict limsup
+224.201493278458 ppm remains below all these finite caps.
+
+Actual moduli and retained history
+
+Each row uses its own fixed Q=lcm(q_Z,L_3(H3),L_5(H5)) and
+Q_I=216*prod(p|Q, p>=7, p=3 mod 4). No change in the physical
+first-max seed chooser is required: both q_Z contain all
+integers through 40000 and hence contain 216 and all the 1913
+inert primes from 7 to 35801. The actual selector's five primes
+7,19,31,11,71 and the joint-head panel 43,127,883,211,631,271,379
+are contained in the unchanged low history and in the respective
+Q_I. The complete common selector target period has
+216*7*19*31*11*71=695533608 addresses. Thus no old seed is deleted,
+rescaled, or reweighted. The terminal set may vary with Q;
+the conditional continuation estimate applies to each finite
+terminal set containing the old low panel.
+
+s   Z                         H3            H5            v_5(Q) v_17(Q)
+76  18889465931478580854784   137438508529    41231333025      31      18
+75   9444732965739290427392    97183698049    29154879504      31      17
+
+At each p=5,17, q_Z supplies exactly the depth shown. At the
+first omitted power the lifted 3-order is (p-1)*p^v, and at 17
+the 5-order is the same. Modular exponentiation at the actual
+first omitted power verifies the order against each prime
+divisor of its group size. It exceeds (4/5)Z and both reservoirs,
+so no applicable order LCM restores that omitted layer. The
+base-5 LCM has no factor 5. The retained 2-depth is at least
+s-2, more than enough for the mod-64 profile and the local
+high-dyadic constancy used by the marked raw estimate.
+The signed period 8*5*17*Q_I divides Q, and the inverse-threshold
+weight period still divides 680m_0, where m_0 is the original
+low period. No new marked coordinate comes from the joint
+inverse-refund estimate.
+
+Conditional cone and split weights
+
+For each row let s_Y=S_Y, S_A be its actual normalized finite
+inert survival, B(s_Y)=A*s_Y+beta, and Q0=1-s_Y/B(s_Y). The
+frozen continuation law conditioned on the entire low history
+gives mean s_Y and second moment at most s_Y B(s_Y). Its
+constants A,beta, seed normalization, and conditional law
+through Y=35801 are exactly those used by #2060 and Wave 461.
+The per-seed joint refund lowers a bound for the average of
+Q0 in that same law. It supplies the outward ceiling
+224201493278458/10^18 using all 216 slices. The independent
+one-seed check reproduces (slice,phase,k,kappa)=(11,(0,5),1341,2),
+refunds 2404036,2813928,2834935 at scale 10^-12, and native
+split multipliers 2/3,1 at the same target. The authenticated
+aggregate and full proof of the head transport are inherited
+from Wave 461; no new complete chooser scan is needed.
+
+Let lambda=k0/cstar, T=max(t,lambda*kappa*B(s_Y)) and a=1/T.
+For each candidate row, cstar and t are its original values:
+s=76: cstar=5598247/1000000, t=41600/50384223.
+s=75: cstar=2780431/500000, t=20800/25023879.
+Both satisfy w=t/lambda=13/100. With
+z=T/(lambda*kappa) and g=(1-S_A/z)_+,
+the same two-branch quadratic comparison bounds the conditional
+mean of g^2 by Q0+(s_Y/B(s_Y))*(1-B(s_Y)/z)_+^2. Its
+second term is precisely the old K11 floor payment. This use
+of the head does not condition the continuation variance on
+any extra target bucket. The seven-marker refund only improves
+the unweighted average of Q0. Taking a_mark=a*b5*b17 with the
+old split profile gives g+a_mark H_Q>=1 as before. Consequently
+the raw-square weight a_mark^2 and signed test a_mark*g retain
+their row-specific values, periods and norm estimates.
+
+Physical endpoints and exact guards
+
+For both rows I independently computed outward logarithms and the
+guard C0/2-1.001Z-K-230log2>0, with
+C0=(693147/10^6)*2^s and K=.334 H3^2+.49 H5^2. The lower slack
+floors are 135945932014279144454 (76) and
+67975344240047175886 (75). Euler inflation at each row
+is below 1/100. Both arithmetic-progression reserves independently
+satisfy 2^(s-13)>4*60011+400; their spare bits are
+9223372036854535364 and 4611686018427147460. The actual
+bit length of 2*680*m_0 is 25820. Prefix lengths and the old
+transient inequalities pass at both s values. The directed exact
+literal onset lengths (L3,L5) are:
+76 (47194987297567118062208,32215590678006705750673)
+75 (23597493648783559031104,16107795339003352875336).
+Independent ninth-root enclosures of the unchanged closed-tail
+majorant give paid ceilings 9915079/10^24 (76) and
+16999450/10^24 (75); these are also the pinned scaler inputs.
+
+At each real X, retain the same integer labels, including both
+copies of shift 28, when evaluating X-sigma and 2X-sigma.
+The continuous length difference is X. The exact integer
+difference is N_X for every integer sigma. All labels are
+at most X^(.99)/2<=X/2, so both shifted ends lie in the verified
+AP and shaped-lattice domain. Generally, for X=m+tau,
+N_X=m+floor(2*tau) and |X-N_X|<=1/2. Right and left real endpoint
+controls include tau=0,1/4,1/2,3/4. Q/sqrt(X)<2^-230 on both
+half-lines, so the periodic head residue error Q/N_X is below
+2^-220. The true-window normalization fits the same f=1+10^-18
+and the two separate reserve ticks. The threshold and periodic
+test at each row are fixed as in W292, and its positive
+monotonic majorants and frozen signed-band bounds apply for
+every larger real X. Adding the new certified head average
+requires no change in those domains or bounds.
+
+Both W292 directed scalers were rerun at each point with their
+old head and with the new head. The exact adjacent-pooling ledger
+was identical before and after the change. It agreed with the
+maximum-slope row ceilings and the ceiling taken once of the
+unrounded sum. The individual outward ceilings are:
+76 [3690276,1412813,1,14632,9904,4673437,1]
+75 [3690276,2395977,1,28875,19292,6846198,1].
+Adding the independently pinned joint head numerator
+224201493278458 and the two reserved ticks gives the table.
+
+Exact inputs and entry point
+
+#2060 33075aeebf44e6392d59cb35d9ada86ae17f3936
+https://github.com/Samsen879/a303656/tree/33075aeebf44e6392d59cb35d9ada86ae17f3936/analysis/shared-43-127-actual-window-224201493278458
+#2064 a3464d3b0aeba194e59793c527b5a77b158a5b73 (original per-seed
+constant-floor precedent; this audit uses the common Q0 term).
+#2384 75c52451f57643be7a2be85b3c7004308b422262 (inherited split proof).
+#787 Wave 292 at 92cbc829fb5eb88adaf74e267c6c582bba410749:
+https://github.com/Samsen879/a303656/tree/92cbc829fb5eb88adaf74e267c6c582bba410749/analysis/research-index/wave-292
+window_family.py blob 40ebd2a7b9816d9033bc153b9f018490ed221a46
+SHA-256 e0554461d2ae9f709543a3c8f5cd8ae65e32e2b260c52bef70091f9567039dc3.
+Its two original directed scalers are separately byte-pinned.
+receipts/windows.txt blob a2b5923c88ab5ec236b7718f86e9b1d051809ff7.
+Wave 461 replay SHA-256:
+63b805e31b18014465d7efd0281799b9f8b471ca603cb18689d3ab60c3042ab3.
+Wave 461 proof SHA-256:
+9a088aa1c97b0df5f5ffb2756a0d43946181e13168fcf0af4422f137a3342ef0.
+
+    python3 -I -B A303656_Wave462_joint_head_earlier.py
+
+Optional --scores passes the pinned local #2060 base-slice JSON
+to the Wave 461 head control. The exact earlier test runs only
+s=76 and s=75. No GitHub writes.

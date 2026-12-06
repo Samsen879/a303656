@@ -1,0 +1,124 @@
+A303656 Wave 471 reviewed — original reciprocal H91 norm exclusion
+
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Original Wave 471 manifest SHA-256
+10252308fbf8798e9379359a513002861c347d59e816ac14fbd557acfd232155.
+This reviewed successor preserves the anchor files and indexes the exact
+new #3333 closure. Its graph has 25 nodes, 49 typed edges and 60 source
+pins. The prior unsettled delta=11 row remains visible as a historical
+state. The priority chains #356/#367/#693 and #765–774 are inherited.
+
+Combined theorem and exact dependencies
+
+The cofactor is the frozen six-allocation original H91 cofactor of #3208,
+head 4cc514239eb6b380e43dfa6002b7a944dd4e380d. For every
+T=aV+b/V with a,b nonzero in K=Q(sqrt(10)) and ab rational, the resulting
+element is excluded from the norms for L(V)/K(V), L=K(sqrt(11)).
+The rational parameter is c=4ab. The auxiliary trace field is
+H=Q(sqrt(-11)). This statement is a uniform function-field obstruction
+in the original normalized reciprocal family. Unconstrained integer
+cofactors, integer specialization and the pointwise A303656 conjecture
+lie outside it. The nine frozen identities, 47 negative gates and exact
+e=73 are carried as historical inputs. There is no new integer witness.
+
+  A+, A-  #3315 head 817c61d07cfa3f583de903ae9aa98111e8bd7a7e
+          #3321 head 821285987c931d2e518c64be4a7cbac23d8f7694
+          The original A+ map lands on one of the four mixed curves
+          with no affine rational point. Original torsion translation
+          exchanges the A signs at fixed c. The exceptional reciprocal
+          norm data are already handled there. The original Wave 471
+          replay corroborates the A map and sign, taking the no-affine
+          result and root-field criterion as pinned premises.
+
+  B±      #3321 identifies the two B signs at fixed c. The exact
+          conjugate-factor criterion leaves only delta=11 or 110 on B+.
+          This criterion uses the original root field from #3258, head
+          f0b37adc336427e0e52bf4e4f107c23636a6b5a3, and the original
+          elliptic trace cosets in #3272, head
+          16df5db8ddfd4377b15939379cfe779ef4eec3ae.
+
+  B/110   #3330 head 651db035e06136ac4a80bd686e03343bfccd04d9
+          The original signed theta equation has no dyadic solution.
+          The two tail valuations and the three middle odd valuations
+          exhaust delta=110. For delta=11 the local dyadic criterion is
+          exactly c=2 mod 4. The surviving global test requires positive
+          rational m on w^2=3036m^4-6160m^2+3125 with the original sign
+          and square class and g=(X+m)/22 a nonzero rational square.
+
+  B/11    #3333 head 6ae13ffb2b51458a7b9df657f240042196323f09
+          #3330 gives the exact signed quartic and g, and #3321 supplies
+          the original branch correspondence. The rank-one proof uses
+          the two represented isogeny images and a nonzero pairing of
+          the remaining 3 and 11 Selmer classes, via Fisher §3, without
+          a finiteness hypothesis on Sha. On
+              E': y'^2=x'(x'^2+12320x'-4400),
+          P'=(1,89), T'=(0,0) generate odd index. The reduction of P'
+          at 47 has order 10, and the full group has order 40. The odd
+          index cannot add a disk in their quotient of order four.
+          Nine certified disks have a nonsquare unit value of g.
+          The tenth disk has a nonsquare order-four leading unit.
+          Its center (m,w)=(-1,-1) fails the original positive, nonzero
+          test. At O the inverse quartic chart tends to (1,1). Indeed
+          t=m-1 has leading term 2y'/x'^2, so x't^2 tends to 4, and
+          w=((x'+88)t^2+176t-2)/2 tends to 1.
+          The local split-5 classification #3326 at
+          a989a31c0d83c74176eb3c14975e476901fae758 is complementary.
+          It is unnecessary for this 47-adic exclusion. The reported
+          original 138P local comparison is optional, not a theorem
+          premise, and was not independently rerun here.
+
+Independent exceptional-disk check
+
+Use the genuine rational E' point 15P', computed by binary group
+arithmetic. It reduces to T' at 47 and has positive rational m on the
+quartic, with m+1=235 mod 47^2 and (m,w)=(-1,-1) mod 47. Reconstruct
+Q=(3036m^2,-3036mw)-U, U=(3036,-3036), and compute the original
+R,S,c and signed theta=(alpha-2c+2(R+Ss))/(alpha+2) directly on E,
+where s^2=-11, alpha=-178+40s. This route derives X,Y from the
+original elliptic point. It checks that the original x is square and
+that theta=X+Ys satisfies the norm line and ellipse of #3330. The
+opposite original ordinate, followed by the same translation, gives
+g=46 mod 47 in place of g=0 mod 47.
+
+The order-four argument applies on the whole exceptional disk. With
+a=10(m^2+1), b=45-44m^2, C_0=20m^2 and D=11a^2+b^2,
+the quartic gives w^2=D-4400m^2. Consequently
+  b^2 C_0^2-a^2m^2w^2 = D m^2 (400m^2-a^2).
+Using D Y=bC_0-a m w, this yields
+  Y(bC_0+a m w)=-100m^2(m-1)^2(m+1)^2.
+The norm ellipse yields g=-Y^2/[2(X-m)]. At the disk center
+bC_0+a m w=40 and X-m=2 mod 47, both units. Thus
+Y/(m+1)^2=-10 mod 47 and g/(m+1)^4=-25=22 mod 47.
+Since 47=3 mod 4, the latter is a nonsquare unit. This proves the
+noncentral exclusion regardless of how deep m+1 is divisible by 47.
+The rational 15P' test has v_47(m+1)=1 and v_47(g)=4. It would
+survive a test that accepted zero mod 47 or tested valuation parity
+alone. It is a rational arithmetic control, not a B square witness.
+The full rank and saturation proofs are the pinned #3333 arguments.
+
+Reproducible evidence
+
+The eight original files from #3330 and #3333 were refetched by exact
+commit, checked by Git blob ID and SHA-256 and matched to their
+published manifests. Both producer verifiers reproduced their published
+output byte for byte. The #3330 receipt covers the dyadic middle classes,
+unit tests and quartic identity. The #3333 receipt covers the local
+descent arithmetic, symbol vector (+,+,+,-,+) at (2,3,5,11,23), and all
+ten disk residues. These receipts do not replace the analytic pairing,
+rank and saturation arguments. The old Wave 471 portable checker also
+reproduced its original receipt byte for byte.
+
+#3333 proof pin
+  analysis/h91-close-original-reciprocal-B-square-pullback/PROOF.md
+  Git blob dbc615fd0134f3a83398f3e34ed54f62a44a779e
+  SHA-256 c8c9add433535b5eb215559c951c32edba26db41ce9146d27dbbab15c1ca74e7
+All other immutable paths and pin types are in the reviewed graph.
+
+  sha256sum -c A303656_Wave471_reviewed_SHA256SUMS.txt
+  python3 -I -B A303656_Wave471_reviewed_verify.py --anchor-root . |
+      cmp A303656_Wave471_reviewed_receipt.txt -
+
+The standard-library checker runs without the anchor flag when copied
+with just the reviewed graph. Add --source-root PATH to replay the two
+producer receipts from PATH/<commit>/<path>. This option validates
+the exact fetched bytes before executing either pinned verifier.

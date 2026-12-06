@@ -1,0 +1,21 @@
+'OrientedGaussian5.exact_division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientedGaussian5.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientedGaussian5.oriented_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientedGaussian5.residual_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientedGaussian5.signed_division_controls' does not depend on any axioms
+'GaussianUnit5.gamma_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianUnit5.shape_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianUnit5.shape_pow_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianUnit5.no_even_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianUnit5.full_mod13_period' does not depend on any axioms
+'GaussianUnit5.minus_never' depends on axioms: [propext, Quot.sound]
+'GaussianUnit5.unit_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianUnit5.residual_odd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianUnit5.false_scalar_return' does not depend on any axioms
+'A3Closure3560.a3_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3Closure3560.a3_after_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3Closure3560.slice_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitLabels3563.exponent_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitLabels3563.value_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitLabels3563.signed_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitLabels3563.boundary_control' does not depend on any axioms

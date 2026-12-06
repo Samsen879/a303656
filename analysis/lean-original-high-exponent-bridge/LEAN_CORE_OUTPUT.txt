@@ -1,0 +1,18 @@
+'PellReduction3558.square_iff_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellReduction3558.square_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellReduction3558.no_middle_square' depends on axioms: [propext, Quot.sound]
+'PellReduction3558.zero_root_iff' depends on axioms: [propext, Quot.sound]
+'PellReduction3558.back_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellReduction3558.terminal_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellReduction3558.pell_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellReduction3558.orbit_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellReduction3558.square_iff_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellPhases3558.exact_phase' depends on axioms: [propext, Quot.sound]
+'PellPhases3558.square_to_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellPhases3558.period_walk' depends on axioms: [propext]
+'PellPhases3558.power_tail_period' depends on axioms: [propext]
+'PellPhases3558.periods360' does not depend on any axioms
+'PellPhases3558.coarse_gate' depends on axioms: [propext, Quot.sound]
+'PellPhases3558.original_high_to_coarse_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellPhases3558.phase74_rejected' depends on axioms: [propext, Quot.sound]
+'PellPhases3558.boundary_and_signed_controls' does not depend on any axioms

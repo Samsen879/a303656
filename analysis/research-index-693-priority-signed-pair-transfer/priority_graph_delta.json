@@ -1,0 +1,398 @@
+{
+  "format": "a303656.priority-graph-delta.v1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "arrow_direction": "dependent -> source",
+  "base_graph": 3328,
+  "retain_from_base_without_new_audit": [
+    769,
+    771,
+    772,
+    773
+  ],
+  "pr_heads": {
+    "208": "44bbb5b97bad5ff75649cb48895be9ed92d0f390",
+    "212": "6a01fb2ce2c46d39b12b2eb279e257fb0a5cea60",
+    "217": "8efc05583b5128af699a9a5e2e4b63e417edf0ac",
+    "238": "2fb236f820e5e9cea70e4fa71f9f661f1abf6f4a",
+    "322": "e63e042a7e1fc721ea8660c9e0d3a5daeedd48b4",
+    "334": "0501271ca7850cfe242b17009257970d3ff1ec0e",
+    "340": "c4a05897e65ca419d8560a741aecc8001ee9c2b9",
+    "345": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+    "354": "519b3caee89cce43eab4feebffeccdcc75f5bcd3",
+    "356": "20b4b6ceca75cec0750a76140e3c2dfe3e7bf745",
+    "357": "7614d43e483b732b31262726feb8f69b39131615",
+    "360": "d7a1466210eaf43da33272d3789c25fe0c2e765d",
+    "367": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+    "693": "f563e903d1c083157a5ff3f94d906ce220a12cdf",
+    "764": "a0c63d024ca5f313fc2083fb0fe23157650f097f",
+    "765": "969d79bab53340ed6aaf46f2904207ccda1ddc07",
+    "766": "f7270c4fe73f4cde7fa0902069ec9ec3fd63cdfb",
+    "767": "923b5cc1d36d13f455233e2f0bdcf7439ab864d6",
+    "768": "6ba2498138db49cef716b33bf6accd800d060edc",
+    "770": "bb5e809b506b05692852c142f88338d964804f4b",
+    "774": "cc422d7177ff28206aba16b8946c4e8ad3fbbfa3",
+    "3313": "77b31c6bce8470f3fcb2de06a8ac9baa4c12bca9",
+    "3317": "6185e7ef5c3a01b4015bafb1236f6358918530d0",
+    "3322": "d2ba113de94a93e47612f6c76a67b1ae489bb4d2",
+    "3328": "8665f226d01d26ab98e57d6265552c8081f9e70c",
+    "3331": "0277a767175d64f580d264c9d89fb90c4bd3d74d",
+    "3349": "2ea8b6f6370f1224b2da615f95d1d681de214437",
+    "3376": "f71dff972c1b56ce036f7768059b276661f5e695",
+    "3379": "3ca5e186c41cc228bf6de14981dabd127e1b43b7",
+    "3382": "ac345a08895c9f014b8970fa04e647c4c2e58ec9",
+    "3387": "96aaa3e2ba65d655c6ebd947ebb00b1ffc65eb39",
+    "3391": "b0af631abf2a2fd721cc4976e84af0b6e4b1b432"
+  },
+  "audit_source_pins": [
+    {
+      "pr": 3313,
+      "path": "analysis/wave466-historical-367-native-audit/A303656_Wave466.txt",
+      "blob": "358e2de905e11a89cf4409d6ad7d934685ba8efe"
+    },
+    {
+      "pr": 3317,
+      "path": "analysis/wave467-historical-693-native-gate-audit/A303656_Wave467.txt",
+      "blob": "f90736152ba8f9c1ff13d36dbfbd2222fa0cc384"
+    },
+    {
+      "pr": 3322,
+      "path": "analysis/wave468-historical-774-marked-factor-audit/A303656_Wave468.txt",
+      "blob": "4734eb92bafecc2110109bd73ea635b8e27a61a0"
+    },
+    {
+      "pr": 3328,
+      "path": "analysis/wave469-priority-765-774-dependency-graph/A303656_Wave469_graph.json",
+      "blob": "354a51769980b72acbc16884e442a893636cb416"
+    },
+    {
+      "pr": 3331,
+      "path": "analysis/wave470-historical-765-height-and-crt/A303656_Wave470.txt",
+      "blob": "ddd8928d11162b334f563881a50b5a27e3e1f48e"
+    },
+    {
+      "pr": 3349,
+      "path": "analysis/a303656-wave472-audit-356-corner130/A303656_Wave472.txt",
+      "blob": "8aabd5e25808a95768785a421acdcfab914b4333"
+    },
+    {
+      "pr": 3376,
+      "path": "analysis/a303656-audit-367-dyadic-selector-handoff/PROOF.md",
+      "blob": "2fc08ad1a3783c58ccc20ef103486e2cf8f133ce"
+    },
+    {
+      "pr": 3379,
+      "path": "analysis/a303656-audit-693-last-eleven-native-cubic-carry/PROOF.md",
+      "blob": "a6e20c49f1286c553c87bc737fbaafceed9e8139"
+    },
+    {
+      "pr": 3382,
+      "path": "analysis/a303656-audit-767-764-deletion-closure/PROOF.md",
+      "blob": "783aa6b7a0c9f110bbb0efc947eb733da7ae9b33"
+    },
+    {
+      "pr": 3387,
+      "path": "analysis/index-pell29-matched-all-depth-787/PROOF.md",
+      "blob": "6a20936b462638114c567253af6ca2bf48b0698b"
+    },
+    {
+      "pr": 3391,
+      "path": "analysis/research-index-693-last-parent-mixed-digit/A303656_Wave484_status.json",
+      "blob": "7eb08046a510ca3e0543b4ece656d3958ec5ae02"
+    },
+    {
+      "pr": 693,
+      "path": "analysis/r12-index76-complete-19487171-parent-audit/proof.md",
+      "blob": "c865953ab2eb1c2b4d9f98cc16647fd79c722145"
+    },
+    {
+      "pr": 334,
+      "path": "analysis/r12_native_q4_eleventh/README.md",
+      "blob": "989f9da72f16d4ccc156646e8e423086fc36dc6a"
+    }
+  ],
+  "context": [
+    {
+      "pr": 356,
+      "claim": "Common finite CRT parent with the joint 5/29 and qualified wings in 4,788 native cases; 348499/348511 literal physical rows. The full cover uses #354 and the three repaired cases.",
+      "review": "Inherited full cover; #3349 independently audited the six mixed-pair states of corner 130.",
+      "false_extension": "A prescribed-n exponent-height bound or a new edge to #367/#693."
+    },
+    {
+      "pr": 367,
+      "claim": "Inherited upper limsup numerators 224885250841757 globally and 227577731963248 in each fixed mod-216 slice, each over 10^18.",
+      "review": "Read back #3313's bounded native weighted Gram controls and #3376's dyadic selector handoff. The complete 216-slice census and #208/#212 actual-integer limiting transfer keep their prior status.",
+      "false_extension": "A dyadic mean forces positivity at an individual lift; a limsup cap gives a certified finite onset."
+    },
+    {
+      "pr": 693,
+      "claim": "Native index 76, labels (1740,1722,1688,1362), twist 1 and x0=1; inherited complete 19487171-parent merge and extinction at 11^11.",
+      "review": "Prior exact controls #3317, #3379, #3391. This delta joins the 11 fixed q=4 parent receipts and validates the reduced root/carry transport.",
+      "false_extension": "The 121 table identities prove an original polynomial identity on all charts, or extinction for other seeds."
+    }
+  ],
+  "edge_additions": [
+    {
+      "from": 356,
+      "to": 354,
+      "type": "frozen_input",
+      "scope": "Original all-corner coverage uses the 4785 predecessor cases."
+    },
+    {
+      "from": 3349,
+      "to": 356,
+      "type": "bounded_audit",
+      "scope": "Native (1,0), corner 130. Actual disjoint 31/271 positive marginal reads invalidate an independence discount."
+    },
+    {
+      "from": 367,
+      "to": 357,
+      "type": "algebraic_premise",
+      "scope": "Actual five-row weighted separator Gram."
+    },
+    {
+      "from": 367,
+      "to": 360,
+      "type": "frozen_input",
+      "scope": "Lossless selector grouping and orbit compression."
+    },
+    {
+      "from": 367,
+      "to": 340,
+      "type": "method",
+      "scope": "Actual weighted five-row selector; the full limiting transfer remains inherited."
+    },
+    {
+      "from": 3313,
+      "to": 367,
+      "type": "bounded_audit",
+      "scope": "True joint collision energy on seed controls. Equal phase and survivor count (1341) can give different exact energies."
+    },
+    {
+      "from": 3376,
+      "to": 367,
+      "type": "bounded_audit",
+      "scope": "The #238 odd-clock argument preserves the mod-8 mean after actual first-max and common selector. 3463/9226 native dyadic lifts vanish despite unit means."
+    },
+    {
+      "from": 3317,
+      "to": 693,
+      "type": "bounded_audit",
+      "scope": "Signed third-layer gate, ten #686 terminal parents and one ninth-to-tenth 11^14-root fibre."
+    },
+    {
+      "from": 3379,
+      "to": 693,
+      "type": "bounded_audit",
+      "scope": "Original branch (4,0,4) carries cubic p^10; original row 28 alone has 4*p^10 at final control, with zero gradient mod 11."
+    },
+    {
+      "from": 3391,
+      "to": 693,
+      "type": "bounded_audit",
+      "scope": "Distinct q=4 alpha=10 chart=10 branch (10,10,0,0); 10 original-coordinate nodes, only row 28 at 11^11, coefficient constant 1. Mixed node defeats axis-only test."
+    },
+    {
+      "from": "fresh:693-signed-packet-transport",
+      "to": 3391,
+      "type": "scope_refinement",
+      "scope": "Proves translation of paired reduced root/carry tables for the finite receipts; preserves the open original coefficient transfer."
+    },
+    {
+      "from": "fresh:693-signed-packet-transport",
+      "to": 693,
+      "type": "receipt_join",
+      "scope": "Full 32-coordinate key equality between 11 signed receipts and #345 depth-11 q=4 parent rows."
+    },
+    {
+      "from": 3387,
+      "to": 770,
+      "type": "frozen_input",
+      "scope": "Both native protected Pell-29 exponent progressions. The p=787 all-depth matching preserves local T valuation; the odd-depth fraction of indices is 787/51614 in each."
+    },
+    {
+      "from": 3387,
+      "to": 766,
+      "type": "frozen_input",
+      "scope": "Identifies the first protected progression as the literal #766 source. Incorrect precision maps the native depth-three case to depth two."
+    },
+    {
+      "from": 3331,
+      "to": 765,
+      "type": "bounded_audit",
+      "scope": "Ordinary-height obstruction in the literal signed diagonal shift family, including q=1591 and both endpoint inequalities."
+    },
+    {
+      "from": 3322,
+      "to": 774,
+      "type": "bounded_audit",
+      "scope": "The factor 45086 cannot complete either of the two #768 near-height directions with T/2 <= s^2 <= 2T; other factors remain in scope."
+    },
+    {
+      "from": 3382,
+      "to": 767,
+      "type": "bounded_audit",
+      "scope": "The #764 centered Gram denominator transfers along deletion-closed support. Omitting the singleton lowers the false minimum into the wrong span, 60144394352 vs 60197000313."
+    },
+    {
+      "from": 3376,
+      "to": 238,
+      "type": "algebraic_premise",
+      "scope": "Mod-8 Gaussian mean over all higher dyadic lifts of the same phase."
+    },
+    {
+      "from": 693,
+      "to": 345,
+      "type": "frozen_input",
+      "scope": "Original full 32-coordinate parent ledger; eleven entries at depth 11 on q=4."
+    },
+    {
+      "from": 345,
+      "to": 334,
+      "type": "frozen_input",
+      "scope": "Signed terminal coverage in the q=4 portion, keeping the prior depth-10 original root count from #322."
+    },
+    {
+      "from": 3382,
+      "to": 764,
+      "type": "algebraic_premise",
+      "scope": "Exact-valuation-one centered Gram pivot and a finite missing-deletion adverse."
+    }
+  ],
+  "fresh_check": {
+    "id": "fresh:693-signed-packet-transport",
+    "scope": {
+      "original_rows": 33,
+      "original_coordinates": 32,
+      "prime": 11,
+      "q": 4,
+      "parent_alpha": [
+        0,
+        10
+      ],
+      "chart_j": [
+        0,
+        10
+      ],
+      "source_depth": 10,
+      "target_depth": 11,
+      "terminal_row_zero_based": 28
+    },
+    "premises": [
+      "Signed q4 receipt contents and their original-coordinate interpretation from #334/Wave 25",
+      "Frozen original #345 parent ledger"
+    ],
+    "result": {
+      "signed_packets": 121,
+      "paired_entries": 1452,
+      "adjacent_chart_links": 110,
+      "adjacent_parent_links": 110,
+      "coordinate_parent_keys": 11,
+      "formula": "S_(alpha,j) = S_(0,0) + u_alpha + j*(alpha+1,8-2*alpha) mod 11; translate first two coordinates, retain carry on each root.",
+      "u_alpha": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          5,
+          8
+        ]
+      ]
+    },
+    "negative_controls": [
+      "At alpha=10 and chart 9->10, unchanged (10,1,0,0) has no target root; translate by (0,-1,0,0) to (10,0,0,0) with identical carry 7.",
+      "Swap target carries 7 and 1 at (10,0) and (10,10) on chart 10. Root set and carry multiset stay fixed but the signed transport fails.",
+      "Duplicate alpha 9 instead of alpha 10: parent count remains 11 while the exact original-coordinate join loses one parent."
+    ],
+    "open": "An intertwining identity for the original equations and normal/tangent restoration, or independent coefficient certificates outside #3379/#3391 controls. Receipt-level transport does not rederive the carries or replace the inherited 19487171-parent census."
+  },
+  "open_obligations": [
+    {
+      "targets": [
+        765,
+        768,
+        774
+      ],
+      "next": "Find a balanced signed q and T/q satisfying all six mark congruences and an actual height-fitting CRT representative; alternative factorizations remain eligible.",
+      "adverse": "Literal q=1591 and the #774 fixed-factor transfer to the two #768 directions fail at ordinary height."
+    },
+    {
+      "targets": [
+        766,
+        770
+      ],
+      "next": "For the second protected progression decide +13 norm status or give a literal witness with all protections; keep uniform direct auxiliary-curve claims in #772 separate.",
+      "adverse": "The p=787 odd valuation obstruction in #3387 applies to the marked progression indices only."
+    }
+  ],
+  "replay_input_manifest": {
+    "snapshot": {
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "directory": "analysis/research-index/wave-25/q4-inputs"
+    },
+    "ledger": {
+      "name": "parent_ledger.txt",
+      "commit": "ec9f9f22838c46022cca6ce7fab209d5952a445a",
+      "path": "analysis/r12_index76_literal_first_failure/parent_ledger.txt",
+      "blob": "52fcfbed273e6c644e9a56e38ca04c03d4725c99"
+    },
+    "files": {
+      "alpha-00.json": "714af50f4cddb95940fb095a4b377c4eb36fcd65",
+      "alpha-01.json": "07a7971bd1ee70d535d38d33528cdbb13eafda26",
+      "alpha-02.json": "0a27398c11c393ec1afa9def836ffa6c9bd94216",
+      "alpha-03.json": "826b342415a3a4f1d2b09a05d731825005d4f2a9",
+      "alpha-04.json": "4bf9a42032a30805f87def3982e5785b4b5c4aad",
+      "alpha-05.json": "39c813325730b0b3ca119bc7df3242a82ce58646",
+      "alpha-06.json": "80212a1f7df103b3d2fc4cea944649ef2658a3b0",
+      "alpha-07.json": "25157ec859de4bb2fe75f489d1e0e52b4a03a6c3",
+      "alpha-08.json": "70678771cad6b237a43ee6ee24250e6398b357bf",
+      "alpha-09.json": "53833946cb7012f92b4c72f72e833067a1ce6424",
+      "alpha-10.json": "11cc473e5afc8623f9fe50263f0cd787b34f72b7",
+      "coverage.json": "25d307f1112b7495e1d0037c5d6cbc270ef48812"
+    },
+    "command": "python3 -I -B replay.py INPUT_DIR"
+  },
+  "unchanged_external_scopes": [
+    "finite-onset frontier",
+    "class-8 support",
+    "other native seeds",
+    "uniform H91 norm and integer representation"
+  ]
+}

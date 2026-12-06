@@ -1,0 +1,114 @@
+A303656 Wave 472 — independent #356 mixed-row prerequisite
+
+Repository and existing audit
+
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+#787's current read-back head is 92cbc829fb5eb88adaf74e267c6c582bba410749.
+Its analysis/research-index/audit.json (blob
+8afdc91cc6e74a9c65171342aae58a3ddbd59642) already indexes #356 and marks
+replay coverage partial. Its public Wave 27 independently rebuilt the
+physical 348,499/348,511 coverage and several native controls. Its
+4,788 corner claim draws on the earlier 36-phase checks and frozen
+receipts. Wave 455 replayed that portable physical package. Wave 465
+independently checked the 313 anchor profiles, the 5/29 stripe and the
+ordinary readers 71,131,491. None of those replays was repeated here.
+The new calculation is the exact 31/271 mixed union on each of the
+six row-163 repair states of corner 130, at one literal 11/151 anchor.
+
+#356 remains an unmerged draft at
+20b4b6ceca75cec0750a76140e3c2dfe3e7bf745. The advertised test merge is
+c63b6c07d355dde29b9d79dcd8e4a964a1d00cbf. All evidence uses the draft.
+The correct #354 draft head is 519b3caee89cce43eab4feebffeccdcc75f5bcd3.
+The 37-character text 519b3caee89cce43eab4feebffecc75f5bcd3 printed in
+Wave 455/465 does not resolve. The original #354 README and replay log
+at the corrected head exactly match their frozen copies in Wave 27, so
+this is a pin correction, with no change to the underlying evidence.
+The actual executable chain is #356 lift75/verify75 to #354
+guarded74/residual74, #338 transport9, #331 guard67, and #323's native
+parameters and CRT gate. The original #354 cert74 supplies the 4,785
+predecessor corners. Wave 472 did not run that search or the full #356
+ledger. The historical #367 and #693 are separate priority entries
+and are not dependencies of this mixed-grid charge.
+
+Independent native replay
+
+Freeze phase (1,0), so L_p(x,y)=3^(1+2x)+5^(18y) mod p.
+For target n=130 mod 133, the literal 7 and 19 tests allow x residues
+(1,4,5,7,8) mod 9. #356 also bans 4 and uses the domain D=(5,7,8).
+The anchor targets are 10 at 11 and 0 at 151, and t is the row-163
+target. Repeated modular powering gives the respective axis periods
+
+  row      11       151       163      31      271
+  orders   (5,5)    (25,25)   (81,3)   (15,1)  (15,3).
+
+Including x mod 9 gives the literal common rectangle (2025,75).
+Its D-restricted size is 50,625, before the anchor and t deletions.
+For each t, collect all (L31,L271) cells on that rectangle after the
+deletions. For a target pair (u,v), marginal-left plus marginal-right
+minus the actual shared cell counts the joint union exactly. Maximize
+over all 31*271 target pairs. The t masks alone have maximum mass
+1,250 in the original D domain, attained at each of the six t.
+The recovery delta=(maximum minus actual t mass)/50,625 is zero for
+all six. After both anchors and each t deletion, 41,475 points remain.
+
+An independent compressed count uses the original mixed rectangle
+(405,3) and the old (125,125) anchor rectangle. Their shared coordinate
+is x mod 5, with no shared y coordinate. A mixed cell has 3,125
+compatible anchor cells, before the survival mask. Among those cells
+the exact live counts are (3000,2375,2375,2375,3000) by stripe.
+Each compatible pair has one CRT completion on the full lcm rectangle.
+The original 125-period anchor reads repeat every 25 on each axis.
+Thus each joint-cell numerator from those stripe weights equals
+25 times its count on (2025,75), and the original denominator is
+405*3125=25*50,625. The checker compares the entire table of valid
+(L163,L31,L271) counts between these realizations. No independent
+resampling of the 31 and 271 coordinates enters either count.
+
+  Row 163 t      Exact worst count    Cap            Maximizing pair
+  13,148,154     9,990                74/375         (22,185), unique
+  42,48,70      10,015                2003/10125     (22,185), unique
+
+The CRT representative for t=42 is the original
+23,045,409,012,775,412. The replay constructs one integer naming
+each of the six simultaneous target assignments, including the
+literal 251 and 2251 targets 209 and 0. These are target names, not
+integer representation witnesses.
+
+Adverse control
+
+On their actual shared (x mod 15,y mod 3) read, row 31 target 22
+requires x=14. Row 271 target 185 requires (5,0) or (11,1).
+Their intersection is empty before any deletions. In each repaired
+state both marginals remain positive. At t=42 the marginal counts
+are 6,240 and 3,775 out of 41,475 surviving points. Using their
+independent product would subtract a fictitious intersection of
+314080/553 points. Even the maximum over target pairs under that
+false substitution understates the true charge by 62816/5599125,
+using the original 50,625 denominator. This failure is on the shared
+31/271 gate and is distinct from the earlier 5/29 stripe adverse.
+
+Strict boundary
+
+The checked cap is the original mixed component after ignoring the
+additional 251/2251 deletions, as #331 prescribes for that upper charge.
+It is separate from the normalized 5/29 sign debit and the original
+reader-cap replacements for 131 and 491. The published final margins
+and 4,788-corner tally remain inherited. The strongest reusable result
+here is an exact shared-fibre union charge in the actual finite
+common-parent construction. The full #356 claim quantifies over
+literal target assignments and any requested qualified finite wing
+before choosing a common CRT parent. The 68 fixed core rows are
+different from the 348,499 covered physical rows. Infinite wings,
+the omitted physical rows, prescribed-n exponent height, exact
+two-square representation, and a pointwise result are out of scope.
+
+Portable evidence
+
+    sha256sum -c A303656_Wave472_SHA256SUMS.txt
+    python3 -I -B A303656_Wave472_replay.py | cmp A303656_Wave472_receipt.txt -
+
+The checker uses the Python standard library and no producer scripts.
+Optional --source-root PATH verifies the 16 exact source byte pins in
+PATH/<commit>/<path>. Git blob SHA-1 and byte SHA-256 were independently
+recomputed for the 16 readbacks. The pin list also records the
+byte-identical #354 copies and the prior local audit hashes.

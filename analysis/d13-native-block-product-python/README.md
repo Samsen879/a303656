@@ -1,0 +1,8 @@
+# Faithful block stock receipts on an original signed D13 tile
+
+A block inventory is accepted only when it partitions every original index exactly once. A residue attached to a block must equal the literal product of its retained terms modulo the original known stock. Only then does a unit gcd of the merged block fold exclude a stock divisor at every retained address. A compact summary with a freely supplied residue is not a proof: with modulus 15, reporting residue 1 for the one-term block [10] passes the summary but not faithful checking. The true gcd is 5.
+
+The authenticated j=1 signed (633313,17), state 1, owner-31 singleton tile uses the first eleven addresses. Its three blocks are [0,4), [4,8), [8,11). Signed condition passes indices 0,3,7,10 and keeps also 5,9 because their modular inverse cannot be recovered. Empty signed root lists remove five indices only under the literal quotient equation ek=N. Inclusive e cuts and quotient k cuts are kept, and the exact product has unit gcd with the 3635-bit original stock. An omitted or doubly counted endpoint is rejected even if the recomputed residue is a unit. This is a tile-only exclusion, not a whole arm, not a new original witness, and not a claim of a newly compiled Lean native proof.
+
+The plain Python replay uses the three immutable inputs in INPUTS.txt and validates the original archive hash, original numerator, stock, receiver, signs, and exact endpoints. Run `sha256sum -c SHA256SUMS` then `python3 -I -B block_stock.py pinned-parent.json receipt.json handoff.json`. This independently runnable reference complements, but does not replace, the Lean proof of the related finite-stock checker in #3440.
+

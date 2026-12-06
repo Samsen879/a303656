@@ -1,0 +1,18 @@
+'ProgressionRetile.index_lt_iff' depends on axioms: [propext, Quot.sound]
+'ProgressionRetile.first_excluded' depends on axioms: [propext, Quot.sound]
+'ProgressionRetile.coordinates_iff' depends on axioms: [propext, Quot.sound]
+'ProgressionRetile.mem_class_iff' depends on axioms: [propext, Quot.sound]
+'ProgressionRetile.mem_tiled_iff' depends on axioms: [propext, Quot.sound]
+'ProgressionRetile.tiled_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProgressionRetile.tiled_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProgressionRetile.integer_retile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProgressionRetile.modProduct_eq' depends on axioms: [propext]
+'ProgressionRetile.mod_retile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProgressionRetile.progression_mod_retile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProgressionRetile.class_term' depends on axioms: [propext]
+'ProgressionRetile.worked_example' does not depend on any axioms
+'ProgressionRetile.omitted_tail_control' does not depend on any axioms
+'ProgressionRetile.empty_or_wide_control' does not depend on any axioms
+'ProgressionRetile.supplied_length_iff' depends on axioms: [propext, Quot.sound]
+'ProgressionRetile.class_as_progression' depends on axioms: [propext, Quot.sound]
+'ProgressionRetile.progression_mod_split' depends on axioms: [propext, Classical.choice, Quot.sound]

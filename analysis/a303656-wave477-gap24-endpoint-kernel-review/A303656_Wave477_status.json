@@ -1,0 +1,136 @@
+{
+  "schema": "A303656 critical Gap-24 endpoint audit v1",
+  "wave": 477,
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "predecessor": {
+    "wave": 476,
+    "role": "theorem map stays separate; #3355 supplies the location-uniform gap only on its own longer intervals",
+    "manifest_sha256": "f26131c2d657340d6ec1754b7978bde203b6bf02f69a485436c22df90a81d067"
+  },
+  "claim": {
+    "pr": 3362,
+    "head": "0ae866f0997f7dea450bb8274197b85f9e1c30e1",
+    "scope": "original primitive (Q,u)=(659,656) mod1080, 0<u<Q, A in [X/10^6,X/1000], determinant Qw-uz=6; fixed true split anchors q in [X^b,2X^b), beta/2<b<beta<1/87",
+    "phase_mod216": [
+      73,
+      181
+    ],
+    "phase_quantifier": "separately",
+    "norm_residues_mod5": [
+      0,
+      1,
+      3
+    ],
+    "physical_time_atom": "Z<m<=Z+H, with a0+H<=Z; m-H included and m excluded as start atoms",
+    "averaging_interval": "real closed J=[Z,Z+H] contained in [X/3,X], with H=C X^(2/3) for fixed C>0",
+    "kernel": "normalized overlap T((m-Z-H)/H), periodized on the genuine branch z_E+E(nu+P n), E=1080 and P=qQ; continuous after averaging, with zero at both norm endpoints",
+    "tent_replacement": "two moving tents, one on each side of z_c; error O(H^2 W^k/(q X L^k)) per actual anchor for k=1,2 using inherited positive short count and weights",
+    "frequency_band": "c1/delta0 <= |h| <= c2/delta0, delta0=H/(qX), common fixed constants, eventually |h|<qQ; absolute combined coefficient mass bounded below, without a lower bound on each individual frequency",
+    "obstruction": "sum of absolute horizontal maxima over h and Q on one genuine nonshared root-branch subset; first-weight lower bound X^(3/4)/(L sqrt(W)), squared-weight analog with L^2",
+    "physical_horizontal_mode": 0,
+    "actual_signed_phase_estimate": "open",
+    "h_scale_favorable_gap": "open",
+    "full_quantitative_boolean_lower_bound": "open",
+    "literal_ray_hits": "separate elementary existence of one true anchored hit per allowed start and eligible ray prime, after excluding the fixed bad primes. It does not give the favorable middle-band comparison or its distinct-value scale."
+  },
+  "conditional_next_input": [
+    "On each real H-long J, sum over q R_{r,q}^{(1)}=o(H/L^2) and sum over q R_{r,q}^{(2)}=O(H/L^3), at the actual signed phase for every r=0,1,3.",
+    "The inherited positive pipeline would then give a favorable-start gap at scale H and the separate distinct projection on those good starts. It would still not give a quantitative every-start Boolean result."
+  ],
+  "audit": {
+    "producer_replay_matched": true,
+    "independent": "Exact overlap, quadratic remainder, physical CRT and both determinant branches at q=53 in both phases and every listed residue. Finite Parseval/cancellation control, and analytic reconstruction of the coefficient-band and horizontal-max lower bounds.",
+    "proof_gap": "No actionable gap found in the bounded endpoint/Parseval argument under its inherited short-count and Brun-weight hypotheses. The signed-phase input remains open.",
+    "fixture_boundary": "The pinned verifier uses a continuous reflected center for its other tent, not an independent integral negative-branch row. The new replay supplies actual rows on both signs of z-z_c. Its reused beta/b comment is stale for X=337^600: the checked dyad and v=337 use beta=1/600 and b=1/960.",
+    "ray_dependency_note": "The #3301 local hash 96741f85fe700a0f586405440f28cf4357d7c10358b73034d046175a3d454dea and the pinned public digest differ only by two relative-link replacements with public PR links. Both digests were checked.",
+    "negative_mutations": [
+      "equate horizontal maximum with the actual signed k=0 sample",
+      "deduce an H-long favorable-start gap from the budget bound",
+      "promote the result to a full quantitative Boolean lower bound"
+    ]
+  },
+  "dependencies": [
+    [
+      3355,
+      "earlier longer-gap completion and conditional good-start pipeline"
+    ],
+    [
+      3138,
+      "joint native anchor completion"
+    ],
+    [
+      3034,
+      "positive fixed-resultant single-anchor short count"
+    ],
+    [
+      3301,
+      "native determinant source ray and chart"
+    ]
+  ],
+  "source_ids": [
+    {
+      "pr": 3362,
+      "commit": "0ae866f0997f7dea450bb8274197b85f9e1c30e1",
+      "path": "analysis/a303656-gap24-critical-endpoint-kernel/PROOF.md",
+      "git_blob": "e2d3ce1dad96ea73ed62a6589c180b2960192134",
+      "sha256": "9265172161ae4bbe4184462aa83f657ae4f13ebb183708397794268385a03963",
+      "bytes": 13498
+    },
+    {
+      "pr": 3362,
+      "commit": "0ae866f0997f7dea450bb8274197b85f9e1c30e1",
+      "path": "analysis/a303656-gap24-critical-endpoint-kernel/verify.py",
+      "git_blob": "00ce3f95c4490d0db420c5415a85c436cdeaee70",
+      "sha256": "63b00816084d838c0f0c81ee142753a0b6e60598d92e3771d7efd3e31d174f12",
+      "bytes": 5514
+    },
+    {
+      "pr": 3362,
+      "commit": "0ae866f0997f7dea450bb8274197b85f9e1c30e1",
+      "path": "analysis/a303656-gap24-critical-endpoint-kernel/EXPECTED.txt",
+      "git_blob": "e61a2f53841512dc3df3fa334e5259c675ac7199",
+      "sha256": "fc72a22ed2836e905dd28600abd502e16c36b0991f4703f40e4359d41f31f8d6",
+      "bytes": 248
+    },
+    {
+      "pr": 3362,
+      "commit": "0ae866f0997f7dea450bb8274197b85f9e1c30e1",
+      "path": "analysis/a303656-gap24-critical-endpoint-kernel/SHA256SUMS.txt",
+      "git_blob": "5cfda83f81af206d4d19f966bb4b03c6b6125029",
+      "sha256": "9b639a347c923353391a225f659379dc280075adf615794c446d7189aadcfa2d",
+      "bytes": 230
+    },
+    {
+      "pr": 3355,
+      "commit": "b8267c91eb5973d27beb1aac70e60b908d6a74db",
+      "path": "analysis/a303656-gap24-shorter-good-start-gaps/PROOF.md",
+      "git_blob": "c26bba0fc36a3c81968890f82cb7608888b8a3f6",
+      "sha256": "c3850227bfdeea0b3c687f6eb173b91de9ae0035303b87cff719efa15e7db0bc",
+      "bytes": 13311
+    },
+    {
+      "pr": 3138,
+      "commit": "bce5f7c549e553c146767cf6ebda51559988a974",
+      "path": "analysis/gap24_native_f3_joint_anchor_variance/PROOF.md",
+      "git_blob": "339f524ecc2681ef053c7a2c1020df4583e14d52",
+      "sha256": "bd12853cbf2acac63fa43682afea123f5f4575c07c0fbb5f91a7dddd1c23d58a",
+      "bytes": 16966
+    },
+    {
+      "pr": 3301,
+      "commit": "f1e3579a124a26779c3c4494cae114c0dac79d2f",
+      "path": "analysis/a303656-gap24-legendre-ray-coupling/PROOF.md",
+      "git_blob": "82c9236c9221cd9da6b00739218ff8475f8ba363",
+      "sha256": "4891f10abafc7c7ff9c310656e82d1ec6d359ac43c2c9020d1ad41c35808cad3",
+      "bytes": 14936
+    },
+    {
+      "pr": 3034,
+      "commit": "c700edb53518c0878a865a13f8664a6e3f2a58a5",
+      "path": "analysis/gap24_log_smoothing_one_prime_survivor/PROOF.md",
+      "git_blob": "bb5c36a1ea7b04043ab166e7b98cf2682a538179",
+      "sha256": "093b7deca1f5aecf6cbcfa79f58f2fe5c07d54c4234c6dd3c29fc173d898d7c1",
+      "bytes": 9098
+    }
+  ]
+}
