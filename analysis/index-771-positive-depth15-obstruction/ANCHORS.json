@@ -1,0 +1,100 @@
+{
+  "schema": "a303656.native-lift-successor-audit.v1",
+  "repository": "Samsen879/a303656",
+  "frozen_main": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "base_graph": {
+    "pr": 3328,
+    "commit": "8665f226d01d26ab98e57d6265552c8081f9e70c",
+    "path": "analysis/wave469-priority-765-774-dependency-graph/A303656_Wave469_graph.json",
+    "blob": "354a51769980b72acbc16884e442a893636cb416"
+  },
+  "source_pins": [
+    {
+      "commit": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/README.md",
+      "blob": "3e0c85b858016909e2ecfdffd6c6367f78f725e5",
+      "role": "reference"
+    },
+    {
+      "commit": "b5297aa0d37c536c679196bbed794c2ffc8abc77",
+      "path": "analysis/r12-native-index12-thin-fourteenth-lifts/verify_raw.py",
+      "blob": "086c33d77cb6bc95e077998b03a58fc27d1d7076",
+      "role": "entry_point"
+    },
+    {
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "path": "analysis/research-index/wave-53/inputs/771/rankzero_sixth.py",
+      "blob": "657adb3ce7cd789a41e1f42b08ad89c96b9cb801",
+      "role": "runtime_input"
+    },
+    {
+      "commit": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/ramified.py",
+      "blob": "02c01b7acf71a29916fcf21407b3e48e46b1e25f",
+      "role": "runtime_input"
+    },
+    {
+      "commit": "532e78ebfe69eb8cc8380ba815dd1624a3e21106",
+      "path": "analysis/r10_three_native_fifth_lift_censuses/frozen/final_cpp_canonical.json",
+      "blob": "bdabf88c71afebf15d5d1afe687163e7bb321a13",
+      "role": "runtime_input"
+    },
+    {
+      "commit": "92cbc829fb5eb88adaf74e267c6c582bba410749",
+      "path": "analysis/research-index/wave-53/inputs/771/twelfth.py",
+      "blob": "7f8f5747cb270c6bcbd64f706010236744e6b2cb",
+      "role": "runtime_input"
+    },
+    {
+      "commit": "aca1af9dfa9ed6cf0d67c7cd0e3e21c5bafd5aea",
+      "path": "analysis/r12-native-index12-thirteenth-lifts/thirteenth.py",
+      "blob": "73f075b2d6a5a4140fd57f5d546f30cd480e8240",
+      "role": "runtime_input"
+    }
+  ],
+  "updated_edge": {
+    "from": "pr771-positive-raw-control",
+    "to": "same-original-coordinate-class-mod-11^15",
+    "proven": "The published j=0 positive v maps to a root in all 33 original rows mod 11^14 on x[1]=2. This exact root class is obstructed at mod 11^15 by zero-based row 14.",
+    "raw_digits": [
+      136154666670,
+      66889116676,
+      23808,
+      6893,
+      55917
+    ],
+    "representative_sha256": "4d9ca147c7f4307ab62e5ec190706824d06216db3a33ad761779793c4183eb16",
+    "exact_row14_integer": "27377327927197620476704807043430",
+    "nonzero_next_digit": 5,
+    "inherited": "#771's complete 3-parent depth-14 census, previous guard behavior at depth 13, and the other eleven parents' unresolved depth-14 scope",
+    "open": "Depth-15 counts for any parent, existence of other depth-15 roots or compatible p-adic lifts, and integer Gram solvability."
+  },
+  "carried_boundaries": [
+    {
+      "id": "#356 via #3431",
+      "commit": "5fd2c7b05522ab86e4afdfc5a9b9922fd124594b",
+      "scope": "Fixed-wing CRT release at actual depth two and finite eligible family. 4,788 corners inherited in this index."
+    },
+    {
+      "id": "#693 via #3426",
+      "commit": "ec98405e849928ed43a7550ae9ee4decf4b9f7d7",
+      "scope": "121 prescribed fixed q=4 chart transports; scope stays at the original finite chart ledger."
+    },
+    {
+      "id": "#367",
+      "commit": "71d8af2349acfc9cd77a1e15d98aafa6a711441b",
+      "scope": "Actual-integer limsup. Conditional finite transport and the native shared ternary correction supply no effective onset.",
+      "audit_archive_sha256": "935c829ffe731964d91d0c7cb2d4e6de325351eb796aea6e6e90065de9cf2cb6"
+    },
+    {
+      "id": "#766 to #770",
+      "scope": "Second protected phase retains the frozen panel and uniform power-cover norms. Isolated integer +13 in that phase remains open.",
+      "audit_manifest_sha256": "e222a371af8b66dcfeb3c64bbbae7f3ecdcf08cb8185115c995496c322b21c64"
+    },
+    {
+      "id": "#768 to #774",
+      "scope": "Even 47-depth and original fixed representatives still have unknown mod-103 floor digits and third norms. The odd-depth control is excluded only for its own target.",
+      "audit_manifest_sha256": "72b144fc24155b287b646c4f377c144b390ccab3052922504f38a59b81f35d6d"
+    }
+  ]
+}
