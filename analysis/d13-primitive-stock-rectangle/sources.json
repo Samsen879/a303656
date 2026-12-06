@@ -1,0 +1,40 @@
+{
+  "repository": "Samsen879/a303656",
+  "files": [
+    {
+      "name": "axes.json",
+      "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+      "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+      "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88"
+    },
+    {
+      "name": "bridge_case.json",
+      "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+      "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+      "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6"
+    },
+    {
+      "name": "r8_phase.json",
+      "commit": "c2e74fc4eb0f6ba6e942072e59566cc992cd0160",
+      "path": "analysis/r8-02-d13-exact-phase-restrictions/REPLAY_RECEIPT.json",
+      "sha256": "63638a6f1e4d8b40ddde3676a2f862b4fbadfc8fba492f13459413e094262974"
+    },
+    {
+      "name": "r7_phase.json",
+      "commit": "df1215b1c801ea99c90993869759e8dfc6e9c8c8",
+      "path": "analysis/d13-phase-11305-signed-loss/receipt.json",
+      "sha256": "20b46e493dbfb85378a879624939e0fdbf6e52b9ec53710f8454a5a5b74ce6be"
+    },
+    {
+      "name": "r7_retention.json",
+      "commit": "75576aba92b2df84aaddddbdee6887524b483d38",
+      "path": "analysis/d13-signed-retention-prime-cutoff/receipt.json",
+      "sha256": "357e17c80e1bdf5fa357a98e85e7d63b7f680457e67d794004c46d439e34c5d2"
+    }
+  ],
+  "phase": {
+    "commit": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+    "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+    "sha256": "302690798d831228200d1a7672c903e2408d1f0070d21098e53674de989ad285"
+  }
+}
