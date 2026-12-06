@@ -1,0 +1,145 @@
+A303656 independent theorem index, Wave 394
+Fixed base conductors in the original signed gap-24 packet
+
+Verified #3006 at 931c412fc923108e1ea9810c5c46a1b39ee40d56.
+For each of the twelve b|108, reduced k/(bD) with eligible squarefree
+split D, including D=1, has the two packet bounds of #3000. The
+constants are uniform in b, the sign, both phases, and every real
+X/3<=Z<=X. The sharp and original smoothed endpoint versions agree
+in scope. The two concrete schedules save X^(-1/120) before logs.
+The union of these twelve packets leaves frequencies outside its
+cutoffs and the critical every-start Boolean lower bound open.
+The historical priorities #367, #356, #693 and #765 through #774
+and the existing explicit-onset frontier carry forward.
+
+Immutable source map and SHA-256 fingerprints
+  #3006 931c412fc923108e1ea9810c5c46a1b39ee40d56
+    analysis/gap24_fixed_base_conductor_packets
+    PROOF.md 1a758f165e1f303b96a1fc613026b8a3480cfb136b2e85a2a891c8251b783bfa
+    ROOT_REPLAY.txt 832543a341fcc1b78c37bca4c596e80784cb96c22ac69acb70b3d6397f55d57e
+    SHA256SUMS.txt b6c6e9bd90d116aa14e5c6475cae0b2a6708954a85cad1fc1a208e0121db5c11
+    SOURCES.md b51665e4a8812eebc30c4194a1a4c434c01ee2e16d4d2fc00426624d6cbcf155
+    replay.py 77359a00e46a6f1e7c795a81c18446445ebe5302830a73ae42397dc5a4f6d46a
+  #3000 a3983935d4ea6410f339b8fdf30ee6ced1f5c912, varying numerator antecedent
+    PROOF.md 77264227c9329a4e74d894a15e4d10297cccd49471730bacaa29b321fa80d1ab
+    replay.py c81de464086c4bc2a43c9981d76abb1eff33e0760727482d765b45bcc1440dfc
+  #2276 e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb, actual signed weights
+    O4_round4_proof.md 826870b57d485686f15f59ce73e39c9add15a55005a757398e21a9fe44a26775
+  #2353 a1b996637cd56b0de19fe82d7cece9bebefa1d55, cutoff and literal endpoints
+    README.md d105349bff68e429921e9b80c168f30294d365436fcd8c2bd898b59c3f032c2a
+  Composite Weil--Estermann bound, equation (1.4), https://doi.org/10.1112/jlms.70291
+
+Marked base lift. In the determinant-six chart write s*bbottom-tc=n
+with n=6/g and bbottom the second bottom coordinate, and put
+A=s^2+t^2 and r=sc+t*bbottom. In the physical original progression
+the reduced harmonic at k/(bD) is h=(108/b)kf on precisely d=Df.
+The phase, split gate and character are 108d-periodic in the shift j.
+Progression length 216d repeats them exactly twice, and 1/(216d)
+therefore gives the same normalization. The base determinant line
+mod 216 is the translate of the full primitive shift line. The
+second bottom coordinate is always even and m=1 mod 4 forces the
+first even. The resulting native bottom mark is retained through
+CRT with the D marks. The active factor is 1/(216D) times the
+two marked sums. The optional f primes contribute their unchanged
+signed polynomial. This also works for D=1, with one trivial split
+mark and optional f=d.
+
+Shared conductor and Weil gcd. Write a=gcd(D,q) for the larger
+pivot magnitude q, m0=D/a, and let b_parallel contain the full
+2- or 3-primary factors of b whose primes divide q. Then
+Q=b_parallel*a*q and M=(b/b_parallel)*m0 are coprime. For a
+fixed companion bottom mark w mod b_parallel*a, the determinant
+gives z=J inv(u) mod Q, with J=s*w-n or n+t*w in the respective
+pivot charts. Multiplying an omitted digit by the signed pivot
+makes it a multiple of Q exactly. This keeps the lift through
+arbitrarily high pivot valuations. CRT at bDq gives the inverse
+coefficient N=k*sigma*inv(M)*J mod Q, the native M-character,
+and the physical smooth phase of frequency k/(bD).
+Every prime of a is prime to kJ, using reducedness and
+J=+/-n mod q. Consequently gcd(N,Q)=gcd(kJ,b_parallel*q)
+<=b_parallel*gcd(kn,q)<=108*n*gcd(k,q). The middle inequality
+follows prime by prime from gcd(x,uv)<=u*gcd(x,v).
+The mod-M character splits into a fixed base mark and the
+coprime split transform. The 216-period base mark can be branched
+with a constant total cost, and the a-branches cost 4^omega(a)
+after their normalization. The coprime split Fourier L1 norm
+costs 4^omega(m0)/sqrt(m0). Completion uses the actual Q with
+the bounded b_parallel factor in its size, gcd, divisor function
+and logarithm. Together with the optional polynomial norm L^12
+this gives the #3000 prefix cost with sqrt(gcd(k,q)) still present.
+All factors absorbed are bounded uniformly across the twelve b.
+
+Exact native phase. The two residues 73 and 181 are 1 and 5
+mod 8, respectively, while sharing the same target mod 27.
+Among even j, moving by two changes m by 4 mod 8, since A is odd
+and the bottom dot product is even. The two phases therefore
+select opposite even classes mod 4. The actual mod-4 phases
+cannot be recovered from unsigned gate sizes.
+
+For a primitive top, A is either 1 or 2 mod 3. The relation
+r^2=A(m+12-g^2*A)-n^2 gives r=0 mod 3 on a phase gate when A=1,
+and a unit square when A=2, in both g-strata. In the former case
+translation by 36d preserves the phase gate mod 27, the exact
+mod-8 class, and the d gate. At 27|b it multiplies the character
+by e(36 kf/b), a nontrivial cube root. Each such row coefficient
+is exactly zero separately at every original d. This includes
+all pivots divisible by 3. In the A=2 stratum the dot product
+equation has two simple roots mod 27, and r varies invertibly
+with the shift. Combining with the single mod-4 class gives
+two gates in the 108-period. The sum of the two odd-order
+character values cannot vanish, and any 2-primary part is
+constant on the phase. The full active factor is then nonzero
+as well before applying the optional signed polynomial, since
+each split-prime root set is nonempty and proper and the
+prime cyclotomic relation excludes a zero sum. No nonvanishing
+claim for the signed optional sum is needed.
+
+Endpoints and aggregation. Use lambda=|k|/(bD) in the inherited
+cutoff A_*=4(1+C)^2 max(1,lambda^2 X^(1/3)). Above it the original
+multiplier is one at both nonempty endpoint disks. Below it
+both disks are bulk and the Lipschitz multiplier varies by
+O(H/X). The sharp and smoothed differences each satisfy
+min(1/lambda,H/sqrt(AX)) up to constants. In the bounded-cutoff
+case the Wave 392 split at A=n/g supplies monotonic pieces
+for the row center. The positive-divisor expansion and tails
+averaging sqrt(gcd(k,q)) from #3000 carry over with q=at,
+since (k,a)=1. For the numerator cutoff use lambda<=|k|/D.
+For the frequency cutoff K_D<=b*Lambda*D gives K_D and its
+weighted term at cost O(b*Lambda*D*(1+Lambda)).
+The factor b<=108 is absolute. The denominator sums include
+D=1 and may stop at v^29. At K=floor(X^(1/30)) and
+Y=floor(X^(1/12)), the four powers are 79/120, 13/20, 1/5, 2/5.
+At Lambda=1 and Y=floor(X^(1/20)), the powers are 79/120,
+13/60, 23/60. The strict margin from X^(2/3) is 1/120 in both
+cases, so the finite union still costs o(H/log v).
+
+The physical interval is the upper closed disk minus the lower
+closed disk. This includes an exact upper equality and excludes
+an exact lower equality. A zero-radius singleton has zero
+Lebesgue transform. The whole signed integer endpoint atom is
+O_delta(X^delta) if the endpoint is integral and vanishes
+otherwise. It is charged once in the full expression. The
+inherited O(B/log v) smoothing replacement is also a full-sum
+statement, separate from the individual Fourier coefficients.
+
+Reproduction. The five Git blob IDs and SHA manifest match,
+and the public replay matched ROOT_REPLAY.txt byte for byte.
+Independent checks used the full primitive top table mod 27
+in both g-strata and seven new native rows. They checked both
+pivot charts, every b|108, both signs, D=1 and 65, and direct
+harmonic histograms with optional 17. The new t-pivots
+q=544320 have v2(q)=6 and v3(q)=5. They retain both shared base
+powers in the lift but give exact primitive-27 zeros. The new
+nonzero row (g,s,t,c,bbottom)=(1,1,-2240,0,6) has base shifts
+(68,88) and (14,34) in the two phases. For b=108,D=65,k=7
+the base exponents are (4,56) and (58,2), giving nonzero
+opposite amplitudes. Dropping the shared base digit collapses
+distinct lifts modulo a*q. An enlarged new native row met the
+actual beta=1/100 eligibility and both cutoff schedules, and verified
+both half-open endpoint directions and turning radii.
+
+Local pinned replay at wave394-input/replay.py.
+Independent standard-library replay at wave394-input/independent.py.
+  SHA-256 16994a1696d49e014eebf75ea5d7af066f0068a1fa494dacb7ec2ab94f1117a5
+Independent transcript at wave394-input/independent.log.
+  SHA-256 375c9af3aaceedc6fb6a530114348c77a18c0ecff4fdbbdf2b43d88323f4f955
