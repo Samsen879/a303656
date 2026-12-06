@@ -1,0 +1,35 @@
+import GapControls
+
+#print axioms TwoCell.square_gap_identity
+#print axioms TwoCell.ratio_eq_iff_cross
+#print axioms TwoCell.square_gap_strict_iff
+#print axioms TwoCell.square_gap_nonneg
+#print axioms TwoCell.Split.m_pos
+#print axioms TwoCell.Split.Z_pos
+#print axioms TwoCell.Split.rho_pos
+#print axioms TwoCell.Split.scaled_defect
+#print axioms TwoCell.Split.cauchy_gap_identity
+#print axioms TwoCell.Split.third_gap_identity
+#print axioms TwoCell.Split.cauchy_strict_iff
+#print axioms TwoCell.Split.third_strict_iff
+#print axioms TwoCell.square_mono_nonneg
+#print axioms TwoCell.div_le_div_of_nonneg
+#print axioms TwoCell.half_product_antitone
+#print axioms TwoCell.support_certificate_mono
+#print axioms TwoCell.third_certificate_antitone
+#print axioms TwoCell.Split.denominator_upper
+#print axioms TwoCell.Split.defect_lower
+#print axioms TwoCell.Split.directed_gains
+#print axioms TwoCell.Split.directed_gains_pos_part
+#print axioms TwoCell.Source2813.scale_endpoint_values
+#print axioms TwoCell.Source2813.profiles_exact
+#print axioms TwoCell.Source2813.prefix_brackets
+#print axioms TwoCell.Source2813.positive_inputs
+#print axioms TwoCell.Source2813.defect_bracket
+#print axioms TwoCell.Source2813.capacity_bracket
+#print axioms TwoCell.Source2813.endpoint_brackets
+#print axioms TwoCell.Source2813.certificate_brackets
+#print axioms TwoCell.Source2813.instance_gains
+#print axioms TwoCell.Controls.directed_sharp
+#print axioms TwoCell.Controls.negative_defect_countercontrol
+#print axioms TwoCell.Controls.half_interval_countercontrol
