@@ -1,0 +1,357 @@
+{
+  "repository": "Samsen879/a303656",
+  "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+  "range": [
+    3524,
+    3530
+  ],
+  "antecedent": {
+    "pr": 3527,
+    "head": "150a936800149b4ed5318db5631a9d048606ec9f",
+    "path": "analysis/index-delta-3517-3523/INDEX.md",
+    "manifest_git_blob": "8ec7b483974d869e5201dfada02e47c1cf2c5ceb",
+    "role": "Antecedent only; no internal theorem records repeated or reclassified."
+  },
+  "entries": [
+    {
+      "pr": 3524,
+      "title": "Exclude the targeted native f36 signed-gap family at tau 19486",
+      "head": "39521e5718e0f693b936ea2c49044df5ba14890b",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "root": "analysis/d13-f36-gap-target-stock",
+      "changed_files": 5,
+      "proof_source": {
+        "path": "analysis/d13-f36-gap-target-stock/README.md",
+        "git_blob": "f6c8087ba6a2dddc65c71e6b544d0e4d924700f2",
+        "sha256": "86180ec0750bd57c8fb94eaab9174728208458301837899505a33eb4027e19cc"
+      },
+      "scope": "Original D13 receiver 1694572635, f36 tau=19486, both directed cuts and original stock/squares. Same-point #3508 line divisions. v17(Delta)=4, v19(Delta)>=3, v3(Delta)>=7825, h=1366 mod 6137.",
+      "theorem": "No original e|N in the target family.",
+      "proof": "Exact inversion of the signed gap digits, both ternary branches and complete projected intervals; inherited signed-gap identities and physical geometry.",
+      "prior_replay": "320 CRT classes in ten sectors; 16,231 addresses checked by exact remainder and gcd, 278 with gcd(N,e)>17, zero divisors. Omitted-address control leaves 16,230.",
+      "fresh_replay": "Read back 5 package files, checked all 11 prerequisite SHA-256 pins, summed ten counts, matched omission and exact height cut v19<=17229. Did not rerun the terminal stock ledger.",
+      "replay": "python3 -I -B replay.py INPUTS PHASE.py RECTANGLE.py OUTSIDE17.py ODD_BOUND.json JOINT.py JOINT_RECEIPT.json | diff -u receipt.json -",
+      "edges": [
+        {
+          "pr": 3508,
+          "role": "signed common-point gap digits",
+          "commit": "30bf7a3cd538a7c8f7fff42df684fe56bba31155",
+          "path": "analysis/d13-joint-depth-three-exclusion/README.md",
+          "git_blob": "4b24c1d12f589a5116b85625044704c9a9ab5909"
+        },
+        {
+          "pr": 3472,
+          "role": "comparison only, different retained-prime cutoff",
+          "commit": "9435cf11759cafffca89b72baba425fdcb6823a1"
+        },
+        {
+          "pr": 3456,
+          "role": "pinned R8 original phase data used through source manifest",
+          "commit": "c2e74fc4eb0f6ba6e942072e59566cc992cd0160"
+        }
+      ],
+      "open": [
+        "other h classes, lower ternary depths or other phases outside this lemma",
+        "full fixed-U original bridge"
+      ],
+      "immutable_replay_inputs": {
+        "repository": "Samsen879/a303656",
+        "files": [
+          {
+            "name": "axes.json",
+            "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+            "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+            "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88"
+          },
+          {
+            "name": "bridge_case.json",
+            "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+            "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+            "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6"
+          },
+          {
+            "name": "r8_phase.json",
+            "commit": "c2e74fc4eb0f6ba6e942072e59566cc992cd0160",
+            "path": "analysis/r8-02-d13-exact-phase-restrictions/REPLAY_RECEIPT.json",
+            "sha256": "63638a6f1e4d8b40ddde3676a2f862b4fbadfc8fba492f13459413e094262974"
+          },
+          {
+            "name": "r7_phase.json",
+            "commit": "df1215b1c801ea99c90993869759e8dfc6e9c8c8",
+            "path": "analysis/d13-phase-11305-signed-loss/receipt.json",
+            "sha256": "20b46e493dbfb85378a879624939e0fdbf6e52b9ec53710f8454a5a5b74ce6be"
+          },
+          {
+            "name": "r7_retention.json",
+            "commit": "75576aba92b2df84aaddddbdee6887524b483d38",
+            "path": "analysis/d13-signed-retention-prime-cutoff/receipt.json",
+            "sha256": "357e17c80e1bdf5fa357a98e85e7d63b7f680457e67d794004c46d439e34c5d2"
+          }
+        ],
+        "phase": {
+          "commit": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "sha256": "302690798d831228200d1a7672c903e2408d1f0070d21098e53674de989ad285"
+        },
+        "rectangle": {
+          "commit": "bcf0cbdd24ab45f72c4804686ed63e0e85b7cffe",
+          "path": "analysis/d13-primitive-stock-rectangle/replay.py",
+          "sha256": "4dd990e6080b5956c81cb20e32674cbcef5341ca29629ad862d578aa1c539488"
+        },
+        "outside17": {
+          "commit": "ef22cd488388df743cd7d8018076599ba6a6565d",
+          "path": "analysis/d13-f36-outside-17/replay.py",
+          "sha256": "fd5a1fe0e7226552f2fb65221b0a61207de56835a2b8338ad6435ebe5a8f68ee"
+        },
+        "odd_bound": {
+          "commit": "086fe10c84594bcff53a1f1a035a562a93330561",
+          "path": "analysis/r7-02-synchronized-rational-span-odd-index/receipt.json",
+          "sha256": "7963c8beef278fb1f040aee28b3533063de1554bd54fbcbf92dcf2c2b7e1a220"
+        },
+        "joint": {
+          "commit": "30bf7a3cd538a7c8f7fff42df684fe56bba31155",
+          "path": "analysis/d13-joint-depth-three-exclusion/replay.py",
+          "sha256": "3f17b9e7b232571ffe6db72460cb1c090eb2f519b867532f9445033ad39d911a"
+        },
+        "joint_receipt": {
+          "commit": "30bf7a3cd538a7c8f7fff42df684fe56bba31155",
+          "path": "analysis/d13-joint-depth-three-exclusion/receipt.json",
+          "sha256": "993d641a002cc691caa6ab12a6c40da43bb59b3d275ad23f14b319ee9e4ffa8f"
+        }
+      }
+    },
+    {
+      "pr": 3525,
+      "title": "Exclude the H91 fixed c=85/86 cubic at one 23-adic place",
+      "head": "09410177ae7de6bc524651c915b43eff41d02e67",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "root": "analysis/r9-03-h91-fixed-c-local23-exclusion",
+      "changed_files": 6,
+      "proof_source": {
+        "path": "analysis/r9-03-h91-fixed-c-local23-exclusion/PROOF.md",
+        "git_blob": "46bd5b283f0e4ed14402c87032f3533d05a901c6",
+        "sha256": "4c5f612b5cf92030ad2eb042992b3837e1829a09a806c207b2459ec654483448"
+      },
+      "scope": "Fixed c=85/86 original chart, every positive n divisible by 24, including the whole original frozen clock.",
+      "theorem": "Original cubic irreducible over the specified quartic field. The extension of degree dividing four also has no root.",
+      "proof": "Simple local place xi=2 mod 23, Hensel embedding, monicity excludes roots of negative local valuation, and irreducible cubic reduction. These steps are mathematical proof, not Lean theorems in #3529.",
+      "fresh_replay": "Exact modulo-23 replay passed all nine positives, 47 negatives and e=73 from the original fixture, the Pell period, denominator units, simple place, Frobenius remainder and Bezout identity.",
+      "replay": "sha256sum -c SHA256SUMS && python3 -I -B replay_mod23.py",
+      "edges": [
+        {
+          "pr": 3208,
+          "role": "verbatim original frozen H91 fixture",
+          "commit": "4cc514239eb6b380e43dfa6002b7a944dd4e380d",
+          "path": "analysis/h91-even-rational-chart-obstruction/h91_first_joint_odd_veto.py",
+          "git_blob": "62db55876adee42d0aeea6c4d6c241c918a733d0"
+        }
+      ],
+      "open": [
+        "original integer N+25 as a norm",
+        "tenth original Gaussian norm witness"
+      ]
+    },
+    {
+      "pr": 3526,
+      "title": "Transport rational norm witnesses and clear Gaussian denominators",
+      "head": "dc790858ca85a51566576a73a9386c91d7c5e7ab",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "root": "analysis/r9-03-rational-gaussian-norm-bridge",
+      "changed_files": 3,
+      "proof_source": {
+        "path": "analysis/r9-03-rational-gaussian-norm-bridge/README.md",
+        "git_blob": "ca8ffb02c270abc54c06bf5d42afa50bbde42a4e",
+        "sha256": "8796ee1459bf7c1c628258d58531cf8328b39f047c5f808b46a2f6356c41d8a3"
+      },
+      "scope": "D>0 rational nonsquare, m nonzero, A^2+4D=m^2 W. Gaussian clearing for integer W>=0. H91 application uses the same original Z.",
+      "theorem": "Strictly inverse rational norm maps; an actual rational witness transports and Gaussian gcd clears its denominators. In the frozen model the resulting integer norm target is N+25=5W.",
+      "proof": "Algebraic identities, denominator impossibility, and Gaussian prime-exponent argument.",
+      "fresh_replay": "Passed exact inverse, Gaussian gcd, independent D=3 model, zero coordinates and false witness control.",
+      "replay": "python3 -I -B replay.py",
+      "edges": [
+        {
+          "pr": 3525,
+          "role": "comparison only; fixed cubic gate is not a premise of this construction",
+          "commit": "09410177ae7de6bc524651c915b43eff41d02e67"
+        }
+      ],
+      "open": [
+        "existence of an actual rational witness at any new native index",
+        "original integer N+25 norm"
+      ]
+    },
+    {
+      "pr": 3528,
+      "title": "Exclude original integer fibres of the D13 depth-3550 Jacobian coset",
+      "head": "984d276f1a7dd1fc35797d9f6297f2ff1dfae9db",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "root": "analysis/r9-02-d13-jacobian-coset-3550",
+      "changed_files": 6,
+      "proof_source": {
+        "path": "analysis/r9-02-d13-jacobian-coset-3550/PROOF.md",
+        "git_blob": "e50089878abe15d9f8ad60227fe92957cfe7465a",
+        "sha256": "3580fe121d6b4b1e3f747d74b9b35835e2795e02a873386998091558d38c1f7f"
+      },
+      "scope": "Full rational Jacobian coset for original fixed D13 receiver at depth 3550. Original integer fibres only are excluded.",
+      "theorem": "Nonempty rational Jacobian coset has oriented pair (38120,38120) mod 45220 and inequivalent sign orbit. Exactly two potential original integer labels, (f34,3550) and (f36,19060), both excluded by #3522.",
+      "proof": "Rational representative, oriented split-component maps, same-curve automorphism bound and transport to the exact phase theorem.",
+      "prior_replay": "Byte-identical complete coset replay including characteristic-59 branch permutations and local stock lifts. The representative itself cannot be an Abel image since its two finite quotient x-coordinates differ.",
+      "fresh_replay": "Matched #3522 manifest/receiver/cuts, rederived pair and candidate labels, checked both strict phase exclusions and the mod-11 non-square residues 2,7 of the two stock controls. Larger coefficient and geometric replays remain inherited.",
+      "replay": "With PHASE_DIR set to the pinned #3522 subtree, sha256sum -c SHA256SUMS && python3 -I -B replay.py --phase-dir \"$PHASE_DIR\" | diff -u RECEIPT.json -",
+      "edges": [
+        {
+          "pr": 3522,
+          "role": "original receiver, exact physical inputs, and both decisive phase bounds",
+          "sha256": "77528cf0a0e8e6baaa88d0ae93f6f993e7996b0bf86dcc23bffeadfb1f8f7bdd",
+          "commit": "afc435d09a8298159a741ddc5a7795967ec367af",
+          "path": "analysis/r9-02-d13-native-phase-bounds/SHA256SUMS",
+          "git_blob": "c88728d171fd829dddecef3d6f81656f0df356b1"
+        },
+        {
+          "pr": 3456,
+          "role": "earlier rational coset comparison",
+          "commit": "c2e74fc4eb0f6ba6e942072e59566cc992cd0160",
+          "path": "analysis/r8-02-d13-exact-phase-restrictions/GLOBAL_SYNCHRONOUS_COSET.md",
+          "git_blob": "e746f75422a706fed702b3e0ea7bce8e567231c1"
+        }
+      ],
+      "open": [
+        "intersection of full coset with Abel images of rational curve points",
+        "general original fixed-U SourceCoverage"
+      ]
+    },
+    {
+      "pr": 3529,
+      "title": "Formalize reusable H91 finite residue certificates in Lean",
+      "head": "abab9f9c8b33625cc456ed3b0dd66771a8933190",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "root": "analysis/lean-h91-finite-residue-3525-2605",
+      "changed_files": 12,
+      "proof_source": {
+        "path": "analysis/lean-h91-finite-residue-3525-2605/README.md",
+        "git_blob": "3bc6f4285c936d6abae0a345027fc59e58cd6ced",
+        "sha256": "f26bf8a7c355978da91db44e631db51a2e98e92cbd719687b3fba70d2e7b8fce"
+      },
+      "scope": "Finite arithmetic formalization in Lean 4.28.0 Std-only. No Lean claim about local-field embedding or the global irreducibility proof.",
+      "theorem": "Reusable modular Pell period and polynomial veto/witness checker; native finite mod-23 #3525 and marked mod-11 #2605 applications.",
+      "proof": "Kernel checks finite statements with decide; transcript reports up to propext and Quot.sound. Both rejected mutations and explicit roots are checked.",
+      "prior_replay": "Independent cold Lean build and byte transcript comparison, inherited at this head.",
+      "fresh_replay": "All source hashes and Python AST provenance check passed; checked 23 declaration reports and named negative and positive controls in the exact transcript. Did not rerun the Lean compiler.",
+      "replay": "bash replay.sh (installed Lean 4.28.0 / Elan; LEAN=/path/to/lean optionally)",
+      "edges": [
+        {
+          "pr": 3525,
+          "role": "finite Pell and residue cubic inputs",
+          "commit": "09410177ae7de6bc524651c915b43eff41d02e67",
+          "files": [
+            "frozen_specification.json",
+            "replay_mod23.py"
+          ]
+        },
+        {
+          "pr": 3208,
+          "role": "verbatim clock fixture",
+          "commit": "4cc514239eb6b380e43dfa6002b7a944dd4e380d",
+          "path": "analysis/h91-even-rational-chart-obstruction/h91_first_joint_odd_veto.py",
+          "git_blob": "62db55876adee42d0aeea6c4d6c241c918a733d0"
+        },
+        {
+          "pr": 2605,
+          "role": "genuine marked radicand source, progression correspondence external",
+          "commit": "9424aa427fd11efaf9a12e03e1082d667c40597c",
+          "path": "analysis/h91-complete-marked-progression-moving-offset/offset_check.py",
+          "git_blob": "63c76b562c71e7c47855a4c5adf3d6082a0d39ae"
+        }
+      ],
+      "open": [
+        "Hensel/field-embedding and number-field irreducibility outside the formalization",
+        "original marked progression correspondence outside Lean",
+        "original integer norm question"
+      ]
+    },
+    {
+      "pr": 3530,
+      "title": "Transfer the native f36 stock obstruction by exact signature symmetry",
+      "head": "87432cc46409c72f3806e471114cec1bed757f86",
+      "base": "21ca85cc4eb2058ea165ceedabeb60425532a54d",
+      "root": "analysis/d13-f36-gap-signature-transfer",
+      "changed_files": 5,
+      "proof_source": {
+        "path": "analysis/d13-f36-gap-signature-transfer/README.md",
+        "git_blob": "c290237eea9be0a35ae3578f0066dd6214451115",
+        "sha256": "de0178a15fc73bdf2e09533e69e6892d1266e79398ebabc8c170a5cb5e4bbf8d"
+      },
+      "scope": "Same receiver and f36 tau=19486, both directed cuts, the original squares and same-point #3508 divisions, v17=4 and v3>=7825.",
+      "theorem": "No new v19=3 class; 18 additional v19=4 and 2,735 additional unit-gap classes at each v19>=5 transfer to the certified old stock set.",
+      "proof": "Exact 17/19 signature equality preserves the actual stock variable x=e/17 and owner projection, not the literal v19 depth. At v19=4 h=74 mod 323, at v19>=5 h is nonsquare mod 17 and unit mod 19. The depth-three affine lift gives distinct projected addresses outside that transfer.",
+      "prior_replay": "New exact signature projections and inherited 16,231-address digest reproduced. The #3524 terminal divisibility checks were reused, not rerun.",
+      "fresh_replay": "Verified all six input hashes, matched the #3524 address digest, endpoint cuts and owner counts, and rederived class counts (1,19,2736) by exact residue enumeration. Native adverse values remain distinct, h=1689 at depth three and h=2449 in the tail square coset.",
+      "replay": "python3 -I -B replay.py INPUTS PHASE.py STOCK.py STOCK_RECEIPT.json | diff -u receipt.json -",
+      "edges": [
+        {
+          "pr": 3524,
+          "role": "reused exact empty stock terminal result and prior address digest",
+          "commit": "39521e5718e0f693b936ea2c49044df5ba14890b",
+          "files": [
+            "replay.py",
+            "receipt.json"
+          ]
+        },
+        {
+          "pr": 3508,
+          "role": "source signed projection/gap identities",
+          "commit": "30bf7a3cd538a7c8f7fff42df684fe56bba31155",
+          "path": "analysis/d13-joint-depth-three-exclusion/README.md",
+          "git_blob": "4b24c1d12f589a5116b85625044704c9a9ab5909"
+        }
+      ],
+      "open": [
+        "18 depth-three translated classes (29,225 new projected addresses)",
+        "complementary tail square coset (12,987 projected addresses)",
+        "other gap depths, phases and general fixed-U bridge"
+      ],
+      "immutable_replay_inputs": {
+        "repository": "Samsen879/a303656",
+        "files": [
+          {
+            "name": "axes.json",
+            "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+            "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/axes.json",
+            "sha256": "9fddd632cc9a9a1f14e8d1bbd89d6569faeaa058a88cbbd88dc23daa20733b88"
+          },
+          {
+            "name": "bridge_case.json",
+            "commit": "e8f36f9ef2ee2b217f0cf92c0d47e15aea6cd0e2",
+            "path": "analysis/r7-02-synchronized-integral-chamber/fixed_inputs/bridge_case.json",
+            "sha256": "a60a7ae7094cb9c1dad60493260b58ccf747b086c1ec0e853dc868e9268bd4f6"
+          }
+        ],
+        "phase": {
+          "commit": "1f0696d91805c3b055c7bebb9771e4c03886e723",
+          "path": "analysis/d13-r8-phase-stock-interface/replay.py",
+          "sha256": "302690798d831228200d1a7672c903e2408d1f0070d21098e53674de989ad285"
+        },
+        "stock": {
+          "commit": "39521e5718e0f693b936ea2c49044df5ba14890b",
+          "path": "analysis/d13-f36-gap-target-stock/replay.py",
+          "sha256": "3b3ee0a04e20c9890d499e1ea87b76f930cf784cc143816d17ee926e61c16207"
+        },
+        "stock_receipt": {
+          "commit": "39521e5718e0f693b936ea2c49044df5ba14890b",
+          "path": "analysis/d13-f36-gap-target-stock/receipt.json",
+          "sha256": "db2b749a3217bd87096fa1446b261bbf7fc9f3f50c9ac55ac0dce3eff647e448"
+        },
+        "theorem_3508": {
+          "commit": "30bf7a3cd538a7c8f7fff42df684fe56bba31155",
+          "path": "analysis/d13-joint-depth-three-exclusion/README.md",
+          "sha256": "10390cf47fd43e2977c4e2e4e796ab9fd1c67345df64f4722cde6bb032727e4e"
+        }
+      }
+    }
+  ],
+  "readback": {
+    "new_theorem_packages": 6,
+    "matched_changed_files": 37,
+    "mismatches": []
+  }
+}
