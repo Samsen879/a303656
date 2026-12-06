@@ -1,0 +1,12 @@
+PASS 727: order 728, A exponent 318, roots (31, 333, 395, 697)
+PASS common stride 550341792; unit slope residues at 727 [92, 635, 92, 635]
+PASS quotient orders (14, 83, 23, 91); the 223 and 727 components join
+PASS both exact rectangular counts; old exclusion 9867084317489899/26067872019087360
+PASS added exclusion 26099477320058448367/8634721927602497126400; new exclusion 3294472486645412593127/8634721927602497126400
+PASS native quotient block: 52/33124 joint root points
+PASS fixed rows: 2/182 versus 0/182 joint roots; product of marginals 1/637
+PASS fixed-row finite valuation-one count: 322344/29506022
+PASS native (j,n)=(11088,77647) has valuations (1,1) at (223,727), residues [42370, 291527]
+PASS 727 odd/even controls {'j': 99, 'odd_n': 581, 'even_n': 11557178213, 'odd_Q_mod_p2': 181023, 'even_Q_mod_p3': 235723934, 'first_lift_digit': 21, 'second_digit_chosen': 0, 'second_lift_digit': 169, 'earlier_Q_residues': [1, 3, 16, 166, 118, 86, 98]}
+PASS two-component bridge against a complete finite quotient rectangle
+PASS finite 727 lift refinement preserves the exact marginal
