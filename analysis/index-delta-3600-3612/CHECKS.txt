@@ -1,0 +1,186 @@
+A303656 #3600–#3612 fixed audit receipt
+
+Exact readback checked 65 research files, five baseline files and 18 additional pinned source paths. All twelve SHA256SUMS, three D13 input manifests and two Lean SOURCE_PINS agree. All three #3612 prior/*.lean files match their #3604 publication blobs and byte lengths. The archived source ZIP is provenance only; the public package vendors the exact dependencies.
+
+All ten staged Python commands exited 0 and matched the published stdout byte for byte. In a clone with the immutable commits, use git -C REPO cat-file blob "$commit:$path" to retrieve exact input bytes; check Git blob and SHA-256 from READBACK.tsv. Use set -o pipefail. The D13 commands use the original five input paths listed in sources.json.
+
+3600 byte match to REPLAY.txt; stdout SHA-256 4d7c9371950b0628e8025e46968bd291b77d7a8ddf27c3a53bf6d1ff9af99c6c; wall 0.04s
+python3 -I -B -O replay.py | cmp - REPLAY.txt
+M=647722139473 exact order=576381960; J=3770114400360, L=12891358917360
+shift 2: exact depth one at 211; shift 10: odd inert depth by parity
+shift 6: six actual seeds blocked
+shift-6 normalized residual agrees with 98453765199897^2+38863328368384^2 mod 165816867705088
+native norm check: at J=8, both fields mark exactly one ideal at each of 59 and 107
+PASS
+
+3601 byte match to receipt.json; stdout SHA-256 dedd3e30f50f85e3b0672f5107c1532d27692367529cace506abe9e232d7e896; wall 2.05s
+python3 -I -B replay.py AXES.json BRIDGE.json PHASE.py UPSTREAM.json STOCK.txt | cmp - receipt.json
+Exact JSON stdout matched; preserve bytes, including the original newline.
+
+3603 byte match to replay.out; stdout SHA-256 7788e56e0d29dd54abfc2a735cd344fc1deed43a638f1f06eb33991ba272aa81; wall 0.55s
+python3 -I -B replay.py | cmp - replay.out
+phase=73: native S2, exact two-tag projection, signed box remainder, endpoints verified
+phase=181: native S2, exact two-tag projection, signed box remainder, endpoints verified
+Log-free progression Euler factors verified after half-weight tilting.
+Literal omitted-prime polynomial checked on 268 box-0 choices.
+
+3605 byte match to REPLAY.txt; stdout SHA-256 cc467f517fe3e56695b242eb4b8b8ef3e99cadfb18d4702b2ea97f185ebe9992; wall 0.03s
+python3 -I -B -O replay.py | cmp - REPLAY.txt
+M=2 order=2 J=2 W=52937=64^2+221^2
+g=-99+1169i has the same norm 1376362 but fails at 7: 26+2 Re(g)=-172
+conjugating 64-221i restores a compatible Gaussian norm
+same-return control: M=647722139473, order=576381960, J=3770114400360
+PASS
+
+3606 byte match to receipt.json; stdout SHA-256 9f1198674fd0db62100888249218eff487036e2eeb6d5277e795b575fcfb846c; wall 1.94s
+python3 -I -B replay.py AXES.json BRIDGE.json PHASE.py UPSTREAM.json STOCK.txt | cmp - receipt.json
+Exact JSON stdout matched; preserve bytes, including the original newline.
+
+3607 byte match to replay.out; stdout SHA-256 b1f2ba5a70d8d5409437c0ad4bcc216b083216922ada723f8eb7dcd8f65ea9be; wall 0.16s
+python3 -I -B replay.py | cmp - replay.out
+phase=73: exact signed norm identity, both sides, valuations 0..3
+phase=181: exact signed norm identity, both sides, valuations 0..3
+r=13: exact local signed mass 0, absolute mass 308/12675
+phase=73: native r-unit/q-tag branch, fixed resultant 67392, endpoints exact
+phase=181: native r-unit/q-tag branch, fixed resultant 67392, endpoints exact
+
+3608 byte match to REPLAY.txt; stdout SHA-256 67cb38f5ff0a6b9260e8af7d82b7f80c8b5c77cb0092afe895c828564956d048; wall 0.08s
+python3 -I -B -O replay.py | cmp - REPLAY.txt
+narrow class relations and independent generators: C2 x C2
+J=2, p=2: fractional branch valuations (3, -2), repaired both norms
+J=2, p=11: fractional branch valuations (1, -1), repaired both norms
+J=2, p=17: fractional branch valuations (1, -1), repaired both norms
+six-seed-silent control: M=647722139473, order=576381960, J=3770114400360
+PASS
+
+3609 byte match to REPLAY.txt; stdout SHA-256 4100c0f45c07875d332027bb290ff4b280abb631567877a024885a55b1a33a62; wall 0.02s
+python3 -I -B -O replay.py | cmp - REPLAY.txt
+p=97843, full order=48921, roots 48645 and 275
+shared factor 69 | 48645; reflected root 275 already fails modulo 3
+depth-one unit 47538 at j=0 mod 97843 and j=48645 mod 48921
+exponents=(1, 1, 1, 1, 1, 1)
+M=647722139473
+k=576381960
+J=2328235269612160403880
+L=20568495762599306805360
+shift 2 depth one at 211; shift 6 depth one at 97843; shift 10 odd depth by parity
+exponents=(2, 3, 4, 2, 3, 2)
+M=15445212958442889273972778829681
+k=13744075700188106835123066120
+J=20135942446219990528269628231298565863400
+L=21324548983346962138541191292820579425040
+shift 2 depth one at 211; shift 6 depth one at 97843; shift 10 odd depth by parity
+PASS
+
+3610 byte match to replay.out; stdout SHA-256 959a55c43179e7d7d1c75f7b71101424d0843dcfa24090e0adda13c166e49354; wall 0.1s
+python3 -I -B replay.py | cmp - replay.out
+phase=73: one full block for a=85, both norm lifts, nonzero signed entries sum exactly to zero
+phase=181: one full block for a=85, both norm lifts, nonzero signed entries sum exactly to zero
+All 168 bottom residues, positive residue costs, and literal endpoint margins verified.
+
+3611 byte match to receipt.json; stdout SHA-256 514fdb218cc456d2e1f7a9479024db59de200cc57cde8017b955bbad50998776; wall 11.83s
+python3 -I -B replay.py AXES.json BRIDGE.json PHASE.py UPSTREAM.json STOCK.txt | cmp - receipt.json
+Exact JSON stdout matched; preserve bytes, including the original newline.
+
+Lean #3604 and #3612: bash replay.sh from the corresponding pinned package directory, official Lean 4.28.0 on PATH or as LEAN_BIN. The scripts compile fresh sources and compare LEAN_OUTPUT.txt. The root completed the #3612 cold compilation (delegation report), and this audit read its published 52-declaration axiom log. No local Lean executable was available and no local kernel run is claimed.
+
+Scope reconciliation: #3609's exact common-return theorem answers the same-family open sentences of #3600 and #3605. #3608 closes the integral-lift obligation from #3605 for the original valuations but remains an equivalence, so it does not alone answer that existence question. #3610 never separates a spectral projector by row length. #3612 supplies a full ordered state return, which is the return used in the Lean freshness theorem; it does not assert that the period is minimal.
+
+Separate integer controls below passed. For #3609 the tuple is distinct from both shipped tuples. For #3610 the local count uses the explicit Gaussian orientation indicators rather than the source's affine line-equation count. These finite checks are not the unbounded proofs.
+sed -n '/^BEGIN PYTHON$/,/^END PYTHON$/p' CHECKS.txt | sed '1d;$d' | python3 -I -B -
+
+#3609 new exponent tuple (3, 1, 2, 4, 2, 3) exact order 798138047721294773961735960 common index 1166950097753789311753549278025130458680 three gates passed
+#3608 class-relation norms, elementary obstructions and dyadic sum-one repair
+#3610 independent orientation counts: 24 isotropic zero; 120 and 24 nonisotropic opposite nonzero means
+#3612 protected reflection index 659, exact depth one at 227; scalar-period and missing-protection controls
+
+BEGIN PYTHON
+from collections import Counter
+from fractions import Fraction as F
+from math import gcd,lcm,prod
+
+def coeffs(j,m=None):
+    def mul(x,y):
+        a,b=x
+        c,d=y
+        z=a*c+15*b*d,a*d+b*c
+        return tuple(e%m for e in z) if m else z
+    v,g=(1,0),(4,1)
+    while j:
+        if j%2:v=mul(v,g)
+        g=mul(g,g)
+        j//=2
+    return v
+def pos(j,m=None):
+    x,y=coeffs(j,m)
+    v=(x+3*y,x+5*y)
+    return tuple(e%m for e in v) if m else v
+def R(j,s,m):
+    u,_=pos(j,m)
+    return (70*u*u+4-s)%m
+def crt(x,m,y,n):
+    g=gcd(m,n)
+    assert (x-y)%g==0
+    k=((y-x)//g)*pow(m//g,-1,n//g)%(n//g)
+    return (x+m*k)%lcm(m,n),lcm(m,n)
+ps=(23,59,67,107,139,479)
+base=(24,58,33,54,140,239)
+K=lcm(*base)
+assert K==576381960 and gcd(K,prod(ps))==1
+for p,k,d in zip(ps,base,(10,43,34,40,90,226)):
+    assert coeffs(k,p*p)==(1,d*p)
+    assert all(coeffs(k//q,p)!=(1,0) for q in (2,3,5,7,11,29,239) if k%q==0)
+u=v=1
+hit=[]
+for j in range(48921):
+    if (70*u*u-2)%97843==0:hit.append(j)
+    u,v=(4*u+3*v)%97843,(5*u+4*v)%97843
+assert (u,v)==(1,1) and hit==[275,48645]
+es=(3,1,2,4,2,3)
+M=prod(p**e for p,e in zip(ps,es))
+k=K*prod(p**(e-1) for p,e in zip(ps,es))
+assert coeffs(k,M)==(1,0)
+assert all(coeffs(k//p,M)!=(1,0) for p in (*ps,2,3,5,7,11,29,239) if k%p==0)
+assert gcd(k,48921)==69 and 48645%69==0 and 275%3!=0
+J,L=0,k
+for a,m in ((167112,178928),(48645,48921),(0,97843)):
+    J,L=crt(J,L,a,m)
+assert coeffs(J,M)==(1,0)
+assert (R(J,2,211**2),R(J,6,97843**2),R(J,10,256))==(211*92,97843*47538,192)
+print("#3609 new exponent tuple",es,"exact order",k,"common index",J,"three gates passed")
+
+assert (8*8+8-68,10*10+10-68,33**2-273*4)==(4,42,-3)
+assert not any(a*a%7 in (3,6) for a in range(7))
+assert not any(a*a%3==2 for a in range(3))
+for z in range(-12,13):
+    d=((z%2)-z)//2
+    assert (z+2*d)+(1-z-2*d)==1 and z+2*d in (0,1)
+print("#3608 class-relation norms, elementary obstructions and dyadic sum-one repair")
+
+rows=Counter()
+for c in range(13):
+ for e in range(13):
+    if c==e==0: continue
+    if e:a,b=24*pow(e,-1,13)%13,0
+    else:a,b=0,-24*pow(c,-1,13)%13
+    num=0
+    for t in range(13):
+        A,B=(a+t*c)%13,(b+t*e)%13
+        z,w=(A-e,B+c),(A+e,B-c)
+        S=sum((x+I*y)%13==0 for x,y in (z,w) for I in (5,-5))
+        num+=13*S-156*(S==2)-2
+    iso=(c*c+e*e)%13==0
+    rows[(iso,F(num,156))]+=1
+assert rows=={(True,F(0)):24,(False,F(1,6)):120,(False,-F(5,6)):24}
+assert F(2,3)-F(2,5)-F(29,128)==F(77,1920)
+print("#3610 independent orientation counts: 24 isotropic zero; 120 and 24 nonisotropic opposite nonzero means")
+
+u,v=pos(659)
+q,r=divmod(6*v-5*u,11)
+assert r==0 and q>0 and q%(4*330)==4*330-1 and gcd(q,330)==1
+assert q%227==0 and q%(227**2)!=0 and R(659,52,227**2)%227==0 and R(659,52,227**2)!=0
+assert pos(1,3)==(1,0) and pos(0,3)==(1,1)
+assert 63%9==0 and 63%27!=0 and 63%7==0 and 63%49!=0
+assert (3+1)%4==0 and gcd(3,3)>1
+print("#3612 protected reflection index 659, exact depth one at 227; scalar-period and missing-protection controls")
+END PYTHON
