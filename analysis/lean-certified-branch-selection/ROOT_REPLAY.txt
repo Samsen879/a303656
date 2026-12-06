@@ -1,0 +1,37 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+ConditionalBounds.lean: OK
+ConditionalTree.lean: OK
+ConditioningSelection.lean: OK
+SelectorControls.lean: OK
+SelectorReplay.lean: OK
+README.md: OK
+replay.sh: OK
+pinned-synthetic.csv: OK
+check_fixture.py: OK
+'ConditioningSelection.preserveIneligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditioningSelection.nestedPreservesIneligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditioningSelection.Box.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditioningSelection.Box.score_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditioningSelection.Box.meet_valid' depends on axioms: [propext, Quot.sound]
+'ConditioningSelection.refineKeepingIneligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditioningSelection.ready_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditioningSelection.plan_eq_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditioningSelection.plan_refine_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditioningSelection.plan_separated_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectorControls.fixtureBinding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectorControls.massControls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectorControls.endpointControls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectorControls.chooseControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectorControls.selectionWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectorControls.touchingControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectorControls.separatedControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectorControls.invalidControls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectorControls.wrongDenominatorCountercontrol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectorControls.nestedMassControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectorControls.refinedWholeControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+REFINE B at shared score 5/7
+Ineligible numerator / denominator = 2 / 8
+Nested child masses = (3,3) and (2,4)
+Restored parent = (7,15)
+REJECT fixture
+PASS certified overlap selection, endpoint ordering, and ineligible mass conservation
