@@ -1,0 +1,175 @@
+A303656 independent theorem index | Wave 382
+
+#2962 verified at 8264238d37e2731f1b3f561be5b7051e4739337e,
+analysis/class8-deviation-fibre-prefix-17668. The result
+concerns class 8 mod 60 on each of the two original integer
+cuts. From every real X >= 2^16384, direct support strictly
+exceeds 87.15493516%. From every real X >= 2^17668, support
+strictly exceeds 87.37479070% and the finite weighted quotient
+strictly exceeds the finite unweighted quotient on each cut.
+The old comparison is still negative in the directed ledger
+at B=17667. The direct result begins at the lower end of the
+paid analytic span, so it is not a minimal-onset calculation.
+
+Mark-sensitive collision fibre
+
+For an exponent axis of base b, keep its marked state at
+M=lcm(120,r), together with its tag. Let h,p be its head and
+period at M, and h_r,ell its head and period at r. If n=h+kp+j
+with 0<=j<p, each head adds 1/n to the difference of empirical
+and uniform-cycle laws. A stable position contributes
+(1_selected-(h+j)/p)/n, where selected denotes the first j
+positions of the stable period. Thus its absolute numerator
+is bounded by (p+h-1)/p. The full variation numerator is
+at most 2h+2j*(1-j/p)<=2h+p/2.
+
+At r, every attained stable power residue has p/ell stable
+preimages. Indeed the unit part has exact order ell and the
+b-primary part has already saturated. If h_r>0 the head powers
+have distinct valuations below h_r and are disjoint from all
+stable residues. If h_r=0 there is one head at M and it can
+overlap. Bounding a required residue by its head count plus
+its stable count times (p+h-1)/p gives the published max or sum.
+I counted these marked clock preimages directly at every active
+divisor and checked the stable and head claims independently.
+
+The general-projection sentence in the proof needs a stable
+fibre condition, as well as a head count. For an arbitrary
+projection use its actual stable fibre size S_z and head
+multiplicity H_z: the scaled deviation bound is
+H_z+(p+h-1)S_z/p and the stationary mass is S_z/p.
+For example, take three distinct stable positions projecting
+to b,a,a, with head projecting to c. Then the projected period
+is three, but a has two stable preimages. At n=2 mod 3 the
+scaled absolute deviation at a is 4/3, against the claimed
+value 1 if one uses p/ell blindly. This restriction does not
+affect the power-orbit theorem, whose exact fibre sizes were
+verified for all its retained moduli.
+
+Absolute tensor bound and native controls
+
+In each expansion term the collision fixes exactly one
+projected coordinate after the other three exponents are fixed.
+For a stable axis use its maximum fibre mass 1/ell. For a
+deviation axis use its maximum absolute fibre mass. Integrate
+every other deviation factor against its absolute total mass.
+The weighted kernel is nonnegative with magnitude at most
+2*max(v)^2. For four deviations the old candidate uses the
+product of all four absolute masses without a stable divisor,
+and the new candidate conditions one deviation and keeps the
+other three absolute masses. Taking the smaller valid bound
+for each divisor and subset preserves the directed inequality.
+
+For the true mark-erasing control use base 5, r=7, M=840, n=6.
+Over residue 1 the exact atoms are +1/6 at exponent 0 and -1/6
+at the stable representative exponent 6. The signed projected
+mass is zero and the absolute mass is 1/3. With c=1 and target
+shift 32, the two source marks are 4 and 28, both with tag 28
+and both satisfying the collision. Their raw kernel numerators
+are 8 and 18. The resulting signed coefficient is -5/3 before
+the kernel normalization and the common positive weights.
+The lifted negative atom is a state of the stable reference
+law. It is not counted as an eligible literal exponent at n=6.
+The companion base-3 nonunit projection at r=9 has separate
+head residues 1 and 3 followed by stable residue 0.
+
+The independent checker recomputed 88 native higher tensor
+terms on (0,180] and (180,361] at r=7,9,16,25, using exact
+scaled integer masses and a separately built mark kernel.
+The r=7 quartic terms on the two cuts are nonzero, in
+[1118101765361716,1118101765361717] and
+[406049393417013,406049393417014] times 10^-18.
+The exact widths are 180,181 and the eligible label counts
+19,23, out of raw rectangle counts 20,24. Both shift-28 tags
+and head shift 6/tag 86 are present. At each final endpoint
+the availability count is one and one integer later it is zero.
+
+Uniform ledger and endpoints
+
+For a weighted unequal pair the integer availability is
+((U-max(s,t)+1)_+-(L-max(s,t)+1)_+)/W. With positive weights
+the eligible square with this factor can be upper-bounded by
+the whole raw rectangle. The normalized retention factor is
+(1+5/B)^2, and it applies to the difference of old and new
+higher upper charges as well. The limiting energy and linear
+charge stay in the ledger. Equal shifts stay in the repeat
+budget. This argument does not move the signed comparison.
+
+I independently enumerated all 1506 active divisors through
+4096 and the degree-two, three and four subsets. The strict
+improvement counts are 453, 908 and 1505. The new upper
+coefficients lie in these intervals, in units of 10^-18:
+degree 2 [522500552190499322681,522500552190499322682]
+degree 3 [637159024516013488497731,637159024516013488497732]
+degree 4 [1300243665213855494053733407,1300243665213855494053733408].
+The matching old enclosures appear in the replay. At B=21246
+the new prefix including retention is in
+[10381957053456,10381957053457] times 10^-18. Quartic alone
+at B=17668 gives room [7824691880505,7824691880506] in the
+same units against 86.8%.
+
+Directed results in units of 10^-18
+
+B      support lower enclosure                       comparison margin
+16384  [871549351650573942,871549351650573943]         [-12690241353022,-12690241353021]
+17667  [873746332481298567,873746332481298568]         [-8140739665,-8140739664]
+17668  [873747907052879525,873747907052879526]         [229812579,229812580]
+
+The independent replay matched all 28 directed enclosures
+checked against the pinned output. On the newly priced q=14
+span the substituted coefficients are nonnegative inverse
+powers of B, and the frozen first lower bound increases.
+This gives monotonic direct support within the span. The
+already proved comparison starts at 17668, and the bridge
+at 24977 uses the stronger pinned half-line. The retained
+strict support floors from 24977, 50772, 55669, 116355 and
+182299 are 87.57666436%, 89.00191780%, 89.08913625%,
+89.51562092% and 89.74272762%, respectively.
+
+For each cut use W=U-L for moments and
+floor((U-8)/60)-floor((L-8)/60) for its class census. At
+each new threshold M=2^B, M mod 60 is 16. Setting J=(M-16)/60,
+the census on both cuts is (J+1,J) at starts M-1/4, M, M+3/4.
+The widths are (M-1,M), (M,M), (M,M+1), respectively.
+The second class census rises to J+1 at M+18. The two bit
+indices at M are B,B+1 and at M-1/4 are B-1,B. The upper
+endpoints therefore keep their separate physical tests.
+
+Immutable source, replay and scope
+
+#2955 0571451cc33de8e93ded7e98639a5bc0d329b505, child
+a303656-joint-pair-budget, manifest SHA-256
+f163e63a562686ee995824b264acbe326983791db0838a79549df62b67385ea1
+#2952 50f18e4e0f161d1bd3c81f340669e6bb199caace, assembled
+a303656-shared-residual, manifest SHA-256
+409e45bf351e5165c6242b242676e8e9b94c23eb874d8f991cce4394de1bcb76
+#2847 7893cf39dac3cbde85cb23e86c667b197360842e, child
+a303656-effective-pair-ledger, manifest SHA-256
+99aba60ead982465d08b3905a41154486736b99f1d48d5c0b9d06b7d7e6327fc
+#2863 e1ae490e76eab2aa512dcceebabf0ef25b8c5401, child
+a303656-class8-onset, manifest SHA-256
+58c06aea2d6d9d80279e88e1a6640b37951bbf4d7f736879dff1765c0ac7b7ea
+
+All five public refs matched. All four companion manifests and
+their listed files passed in a fresh common parent. The exact
+#2962 files reran with assertions and reproduced the published
+2535-byte transcript byte for byte. Python 3.10+ standard library
+is enough after staging these four named companions. The #2952
+child is its full exact assembly. From the #2962 source directory
+run python3 -B verify_prefix.py COMMON_PARENT. Under -I, add
+the pinned source directory explicitly before importing its modules.
+
+#2962 manifest SHA-256
+c716563d88749f2eb944cf20b0d5bd2e3074aec7873739f25273e54a8dfb2aeb
+Cold and published replay SHA-256
+3b1fc300fc32d915deb7045cfb7153cd703baecd153fc2edcdd2882ff5510ae4
+Independent checker SHA-256
+ce3f7bea866e8f0292703198530390383c2d1ba1c0b61575ff388e4cdd45447f
+Independent transcript SHA-256
+af2a884373b27d03427e38f417443fad03b161bd039131e3f9122187af26cdf9
+Local independent entry point: python3 -IB wave382-input/independent.py
+
+Frozen main 21ca85cc4eb2058ea165ceedabeb60425532a54d. Priorities
+#367, #356, #693 and #765-774 retain scope. The result is restricted
+to the original class-8 support and finite quotients. No global
+density, pointwise, #787, repository or privacy gate changes.
