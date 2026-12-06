@@ -1,0 +1,51 @@
+{
+  "head": "e264883c59c04638e28fc9e201e2d6470ce96f9a",
+  "files": {
+    "README.md": {
+      "path": "analysis/h91_variable_depth_wide_parity/README.md",
+      "blob": "594aa94e60534787b3fc1f265ba26379cafc6bf8"
+    },
+    "SHA256SUMS": {
+      "path": "analysis/h91_variable_depth_wide_parity/SHA256SUMS",
+      "blob": "ae2e957a96e1fef5a2e74e15a5de5576dc28a273"
+    },
+    "replay.log": {
+      "path": "analysis/h91_variable_depth_wide_parity/replay.log",
+      "blob": "5e41317cca7bc58e4bba17f3738c524143a84b20"
+    },
+    "replay.py": {
+      "path": "analysis/h91_variable_depth_wide_parity/replay.py",
+      "blob": "9812536a96fccb47f37418f0a92ba0bbef0f95f4"
+    }
+  },
+  "dependencies": {
+    "1434": {
+      "head": "66300dd3286810e938bd60a940e7662cab56aa15",
+      "directory": "analysis/h91-frozen65000-exact-sparse-density",
+      "sha256": {
+        "base_plane_verify.py": "c2bb20cafe56260538ed6d7effed32f68f7f690e59ef4a0a9559c0f12a7cd67c",
+        "verify.py": "5b5c9761822afdbc707cf51290a250ffd69d44d3ec2797a380fef6559062f250"
+      }
+    },
+    "3074": {
+      "head": "cc5d51c83ec93b5742b30dbdb23f61cc3e8d31cf",
+      "path": "analysis/h91_frozen_full_signed_window/replay.py",
+      "sha256": "f605a9efebfbeb784f54cfe3014c35cdfb21bc86fb1ca04282e95f7d1e692f41"
+    },
+    "3087": {
+      "head": "49b636f4ecf29a4345a6c44a9f54ee54a5df1482",
+      "path": "analysis/h91_literal_finite_parity/replay.py",
+      "sha256": "fad3a697e8bdcba4325ed3ce8c7abfa5e2e6834494cd7235c8ec02c42cd70345"
+    },
+    "3089": {
+      "head": "3d7853489a2eca4ddbd705894323ea560426ac4f",
+      "path": "analysis/h91_literal_boundary_parity_shifts/README.md",
+      "blob": "6107a94b2ba22285ece38874daf8adae8768162e",
+      "purpose": "window size only; no rerun"
+    },
+    "roots": {
+      "local": "Wave 416 pre-audited algebraic roots routine",
+      "sha256": "f78f25c309b4d17614b5ced3cd2668c616f6fe2cc1e3ea4e1ac137dc679d626c"
+    }
+  }
+}
