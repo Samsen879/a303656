@@ -1,0 +1,47 @@
+zero and overlapping signed controls verified
+shell endpoint (865571009591548, 865571009591548) (865571009591548, 865571009591549)
+   1 (865571009591549, 865571009591549) Strip(cap=1, shell_union=1, pending_branches=0, pending_sites=0, odd_sites=0, shells=2, overlaps=1, probes=0) literal 0
+  delta 0 positions 1 probes 0
+shell endpoint (865571009591548, 865571009591549) (865571009591549, 865571009591549)
+   -1 (865571009591548, 865571009591548) Strip(cap=1, shell_union=0, pending_branches=0, pending_sites=0, odd_sites=0, shells=0, overlaps=0, probes=0) literal 1
+  delta -1 positions 1 probes 0
+shell endpoint (865571009591549, 865571009591549) (865571009591549, 865571009591550)
+   1 (865571009591550, 865571009591550) Strip(cap=1, shell_union=0, pending_branches=0, pending_sites=0, odd_sites=0, shells=0, overlaps=0, probes=0) literal 1
+  delta 1 positions 1 probes 0
+shell endpoint (865571009591549, 865571009591550) (865571009591550, 865571009591550)
+   -1 (865571009591549, 865571009591549) Strip(cap=1, shell_union=1, pending_branches=0, pending_sites=0, odd_sites=0, shells=2, overlaps=1, probes=0) literal 0
+  delta 0 positions 1 probes 0
+shell endpoint (-560158064815865, -560158064815865) (-560158064815865, -560158064815864)
+   1 (-560158064815864, -560158064815864) Strip(cap=0, shell_union=0, pending_branches=0, pending_sites=0, odd_sites=0, shells=2, overlaps=1, probes=0) literal 0
+  delta 0 positions 1 probes 0
+shell endpoint (-560158064815865, -560158064815864) (-560158064815864, -560158064815864)
+   -1 (-560158064815865, -560158064815865) Strip(cap=1, shell_union=0, pending_branches=0, pending_sites=0, odd_sites=0, shells=0, overlaps=0, probes=0) literal 1
+  delta -1 positions 1 probes 0
+shell endpoint (-560158064815864, -560158064815864) (-560158064815864, -560158064815863)
+   1 (-560158064815863, -560158064815863) Strip(cap=1, shell_union=0, pending_branches=0, pending_sites=0, odd_sites=0, shells=0, overlaps=0, probes=0) literal 1
+  delta 1 positions 1 probes 0
+shell endpoint (-560158064815864, -560158064815863) (-560158064815863, -560158064815863)
+   -1 (-560158064815864, -560158064815864) Strip(cap=0, shell_union=0, pending_branches=0, pending_sites=0, odd_sites=0, shells=2, overlaps=1, probes=0) literal 0
+  delta 0 positions 1 probes 0
+ordered actual odd valuations ((823, 3, 572), (1439, 3, 770)) ((823, 3, 155), (3547, 3, 2726), (59107, 1, 12799))
+one step across overlapping shells (-1134428990408452, 865571009591548) (-1134428990408451, 865571009591549)
+   1 (865571009591549, 865571009591549) Strip(cap=1, shell_union=1, pending_branches=0, pending_sites=0, odd_sites=0, shells=2, overlaps=1, probes=0) literal 0
+   -1 (-1134428990408452, -1134428990408452) Strip(cap=1, shell_union=0, pending_branches=0, pending_sites=0, odd_sites=0, shells=0, overlaps=0, probes=0) literal 1
+  delta -1 positions 2 probes 0
+resolved depth-five singleton -614825977997666 Strip(cap=1, shell_union=0, pending_branches=1, pending_sites=1, odd_sites=1, shells=0, overlaps=0, probes=0)
+nearest nonzero change -14 1 1761211992153749
+nearest nonzero change 7 1 1761211992153749
+same width (-1000000000000000, 1000000000000000) (-1000000100000000, 999999900000000)
+   1 (-1000000100000000, -1000000000000001) Strip(cap=88060650, shell_union=4, pending_branches=0, pending_sites=0, odd_sites=0, shells=3, overlaps=0, probes=222838) literal 88060646
+   -1 (999999900000001, 1000000000000000) Strip(cap=88060617, shell_union=5, pending_branches=0, pending_sites=0, odd_sites=0, shells=4, overlaps=0, probes=222886) literal 88060612
+  delta 34 positions 200000000 probes 445724
+  exact from anchor 1761211992153782 reference full-window cap probes 625449380
+same width (-1000000000000000, 1000000000000000) (-999999900000000, 1000000100000000)
+   1 (1000000000000001, 1000000100000000) Strip(cap=88060703, shell_union=3, pending_branches=0, pending_sites=0, odd_sites=0, shells=3, overlaps=0, probes=222834) literal 88060700
+   -1 (-1000000000000000, -999999900000001) Strip(cap=88060374, shell_union=5, pending_branches=0, pending_sites=0, odd_sites=0, shells=4, overlaps=0, probes=223238) literal 88060369
+  delta 331 positions 200000000 probes 446072
+  exact from anchor 1761211992154079 reference full-window cap probes 625449380
+width +64 (-1000000000000000, 1000000000000000) (-1000000000000000, 1000000000000064)
+   1 (1000000000000001, 1000000000000064) Strip(cap=57, shell_union=0, pending_branches=0, pending_sites=0, odd_sites=0, shells=0, overlaps=0, probes=0) literal 57
+  delta 57 positions 64 probes 0
+  exact from anchor 1761211992153805
