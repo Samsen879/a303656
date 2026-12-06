@@ -1,0 +1,27 @@
+{
+  "head": "7ba24a8ca6d9dc396f19eade6aebb03e71fb0967",
+  "directory": "analysis/gap24_midband_small_top_cancellation",
+  "blobs": {
+    "PROOF.md": "f3a88a6a76a479e614475f3bcacd8fb12beb56d5",
+    "ROOT_REPLAY.txt": "1351724319bd07c69dcc186599ecb3b6dd64b42b",
+    "SHA256SUMS.txt": "aa316d2b3617e21b43c80507f7c8f503312055b0"
+  },
+  "dependencies": {
+    "3099": {
+      "head": "90f3e59a754a63cb30f8ba5b6c45889c35ba321b",
+      "path": "analysis/gap24_macroscopic_across_row_mean/PROOF.md",
+      "sha256": "e43ecd9849c0b9fd54e8818ccda408d6c067a1d186444154f96d886624c4278d"
+    },
+    "3106": {
+      "head": "c153f64423634d488cee8471364a8e9346dd98a5",
+      "path": "analysis/gap24_graded_affine_start_mean/PROOF.md",
+      "sha256": "c8390cc7a1efbbdf7723b443e578dcd272a0e9f74f4a5f5a0b61200f063a42bd"
+    },
+    "3113": {
+      "head": "3228d51382f0d1e7d4722868ac775edf40dff9b3",
+      "path": "analysis/gap24_local_centered_second_moment/PROOF.md",
+      "blob": "ffceebe0044b99d91e5754b66140bb91742c5229",
+      "sha256": "088b8733bbb88ae0a72a6e080fd94a1b422cfe1b1a03088d61971e981b9cfad2"
+    }
+  }
+}
