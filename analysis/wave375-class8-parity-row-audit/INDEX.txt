@@ -1,0 +1,126 @@
+A303656 independent theorem index | Wave 375
+
+#2927 verified at ac9e5ca4edab075dba711b151858ebb687bda690,
+ordinary source subtree 8d4c344c417041b33976849868ba693c2c564ab3.
+Direct assembled antecedent #2922 9a003260cc4424e583fe96ef3a05330f6f409987.
+The comparator is inherited from #2901
+abcad7c9f7f7648eae00bb44e38af6c96dec5b22. The first lower uses #2905
+0b4ecfac7ffad59610e327ef150637c4522e46ae. Frozen main is
+21ca85cc4eb2058ea165ceedabeb60425532a54d. Priorities #367, #356, #693
+and #765-774 retain attribution and scope. Wave 363 remains held.
+
+For each positive source exponent d, actual eligible positive c
+form the contiguous interval [1,n_d]. At a fixed target, the
+projected 3-order ell gives at most n_d/ell+1 hits. A nonunit
+3-adic head gives at most one. Every hit in that row has one
+d parity p. Let Q_y,p be the maximum adverse weight for that
+target tag and source parity, and let R be the maximum over
+source tags possible in the applicable full screen. Summing the
+row gives at most (n_d/ell)*Q_y,p+R. This keeps one rounding
+remainder for the whole row. The previous screened near cost
+covers R: if either top tag is possible it pays the corresponding
+excess above the third-loss threshold, and otherwise the threshold
+covers any active tag. The first moment, signed comparison,
+disjoint near, far, prefix and repeats keep their original bounds.
+
+A direct check at r=13, d=2 and U=180 gives shifts 28,34,52,106
+and hits c=1,4 for target 28 with ell=3. Assigning test loss
+10 to those two hits gives actual sum 20. Combining old separate
+per-phase widths with just one maximum remainder gives 50/3,
+which fails. The coupled parity width gives 70/3 and covers it.
+These are test losses for the countercontrol. I also checked 675
+native weighted rows and 1275 compulsory/optional remainder
+inequalities on (0,180] and (180,361] at X=723/4. The true preperiod
+tag of shift 6, both tags of shift 28, unequal availability, and
+included upper integer were preserved.
+
+Let C=floor(log_3 U), D=floor(log_5 U). The rectangle with
+c<C,d<D gives at least CD eligible labels. From 3^5<2^8 and
+5^3<2^7 one has C>=3B/5,D>=2B/5 for B>=40. Hence each good
+phase mass is at most ceil(C/4)*ceil(D/2)/(CD), which is at most
+1/8+35/(24B)+25/(6B^2) and below a=1/8+11/B at the audited scales.
+The total exact n_d/N for either source parity equals the sum of
+its four good phase masses, at most 4a. Each target tag has mass
+at most a. Thus the order coefficient is 4a^2 times the sum of
+both parity maxima over all target tags. This uses marginal
+count upper bounds for the two explicit sums, with no phase-law
+factorization. The existing transient payment 5T/B stays.
+
+Independent limiting weighted order intervals, units of 10^-18
+
+ (b,i)   old top-two order             new parity order
+ (0,0)   [84162074114889,84162074114890] [67209959051393,67209959051394]
+ (0,2)   [49175175638657,49175175638658] [24587587819328,24587587819329]
+ (4,0)   [73762243596418,73762243596419] [52687316854584,52687316854585]
+ (4,2)   [42510200420820,42510200420821] [30364428872014,30364428872015]
+
+The leading saving is [74760401173464,74760401173465]. Subtracting
+the entire new finite order cost at B=2^17 leaves the uniform
+second-cap saving s_* in [74431469383606,74431469383607], same scale.
+This is safe because the new finite term decreases and the old
+finite term is nonnegative.
+
+The higher bridge uses the same frozen weight and limiting upper
+calculation as the carried q>=21 certificates. For their support
+numerator n, the first lower is at most (7/480)*mu_upper. Thus
+n <= nmax=60*((7/480)*mu_upper)^2. If V< n/0.868 is the old cap,
+V-s_* is a positive new upper cap. The transferred support is
+strictly above 1/(1/0.868-s_*/nmax), whose rational enclosure is
+[0.897465194031777914,0.897465194031777915]. I checked the q=21
+join and the formula against the pinned higher-block antecedents
+#2885 d6e3bd2c6de7cfe1dd281085f32576d045dcea3d,
+#2881 05418c8c71787b4f2ba3fb958c49f4f2840240c9,
+#2878 3bb4ef2afbfca5ab4855ad0c20876961ba416f86 and
+#2877 c12f476fa2e8f32dd8d866915b1a5b2b3dedbf26.
+Their established old comparisons are carried. The bridge applies
+to each cut with its own B and inherited cutoff.
+
+Directed adjacent results, units of 10^-18
+
+ B       certified support fraction                 finite comparator
+182298   [897427269185537493,897427269185537494]       [-107071196,-107071195]
+182299   [897427276209074869,897427276209074870]       [65214903,65214904]
+
+The B=182299 lower fraction exceeds exactly 0.8974272762 by
+[9074869,9074870] units of 10^-18. The higher bridge exceeds that
+same target by [37917831777914,37917831777915] units. Within the
+reference block the lower numerator increases and the upper cap
+decreases. The starts of q=18,19,20 give strictly greater lower
+fractions than the target, and the q>=21 bridge covers every later
+block. The separate q=17 floor B=131072 gives the bracket
+[0.896916209697376772,0.896916209697376773]. At B=182298 the support
+ledger already clears the earlier 86.8% benchmark, while both the
+comparison and the newly stated stronger support test fail there.
+
+For every real X>=2^182299, each of (0,floor X] and
+(floor X,floor(2X)] therefore certifies strictly over 89.74272762%
+represented within 8 mod 60 and a strictly improved actual finite
+weighted quotient. The exact moment width is W=U-L, and the literal
+class denominator is floor((U-8)/60)-floor((L-8)/60). Quarter-offset
+controls covered both floors. The global s=65 result and the
+pointwise A303656 conjecture retain their separate scopes.
+
+All 14 public #2927 ordinary blobs matched their Git hashes.
+The assembled #2922 predecessor passed its 101 hash checks.
+The #2927 overlay verified 108 files including five predecessor
+aliases and reproduced the published 19,182-byte transcript
+byte for byte. The independent replay reused the previously
+audited kernels, disjoint screen arithmetic and analytic inputs.
+It separately rebuilt the new parity contraction and uniform
+transfer, and matched 43 directed public enclosures without
+importing the new producer verifier.
+
+SHA-256 assembled #2922 manifest
+23ac5827ce94379e868816408d25e7e7cf3ec68fbe9a4018f47394579f985898
+SHA-256 assembled #2927 manifest
+d8625d9d578ebed2bc55db08dcf5a9ba8617320b849966c27706232461b7a285
+SHA-256 #2927 published and fresh replay
+f23fb307eb0f7de73273a3645acad50effd55ff623f3b42c935ab1f9d8829e5f
+SHA-256 independent checker
+883f0761f29a2ecb76d2421585bef0a9d8680f05f9eb2431c9421d5851afe6fc
+SHA-256 independent scratch transcript
+3547fd14290a8f8c36287ee45ae23c83097534d0e59ac43c019ade3ba8a1eba1
+Local replay entry:
+python3 -IB -u wave375-input/independent.py wave364-input wave370-input
+
+Plain-text delta. No native sweep, raw archives or GitHub writes.
