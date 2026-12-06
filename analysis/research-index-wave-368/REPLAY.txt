@@ -1,0 +1,19 @@
+new orbit 223: order=224, A index=123, roots=(31, 81, 143, 193), L-step=222
+new orbit 331: order=332, A index=201, roots=(14, 152, 180, 318), L-step=171
+new orbit 367: order=368, A index=243, roots=(62, 122, 246, 306), L-step=107
+carried first-digit determinant 2 mod 199; 6367 lift increment 5203
+96^2 mask totals q,223,331,367 1152 1152 4608 2304
+q intersect 223 288 331 intersect 367 2304 odd/even cross 0
+five-gate survivor weight on 223-eligible base cells 450390129767/6423345561600
+five-gate survivor weight on 331-eligible base cells 2791493/7603200
+five-gate survivor weight on 367-eligible base cells 2057183/11404800
+increment by disjoint 223,331,367-only vetoes 100436998938041/10071805840588800 923984183/104756889600 10152298906967/1329993470361600
+four, five, eight exact veto densities 8030773/22809600 185219030023/525546455040 11377435322322697696459/30030946904083739443200
+eight versus five gain 793589112527121796619/30030946904083739443200
+j=0 n= 179304202582354111 valuations= (0, 0, 2, 0, 0, 1, 0, 0) target 223 leading unit 155
+j=0 n= 178429549579408543 valuations= (0, 0, 2, 0, 0, 2, 0, 0) target 223 leading unit 155
+j=0 n= 516873527414064350 valuations= (0, 0, 0, 0, 0, 0, 1, 2) target 331 leading unit 312
+j=0 n= 514780922050716158 valuations= (0, 0, 0, 0, 0, 0, 2, 2) target 331 leading unit 13
+j=0 n= 59873925686494526 valuations= (0, 0, 0, 0, 0, 0, 2, 1) target 367 leading unit 337
+j=0 n= 58338696837935582 valuations= (0, 0, 0, 0, 0, 0, 2, 2) target 367 leading unit 187
+all six literal valuations and three equal-base-clock pairs passed

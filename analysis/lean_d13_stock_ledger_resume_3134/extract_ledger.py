@@ -1,0 +1,126 @@
+#!/usr/bin/env python3
+"""Extract only the fixed j=9 ordered signed-key ledger, without stock arithmetic."""
+import sys
+from hashlib import sha256
+from json import dumps, loads
+from pathlib import Path
+
+BASE = {
+    "3035": "5c57979fd13c1ff32ec3049aad2b207d248c207f7d663a62e45132b00bcd5244",
+    "3038": "f211e4d1edda46e6a375e25cd65c1cea2729b64aa0620d2bacce49106450c0de",
+    "3041": "5d5a6d4b67d34f23b02d1f52e29f3972f80b00c62af83e825955aea4f36542c1",
+    "3044": "134f162acf95d5c49965e660b6572d28d0d2622a5036bb558fc0388a01523e29",
+    "3048": "8e33be24c7afc42690f939030998d7443054d33d507c03c56e0793f2ac980aac",
+    "3052": "1068091a8934d611bdf1375f7f27b6000bfe3e58b60d7a4df6fc103987c3bfae",
+    "3056": "cae6fbf6ea47a942eb281e49d618a11f338dae0d7094e0daaaa5e84c97c20487",
+}
+HEAD = "3ae033376562b42efa9d9826fa65db3a4591904d"
+END_PIN = "ae5d2f5dbd222c2a7595348ef465e33584ec1e357b115f787624754c3aabb192"
+BASE_COMMIT = "75e87bd4c609526b75b59a12cf36723983299708"
+SCOPE_FIELDS = ("phase", "original_N_sha256", "original_height", "stride")
+
+
+def need(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+
+def read(root, number, expected):
+    raw = (root / f"{number}.json").read_bytes()
+    need(sha256(raw).hexdigest() == expected, f"unmatched #{number} receipt bytes")
+    return loads(raw)
+
+
+def key(xs):
+    n, tag = xs
+    need(type(n) is int and n > 0 and type(tag) is int and tag in (1, 17), f"invalid signed key: {xs}")
+    return n, tag
+
+
+def closed_rows(rows):
+    return [key(row["key"]) for row in rows if row["status"] == "signed_key_excluded"]
+
+
+def ordered_digest(keys):
+    return sha256((dumps(keys, separators=(",", ":")) + "\n").encode()).hexdigest()
+
+
+def show_keys(keys):
+    return "[" + ", ".join(f"({cofactor}, .{'one' if tag == 1 else 'seventeen'})"
+                           for cofactor, tag in keys) + "]"
+
+
+def load(root):
+    end = read(root, "3129", END_PIN)
+    scope = tuple(end[field] for field in SCOPE_FIELDS)
+    need(scope[0] == 9, "wrong fixed phase")
+    earlier = {p: read(root, p, pin) for p, pin in BASE.items()}
+    for p, doc in earlier.items():
+        fields = SCOPE_FIELDS[:-1] if p == "3035" else SCOPE_FIELDS
+        need(tuple(doc[f] for f in fields) == scope[:len(fields)], f"wrong domain #{p}")
+    a = earlier["3035"]
+    rows = sorted(a["scope_map"], key=lambda row: (row["signed_addresses"], key(row["key"])))
+    need(len(rows) == len({key(r["key"]) for r in rows}) == 50, "wrong ordered seed")
+    prior = closed_rows([a["selected"]])
+    for p in ("3038", "3041", "3044", "3048", "3052", "3056"):
+        doc = earlier[p]
+        prior.extend(closed_rows(doc.get("windows", doc.get("shortlist", [doc]))))
+    seed = [key(r["key"]) for r in rows]
+    need(len(prior) == len(set(prior)) == 12 and set(prior) <= set(seed), "wrong seed retirements")
+    live = [k for k in seed if k not in prior]
+    summary = end["ledger_fold"]
+    need(len(live) == summary["before"] == 38 and ordered_digest(live) == summary["old_keys_sha256"],
+         "wrong reconstructed 38-key seed")
+    prefix = summary["steps"]
+    need(len(prefix) == 15 and prefix[-1] == end["ledger_3124"], "bad predecessor summary")
+
+    stages = []
+    predecessor = BASE_COMMIT
+    for step in prefix + [{"id": "3129", "commit": HEAD, "predecessor": prefix[-1]["commit"],
+                           "receipt_sha256": END_PIN}]:
+        p, pin = step["id"], step["receipt_sha256"]
+        receipt = end if p == "3129" else read(root, p, pin)
+        need(predecessor == step["predecessor"] == receipt["source_commit"] and
+             tuple(receipt[f] for f in SCOPE_FIELDS) == scope, f"wrong predecessor/domain #{p}")
+        retired = closed_rows(receipt["windows"])
+        need(len(retired) == len(set(retired)) and set(retired) <= set(live), f"bad retirement #{p}")
+        after = [k for k in live if k not in retired]
+        need(receipt["initially_open"] == len(live) and receipt["open_after"] == len(after),
+             f"wrong before/after count #{p}")
+        if p != "3129":
+            t = step["transition"]
+            need([key(k) for k in t["retired"]] == retired and
+                 (t["before"], t["after"]) == (len(live), len(after)) and
+                 t["old_keys_sha256"] == ordered_digest(live) and
+                 t["new_keys_sha256"] == ordered_digest(after), f"wrong ordered state #{p}")
+        else:
+            need(ordered_digest(live) == summary["new_keys_sha256"], "wrong #3129 input")
+            need([k for _, _, _, batch, _ in stages for k in batch] ==
+                 [key(k) for k in summary["retired"]], "wrong predecessor retirements")
+        stages.append((p, pin, live, retired, after))
+        live, predecessor = after, step["commit"]
+    need(len(live) == 6 and len({k for _, _, _, ks, _ in stages for k in ks}) == 32,
+         "wrong final six-key ledger")
+    return scope, stages
+
+
+def emit(scope, stages):
+    phase, n_sha, (lo, hi), stride = scope
+    print("-- Generated by extract_ledger.py from the pinned j=9 stage receipts.")
+    print("import StockLedger\n\nnamespace StockLedger.NativeData\n")
+    print(f'def scope : Scope := ⟨{phase}, "{n_sha}",\n  {lo},\n  {hi}, {stride}⟩\n')
+    print("def initial : List Key := " + show_keys(stages[0][2]))
+    previous = "initial"
+    for p, pin, _, retired, after in stages:
+        print(f"def live{p} : List Key := {show_keys(after)}")
+        print(f'def stage{p} : Stage := ⟨scope, "{pin}",\n'
+              f'  {previous}, {show_keys(retired)}, live{p}⟩')
+        previous = f"live{p}"
+    print("\ndef stages : List Stage := [" + ", ".join(f"stage{p}" for p, *_ in stages) + "]")
+    print("\nend StockLedger.NativeData")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 2:
+        raise SystemExit("usage: extract_ledger.py RECEIPT_DIRECTORY_WITH_NUMBERED_JSON_FILES")
+    emit(*load(Path(sys.argv[1])))

@@ -1,0 +1,147 @@
+A303656 independent theorem index, Wave 397
+One-sign high dyadic localization at the literal gap-24 endpoints
+
+Verified #3015 at 0779f9d0d83d06d347dc8846f01b396232f0fdf8. At each
+reduced split part D<=Y, sum numerators of a single sign over the
+actual retained dyadic band, then take absolute values and sum in D.
+For H=C X^(2/3), v=X^beta, 0<beta<1/87 and L=1+log X, the bound is
+O_(C,eps)(X^eps Y L^12 (1+sqrt(XH)/N)) on the turning strip and
+O_(C,eps)(X^eps Y L^12 (1+X/N)) in the bulk. The window has every real
+X/3<=Z<=X, the two phases 73,181 mod 216 separately, and the exact
+#2353 smoothing at each endpoint. The cutoffs and scope below do
+not settle the full signed remainder or the pointwise Boolean lower
+bound. Historical chains #367, #356, #693 and #765 through #774
+and the explicit-onset frontier carry forward.
+
+Immutable source map and SHA-256
+  #3015 0779f9d0d83d06d347dc8846f01b396232f0fdf8
+    analysis/gap24_high_dyadic_endpoint_localization
+    PROOF.md 05fb280ef36112e478a7fa0d1105344a5b81083663f55e59f44f29e9dc2ea0a8
+    ROOT_REPLAY.txt 9679afd98811e4f627c90b50b14a6e46971e24ab6b4d6c17d07d1b75fcc153a1
+    SHA256SUMS.txt 18ca05c98c7f212ef47c698ff620c26ed6fc97e88ae88281e129796ff8563b21
+    SOURCES.md 1d4489760b602fe5576600a921f3f1fe8ec3bfe98b19756332eaf65125704d60
+    replay.py b525522718ce602d0f1ec1ae9754e1d6d19ea9f08dca4ee39a785ada02948e9a
+  #3006 931c412fc923108e1ea9810c5c46a1b39ee40d56, authentic marked base
+    PROOF.md 1a758f165e1f303b96a1fc613026b8a3480cfb136b2e85a2a891c8251b783bfa
+    replay.py 77359a00e46a6f1e7c795a81c18446445ebe5302830a73ae42397dc5a4f6d46a
+  #2276 e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb, original Brun weights
+    O4_round4_proof.md 826870b57d485686f15f59ce73e39c9add15a55005a757398e21a9fe44a26775
+  #2353 a1b996637cd56b0de19fe82d7cece9bebefa1d55, endpoint cutoff
+    README.md d105349bff68e429921e9b80c168f30294d365436fcd8c2bd898b59c3f032c2a
+
+Numerator cancellation. With squarefree split part D, the frequency
+is uniquely k/(108D) with (k,D)=1. The numerator can share the base
+primes, so no (k,108)=1 restriction is added. The original divisor
+and harmonic are d=Df and h=kf. CRT averages only the optional
+primes and retains exactly the phase and split marks modulo 108D.
+The optional signed polynomial is O(L^4) by the harmonic tau_4
+bound. Its dependence on A is independent of k.
+
+For a nonempty endpoint let F_i=sqrt((Y_i-a0)/A) and let its literal
+scale be lambda_i. Its nonzero-frequency disk transform has the
+two exponentials e(+xi F_i), e(-xi F_i) against P(xi/lambda_i)/xi.
+On either signed dyadic support, this weight has sup-plus-variation
+O(1/N), by the Lipschitz profile and N/lambda_i<=20. The intersection
+with the actual support is a contiguous one-sign interval and may
+be empty. The proof never extends an endpoint past its own support.
+For each ell|D in the reducedness identity, put k=ell*u and
+P_ell=108D/ell. For each sign and each disk exponential the
+geometric prefixes have length O(P_ell N) and phase distance
+delta/P_ell to an integer, where delta is the distance of
+x+r+/-F_i to P_ell Z. Thus their norms are
+O(P_ell min(N,1/delta)), with the length bound at delta=0.
+Partial summation and 1/(108D) give
+ell^(-1) min(1,1/(N delta)). The signs of mu(ell) and the original
+optional weights remain exact until the numerator sums have been
+formed.
+
+Physical projection. Choose a nearest j in r+P_ell Z with a fixed
+tie rule. Since 108 divides P_ell, the quadratic difference for
+a step P_ell is a multiple of 216. In particular the exact
+mod-8 and mod-27 phase is preserved. Primes lost by the
+projection need not retain their split gate. At most ell marks
+in one original period can produce the same row and j, which
+is paid by the factor 1/ell. For a fixed endpoint and disk sign,
+delta<=w gives
+  |m(j)-Y_i| <= 2 sqrt(A (Y_i-a0)) w + A w^2.
+Fix one bottom origin for each oriented primitive top. From
+the signed ordered representation tuple (u1,v1,u2,v2) one recovers
+(gs,gt,c',b') as ((u1+u2)/2,(v1+v2)/2,(v1-v2)/2,(u2-u1)/2).
+The top gcd gives g, and the fixed origin then gives j.
+Thus counting projected row/shift pairs uses genuine ordered
+two-square pairs, with no extra row multiplicity. A separate
+triangle between the two endpoints and the two disk signs
+has constant cost. At w<=1 the eligible m are actual integers
+of size O_C(X), and r_2(m) r_2(m+24) gives X^eps after the
+divisor bound. The normalized close count is therefore
+O_(C,eps)(X^eps(1+sqrt(X R_*) w+X w^2)).
+
+Strip, bulk, and tails. Use the common row strip
+Z-H<a0<=Z+H, and the bulk a0<=Z-H. Rows with a0>Z+H have zero
+disk transforms. On the strip the top annulus gives O_C(H)
+rows and the nonempty endpoint depths satisfy R_i<=2H.
+In the bulk the row count is O_C(X) and R_i=O_C(X).
+For the strip split w at sqrt(H/X), and for bulk split at one.
+The quadratic term in the close count is absorbed by the
+linear term up to that split. Sum first at 1/N, then on dyadic
+distance shells below the split. Above it use the row count
+times 4^omega(D) after the bounded base constant and 1/ell
+normalization. If 1/N exceeds the strip split, the unweighted
+strip cap works directly since H<=sqrt(XH)/N. A nonempty
+frequency packet has N=O_C(X/B) by the actual endpoint scales.
+The close-shell cost is O(L). After summing over ell and D,
+tau(D)*4^omega(D)=tau_8(D) on squarefree support, so the other
+logs are L^4 for the optional polynomial and L^7 for the
+denominator count. Any D>v^29 contributes zero.
+The complete retained tails add at most one logarithm, since
+there are O(L) nonempty dyadics and their 1/N terms sum geometrically.
+
+Nonemptiness and savings. At B=X^(5/8), use any permitted
+lower smoothing exponent eta<=5/8. Then B<=H eventually for
+fixed C>0. The native annulus with A asymptotic to X and
+Z-a0 asymptotic to H gives lambda_i of order X^(5/24)
+at both endpoints. Bulk native rows at A asymptotic to X and
+Z-a0 asymptotic to X give order X^(3/8). Their fixed primitive
+residue class has a positive main term: the lattice perimeter
+error after Mobius summation is O(sqrt(X) log X), smaller than
+both the strip area of order H and the bulk area of order X.
+At N_T=X^(3/16) and N_B=X^(17/48), the exponents leave a 1/48
+plateau gap. Both main terms in (A) have exponent 31/48
+before the denominator and divisor costs. With Y=X^(1/96)
+and eps=1/384 they reach 253/384, below 2/3 by 1/128.
+This pays each sign and phase at the finite dyadic tail.
+
+At B=H/loglog X the maximum strip scale is
+O_C(X^(1/6) loglog X), and the maximum bulk scale is
+O_C(X^(1/3) loglog X). Both are eventually below their
+respective N_T/20 and N_B/20. The quoted high bands are then
+empty. The estimates do not transfer those bands to a different
+cutoff. Other frequencies, and D above the quoted denominator
+cutoff, remain outside the paid high tails.
+
+The physical window is closed upper disk minus closed lower
+disk. It includes upper equality and excludes lower equality.
+The singleton disk has zero Lebesgue transform. At an integral
+endpoint the full signed atom costs O_eps(X^eps), and at other
+endpoints it is zero. This and the inherited O(B/log v) full
+smoothing comparison are separate from individual mode charges.
+
+Independent exact checks. All five Git blob IDs and the SHA
+manifest matched. The pinned replay matched its transcript
+byte for byte. New native fixtures use D=85, optional 13 and
+tops (505,502), (85,82) with bottom (2,2). They verify both
+phase gates, every Mobius projection including split loss,
+and both original signed optional coefficients. A separate
+ordered tuple inverse passed on 85 lifted row/shift pairs.
+Large lifts at X=2^768 give literal phase-73 turning and
+phase-181 bulk atoms, with rational off-atom tests on both
+endpoint radii and both disk-side signs. An additional exact
+sixth-root test verifies positive and negative geometric prefixes
+and weighted Abel sums. Both power cutoffs and the distinct
+smoothing behaviors pass exact rational or integer checks.
+
+Local pinned replay at wave397-input/replay.py.
+Independent replay at wave397-input/independent.py, SHA-256
+4a14503b7b133e7b85f11a5628d142e390f9cb53345225670bd45fdd4c4cea0d.
+Independent transcript at wave397-input/independent.log, SHA-256
+01a47ec8247ce27fbeeaa8e41779d97964788f0a64f449a931f772b075eed1c2.

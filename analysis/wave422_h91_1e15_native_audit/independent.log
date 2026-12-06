@@ -1,0 +1,34 @@
+Exact input arithmetic bounds: max p*T 2052258211 max atom modulus 17171182350299 atoms 466 max |coef| 1 coef l1 466 max block period 548678055372718838269
+Both signed boundaries / beyond -1000000000000001 survival 1 {}
+Both signed boundaries / beyond -1000000000000000 survival 1 {}
+Both signed boundaries / beyond -999999999999999 survival 1 {}
+Both signed boundaries / beyond -1 survival 0 {40283: (1, 30859)}
+Both signed boundaries / beyond 0 survival 1 {}
+Both signed boundaries / beyond 999999999999999 survival 1 {}
+Both signed boundaries / beyond 1000000000000000 survival 1 {}
+Both signed boundaries / beyond 1000000000000001 survival 1 {}
+Higher shells 225 empty branches 207 stopped reports 14 distinct raw stopped addresses 14
+Literal overlapping shells 865571009591549 823 1439 True {823: (3, 572), 1439: (3, 770)}
+Literal overlapping shells -560158064815864 823 3547 False {823: (3, 155), 3547: (3, 2726), 59107: (1, 12799)}
+Independent quotient masks: parent slots 85889741 maximum mask 28667717 raw shell union 85796191 settled negative/nonnegative 38364607 38364643
+Stopped -614825977997666 [(1439, 5)] literal {1439: (5, 159)} depth-two True covered []
+Stopped -417144789603104 [(10883, 4)] literal {10883: (4, 8521)} depth-two True covered []
+Stopped -390121215728016 [(12967, 4)] literal {12967: (4, 8675)} depth-two True covered []
+Stopped -346106742553784 [(10531, 4)] literal {10531: (4, 6442), 13003: (1, 966)} depth-two False covered []
+Stopped -138578872727551 [(8963, 4)] literal {8963: (4, 811)} depth-two True covered []
+Stopped -23399923285507 [(8963, 4)] literal {8963: (4, 3841)} depth-two True covered []
+Stopped -17258156246107 [(6719, 4)] literal {6719: (4, 3772)} depth-two True covered []
+Stopped 5765469688350 [(7187, 4)] literal {1439: (1, 273), 7187: (4, 4117)} depth-two False covered []
+Stopped 190344017131872 [(1439, 5)] literal {1439: (5, 50)} depth-two True covered []
+Stopped 210754173309782 [(12919, 4)] literal {12919: (4, 8124), 15139: (1, 1106)} depth-two False covered []
+Stopped 304392912613192 [(1523, 5)] literal {1523: (5, 188)} depth-two True covered []
+Stopped 468868575711413 [(15139, 4)] literal {15139: (4, 12003)} depth-two True covered []
+Stopped 833441149434755 [(11839, 4)] literal {11839: (4, 1395)} depth-two True covered []
+Stopped 978746369650642 [(823, 6)] literal {823: (6, 656)} depth-two True covered []
+Exact exclusions of relevant singletons [-614825977997666, 190344017131872, 304392912613192]
+Corrected literal count conditional on pinned/native optimistic cap 1761211992153748
+Pinned C++ at leaf 1/16/64 vs Python brute -1000000000000065 -999999999999935 116
+Pinned C++ at leaf 1/16/64 vs Python brute -200 201 350
+Pinned C++ at leaf 1/16/64 vs Python brute 999999999999935 1000000000000065 117
+Pinned C++ at leaf 1/16/64 vs Python brute 865571009591485 865571009591614 117
+PASS: independent wide-window correction and bounded quotient CRT controls

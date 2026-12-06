@@ -1,0 +1,3 @@
+# Replaying this small continuation
+
+This draft stores only the incremental files. Copy the exact [#3143 Lean baseline at 21e7ca7b201cb862f77e99412a73fde4f8620332](https://github.com/Samsen879/a303656/tree/21e7ca7b201cb862f77e99412a73fde4f8620332/analysis/lean_d13_stock_ledger_resume_3134) to an empty directory and place these incremental files beside it. Run `bash replay-3144.sh` with Lean Std 4.28.0. The script checks immutable sources and builds in a fresh temporary directory. The native extraction command and actual fixed historical bounds are in README-3144.md. The last two keys are not excluded by this certificate.

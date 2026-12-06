@@ -1,0 +1,3 @@
+import AttachGcdStock
+
+#print axioms D13GcdAllocation.recovered_stock_iff_forbidden_coprime

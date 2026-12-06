@@ -1,0 +1,18 @@
+canonical bytes from five checked public pieces 1513085 129c92df28a566ff5a7d388d11a58309224e88c08af1c10421cb866c957c7cd9
+ordered ledger 74 54 50 38 10 8 remaining [(289, 1), (769, 1), (97, 1), (97, 17), (193, 1), (17, 1), (17, 17), (1, 1)] 90aa08e7a11caad8445b48b5663e1309d59ca14fa022b2d20ad6547caddf0c6f
+historical ordered 8->6->4 [(193, 1), (17, 1), (17, 17), (1, 1)] 91be0f154423e4e5078873466ee92bcf180169632667d0032640d229a27870ad
+fixed ordered frontier 6->4->2 [(17, 17), (1, 1)] 300c1753a58602e4b5f4aadd706f15c7f8c4fe7bc3585e96bc5f026a69ed1939
+native mod227 retained 48 of 226 units, density score (Fraction(48, 227), 227) tested prime choices 28 native constants (110, 39, 161, 150)
+exact full/live/inherited stock [193, 1] 142233226816912 142233226816912 0 bands 112 0 group (29, 30) actual owner blocks [29, 30, 32, 33] gcd 1
+fresh native prefix [193, 1] 2 50000000 [850, 658, 208, 96, 31, 8, 1, 1, 0, 0, 0, 0]
+histogram/native checks (193, 1) (12807, 2851) untranslated 227 2734 old gate sample 57344
+native mod227 reject 2 1467446199 u/e classes (223, 149) squares (False, False)
+exact full/live/inherited stock [17, 1] 331603620714427 273933425807570 57670194906857 bands 19 4 group (31,) actual owner blocks [29, 30, 31, 32, 33, 35] gcd 1
+fresh native prefix [17, 1] 1 50000000 [798, 617, 200, 94, 36, 12, 4, 2, 1, 1, 0, 0]
+histogram/native checks (17, 1) (24650, 5188) untranslated 227 5112 old gate sample 9728
+native signed depth-one control 20 8053430344943694707443920305 unscaled mod4913 (4395, 4046) correct (9, 14) wrong (9, 0)
+actual stock deletion (17, 1) 1 31 [29] loses [(31,), (31, 31), (32, 31), (33, 31), (35, 31)]
+actual stock deletion (193, 1) 2 29 [30] loses [(29, 33)]
+actual stock deletion (193, 1) 2 30 [29] loses [(32, 30)]
+both complete signed projections [{'key': [193, 1], 'sha256': 'd76624d6a163db4e51db58f755adbdca75c0bfce8ec004735bd2cb00e9e4ba51'}, {'key': [17, 1], 'sha256': '9c82d5e1ee2df37cadad4a6a67f7e0c5c3cc884437c966f629450e84818c8300'}] admission (37457, 8039)
+wrong numeric-order projection digests ['2fa866037deafc742576528b4b464a6d0f067eccdce1c86e16e8b8c9db659fc8', '866bdb54c43e9ab04da78886db8c33f29b2b7a88bb436a98426bebc4ef2c2e05']

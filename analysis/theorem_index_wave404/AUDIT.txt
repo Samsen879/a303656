@@ -1,0 +1,180 @@
+A303656 theorem index | Wave 404 | Two-prime logarithmic packet
+
+Verified source #3039 ac0d2d706367cb8e181bb64ebb42244d54df0749.
+For fixed C>0 and 0<beta<1/87, use H=C X^(2/3), L=1+log X,
+P=X^(beta/2), B=H/log log X, N=X/(256 B), and all distinct
+split-prime pairs D=pq in [P,2P]. At every real X/3<=Z<=X,
+on the common bulk row set a0<=Z-H, the ell=1 projection at
+N<=|xi|<2N costs O_C,beta(H/L^2). Each phase 73,181 mod 216
+and each numerator sign obeys the bound. The endpoints used
+are the actual Z and Z+H.
+
+Near projection and exact uniformity
+  The signed Brun coefficient is taken before its absolute
+  weight |y(D)P_D(A)| << W_g(A)/L from #3032/#3034. The
+  weighted incidence counts actual marks on period 108D with
+  phase and both split gates. Partial summation with the
+  exact endpoint Fourier profile divided by xi gives
+  O(min(1,1/(N delta))) after normalization by 108D.
+  The genuine active condition 20 lambda_i>N implies
+  sqrt(AB)+sqrt(A R_i)>X/5120. Since B=o(X) and A,R_i<<X,
+  both A and R_i are comparable with X on these active rows.
+
+  At distance delta<=w<=c the exact displacement
+  2 sqrt(A R_i)w+A w^2 puts the value within O(Xw) of the
+  actual endpoint. The ordered norm pair recovers the shifted
+  matrix, its row and j. For each prime of D exactly one of
+  m,m+24 can be divisible by it. Assign them to a,b with
+  ab=D, a|m and b|m+24. The true CRT class m0 mod D yields
+    Q1=b u+m0/a, Q2=a u+(m0+24)/b.
+  The resultant b*((m0+24)/b)-a*(m0/a)=24, and the
+  product discriminant is 24^2. A prime dividing a slope
+  cannot divide that form's constant, by the other assignment
+  and the fact that it does not divide 24. Both forms are
+  primitive and coprime. Their product has one root at
+  2,3,p,q and two elsewhere, so has no fixed prime divisor.
+  Dividing out the two split primes loses at most factor 4
+  in r_2(m)r_2(m+24), by the multiplicative prime-power law.
+
+  Nair-Tenenbaum Corollary 3 applies to these actual divided
+  forms. Their height is O(D), x0 is comparable to X/D,
+  and y0 is comparable to Xw/D. With delta=1, epsilon=1/64
+  the threshold is y0>=x0^(1/4). At w>=1/N the ratio is
+  bounded below by a constant times
+  X^(5/12)/(D^(3/4) log log X), tending to infinity.
+  Also x0/D tends to infinity, and small fixed c ensures
+  y0<=x0. The theorem's discriminant parameter and weight
+  class are fixed. Prime-power roots of each linear form
+  have count one away from its slope primes and zero at
+  slope primes. The r_2/4 harmonic factors are O(log x0)
+  by split-prime Mertens. These cancel the sieve factor
+  O((log x0)^-2) uniformly, including the finite root
+  changes at 2,3,p,q. The four assignments give O(Xw/D).
+  The pointwise W_g(A)<<1+log L and sum_D 1/D<<L^-2
+  yield O(Xw(1+log L)/L^3). Integer equality at a cut
+  is retained by the one-unit enlargement in the count.
+
+Far range and shared-pivot equivalence
+  For w>=c, F_i=O(1) on active rows gives |x+j|<<_C w.
+  Use largest signed pivot sigma Q with remaining coordinate u,
+  so |u|<=Q and Q is in a fixed comparable-to-sqrt-X box.
+  If the shifted bottom is (z,t_*) in pivot coordinates,
+  sigma Q t_*-u z=n' with n'=+/-6/g, and
+  x+j=z/(sigma Q)+n'u/(sigma Q A).
+  Thus z is in a fixed signed interval |z|<=K_C Qw,
+  independent of remaining u once Q,w are fixed. Extra points
+  of this interval, and dropping parity and phase here, are
+  permissible for the positive upper count. The two genuine
+  local norm gates remain. For each u mod D their local line
+  has at most four bottom states per prime, giving at most
+  16 branches at any given u and 16D per pivot.
+
+  Put G=(D,Q), J=D/G, M=GQ. For a fixed branch keep the
+  pivot-bottom digit z_* mod J and companion digit t0 mod G.
+  Write z=z_*+J v'. The determinant and all bottom digits
+  are equivalent to
+    v'=J^(-1)[(sigma Q t0-n')u^(-1)-z_*] mod M.
+  At a shared prime the left bottom digit follows because
+  u is a unit. At an unshared prime the companion digit
+  follows because sigma Q is a unit. The M congruence is
+  exactly the condition that (uz+n')/(sigma Q) is integral
+  and equals t0 mod G. Thus shared primes retain one extra
+  companion digit even if their valuation in Q is already
+  larger than one. In the inverse coefficient d, multiplication
+  by the unit J^(-1) is harmless. In fact
+    gcd(d,GQ)=gcd(n',Q)<=6/g.
+  This uses that any prime of G is split and cannot divide
+  n'. It does not require n' to be a unit at all pivot primes.
+
+Weighted completion
+  In v' the interval may span several periods. Its exact
+  residue multiplicity has zero frequency O(w/D+1/Q) and
+  nonzero coefficients O(1/min(h,M-h)), with full periods
+  cancelling in the latter. Weighted top count O(X) gives
+  O(Xw/D) using D=o(Q). This top average follows from the
+  positive squarefree expansion of V_g and the six possible
+  u residues per coordinate at a small split prime.
+
+  For the u-completion, each small-prime factor contributes an
+  l1 norm at most 1+12/(r-2), since at most six residues
+  contribute to its nonconstant part. Products give L^O(1).
+  The u-class mod D has normalized l1 norm one. Expand these
+  weights first, with each twist a real linear frequency.
+  Split |u|<=Q into at most three pieces of length <=M.
+  The normalized Fourier l1 norm of each twisted interval
+  on residues mod M is O(1+log M) by the geometric series
+  and harmonic sum, including off-grid frequencies.
+  Completion therefore gives ordinary unit Kloosterman sums
+  S(hd,a;M). Estermann's arbitrary-modulus bound gives
+  tau(M) sqrt(M n (h,M)), n=6/g. Summing sqrt((h,M))/h
+  by divisors costs at most tau(M)(1+log M).
+  Per branch the remaining error is sqrt(M) times divisor
+  and log factors. Over O(sqrt X) pivots, O(D) branches and
+  M<=DQ, it is O_epsilon(X^(3/4+epsilon) D^(3/2)).
+  The whole block therefore costs O_epsilon(X^(3/4+epsilon)
+  P^5) in the unweighted far error. With epsilon=1/32
+  and beta<1/87 its exponent is strictly below one.
+  The main sum Xw sum_D 1/D and the outer 1/L prove
+  M_wt^(pq)(w)<<Xw/L^3 for c<=w<=216P^2.
+
+Combination and original endpoints
+  There are O(L) dyadic distance scales from 1/N. The near
+  term costs O(X(1+log L)/(N L^2))=O(H/L^2); the far term
+  costs O(X/(N L^2)). Take the literal signed difference
+  of the endpoint packets. Combining with #3032 full removal
+  and both #3034 one-prime orientations gives
+    O_C,beta(H/(L log log X)) = o(H/log v)
+  for the original full reduced-numerator band, with its
+  original signed optional weights. The equality atom of a
+  sharp integral endpoint belongs to the whole physical
+  signed formula and is charged once. The sum uses the
+  smoothed multipliers and preserves the original half-open
+  convention. Genuine retained original terms occur on the
+  native subannulus. A mode j+1/D gives a primitive character
+  of each active prime. At least one of any four consecutive
+  such modes has nonzero disk difference on the subannulus:
+  the radius-difference sine has at most one zero among four
+  since 0<3(F1-F0)<1, and the radius-sum cosine cannot vanish
+  at consecutive j for odd D. Other frequency bands, other
+  denominator blocks, turning rows and the pointwise Boolean
+  estimate are outside this result.
+
+Independent replay
+  The published manifest and byte-for-byte transcript passed.
+  The independent control uses D=37*41. It checks all eight
+  literal phase/CRT assignments, and sixteen signed-pivot
+  cases covering G=1,37,41,D, both charts and signs. Forty-eight
+  native shared-gate countercontrols pass. For example
+  (s,t;c,b)=(-56129,2;56126,-2), g=1, phase 73,
+  j=14964 passes both primes and j=23820 passes only 41.
+  The pivot retains 37^2*41, and the z difference is a multiple
+  of Q and not of GQ. At the false mark m+24 is 16 mod 37.
+  Direct interval counts agree exactly with the inverse classes.
+  Separate finite-field orthogonality checks verify the weight
+  expansion, off-grid interval completion and the v' counting
+  coefficients for (Q,G,M)=(48,1,48) and (60,5,300), with
+  gcd(d,M)=6. A genuine far phase-181 mark at j=-60156
+  pulls back to floor((m-Z)/X)=1809372167; the same-phase shift
+  -55728 retains only one prime. These are bounded controls.
+  The analytic estimates above provide uniformity.
+
+Pins and offline entry points
+  #3039 analysis/gap24_log_smoothing_two_prime_survivors
+  exact head ac0d2d706367cb8e181bb64ebb42244d54df0749
+    manifest SHA-256 5bb03c0f3d4712bc159bc4280db5547ac89ab550a206fbc720b0712a7f898ef1
+    proof SHA-256 ced24bb051fd304806eeef40e9ba25eb1c63c6e80249a427a88171ebf791c280
+    replay SHA-256 0aabb6727e215070a18c4d0bbe60a808d7ef97d75af774984c06fc0cb0105a62
+  #3032 a963c7a587165003ef1a90d2931259d1d5b2578d
+  #3034 c700edb53518c0878a865a13f8664a6e3f2a58a5
+  #3029 a5c7544a5d0cf779ea6e2ae7da4ba677259ac7d8
+  #3015 0779f9d0d83d06d347dc8846f01b396232f0fdf8
+  #2353 a1b996637cd56b0de19fe82d7cece9bebefa1d55
+  #2276 e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb
+  Nair-Tenenbaum, Theorem 1 and Corollary 3, ShortSums.pdf
+  https://tenenb.perso.math.cnrs.fr/PPP/ShortSums.pdf
+  Tao-Teravainen, Section 3.5, Estermann bound above (3.28)
+  https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/jlms.12663
+  Published: python3 -I -B replay.py | cmp - ROOT_REPLAY.txt
+  Independent: python3 -I -B independent.py
+    checker 152ce7f1a2bd94a104b5b37c3d9865074480d5785a487b25eba85178ca72177f
+    log d4942778a6d865fac118f6fb3d1ed5c546352aedf7b94cebcbd675be38769e94

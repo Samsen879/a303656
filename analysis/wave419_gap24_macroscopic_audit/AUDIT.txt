@@ -1,0 +1,171 @@
+A303656 Wave 419 — gap-24 centered macroscopic across-row averages
+
+Audited #3099 exact head 90f3e59a754a63cb30f8ba5b6c45889c35ba321b.
+Scope: each phase 73 or 181 modulo 216 separately, original bulk
+a0<=Z-H, the real half-open physical window (Z,Z+H], H=C*X^(2/3),
+L=1+log X, G=loglog X, B=H/G. The full two-sided nonzero spectrum is
+taken over the fixed family for a given X, with one anchor in the
+X^b dyad and at most two primes per selected later bin below L^eta.
+The number J_* of later bins, all analytic parameters, and c>0 are
+fixed. For any J=[U,V] within [X/3,X] of length at least cX,
+       |average_J T_alpha| << H/(L^2 G),
+        average_J |T_alpha|^2 << H^2/L^4.
+I found no missing analytic hypothesis or exponent failure under these
+quantifiers. The count includes the planted rows from #3092. Individual
+start bounds, clipping the Fourier series, and the full Boolean
+conclusion remain open.
+
+Signed physical identity and exact volume. In projection r|D the
+local marks at fixed top number K_alpha*prod_{p|r} R_p modulo 216*r
+and advance one bottom integer parameter. The primitive determinant
+line over this ring is freely parameterized by its shift, since the
+top coordinates generate the unit ideal. Replacing the old 108*r
+period by 216*r doubles both the number of marks and the period.
+Once every projection uses the same actual top and the same real
+interval of z length ell in a fixed pivot Q chart, the continuous
+count per mark is ell/(216*r*Q). Multiplying by the omitted root
+weights and the COMMON signed frozen polynomial makes the main
+coefficient
+   y(D)*Ptilde_D*ell*K_alpha*prod_{p|D}R_p/(216*D*Q)
+      times sum_{d|D} mu(d) = 0.
+This is an equality at each fixed actual top, even if a local gate
+has zero roots. Thus the regrouping can be performed after summing
+the u-residue branches with their original signs. Treating the
+original zero frequency alone as bounded is unnecessary. Unequal
+cumulative interval replacements would break this identity.
+
+Full shared digits and completed error. Put m=216*r, take d to
+contain the FULL prime powers of m at primes dividing Q, and put
+e=m/d. With z=z_*+e*z' the inverse denominator is dQ, and
+sigma*Q*t0-n' is the inverse numerator up to multiplication by
+the unit e^(-1). The equation is equivalent to both companion
+and pivot-bottom local marks: substitute it in sigma*Q*t_*-u*z=n'
+and recover the other mark modulo e by invertibility of Q there.
+At any shared split prime the inverse numerator is a unit.
+For p=2 or 3, if v_p(Q)>v_p(n'), its valuation is v_p(n');
+otherwise the gcd exponent is at most 3+v_p(Q)<=4.
+Hence the entire gcd is bounded by 2^4*3^4. This explains why
+v_p(Q) larger than three creates no increasing loss and why
+using gcd(m,Q) for d is generally invalid when v_p(Q)<3.
+
+For a closed z' interval, the zero Fourier coefficient differs
+from its continuous length divided by dQ by O(1/(dQ)), and each
+nonzero coefficient is O(1/min(h,dQ-h)). Completing the u interval
+with an arbitrary real linear twist costs O(log(2dQ)) per bounded
+piece. Weil--Estermann with inverse coefficient h*gamma and
+gcd(gamma,dQ)=O(1), followed by
+   sum_{h<=dQ} sqrt(gcd(h,dQ))/h << tau(dQ)*(1+log(2dQ)),
+bounds the branch error by X^epsilon sqrt(dQ), including rounding.
+The u-class indicator has Fourier l1 norm one. The frozen optional
+and omitted-root multiplier is periodic modulo a divisor of
+216*R*D and bounded in sup norm, so the stated l1 bound O(R*D)
+is enough. There are O(r) branches per pivot for fixed rank
+and O(sqrt X) pivots. These bounds do not require cancellation
+between the real twists.
+
+Thick count and W_g^2. The exceptional integer is nonzero and O(X^3)
+on these primitive tops. In W_g^j, j=0,1,2, discard primes between
+sqrt L and L at bounded cost by Mertens, and primes above L at
+bounded cost by the size of the integer. The remaining squarefree
+product has prime expansion coefficients O_j(1/p) on at most
+six u-residues per fixed Q. In a two-dimensional top box it has
+at most 6^omega(a)*a selected residue pairs modulo a, with all
+expansion moduli a<=X^o(1). For a dyadic pivot box of side
+Y>=X^(1/20), lattice counting thus costs O(Y^2) by the convergent
+product of (1+O(1/p^2)). The smaller boxes may use O(Y^2(1+log L)^2).
+The mean count of bottom marks per actual top is
+O(W/(rQ)+1/Q), and the Fourier l1 of the small-prime weight
+is L^O(1). The same completion proves the thick estimate
+O(W*sqrt X/r+sqrt X*(1+log L)^2+X^(3/4+epsilon)*r^(3/2)).
+In particular it gives O(X/r) at full width and uses
+W=O(sqrt H) for 0<=m-a0<=2H.
+
+Freezing. The actual split-prime root count is a function of A and g:
+the two discriminants are -4(gA-n)^2 and -4(gA+n)^2, and at p|A
+the shift is nonconstant linear by determinant n. Default roots
+are four outside the exceptional set. The sum of reciprocal
+exceptional primes above L/512 is O(1/G): their number is
+O(log X/log(L/512)). A derivative is the original marked coefficient
+with one additional mark, including bin-cap cases. Its same W_g/L
+bound holds along the interpolation since only exceptional variables
+move and all arguments lie between zero and the default. The
+difference is O(W_g/(L G)), including both actual and frozen
+optional weights in the boundary estimate. The small-prime
+product R is <=X^(1/64) by the given Chebyshev estimate.
+The absolute periodic frozen coefficient also has a fixed-rank
+sup bound independent of X.
+
+Matched cut exponents. Each pivot radicand changes by O(X/K_*)
+on the O(K_*) pieces, with K_*=ceil(X^(1/16)); the square-root
+boundary thus changes by O(sqrt(X/K_*)). The radicand domain has
+boundedly many intervals and is clipped before this replacement.
+Use the identical representative z interval across projections.
+The positive error strips have total local width
+O(sqrt(X/K_*)) at each u, so their continuous main term costs
+O(X*(1+log L)*Mcal/(L*sqrt(K_*))) without a further piece factor.
+For the completed error, counting all pieces, branches,
+denominators and the periodic coefficient gives exponent
+3/4+1/16+1/64+(7/2)b+epsilon+o(1). At b<=1/87 and epsilon=1/1024
+the constant upper exponent is 77447/89088 < 9/10.
+Thus the stated O(X^(63/64)) bound for the signed cumulative
+count is sufficient even at the actual real cumulative endpoints.
+
+Return to the real-start average. The overlap is precisely the
+Lebesgue length of J intersect [m-H,m) intersect [a0+H,infinity).
+The upper atom m=Z+H is included, and lower atom m=Z is excluded,
+by the difference of the two closed disks. Taking H times
+1_{U<m<=V} incurs errors only near U,V within H or in the
+turning region m-a0<=2H. The near-start endpoint count uses the
+weighted fixed-resultant bound; the turning count uses the
+thick estimate at W=O(sqrt H). In the last error,
+sum_{D,r|D} r^(5/2)/D <= X^((5/2)b+o(1)), so its relative
+power -1/4+(5/2)b+epsilon is negative. The cumulative bound
+costs O(H*X^(-1/64)). Integrating the original smoothing tails
+costs O(B*Mcal/L), and freezing costs O(H*Mcal/(L G)).
+Here Mcal=sum_D 1/D=O(1/L), using the fixed number of bounded
+later-bin masses and the one anchor dyad.
+
+For the second moment take Cauchy--Schwarz after the centered
+physical expansion. The unconditional first count is O(H/r)
+for every r by the fixed-resultant representation estimate
+with both endpoint tails. Each physical mark has integrated
+positive kernel O(H). The W_g^2 thick count gives O(X/r) for
+m=O(X), and the ordinary representation divisor bound, with
+the 9/2 decay, gives the negligible far contribution
+O(X^(1+epsilon)*(B/X)^(9/2)*(1+log L)^2). After averaging, both
+brackets are O(H*Mcal), yielding the claimed H^2/L^4.
+This route is an averaged positive estimate for the second moment.
+
+Independent native controls. With D=65 and pivots Q=30 and 6480,
+I reconstructed genuine determinant-six marks in each phase.
+At Q=30, replacing d=1080 by gcd(216*65,30)=30 preserves the
+split gates at a mutant address but changes phase 73 to 109
+and 181 to 1. Separate truncations of the 2-adic or 3-adic
+parts also preserve split gates and change actual phases.
+In a common closed z interval the exact continuous weighted
+volume is zero. Moving just the full-survivor upper cut by
+-1/5 produces volume -1/39000 at Q=30, and changes the signed
+integer count from 4/13 to -9/13. At Q=6480 the volume defect
+is -1/8424000. A different native row has exceptional optional
+prime 101 and verifies its exact freeze telescoping term.
+Two actual overlapping sharp records in each phase give equal
+direct pair-overlap and interval-sweep first and second integrals,
+with nonintegral starts, both sharp atoms, and an independent
+turning clip giving half the full length. These are finite
+controls alongside the analytic proof.
+
+Files and replay. All five current files are Git-blob pinned
+in PINS.json. The producer manifest passed, and its output
+matched ROOT_REPLAY.txt byte for byte. The independent checker
+and output are flat alongside those files.
+  sha256sum -c wave419-input/AUDIT-SHA256SUMS.txt
+  set -o pipefail
+  python3 -I -B wave419-input/independent.py | cmp wave419-input/independent.log -
+  python3 -I -B wave419-input/replay.py | cmp wave419-input/ROOT_REPLAY.txt -
+Underlying exact Git pins for #3092/#3080/#3076/#3039/#3062/#3066/#2353
+are in PINS.json. The standard analytic inputs were checked against
+Nair--Tenenbaum, Corollary 3, and the arbitrary-modulus bound in
+Tao--Teravainen section 3.5:
+ https://tenenb.perso.math.cnrs.fr/PPP/ShortSums.pdf#page=7
+ https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/jlms.12663
+Only flat scratch outputs. No remote writes.

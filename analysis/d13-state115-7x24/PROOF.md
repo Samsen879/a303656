@@ -1,0 +1,3 @@
+# D13: exclude the next native shared-order band (7,24)
+
+On the scope of [#3223](https://github.com/Samsen879/a303656/pull/3223), exact state 115 (7,24) has two residues modulo 17. The complete products check both true factor positions and the alternate order product keeps 37 and 33 addresses after small-prime tests. The closed interval is [3688764,3728218]. The actual signed quotient control passes the cut but is not a divisor. All other unclosed configurations have ab at least 200 and a+b at least 33 by the exact height ratio 1<b/a<36/5 and equal residues modulo 17; compare (8,25) to get the new cap 3416968. Run python3 -I -B check.py.

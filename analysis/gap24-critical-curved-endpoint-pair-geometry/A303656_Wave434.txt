@@ -1,0 +1,139 @@
+A303656 independent index | Stationarity audit (Wave 434)
+
+Result
+The controlled integer-endpoint error and the small-offset row excision
+both transfer to the full complementary covariance with an absolute
+o(H^2/L^4) allowance. This is for the inherited beta/2 < b < beta <
+1/87 sector and the fixed ordered pair domain after #3145/#3150.
+The two operations can be combined by excising the small-offset rows
+first on the full exact residual and then replacing the corridor's
+integer endpoints on the remaining row pairs.
+
+Source pins, mathematical dependencies
+- Original producer proof (prior to scope and source-link clarification at the published head):
+  SHA256 7eb92c80ea84ff39939da3ba4593742d7385c513b1ac85fa532e8c2fb26d13c5
+- #3145 879ae7b229c4e38abbaaadb4b91383475042ea5d:
+  SHA256 083712148c1d25c378e3f1a51af275ddfbf863131ea4f90a26cf0eb33f48f3cd
+  Native pair exclusions, fixed-pivot weight bound, positive first moment.
+- #3150 55b1e9a1e56841a721e6e982fd326a1be29ae2c6:
+  SHA256 2099df57f9ae0d28bfc7360f883b822f445df0b4f124d54baedf0b29d27c03f0
+  The finite qd-lift average and absolute projection allowance.
+- #3155 fd6392849e4a26083553d5c20b7aa9f998251345:
+  SHA256 128aca6bad4b120ec9c5b0ce8bc6647e528014fdd44c8a7be15b2b091101a31a
+  Prior contiguous-band and low-index removals. Keep the inherited b range
+  for use with the critical covariance, as recorded in Wave 433.
+- #3080 74a26c37bf13db41edd97b161033ebdb28d311b4:
+  SHA256 14946c3ce4aa1d412589326ea427fcba2db002266b7783a0e1098a59b40203a2
+  The fixed-rank short survivor count, here with one true anchor.
+
+Integer-endpoint error
+For each true phase/anchor mark use t=(z-z0)/1080, M=qQ and its actual
+inverse address zeta. The exact geometric-sum term for either literal
+endpoint equals the continuous term plus e(-h f/M)/M times the pole-
+subtracted factor in (1), up to the endpoint sign. That factor and its
+h/M derivative are uniformly bounded for 0 <= f-T <= 1. At integer f,
+T=f for an included endpoint and T=f-1 for an excluded one. This
+retains the actual atoms in the exact identity.
+
+On each of the two contiguous sign intervals, summation by parts in h
+gives min(X^(-1/6),1/dist(f,zeta+M Z)). This is an estimate of the
+combined signed rounding over the interval, never a sum of absolute
+values of its individual modes. When the nearest marked integer lies
+within c0 sqrt(X), choose c0 small enough that the norm derivative in
+t stays comparable to sqrt(X). Put D for its norm distance from the
+endpoint. The original signed row weight has absolute upper bound
+(1+log L)/L, and the survivor count in widths D>=H is O(D/q).
+The near interval D<=H and each dyadic shell cost
+O(sqrt(X)*(1+log L)/(qL)) per anchor. A physical survivor determines
+its row, mark and true anchor; the two edges and two signs only give
+constant multiplicity. There are O(L) shells and sum_q 1/q=O(1/L).
+Outside that close branch use X^(-1/2) pointwise and the actual
+O(X/L) total weight per anchor.
+
+To restore Q/d not dividing h, subtract the rounding on Q/d | h.
+At a pivot and anchor this costs O((1/q+d X^(-1/6))/L), by counting
+O(1+qd X^(-1/6)) indices and using O(1/M) per mark. Sum with
+d <= Dmax=X^(1/6+delta), even if d varies by partner. Including both
+directions and cuts, a positive envelope summed over actual rows has
+uniform bound
+  E = O(sqrt(X)*(1+log L)/L + X^(1/2+b+delta)/L^2)
+    = o(H/L^2)
+because delta < 1/6-2b. Holes from #3155 can be charged separately by
+their per-pivot integer frequency counts at cost O(1/M) each; one must
+not apply the contiguous Abel estimate to an arbitrary subset.
+
+Two-sided covariance and small offsets
+Write row residuals R_i and C_i^(d)=R_i-U_i^(d) for the exact
+complement. The pointwise sum of the absolute row rounding envelopes,
+maximized over allowable d row by row, is at most E. The averaged sum
+of absolute R_i is O(H/L^2) by positivity of the physical and
+continuous masses. For any fixed first pivot, the sum over partners
+of row projection absolute bounds is
+  O(tau(Q) X^(1/2+b)/L^2) = o(H/L^2).
+Indeed for each d|Q there are O(sqrt(X)/d) partners' pivots, and the
+per-pivot absolute row sum for each anchor is O(d/L). This bounds
+both the mean of a product and the product of means. Expanding the
+two-sided replacement therefore costs at most
+  O(E H/L^2+E^2).
+Since the rounding envelope is positive row by row, the same argument
+works on a fixed subcollection of ordered row pairs.
+
+For a fixed row on either side, the four tests |s|<=X^(2/3-eta)
+give at most three intervals in the opposite top norm A', each of
+length O(X^(2/3-eta)); a0'(A')=1-36/(A')^2 is bounded away from zero.
+Top multiplicities are X^o(1). At each real start, the physical mass
+summed over actual anchors at one top is O_b((1+log L)/L), since the
+two bulk strips contain O(1) integer shifts and each hit has O_b(1)
+anchors in the dyad. The continuous mass has that same upper bound.
+Thus the small-offset absolute R-by-R covariance is paid by
+  O(X^(2/3-eta+o(1))*(1+log L)/L) * O(H/L^2).
+The projection terms on this row mask use #3150's larger absolute
+allowance for all pairs, including R-by-U and U-by-U. The #3150 proof
+uses sums of absolute row bounds, so it remains valid after the mask.
+Its allowance is O((H X^(1/2+b) log(2Dmax)+Dmax X^(1+2b))/L^4).
+This establishes the claimed small-offset excision in the exact
+covariance for any fixed inherited eta>0.
+
+Near-stationarity and independent check
+For opposite signs the derivative is beta1/(2 sqrt(t)) times
+1-sqrt(r^2 t/(t-s)), where r is the ratio of positive endpoint
+coefficients. Rationalization gives the published affine numerator
+(1-r^2)t-s. The single zero (apart from the identically zero case)
+and the off-stationary estimate follow by the stated derivative
+bounds. Variation of the target frequency center has the factor
+Delta*|s|/X^2. Spacing of different prime-labelled reduced fractions
+is at least 1/(q'q''), whereas integer fractions from q'|h' can repeat
+across all anchors. Neither count estimates their marked amplitudes.
+
+The independent checker uses a different primitive pair of Gaussian
+rotations with x=3y-229, and scales X=w^288 at fixed b=1/144,
+beta=1/96. Distinct true split anchors grow in [w^2,2w^2), while
+the norm mesh is O(sqrt(X)) at the chosen target. It checks both
+native phases, distinct pivots and actual CRT marks, survival of
+two active private frequencies, and all four offsets at |s|~H.
+The exact rational derivative enclosure is 4096/X uniformly on
+the interval of length X^(7/8). The modulus of the normalized
+integral for a single such opposite-sign pair tends to one.
+At the four checked scales the bit lengths are 809, 997, 1178,
+and 1303, with anchor pairs (53,61), (137,149), (293,313), and
+(541,557). The checker confirms the nonempty marked residue
+conditions; it does not require either actual marked integer to
+sit at a disk edge in that resonance fixture.
+
+Scope
+Use the inherited beta/2<b<beta range explicitly in the index.
+The excision pays full sharp row covariances and the rounding
+replacement pays its error against full complementary partners.
+The proof does not give that same payment against arbitrary partial
+spectra. In particular, a packet-by-packet deletion using the
+small-row estimate would require a partial-partner envelope or a
+separate estimate for the mixed packet terms. The surviving
+opposite-sign pairs obstruct termwise savings from start integration
+alone. There is no lower bound inferred for their aggregate signed
+sum. The full critical covariance and the every-start Boolean lower
+bound remain open.
+
+Exact local replay:
+  python3 -I -B A303656_Wave434.py a303656-gap24-critical-endpoint-stationarity/PROOF.md
+
+Official [#3162 frozen initial head](https://github.com/Samsen879/a303656/commit/e56875afd10256632917a6b94893004bc860b581) fixes the inherited sector and adds the corrected #3155 dependency link. The independent checker has an optional pin for the producer proof before these editorial additions. Run without arguments for the standalone finite controls.

@@ -1,0 +1,113 @@
+A303656 independent theorem index | Wave 438
+#3175 original D13 same-key lower-phase transfer
+
+Result
+Verified the exclusion of (1268081,17) at each of j=1 through j=7
+for receiver 1694572635 on the original fixed-U, low-s qp3,
+positive-R / negative-L / high-t bridge. The j=8 exclusion
+is inherited. No other key is excluded here. Frozen main
+21ca85cc4eb2058ea165ceedabeb60425532a54d.
+
+Immutable source pins
+#3175 2cb6ce779785bf0f99807fb88be72e2071fcf343
+  analysis/d13-1268081-cross-phase-unit-transfer
+  README.md SHA256 1a5ea28530f2c113f33b0fdb9468402aeacf66ecb56aa93785262c5adea4f2bf
+  replay.py SHA256 03c87ffae15ca2fb042cd0943440ce37f9b482f5b8a46a085adc6bb50620ef26
+  receipt.json SHA256 f2091173817da7c8ba31869e1f64e7d42d0eb1f3d6e26a2d3f86f6c07e028e55
+  Exact Git blobs include proof receipt 724d57d59f410237e83b5a0efaad5722ac7b66bb
+  and public manifest 1b6f76f6f9670d9c9ec29ffb6ce496dd116ebc61.
+#3170 bd6de26c4293dbe64a3cabf44a4d06ecbd4e5f1c
+  D13_qp3_j8_one_key/receipt.json SHA256
+  d80f1e0a7f5d20868e61d3bfeaf472954b43e11279bf40ce0c387d32814efa01
+#3158 lower-phase transfer receipt SHA256
+  04534d344c217d195b61535a768e7f7de2c750a2ad05261ac1a025be6ea7d93b
+Native cross-phase projection / stocks SHA256
+  c8acb8bc6d25649ef675b1440c2492b2682932b04f356320e848098dbe07c144
+  4cb1119d4a020b7610ef6ba7f856a23a6bff0769622f1d2ddfd2bd3b38822eaa
+Other native and inherited-fold inputs are pinned inside the checker.
+Its receiver reconstruction reuses the independent Wave 435 arithmetic,
+SHA256 18ccaa8f96f42b31b108f68acd2bf381c6b10186c87075d2c476f2b966674385,
+without calling any producer replay.
+
+Original signed domain and independent reconstruction
+E=56058380892492385900239193496496497.
+Closed u bounds: 107964961121602426437934 through 110286894176241028509375.
+The apparent sign difference is real: e=17 mod 32 but E=17 mod 32,
+so u=1 mod 32. At 17, E has valuation one for this key; the checker
+cancels the factor before reading the two normalized square residues.
+The 19 read is a unit read. For all eight phases it reconstructs
+the ten state bands with literal period 10336*3^(2j+1). It checks
+the original inclusive heights and the signed shell at both ends.
+The fixed prime floor and inherited stock support, together with
+F*B^3>EU and E<EL, reduce the residual to one or two primes.
+The original archive compatibility tests rule out every singleton
+and every allocation other than (30,31) and (31,33).
+
+The genuine (30,31) orientations fit the earlier complete block-30
+unit lane, and six bands of (31,33) fit block-33's earlier same-owner
+ceilings. The block-31 residue at this key misses its older
+56849 mod 93024 lane. The four live states 58, 96, 210 and 248
+keep both (31,33) size orientations. The checker independently
+binds their ordered digest, and checks the inherited block-30
+partition and the block-33 unit aggregate and lane partitions.
+
+For each remaining band the smaller/larger residues are obtained by
+testing finite class lifts on the common period 279072. The
+block-33 prime is 1 mod 16416. The block-31 prime is 1 mod 323
+and reads the product's mod-9 and mod-32 residues because its
+partner is 1 at both. This gives three possible 31 lifts and
+seventeen possible 33 lifts; direct product congruence picks the
+compatible pair. The checker clips each smaller-factor interval
+by its own band's closed product range, stock floor, opposite
+slot cap and strict p<q, using a monotone index bisection.
+It reassembles all 40 smaller-factor lanes from the resulting
+per-band intervals. The reconstructed j=8 lanes match the old
+unit receipt exactly. The old 10 tile intervals, their numeric
+unit gcds and complete-lane product hashes are checked without
+regenerating their factor addresses.
+
+Same-owner unit transfer and the shallow exception
+Any prime dividing a target progression term in a covered stock
+would divide the product for the same owner. Therefore the
+numeric progression containment test is sufficient, with the
+same owner, divisibility of periods, congruence and both interval
+ends. The four stock-33 lanes transfer at j=1, with one shortened.
+All five lanes at every j=2 through 7 are covered by j=8.
+
+At j=1 the correction factor is 10 modulo 27, making u=4 mod 27.
+At later certified depths the factor is 1 and u=22 mod 27.
+Block 33 is 1 modulo 27, so block 31 must carry that difference.
+The old smaller block-31 class is 124033 mod 279072; the new
+one is 217057 mod 279072. The difference 93024 is not a multiple
+of the lane period. A transfer that ignores depth would miss all
+126,727 shallow block-31 terms, even with both old endpoints intact.
+
+An actual j=1 state-58 numerical pair is
+  p=296728823425, q=363850708321, owners (31,33).
+It obeys the literal signed product class and height, while the
+smaller factor is outside the old block-31 unit lane. Its N mod e
+is nonzero, so it detects a failure of coverage without claiming
+an actual solution. The published secondary control (193,1),
+state 2, is checked at those two depths only. Its phase residues
+modulo 432 are 1 and 289, and (32,33) occurs only at j=1. Its
+literal numerical pair also fails division. No other key is scanned.
+
+Numerical verification and counts
+j=1 has 633,638 terms, of which 506,911 transfer. Both published
+tiles of the 126,727-term new lane were independently computed
+by reversed scalar modular multiplication against block 31. The
+old source/target engine code was not used. Both residues agree
+exactly with the pinned receipt and have gcd 1. Removing the
+last tile leaves exactly [65536,126727), including the 61,191
+terms of the shortened tile. Relabelling the new tiles as block
+33 leaves the whole [0,126727) block-31 gap. At each j=2
+through j=7, all 633,639 terms transfer. On the pinned 592-window
+ledger the seven exclusions give 123 nonempty excluded, 40 empty,
+429 unresolved; the j=8 row stays fixed.
+
+Reproduction
+  python3 -I -B A303656_Wave438.py \
+    D13_j9_mixed1268081_sparse_work D13_qp3_1268081_phase_transfer \
+    D13_qp3_j8_one_key D13_qp3_lower_phase_transfer A303656_Wave435.py
+The local receipt matched the exact public head's receipt hash.
+No GitHub writes, no old lane regeneration, and no new key scan.

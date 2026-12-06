@@ -1,0 +1,125 @@
+A303656 independent theorem index | Wave 436
+#3166 signed bounded-difference critical endpoint packet
+
+Status
+The bound O_epsilon(X^(19/15+2b+epsilon)/L^4) holds for the stated
+isolated packet with inherited beta/2 < b < beta < 1/87. It gives
+o(H^2/L^4) for sufficiently small epsilon. No independence
+assumption is needed at shared pivots. This does not resolve the
+whole critical covariance, the every-start Boolean lower bound,
+or a packet allowing anchor-neutral modes or unrelated indices.
+
+Immutable source map
+#3166 82e3ff5492efec9d267f3dbbf3ee6c2ce4069a6a
+  analysis/gap24-signed-near-stationary-bounded-difference/PROOF.md
+  SHA256 4af9a4612bd44797474b4403108df352bcbbd0f77fd3b3c17dbb57dd805ee335
+  Repository root tree 764a3be7112e68ad680d70d8299a807306974572
+#3162 e56875afd10256632917a6b94893004bc860b581
+  SHA256 07a0283dbf9fce6c11c0efd577401a4e12821f9c06acf7a406092e137b5461e1
+  Literal endpoint decomposition and exact atom convention.
+#3150 55b1e9a1e56841a721e6e982fd326a1be29ae2c6
+  SHA256 2099df57f9ae0d28bfc7360f883b822f445df0b4f124d54baedf0b29d27c03f0
+  Exact common-mode deletion Q/d | h with private anchor digit retained.
+#3145 879ae7b229c4e38abbaaadb4b91383475042ea5d
+  SHA256 083712148c1d25c378e3f1a51af275ddfbf863131ea4f90a26cf0eb33f48f3cd
+  Native retained pivot/anchor domain, fixed sector and marked weight.
+#3155 fd6392849e4a26083553d5c20b7aa9f998251345
+  SHA256 128aca6bad4b120ec9c5b0ce8bc6647e528014fdd44c8a7be15b2b091101a31a
+  Optional prior narrow-band count, with inherited range explicitly
+  recorded at d2d8a157f5fbbc8291f714800bba4999ac0cdcdd.
+No repository changes. Exact packet proof and #3162 bytes checked;
+prior physical results are used as pinned premises.
+
+Grouped signed amplitude
+Put K=X^(1/3). For fixed rows, both marked residues, private residues
+r,r', and bounded offset ell, the absolute indices are q*k+r and
+q'*(k+ell)+r'. The bounded-difference condition is independent of k
+in these coordinates. Before deletions the k set is an interval.
+The true private digits remain in the k-independent phase. The
+coefficient of k involves the original zeta/Q and zeta'/Q' and the
+two real endpoint positions. The opposite curved signs and
+|A'-A|=O(H) leave an offset O(1/K) from theta0. This gives the Abel
+bound min(K,1/||theta0||)/(q*q'*K^2), up to a fixed constant. For a
+distance >2C/K use the triangle inequality for distance to an
+integer; for the remaining distances use the trivial K. Hence this
+step is valid even at genuine resonances.
+
+Composite inverse box
+For fixed first row, both pivots, and the actual second digit z0',
+the correct congruence is
+  u'*(zeta' + z0' * inverse(E mod Q')) = -6 * inverse(E mod Q') mod Q'.
+The modulus is the entire Q', and it is coprime to E=1080. The
+right-hand side is a unit. Thus the shifted inverse coordinate is
+a unit. The unshifted zeta' need not be. Retaining the complete
+single-modulus equation is what handles shared primes and powers;
+there is no product of independent densities at shared moduli.
+
+For a translated W-by-W box modulo n, use g consecutive grid cells
+on each coordinate with g comparable to (n/W)^(1/3). Two of g^2+1
+multiples give t<=g^2 and signed representatives b,c of size
+O(n/g). For every original solution, v=t*x*y+b*x+c*y lies in one
+class modulo n in an interval of length O(t*W^2+n*W/g).
+There are O(1+W^(4/3)/n^(1/3)) possible v. For nonzero
+t*v+bc, the integer factorization (tx+c)(ty+b)=t*v+bc costs
+n^epsilon. If one factor is zero, the original unit condition
+makes the other coordinate unique in a box of width <n. In fact
+for the chosen 0<t<n a zero line contains no original solution:
+a zero factor would make n divide t times an original unit.
+Multiplying by a nonunit t is used in the forward direction only.
+The checker supplies an explicit false solution of its converse.
+
+With the second angle at least X^(1/2-1/30), the top-norm
+restriction gives u' an interval of width O(X^(1/5)). The
+resonance band ||theta0||<=D0/K places zeta' on a circular interval
+of width O(D0*X^(1/6)), using O(D0) inverse boxes of width
+X^(1/5), including circle wrap. Each costs X^(1/10+epsilon).
+The dyadic K/D0 factor cancels the O(D0) box count. For the small
+corner the row-pair count is O(H X^(1-2/30)); fixing Q,u,u'
+gives O(H/sqrt(X)) possible Q'. Both calculations give 19/15
+before the two anchor exponents. The amplitude counts are made
+before the upper bounds on the original Brun weights. There is
+no replacement of those signed weights by fabricated averages.
+
+Three packet-local error checks
+(1) Projection. The congruence q*k+r=0 mod Q/d is one k class
+because q is coprime to Q/d. Per private labels and ell the deleted
+count is O(1+K*d/Q) on either side. O(XH) row pairs give a charge
+X^(1+delta+2b+o(1))/L^4. The separate #3155 holes cost
+X^(1+1/12+2b+o(1))/L^4: each deleted h has only O(q') matching
+indices under the bounded-difference test. No cancellation on
+an arbitrary set of holes is assumed.
+(2) Exact rounding. Each individual rounding error is O(w/(q sqrt(X))).
+The O(q*q'*K) bounded-difference index count per row pair and a
+critical amplitude w'/[q'*K] give X^(7/6+2b+o(1))/L^4. The
+rounding-by-rounding bill is smaller. Averages obey the same
+pointwise majorants. This uses individual coefficient rounding
+and preserves both atom conventions, independently of #3162's
+whole-corridor transfer to the full covariance.
+(3) Centering. The masks are independent of the real start Z.
+Each smooth endpoint has monotone derivative of size comparable
+to 1/H, so each mean costs O(H/Delta) times its amplitude. The
+product-of-means bill is O((H/Delta)^2 X^(4/3+2b+o(1))/L^4),
+at most X^(29/30+2b+o(1))/L^4 at the permitted minimum Delta.
+For the mean of the product, the grouped k estimate is pointwise
+in Z and can therefore be averaged without an independence claim.
+All three errors fit the power margin.
+
+Independent checks
+The standard-library check uses two translated boxes at composite
+n=13^2*17 and recovers both solutions in each by a separate inversion
+enumeration. A nonunit multiplier produces a spurious pair of units
+unless the original congruence is retained. The native adverse rows
+use anchors 61 and 53, common pivot divisor 169, and phases 73 and
+181 separately. All four true anchor lifts on each side have
+unshifted zeta=0 mod 169. Their translated inverse coordinates
+are units, and the two selected non-anchor-neutral frequencies
+survive the global common-mode deletion. This explicitly defeats
+the shortcuts of requiring zeta itself to be a unit or assuming
+independent uniform shared digits. Each phase also gives a genuine
+literal disk atom in the physical height interval, with exclusion
+at the start and inclusion at the end, and an exact grouped
+signed-character identity at the paired cut.
+
+Reproduction
+  python3 -I -B A303656_Wave436.py [optional path to the pinned #3166 PROOF.md]
+The independent check was run against the exact GitHub source bytes.

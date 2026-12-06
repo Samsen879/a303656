@@ -1,0 +1,117 @@
+A303656 independent theorem index | Wave 373
+
+#2916 verified at 0dd80953b6d25a2c67ffbdf1c83ac5e0a4af7d56,
+ordinary source subtree a14acf69f0fe47f59120cff15a249a8c5e0745ce.
+The direct assembled antecedent #2911 is
+88bb4741e99d2fbc7ddd538653e12347e487d74b, ordinary source subtree
+c4601aa2e045a2a94eb63378ef2c321b0424aee4. Its clipped geometry
+and signed endpoint inputs are #2905 0b4ecfac7ffad59610e327ef150637c4522e46ae
+and #2901 abcad7c9f7f7648eae00bb44e38af6c96dec5b22. Priorities
+#367, #356, #693 and #765-774 retain attribution and scope.
+Frozen main is 21ca85cc4eb2058ea165ceedabeb60425532a54d.
+Wave 363 remains held.
+
+For mandatory type factor f=2^b*3^i*5^k the extra read is legal only
+for divisors r with 13|r, which force congruence modulo 13f. I
+recomputed both complete-axis joint laws from native exponent states
+at lcm(120,13f), all positive source heads, and both opposing clock
+errors. The source kernel remains the original mandatory type. For
+target 268 with phase 28, the positive c=1 mod 4 residues modulo 13
+are {1,3,9}. At d=2 the required residue 9 hits, while at d=4 the
+required residue 7 fails in the same source phase. A separate
+countercontrol conditions the actual target on phase 28. The joint
+cell (12 modulo 16, 4 modulo 13) has probability 0, against 1/12
+from independent marginal reads. The cell (12,0) has probability
+1/6, against 1/12 from independence. The same d controls both
+residues. The shifts 8 and 34 give a genuine unequal gap 26 with
+integer availabilities 667 and 701 on the two cuts at X=2803/4.
+The dyadic lift control also passes: 3^4=81 generates every lift of
+1 mod 16 at 2^e, so that lift alone cannot improve the same-phase
+screen for the mandatory factor 16.
+
+For the marked family write r=13f*n and let n avoid only the
+primes forbidden by that type. This includes all powers of 13.
+Inclusion-exclusion bounds the counting error by D=2^s when s
+primes are forbidden. At a=4096/(13f), b=2^255/(13f), the endpoint
+and partial-summation errors total at most 2D/a before dividing by
+13f. The directed lower reciprocal mass is therefore
+L=max(0,delta*(56/81)*(255-12)/(13f)-2D/4096).
+The first two positive atanh terms give 56/81<log 2. Exact finite
+reciprocal controls cover both integer floors including a<1.
+If U bounds the total reciprocal mass and L bounds the marked mass
+from below, the safe per-type coefficient is
+(U-L)*K0 + L*min(K0,K13) before the positive typed scalar.
+The lower direction is essential. On (4096,4097] the exact
+total for type (0,0,0) is 1/4097 and the marked mass is zero.
+With cost 5 and a putative marked saving 2, substituting the valid
+marked upper bound 1/4097 would undershoot the correct charge by
+2/4097.
+
+Exact marked lower masses and weighted-savings intervals at B=227626.
+The saving intervals use units of 10^-18.
+
+ type       reciprocal lower L    weighted saving
+(0,0,0)     57279/16640           [44840082325,44840082326]
+(0,0,2)     28347/166400          [1018289574,1018289575]
+(0,2,0)     57149/99840           [6314857233,6314857234]
+(0,2,2)     27697/998400          [47095392,47095393]
+(4,0,0)     14271/33280           [10552270622,10552270623]
+(4,0,2)     6843/332800           [0,0]
+(4,2,0)     14141/199680          [2929045763,2929045764]
+(4,2,2)     6193/1996800          [12063170,12063171]
+
+Factoring the first nonzero coefficient of K0-K13 and bounding
+remaining inverse powers at B=2^17 gives a strict positive sign
+throughout the screened range for seven types. For (4,0,2) the
+difference is strictly negative even with a positive marked lower
+mass. The minimum keeps the old coefficient for that type.
+
+Directed enclosures in units of 10^-18
+
+ B       support ledger room         finite quotient comparator
+227625   [-2520950,-2520949]          [6247570247585,6247570247586]
+227626   [9110544,9110545]            [6247680521517,6247680521518]
+
+At the passing integer, the old near charge is
+[1699547706529,1699547706530] and the new near charge is
+[1633834002447,1633834002448]. The first moment, signed comparator,
+order, transient and far bounds are carried. Only the positive
+direct weighted near charge changes. Its directed bound is a
+nonnegative combination of decreasing coefficients and their minimum.
+The former #2911 adjacent support thresholds 233280/233281 replay
+with the screen disabled. The q=17 analytic guard and the q=18,19,20
+block starts check, followed by the unchanged q=21 bridge.
+
+For every real X>=2^227626, each of (0,floor X] and
+(floor X,floor(2X)] has strictly over 86.8% represented within
+8 mod 60 and a strict improvement of its actual finite weighted
+quotient. The class denominator stays floor((U-8)/60)-floor((L-8)/60)
+and moment width is W=U-L. The certified lower fraction at B=227626
+is in [0.868000003488421936,0.868000003488421937]. The adjacent failure
+is for this sufficient ledger. The #2901 comparator-only onset
+2^182299, global s=65 density result, and pointwise conjecture keep
+their separate scopes.
+
+All 14 public increment blobs matched Git hashes. The exact assembled
+#2911 tree passed all 88 manifest hashes. The #2916 overlay checks 95
+files, including five predecessor aliases, and the fresh standard-
+library replay matched the published 18,067-byte transcript. The
+independent calculation extended the already audited Wave 372 native
+clock and endpoint machinery with the new reciprocal and sign logic.
+It rebuilt all eight local payments and matched 31 directed enclosures.
+It did not import the new producer verifier.
+
+SHA-256 assembled #2911 manifest
+5df9c6726928678c201aa7a112e2233c1c51d0a982bea7d593f706ec67b6cabf
+SHA-256 assembled #2916 manifest
+be2f2f0a4c1e8956616aea52c69fe9da9023fb2e6e011e233b83e6eac21617f7
+SHA-256 #2916 public and fresh replay
+0539d92beeb1f5300032cb4b8f27711e812f7a817300fcf0e4fc83d182ee47e0
+SHA-256 independent checker
+4104c2ed4606422021cee28da8b393052e83b3d9fc2d57864504fc7cf945e61a
+SHA-256 independent scratch transcript
+3e995884cc29820456c57dcb406ef6b91c758f49db4c54bf260416c7e9c16f55
+Local replay entry:
+python3 -IB -u wave373-input/independent.py wave364-input wave370-input
+
+Plain-text delta. No raw native scans, archive writes, or GitHub edits.

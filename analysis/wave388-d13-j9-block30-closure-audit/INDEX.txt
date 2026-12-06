@@ -1,0 +1,120 @@
+A303656 independent theorem index | Wave 388
+D=13 fixed-U signed j=9 (1,17), block-30 smaller-factor closure
+
+Result
+#2984 closes the block-30 smaller-factor allocation in this fixed
+signed window. All 65 receipts partition the tightened index range
+[0,68287915804), and their numeric fold has gcd 1 with block 30.
+The earlier #2968 block-31 smaller-factor closure remains in force.
+Block 33 is still open, so the original signed (1,17) window remains
+unresolved. This does not change any density or onset claim.
+
+Immutable public intake and raw-free replay
+#2984 588da7b3ceb1565da717af69d9551723bcea9454
+  analysis/d13-j9-block30-smaller-factor-closure
+#2980 15e4f72199a70dda3013a99d17bf88fdc5bd7acc
+  analysis/d13-j9-block30-next-24-factor-tiles
+#2970 10a2a9e0ce9a819e3313f1cb858e61da430aa4ff
+  analysis/d13-j9-block30-first-tile
+I fetched and fingerprinted all 99 changed ordinary public paths,
+35, 57 and 7 respectively, at those commits. The manifest SHA-256
+values are:
+  #2984 e5dcb3b2351bdf48188b28432f54dd658e57c16d6a174baf0906c056bd7838d2
+  #2980 2696b86e756f61efd7e7e0034a16767335e1d7658982b6052b2921d87fb8c6cc
+  #2970 5c5b79e0bfdf75708db39811b58bd5513c785b3c7876daacc5cee77348771457
+I assembled the closure with its public assemble.py and only the
+pinned #2980 ordinary files. The 84 manifest entries in the output
+matched both the manifest and their exact public source bytes.
+Standalone #2980's 56-entry manifest and both its cold folds passed.
+The assembled #2984 normal and shortened-omission public replays
+also matched byte for byte. These four cold folds, and the separate
+65-receipt checker, needed no raw stock or projection archive.
+The carry-in first receipt matches the public #2970 tile verbatim.
+
+Exact #2970 tightening
+The endpoint audit is a separate arithmetic check. It used the two
+named, hash-pinned phase and route JSON members to reconstruct the
+signed progression and its 2304 aligned residues, plus the verified
+#2968 block-31 fold. It used no native clips or factor-product run.
+Here e=44207255603145529268429377537*x*y, with signed u=x*y in
+[136908315864042726528473562257,139852715053901899646028895601]
+and u congruent to the lower endpoint mod 37192366944.
+Block 31 imposes y=56849 mod 93024. The verified block-31 unit fold
+covers that class through 373968869086193, so the next allowable y
+is 373968869179217. The aligned mask SHA-256 matches
+7e3454f18fd33f81c5f9fa5fcd6783d5b5019cdc278280d20ceaba22185d8349.
+
+For each candidate ceiling b, any x>b forces y<=floor(U/(b+1)).
+I independently checked every such y in the true cofactor class,
+solving d*y*k = L-y mod 37192366944 for the index of x=1+d*k,
+then applying both physical cuts, x<y and the original aligned
+mask. The block-30 cutoff has 7151 columns with three signed-CRT
+pairs above the claimed ceiling. All three fail the aligned mask.
+Block 33 has 7476 columns, of which 4984 are CRT-incompatible.
+The two signed-CRT pairs above its ceiling both fail the mask.
+The next y column already makes y*(b+1)>U in each case.
+The published lower and upper witnesses pass the necessary tests.
+
+block  step   first           old last         tightened last    count
+30      5472  296728551649    373968869095009   373968203825665    68287915804
+33     16416  296728557121    373968869089537   373968173576449    22762636759
+
+The tightened hull removes 121577 addresses from block 30 and
+42368 from block 33. This is the exact hull for the stated necessary
+arithmetic tests. The witnesses do not establish primality, stock
+divisibility or either original signed integer-square condition.
+
+65-interval audit and shortened omission
+The independent checker recalculated each inclusive factor endpoint
+from p(i)=296728551649+5472*i and its half-open index interval.
+The 65 individual endpoints and numeric hashes are in independent.log.
+The partition is one degree-16384 interval, 63 full degree-32768
+intervals, and the final shortened interval. The 17 earliest
+receipts reach 17448304640; #2980's next 24 reach 43218108416;
+the 24 #2984 receipts complete the range. The 1351-bit committed
+modulus passed the exact primewise order-2736 tests.
+
+I checked 325 canonical numeric residues and their gcds, 650
+independently evaluated scalar seams totaling 12766776 counted
+terms, and every four-class numeric retile identity. The coverage
+and gcd folds for the 17 carry receipts, #2980 normal and omission,
+and #2984 normal and omission all match public bytes. #2980's
+tile-12 omission reopens [30333206528,31406948352) in addition to
+its then-open last gap.
+
+The shortened tile 23 covers [67914170368,68287915804), with
+373745436 addresses from 371923068805345 to 373968203825665
+inclusive. Its primary has 11405 full groups of 32768 and a
+26396-term tail. Each of the four disjoint classes has 93436359
+addresses, 5702 groups of 16384, and a 14791-term tail. Dropping
+this tile preserves the other 64 receipt rows exactly, reopens
+only its own interval, and sets the whole-branch gcd to null
+even though the remaining numeric product is still a unit.
+
+One bounded C++/GMP spot check reran the shortened primary only,
+using the pinned #2980 source with a 384 MiB limit and 30-second
+timeout. The full numeric residue, exact shape, gcd 1 and both
+seams matched. Other interior products were taken from their
+authenticated receipts. Their retile uses the same engine under
+a different partition. No full branch or native engine rerun was
+performed. The mathematical exclusion is the unit argument:
+a prime in an actual qualifying block-30 smaller-factor slot
+would divide the progression product and the block-30 modulus.
+
+SHA-256 evidence
+whole numeric fold aa87cec1c6680590b71d7636e2f4ff9dcbc3500479af11978e3e4ee7dfb2e354
+public #2984 full fold 0f96e242d239f9260adeeb20b594ff89efa262d5b597ccc5f29104e6dec55ce6
+public #2984 omitted fold d103bce1c855b401b60e8ea735a2fd54936e32cf4adada8b68d5bcb55143070e
+public #2980 full fold a1aa7cffc694e9b7289df6d7ee2184dc239b7c383d0c2254ea3c66fa76c5d605
+public #2980 omitted fold e35dd2d723bc61e4f4e6070725d60a602f8edef027629e49c153699b98621ba2
+shortened primary a0ff44104349e0eea2c1348863d5565c1c824c890daf302def179d94f645ab75
+source-pins.txt 36f4166250af6de6c82d2144fab2e207acc8545a60bf46fdbe740c2fb28cb26b
+check_bounds.py 58ff4e426d6d340a20841cf62dcaaa65943c1d1d78d8d4d5e5b8be35df777e67
+bounds-replay.log 8dae3bfe57f60328718c7e204f60ea69f859de0a9eb644c4b7027885a0895ed9
+check_receipts.py 5066b0f292f5e5eec32c15a1b0cee0a67fcdbf639383e069c6b73416c110d205
+independent.log 1e0c40bfec7d2925bc94f688788bb7f23bc30939792581a0d55f4bfc3fef50ab
+spot.log a11cd84f953591fbc3735b0556b0d1cc740a1f10deefd4742fb4985d0a152700
+
+Replay with python -IB wave388-input/check_receipts.py (public inputs)
+and python -IB wave388-input/check_bounds.py (named sealed members).
+Priority chains #367, #356, #693 and #765-774 retain their scopes.

@@ -1,0 +1,21 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+block 29: terms=1728039 batches=1688 first=2449 last=4230239473 successor=4230241921 transfer_factor=15144134338488199130133332364930728737 archive_digest=89ce63659cd79a3c229fefff628ac27b32db73f120984bc5abcac7d230ed7524 current_residue_sha256=607ca2298a9cf26d04b9d2106adc454f6227583dffd76c2689b67a506882fb5a
+block 30: terms=1546140 batches=1510 first=2737 last=4230239041 successor=4230241777 transfer_factor=1 archive_digest=6bffaebbdb21fb76138b9686a81c7b7cbb2572be6b6c1f7d3dc32b8c0421cace current_residue_sha256=5b4c5d0cddaa7bdc8085560bc703a90c04cbcc5bf7553f5896c2187de37a932c
+block 31: terms=818545 batches=800 first=5169 last=4230240561 successor=4230245729 transfer_factor=1 archive_digest=99f621138e874aa5518874f929cea14d91e227be91d8b699f8d01c995eb48fae current_residue_sha256=08a5e2be176b185ff3661bfdf259aced77b6e3a009e12d3776e9395d658ee599
+block 32: terms=576013 batches=563 first=7345 last=4230239473 successor=4230246817 transfer_factor=55432752090077377 archive_digest=3ae43c86f78bb7376ccb700013d8d7d2df65c7569e2e898b9535978275f3c51e current_residue_sha256=233a498741e9b2726e410517492a1812582f84c04045a954a700aa04b2628236
+block 33: terms=515380 batches=504 first=8209 last=4230239041 successor=4230247249 transfer_factor=1 archive_digest=f24987cf834630f6f9b74a932f8540b88c31c8cbb0753e41f98ffc005f79fe4b current_residue_sha256=12b9fbce2dcb33a20207b6935fc042f9c326e91b9355b7a0071afe613aae7c39
+block 35: terms=90949 batches=89 first=46513 last=4230219889 successor=4230266401 transfer_factor=1 archive_digest=043454ea9303e6323663b96e60e9e04cd64c963c1b8a4b19456bfacc62855881 current_residue_sha256=114187748d701a19a563c0b7fddd6d82633d05fa46f723dea1ee54cd976cbc68
+block 35 raw control: 3650447809 divides raw stock and is a unit after both reductions
+Inherited floor kernel checked for block 35
+Inherited floor kernel checked for block 33
+Inherited floor kernel checked for block 32
+'D13PrimeFloor.inherited_source_threshold' does not depend on any axioms
+'D13PrimeFloor.inherited_of_power_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.inherited_of_candidate_block_floors' depends on axioms: [propext, Quot.sound]
+'D13PrimeFloor.inherited32_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.inherited33_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.inherited35_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.inherited_for_original_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13PrimeFloor.inherited_omission_control' depends on axioms: [propext, Quot.sound]
+'D13PrimeFloor.inherited_raw35_control' does not depend on any axioms
+Lean 4.28.0 checked three inherited lanes and audited 9 declarations

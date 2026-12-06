@@ -1,0 +1,38 @@
+Controls.lean: OK
+D13J9.lean: OK
+Fermat.lean: OK
+IntervalChain.lean: OK
+ModularFold.lean: OK
+OrderBridge.lean: OK
+PrimeSupport.lean: OK
+ProgressionExclusion.lean: OK
+README.md: OK
+lean-toolchain: OK
+replay.sh: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'SmallerFactor.ExactWindow.address_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallerFactor.smaller_address' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallerFactor.term_mem_clip' depends on axioms: [propext, Quot.sound]
+'SmallerFactor.no_factor_of_reportUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallerFactor.distinct_of_coprime_blocks' depends on axioms: [propext, Quot.sound]
+'SmallerFactor.exclude_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13J9.signed_root_of_archived_root' does not depend on any axioms
+'D13J9.branch_window' does not depend on any axioms
+'D13J9.cap_arithmetic' does not depend on any axioms
+'D13J9.cut_to_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13J9.quotient_cut_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13J9.mod_lcm_eq_of_mod_eq' depends on axioms: [propext, Quot.sound]
+'D13J9.pivot_crt' depends on axioms: [propext, Quot.sound]
+'D13J9.signed_progressions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13J9.smaller_factor_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13J9.reportAll_iff' depends on axioms: [propext]
+'D13J9.exclude_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallerFactorControls.toy_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallerFactorControls.omitted_authentic' depends on axioms: [propext]
+'SmallerFactorControls.omitted_factor_witness' depends on axioms: [propext]
+'SmallerFactorControls.omitted_unit_but_incomplete' does not depend on any axioms
+'SmallerFactorControls.restored_complete_but_nonunit' does not depend on any axioms
+'SmallerFactorControls.native_endpoints' does not depend on any axioms
+'SmallerFactorControls.native_prefix_rejected' depends on axioms: [propext]
+'SmallerFactorControls.native_prefix_blocks_reportAll' depends on axioms: [propext]
+Cold replay passed. Audited 25 declarations.

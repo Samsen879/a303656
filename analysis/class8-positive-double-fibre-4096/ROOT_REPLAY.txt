@@ -1,0 +1,29 @@
+All three source manifests and contents verified.
+Positive prefix, joint pair budget and underlying source manifests verified.
+B in [4096,8191]: conductor cap 2^49, pair analytic sum below 2^-93.
+Exact primorial controls (758, 5779, 5783, 8190, 8202).
+B in [8192,16383]: conductor cap 2^54, pair analytic sum below 2^-339.
+Exact primorial controls (1386, 11491, 11497, 16380, 16393).
+At B=2048 this finite-support completion majorant exceeds 2^24 using the literal polynomial factor.
+Earlier block and all inherited manifests verified.
+Exact weighted cover duals, physical cuts, repeated labels and asymmetric capacity controls PASS.
+The old limiting and finite order caps dominate both cover profiles throughout q=12.
+Carried direct near cut exponents [75, 84, 78, 90, 84, 93, 87, 96].
+B=4096 original direct prefix [0.000029562094548586, 0.000029562094548587].
+B=4096 original direct repeat [0.000001678819814249, 0.000001678819814250].
+B=4096 original direct order [0.000010604001843905, 0.000010604001843906].
+B=4096 original direct near [0.000054218421637091, 0.000054218421637092].
+B=4096 original direct far [0.000002987694298705, 0.000002987694298706].
+B=4096 original direct pair analytic [0.000000000000000000, 0.000000000000000001].
+Original direct room at 86.8% [-0.000030391778134039, -0.000030391778134038]
+One-direction joint residue harmonic [0.000024421462801299, 0.000024421462801300]
+One-direction room at 86.8% [-0.000000594819298248, -0.000000594819298247]
+Two-direction positive cover harmonic [0.000021324002394393, 0.000021324002394394]
+Two-direction room at 86.8% [0.000002502641108658, 0.000002502641108659]
+Direct gain from the two-direction cover [0.000032894419242697, 0.000032894419242698]
+B=4096: direct support [0.868962937513485471, 0.868962937513485472], room [0.000002502641108658, 0.000002502641108659], pinned comparison [0.000001818668111425, 0.000001818668111426].
+B=6144: direct support [0.878912678886683848, 0.878912678886683849], room [0.000028076468940662, 0.000028076468940663], pinned comparison [0.000032475679319144, 0.000032475679319145].
+B=8191: direct support [0.883689272236784078, 0.883689272236784079], room [0.000040173275474444, 0.000040173275474445], pinned comparison [0.000040013897597548, 0.000040013897597549].
+B=8192 inherited bridge: support [0.876376507750444155, 0.876376507750444156], comparison [0.000001090162466299, 0.000001090162466300].
+Both original cuts pass direct support and the strict finite comparison for every real X >= 2^4096.
+The signed, far, repeat, prefix and order charges are carried. All stronger later floors are preserved.

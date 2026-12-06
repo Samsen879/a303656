@@ -1,0 +1,149 @@
+A303656 theorem index | Wave 402 | Dense semiprime endpoint packets
+
+Verified at fixed heads
+  #3026 1d3afeb12eea7127d5f45b18b6630e65e6e201e2
+    Turning rows Z-H<a0<=Z+H, both original endpoints
+    O_(C,theta)(H X^(-1/6) L^4 (N+L)), 1<=N<=c_C X^(1/6).
+  #3029 a5c7544a5d0cf779ea6e2ae7da4ba677259ac7d8
+    Bulk rows a0<=Z-H, both original endpoints
+    O_(C,epsilon,theta)(X^epsilon L^5(P^2+X/N)), N>=1.
+  These are signed smoothed packet estimates, separately in phases
+  73 and 181 mod 216 and for either frequency sign, uniform in
+  real X/3<=Z<=X, H=C X^(2/3), and allowed smoothing B.
+  Keep the block of all D=pq with distinct split primes
+  p,q in [P,2P], theta=beta/2, P=X^theta and v=X^beta,
+  0<beta<1/87 fixed. Here L=1+log X. The result sums the
+  magnitudes of the already signed numerator packets at each D.
+
+Projection and incidence
+  The exact coordinate is m(j)=a0+A(x+j)^2. The period 108
+  preserves m(j) mod 216. For Df=d and h=kf, CRT transfers
+  the optional prime roots to R_p(A)/p while preserving the
+  original signed Brun coefficient and the marked phase.
+  The support d<=v^29, |rho_v(d)|<=1, y_p<=1 and R_p<=4
+  majorize the optional polynomial by O(L^4). For p split
+  with A invertible, the two norm equations are
+  (A(x+j))^2=-(gA-n)^2 and (A(x+j))^2=-(gA+n)^2 mod p.
+  When A=0 mod p the linear coefficient is nonzero by
+  the determinant.
+  Mobius projection k=ell*u retains r0=D/ell; all CRT fibres
+  have exactly product_{p|ell} R_p(A) original marks.
+
+  A geometric prefix at offset delta in period 108r0 costs
+  O(108r0 min(N,1/delta)). Dividing by 108D gives the
+  1/ell factor. Nearest representatives lie within 54r0 <=
+  216P^2. At a fixed native shift j the value m(j) is positive
+  by the genuine phase, and m(j) <<_C X(1+P^4) using the
+  full quadratic displacement from the physical endpoint.
+  Accordingly only O_(C,theta)(1) primes at least P divide
+  m(j)(m(j)+24). If b_j is that number and S is the reciprocal
+  sum in the prime block, the weighted multiplicities for
+  r0 a pair, a single prime, or 1 are at most
+    binom(b_j,2), 4*b_j*S, 8*S^2.
+  This counts a common shift only after preserving its survivor
+  gate. It allows arbitrary overlaps between denominators.
+
+Turning endpoint
+  A is comparable to X and F1-F0 <= sqrt(H/A) on the strip.
+  Set F0=0 when the lower disk is empty. The common plateau
+  holds because each available scale is at least sqrt(A/B).
+  The exact sine difference on it is the integral of the two
+  exponentials from F0 to F1, with the original upper minus
+  lower sign. The distance to the projected progression is
+  1-Lipschitz, so N(F1-F0)<=1 permits the envelope to be
+  anchored at the actual upper radius with a constant loss.
+  Summing at unit-spaced j gives O(1+log(2P)/N) per row.
+  Multiplying by N(F1-F0), L^4 and O_C(H) rows proves the bound.
+  At N=X^(1/6-theta) it is o(H/log v). Up to X^(1/6)/L^7,
+  sum N geometrically and the additive L across O(L) bands;
+  the total is O_C,theta(H/L^3+H X^(-1/6)L^6).
+  A shortened final band obeys the same prefix bound. These
+  bands are retained at B=H/log log X.
+
+Bulk endpoints
+  Use each exact endpoint separately in the bound. The fixed
+  Lipschitz cutoff divided by xi has sup-plus-variation O(1/N)
+  on its support, even for a truncated band, since N/lambda<=20
+  for a nonempty packet. Thus the normalized envelope becomes
+  ell^(-1) min(1,1/(N delta)). If delta<=w, the literal
+  displacement is bounded by 2*sqrt(A R)*w+A*w^2. For w<=1
+  this is O_C(Xw). The signed ordered two-square coordinates
+  recover the shifted matrix, its canonical row, and j. Summing
+  integer values in the 2^omega(r0) survivor classes, with
+  representation multiplicity X^epsilon, gives
+  M(w) << X^epsilon(P^2+Xw). The linear term retains ell*r0=D,
+  so its sum over the block is O(Xw) before the divisor loss.
+  For 1<=w<=216P^2 the pooled bound and O(X) rows give M(w)
+  << Xw. Far norms can exceed every fixed multiple of X.
+  In the stated construction j^2+1=0 mod D and |j|>=sqrt(D-1),
+  so the actual displacement on the bulk row is Omega(XD).
+
+  Starting at 1/N, the constant P^2 term sums geometrically.
+  The two linear contributions pay O(L) dyadic distances;
+  a nonempty cutoff has N<<X/B. Restore L^4 and both endpoint
+  terms for the stated bulk bound. With gamma=beta/8,
+  N=X^(1/3+gamma), B=X^(2/3-2gamma), epsilon=gamma/4, it
+  saves a power relative to H/log v. The power-scale packet
+  is beyond the cutoff at B=H/log log X. At that smoothing,
+  a separate band N comparable to (X/H)log log X is retained
+  for an appropriate small constant on native bulk rows.
+  Its sufficient weighted requirement M_wt(w)<<Xw/L^2
+  includes both endpoints, both exponentials and all dyadic
+  distances from 1/N through 216P^2. Summation then gives
+  O(X/(NL))=o(H/log v). The paper leaves this estimate open.
+
+Nonempty native bands
+  The pinned primitive-annulus count gives the (11,8) mod
+  216 rows at every start. Bezout gives an even bottom
+  congruent to (2,2); shifts 0 and 54 furnish phases 181
+  and 73. The seed and the literal plateau suffice for the
+  claimed sectors. At d=D the degree-two coefficient is +1.
+  The modes xi=j+1/D have trivial base character and nonzero
+  factors at both active primes, since each prime-root set is
+  nonempty and proper. For bulk nonvanishing even at the
+  higher power scale, take four consecutive j in the band.
+  The difference of sines factors into sine(pi xi Delta F)
+  times cosine(pi xi(F1+F0)). With 0<3 Delta F<1 at most
+  one of the four modes zeros the sine. Consecutive j cannot
+  both zero the cosine: that would make F1+F0 integral and
+  its residue after division by odd D could not be 1/2.
+  At most two of the four modes zero this cosine. At least
+  one original d=D summand therefore has nonzero transform.
+  Turning nonvanishing follows directly from xi F1=o(1)
+  at the two stated saving scales. No sign or nonvanishing
+  of the fully contracted packet is asserted.
+
+Evidence and exact limits
+  Both published transcripts reproduced byte for byte.
+  An independent standard-library replay used [32,64],
+  all six semiprimes on 37,41,53,61, alternate root signs,
+  direct residue scans, exact CRT fibres and both phases at
+  each endpoint of a rational turning and bulk window.
+  It found 300 near and 2,772 far original lifts per endpoint
+  over both phases, exponentials and Mobius terms. Its full
+  far survivor D=3233, j=-89964 has
+  floor((m(j)-Z)/X)=4996000799. The signed optional lift and
+  inclusive-upper/exclusive-lower atom controls passed.
+  Possible physical equality atoms are charged once in the
+  whole signed sum at O_epsilon(X^epsilon), by the original
+  representation and divisor bounds. The #2353 smoothing
+  comparison concerns the whole sum and cannot be applied
+  separately to an arbitrary sharp packet. The argument does
+  not cover the remaining bands or the critical Boolean bound.
+
+SHA-256 and dependency pins
+  #3026 manifest bf677f7aa74538c5a8f884baf6a0741e6f3d4db6bfbef999985723731fc4a2b7
+  #3026 proof 893679276cfd224cde107faa1dcb5ada099de1b58fbe05c9c9bb4509fcbb4b57
+  #3026 replay 54287576bf9b5fdd8ec4210c5f24d24695cb300a1827b945f36183c80b4d5c21
+  #3029 manifest 071c525a5b5deb6ed375e0946e4d275d5587fbc9fec9c06ce9f5b4598916f2c8
+  #3029 proof 60d7e9d87cbf607900fbf177afff17bae2a1f11fc2dd564a7b762ef26a6dddac
+  #3029 replay f0f8a7342fa26439207a7ed552b2d5c83455e78c48f82361fb671b82ce464651
+  #2276 Brun e2909766b4ebc89e1dfbc4ea46c0225ff45d23eb
+  #2353 cutoff a1b996637cd56b0de19fe82d7cece9bebefa1d55
+  #3015 localization 0779f9d0d83d06d347dc8846f01b396232f0fdf8
+  #3018 survivors cc0989183b8f2375167f3bfd83b07d09dc3d3fa2
+  #3020 bulk 6f489fb2563741b6e879bdbd5b949e03fa3713bb
+  #3023 radius comparison bebc6b15418240e9a7d2dcc1d4274ff8edb5f341
+  independent.py b61c17946cd19d074dc293f0f923446f5ea6b965a6cdd23b601f4f39b94e9b1a
+  independent.log ffa8772e3938502803af133b69db07a71fb7eccd93c4dc78de289212e862ab23
+  Offline entry: python3 -I -B independent.py

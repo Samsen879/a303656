@@ -1,0 +1,101 @@
+A303656 independent theorem index, Wave 445
+#3202 immutable head ea758beebaf81e4c3a3efd44742c5a83c59a5754
+#3199 discrepancy antecedent 127cad992cbb4daba5389b35bb8a2e2e5489032d
+#3196 frozen six-row predecessor bd12745e71610544a4963fc626c4efee4a2a49d8
+
+Status
+The affine guards, sharp five-position certificate, and both lower counts
+are independently verified. This entry concerns the one native progression
+t=1175107921+36516630239u, u >= 0, and the archived H91 norm equation.
+
+Affine lifts
+Use the native 2 by 2 Pell matrix for multiplication by gamma in
+Z[sqrt(250)]. Modulo p^(e+1) the u-step
+equals I+p^e T. Its u-th power equals I+up^e T because 2e >= e+1.
+Apply this to Z and expand W(Z)=100Z^4+36Z^2+5. Both intercept and
+slope of the normalized W/p^e are obtained directly modulo p.
+p      e   step Z/p^e   intercept   slope   forbidden u digit
+10079  2      9640        6247      5995          3543
+1439   1       878         394       545           596
+The step is the identity modulo 161263 and W has unit residue 138689.
+
+Short-window checker
+Literal row roots in the u coordinate are:
+1523: 308,596 mod 761
+3547: 11,119 mod 197
+13003: 135,192 mod 197
+66587: 80 mod 2561, projecting to 80 mod 197
+The 761 group has circular separation at least 288. The projected 197
+group has circular separation at least 16. Each group eliminates at most
+one of five consecutive u, and each of the two affine digits removes at
+most one. The survivor therefore has exact P-depth two and q-depth one,
+with all five other six-row reads units.
+
+The least nonnegative representative of the exhibited four-defect system
+is g=9305238331747107675 modulo 11746005879080656637. Fresh modular
+valuations on [g-1,g+4], in prime order 10079,1439,1523,3547,13003,
+66587,161263, equal
+(2,1,0,0,0,0,0) (3,1,0,0,0,0,0) (2,2,0,0,0,0,0)
+(2,1,1,0,0,0,0) (2,1,0,1,0,0,0) (2,1,0,0,0,0,0).
+Thus the central four fail and both neighboring five-position windows
+contain exactly one certificate. In the physical t coordinate the open
+interval between the two certified lattice endpoints gives the closed
+integer interval
+[339795947446178345790352462008,339795947446178345972935613201].
+It has 182583151194 positions and no certificate. Every 182583151195
+consecutive nonnegative t contains five consecutive clock addresses. The
+first address has offset less than one stride. These are sharp window
+lengths for this selected certificate.
+
+Long-window checker
+Independently rebuilt each odd shell as a parent progression minus its
+unique child. The three 197-sharing rows have disjoint support already
+at their base mod-197 projections. Their hit probabilities can be summed
+before forming the pass factor. The remaining four clock blocks (761
+block, grouped 197 block, and the two lift digits) have pairwise coprime
+prime supports. This produces the exact full-period mean. Replace each
+block by its centered strict periodic prefix and compute its extrema on
+each common endpoint residue class. For length N use phases r and r+N
+mod 197. Taking the ceiling of the resulting lower rational bound yields
+the counts per ten million u:
+cap    uniform discrepancy ceiling    guaranteed lower count
+1                  123                         9759488
+3                  437                         9759175
+These are uniform guaranteed minima from the envelope. No attainment
+claim is made. Two exact sample windows starting at 0 and g-63 give
+9759608 and 9759609 for each cap.
+
+Norm scope and wording
+The short certificate is exact-unit on the other five panel primes. For
+the long counts the four varying rows forbid precisely valuations 1,3,...
+through their particular cap, while the two anchor valuations remain
+exact. Valuations above the cap are allowed even when odd. Native
+u=47820757217008021737673 has 3547-valuation 3, so passes cap 1
+and fails cap 3. Native u=545820551431381637766159949194 has
+3547-valuation 5, so passes both. Both have anchor valuations (2,1)
+and unit reads at the other four panel primes. This clarifies the
+draft's phrase about remaining rows "up to the stated cap".
+
+For either selection the required equation U^2-11D^2=100W, with
+U=11R+2A, is obstructed. Euler tests give 11 nonsquare at both anchors.
+At P=10079 both coordinates would be divisible by P. After division by
+P^2 the right side still has 1439-valuation one, impossible for the
+anisotropic form modulo 1439. This proves impossibility at the certified
+points even before imposing the inherited oriented height and residue.
+The short-window sharpness is about certificates, and gives no norm
+existence at the four defects. No global norm-density conclusion follows.
+
+Pins and replay
+The ten Git blobs at the pinned #3202 head and all nine manifest entries
+were authenticated from the actual base64-transported bytes. Proof SHA-256
+9934a2208939213c3ff80604a753bbda2489569b12160af06731859abfc96f08
+Original checker SHA-256
+f84fab6b237c340c479ca22e8928ffaf6ec3cd13ede1ec1a4f1dc71dc81b98d7
+Frozen Pell input SHA-256
+d7a0c4783c59624f41eaf118a20f02a7b39c51389a949a92c0df725ba9f2754c
+Producer replay SHA-256
+3d4a5a31579f15d42c986426ee9655e32f8a722b21c65628adb9295ba801d796
+The pinned producer cold replay matched the published transcript separately.
+The independent verifier executes no producer code. Call it with the exact
+h91_first_joint_odd_veto.py from the pinned tree:
+python3 -I -B A303656_Wave445.py h91_first_joint_odd_veto.py

@@ -1,0 +1,108 @@
+A303656 independent theorem index | Wave 441
+H91 finite CRT forest, exact #3189
+
+Disposition
+Verified the signed finite CRT count for the six frozen valuation rows.
+The cap-one count is
+  72879224468447307093604280028355641
+on the complete period
+  74659465538634288313127744741168383.
+The cap-three count is
+  4212077057255265331107241301308942400032872733885243176742236131691486168786843485763
+on the complete period
+  4314966642859531266245602643329006556815525168211788477780065134236256065977447612367.
+The mixed count requiring the two linked rows to hit and the other
+four to pass was also reproduced at both caps.
+
+Immutable pins
+#3189 f1be285fa77c81c80b72655a0c58ee89ff3c87ee
+  analysis/h91-sparse-finite-crt-tree-count
+  PROOF.md SHA256 8c7c3e3288ff524eac49231afe86d022c374672939c1253b795aa46a723ea45d
+  h91_finite_crt_tree.py SHA256 8cf4db55e43d75b634630855c4d20b454ea3953d010da5a2af900138f9fd42eb
+  h91_first_joint_odd_veto.py SHA256 d7a0c4783c59624f41eaf118a20f02a7b39c51389a949a92c0df725ba9f2754c
+  h91_oriented_relative_norm.py SHA256 92bc80750b7d8bee8c41e09ce315580c2d151b0a594e786d504e1c9590e65975
+  ROOT_REPLAY.txt SHA256 6dad5ba40d4096ea58ce54ae7bcde1bb97145d4c1566e56e5a23f87b298c00bb
+Exact manifest and both public replay transcripts checked locally.
+The #3182 shell mechanism and #3184 two-row logic are the mathematical
+antecedents identified in the pinned proof. This audit uses their
+frozen numerical inputs, with the six roots and lifts rebuilt below.
+
+Native reconstruction and smaller closed proof
+From the pinned source literals E,S,Gamma, repeat the true Pell step
+on each native period. The roots are
+  10079 mod 5039: 3043,3975
+  161263 mod 10079: 3013,5656
+  1523 mod 761: 92,341
+  3547 mod 197: 88,166
+  13003 mod 197: 90,164
+  66587 mod 13*197: 1725.
+The cycle returns at exactly the given period. At each root the
+Pell period multiplier is 1+p*c*sqrt(250) mod p^2 with c nonzero.
+Its next digit step is 1+p^e*c*sqrt(250) mod p^(e+1).
+Thus the change in W(z)/p^e along that step has nonzero slope
+c*x*(400*z^3+72*z) mod p, checked at every native root. This gives
+a unique lift and genuine disjoint odd shells at both depths.
+
+Let a,b,c,d,e,f be the six normalized odd-hit masses at the selected
+complete cap, in the row order above. Each mass is
+(number of tame roots / tame period) *
+  sum_{j odd, j<=cap} (p-1)/p^j.
+The first native 10079-child residues modulo 10079 are {7390,1279},
+disjoint from {3013,5656}. A hit of row 161263 therefore meets the
+10079 hit precisely on the two 5039 tame classes, with intersection
+mass (2/5039)*b. The 1523 row is on separate coordinates. The
+197 roots of the last three rows are disjoint, namely
+{88,166}, {90,164}, {149}. Thus the complete-pass mass is exactly
+  (1-a-b+(2/5039)*b)*(1-c)*(1-d-e-f).
+Multiplication here is over disjoint CRT coordinate components.
+For both linked rows hitting use (2/5039)*b for the first factor.
+No row-independence assumption is made inside either component.
+
+Exact atom weights and signed messages
+A tested residue class fixes a low-digit prefix. Reverse the
+p-adic digits: the class then corresponds to a half-open interval
+of length p^E/p^j. Sweeping all such endpoints and combining equal
+signatures gives an independent weighted atom construction.
+It checks both the total coordinate mass and the exact weighted
+mass of each tested class. At 197 the weights are
+  1,1,1,1,1,192.
+At the nested 10079 coordinate at cap 3 they are
+  1,1,10078,10078,101576162,101576162,101586241,101586241,1023481378075.
+The finite leaf-removal contraction retains the signed row selector
+weights and binary compatibility. Its six-row counts match the
+closed calculation at both caps. A separate small signed forest
+has complete-period count -21 and matches direct enumeration:
+negative weights are not clipped. The pinned forest routine
+also rejects a synthetic two-coordinate cycle even though the
+finite CRT sum itself exists.
+
+Native adverse and work accounting
+The last three rows form a triangle in the row-sharing graph but
+a star in the incidence graph. For three disjoint exclusions
+with masses d,e,f, dropping the d/f edge gives
+  (1-d-e)*(1-e-f)/(1-e)
+which exceeds the correct 1-d-e-f by d*f/(1-e)>0. Literal
+valuation-one controls at t=88,90,1725 and frozen e=73 residue
+4259*4017 were checked independently. The original normal replay,
+including its 9/47/e=73 controls, also matches its pinned transcript.
+The cap-one counters are 230 edge-state pairs and 9375 direct
+selector tuples; cap three has 636 and 295245. These count
+different operations and make no runtime comparison. The forest
+message complexity is post-factorization and post-atom-build;
+the implementation uses ordinary trial division and a quadratic
+laminar preprocessing step.
+
+Scope
+The implemented routine handles forests of row/prime-coordinate
+incidence. The supplied-treewidth decomposition formulation is
+a valid finite sum-product interface with separator assignments,
+but is not implemented. The suggested dual elimination on the
+row-sharing graph is also not implemented. The certificate counts
+a full CRT period at the stated finite valuation caps, and hence
+unions of full periods by scaling. Its compressed atom weights
+do not certify arbitrary clipped intervals or an all-prime
+density, and imply no new H91 witness.
+
+Reproduction
+  python3 -I -B A303656_Wave441.py .
+No GitHub writes.

@@ -1,0 +1,49 @@
+Exact cycle remainders, native fiber capacities, repeats and both integer widths PASS.
+Three native nonempty reciprocal tails and directed fractional powers PASS.
+All-block growth inequalities, first-moment constants and conductor start PASS.
+Exact prefix total divisor weight [0.303438848482974627, 0.303438848482974628]
+Exact prefix coefficient before 2 B_S [221.126500780790285286, 221.126500780790285287]
+Frozen published square drop: [0.000031255556441, 0.000031255556442]
+Limiting weighted second-moment cap [0.002264505601105402, 0.002264505601105403]
+Block floor q=28, B>=2^28, adaptive cutoff exponent 4440 at its first block.
+  Uniform first-moment absolute allowance [0.000000179434816042, 0.000000179434816043]
+  Weighted prefix allowance [0.000003762864403885, 0.000003762864403886]
+  Weighted physical repeat allowance [0.000000680671812821, 0.000000680671812822]
+  Weighted finite order surplus allowance [0.000000011555713426, 0.000000011555713427]
+  Weighted typed harmonic allowance [0.000000199150795224, 0.000000199150795225]
+  Weighted far reciprocal allowance [0.000000025525192980, 0.000000025525192981]
+  Weighted unequal-shift analytic allowance [0.000000000000000000, 0.000000000000000001]
+  Room for the total weighted finite budget at 86.8% [0.000002422190174667, 0.000002422190174668]
+  Room left at 86.8% after all costs [-0.000002257577743671, -0.000002257577743670]
+  Remaining actual finite relative-quotient margin [0.000028414343419305, 0.000028414343419306]
+  Full-denominator support lower certificate [0.014452274001744807, 0.014452274001744808]
+  Class-8 support lower certificate [0.867136440103899783, 0.867136440103899784]
+Block floor q=29, B>=2^29, adaptive cutoff exponent 4743 at its first block.
+  Uniform first-moment absolute allowance [0.000000089717408021, 0.000000089717408022]
+  Weighted prefix allowance [0.000001881432201904, 0.000001881432201905]
+  Weighted physical repeat allowance [0.000000340335906410, 0.000000340335906411]
+  Weighted finite order surplus allowance [0.000000005777856713, 0.000000005777856714]
+  Weighted typed harmonic allowance [0.000000106388922236, 0.000000106388922237]
+  Weighted far reciprocal allowance [0.000000012762596490, 0.000000012762596491]
+  Weighted unequal-shift analytic allowance [0.000000000000000000, 0.000000000000000001]
+  Room for the total weighted finite budget at 86.8% [0.000002493220650117, 0.000002493220650118]
+  Room left at 86.8% after all costs [0.000000146523166361, 0.000000146523166362]
+  Remaining actual finite relative-quotient margin [0.000029833918381782, 0.000029833918381783]
+  Full-denominator support lower certificate [0.014467601752661396, 0.014467601752661397]
+  Class-8 support lower certificate [0.868056105158894267, 0.868056105158894268]
+Block floor q=30, B>=2^30, adaptive cutoff exponent 5056 at its first block.
+  Uniform first-moment absolute allowance [0.000000044858704010, 0.000000044858704011]
+  Weighted prefix allowance [0.000000940716100942, 0.000000940716100943]
+  Weighted physical repeat allowance [0.000000170167953205, 0.000000170167953206]
+  Weighted finite order surplus allowance [0.000000002888928356, 0.000000002888928357]
+  Weighted typed harmonic allowance [0.000000056713665964, 0.000000056713665965]
+  Weighted far reciprocal allowance [0.000000006381298245, 0.000000006381298246]
+  Weighted unequal-shift analytic allowance [0.000000000000000000, 0.000000000000000001]
+  Room for the total weighted finite budget at 86.8% [0.000002528736305140, 0.000002528736305141]
+  Room left at 86.8% after all costs [0.000001351868358425, 0.000001351868358426]
+  Remaining actual finite relative-quotient margin [0.000030544188166297, 0.000030544188166298]
+  Full-denominator support lower certificate [0.014475298515663834, 0.014475298515663835]
+  Class-8 support lower certificate [0.868517910939040153, 0.868517910939040154]
+Every real X >= 2^(2^29) clears 86.8% on both cuts.
+Every real X >= 2^(2^30) clears 86.85% and the prior 86.82515% guarantee.
+The q=28 budget falls short of 86.8%; the current prefix allowance is the largest line.

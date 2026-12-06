@@ -1,0 +1,37 @@
+All three source manifests and contents verified.
+Positive prefix, joint pair budget and underlying source manifests verified.
+B in [4096,8191]: conductor cap 2^49, pair analytic sum below 2^-93.
+Exact primorial controls (758, 5779, 5783, 8190, 8202).
+B in [8192,16383]: conductor cap 2^54, pair analytic sum below 2^-339.
+Exact primorial controls (1386, 11491, 11497, 16380, 16393).
+At B=2048 this finite-support completion majorant exceeds 2^24 using the literal polynomial factor.
+Earlier block and all inherited manifests verified.
+Exact joint bins, both signed directions, two physical cuts and the mark-alias control PASS.
+Computing the two marked conditional row caps at minimum axis lengths 2585 and 1765.
+Positive row cap by summed mark [0.000971190682314183, 0.000971190682314184]
+Positive row cap with per-divisor mark maximization [0.000986978350992039, 0.000986978350992040]
+Negative row cap by summed mark [0.001404735950096236, 0.001404735950096237]
+Negative row cap with per-divisor mark maximization [0.001759792472637083, 0.001759792472637084]
+Joint positive boundary coefficients [0.009969676965835991, 0.009969676965835992] [0.010525356165469534, 0.010525356165469535]
+Complete signed raw prefix [0.000078752892946943, 0.000078752892946944]
+Finite signed raw lower at B=4096 [0.000074815974243988, 0.000074815974243989]
+B=4096 old signed raw linear [0.000000755000675222, 0.000000755000675223].
+B=4096 old projected raw higher [0.000003181918027732, 0.000003181918027733].
+B=4096 old negative normalization [0.000084144568589851, 0.000084144568589852].
+B=4096 old positive deleted endpoints [0.000029483190258918, 0.000029483190258919].
+B=4096 old positive integer availability [0.000035379828310701, 0.000035379828310702].
+B=4096 old positive equal shifts [0.000000125613574736, 0.000000125613574737].
+B=4096 new signed raw linear [0.000000755000675222, 0.000000755000675223].
+B=4096 new projected raw higher [0.000003181918027732, 0.000003181918027733].
+B=4096 new joint positive boundary [0.000002440578075666, 0.000002440578075667].
+B=4096 new positive equal shifts [0.000000125613574736, 0.000000125613574737].
+B=4096 boundary using one maximum instead of joint terminal phases [0.000005229099221450, 0.000005229099221451]
+B=4096 old signed prefix [0.000153070119437163, 0.000153070119437164]
+B=4096 new signed prefix [0.000006503110353358, 0.000006503110353359]
+B=4096: old comparison [-0.000144748340972380, -0.000144748340972379], new [0.000001818668111425, 0.000001818668111426], direct [0.856474262998748539, 0.856474262998748540].
+B=6144: old comparison [-0.000034353514687983, -0.000034353514687982], new [0.000032475679319144, 0.000032475679319145], direct [0.870417848028336806, 0.870417848028336807].
+B=8191: new comparison [0.000040013897597548, 0.000040013897597549], direct [0.877256444652805275, 0.877256444652805276].
+B=8192 carried bridge: comparison [0.000001090162466299, 0.000001090162466300], direct [0.876376507750444155, 0.876376507750444156].
+The strict finite comparison alone now clears the entire q=12 block.
+Direct support and all tail and unweighted charges are unchanged.
+Both literal cuts clear the joint test from X=2^6144, preserving all stronger later floors.

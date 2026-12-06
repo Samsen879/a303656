@@ -1,0 +1,38 @@
+CompositeInterpolation.lean: OK
+Controls.lean: OK
+Denominators.lean: OK
+EngineAlgebra.lean: OK
+IntervalChain.lean: OK
+ModularFold.lean: OK
+PackedConvolution.lean: OK
+ProgressionExclusion.lean: OK
+ProgressionInterpolation.lean: OK
+Retiling.lean: OK
+Tile.lean: OK
+TileShift.lean: OK
+WordSlots.lean: OK
+README.md: OK
+lean-toolchain: OK
+replay.sh: OK
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'TileComposition.residue_cast' depends on axioms: [propext, Quot.sound]
+'TileComposition.residue_lt' depends on axioms: [propext, Quot.sound]
+'TileComposition.residue_cong' depends on axioms: [propext, Quot.sound]
+'TileComposition.residue_eq_of_cong' depends on axioms: [propext]
+'TileComposition.checkShift_sound' depends on axioms: [propext, Quot.sound]
+'TileComposition.diagonal_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TileComposition.packedShift_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TileComposition.slice_bounds' depends on axioms: [propext, Quot.sound]
+'TileComposition.padded_slice_length' depends on axioms: [propext, Quot.sound]
+'TileComposition.checkTile_sound' depends on axioms: [propext, Quot.sound]
+'TileComposition.schedule_matches_engine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TileComposition.stage_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TileComposition.residue_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TileComposition.tile_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TileComposition.tiled_residue_retile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TileComposition.clip_product_from_tile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TileCompositionControls.composite_trace_passes' depends on axioms: [propext]
+'TileCompositionControls.composite_tile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TileCompositionControls.composite_values' depends on axioms: [propext]
+'TileCompositionControls.corrupt_buffer' depends on axioms: [propext]
+Cold replay passed. Audited 20 declarations.

@@ -1,0 +1,21 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+prepare_replay.py: OK
+UPSTREAM-SOURCE.json: OK
+StockAllocation.lean: OK
+Pinned upstream sources checked, including identical stock data and common gate definitions
+Archived H=f[34]*f[36], signed (j,sign)=(10,1), residue=290568067681, step=334731302496
+Original saved anchor is outside the complementary sector despite the exact axis product
+'D13CandidateSector.axis_block_iff' depends on axioms: [propext, Quot.sound]
+'D13CandidateSector.original_sector_stock' does not depend on any axioms
+'D13CandidateSector.native_axis_sector_iff' depends on axioms: [propext, Quot.sound]
+'D13CandidateSector.native_quotient_sector_iff' depends on axioms: [propext, Quot.sound]
+'D13CandidateSector.scaled_row_inverse' depends on axioms: [propext, Quot.sound]
+'D13CandidateSector.original_row_inverse_constants' depends on axioms: [propext]
+'D13CandidateSector.original_row_from_physical_exponent' depends on axioms: [propext, Quot.sound]
+'D13CandidateSector.native_split_from_source_sector' depends on axioms: [propext, Quot.sound]
+'D13CandidateSector.archived_anchor_sector_failure' depends on axioms: [propext, Quot.sound]
+'D13CandidateSector.native_predecessor_control' does not depend on any axioms
+'D13CandidateSector.synthetic_sector_control' depends on axioms: [propext]
+'D13CandidateSector.shared_stock_factor_control' depends on axioms: [propext]
+'D13CandidateSector.native_stock_after_source_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean 4.28.0 verified 13 declaration axiom checks

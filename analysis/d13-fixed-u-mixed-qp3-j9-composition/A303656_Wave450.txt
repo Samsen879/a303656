@@ -1,0 +1,117 @@
+A303656 composition certificate, original fixed-U mixed qp3 j=9 only
+Receiver U tag 1694572635
+
+Conclusion
+The pinned original exact integer chart has no candidate subject to its
+source-entry hypotheses and the inherited residual-prime floor. The
+pure-stock exclusion is proved independently by this certificate. The
+low-s and high-s exclusions use the prior pinned signed stock
+certificates after independent reconstruction of their scopes.
+
+Exact shared source
+This is the original positive-trace, negative-lower-root, high-t
+mixed qp3 chart with d=He, t=gk, F=q*p3, e*k=N and
+N=F*P*R*C. Here C=f[28]*p2 and H=f[34]*f[36]. The original
+conditions F|e and gcd(e,C)=1 remove the excluded stock. Thus
+s=gcd(e,P), u|R and e=F*s*u. This is the #3160 source entry.
+The archive gives the original full N, both k endpoints, receiver,
+and the e interval. The latter, independently obtained from the
+monotone trace and the true integer quotient cuts, is
+[6052340913597920775225260228174851431103096879347420921089,
+ 6182504721181719864649965336131991909024182184542026695705].
+The caps archive is decoded as data. No archived program executes.
+The replay verifies 33 distinct prime packets, one 17^2 and 32
+prime first powers, by trial division or the archived Pocklington
+certificates. Their exact product and bounded multiplicity menus
+match pinned ScopeData.lean. Stock owners 29,30,31,32,33,35 are
+pairwise coprime. Their orders are checked modulo every possible
+prime by modular powers and gcd exclusions for all proper-order
+prime quotients, without factoring reduced stock.
+
+New pure-stock proof
+For a j=9 lower square the residue of the lower radicand is 3^18
+modulo 3^19. The term g*k vanishes at that modulus. Exact digit
+lifting gives the two roots compatible with the source tags 1 and
+17 modulo 96. The full e classes modulo M=32*3^19=37192366944
+are 17824043425 and 7745708849, respectively. For u=1, dividing
+e=F*s by the unit F transfers these to s classes 31985706433
+and 30776412785. The exact inclusive s interval in the pure case is
+[136908315864042726519841683356,139852715053901899673197607380].
+
+Every divisor of P has a unique packet-exponent split. Join A uses
+contiguous halves, full residues modulo M, and a binary search over
+the right half's exact magnitude interval. Join B independently
+uses odd and even packet positions, joint residues modulo 32 and
+3^19, and a direct product-height test. Partial products exceeding
+the upper height may be discarded in either join. Both joins return
+zero divisors at both j=9 residues. They each recover the genuine
+tag-17 pure divisor e=6065816916062199861209125813070686788456503315399162885777
+at its own full residue, with s=137213152757453504378975397521 and
+s mod M=12476089265. It satisfies e*k=N and both original height cuts.
+Its lower radicand is 81 mod 243 and both exact radicands are
+nonsquares. This is a local j=2 positive control for membership and
+an adverse control for either j=9 eligibility or a height-only
+low-s inference.
+
+Exact nonpure split
+Under the inherited prime floor B=296728550909, every residual
+prime is at least B, including each occurrence in a square. The
+certified arithmetic is F*B^3>e_max and
+F*1588372*B^2 <= e_max < F*1588373*B^2.
+Thus u has at most two prime factors counting multiplicity. If
+u has two, including p^2, then s<=1588372. A single prime implies
+s<=471315330545295571 and is eligible on either side of the cutoff.
+For a pair, the prime owners can coincide. The owner rules are
+built with combinations with replacement. In particular, for
+p^2, the lower bound is the square of the least admissible
+owner-AP address above B. No squarefree assumption is used.
+
+The low branch is 1<=s<=1588372, including one-prime rows and all
+two-prime rows. The 37 divisors of P and two literal signs give
+the original 74 keys. The audit regenerates the original clipped
+low-phase bands, all positive-count owner labels including 56
+live repeated-owner key/edge cases, and the original modulo-17
+and modulo-19 square gates. At exact denominator depth one at
+17 the upper radicand is divided by 17^2 before the residual
+square test mod 17. Dropping those two gates enlarges the projection
+and would invalidate a direct transplant of the low ledger.
+The regenerated original counts match #3021. The separately
+pinned #3153 closes the last two keys and records zero open.
+
+The high branch is 1588373<=s<=471315330545295571. After the proved
+pure exclusion the strict upper bound u<B^2 forces one prime.
+#3165 is applicable to exactly this range without its former
+assumed pure-stock exclusion. All 3,260 high stock divisors,
+12 owner/sign sectors, 5,000 signed lanes, and both physical
+endpoints regenerate against #3209. The twelve pinned stock
+exclusions leave zero open. In particular, the high theorem is
+used only after excluding u=1 and the two-factor case.
+No scope incompatibility was found between these exact branches.
+
+Remaining inputs
+This certificate assumes the original witness-to-exact-quotient and
+entry into this fixed receiver, signed mixed qp3 sector and phase 9.
+In particular it inherits the exclusion gcd(e,C)=1 from the source
+chart and the two original sign tags. The primality argument for
+the excluded f[28] and the original p2 exclusion are upstream,
+rather than inferred from the in-height bound alone. The numerical
+residual-prime floor is authenticated as an inherited archive
+premise; its older product engines are not rerun here. The older
+low/high stock-product computations are used via their immutable
+receipts. No general SourceCoverage, another phase, or unrestricted
+D13 claim follows.
+
+Immutable main dependencies
+#3160 7f4fcbd2d1a17841103352d412e22f741f5f0928
+#3021 afce35094cbf8d84491ebf1eda56d9ed6b516f84
+#3153 9a05d4e98b4994b7d2ff48e85abf04fabc7c8c43
+#3165 1f0739dbea3321160177e0a1657667fc3c20f785
+#3209 835630dd9a1ac080bf4c58fe7262fc4a609f73d5
+The inputs include #2691 caps, #3016 handoff and #2757 projection.
+The canonical #3153 receipt was restored byte-for-byte from its
+two immutable transport pieces, matching SHA-256
+72f3c5ba25bc20e647b631e748e1f34f3cde97571e1f99e4fecb3facb522acfc.
+
+Short stdlib replay
+From the proof directory with the seven byte-pinned inputs:
+python3 -I -B A303656_Wave450.py ORDER_CAPS_ZIP HANDOFF_JSON SCOPE_DATA_LEAN PROJECTION_XZ LOW_SCOPE_JSON LOW_CLOSURE_RECEIPT HIGH_COVERAGE_RECEIPT

@@ -1,0 +1,146 @@
+A303656 independent theorem index | Wave 385
+Signed second-deviation fibres and the class-8 early block
+
+Result
+#2972 proves support strictly above 87.15493516% among the class-8
+integers on each original cut for every real X >= 2^8192, with a
+strict improvement of the actual finite weighted Cauchy-Schwarz
+quotient over the actual finite unweighted quotient on each cut.
+The stronger 87.63765077% certificate applies to each cut whose own
+B=floor(log2 U) lies in [8192,16383]. Both cuts lie there throughout
+2^8192 <= X < 2^16383. At X=2^16383 the second cut enters B=16384,
+while the first is still in the early block. The uniform certificate
+takes the weaker floor across the separate cutwise bounds. Previously
+certified later floors retain their own starts. All conclusions concern
+the class 8 mod 60 only. The global whole-window frontier is unchanged.
+
+Authenticity and dependency pins
+#2967 1a2d2433952577eb08a02be0fea971c5c6022020
+  analysis/class8-balanced-signed-prefix-16384
+  manifest SHA-256 9b98464350805057e9579f351a47d54fc69138ecd5a71adfb0f89a4422595ef3
+#2972 2bf5d805c45d6b1613f7f7298ffa2747bcea1299
+  analysis/class8-earlier-block-8192
+  manifest SHA-256 af925b53f95c586cb4929cf9bed5e570d5d8144caba5958a3fe6c4cbffe68fe7
+Fifteen exact public files matched their Git blobs and local source
+where present. I assembled exact ordinary files in a scratch common
+parent. Both documented standard-library replays passed all
+dependency manifests and matched their own ROOT_REPLAY.txt byte for
+byte. The standard Python -B invocation is needed for the sibling
+module imports. The independent calculation below used the pinned
+predecessor moments without importing either new coefficient or
+endpoint-ledger implementation.
+
+Dependency graph: #2962 and #2955 feed #2967; #2967 feeds #2972.
+#2955 carries the #2952, #2847 and #2863 sources. Wave 382 supplies
+their prior immutable intake and verification.
+#2962 8264238d37e2731f1b3f561be5b7051e4739337e
+#2955 0571451cc33de8e93ded7e98639a5bc0d329b505
+#2952 50f18e4e0f161d1bd3c81f340669e6bb199caace
+#2847 7893cf39dac3cbde85cb23e86c667b197360842e
+#2863 e1ae490e76eab2aa512dcceebabf0ef25b8c5401
+
+#2967 signed fibre proof
+The raw score is S=1-v_x*v_y with the actual marked kernel K.
+Conditioning one exponent coordinate fixes a collision value mod r.
+If its signed deviation fibre has positive mass P and absolute
+negative mass N, the adverse magnitude for positive external sign
+is uP+vN for SK in [-u,v]. For negative external sign it is vP+uN.
+The external product still has a deviation factor for degree >=2.
+Its total mass is zero on the entire external tensor product,
+including impossible events with inner value set to zero. Therefore
+the two external signs have equal absolute mass and the two separate
+uniform maxima may be averaged. There is no balance assumption on an
+individual fibre. Reversing the kernel sign interchanges the two
+maxima, giving the corresponding absolute bound. A stable chosen
+axis projects with maximum mass 1/ell for its actual period ell.
+The argument does not cover linear deviation terms. The native
+missing-balance control has true lower value -2 and a false averaged
+cap of 1 when there is only one deviation.
+
+I regenerated the marked clocks and evaluated the exact event
+neighbors. For n>=h and j=(n-h) mod p a head contributes +p and a
+selected stable position p-h-j in units np, with each unselected
+position contributing -(h+j). Sum positive and negative parts in
+each projected fibre, even when head and stable states overlap.
+The two directed affine expressions can change slope only at
+selection events and at h+j=p. Checking both sides of every event,
+the end values and the sign-change corner pays every ordered
+remainder. Upward rounding of the two sign heights precedes the
+maxima. I recomputed all 1506 active divisors through 4096 for both
+the mixed and weighted-direct scores, taking the least valid
+conditional cap for each degree-2 through degree-4 term.
+
+At B=16384 the signed higher charge changes from
+[0.000044674996925997,0.000044674996925998] to
+[0.000000150402613066,0.000000150402613067].
+The typed-absolute intermediate is
+[0.000000225126928626,0.000000225126928627].
+The weighted direct charge uses its own score and normalization.
+The r=7 mark-erasure control has two opposite masses of 1/6 over
+residue 1 but different marks 4 and 28 against target 32.
+The true mixed contraction is positive in
+[0.000281345284516097,0.000281345284516098], while erasing the
+marks would give zero.
+
+Both real cuts and signed payments
+For (L,U] the exact width is W=U-L. The normalizers are W*N and
+W*N^2 for first and pair mean sums with N eligible labelled shifts,
+and J=floor((U-8)/60)-floor((L-8)/60) for the support fraction.
+For fractional X, floor(2X)=2*floor(X)+epsilon with epsilon 0 or 1,
+so W>=U/2 holds on both cuts. The pair availability count is
+max(0,U-max(L+1,max(s,t))+1); the atom at U counts once. The raw
+signed restriction preserves the positive deletion and availability
+payments and the separate negative normalization payment. Equal
+numeric shifts use the old repeat payment; both labels for 28 remain.
+At X=723/4 the respective (W,J,N) are (180,3,19) and (181,3,23).
+For the actual r=6643 adverse pair s=28,t=3^13+25 and X=t+3/4,
+both marks are 28, the mixed sign is negative, and the exact
+availability fractions are 1/1594348 and 1594349/1594349.
+The class counts there are 26573 and 26572.
+
+Independent continuation and bridge
+I rebuilt the conductor caps using the smallest possible prime
+support plus directed fourth roots. The support counts 758 and
+1386 give D(J)<2^49 and <2^54, with pair analytic charges below
+2^-93 and 2^-339 at the respective block floors 4096 and 8192.
+Polynomial/exponential ratios give the uniform bounds throughout
+each block; the actual first lattice, repeat remainder and
+head-geometric errors fit their separate guards. For the typed
+Rankin tail the compulsory f is used first in the primorial budget.
+The absent small primes stay absent. The strict far range is r>2^L.
+I rebuilt the upper roots and enumerated the affine-near and
+geometric-far costs on both exponent grids, stopping only once the
+near charge alone ruled out all remaining points and testing the
+empty-far boundary separately. Each cutoff stays fixed across
+its block. The direct-only balanced replacement leaves the mixed
+and unweighted ledgers unchanged. Nonnegative inverse-power
+charges and the increasing first lower ratios prove monotonicity
+inside each own-B block. There is no need for cross-block monotonicity.
+
+Directed enclosures (fractions, not percentages)
+B       variant        support lower bound          comparison margin
+8192    carried        .837424098316168771 ..772    -.000009790035207488 ..487
+8192    typed only     .860551406046858625 ..626     .000001090162466299 ..300
+8192    both changes   .876376507750444155 ..156     .000001090162466299 ..300
+16383   both changes   .887204294876269890 ..891     .000037044165039295 ..296
+16384   pinned bridge  .871549351650573942 ..943     .000031834352959909 ..910
+
+I also rebuilt the actual label count and the class census at real
+starts immediately below, on and above 2^8192, 2^16383 and 2^16384.
+The change at X=2^16383 uses the early certificate in the first cut
+and the pinned later bridge in the second. At B=4096, paying only
+the carried signed prefix and waiving all other costs including
+the first-ratio penalty leaves
+[-0.000099000890068756,-0.000099000890068755].
+Thus a tail-only adjustment cannot certify this entire earlier
+block with the carried prefix. This is a ledger obstruction.
+
+Evidence SHA-256
+source-pins.txt 0b26e47830beb0529c1fad9e41f2a6f3d58865dfb84d11d252525c5fd75b8227
+#2967 cold log 3b3bf35e758f15352995e31af569b69647bc48b67663a37d0dca7102752390c8
+#2972 cold log c148f16a706e0faf670a7d8ebbe2da70486fbe23039c7068c06a838bc7cb6e99
+independent.py f8394b82f39d94e10f73bfba9a268f84ca1835697902c747c66ab4ee13b6baf8
+independent-checked.log bb0a811ce774bd2de424808ab061f28d80fc0c25ffc8e26871d6fafe5d5992cd
+
+Historical priority chains #367/#356/#693/#765-774 retain their
+established scopes. Replay: python -IB -u wave385-input/independent.py

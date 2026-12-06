@@ -1,0 +1,119 @@
+A303656 independent theorem index, Wave 395
+D=13, original j=9 signed key (1,17), paired block-33 continuation
+
+Verified both public 32-tile increments at their exact heads.
+The scope is the necessary smaller-factor address cover in block 33
+for the original signed window. The whole-branch gcd is null at
+both checkpoints and the original signed window remains open.
+Historical priorities #367, #356, #693 and #765 through #774,
+the settled explicit-onset frontier, and #787 carry forward.
+
+Pinned commits and SHA-256
+  #2988 23bdadf34e1cb363b71da8996e6250a1bf5afd5d, original eight CRT lanes
+  #2991 fd82b364060fc7088691f68b7b1c86ac1e089604, six-tile carry and engine
+  #2996 e0245aa90e0752779e85f1c877278c81b6a7c7a9, 24-tile carry
+  #3001 08bcccce3c09e63e5299ad3080d3f88ed10ae879
+    analysis/d13_j9_factor33_next32
+    SHA256SUMS cb8f222ca3f91a30fd78fa4beaab5212c4d8c05645f01470ce5226bf746c2fb1
+    fold.json 0b8d7c53ffbc025756c1ecde0c1657e328bf4f19662b4c934b1cafac6b732443
+    covered product 87c57eaaea1e1b53526e1e279e4722726fe6258fd8816c40c4e57ee7c28b0b01
+  #3007 a3d5e0cc6a34b57a5bf729436f15d5bc92153316
+    analysis/d13_j9_factor33_after3001
+    SHA256SUMS d9095552ec28ea04550fb60fe85133b9e4548fc46fc74cd8de90fe723dd1d8e4
+    checkpoint.py 019948b2e4e9a5c5ef8144448036196215553f10dacb919e2788e72dbd8ece87
+    plan.json 34e592fec3b63795709e8c50bbcb80a8b749e4e18ac099c7f272cad831e74a5e
+    fold.json 0b741ed9c172a9dd857edbd64e39ec0bd503d3707199e3249e66de6565b2c222
+    covered product 09fa8d86689c1fd199de67b0f92060ea5a92666be710d06d7f0f7850a29f3a5d
+    omit.json 0e59df2dbdb5ae5a968ff1b9a50723f1558dd7df0b619b33cabeb72fea80241b
+    controls.json e99153d4dd6fe34d052ddcd75e2853513d43d81ad7faa6b31fec6acae91a3835
+    tile-00.json ea4a6732422478f33cde10d73553aa441ecaf1732ccb4b5e3fc4eaf79c31af6b
+    tile-24.json 2dbe6529309d67adb6e4806b2fe041d0a8fb8246f7a2515d47675ab36f2dcb98
+  #3010 74c86da46574743ff48cd1477424fcec8ce6be8f
+    analysis/d13_j9_factor33_from_0b741ed9
+    SHA256SUMS 778c5b213ef15e1c7bf2de8ef47fedac98047bf3861c6777d6b171598c90c602
+    checkpoint.py f2d86dbefcf5fdf6a7d2597938799f318c03de8e08a17fd281be818720e49a64
+    plan.json 99d3f92dbb8d18d62762cf46f4b70ec7f350168f89d415ace6a8aa53d96fd1bb
+    fold.json 6b6df01b17252c0296811923c71f47d381481e26a07e9759f6461efd1042f941
+    covered product 74f6f9ad944f1a0862e995ed5657ef36ab2c682037ee21324aae58e468bff3c1
+    omit.json 3c42cd55c7416ddf350022ca0187e0a551d0d5259eca1d250a132f8142b3d6d0
+    controls.json c174b9632153f4b9cf05e03fe116ccd75fd321bb7fb04ff98ed789398b39813b
+    tile-00.json 6afbf25f7db92fe84ce07aa7acd823a162231ff4123c2413365bf379e6f31127
+
+Independent fold. Reused the pinned independent Wave 393 CRT
+calculation and refolded its 63 compact receipts. Both the exact
+#3001 fold digest and numeric product digest above reappeared,
+with 4,227,858,432 addresses covered and 6,483,970,631 open.
+Read back 25 Git blobs for this paired audit and verified both
+published SHA manifests. Reconstructed all newly scheduled slots
+from the authenticated lane prefixes and the unchanged rotation
+(3,14,2,13,12,5,4,15), repeated four times per batch. Every slot
+has exactly 67,108,864 indices. Its literal inclusive first and
+last are independently derived using the lane origin and step
+279072. All 64 new receipt identities, prime-stock residue units,
+product-of-four-retile identities, and gaps matched. Each plan
+reconstructed byte for byte. The complete necessary lane cover
+continues to have 10,711,829,063 addresses.
+
+Checkpoint      unit receipts       covered       remaining    next lane-3 index
+#3001                  63          4227858432     6483970631        469762048
+#3007                  95          6375342080     4336486983        738197504
+#3010                 127          8522825728     2189003335       1006632960
+
+Omitting the actual tile 00 of #3007 adds just the lane-3 gap
+[469762048,536870912). Its fold then gives 6,308,233,216 covered
+and 4,403,595,847 remaining. Omitting the actual tile 00 of #3010
+adds just [738197504,805306368) on lane 3 and gives 8,455,716,864
+covered and 2,256,112,199 remaining. In both cases the other
+seven lane ledgers are identical. Each omitted fold is compared
+to its own complete fold, with its proper completed predecessor.
+Both published plan, preflight, fold, omission and controls
+replays also matched byte for byte. The controls reject a
+duplicate and a modified scalar seam, and an expired lease
+does not advance the verified prefix.
+
+Fresh numerical seam. Recompiled the pinned C++17 GMP engine
+from #2991 ancestor/progression_seams.cpp, SHA-256
+05195b57cbae3cf4d2556b9f56bae6c7cb83876806b9dac87335cd046f5b275f.
+Selected the two adjacent lane-3 tiles straddling #3007 and #3010.
+#3007 tile 24 is [671088640,738197504), ending with factor
+206306982344161. #3010 tile 00 is [738197504,805306368), starting
+with factor 206306982623233, exactly one stride later. Both primary
+residues and all eight retiles matched the published products.
+The audit separately multiplied both scalar endpoint groups of
+each of the ten engine calls. All gcds are one under the 384 MiB
+address-space cap. Primary products in lowercase hex SHA-256:
+  #3007 tile 24 4fd4a6d4ebffc487e4fc0acf36f38907d29dcdf1cd204a4652242b4d5b7edb88
+  #3010 tile 00 0c973be4b6ac29af24530c8938566369182d60247b7a0c11f36e7ebb2500c4a9
+The other 62 new heavy tiles were checked through compact receipts
+and the published scalar seam checks.
+
+Forecast for clipped degree-8192 primaries. In each lane the
+minimum is ceil(remaining/67108864). Taking full-width intervals
+and one clipped final interval realizes the geometry of that
+minimum within the single-lane progression. The terminal last
+length is 63,910,217 in every lane except lane 14, where it is
+63,910,216. The four interleaved retiles of each clipped interval
+also fit the degree-4096 capacity. The independent lane counts are:
+
+Lane   #3007 remaining   minimum    #3010 remaining   minimum
+ 2         466563401        7          198127945         3
+13         533672265        8          265236809         4
+12         533672265        8          265236809         4
+ 5         533672265        8          265236809         4
+ 4         533672265        8          265236809         4
+15         533672265        8          265236809         4
+ 3         600781129        9          332345673         5
+14         600781128        9          332345672         5
+Total     4336486983       65         2189003335        33
+
+This count assumes a future clipped-tail schedule is admitted.
+No forecast tile was evaluated or sealed by this audit. The
+number does not predict a unit result for an uncomputed interval.
+
+Public-safe replay checks under wave395-audit/ (SHA-256)
+  independent_paired.py 749cc7da6affb1658121e8eee7446c68974077bbc8936cb859b5ec9b4e9638d8
+  public_pins.json a3b4bf865310cc4722f12597a2db47f15a7138aa0e3e1d5b8a0c5bedd40a78cb
+  independent.log 1fede511fb4fd9fedf66a361730c41115122c4300f8704f530b7cd24a430e303
+  replay_seam.py 8f8e7aef1b7a1173dc942766d596a6c6bca71e1b46c4a25fbe738895cd97e026
+  numeric.log 5f750c921fc45284c06f68689d3813d159bdeee4fa34f536414a11a05ed794c0
+  public.log b74213d51ba1488e08414f97714da26fe7237b39e3868bbb5586be380e7105f1

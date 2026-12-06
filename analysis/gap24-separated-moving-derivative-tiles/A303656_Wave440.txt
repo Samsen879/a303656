@@ -1,0 +1,155 @@
+A303656 independent theorem index | Wave 440
+Separated derivative dyadic tiles
+
+Disposition
+Verified the stated bound for the accepted nonneutral, opposite
+principal-sign tiles in the inherited F3 high-top domain:
+  O_epsilon(P^2 X^(4/3+epsilon)/L^4 *
+            (H/(Delta lambda^2) + X^(-1/6)/lambda)).
+The mask is frozen for the whole interval J once a row pair and
+its literal time/edge choices are fixed. It is not a pointwise
+membership test that changes as Z crosses the moving strip.
+A native derivative-crossing adverse independently shows why
+this distinction is necessary.
+
+Pins
+Local a303656-gap24-separated-derivative-tiles/PROOF.md
+  SHA256 65db2fc47acbe6eec02dc6b31f88208078a15409ff816afde2cb5042d6d094d2
+#3145 879ae7b229c4e38abbaaadb4b91383475042ea5d
+  Native admissible row/anchor pairs and inherited weight.
+#3150 55b1e9a1e56841a721e6e982fd326a1be29ae2c6
+  Exact complementary quotient mask.
+#3162 e56875afd10256632917a6b94893004bc860b581
+  Exact real prefixes and continuous endpoint decomposition.
+#3155 fd6392849e4a26083553d5c20b7aa9f998251345
+  Prior optional narrow-band union and interval-count budget.
+#3092 d7d3615b041e8bff950fdd47752bbbe0b0cf4fcd
+  Actual marked Brun coefficient.
+The true-labelled nearest-prefix envelope is also the one
+checked in Wave 439 for #3179, head
+593e5f6731a382f5ce84c3044e0112e625dfb93e. For finite native
+geometry this checker reuses independent Wave 437 helpers,
+SHA256 51c579ba05834fc27dc038974cacda56e34789a27ec4118c045abc35ee14f58a.
+
+Continuity and coverage of the frozen tile mask
+Put t=Z-tau and t'=Z-tau'=t-s. They are positive and comparable
+to X uniformly on the inherited bulk. The exact logarithmic
+derivative of r is -s/(2 t t'), and r stays in a fixed compact
+positive range. Thus r is continuous and monotone with
+sup|r-r_*|=O(Delta |s|/X^2). For any accepted square and all
+Z in J,
+  |(x-r(Z)y)-(x-r_*y)| <= sup(y)*eta <= sup(y)*ell.
+Choosing C0 above the fixed y bound leaves a gap comparable
+to ell and the same sign throughout the closed square for
+all Z. All roots and edges in this argument belong to the
+same pair-specific geometry. Since the parent of a nonroot
+accepted tile failed, the child lies within O(ell) of the
+midpoint line. Packing disjoint half-open squares into a
+fixed strip gives O(1/ell) per scale, uniformly in the row
+pair. At the minimum side [eta,2eta) the Lipschitz bound
+forces acceptance for gap >= C1*eta, with C1 fixed sufficiently
+large. The same argument covers the empty-root case by taking
+C1 larger than the bounded-box gap per root side.
+
+Exact holes and two-dimensional summation
+Fix a row pair and one tile. The original corridor, old
+interval deletions, q-nonneutral test and Q/d-projection
+test act separately on the two sides of this rectangle.
+A deleted value may therefore be set to zero in its own
+one-variable sequence. Prefix estimates are needed for
+every partial interval, not just the complete list.
+With h bounded by C*q*K and h of fixed nonzero sign, the
+number of projected multiples is at most floor(C*q*K/n)
+for n=Q/d. This is a count from zero for the entire positive
+magnitude corridor and avoids a spurious +1. Dividing by q*K
+gives d/Q. Full minus neutral and at most P remaining
+interval pieces give the stated envelope. No independent
+distribution of private anchor lifts is used.
+
+The finite summation-by-parts identity is the rectangular
+prefix product against successive differences of the
+multiplier, with zero extension at the upper edges. The
+interior mixed differences are bounded by the integrated
+absolute mixed derivative; the two boundary sums are
+one-variable variations. This explains the precise norm
+used in the proof and why exact holes require no variation
+of their indicators: they are part of the sequences. The
+reciprocal of x-r(Z)*y on an accepted tile costs O(1/ell)
+in that norm. Each differentiation costs one more inverse
+ell and each corresponding integration range has length
+ell. The Z derivative adds the one-reciprocal term
+H/(X*ell) and the squared-reciprocal term
+H*|s|/(X^2*ell^2). Dividing the boundary terms by Delta and
+averaging the integral term gives H/(Delta*ell) because
+Delta<=X and nu<=ell. This is valid for signs negative
+or positive on the tile.
+
+The product of the two global envelopes is bounded uniformly
+at two starts. The mixed d/Q term uses the divisor sum at
+a fixed pivot, giving X^(7/6+b+o(1)); the d^2/(QQ') term
+uses O(X^2/d^2) row pairs for each d and gives
+X^(7/6+delta+2b+o(1)). Both fit X^(4/3+o(1)) by the
+inherited strict range. The factors of log X needed to write
+the final L^-4 convention are absorbed through epsilon.
+Multiplying the O(1/ell) tile count by the variation
+estimate and summing yields H/(Delta*lambda^2).
+
+Rounding, optional holes and centering
+At an integer atom M is the appropriate floor or ceil-1
+for the exact prefix. Factoring the continuous exponential
+leaves a pole-subtracted amplitude whose value and
+theta-derivative are bounded uniformly in f-M in [0,1].
+Its partial-sum envelope has the extra K/Q=O(X^(-1/6))
+factor. The proof never differentiates M in Z. Summing the
+O(1/ell) tile counts gives the stated rounding term.
+
+Optional bands are the earlier fixed interval deletions,
+with at most P surviving intervals on each side of a tile.
+Their endpoints and the arithmetic masks are applied
+literally. The P^2 accommodates the two independent sides.
+The argument does not cover arbitrary joint h,h' holes
+or a moving frequency mask within J. For actual centering
+the row-pair mask and its tiling are unchanged on J x J.
+Each continuous individual phase has derivative comparable
+to 1/H and relative derivative O(1/X); a one-side Abel
+bound after integrating once gives H/Delta. The product of
+means then costs (H/Delta)^2/lambda, within
+H/(Delta*lambda^2). The independent-start rounding bounds
+work as on the diagonal. This establishes centered
+covariance for that same fixed mask only.
+
+Moving-strip adverse and exact controls
+Use independent native Gaussian rotations with different
+constants from the producer, two genuine split anchors
+53 and 61, and both original phases. A and A' are near the
+ratio 1:2 and the pivots are coprime. On the real interval
+[2X/5,3X/5], choose a true nonneutral index pair matching
+near 11X/20 rather than at the midpoint. With rational
+arithmetic the exact derivative root lies inside J and
+the endpoint signs are opposite in all four time-offset
+choices. A version of the tile test using only lambda
+accepts the crossing pair. The actual eta, including nu,
+omits it. On the same rows an approximately equal pair of
+physical normalized frequencies gives a widely separated
+reduced-frequency pair on a genuinely accepted tile.
+A separate native pair with a large common pivot divisor
+supplies both active quotient and active neutral holes.
+The exact two-variable discrete Abel identity is checked
+on those native index sets with signed scalar controls and
+an extra literal interval deletion. This is a control of
+the summation identity, not a numerical oscillatory estimate.
+
+Omitted scope
+The result leaves the genuine moving derivative neighborhood
+and the unresolved boundary-scale tiles around it
+(of width O(max(lambda,nu)) in the fixed corridor). A large
+reduced-frequency difference does not imply separation.
+The stated result also does not extend beyond its original
+row masks or to unpriced joint/time-dependent deletions.
+There is no bound here for the full critical covariance or
+every-start Boolean lower bound.
+
+Replay
+  python3 -I -B A303656_Wave440.py \
+    PROOF.md A303656_Wave437.py (use the exact helper from #3172)
+No GitHub writes.

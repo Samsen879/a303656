@@ -1,0 +1,28 @@
+{
+  "source_commit": "2873337939ace1136df074d6c8535d7431b40bad",
+  "tail": {
+    "id": "3068",
+    "commit": "2873337939ace1136df074d6c8535d7431b40bad",
+    "receipt_sha256": "8b5f60e30b4371f253e4c4cec7be15b665f66e191e7a467374cb88515fee4aa4",
+    "before": 32,
+    "after": 30,
+    "retire": [
+      [
+        166753,
+        1
+      ],
+      [
+        9809,
+        1
+      ]
+    ]
+  },
+  "max_keys": 2,
+  "max_stock_tests": 30000,
+  "translated_unit_gates": [
+    29,
+    53,
+    43,
+    59
+  ]
+}

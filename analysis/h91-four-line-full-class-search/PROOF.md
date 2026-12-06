@@ -1,0 +1,11 @@
+# Four-line exact full-class search for bounded H91 norms
+
+For a fixed oriented coordinate phase, write the lattice as (X,Y)=(X0,Y0)+J*(a*r+11*b*w,b*r+a*w), with K=a²−11b²>0 and gcd(a,K)=1. Inverting the integer matrix shows it is exactly Y=Y0+J*y and X=X0+J*(rho*y+K*x), where rho=11*b*a^(-1) mod K. This retains the covariance between X and Y, not just their independent mod-J projections.
+
+Write M=A²+44 and impose A<X<=10A. On the positive norm curve this constrains |Y|<=floor(sqrt(9A²−4)), encompassing both signs at once. As a function of integer y, the required x is g(y)=(sqrt(M+11*(Y0+J*y)²)-X0-J*rho*y)/(J*K); its positive curvature is at most 11J/(A*K).
+
+Use blocks of radius L=floor((15*A*K/(88*J))^(1/3)). At the integer midpoint obtain an exact rational approximation to g' using a scaled integer square root, with error at most 1/(32L²) for L>=1, and take the last continued-fraction convergent p/q with q<=L. Its scaled linear approximation error across the block is at most 1+1/32; Taylor's remainder after multiplying by q contributes at most 15/16. Thus q*g(y)-p*y differs from its midpoint value by less than 2. There are at most four integer lines q*x-p*y=k to test. Integer square roots give the exact floor of the midpoint value. Radius zero simply means a single-column block.
+
+Substitute x=(p*y+k)/q into the original norm. The result is a quadratic over the integers after clearing q²; the leading coefficient cannot vanish because 11 is nonsquare and q*J is nonzero. Use discriminant-square tests, integral roots, divisibility by q, the exact block bounds and original positive height. This is necessary and sufficient over the entire class. The number of blocks is O(1+(A/J)^(2/3)/K^(1/3)). The original linked frozen A is much too large to materialize with this procedure; no claim of practical frozen exhaustive search follows.
+
+Run python3 -I -B check.py. Each fully verified nonfrozen example has 20,407,181 candidate X projection columns and takes 630 blocks and 2,520 quadratic tests. The first exact phase has one genuine solution, the second phase is empty within the height cut. Its representative comes from the same norm via the positive unit 199+60*sqrt(11), preserving orientation but moving outside the cut. These two fixture outcomes do not establish any frozen phase outcome.

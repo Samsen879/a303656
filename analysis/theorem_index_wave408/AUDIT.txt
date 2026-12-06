@@ -1,0 +1,179 @@
+A303656 theorem index | Wave 408 | Norm-resolved balanced bulk cutoff
+
+Verified #3054 at 8afff655f5a3aa97f33b0d493dc263dbdce3ddbe.
+Let H=C X^(2/3), G=log log X, B=H/G, L=1+log X, v=X^beta
+for fixed 0<beta<1/87, P=X^(beta/2), and N0=X/(256B).
+On the original bulk rows, the signed balanced semiprime block
+of distinct split primes p,q in [P,2P] costs
+  O_C,beta(H(1+log L)(1+J)^2/L^2)
+on every clipped magnitude interval in [N0*2^(-J),infinity),
+for integral 1<=J<=sqrt(L)/(1+log L). This is uniform in each
+original real start X/3<=Z<=X, both phases 73 and 181 mod 216
+separately, and either numerator sign. At maximal J the cost
+is O(H/(L G))=o(H/log v).
+
+Qualification to the source comparison
+  The ratio of the previous lower cutoff N0/(2L) to this
+  cutoff is exactly 2^J/(2L). The new cutoff is lower only
+  for J>log_2(2L), and the ratio grows without bound when
+  J-log_2(2L) tends to infinity, in particular at maximal J.
+  The phrase about a growing factor does not hold for every
+  allowed J. The uniform bound itself needs no correction.
+
+Active rows and two genuine branches
+  At either active endpoint sqrt(AB)=o(B*N0*2^(-J)),
+  since J<=sqrt(L)/(1+log L). From 20 lambda_i>N,
+  R_0>=H and R_i<=2R_0, obtain S=sqrt(A*R_0)>>BN,
+  and sqrt(A)>>sqrt(X)*2^(-J). Each active dyadic group
+  U<=S<2U has U>>X*2^(-J). There are O(1+J) groups.
+  The exact identity is S^2=A*(Gamma-g^2*A)-n^2 with
+  Gamma=Z+12. On A<=Gamma/(2g^2), R_i is comparable
+  to X, A is comparable to U^2/X, and F_i<<X/U.
+  On A>Gamma/(2g^2), A is comparable to X,
+  Gamma-g^2*A=R_0+n^2/A<<U^2/X, and F_i<<U/X.
+  Thus both branches lie in norm intervals of length
+  O(U^2/X), with distinct radius bounds.
+
+V_g annular average
+  The split-prime product up to sqrt(L) has nonnegative
+  squarefree expansion with a_d=product 2/(r-2) and
+  d<=sqrt(L)^sqrt(L)=X^o(1). For fixed s at a split
+  prime there are at most six t residues satisfying
+  E_g(s^2+t^2)=0, hence at most d*6^omega(d) residue
+  pairs by CRT. In one shifted dZ^2 lattice, cells
+  wholly inside a squared-norm annulus I give
+  O(|I|/d^2), and cells meeting either circle give
+  O(sqrt(X)/d+1). This covers either equality convention
+  and retains the boundary term even when |I|=0.
+  Summing yields
+    |I| sum_d a_d*6^omega(d)/d
+    + sqrt(X) sum_d a_d*6^omega(d)
+    + sum_d a_d*d*6^omega(d).
+  The first series is bounded by its convergent Euler
+  product. The other two costs are X^(1/2+o(1)) and
+  X^o(1), respectively. Since U^2/X>>X*2^(-2J)
+  dominates these errors, each branch has total top
+  weight O_C(U^2/X). Only the finite V_g envelope is
+  extended to the enlarged annular region.
+
+Length-uniform completion and shared digits
+  Select the actual projected marks first. On either branch
+  with radius bound F_*, the true pivot identity gives the
+  fixed z box of size O(Q(w+F_*)). For fixed signed pivot,
+  a squared-norm interval cuts |u|<=Q into at most two
+  intervals, with integer ends obtained by the corresponding
+  inclusive roots. Completing these restricted intervals
+  preserves the logarithmic Fourier cost: split into a
+  bounded number of pieces of length <=dQ and apply the
+  geometric bound for a real linear twist on each piece.
+  The branch class modulo r has l1 norm one and the
+  V_g weight has l1 norm L^O(1). The positive enlargement
+  can discard phase only after selecting the literal marks.
+
+  For d=(r,Q), e=r/d the pivot residue z_* mod e and the
+  companion digit t0 mod d give the exact class
+    z' = inv(e)*((sigma Q*t0-n')*inv(u)-z_*) mod dQ,
+    where z=z_*+e*z' and n'=+/-n.
+  The factor dQ retains one extra digit also when a shared
+  prime already divides Q to higher order. The inverse
+  coefficient has gcd gcd(n',Q) with dQ, as in #3039.
+  The zero mode includes O(1/Q) rounding; r=o(Q*(w+F_*))
+  uniformly since Q>>sqrt(X)*2^(-J), w+F_*>>2^(-J),
+  and r<=4X^beta. The nonzero modes of the bottom interval
+  retain their inverse-frequency bound as full periods
+  cancel. Starting with at most O(r) marked branches per
+  pivot and modulus <=rQ, the existing arbitrary-modulus
+  Weil-Estermann bound gives O(X^(3/4+epsilon)*r^(3/2)).
+  Summing either prime projection and the two-prime
+  family preserves the main reciprocal factors and
+  gives error O(X^(5/6)) for each projection type.
+
+Near/late switch and J-wide total
+  The signed plateau lemma is applied group by group at both
+  original endpoints, with f_N(U)=min(1,NH/U). A common
+  plateau uses only the lower reference center; otherwise
+  each endpoint uses its actual profile and active support.
+  The near width is c on the small branch but min(c,U/X)
+  on the large branch. Uniformly 1/N is below both widths
+  eventually, since 1/N<<X^(-1/3+o(1)) and U/X>>2^(-J).
+  In the near range the exact displacement
+  2*sqrt(A R_i)*w+A*w^2 is O(Uw). For w>=1/N the
+  enclosing physical interval has length at least B and
+  positive height comparable to X. The #3039 fixed-
+  resultant short-progression estimate therefore gives
+  count O(Uw/r) for each actual surviving gate. Including
+  the signed-polynomial cap and two reciprocal prime sums
+  gives near charge O((1+log L)*U*f_N(U)/(N L^2)) per
+  group after the distance sum. The first bin includes
+  distance zero and a boundary bin can be clipped at the
+  switch. With O(1+J) groups and U*f_N(U)<=NH, near
+  costs O(H(1+log L)(1+J)/L^2) per frequency band.
+
+  In late bins the completed main count is
+  O(U^2*(w+F_*)/(X L^3)). The small branch starts
+  at c, so the F_*=X/U contribution is summed on
+  a bounded reciprocal-width series. The large branch
+  starts at min(c,U/X), where w+U/X=O_C(w), and
+  pays only O(L) distance bins. The group sums
+    sum f_N(U)*U^2/X = O(NH)
+    sum f_N(U)*U = O(NH(1+J))
+  follow from geometry and the group count, respectively.
+  The completion main terms therefore cost
+  O(H/L^2+H(1+J)/L^3) per band. Completion errors enter
+  only at w>>2^(-J), with N>=X^(1/3-o(1)).
+  The factor 1/(Nw), even after all bands, groups, and
+  distance bins, reduces the total error to X^(1/2+o(1)).
+  Thus the former inverse-square far charge is avoided.
+
+  Down to N0*2^(-J) there are O(1+J) low bands below N0.
+  Clip with left-inclusive projected integer ceilings, retain
+  the two physical endpoint profiles, and splice exactly
+  at N0 to #3042, whose cost there is O(H/L^2).
+  This proves the claimed J-wide bound. Any sharp physical
+  equality atom belongs once to the full signed formula.
+  The result is for the named balanced bulk block only;
+  the complete Boolean estimate remains open.
+
+Independent bounded controls
+  The published manifest and transcript reproduced exactly.
+  A separate checker with X=2^98304, maximal J=21, and
+  primes 37,41 builds both norm branches in both phases
+  at true logarithmic smoothing. The small branch shifts
+  are 6030010 and 6029956; the large branch uses the
+  distinct determinant-six family
+    (s,t)=(k*c+1,k*(4c+6)+4), (c,b)=(c,4c+6).
+  Both branches pass the original mixed prime assignments,
+  literal endpoint and signed harmonic controls. The large
+  pivot is divisible by 37^2, with 41 unshared. Same-phase
+  shifts 4428 and 8856 preserve the 41 gate and pass
+  the weakened modulus Q, while failing the true 37
+  gate and the dQ congruence. A fixed-pivot interval
+  also realizes two disjoint singleton u-intervals.
+  In each phase the same large row supplies a genuine
+  nearest mark at distance 5x/6 from its actual lower
+  center, with F0=x/6 and U/X<5x/6<1/32. Its
+  exact quadratic displacement is 5/2 times the linear
+  term. This is a late mark below a fixed near width.
+  The independent squarefree-weight check includes the
+  zero-width equality annulus A=25, with 12 lattice
+  points of total weight 20 for each g. These are finite
+  controls; uniformity comes from the bounds above.
+
+Pins and offline replay
+  #3054 8afff655f5a3aa97f33b0d493dc263dbdce3ddbe
+  analysis/gap24_norm_resolved_frequency
+    manifest SHA-256 8a3bde9ee286493e7f780b416bc4447db45a4c650ea53e43dc079c77be3bca36
+    proof SHA-256 c75dff11cf4dba69397f0037b18a413f94da6814fab3a9f01e36652467057f4d
+    replay SHA-256 8266e183e975f20c0ccc90a45e2671a22fd253b88546dfa8fac0f6ca85274990
+  #3049 f6ca59fdd2cc36381da34b1f614e66531ed0366a
+  #3047 801ef197eb21b2bdd0f68b0dd72a46dbe55dfe4e
+  #3042 630b01b6423638b0127076440c9d619bb151f595
+  #3039 ac0d2d706367cb8e181bb64ebb42244d54df0749
+  Nair-Tenenbaum, Theorem 1 and Corollary 3
+  https://tenenb.perso.math.cnrs.fr/PPP/ShortSums.pdf
+  Estermann bound as quoted in Tao-Teravainen, Section 3.5
+  https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/jlms.12663
+  Published replay python3 -I -B replay.py | cmp - ROOT_REPLAY.txt
+  Independent replay python3 -I -B independent.py
+    checker SHA-256 9d9f1b8dbc05340e04edc0c7ecd77777bad61d8ca68f94f2e99036dca9594a1e
+    log SHA-256 617da40154898c03e7d73e1a12c17bb47846401c1c89402a9517138bf6823ef2

@@ -1,0 +1,8 @@
+Exact Fubini with active inner bulk cut 73 outer length 200 inner length 100 shifts 1
+Native 73 24 low labelled shifts 46603378 signed sign -1 |signed|/absolute < 1e-6; survivor/absolute >= 1/8
+Native 73 24 large labelled shifts 1 signed/absolute = 1
+Exact Fubini with active inner bulk cut 181 outer length 200 inner length 100 shifts 1
+Native 181 46 low labelled shifts 64079646 signed sign 1 |signed|/absolute < 1e-6; survivor/absolute >= 1/8
+Native 181 46 large labelled shifts 1 signed/absolute = 1
+Native-prime label mass: shared anchor 1594656/205376405 distinct-anchor shared-late union 462/2082925 multiplicity excess 2/2082925
+PASS: actual Fubini, positive and adverse sectors, overlap and sharing

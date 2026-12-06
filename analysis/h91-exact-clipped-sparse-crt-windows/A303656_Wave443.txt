@@ -1,0 +1,99 @@
+A303656 independent theorem index | Wave 443
+#3196 earliest H91 finite four-hit position and exact clipped windows
+
+Disposition
+Verified the first nonnegative four-hit position t=107671037103
+for all six-row positive finite odd cap assignments. Recomputed the
+12 published clipped histograms, their exact signed zero-hit errors
+and the cyclic correction bounds. The result is confined to the
+six frozen Pell valuation rows. No global norm or new witness follows.
+
+Immutable pins
+#3196 bd12745e71610544a4963fc626c4efee4a2a49d8
+  analysis/h91-exact-clipped-sparse-crt-windows
+  PROOF.md SHA256 8a336efb50d8c98a562646cecf5ad177deb90cb53806a66fc66485ddca7342fe
+  h91_six_row_clipped_windows.py SHA256
+  b665c8ae25ba79bd49de8025ce878c1d3986623b60b990c21564eab5468029a2
+  ROOT_REPLAY.txt SHA256
+  1d763f2675d283629e8973325b88164f756ff7d0cf7362297cdea335fd690ceb
+#3192 7105675dc25b0e9e5a4aaf3a650c84dd9380925a
+  Complete-period histogram, support of the six-row pattern,
+  and upper bound of four simultaneous hits.
+#3189 f1be285fa77c81c80b72655a0c58ee89ff3c87ee
+  Native row and odd-shell data.
+Frozen Pell source h91_first_joint_odd_veto.py SHA256
+  d7a0c4783c59624f41eaf118a20f02a7b39c51389a949a92c0df725ba9f2754c
+Independent Wave 441 native arithmetic helper SHA256
+  0f086bb28d03ecc68e301f40280bd433eea888107f9b22a2db7f00c61f4e5560
+The exact local public manifest and both source replay transcripts were
+also checked separately from the independent calculation.
+
+Earliest four hits
+Every four-hit point must read base roots in 10079, 161263 and 1523
+and exactly one of the last three rows. Those three rows cannot hit
+together in any pair because their shared 197 roots are disjoint.
+For each of the five choices of the last root, the four moduli are
+pairwise coprime. The independent checker enumerated the 2*2*2*5
+CRT idempotent sums with canonical representatives, using the
+native roots rebuilt from the exact frozen Pell progression.
+The winning residue uses labels (3043,3013,92,164) and parent modulus
+7613996739277. The next parent minimum is 957033661221.
+At the winner the six native valuation/unit reads are
+  ((1,2760),(1,70506),(1,93),(0,683),(1,12704),(0,42625)).
+Thus the minimum parent already has the four exact valuation-one hits.
+Every allowed positive odd cap includes those hits, and the parent
+lower bound excludes every earlier nonnegative t independently of caps.
+
+Independent signed inversion and discrepancies
+Expand the full six-factor product of (1+y*hit_i) using the signed
+Pell shells. The checker does not use the source's shortened three-
+block expansion. Each congruence is joined by compatibility at gcd
+and then by solving on the second progression. Incompatible terms
+are dropped and equal signed terms are combined. The terms of degree
+j measure the exact binomial moment B_j = sum_t C(h(t),j). Descending
+triangular subtraction computes H_j = B_j - sum_{k>j} C(k,j)*H_k
+and verifies all the forward equations. Separately setting y=-1
+isolates zero hits.
+
+For each residue a of modulus m, the count on inclusive [lo,hi]
+is floor((hi-a)/m)-floor((lo-1-a)/m). This direct floor arithmetic
+is compared with the grouped suffix/prefix algorithm on every
+published interval. With q,r from (hi-lo+1)=q*m+r, the arc after
+lo mod m has length r. At wrap, prefix(s) is subtracted from the
+whole-cycle mass and the wrapped prefix is added. Prefix at k
+always includes residues strictly less than k. This keeps both
+inclusive endpoints exact. Writing arc signed mass A and whole
+mass C, its discrepancy from the uniform mean is A-r*C/m.
+The source bound follows from -C_minus<=A<=C_plus. The source's
+zero-hit error bounds and exact signed errors agree with the
+independent grouped calculation. A shifted complete period also
+agrees with the base period with zero correction in every block.
+
+Before the earliest point, the histograms (0,1,2,3,4 hits) are
+  cap 1: (105103641246,2560048912,7343266,3679,0)
+  cap 3: (105103641030,2560049128,7343266,3679,0)
+  mixed (1,3,1,3,1,3): (105103641159,2560048999,7343266,3679,0).
+Including the endpoint adds a four-hit point only. The exact
+zero-hit discrepancies for the first two pre-endpoint windows
+are in (-2.537,-2.536) and (-5.770,-5.769), respectively.
+These are particular windows, not uniform numerical bounds.
+
+New native wraparound adverse
+Let M=74659465538634288313127744741168383, the cap-one period.
+On the inclusive native window [M-33,M+90], actual Pell
+valuations at all 124 addresses give (120,4,0,0,0). The
+suffix [M-33,M-1] gives (31,2,0,0,0), and the prefix
+[M,M+90] gives (89,2,0,0,0). In the signed zero-hit expansion
+the genuine modulus-197 block has weight -1 at
+88,90,164,166. Its suffix contributes -2, its wrapped prefix
+-2, total -4. Applying a wrong clipped/no-wrap remainder
+rule to every modulus block predicts 122 zero-hit positions,
+whereas the exact answer is 120. Excluding the right endpoint
+would instead miss the genuine 13003 valuation-one hit at M+90.
+
+Replay
+  python3 -I -B A303656_Wave443.py . PATH_TO_PINNED_A303656_Wave441.py
+No raw long window is enumerated. The independent check reads the
+40 arithmetic parent classes and uses signed sparse CRT terms,
+with direct Pell evaluation only on short native controls.
+The helper is in #3189 at c36d3817c6301b79673dc1ba02c0799021d21579.

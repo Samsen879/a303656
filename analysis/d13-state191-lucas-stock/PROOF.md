@@ -1,0 +1,11 @@
+# A Lucas-trace stock restriction and native state-191 reciprocal-label bound
+
+Use the actual block-33 stock of [#3214](https://github.com/Samsen879/a303656/pull/3214). For any genuine stock prime r with s=v2(r-1) equal to 5 or 6, (r+1)/2 has a prime factor exceeding 12000 whenever r is in the original factor cut. That quantity is odd and below 1060369870272, so it has at most two such factors counted with multiplicity.
+
+Indeed 3 has exact order 16*513 modulo r. Put m=2^(s-4). Every root x of x^m=3 in F_r has order 2^s*513, so is nonsquare. For y^2=x one has y^r=-y. The norm-one element z=(1+y)/(1-y) therefore satisfies z^(r+1)=1 and has trace T=2*(1+x)/(1-x). Suppose (r+1)/2 is 12000-smooth. Its bound in the authentic cut makes r+1 divide W=2 times the product of maximal powers of all odd primes at most 12000, with each power within 1060369870272. Then the Lucas trace z^W+z^(-W)=2 for every root x.
+
+In the quadratic or quartic algebra over the original stock with x^m=3, the exact Lucas recurrences give unit gcd for the norm of (V_W(T)-2), separately at m=2 and m=4. This excludes the supposition. The short replay uses exact coefficient arithmetic; for m=4 the sign involution first transfers to the quadratic algebra. The reduced stock excludes actual prime factors 16417 and 2084833 of the full cyclotomic value; both satisfy the trace-2 condition in the quadratic algebra, so exchanging full and true stocks is invalid.
+
+Separately, in original state 191 of [#3200](https://github.com/Samsen879/a303656/pull/3200), use both ordered residues 8 and 9 from [#3223](https://github.com/Samsen879/a303656/pull/3223). Put d=16416 and p=1+d*a*ell_p<q=1+d*b*ell_q with distinct large order labels. If each label divides the other prime's (prime+1)/2, then the label product divides (p+q)/2. The opposite mod-17 residues force p+q=34*j*ell_p*ell_q. Because each p,q is 1 modulo 16416, j is coprime to 8208. Both physical orientations imply j<=493 and the exact label-product bounds 71101961267 and 71101970171. Substitute into d^2*a*b*ell_p*ell_q=p*q-(p+q)+1 to obtain a*b>=32151 in each direction. Thus the stated reciprocal-label subcase below that bound is excluded, not the full state 191 or the literal square equations.
+
+Run python3 -I -B check.py; it checks the exact traces, genuine stock gcd and both native numeric bounds.

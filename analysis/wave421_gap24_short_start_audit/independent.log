@@ -1,0 +1,12 @@
+Exponent ledger 229/256 26515/29696 78859/89088 69463/89088 gap 49/29696 far relative -34275/29696
+Squared annulus exact expansion g 1 closed upper/removed lower 16 4 prime residue roots {5: 17, 13: 49, 17: 65}
+Squared annulus exact expansion g 3 closed upper/removed lower 16 4 prime residue roots {5: 17, 13: 49, 17: 65}
+Unit-neighbor curvature test s zero radius then radius >16, other side inactive
+Unit-neighbor curvature test t zero radius then radius >16, other side inactive
+Paired s phase 73 levels 32905 53857 spacing 143/17 pieces 44 paid discrepancies 1 signed atom error -9/65 positive/negative native summands 6 6
+Paired s phase 181 levels 37549 51805 spacing 143/17 pieces 50 paid discrepancies 1 signed atom error 9/65 positive/negative native summands 2 0
+Paired t phase 73 levels 375049 984601 spacing 540/17 pieces 46 paid discrepancies 2 signed atom error -18/65 positive/negative native summands 2 2
+Paired t phase 181 levels 378181 569557 spacing 135/16 pieces 150 paid discrepancies 1 signed atom error 8/65 positive/negative native summands 4 0
+Original native phase 73 bulk stratum, coefficient sign, atoms [('zero', '>0', 0, 0), ('partial', '<0', 0, 0), ('full', '>0', 1, 0)]
+Original native phase 181 bulk stratum, coefficient sign, atoms [('zero', '>0', 0, 0), ('partial', '<0', 0, 0), ('full', '>0', 1, 0)]
+PASS: signed paired cuts, actual annulus, both phases and asymmetric native bulk

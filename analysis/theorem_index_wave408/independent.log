@@ -1,0 +1,13 @@
+annulus, g, point count, direct expanded weight 25 25 1 12 20
+annulus, g, point count, direct expanded weight 25 25 3 12 20
+annulus, g, point count, direct expanded weight 841 917 1 268 221668/495
+annulus, g, point count, direct expanded weight 841 917 3 268 74396/165
+native phase, branch, shift, dyadic log2 U 73 small 6030010 98280
+native phase, branch, shift, dyadic log2 U 73 large 0 98278
+shared square-pivot false gate, phase and shift 73 4428
+genuine late mark below fixed c, phase, quadratic/linear 73 5/2
+native phase, branch, shift, dyadic log2 U 181 small 6029956 98280
+native phase, branch, shift, dyadic log2 U 181 large 0 98278
+shared square-pivot false gate, phase and shift 181 8856
+genuine late mark below fixed c, phase, quadratic/linear 181 5/2
+PASS maximum J=21, literal norm branches, annular boundary, shared digit, and late switch

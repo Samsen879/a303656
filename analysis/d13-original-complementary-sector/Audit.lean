@@ -1,0 +1,14 @@
+import CandidateSector
+
+#print axioms D13CandidateSector.axis_block_iff
+#print axioms D13CandidateSector.original_sector_stock
+#print axioms D13CandidateSector.native_axis_sector_iff
+#print axioms D13CandidateSector.native_quotient_sector_iff
+#print axioms D13CandidateSector.scaled_row_inverse
+#print axioms D13CandidateSector.original_row_inverse_constants
+#print axioms D13CandidateSector.original_row_from_physical_exponent
+#print axioms D13CandidateSector.native_split_from_source_sector
+#print axioms D13CandidateSector.archived_anchor_sector_failure
+#print axioms D13CandidateSector.native_predecessor_control
+#print axioms D13CandidateSector.synthetic_sector_control
+#print axioms D13CandidateSector.shared_stock_factor_control
