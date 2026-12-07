@@ -1,7 +1,7 @@
 # Wave 4 · 2026-12-07 (HKT)
 - **ESCALATION — owner review.** Hold S1's conditional global extension. Its finite replay stops at `10^7`. S1/S4 returned source links despite restricted browsing, and those dependencies require separate source review.
 - **Accepted with corrections:** Original frozen W3-N2a only, with coverage of a complete real native primary layer as a hypothesis. General B1 and (N) remain open.
-- S1 and S2 are PENDING two mathematical referees each. Owner to route one per claim across model families.
+- R01 D-CRIT and D-INC have one scoped OpenAI ACCEPT each. Both remain PENDING a cross-model referee.
 - S4 and new S5 scopes are PENDING one mathematical referee each. The 3,794-prime S4 mixed search remains open.
 - S3 is a LIT MEMO. Altered-base and other-conjecture comparisons are DRIFT for A303656. No external citation is verified by X06.
 - X06 reproduced the conservative S1 bounds, S2 cubic grids and finite controls, S4 mixed 315 margins and both catalogues, and B0 negative controls.
@@ -9,6 +9,6 @@
 - B0 finished with a 19m17s observed research interval and complete intake, below the 90-minute goal.
 - All five originals and the 21-entry intake manifest are preserved. The four exact Codex heads are ancestors of the R01 integration branch.
 - **Target statuses:** No changes. See the [referee queue](referee/R01_QUEUE.md) and [verification record](rounds/R01/X06/VERIFICATION.md).
-- **R02 收件：** 五槽均已回卡。D-CRIT、D-INC 冻结范围首审各 ACCEPT（1/2）；没有升级目标。
-- **复验待办：** D-CORR 交叉矩反例、D-ARITH 有限与局部尾项、D-INC 末轮与投影红队候选。
-- X05 `10^9` 有限数据已交付，尚无完整无限尾；不启动全局延伸或超预算复算。
+- R02 D-CORR and D-ARITH are candidates. The D-INC red team supplies no vote.
+- X06 recorded 13 independent bounded controls and one receipt arithmetic check. Heavy author panels remain open.
+- X05 #3823 is an exact merge ancestor. No target status changes; (N) remains open. [R02 verification](rounds/R02/X06/VERIFICATION.md)
