@@ -12,3 +12,4 @@
 - R02 D-CORR and D-ARITH are candidates. The D-INC red team supplies no vote.
 - X06 recorded 13 independent bounded controls and one receipt arithmetic check. Heavy author panels remain open.
 - X05 #3823 is an exact merge ancestor. No target status changes; (N) remains open. [R02 verification](rounds/R02/X06/VERIFICATION.md)
+- R03 四槽开工：D-INC 修订、D-ARITH 局部续推、两条独立审稿；反例审查排队。

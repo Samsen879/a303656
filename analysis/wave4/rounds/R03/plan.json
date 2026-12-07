@@ -1,0 +1,194 @@
+{
+  "round": "03",
+  "state": "IN_PROGRESS",
+  "base": "d821faf2b0c7ea740934b7d8e5e3b00a9cda3fc8",
+  "scope_adjustments": [
+    "R01 D-CRIT/D-INC owner cross-model votes reserved; not replaced by Pro",
+    "C2 precondition not evidenced by merged X03 data; flex used for referee",
+    "R01 S1 §10 / global assembly and unapproved heavy replay remain held"
+  ],
+  "slots": [
+    {
+      "slot": "S1",
+      "lane": "A",
+      "target": "D-INC",
+      "subtask": "A2",
+      "status": "RUNNING",
+      "prompt": "analysis/wave4/rounds/R03/S1-A-D-INC/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/A.md",
+          "upload_name": "A.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/S2-A-D-INC/report.md",
+          "upload_name": "R01-DINC-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R02/S4-R-D-INC/original/REF-D-INC-report.md",
+          "upload_name": "REF-DINC-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R02/S5-R-D-INC/original/W4-R02-S5_REDTEAM-DINC.md",
+          "upload_name": "S5-REDTEAM-DINC.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R02/X06/VERIFICATION.md",
+          "upload_name": "R02-X06.md"
+        }
+      ],
+      "sent_at": "2026-12-07T15:21:32.172000Z",
+      "model": "6 Pro"
+    },
+    {
+      "slot": "S2",
+      "lane": "A",
+      "target": "D-ARITH",
+      "subtask": "A4",
+      "status": "RUNNING",
+      "prompt": "analysis/wave4/rounds/R03/S2-A-D-ARITH/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/A.md",
+          "upload_name": "A.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R02/S2-A-D-ARITH/original/W4-R02-S2_D-ARITH.md",
+          "upload_name": "R02-DARITH-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R02/S2-A-D-ARITH/original/W4-R02-S2_RESULT_CARD.txt",
+          "upload_name": "R02-DARITH-card.txt"
+        },
+        {
+          "path": "analysis/wave4/rounds/R02/X06/VERIFICATION.md",
+          "upload_name": "R02-X06.md"
+        }
+      ],
+      "sent_at": "2026-12-07T15:21:35.225000Z",
+      "model": "6 Pro"
+    },
+    {
+      "slot": "S3",
+      "lane": "R",
+      "target": "D-CORR",
+      "subtask": "R2-DCORR",
+      "status": "RUNNING",
+      "prompt": "analysis/wave4/rounds/R03/S3-R-D-CORR/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/A.md",
+          "upload_name": "A.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R02/S1-A-D-CORR/original/W4-R02-S1_D-CORR.md",
+          "upload_name": "R02-DCORR-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R02/S1-A-D-CORR/original/W4-R02-S1_RESULT_CARD.txt",
+          "upload_name": "R02-DCORR-card.txt"
+        },
+        {
+          "path": "analysis/wave4/rounds/R02/X06/VERIFICATION.md",
+          "upload_name": "R02-X06.md"
+        }
+      ],
+      "sent_at": "2026-12-07T15:21:38.627000Z",
+      "model": "6 Pro"
+    },
+    {
+      "slot": "S4",
+      "lane": "R",
+      "target": "D-ARITH",
+      "subtask": "R2-DARITH",
+      "status": "RUNNING",
+      "prompt": "analysis/wave4/rounds/R03/S4-R-D-ARITH/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/A.md",
+          "upload_name": "A.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R02/S2-A-D-ARITH/original/W4-R02-S2_D-ARITH.md",
+          "upload_name": "R02-DARITH-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R02/S2-A-D-ARITH/original/W4-R02-S2_RESULT_CARD.txt",
+          "upload_name": "R02-DARITH-card.txt"
+        },
+        {
+          "path": "analysis/wave4/rounds/R02/X06/VERIFICATION.md",
+          "upload_name": "R02-X06.md"
+        }
+      ],
+      "sent_at": "2026-12-07T15:21:41.421000Z",
+      "model": "6 Pro"
+    },
+    {
+      "slot": "S5",
+      "lane": "R",
+      "target": "D-CORR",
+      "subtask": "REDTEAM-DCORR",
+      "status": "QUEUED",
+      "prompt": "analysis/wave4/rounds/R03/S5-R-D-CORR/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/A.md",
+          "upload_name": "A.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R02/S1-A-D-CORR/original/W4-R02-S1_D-CORR.md",
+          "upload_name": "R02-DCORR-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R02/S1-A-D-CORR/original/W4-R02-S1_RESULT_CARD.txt",
+          "upload_name": "R02-DCORR-card.txt"
+        },
+        {
+          "path": "analysis/wave4/rounds/R02/X06/VERIFICATION.md",
+          "upload_name": "R02-X06.md"
+        }
+      ]
+    }
+  ]
+}
