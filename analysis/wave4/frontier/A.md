@@ -24,10 +24,18 @@ Inherited inputs that are already accepted (dossier §3):
   Wronskian grid checks and cubic grids replayed. The large pool receipts
   were reconciled from archived outputs.
 
-- W4-R02-S1 (D-CORR) and W4-R02-S2 (D-ARITH), candidates pending
-  mathematical review. Bounded fixed-target and top-3 controls are recorded.
+- W4-R02-S1 (D-CORR), PENDING 1/2. R03 S3's first ACCEPT WITH CORRECTIONS
+  requires private covariance and the whole bad-union cap condition.
+- W4-R02-S2 (D-ARITH), PENDING 1/2. R03 S4's first ACCEPT covers the
+  original removed-subfamily scope; the general Z tail remains open.
 - W4-R02-S5 provides D-INC red-team evidence without a referee vote.
   Distinguish full layers, actual last rounds, prescribed pins and projections.
+
+- W4-R03-S1 (D-INC) and S2 (D-ARITH) remain candidates. The finite
+  2/125 controls and bounded top-3 entries replayed. The stronger all-primes
+  D-INC proof remains under review.
+- W4-R03-S5 (D-CORR) supplies no referee vote. The bounded support scan
+  leaves the positive-denominator (7,31,271) example.
 
 ## 3. Failed or rejected approaches (do not repeat)
 
