@@ -1,0 +1,4 @@
+argv=["timeout", "-k", "5s", "120s", "python3", "-I", "/workspace/work/a303656/analysis/wave4/codex/X04/verify.py", "acp", "/workspace/work/a303656/analysis/wave4/codex/X04/instances/b_h3_3465.json", "--cnf", "b_h3_3465.plain.cnf", "--crt", "b_h3_3465.clean.cnf"]
+PASS frozen all-odd N=24 witness and three adverse mutations
+PASS independent checks for b_h3_3465
+wall_ms=1495 peak_kib=30544 exit=0
