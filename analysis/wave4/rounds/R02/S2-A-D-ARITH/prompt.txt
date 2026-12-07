@@ -1,0 +1,176 @@
+=== A303656 WAVE 4 · COMMON RULES (read before anything else) ===
+Round 02 · slot S2 · target D-ARITH · sub-task A4
+
+You are one of several parallel research sessions on the core open problem of the A303656 project. The attached file 01_PROBLEM_DOSSIER.md is your shared context. Read it fully before you start. Its sections 2-3 define the problem (N) and list what is already known.
+
+1. STATUS. A303656 is UNRESOLVED. Everything in the dossier is AI-derived and AI-refereed with exact programs; no human has reviewed it. Do not describe any result as established beyond its recorded status.
+
+2. ONE TARGET. Work only on the registered target and sub-task named above and in the TASK block. A result that does not advance a registered target is recorded as DRIFT and discarded. If you believe the target is mis-stated, say so in a separate section and still work on it as stated.
+
+3. TAGS. Every claim carries exactly one tag:
+   PROVED · CONDITIONAL (list every hypothesis verbatim) · FINITE COMPUTATION (say exactly what was enumerated and give code) · NEGATIVE STRUCTURAL (a theorem showing a method or construction cannot work) · HEURISTIC · UNRESOLVED.
+   Never upgrade a tag. "Should follow", "standard", "clearly" without proof means UNRESOLVED.
+
+4. RIGOR. Give complete proofs with every inequality checkable and every constant explicit. When you cite a theorem, quote its exact hypotheses and ranges, with the source and theorem number. If you cannot check a citation at the source, mark it UNVERIFIED and do not rely on it for a PROVED claim.
+
+5. KNOWN TRAPS (dossier section 3):
+   - a zero target gives a full line (P-z0);
+   - bounds for one M x M block do not transfer to higher digits, projections or lift sections (P-proj);
+   - Proposition H rules out fixed-measure certificates, not adaptive ones;
+   - the single-class converse is not an iff;
+   - targets z_p are fixed across all rows and lower fibres, and the avoider must be common to all primes.
+
+6. CLOSED ROUTES (dossier section 6). Do not re-enter them:
+   - ppm improvements;
+   - measure-budget threshold raising;
+   - pointwise averaging attacks;
+   - joint-Wieferich searches;
+   - the old GAP24/D13/H91/PELL_JR/CLASS8_Q4/RANK7 lines;
+   - re-deriving known lemmas without new content.
+
+7. FROZEN RESULTS. If you find an error in V, A2, P1, L3, L4, SC, Theorem A, R(146) or Proposition H, stop and report it first, with the smallest counterexample or failing inequality you can give.
+
+8. COMPUTATION. You may write and run code. Include it. Every finite claim needs a verifier that someone else can run with the Python standard library (or a clearly named package). The reference definitions are in tools/fibrekit.py of the wave-4 package; your definitions must agree with them.
+
+9. HONESTY ABOUT PROGRESS. A clear negative result, such as "this inequality is false: here is the configuration", is a valuable output. Do not pad. Do not claim a step you did not do.
+
+10. LANGUAGE AND OUTPUT. Write in Chinese, with technical terms in English. Organize the report in numbered sections. End with the RESULT CARD below, exactly in this format, with every field filled.
+
+=== RESULT CARD ===
+Claim ID: W4-R02-S2
+Lane / sub-task / target: A / A4 / D-ARITH
+Headline (one sentence):
+Claim type: PROVED | CONDITIONAL | FINITE COMPUTATION | NEGATIVE STRUCTURAL | HEURISTIC | UNRESOLVED | MEMO
+Polarity: POSITIVE (toward (N)) | NEGATIVE (toward a covering, or against a method) | NEUTRAL
+Exact statement(s):
+Hypotheses / conditions (verbatim):
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references):
+Proof location (section numbers of this report):
+Most fragile step:
+Numerical checks done (what, code location, result):
+What this does NOT show:
+Inputs still missing for the target:
+Suggested target status: OPEN | PARTIAL | DONE | KILL-RECOMMENDED
+Proposed next sub-task (at most 3 lines):
+=== END CARD ===
+
+=== WAVE 4 · LANE A · TWO-DIMENSIONAL DISTORTION METHOD ===
+Target: D-ARITH · Sub-task: A4
+
+Goal of the lane. Prove that inert fibre families cannot cover a parity class, using an adaptive-measure ("distortion") argument in the style of Hough (Ann. of Math. 2015) and Balister-Bollobas-Morris-Sahasrabudhe-Tiba (BBMST). Proposition H rules out fixed-measure certificates. It does not rule out measures that depend on the revealed targets, and that is exactly what the distortion method uses.
+
+Browsing: off, except that you may open these sources to read exact statements:
+  arXiv:2211.01417 (BBMST, "Erdos covering systems", exposition: Theorem 2.1, Lemmas 3.2, 4.1, 4.2)
+  arXiv:1811.03547 (BBMST, Invent. Math. 228 (2022), general moduli)
+  arXiv:1901.11465 (BBMST, Erdos-Selfridge with square-free moduli)
+  arXiv:1703.02133 (Hough-Nielsen, LLL/Shearer)
+  arXiv:2611.03290 (distortion over finite nilpotent groups; cosets only)
+For any other citation, quote the statement you rely on and mark it UNVERIFIED if you could not check it.
+
+Dictionary. This is the starting point; you may change it, but you must justify the change.
+ D1. G = Z/N3 x Z/N5 = prod_l G_l, with G_l = Z/l^{a_l} x Z/l^{b_l}; all l are odd.
+ D2. F_p = F_p^c(z_p) depends only on the coordinates l in supp(p). Inside G_l it depends only on the first e = v_l(h3(p)) digits of the a-coordinate and the first f = v_l(h5(p)) digits of the b-coordinate.
+ D3. Reveal the coordinates in a fixed order (by prime, by prime power, or another documented order). A fibre belongs to the round of its last revealed coordinate.
+ D4. Above a lower state x, the trace of F_p on the newly revealed coordinate is {(X,Y) in A_x mu_{l^e} x B_x mu_{l^f} : X + Y = z_p}, lifted. Its relative size is tau_p(x) = N_p(x)/l^{e+f}. The local bounds L4, SC, Wronskian, Garcia-Voloch and Heath-Brown-Konyagin apply to N_p(x).
+ D5. BBMST Lemma 3.2 holds for any product space and any sets measurable in the first k coordinates:
+     sum_k E_{P_{k-1}}[alpha_k^2] / (4 delta_k (1 - delta_k)) < 1  =>  no cover,
+     where alpha_k(x) is the fraction of the fibre above x covered in round k.
+ D6. The real difficulty is bounding E_{P_{k-1}}[alpha_k^2] for the actual distorted measures, uniformly over all targets (including the earlier targets that shaped P_{k-1}).
+
+Planning numbers (heuristic, dossier section 4). Rounds are indexed by top(p); weights w_p^c are exact for p <= 30000 and 1/H_p above; primes go up to 1e7.
+  First moment: 1.7-2.2.
+  Sum over rounds of (round mass)^2: 0.16-0.33.
+  Tail l > 31: 0.003-0.007.
+  Head l <= 31: mass 0.87-1.25.
+  Largest rounds: l = 3 (primes 7, 19, 163, 487, 1459, 39367; mass 0.30-0.46), then l = 5, 11, 7.
+These numbers motivate the lane; they prove nothing.
+
+Obstacles:
+ O1. Correlation: traces of distinct primes in one round can correlate under P_{k-1} when their supports overlap.
+ O2. Arithmetic: rigorous bounds on round masses involve primes whose two orders are simultaneously smooth. Bounds of Bugeaud-Corvaja-Zannier type are ineffective, and an ineffective tail threshold cannot be combined with a computed head.
+ O3. Head: rounds with small l carry mass > 1. They must be certified for all targets and must deliver the density bounds the tail stage needs.
+
+Sub-task menu (your TASK block names one):
+ A1  D-CRIT. Generic 2D criterion with explicit Phi_k: coordinate order, delta schedule, the Lemma 3.2 analogue, a density-inflation lemma (BBMST Lemma 4.2 analogue), Phi_k = diagonal + pair terms; the list of remaining inputs; a back-of-envelope evaluation.
+ A2  D-INC. Trace bounds for all exponent types and targets, and equidistribution of F_p over lower coordinates in the form A1 needs. P-z0 and P-proj must be handled.
+ A3  D-CORR. Bound E_{P_{k-1}}[tau_p tau_p'] for distinct primes in one round (uniform in all targets), or construct a configuration that breaks the bound and repair the method: change the order, condition exactly on shared small primes, or weight the distortion.
+ A4  D-ARITH. Find the minimal arithmetic input and prove effective round-mass bounds: primitive prime divisors, Brun-Titchmarsh, Pomerance-Shparlinski Theorem 3 (state its range), character sums. A GRH version is allowed if labelled CONDITIONAL.
+ A5  D-TAIL. Theorem: there is an explicit L0 such that no cover uses only primes whose periods have all prime factors > L0.
+ A6  D-HEAD. Certified head procedure, valid for all targets; specify the exact Codex computations and their size.
+ A7  N-FULL or N-COND assembly.
+ A8  R-FAMILY. (N) for natural restricted families: squarefree periods, periods coprime to 3, or primitive-root primes.
+
+Expected deliverable. Theorem statements with full proofs for what you claim, explicit constants, and an explicit list of the inputs your argument still needs, each marked proved or missing. If you propose a computation, specify it precisely enough that Codex can run it without asking: inputs, ranges, output format, and expected cost.
+
+== FRONTIER NOTE ==
+# Frontier · Lane A (2D distortion) · state at seed (2026-12-07)
+
+## 1. Accepted
+
+No wave 4 claims yet.
+
+Inherited inputs that are already accepted (dossier §3):
+
+- L4: `z = 0` gives a full line; for `z ≠ 0`, `N ≤ M − 1`, and
+  `N ≤ (M − 1)/2` for different cosets. The two nonzero bounds are in Lean.
+- SC: `N ≤ (M + 1)/2` for the same coset with `z ≠ 0` (refereed; a known
+  cyclotomic-number result).
+- L3, both versions (richness).
+- Theorem F (exact tiling forces parallel lines of one type).
+- The §5.3 count.
+- The Wronskian bound has a local proof, but REF-N1a did not sign off the
+  five-column Wronskian. Cite it as unreviewed.
+
+## 2. Under review
+
+- W4-R01-S1 (D-CRIT), PENDING 0/2. Finite envelope and three-round
+  controls replayed. The cap is \(10^7\); the conditional tail remains open.
+- W4-R01-S2 (D-INC), PENDING 0/2. Full-layer and zero-line controls,
+  Wronskian grid checks and cubic grids replayed. The large pool receipts
+  were reconciled from archived outputs.
+
+## 3. Failed or rejected approaches (do not repeat)
+
+- Fixed-measure certificates: union bounds, LP duals, fixed `μ`.
+  Proposition H caps them on the 19,789 inert primes up to 473,899.
+- LLL with the full dependency graph (wave 2 D1a idea): small primes such as
+  3, 5 and 7 divide many periods, so the graph is too dense. The distortion
+  method is the sequential refinement that handles this; do not return to
+  plain LLL.
+- Exact-tiling descent alone covers only `t = M` (see lane B).
+
+## 4. Open sub-questions
+
+1. Which coordinate order (by prime, by prime power, or custom) best separates
+   head and tail, given that primes with smooth large periods exist (the
+   round-3 primes are `2·3^k + 1`)?
+2. A density-inflation lemma for the marginal of `P_{k−1}` on overlapping
+   supports (the analogue of BBMST Lemma 4.2), with the best constant.
+3. Pair correlation `E_μ[τ_p τ_{p'}]` for distinct primes in one round that
+   share lower coordinates, and its stability under distortion (O1).
+4. Diagonal terms: sup-norm of `τ_p` for `e ≠ f`, and the treatment of `z = 0`
+   lines (P-z0) inside the second moment.
+5. Arithmetic (O2): an effective bound on round masses; how to control primes
+   whose two orders are simultaneously smooth.
+6. Head (O3): a procedure valid for all targets that outputs the density
+   bounds the tail needs.
+7. What arXiv:2611.03290 Theorem 1.4 (repeated indices, summability) gives
+   when a fibre is viewed as a union of cosets, and why it is not enough on its
+   own.
+
+## 5. Next suggested sub-task
+
+R1: A1 (D-CRIT) and A2 (D-INC) in parallel.
+
+Planning numbers: dossier §4 (sum of squared round masses 0.16–0.33; tail
+`ℓ > 31` at most 0.0073).
+
+== TASK ==
+Scope D-ARITH independently of the held S1 global extension. Find the weakest effective arithmetic input needed to bound a single round mass, separating large top from small top with large p, and identify exactly why an ineffective smoothness result cannot certify a computed window. Prove at most a standalone explicitly quantified arithmetic inequality, conditional hypotheses verbatim where applicable; preserve the countercontrol p=86,093,443 with orders 3^16. Verify only the source excerpts allowed by the lane template and mark others UNVERIFIED. No evaluation of S1 §10 threshold, D-TAIL, N-COND/N-FULL assembly, new large computations, or extrapolation of the finite panel.
+
+== ATTACHMENTS ==
+- 01_PROBLEM_DOSSIER.md (analysis/wave4/_seed/01_PROBLEM_DOSSIER.md)
+- A.md (analysis/wave4/frontier/A.md)
+- fibrekit.py (analysis/wave4/tools/fibrekit.py)
+- D-CRIT-report.md (analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md)
+- X06-VERIFICATION.md (analysis/wave4/rounds/R01/X06/VERIFICATION.md)
