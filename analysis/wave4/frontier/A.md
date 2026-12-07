@@ -18,11 +18,16 @@ Inherited inputs that are already accepted (dossier §3):
 
 ## 2. Under review
 
-- W4-R01-S1 (D-CRIT), PENDING 0/2. Finite envelope and three-round
+- W4-R01-S1 (D-CRIT), PENDING 1/2 (R02 S3 OpenAI ACCEPT). Finite envelope and three-round
   controls replayed. The cap is \(10^7\); the conditional tail remains open.
-- W4-R01-S2 (D-INC), PENDING 0/2. Full-layer and zero-line controls,
+- W4-R01-S2 (D-INC), PENDING 1/2 (R02 S4 OpenAI ACCEPT). Full-layer and zero-line controls,
   Wronskian grid checks and cubic grids replayed. The large pool receipts
   were reconciled from archived outputs.
+
+- W4-R02-S1 (D-CORR) and W4-R02-S2 (D-ARITH), candidates pending
+  mathematical review. Bounded fixed-target and top-3 controls are recorded.
+- W4-R02-S5 provides D-INC red-team evidence without a referee vote.
+  Distinguish full layers, actual last rounds, prescribed pins and projections.
 
 ## 3. Failed or rejected approaches (do not repeat)
 

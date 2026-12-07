@@ -1,0 +1,17 @@
+=== RESULT CARD ===
+Claim ID: W4-R02-S1
+Lane / sub-task / target: A / A3 / D-CORR
+Headline (one sentence): 真实目标依赖测度下的同轮异素数 pair 有逐块统一上界，零线与非零 fibre 的投影还能判定何时必有相关放大。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 在 H 下，式 (4) 给出 \(E_P[\tau_p\tau_q]\le\mathcal U_J(\tau_p\tau_q)\le I(J)H_{pq}\)，式 (1) 精确计算 \(H_{pq}\)。可行双零时 \(H_{pq}=\Gamma\omega_p\omega_q\)。在 (10) 的 mixed 配置中，同号时所有非零标签均不放大当且仅当 \(B=1\)，异号且 \(B>\Gamma\) 时每个二次特征类都存在放大与衰减。式 (7a) 否定对全部允许 schedule 统一的实际边际乘积常数。
+Hypotheses / conditions (verbatim): 固定 \(c=(c_1,c_2)\in\{0,1\}^2\)，\(T\) 为有限个互异的素数 \(r>3,\ r\equiv3\pmod4\)，每个 \(z_r\in\mathbb F_r\) 在全部行及全部 lower states 中固定。按奇素数递增揭示完整 prime-primary 块；每轮预定 \(0<\delta_j\le1/2\)；\(p\ne q\) 属于同一轮 \(k\)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): ACP 定义冻结于 4548059e32dbbec29cc6bf597bea3591698a380c，W3 integration 冻结于 b8c83cdd85da440eb3ee5064b83f94a16f4ab3fa。W4-R01-S1、W4-R01-S2 仅作候选接口，所用结论均在本文自证。无外部定理依赖。
+Proof location (section numbers of this report): §§2–3 证明实际核、共享商及逐块界。§4 给出原生反例。§§5–7 证明双零、mixed 与双非零公式。§§7.2、8、9 给出有限总成本、真核极值与次序证书。
+Most fragile step: 给定共享 CRT 低位只在 Haar 下自动产生条件独立。在实际核下须保留私有高位和同一批较早 targets。§8 的模 9 私有层在 \(p\) 一侧，\(q\) 只读模 3。
+Numerical checks done (what, code location, result): FINITE COMPUTATION。自然次序、schedule C、\(p\le10^7\) 的 26,696,714 个无序同轮异素数 pair，任意固定 targets 的实际原始和按 00、01、10、11 分别严格小于 0.087870516527、0.124415262960、0.144726546453、0.121840037034。回放包中 both_nonzero_sum.cpp、stress_panel.py、stress_marginals.py、native_pair_replay.py 配有精确收据。
+What this does NOT show: 全范围的 pair 费用可求和、一般实际相关倍率的最优常数、覆盖或不覆盖均未由本稿解决。(N) 与 A303656 仍为 UNRESOLVED。
+Inputs still missing for the target: 复杂既有历史下同时约束共享格与私有高位的有效界，以及可对未截断素数对一致求和的算术输入。新结果尚待独立 referee。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在 §10 指定的七素数面板上保留两个实际旧轮，精确求 \((43,71)\) 在四类中的实际边际乘积倍率，并测量加入 \(163\) 后的变化。
+=== END CARD ===
