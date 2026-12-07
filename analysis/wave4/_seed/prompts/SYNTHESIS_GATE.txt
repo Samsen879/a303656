@@ -1,0 +1,38 @@
+=== WAVE 4 · SYNTHESIS FOR GATE {{GATE}} ===
+
+You decide nothing by taste. You apply the written rules in 05_GATES_AND_KILL.md (attached) to the attached evidence, and you write the decision card for the owner.
+
+Attached evidence:
+ - every RESULT CARD and REFEREE CARD since the previous gate;
+ - Codex summaries (X01-X05);
+ - targets.json;
+ - the five frontier notes;
+ - ROUND_LOG.md;
+ - 03_LANES.md;
+ - 05_GATES_AND_KILL.md.
+
+Steps:
+ 1. Build a table of accepted, under-review, rejected and DRIFT claims per target. Use claim IDs and referee states only; do not re-referee.
+ 2. For each case in the gate's table, state whether its condition holds, citing the evidence by claim ID or Codex file. If a quantity the rule needs is missing (for example the inflation iota_k from X02), say so, and apply the rule's fallback or recommend a one-round delay.
+ 3. Apply the lane kill rules K1-K5 to every lane.
+ 4. Output the decision:
+    - the case chosen;
+    - target status changes;
+    - slot allocation for the next phase (a table by round type);
+    - lanes put on HOLD or killed;
+    - Codex priorities;
+    - escalations to the owner.
+ 5. In a separate section titled "For the owner", list any place where you think a written rule gives a bad outcome, with reasons. Do not apply your own alternative.
+
+Write in Chinese, technical terms in English. End with:
+
+=== GATE CARD ===
+Gate:
+Case chosen:
+Target status changes:
+Next-phase slot allocation:
+Lanes on HOLD / killed:
+Codex priorities:
+Owner approval required: yes/no (G3, G4, STOP and PUSH always yes)
+Escalations:
+=== END CARD ===

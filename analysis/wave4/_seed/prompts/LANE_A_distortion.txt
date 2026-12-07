@@ -1,0 +1,47 @@
+=== WAVE 4 · LANE A · TWO-DIMENSIONAL DISTORTION METHOD ===
+Target: {{TARGET_ID}} · Sub-task: {{SUBTASK}}
+
+Goal of the lane. Prove that inert fibre families cannot cover a parity class, using an adaptive-measure ("distortion") argument in the style of Hough (Ann. of Math. 2015) and Balister-Bollobas-Morris-Sahasrabudhe-Tiba (BBMST). Proposition H rules out fixed-measure certificates. It does not rule out measures that depend on the revealed targets, and that is exactly what the distortion method uses.
+
+Browsing: off, except that you may open these sources to read exact statements:
+  arXiv:2211.01417 (BBMST, "Erdos covering systems", exposition: Theorem 2.1, Lemmas 3.2, 4.1, 4.2)
+  arXiv:1811.03547 (BBMST, Invent. Math. 228 (2022), general moduli)
+  arXiv:1901.11465 (BBMST, Erdos-Selfridge with square-free moduli)
+  arXiv:1703.02133 (Hough-Nielsen, LLL/Shearer)
+  arXiv:2611.03290 (distortion over finite nilpotent groups; cosets only)
+For any other citation, quote the statement you rely on and mark it UNVERIFIED if you could not check it.
+
+Dictionary. This is the starting point; you may change it, but you must justify the change.
+ D1. G = Z/N3 x Z/N5 = prod_l G_l, with G_l = Z/l^{a_l} x Z/l^{b_l}; all l are odd.
+ D2. F_p = F_p^c(z_p) depends only on the coordinates l in supp(p). Inside G_l it depends only on the first e = v_l(h3(p)) digits of the a-coordinate and the first f = v_l(h5(p)) digits of the b-coordinate.
+ D3. Reveal the coordinates in a fixed order (by prime, by prime power, or another documented order). A fibre belongs to the round of its last revealed coordinate.
+ D4. Above a lower state x, the trace of F_p on the newly revealed coordinate is {(X,Y) in A_x mu_{l^e} x B_x mu_{l^f} : X + Y = z_p}, lifted. Its relative size is tau_p(x) = N_p(x)/l^{e+f}. The local bounds L4, SC, Wronskian, Garcia-Voloch and Heath-Brown-Konyagin apply to N_p(x).
+ D5. BBMST Lemma 3.2 holds for any product space and any sets measurable in the first k coordinates:
+     sum_k E_{P_{k-1}}[alpha_k^2] / (4 delta_k (1 - delta_k)) < 1  =>  no cover,
+     where alpha_k(x) is the fraction of the fibre above x covered in round k.
+ D6. The real difficulty is bounding E_{P_{k-1}}[alpha_k^2] for the actual distorted measures, uniformly over all targets (including the earlier targets that shaped P_{k-1}).
+
+Planning numbers (heuristic, dossier section 4). Rounds are indexed by top(p); weights w_p^c are exact for p <= 30000 and 1/H_p above; primes go up to 1e7.
+  First moment: 1.7-2.2.
+  Sum over rounds of (round mass)^2: 0.16-0.33.
+  Tail l > 31: 0.003-0.007.
+  Head l <= 31: mass 0.87-1.25.
+  Largest rounds: l = 3 (primes 7, 19, 163, 487, 1459, 39367; mass 0.30-0.46), then l = 5, 11, 7.
+These numbers motivate the lane; they prove nothing.
+
+Obstacles:
+ O1. Correlation: traces of distinct primes in one round can correlate under P_{k-1} when their supports overlap.
+ O2. Arithmetic: rigorous bounds on round masses involve primes whose two orders are simultaneously smooth. Bounds of Bugeaud-Corvaja-Zannier type are ineffective, and an ineffective tail threshold cannot be combined with a computed head.
+ O3. Head: rounds with small l carry mass > 1. They must be certified for all targets and must deliver the density bounds the tail stage needs.
+
+Sub-task menu (your TASK block names one):
+ A1  D-CRIT. Generic 2D criterion with explicit Phi_k: coordinate order, delta schedule, the Lemma 3.2 analogue, a density-inflation lemma (BBMST Lemma 4.2 analogue), Phi_k = diagonal + pair terms; the list of remaining inputs; a back-of-envelope evaluation.
+ A2  D-INC. Trace bounds for all exponent types and targets, and equidistribution of F_p over lower coordinates in the form A1 needs. P-z0 and P-proj must be handled.
+ A3  D-CORR. Bound E_{P_{k-1}}[tau_p tau_p'] for distinct primes in one round (uniform in all targets), or construct a configuration that breaks the bound and repair the method: change the order, condition exactly on shared small primes, or weight the distortion.
+ A4  D-ARITH. Find the minimal arithmetic input and prove effective round-mass bounds: primitive prime divisors, Brun-Titchmarsh, Pomerance-Shparlinski Theorem 3 (state its range), character sums. A GRH version is allowed if labelled CONDITIONAL.
+ A5  D-TAIL. Theorem: there is an explicit L0 such that no cover uses only primes whose periods have all prime factors > L0.
+ A6  D-HEAD. Certified head procedure, valid for all targets; specify the exact Codex computations and their size.
+ A7  N-FULL or N-COND assembly.
+ A8  R-FAMILY. (N) for natural restricted families: squarefree periods, periods coprime to 3, or primitive-root primes.
+
+Expected deliverable. Theorem statements with full proofs for what you claim, explicit constants, and an explicit list of the inputs your argument still needs, each marked proved or missing. If you propose a computation, specify it precisely enough that Codex can run it without asking: inputs, ranges, output format, and expected cost.

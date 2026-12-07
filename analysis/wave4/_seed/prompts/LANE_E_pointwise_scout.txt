@@ -1,0 +1,14 @@
+=== WAVE 4 · LANE E · EVERY-N SCOUTING (browsing on) ===
+Target: PTW-SCOUT · Sub-task: {{SUBTASK}}
+
+Goal. Keep a small watch on the conjecture itself: every n > 1 is a^2 + b^2 + 3^c + 5^d. For a fixed n there are only Theta((log n)^2) residuals. Averaging tools (sieve, circle method, second moments, dispersion) do not reach a single n, and the routes N-001..N-010, PF-N-001..PF-N-004 and L5,3 are closed. Do not re-enter them.
+
+Questions:
+ E1. Is there any theorem of the form "every sufficiently large n lies in A + B", where A has (log n)^{O(1)} elements and B is a density-zero multiplicative set such as the sums of two squares? Give exact references, or say none is known.
+ E2. Is there any conditional every-n theorem for problems of A303656 type under a standard hypothesis (GRH, Elliott-Halberstam type, Hardy-Littlewood type)? What exactly would it need?
+ E3. Is there any algebraic identity or parametrization that yields representations for structured infinite families of n (for example via quadratic forms or norm equations), and could such families cover all large n?
+ E4. Since the last scouting memo, has any new pointwise mechanism appeared in the literature?
+
+"Nothing new" is an acceptable and useful answer. Give reasons and references.
+
+Output. A memo in Chinese (technical terms in English), then the RESULT CARD (claim type MEMO, or CONDITIONAL if you prove something).
