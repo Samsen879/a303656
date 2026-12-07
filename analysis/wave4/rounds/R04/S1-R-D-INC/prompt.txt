@@ -1,0 +1,177 @@
+=== A303656 WAVE 4 · COMMON RULES (read before anything else) ===
+Round {{ROUND}} · slot {{SLOT}} · target {{TARGET_ID}} · sub-task {{SUBTASK}}
+
+You are one of several parallel research sessions on the core open problem of the A303656 project. The attached file 01_PROBLEM_DOSSIER.md is your shared context. Read it fully before you start. Its sections 2-3 define the problem (N) and list what is already known.
+
+1. STATUS. A303656 is UNRESOLVED. Everything in the dossier is AI-derived and AI-refereed with exact programs; no human has reviewed it. Do not describe any result as established beyond its recorded status.
+
+2. ONE TARGET. Work only on the registered target and sub-task named above and in the TASK block. A result that does not advance a registered target is recorded as DRIFT and discarded. If you believe the target is mis-stated, say so in a separate section and still work on it as stated.
+
+3. TAGS. Every claim carries exactly one tag:
+   PROVED · CONDITIONAL (list every hypothesis verbatim) · FINITE COMPUTATION (say exactly what was enumerated and give code) · NEGATIVE STRUCTURAL (a theorem showing a method or construction cannot work) · HEURISTIC · UNRESOLVED.
+   Never upgrade a tag. "Should follow", "standard", "clearly" without proof means UNRESOLVED.
+
+4. RIGOR. Give complete proofs with every inequality checkable and every constant explicit. When you cite a theorem, quote its exact hypotheses and ranges, with the source and theorem number. If you cannot check a citation at the source, mark it UNVERIFIED and do not rely on it for a PROVED claim.
+
+5. KNOWN TRAPS (dossier section 3):
+   - a zero target gives a full line (P-z0);
+   - bounds for one M x M block do not transfer to higher digits, projections or lift sections (P-proj);
+   - Proposition H rules out fixed-measure certificates, not adaptive ones;
+   - the single-class converse is not an iff;
+   - targets z_p are fixed across all rows and lower fibres, and the avoider must be common to all primes.
+
+6. CLOSED ROUTES (dossier section 6). Do not re-enter them:
+   - ppm improvements;
+   - measure-budget threshold raising;
+   - pointwise averaging attacks;
+   - joint-Wieferich searches;
+   - the old GAP24/D13/H91/PELL_JR/CLASS8_Q4/RANK7 lines;
+   - re-deriving known lemmas without new content.
+
+7. FROZEN RESULTS. If you find an error in V, A2, P1, L3, L4, SC, Theorem A, R(146) or Proposition H, stop and report it first, with the smallest counterexample or failing inequality you can give.
+
+8. COMPUTATION. You may write and run code. Include it. Every finite claim needs a verifier that someone else can run with the Python standard library (or a clearly named package). The reference definitions are in tools/fibrekit.py of the wave-4 package; your definitions must agree with them.
+
+9. HONESTY ABOUT PROGRESS. A clear negative result, such as "this inequality is false: here is the configuration", is a valuable output. Do not pad. Do not claim a step you did not do.
+
+10. LANGUAGE AND OUTPUT. Write in Chinese, with technical terms in English. Organize the report in numbered sections. End with the RESULT CARD below, exactly in this format, with every field filled.
+
+=== RESULT CARD ===
+Claim ID: W4-R{{ROUND}}-{{SLOT}}
+Lane / sub-task / target: {{LANE}} / {{SUBTASK}} / {{TARGET_ID}}
+Headline (one sentence):
+Claim type: PROVED | CONDITIONAL | FINITE COMPUTATION | NEGATIVE STRUCTURAL | HEURISTIC | UNRESOLVED | MEMO
+Polarity: POSITIVE (toward (N)) | NEGATIVE (toward a covering, or against a method) | NEUTRAL
+Exact statement(s):
+Hypotheses / conditions (verbatim):
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references):
+Proof location (section numbers of this report):
+Most fragile step:
+Numerical checks done (what, code location, result):
+What this does NOT show:
+Inputs still missing for the target:
+Suggested target status: OPEN | PARTIAL | DONE | KILL-RECOMMENDED
+Proposed next sub-task (at most 3 lines):
+=== END CARD ===
+
+=== WAVE 4 · REFEREE: independent check of one claimed result ===
+Claim under review: W4-R03-S1 (target D-INC) · Referee number 1 of 2
+
+Below you will find a report and its RESULT CARD from another session. You did not write it. Your job is to break it. The attached 01_PROBLEM_DOSSIER.md gives the problem and the known facts.
+
+ 1. Restate the claimed theorem precisely in your own words. If the statement is ambiguous, list the readings and referee the strongest one that the argument actually supports.
+ 2. Rebuild the proof from scratch. Mark every step VERIFIED, FIXABLE (give the fix), FALSE (give a counterexample or the failing inequality) or UNJUSTIFIED (say what is missing).
+ 3. Check every cited theorem at the source: exact hypotheses, uniformity ranges and constants. Browsing is allowed for this purpose only. Flag any citation you cannot verify.
+ 4. Check the known traps of the dossier:
+    - P-z0: zero targets are full lines;
+    - P-proj: block bounds do not transfer to projections or lift sections;
+    - fixed targets across rows;
+    - a common avoider for all primes;
+    - "uniform over all targets" when the argument needs it;
+    - effectivity, when a tail is combined with a computed head;
+    - the single-class converse.
+ 5. Test numerically wherever possible. Use small primes and small tori, and the definitions in tools/fibrekit.py. Report the code and the outcome.
+ 6. Check scope: does the argument silently re-enter a closed route (dossier section 6), or rely on an unreviewed claim as if it were accepted?
+ 7. Verdict: ACCEPT / ACCEPT WITH CORRECTIONS (give the corrected statement in full) / UNJUSTIFIED / REJECT. Name the single most dangerous step.
+
+Be exact rather than polite. Write in Chinese, technical terms in English. End with:
+
+=== REFEREE CARD ===
+Claim ID / target:
+Referee number:
+Verdict:
+Corrected statement (if any):
+Most dangerous step:
+Steps marked FALSE or UNJUSTIFIED (list):
+Numerical tests run (what, result):
+Citations not verified:
+=== END CARD ===
+
+--- REPORT AND CARD UNDER REVIEW (attached or pasted below) ---
+
+== FRONTIER NOTE ==
+# Frontier · Lane A (2D distortion) · state at seed (2026-12-07)
+
+## 1. Accepted
+
+No wave 4 claims yet.
+
+Inherited inputs that are already accepted (dossier §3):
+
+- L4: `z = 0` gives a full line; for `z ≠ 0`, `N ≤ M − 1`, and
+  `N ≤ (M − 1)/2` for different cosets. The two nonzero bounds are in Lean.
+- SC: `N ≤ (M + 1)/2` for the same coset with `z ≠ 0` (refereed; a known
+  cyclotomic-number result).
+- L3, both versions (richness).
+- Theorem F (exact tiling forces parallel lines of one type).
+- The §5.3 count.
+- The Wronskian bound has a local proof, but REF-N1a did not sign off the
+  five-column Wronskian. Cite it as unreviewed.
+
+## 2. Under review
+
+- W4-R01-S1 (D-CRIT), PENDING 1/2 (R02 S3 OpenAI ACCEPT). Finite envelope and three-round
+  controls replayed. The cap is \(10^7\); the conditional tail remains open.
+- W4-R01-S2 (D-INC), PENDING 1/2 (R02 S4 OpenAI ACCEPT). Full-layer and zero-line controls,
+  Wronskian grid checks and cubic grids replayed. The large pool receipts
+  were reconciled from archived outputs.
+
+- W4-R02-S1 (D-CORR), PENDING 1/2. R03 S3's first ACCEPT WITH CORRECTIONS
+  requires private covariance and the whole bad-union cap condition.
+- W4-R02-S2 (D-ARITH), PENDING 1/2. R03 S4's first ACCEPT covers the
+  original removed-subfamily scope; the general Z tail remains open.
+- W4-R02-S5 provides D-INC red-team evidence without a referee vote.
+  Distinguish full layers, actual last rounds, prescribed pins and projections.
+
+- W4-R03-S1 (D-INC) and S2 (D-ARITH) remain candidates. The finite
+  2/125 controls and bounded top-3 entries replayed. The stronger all-primes
+  D-INC proof remains under review.
+- W4-R03-S5 (D-CORR) supplies no referee vote. The bounded support scan
+  leaves the positive-denominator (7,31,271) example.
+
+## 3. Failed or rejected approaches (do not repeat)
+
+- Fixed-measure certificates: union bounds, LP duals, fixed `μ`.
+  Proposition H caps them on the 19,789 inert primes up to 473,899.
+- LLL with the full dependency graph (wave 2 D1a idea): small primes such as
+  3, 5 and 7 divide many periods, so the graph is too dense. The distortion
+  method is the sequential refinement that handles this; do not return to
+  plain LLL.
+- Exact-tiling descent alone covers only `t = M` (see lane B).
+
+## 4. Open sub-questions
+
+1. Which coordinate order (by prime, by prime power, or custom) best separates
+   head and tail, given that primes with smooth large periods exist (the
+   round-3 primes are `2·3^k + 1`)?
+2. A density-inflation lemma for the marginal of `P_{k−1}` on overlapping
+   supports (the analogue of BBMST Lemma 4.2), with the best constant.
+3. Pair correlation `E_μ[τ_p τ_{p'}]` for distinct primes in one round that
+   share lower coordinates, and its stability under distortion (O1).
+4. Diagonal terms: sup-norm of `τ_p` for `e ≠ f`, and the treatment of `z = 0`
+   lines (P-z0) inside the second moment.
+5. Arithmetic (O2): an effective bound on round masses; how to control primes
+   whose two orders are simultaneously smooth.
+6. Head (O3): a procedure valid for all targets that outputs the density
+   bounds the tail needs.
+7. What arXiv:2611.03290 Theorem 1.4 (repeated indices, summability) gives
+   when a fibre is viewed as a union of cosets, and why it is not enough on its
+   own.
+
+## 5. Next suggested sub-task
+
+R1: A1 (D-CRIT) and A2 (D-INC) in parallel.
+
+Planning numbers: dossier §4 (sum of squared round masses 0.16–0.33; tail
+`ℓ > 31` at most 0.0073).
+
+== TASK ==
+First blind referee of the precise new R03 S1 report §§2–7. The accompanying card labels the deliverable FINITE; separately judge the report’s all-primes 2/125 assertion for full native ascending-last with both unequal orders active and fixed nonzero target. Independently audit both 5×25 order directions, 7×49 gcd elimination and shared-target quantifiers at equality. Do not re-referee the frozen R01 2/27 scope or count this vote there, and do not infer anything on pins, projections, or global assembly. Small exact checks only; no heavy panels; bibliography lookup only when the claim actually cites it.
+
+== ATTACHMENTS ==
+- 01_PROBLEM_DOSSIER.md (analysis/wave4/_seed/01_PROBLEM_DOSSIER.md)
+- A.md (analysis/wave4/frontier/A.md)
+- fibrekit.py (analysis/wave4/tools/fibrekit.py)
+- R03-DINC-report.md (analysis/wave4/rounds/R03/S1-A-D-INC/original/W4-R03-S1-report.md)
+- R03-DINC-card.txt (analysis/wave4/rounds/R03/S1-A-D-INC/original/W4-R03-S1-card.txt)
+- R03-X06.md (analysis/wave4/rounds/R03/X06/VERIFICATION.md)

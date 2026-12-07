@@ -12,4 +12,8 @@
 - R02 D-CORR and D-ARITH are candidates. The D-INC red team supplies no vote.
 - X06 recorded 13 independent bounded controls and one receipt arithmetic check. Heavy author panels remain open.
 - X05 #3823 is an exact merge ancestor. No target status changes; (N) remains open. [R02 verification](rounds/R02/X06/VERIFICATION.md)
-- R03 intake sealed. D-CORR first ACCEPT WITH CORRECTIONS and D-ARITH first ACCEPT leave the R02 claims PENDING 1/2. S5 has zero votes. Scoped controls and remaining gaps are in the [R03 record](rounds/R03/X06/VERIFICATION.md).
+
+# Wave 4 · 2026-12-08 (HKT)
+- **ESCALATION — existing owner holds remain.** No conditional global assembly, no held citation dependencies or heavy replays.
+- R03 [#3825](https://github.com/Samsen879/a303656/pull/3825) passed CI and merged into integration only. [Eleven bounded independent checks](rounds/R03/X06/VERIFICATION.md); R02 D-CORR and D-ARITH remain PENDING 1/2.
+- R04 four 6 Pro slots dispatched; fifth queued. A5 replaced by a referee. A303656 remains UNRESOLVED.
