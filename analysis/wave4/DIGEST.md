@@ -16,4 +16,6 @@
 # Wave 4 · 2026-12-08 (HKT)
 - **ESCALATION — existing owner holds remain.** No conditional global assembly, no held citation dependencies or heavy replays.
 - R03 [#3825](https://github.com/Samsen879/a303656/pull/3825) passed CI and merged into integration only. [Eleven bounded independent checks](rounds/R03/X06/VERIFICATION.md); R02 D-CORR and D-ARITH remain PENDING 1/2.
-- R04 four 6 Pro slots dispatched; fifth queued. A5 replaced by a referee. A303656 remains UNRESOLVED.
+- R04 intake archived. First votes on R03 D-INC, D-ARITH and D-CORR leave each PENDING 1/2. The D-ARITH correction awaits recheck.
+- R04 D-ARITH remains Tier A 0/2 and EQBASE Tier B 0/1. No target wording or status changes.
+- X06 recorded nine bounded passes and two mixed G6 limit exits. The opaque S4 ZIP is retained separately. [R04 receipts](rounds/R04/X06/VERIFICATION.md)

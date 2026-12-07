@@ -20,6 +20,9 @@ Inherited:
 W4-R01-S4 (EQBASE), PENDING 0/1. The 315 composite-residue and zero-target
 controls replayed. The mixed-direction search over 3,794 primes remains open.
 
+- W4-R04-S4 (EQBASE), Tier B PENDING 0/1. Four stride collisions and
+  the fixed-table 54/0 control replayed. Exact global extrema were not replayed.
+
 ## 3. Failed or rejected approaches
 
 None yet in wave 4.

@@ -1,0 +1,17 @@
+=== RESULT CARD ===
+Claim ID: W4-R04-S4
+Lane / sub-task / target: C / C1 / EQBASE
+Headline (one sentence): 在原定 mixed-315 族上，居中射线 (3t,t) 为每张固定表保留共同单位避点，幸存投影恰由 11 个 head 决定，而具有相同双阶的 (3t,2t) 可被同表盖满。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 非零供给恰有 35 个素数。主射线上，使每个单位相位的每个非零标签至多命中一个不同原生值对的最小正步长为 315。四类在主射线的 144 个低层单位相位中最少剩 2/2/4/3 个，每个幸存相位的单位提升至少留下 §5 的精确比例 ρ>1/3；整条单位射线的精确最小比例依次为 §13 的 A、A、B、C，均大于 1/157。保证每个幸存相位有一整个安全单位余类的最小 315 倍数为 7307490017137950364725。同一 11 项表在 (3t,t) 与 (3t,2t) 留下 54 与 0 个单位相位。明确重建的 528 点名单的精确最小幸存数为 117/175/169/116；四类共用至少须 7 个原定方向，恰用 7 个时最少 102 点。
+Hypotheses / conditions (verbatim): 固定 c=(c1,c2)∈{0,1}²。T 为有限互异素数 p>3、p≡3 mod 4 的集合；每个 p 使用一个在所有行、相位和提升上固定的 z_p∈F_p。令 m_p=ord_p(9)、n_p=ord_p(25)。对每个 z_p≠0 的 p，要求 m_p|315 或 n_p|315。额外的零目标素数任意。射线以 x=u+c1/2、y=v+c2/2 居中，t 在含 315 及全部涉及阶的公共奇模数的单位群中取值。528 点及七方向极值特指 §8 明列的方向和 j=0,…,7 的带符号倍增点。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): ACP 4548059e32dbbec29cc6bf597bea3591698a380c 的原生定义；W4-R01-S4 的 mixed-315 条件、19 个整数块及所附 R01-X06，founder intake 0e0e0d0c0b0cd9a020cc402cdb9650c1d95f4999。Wave 3 b8c83cdd85da440eb3ee5064b83f94a16f4ab3fa 仅作冻结背景。新证明没有外部定理或 held 文献来源前提。
+Proof location (section numbers of this report): §§2–6 供给、零目标、冻结一项、单位提升与最小安全模数；§§7、11 直线、双阶及小原生反例；§§8–10、12 固定名单、生成元及方向数；§13 全表精确极值；§14 复核与审查状态。
+Most fragile step: 单相位的极值允许在该相位选真实标签；把它提升为整条射线的极值时，必须让每个素数在所有幸存相位共用同一个标签，并核对不同素数指定的共同 CRT 数字。普通整数代表还可能受到外部零目标命中。
+Numerical checks done (what, code location, result): 复核包 run_all.py 使用 Python 标准库。tail_certificate.py 证明全部 35 个素数及阶；两套有理数程序重算 5 张完整极值字典；native_reference.py 与所附 fibrekit 核对 108212 个原生点；panel_extrema.py 给出四个带达到例的精确整数界；六、七方向核验分别穷尽 1107568、4272048 个集合，其中 21 个七方向集在四类都有效。
+What this does NOT show: 一般 (N)、A303656、3794 素数混合对齐族的覆盖性及 genuine lift 仍未判定。受限子轨道上的覆盖不蕴含整类覆盖。原始方向文件的字节身份未获认证。本槽新结论均待独立 referee。
+Inputs still missing for the target: 一般 EQBASE 仍缺少对无共同短周期、局部对数不相容的混合构造的统一排除；即使只看主射线，非 00 类对无界个数外部零素数统一有效的有限普通整数名单也未判定。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 由 referee 独立重放本族的 35 素数证书、最小安全模数与五张全表极值见证，并校对 R01 原始方向常量与 §8 重建名单。
+=== END CARD ===

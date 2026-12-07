@@ -1,0 +1,60 @@
+{
+  "schema_version": "wave4-card-1",
+  "claim_id": "W4-R04-S5",
+  "round": 4,
+  "slot": "S5",
+  "lane": "R",
+  "subtask": "REF-DCORR",
+  "target_id": "D-CORR",
+  "session": {
+    "kind": "WEB_PRO",
+    "model": "6 Pro",
+    "started_at": "2026-12-07T18:16:06.872Z",
+    "ended_at": "2026-12-07T18:41:36.212074Z",
+    "followups": 0
+  },
+  "headline": "ACCEPT — first referee, exact R03 scope only",
+  "claim_type": "REFEREE",
+  "polarity": "NEUTRAL",
+  "depends_on": {
+    "prs": [],
+    "claims": [
+      "W4-R03-S5"
+    ],
+    "repo": [],
+    "external": [
+      "无裁决依赖的未核验引文。使用随附冻结定义并直接证明所用的有限计数和不等式；远端 provenance commits 未另行访问。"
+    ]
+  },
+  "numerical_checks": [
+    {
+      "what": "Author/reviewer reported controls; not X06 replay",
+      "command": "",
+      "result": "三个 native fibres 为 {(0,0)}、{(9,0)}、{(9,18)}。完整 81 个 lower states 上，n=2,3,10,1000,10¹² 的精确矩及临界点通过。≤271 共 30 个惰性素数、166 个一旧两当前配置、6100 个含零单侧标签检查，仅余 (7,31,271)；152 个 orbit 代表的独立排除与 76 个代表的短证书均通过。单旧素数分块测试复得 45/37 和 45/34，另检验非恒定 parent 密度及 5×15 条件矩形。"
+    }
+  ],
+  "suggested_target_status": "PARTIAL",
+  "verification": "NONE",
+  "referee": {
+    "status": "NOT_REQUIRED",
+    "required": 0,
+    "verdicts": []
+  },
+  "ledger": {
+    "route": "META",
+    "subroute": "D-CORR",
+    "status": "PENDING",
+    "confidence": "MEDIUM"
+  },
+  "statements": [
+    "无需修正。固定 c=00、T=(7,31,271)、z=(2,5,1)。取 δ₃=(1−1/n)/9，整数 n≥2，则 μ₃₁μ₂₇₁>0，J=1/[225(8n+1)]，J/(μ₃₁μ₂₇₁)=8n+1；1/9≤δ₃≤1/2 时三矩全零，商无定义。自然完整 prime-primary 次序下，以固定素数集随 schedule 发散为判据，最少需要三素数；在三素数内允许零标签的最小最大素数为 271，上限 271 内唯一素数集是 {7,31,271}。另行核准单个旧素数、此前 Haar、两条当前 trace 所读 lower prime-primary 块集不交时的 J≤(9/5)μₚμ_q。"
+  ],
+  "conditions": [],
+  "proof_location": "Original referee report",
+  "fragile_step": "在完整 3×27 lower state 上构造被积函数 τ₃₁τ₂₇₁。两个 fresh draws 必须分别平均；换成同一次命中会把主例的绝对 J 乘 5，但保持两个边际不变。",
+  "does_not_show": "本次投票范围内无。R02 S1、一般多轮历史、未截断总费用及 (N) 均不在本票内。",
+  "missing_inputs": "Second independent referee; any correction requires re-check",
+  "next_subtask": "",
+  "reviewed_claim_id": "W4-R03-S5",
+  "verdict": "ACCEPT"
+}

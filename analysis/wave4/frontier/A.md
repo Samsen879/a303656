@@ -37,6 +37,11 @@ Inherited inputs that are already accepted (dossier §3):
 - W4-R03-S5 (D-CORR) supplies no referee vote. The bounded support scan
   leaves the positive-denominator (7,31,271) example.
 
+- R03 D-INC and D-ARITH and the R03 D-CORR counterexample each have
+  one first referee vote from R04. D-ARITH's radius correction awaits recheck.
+- W4-R04-S2 remains Tier A PENDING 0/2. The selected primitive bound and
+  general remainder retain their candidate and open scopes respectively.
+
 ## 3. Failed or rejected approaches (do not repeat)
 
 - Fixed-measure certificates: union bounds, LP duals, fixed `μ`.
