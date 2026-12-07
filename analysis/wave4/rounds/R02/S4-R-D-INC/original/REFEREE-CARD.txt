@@ -1,0 +1,10 @@
+=== REFEREE CARD ===
+Claim ID / target: W4-R01-S2 / D-INC
+Referee number: 1 of 2 (W4-R02-S4 / R1-DINC)
+Verdict: ACCEPT
+Corrected statement (if any): 无实质修正。取素数 p>3、p≡3 (mod 4)，固定 parity class 和目标 z。完整双活跃不等阶原生主层的跨参数最佳 trace 界，非零目标为 2/27，零目标为 1/9。非零目标有 E_U[τ²]=(F+C_z)/(Hb)，其中 C_z 是检验两个母陪集后得到的同细格有序碰撞数。在 p≡7 (mod 12)、h=k=(p−1)/2 时，双三次标签的一次条件均值方差乘 H² 对双负符号为 2p，对其余符号为 p+1。用作轮前低位条件时须 ℓ≠3。
+Most dangerous step: 原式 (3.1) 的普通 Wronskian 在特征 p 下是否非零。合法次数 1≤d≤M 且 d<(p−1)/M 使三个端点的极端权值模 p 互异。达到指数时，核内两列满足 Frobenius 线性关系，行列式恒为零。
+Steps marked FALSE or UNJUSTIFIED (list): 原断言的证明内无。FALSE 的扩大读法包括把 2/27 当作默认升序最佳值或部分层上界、固定 z 时只验锚比值、用粗碰撞代替细碰撞、指数二仍用五列界、仅凭大面积套用完整平方母群公式。UNJUSTIFIED 的外推包括真实失真边际、跨素数共同避开者、有效无限尾和单类逆向。D-INC 仍为 PARTIAL，(N) 与 A303656 仍为 UNRESOLVED。
+Numerical tests run (what, result): 独立核对 1,632 个素数的 3,590 个原生层与 161,592 张非零母表、23 种阶形状与 46 个原生见证、34,051,653 个非空标记与次数组合、3,547 个适用末轮素数的 127,692 个带标签格及 8,496 个条件直方图。另在三个指数的边界次数上检验了 27,632 个实际多项式的端点和根重数。各项通过。扩展 HNF/C++ 全池只按归档对账记录。
+Citations not verified: García–Voloch（1988）Corollary 1 的原件正文及 dossier 的移位常数归属未能直接核验。已核 Mattarei 的明确转述。历史 REF-N1a 签署与 Lean 编译仅按冻结附件记录。本裁决的 Wronskian 证明不依赖这些项目。
+=== END CARD ===

@@ -1,0 +1,17 @@
+=== RESULT CARD ===
+Claim ID: W4-R02-S5
+Lane / sub-task / target: R / REDTEAM-DINC / D-INC
+Headline (one sentence): 固定非零目标的原生双活跃不等阶整层经受住了攻击，任意主坐标的 sharp 界为 2/27，真实递增末轮为 2/125，而同一目标的低位投影可以占满全部 27 格。
+Claim type: FINITE COMPUTATION
+Polarity: NEUTRAL
+Exact statement(s): 完整均匀原生层上 τ≤2/27，127 首次取等。按真实递增末轮限制则 τ≤2/125，4051 首次取等。完整主层改按两侧最大有效主幂递增时，只有 127 能达到 2/27。固定同一 p,c,z 时至多三个有效原子达到 2/27。真实末轮擦去 1、2、3 位且仍双活跃不等时，投影占用率的 sharp 值依次为 16/625、16/125、17/81。1459 的一个 3×9 低位商对全部类和非零目标占满；任意满同态到 C3×C9 若占满，至少须擦八个 trits。自选主坐标时，恰好两个 canonical pins 可突破 2/27 的唯一原生特征为 4483；真实递增末轮至少须固定四位，163 可实现。127 同一整层内只改一行的目标即得 3/27。
+Hypotheses / conditions (verbatim): “p>3 为素数，p≡3 mod 4，c∈{0,1}²，ℓ 为素数且 ℓ|h3·h5，h3=ord_p 9，h5=ord_p 25，z 对全部低位状态和行固定。” “原生 sharp 常数使用完整 ℓ 主层。” 本槽取 z≠0、n=ℓ^vℓ(h3)、m=ℓ^vℓ(h5)、1<min(n,m)<max(n,m)。给定低位原子后，新坐标均匀独立；真实递增末轮另取 ℓ=max supp(p)。擦位与 pin 的结果要求父、子两侧均双活跃不等；两位 pin 在原指数 CRT 标准非负代表的有效 digits 上。逐行改目标只用于误用反例。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 受攻对象 W4-R01-S2 §§2、4 及其卡，冻结状态 PENDING 0/2。ACP 定义固定于 4548059e32dbbec29cc6bf597bea3591698a380c，Wave 3 integration 为 b8c83cdd85da440eb3ee5064b83f94a16f4ab3fa。只用所附 dossier、frontier、X01 与 fibrekit 核对口径；证明和有限整数证书自含，无外部定理依赖。
+Proof location (section numbers of this report): §§1–2 给全量词、全特征余式和 19 的例外；§3 给 127、991、固定目标以及 X01 分母；§4 给递增末轮；§5 给投影与 section；§6 给有效 pins 和坐标原点；§7 给逐行目标和层内联合测度；§8 给回放与实测时间。
+Most fragile step: 同一 z 必须用于每个低位原子与每一行；从 fibre 转到商时，须分别计算 lift 点数和有命中的标签数。判断 pins 须恢复原指数 CRT 数位与母陪集。斜向商只要求三个中间格之一有命中，使用轨道乘积并核验整数子式的 gcd。
+Numerical checks done (what, code location, result): native_panel.py 双路径核验 p≤991 的 86 个惯性素数、10 个合格 (p,ℓ)、20,888 个带类原子及 18,206,128 个非零目标–原子组合，0 例越界。x01_labels.py 还原两行聚合极值，五点只在 (6359,17)，分母 4913。p=19 的 216 组一般临界陪集/目标、127 的两种取等和 1459 的全部 4×1458 个固定目标均已回放。其余整数证书、精确计数、源码和回执见 §§4–8 与复现包。
+What this does NOT show: 尚未给出跨素数共同避开者、全轮失真预算或覆盖反例；(N)、LP、A303656 均维持开放。本槽没有授予 referee 票或人工审查状态。
+Inputs still missing for the target: 将单素数逐点界用于实际轮次，仍需先前目标诱导的低位边际控制、同轮交叉项及有效无限尾估计。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 可在 D-INC 独立复核 §4 的真实末轮分母、§5.1 的四个商核及 §6.1 的原生 CRT 两位筛；本槽未启动后续轮次。
+=== END CARD ===

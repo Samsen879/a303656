@@ -1,0 +1,10 @@
+=== REFEREE CARD ===
+Claim ID / target: W4-R01-S1 / D-CRIT；本审 W4-R02-S3 / R1-DCRIT
+Referee number: 1 of 2
+Verdict: ACCEPT
+Corrected statement (if any): 无需修正。原稿 §§2–5 的有限充分判据成立。对所有 7≤p≤10^7、p≡3 (mod 4) 的素数及其任意子族，四个 parity class 中每组逐素数固定的 targets 均有一个共同避点。
+Most dangerous step: 式 (4) 先在低位支撑并集上控制实际适应测度；式 (7) 才在两轴完整 gcd 商上使用 Haar 条件均匀性。一般实际条件分布可改变，即使已给定全部共同 digits。
+Steps marked FALSE or UNJUSTIFIED (list): 原稿 §§2–5 无。FALSE 的替换包括在一般实际测度下强行因子分解、丢弃共有素数的高位、漏付共享块，以及用同一新点交集替代 trace 乘积。把 X06 的历史收据当作原四表已被独立重建属于 UNJUSTIFIED。原稿 §10 未打开、未裁决。
+Numerical tests run (what, result): 332397 个素数、77648 轮、53393428 个有序异素数对；两个完整有理收据分别向上为 0.892035、0.981198。本审另造整数证书，四类向上端点为 0.305409、0.534732、0.626787、0.442877，逐类验证原报不等式。三轮原生四类共 2650004 个固定向量，最少避点数为 7429、6350、6350、7417。实际条件分解反例比值 13/12，两个共享因子可同时达到 16/9。
+Citations not verified: W3 TRIAGE 的历史签核及五柱 Wronskian 未独立复核，均未用于证明。BBMST Definition 3.1、Lemmas 3.2、4.1、4.2 以及冻结 ACP §§1.1、3.4 已核对。
+=== END CARD ===

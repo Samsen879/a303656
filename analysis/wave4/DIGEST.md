@@ -9,4 +9,6 @@
 - B0 finished with a 19m17s observed research interval and complete intake, below the 90-minute goal.
 - All five originals and the 21-entry intake manifest are preserved. The four exact Codex heads are ancestors of the R01 integration branch.
 - **Target statuses:** No changes. See the [referee queue](referee/R01_QUEUE.md) and [verification record](rounds/R01/X06/VERIFICATION.md).
-- **R02 启动：** 两条 A 线和两条独立审稿线已发；D-INC red team 等空位。未启动全局延伸或超预算复算。
+- **R02 收件：** 五槽均已回卡。D-CRIT、D-INC 冻结范围首审各 ACCEPT（1/2）；没有升级目标。
+- **复验待办：** D-CORR 交叉矩反例、D-ARITH 有限与局部尾项、D-INC 末轮与投影红队候选。
+- X05 `10^9` 有限数据已交付，尚无完整无限尾；不启动全局延伸或超预算复算。
