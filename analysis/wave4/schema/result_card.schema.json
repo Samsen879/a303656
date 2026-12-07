@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "wave4-card-1",
+  "title": "A303656 wave 4 result card",
+  "description": "JSON form of the RESULT CARD / REFEREE CARD / GATE CARD. Fields map onto the consolidation ledger (04_ROUND_PROTOCOL.md section 8).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "claim_id", "round", "slot", "lane", "subtask", "target_id", "session",
+               "headline", "claim_type", "polarity", "statements", "conditions", "depends_on",
+               "proof_location", "fragile_step", "numerical_checks", "does_not_show", "missing_inputs",
+               "suggested_target_status", "next_subtask", "verification", "referee", "ledger"],
+  "properties": {
+    "schema_version": {"const": "wave4-card-1"},
+    "claim_id": {"type": "string", "pattern": "^W4-R[0-9]{2}-S[1-5](-REF[0-9])?$"},
+    "round": {"type": "integer", "minimum": 0},
+    "slot": {"type": "string", "pattern": "^S[1-5]$"},
+    "lane": {"enum": ["A", "B", "C", "L", "E", "R", "X", "S"]},
+    "subtask": {"type": "string", "minLength": 1, "maxLength": 20},
+    "target_id": {"type": "string", "minLength": 1},
+    "session": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "model"],
+      "properties": {
+        "kind": {"enum": ["WEB_PRO", "CODEX", "CLAUDE", "OTHER"]},
+        "model": {"type": "string"},
+        "started_at": {"type": "string"},
+        "ended_at": {"type": "string"},
+        "followups": {"type": "integer", "minimum": 0, "maximum": 4}
+      }
+    },
+    "headline": {"type": "string", "minLength": 1, "maxLength": 400},
+    "claim_type": {"enum": ["PROVED", "CONDITIONAL", "FINITE", "NEGATIVE_STRUCTURAL", "HEURISTIC", "UNRESOLVED", "MEMO", "REFEREE", "GATE"]},
+    "polarity": {"enum": ["POSITIVE", "NEGATIVE", "NEUTRAL"]},
+    "statements": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "conditions": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "depends_on": {
+      "type": "object", "additionalProperties": false,
+      "required": ["prs", "claims", "repo", "external"],
+      "properties": {
+        "prs": {"type": "array", "items": {"type": "integer"}},
+        "claims": {"type": "array", "items": {"type": "string"}},
+        "repo": {"type": "array", "items": {"type": "string"}},
+        "external": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "proof_location": {"type": "string"},
+    "fragile_step": {"type": "string"},
+    "numerical_checks": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["what", "command", "result"],
+        "properties": {"what": {"type": "string"}, "command": {"type": "string"}, "result": {"type": "string"}}
+      }
+    },
+    "does_not_show": {"type": "string"},
+    "missing_inputs": {"type": "string"},
+    "suggested_target_status": {"enum": ["OPEN", "PARTIAL", "DONE", "KILL_RECOMMENDED"]},
+    "next_subtask": {"type": "string"},
+    "verification": {"enum": ["NONE", "SELF_CHECK", "INDEPENDENT_REPLAY", "REFEREED"]},
+    "referee": {
+      "type": "object", "additionalProperties": false,
+      "required": ["status", "required"],
+      "properties": {
+        "status": {"enum": ["PENDING", "NOT_REQUIRED", "ACCEPTED", "ACCEPTED_WITH_CORRECTIONS", "UNJUSTIFIED", "REJECTED"]},
+        "required": {"type": "integer", "minimum": 0, "maximum": 3},
+        "verdicts": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["referee_claim_id", "verdict", "model_family"],
+            "properties": {
+              "referee_claim_id": {"type": "string"},
+              "verdict": {"enum": ["ACCEPT", "ACCEPT_WITH_CORRECTIONS", "UNJUSTIFIED", "REJECT"]},
+              "model_family": {"type": "string"}
+            }
+          }
+        },
+        "corrected_statement": {"type": "string"}
+      }
+    },
+    "reviewed_claim_id": {"type": "string"},
+    "verdict": {"enum": ["ACCEPT", "ACCEPT_WITH_CORRECTIONS", "UNJUSTIFIED", "REJECT"]},
+    "ledger": {
+      "type": "object", "additionalProperties": false,
+      "required": ["route", "subroute", "status", "confidence"],
+      "properties": {
+        "route": {"enum": ["LOCAL_POSITIVITY", "META", "TOOLING", "POINTWISE", "LEAN"]},
+        "subroute": {"type": "string", "maxLength": 60},
+        "status": {"enum": ["PENDING", "SPINE_CANDIDATE", "SUPPORTING", "SUPERSEDED", "DUPLICATE", "DRIFT", "ABANDONED", "INFRA"]},
+        "confidence": {"enum": ["HIGH", "MEDIUM", "LOW"]}
+      }
+    }
+  }
+}

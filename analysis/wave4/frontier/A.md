@@ -1,0 +1,57 @@
+# Frontier · Lane A (2D distortion) · state at seed (2026-12-07)
+
+## 1. Accepted
+
+No wave 4 claims yet.
+
+Inherited inputs that are already accepted (dossier §3):
+
+- L4: `z = 0` gives a full line; for `z ≠ 0`, `N ≤ M − 1`, and
+  `N ≤ (M − 1)/2` for different cosets. The two nonzero bounds are in Lean.
+- SC: `N ≤ (M + 1)/2` for the same coset with `z ≠ 0` (refereed; a known
+  cyclotomic-number result).
+- L3, both versions (richness).
+- Theorem F (exact tiling forces parallel lines of one type).
+- The §5.3 count.
+- The Wronskian bound has a local proof, but REF-N1a did not sign off the
+  five-column Wronskian. Cite it as unreviewed.
+
+## 2. Under review
+
+None.
+
+## 3. Failed or rejected approaches (do not repeat)
+
+- Fixed-measure certificates: union bounds, LP duals, fixed `μ`.
+  Proposition H caps them on the 19,789 inert primes up to 473,899.
+- LLL with the full dependency graph (wave 2 D1a idea): small primes such as
+  3, 5 and 7 divide many periods, so the graph is too dense. The distortion
+  method is the sequential refinement that handles this; do not return to
+  plain LLL.
+- Exact-tiling descent alone covers only `t = M` (see lane B).
+
+## 4. Open sub-questions
+
+1. Which coordinate order (by prime, by prime power, or custom) best separates
+   head and tail, given that primes with smooth large periods exist (the
+   round-3 primes are `2·3^k + 1`)?
+2. A density-inflation lemma for the marginal of `P_{k−1}` on overlapping
+   supports (the analogue of BBMST Lemma 4.2), with the best constant.
+3. Pair correlation `E_μ[τ_p τ_{p'}]` for distinct primes in one round that
+   share lower coordinates, and its stability under distortion (O1).
+4. Diagonal terms: sup-norm of `τ_p` for `e ≠ f`, and the treatment of `z = 0`
+   lines (P-z0) inside the second moment.
+5. Arithmetic (O2): an effective bound on round masses; how to control primes
+   whose two orders are simultaneously smooth.
+6. Head (O3): a procedure valid for all targets that outputs the density
+   bounds the tail needs.
+7. What arXiv:2611.03290 Theorem 1.4 (repeated indices, summability) gives
+   when a fibre is viewed as a union of cosets, and why it is not enough on its
+   own.
+
+## 5. Next suggested sub-task
+
+R1: A1 (D-CRIT) and A2 (D-INC) in parallel.
+
+Planning numbers: dossier §4 (sum of squared round masses 0.16–0.33; tail
+`ℓ > 31` at most 0.0073).
