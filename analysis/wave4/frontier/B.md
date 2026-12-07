@@ -2,7 +2,10 @@
 
 ## 1. Accepted
 
-No wave 4 claims yet.
+W3-N2a (frozen head `eb24e40`), reviewed by W4-R01-S5, ACCEPT WITH
+CORRECTIONS. For fixed targets, `t = M` and coverage of an entire real
+native `M`-primary layer force one common V/H orientation. Each fixed
+real row then has at most one fillable class mod `m`, with `m ≥ 3`.
 
 Inherited: Theorem F; L3, both versions; the §5.3 count; SC; Corollary F'
 (if the lower good set has `μ(U) > 1/3`, then `t = M ≥ 13` actives cannot
@@ -10,17 +13,14 @@ cover).
 
 ## 2. Under review
 
-N2a candidate (commit `eb24e40`), unrefereed. Claims:
-
-- for `t = M` with a lower survivor, the top primes are all of type V or all
-  of type H;
-- each real row has at most one fillable class mod `m`, with `m ≥ 3`;
-- conditional finite panels (nine and ten primes; 18 primes).
+W4-R01-S5 new proved scopes remain PENDING a separate referee.
+The frozen B0 verdict uses the full-layer hypothesis. General B1 remains open.
 
 ## 3. Failed or rejected approaches (do not repeat)
 
 - Moving `M × M` block bounds to projections or lift sections (P-proj; the
   `p = 19` control).
+- Inferring V/H from `t = M` and a lower survivor alone (the `7,19,163` control).
 - Dropping nonempty zero-target lines from counts (P-z0).
 - Inferring the extinction of a whole class from one matched pair or one
   matched cell (R2 control with `p = 7, 43`: `t = 15` fails, `t = 267`
@@ -36,4 +36,4 @@ N2a candidate (commit `eb24e40`), unrefereed. Claims:
 
 ## 5. Next suggested sub-task
 
-B0 (referee N2a and extract reusable lemmas), as the queued slot of R1.
+Referee the new S5 scopes using the frozen full-layer hypothesis and fixed-target lift controls.

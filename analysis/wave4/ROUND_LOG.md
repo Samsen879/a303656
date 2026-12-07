@@ -1,6 +1,6 @@
 # Wave 4 round log
 
-| Round | Status | Scope |
-| --- | --- | --- |
-| R0 | COMPLETE | G0 passed; X00 and X06 merged into wave4/integration. |
-| R01 | IN_PROGRESS | S1–S4 and X01/X02/X04/X05 dispatched; S5 queued. |
+| R | date | S1 | S2 | S3 | S4 | S5 | Codex | accepted | rejected | notes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| R0 | 2026-12-07 HKT | — | — | — | — | — | X00/X06 merged | — | — | COMPLETE; G0 passed. |
+| R01 | 2026-12-07 HKT | D-CRIT PENDING 0/2 | D-INC PENDING 0/2 | LIT MEMO; out-of-target comparisons DRIFT | EQBASE PENDING 0/1 | B0 frozen verdict; new scopes PENDING 0/1 | X01/X02/X04/X05 exact heads retained; X06 finite and receipt checks recorded | W3-N2a with corrections under original full-layer hypothesis only | No R01 new claim adjudicated | Integration review; [X06 replay, gaps and seal](rounds/R01/X06/VERIFICATION.md); [referee queue](referee/R01_QUEUE.md). B0 observed 19m17s; short-window exception recorded. |
