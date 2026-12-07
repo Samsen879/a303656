@@ -19,3 +19,5 @@
 - R04 intake archived. First votes on R03 D-INC, D-ARITH and D-CORR leave each PENDING 1/2. The D-ARITH correction awaits recheck.
 - R04 D-ARITH remains Tier A 0/2 and EQBASE Tier B 0/1. No target wording or status changes.
 - X06 recorded nine bounded passes and two mixed G6 limit exits. The opaque S4 ZIP is retained separately. [R04 receipts](rounds/R04/X06/VERIFICATION.md)
+- R04 [#3826](https://github.com/Samsen879/a303656/pull/3826) passed both normal CI runs after one identical-tree retry, then merged into integration only.
+- R05: four Web Pro sessions dispatched (arithmetic referee, scoped arithmetic, EQBASE referee, PTW-SCOUT); S5 DESCENT queued. No target changes and no A5 restart.
