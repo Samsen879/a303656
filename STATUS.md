@@ -66,8 +66,11 @@ primes `p ≡ 3 mod 4`, treated as if they were joint-nonregular, can cover the
 exponent space and so produce a finite zero. Verdict: **undecided**. Candidate,
 AI-derived results:
 
-- a finite zero exists iff some parity class is covered by inert fibres
-  `{3^α + 5^β ≡ z_p mod p}` (existence-level equivalence);
+- a genuine finite zero implies that some parity class is covered by inert fibres
+  `{3^α + 5^β ≡ z_p mod p}`; hence (N) ⇒ LP without C21's (H1)/(H2).
+  The ordinary single-class converse is **UNJUSTIFIED**. For proved sufficient
+  conditions and the sibling criterion, see [W3-R2](analysis/wave3/R2/card.md)
+  and [W3-R4](analysis/wave3/R4/card.md);
 - any covering needs at least 147 fibres and a prime with `H_p ≥ 16384`;
 - in the real model a zero needs at least 147 joint-nonregular primes
   (conditional on C21's rigidity and regular-averaging lemmas; 30 without the
