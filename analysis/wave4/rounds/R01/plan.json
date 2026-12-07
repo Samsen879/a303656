@@ -1,13 +1,13 @@
 {
   "round": "01",
-  "state": "PLANNED_PRE_G0",
+  "state": "IN_PROGRESS",
   "slots": [
     {
       "slot": "S1",
       "lane": "A",
       "target": "D-CRIT",
       "subtask": "A1",
-      "status": "PLANNED",
+      "status": "RUNNING",
       "prompt": "analysis/wave4/rounds/R01/S1-A-D-CRIT/prompt.txt",
       "attachments": [
         "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
@@ -20,7 +20,7 @@
       "lane": "A",
       "target": "D-INC",
       "subtask": "A2",
-      "status": "PLANNED",
+      "status": "RUNNING",
       "prompt": "analysis/wave4/rounds/R01/S2-A-D-INC/prompt.txt",
       "attachments": [
         "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
@@ -35,7 +35,7 @@
       "lane": "L",
       "target": "LIT",
       "subtask": "Q1–Q8",
-      "status": "PLANNED",
+      "status": "RUNNING",
       "prompt": "analysis/wave4/rounds/R01/S3-L-LIT/prompt.txt",
       "attachments": [
         "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
@@ -47,7 +47,7 @@
       "lane": "C",
       "target": "EQBASE",
       "subtask": "C1",
-      "status": "PLANNED",
+      "status": "RUNNING",
       "prompt": "analysis/wave4/rounds/R01/S4-C-EQBASE/prompt.txt",
       "attachments": [
         "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
