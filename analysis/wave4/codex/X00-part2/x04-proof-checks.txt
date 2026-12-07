@@ -1,0 +1,15 @@
+PR #3817, pinned head 52b47a0e8cd369716cb5ee2d290e2f1c071312e6
+PASS independent checks for a_630
+PASS independent checks for a_6930
+PASS independent checks for b_h3_3465
+a_630.clean.cnf: OK
+a_6930.clean.cnf: OK
+b_h3_3465.clean.cnf: OK
+a_630.clean.cadical.drat: OK
+a_6930.clean.cadical.drat: OK
+b_h3_3465.clean.cadical.drat: OK
+a_630 DRAT and LRAT verified
+a_6930 DRAT and LRAT verified
+b_h3_3465 DRAT and LRAT verified
+PASS rejected empty proof for a_630
+wall_ns=10304198932 max_child_rss_kib=118272
