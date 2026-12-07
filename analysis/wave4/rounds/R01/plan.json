@@ -1,0 +1,82 @@
+{
+  "round": "01",
+  "state": "PLANNED_PRE_G0",
+  "slots": [
+    {
+      "slot": "S1",
+      "lane": "A",
+      "target": "D-CRIT",
+      "subtask": "A1",
+      "status": "PLANNED",
+      "prompt": "analysis/wave4/rounds/R01/S1-A-D-CRIT/prompt.txt",
+      "attachments": [
+        "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+        "analysis/wave4/frontier/A.md",
+        "analysis/wave4/tools/fibrekit.py"
+      ]
+    },
+    {
+      "slot": "S2",
+      "lane": "A",
+      "target": "D-INC",
+      "subtask": "A2",
+      "status": "PLANNED",
+      "prompt": "analysis/wave4/rounds/R01/S2-A-D-INC/prompt.txt",
+      "attachments": [
+        "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+        "analysis/wave4/frontier/A.md",
+        "analysis/wave4/tools/fibrekit.py",
+        "analysis/wave3/L1/REPORT.md",
+        "analysis/wave3/REF-N1a/card.md"
+      ]
+    },
+    {
+      "slot": "S3",
+      "lane": "L",
+      "target": "LIT",
+      "subtask": "Q1–Q8",
+      "status": "PLANNED",
+      "prompt": "analysis/wave4/rounds/R01/S3-L-LIT/prompt.txt",
+      "attachments": [
+        "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+        "analysis/wave4/frontier/L.md"
+      ]
+    },
+    {
+      "slot": "S4",
+      "lane": "C",
+      "target": "EQBASE",
+      "subtask": "C1",
+      "status": "PLANNED",
+      "prompt": "analysis/wave4/rounds/R01/S4-C-EQBASE/prompt.txt",
+      "attachments": [
+        "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+        "analysis/wave4/frontier/C.md",
+        "analysis/wave4/tools/fibrekit.py"
+      ]
+    },
+    {
+      "slot": "S5",
+      "lane": "B",
+      "target": "DESCENT",
+      "subtask": "B0",
+      "status": "QUEUED",
+      "prompt": "analysis/wave4/rounds/R01/S5-B-DESCENT/prompt.txt",
+      "attachments": [
+        "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+        "analysis/wave4/frontier/B.md",
+        "analysis/wave4/tools/fibrekit.py",
+        "analysis/wave3/N2a/card.zh.md",
+        "analysis/wave3/N2a/report.zh.md",
+        "analysis/wave3/N2a/n2a_replay.py",
+        "analysis/wave4/_seed/prompts/REFEREE.txt"
+      ]
+    }
+  ],
+  "codex": [
+    "X01",
+    "X02",
+    "X04",
+    "X05"
+  ]
+}
