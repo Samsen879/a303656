@@ -1,0 +1,24 @@
+argv=["timeout", "-k", "5s", "600s", "drat-trim/drat-trim", "b_h3_3465.clean.cnf", "b_h3_3465.clean.cadical.drat"]
+
+c turning on binary mode checking
+
+c parsing input formula with 5422 variables and 1460719 clauses
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -14 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -17 0
+
+c finished parsing, read 946537 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 4535 of 1460719 clauses in core
+
+c 1769 of 12245 lemmas in core using 61189 resolution steps
+
+c 0 RAT lemmas in core; 486 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 2.063 seconds
+wall_ms=2076 peak_kib=114816 exit=0

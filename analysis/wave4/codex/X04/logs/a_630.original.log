@@ -1,0 +1,21 @@
+argv=["timeout", "-k", "5s", "180s", "venv/bin/python", "-I", "/workspace/work/a303656/analysis/wave4/codex/X04/original.py", "acp", "measured-instances", "a_630"]
+{"N": 630, "moduli": [[3, 2], [7, 3], [11, 10], [19, 18], [31, 5], [43, 14], [71, 35], [127, 7], [151, 15], [211, 210], [331, 30], [631, 45], [5419, 42], [23311, 45], [29191, 105], [86171, 70], [870031, 315], [983431, 315], [1765891, 630]], "proto_sha256": "e73a75e0cdfc9216ab5a7ea9116eab16ac0e6558e78161a4701a77a365bb3f0a", "variables": 1916, "constraints": 649, "cp_sat_seconds": 60, "cp_sat_workers": 2}
+CpSolverResponse summary:
+status: UNKNOWN
+objective: 0
+best_bound: 0
+integers: 0
+booleans: 936
+conflicts: 818125
+branches: 2594234
+propagations: 219748773
+integer_propagations: 0
+restarts: 174820
+lp_iterations: 0
+walltime: 60.0299
+usertime: 60.0299
+deterministic_time: 187.271
+gap_integral: 0
+
+('UNKNOWN(time limit)', None)
+wall_ms=61159 peak_kib=142048 exit=0
