@@ -150,7 +150,7 @@ including the least absolute representative.
   The checker also exhausts that lattice at this target using the
   proved \(|h|,|K|<47\) bound and finds no fourth witness.
 
-Run `python scripts/replay_four_distinct_quadratic.py` from the repository
+Run `python analysis/four_distinct_quadratic_labels/replay_four_distinct_quadratic.py` from the repository
 root. The replay uses integer arithmetic and the Python standard
 library. It checks the explicit coordinates, uses an exhaustive
 first-layer oracle for the quadratic congruence, compares the raw and
