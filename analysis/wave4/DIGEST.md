@@ -1,11 +1,11 @@
 # Wave 4 · 2026-12-07 (HKT)
-- **G0 通过；Round 1 运行中。** S5（B0）排队，等 Pro 槽位空出。
-- Overnight archive merge 已结束，Wave 4 基线为 `5bceb98c256a54b3defd4ad80db7348511ae546a`。
-- 原样入库的 seed：47 项 SHA-256 全部通过；附件 ZIP SHA-256 为 `1640b708480382d8dd5fc8dc64867c1d31e11344fb940fd576237f707a38c0de`。
-- X00 #3815、X06 #3816 均已合入整理分支，CI 通过；已独立复现 X00 两张表，覆盖 332,397 个惰性素数。
-- Web 6 Pro 已启动 S1 D-CRIT、S2 D-INC、S3 LIT、S4 EQBASE；五份 prompt 均已归档。
-- X06 的 3 项容器复验在协调环境缺 Docker，改由支持 Docker 的 Codex 环境执行，不绕过隔离。
-- Codex GPT-6.2 Sol 的 X01、X02、X04、X05 已启动；X05 的 10^9 全量计算依赖经验证的 X00 Part 2。
-- 四条 Codex 线已产出 #3817–#3820，CI 均绿，待 Round 1 汇总；未提升目标或 referee 状态。
-- X04 独立重建 3 组 CNF，DRAT/LRAT 均复验通过；结论仅限固定有限实例，CRT 对称化论证仍待 referee。
-- X02 的有限测试共 7,392 次；重新从原始表核到后头部贪心最大 inflation 为 26847800/21316689，未得到全局界。
+- **ESCALATION — owner review.** Hold S1's conditional global extension. Its finite replay stops at `10^7`. S1/S4 returned source links despite restricted browsing, and those dependencies require separate source review.
+- **Accepted with corrections:** Original frozen W3-N2a only, with coverage of a complete real native primary layer as a hypothesis. General B1 and (N) remain open.
+- S1 and S2 are PENDING two mathematical referees each. Owner to route one per claim across model families.
+- S4 and new S5 scopes are PENDING one mathematical referee each. The 3,794-prime S4 mixed search remains open.
+- S3 is a LIT MEMO. Altered-base and other-conjecture comparisons are DRIFT for A303656. No external citation is verified by X06.
+- X06 reproduced the conservative S1 bounds, S2 cubic grids and finite controls, S4 mixed 315 margins and both catalogues, and B0 negative controls.
+- Open numerical work includes rebuilding S1 sharp ingredients, recomputing the S2 extended pool, large S3 ranges and the remaining S5 controls. The S3 inert prefix check hit a sandbox limit.
+- B0 finished with a 19m17s observed research interval and complete intake, below the 90-minute goal.
+- All five originals and the 21-entry intake manifest are preserved. The four exact Codex heads are ancestors of the R01 integration branch.
+- **Target statuses:** No changes. See the [referee queue](referee/R01_QUEUE.md) and [verification record](rounds/R01/X06/VERIFICATION.md).

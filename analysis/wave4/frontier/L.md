@@ -28,7 +28,9 @@ They still need checking at the source (theorem number and hypotheses):
 
 ## 2. Under review
 
-None.
+W4-R01-S3 is a LIT memo. Small numerical controls were replayed; citations
+and long-range claims retain their separate source status. Altered-base
+and other-conjecture examples are DRIFT for A303656.
 
 ## 3. Failed or rejected approaches
 

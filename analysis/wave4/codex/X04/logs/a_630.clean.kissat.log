@@ -1,0 +1,201 @@
+argv=["timeout", "-k", "5s", "120s", "kissat/build/kissat", "--time=110", "--statistics", "a_630.clean.cnf", "a_630.clean.kissat.drat"]
+c ---- [ banner ] ------------------------------------------------------------
+c
+c Kissat SAT Solver
+c
+c Copyright (c) 2021-2024 Armin Biere University of Freiburg
+c Copyright (c) 2019-2021 Armin Biere Johannes Kepler University Linz
+c
+c Version 4.0.3 77bc7ea68afe80751a67df8561357f193e160fb1
+c gcc (Debian 14.2.0-19) 14.2.0 -W -Wall -O3 -DNDEBUG
+c Sun Dec 6 21:19:31 PST 2026 Linux 30396a6df930 6.18.64 x86_64
+c
+c ---- [ proving ] -----------------------------------------------------------
+c
+c opened and writing proof to DRAT file:
+c
+c   a_630.clean.kissat.drat
+c
+c ---- [ parsing ] -----------------------------------------------------------
+c
+c opened and reading DIMACS file:
+c
+c   a_630.clean.cnf
+c
+c parsed 'p cnf 2142 339925' header
+c closing input after reading 4640933 bytes (4 MB)
+c finished parsing after 0.02 seconds
+c
+c ---- [ options ] -----------------------------------------------------------
+c
+c --statistics=true                (different from default 'false')
+c
+c ---- [ solving ] -----------------------------------------------------------
+c
+c seconds switched rate     size/glue tier1   binary       remaining
+c        MB reductions conflicts size  tier2     irredundant
+c         level restarts redundant glue  trail        variables
+c
+c *  0.02  7 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 338887 974 1967 92%
+c (  0.02  7 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 338887 974 1967 92%
+c .  0.02  7 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 333738 943 1967 92%
+c c  0.08 20 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 333744 940 1964 92%
+c d  0.09 20 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 333738 940 1964 92%
+c f  0.50 21 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 10339 940 3929 183%
+c e  0.53 21 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 10714 976 2971 139%
+c )  0.53 21 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 10714 976 2971 139%
+c {  0.53 21 0 0 0  0 0   0   0 0.0 0 0 2 6 0% 10714 976 2971 139%
+c i  0.55 22 59 0 0  9 3 972 740 3.0 27 9 6 14 54% 10746 976 2970 139%
+c i  0.55 22 59 0 0  9 3 973 740 3.0 27 9 6 14 54% 10746 976 2969 139%
+c i  0.55 22 59 0 0  9 3 983 743 3.0 27 9 6 14 54% 10748 976 2968 139%
+c i  0.55 22 59 0 0  9 3 985 744 3.0 26 9 6 14 54% 10748 976 2967 139%
+c -  0.55 22 58 0 1  9 3 1001 478 3.0 26 9 5 13 54% 10719 975 2967 139%
+c }  0.55 22 58 1 1  9 3 1001 478 3.0 26 9 5 13 54% 10719 975 2967 139%
+c [  0.55 22 0 1 1  9 0 1001 478 0.0 0 0 2 6 0% 10719 975 2967 139%
+c B  0.55 22 0 1 1  9 0 1001 478 0.0 0 0 2 6 0% 10719 975 2967 139%
+c i  0.55 22 16 1 1  9 2 1117 576 1.5 9 6 2 6 49% 10727 975 2854 133%
+c i  0.55 22 15 1 1  9 2 1138 585 1.5 9 6 2 6 48% 10732 975 2850 133%
+c i  0.55 22 13 1 1  9 2 1178 611 1.5 8 5 2 6 48% 10732 975 2849 133%
+c
+c seconds  switched rate      size/glue tier1   binary       remaining
+c        MB reductions conflicts   size  tier2     irredundant
+c         level restarts  redundant  glue   trail       variables
+c
+c i  0.55 22 12 1 1  9 2 1214 624 1.5 8 5 2 6 45% 10736 975 2848 133%
+c i  0.56 22 11 1 1  9 2 1226 626 1.5 7 5 2 6 45% 10738 975 2847 133%
+c i  0.56 22 11 1 1  9 2 1229 626 1.5 7 5 2 6 45% 10740 975 2781 130%
+c i  0.56 22 11 1 1  9 2 1232 626 1.5 7 5 2 6 45% 10741 975 1781 83%
+c i  0.56 22 11 1 1  9 2 1235 626 1.5 7 5 2 6 45% 10743 975 1780 83%
+c ]  0.56 22 11 1 1  9 2 1237 626 1.5 7 5 2 6 45% 10743 975 838 39%
+c 0  0.56 22 58 1 1  9 3 1237 626 3.0 26 9 5 13 54% 10743 975 838 39%
+c
+c ---- [ result ] ------------------------------------------------------------
+c
+s UNSATISFIABLE
+c
+c ---- [ profiling ] ---------------------------------------------------------
+c
+c           0.51   91.78 %  preprocess
+c           0.48   86.22 %  probe
+c           0.39   69.49 %  factor
+c           0.06   10.84 %  congruence
+c           0.03    5.21 %  fastel
+c           0.02    4.28 %  search
+c           0.02    3.63 %  sweep
+c           0.02    3.42 %  parse
+c           0.02    3.26 %  focused
+c           0.01    2.09 %  substitute
+c           0.01    1.02 %  stable
+c           0.00    0.37 %  lucky
+c           0.00    0.17 %  backbone
+c           0.00    0.12 %  reduce
+c           0.00    0.00 %  simplify
+c =============================================
+c           0.56  100.00 %  total
+c
+c ---- [ statistics ] --------------------------------------------------------
+c
+c backbone_computations:                    1             1237    interval
+c backbone_ticks:                      188339
+c chronological:                            0                0 %  conflicts
+c clauses_added:                       371614              100 %  added
+c clauses_binary:                       10743                3 %  added
+c clauses_irredundant:                    975                0 %  added
+c clauses_learned:                       1217               98 %  conflicts
+c clauses_original:                    339861               91 %  added
+c clauses_redundant:                      626
+c clauses_used:                          2127              175 %  learned
+c clauses_used_focused:                  1779               84 %  used
+c clauses_used_stable:                    348               16 %  used
+c closures:                                 1             1237    interval
+c conflicts:                             1237             2219.49 per second
+c congruent:                                3                0 %  variables
+c congruent_gates:                       7567             7567.00 per closure
+c congruent_gates_ands:                  7567              100 %  gates
+c congruent_gates_ites:                     0                0 %  gates
+c congruent_gates_xors:                     0                0 %  gates
+c congruent_matched:                        9              300 %  congruent
+c congruent_matched_ands:                   9              100 %  matched
+c congruent_matched_ites:                   0                0 %  matched
+c congruent_matched_xors:                   0                0 %  matched
+c decisions:                             3679                2.97 per conflict
+c eliminated:                             958               45 %  variables
+c eliminate_resolutions:                    0                0.00 per second
+c eliminations:                             0                0    interval
+c factored:                              1965               92 %  variables
+c factorizations:                           1             1237    interval
+c factor_ticks:                      15788862
+c fast_eliminated:                        958              100 %  eliminated
+c fast_strengthened:                        0                0 %  per strengthened
+c fast_subsumed:                            0                0 %  per subsumed
+c forward_checks:                           0
+c forward_steps:                            0                0.00 per check
+c iterations:                              13                1 %  variables
+c kitten_propagations:                 515473              261.13 per solved
+c kitten_solved:                         1974
+c kitten_ticks:                       1000624                1.94 per prop
+c literals_factor:                      12913                6.03 per variable
+c probings:                                 1             1237    interval
+c probing_ticks:                       478200
+c propagations:                        590764          1059978    per second
+c random_sequences:                         1             1237    interval
+c reductions:                               1             1237    interval
+c reordered:                                0                0    interval
+c rephased:                                 1             1237    interval
+c restarts:                                 9              137    interval
+c retiered:                                 7              177    interval
+c searches:                                 1             1237    interval
+c search_ticks:                       1323625
+c strengthened:                             0                0 %  checks
+c substituted:                              3                0 %  variables
+c substitute_ticks:                    101692
+c subsumed:                                 0                0 %  checks
+c subsumption_checks:                       0
+c sweep:                                    1             1237    interval
+c sweep_completed:                          0                0.00 sweeps
+c sweep_equivalences:                       0                0 %  variables
+c sweep_solved:                          1974              100 %  kitten_solved
+c sweep_units:                              0                0 %  variables
+c switched:                                 1             1237    interval
+c transitive_ticks:                         0
+c units:                                 2308              108 %  variables
+c variables_activated:                   4107                1.92 per variable
+c variables_eliminate:                   4511                2.11 variables
+c variables_extension:                   1965                0.92 per variable
+c variables_factor:                         0                0.00 per variable
+c variables_original:                    2142                1.00 per variable
+c variables_subsume:                     4107                1.92 per variable
+c vivifications:                            0                0    interval
+c vivified:                                 0                0 %  checks
+c vivify_checks:                            0                0    per vivify
+c vivify_probes:                            0                0.00 per check
+c vivify_reused:                            0                0 %  probes
+c walks:                                    0                0    interval
+c walk_steps:                               0
+c warming_decisions:                        0                0.00 per walk
+c warming_propagations:                     0                0 %  propagations
+c warmups:                                  0                0 %  walks
+c
+c ---- [ glue usage ] --------------------------------------------------------
+c
+c focused glue 5    used 164 clauses  9.22% accumulated 55.93% tier1
+c focused glue 6    used 125 clauses  7.03% accumulated 62.96%
+c focused glue 7-11 used 420 clauses 23.61% accumulated 86.57%
+c focused glue 12   used  37 clauses  2.08% accumulated 88.65%
+c focused glue 13   used  31 clauses  1.74% accumulated 90.39% tier2
+c
+c stable glue 4 used 44 clauses 12.64% accumulated 55.46% tier1
+c stable glue 5 used 55 clauses 15.80% accumulated 71.26%
+c stable glue 6 used 39 clauses 11.21% accumulated 82.47%
+c stable glue 7 used 25 clauses  7.18% accumulated 89.66%
+c stable glue 8 used 20 clauses  5.75% accumulated 95.40% tier2
+c
+c ---- [ resources ] ---------------------------------------------------------
+c
+c maximum-resident-set-size:         23089152 bytes         22 MB
+c process-time:                             1s               0.56 seconds
+c
+c ---- [ shutting down ] -----------------------------------------------------
+c
+c exit 20
+wall_ms=1377 peak_kib=22548 exit=20

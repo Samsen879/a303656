@@ -1,0 +1,61 @@
+{
+  "schema_version": "wave4-card-1",
+  "claim_id": "W4-R01-S5",
+  "round": 1,
+  "slot": "S5",
+  "lane": "B",
+  "subtask": "B0",
+  "target_id": "DESCENT",
+  "session": {
+    "kind": "WEB_PRO",
+    "model": "6 Pro",
+    "started_at": "2026-12-07T07:15:59.972Z",
+    "ended_at": "2026-12-07T07:37:25.570794Z",
+    "followups": 0
+  },
+  "headline": "N2a 经补明满层前提后通过本次独立审稿，精确铺满时的单行 CRT 限制可按见证子族推广，一般 B1 仍开放。",
+  "claim_type": "PROVED",
+  "polarity": "POSITIVE",
+  "statements": [
+    "对任意 t，ACP iff S_L⊆K。恰 M 个 native actives 盖满某张完整真实层时，只能全 V 或全 H；每个真实 y 至多一个模 m 的 fillable 类，m≥3。m∤A₀ 时 K=∅；有 lower survivor 即逃逸。m∣A₀ 时同一真实行两个不同模 m 的 lower survivors 足以逃逸。同轴一级任意 t 的 fillable 行截面是逐截距选取一个 prime 的所有相容 CRT 类之并。九、十、十八素数的结论限于 §§7–8 的名单与量词。"
+  ],
+  "conditions": [
+    "“固定 \\(c=(c_1,c_2)\\in\\{0,1\\}^2\\)。取有限个互异的 \\(p>3,\\ p\\equiv3\\bmod4\\)。” “每个 prime 从开始到结束只取一个 \\(z_p\\in\\mathbb F_p\\)。” “当 \\(t=M\\) 且某个 \\(e\\in D\\)”；使用完整 native 指数商。对 (3) 的推广，每个入选 prime 满足 \\(h_x(p)=Mm_p,\\ M\\nmid m_ph_y(p)\\)，且在同一条轴活动。"
+  ],
+  "depends_on": {
+    "prs": [],
+    "claims": [],
+    "repo": [
+      "eb24e40d765d1a0129b92f494878d22613a6d346",
+      "4548059e32dbbec29cc6bf597bea3591698a380c",
+      "75a9f606000b77cfa6592e15880e9d2fdc8e21af",
+      "2e06e5c57bebe50bf911c9de83e01bdb0294f0bb"
+    ],
+    "external": []
+  },
+  "proof_location": "§§2–4 为主定理与任意 t 的行公式，§5 为 invisible phases 与 resultant，§§6–8 为 lower 引理及三个 panels，§§9–10 为逐项判决与推广边界；§11 为代码及计时。",
+  "fragile_step": "同一个 lower state 的所有 lifts 与每个 lift 上共同有效的截距排列具有不同量词；多于 M 个供给者时可能换用不同的见证子族。",
+  "numerical_checks": [
+    {
+      "what": "Author receipts; separate X06 replay pending",
+      "command": "code/b0_verify.py",
+      "result": "§11 的 Python 标准库原回放与独立验证器全部通过。后者包括五组全 targets、九／十组 prefix 形状、固定十组全部 49815 个 pure 相位、18 组的精确分数及相邻行、两套原商和子格、31051 的 1771 个三元组。全称行定理由证明支持。"
+    }
+  ],
+  "does_not_show": "任意 fixed-M lower family 的 S_L∖K 非空、一般 t>M 的下降、(N)、genuine finite zero、几乎处处表示及 A303656 均未由此判定；未获人工或双 referee 签署。",
+  "missing_inputs": "对任意实际 lower family 强制存在一个未通过共同 row gate 的 survivor，或固定 top targets 跨实际行的不相容定理；t>M 还缺控制所有可行见证子族之并的输入。",
+  "suggested_target_status": "PARTIAL",
+  "next_subtask": "B1 仅建议在 m∣A₀、全部 d_p=1 下检验能否强制某一实际 survivor 违反排列或 residue 条件；本轮停在 B0。",
+  "verification": "SELF_CHECK",
+  "referee": {
+    "status": "PENDING",
+    "required": 1,
+    "verdicts": []
+  },
+  "ledger": {
+    "route": "LOCAL_POSITIVITY",
+    "subroute": "DESCENT",
+    "status": "PENDING",
+    "confidence": "MEDIUM"
+  }
+}

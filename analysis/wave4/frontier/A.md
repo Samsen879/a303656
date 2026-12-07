@@ -18,7 +18,11 @@ Inherited inputs that are already accepted (dossier §3):
 
 ## 2. Under review
 
-None.
+- W4-R01-S1 (D-CRIT), PENDING 0/2. Finite envelope and three-round
+  controls replayed. The cap is \(10^7\); the conditional tail remains open.
+- W4-R01-S2 (D-INC), PENDING 0/2. Full-layer and zero-line controls,
+  Wronskian grid checks and cubic grids replayed. The large pool receipts
+  were reconciled from archived outputs.
 
 ## 3. Failed or rejected approaches (do not repeat)
 
