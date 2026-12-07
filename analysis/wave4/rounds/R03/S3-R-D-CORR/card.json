@@ -1,0 +1,60 @@
+{
+  "schema_version": "wave4-card-1",
+  "claim_id": "W4-R03-S3",
+  "round": 3,
+  "slot": "S3",
+  "lane": "R",
+  "subtask": "R2-DCORR",
+  "target_id": "D-CORR",
+  "session": {
+    "kind": "WEB_PRO",
+    "model": "6 Pro",
+    "started_at": "2026-12-07T15:21:38.627Z",
+    "ended_at": "2026-12-07T16:52:39.857411Z",
+    "followups": 0
+  },
+  "headline": "ACCEPT WITH CORRECTIONS — first referee, exact R02 subclaim only",
+  "claim_type": "REFEREE",
+  "polarity": "NEUTRAL",
+  "depends_on": {
+    "prs": [],
+    "claims": [
+      "W4-R02-S1"
+    ],
+    "repo": [],
+    "external": [
+      "无承担本裁决的未核实外部定理。已核冻结 ACP §1.1 的定义和 W3 提交标识。R01 候选接口自证，作者归档程序与收据的未复现范围详见报告 §10。"
+    ]
+  },
+  "numerical_checks": [
+    {
+      "what": "Reported controls; not intake replay",
+      "command": "",
+      "result": "共享频数与条件边际相同的原生 pair 给 193/2160900、223/2160900。单旧零加非零给实际/Haar=89/87。固定非零三元组在 δ_3=1/5 得 648。另核 755316 个原生标签对、四个完整轮的 7096 对、D=1 全分量、双零全池、六素数 bridge、最大共享商面板 00、11 两类全非零及所有可行 mixed/双零列的两种分母、(19) 等号及 (22) 两侧。自然全池 26696714 个无序 pair 的费用未逐对重放。"
+    }
+  ],
+  "suggested_target_status": "PARTIAL",
+  "verification": "NONE",
+  "referee": {
+    "status": "NOT_REQUIRED",
+    "required": 0,
+    "verdicts": []
+  },
+  "ledger": {
+    "route": "META",
+    "subroute": "D-CORR",
+    "status": "PENDING",
+    "confidence": "MEDIUM"
+  },
+  "statements": [
+    "在 H 的固定 parity、有限个互异素数 r>3、r≡3 (mod 4)、跨全部行固定的 targets、自然整块次序和预定 0<δ_j≤1/2 下，对同轮 p≠q，令 f=τ_pτ_q。式 (1) 给 H_pq=E_U f=D∑_u K_p(u)K_q(u)/(V_pV_q)，式 (4) 给 E_P f≤𝒰_J(f)≤min{1/(L_pL_q), I(J)H_pq, H_pq+√((I(J)−1)Var_U f)}。给定共享格后，对所有私有测试函数分解须有条件独立。对指定 trace 的逐格分解只须条件协方差为零，总和还可能相消。精确 joint 需保留私有 trace 或等价联合矩。可行双零有 H_pq=Γω_pω_q。原 (10) 的 mixed 同号全非零标签不放大 iff B=1，异号 B>Γ 时每个二次符号类都有放大和衰减。局部 cap 降为 1 须对整个旧坏集并检查 β≥α。三固定非零标签的实际边际乘积倍率按 (7a) 在正分母上发散。原 §§7.1–7.2 全池总和保留作者有限计算身份。"
+  ],
+  "conditions": [],
+  "proof_location": "Original independent referee report",
+  "fragile_step": "给定共同 CRT 数位后，把 Haar 的私有数位条件独立移植到真实历史 P。即使每格两条完整真实边际律都给定，联合矩仍可改变。",
+  "does_not_show": "FALSE（强读法）：共享频数及旧核足以决定实际 joint。只数旧零线即可把局部 cap 降为 1。固定标签后存在跨全部允许 schedule 的有限实际边际乘积常数。UNJUSTIFIED：把未回放的严格全池端点、指定顺序的总费用或截断外 tail 称为本次独立证明。原卡主不等式无失败步骤。",
+  "missing_inputs": "Second independent referee; correction not yet ratified where applicable",
+  "next_subtask": "",
+  "reviewed_claim_id": "W4-R02-S1",
+  "verdict": "ACCEPT_WITH_CORRECTIONS"
+}

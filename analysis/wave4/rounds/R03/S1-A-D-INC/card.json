@@ -1,0 +1,62 @@
+{
+  "schema_version": "wave4-card-1",
+  "claim_id": "W4-R03-S1",
+  "round": 3,
+  "slot": "S1",
+  "lane": "A",
+  "subtask": "A2",
+  "target_id": "D-INC",
+  "session": {
+    "kind": "WEB_PRO",
+    "model": "6 Pro",
+    "started_at": "2026-12-07T15:21:32.172Z",
+    "ended_at": "2026-12-07T15:38:51.381449Z",
+    "followups": 0
+  },
+  "headline": "固定非零目标的双活跃不等阶完整原生层，在素数递增的实际末轮有 sharp 界 2/125，允许自选最后主坐标时有 sharp 界 2/27。",
+  "claim_type": "FINITE",
+  "polarity": "POSITIVE",
+  "depends_on": {
+    "prs": [],
+    "claims": [
+      "W4-R01-S2",
+      "W4-R02-S4",
+      "W4-R02-S5"
+    ],
+    "repo": [
+      "ACP 定义 4548059e32dbbec29cc6bf597bea3591698a380c；Wave 3 integration b8c83cdd85da440eb3ee5064b83f94a16f4ab3fa；W4-R01-S2 §§2、4、7，W4-R02-S4 §§2、3、8，W4-R02-S5 §§2–7，随附 R02-X06 的 S4、S5 有限控制。全素数归约及所需整数证书见本报告，无外部定理依赖。"
+    ],
+    "external": []
+  },
+  "numerical_checks": [
+    {
+      "what": "Reported controls; not intake replay",
+      "command": "",
+      "result": "§9 标准库程序重算六个 3 主 gcd、161 个 5×25 行列式及其共轭积（24 个绝对值，两个方向 gcd 均为 11）、两个 7×49 行列式及其多项式复算（gcd=2^26·5^13·7^144）。核对 §§5–6 的指定见证、既定最小性区间、4051 的 40 个带类目标轨道及 1459 的六矩形投影证书；七个指定切片与附件 fibrekit 逐项一致。"
+    }
+  ],
+  "suggested_target_status": "PARTIAL",
+  "verification": "SELF_CHECK",
+  "referee": {
+    "status": "PENDING",
+    "required": 2,
+    "verdicts": []
+  },
+  "ledger": {
+    "route": "LOCAL_POSITIVITY",
+    "subroute": "D-INC",
+    "status": "PENDING",
+    "confidence": "MEDIUM"
+  },
+  "statements": [
+    "对每个有效低位原子 x，真实递增末轮有 τ_z(x)≤2/125，等号仅可能在 {n,m}={5,25} 的二点格。4051、c=00、z=6 在不同原子同时实现同、异大陪集等号。自选完整主坐标时 τ_z(x)≤2/27；127 的两个类型用不同 z，991、c=00、z=3 可共用目标。z=0 时 τ_0(x) 为 0 或 1/max(n,m)，两种次序的 sharp 零目标上界依次为 1/25、1/9。指定 pins 可给 3/27，存在 lift 的投影可给 27/27。"
+  ],
+  "conditions": [
+    "“p>3 为素数，p≡3 mod 4，c∈{0,1}²，ℓ 为素数且 ℓ|h3·h5，h3=ord_p 9，h5=ord_p 25，z 对全部低位状态和行固定。” “原生 sharp 常数使用完整 ℓ 主层。” n=ℓ^vℓ(h3)，m=ℓ^vℓ(h5)，1<min(n,m)<max(n,m)。非零分支 z≠0。固定全部其余有效主坐标后，新坐标取完整均匀直积。递增末轮另要求 ℓ=max supp(p)。"
+  ],
+  "proof_location": "§§2–3 为原生层、零目标和 2/27；§4 为 2/125 全素数归约；§5 为共同目标与取等原子；§6 为 pins、sections 和投影；§7 为对角项；§§8–9 为证据归属及完整代码。",
+  "fragile_step": "5×25 的两个原阶方向都必须施加最大支撑素数为 5 的条件；7×49 的六命中必须在同一非零目标下迫使两个整数行列式同时消失模 p。",
+  "does_not_show": "单素数的 sharp trace 不能推出跨素数共同避开者、全轮费用小于 1、(N)、LP 或 A303656。X06 未独立认证本条全素数定理；R01 D-INC 的正式审查仍为 1/2。",
+  "missing_inputs": "真实低位失真边际在固定目标命中原子上的质量控制、同轮异素数交叉项及有效无限尾界。",
+  "next_subtask": "独立 referee 可优先核查 §4.2 的两个原阶方向、§4.3 的六命中消元，以及 §5 中固定同一个 z 的取等量词。"
+}

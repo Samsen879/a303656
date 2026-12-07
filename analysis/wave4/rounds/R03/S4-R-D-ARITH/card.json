@@ -1,0 +1,60 @@
+{
+  "schema_version": "wave4-card-1",
+  "claim_id": "W4-R03-S4",
+  "round": 3,
+  "slot": "S4",
+  "lane": "R",
+  "subtask": "R2-DARITH",
+  "target_id": "D-ARITH",
+  "session": {
+    "kind": "WEB_PRO",
+    "model": "6 Pro",
+    "started_at": "2026-12-07T15:21:41.421Z",
+    "ended_at": "2026-12-07T15:39:54.137288Z",
+    "followups": 0
+  },
+  "headline": "ACCEPT — first referee, exact R02 subclaim only",
+  "claim_type": "REFEREE",
+  "polarity": "NEUTRAL",
+  "depends_on": {
+    "prs": [],
+    "claims": [
+      "W4-R02-S2"
+    ],
+    "repo": [],
+    "external": [
+      "Bugeaud–Corvaja–Zannier (Math. Z. 243, 79–84) 的定理全文与起点措辞未核，仅出版信息已核；本裁决未使用它。BBMST Definition 3.1/Lemma 3.2 和 Pomerance–Shparlinski Theorem 3 已核原文。"
+    ]
+  },
+  "numerical_checks": [
+    {
+      "what": "Reported controls; not intake replay",
+      "command": "",
+      "result": "217 个 (k,m) 对对应 154 个不同整数，3 个准确阶命中；13 个纯幂合数，172 个指数的 344 项 nonidentity，所有有理端点均通过。另通过 60 组有理平方筛检验、114 组合法阈值检验、2416 个原生目标计数、9 个有序 primitive 桶、4 个新商、125 个 signed packing 平移及单素数余项反控制。作者内嵌程序亦重放 PASS。"
+    }
+  ],
+  "suggested_target_status": "PARTIAL",
+  "verification": "NONE",
+  "referee": {
+    "status": "NOT_REQUIRED",
+    "required": 0,
+    "verdicts": []
+  },
+  "ledger": {
+    "route": "META",
+    "subroute": "D-ARITH",
+    "status": "PENDING",
+    "confidence": "MEDIUM"
+  },
+  "statements": [
+    "无。接受候选式 (1) 对所有指定有限 V 的删项预算；K=0、J=1、固定 λ 时已剔除部分有可算收敛模数。top=3、c=(1,0) 时固定 z_p=0 同时实现 1/H_p。X=10⁷ 之外整个 m⁸≤H 子族质量位于 [6377293/205891132094649, 280601755/9059209812164556]；并入全部 p=2·3ʳ+1 后仍小于 10⁻⁵。"
+  ],
+  "conditions": [],
+  "proof_location": "Original independent referee report",
+  "fragile_step": "Signed packing 要同时排除 A≡B 和 A≡−B (mod p)。在同一平移内控制差向量的正负两部，得 A,B≤(p−1)/2；唯一分解排除 A=B，且 0<A+B≤p−1 排除异号碰撞。",
+  "does_not_show": "候选证明内无。将删项预算 40/λ 当作全轮预算的加强为 FALSE，p=86093443、λ=2³¹ 即反例。一般剩余 Z 的有效总上界为 UNRESOLVED。",
+  "missing_inputs": "Second independent referee; correction not yet ratified where applicable",
+  "next_subtask": "",
+  "reviewed_claim_id": "W4-R02-S2",
+  "verdict": "ACCEPT"
+}

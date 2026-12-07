@@ -1,0 +1,60 @@
+{
+  "schema_version": "wave4-card-1",
+  "claim_id": "W4-R03-S5",
+  "round": 3,
+  "slot": "S5",
+  "lane": "A",
+  "subtask": "REDTEAM-DCORR",
+  "target_id": "D-CORR",
+  "session": {
+    "kind": "WEB_PRO",
+    "model": "6 Pro",
+    "started_at": "2026-12-07T16:18:01.526Z",
+    "ended_at": "2026-12-07T16:47:55.287329Z",
+    "followups": 0
+  },
+  "headline": "三个固定非零目标已使绝对 pair 趋零而实际边际倍率发散，能实现这种发散的三素数组合的最小最大素数为 271。",
+  "claim_type": "NEGATIVE_STRUCTURAL",
+  "polarity": "NEGATIVE",
+  "depends_on": {
+    "prs": [],
+    "claims": [
+      "W4-R02-S1"
+    ],
+    "repo": [
+      "ACP 4548059e32dbbec29cc6bf597bea3591698a380c；W3 integration b8c83cdd85da440eb3ee5064b83f94a16f4ab3fa。攻击对象为 W4-R02-S1 §§4、8；R02 X06 仅供对照。证明及计算无外部定理依赖。"
+    ],
+    "external": []
+  },
+  "numerical_checks": [
+    {
+      "what": "Reported controls; not intake replay",
+      "command": "",
+      "result": "完整上限 271 的 30 个惰性素数、166 个一旧两当前配置、整除筛后 6,100 个含零单侧标签检查，只余 (7,31,271)。两条原生路径复得 21/17、223/208（条件分母）、669/616（普通实际分母）、63、648。§8 两组具名零线复得 4292（Haar 边际分母）、9657（实际边际分母），并核对一组具名双非零标签。见回放包 replay.py、source/、receipt.json。"
+    }
+  ],
+  "suggested_target_status": "PARTIAL",
+  "verification": "SELF_CHECK",
+  "referee": {
+    "status": "PENDING",
+    "required": 2,
+    "verdicts": []
+  },
+  "ledger": {
+    "route": "LOCAL_POSITIVITY",
+    "subroute": "D-CORR",
+    "status": "PENDING",
+    "confidence": "MEDIUM"
+  },
+  "statements": [
+    "c=00，T=(7,31,271)，z=(2,5,1)，δ₃=(1−1/n)/9，整数 n≥2 时，J=1/[225(8n+1)]，J/(μ₃₁μ₂₇₁)=8n+1；δ₃≥1/9 时三矩全零，商无定义。三素数内允许零目标亦不能降低 271。仅反驳 R≤1 时，最小 max(T)=71，全 1 标签给 231/230；优先限制 |T|=2 时最小 max(T)=127，给 27/25。一个旧素数且两侧 lower prime-primary 块集不交时恒有 J≤(9/5)μₚμ_q。"
+  ],
+  "conditions": [
+    "固定 \\(c=(c_1,c_2)\\in\\{0,1\\}^2\\)，\\(T\\) 为有限个互异的素数 \\(r>3,\\ r\\equiv3\\pmod4\\)，每个 \\(z_r\\in\\mathbb F_r\\) 在全部行及全部 lower states 中固定。按奇素数递增揭示完整 prime-primary 块；每轮预定 \\(0<\\delta_j\\le1/2\\)；\\(p\\ne q\\) 属于同一轮 \\(k\\)。"
+  ],
+  "proof_location": "§§2–3 定义及严格倍率的两个最小性；§§4–5 发散、判别与含零最小性；§5.1 分离支撑的上界；§§6–7 原三素数及共享低位边界；§8 代码、收据与计时。",
+  "fragile_step": "共享旧商的实际质量不能决定私有高位的条件均值；§8 原例较深的模 9 位在 p 端。分母为零的端点必须另记，两个 fresh draws 必须分别平均。",
+  "does_not_show": "本卡不否定绝对 pair 上界，不认证完整面板极值、一般多轮历史的统一界、未截断总费用或 (N)；A303656 仍开放，本槽无 referee 票。",
+  "missing_inputs": "一般真实历史中对共享位、私有位和边际损失的同时控制，以及可在未截断素数对上求和的算术输入。",
+  "next_subtask": "无新增任务；本次固定目标 red-team 检验到此收束。"
+}
