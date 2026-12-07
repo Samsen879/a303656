@@ -1,0 +1,20 @@
+{
+  "claim_id": "W4-R00-S1",
+  "assignment": [
+    "A",
+    "A1",
+    "D-CRIT"
+  ],
+  "replays": [
+    {
+      "reviewer": "X06 fixture review",
+      "mode": "SELF_CHECK",
+      "command": "python3 -I code/check.py",
+      "result": "10",
+      "stdout": "10\n",
+      "files": {
+        "code/check.py": "f4152bd1850a8708554938e5df75fc0e439b66ff93dd06cfff294c0bd0fe88d6"
+      }
+    }
+  ]
+}
