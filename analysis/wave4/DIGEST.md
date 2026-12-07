@@ -6,3 +6,6 @@
 - Web 6 Pro 已启动 S1 D-CRIT、S2 D-INC、S3 LIT、S4 EQBASE；五份 prompt 均已归档。
 - X06 的 3 项容器复验在协调环境缺 Docker，改由支持 Docker 的 Codex 环境执行，不绕过隔离。
 - Codex GPT-6.2 Sol 的 X01、X02、X04、X05 已启动；X05 的 10^9 全量计算依赖经验证的 X00 Part 2。
+- 四条 Codex 线已产出 #3817–#3820，CI 均绿，待 Round 1 汇总；未提升目标或 referee 状态。
+- X04 独立重建 3 组 CNF，DRAT/LRAT 均复验通过；结论仅限固定有限实例，CRT 对称化论证仍待 referee。
+- X02 的有限测试共 7,392 次；重新从原始表核到后头部贪心最大 inflation 为 26847800/21316689，未得到全局界。
