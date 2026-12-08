@@ -1,0 +1,60 @@
+{
+  "schema_version": "wave4-card-1",
+  "claim_id": "W4-R06-S3",
+  "round": 6,
+  "slot": "S3",
+  "lane": "R",
+  "subtask": "REF-DARITH",
+  "target_id": "D-ARITH",
+  "session": {
+    "kind": "WEB_PRO",
+    "model": "6 Pro",
+    "started_at": "2026-12-08T00:20:25.934000Z",
+    "ended_at": "2026-12-08T00:40:54.529699Z",
+    "followups": 0
+  },
+  "headline": "ACCEPT — original referee vote; correction verification pending",
+  "claim_type": "REFEREE",
+  "polarity": "NEUTRAL",
+  "depends_on": {
+    "prs": [],
+    "claims": [
+      "W4-R05-S2"
+    ],
+    "repo": [],
+    "external": [
+      "数学证明无未核验的外部定理。R05 所记旧 intake、未附 R04 card／X06 的来源和历史工时未独立核验，均未用作前提。"
+    ]
+  },
+  "numerical_checks": [
+    {
+      "what": "Self-reported; NOT independent X06 evidence",
+      "command": "",
+      "result": "原 §9 与 fibrekit 重放 PASS。两个点名原生素数的 88 格、352 次带符号比较一致，均为误差位 2、m=1。模 361 每取向 116964 对中 12 对保留 19²。独立程序的 3024 次形式素数幂比较、15390 项有限 group-ring 系数、两个符号守卫反例、CRT 截短标签、Q=5 与重复因子边界、四个有理端点、两个小 torus 全部通过。"
+    }
+  ],
+  "suggested_target_status": "PARTIAL",
+  "verification": "NONE",
+  "referee": {
+    "status": "NOT_REQUIRED",
+    "required": 0,
+    "verdicts": []
+  },
+  "ledger": {
+    "route": "META",
+    "subroute": "D-ARITH",
+    "status": "PENDING",
+    "confidence": "MEDIUM"
+  },
+  "statements": [
+    "无需修正。接受原 RESULT CARD 在 k≥2、1≤s<k、指定取向和底数下的整数等式、逐素数幂重数和惰性符号划分。(8) 在固定 a、已认证的带符号分量或其正因子 D、实际惰性 p∣D 且 p<D 的范围内给 Q=P⁺(m) 的必要上界；进入严格 (10c) 补集及冻结余集仍须通过原判据。"
+  ],
+  "conditions": [],
+  "proof_location": "Original referee report",
+  "fragile_step": "从平方后的原生四角条件反推带符号轴条件。必须对同一个 q^e 同时保留 Cε、Φ_H(−3)、Φ_H(κ5) 的整除，再在 H 次单位根群上逆平方，才能保住全部重数。",
+  "does_not_show": "无。省略任一 signed cyclotomic 条件、对 Q=5 使用 Q≠5 的细化、将 (8) 用于 p=D，均超出原稿命题。",
+  "missing_inputs": "Independent check of corrected statement; no promotion from this archive",
+  "next_subtask": "",
+  "reviewed_claim_id": "W4-R05-S2",
+  "verdict": "ACCEPT"
+}

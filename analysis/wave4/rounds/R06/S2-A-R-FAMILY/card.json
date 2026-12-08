@@ -1,0 +1,58 @@
+{
+  "schema_version": "wave4-card-1",
+  "claim_id": "W4-R06-S2",
+  "round": 6,
+  "slot": "S2",
+  "lane": "A",
+  "subtask": "A8",
+  "target_id": "R-FAMILY",
+  "session": {
+    "kind": "WEB_PRO",
+    "model": "6 Pro",
+    "started_at": "2026-12-08T00:20:23.629000Z",
+    "ended_at": "2026-12-08T01:51:56.957579Z",
+    "followups": 0
+  },
+  "headline": "对任意双 squarefree native 族，原避点在保留坐标上的投影恰等于两轴匹配核之交的避点集，并由此得到无界子族的非覆盖和两轴各自的显式有限截断。",
+  "claim_type": "PROVED",
+  "polarity": "POSITIVE",
+  "depends_on": {
+    "prs": [],
+    "claims": [],
+    "repo": [
+      "冻结 ACP 定义及量词，commit 4548059e32dbbec29cc6bf597bea3591698a380c，见 dossier §§2.1–2.2；附件 fibrekit 用于有限对照。无此前 Wave 4 claim 或外部定理作为证明前提。"
+    ],
+    "external": []
+  },
+  "numerical_checks": [
+    {
+      "what": "Self-reported; NOT independent X06 evidence",
+      "command": "",
+      "result": "§§7、9.3 及 W4-R06-S2-verify.py。固定 T={7,11,31,71}、c=(0,1)、z=(0,10,20,20)：水平核 {7}，垂直核 {7,31}；1575 个点中 872 个避点投影到恰好 6/9 个种子，9 个种子逐一验证；15/15 行获得避点，中心单位行留下 17+11=28/48。271 因 h₅=27 排除；固定整式、有理级数及可选 SymPy 恒等式均通过。"
+    }
+  ],
+  "suggested_target_status": "PARTIAL",
+  "verification": "SELF_CHECK",
+  "referee": {
+    "status": "PENDING",
+    "required": 2,
+    "verdicts": []
+  },
+  "ledger": {
+    "route": "LOCAL_POSITIVITY",
+    "subroute": "R-FAMILY",
+    "status": "PENDING",
+    "confidence": "MEDIUM"
+  },
+  "statements": [
+    "定理 8 给出 π(A_T)=A^P_{K₃∩K₅}，每个核上避点可保持两轴保留数字而扩张。令 dᵢ(p)=hᵢ(p)/gcd(hᵢ(p),3)，σᵢ(q,r)=Σ_{p:qr|dᵢ(p)}1/binom(ω(dᵢ(p)),2)。若 max σ₃≤1，每个固定 b 都有共同避点。若 max σ₃≤M，可删去接触 q≥16M·2^(32M) 的水平约化周期；若 max σ₅≤M，可删去接触 q≥2(M+5)·2^(64M) 的垂直约化周期，两者各自保持覆盖判定。任一最大原生素数趋向无穷的 minimal-cover 序列，两轴的 max σᵢ 都必须趋向无穷。对不同完整有序周期对，若纵向只能共享素因子 3，则每个固定 a 都有共同避点。"
+  ],
+  "conditions": [
+    "c∈{0,1}²；T 是有限集合，元素为不同的素数 p>3、p≡3 (mod 4)；h₃(p)=ord_p(9)、h₅(p)=ord_p(25) 均为 squarefree；每个 z_p∈F_p 固定且在所有行及延拓中沿用。q,r 为不同的素数且均≥5；空对集的最大值取 0；有限截断中的 M 是整数且 M≥1。主投影等式无成对总和假设。"
+  ],
+  "proof_location": "§§2–3、4.7–4.8 证明水平计数与非覆盖；§4.9 证明垂直截断；§§4.10–4.11 证明匹配核、投影等式与构造性扩张；§6.4 证明有序周期对的垂直重数界与共享 3 的非覆盖；§8 证明实际族规模无界；§§7、9 给出重放。",
+  "fragile_step": "两个方向必须使用同一原族上可向子族限制的匹配。先在固定 a 上从交核恢复 K₃，再固定得到的整个 b 恢复 T；这样同时保住两个原始投影和每个 z_p。",
+  "does_not_show": "一般双 squarefree 族的稳定交核仍可能非平凡；未证明任意这类族的 (N)、一般 (N)、profinite local zero 的单类逆命题或 A303656。",
+  "missing_inputs": "对两轴均浓密的稳定核，尚缺在同一套原标签下强制共同避点的算术或跨行相容性论证；显式有限范围内也未进行通用认证。",
+  "next_subtask": "在同一双 squarefree R-FAMILY 内，结合稳定交核的必要容量和 §6 的原标签陪集约束，排除第一类两轴均有正亏量的核。"
+}
