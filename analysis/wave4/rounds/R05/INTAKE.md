@@ -1,0 +1,11 @@
+# R05 intake: archive, not acceptance
+
+R05 evidence only; dispatch pin 694ff99b521e1af2af843942ad4f29b334addb31.
+S1 first ACCEPT WITH CORRECTIONS on R04 D-ARITH, pending correction check and second vote. Independently check quoted rational margins, not mixed G6.
+S2 author first-appearance scalar GCD proof candidate; check small exact valuation, cofactor inequalities and named controls. No growing-depth conclusion; 0/2.
+S3 first ACCEPT WITH CORRECTIONS fixed mixed-315 only; independently verify p* pairing and 54/0 where possible. No unresolved parity-10 equality run, general EQBASE or promotion.
+S4 author exceeded scouting dispatch with 240 billion G2-proxy scans. User notified, no budget extension. Archival provenance only; the ZIP stays separately preserved, not uploaded to GitHub, never expand, run, use as evidence or include in downstream inputs. Separate literature-only comparison cannot imply pointwise exact endpoint coverage.
+S5 first ACCEPT WITH CORRECTIONS for R01 DESCENT expanded scope only, no W3 N2a B0 vote. Confirm full-layer prerequisite, fixed targets and phase quantifier, and use small controls e.g. 15/15 and 15/15 vs 59/75. Referee self-reports complete 7,800,716-label replay even though only small controls requested; do not repeat or count that replay as X06 evidence. General DESCENT remains PARTIAL. Preserve paper verdict and small controls separately.
+No source-code execution from evidence on normal host. If candidate code is needed, only the established isolation without network, credentials or writable host mounts, 128 MiB / 5 s CPU / 20 s wall per invocation. Prefer clean-room small exact tests; X06 max 30 min. No new searches, claims, frozen result changes or promotions. A5 remains held. Main unchanged.
+
+Captured 16 originals; 15 are included. Excluded opaque/computational ZIP: `W4-R05-S4-verifiers.zip`, 438817 bytes, SHA-256 `c4aa1868c661441c4e73d8b00ef2f9dd7a77a580d51496c25739b61befde5bd3`, retained intact separately. All five downloaded cards match the corresponding visible chat cards after trimming boundary whitespace. No original is rewritten. S5 was sent after a true vacancy; see receipts rather than rewriting the frozen dispatch plan.

@@ -14,10 +14,11 @@
 - X05 #3823 is an exact merge ancestor. No target status changes; (N) remains open. [R02 verification](rounds/R02/X06/VERIFICATION.md)
 
 # Wave 4 · 2026-12-08 (HKT)
-- **ESCALATION — existing owner holds remain.** No conditional global assembly, no held citation dependencies or heavy replays.
+- **ESCALATION — owner hold.** R05 S4's intake-reported 240-billion-scan G2 proxy is quarantined. Its opaque ZIP remains in separate custody. S5's reported 7,800,716-label replay is archival only. Existing holds on conditional global assembly and unresolved citation dependencies remain.
 - R03 [#3825](https://github.com/Samsen879/a303656/pull/3825) passed CI and merged into integration only. [Eleven bounded independent checks](rounds/R03/X06/VERIFICATION.md); R02 D-CORR and D-ARITH remain PENDING 1/2.
 - R04 intake archived. First votes on R03 D-INC, D-ARITH and D-CORR leave each PENDING 1/2. The D-ARITH correction awaits recheck.
 - R04 D-ARITH remains Tier A 0/2 and EQBASE Tier B 0/1. No target wording or status changes.
 - X06 recorded nine bounded passes and two mixed G6 limit exits. The opaque S4 ZIP is retained separately. [R04 receipts](rounds/R04/X06/VERIFICATION.md)
 - R04 [#3826](https://github.com/Samsen879/a303656/pull/3826) passed both normal CI runs after one identical-tree retry, then merged into integration only.
-- R05: four Web Pro sessions dispatched (arithmetic referee, scoped arithmetic, EQBASE referee, PTW-SCOUT); S5 DESCENT queued. No target changes and no A5 restart.
+- R05 intake archived with 15 verified originals and five valid cards. X06 recorded nine bounded exact checks on S1, S2, S3 and S5. [R05 receipts and scope](rounds/R05/X06/VERIFICATION.md)
+- R05 S1, S3 and S5 supply first ACCEPT WITH CORRECTIONS votes on their specific earlier candidates. Corrections and remaining referee review are pending. R05 S2 is Tier A 0/2. No acceptance, target changes or A5 restart.

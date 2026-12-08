@@ -1,0 +1,60 @@
+{
+  "schema_version": "wave4-card-1",
+  "claim_id": "W4-R05-S3",
+  "round": 5,
+  "slot": "S3",
+  "lane": "R",
+  "subtask": "REF-EQBASE",
+  "target_id": "EQBASE",
+  "session": {
+    "kind": "WEB_PRO",
+    "model": "6 Pro",
+    "started_at": "2026-12-07T20:00:33.233000Z",
+    "ended_at": "2026-12-07T21:35:20.038045Z",
+    "followups": 0
+  },
+  "headline": "ACCEPT WITH CORRECTIONS — original referee vote; correction verification pending",
+  "claim_type": "REFEREE",
+  "polarity": "NEUTRAL",
+  "depends_on": {
+    "prs": [],
+    "claims": [
+      "W4-R04-S4"
+    ],
+    "repo": [],
+    "external": [
+      "Crocker 1971、Crocker 2008、Platt–Trudgian、A303637 的历史归属，以及所记 R01 与 ZIP 的来源链。均未用作主定理前提。§8.5 单独使用的 Laigle-Chapuy, Theorem 2.4 已核对原刊。"
+    ]
+  },
+  "numerical_checks": [
+    {
+      "what": "Self-reported; NOT independent X06 evidence",
+      "command": "",
+      "result": "35 个供给的素性与阶、144 相位、四条碰撞、54/0 与 79/56/9、108212 个原生点及 12924 个 fibre 均通过。132 个 direction/parity 格中 65 格为正，528 点四棵整数下界树有 21/41/27/11 节点。两法计量五张完整固定表，三类达到 A/A/C。五方向 51 个整数叶、102 个单删见证均通过。"
+    }
+  ],
+  "suggested_target_status": "PARTIAL",
+  "verification": "NONE",
+  "referee": {
+    "status": "NOT_REQUIRED",
+    "required": 0,
+    "verdicts": []
+  },
+  "ledger": {
+    "route": "META",
+    "subroute": "EQBASE",
+    "status": "PENDING",
+    "confidence": "MEDIUM"
+  },
+  "statements": [
+    "对每一 parity、每张有限固定表（互异素数 p>3，p≡3 mod 4），若每个非零标签的素数满足 ord_p(9)|315 或 ord_p(25)|315，则 centered ray (3t,t) 有一个在含 315 及所有相关原生阶的公共模数上对全部素数共同安全的单位参数，允许任意有限附加零目标。35 个非零供给分为 11 head、24 tail。模 315 的幸存单位相位最少为 2/2/4/3，每个幸存相位的最坏单位提升比例为 ρ>1/3，保证存在整条安全单位类的最小 315 倍数为 7307490017137950364725。局部单个非零标签至多命中一个原生值对的最小正步长为 315。同一 00 固定表在 (3t,t)、(3t,2t) 留下 54/0 个单位相位。整条主射线 δ00=δ01=A，δ11=C，B≤δ10≤B+1.046344×10⁻¹³，精确上界见 §8.4，δ10=B 等价于 §8.6 的单素数检验。明确 R04 名单的 528 点极值为 117/175/169/116。四类通用方向数在 6 与 7 之间，给定七方向 102 点名单按包含关系极小。一般 EQBASE、(N)、A303656 仍开放。"
+  ],
+  "conditions": [],
+  "proof_location": "Original referee report",
+  "fragile_step": "各低相位分别达到局部最小，并不保证每个素数在所有相位共用一个真实标签，也不保证共用 CRT 数字的相邻长方体互斥。整表等号须同时通过这两项检查。",
+  "does_not_show": "FALSE 为将 R04 §13 两个 10 类大标签按相位集合先后直接配对的读法，交叉配对各只命中 29、209。正确映射见 §9。仅凭相位掩码推出真实等号也为 FALSE，§8.3 有只改一个标签的反例。UNJUSTIFIED 为 δ10=B 的达到性、全局最少七方向及恰用七方向时 102 点的基数最优性、R01 原方向字节身份与原 ZIP 内部结果。",
+  "missing_inputs": "Independent check of corrected statement; no promotion from this archive",
+  "next_subtask": "",
+  "reviewed_claim_id": "W4-R04-S4",
+  "verdict": "ACCEPT_WITH_CORRECTIONS"
+}
