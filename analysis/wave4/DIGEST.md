@@ -25,3 +25,4 @@
 - R06 dispatched four fresh Web 6 Pro slots. G1 is queued after R06 archival and X06 only; no A5 or held replays.
 - R06 archived four reports and seven passing bounded X06 checks, including fixed default N=3465. Both new Tier A candidates remain 0/2. R05 S2 has one ACCEPT (1/2); the S4 correction recheck adds zero votes. No target changes. [R06 receipts](rounds/R06/X06/VERIFICATION.md)
 - G1 proposal recommends an evidence delay. No case selected, allocation or target change. Owner exceptions and the coordinator's posting condition are recorded in the [G1 dossier](gates/G1.md).
+- G1 revision proposes finite-panel G1-a on the common D-CRIT scope. Full §9.1 and 0.043 remain unverified. Existing holds and separate approval for any 10⁸ work continue. [Revised proposal](gates/G1-revision/README.md)
