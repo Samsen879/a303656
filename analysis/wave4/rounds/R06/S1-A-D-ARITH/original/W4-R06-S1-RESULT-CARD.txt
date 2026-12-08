@@ -1,0 +1,17 @@
+=== RESULT CARD ===
+Claim ID: W4-R06-S1
+Lane / sub-task / target: A / A4 / D-ARITH
+Headline (one sentence): 在实际 (10c) 严格补集的冻结中间深度窗口内，k≥78 时全部原生首次出现因子的归一化对数平方和至多为 25/4。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 令 C_{k,s}=C*_{k,k−s}C*_{k−s,k}，X_s=3^{s/2−k}log₃ C_{k,s}，Y_s=3^{s/2−k}∑_{p∈E_k,r_p=s}log₃p。则 0≤Y_s≤X_s，(∑_{s=1}^d X_s²)^{1/2}≤5/2（k≥78），首段 2≤k<78 可用 16。任意 I⊆{1,…,d} 在 k≥78 时满足 ∑_{s∈I}Y_s≤(5/2)√|I|。四个准确误差标签分别计时，∑_{s,h₀}X_{s,h₀}²≤25/16（k≥78）；完整提升的更细界见 (1b)。只计这些准确深度的 R04 累计量满足本稿 (13)。
+Hypotheses / conditions (verbatim): k≥2、K≥0、J≥1、λ≥1 均为整数，X=10^7，H=3^k；E_k 取 R04 §§2、2.1、7.2 的冻结准入及原六行删除后的实际素数，保留 (10c) 严格补集，不追加 R04 新选择式 (1) 的删除。d=min(k−1,d_k)，d_k=min(k,⌈2log₃ b₁(k)⌉)，b₁=3^9 S T² U，S=1+ln(max(k,18)/18)，T=1+ln S，U=1+ln T。只取准确 1≤r_p=s≤d；两原生阶均为 H，25≡9^{b_p} (mod p)，0≤b_p<H，r_p=min(k,v₃(b_p²+2))。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): ACP 4548059e32dbbec29cc6bf597bea3591698a380c，Wave 3 b8c83cdd85da440eb3ee5064b83f94a16f4ab3fa；W4-R04-S2 的集合、四角和 d_k 定义；W4-R05-S2 的原生整数接口由本稿 §2–§2.1 重证。未调用 R04 质量结论或外部定理。
+Proof location (section numbers of this report): §2–§2.1 对接真实素数及原生四角；§§3–5 证明联合平方和；§6 验证 k≥78 及首段；§7 给出准确中间深度的累计式。
+Most fragile step: 同一有界系数多项式必须在原生整数点非零，还要在每个 q^e 的正确提升上获得 q^{e m_h} 整除；分别由 §5 的单项式间隔和 §4 的逐素数幂 Hasse 展开保证。
+Numerical checks done (what, code location, result): §§8–9 的标准库程序通过三对有理对数证书、三个整数插值系统（72、270、432 个主元）、两个已点名原生素数、一个 k=4 四角对照、48 个高重数试验及两个双素数 CRT 对照，输出 PASS；两个窗口外原生控制均为 m=1。
+What this does NOT show: 未得到完整 R04 (12)、跨 k 的尾部预算、一般 round-mass 界或覆盖结论；未把任何候选数认定为实际 (10c) 幸存素数。
+Inputs still missing for the target: 本截面以外的实际因子控制、一般 D-ARITH 所需的有效 round-mass 界与完整有限窗口费用；本槽证明仍待独立复核。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 独立复核 §§3–6 的整数插值、非零证书及全重数转移，并核对 (13) 的准确深度截面。
+=== END CARD ===

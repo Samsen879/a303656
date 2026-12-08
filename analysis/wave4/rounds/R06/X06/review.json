@@ -1,0 +1,83 @@
+[
+  {
+    "check": "s1_log",
+    "command": "python3 -I code/controls.py s1_log",
+    "files": {
+      "code/controls.py": "5392a22215904c8206967e74c349882df9f093ea2abb9a14a05ccaec7d9298f3"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s2_kernel",
+    "command": "python3 -I code/controls.py s2_kernel",
+    "files": {
+      "code/controls.py": "5392a22215904c8206967e74c349882df9f093ea2abb9a14a05ccaec7d9298f3"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s3_guards",
+    "command": "python3 -I code/controls.py s3_guards",
+    "files": {
+      "code/controls.py": "5392a22215904c8206967e74c349882df9f093ea2abb9a14a05ccaec7d9298f3"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s4_pairing",
+    "command": "python3 -I code/controls.py s4_pairing",
+    "files": {
+      "code/controls.py": "5392a22215904c8206967e74c349882df9f093ea2abb9a14a05ccaec7d9298f3"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s4_head",
+    "command": "python3 -I code/controls.py s4_head",
+    "files": {
+      "code/controls.py": "5392a22215904c8206967e74c349882df9f093ea2abb9a14a05ccaec7d9298f3"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "x03_fixed_3465",
+    "command": "python3 -I code/fixed_3465.py",
+    "files": {
+      "code/fixed_3465.py": "18c10acce4b4bc26ca123197eb1761cde9a800a8c314f0b0e7e592e0d5a2196a"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "x03_fixed_3465_retry",
+    "command": "python3 -I code/fixed_3465.py",
+    "files": {
+      "code/fixed_3465.py": "4a3f4d9d841ad2052bd61b82cd8225b655a5fed907f015c3d1a20a01368655f1"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s4_order",
+    "command": "python3 -I code/s4_order.py",
+    "files": {
+      "code/s4_order.py": "722a687290ac968cfe51837b4f72f1206b78f02a16a746c0fc93aebc047a6dbb"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "x03_fixed_3465_final",
+    "command": "python3 -I code/fixed_3465.py",
+    "files": {
+      "code/fixed_3465.py": "8e83992f7803330fb221d8746d25839bb8c292029ede4c823e2018c1d0af0d94"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  }
+]
