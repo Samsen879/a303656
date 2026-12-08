@@ -24,3 +24,4 @@
 - R05 S1, S3 and S5 supply first ACCEPT WITH CORRECTIONS votes on their specific earlier candidates. Corrections and remaining referee review are pending. R05 S2 is Tier A 0/2. No acceptance, target changes or A5 restart.
 - R06 dispatched four fresh Web 6 Pro slots. G1 is queued after R06 archival and X06 only; no A5 or held replays.
 - R06 archived four reports and seven passing bounded X06 checks, including fixed default N=3465. Both new Tier A candidates remain 0/2. R05 S2 has one ACCEPT (1/2); the S4 correction recheck adds zero votes. No target changes. [R06 receipts](rounds/R06/X06/VERIFICATION.md)
+- G1 proposal recommends an evidence delay. No case selected, allocation or target change. Owner exceptions and the coordinator's posting condition are recorded in the [G1 dossier](gates/G1.md).
