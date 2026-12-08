@@ -1,0 +1,60 @@
+{
+  "schema_version": "wave4-card-1",
+  "claim_id": "W4-R05-S4",
+  "round": 5,
+  "slot": "S4",
+  "lane": "E",
+  "subtask": "E1-E4",
+  "target_id": "PTW-SCOUT",
+  "session": {
+    "kind": "WEB_PRO",
+    "model": "6 Pro",
+    "started_at": "2026-12-07T20:00:34.678000Z",
+    "ended_at": "2026-12-07T21:46:35.820507Z",
+    "followups": 0
+  },
+  "headline": "真两平方和可由幂附近的薄菜单逐点补足，原幂菜单的二因子残差判据已逐整数核至 240000000000，其无穷范围仍开放。",
+  "claim_type": "MEMO",
+  "polarity": "NEUTRAL",
+  "depends_on": {
+    "prs": [],
+    "claims": [
+      "W4-R01-S3"
+    ],
+    "repo": [
+      "冻结主线 e83962aace059b3a08ae62b92471b2947725df1a；W4-R01-S3 §7 只作端点基线。Lorentz 1954 Th. 1；Matomäki–Teräväinen Th. 1.2；Huxley 2003 Th. 5，Huxley–Konyagin (2.2)；Pollack 2020 Th. 1.1；Balog–Ono 2001 Th. 2；E. S. Lee 2023 Cor. 1.2；Davenport–Lewis–Schinzel 1964 Cor. to Th. 2；Kimmel–Kuperberg 2024 Prop. 3；其余原作、版本、条件和定位见 §§2–8。"
+    ],
+    "external": []
+  },
+  "numerical_checks": [
+    {
+      "what": "Self-reported; NOT independent X06 evidence",
+      "command": "",
+      "result": "Original received; larger self-reported checks excluded from independent evidence. proxy_bounded.cpp 单次全域扫描与 Python 前缀加九个区段均验证 G₂ 至 240000000000，后者 832 次回退全部命中；verify_small.py 核验 G₁ 首败；proxy_crosscheck.py 比对 519235 位；odd_shapes.py 核出一亿以内奇数的两个纯形遗漏；verify_rank.py 构造首个成功平移序号 2400；Q-certificate 与 support-bounds 复核全部 17063 行并给出 509≤T_*≤1170。"
+    }
+  ],
+  "suggested_target_status": "PARTIAL",
+  "verification": "NONE",
+  "referee": {
+    "status": "NOT_REQUIRED",
+    "required": 0,
+    "verdicts": []
+  },
+  "ledger": {
+    "route": "POINTWISE",
+    "subroute": "PTW-SCOUT",
+    "status": "PENDING",
+    "confidence": "LOW"
+  },
+  "statements": [
+    "令 S={a²+b²}，A={3^c+5^d:c,d≥0}。存在计数 O((log X)^{3/2}) 的偶平移集 D 使 S+D 余有限；各幂窗宽 T^0.9 时每侧至多取两奇数，宽 T^0.999 时 3 侧一、5 侧二，也可余有限覆盖。任意三个不同的真平移可在一个四次族上同时命中并排除任意有限个其余平移。另有近幂菜单使每个充分大 n 的残差为 λpq（奇 n 取 λ=1，偶 n 取 λ=2，两素数互异且均为 1 mod 4），无条件在宽 T^0.99 的每窗至多三点，GRH 下在宽 T^0.999 的每窗至多两点。每个 2≤n≤240000000000 有 n−3^c−5^d∈G₂；G₁ 首败 27248。一个与 S 在 [0,240000000000] 完全相同的指名乘法模型在 n=2^250+3 全部 17063 个不同残差处失败。"
+  ],
+  "conditions": [
+    "偶平移、两列真范数窗口、四次族及半素数每窗三点的结论均无条件；指数均为非负整数，G_k 由零及所有 2^e u²p₁⋯p_j 组成，其中 e≥0，u 为正奇整数，0≤j≤k，p_i 两两不同且 p_i≡1 mod 4。半素数两点结论假定所有 Dirichlet L 函数的所有非平凡零点均有实部 1/2。每窗只取一个奇数的附加条件是，对每个充分大实中心 x，|m−x|≤x^{1/200} 中的真范数数目为 (K+o(1))2x^{1/200}/√log x，误差沿全部中心趋零。指定有限图样的条件是，局部检验通过且任意有限族互不成比例、正首项的 primitive 整系数线性式，只要乘积无固定素因子，就在无穷多个正整数点同时取素值。指定非平方平移 T 的 λp 残差族（4|T 时 λ=1，其余 λ=2）另假定，每个正首项、无固定素因子的不可约整系数二次多项式在无穷多个正整数点取素值。"
+  ],
+  "proof_location": "§§2–3 补集与条件量词；§§4–5 固定菜单、代数族与高度；§§6–7 乘法反模型；§8 文献；§9 全域扫描和指名证书。",
+  "fragile_step": "§2 仅固定记录位置上的抽取值，保留其余抽取的独立性；最窄的无条件余量是指数 1.002362… 超过 1。§9 的 G₂ 覆盖需补查长平移；指名模型与真范数在 [0,M] 的一致性需筛尽所有不超过 M 的 split primes。",
+  "does_not_show": "原始 A303656 的 every-n 或 almost-all 定理、(N)、原猜想反例、G₂ 的无限全覆盖、Tier-S 结果。",
+  "missing_inputs": "对预先指定的任意充分大 n，在原来的两列端点上至少找到一个真实范数的逐点保证，或一个标准假设下可核查地推出此保证的定理。",
+  "next_subtask": "跟踪能把可移动窗口收至真实幂端点的逐点输入；若出现 G₂ 遗漏候选，按全部实际指数对提交可重放的残差分解。"
+}
