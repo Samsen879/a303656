@@ -27,3 +27,12 @@
 - G1 proposal recommends an evidence delay. No case selected, allocation or target change. Owner exceptions and the coordinator's posting condition are recorded in the [G1 dossier](gates/G1.md).
 - G1 revision proposes finite-panel G1-a on the common D-CRIT scope. Full §9.1 and 0.043 remain unverified. Existing holds and separate approval for any 10⁸ work continue. [Revised proposal](gates/G1-revision/README.md)
 - **CORE:** X3 certifies 45 norm shifts at the pinned target (boundary-32 finds two; early and rank-even find none). X6 excludes every grouped completion on X5’s four pinned base classes and row-specific prime lists. [X3 replay](codex/X03/core-x3/README.md) · [X6 replay](codex/X06/core-x6/README.md)
+
+# Wave 4 · 2026-12-09 (HKT)
+
+- [#3841](https://github.com/Samsen879/a303656/pull/3841) merged. The pointwise folded signed-tail bound charges eligible negative midpoints. The exact two-shift control attains 16.
+- [#3842](https://github.com/Samsen879/a303656/pull/3842) gives growing physical submenus with empty tails and zero heads, and a cutoff limitation for raw midpoint charges.
+- [#3843](https://github.com/Samsen879/a303656/pull/3843) gives logarithmically many smaller 17-adic tests and a target where the entire retained family fails despite an original witness.
+- [#3844](https://github.com/Samsen879/a303656/pull/3844) gives a scoped singleton lower bound in one complete-menu gap and a moving-prime certificate-weight bound.
+- [CORE-X13](codex/X13/core-x13/README.md) gives simultaneous nonnorm contractions on growing submenus and a finite-offset obstruction to coordinate lifts.
+- Codex and Pro workstreams run concurrently. These scopes leave A303656 unresolved.
