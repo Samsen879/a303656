@@ -26,4 +26,4 @@
 - R06 archived four reports and seven passing bounded X06 checks, including fixed default N=3465. Both new Tier A candidates remain 0/2. R05 S2 has one ACCEPT (1/2); the S4 correction recheck adds zero votes. No target changes. [R06 receipts](rounds/R06/X06/VERIFICATION.md)
 - G1 proposal recommends an evidence delay. No case selected, allocation or target change. Owner exceptions and the coordinator's posting condition are recorded in the [G1 dossier](gates/G1.md).
 - G1 revision proposes finite-panel G1-a on the common D-CRIT scope. Full §9.1 and 0.043 remain unverified. Existing holds and separate approval for any 10⁸ work continue. [Revised proposal](gates/G1-revision/README.md)
-- CORE-X3 certifies 45 norm shifts at the pinned actual target; boundary-32 finds two, early and rank-even find none. [Three-target proof and replay](codex/X03/core-x3/README.md)
+- **CORE:** X3 certifies 45 norm shifts at the pinned target (boundary-32 finds two; early and rank-even find none). X6 excludes every grouped completion on X5’s four pinned base classes and row-specific prime lists. [X3 replay](codex/X03/core-x3/README.md) · [X6 replay](codex/X06/core-x6/README.md)
