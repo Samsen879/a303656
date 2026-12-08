@@ -1,0 +1,8 @@
+Command: sh replay.sh
+n=105, shifts=[4, 28], residuals=[101, 77], slots=[7, 11, 19, 23], product=7777, bound=33649
+n=35, shifts=[14, 28], residuals=[21, 7], slots=[3, 7, 7], product=147, bound=147
+strip: n=499 (mod 53361), d=0 (mod 2310), all c >= 0
+independent: both packing controls and all three strip congruences pass
+Exit status: 0
+Elapsed: 1.122 seconds
+Peak child RSS: 20464 KiB
