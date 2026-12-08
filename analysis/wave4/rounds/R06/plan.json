@@ -1,0 +1,157 @@
+{
+  "round": "06",
+  "state": "DISPATCHED",
+  "base": "d0c3a578b93ac48e7bff435bcab9fef74796630c",
+  "scope_adjustments": [
+    "A5 and quarantined computations remain on HOLD.",
+    "Four Web slots only; the fifth is G1 synthesis, after R06 archive and X06.",
+    "No new proof acceptance, target wording change or launch beyond R06."
+  ],
+  "slots": [
+    {
+      "slot": "S1",
+      "lane": "A",
+      "target": "D-ARITH",
+      "subtask": "A4",
+      "status": "RUNNING_AT_DISPATCH",
+      "prompt": "analysis/wave4/rounds/R06/S1-A-D-ARITH/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/A.md",
+          "upload_name": "A.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R05/S2-A-D-ARITH/original/W4-R05-S2-D-ARITH.md",
+          "upload_name": "W4-R05-S2-D-ARITH.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R05/S2-A-D-ARITH/original/W4-R05-S2-RESULT-CARD.txt",
+          "upload_name": "W4-R05-S2-RESULT-CARD.txt"
+        },
+        {
+          "path": "analysis/wave4/rounds/R04/S2-A-D-ARITH/original/W4-R04-S2_D-ARITH.md",
+          "upload_name": "W4-R04-S2_D-ARITH.md"
+        }
+      ],
+      "model": "6 Pro",
+      "sent_at_utc": "2026-12-08T00:20:21.823000Z",
+      "displayed_prompt_filename": "prompt(20261208-002001).txt"
+    },
+    {
+      "slot": "S2",
+      "lane": "A",
+      "target": "R-FAMILY",
+      "subtask": "A8",
+      "status": "RUNNING_AT_DISPATCH",
+      "prompt": "analysis/wave4/rounds/R06/S2-A-R-FAMILY/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/A.md",
+          "upload_name": "A.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        }
+      ],
+      "model": "6 Pro",
+      "sent_at_utc": "2026-12-08T00:20:23.629000Z",
+      "displayed_prompt_filename": "prompt(20261208-002004).txt"
+    },
+    {
+      "slot": "S3",
+      "lane": "R",
+      "target": "D-ARITH",
+      "subtask": "REF-DARITH",
+      "status": "RUNNING_AT_DISPATCH",
+      "prompt": "analysis/wave4/rounds/R06/S3-R-D-ARITH/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/A.md",
+          "upload_name": "A.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R05/S2-A-D-ARITH/original/W4-R05-S2-D-ARITH.md",
+          "upload_name": "W4-R05-S2-D-ARITH.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R05/S2-A-D-ARITH/original/W4-R05-S2-RESULT-CARD.txt",
+          "upload_name": "W4-R05-S2-RESULT-CARD.txt"
+        },
+        {
+          "path": "analysis/wave4/rounds/R04/S2-A-D-ARITH/original/W4-R04-S2_D-ARITH.md",
+          "upload_name": "W4-R04-S2_D-ARITH.md"
+        }
+      ],
+      "model": "6 Pro",
+      "sent_at_utc": "2026-12-08T00:20:25.934000Z",
+      "displayed_prompt_filename": "prompt(20261208-002007).txt"
+    },
+    {
+      "slot": "S4",
+      "lane": "R",
+      "target": "EQBASE",
+      "subtask": "REF-EQBASE-CORRECTION",
+      "status": "RUNNING_AT_DISPATCH",
+      "prompt": "analysis/wave4/rounds/R06/S4-R-EQBASE/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/C.md",
+          "upload_name": "C.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R04/S4-C-EQBASE/original/W4-R04-S4-report.md",
+          "upload_name": "W4-R04-S4-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R04/S4-C-EQBASE/original/W4-R04-S4-RESULT-CARD.txt",
+          "upload_name": "W4-R04-S4-RESULT-CARD.txt"
+        },
+        {
+          "path": "analysis/wave4/rounds/R05/S3-R-EQBASE/original/W4-R05-S3-report.md",
+          "upload_name": "W4-R05-S3-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R05/S3-R-EQBASE/original/W4-R05-S3-REFEREE-CARD.txt",
+          "upload_name": "W4-R05-S3-REFEREE-CARD.txt"
+        },
+        {
+          "path": "analysis/wave4/rounds/R05/X06/VERIFICATION.md",
+          "upload_name": "R05-X06.md"
+        }
+      ],
+      "model": "6 Pro",
+      "sent_at_utc": "2026-12-08T00:20:28.602000Z",
+      "displayed_prompt_filename": "prompt(20261208-002010).txt"
+    }
+  ],
+  "fifth_slot": "G1 synthesis after complete R06 archive and X06; no fifth Web slot"
+}

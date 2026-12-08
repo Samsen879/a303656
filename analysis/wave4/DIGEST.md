@@ -22,3 +22,4 @@
 - R04 [#3826](https://github.com/Samsen879/a303656/pull/3826) passed both normal CI runs after one identical-tree retry, then merged into integration only.
 - R05 intake archived with 15 verified originals and five valid cards. X06 recorded nine bounded exact checks on S1, S2, S3 and S5. [R05 receipts and scope](rounds/R05/X06/VERIFICATION.md)
 - R05 S1, S3 and S5 supply first ACCEPT WITH CORRECTIONS votes on their specific earlier candidates. Corrections and remaining referee review are pending. R05 S2 is Tier A 0/2. No acceptance, target changes or A5 restart.
+- R06 dispatched four fresh Web 6 Pro slots. G1 is queued after R06 archival and X06 only; no A5 or held replays.
