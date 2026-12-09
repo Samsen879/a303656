@@ -36,3 +36,12 @@
 - [#3844](https://github.com/Samsen879/a303656/pull/3844) gives a scoped singleton lower bound in one complete-menu gap and a moving-prime certificate-weight bound.
 - [CORE-X13](codex/X13/core-x13/README.md) gives simultaneous nonnorm contractions on growing submenus and a finite-offset obstruction to coordinate lifts.
 - Codex and Pro workstreams run concurrently. These scopes leave A303656 unresolved.
+
+# Wave 4 · 2026-12-10 (HKT)
+
+- A303656 remains unresolved; no candidate settlement or frozen claim change.
+- [#3911](https://github.com/Samsen879/a303656/pull/3911) gives balanced Pell witnesses on a thin family and a density-zero bound for short corrections after small-denominator rotations.
+- [#3912](https://github.com/Samsen879/a303656/pull/3912) gives growing blocked rectangles with maximal parity rank and a certified norm outside the block.
+- [#3913](https://github.com/Samsen879/a303656/pull/3913) gives a quadratic norm guarantee for a screened positive residual, without showing the threshold can be reached at the moving edge.
+- [#3914](https://github.com/Samsen879/a303656/pull/3914) obstructs small corrections in every fixed q-progression; [#3915](https://github.com/Samsen879/a303656/pull/3915) refutes the rule that one parity-row edge must give a norm.
+- [#3916](https://github.com/Samsen879/a303656/pull/3916) closes a moving whole nonaxis row, not the whole menu. All six PRs were checked and merged into wave4/integration only.
