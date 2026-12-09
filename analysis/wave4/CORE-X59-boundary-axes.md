@@ -9,7 +9,7 @@ r = 3 (mod 9)
 r+4P/5 = 7 (mod 49)
 r+T-3 = 11 (mod 121).
 ```
-These give exactly one class modulo M=53361 by CRT, with P/(4M)+O(1) admitted offsets. Put n=T+P+r and S(i,j)=n-3^i-5^j.
+These give exactly one class modulo M=4*9*49*121=213444 by CRT, with P/(4M)+O(1) admitted offsets. Put n=T+P+r and S(i,j)=n-3^i-5^j.
 
 **Claim.** Every residual on either boundary axis i=c or j=d fails the two-squares criterion. In the complete physical menu no representation can use a residual strictly below H=r+2T/3+4P/5. Moreover, at least 29/42-O(1/c+1/d) of all legal rows are obstructed, uniformly in admitted r.
 
