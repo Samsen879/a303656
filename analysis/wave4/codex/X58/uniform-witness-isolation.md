@@ -3,9 +3,9 @@
 Use the canonical target and positive original corners from [#3882](https://github.com/Samsen879/a303656/pull/3882), and the distinct mixed rectangles from [#3888](https://github.com/Samsen879/a303656/pull/3888). Let I be the primes in (U/2,3U/5], K=|I|≥3, B the number of blocked original corners, and D the fraction of mixed products with an odd valuation at an inert prime greater than U.
 
 Uniformly for sufficiently large admissible U,
-[
- D ≥ \frac{B}{4K}\left(1-O((\log U)^{-1/2})\right).
-]
+$
+ D \ge \frac{B}{4K}\left(1-O((\log U)^{-1/2})\right).
+$
 In particular, if all original corners are blocked, the density of products with a high odd witness tends to 1. Equivalently, a clean fraction greater than the uniform isolation error forces an original norm. Here clean means that every inert prime greater than U occurs to even valuation in the product.
 
 ## Finite estimate at one anchor
