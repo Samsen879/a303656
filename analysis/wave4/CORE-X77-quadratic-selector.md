@@ -24,7 +24,7 @@ Indeed 25=1+3·8. If X=1+3^l a with l>=1 and 3 not dividing a, expansion of X³ 
 
 Assume J<2e. If c is odd and c differs from J, the unique term of smallest 3-adic valuation in R=q²-3^c-A has valuation min(c,J), so v_3(R)=min(c,J). If c=J is odd and w≡2 (mod 3), R/3^J ≡ -1-2w ≡ 1 (mod 3), giving v_3(R)=J. If c=J is odd and w≡1 (mod 3), R is divisible by 3^(J+1), leaving its exact valuation to the actual target and column.
 
-Consequently, whenever s is even, s+1<2e, and w≡2 (mod 3), the entire legal column d=2k fails. Every odd c in that column has exact odd valuation min(c,J), while even c is blocked modulo 4. These arguments exclude zero in the blocked columns. When s is even and w≡1 (mod 3), the only possible successful row in that column is c=J, including a possible zero there. When s is odd, odd c<J is blocked and odd c>J has even 3-adic valuation.
+Consequently, whenever s is even, s+1<2e, and w≡2 (mod 3), the entire legal column d=2k fails. Every odd c in that column has exact odd valuation min(c,J), while even c is blocked modulo 4. These arguments exclude zero in the blocked columns. When s is even and w≡1 (mod 3), the only possible successful row in that column is c=J. When s is odd, odd c<J is blocked and odd c>J has even 3-adic valuation.
 
 The obstruction grows with actual parameters. For q=2·3^e, let L=floor(log_25(q²)), or equivalently the largest integer with 25^L<=q². The columns k<=L are legal at c=0. One has L<=e because 4·9^e<25^(e+1). Thus 3^s<=k<=e<3^(2e-1), giving s+1<2e for every such k. Already k≡2 (mod 3) blocks floor((L+1)/3) whole legal columns at each such target. The same targets have the varying d=0 witness above.
 
