@@ -1,50 +1,32 @@
-# CORE-X32 — A pointwise barrier on every fixed progression
+# CORE-X32: A fixed-progression barrier for a positive surviving fraction
 
-[#3859](https://github.com/Samsen879/a303656/pull/3859) gives a uniform survival theorem for panels with enough order digits. [#3862](https://github.com/Samsen879/a303656/pull/3862) gives positive-fraction survival for almost all targets when the growing low-prime range is incorporated into the target modulus. A fixed target progression cannot give positive-fraction survival through the entire growing range.
+[#3859](https://github.com/Samsen879/a303656/pull/3859) gives uniform survival for panels with enough order digits. [#3862](https://github.com/Samsen879/a303656/pull/3862) gives positive-fraction survival for almost all targets when their common modulus grows with the low-prime cutoff. A fixed progression cannot guarantee a positive fraction through the growing range.
 
-Fix any modulus (M), class (amod M), and (delta>0). For (nge 2), count all pairs (c,dge0) with (3^c+5^dle n). Let (S(n)) count the pairs that escape odd valuations at every inert prime up to ((log n)^delta), treating a zero residual as a survivor. Then
-[
-rac{S(n)}{#{(c,d):3^c+5^dle n}}longrightarrow 0
-]
-in relative density on the progression. More precisely, for every fixed (epsilon>0), the proportion with ratio at least (epsilon) tends to zero in each interval ([X,2X)) on that progression. The same statements hold for distinct shifts and when the denominator and numerator are restricted to shifts with residual locally admissible at 2 and 3.
+**Theorem.** Fix a modulus \(M\), a class \(a\bmod M\), and \(\delta>0\). Write \(H(n)\) for the number of legal exponent pairs \(c,d\ge0\) with \(3^c+5^d\le n\). Let \(S(n)\) count those pairs whose residual has no odd valuation at any prime \(p\equiv3\bmod4\) up to \((\log n)^\delta\). Treat a zero residual as a survivor. Then \(S(n)/H(n)\to0\) in relative density on the fixed progression: for every \(\epsilon>0\), the proportion of its targets in \([X,2X)\) whose ratio is at least \(\epsilon\) tends to zero as \(X\to\infty\). This remains true for distinct shift values and if both counts are restricted to residuals locally admissible at 2 and 3.
 
-## Finite bound
+## Finite bound on actual targets
 
-Let (T) count progression targets in ([X,2X)). Put
-[
-z=lfloor(log X)^{min(delta,1/2)}floor,quad
-P={p:3<ple z, pequiv3mod4, p
-mid M},quad D=prod_{pin P}p^2.
-]
-For a fixed shift (s), exactly (p-1) of the (p^2) target residues satisfy (n-sequiv0mod p) and (n-s
-otequiv0mod p^2). On a positive residual this certifies valuation one. Equality (n=s) never triggers this test. Since (D) is coprime to (M), each block of (D) successive progression terms samples all residue classes modulo (D). By CRT the exact surviving proportion in each block, for this shift, is
-[
-B(z)=prod_{pin P}(1-1/p+1/p^2).
-]
-The remaining incomplete block contributes at most (D) terms. If (H_X) counts exponent pairs with shift below (2X), summation gives
-[
-rac1Tsum_{substack{Xle n<2X\ nequiv amod M}} S(n)
-le H_Xigl(B(z)+D/Tigr).
-]
-Each legal shift is in the summation range, and all tested primes lie below the requested cutoff for every target in the interval. The same upper bound works for distinct shifts or any subset of pairs chosen after the target is known.
+Let \(T\) count progression targets in \([X,2X)\), and put
+\[
+z=\lfloor(\log X)^{\min(\delta,1/2)}\rfloor,\quad
+\mathcal P=\{p:3<p\le z,\ p\equiv3\bmod4,\ p\nmid M\},\quad
+D=\prod_{p\in\mathcal P}p^2.
+\]
+For a fixed shift \(s\), exactly \(p-1\) residue classes modulo \(p^2\) have \(n-s\) divisible by \(p\) but not by \(p^2\). When \(n-s>0\) they are exact odd-valuation witnesses; \(n=s\) is not rejected. Since \(D\) is coprime to \(M\), each block of \(D\) successive progression terms visits every class modulo \(D\). CRT gives surviving proportion \(B(z)=\prod_{p\in\mathcal P}(1-1/p+1/p^2)\) for this particular test in a complete block, plus at most \(D\) terms in the incomplete block. If \(H_X=O((\log X)^2)\) counts exponent pairs with \(3^c+5^d<2X\), then
+\[
+\frac{1}{T}\sum_{\substack{X\le n<2X\\n\equiv a\bmod M}} S(n)
+\le H_X\bigl(B(z)+D/T\bigr).
+\]
+Here counting even nonphysical survivors for any one shift is only an upper bound. The same upper bound holds for distinct surviving shifts or for survivors in a subset selected after seeing \(n\).
 
-We have (H_X=O((log X)^2)), and (Dle z^{2z}=X^{o(1)}), while (Tge X/M-1). Also (B(z)	o0), since the sum of reciprocals of primes (3mod4) diverges. For an elementary verification, for real (t>1) the Euler products give (logzeta(t)-log L(t,chi_4)=2sum_{pequiv3mod4}p^{-t}+O(1)), with bounded error as (tdownarrow1) by summability of (p^{-2}). The alternating series for (L(t,chi_4)) lies between (1-3^{-t}) and (1), while (zeta(t)ge1/(t-1)). Removing the finitely many primes dividing (3M) preserves divergence.
+We have \(T\ge X/M-1\) and \(D\le z^{2z}=X^{o(1)}\). Also \(B(z)\to0\), since the reciprocals of primes \(3\bmod4\) diverge. For example, Euler products at \(t>1\) give \(\log\zeta(t)-\log L(t,\chi_4)=2\sum_{p\equiv3\bmod4}p^{-t}+O(1)\) with bounded error as \(t\downarrow1\). The alternating series keeps \(L(t,\chi_4)\) between \(1-3^{-t}\) and 1, whereas \(\zeta(t)\ge1/(t-1)\).
 
-## Denominators on the physical menu
+## Uniform denominator on the legal menu
 
-For each target choose (c_0in{1,2}) and (d_0in{0,ldots,7}) as in #3859. In detail, the parity of (d_0) can make (5^{d_0}
-e nmod3). With parity fixed, (5^{d_0}) ranges over four lifts of one residue modulo 8 to residues modulo 32, since (5^2=25) has order four modulo 32. Varying (c_0) between 1 and 2 changes the residual by 6 modulo 8, so one choice gives a residue in ({0,1,2,4,5}mod8). Choose the lift making the residual one of (8,1,2,4,5mod32), respectively. This makes the residual a unit at 3 with dyadic odd part (1mod4) and dyadic valuation at most three, so it is locally admissible at 2 and 3.
+Choose the parity of \(d_0\) so \(5^{d_0}\not\equiv n\bmod3\); \(c_0=1\) or 2 then ensures the residual is a unit at 3. For the chosen parity, \(d_0\in\{0,\ldots,7\}\) gives all four lifts to modulo 32 of \(5^{d_0}\bmod8\). The two choices of \(c_0\) change the residual by 6 modulo 8, hence at least one residual class lies in \(\{0,1,2,4,5\}\bmod8\). Pick the lift to \(8,1,2,4,5\bmod32\), respectively. This makes the odd part of the residual \(1\bmod4\) and fixes its dyadic valuation at most three; it is a local two-square norm at 2. As in #3859, the odd part is either a 2-adic square or becomes one upon subtraction of 4, and \(2(x^2+y^2)=(x+y)^2+(x-y)^2\).
 
-Use all pairs in these two classes modulo 8 with both exponents in ([h,2h]), where (h=lfloorlog X/(4log5)floor). Both congruence tests persist, using (3^8equiv5^8equiv1mod32), and all shifts are at most (2sqrt X<X) for large (X). There are (gg(log X)^2) such pairs uniformly in the target.
+Use \(c,d\) in these classes modulo 8 and in \([h,2h]\) with \(h=\lfloor\log X/(4\log5)\rfloor\). Their shifts are at most \(2\sqrt X<X\) for large \(X\); the tests persist because \(3^8\equiv5^8\equiv1\bmod32\) and the parity of \(d\) remains fixed. There are \(\gg(\log X)^2\) such pairs uniformly in \(n\). They give distinct shifts: a collision with \(c<c'\) implies \(d>d'\) and \(c=v_3(5^{d-d'}-1)\). The exponent difference must then be even; factoring geometric sums gives \(v_3(5^{d-d'}-1)=1+v_3(d-d')\le1+\log_3 h<h\) for large \(X\), a contradiction.
 
-These pairs give distinct shifts. A collision of distinct pairs would, on ordering (c<c'), force (d>d') and
-[
-c=v_3(5^{d-d'}-1)=1+v_3(d-d').
-]
-The last identity holds because (d-d') is positive and even, (v_3(25-1)=1), and raising a number congruent to 1 modulo 3 to the third power increases the valuation of its difference from 1 by one. The latter follows by factoring the difference of cubes. Raising to a power coprime to 3 preserves the valuation by the geometric sum formula. Thus (cle1+log_3 h<h) for large (h), a contradiction. Even if some of these shifts also have other exponent pairs, the chosen family already supplies the required number of distinct locally admissible shifts.
+Thus even the restricted distinct-shift denominator is \(\gg(\log X)^2\). Divide the finite bound by this denominator and apply Markov's inequality to bound the exceptional proportion by \(O((B(z)+D/T)/\epsilon)\). In particular, an actual target with surviving fraction \(O(B(z)+D/T)\) lies in every sufficiently large \([X,2X)\) on the progression.
 
-In all cases the denominator is at least (C(log X)^2) for some absolute (C>0). Dividing the finite bound by this denominator and applying Markov's inequality gives an exceptional proportion (O((B(z)+D/T)/epsilon)). In particular every sufficiently large dyadic interval contains a genuine target in the prescribed progression with surviving fraction (O(B(z)+D/T)). The estimate applies to all legal shifts of each selected target, including the boundary near (n).
-
-## Scope
-
-The rejection test uses exact odd valuations, and may leave additional shifts that fail by higher odd valuations. The result precludes a lower bound by a fixed positive fraction of the full menu or of the shifts locally admissible at 2 and 3. It leaves open a positive absolute count, a vanishing surviving fraction with a useful lower bound, and a positive fraction relative to a target-dependent subset of vanishing relative size. It gives no counterexample to A303656. The proof uses a CRT modulus to average over actual targets within the fixed progression and does not impose the tested primes on that progression. In #3862 the divisibility hypothesis on the growing low range removes the very primes that contribute the divergent sum here.
+This does **not** prove that any target has zero survivors; an absolute positive bound, a useful vanishing lower fraction, or a positive fraction on a much smaller target-dependent submenu remain open. It does not contradict #3862, whose growing target modulus removes the primes contributing the divergent sum in this proof. A303656 remains unresolved.
