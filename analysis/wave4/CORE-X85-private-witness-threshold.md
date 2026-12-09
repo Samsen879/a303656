@@ -10,7 +10,7 @@ Let p≡3 (mod 4) divide R_j to exact order e>0. Here p≠3. Put t=ord_p(9), s=v
 
 If e<s, every such index has exact valuation e. If e≥s, exactly one residue class of k modulo p must be deleted. Indeed modulo p^(e+1) the change in 9^(j+kT) from 9^j is k times a fixed unit times p^e. The deleted class is nonzero since the anchor has exact valuation e. The statement applies to all indices in the block, including those with k<0.
 
-Write L=j−1 and H=m−j. If e is odd and p is private as an odd witness, e<s implies T>max(L,H). For e≥s it implies T>min(L,H) and 2T>max(L,H), since neither k=1 and k=−1 nor two steps on one side can both be deleted. These are necessary conditions. The exact test for privacy checks the valuation at all in-block multiples of t, since an index outside the valuation-at-least-e class may still have a smaller odd valuation. At N=10584, p=7 gives valuations 1,2,1 at j=1,4,7. Thus in the block 1≤j≤6 it is private as an odd witness although its order is 3.
+Write L=j−1 and H=m−j. If e is odd and p is private as an odd witness, e<s implies T>max(L,H). For e≥s it implies T>min(L,H) and 2T>max(L,H), since neither k=1 and k=−1 nor two steps on one side can both be deleted. These are necessary conditions. The exact test for privacy checks the valuation at all in-block multiples of t, since an index outside the valuation-at-least-e class may still have a smaller odd valuation. At N=24·511²=6266904, p=7 gives valuations 1,2,1 at j=1,4,7. Thus in the block 1≤j≤6 it is private as an odd witness although its order is 3.
 
 Now screen every inert prime dividing any 9^h−1 for 1≤h<m. Denote their squarefree product by P. For each p|P one can choose Q mod p so 24Q² misses every shift, since 9 has order at most (p−1)/2 while 24 times the squares including zero takes (p+1)/2 values. Prime 3 never divides these residuals. If u is the smallest odd integer at least m, every remaining inert prime has t≥u and p≥2u+1. Also R_j/2≡1 mod 4. A nonnorm therefore has at least two distinct inert primes to odd valuation, and R_j≥2(2u+1)(2u+5). In particular any positive row below this quadratic threshold is a norm after screening. The bound uses two exact odd witnesses and the size of the individual normalized residual.
 
@@ -50,7 +50,8 @@ for j, p in enumerate(witnesses, 1):
     assert all((n-9**i-5) % p for i in range(1, 5) if i != j)
     assert (n-9**j-5) % 7
 assert n == 10824516433**2 + 43648437771**2 + 3**14 + 5
-assert [valuation(10584-9**j-5, 7) for j in (1, 4, 7)] == [1, 2, 1]
+assert all(6266904-9**j-5 > 0 for j in range(1, 8))
+assert [valuation(6266904-9**j-5, 7) for j in range(1, 8)] == [1, 0, 0, 2, 0, 0, 1]
 for m in range(1, 100):
     u = m if m % 2 else m+1
     assert 2*(2*u+1)*(2*u+5) >= 2*(2*m+1)*(2*m+5)
