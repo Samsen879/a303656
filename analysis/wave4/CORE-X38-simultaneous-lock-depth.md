@@ -61,10 +61,10 @@ Then h_p = min(alpha_p + v_p(U), beta_p + v_p(V)) by the binomial
 valuation formula. Consequently mixed-order contamination from
 including other panel primes is explicitly accounted for. If every
 ordinary (non-simultaneously-Wieferich) prime has h_p = 1, the
-budget only charges simultaneous locks. This holds, for example,
-if all ordinary primes exceed all simultaneous locks and ordinary
-primes are then repaired in increasing order after the lock-only
-construction. In this example one should use U,V for locks only:
+budget only charges simultaneous locks. A separate sufficient condition uses a two-stage repair. If all
+ordinary primes exceed all simultaneous locks, repair the ordinary
+primes in increasing order after the lock-only construction.
+Use U,V for locks only in the first stage:
 every such U,V is prime to each later prime. After each later
 repair, include the two orders and the achieved wild modulus in
 the steps used to preserve previous repairs. At a new largest
