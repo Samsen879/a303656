@@ -1,51 +1,19 @@
-# CORE-X130. Pointwise two-square correlation on an X119 rectangle
+# CORE-X130: Pointwise two-square correlation on an X119 rectangle
 
-At a single target one can have positive two-square mass at both ends of the horizontal edge list and at both ends of the vertical edge list, with zero joint mass on both lists. This occurs on a physically legal X119 exponent rectangle with no shared inert divisor other than 3. The construction can pass any prescribed finite screen of inert primes. On the same rectangle and with the same local survivor mask, a second family gives strictly positive horizontal covariance. These results concern axis shifts on a fixed rectangle. A303656 remains open.
+On the fixed legal rectangle with c in {4,6} and d in {0,18}, every finite inert-prime screen admits infinitely many represented targets with exactly the two diagonal residuals sums of two squares. There are also infinitely many with exactly the two residuals in row c=4 sums of two squares. In both families no pair of residuals shares an inert prime other than 3, whose valuation is two. The result falsifies a local positive axis-correlation lower bound on this rectangle, not on growing menus. A303656 remains unresolved.
 
-## A sufficient pointwise inequality
+## Exact construction
 
-Put (R_{c,d}=n-3^c-5^d), (I(R)=1) for a positive sum of two squares and (0) otherwise, and (W(R)=r_2(R)/4), with signed ordered representations counted by (r_2). For a directed edge list (E) of legal positive residuals and cutoff (B), let (H_B(R)=1) if all inert valuations at primes at most (B) are even, and (0) otherwise. One possible local-to-global target would be
+Use column-major order for the shifts S = (82, 730, 3814697265706, 3814697266354). For the diagonal choose (x,y,e) = (167669949,167658573,3), and for the row choose (317891438805,317891438799,2). In both cases put A = S[0]+x² = S[e]+y² and n = A+t². The pairs come from x = (S[e]-S[0])/(4h)+h and y = (S[e]-S[0])/(4h)-h, with h = 5688 or 3 respectively. A is 91 modulo 108 and exceeds twice the largest shift. Take t = 0 modulo 18. All residuals R[j] = n-S[j] then lie in [n/2,n), are 9 modulo 108, and have exact 3-adic valuation two. The two designated residuals have coordinates (x,t) and (y,t).
 
-[
- |E|sum_{(u,v)in E} W(R_u)W(R_v)
-  ge delta(n,B,E)
- Big(sum_{(u,v)in E} H_B(R_u)Big)
- Big(sum_{(u,v)in E} H_B(R_v)Big),
- qquad delta(n,B,E)>0.
-]
+For the two other cells, K[j] = A-S[j] is positive, odd and nonsquare. The integer square roots in undesignated index order are (167669948,167658573) and (317891438804,317891438798). The odd squarefree part of K[j] therefore exceeds one. Fix the residue 3 modulo 4 and use quadratic reciprocity to choose unit residue classes at the prime divisors of that squarefree part so that the Legendre symbol (K[j]/p) equals -1. Dirichlet's theorem supplies distinct inert primes p in those classes larger than both the finite screen and every shift difference. Since (-K[j]/p) = 1, the congruence t²+K[j] = 0 modulo p has a nonzero root. Exactly one lift of that root modulo p² makes the residual zero modulo p². Any other lift gives exact valuation one at the matched cell. The witness cannot divide any other residual because it exceeds all differences.
 
-Positive right-hand side forces an actual norm pair and hence a representation. This uses only local marginals on the right. A second test replaces the two local marginals by the corresponding true (W)-marginals and takes (delta=1), the nonnegative covariance inequality. The latter has a conditional interpretation since positive true marginals already certify a representation. On the example below both tests fail for either axis, even with (I) in place of (W) and with any strictly positive multiplier in the second test. No averages over targets are used.
+For every inert p from 7 to the prescribed cutoff, avoid every root of t²+A-S[j]. At most eight residues are forbidden when p is at least 11; t=0 is allowed at 7 for both patterns. For any remaining inert p dividing a nonzero shift difference, only repeated residues of S[j] modulo p can cause collisions. There are at most two repeated residues, giving at most four forbidden t residues and an allowed choice for p at least 7. Together with the congruence at 18 and the two prescribed witness digits, the Chinese remainder theorem gives infinitely many t. The resulting targets form quadratic families, not progressions of n.
 
-## Two sign patterns
+## Pointwise correlation consequence
 
-Use rows (c=4,6) and columns (d=0,18), which are the first two rows and columns of the (L=2) X119 exponent template. In column order the shifts are
-
-| Index | ((c,d)) | (S=3^c+5^d) |
-|---|---|---:|
-| 0 | (4,0) | 82 |
-| 1 | (6,0) | 730 |
-| 2 | (4,18) | 3814697265706 |
-| 3 | (6,18) | 3814697266354 |
-
-For the diagonal pattern set (x=167669949, y=167658573, e=3). For the row pattern set (x=317891438805, y=317891438799, e=2). In each case
-[
- A=S_0+x^2=S_e+y^2,qquad n=A+t^2.
-]
-The coordinates come from factoring (x^2-y^2=S_e-S_0): choose (h=5688) or (3), respectively, and let (x=(S_e-S_0)/(4h)+h, y=(S_e-S_0)/(4h)-h). The two values of (A) are (28113211797662683) and (101054966865513059828107). Both satisfy (Aequiv91pmod{108}) and (A>2max S_j). Require (tequiv0pmod{18}). Every residual lies in ([n/2,n)) and is (9mod108), so (v_3=2) and (Requiv1mod4). The two designated corners have the displayed integral two-square certificates.
-
-For each undesignated corner (j), (K_j=A-S_j) is positive, odd and nonsquare. The integer square roots, in undesignated index order, are (167669948,167658573) for the diagonal pattern and (317891438804,317891438798) for the row pattern. Thus the odd positive squarefree part (q_j) of (K_j) exceeds one. By quadratic reciprocity there is a reduced residue class modulo (4q_j) of primes (pequiv3mod4) with ((K_j/p)=-1). Indeed fix (pequiv3mod4), and choose the square or nonsquare residue of (p) independently at each prime dividing (q_j) to give the required product of Legendre symbols. Dirichlet's theorem supplies arbitrarily large primes in that class. Choose distinct such primes larger than (B) and (max_{i,j}|S_i-S_j|). Then ((-K_j/p)=1), so there is a nonzero root of (t^2+K_jmod p). Of the (p) lifts of that root modulo (p^2), exactly one has zero residual modulo (p^2), because (2t) is a unit modulo (p). Use any other lift to force (v_p(R_j)=1).
-
-For every inert (7le ple B), avoid the roots of (t^2+A-S_j) for all four corners. At most eight residues are excluded for (pge11). At (p=7), (t=0mod7) is allowed for both patterns by direct substitution. To exclude shared inert primes above (B), consider the finite inert prime divisors of the six differences. For each such prime (pge7), only values of (S_jmod p) attained at least twice can cause a collision. There are at most two, so at most four residues of (tmod p) are forbidden. The witness primes were chosen outside this palette. The Chinese remainder theorem imposes all the requirements on (t) simultaneously, giving infinitely many nonnegative (t) for either pattern. The resulting (n=A+t^2) are sparse targets rather than a full arithmetic progression of targets.
-
-The diagonal indicator matrix, in row order, is (left(egin{smallmatrix}1&0\0&1end{smallmatrix}ight)). Both axes have two edges, true marginal sums 1 and 1, and pair count 0. The row matrix is (left(egin{smallmatrix}1&1\0&0end{smallmatrix}ight)); its horizontal marginal sums are 1 and 1 with pair count 1. Both masks (H_B) are all ones. The two patterns therefore give opposite strict signs for horizontal covariance without changing this sieve profile or the absence of shared inert primes other than 3. This is compatible with positive average correlation and leaves open pointwise inequalities on growing menus or inequalities that use other shifts.
+For either axis orient the two edges consistently. Let W(R) be the signed ordered two-square count divided by four, and H_B(R) indicate that all inert prime valuations up to B are even. An inequality saying that the mean of W(R_u)W(R_v) across the edges is at least a strictly positive multiplier times the product of the two H_B marginal means would force a norm pair when both sieve marginals are positive. In the diagonal pattern both sieve marginals equal one, both true W marginals are positive, and the product mean is zero. In the row pattern, using the Boolean true norm indicator, horizontal covariance is strictly positive. The sieve mask is identical, so it cannot determine the sign of the covariance. Neither example speaks to averaged correlation or to inequalities on growing menus.
 
 ## Exact replay
 
-Run `python check.py` with Python 3.8 or later. It constructs the canonical CRT parameter for (B=1000), prints the exact targets, checks the full 2-by-2 rectangle by integer arithmetic, and verifies the inert collision palette by trial division of the differences. Small explicit witness primes replace Dirichlet's theorem in the finite examples.
-
-| Pattern | Index (j), witness (p), parameter (tmod p^2) |
-|---|---|
-| Diagonal | (1, 1019, 109), (2, 1031, 122) |
-| Row | (1, 1019, 181), (3, 1087, 87) |
-
-A separate replay computed the six pairwise residual gcds directly and factored them, recovered inert support ({3}) in all six pairs for each target, and checked the four square offsets and exact witness valuations directly. Each target has two certified representations within the rectangle.
+Run python check.py (Python 3.8 or later). It constructs the CRT parameters for cutoff 1000, verifies every cell and inert collision prime, and checks the axis covariance signs. The exact valuation-one witness digits (cell index, prime, t mod p²) are (1,1019,109) and (2,1031,122) for the diagonal, and (1,1019,181) and (3,1087,87) for the row.
