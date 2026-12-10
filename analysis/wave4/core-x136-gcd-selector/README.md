@@ -5,9 +5,9 @@ Public input: `Samsen879/a303656`, `wave4/integration`, at `f3d3b109a8e13bbc6123
 ## Exact extraction criterion
 
 Fix the target n. For nonnegative c,d and positive k,l, put
-[
+$$
 x=3^k3^c-3^c,qquad y=5^l5^d-5^d,qquad r=n-3^c-5^d.
-]
+$$
 Take only rectangles with r-x-y>0. Write A=r(r-x-y), B=(r-x)(r-y), D=xy, g=gcd(A,D), U=A/g, H=D/g, and V=U+H. Thus B=A+D, gcd(U,V)=1, and AB=g²UV.
 
 A positive integer is a Gaussian norm exactly when every prime congruent to 3 modulo 4 has even valuation. Coprimality therefore gives AB a norm if and only if U and V are both norms. Conditional on that product certificate, A and B are both norms exactly when g is a norm. Either norm diagonal then contains at least one norm residual provided one of its two factors shares no odd inert prime with the other. For positive factors, this follows by comparing inert valuation parities. The criterion extracts norms of the two diagonal products, with this extra check needed for original factors.
@@ -19,18 +19,18 @@ There is also an integral Gaussian construction for the coprime step. Given Z in
 Let n be any positive integer congruent to 45 modulo 60. An adaptive selector may choose any positive legal rectangle after n is prescribed. Suppose it seeks an AB norm certificate together with g a norm, so that both diagonal products are norms. Every residual is odd. For a given 3-exponent e, its residue modulo 4 is -3^e, independently of the 5-exponent. If c and c+k have opposite parities then A and B are 3 modulo 4, ruling out the sought certificate. If the parities are equal and both even, this mod-4 test alone allows A and B. In that case both factors on either diagonal are 3 modulo 4, which disqualifies any extraction requiring a diagonal with no shared odd inert prime. Indeed, if the diagonal product is a norm then the two factors have identical inert parity supports, and each support is nonempty. Thus an extraction using a norm g and a diagonal with no shared odd inert prime requires c and c+k both odd.
 
 On these odd rows all four residuals are units modulo 30. They are odd, and modulo 3 they reduce to minus a power of 5. Modulo 5 the powers of 3 are 2 or 3. Subtracting 5 to a positive power leaves their negatives, and subtracting 5⁰=1 gives -3 or -4. Hence g is coprime to 30, and exact lifting in the true gaps gives
-[
-egin{aligned}
-v_2(H)&=4+v_2(k)+v_2(l),\
-v_3(H)&=c+{f1}_{2mid l}(1+v_3(l)),\
-v_5(H)&=d+{f1}_{4mid k}(1+v_5(k)).
-end{aligned}
-]
+$$
+\begin{aligned}
+v_2(H)&=4+v_2(k)+v_2(l),\\
+v_3(H)&=c+\mathbf{1}_{2\mid l}(1+v_3(l)),\\
+v_5(H)&=d+\mathbf{1}_{4\mid k}(1+v_5(k)).
+\end{aligned}
+$$
 Here k is even. The first formula follows from the even-exponent lifting formula for 3 and from 5 being 1 modulo 4. For the second formula, 5 has order 2 modulo 3 and v₃(5²−1)=1. For the third, 3 has order 4 modulo 5 and v₅(3⁴−1)=1. In particular,
-[
-Hge32,3^c5^d,qquad
-gle (3^k-1)(5^l-1)/32.
-]
+$$
+H\ge 32\,3^c5^d,\qquad
+g\le (3^k-1)(5^l-1)/32.
+$$
 
 Consequently the adaptive selector requiring g ≥ √D and 3^k5^l ≤ 3^c5^d cannot extract on this entire progression. Indeed D < (3^c5^d)² there, whereas g ≥ √D would give H ≤ √D. The condition on shifts permits both shifts and both starting indices to grow. More generally the selector is obstructed whenever √D < 32·3^c5^d. Mixed-parity rows and pairs of even rows are excluded for this extraction rule by the mod-4 argument above.
 
