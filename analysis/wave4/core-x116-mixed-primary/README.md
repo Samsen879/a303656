@@ -1,0 +1,27 @@
+# CORE-X116 — Mixed order supply and exact valuation lifts
+
+Let R(j)=n-3^c-5*25^j on a fixed odd row at the actual target n. A303656 remains unresolved. The physical application uses the P43 safe row and the X111 seed calculation in public PR #3939.
+
+## Mixed-primary supply condition
+
+A finite palette of distinct inert primes has at most one divisibility class mod m_q=ord_q(25) per prime. Write D=lcm(m_q) for the active palette. Suppose the classes are a complete irredundant cover. For each exact primary factor ell^a of D, at least ell distinct active primes must have ell^a dividing m_q. Indeed, choose a class with full ell-depth and one of its private points. The ell lifts of that point modulo D/ell all avoid every lower-depth class, because each lower-depth modulus divides D/ell. Every full-depth class hits at most one of those lifts. All ell lifts must be covered. This is local to a particular fiber: the covering primes must also satisfy their actual target equations at the lifts of that same point.
+
+For a proposed D one may count available primes over the orders m|D with ell^a|m. A prime of exact order m divides Phi_m(25), since m|q-1 and 25 cannot annihilate any smaller cyclotomic factor modulo q. It also satisfies q=2m+1 mod 4m because m is odd and divides (q-1)/2. The capacity test may therefore use certified factorizations, or subtract known factors and bound the remaining distinct factors by their product. Compatibility with the actual row digit can only reduce the supply. If every multiple of ell^a in the candidate order set has total capacity below ell, no irredundant complete core with that factor exists.
+
+## Exact parity on a complete column period
+
+For any finite palette S, even a redundant one, let D=lcm(ord_q(25):q in S) and h_q=v_q(25^D-1). A residue a mod D is blocked for every lift by the palette if and only if some q has v_q(R(a)) odd and strictly less than h_q. Interpret valuation at zero as infinity here.
+
+Indeed, along j=a+Dt, the values of R are constant modulo q^h_q. If the valuation is smaller than h_q it is fixed. Otherwise put U=25^D. If h_q is even, the expansion U^t = 1+t(U-1) mod q^(h_q+1) lets us prescribe exact valuation h_q by excluding one t digit. If h_q is odd, first use the same expansion to force divisibility by q^(h_q+1). Varying t by multiples of q gives a nonzero linear coefficient at level h_q+1, since v_q(U^q-1)=h_q+1 by the binomial theorem. Excluding one second digit gives exact h_q+1. The moduli for t divide q^2 and are pairwise coprime, so the Chinese remainder theorem gives all the even valuations at the same j and n. This proves the converse, including when several primes divide every lift modulo q.
+
+Equivalently, h_q = v_q(25^m_q-1)+v_q(D), by the same binomial lifting. In particular a prime with v_q(25^m_q-1)=1 and q not dividing D contributes no class to a permanent exact-odd cover. The largest prime of a palette always has q not dividing D. If every prime in a finite palette has v_q(25^m_q-1)=1, there is always a parity escape, even when some smaller primes divide D. To see this, process primes in increasing order, freezing j modulo m_q q^2 at each step. The already frozen modulus is coprime to the current prime q because the smaller primes and their orders are strictly smaller than q. First retain any residue compatible with the old constraints modulo lcm of the old modulus and m_q. On that class the current prime is either a unit or can be lifted to exact valuation 2. Freeze the resulting residue before continuing.
+
+For fixed S the construction gives a class modulo D*prod(q^2), so it has a physical point whenever the physical column interval has at least that many consecutive labels. For a palette growing with n the height requirement can exceed the available interval. The exact criterion on Z/D does not by itself settle such a physical cover.
+
+## A same-target mixed 5-by-7 extension
+
+The standalone verifier certifies complete inert supply at orders 7 and 35. The lists are (19531) and (211,631), respectively. Fix an X111 surviving seed a mod 2025 on the P43 safe row c=1, at the same n. All three new primes remove at most one of the seven lifts modulo 14175, since gcd(2025,7)=1 and 35 divides 14175. Thus at least four lifts survive even if all three primes are active.
+
+Keep any one lift. An X111 ordinary mask with prime period 7, if present, is already handled by the complete order-7 supply. All other ordinary periods are coprime to 14175 and retain the upper bound W/p+1 on W columns of the selected class. In the actual interval n^theta <=5^(1+2j)<=n^eta with 0<theta<eta<1, put V equal to the number of columns and W=floor(V/14175). For the original ordinary palette the X111 bounds sigma<1/3 and N=O(sqrt(log n)) give at least (1-sigma)W-N surviving physical columns for all sufficiently large targets on the phase. Their residuals exceed n/2 and have exact valuation zero at every prime in the extended palette. Odd target parity excludes zero on the whole exponent menu. The extension concerns complete order families 7 and 35 in addition to the X111 orders, and leaves other inert primes uncontrolled.
+
+Run python3 analysis/wave4/core-x116-mixed-primary/verify.py. The checker verifies both cyclotomic products with trial division and checks the lift criterion against direct finite enumeration in a test where a smaller prime is locked by a larger prime's order.
