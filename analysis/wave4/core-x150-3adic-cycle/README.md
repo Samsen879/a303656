@@ -4,6 +4,14 @@ Base: public wave4/integration at 13db8387fead0ad418e641836851cb61b8017b44. The 
 
 Let \(R_{c,d}=n-3^c-5^d>0\). For a simple alternating cycle of positive cells, let \(X,Y\) be its two matching products, \(r\) its designated anchor and \(C=XY/r\). If \(XY\) and \(C\) are both sums of two squares, every inert prime has even valuation in \(r\). We test the required even valuation of \(C\) directly, without imposing coprimality.
 
+## Full physical menu for a zero-score row-zero anchor
+
+On \(n\equiv0\pmod9\) with \(n>3126\), fix anchor \(r=R_{0,5}\), with exact \(v_3(r)=1\). Consider any positive alternating cycle through it, with matchings indexed by column assignments \(p(c),q(c)\) and \(p(0)=5\). Suppose the X148 score difference \(\sum_c3^c(5^{p(c)}-5^{q(c)})\) vanishes. Reducing modulo 3 gives \(q(0)\) odd. Every cell in a positive row is a 3-adic unit, since \(3\mid n\) and \(3\nmid5^d\). Thus the cofactor has exactly the valuation of \(R_{0,q(0)}\). For \(q(0)\equiv1,5\pmod6\), this is exactly 1. For \(q(0)\equiv3\pmod6\), it is at least 2, and the exact parity of that one valuation decides the cofactor test at 3.
+
+The latter class forces row 1 to occur and forces \(p(1)\) even, \(q(1)\) odd. In fact \(5^5-5^{q(0)}\equiv2-8\equiv3\pmod9\). The terms at rows at least 2 vanish modulo 9, so the row-1 power gap must be \(2\pmod3\). This gives a full-menu obstruction to avoiding row 1 or keeping its two columns of the same parity while canceling the score and obtaining an even cofactor valuation at 3. If the cofactor does pass at 3, \(XY\) fails there because \(v_3(r)=1\).
+
+The condition is sharp at 3 within genuinely score-canceling cycles. The [X148 ten-cell cycle](https://github.com/Samsen879/a303656/pull/3964) uses \(p(0)=5\), \(q(0)=3\), \(p(1)=0\), \(q(1)=5\). For every \(n\equiv0\pmod{27}\) above 3128, the row-zero residuals have exact valuations 1 and 2, from the offsets 3126 and 126. Hence the cofactor has valuation 2 and the full product valuation 3. This settles cofactor parity only at 3. The scores, connected support and direct valuations were checked at \(n=3132\).
+
 ## Exact high-row rule on \(n\equiv19\pmod{36}\)
 
 Take any \(D\) bounding all physical column exponents, and \(h\ge2\) with \(D<2\cdot3^{h-1}\). Allow every positive cell with \(c\ge h\). For each used column put \(t_d=v_3(n-5^d)\), finite by positivity. All but at most one physical column have \(t_d<h\). Each such ordinary column contributes the same valuation \(t_d\) at every used row. For an exceptional column with \(t=t_d\ge h\), put \(u=(n-5^d)/3^t\). Its valuation at a used row is
