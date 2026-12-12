@@ -45,3 +45,9 @@
 - [#3913](https://github.com/Samsen879/a303656/pull/3913) gives a quadratic norm guarantee for a screened positive residual, without showing the threshold can be reached at the moving edge.
 - [#3914](https://github.com/Samsen879/a303656/pull/3914) obstructs small corrections in every fixed q-progression; [#3915](https://github.com/Samsen879/a303656/pull/3915) refutes the rule that one parity-row edge must give a norm.
 - [#3916](https://github.com/Samsen879/a303656/pull/3916) closes a moving whole nonaxis row, not the whole menu. All six PRs were checked and merged into wave4/integration only.
+
+# Wave 4 · 2026-12-12 (HKT)
+
+- **Escalation** — A303656 remains unresolved.
+- [#3981](https://github.com/Samsen879/a303656/pull/3981), [#3982](https://github.com/Samsen879/a303656/pull/3982), [#3983](https://github.com/Samsen879/a303656/pull/3983), [#3984](https://github.com/Samsen879/a303656/pull/3984), [#3985](https://github.com/Samsen879/a303656/pull/3985), and [#3986](https://github.com/Samsen879/a303656/pull/3986) are open for review against `wave4/integration`.
+- An independent recount for P80 at $n=3749$ found 760 legal $3\times3$ grids with positive residuals. None has all four adjacent quartet products certified as sums of two squares.
