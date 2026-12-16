@@ -1,11 +1,26 @@
 // Here after raydata.cpp: TMPDIR="$PWD/.work" g++ -std=c++17 -O3 -Wall -Wextra code/rays.cpp -o .work/rays && timeout 3600 .work/rays .work/rays2b.bin 2000000000 16 > .work/rays2b.csv
+// Residual run: TMPDIR="$PWD/.work" g++ -std=c++17 -O3 -Wall -Wextra -DRESIDUAL4 code/rays.cpp -o .work/rays4 && timeout 3500 .work/rays4 .work/res4.bin 4000000000 16 > .work/rays4.csv
 #define RAYDATA_LIBRARY
 #include "raydata.cpp"
 // (Y5) and (K2). All intervals use integer endpoints.
 constexpr int W=60,F=32,G=84;
 constexpr u64 S=1ull<<W,B=1ull<<F;
-constexpr u32 ND=512;
+#ifdef RESIDUAL4
+constexpr u32 ND=1024,LIMIT=4000000000u,LOG=21;
+constexpr u64 BUDGET=920;
+#else
+constexpr u32 ND=512,LIMIT=2000000000u,LOG=19;
+constexpr u64 BUDGET=344;
+#endif
 const u64 NMAX=~u64(0);
+u64 ray_root(u128 v){
+    if(v<=(u128(1)<<120))return root_floor(v);
+    check(LIMIT==4000000000u&&v<(u128(1)<<122));
+    u64 r=root_floor(v>>2)*2;
+    if(u128(r+1)*(r+1)<=v)++r;
+    check(u128(r)*r<=v&&u128(r+1)*(r+1)>v);
+    return r;
+}
 struct Br{u64 lo,hi;};
 u64 small(u128 n){check(n<=NMAX);return u64(n);}
 u128 mul(u128 x,u128 y){u128 r;check(!__builtin_mul_overflow(x,y,&r));return r;}
@@ -76,7 +91,7 @@ struct RowData{
     Weights w;
     explicit RowData(Record z){
         auto [p,q,h,g]=z;
-        check(q>1&&h&&g&&h<=1000000000&&g<=1000000000&&p%4==3&&(p-1)%(2*h)==0&&(p-1)%(2*g)==0);
+        check(q>1&&h&&g&&h<=LIMIT/2&&g<=LIMIT/2&&p%4==3&&(p-1)%(2*h)==0&&(p-1)%(2*g)==0);
         H=max(h,g);m=strip(h,q);n=strip(g,q);
         u32 base=gcd(h,g);
         x=strip(base,q);
@@ -97,7 +112,7 @@ struct RowData{
         key={g/base,h/base,u64(H)*H/z0,J/z0};
         A=n/x;T=m/x;
         check(u64(A)*T*x==r);
-        lin=S/H;quad=root_floor(u128(S)*S/J);
+        lin=S/H;quad=ray_root(u128(S)*S/J);
         check(quad>=lin&&lin>0);
         w={ir(lin),ir(quad),1};
     }
@@ -151,14 +166,14 @@ void price(const RowData& x,const Rate& R,u32 u,u32 v,u32 d,const Weights& y,Tot
     u64 lin=u64((u128(num)<<W)/den);
     s.charge((u128(lin)<<k)/D,((u128(lin+1)<<k)+D-1)/D,y.lin,true,rep);
     u64 uv=u64(u)*v;
-    u64 f=uv<65536?roots[uv]:root_floor(u128(uv)<<(2*F));
+    u64 f=uv<65536?roots[uv]:ray_root(u128(uv)<<(2*F));
     u64 x0=R.first?x.quad:x.lin;
     u128 denom=u64(D)<<F;
     u128 lo=(u128(f)*x0<<k)/denom;
     u128 hi=((u128(f+1)*(x0+1)<<k)+denom-1)/denom;
     s.charge(lo,hi,R.second?y.quad:y.lin,false,rep);
 }
-constexpr u32 LOG=19,SMALL=1<<16;
+constexpr u32 SMALL=1<<16;
 struct Slot{u32 d,tag;Weights w;};
 Slot big[1<<LOG],tiny[SMALL];
 u32 stamp=0,large=0;
@@ -248,11 +263,11 @@ void process(vector<RowData>& v,u32 q,u32 cut){
     v.clear();
 }
 int main(int argc,char**argv){
-    check(argc==4);u32 hi=stoul(argv[2]),cut=stoul(argv[3]);check(hi<=2000000000&&cut>0);
-    rlimit lim{344ull<<20,344ull<<20};check(!setrlimit(RLIMIT_AS,&lim));
+    check(argc==4);u32 hi=stoul(argv[2]),cut=stoul(argv[3]);check(hi<=LIMIT&&cut>0);
+    rlimit lim{BUDGET<<20,BUDGET<<20};check(!setrlimit(RLIMIT_AS,&lim));
     auto start=chrono::steady_clock::now();
     auto sec=[&](){return chrono::duration<double>(chrono::steady_clock::now()-start).count();};
-    for(u64 n=0;n<65536;n++)roots[n]=root_floor(u128(n)<<(2*F));
+    for(u64 n=0;n<65536;n++)roots[n]=ray_root(u128(n)<<(2*F));
     u32 cap=hi/10;
     firstp.resize(cap/2+1);
     for(u32 i=3;i<=cap/i;i+=2)if(!firstp[i/2])
