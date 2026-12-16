@@ -315,3 +315,36 @@ $$
          g_{21}=\gcd\big(\Phi_{3^{21}}(9),\Phi_{3^{21}}(25)\big)=1.
 $$
 本次 §9.2 的 Python 核验在 $k=21$ 得到九个标签、乘积 1、完整标记为真。重算本行用 §9.2 中 `j=5`。此等式不代替 (D4) 的异阶计算。
+
+### 9.3 异阶的其余长支
+
+用 §9 的编译和 §9.1 的 offdiag 长支命令。逐一给定 $j$，顺序执行，不同时运行。
+
+```sh
+timeout 6950 .work/offdiag "$j" 21 > ".work/offdiag21$j.csv"
+cmp ".work/offdiag21$j.csv" "code/receipts/offdiag21$j.csv"
+python3 -I -B -S code/offdiag_check.py code/receipts/offdiag15.csv code/receipts/offdiag21*.csv
+```
+
+|P-NTAIL（FINITE COMPUTATION）|标签|bits|gcd|$N$ 指纹|$R$ 指纹|墙钟秒|峰值 KiB|
+|---|---:|---:|---:|---:|---:|---:|---:|
+|285|−6|5397375108|1|942413623|896860588|5908.95|6299068|
+|285|6|5397375108|1|955273514|447970865|5560.64|6298908|
+
+### 9.4 将异阶 0 支分成两个较低次的模数
+
+$k=21$ 的 (D4) 中 $B_0$ 一次求 gcd 在 6950 秒限时退出，未用作结果。用 §8 的 $U=3^m,\ m=3^{k-2}$ 分解
+$$
+        B_0=\gcd(U-1,F)\gcd(U^2+U+1,F) .
+$$
+两模数的 gcd 整除 3，而 $U-1$ 不被 3 整除，故整数等式保留全部幂次。依次记两个模数的编号为 0 和 1。对每个模数 $N$，先算 $5^m\bmod N$，平方、再平方，再乘回第一个平方，得到 $25^{3m}\bmod N$，每次约减后复制到短数组并释放长数组。最后算 $F\bmod N$ 和 gcd。所用分块除法见 §5.1。
+
+`check 15` 对 $2\le k\le15$ 另造完整的 $F$，验证每个模数上的余数、gcd 及二者的乘积。Python 另核 28 行，$k\le11$ 重算整数，至 15 核原 §8 的全部 0 支，含非单位样本 $k=15$ 时两个 gcd 分别为 $1,57395629$。大层的完整性仍需重放 GMP。
+
+```sh
+export TMPDIR="$PWD/.work"
+g++ -O3 -std=c++17 -Wall -Wextra code/cross21.cpp -lgmpxx -lgmp -o .work/cross21
+timeout 240 .work/cross21 check 15 >.work/cross15.csv
+cmp .work/cross15.csv code/receipts/cross15.csv
+python3 -I -B -S code/cross_check.py code/receipts/cross*.csv
+```
