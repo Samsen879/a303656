@@ -348,3 +348,28 @@ timeout 240 .work/cross21 check 15 >.work/cross15.csv
 cmp .work/cross15.csv code/receipts/cross15.csv
 python3 -I -B -S code/cross_check.py code/receipts/cross*.csv
 ```
+
+**P-NTAIL-358 · FINITE COMPUTATION。** $k=21$ 第一个模数 $N=3^{3^{19}}-1$ 有 1842140842 bit，$\gcd(N,F)=1$。模 $10^9+7$ 的 $N,F\bmod N$ 指纹依次为 963561356、358070429。GMP 用时 2268.63 秒，峰值 2418996 KiB。程序把 $5^m$ 的余数约减后复制到紧凑数组，后续各次乘法同样及时释放旧数组。Python 核 29 行，不用指纹代替完整的大整数 gcd。此项本身未判定第二模数。
+
+```sh
+timeout 6950 .work/cross21 0 21 >.work/cross21210.csv
+cmp .work/cross21210.csv code/receipts/cross21_0.csv
+python3 -I -B -S code/cross_check.py code/receipts/cross*.csv
+```
+
+**P-NTAIL-377 · FINITE COMPUTATION。** $k=21$ 第二个模数 $N=3^{2\cdot3^{19}}+3^{3^{19}}+1$ 有 3684281683 bit，$\gcd(N,F)=1$。模 $10^9+7$ 的 $N,F\bmod N$ 指纹依次为 168089426、314635982。GMP 用时 3863.75 秒，峰值 4755692 KiB，收据 SHA-256 为 `d3a1b217a85595f777182feb7eaebbd1e12d4d6a074f461c06d98f847d246d4d`。两支合成 $B_0=1$。
+
+上文 (D4) 的 **18 个整数因子** 至此齐全。§7 的 3 个 $T$、§9.1–2 的 9 个 $e_+$ 分量、§9.1 和 §9.3 的 4 个 $B_{\pm3,\pm6}$ 及 §9.4 的两个 $B_0$ 分量均为 1。因此
+$$
+      Q_{21}=g_{21}=1,\qquad
+      G_{21}=G_{20}=674858196724448440463426920083255515361992 .
+$$
+在 §1 的表内把 $k\le19$ 扩展到 $k\le21$，非单位项不变。这里同时包含分裂素数与惰性素数，等阶与异阶，保留所有重数。对 T 的惰性部分数值未变（§7.2）。$k\ge22$ 并不在本计算范围。
+
+```sh
+timeout 6950 .work/cross21 1 21 >.work/cross21211.csv
+cmp .work/cross21211.csv code/receipts/cross21_1.csv
+python3 -I -B -S code/join21.py
+```
+
+`join21.py` 运行四套小层交叉检查并对收据作标签集合相等性和乘积检验，依次核 49、127、74、30 行。第三个程序单独报告第 21 层缺 0 号，因为该支已经另分两个模数，末行合并后应为 `k=21 branches 18 B0 1 Q 1`。全长运算复核须按 §§5–9 各段逐支重放 GMP。
