@@ -3161,3 +3161,1143 @@ Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 检验尽量少用阶分解的全局解析估计。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-159
+Lane / sub-task / target: A / 差值的跨阶估计 / D-ARITH
+Headline (one sentence): 任意指数集全体差值 gcd 的乘积恰为一个有限行列式族的饱和公因子。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (D1) 在每个 m≥2 的整数指数集上成立，任取列格有 (D2)–(D3)，矩形给 (D4) 的 5/⌊√m⌋ 统一节省。
+Hypotheses / conditions (verbatim): 无。G(n)=gcd(9^n−1,25^n−1)，允许偶指数和公共质因子。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 初等独立证明，真实阶采用基点 8f548b4f0 的 fibrekit。
+Proof location (section numbers of this report): DIFFERENCE.md §§1–2。
+Most fragile step: 必须在每个素数幂下选同一生成元以保留所有差值对的重数，2 单列。
+Numerical checks done (what, code location, result): code/difference.py，105 组满阶子式 gcd、323 个矩形、9900 次列格投影。
+What this does NOT show: 不说明单个孤立阶的 log gcd 有平方根节省。
+Inputs still missing for the target: 跨任意稀疏共同阶的更小费用。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 检验所有列格一起使用的分辨率。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-160
+Lane / sub-task / target: A / 区间稀疏性 / D-ARITH
+Headline (one sentence): 任意短等差数列都有长度的平方根节省，每个倍增区间的大 gcd 个数有显式四次界。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (D5)：∑_{j<N}log₃ G(x+jd)<8√N(x+2(N−1)d)；(D6)：[X,2X) 中 log₃ G(n)≥εn 的指数少于 4096/ε⁴ 个。
+Hypotheses / conditions (verbatim): x,d,N 是正整数；X≥1、ε>0 实数。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-159。
+Proof location (section numbers of this report): DIFFERENCE.md §3。
+Most fragile step: 数列不必通过零，须同时计满所有差值重数；短区间终点可取等。
+Numerical checks done (what, code location, result): code/difference.py，13440 组数列，270394 组坐标范围，2000 个阈值。
+What this does NOT show: 仍允许单个共同阶超支，不含无效的最终例外起点。
+Inputs still missing for the target: 对孤立格和稀疏聚集的强控制。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 把窗口计数改写成对全部阶分布的障碍测试。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-161
+Lane / sub-task / target: A / 差值行列式的高位 / D-ARITH
+Headline (one sentence): 真实底数在行列两端升到任意素数幂的价格可合并在一个一般行列式上。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (D7)–(D11)，任意互异 T、互异列 B，对 p>5 的行列付费可逐 p 取大，首层不超过同一 Laurent 多项式的重数。
+Hypotheses / conditions (verbatim): 无，9 和 25 取真实值。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-159。
+Proof location (section numbers of this report): DIFFERENCE.md §4。
+Most fragile step: 行组按模 E 分开后仍要对每个子式共同归一到主单位群。
+Numerical checks done (what, code location, result): code/difference_lift.py，1200 个真实及人工矩阵、1470 组尺度核对。
+What this does NOT show: (D8) 只给重数的下界，不含每个子式的所有局部抵消。
+Inputs still missing for the target: 可超越高度差额的统一算术条件。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 检验所有 p-adic 阶提升能否排除截阶障碍。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-162
+Lane / sub-task / target: A / 相容局部 lift 的极限 / D-ARITH
+Headline (one sentence): 允许全部列格、全部升幂的两端价格及其 Laplace 组合，仍可由独立的局部数据同时通过。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE (toward a covering, or against a method)
+Exact statement(s): DIFFERENCE.md §5 的两套标号同时符合 (D8) 左端乃至其中的递归加强 <0.456R，(9) 分别 >1.982 和无界。
+Hypotheses / conditions (verbatim): 只要求每个 p 内相容的指定局部底数，允许各 p 不同。有限版保留真实模 p 的幂投影，无限版只保留 (M6) 的精度。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-53、54、92、159、161。
+Proof location (section numbers of this report): DIFFERENCE.md §5。
+Most fragile step: 在 Laplace 递归中两个额外和都只按不交的行列对合计，首层先按整项取小。
+Numerical checks done (what, code location, result): code/difference_lift.py，新增赋值取大后有 129 个严格增加的矩阵。
+What this does NOT show: 它们的局部 lift 不是共同整数 9、25 的真实 lift，不反驳 T。
+Inputs still missing for the target: 利用不同 p 之间的同一整数代入。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 转向同一个整数点产生的同时余数。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-163
+Lane / sub-task / target: A / 整块次序与参数 / D-ARITH
+Headline (one sentence): 无平方等阶的 (9) 可按支撑并分组，乘法格有精确的最优排序和固定次序的最小价。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): ENDPOINT.md (O1)–(O4)，含拆开同一素数两轴的价格下界。
+Hypotheses / conditions (verbatim): 每个 D 为非空奇无平方因子积，h=g=D，整块或一轮一素数一轴，最后一位计费，0<δ≤1/2；(O2)–(O3) 用正乘法权。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 8f548b4f0 W4-R01-S1 §5 (9)；P-NTAIL-33。
+Proof location (section numbers of this report): ENDPOINT.md §1。
+Most fragile step: 按两端的并决定最后一位，不把单端缺席的分法错误计入。
+Numerical checks done (what, code location, result): code/union_top.py 检 2400 种排列、13640 个有序对；code/endpoint.py 三种低位共 40695 次及 13565 个换位。
+What this does NOT show: 不提供任意稀疏面板的联合最优算法，也不排除改用真实并集。
+Inputs still missing for the target: 一般原生重数的控制。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用 (O4) 证明任意参数的临界下界。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-164
+Lane / sub-task / target: A / 逐格上限的集中 / D-ARITH
+Headline (one sentence): 两类 Euler 权在临界点的窄窗概率都是 1/√a 量级，负号表固定一处后仍有双边界。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 以 (O5) 参数有 (O10)–(O17)，包括负号表双端同时落窗的 1/(1000√a) 下界与 40/√a 上界。
+Hypotheses / conditions (verbatim): x=log q≥2·2^2048；两种乘积概率按 ENDPOINT.md §3，正号表用 (O7)，预先固定一个局部的附加结论仅用于负号表。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-33 GROWTH.md §2 中初等阶乘和分部求和。
+Proof location (section numbers of this report): ENDPOINT.md §§2.1–3。
+Most fragile step: 一个端点的标准差比窗宽多 √a，必须双侧控制，另一端按差的方差控制。
+Numerical checks done (what, code location, result): code/endpoint.py 核 5184 分法和 4 个 x 的曲率、积分、余项；未用离散实测代替正态替换的误差证明。
+What this does NOT show: 没有给真实原生计数赋任何概率规律。
+Inputs still missing for the target: 仍需将这一包络同 9 和 25 的共同阶相联系。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 以 Cauchy 同时控制自由选取的 κ 和先前 inflation。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-165
+Lane / sub-task / target: A / 最佳包络上侧 / D-ARITH
+Headline (one sentence): 低位用 (O7) 后，含双端与两种单端的临界逐阶包络在 γ>1 时有有效尾模数。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): ENDPOINT.md (O6)–(O8)，所有奇 D，(G2) 使用 (O7) 重算；∀X≥2·2^2048。
+Hypotheses / conditions (verbatim): 1<γ≤2，按素数递增揭示完整 primary 块。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-33、164；8f548b4f0 W4-R01-S1 §§2–5 仅在应用于固定目标时需要。
+Proof location (section numbers of this report): ENDPOINT.md §§2–4。
+Most fragile step: 在一端条件于 top 的幂次后使用窄窗上界，直接用切线会损失 √a。
+Numerical checks done (what, code location, result): code/endpoint.py 的局部无界余量、5184 个分法和四处大实数曲率测试；(O8) 由解析不等式而非有限拟合。
+What this does NOT show: 只给包络和改 schedule 的大核，未验证真实重数。
+Inputs still missing for the target: 真实重数超出可扣份额的费用。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用同一函数与支撑并下界作比较。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-166
+Lane / sub-task / target: A / 任意整块次序的必要包络 / D-ARITH
+Headline (one sentence): 在 γ≤1 时同一个有限无平方等阶面板能迫使所有固定整块次序、轴拆分和参数的 (9) 价格越过任意界。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE (toward a covering, or against a method)
+Exact statement(s): ENDPOINT.md (O6)、§5.3，有效选择 D₀ 之后的同一有限面板；(O25) 是每种次序的共同下界。
+Hypotheses / conditions (verbatim): 形式格 h=g=D，计费按 §1，0≤γ≤1，允许整板依赖，单轮只能读一个素因子，(9) 仅在最后一位计费。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-163 至 165，P-NTAIL-33 GROWTH.md §2 和 EXCESS.md §3 的初等素数和。
+Proof location (section numbers of this report): ENDPOINT.md §5。
+Most fragile step: 即使末轮任意，换位保持 U、原像数≤3；固定一处条件后进入 (O20) 的概率仍同阶；(O23) 只对同带累计衰减。
+Numerical checks done (what, code location, result): code/endpoint.py 的换位与矩、code/edge_band.py 的 12440 个有序分法和五带六表测试。
+What this does NOT show: 不是实际 T 的反例，不涵盖重数依赖、同轮并集相消、跨素数同时揭示或历史依赖的计费。
+Inputs still missing for the target: 真实 9,25 及 p|Q_k 的额外约束。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 保留真实前缀，将最优尺度作为可完全扣除的参考量。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-167
+Lane / sub-task / target: A / 第 21 层的等阶部分 / D-ARITH
+Headline (one sentence): 第 21 层的正号 4、7 两方向合并 gcd 为 1。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): k=21，m=3^19，U=3^m，W=5^m，gcd(M_+,W²+UW+U²)=1。
+Hypotheses / conditions (verbatim): 无。(D3) 的 47 标签。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-66、107、132、151；TOWER_DATA.md §6。
+Proof location (section numbers of this report): TOWER_DATA.md §9.2。
+Most fragile step: 大层余数和 gcd 仅有一份 GMP 计算，指纹不代替重算。
+Numerical checks done (what, code location, result): code/ninth.cpp 和 ninth_check.py，5397375108 bits，4719.67 s，峰值 6297664 KiB，核 122 行，k=3 同支为 109。
+What this does NOT show: 没有算完 g_21 和 Q_21。
+Inputs still missing for the target: (D3) 剩五支、(D4) 剩三支及一般无穷界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 续算 ±2、±8、5 和异阶三支。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-168
+Lane / sub-task / target: A / 次序与逐阶包络 / D-ARITH
+Headline (one sentence): 在 (G3) 的同一族中，允许变更次序和 schedule 后最佳常数为 −2−log 2，等号收敛。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (O26)–(O27)，含下侧形式读法。原 schedule C 常数 −2−3log 2。
+Hypotheses / conditions (verbatim): 正面取 (O7)，负面任意 §1 类次序，(G3) 只约束逐阶总权。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-33、34、163 至 166。
+Proof location (section numbers of this report): ENDPOINT.md §6.1。
+Most fragile step: 从积分保留 log a/(2a) 的符号，γ=0,1,2 同一误差。
+Numerical checks done (what, code location, result): code/endpoint.py 四组大 x 的 12 个值均通过。
+What this does NOT show: 没有为真实 A_D 证明 (G3)。
+Inputs still missing for the target: 实际算术剩余。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 与二十亿计数窗的真实 prefix 合并。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-169
+Lane / sub-task / target: A / 候选改 schedule 的算术输入 / N-COND
+Headline (one sentence): 扣除至最佳临界尺度的显式参照后，余项及真实前缀的 (O29) 足以推出 (N)。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): ENDPOINT.md §6.2，适用于任意四类及全部固定 targets，总坏质量小于 0.798137+0.044/0.22。
+Hypotheses / conditions (verbatim): 取 (O7)–(O28)，对每个整数 M≥1，𝒴°(a_*+ρ v_M)≤471/12500。另一独立假设将 v_M 改为同范围的准确原生计数。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 8f548b4f0 W4-R01-S1 §§2–5,10；P-NTAIL-04、14、33、35、113、115、116、165、168。
+Proof location (section numbers of this report): ENDPOINT.md §6.2。
+Most fragile step: 在实际历史的 L² 上拆分，再逐对乘端点实权。(9) 本身不必为 Gram 核。
+Numerical checks done (what, code location, result): P115 的 (Y6) ≤0.004451445479720493 在 (O7) 下不变，code/edge_band.py 核 (0.19412+1/64)²=0.043992965025。
+What this does NOT show: 未证 (O29)，未推原 T，未把这一输入称为 GRH 的推论。
+Inputs still missing for the target: 一般真实阶重数余项。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 找不要求逐格同时达到界的算术约束。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-170
+Lane / sub-task / target: A / 有理整数点的高阶消失 / D-ARITH
+Headline (one sentence): 强制在整数点也取零以后，各阶 Taylor 系数格的全部好素数局部初等因子仍由原生整除完全确定。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (J1)–(J4)；对 p∤xyN 的格指数有准确乘积，对 p|N 但 p∤D_i 的命中仍有整除。
+Hypotheses / conditions (verbatim): Q=(9^L,25^L)，L≥1；有限奇阶扭点轨道、任意指定各轨道非负零重数，要求 Q 处至少 n 重。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 只用初等矩阵消元、首一除法和二项式升幂。与 P-NTAIL-56 的求值公式相容。
+Proof location (section numbers of this report): TANGENT.md §1。
+Most fragile step: 先限有限次数再把整数等式的核换到 p 进，反向乘子在 Q 为单位只对 p∤N 成立。
+Numerical checks done (what, code location, result): code/tangent.py，220 个实素数幂矩形测试的行列式准确取到指数；2158 个变换列满足 (J2)。
+What this does NOT show: 未证明所有整系数格的短向量都能取得各个局部最小值。
+Inputs still missing for the target: 低高度、低次数向量的共同切向。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用两个不同阶的首个齐次项做 resultant。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-171
+Lane / sub-task / target: A / 首项 resultant / D-ARITH
+Headline (one sentence): 两条在整数点均有正重零的插值曲线，只要首个齐次部分互素，就有计入全部原生幂次的乘积上界。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (J5)–(J8)，好素数上 (J6) 是所有 resultant 的准确 gcd；(J8) 用无公共切向取代预先选两条曲线。
+Hypotheses / conditions (verbatim): (J1) 同组奇轨道，两套重数 m,t，n,r≥1；(J7) 要求 resultant 非零；(J8) 要求所有 n 次项无公共射影根。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-170。
+Proof location (section numbers of this report): TANGENT.md §2。
+Most fragile step: Sylvester 各行提完公共因子后，另有两边最小重数的乘积；不能丢无穷点。
+Numerical checks done (what, code location, result): code/tangent.py 验 2025 个最小匹配，308 个实际 p 参数组合取等，含 55 个 e>1。
+What this does NOT show: 没有从插值的自由度直接推出无公共切向。
+Inputs still missing for the target: 短插值空间的低阶切向分布。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 检查质量超预算时能否强迫整族有共同的有理切线。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-172
+Lane / sub-task / target: A / 真实面板的插值障碍 / D-ARITH
+Headline (one sentence): 二十亿前缀上有大量短插值解，所有早期首项却被迫有公共根。
+Claim type: PROVED
+Polarity: NEGATIVE (toward a covering, or against a method)
+Exact statement(s): TANGENT.md (J9) 与 §§3.2–3.3 的三条结论，含 (J10) 中 575 重零及 N₀=760,1000,1100,1173 四行共同切向。
+Hypotheses / conditions (verbatim): 真实 A=(10^7,2·10^9] 惰性素数，所有循环扭点取 1000 重，支撑和 H 按 (J10)。数值输入 (J11)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-115、170、171，P-NTAIL-48 的 Hasse 折叠。
+Proof location (section numbers of this report): TANGENT.md §3。
+Most fragile step: 把不同初阶解的所有 d 阶导数补齐至同一首项阶，再用共同根论证；可能没有这么早的首项。
+Numerical checks done (what, code location, result): code/tangent_mass.cpp 计算 48780228 个标签的 S_A,L_A；code/tangent_system.py 五窗核各列，维数比下界>0.04585。
+What this does NOT show: 不排除分组取不同空间，未构造巨型矩阵，也不是 (9) 的反例。
+Inputs still missing for the target: 在真实原生阶的恰当分组内保证低高度非消失。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 把 (J4) 的实际位移在所有 p 同时做 CRT，测定更高阶消失范围。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-173
+Lane / sub-task / target: A / 费马商同步变换 / D-ARITH
+Headline (one sentence): 同步满足实际费马商同余的两个独立整数向量，可在单个插值首项上保留所有指定的素数幂。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): TANGENT.md (J12)–(J15)，含 n>m 的单解消失条件；n≤m 时对指定局部条件有精确格基。
+Hypotheses / conditions (verbatim): 有限个 p∈i，原始方向 (J4)，可降幂；C 的两列满足方向同余且行列式不为零。反向只在所列好素数及全部幂时。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-170。
+Proof location (section numbers of this report): TANGENT.md §4。
+Most fragile step: 必须先有 ν_Q P≥n，变化后第二行才能给 U^j 补 j 份赋值。
+Numerical checks done (what, code location, result): code/tangent_system.py 五窗逐行准确比值、逐个 CRT 和 720 个齐次变换，含 r=0。
+What this does NOT show: 不保证真实同余对任意无限族都有平衡短基。
+Inputs still missing for the target: 真实窗口基的高度与这些方向在未知尾部的分布。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在整个 A 上寻找并验算一份整数短基。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-174
+Lane / sub-task / target: A / 首个齐次项的共同高重因子 / D-ARITH
+Headline (one sentence): 即使次数高于扭点处重数，低高度首项仍可能全部被同一个不可约因子的高次幂整除。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (J16)–(J17) 保证同一个 A^(E+1) 整除整个非空族。真实 (J10) 的首项截至 1173 阶时有同一因子的 167 次幂，截至 1200 阶有 37 次幂。
+Hypotheses / conditions (verbatim): m≤N≤2m，各 p>N，P_*≥P0>0，m−N/2≤h=H/P0，整数 0≤E≤N−m 满足 (J17)。实际例允许各族为空。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-115、170–172，SHAPES.md §3（本地本分支，基点 8f548b4f0b8222cc48808a6609aefc6d57b082e7）。
+Proof location (section numbers of this report): TANGENT.md §§5.1–5.4
+Most fragile step: 判别式的 w(w−1) 项、剥离全部 A 幂后仍按 w_p(B)≥m−e w_p(A) 计，与挑选 A 时 x>2y 的符号。
+Numerical checks done (what, code location, result): fermat_logs.cpp 和 tangent_factors.py，独立位长下整 1435482333，1239 组对数、798 个判别式、960 个 resultant，11 个严格阈值。
+What this does NOT show: 不能推出首项存在，更没有单一公共因子的全次数高度界。与 parity、targets、P-z0 和 P-proj 无关。
+Inputs still missing for the target: 尚缺能保证在需要的阶窗有短解非零且足够独立的算术。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 直接用同步格排除早期首项，不假定不可约因子独立。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-175
+Lane / sub-task / target: A / 第 21 层的等阶部分 / D-ARITH
+Headline (one sentence): 第 21 层的负号 2 方向 gcd 为 1。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): m=3^19，U=3^m，W=5^m，gcd(M_+,U²+W)=1。
+Hypotheses / conditions (verbatim): 无。(D3) 的 −2 标签，注意是加号。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-66、107、132、151、167。
+Proof location (section numbers of this report): TOWER_DATA.md §9.2。
+Most fragile step: 指纹只核转录，大层余数、gcd 要重做 GMP。
+Numerical checks done (what, code location, result): ninth.cpp、ninth_check.py，3684281683 bits，峰值 4248584 KiB，3169.59 s。Python 核 123 行。
+What this does NOT show: 尚未算完不分解符号的 g_21、Q_21。
+Inputs still missing for the target: (D3) 余四支，(D4) 余三支，更一般的余项仍未封闭。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 续算 2、±8、5，然后补异阶。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-176
+Lane / sub-task / target: A / 轮内预扣全部低值候选 / D-ARITH
+Headline (one sentence): 每个 top 的所有幂都有一个仅由 q、ν 确定的逐点预扣截点。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 按 (C1)–(C2)，大轮全部 p≤C(q,ν) 的条件覆盖比例至多 391/1000，小轮 Y<p≤C 的至多 δ_q/500。C≥max(2·10^9,⌊9q²/2⌋)，并满足 (C5)。
+Hypotheses / conditions (verbatim): 升序整块，schedule C，所有固定 targets 和全部先前低位。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-115、135 的 WINDOWS.md §2.1 单式筛；基线 8f548b4f0b8222cc48808a6609aefc6d57b082e7 的 R01/S1 §2。
+Proof location (section numbers of this report): DIRECT.md §1、§3。
+Most fragile step: 八项普通容斥的 256 误差过大，先合并 3、5 的周期；大轮的首个截点须计入高幂。
+Numerical checks done (what, code location, result): direct.py 225 个周期片段、222 个 Selberg 窗、9 个实际同余和阶窗、六组大幂，均通过。
+What this does NOT show: 不等于这些素数的 (9) 费用很小。保留零线，每个给定低位单独用 1/L。
+Inputs still missing for the target: 剩余 p>C 的重数与配对。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 把预扣放进同一历史的正部不等式。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-177
+Lane / sub-task / target: A / 全轮剩余输入 / D-ARITH
+Headline (one sentence): 签名 gcd 的下限可以提高到 (C1)，保留原价 0.044 预算仍可推出 (N)。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (C6) 推出 (N)，常数的最终比较为 (C8)。
+Hypotheses / conditions (verbatim): 每个整数 M≥1，v′_M=1_{300001<D≤M} b_{C(q,ν)}(h,g)，𝒴(v′_M)+2∑_x L_{A_*}(x)v′_M(x)≤0.039548554520279507。另可独立将 b 换成该下限真计数。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-04、14、113、115、176；8f548b4f0b8222cc48808a6609aefc6d57b082e7 的 R01/S1 §§2–5、§10(13)–(14)。
+Proof location (section numbers of this report): DIRECT.md §§2–3。
+Most fragile step: 大轮旧标签已合并，小轮才用 λ；所有二阶项保留同一 P、原始 inflation 和全部交叉项。
+Numerical checks done (what, code location, result): direct.py 15704 项正部不等式及最终分数核验。旧集和双前缀重放见 RESERVE §2、SHAPES §3。
+What this does NOT show: 尚未证明 (C6)，也不推出 T。
+Inputs still missing for the target: 实际 p>C 的全轮算术上界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 核查在允许单独预扣及一阶预算时形式包络的临界点是否改变。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-178
+Lane / sub-task / target: A / 真实双底数的费马商 / D-ARITH
+Headline (one sentence): 二十亿窗的同步格有行和小于 2^717741170 的基，(J10) 全部解在 (9,25) 至少为 1172 重零。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 对全部 48780228 行，按 (J15) 第一分量非零，恰有一个第二分量为零，(J19) 及 B(C) 的全长检查成立，得 (J20)。
+Hypotheses / conditions (verbatim): (J10) 同一支撑、重数、系数界，A 为 10^7<p≤2·10^9 的实际惰性素数。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-115、170、172–174。
+Proof location (section numbers of this report): TANGENT.md §§4、6。
+Most fragile step: 数值只约束给定空间。两个基向量及 CRT 均须作全长检查，不能凭两个指纹断定。
+Numerical checks done (what, code location, result): fermat_rows.cpp、fermat_crt.cpp、fermat_basis.cpp、fermat_witness.py。合并整数位长 1435482334，独立下传余数 581.436 s，四个整数重读验证 142.58 s，28 组短窗与 Python 相符。
+What this does NOT show: 未证明实际最小非零阶，未预测真实剩余重数。与固定 targets、低位、P-z0 和 P-proj 无关。
+Inputs still missing for the target: 一般混合阶上的算术节省。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用变重数与 (9,25) 的几个幂检验这一障碍是否只来自低 top。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-179
+Lane / sub-task / target: A / 多点求值与实际正部 / D-ARITH
+Headline (one sentence): 逐素数取不同扭点重数后，连所有可直接计费的高 top 素数也能迫使解在三个幂次求值点同时消失。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (J21) 四行解的张成维数都超过 1%。对 free 行，在 Q、Q²、Q³ 的零重数至少分别为 1935、1106、278，all 行到 Q⁴ 仍至少是 46 重。
+Hypotheses / conditions (verbatim): Q=(9,25)，(J21) 的支撑、系数界、重数与各行实际面板。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-115、170、172、173、178。
+Proof location (section numbers of this report): TANGENT.md §7。
+Most fragile step: 为覆盖幂次提升须使用完整循环子群，左乘对角矩阵时 k 为模 p 单位，子面板不要求行列式为其自身的素数积。
+Numerical checks done (what, code location, result): wide_prime.cpp、wide_check.py，全表 24.98 s，有理数核四行及五组 fibrekit 小窗。
+What this does NOT show: 只排除这类整组插值。free 在全历史下单独正部为零，合并时仍需扣费。
+Inputs still missing for the target: 无穷剩余上的有效估计。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 转向一阶与三阶分组，在同一先前测度上检验所有混合阶。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-180
+Lane / sub-task / target: A / D-TAIL / higher moments
+Headline (one sentence): 每个同轮有序元组按排列取小，支撑的并只付一次 inflation，粗上界有独立随机约数表示。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): BATCH (B1)–(B2)，W=1/H 的二阶恢复 (9)，一切阶含重复。
+Hypotheses / conditions (verbatim): 有限面板，固定任一 parity 和全部 targets，递增整块，各低位条件核对 Haar 密度 ≤1/(1−δ)，0<δ≤1/2，μ(F_i)≤W_i≤1/H_i。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): W4-R01-S1 §§2–5 @8f548b4f0；P-NTAIL-113。
+Proof location (section numbers of this report): BATCH.md §§1、1.1
+Most fragile step: 先在 Haar 条件于所有前导低位，逐个积分 τ，不处理共同新块交集。
+Numerical checks done (what, code location, result): BATCH §3，code/batch.py 检验 6784 个重集元组及 224 个矩表示。
+What this does NOT show: 未证明任意递增凸函数可用同一随机约数。
+Inputs still missing for the target: 真重数聚集界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 把一阶、三阶分开用于重数包络。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-181
+Lane / sub-task / target: A / D-TAIL / zero targets
+Headline (one sentence): 仅零目标时随机约数可直接控制任意递增凸损失，包括正部。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (B3)；只限制核密度和方向的形式模型能达到等号。
+Hypotheses / conditions (verbatim): 同 P180，选中标签的本轮目标全为零，删去空 fibre，权非负。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-180；W4-R01-S1 §4 @8f548b4f0。
+Proof location (section numbers of this report): BATCH.md §1.2
+Most fragile step: 倒序替换独立低轮，给定较早坐标，不使用条件于原未来的核界。
+Numerical checks done (what, code location, result): code/batch.py 全零目标 112 个正部测试。
+What this does NOT show: 非零 fibre 未分解成陪集，实际核不保证等号。
+Inputs still missing for the target: 混合目标的余量。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 检验能否避开几乎全部零方向。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-182
+Lane / sub-task / target: A / D-TAIL / mixed criterion
+Headline (one sentence): 旧集余量兼容任意高次矩分配，保留原有限证书。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): S_cut ⇒ S_mix ⇒ (N)，用 schedule C。
+Hypotheses / conditions (verbatim): 逐字假设 S_mix 为 BATCH §2 (B4) 全段，对每个 M≥1，逐轮可选有限 j、w_ij≥0 和 θ_qj，Σ_j w_ij=1，θ_q1=0，其余选用 θ_qj>0 且 Σθ≤109/500，Σ_q,j c_j M_j(A_M w_j)/((1−δ_q)(θ_qj δ_q)^(j−1))≤0.20186。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-04、116、176–177、180；W4-R01-S1 §§2–5 @8f548b4f0。
+Proof location (section numbers of this report): BATCH.md §2
+Most fragile step: 剩余覆盖按逐标签权分，不假设两族条件历史相互独立。
+Numerical checks done (what, code location, result): code/batch.py 核 c_j 及常数，前缀按 P116 B≤.004451445479720493。
+What this does NOT show: 没有给出原 T 或 B 档无条件证明。
+Inputs still missing for the target: (B4) 的全高度算术界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 检查混合后相对于 P166 的增益。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-183
+Lane / sub-task / target: A / D-TAIL / fractional moment
+Headline (one sentence): 同一个正对称 pair 权配合三端积的负次幂给所有 2<d<3 的矩上界，并使局部缺一端指数匹配。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): REAL.md (R1)–(R4)，代入 P182 允许对应实阶项。
+Hypotheses / conditions (verbatim): P180 条件下，θ∈(0,1)，d=2+θ，β=1−θ，任意正对称 h；(R3) 另需 0<dz≤1/4、(R2)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-180、182。
+Proof location (section numbers of this report): REAL.md §§1、1.1
+Most fragile step: 三个 pair 在同一个抽样三元组内相关，先在固定低位做 Hölder，再用同一历史。
+Numerical checks done (what, code location, result): code/fractional.py 检验 56 套分布、33000 个局部数组和 9280 个直积项。
+What this does NOT show: 不是原 T 的上界。
+Inputs still missing for the target: 逐格余项的真实计数界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 按最优局部指数建立有效临界曲线。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-184
+Lane / sub-task / target: A / D-TAIL / profile of real moments
+Headline (one sentence): 有效的实次矩包络严格越过所有原二阶顺序的障碍，临界增量的首项为 x/(8 log²x)。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): REAL (R5)–(R8)，x=G(log D)，K 的主项 2e^(1/4)√x/log x；加权重数≤F_− 且 log D>X⁴ 时费用≤exp(−X^.2/4)。
+Hypotheses / conditions (verbatim): X≥2^2049，P180 的任一面板、parity、全部 targets 及合格历史，用 (O7)，权非负，逐 D 的 Σw_i D/H_i≤(R6) 的 F_−，仅计 D>exp(X⁴)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-163–166、180、183。
+Proof location (section numbers of this report): REAL.md §§2、2.1–2.3
+Most fragile step: 让 d=1+e^b/x 随轮移动，保留单端项，三端独占指数仅为 a/6+O(1)。
+Numerical checks done (what, code location, result): code/curve.py 85 位诊断三个大尺度及每点六个倍数，code/fractional.py 核对 Euler 乘积。
+What this does NOT show: 不蕴含全体真实逐格重数服从该上限。
+Inputs still missing for the target: 小阶和重数超过包络的真实余项。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 给对应的任意顺序下侧和显式算术输入。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-185
+Lane / sub-task / target: A / D-TAIL / lower envelope
+Headline (one sentence): 对数长度 x 的停时窗里有足够多的平方自由积，同时精确保留删除任意素因子所得的主修正 K。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): REAL.md (R17)–(R20)，Σ1/r≥x^90/q，指定任意一个额外必保留素因子的约数重数和仍≥q x^1000。
+Hypotheses / conditions (verbatim): X≥4·2^2048，X<log q≤X+32，低素数 x⁶<ℓ≤exp X，(R5)(R17)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-184。
+Proof location (section numbers of this report): REAL.md §§3.1–3.2
+Most fragile step: 独立有放回抽样在随机长度结束，每个无重复积由其素因子数恢复长度；余项来自切线曲率。
+Numerical checks done (what, code location, result): code/crossing.py 停时求和 9124 条路径，三个尺度的系数检查。
+What this does NOT show: 格子不附真实素数。
+Inputs still missing for the target: 真重数界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 检查真并集费用。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-186
+Lane / sub-task / target: A / D-TAIL / arbitrary order and exact positive parts
+Headline (one sentence): 同一近临界重数表阻断任意次序下未截断和的正部，也阻断自然顺序原核下真实形式并集的正部。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE (toward a covering, or against a method)
+Exact statement(s): (R22)、(R23) 费用均超过 X^85，两种斜率指定分别给出。
+Hypotheses / conditions (verbatim): P185 形式面板。前者任意固定整块或逐轴次序下 Haar，斜率 1；后者递增整块，低轮 Haar、前缀边际保留，低斜率 1，顶部斜率预先固定。参数 0<δ≤1/2。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-185、163、180、183；W4-R01-S1 §3 @8f548b4f0。
+Proof location (section numbers of this report): REAL.md §3.3
+Most fragile step: 在末轮使用全部已读位相等集合恰为所给低集合来防重；真并集版本需要所有低轮为空。
+Numerical checks done (what, code location, result): code/crossing.py 3720 个末位情形与 13034 个随机斜率数组等。
+What this does NOT show: 非真素数，不是反驳 (N)，不将 (R23) 扩展到任意次序或空轮预删。
+Inputs still missing for the target: 把实际算术关联用于超限格。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 检验零目标能否将上侧推进到相差对数因子的范围。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-187
+Lane / sub-task / target: A / D-TAIL / separate zero and nonzero
+Headline (one sentence): 每轮的零目标计实际标签个数，非零目标可在实次幂中按完整 fibre 质量的 1/d 次方折扣。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): TWO_CAPS (D1)–(D5)，满足各自上限则阈值 ηδ 的单轮费用≤10^−6/(q log²q)；可添加单轮比例≤10^−6 δ 的赋值限制。
+Hypotheses / conditions (verbatim): 递增整块 (O7)，P180 合格历史，权非负，2<d<3，0<dz≤1/4，非零 W 上界全域概率且 0<W≤1/H。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-20、180–181、183。
+Proof location (section numbers of this report): TWO_CAPS.md §§1、1.1
+Most fragile step: 改变 pair 权时三元中每端出现两次；删零线须加回两轴高赋值限制。
+Numerical checks done (what, code location, result): code/two_caps.py 核对 7200 元组、6600 个零线点和 27 个约数分布。
+What this does NOT show: 不是对任意非零投影直接代入 W。
+Inputs still missing for the target: 按 (D3) 扣除后的阶计数。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 衡量两类上限大小。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-188
+Lane / sub-task / target: A / D-TAIL / analytic envelope
+Headline (one sentence): 零目标的统一可负担重数与近临界真并集形式障碍只差 y 的固定幂。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): TWO_CAPS (D6) 对 y≥64·2^2048，零目标 log U0≥y−K(y)−10^5 log y。非零组还扣 10^5 y^(1/6)/log²y。
+Hypotheses / conditions (verbatim): 参数取 TWO_CAPS §2，(R5) 的 T(y)=log D，q=P⁺D。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-184–187。
+Proof location (section numbers of this report): TWO_CAPS.md §2
+Most fragile step: (D7) 的局部低阶和，小 q 的切线需单独处理。
+Numerical checks done (what, code location, result): code/curve.py 大尺度诊断，code/two_caps.py 局部和、7 个小 q。
+What this does NOT show: 下侧是形式直线，不假定其来自 (Y1)。
+Inputs still missing for the target: 对非零目标使用真实素数分布。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 对非零组再用一阶计费。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-189
+Lane / sub-task / target: A / D-TAIL / arithmetic input
+Headline (one sentence): 双上限可接入原前缀，保留 0.044 的算术余项。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): S_two ⇒ (N)，总坏质量<0.999999。
+Hypotheses / conditions (verbatim): 逐字假设 S_two 见 TWO_CAPS.md §3 条件 1–3 及该节标签、参数定义。每个 M 需 l+w+v=1 的非负分摊，w 满足 (D3)（零只取 B），v 全轮一阶≤10^−6 且在 B 上为 0，l 与 a_* 的 (D8)≤0.044。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-04、116、169、176–177、187。
+Proof location (section numbers of this report): TWO_CAPS.md §3
+Most fragile step: 所有非零和零目标的分摊使用同一套历史，q>Y 的 (C1) 按 bitlen 改。
+Numerical checks done (what, code location, result): code/two_caps.py 核 (D9) 上界约 .99999801124；P116 前缀≤.004451445479720493。
+What this does NOT show: 未核实 S_two 真值，没有给出 T。
+Inputs still missing for the target: 所有高度的 (D8)。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 证明非零目标超出 (R17) 的显式可求和包络。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-190
+Lane / sub-task / target: A / D-TAIL / inflation tilt
+Headline (one sentence): 把高 inflation 逐格付进 Euler 表，非零目标仍可使用二阶上限。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): SHORT_AXIS (N1)–(N4)，阈值 10^−5 δ 下每轮至多 B_q。
+Hypotheses / conditions (verbatim): O7，非负权，(D4)，0<s≤1/4 且 γ≥0，(N2)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-180、187、189。
+Proof location (section numbers of this report): SHORT_AXIS.md §1
+Most fragile step: 高 inflation 不在所有 D 上逐点取最大，先在各个低位求和。
+Numerical checks done (what, code location, result): code/short_axis.py 39112 个双端约数项精确核乘积。
+What this does NOT show: 不是原 (9) 的上界。
+Inputs still missing for the target: 真实加权计数的分布。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 把低 inflation 的小短阶交给第一矩。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-191
+Lane / sub-task / target: A / D-TAIL / short-axis theorem
+Headline (one sentence): 利用两底数的短阶乘积把非零目标的可容许主项系数提升至 √5/2，含显式次项。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 任意 P180 面板的真实 p 和 0≤b_p≤1，满足 (N5)–(N6) 则分为满足 (N2) 的二阶份额和满足 (N7) 的一阶份额。
+Hypotheses / conditions (verbatim): O7；n=⌊log D⌋≥N，log N≥10^6，L=log n，U=√(n(L+log L−10000)/2)，每 D 的 Σb_p D/H_p≤exp(√5 U/2)。仅非零目标。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-20、187、189–190。
+Proof location (section numbers of this report): SHORT_AXIS.md §§2–2.4
+Most fragile step: (N13) 统一按 log q 的区间使用短阶 g 的乘积界，不对所有可能的 top 再求和。
+Numerical checks done (what, code location, result): code/short_axis.py p≤400000 共 16790 个 D，15503 个短阶，1128 组主项数值诊断。
+What this does NOT show: 未证全体真实重数满足 (N6)，零目标需另按 (D3)。
+Inputs still missing for the target: 实际 (D8) 的余项。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 检验同时利用 h,g 方向是否可降低高重数要求。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-192
+Lane / sub-task / target: A / 第 21 层的等阶部分 / D-ARITH
+Headline (one sentence): 第 21 层正 2 方向的 gcd 为 1。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): m=3^19，U=3^m，W=5^m，gcd(U^6+U^3+1,U²−W)=1。
+Hypotheses / conditions (verbatim): 无。(D3) 的 2 标签。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-66、107、132、151、167、175。
+Proof location (section numbers of this report): TOWER_DATA.md §9.2
+Most fragile step: 大整数指纹只查转录，重放余数和 gcd 仍需 GMP。
+Numerical checks done (what, code location, result): ninth.cpp、ninth_check.py，3684281683 bits，4248700 KiB，3322.69 s；Python 124 行通过。
+What this does NOT show: 尚不能断言 g_21=1。
+Inputs still missing for the target: (D3) 尚余三支，(D4) 尚余三支，混合任意阶尚开放。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 继续 (D3) 的 −8 分支。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-193
+Lane / sub-task / target: A / D-ARITH / small progressions
+Headline (one sentence): 在单个二倍区间、指数大小的模数集合中，除一个共同奇实导子外有薄误差的显式素数计数。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): SMOOTH (P1) 对所有 X,d 统一，d=1 不受例外影响。
+Hypotheses / conditions (verbatim): 整数 Q≥10^8，Q^8≤log X≤Q^12，d 奇且≤exp(Q/100)，模 4d 任意单位类，排除 f|d 的模数。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-90、125 的圆盘及平滑核推理，本文重证使用的范围。
+Proof location (section numbers of this report): SMOOTH.md §§1.1–1.3
+Most fragile step: 同一例外跨模数；离实轴超过 10h 后要单独计主字符的极点。
+Numerical checks done (what, code location, result): code/smooth_bounds.py，9 组端点和 1281 组小 AP 比较。
+What this does NOT show: 没有消除实零点；不是对任意单一指数大模数都给相对误差。
+Inputs still missing for the target: 抽取全部素数幂均小的 p−1，再用 T 的必要下界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 对一个素数大因子的模数用均方。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-194
+Lane / sub-task / target: A / D-ARITH / one prime modulus
+Headline (one sentence): 小同余类内平均一个大素因子的误差显式节省 X 的固定幂。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (P4)，ξ=10^−6，X^ξ<ℓ≤X^(.5−ξ)，误差绝对值和≤X^(1−ξ/10)。
+Hypotheses / conditions (verbatim): P193 的 Q,X,B 及单位类 a。此步不需排除例外 f。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): WINDOWS.md (A4)–(A5)；P-NTAIL-193 记号。
+Proof location (section numbers of this report): SMOOTH.md §2
+Most fragile step: 固定 χ 的扭曲在两端先分开，均方只对素数导子；短变量用完整周期。
+Numerical checks done (what, code location, result): code/smooth_bounds.py 12756 项卷积，1281 个单模数比较，WINDOWS §1.4。
+What this does NOT show: 单项的误差可很大。
+Inputs still missing for the target: 需要把临近和超过 1/2 的因子一同控制。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 取两组指标和的线性组合计光滑及非光滑面板。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-195
+Lane / sub-task / target: A / D-ARITH / actual residual
+Headline (one sentence): 同一非例外同余类中有正比例 p 留在截点外，另有正比例 p 的两个真实阶共含大素数。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (P7) 的 S 至少 0.001 X/(φ(B) log X)，F 至少 0.48 X/(φ(B) log X)；S 全在 (C1)、(D8) 截点以外。
+Hypotheses / conditions (verbatim): P193 非例外 d，a=1 mod d 且 a=3 mod 4；β=.453，ξ=10^−6，S 要求 p−1 的每个素数幂因子 ≤ X^β；F 要求两个阶共含 ℓ>X^(.5+ξ)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-193、194、176 与 GROWTH §2、WINDOWS §2.1。
+Proof location (section numbers of this report): SMOOTH.md §§3.1–3.3
+Most fragile step: (P8) 的区间长度和常数，(P11) 补项，强制 d 与高次幂不可漏计。
+Numerical checks done (what, code location, result): code/smooth_bounds.py 用分数验证净余量 >.00156，39909 个惰性素数查 (P11)。
+What this does NOT show: 未证明 S 上真实的 H 通常足够大；没有任何上界可由 F 的充分数量直接搬给 S。
+Inputs still missing for the target: 所余素数的两阶分布。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用 (9) 的正项下界反推所需的真实阶。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-196
+Lane / sub-task / target: A / D-ARITH / necessary actual orders
+Headline (one sentence): T 在每个非例外小进程中都迫使截点外的正比例光滑素数有 H>p^.7734。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): T ⇒ (P13)–(P14)；(C6) ⇒ 同样限制。不同窗的归一化逆阶和平方可和。
+Hypotheses / conditions (verbatim): P195 的参数与面板。对重排版本要求支撑末轮原样有序计价，下界逐项 ≥1/(HH′)，总预算 ≤.044。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-195、177；8f548b4f R01/S1 §5 (9)，EXCESS §3。
+Proof location (section numbers of this report): SMOOTH.md §4
+Most fragile step: 对每个子面板数支撑位，不按总面板数；(C6) 包含整个真实光滑面板。
+Numerical checks done (what, code location, result): code/order_need.py 六窗 46523 项、端点与 Cauchy。
+What this does NOT show: 没有无条件证明大阶结论，也没把逐项下界误用到 (D8) 的新权。
+Inputs still missing for the target: 实际阶的大偏差及同轮相关的上界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 验证真实残余中阶的比例，再测试从小高度多项式能否排除大质量。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-197
+Lane / sub-task / target: A / D-ARITH / smooth panel
+Headline (one sentence): 在二十亿到四十亿全窗精确计阶，光滑面板 9185292 项全在 (C1) 外。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): SMOOTH §5.1 全表，45870088 个惰性素数，R=10927673；其中 H>(4·10^9)^.7734 的 10921422 项。
+Hypotheses / conditions (verbatim): X=2·10^9，y=X^.453；另三窗和 8 个 d 以收据为准；R 要求 D>300001，p>C(q,ν)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-176、195–196 定义，8f548b4f fibrekit。
+Proof location (section numbers of this report): SMOOTH.md §5.1
+Most fragile step: 截点整数比较和幂根下整，p 超过带符号 32 位。
+Numerical checks done (what, code location, result): code/smooth_panel.cpp、.py，全表 code/receipts/smooth4.csv；六窗独立对照。
+What this does NOT show: 在当前窗 H 大不代表远端足够大。
+Inputs still missing for the target: 同轮 pair 及跨窗项。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 对真实 R 使用 (Y5) 计算。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-198
+Lane / sub-task / target: A / D-CRIT / true (C6) labels
+Headline (one sentence): 四十亿末窗真实 R 的 (9) 外向上界 0.000091410891081696。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): SMOOTH §5.2 的 62529881841 个有序项，(K9) 上界 0.000152387968490856。
+Hypotheses / conditions (verbatim): P197 的 R，原 schedule C，含对角与异素数两方向。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-197、113–115、COMPRESS (K9)。
+Proof location (section numbers of this report): SMOOTH.md §5.2
+Most fragile step: 开方位宽，反演按第二端权的整数下上界分别算。
+Numerical checks done (what, code location, result): code/res_check.py，654 真+1 形式，845 逐项比较，旧五窗回归；收据 rays4.csv。
+What this does NOT show: 不是完整 (20,40] 亿的费用，也没含双前缀交叉项。
+Inputs still missing for the target: 剩余无限面板。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 补交叉项并比较真实低高度多项式可行性。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-199
+Lane / sub-task / target: A / D-ARITH / reciprocal interpolation
+Headline (one sentence): 有符号原生轨道和六边形支撑使小高度解同时受正负幂位置的消失限制。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (R1) 的面积最优性，(R2)–(R5) 对完整子群或原生轨道两型。
+Hypotheses / conditions (verbatim): p>5 真实惰性，L≥1，a 正奇且在采用原生轨道时与 D′ 互素；W=48k，系数、重数及位界按 §1.2。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-179 的计数思想；本节给独立证明。
+Proof location (section numbers of this report): RECIPROCAL.md §1
+Most fragile step: 符号不随求值点任意改；原生 Ramanujan 和保留独立行数；倒数由互反处理。
+Numerical checks done (what, code location, result): code/reciprocal_check.py 面积、格点、2353 个原生和、模幂根提升。
+What this does NOT show: 没有对未知尾部给上界，几何最优仅就所给支撑开销。
+Inputs still missing for the target: 检验真实剩余上的消失及非空性。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 应用于大阶的真实剩余集。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-200
+Lane / sub-task / target: A / D-ARITH / simultaneous zero values
+Headline (one sentence): 截点外且 H 大的真实光滑面板上有很多短解，但两种互反求值同时至少消失 112 阶。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): RECIPROCAL §2 四行同时消失阶下界为 66、123、121、112，各维数比例 >.032、.104、.063、.082。
+Hypotheses / conditions (verbatim): P197 末窗 R 及 S、S+，W=3·10^11，U=10^9，L=1；轨道、重数按表。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-197–199；有限输入 reciprocal.txt。
+Proof location (section numbers of this report): RECIPROCAL.md §2
+Most fragile step: 同一面板同时具有非零短解与两处高重数；不能用非空代替有非零求值。
+Numerical checks done (what, code location, result): code/reciprocal.cpp、reciprocal_check.py，整数全窗重算，654 小样本逐行比较。
+What this does NOT show: 不是对所有插值的否定，不是 H 很大会导致 (9) 超支。
+Inputs still missing for the target: 无限多真实剩余的同类检验。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 对所有小投影同时做有序平方和与插值的反向比较。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-201
+Lane / sub-task / target: A / D-ARITH / simultaneous projections
+Headline (one sentence): 每组任意远的对数二倍窗上，截点外同一真实面板对所有小奇次投影有定量质量下界。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (R7) 无条件；T 或 (C6) 下还可统一施加 H>(2X_j)^.7734 且 B≤.044。
+Hypotheses / conditions (verbatim): Q0≥10^8 整数，Y=Q0^11，Z=2^Y，每个奇 1≤L≤exp(Q0/100)。取所有 j∈[Y,2Y) 的真实光滑且 H>X_j^.49 者。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-193、195、196。
+Proof location (section numbers of this report): RECIPROCAL.md §3
+Most fragile step: 例外 f 在所有窗必须一致；可按 d|L 分开计数但面板不能依赖 d。
+Numerical checks done (what, code location, result): code/remote.py，108240 项投影关系，奇 L<300 的约数核对，端点。
+What this does NOT show: 未无条件证明整个光滑面板二阶价格小。
+Inputs still missing for the target: 检验是否低价也可令插值失效。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用大 top 的真实阶抽样，再与光滑面板同步计价。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-202
+Lane / sub-task / target: A / D-ARITH / low actual cost
+Headline (one sentence): 无须 T 就可在任意远处同时实现原 (9) 任意小和所有小投影的质量很大。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 同一实际高 top 子面板满足 (R10)，B≤Z^(−.0000005)，T_L≥Y² τ_f(L)/10。
+Hypotheses / conditions (verbatim): P201 的 Q0,Y,Z,K,L，P195 第二个面板 F，按 min(1,KD/M) 独立保留各个 p。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-195、201；8f548b4f R01/S1 §5 (9)。
+Proof location (section numbers of this report): RECIPROCAL.md §4
+Most fragile step: 同一抽样同时适用所有 L；跨窗要用两窗较大者的 q 下限；对角概率不是 π²。
+Numerical checks done (what, code location, result): code/remote.py，14291 个标签、47038 对、64 个约数矩形。
+What this does NOT show: 这组 p 在点态截点内，没有给出截点外真实面板无条件低价。
+Inputs still missing for the target: 判断小高度解在远端同时消失的强度。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 按总投影质量定尺度并量化非空性。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-203
+Lane / sub-task / target: A / D-ARITH / remote signed auxiliary polynomials
+Headline (one sentence): 对任意远的真实剩余或极低价集，给定小奇次投影的非零短解仍会在许多正负幂处同时高重消失。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (R14) 和维数 >N/6；T 或 (C6) 还推出两种要求同时成立的 §5.1 版本。
+Hypotheses / conditions (verbatim): P201 或 P202 面板，s=Z^8，W、U、m_p 按 §5；原生版只要求与所有 D′ 互素的奇 a。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-199、201–202、196。
+Proof location (section numbers of this report): RECIPROCAL.md §§5、5.1
+Most fragile step: 不同 L 用同一组 p 但约束和解空间各自独立。更大的 L 可为空。
+Numerical checks done (what, code location, result): code/remote.py 九组位宽和取整检查，P200 的实际原生面板。
+What this does NOT show: 不能否定其它次数、高度、插值或切向独立性；不能证明尾部收敛。
+Inputs still missing for the target: 对真正 (Y3) 的原生算术上界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 改看有效标准假设是否能单独核实实际大阶前提，或别的全局输入。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-204
+Lane / sub-task / target: A / D-CRIT / conditional residual prefix
+Headline (one sentence): 双前缀并四十亿末窗中全部截点外素数，含交叉上界为 0.005178761399875227。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (P15) 两个区间含 378364595177 个有序同轮项；A,R 两方向 178516211314 项。
+Hypotheses / conditions (verbatim): P115 的 A_* 与 P197 的 R，原 schedule C、1/H。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-115、177、197–198。
+Proof location (section numbers of this report): SMOOTH.md §5.3
+Most fragile step: 原生 D 窗的两颗素数都需对新 R 计两方向；区间相减用对立端点。
+Numerical checks done (what, code location, result): code/merge4.cpp、price4.py、收据 mres4.csv；102368 个补充项直接用分数核算。
+What this does NOT show: 仍有 p>4·10^9 且在截点外的真实无限剩余未计。
+Inputs still missing for the target: (C6) 的剩余算术上界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 独立对原 T 所需的完整四十亿前缀重放。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-205
+Lane / sub-task / target: A / N-COND / Kummer family
+Headline (one sentence): 两个可变根指数的域有归一化后仅随次数对数增长的显式纵带估计。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (F1)–(F4)；特别 |(s−1)ζ_K(s)|≤(1000d)^(3d)|s+3|^(2d+2) 在 −1≤Re s≤2。
+Hypotheses / conditions (verbatim): m≥3 奇，a,b|m，K=Q(ζ_m,9^(1/a),25^(1/b))，取正实根。无 GRH 假设。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-98 (Z1)–(Z2)、100 (Z9)，本篇给出所需理想及全带延拓证明。
+Proof location (section numbers of this report): SPLITTING.md §§1.1–1.4
+Most fragile step: 迹对偶体积中 2 的幂、对数基本域和归一化常数；单位高度不进入最终界。
+Numerical checks done (what, code location, result): code/splitting.py，38 个迹行列式、28970 组局部次数、1778 组直接数根、Gaussian 与 Jacobian。
+What this does NOT show: 尚未估计零点的水平距离。
+Inputs still missing for the target: 精确 GRH 下的有效分裂质数计数。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在半径 3/2 的无零开圆盘上估对数导数。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-206
+Lane / sub-task / target: A / N-COND / splitting upper bound
+Headline (one sentence): 只用明确的 Dedekind GRH 可同时约束两个半指数的因子和 M 的任意附加奇倍数。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (F6) 的对数素数计数 ≤4X/(abφ(m))+10^6√X(log X)^3。
+Hypotheses / conditions (verbatim): log X≥10^5，3≤m≤X 奇，a,b|m。对每个正整数三元组 (m,u,v) 满足 u|m、v|m，取 ζ_m=exp(2πi/m) 和正实根。数域 Q(ζ_m,9^(1/u),25^(1/v)) 及 Q(i,ζ_m,9^(1/u),25^(1/v)) 的 Dedekind zeta 函数所有 0<Re s<1 的零点均有 Re s=1/2。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-205、193 §1.3；假设同 INPUTS §2。
+Proof location (section numbers of this report): SPLITTING.md §2
+Most fragile step: 开盘半径差 1/V，移线的留数除域次数，素数幂按正项保留。
+Numerical checks done (what, code location, result): code/splitting.py 100 个高度与次数端点，P205 局部测试。
+What this does NOT show: 绝对误差可以远大于主项，未从 GRH 推出 T。
+Inputs still missing for the target: 将联合计数用于完整 (9)，包括同轮稀疏例外。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 分离大阶区间，给出剩余输入的计数范围。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-207
+Lane / sub-task / target: A / N-COND / necessary orders
+Headline (one sentence): 明示标准 GRH 推出 (P13) 的加强版，还使同一真实截点外光滑面板有极小的原价。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (F8) 对每个 d0，(F9) 对非例外 d0；(F11) 对合并面板，投影和极小 B 同时成立。
+Hypotheses / conditions (verbatim): P193 的 Q,X,d0；K0=exp(Q/100)，ρ=10^−8。对每个正整数三元组 (m,u,v) 满足 u|m、v|m，取 ζ_m=exp(2πi/m) 和正实根。数域 Q(ζ_m,9^(1/u),25^(1/v)) 及 Q(i,ζ_m,9^(1/u),25^(1/v)) 的 Dedekind zeta 函数所有 0<Re s<1 的零点均有 Re s=1/2。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-193–196、201–203、206。
+Proof location (section numbers of this report): SPLITTING.md §§3.1–3.2
+Most fragile step: 多个 m,a,b 的分裂误差相加；漏出中段的素因子在窄窗内须恢复同余条件，跨窗按最大 q 下限。
+Numerical checks done (what, code location, result): code/coindex.py 26400 个门槛和 20847 组实际整除；code/remote.py 约数和。
+What this does NOT show: 只给出必要条件，不排除剩余低阶对预算的破坏。
+Inputs still missing for the target: 原 T 的群体算术输入及稀薄例外控制。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 保留交叉价格，量化能从原 T 中消去的大阶区间。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-208
+Lane / sub-task / target: A / D-CRIT / exact first four billion
+Headline (one sentence): 原 T 在四十亿素数窗加 D≤300001 的完整双前缀上费用至多 0.005181480011749123。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): SMOOTH §5.4 全表，94650316+2 个标签，400820689020 个有序项；(K9) 上界 .007222594158758441。
+Hypotheses / conditions (verbatim): 10^7<p≤4·10^9 或 p>4·10^9 且 D≤300001，全部惰性，schedule C、1/H，不用 (C1)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-113–115、198、204；8f548b4f fibrekit。
+Proof location (section numbers of this report): SMOOTH.md §5.4
+Most fragile step: 额外两个素数及区间外取整；原生表的完备性沿用 HEIGHT、COMPRESS。
+Numerical checks done (what, code location, result): 完整位图与 542500144 个删因子检验，6058 个小素数逐项比对，full4.csv、audit4.csv；费用算法本身未获独立全量重算。
+What this does NOT show: 未控制任意大的 p 与 D。
+Inputs still missing for the target: 完整无穷输入。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 更新精确输入并按阶的半指数作解析消元。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-209
+Lane / sub-task / target: A / D-ARITH / top and index
+Headline (one sentence): 完整二阶和可由保留 1/q 的单行权控制，而较大半指数的一个因子必落入 [A,Aq]。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (W3)、(W4)；A=min(M/h,M/g)，B 为较大者，C=gcd(A,B)。
+Hypotheses / conditions (verbatim): X≥4，U 为 (X,2X] 的任意有限惰性 p>5，原 schedule C 及 1/H。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-113、GROWTH (G2)、8f548b4f R01/S1 (9)。
+Proof location (section numbers of this report): WEIGHTED.md §1
+Most fragile step: 用 C 起步而非把较大半指数的全部因子误当作 ≤q；对称化不能丢项。
+Numerical checks done (what, code location, result): code/weighted.py 6127 个标签，145 个严格较大因子，33437 个有序项。
+What this does NOT show: 本身没有给 (W3) 单行权的分布。
+Inputs still missing for the target: 含约数权和额外同余的 (F6) 求和。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 以 (W4) 控误差，以 (W3) 处理所有同轮对。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-210
+Lane / sub-task / target: A / D-CRIT / Gram bound prefix
+Headline (one sentence): 按半指数三组计算 E，原始双前缀 E≤.027436163224336。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): WEIGHTED §2 六块及合计；组 2 的 17731 项自身已超过该正定上包络的 43%。
+Hypotheses / conditions (verbatim): P208 的 A4,*，分组按各自 X=2^floorlog2 p 的 A=M/H 分界 X^(1/8)、X^(1/5)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-208–209，SHAPES (Y3) 的 j(d)。
+Proof location (section numbers of this report): WEIGHTED.md §2
+Most fragile step: 正定价格按有序项计，异组两方向必须补齐且额外两颗不在 32 位记录内。
+Numerical checks done (what, code location, result): code/psd4.cpp、psd4.py 全量 649446098 个约数项，六窗逐项分数对照。
+What this does NOT show: 比例仅指上包络，不能据此断言原价超限。
+Inputs still missing for the target: 远端的 E 或原价上界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 对接显式高度型剩余输入。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-211
+Lane / sub-task / target: A / D-ARITH / four billion interface
+Headline (one sentence): 更新 Y7 后，原价、K2 或 E 的三种实际算术假设分别足以推出 T。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (W5) ⇒ T，另两条件各自蕴涵 (W5)；真计数及精确前缀余量的 (W5) 等价于 T。
+Hypotheses / conditions (verbatim): 任一：对所有 N≥1，v_N=1_{300001<[h,g]≤N} b_4000000000(h,g) 取 (H1)–(H3) 或真实计数，要求 Y(v_N)+2ΣL_A4,*(x)v_N(x)≤.038818519988250877，或 D(v_N)≤.016792553561，或 E(v_N)≤.008420117508。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-113、116、208–210。
+Proof location (section numbers of this report): WEIGHTED.md §2.1
+Most fragile step: 不能用原 (9) 直接作两段 Cauchy，须逐项有正定上包络。
+Numerical checks done (what, code location, result): code/psd4.py 以分数检验三个门槛和两个正定余项。
+What this does NOT show: 没有闭合穷尽高度的实际全和。
+Inputs still missing for the target: 无穷输入 S4 或其替代。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在 (W1) 左边直接使用实际半指数信息。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-212
+Lane / sub-task / target: A / 双指数和 / N-COND
+Headline (one sentence): 在逐字 GRH 下，单个长轴足够大的全部真实标签在 (9) 的正定上包络中有统一有效的无穷预算。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 整数 k≥100，λ=1/8−1/k，L=2^(6k+26)，j₀=2L^16。各 j≥j₀ 的 X=2^j 窗内取 M/H≤X^λ 的全部惰性素数，单窗 E≤(log X)^−80，全并 E≤j₀^−60。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 (m,u,v) 满足 u|m、v|m，取 ζ_m=exp(2πi/m) 和正实根。数域 Q(ζ_m,9^(1/u),25^(1/v)) 及 Q(i,ζ_m,9^(1/u),25^(1/v)) 的 Dedekind zeta 函数所有 0<Re s<1 的零点均有 Re s=1/2。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-206,209；8f548b4f0b8222cc48808a6609aefc6d57b082e7 R01/S1 (9)。
+Proof location (section numbers of this report): WEIGHTED.md §§3.1–3.4 (W6)–(W10)。
+Most fragile step: 对同一组 a,b,c,d 先取 min，主项与误差分用两端。d 必须整除 M/(lc)。
+Numerical checks done (what, code location, result): code/weighted.py 的 27018 组分块，25580 组整数阶型和 5 组大参数。
+What this does NOT show: 不含全体短轴区或 4·10^9 到 j₀ 的桥段。
+Inputs still missing for the target: GRH 及剩余原价和交叉项。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 合并已知双前缀，隔离全余集。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-213
+Lane / sub-task / target: A / 第 21 层等阶 / D-ARITH
+Headline (one sentence): g₂₁ 的第七个已算方向 −8 无公因子。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (D3) k=21, j=−8 的 N 为 4540828396 bits，gcd(N,M_+)=1。
+Hypotheses / conditions (verbatim): 按 §9.2 的模数和符号。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-132,151,167,175,192；TOWER_DATA.md §6。
+Proof location (section numbers of this report): TOWER_DATA.md §9.2。
+Most fragile step: 区分负标签和 M_+ 的正号。
+Numerical checks done (what, code location, result): code/ninth.cpp 单支精确 GMP，code/ninth_check.py 对照 9960 组小例与大层指纹，总 125 行通过。
+What this does NOT show: 尚有 8、5 两支，且不在相邻 k 间外推。
+Inputs still missing for the target: 全层及一般阶预算。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 算 8 支。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-214
+Lane / sub-task / target: A / 加权二阶项 / N-COND
+Headline (one sentence): 在相同 GRH 与起点下，全部已划去项的正定费用可再乘 top 的平方根。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): W6 的范围和常数不动，将 E 换为 E_{1/2}，单窗和全并仍成立。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 (m,u,v) 满足 u|m、v|m，取 ζ_m=exp(2πi/m) 和正实根。数域 Q(ζ_m,9^(1/u),25^(1/v)) 及 Q(i,ζ_m,9^(1/u),25^(1/v)) 的 Dedekind zeta 函数所有 0<Re s<1 的零点均有 Re s=1/2。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-206,209,212。
+Proof location (section numbers of this report): WEIGHTED.md §4 (W11)–(W12)。
+Most fragile step: 停止点低于 A 时，主项必须用 ab 而不是继续假设 a≤b。
+Numerical checks done (what, code location, result): code/weighted.py 平衡区间和主项 102061 组。
+What this does NOT show: 未证明跨余集的原价小。
+Inputs still missing for the target: 余集同轮加权能量。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 把两侧权重分开。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-NTAIL-215
+Lane / sub-task / target: A / 剩余 gcd 输入 / N-COND
+Headline (one sentence): 原价只空出 10^−18，可让剩余集合以 q^−1/2 付一个很宽的附加能量条件。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 在下列假设下 T 成立。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 (m,u,v) 满足 u|m、v|m，取 ζ_m=exp(2πi/m) 和正实根。数域 Q(ζ_m,9^(1/u),25^(1/v)) 及 Q(i,ζ_m,9^(1/u),25^(1/v)) 的 Dedekind zeta 函数所有 0<Re s<1 的零点均有 Re s=1/2。 固定 k≥100 整数，按 W13 取剔除 U_j 的真重数 b*_N。对每个 N≥1，Y(b*_N)+2∑L_{A4,*}(x)b*_N(x)≤0.038818519988250876，且 E_{−1/2}(b*_N)≤j₀^40。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-NTAIL-208–212,214。
+Proof location (section numbers of this report): WEIGHTED.md §4.1 (W13)。
+Most fragile step: 对完整有限面板取足够大 N，不把 U_j 测试作用到因子高度。
+Numerical checks done (what, code location, result): code/weighted.py 以精确有理数核对 10^−18、两条能量门槛。
+What this does NOT show: 不证明 W13；GRH 没有在此替代余集命题。
+Inputs still missing for the target: 显式桥段和大指数区 (W13)。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 将非零目标的第一矩信息用入余集计费。
+=== END CARD ===
+```

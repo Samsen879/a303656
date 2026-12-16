@@ -1,4 +1,5 @@
 // Here: mkdir -p .work && TMPDIR="$PWD/.work" g++ -O3 -std=c++17 -Wall -Wextra code/raydata.cpp -o .work/raydata && timeout 1600 .work/raydata 10000000 2000000000 .work/rays2b.bin
+// Additional window: timeout 1600 .work/raydata 2000000000 4000000000 .work/upper4.bin
 #define ORDERS_LIBRARY
 #include "exterior.cpp"
 #include <fstream>
@@ -32,7 +33,7 @@ struct Factorization{
 int main(int argc,char**argv){
     if(argc!=4)throw invalid_argument("lo hi bin");
     u32 Y=stoul(argv[1]),hi=stoul(argv[2]);
-    check(Y%4==0&&Y>=4&&Y<hi&&hi%4==0&&hi<=2000000000&&Y>hi/Y);
+    check(Y%4==0&&Y>=4&&Y<hi&&hi%4==0&&hi<=4000000000u&&Y>hi/Y);
     rlimit lim{912ull<<20,912ull<<20};check(!setrlimit(RLIMIT_AS,&lim));
     auto start=chrono::steady_clock::now();
     auto sec=[&](){return chrono::duration<double>(chrono::steady_clock::now()-start).count();};
