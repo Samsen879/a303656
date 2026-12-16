@@ -289,3 +289,17 @@ done
 python3 -I -B -S code/ninth_check.py code/receipts/ninth14.csv code/receipts/ninth18.csv .work/ninth21-1.csv .work/ninth211.csv
 python3 -I -B -S code/offdiag_check.py code/receipts/offdiag15.csv .work/offdiag21-3.csv .work/offdiag213.csv
 ```
+
+### 9.2 等阶其余七支
+
+每行的次数、$R$ 和指纹均按 §9.1，公式均为 (D3)。标签 47 表示合并的两个方向。各行仍要用单独的 GMP gcd 重放。可对每个已列标签分别令 `j=-47` 等，按下列命令重算。
+
+```sh
+timeout 6950 .work/ninth "$j" 21 > ".work/ninth21$j.csv"
+cmp ".work/ninth21$j.csv" "code/receipts/ninth21$j.csv"
+python3 -I -B -S code/ninth_check.py code/receipts/ninth14.csv code/receipts/ninth18.csv code/receipts/ninth21*.csv
+```
+
+|P-NTAIL（FINITE COMPUTATION）|标签|bits|gcd|$N$ 指纹|$R$ 指纹|墙钟秒|峰值 KiB|
+|---|---:|---:|---:|---:|---:|---:|---:|
+|151|−47|5397375108|1|185325121|841167241|4884.12|6297704|
