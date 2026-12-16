@@ -62,3 +62,34 @@ timeout 480 .work/antichain 12345 -1 1 10000000 >.work/anti12345.csv
 cmp .work/anti_small.csv code/receipts/anti_small.csv
 timeout 480 python3 -I -B -S code/antichain.py code/receipts/anti_small.csv
 ```
+
+## 3. 完整长轴窗 $H\le100001$（P-NTAIL-407 · FINITE COMPUTATION）
+
+仍以 $Y=10^7$ 起算，对素数无上限。依 (A1) 取 $N=100001$，四组的大整数 gcd 及除去小素数的结果见 [anti100001.csv](code/receipts/anti100001.csv)，SHA-256 为 `24409aaac7949211631406dd436144c1f4a328b20f100f1f6ea208847b1694c2`。位数和模指纹的含义见 §1.1。下表最后两列是本次四次独立执行的墙钟秒数和峰值 KiB。
+
+|$(s,t)$|极大元个数|不同大素因子|其中惰性|最大大素因子|秒|KiB|
+|---|---:|---:|---:|---:|---:|---:|
+|$-,-$|26667|43|22|1404310909|2246.18|3424300|
+|$-,+$|33334|86|43|2094938071|3704.12|4235264|
+|$+,-$|22858|15|12|368385827|1555.65|2517160|
+|$+,+$|26667|16|9|282696251|2147.27|3076316|
+
+共有 **86** 个不同惰性素数，其中 23 个等阶、49 个 $H<D$，最大 $D=184192913$，43 个 $D>300001$。最大素数为 $2094938071$，两阶依次是 $22873,18957$。72 个非空轮，86 个对角和 36 个有序异素数项。取 schedule C、$1/H$ 和原 (9) 有
+$$
+      33857650981270\le10^{18} B\le33857650981271 .
+$$
+此为子面板单独计价。这 86 个标号全部已含于 [SMOOTH §5.4](SMOOTH.md) 的 $A_4$。因此可在 $A_{4,*}$ 余集的每条算术条件中再限 $H>100001$，原门槛和交叉项一概不变，无须重复支付上述数值。该截断在读取 targets 以前完成，不以截面推高位。
+
+按 §2.1 编译，四支顺序单独重放。每支完成后再运行下一支。重算表之前，§2.1 的小窗收据已在本目录。最后一个命令约一分钟，核小素数筛、极大元覆盖、两份积及整个 gcd 的位数和模指纹、全部余因子分解的乘回、试除、真实阶及精确有理费用。确认没有余因子遗漏仍需前面的大整数 gcd。
+
+```sh
+for s in -1 1; do for t in -1 1; do
+  timeout 6950 .work/antichain 100001 "$s" "$t" 10000000 >".work/anti100001_${s}_$t.csv"
+done; done
+{ head -1 .work/anti100001_-1_-1.csv
+  for f in .work/anti100001_*.csv; do tail -1 "$f"; done
+} >.work/anti100001.csv
+cmp .work/anti100001.csv code/receipts/anti100001.csv
+sha256sum code/receipts/anti100001.csv
+timeout 480 python3 -I -B -S code/antichain.py code/receipts/anti*.csv
+```
