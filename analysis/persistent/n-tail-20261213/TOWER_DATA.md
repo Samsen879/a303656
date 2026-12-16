@@ -99,4 +99,109 @@ f3ec52e97e3b4e8051a21c283d0354115188f8a6a60dfd10397c865c33967423  .work/minus20.
 ```
 
 **计算范围。** 第 21 层同一 signed 方法的模数长度增至约三倍。即使单独分解
-$M_-=(3^n+1-3^{(n+1)/2})(3^n+1+3^{(n+1)/2})$，每一因子的长度仍是本次单项的约 1.5 倍，按内存线性估计超过 9 GiB，且不涵盖 $M_+$。没有启动。
+$M_-=(3^n+1-3^{(n+1)/2})(3^n+1+3^{(n+1)/2})$，每一因子的长度仍是本次单项的约 1.5 倍，按内存线性估计超过 9 GiB，且不涵盖 $M_+$。未启动这一版的第 21 层。下节改了内存算法。
+
+## 5. 只取惰性所需的三个显式整数（P-NTAIL-59 · PROVED）
+
+沿用 §2 的 $n=3^{k-1},X=3^n,V=25^n$，$k\ge1$。为避免混号，本节的下标 $j$ 表示 $M_-$ 内的分支或较低的 $h$，不再表示 §2 的 $M_\pm$。令
+$$
+ A_j=X+1+j\,3^{(n+1)/2},\quad j\in\{-1,0,1\},
+$$
+$$
+ F_{\pm1}=V^3-1,\quad F_0=V^2+V+1,\quad
+ T_j=\gcd(A_j,F_j),\qquad
+ t_j=\begin{cases}\gcd(T_j,F_0)& j\ne0,\\1&j=0.\end{cases}
+$$
+写 $m^-$ 为正整数 $m$ 的全部惰性素因子幂之积。则
+$$
+   Q_k^-=(T_{-1}T_1T_0)^-,\qquad g_k^-=(t_{-1}t_1)^-.           \tag{D2}
+$$
+每个 $T_j$ 整除 $Q_k$，但右端一般不能无条件去掉惰性筛来取全部 $Q_k$。
+
+**证明。** $A_{-1}A_1=(X+1)^2-3X=M_-$。两因子为奇数且皆为 1 模 3，差为 3 的幂乘 2，故互素，允许 $k=1$ 时 $A_{-1}=1$。§2 的 $C_-=T_{-1}T_1$，等阶部分 $e_-=t_{-1}t_1$。$A_0=X+1$ 整除 $M_0$，故 $T_0\mid C_0$。因 $F_0$ 为奇数，$X-1$ 与 $X+1$ 在其中无交。对任何惰性 $p\mid C_0$，由 [TOWER.md (9)](TOWER.md)，$-3$ 与 9 的阶相同，均整除 $n$，故 $p\mid X+1$ 且 $p\nmid X-1$。这样 $T_0$ 含 $C_0$ 的全部惰性素幂。$C_+$ 无惰性，(D1) 至此给出 (D2)。所有论证处理完整整数重数，未假定某个方向上两阶相同。
+
+### 5.1 分块带余除法
+
+设基数 $\beta=2^{\rm GMP\_NUMB\_BITS}$，正模数 $M=A_j$ 有 $l$ 个 limbs，$w=\lceil l/5\rceil$。大整数 $H\ge0$ 的使用长度为 $a$。若 $a<l$，已经约化。否则取 $r=\max(0,a-l-w)$，将 $H=U\beta^r+W$ 的高段 $U$ 改为 $U\bmod M$，保持 $0\le W<\beta^r$ 不变。差为 $M$ 的倍数。若 $r>0$，新长度至多 $a-w$；若 $r=0$，结果在 $[0,M)$。每步只让 GMP 对至多 $l+w$ 个 limbs 做模运算。每次覆盖高段后重新去除前导零，包括新高段为 0 的情形。
+
+`code/split21.cpp` 先约化 $5^n$，再平方约化得到 $\bar V$。$j=0$ 时直接约化 $\bar V^2+\bar V+1$，其余两支先约化 $\bar V^2$，再乘 $\bar V$ 减 1 并约化。最后一次乘法前释放 $M$，之后同式重建；若乘积为零，改取 $M-1$。每步只操作完整非负整数。最后以 `gcd(M,R)` 得到 $T_j$，$R$ 是相应的 $F_j\bmod M$。$j\ne0$ 时再以 $T_j$ 为模计算 $t_j$。超过程序规定的输出长度会报错退出，不作截尾或跳过。受限环境中的地址空间和时间只用来决定能否完成计算，不进入整除证明。
+
+### 5.2 小层验证
+
+从本目录运行，Python 3.12 标准库、GCC 和 GMP。`check` 先核对 3630 个含边界的随机和构造输入，再对 $1\le k\le15$ 的三个 $j$ 逐个以完整 $F_j$ 直接检查 $R,T_j,t_j$。另重放 $k=19,j=-1$，用时 412.80 s、835764 KiB。Python 对这 46 行均用 §1 的 $Q_k$ 与 $A_j$ 取 gcd 交叉核对 $T_j$，另在 $k\le12$ 用完整整数直算。检查 `bits,Mmod,Rmod` 中最后一项只对 $k\le12$ 做独立 Python 重算。大层的短指纹不能取代原始大整数 gcd。
+
+```sh
+mkdir -p .work
+export TMPDIR="$PWD/.work"
+g++ -O3 -std=c++17 -Wall -Wextra code/split21.cpp -lgmpxx -lgmp -o .work/split
+timeout 450 .work/split check 15 > .work/split15.csv
+timeout 1100 .work/split -1 19 > .work/split19.csv
+cmp .work/split15.csv code/receipts/split15.csv
+cmp .work/split19.csv code/receipts/split19.csv
+python3 -I -B code/split_check.py .work/split15.csv .work/split19.csv
+```
+
+## 6. 分裂的等阶部分用九个整数（P-NTAIL-66 · PROVED）
+
+为把 $g_k^-$ 的计算延伸到整个 $g_k$，取 $k\ge2$，令 $m=3^{k-2}$，$U=3^m,W=5^m$。沿用 §2 的
+$$
+ M_+=U^6+U^3+1,\qquad F=\Phi_{3^k}(25)=W^{12}+W^6+1,\qquad
+ e_+=\gcd(M_+,F).
+$$
+这里 $g_k=t_{-1}t_1e_+$，该等式不筛惰性。对 $\varepsilon=\pm1$，定义九个正模数
+$$
+ \begin{array}{c|c}
+   a& N_a\\ \hline
+   \varepsilon & W-\varepsilon U\\
+   47\varepsilon & W^2+\varepsilon U W+U^2\\
+   2\varepsilon & U^2-\varepsilon W\\
+   8\varepsilon & UW-\varepsilon\\
+   5 & W^2-U
+ \end{array}
+$$
+其中 47 只是表示方向 4、7 放在一项内，5 只列一次。则
+$$
+             e_+=\prod_a \gcd(M_+,N_a)                        \tag{D3}
+$$
+且九个 gcd 两两互素。各 $N_a$ 位数由 $5^m,25^m,9^m,15^m,25^m$ 的主项控制。相比直接构造 $M_+$，每个方向只需对较短的单个 $N_a$ 取余。
+
+**证明。** 任取 $p^b\mid M_+$，$b\ge1$。$p\ne2,3$，$U$ 为单位，$U^9=1$，$U^3\bmod p$ 是非平凡三次根。故 $U$ 模 $p$ 阶为 9。模 $p^b$ 的全体九次单位根恰为 $U^a$，$0\le a<9$。九个剩余类模 $p$ 已不同；给定一个模 $p$ 的根，模 $p^b$ 至多一个提升，因两个提升之比的九次幂为 1，且几何和模 $p$ 为 9。十八次根同理是 $\pm U^a$。
+
+$p^b\mid F$ 当且仅当 $W=\varepsilon U^a\bmod p^b$，其中 $\gcd(a,9)=1$。正向用 $(W^6-1)F=W^{18}-1$，若 $W^6=1\bmod p$ 则 $F=3\bmod p$，不可能。反向 $W^6-1$ 是单位。方向 $a=1,2,8$ 分别等价于 $N_\varepsilon,N_{2\varepsilon},N_{8\varepsilon}$ 为零。$a=5$ 的两个符号等价于 $W^2=U$，因为 $(U^5)^2=U$ 且两个平方根模 $p$ 互异。剩余 $a=4,7$ 恰好是 $W/(\varepsilon U)$ 为非平凡三次根，对应 $N_{47\varepsilon}=0$。这些条件在模 $p$ 上已经互斥，且对每个 $b$ 成立，得到 (D3) 及整幂分离。这个方法是 [DEGREE.md §4](DEGREE.md) 按模 9 方向分组时，再利用 $h_p=3^k$ 的特殊化简。
+
+**校验。** `code/ninth.cpp` 复用 §5 的分块取余。先将 $3^{3m}$ 模 $N_a$ 约化到 $x$，再约化 $x^2+x+1$，最后求 gcd。输入标签是表的 $a$ 列。`check` 另用完整整数验证每个余数、gcd、乘积和互素。`code/ninth_check.py` 在 9900 组 $U=3,6,\ldots,300$、$W=2,\ldots,100$ 上直接验证恒等式，另用 $p=19$ 和 $b=1,2,3,5,7$ 构造 60 组测试使各个方向都取得已知素数幂。构造对 $U$ 同时要求 $3\mid U$ 和 $U\equiv4^{19^{b-1}}\bmod19^b$，实际核对准确阶后才使用。人工样本只检验多项式恒等式。
+
+真实 $2\le k\le14$ 共 117 项中，唯一非单位是 $k=3,a=47$ 的 109。$k=18,a=47$ 再得 1，约 81.73 s、244360 KiB。Python 对 $k\le11$ 再用完整 $M_+$ 复核，对大层用 §1 结果、$N_a$ 的位数及模 $10^9+7$ 指纹交叉验证。位数检查在 $m\ge400$ 时以 $2(3/5)^m<2^{-96}$ 包住主项相对误差，计算整数幂的高 160 位外包区间，方法同 DEGREE.md §3。
+
+```sh
+mkdir -p .work
+export TMPDIR="$PWD/.work"
+g++ -O3 -std=c++17 -Wall -Wextra code/ninth.cpp -lgmpxx -lgmp -o .work/ninth
+timeout 260 .work/ninth check 14 > .work/ninth14.csv
+timeout 450 .work/ninth 47 18 > .work/ninth18.csv
+cmp .work/ninth14.csv code/receipts/ninth14.csv
+cmp .work/ninth18.csv code/receipts/ninth18.csv
+python3 -I -B code/ninth_check.py .work/ninth14.csv .work/ninth18.csv
+```
+
+## 7. 第 21 层的惰性部分
+
+### 7.1 等阶和第一轴满阶（P-NTAIL-88 · FINITE COMPUTATION）
+
+按 §5 的记号，$k=21,\ n=3^{20}=3486784401$。两支完整整数运算均得
+$$
+           T_{-1}=T_1=t_{-1}=t_1=1 .
+$$
+所以 $g_{21}^-=1$。更一般地无惰性素数同时满足 $h_p=3^{21},\ g_p\mid3^{21}$。确实此时 $-3$ 有阶 $3^{21}$，该素数必在 $M_-=A_{-1}A_1$ 及 $V^3-1$ 的交中。两个 $A_j$ 均为 5526422524 bits。仍须另查 $h_p\mid3^{20},\ g_p=3^{21}$，以及求完整 $g_{21}$ 时的 (D3)。本结论无素数大小限制。
+
+沿用 §5 的编译结果，依次重放，下面的两次计时分别为 5420.62 s、5993.19 s，峰值 7089024、7089088 KiB。
+
+```sh
+timeout 7000 .work/split -1 21 > .work/split21m.csv
+timeout 7000 .work/split 1 21 > .work/split21p.csv
+cmp .work/split21m.csv code/receipts/split21m.csv
+cmp .work/split21p.csv code/receipts/split21p.csv
+python3 -I -B code/split_check.py code/receipts/split15.csv code/receipts/split19.csv .work/split21m.csv .work/split21p.csv
+```
+
+短收据逐字 SHA-256 为 `518ed2255972a53e25181794eae5c0629d1e8a064773abfd4389b27bf0e0d22c` 及 `0c206d6d5f292edcf544d19ac40056bedf38aadea293c3ac315662324742c938`。两次的模数和余数在模 $10^9+7$ 下分别为 $(120878083,425589680)$ 及 $(103262597,699279681)$。`split_check.py` 通过 48 行，21 层只独立算模数长度与指纹，余数和 gcd 的正确性仍须重放 GMP。
