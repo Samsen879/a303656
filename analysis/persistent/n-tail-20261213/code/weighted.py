@@ -31,6 +31,8 @@ def schur():
             x=Cell(*fk.periods(p));q=x.ell
             M=(p-1)//2;A,B=sorted((M//x.h,M//x.g))
             n+=1
+            # Real lower endpoint X=p-1/2, including the loss from p-1.
+            assert F(1,x.H)<F(7*A,3)/F(2*p-1,2)
             b=divisor(A,B,q)
             assert B%b==0 and M%lcm(A,b)==0 and F(1,q)<=F(A,b)
             if b!=A:cases+=1
@@ -47,6 +49,7 @@ def schur():
                     price+=p;moment+=1
                 assert h*q<=(1+j)*X*len(divisors(m))**2
         assert price<=8*(1+j)*z/X
+    assert F(7,3)**2*F(4,3)<8
     print('orders/strict divisors/E pairs',n,cases,moment)
 
 
