@@ -112,6 +112,7 @@ void certificate(const Logs& h,long D) {
         <<mpz_fdiv_ui(a.get_mpz_t(),1000000007)<<" "<<mpz_fdiv_ui(b.get_mpz_t(),1000000007)<<endl;
 }
 
+#ifndef A303656_USE_GAP_UTILITIES
 int main(int argc,char** argv) {
     if(argc!=3) throw invalid_argument("A_start D_last");
     rlimit cap={2750ul<<20,2750ul<<20};
@@ -131,3 +132,4 @@ int main(int argc,char** argv) {
     rusage r{};getrusage(RUSAGE_SELF,&r);
     cerr<<"last A "<<A<<" time "<<elapsed()<<" peak_KiB "<<r.ru_maxrss<<endl;
 }
+#endif

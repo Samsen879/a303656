@@ -205,3 +205,87 @@ python3 -I -B code/split_check.py code/receipts/split15.csv code/receipts/split1
 ```
 
 短收据逐字 SHA-256 为 `518ed2255972a53e25181794eae5c0629d1e8a064773abfd4389b27bf0e0d22c` 及 `0c206d6d5f292edcf544d19ac40056bedf38aadea293c3ac315662324742c938`。两次的模数和余数在模 $10^9+7$ 下分别为 $(120878083,425589680)$ 及 $(103262597,699279681)$。`split_check.py` 通过 48 行，21 层只独立算模数长度与指纹，余数和 gcd 的正确性仍须重放 GMP。
+
+### 7.2 补齐全部异阶惰性项（P-NTAIL-107 · FINITE COMPUTATION）
+
+仍取 $n=3^{20}$，$A_0=3^n+1$ 为 5526422524 bits。计算
+$$
+             T_0=\gcd(3^n+1,25^{2n}+25^n+1)=1 .
+$$
+由 (D2) 和 §7.1，$Q_{21}^-=1$，包括 $h_p\mid 3^{20},g_p=3^{21}$ 的惰性部分。与 §§1–4 合并，
+$$
+    \sum_{\substack{p>10^7\ {\rm inert}\\D_p\mid 3^{21}}}\frac1{H_p}
+        =3^{-16}+3^{-17}=\frac4{129140163}.
+$$
+其中恰有 $86093443,258280327$，第二个是异阶。此处未检查 $C_0/T_0$ 和 $C_+$ 的分裂部分。用 §5 的编译结果，接在 §7.1 之后运行
+
+```sh
+timeout 7000 .work/split 0 21 > .work/split21z.csv
+cmp .work/split21z.csv code/receipts/split21z.csv
+python3 -I -B code/split_check.py code/receipts/split15.csv code/receipts/split19.csv .work/split21m.csv .work/split21p.csv .work/split21z.csv
+```
+
+实测 4689.73 s，峰值 7089120 KiB，模数和余数的指纹是 $112070340,285216533$，短收据 SHA-256 为 `35a16403fe079443f459408a174b1018bab8ed6d2f9165fae385a554c965277c`。Python 通过 49 行，独立性限制同 §7.1。
+
+## 8. 余下异阶项的五个独立因子（P-NTAIL-111 · PROVED）
+
+沿用 §6 的 $m=3^{k-2},U=3^m,W=5^m,X=U^3,V=W^6$，$k\ge2$。记 $A=X^2+X+1=M_+$，$F=V^2+V+1$。使用新的标签 $0,\pm3,\pm6$，仅在本节中表示
+$$
+   N_0=X-1,\qquad
+   N_{3\epsilon}=W+\epsilon,\qquad N_{6\epsilon}=W^2+\epsilon W+1,
+     \qquad \epsilon\in\{1,-1\} .
+$$
+令 $B_0=\gcd(N_0,F)$，对其余四个标签用 $B_j=\gcd(N_j,A)$。联合 (D1)–(D3) 有完整的整数分解
+$$
+ \boxed{\quad
+       C_0=T_0B_0,\qquad C_+=e_+B_{-3}B_3B_{-6}B_6,\qquad
+       Q_k=T_{-1}T_1T_0\,e_+\prod_{j=0,\pm3,\pm6}B_j .\quad}     \tag{D4}
+$$
+这里 $B_0$ 与 §7 使用的 $T_0$ 要分开。分裂二字专指 $p\equiv1\bmod4$，非指多项式在某数域的分解。
+
+**证明。** $F$ 为奇数，故 $X-1,X+1$ 在 $F$ 上无交，得第一式。$V-1$ 与 $F$ 的共同素因子只能是 3，$3\nmid A$。而
+$$
+                 V-1=(W-1)(W+1)(W^2-W+1)(W^2+W+1).
+$$
+模任何 $p\mid A$，$p\ne2,3$，$W^6-1$ 是无重根多项式，故一个 $p$ 不会同时出现在其中两个因子。由此相乘保留全部重数。$X-1$ 和 $A$ 的 gcd 只可含 3，仍无交。若 $p\mid B_j,\ j\ne0$，则 $h_p=3^k$ 而 $g_p\mid3^{k-1}$，由 §2 只能分裂。若 $p\mid B_0$，有 $g_p=3^k,\ h_p\mid3^{k-1}$，$3$ 的阶也整除奇数 $3^{k-1}$。惰性时由 TOWER.md (9) 的证明，$-3$ 亦为平方，不能同时使 3 为平方，故也只能分裂。最后 $C_-=T_{-1}T_1$ 和 (D1) 给 (D4)。这些结论不对 $T_j$ 反向强加惰性。
+
+**交叉验证（P-NTAIL-112 · FINITE COMPUTATION）。** $2\le k\le15$ 的 70 个标签全部计算。唯一非单位为 $B_0(15)=57395629$，恰好是 §1 那个异阶分裂因子。C++ 在检验模式中既用分段约化也用全整数直接核对每个余数和 gcd，再比较两种乘积。Python 逐个核对模数长度及模 $10^9+7$ 的指纹，对 $k\le11$ 再做直接完整重放，另检查 $U=3,6,\ldots,450$ 与奇 $W=3,5,\ldots,299$ 的 22350 组恒等式，并在模 $19^b,\ b=1,2,3,5,7$ 强制五个标签各出现一次。对 $j\ne0$ 取 $U$ 为九阶根，$W=1,-1,\pm U^3$；对 $j=0$ 取 $U=1$、$W$ 为九阶根。用 CRT 保持 $3\mid U$。得到 22375 组完整数值检验。收据 SHA-256 为 `02f94fb2ac46af9da24be22cc05dbf1107525bd4334a0244c7bc56b0ab4d32e0`。
+
+```sh
+mkdir -p .work
+export TMPDIR="$PWD/.work"
+g++ -O3 -std=c++17 -Wall -Wextra code/offdiag.cpp -lgmpxx -lgmp -o .work/offdiag
+timeout 280 .work/offdiag check 15 > .work/offdiag15.csv
+cmp .work/offdiag15.csv code/receipts/offdiag15.csv
+python3 -I -B -S code/offdiag_check.py .work/offdiag15.csv
+```
+
+## 9. 第 21 层余下因子
+
+### 9.1 四个短支（P-NTAIL-132 · FINITE COMPUTATION）
+
+$k=21,\ m=3^{19}=1162261467$。对 (D3)、(D4) 中下列四个模数，均算 $\gcd(N,M_+)$。四个模数的长度均为 2698687554 bits。前两项是等阶，末两项是异阶。表中 $R=M_+\bmod N$，指纹取模 $10^9+7$。标签与式号共同标识支，第一项的 $-1$ 与 §7.1 的 $T_{-1}$ 不同。
+
+|式|标签|gcd|$N$ 指纹|$R$ 指纹|墙钟秒|峰值 KiB|
+|---|---:|---:|---:|---:|---:|---:|
+|D3|−1|1|469991299|986386812|2605.53|3243212|
+|D3|1|1|542868599|643124672|2194.43|3243220|
+|D4|−3|1|506429948|52891107|2730.47|3243172|
+|D4|3|1|506429950|69202051|2215.72|3243236|
+
+各支的位数、模数指纹和所得公因数整除性均另由 Python 核过。大层上的余数、gcd 仍需用下列完整计算复验。以 §§6、8 的编译结果，每支是独立的整数运算，分别启动限时。
+
+```sh
+for j in -1 1
+do
+    timeout 6950 .work/ninth "$j" 21 > ".work/ninth21$j.csv"
+    cmp ".work/ninth21$j.csv" "code/receipts/ninth21$j.csv"
+done
+for j in -3 3
+do
+    timeout 6950 .work/offdiag "$j" 21 > ".work/offdiag21$j.csv"
+    cmp ".work/offdiag21$j.csv" "code/receipts/offdiag21$j.csv"
+done
+python3 -I -B -S code/ninth_check.py code/receipts/ninth14.csv code/receipts/ninth18.csv .work/ninth21-1.csv .work/ninth211.csv
+python3 -I -B -S code/offdiag_check.py code/receipts/offdiag15.csv .work/offdiag21-3.csv .work/offdiag213.csv
+```
