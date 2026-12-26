@@ -739,3 +739,43 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 在同阶正反表上作局部投影熵反证。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-38
+Lane / sub-task / target: A / 共同测度的相对障碍 / P196 与 (N)
+Headline (one sentence): 即使每颗的全部目标点数与两阶相同，正比例子窗的最小共同测度负荷与投影容量之比仍可一面有界、另一面趋于无穷。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 对固定 c=01，V=S_.304(X,1)，有两对完整数据分别满足 P29、P33 的结论且沿一串 X 有 (U8)。负表不同组固定目标拼合为每点至少 J 次命中，正表任意固定 targets 满足 (U10)。另有只在稀疏集外取原生数据的负例。
+Hypotheses / conditions (verbatim): 非有效起点。每次先定 B₀，再取 r 为 64 的倍数且为完全平方，r≥2^512，X=2^(2r^16)，J=r^(3/2)，(U7) 允许对非空子集取最大。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P193，P-WALL-09–10、26、29、33、35、37。
+Proof location (section numbers of this report): MULTIPLE.md §§1–3。
+Most fragile step: 供给中的 B 不整除 p−1，只在基础级数加入并让双式上界损失固定 φ(B)。先定 B 再选核精度。所有组共用至多 64Kr 个数字。
+Numerical checks done (what, code location, result): code/multiple.py 的组交叠 10626、1221、35 和大参数尺度检查，P-WALL-39 的有限例。
+What this does NOT show: 不否定去掉子面板最大后的整窗上界，不能用作原生 3,5 的反例。
+Inputs still missing for the target: 如要判定原生 (N) 须有跨标签的兼容性信息。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 检验有限面板的共同测度界。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-39
+Lane / sub-task / target: A / 极光滑窗有限检验 / P196 与 (N)
+Headline (one sentence): 同一批 1248 颗真实光滑素数上，改第一轴的方向足以从每点八重覆盖变到四类目标均可避。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE
+Exact statement(s): S_.304(10^9,1) 的所选标号，模型 h=g=53，负表 c=01 固定 targets 命中全体 2809 点至少 8 次，正表异号和同号目标的并集最大分别为 1300、2496。负表不满足 (U2)，正表满足。
+Hypotheses / conditions (verbatim): 每颗用 53 阶元 w，底数 w^t,−w。方向可重复。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。fibrekit.py，P-WALL-25、37 的定义。
+Proof location (section numbers of this report): MULTIPLE.md §4、code/multiple.py 和 code/receipts/multiple.csv。
+Most fragile step: 真实标号和局部模型输出要区分。面板上界对所有固定目标，达界只需一份。
+Numerical checks done (what, code location, result): 按整数幂、阶、光滑性与全部实际命中核对，1248 颗全过，CSV SHA-256 2468500d253f050f6cf77cf7cae5af3291b25a9b17722fbb0e92f5941db395b5。
+What this does NOT show: 不验无限高度条件，不表示原生负面板。
+Inputs still missing for the target: 无，有限检验。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 审计相对障碍中真实局部信息的边界。
+=== END CARD ===
+```
