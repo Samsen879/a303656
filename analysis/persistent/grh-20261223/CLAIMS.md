@@ -1189,3 +1189,21 @@ Inputs still missing for the target: 混合全表、真实余项界。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 比较交叉实付与原来的分组 Cauchy。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-67
+Lane / sub-task / target: A / 真实单格、完整小 C / N-COND
+Headline (one sentence): (226) 中不限 D 的全部 C<2^20 项小于 3.2801·10^−11。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): NEEDLE (239)，使用 (233) 的解析无穷尾。有限区间的所有认证标签共 318 颗，收过 20 颗，剩余 298 颗按 Γ/D 计。
+Hypotheses / conditions (verbatim): 无 GRH 假设。按 (218) 或同样包含 (38,54,127,3,31) 的 (220) 实例，取 q=7、3^20·5∣D 的惰性素数，b_p 如 (219)，固定任意 parity。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit，P-GRH-42、53、57、58、62、64。
+Proof location (section numbers of this report): NEEDLE.md §§2.1–2.2。
+Most fragile step: 已收面板与前缀的排除、共同阶须在每个素因子上均达到 D。
+Numerical checks done (what, code location, result): code/needle.sh 及 code/needle.py，2065170432 个候选，562448506 次预筛后检查，另有 935936 个不预筛的子表检验。
+What this does NOT show: C≥2^20 仍有未付部分，未得整个 (226) 或 (220)。
+Inputs still missing for the target: 大 C 及其它共同约数格的联合偏差。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 引入直接核验更大 C 的抽样，检验模型的高重数假设。
+=== END CARD ===
