@@ -343,3 +343,21 @@ Inputs still missing for the target: 更早桥段与短轴残余的原生算术�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 针对早期窗研究按共同阶、斜率和 inflation 选择的可核算术命题。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-20
+Lane / sub-task / target: A / 原 (12) 的低位模数与分裂行和 / N-COND
+Headline (one sentence): 保留原历史可把短轴连续控制到 2/9−6 log_X Q，邻近上方只留四加十一的大因子形状。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): RATIO (85)–(89)。log X≥10^15，X^0.115<A≤X^(9/40)/P，只保留 BALANCE (27) 兼 (85)。删去集合所有窗同一原历史合计范数 <2·10^−14，任意有限面板、固定 parity 及所有 targets。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、05、10，746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P226 (C4)、P337 (I7)–(I8)。
+Proof location (section numbers of this report): RATIO.md §§1–5。
+Most fragile step: (87) 须保留格内自项，(88) 中 q 已固定，可用在 b 或 n/v 至少一边，(89) 必须对混合乘积成立。
+Numerical checks done (what, code location, result): code/ratiorows.py，9042 个投影、5120 个合成行和 589824 个混合因子通过。
+What this does NOT show: 尚未支付 (85)，未覆盖 A>X^0.225/P。不能以此按 T 原价结账。
+Inputs still missing for the target: 更大半指数、共同半指数以及早期窗。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 对 (85) 中四个大因子同时收取倒数权，越过 2/9 端点。
+=== END CARD ===
