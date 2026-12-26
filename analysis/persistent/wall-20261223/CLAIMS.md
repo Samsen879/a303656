@@ -1699,3 +1699,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 允许一行由多颗本来不足以整行见证的真实素数组合接收。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-86
+Lane / sub-task / target: A / (N)(iv) / 分数接手模型线 / P196 与 (N)
+Headline (one sentence): 即使分数接手、任意共同块置换，典型表回收正比例的零线质量仍需每行平均对数级零目标份额或幂级非零份额。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 典型表以 1−o(1) 概率同时满足 (FW1)–(FW2)，真素数当中容许周期不整除模型周期者，允许不同指派选不同 parity、target。纯非零版不要求随机斜率。
+Hypotheses / conditions (verbatim): P85 的抽样和模数，v 先固定，起点未有效化。每颗真素数总份额至多 k=⌊X^(.2v)/2⌋。每次指派在全部 lifts 上固定，按点截断为 1 后对零线平均。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-15、57、63、65、85。P-NTAIL-20 (T1)，陪集大小 a,b 满足 (ab)^(1/3)≥300，非零和。
+Proof location (section numbers of this report): FRACTIONAL_WITNESS.md §§1–5。
+Most fragile step: 共同活跃块上的 l 个点相关，只能用完整笛卡尔积交点数充当分子。没有此块时先按小阶高度删除有限批真素数。
+Numerical checks done (what, code location, result): code/fractional_witness.py，3360 组零投影、635040 个共同环面点、448 条非零测试线全部通过。
+What this does NOT show: 不限制原生覆盖的构造，也不排除刻意选择的对齐表。
+Inputs still missing for the target: 若企图转回原生，仍缺足够多具有共同真素因子的指定方向。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 把典型表和最坏表区分开，汇总检验。
+=== END CARD ===
+```
