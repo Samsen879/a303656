@@ -8,3 +8,15 @@
   - .work/upper4.bin　623ddfa7cc1ba9eae03def27f142bfb571cccacf4f3de21e16012907dca27a30
   - .work/full4.bin　24ee6d76467420a27c53168a09c5a54a70d980ae530c0403fca61c00198ed1b4
 - 13:36　Phase 0 切割完成。P196 的渐近解释需注意允许的 d 随 X 增长，未提前认定全范围已证。
+- 13:36　Phase 0 提交 62df09944，git push origin HEAD:persistent/grh-20261223 成功。
+- 13:37　独立重放 P208 的完整主表，命令见下。按原收据预估约 900 秒、峰值 501 MiB，timeout 4000 秒。只读旧代码与旧收据，临时文件在此目录。
+  ```sh
+  export TMPDIR="$PWD/.work" prep=../n-tail-20261213/code
+  g++ -O3 -Wall -Wextra -std=c++17 -DRESIDUAL4 "$prep"/rays.cpp -o .work/rays4
+  timeout 4000 .work/rays4 .work/full4.bin 4000000000 16 >.work/price4.csv
+  cmp .work/price4.csv "$prep"/receipts/full4.csv
+  python3 -I -B -S "$prep"/price4.py .work/full4.bin .work/price4.csv 94650316
+  ```
+- 13:38–13:41　开发分窗程序，先试算截至 2^24，得 206709 条、11616267 项。再对 4 个真实面板及一个混合阶形式面板逐项对照原三项最小值，四种分组门槛一致。bash code/windows.sh 的主计价开始，预计约 600–1800 秒、<2 GiB，timeout 6500 秒、地址空间上限 6500 MiB。
+- 13:44　分窗全量完成，187.539 秒、270440 KiB，479667 个大组、3364779166 个约数查询、1063078989 个直接半阵项。附加标签单独检查也匹配，所有 P208 段的原价区间相交。结果 P-GRH-01。
+- 13:44–13:45　用 code/model.cpp 做一次低采样试运转，命令 .work/model 20261226 1 1000 0 7 0，主模型初值约 0.013。低样本不能定量，改为 12 批分层，bash code/model.sh，三进程各计 4 批，预计每进程 200–500 秒、峰值 <1 GiB，timeout 2400 秒。
