@@ -168,5 +168,119 @@
       "Coin.coinInflation"
     ],
     "test": "J 是两个坐标的真子集。该事件的质量为 2/3，恰等于 (4/3)·(1/2)，不需要再乘第二轮的因子 2。"
+  },
+  {
+    "goal": "F3",
+    "name": "Grid.split_bij",
+    "refs": [
+      "D:15-23"
+    ],
+    "comparison": "等价。Grid 含两个正模数，索引 M.Ix 是乘积的不同素因子按自然序排列，两个 primary 轴为 ordProj。双射由有限 CRT 的满射和实际基数相等得到，指数为 0 的轴和空指标集均保留。",
+    "examples": [
+      "Lines.linesEquation"
+    ],
+    "test": "两轴模 15，主坐标为 3、5，非平凡共同低位有 9 个状态。"
+  },
+  {
+    "goal": "F3",
+    "name": "Grid.Fits.trace_count",
+    "refs": [
+      "D:30-45",
+      "T:27-31"
+    ],
+    "comparison": "等价。低位投影的逆像在原环面上计数，分母为两个 primary 块大小的积。AC.Grid.Fits.replace 和 AC.one_sample 保证从环境块投影到原环面上的所有 lift 等重。使用模低位的原像描述，F4 再与显式等差步长对应。",
+    "examples": [
+      "Lines.linesEquation"
+    ],
+    "test": "用同一低位上的两条线检验独立新块的计数，包含非空和空切片。"
+  },
+  {
+    "goal": "F3",
+    "name": "Grid.Fits.trace_avg",
+    "refs": [
+      "D:39-45"
+    ],
+    "comparison": "等价。左侧为完整环境均匀平均，trace 只读旧坐标，右侧为原始环面的实际目标密度。无需行列约束。",
+    "examples": [
+      "Lines.linesMoment"
+    ],
+    "test": "模 15 线族的权重界和二阶费用。"
+  },
+  {
+    "goal": "F3",
+    "name": "Grid.pair_identity",
+    "refs": [
+      "D:109-123",
+      "T:36-40"
+    ],
+    "comparison": "等价并稍强。shared 是两低位模数逐轴的 gcd，size 为 D，hits 为原环面中的 K，bMean = D·K/|原环面|。第二个等号也以左侧为起点。允许任意正模数、兼容的环境倍数和事件，甚至允许同一标签。AC.Grid.shared_lift 证明共同投影相等足以 lift，AC.two_samples 明确使用两个新点。",
+    "examples": [
+      "Lines.linesEquation"
+    ],
+    "test": "两条互不相交的线具有正的 trace 乘积期望。选取共同剩余类 (0,0)，两个 K 都严格为正。"
+  },
+  {
+    "goal": "F3",
+    "name": "Grid.pair_le",
+    "refs": [
+      "D:125-130",
+      "T:36-44"
+    ],
+    "comparison": "等价的三项上界，且只要求 W 支配本次目标的密度。C 和 pairCap 依次取 D·W·W′、W/H_{q|d}、W′/H_{p|d} 的最小值。Matching 明列两条单射性质，AC.Grid.grid_hits_le 证明 K 的原环面界。F4 将从数论定义证明两条单射。",
+    "examples": [
+      "Lines.linesEquation"
+    ],
+    "test": "D=9，两个 H_{p|d} 均为 5，W=W′=1/15。证明 0 < 期望 ≤ 1/75。"
+  },
+  {
+    "goal": "F3",
+    "name": "second_le_phi",
+    "refs": [
+      "D:92-103"
+    ],
+    "comparison": "以可复用的逐项形式证明 (5) 对二阶矩的支配。w 可取任意均值上界，列明所有函数只读的坐标和逐点并集界。AC.frac_union 及 AC.subfamily_second 在实际块上提供这些前提。",
+    "examples": [
+      "Lines.linesMoment"
+    ],
+    "test": "不相交的两线均有正的 trace，测试含两种顺序的配对。"
+  },
+  {
+    "goal": "F3",
+    "name": "phi_le_psi",
+    "refs": [
+      "D:125-137"
+    ],
+    "comparison": "(9) 的第二步。允许输入满足逐项不等式的任意上界。具体上界由 AC.Grid.pair_le 和 AC.Grid.Fits.trace_le 在下游无条件构造。",
+    "examples": [
+      "Lines.linesMoment"
+    ],
+    "test": "两条线给出两条对角项和两条有序交叉项，合计 8/75。"
+  },
+  {
+    "goal": "F3",
+    "name": "subfamily_second",
+    "refs": [
+      "D:131-137",
+      "D:393-399"
+    ],
+    "comparison": "适用于任意满足前缀依赖的历史 B，故涵盖 §10 的全体新旧先前 targets 情形。B 与本轮取出的子族不要求相同。此处只证明逐轮子族上界，尚未使用跨组的 Cauchy–Schwarz。",
+    "examples": [
+      "Lines.linesMoment"
+    ],
+    "test": "把完整律特化为线族生成的律，验证本定理的推论。"
+  },
+  {
+    "goal": "F3",
+    "name": "second_le_psi",
+    "refs": [
+      "D:109-137",
+      "T:25-48"
+    ],
+    "comparison": "式 (9) 与二阶矩上界的合成。A 是任意正周期对，F 是逐行逐列至多一点的真实集合。hfit 仅为两个轴的整除，hw 是实际密度上界。AC.Psi 取 top=k 的标签、低位素因子集合、L=max(s,t)、逐轴 gcd 和三项 C。用 R.erase p 实现有序异标签对，AC.psi_onGrid 保证共享坐标只计一次。取 W=1/H 即 TARGET 版本。F4–F5 将验证惰性素数的具体代入。",
+    "examples": [
+      "Lines.linesMoment",
+      "Lines.linesEquation"
+    ],
+    "test": "模 15 两线在第 5 块同时计费，δ=1/2，J={3}，Ψ=8/75。第二个实例排除了把比例乘积误换成同点相交。"
   }
 ]

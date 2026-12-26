@@ -1,4 +1,5 @@
-已完成 F1–F2，变参数 Lemma 3.2、共同避点推论及任意边际的 density inflation 均通过 Lean 与传递公理审计。
+已完成 F1–F3，变参数 Lemma 3.2、边际 inflation 及真实 CRT 乘积上的有序 pair 界均通过 Lean 与传递公理审计。
+
 
 ## 已形式化的定理
 
@@ -9,6 +10,9 @@
 |`AC.P_step`、`AC.P_marginal`、`AC.prefix_atom`、`AC.final_mass`|D-CRIT §3，L54–61|
 |`AC.lemma32`、`AC.exists_uncovered`|D-CRIT §3 式 (2)–(3)，L63–75|
 |`AC.inflate`、`AC.density_inflation`|D-CRIT §4 式 (4)，L83–90|
+|`AC.Grid.Fits.trace_count`、`AC.Grid.Fits.trace_le`|D-CRIT §2 (1)，L30–46|
+|`AC.Grid.pair_identity`、`AC.Grid.pair_le`|D-CRIT §5 (7)–(8)，L111–131|
+|`AC.second_le_psi`、`AC.subfamily_second`|D-CRIT §§4–5 (5)、(9)，L92–137 与 TARGET §2 L36–49|
 
 ## FINDINGS
 
@@ -24,4 +28,4 @@
 
 ## 唯一最好的下一步
 
-验证 §5 的 Haar 共同低位条件化，严格区分两个比例的乘积和同一新点的相交事件。
+验证惰性素数的两个奇周期，进而把纤维的行列单射与 trace 计数对接。

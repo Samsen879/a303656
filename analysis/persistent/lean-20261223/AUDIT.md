@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 14 个主定理条目，连同实例共检查 19 个不同声明。
+共 23 个主定理条目，连同实例共检查 30 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -209,3 +209,121 @@ AC.Coin.coinInflation : AC.Coin.J ⊂ Finset.univ ∧
 J 是两个坐标的真子集。该事件的质量为 2/3，恰等于 (4/3)·(1/2)，不需要再乘第二轮的因子 2。
 
 共用前文实例 `AC.Coin.coinInflation`。
+
+## F3 · `AC.Grid.split_bij`
+
+```text
+#print axioms AC.Grid.split_bij
+'AC.Grid.split_bij' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+两轴模 15，主坐标为 3、5，非平凡共同低位有 9 个状态。
+
+[`AC.Lines.linesEquation`](A303656lean/PairExample.lean#L93)
+
+```text
+AC.Lines.linesEquation : (∀ (z : AC.Lines.M.Torus), ¬(AC.Lines.F false z ∧ AC.Lines.F true z)) ∧
+  (AC.Lines.M.shared AC.Lines.M 5).size = 9 ∧ 0 < AC.Lines.tracePair ∧ AC.Lines.tracePair ≤ 1 / 75
+#print axioms AC.Lines.linesEquation
+'AC.Lines.linesEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F3 · `AC.Grid.Fits.trace_count`
+
+```text
+#print axioms AC.Grid.Fits.trace_count
+'AC.Grid.Fits.trace_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+用同一低位上的两条线检验独立新块的计数，包含非空和空切片。
+
+共用前文实例 `AC.Lines.linesEquation`。
+
+## F3 · `AC.Grid.Fits.trace_avg`
+
+```text
+#print axioms AC.Grid.Fits.trace_avg
+'AC.Grid.Fits.trace_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 15 线族的权重界和二阶费用。
+
+[`AC.Lines.linesMoment`](A303656lean/PairExample.lean#L114)
+
+```text
+AC.Lines.linesMoment : (∀ (i : Bool), AC.Matching (AC.Lines.F i)) ∧
+  AC.Psi (fun x => AC.Lines.M) Finset.univ (fun x => 1 / 2) (fun x => 1 / 15) ↑AC.Lines.k = 8 / 75 ∧
+    (AC.E AC.Lines.twoEvents (AC.onGrid AC.Lines.M fun x => 1 / 2) (AC.past AC.Lines.k) fun x =>
+        AC.alpha AC.Lines.twoEvents AC.Lines.k x ^ 2) ≤
+      8 / 75
+#print axioms AC.Lines.linesMoment
+'AC.Lines.linesMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F3 · `AC.Grid.pair_identity`
+
+```text
+#print axioms AC.Grid.pair_identity
+'AC.Grid.pair_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+两条互不相交的线具有正的 trace 乘积期望。选取共同剩余类 (0,0)，两个 K 都严格为正。
+
+共用前文实例 `AC.Lines.linesEquation`。
+
+## F3 · `AC.Grid.pair_le`
+
+```text
+#print axioms AC.Grid.pair_le
+'AC.Grid.pair_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+D=9，两个 H_{p|d} 均为 5，W=W′=1/15。证明 0 < 期望 ≤ 1/75。
+
+共用前文实例 `AC.Lines.linesEquation`。
+
+## F3 · `AC.second_le_phi`
+
+```text
+#print axioms AC.second_le_phi
+'AC.second_le_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+不相交的两线均有正的 trace，测试含两种顺序的配对。
+
+共用前文实例 `AC.Lines.linesMoment`。
+
+## F3 · `AC.phi_le_psi`
+
+```text
+#print axioms AC.phi_le_psi
+'AC.phi_le_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+两条线给出两条对角项和两条有序交叉项，合计 8/75。
+
+共用前文实例 `AC.Lines.linesMoment`。
+
+## F3 · `AC.subfamily_second`
+
+```text
+#print axioms AC.subfamily_second
+'AC.subfamily_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+把完整律特化为线族生成的律，验证本定理的推论。
+
+共用前文实例 `AC.Lines.linesMoment`。
+
+## F3 · `AC.second_le_psi`
+
+```text
+#print axioms AC.second_le_psi
+'AC.second_le_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 15 两线在第 5 块同时计费，δ=1/2，J={3}，Ψ=8/75。第二个实例排除了把比例乘积误换成同点相交。
+
+共用前文实例 `AC.Lines.linesMoment`。
+
+共用前文实例 `AC.Lines.linesEquation`。

@@ -15,3 +15,5 @@ public import A303656lean.Matching
 public import A303656lean.Grid
 public import A303656lean.Primary
 public import A303656lean.Trace
+public import A303656lean.Panel
+public import A303656lean.PairExample

@@ -496,3 +496,483 @@ $$
 原式 (4) 的事件版，允许任意 S 而不限于前缀。D 在真实子积 (∀ j : J, G j) 上。uniformMass 是均匀平均，AC.uniformMass_eq 将它化为基数之比。J 可空，无须各块至少有两个点。
 
 实例见 `AC.Coin.coinInflation`。
+
+## F3 · `AC.Grid.split_bij`
+
+[`A303656lean/Primary.lean` L73](A303656lean/Primary.lean#L73)
+
+```lean
+theorem split_bij (M : Grid) : Bijective M.splitMap :=
+  (Fintype.bijective_iff_surjective_and_card _).mpr
+    ⟨M.split_surj, M.card_torus.trans M.card_states.symm⟩
+
+/-- The literal product decomposition of D-CRIT §2. -/
+def crt (M : Grid) : M.Torus ≃+ M.States := AddEquiv.ofBijective M.splitMap M.split_bij
+
+variable {A B M : Grid}
+
+def Fits.read (h : A.Fits M) : M.States →+ A.Torus := h.proj.comp M.crt.symm.toAddMonoidHom
+
+theorem Fits.read_surj (h : A.Fits M) : Surjective h.read :=
+  h.proj_surj.comp M.crt.symm.surjective
+
+theorem Fits.read_crt (h : A.Fits M) (z : M.Torus) : h.read (M.crt z) = h.proj z
+```
+
+```text
+AC.Grid.split_bij : ∀ (M : AC.Grid), Function.Bijective ⇑M.splitMap
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L15–23](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L15-L23)
+
+~~~~text
+**PROVED（乘积表示）**　本文的统一条件为「固定 $c\in\{0,1\}^2$，$T$ 为有限个互异的素数 $p>3,\ p\equiv3\bmod4$，每个 $z_p\in\mathbb F_p$ 在所有行和低位状态中固定，按素数递增揭示完整 prime-primary 坐标，$0<\delta_k\le1/2$。」空 $T$ 的空并集有避点，以下取非空 $T$。
+
+记 $h_p=\operatorname{ord}_p9,\ g_p=\operatorname{ord}_p25,\ H_p=\max(h_p,g_p)$，两周期均整除奇数 $(p-1)/2$。事实上，乘以非零域元素会置换全部非零剩余类，将它们相乘即得该元素的 $(p-1)$ 次幂为 1，再分别取底 3 和 5 即可。设 $N_3=\operatorname{lcm}_{p\in T}h_p,\ N_5=\operatorname{lcm}_{p\in T}g_p$。取 $\ell_1<\cdots<\ell_n$ 为 $N_3N_5$ 的不同素因子，写
+$$
+G=\mathbb Z/N_3\times\mathbb Z/N_5=\prod_{k=1}^{n}G_k,\qquad
+G_k=\mathbb Z/\ell_k^{v_{\ell_k}(N_3)}\times\mathbb Z/\ell_k^{v_{\ell_k}(N_5)},\qquad
+Q_k=\prod_{j\le k}G_j .
+$$
+指数为零的因子是单点，$Q_0$ 也是单点。上述分解来自各 prime-power 模数互素的 CRT。用 $\mu$ 表示相应空间的均匀乘积概率。写
+~~~~
+
+等价。Grid 含两个正模数，索引 M.Ix 是乘积的不同素因子按自然序排列，两个 primary 轴为 ordProj。双射由有限 CRT 的满射和实际基数相等得到，指数为 0 的轴和空指标集均保留。
+
+实例见 `AC.Lines.linesEquation`。
+
+## F3 · `AC.Grid.Fits.trace_count`
+
+[`A303656lean/Trace.lean` L39](A303656lean/Trace.lean#L39)
+
+```lean
+theorem Fits.trace_count (h : A.Fits M) (k : M.Ix) (F : A.Torus → Prop) (x : M.States) :
+    h.tau k F x = (hits (A.low_fits k.val).proj F ((A.low_fits k.val).proj (h.read x)) : ℝ)
+      / (A.primary k.val).size
+```
+
+```text
+@AC.Grid.Fits.trace_count : ∀ {A M : AC.Grid} (h : A.Fits M) (k : M.Ix) (F : A.Torus → Prop) (x : M.States),
+  h.tau k F x = ↑(AC.hits (⇑⋯.proj) F (⋯.proj (h.read x))) / ↑(A.primary ↑k).size
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L30–45](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L30-L45)
+
+~~~~text
+对 $p\in R_k$ 分解
+$$
+h_p=m_ps_p,\quad g_p=n_pt_p,\qquad
+s_p=\ell^{v_\ell(h_p)},\quad t_p=\ell^{v_\ell(g_p)} .
+$$
+给定低位 $x\in Q_{k-1}$，只需读取它给出的 $a_0\bmod m_p,b_0\bmod n_p$。新块在原环面上均匀走遍
+$$
+(a_0+m_pi,\ b_0+n_pj),\qquad 0\le i<s_p,\quad0\le j<t_p .
+$$
+这是因为 $m_p,n_p$ 分别与 $s_p,t_p$ 互素，且从环境的 $\ell$-坐标到该商的所有 lift 等重。令 $N_p(x)$ 为这些点中满足 $F_p$ 的个数，则
+$$
+\tau_p(x)=\frac{N_p(x)}{s_pt_p},\qquad
+\mathbb E_\mu\tau_p=\omega_p,\qquad
+\|\tau_p\|_\infty\le\frac1{L_p},\quad L_p=\max(s_p,t_p).
+\tag{1}
+$$
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L27–31](../../../analysis/persistent/n-tail-20261213/TARGET.md#L27-L31)
+
+~~~~text
+支撑即 $h_pg_p$ 的素因子集，$\ell=\operatorname{top}(p)$。同轮作 §2 式 (1) 分解
+$$
+ h_p=m_ps_p,\quad g_p=n_pt_p,\quad s_p=\ell^{v_\ell(h_p)},\quad t_p=\ell^{v_\ell(g_p)},\quad L_p=\max(s_p,t_p).
+$$
+给定 $x\in Q_{k-1}$，取其 $a_0\bmod m_p,b_0\bmod n_p$，实际新块 $(a_0+m_pi,b_0+n_pj)$ 取遍 $0\le i<s_p,0\le j<t_p$，解数 $N_p(x)$，$\tau_p(x)=N_p(x)/(s_pt_p)\le1/L_p$。轮并集在同一低位上的新块覆盖比例为 $\alpha_k$。§6 的 **schedule C** 及 §4 式 (4) 的 inflation 为
+~~~~
+
+等价。低位投影的逆像在原环面上计数，分母为两个 primary 块大小的积。AC.Grid.Fits.replace 和 AC.one_sample 保证从环境块投影到原环面上的所有 lift 等重。使用模低位的原像描述，F4 再与显式等差步长对应。
+
+实例见 `AC.Lines.linesEquation`。
+
+## F3 · `AC.Grid.Fits.trace_avg`
+
+[`A303656lean/Trace.lean` L26](A303656lean/Trace.lean#L26)
+
+```lean
+theorem Fits.trace_avg (h : A.Fits M) (k : M.Ix) (F : A.Torus → Prop) :
+    avg (h.tau k F) = avg (fun t => bit (F t)) :=
+  (avg_frac k (h.event F)).trans (h.event_avg F)
+
+theorem Fits.trace_eq (h : A.Fits M) (k : M.Ix) (F : A.Torus → Prop) (x : M.States) :
+    h.tau k F x = bMean (A.low_fits k.val).proj F ((A.low_fits k.val).proj (h.read x))
+```
+
+```text
+@AC.Grid.Fits.trace_avg : ∀ {A M : AC.Grid} (h : A.Fits M) (k : M.Ix) (F : A.Torus → Prop),
+  AC.avg (h.tau k F) = AC.avg fun t => AC.bit (F t)
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L39–45](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L39-L45)
+
+~~~~text
+这是因为 $m_p,n_p$ 分别与 $s_p,t_p$ 互素，且从环境的 $\ell$-坐标到该商的所有 lift 等重。令 $N_p(x)$ 为这些点中满足 $F_p$ 的个数，则
+$$
+\tau_p(x)=\frac{N_p(x)}{s_pt_p},\qquad
+\mathbb E_\mu\tau_p=\omega_p,\qquad
+\|\tau_p\|_\infty\le\frac1{L_p},\quad L_p=\max(s_p,t_p).
+\tag{1}
+$$
+~~~~
+
+等价。左侧为完整环境均匀平均，trace 只读旧坐标，右侧为原始环面的实际目标密度。无需行列约束。
+
+实例见 `AC.Lines.linesMoment`。
+
+## F3 · `AC.Grid.pair_identity`
+
+[`A303656lean/Trace.lean` L132](A303656lean/Trace.lean#L132)
+
+```lean
+theorem pair_identity (ha : A.Fits M) (hb : B.Fits M) (k : M.Ix)
+    (F : A.Torus → Prop) (F' : B.Torus → Prop) :
+    avg (fun x => ha.tau k F x * hb.tau k F' x) =
+      (1 / ((A.shared B k.val).size : ℝ)) * ∑ u, bMean (A.shared_left B k.val).proj F u *
+        bMean (A.shared_right B k.val).proj F' u ∧
+    avg (fun x => ha.tau k F x * hb.tau k F' x) =
+      ((A.shared B k.val).size : ℝ) / ((A.size : ℝ) * B.size) *
+        ∑ u, (hits (A.shared_left B k.val).proj F u : ℝ) *
+          hits (A.shared_right B k.val).proj F' u
+```
+
+```text
+@AC.Grid.pair_identity : ∀ {A B M : AC.Grid} (ha : A.Fits M) (hb : B.Fits M) (k : M.Ix) (F : A.Torus → Prop)
+  (F' : B.Torus → Prop),
+  (AC.avg fun x => ha.tau k F x * hb.tau k F' x) =
+      1 / ↑(A.shared B ↑k).size * ∑ u, AC.bMean (⇑⋯.proj) F u * AC.bMean (⇑⋯.proj) F' u ∧
+    (AC.avg fun x => ha.tau k F x * hb.tau k F' x) =
+      ↑(A.shared B ↑k).size / (↑A.size * ↑B.size) * ∑ u, ↑(AC.hits (⇑⋯.proj) F u) * ↑(AC.hits (⇑⋯.proj) F' u)
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L109–123](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L109-L123)
+
+~~~~text
+## 5. 可计算的 pair 上界
+
+**PROVED（共同低位的精确条件化）**　对同轮 $p\ne q$ 设
+$$
+d_3=\gcd(m_p,m_q),\quad d_5=\gcd(n_p,n_q),\quad D=d_3d_5,\qquad
+H_{p|d}=\max(h_p/d_3,g_p/d_5).
+$$
+给定共同的 $u=(a\bmod d_3,b\bmod d_5)$，令 $K_p(u)$ 为原始 $h_p\times g_p$ 环面上属于 $F_p$ 且投影为 $u$ 的点数。设 $b_p(u)=DK_p(u)/(h_pg_p)$。则
+$$
+\mathbb E_\mu[\tau_p\tau_q]=\frac1D\sum_u b_p(u)b_q(u)
+=\frac{D}{h_pg_ph_qg_q}\sum_u K_p(u)K_q(u).
+\tag{7}
+$$
+
+固定 $a\bmod d_3$ 后，每一对分别模 $m_p,m_q$ 的兼容 lift 唯一确定一个模其 lcm 的数。事实上，联立 $a=r_p+m_pj\equiv r_q\bmod m_q$，除以 $d_3$ 后 $m_p/d_3$ 在模 $m_q/d_3$ 可逆。这证明两套剩余低位给定共同部分后均匀且独立。第二指数同理，两条指数轴在 $\mu$ 下独立。两个 $\tau$ 的条件期望因而相乘。对单个 $p$，平均掉其余低位再平均新块，等于在 $u$ 的 $h_pg_p/D$ 个 lift 中计数 $F_p$ 的比例，正好为 $b_p(u)$。最后对均匀的 $u$ 求平均得 (7)。这一步仅在 Haar 测度下进行，(4) 已单独承担 distortion 的影响。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L36–40](../../../analysis/persistent/n-tail-20261213/TARGET.md#L36-L40)
+
+~~~~text
+对同轮不同 $p,q$ 定义（§5 (7)–(9)）
+$$
+ d_3=\gcd(m_p,m_q),\quad d_5=\gcd(n_p,n_q),\quad D=d_3d_5,\quad
+ H_{p|d}=\max(h_p/d_3,g_p/d_5),\quad H_{q|d}=\max(h_q/d_3,g_q/d_5).
+$$
+~~~~
+
+等价并稍强。shared 是两低位模数逐轴的 gcd，size 为 D，hits 为原环面中的 K，bMean = D·K/|原环面|。第二个等号也以左侧为起点。允许任意正模数、兼容的环境倍数和事件，甚至允许同一标签。AC.Grid.shared_lift 证明共同投影相等足以 lift，AC.two_samples 明确使用两个新点。
+
+实例见 `AC.Lines.linesEquation`。
+
+## F3 · `AC.Grid.pair_le`
+
+[`A303656lean/Trace.lean` L152](A303656lean/Trace.lean#L152)
+
+```lean
+theorem pair_le (ha : A.Fits M) (hb : B.Fits M) (k : M.Ix)
+    {F : A.Torus → Prop} {F' : B.Torus → Prop} (hf : Matching F) (hf' : Matching F')
+    {w w' : ℝ} (hw : avg (fun x => bit (F x)) ≤ w)
+    (hw' : avg (fun x => bit (F' x)) ≤ w') :
+    avg (fun x => ha.tau k F x * hb.tau k F' x) ≤ A.C B k.val w w'
+```
+
+```text
+@AC.Grid.pair_le : ∀ {A B M : AC.Grid} (ha : A.Fits M) (hb : B.Fits M) (k : M.Ix) {F : A.Torus → Prop}
+  {F' : B.Torus → Prop},
+  AC.Matching F →
+    AC.Matching F' →
+      ∀ {w w' : ℝ},
+        (AC.avg fun x => AC.bit (F x)) ≤ w →
+          (AC.avg fun x => AC.bit (F' x)) ≤ w' → (AC.avg fun x => ha.tau k F x * hb.tau k F' x) ≤ A.C B (↑k) w w'
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L125–130](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L125-L130)
+
+~~~~text
+若 $\bar w_p\ge w_p$，则 $b_p(u)\le D\bar w_p$。原环面每行、每列各至多一个点，因此 $K_p(u)\le\min(h_p/d_3,g_p/d_5)$，给出 $b_p(u)\le1/H_{p|d}$。用 $\mathbb E_u b_p=\omega_p\le\bar w_p$ 得
+$$
+C_{pq}=\min\left\{D\bar w_p\bar w_q,\ \frac{\bar w_p}{H_{q|d}},\ \frac{\bar w_q}{H_{p|d}}\right\}
+\ \ge\ \mathbb E_\mu[\tau_p\tau_q].
+\tag{8}
+$$
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L36–44](../../../analysis/persistent/n-tail-20261213/TARGET.md#L36-L44)
+
+~~~~text
+对同轮不同 $p,q$ 定义（§5 (7)–(9)）
+$$
+ d_3=\gcd(m_p,m_q),\quad d_5=\gcd(n_p,n_q),\quad D=d_3d_5,\quad
+ H_{p|d}=\max(h_p/d_3,g_p/d_5),\quad H_{q|d}=\max(h_q/d_3,g_q/d_5).
+$$
+**T 全程取 $\bar w_p=1/H_p$**。令
+$$
+ C_{pq}=\min\left\{D\bar w_p\bar w_q,\ \frac{\bar w_p}{H_{q|d}},\ \frac{\bar w_q}{H_{p|d}}\right\},
+$$
+~~~~
+
+等价的三项上界，且只要求 W 支配本次目标的密度。C 和 pairCap 依次取 D·W·W′、W/H_{q|d}、W′/H_{p|d} 的最小值。Matching 明列两条单射性质，AC.Grid.grid_hits_le 证明 K 的原环面界。F4 将从数论定义证明两条单射。
+
+实例见 `AC.Lines.linesEquation`。
+
+## F3 · `AC.second_le_phi`
+
+[`A303656lean/Moment.lean` L68](A303656lean/Moment.lean#L68)
+
+```lean
+theorem second_le_phi (hb : Adapted B) (hd : Schedule δ) (S : Finset ι) (R : Finset I)
+    (J : I → Finset ι) (τ : I → Point G → ℝ) (w : I → ℝ) (a : Point G → ℝ)
+    (hs : ∀ p ∈ R, J p ⊆ S)
+    (hdep : ∀ p ∈ R, DependsOn (τ p) (↑(J p) : Set ι))
+    (hn : ∀ p ∈ R, ∀ x, 0 ≤ τ p x)
+    (hw : ∀ p ∈ R, avg (τ p) ≤ w p)
+    (ha : ∀ x, 0 ≤ a x) (hcover : ∀ x, a x ≤ ∑ p ∈ R, τ p x) :
+    E B δ S (fun x => a x ^ 2) ≤ phi δ R J τ w
+```
+
+```text
+@AC.second_le_phi : ∀ {I : Type u_1} [inst : DecidableEq I] {ι : Type u_2} [inst_1 : LinearOrder ι] [inst_2 : Fintype ι]
+  {G : ι → Type u_3} [inst_3 : (i : ι) → Fintype (G i)] [inst_4 : ∀ (i : ι), Nonempty (G i)] {B : ι → AC.Point G → Prop}
+  {δ : ι → ℝ},
+  AC.Adapted B →
+    AC.Schedule δ →
+      ∀ (S : Finset ι) (R : Finset I) (J : I → Finset ι) (τ : I → AC.Point G → ℝ) (w : I → ℝ) (a : AC.Point G → ℝ),
+        (∀ p ∈ R, J p ⊆ S) →
+          (∀ p ∈ R, DependsOn (τ p) ↑(J p)) →
+            (∀ p ∈ R, ∀ (x : AC.Point G), 0 ≤ τ p x) →
+              (∀ p ∈ R, AC.avg (τ p) ≤ w p) →
+                (∀ (x : AC.Point G), 0 ≤ a x) →
+                  (∀ (x : AC.Point G), a x ≤ ∑ p ∈ R, τ p x) → (AC.E B δ S fun x => a x ^ 2) ≤ AC.phi δ R J τ w
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L92–103](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L92-L103)
+
+~~~~text
+**PROVED（含有序 pair 的判据）**　定义
+$$
+\Phi_k=\sum_{p\in R_k}I(J_p)\|\tau_p\|_\infty w_p+
+\sum_{\substack{p,q\in R_k\\p\ne q}}I(J_p\cup J_q)\mathbb E_\mu[\tau_p\tau_q].
+\tag{5}
+$$
+后一和是有序对。Haar 乘积是在同一低位状态处将两个**比例**相乘。原来两条 fibre 在同一个新点相交的概率是另一个量。点态并集界 $0\le\alpha_k\le\sum_{p\in R_k}\tau_p$，故平方展开只含非负项。对角线上
+$$
+\mathbb E_{P_{k-1}}\tau_p^2\le\|\tau_p\|_\infty\mathbb E_{P_{k-1}}\tau_p
+\le\|\tau_p\|_\infty I(J_p)\omega_p\le\|\tau_p\|_\infty I(J_p)w_p.
+$$
+交叉项的乘积只依赖 $J_p\cup J_q$，用 (4) 即得 $\mathbb E_{P_{k-1}}\alpha_k^2\le\Phi_k$。共享坐标只乘一次，本轮新坐标也不付 inflation。代入 (3) 得
+~~~~
+
+以可复用的逐项形式证明 (5) 对二阶矩的支配。w 可取任意均值上界，列明所有函数只读的坐标和逐点并集界。AC.frac_union 及 AC.subfamily_second 在实际块上提供这些前提。
+
+实例见 `AC.Lines.linesMoment`。
+
+## F3 · `AC.phi_le_psi`
+
+[`A303656lean/Moment.lean` L119](A303656lean/Moment.lean#L119)
+
+```lean
+theorem phi_le_psi (hd : Schedule δ) (R : Finset I) (J : I → Finset ι)
+    (τ : I → Point G → ℝ) (w W L : I → ℝ) (C : I → I → ℝ)
+    (hn : ∀ p ∈ R, ∀ x, 0 ≤ τ p x)
+    (hw : ∀ p ∈ R, 0 ≤ w p ∧ w p ≤ W p)
+    (ht : ∀ p ∈ R, ∀ x, τ p x ≤ 1 / L p)
+    (hc : ∀ p ∈ R, ∀ q ∈ R, q ≠ p → avg (fun x => τ p x * τ q x) ≤ C p q) :
+    phi δ R J τ w ≤ psi δ R J W L C
+```
+
+```text
+@AC.phi_le_psi : ∀ {I : Type u_1} [inst : DecidableEq I] {ι : Type u_2} [inst_1 : LinearOrder ι] [inst_2 : Fintype ι]
+  {G : ι → Type u_3} [inst_3 : (i : ι) → Fintype (G i)] [inst_4 : ∀ (i : ι), Nonempty (G i)] {δ : ι → ℝ},
+  AC.Schedule δ →
+    ∀ (R : Finset I) (J : I → Finset ι) (τ : I → AC.Point G → ℝ) (w W L : I → ℝ) (C : I → I → ℝ),
+      (∀ p ∈ R, ∀ (x : AC.Point G), 0 ≤ τ p x) →
+        (∀ p ∈ R, 0 ≤ w p ∧ w p ≤ W p) →
+          (∀ p ∈ R, ∀ (x : AC.Point G), τ p x ≤ 1 / L p) →
+            (∀ p ∈ R, ∀ q ∈ R, q ≠ p → (AC.avg fun x => τ p x * τ q x) ≤ C p q) → AC.phi δ R J τ w ≤ AC.psi δ R J W L C
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L125–137](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L125-L137)
+
+~~~~text
+若 $\bar w_p\ge w_p$，则 $b_p(u)\le D\bar w_p$。原环面每行、每列各至多一个点，因此 $K_p(u)\le\min(h_p/d_3,g_p/d_5)$，给出 $b_p(u)\le1/H_{p|d}$。用 $\mathbb E_u b_p=\omega_p\le\bar w_p$ 得
+$$
+C_{pq}=\min\left\{D\bar w_p\bar w_q,\ \frac{\bar w_p}{H_{q|d}},\ \frac{\bar w_q}{H_{p|d}}\right\}
+\ \ge\ \mathbb E_\mu[\tau_p\tau_q].
+\tag{8}
+$$
+当 $D=1$，精确值是 $\omega_p\omega_q$。对重叠周期，(8) 保留共同低位的代价。由 (1)、(5) 得
+$$
+\Psi_k=\sum_{p\in R_k}\frac{I(J_p)\bar w_p}{L_p}
++\sum_{\substack{p,q\in R_k\\p\ne q}}I(J_p\cup J_q) C_{pq}\ \ge\ \Phi_k .
+\tag{9}
+$$
+原环面的行列计数给出 $w_p\le1/H_p$，因此 (9) 总有一个只用周期的版本。
+~~~~
+
+(9) 的第二步。允许输入满足逐项不等式的任意上界。具体上界由 AC.Grid.pair_le 和 AC.Grid.Fits.trace_le 在下游无条件构造。
+
+实例见 `AC.Lines.linesMoment`。
+
+## F3 · `AC.subfamily_second`
+
+[`A303656lean/Panel.lean` L98](A303656lean/Panel.lean#L98)
+
+```lean
+theorem subfamily_second {B : M.Ix → M.States → Prop} (hb : Adapted B)
+    (hd : Schedule (onGrid M δ)) (hfit : ∀ p ∈ V, (A p).Fits M)
+    (hf : ∀ p ∈ V, Matching (F p))
+    (hw : ∀ p ∈ V, avg (fun x => bit (F p x)) ≤ W p) (k : M.Ix) :
+    E B (onGrid M δ) (past k) (fun x => fracAt k (badSets M A V F k) x ^ 2) ≤
+      Psi A V δ W k.val
+```
+
+```text
+@AC.subfamily_second : ∀ {I : Type u_1} [inst : DecidableEq I] {A : I → AC.Grid} {V : Finset I} {M : AC.Grid}
+  {δ : ℕ → ℝ} {F : (p : I) → (A p).Torus → Prop} {W : I → ℝ} {B : M.Ix → M.States → Prop},
+  AC.Adapted B →
+    AC.Schedule (AC.onGrid M δ) →
+      (∀ p ∈ V, (A p).Fits M) →
+        (∀ p ∈ V, AC.Matching (F p)) →
+          (∀ p ∈ V, (AC.avg fun x => AC.bit (F p x)) ≤ W p) →
+            ∀ (k : M.Ix),
+              (AC.E B (AC.onGrid M δ) (AC.past k) fun x => AC.fracAt k (AC.badSets M A V F k) x ^ 2) ≤ AC.Psi A V δ W ↑k
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L131–137](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L131-L137)
+
+~~~~text
+当 $D=1$，精确值是 $\omega_p\omega_q$。对重叠周期，(8) 保留共同低位的代价。由 (1)、(5) 得
+$$
+\Psi_k=\sum_{p\in R_k}\frac{I(J_p)\bar w_p}{L_p}
++\sum_{\substack{p,q\in R_k\\p\ne q}}I(J_p\cup J_q) C_{pq}\ \ge\ \Phi_k .
+\tag{9}
+$$
+原环面的行列计数给出 $w_p\le1/H_p$，因此 (9) 总有一个只用周期的版本。
+~~~~
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L393–399](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L393-L399)
+
+~~~~text
+## 10. 控制未截断部分时可省去旧新 pair
+
+**PROVED（同一 distorted measure 上的分组）**　把每轮的素数分为旧集 $O$ 与新集 $V$。令 $\alpha_{O,k},\alpha_{V,k}$ 分别为两子族在同一个低位状态上的覆盖比例。全轮的比例最多为两者之和。无论哪些低位 targets 已经揭示，(4) 和 (5) 都分别给出 $\mathbb E_{P_{k-1}}\alpha_{O,k}^2\le\Phi_{O,k}$、$\mathbb E_{P_{k-1}}\alpha_{V,k}^2\le\Phi_{V,k}$；两者均在**全体新旧先前 targets 共同决定的** $P_{k-1}$ 下成立。把每个子族自身的 (5) 或 (9) 的已认证上界除以 $4\delta_k(1-\delta_k)$ 后求和，记作 $B_O,B_V$。先逐轮对交叉项使用 Cauchy–Schwarz，再对轮索引使用同一不等式，得
+$$
+\sum_k\frac{\mathbb E_{P_{k-1}}\alpha_k^2}{4\delta_k(1-\delta_k)}
+\le (\sqrt{B_O}+\sqrt{B_V})^2 .
+\tag{12}
+~~~~
+
+适用于任意满足前缀依赖的历史 B，故涵盖 §10 的全体新旧先前 targets 情形。B 与本轮取出的子族不要求相同。此处只证明逐轮子族上界，尚未使用跨组的 Cauchy–Schwarz。
+
+实例见 `AC.Lines.linesMoment`。
+
+## F3 · `AC.second_le_psi`
+
+[`A303656lean/Panel.lean` L126](A303656lean/Panel.lean#L126)
+
+```lean
+theorem second_le_psi (hd : Schedule (onGrid M δ)) (hfit : ∀ p ∈ V, (A p).Fits M)
+    (hf : ∀ p ∈ V, Matching (F p))
+    (hw : ∀ p ∈ V, avg (fun x => bit (F p x)) ≤ W p) (k : M.Ix) :
+    E (badSets M A V F) (onGrid M δ) (past k)
+      (fun x => alpha (badSets M A V F) k x ^ 2) ≤ Psi A V δ W k.val
+```
+
+```text
+@AC.second_le_psi : ∀ {I : Type u_1} [inst : DecidableEq I] {A : I → AC.Grid} {V : Finset I} {M : AC.Grid} {δ : ℕ → ℝ}
+  {F : (p : I) → (A p).Torus → Prop} {W : I → ℝ},
+  AC.Schedule (AC.onGrid M δ) →
+    (∀ p ∈ V, (A p).Fits M) →
+      (∀ p ∈ V, AC.Matching (F p)) →
+        (∀ p ∈ V, (AC.avg fun x => AC.bit (F p x)) ≤ W p) →
+          ∀ (k : M.Ix),
+            (AC.E (AC.badSets M A V F) (AC.onGrid M δ) (AC.past k) fun x => AC.alpha (AC.badSets M A V F) k x ^ 2) ≤
+              AC.Psi A V δ W ↑k
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L109–137](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L109-L137)
+
+~~~~text
+## 5. 可计算的 pair 上界
+
+**PROVED（共同低位的精确条件化）**　对同轮 $p\ne q$ 设
+$$
+d_3=\gcd(m_p,m_q),\quad d_5=\gcd(n_p,n_q),\quad D=d_3d_5,\qquad
+H_{p|d}=\max(h_p/d_3,g_p/d_5).
+$$
+给定共同的 $u=(a\bmod d_3,b\bmod d_5)$，令 $K_p(u)$ 为原始 $h_p\times g_p$ 环面上属于 $F_p$ 且投影为 $u$ 的点数。设 $b_p(u)=DK_p(u)/(h_pg_p)$。则
+$$
+\mathbb E_\mu[\tau_p\tau_q]=\frac1D\sum_u b_p(u)b_q(u)
+=\frac{D}{h_pg_ph_qg_q}\sum_u K_p(u)K_q(u).
+\tag{7}
+$$
+
+固定 $a\bmod d_3$ 后，每一对分别模 $m_p,m_q$ 的兼容 lift 唯一确定一个模其 lcm 的数。事实上，联立 $a=r_p+m_pj\equiv r_q\bmod m_q$，除以 $d_3$ 后 $m_p/d_3$ 在模 $m_q/d_3$ 可逆。这证明两套剩余低位给定共同部分后均匀且独立。第二指数同理，两条指数轴在 $\mu$ 下独立。两个 $\tau$ 的条件期望因而相乘。对单个 $p$，平均掉其余低位再平均新块，等于在 $u$ 的 $h_pg_p/D$ 个 lift 中计数 $F_p$ 的比例，正好为 $b_p(u)$。最后对均匀的 $u$ 求平均得 (7)。这一步仅在 Haar 测度下进行，(4) 已单独承担 distortion 的影响。
+
+若 $\bar w_p\ge w_p$，则 $b_p(u)\le D\bar w_p$。原环面每行、每列各至多一个点，因此 $K_p(u)\le\min(h_p/d_3,g_p/d_5)$，给出 $b_p(u)\le1/H_{p|d}$。用 $\mathbb E_u b_p=\omega_p\le\bar w_p$ 得
+$$
+C_{pq}=\min\left\{D\bar w_p\bar w_q,\ \frac{\bar w_p}{H_{q|d}},\ \frac{\bar w_q}{H_{p|d}}\right\}
+\ \ge\ \mathbb E_\mu[\tau_p\tau_q].
+\tag{8}
+$$
+当 $D=1$，精确值是 $\omega_p\omega_q$。对重叠周期，(8) 保留共同低位的代价。由 (1)、(5) 得
+$$
+\Psi_k=\sum_{p\in R_k}\frac{I(J_p)\bar w_p}{L_p}
++\sum_{\substack{p,q\in R_k\\p\ne q}}I(J_p\cup J_q) C_{pq}\ \ge\ \Phi_k .
+\tag{9}
+$$
+原环面的行列计数给出 $w_p\le1/H_p$，因此 (9) 总有一个只用周期的版本。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L25–48](../../../analysis/persistent/n-tail-20261213/TARGET.md#L25-L48)
+
+~~~~text
+> 将 $p$ 分配给其支撑中最大素因子 $\ell=\ell_k$ 所在的轮 $R_k$。记 $J_p=\{j<k:\ell_j\mid h_pg_p\}$。
+
+支撑即 $h_pg_p$ 的素因子集，$\ell=\operatorname{top}(p)$。同轮作 §2 式 (1) 分解
+$$
+ h_p=m_ps_p,\quad g_p=n_pt_p,\quad s_p=\ell^{v_\ell(h_p)},\quad t_p=\ell^{v_\ell(g_p)},\quad L_p=\max(s_p,t_p).
+$$
+给定 $x\in Q_{k-1}$，取其 $a_0\bmod m_p,b_0\bmod n_p$，实际新块 $(a_0+m_pi,b_0+n_pj)$ 取遍 $0\le i<s_p,0\le j<t_p$，解数 $N_p(x)$，$\tau_p(x)=N_p(x)/(s_pt_p)\le1/L_p$。轮并集在同一低位上的新块覆盖比例为 $\alpha_k$。§6 的 **schedule C** 及 §4 式 (4) 的 inflation 为
+$$
+ \delta_k=\begin{cases}1/4&\ell_k\le31,\\1/2&\ell_k>31,\end{cases}
+ \qquad I(J)=\prod_{j\in J}(1-\delta_j)^{-1},\qquad I(\varnothing)=1 .
+$$
+对同轮不同 $p,q$ 定义（§5 (7)–(9)）
+$$
+ d_3=\gcd(m_p,m_q),\quad d_5=\gcd(n_p,n_q),\quad D=d_3d_5,\quad
+ H_{p|d}=\max(h_p/d_3,g_p/d_5),\quad H_{q|d}=\max(h_q/d_3,g_q/d_5).
+$$
+**T 全程取 $\bar w_p=1/H_p$**。令
+$$
+ C_{pq}=\min\left\{D\bar w_p\bar w_q,\ \frac{\bar w_p}{H_{q|d}},\ \frac{\bar w_q}{H_{p|d}}\right\},
+$$
+$$
+ \Psi_{V,k}=\sum_{p\in V\cap R_k}\frac{I(J_p)\bar w_p}{L_p}
+ +\sum_{\substack{p,q\in V\cap R_k\\p\ne q}} I(J_p\cup J_q) C_{pq},\qquad
+ B_V=\sum_{k=1}^n\frac{\Psi_{V,k}}{4\delta_k(1-\delta_k)} .
+~~~~
+
+式 (9) 与二阶矩上界的合成。A 是任意正周期对，F 是逐行逐列至多一点的真实集合。hfit 仅为两个轴的整除，hw 是实际密度上界。AC.Psi 取 top=k 的标签、低位素因子集合、L=max(s,t)、逐轴 gcd 和三项 C。用 R.erase p 实现有序异标签对，AC.psi_onGrid 保证共享坐标只计一次。取 W=1/H 即 TARGET 版本。F4–F5 将验证惰性素数的具体代入。
+
+实例见 `AC.Lines.linesMoment`、`AC.Lines.linesEquation`。

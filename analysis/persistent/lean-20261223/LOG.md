@@ -60,3 +60,8 @@
 - 12-26 14:14:08　Lean 单文件核验 `Trace.lean` 通过。
 - 12-26 14:14:33　Lean 单文件核验 `Trace.lean` 通过。
 - 14:14　AC.Grid.shared_lift 先解两轴一般 CRT，再分别替换当前 primary 块，得到真实的独立新样本。AC.Grid.pair_identity、pair_le、Fits.trace_count、Fits.trace_dep 全部编译成功。
+- 12-26 14:16:03　Lean 单文件核验 `Panel.lean` 通过。
+- 12-26 14:17:13　Lean 单文件核验 `PairExample.lean` 未通过（3 处），L34:46: error: Tactic `decide` failed to reduce。
+- 12-26 14:17:35　Lean 单文件核验 `PairExample.lean` 未通过（3 处），L46:12: error: don't know how to synthesize implicit argument `k`。
+- 12-26 14:17:59　Lean 单文件核验 `PairExample.lean` 通过。
+- 14:21　F3 的 lake build 成功。23 个主定理、含实例 30 条传递公理清单通过，模 15 的两条不相交直线给出 1/75 的共同低位乘积和 8/75 的整轮 Ψ。运行提交前构建和指定分支 push。
