@@ -199,3 +199,43 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 回到真实并集、分数与自适应核。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-11
+Lane / sub-task / target: A / (i)(iv)(v) 自适应与分数 / P196 与 (N)
+Headline (one sentence): 树的分岔不增加保总价的轮数，逐点最优拆分恰为并集，原相加 Cauchy 对真实并集失败。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): (A1) 对任意路径律及平均守恒费用成立，原价与实际最大价分别继承 (W0)、(Z1)。逐点命中内拆分的最优平方为 α²。Haar 并集满足 (A3)–(A5)，真实 23、67 对所有 targets 取最大后仍有 (21/121)²<(22/121)²。
+Hypotheses / conditions (verbatim): 每批未读位在取值前选定。保价份额非负、同一节点合计后平方，每条路径用至多 R 个节点，平均总量至少指定质量。逐点分数仅给命中者，命中点合计至少 1。Haar 与实际核分记。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P196 的位数，P-WALL-02–03，R01/S1 §§2–4，dossier §3。
+Proof location (section numbers of this report): ORDERS.md §§1–3。
+Most fragile step: Haar 的停时平均 (A2) 不能换成实际核平均。
+Numerical checks done (what, code location, result): code/overlap.py 和 code/trees.py 验算，详见 P-WALL-12。
+What this does NOT show: 单个小例子没有否定任何大窗渐近指数。
+Inputs still missing for the target: 需要真实到达律或重叠的算术信息。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 用熵把统一避点保证转为不依赖读序的约束。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-12
+Lane / sub-task / target: A / 真实重叠和读序有限检查 / P196 与 (N)
+Headline (one sentence): 小素数全目标枚举出现并集平方低于原式，六个光滑窗所选最大目标的单对中未见，实际自适应亦可严格改进。
+Claim type: FINITE COMPUTATION
+Polarity: NEUTRAL
+Exact statement(s): p<s≤500 全同 top 对四类共 7676428 组，191470 组 RU<N²，20/204 个对与类在两边各自最大化后仍严格。指定六窗最小的最大化目标 848 组中 824 组有交，较大单颗二阶矩均超过合计均值平方。105² 真面板八例有三例自适应最小实际二阶严格改进。
+Hypotheses / conditions (verbatim): 按 ORDERS §§4–5 的素数、固定 targets、两轴完整块，顺序优化只允许三个单独的块。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-11，wave4/tools/fibrekit.py。
+Proof location (section numbers of this report): ORDERS.md §§4–5，code/overlap.py、code/trees.py、code/receipts/。
+Most fragile step: 共同低位的 trace 乘积与完整点的相交必须分别计算。
+Numerical checks done (what, code location, result): 直接逐低位和 CRT 聚合比对 overlap.csv 的 SHA-256 为 9429252acd833496c3d33eef462ce0df73286fd1758196ca80de99e501829ed6，六窗表亦复核，树用有理数。
+What this does NOT show: 不推广为整轮重叠或任意参数下的最优顺序。
+Inputs still missing for the target: 真大窗的跨支撑算术。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 据 (A5) 检查高位集中量。
+=== END CARD ===
+```
