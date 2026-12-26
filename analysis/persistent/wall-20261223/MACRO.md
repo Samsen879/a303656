@@ -80,7 +80,7 @@ $$
 $$
                     0\le\mathcal D(R)\ll (\log V)/V .            \tag{MZ5}
 $$
-对每个筛素数 $l$ 取独立的 Bernoulli 变量 $Z_l$。将
+对每个筛素数 $l\le z,\ (l,2s)=1$ 取独立的 Bernoulli 变量 $Z_l$。将
 $P(Z)=\sum_i\lambda_i\prod_{l\mid i} Z_l$ 平方取均值。当成功率为 $1/l$，均值为 (MZ3) 的 $1/G$。改取成功率 $\mathbf1_{l\nmid R}/(l-1)$ 时为 $\mathcal D(R)$，故非负。若至多有 $V^2$ 个成功，则后一概率与前一概率之比至多
 $$
                 \prod_{l:Z_l=1\ {\rm or}\ l\mid R}(1-1/l)^{-1}.

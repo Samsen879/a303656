@@ -1019,3 +1019,23 @@ Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 把平方权减去保留示性后使用 (MZ1)。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-52
+Lane / sub-task / target: A / 原生正比例指数的数值下界 / P196 与 (N)
+Headline (one sentence): 无需任何判据，原 S 每个充分晚的窗都有至少 5·10^−14 X/log X 颗标号的两轴阶均大于 p^.5002。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): 原生 3,5 的 (GQ1) 成立，还可同时要求 (p−1)/2 在 [X^.499799,X^.500201] 没有除数。所有 req(C)≥.5002，恒真前提亦可。
+Hypotheses / conditions (verbatim): S=S_.453(X,1)。所有充分大的整数 X，起点未有效化。无 targets 限制。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P135、193–195；P-WALL-35 §3、51。
+Proof location (section numbers of this report): DIVISOR_INTERVAL.md §§1–5。
+Most fragile step: 预筛平方权只在减去保留示性后才付换元上筛常数。大素因子留下的短商用 (GQ4)，不把 (GQ5) 套到 0。
+Numerical checks done (what, code location, result): code/band.py 向下取整 1718 步，极限预筛比例 >.99442，余量 >.015。code/native_gap.py 六个窄段 q 的整窗实测，最大一组 10270 颗 S 中 10123 颗过加宽空档与两阶。
+What this does NOT show: 比例很小，没给 .5002 的密度一或多数，也没达到 P196 需要的幂。
+Inputs still missing for the target: 若要覆盖任意多数，需要控制更大范围的除数，或用 P-WALL-04 的非数值增量。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 区分多数的显式超半增量与每颗共同投影预算。
+=== END CARD ===
+```
