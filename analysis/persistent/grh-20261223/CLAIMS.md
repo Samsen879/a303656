@@ -685,3 +685,21 @@ Inputs still missing for the target: 真实共同阶和方向的集中程度。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 以原生标签直接测各方向合并前后的费用。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-39
+Lane / sub-task / target: A / 混合投影的单位费用 / N-COND
+Headline (one sentence): 由多陪集降序前缀的积分，D>300001 且 D/(h,g)≤√D/4 时所有原低位投影可取 γ=1。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): UNIFORM (165)–(168)。命中数平均和二次矩分别取两项的 max，W_p(d) 上界只用真实均值的上界、k/√D 和 C。
+Hypotheses / conditions (verbatim): (165) 对有限素域同一固定非零和的任意互异有序陪集对，子群固定。(167)–(168) 对惰性 p>5，完整非零目标，d|r。未用 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 PINNED (R2) 证明、P140、P225 §1.1，P-GRH-25、33。
+Proof location (section numbers of this report): UNIFORM.md §§1–3。
+Most fragile step: (166) 第四式用区间上端度数和下端目标，投影只在 d≥3 时用含 8/(9C) 的项。
+Numerical checks done (what, code location, result): code/uniform.py 覆盖 95674 个实区间，复核 327202 个陪集前缀、7888 个投影，含 11 颗 D>300001 的真素数。
+What this does NOT show: 单位费用仍须在真实共同阶上求和，不控制重数。
+Inputs still missing for the target: 同一低位聚集和例外大 k 的总量。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 与双端的共同阶参照量相减，估尚须输入的余项。
+=== END CARD ===
