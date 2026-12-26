@@ -53,3 +53,13 @@ bash code/complete.sh 1048576 4194304 3 31
 cmp .work/complete_1048576_4194304_3_31.csv code/receipts/complete_1048576_4194304_3_31.csv
 python3 -I -B -S code/complete.py code/receipts/complete_*.csv
 ~~~
+
+## 3. 小 top 的下一段（P-GRH-83，见 CORRIDOR）
+
+同样不限制 $C$，接上 §2，$3\le q\le13$ 截止到 $D=2^{24}$。新段 $(2^{22},2^{24}]$ 有 495 个 $D$，总和 4626422805，非空余数 144 个，惰性素数 121 颗，最大 342897787。与前两段合在一起，$300001<D\le2^{24},\ q\le13$ 全部包含在 $4\cdot10^9$ 以内。CPU 2557.483 秒，峰值 80956 KiB。
+
+~~~sh
+bash code/complete.sh 4194304 16777216 3 13
+cmp .work/complete_4194304_16777216_3_13.csv code/receipts/complete_4194304_16777216_3_13.csv
+python3 -I -B -S code/complete.py code/receipts/complete_4194304_16777216_3_13.csv
+~~~

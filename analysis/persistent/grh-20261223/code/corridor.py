@@ -1,10 +1,10 @@
 """Here: python3 -I -B -S code/corridor.py test
-Full: python3 -I -B -S code/corridor.py code/receipts/corridor_24_56_3_7_20_52.csv
+Full: python3 -I -B -S code/corridor.py full
 """
 from pathlib import Path
 from fractions import Fraction as F
 from collections import Counter
-from math import gcd,lcm,prod,ceil
+from math import gcd,lcm,prod,ceil,factorial
 import sys,csv
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from needle import D0,gamma16,read as needle_read
@@ -105,13 +105,49 @@ def tails():
         out.append(r)
     return out
 
+def expanded():
+    # Bound all C < 2^(b + floor((beta-96)/2)), larger for unit mass.
+    out=F()
+    for m,b,w in ((2,23,57),(4,16,50)):
+        for p,v in zip((3,5,7,11),(15,23,28,34)):assert p**10>2**v
+        a=[F(v,10) for v in (15,23,28,34)[:m]]
+        count=(97+sum(a))**m/(factorial(m)*prod(a))
+        st=5*F(4,3)**(m+1)*count
+        assert (F(98,97)**m/F(93,100))**6<2 and (F(98,97)**m/F(88,100))**4<2
+        z=st*F(21,8)*2**(b-1)/2**64/F(7,100)
+        u=st*2**(w-1)/2**96/F(12,100)
+        out+=z+u
+        print('expanded tail m',m,b,w,'up x1e18',ceil(z*10**18),ceil(u*10**18))
+    return out
+
+def full():
+    data={}
+    for lo,hi,b,J in ((3,7,20,52),(11,13,12,48)):
+        for i,j,t in ((24,56,J),(56,80,38),(80,96,38)):
+            x=check(root/f'corridor_{i}_{j}_{lo}_{hi}_{b}_{t}.csv')
+            assert data.keys().isdisjoint(x)
+            data.update(x)
+    part=needle_read(root/'needle_0_96_20.csv')
+    # For each D in the reused set the p cutoff gives C < 2^20.
+    assert (1<<51)//D0<1<<20
+    value={p:v for p,v in part.items() if p>2**38}
+    assert data.keys().isdisjoint(value)
+    print('reused hits',len(value))
+    data.update(value)
+    z=price(data)
+    t=expanded()
+    print('hits',len(data),'linear price up x1e18',ceil(z*10**18),'with tails',ceil((z+t)*10**18))
+    assert z+t<F(999999,10**12)
+    assert z+t+F('.00164100000010001')<F('.001642')
+
 def pilots():
     check('.work/corridor_24_31_3_7_10_39.csv',True)
     price(check('.work/corridor_39_51_3_13_9_40.csv',True))
     tails()
 if __name__=='__main__':
     if sys.argv[1]=='test':pilots()
-    elif sys.argv[1]=='tails':tails()
+    elif sys.argv[1]=='tails':tails();expanded()
+    elif sys.argv[1]=='full':full()
     else:
         data={}
         for path in sys.argv[1:]:
