@@ -1279,3 +1279,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 检验是否能把分方向的高度前推到真正共同的整数约束。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-65
+Lane / sub-task / target: A / (N) / 双方向见证与分配 / P196 与 (N)
+Headline (one sentence): 足够多的原生双关系见证会将零线加补点的模型盖转成真盖，高重时允许同一素数有竞争的目标。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 设 G=(Z/M)^2，r 为给定请求表的最小重数。对整数 k≥1，L_k=max_I(|I|−k|W(I)|)，W(I) 是 G₀ 或 G₁ 允许的不同真实标号并。原生 (N) 蕴涵 L_k≥r−a_k log|G|，a₁=0，a_k=−1/log(1−1/k)。P57、P63 负表有 (JZ2)。
+Hypotheses / conditions (verbatim): c=01；任意有限个奇 D>1 的单位斜率零线或单点；一颗只选一个固定 target，允许限真标签下截点。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-NTAIL-56、58 的原生方向记号。P-WALL-37、57、63。
+Proof location (section numbers of this report): PAIRED.md §§1–4。
+Most fragile step: 保留第一轴两种符号。分给同一颗的多个请求若有公共点，在该点的目标必须相同。期望未覆盖点数严格小于 1 才用随机法。
+Numerical checks done (what, code location, result): code/paired.py 检验 1850 个斜率、274 个见证，D=33 时 54 个分配各核 1089 点。
+What this does NOT show: 没有证明原生支持稀疏或足够丰富，单点未涵盖任意非零纤维。
+Inputs still missing for the target: 判定足以造成覆盖的方向与点能否同时出现。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 查仅凭最短关系可否限制这类覆盖。
+=== END CARD ===
+```
