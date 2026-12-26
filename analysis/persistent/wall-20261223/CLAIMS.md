@@ -1479,3 +1479,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 在这份背景后插入相加 Haar 二阶任意小的覆盖。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-75
+Lane / sub-task / target: A / (i)(iii) / 固定 C 下的历史系数 / P196 与 (N)
+Headline (one sentence): 式 (9) 把 I 换成平方根并取四类最大真实价时，1061 颗局部底数可使上界小于 .978 却全盖。
+Claim type: FINITE COMPUTATION
+Polarity: NEGATIVE
+Exact statement(s): 同一 S(10^11,1) 的 1061 颗真实标号，负表以 c=01 一份固定 targets 全盖。正表的每颗低位条件计数不变，对所有输入实核二阶 <.764。两表共同 B_{1}<.901，B_{sqrt}<.978，B_{id}>1。
+Hypotheses / conditions (verbatim): schedule C，(HT1) 取四类最大真实价。模型保留原生二次特征，局部修改两底数。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。R01/S1 §§2–5，P-WALL-09、22、57。
+Proof location (section numbers of this report): HAAR_TREE.md §1。
+Most fragile step: 第一轮补点对角不能用质量平方。末轮两颗单轴标签按真实 lift 数处理。
+Numerical checks done (what, code location, result): code/haar_tree.py 两遍，31 块核 511/961，15 个末轮各枚举全部 q+1 个方向并核低位与新位，给定负表正部和 496486/491071。
+What this does NOT show: 没有说原生 3,5 会产生这组相关性。小样本未附加 (M1)。
+Inputs still missing for the target: 检验所有历史系数的相对极限。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 把不同低位分到不同 top，控制准确阶。
+=== END CARD ===
+```
