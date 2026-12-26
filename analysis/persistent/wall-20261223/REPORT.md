@@ -1,6 +1,6 @@
 # P196 到底挡在哪里
 
-**B(2) · 同一批真实光滑素数上，两份局部数据可以逐颗同阶、同目标点数，甚至每个固定方向最终逐颗越过平方根，却一份能用实际并集核避开全部固定目标，另一份在任意晚的尾部全覆盖。**
+**B(2) · 同一批真实光滑素数上，两份局部数据可以逐颗同阶、同目标点数、对每个给定低位也同 trace，甚至每个固定方向最终逐颗越过平方根，却一份能用实际并集核避开全部固定目标，另一份在任意晚的尾部全覆盖。**
 
 ## 1. 判据类的精确定义
 
@@ -144,6 +144,14 @@ $$
 $$
 这时多个共同高位都可分担。正面在实际历史的正部总额 $<.965$，四类和全部固定 targets 有共同避点；反面仍可在任意晚的尾部固定目标全盖。因此 **(N) 和这种树的模型正比例 req 至多为 $3/4$**，已低于 P196 对原 $S$ 的密度一门槛。这个数字不能移给只报真实并集的原核。
 
+### 3.6 单颗 trace 相同到什么程度
+
+[SCALED](SCALED.md)、[LAST](LAST.md)、[DISTANCE](DISTANCE.md) 把正反差异限定在第一底数的**一个**分量。每个改动处取 $D$ 无平方因子，只换 $s\bmod q$，$q=P^+(D)$。这使第一轴置换在 $D/q$ 上为恒等。因此对每个给定的低位状态、每个 parity 和每个 target，结算时单颗 $\tau_p$ 的值都不动。R01/S1 的 $\Phi_k$ 连每一个 Haar 乘积都一样。能变的是不同标签在**同一个新子点**上是否一起命中，进而实际历史分布也能变。
+
+先固定负表，再指定各 $q$ 要测试的斜率，正表保留被测斜率，把其余零线的 $q$ 部合并到两个值。用实际正部时，可给每个 $q$ 额外列出 $q/1000$ 个斜率，连半径 $\sqrt q/200$ 的**全部**方向的准确阶也相同。若扩大到 $\lfloor\sqrt q\rfloor$，用小方框中两个点的差，已能查出任何一行的这种改动。用较少的指定方向还能得到实际二阶 $<.955$ 的整表。对任意给定 $f(p)=p^{o(1)},\ \eta(p)\to0$，后一个版本可使半径 $f(p)$ 内全部非零方向同时同阶且最终逐颗 $>p^{1/2+\eta(p)}$。低指数背景的 $3/4$ 结论也可与指定低位 trace 相同合用，见 (B26)，不要求它对增长方框有这个逐颗下界。
+
+**至少改几颗。** 有固定余量的正表核若逐素数块密度有界，正面避开全部 targets 的那部分概率，必须被负表的改动行新增的命中点覆盖。若这些行 $H_p>\sqrt p$，每行在该核下至多有 $X^{-1/2+o(1)}$ 的质量。故晚窗翻成全覆盖至少要改 $X^{1/2-o(1)}$ 行。上述两种背景都能做到 $X^{1/2+o(1)}$，原有行数再多也不降低这个主幂。这里须有核的正余量，未由单独 (N) 推出改动下界。
+
 ## 4. 数值与重放命令
 
 从仓库根运行。每个脚本开头说明重放入口。除已注明的 C++17、GMP 外只需 Python 3 标准库。各组可单独执行，长计算分开运行。
@@ -164,7 +172,7 @@ for name in macro_sieve band native_gap majority endpoints critical
 do
     python3 -I -B -S "code/$name.py"
 done
-for name in cover model_bounds global_pair supply select_cover background twin_panel twin_directions multiple reserve high_order
+for name in cover model_bounds global_pair supply select_cover background twin_panel twin_directions multiple reserve high_order scaled_pool last_axis
 do
     python3 -I -B -S "code/$name.py"
 done
@@ -178,6 +186,7 @@ done
 |极光滑子窗|$X=2^{22}$ 时 $S_{.304}$ 有 2035 颗，$3\mid p-1$ 有 1451 颗。|[HALVES §7](HALVES.md)、[LIMITS §5](LIMITS.md)|
 |有限同阶两表|$S_{.304}(10^9,1)$ 取 1248 颗，局部 $h=g=53$。负表 2809 点至少八重全盖。正表同目标只中 131 点，异号、同号所有目标最大 1300、2496 点。|[MULTIPLE §4](MULTIPLE.md)，有限例允许方向重复|
 |逐颗超半版|2048 个子集缩尺选位最小数 37。另在 $D=1309$ 逐点核验 1713481 个局部输入的补点规则及 44 组两表 fibre。|[RESERVE §4](RESERVE.md)、[HIGHORDER §7](HIGHORDER.md)，这两项未枚举天文尺度的完整覆盖|
+|指定低位与改动数|四类共 6853924 格低位置换验证。模 257 保护半径 15 时只改一行，最大覆盖由 66049 点降到 65794 点，(B22) 前两步恰取等。|[LAST §6](LAST.md)、[DISTANCE §2](DISTANCE.md)，缩尺例未满足逐颗超半|
 |整窗反向检验|9468 次低位投影，652074 个整数分拆先按间隔筛选，30852 颗惰性标号做缩尺分组。另有 5528 颗做赋值。|[SHARED §4](SHARED.md)、[PACKING §3](PACKING.md)、[WHOLE §5](WHOLE.md)|
 |提前报坏|96 棵树，16872 个未报坏父节点。另有九个及四个近等份的真实标号各 48 颗。|[EARLY §3](EARLY.md)、[THREEQUARTERS §4](THREEQUARTERS.md)|
 |原生增量与端点|预筛取整 1718 步。六个窄段的最大一组 10270 颗光滑素数。16 颗 601 位二进制素数逐个除数核对。|[DIVISOR_INTERVAL §6](DIVISOR_INTERVAL.md)、[MAJORITY §6](MAJORITY.md)、[ENDPOINTS §4](ENDPOINTS.md)|
@@ -202,8 +211,8 @@ python3 -I -B -S code/twin_replay.py check
 
 ## 6. 人工最该先查的三处
 
-1. [RESERVE §§2–3](RESERVE.md) 对任意临时子集的一致性，尤其分固定进程后的小导子、主项 $1/\varphi(4B)$ 和标记稀薄度的极限顺序。
-2. [HIGHORDER §§3–6](HIGHORDER.md) 从每点成功概率到一张固定表，再到去重指派、(K7) 和正面的同历史并集费用。可先用 [MODEL §§3–5](MODEL.md) 核查不依赖这条新供给的 B(2) 版本。
+1. [RESERVE §§2–3](RESERVE.md) 与 [SCALED §§2–3](SCALED.md) 对任意临时子集的一致性，尤其分固定进程后的小导子、主项 $1/\varphi(4B)$ 和标记稀薄度的极限顺序。
+2. [LAST §§3–5](LAST.md) 从每点成功概率到一张固定表，再到去重指派、(B14) 和正面的同历史并集费用。可先用 [MODEL §§3–5](MODEL.md) 核查不依赖这条新供给的 B(2) 版本。
 3. [REFLECTION §§3–5](REFLECTION.md) 和 [HALVES §§4–6](HALVES.md) 的绝对值位置、条件化 Fourier 界与双式筛中的单次 $d/\varphi(d)$。这是加强 req 数字的独立依赖，B(2) 的基础版不需要它。
 
 ## 7. 唯一最好的下一步
@@ -212,20 +221,20 @@ python3 -I -B -S code/twin_replay.py check
 
 ```text
 === RESULT CARD ===
-Claim ID: P-WALL-50
-Lane / sub-task / target: A / 对原 S 正比例要求的进一步分离 / P196 与 (N)
-Headline (one sentence): 提前报坏的树和 (N) 的模型 req 至多 3/4，低于 P196 原密度一要求，同阶同单颗点数仍容许任意晚全覆盖。
+Claim ID: P-WALL-58
+Lane / sub-task / target: A / 相反数据的最少改动 / P196 与 (N)
+Headline (one sentence): 从有固定余量的实核翻成晚窗全盖，逐颗超半时最少改动的主幂是 1/2，逐状态 trace 也可以完全相同。
 Claim type: NEGATIVE STRUCTURAL
 Polarity: NEGATIVE
-Exact statement(s): 两完整表 Q± 保留 WHOLE §1 的共同约束，各有 (ZQ9)。Q+ 在 (X1) 参数下按 EARLY 首报停止的正部 <.965，对任意有限面板和所有固定 targets 有 (N)。Q− 在任意晚尾部全覆盖。相对模型中 (ZQ10) 成立，有趋零增量输入时 req₁=1/2。
-Hypotheses / conditions (verbatim): THREEQUARTERS §§1–3 的局部底数与精度选择。模型类须含正表。真实惰性素数与前缀至 10^9，起点未有效化，费用常数有效。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P195、268；P-WALL-32–33、41–42、45–49。
-Proof location (section numbers of this report): THREEQUARTERS.md §§1–3。
-Most fragile step: 用完整低位 gcd 后共有的高部从分子扣走；每个高素数都能按 n/l 计数。精度趋零的阶分布另需两颗近四分之一次幂的计数。
-Numerical checks done (what, code location, result): code/three_quarters.py 在 48 颗九项标号上证明只用 top 的 (Y2) 不过，提前主幂有严格余量；48 颗四项另查。code/early.py 核联合预算。
-What this does NOT show: 不将提前报坏归给未经改动的真实 (X1) 正部，也没有给出原生 3,5 的 req 上界或 A 档。
-Inputs still missing for the target: 对原生问题仍需底数特有的跨标签信息。
+Exact statement(s): (B22) 给改动行的新增质量下界。改动处 H>√p 时至少改 X^(.5−o(1)) 行。对任意 f(p)=p^o(1), η(p)→0，存在两完整表对半径 f 的全部方向逐颗同阶、最终同时超 p^(.5+η(p))，单颗 τ_p(y;z) 及 (5) 逐项相同，任意晚 S(X,1) 中仅改 X^(.5+o(1)) 行，从二阶 <.955 翻成全盖。另一背景保留 (B15)、(K17) 与模型 req≤3/4、req₁=1/2。
+Hypotheses / conditions (verbatim): 完整真实惰性素数，局部底数，前缀到 10^9。下界要正表有固定成功余量及逐块有界密度。正表对所有面板、parity 和固定目标；负表 c=01 一份固定 targets。存在起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。R01/S1 §§3–4；P-WALL-24、29–30、32–33、42、47、50、56–57。
+Proof location (section numbers of this report): DISTANCE.md §§1–4。
+Most fragile step: 差集须用两表支撑并集的 inflation。对不同窗用互不相交的标记素数范围及同一历史中的二阶费用。
+Numerical checks done (what, code location, result): code/last_axis.py 对半径 15 的改一行例在 (B22) 前两步恰取等值 320/66049，另核非平凡低位的新增质量和全部指数、费用常数。
+What this does NOT show: 不能把下界前提换成仅有 (N)，不声称原生 3,5 的真值或 req 上界。两种背景的分布要求须区别。
+Inputs still missing for the target: 排除同一批数字上分布极不均匀的重合方向，须用底数特有的算术。
 Suggested target status: DONE
-Proposed next sub-task (at most 3 lines): 区分允许提前报坏与只收真实并集的可达范围。
+Proposed next sub-task (at most 3 lines): 检验哪些跨标签关系能区别同一低位的两种联合律。
 === END CARD ===
 ```
