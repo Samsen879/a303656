@@ -1119,3 +1119,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 将可识别的斜率原值保留，只有其它斜率转向。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-57
+Lane / sub-task / target: A / terminal traces and changing only the final coordinate / P196 与 (N)
+Headline (one sentence): 每个给定低位的全部单颗 trace 和增长方框的阶相同，实际并集仍可从全盖降到正部可忽略。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 每个 0<v≤.001、B₀≥5 和一切充分大 X 有 U⊂S(X,1)，|U|≤X^(.5+24v)，h=g=D>p^(.5+7v/120)。负表每点至少 X^(2.5v) 个固定命中，(U7)≥X^(.2v)。任给 T_q 后，正表只转第一轴 q 部，满足 (B14)–(B15)，连 Φ_k 逐项相同。P 版 |T_q|≤q/1000，另护半径 √q/200，(B18)–(B19)；Q 版 |T_q|≤q^.48，另护 q^.24，真实二阶总额 ≤X^(−.03v)。
+Hypotheses / conditions (verbatim): 局部底数，真实标号与素域，负表 c=01、每标号一份 target。正面对全部 parity、所有固定 targets、(X1) 增序完整素数块任一合法历史。起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-26、38、41、56，R01/S1 §4 (5)，P-NTAIL TRIANGLE (T1)，其余见 LAST 正文。
+Proof location (section numbers of this report): LAST.md §§1–6。
+Most fragile step: 先固定负表与补点，去掉同 D 零线的完全重复，按 D/q 至多二重，正表任给清单后用至多两个额外单位。(B14) 中对所有 q 合算阶的变化。
+Numerical checks done (what, code location, result): code/last_axis.py。D=1309 核四类 6853924 格并集 15631/14399。q=257 半径 15 仅改一行，异号最大 66049/65794；半径 16 识别全部。缩尺例另标放宽。
+What this does NOT show: 不覆盖先开第一轴标记位的全部变序；低位单颗条件律不决定同轮联合律。未给原生 3,5 反例。
+Inputs still missing for the target: 控制同一末轮子点上的跨标号事件。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 插入整表，确定阶和标签规模的量词。
+=== END CARD ===
+```
