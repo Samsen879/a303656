@@ -775,3 +775,21 @@ Inputs still missing for the target: 更大的 top 与剩余重数。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 把这一有限面板纳入按轮比较。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-44
+Lane / sub-task / target: A / 按 top 提前共同阶的可付区间 / N-COND
+Headline (one sentence): (176) 的 23 段增长曲线在全部 D≥2^173 允许至少一单位，合计范数 <.033631。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): TRANCHES (176)–(178) 和 §1 表。另加 P-GRH-43 即可接上 q≤31、C≤127 的全零目标及文中列明的非零标签。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 此处只用第一族 (1,1,1)。原 schedule C 及同一原历史，固定 parity 与逐素数固定 targets。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-18、30–32、40、43，基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P33 (G2)。
+Proof location (section numbers of this report): TRANCHES.md §§1–2。
+Most fragile step: (178) 对 DD' 的乘积取对数再平均，远端对每个组复用完整余项上界。组间只通过同轮内积平方和合并。
+Numerical checks done (what, code location, result): bash code/tranches.sh 的 2049 行合计与原收据整表相同，23 组全部上界通过，合计上整前约 .033630695。
+What this does NOT show: 每个共同阶超过已付质量的部分尚有余项。
+Inputs still missing for the target: 真实共同阶正偏差。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 对固定 top 补充能随 D 快速增长的上界，减小极远段的算术条件。
+=== END CARD ===

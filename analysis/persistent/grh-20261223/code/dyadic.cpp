@@ -1,5 +1,8 @@
-// Here: bash code/dyadic.sh
+// Here: bash code/dyadic.sh, or bash code/tranches.sh with COST_SLICES
 #include <gmpxx.h>
+#ifdef COST_SLICES
+#include <fstream>
+#endif
 #include <algorithm>
 #include <array>
 #include <ctime>
@@ -32,14 +35,32 @@ static void geom(const Seq& t,Seq& a,int b,int p){
     }
 }
 // P0 at finite primes, with the same grid on both logarithms.
+#ifdef COST_SLICES
+static ofstream trace;
+static void emit(int bound,const Seq& a){
+    trace<<bound;
+    for(auto& z:a)trace<<","<<z;
+    trace<<"\n";
+    guard(bool(trace));
+}
+#endif
 static Seq front(int Q,int u,int L,Seq& partial){
     int N=L*2*u;
     vector<bool> comp(Q+1);
     Seq t(N+1),x(N+1),y(N+1),w(N+1);
     t[0]=S;
     Z v;int ct=0;
+#ifdef COST_SLICES
+    int prev=0;
+#endif
     for(int p=3;p<=Q;p+=2)if(!comp[p]){
         if(p<=Q/p)for(int z=p*p;z<=Q;z+=2*p)comp[z]=true;
+#ifdef COST_SLICES
+        for(int b:{5,37,101,251,401,601,1001,2001,5001,9974,30001,100001}){
+            if(prev<b&&p>=b)emit(b,partial);
+        }
+        prev=p;
+#endif
         ++ct;mpz_ui_pow_ui(v.get_mpz_t(),p,u);
         int b=mpz_sizeinbase(v.get_mpz_t(),2);
         geom(t,x,b,p);geom(x,y,b,p);
@@ -51,6 +72,9 @@ static Seq front(int Q,int u,int L,Seq& partial){
             else t[i]+=4*x[i]+2*y[i];
         }
     }
+#ifdef COST_SLICES
+    emit(Q,partial);
+#endif
     Seq a(2*L+1);
     for(int i=0;i<=2*L;i++)a[i]=t[i*u];
     cout<<"# "<<Q<<" "<<u<<" "<<L<<" "<<ct<<" "<<S<<" "<<a[0];
@@ -96,7 +120,13 @@ static Seq primaries(const Seq& a,int k){
     return t;
 }
 int main(int argc,char**argv){
+#ifdef COST_SLICES
+    guard(argc==6);
+    trace.open(argv[5]);
+    guard(bool(trace));
+#else
     guard(argc==5);
+#endif
     int h=stoi(argv[1]),u=stoi(argv[2]),L=stoi(argv[3]),K=stoi(argv[4]);
     guard(16<=h&&h<=22&&u>0&&u<=64&&L>0&&L<=2500&&K>=32&&K<=500);
     Seq small(L+1),large(L+1);
@@ -109,7 +139,14 @@ int main(int argc,char**argv){
         for(int l=0;l<=L;l++){
             large[l]+=up(3*t[max(0,2*l-2*(k+1))]*(722*d+1530*hi[k%4]),(1000*k*d)<<k);
         }
+#ifdef COST_SLICES
+        for(int b:{21,24,28,32,40,48,64,80,120,240})
+            if(k+1==b)emit(-b,large);
+#endif
     }
+#ifdef COST_SLICES
+    trace.close();guard(bool(trace));
+#endif
     cout<<" "<<K<<" "<<a[0]<<" "<<J<<"\nlog2D,small,large\n";
     for(int l=0;l<=L;l++)cout<<l<<","<<small[l]<<","<<large[l]<<"\n";
     cerr<<"complete "<<double(clock())/CLOCKS_PER_SEC<<" CPU s\n";
