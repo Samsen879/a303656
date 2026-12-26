@@ -179,3 +179,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 确定一个在稀疏例外上真正利用共同小整数的输入。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-10
+Lane / sub-task / target: A / 公共幂的次数压力测试 / P196 与 (N)
+Headline (one sentence): 同一个覆盖对所有公共幂 n 同时通过次数 r^r n^(log₂log₂(4n)) 以内的全部扭点重数检验。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 模型新增扭点对任意 n≥1、非零有理 F 且 deg F≤r^r n^(log₂log₂(4n)) 有 Σ log(p)ν_{Z_p^n}(F)≤r^(−32)n deg F。二项式乘积不限次数。n=1 时若完全取消次数上限，则最优次数比至少 log X。
+Hypotheses / conditions (verbatim): P-WALL-09 构造的单窗两张表，轨道按公共幂后实际合并计权，r≥2^128 且满足该构造的起点。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-09，P55 §1.2 与 TORUS (T4)。
+Proof location (section numbers of this report): POWER.md §§1–5。
+Most fragile step: 不同原阶在幂代入后能落入同一轨道。主表合并到深度零处须先加后平方，补表跨 gcd 须用三角不等式。
+Numerical checks done (what, code location, result): code/model_bounds.py，q=3,5,7 全部投影及 450 个复合模数区间测试。小 q 不替代原参数折扣。
+What this does NOT show: 没有把这个次数假设当成真素数定理。没有允许原生多项式求值或任意次数。
+Inputs still missing for the target: 若靠次数方法排除此模型，需越过明确范围或用求值信息。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 回到真实并集、分数与自适应核。
+=== END CARD ===
+```
