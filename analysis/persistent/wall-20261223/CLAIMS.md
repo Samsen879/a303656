@@ -679,3 +679,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 计数 b<1/3 的惰性光滑素数并回测共享阈值。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-35
+Lane / sub-task / target: A / 含全部小素数幂的极光滑窗 / P196 与 (N)
+Headline (one sentence): 每个固定 b>e^(−1/2)/2 在 P193 的非例外进程都有正比例的惰性光滑素数，尤其可取 b=.304。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): 存在 c_b>0,Q_b 使 |S_b(X,d)|≥c_b X/(φ(4d) log X)，要求 p−1 的所有素数幂因子均≤X^b。
+Hypotheses / conditions (verbatim): 固定 b>e^(−1/2)/2，Q≥max(10^8,Q_b) 为整数，Q^8≤log X≤Q^12，奇 1≤d≤exp(Q/100)，P193 的 f(Q) 不整除 d。起点未给数值，作障碍用。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-13、21、34，P-NTAIL-134–135 (A4),(A11) 证明、193–195、GROWTH §2。
+Proof location (section numbers of this report): HALVES.md §§1–7。
+Most fragile step: 不光滑时取唯一大素因子作双式变量，先按其余部分把补数价格移到右侧，按 (R12) 的绝对差付款。筛中保留整除模数的素数处的单根，确保全部 d 的一致性。
+Numerical checks done (what, code location, result): code/halves.py，常数、60 组混合平方权、900 个根数及 25 个真实窗。(R1) 另有 code/reflection.py。
+What this does NOT show: 端点和文献最优性未断言。本身不是原生大阶定理。
+Inputs still missing for the target: 须代回现有各计价类，尤其 j 无界的临界价。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 用小于 1/3 的窗口检查联合阶及第三幂 incidence 的算术要求。
+=== END CARD ===
+```
