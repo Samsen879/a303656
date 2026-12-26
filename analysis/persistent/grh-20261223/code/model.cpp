@@ -261,6 +261,7 @@ struct Batch {
         }
     }
 };
+#ifndef MODEL_LIBRARY
 int main(int argc,char**argv){
     if(argc!=7)throw invalid_argument("seed batches scale k0 k1 batchoffset");
     U seed=stoull(argv[1]);int batches=stoi(argv[2]),scale=stoi(argv[3]),k0=stoi(argv[4]),k1=stoi(argv[5]),bo=stoi(argv[6]);
@@ -287,3 +288,5 @@ int main(int argc,char**argv){
         cout.flush();
     }
 }
+
+#endif
