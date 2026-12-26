@@ -3576,5 +3576,295 @@
       "Small.series_test"
     ],
     "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.linear_atom",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 14 页 L20–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14)。辅助计数，固定平移 a 后，二次型之差变成线性方程。像包含 2 gcd(q,a₁,a₂) 的倍数，所以任一纤维的相对大小至多为该量除以 q。",
+    "examples": [
+      "Small.linear12"
+    ],
+    "test": "模 12，平移 (2,0)，右端 4。144 个点中 48 个给出这个差值，线性上界取等。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.entry_price",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L13–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。辅助界。有解时 content 整除右端，取公因子和的这一项并应用线性计数。未设 q 为奇数。",
+    "examples": [
+      "Small.linear12"
+    ],
+    "test": "模 12，平移 (2,0)，右端 4。144 个点中 48 个给出这个差值，线性上界取等。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.pair_bound",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L13–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。在两个坐标上平均整除指示函数，得 2∑_{d∣q, d∣t} 1/d。放入偶因子使此界较原文的 2V(T) 宽。",
+    "examples": [
+      "Small.linear12"
+    ],
+    "test": "模 12，平移 (2,0)，右端 4。144 个点中 48 个给出这个差值，线性上界取等。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.kernel_identity",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 14 页 L20–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14) 原文 Kq(t)=q⁻¹∑a βq(a)βq(a+t)。取变量 a=r−t，再交换两点的角色，得到等价的平移平均。",
+    "examples": [
+      "Small.kernel3"
+    ],
+    "test": "模 3 的自相关核在差 0、1 分别为 11/9、8/9，检验非零差的上界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.kernel_le",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L13–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 0≤Kq(T)≤2V(T)。这里仅证上界，其中除数和允许偶因子，故使用较弱的控制函数，仍能证明一致有界。",
+    "examples": [
+      "Small.kernel3"
+    ],
+    "test": "模 3 的自相关核在差 0、1 分别为 11/9、8/9，检验非零差的上界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.V16",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L9–11（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 ‖fq‖₂²=π² E_{µ⊗µ} Kq(S−S′)。完全等价。独立抽两次有序指数对，有限求和对应 µ 的两个边缘。",
+    "examples": [
+      "Small.kernel3",
+      "Small.profinite120"
+    ],
+    "test": "模 3 的自相关核在差 0、1 分别为 11/9、8/9。模 120 实际二阶矩为 π²·107/96。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.power_atom",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[A2 原文 PDF 第 8 页 L12–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。辅助概率界。约化至 d 后，非空纤维恰为一个指数周期类。包含底数与模数不互素的情况。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25 和 120 的底数 5 最终周期分别为 1、2。模 120 指数 0 和 2 碰撞，0 和 1 不碰撞。对应级数两项之和为 53/1200。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.collision",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[A2 原文 PDF 第 8 页 L12–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。对应原文只用底数 5 控制分母。固定第一个指数，用第二个指数的最大点质量控制同余概率。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25 和 120 的底数 5 最终周期分别为 1、2。模 120 指数 0 和 2 碰撞，0 和 1 不碰撞。对应级数两项之和为 53/1200。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.mean_divSum",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[A2 原文 PDF 第 8 页 L12–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。把有限控制函数在一个平移量上平均，界为 ∑_{d∣q} 1/(d ord_{d/5^v₅(d)}(5))，有限版。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25 和 120 的底数 5 最终周期分别为 1、2。模 120 指数 0 和 2 碰撞，0 和 1 不碰撞。对应级数两项之和为 53/1200。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.second_upper",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[A2 原文 PDF 第 8 页 L12–25（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。改用有限商的二次型平移，显式证 ‖f_q‖₂² ≤ 2π²∑_{d≥1} 1/(d ord_{d/5^v₅(d)}(5))。不主张得到了原文的 Fourier 系数公式。",
+    "examples": [
+      "Small.series_test",
+      "Small.profinite120"
+    ],
+    "test": "25、120 两项之和为 53/1200。模 120 的二阶矩严格大于模 1。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.bounded",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[A2 原文 PDF 第 8 页 L23–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。定性一致有界，由上一条和已证的级数收敛得出。对所有 q 同时成立。",
+    "examples": [
+      "Small.projection120"
+    ],
+    "test": "模 1 和模 120 的二阶矩之差为 π²·11/96。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.convergence",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 3 页 L25–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3) 原文 fj! → f∞ := πF 于 L²(H) 及 Haar-a.e.。等价，附带均值、极限的 L² 可积性，已解除一致有界前提。",
+    "examples": [
+      "Small.positive_on_50",
+      "Small.projection120"
+    ],
+    "test": "模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.A2_density",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 3 页 L21–25（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3) 原文 ρ=µ∗ν 有密度 F∈L²(H)，F≥0，∫F dH=1。等价。ρ 直接定义为四个独立 Haar 输入经同一和式所得的推前，F=f∞/π。",
+    "examples": [
+      "Small.positive_on_50",
+      "Small.projection120"
+    ],
+    "test": "模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.A2_projection",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 3 页 L25–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3) 原文 fq/π 是 F 关于 x mod q 的 conditional expectation。等价，Lean 用 H-a.e. 相等。",
+    "examples": [
+      "Small.positive_on_50",
+      "Small.projection120"
+    ],
+    "test": "模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.A2_iff_support",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 3 页 L28–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3)。支集外已逐点为零，ρ≪H 无条件成立。把 (1) 剩余部分改写为 H|K ≪ ρ，K 上不重新归一化。",
+    "examples": [
+      "Small.positive_on_50",
+      "Small.projection120"
+    ],
+    "test": "模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.A2_iff_zero_on_support",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 3 页 L28–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3) 原文 {f∞=0}=G∖K=⋃q{fq=0} mod H-null。点态有限零集与支集外的等式已证，故等价于 H({f∞=0}∩K)=0。此处未断言该值为零。",
+    "examples": [
+      "Small.positive_on_50",
+      "Small.projection120"
+    ],
+    "test": "模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.Aloc",
+    "refs": [
+      "V:17-21",
+      "A2:9-9"
+    ],
+    "comparison": "[原文 PDF 第 20 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=20) 原文 (POS) 等价于 H≪µ∗λ。ρ 是同一输出分布，先证 ρ≪H，再证明反向绝对连续与 POS 等价。",
+    "examples": [
+      "Small.positive_on_50",
+      "Small.projection120"
+    ],
+    "test": "模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.C_eq",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L19–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)、[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29)。原文 ‖fj!‖₂²→C 及 ‖F−fq‖² = ‖F‖²−‖fq‖²。这里 C 定义为极限函数的二阶矩，未识别为整数相关常数。",
+    "examples": [
+      "Small.positive_on_50",
+      "Small.projection120"
+    ],
+    "test": "模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.I3_iff",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29)。原文 lim_X ‖W−fq‖²_{2,X} = ‖F−fq‖² = ‖F‖²−‖fq‖²。第二等号已证，无条件改写第一等号。",
+    "examples": [
+      "Small.mask_test",
+      "Small.positive_on_50"
+    ],
+    "test": "用模 120 在最小值类置零的受控权重检验定模转移，同时检验实际能量下界。未给出 W 的全模数算术估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.V_from_I3",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29)。从 (I.3) 第一等式推出原文 V，已解除收敛及二阶矩假设。未证明算术前提。",
+    "examples": [
+      "Small.mask_test"
+    ],
+    "test": "模 120 的受控权重给出频率 1/30 和上界 2/15，实例只检验定模步骤。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.checked_chain",
+    "refs": [
+      "A2:9-9",
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "合成推论。把 A2 和 V 替换为当前尚缺的两个具体目标，分别为支集内零集零测和 (I.3) 第一等式。第三个前提 (N) 仍是全称条件。",
+    "examples": [
+      "Small.mask_test",
+      "Small.positive_on_50"
+    ],
+    "test": "检验真实模 120 柱集上的严格正性及受控定模权重，未假设已经验证全称 (N) 或两个无限前提。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.tail_density",
+    "refs": [
+      "A2:9-9",
+      "V:17-21",
+      "T:46-54",
+      "P:46-54"
+    ],
+    "comparison": "把 (N) 的充分条件替入 checked_chain。旧证书和全称尾条件为显式输入，没有加入任何浮点证书或无限前提的证明。",
+    "examples": [
+      "Small.mask_test",
+      "Small.positive_on_50"
+    ],
+    "test": "检验模 120 的严格正性、频率和局部均方，不能代替 OldCertificate、TailCondition 和两个无限前提。"
   }
 ]

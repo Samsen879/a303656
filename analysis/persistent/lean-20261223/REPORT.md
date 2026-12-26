@@ -1,4 +1,4 @@
-F1–F7 全部完成。F8 已证阶乘鞅几乎处处收敛、支集的有限零集等式及底数 5 的全模数 Romanoff 级数收敛。
+F1–F7 全部完成。F8 已证无条件 L² 与几乎处处收敛、输出密度及投影，A2 剩支集上的零集问题，V 剩算术均方逼近。
 
 ## 已形式化的定理
 
@@ -74,6 +74,12 @@ F1–F7 全部完成。F8 已证阶乘鞅几乎处处收敛、支集的有限零
 |`AC.Limit.energy_eq`、`AC.Limit.I4a_difference`、`AC.Limit.V_of_bound`|V 式 (I.3) 第二等式及式 (I.4a) 的条件证明|
 |`AC.Romanoff.weight_bound`、`AC.Romanoff.prime_weight_bound`、`AC.Romanoff.horizon`|A2 引理 6，V 的 T1，收敛证明采用较宽的对数平方界|
 |`AC.Romanoff.period_iff`、`AC.Romanoff.axis_order`、`AC.Romanoff.T1_summable`、`AC.Romanoff.T2_summable`|A2 PDF 第 4、7 页，V PDF 第 11–12 页 T1–T2，定性收敛|
+|`AC.Quad.linear_atom`、`AC.Quad.entry_price`、`AC.Quad.pair_bound`、`AC.Quad.kernel_le`|V 第 14、18 页，用包含偶数的除数和上界控制二次型之差|
+|`AC.Quad.kernel_identity`、`AC.Quad.V16`、`AC.Quad.power_atom`、`AC.Quad.collision`、`AC.Quad.mean_divSum`|V 式 (16) 与 A2 第 8 页的指数平均|
+|`AC.Quad.second_upper`、`AC.Quad.bounded`、`AC.Limit.convergence`|A2 第 8 页，有限二阶矩一致有界、阶乘层 L² 和几乎处处收敛|
+|`AC.Limit.A2_density`、`AC.Limit.A2_projection`、`AC.Limit.A2_iff_support`、`AC.Limit.A2_iff_zero_on_support`|A2 主定理 A 的第 1、2 项和第 3 项的等价改写|
+|`AC.Limit.Aloc`、`AC.Limit.C_eq`、`AC.Limit.I3_iff`、`AC.Limit.V_from_I3`|V 第 18、20、29 页，绝对连续、能量差及条件推论|
+|`AC.Limit.checked_chain`、`AC.Limit.tail_density`|条件推论，将支集内零集零测、(I.3) 第一等式与 (N) 或旧证书和尾条件合并|
 
 ## FINDINGS
 
@@ -91,11 +97,11 @@ P1 的真实零值前提与 (N) 的全称前提均未声称有独立证明。非
 
 整数 CRT 假设每个非负指数对都被某个赋值 1 的素数排除。未证明该全称假设或构造 genuine joint-nonregular 素数。实例取 7、19 和 lifts 9、23，得到 7604 mod 17689，排除 (0,0)、(1,0)，并证明 (0,1) 未被这组 lifts 排除。因此实例没有给出整数反例。
 
-F8 已证阶乘层几乎处处收敛。尚缺有限层二阶矩一致有界 SecondBound、支集内零集为零测集及 V 的算术估计。A2、V 是可展开的命题定义，未加入任何公理。
+F8 的 SecondBound、L² 与几乎处处收敛、ρ 的密度和条件期望均已证明。尚缺支集内零集为零测集及 V 的算术估计。A2、V 是可展开的命题定义，未加入任何公理。
 
 `I3` 是原文 (I.3) 第一等式，即每个固定 q 上实际 W 与 f_q 之差的窗口均方趋于 ‖f∞−f_q‖²。保留了完整指数域和零余数。模 120 的定模实例只把真实 f₁₂₀ 在四个最小值类上置零，证明对应频率 1/30 与上界 2/15。该实例没有代替 W 的算术估计。
 
-四个独立 Haar 输入的连续像给出实际输出律 ρ。核验模 120 余类 50 的 ρ 质量为 7/1800，四个零输入的输出模 120 为 106。已知支集外逐点为零，尚需 H({f∞=0} ∩ supp ρ)=0。
+四个独立 Haar 输入的连续像给出实际输出律 ρ。核验模 120 余类 50 的 ρ 质量为 7/1800，四个零输入的输出模 120 为 106。50 类的极限函数积分为 π·7/1800，存在支集内极限严格为正的点。已知支集外逐点为零，尚需 H({f∞=0} ∩ supp ρ)=0。
 
 Romanoff 级数采用阶的二进分段，保留 5 的全部幂。所证辅助上界是 O((log T)²)，只用于收敛性。未证明 V 对 T1、T2 的定量尾界。
 
@@ -105,4 +111,4 @@ Romanoff 级数采用阶的二进分段，保留 5 的全部幂。所证辅助�
 
 ## 唯一最好的下一步
 
-把全模数级数界用于模 q 两平方差的平均，证明 SecondBound。
+完成 A2 命题 13 的有限素数集精度截断，显式处理 p=5。

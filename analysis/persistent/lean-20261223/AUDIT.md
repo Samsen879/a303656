@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 272 个主定理条目，连同实例共检查 372 个不同声明。
+共 294 个主定理条目，连同实例共检查 397 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -4111,6 +4111,300 @@ AC.Small.series_test : ∑ d ∈ {25, 120}, AC.Romanoff.term5 d = 53 / 1200 ∧
 共用前文实例 `AC.Small.axis_test`。
 
 共用前文实例 `AC.Small.series_test`。
+
+## F8 · `AC.Quad.linear_atom`
+
+```text
+#print axioms AC.Quad.linear_atom
+'AC.Quad.linear_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 12，平移 (2,0)，右端 4。144 个点中 48 个给出这个差值，线性上界取等。
+
+[`AC.Small.linear12`](A303656lean/ProfiniteExample.lean#L34)
+
+```text
+AC.Small.linear12 : AC.Quad.content (2, 0) = 2 ∧
+  AC.Quad.entry (2, 0) 4 = 1 / 3 ∧ 12 * AC.Quad.entry (2, 0) 4 = 2 * ↑(AC.Quad.content (2, 0))
+#print axioms AC.Small.linear12
+'AC.Small.linear12' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Quad.entry_price`
+
+```text
+#print axioms AC.Quad.entry_price
+'AC.Quad.entry_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 12，平移 (2,0)，右端 4。144 个点中 48 个给出这个差值，线性上界取等。
+
+共用前文实例 `AC.Small.linear12`。
+
+## F8 · `AC.Quad.pair_bound`
+
+```text
+#print axioms AC.Quad.pair_bound
+'AC.Quad.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 12，平移 (2,0)，右端 4。144 个点中 48 个给出这个差值，线性上界取等。
+
+共用前文实例 `AC.Small.linear12`。
+
+## F8 · `AC.Quad.kernel_identity`
+
+```text
+#print axioms AC.Quad.kernel_identity
+'AC.Quad.kernel_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 3 的自相关核在差 0、1 分别为 11/9、8/9，检验非零差的上界。
+
+[`AC.Small.kernel3`](A303656lean/ProfiniteExample.lean#L14)
+
+```text
+AC.Small.kernel3 : AC.Quad.kernel 3 0 0 = 11 / 9 ∧
+  AC.Quad.kernel 3 0 1 = 8 / 9 ∧ AC.Quad.kernel 3 0 1 ≤ 2 * AC.Quad.divSum 3 (1 - 0)
+#print axioms AC.Small.kernel3
+'AC.Small.kernel3' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Quad.kernel_le`
+
+```text
+#print axioms AC.Quad.kernel_le
+'AC.Quad.kernel_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 3 的自相关核在差 0、1 分别为 11/9、8/9，检验非零差的上界。
+
+共用前文实例 `AC.Small.kernel3`。
+
+## F8 · `AC.Quad.V16`
+
+```text
+#print axioms AC.Quad.V16
+'AC.Quad.V16' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 3 的自相关核在差 0、1 分别为 11/9、8/9。模 120 实际二阶矩为 π²·107/96。
+
+共用前文实例 `AC.Small.kernel3`。
+
+共用前文实例 `AC.Small.profinite120`。
+
+## F8 · `AC.Quad.power_atom`
+
+```text
+#print axioms AC.Quad.power_atom
+'AC.Quad.power_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 25 和 120 的底数 5 最终周期分别为 1、2。模 120 指数 0 和 2 碰撞，0 和 1 不碰撞。对应级数两项之和为 53/1200。
+
+共用前文实例 `AC.Small.axis_test`。
+
+共用前文实例 `AC.Small.series_test`。
+
+## F8 · `AC.Quad.collision`
+
+```text
+#print axioms AC.Quad.collision
+'AC.Quad.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 25 和 120 的底数 5 最终周期分别为 1、2。模 120 指数 0 和 2 碰撞，0 和 1 不碰撞。对应级数两项之和为 53/1200。
+
+共用前文实例 `AC.Small.axis_test`。
+
+共用前文实例 `AC.Small.series_test`。
+
+## F8 · `AC.Quad.mean_divSum`
+
+```text
+#print axioms AC.Quad.mean_divSum
+'AC.Quad.mean_divSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 25 和 120 的底数 5 最终周期分别为 1、2。模 120 指数 0 和 2 碰撞，0 和 1 不碰撞。对应级数两项之和为 53/1200。
+
+共用前文实例 `AC.Small.axis_test`。
+
+共用前文实例 `AC.Small.series_test`。
+
+## F8 · `AC.Quad.second_upper`
+
+```text
+#print axioms AC.Quad.second_upper
+'AC.Quad.second_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+25、120 两项之和为 53/1200。模 120 的二阶矩严格大于模 1。
+
+共用前文实例 `AC.Small.series_test`。
+
+共用前文实例 `AC.Small.profinite120`。
+
+## F8 · `AC.Quad.bounded`
+
+```text
+#print axioms AC.Quad.bounded
+'AC.Quad.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 1 和模 120 的二阶矩之差为 π²·11/96。
+
+共用前文实例 `AC.Small.projection120`。
+
+## F8 · `AC.Limit.convergence`
+
+```text
+#print axioms AC.Limit.convergence
+'AC.Limit.convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。
+
+[`AC.Small.positive_on_50`](A303656lean/ProfiniteExample.lean#L47)
+
+```text
+AC.Small.positive_on_50 : ∫ (x : AC.Limit.Zhat) in AC.Limit.cylinder 120 50, AC.Limit.limit x ∂AC.Limit.H =
+    Real.pi * (7 / 1800) ∧
+  (∃ x ∈ AC.Limit.K, (AC.Limit.proj 120) x = 50 ∧ 0 < AC.Limit.limit x) ∧ Real.pi ^ 2 * (107 / 96) ≤ AC.Limit.C
+#print axioms AC.Small.positive_on_50
+'AC.Small.positive_on_50' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.projection120`。
+
+## F8 · `AC.Limit.A2_density`
+
+```text
+#print axioms AC.Limit.A2_density
+'AC.Limit.A2_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。
+
+共用前文实例 `AC.Small.positive_on_50`。
+
+共用前文实例 `AC.Small.projection120`。
+
+## F8 · `AC.Limit.A2_projection`
+
+```text
+#print axioms AC.Limit.A2_projection
+'AC.Limit.A2_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。
+
+共用前文实例 `AC.Small.positive_on_50`。
+
+共用前文实例 `AC.Small.projection120`。
+
+## F8 · `AC.Limit.A2_iff_support`
+
+```text
+#print axioms AC.Limit.A2_iff_support
+'AC.Limit.A2_iff_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。
+
+共用前文实例 `AC.Small.positive_on_50`。
+
+共用前文实例 `AC.Small.projection120`。
+
+## F8 · `AC.Limit.A2_iff_zero_on_support`
+
+```text
+#print axioms AC.Limit.A2_iff_zero_on_support
+'AC.Limit.A2_iff_zero_on_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。
+
+共用前文实例 `AC.Small.positive_on_50`。
+
+共用前文实例 `AC.Small.projection120`。
+
+## F8 · `AC.Limit.Aloc`
+
+```text
+#print axioms AC.Limit.Aloc
+'AC.Limit.Aloc' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。
+
+共用前文实例 `AC.Small.positive_on_50`。
+
+共用前文实例 `AC.Small.projection120`。
+
+## F8 · `AC.Limit.C_eq`
+
+```text
+#print axioms AC.Limit.C_eq
+'AC.Limit.C_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。
+
+共用前文实例 `AC.Small.positive_on_50`。
+
+共用前文实例 `AC.Small.projection120`。
+
+## F8 · `AC.Limit.I3_iff`
+
+```text
+#print axioms AC.Limit.I3_iff
+'AC.Limit.I3_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+用模 120 在最小值类置零的受控权重检验定模转移，同时检验实际能量下界。未给出 W 的全模数算术估计。
+
+共用前文实例 `AC.Small.mask_test`。
+
+共用前文实例 `AC.Small.positive_on_50`。
+
+## F8 · `AC.Limit.V_from_I3`
+
+```text
+#print axioms AC.Limit.V_from_I3
+'AC.Limit.V_from_I3' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 的受控权重给出频率 1/30 和上界 2/15，实例只检验定模步骤。
+
+共用前文实例 `AC.Small.mask_test`。
+
+## F8 · `AC.Limit.checked_chain`
+
+```text
+#print axioms AC.Limit.checked_chain
+'AC.Limit.checked_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+检验真实模 120 柱集上的严格正性及受控定模权重，未假设已经验证全称 (N) 或两个无限前提。
+
+共用前文实例 `AC.Small.mask_test`。
+
+共用前文实例 `AC.Small.positive_on_50`。
+
+## F8 · `AC.Limit.tail_density`
+
+```text
+#print axioms AC.Limit.tail_density
+'AC.Limit.tail_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+检验模 120 的严格正性、频率和局部均方，不能代替 OldCertificate、TailCondition 和两个无限前提。
+
+共用前文实例 `AC.Small.mask_test`。
+
+共用前文实例 `AC.Small.positive_on_50`。
 
 ## F4 · fibrekit 逐项核对
 

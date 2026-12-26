@@ -150,3 +150,9 @@ public import A303656lean.SmallOrders
 public import A303656lean.Romanoff
 public import A303656lean.PeriodOrder
 public import A303656lean.RomanoffExample
+public import A303656lean.Plane
+public import A303656lean.Entry
+public import A303656lean.QuadKernel
+public import A303656lean.SecondBound
+public import A303656lean.Profinite
+public import A303656lean.ProfiniteExample

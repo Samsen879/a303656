@@ -365,3 +365,17 @@
 - 17:29　Plane 单文件预检退出码 0。
 - 17:30　Entry 单文件预检退出码 1。
 - 17:30　F8 通过底数 5 的 Romanoff 级数定性收敛。精确核对 period 为去除 5 部分的模数上 5 的阶。7439 jobs，272 个条目、372 个声明。
+- 17:30　Entry 单文件预检退出码 0。
+- 17:31　Lake 构建 Plane、Entry 返回 0。
+- 12-26 17:31:45　Lean 单文件核验 `QuadKernel.lean` 通过。
+- 12-26 17:31:55　Lean 单文件核验 `QuadKernel.lean` 通过。
+- 12-26 17:32:25　Lean 单文件核验 `SecondBound.lean` 通过。
+- 12-26 17:33:09　Lean 单文件核验 `Profinite.lean` 未通过（1 处），L36:30: error(lean.invalidField): Invalid field `div_const`: The environment does not contain `Exists.div_const`, so it is no。
+- 12-26 17:33:18　Lean 单文件核验 `Profinite.lean` 通过。
+- 12-26 17:34:57　Lean 单文件核验 `ProfiniteExample.lean` 未通过（9 处），L23:43: error(lean.synthInstanceFailed): failed to synthesize instance of type class。
+- 12-26 17:37:49　Lean 单文件核验 `ProfiniteExample.lean` 未通过（1 处），L42:44: error: maximum recursion depth has been reached。
+- 12-26 17:38:00　Lean 单文件核验 `ProfiniteExample.lean` 通过。
+- 17:40　Tame 单文件预检退出码 1。
+- 17:41　Tame 单文件预检退出码 1。
+- 17:41　Tame 单文件预检退出码 0。
+- 17:42　模 3 核值、模 12 线性等号及模 120 极限严格正性均通过。lake build 7451 个任务完成，增量审计通过，共 294 个条目及 397 个不同声明。SecondBound 不再是前提。
