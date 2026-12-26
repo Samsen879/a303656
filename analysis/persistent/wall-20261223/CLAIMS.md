@@ -399,3 +399,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 将该检查与相对模型的量词说明并列。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-21
+Lane / sub-task / target: A / 固定正幂阶的素数供给 / P196 与 (N)
+Headline (one sentence): 一个大小约 X^.121 的无平方因子模数有足够多的光滑惰性素数供覆盖表选取。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): 64|r，r≥2^128 充分大，X=2^(100r^16)，Y=2^(6r^15)。有 M 为 (Y,2^32 Y] 中 129r/64 个不同素数的积，使至少 X^.877 颗 S(X,1) 内 p 同时为 1 mod M、满足固定符号和小素数限制、原两阶均 >p^.49 并满足 μ_M 非零差无碰撞。
+Hypotheses / conditions (verbatim): 固定 B₀≥5，模 B 的单位类为 MODEL §2 去掉大素数池。非有效起点仅依赖 B₀。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P193–195 的 (P1)、(P8)、(P12) 及 P194 的本原和证明，WINDOWS (A4)，GROWTH §2，P-WALL-09、13。
+Proof location (section numbers of this report): SUPPLY.md §§1–3。
+Most fragile step: 平均所有候选 M 及 Mℓ 时的重复导子、重复 M 与大模数上筛的区间常数。
+Numerical checks done (what, code location, result): code/supply.py 严格积分上界 .04641，22848 个导子组合、11747 个小 (M,p) 组合。
+What this does NOT show: 并未声称每一个 M 都满足，尚无关于原生方向的结论。
+Inputs still missing for the target: 从真实 p 上的不同支撑装配全环面表。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 构造在全部改变处仍有固定正幂阶的覆盖。
+=== END CARD ===
+```
