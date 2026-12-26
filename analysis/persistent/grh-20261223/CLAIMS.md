@@ -505,3 +505,21 @@ Inputs still missing for the target: 大阶的真实方向分布和高重数例�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 将混合界与 (105) 共用同一均值表。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-29
+Lane / sub-task / target: A / 桥段四项合价 / N-COND
+Headline (one sentence): 从 2^38 起同时处理零与非零目标，C=1 且只在非零端限制 k≤32 时只留方向余项，余下平方价格小于 0.001889。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): ANGLES (116) 的八行及前三行的 R₉ 变式。一般填法按 (117)，仅 R_m 计不同低位和方向相合的额外价格。
+Hypotheses / conditions (verbatim): 原 schedule C，任一固定 parity，targets 对所有行固定，用全体历史。M≥2^j 且 C≤c_*，非零目标另限 C k≤K。或依 §2.1 用具有相同 D 的真实标签填位置，满足 (117) 全部四个条件。无 GRH 输入。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-25–28，沿用基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4),(9) 和 P26。
+Proof location (section numbers of this report): ANGLES.md §§2–2.3。
+Most fragile step: 同低位时第二个 top 幂直接求完整和，异低位的方向余项不能据均值丢掉。混合项合计另需 (117) 中的 D/p。
+Numerical checks done (what, code location, result): bash code/hybrid.sh，10473366150 个位置，61 行各五列逐字相同。八档有理核对通过，额外四个方向的合计上界 0.002717282。
+What this does NOT show: R₁ 或 R₉ 本身的价格及与余集的交叉仍然缺失。
+Inputs still missing for the target: 有效的原生方向集中度或更强的重数控制。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 把 (108) 的 P₀ 延展过 80 bit，保留大 top 中低位乘积的大小限制。
+=== END CARD ===

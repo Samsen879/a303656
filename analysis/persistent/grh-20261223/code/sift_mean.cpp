@@ -87,6 +87,9 @@ int main(int argc,char**argv){
     Block a(15015,n,1);
     for(int x=0;x<15015;x++)a.t[x]=(gcd(2*x+1,15015)==1?unit:0);
     vector<array<D,5>> sum(L+1);
+#ifdef ANGLE_TERMS
+    vector<array<D,5>> equal(L+1);
+#endif
     vector<bool> comp(Q+1);
     int stage=0,count=0;
     U ops=0;
@@ -113,6 +116,11 @@ int main(int argc,char**argv){
                 D x=a.g[l*u*a.cells+j];
                 D w=x*x*(p<=31?4:3);
                 check(sum[l][i]+w>=sum[l][i]);sum[l][i]+=w;
+#ifdef ANGLE_TERMS
+                // Full r=s upper bound, for the other primary power use
+                // the unrestricted sum 1/(p-1). The first D remains sifted.
+                equal[l][i]+=((p<=31?4:3)*x+(p-2))/(p-1);
+#endif
             }
         }
     }
@@ -128,6 +136,12 @@ int main(int argc,char**argv){
     }
     cout<<"\nlog2D,C1,C3,C5,C7,C9\n";
     for(int l=0;l<=L;l++){
-        cout<<l;for(auto w:sum[l])cout<<","<<show(w);cout<<"\n";
+        cout<<l;
+#ifdef ANGLE_TERMS
+        for(auto w:equal[l])cout<<","<<show(w);
+#else
+        for(auto w:sum[l])cout<<","<<show(w);
+#endif
+        cout<<"\n";
     }
 }
