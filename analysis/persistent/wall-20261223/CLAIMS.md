@@ -1439,3 +1439,43 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 归入读序分类，并区分整表早报与局部原并集。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-73
+Lane / sub-task / target: A / (iv)(N) / 同时投影的有限输入 / P196 与 (N)
+Headline (one sentence): 十亿原生前缀按 top 合计最大目标的对数行价，3 桶平分后范数小于 .626。
+Claim type: FINITE COMPUTATION
+Polarity: NEUTRAL
+Exact statement(s): 7≤p≤10^9 的 25424041 颗真实惰性素数，按 P⁺(D) 分成 4777856 个非空桶。对 b(H) 逐颗向上取整后得到 (HU2)。另核奇素数 q≤100002 的五种 Euler 乘积 (HU3)。
+Hypotheses / conditions (verbatim): 原生阶，b(x)=(2x−1)/(2x(x−1))；格点分别 2^−44、2^−60，末个平方和 2^−120。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。fibrekit 及 n-tail code/exterior.cpp 阶与筛例程。
+Proof location (section numbers of this report): HAAR_LOAD.md §§1–2。
+Most fragile step: 3 桶能平分依赖每颗两轴均含 3。八次根和几何分母的取整必须都在上界方向。
+Numerical checks done (what, code location, result): code/haar_load.py、code/haar_load.cpp，两遍正式筛一致。到 10000 用 fibrekit 逐桶核 618 颗，239 桶；(HU3) 平方和 <.0043。
+What this does NOT show: 未计算真实超过十亿的全体阶。
+Inputs still missing for the target: 投影余量是否足以排除覆盖。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 连同 (O3) 给完整模型背景的显式余量。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-74
+Lane / sub-task / target: A / (iv)(N) / 无穷同时投影 / P196 与 (N)
+Headline (one sentence): 任意长满一轴中段在内的模型背景可把全体最坏目标的 Haar 对数费用同时分到支撑数字。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): (HU4) 范数 <.713125，另加范数 <.0001 仍满足每个有限子集的 (HU1)，θ=.255。两层最大化遍及全部 parity 和各自 targets。
+Hypotheses / conditions (verbatim): OPPOSITE §2 的背景加 BRIDGE 的同一中段，允许删子集。每笔仅分给自己有的 top 最低位，q=3 两轴平分。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-29–30、70、73，P-NTAIL-33 (G2)–(G4)。
+Proof location (section numbers of this report): HAAR_LOAD.md §§1、3。
+Most fragile step: 无穷中段参照中同一 D 必须至多重数一；(O3) 针对 1/H 大核，仅用它给其他晚背景。
+Numerical checks done (what, code location, result): code/haar_load.py 有理核根号、对数及大 q 积分余量，满阶参照范数 <.087。
+What this does NOT show: 分数分配没有给真实历史的二阶上界。
+Inputs still missing for the target: 需检验是否还容许精确全盖。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 在这份背景后插入相加 Haar 二阶任意小的覆盖。
+=== END CARD ===
+```
