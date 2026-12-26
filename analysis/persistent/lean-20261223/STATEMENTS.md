@@ -306,7 +306,7 @@ $$
 $$
 ~~~~
 
-这是定义中的依赖性引理。固定新坐标 y 后，切片只读严格小于 k 的坐标。对任意线性序均成立。
+对该步骤的加强。这是定义中的依赖性引理。固定新坐标 y 后，切片只读严格小于 k 的坐标。对任意线性序均成立。
 
 实例见 `AC.Coin.coinPrefix`。
 
@@ -368,7 +368,7 @@ $$
 P_k(B_k)=\mathbb E_{P_{k-1}}\frac{(\alpha_k-\delta_k)_+}{1-\delta_k}
 ~~~~
 
-给出 (2) 条件质量的标量部分。该恒等式只需 d > 0。在 d = 1 的总化除法上也成立，但概率使用时始终有 d ≤ 1/2。
+对该步骤的加强。给出 (2) 条件质量的标量部分。该恒等式只需 d > 0。在 d = 1 的总化除法上也成立，但概率使用时始终有 d ≤ 1/2。
 
 实例见 `AC.kernelEdges`。
 
@@ -396,7 +396,7 @@ P_k(B_k)=\mathbb E_{P_{k-1}}\frac{(\alpha_k-\delta_k)_+}{1-\delta_k}
 $$
 ~~~~
 
-(2) 取期望前的逐点不等式。结论对任意实数 a 成立，用 4d(a−d) ≤ (d+(a−d))² 证明。
+对该步骤的加强。(2) 取期望前的逐点不等式。结论对任意实数 a 成立，用 4d(a−d) ≤ (d+(a−d))² 证明。
 
 实例见 `AC.kernelEdges`。
 
@@ -430,7 +430,7 @@ theorem r_le {a d : ℝ} (hd : 0 < d) (hu : d ≤ 1 / 2) (b : Prop) :
 先固定原子 $X_j=u_j\ (j\in J)$。按 $j=1,\ldots,m$ 递推其已揭示部分的质量。若 $j\notin J$，用 §3 的质量保存，因子为 1。若 $j\in J$，表中所有非空子点的权数最多 $1/(1-\delta_j)$，故给定任一先前状态，取指定 $u_j$ 的核概率最多 $1/[|G_j|(1-\delta_j)]$。对满足前面限制的状态求和，再将这些因子相乘，得到原子不等式。将 $D$ 的互异原子相加即得 (4)。同样，对每个仅依赖 $J$ 的非负函数 $f$，$\mathbb E_{P_m}f\le I(J)\mathbb E_\mu f$。此乘积常数在一般乘积核中可达：对每个 $j\in J$，取新块一个指定子点之外的全部子点为坏，其坏占比 $1-1/|G_j|\ge\delta_j$。指定子点在每一轮恰好取得因子 $(1-\delta_j)^{-1}$。此最优性陈述的对象是一般可测坏集。
 ~~~~
 
-表中每个乘数均不超过 1/(1−δ)。证明包括事件为空的一侧，对任意实数 a 成立。
+对该步骤的加强。表中每个乘数均不超过 1/(1−δ)。证明包括事件为空的一侧，对任意实数 a 成立。
 
 实例见 `AC.kernelEdges`。
 
@@ -678,6 +678,110 @@ $$
 
 实例见 `AC.Coin.twoCoins`。
 
+## F1 · `AC.alpha_card`
+
+[`A303656lean/Adaptive.lean` L61](A303656lean/Adaptive.lean#L61)
+
+```lean
+theorem alpha_card (k : ι) (x : Point G) :
+    alpha B k x = ((univ.filter (fun y : G k => B k (update x k y))).card : ℝ) /
+      Fintype.card (G k)
+```
+
+```text
+@AC.alpha_card : ∀ {ι : Type u_1} [inst : LinearOrder ι] {G : ι → Type u_2} [inst_1 : (i : ι) → Fintype (G i)]
+  (B : ι → AC.Point G → Prop) (k : ι) (x : AC.Point G),
+  AC.alpha B k x = ↑{y | B k (Function.update x k y)}.card / ↑(Fintype.card (G k))
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L50–53](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L50-L53)
+
+~~~~text
+**PROVED（变参数的 Lemma 3.2）**　令 $B_k=\bigcup_{p\in R_k}F_p$，读作 $Q_k$ 上的集合。定义
+$$
+\alpha_k(x)=\frac{|\{y\in G_k:(x,y)\in B_k\}|}{|G_k|}.
+$$
+~~~~
+
+等价。把指示函数的均匀平均写成覆盖数除以块基数，不改变更新坐标时的固定前缀。
+
+实例见 `AC.Coin.half`。
+
+## F1 · `AC.preserve`
+
+[`A303656lean/Adaptive.lean` L183](A303656lean/Adaptive.lean#L183)
+
+```lean
+theorem preserve (hb : Adapted B) (hd : Schedule δ) {S : Finset ι} {k : ι}
+    (hl : ∀ i ∈ S, i < k) (f : Point G → ℝ)
+    (hf : ∀ x y, f (update x k y) = f x) :
+    E B δ (insert k S) f = E B δ S f
+```
+
+```text
+@AC.preserve : ∀ {ι : Type u_1} [inst : LinearOrder ι] [inst_1 : Fintype ι] {G : ι → Type u_2}
+  [inst_2 : (i : ι) → Fintype (G i)] {B : ι → AC.Point G → Prop} {δ : ι → ℝ} [∀ (i : ι), Nonempty (G i)],
+  AC.Adapted B →
+    AC.Schedule δ →
+      ∀ {S : Finset ι} {k : ι},
+        (∀ i ∈ S, i < k) →
+          ∀ (f : AC.Point G → ℝ),
+            (∀ (x : (a : ι) → G a) (y : G k), f (Function.update x k y) = f x) → AC.E B δ (insert k S) f = AC.E B δ S f
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L54–61](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L54-L61)
+
+~~~~text
+从 $P_0(Q_0)=1$ 出发。给定 $x$，记 $\alpha=\alpha_k(x), d=\delta_k$。在新块上均匀点质量 $1/|G_k|$ 的基础上，按下表乘以权数 $r$。
+
+| 条件 | $y\in B_k(x)$ | $y\notin B_k(x)$ |
+|---|---:|---:|
+| $0\le\alpha\le d$ | $0$ | $1/(1-\alpha)$ |
+| $d<\alpha\le1$ | $(\alpha-d)/[\alpha(1-d)]$ | $1/(1-d)$ |
+
+令 $P_k(x,y)=P_{k-1}(x)r/|G_k|$。第一行中 $r$ 的纤维平均为 $(1-\alpha)/(1-\alpha)=1$。第二行中平均为 $(\alpha-d+1-\alpha)/(1-d)=1$。当 $\alpha=0$ 或 1 时，只在非空的一边取点，分母均有定义。因而 $\sum_yP_k(x,y)=P_{k-1}(x)$，每个 $Q_{k-1}$-可测集合的质量保存。迭代给出 $P_n(B_k)=P_k(B_k)$。
+~~~~
+
+更强。S 可为任意较早轮的集合，f 可以是任何对当前块重新赋值不变的实函数。应用到旧前缀事件即得质量保存。
+
+实例见 `AC.Coin.coinAtom`、`AC.Coin.coinInflation`。
+
+## F1 · `AC.E_restrict`
+
+[`A303656lean/Adaptive.lean` L201](A303656lean/Adaptive.lean#L201)
+
+```lean
+theorem E_restrict (hb : Adapted B) (hd : Schedule δ) (S : Finset ι) {k : ι}
+    {f : Point G → ℝ} (hf : DependsOn f {i | i ≤ k}) :
+    E B δ S f = E B δ (S.filter (· ≤ k)) f
+```
+
+```text
+@AC.E_restrict : ∀ {ι : Type u_1} [inst : LinearOrder ι] [inst_1 : Fintype ι] {G : ι → Type u_2}
+  [inst_2 : (i : ι) → Fintype (G i)] {B : ι → AC.Point G → Prop} {δ : ι → ℝ} [∀ (i : ι), Nonempty (G i)],
+  AC.Adapted B →
+    AC.Schedule δ →
+      ∀ (S : Finset ι) {k : ι} {f : AC.Point G → ℝ},
+        DependsOn f {i | i ≤ k} → AC.E B δ S f = AC.E B δ ({x ∈ S | x ≤ k}) f
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L54–61](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L54-L61)
+
+~~~~text
+从 $P_0(Q_0)=1$ 出发。给定 $x$，记 $\alpha=\alpha_k(x), d=\delta_k$。在新块上均匀点质量 $1/|G_k|$ 的基础上，按下表乘以权数 $r$。
+
+| 条件 | $y\in B_k(x)$ | $y\notin B_k(x)$ |
+|---|---:|---:|
+| $0\le\alpha\le d$ | $0$ | $1/(1-\alpha)$ |
+| $d<\alpha\le1$ | $(\alpha-d)/[\alpha(1-d)]$ | $1/(1-d)$ |
+
+令 $P_k(x,y)=P_{k-1}(x)r/|G_k|$。第一行中 $r$ 的纤维平均为 $(1-\alpha)/(1-\alpha)=1$。第二行中平均为 $(\alpha-d+1-\alpha)/(1-d)=1$。当 $\alpha=0$ 或 1 时，只在非空的一边取点，分母均有定义。因而 $\sum_yP_k(x,y)=P_{k-1}(x)$，每个 $Q_{k-1}$-可测集合的质量保存。迭代给出 $P_n(B_k)=P_k(B_k)$。
+~~~~
+
+更强。按全部有限子集 S 陈述，对只读通过 k 的函数，期望可丢掉 S 中晚于 k 的全部乘子。取 S 为全集和指示函数即得到原文事件版本。
+
+实例见 `AC.Coin.twoCoins`、`AC.Coin.coinInflation`。
+
 ## F2 · `AC.inflate`
 
 [`A303656lean/Inflation.lean` L65](A303656lean/Inflation.lean#L65)
@@ -709,7 +813,7 @@ $$
 先固定原子 $X_j=u_j\ (j\in J)$。按 $j=1,\ldots,m$ 递推其已揭示部分的质量。若 $j\notin J$，用 §3 的质量保存，因子为 1。若 $j\in J$，表中所有非空子点的权数最多 $1/(1-\delta_j)$，故给定任一先前状态，取指定 $u_j$ 的核概率最多 $1/[|G_j|(1-\delta_j)]$。对满足前面限制的状态求和，再将这些因子相乘，得到原子不等式。将 $D$ 的互异原子相加即得 (4)。同样，对每个仅依赖 $J$ 的非负函数 $f$，$\mathbb E_{P_m}f\le I(J)\mathbb E_\mu f$。此乘积常数在一般乘积核中可达：对每个 $j\in J$，取新块一个指定子点之外的全部子点为坏，其坏占比 $1-1/|G_j|\ge\delta_j$。指定子点在每一轮恰好取得因子 $(1-\delta_j)^{-1}$。此最优性陈述的对象是一般可测坏集。
 ~~~~
 
-函数版与原文同义。S 是已使用核的指标集，J ⊆ S。对任意 S 都成立，取前缀 S 得原文 P_m。证明对不在 J 的坐标用质量保存，对在 J 的坐标才乘一次 1/(1−δ)。
+函数版在原范围内等价，另允许任意指标子集。S 是已使用核的指标集，J ⊆ S。对任意 S 都成立，取前缀 S 得原文 P_m。证明对不在 J 的坐标用质量保存，对在 J 的坐标才乘一次 1/(1−δ)。
 
 实例见 `AC.Coin.coinInflation`。
 
@@ -746,7 +850,38 @@ $$
 先固定原子 $X_j=u_j\ (j\in J)$。按 $j=1,\ldots,m$ 递推其已揭示部分的质量。若 $j\notin J$，用 §3 的质量保存，因子为 1。若 $j\in J$，表中所有非空子点的权数最多 $1/(1-\delta_j)$，故给定任一先前状态，取指定 $u_j$ 的核概率最多 $1/[|G_j|(1-\delta_j)]$。对满足前面限制的状态求和，再将这些因子相乘，得到原子不等式。将 $D$ 的互异原子相加即得 (4)。同样，对每个仅依赖 $J$ 的非负函数 $f$，$\mathbb E_{P_m}f\le I(J)\mathbb E_\mu f$。此乘积常数在一般乘积核中可达：对每个 $j\in J$，取新块一个指定子点之外的全部子点为坏，其坏占比 $1-1/|G_j|\ge\delta_j$。指定子点在每一轮恰好取得因子 $(1-\delta_j)^{-1}$。此最优性陈述的对象是一般可测坏集。
 ~~~~
 
-原式 (4) 的事件版，允许任意 S 而不限于前缀。D 在真实子积 (∀ j : J, G j) 上。uniformMass 是均匀平均，AC.uniformMass_eq 将它化为基数之比。J 可空，无须各块至少有两个点。
+较前缀形式更强。原式 (4) 的事件版，允许任意 S 而不限于前缀。D 在真实子积 (∀ j : J, G j) 上。uniformMass 是均匀平均，AC.uniformMass_eq 将它化为基数之比。J 可空，无须各块至少有两个点。
+
+实例见 `AC.Coin.coinInflation`。
+
+## F2 · `AC.uniformMass_eq`
+
+[`A303656lean/Inflation.lean` L26](A303656lean/Inflation.lean#L26)
+
+```lean
+theorem uniformMass_eq {X : Type*} [Fintype X] (D : Set X) [DecidablePred (· ∈ D)] :
+    uniformMass D = ((univ.filter (· ∈ D)).card : ℝ) / Fintype.card X
+```
+
+```text
+@AC.uniformMass_eq : ∀ {X : Type u_1} [inst : Fintype X] (D : Set X) [inst_1 : DecidablePred fun x => x ∈ D],
+  AC.uniformMass D = ↑{x | x ∈ D}.card / ↑(Fintype.card X)
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L83–90](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L83-L90)
+
+~~~~text
+## 4. 任意边际的 density inflation 与指定的 $\Phi_k$
+
+**PROVED（任意坐标子集）**　对 $J\subseteq[m]$ 写 $I(J)=\prod_{j\in J}(1-\delta_j)^{-1}$，$I(\varnothing)=1$。对任意 $D\subseteq\prod_{j\in J}G_j$，
+$$
+P_m(X_J\in D)\le I(J)\,\mu_J(D).
+\tag{4}
+$$
+先固定原子 $X_j=u_j\ (j\in J)$。按 $j=1,\ldots,m$ 递推其已揭示部分的质量。若 $j\notin J$，用 §3 的质量保存，因子为 1。若 $j\in J$，表中所有非空子点的权数最多 $1/(1-\delta_j)$，故给定任一先前状态，取指定 $u_j$ 的核概率最多 $1/[|G_j|(1-\delta_j)]$。对满足前面限制的状态求和，再将这些因子相乘，得到原子不等式。将 $D$ 的互异原子相加即得 (4)。同样，对每个仅依赖 $J$ 的非负函数 $f$，$\mathbb E_{P_m}f\le I(J)\mathbb E_\mu f$。此乘积常数在一般乘积核中可达：对每个 $j\in J$，取新块一个指定子点之外的全部子点为坏，其坏占比 $1-1/|G_j|\ge\delta_j$。指定子点在每一轮恰好取得因子 $(1-\delta_j)^{-1}$。此最优性陈述的对象是一般可测坏集。
+~~~~
+
+与对应步骤等价。定义对照。μ_J 是真实有限子积上被选原子数占全部原子数的比例。此处对任意有限类型 X 计算。
 
 实例见 `AC.Coin.coinInflation`。
 
@@ -1017,7 +1152,7 @@ $$
 交叉项的乘积只依赖 $J_p\cup J_q$，用 (4) 即得 $\mathbb E_{P_{k-1}}\alpha_k^2\le\Phi_k$。共享坐标只乘一次，本轮新坐标也不付 inflation。代入 (3) 得
 ~~~~
 
-以可复用的逐项形式证明 (5) 对二阶矩的支配。w 可取任意均值上界，列明所有函数只读的坐标和逐点并集界。AC.frac_union 及 AC.subfamily_second 在实际块上提供这些前提。
+对该步骤的加强。以可复用的逐项形式证明 (5) 对二阶矩的支配。w 可取任意均值上界，列明所有函数只读的坐标和逐点并集界。AC.frac_union 及 AC.subfamily_second 在实际块上提供这些前提。
 
 实例见 `AC.Lines.linesMoment`。
 
@@ -1064,7 +1199,7 @@ $$
 原环面的行列计数给出 $w_p\le1/H_p$，因此 (9) 总有一个只用周期的版本。
 ~~~~
 
-(9) 的第二步。允许输入满足逐项不等式的任意上界。具体上界由 AC.Grid.pair_le 和 AC.Grid.Fits.trace_le 在下游无条件构造。
+对该步骤的加强。(9) 的第二步。允许输入满足逐项不等式的任意上界。具体上界由 AC.Grid.pair_le 和 AC.Grid.Fits.trace_le 在下游无条件构造。
 
 实例见 `AC.Lines.linesMoment`。
 
@@ -1117,7 +1252,7 @@ $$
 \tag{12}
 ~~~~
 
-适用于任意满足前缀依赖的历史 B，故涵盖 §10 的全体新旧先前 targets 情形。B 与本轮取出的子族不要求相同。此处只证明逐轮子族上界，尚未使用跨组的 Cauchy–Schwarz。
+对该步骤的加强。适用于任意满足前缀依赖的历史 B，故涵盖 §10 的全体新旧先前 targets 情形。B 与本轮取出的子族不要求相同。此处只证明逐轮子族上界，尚未使用跨组的 Cauchy–Schwarz。
 
 实例见 `AC.Lines.linesMoment`。
 
@@ -1208,9 +1343,354 @@ $$
  B_V=\sum_{k=1}^n\frac{\Psi_{V,k}}{4\delta_k(1-\delta_k)} .
 ~~~~
 
-式 (9) 与二阶矩上界的合成。A 是任意正周期对，F 是逐行逐列至多一点的真实集合。hfit 仅为两个轴的整除，hw 是实际密度上界。AC.Psi 取 top=k 的标签、低位素因子集合、L=max(s,t)、逐轴 gcd 和三项 C。用 R.erase p 实现有序异标签对，AC.psi_onGrid 保证共享坐标只计一次。取 W=1/H 即 TARGET 版本。F4–F5 将验证惰性素数的具体代入。
+式 (9) 与二阶矩上界的合成。A 是任意正周期对，F 是逐行逐列至多一点的真实集合。hfit 仅为两个轴的整除，hw 是实际密度上界。AC.Psi 取 top=k 的标签、低位素因子集合、L=max(s,t)、逐轴 gcd 和三项 C。用 R.erase p 实现有序异标签对，AC.psi_onGrid 保证共享坐标只计一次。取 W=1/H 即 TARGET 版本。比惰性素数情形更强，F4–F5 已验证该具体代入。
 
 实例见 `AC.Lines.linesMoment`、`AC.Lines.linesEquation`。
+
+## F3 · `AC.frac_union`
+
+[`A303656lean/Moment.lean` L48](A303656lean/Moment.lean#L48)
+
+```lean
+theorem frac_union (k : ι) (R : Finset I) (F : I → Point G → Prop) (x : Point G) :
+    fracAt k (hitUnion R F) x ≤ ∑ p ∈ R, fracAt k (F p) x
+```
+
+```text
+@AC.frac_union : ∀ {I : Type u_1} {ι : Type u_2} [inst : LinearOrder ι] {G : ι → Type u_3}
+  [inst_1 : (i : ι) → Fintype (G i)] (k : ι) (R : Finset I) (F : I → AC.Point G → Prop) (x : AC.Point G),
+  AC.fracAt k (AC.hitUnion R F) x ≤ ∑ p ∈ R, AC.fracAt k (F p) x
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L92–103](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L92-L103)
+
+~~~~text
+**PROVED（含有序 pair 的判据）**　定义
+$$
+\Phi_k=\sum_{p\in R_k}I(J_p)\|\tau_p\|_\infty w_p+
+\sum_{\substack{p,q\in R_k\\p\ne q}}I(J_p\cup J_q)\mathbb E_\mu[\tau_p\tau_q].
+\tag{5}
+$$
+后一和是有序对。Haar 乘积是在同一低位状态处将两个**比例**相乘。原来两条 fibre 在同一个新点相交的概率是另一个量。点态并集界 $0\le\alpha_k\le\sum_{p\in R_k}\tau_p$，故平方展开只含非负项。对角线上
+$$
+\mathbb E_{P_{k-1}}\tau_p^2\le\|\tau_p\|_\infty\mathbb E_{P_{k-1}}\tau_p
+\le\|\tau_p\|_\infty I(J_p)\omega_p\le\|\tau_p\|_\infty I(J_p)w_p.
+$$
+交叉项的乘积只依赖 $J_p\cup J_q$，用 (4) 即得 $\mathbb E_{P_{k-1}}\alpha_k^2\le\Phi_k$。共享坐标只乘一次，本轮新坐标也不付 inflation。代入 (3) 得
+~~~~
+
+与对应步骤等价。原文平方展开前的点态并集界。每一项都在同一个低位状态计算，新块取均匀平均。无需事件独立或互斥。
+
+实例见 `AC.Lines.linesMoment`、`AC.Small.fractions`。
+
+## F3 · `AC.one_sample`
+
+[`A303656lean/Resampling.lean` L90](A303656lean/Resampling.lean#L90)
+
+```lean
+theorem one_sample (k : ι) (a : Point G →+ X) (p : X →+ U) (hs : Surjective p)
+    (he : ∀ x y, AgreeOff k x y → p (a x) = p (a y))
+    (hl : ∀ t, p t = 0 → ∃ y : G k, a (update (0 : Point G) k y) = t)
+    (F : X → Prop) (x : Point G) :
+    fracAt k (fun z => F (a z)) x = bMean p F (p (a x))
+```
+
+```text
+@AC.one_sample : ∀ {ι : Type u_1} [inst : LinearOrder ι] {G : ι → Type u_2} {X : Type u_3} {U : Type u_4}
+  [inst_1 : AddCommGroup X] [inst_2 : AddCommGroup U] [inst_3 : (i : ι) → AddCommGroup (G i)]
+  [inst_4 : (i : ι) → Fintype (G i)] [inst_5 : Fintype X] [inst_6 : Fintype U] (k : ι) (a : AC.Point G →+ X)
+  (p : X →+ U),
+  Function.Surjective ⇑p →
+    (∀ (x y : AC.Point G), AC.AgreeOff k x y → p (a x) = p (a y)) →
+      (∀ (t : X), p t = 0 → ∃ y, a (Function.update 0 k y) = t) →
+        ∀ (F : X → Prop) (x : AC.Point G), AC.fracAt k (fun z => F (a z)) x = AC.bMean (⇑p) F (p (a x))
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L35–45](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L35-L45)
+
+~~~~text
+给定低位 $x\in Q_{k-1}$，只需读取它给出的 $a_0\bmod m_p,b_0\bmod n_p$。新块在原环面上均匀走遍
+$$
+(a_0+m_pi,\ b_0+n_pj),\qquad 0\le i<s_p,\quad0\le j<t_p .
+$$
+这是因为 $m_p,n_p$ 分别与 $s_p,t_p$ 互素，且从环境的 $\ell$-坐标到该商的所有 lift 等重。令 $N_p(x)$ 为这些点中满足 $F_p$ 的个数，则
+$$
+\tau_p(x)=\frac{N_p(x)}{s_pt_p},\qquad
+\mathbb E_\mu\tau_p=\omega_p,\qquad
+\|\tau_p\|_\infty\le\frac1{L_p},\quad L_p=\max(s_p,t_p).
+\tag{1}
+$$
+~~~~
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L116–123](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L116-L123)
+
+~~~~text
+给定共同的 $u=(a\bmod d_3,b\bmod d_5)$，令 $K_p(u)$ 为原始 $h_p\times g_p$ 环面上属于 $F_p$ 且投影为 $u$ 的点数。设 $b_p(u)=DK_p(u)/(h_pg_p)$。则
+$$
+\mathbb E_\mu[\tau_p\tau_q]=\frac1D\sum_u b_p(u)b_q(u)
+=\frac{D}{h_pg_ph_qg_q}\sum_u K_p(u)K_q(u).
+\tag{7}
+$$
+
+固定 $a\bmod d_3$ 后，每一对分别模 $m_p,m_q$ 的兼容 lift 唯一确定一个模其 lcm 的数。事实上，联立 $a=r_p+m_pj\equiv r_q\bmod m_q$，除以 $d_3$ 后 $m_p/d_3$ 在模 $m_q/d_3$ 可逆。这证明两套剩余低位给定共同部分后均匀且独立。第二指数同理，两条指数轴在 $\mu$ 下独立。两个 $\tau$ 的条件期望因而相乘。对单个 $p$，平均掉其余低位再平均新块，等于在 $u$ 的 $h_pg_p/D$ 个 lift 中计数 $F_p$ 的比例，正好为 $b_p(u)$。最后对均匀的 $u$ 求平均得 (7)。这一步仅在 Haar 测度下进行，(4) 已单独承担 distortion 的影响。
+~~~~
+
+对该步骤的加强。一般有限群版本。明确要求旧读数在新块更新下不变，且更新能遍历投影核。对实际 CRT 读数，Fits.trace_eq 用 Fits.replace 等证明这些条件。
+
+实例见 `AC.Small.seven_trace`。
+
+## F3 · `AC.two_samples`
+
+[`A303656lean/Resampling.lean` L75](A303656lean/Resampling.lean#L75)
+
+```lean
+theorem two_samples (k : ι) (F F' : Point G → Prop) :
+    avg (fun x => fracAt k F x * fracAt k F' x) =
+      avg (fun z : Samples G k => bit (F (fresh G k true z)) * bit (F' (fresh G k false z)))
+```
+
+```text
+@AC.two_samples : ∀ {ι : Type u_1} [inst : LinearOrder ι] {G : ι → Type u_2} [inst_1 : (i : ι) → AddCommGroup (G i)]
+  [inst_2 : Fintype ι] [inst_3 : (i : ι) → Fintype (G i)] (k : ι) (F F' : AC.Point G → Prop),
+  (AC.avg fun x => AC.fracAt k F x * AC.fracAt k F' x) =
+    AC.avg fun z => AC.bit (F ((AC.fresh G k true) z)) * AC.bit (F' ((AC.fresh G k false) z))
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L95–103](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L95-L103)
+
+~~~~text
+\sum_{\substack{p,q\in R_k\\p\ne q}}I(J_p\cup J_q)\mathbb E_\mu[\tau_p\tau_q].
+\tag{5}
+$$
+后一和是有序对。Haar 乘积是在同一低位状态处将两个**比例**相乘。原来两条 fibre 在同一个新点相交的概率是另一个量。点态并集界 $0\le\alpha_k\le\sum_{p\in R_k}\tau_p$，故平方展开只含非负项。对角线上
+$$
+\mathbb E_{P_{k-1}}\tau_p^2\le\|\tau_p\|_\infty\mathbb E_{P_{k-1}}\tau_p
+\le\|\tau_p\|_\infty I(J_p)\omega_p\le\|\tau_p\|_\infty I(J_p)w_p.
+$$
+交叉项的乘积只依赖 $J_p\cup J_q$，用 (4) 即得 $\mathbb E_{P_{k-1}}\alpha_k^2\le\Phi_k$。共享坐标只乘一次，本轮新坐标也不付 inflation。代入 (3) 得
+~~~~
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L116–123](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L116-L123)
+
+~~~~text
+给定共同的 $u=(a\bmod d_3,b\bmod d_5)$，令 $K_p(u)$ 为原始 $h_p\times g_p$ 环面上属于 $F_p$ 且投影为 $u$ 的点数。设 $b_p(u)=DK_p(u)/(h_pg_p)$。则
+$$
+\mathbb E_\mu[\tau_p\tau_q]=\frac1D\sum_u b_p(u)b_q(u)
+=\frac{D}{h_pg_ph_qg_q}\sum_u K_p(u)K_q(u).
+\tag{7}
+$$
+
+固定 $a\bmod d_3$ 后，每一对分别模 $m_p,m_q$ 的兼容 lift 唯一确定一个模其 lcm 的数。事实上，联立 $a=r_p+m_pj\equiv r_q\bmod m_q$，除以 $d_3$ 后 $m_p/d_3$ 在模 $m_q/d_3$ 可逆。这证明两套剩余低位给定共同部分后均匀且独立。第二指数同理，两条指数轴在 $\mu$ 下独立。两个 $\tau$ 的条件期望因而相乘。对单个 $p$，平均掉其余低位再平均新块，等于在 $u$ 的 $h_pg_p/D$ 个 lift 中计数 $F_p$ 的比例，正好为 $b_p(u)$。最后对均匀的 $u$ 求平均得 (7)。这一步仅在 Haar 测度下进行，(4) 已单独承担 distortion 的影响。
+~~~~
+
+与对应步骤等价。等价的两次抽样恒等式。在同一旧状态下给当前位置各取一个独立均匀值。两次覆盖比例的乘积通常与用同一新值的交集概率不同。
+
+实例见 `AC.Lines.linesEquation`。
+
+## F3 · `AC.Grid.Fits.replace`
+
+[`A303656lean/Primary.lean` L118](A303656lean/Primary.lean#L118)
+
+```lean
+theorem Fits.replace (h : A.Fits M) {k : M.Ix} (x y : M.States)
+    (he : (A.low_fits k.val).proj (h.read x) = (A.low_fits k.val).proj (h.read y)) :
+    h.read (update x k (y k)) = h.read y
+```
+
+```text
+@AC.Grid.Fits.replace : ∀ {A M : AC.Grid} (h : A.Fits M) {k : M.Ix} (x y : M.States),
+  ⋯.proj (h.read x) = ⋯.proj (h.read y) → h.read (Function.update x k (y k)) = h.read y
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L30–45](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L30-L45)
+
+~~~~text
+对 $p\in R_k$ 分解
+$$
+h_p=m_ps_p,\quad g_p=n_pt_p,\qquad
+s_p=\ell^{v_\ell(h_p)},\quad t_p=\ell^{v_\ell(g_p)} .
+$$
+给定低位 $x\in Q_{k-1}$，只需读取它给出的 $a_0\bmod m_p,b_0\bmod n_p$。新块在原环面上均匀走遍
+$$
+(a_0+m_pi,\ b_0+n_pj),\qquad 0\le i<s_p,\quad0\le j<t_p .
+$$
+这是因为 $m_p,n_p$ 分别与 $s_p,t_p$ 互素，且从环境的 $\ell$-坐标到该商的所有 lift 等重。令 $N_p(x)$ 为这些点中满足 $F_p$ 的个数，则
+$$
+\tau_p(x)=\frac{N_p(x)}{s_pt_p},\qquad
+\mathbb E_\mu\tau_p=\omega_p,\qquad
+\|\tau_p\|_\infty\le\frac1{L_p},\quad L_p=\max(s_p,t_p).
+\tag{1}
+$$
+~~~~
+
+与对应步骤等价。CRT 乘积上的逐点断言。若同一投影的低位相同，用后一状态的当前块替换前一状态的当前块，读数等于后一状态的全部读数。
+
+实例见 `AC.Small.seven_trace`、`AC.Small.seven_lift`。
+
+## F3 · `AC.Grid.Fits.trace_le`
+
+[`A303656lean/Trace.lean` L44](A303656lean/Trace.lean#L44)
+
+```lean
+theorem Fits.trace_le (h : A.Fits M) (k : M.Ix) {F : A.Torus → Prop}
+    (hf : Matching F) (x : M.States) :
+    h.tau k F x ≤ 1 / ((A.primary k.val).H : ℝ)
+```
+
+```text
+@AC.Grid.Fits.trace_le : ∀ {A M : AC.Grid} (h : A.Fits M) (k : M.Ix) {F : A.Torus → Prop},
+  AC.Matching F → ∀ (x : M.States), h.tau k F x ≤ 1 / ↑(A.primary ↑k).H
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L39–46](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L39-L46)
+
+~~~~text
+这是因为 $m_p,n_p$ 分别与 $s_p,t_p$ 互素，且从环境的 $\ell$-坐标到该商的所有 lift 等重。令 $N_p(x)$ 为这些点中满足 $F_p$ 的个数，则
+$$
+\tau_p(x)=\frac{N_p(x)}{s_pt_p},\qquad
+\mathbb E_\mu\tau_p=\omega_p,\qquad
+\|\tau_p\|_\infty\le\frac1{L_p},\quad L_p=\max(s_p,t_p).
+\tag{1}
+$$
+最后一式来自 $i\mapsto3^{c_1}9^{a_0+m_pi}$ 和 $j\mapsto5^{c_2}25^{b_0+n_pj}$ 分别单射。任给第一项，和方程对第二项至多有一解，交换两项同理。故 $N_p\le\min(s_p,t_p)$。此论证涵盖 $z_p=0$、单轴指数为零和不等深度。它允许 $s_p=t_p=M$ 时非空零目标含整条 $M$-点线。整个计数均在实际 slice 中进行。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L27–31](../../../analysis/persistent/n-tail-20261213/TARGET.md#L27-L31)
+
+~~~~text
+支撑即 $h_pg_p$ 的素因子集，$\ell=\operatorname{top}(p)$。同轮作 §2 式 (1) 分解
+$$
+ h_p=m_ps_p,\quad g_p=n_pt_p,\quad s_p=\ell^{v_\ell(h_p)},\quad t_p=\ell^{v_\ell(g_p)},\quad L_p=\max(s_p,t_p).
+$$
+给定 $x\in Q_{k-1}$，取其 $a_0\bmod m_p,b_0\bmod n_p$，实际新块 $(a_0+m_pi,b_0+n_pj)$ 取遍 $0\le i<s_p,0\le j<t_p$，解数 $N_p(x)$，$\tau_p(x)=N_p(x)/(s_pt_p)\le1/L_p$。轮并集在同一低位上的新块覆盖比例为 $\alpha_k$。§6 的 **schedule C** 及 §4 式 (4) 的 inflation 为
+~~~~
+
+对该步骤的加强。由原环面的行列单射性给出式 (1) 的逐点界。网格可以小于环境网格，且不要求两个轴的素数幂相等。
+
+实例见 `AC.Small.seven_trace`。
+
+## F3 · `AC.Grid.grid_hits_le`
+
+[`A303656lean/Grid.lean` L177](A303656lean/Grid.lean#L177)
+
+```lean
+theorem grid_hits_le (h : d.Fits A) {F : A.Torus → Prop} (hf : Matching F) (u : d.Torus) :
+    hits h.proj F u ≤ min (A.h / d.h) (A.g / d.g)
+```
+
+```text
+@AC.Grid.grid_hits_le : ∀ {A d : AC.Grid} (h : d.Fits A) {F : A.Torus → Prop},
+  AC.Matching F → ∀ (u : d.Torus), AC.hits (⇑h.proj) F u ≤ min (A.h / d.h) (A.g / d.g)
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L123–129](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L123-L129)
+
+~~~~text
+固定 $a\bmod d_3$ 后，每一对分别模 $m_p,m_q$ 的兼容 lift 唯一确定一个模其 lcm 的数。事实上，联立 $a=r_p+m_pj\equiv r_q\bmod m_q$，除以 $d_3$ 后 $m_p/d_3$ 在模 $m_q/d_3$ 可逆。这证明两套剩余低位给定共同部分后均匀且独立。第二指数同理，两条指数轴在 $\mu$ 下独立。两个 $\tau$ 的条件期望因而相乘。对单个 $p$，平均掉其余低位再平均新块，等于在 $u$ 的 $h_pg_p/D$ 个 lift 中计数 $F_p$ 的比例，正好为 $b_p(u)$。最后对均匀的 $u$ 求平均得 (7)。这一步仅在 Haar 测度下进行，(4) 已单独承担 distortion 的影响。
+
+若 $\bar w_p\ge w_p$，则 $b_p(u)\le D\bar w_p$。原环面每行、每列各至多一个点，因此 $K_p(u)\le\min(h_p/d_3,g_p/d_5)$，给出 $b_p(u)\le1/H_{p|d}$。用 $\mathbb E_u b_p=\omega_p\le\bar w_p$ 得
+$$
+C_{pq}=\min\left\{D\bar w_p\bar w_q,\ \frac{\bar w_p}{H_{q|d}},\ \frac{\bar w_q}{H_{p|d}}\right\}
+\ \ge\ \mathbb E_\mu[\tau_p\tau_q].
+\tag{8}
+~~~~
+
+与对应步骤等价。逐个共同低位 u 计算 K 的上界。除法在自然数中进行，由 d.Fits A 保证两轴均整除。
+
+实例见 `AC.Small.seven_trace`、`AC.Lines.linesEquation`。
+
+## F3 · `AC.Grid.shared_lift`
+
+[`A303656lean/Trace.lean` L99](A303656lean/Trace.lean#L99)
+
+```lean
+theorem shared_lift (ha : A.Fits M) (hb : B.Fits M) (k : M.Ix) (s : A.Torus) (t : B.Torus)
+    (he : (A.shared_left B k.val).proj s = (A.shared_right B k.val).proj t) :
+    ∃ x y : M.States, AgreeOff k x y ∧ ha.read x = s ∧ hb.read y = t
+```
+
+```text
+@AC.Grid.shared_lift : ∀ {A B M : AC.Grid} (ha : A.Fits M) (hb : B.Fits M) (k : M.Ix) (s : A.Torus) (t : B.Torus),
+  ⋯.proj s = ⋯.proj t → ∃ x y, AC.AgreeOff k x y ∧ ha.read x = s ∧ hb.read y = t
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L111–123](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L111-L123)
+
+~~~~text
+**PROVED（共同低位的精确条件化）**　对同轮 $p\ne q$ 设
+$$
+d_3=\gcd(m_p,m_q),\quad d_5=\gcd(n_p,n_q),\quad D=d_3d_5,\qquad
+H_{p|d}=\max(h_p/d_3,g_p/d_5).
+$$
+给定共同的 $u=(a\bmod d_3,b\bmod d_5)$，令 $K_p(u)$ 为原始 $h_p\times g_p$ 环面上属于 $F_p$ 且投影为 $u$ 的点数。设 $b_p(u)=DK_p(u)/(h_pg_p)$。则
+$$
+\mathbb E_\mu[\tau_p\tau_q]=\frac1D\sum_u b_p(u)b_q(u)
+=\frac{D}{h_pg_ph_qg_q}\sum_u K_p(u)K_q(u).
+\tag{7}
+$$
+
+固定 $a\bmod d_3$ 后，每一对分别模 $m_p,m_q$ 的兼容 lift 唯一确定一个模其 lcm 的数。事实上，联立 $a=r_p+m_pj\equiv r_q\bmod m_q$，除以 $d_3$ 后 $m_p/d_3$ 在模 $m_q/d_3$ 可逆。这证明两套剩余低位给定共同部分后均匀且独立。第二指数同理，两条指数轴在 $\mu$ 下独立。两个 $\tau$ 的条件期望因而相乘。对单个 $p$，平均掉其余低位再平均新块，等于在 $u$ 的 $h_pg_p/D$ 个 lift 中计数 $F_p$ 的比例，正好为 $b_p(u)$。最后对均匀的 $u$ 求平均得 (7)。这一步仅在 Haar 测度下进行，(4) 已单独承担 distortion 的影响。
+~~~~
+
+与对应步骤等价。原文 CRT 兼容性引理。给定在共同低位投影相等的两个原环面点，构造两份只在当前块可能不同的完整环境状态。均匀性另由商群平均证明。
+
+实例见 `AC.Lines.linesEquation`。
+
+## F3 · `AC.psi_onGrid`
+
+[`A303656lean/Panel.lean` L80](A303656lean/Panel.lean#L80)
+
+```lean
+theorem psi_onGrid (hfit : ∀ p ∈ V, (A p).Fits M) (δ : ℕ → ℝ) (W : I → ℝ)
+    (k : M.Ix) :
+    psi (onGrid M δ) (roundAt A V k.val) (fun p => M.coords (A p) k) W
+      (fun p => ((A p).primary k.val).H)
+      (fun p q => (A p).C (A q) k.val (W p) (W q)) = Psi A V δ W k.val
+```
+
+```text
+@AC.psi_onGrid : ∀ {I : Type u_1} [inst : DecidableEq I] {A : I → AC.Grid} {V : Finset I} {M : AC.Grid},
+  (∀ p ∈ V, (A p).Fits M) →
+    ∀ (δ : ℕ → ℝ) (W : I → ℝ) (k : M.Ix),
+      (AC.psi (AC.onGrid M δ) (AC.roundAt A V ↑k) (fun p => M.coords (A p) k) W (fun p => ↑((A p).primary ↑k).H)
+          fun p q => (A p).C (A q) (↑k) (W p) (W q)) =
+        AC.Psi A V δ W ↑k
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L131–137](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L131-L137)
+
+~~~~text
+当 $D=1$，精确值是 $\omega_p\omega_q$。对重叠周期，(8) 保留共同低位的代价。由 (1)、(5) 得
+$$
+\Psi_k=\sum_{p\in R_k}\frac{I(J_p)\bar w_p}{L_p}
++\sum_{\substack{p,q\in R_k\\p\ne q}}I(J_p\cup J_q) C_{pq}\ \ge\ \Phi_k .
+\tag{9}
+$$
+原环面的行列计数给出 $w_p\le1/H_p$，因此 (9) 总有一个只用周期的版本。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L36–49](../../../analysis/persistent/n-tail-20261213/TARGET.md#L36-L49)
+
+~~~~text
+对同轮不同 $p,q$ 定义（§5 (7)–(9)）
+$$
+ d_3=\gcd(m_p,m_q),\quad d_5=\gcd(n_p,n_q),\quad D=d_3d_5,\quad
+ H_{p|d}=\max(h_p/d_3,g_p/d_5),\quad H_{q|d}=\max(h_q/d_3,g_q/d_5).
+$$
+**T 全程取 $\bar w_p=1/H_p$**。令
+$$
+ C_{pq}=\min\left\{D\bar w_p\bar w_q,\ \frac{\bar w_p}{H_{q|d}},\ \frac{\bar w_q}{H_{p|d}}\right\},
+$$
+$$
+ \Psi_{V,k}=\sum_{p\in V\cap R_k}\frac{I(J_p)\bar w_p}{L_p}
+ +\sum_{\substack{p,q\in V\cap R_k\\p\ne q}} I(J_p\cup J_q) C_{pq},\qquad
+ B_V=\sum_{k=1}^n\frac{\Psi_{V,k}}{4\delta_k(1-\delta_k)} .
+$$
+~~~~
+
+等价。将有限子类型中的轮索引换为其素数标号，inflation 乘积、支撑并集和 κ 之外的 Ψ 各项不变。
+
+实例见 `AC.Lines.linesMoment`、`AC.Small.both_criterion`。
 
 ## F4 · `AC.IP.v2`
 
@@ -1329,7 +1809,7 @@ AC.value_exp : ∀ (n : ℕ) (c : AC.Parity) (a b : ℕ), AC.value n c a b = 3 ^
   fibres over `z ∈ F_p` partition the class.
 ~~~~
 
-更强。对每个自然数模数以及两非负坐标成立；在惰性素数上专门给出 parity class 的指数等式。
+更强。对每个自然数模数以及两非负坐标成立。在惰性素数上专门给出 parity class 的指数等式。
 
 实例见 `AC.Small.inertExamples`。
 
@@ -1846,7 +2326,7 @@ $$
 原环面的行列计数给出 $w_p\le1/H_p$，因此 (9) 总有一个只用周期的版本。
 ~~~~
 
-等价。具体化到真实素数、固定 targets 及任意认证权重上界；支撑并集只付一次 inflation。
+等价。具体化到真实素数、固定 targets 及任意认证权重上界。支撑并集只付一次 inflation。
 
 实例见 `AC.Small.both_phi`。
 
@@ -2183,7 +2663,7 @@ $$
 $$
 ~~~~
 
-式 (12) 的具体推论。两个输入取各自面板的 Ψ 费用，W=1/H。可在包含新旧两组的任意网格中使用。
+式 (12) 固定权重后的特例，适用范围较窄。两个输入取各自面板的 Ψ 费用，W=1/H。可在包含新旧两组的任意网格中使用。
 
 实例见 `AC.Small.demo12`。
 
@@ -2258,7 +2738,7 @@ $$
 这是对坏集质量的界；原先 $\Phi$ 的数值本身无需满足 (14)。
 ~~~~
 
-更强。逐一固定完整历史并要求 K 覆盖该历史下的旧轮正部；统一证书可以在每个历史上套用。没有替换历史分布中的 δ，只有正部阈值乘以 l。仅需 l<1。
+更强。逐一固定完整历史并要求 K 覆盖该历史下的旧轮正部。统一证书可以在每个历史上套用。没有替换历史分布中的 δ，只有正部阈值乘以 l。仅需 l<1。
 
 实例见 `AC.Small.demo14`。
 
@@ -2286,7 +2766,7 @@ AC.extension44 : ∀ (c : AC.Parity) (z : AC.Targets) (O V : AC.Panel),
 **CONDITIONAL**　唯一的额外假设为「对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。」由 (14)，总坏质量小于 $.798137+.044/.22=.998137<1$，故 (N) 成立。证明对扩展族的所有早期 targets 同时有效。这条假设目前仍然缺失。
 ~~~~
 
-对应 §10 条件命题的有限步。只要给定 O,V 的两个显式严格度相符的前提，便得扩集避点。旧上界可取非严格，适用范围包括其他截断。
+加强了有限步的适用范围。对应 §10 条件命题的有限步。只要给定 O,V 的两个显式严格度相符的前提，便得扩集避点。旧上界可取非严格，适用范围包括其他截断。
 
 实例见 `AC.Small.demo14`。
 
@@ -2339,7 +2819,7 @@ $V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断�
 **CONDITIONAL**　唯一的额外假设为「对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。」由 (14)，总坏质量小于 $.798137+.044/.22=.998137<1$，故 (N) 成立。证明对扩展族的所有早期 targets 同时有效。这条假设目前仍然缺失。
 ~~~~
 
-更强。L 与所要求的面板族可自选；对每个面板先按素数大小截断、补全旧 targets，再投回。对全部有限面板取 L=10^7 即给出原条件推论。
+更强。L 与所要求的面板族可自选。对每个面板先按素数大小截断、补全旧 targets，再投回。对全部有限面板取 L=10^7 即给出原条件推论。
 
 实例见 `AC.Small.restricted_tail`。
 
@@ -2409,7 +2889,7 @@ theorem first_fraction {M : Grid} {U : Panel} (h : (ambient U).Fits M)
 **FINITE COMPUTATION（为什么扩集后不能沿用两个单独的零费用）**　取 $c=00,\delta_3=1/4$，旧素数 $p=7,z_7=3$，新素数 $p=19,z_{19}=1$。在 $9\times9$ 完整平面上，旧、新、并集的比例分别为 $2/9,4/81,7/27$。旧费用为零。合并后的真实坏质量等于 $1/81$，大于只按新素数算出来的二阶费用 $64/19683$。这是 extension_control.py 对全部四类和这两个素数的 targets 逐一核查时得到的实例。该例解释 (12) 或 (13) 中的额外价格为什么必须记入。
 ~~~~
 
-适用于面板全部素数在环境首轮的情况，证明在完整 lcm 平面上计算的联合覆盖率等于逐状态的真实 α。其余各轮未作限制。
+对该步骤的加强。适用于面板全部素数在环境首轮的情况，证明在完整 lcm 平面上计算的联合覆盖率等于逐状态的真实 α。其余各轮未作限制。
 
 实例见 `AC.Small.fractions`。
 
@@ -3002,7 +3482,7 @@ $$
 $\mu$ 在本文指 Möbius 函数。两个底数的阶分别整除 $a,b$ 正是计入 $W(a,b)$ 的条件。展开 $\sum_{d\mid n}\mu(d)=\mathbf1_{n=1}$ 可知 $c(h,g)$ 是阶**恰为** $(h,g)$ 的原生计数。等价算法是对 $\gcd(\Phi_h(9),\Phi_g(25))$ 去尽与 $hg$ 有共同素因子的部分，再取 $\omega^-_{>P}$。事实上 $p\nmid hg$ 时 $X^h-1$ 和 $X^g-1$ 在模 $p$ 下分别无重根，由各自的 cyclotomic 分解及整除格自小向大归纳，得到精确阶判别。若阶准确，$p\nmid hg$ 自动满足。
 ~~~~
 
-更强。逐字展开 μ(h/a)μ(g/b)，用实数中的整数嵌入表达符号和；对任意正 h,g 与下限 L 成立。
+更强。逐字展开 μ(h/a)μ(g/b)，用实数中的整数嵌入表达符号和。对任意正 h,g 与下限 L 成立。
 
 实例见 `AC.Small.inversion9`。
 
@@ -3611,7 +4091,7 @@ $$
 $\gamma B>1$ 因小素数最小为 3 且 $\gamma=3/4$，大素数至少为 37 且 $\gamma=1/2$。乘性来自两变量逐素数的独立相消。将正系数代回并对有序项求和，正是 (E3) 的有限截断，故 $S_+$ 充分。与 R01 §7 (11) 的不同点在于同时保留两个低位约数、对称处理两条轴、并使同一权重包括对角。这里给的是新的充分输入，未声称它逐项优于单轴式。
 ~~~~
 
-原式的二元 Möbius 和，实数根号。证明对全部正 d,e 成立，含未进入奇阶格求和的偶数。依赖 mixed_mult 和素数幂差分，未把正性设为输入。
+对该步骤的加强。原式的二元 Möbius 和，实数根号。证明对全部正 d,e 成立，含未进入奇阶格求和的偶数。依赖 mixed_mult 和素数幂差分，未把正性设为输入。
 
 实例见 `AC.Small.coeff_example`。
 
@@ -3674,7 +4154,7 @@ $$
 这一放宽只在某个低位素因子同时存在于两端、但不在任何同轴 gcd 中时多付。若两端各自等阶，$u=v=\gcd(r_p,r_q)$，两步都等号。
 ~~~~
 
-在 h=g、h′=g′ 时 core 和 cap 相等，允许两端不同阶。一般 k 的结论包含原文同 top 取值。
+对该步骤的加强。在 h=g、h′=g′ 时 core 和 cap 相等，允许两端不同阶。一般 k 的结论包含原文同 top 取值。
 
 实例见 `AC.Small.E3_example`。
 
@@ -3712,7 +4192,7 @@ $$
 每个系数正，故可把极限理解为所有有限截断的上确界，允许其为无穷。没有 prime pair、目标、行、低位分布或揭示过程出现在输入中。用单个 $Z$ 同时统计所有不同阶比，代价是下文的几何平均放宽。
 ~~~~
 
-证明 (E3) 只须取 d,e 为 M 以内奇数，其余 Z 自动为零。S 可为 X_M 的任意子集，代入指定 top 的 row 即原文。
+对该步骤的加强。证明 (E3) 只须取 d,e 为 M 以内奇数，其余 Z 自动为零。S 可为 X_M 的任意子集，代入指定 top 的 row 即原文。
 
 实例见 `AC.Small.nonSquare31`。
 
@@ -3757,7 +4237,7 @@ $$
 $\gamma B>1$ 因小素数最小为 3 且 $\gamma=3/4$，大素数至少为 37 且 $\gamma=1/2$。乘性来自两变量逐素数的独立相消。将正系数代回并对有序项求和，正是 (E3) 的有限截断，故 $S_+$ 充分。与 R01 §7 (11) 的不同点在于同时保留两个低位约数、对称处理两条轴、并使同一权重包括对角。这里给的是新的充分输入，未声称它逐项优于单轴式。
 ~~~~
 
-(E3) 有限截断充分界，适用于任意非负实计数 c。Tplus 用显式双重约数和及平方。c 取 E1 时得到原文，对有限面板则取实际格子数。
+对该步骤的加强。(E3) 有限截断充分界，适用于任意非负实计数 c。Tplus 用显式双重约数和及平方。c 取 E1 时得到原文，对有限面板则取实际格子数。
 
 实例见 `AC.Small.nonSquare31`、`AC.Small.positive_cut_example`。
 
@@ -3806,7 +4286,7 @@ $$
 $\gamma B>1$ 因小素数最小为 3 且 $\gamma=3/4$，大素数至少为 37 且 $\gamma=1/2$。乘性来自两变量逐素数的独立相消。将正系数代回并对有序项求和，正是 (E3) 的有限截断，故 $S_+$ 充分。与 R01 §7 (11) 的不同点在于同时保留两个低位约数、对称处理两条轴、并使同一权重包括对角。这里给的是新的充分输入，未声称它逐项优于单轴式。
 ~~~~
 
-对任意有限 V 及足够大的 M，保留原式最大权重的 (9) 费用。通过 group_cells 和 E3_bound 化成 (E3) 上界。
+与有限面板上的相应结论等价。对任意有限 V 及足够大的 M，保留原式最大权重的 (9) 费用。通过 group_cells 和 E3_bound 化成 (E3) 上界。
 
 实例见 `AC.Small.nonSquare31`。
 
@@ -3863,7 +4343,7 @@ $$
 每个系数正，故可把极限理解为所有有限截断的上确界，允许其为无穷。没有 prime pair、目标、行、低位分布或揭示过程出现在输入中。用单个 $Z$ 同时统计所有不同阶比，代价是下文的几何平均放宽。
 ~~~~
 
-把极限解释为全体截断上确界的依据。对每个固定非负计数函数证明 M 递增时 Tplus 不减，包含所有 E1。
+对该步骤的加强。把极限解释为全体截断上确界的依据。对每个固定非负计数函数证明 M 递增时 Tplus 不减，包含所有 E1。
 
 实例见 `AC.Small.E3_example`。
 
@@ -3996,7 +4476,7 @@ $$
 同一 $(h,g)$ 有 $c$ 个素数就确实出现 $c^2$ 次，不能只用 $c(c-1)$。
 ~~~~
 
-任意有限格子集、非负实计数。selfCost 的 c² 保留整个相同阶格的有序项，用其在 cellBill 中的对角子和作下界。
+对该步骤的加强。任意有限格子集、非负实计数。selfCost 的 c² 保留整个相同阶格的有序项，用其在 cellBill 中的对角子和作下界。
 
 实例见 `AC.Small.E5_example`。
 
@@ -4068,7 +4548,7 @@ $$ c(N,N)<\sqrt{(11/250)\,N\cdot5/(\kappa_5 I(3))}\quad(k\ge1). \tag{E7} $$
 严格性由另加一个正项。这样的必要上限是 $\sqrt N$ 量级，单给一个 $\log\gcd=o(N)$ 的速率，直接除以 $\log N$ 时未必到这个量级。例子 $N/\log N$ 除后仍为 $N/\log^2 N$。这不是宣称真实计数达到该值。另一方面对 $N=3^k$，用 $p\mid Q_k$ 已能求和，见 [TOWER.md §3](TOWER.md)。
 ~~~~
 
-对任意非负计数和单格严格费用界推出同一根号式。保留 N=5·3^k 及 k≥1，独立核验 top=5、L=5 和 I(r)=I(3)。
+对该步骤的加强。对任意非负计数和单格严格费用界推出同一根号式。保留 N=5·3^k 及 k≥1，独立核验 top=5、L=5 和 I(r)=I(3)。
 
 实例见 `AC.Small.E7_example`。
 
@@ -4455,7 +4935,7 @@ $$
 按 (E4)，同轮有序项的分子为 $\min\{A\gcd(\beta x,\beta' y), B\gcd(\alpha x,\alpha'y)\}$，含自配对。把两个 $I$ 分配到 (Y2) 后须除以 $I(\gcd(r,r'))$。唯一分解 $x=uz,y=vz'$，其中 $u,v$ 为支撑在 $S$ 上的最大因子。于是三个 gcd 在 $S$ 外的部分都为 $e=\gcd(z,z')$，$S$ 内的部分恰在 $\Gamma$ 中。余因子 $e/I(e)=\sum_{d\mid z,\ d\mid z'}J(d)$，代回即为 (Y3)。有序配对数在同一个阶格是 $C_\sigma(n)^2$。任意有限集由某个 $M$ 容纳，非严格界推严格界用 (E2) 的再添一颗惰性素数论证。反向对每个 $M$ 用 T 即可。全式不指定 parity 或 targets，不改 distortion，不删 P-z0 的整线，不取 P-proj 禁止的 lift。
 ~~~~
 
-Y2 代入 Y1 的原始计数，等于对相应层的 E1 乘 I(r)/H 后求和。允许任意 L，在 L=10⁷ 时为原文。
+与对应步骤等价。Y2 代入 Y1 的原始计数，等于对相应层的 E1 乘 I(r)/H 后求和。允许任意 L，在 L=10⁷ 时为原文。
 
 实例见 `AC.Small.Y1_example`、`AC.Small.Y2_example`。
 
@@ -4777,7 +5257,7 @@ $$
 按 (E4)，同轮有序项的分子为 $\min\{A\gcd(\beta x,\beta' y), B\gcd(\alpha x,\alpha'y)\}$，含自配对。把两个 $I$ 分配到 (Y2) 后须除以 $I(\gcd(r,r'))$。唯一分解 $x=uz,y=vz'$，其中 $u,v$ 为支撑在 $S$ 上的最大因子。于是三个 gcd 在 $S$ 外的部分都为 $e=\gcd(z,z')$，$S$ 内的部分恰在 $\Gamma$ 中。余因子 $e/I(e)=\sum_{d\mid z,\ d\mid z'}J(d)$，代回即为 (Y3)。有序配对数在同一个阶格是 $C_\sigma(n)^2$。任意有限集由某个 $M$ 容纳，非严格界推严格界用 (E2) 的再添一颗惰性素数论证。反向对每个 $M$ 用 T 即可。全式不指定 parity 或 targets，不改 distortion，不删 P-z0 的整线，不取 P-proj 禁止的 lift。
 ~~~~
 
-给定任意两种满足支撑和互素条件的分解，因子逐一相等，故 u 含 S 内全部幂次。
+与对应步骤等价。给定任意两种满足支撑和互素条件的分解，因子逐一相等，故 u 含 S 内全部幂次。
 
 实例见 `AC.Small.split_example`。
 
@@ -4858,7 +5338,7 @@ $J(l)=(1-\delta_l)l-1>0$ 对奇素数 $l$ 成立，
 $J(l^i)=(1-\delta_l)(l^i-l^{i-1})>0$ 对 $i\ge2$ 成立。
 ~~~~
 
-i 从 1 开始写 i+1 次幂，故覆盖原文全部 i≥2。J 1、J p 另列。对素数 2 同样成立。乘性由 J_mult 证明。
+对该步骤的加强。i 从 1 开始写 i+1 次幂，故覆盖原文全部 i≥2。J 1、J p 另列。对素数 2 同样成立。乘性由 J_mult 证明。
 
 实例见 `AC.Small.coeff_single_example`。
 
@@ -4924,7 +5404,7 @@ $$
 按 (E4)，同轮有序项的分子为 $\min\{A\gcd(\beta x,\beta' y), B\gcd(\alpha x,\alpha'y)\}$，含自配对。把两个 $I$ 分配到 (Y2) 后须除以 $I(\gcd(r,r'))$。唯一分解 $x=uz,y=vz'$，其中 $u,v$ 为支撑在 $S$ 上的最大因子。于是三个 gcd 在 $S$ 外的部分都为 $e=\gcd(z,z')$，$S$ 内的部分恰在 $\Gamma$ 中。余因子 $e/I(e)=\sum_{d\mid z,\ d\mid z'}J(d)$，代回即为 (Y3)。有序配对数在同一个阶格是 $C_\sigma(n)^2$。任意有限集由某个 $M$ 容纳，非严格界推严格界用 (E2) 的再添一颗惰性素数论证。反向对每个 $M$ 用 T 即可。全式不指定 parity 或 targets，不改 distortion，不删 P-z0 的整线，不取 P-proj 禁止的 lift。
 ~~~~
 
-对 X 的乘积展开一元整除反演。clean M S q 取奇正、与 Sq 互素且 ≤M 的指标。Y2 中 W 在 x>M 时为零，故未漏项。
+与对应步骤等价。对 X 的乘积展开一元整除反演。clean M S q 取奇正、与 Sq 互素且 ≤M 的指标。Y2 中 W 在 x>M 时为零，故未漏项。
 
 实例见 `AC.Small.ratio_cross`。
 
@@ -4970,7 +5450,7 @@ $$
 非零项所有指标 $q,a,b,a',b',u,v,d$ 均至多 $M$。也可先把 (Y2) 的截断删去，(Y3) 取无穷非负和，以有限截断上确界解释。
 ~~~~
 
-各 u,v 的非负性。Gamma_pos、J_pos、X_nonneg 分别给出正系数和非负权重。计数函数允许任意非负实数。
+对该步骤的加强。各 u,v 的非负性。Gamma_pos、J_pos、X_nonneg 分别给出正系数和非负权重。计数函数允许任意非负实数。
 
 实例见 `AC.Small.ratio_cross`。
 
@@ -5063,7 +5543,7 @@ $$
 $V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断按 $p$ 的值实施，所有 top 均计，包括 $\ell=3$。同轮 pair 在 Haar 上条件于共同低位后计算两个比例的乘积，只对支撑并集付一次 inflation。§§3–4 用全部先前新旧 targets 决定的自适应 $P_{k-1}$，以 (4) 回到 Haar，不在 $P_{k-1}$ 内假设独立。不得丢掉 P-z0 的整线或由 P-proj 误推投影界。
 ~~~~
 
-有限 V 的等式。以实际计数逐格代替 Y1，并要求共同阶截断容纳全部 V。左侧用完整 (Y3)，右侧为原 (9) 的 schedule C 费用。
+与有限面板上的相应结论等价。有限 V 的等式。以实际计数逐格代替 Y1，并要求共同阶截断容纳全部 V。左侧用完整 (Y3)，右侧为原 (9) 的 schedule C 费用。
 
 实例见 `AC.Small.Y3_example`、`AC.Small.ratio_tail_nonempty`。
 
@@ -5116,7 +5596,7 @@ $$
 按 (E4)，同轮有序项的分子为 $\min\{A\gcd(\beta x,\beta' y), B\gcd(\alpha x,\alpha'y)\}$，含自配对。把两个 $I$ 分配到 (Y2) 后须除以 $I(\gcd(r,r'))$。唯一分解 $x=uz,y=vz'$，其中 $u,v$ 为支撑在 $S$ 上的最大因子。于是三个 gcd 在 $S$ 外的部分都为 $e=\gcd(z,z')$，$S$ 内的部分恰在 $\Gamma$ 中。余因子 $e/I(e)=\sum_{d\mid z,\ d\mid z'}J(d)$，代回即为 (Y3)。有序配对数在同一个阶格是 $C_\sigma(n)^2$。任意有限集由某个 $M$ 容纳，非严格界推严格界用 (E2) 的再添一颗惰性素数论证。反向对每个 $M$ 用 T 即可。全式不指定 parity 或 targets，不改 distortion，不删 P-z0 的整线，不取 P-proj 禁止的 lift。
 ~~~~
 
-严格保留 Y1 的 cyclotomic gcd 输入。Y3 与原生完整截断 jointCut 的 (9) 费用相等。
+与对应步骤等价。严格保留 Y1 的 cyclotomic gcd 输入。Y3 与原生完整截断 jointCut 的 (9) 费用相等。
 
 实例见 `AC.Small.Y3_example`。
 
@@ -5144,7 +5624,7 @@ $$
 非零项所有指标 $q,a,b,a',b',u,v,d$ 均至多 $M$。也可先把 (Y2) 的截断删去，(Y3) 取无穷非负和，以有限截断上确界解释。
 ~~~~
 
-按共同阶截断增加的非负总费不减，适用于任意门槛 L。用 Y3_native 和有限面板包含关系证明。
+对该步骤的加强。按共同阶截断增加的非负总费不减，适用于任意门槛 L。用 Y3_native 和有限面板包含关系证明。
 
 实例见 `AC.Small.Y3_example`。
 
@@ -5302,7 +5782,7 @@ $$
 这里 $I(\gcd(r,r'))=I(S) I_S^*(\gcd(x,y))$，$J_S$ 在 $S$ 上改用普通 Euler $\varphi$ 局部因子。公式同时保留同阶比下不同 $j$ 的 pair。$\sigma=(1,1)$ 给出 (E6) 的正系数平方形式。
 ~~~~
 
-严格正性。outsideI S 只乘 S 外素数，JS 是 baseS 的一元 Möbius 反演。证明对任意正 d 成立，不需要奇性。
+对该步骤的加强。严格正性。outsideI S 只乘 S 外素数，JS 是 baseS 的一元 Möbius 反演。证明对任意正 d 成立，不需要奇性。
 
 实例见 `AC.Small.coeff_single_example`。
 
@@ -5411,7 +5891,7 @@ $$
 这里 $I(\gcd(r,r'))=I(S) I_S^*(\gcd(x,y))$，$J_S$ 在 $S$ 上改用普通 Euler $\varphi$ 局部因子。公式同时保留同阶比下不同 $j$ 的 pair。$\sigma=(1,1)$ 给出 (E6) 的正系数平方形式。
 ~~~~
 
-(Y4) 的正平方和恰等于相同阶比和 top 的全部有序项，未乘 κ。W 合并所有 j，不删除不同指数的交叉项。对任意实际计数或实数权重成立。
+比原文具体计数的形式更强。(Y4) 的正平方和恰等于相同阶比和 top 的全部有序项，未乘 κ。W 合并所有 j，不删除不同指数的交叉项。对任意实际计数或实数权重成立。
 
 实例见 `AC.Small.Y4_example`。
 
@@ -5487,7 +5967,7 @@ $$
 这里 $r,s$ 是奇数，$P^+(1)=1$。等式核由 $\gcd(r,s)/(rs)=1/[r,s]$ 得出。特别是 $N=5\cdot3^k$ 的单格已有
 ~~~~
 
-(1,1) 阶比的 (Y4) 加权逐轮求和恰为 (E6)。C 包含任意有限面板及原生两种输入。
+与对应步骤等价。(1,1) 阶比的 (Y4) 加权逐轮求和恰为 (E6)。C 包含任意有限面板及原生两种输入。
 
 实例见 `AC.Small.Y4_example`。
 
@@ -5525,7 +6005,7 @@ $$
 三者正是把 $l$ 换成 $y$ 的结果。局部若 $v_s(y)<v_s(r)$，则 $v_s(l)=v_s(y)$，反之三种 gcd 的第一个参数的 $s$ 部都已饱和。故这一端对整个第二阶比贡献恰为
 ~~~~
 
-依靠两条低位轴都整除 r，分别将三个 gcd 中的 y 换为 gcd(y,r)。比原式更一般，不需先固定具体阶比对。
+对该步骤的加强。依靠两条低位轴都整除 r，分别将三个 gcd 中的 y 换为 gcd(y,r)。比原式更一般，不需先固定具体阶比对。
 
 实例见 `AC.Small.Y5_example`。
 
@@ -5568,7 +6048,7 @@ $$
 只计算两阶比中的一个方向时对异阶比乘 2，对同阶比不乘，前者覆盖有序计费，后者已包括全部方向。
 ~~~~
 
-逐格版本，第一端 A 固定，第二阶比所有格子的 c 计数可取任意实数。显式 κ、I(r)/H、Y、四数最小值和 I(d_l)，未乘第一端计数。
+比原文具体计数的形式更强。逐格版本，第一端 A 固定，第二阶比所有格子的 c 计数可取任意实数。显式 κ、I(r)/H、Y、四数最小值和 I(d_l)，未乘第一端计数。
 
 实例见 `AC.Small.Y5_example`。
 
@@ -5659,7 +6139,7 @@ $$
 只计算两阶比中的一个方向时对异阶比乘 2，对同阶比不乘，前者覆盖有序计费，后者已包括全部方向。
 ~~~~
 
-用 Y1 cyclotomic 计数的原式。右侧将同格合并为 E1 乘原核。
+与对应步骤等价。用 Y1 cyclotomic 计数的原式。右侧将同格合并为 E1 乘原核。
 
 实例见 `AC.Small.Y5_example`。
 
@@ -5700,7 +6180,7 @@ $$
 从按 $l\mid r$ 索引的数组 $Z(l)$ 出发，每个素数 $s\mid r$ 做一趟。按 $s$ 的指数**递增**，若 $sl\mid r$，将当前 $l$ 项减去当前 $sl$ 项。每一趟恰将该素数的“至少”条件换成准确指数，最高指数仍为“至少”。其它条件保持不变，每次运算的真结果非负，最终为 $Y_r(l)$。该操作也可用于每个标签单独向下取整后的整数质量，最后按同样计算出的个数向上补。直接对区间两端各自相减一般不能得出区间包围。
 ~~~~
 
-对按素因子 q 的指数递增排序的除数表，就地 foldl 更新任意前 i 项。已更新的索引达到新精度，其余保持旧精度，证明覆盖每一步。
+对该步骤的加强。对按素因子 q 的指数递增排序的除数表，就地 foldl 更新任意前 i 项。已更新的索引达到新精度，其余保持旧精度，证明覆盖每一步。
 
 实例见 `AC.Small.integer_sieve`。
 
@@ -5735,7 +6215,7 @@ theorem intermediate_nonneg [PartialOrder R] [IsOrderedAddMonoid R]
 从按 $l\mid r$ 索引的数组 $Z(l)$ 出发，每个素数 $s\mid r$ 做一趟。按 $s$ 的指数**递增**，若 $sl\mid r$，将当前 $l$ 项减去当前 $sl$ 项。每一趟恰将该素数的“至少”条件换成准确指数，最高指数仍为“至少”。其它条件保持不变，每次运算的真结果非负，最终为 $Y_r(l)$。该操作也可用于每个标签单独向下取整后的整数质量，最后按同样计算出的个数向上补。直接对区间两端各自相减一般不能得出区间包围。
 ~~~~
 
-任意已完成的无重素数列表、任意当前趟前缀、任意有效格子均非负。非负性要求权重非负，适用于 ℤ 与 ℝ。
+对该步骤的加强。任意已完成的无重素数列表、任意当前趟前缀、任意有效格子均非负。非负性要求权重非负，适用于 ℤ 与 ℝ。
 
 实例见 `AC.Small.integer_sieve`。
 
@@ -5763,7 +6243,7 @@ $$
 从按 $l\mid r$ 索引的数组 $Z(l)$ 出发，每个素数 $s\mid r$ 做一趟。按 $s$ 的指数**递增**，若 $sl\mid r$，将当前 $l$ 项减去当前 $sl$ 项。每一趟恰将该素数的“至少”条件换成准确指数，最高指数仍为“至少”。其它条件保持不变，每次运算的真结果非负，最终为 $Y_r(l)$。该操作也可用于每个标签单独向下取整后的整数质量，最后按同样计算出的个数向上补。直接对区间两端各自相减一般不能得出区间包围。
 ~~~~
 
-整张数组的 gcd 还原定理。initialArray 是原 Z，经每个素数一趟更新得到直接按 gcd 分桶的值。可用任意加法交换群。
+对该步骤的加强。整张数组的 gcd 还原定理。initialArray 是原 Z，经每个素数一趟更新得到直接按 gcd 分桶的值。可用任意加法交换群。
 
 实例见 `AC.Small.integer_sieve`。
 
@@ -5794,7 +6274,7 @@ theorem round_bounds (S : Finset α) (y : α → ℕ) (w : α → ℝ) (K : ℝ)
 从按 $l\mid r$ 索引的数组 $Z(l)$ 出发，每个素数 $s\mid r$ 做一趟。按 $s$ 的指数**递增**，若 $sl\mid r$，将当前 $l$ 项减去当前 $sl$ 项。每一趟恰将该素数的“至少”条件换成准确指数，最高指数仍为“至少”。其它条件保持不变，每次运算的真结果非负，最终为 $Y_r(l)$。该操作也可用于每个标签单独向下取整后的整数质量，最后按同样计算出的个数向上补。直接对区间两端各自相减一般不能得出区间包围。
 ~~~~
 
-对标签先逐个向下取整再合并。分桶后的整数下界加上同一算法的标签个数给出上界。保留放大系数 K，结论针对放大后的质量。
+与对应步骤等价。对标签先逐个向下取整再合并。分桶后的整数下界加上同一算法的标签个数给出上界。保留放大系数 K，结论针对放大后的质量。
 
 实例见 `AC.Small.duplicate_labels`。
 
@@ -5842,7 +6322,7 @@ $$
 只计算两阶比中的一个方向时对异阶比乘 2，对同阶比不乘，前者覆盖有序计费，后者已包括全部方向。
 ~~~~
 
-将 Y5_panel 左侧替换为实际排序更新后的数组，右侧仍是 (9) 的实素数费用。
+与对应步骤等价。将 Y5_panel 左侧替换为实际排序更新后的数组，右侧仍是 (9) 的实素数费用。
 
 实例见 `AC.Small.Y5_example`。
 
@@ -5878,7 +6358,7 @@ $$
 只计算两阶比中的一个方向时对异阶比乘 2，对同阶比不乘，前者覆盖有序计费，后者已包括全部方向。
 ~~~~
 
-两种方向以有序形状对的 Finset 表示，同阶比时自动去重，不同阶比才乘二。
+与对应步骤等价。两种方向以有序形状对的 Finset 表示，同阶比时自动去重，不同阶比才乘二。
 
 实例见 `AC.Small.directions_example`。
 
@@ -5920,7 +6400,7 @@ $$
 **检验。** `python3 -I -B code/shape.py` 用 Fraction 将 (Y3)、(Y5) 与原始三项最小值的 (9) 逐面板比较，另在每个相同阶比内核对 (Y4)，逐格对照 gcd 分桶。$p\le500,4000,14000$ 三个参考面板分别有 49、279、832 个惰性素数，151、1537、6844 个有序项。另用含 448 种阶格的形式面板检验 567262 个带重数有序项，含 $q=3,5,7,37$、$j=0$、两轴方向互换及重复阶。全部精确相等。
 ~~~~
 
-所有轮和有序阶比汇总的正确性推论。用实际计算出的 Z→Y 数组恢复逐格费用。
+与对应步骤等价。所有轮和有序阶比汇总的正确性推论。用实际计算出的 Z→Y 数组恢复逐格费用。
 
 实例见 `AC.Small.Y5_example`。
 
@@ -5963,7 +6443,7 @@ $$
 每个积分是按有理断点排序后的有限阶梯和。必须在有限 $M$ 内合计带符号的项。本文不对任何无穷级数作有符号重排。
 ~~~~
 
-阶梯和与实积分对照的单个区间。对任意非负端点 t 和任意实权重 w，证明可积及积分 wt，含 t=0。
+对该步骤的加强。阶梯和与实积分对照的单个区间。对任意非负端点 t 和任意实权重 w，证明可积及积分 wt，含 t=0。
 
 实例见 `AC.Small.leb_example`、`AC.Small.actual_tail_nonempty`。
 
@@ -6074,7 +6554,7 @@ $$
 每个积分是按有理断点排序后的有限阶梯和。必须在有限 $M$ 内合计带符号的项。本文不对任何无穷级数作有符号重排。
 ~~~~
 
-逐个求和指标证明原文 U² 的 Lebesgue 积分等于 AC.Energy.integral。允许零重数和额外的有限阶格，无积分换序前提。
+与对应步骤等价。逐个求和指标证明原文 U² 的 Lebesgue 积分等于 AC.Energy.integral。允许零重数和额外的有限阶格，无积分换序前提。
 
 实例见 `AC.Small.leb_example`、`AC.Small.actual_tail_nonempty`。
 
@@ -6112,7 +6592,7 @@ $$
 每个积分是按有理断点排序后的有限阶梯和。必须在有限 $M$ 内合计带符号的项。本文不对任何无穷级数作有符号重排。
 ~~~~
 
-在固定 M 内，使用实积分的 Jreal 与采用原文有限阶梯和的 J 逐项相等。此处未对无穷带符号的和作任何交换。
+与对应步骤等价。在固定 M 内，使用实积分的 Jreal 与采用原文有限阶梯和的 J 逐项相等。此处未对无穷带符号的和作任何交换。
 
 实例见 `AC.Small.leb_example`、`AC.Small.actual_tail_nonempty`。
 
@@ -6200,7 +6680,7 @@ $$
 $V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断按 $p$ 的值实施，所有 top 均计，包括 $\ell=3$。同轮 pair 在 Haar 上条件于共同低位后计算两个比例的乘积，只对支撑并集付一次 inflation。§§3–4 用全部先前新旧 targets 决定的自适应 $P_{k-1}$，以 (4) 回到 Haar，不在 $P_{k-1}$ 内假设独立。不得丢掉 P-z0 的整线或由 P-proj 误推投影界。
 ~~~~
 
-逐面板的 (E2) 实积分版本。M 只须容纳 V，重数取该面板的实际阶格计数，结论为原始 schedule C 全费用。
+与有限面板上的相应结论等价。逐面板的 (E2) 实积分版本。M 只须容纳 V，重数取该面板的实际阶格计数，结论为原始 schedule C 全费用。
 
 实例见 `AC.Small.leb_example`、`AC.Small.actual_tail_nonempty`。
 
@@ -6413,7 +6893,7 @@ $$
 $\gamma B>1$ 因小素数最小为 3 且 $\gamma=3/4$，大素数至少为 37 且 $\gamma=1/2$。乘性来自两变量逐素数的独立相消。将正系数代回并对有序项求和，正是 (E3) 的有限截断，故 $S_+$ 充分。与 R01 §7 (11) 的不同点在于同时保留两个低位约数、对称处理两条轴、并使同一权重包括对角。这里给的是新的充分输入，未声称它逐项优于单轴式。
 ~~~~
 
-有限版本。任意面板的正系数截断从某处起恒等于所有有序对上的几何平均包络。没有在异阶情形将包络误当作原始费用。
+与有限面板上的相应结论等价。有限版本。任意面板的正系数截断从某处起恒等于所有有序对上的几何平均包络。没有在异阶情形将包络误当作原始费用。
 
 实例见 `AC.Small.limit_both`、`AC.Small.leb_example`。
 
@@ -6551,7 +7031,7 @@ $$
 $V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断按 $p$ 的值实施，所有 top 均计，包括 $\ell=3$。同轮 pair 在 Haar 上条件于共同低位后计算两个比例的乘积，只对支撑并集付一次 inflation。§§3–4 用全部先前新旧 targets 决定的自适应 $P_{k-1}$，以 (4) 回到 Haar，不在 $P_{k-1}$ 内假设独立。不得丢掉 P-z0 的整线或由 P-proj 误推投影界。
 ~~~~
 
-任意固定有限面板用自己的实际重数，(E2) 的实积分和 (Y3) 的正系数配对在 M 足够大后均恒等于原 (9) 费用。
+与有限面板上的相应结论等价。任意固定有限面板用自己的实际重数，(E2) 的实积分和 (Y3) 的正系数配对在 M 足够大后均恒等于原 (9) 费用。
 
 实例见 `AC.Small.limit_both`、`AC.Small.leb_example`。
 
@@ -6723,7 +7203,7 @@ theorem coset_beta (h : d ∣ n) {a : ZMod d} {f : T → ZMod n}
   beta_{p^k}(y) = #{(u,v) mod p^k : u^2+v^2 = y} / p^k            (mean 1)
 ~~~~
 
-有限模数上的一般计数引理。任一小模 d 的单个同余类经过等权双射取样，模 n 的 β 平均恰为模 d 的 β。R4 使用的是其素数幂特例，这里不假设所需的幂轨道均匀性。
+对该步骤的加强。有限模数上的一般计数引理。任一小模 d 的单个同余类经过等权双射取样，模 n 的 β 平均恰为模 d 的 β。R4 使用的是其素数幂特例，这里不假设所需的幂轨道均匀性。
 
 实例见 `AC.Small.two_coset`。
 
@@ -6893,7 +7373,7 @@ AC.Local.L2_two_low : ∀ (A : ℤ) (c : AC.Parity),
 | **L2 · ACCEPT** | 写 \(r_{00},r_{01},r_{10},r_{11}=2,6,4,0\)。固定 parity \(c\)，在 \(2^k,\ k\ge3\) 处有正支撑恰为 \(d=(A-r_c)\bmod8\notin\{3,6,7\}\)；按 \(d=0,\ldots,7\) 排列的条件 norm mass 为 \((1,2,2,0,1,2,0,0)\)。\(k=2\) 仅排除 \(A-r_c\equiv3\bmod4\)，\(k\le1\) 全部存活。在 \(3^k,\ k\ge1\) 处，\(3\mid A\) 或 \(\beta\)-parity 不匹配时全存活、mass 为 \(4/3\)。匹配时取 \(5^{\beta_0}\equiv A\bmod3^k\)，坏点恰为 \(v_3(\beta-\beta_0)\) 偶且 \(\le k-2\)。该 parity 内的坏比例为 \(\tfrac34(1-9^{-\lfloor k/2\rfloor})\)，条件 norm mass 为 \(1/3\)。 |
 ~~~~
 
-包含原文的低精度全部支撑条件，还计算了 k≤2 的质量。k=0 表示模 1。
+对该步骤的加强。包含原文的低精度全部支撑条件，还计算了 k≤2 的质量。k=0 表示模 1。
 
 实例见 `AC.Small.two_shallow`、`AC.Local.table_eight`。
 
@@ -7027,7 +7507,7 @@ def beta_zero_rule(p, k, y):
     return False
 ~~~~
 
-P1 用到的局部充分条件。每个奇素数处，残差模 p 非零时所有精度均有正支撑。由模 p 的两平方表示逐位提升。
+对该步骤的加强。P1 用到的局部充分条件。每个奇素数处，残差模 p 非零时所有精度均有正支撑。由模 p 的两平方表示逐位提升。
 
 实例见 `AC.Small.odd_lifts`。
 
@@ -7068,7 +7548,7 @@ def beta_zero_rule(p, k, y):
     return False
 ~~~~
 
-直接证明 P1 省略的分裂奇素数情形。p≡1 mod 4 时每个残差都可表示，含 p=5 以及模 p 为零的残差。
+与 P1 所用的分裂素数正性等价。直接证明 P1 省略的分裂奇素数情形。p≡1 mod 4 时每个残差都可表示，含 p=5 以及模 p 为零的残差。
 
 实例见 `AC.Small.odd_lifts`。
 
@@ -7147,7 +7627,7 @@ AC.Local.bad_fibre : ∀ (p : AC.IP) (k : ℕ) (A : ℤ) (c : AC.Parity) (a b : 
 **结论。** 对固定的 `(q, a)`，真正的 zero condition 严格强于 “unit-avoidance 处处失败”：`s ≡ a (mod p²)` 的 class 是 good；深度 `≥ w` 处不再 rigid，bad 部分依赖 `p`-primary 坐标。但作为**存在性**命题两者等价：bad sets ⊆ fibres（⇒），而任何 fibre covering 都能通过选 lift 变成真正的 zero（⇐）。regular prime `q` 的 bad set `{v_q(a − s) 奇且 < k}` 同样 ⊆ `F_q(a mod q)`。所以在 pretend model 里可以把所有 inert primes 都放进 `T`，搜索时用 fibre 是 exact 的。
 ~~~~
 
-L1 中 P1 所需的包含关系，加上失败必有 k≥2。只推出属于固定 A 的 fibre，未声称给定 lift 时逆命题成立。
+对该步骤的加强。L1 中 P1 所需的包含关系，加上失败必有 k≥2。只推出属于固定 A 的 fibre，未声称给定 lift 时逆命题成立。
 
 实例见 `AC.Small.seven_point`。
 
@@ -7175,7 +7655,7 @@ AC.Local.period25_three : AC.Local.OrbitPeriod 3 25 1
 | **L2 · ACCEPT** | 写 \(r_{00},r_{01},r_{10},r_{11}=2,6,4,0\)。固定 parity \(c\)，在 \(2^k,\ k\ge3\) 处有正支撑恰为 \(d=(A-r_c)\bmod8\notin\{3,6,7\}\)；按 \(d=0,\ldots,7\) 排列的条件 norm mass 为 \((1,2,2,0,1,2,0,0)\)。\(k=2\) 仅排除 \(A-r_c\equiv3\bmod4\)，\(k\le1\) 全部存活。在 \(3^k,\ k\ge1\) 处，\(3\mid A\) 或 \(\beta\)-parity 不匹配时全存活、mass 为 \(4/3\)。匹配时取 \(5^{\beta_0}\equiv A\bmod3^k\)，坏点恰为 \(v_3(\beta-\beta_0)\) 偶且 \(\le k-2\)。该 parity 内的坏比例为 \(\tfrac34(1-9^{-\lfloor k/2\rfloor})\)，条件 norm mass 为 \(1/3\)。 |
 ~~~~
 
-匹配 parity 对应半指数的精确周期，对所有 k 直接证明 25^a=1 当且仅当 3^(k−1) 整除 a。
+与对应步骤等价。匹配 parity 对应半指数的精确周期，对所有 k 直接证明 25^a=1 当且仅当 3^(k−1) 整除 a。
 
 实例见 `AC.Small.two_periods`。
 
@@ -7417,7 +7897,7 @@ def F_q(q, a, b1=3, b2=5):
     return Fraction(tot, den * N1 * N2)
 ~~~~
 
-精确重写互素模数下的逐点局部因子乘积。两边使用同一对指数，没有分离相关的期望。
+与对应步骤等价。精确重写互素模数下的逐点局部因子乘积。两边使用同一对指数，没有分离相关的期望。
 
 实例见 `AC.Small.witness120`、`AC.Small.periods120`。
 
@@ -7623,7 +8103,7 @@ theorem InertMod.period_odd (hm : InertMod m) : Odd (periodM m)
 - parity class `c = (c1, c2) ∈ {0,1}²`：`α = c1 + 2a`，`β = c2 + 2b`，`(a, b) ∈ Ẑ²`。odd primes 的事件只依赖 `(a, b)` 的 odd-primary 坐标 `E_odd = ∏_{ℓ odd} Z_ℓ²`。
 ~~~~
 
-原文截断需要的周期事实。显式处理正的 m、任意惰性素数幂与空积。用 Euler 定理和逐素数幂投影证明 ord_m(25) 为奇数。
+与对应步骤等价。原文截断需要的周期事实。显式处理正的 m、任意惰性素数幂与空积。用 Euler 定理和逐素数幂投影证明 ord_m(25) 为奇数。
 
 实例见 `AC.Small.depths`。
 
@@ -7699,7 +8179,7 @@ def F_q(q, a, b1=3, b2=5):
     return Fraction(tot, den * N1 * N2)
 ~~~~
 
-固定同一目标的通用有限平均恒等式。若按任一有限非空等权步长族平移第二指数后逐点化为另一模数的 integrand，则真实 f 相等。截断中这条逐点等式分别由两个素数的轨道均匀性证明。
+对该步骤的加强。固定同一目标的通用有限平均恒等式。若按任一有限非空等权步长族平移第二指数后逐点化为另一模数的 integrand，则真实 f 相等。截断中这条逐点等式分别由两个素数的轨道均匀性证明。
 
 实例见 `AC.Small.trim_power`。
 
@@ -7870,7 +8350,7 @@ theorem P1_positive (hq : 0 < q) (hc : Safe A c) (ha : Avoids c (active q) (outp
 **Proposition P1 — PROVED。** `f_q(a) = 0` ⟹ 存在一个 parity class `c`，它不受 2 和 3 的影响，并被 inert primes `> 3` 的 fibres 完全覆盖。（`a` 奇：剩两个 class，3 至多影响其中一个 `β`-parity；`a` 偶：剩三个。）反向的充分条件：fibres 覆盖同一 `α`-parity 的两个 classes，就可取 `a` 为奇数、`3 | a` 得到 pretend zero。
 ~~~~
 
-原文的正向构造。Safe 要求同一 parity 在 2 处每个精度各有支撑，且在 3 处整条不匹配。safe_exists 无条件给出这样的类。
+与对应步骤等价。原文的正向构造。Safe 要求同一 parity 在 2 处每个精度各有支撑，且在 3 处整条不匹配。safe_exists 无条件给出这样的类。
 
 实例见 `AC.Small.jointQ`。
 
@@ -7975,7 +8455,7 @@ theorem P1_panel {q : ℕ} (hq : 0 < q) {V : Panel} (hv : active q ⊆ V)
 > **(N)** ⟺ 对所有 `c, T, z` 答案为否。任何 zero 都给出某个 `c` 的 yes-instance（P1 + L1）。
 ~~~~
 
-有限局部版本。任意覆盖 q 的活跃素数集的面板 V 上的全称非覆盖，足以推出该 q 的所有目标正性。
+对该步骤的加强。有限局部版本。任意覆盖 q 的活跃素数集的面板 V 上的全称非覆盖，足以推出该 q 的所有目标正性。
 
 实例见 `AC.Small.panelQ`、`AC.Small.composeQ`。
 
@@ -8090,7 +8570,7 @@ $V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断�
 | **P1 · ACCEPT 正向及有条件逆向** | 真实 \(f_q(A)=0\) 强制至少一个完整 parity class 被普通 fibres 覆盖。取 \(T=\{p>3:p\equiv3\bmod4,\ p^2\mid q\}\)，每个 target 固定为 \(A\bmod p\)。选择在 3 处整条安全的 \(\beta\)-parity，再选在 2 处有正支撑的 class。若有共同 ACP avoider，其奇数周期数据可与 \(2\)-primary 好相位经 CRT 拼成**同一对指数**，从而 \(f_q(A)>0\)。故 \((N)\Rightarrow\mathrm{LP}\) 无需 H1/H2。反向已证条件要求**同一组 targets 覆盖同一 \(\alpha\)-parity 的两个 classes**；模 4 选行并逐 prime 选坏 lift，得到 pretend zero。 |
 ~~~~
 
-F5 与 P1 的直接合成。大截断的 OldCertificate 与 TailCondition 均为显式前提，前者取统一覆盖所有相关完整历史的版本。
+与两步合成的条件推论等价。F5 与 P1 的直接合成。大截断的 OldCertificate 与 TailCondition 均为显式前提，前者取统一覆盖所有相关完整历史的版本。
 
 实例见 `AC.Small.restricted_tail`、`AC.Small.composeQ`。
 
@@ -8114,7 +8594,7 @@ AC.IntCRT.unique_class : ∀ (V : AC.Panel) (z : AC.IntCRT.Lifts), ∃! c, ∀ (
 | **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
 ~~~~
 
-给出唯一剩余类，覆盖每个整数代表，含负整数。模数是面板中 p² 的乘积，crtRep 是小于模数的非负代表。不同性由有限集和 IP 的值相同即相等保证。
+对该步骤的加强。给出唯一剩余类，覆盖每个整数代表，含负整数。模数是面板中 p² 的乘积，crtRep 是小于模数的非负代表。不同性由有限集和 IP 的值相同即相等保证。
 
 实例见 `AC.Small.crt_numbers`。
 
@@ -8139,7 +8619,7 @@ AC.IntCRT.obstruction_iff : ∀ (p : AC.IP) (z : AC.IntCRT.Lifts) {n : ℤ},
 | **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
 ~~~~
 
-精确赋值 1 对模 p² 代表元的选择不变。使用有符号整数残差及原始幂，不用 eventual powers。
+与对应步骤等价。精确赋值 1 对模 p² 代表元的选择不变。使用有符号整数残差及原始幂，不用 eventual powers。
 
 实例见 `AC.Small.crt_numbers`、`AC.Small.integer_pair_at_7604`。
 
@@ -8276,7 +8756,7 @@ Let `R(n) = #{(c,d) : n − 3^c − 5^d ≥ 0 is a sum of two squares}` and
 | Fact | A joint-nonregular prime satisfies `3^{p−1} ≡ 5^{p−1} ≡ 1 (mod p²)`. Only two base-3 Wieferich primes (11 and 1006003) are known below `9.7·10¹⁴`, and neither is base-5 Wieferich, so no joint-nonregular prime is known | Verified for the named primes |
 ~~~~
 
-原文的特例，显式保留 genuine joint-nonregular 条件，即模 p² 两个 (p−1) 次幂都等于 1。前一加强版显示此条件在已有全称赋值假设后无需调用。
+与 R4 整数 CRT 推论等价。作为 integer_CRT 的特例，显式保留 genuine joint-nonregular 条件，即模 p² 两个 (p−1) 次幂都等于 1。前一加强版显示此条件在已有全称赋值假设后无需调用。
 
 实例见 `AC.Small.crt_numbers`、`AC.Small.integer_pairs`。
 
@@ -8312,7 +8792,7 @@ AC.IntCRT.raise_congr : ∀ (p : AC.IP) {a b : ℤ}, ↑a = ↑b → ↑a ^ ↑p
 | **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
 ~~~~
 
-模 p 相等的整数的 p 次幂模 p² 相等，精度恰用到二阶整除性。作为构造 τ mod p² 的基础引理。
+只给出对应的模平方步骤。模 p 相等的整数的 p 次幂模 p² 相等，精度恰用到二阶整除性。作为构造 τ mod p² 的基础引理。
 
 实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`。
 
@@ -8348,7 +8828,7 @@ AC.IntCRT.tame_nat : ∀ (p : AC.IP) (n : ℕ), AC.IntCRT.tame p ↑n = ↑n ^ �
 | **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
 ~~~~
 
-有限精度版本。任意自然数代表的 p 次幂均给出同一个模 p² 的 tame lift。无需 p-adic 极限。
+只给出对应的模平方步骤。有限精度版本。任意自然数代表的 p 次幂均给出同一个模 p² 的 tame lift。无需 p-adic 极限。
 
 实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`。
 
@@ -8385,7 +8865,7 @@ AC.IntCRT.lift_counts : ∀ (p : AC.IP) (z : ZMod ↑p),
 | **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
 ~~~~
 
-原文按 tame classes 计数。这里直接把全部候选坏值包含在非零第一坐标 a 映出的 tame(a)+tame(z−a) 内。得到至多 p−1 个排除值，模 p 的每个剩余类恰有 p 个 lift。
+对该步骤的加强。原文按 tame classes 计数。这里直接把全部候选坏值包含在非零第一坐标 a 映出的 tame(a)+tame(z−a) 内。得到至多 p−1 个排除值，模 p 的每个剩余类恰有 p 个 lift。
 
 实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`。
 
@@ -8501,7 +8981,7 @@ AC.IntCRT.tame_test : ∀ (p : AC.IP) {z : ZMod ↑p} {r : ZMod (↑p ^ 2)},
 | **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
 ~~~~
 
-有限的充分条件。给定一个未排除的输出 lift，指数取 p 的倍数时可在任意惰性素数上用整个普通 fibre 精确判定赋值 1。
+先限于指定的指数，弱于 genuine 情形下的全指数结论。有限的充分条件。给定一个未排除的输出 lift，指数取 p 的倍数时可在任意惰性素数上用整个普通 fibre 精确判定赋值 1。
 
 实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`。
 
@@ -8540,7 +9020,7 @@ AC.IntCRT.tame_lift : ∀ (p : AC.IP) (z : ZMod ↑p),
 | **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
 ~~~~
 
-固定模 p²，把原文 tame 和写成 3^(px)+5^(py)，对全部惰性素数和目标选出一个共用 lift。
+先限于指定的指数，弱于 genuine 情形下的全指数结论。固定模 p²，把原文 tame 和写成 3^(px)+5^(py)，对全部惰性素数和目标选出一个共用 lift。
 
 实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`。
 
@@ -8585,7 +9065,7 @@ AC.IntCRT.scale_test : ∀ (p : AC.IP) {z : ZMod ↑p} {r : ZMod (↑p ^ 2)},
 | **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
 ~~~~
 
-实例的验证引理。若两个 e 次幂模 p² 均等于各自 p 次幂，指数同时扩大为 e 倍时保留同一判据。该有限计算只检验 tame 步骤。
+先限于指定的指数，弱于 genuine 情形下的全指数结论。实例的验证引理。若两个 e 次幂模 p² 均等于各自 p 次幂，指数同时扩大为 e 倍时保留同一判据。该有限计算只检验 tame 步骤。
 
 实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`。
 
@@ -8683,7 +9163,7 @@ theorem all_parities {V : Panel} (h : ∀ p ∈ V, jointNR p) (z : Targets) :
 > **(N)** ⟺ 对所有 `c, T, z` 答案为否。任何 zero 都给出某个 `c` 的 yes-instance（P1 + L1）。
 ~~~~
 
-L1(c) 的有限面板版本。先对每个 p、固定输出 z_p 选 r_p，然后才量化四个 classes 和全部非负半指数。每个素数只用一个 lift。
+与对应步骤等价。L1(c) 的有限面板版本。先对每个 p、固定输出 z_p 选 r_p，然后才量化四个 classes 和全部非负半指数。每个素数只用一个 lift。
 
 实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`、`AC.Small.tame_CRT`。
 
@@ -8782,7 +9262,7 @@ AC.IntCRT.CRT_from_all_classes : ∀ (V : AC.Panel) (z : AC.Targets),
 > **(N)** ⟺ 对所有 `c, T, z` 答案为否。任何 zero 都给出某个 `c` 的 yes-instance（P1 + L1）。
 ~~~~
 
-R4 L1(c) 和整数 CRT 两条结论的合成。使用同一组 targets 在四个 classes 上全部覆盖以及 genuine 性质作为前提。没有主张单 class converse。
+与两步合成的条件推论等价。R4 L1(c) 和整数 CRT 两条结论的合成。使用同一组 targets 在四个 classes 上全部覆盖以及 genuine 性质作为前提。没有主张单 class converse。
 
 实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`、`AC.Small.tame_CRT`。
 
@@ -8827,7 +9307,7 @@ theorem no_obstructions {V : Panel} (r : Lifts) {c : Parity}
 > **(N)** ⟺ 对所有 `c, T, z` 答案为否。任何 zero 都给出某个 `c` 的 yes-instance（P1 + L1）。
 ~~~~
 
-由赋值 1 必须命中普通 fibre 推出的逆否检查。若任一 parity 有共同避点，给定 lifts 不可能排除全部指数。无须 genuine 假设。
+强于只对 genuine 素数作此判断。由赋值 1 必须命中普通 fibre 推出的逆否检查。若任一 parity 有共同避点，给定 lifts 不可能排除全部指数。无须 genuine 假设。
 
 实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`、`AC.Small.tame_CRT`。
 
@@ -8868,7 +9348,7 @@ AC.Local.depth_three : ∀ (p : AC.IP) {a : ℤ}, ↑↑p ^ 2 ∣ a → ∀ k �
 - **最危险的步骤是 README 第 38 行与 handoff 第 23 行的单 class `iff`。** 固定完整奇数目标 \(y\)，令 \(W_{ij}(y)\) 为 parity \((i,j)\) 中有共同真实 odd-prime survivor 的第二 half-exponent 标签模 \(3^h\)。自由选小素数目标时，精确条件是存在同一行 \(i\)、匹配 parity \(b\) 和中心 \(L\)，使 \(W_{i,1-b}(y)=\varnothing\)，且 \(W_{ib}(y)\subseteq\{t\ne L:v_3(t-L)\text{ 为偶数}\}\)。原生普通单 class covering 能否推出这组兼容条件，仍待独立证明或 native 反例。全局 (N)、LP、A303656 均保持开放。[#50 实际 P1](https://github.com/Samsen879/a303656/blob/4548059e32dbbec29cc6bf597bea3591698a380c/analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L47-L57) · [后续条件替代，#3729 固定 head](https://github.com/Samsen879/a303656/blob/4812922ceaaca845b59d21f87cdb61acac6e1da2/analysis/wave3/R2/card.md#L11-L24)
 ~~~~
 
-R4 对 L1 第 45 行的精度修正。把模 p² 的命中写成 p²∣a。对任意惰性 p 和深度 k≤3 都有正支撑，含低精度。
+对该步骤的加强。R4 对 L1 第 45 行的精度修正。把模 p² 的命中写成 p²∣a。对任意惰性 p 和深度 k≤3 都有正支撑，含低精度。
 
 实例见 `AC.Small.precision7`。
 
@@ -8915,7 +9395,7 @@ AC.Local.depth_four : ∀ (p : AC.IP) (k : ℕ),
 - **最危险的步骤是 README 第 38 行与 handoff 第 23 行的单 class `iff`。** 固定完整奇数目标 \(y\)，令 \(W_{ij}(y)\) 为 parity \((i,j)\) 中有共同真实 odd-prime survivor 的第二 half-exponent 标签模 \(3^h\)。自由选小素数目标时，精确条件是存在同一行 \(i\)、匹配 parity \(b\) 和中心 \(L\)，使 \(W_{i,1-b}(y)=\varnothing\)，且 \(W_{ib}(y)\subseteq\{t\ne L:v_3(t-L)\text{ 为偶数}\}\)。原生普通单 class covering 能否推出这组兼容条件，仍待独立证明或 native 反例。全局 (N)、LP、A303656 均保持开放。[#50 实际 P1](https://github.com/Samsen879/a303656/blob/4548059e32dbbec29cc6bf597bea3591698a380c/analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L47-L57) · [后续条件替代，#3729 固定 head](https://github.com/Samsen879/a303656/blob/4812922ceaaca845b59d21f87cdb61acac6e1da2/analysis/wave3/R2/card.md#L11-L24)
 ~~~~
 
-按 R4 明示的 valuation 3 例子，对所有惰性 p 取 A=2+p³、α=β=0。模 p² 命中，k=3 正，所有 k≥4 零。这只反驳脱离精度的点态推广。
+对该步骤的加强。按 R4 明示的 valuation 3 例子，对所有惰性 p 取 A=2+p³、α=β=0。模 p² 命中，k=3 正，所有 k≥4 零。这只反驳脱离精度的点态推广。
 
 实例见 `AC.Small.precision7`。
 
@@ -8959,6 +9439,148 @@ assert [((5-pow(5,b,81))%81, (pow(3,19,271)+pow(5,b,271))%271)
 等价地复验 R4 的最后一条三点切片。模 81 在 5−5^β 处只允许 β=1，恰好该点在模 271 命中 195。范围只含 α=19 及 β=1、19、37 三点，未推出全局 converse 或其否定。
 
 实例见 `AC.Small.shared_numbers`。
+
+## F7 · `AC.Small.F120`
+
+[`A303656lean/Profile120.lean` L67](A303656lean/Profile120.lean#L67)
+
+```lean
+theorem F120 (A : ℤ) : F 120 A = (num120 A:ℝ) / 120
+```
+
+```text
+AC.Small.F120 : ∀ (A : ℤ), AC.Local.F 120 A = ↑(AC.Small.num120 A) / 120
+```
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L70–70](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L70-L70)
+
+~~~~text
+| V1 | 复现 A2 audit：`q = 120` 时 `min F = 7/15`，恰在 `50, 70, 80, 100`；`E F = 1`，`E F² = 107/96` |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py` L59–99](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py#L59-L99)
+
+~~~~text
+def exponent_moduli(q, b1=3, b2=5):
+    """Periods N1, N2 of the eventual sequences T_b1, T_b2 modulo q."""
+    N1 = N2 = 1
+    for p, k in factorint(q).items():
+        pk = p ** k
+        if p != b1 and gcd(b1, p) == 1:
+            N1 = lcm(N1, order_mod(b1, pk))
+        if p != b2 and gcd(b2, p) == 1:
+            N2 = lcm(N2, order_mod(b2, pk))
+    return N1, N2
+
+
+def s_residues(q, b1=3, b2=5):
+    """Dict pk -> (list over alpha of T_b1 mod pk, list over beta of T_b2 mod pk)."""
+    N1, N2 = exponent_moduli(q, b1, b2)
+    out = {}
+    for p, k in factorint(q).items():
+        pk = p ** k
+        t1 = [0] * N1 if b1 % p == 0 else [pow(b1, al, pk) for al in range(N1)]
+        t2 = [0] * N2 if b2 % p == 0 else [pow(b2, be, pk) for be in range(N2)]
+        out[pk] = (t1, t2)
+    return N1, N2, out
+
+
+def F_q(q, a, b1=3, b2=5):
+    """Exact F_q(a) = f_q(a)/pi as a Fraction."""
+    N1, N2, res = s_residues(q, b1, b2)
+    tabs = {pk: beta_table(pk) for pk in res}
+    tot = 0
+    den = 1
+    for pk in res:
+        den *= pk
+    for al in range(N1):
+        for be in range(N2):
+            prod = 1
+            for pk, (t1, t2) in res.items():
+                prod *= tabs[pk][(a - t1[al] - t2[be]) % pk]
+                if prod == 0:
+                    break
+            tot += prod
+    return Fraction(tot, den * N1 * N2)
+~~~~
+
+与对应步骤等价。模 120 的逐余数恒等式。F 使用原始局部解数和两个共享指数，num120 是可在内核中约化的整数表。左右归一化完全相同。
+
+实例见 `AC.Small.witness120`。
+
+## F7 · `AC.Small.raw120`
+
+[`A303656lean/ModelExample.lean` L15](A303656lean/ModelExample.lean#L15)
+
+```lean
+theorem raw120 :
+    (∀ x : ZMod 120, 56 ≤ num120 x.val ∧
+      (num120 x.val = 56 ↔ x.val ∈ ({50,70,80,100} : Finset ℕ))) ∧
+    (∑ x : ZMod 120, num120 x.val) = 14400 ∧
+    (∑ x : ZMod 120, (num120 x.val)^2) = 1926000
+```
+
+```text
+AC.Small.raw120 : (∀ (x : ZMod 120),
+    56 ≤ AC.Small.num120 ↑x.val ∧ (AC.Small.num120 ↑x.val = 56 ↔ x.val ∈ {50, 70, 80, 100})) ∧
+  ∑ x, AC.Small.num120 ↑x.val = 14400 ∧ ∑ x, AC.Small.num120 ↑x.val ^ 2 = 1926000
+```
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L70–70](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L70-L70)
+
+~~~~text
+| V1 | 复现 A2 audit：`q = 120` 时 `min F = 7/15`，恰在 `50, 70, 80, 100`；`E F = 1`，`E F² = 107/96` |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py` L59–99](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py#L59-L99)
+
+~~~~text
+def exponent_moduli(q, b1=3, b2=5):
+    """Periods N1, N2 of the eventual sequences T_b1, T_b2 modulo q."""
+    N1 = N2 = 1
+    for p, k in factorint(q).items():
+        pk = p ** k
+        if p != b1 and gcd(b1, p) == 1:
+            N1 = lcm(N1, order_mod(b1, pk))
+        if p != b2 and gcd(b2, p) == 1:
+            N2 = lcm(N2, order_mod(b2, pk))
+    return N1, N2
+
+
+def s_residues(q, b1=3, b2=5):
+    """Dict pk -> (list over alpha of T_b1 mod pk, list over beta of T_b2 mod pk)."""
+    N1, N2 = exponent_moduli(q, b1, b2)
+    out = {}
+    for p, k in factorint(q).items():
+        pk = p ** k
+        t1 = [0] * N1 if b1 % p == 0 else [pow(b1, al, pk) for al in range(N1)]
+        t2 = [0] * N2 if b2 % p == 0 else [pow(b2, be, pk) for be in range(N2)]
+        out[pk] = (t1, t2)
+    return N1, N2, out
+
+
+def F_q(q, a, b1=3, b2=5):
+    """Exact F_q(a) = f_q(a)/pi as a Fraction."""
+    N1, N2, res = s_residues(q, b1, b2)
+    tabs = {pk: beta_table(pk) for pk in res}
+    tot = 0
+    den = 1
+    for pk in res:
+        den *= pk
+    for al in range(N1):
+        for be in range(N2):
+            prod = 1
+            for pk, (t1, t2) in res.items():
+                prod *= tabs[pk][(a - t1[al] - t2[be]) % pk]
+                if prod == 0:
+                    break
+            tot += prod
+    return Fraction(tot, den * N1 * N2)
+~~~~
+
+与对应步骤等价。用整数表同时给出所有取等余数、一次及二次和。结合 F120 后由 minimum120 与 moments120 还原文中归一化。
+
+实例见 `AC.Small.witness120`。
 
 ## F8 · A2、V 的目标陈述（未证）
 
@@ -9152,7 +9774,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 `a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
 ~~~~
 
-基础步骤。Zhat 取所有正模数上相容剩余类的闭加法子群，H 是用整个紧空间归一化的 Haar 测度。每个剩余类的质量精确为 1/q。
+与该处有限商公式等价。基础步骤。Zhat 取所有正模数上相容剩余类的闭加法子群，H 是用整个紧空间归一化的 Haar 测度。每个剩余类的质量精确为 1/q。
 
 实例见 `AC.Small.profinite120`。
 
@@ -9184,7 +9806,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 `a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
 ~~~~
 
-有限投影公式。适用于任意实函数，结论是 Haar 积分等于有限均匀均值。
+与该处有限商公式等价。有限投影公式。适用于任意实函数，结论是 Haar 积分等于有限均匀均值。
 
 实例见 `AC.Small.profinite120`。
 
@@ -9206,7 +9828,7 @@ AC.Limit.LP_iff_null : AC.Local.LP ↔ AC.Limit.H AC.Limit.finiteZeros = 0
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-原 A2 的有限零集部分。无条件证明 LP 当且仅当所有有限零柱集的并为零测集。LP_iff_empty 还给出点态空集版本。未取用极限密度的零集等式。
+仅此条不足以推出原结论。原 A2 的有限零集部分。无条件证明 LP 当且仅当所有有限零柱集的并为零测集。LP_iff_empty 还给出点态空集版本。未取用极限密度的零集等式。
 
 实例见 `AC.Small.profinite120`。
 
@@ -9242,7 +9864,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-条件式，弱于无条件的 A2。给定 ZeroLaw 后，利用有限零柱集的正测性推出 POS 与 LP 等价。ZeroLaw 本身尚未证明。
+条件式，弱于无条件的 A2。给定 ZeroLaw 后，利用有限零柱集的正测性推出 POS 与 LP 等价。ZeroLaw 在 AC.Tail.A2_of_L8 中以 PrimeTail 为条件得到，尚缺无条件证明。
 
 实例见 `AC.Small.profinite120`。
 
@@ -9280,7 +9902,7 @@ Let `R(n) = #{(c,d) : n − 3^c − 5^d ≥ 0 is a sum of two squares}` and
 `E = {n > 1 : R(n) = 0}`.
 ~~~~
 
-V 的最后一步，对任意自然数集合。若闭区间计数除以 X 的实数上极限非正，则 [1,N] 计数除以 N 趋于零。另证每个窗口比率最终有界，排除无界实数 limsup 的歧义。
+比原文所需的这一步更强。V 的最后一步，对任意自然数集合。若闭区间计数除以 X 的实数上极限非正，则 [1,N] 计数除以 N 趋于零。另证每个窗口比率最终有界，排除无界实数 limsup 的歧义。
 
 实例见 `AC.Small.sparse_window`。
 
@@ -9312,7 +9934,7 @@ Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\lo
 | V | `limsup_{X→∞} X⁻¹ #(E ∩ [X, 2X]) ≤ H(f_∞ = 0)`; hence POS ⇒ density(E) = 0 | AI-refereed (wave 3 R1: ACCEPT) |
 ~~~~
 
-条件式。从 V 的上极限不等式与 POS 推出原整数问题的例外集自然密度为零。未证明 V 本体。
+与原文在这些前提下的推论等价。条件式。从 V 的上极限不等式与 POS 推出原整数问题的例外集自然密度为零。未证明 V 本体。
 
 实例见 `AC.Small.sparse_window`。
 
@@ -9358,7 +9980,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-有条件的逻辑合成。显式前提是零集等式 ZeroLaw、闭区间界 V 与全称 (N)。不宣称已证 A2、V 或 (N)。
+与原文在这些前提下的推论等价。显式前提是零集等式 ZeroLaw、闭区间界 V 与全称 (N)。不宣称已证 A2、V 或 (N)。
 
 实例见 `AC.Small.composeQ`、`AC.Small.profinite120`、`AC.Small.sparse_window`。
 
@@ -9434,7 +10056,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-无条件的有限层零值传播。它是正性投影的逆否推论，使用真实 f_q 的非负性。
+与该处有限商公式等价。无条件的有限层零值传播。它是正性投影的逆否推论，使用真实 f_q 的非负性。
 
 实例见 `AC.Small.profinite120`、`AC.Small.project120`。
 
@@ -9506,7 +10128,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-A2 的一个方向。对本文定义的阶乘极限代表，无需假定收敛或零集等式。
+仅证明 A2 的一个方向。对本文定义的阶乘极限代表，无需假定收敛或零集等式。
 
 实例见 `AC.Small.profinite120`、`AC.Small.project120`。
 
@@ -9808,7 +10430,7 @@ AC.Limit.full_period : ∀ (q : ℕ+) (g : ZMod ↑q → ℝ) (a : ℕ), ∑ k �
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 30 页 L46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 原句为「固定 q 时整数 residue classes equidistribute」。完整周期的和恰好为 q 倍均值。
+只核验所引证明的这一步。[原文 PDF 第 30 页 L46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 原句为「固定 q 时整数 residue classes equidistribute」。完整周期的和恰好为 q 倍均值。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L46–46 原文摘录</summary>
 
@@ -9844,7 +10466,7 @@ AC.Limit.window_error : ∀ (q : ℕ+) (g : ZMod ↑q → ℝ) (X : ℕ),
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 30 页 L46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 原句为「固定 q 时整数 residue classes equidistribute」。给出定量形式，未除以 X 的偏差由独立于 X 的常数控制，含闭区间多出的端点。
+比原文所需的这一步更强。[原文 PDF 第 30 页 L46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 原句为「固定 q 时整数 residue classes equidistribute」。给出定量形式，未除以 X 的偏差由独立于 X 的常数控制，含闭区间多出的端点。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L46–46 原文摘录</summary>
 
@@ -9958,7 +10580,7 @@ AC.Limit.I4a_fixed : ∀ (S : ℕ → Prop) (u : ℕ → ℝ),
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 30 页 L36–40（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 式 (I.4a) 原式为 limsup X⁻¹#{n∈I_X : R(n)=0} ≤ H{f_q≤τ}+(C−‖f_q‖₂²)/τ²。定模版本，对任意 S、权重 u 与该模数下的均方误差极限 E，假设 u 在 S 上为零。与数值例子共用同一证明。
+比原文所需的这一步更强。[原文 PDF 第 30 页 L36–40（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 式 (I.4a) 原式为 limsup X⁻¹#{n∈I_X : R(n)=0} ≤ H{f_q≤τ}+(C−‖f_q‖₂²)/τ²。定模版本，对任意 S、权重 u 与该模数下的均方误差极限 E，假设 u 在 S 上为零。与数值例子共用同一证明。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L36–40 原文摘录</summary>
 
@@ -10000,7 +10622,7 @@ AC.Limit.I4a : AC.Limit.I3 →
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 30 页 L36–40（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 式 (I.4a) 原式为 limsup X⁻¹#{n∈I_X : R(n)=0} ≤ H{f_q≤τ}+(C−‖f_q‖₂²)/τ²。[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.3) 原式为 lim_X ‖W−f_q‖²₂,ₓ = ‖F−f_q‖²_{L²(H)} = ‖F‖²₂−‖f_q‖²₂。条件式，以 (I.3) 第一等式为显式假设。分子保留 ‖F−f_q‖² 而非平方差，尚未使用投影正交。考察的权重与例外集均为原问题的实际定义。
+比无条件的极限结论弱。[原文 PDF 第 30 页 L36–40（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 式 (I.4a) 原式为 limsup X⁻¹#{n∈I_X : R(n)=0} ≤ H{f_q≤τ}+(C−‖f_q‖₂²)/τ²。[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.3) 原式为 lim_X ‖W−f_q‖²₂,ₓ = ‖F−f_q‖²_{L²(H)} = ‖F‖²₂−‖f_q‖²₂。条件式，以 (I.3) 第一等式为显式假设。分子保留 ‖F−f_q‖² 而非平方差，尚未使用投影正交。考察的权重与例外集均为原问题的实际定义。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L36–40 原文摘录</summary>
 
@@ -10052,7 +10674,7 @@ theorem integral_sq {f : Zhat → ℝ} (h : MemLp f 2 H) :
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.3) 原式为 lim_X ‖W−f_q‖²₂,ₓ = ‖F−f_q‖²_{L²(H)} = ‖F‖²₂−‖f_q‖²₂。L² 的实值积分与 Mathlib 的扩展非负实数范数之间的恒等式，无条件。
+与原文的 L² 记法等价。[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.3) 原式为 lim_X ‖W−f_q‖²₂,ₓ = ‖F−f_q‖²_{L²(H)} = ‖F‖²₂−‖f_q‖²₂。L² 的实值积分与 Mathlib 的扩展非负实数范数之间的恒等式，无条件。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 29 页 L53–56 原文摘录</summary>
 
@@ -10096,7 +10718,7 @@ Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\lo
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.3) 原式为 lim_X ‖W−f_q‖²₂,ₓ = ‖F−f_q‖²_{L²(H)} = ‖F‖²₂−‖f_q‖²₂。由 Convergence 的 L² 部分推得 ‖F−f_{j!}‖² → 0。未证明该输入。
+比无条件的极限结论弱。[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.3) 原式为 lim_X ‖W−f_q‖²₂,ₓ = ‖F−f_q‖²_{L²(H)} = ‖F‖²₂−‖f_q‖²₂。由 Convergence 的 L² 部分推得 ‖F−f_{j!}‖² → 0。这个输入已由 AC.Limit.convergence 无条件证明。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 29 页 L53–56 原文摘录</summary>
 
@@ -10142,7 +10764,7 @@ Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\lo
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[原文 PDF 第 30 页 L46–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)按原文先固定阈值后取极限，使用单调递减的可测集合，避开阈值处有原子的歧义。足以推出零集上界，不涵盖弱收敛的其他测试函数。
+只核验所引证明的这一步。[原文 PDF 第 30 页 L46–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)按原文先固定阈值后取极限，使用单调递减的可测集合，避开阈值处有原子的歧义。足以推出零集上界，不涵盖弱收敛的其他测试函数。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L46–49 原文摘录</summary>
 
@@ -10185,7 +10807,7 @@ Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\lo
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.3) 原式为 lim_X ‖W−f_q‖²₂,ₓ = ‖F−f_q‖²_{L²(H)} = ‖F‖²₂−‖f_q‖²₂。V 的条件证明，假设 (I.3) 第一等式与 Convergence，先固定 q、τ 取 X 极限，再沿阶乘取 q 极限，最后阈值趋零。无需统一误差率。
+比无条件的极限结论弱。[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.3) 原式为 lim_X ‖W−f_q‖²₂,ₓ = ‖F−f_q‖²_{L²(H)} = ‖F‖²₂−‖f_q‖²₂。V 的条件证明，假设 (I.3) 第一等式与 Convergence，先固定 q、τ 取 X 极限，再沿阶乘取 q 极限，最后阈值趋零。无需统一误差率。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 29 页 L53–56 原文摘录</summary>
 
@@ -10228,7 +10850,7 @@ Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\lo
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.3) 原式为 lim_X ‖W−f_q‖²₂,ₓ = ‖F−f_q‖²_{L²(H)} = ‖F‖²₂−‖f_q‖²₂。把 V 输入替换为 (I.3) 的第一等式和 A2 中的收敛条件，显式保留 A2 和 (N)。没有声称无条件密度零。
+比无条件的极限结论弱。[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.3) 原式为 lim_X ‖W−f_q‖²₂,ₓ = ‖F−f_q‖²_{L²(H)} = ‖F‖²₂−‖f_q‖²₂。把 V 输入替换为 (I.3) 的第一等式和 A2 中的收敛条件，显式保留 A2 和 (N)。没有声称无条件密度零。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 29 页 L53–56 原文摘录</summary>
 
@@ -10269,7 +10891,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 `a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
 ~~~~
 
-[A2 原文 PDF 第 4 页 L48–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文 β_q(y)=q⁻¹#{(u,v) mod q : u²+v²≡y (mod q)}。对解集本身的 CRT 双射，无需先引用任何局部密度表。
+比原文所需的这一步更强。[A2 原文 PDF 第 4 页 L48–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文 β_q(y)=q⁻¹#{(u,v) mod q : u²+v²≡y (mod q)}。对解集本身的 CRT 双射，无需先引用任何局部密度表。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 4 页 L48–52 原文摘录</summary>
 
@@ -10357,7 +10979,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 `a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
 ~~~~
 
-[A2 原文 PDF 第 4 页 L17–43（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文「其中第二行通过 α mod ord_{pᵏ}(b) 在各有限深度定义，彼此相容。它是连续映射。」素幂定义在任意整除投影下相容。
+与该处有限商公式等价。[A2 原文 PDF 第 4 页 L17–43（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文「其中第二行通过 α mod ord_{pᵏ}(b) 在各有限深度定义，彼此相容。它是连续映射。」素幂定义在任意整除投影下相容。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 4 页 L17–43 原文摘录</summary>
 
@@ -10422,7 +11044,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 `a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
 ~~~~
 
-[A2 原文 PDF 第 4 页 L17–43（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文「其中第二行通过 α mod ord_{pᵏ}(b) 在各有限深度定义，彼此相容。它是连续映射。」固定 q 的充分界，j≥q 时与普通幂相等。原文更小的起始指数不是这里的结论。
+比原文所需的这一步更强。[A2 原文 PDF 第 4 页 L17–43（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文「其中第二行通过 α mod ord_{pᵏ}(b) 在各有限深度定义，彼此相容。它是连续映射。」固定 q 的充分界，j≥q 时与普通幂相等。原文更小的起始指数不是这里的结论。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 4 页 L17–43 原文摘录</summary>
 
@@ -10552,7 +11174,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 `a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
 ~~~~
 
-[A2 原文 PDF 第 4 页 L17–43（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文「其中第二行通过 α mod ord_{pᵏ}(b) 在各有限深度定义，彼此相容。它是连续映射。」嵌入大整数时的定模公式。未将任意小指数都认作普通幂。
+比原文所需的这一步更强。[A2 原文 PDF 第 4 页 L17–43（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文「其中第二行通过 α mod ord_{pᵏ}(b) 在各有限深度定义，彼此相容。它是连续映射。」嵌入大整数时的定模公式。未将任意小指数都认作普通幂。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 4 页 L17–43 原文摘录</summary>
 
@@ -10620,7 +11242,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 `a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
 ~~~~
 
-[A2 原文 PDF 第 4 页 L23–26（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 与 [A2 原文 PDF 第 4 页 L48–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4)。用四个独立 Haar 输入直接计算和的分布，等于原文两个独立分布的卷积在有限商上的积分，任意实测试函数。
+与该处有限商公式等价。[A2 原文 PDF 第 4 页 L23–26（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 与 [A2 原文 PDF 第 4 页 L48–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4)。用四个独立 Haar 输入直接计算和的分布，等于原文两个独立分布的卷积在有限商上的积分，任意实测试函数。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 4 页 L23–26 原文摘录</summary>
 
@@ -10676,7 +11298,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 `a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
 ~~~~
 
-[A2 原文 PDF 第 4 页 L48–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文 β_q(y)=q⁻¹#{(u,v) mod q : u²+v²≡y (mod q)}。F7 局部乘积等于对真实组合余数取 β_q，同一对指数传递到所有素数。
+与该处有限商公式等价。[A2 原文 PDF 第 4 页 L48–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文 β_q(y)=q⁻¹#{(u,v) mod q : u²+v²≡y (mod q)}。F7 局部乘积等于对真实组合余数取 β_q，同一对指数传递到所有素数。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 4 页 L48–52 原文摘录</summary>
 
@@ -10878,7 +11500,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 `a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
 ~~~~
 
-[A2 原文 PDF 第 13 页 L40–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13) 的点态等式。用阶乘模数的柱集构造邻域基，不依赖 L² 收敛。
+与原文的支集等式等价。[A2 原文 PDF 第 13 页 L40–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13) 的点态等式。用阶乘模数的柱集构造邻域基，不依赖 L² 收敛。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L40–42 原文摘录</summary>
 
@@ -10978,7 +11600,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 `a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
 ~~~~
 
-点态包含 Kᶜ ⊆ {f∞=0}。原文只要求几乎处处，此方向用有限零值传播得到逐点结论。
+比原文所需的这一步更强。点态包含 Kᶜ ⊆ {f∞=0}。原文只要求几乎处处，此方向用有限零值传播得到逐点结论。
 
 实例见 `AC.Small.law120`、`AC.Small.eventual120`。
 
@@ -11049,7 +11671,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。在所有较粗商函数上测试，公共积分以实际输出测度书写。
+与该处有限商公式等价。[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。在所有较粗商函数上测试，公共积分以实际输出测度书写。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L29–42 原文摘录</summary>
 
@@ -11152,7 +11774,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。以较粗层函数自身作测试函数，得到两层内积等式。
+仅此条不足以推出原结论。[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。以较粗层函数自身作测试函数，得到两层内积等式。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L29–42 原文摘录</summary>
 
@@ -11213,7 +11835,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。有限层的平方差版本。适用于任意整除关系。
+仅此条不足以推出原结论。[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。有限层的平方差版本。适用于任意整除关系。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L29–42 原文摘录</summary>
 
@@ -11270,7 +11892,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-二阶矩随模数整除单调。这里是期望的单调性，不把 V 的局部核当作逐点单调。[原文 PDF 第 18 页 L20–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)
+仅此条不足以推出原结论。二阶矩随模数整除单调。这里是期望的单调性，不把 V 的局部核当作逐点单调。[原文 PDF 第 18 页 L20–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L20–24 原文摘录</summary>
 
@@ -11323,7 +11945,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。较粗层上任意可测事件的积分，含 π 因子。
+与该处有限商公式等价。[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。较粗层上任意可测事件的积分，含 π 因子。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L29–42 原文摘录</summary>
 
@@ -11440,7 +12062,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-[原文 PDF 第 18 页 L39–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文「factorial sigma‑fields 生成 profinite Borel sigma‑field」。由所有有限余类事件生成，证明只用了阶乘邻域基。
+与该处有限商公式等价。[原文 PDF 第 18 页 L39–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文「factorial sigma‑fields 生成 profinite Borel sigma‑field」。由所有有限余类事件生成，证明只用了阶乘邻域基。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L39–42 原文摘录</summary>
 
@@ -11487,7 +12109,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。无条件证明实际 f_{j!} 过程是鞅。
+仅此条不足以推出原结论。[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。无条件证明实际 f_{j!} 过程是鞅。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L29–42 原文摘录</summary>
 
@@ -11544,7 +12166,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。使用 f_q≥0 与均值 π，得到一致 L¹ 上界。
+仅此条不足以推出原结论。[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。使用 f_q≥0 与均值 π，得到一致 L¹ 上界。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L29–42 原文摘录</summary>
 
@@ -11598,7 +12220,7 @@ AC.Limit.along_ae : ∀ᵐ (x : AC.Limit.Zhat) ∂AC.Limit.H,
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[A2 原文 PDF 第 3 页 L25–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3)「f_{j!}→f∞ := πF 于 L²(H) 及 Haar‑a.e.」。此处只证明几乎处处部分，使用 L¹ 有界鞅收敛，不需要二阶矩输入。
+仅此条不足以推出原结论。[A2 原文 PDF 第 3 页 L25–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3)「f_{j!}→f∞ := πF 于 L²(H) 及 Haar‑a.e.」。此处只证明几乎处处部分，使用 L¹ 有界鞅收敛，不需要二阶矩输入。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 3 页 L25–27 原文摘录</summary>
 
@@ -11684,7 +12306,7 @@ AC.Limit.second_limit : AC.Limit.Convergence → Filter.Tendsto AC.Limit.moment 
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) (I.3) 第二等式 ‖F−f_q‖² = ‖F‖²−‖f_q‖²。在 Convergence 前提下，阶乘层二阶矩趋于 C，即极限函数平方积分。
+比无条件的极限结论弱。[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) (I.3) 第二等式 ‖F−f_q‖² = ‖F‖²−‖f_q‖²。在 Convergence 前提下，阶乘层二阶矩趋于 C，即极限函数平方积分。这里的 Convergence 前提已由 AC.Limit.convergence 解除。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 29 页 L53–56 原文摘录</summary>
 
@@ -11727,7 +12349,7 @@ AC.Limit.energy_eq : AC.Limit.Convergence → ∀ (q : ℕ+), AC.Limit.energy q 
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) (I.3) 第二等式 ‖F−f_q‖² = ‖F‖²−‖f_q‖²。原式，显式假定 Convergence，以有限层内积公式取极限。
+比无条件的极限结论弱。[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) (I.3) 第二等式 ‖F−f_q‖² = ‖F‖²−‖f_q‖²。原式，显式假定 Convergence，以有限层内积公式取极限。这里的 Convergence 前提已由 AC.Limit.convergence 解除。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 29 页 L53–56 原文摘录</summary>
 
@@ -11816,7 +12438,7 @@ AC.Limit.cond_limit : AC.Limit.Convergence →
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[A2 原文 PDF 第 8 页 L23–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8) 原文「由 finite quotient projection，Fq = E_H[F | x mod q]」。取 f∞=πF，等价地用 f_q 表达，显式假设 Convergence。
+比无条件的极限结论弱。[A2 原文 PDF 第 8 页 L23–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8) 原文「由 finite quotient projection，Fq = E_H[F | x mod q]」。取 f∞=πF，等价地用 f_q 表达，显式假设 Convergence。这里的 Convergence 前提已由 AC.Limit.convergence 解除。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L23–27 原文摘录</summary>
 
@@ -11860,7 +12482,7 @@ AC.Limit.density_L2 : AC.Limit.Convergence → MeasureTheory.MemLp AC.Limit.dens
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[A2 原文 PDF 第 3 页 L25–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3) 原文 ρ=µ∗ν 的密度 F∈L²(H)。此处 density=f∞/π，显式假设收敛。
+比无条件的极限结论弱。[A2 原文 PDF 第 3 页 L25–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3) 原文 ρ=µ∗ν 的密度 F∈L²(H)。此处 density=f∞/π，显式假设收敛。这里的 Convergence 前提已由 AC.Limit.convergence 解除。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 3 页 L25–27 原文摘录</summary>
 
@@ -11902,7 +12524,7 @@ AC.Limit.density_mean : AC.Limit.Convergence → ∫ (x : AC.Limit.Zhat), AC.Lim
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-归一化结论 ∫F=1，显式假定收敛。[A2 原文 PDF 第 3 页 L25（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3)
+比无条件的极限结论弱。归一化结论 ∫F=1，显式假定收敛。[A2 原文 PDF 第 3 页 L25（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3)这里的 Convergence 前提已由 AC.Limit.convergence 解除。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 3 页 L25–25 原文摘录</summary>
 
@@ -11944,7 +12566,7 @@ AC.Limit.rho_withDensity : AC.Limit.Convergence →
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 20 页 L7–16（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=20) 原文 d(µ∗λ)/dH=f∞/π，以 H.withDensity 表述，给定 Convergence 后从有限柱集积分推出测度相等。
+比无条件的极限结论弱。[原文 PDF 第 20 页 L7–16（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=20) 原文 d(µ∗λ)/dH=f∞/π，以 H.withDensity 表述，给定 Convergence 后从有限柱集积分推出测度相等。这里的 Convergence 前提已由 AC.Limit.convergence 解除。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 20 页 L7–16 原文摘录</summary>
 
@@ -11993,7 +12615,7 @@ AC.Limit.rho_ac_support : AC.Limit.Convergence → AC.Limit.rho.AbsolutelyContin
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[A2 原文 PDF 第 3 页 L19–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3) ρ 在支集上与 H 等价的一个方向，需要 Convergence。
+比无条件的极限结论弱。[A2 原文 PDF 第 3 页 L19–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3) ρ 在支集上与 H 等价的一个方向，需要 Convergence。这里的 Convergence 前提已由 AC.Limit.convergence 解除。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 3 页 L19–33 原文摘录</summary>
 
@@ -12140,7 +12762,7 @@ AC.Limit.I4a_difference : AC.Limit.SecondBound →
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 30 页 L36–40（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 原式 (I.4a) 的分子为 C−‖f_q‖²。条件版，显式假设 SecondBound 与定模估计 I3。
+比无条件的极限结论弱。[原文 PDF 第 30 页 L36–40（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 原式 (I.4a) 的分子为 C−‖f_q‖²。条件版，显式假设 SecondBound 与定模估计 I3。SecondBound 已由 AC.Quad.bounded 解除，I3 仍是算术假设。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L36–40 原文摘录</summary>
 
@@ -12184,7 +12806,7 @@ AC.Limit.V_of_bound : AC.Limit.SecondBound → AC.Limit.I3 → AC.Limit.V
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 30 页 L31–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) V 的条件版，使用 SecondBound 代入已证明的 Convergence 等价式，另需算术输入 I3。
+比无条件的极限结论弱。[原文 PDF 第 30 页 L31–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) V 的条件版，使用 SecondBound 代入已证明的 Convergence 等价式，另需算术输入 I3。SecondBound 已由 AC.Quad.bounded 解除，I3 仍是算术假设。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L31–51 原文摘录</summary>
 
@@ -12245,7 +12867,7 @@ AC.Romanoff.valuation_le : ∀ (N : ℕ) {p : ℕ}, Nat.Prime p → AC.Romanoff.
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 的辅助估计。把 p 的倍数 d 送到 d/p，按 1/d 加权的平均 v_p 不超过 2/p。与原证明所用调和估计用途相同。
+只核验所引证明的这一步。[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 的辅助估计。把 p 的倍数 d 送到 d/p，按 1/d 加权的平均 v_p 不超过 2/p。与原证明所用调和估计用途相同。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 12 页 L4–31 原文摘录</summary>
 
@@ -12314,7 +12936,7 @@ AC.Romanoff.log_weight : ∀ (N : ℕ),
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 的辅助估计。将 log d 展开成各素数的赋值和，控制所有约数的对数矩。
+只核验所引证明的这一步。[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 的辅助估计。将 log d 展开成各素数的赋值和，控制所有约数的对数矩。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 12 页 L4–31 原文摘录</summary>
 
@@ -12381,7 +13003,7 @@ AC.Romanoff.weight_bound : ∀ (N : ℕ), AC.Romanoff.weight N ≤ 10 + 8 * AC.R
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 的辅助估计。只需收敛性。利用对数矩上下分段，不依赖 Mertens 乘积界。
+只核验所引证明的这一步。[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 的辅助估计。只需收敛性。利用对数矩上下分段，不依赖 Mertens 乘积界。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 12 页 L4–31 原文摘录</summary>
 
@@ -12518,7 +13140,7 @@ theorem covers {d T R : ℕ} (hd : d ≠ 0) (hr : d ≤ R) (ht : axis d 5 ≤ T)
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 11 页 L41–61（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=11) 原文 (3) J₅=∑_{(d,5)=1}1/(d ord_d(5))<∞。原文 P_T=∏_{1≤k≤⌊T⌋}(5ᵏ−1)。含 5 因子的 d 也允许，通过乘以额外的 5 冪覆盖。
+比原文所需的这一步更强。[原文 PDF 第 11 页 L41–61（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=11) 原文 (3) J₅=∑_{(d,5)=1}1/(d ord_d(5))<∞。原文 P_T=∏_{1≤k≤⌊T⌋}(5ᵏ−1)。含 5 因子的 d 也允许，通过乘以额外的 5 幂覆盖。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 11 页 L41–61 原文摘录</summary>
 
@@ -12640,7 +13262,7 @@ AC.Romanoff.partial_le : ∀ (s : Finset ℕ), ∑ d ∈ s, AC.Romanoff.term5 d 
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 11 页 L41–61（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=11) 原文 (3) J₅=∑_{(d,5)=1}1/(d ord_d(5))<∞。按阶的二进区间求和，与 Abel 求和同样足以推出定性收敛。
+只核验所引证明的这一步。[原文 PDF 第 11 页 L41–61（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=11) 原文 (3) J₅=∑_{(d,5)=1}1/(d ord_d(5))<∞。按阶的二进区间求和，与 Abel 求和同样足以推出定性收敛。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 11 页 L41–61 原文摘录</summary>
 
@@ -12700,7 +13322,7 @@ AC.Romanoff.summable5 : Summable AC.Romanoff.term5
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 12 页 L50–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 原文 T2 的收敛断言为 ∑_{D≥1}1/(D ord_{D₀}(5))<∞，D₀=D/5^{v₅(D)}。先对 F7 真实周期 axis d 5 证明收敛。d=0 按实数除零约定为 0，无额外贡献。
+等价于定性部分。[原文 PDF 第 12 页 L50–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 原文 T2 的收敛断言为 ∑_{D≥1}1/(D ord_{D₀}(5))<∞，D₀=D/5^{v₅(D)}。先对 F7 真实周期 axis d 5 证明收敛。d=0 按实数除零约定为 0，无额外贡献。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 12 页 L50–58 原文摘录</summary>
 
@@ -12810,7 +13432,7 @@ theorem axis_dvd_axis {d q : ℕ+} (hd : d.val ∣ q.val) (b : ℕ) :
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[A2 原文 PDF 第 4 页 L17–36（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 由周期的极小性和模数间的相容性推出。
+与该处有限商公式等价。[A2 原文 PDF 第 4 页 L17–36（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 由周期的极小性和模数间的相容性推出。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 4 页 L17–36 原文摘录</summary>
 
@@ -12870,7 +13492,7 @@ theorem axis_order {d : ℕ} (hd : d ≠ 0) :
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 12 页 L50–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 原文 T2 的收敛断言为 ∑_{D≥1}1/(D ord_{D₀}(5))<∞，D₀=D/5^{v₅(D)}。精确证明 axis d 5 等于去 5 幂后的乘法阶，d>0，含 D₀=1 的情形。
+与该处有限商公式等价。[原文 PDF 第 12 页 L50–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 原文 T2 的收敛断言为 ∑_{D≥1}1/(D ord_{D₀}(5))<∞，D₀=D/5^{v₅(D)}。精确证明 axis d 5 等于去 5 幂后的乘法阶，d>0，含 D₀=1 的情形。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 12 页 L50–58 原文摘录</summary>
 
@@ -12920,7 +13542,7 @@ AC.Romanoff.T1_summable : Summable fun d => 1 / (↑↑d * ↑(orderOf 5))
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 11 页 L41–61（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=11) 原文 (3) J₅=∑_{(d,5)=1}1/(d ord_d(5))<∞。[A2 原文 PDF 第 7 页 L26–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=7) 引理 6 的 b=5 特例，即 V 的 T1 定性收敛原句。没有声称证明任意底数的版本或原文定量尾界。
+等价于定性部分。[原文 PDF 第 11 页 L41–61（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=11) 原文 (3) J₅=∑_{(d,5)=1}1/(d ord_d(5))<∞。[A2 原文 PDF 第 7 页 L26–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=7) 引理 6 的 b=5 特例，即 V 的 T1 定性收敛原句。没有声称证明任意底数的版本或原文定量尾界。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 11 页 L41–61 原文摘录</summary>
 
@@ -12995,7 +13617,7 @@ AC.Romanoff.T2_summable : Summable fun d => 1 / (↑d * ↑(orderOf 5))
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 12 页 L50–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 原文 T2 的收敛断言为 ∑_{D≥1}1/(D ord_{D₀}(5))<∞，D₀=D/5^{v₅(D)}。定性收敛原句，d=0 项为零。没有使用或断言 J₅*=5J₅/4 和大小尾界。
+等价于定性部分。[原文 PDF 第 12 页 L50–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 原文 T2 的收敛断言为 ∑_{D≥1}1/(D ord_{D₀}(5))<∞，D₀=D/5^{v₅(D)}。定性收敛原句，d=0 项为零。没有使用或断言 J₅*=5J₅/4 和大小尾界。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 12 页 L50–58 原文摘录</summary>
 
@@ -13039,7 +13661,7 @@ theorem linear_atom (a : Plane q) (b : ZMod q.val) :
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 14 页 L20–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14)。辅助计数，固定平移 a 后，二次型之差变成线性方程。像包含 2 gcd(q,a₁,a₂) 的倍数，所以任一纤维的相对大小至多为该量除以 q。
+只核验所引证明的这一步。[原文 PDF 第 14 页 L20–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14)。辅助计数，固定平移 a 后，二次型之差变成线性方程。像包含 2 gcd(q,a₁,a₂) 的倍数，所以任一纤维的相对大小至多为该量除以 q。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 14 页 L20–31 原文摘录</summary>
 
@@ -13086,7 +13708,7 @@ theorem entry_price (a : Plane q) (t : ZMod q.val) :
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 18 页 L13–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。辅助界。有解时 content 整除右端，取公因子和的这一项并应用线性计数。未设 q 为奇数。
+只核验所引证明的这一步。[原文 PDF 第 18 页 L13–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。辅助界。有解时 content 整除右端，取公因子和的这一项并应用线性计数。未设 q 为奇数。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L13–15 原文摘录</summary>
 
@@ -13123,7 +13745,7 @@ AC.Quad.pair_bound : ∀ (q : ℕ+) (t : ZMod ↑q), (↑↑q * AC.avg fun a => 
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 18 页 L13–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。在两个坐标上平均整除指示函数，得 2∑_{d∣q, d∣t} 1/d。放入偶因子使此界较原文的 2V(T) 宽。
+给出较弱的上界。[原文 PDF 第 18 页 L13–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。在两个坐标上平均整除指示函数，得 2∑_{d∣q, d∣t} 1/d。放入偶因子使此界较原文的 2V(T) 宽。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L13–15 原文摘录</summary>
 
@@ -13292,7 +13914,7 @@ theorem power_atom (hd : d.val ∣ q.val) (b : ℕ) (t : ZMod d.val) :
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[A2 原文 PDF 第 8 页 L12–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。辅助概率界。约化至 d 后，非空纤维恰为一个指数周期类。包含底数与模数不互素的情况。
+只核验所引证明的这一步。[A2 原文 PDF 第 8 页 L12–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。辅助概率界。约化至 d 后，非空纤维恰为一个指数周期类。包含底数与模数不互素的情况。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L12–20 原文摘录</summary>
 
@@ -13343,7 +13965,7 @@ theorem collision (hd : d.val ∣ q.val) (s : ZMod q.val) :
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[A2 原文 PDF 第 8 页 L12–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。对应原文只用底数 5 控制分母。固定第一个指数，用第二个指数的最大点质量控制同余概率。
+只核验所引证明的这一步。[A2 原文 PDF 第 8 页 L12–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。对应原文只用底数 5 控制分母。固定第一个指数，用第二个指数的最大点质量控制同余概率。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L12–20 原文摘录</summary>
 
@@ -13394,7 +14016,7 @@ AC.Quad.mean_divSum : ∀ (q : ℕ+) (s : ZMod ↑q),
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[A2 原文 PDF 第 8 页 L12–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。把有限控制函数在一个平移量上平均，界为 ∑_{d∣q} 1/(d ord_{d/5^v₅(d)}(5))，有限版。
+只核验所引证明的这一步。[A2 原文 PDF 第 8 页 L12–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。把有限控制函数在一个平移量上平均，界为 ∑_{d∣q} 1/(d ord_{d/5^v₅(d)}(5))，有限版。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L12–20 原文摘录</summary>
 
@@ -13442,7 +14064,7 @@ AC.Quad.second_upper : ∀ (q : ℕ+), AC.Limit.second q ≤ Real.pi ^ 2 * (2 * 
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[A2 原文 PDF 第 8 页 L12–25（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。改用有限商的二次型平移，显式证 ‖f_q‖₂² ≤ 2π²∑_{d≥1} 1/(d ord_{d/5^v₅(d)}(5))。不主张得到了原文的 Fourier 系数公式。
+就二阶矩的一致界而言结论相同。[A2 原文 PDF 第 8 页 L12–25（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。改用有限商的二次型平移，显式证 ‖f_q‖₂² ≤ 2π²∑_{d≥1} 1/(d ord_{d/5^v₅(d)}(5))。不主张得到了原文的 Fourier 系数公式。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L12–25 原文摘录</summary>
 
@@ -13495,7 +14117,7 @@ AC.Quad.bounded : AC.Limit.SecondBound
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[A2 原文 PDF 第 8 页 L23–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。定性一致有界，由上一条和已证的级数收敛得出。对所有 q 同时成立。
+等价于定性部分。[A2 原文 PDF 第 8 页 L23–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。定性一致有界，由上一条和已证的级数收敛得出。对所有 q 同时成立。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L23–27 原文摘录</summary>
 
@@ -13856,7 +14478,7 @@ AC.Limit.V_from_I3 : AC.Limit.I3 → AC.Limit.V
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29)。从 (I.3) 第一等式推出原文 V，已解除收敛及二阶矩假设。未证明算术前提。
+比无条件的极限结论弱。[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29)。从 (I.3) 第一等式推出原文 V，已解除收敛及二阶矩假设。未证明算术前提。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 29 页 L53–56 原文摘录</summary>
 
@@ -13914,7 +14536,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-合成推论。把 A2 和 V 替换为当前尚缺的两个具体目标，分别为支集内零集零测和 (I.3) 第一等式。第三个前提 (N) 仍是全称条件。
+与原文在这些前提下的推论等价。合成推论。把 A2 和 V 替换为当前尚缺的两个具体目标，分别为支集内零集零测和 (I.3) 第一等式。第三个前提 (N) 仍是全称条件。
 
 实例见 `AC.Small.mask_test`、`AC.Small.positive_on_50`。
 
@@ -13976,7 +14598,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-把 (N) 的充分条件替入 checked_chain。旧证书和全称尾条件为显式输入，没有加入任何浮点证书或无限前提的证明。
+与原文在这些前提下的推论等价。把 (N) 的充分条件替入 checked_chain。旧证书和全称尾条件为显式输入，没有加入任何浮点证书或无限前提的证明。
 
 实例见 `AC.Small.mask_test`、`AC.Small.positive_on_50`。
 
@@ -14000,7 +14622,7 @@ theorem axis_stride (hs : m.primeFactors ⊆ P) (b : ℕ) :
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文按各底数分别选取公共步长。这里选 M=2∏_{p∈P}(p−1)，证明 m 的所有素因子在 P 中时 axis(m,b)∣M·m。因而平移 M·m 倍可固定 m 分量。
+比原文所需的这一步更强。[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文按各底数分别选取公共步长。这里选 M=2∏_{p∈P}(p−1)，证明 m 的所有素因子在 P 中时 axis(m,b)∣M·m。因而平移 M·m 倍可固定 m 分量。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L4–29 原文摘录</summary>
 
@@ -14114,7 +14736,7 @@ theorem cutoff_primes (hP : ∀ r ∈ P, Nat.Prime r) :
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。从正深度得截断模数的素数支撑恰为 P。空集对应模 1。这里的精度不追求最小。
+只核验所引证明的这一步。[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。从正深度得截断模数的素数支撑恰为 P。空集对应模 1。这里的精度不追求最小。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L4–29 原文摘录</summary>
 
@@ -14171,7 +14793,7 @@ theorem cutoff_depth (hP : ∀ r ∈ P, Nat.Prime r) (hp : p ∈ P) :
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。截断模数是每个指定的 p^depth 之积。原文对两个底数取最小深度，取其中任一个有限深度可使模数更大，局部常值结论不变。
+截断模数可以更大，结论仍为等价的局部常值性。[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。截断模数是每个指定的 p^depth 之积。原文对两个底数取最小深度，取其中任一个有限深度可使模数更大，局部常值结论不变。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L4–29 原文摘录</summary>
 
@@ -14234,7 +14856,7 @@ theorem spin_inj (hP : ∀ r ∈ P, Nat.Prime r) (hs : q.val.primeFactors ⊆ P)
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。对应原文的乘法轨道。平移一个指数时保持其余坐标固定，取模 p^(k−depth) 的参数彼此不同。
+只核验所引证明的这一步。[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。对应原文的乘法轨道。平移一个指数时保持其余坐标固定，取模 p^(k−depth) 的参数彼此不同。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L4–29 原文摘录</summary>
 
@@ -14298,7 +14920,7 @@ theorem spin_red (hP : ∀ r ∈ P, Nat.Prime r) (hs : q.val.primeFactors ⊆ P)
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。与原文的 additive ball 对应。对同一幂值投影到低层不变，和单射、大小等式一起给出全剩余类。
+只核验所引证明的这一步。[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。与原文的 additive ball 对应。对同一幂值投影到低层不变，和单射、大小等式一起给出全剩余类。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L4–29 原文摘录</summary>
 
@@ -14548,7 +15170,7 @@ theorem finite_stable (hP : ∀ r ∈ P, Nat.Prime r) (hs : q.val.primeFactors �
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。ρ 的有限密度稳定式，乘 π 以后等价。目标取同一 x∈ℤ̂。
+与该处有限商公式等价。[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。ρ 的有限密度稳定式，乘 π 以后等价。目标取同一 x∈ℤ̂。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L4–29 原文摘录</summary>
 
@@ -14610,7 +15232,7 @@ theorem f_stable (hP : ∀ r ∈ P, Nat.Prime r) {n : ℕ} (hn : n ≠ 0)
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。同一结论对实际整数目标表述，用 F7 的 f_q。由整数对每个有限商满射可还原任意有限目标。
+与该处有限商公式等价。[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。同一结论对实际整数目标表述，用 F7 的 f_q。由整数对每个有限商满射可还原任意有限目标。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L4–29 原文摘录</summary>
 
@@ -14667,7 +15289,7 @@ AC.Precision.two_mass : ∀ (q : ℕ+) (s : Bool) (a : ZMod ↑q),
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文 µP、ρP 的有限边缘分布。false 选取两个幂之和，true 加入两个独立平方。归一化为 q 倍余类质量。
+与该处有限商公式等价。[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文 µP、ρP 的有限边缘分布。false 选取两个幂之和，true 加入两个独立平方。归一化为 q 倍余类质量。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L4–29 原文摘录</summary>
 
@@ -14727,7 +15349,7 @@ theorem law_trim (hP : ∀ r ∈ P, Nat.Prime r) (s : Bool) :
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。以所有 P 支撑的有限商生成的 σ-代数表示完整 P 坐标。给出边缘律与截断密度乘 Haar 在该 σ-代数上的等式。
+与该处有限商公式等价。[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。以所有 P 支撑的有限商生成的 σ-代数表示完整 P 坐标。给出边缘律与截断密度乘 Haar 在该 σ-代数上的等式。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L4–29 原文摘录</summary>
 
@@ -14792,7 +15414,7 @@ theorem Prop13 (hP : ∀ r ∈ P, Nat.Prime r) (s : Bool) :
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文『对有限 prime set P，µP 有 locally constant Haar density；ρP 的 density 也局部常值，因而由某个有限 modulus 决定。』等价。二者分别由 false、true 选出。给出局部常值性、可测性和所有完整坐标事件上的积分等式。
+[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文『对有限 prime set P，µP 有 locally constant Haar density。ρP 的 density 也局部常值，因而由某个有限 modulus 决定。』等价。二者分别由 false、true 选出。给出局部常值性、可测性和所有完整坐标事件上的积分等式。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L4–29 原文摘录</summary>
 
@@ -15101,7 +15723,7 @@ theorem mark_limit (hg : MemLp g 2 H) :
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 Lévy upward theorem 给 EH[1A | FP]→1A a.e.。更一般，任一真实 L² 函数的正集均可，允许选取 a.e. 相等的可测版本。
+比原文所需的这一步更强。[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 Lévy upward theorem 给 EH[1A | FP]→1A a.e.。更一般，任一真实 L² 函数的正集均可，允许选取 a.e. 相等的可测版本。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L4–49 原文摘录</summary>
 
@@ -15184,7 +15806,7 @@ theorem tangent (hg : MemLp g 2 H) (hn : ∀ x, 0 ≤ g x) (t : ℝ) (n : ℕ) :
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。辅助条件 Cauchy–Schwarz 步骤。对任意固定实数 t，将非负函数满足的 2tg≤g²+t²1_{g>0} 取条件期望。
+只核验所引证明的这一步。[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。辅助条件 Cauchy–Schwarz 步骤。对任意固定实数 t，将非负函数满足的 2tg≤g²+t²1_{g>0} 取条件期望。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L4–49 原文摘录</summary>
 
@@ -15261,7 +15883,7 @@ theorem relative_algebra {c u v w : ℝ} (hc : 0 < c) (hu : 0 < u)
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。由式 (16) 到式 (17) 的实数不等式，代入 t=c·u 只需正的条件均值 u。
+只核验所引证明的这一步。[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。由式 (16) 到式 (17) 的实数不等式，代入 t=c·u 只需正的条件均值 u。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L4–49 原文摘录</summary>
 
@@ -15422,7 +16044,7 @@ theorem detect (hg : MemLp g 2 H) (hc : 0 < c) (h : Inheritance g w c) :
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。定理 12 在所有有限素数条件均值均为正之处的方向，对任何 L² 函数成立。需要统一下界 1/c，不能把 c 的存在量词移到每层之内。
+比原文所需的这一步更强。[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。定理 12 在所有有限素数条件均值均为正之处的方向，对任何 L² 函数成立。需要统一下界 1/c，不能把 c 的存在量词移到每层之内。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L4–49 原文摘录</summary>
 
@@ -15656,7 +16278,7 @@ AC.Precision.A2_from_relative : (∃ c, 0 < c ∧ AC.Precision.RelativeBound AC.
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。给定式 (16) 的一致常数，证明 A2 包括完整零集等式。仍需证明此相对二阶矩界。
+比无条件的极限结论弱。[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。给定式 (16) 的一致常数，证明 A2 包括完整零集等式。后文 AC.Tail.A2_16 将这个相对二阶矩界归约到定理 9 的底数 5 版本。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L4–49 原文摘录</summary>
 
@@ -15733,7 +16355,7 @@ AC.Precision.positive_iff : (∃ c, 0 < c ∧ AC.Precision.RelativeBound AC.Limi
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。给定式 (16) 推出 POS ⇔ LP ⇔ K=G，结论与主定理推论相同。
+比无条件的极限结论弱。[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。给定式 (16) 推出 POS ⇔ LP ⇔ K=G，结论与主定理推论相同。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L4–49 原文摘录</summary>
 
@@ -15834,7 +16456,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
 ~~~~
 
-[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。合成条件推论，给定 (16)、V 的 (I.3) 第一等式和 (N) 可得 density(E)=0。
+与原文在这些前提下的推论等价。[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。合成条件推论，给定 (16)、V 的 (I.3) 第一等式和 (N) 可得 density(E)=0。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L4–49 原文摘录</summary>
 
@@ -15911,7 +16533,7 @@ theorem large_eq (n : ℕ) (hq : q ≠ 0) :
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 10 页 L4–23（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。给出 r_P(t)=t/∏_{ℓ≤P}ℓ^{vℓ(t)}，以素因子分拆证明完全相等。
+与该处有限商公式等价。[A2 原文 PDF 第 10 页 L4–23（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。给出 r_P(t)=t/∏_{ℓ≤P}ℓ^{vℓ(t)}，以素因子分拆证明完全相等。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 10 页 L4–23 原文摘录</summary>
 
@@ -15963,7 +16585,7 @@ theorem orderTail_eq {d : ℕ} (n : ℕ) (hd : d ≠ 0) (hr : Rough n d) :
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 10 页 L4–23（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。d 的所有素因子都大于 P≥5 时，底数 5 的周期就是 ord_d(5)。故 orderTail 恰为 r_P(ord_d 5)，包括 d=1。
+与该处有限商公式等价。[A2 原文 PDF 第 10 页 L4–23（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。d 的所有素因子都大于 P≥5 时，底数 5 的周期就是 ord_d(5)。故 orderTail 恰为 r_P(ord_d 5)，包括 d=1。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 10 页 L4–23 原文摘录</summary>
 
@@ -16012,7 +16634,7 @@ theorem smooth_axis (hm : m ≠ 0) (hs : Smooth n m) (b : ℕ) : Smooth n (axis 
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 12 页 L15–19（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 ord_{p^k}(b) ∣ p^{k−1}(p−1)，所以所有 exponent-primary dependencies 都 ≤p。对任意由 ≤P 的素数支撑的 m，证明指数周期的所有素数也 ≤P。
+比原文所需的这一步更强。[A2 原文 PDF 第 12 页 L15–19（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 ord_{p^k}(b) ∣ p^{k−1}(p−1)，所以所有 exponent-primary dependencies 都 ≤p。对任意由 ≤P 的素数支撑的 m，证明指数周期的所有素数也 ≤P。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L15–19 原文摘录</summary>
 
@@ -16053,7 +16675,7 @@ theorem crt_atom {m r q : ℕ} [NeZero q] [NeZero m] [NeZero r] (hm : m ∣ q) (
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 11 页 L35–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。固定已见素数后，其余指数坐标保持均匀。这里直接证明互素模数的任意第一坐标权重与第二坐标单点事件的乘积平均分解。
+比原文所需的这一步更强。[A2 原文 PDF 第 11 页 L35–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。固定已见素数后，其余指数坐标保持均匀。这里直接证明互素模数的任意第一坐标权重与第二坐标单点事件的乘积平均分解。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 11 页 L35–42 原文摘录</summary>
 
@@ -16104,7 +16726,7 @@ theorem frozen_atom (hs : Smooth n m.val) (hm : m.val ∣ q.val) (hd : d.val ∣
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 11 页 L35–46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。原文条件 βℓ≤P 后，β mod t 的 small-primary part 固定，其他 part uniform。对任意非负小素数权重得碰撞质量上界。只需有限商，不主张联合可测密度的构造。
+只核验所引证明的这一步。[A2 原文 PDF 第 11 页 L35–46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。原文条件 βℓ≤P 后，β mod t 的 small-primary part 固定，其他 part uniform。对任意非负小素数权重得碰撞质量上界。只需有限商，不主张联合可测密度的构造。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 11 页 L35–46 原文摘录</summary>
 
@@ -16155,7 +16777,7 @@ theorem weighted_collision (hs : Smooth n m.val) (hm : m.val ∣ q.val)
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 11 页 L35–50（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。对应原文 (15) 的计数用途。固定第一个指数后，第二个指数的同余给出所需的碰撞概率，所有素数使用同一指数对。
+只核验所引证明的这一步。[A2 原文 PDF 第 11 页 L35–50（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。对应原文 (15) 的计数用途。固定第一个指数后，第二个指数的同余给出所需的碰撞概率，所有素数使用同一指数对。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 11 页 L35–50 原文摘录</summary>
 
@@ -16209,7 +16831,7 @@ theorem weighted_divSum (hs : Smooth n m.val) (hm : m.val ∣ q.val)
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 11 页 L45–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。把 d 遍历粗糙模数的所有除数，权重与底数 5 尾周期的上界逐项相乘，包含全部幂次。
+只核验所引证明的这一步。[A2 原文 PDF 第 11 页 L45–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。把 d 遍历粗糙模数的所有除数，权重与底数 5 尾周期的上界逐项相乘，包含全部幂次。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 11 页 L45–56 原文摘录</summary>
 
@@ -16307,7 +16929,7 @@ theorem mix_eq (hm : m.val ∣ q.val) (hr : r.val ∣ q.val)
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 12 页 L15–21（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 (18) 的有限 CRT 版本。完全等价的有限和表述，过去和尾部分量使用同一对指数。
+与该处有限商公式等价。[A2 原文 PDF 第 12 页 L15–21（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 (18) 的有限 CRT 版本。完全等价的有限和表述，过去和尾部分量使用同一对指数。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L15–21 原文摘录</summary>
 
@@ -16351,7 +16973,7 @@ AC.Tail.blend_sq : ∀ (q m r : ℕ+) (a : ZMod ↑m),
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 12 页 L18–30（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。对应 (18) 的平方平均。用核展开有限混合的平方，保留两个相同与不同指数对的全部项。
+与该处有限商公式等价。[A2 原文 PDF 第 12 页 L18–30（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。对应 (18) 的平方平均。用核展开有限混合的平方，保留两个相同与不同指数对的全部项。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L18–30 原文摘录</summary>
 
@@ -16399,7 +17021,7 @@ theorem finite_local {c : ℝ} (hc : ∑ d ∈ r.val.divisors, term n d ≤ c) (
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 12 页 L6–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。对应 (16) 的有限版本。只要求该尾模数所有除数的阶级数和 ≤c。给出绝对二阶矩 ≤2c 乘以小素数边缘的平方。
+只核验所引证明的这一步。[A2 原文 PDF 第 12 页 L6–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。对应 (16) 的有限版本。只要求该尾模数所有除数的阶级数和 ≤c。给出绝对二阶矩 ≤2c 乘以小素数边缘的平方。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L6–31 原文摘录</summary>
 
@@ -16461,7 +17083,7 @@ theorem finite_relative {c : ℝ} (hu : Uniform c) (hs : Smooth n m.val) (ht : R
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 12 页 L6–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文从 (11) 导出 (16)。在有限商上取同一个统一上界，保留系数 2。
+只核验所引证明的这一步。[A2 原文 PDF 第 12 页 L6–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文从 (11) 导出 (16)。在有限商上取同一个统一上界，保留系数 2。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L6–31 原文摘录</summary>
 
@@ -16527,7 +17149,7 @@ theorem test_relative (hu : Uniform c) (hs : Smooth n m.val) (ht : Rough n r.val
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 12 页 L6–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。在小素数输出上乘任意非负权重，再用 Haar 积分。是 (16) 不除以条件均值的积分版本。
+只核验所引证明的这一步。[A2 原文 PDF 第 12 页 L6–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。在小素数输出上乘任意非负权重，再用 Haar 积分。是 (16) 不除以条件均值的积分版本。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L6–31 原文摘录</summary>
 
@@ -16592,7 +17214,7 @@ theorem set_relative (hu : Uniform c) (hs : Smooth n m.val) (ht : Rough n r.val)
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 12 页 L23–34（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。任意有限小素数事件上的二阶矩积分上界，含条件均值为 0 的情形。
+只核验所引证明的这一步。[A2 原文 PDF 第 12 页 L23–34（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。任意有限小素数事件上的二阶矩积分上界，含条件均值为 0 的情形。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L23–34 原文摘录</summary>
 
@@ -16636,7 +17258,7 @@ AC.Tail.set_limit : ∀ (t : Set AC.Limit.Zhat),
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 11 页 L58–62（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。由已证的 L² 收敛，对限制测度也有平方积分收敛。不需要逐点选取所有条件密度的版本。
+只核验所引证明的这一步。[A2 原文 PDF 第 11 页 L58–62（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。由已证的 L² 收敛，对限制测度也有平方积分收敛。不需要逐点选取所有条件密度的版本。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 11 页 L58–62 原文摘录</summary>
 
@@ -16676,7 +17298,7 @@ theorem on_event (hu : Uniform c) {t : Set Zhat} (ht : t ∈ events (primes n)) 
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 12 页 L23–34（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。对每个小素数有限商事件，先取阶乘层极限。精度最终达到命题 13 的截断，所以右端固定。
+只核验所引证明的这一步。[A2 原文 PDF 第 12 页 L23–34（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。对每个小素数有限商事件，先取阶乘层极限。精度最终达到命题 13 的截断，所以右端固定。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L23–34 原文摘录</summary>
 
@@ -16717,7 +17339,7 @@ AC.Tail.stages_sup : ∀ (n : ℕ), ⨆ j, ↑(AC.Tail.stages n) j = ↑AC.Preci
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 11 页 L58–62（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。将 j! 的 ≤P 部分作为各素数完整坐标的共尾模数列，生成对应 σ-代数。
+与该处有限商公式等价。[A2 原文 PDF 第 11 页 L58–62（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。将 j! 的 ≤P 部分作为各素数完整坐标的共尾模数列，生成对应 σ-代数。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 11 页 L58–62 原文摘录</summary>
 
@@ -16757,7 +17379,7 @@ theorem relative_tail (hu : Uniform c) (n : ℕ) :
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 12 页 L6–34（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。在完整的小素数坐标上证明条件二阶矩界。有限事件先取极限，后用 Lévy upward，包含零均值部分。
+相同条件下更强，含零均值情形。[A2 原文 PDF 第 12 页 L6–34（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。在完整的小素数坐标上证明条件二阶矩界。有限事件先取极限，后用 Lévy upward，包含零均值部分。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L6–34 原文摘录</summary>
 
@@ -16816,7 +17438,7 @@ theorem A2_16 (hu : Uniform c) :
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 12 页 L6–34（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 (16) ∫_{G>P}(F(x,y)/F≤P(x))²dH>P(y)≤C₀。以条件期望书写，两边乘回正分母。给定定理 9 的 c，这里取 2c，仍与 P 无关。没有断言原文 (14) 每个 θ 的密度上界。
+在定理 9 的前提下与式 (16) 等价。[A2 原文 PDF 第 12 页 L6–34（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 (16) ∫_{G>P}(F(x,y)/F≤P(x))²dH>P(y)≤C₀。以条件期望书写，两边乘回正分母。给定定理 9 的 c，这里取 2c，仍与 P 无关。没有断言原文 (14) 每个 θ 的密度上界。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L6–34 原文摘录</summary>
 
@@ -16874,7 +17496,7 @@ theorem A2_of_T9 (hu : Uniform c) : A2
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 10 页 L4–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。合成定理。在 (11) 的底数 5 特例下推出完整 A2。Uniform 表示非负级数在任意有限子集的和均 ≤c，等价于整个级数收敛且和 ≤c。
+比无条件的极限结论弱。[A2 原文 PDF 第 10 页 L4–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。合成定理。在 (11) 的底数 5 特例下推出完整 A2。Uniform 表示非负级数在任意有限子集的和均 ≤c，等价于整个级数收敛且和 ≤c。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 10 页 L4–24 原文摘录</summary>
 
@@ -16925,7 +17547,7 @@ theorem equivalence_of_T9 (hu : Uniform c) : (POS ↔ LP) ∧ (LP ↔ K = Set.un
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 3 页 L35–41（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3)。给定定理 9 的底数 5 输入推出原文 (2)，未证明 native bases 的 LP。
+比无条件的极限结论弱。[A2 原文 PDF 第 3 页 L35–41（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3)。给定定理 9 的底数 5 输入推出原文 (2)，未证明 native bases 的 LP。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 3 页 L35–41 原文摘录</summary>
 
@@ -16985,7 +17607,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-[A2 原文 PDF 第 10 页 L14–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。在定理 9、V 的 (I.3) 第一等式与 (N) 下推出密度结论。
+与原文在这些前提下的推论等价。[A2 原文 PDF 第 10 页 L14–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。在定理 9、V 的 (I.3) 第一等式与 (N) 下推出密度结论。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 10 页 L14–24 原文摘录</summary>
 
@@ -17027,7 +17649,7 @@ theorem weight_drop (hn : N ≠ 0) (hp : p.Prime) :
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 10 页 L33–46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。有限 Euler product 估计，去掉完整 p 幂的代价至多 exp(2/p)，用从倍数上去掉一个 p 的单射证明。
+只核验所引证明的这一步。[A2 原文 PDF 第 10 页 L33–46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。有限 Euler product 估计，去掉完整 p 幂的代价至多 exp(2/p)，用从倍数上去掉一个 p 的单射证明。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 10 页 L33–46 原文摘录</summary>
 
@@ -17071,7 +17693,7 @@ theorem weight_small (h : ∀ p ∈ N.primeFactors, p ≤ 2^(k+1)) :
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 10 页 L41–53（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。对小于等于 T=2^{k+1} 的素因子，仅用 O(1+k²) 的界替代 Mertens 比值。较弱但足于求和。
+给出较弱的上界。[A2 原文 PDF 第 10 页 L41–53（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。对小于等于 T=2^{k+1} 的素因子，仅用 O(1+k²) 的界替代 Mertens 比值。较弱但足以求和。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 10 页 L41–53 原文摘录</summary>
 
@@ -17119,7 +17741,7 @@ theorem weight_large (s : Finset ℕ) (hp : ∀ p ∈ s, Nat.Prime p)
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 10 页 L33–53（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。按大素数归纳，保留所有素数幂。以有限 Euler 上界与小素因子的对数平方界相乘。
+只核验所引证明的这一步。[A2 原文 PDF 第 10 页 L33–53（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。按大素数归纳，保留所有素数幂。以有限 Euler 上界与小素因子的对数平方界相乘。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 10 页 L33–53 原文摘录</summary>
 
@@ -17171,7 +17793,7 @@ theorem smooth_prime_order {d p T : ℕ} (hd : d ≠ 0) (hp : p ∈ d.primeFacto
 | **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
 ~~~~
 
-[A2 原文 PDF 第 10 页 L25–39（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。原文若 p|d，则 ord_p b | ord_d b。r_P(ord_d b)≤T 使其所有素因子 ≤max(P,T)。对 d 与 5 互素的粗糙部分等价，底数取 5。
+只核验所引证明的这一步。[A2 原文 PDF 第 10 页 L25–39（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。原文若 p|d，则 ord_p b | ord_d b。r_P(ord_d b)≤T 使其所有素因子 ≤max(P,T)。对 d 与 5 互素的粗糙部分等价，底数取 5。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 10 页 L25–39 原文摘录</summary>
 
@@ -17227,7 +17849,7 @@ theorem tail_horizon (hB : PrimeTail B) (s : Finset ℕ) (k : ℕ)
 | **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
 ~~~~
 
-[A2 原文 PDF 第 10 页 L25–54（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。原文 (12)–(13)，用引理 8 控制 p>max(P,T) 的素数和。这里只取有限分母集合，得到常数乘以 1+(log T)² 的较宽上界。
+给出较弱的上界。[A2 原文 PDF 第 10 页 L25–54（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。原文 (12)–(13)，用引理 8 控制 p>max(P,T) 的素数和。这里只取有限分母集合，得到常数乘以 1+(log T)² 的较宽上界。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 10 页 L25–54 原文摘录</summary>
 
@@ -17298,7 +17920,7 @@ theorem tail_band (hB : PrimeTail B) (s : Finset ℕ) (k : ℕ)
 | **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
 ~~~~
 
-[A2 原文 PDF 第 10 页 L54–70（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。原文 (11) 的单个二进层，系数 ∝(1+k²)·2^(−k)，可求和。
+只核验所引证明的这一步。[A2 原文 PDF 第 10 页 L54–70（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。原文 (11) 的单个二进层，系数 ∝(1+k²)·2^(−k)，可求和。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 10 页 L54–70 原文摘录</summary>
 
@@ -17442,7 +18064,7 @@ theorem A2_of_L8 (hB : PrimeTail B) : A2
 | **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
 ~~~~
 
-[A2 原文 PDF 第 8 页 L31–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。给定引理 8 的底数 5 情形，已证完整 A2。PrimeTail B 是对所有 n、任意有限素数集合 s，若每个 p>n+5 且 ord_p(5) 的全部素因子 ≤n+5，则 ∑_{p∈s}1/p≤B。未将 PS02 或其推论作为公理。
+比无条件的极限结论弱。[A2 原文 PDF 第 8 页 L31–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。给定引理 8 的底数 5 情形，已证完整 A2。PrimeTail B 是对所有 n、任意有限素数集合 s，若每个 p>n+5 且 ord_p(5) 的全部素因子 ≤n+5，则 ∑_{p∈s}1/p≤B。未将 PS02 或其推论作为公理。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L31–66 原文摘录</summary>
 
@@ -17514,7 +18136,7 @@ theorem POS_iff_LP_of_L8 (hB : PrimeTail B) : (POS ↔ LP) ∧ (LP ↔ K = Set.u
 | **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
 ~~~~
 
-[A2 原文 PDF 第 3 页 L35–41（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3)。给定同一素数调和和上界，推出原文 POS ⇔ LP ⇔ K=G。
+比无条件的极限结论弱。[A2 原文 PDF 第 3 页 L35–41（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3)。给定同一素数调和和上界，推出原文 POS ⇔ LP ⇔ K=G。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 3 页 L35–41 原文摘录</summary>
 
@@ -17580,7 +18202,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-[A2 原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。给定同一引理 8、(I.3) 的算术收敛和 (N) 推出 density(E)=0。
+与原文在这些前提下的推论等价。[A2 原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。给定同一引理 8、(I.3) 的算术收敛和 (N) 推出 density(E)=0。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L56–66 原文摘录</summary>
 
@@ -17666,7 +18288,7 @@ $$
 $V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断按 $p$ 的值实施，所有 top 均计，包括 $\ell=3$。同轮 pair 在 Haar 上条件于共同低位后计算两个比例的乘积，只对支撑并集付一次 inflation。§§3–4 用全部先前新旧 targets 决定的自适应 $P_{k-1}$，以 (4) 回到 Haar，不在 $P_{k-1}$ 内假设独立。不得丢掉 P-z0 的整线或由 P-proj 误推投影界。
 ~~~~
 
-[A2 原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。给定引理 8 的同一特例和 V 算术收敛，以旧证书和全称尾条件替换 (N)。
+与原文在这些前提下的推论等价。[A2 原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。给定引理 8 的同一特例和 V 算术收敛，以旧证书和全称尾条件替换 (N)。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L56–66 原文摘录</summary>
 
@@ -17728,7 +18350,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。原文将所述固定模数余类一阶矩乘 f_q(a) 求和。这里对任意实权重、任意 X 给出该有限恒等式。闭区间端点和分母不变。
+比原文所需的这一步更强。[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。原文将所述固定模数余类一阶矩乘 f_q(a) 求和。这里对任意实权重、任意 X 给出该有限恒等式。闭区间端点和分母不变。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L4–20 原文摘录</summary>
 
@@ -17795,7 +18417,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。原文的 q/X 归一化改写为 1/X 及极限 f_q(a)/q，q 正故等价。由逐类极限推出混合矩，任意序列适用。未在此处证明原文的算术输入。
+比原文所需的这一步更强。[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。原文的 q/X 归一化改写为 1/X 及极限 f_q(a)/q，q 正故等价。由逐类极限推出混合矩，任意序列适用。未在此处证明原文的算术输入。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L4–20 原文摘录</summary>
 
@@ -17931,7 +18553,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。逐个 X 展开式 (12) 左边，适用于任意实序列。
+比原文所需的这一步更强。[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。逐个 X 展开式 (12) 左边，适用于任意实序列。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L4–20 原文摘录</summary>
 
@@ -18001,7 +18623,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。给定逐类一阶矩，均方差的极限是 c−‖f_q‖² 当且仅当二阶矩极限为 c。原文使用正向的充分性，此处另证必要性。
+比原文所需的这一步更强。[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。给定逐类一阶矩，均方差的极限是 c−‖f_q‖² 当且仅当二阶矩极限为 c。原文使用正向的充分性，此处另证必要性。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L4–20 原文摘录</summary>
 
@@ -18065,7 +18687,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 与 [原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。用周期函数 f_q 测试模 d 的逐类一阶矩，d∣q 时无条件成立。这只是周期权重的检验。
+仅核验周期情形，未涉及 W 的算术估计。[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 与 [原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。用周期函数 f_q 测试模 d 的逐类一阶矩，d∣q 时无条件成立。这只是周期权重的检验。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L29–42 原文摘录</summary>
 
@@ -18154,7 +18776,7 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 | P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
 ~~~~
 
-[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29)。在真实周期函数 f_q 与它的投影 f_d 上无条件验证相应的极限差公式，适用于每个 d∣q。未用周期函数替换 (I.3) 陈述中的 W。
+仅核验周期情形，未涉及 W 的算术估计。[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29)。在真实周期函数 f_q 与它的投影 f_d 上无条件验证相应的极限差公式，适用于每个 d∣q。未用周期函数替换 (I.3) 陈述中的 W。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 29 页 L53–56 原文摘录</summary>
 
@@ -18383,7 +19005,7 @@ $$
 $V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断按 $p$ 的值实施，所有 top 均计，包括 $\ell=3$。同轮 pair 在 Haar 上条件于共同低位后计算两个比例的乘积，只对支撑并集付一次 inflation。§§3–4 用全部先前新旧 targets 决定的自适应 $P_{k-1}$，以 (4) 回到 Haar，不在 $P_{k-1}$ 内假设独立。不得丢掉 P-z0 的整线或由 P-proj 误推投影界。
 ~~~~
 
-[A2 原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)、[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 与 [原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29)。把实际函数 W 的两个矩、底数 5 的引理 8、旧证书及全称尾条件合成例外集密度结论。此条件推论未给出五项输入的证明。
+与原文在这些前提下的推论等价。[A2 原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)、[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 与 [原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29)。把实际函数 W 的两个矩、底数 5 的引理 8、旧证书及全称尾条件合成例外集密度结论。此条件推论未给出五项输入的证明。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L56–66 原文摘录</summary>
 

@@ -470,3 +470,28 @@
 - 18:31　R4Replay 单文件预检退出码 0。
 - 18:32　R4 的共同 lift、整数 CRT 衔接及两项精度复验 的默认构建和增量审计退出码 0，Checked 393 statements and 511 axiom lists (21 fresh).
 - 18:32　复核 ACP REPORT L45 的精度措辞及 R4 L20–30。记录 k=4 反例及固定相位三点切片，区分已有修正和新发现。更新 FINDINGS.md。
+- 18:33　启动最终复现，依次执行默认 lake build、两项 --check 对照与全量 code/audit.py --check。
+- 18:33　额外验证试运行，导出 AC.lemma32 与 AC.exists_uncovered 并交 leanchecker-paranoid 重放，退出码 0。
+- 18:34　用 leanexport 导出全部审计目标和依赖。检查 JSONL 中每个目标都有证明体、axiom 名单精确，再调用 leanchecker-paranoid --from-export 在空环境重放。临时导出文件在 .lake 下。
+- 18:36　首批 511 个声明的 kernel 重放退出码 0，含依赖共 40031 条定理，只有 3 个许可公理。检查耗时 81.4 秒，采样最高 RSS 为 454 MiB。
+- 18:37　把正文点名的两个辅助定理和引理对照中的其他明确引用列入单独的 #print axioms。扩大 kernel 导出到 1432 个显式 theorem/lemma，含尚未单独列为主陈述的辅助引理。
+- 18:38　全项目 kernel 重放退出码 0。导出 1432 个有证明体的目标，含依赖共 40051 条定理。公理仅为 Classical.choice、Quot.sound、propext。临时导出 340020856 字节，导出和核验用时 23.0 秒、73.8 秒，采样最高 RSS 为 4093 MiB、458 MiB。
+- 18:41　统计 F1–F7 主陈述及实例 231/323，含 F8 为 407/525。给 STATUS 与 REPORT 的定理名称加 Lean 源文件行链接，补充工具链重放方法，区分 T 的有限等价式和极限存在性。
+- 18:42　逐个检查已提交文件的路径、大小、分支父链、身份与模块可达性。Markdown 检查发现 fibrekit-output.md 中一个相对链接并入 AUDIT 后有效，独立打开时错一层。生成脚本改为仓库路径和行号，待重新生成。
+- 18:43　首轮复现退出码 0。完整构建、两个数值对照和 393 条主陈述、511 个声明的非增量审计通过。总墙钟 10 分 34.669 秒。
+- 18:44　400 个纤维和 11816 个切片已重新生成。检查所有 Markdown 相对路径和源码行号通过。逐项复核强弱、辅助结论、早期条件式与已解除的 Convergence 输入。运行补充后 407 条主陈述的生成。
+- 18:45　新增主陈述的生成退出码 0。Checked 407 statements and 525 axiom lists (14 fresh).
+- 18:45　启动锁定版本的全量复现。完整默认构建、两组数值核对和 525 个声明的 Lean 指令均重跑，不使用增量审计。
+- 18:45　在 .lake 内另开临时构建目录。只复制 HEAD 中的 Lean 文件和 Lake 清单，共享项目的 .lake/packages。清空 LEAN_PATH，不复用本项目产物，运行 lake --no-cache --fail-fast --wfail build。
+- 18:47　直接对基准提交核验 700 处文本引用、两份 PDF blob 和 407 份 Lean 签名。另写 code/check_sources.py，首次运行退出码 0。
+- 18:48　code/check_sources.py 正常输入检查 1877 个相对链接，另在内存修改引文、Lean 签名、公理和例名做四项负向检查，四项均被拒绝。未改磁盘输入。
+- 18:50　复核 .lake/packages 中 9 个源码依赖的实际 Git revision，均与 lake-manifest.json 一致。依赖图显示 F1–F7 共需 125 个本地模块，另 63 个仅用于 F8。准备单独导入 F1–F7。
+- 18:51　临时目录源码重建退出码 0。fresh compilation 0 304.5 s, peak PSS 1645 MiB Verified 190 independently rebuilt local oleans, including both root targets.
+- 18:51　F1–F7 单独导入并要求 F8 主定理和五个命题不在环境中，运行结果 0。
+- 18:51　内存负测。给独立检查额外引入 Limit，确认检查器能检出泄漏，退出码 0。
+- 18:51　检查所有锁定依赖的源码是否干净。以 --rehash --no-build --wfail 重新读取实际文件哈希，要求默认目标无需补建。
+- 18:52　依赖 diff 与实际哈希复核退出码 0。
+- 18:52　按报告命令在最终文献清单上重跑 code/check_sources.py --core 与 code/replay.py。先核对核心声明可单独载入，再从全部证明重新导出核验。
+- 18:54　最终原文、F1–F7 独立导入和全项目重放退出码 0。Export verified: 1432 requested theorem bodies in a closure of 40051 theorems, axioms ['Classical.choice', 'Quot.sound', 'propext']. Lean default kernel accepts the solution leanchecker-paranoid succeeded in 83.3s, sampled peak RSS 459 MiB
+- 18:58　全量复现退出码 0。Build completed successfully (18865 jobs). Matched 400 fibres and 11816 slices. Verified 353 counts, 1904 terms, 960 summands and 120 full profiles. Checked 407 statements and 525 axiom lists (525 fresh). real 12m51.170s
+- 18:58　F1–F7 全部 DONE。F8 PARTIAL，0 sorry，开放输入见 REPORT.md。复核路径和文档后执行提交前 lake build、大小与范围检查、最终提交和仅向 persistent/lean-20261223 的指定推送。

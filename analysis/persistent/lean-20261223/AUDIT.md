@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 393 个主定理条目，连同实例共检查 511 个不同声明。
+共 407 个主定理条目，连同实例共检查 525 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -177,14 +177,33 @@ AC.Coin.twoCoins : AC.Schedule AC.Coin.δ ∧
 
 共用前文实例 `AC.Coin.twoCoins`。
 
-## F2 · `AC.inflate`
+## F1 · `AC.alpha_card`
 
 ```text
-#print axioms AC.inflate
-'AC.inflate' depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms AC.alpha_card
+'AC.alpha_card' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-第一位为假的指标函数只读第一位，后加一轮也仍有均匀均值 1/2、自适应均值 2/3。事件版由本函数版推出。
+两个布尔坐标中每一轮的覆盖比例均为 1/2，第二轮依赖第一轮。
+
+[`AC.Coin.half`](A303656lean/Coin32.lean#L20)
+
+```text
+AC.Coin.half : ∀ (k : Bool) (x : AC.Point AC.Coin.G), AC.alpha AC.Coin.bad k x = 1 / 2
+#print axioms AC.Coin.half
+'AC.Coin.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F1 · `AC.preserve`
+
+```text
+#print axioms AC.preserve
+'AC.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+前缀原子质量为 2/3，在带前缀依赖的第二轮后仍为 2/3。
+
+共用前文实例 `AC.Coin.coinAtom`。
 
 [`AC.Coin.coinInflation`](A303656lean/CoinInflation.lean#L18)
 
@@ -199,6 +218,30 @@ AC.Coin.coinInflation : AC.Coin.J ⊂ Finset.univ ∧
 'AC.Coin.coinInflation' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
+## F1 · `AC.E_restrict`
+
+```text
+#print axioms AC.E_restrict
+'AC.E_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+第二轮依赖前缀。第一轮的好事件在两轮结束后仍有质量 2/3。
+
+共用前文实例 `AC.Coin.twoCoins`。
+
+共用前文实例 `AC.Coin.coinInflation`。
+
+## F2 · `AC.inflate`
+
+```text
+#print axioms AC.inflate
+'AC.inflate' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+第一位为假的指标函数只读第一位，后加一轮也仍有均匀均值 1/2、自适应均值 2/3。事件版由本函数版推出。
+
+共用前文实例 `AC.Coin.coinInflation`。
+
 ## F2 · `AC.density_inflation`
 
 ```text
@@ -207,6 +250,17 @@ AC.Coin.coinInflation : AC.Coin.J ⊂ Finset.univ ∧
 ```
 
 J 是两个坐标的真子集。该事件的质量为 2/3，恰等于 (4/3)·(1/2)，不需要再乘第二轮的因子 2。
+
+共用前文实例 `AC.Coin.coinInflation`。
+
+## F2 · `AC.uniformMass_eq`
+
+```text
+#print axioms AC.uniformMass_eq
+'AC.uniformMass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+两坐标的真子积上只保留一个值，均匀质量 1/2，最终质量 2/3。
 
 共用前文实例 `AC.Coin.coinInflation`。
 
@@ -327,6 +381,141 @@ D=9，两个 H_{p|d} 均为 5，W=W′=1/15。证明 0 < 期望 ≤ 1/75。
 共用前文实例 `AC.Lines.linesMoment`。
 
 共用前文实例 `AC.Lines.linesEquation`。
+
+## F3 · `AC.frac_union`
+
+```text
+#print axioms AC.frac_union
+'AC.frac_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+两条平移不同的线以及真实的 7、19 同轮纤维。后者的两个比例是 2/9、4/81，并集为 7/27。
+
+共用前文实例 `AC.Lines.linesMoment`。
+
+[`AC.Small.fractions`](A303656lean/OneRound.lean#L84)
+
+```text
+AC.Small.fractions : ∀ (x : (AC.ambient AC.Small.both).States),
+  AC.alpha (AC.Small.demo AC.Small.old) AC.Small.k3 x = 2 / 9 ∧
+    AC.alpha (AC.Small.demo AC.Small.fresh) AC.Small.k3 x = 4 / 81 ∧
+      AC.alpha (AC.Small.demo AC.Small.both) AC.Small.k3 x = 7 / 27
+#print axioms AC.Small.fractions
+'AC.Small.fractions' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F3 · `AC.one_sample`
+
+```text
+#print axioms AC.one_sample
+'AC.one_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=7、c=01、z=0，任何低位延拓的新块条件比例均为 1/3。
+
+[`AC.Small.seven_trace`](A303656lean/FibreExample.lean#L71)
+
+```text
+AC.Small.seven_trace : (∀ (u : (AC.Small.p7.grid.low 3).Torus),
+    AC.Small.p7.N (0, 1) 0 3 u = min (AC.Small.p7.grid.primary 3).h (AC.Small.p7.grid.primary 3).g) ∧
+  (∀ (x : AC.Small.p7.grid.States), ⋯.tau AC.Small.k7 (AC.Small.p7.fibre (0, 1) 0) x = 1 / 3) ∧
+    AC.avg (⋯.tau AC.Small.k7 (AC.Small.p7.fibre (0, 1) 0)) = 1 / 3 ∧
+      (AC.avg fun x => AC.bit (⋯.event (AC.Small.p7.fibre (0, 1) 0) x)) = 1 / 3
+#print axioms AC.Small.seven_trace
+'AC.Small.seven_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F3 · `AC.two_samples`
+
+```text
+#print axioms AC.two_samples
+'AC.two_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+两条线在同一个点互斥，但比例乘积的 Haar 均值严格为正。
+
+共用前文实例 `AC.Lines.linesEquation`。
+
+## F3 · `AC.Grid.Fits.replace`
+
+```text
+#print axioms AC.Grid.Fits.replace
+'AC.Grid.Fits.replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=7 的网格在自身及更大的 15×15 环面上检验完整投影。
+
+共用前文实例 `AC.Small.seven_trace`。
+
+[`AC.Small.seven_lift`](A303656lean/FibreExample.lean#L84)
+
+```text
+AC.Small.seven_lift : have M :=
+  { h := 15, g := 15, hpos := AC.Small.seven_lift._proof_1, gpos := AC.Small.seven_lift._proof_1 };
+∃ (h : AC.Small.p7.grid.Fits M),
+  AC.Small.p7.grid.size < M.size ∧ (AC.avg fun x => AC.bit (h.event (AC.Small.p7.fibre (0, 1) 0) x)) = 1 / 3
+#print axioms AC.Small.seven_lift
+'AC.Small.seven_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F3 · `AC.Grid.Fits.trace_le`
+
+```text
+#print axioms AC.Grid.Fits.trace_le
+'AC.Grid.Fits.trace_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=7、c=01、z=0 时整线恰有 3 个点，比例 1/3 达到上界。
+
+共用前文实例 `AC.Small.seven_trace`。
+
+## F3 · `AC.Grid.grid_hits_le`
+
+```text
+#print axioms AC.Grid.grid_hits_le
+'AC.Grid.grid_hits_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 7 的零目标给出满长切片，模 15 的两条线给出有 9 个共同低位的情形。
+
+共用前文实例 `AC.Small.seven_trace`。
+
+共用前文实例 `AC.Lines.linesEquation`。
+
+## F3 · `AC.Grid.shared_lift`
+
+```text
+#print axioms AC.Grid.shared_lift
+'AC.Grid.shared_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+两条模 15 的线具有共同的模 3 低位，trace 乘积均值严格为正。
+
+共用前文实例 `AC.Lines.linesEquation`。
+
+## F3 · `AC.psi_onGrid`
+
+```text
+#print axioms AC.psi_onGrid
+'AC.psi_onGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+δ=1/2 的模 15 线对例给出 Ψ=8/75，schedule C 下 7 和 19 的总费用为 64/243。
+
+共用前文实例 `AC.Lines.linesMoment`。
+
+[`AC.Small.both_criterion`](A303656lean/CriterionExample.lean#L31)
+
+```text
+AC.Small.both_criterion : AC.ambient AC.Small.both = AC.Small.square9 ∧
+  AC.tailBill AC.Small.both = 64 / 243 ∧
+    AC.value ↑AC.Small.p7 (0, 0) 0 2 = AC.Small.targets AC.Small.p7 ∧
+      AC.value ↑AC.Small.p19 (0, 0) 1 6 = AC.Small.targets AC.Small.p19 ∧
+        (∀ p ∈ AC.Small.both, AC.value ↑p (0, 0) 0 0 ≠ AC.Small.targets p) ∧
+          AC.Avoids (0, 0) AC.Small.both AC.Small.targets
+#print axioms AC.Small.both_criterion
+'AC.Small.both_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
 
 ## F4 · `AC.IP.v2`
 
@@ -494,16 +683,7 @@ AC.Small.seven_weight : AC.Small.p7.omega (0, 1) 0 = 1 / 3 ∧
 
 将 3 × 3 环面的零目标整线提升到 15 × 15，概率仍为 1/3。
 
-[`AC.Small.seven_lift`](A303656lean/FibreExample.lean#L84)
-
-```text
-AC.Small.seven_lift : have M :=
-  { h := 15, g := 15, hpos := AC.Small.seven_lift._proof_1, gpos := AC.Small.seven_lift._proof_1 };
-∃ (h : AC.Small.p7.grid.Fits M),
-  AC.Small.p7.grid.size < M.size ∧ (AC.avg fun x => AC.bit (h.event (AC.Small.p7.fibre (0, 1) 0) x)) = 1 / 3
-#print axioms AC.Small.seven_lift
-'AC.Small.seven_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
-```
+共用前文实例 `AC.Small.seven_lift`。
 
 ## F4 · `AC.Grid.sliceCard_eq`
 
@@ -514,17 +694,7 @@ AC.Small.seven_lift : have M :=
 
 3 × 3 切片枚举对实际纤维得到 3 个点。
 
-[`AC.Small.seven_trace`](A303656lean/FibreExample.lean#L71)
-
-```text
-AC.Small.seven_trace : (∀ (u : (AC.Small.p7.grid.low 3).Torus),
-    AC.Small.p7.N (0, 1) 0 3 u = min (AC.Small.p7.grid.primary 3).h (AC.Small.p7.grid.primary 3).g) ∧
-  (∀ (x : AC.Small.p7.grid.States), ⋯.tau AC.Small.k7 (AC.Small.p7.fibre (0, 1) 0) x = 1 / 3) ∧
-    AC.avg (⋯.tau AC.Small.k7 (AC.Small.p7.fibre (0, 1) 0)) = 1 / 3 ∧
-      (AC.avg fun x => AC.bit (⋯.event (AC.Small.p7.fibre (0, 1) 0) x)) = 1 / 3
-#print axioms AC.Small.seven_trace
-'AC.Small.seven_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
-```
+共用前文实例 `AC.Small.seven_trace`。
 
 [`AC.Small.seven_count`](A303656lean/FibreExample.lean#L65)
 
@@ -569,18 +739,7 @@ AC.Small.seven_count : ∀ (u : (AC.Small.p7.grid.low 3).Torus), AC.Small.p7.N (
 
 p=7,19 的固定 targets 分别为 3,1，c=00。两纤维分别含 (0,2)、(1,6)。两轴 lcm 均为 9，含两个有序交叉项的费用为 64/243。由判据得到避点，另证 (0,0) 实际可用。
 
-[`AC.Small.both_criterion`](A303656lean/CriterionExample.lean#L31)
-
-```text
-AC.Small.both_criterion : AC.ambient AC.Small.both = AC.Small.square9 ∧
-  AC.tailBill AC.Small.both = 64 / 243 ∧
-    AC.value ↑AC.Small.p7 (0, 0) 0 2 = AC.Small.targets AC.Small.p7 ∧
-      AC.value ↑AC.Small.p19 (0, 0) 1 6 = AC.Small.targets AC.Small.p19 ∧
-        (∀ p ∈ AC.Small.both, AC.value ↑p (0, 0) 0 0 ≠ AC.Small.targets p) ∧
-          AC.Avoids (0, 0) AC.Small.both AC.Small.targets
-#print axioms AC.Small.both_criterion
-'AC.Small.both_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
-```
+共用前文实例 `AC.Small.both_criterion`。
 
 ## F5 · `AC.bill_eq`
 
@@ -822,16 +981,7 @@ AC.Small.restricted_tail : (∀ (c : AC.Parity) (z : AC.Targets),
 
 直接内核计算 9 × 9 的三个覆盖数 18,4,21。
 
-[`AC.Small.fractions`](A303656lean/OneRound.lean#L84)
-
-```text
-AC.Small.fractions : ∀ (x : (AC.ambient AC.Small.both).States),
-  AC.alpha (AC.Small.demo AC.Small.old) AC.Small.k3 x = 2 / 9 ∧
-    AC.alpha (AC.Small.demo AC.Small.fresh) AC.Small.k3 x = 4 / 81 ∧
-      AC.alpha (AC.Small.demo AC.Small.both) AC.Small.k3 x = 7 / 27
-#print axioms AC.Small.fractions
-'AC.Small.fractions' depends on axioms: [propext, Classical.choice, Quot.sound]
-```
+共用前文实例 `AC.Small.fractions`。
 
 ## F5 · `AC.Small.fractions`
 
@@ -3361,6 +3511,28 @@ AC.Small.shared_numbers : (5 - 5 ^ 1 = 0 ∧ 3 ^ 19 + 5 ^ 1 = 195) ∧
 #print axioms AC.Small.shared_numbers
 'AC.Small.shared_numbers' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
+
+## F7 · `AC.Small.F120`
+
+```text
+#print axioms AC.Small.F120
+'AC.Small.F120' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+余数 50 与整数 −70 的 f 相等，均为 7π/15。
+
+共用前文实例 `AC.Small.witness120`。
+
+## F7 · `AC.Small.raw120`
+
+```text
+#print axioms AC.Small.raw120
+'AC.Small.raw120' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+在 50 类取到整数表最小值 56，归一化后 f=7π/15。
+
+共用前文实例 `AC.Small.witness120`。
 
 ## F8 · `AC.Limit.cylinder_mass`
 
@@ -5937,7 +6109,7 @@ AC.Small.window120 : AC.Limit.FirstAt (AC.Limit.profile 120) 24 ∧
 
 ## F4 · fibrekit 逐项核对
 
-执行 `python3 -I -B code/compare.py --check`。程序调用 `lake env lean code/FibreEval.lean`，再逐行与 [fibrekit.py](../../wave4/tools/fibrekit.py#L111-L255) 独立计算的结果比较，缺行、多行、次序或数值不符均报错。
+执行 `python3 -I -B code/compare.py --check`。程序调用 `lake env lean code/FibreEval.lean`，再逐行与 `analysis/wave4/tools/fibrekit.py` L111–255 独立计算的结果比较，缺行、多行、次序或数值不符均报错。
 
 Lean 通过 HasOrder 搜索正指数。其最小性等价式见 AC.hasOrder_iff，四组实际 orderOf 另有内核证明。表中逐点运行的 fibreOn、fibreSize、largest、sliceCard 正是正式定义的可执行部分。权重以精确整数分子、分母核对后另查 fibrekit.weight 的浮点结果。#eval 仅用于对照，不参与任何定理证明。
 

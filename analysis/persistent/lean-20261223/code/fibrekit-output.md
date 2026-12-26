@@ -1,6 +1,6 @@
 ## F4 · fibrekit 逐项核对
 
-执行 `python3 -I -B code/compare.py --check`。程序调用 `lake env lean code/FibreEval.lean`，再逐行与 [fibrekit.py](../../wave4/tools/fibrekit.py#L111-L255) 独立计算的结果比较，缺行、多行、次序或数值不符均报错。
+执行 `python3 -I -B code/compare.py --check`。程序调用 `lake env lean code/FibreEval.lean`，再逐行与 `analysis/wave4/tools/fibrekit.py` L111–255 独立计算的结果比较，缺行、多行、次序或数值不符均报错。
 
 Lean 通过 HasOrder 搜索正指数。其最小性等价式见 AC.hasOrder_iff，四组实际 orderOf 另有内核证明。表中逐点运行的 fibreOn、fibreSize、largest、sliceCard 正是正式定义的可执行部分。权重以精确整数分子、分母核对后另查 fibrekit.weight 的浮点结果。#eval 仅用于对照，不参与任何定理证明。
 
