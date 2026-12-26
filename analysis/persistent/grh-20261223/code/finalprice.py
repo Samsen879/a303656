@@ -9,7 +9,7 @@ from native import readfile,bill
 from compare import prefix,sqhi,small,large
 from allowance import price_bounds
 from calibrated import certified
-panels=((38,54,127,3,31),(38,52,63,37,97),(38,44,7,101,251))
+panels=((38,54,127,3,31),(38,52,63,37,97),(38,44,7,101,241))
 @lru_cache(None)
 def core():
     f,g=price_bounds()
@@ -25,6 +25,7 @@ def panel(i):
     if i==0:
         assert a[3]['dh']==0
         del a[3]
+    assert all(small[i]<=q<small[i+1] for q in a)
     return sqhi(bill(a)['dh'])
 
 def proof(stage=17,n=1):
