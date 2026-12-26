@@ -901,3 +901,21 @@ Inputs still missing for the target: 对应中心的一阶剩余误差。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 在同一检验向量下，按 top 加上真实前缀及剩余误差。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-51
+Lane / sub-task / target: A / 剔除固定模数的条件期望 / N-COND
+Headline (one sentence): 第一窗起的每一个满足 (202) 的小模数联合类中，真质量与校准质量之比在 [.996,1.004]。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): ATOMS (201)–(204)。取 X=2^j、j≥38、K,U,V 正奇、U,V|K、K≤X 满足 (202)，分类为 (M,K)、(M/h,U)、(M/g,V)。任何非负单颗算术检验均可抽去每类的对数权均值。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 每次仅在 (201) 的 m,u,v 两域使用。(203) 用 (D_0 r,A_0 s,B_0 t)，范围同 ATOMS §2。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P98 (Z1)，P-GRH-03、48–49。
+Proof location (section numbers of this report): ATOMS.md §§1–3。
+Most fragile step: 归一 Euler 系数在奇素数的偶次幂上抵消。第一窗分母仍含左肩的所有模型标签。3 不整除 D_0 时的相对误差须单算。
+Numerical checks done (what, code location, result): code/atoms.py 核 2940 类、11216 项、5466 个模型计数及 14694 个真原子事件。最早 j=38 可取 K=U=V=3。
+What this does NOT show: 同一类的真总量与模型接近，尚未证明该类内部与大约数检验无偏。
+Inputs still missing for the target: (204) 中的类内偏差上界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 让类内偏差直接连接有限面板和 (185) 的截顶权。
+=== END CARD ===
