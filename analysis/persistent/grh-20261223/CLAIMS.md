@@ -829,3 +829,21 @@ Inputs still missing for the target: 删减后真实标签的正偏差上界。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 与原生真素数在光滑面板上的正偏差逐段对照。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-47
+Lane / sub-task / target: A / 对同一历史的一次和检验 / N-COND
+Headline (one sentence): 原 (12) 的任一超支面板都给出一个有界非负检验，逐颗只收五倍平均命中率与共同约数权中较小的一项。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): CAPPED (183)–(187)。在 n≥1/5 时有 (185)，对有限 R 和非负 B 有 (186)。所有检验可按有限支撑和统一上界处理。
+Hypotheses / conditions (verbatim): 有限惰性面板，原 schedule C，固定 parity 和每颗固定的 target。分组上界在同一全体历史下成立。0≤b_p≤γ_p 满足 (184)。无 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (1),(4),(12)、P209 (W2)，P-GRH-13、33、40。
+Proof location (section numbers of this report): CAPPED.md §§1–2。
+Most fragile step: 支配只对非负组合逐对成立。用有限正锥上的最大化同时取得一个见证，截点 5 来自整个新集已达门槛的反设。
+Numerical checks done (what, code location, result): code/capped.py 在十素数三轮、四类 256 套上以有理数验证 6656 个有序项和共同见证，127 套达门槛。
+What this does NOT show: (187) 不能直接作一批低于门槛的标签的范数上界。没有给高 C 的实际出现次数定界。
+Inputs still missing for the target: 原生素数对全部允许检验的一致上界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 把此一次和在精确 Kummer 分裂函数上展开，区分标准零点误差与所缺抵消。
+=== END CARD ===
