@@ -463,3 +463,5 @@
 - 18:28　再次运行 fibrekit.py 与 ACP model.py 对照，两个 --check 串行返回 0。
 - 18:28　全量生成公理与陈述审计返回 0，Checked 365 statements and 476 axiom lists (476 fresh).
 - 18:28　再次确认原始 commit 为祖先，身份、路径和忽略状态符合要求。181 个模块均从库入口可达。顶层 MathlibSmoke 与项目主库合并构建。
+- 18:29　Lake 构建 Lebesgue、CutLimit、CutExample 返回 0。
+- 18:30　P05/P113 实积分和实极限版本 的默认构建和增量审计退出码 0，Checked 377 statements and 490 axiom lists (14 fresh).

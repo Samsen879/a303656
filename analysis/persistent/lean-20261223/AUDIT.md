@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 365 个主定理条目，连同实例共检查 476 个不同声明。
+共 377 个主定理条目，连同实例共检查 490 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -76,7 +76,7 @@ AC.kernelEdges : AC.r 0 (1 / 2) False = 1 ∧
 
 共用前文实例 `AC.kernelEdges`。
 
-## F2 的 F1 前置引理 · `AC.r_le`
+## F1 · `AC.r_le`
 
 ```text
 #print axioms AC.r_le
@@ -2153,6 +2153,183 @@ AC.Small.directions_example : ∑ ij ∈ {(AC.Small.skew, AC.Small.skew'), (AC.S
 31、271 的含全部方向与对角的总费 128/2025。
 
 共用前文实例 `AC.Small.Y5_example`。
+
+## F6 · `AC.interval_price`
+
+```text
+#print axioms AC.interval_price
+'AC.interval_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+重复断点 3、2、2 的平方积分为 51。{7,19} 面板在 M=9 时的 (E2) 真积分为 64/243，L=3、M=3 的两种原生截断都为 4/27。另有 p=10000019 的实际尾部单点。
+
+[`AC.Small.leb_example`](A303656lean/CutExample.lean#L15)
+
+```text
+AC.Small.leb_example : MeasureTheory.IntegrableOn
+    (fun z => (∑ i, AC.Small.weights i * AC.bit (z ≤ AC.Small.heights i)) ^ 2) (Set.Ici 0) MeasureTheory.volume ∧
+  ∫ (z : ℝ) in Set.Ici 0, (∑ i, AC.Small.weights i * AC.bit (z ≤ AC.Small.heights i)) ^ 2 = 51 ∧
+    AC.Energy.Jreal 9 (AC.multiplicity AC.Small.both) = 64 / 243 ∧
+      AC.Energy.Jreal 3 (AC.E1 3) = 4 / 27 ∧ AC.Ratio.Y3 3 (AC.Ratio.native 3) = 4 / 27
+#print axioms AC.Small.leb_example
+'AC.Small.leb_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.actual_tail_nonempty`。
+
+## F6 · `AC.stair_lebesgue`
+
+```text
+#print axioms AC.stair_lebesgue
+'AC.stair_lebesgue' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+重复断点 3、2、2 的平方积分为 51。{7,19} 面板在 M=9 时的 (E2) 真积分为 64/243，L=3、M=3 的两种原生截断都为 4/27。另有 p=10000019 的实际尾部单点。
+
+共用前文实例 `AC.Small.leb_example`。
+
+共用前文实例 `AC.Small.actual_tail_nonempty`。
+
+## F6 · `AC.Energy.U_integral`
+
+```text
+#print axioms AC.Energy.U_integral
+'AC.Energy.U_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+重复断点 3、2、2 的平方积分为 51。{7,19} 面板在 M=9 时的 (E2) 真积分为 64/243，L=3、M=3 的两种原生截断都为 4/27。另有 p=10000019 的实际尾部单点。
+
+共用前文实例 `AC.Small.leb_example`。
+
+共用前文实例 `AC.Small.actual_tail_nonempty`。
+
+## F6 · `AC.Energy.Jreal_eq`
+
+```text
+#print axioms AC.Energy.Jreal_eq
+'AC.Energy.Jreal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+重复断点 3、2、2 的平方积分为 51。{7,19} 面板在 M=9 时的 (E2) 真积分为 64/243，L=3、M=3 的两种原生截断都为 4/27。另有 p=10000019 的实际尾部单点。
+
+共用前文实例 `AC.Small.leb_example`。
+
+共用前文实例 `AC.Small.actual_tail_nonempty`。
+
+## F6 · `AC.Energy.E2_lebesgue`
+
+```text
+#print axioms AC.Energy.E2_lebesgue
+'AC.Energy.E2_lebesgue' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+重复断点 3、2、2 的平方积分为 51。{7,19} 面板在 M=9 时的 (E2) 真积分为 64/243，L=3、M=3 的两种原生截断都为 4/27。另有 p=10000019 的实际尾部单点。
+
+共用前文实例 `AC.Small.leb_example`。
+
+共用前文实例 `AC.Small.actual_tail_nonempty`。
+
+## F6 · `AC.Energy.T_iff_integral`
+
+```text
+#print axioms AC.Energy.T_iff_integral
+'AC.Energy.T_iff_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+重复断点 3、2、2 的平方积分为 51。{7,19} 面板在 M=9 时的 (E2) 真积分为 64/243，L=3、M=3 的两种原生截断都为 4/27。另有 p=10000019 的实际尾部单点。
+
+共用前文实例 `AC.Small.leb_example`。
+
+共用前文实例 `AC.Small.actual_tail_nonempty`。
+
+## F6 · `AC.cutoff_iff_limit`
+
+```text
+#print axioms AC.cutoff_iff_limit
+'AC.cutoff_iff_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+在 {7,19} 上，(E2)、(E3)、(Y3) 三个序列的实极限都是 64/243。原生下限 L=3 时，(E3) 不存在 ≤4/27 的实极限。实例未声称解决原门槛下的无穷估计。
+
+[`AC.Small.limit_both`](A303656lean/CutExample.lean#L25)
+
+```text
+AC.Small.limit_both : Filter.Tendsto (fun M => AC.Energy.Jreal M (AC.multiplicity AC.Small.both)) Filter.atTop
+    (nhds (64 / 243)) ∧
+  Filter.Tendsto (fun M => AC.Ratio.Y3 M (AC.Ratio.count (AC.multiplicity AC.Small.both))) Filter.atTop
+      (nhds (64 / 243)) ∧
+    Filter.Tendsto (fun M => AC.Positive.Tplus M (AC.multiplicity AC.Small.both)) Filter.atTop (nhds (64 / 243)) ∧
+      ¬∃ l ≤ 4 / 27, Filter.Tendsto (fun M => AC.Positive.Tplus M (AC.E1 3)) Filter.atTop (nhds l)
+#print axioms AC.Small.limit_both
+'AC.Small.limit_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.leb_example`。
+
+## F6 · `AC.Positive.E3_limit`
+
+```text
+#print axioms AC.Positive.E3_limit
+'AC.Positive.E3_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+在 {7,19} 上，(E2)、(E3)、(Y3) 三个序列的实极限都是 64/243。原生下限 L=3 时，(E3) 不存在 ≤4/27 的实极限。实例未声称解决原门槛下的无穷估计。
+
+共用前文实例 `AC.Small.limit_both`。
+
+共用前文实例 `AC.Small.leb_example`。
+
+## F6 · `AC.Positive.E3_limit_panel`
+
+```text
+#print axioms AC.Positive.E3_limit_panel
+'AC.Positive.E3_limit_panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+在 {7,19} 上，(E2)、(E3)、(Y3) 三个序列的实极限都是 64/243。原生下限 L=3 时，(E3) 不存在 ≤4/27 的实极限。实例未声称解决原门槛下的无穷估计。
+
+共用前文实例 `AC.Small.limit_both`。
+
+共用前文实例 `AC.Small.leb_example`。
+
+## F6 · `AC.E2_Y3`
+
+```text
+#print axioms AC.E2_Y3
+'AC.E2_Y3' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+在 {7,19} 上，(E2)、(E3)、(Y3) 三个序列的实极限都是 64/243。原生下限 L=3 时，(E3) 不存在 ≤4/27 的实极限。实例未声称解决原门槛下的无穷估计。
+
+共用前文实例 `AC.Small.limit_both`。
+
+共用前文实例 `AC.Small.leb_example`。
+
+## F6 · `AC.E2_Y3_panel`
+
+```text
+#print axioms AC.E2_Y3_panel
+'AC.E2_Y3_panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+在 {7,19} 上，(E2)、(E3)、(Y3) 三个序列的实极限都是 64/243。原生下限 L=3 时，(E3) 不存在 ≤4/27 的实极限。实例未声称解决原门槛下的无穷估计。
+
+共用前文实例 `AC.Small.limit_both`。
+
+共用前文实例 `AC.Small.leb_example`。
+
+## F6 · `AC.T_iff_limits`
+
+```text
+#print axioms AC.T_iff_limits
+'AC.T_iff_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+在 {7,19} 上，(E2)、(E3)、(Y3) 三个序列的实极限都是 64/243。原生下限 L=3 时，(E3) 不存在 ≤4/27 的实极限。实例未声称解决原门槛下的无穷估计。
+
+共用前文实例 `AC.Small.limit_both`。
+
+共用前文实例 `AC.Small.leb_example`。
 
 ## F7 · `AC.Local.beta_pos_iff`
 

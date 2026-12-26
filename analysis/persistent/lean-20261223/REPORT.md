@@ -42,6 +42,9 @@ F1–F7 已完成，F8 已将 A2 归约到引理 8 的底数 5 版本，并证�
 |`AC.Ratio.bucket_gcd`、`AC.Ratio.Y5_panel`、`AC.Ratio.Y5_native`|SHAPES (Y5) L62–77|
 |`AC.Sieve.compute_eq`、`AC.Sieve.intermediate_nonneg`、`AC.Sieve.round_bounds`|SHAPES L62–66|
 |`AC.Ratio.array_panel`、`AC.Ratio.directions`、`AC.Ratio.via_array`|SHAPES L72–79|
+|`AC.stair_lebesgue`、`AC.Energy.U_integral`、`AC.Energy.E2_lebesgue`、`AC.Energy.T_iff_integral`|ENERGY L22–38、55–82，阶梯和与 [0,∞) 上实积分的等价性|
+|`AC.Positive.E3_limit`、`AC.Positive.E3_limit_panel`|ENERGY L40–55、84–106，极限形式与有限截断界|
+|`AC.E2_Y3`、`AC.E2_Y3_panel`、`AC.T_iff_limits`|ENERGY L22–38、SHAPES L34–47，同一 M 下 (E2)=(Y3) 以及两极限的等价改写|
 |`AC.Local.beta_pos_iff`、`AC.Local.coset_beta`|ACP model.py L4–7、L22–33，R4 L10–11|
 |`AC.Local.period9`、`AC.Local.period25_two`、`AC.Local.two_uniform`、`AC.Local.mass2_fixed`|ACP REPORT L49，R4 L11|
 |`AC.Local.L2_two`、`AC.Local.L2_two_low`、`AC.Local.two_pattern`、`AC.Local.choose_two`、`AC.Local.support2_cylinder`|R4 L11、L13，ACP REPORT L49|
@@ -100,7 +103,7 @@ F1–F7 已完成，F8 已将 A2 归约到引理 8 的底数 5 版本，并证�
 
 ## FINDINGS
 
-目前未发现已核实的数学缺口。逐条对照见 [STATEMENTS.md](STATEMENTS.md)，公理和非空实例见 [AUDIT.md](AUDIT.md)。F1–F7 共 189 条主定理、274 个不同声明，已从头核验全部传递公理，均在许可范围内。
+目前未发现已核实的数学缺口。逐条对照见 [STATEMENTS.md](STATEMENTS.md)，公理和非空实例见 [AUDIT.md](AUDIT.md)。F1–F7 共 201 条主定理、288 个不同声明。含 F8 在内共 377 条主定理、490 个不同声明。公理依赖均在许可范围内。
 
 与 fibrekit 对照 400 个纤维和 11816 个切片，与 ACP model.py 对照 353 个局部解数及零判定、1904 个幂项、960 个乘积项和模 120 的全部 120 个输出，均一致。
 
@@ -131,6 +134,8 @@ A2 式 (16) 的前提 RelativeBound 要求同一个正实数控制所有素数�
 `AC.Tail.PrimeTail B` 要求每个整数 P≥5 和每个有限素数集 S，若 p∈S 都满足 p>P 且 ordₚ(5) 的素因子全部 ≤P，则 ∑ₚ∈S 1/p ≤ B。未形式化 PS02。由该条件推出 (11) 的一致界 c。直接对冻结小素数的有限联合分布求平均，得到系数 2c 的 (16)，无需假设逐个 θ 的 (14)。模 7、49 的删余阶为 1、7，模 49 的除数和为 393/343。模 147 在全部输出上核验了小模 3 和尾模 49 的分解及条件界。
 
 Romanoff 级数采用阶的二进分段，保留 5 的全部幂。所证辅助上界是 O((log T)²)，只用于收敛性。未证明 V 对 T1、T2 的定量尾界。
+
+F6 同时保留有限阶梯和和 Lebesgue 积分两种写法。实极限 l 满足 l≤11/250，不要求 l<11/250。在面板 {7,19} 上，(E2)、(E3)、(Y3) 的实极限都等于 64/243。
 
 ## 复现命令
 

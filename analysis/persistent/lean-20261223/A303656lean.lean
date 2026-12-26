@@ -180,3 +180,6 @@ public import A303656lean.T9
 public import A303656lean.TailExample
 public import A303656lean.VMoments
 public import A303656lean.VExample
+public import A303656lean.Lebesgue
+public import A303656lean.CutLimit
+public import A303656lean.CutExample

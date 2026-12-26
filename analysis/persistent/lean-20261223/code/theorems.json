@@ -60,7 +60,7 @@
     "test": "α = 1、δ = 1/2 时正部费用为 1，并用该引理检验上界。"
   },
   {
-    "goal": "F2 的 F1 前置引理",
+    "goal": "F1",
     "name": "r_le",
     "refs": [
       "D:56-61",
@@ -226,7 +226,7 @@
       "D:125-130",
       "T:36-44"
     ],
-    "comparison": "等价的三项上界，且只要求 W 支配本次目标的密度。C 和 pairCap 依次取 D·W·W′、W/H_{q|d}、W′/H_{p|d} 的最小值。Matching 明列两条单射性质，AC.Grid.grid_hits_le 证明 K 的原环面界。F4 将从数论定义证明两条单射。",
+    "comparison": "等价的三项上界，且只要求 W 支配本次目标的密度。C 和 pairCap 依次取 D·W·W′、W/H_{q|d}、W′/H_{p|d} 的最小值。Matching 明列两条单射性质，AC.Grid.grid_hits_le 证明 K 的原环面界。F4 的 AC.IP.fibre_matching 已从实际纤维定义证明两条单射。",
     "examples": [
       "Lines.linesEquation"
     ],
@@ -1820,6 +1820,175 @@
       "Small.Y5_example"
     ],
     "test": "31、271 的含全部方向与对角的总费 128/2025。"
+  },
+  {
+    "goal": "F6",
+    "name": "interval_price",
+    "refs": [
+      "E:22-38"
+    ],
+    "comparison": "阶梯和与实积分对照的单个区间。对任意非负端点 t 和任意实权重 w，证明可积及积分 wt，含 t=0。",
+    "examples": [
+      "Small.leb_example",
+      "Small.actual_tail_nonempty"
+    ],
+    "test": "重复断点 3、2、2 的平方积分为 51。{7,19} 面板在 M=9 时的 (E2) 真积分为 64/243，L=3、M=3 的两种原生截断都为 4/27。另有 p=10000019 的实际尾部单点。"
+  },
+  {
+    "goal": "F6",
+    "name": "stair_lebesgue",
+    "refs": [
+      "E:22-38",
+      "E:63-80"
+    ],
+    "comparison": "等价。对任意非负端点和实权重，先证明平方在 [0,∞) 上 Lebesgue 可积，再用有限和展开证明积分等于原文指定的有理断点阶梯和。允许重复断点。",
+    "examples": [
+      "Small.leb_example",
+      "Small.actual_tail_nonempty"
+    ],
+    "test": "重复断点 3、2、2 的平方积分为 51。{7,19} 面板在 M=9 时的 (E2) 真积分为 64/243，L=3、M=3 的两种原生截断都为 4/27。另有 p=10000019 的实际尾部单点。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.U_integral",
+    "refs": [
+      "E:22-38"
+    ],
+    "comparison": "逐个求和指标证明原文 U² 的 Lebesgue 积分等于 AC.Energy.integral。允许零重数和额外的有限阶格，无积分换序前提。",
+    "examples": [
+      "Small.leb_example",
+      "Small.actual_tail_nonempty"
+    ],
+    "test": "重复断点 3、2、2 的平方积分为 51。{7,19} 面板在 M=9 时的 (E2) 真积分为 64/243，L=3、M=3 的两种原生截断都为 4/27。另有 p=10000019 的实际尾部单点。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.Jreal_eq",
+    "refs": [
+      "E:22-38"
+    ],
+    "comparison": "在固定 M 内，使用实积分的 Jreal 与采用原文有限阶梯和的 J 逐项相等。此处未对无穷带符号的和作任何交换。",
+    "examples": [
+      "Small.leb_example",
+      "Small.actual_tail_nonempty"
+    ],
+    "test": "重复断点 3、2、2 的平方积分为 51。{7,19} 面板在 M=9 时的 (E2) 真积分为 64/243，L=3、M=3 的两种原生截断都为 4/27。另有 p=10000019 的实际尾部单点。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.E2_lebesgue",
+    "refs": [
+      "E:22-38",
+      "E:59-82",
+      "T:41-54"
+    ],
+    "comparison": "逐面板的 (E2) 实积分版本。M 只须容纳 V，重数取该面板的实际阶格计数，结论为原始 schedule C 全费用。",
+    "examples": [
+      "Small.leb_example",
+      "Small.actual_tail_nonempty"
+    ],
+    "test": "重复断点 3、2、2 的平方积分为 51。{7,19} 面板在 M=9 时的 (E2) 真积分为 64/243，L=3、M=3 的两种原生截断都为 4/27。另有 p=10000019 的实际尾部单点。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.T_iff_integral",
+    "refs": [
+      "E:22-38",
+      "E:55-55",
+      "T:41-54"
+    ],
+    "comparison": "等价。使用真实 Lebesgue 积分的全部有限 M 非严格界与 T 的逐个有限面板严格界双向等价。没有把上确界改成严格界。",
+    "examples": [
+      "Small.leb_example",
+      "Small.actual_tail_nonempty"
+    ],
+    "test": "重复断点 3、2、2 的平方积分为 51。{7,19} 面板在 M=9 时的 (E2) 真积分为 64/243，L=3、M=3 的两种原生截断都为 4/27。另有 p=10000019 的实际尾部单点。"
+  },
+  {
+    "goal": "F6",
+    "name": "cutoff_iff_limit",
+    "refs": [
+      "E:50-55",
+      "Y:34-40"
+    ],
+    "comparison": "通用实分析步骤。对单调实序列，全部 M≥1 的弱上界等价于存在满足该界的有限实极限。若上确界为无穷大，两侧均为假。",
+    "examples": [
+      "Small.limit_both",
+      "Small.leb_example"
+    ],
+    "test": "在 {7,19} 上，(E2)、(E3)、(Y3) 三个序列的实极限都是 64/243。原生下限 L=3 时，(E3) 不存在 ≤4/27 的实极限。实例未声称解决原门槛下的无穷估计。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.E3_limit",
+    "refs": [
+      "E:40-55"
+    ],
+    "comparison": "等价。将有限截断的界写为原文的实极限形式，存在量词是为了排除无穷上确界。证明使用已证的 E3_mono 与 E1_nonneg。",
+    "examples": [
+      "Small.limit_both",
+      "Small.leb_example"
+    ],
+    "test": "在 {7,19} 上，(E2)、(E3)、(Y3) 三个序列的实极限都是 64/243。原生下限 L=3 时，(E3) 不存在 ≤4/27 的实极限。实例未声称解决原门槛下的无穷估计。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.E3_limit_panel",
+    "refs": [
+      "E:40-55",
+      "E:84-106"
+    ],
+    "comparison": "有限版本。任意面板的正系数截断从某处起恒等于所有有序对上的几何平均包络。没有在异阶情形将包络误当作原始费用。",
+    "examples": [
+      "Small.limit_both",
+      "Small.leb_example"
+    ],
+    "test": "在 {7,19} 上，(E2)、(E3)、(Y3) 三个序列的实极限都是 64/243。原生下限 L=3 时，(E3) 不存在 ≤4/27 的实极限。实例未声称解决原门槛下的无穷估计。"
+  },
+  {
+    "goal": "F6",
+    "name": "E2_Y3",
+    "refs": [
+      "E:22-38",
+      "Y:34-47"
+    ],
+    "comparison": "以任意下限 L 和共同阶截断 M 逐个比较原生 (E2)、(Y3)，证明两者相同。没有另加假设。",
+    "examples": [
+      "Small.limit_both",
+      "Small.leb_example"
+    ],
+    "test": "在 {7,19} 上，(E2)、(E3)、(Y3) 三个序列的实极限都是 64/243。原生下限 L=3 时，(E3) 不存在 ≤4/27 的实极限。实例未声称解决原门槛下的无穷估计。"
+  },
+  {
+    "goal": "F6",
+    "name": "E2_Y3_panel",
+    "refs": [
+      "E:22-38",
+      "Y:34-47",
+      "T:41-54"
+    ],
+    "comparison": "任意固定有限面板用自己的实际重数，(E2) 的实积分和 (Y3) 的正系数配对在 M 足够大后均恒等于原 (9) 费用。",
+    "examples": [
+      "Small.limit_both",
+      "Small.leb_example"
+    ],
+    "test": "在 {7,19} 上，(E2)、(E3)、(Y3) 三个序列的实极限都是 64/243。原生下限 L=3 时，(E3) 不存在 ≤4/27 的实极限。实例未声称解决原门槛下的无穷估计。"
+  },
+  {
+    "goal": "F6",
+    "name": "T_iff_limits",
+    "refs": [
+      "E:22-38",
+      "E:55-55",
+      "Y:34-47",
+      "T:41-54"
+    ],
+    "comparison": "等价。存在同一个 l≤11/250，使两种完整有限截断均收敛至 l。利用 (Y3) 的单调性和逐 M 的恒等式，保留所有自配对及严格的逐面板 T。",
+    "examples": [
+      "Small.limit_both",
+      "Small.leb_example"
+    ],
+    "test": "在 {7,19} 上，(E2)、(E3)、(Y3) 三个序列的实极限都是 64/243。原生下限 L=3 时，(E3) 不存在 ≤4/27 的实极限。实例未声称解决原门槛下的无穷估计。"
   },
   {
     "goal": "F7",
