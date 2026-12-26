@@ -1039,3 +1039,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 区分多数的显式超半增量与每颗共同投影预算。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-53
+Lane / sub-task / target: A / 增长进程上的显式多数 / P196 与 (N)
+Headline (one sentence): 原生 S 对每个合格 d 均有有效的超半多数界，加入这一项仍不能区分同阶正反表。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): (Q1) 下 (Q2) 成立。P196 进程中 V=log X≥10^240 时，每个 S(X,d) 至少 99.99% 的标号同时有 min(h,g)>p^(1/2+10^−200)、D>p^(2/3+10^−200)。相对表在各自充分晚的 (Q1) 上也通过。
+Hypotheses / conditions (verbatim): 原生全体惰性素数。计数上界只需 d 奇且 (Q1)。换算 S 比例另用 P193、P195 的 X,Q,d 和非例外条件。起点对原生有效，对相对表可未有效化。无 targets 限制。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。GROWTH §2、P195；P-WALL-15、35 (R13)、42、47、50、52。
+Proof location (section numbers of this report): MAJORITY.md §§1–5、7。
+Most fragile step: 取不含最大素因子的除数或补除数。以最大素因子作上筛变量，以子集中的另一因子作区间标记；在固定 k 下取小，再以 2^s 倾斜。
+Numerical checks done (what, code location, result): code/majority.py 有理数夹 γ、核全部常数。5115 个子集，50 个固定项数。另 16 颗经阶 p−1 证素的 601 位二进制素数逐除数核 (Q3)，两个区间均用到补除数。
+What this does NOT show: 任意多数不等于固定幂密度一。没有给出 P196 所需的 .7734。
+Inputs still missing for the target: 在大阶必要性上，超出本基线的是指定幂或要求同一幂的例外趋零。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 把此计数的幂节省折算为临界处的纯总量测试。
+=== END CARD ===
+```
