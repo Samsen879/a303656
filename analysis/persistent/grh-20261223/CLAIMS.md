@@ -847,3 +847,21 @@ Inputs still missing for the target: 原生素数对全部允许检验的一致�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 把此一次和在精确 Kummer 分裂函数上展开，区分标准零点误差与所缺抵消。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-48
+Lane / sub-task / target: A / 一阶分裂误差的中心化 / N-COND
+Headline (one sentence): 在单候选窗口把有界权求和精确化成 (190)，主项的两阶联合分布给出 (191)–(193)。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (188)–(190) 对任意奇数 M≥3、任意算术权成立。(191) 的主项由 (192) 的正系数共同阶质量支配。(193) 对任意 x>0 成立。
+Hypotheses / conditions (verbatim): Θ 如 SPLIT §1，轴序 9、25。对 (191) 要求 M≥2^37、D>300001，0≤W≤d_D S_D(t)(1+(41/16)D^(−1/3)(il)^(2/3))，其余形状 W=0。t 为 (183) 有限支撑非负检验。无 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03 的次数计算与定义、P-GRH-13 的初等 Euler 乘积、P-GRH-40、42、47。未用零点上界。
+Proof location (section numbers of this report): CENTERING.md §§1–2。
+Most fragile step: 即使 C 与 D 不互素也在各自的商上反演。独立性只用于主项中循环群的精确计数。
+Numerical checks done (what, code location, result): code/centering.py 检查 1555 个模数、56251 组两阶；code/mainterm.py 的 constants 核有理界。
+What this does NOT show: (190) 的带符号误差需额外抵消。没有逐真素数假设秩分布等于 (189)。
+Inputs still missing for the target: 计算主项的共同阶范数，再对 (190) 求统一上界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用作用在二维端点函数上的正算子保留 (192) 的对数分母。
+=== END CARD ===
