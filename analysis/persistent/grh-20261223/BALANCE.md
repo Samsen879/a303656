@@ -145,3 +145,179 @@ $$
 $$
 
 **检查。** 在本文目录运行 `python3 -I -B -S code/balance.py`。端点按 $10^{-6}$ 为单位有理核对。6155 颗真实标签的 22210 个 $d$ 核实 $e$ 的整除性和 $q\nmid AB$ 时的 $v$ 限制。以 $Q=4001/4000$ 缩放，只检验 §1.3 的因子代数，24 组合成 $M=nAB$ 满足乘积空档，$B$ 含六个相同大素数。1008 行中直接项 696，$q\mid A$ 时不补与补一颗分别 108、12，$q\nmid AB$ 时不补、补一颗、补两颗分别 168、12、12。大素数选成 $k2^{40}+1<2^{80}$，$k$ 奇，实测模该数 $3^{k2^{39}}=-1$，故它的每个素因子都大于 $2^{40}$，只能是素数。缩放面板不主张 $X$ 为 2 的幂、$2M+1$ 为素数、$\tau(M)\le T$ 或给出真实阶。
+
+## 2. 两个方向用不同的小素因子权（P-GRH-11 · CONDITIONAL）
+
+假设仍是开头逐字列出的 $\mathrm{GRH}_{9,25}$。取
+$$
+ L=\log V\ge100000,\quad c=8^{1/4},\quad \gamma=2c-3/4,\qquad
+ \Delta=\frac{V^{1/\gamma}}{e^{160} L^6},\quad R=e^{64\Delta},\quad
+ \mathcal B_j=\{X^{0.115}< A\le X^{1/5}e^\Delta\}.
+$$
+在 (12) 的原历史下，有
+$$
+ \boxed{\qquad
+ {\cal N}\left(\bigcup_{j:\,\log V\ge100000}\mathcal B_j\right)
+               <2\cdot10^{-14}. \qquad}                         \tag{33}
+$$
+特别有 $\Delta\ge V^{19/50}$。相比 [P230 (D7)](../n-tail-20261213/FIFTH.md) 的增量指数 $1/4-1/k$，这里超出 $1/5$ 的带更宽。仍有 $\Delta/V\to0$，所以未证明额外覆盖任何固定正幂。新步骤在于 §1 的窄比例、从 $H$ 除去六颗大素数后做互补配对，以及在两种计数之间分配 inflation。
+
+### 2.1 范围与两个代价
+
+有 $1.68<c<1.682,\ 2.61<\gamma<2.614$。因此
+$$
+  V^{0.38}\le \Delta\le V^{0.39},\qquad
+  10^4\log Q\le \Delta,\qquad 10^6\Delta\le V .
+$$
+第一条下界用 $(1/2.614-0.38)L>160+6\log L$，在左端成立，此后左减右递增。另两条用 $\log Q=10^7\log(1+V)\le2\cdot10^7 L$，代入左端后同样成立。
+
+由 (28)，只需在 $\mathcal B_j$ 内处理 (27)。此时 (29) 成立，且可对 (27) 前两行放宽到 $Q'=e^\Delta$（因子禁区缩小），故由 [P229 (D3)–(D4)](../n-tail-20261213/FIFTH.md) 在 $Q'\le X^{1/10000}$、$X^{1/5}(Q')^{-3}< A\le X^{1/5} Q'$ 时的结论，有
+$$
+   a_0<e^{8\Delta},\qquad
+   X^{1/10}e^{-28\Delta}< l_i\le X^{1/10}e^{13\Delta}.
+$$
+这里保留 (29) 中更强的 $b_0<Q,\ l_1/l_2<Q^{201}$。两种分解的两颗最大素因子相同，因为 $X^{0.089}>R>e^{8\Delta}$。对满足这两个区间和 $1\le l_1/l_2<Q^{201}$ 的**所有**素数对（允许相等），记
+$$
+       \Lambda=\sum\frac1{(l_1-1)(l_2-1)}
+               \le e^{25}\frac{\Delta\log Q}{V^2}.                \tag{34}
+$$
+事实上每个二倍段 $(2^m,2^{m+1}]$ 内这些素数的对数均大于 $0.09V$，其乘积整除 $\binom{2^{m+1}}{2^m}\le2^{2^{m+1}}$，所以 $1/(l-1)$ 之和小于 $16/V$。$l_2$ 涉及的段数不超过 $64\Delta$，给定它后 $l_1$ 至多 $300\log Q$ 段。最后用 $16^2\cdot64\cdot300<e^{25}$。
+
+定义强乘性权 $F,G$，即每个不同素因子只取一次。这里 $F$ 是函数，与 GRH.md 的前缀集合无关。
+$$
+\begin{array}{c|ccc}
+ &\ell\le Q& Q<\ell\le R & \ell>R\\\hline
+ F(\ell)&3&c&2\\
+ G(\ell)&1&2c&2
+\end{array}
+$$
+因 $M=B f$ 且 $B$ 在 $Q$ 以上只有六个因子（计重数），
+$$
+ I(M)\le 2^{\omega(M)}
+      \le 3 F(M)^{3/4}G(f)^{1/4}.
+$$
+中间一段用 $c^3(2c)=16$，最小一段用 $3^3\ge16$。缺在 $f$ 外的至多六个大因子只需补 $2^{6/4}<3$。
+
+令 $U=f/\sqrt H$。由 $M\le X,\ B>\sqrt{AX}/Q$ 有 $U^2=MA/B^2<Q^2$，且 $A>Q^2$。对 $z_p\ne0$ 用 P20 (T1)，$Hf>300^3$，得
+$$
+ H\mu(F_p)\le\min(1,(41/20)U^{-2/3}+4/A)\le7U^{-1/2}.
+$$
+对余集中任意子集 $\mathcal S$，由此及 Hölder 得
+$$
+ \begin{split}
+ \sum_{\mathcal S}\kappa_q I(r)\mu(F_p)
+ &\le28 \mathfrak C^{3/4}\mathfrak H^{1/4},\\
+ \mathfrak C&=\sum_{\mathcal S} F(M) A/M,\qquad
+ \mathfrak H=\sum_{\mathcal S} G(f)/f^2 .
+ \end{split}                                                       \tag{35}
+$$
+用到 $H^{-1}U^{-1/2}=H^{-3/4}f^{-1/2}$。这里不以整线代替非零交点，也不对零目标使用 (35)。
+
+### 2.2 仅为互补配对排除两类小素因子过多的项
+
+置 $N_0=H/(t_1\cdots t_6)=n b_0/C$，$n=(h,g)$。这是整数，且
+$$
+ N_0\le X^{1/5}Q^{15/2}\le X^{1/5} e^\Delta ,
+$$
+由 $n\le\sqrt X Q^2/A^{3/2}$ 及 $A>X^{1/5}Q^{-3}$ 得到。记 $\operatorname{rad}_z(m)$ 为 $m$ 中所有 $\le z$ 的不同素因子之积。先去掉
+$$
+ \operatorname{rad}_Q(N_0)>e^\Delta
+       \quad\text{或}\quad
+ \operatorname{rad}_R(N_0)>X^{0.001}.                             \tag{36}
+$$
+各自取 $(z,Y)=(Q,e^\Delta)$ 和 $(R,X^{0.001})$。因为 $z<Y^{1/2}$，按任意顺序乘素因子至首超 $Y^{1/2}$，得到 $Y^{1/2}<d\le Y$，$d\mid H$，平方自由。这里 $A^2d\le X^{0.401}e^{2\Delta}\le\sqrt X/P^2$。用 P-GRH-05 (12a) 所列 $(Ad,A,1),(Ad,1,A)$ 的两族 Dedekind zeta 的 GRH，以及 $I(M)\le T$，每类按 (8a) 的平方费用至多
+$$
+ \frac{16 T e P}{3V}
+       \sum_{\substack{d>Y^{1/2},\ d\text{ 平方自由}\\P^+(d)\le z}}\frac1{\varphi(d)}
+ \le \frac{16T eP}{3V}\ e^{4+4e}(1+\log z)
+                          \exp\{-\log Y/(2\log z)\}
+ \le V^{-5}.
+$$
+中间用 $d^{1/\log z}$ 和 [P228 (D1) 证明](../n-tail-20261213/FIFTH.md) 中的 $\prod_{\ell\le z}(1-1/\ell)^{-1}\le e^4(1+\log z)$、$\sum_{\ell\le z}\log\ell/(\ell-1)\le4\log z$ 及凸性。末步两种指数损失至少分别为 $V^{0.38}/(4\cdot10^7 L)$、$V^{0.61}/128000$，均大于 $10^8L$，而 $\log T<2\cdot10^6L$。以下 $\mathcal S$ 取 (27) 与 $\mathcal B_j$ 交集中扣除 (36) 的部分。
+
+### 2.3 分裂一侧
+
+对平方自由的 $d$ 置 $b(d)=\prod_{\ell\mid d}(F(\ell)-1)$，其它整数上置零，空积为 1。则
+$$
+             F(N_0)\le4\sum_{\substack{d\mid N_0\\
+                    d\le X^{1/10}e^{-4\Delta}}}b(d).             \tag{37}
+$$
+若 $N_0$ 中没有大于 $R$ 的素因子，则由排除 (36) 后的第二个界，支撑上的约数全部可取，直接展开即可。否则去掉一颗 $s>R$ 的全部幂，只损失因子 2。对剩余大于 $Q$ 的不同素因子乘积 $D_1$，至少一半的 $b$ 质量来自 $d_1\mid D_1,\ d_1\le\sqrt{D_1}$。事实上归一化展开相当于独立取素数，概率 $(F(\ell)-1)/F(\ell)\le1/2$。用同一组独立 $[0,1]$ 均匀变量还可生成概率 $1/2$ 的子集，前者包含于后者，后者的全体约数互补配对即得。对 $\le Q$ 的素数不作限制。留下的每个约数至多
+$$
+ e^\Delta\sqrt{N_0/s}
+      \le X^{1/10}e^{(1+1/2-32)\Delta}.
+$$
+这就证明 (37)。只对 $Q$ 以上使用不超过一半的选取概率。
+
+记 $J(z)=\prod_{\ell\le z}(1-1/\ell)^{-1}$，乘积均按素数。下界 $J(z)\ge\log z$ 由展开包含所有 $m\le z$ 的 $1/m$ 得到。对 $z\ge2$ 上界仍为 $e^4(1+\log z)$。因 $c-1<1$，在 Euler 因子中使用 $1+(c-1)/(\ell-1)\le(1-1/\ell)^{-(c-1)}\exp(1/(\ell(\ell-1)))$，由 $\log(1+u)\le u$ 及 $-\log(1-x)\ge x$ 即得。故
+$$
+ \sum_{d\le X}\frac{b(d)}{\varphi(d)}
+  \le e J(Q)^2 J(R)^{c-1}\frac{J(X)}{J(R)}
+  \le e^{40}(\log Q)^2 P\Delta^{c-2}.                             \tag{38}
+$$
+对 $a_0$ 用 $1+b\ell/(\ell-1)^2\le(1-1/\ell)^{-b}\exp(b/(\ell(\ell-1)))$（$b\ge1$，参见 P-GRH-05 §2.2），故
+$$
+ \sum_{a_0\le e^{8\Delta}}\frac{F(a_0)}{\varphi(a_0)}
+       \le e^3 J(Q)^3 J(R)^c
+       \le e^{50}(\log Q)^3\Delta^c .
+$$
+两处乘积多取的小素数因子均大于 1，且 $\sum_{m\ge2}1/(m(m-1))=1$。用 $\varphi(xy)\ge\varphi(x)\varphi(y)$、$F(xy)\le F(x)F(y)$，得合格的 $A$ 满足
+$$
+       \sum_A F(A)/\varphi(A)
+              \le4\Lambda e^{50}(\log Q)^3\Delta^c .             \tag{39}
+$$
+
+最后 $F(M)\le2^6 F(A)F(N_0)$，$A^2d\le\sqrt X e^{-2\Delta}\le\sqrt X/P^2$。按 $A,d$ 用 P-GRH-05 (12a) 中 $(Ad,A,1),(Ad,1,A)$ 的两族 Dedekind zeta 的 GRH，$d\mid H=M/A$ 不需与 $A$ 互素。由 $M>X/2$ 和 (34)、(37)–(39)，
+$$
+ \mathfrak C \le
+      \frac{2^{10}}{V}\left(\sum_A \frac{F(A)}{\varphi(A)}\right)
+                 \left(\sum_{d\le X}\frac{b(d)}{\varphi(d)}\right)
+       \le e^{140}\frac{(\log Q)^6\Delta^{2c-1}}{V^2}.           \tag{40}
+$$
+
+### 2.4 高度一侧
+
+本小节不用 GRH。固定 $f$ 时所有可能的 $p$ 均整除 $(9^f-1)(25^f-1)$，故个数小于 $6 f/V$。又有
+$$
+ X^{2/5}e^{-2\Delta}< f\le X^{2/5}e^{3\Delta},\qquad
+ l_1l_2\mid f ,
+$$
+由 $f=M/B=nA/C$、$C<Q<l_2$、(27) 和 $\mathcal B_j$ 得到。对固定 $l_1,l_2$ 写 $f=l_1l_2 m$。于是 $G(f)\le4G(m)$，$m$ 落在对数长度 $5\Delta$ 的区间 $(u,w]\subset(0,X]$。
+
+令 $b=2c$，逐素数幂有
+$$
+ G(m)\le\sum_{\substack{s\mid m,\ s\text{ 平方自由}\\P^+(s)\le R}}
+                   (b-2)^{\omega(s)}\tau(m/s).
+$$
+约定 $P^+(1)=1$。对 $\ell\le R$ 的幂次 $k\ge1$，右侧局部项为 $k+1+(b-2)k\ge b$。对固定 $s$ 展开 $m/s=ij$，固定 $i\le X$ 时，允许的 $j$ 的倒数和至多 $1+5\Delta$，由首项加积分得到。因而
+$$
+ \sum_{u<m\le w}\frac{G(m)}m
+ \le (1+5\Delta)P\,J(R)^{b-2}
+ \le e^{20} P\Delta^{b-1}.
+$$
+这里用 $1+(b-2)/\ell\le(1-1/\ell)^{-(b-2)}$。故
+$$
+ \mathfrak H\le \frac{24}V\Lambda\,e^{20}P\Delta^{2c-1}
+         \le e^{60}\frac{(\log Q)\Delta^{2c}}{V^2}.               \tag{41}
+$$
+短阶两处都用全数的 $G(f)$，没有按不同 $A$ 重复收费。
+
+### 2.5 总和
+
+合并 (35)、(40)、(41)，平方费用的第一矩上界为
+$$
+ e^{140} \frac{(\log Q)^6\Delta^{2c-3/4}}{V^2}
+       \le \frac{e^{-160}}{V(\log V)^9}.
+$$
+最后用 $\log Q\le2\cdot10^7 L$、$140+6\log(2\cdot10^7)-160\cdot2.61<-160$ 和 $6-6\cdot2.61<-9$。$c$ 的取法使两次计数对中间素数的幂成本相配，(35) 则对所有 $U$ 同时成立。
+
+(36) 与此项都是逐标签一次 $\mu$ 求和，合并后再按 (8a) 开方。由单调积分
+$$
+ \sum_{\log V\ge100000}\left(2V^{-5}+
+                         \frac{e^{-160}}{V(\log V)^9}\right)
+ \le 8(e^{100000}-1)^{-4}
+               +\frac{e^{-160}}{4\cdot99999^8}<10^{-60}.
+$$
+这里 $V$ 的步长为 $\log2>1/2$。与 (28) 用原历史的三角不等式即证 (33)。
+
+**检查。** 本目录运行 `python3 -I -B -S code/interpolate.py`。所有数值上界用有理比较和 P-GRH-05 的对数余项。对 500 个抽出的素因子支撑作互补约数检验，470 个须先去掉一颗大素数，检验带偏权的 37945 项。另用 10868 颗实际惰性素数核第四次幂权的分配（将两处阈值缩至 7 和 47，限定 $B$ 的对应因子条件），用奇数 $m<9000$ 的 4500 例核 (41) 用到的局部卷积。真实大窗结论来自 (34)–(41)，没有把小样本作分布假设。

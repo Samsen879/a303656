@@ -181,3 +181,21 @@ Inputs still missing for the target: (27) 本身，超出 Z 的大指标及桥�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 以不同小素数权合并短阶乘积上界和分裂计数。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-11
+Lane / sub-task / target: A / 原 (12) 越过 1/5 的区间 / N-COND
+Headline (one sentence): 互补约数和两种 inflation 权使可控上限越过 X^(1/5) 至少一个 exp((log X)^0.38) 因子。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): BALANCE (33)。令 V=log X，L=log V≥100000，γ=2·8^(1/4)−3/4，Δ=V^(1/γ)/(e^160 L^6)，所有这样的窗中 X^0.115<A≤X^0.2 exp(Δ) 合并范数 <2·10^−14，对每个有限面板、所有 parity 和固定 targets、同一全体历史成立。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、05、10。746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P20、P228–229。
+Proof location (section numbers of this report): BALANCE.md §§2.1–2.5。
+Most fragile step: 补集法 (37) 仅用于 Q 以上的素因子，B 的六颗大因子逐重剔除。两个不同的权用精确 3/4、1/4 合并。
+Numerical checks done (what, code location, result): code/interpolate.py，常数、37945 个约数项、10868 个真实权重和 4500 次卷积 PASS。
+What this does NOT show: 不能把额外的 log 增量换成固定正幂，未证 T。
+Inputs still missing for the target: (27) 剩下的非零区间及更大指标、桥段。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 为很大的半指数比较共同分裂模数、短阶和 q 三种信息。
+=== END CARD ===
