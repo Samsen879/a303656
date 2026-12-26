@@ -7121,3 +7121,189 @@ $V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断�
 F5 与 P1 的直接合成。大截断的 OldCertificate 与 TailCondition 均为显式前提，前者取统一覆盖所有相关完整历史的版本。
 
 实例见 `AC.Small.restricted_tail`、`AC.Small.composeQ`。
+
+## F7 · `AC.IntCRT.unique_class`
+
+[`A303656lean/SquareCRT.lean` L58](A303656lean/SquareCRT.lean#L58)
+
+```lean
+theorem unique_class (V : Panel) (z : Lifts) :
+    ∃! c : ZMod (modulus V), ∀ n : ℤ, (n : ZMod (modulus V)) = c ↔
+      ∀ p ∈ V, (n : ZMod (p.val^2)) = z p
+```
+
+```text
+AC.IntCRT.unique_class : ∀ (V : AC.Panel) (z : AC.IntCRT.Lifts), ∃! c, ∀ (n : ℤ), ↑n = c ↔ ∀ p ∈ V, ↑n = z p
+```
+
+[`analysis/wave3/R4/card.md` L16–16](../../../analysis/wave3/R4/card.md#L16-L16)
+
+~~~~text
+| **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
+~~~~
+
+给出唯一剩余类，覆盖每个整数代表，含负整数。模数是面板中 p² 的乘积，crtRep 是小于模数的非负代表。不同性由有限集和 IP 的值相同即相等保证。
+
+实例见 `AC.Small.crt_numbers`。
+
+## F7 · `AC.IntCRT.obstruction_iff`
+
+[`A303656lean/IntegerCRT.lean` L25](A303656lean/IntegerCRT.lean#L25)
+
+```lean
+theorem obstruction_iff (p : IP) (z : Lifts) {n : ℤ}
+    (hn : (n : ZMod (p.val^2)) = z p) (x y : ℕ) :
+    obstructs p z x y ↔ Exact p.val 1 (residual n x y)
+```
+
+```text
+AC.IntCRT.obstruction_iff : ∀ (p : AC.IP) (z : AC.IntCRT.Lifts) {n : ℤ},
+  ↑n = z p → ∀ (x y : ℕ), AC.IntCRT.obstructs p z x y ↔ AC.Local.Exact (↑p) 1 (AC.IntCRT.residual n x y)
+```
+
+[`analysis/wave3/R4/card.md` L16–16](../../../analysis/wave3/R4/card.md#L16-L16)
+
+~~~~text
+| **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
+~~~~
+
+精确赋值 1 对模 p² 代表元的选择不变。使用有符号整数残差及原始幂，不用 eventual powers。
+
+实例见 `AC.Small.crt_numbers`、`AC.Small.integer_pair_at_7604`。
+
+## F7 · `AC.IntCRT.integer_point`
+
+[`A303656lean/IntegerCRT.lean` L37](A303656lean/IntegerCRT.lean#L37)
+
+```lean
+theorem integer_point {V : Panel} {z : Lifts} {n : ℤ}
+    (hn : (n : ZMod (modulus V)) = crtRep V z) {x y : ℕ}
+    (ho : ∃ p ∈ V, obstructs p z x y) :
+    ∀ a b : ℤ, n ≠ a^2 + b^2 + 3^x + 5^y
+```
+
+```text
+@AC.IntCRT.integer_point : ∀ {V : AC.Panel} {z : AC.IntCRT.Lifts} {n : ℤ},
+  ↑n = ↑(AC.IntCRT.crtRep V z) →
+    ∀ {x y : ℕ}, (∃ p ∈ V, AC.IntCRT.obstructs p z x y) → ∀ (a b : ℤ), n ≠ a ^ 2 + b ^ 2 + 3 ^ x + 5 ^ y
+```
+
+[`analysis/wave3/R4/card.md` L16–16](../../../analysis/wave3/R4/card.md#L16-L16)
+
+~~~~text
+| **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
+~~~~
+
+逐对指数的更强结论。允许有符号的 n、a、b，任一惰性素数已有精确赋值 1 即可。直接由两平方和不可能有奇赋值一并处理所有残差符号。
+
+实例见 `AC.Small.integer_pair_at_7604`。
+
+## F7 · `AC.IntCRT.integer_CRT_for`
+
+[`A303656lean/IntegerCRT.lean` L48](A303656lean/IntegerCRT.lean#L48)
+
+```lean
+theorem integer_CRT_for (V : Panel) (z : Lifts) (S : ℕ → ℕ → Prop)
+    (ho : ∀ x y, S x y → ∃ p ∈ V, obstructs p z x y) :
+    ∃ r : ℕ, r < modulus V ∧ (∀ p ∈ V, (r : ZMod (p.val^2)) = z p) ∧
+      ∀ n : ℤ, (n : ZMod (modulus V)) = r → ∀ x y : ℕ, S x y →
+        ∀ a b : ℤ, n ≠ a^2 + b^2 + 3^x + 5^y
+```
+
+```text
+AC.IntCRT.integer_CRT_for : ∀ (V : AC.Panel) (z : AC.IntCRT.Lifts) (S : ℕ → ℕ → Prop),
+  (∀ (x y : ℕ), S x y → ∃ p ∈ V, AC.IntCRT.obstructs p z x y) →
+    ∃ r < AC.IntCRT.modulus V,
+      (∀ p ∈ V, ↑r = z p) ∧ ∀ (n : ℤ), ↑n = ↑r → ∀ (x y : ℕ), S x y → ∀ (a b : ℤ), n ≠ a ^ 2 + b ^ 2 + 3 ^ x + 5 ^ y
+```
+
+[`analysis/wave3/R4/card.md` L16–16](../../../analysis/wave3/R4/card.md#L16-L16)
+
+~~~~text
+| **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
+~~~~
+
+原推论的参数化加强。任意指数对集合 S 上的假设可推出整条剩余类上这些指数对均不可能表示。取 S 恒真即得全部非负指数的版本。
+
+实例见 `AC.Small.integer_pairs`、`AC.Small.two_obstructions`。
+
+## F7 · `AC.IntCRT.integer_CRT`
+
+[`A303656lean/IntegerCRT.lean` L56](A303656lean/IntegerCRT.lean#L56)
+
+```lean
+theorem integer_CRT (V : Panel) (z : Lifts)
+    (ho : ∀ x y : ℕ, ∃ p ∈ V, obstructs p z x y) :
+    ∀ n : ℕ, 1 < n → n ≡ crtRep V z [MOD modulus V] → exceptional n
+```
+
+```text
+AC.IntCRT.integer_CRT : ∀ (V : AC.Panel) (z : AC.IntCRT.Lifts),
+  (∀ (x y : ℕ), ∃ p ∈ V, AC.IntCRT.obstructs p z x y) →
+    ∀ (n : ℕ), 1 < n → n ≡ AC.IntCRT.crtRep V z [MOD AC.IntCRT.modulus V] → AC.IntCRT.exceptional n
+```
+
+[`analysis/wave3/R4/card.md` L16–16](../../../analysis/wave3/R4/card.md#L16-L16)
+
+~~~~text
+| **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L26–30](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L26-L30)
+
+~~~~text
+**Conjecture (Z.-W. Sun, OEIS A303656).** Every integer `n > 1` can be written
+as `a² + b² + 3^c + 5^d` with `a, b, c, d ≥ 0`.
+
+Let `R(n) = #{(c,d) : n − 3^c − 5^d ≥ 0 is a sum of two squares}` and
+`E = {n > 1 : R(n) = 0}`.
+~~~~
+
+更强。保留对每个非负指数对的全称假设，joint-nonregular 不是从赋值 1 推出整数反例所必需的条件。结论与 Sun 表示的否定相同。
+
+实例见 `AC.Small.crt_numbers`、`AC.Small.integer_pairs`、`AC.Small.two_obstructions`。
+
+## F7 · `AC.IntCRT.genuine_integer_CRT`
+
+[`A303656lean/IntegerCRT.lean` L67](A303656lean/IntegerCRT.lean#L67)
+
+```lean
+theorem genuine_integer_CRT (V : Panel) (z : Lifts)
+    (_hg : ∀ p ∈ V, 5 < p.val ∧ jointNR p)
+    (ho : ∀ x y : ℕ, ∃ p ∈ V, Exact p.val 1 (residual (z p).val x y)) :
+    ∀ n : ℕ, 1 < n → n ≡ crtRep V z [MOD ∏ p ∈ V, p.val^2] →
+      ¬ ∃ a b x y : ℕ, n = a^2 + b^2 + 3^x + 5^y
+```
+
+```text
+AC.IntCRT.genuine_integer_CRT : ∀ (V : AC.Panel) (z : AC.IntCRT.Lifts),
+  (∀ p ∈ V, 5 < ↑p ∧ AC.IntCRT.jointNR p) →
+    (∀ (x y : ℕ), ∃ p ∈ V, AC.Local.Exact (↑p) 1 (AC.IntCRT.residual (↑(z p).val) x y)) →
+      ∀ (n : ℕ), 1 < n → n ≡ AC.IntCRT.crtRep V z [MOD ∏ p ∈ V, ↑p ^ 2] → ¬∃ a b x y, n = a ^ 2 + b ^ 2 + 3 ^ x + 5 ^ y
+```
+
+[`analysis/wave3/R4/card.md` L16–16](../../../analysis/wave3/R4/card.md#L16-L16)
+
+~~~~text
+| **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L26–30](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L26-L30)
+
+~~~~text
+**Conjecture (Z.-W. Sun, OEIS A303656).** Every integer `n > 1` can be written
+as `a² + b² + 3^c + 5^d` with `a, b, c, d ≥ 0`.
+
+Let `R(n) = #{(c,d) : n − 3^c − 5^d ≥ 0 is a sum of two squares}` and
+`E = {n > 1 : R(n) = 0}`.
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L56–56](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L56-L56)
+
+~~~~text
+| Fact | A joint-nonregular prime satisfies `3^{p−1} ≡ 5^{p−1} ≡ 1 (mod p²)`. Only two base-3 Wieferich primes (11 and 1006003) are known below `9.7·10¹⁴`, and neither is base-5 Wieferich, so no joint-nonregular prime is known | Verified for the named primes |
+~~~~
+
+原文的特例，显式保留 genuine joint-nonregular 条件，即模 p² 两个 (p−1) 次幂都等于 1。前一加强版显示此条件在已有全称赋值假设后无需调用。
+
+实例见 `AC.Small.crt_numbers`、`AC.Small.integer_pairs`。

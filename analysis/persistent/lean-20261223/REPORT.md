@@ -1,4 +1,4 @@
-F1–F6 已完成，F7 已证明完整 L2、P1 正向和 (N) ⇒ LP。
+F1–F6 已完成，F7 的 L2、P1 正向和整数 CRT 均已通过编译，正在复核。
 
 ## 已形式化的定理
 
@@ -53,6 +53,8 @@ F1–F6 已完成，F7 已证明完整 L2、P1 正向和 (N) ⇒ LP。
 |`AC.Local.mem_active`、`AC.Local.glue`、`AC.Local.synchronize`、`AC.Local.P1_positive`|R4 L13，ACP REPORT L49、L52|
 |`AC.Local.P1_alternative`、`AC.Local.P1`、`AC.Local.P1_panel`、`AC.Local.N_implies_LP`|R4 L13，ACP REPORT L52、L56–57，DOSSIER L46–54|
 |`AC.Local.tail_implies_LP`|D-CRIT §10、TARGET L41–54、R4 L13 的条件合成|
+|`AC.IntCRT.unique_class`、`AC.IntCRT.obstruction_iff`、`AC.IntCRT.integer_point`、`AC.IntCRT.integer_CRT_for`|R4 L16，整数 CRT 的单点及选定指数集合版本|
+|`AC.IntCRT.integer_CRT`、`AC.IntCRT.genuine_integer_CRT`|R4 L16，DOSSIER L26–30、L56|
 
 ## FINDINGS
 
@@ -66,10 +68,12 @@ F1–F6 已完成，F7 已证明完整 L2、P1 正向和 (N) ⇒ LP。
 
 P1 的真实零值前提与 (N) 的全称前提均未声称有独立证明。非空验证取 q=2⁵·3³·5²·7²·19²·11，活跃面板恰为 {7,19}，对所有输出由 F5 推出 f_q>0。没有证明单 class 逆向。
 
+整数 CRT 假设每个非负指数对都被某个赋值 1 的素数排除。未证明该全称假设或构造 genuine joint-nonregular 素数。实例取 7、19 和 lifts 9、23，得到 7604 mod 17689，排除 (0,0)、(1,0)，并证明 (0,1) 未被这组 lifts 排除。因此实例没有给出整数反例。
+
 ## 复现命令
 
 在本目录按 [TOOLCHAIN.md](TOOLCHAIN.md) 设置环境，运行 `lake build && python3 -I -B code/compare.py --check && python3 -B code/audit.py --check`。
 
 ## 唯一最好的下一步
 
-证明整数 CRT 推论，明确区分局部 valuation 1 的逐对指数障碍与全称覆盖假设。
+完成 profile 对照与从零重新运行的全量公理审计。

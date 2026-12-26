@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 183 个主定理条目，连同实例共检查 264 个不同声明。
+共 189 个主定理条目，连同实例共检查 274 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -2816,6 +2816,112 @@ V={7,19}，由 F5 的非空旧、新面板例子得所有输出为正。
 共用前文实例 `AC.Small.restricted_tail`。
 
 共用前文实例 `AC.Small.composeQ`。
+
+## F7 · `AC.IntCRT.unique_class`
+
+```text
+#print axioms AC.IntCRT.unique_class
+'AC.IntCRT.unique_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 49 取 9、模 361 取 23，合为模 17689 的 7604。
+
+[`AC.Small.crt_numbers`](A303656lean/IntegerExample.lean#L17)
+
+```text
+AC.Small.crt_numbers : AC.IntCRT.modulus AC.Small.both = 17689 ∧
+  AC.IntCRT.crtRep AC.Small.both AC.Small.sampleLifts = 7604 ∧ ∀ (n : ℤ), ↑n = 7604 ↔ ↑n = 9 ∧ ↑n = 23
+#print axioms AC.Small.crt_numbers
+'AC.Small.crt_numbers' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.IntCRT.obstruction_iff`
+
+```text
+#print axioms AC.IntCRT.obstruction_iff
+'AC.IntCRT.obstruction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+n=7604 时两个剩余类各排除一对指数。
+
+共用前文实例 `AC.Small.crt_numbers`。
+
+[`AC.Small.integer_pair_at_7604`](A303656lean/IntegerExample.lean#L56)
+
+```text
+AC.Small.integer_pair_at_7604 : (∀ (a b : ℤ), 7604 ≠ a ^ 2 + b ^ 2 + 3 ^ 0 + 5 ^ 0) ∧
+  ∀ (a b : ℤ), 7604 ≠ a ^ 2 + b ^ 2 + 3 ^ 1 + 5 ^ 0
+#print axioms AC.Small.integer_pair_at_7604
+'AC.Small.integer_pair_at_7604' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.IntCRT.integer_point`
+
+```text
+#print axioms AC.IntCRT.integer_point
+'AC.IntCRT.integer_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+具体验证 n=7604 下的指数对 (0,0)、(1,0)。
+
+共用前文实例 `AC.Small.integer_pair_at_7604`。
+
+## F7 · `AC.IntCRT.integer_CRT_for`
+
+```text
+#print axioms AC.IntCRT.integer_CRT_for
+'AC.IntCRT.integer_CRT_for' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+S={(0,0),(1,0)}，两素数轮流给出障碍。明确证明 (0,1) 没有被这组 lifts 排除。
+
+[`AC.Small.integer_pairs`](A303656lean/IntegerExample.lean#L50)
+
+```text
+AC.Small.integer_pairs : ∃ r < AC.IntCRT.modulus AC.Small.both,
+  (∀ p ∈ AC.Small.both, ↑r = AC.Small.sampleLifts p) ∧
+    ∀ (n : ℤ), ↑n = ↑r → ∀ (x y : ℕ), AC.Small.firstTwo x y → ∀ (a b : ℤ), n ≠ a ^ 2 + b ^ 2 + 3 ^ x + 5 ^ y
+#print axioms AC.Small.integer_pairs
+'AC.Small.integer_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[`AC.Small.two_obstructions`](A303656lean/IntegerExample.lean#L40)
+
+```text
+AC.Small.two_obstructions : (∀ (x y : ℕ),
+    AC.Small.firstTwo x y → ∃ p ∈ AC.Small.both, AC.IntCRT.obstructs p AC.Small.sampleLifts x y) ∧
+  ∀ p ∈ AC.Small.both, ¬AC.IntCRT.obstructs p AC.Small.sampleLifts 0 1
+#print axioms AC.Small.two_obstructions
+'AC.Small.two_obstructions' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.IntCRT.integer_CRT`
+
+```text
+#print axioms AC.IntCRT.integer_CRT
+'AC.IntCRT.integer_CRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+未给出全称覆盖实例，它本身将产生整数反例。非空实例核验同一参数化证明在两个实际指数对上的全部环节。
+
+共用前文实例 `AC.Small.crt_numbers`。
+
+共用前文实例 `AC.Small.integer_pairs`。
+
+共用前文实例 `AC.Small.two_obstructions`。
+
+## F7 · `AC.IntCRT.genuine_integer_CRT`
+
+```text
+#print axioms AC.IntCRT.genuine_integer_CRT
+'AC.IntCRT.genuine_integer_CRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+原文没有给出已知 genuine 素数。实例使用 7 和 19 以及两个指数对，只核验强化版的 CRT 机制。未将其称为 genuine 或全称反例。
+
+共用前文实例 `AC.Small.crt_numbers`。
+
+共用前文实例 `AC.Small.integer_pairs`。
 
 ## F4 · fibrekit 逐项核对
 

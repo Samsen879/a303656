@@ -2345,5 +2345,85 @@
       "Small.composeQ"
     ],
     "test": "使用同一个参数化拼接定理，在截断 7、面板 {7,19} 得到测试模数全部目标的正性。全称假设未验证。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.unique_class",
+    "refs": [
+      "R:16-16"
+    ],
+    "comparison": "给出唯一剩余类，覆盖每个整数代表，含负整数。模数是面板中 p² 的乘积，crtRep 是小于模数的非负代表。不同性由有限集和 IP 的值相同即相等保证。",
+    "examples": [
+      "Small.crt_numbers"
+    ],
+    "test": "模 49 取 9、模 361 取 23，合为模 17689 的 7604。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.obstruction_iff",
+    "refs": [
+      "R:16-16"
+    ],
+    "comparison": "精确赋值 1 对模 p² 代表元的选择不变。使用有符号整数残差及原始幂，不用 eventual powers。",
+    "examples": [
+      "Small.crt_numbers",
+      "Small.integer_pair_at_7604"
+    ],
+    "test": "n=7604 时两个剩余类各排除一对指数。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.integer_point",
+    "refs": [
+      "R:16-16"
+    ],
+    "comparison": "逐对指数的更强结论。允许有符号的 n、a、b，任一惰性素数已有精确赋值 1 即可。直接由两平方和不可能有奇赋值一并处理所有残差符号。",
+    "examples": [
+      "Small.integer_pair_at_7604"
+    ],
+    "test": "具体验证 n=7604 下的指数对 (0,0)、(1,0)。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.integer_CRT_for",
+    "refs": [
+      "R:16-16"
+    ],
+    "comparison": "原推论的参数化加强。任意指数对集合 S 上的假设可推出整条剩余类上这些指数对均不可能表示。取 S 恒真即得全部非负指数的版本。",
+    "examples": [
+      "Small.integer_pairs",
+      "Small.two_obstructions"
+    ],
+    "test": "S={(0,0),(1,0)}，两素数轮流给出障碍。明确证明 (0,1) 没有被这组 lifts 排除。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.integer_CRT",
+    "refs": [
+      "R:16-16",
+      "P:26-30"
+    ],
+    "comparison": "更强。保留对每个非负指数对的全称假设，joint-nonregular 不是从赋值 1 推出整数反例所必需的条件。结论与 Sun 表示的否定相同。",
+    "examples": [
+      "Small.crt_numbers",
+      "Small.integer_pairs",
+      "Small.two_obstructions"
+    ],
+    "test": "未给出全称覆盖实例，它本身将产生整数反例。非空实例核验同一参数化证明在两个实际指数对上的全部环节。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.genuine_integer_CRT",
+    "refs": [
+      "R:16-16",
+      "P:26-30",
+      "P:56-56"
+    ],
+    "comparison": "原文的特例，显式保留 genuine joint-nonregular 条件，即模 p² 两个 (p−1) 次幂都等于 1。前一加强版显示此条件在已有全称赋值假设后无需调用。",
+    "examples": [
+      "Small.crt_numbers",
+      "Small.integer_pairs"
+    ],
+    "test": "原文没有给出已知 genuine 素数。实例使用 7 和 19 以及两个指数对，只核验强化版的 CRT 机制。未将其称为 genuine 或全称反例。"
   }
 ]

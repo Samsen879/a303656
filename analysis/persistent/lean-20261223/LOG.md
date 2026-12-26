@@ -264,3 +264,8 @@
 - 12-26 16:32:48　Lean 单文件核验 `PanelQ.lean` 通过。
 - 16:34　SquareCRT 单文件预检退出码 0。
 - 16:34　F7 的 P1 正向、(N) 到 LP 及带 OldCertificate 与 TailCondition 的合成全部通过。q=4202906400 在 {7,19} 上的所有输出有正支撑。增量审计 183 条，264 个声明。
+- 12-26 16:34:41　Lean 单文件核验 `SquareCRT.lean` 通过。
+- 12-26 16:35:19　Lean 单文件核验 `IntegerCRT.lean` 通过。
+- 12-26 16:35:57　Lean 单文件核验 `IntegerExample.lean` 未通过（3 处），L26:38: error(lean.unknownIdentifier): Unknown identifier `forall_mem_singleton`。
+- 12-26 16:36:03　Lean 单文件核验 `IntegerExample.lean` 通过。
+- 16:37　F7 整数 CRT 的完整证明与实例通过。两素数模平方的类为 7604 mod 17689，只核验两个指定指数对。合并构建 6013 jobs。增量审计 189 条、274 个声明。

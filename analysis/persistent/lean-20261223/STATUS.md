@@ -1,4 +1,4 @@
-F1–F6 DONE。F7 已证明完整 L2、P1 正向和 (N) ⇒ LP。
+F1–F6 DONE。F7 证明均已通过，正在做完整审计和独立数值对照。
 
 |目标|状态|主定理|
 |---|---|---|
@@ -8,5 +8,5 @@ F1–F6 DONE。F7 已证明完整 L2、P1 正向和 (N) ⇒ LP。
 |F4|DONE|AC.IP.periods、AC.IP.fibre_matching、AC.IP.row_class、AC.IP.weight_bound、AC.IP.count_bound、AC.IP.trace_one|
 |F5|DONE|AC.dcrit_phi、AC.dcrit、AC.dcrit_period、AC.extension12、AC.extension14、AC.from_tail|
 |F6|DONE|AC.Energy.T_iff_equal、AC.Positive.plus_implies_T、AC.Ratio.E6、AC.Ratio.T_iff_ratio、AC.Ratio.Y3_finite、AC.Ratio.Y4_finite、AC.Ratio.Y5_panel、AC.Ratio.via_array|
-|F7|PARTIAL（0 sorry，尚余 整数 CRT）|AC.Local.L2_two、AC.Local.beta_inert、AC.Local.L2_three、AC.Local.L2_truncate、AC.Local.L2_truncate_pos、AC.Local.P1、AC.Local.N_implies_LP|
+|F7|PARTIAL（0 sorry，待完整复核）|AC.Local.L2_two、AC.Local.beta_inert、AC.Local.L2_three、AC.Local.L2_truncate、AC.Local.L2_truncate_pos、AC.Local.P1、AC.Local.N_implies_LP、AC.IntCRT.genuine_integer_CRT|
 |F8|NOT STARTED|—|

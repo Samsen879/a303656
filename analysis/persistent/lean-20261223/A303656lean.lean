@@ -114,3 +114,6 @@ public import A303656lean.Glue
 public import A303656lean.Synchronize
 public import A303656lean.P1
 public import A303656lean.PanelQ
+public import A303656lean.SquareCRT
+public import A303656lean.IntegerCRT
+public import A303656lean.IntegerExample
