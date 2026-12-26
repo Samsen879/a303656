@@ -163,3 +163,21 @@ Inputs still missing for the target: 利用原生两阶关系超越所列逐项�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 停止只靠逐模数人数和两条单轴高度的极短阶路线，改查原生同步算术条件。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-10
+Lane / sub-task / target: A / 临界带的 top 与两轴的素因子 / N-COND
+Headline (one sentence): 在确定的余集中，A≤X^0.205 强制两颗彼此接近的大素因子，其余行可从原 (12) 中小代价分出。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): BALANCE (27)–(29)。V=log X≥10^15、X^0.115<A≤X^(9/40)/P，删去 (27) 之外的全部标签，在任意固定 targets、同一原历史下合计范数 <10^−14。余集在 A≤X^0.205 时 l1/l2<Q^201。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、05、07。746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P20、P216、P226–227。
+Proof location (section numbers of this report): BALANCE.md §§1.1–1.4。
+Most fragile step: q|AB 时 e 不能取走 q，q∤AB 时 v/n≤1/q，误差中分解数要计两种 b。
+Numerical checks done (what, code location, result): code/balance.py，仿射边界、22,210 个真实 d 与 1,008 个形式行，六分支全覆盖。
+What this does NOT show: 没有从 (27) 排除 A>X^0.205，也没有得到 T 的原价上界。
+Inputs still missing for the target: (27) 本身，超出 Z 的大指标及桥段。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 以不同小素数权合并短阶乘积上界和分裂计数。
+=== END CARD ===
