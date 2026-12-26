@@ -42,11 +42,15 @@ def merge(tab,src):
     for key,v in src.items():
         tab[key]=tuple(x+y for x,y in zip(tab.get(key,(0,)*len(v)),v))
 
-def check(n,folder):
+def check(n,folder,stop=None):
     s=0;bands={};cells={};diag={};ordered=0
     profile=list(csv.DictReader(open(folder/f'profile{n}.csv')))
     assert len(profile)==len(cuts)-1
     files=sorted(folder.glob(f'fee{n}_*_*.csv'),key=lambda x:int(x.stem.split('_')[1]))
+    if stop is None:stop=len(profile)
+    assert stop in (1,2,3,8,14,len(profile))
+    bins=set(band(int(r['q_min'])) for r in profile[:stop])
+    files=[x for x in files if int(x.stem.split('_')[1])<stop]
     for path in files:
         _,first,last=path.stem.split('_');i=int(first);j=int(last)
         assert i==s and i<j<=len(profile)
@@ -59,7 +63,7 @@ def check(n,folder):
             ordered+=terms
         merge(bands,b);merge(cells,t);merge(diag,d)
         s=j
-    assert s==len(profile)
+    assert s==stop
     assert total(cells)[0]==ordered
     _,_,t,d=read('code/receipts/dyad.csv')
     if n>=5:
@@ -68,11 +72,11 @@ def check(n,folder):
     else:assert n==2
     for v,ref in ((cells,t),(diag,d)):
         old={k:a for k,a in v.items() if max(k[1:])<=8}
-        assert old.keys()==ref.keys()
+        assert old.keys()=={k for k in ref if k[0] in bins}
         for key,(m,u,z) in old.items():
             count,a,b=ref[key]
             assert m==count and u<=b and a<=z,(key,m,count)
-    print('slices',len(files),'all checked, F plus two extras checked by cell and by diagonal')
+    print('slices',len(files),'end',stop,'of',len(profile),'F with extras checked by cell and diagonal for these bands')
     print('labels',total(diag)[0],'groups',sum(v[0] for v in bands.values()),'ordered',ordered)
     print('all bounds in units of 1e-18. Cross terms count both orientations.')
     def ends(t):return [int(t[1]*10**18),ceil(t[2]*10**18)]
@@ -92,11 +96,11 @@ def check(n,folder):
     assert tuple(u+v for u,v in zip(cross,inner))==extra
     print('F',*ends(f),'new',*ends(extra),'cross',*ends(cross),'inner',*ends(inner))
     print('Y',*ends(total(cells)),'diagonal',*ends(total(diag)))
-    print('remaining W5 safe',38818519988250877-ends(extra)[1])
+    if stop==len(profile):print('remaining W5 safe',38818519988250877-ends(extra)[1])
     for k in range(6):
         print('band',k,*ends(total(cells,lambda x:x[0]==k)),*ends(total(cells,lambda x:x[0]==k and x[2]>8)))
     print('bin and band increments in units of 1e-9 (rounded)')
     for j in range(9,16):
         if total(diag,lambda x:x[1]==j)[0]:
             print(j,*[round(total(cells,lambda x:x[2]==j and x[0]==k)[1]*10**9) for k in range(6)])
-if __name__=='__main__':check(int(sys.argv[1]),Path(sys.argv[2]))
+if __name__=='__main__':check(int(sys.argv[1]),Path(sys.argv[2]),int(sys.argv[3]) if len(sys.argv)>3 else None)
