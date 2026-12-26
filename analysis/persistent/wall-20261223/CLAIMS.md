@@ -419,3 +419,43 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 构造在全部改变处仍有固定正幂阶的覆盖。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-22
+Lane / sub-task / target: A / (N) 的逐颗保阶反模型 / P196 与 (N)
+Headline (one sentence): 真实光滑窗内存在两阶逐颗超过 p^.037、准确阶高度极小且覆盖全环面的局部底数表。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 固定前缀与 B₀≥5，充分大 64|r，X=2^(100r^16)。只改 I⊂S(X,1) 的 ≤X^.1201 颗，保留二次特征及 ℓ≤B₀ 的 primary 分量。每个改处及每个本原 ‖W‖∞≤2^(r/512) 的积幂平方阶 >p^.037。任一本原 W、e≥1 的新增准确阶对数和 ≤2^(−r/1024)‖W‖∞φ(e)。四类非零 fibre 至多两点，c=01 至多一点。存在固定 targets 覆盖整个共同环面，并有 (L5) 的全公共幂次数限制。
+Hypotheses / conditions (verbatim): 全部素数真实，未改处用 3,5，改处由一对局部非零剩余同时定义四类全部 fibres，允许局部底数不同于原生 3,5。不要求在改处以外有逐颗正幂下界。起点对 B₀ 未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P55、TORUS §2、dossier §3，P-WALL-09、10、21。
+Proof location (section numbers of this report): SUPPLY.md §§1–3，SELECT.md §§1–5。
+Most fragile step: 两组分别删除短方向，所删的标量线还须用同一组的更少素因子补回，并防止准确阶与公共幂投影集中。
+Numerical checks done (what, code location, result): code/supply.py 有理积分和组合检查。code/select_cover.py 以 128 个互异惰性素数覆盖 1001² 全部点，另核方向和投影计数，巨型参数仅查常数。
+What this does NOT show: 不证明原生 (N) 为假，不推出原生 (N) 蕴涵某个大阶命题。没有把可变局部底数当成真正的小整数 3,5。
+Inputs still missing for the target: 若要排除此相对模型，须加入能识别薄例外的额外信息。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 检验哪些稀疏的原生整除或投影条件能排除构造。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-23
+Lane / sub-task / target: A / 逐颗保阶反模型的缩尺证书 / P196 与 (N)
+Headline (one sentence): 真实窗口内的 128 个局部标签以逐颗正幂阶覆盖 1001² 个点。
+Claim type: FINITE COMPUTATION
+Polarity: NEGATIVE
+Exact statement(s): X=10^9，M=1001，c=01，128 颗 p 的原阶均 >p^.49，替换后 h=g=D>p^.037，全部 1002001 点命中，顺序删至 98 颗每颗都有独占点。
+Hypotheses / conditions (verbatim): 真实惰性 p，p≡47 mod 60，p≡1 mod 1001，S 内，底数及 targets 按 select.csv 固定。缩尺补表放宽方向互异。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。fibrekit，P-WALL-08、22。
+Proof location (section numbers of this report): SELECT.md §6。
+Most fragile step: 检测共同 M 上无非零差碰撞，核查每个末位块和删冗后独占点。
+Numerical checks done (what, code location, result): code/select_cover.py，13010 个 terminal blocks、2880 个方向准确阶、16 个幂聚合、1939 个补表分组。摘要 ac2a49551ad516371171103cdc1cfaf648eef33f7b1d97b08dfb8ca1b0b6a2ee。
+What this does NOT show: 非原生覆盖，不替代 (L2)、(L5) 的大参数证明。
+Inputs still missing for the target: 无，有限证书完成。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 将此表与 P-WALL-08 的两种模型并列。
+=== END CARD ===
+```
