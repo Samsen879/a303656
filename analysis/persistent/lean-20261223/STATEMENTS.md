@@ -2831,3 +2831,505 @@ $\mu$ 在本文指 Möbius 函数。两个底数的阶分别整除 $a,b$ 正是�
 等价。cycloCell 是相应两个整数 cyclotomic 值绝对值之 gcd 的不同惰性素因子，按 p>L、p∤hg 过滤。精确阶时排除条件自动成立。
 
 实例见 `AC.Small.inversion9`。
+
+## F6 · `AC.stair_square`
+
+[`A303656lean/Stair.lean` L71](A303656lean/Stair.lean#L71)
+
+```lean
+theorem stair_square {ι : Type*} (S : Finset ι) (a w : ι → ℝ)
+    (ha : ∀ i ∈ S, 0 ≤ a i) :
+    stepIntegral (S.image a) (fun z => (∑ i ∈ S, w i * bit (z ≤ a i))^2) =
+      ∑ i ∈ S, ∑ j ∈ S, w i * w j * min (a i) (a j)
+```
+
+```text
+@AC.stair_square : ∀ {ι : Type u_1} (S : Finset ι) (a w : ι → ℝ),
+  (∀ i ∈ S, 0 ≤ a i) →
+    (AC.stepIntegral (Finset.image a S) fun z => (∑ i ∈ S, w i * AC.bit (z ≤ a i)) ^ 2) =
+      ∑ i ∈ S, ∑ j ∈ S, w i * w j * min (a i) (a j)
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L22–38](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L22-L38)
+
+~~~~text
+**等价命题 $S_=$（UNRESOLVED）。** 对每个整数 $M\ge1$，下列有理数 $\mathcal J_M$ 不超过 $11/250$。用非负实变量 $z$，令
+$$
+ U_{\ell,d,e,a,b,f}(z)=
+ \sum_{\substack{x\in X_M,\ \ell_x=\ell\\ ad\mid m_x,\ be\mid n_x,\ f\mid r_x\\
+ z h_x\le d H_x,\ z g_x\le e H_x}}
+ \frac{I(r_x)c(h_x,g_x)}{H_x}.
+$$
+对正整数 $d,e,a,b,f\le M$ 取和，$\ell$ 遍历不超过 $M$ 的奇素数，
+$$
+ \mathcal J_M=
+ \sum_\ell\kappa_\ell
+ \sum_{d,e}\frac1{I(de)}
+ \sum_{\substack{a,b,f\\ (f,de)=1}}
+ \mu(a)\mu(b)\mu(f)\left(\prod_{q\mid f}\delta_q\right)
+ \int_0^\infty U_{\ell,d,e,a,b,f}(z)^2\,dz .\tag{E2}
+$$
+每个积分是按有理断点排序后的有限阶梯和。必须在有限 $M$ 内合计带符号的项。本文不对任何无穷级数作有符号重排。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L80–80](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L80-L80)
+
+~~~~text
+两端原有的 $I(r_p)I(r_q)$ 所以正好变成 $I([r_p,r_q])$。最后，对 $z$ 的四个上界取交集，长度恰为 (E4) 分子。这证明 (E2) 为该有限面板的原始费用，连同全部有序 pair 和对角。
+~~~~
+
+等价实现原文的有限阶梯积分。stepIntegral 对不同断点 z 逐一取 z 减去前一断点的宽度，首段从 0 开始，乘以右端函数值。各阶梯右闭，最大断点之外函数为零。用实数包含全部有理断点。允许重复断点与任意实数权重。
+
+实例见 `AC.Small.stair_example`。
+
+## F6 · `AC.cancel_axis`
+
+[`A303656lean/Cancel.lean` L28](A303656lean/Cancel.lean#L28)
+
+```lean
+theorem cancel_axis {u M : ℕ} (hu : 0 < u) (hm : u ≤ M) (d : ℕ) :
+    (∑ a ∈ upto M, if a*d ∣ u then mu a else 0) = if d = u then 1 else 0
+```
+
+```text
+@AC.cancel_axis : ∀ {u M : ℕ},
+  0 < u → u ≤ M → ∀ (d : ℕ), (∑ a ∈ AC.upto M, if a * d ∣ u then AC.mu a else 0) = if d = u then 1 else 0
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L69–74](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L69-L74)
+
+~~~~text
+固定有序项，在 (E2) 展开平方。先对 $a,b$ 用 Möbius 相消，得到
+$$
+ \mathbf1_{d\mid u}\sum_{a\mid u/d}\mu(a)=\mathbf1_{d=u},\qquad
+ \mathbf1_{e\mid v}\sum_{b\mid v/e}\mu(b)=\mathbf1_{e=v},
+$$
+其中不整除时左式约定为零。此时 $d,e$ 的每个素因子都整除 $\gcd(r_p,r_q)$，故
+~~~~
+
+等价。以 1..M 上的条件求和表达除法不整除时的零值，两轴复用，证明只在 d=u 时为 1。
+
+实例见 `AC.Small.cancellation_example`。
+
+## F6 · `AC.cancel_shared`
+
+[`A303656lean/Cancel.lean` L81](A303656lean/Cancel.lean#L81)
+
+```lean
+theorem cancel_shared {r m M : ℕ} (hr : 0 < r) (hM : r ≤ M)
+    (hm : 0 < m) (hs : m.primeFactors ⊆ r.primeFactors) :
+    (1 / I m) * (∑ f ∈ upto M,
+      if f ∣ r then (if f.Coprime m then mu f * deltaProd f else 0) else 0) = 1 / I r
+```
+
+```text
+@AC.cancel_shared : ∀ {r m M : ℕ},
+  0 < r →
+    r ≤ M →
+      0 < m →
+        m.primeFactors ⊆ r.primeFactors →
+          (1 / AC.I m * ∑ f ∈ AC.upto M, if f ∣ r then if f.Coprime m then AC.mu f * AC.deltaProd f else 0 else 0) =
+            1 / AC.I r
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L74–80](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L74-L80)
+
+~~~~text
+其中不整除时左式约定为零。此时 $d,e$ 的每个素因子都整除 $\gcd(r_p,r_q)$，故
+$$
+ \frac1{I(de)}
+ \sum_{\substack{f\mid\gcd(r_p,r_q)\\(f,de)=1}}
+ \mu(f)\prod_{q'\mid f}\delta_{q'}=\frac1{I(\gcd(r_p,r_q))}.
+$$
+两端原有的 $I(r_p)I(r_q)$ 所以正好变成 $I([r_p,r_q])$。最后，对 $z$ 的四个上界取交集，长度恰为 (E4) 分子。这证明 (E2) 为该有限面板的原始费用，连同全部有序 pair 和对角。
+~~~~
+
+等价。r 为低位共同周期的 gcd，m=de。仅需不同素因子集合的包含，保留 f 与 m 互素条件。
+
+实例见 `AC.Small.cancellation_example`。
+
+## F6 · `AC.Energy.collapse`
+
+[`A303656lean/FiveSum.lean` L54](A303656lean/FiveSum.lean#L54)
+
+```lean
+theorem collapse {M u v r : ℕ} (hu : u ∈ upto M) (hv : v ∈ upto M)
+    (hr : r ∈ upto M) (hs : (u*v).primeFactors ⊆ r.primeFactors) (P : ℕ → ℕ → ℝ) :
+    sum5 M (fun d e a b f =>
+      coeff d e a b f * (P d e * bit (a*d ∣ u) * bit (b*e ∣ v) * bit (f ∣ r))) =
+      P u v / I r
+```
+
+```text
+@AC.Energy.collapse : ∀ {M u v r : ℕ},
+  u ∈ AC.upto M →
+    v ∈ AC.upto M →
+      r ∈ AC.upto M →
+        (u * v).primeFactors ⊆ r.primeFactors →
+          ∀ (P : ℕ → ℕ → ℝ),
+            (AC.Energy.sum5 M fun d e a b f =>
+                AC.Energy.coeff d e a b f * (P d e * AC.bit (a * d ∣ u) * AC.bit (b * e ∣ v) * AC.bit (f ∣ r))) =
+              P u v / AC.I r
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L69–80](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L69-L80)
+
+~~~~text
+固定有序项，在 (E2) 展开平方。先对 $a,b$ 用 Möbius 相消，得到
+$$
+ \mathbf1_{d\mid u}\sum_{a\mid u/d}\mu(a)=\mathbf1_{d=u},\qquad
+ \mathbf1_{e\mid v}\sum_{b\mid v/e}\mu(b)=\mathbf1_{e=v},
+$$
+其中不整除时左式约定为零。此时 $d,e$ 的每个素因子都整除 $\gcd(r_p,r_q)$，故
+$$
+ \frac1{I(de)}
+ \sum_{\substack{f\mid\gcd(r_p,r_q)\\(f,de)=1}}
+ \mu(f)\prod_{q'\mid f}\delta_{q'}=\frac1{I(\gcd(r_p,r_q))}.
+$$
+两端原有的 $I(r_p)I(r_q)$ 所以正好变成 $I([r_p,r_q])$。最后，对 $z$ 的四个上界取交集，长度恰为 (E4) 分子。这证明 (E2) 为该有限面板的原始费用，连同全部有序 pair 和对角。
+~~~~
+
+更强。将三组相消合在同一个有限五重和中，保留任意与 a,b,f 无关的函数 P(d,e)。coeff 用互素过滤指标，sum5 的各指标均为 1..M。
+
+实例见 `AC.Small.opposite_axes`。
+
+## F6 · `AC.Energy.signed_pair`
+
+[`A303656lean/EnergyPair.lean` L60](A303656lean/EnergyPair.lean#L60)
+
+```lean
+theorem signed_pair {A B : Grid} {M : ℕ} (ha : A.D ≤ M) (c : Grid → ℝ) (k : ℕ) :
+    sum5 M (packet A B c k) = c A * c B * A.core B k
+```
+
+```text
+@AC.Energy.signed_pair : ∀ {A B : AC.Grid} {M : ℕ},
+  A.D ≤ M → ∀ (c : AC.Grid → ℝ) (k : ℕ), AC.Energy.sum5 M (AC.Energy.packet A B c k) = c A * c B * A.core B k
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L22–38](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L22-L38)
+
+~~~~text
+**等价命题 $S_=$（UNRESOLVED）。** 对每个整数 $M\ge1$，下列有理数 $\mathcal J_M$ 不超过 $11/250$。用非负实变量 $z$，令
+$$
+ U_{\ell,d,e,a,b,f}(z)=
+ \sum_{\substack{x\in X_M,\ \ell_x=\ell\\ ad\mid m_x,\ be\mid n_x,\ f\mid r_x\\
+ z h_x\le d H_x,\ z g_x\le e H_x}}
+ \frac{I(r_x)c(h_x,g_x)}{H_x}.
+$$
+对正整数 $d,e,a,b,f\le M$ 取和，$\ell$ 遍历不超过 $M$ 的奇素数，
+$$
+ \mathcal J_M=
+ \sum_\ell\kappa_\ell
+ \sum_{d,e}\frac1{I(de)}
+ \sum_{\substack{a,b,f\\ (f,de)=1}}
+ \mu(a)\mu(b)\mu(f)\left(\prod_{q\mid f}\delta_q\right)
+ \int_0^\infty U_{\ell,d,e,a,b,f}(z)^2\,dz .\tag{E2}
+$$
+每个积分是按有理断点排序后的有限阶梯和。必须在有限 $M$ 内合计带符号的项。本文不对任何无穷级数作有符号重排。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L63–80](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L63-L80)
+
+~~~~text
+后两个候选各自至多是对应较长轴的 $u$ 或 $v$，故 $uv$ 可省。**这一步只针对两端均取 $1/H$。** 当 $p=q$ 也按该公式算，得到 $H_p/L_p$，对应的原始费用恰为 $1/(H_p L_p)$。因而包括真实自配对在内，所有有序项可共用
+$$
+ C^*_{pq}=\frac1{H_pH_q}\min\{uH_p/h_p,vH_p/g_p,uH_q/h_q,vH_q/g_q\} .\tag{E4}
+$$
+同一 $(h,g)$ 有 $c$ 个素数就确实出现 $c^2$ 次，不能只用 $c(c-1)$。
+
+固定有序项，在 (E2) 展开平方。先对 $a,b$ 用 Möbius 相消，得到
+$$
+ \mathbf1_{d\mid u}\sum_{a\mid u/d}\mu(a)=\mathbf1_{d=u},\qquad
+ \mathbf1_{e\mid v}\sum_{b\mid v/e}\mu(b)=\mathbf1_{e=v},
+$$
+其中不整除时左式约定为零。此时 $d,e$ 的每个素因子都整除 $\gcd(r_p,r_q)$，故
+$$
+ \frac1{I(de)}
+ \sum_{\substack{f\mid\gcd(r_p,r_q)\\(f,de)=1}}
+ \mu(f)\prod_{q'\mid f}\delta_{q'}=\frac1{I(\gcd(r_p,r_q))}.
+$$
+两端原有的 $I(r_p)I(r_q)$ 所以正好变成 $I([r_p,r_q])$。最后，对 $z$ 的四个上界取交集，长度恰为 (E4) 分子。这证明 (E2) 为该有限面板的原始费用，连同全部有序 pair 和对角。
+~~~~
+
+等价。对一个有序项展开 (E2)，计入两个权重和重叠长度。没有省略 de=1、f 非平凡或同一格重复的情况。
+
+实例见 `AC.Small.opposite_axes`。
+
+## F6 · `AC.Energy.integral_square`
+
+[`A303656lean/Energy.lean` L65](A303656lean/Energy.lean#L65)
+
+```lean
+theorem integral_square (S : Finset Grid) (c : Grid → ℝ) (k d e a b f : ℕ) :
+    integral S c k d e a b f = ∑ A ∈ S, ∑ B ∈ S,
+      cost A c k d e a b f * cost B c k d e a b f * overlap A B d e
+```
+
+```text
+AC.Energy.integral_square : ∀ (S : Finset AC.Grid) (c : AC.Grid → ℝ) (k d e a b f : ℕ),
+  AC.Energy.integral S c k d e a b f =
+    ∑ A ∈ S, ∑ B ∈ S, AC.Energy.cost A c k d e a b f * AC.Energy.cost B c k d e a b f * AC.Energy.overlap A B d e
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L22–38](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L22-L38)
+
+~~~~text
+**等价命题 $S_=$（UNRESOLVED）。** 对每个整数 $M\ge1$，下列有理数 $\mathcal J_M$ 不超过 $11/250$。用非负实变量 $z$，令
+$$
+ U_{\ell,d,e,a,b,f}(z)=
+ \sum_{\substack{x\in X_M,\ \ell_x=\ell\\ ad\mid m_x,\ be\mid n_x,\ f\mid r_x\\
+ z h_x\le d H_x,\ z g_x\le e H_x}}
+ \frac{I(r_x)c(h_x,g_x)}{H_x}.
+$$
+对正整数 $d,e,a,b,f\le M$ 取和，$\ell$ 遍历不超过 $M$ 的奇素数，
+$$
+ \mathcal J_M=
+ \sum_\ell\kappa_\ell
+ \sum_{d,e}\frac1{I(de)}
+ \sum_{\substack{a,b,f\\ (f,de)=1}}
+ \mu(a)\mu(b)\mu(f)\left(\prod_{q\mid f}\delta_q\right)
+ \int_0^\infty U_{\ell,d,e,a,b,f}(z)^2\,dz .\tag{E2}
+$$
+每个积分是按有理断点排序后的有限阶梯和。必须在有限 $M$ 内合计带符号的项。本文不对任何无穷级数作有符号重排。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L80–80](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L80-L80)
+
+~~~~text
+两端原有的 $I(r_p)I(r_q)$ 所以正好变成 $I([r_p,r_q])$。最后，对 $z$ 的四个上界取交集，长度恰为 (E4) 分子。这证明 (E2) 为该有限面板的原始费用，连同全部有序 pair 和对角。
+~~~~
+
+等价。U 使用原文的三项整除与两项实不等式，row 已负责筛选相同 top。额外的零权断点不改变分段积分。
+
+实例见 `AC.Small.stair_example`、`AC.Small.E2_example`。
+
+## F6 · `AC.Energy.J_eq`
+
+[`A303656lean/Energy.lean` L92](A303656lean/Energy.lean#L92)
+
+```lean
+theorem J_eq (M : ℕ) (c : Grid → ℝ) :
+    J M c = cellBill (cells M) c
+```
+
+```text
+AC.Energy.J_eq : ∀ (M : ℕ) (c : AC.Grid → ℝ), AC.Energy.J M c = AC.cellBill (AC.cells M) c
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L22–38](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L22-L38)
+
+~~~~text
+**等价命题 $S_=$（UNRESOLVED）。** 对每个整数 $M\ge1$，下列有理数 $\mathcal J_M$ 不超过 $11/250$。用非负实变量 $z$，令
+$$
+ U_{\ell,d,e,a,b,f}(z)=
+ \sum_{\substack{x\in X_M,\ \ell_x=\ell\\ ad\mid m_x,\ be\mid n_x,\ f\mid r_x\\
+ z h_x\le d H_x,\ z g_x\le e H_x}}
+ \frac{I(r_x)c(h_x,g_x)}{H_x}.
+$$
+对正整数 $d,e,a,b,f\le M$ 取和，$\ell$ 遍历不超过 $M$ 的奇素数，
+$$
+ \mathcal J_M=
+ \sum_\ell\kappa_\ell
+ \sum_{d,e}\frac1{I(de)}
+ \sum_{\substack{a,b,f\\ (f,de)=1}}
+ \mu(a)\mu(b)\mu(f)\left(\prod_{q\mid f}\delta_q\right)
+ \int_0^\infty U_{\ell,d,e,a,b,f}(z)^2\,dz .\tag{E2}
+$$
+每个积分是按有理断点排序后的有限阶梯和。必须在有限 $M$ 内合计带符号的项。本文不对任何无穷级数作有符号重排。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L69–80](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L69-L80)
+
+~~~~text
+固定有序项，在 (E2) 展开平方。先对 $a,b$ 用 Möbius 相消，得到
+$$
+ \mathbf1_{d\mid u}\sum_{a\mid u/d}\mu(a)=\mathbf1_{d=u},\qquad
+ \mathbf1_{e\mid v}\sum_{b\mid v/e}\mu(b)=\mathbf1_{e=v},
+$$
+其中不整除时左式约定为零。此时 $d,e$ 的每个素因子都整除 $\gcd(r_p,r_q)$，故
+$$
+ \frac1{I(de)}
+ \sum_{\substack{f\mid\gcd(r_p,r_q)\\(f,de)=1}}
+ \mu(f)\prod_{q'\mid f}\delta_{q'}=\frac1{I(\gcd(r_p,r_q))}.
+$$
+两端原有的 $I(r_p)I(r_q)$ 所以正好变成 $I([r_p,r_q])$。最后，对 $z$ 的四个上界取交集，长度恰为 (E4) 分子。这证明 (E2) 为该有限面板的原始费用，连同全部有序 pair 和对角。
+~~~~
+
+更强。任意实数阶格系数皆可，完整 X_M 筛掉 D≤1、D>M 或偶数轴，heads 是所有不超过 M 的奇素数。coeff 把 1/I(de) 按分配律移入有限和，互素条件外系数为零。
+
+实例见 `AC.Small.E2_example`。
+
+## F6 · `AC.Energy.E2_finite`
+
+[`A303656lean/Energy.lean` L99](A303656lean/Energy.lean#L99)
+
+```lean
+theorem E2_finite {M : ℕ} {V : Panel} (hv : ∀ p ∈ V, p.grid.D ≤ M) :
+    J M (multiplicity V) = tailBill V
+```
+
+```text
+@AC.Energy.E2_finite : ∀ {M : ℕ} {V : AC.Panel},
+  (∀ p ∈ V, p.grid.D ≤ M) → AC.Energy.J M (AC.multiplicity V) = AC.tailBill V
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L55–59](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L55-L59)
+
+~~~~text
+**归约定理。** $S_=\iff\mathrm T$，且 $S_+\Rightarrow S_=$。$S_+$ 限于 $h=g$ 的子阵时，(E3) 的几何平均与 inflation 两步都没有损失。$S_=$ 只需非严格不等式。
+
+## 2. 为什么是等价（P-NTAIL-05 证明）
+
+暂时在任意有限面板内计数，用其实际计数代替 $c$。同轮 $p,q$ 令 $u=\gcd(m_p,m_q),v=\gcd(n_p,n_q)$。按 [TARGET.md §2](TARGET.md)，乘上权重分母 $H_p H_q$ 后，(9) 的 pair 取最小值的三个候选变成
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L69–82](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L69-L82)
+
+~~~~text
+固定有序项，在 (E2) 展开平方。先对 $a,b$ 用 Möbius 相消，得到
+$$
+ \mathbf1_{d\mid u}\sum_{a\mid u/d}\mu(a)=\mathbf1_{d=u},\qquad
+ \mathbf1_{e\mid v}\sum_{b\mid v/e}\mu(b)=\mathbf1_{e=v},
+$$
+其中不整除时左式约定为零。此时 $d,e$ 的每个素因子都整除 $\gcd(r_p,r_q)$，故
+$$
+ \frac1{I(de)}
+ \sum_{\substack{f\mid\gcd(r_p,r_q)\\(f,de)=1}}
+ \mu(f)\prod_{q'\mid f}\delta_{q'}=\frac1{I(\gcd(r_p,r_q))}.
+$$
+两端原有的 $I(r_p)I(r_q)$ 所以正好变成 $I([r_p,r_q])$。最后，对 $z$ 的四个上界取交集，长度恰为 (E4) 分子。这证明 (E2) 为该有限面板的原始费用，连同全部有序 pair 和对角。
+
+回到 (E1)。$D\le M$ 的面板有限，每个格子由有限整数的不同素因子组成，随 $M$ 增大包含任一指定有限面板。故 T 推出各 $\mathcal J_M<11/250$。反向，任意有限 $V$ 之外还可加一个 $p>10^7$ 的惰性素数，取 $4$ 乘所有已排除素数及 $p\le10^7$ 素数的积再减 1，必有 $3\bmod4$ 的新素因子。选 $M$ 容纳扩展面板，费用至少增加严格正的自配对。于是 $B_V<\mathcal J_M\le11/250$。这一论证也说明为什么不能把 T 的有限集严格界直接改写为无穷和严格小于阈值。
+~~~~
+
+等价。有限 V 中精确阶重数替代 c，有符号的重排全在给定有限 M 内。无需对 p 值预设上限。
+
+实例见 `AC.Small.E2_example`、`AC.Small.actual_tail_nonempty`。
+
+## F6 · `AC.Energy.P05`
+
+[`A303656lean/Energy.lean` L105](A303656lean/Energy.lean#L105)
+
+```lean
+theorem P05 (L : ℕ) (b : ℝ) : TailBound L b ↔ EqualCondition L b
+```
+
+```text
+AC.Energy.P05 : ∀ (L : ℕ) (b : ℝ), AC.TailBound L b ↔ AC.Energy.EqualCondition L b
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L22–38](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L22-L38)
+
+~~~~text
+**等价命题 $S_=$（UNRESOLVED）。** 对每个整数 $M\ge1$，下列有理数 $\mathcal J_M$ 不超过 $11/250$。用非负实变量 $z$，令
+$$
+ U_{\ell,d,e,a,b,f}(z)=
+ \sum_{\substack{x\in X_M,\ \ell_x=\ell\\ ad\mid m_x,\ be\mid n_x,\ f\mid r_x\\
+ z h_x\le d H_x,\ z g_x\le e H_x}}
+ \frac{I(r_x)c(h_x,g_x)}{H_x}.
+$$
+对正整数 $d,e,a,b,f\le M$ 取和，$\ell$ 遍历不超过 $M$ 的奇素数，
+$$
+ \mathcal J_M=
+ \sum_\ell\kappa_\ell
+ \sum_{d,e}\frac1{I(de)}
+ \sum_{\substack{a,b,f\\ (f,de)=1}}
+ \mu(a)\mu(b)\mu(f)\left(\prod_{q\mid f}\delta_q\right)
+ \int_0^\infty U_{\ell,d,e,a,b,f}(z)^2\,dz .\tag{E2}
+$$
+每个积分是按有理断点排序后的有限阶梯和。必须在有限 $M$ 内合计带符号的项。本文不对任何无穷级数作有符号重排。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L55–59](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L55-L59)
+
+~~~~text
+**归约定理。** $S_=\iff\mathrm T$，且 $S_+\Rightarrow S_=$。$S_+$ 限于 $h=g$ 的子阵时，(E3) 的几何平均与 inflation 两步都没有损失。$S_=$ 只需非严格不等式。
+
+## 2. 为什么是等价（P-NTAIL-05 证明）
+
+暂时在任意有限面板内计数，用其实际计数代替 $c$。同轮 $p,q$ 令 $u=\gcd(m_p,m_q),v=\gcd(n_p,n_q)$。按 [TARGET.md §2](TARGET.md)，乘上权重分母 $H_p H_q$ 后，(9) 的 pair 取最小值的三个候选变成
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L82–82](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L82-L82)
+
+~~~~text
+回到 (E1)。$D\le M$ 的面板有限，每个格子由有限整数的不同素因子组成，随 $M$ 增大包含任一指定有限面板。故 T 推出各 $\mathcal J_M<11/250$。反向，任意有限 $V$ 之外还可加一个 $p>10^7$ 的惰性素数，取 $4$ 乘所有已排除素数及 $p\le10^7$ 素数的积再减 1，必有 $3\bmod4$ 的新素因子。选 $M$ 容纳扩展面板，费用至少增加严格正的自配对。于是 $B_V<\mathcal J_M\le11/250$。这一论证也说明为什么不能把 T 的有限集严格界直接改写为无穷和严格小于阈值。
+~~~~
+
+更强。在任意下截断 L 和实阈值 b，左侧逐有限面板严格，右侧逐 M 非严格。使用 E1 的 Möbius 公式。
+
+实例见 `AC.Small.E2_example`。
+
+## F6 · `AC.Energy.T_iff_equal`
+
+[`A303656lean/Energy.lean` L109](A303656lean/Energy.lean#L109)
+
+```lean
+theorem T_iff_equal : TailCondition ↔ EqualCondition (10^7) (11 / 250)
+```
+
+```text
+AC.Energy.T_iff_equal : AC.TailCondition ↔ AC.Energy.EqualCondition (10 ^ 7) (11 / 250)
+```
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L41–54](../../../analysis/persistent/n-tail-20261213/TARGET.md#L41-L54)
+
+~~~~text
+**T 全程取 $\bar w_p=1/H_p$**。令
+$$
+ C_{pq}=\min\left\{D\bar w_p\bar w_q,\ \frac{\bar w_p}{H_{q|d}},\ \frac{\bar w_q}{H_{p|d}}\right\},
+$$
+$$
+ \Psi_{V,k}=\sum_{p\in V\cap R_k}\frac{I(J_p)\bar w_p}{L_p}
+ +\sum_{\substack{p,q\in V\cap R_k\\p\ne q}} I(J_p\cup J_q) C_{pq},\qquad
+ B_V=\sum_{k=1}^n\frac{\Psi_{V,k}}{4\delta_k(1-\delta_k)} .
+$$
+**T · UNRESOLVED**，§10 最后一条 CONDITIONAL 的假设逐字为
+
+> 对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。
+
+$V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断按 $p$ 的值实施，所有 top 均计，包括 $\ell=3$。同轮 pair 在 Haar 上条件于共同低位后计算两个比例的乘积，只对支撑并集付一次 inflation。§§3–4 用全部先前新旧 targets 决定的自适应 $P_{k-1}$，以 (4) 回到 Haar，不在 $P_{k-1}$ 内假设独立。不得丢掉 P-z0 的整线或由 P-proj 误推投影界。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L22–38](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L22-L38)
+
+~~~~text
+**等价命题 $S_=$（UNRESOLVED）。** 对每个整数 $M\ge1$，下列有理数 $\mathcal J_M$ 不超过 $11/250$。用非负实变量 $z$，令
+$$
+ U_{\ell,d,e,a,b,f}(z)=
+ \sum_{\substack{x\in X_M,\ \ell_x=\ell\\ ad\mid m_x,\ be\mid n_x,\ f\mid r_x\\
+ z h_x\le d H_x,\ z g_x\le e H_x}}
+ \frac{I(r_x)c(h_x,g_x)}{H_x}.
+$$
+对正整数 $d,e,a,b,f\le M$ 取和，$\ell$ 遍历不超过 $M$ 的奇素数，
+$$
+ \mathcal J_M=
+ \sum_\ell\kappa_\ell
+ \sum_{d,e}\frac1{I(de)}
+ \sum_{\substack{a,b,f\\ (f,de)=1}}
+ \mu(a)\mu(b)\mu(f)\left(\prod_{q\mid f}\delta_q\right)
+ \int_0^\infty U_{\ell,d,e,a,b,f}(z)^2\,dz .\tag{E2}
+$$
+每个积分是按有理断点排序后的有限阶梯和。必须在有限 $M$ 内合计带符号的项。本文不对任何无穷级数作有符号重排。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L55–59](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L55-L59)
+
+~~~~text
+**归约定理。** $S_=\iff\mathrm T$，且 $S_+\Rightarrow S_=$。$S_+$ 限于 $h=g$ 的子阵时，(E3) 的几何平均与 inflation 两步都没有损失。$S_=$ 只需非严格不等式。
+
+## 2. 为什么是等价（P-NTAIL-05 证明）
+
+暂时在任意有限面板内计数，用其实际计数代替 $c$。同轮 $p,q$ 令 $u=\gcd(m_p,m_q),v=\gcd(n_p,n_q)$。按 [TARGET.md §2](TARGET.md)，乘上权重分母 $H_p H_q$ 后，(9) 的 pair 取最小值的三个候选变成
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L82–82](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L82-L82)
+
+~~~~text
+回到 (E1)。$D\le M$ 的面板有限，每个格子由有限整数的不同素因子组成，随 $M$ 增大包含任一指定有限面板。故 T 推出各 $\mathcal J_M<11/250$。反向，任意有限 $V$ 之外还可加一个 $p>10^7$ 的惰性素数，取 $4$ 乘所有已排除素数及 $p\le10^7$ 素数的积再减 1，必有 $3\bmod4$ 的新素因子。选 $M$ 容纳扩展面板，费用至少增加严格正的自配对。于是 $B_V<\mathcal J_M\le11/250$。这一论证也说明为什么不能把 T 的有限集严格界直接改写为无穷和严格小于阈值。
+~~~~
+
+原文等价式的直接特化。0.044=11/250 在 Lean 中精确化简。仅证两命题等价，未断言其中任一个成立。
+
+实例见 `AC.Small.E2_example`、`AC.Small.actual_tail_nonempty`。

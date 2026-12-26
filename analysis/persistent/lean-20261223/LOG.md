@@ -120,3 +120,18 @@
 - 12-26 14:56:24　Lean 单文件核验 `CycloCounts.lean` 通过。
 - 12-26 14:56:56　Lean 单文件核验 `NativeExample.lean` 通过。
 - 14:59　(E1) 两种计数均通过。gcd(9^9−1,25^9−1)=1064，W=2，精确阶重数为 1。新增开发时可选的 --incremental，按传递源码和私有 olean 指纹复用先前 Lean 输出。默认模式和 --check 全量核验。本次 75 条主定理、101 条传递公理清单全量通过。
+- 12-26 14:59:59　Lean 单文件核验 `Stair.lean` 通过。
+- 12-26 15:00:56　Lean 单文件核验 `Cancel.lean` 未通过（1 处），L36:61: error: Tactic `rewrite` failed: motive is not type correct:。
+- 12-26 15:01:04　Lean 单文件核验 `Cancel.lean` 通过。
+- 12-26 15:02:06　Lean 单文件核验 `FiveSum.lean` 未通过（2 处），L48:13: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 15:02:15　Lean 单文件核验 `FiveSum.lean` 未通过（1 处），L48:13: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 15:02:34　Lean 单文件核验 `FiveSum.lean` 未通过（1 处），L50:37: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 15:02:45　Lean 单文件核验 `FiveSum.lean` 通过。
+- 12-26 15:03:26　Lean 单文件核验 `EnergyPair.lean` 通过。
+- 12-26 15:04:23　Lean 单文件核验 `Energy.lean` 通过。
+- 12-26 15:05:07　Lean 单文件核验 `EnergyExample.lean` 通过。
+- 12-26 15:05:25　Lean 单文件核验 `EnergyExample.lean` 未通过（1 处），L65:29: error: unsolved goals。
+- 15:06　补充 T 实际下限以上的非空实例。直接对 10000019 归约素性需要较多内存，主动停止单文件测试，改用 Mathlib 的 NormNum.Prime 生成内核可检验证明。
+- 12-26 15:06:01　Lean 单文件核验 `EnergyExample.lean` 未通过（0 处），Lean exit -15。
+- 12-26 15:06:20　Lean 单文件核验 `EnergyExample.lean` 通过。
+- 15:07　(E2) 五重求和、阶梯积分和与 T 的等价式全部通过。重复断点和反向长轴的实例已证。10000019 使用 NormNum.Prime 成功认证，给出实际尾部非空面板。增量核对新增 15 个声明，累计 85 个主定理条目，116 个声明。

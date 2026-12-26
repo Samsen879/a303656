@@ -42,3 +42,9 @@ public import A303656lean.DivisorInverse
 public import A303656lean.NativeCounts
 public import A303656lean.CycloCounts
 public import A303656lean.NativeExample
+public import A303656lean.Stair
+public import A303656lean.Cancel
+public import A303656lean.FiveSum
+public import A303656lean.EnergyPair
+public import A303656lean.Energy
+public import A303656lean.EnergyExample

@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 75 个主定理条目，连同实例共检查 101 个不同声明。
+共 85 个主定理条目，连同实例共检查 116 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -1109,6 +1109,161 @@ gcd(9⁹−1,25⁹−1)=1064，其中 7 与 19 都被 W 计入。精确阶 (9,9)
 gcd(9⁹−1,25⁹−1)=1064，其中 7 与 19 都被 W 计入。精确阶 (9,9) 只保留 19，Möbius 和为 1。
 
 共用前文实例 `AC.Small.inversion9`。
+
+## F6 · `AC.stair_square`
+
+```text
+#print axioms AC.stair_square
+'AC.stair_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+三个断点 3、2、2，系数 1、2、2。平方阶梯积分为 2·25+1·1=51。
+
+[`AC.Small.stair_example`](A303656lean/EnergyExample.lean#L19)
+
+```text
+AC.Small.stair_example : (AC.stepIntegral (Finset.image AC.Small.heights Finset.univ) fun z =>
+    (∑ i, AC.Small.weights i * AC.bit (z ≤ AC.Small.heights i)) ^ 2) =
+  51
+#print axioms AC.Small.stair_example
+'AC.Small.stair_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.cancel_axis`
+
+```text
+#print axioms AC.cancel_axis
+'AC.cancel_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+u=9 取 d=3 或 9，两个和分别为 0、1。r=3、de=1、M=15 时剩余和为 3/4。
+
+[`AC.Small.cancellation_example`](A303656lean/EnergyExample.lean#L49)
+
+```text
+AC.Small.cancellation_example : (∑ a ∈ AC.upto 9, if a * 3 ∣ 9 then AC.mu a else 0) = 0 ∧
+  (∑ a ∈ AC.upto 9, if a * 9 ∣ 9 then AC.mu a else 0) = 1 ∧
+    (1 / AC.I 1 * ∑ f ∈ AC.upto 15, if f ∣ 3 then if f.Coprime 1 then AC.mu f * AC.deltaProd f else 0 else 0) = 3 / 4
+#print axioms AC.Small.cancellation_example
+'AC.Small.cancellation_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.cancel_shared`
+
+```text
+#print axioms AC.cancel_shared
+'AC.cancel_shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+u=9 取 d=3 或 9，两个和分别为 0、1。r=3、de=1、M=15 时剩余和为 3/4。
+
+共用前文实例 `AC.Small.cancellation_example`。
+
+## F6 · `AC.Energy.collapse`
+
+```text
+#print axioms AC.Energy.collapse
+'AC.Energy.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+水平 15 × 5 与垂直 5 × 15 的形式阶格在 k=5 时同轴 gcd 均为 1，公共低位仍含素数 3。五重和精确得到 4/675。
+
+[`AC.Small.opposite_axes`](A303656lean/EnergyExample.lean#L41)
+
+```text
+AC.Small.opposite_axes : (AC.Small.horizontal.shared AC.Small.vertical 5).size = 1 ∧
+  (AC.Small.horizontal.remD 5).gcd (AC.Small.vertical.remD 5) = 3 ∧
+    AC.Energy.sum5 15 (AC.Energy.packet AC.Small.horizontal AC.Small.vertical (fun x => 1) 5) = 4 / 675
+#print axioms AC.Small.opposite_axes
+'AC.Small.opposite_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Energy.signed_pair`
+
+```text
+#print axioms AC.Energy.signed_pair
+'AC.Energy.signed_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+水平 15 × 5 与垂直 5 × 15 的形式阶格在 k=5 时同轴 gcd 均为 1，公共低位仍含素数 3。五重和精确得到 4/675。
+
+共用前文实例 `AC.Small.opposite_axes`。
+
+## F6 · `AC.Energy.integral_square`
+
+```text
+#print axioms AC.Energy.integral_square
+'AC.Energy.integral_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+先验证重复断点，再把同一条恒等式用于真实周期面板。
+
+共用前文实例 `AC.Small.stair_example`。
+
+[`AC.Small.E2_example`](A303656lean/EnergyExample.lean#L58)
+
+```text
+AC.Small.E2_example : AC.Energy.J 9 (AC.multiplicity AC.Small.both) = 64 / 243 ∧
+  AC.Energy.J 3 (AC.E1 3) = 4 / 27 ∧ ¬AC.Energy.EqualCondition 3 (4 / 27)
+#print axioms AC.Small.E2_example
+'AC.Small.E2_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Energy.J_eq`
+
+```text
+#print axioms AC.Energy.J_eq
+'AC.Energy.J_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+面板 {7,19} 取 M=9 得 64/243。下截断 3 取 M=3 得 4/27。另证较大的 M 会使阈值 4/27 失效。
+
+共用前文实例 `AC.Small.E2_example`。
+
+## F6 · `AC.Energy.E2_finite`
+
+```text
+#print axioms AC.Energy.E2_finite
+'AC.Energy.E2_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+面板 {7,19} 取 M=9 得 64/243。下截断 3 取 M=3 得 4/27。另证较大的 M 会使阈值 4/27 失效。另取 p=10000019，核验证明其在实际尾部、费用为正且两式相等。
+
+共用前文实例 `AC.Small.E2_example`。
+
+[`AC.Small.actual_tail_nonempty`](A303656lean/EnergyExample.lean#L70)
+
+```text
+AC.Small.actual_tail_nonempty : AC.Beyond (10 ^ 7) {AC.Small.large} ∧
+  0 < AC.tailBill {AC.Small.large} ∧
+    AC.Energy.J AC.Small.large.grid.D (AC.multiplicity {AC.Small.large}) = AC.tailBill {AC.Small.large}
+#print axioms AC.Small.actual_tail_nonempty
+'AC.Small.actual_tail_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Energy.P05`
+
+```text
+#print axioms AC.Energy.P05
+'AC.Energy.P05' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+面板 {7,19} 取 M=9 得 64/243。下截断 3 取 M=3 得 4/27。另证较大的 M 会使阈值 4/27 失效。
+
+共用前文实例 `AC.Small.E2_example`。
+
+## F6 · `AC.Energy.T_iff_equal`
+
+```text
+#print axioms AC.Energy.T_iff_equal
+'AC.Energy.T_iff_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+参数化版本有已知数值的小面板实例，原截断下还直接验证惰性素数 10000019 给出的非空面板有正费用且符合 (E2)。
+
+共用前文实例 `AC.Small.E2_example`。
+
+共用前文实例 `AC.Small.actual_tail_nonempty`。
 
 ## F4 · fibrekit 逐项核对
 

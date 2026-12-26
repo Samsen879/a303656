@@ -937,5 +937,138 @@
       "Small.inversion9"
     ],
     "test": "gcd(9⁹−1,25⁹−1)=1064，其中 7 与 19 都被 W 计入。精确阶 (9,9) 只保留 19，Möbius 和为 1。"
+  },
+  {
+    "goal": "F6",
+    "name": "stair_square",
+    "refs": [
+      "E:22-38",
+      "E:80"
+    ],
+    "comparison": "等价实现原文的有限阶梯积分。stepIntegral 对不同断点 z 逐一取 z 减去前一断点的宽度，首段从 0 开始，乘以右端函数值。各阶梯右闭，最大断点之外函数为零。用实数包含全部有理断点。允许重复断点与任意实数权重。",
+    "examples": [
+      "Small.stair_example"
+    ],
+    "test": "三个断点 3、2、2，系数 1、2、2。平方阶梯积分为 2·25+1·1=51。"
+  },
+  {
+    "goal": "F6",
+    "name": "cancel_axis",
+    "refs": [
+      "E:69-74"
+    ],
+    "comparison": "等价。以 1..M 上的条件求和表达除法不整除时的零值，两轴复用，证明只在 d=u 时为 1。",
+    "examples": [
+      "Small.cancellation_example"
+    ],
+    "test": "u=9 取 d=3 或 9，两个和分别为 0、1。r=3、de=1、M=15 时剩余和为 3/4。"
+  },
+  {
+    "goal": "F6",
+    "name": "cancel_shared",
+    "refs": [
+      "E:74-80"
+    ],
+    "comparison": "等价。r 为低位共同周期的 gcd，m=de。仅需不同素因子集合的包含，保留 f 与 m 互素条件。",
+    "examples": [
+      "Small.cancellation_example"
+    ],
+    "test": "u=9 取 d=3 或 9，两个和分别为 0、1。r=3、de=1、M=15 时剩余和为 3/4。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.collapse",
+    "refs": [
+      "E:69-80"
+    ],
+    "comparison": "更强。将三组相消合在同一个有限五重和中，保留任意与 a,b,f 无关的函数 P(d,e)。coeff 用互素过滤指标，sum5 的各指标均为 1..M。",
+    "examples": [
+      "Small.opposite_axes"
+    ],
+    "test": "水平 15 × 5 与垂直 5 × 15 的形式阶格在 k=5 时同轴 gcd 均为 1，公共低位仍含素数 3。五重和精确得到 4/675。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.signed_pair",
+    "refs": [
+      "E:22-38",
+      "E:63-80"
+    ],
+    "comparison": "等价。对一个有序项展开 (E2)，计入两个权重和重叠长度。没有省略 de=1、f 非平凡或同一格重复的情况。",
+    "examples": [
+      "Small.opposite_axes"
+    ],
+    "test": "水平 15 × 5 与垂直 5 × 15 的形式阶格在 k=5 时同轴 gcd 均为 1，公共低位仍含素数 3。五重和精确得到 4/675。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.integral_square",
+    "refs": [
+      "E:22-38",
+      "E:80"
+    ],
+    "comparison": "等价。U 使用原文的三项整除与两项实不等式，row 已负责筛选相同 top。额外的零权断点不改变分段积分。",
+    "examples": [
+      "Small.stair_example",
+      "Small.E2_example"
+    ],
+    "test": "先验证重复断点，再把同一条恒等式用于真实周期面板。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.J_eq",
+    "refs": [
+      "E:22-38",
+      "E:69-80"
+    ],
+    "comparison": "更强。任意实数阶格系数皆可，完整 X_M 筛掉 D≤1、D>M 或偶数轴，heads 是所有不超过 M 的奇素数。coeff 把 1/I(de) 按分配律移入有限和，互素条件外系数为零。",
+    "examples": [
+      "Small.E2_example"
+    ],
+    "test": "面板 {7,19} 取 M=9 得 64/243。下截断 3 取 M=3 得 4/27。另证较大的 M 会使阈值 4/27 失效。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.E2_finite",
+    "refs": [
+      "E:55-59",
+      "E:69-82"
+    ],
+    "comparison": "等价。有限 V 中精确阶重数替代 c，有符号的重排全在给定有限 M 内。无需对 p 值预设上限。",
+    "examples": [
+      "Small.E2_example",
+      "Small.actual_tail_nonempty"
+    ],
+    "test": "面板 {7,19} 取 M=9 得 64/243。下截断 3 取 M=3 得 4/27。另证较大的 M 会使阈值 4/27 失效。另取 p=10000019，核验证明其在实际尾部、费用为正且两式相等。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.P05",
+    "refs": [
+      "E:22-38",
+      "E:55-59",
+      "E:82"
+    ],
+    "comparison": "更强。在任意下截断 L 和实阈值 b，左侧逐有限面板严格，右侧逐 M 非严格。使用 E1 的 Möbius 公式。",
+    "examples": [
+      "Small.E2_example"
+    ],
+    "test": "面板 {7,19} 取 M=9 得 64/243。下截断 3 取 M=3 得 4/27。另证较大的 M 会使阈值 4/27 失效。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.T_iff_equal",
+    "refs": [
+      "T:41-54",
+      "E:22-38",
+      "E:55-59",
+      "E:82"
+    ],
+    "comparison": "原文等价式的直接特化。0.044=11/250 在 Lean 中精确化简。仅证两命题等价，未断言其中任一个成立。",
+    "examples": [
+      "Small.E2_example",
+      "Small.actual_tail_nonempty"
+    ],
+    "test": "参数化版本有已知数值的小面板实例，原截断下还直接验证惰性素数 10000019 给出的非空面板有正费用且符合 (E2)。"
   }
 ]

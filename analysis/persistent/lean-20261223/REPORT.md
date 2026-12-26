@@ -1,4 +1,4 @@
-F1–F5 已完成，F6 的 (E1)、(E4) 和共同阶截断已证。
+F1–F5 及 P05 的等价改写已证，P113 与后续局部链条待核验。
 
 ## 已形式化的定理
 
@@ -26,6 +26,8 @@ F1–F5 已完成，F6 的 (E1)、(E4) 和共同阶截断已证。
 |`AC.Grid.C_eq_star`、`AC.tailBill_pairs`、`AC.group_cells`|ENERGY §2 L59–67 (E4)|
 |`AC.strict_iff_weak`、`AC.jointCut_bill`、`AC.tail_iff_joint`|ENERGY §§1–2 L14–20、L82|
 |`AC.E1_exact`、`AC.E1_cyclo`|ENERGY §1 L5–12 (E1)|
+|`AC.stair_square`、`AC.Energy.collapse`、`AC.Energy.signed_pair`|ENERGY §1 L22–38、§2 L63–80|
+|`AC.Energy.E2_finite`、`AC.Energy.T_iff_equal`|ENERGY (E2) L22–38、L55–82，TARGET L41–54|
 
 ## FINDINGS
 
@@ -43,4 +45,4 @@ F1–F5 已完成，F6 的 (E1)、(E4) 和共同阶截断已证。
 
 ## 唯一最好的下一步
 
-逐步展开有限阶梯积分并验证 (E2) 的三组 Möbius 相消。
+推导正系数的充分界 (E3)，再核验 P113 的一元整除和。
