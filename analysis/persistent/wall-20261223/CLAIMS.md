@@ -1399,3 +1399,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 对单颗 trace 检查一份任意指定的读序和两种相反读序。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-71
+Lane / sub-task / target: A / (i)(v) / 低位资料的可识别性 / P196 与 (N)
+Headline (one sentence): 所有带坐标的单颗条件直方图能恢复输出，恰需查询模数在两轴各自取到完整 lcm。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): 给定非空的模 d|h、e|g 的查询族，每格给全体 z 的点数。局部底数下对固定 parity 唯一确定逐点函数当且仅当 [d]=h 且 [e]=g。两轴都非平凡时两条相反轴序足够，一条固定读序的末轮之前计数一般不够。
+Hypotheses / conditions (verbatim): 真实惰性标号，局部底数非零，h,g 为已知平方阶。只用完整状态的全部直方图，不仅是一次采样。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-57 的置换，本文 (RQ2) 直接几何和。
+Proof location (section numbers of this report): RECOVERY.md §§1–3。
+Most fragile step: 以 h/d 次矩恰消去混合项，要用同一个第二轴格的三条第一轴条件，且在素域中计算。
+Numerical checks done (what, code location, result): code/trace_recover.py 在 612 份原生直方图恢复 85800 格，另在 631 的两份不完整查询恢复 45360 格，隐藏一位的 140 例均有歧义。
+What this does NOT show: 可恢复不代表判据有小费用。计数若只给一个 target 则没有使用 (RQ2) 所需的信息。
+Inputs still missing for the target: 单颗歧义能否同时造成全表覆盖与避点须另证。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 构造每颗任意缺一位时都能响应的全表。
+=== END CARD ===
+```
