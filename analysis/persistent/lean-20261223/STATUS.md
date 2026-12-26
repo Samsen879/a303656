@@ -1,4 +1,4 @@
-F1–F5 DONE。F6 的 P05、P113 主等价式均已证，正在核验 Y5 与逐素数分桶。
+F1–F6 DONE。正在形式化 R4 的局部条件、P1 正向和整数 CRT。
 
 |目标|状态|主定理|
 |---|---|---|
@@ -7,6 +7,6 @@ F1–F5 DONE。F6 的 P05、P113 主等价式均已证，正在核验 Y5 与逐�
 |F3|DONE|AC.Grid.pair_identity、AC.Grid.pair_le、AC.second_le_psi、AC.subfamily_second|
 |F4|DONE|AC.IP.periods、AC.IP.fibre_matching、AC.IP.row_class、AC.IP.weight_bound、AC.IP.count_bound、AC.IP.trace_one|
 |F5|DONE|AC.dcrit_phi、AC.dcrit、AC.dcrit_period、AC.extension12、AC.extension14、AC.from_tail|
-|F6|PARTIAL（0 sorry，待 Y5 分桶）|AC.Energy.T_iff_equal、AC.Positive.plus_implies_T、AC.Ratio.E6、AC.Ratio.T_iff_ratio、AC.Ratio.Y3_finite、AC.Ratio.Y4_finite|
+|F6|DONE|AC.Energy.T_iff_equal、AC.Positive.plus_implies_T、AC.Ratio.E6、AC.Ratio.T_iff_ratio、AC.Ratio.Y3_finite、AC.Ratio.Y4_finite、AC.Ratio.Y5_panel、AC.Ratio.via_array|
 |F7|NOT STARTED|—|
 |F8|NOT STARTED|—|

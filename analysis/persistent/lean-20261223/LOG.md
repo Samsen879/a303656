@@ -196,3 +196,18 @@
 - 15:48　Bucket 单文件预检退出码 0。
 - 15:48　Y5Preview 单文件预检退出码 0。
 - 15:49　完整重查通过 175 份公理列表，增量加入 (Y4) 后累计 133 项主陈述、183 份公理列表。修正早期 STATEMENTS 中 split_bij 与 Fits.trace_avg 多摘录后续代码的问题，不改变 Lean 声明。31、271 异阶比单向 4/405，总费用 128/2025。
+- 12-26 15:50:15　Lean 单文件核验 `BucketStep.lean` 通过。
+- 12-26 15:51:31　Lean 单文件核验 `SievePass.lean` 通过。
+- 12-26 15:52:28　Lean 单文件核验 `SieveResult.lean` 通过。
+- 12-26 15:53:08　Lean 单文件核验 `Directions.lean` 通过。
+- 12-26 15:54:02　Lean 单文件核验 `BucketExample.lean` 未通过（1 处），L37:37: error: Tactic `decide` failed to reduce。
+- 12-26 15:54:15　Lean 单文件核验 `BucketExample.lean` 通过。
+- 12-26 15:55:10　Lean 单文件核验 `Rounding.lean` 通过。
+- 12-26 15:55:26　Lean 单文件核验 `Rounding.lean` 通过。
+- 15:57　F7 引入 LTE 所需 Mathlib.NumberTheory.Multiplicity，构建退出码 0。
+- 15:58　Beta 单文件预检退出码 1。
+- 15:59　Beta 单文件预检退出码 0。
+- 15:59　Coset 单文件预检退出码 1。
+- 16:00　Coset 单文件预检退出码 0。
+- 16:01　Orbits 单文件预检退出码 1。
+- 16:01　F6 完成。lake build 5931 jobs 通过，全量重查 144 条陈述、198 份公理清单。(Y5) 检查任意顺序的不同素数、每趟按指数递增、任意中间步骤和逐标签取整。F7 的预检仅在 .lake 内进行，下一阶段单独提交。按规定推送 F6。

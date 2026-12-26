@@ -5237,3 +5237,436 @@ $$
 (1,1) 阶比的 (Y4) 加权逐轮求和恰为 (E6)。C 包含任意有限面板及原生两种输入。
 
 实例见 `AC.Small.Y4_example`。
+
+## F6 · `AC.Ratio.bucket_gcd`
+
+[`A303656lean/Bucket.lean` L41](A303656lean/Bucket.lean#L41)
+
+```lean
+theorem bucket_gcd (A : Grid) (s : Shape) (q y : ℕ) :
+    u A s q (y.gcd (A.remD q)) = u A s q y ∧
+    v A s q (y.gcd (A.remD q)) = v A s q y ∧
+    den A s q (y.gcd (A.remD q)) = den A s q y
+```
+
+```text
+AC.Ratio.bucket_gcd : ∀ (A : AC.Grid) (s : AC.Shape) (q y : ℕ),
+  AC.Ratio.u A s q (y.gcd (A.remD q)) = AC.Ratio.u A s q y ∧
+    AC.Ratio.v A s q (y.gcd (A.remD q)) = AC.Ratio.v A s q y ∧
+      AC.Ratio.den A s q (y.gcd (A.remD q)) = AC.Ratio.den A s q y
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L62–72](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L62-L72)
+
+~~~~text
+固定轮、第二个阶比 $\tau$。记 $Z(e)=\sum_{e\mid y}W_{\tau,q}(y)$。第一个素数用 $h,g,H,m=h/q^{v_q(h)},n'=g/q^{v_q(g)},r=[m,n']$ 表示。令
+$$
+ Y_r(l)=\sum_{(y,r)=l}W_{\tau,q}(y),\qquad l\mid r.
+$$
+从按 $l\mid r$ 索引的数组 $Z(l)$ 出发，每个素数 $s\mid r$ 做一趟。按 $s$ 的指数**递增**，若 $sl\mid r$，将当前 $l$ 项减去当前 $sl$ 项。每一趟恰将该素数的“至少”条件换成准确指数，最高指数仍为“至少”。其它条件保持不变，每次运算的真结果非负，最终为 $Y_r(l)$。该操作也可用于每个标签单独向下取整后的整数质量，最后按同样计算出的个数向上补。直接对区间两端各自相减一般不能得出区间包围。
+
+若 $(y,r)=l$，置
+$$
+ u_l=(m,\beta'l),\quad v_l=(n',\alpha'l),\quad d_l=(r,\alpha'\beta'l).
+$$
+三者正是把 $l$ 换成 $y$ 的结果。局部若 $v_s(y)<v_s(r)$，则 $v_s(l)=v_s(y)$，反之三种 gcd 的第一个参数的 $s$ 部都已饱和。故这一端对整个第二阶比贡献恰为
+~~~~
+
+依靠两条低位轴都整除 r，分别将三个 gcd 中的 y 换为 gcd(y,r)。比原式更一般，不需先固定具体阶比对。
+
+实例见 `AC.Small.Y5_example`。
+
+## F6 · `AC.Ratio.Y5_finite`
+
+[`A303656lean/Endpoint.lean` L33](A303656lean/Endpoint.lean#L33)
+
+```lean
+theorem Y5_finite {M q : ℕ} {s : Shape} (hs : s.reduced) (hq : q ∈ heads M)
+    (A : Grid) (c : Grid → ℝ) :
+    Y5 M q (count c) A s = κ (schedC q) * ∑ B ∈ band M q s, c B * A.core B q
+```
+
+```text
+@AC.Ratio.Y5_finite : ∀ {M q : ℕ} {s : AC.Shape},
+  s.reduced →
+    q ∈ AC.heads M →
+      ∀ (A : AC.Grid) (c : AC.Grid → ℝ),
+        AC.Ratio.Y5 M q (AC.Ratio.count c) A s = AC.κ (AC.schedC q) * ∑ B ∈ AC.Ratio.band M q s, c B * A.core B q
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L62–77](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L62-L77)
+
+~~~~text
+固定轮、第二个阶比 $\tau$。记 $Z(e)=\sum_{e\mid y}W_{\tau,q}(y)$。第一个素数用 $h,g,H,m=h/q^{v_q(h)},n'=g/q^{v_q(g)},r=[m,n']$ 表示。令
+$$
+ Y_r(l)=\sum_{(y,r)=l}W_{\tau,q}(y),\qquad l\mid r.
+$$
+从按 $l\mid r$ 索引的数组 $Z(l)$ 出发，每个素数 $s\mid r$ 做一趟。按 $s$ 的指数**递增**，若 $sl\mid r$，将当前 $l$ 项减去当前 $sl$ 项。每一趟恰将该素数的“至少”条件换成准确指数，最高指数仍为“至少”。其它条件保持不变，每次运算的真结果非负，最终为 $Y_r(l)$。该操作也可用于每个标签单独向下取整后的整数质量，最后按同样计算出的个数向上补。直接对区间两端各自相减一般不能得出区间包围。
+
+若 $(y,r)=l$，置
+$$
+ u_l=(m,\beta'l),\quad v_l=(n',\alpha'l),\quad d_l=(r,\alpha'\beta'l).
+$$
+三者正是把 $l$ 换成 $y$ 的结果。局部若 $v_s(y)<v_s(r)$，则 $v_s(l)=v_s(y)$，反之三种 gcd 的第一个参数的 $s$ 部都已饱和。故这一端对整个第二阶比贡献恰为
+$$
+ \kappa_q\frac{I(r)}{H}\sum_{l\mid r}
+  \frac{Y_r(l)}{I(d_l)}\min\{u_l H/h,u_l t'/b',v_l H/g,v_l t'/a'\}.   \tag{Y5}
+$$
+只计算两阶比中的一个方向时对异阶比乘 2，对同阶比不乘，前者覆盖有序计费，后者已包括全部方向。
+~~~~
+
+逐格版本，第一端 A 固定，第二阶比所有格子的 c 计数可取任意实数。显式 κ、I(r)/H、Y、四数最小值和 I(d_l)，未乘第一端计数。
+
+实例见 `AC.Small.Y5_example`。
+
+## F6 · `AC.Ratio.Y5_panel`
+
+[`A303656lean/Endpoint.lean` L47](A303656lean/Endpoint.lean#L47)
+
+```lean
+theorem Y5_panel {M q : ℕ} {s : Shape} (hs : s.reduced) (hq : q ∈ heads M)
+    (p : IP) (hp : p.grid.top = q) {V : Panel} (hv : ∀ t ∈ V, t.grid.D ≤ M) :
+    Y5 M q (count (multiplicity V)) p.grid s =
+      ∑ t ∈ V with t.grid.top = q ∧ t.grid.shape = s, p.grid.edge t.grid
+```
+
+```text
+@AC.Ratio.Y5_panel : ∀ {M q : ℕ} {s : AC.Shape},
+  s.reduced →
+    q ∈ AC.heads M →
+      ∀ (p : AC.IP),
+        p.grid.top = q →
+          ∀ {V : AC.Panel},
+            (∀ t ∈ V, t.grid.D ≤ M) →
+              AC.Ratio.Y5 M q (AC.Ratio.count (AC.multiplicity V)) p.grid s =
+                ∑ t ∈ V with t.grid.top = q ∧ t.grid.shape = s, p.grid.edge t.grid
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L62–77](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L62-L77)
+
+~~~~text
+固定轮、第二个阶比 $\tau$。记 $Z(e)=\sum_{e\mid y}W_{\tau,q}(y)$。第一个素数用 $h,g,H,m=h/q^{v_q(h)},n'=g/q^{v_q(g)},r=[m,n']$ 表示。令
+$$
+ Y_r(l)=\sum_{(y,r)=l}W_{\tau,q}(y),\qquad l\mid r.
+$$
+从按 $l\mid r$ 索引的数组 $Z(l)$ 出发，每个素数 $s\mid r$ 做一趟。按 $s$ 的指数**递增**，若 $sl\mid r$，将当前 $l$ 项减去当前 $sl$ 项。每一趟恰将该素数的“至少”条件换成准确指数，最高指数仍为“至少”。其它条件保持不变，每次运算的真结果非负，最终为 $Y_r(l)$。该操作也可用于每个标签单独向下取整后的整数质量，最后按同样计算出的个数向上补。直接对区间两端各自相减一般不能得出区间包围。
+
+若 $(y,r)=l$，置
+$$
+ u_l=(m,\beta'l),\quad v_l=(n',\alpha'l),\quad d_l=(r,\alpha'\beta'l).
+$$
+三者正是把 $l$ 换成 $y$ 的结果。局部若 $v_s(y)<v_s(r)$，则 $v_s(l)=v_s(y)$，反之三种 gcd 的第一个参数的 $s$ 部都已饱和。故这一端对整个第二阶比贡献恰为
+$$
+ \kappa_q\frac{I(r)}{H}\sum_{l\mid r}
+  \frac{Y_r(l)}{I(d_l)}\min\{u_l H/h,u_l t'/b',v_l H/g,v_l t'/a'\}.   \tag{Y5}
+$$
+只计算两阶比中的一个方向时对异阶比乘 2，对同阶比不乘，前者覆盖有序计费，后者已包括全部方向。
+~~~~
+
+等价的任意有限面板版本。p 是固定第一端素数，原始 edge 已含 κ，按实际素数取和而非按格子。
+
+实例见 `AC.Small.Y5_example`。
+
+## F6 · `AC.Ratio.Y5_native`
+
+[`A303656lean/Endpoint.lean` L69](A303656lean/Endpoint.lean#L69)
+
+```lean
+theorem Y5_native {M q : ℕ} {s : Shape} (hs : s.reduced) (hq : q ∈ heads M)
+    (A : Grid) (L : ℕ) :
+    Y5 M q (native L) A s = κ (schedC q) * ∑ B ∈ band M q s, E1 L B * A.core B q
+```
+
+```text
+@AC.Ratio.Y5_native : ∀ {M q : ℕ} {s : AC.Shape},
+  s.reduced →
+    q ∈ AC.heads M →
+      ∀ (A : AC.Grid) (L : ℕ),
+        AC.Ratio.Y5 M q (AC.Ratio.native L) A s = AC.κ (AC.schedC q) * ∑ B ∈ AC.Ratio.band M q s, AC.E1 L B * A.core B q
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L62–77](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L62-L77)
+
+~~~~text
+固定轮、第二个阶比 $\tau$。记 $Z(e)=\sum_{e\mid y}W_{\tau,q}(y)$。第一个素数用 $h,g,H,m=h/q^{v_q(h)},n'=g/q^{v_q(g)},r=[m,n']$ 表示。令
+$$
+ Y_r(l)=\sum_{(y,r)=l}W_{\tau,q}(y),\qquad l\mid r.
+$$
+从按 $l\mid r$ 索引的数组 $Z(l)$ 出发，每个素数 $s\mid r$ 做一趟。按 $s$ 的指数**递增**，若 $sl\mid r$，将当前 $l$ 项减去当前 $sl$ 项。每一趟恰将该素数的“至少”条件换成准确指数，最高指数仍为“至少”。其它条件保持不变，每次运算的真结果非负，最终为 $Y_r(l)$。该操作也可用于每个标签单独向下取整后的整数质量，最后按同样计算出的个数向上补。直接对区间两端各自相减一般不能得出区间包围。
+
+若 $(y,r)=l$，置
+$$
+ u_l=(m,\beta'l),\quad v_l=(n',\alpha'l),\quad d_l=(r,\alpha'\beta'l).
+$$
+三者正是把 $l$ 换成 $y$ 的结果。局部若 $v_s(y)<v_s(r)$，则 $v_s(l)=v_s(y)$，反之三种 gcd 的第一个参数的 $s$ 部都已饱和。故这一端对整个第二阶比贡献恰为
+$$
+ \kappa_q\frac{I(r)}{H}\sum_{l\mid r}
+  \frac{Y_r(l)}{I(d_l)}\min\{u_l H/h,u_l t'/b',v_l H/g,v_l t'/a'\}.   \tag{Y5}
+$$
+只计算两阶比中的一个方向时对异阶比乘 2，对同阶比不乘，前者覆盖有序计费，后者已包括全部方向。
+~~~~
+
+用 Y1 cyclotomic 计数的原式。右侧将同格合并为 E1 乘原核。
+
+实例见 `AC.Small.Y5_example`。
+
+## F6 · `AC.Sieve.pass_partial`
+
+[`A303656lean/SievePass.lean` L86](A303656lean/SievePass.lean#L86)
+
+```lean
+theorem pass_partial (D : Finset ℕ) (w : ℕ → R) {r q : ℕ} {P : Finset ℕ}
+    (hp : P ⊆ r.primeFactors) (hq : q.Prime) (hn : q ∉ P)
+    {x : ℕ → R} (hx : ∀ l ∈ r.divisors, x l = batch D w r P l)
+    (i : ℕ) {l : ℕ} (hl : l ∈ r.divisors) :
+    sweep r q ((order r q).take i) x l =
+      if l ∈ (order r q).take i then batch D w r (insert q P) l else batch D w r P l
+```
+
+```text
+@AC.Sieve.pass_partial : ∀ {R : Type u_1} [inst : AddCommGroup R] (D : Finset ℕ) (w : ℕ → R) {r q : ℕ} {P : Finset ℕ},
+  P ⊆ r.primeFactors →
+    Nat.Prime q →
+      q ∉ P →
+        ∀ {x : ℕ → R},
+          (∀ l ∈ r.divisors, x l = AC.Sieve.batch D w r P l) →
+            ∀ (i : ℕ) {l : ℕ},
+              l ∈ r.divisors →
+                AC.Sieve.sweep r q (List.take i (AC.Sieve.order r q)) x l =
+                  if l ∈ List.take i (AC.Sieve.order r q) then AC.Sieve.batch D w r (insert q P) l
+                  else AC.Sieve.batch D w r P l
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L62–66](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L62-L66)
+
+~~~~text
+固定轮、第二个阶比 $\tau$。记 $Z(e)=\sum_{e\mid y}W_{\tau,q}(y)$。第一个素数用 $h,g,H,m=h/q^{v_q(h)},n'=g/q^{v_q(g)},r=[m,n']$ 表示。令
+$$
+ Y_r(l)=\sum_{(y,r)=l}W_{\tau,q}(y),\qquad l\mid r.
+$$
+从按 $l\mid r$ 索引的数组 $Z(l)$ 出发，每个素数 $s\mid r$ 做一趟。按 $s$ 的指数**递增**，若 $sl\mid r$，将当前 $l$ 项减去当前 $sl$ 项。每一趟恰将该素数的“至少”条件换成准确指数，最高指数仍为“至少”。其它条件保持不变，每次运算的真结果非负，最终为 $Y_r(l)$。该操作也可用于每个标签单独向下取整后的整数质量，最后按同样计算出的个数向上补。直接对区间两端各自相减一般不能得出区间包围。
+~~~~
+
+对按素因子 q 的指数递增排序的除数表，就地 foldl 更新任意前 i 项。已更新的索引达到新精度，其余保持旧精度，证明覆盖每一步。
+
+实例见 `AC.Small.integer_sieve`。
+
+## F6 · `AC.Sieve.intermediate_nonneg`
+
+[`A303656lean/SieveResult.lean` L48](A303656lean/SieveResult.lean#L48)
+
+```lean
+theorem intermediate_nonneg [PartialOrder R] [IsOrderedAddMonoid R]
+    {D : Finset ℕ} {w : ℕ → R} (hw : ∀ y ∈ D, 0 ≤ w y)
+    {r q l : ℕ} {ps : List ℕ} (hn : (q :: ps).Nodup)
+    (hp : (q :: ps).toFinset ⊆ r.primeFactors) (i : ℕ) (hl : l ∈ r.divisors) :
+    0 ≤ sweep r q ((order r q).take i) (run r (initialArray D w) ps) l
+```
+
+```text
+@AC.Sieve.intermediate_nonneg : ∀ {R : Type u_1} [inst : AddCommGroup R] [inst_1 : PartialOrder R]
+  [IsOrderedAddMonoid R] {D : Finset ℕ} {w : ℕ → R},
+  (∀ y ∈ D, 0 ≤ w y) →
+    ∀ {r q l : ℕ} {ps : List ℕ},
+      (q :: ps).Nodup →
+        (q :: ps).toFinset ⊆ r.primeFactors →
+          ∀ (i : ℕ),
+            l ∈ r.divisors →
+              0 ≤
+                AC.Sieve.sweep r q (List.take i (AC.Sieve.order r q)) (AC.Sieve.run r (AC.Sieve.initialArray D w) ps) l
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L66–66](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L66-L66)
+
+~~~~text
+从按 $l\mid r$ 索引的数组 $Z(l)$ 出发，每个素数 $s\mid r$ 做一趟。按 $s$ 的指数**递增**，若 $sl\mid r$，将当前 $l$ 项减去当前 $sl$ 项。每一趟恰将该素数的“至少”条件换成准确指数，最高指数仍为“至少”。其它条件保持不变，每次运算的真结果非负，最终为 $Y_r(l)$。该操作也可用于每个标签单独向下取整后的整数质量，最后按同样计算出的个数向上补。直接对区间两端各自相减一般不能得出区间包围。
+~~~~
+
+任意已完成的无重素数列表、任意当前趟前缀、任意有效格子均非负。非负性要求权重非负，适用于 ℤ 与 ℝ。
+
+实例见 `AC.Small.integer_sieve`。
+
+## F6 · `AC.Sieve.compute_eq`
+
+[`A303656lean/SieveResult.lean` L42](A303656lean/SieveResult.lean#L42)
+
+```lean
+theorem compute_eq (D : Finset ℕ) (w : ℕ → R) {r l : ℕ} (hl : l ∈ r.divisors) :
+    compute r (initialArray D w) l = ∑ y ∈ D with y.gcd r = l, w y
+```
+
+```text
+@AC.Sieve.compute_eq : ∀ {R : Type u_1} [inst : AddCommGroup R] (D : Finset ℕ) (w : ℕ → R) {r l : ℕ},
+  l ∈ r.divisors → AC.Sieve.compute r (AC.Sieve.initialArray D w) l = ∑ y ∈ D with y.gcd r = l, w y
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L62–66](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L62-L66)
+
+~~~~text
+固定轮、第二个阶比 $\tau$。记 $Z(e)=\sum_{e\mid y}W_{\tau,q}(y)$。第一个素数用 $h,g,H,m=h/q^{v_q(h)},n'=g/q^{v_q(g)},r=[m,n']$ 表示。令
+$$
+ Y_r(l)=\sum_{(y,r)=l}W_{\tau,q}(y),\qquad l\mid r.
+$$
+从按 $l\mid r$ 索引的数组 $Z(l)$ 出发，每个素数 $s\mid r$ 做一趟。按 $s$ 的指数**递增**，若 $sl\mid r$，将当前 $l$ 项减去当前 $sl$ 项。每一趟恰将该素数的“至少”条件换成准确指数，最高指数仍为“至少”。其它条件保持不变，每次运算的真结果非负，最终为 $Y_r(l)$。该操作也可用于每个标签单独向下取整后的整数质量，最后按同样计算出的个数向上补。直接对区间两端各自相减一般不能得出区间包围。
+~~~~
+
+整张数组的 gcd 还原定理。initialArray 是原 Z，经每个素数一趟更新得到直接按 gcd 分桶的值。可用任意加法交换群。
+
+实例见 `AC.Small.integer_sieve`。
+
+## F6 · `AC.Sieve.round_bounds`
+
+[`A303656lean/Rounding.lean` L42](A303656lean/Rounding.lean#L42)
+
+```lean
+theorem round_bounds (S : Finset α) (y : α → ℕ) (w : α → ℝ) (K : ℝ)
+    {r l : ℕ} (hl : l ∈ r.divisors) :
+    let a := compute r (byLabel S y (fun i => ⌊K * w i⌋)) l
+    let n := compute r (byLabel S y (fun _ => (1:ℤ))) l
+    (a:ℝ) ≤ K * (∑ i ∈ S with (y i).gcd r = l, w i) ∧
+      K * (∑ i ∈ S with (y i).gcd r = l, w i) ≤ (a:ℝ) + n
+```
+
+```text
+@AC.Sieve.round_bounds : ∀ {α : Type u_1} (S : Finset α) (y : α → ℕ) (w : α → ℝ) (K : ℝ) {r l : ℕ},
+  l ∈ r.divisors →
+    have a := AC.Sieve.compute r (AC.Sieve.byLabel S y fun i => ⌊K * w i⌋) l;
+    have n := AC.Sieve.compute r (AC.Sieve.byLabel S y fun x => 1) l;
+    ↑a ≤ K * ∑ i ∈ S with (y i).gcd r = l, w i ∧ K * ∑ i ∈ S with (y i).gcd r = l, w i ≤ ↑a + ↑n
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L66–66](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L66-L66)
+
+~~~~text
+从按 $l\mid r$ 索引的数组 $Z(l)$ 出发，每个素数 $s\mid r$ 做一趟。按 $s$ 的指数**递增**，若 $sl\mid r$，将当前 $l$ 项减去当前 $sl$ 项。每一趟恰将该素数的“至少”条件换成准确指数，最高指数仍为“至少”。其它条件保持不变，每次运算的真结果非负，最终为 $Y_r(l)$。该操作也可用于每个标签单独向下取整后的整数质量，最后按同样计算出的个数向上补。直接对区间两端各自相减一般不能得出区间包围。
+~~~~
+
+对标签先逐个向下取整再合并。分桶后的整数下界加上同一算法的标签个数给出上界。保留放大系数 K，结论针对放大后的质量。
+
+实例见 `AC.Small.duplicate_labels`。
+
+## F6 · `AC.Ratio.array_panel`
+
+[`A303656lean/SieveResult.lean` L78](A303656lean/SieveResult.lean#L78)
+
+```lean
+theorem array_panel {M q : ℕ} {s : Shape} (hs : s.reduced) (hq : q ∈ heads M)
+    (p : IP) (hp : p.grid.top = q) {V : Panel} (hv : ∀ t ∈ V, t.grid.D ≤ M) :
+    Y5array M q (count (multiplicity V)) p.grid s =
+      ∑ t ∈ V with t.grid.top = q ∧ t.grid.shape = s, p.grid.edge t.grid
+```
+
+```text
+@AC.Ratio.array_panel : ∀ {M q : ℕ} {s : AC.Shape},
+  s.reduced →
+    q ∈ AC.heads M →
+      ∀ (p : AC.IP),
+        p.grid.top = q →
+          ∀ {V : AC.Panel},
+            (∀ t ∈ V, t.grid.D ≤ M) →
+              AC.Ratio.Y5array M q (AC.Ratio.count (AC.multiplicity V)) p.grid s =
+                ∑ t ∈ V with t.grid.top = q ∧ t.grid.shape = s, p.grid.edge t.grid
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L62–77](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L62-L77)
+
+~~~~text
+固定轮、第二个阶比 $\tau$。记 $Z(e)=\sum_{e\mid y}W_{\tau,q}(y)$。第一个素数用 $h,g,H,m=h/q^{v_q(h)},n'=g/q^{v_q(g)},r=[m,n']$ 表示。令
+$$
+ Y_r(l)=\sum_{(y,r)=l}W_{\tau,q}(y),\qquad l\mid r.
+$$
+从按 $l\mid r$ 索引的数组 $Z(l)$ 出发，每个素数 $s\mid r$ 做一趟。按 $s$ 的指数**递增**，若 $sl\mid r$，将当前 $l$ 项减去当前 $sl$ 项。每一趟恰将该素数的“至少”条件换成准确指数，最高指数仍为“至少”。其它条件保持不变，每次运算的真结果非负，最终为 $Y_r(l)$。该操作也可用于每个标签单独向下取整后的整数质量，最后按同样计算出的个数向上补。直接对区间两端各自相减一般不能得出区间包围。
+
+若 $(y,r)=l$，置
+$$
+ u_l=(m,\beta'l),\quad v_l=(n',\alpha'l),\quad d_l=(r,\alpha'\beta'l).
+$$
+三者正是把 $l$ 换成 $y$ 的结果。局部若 $v_s(y)<v_s(r)$，则 $v_s(l)=v_s(y)$，反之三种 gcd 的第一个参数的 $s$ 部都已饱和。故这一端对整个第二阶比贡献恰为
+$$
+ \kappa_q\frac{I(r)}{H}\sum_{l\mid r}
+  \frac{Y_r(l)}{I(d_l)}\min\{u_l H/h,u_l t'/b',v_l H/g,v_l t'/a'\}.   \tag{Y5}
+$$
+只计算两阶比中的一个方向时对异阶比乘 2，对同阶比不乘，前者覆盖有序计费，后者已包括全部方向。
+~~~~
+
+将 Y5_panel 左侧替换为实际排序更新后的数组，右侧仍是 (9) 的实素数费用。
+
+实例见 `AC.Small.Y5_example`。
+
+## F6 · `AC.Ratio.directions`
+
+[`A303656lean/Directions.lean` L33](A303656lean/Directions.lean#L33)
+
+```lean
+theorem directions {M q : ℕ} {s t : Shape} (hs : s.reduced) (ht : t.reduced)
+    (hq : q ∈ heads M) (c : Grid → ℝ) :
+    (∑ ij ∈ ({(s,t),(t,s)} : Finset (Shape × Shape)), direction M q c ij.1 ij.2) =
+      (if s = t then 1 else 2) * direction M q c s t
+```
+
+```text
+@AC.Ratio.directions : ∀ {M q : ℕ} {s t : AC.Shape},
+  s.reduced →
+    t.reduced →
+      q ∈ AC.heads M →
+        ∀ (c : AC.Grid → ℝ),
+          ∑ ij ∈ {(s, t), (t, s)}, AC.Ratio.direction M q c ij.1 ij.2 =
+            (if s = t then 1 else 2) * AC.Ratio.direction M q c s t
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L72–77](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L72-L77)
+
+~~~~text
+三者正是把 $l$ 换成 $y$ 的结果。局部若 $v_s(y)<v_s(r)$，则 $v_s(l)=v_s(y)$，反之三种 gcd 的第一个参数的 $s$ 部都已饱和。故这一端对整个第二阶比贡献恰为
+$$
+ \kappa_q\frac{I(r)}{H}\sum_{l\mid r}
+  \frac{Y_r(l)}{I(d_l)}\min\{u_l H/h,u_l t'/b',v_l H/g,v_l t'/a'\}.   \tag{Y5}
+$$
+只计算两阶比中的一个方向时对异阶比乘 2，对同阶比不乘，前者覆盖有序计费，后者已包括全部方向。
+~~~~
+
+两种方向以有序形状对的 Finset 表示，同阶比时自动去重，不同阶比才乘二。
+
+实例见 `AC.Small.directions_example`。
+
+## F6 · `AC.Ratio.via_array`
+
+[`A303656lean/Directions.lean` L43](A303656lean/Directions.lean#L43)
+
+```lean
+theorem via_array (M : ℕ) (c : Grid → ℝ) :
+    (∑ q ∈ heads M, ∑ s ∈ shapes M, ∑ t ∈ shapes M, direction M q c s t) =
+      cellBill (cells M) c
+```
+
+```text
+AC.Ratio.via_array : ∀ (M : ℕ) (c : AC.Grid → ℝ),
+  ∑ q ∈ AC.heads M, ∑ s ∈ AC.shapes M, ∑ t ∈ AC.shapes M, AC.Ratio.direction M q c s t = AC.cellBill (AC.cells M) c
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L62–79](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L62-L79)
+
+~~~~text
+固定轮、第二个阶比 $\tau$。记 $Z(e)=\sum_{e\mid y}W_{\tau,q}(y)$。第一个素数用 $h,g,H,m=h/q^{v_q(h)},n'=g/q^{v_q(g)},r=[m,n']$ 表示。令
+$$
+ Y_r(l)=\sum_{(y,r)=l}W_{\tau,q}(y),\qquad l\mid r.
+$$
+从按 $l\mid r$ 索引的数组 $Z(l)$ 出发，每个素数 $s\mid r$ 做一趟。按 $s$ 的指数**递增**，若 $sl\mid r$，将当前 $l$ 项减去当前 $sl$ 项。每一趟恰将该素数的“至少”条件换成准确指数，最高指数仍为“至少”。其它条件保持不变，每次运算的真结果非负，最终为 $Y_r(l)$。该操作也可用于每个标签单独向下取整后的整数质量，最后按同样计算出的个数向上补。直接对区间两端各自相减一般不能得出区间包围。
+
+若 $(y,r)=l$，置
+$$
+ u_l=(m,\beta'l),\quad v_l=(n',\alpha'l),\quad d_l=(r,\alpha'\beta'l).
+$$
+三者正是把 $l$ 换成 $y$ 的结果。局部若 $v_s(y)<v_s(r)$，则 $v_s(l)=v_s(y)$，反之三种 gcd 的第一个参数的 $s$ 部都已饱和。故这一端对整个第二阶比贡献恰为
+$$
+ \kappa_q\frac{I(r)}{H}\sum_{l\mid r}
+  \frac{Y_r(l)}{I(d_l)}\min\{u_l H/h,u_l t'/b',v_l H/g,v_l t'/a'\}.   \tag{Y5}
+$$
+只计算两阶比中的一个方向时对异阶比乘 2，对同阶比不乘，前者覆盖有序计费，后者已包括全部方向。
+
+**检验。** `python3 -I -B code/shape.py` 用 Fraction 将 (Y3)、(Y5) 与原始三项最小值的 (9) 逐面板比较，另在每个相同阶比内核对 (Y4)，逐格对照 gcd 分桶。$p\le500,4000,14000$ 三个参考面板分别有 49、279、832 个惰性素数，151、1537、6844 个有序项。另用含 448 种阶格的形式面板检验 567262 个带重数有序项，含 $q=3,5,7,37$、$j=0$、两轴方向互换及重复阶。全部精确相等。
+~~~~
+
+所有轮和有序阶比汇总的正确性推论。用实际计算出的 Z→Y 数组恢复逐格费用。
+
+实例见 `AC.Small.Y5_example`。

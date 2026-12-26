@@ -1688,5 +1688,137 @@
       "Small.Y4_example"
     ],
     "test": "两指数合并的原始 64/243 不变。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.bucket_gcd",
+    "refs": [
+      "Y:62-72"
+    ],
+    "comparison": "依靠两条低位轴都整除 r，分别将三个 gcd 中的 y 换为 gcd(y,r)。比原式更一般，不需先固定具体阶比对。",
+    "examples": [
+      "Small.Y5_example"
+    ],
+    "test": "同一轮 31、271 的异阶比分桶以及 L=3 的原生截断。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y5_finite",
+    "refs": [
+      "Y:62-77"
+    ],
+    "comparison": "逐格版本，第一端 A 固定，第二阶比所有格子的 c 计数可取任意实数。显式 κ、I(r)/H、Y、四数最小值和 I(d_l)，未乘第一端计数。",
+    "examples": [
+      "Small.Y5_example"
+    ],
+    "test": "第一端 p=31 到 (9,5) 组的单向费用为 16/1215。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y5_panel",
+    "refs": [
+      "Y:62-77"
+    ],
+    "comparison": "等价的任意有限面板版本。p 是固定第一端素数，原始 edge 已含 κ，按实际素数取和而非按格子。",
+    "examples": [
+      "Small.Y5_example"
+    ],
+    "test": "同 top 的不同阶比情况，在有限面板上核对单向 (9)。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y5_native",
+    "refs": [
+      "Y:62-77"
+    ],
+    "comparison": "用 Y1 cyclotomic 计数的原式。右侧将同格合并为 E1 乘原核。",
+    "examples": [
+      "Small.Y5_example"
+    ],
+    "test": "M=3、L=3 的唯一原生标签取 7，含自身对角的费用为 4/27。"
+  },
+  {
+    "goal": "F6",
+    "name": "Sieve.pass_partial",
+    "refs": [
+      "Y:62-66"
+    ],
+    "comparison": "对按素因子 q 的指数递增排序的除数表，就地 foldl 更新任意前 i 项。已更新的索引达到新精度，其余保持旧精度，证明覆盖每一步。",
+    "examples": [
+      "Small.integer_sieve"
+    ],
+    "test": "r=45，在完成 5 的一趟后验证 3 的任意前缀，按 v₃ 包含 0、1、2 三层。"
+  },
+  {
+    "goal": "F6",
+    "name": "Sieve.intermediate_nonneg",
+    "refs": [
+      "Y:66-66"
+    ],
+    "comparison": "任意已完成的无重素数列表、任意当前趟前缀、任意有效格子均非负。非负性要求权重非负，适用于 ℤ 与 ℝ。",
+    "examples": [
+      "Small.integer_sieve"
+    ],
+    "test": "整数数组在 r=45 时含两个素数，验证所有中间值非负。"
+  },
+  {
+    "goal": "F6",
+    "name": "Sieve.compute_eq",
+    "refs": [
+      "Y:62-66"
+    ],
+    "comparison": "整张数组的 gcd 还原定理。initialArray 是原 Z，经每个素数一趟更新得到直接按 gcd 分桶的值。可用任意加法交换群。",
+    "examples": [
+      "Small.integer_sieve"
+    ],
+    "test": "Z(3)=6，Y(3)=1、Y(15)=2、Y(45)=2。"
+  },
+  {
+    "goal": "F6",
+    "name": "Sieve.round_bounds",
+    "refs": [
+      "Y:66-66"
+    ],
+    "comparison": "对标签先逐个向下取整再合并。分桶后的整数下界加上同一算法的标签个数给出上界。保留放大系数 K，结论针对放大后的质量。",
+    "examples": [
+      "Small.duplicate_labels"
+    ],
+    "test": "两个同 y 标签各重 11/3，K=2 时数组区间 [14,16] 包含放大后质量 44/3。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.array_panel",
+    "refs": [
+      "Y:62-77"
+    ],
+    "comparison": "将 Y5_panel 左侧替换为实际排序更新后的数组，右侧仍是 (9) 的实素数费用。",
+    "examples": [
+      "Small.Y5_example"
+    ],
+    "test": "异阶比方向及原生单格的两项检查。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.directions",
+    "refs": [
+      "Y:72-77"
+    ],
+    "comparison": "两种方向以有序形状对的 Finset 表示，同阶比时自动去重，不同阶比才乘二。",
+    "examples": [
+      "Small.directions_example"
+    ],
+    "test": "不同阶比总费 32/1215，同阶比 (1,1) 总费 64/243。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.via_array",
+    "refs": [
+      "Y:62-79"
+    ],
+    "comparison": "所有轮和有序阶比汇总的正确性推论。用实际计算出的 Z→Y 数组恢复逐格费用。",
+    "examples": [
+      "Small.Y5_example"
+    ],
+    "test": "31、271 的含全部方向与对角的总费 128/2025。"
   }
 ]

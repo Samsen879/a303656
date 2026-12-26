@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 133 个主定理条目，连同实例共检查 183 个不同声明。
+共 144 个主定理条目，连同实例共检查 198 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -1984,6 +1984,175 @@ AC.Small.Y4_cut : AC.Ratio.Y4 3 3 (AC.Ratio.native 3) AC.Ratio.flat = 1 / 9 ∧ 
 两指数合并的原始 64/243 不变。
 
 共用前文实例 `AC.Small.Y4_example`。
+
+## F6 · `AC.Ratio.bucket_gcd`
+
+```text
+#print axioms AC.Ratio.bucket_gcd
+'AC.Ratio.bucket_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+同一轮 31、271 的异阶比分桶以及 L=3 的原生截断。
+
+[`AC.Small.Y5_example`](A303656lean/BucketExample.lean#L60)
+
+```text
+AC.Small.Y5_example : AC.Ratio.Y5array 135 5 (AC.Ratio.count (AC.multiplicity AC.Small.uneven)) AC.Small.p31.grid
+      AC.Small.skew' =
+    16 / 1215 ∧
+  AC.Ratio.Y5array 3 3 (AC.Ratio.native 3) AC.Small.p7.grid AC.Ratio.flat = 4 / 27 ∧
+    AC.Ratio.Y5 135 5 (AC.Ratio.count (AC.multiplicity AC.Small.uneven)) AC.Small.p31.grid AC.Small.skew' = 16 / 1215 ∧
+      ∑ q ∈ AC.heads 135,
+          ∑ s ∈ AC.shapes 135, ∑ t ∈ AC.shapes 135, AC.Ratio.direction 135 q (AC.multiplicity AC.Small.uneven) s t =
+        128 / 2025
+#print axioms AC.Small.Y5_example
+'AC.Small.Y5_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Ratio.Y5_finite`
+
+```text
+#print axioms AC.Ratio.Y5_finite
+'AC.Ratio.Y5_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+第一端 p=31 到 (9,5) 组的单向费用为 16/1215。
+
+共用前文实例 `AC.Small.Y5_example`。
+
+## F6 · `AC.Ratio.Y5_panel`
+
+```text
+#print axioms AC.Ratio.Y5_panel
+'AC.Ratio.Y5_panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+同 top 的不同阶比情况，在有限面板上核对单向 (9)。
+
+共用前文实例 `AC.Small.Y5_example`。
+
+## F6 · `AC.Ratio.Y5_native`
+
+```text
+#print axioms AC.Ratio.Y5_native
+'AC.Ratio.Y5_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+M=3、L=3 的唯一原生标签取 7，含自身对角的费用为 4/27。
+
+共用前文实例 `AC.Small.Y5_example`。
+
+## F6 · `AC.Sieve.pass_partial`
+
+```text
+#print axioms AC.Sieve.pass_partial
+'AC.Sieve.pass_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+r=45，在完成 5 的一趟后验证 3 的任意前缀，按 v₃ 包含 0、1、2 三层。
+
+[`AC.Small.integer_sieve`](A303656lean/BucketExample.lean#L17)
+
+```text
+AC.Small.integer_sieve : AC.Sieve.initialArray AC.Small.labels (fun x => 1) 3 = 6 ∧
+  AC.Sieve.compute 45 (AC.Sieve.initialArray AC.Small.labels fun x => 1) 3 = 1 ∧
+    AC.Sieve.compute 45 (AC.Sieve.initialArray AC.Small.labels fun x => 1) 15 = 2 ∧
+      AC.Sieve.compute 45 (AC.Sieve.initialArray AC.Small.labels fun x => 1) 45 = 2 ∧
+        ∀ (i l : ℕ),
+          l ∣ 45 →
+            0 ≤
+              AC.Sieve.sweep 45 3 (List.take i (AC.Sieve.order 45 3))
+                (AC.Sieve.run 45 (AC.Sieve.initialArray AC.Small.labels fun x => 1) [5]) l
+#print axioms AC.Small.integer_sieve
+'AC.Small.integer_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Sieve.intermediate_nonneg`
+
+```text
+#print axioms AC.Sieve.intermediate_nonneg
+'AC.Sieve.intermediate_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+整数数组在 r=45 时含两个素数，验证所有中间值非负。
+
+共用前文实例 `AC.Small.integer_sieve`。
+
+## F6 · `AC.Sieve.compute_eq`
+
+```text
+#print axioms AC.Sieve.compute_eq
+'AC.Sieve.compute_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+Z(3)=6，Y(3)=1、Y(15)=2、Y(45)=2。
+
+共用前文实例 `AC.Small.integer_sieve`。
+
+## F6 · `AC.Sieve.round_bounds`
+
+```text
+#print axioms AC.Sieve.round_bounds
+'AC.Sieve.round_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+两个同 y 标签各重 11/3，K=2 时数组区间 [14,16] 包含放大后质量 44/3。
+
+[`AC.Small.duplicate_labels`](A303656lean/Rounding.lean#L60)
+
+```text
+AC.Small.duplicate_labels : have w := fun x => 11 / 3;
+have y := fun x => 15;
+have a := AC.Sieve.compute 45 (AC.Sieve.byLabel Finset.univ y fun i => ⌊2 * w i⌋) 15;
+have n := AC.Sieve.compute 45 (AC.Sieve.byLabel Finset.univ y fun x => 1) 15;
+a = 14 ∧ n = 2 ∧ ↑a ≤ 2 * ∑ i, w i ∧ 2 * ∑ i, w i ≤ ↑a + ↑n
+#print axioms AC.Small.duplicate_labels
+'AC.Small.duplicate_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Ratio.array_panel`
+
+```text
+#print axioms AC.Ratio.array_panel
+'AC.Ratio.array_panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+异阶比方向及原生单格的两项检查。
+
+共用前文实例 `AC.Small.Y5_example`。
+
+## F6 · `AC.Ratio.directions`
+
+```text
+#print axioms AC.Ratio.directions
+'AC.Ratio.directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+不同阶比总费 32/1215，同阶比 (1,1) 总费 64/243。
+
+[`AC.Small.directions_example`](A303656lean/BucketExample.lean#L76)
+
+```text
+AC.Small.directions_example : ∑ ij ∈ {(AC.Small.skew, AC.Small.skew'), (AC.Small.skew', AC.Small.skew)},
+      AC.Ratio.direction 135 5 (AC.multiplicity AC.Small.uneven) ij.1 ij.2 =
+    32 / 1215 ∧
+  ∑ ij ∈ {(AC.Ratio.flat, AC.Ratio.flat), (AC.Ratio.flat, AC.Ratio.flat)},
+      AC.Ratio.direction 9 3 (AC.multiplicity AC.Small.both) ij.1 ij.2 =
+    64 / 243
+#print axioms AC.Small.directions_example
+'AC.Small.directions_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Ratio.via_array`
+
+```text
+#print axioms AC.Ratio.via_array
+'AC.Ratio.via_array' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+31、271 的含全部方向与对角的总费 128/2025。
+
+共用前文实例 `AC.Small.Y5_example`。
 
 ## F4 · fibrekit 逐项核对
 

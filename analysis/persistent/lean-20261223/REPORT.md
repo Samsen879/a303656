@@ -1,4 +1,4 @@
-F1–F5 与 P05、P113 的主归约已证，F6 剩 (Y5) 与 gcd 分桶。
+F1–F6 全部已证，累计核查 144 条主陈述和 198 份公理列表，正在进行 F7。
 
 ## 已形式化的定理
 
@@ -39,6 +39,9 @@ F1–F5 与 P05、P113 的主归约已证，F6 剩 (Y5) 与 gcd 分桶。
 |`AC.Ratio.Gamma_split`、`AC.Ratio.J_pos`、`AC.Ratio.X_expansion`|SHAPES L18–32、L47|
 |`AC.Ratio.Y3_finite`、`AC.Ratio.Y3_native`、`AC.Ratio.T_iff_ratio`|SHAPES (Y3) L34–47，TARGET L41–54|
 |`AC.Ratio.Y4_finite`、`AC.Ratio.Y4_native`、`AC.Ratio.E6_square`|SHAPES (Y4) L49–58|
+|`AC.Ratio.bucket_gcd`、`AC.Ratio.Y5_panel`、`AC.Ratio.Y5_native`|SHAPES (Y5) L62–77|
+|`AC.Sieve.compute_eq`、`AC.Sieve.intermediate_nonneg`、`AC.Sieve.round_bounds`|SHAPES L62–66|
+|`AC.Ratio.array_panel`、`AC.Ratio.directions`、`AC.Ratio.via_array`|SHAPES L72–79|
 
 ## FINDINGS
 
@@ -56,4 +59,4 @@ F1–F5 与 P05、P113 的主归约已证，F6 剩 (Y5) 与 gcd 分桶。
 
 ## 唯一最好的下一步
 
-核验 (Y5) 的单端费用和按指数递增的逐素数分桶。
+从模 n 的两平方解数定义局部密度，证明 L2 的 2、3 局部条件。
