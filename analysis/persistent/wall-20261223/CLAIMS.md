@@ -979,3 +979,23 @@ Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 以 (ZQ1) 选择实际截点，给出相对 3/4 的要求。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-50
+Lane / sub-task / target: A / 对原 S 正比例要求的进一步分离 / P196 与 (N)
+Headline (one sentence): 提前报坏的树和 (N) 的模型 req 至多 3/4，低于 P196 原密度一要求，同阶同单颗点数仍容许任意晚全覆盖。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 两完整表 Q± 保留 WHOLE §1 的共同约束，各有 (ZQ9)。Q+ 在 (X1) 参数下按 EARLY 首报停止的正部 <.965，对任意有限面板和所有固定 targets 有 (N)。Q− 在任意晚尾部全覆盖。相对模型中 (ZQ10) 成立，有趋零增量输入时 req₁=1/2。
+Hypotheses / conditions (verbatim): THREEQUARTERS §§1–3 的局部底数与精度选择。模型类须含正表。真实惰性素数与前缀至 10^9，起点未有效化，费用常数有效。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P195、268；P-WALL-32–33、41–42、45–49。
+Proof location (section numbers of this report): THREEQUARTERS.md §§1–3。
+Most fragile step: 用完整低位 gcd 后共有的高部从分子扣走；每个高素数都能按 n/l 计数。精度趋零的阶分布另需两颗近四分之一次幂的计数。
+Numerical checks done (what, code location, result): code/three_quarters.py 在 48 颗九项标号上证明只用 top 的 (Y2) 不过，提前主幂有严格余量；48 颗四项另查。code/early.py 核联合预算。
+What this does NOT show: 不将提前报坏归给未经改动的真实 (X1) 正部，也没有给出原生 3,5 的 req 上界或 A 档。
+Inputs still missing for the target: 对原生问题仍需底数特有的跨标签信息。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 区分允许提前报坏与只收真实并集的可达范围。
+=== END CARD ===
+```
