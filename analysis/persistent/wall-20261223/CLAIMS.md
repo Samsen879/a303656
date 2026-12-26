@@ -839,3 +839,43 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 区分子面板障碍和正比例整窗本身的约束。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-43
+Lane / sub-task / target: A / 整窗共同测度的原生上界 / P196 与 (N)
+Headline (one sentence): 在原生面板上共用一个素数方向和一个单位倍数，零线总价可由高度控制，非零目标可由 Haar 最大值和一个投影余项控制。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): DIRECTIONS (U11) 全部子面板同时成立，(U12) 下所有 L_A≥L/√V 的子集都通过 (U2)。两类条件可删去非零总价假设，特别含双轴等阶情形。
+Hypotheses / conditions (verbatim): 真实惰性素数的任意非空面板 ⊂(X,2X]，V=log X≥20000，8max(L,e^16)≤Y≤exp(2V)；(U12) 另用 V≥10^8、L≥X^.30、最大 gcd≤X^.89、非零最大值和≤L/V^5。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-NTAIL-20、472 §1.1，PINNED (R1)；P-WALL-15、37。
+Proof location (section numbers of this report): DIRECTIONS.md §§1–4、6。
+Most fragile step: 一次取 i,j,σ,t 全窗共用。固定点确定 t 的周期，行列式间距给可用方向数，取对数前另证单颗最大值。
+Numerical checks done (what, code location, result): code/directions.py 四个单位版原生窗，逐投影和所有有质量的 targets，末窗检查 538688 个点。
+What this does NOT show: 没有通过所有小支撑，单一共同测度测试不充分，不替代真实 avoidance 核。
+Inputs still missing for the target: 若要得到更强障碍，需保留实际小支撑或使用非零目标。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 去除 Y 与全部支撑量的耦合。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-44
+Lane / sub-task / target: A / 方向在本地非单位时的整窗估计 / P196 与 (N)
+Headline (one sentence): 整窗上可使用短于全部支撑对数的方向，等阶 D≤X^(7/9) 的对数总量降到 X^(7/27) 乘对数因子。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): (U16)、(U17) 对原生素数的共同测度。取 Y=X^.30，若 gcd≤X^.90 且 W_+≤X^.30，则 L_A≥X^.301 的子集同时通过 (U2)。等阶 h=g 时可对 (U11) 去掉 Y≥8L，特别有 (U17)。
+Hypotheses / conditions (verbatim): 原生素数面板与 P43 相同，V≥10^8，X^(1/4)≤Y≤X。等阶 (U17) 还用 D≤X^(7/9)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-43 与其依赖。
+Proof location (section numbers of this report): DIRECTIONS.md §§5–6。
+Most fragile step: 双轴同时降阶至多 Y 倍时要按非零有序差而非均匀点数估计。等阶时两坐标共同恢复 t。
+Numerical checks done (what, code location, result): code/directions.py 四个全部版原生窗。末窗 7980 个方向三种情形为 5148、2612、220，点次 6541920，各类别方向上界全过。
+What this does NOT show: 没有证明真实核二阶所需的平方根总量，也不证明全部非零 Haar 最大值和已经达标。
+Inputs still missing for the target: 近满两阶的 gcd 主项和小支撑分别待判。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 检查哪些原生窗有足够多的实际数字。
+=== END CARD ===
+```
