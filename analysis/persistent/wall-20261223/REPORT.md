@@ -1,6 +1,6 @@
 # P196 到底挡在哪里
 
-**B(2) · 在真实光滑素数上，即使两份局部底数表逐颗同阶、同目标点数、同指定低位 trace，均满足原生整数的全部单方向分圆大小界，仍可一份用真实并集核避开任意固定目标，另一份在任意晚的尾部全覆盖，因此仅靠这些约束不足以证明 (N)。**
+**B(2) · 在真实光滑素数上，即使两份局部底数表逐颗同阶、同目标点数、同指定低位 trace，均满足原生整数的全部单方向分圆大小界，仍可一份用真实并集核避开任意固定目标，另一份沿一列趋于无穷的光滑窗构成全覆盖，因此仅靠这些约束不足以证明 (N)。**
 
 ## 1. 判据类的精确定义
 
@@ -19,12 +19,14 @@ $$
 $$
 $N$ 在原来的 $h\times g$ 环面上计数。各事件拉回到两轴分别取周期 lcm 的共同环面 $G_V$，Haar 均匀测度记作 $\mu$。(N) 要求对每个 $V,c,z$ 都有一个共同点避开全部事件。一个 $z_p$ 在所有行、低位和历史中不变。
 
-相对模型只把每个标号上的 $3,5$ 换成一对局部非零剩余，四类和所有 fibres、阶、terminal blocks 按同一对值取。保留真实有限域内的加法和乘法，逐颗检查行结构、零线、L3、L4、SC 和 trace 的适用性。另保留哪些全局信息见 §§3.4、3.7、3.9–3.10。原生问题还指定了在**每个**素域用同一对小整数 $3,5$。反例不满足这条，因而结论是相对障碍。
+相对模型只把每个标号上的 $3,5$ 换成一对局部非零剩余，四类和所有 fibres、阶、terminal blocks 按同一对值取。保留真实有限域内的加法和乘法，逐颗检查行结构、零线、L3、L4、SC 和 trace 的适用性。另保留哪些全局信息见 §§3.4、3.7、3.9–3.10。原生问题还指定了在**每个**素域用同一对小整数 $3,5$。反例不满足这条，因而结论是相对障碍。下文「任意晚全盖」指对每个截点，都存在一个在它之后的窗及窗内一个有限子面板，有一个 parity 和一份固定 targets 盖满共同环面。没有要求每个晚窗都能盖。
 
 ### 1.2 树、核和账目
 
 采用 [WALL §§1–3](WALL.md)。节点 $u$ 在看见新值之前选一批尚未读的两轴 prime-adic 数字，允许依赖整份 targets、已读值和独立种子。每条路径每位读一次。坏子集比例为 $\alpha_u$，每个被原事件覆盖的叶子沿途至少被报坏一次。通常用本轮刚读完支撑的标签之真实并集。给 $0<\delta_u\le1/2$，核给坏子集总质量
 $b_u=(\alpha_u-\delta_u)_+/(1-\delta_u)$，其余质量给好子集，内部各自均分。$P(u)$ 为实际到达概率。$\sum P(u)b_u<1$ 充分，亦可用 $b_u\le\kappa_u\alpha_u^2$，$\kappa_u=1/(4\delta_u(1-\delta_u))$。多部分拼接必须在同一历史分布下有效。
+
+固定 schedule C 与 [EXCESS (X1)](../n-tail-20261213/EXCESS.md) 都按素数递增，逐次读完两轴相应的 primary 块。$q\le31$ 都用 $\delta_q=1/4$，$q>31$ 分别用 $1/2$ 和 $1/5$。说「真实并集核」时，坏集按当前面板和本份 targets 计算。说「Haar 二阶」时，给旧块套用均匀分布，两者分开检验。
 
 |记号|接受何种证书或作何种测试|
 |---|---|
@@ -39,7 +41,7 @@ $b_u=(\alpha_u-\delta_u)_+/(1-\delta_u)$，其余质量给好子集，内部各�
 
 ## 2. req 表
 
-记 $S_b(X,d)$ 为 $(X,2X]$ 中 $d\mid p-1$ 且每个素数幂因子均 $\le X^b$ 的惰性素数。$S=S_{.453}(X,1)$。$\operatorname{req}(C)$ 为 $C$ 蕴涵「每个充分大的 $S$ 中至少固定正比例有 $H>p^a$」的指数上确界。$\operatorname{req}_1$ 将正比例换成密度一。下表给出**已证下界**。固定光滑窗内 $H,D$ 的密度一门槛均含端点，可再加任意趋零增量。真正的 incidence 幂和由细窗取极限得到的正比例幂仍按开端点读。实际固定底数下没有凭空给出最优上界。见 [WALL §4](WALL.md)、[LIMITS](LIMITS.md)。
+记 $S_b(X,d)$ 为 $(X,2X]$ 中 $d\mid p-1$ 且每个素数幂因子均 $\le X^b$ 的惰性素数。$S=S_{.453}(X,1)$。$\operatorname{req}(C)$ 为 $C$ 蕴涵「每个充分大的 $S$ 中至少固定正比例有 $H>p^a$」的指数上确界。$\operatorname{req}_1$ 将正比例换成密度一。下表的原生指数给出**已证下界**，模型中的反向界另标。固定光滑窗内 $H,D$ 的密度一门槛均含端点，可再加任意趋零增量。真正的 incidence 幂和由细窗取极限得到的正比例幂仍按开端点读。固定真实底数时，最优上界仍未知。见 [WALL §4](WALL.md)、[LIMITS](LIMITS.md)。
 
 **判读。** 对 (i)、(iv)、(v)，保标签总价就仍有门槛，改按命中点去重就能严格越过这条相加下界。对 (ii)、(iii)，分摊或取目标价会改变所需的幂或把要求转给最大 incidence。对 (N)，下面的反例只排除靠所列信息完成证明。读最短的 B(2) 证明可直接看 [MODEL §§1–6](MODEL.md)，正反表的更强版本见 §§3.6–3.7。
 
@@ -59,8 +61,8 @@ $b_u=(\alpha_u-\delta_u)_+/(1-\delta_u)$，其余质量给好子集，内部各�
 |D 的 (D4)；行价|$.6282$；$.698$，两者含端点|$.7180408020\ldots$；$.7978231134\ldots$|BLOCKED，P-WALL-06–07|
 |D 的一般有效非零价|$H\le p^{.547}$ 的光滑例外倒数和有限，另有非零最大值二择一|细窗对应倒数和幂趋近 $.6967346701\ldots$|倒数和 BLOCKED，更强的逐窗幂 OPEN|
 |F、A 守恒价|随对应原价|随对应原价|BLOCKED，P-WALL-11。改变读序可以增加可见的交叠信息，见 P-WALL-71–72|
-|U、逐点去重、实核变序|原相加式 NOT BLOCKED，统一二阶预算仍需共同测度下的最大 incidence|二阶相应幂 $.8483673350\ldots$，正部 $.6967346701\ldots$|P-WALL-11–12、17、37。原生 $H$ 超半密度一 OPEN|
-|(N)|共同测度下同时约束一切投影；原生 $H$ 超半密度一 OPEN|共同测度最大 incidence 幂 $.6967346701\ldots$|B(2) 成立。相对模型中 $\operatorname{req}_1=1/2$。正比例 $\operatorname{req}$ 对 (N)、提前报坏树与 $C_{\rm first}$ 均 $\le3/4$，对 (X1) 正部重复计费 $\le7/9$|
+|U、逐点去重、实核变序|原相加式 NOT BLOCKED，统一二阶预算仍需共同测度下的最大 incidence|二阶相应幂 $.8483673350\ldots$，正部 $.6967346701\ldots$|P-WALL-11–12、17、37。原生 $H$ 固定超半幂密度一 OPEN|
+|(N)|共同测度下同时约束一切投影；原生 $H$ 固定超半幂密度一 OPEN|共同测度最大 incidence 幂 $.6967346701\ldots$|B(2) 成立。相对模型中 $\operatorname{req}_1=1/2$。正比例 $\operatorname{req}$ 对 (N)、提前报坏树与 $C_{\rm first}$ 均 $\le3/4$，对 (X1) 正部重复计费 $\le7/9$|
 
 表内 $w,D,\nu$ 的幂都按各自对象读，不能直接填到 $H$ 栏。「NOT BLOCKED」只指已反驳相加下界。原生正部或二阶的完整无条件充分性均未由此通过。后两行的模型上界在加入原生的**全部单方向准确阶大小界**后仍成立，见 [BRIDGE](BRIDGE.md)。
 
@@ -96,12 +98,12 @@ $$
 
 在同一历史，命中重数 $m$ 给 $t=\mathbb E m,\ \alpha=\Pr(m>0)$。逐点分数合计至少 1 的最优价恰为 $\alpha$，可在命中处各取 $1/m$。$t-\alpha=\mathbb E(m-1)_+$。Haar 下若 $W=\sum\omega_p$，总重数折损均值为 $L$，则正确下界是 $(W-L)^2/R$。[ORDERS (A5)](ORDERS.md) 还给压低所需的成对相交量。真实 $23,67$ 的 $01$ 类只有一轮，两颗各有 11 个零点，交一点。对**全部** targets 最大化后实际二阶仍只有 $(21/121)^2$，严格小于 $(22/121)^2$。换成真实核后连单颗条件比例的历史均值也未必等于 $\omega_p$。
 
-**真正的光滑窗有何不同。** [LIVE_ZERO (LZ1)–(LZ4)](LIVE_ZERO.md) 用同一份全零输入，对每颗记 $r_p$ 为 $D_p$ 去尽 top $q$ 后的余因子。给定低位仍有解的事件 $E_p$ 概率为 $1/r_p$，在 $E_p$ 上单颗命中率为 $r_p/D_p$。用 $\sum A_p\mathbf1_{E_p}$ 乘并集比例，再用 Cauchy，得到
+**真正的光滑窗有何不同。** [LIVE_ZERO (LZ1)–(LZ4)](LIVE_ZERO.md) 用同一份全零输入。对每颗记 $r_p$ 为 $D_p$ 去尽 top $q$ 后的余因子。给定低位仍有解的事件 $E_p$ 概率为 $1/r_p$，在 $E_p$ 上单颗命中率为 $r_p/D_p$。用 $\sum A_p\mathbf1_{E_p}$ 乘并集比例，再用 Cauchy，得到
 $$
   \left(\sum A_p/D_p\right)^2
      \le\left(\sum_{p,t}A_pA_t/[r_p,r_t]\right)\mathbb E_\mu\alpha_q^2 .
 $$
-升序读整块，对每个整数 $1\le X\le5\cdot10^8$，每个 $q$ 和每个 parity 的非空零目标子面板，实算上式括号内的系数在 $A_p=D_p\max_{c'}w_p^{c'}$ 时 $<.870$，在 $A_p=1$ 时 $<.379$。在 $S(X,3)$ 上可统一用 $c=10$，两上界为 $.779,.311$。这是**旧块 Haar 下**能保住相加下界的一种选法。换成行价，即使只取 $S(10^8,3)$ 中的 $103859419$，让 parity 和 target 都取最优，仍有 $H^2\mathbb E_\mu\alpha_q^2<.0045$。想靠同一系数渐近地保住各轮下界，会先撞上 (LZ2) 的近满阶要求。
+升序读整块，对每个整数 $1\le X\le5\cdot10^8$，每个 $q$ 和每个 parity 的非空零目标子面板，实算上式括号内的系数在 $A_p=D_p\max_{c'}w_p^{c'}$ 时 $<.870$，在 $A_p=1$ 时 $<.379$。在 $S(X,3)$ 上可统一用 $c=10$，两上界为 $.779,.311$。若再限 $X\ge10^7$，则为 $.499,.055$。这是**旧块 Haar 下**能保住相加下界的一种选法。换成行价，即使只取 $S(10^8,3)$ 中的 $103859419$，让 parity 和 target 都取最优，仍有 $H^2\mathbb E_\mu\alpha_q^2<.0045$。想靠同一系数渐近地保住各轮下界，会先撞上 (LZ2) 的近满阶要求。
 
 但 [COMMON (U1)–(U2)](COMMON.md) 给出直接适用于 (N) 的约束。在同一 parity 上，若每份 targets 都有共同避点，则存在**同一个**概率 $\nu$，同时对每个标签子集 $A$ 有
 $$
@@ -120,7 +122,7 @@ $$
 |所有固定方向最终逐颗有固定超半幂，每个 $a<1$ 都密度一|[HIGHORDER §8](HIGHORDER.md) 第一对 $\mathcal H_\pm$。真实二阶 $<.955$ 对任意晚全覆盖。两表逐颗同 $h,g$、各 $N_p^c(z)$、支撑与 trace 多重集。|两表彼此在 $p\le Z$ 至多 $2Z^{.651}$ 处不同。实际原生前缀至 $10^9$。其共同背景是模型。|
 |全部趋零增量的阶分布基线，且每个固定方向最终逐颗大于 $\sqrt p\exp(\log p/\log\log p)$|[WHOLE](WHOLE.md) 在 [HIGHORDER §8](HIGHORDER.md) 第二对上给出 $\mathcal W_\pm$。正表实核正部 $<.965$，负表仍任意晚全覆盖。对所有 $c>1/2$，二者都不满足 $E_1(c)$，对任何 $a>7/9$ 连 $E(a)$ 也不满足。|区别正部与二阶。第二对不再声称每个 $a<1$ 都有密度一大阶，也不把原生阶分布逐项复制给背景。|
 
-**最短的 B(2) 证明。** 第一行只需 [MODEL (M2)–(M9)](MODEL.md)。P195 提供同一个光滑窗内的真实素数，令 $(p-1)/2$ 都含选定的一组大素数幂。固定 $c=01$，将输入写成 $(2a,2b+1)$。每个局部方向用两位数字决定记录深度，给一个标号配底数 $x,-y$，使零目标恰取这条方向上的全部标量倍。与短整数向量在太多位置吻合的记录会使同一阶的标签过多，先删掉它们。每条被删方向上的输入在这些位置都是该短向量的标量倍，按标量的最低位决定一组更低的模数。给补表中每个点另取一颗素数，以该点的输出作固定目标。任何输入逐处除去两坐标的共同素因子后都有方向。乘回去仍在原线上，若该线已删，CRT 给一个共同标量，故必有补表命中。这样连非本原输入也没有遗漏。全部改动在 $p\le Z$ 仅 $Z^{o(1)}$ 颗，原生阶的任意密度结论均保留。
+**最短的 B(2) 证明。** 第一行只需 [MODEL (M2)–(M9)](MODEL.md)。P195 提供同一个光滑窗内的真实素数，令 $(p-1)/2$ 都含选定的一组大素数幂。固定 $c=01$，将输入写成 $(2a,2b+1)$。每个局部方向用两位数字决定记录深度，给一个标号配底数 $x,-y$，使零目标恰取这条方向上的全部标量倍。与短整数向量在太多位置吻合的记录会使同一阶的标签过多，先删掉它们。每条被删方向上的输入在这些位置都是该短向量的标量倍，按标量的最低位决定一组更低的模数。给补表中每个点另取一颗素数，以该点的输出作固定目标。任何输入逐处除去两坐标的共同素因子后都有方向。乘回去仍在原线上，若该线已删，CRT 给一个共同标量，故必有补表命中。这样连非本原输入也没有遗漏。全部改动在 $p\le Z$ 仅 $Z^{o(1)}$ 颗，故逐素数谓词的计数最多差 $Z^{o(1)}$，任一正比例族中的极限频率不变。
 
 还可仅在一个有限窗内要求两个底数各自来自一个共同的大整数，连同前缀和固定幂剩余商一起保留，见 [GLOBAL](GLOBAL.md)。这个变体放弃了无限稀疏的改动数保证。
 
@@ -235,9 +237,10 @@ $k=1$ 时右边取 $r$。左边是每颗至多接 $k$ 行时最少要丢弃的�
 
 ## 4. 数值与重放命令
 
-从仓库根运行。每个脚本开头说明重放入口。除已注明的 C++17、GMP 外只需 Python 3 标准库。各组可单独执行，长计算分开运行。
+从仓库根运行。每个脚本开头说明重放入口。本机用 Python 3.12.14 标准库、g++ 14.2（C++17）与 GMP。各组可单独执行，长计算分开运行。只复核 B(2) 基础版时，先跑 fibrekit，再在本目录运行 `code/cover.py` 和 `code/model_bounds.py`。这两项检查完整小覆盖和选位规则，渐近部分以 [MODEL](MODEL.md) 的证明为准。
 
 ```sh
+set -e
 python3 -I -B analysis/wave4/tools/test_fibrekit.py
 cd analysis/persistent/wall-20261223
 for name in baseline targets caps overlap trees information common directions
@@ -314,20 +317,20 @@ python3 -I -B -S code/twin_replay.py check
 
 ```text
 === RESULT CARD ===
-Claim ID: P-WALL-88
-Lane / sub-task / target: A / (i)(iii) / 原生整轮光滑窗 / P196 与 (N)
-Headline (one sentence): 在五亿以内每个整数光滑窗，用统一零目标可保住最大纤维价的 Haar 相加下界，行价则连单颗也可失败。
-Claim type: FINITE COMPUTATION
-Polarity: NEUTRAL
-Exact statement(s): 每轮每个 parity 的非空零目标子面板均有 (LZ3)，两系数分别为 .870 和 .379。S(X,3) 统一 c=10 时为 .779 和 .311，另限 X≥10⁷ 则为 .499 和 .055。S(10⁸,3) 中单颗 103859419 对所有 targets 与 parity 均满足 (LZ4)。
-Hypotheses / conditions (verbatim): 整数 1≤X≤500000000，S(X,1) 取 β=.453，原生 3,5。按素数升序揭示两轴完整 primary 块，先前各块取 Haar，子面板固定零目标。明确例外 (LZ4) 在全部单颗输入上取最大。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-02、70、87，P-NTAIL 的 PINNED §3 (R2) 对两个完整乘法陪集与非零和的界。
-Proof location (section numbers of this report): LIVE_ZERO.md §§2–3。
-Most fragile step: 上界用所有候选标签，包括零目标为空者，但应用只对相应子集。同一位置的所有事件更新后才取峰值，逐项向上舍入并防止溢出。
-Numerical checks done (what, code location, result): code/live_zero.py 调用 live_zero.cpp 和 rare_fibres.cpp。25424041 颗中 5227239 颗入某窗，15 颗双符号轨道数 975482109，小窗独立复算 5724 项。全范围 6 组峰值断言全部通过。
-What this does NOT show: 没有从有限窗推出尾部结论。没有把前面有真实事件的到达分布当成 Haar。
-Inputs still missing for the target: (N) 仍缺原生跨素数兼容性约束。
+Claim ID: P-WALL-70
+Lane / sub-task / target: A / (N) / 守住准确阶高度的完整正反表 / P196 与 (N)
+Headline (one sentence): 同阶、同指定低位 trace、准确分圆大小和完整面板上的相反 (N) 可以同时保持。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 高阶对和低指数对都可在 p≤10⁹ 的原生前缀后接成完整表，分别通过所有 W,r 的 (FQ4)。每对在至多 Z^(.5+o(1)) 处不同。高阶正表满足 (X1) 二阶 <.955，负表任意晚固定目标全盖。另一对正表 C_first<.965，模型 req≤3/4 且 req₁=1/2，负表同样全盖。
+Hypotheses / conditions (verbatim): 局部底数，全表任意有限面板，正面每种 parity 每份固定 targets，负面 c=01 的固定覆盖。两对单列。比例上界按 WALL §4，密度一等号要有趋零增量基线。起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-58、61、62、69，P01 引理 1，P29–31 及列明的正表费用界。
+Proof location (section numbers of this report): BRIDGE.md §§1–6。
+Most fragile step: 两符号前缀的用量，须给每个本原方向和准确奇阶同时留出四分之一，且中段 H=D=n 只吸收一份参照。
+Numerical checks done (what, code location, result): code/bridge.py 整数验 (FQ5) 分离分数、(FQ7) 和 (FQ8) 并界，P69 全前缀，OPPOSITE §5 的二阶旧账重放。
+What this does NOT show: 未给真整除或双方向支持，不兼称与原生整表只有稀疏差异。
+Inputs still missing for the target: 原生见证能否按支持同时指派仍开。
 Suggested target status: DONE
-Proposed next sub-task (at most 3 lines): 原生转用的后续检验聚焦 (WD3) 的最坏对齐情形。
+Proposed next sub-task (at most 3 lines): 只在原生 3,5 上查 (WD3) 的最坏方向对齐能否出现。
 === END CARD ===
 ```

@@ -1396,7 +1396,7 @@ Numerical checks done (what, code location, result): code/bridge.py 整数验 (F
 What this does NOT show: 未给真整除或双方向支持，不兼称与原生整表只有稀疏差异。
 Inputs still missing for the target: 原生见证能否按支持同时指派仍开。
 Suggested target status: DONE
-Proposed next sub-task (at most 3 lines): 对单颗 trace 检查一份任意指定的读序和两种相反读序。
+Proposed next sub-task (at most 3 lines): 只在原生 3,5 上查 (WD3) 的最坏方向对齐能否出现。
 === END CARD ===
 ```
 

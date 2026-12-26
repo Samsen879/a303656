@@ -2,6 +2,7 @@
 """Replay from wall-20261223: python3 -I -B -S code/majority.py"""
 from collections import Counter
 from fractions import Fraction as F
+from functools import cache
 from itertools import combinations
 from math import factorial, prod, lcm
 from pathlib import Path
@@ -78,6 +79,24 @@ def finite_mark():
     print("marked subset tables, fixed counts",cases,checks)
 
 
+@cache
+def certify_factor(n):
+    # For the 601-bit examples even the factors in the p-1
+    # certificate have their own certificates, descending to 2.
+    if n==2:
+        return 1
+    assert n>2
+    parts=fk.factorize(n-1)
+    assert prod(q**e for q,e in parts.items())==n-1
+    for q,e in parts.items():
+        assert 1<q<n and e>0
+        certify_factor(q)
+    for w in range(2,min(n,1001)):
+        if pow(w,n-1,n)==1 and all(pow(w,(n-1)//q,n)!=1 for q in parts):
+            return w
+    raise ValueError(("no order n-1 witness",n))
+
+
 def nextprime(n):
     n+=int(n%2==0)
     while not fk.is_prime(n):
@@ -91,7 +110,9 @@ def make_prime(d,U,k):
     b=(600-(2*d*U).bit_length())//k
     fixed=[nextprime((1<<b)+10007*i) for i in range(1,k)]
     B=2*d*U*prod(fixed)
-    factors=set(fk.factorize(2*d*U))|set(fixed)
+    parts=fk.factorize(2*d*U)
+    assert prod(q**e for q,e in parts.items())==2*d*U
+    factors=set(parts)|set(fixed)
     tests=0
     y=X//B+1
     while y*B<2*X:
@@ -106,7 +127,9 @@ def make_prime(d,U,k):
         # A unit of certified order p-1 proves primality.
         for root in range(2,100):
             if pow(root,p-1,p)==1 and all(pow(root,(p-1)//q,p)!=1 for q in factors|{r}):
-                assert X<p<=2*X
+                assert X<p<=2*X and p-1==2*d*U*prod(fixed)*r
+                for q in factors|{r}:
+                    certify_factor(q)
                 return p,root,fixed+[r],tests
     raise ValueError("candidate interval empty")
 
