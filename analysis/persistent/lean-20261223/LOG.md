@@ -12,3 +12,8 @@
 - 12-26 13:42:48　Lean 单文件核验 `Coin.lean` 通过。
 - 13:43　首轮文档自动核查识别出本版 Lean 无 pp.width 选项，已移除。改为直接读取 #check 和 #print axioms 顺序输出。
 - 13:44　两个二元坐标的依赖性实例和前缀引理通过，公理仅为许可的三项。独立审计入口使用普通 import 以在同一次 Lean 运行中读取全部证明体。
+- 12-26 13:45:48　Lean 单文件核验 `Kernel.lean` 未通过（2 处），L40:55: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 13:46:04　Lean 单文件核验 `Kernel.lean` 通过。
+- 12-26 13:46:33　Lean 单文件核验 `Kernel.lean` 通过。
+- 12-26 13:47:08　Lean 单文件核验 `Kernel.lean` 未通过（2 处），L143:35: error: Type mismatch。
+- 12-26 13:47:19　Lean 单文件核验 `Kernel.lean` 通过。

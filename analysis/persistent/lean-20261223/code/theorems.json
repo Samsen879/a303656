@@ -22,5 +22,54 @@
       "Coin.coinPrefix"
     ],
     "test": "最后一位固定为 false 后，事件由第一位确定。"
+  },
+  {
+    "goal": "F1",
+    "name": "normalize",
+    "refs": [
+      "D:54-61"
+    ],
+    "comparison": "等价于核表的标量归一化计算。Lean 允许任意实数 a，除去了 0 ≤ a ≤ 1 的限制。实际代入的 a 是坏比例。",
+    "examples": [
+      "kernelEdges"
+    ],
+    "test": "取 δ = 1/2，在 α = 0、1/2、1 三处检验实际会用到的权数。"
+  },
+  {
+    "goal": "F1",
+    "name": "badFactor_mass",
+    "refs": [
+      "D:56-65"
+    ],
+    "comparison": "给出 (2) 条件质量的标量部分。该恒等式只需 d > 0。在 d = 1 的总化除法上也成立，但概率使用时始终有 d ≤ 1/2。",
+    "examples": [
+      "kernelEdges"
+    ],
+    "test": "α = 1 时费用为 1，α = δ 时费用为 0。"
+  },
+  {
+    "goal": "F1",
+    "name": "charge_le",
+    "refs": [
+      "D:63-68"
+    ],
+    "comparison": "(2) 取期望前的逐点不等式。结论对任意实数 a 成立，用 4d(a−d) ≤ (d+(a−d))² 证明。",
+    "examples": [
+      "kernelEdges"
+    ],
+    "test": "α = 1、δ = 1/2 时正部费用为 1，并用该引理检验上界。"
+  },
+  {
+    "goal": "F2 的 F1 前置引理",
+    "name": "r_le",
+    "refs": [
+      "D:56-61",
+      "D:90"
+    ],
+    "comparison": "表中每个乘数均不超过 1/(1−δ)。证明包括事件为空的一侧，对任意实数 a 成立。",
+    "examples": [
+      "kernelEdges"
+    ],
+    "test": "核表首行、分界点和末行各有计算。"
   }
 ]
