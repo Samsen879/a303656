@@ -19,7 +19,7 @@ def prefix(p):
     if p in (5415470351,8705089891):return 8
     return p.bit_length()-24+int(p>4000000000)
 
-def pack(i,rows):
+def pack(i,rows,prefix='.work/tiny'):
     left=i*R or 10**7;right=(i+1)*R
     fmt='<'+str(3+2*len(cuts))+'Q'
     body=bytearray()
@@ -45,7 +45,7 @@ def pack(i,rows):
             if b>=10:write(b-10)
             k+=1
     assert k==size[-1]==len(rows)
-    Path(f'.work/tiny{i}.pack').write_bytes(struct.pack(fmt,2026122601,left,right,*pos,*size)+body)
+    Path(f'{prefix}{i}.pack').write_bytes(struct.pack(fmt,2026122601,left,right,*pos,*size)+body)
 
 def verify(rows):
     ordered=sorted(rows,key=lambda x:(x[1],x[0]))

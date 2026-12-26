@@ -1153,3 +1153,21 @@ Inputs still missing for the target: 原生偏差 (220)。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 检查到 2^22 的 q≤31。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-65
+Lane / sub-task / target: A / 保留原价的主项交叉 / N-COND
+Headline (one sentence): 给定 (224) 的余量，(235) 只在混合项上需要前缀投影，前缀内部可继续用原价。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): MIXED §1 的 (234)–(235)。$P$ 的投影范数取 $h_0$，内部统一上界取 $y\le h_0$；交叉用 $c$。另有原核逐项下界和逐项上界，不以 (12) 投影作原核上界。
+Hypotheses / conditions (verbatim): 无 GRH 假设。固定原 schedule 及任意全体历史、相同目标。每个有限剩余子面板满足 MIXED §1.2 的最小值不等式，(184) 成立，所有上界非负。对前缀任意部分使用同一内部上界。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4)、(9)、P209 (W2) 和 P-GRH-40、42、47。
+Proof location (section numbers of this report): MIXED.md §§1.1–1.3。
+Most fragile step: 只对 $1-\lambda$ 部分用界 5，剩余投影价格必须含 $2d\langle v+B,u/d\rangle$。
+Numerical checks done (what, code location, result): code/cost39.py 和 code/mixcheck.py，40920 个有序项、两个实窗、1024 组非负向量、11264 次有理比较。
+What this does NOT show: 尚未核实 (224)，也未证明 (235) 对给定主项一定优于 (221)。
+Inputs still missing for the target: 实际混合价格和真标签余量。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用校准 Euler 积逐格上界计算前缀与中心的内积。
+=== END CARD ===
