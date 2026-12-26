@@ -2588,5 +2588,106 @@
       "Small.project120"
     ],
     "test": "模 120 全输出为正，投影到模 24、15 仍为正。−70 的前两级剩余类为 50、2。未声称存在真实有限零值或全称 POS 的实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.mem_pairs",
+    "refs": [
+      "V:17-21",
+      "P:26-30"
+    ],
+    "comparison": "[原文 PDF 第 5 页 L50–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=5) 原文「r₂(m) 计数全部 signed、ordered integer pairs (a,b)∈ℤ²」。等价有限化。用区间 [−m,m]，证明既无遗漏也无重复。只定义 m≥0，在本求和域已足够。",
+    "examples": [
+      "Small.W_values"
+    ],
+    "test": "核验 r₂(0)=1、r₂(1)=4，W(2)、W(3)、W(6) 依次为 1、4、3。n=2 的零余项确实给出表示。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.r2_pos",
+    "refs": [
+      "V:17-21",
+      "P:26-30"
+    ],
+    "comparison": "[原文 PDF 第 5 页 L50–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=5) 原文「r₂(m)>0 ⇐⇒ m∈S₂」。等价，绝对值把有符号解变成非负整数解。",
+    "examples": [
+      "Small.W_values"
+    ],
+    "test": "核验 r₂(0)=1、r₂(1)=4，W(2)、W(3)、W(6) 依次为 1、4、3。n=2 的零余项确实给出表示。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.mem_domain",
+    "refs": [
+      "V:17-21",
+      "P:26-30"
+    ],
+    "comparison": "[原文 PDF 第 5 页 L46–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=5) 原文 D(n)={(c,d)∈ℤ²≥0 : 3ᶜ+5ᵈ≤n}。等价，两个指数各截到 n 已包含全部可行对。",
+    "examples": [
+      "Small.W_values"
+    ],
+    "test": "核验 r₂(0)=1、r₂(1)=4，W(2)、W(3)、W(6) 依次为 1、4、3。n=2 的零余项确实给出表示。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.W_pos",
+    "refs": [
+      "V:17-21",
+      "P:26-30"
+    ],
+    "comparison": "[原文 PDF 第 29 页 L41–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.1) 采用完整 D(n)，原句为「则 W (n) > 0 当且仅当 R(n) > 0」。等价，右侧直接展开为非负整数解的存在性。",
+    "examples": [
+      "Small.W_values"
+    ],
+    "test": "核验 r₂(0)=1、r₂(1)=4，W(2)、W(3)、W(6) 依次为 1、4、3。n=2 的零余项确实给出表示。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.W_zero",
+    "refs": [
+      "V:17-21",
+      "P:26-30"
+    ],
+    "comparison": "[原文 PDF 第 29 页 L41–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.1) 采用完整 D(n)，原句为「则 W (n) > 0 当且仅当 R(n) > 0」。等价的零值形式，W 非负，且 exceptional 用同一个 n>1 限制。",
+    "examples": [
+      "Small.W_values"
+    ],
+    "test": "核验 r₂(0)=1、r₂(1)=4，W(2)、W(3)、W(6) 依次为 1、4、3。n=2 的零余项确实给出表示。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.full_period",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 原句为「固定 q 时整数 residue classes equidistribute」。完整周期的和恰好为 q 倍均值。",
+    "examples": [
+      "Small.closed_three"
+    ],
+    "test": "模 3 的余数 1 指示函数在 X=2 时的平均是 1/2，X 趋于无穷时是 1/3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.window_error",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 原句为「固定 q 时整数 residue classes equidistribute」。给出定量形式，未除以 X 的偏差由独立于 X 的常数控制，含闭区间多出的端点。",
+    "examples": [
+      "Small.closed_three"
+    ],
+    "test": "模 3 的余数 1 指示函数在 X=2 时的平均是 1/2，X 趋于无穷时是 1/3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.periodic",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 原句为「固定 q 时整数 residue classes equidistribute」。等价的任意有限商实函数版本，极限是 H 上对应柱函数的积分。",
+    "examples": [
+      "Small.closed_three"
+    ],
+    "test": "模 3 的余数 1 指示函数在 X=2 时的平均是 1/2，X 趋于无穷时是 1/3。"
   }
 ]

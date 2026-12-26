@@ -300,3 +300,11 @@
 - 16:56　Periodic 单文件预检退出码 1。
 - 16:56　F8 证明 POS ⇒ LP 与剩余零集条件。201 条定理，289 个声明通过审计。纠正 REPORT.md 中 R1、R2 卡号，STATEMENTS.md 原引用已正确。
 - 16:56　Periodic 单文件预检退出码 1。
+- 12-26 16:56:44　Lean 单文件核验 `Periodic.lean` 通过。
+- 12-26 16:57:25　Lean 单文件核验 `Weight.lean` 未通过（2 处），L40:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 16:57:35　Lean 单文件核验 `Weight.lean` 未通过（1 处），L40:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 16:57:46　Lean 单文件核验 `Weight.lean` 通过。
+- 12-26 16:58:14　Lean 单文件核验 `WeightExample.lean` 未通过（2 处），L33:2: error: unsolved goals。
+- 12-26 16:58:30　Lean 单文件核验 `WeightExample.lean` 通过。
+- 16:59　Threshold 单文件预检退出码 0。
+- 16:59　F8 验证完整指数域、所有有符号有序平方对、W 的支持和闭区间平均。lake build 6659 jobs，209 个条目、299 个声明。

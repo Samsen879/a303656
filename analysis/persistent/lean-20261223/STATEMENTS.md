@@ -7809,3 +7809,268 @@ Notation: `f_q` is the eventual-power local density profile at level `q`, and
 与 ZeroLaw 等价。用已证的点态包含，剩下的目标恰为没有有限零见证而极限为零的集合是零测集。
 
 实例见 `AC.Small.profinite120`、`AC.Small.project120`。
+
+## F8 · `AC.Limit.mem_pairs`
+
+[`A303656lean/Weight.lean` L21](A303656lean/Weight.lean#L21)
+
+```lean
+theorem mem_pairs {m : ℕ} {p : ℤ × ℤ} : p ∈ pairs m ↔ p.1^2 + p.2^2 = (m:ℤ)
+```
+
+```text
+@AC.Limit.mem_pairs : ∀ {m : ℕ} {p : ℤ × ℤ}, p ∈ AC.Limit.pairs m ↔ p.1 ^ 2 + p.2 ^ 2 = ↑m
+```
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L26–30](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L26-L30)
+
+~~~~text
+**Conjecture (Z.-W. Sun, OEIS A303656).** Every integer `n > 1` can be written
+as `a² + b² + 3^c + 5^d` with `a, b, c, d ≥ 0`.
+
+Let `R(n) = #{(c,d) : n − 3^c − 5^d ≥ 0 is a sum of two squares}` and
+`E = {n > 1 : R(n) = 0}`.
+~~~~
+
+[原文 PDF 第 5 页 L50–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=5) 原文「r₂(m) 计数全部 signed、ordered integer pairs (a,b)∈ℤ²」。等价有限化。用区间 [−m,m]，证明既无遗漏也无重复。只定义 m≥0，在本求和域已足够。
+
+实例见 `AC.Small.W_values`。
+
+## F8 · `AC.Limit.r2_pos`
+
+[`A303656lean/Weight.lean` L33](A303656lean/Weight.lean#L33)
+
+```lean
+theorem r2_pos (m : ℕ) : 0 < r2 m ↔ ∃ a b : ℕ, a^2+b^2 = m
+```
+
+```text
+AC.Limit.r2_pos : ∀ (m : ℕ), 0 < AC.Limit.r2 m ↔ ∃ a b, a ^ 2 + b ^ 2 = m
+```
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L26–30](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L26-L30)
+
+~~~~text
+**Conjecture (Z.-W. Sun, OEIS A303656).** Every integer `n > 1` can be written
+as `a² + b² + 3^c + 5^d` with `a, b, c, d ≥ 0`.
+
+Let `R(n) = #{(c,d) : n − 3^c − 5^d ≥ 0 is a sum of two squares}` and
+`E = {n > 1 : R(n) = 0}`.
+~~~~
+
+[原文 PDF 第 5 页 L50–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=5) 原文「r₂(m)>0 ⇐⇒ m∈S₂」。等价，绝对值把有符号解变成非负整数解。
+
+实例见 `AC.Small.W_values`。
+
+## F8 · `AC.Limit.mem_domain`
+
+[`A303656lean/Weight.lean` L50](A303656lean/Weight.lean#L50)
+
+```lean
+theorem mem_domain {n : ℕ} {t : ℕ × ℕ} : t ∈ domain n ↔ shift t ≤ n
+```
+
+```text
+@AC.Limit.mem_domain : ∀ {n : ℕ} {t : ℕ × ℕ}, t ∈ AC.Limit.domain n ↔ AC.Limit.shift t ≤ n
+```
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L26–30](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L26-L30)
+
+~~~~text
+**Conjecture (Z.-W. Sun, OEIS A303656).** Every integer `n > 1` can be written
+as `a² + b² + 3^c + 5^d` with `a, b, c, d ≥ 0`.
+
+Let `R(n) = #{(c,d) : n − 3^c − 5^d ≥ 0 is a sum of two squares}` and
+`E = {n > 1 : R(n) = 0}`.
+~~~~
+
+[原文 PDF 第 5 页 L46–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=5) 原文 D(n)={(c,d)∈ℤ²≥0 : 3ᶜ+5ᵈ≤n}。等价，两个指数各截到 n 已包含全部可行对。
+
+实例见 `AC.Small.W_values`。
+
+## F8 · `AC.Limit.W_pos`
+
+[`A303656lean/Weight.lean` L63](A303656lean/Weight.lean#L63)
+
+```lean
+theorem W_pos {n : ℕ} (hn : 1 < n) :
+    0 < W n ↔ ∃ a b x y : ℕ, n = a^2+b^2+3^x+5^y
+```
+
+```text
+@AC.Limit.W_pos : ∀ {n : ℕ}, 1 < n → (0 < AC.Limit.W n ↔ ∃ a b x y, n = a ^ 2 + b ^ 2 + 3 ^ x + 5 ^ y)
+```
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L26–30](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L26-L30)
+
+~~~~text
+**Conjecture (Z.-W. Sun, OEIS A303656).** Every integer `n > 1` can be written
+as `a² + b² + 3^c + 5^d` with `a, b, c, d ≥ 0`.
+
+Let `R(n) = #{(c,d) : n − 3^c − 5^d ≥ 0 is a sum of two squares}` and
+`E = {n > 1 : R(n) = 0}`.
+~~~~
+
+[原文 PDF 第 29 页 L41–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.1) 采用完整 D(n)，原句为「则 W (n) > 0 当且仅当 R(n) > 0」。等价，右侧直接展开为非负整数解的存在性。
+
+实例见 `AC.Small.W_values`。
+
+## F8 · `AC.Limit.W_zero`
+
+[`A303656lean/Weight.lean` L86](A303656lean/Weight.lean#L86)
+
+```lean
+theorem W_zero {n : ℕ} (hn : 1 < n) : W n = 0 ↔ IntCRT.exceptional n
+```
+
+```text
+@AC.Limit.W_zero : ∀ {n : ℕ}, 1 < n → (AC.Limit.W n = 0 ↔ AC.IntCRT.exceptional n)
+```
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L26–30](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L26-L30)
+
+~~~~text
+**Conjecture (Z.-W. Sun, OEIS A303656).** Every integer `n > 1` can be written
+as `a² + b² + 3^c + 5^d` with `a, b, c, d ≥ 0`.
+
+Let `R(n) = #{(c,d) : n − 3^c − 5^d ≥ 0 is a sum of two squares}` and
+`E = {n > 1 : R(n) = 0}`.
+~~~~
+
+[原文 PDF 第 29 页 L41–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.1) 采用完整 D(n)，原句为「则 W (n) > 0 当且仅当 R(n) > 0」。等价的零值形式，W 非负，且 exceptional 用同一个 n>1 限制。
+
+实例见 `AC.Small.W_values`。
+
+## F8 · `AC.Limit.full_period`
+
+[`A303656lean/Periodic.lean` L20](A303656lean/Periodic.lean#L20)
+
+```lean
+theorem full_period (a : ℕ) :
+    ∑ k ∈ range q.val, g ((a+k:ℕ):ZMod q.val) = q.val * avg g
+```
+
+```text
+AC.Limit.full_period : ∀ (q : ℕ+) (g : ZMod ↑q → ℝ) (a : ℕ), ∑ k ∈ Finset.range ↑q, g ↑(a + k) = ↑↑q * AC.avg g
+```
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[原文 PDF 第 30 页 L46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 原句为「固定 q 时整数 residue classes equidistribute」。完整周期的和恰好为 q 倍均值。
+
+实例见 `AC.Small.closed_three`。
+
+## F8 · `AC.Limit.window_error`
+
+[`A303656lean/Periodic.lean` L44](A303656lean/Periodic.lean#L44)
+
+```lean
+theorem window_error (X : ℕ) :
+    |(∑ n ∈ Icc X (2*X), g n) - X*avg g| ≤ 2*bound q g + |avg g|
+```
+
+```text
+AC.Limit.window_error : ∀ (q : ℕ+) (g : ZMod ↑q → ℝ) (X : ℕ),
+  |∑ n ∈ Finset.Icc X (2 * X), g ↑n - ↑X * AC.avg g| ≤ 2 * AC.Limit.bound q g + |AC.avg g|
+```
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[原文 PDF 第 30 页 L46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 原句为「固定 q 时整数 residue classes equidistribute」。给出定量形式，未除以 X 的偏差由独立于 X 的常数控制，含闭区间多出的端点。
+
+实例见 `AC.Small.closed_three`。
+
+## F8 · `AC.Limit.periodic`
+
+[`A303656lean/Periodic.lean` L60](A303656lean/Periodic.lean#L60)
+
+```lean
+theorem periodic (q : ℕ+) (g : ZMod q.val → ℝ) :
+    Tendsto (empirical (fun n => g n)) atTop (𝓝 (∫ x, g (proj q x) ∂H))
+```
+
+```text
+AC.Limit.periodic : ∀ (q : ℕ+) (g : ZMod ↑q → ℝ),
+  Filter.Tendsto (AC.Limit.empirical fun n => g ↑n) Filter.atTop
+    (nhds (∫ (x : AC.Limit.Zhat), g ((AC.Limit.proj q) x) ∂AC.Limit.H))
+```
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[原文 PDF 第 30 页 L46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 原句为「固定 q 时整数 residue classes equidistribute」。等价的任意有限商实函数版本，极限是 H 上对应柱函数的积分。
+
+实例见 `AC.Small.closed_three`。

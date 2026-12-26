@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 201 个主定理条目，连同实例共检查 289 个不同声明。
+共 209 个主定理条目，连同实例共检查 299 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -3093,6 +3093,108 @@ AC.Small.project120 : (AC.Limit.proj 120) (AC.Limit.embed (-70)) = 50 ∧
 共用前文实例 `AC.Small.profinite120`。
 
 共用前文实例 `AC.Small.project120`。
+
+## F8 · `AC.Limit.mem_pairs`
+
+```text
+#print axioms AC.Limit.mem_pairs
+'AC.Limit.mem_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+核验 r₂(0)=1、r₂(1)=4，W(2)、W(3)、W(6) 依次为 1、4、3。n=2 的零余项确实给出表示。
+
+[`AC.Small.W_values`](A303656lean/WeightExample.lean#L13)
+
+```text
+AC.Small.W_values : AC.Limit.r2 0 = 1 ∧
+  AC.Limit.r2 1 = 4 ∧ AC.Limit.W 2 = 1 ∧ AC.Limit.W 3 = 4 ∧ AC.Limit.W 6 = 3 ∧ ¬AC.IntCRT.exceptional 2
+#print axioms AC.Small.W_values
+'AC.Small.W_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Limit.r2_pos`
+
+```text
+#print axioms AC.Limit.r2_pos
+'AC.Limit.r2_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+核验 r₂(0)=1、r₂(1)=4，W(2)、W(3)、W(6) 依次为 1、4、3。n=2 的零余项确实给出表示。
+
+共用前文实例 `AC.Small.W_values`。
+
+## F8 · `AC.Limit.mem_domain`
+
+```text
+#print axioms AC.Limit.mem_domain
+'AC.Limit.mem_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+核验 r₂(0)=1、r₂(1)=4，W(2)、W(3)、W(6) 依次为 1、4、3。n=2 的零余项确实给出表示。
+
+共用前文实例 `AC.Small.W_values`。
+
+## F8 · `AC.Limit.W_pos`
+
+```text
+#print axioms AC.Limit.W_pos
+'AC.Limit.W_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+核验 r₂(0)=1、r₂(1)=4，W(2)、W(3)、W(6) 依次为 1、4、3。n=2 的零余项确实给出表示。
+
+共用前文实例 `AC.Small.W_values`。
+
+## F8 · `AC.Limit.W_zero`
+
+```text
+#print axioms AC.Limit.W_zero
+'AC.Limit.W_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+核验 r₂(0)=1、r₂(1)=4，W(2)、W(3)、W(6) 依次为 1、4、3。n=2 的零余项确实给出表示。
+
+共用前文实例 `AC.Small.W_values`。
+
+## F8 · `AC.Limit.full_period`
+
+```text
+#print axioms AC.Limit.full_period
+'AC.Limit.full_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 3 的余数 1 指示函数在 X=2 时的平均是 1/2，X 趋于无穷时是 1/3。
+
+[`AC.Small.closed_three`](A303656lean/WeightExample.lean#L29)
+
+```text
+AC.Small.closed_three : AC.Limit.empirical (fun n => AC.Small.oneModThree ↑n) 2 = 1 / 2 ∧
+  Filter.Tendsto (AC.Limit.empirical fun n => AC.Small.oneModThree ↑n) Filter.atTop (nhds (1 / 3))
+#print axioms AC.Small.closed_three
+'AC.Small.closed_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Limit.window_error`
+
+```text
+#print axioms AC.Limit.window_error
+'AC.Limit.window_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 3 的余数 1 指示函数在 X=2 时的平均是 1/2，X 趋于无穷时是 1/3。
+
+共用前文实例 `AC.Small.closed_three`。
+
+## F8 · `AC.Limit.periodic`
+
+```text
+#print axioms AC.Limit.periodic
+'AC.Limit.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 3 的余数 1 指示函数在 X=2 时的平均是 1/2，X 趋于无穷时是 1/3。
+
+共用前文实例 `AC.Small.closed_three`。
 
 ## F4 · fibrekit 逐项核对
 

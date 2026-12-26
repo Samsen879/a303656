@@ -1,4 +1,4 @@
-F1–F7 全部完成。F8 已证明 POS ⇒ LP，反向与自然密度合成仍有显式前提。
+F1–F7 全部完成。F8 已证明 POS ⇒ LP、V 的权重支持和固定模数的闭区间平均。
 
 ## 已形式化的定理
 
@@ -60,6 +60,8 @@ F1–F7 全部完成。F8 已证明 POS ⇒ LP，反向与自然密度合成仍�
 |`AC.Limit.LP_iff_null`、`AC.Limit.POS_iff_LP`|R2 L9，后者显式以 ZeroLaw 为假设|
 |`AC.Limit.density_of_windows`、`AC.Limit.V_density`、`AC.Limit.chain`|R1 L17–21、dossier L46–54，V 和合成均为条件式|
 |`AC.Limit.finite_pos_project`、`AC.Limit.finite_zero_lift`、`AC.Limit.finite_zero_limit`、`AC.Limit.POS_implies_LP`、`AC.Limit.zeroLaw_iff`|R2 L9，有限零见证蕴含极限零，且 POS 蕴含 LP|
+|`AC.Limit.mem_pairs`、`AC.Limit.r2_pos`、`AC.Limit.mem_domain`、`AC.Limit.W_pos`、`AC.Limit.W_zero`|Lane V PDF 第 5、29 页，完整指数域与式 (I.1)|
+|`AC.Limit.full_period`、`AC.Limit.window_error`、`AC.Limit.periodic`|Lane V PDF 第 30 页 §7.2，R1 L17–21|
 
 ## FINDINGS
 
@@ -85,4 +87,4 @@ F8 中 A2 的 L² 收敛和零集等式、V 的算术估计均未证。A2、V �
 
 ## 唯一最好的下一步
 
-证明 V 在闭区间 [X,2X] 上的有限投影平均极限，继续分离所需的解析输入。
+从定模均方估计 (I.3) 和 A2 收敛部分推出 V，分别标出尚缺的输入。

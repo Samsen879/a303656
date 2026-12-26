@@ -125,3 +125,6 @@ public import A303656lean.Cylinder
 public import A303656lean.LimitExample
 public import A303656lean.Persistence
 public import A303656lean.PersistenceExample
+public import A303656lean.Periodic
+public import A303656lean.Weight
+public import A303656lean.WeightExample
