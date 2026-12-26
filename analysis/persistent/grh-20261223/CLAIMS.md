@@ -721,3 +721,21 @@ Inputs still missing for the target: 真实正偏差、全前缀合并费用。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 按 top 分配不同的可付增长率，在 (169) 里逐组扣除。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-41
+Lane / sub-task / target: A / 新算前缀与方向价格对照 / N-COND
+Headline (one sentence): 2^38 后含交叉的原费用预测 .00866–.00874，真阶混合模型在 q≤9973 的新算增量误差约 −.20% 和 +1.67%。
+Claim type: HEURISTIC
+Polarity: NEUTRAL
+Exact statement(s): GRH §7 表。含原前缀与扩大前缀、两次跨界，及 2^38 后四类方向价格在 q≤10^8 的估计。
+Hypotheses / conditions (verbatim): GRH §§6.1–6.2 的循环群抽样和 Euler 权，C=1 或 C≤7 替换为 GMP probable prime 与实际阶测试，超过者保留模型。不是由 GRH 推出。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-01、02、12、25、28、33；746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P113。
+Proof location (section numbers of this report): GRH.md §7，仅估值。
+Most fragile step: 大 C 的标签共现和高重数簇可能未被抽中，方向上界在不同模型中使用了不同数量的真实小素数测试。
+Numerical checks done (what, code location, result): bash code/probe.sh，16 批 429600000 次，902 对真实方向核对。对实测 .00400189199 的两列预测 .00399404394 和 .00406875319。
+What this does NOT show: 对无限尾、误差或 S_GRH 均不给严格上界。
+Inputs still missing for the target: 聚集的可证算术控制。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 独立抽样测与 (170) 的差，并在小 top 上穷举验证。
+=== END CARD ===
