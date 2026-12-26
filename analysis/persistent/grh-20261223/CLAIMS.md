@@ -199,3 +199,21 @@ Inputs still missing for the target: (27) 剩下的非零区间及更大指标�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 为很大的半指数比较共同分裂模数、短阶和 q 三种信息。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-12
+Lane / sub-task / target: A / 2^38 桥段标签与最小 top / N-COND
+Headline (one sentence): 2^38 以内共有 5432816255 条新集标签，最小 24 轮相对 P211 前缀新增不足 0.000378529830。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): BRIDGE §4 两表，831680240 轮，285236105247603 个有序项。q≤97 的 83435983675 项计价完毕。
+Hypotheses / conditions (verbatim): 取 10^7<p≤2^38 的全部惰性素数，按 schedule C 的原 (9) 与 1/H 计价。F 取 P211 含两额外标签的前缀。无 GRH 输入。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-01、04，746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P113、P208，R01 §5。
+Proof location (section numbers of this report): BRIDGE.md §§1–4。
+Most fragile step: 换块时 q 的编码与相同大质因子整轮合并，以及按 F 重置两颗越界标签的窗号。
+Numerical checks done (what, code location, result): code/profile.sh 128、code/price.sh 128 0 3 3 22、code/part.py，20289 个端点、94650316 行与前缀同格逐一 PASS。
+What this does NOT show: 只给 q≤97 的价格，表中其它 top 的标签数不作费用用。
+Inputs still missing for the target: 其它段、远端未控标签及交叉。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 对每个可独立重放的 top 段直接计费，最终同原价合表。
+=== END CARD ===
