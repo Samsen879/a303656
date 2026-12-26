@@ -865,3 +865,21 @@ Inputs still missing for the target: 计算主项的共同阶范数，再对 (19
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用作用在二维端点函数上的正算子保留 (192) 的对数分母。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-49
+Lane / sub-task / target: A / 短窗误差的校准 / N-COND
+Headline (one sentence): 固定模数的主项唯一确定 (194) 的乘法权，按小模数合并后其误差受 (196) 控制。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): CALIBRATION (194)–(197)，其中 (195) 对 X≥6 任意正奇数 m 成立，(196) 对 log X≥1000、m≤X、u,v|m 成立。(197) 使用与 (191) 相同的权范围。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 (196) 只用 (m,u,v) 两域。权唯一性限 c>0、z_ℓ≥0、∑ z_ℓ/ℓ 有限的 §2.2 形式。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、08、48。基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P98 (Z1)。
+Proof location (section numbers of this report): CALIBRATION.md §§1–3。
+Most fragile step: 星号区间只取奇倍数。D 的质因子已在 L(D) 里，C 的 Euler 乘积须只取其余素数。∆† 仅就整窗采用单候选计数。
+Numerical checks done (what, code location, result): code/calibrated.py 的 aggregate() 复核 21056 个奇数、168 个区间、21468 次分裂，常数用双向有理上整和下整。
+What this does NOT show: (196) 对指定的单个模数有效，不能直接给任意多带符号窗和定小界。
+Inputs still missing for the target: 变化着的联合分裂条件与真实低位因子之间的相关。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在真实检验中逐项抽掉有限复杂度的固定模数部分。
+=== END CARD ===

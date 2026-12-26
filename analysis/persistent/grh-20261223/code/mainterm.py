@@ -41,7 +41,7 @@ def constants():
     assert g/(1-g/2)<3
     assert A==F('2.5625') and F(5159)**3<2**37
 
-def check_small(path):
+def check_small(path,corrected=False):
     # Rebuild all entries by acting on the two axes independently.
     u=10;L=38;n=L*u+1
     w=[min(S,div(38000*u*S,1000*u+963*a),root_up(2**(5*u+a),u)) for a in range(n)]
@@ -59,7 +59,9 @@ def check_small(path):
                     h=max(0,j-b*v)
                     res[i][j]=div(t[i][j],q-1) if (i,j)==(a,h) else div(t[a][h]+res[a][h],q)
             return res
-        def hit(v):return div(v*(q+1),q)
+        def hit(v):
+            if not corrected:return div(v*(q+1),q)
+            return div(q*v,q-1)+div(v,(q-1)*(q*q-q-1))
         x=shift(d,0,1);y=shift(d,1,0)
         v=shift(x,1,0)[-1][-1]
         assert hit(hit(v))*(4 if q<=31 else 3)==int(row['upper'])
@@ -70,18 +72,21 @@ def check_small(path):
                 d[i][j]+=div(4*h,3) if q<=31 else 2*h
     print("independent two-dimensional grid",len(receipt),"rows")
 
-def local(q,with_loss):
+def local(q,with_loss,corrected=False):
     # u is for exponent 1, v for all exponents >=2
     u=v=1+F(1,q)
     if with_loss:
         y=F(root_up(q<<90,3),1<<30)
         u+=2*(y*y-1)/q
         v+=2*(y*y+y)/q
+    if corrected:
+        h=F(q*(q-1),q*q-q-1)
+        u*=h;v*=h
     I=F(4,3) if q<=31 else 2
     L=1+I*((2*u+u*u)/q+(2*v*(1+u)+v*v+2*v*v/(q-1))/(q*(q-1)))
     H=(u/q+v/(q*(q-1)))**2*(F(4,3) if q<=31 else 1)
     return L,H
-def prices(path):
+def prices(path,corrected=False):
     constants()
     out=[]
     for loss in (False,True):
@@ -92,7 +97,7 @@ def prices(path):
             assert [int(r['q']) for r in rows]==fk.primes_upto(Q)[1:]
         for j,q in enumerate(fk.primes_upto(Q)[1:]):
             while q>=small[i]:i+=1
-            L,H=local(q,loss)
+            L,H=local(q,loss,corrected)
             if loss:g[i]+=F(ceil(pp*H),Y)
             else:
                 t=int(rows[j]['upper'])
@@ -111,15 +116,15 @@ def prices(path):
         out.append(g)
     return out
 
-def norms(vals):
+def norms(vals,factor=cx):
     base,loss=vals
     assert len(base)==len(loss)==23
-    eta=cx/(38*loglo(2))
+    eta=factor/(38*loglo(2))
     return [eta*(sqhi(a)+A*sqhi(b)/5159) for a,b in zip(base,loss)]
-def report(path):
-    vals=prices(path)
+def report(path,corrected=False,factor=cx):
+    vals=prices(path,corrected)
     a,b=vals
-    m=norms(vals)
+    m=norms(vals,factor)
     print("exclusive endpoint / base^2 up x1e12 / error^2 up x1e6 before scaling / norm up x1e9")
     for z,x,y,t in zip([*small,*[-k for k in large[:-1]],'inf'],a,b,m):
         print(z,ceil(10**12*x),ceil(10**6*y),ceil(10**9*t))
