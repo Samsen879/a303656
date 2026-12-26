@@ -6017,3 +6017,164 @@ theorem support2_cylinder {k : ℕ} {A : ℤ} {c : Parity} (h : Supports2 k A c)
 等价的有限圆柱陈述。两个半指数各自只需指定模 2^(k−3) 的一个剩余类，均为正密度。与奇周期的同步由后续 CRT 证明。
 
 实例见 `AC.Small.two_cylinder`。
+
+## F7 · `AC.Local.beta_unit`
+
+[`A303656lean/OddLift.lean` L70](A303656lean/OddLift.lean#L70)
+
+```lean
+theorem beta_unit (ho : p ≠ 2) {a : ℤ} (ha : (a : ZMod p) ≠ 0) (k : ℕ) :
+    0 < beta (a : ZMod (p^k))
+```
+
+```text
+@AC.Local.beta_unit : ∀ {p : ℕ} [hp : Fact (Nat.Prime p)], p ≠ 2 → ∀ {a : ℤ}, ↑a ≠ 0 → ∀ (k : ℕ), 0 < AC.Local.beta ↑a
+```
+
+[`analysis/wave3/R4/card.md` L9–9](../../../analysis/wave3/R4/card.md#L9-L9)
+
+~~~~text
+| **L1 · ACCEPT，修正精度措辞** | 对每个 inert \(p>3\)、每个 \(k\ge1\) 及任意目标 \(A\)，点态失败恰为 \(v_p(A-s(e)_p)\) 为奇数且严格小于 \(k\)，故坏集包含于 \(F_p^c(A\bmod p)\)。只固定该 prime 的 tame class \((a_0,b_0)\) 时，令 \(w=\min_{i=3,5}v_p(i^{p-1}-1)\)、\(\tau=\omega(3)^{a_0}+\omega(5)^{b_0}\)。整个 class 失败恰为 \(v_p(A-\tau)\) 奇且 \(<\min(k,w)\)。达到 \(k\) 或达到 \(w<k\) 时均有正支撑。genuine joint-nonregular \(p\) 的每个 \(z\bmod p\) 至多占用 \(p-1\) 个模 \(p^2\) lifts，所以存在**同一个**剩余 lift，使四个 parities 上该 fibre 内的 valuation 全为 1。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py` L36–48](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py#L36-L48)
+
+~~~~text
+def beta_zero_rule(p, k, y):
+    """Closed-form zero rule (checked against beta_table in validate.py)."""
+    y %= p ** k
+    if y == 0:
+        return False
+    v = 0
+    while y % p == 0:
+        y //= p; v += 1
+    if p == 2:
+        return y % 4 == 3 and v + 2 <= k
+    if p % 4 == 3:
+        return v % 2 == 1 and v < k
+    return False
+~~~~
+
+P1 用到的局部充分条件。每个奇素数处，残差模 p 非零时所有精度均有正支撑。由模 p 的两平方表示逐位提升。
+
+实例见 `AC.Small.odd_lifts`。
+
+## F7 · `AC.Local.beta_split`
+
+[`A303656lean/OddLift.lean` L80](A303656lean/OddLift.lean#L80)
+
+```lean
+theorem beta_split (ho : p ≠ 2) (hs : p % 4 ≠ 3) (a : ℤ) (k : ℕ) :
+    0 < beta (a : ZMod (p^k))
+```
+
+```text
+@AC.Local.beta_split : ∀ {p : ℕ} [hp : Fact (Nat.Prime p)], p ≠ 2 → p % 4 ≠ 3 → ∀ (a : ℤ) (k : ℕ), 0 < AC.Local.beta ↑a
+```
+
+[`analysis/wave3/R4/card.md` L13–13](../../../analysis/wave3/R4/card.md#L13-L13)
+
+~~~~text
+| **P1 · ACCEPT 正向及有条件逆向** | 真实 \(f_q(A)=0\) 强制至少一个完整 parity class 被普通 fibres 覆盖。取 \(T=\{p>3:p\equiv3\bmod4,\ p^2\mid q\}\)，每个 target 固定为 \(A\bmod p\)。选择在 3 处整条安全的 \(\beta\)-parity，再选在 2 处有正支撑的 class。若有共同 ACP avoider，其奇数周期数据可与 \(2\)-primary 好相位经 CRT 拼成**同一对指数**，从而 \(f_q(A)>0\)。故 \((N)\Rightarrow\mathrm{LP}\) 无需 H1/H2。反向已证条件要求**同一组 targets 覆盖同一 \(\alpha\)-parity 的两个 classes**；模 4 选行并逐 prime 选坏 lift，得到 pretend zero。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py` L36–48](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py#L36-L48)
+
+~~~~text
+def beta_zero_rule(p, k, y):
+    """Closed-form zero rule (checked against beta_table in validate.py)."""
+    y %= p ** k
+    if y == 0:
+        return False
+    v = 0
+    while y % p == 0:
+        y //= p; v += 1
+    if p == 2:
+        return y % 4 == 3 and v + 2 <= k
+    if p % 4 == 3:
+        return v % 2 == 1 and v < k
+    return False
+~~~~
+
+直接证明 P1 省略的分裂奇素数情形。p≡1 mod 4 时每个残差都可表示，含 p=5 以及模 p 为零的残差。
+
+实例见 `AC.Small.odd_lifts`。
+
+## F7 · `AC.Local.beta_inert`
+
+[`A303656lean/OddNorm.lean` L93](A303656lean/OddNorm.lean#L93)
+
+```lean
+theorem beta_inert (hi : p % 4 = 3) (a : ℤ) (k : ℕ) :
+    beta (a : ZMod (p^k)) = 0 ↔ OddBelow p k a
+```
+
+```text
+@AC.Local.beta_inert : ∀ {p : ℕ} [hp : Fact (Nat.Prime p)],
+  p % 4 = 3 → ∀ (a : ℤ) (k : ℕ), AC.Local.beta ↑a = 0 ↔ AC.Local.OddBelow p k a
+```
+
+[`analysis/wave3/R4/card.md` L9–9](../../../analysis/wave3/R4/card.md#L9-L9)
+
+~~~~text
+| **L1 · ACCEPT，修正精度措辞** | 对每个 inert \(p>3\)、每个 \(k\ge1\) 及任意目标 \(A\)，点态失败恰为 \(v_p(A-s(e)_p)\) 为奇数且严格小于 \(k\)，故坏集包含于 \(F_p^c(A\bmod p)\)。只固定该 prime 的 tame class \((a_0,b_0)\) 时，令 \(w=\min_{i=3,5}v_p(i^{p-1}-1)\)、\(\tau=\omega(3)^{a_0}+\omega(5)^{b_0}\)。整个 class 失败恰为 \(v_p(A-\tau)\) 奇且 \(<\min(k,w)\)。达到 \(k\) 或达到 \(w<k\) 时均有正支撑。genuine joint-nonregular \(p\) 的每个 \(z\bmod p\) 至多占用 \(p-1\) 个模 \(p^2\) lifts，所以存在**同一个**剩余 lift，使四个 parities 上该 fibre 内的 valuation 全为 1。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py` L36–48](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py#L36-L48)
+
+~~~~text
+def beta_zero_rule(p, k, y):
+    """Closed-form zero rule (checked against beta_table in validate.py)."""
+    y %= p ** k
+    if y == 0:
+        return False
+    v = 0
+    while y % p == 0:
+        y //= p; v += 1
+    if p == 2:
+        return y % 4 == 3 and v + 2 <= k
+    if p % 4 == 3:
+        return v % 2 == 1 and v < k
+    return False
+~~~~
+
+点态零判据等价，另含 p=3 与模 1。Exact p t a 表示 p^t 整除 a 且 p^(t+1) 不整除 a，零残差没有有限精确赋值。未使用 tame class 失败的更强假设。
+
+实例见 `AC.Small.odd_threshold`、`AC.Small.odd_lifts`。
+
+## F7 · `AC.Local.bad_fibre`
+
+[`A303656lean/Obstruction.lean` L38](A303656lean/Obstruction.lean#L38)
+
+```lean
+theorem bad_fibre (p : IP) (k : ℕ) (A : ℤ) (c : Parity) (a b : ℕ)
+    (hz : beta ((A : ZMod (p.val^k)) - value (p.val^k) c a b) = 0) :
+    2 ≤ k ∧ p.fibre c A (a,b)
+```
+
+```text
+AC.Local.bad_fibre : ∀ (p : AC.IP) (k : ℕ) (A : ℤ) (c : AC.Parity) (a b : ℕ),
+  AC.Local.beta (↑A - AC.value (↑p ^ k) c a b) = 0 → 2 ≤ k ∧ p.fibre c ↑A (↑a, ↑b)
+```
+
+[`analysis/wave3/R4/card.md` L9–9](../../../analysis/wave3/R4/card.md#L9-L9)
+
+~~~~text
+| **L1 · ACCEPT，修正精度措辞** | 对每个 inert \(p>3\)、每个 \(k\ge1\) 及任意目标 \(A\)，点态失败恰为 \(v_p(A-s(e)_p)\) 为奇数且严格小于 \(k\)，故坏集包含于 \(F_p^c(A\bmod p)\)。只固定该 prime 的 tame class \((a_0,b_0)\) 时，令 \(w=\min_{i=3,5}v_p(i^{p-1}-1)\)、\(\tau=\omega(3)^{a_0}+\omega(5)^{b_0}\)。整个 class 失败恰为 \(v_p(A-\tau)\) 奇且 \(<\min(k,w)\)。达到 \(k\) 或达到 \(w<k\) 时均有正支撑。genuine joint-nonregular \(p\) 的每个 \(z\bmod p\) 至多占用 \(p-1\) 个模 \(p^2\) lifts，所以存在**同一个**剩余 lift，使四个 parities 上该 fibre 内的 valuation 全为 1。 |
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L153–153](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L153-L153)
+
+~~~~text
+| L1 (lift) | The bad set of every inert prime, regular or not, lies in a fibre `F_p(a mod p)`. For a pretend joint-nonregular prime, a suitable lift `a mod p²` makes the whole fibre bad. | PROVED, ACP §1.2 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L45–45](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L45-L45)
+
+~~~~text
+**结论。** 对固定的 `(q, a)`，真正的 zero condition 严格强于 “unit-avoidance 处处失败”：`s ≡ a (mod p²)` 的 class 是 good；深度 `≥ w` 处不再 rigid，bad 部分依赖 `p`-primary 坐标。但作为**存在性**命题两者等价：bad sets ⊆ fibres（⇒），而任何 fibre covering 都能通过选 lift 变成真正的 zero（⇐）。regular prime `q` 的 bad set `{v_q(a − s) 奇且 < k}` 同样 ⊆ `F_q(a mod q)`。所以在 pretend model 里可以把所有 inert primes 都放进 `T`，搜索时用 fibre 是 exact 的。
+~~~~
+
+L1 中 P1 所需的包含关系，加上失败必有 k≥2。只推出属于固定 A 的 fibre，未声称给定 lift 时逆命题成立。
+
+实例见 `AC.Small.seven_point`。

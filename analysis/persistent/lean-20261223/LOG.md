@@ -224,3 +224,10 @@
 - 12-26 16:10:05　Lean 单文件核验 `TwoExample.lean` 通过。
 - 16:11　OddLift 单文件预检退出码 0。
 - 16:11　F7 的 2 处验证通过。模 1、2、4、8 的整个表在 kernel 中计算，模 32 另有非平凡相位实例。增量审计共 155 条、218 个声明。
+- 12-26 16:12:05　Lean 单文件核验 `OddLift.lean` 通过。
+- 12-26 16:12:59　Lean 单文件核验 `OddNorm.lean` 通过。
+- 12-26 16:13:38　Lean 单文件核验 `Obstruction.lean` 通过。
+- 12-26 16:14:03　Lean 单文件核验 `OddExample.lean` 未通过（6 处），L16:9: error(lean.synthInstanceFailed): failed to synthesize instance of type class。
+- 12-26 16:14:14　Lean 单文件核验 `OddExample.lean` 通过。
+- 16:15　ThreeMass 单文件预检退出码 1。
+- 16:15　F7 完成惰性素数的点态失败判据，p=3、5、7 的核验和审计通过。

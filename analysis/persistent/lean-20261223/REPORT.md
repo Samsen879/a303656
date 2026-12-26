@@ -1,4 +1,4 @@
-F1–F6 已完成，F7 已证明 L2 在 2 处的支撑、均匀性和全部条件质量表。
+F1–F6 已完成，F7 已完成 2 处的 L2 及奇素数处的点态零判据。
 
 ## 已形式化的定理
 
@@ -45,6 +45,7 @@ F1–F6 已完成，F7 已证明 L2 在 2 处的支撑、均匀性和全部条�
 |`AC.Local.beta_pos_iff`、`AC.Local.coset_beta`|ACP model.py L4–7、L22–33，R4 L10–11|
 |`AC.Local.period9`、`AC.Local.period25_two`、`AC.Local.two_uniform`、`AC.Local.mass2_fixed`|ACP REPORT L49，R4 L11|
 |`AC.Local.L2_two`、`AC.Local.L2_two_low`、`AC.Local.two_pattern`、`AC.Local.choose_two`、`AC.Local.support2_cylinder`|R4 L11、L13，ACP REPORT L49|
+|`AC.Local.beta_unit`、`AC.Local.beta_split`、`AC.Local.beta_inert`、`AC.Local.bad_fibre`|R4 L9、L13，ACP model.py L36–48|
 
 ## FINDINGS
 
@@ -62,4 +63,4 @@ F1–F6 已完成，F7 已证明 L2 在 2 处的支撑、均匀性和全部条�
 
 ## 唯一最好的下一步
 
-证明奇素数处的 norm 正性与失败的精确条件，接入 L2 的 3 处结论。
+把 3 处的匹配类写成逐层圆柱，计算有限精度下的确切坏比例。

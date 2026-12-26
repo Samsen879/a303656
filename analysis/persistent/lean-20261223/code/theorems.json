@@ -1964,5 +1964,59 @@
       "Small.two_cylinder"
     ],
     "test": "模 32，A=3 的好相位沿模 4 的直积类保持。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.beta_unit",
+    "refs": [
+      "R:9-9",
+      "M:36-48"
+    ],
+    "comparison": "P1 用到的局部充分条件。每个奇素数处，残差模 p 非零时所有精度均有正支撑。由模 p 的两平方表示逐位提升。",
+    "examples": [
+      "Small.odd_lifts"
+    ],
+    "test": "p=7、残差 −3，所有 k。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.beta_split",
+    "refs": [
+      "R:13-13",
+      "M:36-48"
+    ],
+    "comparison": "直接证明 P1 省略的分裂奇素数情形。p≡1 mod 4 时每个残差都可表示，含 p=5 以及模 p 为零的残差。",
+    "examples": [
+      "Small.odd_lifts"
+    ],
+    "test": "p=5、残差 125，所有 k。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.beta_inert",
+    "refs": [
+      "R:9-9",
+      "M:36-48"
+    ],
+    "comparison": "点态零判据等价，另含 p=3 与模 1。Exact p t a 表示 p^t 整除 a 且 p^(t+1) 不整除 a，零残差没有有限精确赋值。未使用 tame class 失败的更强假设。",
+    "examples": [
+      "Small.odd_threshold",
+      "Small.odd_lifts"
+    ],
+    "test": "残差 27 在模 27 有解、模 81 无解，残差 0 在模 81 有解。残差 49 在所有 7 幂都有解。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.bad_fibre",
+    "refs": [
+      "R:9-9",
+      "P:153-153",
+      "A:45-45"
+    ],
+    "comparison": "L1 中 P1 所需的包含关系，加上失败必有 k≥2。只推出属于固定 A 的 fibre，未声称给定 lift 时逆命题成立。",
+    "examples": [
+      "Small.seven_point"
+    ],
+    "test": "同一模 7 纤维中 A=9 和 A=51 在模 49 有不同的支撑。"
   }
 ]

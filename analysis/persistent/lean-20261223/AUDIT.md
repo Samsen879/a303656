@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 155 个主定理条目，连同实例共检查 218 个不同声明。
+共 159 个主定理条目，连同实例共检查 225 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -2346,6 +2346,73 @@ AC.Small.two_cylinder : ∃ a₀ b₀,
   ∀ (a b : ℕ), a ≡ a₀ [MOD 4] → b ≡ b₀ [MOD 4] → 0 < AC.Local.beta (↑3 - AC.value (2 ^ 5) (0, 0) a b)
 #print axioms AC.Small.two_cylinder
 'AC.Small.two_cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.Local.beta_unit`
+
+```text
+#print axioms AC.Local.beta_unit
+'AC.Local.beta_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=7、残差 −3，所有 k。
+
+[`AC.Small.odd_lifts`](A303656lean/OddExample.lean#L15)
+
+```text
+AC.Small.odd_lifts : (∀ (k : ℕ), 0 < AC.Local.beta ↑(-3)) ∧
+  (∀ (k : ℕ), 0 < AC.Local.beta ↑125) ∧ ∀ (k : ℕ), 0 < AC.Local.beta ↑49
+#print axioms AC.Small.odd_lifts
+'AC.Small.odd_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.Local.beta_split`
+
+```text
+#print axioms AC.Local.beta_split
+'AC.Local.beta_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=5、残差 125，所有 k。
+
+共用前文实例 `AC.Small.odd_lifts`。
+
+## F7 · `AC.Local.beta_inert`
+
+```text
+#print axioms AC.Local.beta_inert
+'AC.Local.beta_inert' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+残差 27 在模 27 有解、模 81 无解，残差 0 在模 81 有解。残差 49 在所有 7 幂都有解。
+
+[`AC.Small.odd_threshold`](A303656lean/OddExample.lean#L22)
+
+```text
+AC.Small.odd_threshold : 0 < AC.Local.beta ↑27 ∧ AC.Local.beta ↑27 = 0 ∧ 0 < AC.Local.beta ↑0
+#print axioms AC.Small.odd_threshold
+'AC.Small.odd_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.odd_lifts`。
+
+## F7 · `AC.Local.bad_fibre`
+
+```text
+#print axioms AC.Local.bad_fibre
+'AC.Local.bad_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+同一模 7 纤维中 A=9 和 A=51 在模 49 有不同的支撑。
+
+[`AC.Small.seven_point`](A303656lean/OddExample.lean#L32)
+
+```text
+AC.Small.seven_point : AC.Local.beta (↑9 - AC.value (7 ^ 2) (0, 0) 0 0) = 0 ∧
+  AC.Small.p7.fibre (0, 0) ↑9 (↑0, ↑0) ∧
+    0 < AC.Local.beta (↑51 - AC.value (7 ^ 2) (0, 0) 0 0) ∧ AC.Small.p7.fibre (0, 0) ↑51 (↑0, ↑0)
+#print axioms AC.Small.seven_point
+'AC.Small.seven_point' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
 ## F4 · fibrekit 逐项核对
