@@ -1619,3 +1619,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 对照相同预算下所有只依赖支撑数的价格。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-82
+Lane / sub-task / target: A / (i)(iii) / 固定支撑价格的最优对数主项 / P196 与 (N)
+Headline (one sentence): 在无统一高度限制的局部面板中，固定 b<1 的历史价格对数主项恰为 √(bs)，固定 C 的门槛 1 则不容许孤立降价。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): (SS5) 迫使 (SS6)–(SS7)，配 (SS4) 得同一对数主项。b=1、f_s≤2^s 时每项都必等于 2^s。
+Hypotheses / conditions (verbatim): 支撑全 >31，f₀=1，0≤f_s<∞，四类真实最大价，局部底数。保留任意前缀与小素数分量、原生符号和密度信息，不要求 (HT2)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-09、75–76、81；P-NTAIL-193–195。
+Proof location (section numbers of this report): STOP_SQUARE.md §§3–5。
+Most fragile step: 每种未取的方向串使用不同新素数，完整未膨胀项和仍有低位公因子。单点折扣逆推损失要反复平方。
+Numerical checks done (what, code location, result): code/square_cover.py，4059 颗标号上两个独立门与 40 个完整末轮，低位余 2400 点全盖，裸价 <.845466；另有 7 次点值递推。code/stop_square.py 16 组有限下界。
+What this does NOT show: 未证明 (SS3) 的逐点最优性。没有给出同等强度的原生反例。
+Inputs still missing for the target: 加上准确阶高度后，空低位的高负荷可能被禁止。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 用一个已读块先分方向，恢复全方向高度。
+=== END CARD ===
+```
