@@ -57,3 +57,6 @@
 - 12-26 14:12:36　Lean 单文件核验 `Primary.lean` 未通过（1 处），L119:71: error: Application type mismatch: The argument。
 - 12-26 14:12:58　Lean 单文件核验 `Primary.lean` 通过。
 - 14:13　AC.Grid.split_bij、read_agree、low_agree、replace 通过。定位到 Subtype 与 LinearOrder 两个 DecidableEq 实例造成的 update 展开超时，统一索引作用域中的 DecidableEq 后消除。
+- 12-26 14:14:08　Lean 单文件核验 `Trace.lean` 通过。
+- 12-26 14:14:33　Lean 单文件核验 `Trace.lean` 通过。
+- 14:14　AC.Grid.shared_lift 先解两轴一般 CRT，再分别替换当前 primary 块，得到真实的独立新样本。AC.Grid.pair_identity、pair_le、Fits.trace_count、Fits.trace_dep 全部编译成功。
