@@ -999,3 +999,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 区分允许提前报坏与只收真实并集的可达范围。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-51
+Lane / sub-task / target: A / 原生 S 的宏观素因子权 / P196 与 (N)
+Headline (one sentence): 固定一颗约 X^.453 的素因子后，对余因子所有固定幂以上的素因子集合的非负函数可用 4.001 倍整数平均。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): 按 MACRO §1 的两种归一化，任意有界非负大素因子集合函数满足 (MZ1)，由 ≤X^.04698 的无平方因子除数线性组合给出的有界系数权满足 (MZ2)。
+Hypotheses / conditions (verbatim): X→∞，v=.45299，w=.453，b=10^−8，q 是 (X^v,X^w] 素数，R 奇，X<1+2qR≤2X。函数可依赖 X，固定绝对上界，不额外依赖 q。未有效化起点。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P135、193–194；P-WALL-31 §§2–3、35 §2 用到的平均与原始证明。
+Proof location (section numbers of this report): MACRO.md §§1–4。
+Most fragile step: 短商上不能把带符号 Selberg 系数逐个粗估。用两份 Bernoulli 实验给主项 (MZ5) 后才舍去。
+Numerical checks done (what, code location, result): code/macro_sieve.py 检 16384 个概率比、2091 个平方权、1258 个 CRT 计数和四套整数与真素数窗。
+What this does NOT show: 不对依赖 q 的任意权和小素因子的任意函数给同一比较。
+Inputs still missing for the target: 同时限制光滑性和平方根附近的除数。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 把平方权减去保留示性后使用 (MZ1)。
+=== END CARD ===
+```
