@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 114 个主定理条目，连同实例共检查 156 个不同声明。
+共 133 个主定理条目，连同实例共检查 183 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -1696,6 +1696,294 @@ A₃,₁=4/9，对应 16/81 的平凡阶比核总和。
 实例验证有限等阶归约，不把全称 T 当作已证。
 
 共用前文实例 `AC.Small.E6_example`。
+
+## F6 · `AC.Ratio.split_low`
+
+```text
+#print axioms AC.Ratio.split_low
+'AC.Ratio.split_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+S=9、q=5 时，21 的分解为 3·7。
+
+[`AC.Small.split_example`](A303656lean/RatioExample.lean#L28)
+
+```text
+AC.Small.split_example : 21 ∈ AC.Ratio.lows 135 5 ∧
+  3 ∈ AC.Ratio.smooth 135 9 ∧
+    7 ∈ AC.Ratio.clean 135 9 5 ∧
+      (∀ u ∈ AC.Ratio.smooth 135 9, ∀ z ∈ AC.Ratio.clean 135 9 5, u * z = 21 → u = 3 ∧ z = 7) ∧
+        AC.Ratio.Gamma AC.Small.skew AC.Small.skew' 5 21 21 = 189 / 16
+#print axioms AC.Small.split_example
+'AC.Small.split_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Ratio.split_unique`
+
+```text
+#print axioms AC.Ratio.split_unique
+'AC.Ratio.split_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+验证 21 的所有合法分解均为 (3,7)。
+
+共用前文实例 `AC.Small.split_example`。
+
+## F6 · `AC.Ratio.Gamma_split`
+
+```text
+#print axioms AC.Ratio.Gamma_split
+'AC.Ratio.Gamma_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实阶比 (1,5)、(9,5)，Γ(3,3)=9/4。形式值 21,21 给出 189/16。
+
+共用前文实例 `AC.Small.split_example`。
+
+[`AC.Small.skew_Gamma`](A303656lean/SkewPanel.lean#L58)
+
+```text
+AC.Small.skew_Gamma : AC.Ratio.Gamma AC.Small.skew AC.Small.skew' 5 3 3 = 9 / 4
+#print axioms AC.Small.skew_Gamma
+'AC.Small.skew_Gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Ratio.J_local`
+
+```text
+#print axioms AC.Ratio.J_local
+'AC.Ratio.J_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+算得 J(3)=5/4、J(9)=9/2、J(37)=35/2、J(27)=27/2。
+
+[`AC.Small.coeff_single_example`](A303656lean/RatioExample.lean#L11)
+
+```text
+AC.Small.coeff_single_example : AC.Ratio.J 3 = 5 / 4 ∧
+  AC.Ratio.J 9 = 9 / 2 ∧
+    AC.Ratio.J 37 = 35 / 2 ∧ AC.Ratio.J 27 = 27 / 2 ∧ 0 < AC.Ratio.J 45 ∧ AC.Ratio.JS 9 3 = 2 ∧ AC.Ratio.JS 9 9 = 6
+#print axioms AC.Small.coeff_single_example
+'AC.Small.coeff_single_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Ratio.J_pos`
+
+```text
+#print axioms AC.Ratio.J_pos
+'AC.Ratio.J_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+核对混合数 45 及两个 schedule 区段的素数。
+
+共用前文实例 `AC.Small.coeff_single_example`。
+
+## F6 · `AC.Ratio.X_expansion`
+
+```text
+#print axioms AC.Ratio.X_expansion
+'AC.Ratio.X_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+在同 top 异阶比的 31、271 面板上，展开后的单方向费用为 4/405。
+
+[`AC.Small.ratio_cross`](A303656lean/RatioExample.lean#L58)
+
+```text
+AC.Small.ratio_cross : ∀ (M : ℕ),
+  135 ≤ M →
+    AC.Ratio.Y3pair M 5 (AC.Ratio.count (AC.multiplicity AC.Small.uneven)) AC.Small.skew AC.Small.skew' = 4 / 405 ∧
+      (∀ u ∈ AC.Ratio.smooth M (AC.Ratio.joint AC.Small.skew AC.Small.skew' 5),
+          ∀ v ∈ AC.Ratio.smooth M (AC.Ratio.joint AC.Small.skew AC.Small.skew' 5),
+            0 ≤
+              AC.Ratio.outer M 5 (AC.Ratio.count (AC.multiplicity AC.Small.uneven)) AC.Small.skew AC.Small.skew' u v) ∧
+        ∃ u ∈ AC.Ratio.smooth M (AC.Ratio.joint AC.Small.skew AC.Small.skew' 5),
+          ∃ v ∈ AC.Ratio.smooth M (AC.Ratio.joint AC.Small.skew AC.Small.skew' 5),
+            0 < AC.Ratio.outer M 5 (AC.Ratio.count (AC.multiplicity AC.Small.uneven)) AC.Small.skew AC.Small.skew' u v
+#print axioms AC.Small.ratio_cross
+'AC.Small.ratio_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Ratio.outer_nonneg`
+
+```text
+#print axioms AC.Ratio.outer_nonneg
+'AC.Ratio.outer_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+所有外层配对非负且存在严格正项，适用于任意 M≥135。
+
+共用前文实例 `AC.Small.ratio_cross`。
+
+## F6 · `AC.Ratio.Y3pair_eq`
+
+```text
+#print axioms AC.Ratio.Y3pair_eq
+'AC.Ratio.Y3pair_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+(1,5) 到 (9,5) 单向费用 4/405，未乘 κ。
+
+共用前文实例 `AC.Small.ratio_cross`。
+
+## F6 · `AC.Ratio.Y3_finite`
+
+```text
+#print axioms AC.Ratio.Y3_finite
+'AC.Ratio.Y3_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+31、271 的总费用为 128/2025。10000019 验证原门槛以上的真实非空情况。
+
+[`AC.Small.Y3_example`](A303656lean/RatioExample.lean#L43)
+
+```text
+AC.Small.Y3_example : AC.Small.skew ≠ AC.Small.skew' ∧
+  AC.Ratio.Y3 135 (AC.Ratio.count (AC.multiplicity AC.Small.uneven)) = 128 / 2025 ∧
+    AC.Ratio.Y3 3 (AC.Ratio.native 3) = 4 / 27 ∧
+      AC.Ratio.Y3 3 (AC.Ratio.native 3) ≤ AC.Ratio.Y3 9 (AC.Ratio.native 3) ∧ ¬AC.Ratio.RatioCondition 3 (4 / 27)
+#print axioms AC.Small.Y3_example
+'AC.Small.Y3_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[`AC.Small.ratio_tail_nonempty`](A303656lean/RatioExample.lean#L51)
+
+```text
+AC.Small.ratio_tail_nonempty : AC.Beyond (10 ^ 7) {AC.Small.large} ∧
+  0 < AC.Ratio.Y3 AC.Small.large.grid.D (AC.Ratio.count (AC.multiplicity {AC.Small.large})) ∧
+    AC.Ratio.Y3 AC.Small.large.grid.D (AC.Ratio.count (AC.multiplicity {AC.Small.large})) ≤
+      AC.Ratio.Y3 AC.Small.large.grid.D (AC.Ratio.native (10 ^ 7))
+#print axioms AC.Small.ratio_tail_nonempty
+'AC.Small.ratio_tail_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Ratio.Y3_native`
+
+```text
+#print axioms AC.Ratio.Y3_native
+'AC.Ratio.Y3_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+L=3、M=3 的原生截断费用为 4/27。
+
+共用前文实例 `AC.Small.Y3_example`。
+
+## F6 · `AC.Ratio.Y3_mono`
+
+```text
+#print axioms AC.Ratio.Y3_mono
+'AC.Ratio.Y3_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+验证原生 M=3 与 M=9 的比较。
+
+共用前文实例 `AC.Small.Y3_example`。
+
+## F6 · `AC.Ratio.P113`
+
+```text
+#print axioms AC.Ratio.P113
+'AC.Ratio.P113' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+L=3、b=4/27 时全称条件不成立，真实非空例另核对 Y3_finite。
+
+共用前文实例 `AC.Small.Y3_example`。
+
+## F6 · `AC.Ratio.T_iff_ratio`
+
+```text
+#print axioms AC.Ratio.T_iff_ratio
+'AC.Ratio.T_iff_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=10000019 的 (Y3) 严格正且包含于原门槛的完整截断，另有可逐项核验的低门槛实例。
+
+共用前文实例 `AC.Small.ratio_tail_nonempty`。
+
+共用前文实例 `AC.Small.Y3_example`。
+
+## F6 · `AC.Ratio.JS_pos`
+
+```text
+#print axioms AC.Ratio.JS_pos
+'AC.Ratio.JS_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+验证 JS 9 在 3、9 上分别等于 2、6。
+
+共用前文实例 `AC.Small.coeff_single_example`。
+
+## F6 · `AC.Ratio.JS_euler`
+
+```text
+#print axioms AC.Ratio.JS_euler
+'AC.Ratio.JS_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=3、S=9，以 Mathlib 的 Nat.totient 验证前两个素数幂。
+
+共用前文实例 `AC.Small.coeff_single_example`。
+
+## F6 · `AC.Ratio.same_Gamma`
+
+```text
+#print axioms AC.Ratio.same_Gamma
+'AC.Ratio.same_Gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+(1,1) 和 (9,5) 的实例，后者含非平凡 S。
+
+[`AC.Small.Y4_example`](A303656lean/SameExample.lean#L21)
+
+```text
+AC.Small.Y4_example : AC.Ratio.Y4 9 3 (AC.Ratio.count (AC.multiplicity AC.Small.both)) AC.Ratio.flat = 16 / 81 ∧
+  ∑ q ∈ AC.heads 9,
+        AC.κ (AC.schedC q) * AC.Ratio.Y4 9 q (AC.Ratio.count (AC.multiplicity AC.Small.both)) AC.Ratio.flat =
+      64 / 243 ∧
+    ∀ (M : ℕ), 135 ≤ M → AC.Ratio.Y4 M 5 (AC.Ratio.count (AC.multiplicity {AC.Small.p271})) AC.Small.skew' = 4 / 405
+#print axioms AC.Small.Y4_example
+'AC.Small.Y4_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Ratio.Y4_finite`
+
+```text
+#print axioms AC.Ratio.Y4_finite
+'AC.Ratio.Y4_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+两种指数 j=1,2 的同阶面板得到 16/81，271 单点异轴子阵得到 4/405。
+
+共用前文实例 `AC.Small.Y4_example`。
+
+## F6 · `AC.Ratio.Y4_native`
+
+```text
+#print axioms AC.Ratio.Y4_native
+'AC.Ratio.Y4_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+L=M=q=3、(a,b)=(1,1) 的 cyclotomic 计数给出 1/9。
+
+[`AC.Small.Y4_cut`](A303656lean/SameExample.lean#L40)
+
+```text
+AC.Small.Y4_cut : AC.Ratio.Y4 3 3 (AC.Ratio.native 3) AC.Ratio.flat = 1 / 9 ∧ AC.Ratio.JS 9 9 = 6
+#print axioms AC.Small.Y4_cut
+'AC.Small.Y4_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Ratio.E6_square`
+
+```text
+#print axioms AC.Ratio.E6_square
+'AC.Ratio.E6_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+两指数合并的原始 64/243 不变。
+
+共用前文实例 `AC.Small.Y4_example`。
 
 ## F4 · fibrekit 逐项核对
 

@@ -39,19 +39,48 @@ names = list(dict.fromkeys("AC." + n for row in entries
                           for n in [row["name"], *row["examples"]]))
 if not names or any(not row["examples"] for row in entries):
     raise SystemExit("Every result requires a named example")
+# Index our source declarations with their full Lean names. Named sections
+# affect the stack of 'end' commands but never contribute a namespace.
+locations = {}
+for f in files:
+    stack = []
+    lines = f.read_text().splitlines()
+    for index, line in enumerate(lines):
+        scope = re.fullmatch(r"(namespace|section|end) ([\w.']+)", line)
+        if scope:
+            kind, label = scope.groups()
+            if kind == "end":
+                if not stack or stack.pop()[1] != label:
+                    raise SystemExit(f"Unexpected scope ending at {f}:{index + 1}")
+            else:
+                stack.append((kind, label))
+            continue
+        decl = re.match(r"^(?:theorem|lemma) ([\w.']+)(?=\s|$|\(|\[)", line)
+        if not decl:
+            continue
+        prefix = [label for kind, label in stack if kind == "namespace"]
+        name = ".".join([*prefix, decl[1]])
+        if name not in names:
+            continue
+        if name in locations:
+            raise SystemExit(f"Duplicate declaration {name}")
+        end = index
+        marker = re.compile(r" :=(?: by\b|$)")
+        while end < len(lines) and not marker.search(lines[end]):
+            if end > index and lines[end] and not lines[end][0].isspace():
+                break
+            end += 1
+        if end == len(lines) or not marker.search(lines[end]):
+            raise SystemExit(f"Expected a proof delimiter for {name} at {f}:{index + 1}")
+        literal = "\n".join([*lines[index:end], marker.split(lines[end])[0]]).strip()
+        locations[name] = (f.relative_to(here), index + 1, literal)
+    if stack:
+        raise SystemExit(f"Unclosed source scope in {f}")
+
 def locate(name):
-    short = name.split(".")[-1]
-    hits = []
-    for f in files:
-        # Main theorems and their examples use an explicit ':= by' proof.
-        match = re.search(rf"^(?:theorem|lemma) (?:[\w.]+\.)?{re.escape(short)}(?=[ \n(\[])(.*?) := by\s*\n",
-                          f.read_text(), re.M | re.S)
-        if match:
-            line = f.read_text().count("\n", 0, match.start()) + 1
-            hits.append((f.relative_to(here), line, match.group(0).split(" := by\n")[0].strip()))
-    if len(hits) != 1:
-        raise SystemExit(f"Expected one source for {name}, got {len(hits)}")
-    return hits[0]
+    if name not in locations:
+        raise SystemExit(f"Missing source declaration {name}")
+    return locations[name]
 
 # Optional development cache. The default and --check repeat every #print.
 # Fingerprints cover the source and private proofs of all transitive local imports.

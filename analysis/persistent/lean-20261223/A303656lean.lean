@@ -66,3 +66,12 @@ public import A303656lean.RatioKernel
 public import A303656lean.ShapeExample
 public import A303656lean.EqualRatio
 public import A303656lean.EqualExample
+public import A303656lean.Smooth
+public import A303656lean.SplitKernel
+public import A303656lean.SingleCoeff
+public import A303656lean.DivisorPair
+public import A303656lean.Ratio
+public import A303656lean.SkewPanel
+public import A303656lean.RatioExample
+public import A303656lean.Same
+public import A303656lean.SameExample

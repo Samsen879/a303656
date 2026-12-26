@@ -1,4 +1,4 @@
-F1–F5 与 P05 已证，F6 的 P113 已核对 (Y1)、(Y2) 和原核的阶比分组，待 (Y3)–(Y5)。
+F1–F5 与 P05、P113 的主归约已证，F6 剩 (Y5) 与 gcd 分桶。
 
 ## 已形式化的定理
 
@@ -36,6 +36,9 @@ F1–F5 与 P05 已证，F6 的 P113 已核对 (Y1)、(Y2) 和原核的阶比分
 |`AC.Grid.shape_axes`、`AC.Ratio.Y2`、`AC.Ratio.Y2_native`|SHAPES (Y2) L12–18、L42–46|
 |`AC.Ratio.numerator_shape`、`AC.Ratio.cellBill_shapes`|SHAPES §§1 L18–24、L47|
 |`AC.Ratio.E6_finite`、`AC.Ratio.E6_panel`、`AC.Ratio.E6`|ENERGY §4 (E6) L117–124|
+|`AC.Ratio.Gamma_split`、`AC.Ratio.J_pos`、`AC.Ratio.X_expansion`|SHAPES L18–32、L47|
+|`AC.Ratio.Y3_finite`、`AC.Ratio.Y3_native`、`AC.Ratio.T_iff_ratio`|SHAPES (Y3) L34–47，TARGET L41–54|
+|`AC.Ratio.Y4_finite`、`AC.Ratio.Y4_native`、`AC.Ratio.E6_square`|SHAPES (Y4) L49–58|
 
 ## FINDINGS
 
@@ -53,4 +56,4 @@ F1–F5 与 P05 已证，F6 的 P113 已核对 (Y1)、(Y2) 和原核的阶比分
 
 ## 唯一最好的下一步
 
-在每对阶比的费用中做唯一分解 x=uz，核验 (Y3) 的一元正系数展开。
+核验 (Y5) 的单端费用和按指数递增的逐素数分桶。

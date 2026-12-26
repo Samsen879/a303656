@@ -502,21 +502,7 @@ $$
 [`A303656lean/Primary.lean` L73](A303656lean/Primary.lean#L73)
 
 ```lean
-theorem split_bij (M : Grid) : Bijective M.splitMap :=
-  (Fintype.bijective_iff_surjective_and_card _).mpr
-    ⟨M.split_surj, M.card_torus.trans M.card_states.symm⟩
-
-/-- The literal product decomposition of D-CRIT §2. -/
-def crt (M : Grid) : M.Torus ≃+ M.States := AddEquiv.ofBijective M.splitMap M.split_bij
-
-variable {A B M : Grid}
-
-def Fits.read (h : A.Fits M) : M.States →+ A.Torus := h.proj.comp M.crt.symm.toAddMonoidHom
-
-theorem Fits.read_surj (h : A.Fits M) : Surjective h.read :=
-  h.proj_surj.comp M.crt.symm.surjective
-
-theorem Fits.read_crt (h : A.Fits M) (z : M.Torus) : h.read (M.crt z) = h.proj z
+theorem split_bij (M : Grid) : Bijective M.splitMap
 ```
 
 ```text
@@ -597,11 +583,7 @@ $$
 
 ```lean
 theorem Fits.trace_avg (h : A.Fits M) (k : M.Ix) (F : A.Torus → Prop) :
-    avg (h.tau k F) = avg (fun t => bit (F t)) :=
-  (avg_frac k (h.event F)).trans (h.event_avg F)
-
-theorem Fits.trace_eq (h : A.Fits M) (k : M.Ix) (F : A.Torus → Prop) (x : M.States) :
-    h.tau k F x = bMean (A.low_fits k.val).proj F ((A.low_fits k.val).proj (h.read x))
+    avg (h.tau k F) = avg (fun t => bit (F t))
 ```
 
 ```text
@@ -4470,3 +4452,788 @@ $$
 更强的逐截断结论。所有 D≤M 的有限和严格小于 b，故非负上确界至多 b。每个有限组的指数和阶格均可被某个 M 同时容纳，不主张极限严格小于。
 
 实例见 `AC.Small.E6_example`。
+
+## F6 · `AC.Ratio.split_low`
+
+[`A303656lean/Smooth.lean` L61](A303656lean/Smooth.lean#L61)
+
+```lean
+theorem split_low {M S q x : ℕ} (hs : 0 < S) (hq : q.Prime) (hx : x ∈ lows M q) :
+    ∃ u ∈ smooth M S, ∃ z ∈ clean M S q, u*z = x
+```
+
+```text
+@AC.Ratio.split_low : ∀ {M S q x : ℕ},
+  0 < S → Nat.Prime q → x ∈ AC.Ratio.lows M q → ∃ u ∈ AC.Ratio.smooth M S, ∃ z ∈ AC.Ratio.clean M S q, u * z = x
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L18–28](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L18-L28)
+
+~~~~text
+这里和以下均允许 $j=0$。第二个阶比 $\tau=(a',b')$ 的各量加撇。给定 $(\sigma,\tau,q)$，置 $S=\alpha\beta\alpha'\beta'$，
+$$
+ A=\min(t/b,t'/b'),\quad B=\min(t/a,t'/a'),\qquad
+ \Gamma(u,v)=
+ \frac{\min\{A\gcd(\beta u,\beta'v),B\gcd(\alpha u,\alpha'v)\}}
+      {I(\gcd(\alpha\beta u,\alpha'\beta'v))}.
+$$
+$u,v$ 各自的全部素因子须整除 $S$，可取 1。令
+$$
+ X_{\sigma,u}(d)=\sum_{\substack{z\ {\rm odd},\ (z,Sq)=1\\d\mid z}}W_{\sigma,q}(uz),
+ \qquad J(d)=\sum_{l\mid d}\mu(d/l)\,l/I(l).
+~~~~
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L47–47](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L47-L47)
+
+~~~~text
+按 (E4)，同轮有序项的分子为 $\min\{A\gcd(\beta x,\beta' y), B\gcd(\alpha x,\alpha'y)\}$，含自配对。把两个 $I$ 分配到 (Y2) 后须除以 $I(\gcd(r,r'))$。唯一分解 $x=uz,y=vz'$，其中 $u,v$ 为支撑在 $S$ 上的最大因子。于是三个 gcd 在 $S$ 外的部分都为 $e=\gcd(z,z')$，$S$ 内的部分恰在 $\Gamma$ 中。余因子 $e/I(e)=\sum_{d\mid z,\ d\mid z'}J(d)$，代回即为 (Y3)。有序配对数在同一个阶格是 $C_\sigma(n)^2$。任意有限集由某个 $M$ 容纳，非严格界推严格界用 (E2) 的再添一颗惰性素数论证。反向对每个 $M$ 用 T 即可。全式不指定 parity 或 targets，不改 distortion，不删 P-z0 的整线，不取 P-proj 禁止的 lift。
+~~~~
+
+等价的有限正整数分解。smooth 以素因子集包含关系定义，clean 条件为 z 与 Sq 互素，均显式要求奇正且不超过 M。
+
+实例见 `AC.Small.split_example`。
+
+## F6 · `AC.Ratio.split_unique`
+
+[`A303656lean/Smooth.lean` L53](A303656lean/Smooth.lean#L53)
+
+```lean
+theorem split_unique {M S q u v z w : ℕ} (hu : u ∈ smooth M S) (hv : v ∈ smooth M S)
+    (hz : z ∈ clean M S q) (hw : w ∈ clean M S q) (he : u*z = v*w) :
+    u = v ∧ z = w
+```
+
+```text
+@AC.Ratio.split_unique : ∀ {M S q u v z w : ℕ},
+  u ∈ AC.Ratio.smooth M S →
+    v ∈ AC.Ratio.smooth M S → z ∈ AC.Ratio.clean M S q → w ∈ AC.Ratio.clean M S q → u * z = v * w → u = v ∧ z = w
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L25–28](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L25-L28)
+
+~~~~text
+$u,v$ 各自的全部素因子须整除 $S$，可取 1。令
+$$
+ X_{\sigma,u}(d)=\sum_{\substack{z\ {\rm odd},\ (z,Sq)=1\\d\mid z}}W_{\sigma,q}(uz),
+ \qquad J(d)=\sum_{l\mid d}\mu(d/l)\,l/I(l).
+~~~~
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L47–47](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L47-L47)
+
+~~~~text
+按 (E4)，同轮有序项的分子为 $\min\{A\gcd(\beta x,\beta' y), B\gcd(\alpha x,\alpha'y)\}$，含自配对。把两个 $I$ 分配到 (Y2) 后须除以 $I(\gcd(r,r'))$。唯一分解 $x=uz,y=vz'$，其中 $u,v$ 为支撑在 $S$ 上的最大因子。于是三个 gcd 在 $S$ 外的部分都为 $e=\gcd(z,z')$，$S$ 内的部分恰在 $\Gamma$ 中。余因子 $e/I(e)=\sum_{d\mid z,\ d\mid z'}J(d)$，代回即为 (Y3)。有序配对数在同一个阶格是 $C_\sigma(n)^2$。任意有限集由某个 $M$ 容纳，非严格界推严格界用 (E2) 的再添一颗惰性素数论证。反向对每个 $M$ 用 T 即可。全式不指定 parity 或 targets，不改 distortion，不删 P-z0 的整线，不取 P-proj 禁止的 lift。
+~~~~
+
+给定任意两种满足支撑和互素条件的分解，因子逐一相等，故 u 含 S 内全部幂次。
+
+实例见 `AC.Small.split_example`。
+
+## F6 · `AC.Ratio.Gamma_split`
+
+[`A303656lean/SplitKernel.lean` L48](A303656lean/SplitKernel.lean#L48)
+
+```lean
+theorem Gamma_split {M q u v z w : ℕ} {s t : Shape}
+    (hu : u ∈ smooth M (joint s t q)) (hv : v ∈ smooth M (joint s t q))
+    (hz : z ∈ clean M (joint s t q) q) (hw : w ∈ clean M (joint s t q) q) :
+    Gamma s t q (u*z) (v*w) = Gamma s t q u v * ((z.gcd w : ℝ) / I (z.gcd w))
+```
+
+```text
+@AC.Ratio.Gamma_split : ∀ {M q u v z w : ℕ} {s t : AC.Shape},
+  u ∈ AC.Ratio.smooth M (AC.Ratio.joint s t q) →
+    v ∈ AC.Ratio.smooth M (AC.Ratio.joint s t q) →
+      z ∈ AC.Ratio.clean M (AC.Ratio.joint s t q) q →
+        w ∈ AC.Ratio.clean M (AC.Ratio.joint s t q) q →
+          AC.Ratio.Gamma s t q (u * z) (v * w) = AC.Ratio.Gamma s t q u v * (↑(z.gcd w) / AC.I (z.gcd w))
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L18–28](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L18-L28)
+
+~~~~text
+这里和以下均允许 $j=0$。第二个阶比 $\tau=(a',b')$ 的各量加撇。给定 $(\sigma,\tau,q)$，置 $S=\alpha\beta\alpha'\beta'$，
+$$
+ A=\min(t/b,t'/b'),\quad B=\min(t/a,t'/a'),\qquad
+ \Gamma(u,v)=
+ \frac{\min\{A\gcd(\beta u,\beta'v),B\gcd(\alpha u,\alpha'v)\}}
+      {I(\gcd(\alpha\beta u,\alpha'\beta'v))}.
+$$
+$u,v$ 各自的全部素因子须整除 $S$，可取 1。令
+$$
+ X_{\sigma,u}(d)=\sum_{\substack{z\ {\rm odd},\ (z,Sq)=1\\d\mid z}}W_{\sigma,q}(uz),
+ \qquad J(d)=\sum_{l\mid d}\mu(d/l)\,l/I(l).
+~~~~
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L47–47](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L47-L47)
+
+~~~~text
+按 (E4)，同轮有序项的分子为 $\min\{A\gcd(\beta x,\beta' y), B\gcd(\alpha x,\alpha'y)\}$，含自配对。把两个 $I$ 分配到 (Y2) 后须除以 $I(\gcd(r,r'))$。唯一分解 $x=uz,y=vz'$，其中 $u,v$ 为支撑在 $S$ 上的最大因子。于是三个 gcd 在 $S$ 外的部分都为 $e=\gcd(z,z')$，$S$ 内的部分恰在 $\Gamma$ 中。余因子 $e/I(e)=\sum_{d\mid z,\ d\mid z'}J(d)$，代回即为 (Y3)。有序配对数在同一个阶格是 $C_\sigma(n)^2$。任意有限集由某个 $M$ 容纳，非严格界推严格界用 (E2) 的再添一颗惰性素数论证。反向对每个 $M$ 用 T 即可。全式不指定 parity 或 targets，不改 distortion，不删 P-z0 的整线，不取 P-proj 禁止的 lift。
+~~~~
+
+逐项等价。左边把完整 x,y 代入 Γ 的公式，右边只有 S 内 u,v 以及 S 外的共同因子 e/I(e)。三个 gcd 与 inflation 在同一对上分离。
+
+实例见 `AC.Small.split_example`、`AC.Small.skew_Gamma`。
+
+## F6 · `AC.Ratio.J_local`
+
+[`A303656lean/SingleCoeff.lean` L126](A303656lean/SingleCoeff.lean#L126)
+
+```lean
+theorem J_local {p : ℕ} (hp : p.Prime) {i : ℕ} (hi : 0 < i) :
+    J 1 = 1 ∧ J p = (1-schedC p) * p - 1 ∧
+      J (p^(i+1)) = (1-schedC p) * ((p:ℝ)^(i+1) - (p:ℝ)^i)
+```
+
+```text
+@AC.Ratio.J_local : ∀ {p : ℕ},
+  Nat.Prime p →
+    ∀ {i : ℕ},
+      0 < i →
+        AC.Ratio.J 1 = 1 ∧
+          AC.Ratio.J p = (1 - AC.schedC p) * ↑p - 1 ∧
+            AC.Ratio.J (p ^ (i + 1)) = (1 - AC.schedC p) * (↑p ^ (i + 1) - ↑p ^ i)
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L27–32](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L27-L32)
+
+~~~~text
+ X_{\sigma,u}(d)=\sum_{\substack{z\ {\rm odd},\ (z,Sq)=1\\d\mid z}}W_{\sigma,q}(uz),
+ \qquad J(d)=\sum_{l\mid d}\mu(d/l)\,l/I(l).
+$$
+$X$ 隐含 $q,S,M$。$J$ 在奇整数上乘性，$J(1)=1$，
+$J(l)=(1-\delta_l)l-1>0$ 对奇素数 $l$ 成立，
+$J(l^i)=(1-\delta_l)(l^i-l^{i-1})>0$ 对 $i\ge2$ 成立。
+~~~~
+
+i 从 1 开始写 i+1 次幂，故覆盖原文全部 i≥2。J 1、J p 另列。对素数 2 同样成立。乘性由 J_mult 证明。
+
+实例见 `AC.Small.coeff_single_example`。
+
+## F6 · `AC.Ratio.J_pos`
+
+[`A303656lean/SingleCoeff.lean` L131](A303656lean/SingleCoeff.lean#L131)
+
+```lean
+theorem J_pos {d : ℕ} (hd : 0 < d) :
+    0 < ∑ l ∈ d.divisors, mu (d/l) * ((l:ℝ) / I l)
+```
+
+```text
+@AC.Ratio.J_pos : ∀ {d : ℕ}, 0 < d → 0 < ∑ l ∈ d.divisors, AC.mu (d / l) * (↑l / AC.I l)
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L27–32](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L27-L32)
+
+~~~~text
+ X_{\sigma,u}(d)=\sum_{\substack{z\ {\rm odd},\ (z,Sq)=1\\d\mid z}}W_{\sigma,q}(uz),
+ \qquad J(d)=\sum_{l\mid d}\mu(d/l)\,l/I(l).
+$$
+$X$ 隐含 $q,S,M$。$J$ 在奇整数上乘性，$J(1)=1$，
+$J(l)=(1-\delta_l)l-1>0$ 对奇素数 $l$ 成立，
+$J(l^i)=(1-\delta_l)(l^i-l^{i-1})>0$ 对 $i\ge2$ 成立。
+~~~~
+
+原式的严格正性，证明推广到所有正整数。使用素数幂差分和乘性。
+
+实例见 `AC.Small.coeff_single_example`。
+
+## F6 · `AC.Ratio.X_expansion`
+
+[`A303656lean/DivisorPair.lean` L62](A303656lean/DivisorPair.lean#L62)
+
+```lean
+theorem X_expansion (M q : ℕ) (C : Shape → ℕ → ℝ) (s t : Shape) (S u v : ℕ) :
+    (∑ d ∈ clean M S q, J d * X M q C s S u d * X M q C t S v d) =
+      ∑ z ∈ clean M S q, ∑ w ∈ clean M S q,
+        ((z.gcd w : ℝ) / I (z.gcd w)) * W M q C s (u*z) * W M q C t (v*w)
+```
+
+```text
+AC.Ratio.X_expansion : ∀ (M q : ℕ) (C : AC.Shape → ℕ → ℝ) (s t : AC.Shape) (S u v : ℕ),
+  ∑ d ∈ AC.Ratio.clean M S q, AC.Ratio.J d * AC.Ratio.X M q C s S u d * AC.Ratio.X M q C t S v d =
+    ∑ z ∈ AC.Ratio.clean M S q,
+      ∑ w ∈ AC.Ratio.clean M S q, ↑(z.gcd w) / AC.I (z.gcd w) * AC.Ratio.W M q C s (u * z) * AC.Ratio.W M q C t (v * w)
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L25–29](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L25-L29)
+
+~~~~text
+$u,v$ 各自的全部素因子须整除 $S$，可取 1。令
+$$
+ X_{\sigma,u}(d)=\sum_{\substack{z\ {\rm odd},\ (z,Sq)=1\\d\mid z}}W_{\sigma,q}(uz),
+ \qquad J(d)=\sum_{l\mid d}\mu(d/l)\,l/I(l).
+$$
+~~~~
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L47–47](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L47-L47)
+
+~~~~text
+按 (E4)，同轮有序项的分子为 $\min\{A\gcd(\beta x,\beta' y), B\gcd(\alpha x,\alpha'y)\}$，含自配对。把两个 $I$ 分配到 (Y2) 后须除以 $I(\gcd(r,r'))$。唯一分解 $x=uz,y=vz'$，其中 $u,v$ 为支撑在 $S$ 上的最大因子。于是三个 gcd 在 $S$ 外的部分都为 $e=\gcd(z,z')$，$S$ 内的部分恰在 $\Gamma$ 中。余因子 $e/I(e)=\sum_{d\mid z,\ d\mid z'}J(d)$，代回即为 (Y3)。有序配对数在同一个阶格是 $C_\sigma(n)^2$。任意有限集由某个 $M$ 容纳，非严格界推严格界用 (E2) 的再添一颗惰性素数论证。反向对每个 $M$ 用 T 即可。全式不指定 parity 或 targets，不改 distortion，不删 P-z0 的整线，不取 P-proj 禁止的 lift。
+~~~~
+
+对 X 的乘积展开一元整除反演。clean M S q 取奇正、与 Sq 互素且 ≤M 的指标。Y2 中 W 在 x>M 时为零，故未漏项。
+
+实例见 `AC.Small.ratio_cross`。
+
+## F6 · `AC.Ratio.outer_nonneg`
+
+[`A303656lean/Ratio.lean` L25](A303656lean/Ratio.lean#L25)
+
+```lean
+theorem outer_nonneg {M q u v : ℕ} {s t : Shape} (hs : s.reduced) (ht : t.reduced)
+    (hq : q ∈ heads M) (hu : u ∈ smooth M (joint s t q)) (hv : v ∈ smooth M (joint s t q))
+    {c : Grid → ℝ} (hc : ∀ A, 0 ≤ c A) :
+    0 ≤ outer M q (count c) s t u v
+```
+
+```text
+@AC.Ratio.outer_nonneg : ∀ {M q u v : ℕ} {s t : AC.Shape},
+  s.reduced →
+    t.reduced →
+      q ∈ AC.heads M →
+        u ∈ AC.Ratio.smooth M (AC.Ratio.joint s t q) →
+          v ∈ AC.Ratio.smooth M (AC.Ratio.joint s t q) →
+            ∀ {c : AC.Grid → ℝ}, (∀ (A : AC.Grid), 0 ≤ c A) → 0 ≤ AC.Ratio.outer M q (AC.Ratio.count c) s t u v
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L25–40](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L25-L40)
+
+~~~~text
+$u,v$ 各自的全部素因子须整除 $S$，可取 1。令
+$$
+ X_{\sigma,u}(d)=\sum_{\substack{z\ {\rm odd},\ (z,Sq)=1\\d\mid z}}W_{\sigma,q}(uz),
+ \qquad J(d)=\sum_{l\mid d}\mu(d/l)\,l/I(l).
+$$
+$X$ 隐含 $q,S,M$。$J$ 在奇整数上乘性，$J(1)=1$，
+$J(l)=(1-\delta_l)l-1>0$ 对奇素数 $l$ 成立，
+$J(l^i)=(1-\delta_l)(l^i-l^{i-1})>0$ 对 $i\ge2$ 成立。
+
+**$S_{\rm ratio}$** 要求对每个 $M$，
+$$
+ \sum_q\kappa_q\sum_{\sigma,\tau}\ \sum_{u,v}\Gamma(u,v)
+          \sum_{\substack{d\ {\rm odd}\\(d,Sq)=1}}
+          J(d) X_{\sigma,u}(d)X_{\tau,v}(d)\le\frac{11}{250}.     \tag{Y3}
+$$
+非零项所有指标 $q,a,b,a',b',u,v,d$ 均至多 $M$。也可先把 (Y2) 的截断删去，(Y3) 取无穷非负和，以有限截断上确界解释。
+~~~~
+
+各 u,v 的非负性。Gamma_pos、J_pos、X_nonneg 分别给出正系数和非负权重。计数函数允许任意非负实数。
+
+实例见 `AC.Small.ratio_cross`。
+
+## F6 · `AC.Ratio.Y3pair_eq`
+
+[`A303656lean/Ratio.lean` L50](A303656lean/Ratio.lean#L50)
+
+```lean
+theorem Y3pair_eq (M : ℕ) {q : ℕ} (hq : q.Prime) (C : Shape → ℕ → ℝ) (s t : Shape) :
+    Y3pair M q C s t = pairCost M q C s t
+```
+
+```text
+AC.Ratio.Y3pair_eq : ∀ (M : ℕ) {q : ℕ},
+  Nat.Prime q → ∀ (C : AC.Shape → ℕ → ℝ) (s t : AC.Shape), AC.Ratio.Y3pair M q C s t = AC.Ratio.pairCost M q C s t
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L34–47](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L34-L47)
+
+~~~~text
+**$S_{\rm ratio}$** 要求对每个 $M$，
+$$
+ \sum_q\kappa_q\sum_{\sigma,\tau}\ \sum_{u,v}\Gamma(u,v)
+          \sum_{\substack{d\ {\rm odd}\\(d,Sq)=1}}
+          J(d) X_{\sigma,u}(d)X_{\tau,v}(d)\le\frac{11}{250}.     \tag{Y3}
+$$
+非零项所有指标 $q,a,b,a',b',u,v,d$ 均至多 $M$。也可先把 (Y2) 的截断删去，(Y3) 取无穷非负和，以有限截断上确界解释。
+
+**证明。** [ENERGY.md (E1)](ENERGY.md) 的无重根判据给出 (Y1) 精确计数 $h=bn,g=an$。每个素数只归入一个 $\sigma$，$n=\gcd(h,g)$。此时 $D=[h,g]=abn$，写 $n=q^j x$，则
+$$
+ H=t q^j x,\quad L=c q^j,\quad h/q^{v_q(h)}=\beta x,\quad
+ g/q^{v_q(g)}=\alpha x,\quad r=D/L=\alpha\beta x .
+$$
+按 (E4)，同轮有序项的分子为 $\min\{A\gcd(\beta x,\beta' y), B\gcd(\alpha x,\alpha'y)\}$，含自配对。把两个 $I$ 分配到 (Y2) 后须除以 $I(\gcd(r,r'))$。唯一分解 $x=uz,y=vz'$，其中 $u,v$ 为支撑在 $S$ 上的最大因子。于是三个 gcd 在 $S$ 外的部分都为 $e=\gcd(z,z')$，$S$ 内的部分恰在 $\Gamma$ 中。余因子 $e/I(e)=\sum_{d\mid z,\ d\mid z'}J(d)$，代回即为 (Y3)。有序配对数在同一个阶格是 $C_\sigma(n)^2$。任意有限集由某个 $M$ 容纳，非严格界推严格界用 (E2) 的再添一颗惰性素数论证。反向对每个 $M$ 用 T 即可。全式不指定 parity 或 targets，不改 distortion，不删 P-z0 的整线，不取 P-proj 禁止的 lift。
+~~~~
+
+相同的阶比对逐个保持费用。内层 d、z、w 用 clean，外层 u、v 用 smooth，q,S 的限制不变。W 从任意输入函数形成，包含原面板。
+
+实例见 `AC.Small.ratio_cross`。
+
+## F6 · `AC.Ratio.Y3_finite`
+
+[`A303656lean/Ratio.lean` L62](A303656lean/Ratio.lean#L62)
+
+```lean
+theorem Y3_finite {M : ℕ} {V : Panel} (hv : ∀ p ∈ V, p.grid.D ≤ M) :
+    Y3 M (count (multiplicity V)) = tailBill V
+```
+
+```text
+@AC.Ratio.Y3_finite : ∀ {M : ℕ} {V : AC.Panel},
+  (∀ p ∈ V, p.grid.D ≤ M) → AC.Ratio.Y3 M (AC.Ratio.count (AC.multiplicity V)) = AC.tailBill V
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L34–47](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L34-L47)
+
+~~~~text
+**$S_{\rm ratio}$** 要求对每个 $M$，
+$$
+ \sum_q\kappa_q\sum_{\sigma,\tau}\ \sum_{u,v}\Gamma(u,v)
+          \sum_{\substack{d\ {\rm odd}\\(d,Sq)=1}}
+          J(d) X_{\sigma,u}(d)X_{\tau,v}(d)\le\frac{11}{250}.     \tag{Y3}
+$$
+非零项所有指标 $q,a,b,a',b',u,v,d$ 均至多 $M$。也可先把 (Y2) 的截断删去，(Y3) 取无穷非负和，以有限截断上确界解释。
+
+**证明。** [ENERGY.md (E1)](ENERGY.md) 的无重根判据给出 (Y1) 精确计数 $h=bn,g=an$。每个素数只归入一个 $\sigma$，$n=\gcd(h,g)$。此时 $D=[h,g]=abn$，写 $n=q^j x$，则
+$$
+ H=t q^j x,\quad L=c q^j,\quad h/q^{v_q(h)}=\beta x,\quad
+ g/q^{v_q(g)}=\alpha x,\quad r=D/L=\alpha\beta x .
+$$
+按 (E4)，同轮有序项的分子为 $\min\{A\gcd(\beta x,\beta' y), B\gcd(\alpha x,\alpha'y)\}$，含自配对。把两个 $I$ 分配到 (Y2) 后须除以 $I(\gcd(r,r'))$。唯一分解 $x=uz,y=vz'$，其中 $u,v$ 为支撑在 $S$ 上的最大因子。于是三个 gcd 在 $S$ 外的部分都为 $e=\gcd(z,z')$，$S$ 内的部分恰在 $\Gamma$ 中。余因子 $e/I(e)=\sum_{d\mid z,\ d\mid z'}J(d)$，代回即为 (Y3)。有序配对数在同一个阶格是 $C_\sigma(n)^2$。任意有限集由某个 $M$ 容纳，非严格界推严格界用 (E2) 的再添一颗惰性素数论证。反向对每个 $M$ 用 T 即可。全式不指定 parity 或 targets，不改 distortion，不删 P-z0 的整线，不取 P-proj 禁止的 lift。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L41–54](../../../analysis/persistent/n-tail-20261213/TARGET.md#L41-L54)
+
+~~~~text
+**T 全程取 $\bar w_p=1/H_p$**。令
+$$
+ C_{pq}=\min\left\{D\bar w_p\bar w_q,\ \frac{\bar w_p}{H_{q|d}},\ \frac{\bar w_q}{H_{p|d}}\right\},
+$$
+$$
+ \Psi_{V,k}=\sum_{p\in V\cap R_k}\frac{I(J_p)\bar w_p}{L_p}
+ +\sum_{\substack{p,q\in V\cap R_k\\p\ne q}} I(J_p\cup J_q) C_{pq},\qquad
+ B_V=\sum_{k=1}^n\frac{\Psi_{V,k}}{4\delta_k(1-\delta_k)} .
+$$
+**T · UNRESOLVED**，§10 最后一条 CONDITIONAL 的假设逐字为
+
+> 对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。
+
+$V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断按 $p$ 的值实施，所有 top 均计，包括 $\ell=3$。同轮 pair 在 Haar 上条件于共同低位后计算两个比例的乘积，只对支撑并集付一次 inflation。§§3–4 用全部先前新旧 targets 决定的自适应 $P_{k-1}$，以 (4) 回到 Haar，不在 $P_{k-1}$ 内假设独立。不得丢掉 P-z0 的整线或由 P-proj 误推投影界。
+~~~~
+
+有限 V 的等式。以实际计数逐格代替 Y1，并要求共同阶截断容纳全部 V。左侧用完整 (Y3)，右侧为原 (9) 的 schedule C 费用。
+
+实例见 `AC.Small.Y3_example`、`AC.Small.ratio_tail_nonempty`。
+
+## F6 · `AC.Ratio.Y3_native`
+
+[`A303656lean/Ratio.lean` L73](A303656lean/Ratio.lean#L73)
+
+```lean
+theorem Y3_native (L M : ℕ) :
+    Y3 M (native L) = tailBill (jointCut L M)
+```
+
+```text
+AC.Ratio.Y3_native : ∀ (L M : ℕ), AC.Ratio.Y3 M (AC.Ratio.native L) = AC.tailBill (AC.jointCut L M)
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L7–18](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L7-L18)
+
+~~~~text
+沿用 [TARGET.md §2](TARGET.md) 的 schedule C，写 $q$ 为 top，$\kappa_q=1/[4\delta_q(1-\delta_q)]$，$I(r)=\prod_{l\mid r,\ l\ {\rm prime}}(1-\delta_l)^{-1}$。$q$ 总是奇素数。$\sigma=(a,b)$ 遍历奇正互素数对，$t=\max(a,b)$，$\alpha=a/q^{v_q(a)},\ \beta=b/q^{v_q(b)}$，$c=ab/(\alpha\beta)$。对奇 $n\ge1$，令
+$$
+ C_\sigma(n)=\#\{p>10^7:p\text{ 为素数},\ p\equiv3\bmod4,\ p\nmid abn,\
+                   p\mid\gcd(\Phi_{bn}(9),\Phi_{an}(25))\}.        \tag{Y1}
+$$
+取整数 $M\ge1$。对 $x$ 奇且 $q\nmid x$，定义
+$$
+ W_{\sigma,q}(x)=I(\alpha\beta x)
+ \sum_{\substack{j\ge0,\ 1<ab q^j x\le M\\P^+(ab q^j x)=q}}
+               \frac{C_\sigma(q^j x)}{t q^j x}.                   \tag{Y2}
+$$
+这里和以下均允许 $j=0$。第二个阶比 $\tau=(a',b')$ 的各量加撇。给定 $(\sigma,\tau,q)$，置 $S=\alpha\beta\alpha'\beta'$，
+~~~~
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L34–47](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L34-L47)
+
+~~~~text
+**$S_{\rm ratio}$** 要求对每个 $M$，
+$$
+ \sum_q\kappa_q\sum_{\sigma,\tau}\ \sum_{u,v}\Gamma(u,v)
+          \sum_{\substack{d\ {\rm odd}\\(d,Sq)=1}}
+          J(d) X_{\sigma,u}(d)X_{\tau,v}(d)\le\frac{11}{250}.     \tag{Y3}
+$$
+非零项所有指标 $q,a,b,a',b',u,v,d$ 均至多 $M$。也可先把 (Y2) 的截断删去，(Y3) 取无穷非负和，以有限截断上确界解释。
+
+**证明。** [ENERGY.md (E1)](ENERGY.md) 的无重根判据给出 (Y1) 精确计数 $h=bn,g=an$。每个素数只归入一个 $\sigma$，$n=\gcd(h,g)$。此时 $D=[h,g]=abn$，写 $n=q^j x$，则
+$$
+ H=t q^j x,\quad L=c q^j,\quad h/q^{v_q(h)}=\beta x,\quad
+ g/q^{v_q(g)}=\alpha x,\quad r=D/L=\alpha\beta x .
+$$
+按 (E4)，同轮有序项的分子为 $\min\{A\gcd(\beta x,\beta' y), B\gcd(\alpha x,\alpha'y)\}$，含自配对。把两个 $I$ 分配到 (Y2) 后须除以 $I(\gcd(r,r'))$。唯一分解 $x=uz,y=vz'$，其中 $u,v$ 为支撑在 $S$ 上的最大因子。于是三个 gcd 在 $S$ 外的部分都为 $e=\gcd(z,z')$，$S$ 内的部分恰在 $\Gamma$ 中。余因子 $e/I(e)=\sum_{d\mid z,\ d\mid z'}J(d)$，代回即为 (Y3)。有序配对数在同一个阶格是 $C_\sigma(n)^2$。任意有限集由某个 $M$ 容纳，非严格界推严格界用 (E2) 的再添一颗惰性素数论证。反向对每个 $M$ 用 T 即可。全式不指定 parity 或 targets，不改 distortion，不删 P-z0 的整线，不取 P-proj 禁止的 lift。
+~~~~
+
+严格保留 Y1 的 cyclotomic gcd 输入。Y3 与原生完整截断 jointCut 的 (9) 费用相等。
+
+实例见 `AC.Small.Y3_example`。
+
+## F6 · `AC.Ratio.Y3_mono`
+
+[`A303656lean/Ratio.lean` L77](A303656lean/Ratio.lean#L77)
+
+```lean
+theorem Y3_mono (L : ℕ) : Monotone (fun M => Y3 M (native L))
+```
+
+```text
+AC.Ratio.Y3_mono : ∀ (L : ℕ), Monotone fun M => AC.Ratio.Y3 M (AC.Ratio.native L)
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L34–40](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L34-L40)
+
+~~~~text
+**$S_{\rm ratio}$** 要求对每个 $M$，
+$$
+ \sum_q\kappa_q\sum_{\sigma,\tau}\ \sum_{u,v}\Gamma(u,v)
+          \sum_{\substack{d\ {\rm odd}\\(d,Sq)=1}}
+          J(d) X_{\sigma,u}(d)X_{\tau,v}(d)\le\frac{11}{250}.     \tag{Y3}
+$$
+非零项所有指标 $q,a,b,a',b',u,v,d$ 均至多 $M$。也可先把 (Y2) 的截断删去，(Y3) 取无穷非负和，以有限截断上确界解释。
+~~~~
+
+按共同阶截断增加的非负总费不减，适用于任意门槛 L。用 Y3_native 和有限面板包含关系证明。
+
+实例见 `AC.Small.Y3_example`。
+
+## F6 · `AC.Ratio.P113`
+
+[`A303656lean/Ratio.lean` L87](A303656lean/Ratio.lean#L87)
+
+```lean
+theorem P113 (L : ℕ) (b : ℝ) : TailBound L b ↔ RatioCondition L b
+```
+
+```text
+AC.Ratio.P113 : ∀ (L : ℕ) (b : ℝ), AC.TailBound L b ↔ AC.Ratio.RatioCondition L b
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L3–7](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L3-L7)
+
+~~~~text
+## 1. 精确命题（P-NTAIL-113 · PROVED）
+
+下面证明 $\mathrm T\iff S_{\rm ratio}$。其中 $S_{\rm ratio}$ 的真值仍 **UNRESOLVED**。与 [ENERGY.md (E2)](ENERGY.md) 的等式相比，没有辅助积分或带符号的平方和。与 (E3) 相比，没有几何平均放宽。整个系统只需要每种约分阶比的一元 cyclotomic gcd 及普通一元约数和。不同阶比仍要做双线性配对。这一点不能用 Cauchy 免费去掉，见 [GRAM.md](GRAM.md)。
+
+沿用 [TARGET.md §2](TARGET.md) 的 schedule C，写 $q$ 为 top，$\kappa_q=1/[4\delta_q(1-\delta_q)]$，$I(r)=\prod_{l\mid r,\ l\ {\rm prime}}(1-\delta_l)^{-1}$。$q$ 总是奇素数。$\sigma=(a,b)$ 遍历奇正互素数对，$t=\max(a,b)$，$\alpha=a/q^{v_q(a)},\ \beta=b/q^{v_q(b)}$，$c=ab/(\alpha\beta)$。对奇 $n\ge1$，令
+~~~~
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L34–47](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L34-L47)
+
+~~~~text
+**$S_{\rm ratio}$** 要求对每个 $M$，
+$$
+ \sum_q\kappa_q\sum_{\sigma,\tau}\ \sum_{u,v}\Gamma(u,v)
+          \sum_{\substack{d\ {\rm odd}\\(d,Sq)=1}}
+          J(d) X_{\sigma,u}(d)X_{\tau,v}(d)\le\frac{11}{250}.     \tag{Y3}
+$$
+非零项所有指标 $q,a,b,a',b',u,v,d$ 均至多 $M$。也可先把 (Y2) 的截断删去，(Y3) 取无穷非负和，以有限截断上确界解释。
+
+**证明。** [ENERGY.md (E1)](ENERGY.md) 的无重根判据给出 (Y1) 精确计数 $h=bn,g=an$。每个素数只归入一个 $\sigma$，$n=\gcd(h,g)$。此时 $D=[h,g]=abn$，写 $n=q^j x$，则
+$$
+ H=t q^j x,\quad L=c q^j,\quad h/q^{v_q(h)}=\beta x,\quad
+ g/q^{v_q(g)}=\alpha x,\quad r=D/L=\alpha\beta x .
+$$
+按 (E4)，同轮有序项的分子为 $\min\{A\gcd(\beta x,\beta' y), B\gcd(\alpha x,\alpha'y)\}$，含自配对。把两个 $I$ 分配到 (Y2) 后须除以 $I(\gcd(r,r'))$。唯一分解 $x=uz,y=vz'$，其中 $u,v$ 为支撑在 $S$ 上的最大因子。于是三个 gcd 在 $S$ 外的部分都为 $e=\gcd(z,z')$，$S$ 内的部分恰在 $\Gamma$ 中。余因子 $e/I(e)=\sum_{d\mid z,\ d\mid z'}J(d)$，代回即为 (Y3)。有序配对数在同一个阶格是 $C_\sigma(n)^2$。任意有限集由某个 $M$ 容纳，非严格界推严格界用 (E2) 的再添一颗惰性素数论证。反向对每个 $M$ 用 T 即可。全式不指定 parity 或 targets，不改 distortion，不删 P-z0 的整线，不取 P-proj 禁止的 lift。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L41–54](../../../analysis/persistent/n-tail-20261213/TARGET.md#L41-L54)
+
+~~~~text
+**T 全程取 $\bar w_p=1/H_p$**。令
+$$
+ C_{pq}=\min\left\{D\bar w_p\bar w_q,\ \frac{\bar w_p}{H_{q|d}},\ \frac{\bar w_q}{H_{p|d}}\right\},
+$$
+$$
+ \Psi_{V,k}=\sum_{p\in V\cap R_k}\frac{I(J_p)\bar w_p}{L_p}
+ +\sum_{\substack{p,q\in V\cap R_k\\p\ne q}} I(J_p\cup J_q) C_{pq},\qquad
+ B_V=\sum_{k=1}^n\frac{\Psi_{V,k}}{4\delta_k(1-\delta_k)} .
+$$
+**T · UNRESOLVED**，§10 最后一条 CONDITIONAL 的假设逐字为
+
+> 对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。
+
+$V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断按 $p$ 的值实施，所有 top 均计，包括 $\ell=3$。同轮 pair 在 Haar 上条件于共同低位后计算两个比例的乘积，只对支撑并集付一次 inflation。§§3–4 用全部先前新旧 targets 决定的自适应 $P_{k-1}$，以 (4) 回到 Haar，不在 $P_{k-1}$ 内假设独立。不得丢掉 P-z0 的整线或由 P-proj 误推投影界。
+~~~~
+
+等价的参数族。TailBound 量化所有有限 V，RatioCondition 量化所有 M≥1。严格/非严格转换调用 tail_iff_joint 的加素数引理。
+
+实例见 `AC.Small.Y3_example`。
+
+## F6 · `AC.Ratio.T_iff_ratio`
+
+[`A303656lean/Ratio.lean` L91](A303656lean/Ratio.lean#L91)
+
+```lean
+theorem T_iff_ratio :
+    TailCondition ↔ RatioCondition (10^7) (11/250)
+```
+
+```text
+AC.Ratio.T_iff_ratio : AC.TailCondition ↔ AC.Ratio.RatioCondition (10 ^ 7) (11 / 250)
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L3–7](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L3-L7)
+
+~~~~text
+## 1. 精确命题（P-NTAIL-113 · PROVED）
+
+下面证明 $\mathrm T\iff S_{\rm ratio}$。其中 $S_{\rm ratio}$ 的真值仍 **UNRESOLVED**。与 [ENERGY.md (E2)](ENERGY.md) 的等式相比，没有辅助积分或带符号的平方和。与 (E3) 相比，没有几何平均放宽。整个系统只需要每种约分阶比的一元 cyclotomic gcd 及普通一元约数和。不同阶比仍要做双线性配对。这一点不能用 Cauchy 免费去掉，见 [GRAM.md](GRAM.md)。
+
+沿用 [TARGET.md §2](TARGET.md) 的 schedule C，写 $q$ 为 top，$\kappa_q=1/[4\delta_q(1-\delta_q)]$，$I(r)=\prod_{l\mid r,\ l\ {\rm prime}}(1-\delta_l)^{-1}$。$q$ 总是奇素数。$\sigma=(a,b)$ 遍历奇正互素数对，$t=\max(a,b)$，$\alpha=a/q^{v_q(a)},\ \beta=b/q^{v_q(b)}$，$c=ab/(\alpha\beta)$。对奇 $n\ge1$，令
+~~~~
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L34–47](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L34-L47)
+
+~~~~text
+**$S_{\rm ratio}$** 要求对每个 $M$，
+$$
+ \sum_q\kappa_q\sum_{\sigma,\tau}\ \sum_{u,v}\Gamma(u,v)
+          \sum_{\substack{d\ {\rm odd}\\(d,Sq)=1}}
+          J(d) X_{\sigma,u}(d)X_{\tau,v}(d)\le\frac{11}{250}.     \tag{Y3}
+$$
+非零项所有指标 $q,a,b,a',b',u,v,d$ 均至多 $M$。也可先把 (Y2) 的截断删去，(Y3) 取无穷非负和，以有限截断上确界解释。
+
+**证明。** [ENERGY.md (E1)](ENERGY.md) 的无重根判据给出 (Y1) 精确计数 $h=bn,g=an$。每个素数只归入一个 $\sigma$，$n=\gcd(h,g)$。此时 $D=[h,g]=abn$，写 $n=q^j x$，则
+$$
+ H=t q^j x,\quad L=c q^j,\quad h/q^{v_q(h)}=\beta x,\quad
+ g/q^{v_q(g)}=\alpha x,\quad r=D/L=\alpha\beta x .
+$$
+按 (E4)，同轮有序项的分子为 $\min\{A\gcd(\beta x,\beta' y), B\gcd(\alpha x,\alpha'y)\}$，含自配对。把两个 $I$ 分配到 (Y2) 后须除以 $I(\gcd(r,r'))$。唯一分解 $x=uz,y=vz'$，其中 $u,v$ 为支撑在 $S$ 上的最大因子。于是三个 gcd 在 $S$ 外的部分都为 $e=\gcd(z,z')$，$S$ 内的部分恰在 $\Gamma$ 中。余因子 $e/I(e)=\sum_{d\mid z,\ d\mid z'}J(d)$，代回即为 (Y3)。有序配对数在同一个阶格是 $C_\sigma(n)^2$。任意有限集由某个 $M$ 容纳，非严格界推严格界用 (E2) 的再添一颗惰性素数论证。反向对每个 $M$ 用 T 即可。全式不指定 parity 或 targets，不改 distortion，不删 P-z0 的整线，不取 P-proj 禁止的 lift。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L41–54](../../../analysis/persistent/n-tail-20261213/TARGET.md#L41-L54)
+
+~~~~text
+**T 全程取 $\bar w_p=1/H_p$**。令
+$$
+ C_{pq}=\min\left\{D\bar w_p\bar w_q,\ \frac{\bar w_p}{H_{q|d}},\ \frac{\bar w_q}{H_{p|d}}\right\},
+$$
+$$
+ \Psi_{V,k}=\sum_{p\in V\cap R_k}\frac{I(J_p)\bar w_p}{L_p}
+ +\sum_{\substack{p,q\in V\cap R_k\\p\ne q}} I(J_p\cup J_q) C_{pq},\qquad
+ B_V=\sum_{k=1}^n\frac{\Psi_{V,k}}{4\delta_k(1-\delta_k)} .
+$$
+**T · UNRESOLVED**，§10 最后一条 CONDITIONAL 的假设逐字为
+
+> 对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。
+
+$V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断按 $p$ 的值实施，所有 top 均计，包括 $\ell=3$。同轮 pair 在 Haar 上条件于共同低位后计算两个比例的乘积，只对支撑并集付一次 inflation。§§3–4 用全部先前新旧 targets 决定的自适应 $P_{k-1}$，以 (4) 回到 Haar，不在 $P_{k-1}$ 内假设独立。不得丢掉 P-z0 的整线或由 P-proj 误推投影界。
+~~~~
+
+原门槛及阈值，44/1000=11/250。与 S_ratio 的有限 M 定义等价。未断言任一侧成立。
+
+实例见 `AC.Small.ratio_tail_nonempty`、`AC.Small.Y3_example`。
+
+## F6 · `AC.Ratio.JS_pos`
+
+[`A303656lean/SingleCoeff.lean` L99](A303656lean/SingleCoeff.lean#L99)
+
+```lean
+theorem JS_pos (S : ℕ) {d : ℕ} (hd : 0 < d) : 0 < JS S d
+```
+
+```text
+AC.Ratio.JS_pos : ∀ (S : ℕ) {d : ℕ}, 0 < d → 0 < AC.Ratio.JS S d
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L51–58](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L51-L58)
+
+~~~~text
+记 $I_S^*(l)$ 为 $I(l)$ 只乘 $S$ 外素数的部分。若 $\sigma=\tau$，可直接把整个 $(x,y)$ 的分子化为 $(t/c)\gcd(x,y)$，因为 $a,b$ 互素。将 $S$ 取为 $\alpha\beta$，得扣掉 $\kappa_q$ 后该格全费
+$$
+ \frac{t}{cI(S)}
+ \sum_{\substack{d\ {\rm odd}\\q\nmid d}}
+ J_S(d)\left(\sum_{d\mid x} W_{\sigma,q}(x)\right)^2,\qquad
+ J_S(d)=\sum_{l\mid d}\mu(d/l)l/I_S^*(l)>0 .                    \tag{Y4}
+$$
+这里 $I(\gcd(r,r'))=I(S) I_S^*(\gcd(x,y))$，$J_S$ 在 $S$ 上改用普通 Euler $\varphi$ 局部因子。公式同时保留同阶比下不同 $j$ 的 pair。$\sigma=(1,1)$ 给出 (E6) 的正系数平方形式。
+~~~~
+
+严格正性。outsideI S 只乘 S 外素数，JS 是 baseS 的一元 Möbius 反演。证明对任意正 d 成立，不需要奇性。
+
+实例见 `AC.Small.coeff_single_example`。
+
+## F6 · `AC.Ratio.JS_euler`
+
+[`A303656lean/SingleCoeff.lean` L87](A303656lean/SingleCoeff.lean#L87)
+
+```lean
+theorem JS_euler {p S : ℕ} (hp : p ∈ S.primeFactors) (i : ℕ) :
+    JS S (p^(i+1)) = ((p^(i+1)).totient : ℝ)
+```
+
+```text
+@AC.Ratio.JS_euler : ∀ {p S : ℕ}, p ∈ S.primeFactors → ∀ (i : ℕ), AC.Ratio.JS S (p ^ (i + 1)) = ↑(p ^ (i + 1)).totient
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L51–58](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L51-L58)
+
+~~~~text
+记 $I_S^*(l)$ 为 $I(l)$ 只乘 $S$ 外素数的部分。若 $\sigma=\tau$，可直接把整个 $(x,y)$ 的分子化为 $(t/c)\gcd(x,y)$，因为 $a,b$ 互素。将 $S$ 取为 $\alpha\beta$，得扣掉 $\kappa_q$ 后该格全费
+$$
+ \frac{t}{cI(S)}
+ \sum_{\substack{d\ {\rm odd}\\q\nmid d}}
+ J_S(d)\left(\sum_{d\mid x} W_{\sigma,q}(x)\right)^2,\qquad
+ J_S(d)=\sum_{l\mid d}\mu(d/l)l/I_S^*(l)>0 .                    \tag{Y4}
+$$
+这里 $I(\gcd(r,r'))=I(S) I_S^*(\gcd(x,y))$，$J_S$ 在 $S$ 上改用普通 Euler $\varphi$ 局部因子。公式同时保留同阶比下不同 $j$ 的 pair。$\sigma=(1,1)$ 给出 (E6) 的正系数平方形式。
+~~~~
+
+与 S 内的 Euler φ 局部修正相同。指数 i+1 覆盖全部正指数。
+
+实例见 `AC.Small.coeff_single_example`。
+
+## F6 · `AC.Ratio.same_Gamma`
+
+[`A303656lean/Same.lean` L41](A303656lean/Same.lean#L41)
+
+```lean
+theorem same_Gamma {s : Shape} {q : ℕ} (hs : s.a.Coprime s.b) (hq : q.Prime)
+    {x : ℕ} (hx : 0 < x) (y : ℕ) :
+    Gamma s s q x y =
+      (s.t:ℝ) / (s.c q * I (s.ablow q)) * baseS (s.ablow q) (x.gcd y)
+```
+
+```text
+@AC.Ratio.same_Gamma : ∀ {s : AC.Shape} {q : ℕ},
+  s.a.Coprime s.b →
+    Nat.Prime q →
+      ∀ {x : ℕ},
+        0 < x →
+          ∀ (y : ℕ),
+            AC.Ratio.Gamma s s q x y = ↑s.t / (↑(s.c q) * AC.I (s.ablow q)) * AC.Ratio.baseS (s.ablow q) (x.gcd y)
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L49–58](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L49-L58)
+
+~~~~text
+### 1.1 相同阶比时的精确平方
+
+记 $I_S^*(l)$ 为 $I(l)$ 只乘 $S$ 外素数的部分。若 $\sigma=\tau$，可直接把整个 $(x,y)$ 的分子化为 $(t/c)\gcd(x,y)$，因为 $a,b$ 互素。将 $S$ 取为 $\alpha\beta$，得扣掉 $\kappa_q$ 后该格全费
+$$
+ \frac{t}{cI(S)}
+ \sum_{\substack{d\ {\rm odd}\\q\nmid d}}
+ J_S(d)\left(\sum_{d\mid x} W_{\sigma,q}(x)\right)^2,\qquad
+ J_S(d)=\sum_{l\mid d}\mu(d/l)l/I_S^*(l)>0 .                    \tag{Y4}
+$$
+这里 $I(\gcd(r,r'))=I(S) I_S^*(\gcd(x,y))$，$J_S$ 在 $S$ 上改用普通 Euler $\varphi$ 局部因子。公式同时保留同阶比下不同 $j$ 的 pair。$\sigma=(1,1)$ 给出 (E6) 的正系数平方形式。
+~~~~
+
+等价的核恒等式。分子为 (t/c)·gcd(x,y)，分母分成 I(S) 与 outsideI S。仅需互素阶比、正 x 和素数 q。
+
+实例见 `AC.Small.Y4_example`。
+
+## F6 · `AC.Ratio.Y4_finite`
+
+[`A303656lean/Same.lean` L64](A303656lean/Same.lean#L64)
+
+```lean
+theorem Y4_finite {M q : ℕ} {s : Shape} (hs : s.reduced) (hq : q ∈ heads M)
+    (c : Grid → ℝ) :
+    Y4 M q (count c) s =
+      ∑ A ∈ band M q s, ∑ B ∈ band M q s, c A * c B * A.core B q
+```
+
+```text
+@AC.Ratio.Y4_finite : ∀ {M q : ℕ} {s : AC.Shape},
+  s.reduced →
+    q ∈ AC.heads M →
+      ∀ (c : AC.Grid → ℝ),
+        AC.Ratio.Y4 M q (AC.Ratio.count c) s =
+          ∑ A ∈ AC.Ratio.band M q s, ∑ B ∈ AC.Ratio.band M q s, c A * c B * A.core B q
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L49–58](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L49-L58)
+
+~~~~text
+### 1.1 相同阶比时的精确平方
+
+记 $I_S^*(l)$ 为 $I(l)$ 只乘 $S$ 外素数的部分。若 $\sigma=\tau$，可直接把整个 $(x,y)$ 的分子化为 $(t/c)\gcd(x,y)$，因为 $a,b$ 互素。将 $S$ 取为 $\alpha\beta$，得扣掉 $\kappa_q$ 后该格全费
+$$
+ \frac{t}{cI(S)}
+ \sum_{\substack{d\ {\rm odd}\\q\nmid d}}
+ J_S(d)\left(\sum_{d\mid x} W_{\sigma,q}(x)\right)^2,\qquad
+ J_S(d)=\sum_{l\mid d}\mu(d/l)l/I_S^*(l)>0 .                    \tag{Y4}
+$$
+这里 $I(\gcd(r,r'))=I(S) I_S^*(\gcd(x,y))$，$J_S$ 在 $S$ 上改用普通 Euler $\varphi$ 局部因子。公式同时保留同阶比下不同 $j$ 的 pair。$\sigma=(1,1)$ 给出 (E6) 的正系数平方形式。
+~~~~
+
+(Y4) 的正平方和恰等于相同阶比和 top 的全部有序项，未乘 κ。W 合并所有 j，不删除不同指数的交叉项。对任意实际计数或实数权重成立。
+
+实例见 `AC.Small.Y4_example`。
+
+## F6 · `AC.Ratio.Y4_native`
+
+[`A303656lean/Same.lean` L70](A303656lean/Same.lean#L70)
+
+```lean
+theorem Y4_native {M q : ℕ} {s : Shape} (hs : s.reduced) (hq : q ∈ heads M)
+    (L : ℕ) :
+    Y4 M q (native L) s =
+      ∑ A ∈ band M q s, ∑ B ∈ band M q s, E1 L A * E1 L B * A.core B q
+```
+
+```text
+@AC.Ratio.Y4_native : ∀ {M q : ℕ} {s : AC.Shape},
+  s.reduced →
+    q ∈ AC.heads M →
+      ∀ (L : ℕ),
+        AC.Ratio.Y4 M q (AC.Ratio.native L) s =
+          ∑ A ∈ AC.Ratio.band M q s, ∑ B ∈ AC.Ratio.band M q s, AC.E1 L A * AC.E1 L B * A.core B q
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L49–58](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L49-L58)
+
+~~~~text
+### 1.1 相同阶比时的精确平方
+
+记 $I_S^*(l)$ 为 $I(l)$ 只乘 $S$ 外素数的部分。若 $\sigma=\tau$，可直接把整个 $(x,y)$ 的分子化为 $(t/c)\gcd(x,y)$，因为 $a,b$ 互素。将 $S$ 取为 $\alpha\beta$，得扣掉 $\kappa_q$ 后该格全费
+$$
+ \frac{t}{cI(S)}
+ \sum_{\substack{d\ {\rm odd}\\q\nmid d}}
+ J_S(d)\left(\sum_{d\mid x} W_{\sigma,q}(x)\right)^2,\qquad
+ J_S(d)=\sum_{l\mid d}\mu(d/l)l/I_S^*(l)>0 .                    \tag{Y4}
+$$
+这里 $I(\gcd(r,r'))=I(S) I_S^*(\gcd(x,y))$，$J_S$ 在 $S$ 上改用普通 Euler $\varphi$ 局部因子。公式同时保留同阶比下不同 $j$ 的 pair。$\sigma=(1,1)$ 给出 (E6) 的正系数平方形式。
+~~~~
+
+原始 Y1 输入的相同阶比等式，下限参数化，L=10⁷ 恢复原文。
+
+实例见 `AC.Small.Y4_cut`。
+
+## F6 · `AC.Ratio.E6_square`
+
+[`A303656lean/SameExample.lean` L12](A303656lean/SameExample.lean#L12)
+
+```lean
+theorem Ratio.E6_square (M : ℕ) (C : Shape → ℕ → ℝ) :
+    scalar M C = ∑ q ∈ heads M, κ (schedC q) * Y4 M q C flat
+```
+
+```text
+AC.Ratio.E6_square : ∀ (M : ℕ) (C : AC.Shape → ℕ → ℝ),
+  AC.Ratio.scalar M C = ∑ q ∈ AC.heads M, AC.κ (AC.schedC q) * AC.Ratio.Y4 M q C AC.Ratio.flat
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L58–58](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L58-L58)
+
+~~~~text
+这里 $I(\gcd(r,r'))=I(S) I_S^*(\gcd(x,y))$，$J_S$ 在 $S$ 上改用普通 Euler $\varphi$ 局部因子。公式同时保留同阶比下不同 $j$ 的 pair。$\sigma=(1,1)$ 给出 (E6) 的正系数平方形式。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L117–124](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L117-L124)
+
+~~~~text
+不同格子的 pair 仍为正，故不能反用。对 $h=g=N$ 写 $N=\ell^a r$，其中 $a\ge1,\ P^+(r)<\ell$（$r=1$ 也准）。把同 $r$ 的所有 $a$ 先合并，T 必须控制
+$$
+ \sum_{\ell}\kappa_\ell
+ \sum_{r,s:\ P^+(rs)<\ell}
+ \frac{I([r,s])}{[r,s]}\,A_{\ell,r} A_{\ell,s}\le11/250,\qquad
+ A_{\ell,r}=\sum_{a\ge1}\frac{c(\ell^a r,\ell^a r)}{\ell^a}.\tag{E6}
+$$
+这里 $r,s$ 是奇数，$P^+(1)=1$。等式核由 $\gcd(r,s)/(rs)=1/[r,s]$ 得出。特别是 $N=5\cdot3^k$ 的单格已有
+~~~~
+
+(1,1) 阶比的 (Y4) 加权逐轮求和恰为 (E6)。C 包含任意有限面板及原生两种输入。
+
+实例见 `AC.Small.Y4_example`。

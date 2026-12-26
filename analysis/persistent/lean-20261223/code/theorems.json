@@ -1446,5 +1446,247 @@
       "Small.E6_example"
     ],
     "test": "实例验证有限等阶归约，不把全称 T 当作已证。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.split_low",
+    "refs": [
+      "Y:18-28",
+      "Y:47-47"
+    ],
+    "comparison": "等价的有限正整数分解。smooth 以素因子集包含关系定义，clean 条件为 z 与 Sq 互素，均显式要求奇正且不超过 M。",
+    "examples": [
+      "Small.split_example"
+    ],
+    "test": "S=9、q=5 时，21 的分解为 3·7。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.split_unique",
+    "refs": [
+      "Y:25-28",
+      "Y:47-47"
+    ],
+    "comparison": "给定任意两种满足支撑和互素条件的分解，因子逐一相等，故 u 含 S 内全部幂次。",
+    "examples": [
+      "Small.split_example"
+    ],
+    "test": "验证 21 的所有合法分解均为 (3,7)。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Gamma_split",
+    "refs": [
+      "Y:18-28",
+      "Y:47-47"
+    ],
+    "comparison": "逐项等价。左边把完整 x,y 代入 Γ 的公式，右边只有 S 内 u,v 以及 S 外的共同因子 e/I(e)。三个 gcd 与 inflation 在同一对上分离。",
+    "examples": [
+      "Small.split_example",
+      "Small.skew_Gamma"
+    ],
+    "test": "真实阶比 (1,5)、(9,5)，Γ(3,3)=9/4。形式值 21,21 给出 189/16。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.J_local",
+    "refs": [
+      "Y:27-32"
+    ],
+    "comparison": "i 从 1 开始写 i+1 次幂，故覆盖原文全部 i≥2。J 1、J p 另列。对素数 2 同样成立。乘性由 J_mult 证明。",
+    "examples": [
+      "Small.coeff_single_example"
+    ],
+    "test": "算得 J(3)=5/4、J(9)=9/2、J(37)=35/2、J(27)=27/2。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.J_pos",
+    "refs": [
+      "Y:27-32"
+    ],
+    "comparison": "原式的严格正性，证明推广到所有正整数。使用素数幂差分和乘性。",
+    "examples": [
+      "Small.coeff_single_example"
+    ],
+    "test": "核对混合数 45 及两个 schedule 区段的素数。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.X_expansion",
+    "refs": [
+      "Y:25-29",
+      "Y:47-47"
+    ],
+    "comparison": "对 X 的乘积展开一元整除反演。clean M S q 取奇正、与 Sq 互素且 ≤M 的指标。Y2 中 W 在 x>M 时为零，故未漏项。",
+    "examples": [
+      "Small.ratio_cross"
+    ],
+    "test": "在同 top 异阶比的 31、271 面板上，展开后的单方向费用为 4/405。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.outer_nonneg",
+    "refs": [
+      "Y:25-40"
+    ],
+    "comparison": "各 u,v 的非负性。Gamma_pos、J_pos、X_nonneg 分别给出正系数和非负权重。计数函数允许任意非负实数。",
+    "examples": [
+      "Small.ratio_cross"
+    ],
+    "test": "所有外层配对非负且存在严格正项，适用于任意 M≥135。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y3pair_eq",
+    "refs": [
+      "Y:34-47"
+    ],
+    "comparison": "相同的阶比对逐个保持费用。内层 d、z、w 用 clean，外层 u、v 用 smooth，q,S 的限制不变。W 从任意输入函数形成，包含原面板。",
+    "examples": [
+      "Small.ratio_cross"
+    ],
+    "test": "(1,5) 到 (9,5) 单向费用 4/405，未乘 κ。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y3_finite",
+    "refs": [
+      "Y:34-47",
+      "T:41-54"
+    ],
+    "comparison": "有限 V 的等式。以实际计数逐格代替 Y1，并要求共同阶截断容纳全部 V。左侧用完整 (Y3)，右侧为原 (9) 的 schedule C 费用。",
+    "examples": [
+      "Small.Y3_example",
+      "Small.ratio_tail_nonempty"
+    ],
+    "test": "31、271 的总费用为 128/2025。10000019 验证原门槛以上的真实非空情况。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y3_native",
+    "refs": [
+      "Y:7-18",
+      "Y:34-47"
+    ],
+    "comparison": "严格保留 Y1 的 cyclotomic gcd 输入。Y3 与原生完整截断 jointCut 的 (9) 费用相等。",
+    "examples": [
+      "Small.Y3_example"
+    ],
+    "test": "L=3、M=3 的原生截断费用为 4/27。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y3_mono",
+    "refs": [
+      "Y:34-40"
+    ],
+    "comparison": "按共同阶截断增加的非负总费不减，适用于任意门槛 L。用 Y3_native 和有限面板包含关系证明。",
+    "examples": [
+      "Small.Y3_example"
+    ],
+    "test": "验证原生 M=3 与 M=9 的比较。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.P113",
+    "refs": [
+      "Y:3-7",
+      "Y:34-47",
+      "T:41-54"
+    ],
+    "comparison": "等价的参数族。TailBound 量化所有有限 V，RatioCondition 量化所有 M≥1。严格/非严格转换调用 tail_iff_joint 的加素数引理。",
+    "examples": [
+      "Small.Y3_example"
+    ],
+    "test": "L=3、b=4/27 时全称条件不成立，真实非空例另核对 Y3_finite。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.T_iff_ratio",
+    "refs": [
+      "Y:3-7",
+      "Y:34-47",
+      "T:41-54"
+    ],
+    "comparison": "原门槛及阈值，44/1000=11/250。与 S_ratio 的有限 M 定义等价。未断言任一侧成立。",
+    "examples": [
+      "Small.ratio_tail_nonempty",
+      "Small.Y3_example"
+    ],
+    "test": "p=10000019 的 (Y3) 严格正且包含于原门槛的完整截断，另有可逐项核验的低门槛实例。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.JS_pos",
+    "refs": [
+      "Y:51-58"
+    ],
+    "comparison": "严格正性。outsideI S 只乘 S 外素数，JS 是 baseS 的一元 Möbius 反演。证明对任意正 d 成立，不需要奇性。",
+    "examples": [
+      "Small.coeff_single_example"
+    ],
+    "test": "验证 JS 9 在 3、9 上分别等于 2、6。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.JS_euler",
+    "refs": [
+      "Y:51-58"
+    ],
+    "comparison": "与 S 内的 Euler φ 局部修正相同。指数 i+1 覆盖全部正指数。",
+    "examples": [
+      "Small.coeff_single_example"
+    ],
+    "test": "p=3、S=9，以 Mathlib 的 Nat.totient 验证前两个素数幂。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.same_Gamma",
+    "refs": [
+      "Y:49-58"
+    ],
+    "comparison": "等价的核恒等式。分子为 (t/c)·gcd(x,y)，分母分成 I(S) 与 outsideI S。仅需互素阶比、正 x 和素数 q。",
+    "examples": [
+      "Small.Y4_example"
+    ],
+    "test": "(1,1) 和 (9,5) 的实例，后者含非平凡 S。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y4_finite",
+    "refs": [
+      "Y:49-58"
+    ],
+    "comparison": "(Y4) 的正平方和恰等于相同阶比和 top 的全部有序项，未乘 κ。W 合并所有 j，不删除不同指数的交叉项。对任意实际计数或实数权重成立。",
+    "examples": [
+      "Small.Y4_example"
+    ],
+    "test": "两种指数 j=1,2 的同阶面板得到 16/81，271 单点异轴子阵得到 4/405。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y4_native",
+    "refs": [
+      "Y:49-58"
+    ],
+    "comparison": "原始 Y1 输入的相同阶比等式，下限参数化，L=10⁷ 恢复原文。",
+    "examples": [
+      "Small.Y4_cut"
+    ],
+    "test": "L=M=q=3、(a,b)=(1,1) 的 cyclotomic 计数给出 1/9。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.E6_square",
+    "refs": [
+      "Y:58-58",
+      "E:117-124"
+    ],
+    "comparison": "(1,1) 阶比的 (Y4) 加权逐轮求和恰为 (E6)。C 包含任意有限面板及原生两种输入。",
+    "examples": [
+      "Small.Y4_example"
+    ],
+    "test": "两指数合并的原始 64/243 不变。"
   }
 ]

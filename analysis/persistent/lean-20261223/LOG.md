@@ -171,3 +171,28 @@
 - 12-26 15:32:49　Lean 单文件核验 `EqualExample.lean` 未通过（4 处），L21:43: error(lean.synthInstanceFailed): failed to synthesize instance of type class。
 - 12-26 15:32:58　Lean 单文件核验 `EqualExample.lean` 通过。
 - 15:34　(Y1)、(Y2)、精确分组及 (E6) 通过 lake build 与审计。114 条主陈述、156 份公理列表。p=31 核验 j=0；7 与 19 核验不同 top 幂、相同余因子的合并。
+- 12-26 15:35:32　Lean 单文件核验 `Smooth.lean` 未通过（2 处），L35:2: error: Invalid alternative name `h`: Expected `ind`。
+- 12-26 15:35:40　Lean 单文件核验 `Smooth.lean` 通过。
+- 12-26 15:36:27　Lean 单文件核验 `SplitKernel.lean` 通过。
+- 12-26 15:37:34　Lean 单文件核验 `SingleCoeff.lean` 未通过（2 处），L95:11: error: unsolved goals。
+- 12-26 15:37:50　Lean 单文件核验 `SingleCoeff.lean` 通过。
+- 12-26 15:38:36　Lean 单文件核验 `DivisorPair.lean` 未通过（3 处），L45:8: error: Tactic `rewrite` failed: motive is not type correct:。
+- 12-26 15:38:42　Lean 单文件核验 `DivisorPair.lean` 通过。
+- 12-26 15:39:33　Lean 单文件核验 `Ratio.lean` 通过。
+- 12-26 15:40:36　Lean 单文件核验 `SkewPanel.lean` 未通过（6 处），L15:25: error: maximum recursion depth has been reached。
+- 12-26 15:40:47　Lean 单文件核验 `SkewPanel.lean` 通过。
+- 15:40　SkewPanel 的首次决定性素性检查 p=271 超过默认递归深度，紧随其后的未完成定义触发 Lean rc2 的 ExplicitBoxing panic。只在该处调高 maxRecDepth，重新用普通 decide，完整文件已无报错。
+- 12-26 15:41:31　Lean 单文件核验 `RatioExample.lean` 通过。
+- 12-26 15:42:02　Lean 单文件核验 `RatioExample.lean` 未通过（1 处），L71:4: error: maximum recursion depth has been reached。
+- 12-26 15:42:17　Lean 单文件核验 `RatioExample.lean` 未通过（1 处），L74:13: error: maximum recursion depth has been reached。
+- 12-26 15:42:36　Lean 单文件核验 `RatioExample.lean` 未通过（2 处），L102:21: error(lean.unknownIdentifier): Unknown identifier `exists_pos_of_sum_pos`。
+- 12-26 15:42:53　Lean 单文件核验 `RatioExample.lean` 通过。
+- 15:44　P113 总入口 lake build 已通过，文档检查发现 Energy.J_eq 与 Ratio.J_eq 同短名。后者改为 J_eq_JS_one，避免源码定位歧义。
+- 15:44　(Y4) 内核分步预检退出码 1。
+- 15:44　第二次构建通过，短名检索又遇到 Small.split_low 和 Ratio.split_low。源码定位器改成核对 namespace 加定理全名，保留 named section 的栈层级。重跑完整公理审计。
+- 12-26 15:45:33　Lean 单文件核验 `Same.lean` 通过。
+- 12-26 15:46:25　Lean 单文件核验 `SameExample.lean` 通过。
+- 15:47　Bucket 单文件预检退出码 1。
+- 15:48　Bucket 单文件预检退出码 0。
+- 15:48　Y5Preview 单文件预检退出码 0。
+- 15:49　完整重查通过 175 份公理列表，增量加入 (Y4) 后累计 133 项主陈述、183 份公理列表。修正早期 STATEMENTS 中 split_bij 与 Fits.trace_avg 多摘录后续代码的问题，不改变 Lean 声明。31、271 异阶比单向 4/405，总费用 128/2025。
