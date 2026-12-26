@@ -479,3 +479,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 把同一背景与 P-WALL-09 组合为两份不可由密度分开的数据。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-25
+Lane / sub-task / target: A / 同阶同点数的有限正反对照 / P196 与 (N)
+Headline (one sentence): 同一批素数、同阶同全部单颗点数，同一输入的并集可以是 66049 点或仅 641 点。
+Claim type: FINITE COMPUTATION
+Polarity: NEGATIVE
+Exact statement(s): 在 S(10^9,1) 的 768 个 p 上取 TWIN_SAMPLE §1 的底数对，两组逐颗 h=g=257，全部 c,z 的 fibre 由第一轴仿射置换相连。c=01 固定同一 z 的并集为 66049 对 641。各自对 c,z 取最大后为 66049 对 1536。
+Hypotheses / conditions (verbatim): 仅局部底数模型。四类和 targets 均按 fibrekit 定义转用相应底数。缩尺构造允许同阶重复方向。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。fibrekit，P-WALL-08、22 的无碰撞及点数论证。
+Proof location (section numbers of this report): TWIN_SAMPLE.md §§1–2。
+Most fragile step: 要同时给出正例全部目标的上界，以及达到上界的同一份固定 targets。
+Numerical checks done (what, code location, result): python3 -I -B -S code/twin_panel.py，768 组底数、共同环面及两个达到上界的配置，摘要 8a02dc591a7673dad1fa8bae582a297b52490c997a92e5820e5960a7f1da33a9。
+What this does NOT show: 未在此小表强加渐近高度条件，两组都不是原生素数上的固定底数。
+Inputs still missing for the target: 兼容无限窗口、同阶方向互异和全方向高度的版本。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 将局部转向与主、补表结合。
+=== END CARD ===
+```
