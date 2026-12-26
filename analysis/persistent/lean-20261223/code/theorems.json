@@ -711,5 +711,182 @@
       "Small.fractions"
     ],
     "test": "旧坏质量为 0，并集坏质量 1/81，严格大于新组二阶费用 64/19683。"
+  },
+  {
+    "goal": "F6",
+    "name": "Grid.C_eq_star",
+    "refs": [
+      "E:59-67"
+    ],
+    "comparison": "更强。对任意正整数双轴网格和任意轮标签成立。两侧明确取周期权重 1/H。star 由两端 relative 取最小再除以 H 乘积，relative 是每端的两轴最小值。",
+    "examples": [
+      "Small.price719"
+    ],
+    "test": "7 与 19 的同轮交叉项为 1/27，自配对 7 的费用在乘 κ 前为 1/9。"
+  },
+  {
+    "goal": "F6",
+    "name": "Grid.star_diag",
+    "refs": [
+      "E:63-67"
+    ],
+    "comparison": "等价。自配对直接化成 1/(H L)，无需任何外加对角修正。",
+    "examples": [
+      "Small.price719"
+    ],
+    "test": "7 与 19 的同轮交叉项为 1/27，自配对 7 的费用在乘 κ 前为 1/9。"
+  },
+  {
+    "goal": "F6",
+    "name": "Grid.D_decompose",
+    "refs": [
+      "E:14",
+      "T:27-31"
+    ],
+    "comparison": "更强。对任意素数 k，D 为两原周期的 lcm，remD 为两个低位周期的 lcm，primary.H 是 L。等式为 L·r=D。",
+    "examples": [
+      "Small.price719"
+    ],
+    "test": "7 与 19 的同轮交叉项为 1/27，自配对 7 的费用在乘 κ 前为 1/9。"
+  },
+  {
+    "goal": "F6",
+    "name": "round_E4",
+    "refs": [
+      "E:59-67",
+      "T:41-49"
+    ],
+    "comparison": "等价。把每轮的对角线与有序异素数项还原成包含自配对的完整双和。Grid.core 以低位联合周期的 inflation 乘 (E4)。",
+    "examples": [
+      "Small.strict719"
+    ],
+    "test": "有限面板从 {7} 扩张到 {7,19}，费用由 4/27 严格增至 64/243。"
+  },
+  {
+    "goal": "F6",
+    "name": "tailBill_pairs",
+    "refs": [
+      "E:59-67",
+      "T:46-49"
+    ],
+    "comparison": "等价。edge 的异轮项为零，同轮项含 κ。逐轮双和重排成有限 V 上的所有有序对，不对无穷和重排。",
+    "examples": [
+      "Small.strict719"
+    ],
+    "test": "有限面板从 {7} 扩张到 {7,19}，费用由 4/27 严格增至 64/243。"
+  },
+  {
+    "goal": "F6",
+    "name": "group_cells",
+    "refs": [
+      "E:14-20",
+      "E:63-67"
+    ],
+    "comparison": "等价。以实际有限 V 在各奇阶格的重数计费，空格重数为零，M 只需容纳 V 的共同阶。",
+    "examples": [
+      "Small.strict719"
+    ],
+    "test": "有限面板从 {7} 扩张到 {7,19}，费用由 4/27 严格增至 64/243。"
+  },
+  {
+    "goal": "F6",
+    "name": "self_cell",
+    "refs": [
+      "E:63-67",
+      "E:112-116"
+    ],
+    "comparison": "等价。单元格贡献是精确平方，适用于任意实数系数。",
+    "examples": [
+      "Small.duplicate_cell"
+    ],
+    "test": "取形式格 (3,3) 和重数 2，得到四倍单次费用。此模型重数未主张来自两个实际素数。"
+  },
+  {
+    "goal": "F6",
+    "name": "tailBill_strict",
+    "refs": [
+      "E:82"
+    ],
+    "comparison": "更强。任何真包含均严格增加费用，至少增加一个正自项，不要求已在截断以上。",
+    "examples": [
+      "Small.strict719"
+    ],
+    "test": "有限面板从 {7} 扩张到 {7,19}，费用由 4/27 严格增至 64/243。"
+  },
+  {
+    "goal": "F6",
+    "name": "inert_above",
+    "refs": [
+      "E:82"
+    ],
+    "comparison": "等价。取 4(L+3)!−1 的模 4 余 3 素因子，用阶乘同时排除全部小素数，再用有限集合的上界排除指定面板。",
+    "examples": [
+      "Small.strict719"
+    ],
+    "test": "19 是严格大于 7 的新惰性素数。"
+  },
+  {
+    "goal": "F6",
+    "name": "strict_iff_weak",
+    "refs": [
+      "E:82",
+      "T:50-54"
+    ],
+    "comparison": "更强。任意 L 与 b 下，对全部有限 V 的严格阈值和非严格阈值互推。没有推出上确界严格小于 b。",
+    "examples": [
+      "Small.cut_example"
+    ],
+    "test": "截断 L=3、M=3 恰含 7，唯一非空格 (3,3) 的精确计数为 1，总费用 4/27。取 b=4/27，较大截断会使两种全称界都失效。"
+  },
+  {
+    "goal": "F6",
+    "name": "mem_dividing",
+    "refs": [
+      "E:5-12"
+    ],
+    "comparison": "等价。dividing 从底数幂减一的整数 gcd 的不同素因子中筛选 p>L 的惰性素数。其成员恰对应两阶整除。",
+    "examples": [
+      "Small.cut_example"
+    ],
+    "test": "截断 L=3、M=3 恰含 7，唯一非空格 (3,3) 的精确计数为 1，总费用 4/27。"
+  },
+  {
+    "goal": "F6",
+    "name": "mem_jointCut",
+    "refs": [
+      "E:14-20",
+      "E:82"
+    ],
+    "comparison": "等价。jointCut 由各格实际有限素因子集的并构造，证明成员条件中仅有下截断 L 与共同阶上限 M。",
+    "examples": [
+      "Small.cut_example"
+    ],
+    "test": "截断 L=3、M=3 恰含 7，唯一非空格 (3,3) 的精确计数为 1，总费用 4/27。"
+  },
+  {
+    "goal": "F6",
+    "name": "jointCut_bill",
+    "refs": [
+      "E:59-67",
+      "E:82"
+    ],
+    "comparison": "等价。nativeCount 在实际 gcd 中再筛精确阶。对整个共同阶截断计费等于对精确阶重数的二次式计费。",
+    "examples": [
+      "Small.cut_example"
+    ],
+    "test": "截断 L=3、M=3 恰含 7，唯一非空格 (3,3) 的精确计数为 1，总费用 4/27。"
+  },
+  {
+    "goal": "F6",
+    "name": "tail_iff_joint",
+    "refs": [
+      "E:55-59",
+      "E:82"
+    ],
+    "comparison": "等价归约的中间步骤，对任意素数下限 L 和阈值 b 成立。右侧尚采用完整阶格双和。每个 V 由某个共同阶截断容纳，再通过严格单调性恢复严格号。",
+    "examples": [
+      "Small.cut_example"
+    ],
+    "test": "截断 L=3、M=3 恰含 7，唯一非空格 (3,3) 的精确计数为 1，总费用 4/27。并验证 b=4/27 时等价两侧均为假。"
   }
 ]

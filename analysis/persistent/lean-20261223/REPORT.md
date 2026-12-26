@@ -1,4 +1,4 @@
-已完成 F1–F5，有限 D-CRIT 与两种扩集接口已证，旧集数值证书与尾部条件 T 均为显式前提。
+已完成 F1–F5 和 F6 的共同阶截断等价式，尚未证明 P05 与 P113 的重排。
 
 ## 已形式化的定理
 
@@ -23,6 +23,8 @@
 |`AC.extension12`、`AC.extension14`、`AC.extension44`|D-CRIT §10 L395–418、458–460|
 |`AC.from_tail`、`AC.tail_implies_N`|TARGET §2 L50–54、§3 L60–61，D-CRIT §10 L460|
 |`AC.Small.fractions`、`AC.Small.adaptive_values`|D-CRIT §10 L448|
+|`AC.Grid.C_eq_star`、`AC.tailBill_pairs`、`AC.group_cells`|ENERGY §2 L59–67 (E4)|
+|`AC.strict_iff_weak`、`AC.jointCut_bill`、`AC.tail_iff_joint`|ENERGY §§1–2 L14–20、L82|
 
 ## FINDINGS
 
@@ -31,7 +33,8 @@
 ## 剩余的 sorry 和难点
 
 当前 0 处 sorry，尚未写出的结论见 STATUS.md。当前账户没有预装 Lean。工具链与依赖均已安装，官方缓存 CONNECT 403，改在本地分批编译。
-n条件推论 `tail_implies_N` 未证明大截断的 OldCertificate 或全称 TailCondition。可验证的非空实例取参数化定理 `from_tail` 的 L=7 与面板 {7,19}，所有 c、z 都适用。
+
+条件推论 `tail_implies_N` 未证明大截断的 OldCertificate 或全称 TailCondition。可验证的非空实例取参数化定理 `from_tail` 的 L=7 与面板 {7,19}，所有 c、z 都适用。
 
 ## 复现命令
 
@@ -39,4 +42,4 @@ n条件推论 `tail_implies_N` 未证明大截断的 OldCertificate 或全称 Ta
 
 ## 唯一最好的下一步
 
-先将 TARGET 的周期版 Ψ 在有限面板上化为包含自配对的 (E4)，再进行两种等价改写。
+证明二维 Möbius 反演与 cyclotomic gcd 两种原生计数都等于精确阶重数。

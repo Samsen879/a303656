@@ -99,3 +99,18 @@
 - 12-26 14:42:28　Lean 单文件核验 `ExtensionExample.lean` 未通过（1 处），L47:46: error: unsolved goals。
 - 12-26 14:42:38　Lean 单文件核验 `ExtensionExample.lean` 通过。
 - 14:44　式 (12) 用轮与状态的积索引作一次 Cauchy–Schwarz，式 (14) 保留 1−δ 分母。§10 L448 的 18、4、21 个点及费用 0、1/81、64/19683 在内核中复核。扩集的显式数值前提在小截断实例下验证。执行 F5 构建提交与指定推送。
+- 14:45　F5 已成功推送至指定分支 5c664b7ab。57 项、含实例 78 个传递公理清单全部通过。开始 F6。
+- 12-26 14:46:06　Lean 单文件核验 `Numerator.lean` 通过。
+- 12-26 14:47:26　Lean 单文件核验 `Support.lean` 未通过（1 处），L64:4: error(lean.synthInstanceFailed): failed to synthesize instance of type class。
+- 12-26 14:47:34　Lean 单文件核验 `Support.lean` 未通过（1 处），L66:43: error: Function expected at。
+- 12-26 14:47:47　Lean 单文件核验 `Support.lean` 通过。
+- 12-26 14:48:41　Lean 单文件核验 `PairSum.lean` 通过。
+- 12-26 14:49:53　Lean 单文件核验 `Cells.lean` 通过。
+- 12-26 14:50:07　Lean 单文件核验 `Cells.lean` 通过。
+- 12-26 14:50:34　Lean 单文件核验 `Fresh.lean` 未通过（2 处），L17:2: error: Invalid alternative name `h`: Expected `ind`。
+- 12-26 14:50:44　Lean 单文件核验 `Fresh.lean` 通过。
+- 12-26 14:51:43　Lean 单文件核验 `JointCut.lean` 未通过（1 处），L93:14: error: Application type mismatch: The argument。
+- 12-26 14:51:52　Lean 单文件核验 `JointCut.lean` 通过。
+- 12-26 14:52:36　Lean 单文件核验 `CellExample.lean` 未通过（2 处），L43:46: error: unsolved goals。
+- 12-26 14:52:44　Lean 单文件核验 `CellExample.lean` 通过。
+- 14:54　完成 (E4) 与共同阶截断双向归约。71 项、96 个公理清单通过。严格号借助真扩集恢复，实例中小截断达到 4/27、扩集超出。

@@ -2236,3 +2236,474 @@ AC.Small.adaptive_values : AC.mass (AC.Small.demo AC.Small.old) AC.Small.δ3 (AC
 等价。三个费用由实际自适应核与二阶期望定义计算，且把新组的二阶矩放在完整历史下。
 
 实例见 `AC.Small.fractions`。
+
+## F6 · `AC.Grid.C_eq_star`
+
+[`A303656lean/Numerator.lean` L79](A303656lean/Numerator.lean#L79)
+
+```lean
+theorem C_eq_star :
+    A.C B k (1 / A.H) (1 / B.H) = A.star B k
+```
+
+```text
+AC.Grid.C_eq_star : ∀ (A B : AC.Grid) (k : ℕ), A.C B k (1 / ↑A.H) (1 / ↑B.H) = A.star B k
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L59–67](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L59-L67)
+
+~~~~text
+暂时在任意有限面板内计数，用其实际计数代替 $c$。同轮 $p,q$ 令 $u=\gcd(m_p,m_q),v=\gcd(n_p,n_q)$。按 [TARGET.md §2](TARGET.md)，乘上权重分母 $H_p H_q$ 后，(9) 的 pair 取最小值的三个候选变成
+$$
+ uv,\quad \min(uH_p/h_p,vH_p/g_p),\quad \min(uH_q/h_q,vH_q/g_q).
+$$
+后两个候选各自至多是对应较长轴的 $u$ 或 $v$，故 $uv$ 可省。**这一步只针对两端均取 $1/H$。** 当 $p=q$ 也按该公式算，得到 $H_p/L_p$，对应的原始费用恰为 $1/(H_p L_p)$。因而包括真实自配对在内，所有有序项可共用
+$$
+ C^*_{pq}=\frac1{H_pH_q}\min\{uH_p/h_p,vH_p/g_p,uH_q/h_q,vH_q/g_q\} .\tag{E4}
+$$
+同一 $(h,g)$ 有 $c$ 个素数就确实出现 $c^2$ 次，不能只用 $c(c-1)$。
+~~~~
+
+更强。对任意正整数双轴网格和任意轮标签成立。两侧明确取周期权重 1/H。star 由两端 relative 取最小再除以 H 乘积，relative 是每端的两轴最小值。
+
+实例见 `AC.Small.price719`。
+
+## F6 · `AC.Grid.star_diag`
+
+[`A303656lean/Numerator.lean` L86](A303656lean/Numerator.lean#L86)
+
+```lean
+theorem star_diag : A.star A k = 1 / ((A.H : ℝ) * (A.primary k).H)
+```
+
+```text
+AC.Grid.star_diag : ∀ (A : AC.Grid) (k : ℕ), A.star A k = 1 / (↑A.H * ↑(A.primary k).H)
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L63–67](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L63-L67)
+
+~~~~text
+后两个候选各自至多是对应较长轴的 $u$ 或 $v$，故 $uv$ 可省。**这一步只针对两端均取 $1/H$。** 当 $p=q$ 也按该公式算，得到 $H_p/L_p$，对应的原始费用恰为 $1/(H_p L_p)$。因而包括真实自配对在内，所有有序项可共用
+$$
+ C^*_{pq}=\frac1{H_pH_q}\min\{uH_p/h_p,vH_p/g_p,uH_q/h_q,vH_q/g_q\} .\tag{E4}
+$$
+同一 $(h,g)$ 有 $c$ 个素数就确实出现 $c^2$ 次，不能只用 $c(c-1)$。
+~~~~
+
+等价。自配对直接化成 1/(H L)，无需任何外加对角修正。
+
+实例见 `AC.Small.price719`。
+
+## F6 · `AC.Grid.D_decompose`
+
+[`A303656lean/Support.lean` L105](A303656lean/Support.lean#L105)
+
+```lean
+theorem D_decompose {k : ℕ} (hk : k.Prime) :
+    (A.primary k).H * A.remD k = A.D
+```
+
+```text
+AC.Grid.D_decompose : ∀ (A : AC.Grid) {k : ℕ}, Nat.Prime k → (A.primary k).H * A.remD k = A.D
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L14–14](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L14-L14)
+
+~~~~text
+下文 $x=(h,g)$，置 $D=[h,g]=\operatorname{lcm}(h,g)>1$，$H=\max(h,g)$，$\ell=P^+(D)$，$s=\ell^{v_\ell(h)}, t=\ell^{v_\ell(g)}, m=h/s,n=g/t,L=\max(s,t),r=[m,n]=D/L$。每个符号也可带下标 $x$。$c(1,1)=0$，不用为 $D=1$ 定义 top。记
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L27–31](../../../analysis/persistent/n-tail-20261213/TARGET.md#L27-L31)
+
+~~~~text
+支撑即 $h_pg_p$ 的素因子集，$\ell=\operatorname{top}(p)$。同轮作 §2 式 (1) 分解
+$$
+ h_p=m_ps_p,\quad g_p=n_pt_p,\quad s_p=\ell^{v_\ell(h_p)},\quad t_p=\ell^{v_\ell(g_p)},\quad L_p=\max(s_p,t_p).
+$$
+给定 $x\in Q_{k-1}$，取其 $a_0\bmod m_p,b_0\bmod n_p$，实际新块 $(a_0+m_pi,b_0+n_pj)$ 取遍 $0\le i<s_p,0\le j<t_p$，解数 $N_p(x)$，$\tau_p(x)=N_p(x)/(s_pt_p)\le1/L_p$。轮并集在同一低位上的新块覆盖比例为 $\alpha_k$。§6 的 **schedule C** 及 §4 式 (4) 的 inflation 为
+~~~~
+
+更强。对任意素数 k，D 为两原周期的 lcm，remD 为两个低位周期的 lcm，primary.H 是 L。等式为 L·r=D。
+
+实例见 `AC.Small.price719`。
+
+## F6 · `AC.round_E4`
+
+[`A303656lean/PairSum.lean` L64](A303656lean/PairSum.lean#L64)
+
+```lean
+theorem round_E4 (V : Panel) (k : ℕ) :
+    Psi IP.grid V schedC periodWeight k =
+      ∑ p ∈ roundAt IP.grid V k, ∑ q ∈ roundAt IP.grid V k, p.grid.core q.grid k
+```
+
+```text
+AC.round_E4 : ∀ (V : AC.Panel) (k : ℕ),
+  AC.Psi AC.IP.grid V AC.schedC AC.periodWeight k =
+    ∑ p ∈ AC.roundAt AC.IP.grid V k, ∑ q ∈ AC.roundAt AC.IP.grid V k, p.grid.core q.grid k
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L59–67](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L59-L67)
+
+~~~~text
+暂时在任意有限面板内计数，用其实际计数代替 $c$。同轮 $p,q$ 令 $u=\gcd(m_p,m_q),v=\gcd(n_p,n_q)$。按 [TARGET.md §2](TARGET.md)，乘上权重分母 $H_p H_q$ 后，(9) 的 pair 取最小值的三个候选变成
+$$
+ uv,\quad \min(uH_p/h_p,vH_p/g_p),\quad \min(uH_q/h_q,vH_q/g_q).
+$$
+后两个候选各自至多是对应较长轴的 $u$ 或 $v$，故 $uv$ 可省。**这一步只针对两端均取 $1/H$。** 当 $p=q$ 也按该公式算，得到 $H_p/L_p$，对应的原始费用恰为 $1/(H_p L_p)$。因而包括真实自配对在内，所有有序项可共用
+$$
+ C^*_{pq}=\frac1{H_pH_q}\min\{uH_p/h_p,vH_p/g_p,uH_q/h_q,vH_q/g_q\} .\tag{E4}
+$$
+同一 $(h,g)$ 有 $c$ 个素数就确实出现 $c^2$ 次，不能只用 $c(c-1)$。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L41–49](../../../analysis/persistent/n-tail-20261213/TARGET.md#L41-L49)
+
+~~~~text
+**T 全程取 $\bar w_p=1/H_p$**。令
+$$
+ C_{pq}=\min\left\{D\bar w_p\bar w_q,\ \frac{\bar w_p}{H_{q|d}},\ \frac{\bar w_q}{H_{p|d}}\right\},
+$$
+$$
+ \Psi_{V,k}=\sum_{p\in V\cap R_k}\frac{I(J_p)\bar w_p}{L_p}
+ +\sum_{\substack{p,q\in V\cap R_k\\p\ne q}} I(J_p\cup J_q) C_{pq},\qquad
+ B_V=\sum_{k=1}^n\frac{\Psi_{V,k}}{4\delta_k(1-\delta_k)} .
+$$
+~~~~
+
+等价。把每轮的对角线与有序异素数项还原成包含自配对的完整双和。Grid.core 以低位联合周期的 inflation 乘 (E4)。
+
+实例见 `AC.Small.strict719`。
+
+## F6 · `AC.tailBill_pairs`
+
+[`A303656lean/PairSum.lean` L76](A303656lean/PairSum.lean#L76)
+
+```lean
+theorem tailBill_pairs (V : Panel) :
+    tailBill V = ∑ p ∈ V, ∑ q ∈ V, p.grid.edge q.grid
+```
+
+```text
+AC.tailBill_pairs : ∀ (V : AC.Panel), AC.tailBill V = ∑ p ∈ V, ∑ q ∈ V, p.grid.edge q.grid
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L59–67](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L59-L67)
+
+~~~~text
+暂时在任意有限面板内计数，用其实际计数代替 $c$。同轮 $p,q$ 令 $u=\gcd(m_p,m_q),v=\gcd(n_p,n_q)$。按 [TARGET.md §2](TARGET.md)，乘上权重分母 $H_p H_q$ 后，(9) 的 pair 取最小值的三个候选变成
+$$
+ uv,\quad \min(uH_p/h_p,vH_p/g_p),\quad \min(uH_q/h_q,vH_q/g_q).
+$$
+后两个候选各自至多是对应较长轴的 $u$ 或 $v$，故 $uv$ 可省。**这一步只针对两端均取 $1/H$。** 当 $p=q$ 也按该公式算，得到 $H_p/L_p$，对应的原始费用恰为 $1/(H_p L_p)$。因而包括真实自配对在内，所有有序项可共用
+$$
+ C^*_{pq}=\frac1{H_pH_q}\min\{uH_p/h_p,vH_p/g_p,uH_q/h_q,vH_q/g_q\} .\tag{E4}
+$$
+同一 $(h,g)$ 有 $c$ 个素数就确实出现 $c^2$ 次，不能只用 $c(c-1)$。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L46–49](../../../analysis/persistent/n-tail-20261213/TARGET.md#L46-L49)
+
+~~~~text
+ \Psi_{V,k}=\sum_{p\in V\cap R_k}\frac{I(J_p)\bar w_p}{L_p}
+ +\sum_{\substack{p,q\in V\cap R_k\\p\ne q}} I(J_p\cup J_q) C_{pq},\qquad
+ B_V=\sum_{k=1}^n\frac{\Psi_{V,k}}{4\delta_k(1-\delta_k)} .
+$$
+~~~~
+
+等价。edge 的异轮项为零，同轮项含 κ。逐轮双和重排成有限 V 上的所有有序对，不对无穷和重排。
+
+实例见 `AC.Small.strict719`。
+
+## F6 · `AC.group_cells`
+
+[`A303656lean/Cells.lean` L91](A303656lean/Cells.lean#L91)
+
+```lean
+theorem group_cells {M : ℕ} {V : Panel} (hv : ∀ p ∈ V, p.grid.D ≤ M) :
+    tailBill V = cellBill (cells M) (multiplicity V)
+```
+
+```text
+@AC.group_cells : ∀ {M : ℕ} {V : AC.Panel},
+  (∀ p ∈ V, p.grid.D ≤ M) → AC.tailBill V = AC.cellBill (AC.cells M) (AC.multiplicity V)
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L14–20](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L14-L20)
+
+~~~~text
+下文 $x=(h,g)$，置 $D=[h,g]=\operatorname{lcm}(h,g)>1$，$H=\max(h,g)$，$\ell=P^+(D)$，$s=\ell^{v_\ell(h)}, t=\ell^{v_\ell(g)}, m=h/s,n=g/t,L=\max(s,t),r=[m,n]=D/L$。每个符号也可带下标 $x$。$c(1,1)=0$，不用为 $D=1$ 定义 top。记
+$$
+ \delta_q=\begin{cases}1/4&q\le31,\\1/2&q>31,\end{cases}
+ \quad I(v)=\prod_{q\mid v}(1-\delta_q)^{-1},\quad
+ \kappa_\ell=\frac1{4\delta_\ell(1-\delta_\ell)} ,
+$$
+乘积一律只取不同素数，$I(1)=1$。对整数 $M\ge1$ 令 $X_M=\{x:1<D_x\le M,\ h,g\ \text{奇正整数}\}$。每个 $X_M$ 只读有限多个整数 gcd 和素因子计数，无素数大小上限。这是按 **共同阶** 的截断。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L63–67](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L63-L67)
+
+~~~~text
+后两个候选各自至多是对应较长轴的 $u$ 或 $v$，故 $uv$ 可省。**这一步只针对两端均取 $1/H$。** 当 $p=q$ 也按该公式算，得到 $H_p/L_p$，对应的原始费用恰为 $1/(H_p L_p)$。因而包括真实自配对在内，所有有序项可共用
+$$
+ C^*_{pq}=\frac1{H_pH_q}\min\{uH_p/h_p,vH_p/g_p,uH_q/h_q,vH_q/g_q\} .\tag{E4}
+$$
+同一 $(h,g)$ 有 $c$ 个素数就确实出现 $c^2$ 次，不能只用 $c(c-1)$。
+~~~~
+
+等价。以实际有限 V 在各奇阶格的重数计费，空格重数为零，M 只需容纳 V 的共同阶。
+
+实例见 `AC.Small.strict719`。
+
+## F6 · `AC.self_cell`
+
+[`A303656lean/Cells.lean` L96](A303656lean/Cells.lean#L96)
+
+```lean
+theorem self_cell (A : Grid) (c : Grid → ℝ) :
+    c A * c A * A.edge A =
+      κ (schedC A.top) * I (A.remD A.top) * (c A)^2 /
+        ((A.H : ℝ) * (A.primary A.top).H)
+```
+
+```text
+AC.self_cell : ∀ (A : AC.Grid) (c : AC.Grid → ℝ),
+  c A * c A * A.edge A = AC.κ (AC.schedC A.top) * AC.I (A.remD A.top) * c A ^ 2 / (↑A.H * ↑(A.primary A.top).H)
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L63–67](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L63-L67)
+
+~~~~text
+后两个候选各自至多是对应较长轴的 $u$ 或 $v$，故 $uv$ 可省。**这一步只针对两端均取 $1/H$。** 当 $p=q$ 也按该公式算，得到 $H_p/L_p$，对应的原始费用恰为 $1/(H_p L_p)$。因而包括真实自配对在内，所有有序项可共用
+$$
+ C^*_{pq}=\frac1{H_pH_q}\min\{uH_p/h_p,vH_p/g_p,uH_q/h_q,vH_q/g_q\} .\tag{E4}
+$$
+同一 $(h,g)$ 有 $c$ 个素数就确实出现 $c^2$ 次，不能只用 $c(c-1)$。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L112–116](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L112-L116)
+
+~~~~text
+只保留同一精确阶格的平方，得到 T 的必要条件
+$$
+ \sum_{h,g\ {\rm odd},\, [h,g]>1}
+ \frac{\kappa_\ell I(r)c(h,g)^2}{H L}\le 11/250 .\tag{E5}
+$$
+~~~~
+
+等价。单元格贡献是精确平方，适用于任意实数系数。
+
+实例见 `AC.Small.duplicate_cell`。
+
+## F6 · `AC.tailBill_strict`
+
+[`A303656lean/PairSum.lean` L99](A303656lean/PairSum.lean#L99)
+
+```lean
+theorem tailBill_strict {U V : Panel} (hs : U ⊂ V) : tailBill U < tailBill V
+```
+
+```text
+@AC.tailBill_strict : ∀ {U V : AC.Panel}, U ⊂ V → AC.tailBill U < AC.tailBill V
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L82–82](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L82-L82)
+
+~~~~text
+回到 (E1)。$D\le M$ 的面板有限，每个格子由有限整数的不同素因子组成，随 $M$ 增大包含任一指定有限面板。故 T 推出各 $\mathcal J_M<11/250$。反向，任意有限 $V$ 之外还可加一个 $p>10^7$ 的惰性素数，取 $4$ 乘所有已排除素数及 $p\le10^7$ 素数的积再减 1，必有 $3\bmod4$ 的新素因子。选 $M$ 容纳扩展面板，费用至少增加严格正的自配对。于是 $B_V<\mathcal J_M\le11/250$。这一论证也说明为什么不能把 T 的有限集严格界直接改写为无穷和严格小于阈值。
+~~~~
+
+更强。任何真包含均严格增加费用，至少增加一个正自项，不要求已在截断以上。
+
+实例见 `AC.Small.strict719`。
+
+## F6 · `AC.inert_above`
+
+[`A303656lean/Fresh.lean` L31](A303656lean/Fresh.lean#L31)
+
+```lean
+theorem inert_above (L : ℕ) : ∃ p : IP, L < p.val
+```
+
+```text
+AC.inert_above : ∀ (L : ℕ), ∃ p, L < ↑p
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L82–82](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L82-L82)
+
+~~~~text
+回到 (E1)。$D\le M$ 的面板有限，每个格子由有限整数的不同素因子组成，随 $M$ 增大包含任一指定有限面板。故 T 推出各 $\mathcal J_M<11/250$。反向，任意有限 $V$ 之外还可加一个 $p>10^7$ 的惰性素数，取 $4$ 乘所有已排除素数及 $p\le10^7$ 素数的积再减 1，必有 $3\bmod4$ 的新素因子。选 $M$ 容纳扩展面板，费用至少增加严格正的自配对。于是 $B_V<\mathcal J_M\le11/250$。这一论证也说明为什么不能把 T 的有限集严格界直接改写为无穷和严格小于阈值。
+~~~~
+
+等价。取 4(L+3)!−1 的模 4 余 3 素因子，用阶乘同时排除全部小素数，再用有限集合的上界排除指定面板。
+
+实例见 `AC.Small.strict719`。
+
+## F6 · `AC.strict_iff_weak`
+
+[`A303656lean/Fresh.lean` L55](A303656lean/Fresh.lean#L55)
+
+```lean
+theorem strict_iff_weak (L : ℕ) (b : ℝ) :
+    TailBound L b ↔ ∀ V, Beyond L V → tailBill V ≤ b
+```
+
+```text
+AC.strict_iff_weak : ∀ (L : ℕ) (b : ℝ), AC.TailBound L b ↔ ∀ (V : AC.Panel), AC.Beyond L V → AC.tailBill V ≤ b
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L82–82](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L82-L82)
+
+~~~~text
+回到 (E1)。$D\le M$ 的面板有限，每个格子由有限整数的不同素因子组成，随 $M$ 增大包含任一指定有限面板。故 T 推出各 $\mathcal J_M<11/250$。反向，任意有限 $V$ 之外还可加一个 $p>10^7$ 的惰性素数，取 $4$ 乘所有已排除素数及 $p\le10^7$ 素数的积再减 1，必有 $3\bmod4$ 的新素因子。选 $M$ 容纳扩展面板，费用至少增加严格正的自配对。于是 $B_V<\mathcal J_M\le11/250$。这一论证也说明为什么不能把 T 的有限集严格界直接改写为无穷和严格小于阈值。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L50–54](../../../analysis/persistent/n-tail-20261213/TARGET.md#L50-L54)
+
+~~~~text
+**T · UNRESOLVED**，§10 最后一条 CONDITIONAL 的假设逐字为
+
+> 对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。
+
+$V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断按 $p$ 的值实施，所有 top 均计，包括 $\ell=3$。同轮 pair 在 Haar 上条件于共同低位后计算两个比例的乘积，只对支撑并集付一次 inflation。§§3–4 用全部先前新旧 targets 决定的自适应 $P_{k-1}$，以 (4) 回到 Haar，不在 $P_{k-1}$ 内假设独立。不得丢掉 P-z0 的整线或由 P-proj 误推投影界。
+~~~~
+
+更强。任意 L 与 b 下，对全部有限 V 的严格阈值和非严格阈值互推。没有推出上确界严格小于 b。
+
+实例见 `AC.Small.cut_example`。
+
+## F6 · `AC.mem_dividing`
+
+[`A303656lean/JointCut.lean` L34](A303656lean/JointCut.lean#L34)
+
+```lean
+theorem mem_dividing {p : IP} {L a b : ℕ} (ha : 0 < a) :
+    p ∈ dividing L a b ↔ L < p.val ∧ p.h ∣ a ∧ p.g ∣ b
+```
+
+```text
+@AC.mem_dividing : ∀ {p : AC.IP} {L a b : ℕ}, 0 < a → (p ∈ AC.dividing L a b ↔ L < ↑p ∧ p.h ∣ a ∧ p.g ∣ b)
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L5–12](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L5-L12)
+
+~~~~text
+下述是归约的证明。命题 $S_=$ 和 $S_+$ 各自的真值仍 UNRESOLVED。记 $P=10^7$，$\omega^-_{>P}(n)$ 只计 $n$ 的不同素因子中 $p>P,\ p\equiv3\bmod4$ 的个数。对每一对奇正整数 $h,g$ 计算
+$$
+ \begin{aligned}
+ W(a,b)&=\omega^-_{>P}(\gcd(9^a-1,25^b-1)),\\
+ c(h,g)&=\sum_{a\mid h,\ b\mid g}\mu(h/a)\mu(g/b)W(a,b).
+ \end{aligned}\tag{E1}
+$$
+$\mu$ 在本文指 Möbius 函数。两个底数的阶分别整除 $a,b$ 正是计入 $W(a,b)$ 的条件。展开 $\sum_{d\mid n}\mu(d)=\mathbf1_{n=1}$ 可知 $c(h,g)$ 是阶**恰为** $(h,g)$ 的原生计数。等价算法是对 $\gcd(\Phi_h(9),\Phi_g(25))$ 去尽与 $hg$ 有共同素因子的部分，再取 $\omega^-_{>P}$。事实上 $p\nmid hg$ 时 $X^h-1$ 和 $X^g-1$ 在模 $p$ 下分别无重根，由各自的 cyclotomic 分解及整除格自小向大归纳，得到精确阶判别。若阶准确，$p\nmid hg$ 自动满足。
+~~~~
+
+等价。dividing 从底数幂减一的整数 gcd 的不同素因子中筛选 p>L 的惰性素数。其成员恰对应两阶整除。
+
+实例见 `AC.Small.cut_example`。
+
+## F6 · `AC.mem_jointCut`
+
+[`A303656lean/JointCut.lean` L54](A303656lean/JointCut.lean#L54)
+
+```lean
+theorem mem_jointCut {p : IP} {L M : ℕ} :
+    p ∈ jointCut L M ↔ L < p.val ∧ p.grid.D ≤ M
+```
+
+```text
+@AC.mem_jointCut : ∀ {p : AC.IP} {L M : ℕ}, p ∈ AC.jointCut L M ↔ L < ↑p ∧ p.grid.D ≤ M
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L14–20](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L14-L20)
+
+~~~~text
+下文 $x=(h,g)$，置 $D=[h,g]=\operatorname{lcm}(h,g)>1$，$H=\max(h,g)$，$\ell=P^+(D)$，$s=\ell^{v_\ell(h)}, t=\ell^{v_\ell(g)}, m=h/s,n=g/t,L=\max(s,t),r=[m,n]=D/L$。每个符号也可带下标 $x$。$c(1,1)=0$，不用为 $D=1$ 定义 top。记
+$$
+ \delta_q=\begin{cases}1/4&q\le31,\\1/2&q>31,\end{cases}
+ \quad I(v)=\prod_{q\mid v}(1-\delta_q)^{-1},\quad
+ \kappa_\ell=\frac1{4\delta_\ell(1-\delta_\ell)} ,
+$$
+乘积一律只取不同素数，$I(1)=1$。对整数 $M\ge1$ 令 $X_M=\{x:1<D_x\le M,\ h,g\ \text{奇正整数}\}$。每个 $X_M$ 只读有限多个整数 gcd 和素因子计数，无素数大小上限。这是按 **共同阶** 的截断。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L82–82](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L82-L82)
+
+~~~~text
+回到 (E1)。$D\le M$ 的面板有限，每个格子由有限整数的不同素因子组成，随 $M$ 增大包含任一指定有限面板。故 T 推出各 $\mathcal J_M<11/250$。反向，任意有限 $V$ 之外还可加一个 $p>10^7$ 的惰性素数，取 $4$ 乘所有已排除素数及 $p\le10^7$ 素数的积再减 1，必有 $3\bmod4$ 的新素因子。选 $M$ 容纳扩展面板，费用至少增加严格正的自配对。于是 $B_V<\mathcal J_M\le11/250$。这一论证也说明为什么不能把 T 的有限集严格界直接改写为无穷和严格小于阈值。
+~~~~
+
+等价。jointCut 由各格实际有限素因子集的并构造，证明成员条件中仅有下截断 L 与共同阶上限 M。
+
+实例见 `AC.Small.cut_example`。
+
+## F6 · `AC.jointCut_bill`
+
+[`A303656lean/JointCut.lean` L75](A303656lean/JointCut.lean#L75)
+
+```lean
+theorem jointCut_bill (L M : ℕ) :
+    tailBill (jointCut L M) = cellBill (cells M) (nativeCount L)
+```
+
+```text
+AC.jointCut_bill : ∀ (L M : ℕ), AC.tailBill (AC.jointCut L M) = AC.cellBill (AC.cells M) (AC.nativeCount L)
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L59–67](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L59-L67)
+
+~~~~text
+暂时在任意有限面板内计数，用其实际计数代替 $c$。同轮 $p,q$ 令 $u=\gcd(m_p,m_q),v=\gcd(n_p,n_q)$。按 [TARGET.md §2](TARGET.md)，乘上权重分母 $H_p H_q$ 后，(9) 的 pair 取最小值的三个候选变成
+$$
+ uv,\quad \min(uH_p/h_p,vH_p/g_p),\quad \min(uH_q/h_q,vH_q/g_q).
+$$
+后两个候选各自至多是对应较长轴的 $u$ 或 $v$，故 $uv$ 可省。**这一步只针对两端均取 $1/H$。** 当 $p=q$ 也按该公式算，得到 $H_p/L_p$，对应的原始费用恰为 $1/(H_p L_p)$。因而包括真实自配对在内，所有有序项可共用
+$$
+ C^*_{pq}=\frac1{H_pH_q}\min\{uH_p/h_p,vH_p/g_p,uH_q/h_q,vH_q/g_q\} .\tag{E4}
+$$
+同一 $(h,g)$ 有 $c$ 个素数就确实出现 $c^2$ 次，不能只用 $c(c-1)$。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L82–82](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L82-L82)
+
+~~~~text
+回到 (E1)。$D\le M$ 的面板有限，每个格子由有限整数的不同素因子组成，随 $M$ 增大包含任一指定有限面板。故 T 推出各 $\mathcal J_M<11/250$。反向，任意有限 $V$ 之外还可加一个 $p>10^7$ 的惰性素数，取 $4$ 乘所有已排除素数及 $p\le10^7$ 素数的积再减 1，必有 $3\bmod4$ 的新素因子。选 $M$ 容纳扩展面板，费用至少增加严格正的自配对。于是 $B_V<\mathcal J_M\le11/250$。这一论证也说明为什么不能把 T 的有限集严格界直接改写为无穷和严格小于阈值。
+~~~~
+
+等价。nativeCount 在实际 gcd 中再筛精确阶。对整个共同阶截断计费等于对精确阶重数的二次式计费。
+
+实例见 `AC.Small.cut_example`。
+
+## F6 · `AC.tail_iff_joint`
+
+[`A303656lean/JointCut.lean` L87](A303656lean/JointCut.lean#L87)
+
+```lean
+theorem tail_iff_joint (L : ℕ) (b : ℝ) :
+    TailBound L b ↔ ∀ M : ℕ, 1 ≤ M → cellBill (cells M) (nativeCount L) ≤ b
+```
+
+```text
+AC.tail_iff_joint : ∀ (L : ℕ) (b : ℝ),
+  AC.TailBound L b ↔ ∀ (M : ℕ), 1 ≤ M → AC.cellBill (AC.cells M) (AC.nativeCount L) ≤ b
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L55–59](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L55-L59)
+
+~~~~text
+**归约定理。** $S_=\iff\mathrm T$，且 $S_+\Rightarrow S_=$。$S_+$ 限于 $h=g$ 的子阵时，(E3) 的几何平均与 inflation 两步都没有损失。$S_=$ 只需非严格不等式。
+
+## 2. 为什么是等价（P-NTAIL-05 证明）
+
+暂时在任意有限面板内计数，用其实际计数代替 $c$。同轮 $p,q$ 令 $u=\gcd(m_p,m_q),v=\gcd(n_p,n_q)$。按 [TARGET.md §2](TARGET.md)，乘上权重分母 $H_p H_q$ 后，(9) 的 pair 取最小值的三个候选变成
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L82–82](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L82-L82)
+
+~~~~text
+回到 (E1)。$D\le M$ 的面板有限，每个格子由有限整数的不同素因子组成，随 $M$ 增大包含任一指定有限面板。故 T 推出各 $\mathcal J_M<11/250$。反向，任意有限 $V$ 之外还可加一个 $p>10^7$ 的惰性素数，取 $4$ 乘所有已排除素数及 $p\le10^7$ 素数的积再减 1，必有 $3\bmod4$ 的新素因子。选 $M$ 容纳扩展面板，费用至少增加严格正的自配对。于是 $B_V<\mathcal J_M\le11/250$。这一论证也说明为什么不能把 T 的有限集严格界直接改写为无穷和严格小于阈值。
+~~~~
+
+等价归约的中间步骤，对任意素数下限 L 和阈值 b 成立。右侧尚采用完整阶格双和。每个 V 由某个共同阶截断容纳，再通过严格单调性恢复严格号。
+
+实例见 `AC.Small.cut_example`。

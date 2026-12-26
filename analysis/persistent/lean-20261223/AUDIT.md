@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 57 个主定理条目，连同实例共检查 78 个不同声明。
+共 71 个主定理条目，连同实例共检查 96 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -866,6 +866,195 @@ AC.Small.adaptive_values : AC.mass (AC.Small.demo AC.Small.old) AC.Small.δ3 (AC
 旧坏质量为 0，并集坏质量 1/81，严格大于新组二阶费用 64/19683。
 
 共用前文实例 `AC.Small.fractions`。
+
+## F6 · `AC.Grid.C_eq_star`
+
+```text
+#print axioms AC.Grid.C_eq_star
+'AC.Grid.C_eq_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+7 与 19 的同轮交叉项为 1/27，自配对 7 的费用在乘 κ 前为 1/9。
+
+[`AC.Small.price719`](A303656lean/CellExample.lean#L50)
+
+```text
+AC.Small.price719 : AC.Small.p7.grid.C AC.Small.p19.grid 3 (1 / ↑AC.Small.p7.grid.H) (1 / ↑AC.Small.p19.grid.H) =
+    1 / 27 ∧
+  AC.Small.p7.grid.star AC.Small.p19.grid 3 = 1 / 27 ∧
+    AC.Small.p7.grid.star AC.Small.p7.grid 3 = 1 / 9 ∧ AC.Small.p7.grid.core AC.Small.p7.grid 3 = 1 / 9
+#print axioms AC.Small.price719
+'AC.Small.price719' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Grid.star_diag`
+
+```text
+#print axioms AC.Grid.star_diag
+'AC.Grid.star_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+7 与 19 的同轮交叉项为 1/27，自配对 7 的费用在乘 κ 前为 1/9。
+
+共用前文实例 `AC.Small.price719`。
+
+## F6 · `AC.Grid.D_decompose`
+
+```text
+#print axioms AC.Grid.D_decompose
+'AC.Grid.D_decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+7 与 19 的同轮交叉项为 1/27，自配对 7 的费用在乘 κ 前为 1/9。
+
+共用前文实例 `AC.Small.price719`。
+
+## F6 · `AC.round_E4`
+
+```text
+#print axioms AC.round_E4
+'AC.round_E4' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+有限面板从 {7} 扩张到 {7,19}，费用由 4/27 严格增至 64/243。
+
+[`AC.Small.strict719`](A303656lean/CellExample.lean#L61)
+
+```text
+AC.Small.strict719 : AC.Beyond 3 AC.Small.both ∧
+  AC.tailBill {AC.Small.p7} = 4 / 27 ∧
+    AC.tailBill AC.Small.both = 64 / 243 ∧
+      AC.tailBill {AC.Small.p7} < AC.tailBill AC.Small.both ∧
+        AC.tailBill AC.Small.both = AC.cellBill (AC.cells 9) (AC.multiplicity AC.Small.both) ∧
+          ∀ (M : ℕ), 9 ≤ M → AC.Small.both ⊆ AC.jointCut 3 M
+#print axioms AC.Small.strict719
+'AC.Small.strict719' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.tailBill_pairs`
+
+```text
+#print axioms AC.tailBill_pairs
+'AC.tailBill_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+有限面板从 {7} 扩张到 {7,19}，费用由 4/27 严格增至 64/243。
+
+共用前文实例 `AC.Small.strict719`。
+
+## F6 · `AC.group_cells`
+
+```text
+#print axioms AC.group_cells
+'AC.group_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+有限面板从 {7} 扩张到 {7,19}，费用由 4/27 严格增至 64/243。
+
+共用前文实例 `AC.Small.strict719`。
+
+## F6 · `AC.self_cell`
+
+```text
+#print axioms AC.self_cell
+'AC.self_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+取形式格 (3,3) 和重数 2，得到四倍单次费用。此模型重数未主张来自两个实际素数。
+
+[`AC.Small.duplicate_cell`](A303656lean/CellExample.lean#L83)
+
+```text
+AC.Small.duplicate_cell : 2 * 2 * AC.Small.square3.edge AC.Small.square3 = 4 * (4 / 27)
+#print axioms AC.Small.duplicate_cell
+'AC.Small.duplicate_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.tailBill_strict`
+
+```text
+#print axioms AC.tailBill_strict
+'AC.tailBill_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+有限面板从 {7} 扩张到 {7,19}，费用由 4/27 严格增至 64/243。
+
+共用前文实例 `AC.Small.strict719`。
+
+## F6 · `AC.inert_above`
+
+```text
+#print axioms AC.inert_above
+'AC.inert_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+19 是严格大于 7 的新惰性素数。
+
+共用前文实例 `AC.Small.strict719`。
+
+## F6 · `AC.strict_iff_weak`
+
+```text
+#print axioms AC.strict_iff_weak
+'AC.strict_iff_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+截断 L=3、M=3 恰含 7，唯一非空格 (3,3) 的精确计数为 1，总费用 4/27。取 b=4/27，较大截断会使两种全称界都失效。
+
+[`AC.Small.cut_example`](A303656lean/CellExample.lean#L73)
+
+```text
+AC.Small.cut_example : AC.jointCut 3 3 = {AC.Small.p7} ∧
+  AC.nativeCount 3 AC.Small.square3 = 1 ∧
+    AC.cellBill (AC.cells 3) (AC.nativeCount 3) = 4 / 27 ∧
+      ¬AC.TailBound 3 (4 / 27) ∧ ¬∀ (M : ℕ), 1 ≤ M → AC.cellBill (AC.cells M) (AC.nativeCount 3) ≤ 4 / 27
+#print axioms AC.Small.cut_example
+'AC.Small.cut_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.mem_dividing`
+
+```text
+#print axioms AC.mem_dividing
+'AC.mem_dividing' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+截断 L=3、M=3 恰含 7，唯一非空格 (3,3) 的精确计数为 1，总费用 4/27。
+
+共用前文实例 `AC.Small.cut_example`。
+
+## F6 · `AC.mem_jointCut`
+
+```text
+#print axioms AC.mem_jointCut
+'AC.mem_jointCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+截断 L=3、M=3 恰含 7，唯一非空格 (3,3) 的精确计数为 1，总费用 4/27。
+
+共用前文实例 `AC.Small.cut_example`。
+
+## F6 · `AC.jointCut_bill`
+
+```text
+#print axioms AC.jointCut_bill
+'AC.jointCut_bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+截断 L=3、M=3 恰含 7，唯一非空格 (3,3) 的精确计数为 1，总费用 4/27。
+
+共用前文实例 `AC.Small.cut_example`。
+
+## F6 · `AC.tail_iff_joint`
+
+```text
+#print axioms AC.tail_iff_joint
+'AC.tail_iff_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+截断 L=3、M=3 恰含 7，唯一非空格 (3,3) 的精确计数为 1，总费用 4/27。并验证 b=4/27 时等价两侧均为假。
+
+共用前文实例 `AC.Small.cut_example`。
 
 ## F4 · fibrekit 逐项核对
 
