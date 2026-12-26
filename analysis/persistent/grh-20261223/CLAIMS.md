@@ -649,3 +649,21 @@ Inputs still missing for the target: 小窗和极短轴的原生价格。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 合并各次仅用第一矩的子集，在同一历史中联合付款。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-37
+Lane / sub-task / target: A / 双端共同阶下限 / N-COND
+Headline (one sentence): 共同阶同时至少 2^37 的全奇数集，单位质量的 (W2) 平方价小于 .659338。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): SQUARE_GRID (157) 和 §2 八组端点，含自项和有序交叉。各 D≥2^37 置质量 1/16 时小于 .00257554。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 仅需其中第一族 (1,1,1)。原 schedule C，使用 (W2) 的正系数。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-30–31，基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P209 (W1)–(W2)。
+Proof location (section numbers of this report): SQUARE_GRID.md §§1–2。
+Most fragile step: top 幂各自付费，低位幂按最大值付费。最后一个 exponential 与三个 8 次截断的误差都乘未移动前的总权。
+Numerical checks done (what, code location, result): bash code/paired_grid.sh，171 个小素数的独立复核，22999 个奇素数双网格，34 个大段和余项的有理核验。
+What this does NOT show: 未证真实标签分布小于参照。该乘积不含素性筛。
+Inputs still missing for the target: 超出参照的实际加权质量及非零特殊标签的修正。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 只把每个同轮共同约数上增加的费用留作一条算术条件。
+=== END CARD ===
