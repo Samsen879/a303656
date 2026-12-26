@@ -34,3 +34,10 @@
 - 12-26 13:57:08　Lean 单文件核验 `CoinInflation.lean` 未通过（1 处），L29:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
 - 12-26 13:57:27　Lean 单文件核验 `CoinInflation.lean` 通过。
 - 13:58　F2 完成。任意非负函数对 S∩J 支付一次 inflation，子积事件从均匀投影得到。真子积实例达到 2/3=(4/3)·(1/2)。lake build、14 条陈述和 19 份公理输出通过。
+- 13:59　F2 提交 9ae9fb926 推送成功。F3 从有限加法群的均匀平移与条件平均开始，在新块使用两个独立取样变量。
+- 12-26 14:00:40　Lean 单文件核验 `Conditional.lean` 未通过（5 处），L38:14: error: Function expected at。
+- 12-26 14:00:54　Lean 单文件核验 `Conditional.lean` 通过。
+- 12-26 14:01:34　Lean 单文件核验 `Conditional.lean` 未通过（1 处），L157:2: error: Type mismatch: After simplification, term。
+- 12-26 14:01:52　Lean 单文件核验 `Conditional.lean` 通过。
+- 12-26 14:02:23　Lean 单文件核验 `Conditional.lean` 通过。
+- 14:02　用有限群平移和核的满射参数化证明共同商上两次计数相等，并验证三个候选上界的最小值。兼容性与满射条件将在具体 CRT 乘积上逐条构造。
