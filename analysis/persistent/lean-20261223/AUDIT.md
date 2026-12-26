@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 144 个主定理条目，连同实例共检查 198 个不同声明。
+共 155 个主定理条目，连同实例共检查 218 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -2153,6 +2153,200 @@ AC.Small.directions_example : ∑ ij ∈ {(AC.Small.skew, AC.Small.skew'), (AC.S
 31、271 的含全部方向与对角的总费 128/2025。
 
 共用前文实例 `AC.Small.Y5_example`。
+
+## F7 · `AC.Local.beta_pos_iff`
+
+```text
+#print axioms AC.Local.beta_pos_iff
+'AC.Local.beta_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 8 余数 1 有 16 解，余数 3 无解。
+
+[`AC.Small.two_counts`](A303656lean/TwoExample.lean#L16)
+
+```text
+AC.Small.two_counts : AC.Local.number 1 = 16 ∧ AC.Local.number 3 = 0 ∧ 0 < AC.Local.beta 1 ∧ AC.Local.beta 3 = 0
+#print axioms AC.Small.two_counts
+'AC.Small.two_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.Local.coset_beta`
+
+```text
+#print axioms AC.Local.coset_beta
+'AC.Local.coset_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 32 的四个相位给出 β 平均 2。
+
+[`AC.Small.two_coset`](A303656lean/TwoExample.lean#L40)
+
+```text
+AC.Small.two_coset : (AC.avg fun b => AC.Local.beta (↑3 - AC.value (2 ^ 5) (0, 0) 1 b.val)) = 2 ∧
+  (32 * AC.avg fun b => AC.bit (AC.value (2 ^ 5) (0, 0) 1 b.val = 10)) = 8
+#print axioms AC.Small.two_coset
+'AC.Small.two_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.Local.period9`
+
+```text
+#print axioms AC.Local.period9
+'AC.Local.period9' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 64，9 的阶为 8。
+
+[`AC.Small.two_periods`](A303656lean/TwoExample.lean#L11)
+
+```text
+AC.Small.two_periods : orderOf 9 = 8 ∧ orderOf 25 = 8 ∧ orderOf 25 = 27
+#print axioms AC.Small.two_periods
+'AC.Small.two_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.Local.period25_two`
+
+```text
+#print axioms AC.Local.period25_two
+'AC.Local.period25_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 64，25 的阶为 8。
+
+共用前文实例 `AC.Small.two_periods`。
+
+## F7 · `AC.Local.two_uniform`
+
+```text
+#print axioms AC.Local.two_uniform
+'AC.Local.two_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 32，c=(0,0)，a=1，z=10 的概率为 1/4。
+
+共用前文实例 `AC.Small.two_coset`。
+
+## F7 · `AC.Local.mass2_fixed`
+
+```text
+#print axioms AC.Local.mass2_fixed
+'AC.Local.mass2_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 32，A=3，固定 a=1。
+
+共用前文实例 `AC.Small.two_coset`。
+
+## F7 · `AC.Local.L2_two`
+
+```text
+#print axioms AC.Local.L2_two
+'AC.Local.L2_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 32 的 (0,0) 类对 A=3 质量为 2，对 A=5 质量为零。另列完整表。
+
+[`AC.Local.centers`](A303656lean/TwoMass.lean#L27)
+
+```text
+AC.Local.centers : AC.Local.center 8 (0, 0) = 2 ∧
+  AC.Local.center 8 (0, 1) = 6 ∧ AC.Local.center 8 (1, 0) = 4 ∧ AC.Local.center 8 (1, 1) = 0
+#print axioms AC.Local.centers
+'AC.Local.centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[`AC.Local.table_eight`](A303656lean/NormTable.lean#L34)
+
+```text
+AC.Local.table_eight : (List.map (fun i => AC.Local.table8 i) do
+      let a ← List.range 8
+      pure ↑a) =
+    [1, 2, 2, 0, 1, 2, 0, 0] ∧
+  (List.map (fun i => AC.Local.table4 i) do
+      let a ← List.range 4
+      pure ↑a) =
+    [1, 2, 1, 0]
+#print axioms AC.Local.table_eight
+'AC.Local.table_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[`AC.Small.two_high`](A303656lean/TwoExample.lean#L23)
+
+```text
+AC.Small.two_high : AC.Local.mass2 5 3 (0, 0) = 2 ∧
+  AC.Local.Supports2 5 3 (0, 0) ∧ AC.Local.mass2 5 5 (0, 0) = 0 ∧ ¬AC.Local.Supports2 5 5 (0, 0)
+#print axioms AC.Small.two_high
+'AC.Small.two_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.Local.L2_two_low`
+
+```text
+#print axioms AC.Local.L2_two_low
+'AC.Local.L2_two_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+A=5 的 (0,0) 类在 k=1 存活、k=2 被排除。A=4 在 k=2 存活。
+
+[`AC.Small.two_shallow`](A303656lean/TwoExample.lean#L34)
+
+```text
+AC.Small.two_shallow : AC.Local.Supports2 1 5 (0, 0) ∧ ¬AC.Local.Supports2 2 5 (0, 0) ∧ AC.Local.Supports2 2 4 (0, 0)
+#print axioms AC.Small.two_shallow
+'AC.Small.two_shallow' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Local.table_eight`。
+
+## F7 · `AC.Local.two_pattern`
+
+```text
+#print axioms AC.Local.two_pattern
+'AC.Local.two_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+A=5 杀掉第一坐标为 0 的行，A=4 只杀 (0,1)。
+
+[`AC.Small.two_rows`](A303656lean/TwoExample.lean#L58)
+
+```text
+AC.Small.two_rows : (∀ (c : AC.Parity), ¬AC.Local.good8 (5 - AC.Local.center 8 c) ↔ c.1 = 0) ∧
+  (∀ (c : AC.Parity), ¬AC.Local.good8 (4 - AC.Local.center 8 c) ↔ c = (0, 1)) ∧
+    ∃ i, ∀ (k : ℕ), AC.Local.Supports2 k 5 (i, 1)
+#print axioms AC.Small.two_rows
+'AC.Small.two_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.Local.choose_two`
+
+```text
+#print axioms AC.Local.choose_two
+'AC.Local.choose_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+取 A=5、j=1。
+
+共用前文实例 `AC.Small.two_rows`。
+
+## F7 · `AC.Local.support2_cylinder`
+
+```text
+#print axioms AC.Local.support2_cylinder
+'AC.Local.support2_cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 32，A=3 的好相位沿模 4 的直积类保持。
+
+[`AC.Small.two_cylinder`](A303656lean/TwoExample.lean#L53)
+
+```text
+AC.Small.two_cylinder : ∃ a₀ b₀,
+  ∀ (a b : ℕ), a ≡ a₀ [MOD 4] → b ≡ b₀ [MOD 4] → 0 < AC.Local.beta (↑3 - AC.value (2 ^ 5) (0, 0) a b)
+#print axioms AC.Small.two_cylinder
+'AC.Small.two_cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
 
 ## F4 · fibrekit 逐项核对
 

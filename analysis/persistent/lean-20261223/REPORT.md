@@ -1,4 +1,4 @@
-F1–F6 全部已证，累计核查 144 条主陈述和 198 份公理列表，正在进行 F7。
+F1–F6 已完成，F7 已证明 L2 在 2 处的支撑、均匀性和全部条件质量表。
 
 ## 已形式化的定理
 
@@ -42,6 +42,9 @@ F1–F6 全部已证，累计核查 144 条主陈述和 198 份公理列表，�
 |`AC.Ratio.bucket_gcd`、`AC.Ratio.Y5_panel`、`AC.Ratio.Y5_native`|SHAPES (Y5) L62–77|
 |`AC.Sieve.compute_eq`、`AC.Sieve.intermediate_nonneg`、`AC.Sieve.round_bounds`|SHAPES L62–66|
 |`AC.Ratio.array_panel`、`AC.Ratio.directions`、`AC.Ratio.via_array`|SHAPES L72–79|
+|`AC.Local.beta_pos_iff`、`AC.Local.coset_beta`|ACP model.py L4–7、L22–33，R4 L10–11|
+|`AC.Local.period9`、`AC.Local.period25_two`、`AC.Local.two_uniform`、`AC.Local.mass2_fixed`|ACP REPORT L49，R4 L11|
+|`AC.Local.L2_two`、`AC.Local.L2_two_low`、`AC.Local.two_pattern`、`AC.Local.choose_two`、`AC.Local.support2_cylinder`|R4 L11、L13，ACP REPORT L49|
 
 ## FINDINGS
 
@@ -59,4 +62,4 @@ F1–F6 全部已证，累计核查 144 条主陈述和 198 份公理列表，�
 
 ## 唯一最好的下一步
 
-从模 n 的两平方解数定义局部密度，证明 L2 的 2、3 局部条件。
+证明奇素数处的 norm 正性与失败的精确条件，接入 L2 的 3 处结论。

@@ -1820,5 +1820,149 @@
       "Small.Y5_example"
     ],
     "test": "31、271 的含全部方向与对角的总费 128/2025。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.beta_pos_iff",
+    "refs": [
+      "M:4-7",
+      "M:22-33",
+      "R:10-11"
+    ],
+    "comparison": "等价。β 完全由有序两平方解数除以正模数定义。此处允许任意正整数模数，正性等价于存在解。",
+    "examples": [
+      "Small.two_counts"
+    ],
+    "test": "模 8 余数 1 有 16 解，余数 3 无解。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.coset_beta",
+    "refs": [
+      "R:10-11",
+      "M:4-4"
+    ],
+    "comparison": "有限模数上的一般计数引理。任一小模 d 的单个同余类经过等权双射取样，模 n 的 β 平均恰为模 d 的 β。R4 使用的是其素数幂特例，这里不假设所需的幂轨道均匀性。",
+    "examples": [
+      "Small.two_coset"
+    ],
+    "test": "模 32 的四个相位给出 β 平均 2。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.period9",
+    "refs": [
+      "A:49-49"
+    ],
+    "comparison": "等价的各有限层表述。由幂差的 2-adic 赋值得到精确周期 2^(k−3)，自然数减法在零截断。",
+    "examples": [
+      "Small.two_periods"
+    ],
+    "test": "模 64，9 的阶为 8。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.period25_two",
+    "refs": [
+      "A:49-49"
+    ],
+    "comparison": "等价的各有限层表述。用 25 的精确周期给出所有层上的生成性。",
+    "examples": [
+      "Small.two_periods"
+    ],
+    "test": "模 64，25 的阶为 8。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.two_uniform",
+    "refs": [
+      "P:154-154",
+      "A:49-49"
+    ],
+    "comparison": "逐个有限投影的均匀分布公式，比两个半指数同时平均更强。固定 a，只平均 b，每个符合模 8 中心的 z 恰取概率 8/2^k，其余为零。原文的 Haar 语句只使用这些有限投影。",
+    "examples": [
+      "Small.two_coset"
+    ],
+    "test": "模 32，c=(0,0)，a=1，z=10 的概率为 1/4。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.mass2_fixed",
+    "refs": [
+      "R:11-11",
+      "A:49-49"
+    ],
+    "comparison": "更强。对每个固定的半指数 a 都成立，浅层 k=0,1,2 也适用。",
+    "examples": [
+      "Small.two_coset"
+    ],
+    "test": "模 32，A=3，固定 a=1。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.L2_two",
+    "refs": [
+      "R:11-11",
+      "A:49-49"
+    ],
+    "comparison": "等价。mass2 为两个精确半周期上的均匀均值，Supports2 直接量化非负半指数上的 β 正性。centers 与 table_eight 分别核对四个中心及质量表的全部项。",
+    "examples": [
+      "Local.centers",
+      "Local.table_eight",
+      "Small.two_high"
+    ],
+    "test": "模 32 的 (0,0) 类对 A=3 质量为 2，对 A=5 质量为零。另列完整表。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.L2_two_low",
+    "refs": [
+      "R:11-11"
+    ],
+    "comparison": "包含原文的低精度全部支撑条件，还计算了 k≤2 的质量。k=0 表示模 1。",
+    "examples": [
+      "Small.two_shallow",
+      "Local.table_eight"
+    ],
+    "test": "A=5 的 (0,0) 类在 k=1 存活、k=2 被排除。A=4 在 k=2 存活。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.two_pattern",
+    "refs": [
+      "A:49-49",
+      "P:155-155"
+    ],
+    "comparison": "等价。只依赖 A 模 8，奇偶用其标准代表元的余数表达。x 奇时恰杀掉指定 i 一整行，偶时恰杀一个 class。",
+    "examples": [
+      "Small.two_rows"
+    ],
+    "test": "A=5 杀掉第一坐标为 0 的行，A=4 只杀 (0,1)。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.choose_two",
+    "refs": [
+      "R:13-13",
+      "A:49-49"
+    ],
+    "comparison": "更强。给定任意第二个 parity，可选同一个第一 parity，使所有精度分别有正支撑，允许各精度的见证相位不同。",
+    "examples": [
+      "Small.two_rows"
+    ],
+    "test": "取 A=5、j=1。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.support2_cylinder",
+    "refs": [
+      "A:49-49",
+      "R:13-13"
+    ],
+    "comparison": "等价的有限圆柱陈述。两个半指数各自只需指定模 2^(k−3) 的一个剩余类，均为正密度。与奇周期的同步由后续 CRT 证明。",
+    "examples": [
+      "Small.two_cylinder"
+    ],
+    "test": "模 32，A=3 的好相位沿模 4 的直积类保持。"
   }
 ]

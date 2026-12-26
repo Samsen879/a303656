@@ -83,3 +83,11 @@ public import A303656lean.SieveResult
 public import A303656lean.Directions
 public import A303656lean.BucketExample
 public import A303656lean.Rounding
+public import A303656lean.Beta
+public import A303656lean.Coset
+public import A303656lean.Orbits
+public import A303656lean.OrbitMass
+public import A303656lean.NormTable
+public import A303656lean.TwoMass
+public import A303656lean.TwoPhase
+public import A303656lean.TwoExample

@@ -5670,3 +5670,350 @@ $$
 所有轮和有序阶比汇总的正确性推论。用实际计算出的 Z→Y 数组恢复逐格费用。
 
 实例见 `AC.Small.Y5_example`。
+
+## F7 · `AC.Local.beta_pos_iff`
+
+[`A303656lean/Beta.lean` L33](A303656lean/Beta.lean#L33)
+
+```lean
+theorem beta_pos_iff (a : ZMod n) : 0 < beta a ↔ represents a
+```
+
+```text
+@AC.Local.beta_pos_iff : ∀ {n : ℕ} [NeZero n] (a : ZMod n), 0 < AC.Local.beta a ↔ AC.Local.represents a
+```
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py` L4–7](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py#L4-L7)
+
+~~~~text
+  beta_{p^k}(y) = #{(u,v) mod p^k : u^2+v^2 = y} / p^k            (mean 1)
+  T_b(alpha)_p  = b^alpha (p != b),  0 (p == b)                    (eventual powers)
+  F_q(a)        = E_{(alpha,beta)} prod_{p^k || q} beta_{p^k}(a - T_b1(alpha) - T_b2(beta)),
+  f_q(a)        = pi * F_q(a).
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py` L22–33](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py#L22-L33)
+
+~~~~text
+@lru_cache(maxsize=None)
+def beta_table(pk):
+    """List of beta_{pk}(y), y = 0..pk-1, as integer counts (divide by pk)."""
+    sq = [0] * pk
+    for u in range(pk):
+        sq[u * u % pk] += 1
+    out = [0] * pk
+    nz = [(t, c) for t, c in enumerate(sq) if c]
+    for t1, c1 in nz:
+        for t2, c2 in nz:
+            out[(t1 + t2) % pk] += c1 * c2
+    return out
+~~~~
+
+[`analysis/wave3/R4/card.md` L10–11](../../../analysis/wave3/R4/card.md#L10-L11)
+
+~~~~text
+| **L1 · 共同 cell 的恢复** | 若固定 \(\alpha=c_1+2(a+N_3U),\ \beta=c_2+2(b+N_5V)\)，其中 \(N_i\) 含所有相关 tame 周期，则在 inert \(p>3\) 的球心是实际幂和 \(s_{p,0}=3^{c_1+2a}+5^{c_2+2b}\)。有效精度为 \(d_p=\min\{k,v_p(9^{N_3}-1),v_p(25^{N_5}-1)\}\)。该 cell 的条件 norm mass 恰为 \(\beta_{p^{d_p}}(A-s_{p,0})\)，其中 \(\beta_{p^d}\) 为两平方解数除以 \(p^d\)。提高精度时必须同步更新球心。 |
+| **L2 · ACCEPT** | 写 \(r_{00},r_{01},r_{10},r_{11}=2,6,4,0\)。固定 parity \(c\)，在 \(2^k,\ k\ge3\) 处有正支撑恰为 \(d=(A-r_c)\bmod8\notin\{3,6,7\}\)；按 \(d=0,\ldots,7\) 排列的条件 norm mass 为 \((1,2,2,0,1,2,0,0)\)。\(k=2\) 仅排除 \(A-r_c\equiv3\bmod4\)，\(k\le1\) 全部存活。在 \(3^k,\ k\ge1\) 处，\(3\mid A\) 或 \(\beta\)-parity 不匹配时全存活、mass 为 \(4/3\)。匹配时取 \(5^{\beta_0}\equiv A\bmod3^k\)，坏点恰为 \(v_3(\beta-\beta_0)\) 偶且 \(\le k-2\)。该 parity 内的坏比例为 \(\tfrac34(1-9^{-\lfloor k/2\rfloor})\)，条件 norm mass 为 \(1/3\)。 |
+~~~~
+
+等价。β 完全由有序两平方解数除以正模数定义。此处允许任意正整数模数，正性等价于存在解。
+
+实例见 `AC.Small.two_counts`。
+
+## F7 · `AC.Local.coset_beta`
+
+[`A303656lean/Coset.lean` L52](A303656lean/Coset.lean#L52)
+
+```lean
+theorem coset_beta (h : d ∣ n) {a : ZMod d} {f : T → ZMod n}
+    (hf : Injective f) (he : ∀ t, red h (f t) = a) (hn : d * Fintype.card T = n) :
+    avg (fun t => beta (f t)) = beta a
+```
+
+```text
+@AC.Local.coset_beta : ∀ {n d : ℕ} [NeZero n] [NeZero d] {T : Type u_1} [inst : Fintype T] (h : d ∣ n) {a : ZMod d}
+  {f : T → ZMod n},
+  Function.Injective f →
+    (∀ (t : T), (AC.Grid.red h) (f t) = a) →
+      d * Fintype.card T = n → (AC.avg fun t => AC.Local.beta (f t)) = AC.Local.beta a
+```
+
+[`analysis/wave3/R4/card.md` L10–11](../../../analysis/wave3/R4/card.md#L10-L11)
+
+~~~~text
+| **L1 · 共同 cell 的恢复** | 若固定 \(\alpha=c_1+2(a+N_3U),\ \beta=c_2+2(b+N_5V)\)，其中 \(N_i\) 含所有相关 tame 周期，则在 inert \(p>3\) 的球心是实际幂和 \(s_{p,0}=3^{c_1+2a}+5^{c_2+2b}\)。有效精度为 \(d_p=\min\{k,v_p(9^{N_3}-1),v_p(25^{N_5}-1)\}\)。该 cell 的条件 norm mass 恰为 \(\beta_{p^{d_p}}(A-s_{p,0})\)，其中 \(\beta_{p^d}\) 为两平方解数除以 \(p^d\)。提高精度时必须同步更新球心。 |
+| **L2 · ACCEPT** | 写 \(r_{00},r_{01},r_{10},r_{11}=2,6,4,0\)。固定 parity \(c\)，在 \(2^k,\ k\ge3\) 处有正支撑恰为 \(d=(A-r_c)\bmod8\notin\{3,6,7\}\)；按 \(d=0,\ldots,7\) 排列的条件 norm mass 为 \((1,2,2,0,1,2,0,0)\)。\(k=2\) 仅排除 \(A-r_c\equiv3\bmod4\)，\(k\le1\) 全部存活。在 \(3^k,\ k\ge1\) 处，\(3\mid A\) 或 \(\beta\)-parity 不匹配时全存活、mass 为 \(4/3\)。匹配时取 \(5^{\beta_0}\equiv A\bmod3^k\)，坏点恰为 \(v_3(\beta-\beta_0)\) 偶且 \(\le k-2\)。该 parity 内的坏比例为 \(\tfrac34(1-9^{-\lfloor k/2\rfloor})\)，条件 norm mass 为 \(1/3\)。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py` L4–4](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py#L4-L4)
+
+~~~~text
+  beta_{p^k}(y) = #{(u,v) mod p^k : u^2+v^2 = y} / p^k            (mean 1)
+~~~~
+
+有限模数上的一般计数引理。任一小模 d 的单个同余类经过等权双射取样，模 n 的 β 平均恰为模 d 的 β。R4 使用的是其素数幂特例，这里不假设所需的幂轨道均匀性。
+
+实例见 `AC.Small.two_coset`。
+
+## F7 · `AC.Local.period9`
+
+[`A303656lean/Orbits.lean` L43](A303656lean/Orbits.lean#L43)
+
+```lean
+theorem period9 : OrbitPeriod 2 9 3
+```
+
+```text
+AC.Local.period9 : AC.Local.OrbitPeriod 2 9 3
+```
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L49–49](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L49-L49)
+
+~~~~text
+- 2-adic：class `c` 上 `s` 在 `r_c + 8Z_2` 上 Haar，`r_{(0,0)} = 2`，`r_{(1,0)} = 4`，`r_{(0,1)} = 6`，`r_{(1,1)} = 0`（`9` 与 `25` 各自生成 `1 + 8Z_2`）。class `c` 被 2-norm 完全杀死 ⟺ `(a − r_c) mod 8 ∈ {3, 6, 7}`（`k ≥ 3`）。于是 `a` 为奇数时杀死一个 `α`-parity（两个 classes），`a` 为偶数时恰好杀死一个 class。未被完全杀死的 class 保留一个与 odd 坐标独立的正测度 2-primary cylinder。
+~~~~
+
+等价的各有限层表述。由幂差的 2-adic 赋值得到精确周期 2^(k−3)，自然数减法在零截断。
+
+实例见 `AC.Small.two_periods`。
+
+## F7 · `AC.Local.period25_two`
+
+[`A303656lean/Orbits.lean` L46](A303656lean/Orbits.lean#L46)
+
+```lean
+theorem period25_two : OrbitPeriod 2 25 3
+```
+
+```text
+AC.Local.period25_two : AC.Local.OrbitPeriod 2 25 3
+```
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L49–49](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L49-L49)
+
+~~~~text
+- 2-adic：class `c` 上 `s` 在 `r_c + 8Z_2` 上 Haar，`r_{(0,0)} = 2`，`r_{(1,0)} = 4`，`r_{(0,1)} = 6`，`r_{(1,1)} = 0`（`9` 与 `25` 各自生成 `1 + 8Z_2`）。class `c` 被 2-norm 完全杀死 ⟺ `(a − r_c) mod 8 ∈ {3, 6, 7}`（`k ≥ 3`）。于是 `a` 为奇数时杀死一个 `α`-parity（两个 classes），`a` 为偶数时恰好杀死一个 class。未被完全杀死的 class 保留一个与 odd 坐标独立的正测度 2-primary cylinder。
+~~~~
+
+等价的各有限层表述。用 25 的精确周期给出所有层上的生成性。
+
+实例见 `AC.Small.two_periods`。
+
+## F7 · `AC.Local.two_uniform`
+
+[`A303656lean/TwoPhase.lean` L43](A303656lean/TwoPhase.lean#L43)
+
+```lean
+theorem two_uniform {k : ℕ} (hk : 3 ≤ k) (c : Parity) (a : ℕ) (z : ZMod (2^k)) :
+    ((2^k:ℕ):ℝ) * avg (fun b : ZMod (2^(k-3)) => bit (value (2^k) c a b.val = z)) =
+      ((2^3:ℕ):ℝ) * bit (red (Nat.pow_dvd_pow 2 hk) z = center 8 c)
+```
+
+```text
+@AC.Local.two_uniform : ∀ {k : ℕ} (hk : 3 ≤ k) (c : AC.Parity) (a : ℕ) (z : ZMod (2 ^ k)),
+  (↑(2 ^ k) * AC.avg fun b => AC.bit (AC.value (2 ^ k) c a b.val = z)) =
+    ↑(2 ^ 3) * AC.bit ((AC.Grid.red ⋯) z = AC.Local.center 8 c)
+```
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L154–154](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L154-L154)
+
+~~~~text
+| L2 (2 and 3) | 2-adic: on class `c`, `s` is Haar on `r_c + 8Z₂` with `r_00 = 2, r_10 = 4, r_01 = 6, r_11 = 0`. Class `c` is killed by the 2-norm iff `(a − r_c) mod 8 ∈ {3, 6, 7}` (`k ≥ 3`). Prime 3: `s ≡ 5^β (mod 3^k)`; if `3 ∣ a` there is no zero from 3; otherwise the bad set depends only on the parity and 3-adic coordinate of `β`. | PROVED + brute force, ACP §1.3 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L49–49](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L49-L49)
+
+~~~~text
+- 2-adic：class `c` 上 `s` 在 `r_c + 8Z_2` 上 Haar，`r_{(0,0)} = 2`，`r_{(1,0)} = 4`，`r_{(0,1)} = 6`，`r_{(1,1)} = 0`（`9` 与 `25` 各自生成 `1 + 8Z_2`）。class `c` 被 2-norm 完全杀死 ⟺ `(a − r_c) mod 8 ∈ {3, 6, 7}`（`k ≥ 3`）。于是 `a` 为奇数时杀死一个 `α`-parity（两个 classes），`a` 为偶数时恰好杀死一个 class。未被完全杀死的 class 保留一个与 odd 坐标独立的正测度 2-primary cylinder。
+~~~~
+
+逐个有限投影的均匀分布公式，比两个半指数同时平均更强。固定 a，只平均 b，每个符合模 8 中心的 z 恰取概率 8/2^k，其余为零。原文的 Haar 语句只使用这些有限投影。
+
+实例见 `AC.Small.two_coset`。
+
+## F7 · `AC.Local.mass2_fixed`
+
+[`A303656lean/TwoMass.lean` L53](A303656lean/TwoMass.lean#L53)
+
+```lean
+theorem mass2_fixed (k : ℕ) (A : ℤ) (c : Parity) (a : ℕ) :
+    avg (fun b : ZMod (2^(k-3)) => beta ((A : ZMod (2^k)) - value (2^k) c a b.val)) =
+      beta ((A : ZMod (2^min k 3)) - center (2^min k 3) c)
+```
+
+```text
+AC.Local.mass2_fixed : ∀ (k : ℕ) (A : ℤ) (c : AC.Parity) (a : ℕ),
+  (AC.avg fun b => AC.Local.beta (↑A - AC.value (2 ^ k) c a b.val)) =
+    AC.Local.beta (↑A - AC.Local.center (2 ^ min k 3) c)
+```
+
+[`analysis/wave3/R4/card.md` L11–11](../../../analysis/wave3/R4/card.md#L11-L11)
+
+~~~~text
+| **L2 · ACCEPT** | 写 \(r_{00},r_{01},r_{10},r_{11}=2,6,4,0\)。固定 parity \(c\)，在 \(2^k,\ k\ge3\) 处有正支撑恰为 \(d=(A-r_c)\bmod8\notin\{3,6,7\}\)；按 \(d=0,\ldots,7\) 排列的条件 norm mass 为 \((1,2,2,0,1,2,0,0)\)。\(k=2\) 仅排除 \(A-r_c\equiv3\bmod4\)，\(k\le1\) 全部存活。在 \(3^k,\ k\ge1\) 处，\(3\mid A\) 或 \(\beta\)-parity 不匹配时全存活、mass 为 \(4/3\)。匹配时取 \(5^{\beta_0}\equiv A\bmod3^k\)，坏点恰为 \(v_3(\beta-\beta_0)\) 偶且 \(\le k-2\)。该 parity 内的坏比例为 \(\tfrac34(1-9^{-\lfloor k/2\rfloor})\)，条件 norm mass 为 \(1/3\)。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L49–49](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L49-L49)
+
+~~~~text
+- 2-adic：class `c` 上 `s` 在 `r_c + 8Z_2` 上 Haar，`r_{(0,0)} = 2`，`r_{(1,0)} = 4`，`r_{(0,1)} = 6`，`r_{(1,1)} = 0`（`9` 与 `25` 各自生成 `1 + 8Z_2`）。class `c` 被 2-norm 完全杀死 ⟺ `(a − r_c) mod 8 ∈ {3, 6, 7}`（`k ≥ 3`）。于是 `a` 为奇数时杀死一个 `α`-parity（两个 classes），`a` 为偶数时恰好杀死一个 class。未被完全杀死的 class 保留一个与 odd 坐标独立的正测度 2-primary cylinder。
+~~~~
+
+更强。对每个固定的半指数 a 都成立，浅层 k=0,1,2 也适用。
+
+实例见 `AC.Small.two_coset`。
+
+## F7 · `AC.Local.L2_two`
+
+[`A303656lean/TwoMass.lean` L89](A303656lean/TwoMass.lean#L89)
+
+```lean
+theorem L2_two {k : ℕ} (hk : 3 ≤ k) (A : ℤ) (c : Parity) :
+    mass2 k A c = (table8 (A - center 8 c) : ℝ) ∧
+    (Supports2 k A c ↔ (A - center 8 c).val ∉ ({3,6,7} : Finset ℕ))
+```
+
+```text
+@AC.Local.L2_two : ∀ {k : ℕ},
+  3 ≤ k →
+    ∀ (A : ℤ) (c : AC.Parity),
+      AC.Local.mass2 k A c = ↑(AC.Local.table8 (↑A - AC.Local.center 8 c)) ∧
+        (AC.Local.Supports2 k A c ↔ (↑A - AC.Local.center 8 c).val ∉ {3, 6, 7})
+```
+
+[`analysis/wave3/R4/card.md` L11–11](../../../analysis/wave3/R4/card.md#L11-L11)
+
+~~~~text
+| **L2 · ACCEPT** | 写 \(r_{00},r_{01},r_{10},r_{11}=2,6,4,0\)。固定 parity \(c\)，在 \(2^k,\ k\ge3\) 处有正支撑恰为 \(d=(A-r_c)\bmod8\notin\{3,6,7\}\)；按 \(d=0,\ldots,7\) 排列的条件 norm mass 为 \((1,2,2,0,1,2,0,0)\)。\(k=2\) 仅排除 \(A-r_c\equiv3\bmod4\)，\(k\le1\) 全部存活。在 \(3^k,\ k\ge1\) 处，\(3\mid A\) 或 \(\beta\)-parity 不匹配时全存活、mass 为 \(4/3\)。匹配时取 \(5^{\beta_0}\equiv A\bmod3^k\)，坏点恰为 \(v_3(\beta-\beta_0)\) 偶且 \(\le k-2\)。该 parity 内的坏比例为 \(\tfrac34(1-9^{-\lfloor k/2\rfloor})\)，条件 norm mass 为 \(1/3\)。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L49–49](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L49-L49)
+
+~~~~text
+- 2-adic：class `c` 上 `s` 在 `r_c + 8Z_2` 上 Haar，`r_{(0,0)} = 2`，`r_{(1,0)} = 4`，`r_{(0,1)} = 6`，`r_{(1,1)} = 0`（`9` 与 `25` 各自生成 `1 + 8Z_2`）。class `c` 被 2-norm 完全杀死 ⟺ `(a − r_c) mod 8 ∈ {3, 6, 7}`（`k ≥ 3`）。于是 `a` 为奇数时杀死一个 `α`-parity（两个 classes），`a` 为偶数时恰好杀死一个 class。未被完全杀死的 class 保留一个与 odd 坐标独立的正测度 2-primary cylinder。
+~~~~
+
+等价。mass2 为两个精确半周期上的均匀均值，Supports2 直接量化非负半指数上的 β 正性。centers 与 table_eight 分别核对四个中心及质量表的全部项。
+
+实例见 `AC.Local.centers`、`AC.Local.table_eight`、`AC.Small.two_high`。
+
+## F7 · `AC.Local.L2_two_low`
+
+[`A303656lean/TwoMass.lean` L95](A303656lean/TwoMass.lean#L95)
+
+```lean
+theorem L2_two_low (A : ℤ) (c : Parity) :
+    mass2 2 A c = (table4 (A - center 4 c) : ℝ) ∧
+    (Supports2 2 A c ↔ (A - center 4 c).val ≠ 3) ∧
+    ∀ k : ℕ, k ≤ 1 → mass2 k A c = 1 ∧ Supports2 k A c
+```
+
+```text
+AC.Local.L2_two_low : ∀ (A : ℤ) (c : AC.Parity),
+  AC.Local.mass2 2 A c = ↑(AC.Local.table4 (↑A - AC.Local.center 4 c)) ∧
+    (AC.Local.Supports2 2 A c ↔ (↑A - AC.Local.center 4 c).val ≠ 3) ∧
+      ∀ k ≤ 1, AC.Local.mass2 k A c = 1 ∧ AC.Local.Supports2 k A c
+```
+
+[`analysis/wave3/R4/card.md` L11–11](../../../analysis/wave3/R4/card.md#L11-L11)
+
+~~~~text
+| **L2 · ACCEPT** | 写 \(r_{00},r_{01},r_{10},r_{11}=2,6,4,0\)。固定 parity \(c\)，在 \(2^k,\ k\ge3\) 处有正支撑恰为 \(d=(A-r_c)\bmod8\notin\{3,6,7\}\)；按 \(d=0,\ldots,7\) 排列的条件 norm mass 为 \((1,2,2,0,1,2,0,0)\)。\(k=2\) 仅排除 \(A-r_c\equiv3\bmod4\)，\(k\le1\) 全部存活。在 \(3^k,\ k\ge1\) 处，\(3\mid A\) 或 \(\beta\)-parity 不匹配时全存活、mass 为 \(4/3\)。匹配时取 \(5^{\beta_0}\equiv A\bmod3^k\)，坏点恰为 \(v_3(\beta-\beta_0)\) 偶且 \(\le k-2\)。该 parity 内的坏比例为 \(\tfrac34(1-9^{-\lfloor k/2\rfloor})\)，条件 norm mass 为 \(1/3\)。 |
+~~~~
+
+包含原文的低精度全部支撑条件，还计算了 k≤2 的质量。k=0 表示模 1。
+
+实例见 `AC.Small.two_shallow`、`AC.Local.table_eight`。
+
+## F7 · `AC.Local.two_pattern`
+
+[`A303656lean/TwoPhase.lean` L57](A303656lean/TwoPhase.lean#L57)
+
+```lean
+theorem two_pattern (x : ZMod 8) :
+    (x.val % 2 = 1 → ∃ i : Fin 2, ∀ c : Parity, ¬good8 (x - center 8 c) ↔ c.1 = i) ∧
+    (x.val % 2 = 0 → ∃! c : Parity, ¬good8 (x - center 8 c))
+```
+
+```text
+AC.Local.two_pattern : ∀ (x : ZMod 8),
+  (x.val % 2 = 1 → ∃ i, ∀ (c : AC.Parity), ¬AC.Local.good8 (x - AC.Local.center 8 c) ↔ c.1 = i) ∧
+    (x.val % 2 = 0 → ∃! c, ¬AC.Local.good8 (x - AC.Local.center 8 c))
+```
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L49–49](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L49-L49)
+
+~~~~text
+- 2-adic：class `c` 上 `s` 在 `r_c + 8Z_2` 上 Haar，`r_{(0,0)} = 2`，`r_{(1,0)} = 4`，`r_{(0,1)} = 6`，`r_{(1,1)} = 0`（`9` 与 `25` 各自生成 `1 + 8Z_2`）。class `c` 被 2-norm 完全杀死 ⟺ `(a − r_c) mod 8 ∈ {3, 6, 7}`（`k ≥ 3`）。于是 `a` 为奇数时杀死一个 `α`-parity（两个 classes），`a` 为偶数时恰好杀死一个 class。未被完全杀死的 class 保留一个与 odd 坐标独立的正测度 2-primary cylinder。
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L155–155](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L155-L155)
+
+~~~~text
+| P1 | `f_q(a) = 0` ⇒ a parity class unaffected by 2 and 3 is covered by inert fibres (`a` odd: two classes remain and 3 affects at most one `β`-parity; `a` even: three remain). | Forward direction ACCEPTED (W3 R4); converse see §2.4 |
+~~~~
+
+等价。只依赖 A 模 8，奇偶用其标准代表元的余数表达。x 奇时恰杀掉指定 i 一整行，偶时恰杀一个 class。
+
+实例见 `AC.Small.two_rows`。
+
+## F7 · `AC.Local.choose_two`
+
+[`A303656lean/TwoPhase.lean` L64](A303656lean/TwoPhase.lean#L64)
+
+```lean
+theorem choose_two (A : ℤ) (j : Fin 2) : ∃ i : Fin 2, ∀ k : ℕ, Supports2 k A (i,j)
+```
+
+```text
+AC.Local.choose_two : ∀ (A : ℤ) (j : Fin 2), ∃ i, ∀ (k : ℕ), AC.Local.Supports2 k A (i, j)
+```
+
+[`analysis/wave3/R4/card.md` L13–13](../../../analysis/wave3/R4/card.md#L13-L13)
+
+~~~~text
+| **P1 · ACCEPT 正向及有条件逆向** | 真实 \(f_q(A)=0\) 强制至少一个完整 parity class 被普通 fibres 覆盖。取 \(T=\{p>3:p\equiv3\bmod4,\ p^2\mid q\}\)，每个 target 固定为 \(A\bmod p\)。选择在 3 处整条安全的 \(\beta\)-parity，再选在 2 处有正支撑的 class。若有共同 ACP avoider，其奇数周期数据可与 \(2\)-primary 好相位经 CRT 拼成**同一对指数**，从而 \(f_q(A)>0\)。故 \((N)\Rightarrow\mathrm{LP}\) 无需 H1/H2。反向已证条件要求**同一组 targets 覆盖同一 \(\alpha\)-parity 的两个 classes**；模 4 选行并逐 prime 选坏 lift，得到 pretend zero。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L49–49](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L49-L49)
+
+~~~~text
+- 2-adic：class `c` 上 `s` 在 `r_c + 8Z_2` 上 Haar，`r_{(0,0)} = 2`，`r_{(1,0)} = 4`，`r_{(0,1)} = 6`，`r_{(1,1)} = 0`（`9` 与 `25` 各自生成 `1 + 8Z_2`）。class `c` 被 2-norm 完全杀死 ⟺ `(a − r_c) mod 8 ∈ {3, 6, 7}`（`k ≥ 3`）。于是 `a` 为奇数时杀死一个 `α`-parity（两个 classes），`a` 为偶数时恰好杀死一个 class。未被完全杀死的 class 保留一个与 odd 坐标独立的正测度 2-primary cylinder。
+~~~~
+
+更强。给定任意第二个 parity，可选同一个第一 parity，使所有精度分别有正支撑，允许各精度的见证相位不同。
+
+实例见 `AC.Small.two_rows`。
+
+## F7 · `AC.Local.support2_cylinder`
+
+[`A303656lean/TwoPhase.lean` L37](A303656lean/TwoPhase.lean#L37)
+
+```lean
+theorem support2_cylinder {k : ℕ} {A : ℤ} {c : Parity} (h : Supports2 k A c) :
+    ∃ a₀ b₀ : ℕ, ∀ a b : ℕ, a ≡ a₀ [MOD 2^(k-3)] → b ≡ b₀ [MOD 2^(k-3)] →
+      0 < beta ((A : ZMod (2^k)) - value (2^k) c a b)
+```
+
+```text
+@AC.Local.support2_cylinder : ∀ {k : ℕ} {A : ℤ} {c : AC.Parity},
+  AC.Local.Supports2 k A c →
+    ∃ a₀ b₀,
+      ∀ (a b : ℕ), a ≡ a₀ [MOD 2 ^ (k - 3)] → b ≡ b₀ [MOD 2 ^ (k - 3)] → 0 < AC.Local.beta (↑A - AC.value (2 ^ k) c a b)
+```
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L49–49](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L49-L49)
+
+~~~~text
+- 2-adic：class `c` 上 `s` 在 `r_c + 8Z_2` 上 Haar，`r_{(0,0)} = 2`，`r_{(1,0)} = 4`，`r_{(0,1)} = 6`，`r_{(1,1)} = 0`（`9` 与 `25` 各自生成 `1 + 8Z_2`）。class `c` 被 2-norm 完全杀死 ⟺ `(a − r_c) mod 8 ∈ {3, 6, 7}`（`k ≥ 3`）。于是 `a` 为奇数时杀死一个 `α`-parity（两个 classes），`a` 为偶数时恰好杀死一个 class。未被完全杀死的 class 保留一个与 odd 坐标独立的正测度 2-primary cylinder。
+~~~~
+
+[`analysis/wave3/R4/card.md` L13–13](../../../analysis/wave3/R4/card.md#L13-L13)
+
+~~~~text
+| **P1 · ACCEPT 正向及有条件逆向** | 真实 \(f_q(A)=0\) 强制至少一个完整 parity class 被普通 fibres 覆盖。取 \(T=\{p>3:p\equiv3\bmod4,\ p^2\mid q\}\)，每个 target 固定为 \(A\bmod p\)。选择在 3 处整条安全的 \(\beta\)-parity，再选在 2 处有正支撑的 class。若有共同 ACP avoider，其奇数周期数据可与 \(2\)-primary 好相位经 CRT 拼成**同一对指数**，从而 \(f_q(A)>0\)。故 \((N)\Rightarrow\mathrm{LP}\) 无需 H1/H2。反向已证条件要求**同一组 targets 覆盖同一 \(\alpha\)-parity 的两个 classes**；模 4 选行并逐 prime 选坏 lift，得到 pretend zero。 |
+~~~~
+
+等价的有限圆柱陈述。两个半指数各自只需指定模 2^(k−3) 的一个剩余类，均为正密度。与奇周期的同步由后续 CRT 证明。
+
+实例见 `AC.Small.two_cylinder`。

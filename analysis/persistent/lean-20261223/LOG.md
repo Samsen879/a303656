@@ -211,3 +211,16 @@
 - 16:00　Coset 单文件预检退出码 0。
 - 16:01　Orbits 单文件预检退出码 1。
 - 16:01　F6 完成。lake build 5931 jobs 通过，全量重查 144 条陈述、198 份公理清单。(Y5) 检查任意顺序的不同素数、每趟按指数递增、任意中间步骤和逐标签取整。F7 的预检仅在 .lake 内进行，下一阶段单独提交。按规定推送 F6。
+- 16:01　Orbits 单文件预检退出码 1。
+- 16:01　F6 由 5c664b7ab 推送至 351cd809b 成功。进入 F7，局部权重使用 model.py 中的计数定义。Beta 与 Coset 的预检通过。
+- 12-26 16:01:52　Lean 单文件核验 `Orbits.lean` 通过。
+- 12-26 16:02:45　Lean 单文件核验 `OrbitMass.lean` 通过。
+- 12-26 16:03:35　Lean 单文件核验 `NormTable.lean` 未通过（2 处），L57:2: error: No goals to be solved。
+- 12-26 16:03:44　Lean 单文件核验 `NormTable.lean` 通过。
+- 12-26 16:04:41　Lean 单文件核验 `TwoMass.lean` 未通过（3 处），L68:73: error: No goals to be solved。
+- 12-26 16:04:51　Lean 单文件核验 `TwoMass.lean` 通过。
+- 12-26 16:09:18　Lean 单文件核验 `TwoPhase.lean` 未通过（2 处），L46:9: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached。
+- 12-26 16:09:43　Lean 单文件核验 `TwoPhase.lean` 通过。
+- 12-26 16:10:05　Lean 单文件核验 `TwoExample.lean` 通过。
+- 16:11　OddLift 单文件预检退出码 0。
+- 16:11　F7 的 2 处验证通过。模 1、2、4、8 的整个表在 kernel 中计算，模 32 另有非平凡相位实例。增量审计共 155 条、218 个声明。

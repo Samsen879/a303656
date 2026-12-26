@@ -1,4 +1,4 @@
-F1–F6 DONE。正在形式化 R4 的局部条件、P1 正向和整数 CRT。
+F1–F6 DONE。F7 已证明 L2 在 2 处的所有精度，正在处理奇素数的两平方表示。
 
 |目标|状态|主定理|
 |---|---|---|
@@ -8,5 +8,5 @@ F1–F6 DONE。正在形式化 R4 的局部条件、P1 正向和整数 CRT。
 |F4|DONE|AC.IP.periods、AC.IP.fibre_matching、AC.IP.row_class、AC.IP.weight_bound、AC.IP.count_bound、AC.IP.trace_one|
 |F5|DONE|AC.dcrit_phi、AC.dcrit、AC.dcrit_period、AC.extension12、AC.extension14、AC.from_tail|
 |F6|DONE|AC.Energy.T_iff_equal、AC.Positive.plus_implies_T、AC.Ratio.E6、AC.Ratio.T_iff_ratio、AC.Ratio.Y3_finite、AC.Ratio.Y4_finite、AC.Ratio.Y5_panel、AC.Ratio.via_array|
-|F7|NOT STARTED|—|
+|F7|PARTIAL（0 sorry，尚余 3、固定输出截断、P1 和 CRT）|AC.Local.coset_beta、AC.Local.L2_two、AC.Local.L2_two_low、AC.Local.two_uniform、AC.Local.support2_cylinder|
 |F8|NOT STARTED|—|
