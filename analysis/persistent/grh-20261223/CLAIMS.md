@@ -613,3 +613,21 @@ Inputs still missing for the target: 表中支撑允许的分裂计数范围和�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 联用 (3) 和 (126)–(131)，将中等 C 对接到更早窗口。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-35
+Lane / sub-task / target: A / 早期共同半指数的两段桥 / N-COND
+Headline (one sentence): 零目标从第 640 窗限 C≤X^0.18，非零目标从第 600 窗限 AB≤√M/20，两部分加远端 (74) 的实际范数小于 0.039340。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): BANDS §1 两表的全部 21 行以及 (135)，跨所有共同阶且含全部交叉。零目标第 960 窗至第 2048 窗前的上界为 0.003684，非零目标第 360 窗至第 2048 窗前为 0.009976。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 原 schedule C，任一 parity 和逐素数全行固定 targets，全部历史。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、19、31–34，基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4) 和 P26 (L1)。
+Proof location (section numbers of this report): BANDS.md §§1–5。
+Most fragile step: 截断模数须满足 C^3 d≤√X/(60V)。插值时先算真实共同半指数恰为 C 的标签，利用固定 C 时 D 互异。
+Numerical checks done (what, code location, result): code/bandprice.py，21 行比较、两个 Euler 积、6093 个共同阶四次根截断和 53 组真实 Hölder 均通过。
+What this does NOT show: 未控制更早的完整窗口，也未收取所有 AB 大的非零目标或 C 大的零目标。
+Inputs still missing for the target: 过大共同半指数、长短悬殊的非零目标和余下桥段。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在有大素因子的 B 上用按素数幂调整的行权。
+=== END CARD ===
