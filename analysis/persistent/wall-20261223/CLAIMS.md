@@ -1659,3 +1659,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 用同一停止路径核查门槛为 1 时的正面折扣。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-84
+Lane / sub-task / target: A / (i)(iii) / 单窗的原预算与有效历史折扣 / P196 与 (N)
+Headline (one sentence): 单窗支撑全大于 31 时，保留 C 的预算 1 仍有充分的 (7/4)^s 或平方根指数历史价格。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): (PC1) 在 log X≥1000 时自动控制空低位。表 1 和 (PC5) 各自可用，价格 f₀=1，按 (SS1) 算完整有序项。没有空低位时给出 f₁=2、log f_s/√s 极限任意接近 √(2/(1+√5)) 的上界。
+Hypotheses / conditions (verbatim): 有限完整块，固定 parity 和 targets。一般情形每轮 a_q 需满足对应上限。自动版只用于 (X,2X]、所有支撑素数 >31、原生或 (LQ1)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-09、11、62、81–83；R01/S1 §§2–5。
+Proof location (section numbers of this report): PATH_CREDIT.md §§1–3。
+Most fragile step: 真实抽样坏概率与停止用余量分开，空空项只收一次，其余价格依同一组 d,k；单窗计数不能累加为整尾的小常数。
+Numerical checks done (what, code location, result): code/path_credit.py，7212 格、18434 个阈值停点、192 棵原生树和 1616 个原生阶桶。
+What this does NOT show: 没有在原 C 的核下逐轮证明该上界，没有通过 P196 的相加测试或全尾。
+Inputs still missing for the target: 剩下仍需跨标签真实几何或算术支持。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 将有效条件、原门槛的反例和定预算最优主项合并说明。
+=== END CARD ===
+```
