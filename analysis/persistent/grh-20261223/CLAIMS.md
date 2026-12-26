@@ -109,3 +109,21 @@ Inputs still missing for the target: 其它短轴、桥段与总余量。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 从此处分离更短轴，用有权分裂计数及非零交点处理。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-07
+Lane / sub-task / target: A / 中等半指数 / N-COND
+Headline (one sentence): 从 j=524288 起把实际 (12) 的覆盖范围推进至 A≤X^(7/40)/(1+log X)，随后到 1/5 的显式对数损失以内。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): SHORT §1 的 (19)–(20)。任意固定 parity、targets 及有限惰性面板的同一原始历史中，合并 j≥524288、X^0.115<A≤Z 且不满足 (19) 的标签，实际二阶矩的加权平方根至多 3·10^−7。两行参数逐项见 SHORT §1。加 P-GRH-06，所有 A≤Z_* 的合并范数至多 2.3·10^−6。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、05、06；746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P20 (T1)、P216 §1 因子论证、P217 区分目标的方法，D-CRIT §§2–5、10。无外部输入。
+Proof location (section numbers of this report): SHORT §§1.1–1.3。
+Most fragile step: P216 的实参数范围，允许 [a,b] 整除 M 而 ab 不整除 M。非零交点界只在完整环面调用。
+Numerical checks done (what, code location, result): python3 -I -B -S code/short.py 核两组常数、20989 个真实半指数因子对和 4727 组形式面板，全部通过。
+What this does NOT show: 未处理 (19) 的全部非零目标，未证明任意更大半指数可接受。
+Inputs still missing for the target: 极短阶、临界投影、计算终点至 2^524288 的桥段。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 尝试将固定短阶的整除上界与真实低位投影合并。
+=== END CARD ===
