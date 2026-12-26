@@ -15,6 +15,9 @@
 #include <tuple>
 #include <vector>
 #include <omp.h>
+#ifdef BRIDGE_PRICE
+#include "stream.hpp"
+#endif
 using namespace std;
 using I=uint32_t; using U=uint64_t; using T=__uint128_t;
 static inline void insist(bool ok) { if(!ok) throw logic_error("pricing invariant"); }
@@ -29,6 +32,13 @@ constexpr int W=58, N=16, K=6;
 constexpr U ONE=U(1)<<W;
 constexpr I SMALL=32768;
 int origin,cut,split;
+#ifdef BRIDGE_PRICE
+using DivKey=U;
+int slotbits;
+#else
+using DivKey=I;
+constexpr int slotbits=20;
+#endif
 U lower,upper;
 struct Raw {I p,q,h,g;};
 static_assert(sizeof(Raw)==16);
@@ -37,6 +47,9 @@ int band(U q) {return (q>3)+(q>31)+(q>97)+(q>997)+(q>9973);}
 int binof(U p) {
     int j=63-__builtin_clzll(p);
     int b=j-origin+(split&&p>4000000000ULL);
+#ifdef BRIDGE_PRICE
+    if(split==2&&(p==5415470351ULL||p==8705089891ULL))b=8;
+#endif
     insist(0<=b&&b<N);return b;
 }
 U strip(U x,U q){while(x%q==0)x/=q;return x;}
@@ -82,12 +95,16 @@ struct Table {
 vector<uint16_t> spf;
 vector<I> primes;
 void build(){
+    #ifdef BRIDGE_PRICE
+    constexpr U maxp=262144;
+#else
     constexpr U maxp=65535;
+#endif
     U cap=min<U>(upper/10+1,30000001)|1;
     spf.resize(cap/2+1);
     for(U i=3;i<=maxp;i+=2){
         bool good=true;
-        for(I l:primes){if(l*l>i)break;if(i%l==0){good=false;break;}}
+        for(I l:primes){if(U(l)*l>i)break;if(i%l==0){good=false;break;}}
         if(!good)continue;
         primes.push_back(I(i));
         for(U j=i*i;j<=cap;j+=2*i)if(!spf[j/2])spf[j/2]=uint16_t(i);
@@ -98,7 +115,7 @@ struct Inf {
     void use(I l){if(l<=31){z+=2;v*=3;}else z++;}
 };
 template<class Fn> void factor(U x,Fn fn){
-    insist(x>0&&x%2&&x<=UINT32_MAX);
+    insist(x>0&&x%2&&x<=UINT64_C(27487790694));
     if(x/2>=spf.size()){
         for(U p:primes){
             if(p*p>x||x/2<spf.size())break;
@@ -109,19 +126,19 @@ template<class Fn> void factor(U x,Fn fn){
     }
     while(x>1){
         I p=x/2<spf.size()?spf[x/2]:0;
-        if(!p){fn(I(x),1);return;}
+        if(!p){insist(x<=UINT32_MAX);fn(I(x),1);return;}
         int e=0; do{x/=p;e++;}while(x%p==0);
         fn(p,e);
     }
 }
 Inf inflation(U x){Inf f;factor(x,[&](I p,int){f.use(p);});return f;}
-struct Div {I d;Inf f;};
+struct Div {DivKey d;Inf f;};
 struct Divisors {
     Div a[2048];I first[11],last[11],n,k;
     void of(U r){
         n=1;k=0;a[0]={1,{}};
         factor(r,[&](I p,int e){
-            insist(k<11);I m=n,pow=1;first[k]=m;
+            insist(k<11);I m=n;DivKey pow=1;first[k]=m;
             for(int z=1;z<=e;z++){
                 pow*=p;insist(n+m<=2048);
                 for(I i=0;i<m;i++){auto f=a[i].f;f.use(p);a[n++]={a[i].d*pow,f};}
@@ -141,7 +158,7 @@ struct Row{
         j=binof(p);U t=gcd(h,g);
         a=h/t;b=g/t;H=max(h,g);m=strip(h,q);n=strip(g,q);x=gcd(m,n);
         r=(m/x)*n;f=inflation(r);
-        insist(f.z<=20&&H<(1ULL<<35));
+        insist(f.z<=20&&H<(1ULL<<37));
         T value=(T(ONE)<<f.z)/(H*f.v);
         insist(value>0&&value<UINT64_MAX);w=U(value);
     }
@@ -161,8 +178,14 @@ struct Rate{
 inline U first_weight(const Row &x,const Rate &r,U u,U v,Inf common) {
     T top=min(T(u)*r.a,T(v)*r.b);
     T bot=T(r.den)*x.H;
-    insist(top>0&&top<=bot&&top<=(~T(0)>>W));
-    T t=(top<<W)/bot;
+    insist(top>0&&top<=bot);
+    T t;
+    if(top<=(~T(0)>>W)) t=(top<<W)/bot;
+    else {
+        insist(bot<(T(1)<<74));
+        T z=top<<48;
+        t=((z/bot)<<10)+(((z%bot)<<10)/bot);
+    }
     insist(x.f.z>=common.z&&x.f.v%common.v==0);
     // floor S*min(...)/H, then floor inflation quotient. Upper is not necessarily +1.
     return U(t);
@@ -198,7 +221,7 @@ struct Mass {
         }
     }
 };
-struct Slot{I d=0,id=0,idx=0;};
+struct Slot{DivKey d=0;I id=0,idx=0;};
 struct Group{I pos,n;};
 struct Worker{
     Table tab;
@@ -209,10 +232,18 @@ struct Worker{
     Divisors divs;
     Mass scratch[2048];
     I id=0,used=0,mask=0;
-    Worker():slots(SMALL+(1u<<20)),mask((1u<<20)-1){}
-    Slot& slot(I d){
+    Worker():slots(SMALL+(1u<<slotbits)),mask((1u<<slotbits)-1){
+#ifdef BRIDGE_PRICE
+        mass.reserve((mask+1)*3/4);
+#endif
+    }
+    Slot& slot(DivKey d){
         if(d<SMALL)return slots[d];
+#ifdef BRIDGE_PRICE
+        I i=(d*0x9e3779b97f4a7c15ULL)>>(64-slotbits);
+#else
         I i=(d*0x9e3779b9u)>>12;
+#endif
         while(slots[SMALL+i].id==id&&slots[SMALL+i].d!=d)i=(i+1)&mask;
         return slots[SMALL+i];
     }
@@ -222,7 +253,7 @@ struct Worker{
         for(I i=start;i<end;i++){
             auto&r=v[i];divs.of(r.x);
             for(I j=0;j<divs.n;j++){
-                I d=divs.a[j].d;auto &s=slot(d);
+                DivKey d=divs.a[j].d;auto &s=slot(d);
                 if(s.id!=id){
                     insist(used<(mask+1)*3/4);
                     s={d,id,used++};
@@ -296,13 +327,17 @@ struct Worker{
             auto &x=v[i];tab.direct+=i-first+1;
             for(I j=first;j<=i;j++){
                 auto &y=v[j];Rate r(x,y);
-                auto z=coeff(x,r,gcd(x.m,y.m),gcd(x.n,y.n),inflation(gcd(x.r,y.r)));
+                U d=gcd(x.r,y.r);
+                U a=x.m==x.r&&y.m==y.r?d:gcd(x.m,y.m);
+                U b=x.n==x.r&&y.n==y.r?d:gcd(x.n,y.n);
+                auto z=coeff(x,r,a,b,inflation(d));
                 record(tab.cell[k][min(x.j,y.j)][max(x.j,y.j)][r.cat],z,y.w,1,i==j?1:2);
             }
         }
     }
 };
 static double now() {return omp_get_wtime();}
+#ifndef BRIDGE_PRICE
 int main(int argc,char **argv){
     if(argc!=8)throw invalid_argument("sorted.bin lo hi origin cut split threads");
     lower=stoull(argv[2]);upper=stoull(argv[3]);origin=stoi(argv[4]);
@@ -340,3 +375,57 @@ int main(int argc,char **argv){
     rusage r{};getrusage(RUSAGE_SELF,&r);
     cerr<<"wall "<<now()-start<<" peak KiB "<<r.ru_maxrss<<"\n";
 }
+#else
+// Replay here: bash code/price.sh 32 0 3 3 22
+int main(int argc,char**argv){
+    if(argc!=6&&argc!=8&&argc!=9)throw invalid_argument("blocks first_slice last_excluded threads slotbits [upper cut [prefix]]");
+    int blocks=stoi(argv[1]),s=stoi(argv[2]),last=stoi(argv[3]),threads=stoi(argv[4]);
+    slotbits=stoi(argv[5]);cut=16;origin=23;split=2;
+    insist(blocks>=1&&blocks<=128&&threads>=1&&threads<=4&&slotbits>=17&&slotbits<=23);
+    insist(slotbits<23||threads<=3);
+    rlimit lim{6840ull<<20,6840ull<<20};insist(!setrlimit(RLIMIT_AS,&lim));
+    double start=now();
+    packed::Blocks data(blocks,argc==9?argv[8]:".work/p");
+    lower=10000000;upper=data.limit;
+    if(argc>=8){upper=stoull(argv[6]);cut=stoi(argv[7]);insist(upper>lower&&upper<=data.limit&&cut>=1);}
+    build();
+    vector<Worker> wk(threads);
+    vector<Label> rows;vector<I> ptr;
+    U num=0,peak=0,rounds=0;
+    constexpr I threshold=3800000;
+    rows.reserve(5500000);ptr.reserve(threshold+2);
+    auto flush=[&](){
+        if(rows.empty())return;
+        rounds+=ptr.size();ptr.push_back(rows.size());
+        long end=long(ptr.size())-1;
+        int chunk=end>100000?256:end>512?16:1;
+        #pragma omp parallel for schedule(dynamic,chunk) num_threads(threads)
+        for(long i=0;i<end;i++)
+            wk[omp_get_thread_num()].round(rows.data()+ptr[i],rows.data()+ptr[i+1]);
+        num+=rows.size();
+        cerr<<num<<" labels, last q "<<rows.back().q<<", "<<now()-start<<" s\n";
+        ptr.clear();rows.clear();
+    };
+    U lastq=0,current=0;
+    U count=data.range(s,last,[&](int,const packed::Entry& e){
+        auto [q,p,a,b]=e;
+        if(p>upper)return;
+        if(q!=lastq){
+            if(rows.size()>=threshold)flush();
+            ptr.push_back(rows.size());current=0;lastq=q;
+        }
+        peak=max(peak,++current);
+        insist(current<=1600000&&rows.size()<rows.capacity());
+        insist((p/2)%a==0&&(p/2)%b==0);
+        rows.push_back({p,q,p/2/a,p/2/b});
+    });
+    flush();insist(upper<data.limit||num==count);
+    Table out;
+    size_t maxused=0;
+    for(auto& w:wk){out.merge(w.tab);maxused=max(maxused,w.mass.size());}
+    out.print();
+    rusage r{};getrusage(RUSAGE_SELF,&r);
+    cerr<<"blocks "<<blocks<<" slices ["<<s<<","<<last<<") rounds "<<rounds<<" peak "<<peak
+        <<" largest table "<<maxused<<" wall "<<now()-start<<" peak KiB "<<r.ru_maxrss<<"\n";
+}
+#endif
