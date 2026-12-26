@@ -739,3 +739,39 @@ Inputs still missing for the target: 聚集的可证算术控制。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 独立抽样测与 (170) 的差，并在小 top 上穷举验证。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-42
+Lane / sub-task / target: A / 大 k 投影加价 / N-COND
+Headline (one sentence): 所有 D>300001 标签的投影价格可取 min(D/H,max(1,2.53(k/√D)^(2/3)))。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): UNIFORM (172)–(173)，d|r 同时成立的两个上界。
+Hypotheses / conditions (verbatim): 惰性素数 p>5，D=[h,g]>300001，k=D/(h,g)，固定 parity 和目标，含零。无 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-25、33、39，基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P26。
+Proof location (section numbers of this report): UNIFORM.md §4。
+Most fragile step: x^(2/3)>6 时回到未合并的多陪集界。不把 (167) 中的 x² 直接放大。
+Numerical checks done (what, code location, result): code/native.py 检验端点与 126 个三次根、7 颗真素数的 56 个投影，含 4 颗处于大值支。
+What this does NOT show: 不能代替对同一个 D 的重数估计。
+Inputs still missing for the target: 加价后共同约数质量的上偏差。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 按小 top 完整计量，保留 C>1 标签。
+=== END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-43
+Lane / sub-task / target: A / 桥段光滑共同阶 / N-COND
+Headline (one sentence): 在 2^38 后对 q≤31、D<2^54、C≤127 的真素数完整计费，原历史范数 <.000356423。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): NATIVE (174)–(175) 及 §3 第一张表。任一有限子集、固定 parity 与逐素数固定 targets，在全体历史下皆适用。
+Hypotheses / conditions (verbatim): 取 (38,54,127,3,31)，原 schedule C。无需 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-33、40 的有限代数、42，746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P209 (W2) 和 fibrekit。
+Proof location (section numbers of this report): NATIVE.md §§1–3。
+Most fragile step: 每个 ℓ|D 选一轴证明每个素因子上存在足够的阶，最后再由 p<(D+1)^2 确认素性。
+Numerical checks done (what, code location, result): code/native.sh 及 code/native.py。241318118 个候选、476926 颗入选，收费超过 1 的有 94 颗。独立核 24 行 1802 个低位格。
+What this does NOT show: 正偏差下界只对算术价格，不对实际概率。未含大 C 和 D 余项。
+Inputs still missing for the target: 更大的 top 与剩余重数。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 把这一有限面板纳入按轮比较。
+=== END CARD ===
