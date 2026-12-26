@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 196 个主定理条目，连同实例共检查 283 个不同声明。
+共 201 个主定理条目，连同实例共检查 289 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -3020,6 +3020,79 @@ AC.Small.sparse_window : AC.Limit.windowOn AC.Small.twoPoints 2 = 1 / 2 ∧
 共用前文实例 `AC.Small.profinite120`。
 
 共用前文实例 `AC.Small.sparse_window`。
+
+## F8 · `AC.Limit.finite_pos_project`
+
+```text
+#print axioms AC.Limit.finite_pos_project
+'AC.Limit.finite_pos_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 全输出为正，投影到模 24、15 仍为正。−70 的前两级剩余类为 50、2。未声称存在真实有限零值或全称 POS 的实例。
+
+共用前文实例 `AC.Small.profinite120`。
+
+[`AC.Small.project120`](A303656lean/PersistenceExample.lean#L12)
+
+```text
+AC.Small.project120 : (AC.Limit.proj 120) (AC.Limit.embed (-70)) = 50 ∧
+  (AC.Limit.proj 24) (AC.Limit.embed (-70)) = 2 ∧
+    (∀ (x : AC.Limit.Zhat), 0 < AC.Limit.finite 24 x) ∧ ∀ (x : AC.Limit.Zhat), 0 < AC.Limit.finite 15 x
+#print axioms AC.Small.project120
+'AC.Small.project120' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Limit.finite_zero_lift`
+
+```text
+#print axioms AC.Limit.finite_zero_lift
+'AC.Limit.finite_zero_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 全输出为正，投影到模 24、15 仍为正。−70 的前两级剩余类为 50、2。未声称存在真实有限零值或全称 POS 的实例。
+
+共用前文实例 `AC.Small.profinite120`。
+
+共用前文实例 `AC.Small.project120`。
+
+## F8 · `AC.Limit.finite_zero_limit`
+
+```text
+#print axioms AC.Limit.finite_zero_limit
+'AC.Limit.finite_zero_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 全输出为正，投影到模 24、15 仍为正。−70 的前两级剩余类为 50、2。未声称存在真实有限零值或全称 POS 的实例。
+
+共用前文实例 `AC.Small.profinite120`。
+
+共用前文实例 `AC.Small.project120`。
+
+## F8 · `AC.Limit.POS_implies_LP`
+
+```text
+#print axioms AC.Limit.POS_implies_LP
+'AC.Limit.POS_implies_LP' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 全输出为正，投影到模 24、15 仍为正。−70 的前两级剩余类为 50、2。未声称存在真实有限零值或全称 POS 的实例。
+
+共用前文实例 `AC.Small.profinite120`。
+
+共用前文实例 `AC.Small.project120`。
+
+## F8 · `AC.Limit.zeroLaw_iff`
+
+```text
+#print axioms AC.Limit.zeroLaw_iff
+'AC.Limit.zeroLaw_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 全输出为正，投影到模 24、15 仍为正。−70 的前两级剩余类为 50、2。未声称存在真实有限零值或全称 POS 的实例。
+
+共用前文实例 `AC.Small.profinite120`。
+
+共用前文实例 `AC.Small.project120`。
 
 ## F4 · fibrekit 逐项核对
 

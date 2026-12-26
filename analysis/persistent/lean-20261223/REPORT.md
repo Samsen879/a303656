@@ -1,4 +1,4 @@
-F1–F7 全部完成。F8 已写出 A2、V 的陈述，在零集等式、V 和 (N) 的前提下证明了例外集密度为零。
+F1–F7 全部完成。F8 已证明 POS ⇒ LP，反向与自然密度合成仍有显式前提。
 
 ## 已形式化的定理
 
@@ -56,9 +56,10 @@ F1–F7 全部完成。F8 已写出 A2、V 的陈述，在零集等式、V 和 (
 |`AC.IntCRT.unique_class`、`AC.IntCRT.obstruction_iff`、`AC.IntCRT.integer_point`、`AC.IntCRT.integer_CRT_for`|R4 L16，整数 CRT 的单点及选定指数集合版本|
 |`AC.IntCRT.integer_CRT`、`AC.IntCRT.genuine_integer_CRT`|R4 L16，DOSSIER L26–30、L56|
 |`AC.Small.F120` 与 `AC.Small.raw120` 的独立重放|ACP model.py L22–48、L59–99，数值见 AUDIT.md|
-|`AC.Limit.cylinder_mass`、`AC.Limit.proj_integral`、`AC.Small.profinite120`|R1 L9 及 dossier L46–48，有限投影与 q=120 检验|
-|`AC.Limit.LP_iff_null`、`AC.Limit.POS_iff_LP`|R1 L9，后者显式以 ZeroLaw 为假设|
-|`AC.Limit.density_of_windows`、`AC.Limit.V_density`、`AC.Limit.chain`|R2 L17–21、dossier L46–54，V 和合成均为条件式|
+|`AC.Limit.cylinder_mass`、`AC.Limit.proj_integral`、`AC.Small.profinite120`|R2 L9 及 dossier L46–48，有限投影与 q=120 检验|
+|`AC.Limit.LP_iff_null`、`AC.Limit.POS_iff_LP`|R2 L9，后者显式以 ZeroLaw 为假设|
+|`AC.Limit.density_of_windows`、`AC.Limit.V_density`、`AC.Limit.chain`|R1 L17–21、dossier L46–54，V 和合成均为条件式|
+|`AC.Limit.finite_pos_project`、`AC.Limit.finite_zero_lift`、`AC.Limit.finite_zero_limit`、`AC.Limit.POS_implies_LP`、`AC.Limit.zeroLaw_iff`|R2 L9，有限零见证蕴含极限零，且 POS 蕴含 LP|
 
 ## FINDINGS
 
@@ -84,4 +85,4 @@ F8 中 A2 的 L² 收敛和零集等式、V 的算术估计均未证。A2、V �
 
 ## 唯一最好的下一步
 
-对 A2 先验证有限零柱集上的极限为零，分离 POS ⇒ LP 的无条件方向。
+证明 V 在闭区间 [X,2X] 上的有限投影平均极限，继续分离所需的解析输入。

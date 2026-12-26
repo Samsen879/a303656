@@ -1,4 +1,4 @@
-F1–F7 DONE。F8 已证有限投影与条件合成。整库编译进行中。
+F1–F7 DONE。F8 已证有限零集包含与 POS ⇒ LP。整库编译进行中。
 
 |目标|状态|主定理|
 |---|---|---|
@@ -9,4 +9,4 @@ F1–F7 DONE。F8 已证有限投影与条件合成。整库编译进行中。
 |F5|DONE|AC.dcrit_phi、AC.dcrit、AC.dcrit_period、AC.extension12、AC.extension14、AC.from_tail|
 |F6|DONE|AC.Energy.T_iff_equal、AC.Positive.plus_implies_T、AC.Ratio.E6、AC.Ratio.T_iff_ratio、AC.Ratio.Y3_finite、AC.Ratio.Y4_finite、AC.Ratio.Y5_panel、AC.Ratio.via_array|
 |F7|DONE|AC.Local.L2_two、AC.Local.beta_inert、AC.Local.L2_three、AC.Local.L2_truncate、AC.Local.L2_truncate_pos、AC.Local.P1、AC.Local.N_implies_LP、AC.IntCRT.genuine_integer_CRT|
-|F8|PARTIAL（0 sorry，A2 与 V 本体未证）|AC.Limit.A2、AC.Limit.V（命题定义），AC.Limit.proj_integral、AC.Limit.POS_iff_LP、AC.Limit.chain|
+|F8|PARTIAL（0 sorry，A2 与 V 本体未证）|AC.Limit.A2、AC.Limit.V（命题定义），AC.Limit.finite_zero_limit、AC.Limit.POS_implies_LP、AC.Limit.chain|

@@ -2518,5 +2518,75 @@
       "Small.sparse_window"
     ],
     "test": "分别验证非空活跃面板的全输出正性、有限柱集和任意集合的窗口推导。这不是三项全称前提同时成立的实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.finite_pos_project",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "原文有限零集方向的等价逆否形式。对任意整除关系，把同一个输出在大模数上的正性投影到小模数，逐个素幂降低两平方见证的精度。",
+    "examples": [
+      "Small.profinite120",
+      "Small.project120"
+    ],
+    "test": "模 120 全输出为正，投影到模 24、15 仍为正。−70 的前两级剩余类为 50、2。未声称存在真实有限零值或全称 POS 的实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.finite_zero_lift",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "无条件的有限层零值传播。它是正性投影的逆否推论，使用真实 f_q 的非负性。",
+    "examples": [
+      "Small.profinite120",
+      "Small.project120"
+    ],
+    "test": "模 120 全输出为正，投影到模 24、15 仍为正。−70 的前两级剩余类为 50、2。未声称存在真实有限零值或全称 POS 的实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.finite_zero_limit",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "A2 的一个方向加强到点态包含。每个零柱集上，从某一阶乘起所有更深层严格等于零，因此不以几乎处处收敛为前提。",
+    "examples": [
+      "Small.profinite120",
+      "Small.project120"
+    ],
+    "test": "模 120 全输出为正，投影到模 24、15 仍为正。−70 的前两级剩余类为 50、2。未声称存在真实有限零值或全称 POS 的实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.POS_implies_LP",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "A2 的一个方向。对本文定义的阶乘极限代表，无需假定收敛或零集等式。",
+    "examples": [
+      "Small.profinite120",
+      "Small.project120"
+    ],
+    "test": "模 120 全输出为正，投影到模 24、15 仍为正。−70 的前两级剩余类为 50、2。未声称存在真实有限零值或全称 POS 的实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.zeroLaw_iff",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "与 ZeroLaw 等价。用已证的点态包含，剩下的目标恰为没有有限零见证而极限为零的集合是零测集。",
+    "examples": [
+      "Small.profinite120",
+      "Small.project120"
+    ],
+    "test": "模 120 全输出为正，投影到模 24、15 仍为正。−70 的前两级剩余类为 50、2。未声称存在真实有限零值或全称 POS 的实例。"
   }
 ]

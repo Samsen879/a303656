@@ -295,3 +295,8 @@
 - 16:51　Persistence 单文件预检退出码 1。
 - 16:51　Persistence 单文件预检退出码 0。
 - 16:54　F8 初步结果。lake build 6649 jobs，196 条定理及 283 个传递公理列表全量通过。完成相容剩余类、Haar 归一化、有限积分和条件链。
+- 12-26 16:55:10　Lean 单文件核验 `Persistence.lean` 通过。
+- 12-26 16:55:30　Lean 单文件核验 `PersistenceExample.lean` 通过。
+- 16:56　Periodic 单文件预检退出码 1。
+- 16:56　F8 证明 POS ⇒ LP 与剩余零集条件。201 条定理，289 个声明通过审计。纠正 REPORT.md 中 R1、R2 卡号，STATEMENTS.md 原引用已正确。
+- 16:56　Periodic 单文件预检退出码 1。

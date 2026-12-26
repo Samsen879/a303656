@@ -123,3 +123,5 @@ public import A303656lean.PosLP
 public import A303656lean.Windows
 public import A303656lean.Cylinder
 public import A303656lean.LimitExample
+public import A303656lean.Persistence
+public import A303656lean.PersistenceExample
