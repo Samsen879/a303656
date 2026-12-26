@@ -1579,3 +1579,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 核清为何这组反例需要按真实最大价收费。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-80
+Lane / sub-task / target: A / (iii)(N) / 同轮短方向上的单位投影 / P196 与 (N)
+Headline (one sentence): 短方向的全部单位标量迫使单窗内同阶补点的裸行价发散，解释真实最大价的作用。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): 全盖要求 (RE1)，从而 (RE2)。在 (X,2X]，原生或满足 (LQ1) 时，行价和下界为 (RE3)。h=g 的补点若每颗至多用常数个点，其未乘 I、κ 的行价和至少为常数乘 log X/log log X。P76 在同一批标签上由此区分真实最大价和行价。
+Hypotheses / conditions (verbatim): 一份固定目标，零线加指定点。2R²<D，零线 λ>R，RE3 用 log(2X)≥48。只给一窗，不假定任意跨窗盖能切成一窗。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-62、66、76，P-NTAIL-33，R01/S1 §§3–5。
+Proof location (section numbers of this report): RAY_ENERGY.md §§1–4。
+Most fragile step: 单位标量计数需在两坐标恢复真实 parity。共同低位 gcd 必须分两轴控制，异长损失 A 可能取等。
+Numerical checks done (what, code location, result): code/ray_energy.py，共 67373 个周期对、8582 个原生投影格、507604 个同轮格。RADIUS 的 257² 测试在 (RE1) 取等。
+What this does NOT show: 未断言所有 1/H 无放大判据都充分。非零目标点数大或两轴不平衡时有损失。
+Inputs still missing for the target: 逐方向相加的测试仍要求 D 跨过 P196 型门槛。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 与真实最大价的反例分开，归入误判边界。
+=== END CARD ===
+```
