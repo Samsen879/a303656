@@ -239,3 +239,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 据 (A5) 检查高位集中量。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-13
+Lane / sub-task / target: A / P196 测试的光滑指数 / P196 与 (N)
+Headline (one sentence): 在 P193 的同一参数范围，每个非例外单位类已有正比例的 .399 光滑素数窗。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): 若 p−1 的所有素数幂都要求 ≤X^.399，则 (X,2X] 单位类 a₀ mod 4d 内至少有 10^(−4)X/(φ(4d) log X) 个这样的素数。常数有效。
+Hypotheses / conditions (verbatim): Q≥10^8 整数，X 正整数，Q^8≤log X≤Q^12，d≤exp(Q/100) 奇正整数，P193 的同一个 f(Q) 不整除 d，gcd(a₀,4d)=1。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P193 (P1)，P194 §2 的分段本原字符估计，WINDOWS (A4)，P195 (P9) 及高次幂上界，GROWTH §2。
+Proof location (section numbers of this report): NARROW.md §§1–6。
+Most fragile step: 平均两个不同素数的积须按导子收集。内层素数也要限在 .399 内，负的小因子修正须按 w+v≤α 截断。
+Numerical checks done (what, code location, result): code/shifted.py 两个外向积分上界，差 >.00024；175500 个 CRT 组合、258 个临界模式、六窗真光滑计数和逐因子诊断。
+What this does NOT show: 不是文献最小指数声明，未给光滑窗上的任何无条件大阶密度一幂提升。
+Inputs still missing for the target: 须将更小窗代回具体账目。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 逐项重算必要指数及高阶矩阈值。
+=== END CARD ===
+```
