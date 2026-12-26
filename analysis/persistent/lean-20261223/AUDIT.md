@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 27 个主定理条目，连同实例共检查 35 个不同声明。
+共 38 个主定理条目，连同实例共检查 51 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -387,3 +387,223 @@ AC.Small.inertExamples : (AC.Small.p7.h = 3 ∧ AC.Small.p7.g = 3) ∧
 p=7、c=(0,1)、a=b=2 时值为零。
 
 共用前文实例 `AC.Small.inertExamples`。
+
+## F4 · `AC.IP.fibre_nat`
+
+```text
+#print axioms AC.IP.fibre_nat
+'AC.IP.fibre_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=7、c=(0,1)、z=0 时三点 (0,1)、(1,0)、(2,2) 都在纤维中，(0,0) 不在。第 0 行在自然数中恰为 b≡1 (mod 3)。
+
+[`AC.Small.seven_line`](A303656lean/FibreExample.lean#L38)
+
+```text
+AC.Small.seven_line : AC.Small.p7.fibre (0, 1) 0 (0, 1) ∧
+  AC.Small.p7.fibre (0, 1) 0 (1, 0) ∧
+    AC.Small.p7.fibre (0, 1) 0 (2, 2) ∧
+      ¬AC.Small.p7.fibre (0, 1) 0 (0, 0) ∧
+        (∀ (a : ZMod AC.Small.p7.grid.h) (b b' : ZMod AC.Small.p7.grid.g),
+            AC.Small.p7.fibre (0, 1) 0 (a, b) → AC.Small.p7.fibre (0, 1) 0 (a, b') → b = b') ∧
+          ∀ (b : ℕ), AC.value 7 (0, 1) 0 b = 0 ↔ ↑b = 1
+#print axioms AC.Small.seven_line
+'AC.Small.seven_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F4 · `AC.IP.partition`
+
+```text
+#print axioms AC.IP.partition
+'AC.IP.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=7、c=(0,1)、z=0 时三点 (0,1)、(1,0)、(2,2) 都在纤维中，(0,0) 不在。第 0 行在自然数中恰为 b≡1 (mod 3)。
+
+共用前文实例 `AC.Small.seven_line`。
+
+## F4 · `AC.IP.row_formula`
+
+```text
+#print axioms AC.IP.row_formula
+'AC.IP.row_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=7、c=(0,1)、z=0 时三点 (0,1)、(1,0)、(2,2) 都在纤维中，(0,0) 不在。第 0 行在自然数中恰为 b≡1 (mod 3)。
+
+共用前文实例 `AC.Small.seven_line`。
+
+## F4 · `AC.IP.fibre_matching`
+
+```text
+#print axioms AC.IP.fibre_matching
+'AC.IP.fibre_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=7、c=(0,1)、z=0 时三点 (0,1)、(1,0)、(2,2) 都在纤维中，(0,0) 不在。第 0 行在自然数中恰为 b≡1 (mod 3)。
+
+共用前文实例 `AC.Small.seven_line`。
+
+## F4 · `AC.IP.row_class`
+
+```text
+#print axioms AC.IP.row_class
+'AC.IP.row_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=7、c=(0,1)、z=0 时三点 (0,1)、(1,0)、(2,2) 都在纤维中，(0,0) 不在。第 0 行在自然数中恰为 b≡1 (mod 3)。
+
+共用前文实例 `AC.Small.seven_line`。
+
+## F4 · `AC.IP.weight_eq`
+
+```text
+#print axioms AC.IP.weight_eq
+'AC.IP.weight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=7 下 c=(0,1) 的权重为 1/3，c=(0,0) 则为 2/9。
+
+[`AC.Small.seven_weight`](A303656lean/FibreExample.lean#L55)
+
+```text
+AC.Small.seven_weight : AC.Small.p7.omega (0, 1) 0 = 1 / 3 ∧
+  AC.Small.p7.weight (0, 1) = 1 / 3 ∧
+    AC.Small.p7.weight (0, 0) = 2 / 9 ∧ AC.Small.p7.weight (0, 1) = 1 / ↑AC.Small.p7.grid.H
+#print axioms AC.Small.seven_weight
+'AC.Small.seven_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F4 · `AC.IP.weight_bound`
+
+```text
+#print axioms AC.IP.weight_bound
+'AC.IP.weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+分别验证取等和严格不等的 parity class。
+
+共用前文实例 `AC.Small.seven_weight`。
+
+## F4 · `AC.IP.lifted_density`
+
+```text
+#print axioms AC.IP.lifted_density
+'AC.IP.lifted_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+将 3 × 3 环面的零目标整线提升到 15 × 15，概率仍为 1/3。
+
+[`AC.Small.seven_lift`](A303656lean/FibreExample.lean#L84)
+
+```text
+AC.Small.seven_lift : have M :=
+  { h := 15, g := 15, hpos := AC.Small.seven_lift._proof_1, gpos := AC.Small.seven_lift._proof_1 };
+∃ (h : AC.Small.p7.grid.Fits M),
+  AC.Small.p7.grid.size < M.size ∧ (AC.avg fun x => AC.bit (h.event (AC.Small.p7.fibre (0, 1) 0) x)) = 1 / 3
+#print axioms AC.Small.seven_lift
+'AC.Small.seven_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F4 · `AC.Grid.sliceCard_eq`
+
+```text
+#print axioms AC.Grid.sliceCard_eq
+'AC.Grid.sliceCard_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+3 × 3 切片枚举对实际纤维得到 3 个点。
+
+[`AC.Small.seven_trace`](A303656lean/FibreExample.lean#L71)
+
+```text
+AC.Small.seven_trace : (∀ (u : (AC.Small.p7.grid.low 3).Torus),
+    AC.Small.p7.N (0, 1) 0 3 u = min (AC.Small.p7.grid.primary 3).h (AC.Small.p7.grid.primary 3).g) ∧
+  (∀ (x : AC.Small.p7.grid.States), ⋯.tau AC.Small.k7 (AC.Small.p7.fibre (0, 1) 0) x = 1 / 3) ∧
+    AC.avg (⋯.tau AC.Small.k7 (AC.Small.p7.fibre (0, 1) 0)) = 1 / 3 ∧
+      (AC.avg fun x => AC.bit (⋯.event (AC.Small.p7.fibre (0, 1) 0) x)) = 1 / 3
+#print axioms AC.Small.seven_trace
+'AC.Small.seven_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[`AC.Small.seven_count`](A303656lean/FibreExample.lean#L65)
+
+```text
+AC.Small.seven_count : ∀ (u : (AC.Small.p7.grid.low 3).Torus), AC.Small.p7.N (0, 1) 0 3 u = 3
+#print axioms AC.Small.seven_count
+'AC.Small.seven_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F4 · `AC.IP.count_bound`
+
+```text
+#print axioms AC.IP.count_bound
+'AC.IP.count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+3 × 3 切片包含整线，计数恰为 min(3,3)。
+
+共用前文实例 `AC.Small.seven_trace`。
+
+共用前文实例 `AC.Small.seven_count`。
+
+## F4 · `AC.IP.trace_one`
+
+```text
+#print axioms AC.IP.trace_one
+'AC.IP.trace_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+7 的唯一轮在所有状态上的 trace 均为 1/3，均值亦为 1/3。
+
+共用前文实例 `AC.Small.seven_trace`。
+
+共用前文实例 `AC.Small.seven_count`。
+
+## F4 · fibrekit 逐项核对
+
+执行 `python3 -I -B code/compare.py --check`。程序调用 `lake env lean code/FibreEval.lean`，再逐行与 [fibrekit.py](../../wave4/tools/fibrekit.py#L111-L255) 独立计算的结果比较，缺行、多行、次序或数值不符均报错。
+
+Lean 通过 HasOrder 搜索正指数。其最小性等价式见 AC.hasOrder_iff，四组实际 orderOf 另有内核证明。表中逐点运行的 fibreOn、fibreSize、largest、sliceCard 正是正式定义的可执行部分。权重以精确整数分子、分母核对后另查 fibrekit.weight 的浮点结果。#eval 仅用于对照，不参与任何定理证明。
+
+Inert 在 [2, 3, 5, 7, 15, 19, 27, 31, 37, 43] 上全部一致。四个惰性素数的全部 400 个 (p,c,z) 点集、各自的基数与 11816 个 (p,c,z,ℓ,a₀,b₀) 切片均一致。ℓ 遍历全部支撑，逐项核对 m、n、s、t 和 N。
+
+|p|c|h, g|H|支撑|top|零目标点数|最大点数|w|核对点集数|核对切片数|
+|---|---|---|---|---|---|---|---|---|---|---|
+|7|00|3, 3|3|[3]|3|0|2|2/9|7|7|
+|7|01|3, 3|3|[3]|3|3|3|1/3|7|7|
+|7|10|3, 3|3|[3]|3|3|3|1/3|7|7|
+|7|11|3, 3|3|[3]|3|0|2|2/9|7|7|
+|19|00|9, 9|9|[3]|3|0|5|5/81|19|19|
+|19|01|9, 9|9|[3]|3|0|5|5/81|19|19|
+|19|10|9, 9|9|[3]|3|9|9|1/9|19|19|
+|19|11|9, 9|9|[3]|3|9|9|1/9|19|19|
+|31|00|15, 3|15|[3, 5]|5|0|3|1/15|31|434|
+|31|01|15, 3|15|[3, 5]|5|0|3|1/15|31|434|
+|31|10|15, 3|15|[3, 5]|5|3|3|1/15|31|434|
+|31|11|15, 3|15|[3, 5]|5|3|3|1/15|31|434|
+|43|00|21, 21|21|[3, 7]|7|0|11|11/441|43|2494|
+|43|01|21, 21|21|[3, 7]|7|21|21|1/21|43|2494|
+|43|10|21, 21|21|[3, 7]|7|21|21|1/21|43|2494|
+|43|11|21, 21|21|[3, 7]|7|0|11|11/441|43|2494|
+
+按 z 从 0 到 p−1 排列的纤维基数如下。
+
+- 7 / 00　[0, 1, 1, 2, 1, 2, 2]
+- 7 / 01　[3, 1, 1, 1, 1, 1, 1]
+- 7 / 10　[3, 1, 1, 1, 1, 1, 1]
+- 7 / 11　[0, 2, 2, 1, 2, 1, 1]
+- 19 / 00　[0, 4, 5, 5, 4, 4, 4, 4, 5, 4, 5, 4, 5, 5, 5, 5, 4, 4, 5]
+- 19 / 01　[0, 4, 5, 5, 4, 4, 4, 4, 5, 4, 5, 4, 5, 5, 5, 5, 4, 4, 5]
+- 19 / 10　[9, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+- 19 / 11　[9, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+- 31 / 00　[0, 1, 3, 2, 1, 1, 2, 1, 2, 2, 3, 1, 2, 2, 2, 2, 0, 1, 0, 3, 1, 2, 1, 1, 1, 1, 2, 1, 0, 2, 2]
+- 31 / 01　[0, 1, 3, 2, 1, 1, 2, 1, 2, 2, 3, 1, 2, 2, 2, 2, 0, 1, 0, 3, 1, 2, 1, 1, 1, 1, 2, 1, 0, 2, 2]
+- 31 / 10　[3, 1, 0, 1, 2, 1, 1, 2, 1, 1, 0, 2, 1, 1, 1, 1, 3, 2, 3, 0, 2, 1, 2, 2, 2, 1, 1, 2, 3, 1, 1]
+- 31 / 11　[3, 1, 0, 1, 2, 1, 1, 2, 1, 1, 0, 2, 1, 1, 1, 1, 3, 2, 3, 0, 2, 1, 2, 2, 2, 1, 1, 2, 3, 1, 1]
+- 43 / 00　[0, 10, 11, 11, 10, 11, 10, 11, 11, 10, 10, 10, 11, 10, 10, 10, 10, 10, 11, 11, 11, 10, 11, 10, 10, 10, 11, 11, 11, 11, 11, 10, 11, 11, 11, 10, 10, 11, 10, 11, 10, 10, 11]
+- 43 / 01　[21, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]
+- 43 / 10　[21, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]
+- 43 / 11　[0, 11, 10, 10, 11, 10, 11, 10, 10, 11, 11, 11, 10, 11, 11, 11, 11, 11, 10, 10, 10, 11, 10, 11, 11, 11, 10, 10, 10, 10, 10, 11, 10, 10, 10, 11, 11, 10, 11, 10, 11, 11, 10]
+
+实际点集示例为 p=7、c=01、z=0 的 [(0, 1), (1, 0), (2, 2)]。p=31 在 ℓ=5 的第二条轴长度为 1。p=43 在 ℓ=7 时低位环面为 3 × 3。

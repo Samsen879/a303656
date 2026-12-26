@@ -69,3 +69,13 @@
 - 12-26 14:23:41　Lean 单文件核验 `SmallPrimes.lean` 未通过（2 处），L38:4: error: Type mismatch: After simplification, term。
 - 12-26 14:23:48　Lean 单文件核验 `SmallPrimes.lean` 通过。
 - 14:24　指定分支已收到 F3 a68984dce。F4 首批构建成功。阶的最小性在四个小素数上直接用 decide 逐指数验证，另有 v₂、奇数部分和支撑的通用证明。后台 CRT 模块批次通过，最高 PSS 2098 MiB。
+- 12-26 14:25:52　Lean 单文件核验 `Fibre.lean` 未通过（3 处），L33:42: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it d。
+- 12-26 14:26:06　Lean 单文件核验 `Fibre.lean` 通过。
+- 12-26 14:26:55　Lean 单文件核验 `Slice.lean` 通过。
+- 12-26 14:27:09　Lean 单文件核验 `Slice.lean` 通过。
+- 12-26 14:28:05　Lean 单文件核验 `FibreExample.lean` 未通过（1 处），L52:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 14:28:12　Lean 单文件核验 `FibreExample.lean` 通过。
+- 12-26 14:28:25　Lean 单文件核验 `FibreExample.lean` 未通过（1 处），L89:46: error: failed to synthesize。
+- 12-26 14:28:34　Lean 单文件核验 `FibreExample.lean` 通过。
+- 14:30　F4 有 38 个主定理条目通过。FibreEval 的首次直接运行产生 12246 行；加 module 后解释器找不到外部 Decidable 实现，恢复普通 import 调用。
+- 14:31　F4 的点集、基数、支撑、top、H、w 与全部支撑轮的切片逐项一致，400 个纤维、11816 个切片。公式 (1) 在 7 的整条线取等，3 × 3 到 15 × 15 的 lift 保持 1/3。38 个主定理、含实例 51 个声明通过传递公理审计。执行提交前构建与推送。

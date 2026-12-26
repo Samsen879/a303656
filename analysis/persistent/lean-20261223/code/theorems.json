@@ -332,5 +332,144 @@
       "Small.inertExamples"
     ],
     "test": "p=7、c=(0,1)、a=b=2 时值为零。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.fibre_nat",
+    "refs": [
+      "P:77-81",
+      "D:24-26"
+    ],
+    "comparison": "等价。fibre 是 ZMod h × ZMod g 上的谓词，fibre_nat 证明从任意自然数代表取模后所得的值不变。每个环面点都有自然数代表。",
+    "examples": [
+      "Small.seven_line"
+    ],
+    "test": "p=7、c=(0,1)、z=0 时三点 (0,1)、(1,0)、(2,2) 都在纤维中，(0,0) 不在。第 0 行在自然数中恰为 b≡1 (mod 3)。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.partition",
+    "refs": [
+      "P:79-81"
+    ],
+    "comparison": "等价。给定一对周期坐标，存在唯一的域元素 z 使其属于对应纤维。",
+    "examples": [
+      "Small.seven_line"
+    ],
+    "test": "p=7、c=(0,1)、z=0 时三点 (0,1)、(1,0)、(2,2) 都在纤维中，(0,0) 不在。第 0 行在自然数中恰为 b≡1 (mod 3)。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.row_formula",
+    "refs": [
+      "P:83-86"
+    ],
+    "comparison": "等价。分母 5^c₂ 在惰性素域中非零，直接在 ZMod p 上表述商。",
+    "examples": [
+      "Small.seven_line"
+    ],
+    "test": "p=7、c=(0,1)、z=0 时三点 (0,1)、(1,0)、(2,2) 都在纤维中，(0,0) 不在。第 0 行在自然数中恰为 b≡1 (mod 3)。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.fibre_matching",
+    "refs": [
+      "P:83-86",
+      "D:46"
+    ],
+    "comparison": "等价。Matching 的两个合取项分别要求在固定行、固定列上至多一解，包含零目标。",
+    "examples": [
+      "Small.seven_line"
+    ],
+    "test": "p=7、c=(0,1)、z=0 时三点 (0,1)、(1,0)、(2,2) 都在纤维中，(0,0) 不在。第 0 行在自然数中恰为 b≡1 (mod 3)。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.row_class",
+    "refs": [
+      "P:83-86"
+    ],
+    "comparison": "等价。完整周期上的行经取逆像给出自然数上的空行或单一同余类。每个同余类都有自然数代表，列的唯一性由 fibre_matching 的右半给出。",
+    "examples": [
+      "Small.seven_line"
+    ],
+    "test": "p=7、c=(0,1)、z=0 时三点 (0,1)、(1,0)、(2,2) 都在纤维中，(0,0) 不在。第 0 行在自然数中恰为 b≡1 (mod 3)。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.weight_eq",
+    "refs": [
+      "D:24-28",
+      "P:82"
+    ],
+    "comparison": "等价。左边是均匀测度对 z 的最大值，右边是可计算整数最大纤维基数除以原环面大小。",
+    "examples": [
+      "Small.seven_weight"
+    ],
+    "test": "p=7 下 c=(0,1) 的权重为 1/3，c=(0,0) 则为 2/9。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.weight_bound",
+    "refs": [
+      "P:81-86",
+      "T:23"
+    ],
+    "comparison": "等价。H 按两周期最大值定义，分母转换为实数。使用行列两边计数，无对目标的排除假设。",
+    "examples": [
+      "Small.seven_weight"
+    ],
+    "test": "分别验证取等和严格不等的 parity class。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.lifted_density",
+    "refs": [
+      "D:24-28"
+    ],
+    "comparison": "更强。对任意两轴分别被周期整除的正模数环境成立，也就适用于最小公倍数环境。",
+    "examples": [
+      "Small.seven_lift"
+    ],
+    "test": "将 3 × 3 环面的零目标整线提升到 15 × 15，概率仍为 1/3。"
+  },
+  {
+    "goal": "F4",
+    "name": "Grid.sliceCard_eq",
+    "refs": [
+      "D:30-39"
+    ],
+    "comparison": "更强。只要求两条轴的模数各为相应低位模数与枚举长度的乘积，对任意谓词成立。slicePoint 按 a₀+mi、b₀+nj 逐点枚举，沿轴用商和余数证明双射。",
+    "examples": [
+      "Small.seven_trace",
+      "Small.seven_count"
+    ],
+    "test": "3 × 3 切片枚举对实际纤维得到 3 个点。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.count_bound",
+    "refs": [
+      "D:30-46"
+    ],
+    "comparison": "更强。N 就是以 Fin s × Fin t 枚举的 sliceCard。对任意 k 和低位余数成立，特别适用于 top 轮。",
+    "examples": [
+      "Small.seven_trace",
+      "Small.seven_count"
+    ],
+    "test": "3 × 3 切片包含整线，计数恰为 min(3,3)。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.trace_one",
+    "refs": [
+      "D:35-46"
+    ],
+    "comparison": "更强。式 (1) 的逐点等式、Haar 平均和逐点上界合并成一个合取式，对任何容纳本周期的环境和任意实际轮成立。前缀用全空间的 lift 表示，在 top 轮由 Fits.trace_dep 保证只读低位。",
+    "examples": [
+      "Small.seven_trace",
+      "Small.seven_count"
+    ],
+    "test": "7 的唯一轮在所有状态上的 trace 均为 1/3，均值亦为 1/3。"
   }
 ]

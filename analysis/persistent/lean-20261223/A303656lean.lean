@@ -19,3 +19,6 @@ public import A303656lean.Panel
 public import A303656lean.PairExample
 public import A303656lean.Inert
 public import A303656lean.SmallPrimes
+public import A303656lean.Fibre
+public import A303656lean.Slice
+public import A303656lean.FibreExample

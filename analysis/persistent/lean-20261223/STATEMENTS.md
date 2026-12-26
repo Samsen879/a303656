@@ -1097,3 +1097,361 @@ AC.value_exp : ∀ (n : ℕ) (c : AC.Parity) (a b : ℕ), AC.value n c a b = 3 ^
 更强。对每个自然数模数以及两非负坐标成立；在惰性素数上专门给出 parity class 的指数等式。
 
 实例见 `AC.Small.inertExamples`。
+
+## F4 · `AC.IP.fibre_nat`
+
+[`A303656lean/Fibre.lean` L38](A303656lean/Fibre.lean#L38)
+
+```lean
+theorem fibre_nat (a b : ℕ) :
+    p.fibre c z (a, b) ↔ value p.val c a b = z
+```
+
+```text
+AC.IP.fibre_nat : ∀ (p : AC.IP) (c : AC.Parity) (z : ZMod ↑p) (a b : ℕ), p.fibre c z (↑a, ↑b) ↔ AC.value (↑p) c a b = z
+```
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L77–81](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L77-L81)
+
+~~~~text
+- **Parity class** `c = (c1, c2) ∈ {0,1}²`: the exponents are `α = c1 + 2a` and
+  `β = c2 + 2b`.
+- **Fibre:** `F_p^c(z) = {(a, b) ∈ Z/h3 × Z/h5 : 3^{c1}·9^a + 5^{c2}·25^b ≡ z (mod p)}`,
+  read as a periodic subset of `Z²` (or of `Ẑ²`). For fixed `p` and `c`, the
+  fibres over `z ∈ F_p` partition the class.
+~~~~
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L24–26](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L24-L26)
+
+~~~~text
+$$
+F_p=\{(a,b):3^{c_1}9^a+5^{c_2}25^b=z_p\bmod p\},\quad
+\omega_p=\mu(F_p),\qquad w_p=w_p^c=\max_{v\in\mathbb F_p}\mu(F_p^c(v)).
+~~~~
+
+等价。fibre 是 ZMod h × ZMod g 上的谓词，fibre_nat 证明从任意自然数代表取模后所得的值不变。每个环面点都有自然数代表。
+
+实例见 `AC.Small.seven_line`。
+
+## F4 · `AC.IP.partition`
+
+[`A303656lean/Fibre.lean` L35](A303656lean/Fibre.lean#L35)
+
+```lean
+theorem partition (x : p.grid.Torus) : ∃! y, p.fibre c y x
+```
+
+```text
+AC.IP.partition : ∀ (p : AC.IP) (c : AC.Parity) (x : p.grid.Torus), ∃! y, p.fibre c y x
+```
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L79–81](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L79-L81)
+
+~~~~text
+- **Fibre:** `F_p^c(z) = {(a, b) ∈ Z/h3 × Z/h5 : 3^{c1}·9^a + 5^{c2}·25^b ≡ z (mod p)}`,
+  read as a periodic subset of `Z²` (or of `Ẑ²`). For fixed `p` and `c`, the
+  fibres over `z ∈ F_p` partition the class.
+~~~~
+
+等价。给定一对周期坐标，存在唯一的域元素 z 使其属于对应纤维。
+
+实例见 `AC.Small.seven_line`。
+
+## F4 · `AC.IP.row_formula`
+
+[`A303656lean/Fibre.lean` L46](A303656lean/Fibre.lean#L46)
+
+```lean
+theorem row_formula (a : ZMod p.grid.h) (b : ZMod p.grid.g) :
+    p.fibre c z (a,b) ↔
+      (25 : ZMod p.val) ^ b.val = (z - 3 ^ c.1.val * 9 ^ a.val) / 5 ^ c.2.val
+```
+
+```text
+AC.IP.row_formula : ∀ (p : AC.IP) (c : AC.Parity) (z : ZMod ↑p) (a : ZMod p.grid.h) (b : ZMod p.grid.g),
+  p.fibre c z (a, b) ↔ 25 ^ b.val = (z - 3 ^ ↑c.1 * 9 ^ a.val) / 5 ^ ↑c.2
+```
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L83–86](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L83-L86)
+
+~~~~text
+- **Row structure.** In row `a`, the fibre is either empty or exactly one
+  residue class `b ≡ β_p(a) (mod h5(p))`, where
+  `25^{β_p(a)} ≡ (z − 3^{c1}9^a)/5^{c2}`. Symmetrically, each column holds at
+  most one class mod `h3(p)`.
+~~~~
+
+等价。分母 5^c₂ 在惰性素域中非零，直接在 ZMod p 上表述商。
+
+实例见 `AC.Small.seven_line`。
+
+## F4 · `AC.IP.fibre_matching`
+
+[`A303656lean/Fibre.lean` L64](A303656lean/Fibre.lean#L64)
+
+```lean
+theorem fibre_matching : Matching (p.fibre c z)
+```
+
+```text
+AC.IP.fibre_matching : ∀ (p : AC.IP) (c : AC.Parity) (z : ZMod ↑p), AC.Matching (p.fibre c z)
+```
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L83–86](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L83-L86)
+
+~~~~text
+- **Row structure.** In row `a`, the fibre is either empty or exactly one
+  residue class `b ≡ β_p(a) (mod h5(p))`, where
+  `25^{β_p(a)} ≡ (z − 3^{c1}9^a)/5^{c2}`. Symmetrically, each column holds at
+  most one class mod `h3(p)`.
+~~~~
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L46–46](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L46-L46)
+
+~~~~text
+最后一式来自 $i\mapsto3^{c_1}9^{a_0+m_pi}$ 和 $j\mapsto5^{c_2}25^{b_0+n_pj}$ 分别单射。任给第一项，和方程对第二项至多有一解，交换两项同理。故 $N_p\le\min(s_p,t_p)$。此论证涵盖 $z_p=0$、单轴指数为零和不等深度。它允许 $s_p=t_p=M$ 时非空零目标含整条 $M$-点线。整个计数均在实际 slice 中进行。
+~~~~
+
+等价。Matching 的两个合取项分别要求在固定行、固定列上至多一解，包含零目标。
+
+实例见 `AC.Small.seven_line`。
+
+## F4 · `AC.IP.row_class`
+
+[`A303656lean/Fibre.lean` L75](A303656lean/Fibre.lean#L75)
+
+```lean
+theorem row_class (a : ℕ) :
+    (∀ b : ℕ, value p.val c a b ≠ z) ∨
+    ∃ b₀ : ZMod p.grid.g, ∀ b : ℕ, value p.val c a b = z ↔ (b : ZMod p.grid.g) = b₀
+```
+
+```text
+AC.IP.row_class : ∀ (p : AC.IP) (c : AC.Parity) (z : ZMod ↑p) (a : ℕ),
+  (∀ (b : ℕ), AC.value (↑p) c a b ≠ z) ∨ ∃ b₀, ∀ (b : ℕ), AC.value (↑p) c a b = z ↔ ↑b = b₀
+```
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L83–86](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L83-L86)
+
+~~~~text
+- **Row structure.** In row `a`, the fibre is either empty or exactly one
+  residue class `b ≡ β_p(a) (mod h5(p))`, where
+  `25^{β_p(a)} ≡ (z − 3^{c1}9^a)/5^{c2}`. Symmetrically, each column holds at
+  most one class mod `h3(p)`.
+~~~~
+
+等价。完整周期上的行经取逆像给出自然数上的空行或单一同余类。每个同余类都有自然数代表，列的唯一性由 fibre_matching 的右半给出。
+
+实例见 `AC.Small.seven_line`。
+
+## F4 · `AC.IP.weight_eq`
+
+[`A303656lean/Fibre.lean` L100](A303656lean/Fibre.lean#L100)
+
+```lean
+theorem weight_eq :
+    p.weight c = (largest p.grid p.val c : ℝ) / (p.grid.size : ℝ)
+```
+
+```text
+AC.IP.weight_eq : ∀ (p : AC.IP) (c : AC.Parity), p.weight c = ↑(AC.largest p.grid (↑p) c) / ↑p.grid.size
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L24–28](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L24-L28)
+
+~~~~text
+$$
+F_p=\{(a,b):3^{c_1}9^a+5^{c_2}25^b=z_p\bmod p\},\quad
+\omega_p=\mu(F_p),\qquad w_p=w_p^c=\max_{v\in\mathbb F_p}\mu(F_p^c(v)).
+$$
+权重在原 $h_p\times g_p$ 环面和在 $G$ 中相同，因为每个原点的 lift 数相等。支撑非空，因为 $h_p=1$ 将要求 $p\mid8$。将 $p$ 分配给其支撑中最大素因子 $\ell=\ell_k$ 所在的轮 $R_k$。记 $J_p=\{j<k:\ell_j\mid h_pg_p\}$。整块揭示保留 dossier §4 的 $\operatorname{top}(p)$ 分组，也使每次计算都对应一个真实完整的 slice。
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L82–82](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L82-L82)
+
+~~~~text
+- **Weight:** `w_p^c = max_z |F_p^c(z)| / (h3·h5) ≤ 1/H_p`.
+~~~~
+
+等价。左边是均匀测度对 z 的最大值，右边是可计算整数最大纤维基数除以原环面大小。
+
+实例见 `AC.Small.seven_weight`。
+
+## F4 · `AC.IP.weight_bound`
+
+[`A303656lean/Fibre.lean` L112](A303656lean/Fibre.lean#L112)
+
+```lean
+theorem weight_bound : p.weight c ≤ 1 / (p.grid.H : ℝ)
+```
+
+```text
+AC.IP.weight_bound : ∀ (p : AC.IP) (c : AC.Parity), p.weight c ≤ 1 / ↑p.grid.H
+```
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L81–86](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L81-L86)
+
+~~~~text
+  fibres over `z ∈ F_p` partition the class.
+- **Weight:** `w_p^c = max_z |F_p^c(z)| / (h3·h5) ≤ 1/H_p`.
+- **Row structure.** In row `a`, the fibre is either empty or exactly one
+  residue class `b ≡ β_p(a) (mod h5(p))`, where
+  `25^{β_p(a)} ≡ (z − 3^{c1}9^a)/5^{c2}`. Symmetrically, each column holds at
+  most one class mod `h3(p)`.
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L23–23](../../../analysis/persistent/n-tail-20261213/TARGET.md#L23-L23)
+
+~~~~text
+$\ell_1<\cdots<\ell_n$ 遍历 $N_3N_5$ 的不同素因子，$Q_0$ 单点。$F_p=\{(a,b):3^{c_1}9^a+5^{c_2}25^b=z_p\bmod p\}$。均匀概率 $\mu$ 下 $w_p^c=\max_{v\in\mathbb F_p}\mu(F_p^c(v))\le1/H_p$，来自完整环面逐行、逐列至多一解，含零目标。
+~~~~
+
+等价。H 按两周期最大值定义，分母转换为实数。使用行列两边计数，无对目标的排除假设。
+
+实例见 `AC.Small.seven_weight`。
+
+## F4 · `AC.IP.lifted_density`
+
+[`A303656lean/Fibre.lean` L115](A303656lean/Fibre.lean#L115)
+
+```lean
+theorem lifted_density {M : Grid} (h : p.grid.Fits M) :
+    avg (fun x => bit (h.event (p.fibre c z) x)) = p.omega c z
+```
+
+```text
+AC.IP.lifted_density : ∀ (p : AC.IP) (c : AC.Parity) (z : ZMod ↑p) {M : AC.Grid} (h : p.grid.Fits M),
+  (AC.avg fun x => AC.bit (h.event (p.fibre c z) x)) = p.omega c z
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L24–28](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L24-L28)
+
+~~~~text
+$$
+F_p=\{(a,b):3^{c_1}9^a+5^{c_2}25^b=z_p\bmod p\},\quad
+\omega_p=\mu(F_p),\qquad w_p=w_p^c=\max_{v\in\mathbb F_p}\mu(F_p^c(v)).
+$$
+权重在原 $h_p\times g_p$ 环面和在 $G$ 中相同，因为每个原点的 lift 数相等。支撑非空，因为 $h_p=1$ 将要求 $p\mid8$。将 $p$ 分配给其支撑中最大素因子 $\ell=\ell_k$ 所在的轮 $R_k$。记 $J_p=\{j<k:\ell_j\mid h_pg_p\}$。整块揭示保留 dossier §4 的 $\operatorname{top}(p)$ 分组，也使每次计算都对应一个真实完整的 slice。
+~~~~
+
+更强。对任意两轴分别被周期整除的正模数环境成立，也就适用于最小公倍数环境。
+
+实例见 `AC.Small.seven_lift`。
+
+## F4 · `AC.Grid.sliceCard_eq`
+
+[`A303656lean/Slice.lean` L57](A303656lean/Slice.lean#L57)
+
+```lean
+theorem sliceCard_eq {A d B : Grid} (hd : d.Fits A)
+    (eh : B.h * d.h = A.h) (eg : B.g * d.g = A.g)
+    (u : d.Torus) (F : A.Torus → Prop) [DecidablePred F] :
+    sliceCard A d B u F = hits hd.proj F u
+```
+
+```text
+@AC.Grid.sliceCard_eq : ∀ {A d B : AC.Grid} (hd : d.Fits A),
+  B.h * d.h = A.h →
+    B.g * d.g = A.g →
+      ∀ (u : d.Torus) (F : A.Torus → Prop) [inst : DecidablePred F], A.sliceCard d B u F = AC.hits (⇑hd.proj) F u
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L30–39](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L30-L39)
+
+~~~~text
+对 $p\in R_k$ 分解
+$$
+h_p=m_ps_p,\quad g_p=n_pt_p,\qquad
+s_p=\ell^{v_\ell(h_p)},\quad t_p=\ell^{v_\ell(g_p)} .
+$$
+给定低位 $x\in Q_{k-1}$，只需读取它给出的 $a_0\bmod m_p,b_0\bmod n_p$。新块在原环面上均匀走遍
+$$
+(a_0+m_pi,\ b_0+n_pj),\qquad 0\le i<s_p,\quad0\le j<t_p .
+$$
+这是因为 $m_p,n_p$ 分别与 $s_p,t_p$ 互素，且从环境的 $\ell$-坐标到该商的所有 lift 等重。令 $N_p(x)$ 为这些点中满足 $F_p$ 的个数，则
+~~~~
+
+更强。只要求两条轴的模数各为相应低位模数与枚举长度的乘积，对任意谓词成立。slicePoint 按 a₀+mi、b₀+nj 逐点枚举，沿轴用商和余数证明双射。
+
+实例见 `AC.Small.seven_trace`、`AC.Small.seven_count`。
+
+## F4 · `AC.IP.count_bound`
+
+[`A303656lean/Slice.lean` L100](A303656lean/Slice.lean#L100)
+
+```lean
+theorem count_bound (k : ℕ) (u : (p.grid.low k).Torus) :
+    p.N c z k u ≤ min (p.grid.primary k).h (p.grid.primary k).g
+```
+
+```text
+AC.IP.count_bound : ∀ (p : AC.IP) (c : AC.Parity) (z : ZMod ↑p) (k : ℕ) (u : (p.grid.low k).Torus),
+  p.N c z k u ≤ min (p.grid.primary k).h (p.grid.primary k).g
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L30–46](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L30-L46)
+
+~~~~text
+对 $p\in R_k$ 分解
+$$
+h_p=m_ps_p,\quad g_p=n_pt_p,\qquad
+s_p=\ell^{v_\ell(h_p)},\quad t_p=\ell^{v_\ell(g_p)} .
+$$
+给定低位 $x\in Q_{k-1}$，只需读取它给出的 $a_0\bmod m_p,b_0\bmod n_p$。新块在原环面上均匀走遍
+$$
+(a_0+m_pi,\ b_0+n_pj),\qquad 0\le i<s_p,\quad0\le j<t_p .
+$$
+这是因为 $m_p,n_p$ 分别与 $s_p,t_p$ 互素，且从环境的 $\ell$-坐标到该商的所有 lift 等重。令 $N_p(x)$ 为这些点中满足 $F_p$ 的个数，则
+$$
+\tau_p(x)=\frac{N_p(x)}{s_pt_p},\qquad
+\mathbb E_\mu\tau_p=\omega_p,\qquad
+\|\tau_p\|_\infty\le\frac1{L_p},\quad L_p=\max(s_p,t_p).
+\tag{1}
+$$
+最后一式来自 $i\mapsto3^{c_1}9^{a_0+m_pi}$ 和 $j\mapsto5^{c_2}25^{b_0+n_pj}$ 分别单射。任给第一项，和方程对第二项至多有一解，交换两项同理。故 $N_p\le\min(s_p,t_p)$。此论证涵盖 $z_p=0$、单轴指数为零和不等深度。它允许 $s_p=t_p=M$ 时非空零目标含整条 $M$-点线。整个计数均在实际 slice 中进行。
+~~~~
+
+更强。N 就是以 Fin s × Fin t 枚举的 sliceCard。对任意 k 和低位余数成立，特别适用于 top 轮。
+
+实例见 `AC.Small.seven_trace`、`AC.Small.seven_count`。
+
+## F4 · `AC.IP.trace_one`
+
+[`A303656lean/Slice.lean` L104](A303656lean/Slice.lean#L104)
+
+```lean
+theorem trace_one {M : Grid} (h : p.grid.Fits M) (k : M.Ix) :
+    (∀ x, h.tau k (p.fibre c z) x =
+        (p.N c z k.val ((p.grid.low_fits k.val).proj (h.read x)) : ℝ) /
+          (p.grid.primary k.val).size) ∧
+    avg (h.tau k (p.fibre c z)) = p.omega c z ∧
+    (∀ x, h.tau k (p.fibre c z) x ≤ 1 / ((p.grid.primary k.val).H : ℝ))
+```
+
+```text
+AC.IP.trace_one : ∀ (p : AC.IP) (c : AC.Parity) (z : ZMod ↑p) {M : AC.Grid} (h : p.grid.Fits M) (k : M.Ix),
+  (∀ (x : M.States), h.tau k (p.fibre c z) x = ↑(p.N c z (↑k) (⋯.proj (h.read x))) / ↑(p.grid.primary ↑k).size) ∧
+    AC.avg (h.tau k (p.fibre c z)) = p.omega c z ∧
+      ∀ (x : M.States), h.tau k (p.fibre c z) x ≤ 1 / ↑(p.grid.primary ↑k).H
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L35–46](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L35-L46)
+
+~~~~text
+给定低位 $x\in Q_{k-1}$，只需读取它给出的 $a_0\bmod m_p,b_0\bmod n_p$。新块在原环面上均匀走遍
+$$
+(a_0+m_pi,\ b_0+n_pj),\qquad 0\le i<s_p,\quad0\le j<t_p .
+$$
+这是因为 $m_p,n_p$ 分别与 $s_p,t_p$ 互素，且从环境的 $\ell$-坐标到该商的所有 lift 等重。令 $N_p(x)$ 为这些点中满足 $F_p$ 的个数，则
+$$
+\tau_p(x)=\frac{N_p(x)}{s_pt_p},\qquad
+\mathbb E_\mu\tau_p=\omega_p,\qquad
+\|\tau_p\|_\infty\le\frac1{L_p},\quad L_p=\max(s_p,t_p).
+\tag{1}
+$$
+最后一式来自 $i\mapsto3^{c_1}9^{a_0+m_pi}$ 和 $j\mapsto5^{c_2}25^{b_0+n_pj}$ 分别单射。任给第一项，和方程对第二项至多有一解，交换两项同理。故 $N_p\le\min(s_p,t_p)$。此论证涵盖 $z_p=0$、单轴指数为零和不等深度。它允许 $s_p=t_p=M$ 时非空零目标含整条 $M$-点线。整个计数均在实际 slice 中进行。
+~~~~
+
+更强。式 (1) 的逐点等式、Haar 平均和逐点上界合并成一个合取式，对任何容纳本周期的环境和任意实际轮成立。前缀用全空间的 lift 表示，在 top 轮由 Fits.trace_dep 保证只读低位。
+
+实例见 `AC.Small.seven_trace`、`AC.Small.seven_count`。
