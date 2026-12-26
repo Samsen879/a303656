@@ -48,3 +48,8 @@
 - 12-26 14:07:08　Lean 单文件核验 `Matching.lean` 未通过（7 处），L73:29: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
 - 12-26 14:07:28　Lean 单文件核验 `Matching.lean` 通过。
 - 14:08　AC.two_samples 将两个独立新坐标与同一低位的期望等同，AC.hits_le、AC.bMean_rect_le 从行列单射计算商纤维上界。lake build 通过（2189 jobs）。
+- 12-26 14:09:19　Lean 单文件核验 `Grid.lean` 未通过（2 处），L50:69: error: Type mismatch。
+- 12-26 14:09:28　Lean 单文件核验 `Grid.lean` 通过。
+- 12-26 14:10:11　Lean 单文件核验 `Grid.lean` 未通过（3 处），L180:2: error: Type mismatch: After simplification, term。
+- 12-26 14:10:25　Lean 单文件核验 `Grid.lean` 通过。
+- 14:10　AC.Grid 只含两个正模数。对每个模数用 ordProj、ordCompl 拆分，证明完整块与低位联合单射、兼容同余的二轴 CRT lift、K 及 b 的逐点界。
