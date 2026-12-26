@@ -6178,3 +6178,167 @@ AC.Local.bad_fibre : ∀ (p : AC.IP) (k : ℕ) (A : ℤ) (c : AC.Parity) (a b : 
 L1 中 P1 所需的包含关系，加上失败必有 k≥2。只推出属于固定 A 的 fibre，未声称给定 lift 时逆命题成立。
 
 实例见 `AC.Small.seven_point`。
+
+## F7 · `AC.Local.period25_three`
+
+[`A303656lean/Orbits.lean` L49](A303656lean/Orbits.lean#L49)
+
+```lean
+theorem period25_three : OrbitPeriod 3 25 1
+```
+
+```text
+AC.Local.period25_three : AC.Local.OrbitPeriod 3 25 1
+```
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L50–50](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L50-L50)
+
+~~~~text
+- prime 3：`s ≡ 5^β (mod 3^k)`。`3 | a` 时无 zero；否则 bad set = `{β ≡ b0 (mod 2), v_3(β − b0) 为偶数且 ≤ k − 2}`，只依赖 `β` 的 parity 与 3-primary 坐标，在该 `β`-parity 内测度 `< 3/4`。
+~~~~
+
+[`analysis/wave3/R4/card.md` L11–11](../../../analysis/wave3/R4/card.md#L11-L11)
+
+~~~~text
+| **L2 · ACCEPT** | 写 \(r_{00},r_{01},r_{10},r_{11}=2,6,4,0\)。固定 parity \(c\)，在 \(2^k,\ k\ge3\) 处有正支撑恰为 \(d=(A-r_c)\bmod8\notin\{3,6,7\}\)；按 \(d=0,\ldots,7\) 排列的条件 norm mass 为 \((1,2,2,0,1,2,0,0)\)。\(k=2\) 仅排除 \(A-r_c\equiv3\bmod4\)，\(k\le1\) 全部存活。在 \(3^k,\ k\ge1\) 处，\(3\mid A\) 或 \(\beta\)-parity 不匹配时全存活、mass 为 \(4/3\)。匹配时取 \(5^{\beta_0}\equiv A\bmod3^k\)，坏点恰为 \(v_3(\beta-\beta_0)\) 偶且 \(\le k-2\)。该 parity 内的坏比例为 \(\tfrac34(1-9^{-\lfloor k/2\rfloor})\)，条件 norm mass 为 \(1/3\)。 |
+~~~~
+
+匹配 parity 对应半指数的精确周期，对所有 k 直接证明 25^a=1 当且仅当 3^(k−1) 整除 a。
+
+实例见 `AC.Small.two_periods`。
+
+## F7 · `AC.Local.mass3_eq`
+
+[`A303656lean/ThreeMass.lean` L35](A303656lean/ThreeMass.lean#L35)
+
+```lean
+theorem mass3_eq {k : ℕ} (hk : 1 ≤ k) (A : ℤ) (j : Fin 2) :
+    mass3 k A j = if Matches A j then 1/3 else 4/3
+```
+
+```text
+@AC.Local.mass3_eq : ∀ {k : ℕ},
+  1 ≤ k → ∀ (A : ℤ) (j : Fin 2), AC.Local.mass3 k A j = if AC.Local.Matches A j then 1 / 3 else 4 / 3
+```
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L50–50](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L50-L50)
+
+~~~~text
+- prime 3：`s ≡ 5^β (mod 3^k)`。`3 | a` 时无 zero；否则 bad set = `{β ≡ b0 (mod 2), v_3(β − b0) 为偶数且 ≤ k − 2}`，只依赖 `β` 的 parity 与 3-primary 坐标，在该 `β`-parity 内测度 `< 3/4`。
+~~~~
+
+[`analysis/wave3/R4/card.md` L11–11](../../../analysis/wave3/R4/card.md#L11-L11)
+
+~~~~text
+| **L2 · ACCEPT** | 写 \(r_{00},r_{01},r_{10},r_{11}=2,6,4,0\)。固定 parity \(c\)，在 \(2^k,\ k\ge3\) 处有正支撑恰为 \(d=(A-r_c)\bmod8\notin\{3,6,7\}\)；按 \(d=0,\ldots,7\) 排列的条件 norm mass 为 \((1,2,2,0,1,2,0,0)\)。\(k=2\) 仅排除 \(A-r_c\equiv3\bmod4\)，\(k\le1\) 全部存活。在 \(3^k,\ k\ge1\) 处，\(3\mid A\) 或 \(\beta\)-parity 不匹配时全存活、mass 为 \(4/3\)。匹配时取 \(5^{\beta_0}\equiv A\bmod3^k\)，坏点恰为 \(v_3(\beta-\beta_0)\) 偶且 \(\le k-2\)。该 parity 内的坏比例为 \(\tfrac34(1-9^{-\lfloor k/2\rfloor})\)，条件 norm mass 为 \(1/3\)。 |
+~~~~
+
+等价。Matches A j 即 A 模 3 等于 5^j，三整除 A 时两个 parity 都不匹配。均值定义取半指数的精确周期。
+
+实例见 `AC.Small.three_safe_examples`、`AC.Small.three_deep`。
+
+## F7 · `AC.Local.L2_three_safe`
+
+[`A303656lean/ThreeMass.lean` L54](A303656lean/ThreeMass.lean#L54)
+
+```lean
+theorem L2_three_safe {k : ℕ} (hk : 1 ≤ k) {A : ℤ} {j : Fin 2}
+    (h : (3:ℤ) ∣ A ∨ ¬ Matches A j) :
+    (∀ b : ℕ, 0 < threeBeta k A j b) ∧ mass3 k A j = 4/3
+```
+
+```text
+@AC.Local.L2_three_safe : ∀ {k : ℕ},
+  1 ≤ k →
+    ∀ {A : ℤ} {j : Fin 2},
+      3 ∣ A ∨ ¬AC.Local.Matches A j → (∀ (b : ℕ), 0 < AC.Local.threeBeta k A j b) ∧ AC.Local.mass3 k A j = 4 / 3
+```
+
+[`analysis/wave3/R4/card.md` L11–11](../../../analysis/wave3/R4/card.md#L11-L11)
+
+~~~~text
+| **L2 · ACCEPT** | 写 \(r_{00},r_{01},r_{10},r_{11}=2,6,4,0\)。固定 parity \(c\)，在 \(2^k,\ k\ge3\) 处有正支撑恰为 \(d=(A-r_c)\bmod8\notin\{3,6,7\}\)；按 \(d=0,\ldots,7\) 排列的条件 norm mass 为 \((1,2,2,0,1,2,0,0)\)。\(k=2\) 仅排除 \(A-r_c\equiv3\bmod4\)，\(k\le1\) 全部存活。在 \(3^k,\ k\ge1\) 处，\(3\mid A\) 或 \(\beta\)-parity 不匹配时全存活、mass 为 \(4/3\)。匹配时取 \(5^{\beta_0}\equiv A\bmod3^k\)，坏点恰为 \(v_3(\beta-\beta_0)\) 偶且 \(\le k-2\)。该 parity 内的坏比例为 \(\tfrac34(1-9^{-\lfloor k/2\rfloor})\)，条件 norm mass 为 \(1/3\)。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L50–50](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L50-L50)
+
+~~~~text
+- prime 3：`s ≡ 5^β (mod 3^k)`。`3 | a` 时无 zero；否则 bad set = `{β ≡ b0 (mod 2), v_3(β − b0) 为偶数且 ≤ k − 2}`，只依赖 `β` 的 parity 与 3-primary 坐标，在该 `β`-parity 内测度 `< 3/4`。
+~~~~
+
+等价。逐个非负半指数的正性与精确均值同时陈述。
+
+实例见 `AC.Small.three_safe_examples`。
+
+## F7 · `AC.Local.three_point`
+
+[`A303656lean/ThreePoint.lean` L64](A303656lean/ThreePoint.lean#L64)
+
+```lean
+theorem three_point (he : (power5 j b₀ : ZMod (3^k)) = A) (b : ℕ) :
+    threeBeta k A j b = 0 ↔
+      ∃ t : ℕ, t+2 ≤ k ∧ Even t ∧ Exact 3 t (diff5 j b b₀)
+```
+
+```text
+@AC.Local.three_point : ∀ {k : ℕ} {A : ℤ} {j : Fin 2} {b₀ : ℕ},
+  ↑(AC.Local.power5 j b₀) = ↑A →
+    ∀ (b : ℕ), AC.Local.threeBeta k A j b = 0 ↔ ∃ t, t + 2 ≤ k ∧ Even t ∧ AC.Local.Exact 3 t (AC.Local.diff5 j b b₀)
+```
+
+[`analysis/wave3/R4/card.md` L11–11](../../../analysis/wave3/R4/card.md#L11-L11)
+
+~~~~text
+| **L2 · ACCEPT** | 写 \(r_{00},r_{01},r_{10},r_{11}=2,6,4,0\)。固定 parity \(c\)，在 \(2^k,\ k\ge3\) 处有正支撑恰为 \(d=(A-r_c)\bmod8\notin\{3,6,7\}\)；按 \(d=0,\ldots,7\) 排列的条件 norm mass 为 \((1,2,2,0,1,2,0,0)\)。\(k=2\) 仅排除 \(A-r_c\equiv3\bmod4\)，\(k\le1\) 全部存活。在 \(3^k,\ k\ge1\) 处，\(3\mid A\) 或 \(\beta\)-parity 不匹配时全存活、mass 为 \(4/3\)。匹配时取 \(5^{\beta_0}\equiv A\bmod3^k\)，坏点恰为 \(v_3(\beta-\beta_0)\) 偶且 \(\le k-2\)。该 parity 内的坏比例为 \(\tfrac34(1-9^{-\lfloor k/2\rfloor})\)，条件 norm mass 为 \(1/3\)。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L50–50](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L50-L50)
+
+~~~~text
+- prime 3：`s ≡ 5^β (mod 3^k)`。`3 | a` 时无 zero；否则 bad set = `{β ≡ b0 (mod 2), v_3(β − b0) 为偶数且 ≤ k − 2}`，只依赖 `β` 的 parity 与 3-primary 坐标，在该 `β`-parity 内测度 `< 3/4`。
+~~~~
+
+等价。任取满足幂同余的非负半指数 b₀，diff5 是两个完整指数的整数差。零差不能有有限精确赋值。t+2≤k 用以表达整数意义下的 t≤k−2。
+
+实例见 `AC.Small.three_deep`。
+
+## F7 · `AC.Local.L2_three`
+
+[`A303656lean/ThreeProportion.lean` L69](A303656lean/ThreeProportion.lean#L69)
+
+```lean
+theorem L2_three {k : ℕ} (hk : 1 ≤ k) {A : ℤ} {j : Fin 2} (h : Matches A j) :
+    (∃ b₀ : ℕ, (power5 j b₀ : ZMod (3^k)) = A ∧ ∀ b : ℕ, threeBeta k A j b = 0 ↔
+      ∃ t : ℕ, t+2 ≤ k ∧ Even t ∧ Exact 3 t (diff5 j b b₀)) ∧
+    badFraction3 k A j = 3/4 * (1 - (1/9)^(k/2)) ∧
+    badFraction3 k A j < 3/4 ∧ mass3 k A j = 1/3
+```
+
+```text
+@AC.Local.L2_three : ∀ {k : ℕ},
+  1 ≤ k →
+    ∀ {A : ℤ} {j : Fin 2},
+      AC.Local.Matches A j →
+        (∃ b₀,
+            ↑(AC.Local.power5 j b₀) = ↑A ∧
+              ∀ (b : ℕ),
+                AC.Local.threeBeta k A j b = 0 ↔ ∃ t, t + 2 ≤ k ∧ Even t ∧ AC.Local.Exact 3 t (AC.Local.diff5 j b b₀)) ∧
+          AC.Local.badFraction3 k A j = 3 / 4 * (1 - (1 / 9) ^ (k / 2)) ∧
+            AC.Local.badFraction3 k A j < 3 / 4 ∧ AC.Local.mass3 k A j = 1 / 3
+```
+
+[`analysis/wave3/R4/card.md` L11–11](../../../analysis/wave3/R4/card.md#L11-L11)
+
+~~~~text
+| **L2 · ACCEPT** | 写 \(r_{00},r_{01},r_{10},r_{11}=2,6,4,0\)。固定 parity \(c\)，在 \(2^k,\ k\ge3\) 处有正支撑恰为 \(d=(A-r_c)\bmod8\notin\{3,6,7\}\)；按 \(d=0,\ldots,7\) 排列的条件 norm mass 为 \((1,2,2,0,1,2,0,0)\)。\(k=2\) 仅排除 \(A-r_c\equiv3\bmod4\)，\(k\le1\) 全部存活。在 \(3^k,\ k\ge1\) 处，\(3\mid A\) 或 \(\beta\)-parity 不匹配时全存活、mass 为 \(4/3\)。匹配时取 \(5^{\beta_0}\equiv A\bmod3^k\)，坏点恰为 \(v_3(\beta-\beta_0)\) 偶且 \(\le k-2\)。该 parity 内的坏比例为 \(\tfrac34(1-9^{-\lfloor k/2\rfloor})\)，条件 norm mass 为 \(1/3\)。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L50–50](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L50-L50)
+
+~~~~text
+- prime 3：`s ≡ 5^β (mod 3^k)`。`3 | a` 时无 zero；否则 bad set = `{β ≡ b0 (mod 2), v_3(β − b0) 为偶数且 ≤ k − 2}`，只依赖 `β` 的 parity 与 3-primary 坐标，在该 `β`-parity 内测度 `< 3/4`。
+~~~~
+
+等价。给出匹配中心、坏点、坏比例及条件质量。badFraction3 直接平均失败指示函数。非负整数幂 (1/9)^(k/2) 等于 9 的负 floor(k/2) 次幂。证明先按精确赋值分割互斥圆柱，再求有限几何和。
+
+实例见 `AC.Small.three_first`、`AC.Small.three_deep`。

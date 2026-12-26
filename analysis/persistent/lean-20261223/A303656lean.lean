@@ -95,3 +95,7 @@ public import A303656lean.OddLift
 public import A303656lean.OddNorm
 public import A303656lean.Obstruction
 public import A303656lean.OddExample
+public import A303656lean.ThreeMass
+public import A303656lean.ThreePoint
+public import A303656lean.ThreeProportion
+public import A303656lean.ThreeExample

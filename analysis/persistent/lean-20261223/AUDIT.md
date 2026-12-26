@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 159 个主定理条目，连同实例共检查 225 个不同声明。
+共 164 个主定理条目，连同实例共检查 233 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -2414,6 +2414,88 @@ AC.Small.seven_point : AC.Local.beta (↑9 - AC.value (7 ^ 2) (0, 0) 0 0) = 0 �
 #print axioms AC.Small.seven_point
 'AC.Small.seven_point' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
+
+## F7 · `AC.Local.period25_three`
+
+```text
+#print axioms AC.Local.period25_three
+'AC.Local.period25_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 81 的 25 阶为 27。
+
+共用前文实例 `AC.Small.two_periods`。
+
+## F7 · `AC.Local.mass3_eq`
+
+```text
+#print axioms AC.Local.mass3_eq
+'AC.Local.mass3_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 243 有两种安全情形，模 81 另验匹配类。
+
+[`AC.Small.three_safe_examples`](A303656lean/ThreeExample.lean#L11)
+
+```text
+AC.Small.three_safe_examples : (∀ (b : ℕ), 0 < AC.Local.threeBeta 5 1 1 b) ∧
+  AC.Local.mass3 5 1 1 = 4 / 3 ∧ (∀ (b : ℕ), 0 < AC.Local.threeBeta 5 3 0 b) ∧ AC.Local.mass3 5 3 0 = 4 / 3
+#print axioms AC.Small.three_safe_examples
+'AC.Small.three_safe_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[`AC.Small.three_deep`](A303656lean/ThreeExample.lean#L18)
+
+```text
+AC.Small.three_deep : AC.Local.badFraction3 4 25 0 = 20 / 27 ∧
+  AC.Local.mass3 4 25 0 = 1 / 3 ∧
+    AC.Local.threeBeta 4 25 0 0 = 0 ∧
+      0 < AC.Local.threeBeta 4 25 0 1 ∧ 0 < AC.Local.threeBeta 4 25 0 4 ∧ AC.Local.threeBeta 4 25 0 10 = 0
+#print axioms AC.Small.three_deep
+'AC.Small.three_deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.Local.L2_three_safe`
+
+```text
+#print axioms AC.Local.L2_three_safe
+'AC.Local.L2_three_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 243 检验 A=1、j=1 不匹配与 A=3、j=0 时的全支撑及 4/3 均值。
+
+共用前文实例 `AC.Small.three_safe_examples`。
+
+## F7 · `AC.Local.three_point`
+
+```text
+#print axioms AC.Local.three_point
+'AC.Local.three_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 81，中心 b₀=1，b=0、10 失败，b=1、4 存活。含负差与零差。
+
+共用前文实例 `AC.Small.three_deep`。
+
+## F7 · `AC.Local.L2_three`
+
+```text
+#print axioms AC.Local.L2_three
+'AC.Local.L2_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+k=1 时坏比例为零，k=4 为 20/27。两者质量都是 1/3。
+
+[`AC.Small.three_first`](A303656lean/ThreeExample.lean#L32)
+
+```text
+AC.Small.three_first : AC.Local.badFraction3 1 1 0 = 0 ∧
+  AC.Local.mass3 1 1 0 = 1 / 3 ∧ 0 < AC.Local.threeBeta 1 1 0 1 ∧ AC.Local.threeBeta 2 1 0 1 = 0
+#print axioms AC.Small.three_first
+'AC.Small.three_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.three_deep`。
 
 ## F4 · fibrekit 逐项核对
 

@@ -1,4 +1,4 @@
-F1–F6 已完成，F7 已完成 2 处的 L2 及奇素数处的点态零判据。
+F1–F6 已完成，F7 已完成 L2 在 2、3 处的条件、质量公式及惰性素数的点态判据。
 
 ## 已形式化的定理
 
@@ -46,6 +46,7 @@ F1–F6 已完成，F7 已完成 2 处的 L2 及奇素数处的点态零判据�
 |`AC.Local.period9`、`AC.Local.period25_two`、`AC.Local.two_uniform`、`AC.Local.mass2_fixed`|ACP REPORT L49，R4 L11|
 |`AC.Local.L2_two`、`AC.Local.L2_two_low`、`AC.Local.two_pattern`、`AC.Local.choose_two`、`AC.Local.support2_cylinder`|R4 L11、L13，ACP REPORT L49|
 |`AC.Local.beta_unit`、`AC.Local.beta_split`、`AC.Local.beta_inert`、`AC.Local.bad_fibre`|R4 L9、L13，ACP model.py L36–48|
+|`AC.Local.period25_three`、`AC.Local.mass3_eq`、`AC.Local.L2_three_safe`、`AC.Local.three_point`、`AC.Local.L2_three`|R4 L11，ACP REPORT L50|
 
 ## FINDINGS
 
@@ -63,4 +64,4 @@ F1–F6 已完成，F7 已完成 2 处的 L2 及奇素数处的点态零判据�
 
 ## 唯一最好的下一步
 
-把 3 处的匹配类写成逐层圆柱，计算有限精度下的确切坏比例。
+从 eventual powers、精确周期和两平方解数的乘积均值构造 f_q，证明正性等价于同一对指数同时存活。

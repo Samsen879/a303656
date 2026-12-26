@@ -2018,5 +2018,72 @@
       "Small.seven_point"
     ],
     "test": "同一模 7 纤维中 A=9 和 A=51 在模 49 有不同的支撑。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.period25_three",
+    "refs": [
+      "A:50-50",
+      "R:11-11"
+    ],
+    "comparison": "匹配 parity 对应半指数的精确周期，对所有 k 直接证明 25^a=1 当且仅当 3^(k−1) 整除 a。",
+    "examples": [
+      "Small.two_periods"
+    ],
+    "test": "模 81 的 25 阶为 27。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.mass3_eq",
+    "refs": [
+      "A:50-50",
+      "R:11-11"
+    ],
+    "comparison": "等价。Matches A j 即 A 模 3 等于 5^j，三整除 A 时两个 parity 都不匹配。均值定义取半指数的精确周期。",
+    "examples": [
+      "Small.three_safe_examples",
+      "Small.three_deep"
+    ],
+    "test": "模 243 有两种安全情形，模 81 另验匹配类。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.L2_three_safe",
+    "refs": [
+      "R:11-11",
+      "A:50-50"
+    ],
+    "comparison": "等价。逐个非负半指数的正性与精确均值同时陈述。",
+    "examples": [
+      "Small.three_safe_examples"
+    ],
+    "test": "模 243 检验 A=1、j=1 不匹配与 A=3、j=0 时的全支撑及 4/3 均值。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.three_point",
+    "refs": [
+      "R:11-11",
+      "A:50-50"
+    ],
+    "comparison": "等价。任取满足幂同余的非负半指数 b₀，diff5 是两个完整指数的整数差。零差不能有有限精确赋值。t+2≤k 用以表达整数意义下的 t≤k−2。",
+    "examples": [
+      "Small.three_deep"
+    ],
+    "test": "模 81，中心 b₀=1，b=0、10 失败，b=1、4 存活。含负差与零差。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.L2_three",
+    "refs": [
+      "R:11-11",
+      "A:50-50"
+    ],
+    "comparison": "等价。给出匹配中心、坏点、坏比例及条件质量。badFraction3 直接平均失败指示函数。非负整数幂 (1/9)^(k/2) 等于 9 的负 floor(k/2) 次幂。证明先按精确赋值分割互斥圆柱，再求有限几何和。",
+    "examples": [
+      "Small.three_first",
+      "Small.three_deep"
+    ],
+    "test": "k=1 时坏比例为零，k=4 为 20/27。两者质量都是 1/3。"
   }
 ]
