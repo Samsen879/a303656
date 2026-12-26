@@ -569,7 +569,7 @@ Claim type: NEGATIVE STRUCTURAL
 Polarity: NEGATIVE
 Exact statement(s): 在全部真实惰性素数上有两份表，至 10^9 用原生 3,5，改变处在 p≤Z 内仅有 Z^o(1) 颗（两表彼此比较）。逐颗同 h,g、同第二底数、同每个 c,z 的点数及各完整块的 trace 多重集。每个固定方向的阶两表最终相同，每个固定 k 的幂剩余商最终与原生相同。两表均有 (O1)，对所有固定 a<1 都仅 Z^o(1) 个 min(h,g)≤p^a 的例外，按光滑位数放宽的 (W0) 晚窗尾和趋零。正表对每个有限面板、任意 c,z 的真实并集归一化二阶 <.955，负表在任意晚尾部都有同一 S 窗 c=01 的固定目标全覆盖。
 Hypotheses / conditions (verbatim): 按 MODEL §1 允许每颗有各自的一对非零底数。正表用 EXCESS (X1)，两表共用 BACKGROUND 和 TWIN 的稀疏版插入。相同的近满阶背景未指定为原生 3,5。插入窗依保护精度的起点未有效化。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-NTAIL-29–31、33 及 GROWTH (G15)，R01/S1 §§2–5，P-WALL-09、10、24、26、30（数值重放）。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-NTAIL-29–31、33 及 GROWTH (G15)，R01/S1 §§2–5，P-WALL-09、10、24、26。
 Proof location (section numbers of this report): OPPOSITE.md §§1–5，TWIN.md §§1–3、5。
 Most fragile step: 整份真实并集核中的背景子面板及特殊子面板都要在同一历史下估价，不能拼接独立优化的测度。
 Numerical checks done (what, code location, result): P-WALL-25、28 的同阶有限正反检验，P-WALL-30 的原始四份整数收据复算，code/background.py。巨大窗口仅核参数与缩尺情形。
@@ -597,5 +597,25 @@ What this does NOT show: 仅为同代码重放和合计，未独立重写全部�
 Inputs still missing for the target: 无，重放完成。
 Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 作为 P-WALL-29 的有限接口。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-31
+Lane / sub-task / target: A / 反向检验所需的真实素数 / P196 与 (N)
+Headline (one sentence): 每个 b>e^(−1/4)/2 的光滑窗中都有正比例的真实素数容许贴近平方根的两阶分拆。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): 每个固定 j≥1，(S6)–(S7) 的每个半窗中至少 εL_j X/(100 log X) 个不同 p，p≡7 mod 12 且最大素因子唯一，规定的二素数积 M 略低于平方根，余因子另带 X^(3δ)<d≤X^(ε/2)，小素数幂部分 F≤X^(δ/10)。
+Hypotheses / conditions (verbatim): 每个固定 j 分别取充分大的整数 X。ε=10^(−4)/j，δ=ε2^(−100/ε)，其余参数为 SWITCH §1。起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-NTAIL-134–135 的 (A4),(A11)、P193–195、GROWTH §2、SYMBOLS §3.1 的无条件非零部分，P-WALL-09、13、24 中列明的引理。
+Proof location (section numbers of this report): SWITCH.md §§1–6。
+Most fragile step: 非主字符按导子把额外互素条件放回两列系数。主字符在展开有符号的 c_k 以前不能作单边替换，须保留统一主系数。
+Numerical checks done (what, code location, result): code/switch.py，分数夹界、6300 个平方权样本、49560 个字符核对、6 个 X 的全部真实缩尺半窗。
+What this does NOT show: 没有 b 等于端点的正比例结论。没有把分拆当作真实阶。
+Inputs still missing for the target: 要在这些标签上选底数并核对正表的充分性及全部方向高度。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 估计近根号两阶标签在同一实际历史下的高阶矩。
 === END CARD ===
 ```
