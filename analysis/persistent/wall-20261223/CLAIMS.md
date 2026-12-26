@@ -499,3 +499,63 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 将局部转向与主、补表结合。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-26
+Lane / sub-task / target: A / 同阶面板的转向 / P196 与 (N)
+Headline (one sentence): 单颗全部点数和增长范围内的准确阶保持不变，只改第一轴就能把全覆盖变为一致极小的并集。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 在 P-WALL-09 的同一批 ≤exp(r²/100) 个 S 素数上，存在两份共用所有 h,g、第二底数和全部单颗目标价的局部表。每个本原方向宽度 ≤r^(1/4) 及其所有倍数的阶逐颗相同。两份都满足 (M1)、(C1) 和同阶方向互异。负表有 c=01 的固定 targets 全盖。正表在任意 c,z 和 (T1) 的任一概率下并集 ≤r^−3，任意可预测合批顺序末步结算的实核二阶满足 (T3)。
+Hypotheses / conditions (verbatim): r≥2^128 充分大，64|r，X=2^(2r^16)，按 MODEL §2 的非例外单位类。(T1) 为指定 s 位上概率密度 ≤2^s。只声明相对数据。起点对 B₀ 未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-08–11，P-WALL-17 的边际方法。
+Proof location (section numbers of this report): TWIN.md §§1–3、5。
+Most fragile step: 共用补表仍能避短方向。少数主表位置重排后，需重新验证任意公共幂的重数及准确阶的同时上界。
+Numerical checks done (what, code location, result): P-WALL-25，code/twin_directions.py 在 q=5,7 用两种深度选择重排 232070 条，五种保留精度另查准确阶。
+What this does NOT show: 不说明哪份代表原生底数，不据此断言真实数据可旋转或不需要大阶。
+Inputs still missing for the target: 接入同一份背景，比较全素数的 (N)。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 检验两种集合是否都能有相同的大阶密度一信息。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-27
+Lane / sub-task / target: A / 逐颗固定幂下界与同阶区分 / P196 与 (N)
+Headline (one sentence): 即使逐颗有正幂阶下界，保留全部单颗点数和所有短方向阶仍允许相反的覆盖结果。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): P-WALL-22 的负表可配同一批素数、逐颗同两阶及相同第二底数的正表。所有短至 Y^(1/4) 的本原方向及其倍数的准确阶逐颗相同。两边都有 (L1)、(L2)、(L5)。正表任意 c,z 在 (T1) 的任一概率下并集 ≤2^(−r/128)，并有 (T3)。
+Hypotheses / conditions (verbatim): 64|r，X=2^(100r^16)，Y=2^(6r^15)，其它同 P-WALL-22 和 TWIN (T1)。依 B₀ 的起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-21–23、26。
+Proof location (section numbers of this report): TWIN.md §§1–2、4–5。
+Most fragile step: 必须保留在任一处已有短方向的整条记录，剩下每个 D 已有足够多的互异可用方向。
+Numerical checks done (what, code location, result): P-WALL-23、25，code/twin_directions.py 检查保留短方向的准确阶和常数。
+What this does NOT show: 不在任意给定 h,g 表上成立，不是原生反例。
+Inputs still missing for the target: 要进一步处理真底数需跨素数的额外方向约束。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 检查正反两份在完整旧面板下仍能区分。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-28
+Lane / sub-task / target: A / 两种相对数据的有限重放 / P196 与 (N)
+Headline (one sentence): 保护短方向以后，实算仍存在同阶、同单颗点数、并集不同的模型。
+Claim type: FINITE COMPUTATION
+Polarity: NEGATIVE
+Exact statement(s): P-WALL-25 的 768 颗素数，对本原宽度 1,2,3,5,8 五个阈值各转向一次。准确阶在相应范围内全部相同。c=01 的最大并集为 1534、2554、4594、10714、22954，负表均为 66049。另检查 q=5,7 的局部单射。
+Hypotheses / conditions (verbatim): 只在标明面板，c=01 最大值分母均为 66049，允许重复方向。局部缩尺 K=4,L=1，保护半径 1。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-25–27。
+Proof location (section numbers of this report): TWIN.md §6。
+Most fragile step: 为使每个重新选取的 target 固定，选择在全部零线之外且互异的补点。
+Numerical checks done (what, code location, result): code/twin_directions.py，第二组短方向的一致性核过 928280 次。
+What this does NOT show: 与四类最大值区分，B=1 的同号界是 1536。没有用缩尺代替高度论证。
+Inputs still missing for the target: 无，有限检查完毕。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 将最简的 257² 例放入摘要。
+=== END CARD ===
+```
