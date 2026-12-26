@@ -659,3 +659,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 寻找作用于多个标签的、对原生共同小整数底数敏感的约束。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-34
+Lane / sub-task / target: A / 小光滑窗所需的近根号除数平均 / P196 与 (N)
+Headline (one sentence): 把子集数倾斜到外层后，半点两侧的除数质量在绝对差的倒数平均下趋同。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): Δ=2^(−K)，α=Δ^6，三角核 g± 如 REFLECTION §1，对全部由 (X^α,X] 中不同素数组成的 T（含 1）有 lim_K lim_X α²∑_T |∑_{M|T}2x_M(g_−(x_M)−g_+(x_M))|/T=0。
+Hypotheses / conditions (verbatim): K≥100 为整数，先令 X→∞，x_M=log M/log X。绝对值在同一个 T 内作差后取。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。GROWTH §2 的初等素数调和估计。Poisson 极限、有限标记恒等式与所需 Fourier 积分均在文内推导。
+Proof location (section numbers of this report): REFLECTION.md §§1–6。
+Most fragile step: 2^ω(T) 的倾斜给强度 2。须先固定足够多的分段人数再积分位置，未声称平均平方在不条件化时同样可求和。
+Numerical checks done (what, code location, result): code/reflection.py，924 个多重集、6468 个数值乘子、256 个真素数子集上精确转权及常数检查。
+What this does NOT show: 不保证逐个 T 接近，尚须给出到素数的换测度。
+Inputs still missing for the target: 由坏大素因子作独立变量对不光滑标签上筛。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 计数 b<1/3 的惰性光滑素数并回测共享阈值。
+=== END CARD ===
+```
