@@ -7,7 +7,7 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from mainterm import prices
 from allowance import price_bounds
-from compare import prefix,sqhi,small
+from compare import prefix,sqhi
 from jointprice import select
 from complement import loglo
 
@@ -19,9 +19,14 @@ def data(damp):
     else:x,y=prices('code/receipts/calibrated.csv',True)
     f,g=price_bounds()
     return [sqhi(a) for a in x],[sqhi(b)*F(41,16*5159) for b in y],[c+d for c,d in zip(f,g)]
-def components(stage,mixstop,factor,growth,damp,n=128):
+def components(stage,mixstop,factor,growth,damp,n=128,panels=0):
     assert stage in (17,20,35) and 0<=mixstop<=min(stage,20)
     u,v,f=data(damp)
+    if panels:
+        from finalprice import panel
+        assert 1<=panels<=3 and factor==F('1.004') and growth==1
+        f=f[:]
+        for i in range(panels):f[i+1]+=panel(i)
     alpha=F('1.846')*factor/(38*loglo(2))
     raw=prefix(stage)
     grp=select(n,mixstop)
@@ -91,6 +96,18 @@ def rows(stage,mixstop,damp=0,n=128):
         vals=[value(u,F(cap)) for u in options]
         print(s,z,cap,*max(vals))
     if damp:print("simple",*simple(stage,mixstop,n))
+def suite(stage,count):
+    # Final groups. For (220) the charged panels must match the omitted candidates.
+    assert stage in (20,35) and 0<=count<=3
+    a=F('.001642')
+    print('stage',stage,'maximum allowed in 1e-9, chosen in 1e-9, squares up x1e15, total norm up x1e12, mixed group indices')
+    for m in range(count+1):
+        options=components(stage,20,F('1.004'),F(1),1,panels=m)
+        v=max(value(u,a) for u in options)
+        print('centered',m,*v)
+    for flag in ('G','U'):
+        v=simple(stage,20,paid=a if flag=='G' else F())
+        print('clipped',flag,*v)
 def rational():
     for stage,d,A,R,y in ((17,47800000,22619941245245,24917478663242,199988750948),
                           (20,47100000,22840627945309,25138165363305,199986166072)):
@@ -99,4 +116,5 @@ def rational():
         print(stage,*v)
 if __name__=='__main__':
     if sys.argv[1]=='rational':rational()
+    elif sys.argv[1]=='suite':suite(*map(int,sys.argv[2:]))
     else:rows(*map(int,sys.argv[1:]))

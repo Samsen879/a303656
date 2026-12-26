@@ -1459,3 +1459,21 @@ Inputs still missing for the target: 同时约束多轮的原生算术，例如 
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 检查 (274) 的真实候选和最适合利用原局部等式的范围。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-82
+Lane / sub-task / target: A / 101–241 的校准面板 / N-COND
+Headline (one sentence): 第三个面板有 79692407 颗，扣 (205) 后正偏差范数小于 .001886654。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): NATIVE §5.4 的三个整数区间，面板 $(38,44,7,101,241)$。
+Hypotheses / conditions (verbatim): $2^{38}<p,\ D<2^{44},\ C\le7,\ 101\le q\le241$，按 (174)、(205) 取指定校准质量的 .996 倍。无 GRH 假设。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit，P-GRH-42–43、49、52–53。
+Proof location (section numbers of this report): NATIVE.md §§2、5.1、5.4。
+Most fragile step: 正部在每个投影格内取，混合应用时只删本面板的精确范围。
+Numerical checks done (what, code location, result): code/panel.sh、code/panel.py，3392 个对数桶，正部平方和上端 3559461722920·10^−18。
+What this does NOT show: 未界任意 C 或任意 D 的偏差。
+Inputs still missing for the target: 其它候选的总费用。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 对照全部前缀的 (240) 份额。
+=== END CARD ===
