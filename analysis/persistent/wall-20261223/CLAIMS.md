@@ -799,3 +799,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 在两阶相同且超过根号的真实素域内做全覆盖和实际核正反检验。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-41
+Lane / sub-task / target: A / 每颗都大于平方根的覆盖 / P196 与 (N)
+Headline (one sentence): 即使每一颗修改后的两阶都超过一个固定的超平方根幂，仍有任意晚的同一光滑窗能多重全覆盖，也有逐颗同阶同点数的正表，真实二阶可任意小。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): HIGHORDER §1。固定 δ=10^−5·2^−256。改 ≤X^.651 颗 U⊂S_.4，h=g=D>p^(.5+7δ)，短本原方向均有全阶，所有准确阶与公共幂满足 (K7)、(K15)。负表一份 c=01 targets 处处至少 X^.03 重，C(S_.4)≥X^.016。正表全部固定 targets 的真实并集 X1 二阶 ≤3ξ。
+Hypotheses / conditions (verbatim): 固定 B₀≥5、B₁≥1、ξ>0，X 充分大，起点未有效化。真实有限域内允许分素数改局部底数，按 RESERVE 的预置记录池取样。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-NTAIL-20、P55，P-WALL-09–10、26、29、38、40。
+Proof location (section numbers of this report): HIGHORDER.md §§1–7。
+Most fragile step: E 和有利记录仅用于估计命中概率。先抽点后定底数和一个 target，按同 D 删重零线最多损失一半。稀薄标记只在正表预定。
+Numerical checks done (what, code location, result): code/high_order.py 核对幂，p=358667，D=1309，12960 个准确阶频率，1713481 个输入穷举与 44 组两表完整 fibre。另见 P40 的任意子集测试。
+What this does NOT show: 不规定原生 3,5 的跨标签小整数关系。有限几何检验不证明存在可实际列出的这类整窗。
+Inputs still missing for the target: 原生结论仍需超出已列信息的跨标签约束。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 放回近满阶背景，检查逐颗超半的完整正反模型和加法账。
+=== END CARD ===
+```
