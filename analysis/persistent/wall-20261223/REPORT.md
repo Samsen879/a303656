@@ -1,6 +1,6 @@
 # P196 到底挡在哪里
 
-**B(2) · 在真实光滑素数上，即使两份局部底数表逐颗同阶、同目标点数、同指定低位 trace，均满足原生整数的全部单方向分圆大小界，仍可一份用真实并集核避开任意固定目标，另一份在任意晚的尾部全覆盖。**
+**B(2) · 在真实光滑素数上，即使两份局部底数表逐颗同阶、同目标点数、同指定低位 trace，均满足原生整数的全部单方向分圆大小界，仍可一份用真实并集核避开任意固定目标，另一份在任意晚的尾部全覆盖，因此仅靠这些约束不足以证明 (N)。**
 
 ## 1. 判据类的精确定义
 
@@ -40,6 +40,8 @@ $b_u=(\alpha_u-\delta_u)_+/(1-\delta_u)$，其余质量给好子集，内部各�
 ## 2. req 表
 
 记 $S_b(X,d)$ 为 $(X,2X]$ 中 $d\mid p-1$ 且每个素数幂因子均 $\le X^b$ 的惰性素数。$S=S_{.453}(X,1)$。$\operatorname{req}(C)$ 为 $C$ 蕴涵「每个充分大的 $S$ 中至少固定正比例有 $H>p^a$」的指数上确界。$\operatorname{req}_1$ 将正比例换成密度一。下表给出**已证下界**。固定光滑窗内 $H,D$ 的密度一门槛均含端点，可再加任意趋零增量。真正的 incidence 幂和由细窗取极限得到的正比例幂仍按开端点读。实际固定底数下没有凭空给出最优上界。见 [WALL §4](WALL.md)、[LIMITS](LIMITS.md)。
+
+**判读。** 对 (i)、(iv)、(v)，保标签总价就仍有门槛，改按命中点去重就能严格越过这条相加下界。对 (ii)、(iii)，分摊或取目标价会改变所需的幂或把要求转给最大 incidence。对 (N)，下面的反例只排除靠所列信息完成证明。读最短的 B(2) 证明可直接看 [MODEL §§1–6](MODEL.md)，正反表的更强版本见 §§3.6–3.7。
 
 **先看量词。** Erdős–Murty (1999) Theorem 5(1) 的原文容许任意趋零增量。由 [P-WALL-04](SOURCES.md) 的不交窗反证，给定任意固定例外比例 $\eta>0$，已有某个固定 $\gamma>0$ 使每个充分晚的 $S$ 中至少 $1-\eta$ 比例同时有 $\min(h,g)>p^{1/2+\gamma},\ D>p^{2/3+\gamma}$。同样适用于任何可证固定正密度的素数族。这里的 $\gamma$ 可依赖 $\eta$，该论证未有效化。固定一个 $\gamma$ 让例外比例趋零，是强得多的要求。
 
@@ -174,7 +176,7 @@ $$
 
 ### 3.8 一条真实方向和一张完整覆盖之间还差什么
 
-**两条整数关系要有同一颗见证。** [PAIRED](PAIRED.md) 将覆盖分为 $c=01$ 的零线 $2b+1=s(2a)\bmod D$ 与模 $D$ 的单点。任一真实惰性素数能以一个固定 target 接下整条线，当且仅当它整除 $\gcd(5^D+1,9-25^s)$。接下单点及它的所有 lift 则等价于整除 $\gcd(9^D-1,25^D-1)$。可以用比 $D$ 更小的周期。
+**两条整数关系要有同一颗见证。** [PAIRED](PAIRED.md) 将覆盖分为 $c=01$ 的零线 $2b+1=s(2a)\bmod D$ 与模 $D$ 的单点。任一真实惰性素数能以零 target 接下整条线，当且仅当它整除 $\gcd(5^D+1,9-25^s)$。接下单点及它的所有 lift 则等价于整除 $\gcd(9^D-1,25^D-1)$。可以用比 $D$ 更小的周期。
 
 若最小命中重数为 $r$，输入空间为 $G$，以 $\mathcal W(I)$ 记请求子表 $I$ 的不同原生见证的并，则原生 (N) 必须有
 $$
@@ -206,6 +208,22 @@ $k=1$ 时右边取 $r$。左边是每颗至多接 $k$ 行时最少要丢弃的�
 
 **同一组标签若改收行价，结果相反。** [RAY_ENERGY](RAY_ENERGY.md) 在每个短本原方向上遍历所有单位标量。高度排除了零线命中，把核施于一维单位群，便得到补点的同轮相交下界 (RE1)。当 $h=g$、每颗至多用常数个补点，且是同一晚窗内的全盖时，未乘 $I,\kappa$ 的 $1/H$ 行价和至少是常数乘 $\log X/\log\log X$。上面树的补点正好属于这一类。异长轴和大非零 fibre 的损失见 (RE2)。若把这个投影下界直接改作逐方向相加的充分测试，取同一方向、标量 1 所给出的目标，便重新遇到 $D$ 的 P196 型约束。
 
+### 3.11 历史费用能降到多少
+
+先固定完整素数块的次序。记 $s$ 为单颗低位支撑或同轮两颗低位支撑之并的**不同素数个数**。在 (9) 中把整项系数 $\kappa_q I$ 改作 $f_s$，自项和全部有序异项仍按 [HAAR_TREE (HT1)](HAAR_TREE.md) 计。所有支撑均 $>31$ 时，原 C 对应 $f_s=2^s$。以下结论的预算与容许输入不同。
+
+* **预算 $0<b<1$。** [STOP_SQUARE](STOP_SQUARE.md) 给出有效系数 $f_s=A_s(b)=\max_{\sum x_i^2\le b,\ x_i\ge0}\prod_{i=1}^s(1-x_i)^{-1}$，(SS3) 给出有限公式。累计待报的真实并集比例平方，达到 $b$ 就失败停止，否则只走好子点。任一先前 $s$ 块的未停止子概率相对 Haar 最多放大 $A_s(b)$。收费 $<b$ 保证有成功路径。$b\le1/4$ 时继续的节点沿用 $\delta=1/2$ 的核。更大的 $b$ 可以用均取好点的规则。一般局部模型若 $f_0=1$，充分性要求 $na^2+f_n(1-a)^n\ge b$，因为先在 $n$ 个独立块各终止比例 $a$ 的方向，再给每条幸存方向串一颗单独的新素数，就能以任意接近左侧的价格全盖。因此 $\log f_s$ 的最小主项恰为 $\sqrt{bs}$。
+* **预算 1，一般局部模型。** 固定 C、$0\le f_s\le2^s$，任何一处严格折扣都会误判。用 (SS8) 从折扣位置倒着选前面各轮终止比例，根的价格仍严格低于 1。这里没有要求分圆高度。加上准确阶高度、限制同一晚窗、禁用空低位后，[ONE_GATE](ONE_GATE.md) 仍给 $\liminf(\log f_s)/\sqrt{s}\ge\sqrt{b/f_1}$，假设价格至多指数增长。$b=1$ 时 $f_s=A^s,\ 1\le A<4/3$ 仍会误判。
+* **预算 1，控制空低位。** 对 $\log X\ge1000$ 的一个原生窗，若所有支撑均 $>31$，只含一个支撑的标签在每轮的坏比例小于 $.31$。对周期 $q^j$ 分别用 $9^{q^j}-1$ 的高度和 $(p-1)/2$ 的整数计数即可。[PATH_CREDIT](PATH_CREDIT.md) 用真实核正部和到达路径累计的剩余量分别计费，给 $f_s=(7/4)^s$，或另取 $f_0=1,\ f_s=\tfrac43\min\{(3/2)^s,\exp(\sqrt s+5)\}$（$s\ge1$）。两套都充分。不能将各自的价格逐项取小，也没有把此单窗单独接到一个已付前缀上。
+
+这些有效改进在同轮仍至少收取每对价格的乘积。即使限于最后一项的面板，$S$ 内也有正比例的 $(p-1)/2$ 不含 $\le31$ 的素因子。因此仍触发相应的 P196 测试。
+
+### 3.12 能否按点把相对反例改回真实底数
+
+[WITNESS_DENSITY](WITNESS_DENSITY.md) 检验 §3.8 的共同见证。固定 $v$，用 [LAST](LAST.md) 或 [THIN](THIN.md) 指定的抽样律。即使看完表再给每个素数块 $\mathbb F_l^2$ 任意选一个共同双射，典型表也只有 $O_v(1/\log X)$ 比例的零线能被一颗原生素数的某条 fibre 整行接手。理由是原生联合阶 $d$ 必须整除 $D$，每个 $l\mid d$ 至多容纳一个完整方向。联合阶恰为 $d$ 的素数又都整除 $9^d-1$。对所有真约数相加，再用逐行独立性对换坐标取并，即得 (WD1)。故典型表的共同亏空无须先假设 (N)。
+
+[FRACTIONAL_WITNESS](FRACTIONAL_WITNESS.md) 更允许一行由多颗素数按点分拆。每颗总份额至多 $\lfloor X^{.2v}/2\rfloor$，按点封顶为 1，按每条模型零线及全部 lifts 的 Haar 质量取平均。允许每次指派独立选 parity 和固定 target，原生周期也可不整除模型周期。接手任一固定正比例，仍须每行平均用到 $\Omega_v(\log X)$ 的零目标份额或 $\Omega(X^{v/36})$ 的非零目标份额。要点是 lifts 上零目标的条件概率只有 0 或 $(d,D)/d$ 两种。非零目标若有两轴共同活跃的块，就用完整陪集对的交点数限制块内的命中。余下小周期倍数的标号用单轴高度控制总颗数。这是转用一份指定覆盖的限制。真实覆盖并不需要从某份随机表转来。
+
 ## 4. 数值与重放命令
 
 从仓库根运行。每个脚本开头说明重放入口。除已注明的 C++17、GMP 外只需 Python 3 标准库。各组可单独执行，长计算分开运行。
@@ -226,7 +244,7 @@ for name in macro_sieve band native_gap majority endpoints critical ratio_classe
 do
     python3 -I -B -S "code/$name.py"
 done
-for name in cover model_bounds global_pair supply select_cover background twin_panel twin_directions multiple reserve high_order scaled_pool last_axis signed_height repair paired radius thin_sample trace_recover order_blind bridge haar_load haar_tree inflation haar_energy ray_energy
+for name in cover model_bounds global_pair supply select_cover background twin_panel twin_directions multiple reserve high_order scaled_pool last_axis signed_height repair paired radius thin_sample trace_recover order_blind bridge haar_load haar_tree inflation haar_energy ray_energy stop_square square_cover one_gate path_credit witness_sparsity fractional_witness
 do
     python3 -I -B -S "code/$name.py"
 done
@@ -250,6 +268,8 @@ done
 |Haar 与实际历史|1061 颗真实标号上的局部底数，固定 C 取 $\sqrt I$ 费用 $<.978$ 仍全盖。十亿原生前缀 50931238 个公因子桶，另用 4540 个有序对逐轮直验。|[HAAR_TREE §1](HAAR_TREE.md)、[HAAR_LOAD §2](HAAR_LOAD.md)、[HAAR_WHOLE §3](HAAR_WHOLE.md)|
 |短方向与行价|67373 个周期有序项中，不计两轴不平衡会错 10268 项。另核 8582 个原生投影格和 507604 个同轮格。|[RAY_ENERGY §4](RAY_ENERGY.md)|
 |共同素因子|1850 个斜率有 274 对行和真实见证，其中 264 对周期严格下降。模 33 核验 54 种分配。|[PAIRED §4](PAIRED.md)|
+|历史系数与停止|110689 组有限乘积，192 棵原生树和 4059 颗局部标号的整盖。另核 23822 个非空阶桶，以及另一组 192 棵树。|[STOP_SQUARE §4](STOP_SQUARE.md)、[ONE_GATE §5](ONE_GATE.md)、[PATH_CREDIT §3](PATH_CREDIT.md)|
+|整行与分数见证|33720 次整行判定、$4\cdot9!$ 次块重排。分数版核 3360 组零投影、635040 个共同输入和 448 条非零测试线。|[WITNESS_DENSITY §5](WITNESS_DENSITY.md)、[FRACTIONAL_WITNESS §5](FRACTIONAL_WITNESS.md)|
 |最短关系|原生 85488 个纤维。模型 $257^2$ 格用 242 条零线和 4096 个点达到 (SR4)。另核 1888 项高度关系的小标号抽样。|[RADIUS §3](RADIUS.md)、[TRADEOFF §4](TRADEOFF.md)|
 |原生增量与端点|预筛取整 1718 步。六个窄段的最大一组 10270 颗光滑素数。16 颗 601 位二进制素数逐个除数核对。|[DIVISOR_INTERVAL §6](DIVISOR_INTERVAL.md)、[MAJORITY §6](MAJORITY.md)、[ENDPOINTS §4](ENDPOINTS.md)|
 
@@ -267,7 +287,7 @@ python3 -I -B -S code/twin_replay.py check
 ## 5. 走不通的路线及原因
 
 1. 换非零点数公式或只提高矩数。$z=0$ 和 $b<1/3$ 的正比例子窗都能单独造成强制条件。按幂公式收费与有证据的逐素数平均必须区别。未从文献最优性作任何反推。
-2. 只靠分拆或分岔增加轮数。同一路径的数字总数不变。只靠逐点去重确能省钱，但 (U2) 仍须同时适用于全部子集，(K7) 也没有排除覆盖。只按 $I$ 统一打折也会失去充分性，见 §3.10。
+2. 只靠分拆或分岔增加轮数。同一路径的数字总数不变。只靠逐点去重确能省钱，但 (U2) 仍须同时适用于全部子集，(K7) 也没有排除覆盖。在一般局部模型用预算 1 直接打折还会失去充分性。能改变的范围见 §§3.10–3.11。
 3. 希望由大阶分布直接得到 (N)。同一颗的全部 fibre 点数也看不到不同标号在共同环面上的方向兼容性。把一切次数的代数高度当作已给输入同样不行，见 [POWER §1](POWER.md) 的 P55 下界。
 4. 文献边界见 [SOURCES](SOURCES.md)。已核 Erdős–Murty 与 Pappalardi 两份原文。Agrawal–Pollack、Kurlberg–Pomerance、García–Voloch、Heath-Brown–Konyagin、Vyugin–Shkredov、Shkredov、Corvaja–Zannier 及 Ford 的其余定位均为 **UNVERIFIED**，不靠它们定案。没有声称已穷尽更新的进展。
 
@@ -279,24 +299,24 @@ python3 -I -B -S code/twin_replay.py check
 
 ## 7. 唯一最好的下一步
 
-在原生 $3,5$ 上先攻 [PAIRED (JZ2)](PAIRED.md) 的**共同见证亏空**。固定 (B10) 的短支撑族，把零线按 $G_0(D,s)$、补点按 $G_1(D)$ 挂到同一批真实素因子上。目标是只靠算术证明每个这种高重表必有一个行子集的见证太少。它能直接检验反例用到而 (LQ1) 漏掉的输入。单独强化固定比例的大阶结论不会区分两份同阶表。
+在原生 $3,5$ 上检验 [PAIRED (JZ2)](PAIRED.md) 对**刻意选取斜率的高重请求表**是否也成立。先集中于 [WITNESS_DENSITY (WD3)](WITNESS_DENSITY.md) 这一个必要条件。若有这样的反例，就必须有至少 $X^{1/2+(71/30)v}$ 颗不同的真素数 $\ell$ 同时整除某一行的 $5^D+1$ 和 $9-25^s$，并且两平方阶同为一个位于 (WD3) 粗糙区间的无平方因子数 $d\mid D$。目标是证明这些方向不能同时凑出给定重数。典型表已经排除，单独强化固定比例的大阶结论不能区分两份同阶表。
 
 ```text
 === RESULT CARD ===
-Claim ID: P-WALL-80
-Lane / sub-task / target: A / (iii)(N) / 同轮短方向上的单位投影 / P196 与 (N)
-Headline (one sentence): 短方向的全部单位标量迫使单窗内同阶补点的裸行价发散，解释真实最大价的作用。
-Claim type: PROVED
-Polarity: POSITIVE
-Exact statement(s): 全盖要求 (RE1)，从而 (RE2)。在 (X,2X]，原生或满足 (LQ1) 时，行价和下界为 (RE3)。h=g 的补点若每颗至多用常数个点，其未乘 I、κ 的行价和至少为常数乘 log X/log log X。P76 在同一批标签上由此区分真实最大价和行价。
-Hypotheses / conditions (verbatim): 一份固定目标，零线加指定点。2R²<D，零线 λ>R，RE3 用 log(2X)≥48。只给一窗，不假定任意跨窗盖能切成一窗。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-62、66、76，P-NTAIL-33，R01/S1 §§3–5。
-Proof location (section numbers of this report): RAY_ENERGY.md §§1–4。
-Most fragile step: 单位标量计数需在两坐标恢复真实 parity。共同低位 gcd 必须分两轴控制，异长损失 A 可能取等。
-Numerical checks done (what, code location, result): code/ray_energy.py，共 67373 个周期对、8582 个原生投影格、507604 个同轮格。RADIUS 的 257² 测试在 (RE1) 取等。
-What this does NOT show: 未断言所有 1/H 无放大判据都充分。非零目标点数大或两轴不平衡时有损失。
-Inputs still missing for the target: 逐方向相加的测试仍要求 D 跨过 P196 型门槛。
+Claim ID: P-WALL-86
+Lane / sub-task / target: A / (N)(iv) / 分数接手模型线 / P196 与 (N)
+Headline (one sentence): 即使分数接手、任意共同块置换，典型表回收正比例的零线质量仍需每行平均对数级零目标份额或幂级非零份额。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 典型表以 1−o(1) 概率同时满足 (FW1)–(FW2)，真素数当中容许周期不整除模型周期者，允许不同指派选不同 parity、target。纯非零版不要求随机斜率。
+Hypotheses / conditions (verbatim): P85 的抽样和模数，v 先固定，起点未有效化。每颗真素数总份额至多 k=⌊X^(.2v)/2⌋。每次指派在全部 lifts 上固定，按点截断为 1 后对零线平均。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-15、57、63、65、85。P-NTAIL-20 (T1)，陪集大小 a,b 满足 (ab)^(1/3)≥300，非零和。
+Proof location (section numbers of this report): FRACTIONAL_WITNESS.md §§1–5。
+Most fragile step: 共同活跃块上的 l 个点相关，只能用完整笛卡尔积交点数充当分子。没有此块时先按小阶高度删除有限批真素数。
+Numerical checks done (what, code location, result): code/fractional_witness.py，3360 组零投影、635040 个共同环面点、448 条非零测试线全部通过。
+What this does NOT show: 不限制原生覆盖的构造，也不排除刻意选择的对齐表。
+Inputs still missing for the target: 若企图转回原生，仍缺足够多具有共同真素因子的指定方向。
 Suggested target status: DONE
-Proposed next sub-task (at most 3 lines): 与真实最大价的反例分开，归入误判边界。
+Proposed next sub-task (at most 3 lines): 把典型表和最坏表区分开，汇总检验。
 === END CARD ===
 ```
