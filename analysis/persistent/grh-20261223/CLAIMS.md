@@ -541,3 +541,21 @@ Inputs still missing for the target: 在 Euler 正递推中保留 DD' 的阈值�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 按整个 dyadic 区间对正系数乘积作指数上界。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-31
+Lane / sub-task / target: A / 大 top 的完整同轮乘积尾 / N-COND
+Headline (one sentence): 对所有奇共同阶不筛素性，保留 DD' 阈值可把 200 bit 的同轮核上界压到 0.00010922。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): DYADIC (123)–(125) 全部 801 个截点，含任意大的 top 及其全部高次幂。T(120)<0.009979，T(400)<1.889·10^−9，T(800)<1.157·10^−17。这里 T(l) 是表函数。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 只在 (121) 用 (1,1,1) 第一族。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-26、30，基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P33 (G2) 说明同轮核意义。
+Proof location (section numbers of this report): DYADIC.md §§2–2.4。
+Most fragile step: 先放大整个区间的正系数低位积，再计两个正 top 幂，位移和分母的方向相反。指数截断后必须付清所有余项。
+Numerical checks done (what, code location, result): bash code/dyadic.sh，22999 奇素数、222 大段、801 行价格及无穷尾。独立 Python 重算 6541 奇素数和 16 段，全部通过。
+What this does NOT show: 还没有把实际每个共同阶的多重标签视作至多一个标签。
+Inputs still missing for the target: 各阶权的高值和较低共同阶上的桥段。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用平方阈值和 log 凹的增长曲线付同一共同阶的多份费用。
+=== END CARD ===
