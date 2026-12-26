@@ -1499,3 +1499,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 把不同低位分到不同 top，控制准确阶。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-76
+Lane / sub-task / target: A / (i)(iii)(N) / Haar 与实核分离 / P196 与 (N)
+Headline (one sentence): 固定 C 或 (X1)，去除历史 inflation 后，式 (9) 全价格趋零仍能全盖。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): (HT2)–(HT7)。同一 S 的两份局部表保留全部指定低位 trace 和准确阶高度。四类最大价格下 B₁≤κ*(4/(T+1)+o(1/T))。负表固定目标全盖且几乎处处只命中一次；正表 (X1) 真实并集二阶 <2^(−r/5)，可含任意附加历史。
+Hypotheses / conditions (verbatim): B₁ 指 (HT1) 中 F 恒为 1，保留所有同轮项，使用真实最大 fibre 价。任意给定前缀、B₀≥5，充分大的 1024 倍数 r，T=r/1024 只计路径深度，起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-09、22、57、75，P193–195 的单位类应用，R01 (1)–(9)。
+Proof location (section numbers of this report): HAAR_TREE.md §§2–5。
+Most fragile step: 指定准确阶在新增 q 上不含 q 时只沿一条路径走；正面终点合并只多付一次 2^r。补点改同号以消去其它 targets 的零线。
+Numerical checks done (what, code location, result): code/haar_tree.py，1061 颗有限域对照，四层 126805 个终点核 370 次分枝计数，剩余深度至 1024 核 (HT3) 理想层和。
+What this does NOT show: 不能代入全体 1/H，也未说负表 (9) 原价小。未证明真实素数有这种方向。
+Inputs still missing for the target: 纯函数降价规则的边界与整表拼接。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 检查任意单点 inflation 折扣及全部子集投影。
+=== END CARD ===
+```

@@ -3,7 +3,7 @@
 from collections import Counter
 from fractions import Fraction as F
 from hashlib import sha256
-from math import prod
+from math import prod, gcd
 from pathlib import Path
 import sys
 
@@ -124,6 +124,44 @@ def build():
     return energy
 
 
+def branch_counts():
+    """Small separate test of the extension step conditional on a fixed root."""
+    primes=iter(p for p in fk.primes_upto(10000) if p>=5)
+    rows=[]
+    level=[[]]
+    depth=4
+    for t in range(depth,0,-1):
+        nxt=[]
+        for path in level:
+            q=next(primes)
+            m=1+(2*q+t)//(t+1)
+            for k in range(q+1):
+                u,v=(1,k) if k<q else (0,1)
+                z=(v-1)//3*3+1 if u*v and k<m else v
+                branch=path+[(q,u,v,z)]
+                if k<m:
+                    rows.append(branch)
+                else:
+                    nxt.append(branch)
+        level=nxt
+    assert not level
+    mass=sum(1/F(prod(a[0] for a in branch)) for branch in rows)
+    assert 1<=mass<2
+    total=0
+    for i in range(13):
+        for j in range(-12,13):
+            if gcd(i,j)!=1:
+                continue
+            for k in (2,3):
+                count=Counter()
+                for path in rows:
+                    e=prod(x[0] for x in path if (i*x[k]+j*x[1])%x[0])
+                    count[e]+=1
+                assert all(n<=depth*(1 if k==2 else 3)*e for e,n in count.items())
+                total+=1
+    print("branch count",depth,"levels",len(rows),"endpoints",total,"tests")
+
+
 def profiles():
     for n in (2,5,8,32,101,1024):
         # Optimal stopping comparison by finite backward recurrence with
@@ -151,5 +189,6 @@ def profiles():
 
 if __name__=="__main__":
     profiles()
+    branch_counts()
     build()
     print("PASS")
