@@ -1239,3 +1239,23 @@ Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 安排补位表，按每一笔所需数额从最大的真实贡献者开始替换。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-63
+Lane / sub-task / target: A / 高度余额 / 候补表 / P196 与 (N)
+Headline (one sentence): 能对所有本原方向的全部准确阶同时把新增高度压到次幂，并禁止命中前缀重方向。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): 给 f=p^o(1)≥1，η→0，充分大二进截点 P 后两份候补表合计满足 (LQ6)，每颗都有 (B21)，保持 (B15)。必用集合 U 到 Z 至多 Z^(.5+o(1)) 颗，负表在每个 U_j 全盖。正表仅用真前缀至 10^9 与 p>P 候补表时真实二阶 <.955。
+Hypotheses / conditions (verbatim): P 的起点及选窗未有效化。n=(p−1)/2，惰性 p>3，本原 W，T=‖W‖φ(e)，奇数 e。局部底数。正面每份固定 targets、所有 parity。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-24、29、56–58、62。
+Proof location (section numbers of this report): THIN.md §§1–4。
+Most fragile step: 零线小概率与补点大概率分开，后者的高度下限 1/8 独立于 a。所有检验参数多至 O(X^(2/a+1))，先固定 a 再增大 X。
+Numerical checks done (what, code location, result): code/repair.py 核对五组精确幂余量，code/signed_height.py 核对前缀两矩，code/last_axis.py 核对低位 trace。
+What this does NOT show: 没要求把候补底数全部用上，没有给 10^9<p≤P 的原生行算正面费用。
+Inputs still missing for the target: 把候补表嵌回原生分布并严格满足 (LQ1)。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 从最大的原生贡献者起逐个释放。
+=== END CARD ===
+```
