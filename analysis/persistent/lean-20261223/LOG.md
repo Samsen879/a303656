@@ -416,3 +416,26 @@
 - 18:00　Rough 单文件预检退出码 0。
 - 18:00　RoughBoth 单文件预检退出码 1。
 - 18:00　定理 11 的条件正性、定理 12、式 (2) 的条件推论和模 5 非恒定实例通过。lake build 7475 个任务成功，审计 322 条主陈述与 429 份公理清单。
+- 18:01　RoughBoth 单文件预检退出码 0。
+- 18:01　Lake 构建 Rough、Frozen 返回 0。
+- 18:01　Weighted 单文件预检退出码 1。
+- 18:02　Lake 构建 Weighted 返回 0。
+- 18:02　Blend 单文件预检退出码 1。
+- 18:02　Blend 单文件预检退出码 0。
+- 18:03　Lake 构建 Blend 返回 0。
+- 18:03　TestTail 单文件预检退出码 1。
+- 18:03　TestTail 单文件预检退出码 0。
+- 12-26 18:04:05　Lean 单文件核验 `TestTail.lean` 未通过（1 处），L105:4: error: Application type mismatch: The argument。
+- 18:04　Lake 构建 TestTail 返回 0。
+- 18:05　PassTail 单文件预检退出码 1。
+- 18:05　Drop 单文件预检退出码 0。
+- 18:06　PassTail 单文件预检退出码 0。
+- 18:06　Lake 构建 Drop 返回 0。
+- 18:06　Lake 构建 PassTail 返回 0。
+- 18:07　EulerBound 单文件预检退出码 0。
+- 18:07　Lake 构建 EulerBound 返回 0。
+- 18:07　T9 单文件预检退出码 0。
+- 18:08　Lake 构建 T9 返回 0。
+- 18:08　Lake 构建 Weighted、Blend 返回 0。
+- 18:09　TailExample 单文件预检退出码 0。
+- 18:13　引理 8 的底数 5 版 ⇒ 定理 9 ⇒ 式 (16) ⇒ A2 通过 Lake 与增量审计。355 条主陈述，465 个传递公理清单。保留 PrimeTail 明示条件。

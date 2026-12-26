@@ -1,4 +1,4 @@
-F1–F7 全部完成。F8 已证 A2 的收敛、密度、命题 13 和由式 (16) 推出零集等式的全部步骤。
+F1–F7 全部完成。F8 已将 A2 归约到引理 8 的底数 5 输入，并将 V 归约到 (I.3) 第一等式。
 
 ## 已形式化的定理
 
@@ -88,6 +88,11 @@ F1–F7 全部完成。F8 已证 A2 的收敛、密度、命题 13 和由式 (16
 |`AC.Precision.tangent`、`AC.Precision.relative_algebra`、`AC.Precision.inherit_bound`、`AC.Precision.A2_17`|A2 定理 11，式 (16) ⇒ (17)|
 |`AC.Precision.mark_limit`、`AC.Precision.detect`、`AC.Precision.A2_19`|A2 定理 12，给定 (17) 的条件证明|
 |`AC.Precision.A2_from_relative`、`AC.Precision.positive_iff`、`AC.Precision.density_from_relative`|A2 主定理 A 与式 (2) 的条件推论，合成 (N) 和 (I.3)|
+| `AC.Tail.large_eq`、`AC.Tail.orderTail_eq`、`AC.Tail.frozen_atom`、`AC.Tail.weighted_kernel` | A2 第 8–11 页，删除小素数幂，固定过去后的带权碰撞界 |
+| `AC.Tail.finite_local`、`AC.Tail.finite_relative`、`AC.Tail.relative_tail`、`AC.Tail.A2_16` | A2 第 11–12 页，定理 9 的一致界推出式 (16) |
+| `AC.Tail.weight_drop`、`AC.Tail.tail_horizon`、`AC.Tail.tail_band`、`AC.Tail.T9` | A2 第 8–9 页，引理 8 ⇒ 定理 9 的底数 5 版本 |
+| `AC.Tail.A2_of_L8`、`AC.Tail.POS_iff_LP_of_L8`、`AC.Tail.density_of_L8`、`AC.Tail.from_tail` | R2 L9、R1 L17–21、D-CRIT §10 的条件合成 |
+| `AC.Small.orders7`、`AC.Small.sample_tail`、`AC.Small.frozen147` | A2 式 (11)、(16) 的有限实例 |
 
 ## FINDINGS
 
@@ -105,15 +110,17 @@ P1 的真实零值前提与 (N) 的全称前提均未声称有独立证明。非
 
 整数 CRT 假设每个非负指数对都被某个赋值 1 的素数排除。未证明该全称假设或构造 genuine joint-nonregular 素数。实例取 7、19 和 lifts 9、23，得到 7604 mod 17689，排除 (0,0)、(1,0)，并证明 (0,1) 未被这组 lifts 排除。因此实例没有给出整数反例。
 
-F8 的 SecondBound、L² 与几乎处处收敛、ρ 的密度和条件期望均已证明。尚缺支集内零集为零测集及 V 的算术估计。A2、V 是可展开的命题定义，未加入任何公理。
+F8 的 SecondBound、L² 与几乎处处收敛、ρ 的密度和条件期望均已证明。若给出引理 8 的底数 5 版本 PrimeTail，已证支集内零集为零测集。尚未证明 PrimeTail 和 V 的算术估计。A2、V 是可展开的命题定义，未加入任何公理。
 
 `I3` 是原文 (I.3) 第一等式，即每个固定 q 上实际 W 与 f_q 之差的窗口均方趋于 ‖f∞−f_q‖²。保留了完整指数域和零余数。模 120 的定模实例只把真实 f₁₂₀ 在四个最小值类上置零，证明对应频率 1/30 与上界 2/15。该实例没有代替 W 的算术估计。
 
-四个独立 Haar 输入的连续像给出实际输出律 ρ。核验模 120 余类 50 的 ρ 质量为 7/1800，四个零输入的输出模 120 为 106。50 类的极限函数积分为 π·7/1800，存在支集内极限严格为正的点。已知支集外逐点为零，尚需 H({f∞=0} ∩ supp ρ)=0。
+四个独立 Haar 输入的连续像给出实际输出律 ρ。核验模 120 余类 50 的 ρ 质量为 7/1800，四个零输入的输出模 120 为 106。50 类的极限函数积分为 π·7/1800，存在支集内极限严格为正的点。已知支集外逐点为零，在 PrimeTail 下亦有 H({f∞=0} ∩ supp ρ)=0。
 
 命题 13 对任意有限素数集 P，采用公共步长 2∏(p−1)，p=5 选底数 3，其他坐标选 5。所得模数充分，未要求最小。验证 P={5} 时 f₆₂₅=f₅，模 5 零类上 μ 质量为 0，ρ 质量为 4/25。
 
 A2 式 (16) 的前提 RelativeBound 要求同一个正实数控制所有素数截断，且只在条件均值严格为正的点使用。真实模 5 的非恒定密度在每层都可取系数 1，未据此推断极限密度有同样性质。
+
+`AC.Tail.PrimeTail B` 要求每个整数 P≥5 和每个有限素数集 S，若 p∈S 都满足 p>P 且 ordₚ(5) 的素因子全部 ≤P，则 ∑ₚ∈S 1/p ≤ B。未形式化 PS02。由该条件推出 (11) 的一致界 c。直接对冻结小素数的有限联合分布求平均，得到系数 2c 的 (16)，无需假设逐个 θ 的 (14)。模 7、49 的删余阶为 1、7，模 49 的除数和为 393/343。模 147 在全部输出上核验了小模 3 和尾模 49 的分解及条件界。
 
 Romanoff 级数采用阶的二进分段，保留 5 的全部幂。所证辅助上界是 O((log T)²)，只用于收敛性。未证明 V 对 T1、T2 的定量尾界。
 
@@ -123,4 +130,4 @@ Romanoff 级数采用阶的二进分段，保留 5 的全部幂。所证辅助�
 
 ## 唯一最好的下一步
 
-证明 A2 定理 9 的底数 5 输入推出式 (16)，先在有限商上冻结小素数部分。
+分离 V 的固定剩余类一阶矩与二阶矩输入，验证它们如何给出 (I.3) 第一等式。

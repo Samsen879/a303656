@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 322 个主定理条目，连同实例共检查 429 个不同声明。
+共 355 个主定理条目，连同实例共检查 465 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -4829,6 +4829,541 @@ AC.Small.relative5 : AC.Precision.RelativeBound (AC.Limit.finite 5) (fun x => AC
 分别验证实际模 5 密度的相对二阶矩和受控模 120 权重的频率界，未声称已验证三个全称输入。
 
 共用前文实例 `AC.Small.relative5`。
+
+共用前文实例 `AC.Small.mask_test`。
+
+## F8 · `AC.Tail.large_eq`
+
+```text
+#print axioms AC.Tail.large_eq
+'AC.Tail.large_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。
+
+[`AC.Small.orders7`](A303656lean/TailExample.lean#L20)
+
+```text
+AC.Small.orders7 : AC.Tail.Rough 0 7 ∧
+  AC.Tail.Rough 0 49 ∧
+    AC.Local.axis 7 5 = 6 ∧
+      AC.Local.axis 49 5 = 42 ∧
+        AC.Tail.Smooth 0 (AC.Local.axis 7 5) ∧ AC.Tail.orderTail 0 7 = 1 ∧ AC.Tail.orderTail 0 49 = 7
+#print axioms AC.Small.orders7
+'AC.Small.orders7' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[`AC.Small.sample_tail`](A303656lean/TailExample.lean#L61)
+
+```text
+AC.Small.sample_tail : ∑ d ∈ Nat.divisors 49, AC.Tail.term 0 d = 393 / 343 ∧
+  AC.Tail.orderTail 0 49 = 7 ∧
+    ∑ p ∈ {7}, 1 / ↑p = 1 / 7 ∧ AC.Romanoff.weight 49 ≤ Real.exp (2 / 7) * AC.Romanoff.weight 1
+#print axioms AC.Small.sample_tail
+'AC.Small.sample_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[`AC.Small.frozen147`](A303656lean/TailExample.lean#L79)
+
+```text
+AC.Small.frozen147 : (∀ (a : ZMod ↑3),
+    (AC.avg fun b => AC.Tail.blend 147 3 49 a b ^ 2) ≤ 2 * (393 / 343) * AC.Local.f 3 ↑a.val ^ 2) ∧
+  (∀ (z : ZMod ↑147),
+      AC.Local.f 147 ↑z.val =
+        AC.Tail.blend 147 3 49 ((AC.Grid.red AC.Small.frozen147._proof_1) z)
+          ((AC.Grid.red AC.Small.frozen147._proof_2) z)) ∧
+    ∀ (a : ZMod 7),
+      (AC.avg fun j =>
+          AC.bit ((AC.Grid.red AC.Small.frozen147._proof_3) j = 0) *
+            AC.bit ((AC.Grid.red AC.Small.frozen147._proof_4) j = a)) =
+        1 / 14
+#print axioms AC.Small.frozen147
+'AC.Small.frozen147' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Tail.orderTail_eq`
+
+```text
+#print axioms AC.Tail.orderTail_eq
+'AC.Tail.orderTail_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.smooth_axis`
+
+```text
+#print axioms AC.Tail.smooth_axis
+'AC.Tail.smooth_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.crt_atom`
+
+```text
+#print axioms AC.Tail.crt_atom
+'AC.Tail.crt_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.frozen_atom`
+
+```text
+#print axioms AC.Tail.frozen_atom
+'AC.Tail.frozen_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.weighted_collision`
+
+```text
+#print axioms AC.Tail.weighted_collision
+'AC.Tail.weighted_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.weighted_divSum`
+
+```text
+#print axioms AC.Tail.weighted_divSum
+'AC.Tail.weighted_divSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.weighted_kernel`
+
+```text
+#print axioms AC.Tail.weighted_kernel
+'AC.Tail.weighted_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.mix_eq`
+
+```text
+#print axioms AC.Tail.mix_eq
+'AC.Tail.mix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.blend_sq`
+
+```text
+#print axioms AC.Tail.blend_sq
+'AC.Tail.blend_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.finite_local`
+
+```text
+#print axioms AC.Tail.finite_local
+'AC.Tail.finite_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.finite_relative`
+
+```text
+#print axioms AC.Tail.finite_relative
+'AC.Tail.finite_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.test_relative`
+
+```text
+#print axioms AC.Tail.test_relative
+'AC.Tail.test_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.set_relative`
+
+```text
+#print axioms AC.Tail.set_relative
+'AC.Tail.set_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.set_limit`
+
+```text
+#print axioms AC.Tail.set_limit
+'AC.Tail.set_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.on_event`
+
+```text
+#print axioms AC.Tail.on_event
+'AC.Tail.on_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.stages_sup`
+
+```text
+#print axioms AC.Tail.stages_sup
+'AC.Tail.stages_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.relative_tail`
+
+```text
+#print axioms AC.Tail.relative_tail
+'AC.Tail.relative_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.A2_16`
+
+```text
+#print axioms AC.Tail.A2_16
+'AC.Tail.A2_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.A2_of_T9`
+
+```text
+#print axioms AC.Tail.A2_of_T9
+'AC.Tail.A2_of_T9' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.equivalence_of_T9`
+
+```text
+#print axioms AC.Tail.equivalence_of_T9
+'AC.Tail.equivalence_of_T9' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.density_of_T9`
+
+```text
+#print axioms AC.Tail.density_of_T9
+'AC.Tail.density_of_T9' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+共用前文实例 `AC.Small.mask_test`。
+
+## F8 · `AC.Tail.weight_drop`
+
+```text
+#print axioms AC.Tail.weight_drop
+'AC.Tail.weight_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.weight_small`
+
+```text
+#print axioms AC.Tail.weight_small
+'AC.Tail.weight_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.weight_large`
+
+```text
+#print axioms AC.Tail.weight_large
+'AC.Tail.weight_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.smooth_prime_order`
+
+```text
+#print axioms AC.Tail.smooth_prime_order
+'AC.Tail.smooth_prime_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.tail_horizon`
+
+```text
+#print axioms AC.Tail.tail_horizon
+'AC.Tail.tail_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.tail_band`
+
+```text
+#print axioms AC.Tail.tail_band
+'AC.Tail.tail_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.T9`
+
+```text
+#print axioms AC.Tail.T9
+'AC.Tail.T9' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.A2_of_L8`
+
+```text
+#print axioms AC.Tail.A2_of_L8
+'AC.Tail.A2_of_L8' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.POS_iff_LP_of_L8`
+
+```text
+#print axioms AC.Tail.POS_iff_LP_of_L8
+'AC.Tail.POS_iff_LP_of_L8' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+## F8 · `AC.Tail.density_of_L8`
+
+```text
+#print axioms AC.Tail.density_of_L8
+'AC.Tail.density_of_L8' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+共用前文实例 `AC.Small.mask_test`。
+
+## F8 · `AC.Tail.from_tail`
+
+```text
+#print axioms AC.Tail.from_tail
+'AC.Tail.from_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。
+
+共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
 
 共用前文实例 `AC.Small.mask_test`。
 

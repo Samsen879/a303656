@@ -4247,5 +4247,484 @@
       "Small.mask_test"
     ],
     "test": "分别验证实际模 5 密度的相对二阶矩和受控模 120 权重的频率界，未声称已验证三个全称输入。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.large_eq",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 10 页 L4–23（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。给出 r_P(t)=t/∏_{ℓ≤P}ℓ^{vℓ(t)}，以素因子分拆证明完全相等。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.orderTail_eq",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 10 页 L4–23（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。d 的所有素因子都大于 P≥5 时，底数 5 的周期就是 ord_d(5)。故 orderTail 恰为 r_P(ord_d 5)，包括 d=1。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.smooth_axis",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L15–19（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 ord_{p^k}(b) ∣ p^{k−1}(p−1)，所以所有 exponent-primary dependencies 都 ≤p。对任意由 ≤P 的素数支撑的 m，证明指数周期的所有素数也 ≤P。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.crt_atom",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 11 页 L35–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。固定已见素数后，其余指数坐标保持均匀。这里直接证明互素模数的任意第一坐标权重与第二坐标单点事件的乘积平均分解。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.frozen_atom",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 11 页 L35–46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。原文条件 βℓ≤P 后，β mod t 的 small-primary part 固定，其他 part uniform。对任意非负小素数权重得碰撞质量上界。只需有限商，不主张联合可测密度的构造。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.weighted_collision",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 11 页 L35–50（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。对应原文 (15) 的计数用途。固定第一个指数后，第二个指数的同余给出所需的碰撞概率，所有素数使用同一指数对。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.weighted_divSum",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 11 页 L45–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。把 d 遍历粗糙模数的所有除数，权重与底数 5 尾周期的上界逐项相乘，包含全部幂次。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.weighted_kernel",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 11 页 L45–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。直接对自相关核估计。控制函数含全部因子，给出系数 2，未证明原文 Parseval 恒等式。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.mix_eq",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L15–21（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 (18) 的有限 CRT 版本。完全等价的有限和表述，过去和尾部分量使用同一对指数。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.blend_sq",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L18–30（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。对应 (18) 的平方平均。用核展开有限混合的平方，保留两个相同与不同指数对的全部项。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.finite_local",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L6–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。对应 (16) 的有限版本。只要求该尾模数所有除数的阶级数和 ≤c。给出绝对二阶矩 ≤2c 乘以小素数边缘的平方。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.finite_relative",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L6–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文从 (11) 导出 (16)。在有限商上取同一个统一上界，保留系数 2。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.test_relative",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L6–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。在小素数输出上乘任意非负权重，再用 Haar 积分。是 (16) 不除以条件均值的积分版本。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.set_relative",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L23–34（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。任意有限小素数事件上的二阶矩积分上界，含条件均值为 0 的情形。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.set_limit",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 11 页 L58–62（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。由已证的 L² 收敛，对限制测度也有平方积分收敛。不需要逐点选取所有条件密度的版本。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.on_event",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L23–34（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。对每个小素数有限商事件，先取阶乘层极限。精度最终达到命题 13 的截断，所以右端固定。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.stages_sup",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 11 页 L58–62（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。将 j! 的 ≤P 部分作为各素数完整坐标的共尾模数列，生成对应 σ-代数。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.relative_tail",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L6–34（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。在完整的小素数坐标上证明条件二阶矩界。有限事件先取极限，后用 Lévy upward，包含零均值部分。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.A2_16",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L6–34（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 (16) ∫_{G>P}(F(x,y)/F≤P(x))²dH>P(y)≤C₀。以条件期望书写，两边乘回正分母。给定定理 9 的 c，这里取 2c，仍与 P 无关。没有断言原文 (14) 每个 θ 的密度上界。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.A2_of_T9",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 10 页 L4–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。合成定理。在 (11) 的底数 5 特例下推出完整 A2。Uniform 表示非负级数在任意有限子集的和均 ≤c，等价于整个级数收敛且和 ≤c。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.equivalence_of_T9",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 3 页 L35–41（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3)。给定定理 9 的底数 5 输入推出原文 (2)，未证明 native bases 的 LP。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.density_of_T9",
+    "refs": [
+      "A2:9-9",
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "[A2 原文 PDF 第 10 页 L14–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。在定理 9、V 的 (I.3) 第一等式与 (N) 下推出密度结论。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147",
+      "Small.mask_test"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.weight_drop",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 10 页 L33–46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。有限 Euler product 估计，去掉完整 p 幂的代价至多 exp(2/p)，用从倍数上去掉一个 p 的单射证明。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.weight_small",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 10 页 L41–53（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。对小于等于 T=2^{k+1} 的素因子，仅用 O(1+k²) 的界替代 Mertens 比值。较弱但足于求和。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.weight_large",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 10 页 L33–53（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。按大素数归纳，保留所有素数幂。以有限 Euler 上界与小素因子的对数平方界相乘。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.smooth_prime_order",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 10 页 L25–39（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。原文若 p|d，则 ord_p b | ord_d b。r_P(ord_d b)≤T 使其所有素因子 ≤max(P,T)。对 d 与 5 互素的粗糙部分等价，底数取 5。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.tail_horizon",
+    "refs": [
+      "A2:9-9",
+      "A2:10-10"
+    ],
+    "comparison": "[A2 原文 PDF 第 10 页 L25–54（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。原文 (12)–(13)，用引理 8 控制 p>max(P,T) 的素数和。这里只取有限分母集合，得到常数乘以 1+(log T)² 的较宽上界。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.tail_band",
+    "refs": [
+      "A2:9-9",
+      "A2:10-10"
+    ],
+    "comparison": "[A2 原文 PDF 第 10 页 L54–70（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。原文 (11) 的单个二进层，系数 ∝(1+k²)·2^(−k)，可求和。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.T9",
+    "refs": [
+      "A2:9-9",
+      "A2:10-10"
+    ],
+    "comparison": "[A2 原文 PDF 第 10 页 L14–70（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。原文 (11) ∑_{d≥1,(d,Q_P)=1}1/(d·r_P(ord_d 5))≤C₅。使用有限子和表述，非负项故等价。只做 b=5、整数 P≥5，PrimeTail B 对应引理 8 同范围的素数调和和上界。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.A2_of_L8",
+    "refs": [
+      "A2:9-9",
+      "A2:10-10"
+    ],
+    "comparison": "[A2 原文 PDF 第 8 页 L31–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。给定引理 8 的底数 5 情形，已证完整 A2。PrimeTail B 是对所有 n、任意有限素数集合 s，若每个 p>n+5 且 ord_p(5) 的全部素因子 ≤n+5，则 ∑_{p∈s}1/p≤B。未将 PS02 或其推论作为公理。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.POS_iff_LP_of_L8",
+    "refs": [
+      "A2:9-9",
+      "A2:10-10"
+    ],
+    "comparison": "[A2 原文 PDF 第 3 页 L35–41（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3)。给定同一素数调和和上界，推出原文 POS ⇔ LP ⇔ K=G。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.density_of_L8",
+    "refs": [
+      "A2:9-9",
+      "A2:10-10",
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "[A2 原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。给定同一引理 8、(I.3) 的算术收敛和 (N) 推出 density(E)=0。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147",
+      "Small.mask_test"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.from_tail",
+    "refs": [
+      "A2:9-9",
+      "A2:10-10",
+      "V:17-21",
+      "P:46-54",
+      "T:46-54"
+    ],
+    "comparison": "[A2 原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。给定引理 8 的同一特例和 V 算术收敛，以旧证书和全称尾条件替换 (N)。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147",
+      "Small.mask_test"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
   }
 ]
