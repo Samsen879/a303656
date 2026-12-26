@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 294 个主定理条目，连同实例共检查 397 个不同声明。
+共 309 个主定理条目，连同实例共检查 415 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -4405,6 +4405,254 @@ AC.Small.positive_on_50 : ∫ (x : AC.Limit.Zhat) in AC.Limit.cylinder 120 50, A
 共用前文实例 `AC.Small.mask_test`。
 
 共用前文实例 `AC.Small.positive_on_50`。
+
+## F8 · `AC.Precision.axis_stride`
+
+```text
+#print axioms AC.Precision.axis_stride
+'AC.Precision.axis_stride' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。
+
+[`AC.Small.panel5`](A303656lean/PrecisionExample.lean#L16)
+
+```text
+AC.Small.panel5 : AC.Precision.depth {5} 5 = 1 ∧ AC.Precision.cutoff {5} = 5 ∧ AC.Precision.cutoff {2} = 8
+#print axioms AC.Small.panel5
+'AC.Small.panel5' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[`AC.Small.periods5`](A303656lean/PrecisionExample.lean#L30)
+
+```text
+AC.Small.periods5 : AC.Local.axis 5 3 = 4 ∧ AC.Local.axis 5 5 = 1
+#print axioms AC.Small.periods5
+'AC.Small.periods5' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[`AC.Small.stable5`](A303656lean/PrecisionExample.lean#L76)
+
+```text
+AC.Small.stable5 : (∀ (A : ℤ), AC.Local.f 625 A = AC.Local.f 5 A) ∧
+  AC.Local.f 625 0 = Real.pi * (4 / 5) ∧
+    AC.Local.f 625 1 = Real.pi * (21 / 20) ∧
+      AC.Limit.rho.real (AC.Limit.cylinder 5 0) = 4 / 25 ∧
+        AC.Precision.mu.real (AC.Limit.cylinder 5 0) = 0 ∧
+          AC.Limit.H[AC.Limit.limit | AC.Precision.coordinates {5}] =ᵐ[AC.Limit.H] AC.Limit.finite 5
+#print axioms AC.Small.stable5
+'AC.Small.stable5' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Precision.local_period`
+
+```text
+#print axioms AC.Precision.local_period
+'AC.Precision.local_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。
+
+共用前文实例 `AC.Small.panel5`。
+
+共用前文实例 `AC.Small.periods5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.cutoff_primes`
+
+```text
+#print axioms AC.Precision.cutoff_primes
+'AC.Precision.cutoff_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。
+
+共用前文实例 `AC.Small.panel5`。
+
+共用前文实例 `AC.Small.periods5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.cutoff_depth`
+
+```text
+#print axioms AC.Precision.cutoff_depth
+'AC.Precision.cutoff_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。
+
+共用前文实例 `AC.Small.panel5`。
+
+共用前文实例 `AC.Small.periods5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.spin_inj`
+
+```text
+#print axioms AC.Precision.spin_inj
+'AC.Precision.spin_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。
+
+共用前文实例 `AC.Small.panel5`。
+
+共用前文实例 `AC.Small.periods5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.spin_red`
+
+```text
+#print axioms AC.Precision.spin_red
+'AC.Precision.spin_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。
+
+共用前文实例 `AC.Small.panel5`。
+
+共用前文实例 `AC.Small.periods5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.single_reduce`
+
+```text
+#print axioms AC.Precision.single_reduce
+'AC.Precision.single_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。
+
+共用前文实例 `AC.Small.panel5`。
+
+共用前文实例 `AC.Small.periods5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.two_reduce`
+
+```text
+#print axioms AC.Precision.two_reduce
+'AC.Precision.two_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。
+
+共用前文实例 `AC.Small.panel5`。
+
+共用前文实例 `AC.Small.periods5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.stabilize`
+
+```text
+#print axioms AC.Precision.stabilize
+'AC.Precision.stabilize' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。
+
+共用前文实例 `AC.Small.panel5`。
+
+共用前文实例 `AC.Small.periods5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.finite_stable`
+
+```text
+#print axioms AC.Precision.finite_stable
+'AC.Precision.finite_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。
+
+共用前文实例 `AC.Small.panel5`。
+
+共用前文实例 `AC.Small.periods5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.f_stable`
+
+```text
+#print axioms AC.Precision.f_stable
+'AC.Precision.f_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。
+
+共用前文实例 `AC.Small.panel5`。
+
+共用前文实例 `AC.Small.periods5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.two_mass`
+
+```text
+#print axioms AC.Precision.two_mass
+'AC.Precision.two_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。
+
+共用前文实例 `AC.Small.panel5`。
+
+共用前文实例 `AC.Small.periods5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.law_trim`
+
+```text
+#print axioms AC.Precision.law_trim
+'AC.Precision.law_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。
+
+共用前文实例 `AC.Small.panel5`。
+
+共用前文实例 `AC.Small.periods5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.Prop13`
+
+```text
+#print axioms AC.Precision.Prop13
+'AC.Precision.Prop13' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。
+
+共用前文实例 `AC.Small.panel5`。
+
+共用前文实例 `AC.Small.periods5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.cond_complete`
+
+```text
+#print axioms AC.Precision.cond_complete
+'AC.Precision.cond_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。
+
+共用前文实例 `AC.Small.panel5`。
+
+共用前文实例 `AC.Small.periods5`。
+
+共用前文实例 `AC.Small.stable5`。
 
 ## F4 · fibrekit 逐项核对
 

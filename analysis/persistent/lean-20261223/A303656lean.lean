@@ -156,3 +156,11 @@ public import A303656lean.QuadKernel
 public import A303656lean.SecondBound
 public import A303656lean.Profinite
 public import A303656lean.ProfiniteExample
+public import A303656lean.Tame
+public import A303656lean.Cutoff
+public import A303656lean.Spin
+public import A303656lean.PowerMean
+public import A303656lean.Stabilize
+public import A303656lean.PowerLaw
+public import A303656lean.PrimeMarginal
+public import A303656lean.PrecisionExample

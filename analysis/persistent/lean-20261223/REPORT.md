@@ -1,4 +1,4 @@
-F1–F7 全部完成。F8 已证无条件 L² 与几乎处处收敛、输出密度及投影，A2 剩支集上的零集问题，V 剩算术均方逼近。
+F1–F7 全部完成。F8 新证 A2 命题 13 的局部常值和有限精度结论，包括所有完整素数坐标的边缘分布。
 
 ## 已形式化的定理
 
@@ -80,6 +80,10 @@ F1–F7 全部完成。F8 已证无条件 L² 与几乎处处收敛、输出密�
 |`AC.Limit.A2_density`、`AC.Limit.A2_projection`、`AC.Limit.A2_iff_support`、`AC.Limit.A2_iff_zero_on_support`|A2 主定理 A 的第 1、2 项和第 3 项的等价改写|
 |`AC.Limit.Aloc`、`AC.Limit.C_eq`、`AC.Limit.I3_iff`、`AC.Limit.V_from_I3`|V 第 18、20、29 页，绝对连续、能量差及条件推论|
 |`AC.Limit.checked_chain`、`AC.Limit.tail_density`|条件推论，将支集内零集零测、(I.3) 第一等式与 (N) 或旧证书和尾条件合并|
+|`AC.Precision.axis_stride`、`AC.Precision.local_period`、`AC.Precision.cutoff_primes`、`AC.Precision.cutoff_depth`|A2 命题 13，公共步长与显式截断模数|
+|`AC.Precision.spin_inj`、`AC.Precision.spin_red`、`AC.Precision.single_reduce`、`AC.Precision.two_reduce`|A2 命题 13，完整剩余类和共同指数的降层平均|
+|`AC.Precision.stabilize`、`AC.Precision.finite_stable`、`AC.Precision.f_stable`|A2 命题 13，幂和与两平方卷积在全部更高精度稳定|
+|`AC.Precision.two_mass`、`AC.Precision.law_trim`、`AC.Precision.Prop13`、`AC.Precision.cond_complete`|A2 第 13 页，完整素数坐标的边缘律和条件期望|
 
 ## FINDINGS
 
@@ -103,6 +107,8 @@ F8 的 SecondBound、L² 与几乎处处收敛、ρ 的密度和条件期望均�
 
 四个独立 Haar 输入的连续像给出实际输出律 ρ。核验模 120 余类 50 的 ρ 质量为 7/1800，四个零输入的输出模 120 为 106。50 类的极限函数积分为 π·7/1800，存在支集内极限严格为正的点。已知支集外逐点为零，尚需 H({f∞=0} ∩ supp ρ)=0。
 
+命题 13 对任意有限素数集 P，采用公共步长 2∏(p−1)，p=5 选底数 3，其他坐标选 5。所得模数充分，未要求最小。验证 P={5} 时 f₆₂₅=f₅，模 5 零类上 μ 质量为 0，ρ 质量为 4/25。
+
 Romanoff 级数采用阶的二进分段，保留 5 的全部幂。所证辅助上界是 O((log T)²)，只用于收敛性。未证明 V 对 T1、T2 的定量尾界。
 
 ## 复现命令
@@ -111,4 +117,4 @@ Romanoff 级数采用阶的二进分段，保留 5 的全部幂。所证辅助�
 
 ## 唯一最好的下一步
 
-完成 A2 命题 13 的有限素数集精度截断，显式处理 p=5。
+把 A2 定理 11 的相对二阶矩界作为显式前提，证明式 (17)、定理 12 及零集等式。

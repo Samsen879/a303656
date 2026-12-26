@@ -3866,5 +3866,215 @@
       "Small.positive_on_50"
     ],
     "test": "检验模 120 的严格正性、频率和局部均方，不能代替 OldCertificate、TailCondition 和两个无限前提。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.axis_stride",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文按各底数分别选取公共步长。这里选 M=2∏_{p∈P}(p−1)，证明 m 的所有素因子在 P 中时 axis(m,b)∣M·m。因而平移 M·m 倍可固定 m 分量。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.local_period",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文 g 在每个 mod-pⁿ principal-unit group 中的 orbit 恰为全部 1+pᵏℤ/pⁿℤ。等价的周期式。选 p=5 时 b=3，其他素数 b=5，只需一个单位底数。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.cutoff_primes",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。从正深度得截断模数的素数支撑恰为 P。空集对应模 1。这里的精度不追求最小。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.cutoff_depth",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。截断模数是每个指定的 p^depth 之积。原文对两个底数取最小深度，取其中任一个有限深度可使模数更大，局部常值结论不变。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.spin_inj",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。对应原文的乘法轨道。平移一个指数时保持其余坐标固定，取模 p^(k−depth) 的参数彼此不同。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.spin_red",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。与原文的 additive ball 对应。对同一幂值投影到低层不变，和单射、大小等式一起给出全剩余类。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.single_reduce",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文把一个幂的条件分布写成 normalized additive Haar。这里用有限商的平移平均证明相同结论，允许再卷积两平方分布。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.two_reduce",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文对两个幂求和后再卷积。此处保留两个共享指数，只平移选出的一个，分别保留纯幂和及卷积值。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.stabilize",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。对应原文由某个有限 modulus 决定。对任一由 P 支撑且为截断模数的倍数的 q，两个有限密度均逐点稳定。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.finite_stable",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。ρ 的有限密度稳定式，乘 π 以后等价。目标取同一 x∈ℤ̂。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.f_stable",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。同一结论对实际整数目标表述，用 F7 的 f_q。由整数对每个有限商满射可还原任意有限目标。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.two_mass",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文 µP、ρP 的有限边缘分布。false 选取两个幂之和，true 加入两个独立平方。归一化为 q 倍余类质量。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.law_trim",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。以所有 P 支撑的有限商生成的 σ-代数表示完整 P 坐标。给出边缘律与截断密度乘 Haar 在该 σ-代数上的等式。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.Prop13",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文『对有限 prime set P，µP 有 locally constant Haar density；ρP 的 density 也局部常值，因而由某个有限 modulus 决定。』等价。二者分别由 false、true 选出。给出局部常值性、可测性和所有完整坐标事件上的积分等式。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.cond_complete",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。『使该 marginal density 恰为 F_mP 的 pullback。』等价。已证明主密度和完整坐标上的边缘公式，因此条件期望等于截断有限函数。等式两边均乘 π。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
   }
 ]

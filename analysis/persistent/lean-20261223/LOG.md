@@ -379,3 +379,28 @@
 - 17:41　Tame 单文件预检退出码 1。
 - 17:41　Tame 单文件预检退出码 0。
 - 17:42　模 3 核值、模 12 线性等号及模 120 极限严格正性均通过。lake build 7451 个任务完成，增量审计通过，共 294 个条目及 397 个不同声明。SecondBound 不再是前提。
+- 17:42　Lake 构建 Tame 返回 0。
+- 17:43　Cutoff 单文件预检退出码 0。
+- 17:44　Lake 构建 Cutoff 返回 0。
+- 17:44　Spin 单文件预检退出码 0。
+- 17:45　Lake 构建 Spin 返回 0。
+- 17:45　PowerMean 单文件预检退出码 1。
+- 17:45　PowerMean 单文件预检退出码 0。
+- 17:46　Lake 构建 PowerMean 返回 0。
+- 17:46　Stabilize 单文件预检退出码 0。
+- 17:46　Lake 构建 Stabilize 返回 0。
+- 12-26 17:47:42　Lean 单文件核验 `PowerLaw.lean` 未通过（4 处），L41:9: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 17:48:01　Lean 单文件核验 `PowerLaw.lean` 通过。
+- 17:48　PrimeMarginal 单文件预检退出码 1。
+- 17:49　PrimeMarginal 单文件预检退出码 1。
+- 17:49　PrimeMarginal 单文件预检退出码 1。
+- 12-26 17:49:42　Lean 单文件核验 `PrimeMarginal.lean` 未通过（1 处），L113:101: error: Failed to rewrite using equation theorems for `Limit.density`。
+- 12-26 17:49:55　Lean 单文件核验 `PrimeMarginal.lean` 通过。
+- 17:51　PrecisionExample 单文件预检退出码 1。
+- 17:52　PrecisionExample 单文件预检退出码 1。
+- 17:52　First5 单文件预检退出码 1。
+- 12-26 17:52:19　Lean 单文件核验 `PrecisionExample.lean` 未通过（1 处），L48:15: error(lean.synthInstanceFailed): failed to synthesize instance of type class。
+- 12-26 17:52:52　Lean 单文件核验 `PrecisionExample.lean` 未通过（1 处），L48:38: error: failed to synthesize。
+- 12-26 17:53:03　Lean 单文件核验 `PrecisionExample.lean` 通过。
+- 17:54　PrimeFiltration 单文件预检退出码 1。
+- 17:54　A2 命题 13 对全部 P 的有限商稳定性和完整 σ-代数上的密度均已验证。尝试中改正了模 5 样例的指数 1 类型推断及非平凡环实例。lake build 7467 个任务成功，309 条主定理及 415 个不同声明审计通过。
