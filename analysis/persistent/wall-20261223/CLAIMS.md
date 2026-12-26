@@ -719,3 +719,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 比较共同测度的各个投影与稀疏全覆盖。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-37
+Lane / sub-task / target: A / (N) 本身的同时 incidence / P196 与 (N)
+Headline (one sentence): 若每份 targets 都可避，则一份共同测度在所有子面板上的最大命中对数和均不超过该投影的实际熵。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): 任给避点分布族 Q_z，存在一份混合 π 使 (U1) 对所有标签子集及支撑超集同时成立。直接 (N) 给 (U2)，有相容的全体有限维版本。实际树允许按目标变序，经 (U5) 必有一笔分给接触节点的混合测度份额和公用位置，若二阶预算 B<1 则满足 (U6)。
+Hypotheses / conditions (verbatim): 任意有限面板、一个固定 parity、每份固定目标向量均有避点，支持于避集的任意 Q_z。实核版本另要求 WALL §3 的真实核且 c_z>0。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-17 的投影核，P-WALL-35–36 只用于光滑窗推论。其余有限熵与权更新均有证明。
+Proof location (section numbers of this report): COMMON.md §§1–5。
+Most fragile step: 独立先验只在每一步使用，最终混合无需独立。子面板熵和所有标签最大目标必须在同一 ν 下计算。
+Numerical checks done (what, code location, result): code/common.py 原生四类共 9548 个目标向量，七个投影的最小余量 >.287。23 颗模型的 237 种子集人数，Haar 失败，共同测度最小余量 >.697。
+What this does NOT show: 不迫使 Haar 最大权变小，不给出由共同测度直接反推原生 (N) 的充分性。
+Inputs still missing for the target: 检验这种必要的多标签结论是否超出了单颗信息。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 在同阶正反表上作局部投影熵反证。
+=== END CARD ===
+```
