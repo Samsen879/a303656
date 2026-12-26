@@ -469,3 +469,21 @@ Inputs still missing for the target: 余集、更多共同半指数及零目标�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 加入 p=2CD+1 的素性筛，减小 (109) 的均值项。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-27
+Lane / sub-task / target: A / 桥段整周期均值 / N-COND
+Headline (one sentence): 用乘数的余数和 gcd 压缩素性筛，C=1、D/(h,g)≤32 的非零目标从 2^38 后起范数 <0.02284。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): CENTER (111) 八行，各自在任意有限面板中同时取所有 M≥2^j，C≤c_*，M/(h,g)≤K 的非零目标标签。G_1(37)<0.001084230。
+Hypotheses / conditions (verbatim): 原 schedule C，固定 parity，所计部分非零目标，全体 targets 在所有行上固定，用全体历史。无 GRH 输入。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-25、26，间接引用基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P140。
+Proof location (section numbers of this report): CENTER.md §§3–3.2。
+Most fragile step: 只在未来乘数与被移去的素数均互素时合并该素数的坐标，保留 c 自带的 gcd。最后按 t_0 的对应最大值延伸 Euler 积。
+Numerical checks done (what, code location, result): code/sift_mean.sh，五列 61 个截点的两轮相同，74976 次合并及 11515 个直接枚举 D 通过，八个不等式有理核对通过。
+What this does NOT show: 未计零目标。偏差项仍用放掉素性的 P-GRH-26 表。
+Inputs still missing for the target: 高重数、短阶及零目标。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 保留零线的方向因子，并单独估计一端零、一端非零的交叉项。
+=== END CARD ===
