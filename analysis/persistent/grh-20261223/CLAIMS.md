@@ -811,3 +811,21 @@ Inputs still missing for the target: 补充价格外的高重数和过渡窗标�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 将这一项与 (176) 合并到剩余算术命题。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-46
+Lane / sub-task / target: A / 共同约数偏差抽样 / N-COND
+Headline (one sentence): 直接估计 (182) 的双侧平方和约 .000697，将 C≥9 的模拟频率加倍得 .000922。
+Claim type: HEURISTIC
+Polarity: NEUTRAL
+Exact statement(s): GRH §8 第 2、4 列分别为 .00069663110、.00092234523。第 2 列的 G 约 .00487260。
+Hypotheses / conditions (verbatim): p>2^38，300001<D<2^300，q≤10^8。真阶测至 C≤7。其余按 GRH §6.1 的两个独立均匀元素模拟，GMP probable prime 20。省略所有解析和原生面板扣除。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-02、13、25、39–40。无外部定理输入。
+Proof location (section numbers of this report): GRH.md §8，实验。
+Most fragile step: 异标签同 D、同 C 去除后，单端对角只乘一次出现概率。模拟不控制同 D 在许多 C 上的异常聚集。
+Numerical checks done (what, code location, result): bash code/variance.sh，103200000 次，16 批，结果见 code/receipts/variance.txt。
+What this does NOT show: 既非无穷算术正偏差的严格上界，也非其下界。
+Inputs still missing for the target: 删减后真实标签的正偏差上界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 与原生真素数在光滑面板上的正偏差逐段对照。
+=== END CARD ===
