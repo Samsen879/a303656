@@ -10,3 +10,5 @@ public import A303656lean.Inflation
 public import A303656lean.CoinInflation
 public import A303656lean.Conditional
 public import A303656lean.Moment
+public import A303656lean.Resampling
+public import A303656lean.Matching

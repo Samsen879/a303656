@@ -44,3 +44,7 @@
 - 12-26 14:03:49　Lean 单文件核验 `Moment.lean` 通过。
 - 12-26 14:04:17　Lean 单文件核验 `Moment.lean` 通过。
 - 14:04　AC.square_decomp 严格用 R.erase p 分离有序交叉项，AC.second_le_phi 和 AC.phi_le_psi 与独立子族版 AC.union_second 通过。依赖集合使用 J p ∪ J q。
+- 12-26 14:05:35　Lean 单文件核验 `Resampling.lean` 通过。
+- 12-26 14:07:08　Lean 单文件核验 `Matching.lean` 未通过（7 处），L73:29: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 14:07:28　Lean 单文件核验 `Matching.lean` 通过。
+- 14:08　AC.two_samples 将两个独立新坐标与同一低位的期望等同，AC.hits_le、AC.bMean_rect_le 从行列单射计算商纤维上界。lake build 通过（2189 jobs）。
