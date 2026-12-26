@@ -37,3 +37,21 @@ Inputs still missing for the target: 显式的全范围加权证明。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 处理主导的跨窗及中等 top，并把指标数量估计与原价分开。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-03
+Lane / sub-task / target: A / 显式惰性完全分裂计数 / N-COND
+Headline (one sentence): 两域的平滑 explicit formula 给出从 X=2 起的双指标、附加同余一致上界。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): SPLIT §1 (3)。实数 X≥2，m 奇正整数，u,v|m，d=uvφ(m)，c=3^(1−1/u)5^(1−1/v)。X<p≤2X，p>3 惰性，m|M，u|M/h，v|M/g 的 log p 之和至多 1/(2d)+min{(29/40)X/d+(9/2)√X log(4dc),(59/100)X/d+(32/5)√X log(4dc)}。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P98 (Z1)–(Z2)、KUMMER (Z9)、P205 §§1.1–1.4、P206 §2 的边界乘积论证。无外部计数定理。
+Proof location (section numbers of this report): SPLIT §§2–4，具体 GRH 使用在 §4。
+Most fragile step: χ4(NI) 的带权格积分在零频处严格抵消，给出按重数包含。m=1 的 Gamma 差单算。
+Numerical checks done (what, code location, result): python3 -I -B -S code/split.py，分数及整数开方核表，70 个迹矩阵、107 个模 4 范数、9900 个局部系数、104315 个分裂判定和 5100 个实窗均 PASS。
+What this does NOT show: 不能把主项当作大模数真密度，不能把数值起点 X=2 用作加权尾界的起点。
+Inputs still missing for the target: 大指标例外及有权桥段。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 将分裂估计和同轮权结合，核算允许的模数范围。
+=== END CARD ===

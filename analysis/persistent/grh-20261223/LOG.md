@@ -23,3 +23,8 @@
 - 13:47　P-GRH-01 提交 78eddc30a。code/model.py 对照局部循环群条件概率和 71528 个原三项 min 值，PASS。
 - 13:48　模型总 214800000 次。三进程 CPU 各约 189 秒。sha256sum .work/sim-{0,4,8}.csv 依次为 2ae95b08b2af2365e59d50ecdb1fad20012d77867779fb1db68fdcc6d19ff9a0、a1215e580f5be4b2df17330de9ac28b7005d34051c1fb5932810fdd45cf64336、5811d5fc0797cb4a7f5dfa1c82973f45488692edb88dea09d275179b2b4712fc。保留汇总收据。P208 原程序另一路重放 cmp 一致，642.03 秒、512768 KiB，price4.py 也还原两颗越界标签和余量。
 - 13:49–13:50　主情景 .01279062，低于预算，未触发 D 档。M0 低估已知前缀，放弃裸素数密度。高 C 实测权重方差增大，保留多模型敏感性，不对无穷赋证明效力。
+
+- 13:51　Phase 0.5 提交 f97a5d000，git push origin HEAD:persistent/grh-20261223 成功。
+- 13:52–13:56　查仓库和当前 Cloud 的可用文献来源，白名单未覆盖 arXiv、数学期刊或常用原文站点，没有尝试绕过。SPLIT §1 明列 UNVERIFIED。改为从已存的 P98、P205 出发自证。基线 code 下的 coindex.py、splitting.py、weighted.py 均用 python3 -I -B -S 运行通过。P207 已有覆盖 P196 的 (F9)，按号引用。
+- 13:56–14:02　先用单域的平滑 explicit formula，注意到主项仍多计分裂进 i 的部分。改在两域作差，检查 2 处的分歧和 χ4(NI) 的格积分，利用按重数包含去掉一次额外零点误差。m=1 的 Gamma 因子不同，单独积分。
+- 14:03–14:04　python3 -I -B -S code/split.py 通过，见 P-GRH-03。起点只对计数有效，未把主项套到大模数。
