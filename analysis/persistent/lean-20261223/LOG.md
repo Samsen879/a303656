@@ -334,3 +334,22 @@
 - 17:12　TestProjection 单文件预检退出码 1。
 - 17:12　TestProjection 单文件预检退出码 0。
 - 17:12　F8 完成 β 的 CRT、相容 eventual powers、实际输出律、点态有限零集等式和 LP ⇔ 满支集。235 个条目、331 个声明通过。Support.olean 不存在时正常调用 Lake 编译对应依赖，成功。
+- 12-26 17:13:19　Lean 单文件核验 `FiniteProjection.lean` 通过。
+- 12-26 17:14:27　Lean 单文件核验 `L2Limit.lean` 未通过（4 处），L48:8: error: Application type mismatch: The argument。
+- 12-26 17:14:42　Lean 单文件核验 `L2Limit.lean` 通过。
+- 12-26 17:15:46　Lean 单文件核验 `QuotientSets.lean` 未通过（1 处），L49:2: error: Type mismatch。
+- 12-26 17:15:58　Lean 单文件核验 `QuotientSets.lean` 通过。
+- 12-26 17:16:57　Lean 单文件核验 `Expectation.lean` 通过。
+- 17:17　单独构建 Martingale.Convergence（缺 43 个依赖），退出码 0。
+- 12-26 17:17:48　Lean 单文件核验 `OutputDensity.lean` 未通过（2 处），L19:2: error: `simp` made no progress。
+- 12-26 17:17:57　Lean 单文件核验 `OutputDensity.lean` 通过。
+- 12-26 17:18:12　Lean 单文件核验 `Martingale.lean` 通过。
+- 12-26 17:19:48　Lean 单文件核验 `MartingaleExample.lean` 未通过（1 处），L23:28: error(lean.synthInstanceFailed): failed to synthesize instance of type class。
+- 12-26 17:19:57　Lean 单文件核验 `MartingaleExample.lean` 通过。
+- 17:21　单独构建 Harmonic.Bounds，退出码 0。
+- 17:22　LogDivisor 单文件预检退出码 1。
+- 17:22　LogDivisor 单文件预检退出码 1。
+- 17:22　LogDivisor 单文件预检退出码 0。
+- 17:23　SigmaDiv 单文件预检退出码 1。
+- 17:23　SigmaDiv 单文件预检退出码 0。
+- 17:24　F8 鞅和二阶矩等价完成。7253 jobs，259 个条目、357 个声明。模 24→120 的条件期望、1→120 的平方差、模 720 在 120 柱集 50 上的积分及最小值柱集内确有收敛点均已核验。

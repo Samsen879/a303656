@@ -3044,5 +3044,355 @@
       "Small.eventual120"
     ],
     "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.test_dvd",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。在所有较粗商函数上测试，公共积分以实际输出测度书写。",
+    "examples": [
+      "Small.projection120",
+      "Small.law120"
+    ],
+    "test": "模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.finite_mean",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L39（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文「q⁻¹∑_a f_q(a)=π」。等价 Haar 积分式。",
+    "examples": [
+      "Small.projection120",
+      "Small.law120"
+    ],
+    "test": "模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.mixed",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。以较粗层函数自身作测试函数，得到两层内积等式。",
+    "examples": [
+      "Small.projection120",
+      "Small.law120"
+    ],
+    "test": "模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.difference",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。有限层的平方差版本。适用于任意整除关系。",
+    "examples": [
+      "Small.projection120",
+      "Small.law120"
+    ],
+    "test": "模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.second_mono",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "二阶矩随模数整除单调。这里是期望的单调性，不把 V 的局部核当作逐点单调。[原文 PDF 第 18 页 L20–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)",
+    "examples": [
+      "Small.projection120",
+      "Small.law120"
+    ],
+    "test": "模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.finite_setIntegral",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。较粗层上任意可测事件的积分，含 π 因子。",
+    "examples": [
+      "Small.projection120",
+      "Small.law120"
+    ],
+    "test": "模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.cond_finite",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。原式，使用 Mathlib 的条件期望，等号为 H 几乎处处。",
+    "examples": [
+      "Small.projection120",
+      "Small.law120"
+    ],
+    "test": "模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.residue_Borel",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L39–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文「factorial sigma‑fields 生成 profinite Borel sigma‑field」。由所有有限余类事件生成，证明只用了阶乘邻域基。",
+    "examples": [
+      "Small.projection120",
+      "Small.law120"
+    ],
+    "test": "模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.along_martingale",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。无条件证明实际 f_{j!} 过程是鞅。",
+    "examples": [
+      "Small.projection120",
+      "Small.law120"
+    ],
+    "test": "模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.bounded_one",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。使用 f_q≥0 与均值 π，得到一致 L¹ 上界。",
+    "examples": [
+      "Small.projection120",
+      "Small.law120"
+    ],
+    "test": "模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.along_ae",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[A2 原文 PDF 第 3 页 L25–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3)「f_{j!}→f∞ := πF 于 L²(H) 及 Haar‑a.e.」。此处只证明几乎处处部分，使用 L¹ 有界鞅收敛，不需要二阶矩输入。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.bound_iff",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "与 (17) 的有界性部分等价。所有正模数的一致界与只考虑阶乘的一致界相同，因为任一 q 整除 q!。[原文 PDF 第 18 页 L20–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.second_limit",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) (I.3) 第二等式 ‖F−f_q‖² = ‖F‖²−‖f_q‖²。在 Convergence 前提下，阶乘层二阶矩趋于 C，即极限函数平方积分。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.energy_eq",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) (I.3) 第二等式 ‖F−f_q‖² = ‖F‖²−‖f_q‖²。原式，显式假定 Convergence，以有限层内积公式取极限。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.convergence_iff",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[A2 原文 PDF 第 8 页 L23–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8) 原文「由 finite quotient projection，Fq = E_H[F | x mod q]」。证明完整 Convergence 等价于所有有限层的二阶矩有共同上界 SecondBound，未在本定理证明该界。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.cond_limit",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[A2 原文 PDF 第 8 页 L23–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8) 原文「由 finite quotient projection，Fq = E_H[F | x mod q]」。取 f∞=πF，等价地用 f_q 表达，显式假设 Convergence。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.density_L2",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[A2 原文 PDF 第 3 页 L25–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3) 原文 ρ=µ∗ν 的密度 F∈L²(H)。此处 density=f∞/π，显式假设收敛。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.density_mean",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "归一化结论 ∫F=1，显式假定收敛。[A2 原文 PDF 第 3 页 L25（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3)",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.rho_withDensity",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 20 页 L7–16（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=20) 原文 d(µ∗λ)/dH=f∞/π，以 H.withDensity 表述，给定 Convergence 后从有限柱集积分推出测度相等。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.rho_ac_support",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[A2 原文 PDF 第 3 页 L19–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3) ρ 在支集上与 H 等价的一个方向，需要 Convergence。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.support_ac_iff",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[A2 原文 PDF 第 3 页 L19–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3) 在 Convergence 前提下，限制到支集的 Haar 测度对 ρ 绝对连续等价于零集公式。未推断此方向自动成立。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.A2_iff_bound_zero",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "与所列 A2 目标等价，精确拆成一致二阶矩界和支集内零集的测度为零。该改写本身无条件。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.I4a_difference",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L36–40（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 原式 (I.4a) 的分子为 C−‖f_q‖²。条件版，显式假设 SecondBound 与定模估计 I3。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.V_of_bound",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L31–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) V 的条件版，使用 SecondBound 代入已证明的 Convergence 等价式，另需算术输入 I3。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
   }
 ]

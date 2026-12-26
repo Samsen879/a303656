@@ -1,4 +1,4 @@
-F1–F7 全部完成。F8 已证明有限零集与支集补集点态相等、LP 等价于满支集、POS ⇒ LP 和 V 的条件推导。
+F1–F7 全部完成。F8 已无条件证明鞅几乎处处收敛、有限零集等式和 LP 等价于满支集，并把 A2 与 V 的其余前提分开。
 
 ## 已形式化的定理
 
@@ -68,6 +68,10 @@ F1–F7 全部完成。F8 已证明有限零集与支集补集点态相等、LP 
 |`AC.Limit.beta_crt`、`AC.Limit.powerAt_project`、`AC.Limit.continuous_eventualPower`、`AC.Limit.proj_power_large`|A2 PDF 第 4 页 §2，真实平方对和 eventual powers|
 |`AC.Limit.output_integral`、`AC.Limit.summand_beta`、`AC.Limit.finite_count`、`AC.Limit.rho_cylinder`、`AC.Limit.finite_eq_mass`|R2 L9，F_q=qρ(柱集)，f_q=πF_q|
 |`AC.Limit.K_eq_range`、`AC.Limit.support_finite`、`AC.Limit.LP_iff_full`、`AC.Limit.off_support_zero`、`AC.Limit.zeroLaw_on_K`|A2 PDF 第 13 页 L40–42，R2 L9，支集与点态零集|
+|`AC.Limit.test_dvd`、`AC.Limit.mixed`、`AC.Limit.difference`、`AC.Limit.cond_finite`|V PDF 第 18 页 (18)，任意正模数的投影和正交恒等式|
+|`AC.Limit.along_martingale`、`AC.Limit.along_ae`、`AC.Limit.convergence_iff`、`AC.Limit.A2_iff_bound_zero`|A2 PDF 第 3、8 页，V §4.2，鞅与一致二阶矩条件|
+|`AC.Limit.cond_limit`、`AC.Limit.rho_withDensity`、`AC.Limit.support_ac_iff`|A2 PDF 第 3、8 页、V PDF 第 20 页，条件密度公式与支集上的绝对连续性|
+|`AC.Limit.energy_eq`、`AC.Limit.I4a_difference`、`AC.Limit.V_of_bound`|V 式 (I.3) 第二等式及式 (I.4a) 的条件证明|
 
 ## FINDINGS
 
@@ -85,7 +89,7 @@ P1 的真实零值前提与 (N) 的全称前提均未声称有独立证明。非
 
 整数 CRT 假设每个非负指数对都被某个赋值 1 的素数排除。未证明该全称假设或构造 genuine joint-nonregular 素数。实例取 7、19 和 lifts 9、23，得到 7604 mod 17689，排除 (0,0)、(1,0)，并证明 (0,1) 未被这组 lifts 排除。因此实例没有给出整数反例。
 
-F8 中 A2 的 L² 收敛和零集等式、V 的算术估计均未证。A2、V 是可展开的命题定义，未加入任何公理。
+F8 已证阶乘层几乎处处收敛。尚缺有限层二阶矩一致有界 SecondBound、支集内零集为零测集及 V 的算术估计。A2、V 是可展开的命题定义，未加入任何公理。
 
 `I3` 是原文 (I.3) 第一等式，即每个固定 q 上实际 W 与 f_q 之差的窗口均方趋于 ‖f∞−f_q‖²。保留了完整指数域和零余数。模 120 的定模实例只把真实 f₁₂₀ 在四个最小值类上置零，证明对应频率 1/30 与上界 2/15。该实例没有代替 W 的算术估计。
 
@@ -97,4 +101,4 @@ F8 中 A2 的 L² 收敛和零集等式、V 的算术估计均未证。A2、V �
 
 ## 唯一最好的下一步
 
-由有限投影公式证明阶乘层构成非负鞅，再将 L² 收敛化为一致二阶矩上界。
+形式化 A2 引理 6 和 V 的 T1、T2 所需的 Romanoff 级数收敛，为 SecondBound 准备估计。

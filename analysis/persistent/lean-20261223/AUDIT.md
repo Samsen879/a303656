@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 235 个主定理条目，连同实例共检查 331 个不同声明。
+共 259 个主定理条目，连同实例共检查 357 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -3568,6 +3568,365 @@ AC.Small.law120 : AC.Limit.rho.real (AC.Limit.cylinder 120 50) = 7 / 1800 ∧
 共用前文实例 `AC.Small.law120`。
 
 共用前文实例 `AC.Small.eventual120`。
+
+## F8 · `AC.Limit.test_dvd`
+
+```text
+#print axioms AC.Limit.test_dvd
+'AC.Limit.test_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。
+
+[`AC.Small.projection120`](A303656lean/MartingaleExample.lean#L15)
+
+```text
+AC.Small.projection120 : AC.Limit.H[AC.Limit.finite 120 | AC.Limit.classes 24] =ᵐ[AC.Limit.H] AC.Limit.finite 24 ∧
+  AC.Limit.H[AC.Limit.along 5 | ↑AC.Limit.levels 4] =ᵐ[AC.Limit.H] AC.Limit.along 4 ∧
+    ∫ (x : AC.Limit.Zhat) in AC.Limit.cylinder 120 50, AC.Limit.finite 720 x ∂AC.Limit.H = Real.pi * (7 / 1800) ∧
+      AC.Limit.second 1 = Real.pi ^ 2 ∧
+        ∫ (x : AC.Limit.Zhat), (AC.Limit.finite 120 x - AC.Limit.finite 1 x) ^ 2 ∂AC.Limit.H = Real.pi ^ 2 * (11 / 96)
+#print axioms AC.Small.projection120
+'AC.Small.projection120' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.finite_mean`
+
+```text
+#print axioms AC.Limit.finite_mean
+'AC.Limit.finite_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.mixed`
+
+```text
+#print axioms AC.Limit.mixed
+'AC.Limit.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.difference`
+
+```text
+#print axioms AC.Limit.difference
+'AC.Limit.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.second_mono`
+
+```text
+#print axioms AC.Limit.second_mono
+'AC.Limit.second_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.finite_setIntegral`
+
+```text
+#print axioms AC.Limit.finite_setIntegral
+'AC.Limit.finite_setIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.cond_finite`
+
+```text
+#print axioms AC.Limit.cond_finite
+'AC.Limit.cond_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.residue_Borel`
+
+```text
+#print axioms AC.Limit.residue_Borel
+'AC.Limit.residue_Borel' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.along_martingale`
+
+```text
+#print axioms AC.Limit.along_martingale
+'AC.Limit.along_martingale' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.bounded_one`
+
+```text
+#print axioms AC.Limit.bounded_one
+'AC.Limit.bounded_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.along_ae`
+
+```text
+#print axioms AC.Limit.along_ae
+'AC.Limit.along_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。
+
+共用前文实例 `AC.Small.projection120`。
+
+[`AC.Small.convergence_point`](A303656lean/MartingaleExample.lean#L36)
+
+```text
+AC.Small.convergence_point : ∃ x,
+  (AC.Limit.proj 120) x = 50 ∧
+    AC.Limit.finite 120 x = AC.Small.low ∧
+      Filter.Tendsto (fun j => AC.Limit.along j x) Filter.atTop (nhds (AC.Limit.limit x))
+#print axioms AC.Small.convergence_point
+'AC.Small.convergence_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.bound_iff`
+
+```text
+#print axioms AC.Limit.bound_iff
+'AC.Limit.bound_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.convergence_point`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.second_limit`
+
+```text
+#print axioms AC.Limit.second_limit
+'AC.Limit.second_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.convergence_point`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.energy_eq`
+
+```text
+#print axioms AC.Limit.energy_eq
+'AC.Limit.energy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.convergence_point`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.convergence_iff`
+
+```text
+#print axioms AC.Limit.convergence_iff
+'AC.Limit.convergence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.convergence_point`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.cond_limit`
+
+```text
+#print axioms AC.Limit.cond_limit
+'AC.Limit.cond_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.convergence_point`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.density_L2`
+
+```text
+#print axioms AC.Limit.density_L2
+'AC.Limit.density_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.convergence_point`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.density_mean`
+
+```text
+#print axioms AC.Limit.density_mean
+'AC.Limit.density_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.convergence_point`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.rho_withDensity`
+
+```text
+#print axioms AC.Limit.rho_withDensity
+'AC.Limit.rho_withDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.convergence_point`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.rho_ac_support`
+
+```text
+#print axioms AC.Limit.rho_ac_support
+'AC.Limit.rho_ac_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.convergence_point`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.support_ac_iff`
+
+```text
+#print axioms AC.Limit.support_ac_iff
+'AC.Limit.support_ac_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.convergence_point`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.A2_iff_bound_zero`
+
+```text
+#print axioms AC.Limit.A2_iff_bound_zero
+'AC.Limit.A2_iff_bound_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.convergence_point`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.I4a_difference`
+
+```text
+#print axioms AC.Limit.I4a_difference
+'AC.Limit.I4a_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.convergence_point`。
+
+共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Limit.V_of_bound`
+
+```text
+#print axioms AC.Limit.V_of_bound
+'AC.Limit.V_of_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。
+
+共用前文实例 `AC.Small.projection120`。
+
+共用前文实例 `AC.Small.convergence_point`。
+
+共用前文实例 `AC.Small.law120`。
 
 ## F4 · fibrekit 逐项核对
 

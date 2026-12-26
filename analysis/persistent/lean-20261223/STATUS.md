@@ -1,4 +1,4 @@
-F1–F7 DONE。F8 已证真实输出测度、支集等式和条件 V。整库编译进行中。
+F1–F7 DONE。F8 已证鞅逐点几乎处处收敛和满支集等价。整库编译进行中。
 
 |目标|状态|主定理|
 |---|---|---|
@@ -9,4 +9,4 @@ F1–F7 DONE。F8 已证真实输出测度、支集等式和条件 V。整库编
 |F5|DONE|AC.dcrit_phi、AC.dcrit、AC.dcrit_period、AC.extension12、AC.extension14、AC.from_tail|
 |F6|DONE|AC.Energy.T_iff_equal、AC.Positive.plus_implies_T、AC.Ratio.E6、AC.Ratio.T_iff_ratio、AC.Ratio.Y3_finite、AC.Ratio.Y4_finite、AC.Ratio.Y5_panel、AC.Ratio.via_array|
 |F7|DONE|AC.Local.L2_two、AC.Local.beta_inert、AC.Local.L2_three、AC.Local.L2_truncate、AC.Local.L2_truncate_pos、AC.Local.P1、AC.Local.N_implies_LP、AC.IntCRT.genuine_integer_CRT|
-|F8|PARTIAL（0 sorry，A2 与 V 本体未证）|AC.Limit.A2、AC.Limit.V（命题定义），AC.Limit.rho_cylinder、AC.Limit.support_finite、AC.Limit.LP_iff_full、AC.Limit.POS_implies_LP、AC.Limit.V_of_I3|
+|F8|PARTIAL（0 sorry，A2 与 V 本体未证）|AC.Limit.A2、AC.Limit.V（命题定义），AC.Limit.along_ae、AC.Limit.convergence_iff、AC.Limit.A2_iff_bound_zero、AC.Limit.support_finite、AC.Limit.V_of_bound|

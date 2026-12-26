@@ -137,3 +137,10 @@ public import A303656lean.Output
 public import A303656lean.Marginal
 public import A303656lean.OutputSupport
 public import A303656lean.OutputExample
+public import A303656lean.FiniteProjection
+public import A303656lean.L2Limit
+public import A303656lean.QuotientSets
+public import A303656lean.Expectation
+public import A303656lean.Martingale
+public import A303656lean.OutputDensity
+public import A303656lean.MartingaleExample
