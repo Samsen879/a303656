@@ -1045,3 +1045,21 @@ Inputs still missing for the target: 原生共同阶的带权集中界。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 只保留能把原生底数和局部替代表区分开的新输入，核实际共同阶及 Euler 系数。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-59
+Lane / sub-task / target: A / 第二前缀到十万轮 / N-COND
+Headline (one sentence): 原 (9) 在 2^38 前 q<100001 的上界为 .009257787757231802。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 10^7<p≤2^38 的惰性素数限 q<100001，1205330439 颗，见 BRIDGE §6 四行整数区间。
+Hypotheses / conditions (verbatim): 无 GRH 假设。schedule C，原价 (9) 取 1/H，自项和有序异项均计入。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §5，P-GRH-01、12、56。
+Proof location (section numbers of this report): BRIDGE.md §§2–6。
+Most fragile step: 第 6 个原 top 段尚未收全，所以只和同一标签集的 profile 比对组数、对数、标签数。
+Numerical checks done (what, code location, result): code/price.sh 128 17 20 4 21 单段加 431564045 颗，code/progress.py 20 核 10 份，265246351729053 个有序项。
+What this does NOT show: 尚未覆盖 q≥100001 的素数。
+Inputs still missing for the target: 更大 top 与无穷尾段。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 补到全部 35 片并对 F 的每个格子重新核验。
+=== END CARD ===
