@@ -619,3 +619,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 估计近根号两阶标签在同一实际历史下的高阶矩。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-32
+Lane / sub-task / target: A / 实核七次交叉项 / P196 与 (N)
+Headline (one sentence): 两阶近根号但低周期公因子小时，第七次矩能在任意合规历史下同时付清所有交叉项。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): (H1) 标签对每个固定 c,z 有 ∑_q E_P t_{q,X}^7 ≤ 10^7 X^(−1/500)，容许多窗同轮。若其余标签在同一历史下的归一化二阶 <.955，则全体正部费用 <.965。
+Hypotheses / conditions (verbatim): X=2^k，log X≥exp(10^7)，h,g | n=(p−1)/2，hg≥X，gcd(h,g)≤X^.0001，P⁺([h,g])≥X^.3894。互异真实 p 的局部有限域模型，或原生底数。(X1) 且逐步密度≤(1−δ_q)^(−1)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-NTAIL-20 (T1)、180 (B1)、EXCESS (X1)，P-WALL-24 的初等因子数估计。
+Proof location (section numbers of this report): LIGHT.md §§1–2。
+Most fragile step: 将 s_p=n_p/q 与实际低位 lcm 区别，后者只须整除前者。逐步求和按互异 s_p，所有重复元组保留。
+Numerical checks done (what, code location, result): code/light.py 的精确常数、20402 组正部网格和 69984 个有序七元组通过。
+What this does NOT show: 没有证明原生 S 都具有 (H1)，没有把此结论当成原生 T 或 (N)。
+Inputs still missing for the target: 真实小指数与小 top 同时出现的频率没有给定。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 对正比例的光滑近根号模型使用此界，检查所有密度量词。
+=== END CARD ===
+```
