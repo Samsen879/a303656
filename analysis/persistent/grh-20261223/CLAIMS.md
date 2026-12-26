@@ -883,3 +883,21 @@ Inputs still missing for the target: 变化着的联合分裂条件与真实低�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 在真实检验中逐项抽掉有限复杂度的固定模数部分。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-50
+Lane / sub-task / target: A / 两套分裂主项全范围计算 / N-COND
+Headline (one sentence): 对全部共同阶，校准版主项的变换范数小于 .084637858，原中心小于 .051810707。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): MAIN (198)–(200a) 与 §4 的 23 行。ℓ>2^18 时统一用 (121)，余项从 2^120 收到无穷。两套中心分别应用。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 此处仅用第一族 (1,1,1) 的 ζ_Q。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P209 (W2)，P-GRH-30、37、40、48–49。
+Proof location (section numbers of this report): MAIN.md §§1–4。
+Most fragile step: U 不是单调函数。封顶的对数大于等于真实值时只能用于小端，分母还要改用向下的 .963 校正。共同低位的两边同时为正时两个 s 都要计。
+Numerical checks done (what, code location, result): bash code/mainterm.sh 及 bash code/calibrated.sh，逐表 22999 个奇素数，两个小网格各 30 行独立核验。总上界分别 51810706079、84637857073 个 10^−12 单位。
+What this does NOT show: 尚不能把模型主项作为真素数总和上界，不能在两套中心间混用主项与偏差。
+Inputs still missing for the target: 对应中心的一阶剩余误差。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在同一检验向量下，按 top 加上真实前缀及剩余误差。
+=== END CARD ===

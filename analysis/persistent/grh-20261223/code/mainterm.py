@@ -125,6 +125,10 @@ def report(path,corrected=False,factor=cx):
     vals=prices(path,corrected)
     a,b=vals
     m=norms(vals,factor)
+    table=(37698,583536,3300427,10183704,11352603,12433186,15647612,19094549,21054647,16218238,16639172,12587089,7841360,18375631,10022096,5484184,2123040,824032,97376,10345,94,1,1) if not corrected else (62708,1011443,5610768,17008316,18801313,20500915,25707468,31255886,34345473,26390585,27027133,20414367,12706546,29805856,16256158,8895520,3443638,1336606,157947,16780,152,2,1)
+    assert tuple(ceil(10**9*x) for x in m)==table
+    lim=(F('1.398147'),F('3198.667'),F('.084637858')) if corrected else (F('1.008336'),F('2098.834'),F('.051810707'))
+    assert sum(a)<lim[0] and sum(b)<lim[1] and sum(x*x for x in m)<lim[2]**2
     print("exclusive endpoint / base^2 up x1e12 / error^2 up x1e6 before scaling / norm up x1e9")
     for z,x,y,t in zip([*small,*[-k for k in large[:-1]],'inf'],a,b,m):
         print(z,ceil(10**12*x),ceil(10**6*y),ceil(10**9*t))
