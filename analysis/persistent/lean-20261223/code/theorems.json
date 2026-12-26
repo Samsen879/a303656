@@ -1200,5 +1200,93 @@
       "Small.E3_example"
     ],
     "test": "以 p=10000019 证原门槛以上的实际非空截断。全称输入未解，实例只验证有限归约和小门槛反例。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.E5_finite",
+    "refs": [
+      "E:110-117",
+      "E:63-67"
+    ],
+    "comparison": "任意有限格子集、非负实计数。selfCost 的 c² 保留整个相同阶格的有序项，用其在 cellBill 中的对角子和作下界。",
+    "examples": [
+      "Small.E5_example"
+    ],
+    "test": "{7,19} 的同格费用严格正，且至多 64/243。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.E5",
+    "refs": [
+      "E:110-117",
+      "E:82-82"
+    ],
+    "comparison": "更强的有限子和形式。每个有限 S 的费用严格小于 b，故取所有有限子和的上确界至多 b。未断言上确界严格小于 b。代入 L=10⁷、b=11/250 即原命题。",
+    "examples": [
+      "Small.E5_example",
+      "Small.E7_example"
+    ],
+    "test": "有限面板下界及 N=405 的非空单格，未以实例声称证明全称 T。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.square35_lt",
+    "refs": [
+      "E:124-126"
+    ],
+    "comparison": "对任意非负计数和单格严格费用界推出同一根号式。保留 N=5·3^k 及 k≥1，独立核验 top=5、L=5 和 I(r)=I(3)。",
+    "examples": [
+      "Small.E7_example"
+    ],
+    "test": "811 的 9、25 均有阶 405。单点计数为 1，在原阈值下验证单格费用及根号界。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.E7",
+    "refs": [
+      "E:124-126"
+    ],
+    "comparison": "与严格必要条件相同。square35 k 的两轴都是 5·3^k，E1 取 L=10⁷。只使用 T 作为显式前提。",
+    "examples": [
+      "Small.E7_example"
+    ],
+    "test": "命题的条件性保留。有限例用 811 和计数 1 验证一般式 square35_lt，未假定该小素数超过 10⁷。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.E8_finite",
+    "refs": [
+      "E:128-130"
+    ],
+    "comparison": "有限截断上的等价实数计数版本。用两个有序方向的 crossBill，相等性由核对称给出。form_dot 展开成 √(κ·b)Z 的内积，再用 Cauchy。允许在同格内拆分。",
+    "examples": [
+      "Small.E8_example"
+    ],
+    "test": "两单点面板的交叉界取等。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.E8_panels",
+    "refs": [
+      "E:128-130"
+    ],
+    "comparison": "等价的任意不交有限面板版本，M 同时容纳两部分即可。按素数分拆，不要求整格。",
+    "examples": [
+      "Small.E8_example"
+    ],
+    "test": "U={7}、V={19}，β=η=4/27，ξ=4/243，右侧恰为 64/243。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.E8",
+    "refs": [
+      "E:128-130",
+      "E:82-82"
+    ],
+    "comparison": "余量用 E1 减去实际有限面板的逐格计数，非负性由 Beyond 证明。只需在足够大的一个 M₀ 验证前缀，余项用所有有限 M 的上界。结论 TailBound 为所有有限 V 的严格界，等价于非负总和的弱界。",
+    "examples": [
+      "Small.E8_example"
+    ],
+    "test": "移除 p=7 后 19 所在格余量仍为正，实证有限拆分时 Cauchy 取等。没有假设剩余无限尾已获数值估计。"
   }
 ]

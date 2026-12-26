@@ -148,3 +148,12 @@
 - 12-26 15:17:46　Lean 单文件核验 `PlusPanel.lean` 通过。
 - 12-26 15:18:19　Lean 单文件核验 `PlusExample.lean` 通过。
 - 15:19　( E3 ) 核对所有正 d,e 的严格正性、偶数/越界时 Z=0、有限平方和的单调性、等阶精确性和充分条件。lake build 通过，已审计 95 条主陈述、130 份公理列表。本地选取 N=5·3^k 的非空实例，k=4 时 p=811 可供下一项核验。
+- 12-26 15:20:42　Lean 单文件核验 `Diagonal.lean` 未通过（3 处），L27:13: error: Application type mismatch: The argument。
+- 12-26 15:20:53　Lean 单文件核验 `Diagonal.lean` 通过。
+- 12-26 15:21:26　Lean 单文件核验 `DiagonalExample.lean` 未通过（6 处），L14:25: error: maximum recursion depth has been reached。
+- 12-26 15:21:43　Lean 单文件核验 `DiagonalExample.lean` 通过。
+- 12-26 15:22:29　Lean 单文件核验 `Remainder.lean` 未通过（2 处），L20:33: error: Invalid argument name `occs` for function `cross_comm`。
+- 12-26 15:22:36　Lean 单文件核验 `Remainder.lean` 通过。
+- 12-26 15:22:54　Lean 单文件核验 `Remainder.lean` 通过。
+- 12-26 15:23:20　Lean 单文件核验 `RemainderExample.lean` 通过。
+- 15:24　(E5)、(E7)、(E8) 编译和增量审计均通过（102 条主陈述、140 份公理列表）。核验 p=811，阶均为 405。用 7、19 的两单点费用验证 E8 取等。E6 将与 Y2 的 a=b=1 分组共用证明。

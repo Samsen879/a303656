@@ -3723,3 +3723,248 @@ $V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断�
 等价的原阈值推论，11/250=44/1000。用 plus_implies_equal 和 T_iff_equal，不假设严格上确界。
 
 实例见 `AC.Small.positive_cut_example`、`AC.Small.E3_example`。
+
+## F6 · `AC.Energy.E5_finite`
+
+[`A303656lean/Diagonal.lean` L35](A303656lean/Diagonal.lean#L35)
+
+```lean
+theorem E5_finite (S : Finset Grid) {c : Grid → ℝ} (hc : ∀ A, 0 ≤ c A) :
+    ∑ A ∈ S, selfCost A c ≤ cellBill S c
+```
+
+```text
+AC.Energy.E5_finite : ∀ (S : Finset AC.Grid) {c : AC.Grid → ℝ},
+  (∀ (A : AC.Grid), 0 ≤ c A) → ∑ A ∈ S, AC.Energy.selfCost A c ≤ AC.cellBill S c
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L110–117](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L110-L117)
+
+~~~~text
+## 4. 必要条件、前缀和直接反驳方法（P-NTAIL-05 证明）
+
+只保留同一精确阶格的平方，得到 T 的必要条件
+$$
+ \sum_{h,g\ {\rm odd},\, [h,g]>1}
+ \frac{\kappa_\ell I(r)c(h,g)^2}{H L}\le 11/250 .\tag{E5}
+$$
+不同格子的 pair 仍为正，故不能反用。对 $h=g=N$ 写 $N=\ell^a r$，其中 $a\ge1,\ P^+(r)<\ell$（$r=1$ 也准）。把同 $r$ 的所有 $a$ 先合并，T 必须控制
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L63–67](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L63-L67)
+
+~~~~text
+后两个候选各自至多是对应较长轴的 $u$ 或 $v$，故 $uv$ 可省。**这一步只针对两端均取 $1/H$。** 当 $p=q$ 也按该公式算，得到 $H_p/L_p$，对应的原始费用恰为 $1/(H_p L_p)$。因而包括真实自配对在内，所有有序项可共用
+$$
+ C^*_{pq}=\frac1{H_pH_q}\min\{uH_p/h_p,vH_p/g_p,uH_q/h_q,vH_q/g_q\} .\tag{E4}
+$$
+同一 $(h,g)$ 有 $c$ 个素数就确实出现 $c^2$ 次，不能只用 $c(c-1)$。
+~~~~
+
+任意有限格子集、非负实计数。selfCost 的 c² 保留整个相同阶格的有序项，用其在 cellBill 中的对角子和作下界。
+
+实例见 `AC.Small.E5_example`。
+
+## F6 · `AC.Energy.E5`
+
+[`A303656lean/Diagonal.lean` L43](A303656lean/Diagonal.lean#L43)
+
+```lean
+theorem E5 {L : ℕ} {b : ℝ} (ht : TailBound L b)
+    {S : Finset Grid} (hs : ∀ A ∈ S, validCell A) :
+    ∑ A ∈ S, κ (schedC A.top) * I (A.remD A.top) * (E1 L A)^2 /
+        ((A.H : ℝ) * (A.primary A.top).H) < b
+```
+
+```text
+@AC.Energy.E5 : ∀ {L : ℕ} {b : ℝ},
+  AC.TailBound L b →
+    ∀ {S : Finset AC.Grid},
+      (∀ A ∈ S, AC.validCell A) →
+        ∑ A ∈ S, AC.κ (AC.schedC A.top) * AC.I (A.remD A.top) * AC.E1 L A ^ 2 / (↑A.H * ↑(A.primary A.top).H) < b
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L110–117](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L110-L117)
+
+~~~~text
+## 4. 必要条件、前缀和直接反驳方法（P-NTAIL-05 证明）
+
+只保留同一精确阶格的平方，得到 T 的必要条件
+$$
+ \sum_{h,g\ {\rm odd},\, [h,g]>1}
+ \frac{\kappa_\ell I(r)c(h,g)^2}{H L}\le 11/250 .\tag{E5}
+$$
+不同格子的 pair 仍为正，故不能反用。对 $h=g=N$ 写 $N=\ell^a r$，其中 $a\ge1,\ P^+(r)<\ell$（$r=1$ 也准）。把同 $r$ 的所有 $a$ 先合并，T 必须控制
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L82–82](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L82-L82)
+
+~~~~text
+回到 (E1)。$D\le M$ 的面板有限，每个格子由有限整数的不同素因子组成，随 $M$ 增大包含任一指定有限面板。故 T 推出各 $\mathcal J_M<11/250$。反向，任意有限 $V$ 之外还可加一个 $p>10^7$ 的惰性素数，取 $4$ 乘所有已排除素数及 $p\le10^7$ 素数的积再减 1，必有 $3\bmod4$ 的新素因子。选 $M$ 容纳扩展面板，费用至少增加严格正的自配对。于是 $B_V<\mathcal J_M\le11/250$。这一论证也说明为什么不能把 T 的有限集严格界直接改写为无穷和严格小于阈值。
+~~~~
+
+更强的有限子和形式。每个有限 S 的费用严格小于 b，故取所有有限子和的上确界至多 b。未断言上确界严格小于 b。代入 L=10⁷、b=11/250 即原命题。
+
+实例见 `AC.Small.E5_example`、`AC.Small.E7_example`。
+
+## F6 · `AC.Energy.square35_lt`
+
+[`A303656lean/Diagonal.lean` L88](A303656lean/Diagonal.lean#L88)
+
+```lean
+theorem square35_lt {c : Grid → ℝ} {k : ℕ} {b : ℝ} (hk : 0 < k)
+    (hc : 0 ≤ c (square35 k)) (hb : selfCost (square35 k) c < b) :
+    c (square35 k) < √(b * ((5 * 3^k : ℕ) : ℝ) * 5 / (κ (schedC 5) * I 3))
+```
+
+```text
+@AC.Energy.square35_lt : ∀ {c : AC.Grid → ℝ} {k : ℕ} {b : ℝ},
+  0 < k →
+    0 ≤ c (AC.Energy.square35 k) →
+      AC.Energy.selfCost (AC.Energy.square35 k) c < b →
+        c (AC.Energy.square35 k) < √(b * ↑(5 * 3 ^ k) * 5 / (AC.κ (AC.schedC 5) * AC.I 3))
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L124–126](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L124-L126)
+
+~~~~text
+这里 $r,s$ 是奇数，$P^+(1)=1$。等式核由 $\gcd(r,s)/(rs)=1/[r,s]$ 得出。特别是 $N=5\cdot3^k$ 的单格已有
+$$ c(N,N)<\sqrt{(11/250)\,N\cdot5/(\kappa_5 I(3))}\quad(k\ge1). \tag{E7} $$
+严格性由另加一个正项。这样的必要上限是 $\sqrt N$ 量级，单给一个 $\log\gcd=o(N)$ 的速率，直接除以 $\log N$ 时未必到这个量级。例子 $N/\log N$ 除后仍为 $N/\log^2 N$。这不是宣称真实计数达到该值。另一方面对 $N=3^k$，用 $p\mid Q_k$ 已能求和，见 [TOWER.md §3](TOWER.md)。
+~~~~
+
+对任意非负计数和单格严格费用界推出同一根号式。保留 N=5·3^k 及 k≥1，独立核验 top=5、L=5 和 I(r)=I(3)。
+
+实例见 `AC.Small.E7_example`。
+
+## F6 · `AC.Energy.E7`
+
+[`A303656lean/Diagonal.lean` L96](A303656lean/Diagonal.lean#L96)
+
+```lean
+theorem E7 (ht : TailCondition) {k : ℕ} (hk : 1 ≤ k) :
+    E1 (10^7) (square35 k) <
+      √((11/250 : ℝ) * ((5 * 3^k : ℕ) : ℝ) * 5 / (κ (schedC 5) * I 3))
+```
+
+```text
+AC.Energy.E7 : AC.TailCondition →
+  ∀ {k : ℕ},
+    1 ≤ k → AC.E1 (10 ^ 7) (AC.Energy.square35 k) < √(11 / 250 * ↑(5 * 3 ^ k) * 5 / (AC.κ (AC.schedC 5) * AC.I 3))
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L124–126](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L124-L126)
+
+~~~~text
+这里 $r,s$ 是奇数，$P^+(1)=1$。等式核由 $\gcd(r,s)/(rs)=1/[r,s]$ 得出。特别是 $N=5\cdot3^k$ 的单格已有
+$$ c(N,N)<\sqrt{(11/250)\,N\cdot5/(\kappa_5 I(3))}\quad(k\ge1). \tag{E7} $$
+严格性由另加一个正项。这样的必要上限是 $\sqrt N$ 量级，单给一个 $\log\gcd=o(N)$ 的速率，直接除以 $\log N$ 时未必到这个量级。例子 $N/\log N$ 除后仍为 $N/\log^2 N$。这不是宣称真实计数达到该值。另一方面对 $N=3^k$，用 $p\mid Q_k$ 已能求和，见 [TOWER.md §3](TOWER.md)。
+~~~~
+
+与严格必要条件相同。square35 k 的两轴都是 5·3^k，E1 取 L=10⁷。只使用 T 作为显式前提。
+
+实例见 `AC.Small.E7_example`。
+
+## F6 · `AC.Positive.E8_finite`
+
+[`A303656lean/Remainder.lean` L58](A303656lean/Remainder.lean#L58)
+
+```lean
+theorem E8_finite {M : ℕ} {c c' : Grid → ℝ} {β η ξ : ℝ}
+    (hc : ∀ A, 0 ≤ c A) (hc' : ∀ A, 0 ≤ c' A)
+    (hβ : cellBill (cells M) c ≤ β) (hη : Tplus M c ≤ η) (hξ : Tplus M c' ≤ ξ) :
+    cellBill (cells M) (c+c') ≤ β + 2 * √(η * ξ) + ξ
+```
+
+```text
+@AC.Positive.E8_finite : ∀ {M : ℕ} {c c' : AC.Grid → ℝ} {β η ξ : ℝ},
+  (∀ (A : AC.Grid), 0 ≤ c A) →
+    (∀ (A : AC.Grid), 0 ≤ c' A) →
+      AC.cellBill (AC.cells M) c ≤ β →
+        AC.Positive.Tplus M c ≤ η →
+          AC.Positive.Tplus M c' ≤ ξ → AC.cellBill (AC.cells M) (c + c') ≤ β + 2 * √(η * ξ) + ξ
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L128–130](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L128-L130)
+
+~~~~text
+若已知有限部分 $\mathcal A$ 的真实 (9) 费用上界为 $\beta$，其 (E3) 费用上界为 $\eta$，其余部分 (E3) 上界为 $\xi$，则全族 (9) 费用至多
+$$ \beta+2\sqrt{\eta\xi}+\xi .\tag{E8} $$
+证明只在两部分的交叉项用 §3，再对 $(\sqrt{\kappa_\ell b(d,e)} Z_{\ell,d,e})$ 向量用 Cauchy。先做任意有限截断再取上确界，不遗漏两个方向。因而 (E3) 可以切掉已验证部分。即使 $\mathcal A$ 不是整阶格子，也只需在 (E1) 中减去已验证计数。这是一个只需证明一个剩余非负算术估计的接口。
+~~~~
+
+有限截断上的等价实数计数版本。用两个有序方向的 crossBill，相等性由核对称给出。form_dot 展开成 √(κ·b)Z 的内积，再用 Cauchy。允许在同格内拆分。
+
+实例见 `AC.Small.E8_example`。
+
+## F6 · `AC.Positive.E8_panels`
+
+[`A303656lean/Remainder.lean` L79](A303656lean/Remainder.lean#L79)
+
+```lean
+theorem E8_panels {M : ℕ} {U V : Panel} {β η ξ : ℝ} (hd : Disjoint U V)
+    (hv : ∀ p ∈ U ∪ V, p.grid.D ≤ M) (hβ : tailBill U ≤ β)
+    (hη : Tplus M (multiplicity U) ≤ η) (hξ : Tplus M (multiplicity V) ≤ ξ) :
+    tailBill (U ∪ V) ≤ β + 2 * √(η * ξ) + ξ
+```
+
+```text
+@AC.Positive.E8_panels : ∀ {M : ℕ} {U V : AC.Panel} {β η ξ : ℝ},
+  Disjoint U V →
+    (∀ p ∈ U ∪ V, p.grid.D ≤ M) →
+      AC.tailBill U ≤ β →
+        AC.Positive.Tplus M (AC.multiplicity U) ≤ η →
+          AC.Positive.Tplus M (AC.multiplicity V) ≤ ξ → AC.tailBill (U ∪ V) ≤ β + 2 * √(η * ξ) + ξ
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L128–130](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L128-L130)
+
+~~~~text
+若已知有限部分 $\mathcal A$ 的真实 (9) 费用上界为 $\beta$，其 (E3) 费用上界为 $\eta$，其余部分 (E3) 上界为 $\xi$，则全族 (9) 费用至多
+$$ \beta+2\sqrt{\eta\xi}+\xi .\tag{E8} $$
+证明只在两部分的交叉项用 §3，再对 $(\sqrt{\kappa_\ell b(d,e)} Z_{\ell,d,e})$ 向量用 Cauchy。先做任意有限截断再取上确界，不遗漏两个方向。因而 (E3) 可以切掉已验证部分。即使 $\mathcal A$ 不是整阶格子，也只需在 (E1) 中减去已验证计数。这是一个只需证明一个剩余非负算术估计的接口。
+~~~~
+
+等价的任意不交有限面板版本，M 同时容纳两部分即可。按素数分拆，不要求整格。
+
+实例见 `AC.Small.E8_example`。
+
+## F6 · `AC.Positive.E8`
+
+[`A303656lean/Remainder.lean` L95](A303656lean/Remainder.lean#L95)
+
+```lean
+theorem E8 {L M₀ : ℕ} {V : Panel} {β η ξ : ℝ} (h : Beyond L V)
+    (hv : ∀ p ∈ V, p.grid.D ≤ M₀) (hβ : tailBill V ≤ β)
+    (hη : Tplus M₀ (multiplicity V) ≤ η)
+    (hξ : ∀ M, 1 ≤ M → Tplus M (E1 L - multiplicity V) ≤ ξ) :
+    TailBound L (β + 2 * √(η * ξ) + ξ)
+```
+
+```text
+@AC.Positive.E8 : ∀ {L M₀ : ℕ} {V : AC.Panel} {β η ξ : ℝ},
+  AC.Beyond L V →
+    (∀ p ∈ V, p.grid.D ≤ M₀) →
+      AC.tailBill V ≤ β →
+        AC.Positive.Tplus M₀ (AC.multiplicity V) ≤ η →
+          (∀ (M : ℕ), 1 ≤ M → AC.Positive.Tplus M (AC.E1 L - AC.multiplicity V) ≤ ξ) →
+            AC.TailBound L (β + 2 * √(η * ξ) + ξ)
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L128–130](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L128-L130)
+
+~~~~text
+若已知有限部分 $\mathcal A$ 的真实 (9) 费用上界为 $\beta$，其 (E3) 费用上界为 $\eta$，其余部分 (E3) 上界为 $\xi$，则全族 (9) 费用至多
+$$ \beta+2\sqrt{\eta\xi}+\xi .\tag{E8} $$
+证明只在两部分的交叉项用 §3，再对 $(\sqrt{\kappa_\ell b(d,e)} Z_{\ell,d,e})$ 向量用 Cauchy。先做任意有限截断再取上确界，不遗漏两个方向。因而 (E3) 可以切掉已验证部分。即使 $\mathcal A$ 不是整阶格子，也只需在 (E1) 中减去已验证计数。这是一个只需证明一个剩余非负算术估计的接口。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L82–82](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L82-L82)
+
+~~~~text
+回到 (E1)。$D\le M$ 的面板有限，每个格子由有限整数的不同素因子组成，随 $M$ 增大包含任一指定有限面板。故 T 推出各 $\mathcal J_M<11/250$。反向，任意有限 $V$ 之外还可加一个 $p>10^7$ 的惰性素数，取 $4$ 乘所有已排除素数及 $p\le10^7$ 素数的积再减 1，必有 $3\bmod4$ 的新素因子。选 $M$ 容纳扩展面板，费用至少增加严格正的自配对。于是 $B_V<\mathcal J_M\le11/250$。这一论证也说明为什么不能把 T 的有限集严格界直接改写为无穷和严格小于阈值。
+~~~~
+
+余量用 E1 减去实际有限面板的逐格计数，非负性由 Beyond 证明。只需在足够大的一个 M₀ 验证前缀，余项用所有有限 M 的上界。结论 TailBound 为所有有限 V 的严格界，等价于非负总和的弱界。
+
+实例见 `AC.Small.E8_example`。

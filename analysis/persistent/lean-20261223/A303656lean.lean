@@ -55,3 +55,7 @@ public import A303656lean.PositiveForm
 public import A303656lean.Plus
 public import A303656lean.PlusPanel
 public import A303656lean.PlusExample
+public import A303656lean.Diagonal
+public import A303656lean.DiagonalExample
+public import A303656lean.Remainder
+public import A303656lean.RemainderExample

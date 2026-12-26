@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 95 个主定理条目，连同实例共检查 130 个不同声明。
+共 102 个主定理条目，连同实例共检查 140 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -1412,6 +1412,113 @@ L=3 时 M 从 3 增加到 9，核对单调性及 3 处的非零值。
 共用前文实例 `AC.Small.positive_cut_example`。
 
 共用前文实例 `AC.Small.E3_example`。
+
+## F6 · `AC.Energy.E5_finite`
+
+```text
+#print axioms AC.Energy.E5_finite
+'AC.Energy.E5_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+{7,19} 的同格费用严格正，且至多 64/243。
+
+[`AC.Small.E5_example`](A303656lean/DiagonalExample.lean#L52)
+
+```text
+AC.Small.E5_example : ∑ A ∈ AC.cells 9, AC.Energy.selfCost A (AC.multiplicity AC.Small.both) ≤ 64 / 243 ∧
+  0 < ∑ A ∈ AC.cells 9, AC.Energy.selfCost A (AC.multiplicity AC.Small.both)
+#print axioms AC.Small.E5_example
+'AC.Small.E5_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Energy.E5`
+
+```text
+#print axioms AC.Energy.E5
+'AC.Energy.E5' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+有限面板下界及 N=405 的非空单格，未以实例声称证明全称 T。
+
+共用前文实例 `AC.Small.E5_example`。
+
+[`AC.Small.E7_example`](A303656lean/DiagonalExample.lean#L37)
+
+```text
+AC.Small.E7_example : AC.Small.p811 ∈ AC.nativeCell 3 (AC.Energy.square35 4) ∧
+  AC.multiplicity {AC.Small.p811} (AC.Energy.square35 4) = 1 ∧
+    AC.Energy.selfCost (AC.Energy.square35 4) (AC.multiplicity {AC.Small.p811}) < 11 / 250 ∧
+      AC.multiplicity {AC.Small.p811} (AC.Energy.square35 4) <
+        √(11 / 250 * ↑(5 * 3 ^ 4) * 5 / (AC.κ (AC.schedC 5) * AC.I 3))
+#print axioms AC.Small.E7_example
+'AC.Small.E7_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Energy.square35_lt`
+
+```text
+#print axioms AC.Energy.square35_lt
+'AC.Energy.square35_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+811 的 9、25 均有阶 405。单点计数为 1，在原阈值下验证单格费用及根号界。
+
+共用前文实例 `AC.Small.E7_example`。
+
+## F6 · `AC.Energy.E7`
+
+```text
+#print axioms AC.Energy.E7
+'AC.Energy.E7' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+命题的条件性保留。有限例用 811 和计数 1 验证一般式 square35_lt，未假定该小素数超过 10⁷。
+
+共用前文实例 `AC.Small.E7_example`。
+
+## F6 · `AC.Positive.E8_finite`
+
+```text
+#print axioms AC.Positive.E8_finite
+'AC.Positive.E8_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+两单点面板的交叉界取等。
+
+[`AC.Small.E8_example`](A303656lean/RemainderExample.lean#L12)
+
+```text
+AC.Small.E8_example : Disjoint {AC.Small.p7} {AC.Small.p19} ∧
+  AC.Positive.Tplus 9 (AC.multiplicity {AC.Small.p7}) = 4 / 27 ∧
+    AC.Positive.Tplus 9 (AC.multiplicity {AC.Small.p19}) = 4 / 243 ∧
+      AC.tailBill AC.Small.both ≤ 4 / 27 + 2 * √(4 / 27 * (4 / 243)) + 4 / 243 ∧
+        4 / 27 + 2 * √(4 / 27 * (4 / 243)) + 4 / 243 = AC.tailBill AC.Small.both ∧
+          0 < (AC.E1 3 - AC.multiplicity {AC.Small.p7}) AC.Small.p19.grid
+#print axioms AC.Small.E8_example
+'AC.Small.E8_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Positive.E8_panels`
+
+```text
+#print axioms AC.Positive.E8_panels
+'AC.Positive.E8_panels' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+U={7}、V={19}，β=η=4/27，ξ=4/243，右侧恰为 64/243。
+
+共用前文实例 `AC.Small.E8_example`。
+
+## F6 · `AC.Positive.E8`
+
+```text
+#print axioms AC.Positive.E8
+'AC.Positive.E8' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+移除 p=7 后 19 所在格余量仍为正，实证有限拆分时 Cauchy 取等。没有假设剩余无限尾已获数值估计。
+
+共用前文实例 `AC.Small.E8_example`。
 
 ## F4 · fibrekit 逐项核对
 
