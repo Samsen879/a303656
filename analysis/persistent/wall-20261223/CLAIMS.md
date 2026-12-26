@@ -779,3 +779,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 审计相对障碍中真实局部信息的边界。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-40
+Lane / sub-task / target: A / 大阶反例的无条件供给 / P196 与 (N)
+Headline (one sentence): 在 p−1 的小素因子池内任意指定一部分，可以从其外取整个超平方根阶或从其内取这个阶中至少 X^.488 的部分。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): RESERVE §1 引理。可预限标记素数倒数和 <ξ，S_.4(X,1) 给 ≥cX/log X 个互异真实标号，D=qLt 介于 p^(.5+7δ) 与 X^.501 之间，q 为最大素因子。对临时子集 E 一致。
+Hypotheses / conditions (verbatim): 固定 ξ>0、整数 B₀≥5，I=(u,v]，I'=(u,v/10]，v=10^−4，u=2^−256v，δ=u/10。取 (K1) 的单位类、粗糙无平方因子条件。起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P193–194、P135；P-WALL-09、31、35 的平均估计证明。
+Proof location (section numbers of this report): RESERVE.md §§1–4。
+Most fragile step: 非主项只用一颗遍历区间的 q，固定模 2B 的三类相容后再展开。1/L 有固定正和，不可把标记稀薄度和 X 同时取极限。
+Numerical checks done (what, code location, result): code/reserve.py 7313 个准许 R、1096 个带权和、883 颗候选标号。三素数积的缩尺二择一穷举 2048 个 E，最小数 37。
+What this does NOT show: 只供给整除条件，不声称原生 h 或 g 具有选取的方向。
+Inputs still missing for the target: 由预先固定的抽样同时处理所有指数输入。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 在两阶相同且超过根号的真实素域内做全覆盖和实际核正反检验。
+=== END CARD ===
+```
