@@ -1009,3 +1009,21 @@ Inputs still missing for the target: 更大 top 的前缀和无穷余项。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 暂将未计前缀放在算术假设中，完成后以原价替换。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-57
+Lane / sub-task / target: A / 类内偏差归约 / N-COND
+Headline (one sentence): 在所列 GRH 下，任何原 (12) 的反例均推出某个非负有理检验的 (220) 失败。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): RESIDUE §§1–3，在 (221) 的 U+δ<.2 时，原新集范数 ≥.2 蕴涵存在 c,t 使 (220) 左边 >δ。特别 (218) 取 δ=.0296 可用。等价算术检验为 (224)，不是等价于 (N)。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 只使用 ALLOWANCE §1.1 所列域、(121) 的第一域 (1,1,1)、ATOMS §2 的各 (D_0 r,A_0 s,B_0 t) 两域。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §10 (12)、P-NTAIL-93，P-GRH-47–51、53–56。
+Proof location (section numbers of this report): RESIDUE.md §§1–3。
+Most fragile step: 在 (222) 内外候选完全不交，分母却要保留全类。按所有有限面板同一历史的 n≥1/5 导出 t，不能在单个子面板随意截顶。
+Numerical checks done (what, code location, result): code/finalprice.py 17 1 给 U≤.170300889099。code/residue.py 核 12022 个形式阶对，25 个联合类，79 颗真素数，16 个有理恒等式，4 个严格截顶。
+What this does NOT show: 未证 (220) 或 T。δ 也不是 W5 的原价余量。
+Inputs still missing for the target: 仅 S₁₇，即 (218)、(220) 指定的算术不等式，或同一族中另一个合格实例。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 核 (220) 对局部集中障碍的敏感度，并将未收前缀移入 y_G。
+=== END CARD ===
