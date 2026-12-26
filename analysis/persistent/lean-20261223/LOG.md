@@ -114,3 +114,9 @@
 - 12-26 14:52:36　Lean 单文件核验 `CellExample.lean` 未通过（2 处），L43:46: error: unsolved goals。
 - 12-26 14:52:44　Lean 单文件核验 `CellExample.lean` 通过。
 - 14:54　完成 (E4) 与共同阶截断双向归约。71 项、96 个公理清单通过。严格号借助真扩集恢复，实例中小截断达到 4/27、扩集超出。
+- 12-26 14:55:02　Lean 单文件核验 `DivisorInverse.lean` 通过。
+- 12-26 14:55:41　Lean 单文件核验 `NativeCounts.lean` 通过。
+- 12-26 14:56:16　Lean 单文件核验 `CycloCounts.lean` 通过。
+- 12-26 14:56:24　Lean 单文件核验 `CycloCounts.lean` 通过。
+- 12-26 14:56:56　Lean 单文件核验 `NativeExample.lean` 通过。
+- 14:59　(E1) 两种计数均通过。gcd(9^9−1,25^9−1)=1064，W=2，精确阶重数为 1。新增开发时可选的 --incremental，按传递源码和私有 olean 指纹复用先前 Lean 输出。默认模式和 --check 全量核验。本次 75 条主定理、101 条传递公理清单全量通过。

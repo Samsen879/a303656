@@ -1,7 +1,9 @@
-"""Run from the Lake root with python3 -B code/audit.py [--check]."""
+"""Run from the Lake root with python3 -B code/audit.py [--check | --incremental]."""
 from pathlib import Path
 import argparse
 import json
+from functools import cache
+from hashlib import sha256
 import re
 import subprocess
 
@@ -9,7 +11,11 @@ here = Path(__file__).resolve().parent.parent
 repo = here.parents[2]
 parser = argparse.ArgumentParser()
 parser.add_argument("--check", action="store_true", help="verify the committed documents without writing")
+parser.add_argument("--incremental", action="store_true",
+                    help="during development reuse unchanged local Lean outputs in .lake")
 args = parser.parse_args()
+if args.check and args.incremental:
+    parser.error("--check always re-runs all Lean directives")
 refs = {
     "D": "analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md",
     "T": "analysis/persistent/n-tail-20261213/TARGET.md",
@@ -33,8 +39,43 @@ names = list(dict.fromkeys("AC." + n for row in entries
                           for n in [row["name"], *row["examples"]]))
 if not names or any(not row["examples"] for row in entries):
     raise SystemExit("Every result requires a named example")
+def locate(name):
+    short = name.split(".")[-1]
+    hits = []
+    for f in files:
+        # Main theorems and their examples use an explicit ':= by' proof.
+        match = re.search(rf"^(?:theorem|lemma) (?:[\w.]+\.)?{re.escape(short)}(?=[ \n(\[])(.*?) := by\s*\n",
+                          f.read_text(), re.M | re.S)
+        if match:
+            line = f.read_text().count("\n", 0, match.start()) + 1
+            hits.append((f.relative_to(here), line, match.group(0).split(" := by\n")[0].strip()))
+    if len(hits) != 1:
+        raise SystemExit(f"Expected one source for {name}, got {len(hits)}")
+    return hits[0]
+
+# Optional development cache. The default and --check repeat every #print.
+# Fingerprints cover the source and private proofs of all transitive local imports.
+cache_file = here / ".lake" / "axiom-report.json"
+cached = json.loads(cache_file.read_text()) if (args.incremental and cache_file.exists()) else {}
+basis = b"".join((here / f).read_bytes() for f in
+                 ["lake-manifest.json", "lean-toolchain", "lakefile.toml", "code/audit.py"])
+
+@cache
+def module_key(path):
+    source = (here / path).read_bytes()
+    digest = sha256(basis + source)
+    lib = here / ".lake/build/lib/lean" / path.with_suffix(".olean")
+    for file in (lib, Path(str(lib)+".private")):
+        if file.exists():
+            digest.update(file.read_bytes())
+    for module in re.findall(r"^.*?import (A303656lean[.][A-Za-z_0-9.]+)", source.decode(), re.M):
+        digest.update(module_key(Path(module.replace(".", "/") + ".lean")).encode())
+    return digest.hexdigest()
+
+keys = {n: module_key(locate(n)[0]) for n in names}
+fresh = [n for n in names if cached.get(n, {}).get("key") != keys[n]]
 directives = ["import A303656lean"]
-for n in names:
+for n in fresh:
     directives += [f"#check @{n}", f"#print axioms {n}"]
 run = subprocess.run(["lake", "env", "lean", "--stdin"], input="\n".join(directives) + "\n",
                      text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, cwd=here)
@@ -42,7 +83,7 @@ if run.returncode:
     raise SystemExit(run.stdout)
 proofs, types = {}, {}
 text = run.stdout
-for name in names:
+for name in fresh:
     marker = f"'{name}' "
     check, sep, tail = text.partition(marker)
     if not sep:
@@ -59,22 +100,16 @@ for name in names:
     match = re.fullmatch(r"depends on axioms:\s*\[([^\]]*)\]", axioms, re.S)
     if not match or set(re.split(r",\s*", match[1])) - allowed:
         raise SystemExit(f"Unexpected dependencies for {name}\n{axioms}")
+for name in names:
+    if name not in fresh:
+        types[name] = cached[name]["type"]
+        proofs[name] = cached[name]["proof"]
+    else:
+        cached[name] = {"key": keys[name], "type": types[name], "proof": proofs[name]}
+if not args.check:
+    cache_file.write_text(json.dumps(cached, ensure_ascii=False))
 if set(proofs) != set(names):
     raise SystemExit("The audit output did not cover every requested theorem")
-
-def locate(name):
-    short = name.split(".")[-1]
-    hits = []
-    for f in files:
-        # Main theorems and their examples use an explicit ':= by' proof.
-        match = re.search(rf"^(?:theorem|lemma) (?:[\w.]+\.)?{re.escape(short)}(?=[ \n(\[])(.*?) := by\s*\n",
-                          f.read_text(), re.M | re.S)
-        if match:
-            line = f.read_text().count("\n", 0, match.start()) + 1
-            hits.append((f.relative_to(here), line, match.group(0).split(" := by\n")[0].strip()))
-    if len(hits) != 1:
-        raise SystemExit(f"Expected one source for {name}, got {len(hits)}")
-    return hits[0]
 
 def citation(spec):
     key, span = spec.split(":")
@@ -123,4 +158,4 @@ for doc, paragraphs in [("STATEMENTS.md", statement), ("AUDIT.md", audit)]:
             raise SystemExit(f"Stale {doc}")
     else:
         (here / doc).write_text(expected)
-print(f"Checked {len(entries)} statements and {len(names)} axiom lists.")
+print(f"Checked {len(entries)} statements and {len(names)} axiom lists ({len(fresh)} fresh).")

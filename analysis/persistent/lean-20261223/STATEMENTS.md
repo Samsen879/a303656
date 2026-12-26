@@ -2707,3 +2707,127 @@ AC.tail_iff_joint : ∀ (L : ℕ) (b : ℝ),
 等价归约的中间步骤，对任意素数下限 L 和阈值 b 成立。右侧尚采用完整阶格双和。每个 V 由某个共同阶截断容纳，再通过严格单调性恢复严格号。
 
 实例见 `AC.Small.cut_example`。
+
+## F6 · `AC.sum_orders`
+
+[`A303656lean/NativeCounts.lean` L35](A303656lean/NativeCounts.lean#L35)
+
+```lean
+theorem sum_orders (L : ℕ) (m n : ℕ) (hm : 0 < m) (hn : 0 < n) :
+    ∑ a ∈ m.divisors, ∑ b ∈ n.divisors, countOrders L a b = Wcount L m n
+```
+
+```text
+AC.sum_orders : ∀ (L m n : ℕ),
+  0 < m → 0 < n → ∑ a ∈ m.divisors, ∑ b ∈ n.divisors, AC.countOrders L a b = AC.Wcount L m n
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L5–12](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L5-L12)
+
+~~~~text
+下述是归约的证明。命题 $S_=$ 和 $S_+$ 各自的真值仍 UNRESOLVED。记 $P=10^7$，$\omega^-_{>P}(n)$ 只计 $n$ 的不同素因子中 $p>P,\ p\equiv3\bmod4$ 的个数。对每一对奇正整数 $h,g$ 计算
+$$
+ \begin{aligned}
+ W(a,b)&=\omega^-_{>P}(\gcd(9^a-1,25^b-1)),\\
+ c(h,g)&=\sum_{a\mid h,\ b\mid g}\mu(h/a)\mu(g/b)W(a,b).
+ \end{aligned}\tag{E1}
+$$
+$\mu$ 在本文指 Möbius 函数。两个底数的阶分别整除 $a,b$ 正是计入 $W(a,b)$ 的条件。展开 $\sum_{d\mid n}\mu(d)=\mathbf1_{n=1}$ 可知 $c(h,g)$ 是阶**恰为** $(h,g)$ 的原生计数。等价算法是对 $\gcd(\Phi_h(9),\Phi_g(25))$ 去尽与 $hg$ 有共同素因子的部分，再取 $\omega^-_{>P}$。事实上 $p\nmid hg$ 时 $X^h-1$ 和 $X^g-1$ 在模 $p$ 下分别无重根，由各自的 cyclotomic 分解及整除格自小向大归纳，得到精确阶判别。若阶准确，$p\nmid hg$ 自动满足。
+~~~~
+
+等价。先对 h|a、g|b 的各精确阶格求和，反演前恰还原 W。以素数的精确阶二元组分组，重数按不同素数计。
+
+实例见 `AC.Small.inversion9`。
+
+## F6 · `AC.E1_exact`
+
+[`A303656lean/NativeCounts.lean` L60](A303656lean/NativeCounts.lean#L60)
+
+```lean
+theorem E1_exact (L : ℕ) (A : Grid) :
+    (∑ a ∈ A.h.divisors, ∑ b ∈ A.g.divisors,
+      mu (A.h/a) * mu (A.g/b) * Wcount L a b) = nativeCount L A
+```
+
+```text
+AC.E1_exact : ∀ (L : ℕ) (A : AC.Grid),
+  ∑ a ∈ A.h.divisors, ∑ b ∈ A.g.divisors, AC.mu (A.h / a) * AC.mu (A.g / b) * AC.Wcount L a b = AC.nativeCount L A
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L5–12](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L5-L12)
+
+~~~~text
+下述是归约的证明。命题 $S_=$ 和 $S_+$ 各自的真值仍 UNRESOLVED。记 $P=10^7$，$\omega^-_{>P}(n)$ 只计 $n$ 的不同素因子中 $p>P,\ p\equiv3\bmod4$ 的个数。对每一对奇正整数 $h,g$ 计算
+$$
+ \begin{aligned}
+ W(a,b)&=\omega^-_{>P}(\gcd(9^a-1,25^b-1)),\\
+ c(h,g)&=\sum_{a\mid h,\ b\mid g}\mu(h/a)\mu(g/b)W(a,b).
+ \end{aligned}\tag{E1}
+$$
+$\mu$ 在本文指 Möbius 函数。两个底数的阶分别整除 $a,b$ 正是计入 $W(a,b)$ 的条件。展开 $\sum_{d\mid n}\mu(d)=\mathbf1_{n=1}$ 可知 $c(h,g)$ 是阶**恰为** $(h,g)$ 的原生计数。等价算法是对 $\gcd(\Phi_h(9),\Phi_g(25))$ 去尽与 $hg$ 有共同素因子的部分，再取 $\omega^-_{>P}$。事实上 $p\nmid hg$ 时 $X^h-1$ 和 $X^g-1$ 在模 $p$ 下分别无重根，由各自的 cyclotomic 分解及整除格自小向大归纳，得到精确阶判别。若阶准确，$p\nmid hg$ 自动满足。
+~~~~
+
+更强。逐字展开 μ(h/a)μ(g/b)，用实数中的整数嵌入表达符号和；对任意正 h,g 与下限 L 成立。
+
+实例见 `AC.Small.inversion9`。
+
+## F6 · `AC.dvd_cyclo_iff`
+
+[`A303656lean/CycloCounts.lean` L24](A303656lean/CycloCounts.lean#L24)
+
+```lean
+theorem dvd_cyclo_iff (p : IP) {n : ℕ} (hn : ¬p.val ∣ n) (a : ℕ) :
+    p.val ∣ cycloAbs n a ↔ orderOf (a : ZMod p.val) = n
+```
+
+```text
+AC.dvd_cyclo_iff : ∀ (p : AC.IP) {n : ℕ}, ¬↑p ∣ n → ∀ (a : ℕ), ↑p ∣ AC.cycloAbs n a ↔ orderOf ↑a = n
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L12–12](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L12-L12)
+
+~~~~text
+$\mu$ 在本文指 Möbius 函数。两个底数的阶分别整除 $a,b$ 正是计入 $W(a,b)$ 的条件。展开 $\sum_{d\mid n}\mu(d)=\mathbf1_{n=1}$ 可知 $c(h,g)$ 是阶**恰为** $(h,g)$ 的原生计数。等价算法是对 $\gcd(\Phi_h(9),\Phi_g(25))$ 去尽与 $hg$ 有共同素因子的部分，再取 $\omega^-_{>P}$。事实上 $p\nmid hg$ 时 $X^h-1$ 和 $X^g-1$ 在模 $p$ 下分别无重根，由各自的 cyclotomic 分解及整除格自小向大归纳，得到精确阶判别。若阶准确，$p\nmid hg$ 自动满足。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L8–10](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L8-L10)
+
+~~~~text
+$$
+ C_\sigma(n)=\#\{p>10^7:p\text{ 为素数},\ p\equiv3\bmod4,\ p\nmid abn,\
+                   p\mid\gcd(\Phi_{bn}(9),\Phi_{an}(25))\}.        \tag{Y1}
+~~~~
+
+等价。在 p∤n 的显式条件下，整数 cyclotomic 值模 p 为零当且仅当阶恰为 n。对整数值取 natAbs 不改变素因子。
+
+实例见 `AC.Small.inversion9`。
+
+## F6 · `AC.E1_cyclo`
+
+[`A303656lean/CycloCounts.lean` L66](A303656lean/CycloCounts.lean#L66)
+
+```lean
+theorem E1_cyclo (L : ℕ) (A : Grid) :
+    E1 L A = ((cycloCell L A.h A.g).card : ℝ)
+```
+
+```text
+AC.E1_cyclo : ∀ (L : ℕ) (A : AC.Grid), AC.E1 L A = ↑(AC.cycloCell L A.h A.g).card
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L5–12](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L5-L12)
+
+~~~~text
+下述是归约的证明。命题 $S_=$ 和 $S_+$ 各自的真值仍 UNRESOLVED。记 $P=10^7$，$\omega^-_{>P}(n)$ 只计 $n$ 的不同素因子中 $p>P,\ p\equiv3\bmod4$ 的个数。对每一对奇正整数 $h,g$ 计算
+$$
+ \begin{aligned}
+ W(a,b)&=\omega^-_{>P}(\gcd(9^a-1,25^b-1)),\\
+ c(h,g)&=\sum_{a\mid h,\ b\mid g}\mu(h/a)\mu(g/b)W(a,b).
+ \end{aligned}\tag{E1}
+$$
+$\mu$ 在本文指 Möbius 函数。两个底数的阶分别整除 $a,b$ 正是计入 $W(a,b)$ 的条件。展开 $\sum_{d\mid n}\mu(d)=\mathbf1_{n=1}$ 可知 $c(h,g)$ 是阶**恰为** $(h,g)$ 的原生计数。等价算法是对 $\gcd(\Phi_h(9),\Phi_g(25))$ 去尽与 $hg$ 有共同素因子的部分，再取 $\omega^-_{>P}$。事实上 $p\nmid hg$ 时 $X^h-1$ 和 $X^g-1$ 在模 $p$ 下分别无重根，由各自的 cyclotomic 分解及整除格自小向大归纳，得到精确阶判别。若阶准确，$p\nmid hg$ 自动满足。
+~~~~
+
+等价。cycloCell 是相应两个整数 cyclotomic 值绝对值之 gcd 的不同惰性素因子，按 p>L、p∤hg 过滤。精确阶时排除条件自动成立。
+
+实例见 `AC.Small.inversion9`。

@@ -38,3 +38,7 @@ public import A303656lean.Cells
 public import A303656lean.Fresh
 public import A303656lean.JointCut
 public import A303656lean.CellExample
+public import A303656lean.DivisorInverse
+public import A303656lean.NativeCounts
+public import A303656lean.CycloCounts
+public import A303656lean.NativeExample

@@ -1,4 +1,4 @@
-已完成 F1–F5 和 F6 的共同阶截断等价式，尚未证明 P05 与 P113 的重排。
+F1–F5 已完成，F6 的 (E1)、(E4) 和共同阶截断已证。
 
 ## 已形式化的定理
 
@@ -25,6 +25,7 @@
 |`AC.Small.fractions`、`AC.Small.adaptive_values`|D-CRIT §10 L448|
 |`AC.Grid.C_eq_star`、`AC.tailBill_pairs`、`AC.group_cells`|ENERGY §2 L59–67 (E4)|
 |`AC.strict_iff_weak`、`AC.jointCut_bill`、`AC.tail_iff_joint`|ENERGY §§1–2 L14–20、L82|
+|`AC.E1_exact`、`AC.E1_cyclo`|ENERGY §1 L5–12 (E1)|
 
 ## FINDINGS
 
@@ -42,4 +43,4 @@
 
 ## 唯一最好的下一步
 
-证明二维 Möbius 反演与 cyclotomic gcd 两种原生计数都等于精确阶重数。
+逐步展开有限阶梯积分并验证 (E2) 的三组 Möbius 相消。

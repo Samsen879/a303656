@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 71 个主定理条目，连同实例共检查 96 个不同声明。
+共 75 个主定理条目，连同实例共检查 101 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -1055,6 +1055,60 @@ AC.Small.cut_example : AC.jointCut 3 3 = {AC.Small.p7} ∧
 截断 L=3、M=3 恰含 7，唯一非空格 (3,3) 的精确计数为 1，总费用 4/27。并验证 b=4/27 时等价两侧均为假。
 
 共用前文实例 `AC.Small.cut_example`。
+
+## F6 · `AC.sum_orders`
+
+```text
+#print axioms AC.sum_orders
+'AC.sum_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+gcd(9⁹−1,25⁹−1)=1064，其中 7 与 19 都被 W 计入。精确阶 (9,9) 只保留 19，Möbius 和为 1。
+
+[`AC.Small.inversion9`](A303656lean/NativeExample.lean#L52)
+
+```text
+AC.Small.inversion9 : AC.jointGcd 9 9 = 1064 ∧
+  AC.Wcount 3 9 9 = 2 ∧
+    AC.E1 3 AC.Small.square9 = 1 ∧
+      AC.cycloCell 3 9 9 = {AC.Small.p19} ∧
+        ∑ a ∈ Nat.divisors 9, ∑ b ∈ Nat.divisors 9, AC.mu (9 / a) * AC.mu (9 / b) * AC.Wcount 3 a b = 1
+#print axioms AC.Small.inversion9
+'AC.Small.inversion9' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.E1_exact`
+
+```text
+#print axioms AC.E1_exact
+'AC.E1_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+gcd(9⁹−1,25⁹−1)=1064，其中 7 与 19 都被 W 计入。精确阶 (9,9) 只保留 19，Möbius 和为 1。
+
+共用前文实例 `AC.Small.inversion9`。
+
+## F6 · `AC.dvd_cyclo_iff`
+
+```text
+#print axioms AC.dvd_cyclo_iff
+'AC.dvd_cyclo_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+gcd(9⁹−1,25⁹−1)=1064，其中 7 与 19 都被 W 计入。精确阶 (9,9) 只保留 19，Möbius 和为 1。
+
+共用前文实例 `AC.Small.inversion9`。
+
+## F6 · `AC.E1_cyclo`
+
+```text
+#print axioms AC.E1_cyclo
+'AC.E1_cyclo' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+gcd(9⁹−1,25⁹−1)=1064，其中 7 与 19 都被 W 计入。精确阶 (9,9) 只保留 19，Möbius 和为 1。
+
+共用前文实例 `AC.Small.inversion9`。
 
 ## F4 · fibrekit 逐项核对
 

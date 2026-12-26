@@ -888,5 +888,54 @@
       "Small.cut_example"
     ],
     "test": "截断 L=3、M=3 恰含 7，唯一非空格 (3,3) 的精确计数为 1，总费用 4/27。并验证 b=4/27 时等价两侧均为假。"
+  },
+  {
+    "goal": "F6",
+    "name": "sum_orders",
+    "refs": [
+      "E:5-12"
+    ],
+    "comparison": "等价。先对 h|a、g|b 的各精确阶格求和，反演前恰还原 W。以素数的精确阶二元组分组，重数按不同素数计。",
+    "examples": [
+      "Small.inversion9"
+    ],
+    "test": "gcd(9⁹−1,25⁹−1)=1064，其中 7 与 19 都被 W 计入。精确阶 (9,9) 只保留 19，Möbius 和为 1。"
+  },
+  {
+    "goal": "F6",
+    "name": "E1_exact",
+    "refs": [
+      "E:5-12"
+    ],
+    "comparison": "更强。逐字展开 μ(h/a)μ(g/b)，用实数中的整数嵌入表达符号和；对任意正 h,g 与下限 L 成立。",
+    "examples": [
+      "Small.inversion9"
+    ],
+    "test": "gcd(9⁹−1,25⁹−1)=1064，其中 7 与 19 都被 W 计入。精确阶 (9,9) 只保留 19，Möbius 和为 1。"
+  },
+  {
+    "goal": "F6",
+    "name": "dvd_cyclo_iff",
+    "refs": [
+      "E:12",
+      "Y:8-10"
+    ],
+    "comparison": "等价。在 p∤n 的显式条件下，整数 cyclotomic 值模 p 为零当且仅当阶恰为 n。对整数值取 natAbs 不改变素因子。",
+    "examples": [
+      "Small.inversion9"
+    ],
+    "test": "gcd(9⁹−1,25⁹−1)=1064，其中 7 与 19 都被 W 计入。精确阶 (9,9) 只保留 19，Möbius 和为 1。"
+  },
+  {
+    "goal": "F6",
+    "name": "E1_cyclo",
+    "refs": [
+      "E:5-12"
+    ],
+    "comparison": "等价。cycloCell 是相应两个整数 cyclotomic 值绝对值之 gcd 的不同惰性素因子，按 p>L、p∤hg 过滤。精确阶时排除条件自动成立。",
+    "examples": [
+      "Small.inversion9"
+    ],
+    "test": "gcd(9⁹−1,25⁹−1)=1064，其中 7 与 19 都被 W 计入。精确阶 (9,9) 只保留 19，Möbius 和为 1。"
   }
 ]
