@@ -1179,3 +1179,23 @@ Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用同一份方向实现全部前缀的条件上界，转为原核首次命中概率。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-60
+Lane / sub-task / target: A / 按前缀计费的真正首次命中 / P196 与 (N)
+Headline (one sentence): 真实并集核只在首次命中收费，低位共零可在全路径仅扣一次，随机方向可同时通过所有前缀矩。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): (V5)–(V8) 在每颗 ω(n_p)≤3 log V 时成立。RATIO §2、(V3)、(V9) 下，局部方向按至少 3/4 概率实现 (V10)，即所有 ρ_q≤X^(−γ/2)，截断后的实核 m 次矩总额 ≤X^−3。
+Hypotheses / conditions (verbatim): X<p≤2X，(X1) 递增完整素数块、任一更大面板；每颗固定 target。存在性部分 0<γ≤.01，m=⌈12/γ⌉，Y=X^(3γ)，方向独立。常数有效。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-NTAIL-180 §1 (B1)，R01/S1 §4 (4)，P-WALL-32、45、59。
+Proof location (section numbers of this report): PREFIX.md §§1–3。
+Most fragile step: 元组末项先对未共享的低位取平均，所有选项在同一个前缀上合算，保留重复标号。截断例外在首次实际命中时互斥。
+Numerical checks done (what, code location, result): code/prefix_load.py。411928 份输入组合穷举，另模 273 做 298116 个低位计算，32 棵树中 2 棵首次命中概率严格低，最大差 1/6615。
+What this does NOT show: 不控制已经命中后的重复费用；T=1 已说明不能把 (V10) 直接当成整个原生尾可得的界。
+Inputs still missing for the target: 原生非零比值分布没有独立选择。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 将 (ZQ1) 分配及完整低位同 trace 表接入真实首次命中。
+=== END CARD ===
+```
