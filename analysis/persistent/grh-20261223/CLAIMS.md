@@ -1063,3 +1063,21 @@ Inputs still missing for the target: 更大 top 与无穷尾段。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 补到全部 35 片并对 F 的每个格子重新核验。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-60
+Lane / sub-task / target: A / 有限高度的单候选校准 / N-COND
+Headline (one sentence): 对 N=2M+1，只取高度 256⌈log₂N⌉ 以下的两域零点即可复原完全分裂权相对 L(M)/(uv) 的偏差，误差小于 N^(−11/2)。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): SPECTRUM (227)–(229)，每个奇正整数 M、N>10^7、每对 u,v∣M，按重数包括高度端点。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 对每次 (228) 只用 (M,u,v) 两域。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P98 (Z1)、P-GRH-03、48–49。
+Proof location (section numbers of this report): SPECTRUM.md §§1–3。
+Most fragile step: 只按与模数互素的 cyclotomic 部分判断可能混入的素数幂，随后消掉每个分歧底数至多一个候选。积分调主项时保留 s=0。
+Numerical checks done (what, code location, result): code/spectral.py 反查 16382 个候选、115 个异位项、346 个大例、26 个权的归一化区间。没有数值求零。
+What this does NOT show: 单颗舍入不提供各模数之间的相消。
+Inputs still missing for the target: 共同检验权下的带符号和。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在 (220) 上合并整组谱，检查误差和、同一计数的确切重建及最难的方向。
+=== END CARD ===
