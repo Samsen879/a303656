@@ -1079,3 +1079,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 看反向的无条件总量是否也在临界可和。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-55
+Lane / sub-task / target: A / 放宽轮数时的反向端点 / P196 与 (N)
+Headline (one sentence): 原生的 ∑p^(−1/3) max w_p^c 有有效可和尾，因此纯 j 次总量检验在 b=j/(3(j−1)) 的等号处也通过。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): (E3)–(E5) 成立。log X₀≥10^8 时 (E4) 右边 2^27(log X₀)^(−1/70)。对固定 j≥4、j/(3(j−1))≤b≤.453，所有两两不交子面板的 (E5) 和有效趋零。
+Hypotheses / conditions (verbatim): 底数 3,5，惰性素数，(E5) 仅指以 23 X^b/log X 放宽支撑数的必要下界。先取每颗四类全部 targets 最大值。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P20；P-WALL-15、16、36、53。
+Proof location (section numbers of this report): CRITICAL.md §§1–2。
+Most fragile step: 例外集优化时以两条不同累计高度统一变成 ρ^(1/3)；总量检验的下界是按放宽后的轮数计算。
+Numerical checks done (what, code location, result): code/critical.py 考察 4 个 X、3 个临界 b 的所有光滑素数，使用精确轨道收据，重核阶与符号。997 个临界幂及尾式常数检查通过。
+What this does NOT show: 没有压低真实计价，在 b<1/3 的正比例窗仍有更强的必要幂。
+Inputs still missing for the target: 还需实际支撑、同低位交叠及全部尾部控制。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 在 B(2) 中核对覆盖是否过度依赖改动处的联合阶或标号稀疏性。
+=== END CARD ===
+```
