@@ -99,3 +99,43 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 用小轮穷举比较并集和 trace 乘积。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-06
+Lane / sub-task / target: A / D8 两个 Euler 乘积 / P196 与 (N)
+Headline (one sentence): 每个 top 的 (D3) 额度按 D 的倒数求和后都至多 q^(−1/d)(log q)^(−2/d)。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): (C2)–(C5)，l+w 的加权 min 及 B 上的零线总质量各有统一常数 33。
+Hypotheses / conditions (verbatim): P189 (D1)–(D3) 及 (O7)，每组每轮 2<d<3、0<dz≤1/4。单窗式另需 (C0)、log X≥10⁷、M≥2X。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P183 REAL §1、P187/189 TWO_CAPS、EXCESS §3。
+Proof location (section numbers of this report): CAPS.md §§1–3、5。
+Most fragile step: 在同一 d 上消掉几何级数再对 yHW 取幂下界，不能先固定 d=3。
+Numerical checks done (what, code location, result): code/caps.py 枚举 1440 组有理截断，全 PASS。
+What this does NOT show: 只控制明列的容量体系，不对任意高矩或正部核断言。
+Inputs still missing for the target: 检验 v 是否允许只在稀疏窗口内接管。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 结合不同 v 的下限判定强度。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-07
+Lane / sub-task / target: A / D8 混合必要条件 / P196 与 (N)
+Headline (one sentence): 原 D4 仍要求光滑面板 H>p^.6282 达密度一，任意非零上界版本至少要求 H≤p^.547 的光滑例外倒数和收敛。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): CAPS §1 三条结论，含端点、(C1) 及 B 上 .698 的结论。
+Hypotheses / conditions (verbatim): 对每个 M 存在 P189 所容许的参数及非负拆分 l+w+v=1 满足 CAPS (C0)，非零上界 W_p 对所有非零目标有效。D4 版固定 (D4)，行价版固定 1/H。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-06、P195、P189 (D5)–(D8)、P-WALL-02。
+Proof location (section numbers of this report): CAPS.md §§1、4–5。
+Most fragile step: 一次取 M 包住所有有限窗，v 的第一矩只能用一次。收敛倒数和没有逐窗密度一的逆推。
+Numerical checks done (what, code location, result): code/caps.py 的 3200 个权重端点、四个素数段及 D4 下界通过。
+What this does NOT show: 不证明 P189 前件，不声称 D8 最后一行单独产生这些条件。
+Inputs still missing for the target: 突破 (D3) 容量或补充更强算术。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 停止三份费用内调参，转测保总价与并集。
+=== END CARD ===
+```
