@@ -253,3 +253,39 @@ Inputs still missing for the target: (27)、(50) 以外未付的标签，有限�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用共同阶 Euler 乘积和显式素数筛缩短小指数桥段。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-15
+Lane / sub-task / target: A / 桥段小指标的共同阶容量 / N-COND
+Headline (one sentence): 逐共同阶的 exp(1.95 sqrt(log D)−96) 总量足以在全窗原价上支付小于 10^−20。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): JOIN (57)–(59)。原 C schedule、1/H、每个奇 D>1 上 ∑ D/H≤exp((39/20)√log D−96)。在 log X≥e^10 的所有二进窗同时取 A≤e^80(1+log X)^9 时满足该条件。
+Hypotheses / conditions (verbatim): 原生算术标签，使用 P209 (W1) 按共同阶合并，不对余下标签强加重数上限。无 GRH 输入。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-05 的初等求和，746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P33 (G2)、(G5)，P209、P228。
+Proof location (section numbers of this report): JOIN.md §§1、3。
+Most fragile step: 各个 D 的共同阶权必须包括跨窗的全部 A/C，不能逐窗给同一个 D 另付一份。
+Numerical checks done (what, code location, result): code/join.py，404 个局部截断、40669 个真实共同阶及两段尾和比较通过。
+What this does NOT show: 不给其余每阶重数上界，不证明 T。
+Inputs still missing for the target: 未被其他结果控制的大指标与早期窗。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 与短阶模数和大 q 的实际二阶矩拼接。
+=== END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-16
+Lane / sub-task / target: A / 原 (12) 的完整长轴 / N-COND
+Headline (one sentence): 原历史长轴已从 j=31778 起连续覆盖至 A≤X^0.1187，允许指数随窗趋于 1/6。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): JOIN (60)，j≥31778、A≤X^a_*(V) 的全并在任何原历史下范数 <10^−9，a_*=( (1−s)(1/2−1/V)−(2+s)ε )/3，s, ε 取 PRICE (49)。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、05、13–15，746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P209 (W4)。
+Proof location (section numbers of this report): JOIN.md §§2–3。
+Most fragile step: q 补偿分裂模数的末次跳跃。小 q 的整面计数须有 uvmd≤√X/P²，而不仅是 m≤√X。
+Numerical checks done (what, code location, result): code/join.py，最小窗号、41063 次 v 选择及 40717 个 (61) 标签通过。
+What this does NOT show: 不是原 (9) 的全体长轴上界。仍有桥段及其余短轴，不能推出 GRH⇒(N)。
+Inputs still missing for the target: j<31778 及大指标未控部分的原生算术控制。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 缩小早期窗中需原生计数的集合。
+=== END CARD ===
