@@ -595,3 +595,21 @@ Inputs still missing for the target: 中等 C 在桥段的总量及其它未付�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 将 C 的第一矩按两类目标分开，提前 (74) 的起点。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-34
+Lane / sub-task / target: A / 较早桥段的原 inflation / N-COND
+Headline (one sentence): 利用小素数折扣和有理域 RH，log X≥160 已有线性于 log X 的约数截断，其中 η=0.4 的常数仅 1.56。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): DISCOUNT (131) 十二档，支撑 d≤X^η，原 I(n) 对全部奇 n≤X 逐点成立。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 只在 (132) 通过 P-GRH-30 使用 (1,1,1) 第一族。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-17、30，基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 中 EXCESS §3 的 θ 初等界。
+Proof location (section numbers of this report): DISCOUNT.md §§1–1.4。
+Most fragile step: 先给等概率子集与补集配对，再按小因子删减。条件于配对后取较小者时每个小素数被选的概率仍至多一半。
+Numerical checks done (what, code location, result): code/discount.py，至 65536 的素数网格和 12 条解析常数，22931 个有限分配路径，全部通过。
+What this does NOT show: 对 2^ω 或 τ(n) 没有相同的常数。尚未给出充分的总尾价。
+Inputs still missing for the target: 表中支撑允许的分裂计数范围和更大 C 区域。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 联用 (3) 和 (126)–(131)，将中等 C 对接到更早窗口。
+=== END CARD ===
