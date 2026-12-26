@@ -19,3 +19,83 @@ Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 检验按目标的价格和无条件阶分布基线。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-02
+Lane / sub-task / target: A / Z 的必要质量 / P196 与 (N)
+Headline (one sentence): 最大 target 同时可取，且 d=3 的正比例光滑子窗在 c=10 全零时强制联合阶开端点 .7735。
+Claim type: PROVED
+Polarity: NEGATIVE
+Exact statement(s): (Z1)–(Z3)，各类最大 fibre 质量的同窗和受限，d=3 上每个 a<.7735 均有 D>p^a 除去密度零例外。
+Hypotheses / conditions (verbatim): 每个有限尾部输入及每个 c,z 允许重选不依低位的读序，每标签在支撑末轮全额计入，非负总价 ≤b 逐轮支配 (Σω_p)² 或以 ω_p≤w̄_p≤1/H_p 计算的 (9) 全部项。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P193–196、PINNED §1、R01/S1 §5、R01/S3 §5，P-WALL-01。
+Proof location (section numbers of this report): TARGETS.md §§1–2。
+Most fragile step: f=3 的实字符必须排除，实际到达分布不能换成 Haar。
+Numerical checks done (what, code location, result): P-WALL-05，四窗 62324 个有序项，d=3 符号全通过。
+What this does NOT show: D 大一般不推出 H 同指数大，解析结论不包括真实并集核。
+Inputs still missing for the target: 真实 w 的算术控制，或用重叠避免守恒。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 对并集找出准确替代下界。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-03
+Lane / sub-task / target: A / Z 的替代价格 / P196 与 (N)
+Headline (one sentence): 行界、第三幂界、平方根界若用作实际收费，各自强迫 .7735、.580125、.63675 的 H 开端点。
+Claim type: PROVED
+Polarity: NEGATIVE
+Exact statement(s): 非零行界与两种公式取小的门槛见 (Z4)，不等阶用 u+v，零目标另取 (Z2)。
+Hypotheses / conditions (verbatim): P-WALL-02 的平方预算覆盖所用标量价格的轮和平方。非零价格分别为 1/H、min(1/H,41/(20(hg)^(2/3))+4/p)、min(1/H,1/p+√p/(hg))，第三幂公式限 hg≥300³。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-02、P20 TRIANGLE §1、PINNED §3。
+Proof location (section numbers of this report): TARGETS.md §3。
+Most fragile step: 把上界作为付款公式须显式假定，不能从上界未过反推真实交点超线。
+Numerical checks done (what, code location, result): P-WALL-05，适用 (T1) 的 2936 份表均通过，脚本用有理数检验端点。
+What this does NOT show: 没有证明真实 H 在 (N) 下满足这些指数，也没有断言文献最优。
+Inputs still missing for the target: 更小的单目标或平均上界及低位相关控制。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 停止仅替换这三种价格的路线。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-04
+Lane / sub-task / target: A / 无条件比例基线 / P196 与 (N)
+Headline (one sentence): 对任意预定的固定比例小于一，两个阶及联合阶同时超过各自临界幂一个固定正量。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): (E) 对所有大小 ≥κX/log X 的惰性子集同时成立，γ 可依赖 κ,η，未有效化。
+Hypotheses / conditions (verbatim): κ,η>0 固定，U 为 (X,2X] 内任意至少 κX/log X 个惰性素数。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P195、P-WALL-02。Erdős–Murty (1999) Theorem 5(1) pp.88–89，固定互素生成元的有理乘法群 rank r，任意 ε(x)→0，除 o(x/log x) 个 p≤x 外约化阶 ≥p^{r/(r+1)+ε(p)}，原页已核。
+Proof location (section numbers of this report): SOURCES.md §§1–2。
+Most fragile step: 先固定例外比例，用不交坏窗构造单个趋零函数。
+Numerical checks done (what, code location, result): P-WALL-05，四窗精确比较 γ=0,1/60,1/20,1/10，未检验未知的 γ。
+What this does NOT show: 没有固定 γ 的密度一定理，未得到 .7734。
+Inputs still missing for the target: 更强的密度一、有效加权或稀疏例外估计。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 以是否要求新输入为分界，不把任意固定比例与密度一混淆。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-05
+Lane / sub-task / target: A / 精确数值 / P196 与 (N)
+Headline (one sentence): 轨道法与 420 份完整 fibrekit 表一致，四窗所检非零最大值均未超 p^(-.7735)。
+Claim type: FINITE COMPUTATION
+Polarity: NEUTRAL
+Exact statement(s): TARGETS §4 和 SOURCES §4 两张表。
+Hypotheses / conditions (verbatim): targets.py 取 X=10³,10⁴,10⁵ 的完整 S 和 X=10⁶ 的前 16 颗，四类。baseline.py 取 X=10⁴,10⁵,10⁶,10⁷ 全部 S 及其 d=3 子集。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。wave4/tools/fibrekit.py，P-WALL-02–04 的公式定义。
+Proof location (section numbers of this report): TARGETS.md §4、SOURCES.md §4。
+Most fragile step: 非零乘法轨道每个和各得一点，零目标整轨道须乘回 gcd。
+Numerical checks done (what, code location, result): python3 -I -B -S code/targets.py 及同选项 code/baseline.py 全 PASS。最大完整 incidence 窗有 724 颗，其中零目标引起 18 份超线。
+What this does NOT show: 没有给出对更大窗的解析保证。
+Inputs still missing for the target: 真实尾部输入。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 用小轮穷举比较并集和 trace 乘积。
+=== END CARD ===
+```
