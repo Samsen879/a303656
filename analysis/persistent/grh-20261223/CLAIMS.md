@@ -1405,3 +1405,39 @@ Inputs still missing for the target: 任一组 (267) 的全截断上界。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 在多素因子共同阶上检验 (249) 和 (267) 的差距。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-79
+Lane / sub-task / target: A / 同一新集在首次达到前对历史的约束 / N-COND
+Headline (one sentence): 以新集首次到达原门槛截断，通过所有早期核的平方费用约束，可以一次估计整个面板的加权方向价。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): HISTORY (269)–(272)，$r_\ell$ 用完整的实际前缀，(270) 是有限有理运算。
+Hypotheses / conditions (verbatim): 有限新旧面板、原 schedule C、任一固定 parity 与逐颗固定 targets。若真实新集范数至少 1/5，截在累计平方价首次达到 1/25 的轮末。无 GRH 输入。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、9.1、10，P-GRH-77。
+Proof location (section numbers of this report): HISTORY.md §§1、3。
+Most fragile step: 奖励用本轮均匀平均，传至未来才读实际核；从首次达到的这一轮起用均匀核延伸。
+Numerical checks done (what, code location, result): code/flowcap.py 的 1285 个插值点、120 个最大值、64 次实际能量比较和四条长链，均通过。
+What this does NOT show: 真实算术中没有统一的逐块 .51 限制；(272) 只为有该限制的子问题。
+Inputs still missing for the target: 与其它方向及非零价合用的精确余量。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 代入 P-GRH-78 的最小化。
+=== END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-80
+Lane / sub-task / target: A / 对所有真实方向共用一个历史扣款 / N-COND
+Headline (one sentence): 指定 GRH 下，单一有理算术命题 (274) 足以推出原 (12)，且被同参数 (267) 蕴涵。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): HISTORY (273)–(274)，CLIP §1.1 中任意一整行，原新集平方价 <.04。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 逐域使用点同 P-GRH-78。另需 (274) 的一整行，未证。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §10，P-GRH-65–66、68、71、74、77–79。
+Proof location (section numbers of this report): HISTORY.md §§2–3。
+Most fragile step: 原完整面板截断在首次达到的轮末后不改变较早条件概率；权重向下、惩罚系数向上取整。
+Numerical checks done (what, code location, result): code/flowcap.py 的 64 次实际比较中，按同预算 21 次严格改进，连续到有理网格的增量见 HISTORY §2。
+What this does NOT show: 未估计全部素数算出的 (274) 左边。
+Inputs still missing for the target: 真实方向、阶和素数的联合算术限制。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 检验包含多素因子的大阶上能否给严格改进。
+=== END CARD ===
