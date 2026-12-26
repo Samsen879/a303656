@@ -667,3 +667,21 @@ Inputs still missing for the target: 超出参照的实际加权质量及非零�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 只把每个同轮共同约数上增加的费用留作一条算术条件。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-38
+Lane / sub-task / target: A / 同轮混合方向平方和 / N-COND
+Headline (one sentence): 以同一份 j(e) 正权同时收取零线和所有非零目标，把方差只在兼容方向上分配并消去目标。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): RAYS (160)–(164)。任意非负份额的实际比例和在全历史上的平方范数不超过 (163)。上端只用每个标签的阶、原始方向、活跃标志上界、均值与方差上界。
+Hypotheses / conditions (verbatim): 无 GRH 假设。有限惰性面板，原 schedule C，任一 parity，逐素数全行固定 targets。先前全部事件形成的同一历史。奇数 e 取自低位 r 的约数。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-13、25、28、33，基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P26 (L1)–(L3)、P209 (W2) 和 D-CRIT (4)。
+Proof location (section numbers of this report): RAYS.md §§1–3。
+Most fragile step: inflation 在 Fourier 分解之前。两零端跨 e 使用 P26 的整条相合链，不能逐方向把 φ(e)/I(e) 改为 j(e)。
+Numerical checks done (what, code location, result): code/rays.py 在 3884 个真实配对核 20084 个方向分量，另核 881 组支撑相交和 30000 次子集选择。
+What this does NOT show: 还未对 (163) 右边在真实稀疏指标上的总量给出小上界。
+Inputs still missing for the target: 真实共同阶和方向的集中程度。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 以原生标签直接测各方向合并前后的费用。
+=== END CARD ===
