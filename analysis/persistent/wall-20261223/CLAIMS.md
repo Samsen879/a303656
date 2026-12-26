@@ -639,3 +639,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 对正比例的光滑近根号模型使用此界，检查所有密度量词。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-33
+Lane / sub-task / target: A / (N) 与实际正部的模型指数 / P196 与 (N)
+Headline (one sentence): 在保留已知密度基线的相对模型中，实际正部与 (N) 对 H 的密度一必要指数恰为 1/2。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 两表全体惰性素数逐颗同 h,g、同 c,z 点数与同 trace 多重集，彼此只差 Z^o(1) 颗。都有 (O1)、所有固定幂商最终原生、任意趋零增量的超半阶密度一及除稀疏处外的 D=p^(1−o(1))。每个固定 c>1/2、b>e^(−1/4)/2 及任意固定奇模数上的惰性单位类在每个充分晚的窗均有 (L6) 的正比例 H<p^c。正面 (X1) 的真实并集正部对任一有限面板、任意固定 targets 总费用 <.965。负面任意晚可用 c=01 全盖。故有限域模型中有 (L7)。
+Hypotheses / conditions (verbatim): MODEL §1 和 NOEXPONENT §1 的秩与密度输入。两表保留真实 3,5 至 10^9，在外允许逐颗局部底数。正面使用 EXCESS (X1)，全体同一历史。(L6) 起点未有效化，正部常数有效。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-09、24、26、29–32，P-NTAIL-134–135、193–195，P-NTAIL-29–31、33 及 P-WALL-29 的有限前缀输入。
+Proof location (section numbers of this report): NOEXPONENT.md §§1–6，LIGHT.md §§1–2，OPPOSITE.md §§2–5，SWITCH.md §§2–5。
+Most fragile step: 每个固定精度占有正比例而随精度变细总量趋零。用两轴独占部分控制所有混合方向的准确阶，在全表实际历史而非独立核拼接第七次矩。
+Numerical checks done (what, code location, result): code/no_exponent.py，87496 次 CRT、4695 颗、150240 次方向、5004300 个轨道代表。code/light.py 和 P-WALL-30 的重放。
+What this does NOT show: 没有把模型 req₁ 的上界赋给原生 3,5，也未否定固定例外比例下超半指数或其它 D、incidence 门槛。
+Inputs still missing for the target: 对原生底数须有能分辨稀疏标签间相对方向的算术输入。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 寻找作用于多个标签的、对原生共同小整数底数敏感的约束。
+=== END CARD ===
+```
