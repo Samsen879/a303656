@@ -1059,3 +1059,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 把此计数的幂节省折算为临界处的纯总量测试。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-54
+Lane / sub-task / target: A / 原行价与目标价的幂端点 / P196 与 (N)
+Headline (one sentence): 若 (W0) 成立，H>p^.7735 在原 S 中密度一且可加任意趋零增量，固定窗上的其他单阶幂也能取端点。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): (E1) 对任一 p−1 的除数有效。密度一端点可取并可加任意趋零量，正比例在单张表上则可再提高一点。(E2) 对原 (W0) 的任一合格进程成立。
+Hypotheses / conditions (verbatim): (Q1)，0<κ≤1/3，κ≤a≤1−κ，Δ≤κ/32。换算比例需样本≥ρ W；(E2) 另须 P196 进程、(W0)、Δ≤1/160、ΔV≥log(4d)+2log V。任意目标按相应判据的守恒条件，不能移给真实并集。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P195–196；P-WALL-02–03、07、14、36、53。
+Proof location (section numbers of this report): ENDPOINTS.md §§1–3。
+Most fragile step: 正比例极限中细窗下限可退化。真正 incidence 和两阶产品均不能直接作为 (E1) 的除数。
+Numerical checks done (what, code location, result): code/endpoints.py 的 222208 个除数标尺组合及 8 行真实窄带计数。X=10^6 的 S 中 882 颗有近门槛除数，6 颗 H 在窄带内。
+What this does NOT show: 不改变原 (P13) 数值，不推出 .7735 对原生无条件成立，也不封闭正比例极限 .848367… 的端点。
+Inputs still missing for the target: 一般非零价 (D8) 的倒数和仍不足以给逐窗结论。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 看反向的无条件总量是否也在临界可和。
+=== END CARD ===
+```

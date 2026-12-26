@@ -41,7 +41,7 @@ $$
  \sum_i \frac{V_{X_i}}{16 X_i^\beta}
         \left(\sum_{p\in S_i}\frac1{H_p}\right)^2\le0.044.       \tag{W0}
 $$
-证明链只用四步。支撑的两轴至多有 $R_X=2\sum_{\ell\le y}\lfloor\log y/\log\ell\rfloor\le16y/V_X$ 个素数位。共轮 (9) 每项至少 $1/(H_pH_{p'})$，自项用 $L_p\le H_p$。保留各子面板内部项，用 Cauchy 得 (W0)。再用单窗倒数和控制小阶人数并从 (P7) 扣除。范围见 [SMOOTH §4](../n-tail-20261213/SMOOTH.md)。对任一固定 $a<a_*$，由 (W0) 小阶 $H_p\le p^a$ 的个数至多 $(2X)^a\sqrt{.704\,X^\beta/V_X}$，相对于 (P7) 为 $o(1)$，因为 $\log B\le\log4+V_X^{1/8}/100$。所以 .7734 的「绝大多数」来自这一补步。在 $a_*$ 处要保留对数损失。
+证明链只用四步。支撑的两轴至多有 $R_X=2\sum_{\ell\le y}\lfloor\log y/\log\ell\rfloor\le16y/V_X$ 个素数位。共轮 (9) 每项至少 $1/(H_pH_{p'})$，自项用 $L_p\le H_p$。保留各子面板内部项，用 Cauchy 得 (W0)。再用单窗倒数和控制小阶人数并从 (P7) 扣除。范围见 [SMOOTH §4](../n-tail-20261213/SMOOTH.md)。对任一固定 $a<a_*$，由 (W0) 小阶 $H_p\le p^a$ 的个数至多 $(2X)^a\sqrt{.704\,X^\beta/V_X}$，相对于 (P7) 为 $o(1)$，因为 $\log B\le\log4+V_X^{1/8}/100$。所以 .7734 的「绝大多数」来自这一补步。单靠这个计数，在 $a_*$ 处要保留对数损失。后续 [P-WALL-54](ENDPOINTS.md) 还用了阶整除 $p-1$，已补上端点。
 
 ## 3. 统一的核与不同的账目
 
