@@ -53,3 +53,7 @@
 - 12-26 14:10:11　Lean 单文件核验 `Grid.lean` 未通过（3 处），L180:2: error: Type mismatch: After simplification, term。
 - 12-26 14:10:25　Lean 单文件核验 `Grid.lean` 通过。
 - 14:10　AC.Grid 只含两个正模数。对每个模数用 ordProj、ordCompl 拆分，证明完整块与低位联合单射、兼容同余的二轴 CRT lift、K 及 b 的逐点界。
+- 12-26 14:12:13　Lean 单文件核验 `Primary.lean` 未通过（2 处），L34:67: error: unsolved goals。
+- 12-26 14:12:36　Lean 单文件核验 `Primary.lean` 未通过（1 处），L119:71: error: Application type mismatch: The argument。
+- 12-26 14:12:58　Lean 单文件核验 `Primary.lean` 通过。
+- 14:13　AC.Grid.split_bij、read_agree、low_agree、replace 通过。定位到 Subtype 与 LinearOrder 两个 DecidableEq 实例造成的 update 展开超时，统一索引作用域中的 DecidableEq 后消除。
