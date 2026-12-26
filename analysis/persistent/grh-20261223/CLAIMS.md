@@ -1207,3 +1207,21 @@ Inputs still missing for the target: 大 C 及其它共同约数格的联合偏�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 引入直接核验更大 C 的抽样，检验模型的高重数假设。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-68
+Lane / sub-task / target: A / 更宽的 (220) 余量 / N-COND
+Headline (one sentence): 保留第一面板，Q=30001 或 100001 的 (220) 允许误差分别增至 .0337 或 .0330。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): MIXED §3.2 的任一 (220) 在以下假设下足够推出原 (12) 的新集范数 <.2。确切分组和两个平方见 (240) 和表。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 在 (215) 限 ALLOWANCE §1.1，(203) 限 ATOMS §2 的 (D_0 r,A_0 s,B_0 t) 两域，(121) 限 (1,1,1) 第一域。另要求 (220) 的相应一行，未证。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 D-CRIT (12)，P-GRH-47、50–51、53、55–57、59、65–66。
+Proof location (section numbers of this report): MIXED.md §§3.1–3.2。
+Most fragile step: (224) 的同一 λ 用于每组，扣掉的面板内模型只能随 (205) 恢复一次，单向交叉要乘 2。
+Numerical checks done (what, code location, result): code/jointprice.py first，66097611 个标签及解析部分合成，两个上界分别为 .199987388930、.199970587635。
+What this does NOT show: 没有证明 (220)，也未把原门槛抬高。
+Inputs still missing for the target: 仅一行 (220)。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 扩展实算交叉，进一步估计联合偏差。
+=== END CARD ===
