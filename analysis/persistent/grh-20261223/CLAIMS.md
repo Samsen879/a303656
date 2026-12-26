@@ -1099,3 +1099,21 @@ Inputs still missing for the target: (231) 的带符号和上界或 (220)。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 分析能否统一控制联合和，在单格检验上先核对原生数据。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-62
+Lane / sub-task / target: A / 单格残余的范围 / N-COND
+Headline (one sentence): (226) 的实数表上，D≥2^96 且 C<2^20 的部分严格小于 3.28·10^−11，另有四段总计小于 .000990。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): NEEDLE §1 的范围表和 (233)。按 (219) 的已定义系数取值，仅评价单格必要检验中的子和。
+Hypotheses / conditions (verbatim): 无 GRH 假设。只取真实惰性素数、共同阶 D=3^i 5^k 7^l，i≥20、k,l≥1，(219) 的 Q≥30001、任意许可面板与固定 parity。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P135 经 P-GRH-13，P-GRH-42、54、57、58 的系数定义与有限界。
+Proof location (section numbers of this report): NEEDLE.md §§1.1–1.3。
+Most fragile step: 先在最后不受截断的 7 指数上补尾，再在 5 指数上补尾。非零总计须含 2/C 项。
+Numerical checks done (what, code location, result): code/needle.py，三个指数各 320 个几何分支，有理端点均通过，四行上界之和小于 .000990。
+What this does NOT show: 未核整个单格，更不推出 (220)。
+Inputs still missing for the target: 该单格中的大 C、较小共同阶和其它各格的联合上界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 先核 D<2^96 的全部 C<2^20 候选，以及若干小 D 族的无 C 截断证书。
+=== END CARD ===
