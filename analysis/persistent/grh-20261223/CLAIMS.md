@@ -127,3 +127,39 @@ Inputs still missing for the target: 极短阶、临界投影、计算终点至 
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 尝试将固定短阶的整除上界与真实低位投影合并。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-08
+Lane / sub-task / target: A / 分裂计数的双侧误差和同时选择 / N-COND
+Headline (one sentence): 能在任意足够远的窗选取小因子满阶且余因子两两互素的真实惰性素数。
+Claim type: CONDITIONAL
+Polarity: NEUTRAL
+Exact statement(s): RESOLUTION §§1–2，(23) 的 X≥exp(1000) 一致双侧估计，(3) 两误差乘子各有 0.01 余量。X=2^j，V=log X≥10^18，L=log V，Y=exp(V/(100L))，T=floor(V/(10000L))，给定至多 Y^0.1 个 D=3^i 5^k 7、T≤i,k≤2T 的带重位置，可取 (24) 的互异真实素数。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03 及其全部数域依据；746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P228 §1 初等乘积上界。无外部输入。
+Proof location (section numbers of this report): RESOLUTION §§1.1、2、5。
+Most fragile step: 平滑下界须扣掉所有高素数幂和坏素数。截断筛用奇数层，Dd 的幂次不能降。
+Numerical checks done (what, code location, result): python3 -I -B -S code/resolution.py 核常数、5750 组截断、1024 个局部主项，PASS。
+What this does NOT show: D 是真实两阶的共同因子，不是其 lcm。
+Inputs still missing for the target: 两阶自身异常缩小的原生频率。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用这批真实素数测量 (3) 与逐阶高度合用的分辨率。
+=== END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-09
+Lane / sub-task / target: A / 联合整除计数的分辨率 / N-COND
+Headline (one sentence): 即使保留 (3)、逐阶高度与每个联合整除条件一颗的误差，换底类中实际 (12) 的平方费用仍能超过 0.10。
+Claim type: CONDITIONAL
+Polarity: NEGATIVE (toward a covering, or against a method)
+Exact statement(s): RESOLUTION §§3–4。X=2^j、log X≥10^18 时，允许在该窗口逐素数逐轴把局部底数换为原底数的幂。能满足 §3 的全部四项，包括 (25) 与对任何旧集历史的 (26)。对原生素数模型无反例断言。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-08，746e4ff051208df29c8ecaf2069cc1875ced14c8 中 D-CRIT §§2–5、10。P09 只作比较。
+Proof location (section numbers of this report): RESOLUTION §§3.1–5。
+Most fragile step: 同一个低位状态要能使用全部 6 个模 7 斜率。即使有旧集也须按每步核的密度下界付两次。
+Numerical checks done (what, code location, result): python3 -I -B -S code/resolution.py，96 颗小规模真实素数做换底，25200 个实际局部解，全部单位低位均有 37 个命中。小例不验证高度。
+What this does NOT show: 不证明 GRH 的逻辑不蕴涵，不否定真实 (12)、T 或 (N)，不宣称给出 covering。
+Inputs still missing for the target: 利用原生两阶关系超越所列逐项计数。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 停止只靠逐模数人数和两条单轴高度的极短阶路线，改查原生同步算术条件。
+=== END CARD ===
