@@ -59,3 +59,10 @@ public import A303656lean.Diagonal
 public import A303656lean.DiagonalExample
 public import A303656lean.Remainder
 public import A303656lean.RemainderExample
+public import A303656lean.Shape
+public import A303656lean.ShapeAxes
+public import A303656lean.ShapeWeight
+public import A303656lean.RatioKernel
+public import A303656lean.ShapeExample
+public import A303656lean.EqualRatio
+public import A303656lean.EqualExample

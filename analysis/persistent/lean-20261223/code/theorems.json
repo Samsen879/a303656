@@ -1288,5 +1288,163 @@
       "Small.E8_example"
     ],
     "test": "移除 p=7 后 19 所在格余量仍为正，实证有限拆分时 Cauchy 取等。没有假设剩余无限尾已获数值估计。"
+  },
+  {
+    "goal": "F6",
+    "name": "Grid.shape_unique",
+    "refs": [
+      "Y:7-11",
+      "Y:42-46"
+    ],
+    "comparison": "与唯一性等价。每个 Grid 用 n=gcd(h,g)、a=g/n、b=h/n 定义 shape。若任意互素数对满足两式，则只能取此值。存在性见 shape_mul_h、shape_mul_g、shape_cop，奇性由 validCell.reduced 证明。",
+    "examples": [
+      "Small.Y1_example"
+    ],
+    "test": "真实 p=31 时 (h,g)=(15,3)，对应 (a,b)=(1,5)、n=3。"
+  },
+  {
+    "goal": "F6",
+    "name": "Shape.Y1_mem",
+    "refs": [
+      "Y:7-11",
+      "Y:42-42"
+    ],
+    "comparison": "原文 cyclotomic gcd 过滤 p∤abn。与 p∤(bn)(an) 等价，复用 E1 的 cyclotomic 精确阶判别。任意 L 与正 a,b,n，实际用于奇正互素阶比。",
+    "examples": [
+      "Small.Y1_example"
+    ],
+    "test": "31 落入 (1,5;3)，7 不在 (1,1;9)。"
+  },
+  {
+    "goal": "F6",
+    "name": "Shape.Y1",
+    "refs": [
+      "Y:7-11",
+      "Y:42-42",
+      "E:5-12"
+    ],
+    "comparison": "Y1set 的基数强制转换到 ℝ，与相应阶格的 E1 完全相同。L 参数化，正 n，不另需奇性、互素性。",
+    "examples": [
+      "Small.Y1_example"
+    ],
+    "test": "C_(1,1)(9)=1，实际素数 19，排除阶只有 3 的 7。"
+  },
+  {
+    "goal": "F6",
+    "name": "Grid.shape_axes",
+    "refs": [
+      "Y:7-7",
+      "Y:42-47"
+    ],
+    "comparison": "逐项等价。exponent 是 v_q(n)，rest 是 n/q^j，c 直接定义为 ab/(αβ)。D=abn 见 shape_D。对任意素数 q 成立，包含每个 top。",
+    "examples": [
+      "Small.shape31"
+    ],
+    "test": "p=31，D=15，q=5，j=0，x=r=3。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y2",
+    "refs": [
+      "Y:12-18",
+      "Y:42-47"
+    ],
+    "comparison": "有限 M 与逐格计数版本。js 用 0 至 M 枚举，mem_js 证明上下限与原式等价。exponent_mem、exponent_inj、exponent_surj 给出与对应格子层的双射，保留 j=0。",
+    "examples": [
+      "Small.Y2_example"
+    ],
+    "test": "q=5、阶比 (1,5) 时 j=0 的权重 4/45。q=3、阶比 (1,1) 时 j=1 与 j=2 合并为 4/9。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y2_native",
+    "refs": [
+      "Y:9-18",
+      "Y:42-47"
+    ],
+    "comparison": "Y2 代入 Y1 的原始计数，等于对相应层的 E1 乘 I(r)/H 后求和。允许任意 L，在 L=10⁷ 时为原文。",
+    "examples": [
+      "Small.Y1_example",
+      "Small.Y2_example"
+    ],
+    "test": "分别核验原生计数 1 和零指数、两种正指数的有限面板汇总。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.numerator_shape",
+    "refs": [
+      "Y:18-24",
+      "Y:47-47",
+      "E:63-66"
+    ],
+    "comparison": "等价的 (E4) 分子。先按共同轴重排四个最小值，保留 A、B 的方向，暂不分离 S 内外因子。",
+    "examples": [
+      "Small.shape31",
+      "Small.E6_example"
+    ],
+    "test": "阶比 (1,5) 的真实格与等阶 (1,1) 两种非空情形。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.cellBill_shapes",
+    "refs": [
+      "Y:12-24",
+      "Y:42-47"
+    ],
+    "comparison": "在 S 内外因子拆分前的等价重排。Gamma 此处代入完整 x,y，pairCost 计入全部同 top 有序项。对实数计数也成立，有限面板取 multiplicity。",
+    "examples": [
+      "Small.E6_example"
+    ],
+    "test": "9 截断下的 7、19 面板，双线性费用恰为 64/243。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.E6_kernel",
+    "refs": [
+      "E:117-124",
+      "Y:51-58"
+    ],
+    "comparison": "等价的 (1,1) 阶比单项。flat_exps 证明余因子的素因子小于 q 且 j≥1。I 的 lcm 恒等式和 gcd·lcm=rs 给出原核。",
+    "examples": [
+      "Small.E6_example"
+    ],
+    "test": "A₃,₁=4/9，对应 16/81 的平凡阶比核总和。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.E6_finite",
+    "refs": [
+      "E:117-124"
+    ],
+    "comparison": "固定 D≤M 的等阶子阵等式。rests 取奇数 r 且 q∤r、P⁺(r)<q。内部 largest 1 的空集上确界取 0，与原文 1 在 q≥3 下等价。exps 取 1≤j≤M 且 qʲr≤M，覆盖原文所有有限截断。",
+    "examples": [
+      "Small.E6_example"
+    ],
+    "test": "7、19 两个不同 j，共同 r=s=1，费用含两个交叉方向。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.E6_panel",
+    "refs": [
+      "E:117-124"
+    ],
+    "comparison": "等价的等阶有限面板版本，直接连接未重排的 tailBill。",
+    "examples": [
+      "Small.E6_example"
+    ],
+    "test": "{7,19} 的完整 scalar 与原费用相等。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.E6",
+    "refs": [
+      "E:117-124",
+      "E:82-82"
+    ],
+    "comparison": "更强的逐截断结论。所有 D≤M 的有限和严格小于 b，故非负上确界至多 b。每个有限组的指数和阶格均可被某个 M 同时容纳，不主张极限严格小于。",
+    "examples": [
+      "Small.E6_example"
+    ],
+    "test": "实例验证有限等阶归约，不把全称 T 当作已证。"
   }
 ]

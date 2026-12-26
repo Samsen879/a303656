@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 102 个主定理条目，连同实例共检查 140 个不同声明。
+共 114 个主定理条目，连同实例共检查 156 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -1519,6 +1519,183 @@ U={7}、V={19}，β=η=4/27，ξ=4/243，右侧恰为 64/243。
 移除 p=7 后 19 所在格余量仍为正，实证有限拆分时 Cauchy 取等。没有假设剩余无限尾已获数值估计。
 
 共用前文实例 `AC.Small.E8_example`。
+
+## F6 · `AC.Grid.shape_unique`
+
+```text
+#print axioms AC.Grid.shape_unique
+'AC.Grid.shape_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实 p=31 时 (h,g)=(15,3)，对应 (a,b)=(1,5)、n=3。
+
+[`AC.Small.Y1_example`](A303656lean/ShapeExample.lean#L29)
+
+```text
+AC.Small.Y1_example : AC.Small.p31 ∈ AC.Small.skew.Y1set 3 3 ∧
+  AC.Small.p31.grid.shape = AC.Small.skew ∧
+    AC.Small.p31.grid.n = 3 ∧ AC.Ratio.flat.C 3 9 = 1 ∧ AC.Small.p7 ∉ AC.Ratio.flat.Y1set 3 9
+#print axioms AC.Small.Y1_example
+'AC.Small.Y1_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Shape.Y1_mem`
+
+```text
+#print axioms AC.Shape.Y1_mem
+'AC.Shape.Y1_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+31 落入 (1,5;3)，7 不在 (1,1;9)。
+
+共用前文实例 `AC.Small.Y1_example`。
+
+## F6 · `AC.Shape.Y1`
+
+```text
+#print axioms AC.Shape.Y1
+'AC.Shape.Y1' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+C_(1,1)(9)=1，实际素数 19，排除阶只有 3 的 7。
+
+共用前文实例 `AC.Small.Y1_example`。
+
+## F6 · `AC.Grid.shape_axes`
+
+```text
+#print axioms AC.Grid.shape_axes
+'AC.Grid.shape_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=31，D=15，q=5，j=0，x=r=3。
+
+[`AC.Small.shape31`](A303656lean/ShapeExample.lean#L17)
+
+```text
+AC.Small.shape31 : AC.Small.p31.grid.shape = AC.Small.skew ∧
+  AC.Small.p31.grid.n = 3 ∧
+    AC.Small.p31.grid.D = 15 ∧
+      AC.Small.p31.grid.top = 5 ∧
+        AC.Small.p31.grid.exponent 5 = 0 ∧ AC.Small.p31.grid.rest 5 = 3 ∧ AC.Small.p31.grid.remD 5 = 3
+#print axioms AC.Small.shape31
+'AC.Small.shape31' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Ratio.Y2`
+
+```text
+#print axioms AC.Ratio.Y2
+'AC.Ratio.Y2' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+q=5、阶比 (1,5) 时 j=0 的权重 4/45。q=3、阶比 (1,1) 时 j=1 与 j=2 合并为 4/9。
+
+[`AC.Small.Y2_example`](A303656lean/ShapeExample.lean#L61)
+
+```text
+AC.Small.Y2_example : 0 ∈ AC.Ratio.js AC.Small.skew 15 5 3 ∧
+  AC.Ratio.W 15 5 (AC.Ratio.count (AC.multiplicity {AC.Small.p31})) AC.Small.skew 3 = 4 / 45 ∧
+    1 ∈ AC.Ratio.js AC.Ratio.flat 9 3 1 ∧
+      2 ∈ AC.Ratio.js AC.Ratio.flat 9 3 1 ∧
+        AC.Ratio.W 9 3 (AC.Ratio.count (AC.multiplicity AC.Small.both)) AC.Ratio.flat 1 = 4 / 9
+#print axioms AC.Small.Y2_example
+'AC.Small.Y2_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Ratio.Y2_native`
+
+```text
+#print axioms AC.Ratio.Y2_native
+'AC.Ratio.Y2_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+分别核验原生计数 1 和零指数、两种正指数的有限面板汇总。
+
+共用前文实例 `AC.Small.Y1_example`。
+
+共用前文实例 `AC.Small.Y2_example`。
+
+## F6 · `AC.Ratio.numerator_shape`
+
+```text
+#print axioms AC.Ratio.numerator_shape
+'AC.Ratio.numerator_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+阶比 (1,5) 的真实格与等阶 (1,1) 两种非空情形。
+
+共用前文实例 `AC.Small.shape31`。
+
+[`AC.Small.E6_example`](A303656lean/EqualExample.lean#L12)
+
+```text
+AC.Small.E6_example : AC.Ratio.Acoef 9 3 (AC.Ratio.count (AC.multiplicity AC.Small.both)) 1 = 4 / 9 ∧
+  AC.Ratio.scalar 9 (AC.Ratio.count (AC.multiplicity AC.Small.both)) = 64 / 243 ∧
+    AC.Ratio.pairCost 9 3 (AC.Ratio.count (AC.multiplicity AC.Small.both)) AC.Ratio.flat AC.Ratio.flat = 16 / 81 ∧
+      ∑ q ∈ AC.heads 9,
+          AC.κ (AC.schedC q) *
+            ∑ s ∈ AC.shapes 9,
+              ∑ t ∈ AC.shapes 9, AC.Ratio.pairCost 9 q (AC.Ratio.count (AC.multiplicity AC.Small.both)) s t =
+        64 / 243
+#print axioms AC.Small.E6_example
+'AC.Small.E6_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Ratio.cellBill_shapes`
+
+```text
+#print axioms AC.Ratio.cellBill_shapes
+'AC.Ratio.cellBill_shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+9 截断下的 7、19 面板，双线性费用恰为 64/243。
+
+共用前文实例 `AC.Small.E6_example`。
+
+## F6 · `AC.Ratio.E6_kernel`
+
+```text
+#print axioms AC.Ratio.E6_kernel
+'AC.Ratio.E6_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+A₃,₁=4/9，对应 16/81 的平凡阶比核总和。
+
+共用前文实例 `AC.Small.E6_example`。
+
+## F6 · `AC.Ratio.E6_finite`
+
+```text
+#print axioms AC.Ratio.E6_finite
+'AC.Ratio.E6_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+7、19 两个不同 j，共同 r=s=1，费用含两个交叉方向。
+
+共用前文实例 `AC.Small.E6_example`。
+
+## F6 · `AC.Ratio.E6_panel`
+
+```text
+#print axioms AC.Ratio.E6_panel
+'AC.Ratio.E6_panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+{7,19} 的完整 scalar 与原费用相等。
+
+共用前文实例 `AC.Small.E6_example`。
+
+## F6 · `AC.Ratio.E6`
+
+```text
+#print axioms AC.Ratio.E6
+'AC.Ratio.E6' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+实例验证有限等阶归约，不把全称 T 当作已证。
+
+共用前文实例 `AC.Small.E6_example`。
 
 ## F4 · fibrekit 逐项核对
 

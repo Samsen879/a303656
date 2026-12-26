@@ -1,4 +1,4 @@
-F1–F5 与 P05 主归约已证，F6 继续核验 P113 及其等阶特例 (E6)。
+F1–F5 与 P05 已证，F6 的 P113 已核对 (Y1)、(Y2) 和原核的阶比分组，待 (Y3)–(Y5)。
 
 ## 已形式化的定理
 
@@ -32,6 +32,10 @@ F1–F5 与 P05 主归约已证，F6 继续核验 P113 及其等阶特例 (E6)�
 |`AC.Positive.E3_panel`、`AC.Positive.E3_equal_panel`、`AC.Positive.plus_implies_T`|ENERGY (E3) L40–55、L94–106|
 |`AC.Energy.E5`、`AC.Energy.E7`|ENERGY §4 L110–126|
 |`AC.Positive.E8_finite`、`AC.Positive.E8_panels`、`AC.Positive.E8`|ENERGY §4 L128–130|
+|`AC.Shape.Y1_mem`、`AC.Shape.Y1`、`AC.Grid.shape_unique`|SHAPES (Y1) L7–11、L42|
+|`AC.Grid.shape_axes`、`AC.Ratio.Y2`、`AC.Ratio.Y2_native`|SHAPES (Y2) L12–18、L42–46|
+|`AC.Ratio.numerator_shape`、`AC.Ratio.cellBill_shapes`|SHAPES §§1 L18–24、L47|
+|`AC.Ratio.E6_finite`、`AC.Ratio.E6_panel`、`AC.Ratio.E6`|ENERGY §4 (E6) L117–124|
 
 ## FINDINGS
 
@@ -49,4 +53,4 @@ F1–F5 与 P05 主归约已证，F6 继续核验 P113 及其等阶特例 (E6)�
 
 ## 唯一最好的下一步
 
-按约分阶比与去 top 余因子重排实际阶格，核查 (Y1)–(Y3) 并提取 (E6)。
+在每对阶比的费用中做唯一分解 x=uz，核验 (Y3) 的一元正系数展开。

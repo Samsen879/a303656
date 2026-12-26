@@ -3968,3 +3968,505 @@ $$ \beta+2\sqrt{\eta\xi}+\xi .\tag{E8} $$
 余量用 E1 减去实际有限面板的逐格计数，非负性由 Beyond 证明。只需在足够大的一个 M₀ 验证前缀，余项用所有有限 M 的上界。结论 TailBound 为所有有限 V 的严格界，等价于非负总和的弱界。
 
 实例见 `AC.Small.E8_example`。
+
+## F6 · `AC.Grid.shape_unique`
+
+[`A303656lean/Shape.lean` L80](A303656lean/Shape.lean#L80)
+
+```lean
+theorem Grid.shape_unique (A : Grid) {s : Shape} {n : ℕ}
+    (hc : s.a.Coprime s.b) (hh : A.h = s.b*n) (hg : A.g = s.a*n) :
+    A.shape = s ∧ A.n = n
+```
+
+```text
+AC.Grid.shape_unique : ∀ (A : AC.Grid) {s : AC.Shape} {n : ℕ},
+  s.a.Coprime s.b → A.h = s.b * n → A.g = s.a * n → A.shape = s ∧ A.n = n
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L7–11](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L7-L11)
+
+~~~~text
+沿用 [TARGET.md §2](TARGET.md) 的 schedule C，写 $q$ 为 top，$\kappa_q=1/[4\delta_q(1-\delta_q)]$，$I(r)=\prod_{l\mid r,\ l\ {\rm prime}}(1-\delta_l)^{-1}$。$q$ 总是奇素数。$\sigma=(a,b)$ 遍历奇正互素数对，$t=\max(a,b)$，$\alpha=a/q^{v_q(a)},\ \beta=b/q^{v_q(b)}$，$c=ab/(\alpha\beta)$。对奇 $n\ge1$，令
+$$
+ C_\sigma(n)=\#\{p>10^7:p\text{ 为素数},\ p\equiv3\bmod4,\ p\nmid abn,\
+                   p\mid\gcd(\Phi_{bn}(9),\Phi_{an}(25))\}.        \tag{Y1}
+$$
+~~~~
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L42–46](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L42-L46)
+
+~~~~text
+**证明。** [ENERGY.md (E1)](ENERGY.md) 的无重根判据给出 (Y1) 精确计数 $h=bn,g=an$。每个素数只归入一个 $\sigma$，$n=\gcd(h,g)$。此时 $D=[h,g]=abn$，写 $n=q^j x$，则
+$$
+ H=t q^j x,\quad L=c q^j,\quad h/q^{v_q(h)}=\beta x,\quad
+ g/q^{v_q(g)}=\alpha x,\quad r=D/L=\alpha\beta x .
+$$
+~~~~
+
+与唯一性等价。每个 Grid 用 n=gcd(h,g)、a=g/n、b=h/n 定义 shape。若任意互素数对满足两式，则只能取此值。存在性见 shape_mul_h、shape_mul_g、shape_cop，奇性由 validCell.reduced 证明。
+
+实例见 `AC.Small.Y1_example`。
+
+## F6 · `AC.Shape.Y1_mem`
+
+[`A303656lean/Shape.lean` L132](A303656lean/Shape.lean#L132)
+
+```lean
+theorem Y1_mem (s : Shape) (L : ℕ) {n : ℕ} (hn : 0 < n) {p : IP} :
+    p ∈ s.Y1set L n ↔ L < p.val ∧ p.h = s.b*n ∧ p.g = s.a*n
+```
+
+```text
+AC.Shape.Y1_mem : ∀ (s : AC.Shape) (L : ℕ) {n : ℕ},
+  0 < n → ∀ {p : AC.IP}, p ∈ s.Y1set L n ↔ L < ↑p ∧ p.h = s.b * n ∧ p.g = s.a * n
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L7–11](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L7-L11)
+
+~~~~text
+沿用 [TARGET.md §2](TARGET.md) 的 schedule C，写 $q$ 为 top，$\kappa_q=1/[4\delta_q(1-\delta_q)]$，$I(r)=\prod_{l\mid r,\ l\ {\rm prime}}(1-\delta_l)^{-1}$。$q$ 总是奇素数。$\sigma=(a,b)$ 遍历奇正互素数对，$t=\max(a,b)$，$\alpha=a/q^{v_q(a)},\ \beta=b/q^{v_q(b)}$，$c=ab/(\alpha\beta)$。对奇 $n\ge1$，令
+$$
+ C_\sigma(n)=\#\{p>10^7:p\text{ 为素数},\ p\equiv3\bmod4,\ p\nmid abn,\
+                   p\mid\gcd(\Phi_{bn}(9),\Phi_{an}(25))\}.        \tag{Y1}
+$$
+~~~~
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L42–42](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L42-L42)
+
+~~~~text
+**证明。** [ENERGY.md (E1)](ENERGY.md) 的无重根判据给出 (Y1) 精确计数 $h=bn,g=an$。每个素数只归入一个 $\sigma$，$n=\gcd(h,g)$。此时 $D=[h,g]=abn$，写 $n=q^j x$，则
+~~~~
+
+原文 cyclotomic gcd 过滤 p∤abn。与 p∤(bn)(an) 等价，复用 E1 的 cyclotomic 精确阶判别。任意 L 与正 a,b,n，实际用于奇正互素阶比。
+
+实例见 `AC.Small.Y1_example`。
+
+## F6 · `AC.Shape.Y1`
+
+[`A303656lean/Shape.lean` L122](A303656lean/Shape.lean#L122)
+
+```lean
+theorem Y1 (s : Shape) (L : ℕ) {n : ℕ} (hn : 0 < n) :
+    s.C L n = s.entries (E1 L) n
+```
+
+```text
+AC.Shape.Y1 : ∀ (s : AC.Shape) (L : ℕ) {n : ℕ}, 0 < n → s.C L n = s.entries (AC.E1 L) n
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L7–11](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L7-L11)
+
+~~~~text
+沿用 [TARGET.md §2](TARGET.md) 的 schedule C，写 $q$ 为 top，$\kappa_q=1/[4\delta_q(1-\delta_q)]$，$I(r)=\prod_{l\mid r,\ l\ {\rm prime}}(1-\delta_l)^{-1}$。$q$ 总是奇素数。$\sigma=(a,b)$ 遍历奇正互素数对，$t=\max(a,b)$，$\alpha=a/q^{v_q(a)},\ \beta=b/q^{v_q(b)}$，$c=ab/(\alpha\beta)$。对奇 $n\ge1$，令
+$$
+ C_\sigma(n)=\#\{p>10^7:p\text{ 为素数},\ p\equiv3\bmod4,\ p\nmid abn,\
+                   p\mid\gcd(\Phi_{bn}(9),\Phi_{an}(25))\}.        \tag{Y1}
+$$
+~~~~
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L42–42](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L42-L42)
+
+~~~~text
+**证明。** [ENERGY.md (E1)](ENERGY.md) 的无重根判据给出 (Y1) 精确计数 $h=bn,g=an$。每个素数只归入一个 $\sigma$，$n=\gcd(h,g)$。此时 $D=[h,g]=abn$，写 $n=q^j x$，则
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L5–12](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L5-L12)
+
+~~~~text
+下述是归约的证明。命题 $S_=$ 和 $S_+$ 各自的真值仍 UNRESOLVED。记 $P=10^7$，$\omega^-_{>P}(n)$ 只计 $n$ 的不同素因子中 $p>P,\ p\equiv3\bmod4$ 的个数。对每一对奇正整数 $h,g$ 计算
+$$
+ \begin{aligned}
+ W(a,b)&=\omega^-_{>P}(\gcd(9^a-1,25^b-1)),\\
+ c(h,g)&=\sum_{a\mid h,\ b\mid g}\mu(h/a)\mu(g/b)W(a,b).
+ \end{aligned}\tag{E1}
+$$
+$\mu$ 在本文指 Möbius 函数。两个底数的阶分别整除 $a,b$ 正是计入 $W(a,b)$ 的条件。展开 $\sum_{d\mid n}\mu(d)=\mathbf1_{n=1}$ 可知 $c(h,g)$ 是阶**恰为** $(h,g)$ 的原生计数。等价算法是对 $\gcd(\Phi_h(9),\Phi_g(25))$ 去尽与 $hg$ 有共同素因子的部分，再取 $\omega^-_{>P}$。事实上 $p\nmid hg$ 时 $X^h-1$ 和 $X^g-1$ 在模 $p$ 下分别无重根，由各自的 cyclotomic 分解及整除格自小向大归纳，得到精确阶判别。若阶准确，$p\nmid hg$ 自动满足。
+~~~~
+
+Y1set 的基数强制转换到 ℝ，与相应阶格的 E1 完全相同。L 参数化，正 n，不另需奇性、互素性。
+
+实例见 `AC.Small.Y1_example`。
+
+## F6 · `AC.Grid.shape_axes`
+
+[`A303656lean/ShapeAxes.lean` L67](A303656lean/ShapeAxes.lean#L67)
+
+```lean
+theorem shape_axes {q : ℕ} (hq : q.Prime) :
+    A.H = A.shape.t * q ^ A.exponent q * A.rest q ∧
+    (A.primary q).H = A.shape.c q * q ^ A.exponent q ∧
+    (A.low q).h = A.shape.beta q * A.rest q ∧
+    (A.low q).g = A.shape.alpha q * A.rest q ∧
+    A.remD q = A.shape.alpha q * A.shape.beta q * A.rest q
+```
+
+```text
+AC.Grid.shape_axes : ∀ (A : AC.Grid) {q : ℕ},
+  Nat.Prime q →
+    A.H = A.shape.t * q ^ A.exponent q * A.rest q ∧
+      (A.primary q).H = A.shape.c q * q ^ A.exponent q ∧
+        (A.low q).h = A.shape.beta q * A.rest q ∧
+          (A.low q).g = A.shape.alpha q * A.rest q ∧ A.remD q = A.shape.alpha q * A.shape.beta q * A.rest q
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L7–7](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L7-L7)
+
+~~~~text
+沿用 [TARGET.md §2](TARGET.md) 的 schedule C，写 $q$ 为 top，$\kappa_q=1/[4\delta_q(1-\delta_q)]$，$I(r)=\prod_{l\mid r,\ l\ {\rm prime}}(1-\delta_l)^{-1}$。$q$ 总是奇素数。$\sigma=(a,b)$ 遍历奇正互素数对，$t=\max(a,b)$，$\alpha=a/q^{v_q(a)},\ \beta=b/q^{v_q(b)}$，$c=ab/(\alpha\beta)$。对奇 $n\ge1$，令
+~~~~
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L42–47](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L42-L47)
+
+~~~~text
+**证明。** [ENERGY.md (E1)](ENERGY.md) 的无重根判据给出 (Y1) 精确计数 $h=bn,g=an$。每个素数只归入一个 $\sigma$，$n=\gcd(h,g)$。此时 $D=[h,g]=abn$，写 $n=q^j x$，则
+$$
+ H=t q^j x,\quad L=c q^j,\quad h/q^{v_q(h)}=\beta x,\quad
+ g/q^{v_q(g)}=\alpha x,\quad r=D/L=\alpha\beta x .
+$$
+按 (E4)，同轮有序项的分子为 $\min\{A\gcd(\beta x,\beta' y), B\gcd(\alpha x,\alpha'y)\}$，含自配对。把两个 $I$ 分配到 (Y2) 后须除以 $I(\gcd(r,r'))$。唯一分解 $x=uz,y=vz'$，其中 $u,v$ 为支撑在 $S$ 上的最大因子。于是三个 gcd 在 $S$ 外的部分都为 $e=\gcd(z,z')$，$S$ 内的部分恰在 $\Gamma$ 中。余因子 $e/I(e)=\sum_{d\mid z,\ d\mid z'}J(d)$，代回即为 (Y3)。有序配对数在同一个阶格是 $C_\sigma(n)^2$。任意有限集由某个 $M$ 容纳，非严格界推严格界用 (E2) 的再添一颗惰性素数论证。反向对每个 $M$ 用 T 即可。全式不指定 parity 或 targets，不改 distortion，不删 P-z0 的整线，不取 P-proj 禁止的 lift。
+~~~~
+
+逐项等价。exponent 是 v_q(n)，rest 是 n/q^j，c 直接定义为 ab/(αβ)。D=abn 见 shape_D。对任意素数 q 成立，包含每个 top。
+
+实例见 `AC.Small.shape31`。
+
+## F6 · `AC.Ratio.Y2`
+
+[`A303656lean/ShapeWeight.lean` L88](A303656lean/ShapeWeight.lean#L88)
+
+```lean
+theorem Y2 {M q x : ℕ} {s : Shape} (hs : s.reduced) (hq : q ∈ heads M)
+    (hx : x ∈ lows M q) (c : Grid → ℝ) :
+    W M q (count c) s x = ∑ A ∈ layer M q s x, atom q c A
+```
+
+```text
+@AC.Ratio.Y2 : ∀ {M q x : ℕ} {s : AC.Shape},
+  s.reduced →
+    q ∈ AC.heads M →
+      x ∈ AC.Ratio.lows M q →
+        ∀ (c : AC.Grid → ℝ), AC.Ratio.W M q (AC.Ratio.count c) s x = ∑ A ∈ AC.Ratio.layer M q s x, AC.Ratio.atom q c A
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L12–18](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L12-L18)
+
+~~~~text
+取整数 $M\ge1$。对 $x$ 奇且 $q\nmid x$，定义
+$$
+ W_{\sigma,q}(x)=I(\alpha\beta x)
+ \sum_{\substack{j\ge0,\ 1<ab q^j x\le M\\P^+(ab q^j x)=q}}
+               \frac{C_\sigma(q^j x)}{t q^j x}.                   \tag{Y2}
+$$
+这里和以下均允许 $j=0$。第二个阶比 $\tau=(a',b')$ 的各量加撇。给定 $(\sigma,\tau,q)$，置 $S=\alpha\beta\alpha'\beta'$，
+~~~~
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L42–47](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L42-L47)
+
+~~~~text
+**证明。** [ENERGY.md (E1)](ENERGY.md) 的无重根判据给出 (Y1) 精确计数 $h=bn,g=an$。每个素数只归入一个 $\sigma$，$n=\gcd(h,g)$。此时 $D=[h,g]=abn$，写 $n=q^j x$，则
+$$
+ H=t q^j x,\quad L=c q^j,\quad h/q^{v_q(h)}=\beta x,\quad
+ g/q^{v_q(g)}=\alpha x,\quad r=D/L=\alpha\beta x .
+$$
+按 (E4)，同轮有序项的分子为 $\min\{A\gcd(\beta x,\beta' y), B\gcd(\alpha x,\alpha'y)\}$，含自配对。把两个 $I$ 分配到 (Y2) 后须除以 $I(\gcd(r,r'))$。唯一分解 $x=uz,y=vz'$，其中 $u,v$ 为支撑在 $S$ 上的最大因子。于是三个 gcd 在 $S$ 外的部分都为 $e=\gcd(z,z')$，$S$ 内的部分恰在 $\Gamma$ 中。余因子 $e/I(e)=\sum_{d\mid z,\ d\mid z'}J(d)$，代回即为 (Y3)。有序配对数在同一个阶格是 $C_\sigma(n)^2$。任意有限集由某个 $M$ 容纳，非严格界推严格界用 (E2) 的再添一颗惰性素数论证。反向对每个 $M$ 用 T 即可。全式不指定 parity 或 targets，不改 distortion，不删 P-z0 的整线，不取 P-proj 禁止的 lift。
+~~~~
+
+有限 M 与逐格计数版本。js 用 0 至 M 枚举，mem_js 证明上下限与原式等价。exponent_mem、exponent_inj、exponent_surj 给出与对应格子层的双射，保留 j=0。
+
+实例见 `AC.Small.Y2_example`。
+
+## F6 · `AC.Ratio.Y2_native`
+
+[`A303656lean/ShapeWeight.lean` L99](A303656lean/ShapeWeight.lean#L99)
+
+```lean
+theorem Y2_native {M q x : ℕ} {s : Shape} (hs : s.reduced) (hq : q ∈ heads M)
+    (hx : x ∈ lows M q) (L : ℕ) :
+    W M q (native L) s x = ∑ A ∈ layer M q s x, atom q (E1 L) A
+```
+
+```text
+@AC.Ratio.Y2_native : ∀ {M q x : ℕ} {s : AC.Shape},
+  s.reduced →
+    q ∈ AC.heads M →
+      x ∈ AC.Ratio.lows M q →
+        ∀ (L : ℕ), AC.Ratio.W M q (AC.Ratio.native L) s x = ∑ A ∈ AC.Ratio.layer M q s x, AC.Ratio.atom q (AC.E1 L) A
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L9–18](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L9-L18)
+
+~~~~text
+ C_\sigma(n)=\#\{p>10^7:p\text{ 为素数},\ p\equiv3\bmod4,\ p\nmid abn,\
+                   p\mid\gcd(\Phi_{bn}(9),\Phi_{an}(25))\}.        \tag{Y1}
+$$
+取整数 $M\ge1$。对 $x$ 奇且 $q\nmid x$，定义
+$$
+ W_{\sigma,q}(x)=I(\alpha\beta x)
+ \sum_{\substack{j\ge0,\ 1<ab q^j x\le M\\P^+(ab q^j x)=q}}
+               \frac{C_\sigma(q^j x)}{t q^j x}.                   \tag{Y2}
+$$
+这里和以下均允许 $j=0$。第二个阶比 $\tau=(a',b')$ 的各量加撇。给定 $(\sigma,\tau,q)$，置 $S=\alpha\beta\alpha'\beta'$，
+~~~~
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L42–47](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L42-L47)
+
+~~~~text
+**证明。** [ENERGY.md (E1)](ENERGY.md) 的无重根判据给出 (Y1) 精确计数 $h=bn,g=an$。每个素数只归入一个 $\sigma$，$n=\gcd(h,g)$。此时 $D=[h,g]=abn$，写 $n=q^j x$，则
+$$
+ H=t q^j x,\quad L=c q^j,\quad h/q^{v_q(h)}=\beta x,\quad
+ g/q^{v_q(g)}=\alpha x,\quad r=D/L=\alpha\beta x .
+$$
+按 (E4)，同轮有序项的分子为 $\min\{A\gcd(\beta x,\beta' y), B\gcd(\alpha x,\alpha'y)\}$，含自配对。把两个 $I$ 分配到 (Y2) 后须除以 $I(\gcd(r,r'))$。唯一分解 $x=uz,y=vz'$，其中 $u,v$ 为支撑在 $S$ 上的最大因子。于是三个 gcd 在 $S$ 外的部分都为 $e=\gcd(z,z')$，$S$ 内的部分恰在 $\Gamma$ 中。余因子 $e/I(e)=\sum_{d\mid z,\ d\mid z'}J(d)$，代回即为 (Y3)。有序配对数在同一个阶格是 $C_\sigma(n)^2$。任意有限集由某个 $M$ 容纳，非严格界推严格界用 (E2) 的再添一颗惰性素数论证。反向对每个 $M$ 用 T 即可。全式不指定 parity 或 targets，不改 distortion，不删 P-z0 的整线，不取 P-proj 禁止的 lift。
+~~~~
+
+Y2 代入 Y1 的原始计数，等于对相应层的 E1 乘 I(r)/H 后求和。允许任意 L，在 L=10⁷ 时为原文。
+
+实例见 `AC.Small.Y1_example`、`AC.Small.Y2_example`。
+
+## F6 · `AC.Ratio.numerator_shape`
+
+[`A303656lean/RatioKernel.lean` L49](A303656lean/RatioKernel.lean#L49)
+
+```lean
+theorem numerator_shape (A B : Grid) (q : ℕ) :
+    A.numerator B q = minGcd A.shape B.shape q (A.rest q) (B.rest q)
+```
+
+```text
+AC.Ratio.numerator_shape : ∀ (A B : AC.Grid) (q : ℕ),
+  A.numerator B q = AC.Ratio.minGcd A.shape B.shape q (A.rest q) (B.rest q)
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L18–24](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L18-L24)
+
+~~~~text
+这里和以下均允许 $j=0$。第二个阶比 $\tau=(a',b')$ 的各量加撇。给定 $(\sigma,\tau,q)$，置 $S=\alpha\beta\alpha'\beta'$，
+$$
+ A=\min(t/b,t'/b'),\quad B=\min(t/a,t'/a'),\qquad
+ \Gamma(u,v)=
+ \frac{\min\{A\gcd(\beta u,\beta'v),B\gcd(\alpha u,\alpha'v)\}}
+      {I(\gcd(\alpha\beta u,\alpha'\beta'v))}.
+$$
+~~~~
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L47–47](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L47-L47)
+
+~~~~text
+按 (E4)，同轮有序项的分子为 $\min\{A\gcd(\beta x,\beta' y), B\gcd(\alpha x,\alpha'y)\}$，含自配对。把两个 $I$ 分配到 (Y2) 后须除以 $I(\gcd(r,r'))$。唯一分解 $x=uz,y=vz'$，其中 $u,v$ 为支撑在 $S$ 上的最大因子。于是三个 gcd 在 $S$ 外的部分都为 $e=\gcd(z,z')$，$S$ 内的部分恰在 $\Gamma$ 中。余因子 $e/I(e)=\sum_{d\mid z,\ d\mid z'}J(d)$，代回即为 (Y3)。有序配对数在同一个阶格是 $C_\sigma(n)^2$。任意有限集由某个 $M$ 容纳，非严格界推严格界用 (E2) 的再添一颗惰性素数论证。反向对每个 $M$ 用 T 即可。全式不指定 parity 或 targets，不改 distortion，不删 P-z0 的整线，不取 P-proj 禁止的 lift。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L63–66](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L63-L66)
+
+~~~~text
+后两个候选各自至多是对应较长轴的 $u$ 或 $v$，故 $uv$ 可省。**这一步只针对两端均取 $1/H$。** 当 $p=q$ 也按该公式算，得到 $H_p/L_p$，对应的原始费用恰为 $1/(H_p L_p)$。因而包括真实自配对在内，所有有序项可共用
+$$
+ C^*_{pq}=\frac1{H_pH_q}\min\{uH_p/h_p,vH_p/g_p,uH_q/h_q,vH_q/g_q\} .\tag{E4}
+$$
+~~~~
+
+等价的 (E4) 分子。先按共同轴重排四个最小值，保留 A、B 的方向，暂不分离 S 内外因子。
+
+实例见 `AC.Small.shape31`、`AC.Small.E6_example`。
+
+## F6 · `AC.Ratio.cellBill_shapes`
+
+[`A303656lean/RatioKernel.lean` L104](A303656lean/RatioKernel.lean#L104)
+
+```lean
+theorem cellBill_shapes (M : ℕ) (c : Grid → ℝ) :
+    cellBill (cells M) c = ∑ q ∈ heads M, κ (schedC q) *
+      ∑ s ∈ shapes M, ∑ t ∈ shapes M, pairCost M q (count c) s t
+```
+
+```text
+AC.Ratio.cellBill_shapes : ∀ (M : ℕ) (c : AC.Grid → ℝ),
+  AC.cellBill (AC.cells M) c =
+    ∑ q ∈ AC.heads M,
+      AC.κ (AC.schedC q) * ∑ s ∈ AC.shapes M, ∑ t ∈ AC.shapes M, AC.Ratio.pairCost M q (AC.Ratio.count c) s t
+```
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L12–24](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L12-L24)
+
+~~~~text
+取整数 $M\ge1$。对 $x$ 奇且 $q\nmid x$，定义
+$$
+ W_{\sigma,q}(x)=I(\alpha\beta x)
+ \sum_{\substack{j\ge0,\ 1<ab q^j x\le M\\P^+(ab q^j x)=q}}
+               \frac{C_\sigma(q^j x)}{t q^j x}.                   \tag{Y2}
+$$
+这里和以下均允许 $j=0$。第二个阶比 $\tau=(a',b')$ 的各量加撇。给定 $(\sigma,\tau,q)$，置 $S=\alpha\beta\alpha'\beta'$，
+$$
+ A=\min(t/b,t'/b'),\quad B=\min(t/a,t'/a'),\qquad
+ \Gamma(u,v)=
+ \frac{\min\{A\gcd(\beta u,\beta'v),B\gcd(\alpha u,\alpha'v)\}}
+      {I(\gcd(\alpha\beta u,\alpha'\beta'v))}.
+$$
+~~~~
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L42–47](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L42-L47)
+
+~~~~text
+**证明。** [ENERGY.md (E1)](ENERGY.md) 的无重根判据给出 (Y1) 精确计数 $h=bn,g=an$。每个素数只归入一个 $\sigma$，$n=\gcd(h,g)$。此时 $D=[h,g]=abn$，写 $n=q^j x$，则
+$$
+ H=t q^j x,\quad L=c q^j,\quad h/q^{v_q(h)}=\beta x,\quad
+ g/q^{v_q(g)}=\alpha x,\quad r=D/L=\alpha\beta x .
+$$
+按 (E4)，同轮有序项的分子为 $\min\{A\gcd(\beta x,\beta' y), B\gcd(\alpha x,\alpha'y)\}$，含自配对。把两个 $I$ 分配到 (Y2) 后须除以 $I(\gcd(r,r'))$。唯一分解 $x=uz,y=vz'$，其中 $u,v$ 为支撑在 $S$ 上的最大因子。于是三个 gcd 在 $S$ 外的部分都为 $e=\gcd(z,z')$，$S$ 内的部分恰在 $\Gamma$ 中。余因子 $e/I(e)=\sum_{d\mid z,\ d\mid z'}J(d)$，代回即为 (Y3)。有序配对数在同一个阶格是 $C_\sigma(n)^2$。任意有限集由某个 $M$ 容纳，非严格界推严格界用 (E2) 的再添一颗惰性素数论证。反向对每个 $M$ 用 T 即可。全式不指定 parity 或 targets，不改 distortion，不删 P-z0 的整线，不取 P-proj 禁止的 lift。
+~~~~
+
+在 S 内外因子拆分前的等价重排。Gamma 此处代入完整 x,y，pairCost 计入全部同 top 有序项。对实数计数也成立，有限面板取 multiplicity。
+
+实例见 `AC.Small.E6_example`。
+
+## F6 · `AC.Ratio.E6_kernel`
+
+[`A303656lean/EqualRatio.lean` L85](A303656lean/EqualRatio.lean#L85)
+
+```lean
+theorem E6_kernel {M q r s : ℕ} (hq : q.Prime) (hr : r ∈ rests M q)
+    (hs : s ∈ rests M q) (C : Shape → ℕ → ℝ) :
+    Gamma flat flat q r s * W M q C flat r * W M q C flat s =
+      I (r.lcm s) / (r.lcm s : ℝ) * Acoef M q C r * Acoef M q C s
+```
+
+```text
+@AC.Ratio.E6_kernel : ∀ {M q r s : ℕ},
+  Nat.Prime q →
+    r ∈ AC.Ratio.rests M q →
+      s ∈ AC.Ratio.rests M q →
+        ∀ (C : AC.Shape → ℕ → ℝ),
+          AC.Ratio.Gamma AC.Ratio.flat AC.Ratio.flat q r s * AC.Ratio.W M q C AC.Ratio.flat r *
+              AC.Ratio.W M q C AC.Ratio.flat s =
+            AC.I (r.lcm s) / ↑(r.lcm s) * AC.Ratio.Acoef M q C r * AC.Ratio.Acoef M q C s
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L117–124](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L117-L124)
+
+~~~~text
+不同格子的 pair 仍为正，故不能反用。对 $h=g=N$ 写 $N=\ell^a r$，其中 $a\ge1,\ P^+(r)<\ell$（$r=1$ 也准）。把同 $r$ 的所有 $a$ 先合并，T 必须控制
+$$
+ \sum_{\ell}\kappa_\ell
+ \sum_{r,s:\ P^+(rs)<\ell}
+ \frac{I([r,s])}{[r,s]}\,A_{\ell,r} A_{\ell,s}\le11/250,\qquad
+ A_{\ell,r}=\sum_{a\ge1}\frac{c(\ell^a r,\ell^a r)}{\ell^a}.\tag{E6}
+$$
+这里 $r,s$ 是奇数，$P^+(1)=1$。等式核由 $\gcd(r,s)/(rs)=1/[r,s]$ 得出。特别是 $N=5\cdot3^k$ 的单格已有
+~~~~
+
+[`analysis/persistent/n-tail-20261213/SHAPES.md` L51–58](../../../analysis/persistent/n-tail-20261213/SHAPES.md#L51-L58)
+
+~~~~text
+记 $I_S^*(l)$ 为 $I(l)$ 只乘 $S$ 外素数的部分。若 $\sigma=\tau$，可直接把整个 $(x,y)$ 的分子化为 $(t/c)\gcd(x,y)$，因为 $a,b$ 互素。将 $S$ 取为 $\alpha\beta$，得扣掉 $\kappa_q$ 后该格全费
+$$
+ \frac{t}{cI(S)}
+ \sum_{\substack{d\ {\rm odd}\\q\nmid d}}
+ J_S(d)\left(\sum_{d\mid x} W_{\sigma,q}(x)\right)^2,\qquad
+ J_S(d)=\sum_{l\mid d}\mu(d/l)l/I_S^*(l)>0 .                    \tag{Y4}
+$$
+这里 $I(\gcd(r,r'))=I(S) I_S^*(\gcd(x,y))$，$J_S$ 在 $S$ 上改用普通 Euler $\varphi$ 局部因子。公式同时保留同阶比下不同 $j$ 的 pair。$\sigma=(1,1)$ 给出 (E6) 的正系数平方形式。
+~~~~
+
+等价的 (1,1) 阶比单项。flat_exps 证明余因子的素因子小于 q 且 j≥1。I 的 lcm 恒等式和 gcd·lcm=rs 给出原核。
+
+实例见 `AC.Small.E6_example`。
+
+## F6 · `AC.Ratio.E6_finite`
+
+[`A303656lean/EqualRatio.lean` L123](A303656lean/EqualRatio.lean#L123)
+
+```lean
+theorem E6_finite (M : ℕ) (c : Grid → ℝ) :
+    scalar M (count c) = cellBill (squareCells M) c
+```
+
+```text
+AC.Ratio.E6_finite : ∀ (M : ℕ) (c : AC.Grid → ℝ),
+  AC.Ratio.scalar M (AC.Ratio.count c) = AC.cellBill (AC.Ratio.squareCells M) c
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L117–124](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L117-L124)
+
+~~~~text
+不同格子的 pair 仍为正，故不能反用。对 $h=g=N$ 写 $N=\ell^a r$，其中 $a\ge1,\ P^+(r)<\ell$（$r=1$ 也准）。把同 $r$ 的所有 $a$ 先合并，T 必须控制
+$$
+ \sum_{\ell}\kappa_\ell
+ \sum_{r,s:\ P^+(rs)<\ell}
+ \frac{I([r,s])}{[r,s]}\,A_{\ell,r} A_{\ell,s}\le11/250,\qquad
+ A_{\ell,r}=\sum_{a\ge1}\frac{c(\ell^a r,\ell^a r)}{\ell^a}.\tag{E6}
+$$
+这里 $r,s$ 是奇数，$P^+(1)=1$。等式核由 $\gcd(r,s)/(rs)=1/[r,s]$ 得出。特别是 $N=5\cdot3^k$ 的单格已有
+~~~~
+
+固定 D≤M 的等阶子阵等式。rests 取奇数 r 且 q∤r、P⁺(r)<q。内部 largest 1 的空集上确界取 0，与原文 1 在 q≥3 下等价。exps 取 1≤j≤M 且 qʲr≤M，覆盖原文所有有限截断。
+
+实例见 `AC.Small.E6_example`。
+
+## F6 · `AC.Ratio.E6_panel`
+
+[`A303656lean/EqualRatio.lean` L134](A303656lean/EqualRatio.lean#L134)
+
+```lean
+theorem E6_panel {V : Panel} {M : ℕ} (hv : ∀ p ∈ V, p.grid.D ≤ M)
+    (hs : ∀ p ∈ V, p.h = p.g) :
+    scalar M (count (multiplicity V)) = tailBill V
+```
+
+```text
+@AC.Ratio.E6_panel : ∀ {V : AC.Panel} {M : ℕ},
+  (∀ p ∈ V, p.grid.D ≤ M) →
+    (∀ p ∈ V, p.h = p.g) → AC.Ratio.scalar M (AC.Ratio.count (AC.multiplicity V)) = AC.tailBill V
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L117–124](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L117-L124)
+
+~~~~text
+不同格子的 pair 仍为正，故不能反用。对 $h=g=N$ 写 $N=\ell^a r$，其中 $a\ge1,\ P^+(r)<\ell$（$r=1$ 也准）。把同 $r$ 的所有 $a$ 先合并，T 必须控制
+$$
+ \sum_{\ell}\kappa_\ell
+ \sum_{r,s:\ P^+(rs)<\ell}
+ \frac{I([r,s])}{[r,s]}\,A_{\ell,r} A_{\ell,s}\le11/250,\qquad
+ A_{\ell,r}=\sum_{a\ge1}\frac{c(\ell^a r,\ell^a r)}{\ell^a}.\tag{E6}
+$$
+这里 $r,s$ 是奇数，$P^+(1)=1$。等式核由 $\gcd(r,s)/(rs)=1/[r,s]$ 得出。特别是 $N=5\cdot3^k$ 的单格已有
+~~~~
+
+等价的等阶有限面板版本，直接连接未重排的 tailBill。
+
+实例见 `AC.Small.E6_example`。
+
+## F6 · `AC.Ratio.E6`
+
+[`A303656lean/EqualRatio.lean` L142](A303656lean/EqualRatio.lean#L142)
+
+```lean
+theorem E6 {L : ℕ} {b : ℝ} (ht : TailBound L b) (M : ℕ) :
+    scalar M (count (E1 L)) < b
+```
+
+```text
+@AC.Ratio.E6 : ∀ {L : ℕ} {b : ℝ}, AC.TailBound L b → ∀ (M : ℕ), AC.Ratio.scalar M (AC.Ratio.count (AC.E1 L)) < b
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L117–124](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L117-L124)
+
+~~~~text
+不同格子的 pair 仍为正，故不能反用。对 $h=g=N$ 写 $N=\ell^a r$，其中 $a\ge1,\ P^+(r)<\ell$（$r=1$ 也准）。把同 $r$ 的所有 $a$ 先合并，T 必须控制
+$$
+ \sum_{\ell}\kappa_\ell
+ \sum_{r,s:\ P^+(rs)<\ell}
+ \frac{I([r,s])}{[r,s]}\,A_{\ell,r} A_{\ell,s}\le11/250,\qquad
+ A_{\ell,r}=\sum_{a\ge1}\frac{c(\ell^a r,\ell^a r)}{\ell^a}.\tag{E6}
+$$
+这里 $r,s$ 是奇数，$P^+(1)=1$。等式核由 $\gcd(r,s)/(rs)=1/[r,s]$ 得出。特别是 $N=5\cdot3^k$ 的单格已有
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L82–82](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L82-L82)
+
+~~~~text
+回到 (E1)。$D\le M$ 的面板有限，每个格子由有限整数的不同素因子组成，随 $M$ 增大包含任一指定有限面板。故 T 推出各 $\mathcal J_M<11/250$。反向，任意有限 $V$ 之外还可加一个 $p>10^7$ 的惰性素数，取 $4$ 乘所有已排除素数及 $p\le10^7$ 素数的积再减 1，必有 $3\bmod4$ 的新素因子。选 $M$ 容纳扩展面板，费用至少增加严格正的自配对。于是 $B_V<\mathcal J_M\le11/250$。这一论证也说明为什么不能把 T 的有限集严格界直接改写为无穷和严格小于阈值。
+~~~~
+
+更强的逐截断结论。所有 D≤M 的有限和严格小于 b，故非负上确界至多 b。每个有限组的指数和阶格均可被某个 M 同时容纳，不主张极限严格小于。
+
+实例见 `AC.Small.E6_example`。

@@ -157,3 +157,17 @@
 - 12-26 15:22:54　Lean 单文件核验 `Remainder.lean` 通过。
 - 12-26 15:23:20　Lean 单文件核验 `RemainderExample.lean` 通过。
 - 15:24　(E5)、(E7)、(E8) 编译和增量审计均通过（102 条主陈述、140 份公理列表）。核验 p=811，阶均为 405。用 7、19 的两单点费用验证 E8 取等。E6 将与 Y2 的 a=b=1 分组共用证明。
+- 12-26 15:25:34　Lean 单文件核验 `Shape.lean` 未通过（2 处），L65:16: error: Tactic `rewrite` failed: motive is not type correct:。
+- 12-26 15:25:44　Lean 单文件核验 `Shape.lean` 通过。
+- 12-26 15:26:45　Lean 单文件核验 `ShapeAxes.lean` 通过。
+- 12-26 15:27:45　Lean 单文件核验 `ShapeWeight.lean` 未通过（2 处），L85:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 15:27:54　Lean 单文件核验 `ShapeWeight.lean` 通过。
+- 12-26 15:29:17　Lean 单文件核验 `RatioKernel.lean` 通过。
+- 12-26 15:30:07　Lean 单文件核验 `ShapeExample.lean` 通过。
+- 12-26 15:31:49　Lean 单文件核验 `EqualRatio.lean` 未通过（1 处），L88:69: error: unsolved goals。
+- 12-26 15:32:01　Lean 单文件核验 `EqualRatio.lean` 通过。
+- 12-26 15:32:13　Lean 单文件核验 `EqualRatio.lean` 通过。
+- 12-26 15:32:35　Lean 单文件核验 `EqualExample.lean` 未通过（1 处），L21:33: error: `simp` made no progress。
+- 12-26 15:32:49　Lean 单文件核验 `EqualExample.lean` 未通过（4 处），L21:43: error(lean.synthInstanceFailed): failed to synthesize instance of type class。
+- 12-26 15:32:58　Lean 单文件核验 `EqualExample.lean` 通过。
+- 15:34　(Y1)、(Y2)、精确分组及 (E6) 通过 lake build 与审计。114 条主陈述、156 份公理列表。p=31 核验 j=0；7 与 19 核验不同 top 幂、相同余因子的合并。
