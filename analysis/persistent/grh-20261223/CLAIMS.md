@@ -1297,3 +1297,21 @@ Inputs still missing for the target: 完整偏差界 (220) 或 (244)。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): q≤13 衔接到 2^24；另与限定 p 的直接证书合用。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-73
+Lane / sub-task / target: A / 不截顶损失的单阶检验 / N-COND
+Headline (one sentence): 一批对 (12) 任意便宜的孤立改动可以把有理版的单格残差范数推过 .424。
+Claim type: CONDITIONAL
+Polarity: NEGATIVE (toward a covering, or against a method)
+Exact statement(s): RATIONAL (246)–(247) 为原生必要条件。§2.2 是同时保留指定分裂数值约束的形式表，改变一批的截顶一次和 <24/√D，该批的实际历史平方价 <5/√D。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 仅构造形式表时使用，(24) 中 (Dm,u,v) 两域及 (3)、(23)、(201)、(203) 中和 P-GRH-58 相同的两域。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4)、(9)，P-GRH-08–09、58、62、67、71。
+Proof location (section numbers of this report): RATIONAL.md §§2.1–2.3。
+Most fragile step: 比较同一批在任意共同历史中的费用，未假定改动历史后旧活动的费用不变。
+Numerical checks done (what, code location, result): code/spike.py，588 个指数对及 317 个高端标签。e=5·3^20、C<2^20 的实际子和 <3.60659·10^−11。
+What this does NOT show: 不是固定底数的反例，也没有证明 GRH 与 (244) 逻辑独立。
+Inputs still missing for the target: 需要固定底数的算术集中控制。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 对 (244) 以共同阶为单位截顶，并保留 (215) 的已付范围。
+=== END CARD ===
