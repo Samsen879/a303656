@@ -269,3 +269,15 @@
 - 12-26 16:35:57　Lean 单文件核验 `IntegerExample.lean` 未通过（3 处），L26:38: error(lean.unknownIdentifier): Unknown identifier `forall_mem_singleton`。
 - 12-26 16:36:03　Lean 单文件核验 `IntegerExample.lean` 通过。
 - 16:37　F7 整数 CRT 的完整证明与实例通过。两素数模平方的类为 7604 mod 17689，只核验两个指定指数对。合并构建 6013 jobs。增量审计 189 条、274 个声明。
+- 16:37　ModelEval.lean 直接对照计数和 eventual powers，退出码 0。
+- 16:38　对照 model.py 的局部表、幂项、q=120 乘积项及全 profile，退出码 1。
+- 16:38　首次与 model.py 比较在第 5、7 素数幂的输出顺序处中断。改为逐素数循环后复核。
+- 16:39　F7 编译通过后按顺序读取 R1、R2 卡与两份本地 PDF。ModelEval 的 353 个解数、1904 个幂项、960 个乘积项与 120 个 profile 全同。
+- 16:41　构建 Mathlib.Topology.Instances.ZMod 以准确书写有限层极限陈述。退出码 0。
+- 16:41　Zhat 单文件预检退出码 1。
+- 16:42　Zhat 单文件预检退出码 0。
+- 16:43　LimitDefs 单文件预检退出码 0。
+- 16:43　PosLP 单文件预检退出码 0。
+- 16:45　Dyadic 单文件预检退出码 1。
+- 16:45　Dyadic 单文件预检退出码 0。
+- 16:45　F7 DONE。lake build 6013 jobs，fibrekit 二次比对通过，189 条定理和 274 个不同声明全部重新执行 #print axioms。无不许可依赖。Phase 0 的全库构建继续，并核对最后的 A2、V 接口。

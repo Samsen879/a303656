@@ -29,7 +29,7 @@ refs = {
 entries = json.loads((here / "code/theorems.json").read_text())
 allowed = {"propext", "Classical.choice", "Quot.sound"}
 files = sorted((here / "A303656lean").glob("**/*.lean")) + [here / "A303656lean.lean"]
-for file in files:
+for file in files + sorted((here / "code").glob("*.lean")):
     source = file.read_text()
     banned = re.search(r"\b(sorry|admit|axiom|native_decide|sorryAx|implemented_by)\b", source)
     if banned:
@@ -177,9 +177,8 @@ for row in entries:
         example_file, example_line, _ = locate(e)
         audit.extend([f"[`{e}`]({example_file}#L{example_line})",
                       f"```text\n{types[e]}\n#print axioms {e}\n{proofs[e]}\n```"])
-extra = here / "code/fibrekit-output.md"
-if extra.exists():
-    audit.append(extra.read_text().strip())
+for extra in ["fibrekit-output.md", "model-output.md"]:
+    audit.append((here / "code" / extra).read_text().strip())
 for doc, paragraphs in [("STATEMENTS.md", statement), ("AUDIT.md", audit)]:
     expected = "\n\n".join(paragraphs) + "\n"
     if args.check:

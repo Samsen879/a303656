@@ -1,4 +1,4 @@
-F1–F6 已完成，F7 的 L2、P1 正向和整数 CRT 均已通过编译，正在复核。
+F1–F7 全部完成，已由 Lean 验证 D-CRIT、P05 / P113、L2、(N) ⇒ LP 和整数 CRT 条件推论。
 
 ## 已形式化的定理
 
@@ -55,10 +55,13 @@ F1–F6 已完成，F7 的 L2、P1 正向和整数 CRT 均已通过编译，正�
 |`AC.Local.tail_implies_LP`|D-CRIT §10、TARGET L41–54、R4 L13 的条件合成|
 |`AC.IntCRT.unique_class`、`AC.IntCRT.obstruction_iff`、`AC.IntCRT.integer_point`、`AC.IntCRT.integer_CRT_for`|R4 L16，整数 CRT 的单点及选定指数集合版本|
 |`AC.IntCRT.integer_CRT`、`AC.IntCRT.genuine_integer_CRT`|R4 L16，DOSSIER L26–30、L56|
+|`AC.Small.F120` 与 `AC.Small.raw120` 的独立重放|ACP model.py L22–48、L59–99，数值见 AUDIT.md|
 
 ## FINDINGS
 
-目前未发现已核实的数学缺口。
+目前未发现已核实的数学缺口。逐条对照见 [STATEMENTS.md](STATEMENTS.md)，公理和非空实例见 [AUDIT.md](AUDIT.md)。F1–F7 共 189 条主定理、274 个不同声明，已从头核验全部传递公理，均在许可范围内。
+
+与 fibrekit 对照 400 个纤维和 11816 个切片，与 ACP model.py 对照 353 个局部解数及零判定、1904 个幂项、960 个乘积项和模 120 的全部 120 个输出，均一致。
 
 ## 剩余的 sorry 和难点
 
@@ -72,8 +75,8 @@ P1 的真实零值前提与 (N) 的全称前提均未声称有独立证明。非
 
 ## 复现命令
 
-在本目录按 [TOOLCHAIN.md](TOOLCHAIN.md) 设置环境，运行 `lake build && python3 -I -B code/compare.py --check && python3 -B code/audit.py --check`。
+在本目录按 [TOOLCHAIN.md](TOOLCHAIN.md) 设置环境，运行 `lake build && python3 -I -B code/compare.py --check && python3 -I -B code/compare_model.py --check && python3 -B code/audit.py --check`。
 
 ## 唯一最好的下一步
 
-完成 profile 对照与从零重新运行的全量公理审计。
+在整库编译完成后验证顶层 `import Mathlib` 和最终可复现构建。
