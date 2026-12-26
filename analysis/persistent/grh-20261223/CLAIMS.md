@@ -1225,3 +1225,21 @@ Inputs still missing for the target: 仅一行 (220)。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 扩展实算交叉，进一步估计联合偏差。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-69
+Lane / sub-task / target: A / 扣除第二面板的保守中心 / N-COND
+Headline (one sentence): 37–97 的第一份面板扣 (205) 后，正偏差范数小于 .000844845。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): NATIVE §5.3 三个整数区间，面板 (38,52,63,37,97) 共有 44054970 颗真素数。
+Hypotheses / conditions (verbatim): 面板本身无 GRH 假设。按 (174)、(205) 取 $.996$ 倍的指定校准质量，不把估计中的 R/P 用在面板内。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit，P-GRH-42–43、49、52–53。连入混合判据仅作校验，需另用 P-GRH-68 的完整假设。
+Proof location (section numbers of this report): NATIVE.md §§2、5.1、5.3。
+Most fragile step: 正部在低位约数格相减后再取；上端用真标签上界减去模型下界。
+Numerical checks done (what, code location, result): code/panel.sh、code/panel.py，3392 个对数桶和 14 个公共行，输出上端 713762896188·10^−18。
+What this does NOT show: 其它 C 和 D 未在本表核验；接入时须同时移除 (220) 的对应候选。
+Inputs still missing for the target: 面板以外的算术和。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 接续下一组 101–241。
+=== END CARD ===
