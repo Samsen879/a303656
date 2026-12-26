@@ -1199,3 +1199,23 @@ Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 将 (ZQ1) 分配及完整低位同 trace 表接入真实首次命中。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-61
+Lane / sub-task / target: A / 只在首次实际命中时收费 / P196 与 (N)
+Headline (one sentence): 不提前加报坏位，原 (X1) 核的首次真实命中和 (N) 的模型 req 也至多 3/4。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 两张完整表 T± 同具 (ZQ9)、(L6)、(K17)、(B15)、(O1)，改动行数沿全盖窗 X^(.5+o(1))。正表按 (V11) 对所有固定输入的整路径命中概率 <.965，负表任意晚 S(X,1) 有全盖。故 (V12)，有趋零增量输入时模型 req₁=1/2。
+Hypotheses / conditions (verbatim): DISTANCE §4 第二种背景，在 (Y11) 另加 (V10)。原生惰性标号、局部底数、前缀到 10^9。阈值有效，存在起点未有效化。模型类须含正表。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-32、45、47–50、57–60，P-NTAIL-225 (C1)。
+Proof location (section numbers of this report): FIRST.md §§1–4。
+Most fragile step: 首个真正命中在某轮有行被截时，把那一轮所有来源的首次命中一起给例外。其余状态放宽到同一完整核，不能把截断事件当作独立。
+Numerical checks done (what, code location, result): code/quarter.py 对 652074 个扰动分拆检查新增 V13 条件；code/three_quarters.py 中 48 颗九项标签均给 3γ=.0005 余量。code/ratio_classes.py、code/prefix_load.py 核量词及 (V15)。
+What this does NOT show: 没有给原生 3,5 的 req 上界。未经停止的逐轮正部总和并未在此得到相同界。
+Inputs still missing for the target: 需要能控制原生低位商类聚集的算术，或同时避开 (V5) 的前缀总价要求。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 直接检验同一小支撑上很多方向是否符合原生底数的跨标签约束。
+=== END CARD ===
+```

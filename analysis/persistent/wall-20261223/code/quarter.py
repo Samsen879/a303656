@@ -105,6 +105,8 @@ def allocate(arr,shrink=0):
     if s<=m*D//2:
         return case+"/2"
     assert q>=e
+    # PREFIX (V3), 3*gamma = xi/2
+    assert 2*s + xi <= m*D+3*q
     if s<=m*D//2+q-xi:
         return case+"/clip"
     ch = sum(y for i,y in enumerate(x) if i not in a+b and y>=z)

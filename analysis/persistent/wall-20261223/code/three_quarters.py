@@ -53,6 +53,9 @@ def panel(lo,nine):
         w = certificate(p,ps)
         if w is None:
             continue
+        # For each nine-factor sample PREFIX (V3) has gap at least .0005.
+        if nine:
+            assert (a*b)**2000 * X <= X**1000 * q**3000
         h,g = n//a,n//b
         assert lcm(h,g)==n and gcd(h,g)==c and max(h,g)**1000<=p**751
         # Local bases have v=2 on c and correct native signs.
