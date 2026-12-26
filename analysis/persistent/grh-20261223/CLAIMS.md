@@ -523,3 +523,21 @@ Inputs still missing for the target: 有效的原生方向集中度或更强的�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 把 (108) 的 P₀ 延展过 80 bit，保留大 top 中低位乘积的大小限制。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-30
+Lane / sub-task / target: A / 大 top 的两种 dyadic 权 / N-COND
+Headline (one sentence): 在有理域 RH 下，以零点和的精确中心给出 2^16 起的 dyadic 一次及二次倒数素数和上界。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): DYADIC (121)，x≥2^16 时 |ψ(x)−x|≤0.45x^(3/4)，R=2^k、k≥16 时两个上界依次为 (1+1.62 R^(−1/4))/k 及 (0.722+1.53 R^(−1/4))/(kR)。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 本卡仅用 (1,1,1) 第一族。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03 的 (6) 及反演证明，基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P205 §1.3。
+Proof location (section numbers of this report): DYADIC.md §§1–1.3。
+Most fragile step: 从 1 开始的连续左肩令常数项消失，Gamma 的首项恰好抵消 W(0)，两个端点的 ψ 误差均须计。
+Numerical checks done (what, code location, result): code/rational_primes.py，零点和上界 0.046314，平滑总系数 0.441900，295947 个素数，289715 个跳点及端点，六个区间通过。
+What this does NOT show: 无法据此给每个共同阶上的真实素数重数估计。
+Inputs still missing for the target: 在 Euler 正递推中保留 DD' 的阈值，并另控高重数。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 按整个 dyadic 区间对正系数乘积作指数上界。
+=== END CARD ===
