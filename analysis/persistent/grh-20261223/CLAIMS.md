@@ -1243,3 +1243,21 @@ Inputs still missing for the target: 面板以外的算术和。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 接续下一组 101–241。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-70
+Lane / sub-task / target: A / 大 top 校准费用 / N-COND
+Headline (one sentence): 对数分母与两端大素因子的数目一起保留后，(198) 校准版的总范数上界降到 .078012252。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): DAMP (241)，大 top 部分 <.012953644，仍只计形式模型。小 top 和 $R^\dagger$ 的费用沿用 (198)。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 只用 (1,1,1) 第一域 $\zeta_{\mathbb Q}$ 的 RH，位置在 (121)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P209 (W2)，P-GRH-30、49–50。
+Proof location (section numbers of this report): DAMP.md §§1.1–1.4。
+Most fragile step: 先收顶层再更新低位，额外素数在两轴上的分配分别计数；只对非增包络向下取位移。
+Numerical checks done (what, code location, result): code/damp.py test、report，独立小表 91 阶、20390 个素数，正式递推 1001 阶、22999 个小素数、3934809 个较大素数。
+What this does NOT show: 未估计真标签相对模型的偏差。
+Inputs still missing for the target: (220) 或阶计数的正偏差上界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 接入 (240) 并把剩余量化为逐共同阶的有限有理检验。
+=== END CARD ===
