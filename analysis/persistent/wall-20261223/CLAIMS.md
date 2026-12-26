@@ -459,3 +459,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 将此表与 P-WALL-08 的两种模型并列。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-24
+Lane / sub-task / target: A / 接近满阶的对照背景 / P196 与 (N)
+Headline (one sentence): 逐颗的大阶、每个固定精度最终完全相同的幂剩余商和全方向稀薄准确阶可以同时实现。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): X=2^j，X<p≤2X 且 p>10^9。任给正整数 m。可同时用与 3,5 相差 2m 次幂的局部底数，使两轴指数商等于原商与 m 的 gcd，所有本原方向有 (B2) 的逐颗下界。每个 ‖W‖∞≤2^(1+log(2X))² 的本原方向和每个准确阶在此窗的颗数 <ceil(128m(1+log(2X))²)。log m=o(log X) 时全背景的准确阶高度 ≤(‖W‖∞φ(e))^o(1)。
+Hypotheses / conditions (verbatim): 素数均为惰性。一窗同一 m。只在上述条件下另造局部剩余，不宣称它们属于同一对小整数。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。本次 WALL §1 的定义，初等 CRT、有限循环群与有限概率计数。
+Proof location (section numbers of this report): BACKGROUND.md §§1–3。
+Most fragile step: 先条件化两轴指数商，再同时排除短关系，最后统计同一方向同阶的跨素数重数。
+Numerical checks done (what, code location, result): code/background.py 检查 2208 个分布及 99 颗较大素数上三套截断。
+What this does NOT show: 不保证任意少量的改动，和 P-WALL-09 单窗的全体原生密度保留不同。
+Inputs still missing for the target: 接入能判定避点的对照证书。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 把同一背景与 P-WALL-09 组合为两份不可由密度分开的数据。
+=== END CARD ===
+```
