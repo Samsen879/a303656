@@ -1,4 +1,4 @@
-F1–F7 全部完成。F8 已无条件证明鞅几乎处处收敛、有限零集等式和 LP 等价于满支集，并把 A2 与 V 的其余前提分开。
+F1–F7 全部完成。F8 已证阶乘鞅几乎处处收敛、支集的有限零集等式及底数 5 的全模数 Romanoff 级数收敛。
 
 ## 已形式化的定理
 
@@ -72,6 +72,8 @@ F1–F7 全部完成。F8 已无条件证明鞅几乎处处收敛、有限零集
 |`AC.Limit.along_martingale`、`AC.Limit.along_ae`、`AC.Limit.convergence_iff`、`AC.Limit.A2_iff_bound_zero`|A2 PDF 第 3、8 页，V §4.2，鞅与一致二阶矩条件|
 |`AC.Limit.cond_limit`、`AC.Limit.rho_withDensity`、`AC.Limit.support_ac_iff`|A2 PDF 第 3、8 页、V PDF 第 20 页，条件密度公式与支集上的绝对连续性|
 |`AC.Limit.energy_eq`、`AC.Limit.I4a_difference`、`AC.Limit.V_of_bound`|V 式 (I.3) 第二等式及式 (I.4a) 的条件证明|
+|`AC.Romanoff.weight_bound`、`AC.Romanoff.prime_weight_bound`、`AC.Romanoff.horizon`|A2 引理 6，V 的 T1，收敛证明采用较宽的对数平方界|
+|`AC.Romanoff.period_iff`、`AC.Romanoff.axis_order`、`AC.Romanoff.T1_summable`、`AC.Romanoff.T2_summable`|A2 PDF 第 4、7 页，V PDF 第 11–12 页 T1–T2，定性收敛|
 
 ## FINDINGS
 
@@ -95,10 +97,12 @@ F8 已证阶乘层几乎处处收敛。尚缺有限层二阶矩一致有界 Seco
 
 四个独立 Haar 输入的连续像给出实际输出律 ρ。核验模 120 余类 50 的 ρ 质量为 7/1800，四个零输入的输出模 120 为 106。已知支集外逐点为零，尚需 H({f∞=0} ∩ supp ρ)=0。
 
+Romanoff 级数采用阶的二进分段，保留 5 的全部幂。所证辅助上界是 O((log T)²)，只用于收敛性。未证明 V 对 T1、T2 的定量尾界。
+
 ## 复现命令
 
 在本目录按 [TOOLCHAIN.md](TOOLCHAIN.md) 设置环境，运行 `lake build && python3 -I -B code/compare.py --check && python3 -I -B code/compare_model.py --check && python3 -B code/audit.py --check`。
 
 ## 唯一最好的下一步
 
-形式化 A2 引理 6 和 V 的 T1、T2 所需的 Romanoff 级数收敛，为 SecondBound 准备估计。
+把全模数级数界用于模 q 两平方差的平均，证明 SecondBound。

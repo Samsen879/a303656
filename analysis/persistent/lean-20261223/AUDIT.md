@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 259 个主定理条目，连同实例共检查 357 个不同声明。
+共 272 个主定理条目，连同实例共检查 372 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -3927,6 +3927,190 @@ AC.Small.convergence_point : ∃ x,
 共用前文实例 `AC.Small.convergence_point`。
 
 共用前文实例 `AC.Small.law120`。
+
+## F8 · `AC.Romanoff.valuation_le`
+
+```text
+#print axioms AC.Romanoff.valuation_le
+'AC.Romanoff.valuation_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。
+
+[`AC.Small.axis_test`](A303656lean/RomanoffExample.lean#L12)
+
+```text
+AC.Small.axis_test : AC.Local.axis 25 5 = 1 ∧
+  AC.Local.axis 120 5 = 2 ∧
+    AC.Limit.powerAt 120 5 0 = AC.Limit.powerAt 120 5 2 ∧ AC.Limit.powerAt 120 5 0 ≠ AC.Limit.powerAt 120 5 1
+#print axioms AC.Small.axis_test
+'AC.Small.axis_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[`AC.Small.series_test`](A303656lean/RomanoffExample.lean#L23)
+
+```text
+AC.Small.series_test : ∑ d ∈ {25, 120}, AC.Romanoff.term5 d = 53 / 1200 ∧
+  53 / 1200 ≤ ∑' (d : ℕ), AC.Romanoff.term5 d ∧ 1 / 25 + 1 / 120 ≤ 150 ∧ 120 ∣ 5 ^ 120 * AC.Romanoff.aux 2
+#print axioms AC.Small.series_test
+'AC.Small.series_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Romanoff.log_weight`
+
+```text
+#print axioms AC.Romanoff.log_weight
+'AC.Romanoff.log_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。
+
+共用前文实例 `AC.Small.axis_test`。
+
+共用前文实例 `AC.Small.series_test`。
+
+## F8 · `AC.Romanoff.weight_bound`
+
+```text
+#print axioms AC.Romanoff.weight_bound
+'AC.Romanoff.weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。
+
+共用前文实例 `AC.Small.axis_test`。
+
+共用前文实例 `AC.Small.series_test`。
+
+## F8 · `AC.Romanoff.prime_weight_bound`
+
+```text
+#print axioms AC.Romanoff.prime_weight_bound
+'AC.Romanoff.prime_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。
+
+共用前文实例 `AC.Small.axis_test`。
+
+共用前文实例 `AC.Small.series_test`。
+
+## F8 · `AC.Romanoff.covers`
+
+```text
+#print axioms AC.Romanoff.covers
+'AC.Romanoff.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。
+
+共用前文实例 `AC.Small.axis_test`。
+
+共用前文实例 `AC.Small.series_test`。
+
+## F8 · `AC.Romanoff.horizon`
+
+```text
+#print axioms AC.Romanoff.horizon
+'AC.Romanoff.horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。
+
+共用前文实例 `AC.Small.axis_test`。
+
+共用前文实例 `AC.Small.series_test`。
+
+## F8 · `AC.Romanoff.partial_le`
+
+```text
+#print axioms AC.Romanoff.partial_le
+'AC.Romanoff.partial_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。
+
+共用前文实例 `AC.Small.axis_test`。
+
+共用前文实例 `AC.Small.series_test`。
+
+## F8 · `AC.Romanoff.summable5`
+
+```text
+#print axioms AC.Romanoff.summable5
+'AC.Romanoff.summable5' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。
+
+共用前文实例 `AC.Small.axis_test`。
+
+共用前文实例 `AC.Small.series_test`。
+
+## F8 · `AC.Romanoff.period_iff`
+
+```text
+#print axioms AC.Romanoff.period_iff
+'AC.Romanoff.period_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。
+
+共用前文实例 `AC.Small.axis_test`。
+
+共用前文实例 `AC.Small.series_test`。
+
+## F8 · `AC.Romanoff.axis_dvd_axis`
+
+```text
+#print axioms AC.Romanoff.axis_dvd_axis
+'AC.Romanoff.axis_dvd_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。
+
+共用前文实例 `AC.Small.axis_test`。
+
+共用前文实例 `AC.Small.series_test`。
+
+## F8 · `AC.Romanoff.axis_order`
+
+```text
+#print axioms AC.Romanoff.axis_order
+'AC.Romanoff.axis_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。
+
+共用前文实例 `AC.Small.axis_test`。
+
+共用前文实例 `AC.Small.series_test`。
+
+## F8 · `AC.Romanoff.T1_summable`
+
+```text
+#print axioms AC.Romanoff.T1_summable
+'AC.Romanoff.T1_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。
+
+共用前文实例 `AC.Small.axis_test`。
+
+共用前文实例 `AC.Small.series_test`。
+
+## F8 · `AC.Romanoff.T2_summable`
+
+```text
+#print axioms AC.Romanoff.T2_summable
+'AC.Romanoff.T2_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。
+
+共用前文实例 `AC.Small.axis_test`。
+
+共用前文实例 `AC.Small.series_test`。
 
 ## F4 · fibrekit 逐项核对
 

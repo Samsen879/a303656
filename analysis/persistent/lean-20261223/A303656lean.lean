@@ -144,3 +144,9 @@ public import A303656lean.Expectation
 public import A303656lean.Martingale
 public import A303656lean.OutputDensity
 public import A303656lean.MartingaleExample
+public import A303656lean.LogDivisor
+public import A303656lean.SigmaDiv
+public import A303656lean.SmallOrders
+public import A303656lean.Romanoff
+public import A303656lean.PeriodOrder
+public import A303656lean.RomanoffExample

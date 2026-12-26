@@ -3394,5 +3394,187 @@
       "Small.law120"
     ],
     "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.valuation_le",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 的辅助估计。把 p 的倍数 d 送到 d/p，按 1/d 加权的平均 v_p 不超过 2/p。与原证明所用调和估计用途相同。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.log_weight",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 的辅助估计。将 log d 展开成各素数的赋值和，控制所有约数的对数矩。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.weight_bound",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 的辅助估计。只需收敛性。利用对数矩上下分段，不依赖 Mertens 乘积界。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.prime_weight_bound",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 的辅助估计。把小素数放大到所有小整数，因此这里保留 log² 量级。弱于原文 log 量级，足以推出级数收敛。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.covers",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 11 页 L41–61（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=11) 原文 (3) J₅=∑_{(d,5)=1}1/(d ord_d(5))<∞。原文 P_T=∏_{1≤k≤⌊T⌋}(5ᵏ−1)。含 5 因子的 d 也允许，通过乘以额外的 5 冪覆盖。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.horizon",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 11 页 L41–61（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=11) 原文 (3) J₅=∑_{(d,5)=1}1/(d ord_d(5))<∞。原文 A(T)≪ log(T+2)，这里 T=2^{k+1}，给出较弱的显式 150(1+k²) 上界，允许任意有限模数集，含 5 的幂。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.partial_le",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 11 页 L41–61（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=11) 原文 (3) J₅=∑_{(d,5)=1}1/(d ord_d(5))<∞。按阶的二进区间求和，与 Abel 求和同样足以推出定性收敛。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.summable5",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L50–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 原文 T2 的收敛断言为 ∑_{D≥1}1/(D ord_{D₀}(5))<∞，D₀=D/5^{v₅(D)}。先对 F7 真实周期 axis d 5 证明收敛。d=0 按实数除零约定为 0，无额外贡献。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.period_iff",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[A2 原文 PDF 第 4 页 L17–36（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 等价，任意自然底数下相同 eventual power 当且仅当指数同余模 axis。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.axis_dvd_axis",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[A2 原文 PDF 第 4 页 L17–36（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 由周期的极小性和模数间的相容性推出。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.axis_order",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L50–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 原文 T2 的收敛断言为 ∑_{D≥1}1/(D ord_{D₀}(5))<∞，D₀=D/5^{v₅(D)}。精确证明 axis d 5 等于去 5 幂后的乘法阶，d>0，含 D₀=1 的情形。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.T1_summable",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 11 页 L41–61（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=11) 原文 (3) J₅=∑_{(d,5)=1}1/(d ord_d(5))<∞。[A2 原文 PDF 第 7 页 L26–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=7) 引理 6 的 b=5 特例，即 V 的 T1 定性收敛原句。没有声称证明任意底数的版本或原文定量尾界。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.T2_summable",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L50–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 原文 T2 的收敛断言为 ∑_{D≥1}1/(D ord_{D₀}(5))<∞，D₀=D/5^{v₅(D)}。定性收敛原句，d=0 项为零。没有使用或断言 J₅*=5J₅/4 和大小尾界。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
   }
 ]

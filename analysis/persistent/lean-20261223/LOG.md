@@ -353,3 +353,15 @@
 - 17:23　SigmaDiv 单文件预检退出码 1。
 - 17:23　SigmaDiv 单文件预检退出码 0。
 - 17:24　F8 鞅和二阶矩等价完成。7253 jobs，259 个条目、357 个声明。模 24→120 的条件期望、1→120 的平方差、模 720 在 120 柱集 50 上的积分及最小值柱集内确有收敛点均已核验。
+- 17:24　Lake 构建 LogDivisor、SigmaDiv 返回 0。
+- 12-26 17:25:22　Lean 单文件核验 `SmallOrders.lean` 未通过（2 处），L63:54: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 17:25:39　Lean 单文件核验 `SmallOrders.lean` 通过。
+- 12-26 17:26:17　Lean 单文件核验 `Romanoff.lean` 通过。
+- 12-26 17:27:14　Lean 单文件核验 `PeriodOrder.lean` 未通过（2 处），L27:8: error: ambiguous term, use fully qualified name, possible interpretations [@_root_.lcm_dvd, @Finset.lcm_dvd]。
+- 12-26 17:27:24　Lean 单文件核验 `PeriodOrder.lean` 通过。
+- 12-26 17:27:44　Lean 单文件核验 `PeriodOrder.lean` 未通过（1 处），L93:64: error(lean.invalidField): Invalid field `not_dvd_of_left`: The environment does not contain `Eq.not_dvd_of_left`, so。
+- 12-26 17:28:08　Lean 单文件核验 `PeriodOrder.lean` 通过。
+- 12-26 17:28:32　Lean 单文件核验 `RomanoffExample.lean` 通过。
+- 17:29　Plane 单文件预检退出码 0。
+- 17:30　Entry 单文件预检退出码 1。
+- 17:30　F8 通过底数 5 的 Romanoff 级数定性收敛。精确核对 period 为去除 5 部分的模数上 5 的阶。7439 jobs，272 个条目、372 个声明。
