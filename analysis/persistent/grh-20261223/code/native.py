@@ -79,7 +79,7 @@ def readfile(file):
         assert v['lo']<=v['hi'] and v['dl']<=v['dh']<=v['hi'] and v['ul']<=v['uh']
     assert list(rows)==[q for q in fk.primes_upto(h) if l<=q<=h]
     return (lo,b,c,l,h),rows
-def brute(args,rows):
+def brute(args,rows,center=None):
     lo,b,C,L,H=args
     assert b<=18
     A={};B=Counter();T=Counter();R=defaultdict(set)
@@ -103,10 +103,13 @@ def brute(args,rows):
         R[q].add(r);a=A[q];a['orders']+=1
         a['tests']+=sum(2*c*D+1>1<<lo for c in range(1,C+1,2))
         w=F(scale,D)/invI(r)
-        v=w/16 if 2*D>=1<<lo else F()
+        if center is None:
+            vl=vh=w/16 if 2*D>=1<<lo else F()
+        else:
+            vl,vh=[w*b for b in center(D,lo,C)]
         for e in ds(r):
             s=z[q,e];s[0]+=int(w*B[D]);s[1]+=ceil(w*T[D]/16)
-            s[2]+=int(v);s[3]+=ceil(v)
+            s[2]+=int(vl);s[3]+=ceil(vh)
     for (q,e),(x,y,r,s) in z.items():
         j=price(e)*(1<<32)
         assert j.denominator==1
@@ -120,9 +123,9 @@ def brute(args,rows):
 def bill(rows):
     return {k:sum(F(v[k],1<<160)*(F(4,3) if q<=31 else 1) for q,v in rows.items())
             for k in ('lo','hi','dl','dh','ul','uh')}
-def output(path):
+def output(path,center=None):
     args,rows=readfile(path)
-    if args[1]<=18:brute(args,rows)
+    if args[1]<=18:brute(args,rows,center)
     fees=bill(rows)
     print(Path(path).stem,*(str(k)+'='+str(sum(r[k] for r in rows.values())) for k in
         ('orders','r','tests','hits','c1','c7','special','weight16','plus')))
@@ -131,4 +134,6 @@ def output(path):
     print('norm upper x1e9',ceil(10**9*sqhi(fees['hi'])))
 if __name__=='__main__':
     constants();targets()
-    for path in sys.argv[1:]:output(path)
+    for path in sys.argv[1:]:
+        assert Path(path).name.startswith('native_')
+        output(path)

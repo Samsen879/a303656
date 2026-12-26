@@ -129,6 +129,9 @@ static W price16(W D,W k,W t){
     ck(b==16*t||B(b)*b*b>=v);
     return b;
 }
+#ifdef CAL_PANEL
+#include "panel.hpp"
+#endif
 struct Run {
     W edge,T,C,budget=90000000;
     vector<W> rs;
@@ -155,12 +158,19 @@ struct Run {
                 countD++;
                 B den=B(part.den)*D;
                 B scale=S<<part.shift;
+#ifdef CAL_PANEL
+                cp::Price calc;
+#else
                 if(2*D>=edge){add(c.vl,scale/(16*den));add(c.vh,(scale+16*den-1)/(16*den));}
+#endif
                 W h=0,cap=0;
                 for(W v=1;v<=C;v+=2){
                     W p=2*v*D+1;
                     if(p<=edge||D<=2*v)continue;
                     tests++;
+#ifdef CAL_PANEL
+                    calc.one(v,D,p);
+#endif
                     W k=0,t=part.certify(p,D,k);
                     if(!t)continue;
                     hits++;h++;single+=(v==1);seven+=(v<=7);
@@ -168,6 +178,9 @@ struct Run {
                     W b=price16(D,k,t);
                     special+=(b>16);add(cap,b);add(weight,b);
                 }
+#ifdef CAL_PANEL
+                calc.finish(c,part,scale,den);
+#endif
                 if(h){
                     ck(cap<=((~B(0))-16*den)/scale);
                     peak=max(peak,h);
@@ -224,6 +237,9 @@ int main(int argc,char**argv){
         for(I t:primes)if(p%t==0){ok=false;break;}
         if(ok)primes.push_back(p);
     }
+#ifdef CAL_PANEL
+    cp::init();
+#endif
     cout<<"q,orders,r,tests,hits,c1,c7,weight16,special,cmax,tmax,multiplicity,plus,lo,hi,dl,dh,ul,uh"<<endl;
     for(int i=0;primes[i]<=I(h);i++){
         if(primes[i]>=I(l))run.run(i,high);

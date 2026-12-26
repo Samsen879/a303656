@@ -84,3 +84,60 @@ bash code/native.sh 38 52 63 37 97
 cmp .work/native_38_52_63_37_97.csv code/receipts/native_38_52_63_37_97.csv
 python3 -I -B -S code/native.py code/receipts/native_38_52_63_37_97.csv
 ~~~
+
+## 5. 在同一候选范围里先扣校准中心（P-GRH-53 · FINITE COMPUTATION）
+
+记 $\mathcal L$ 为 (174) 的**参数范围**，即把 $p$ 换成 $2CD+1$，取正奇数 $C,D$，无需素性条件。对每个 $D$ 置
+$$
+ d_D=\kappa_q I(r)/D,\quad G(D)=\prod_{\ell\mid D,\ \ell\ {\rm prime}}(1-1/\ell^2),
+ \quad b_D^{\mathcal L}=.996\,G(D)
+       \sum_{C:(C,D)\in\mathcal L}
+          \frac{L(CD)}{C^2\log(2CD+1)}.                           \tag{205}
+$$
+$L$ 如 [CALIBRATION (194)](CALIBRATION.md)。只在 $\mathcal L$ 上，用 $T(b^{\mathcal L})$ 代替 (175) 的 $H^{[b]}$。由 [CENTERING §2.1](CENTERING.md)，$b_D^\mathcal L$ 正是单位标价时 $\sum\nu^\dagger$ 乘 $.996$。无论把所有形状改按 $\Gamma\ge1$，还是把 $.996$ 换成 $1.004$，参照都只会增加，故对正偏差平方和用 (205) 是安全的。特别对任何 [CAPPED (183)](CAPPED.md) 的非负 $t$ 和一个 top 组 $G_0$，由逐坐标比较和 Cauchy 有
+$$
+  \sum_{D:q\in G_0} d_D(a_D^+-b_D^\mathcal L) S_D(t)
+       \le |t|_{G_0}\|(T(a^+)-T(b^\mathcal L))_+\|_{\mathcal J,G_0}.
+$$
+这里不能把全部候选的中心都用来对冲一小段，再把同一份中心给其它标签。
+
+### 5.1 舍入及交叉检查
+
+启用 CAL_PANEL 的 code/native.cpp 只改 §2.2 中 $v_l,v_h$ 两个参照格的初值，后续变换和素性、阶、真实权重的代码完全相同。code/panel.hpp 以 $R=2^{32}$ 为分母。在 $[1.320,1.322]$ 中夹 $2c_2$，依据 CALIBRATION §4 的素数积有理检验。乘 $.996$ 后，从这个区间向两端舍入，每个 $\ell\mid D$ 再乘
+$$
+                    (\ell^2-1)(\ell-1)/[\ell^2(\ell-2)]
+$$
+并向两端舍入。$C$ 部分用 $D\bmod C$ 查表，把
+$\prod_{\ell\mid C,\ \ell\nmid D}(\ell-1)/(\ell-2)$ 除 $C^2$ 后向两端舍入，这里的乘积同样只取素数。计算 $N=2CD+1$，写 $N=2^i y,\ 1+a/64\le y<1+(a+1)/64$，$0\le a<64,\ 9\le i<62$。用
+$$
+  .693147<\log2<.693148,\quad
+  2a/(128+a)\le\log y\le 2t+2t^3/(3(1-t^2)),\qquad
+                         t=(a+1)/(129+a)
+$$
+得到 $10^{-6}$ 网格的对数区间，第二对界来自 $2\operatorname{arctanh}((y-1)/(y+1))$ 的正项展开。取倒数后乘 $C$ 部分，求和再乘 $D$ 部分，同样逐步以 $R$ 为分母向外舍入。最后照 §2.2 乘 $2^{64}I(r)/D$，向下、向上取整数。
+
+查表时 $C$ 的分母至多 $C^3$，相应分子至多 $RC$。对数公式内最大中间乘积小于 $2\cdot10^6\cdot64\cdot3\cdot192^2$。$C$ 表的上端不超过 $R$，对数倒数格的上端小于 $R/5$，乘后含上整偏移小于 $2^{64}$，相加至多 64 项。$D$ 部分每次乘前检查 $<32R$，乘子分子和分母各不超过 $251^3$。两部分相乘及最终缩放使用 128 bit，$D$ 部分末步乘子小于 2，故两部分乘完除 $R$ 后仍小于 $2^{64}$。$R\cdot3^{10}D<2^{103}$，乘 $2^{64}I(r)$ 的分子前按 §2.2 检查。无浮点常数进入表。
+
+### 5.2 $q\le31$ 的结果
+
+在 §3 的同一个面板，真实计数、费用及公共列与原收据相等。仍以 $10^{-18}$ 为单位。
+
+|量|下界|上界|
+|---|---:|---:|
+|共同阶平方和|125918278187|127037186991|
+|相对 (205) 的正偏差平方和|13481031580|14028667940|
+|(205) 的参照平方和|104879997084|105329704621|
+
+$q=3$ 的正偏差为 0，$5\le q\le31$ 的正偏差开方后小于 $.000118443$。在正式表中 $D>300001$ 自动满足，不包括任何更小共同阶的参照。
+
+~~~sh
+bash code/panel.sh 11 14 7 3 97
+bash code/panel.sh 38 54 127 3 31
+for n in panel_11_14_7_3_97 panel_38_54_127_3_31
+do
+    cmp ".work/$n.csv" "code/receipts/$n.csv"
+done
+python3 -I -B -S code/panel.py code/receipts/panel_11_14_7_3_97.csv code/receipts/panel_38_54_127_3_31.csv
+~~~
+
+code/panel.py 用有理级数核全部 3392 个对数区间。在 §3 的小表上用约数双循环、fibrekit 和 Fraction 复算，参照的每一次取整及变换后的全部整数均符合。正式表用 50.6443 CPU 秒，峰值 41692 KiB。

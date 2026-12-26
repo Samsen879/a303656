@@ -937,3 +937,21 @@ Inputs still missing for the target: 余下素数上的投影误差。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用校准中心代入同一变换。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-53
+Lane / sub-task / target: A / 校准后逐共同约数正偏差 / N-COND
+Headline (one sentence): q≤31 的同一真素数面板按 .996 倍的同范围单位校准中心计，只须额外支付不到 .000118443。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): NATIVE §§5.1–5.2 的三组区间。相对 (205) 的正偏差范数在 q=3 为零，在 5≤q≤31 小于 .000118443。
+Hypotheses / conditions (verbatim): (174) 以 (l,b,c,q₁,q₂)=(38,54,127,3,31) 定义，真质量用 (173)，参照含同范围合数候选，单价为 1，仅用 (205) 显式数值。不要求 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit，P-GRH-40、42–43、48、49 的素数积算术界。
+Proof location (section numbers of this report): NATIVE.md §§2、5。
+Most fragile step: 真实价格向上时须减参照的下端点，且只比较相同 (C,D) 域。
+Numerical checks done (what, code location, result): code/panel.py 校验 3392 个对数格和 1802 个小表约数格，再核 10 行公共列和三项有理总计。
+What this does NOT show: .996 只是一个选择，未把真素数逐 D 地夹在校准主项附近。
+Inputs still missing for the target: 参照余项及面板外的正偏差。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 将 (205) 付掉的模型部分从 (204) 的类内检验中移出。
+=== END CARD ===
