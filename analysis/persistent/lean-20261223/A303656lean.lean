@@ -164,3 +164,7 @@ public import A303656lean.Stabilize
 public import A303656lean.PowerLaw
 public import A303656lean.PrimeMarginal
 public import A303656lean.PrecisionExample
+public import A303656lean.PrimeFiltration
+public import A303656lean.Relative
+public import A303656lean.Detection
+public import A303656lean.DetectionExample

@@ -11249,3 +11249,353 @@ theorem cond_complete (hP : ∀ r ∈ P, Nat.Prime r) :
 [A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。『使该 marginal density 恰为 F_mP 的 pullback。』等价。已证明主密度和完整坐标上的边缘公式，因此条件期望等于截断有限函数。等式两边均乘 π。
 
 实例见 `AC.Small.panel5`、`AC.Small.periods5`、`AC.Small.stable5`。
+
+## F8 · `AC.Precision.past_full`
+
+[`A303656lean/PrimeFiltration.lean` L42](A303656lean/PrimeFiltration.lean#L42)
+
+```lean
+theorem past_full : (⨆ n, past n) = (inferInstance : MeasurableSpace Zhat)
+```
+
+```text
+AC.Precision.past_full : ⨆ n, ↑AC.Precision.past n = inferInstance
+```
+
+[`analysis/wave3/R2/card.md` L9–9](../../../analysis/wave3/R2/card.md#L9-L9)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+~~~~
+
+[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 FP 增大生成 G 的全部 Borel sigma-field。等价。以 n+5 为素数界，由每个有限商被某层包含推出。
+
+实例见 `AC.Small.relative5`、`AC.Small.stable5`。
+
+## F8 · `AC.Precision.low_cond`
+
+[`A303656lean/PrimeFiltration.lean` L52](A303656lean/PrimeFiltration.lean#L52)
+
+```lean
+theorem low_cond (n : ℕ) : H[limit | past n] =ᵐ[H] low n
+```
+
+```text
+AC.Precision.low_cond : ∀ (n : ℕ), AC.Limit.H[AC.Limit.limit | ↑AC.Precision.past n] =ᵐ[AC.Limit.H] AC.Precision.low n
+```
+
+[`analysis/wave3/R2/card.md` L9–9](../../../analysis/wave3/R2/card.md#L9-L9)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+~~~~
+
+[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 F≤P = EH[F | FP]。等价，两边均乘 π，并用已证的命题 13 确定右侧的局部常值版本。
+
+实例见 `AC.Small.relative5`、`AC.Small.stable5`。
+
+## F8 · `AC.Precision.low_zeros`
+
+[`A303656lean/PrimeFiltration.lean` L58](A303656lean/PrimeFiltration.lean#L58)
+
+```lean
+theorem low_zeros :
+    (⋃ n, {x | low n x = 0}) = finiteZeros
+```
+
+```text
+AC.Precision.low_zeros : ⋃ n, {x | AC.Precision.low n x = 0} = AC.Limit.finiteZeros
+```
+
+[`analysis/wave3/R2/card.md` L9–9](../../../analysis/wave3/R2/card.md#L9-L9)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+~~~~
+
+[A2 原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文 ⋃P{F≤P=0}=⋃q{Fq=0}。等价。每个 q 和对应截断模数的公倍数仍由该组素数支撑，直接用同一输出降层。
+
+实例见 `AC.Small.relative5`、`AC.Small.stable5`。
+
+## F8 · `AC.Precision.mark_limit`
+
+[`A303656lean/Relative.lean` L39](A303656lean/Relative.lean#L39)
+
+```lean
+theorem mark_limit (hg : MemLp g 2 H) :
+    ∀ᵐ x ∂H, Tendsto (fun n => H[mark g | past n] x) atTop (𝓝 (mark g x))
+```
+
+```text
+@AC.Precision.mark_limit : ∀ {g : AC.Limit.Zhat → ℝ},
+  MeasureTheory.MemLp g 2 AC.Limit.H →
+    ∀ᵐ (x : AC.Limit.Zhat) ∂AC.Limit.H,
+      Filter.Tendsto (fun n => AC.Limit.H[AC.Precision.mark g | ↑AC.Precision.past n] x) Filter.atTop
+        (nhds (AC.Precision.mark g x))
+```
+
+[`analysis/wave3/R2/card.md` L9–9](../../../analysis/wave3/R2/card.md#L9-L9)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+~~~~
+
+[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 Lévy upward theorem 给 EH[1A | FP]→1A a.e.。更一般，任一真实 L² 函数的正集均可，允许选取 a.e. 相等的可测版本。
+
+实例见 `AC.Small.relative5`、`AC.Small.stable5`。
+
+## F8 · `AC.Precision.tangent`
+
+[`A303656lean/Relative.lean` L53](A303656lean/Relative.lean#L53)
+
+```lean
+theorem tangent (hg : MemLp g 2 H) (hn : ∀ x, 0 ≤ g x) (t : ℝ) (n : ℕ) :
+    ∀ᵐ x ∂H, 2*t * H[g | past n] x ≤ H[sq g | past n] x + t^2 * H[mark g | past n] x
+```
+
+```text
+@AC.Precision.tangent : ∀ {g : AC.Limit.Zhat → ℝ},
+  MeasureTheory.MemLp g 2 AC.Limit.H →
+    (∀ (x : AC.Limit.Zhat), 0 ≤ g x) →
+      ∀ (t : ℝ) (n : ℕ),
+        ∀ᵐ (x : AC.Limit.Zhat) ∂AC.Limit.H,
+          2 * t * AC.Limit.H[g | ↑AC.Precision.past n] x ≤
+            AC.Limit.H[AC.Precision.sq g | ↑AC.Precision.past n] x +
+              t ^ 2 * AC.Limit.H[AC.Precision.mark g | ↑AC.Precision.past n] x
+```
+
+[`analysis/wave3/R2/card.md` L9–9](../../../analysis/wave3/R2/card.md#L9-L9)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+~~~~
+
+[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。辅助条件 Cauchy–Schwarz 步骤。对任意固定实数 t，将非负函数满足的 2tg≤g²+t²1_{g>0} 取条件期望。
+
+实例见 `AC.Small.relative5`、`AC.Small.stable5`。
+
+## F8 · `AC.Precision.relative_algebra`
+
+[`A303656lean/Relative.lean` L73](A303656lean/Relative.lean#L73)
+
+```lean
+theorem relative_algebra {c u v w : ℝ} (hc : 0 < c) (hu : 0 < u)
+    (hv : v ≤ c*u^2) (h : 2*(c*u)*u ≤ v+(c*u)^2*w) : c⁻¹ ≤ w
+```
+
+```text
+@AC.Precision.relative_algebra : ∀ {c u v w : ℝ},
+  0 < c → 0 < u → v ≤ c * u ^ 2 → 2 * (c * u) * u ≤ v + (c * u) ^ 2 * w → c⁻¹ ≤ w
+```
+
+[`analysis/wave3/R2/card.md` L9–9](../../../analysis/wave3/R2/card.md#L9-L9)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+~~~~
+
+[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。由式 (16) 到式 (17) 的实数不等式，代入 t=c·u 只需正的条件均值 u。
+
+实例见 `AC.Small.relative5`、`AC.Small.stable5`。
+
+## F8 · `AC.Precision.inherit_bound`
+
+[`A303656lean/Detection.lean` L27](A303656lean/Detection.lean#L27)
+
+```lean
+theorem inherit_bound (hg : MemLp g 2 H) (hn : ∀ x, 0 ≤ g x)
+    (hw : ∀ n, H[g | past n] =ᵐ[H] w n)
+    (hv : ∀ n, ∃ q : ℕ+, ∃ a : ZMod q.val → ℝ, ∀ x, w n x = a (proj q x))
+    (hc : 0 < c) (h : RelativeBound g w c) : Inheritance g w c
+```
+
+```text
+@AC.Precision.inherit_bound : ∀ {g : AC.Limit.Zhat → ℝ} {w : ℕ → AC.Limit.Zhat → ℝ} {c : ℝ},
+  MeasureTheory.MemLp g 2 AC.Limit.H →
+    (∀ (x : AC.Limit.Zhat), 0 ≤ g x) →
+      (∀ (n : ℕ), AC.Limit.H[g | ↑AC.Precision.past n] =ᵐ[AC.Limit.H] w n) →
+        (∀ (n : ℕ), ∃ q a, ∀ (x : AC.Limit.Zhat), w n x = a ((AC.Limit.proj q) x)) →
+          0 < c → AC.Precision.RelativeBound g w c → AC.Precision.Inheritance g w c
+```
+
+[`analysis/wave3/R2/card.md` L9–9](../../../analysis/wave3/R2/card.md#L9-L9)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+~~~~
+
+[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文再用 Cauchy–Schwarz 得 (17)。对有限商可读的条件均值，实参只有有限多个值，可以先合并所有 a.e. 例外集再代入。此版本以 (16) 为前提。
+
+实例见 `AC.Small.relative5`、`AC.Small.stable5`。
+
+## F8 · `AC.Precision.detect`
+
+[`A303656lean/Detection.lean` L42](A303656lean/Detection.lean#L42)
+
+```lean
+theorem detect (hg : MemLp g 2 H) (hc : 0 < c) (h : Inheritance g w c) :
+    ∀ᵐ x ∂H, (∀ n, 0 < w n x) → 0 < g x
+```
+
+```text
+@AC.Precision.detect : ∀ {g : AC.Limit.Zhat → ℝ} {w : ℕ → AC.Limit.Zhat → ℝ} {c : ℝ},
+  MeasureTheory.MemLp g 2 AC.Limit.H →
+    0 < c → AC.Precision.Inheritance g w c → ∀ᵐ (x : AC.Limit.Zhat) ∂AC.Limit.H, (∀ (n : ℕ), 0 < w n x) → 0 < g x
+```
+
+[`analysis/wave3/R2/card.md` L9–9](../../../analysis/wave3/R2/card.md#L9-L9)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+~~~~
+
+[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。定理 12 在所有有限素数条件均值均为正之处的方向，对任何 L² 函数成立。需要统一下界 1/c，不能把 c 的存在量词移到每层之内。
+
+实例见 `AC.Small.relative5`、`AC.Small.stable5`。
+
+## F8 · `AC.Precision.A2_17`
+
+[`A303656lean/Detection.lean` L52](A303656lean/Detection.lean#L52)
+
+```lean
+theorem A2_17 (hc : 0 < c) (h : RelativeBound limit low c) :
+    Inheritance limit low c
+```
+
+```text
+@AC.Precision.A2_17 : ∀ {c : ℝ},
+  0 < c →
+    AC.Precision.RelativeBound AC.Limit.limit AC.Precision.low c →
+      AC.Precision.Inheritance AC.Limit.limit AC.Precision.low c
+```
+
+[`analysis/wave3/R2/card.md` L9–9](../../../analysis/wave3/R2/card.md#L9-L9)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+~~~~
+
+[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。式 (16) ⇒ (17)。RelativeBound 用条件二阶矩乘回正的分母，等价。此处保留 (16) 为输入。
+
+实例见 `AC.Small.relative5`、`AC.Small.stable5`。
+
+## F8 · `AC.Precision.A2_19`
+
+[`A303656lean/Detection.lean` L57](A303656lean/Detection.lean#L57)
+
+```lean
+theorem A2_19 (hc : 0 < c) (h : Inheritance limit low c) :
+    zeroSet =ᵐ[H] ⋃ n, {x | low n x = 0}
+```
+
+```text
+@AC.Precision.A2_19 : ∀ {c : ℝ},
+  0 < c →
+    AC.Precision.Inheritance AC.Limit.limit AC.Precision.low c →
+      AC.Limit.zeroSet =ᵐ[AC.Limit.H] ⋃ n, {x | AC.Precision.low n x = 0}
+```
+
+[`analysis/wave3/R2/card.md` L9–9](../../../analysis/wave3/R2/card.md#L9-L9)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+~~~~
+
+[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文定理 12，{F=0}=⋃_{P≥5}{F≤P=0} mod H-null。等价，输入是定理 11 的式 (17)。有限层零点属于极限零集的方向已逐点证明。
+
+实例见 `AC.Small.relative5`、`AC.Small.stable5`。
+
+## F8 · `AC.Precision.A2_from_relative`
+
+[`A303656lean/Detection.lean` L65](A303656lean/Detection.lean#L65)
+
+```lean
+theorem A2_from_relative (h : ∃ c, 0 < c ∧ RelativeBound limit low c) : A2
+```
+
+```text
+AC.Precision.A2_from_relative : (∃ c, 0 < c ∧ AC.Precision.RelativeBound AC.Limit.limit AC.Precision.low c) →
+  AC.Limit.A2
+```
+
+[`analysis/wave3/R2/card.md` L9–9](../../../analysis/wave3/R2/card.md#L9-L9)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+~~~~
+
+[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。给定式 (16) 的一致常数，证明 A2 包括完整零集等式。仍需证明此相对二阶矩界。
+
+实例见 `AC.Small.relative5`、`AC.Small.stable5`。
+
+## F8 · `AC.Precision.positive_iff`
+
+[`A303656lean/Detection.lean` L71](A303656lean/Detection.lean#L71)
+
+```lean
+theorem positive_iff (h : ∃ c, 0 < c ∧ RelativeBound limit low c) :
+    (POS ↔ LP) ∧ (LP ↔ K = Set.univ)
+```
+
+```text
+AC.Precision.positive_iff : (∃ c, 0 < c ∧ AC.Precision.RelativeBound AC.Limit.limit AC.Precision.low c) →
+  (AC.Limit.POS ↔ AC.Local.LP) ∧ (AC.Local.LP ↔ AC.Limit.K = Set.univ)
+```
+
+[`analysis/wave3/R2/card.md` L9–9](../../../analysis/wave3/R2/card.md#L9-L9)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+~~~~
+
+[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。给定式 (16) 推出 POS ⇔ LP ⇔ K=G，结论与主定理推论相同。
+
+实例见 `AC.Small.relative5`、`AC.Small.stable5`。
+
+## F8 · `AC.Precision.density_from_relative`
+
+[`A303656lean/Detection.lean` L75](A303656lean/Detection.lean#L75)
+
+```lean
+theorem density_from_relative (h : ∃ c, 0 < c ∧ RelativeBound limit low c)
+    (a : I3) (n : NoCover) : DensityZero
+```
+
+```text
+AC.Precision.density_from_relative : (∃ c, 0 < c ∧ AC.Precision.RelativeBound AC.Limit.limit AC.Precision.low c) →
+  AC.Limit.I3 → AC.NoCover → AC.Limit.DensityZero
+```
+
+[`analysis/wave3/R2/card.md` L9–9](../../../analysis/wave3/R2/card.md#L9-L9)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L46–54](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L46-L54)
+
+~~~~text
+Notation: `f_q` is the eventual-power local density profile at level `q`, and
+`f_∞` its profinite limit. LP means `f_q(a) > 0` for every `q` and every
+`a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
+
+| Step | Statement | Review status |
+|---|---|---|
+| V | `limsup_{X→∞} X⁻¹ #(E ∩ [X, 2X]) ≤ H(f_∞ = 0)`; hence POS ⇒ density(E) = 0 | AI-refereed (wave 3 R1: ACCEPT) |
+| A2 | `{f_∞ = 0} = ∪_q {f_q = 0}` Haar-a.e.; hence POS ⇔ LP | AI-refereed (wave 3 R2: ACCEPT with corrected literature scope; uses Pomerance–Shparlinski smooth orders). Deepest step; human review recommended |
+| P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。合成条件推论，给定 (16)、V 的 (I.3) 第一等式和 (N) 可得 density(E)=0。
+
+实例见 `AC.Small.relative5`、`AC.Small.mask_test`。

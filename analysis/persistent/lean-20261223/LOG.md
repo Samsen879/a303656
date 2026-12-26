@@ -404,3 +404,15 @@
 - 12-26 17:53:03　Lean 单文件核验 `PrecisionExample.lean` 通过。
 - 17:54　PrimeFiltration 单文件预检退出码 1。
 - 17:54　A2 命题 13 对全部 P 的有限商稳定性和完整 σ-代数上的密度均已验证。尝试中改正了模 5 样例的指数 1 类型推断及非平凡环实例。lake build 7467 个任务成功，309 条主定理及 415 个不同声明审计通过。
+- 17:54　PrimeFiltration 单文件预检退出码 0。
+- 17:55　Lake 构建 PrimeFiltration 返回 0。
+- 17:55　Relative 单文件预检退出码 1。
+- 12-26 17:55:55　Lean 单文件核验 `Relative.lean` 通过。
+- 17:56　Detection 单文件预检退出码 1。
+- 17:56　Lake 构建 Detection 返回 0。
+- 17:57　DetectionExample 单文件预检退出码 1。
+- 17:57　DetectionExample 单文件预检退出码 0。
+- 17:59　Rough 单文件预检退出码 1。
+- 18:00　Rough 单文件预检退出码 0。
+- 18:00　RoughBoth 单文件预检退出码 1。
+- 18:00　定理 11 的条件正性、定理 12、式 (2) 的条件推论和模 5 非恒定实例通过。lake build 7475 个任务成功，审计 322 条主陈述与 429 份公理清单。

@@ -4076,5 +4076,176 @@
       "Small.stable5"
     ],
     "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.past_full",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 FP 增大生成 G 的全部 Borel sigma-field。等价。以 n+5 为素数界，由每个有限商被某层包含推出。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.low_cond",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 F≤P = EH[F | FP]。等价，两边均乘 π，并用已证的命题 13 确定右侧的局部常值版本。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.low_zeros",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文 ⋃P{F≤P=0}=⋃q{Fq=0}。等价。每个 q 和对应截断模数的公倍数仍由该组素数支撑，直接用同一输出降层。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.mark_limit",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 Lévy upward theorem 给 EH[1A | FP]→1A a.e.。更一般，任一真实 L² 函数的正集均可，允许选取 a.e. 相等的可测版本。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.tangent",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。辅助条件 Cauchy–Schwarz 步骤。对任意固定实数 t，将非负函数满足的 2tg≤g²+t²1_{g>0} 取条件期望。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.relative_algebra",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。由式 (16) 到式 (17) 的实数不等式，代入 t=c·u 只需正的条件均值 u。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.inherit_bound",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文再用 Cauchy–Schwarz 得 (17)。对有限商可读的条件均值，实参只有有限多个值，可以先合并所有 a.e. 例外集再代入。此版本以 (16) 为前提。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.detect",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。定理 12 在所有有限素数条件均值均为正之处的方向，对任何 L² 函数成立。需要统一下界 1/c，不能把 c 的存在量词移到每层之内。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.A2_17",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。式 (16) ⇒ (17)。RelativeBound 用条件二阶矩乘回正的分母，等价。此处保留 (16) 为输入。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.A2_19",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文定理 12，{F=0}=⋃_{P≥5}{F≤P=0} mod H-null。等价，输入是定理 11 的式 (17)。有限层零点属于极限零集的方向已逐点证明。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.A2_from_relative",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。给定式 (16) 的一致常数，证明 A2 包括完整零集等式。仍需证明此相对二阶矩界。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.positive_iff",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。给定式 (16) 推出 POS ⇔ LP ⇔ K=G，结论与主定理推论相同。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.density_from_relative",
+    "refs": [
+      "A2:9-9",
+      "P:46-54",
+      "V:17-21"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。合成条件推论，给定 (16)、V 的 (I.3) 第一等式和 (N) 可得 density(E)=0。",
+    "examples": [
+      "Small.relative5",
+      "Small.mask_test"
+    ],
+    "test": "分别验证实际模 5 密度的相对二阶矩和受控模 120 权重的频率界，未声称已验证三个全称输入。"
   }
 ]

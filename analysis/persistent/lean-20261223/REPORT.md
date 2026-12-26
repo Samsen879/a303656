@@ -1,4 +1,4 @@
-F1–F7 全部完成。F8 新证 A2 命题 13 的局部常值和有限精度结论，包括所有完整素数坐标的边缘分布。
+F1–F7 全部完成。F8 已证 A2 的收敛、密度、命题 13 和由式 (16) 推出零集等式的全部步骤。
 
 ## 已形式化的定理
 
@@ -84,6 +84,10 @@ F1–F7 全部完成。F8 新证 A2 命题 13 的局部常值和有限精度结�
 |`AC.Precision.spin_inj`、`AC.Precision.spin_red`、`AC.Precision.single_reduce`、`AC.Precision.two_reduce`|A2 命题 13，完整剩余类和共同指数的降层平均|
 |`AC.Precision.stabilize`、`AC.Precision.finite_stable`、`AC.Precision.f_stable`|A2 命题 13，幂和与两平方卷积在全部更高精度稳定|
 |`AC.Precision.two_mass`、`AC.Precision.law_trim`、`AC.Precision.Prop13`、`AC.Precision.cond_complete`|A2 第 13 页，完整素数坐标的边缘律和条件期望|
+|`AC.Precision.past_full`、`AC.Precision.low_cond`、`AC.Precision.low_zeros`|A2 第 12–13 页，完整素数坐标的滤过与有限零柱集|
+|`AC.Precision.tangent`、`AC.Precision.relative_algebra`、`AC.Precision.inherit_bound`、`AC.Precision.A2_17`|A2 定理 11，式 (16) ⇒ (17)|
+|`AC.Precision.mark_limit`、`AC.Precision.detect`、`AC.Precision.A2_19`|A2 定理 12，给定 (17) 的条件证明|
+|`AC.Precision.A2_from_relative`、`AC.Precision.positive_iff`、`AC.Precision.density_from_relative`|A2 主定理 A 与式 (2) 的条件推论，合成 (N) 和 (I.3)|
 
 ## FINDINGS
 
@@ -109,6 +113,8 @@ F8 的 SecondBound、L² 与几乎处处收敛、ρ 的密度和条件期望均�
 
 命题 13 对任意有限素数集 P，采用公共步长 2∏(p−1)，p=5 选底数 3，其他坐标选 5。所得模数充分，未要求最小。验证 P={5} 时 f₆₂₅=f₅，模 5 零类上 μ 质量为 0，ρ 质量为 4/25。
 
+A2 式 (16) 的前提 RelativeBound 要求同一个正实数控制所有素数截断，且只在条件均值严格为正的点使用。真实模 5 的非恒定密度在每层都可取系数 1，未据此推断极限密度有同样性质。
+
 Romanoff 级数采用阶的二进分段，保留 5 的全部幂。所证辅助上界是 O((log T)²)，只用于收敛性。未证明 V 对 T1、T2 的定量尾界。
 
 ## 复现命令
@@ -117,4 +123,4 @@ Romanoff 级数采用阶的二进分段，保留 5 的全部幂。所证辅助�
 
 ## 唯一最好的下一步
 
-把 A2 定理 11 的相对二阶矩界作为显式前提，证明式 (17)、定理 12 及零集等式。
+证明 A2 定理 9 的底数 5 输入推出式 (16)，先在有限商上冻结小素数部分。

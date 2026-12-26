@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 309 个主定理条目，连同实例共检查 415 个不同声明。
+共 322 个主定理条目，连同实例共检查 429 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -4653,6 +4653,184 @@ P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f�
 共用前文实例 `AC.Small.periods5`。
 
 共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.past_full`
+
+```text
+#print axioms AC.Precision.past_full
+'AC.Precision.past_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。
+
+[`AC.Small.relative5`](A303656lean/DetectionExample.lean#L22)
+
+```text
+AC.Small.relative5 : AC.Precision.RelativeBound (AC.Limit.finite 5) (fun x => AC.Limit.finite 5) 1 ∧
+  AC.Precision.Inheritance (AC.Limit.finite 5) (fun x => AC.Limit.finite 5) 1 ∧
+    AC.Limit.finite 5 (AC.Limit.embed 0) ≠ AC.Limit.finite 5 (AC.Limit.embed 1) ∧
+      ∃ x, 0 < AC.Limit.finite 5 x ∧ AC.Limit.H[AC.Precision.mark (AC.Limit.finite 5) | ↑AC.Precision.past 0] x ≥ 1
+#print axioms AC.Small.relative5
+'AC.Small.relative5' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.low_cond`
+
+```text
+#print axioms AC.Precision.low_cond
+'AC.Precision.low_cond' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。
+
+共用前文实例 `AC.Small.relative5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.low_zeros`
+
+```text
+#print axioms AC.Precision.low_zeros
+'AC.Precision.low_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。
+
+共用前文实例 `AC.Small.relative5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.mark_limit`
+
+```text
+#print axioms AC.Precision.mark_limit
+'AC.Precision.mark_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。
+
+共用前文实例 `AC.Small.relative5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.tangent`
+
+```text
+#print axioms AC.Precision.tangent
+'AC.Precision.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。
+
+共用前文实例 `AC.Small.relative5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.relative_algebra`
+
+```text
+#print axioms AC.Precision.relative_algebra
+'AC.Precision.relative_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。
+
+共用前文实例 `AC.Small.relative5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.inherit_bound`
+
+```text
+#print axioms AC.Precision.inherit_bound
+'AC.Precision.inherit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。
+
+共用前文实例 `AC.Small.relative5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.detect`
+
+```text
+#print axioms AC.Precision.detect
+'AC.Precision.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。
+
+共用前文实例 `AC.Small.relative5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.A2_17`
+
+```text
+#print axioms AC.Precision.A2_17
+'AC.Precision.A2_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。
+
+共用前文实例 `AC.Small.relative5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.A2_19`
+
+```text
+#print axioms AC.Precision.A2_19
+'AC.Precision.A2_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。
+
+共用前文实例 `AC.Small.relative5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.A2_from_relative`
+
+```text
+#print axioms AC.Precision.A2_from_relative
+'AC.Precision.A2_from_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。
+
+共用前文实例 `AC.Small.relative5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.positive_iff`
+
+```text
+#print axioms AC.Precision.positive_iff
+'AC.Precision.positive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。
+
+共用前文实例 `AC.Small.relative5`。
+
+共用前文实例 `AC.Small.stable5`。
+
+## F8 · `AC.Precision.density_from_relative`
+
+```text
+#print axioms AC.Precision.density_from_relative
+'AC.Precision.density_from_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+分别验证实际模 5 密度的相对二阶矩和受控模 120 权重的频率界，未声称已验证三个全称输入。
+
+共用前文实例 `AC.Small.relative5`。
+
+共用前文实例 `AC.Small.mask_test`。
 
 ## F4 · fibrekit 逐项核对
 
