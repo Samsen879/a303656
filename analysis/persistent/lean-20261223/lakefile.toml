@@ -1,7 +1,7 @@
 name = "a303656lean"
 version = "0.1.0"
 keywords = ["math"]
-defaultTargets = ["A303656lean"]
+defaultTargets = ["A303656lean", "MathlibSmoke"]
 
 [leanOptions]
 pp.unicode.fun = true # pretty-prints `fun a ↦ b`
@@ -15,3 +15,6 @@ rev = "v4.38.0-rc2"
 
 [[lean_lib]]
 name = "A303656lean"
+
+[[lean_lib]]
+name = "MathlibSmoke"

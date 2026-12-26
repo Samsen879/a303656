@@ -15,10 +15,10 @@
 ```sh
 lean --version
 lake --version
-lake exe cache get
+lake exe cache get  # 缓存不可用时用下文的分批构建命令
 lake build
 ```
 
-构建验证中。
+已从锁定的源码构建完整 Mathlib（18481 个 Lake jobs）。默认目标包含 [MathlibSmoke.lean](MathlibSmoke.lean)，同时执行 `import Mathlib` 与 `import A303656lean` 并检查主定理类型。合并构建已通过。
 
-若官方缓存不可用，安装并锁定依赖后可在当前目录执行 `python3 -B code/build_mathlib.py`。该脚本按依赖分批调用 Lake，单批上限 320 个目标，2 小时或 7 GiB PSS 终止，最后仍由 Lake 构建整库。已生成的中间文件可复用。此环境的 `lake build` 已通过对 `Mathlib.Init` 的导入检查。
+若官方缓存不可用，安装并锁定依赖后可在当前目录执行 `python3 -B code/build_mathlib.py`。该脚本按依赖分批调用 Lake，单批上限 320 个目标，2 小时或 7 GiB PSS 终止，最后仍由 Lake 构建整库。已生成的中间文件可复用。本机测得 31 批，最长单批 948 秒，按 4 秒间隔采样的单批最高 PSS 为 3097 MiB。

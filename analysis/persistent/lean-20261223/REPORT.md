@@ -102,7 +102,7 @@ F1–F7 全部完成。F8 已将 A2 归约到引理 8 的底数 5 输入，并�
 
 ## 剩余的 sorry 和难点
 
-当前 0 处 sorry，尚未写出的结论见 STATUS.md。当前账户没有预装 Lean。工具链与依赖均已安装，官方缓存 CONNECT 403，改在本地分批编译。
+当前 0 处 sorry，尚未写出的结论见 STATUS.md。当前账户没有预装 Lean。工具链与依赖均已安装。官方缓存 CONNECT 403，已从锁定的源码分批编译完整 Mathlib，并通过合并导入测试。
 
 条件推论 `tail_implies_N` 未证明大截断的 OldCertificate 或全称 TailCondition。可验证的非空实例取参数化定理 `from_tail` 的 L=7 与面板 {7,19}，所有 c、z 都适用。
 

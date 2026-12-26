@@ -439,3 +439,8 @@
 - 18:08　Lake 构建 Weighted、Blend 返回 0。
 - 18:09　TailExample 单文件预检退出码 0。
 - 18:13　引理 8 的底数 5 版 ⇒ 定理 9 ⇒ 式 (16) ⇒ A2 通过 Lake 与增量审计。355 条主陈述，465 个传递公理清单。保留 PrimeTail 明示条件。
+- 18:14　Mathlib 全部 18481 个 Lake jobs 构建完成。直接合并导入 Mathlib 和 A303656lean 并检查 dcrit、A2_of_L8 返回 0。
+- 18:14　VMoments 单文件预检退出码 1。
+- 18:15　VMoments 单文件预检退出码 0。
+- 18:15　把整库合并导入设为 Lake 默认构建目标 MathlibSmoke。lake build 返回 0。
+- 18:15　核对整库构建日志，31 批分别由 Lake 完成。最长一批 948 秒，采样最高 PSS 3097 MiB。更新 TOOLCHAIN.md。
