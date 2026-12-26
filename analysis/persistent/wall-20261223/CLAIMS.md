@@ -939,3 +939,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 检验提前启动与 1/4 的两组缺额。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-48
+Lane / sub-task / target: A / 各缺四分之一的共同截点 / P196 与 (N)
+Headline (one sentence): 两轴可各缺 1/4−ε，同时在最大的数颗共同因子上预留足够提前分担的余量。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): 0<ε≤.001，ξ=ε^4。在 (ZQ1) 的三个选择下，总量∈[1−ε,1]、最大项≤.46 的正权列可给两个不交组，各重介于 θ=.25−ε 与 2θ。S_.46 的实际完整幂对应失格数至多 (160ε²+o(1)) X/log X。
+Hypotheses / conditions (verbatim): QUARTER §1，最大项<θ 时所有 ≥ε 的项两两差至少 2ξ；原生部分仅用 p−1，固定小素数截点，起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-46 §2 用到的 P195 和 GROWTH §2。
+Proof location (section numbers of this report): QUARTER.md §§1–2。
+Most fragile step: 低部不能对分才会出现奇数个中项；末步用高部所有子集与补集，跳过的区间严格长于最大项。
+Numerical checks done (what, code location, result): code/quarter.py 对 652074 个分拆扰动后全检，其中 790 份输出使用提前截点。另查 12 种近等份。
+What this does NOT show: 尚需支付提前分担费用，不能对原生 h,g 指定分解。
+Inputs still missing for the target: 在同一核下做提前截点的高矩收费。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用 P268 与 P45 在共同历史下拼接。
+=== END CARD ===
+```
