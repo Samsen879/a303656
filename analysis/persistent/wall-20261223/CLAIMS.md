@@ -899,3 +899,23 @@ Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 寻找两个不交的阶缺因子，覆盖几乎所有实际 p−1 的因子形状。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-46
+Lane / sub-task / target: A / 真实因子形状的分配 / P196 与 (N)
+Headline (one sentence): 几乎所有 S_.46 标号可把两个互素且各自不小于 X^(2/9−ε) 的完整素数幂乘积配在 (Y2) 以内或小 q 二阶范围。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): 固定 0<ε≤.001 和整数 B≥3。除 (20000ε+o(1))X/log X 颗外，n=F A B′ C′ 满足 (Y7)、F≤log X、q=P⁺(n)≥(log X)^40 和 ω(n)≤3 log log X。四因子两两互素，F 为 ≤B 的完整 primary 部。Q<ε 时可有 s<1/2。
+Hypotheses / conditions (verbatim): X=2^k，S_.46(X,1)，按 PACKING §§1–2 的权与分组，起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P195 (P8)、GROWTH §2 初等素数和；对接 P-WALL-45。
+Proof location (section numbers of this report): PACKING.md §§1–2。
+Most fragile step: 区间 [4,5] 无子集时，同一项数的中项子集只能整体落在一侧。只在差一完整单位的交换论证中用严格不等号。
+Numerical checks done (what, code location, result): code/packing.py 在 652074 个分拆上按间隔筛选后分配，20 个临界样本，30852 个惰性标号按 n 缩尺回代。
+What this does NOT show: 未对原生 9,25 的阶指定这些缺因子。
+Inputs still missing for the target: 局部赋值、同时的高度和完整窗口。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 从 (Y7) 建立正比例 req 的相对上界。
+=== END CARD ===
+```
