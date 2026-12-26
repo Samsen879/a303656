@@ -28,3 +28,9 @@
 - 12-26 13:53:24　Lean 单文件核验 `Lemma32.lean` 通过。
 - 12-26 13:54:12　Lean 单文件核验 `Coin32.lean` 通过。
 - 13:55　F1 完成。已验证条件概率核、前缀原子、边际、(2)、(3) 和避点推论。δ=(1/4,1/2) 的二轮实例给出 7/12、1/3 和未覆盖质量下界 2/3。lake build 通过，审计与重复核查覆盖 12 个条目、16 个声明。
+- 13:55　F1 最终提交 b1416bc1d 推送成功。F2 对任意非负函数按最大已揭示指标归纳，再投影到子积。
+- 12-26 13:56:24　Lean 单文件核验 `Inflation.lean` 未通过（1 处），L77:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 13:56:33　Lean 单文件核验 `Inflation.lean` 通过。
+- 12-26 13:57:08　Lean 单文件核验 `CoinInflation.lean` 未通过（1 处），L29:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 13:57:27　Lean 单文件核验 `CoinInflation.lean` 通过。
+- 13:58　F2 完成。任意非负函数对 S∩J 支付一次 inflation，子积事件从均匀投影得到。真子积实例达到 2/3=(4/3)·(1/2)。lake build、14 条陈述和 19 份公理输出通过。

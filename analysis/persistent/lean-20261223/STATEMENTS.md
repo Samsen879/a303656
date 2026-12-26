@@ -424,3 +424,75 @@ $$
 等价。结论为存在同时不在任何 B k 中的点，即并集不等于全空间。允许单点因子和零轮。
 
 实例见 `AC.Coin.twoCoins`。
+
+## F2 · `AC.inflate`
+
+[`A303656lean/Inflation.lean` L65](A303656lean/Inflation.lean#L65)
+
+```lean
+theorem inflate (hb : Adapted B) (hd : Schedule δ) {S J : Finset ι} (hs : J ⊆ S)
+    {f : Point G → ℝ} (hj : DependsOn f (↑J : Set ι)) (hf : ∀ x, 0 ≤ f x) :
+    E B δ S f ≤ infl δ J * avg f
+```
+
+```text
+@AC.inflate : ∀ {ι : Type u_1} [inst : LinearOrder ι] [inst_1 : Fintype ι] {G : ι → Type u_2}
+  [inst_2 : (i : ι) → Fintype (G i)] [∀ (i : ι), Nonempty (G i)] {B : ι → AC.Point G → Prop} {δ : ι → ℝ},
+  AC.Adapted B →
+    AC.Schedule δ →
+      ∀ {S J : Finset ι},
+        J ⊆ S →
+          ∀ {f : AC.Point G → ℝ}, DependsOn f ↑J → (∀ (x : AC.Point G), 0 ≤ f x) → AC.E B δ S f ≤ AC.infl δ J * AC.avg f
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L85–90](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L85-L90)
+
+~~~~text
+**PROVED（任意坐标子集）**　对 $J\subseteq[m]$ 写 $I(J)=\prod_{j\in J}(1-\delta_j)^{-1}$，$I(\varnothing)=1$。对任意 $D\subseteq\prod_{j\in J}G_j$，
+$$
+P_m(X_J\in D)\le I(J)\,\mu_J(D).
+\tag{4}
+$$
+先固定原子 $X_j=u_j\ (j\in J)$。按 $j=1,\ldots,m$ 递推其已揭示部分的质量。若 $j\notin J$，用 §3 的质量保存，因子为 1。若 $j\in J$，表中所有非空子点的权数最多 $1/(1-\delta_j)$，故给定任一先前状态，取指定 $u_j$ 的核概率最多 $1/[|G_j|(1-\delta_j)]$。对满足前面限制的状态求和，再将这些因子相乘，得到原子不等式。将 $D$ 的互异原子相加即得 (4)。同样，对每个仅依赖 $J$ 的非负函数 $f$，$\mathbb E_{P_m}f\le I(J)\mathbb E_\mu f$。此乘积常数在一般乘积核中可达：对每个 $j\in J$，取新块一个指定子点之外的全部子点为坏，其坏占比 $1-1/|G_j|\ge\delta_j$。指定子点在每一轮恰好取得因子 $(1-\delta_j)^{-1}$。此最优性陈述的对象是一般可测坏集。
+~~~~
+
+函数版与原文同义。S 是已使用核的指标集，J ⊆ S。对任意 S 都成立，取前缀 S 得原文 P_m。证明对不在 J 的坐标用质量保存，对在 J 的坐标才乘一次 1/(1−δ)。
+
+实例见 `AC.Coin.coinInflation`。
+
+## F2 · `AC.density_inflation`
+
+[`A303656lean/Inflation.lean` L71](A303656lean/Inflation.lean#L71)
+
+```lean
+theorem density_inflation (hb : Adapted B) (hd : Schedule δ) {S J : Finset ι} (hs : J ⊆ S)
+    (D : Set (∀ j : J, G j)) :
+    mass B δ S (fun x => (fun j : J => x j) ∈ D) ≤ infl δ J * uniformMass D
+```
+
+```text
+@AC.density_inflation : ∀ {ι : Type u_1} [inst : LinearOrder ι] [inst_1 : Fintype ι] {G : ι → Type u_2}
+  [inst_2 : (i : ι) → Fintype (G i)] [∀ (i : ι), Nonempty (G i)] {B : ι → AC.Point G → Prop} {δ : ι → ℝ},
+  AC.Adapted B →
+    AC.Schedule δ →
+      ∀ {S J : Finset ι},
+        J ⊆ S →
+          ∀ (D : Set ((j : ↥J) → G ↑j)), (AC.mass B δ S fun x => (fun j => x ↑j) ∈ D) ≤ AC.infl δ J * AC.uniformMass D
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L83–90](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L83-L90)
+
+~~~~text
+## 4. 任意边际的 density inflation 与指定的 $\Phi_k$
+
+**PROVED（任意坐标子集）**　对 $J\subseteq[m]$ 写 $I(J)=\prod_{j\in J}(1-\delta_j)^{-1}$，$I(\varnothing)=1$。对任意 $D\subseteq\prod_{j\in J}G_j$，
+$$
+P_m(X_J\in D)\le I(J)\,\mu_J(D).
+\tag{4}
+$$
+先固定原子 $X_j=u_j\ (j\in J)$。按 $j=1,\ldots,m$ 递推其已揭示部分的质量。若 $j\notin J$，用 §3 的质量保存，因子为 1。若 $j\in J$，表中所有非空子点的权数最多 $1/(1-\delta_j)$，故给定任一先前状态，取指定 $u_j$ 的核概率最多 $1/[|G_j|(1-\delta_j)]$。对满足前面限制的状态求和，再将这些因子相乘，得到原子不等式。将 $D$ 的互异原子相加即得 (4)。同样，对每个仅依赖 $J$ 的非负函数 $f$，$\mathbb E_{P_m}f\le I(J)\mathbb E_\mu f$。此乘积常数在一般乘积核中可达：对每个 $j\in J$，取新块一个指定子点之外的全部子点为坏，其坏占比 $1-1/|G_j|\ge\delta_j$。指定子点在每一轮恰好取得因子 $(1-\delta_j)^{-1}$。此最优性陈述的对象是一般可测坏集。
+~~~~
+
+原式 (4) 的事件版，允许任意 S 而不限于前缀。D 在真实子积 (∀ j : J, G j) 上。uniformMass 是均匀平均，AC.uniformMass_eq 将它化为基数之比。J 可空，无须各块至少有两个点。
+
+实例见 `AC.Coin.coinInflation`。

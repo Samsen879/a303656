@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 12 个主定理条目，连同实例共检查 16 个不同声明。
+共 14 个主定理条目，连同实例共检查 19 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -176,3 +176,36 @@ AC.Coin.twoCoins : AC.Schedule AC.Coin.δ ∧
 同一实例从 7/12 < 1 调用本定理得到避点，另外给出同时落入两个坏集的点。
 
 共用前文实例 `AC.Coin.twoCoins`。
+
+## F2 · `AC.inflate`
+
+```text
+#print axioms AC.inflate
+'AC.inflate' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+第一位为假的指标函数只读第一位，后加一轮也仍有均匀均值 1/2、自适应均值 2/3。事件版由本函数版推出。
+
+[`AC.Coin.coinInflation`](A303656lean/CoinInflation.lean#L18)
+
+```text
+AC.Coin.coinInflation : AC.Coin.J ⊂ Finset.univ ∧
+  AC.uniformMass AC.Coin.firstGood = 1 / 2 ∧
+    AC.infl AC.Coin.δ AC.Coin.J = 4 / 3 ∧
+      (AC.mass AC.Coin.bad AC.Coin.δ Finset.univ fun x => (fun j => x ↑j) ∈ AC.Coin.firstGood) = 2 / 3 ∧
+        (AC.mass AC.Coin.bad AC.Coin.δ Finset.univ fun x => (fun j => x ↑j) ∈ AC.Coin.firstGood) ≤
+          AC.infl AC.Coin.δ AC.Coin.J * AC.uniformMass AC.Coin.firstGood
+#print axioms AC.Coin.coinInflation
+'AC.Coin.coinInflation' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F2 · `AC.density_inflation`
+
+```text
+#print axioms AC.density_inflation
+'AC.density_inflation' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+J 是两个坐标的真子集。该事件的质量为 2/3，恰等于 (4/3)·(1/2)，不需要再乘第二轮的因子 2。
+
+共用前文实例 `AC.Coin.coinInflation`。

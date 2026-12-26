@@ -144,5 +144,29 @@
       "Coin.twoCoins"
     ],
     "test": "同一实例从 7/12 < 1 调用本定理得到避点，另外给出同时落入两个坏集的点。"
+  },
+  {
+    "goal": "F2",
+    "name": "inflate",
+    "refs": [
+      "D:85-90"
+    ],
+    "comparison": "函数版与原文同义。S 是已使用核的指标集，J ⊆ S。对任意 S 都成立，取前缀 S 得原文 P_m。证明对不在 J 的坐标用质量保存，对在 J 的坐标才乘一次 1/(1−δ)。",
+    "examples": [
+      "Coin.coinInflation"
+    ],
+    "test": "第一位为假的指标函数只读第一位，后加一轮也仍有均匀均值 1/2、自适应均值 2/3。事件版由本函数版推出。"
+  },
+  {
+    "goal": "F2",
+    "name": "density_inflation",
+    "refs": [
+      "D:83-90"
+    ],
+    "comparison": "原式 (4) 的事件版，允许任意 S 而不限于前缀。D 在真实子积 (∀ j : J, G j) 上。uniformMass 是均匀平均，AC.uniformMass_eq 将它化为基数之比。J 可空，无须各块至少有两个点。",
+    "examples": [
+      "Coin.coinInflation"
+    ],
+    "test": "J 是两个坐标的真子集。该事件的质量为 2/3，恰等于 (4/3)·(1/2)，不需要再乘第二轮的因子 2。"
   }
 ]

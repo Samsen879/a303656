@@ -6,3 +6,5 @@ public import A303656lean.Average
 public import A303656lean.Adaptive
 public import A303656lean.Lemma32
 public import A303656lean.Coin32
+public import A303656lean.Inflation
+public import A303656lean.CoinInflation

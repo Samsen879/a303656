@@ -1,4 +1,4 @@
-已完成 F1，变参数 Lemma 3.2 及共同避点推论通过 Lean 编译与传递公理审计。
+已完成 F1–F2，变参数 Lemma 3.2、共同避点推论及任意边际的 density inflation 均通过 Lean 与传递公理审计。
 
 ## 已形式化的定理
 
@@ -8,6 +8,7 @@
 |`AC.normalize`、`AC.badFactor_mass`、`AC.charge_le`、`AC.r_le`|D-CRIT §§3–4，L54–68、90|
 |`AC.P_step`、`AC.P_marginal`、`AC.prefix_atom`、`AC.final_mass`|D-CRIT §3，L54–61|
 |`AC.lemma32`、`AC.exists_uncovered`|D-CRIT §3 式 (2)–(3)，L63–75|
+|`AC.inflate`、`AC.density_inflation`|D-CRIT §4 式 (4)，L83–90|
 
 ## FINDINGS
 
@@ -23,4 +24,4 @@
 
 ## 唯一最好的下一步
 
-证明 §4 式 (4)，只对事件实际读取的坐标支付 inflation。
+验证 §5 的 Haar 共同低位条件化，严格区分两个比例的乘积和同一新点的相交事件。
