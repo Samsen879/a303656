@@ -699,3 +699,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 用小于 1/3 的窗口检查联合阶及第三幂 incidence 的算术要求。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-36
+Lane / sub-task / target: A / 所有矩和真实正部的最终门槛 / P196 与 (N)
+Headline (one sentence): 任意高次的共享阈值相加报价仍遇到联合阶超 2/3 的正比例要求，实际 (N) 也有共同测度的同幂 incidence 必要条件。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): 固定 b∈(e^(−1/2)/2,1/3)。S_b 上 A_j=1−b+b/j，无界混合极限 A∞=1−b。原价二次 req≥1−e^(−1/2)/4。第三幂、平方根相加价格对 H 的必要指数分别 3A_j/4、(A_j+1/2)/2，最大 w 对 D 在 d=3 上是 A_j。D4、行价门槛 3(3−2b)/10、1−2b/3 含端点。实际核与直接 (N) 有 (J7)。
+Hypotheses / conditions (verbatim): 各类逐一采用 WALL §3、TARGETS §§1–3、MOMENTS §2 (J2)–(J3)、CAPS (C0)、INFORMATION (I1)–(I3) 的相应前件。对所有固定 targets，S_b 子窗密度一只给原 S 正比例。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-02–03、06–07、11、14–15、17–18、35，P-NTAIL-189 的前件。
+Proof location (section numbers of this report): LIMITS.md §§1–5。
+Most fragile step: D 是联合阶；一般 W 的倒数和与逐窗比例不同。(J7) 只给共同测度，不可偷换到 Haar。
+Numerical checks done (what, code location, result): code/thresholds.py，八条极限十位夹界、七种 b 的矩比较、5 个真实窗口逐素数清幂检查。
+What this does NOT show: 不能把所有实际正部或 (N) 纳入相加阈值，尤其没有得到原生 (N) 的固定 H 超半密度一结论。
+Inputs still missing for the target: 需分辨多标签共同测度与单颗点数。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 比较共同测度的各个投影与稀疏全覆盖。
+=== END CARD ===
+```
