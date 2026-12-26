@@ -559,3 +559,21 @@ Inputs still missing for the target: 各阶权的高值和较低共同阶上的�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用平方阈值和 log 凹的增长曲线付同一共同阶的多份费用。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-32
+Lane / sub-task / target: A / 按共同阶扣除的质量 / N-COND
+Headline (one sentence): 共同阶质量可在 240 bit 后按 (126) 增长，这一份原判据的全程范数小于 0.00764。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): CAPACITY (126)–(127) 十二档。对任意非负质量满足每个共同阶的上限，含全部跨窗项。可给真实标签分配份额，仅余超出曲线的量。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 只在 (121) 用 (1,1,1) 第一族。若应用到真实比例和，用原 schedule C、同一历史、任一固定 parity 和 targets。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-13、18、31，基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P33 (G2),(G5)。
+Proof location (section numbers of this report): CAPACITY.md §§1–1.3。
+Most fragile step: 使用 (68) 末行的逐对证明时只有共同阶几何平均的下界，尾项需对乘积取 tilting，不能假设各端都过 1377。
+Numerical checks done (what, code location, result): bash code/capacity.sh，2049 行，短表 801 行逐项相等。十二档比较均通过。
+What this does NOT show: 不能保证所有真实质量自动落入这条曲线。
+Inputs still missing for the target: 较低共同阶和超出曲线的部分。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用单颗方差与多陪集界替换 D/H，计更多非零目标。
+=== END CARD ===
