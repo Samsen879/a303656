@@ -1419,3 +1419,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 构造每颗任意缺一位时都能响应的全表。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-72
+Lane / sub-task / target: A / (i)(v)(N) / 任意一份读序与按需答询 / P196 与 (N)
+Headline (one sentence): 先给同一张覆盖表，每颗事后任意保留一个未读位置，仍可用同一份查询记录得到能避开的整表。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 存在 S 内 X^(.5+o(1)) 颗的全盖面板。完整查明不超过 X^(.5+4δ) 颗（δ 逐窗取 v/120）时，任给其余各颗缺任一位的查询，另有 (N) 真表保持全部回答、短方向同阶与整表 (FQ4)。总是正确的逐颗答询判定在这些面板需完整查明 X^(.5+o(1)) 量级的标签。
+Hypotheses / conditions (verbatim): 局部底数。查询给各模数格内所有 targets 的单颗计数，完整查明按 (RQ1)。正面全部有限输入和固定 targets，负面 c=01。整表可提前报零；指定单序的 U 本身按真实并集。存在性起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-56–58、63、69–71。
+Proof location (section numbers of this report): ORDER_BLIND.md §§1–6。
+Most fragile step: 每颗变动的素数和轴都可不同。所有回答共用预先选定的中段，(RQ7) 必须对它们一致。完整查明的行按实际单颗上界另算。
+Numerical checks done (what, code location, result): code/order_blind.py 试 6 种改变位置、2640 次积幂与 560 次条件检查。另验 768 颗全盖 66049 格；有限负表存在覆盖的确定性断定恰需完整查明 256 颗。
+What this does NOT show: 未给有误差随机算法或运算时间下界。不将整棵自适应树的资料当作一份固定序。
+Inputs still missing for the target: 原生算术能否以共同支持排除模型的交叠安排仍开。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 归入读序分类，并区分整表早报与局部原并集。
+=== END CARD ===
+```
