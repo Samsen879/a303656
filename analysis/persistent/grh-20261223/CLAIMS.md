@@ -955,3 +955,21 @@ Inputs still missing for the target: 参照余项及面板外的正偏差。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 将 (205) 付掉的模型部分从 (204) 的类内检验中移出。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-54
+Lane / sub-task / target: A / 对极大共同半指数按目标类型截顶 / N-COND
+Headline (one sentence): 给原 (185) 付 1/5000，可在每个固定素因子集合上最终只留 (212) 内的零目标。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): SUPPORT (206)–(214)。若 log₂ D 的整数部分至少 2^384 且 rad(D)≤D^.15，所有非零目标已付，剩余者必有 C>D^.84、j<3.2D^.16、两阶均 >D^.837。
+Hypotheses / conditions (verbatim): 原 (185) 的同一历史，p>2^38 惰性，D=[ord_p 9,ord_p 25]>300001，截顶价格按 SUPPORT §1。不要求 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §10，P-GRH-39、42、47，另可用 P-GRH-24 的 (101)。
+Proof location (section numbers of this report): SUPPORT.md §§1–2。
+Most fragile step: (211) 逐个短阶付一次整除高度，不能在每个轴序及长阶重新分配同一批素数的额度。截顶依赖 n≥1/5。
+Numerical checks done (what, code location, result): code/support.py 对 12615 个指数向量、30077 组形状、15164 个后缀及 50107 颗小素数核算，另列 4 个具体通过的大 D。
+What this does NOT show: 没有给单独子集的范数上界；没有排除剩下的零目标。
+Inputs still missing for the target: 留下的共同阶在真素数上的联合聚集量。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在同一检验向量下扣除这些标签，再比较校准中心。
+=== END CARD ===
