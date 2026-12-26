@@ -1679,3 +1679,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 将有效条件、原门槛的反例和定预算最优主项合并说明。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-85
+Lane / sub-task / target: A / (N)(v) / 原生整行见证的典型稀疏性 / P196 与 (N)
+Headline (one sentence): LAST 与 THIN 的典型高重覆盖即使统一任意重排每个素数块，也只有 O_v(1/log X) 比例的零线能被一颗原生素数整行见证。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): 高概率同时有 (WD1)，不假设原生 (N)。每行可换成任一 parity 与 target。另有 (WD3)，任何故意安排斜率且违反 (JZ2) 的指定参数请求表都要找到该范围的真实共同因子。
+Hypotheses / conditions (verbatim): 按 P57 或 P63 的抽表分布，v 先固定，起点未有效化。每颗支撑素数允许一个全局独立的二维块双射。整行包含所有整数 lifts。WD3 只对原始 PAIRED 零线见证。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-14–15、56–57、63、65。
+Proof location (section numbers of this report): WITNESS_DENSITY.md §§1–5。
+Most fragile step: 整行强制真实的联合阶 d|D，但不必相等。先固定方式和模数，方向独立时求上尾，再与全盖及去重事件取交。
+Numerical checks done (what, code location, result): code/witness_sparsity.py，1610 个斜率、33720 次整行判定、1451520 次块排列，另验 12 组二项尾。
+What this does NOT show: 没有对刻意选择的每张表证明 (JZ2)。不需要真覆盖逐行对应模型覆盖。
+Inputs still missing for the target: 刻意与真实支持对齐的斜率仍需区分。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 允许一行由多颗本来不足以整行见证的真实素数组合接收。
+=== END CARD ===
+```
