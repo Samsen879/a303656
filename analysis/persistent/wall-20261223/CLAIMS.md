@@ -1599,3 +1599,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 与真实最大价的反例分开，归入误判边界。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-81
+Lane / sub-task / target: A / (i)(iii) / 路径平方和与似然比 / P196 与 (N)
+Headline (one sentence): 在累计平方和 b<1 处停止，s 个低位的有效历史系数可降至 exp(√(bs)+O_b(1))。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): (SS1) 使用显式 A_s(b)，若费用 <b 必能共避；任意支撑子集均满足 (SS2)，(SS3) 给精确最大乘积。
+Hypotheses / conditions (verbatim): 固定完整块次序，b∈(0,1)，一个 parity 和所有固定 targets。b≤1/4 时未停转移是 δ=1/2 的 BBMST 核，较大的 b 允许只抽好点。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。R01/S1 (1)、(7)–(9)，P-WALL-11、75。
+Proof location (section numbers of this report): STOP_SQUARE.md §§1–2、4。
+Most fragile step: 只有未停止的旧前缀付似然比，触发停止的当轮仍计入平方和。不对存活条件归一化。
+Numerical checks done (what, code location, result): code/stop_square.py，110689 个乘积，192 棵原生树，116519 个边际格，3328 个有序项。
+What this does NOT show: 预算已换为 b，未把原价的门槛 1 照搬到所有折扣。仍有 P196 型的必要条件。
+Inputs still missing for the target: 除去相加界后的真实并集仍待解。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 对照相同预算下所有只依赖支撑数的价格。
+=== END CARD ===
+```

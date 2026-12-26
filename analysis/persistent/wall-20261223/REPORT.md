@@ -204,6 +204,8 @@ $k=1$ 时右边取 $r$。左边是每颗至多接 $k$ 行时最少要丢弃的�
 
 [INFLATION](INFLATION.md) 还给一个边界。只按数值将 $I$ 换成 $0\le F(I)\le I$，若要求对局部底数模型且**对所有逐轮参数**都充分，就必须处处 $F(I)=I$。终止比例取 $2\delta$ 使各层原价望远镜相消，可把一项安排在任意给定 $I>1$，$I=1$ 另以一束线处理。固定 C 的数值例把 $I$ 换为 $\sqrt I$ 就已出错。这些反例都容许按真实最大 fibre 定价，不说明全部取 $1/H$ 时也能如此。也没有否定依据已见实际坏集或跨标签相交位置的改进。
 
+**同一组标签若改收行价，结果相反。** [RAY_ENERGY](RAY_ENERGY.md) 在每个短本原方向上遍历所有单位标量。高度排除了零线命中，把核施于一维单位群，便得到补点的同轮相交下界 (RE1)。当 $h=g$、每颗至多用常数个补点，且是同一晚窗内的全盖时，未乘 $I,\kappa$ 的 $1/H$ 行价和至少是常数乘 $\log X/\log\log X$。上面树的补点正好属于这一类。异长轴和大非零 fibre 的损失见 (RE2)。若把这个投影下界直接改作逐方向相加的充分测试，取同一方向、标量 1 所给出的目标，便重新遇到 $D$ 的 P196 型约束。
+
 ## 4. 数值与重放命令
 
 从仓库根运行。每个脚本开头说明重放入口。除已注明的 C++17、GMP 外只需 Python 3 标准库。各组可单独执行，长计算分开运行。
@@ -224,7 +226,7 @@ for name in macro_sieve band native_gap majority endpoints critical ratio_classe
 do
     python3 -I -B -S "code/$name.py"
 done
-for name in cover model_bounds global_pair supply select_cover background twin_panel twin_directions multiple reserve high_order scaled_pool last_axis signed_height repair paired radius thin_sample trace_recover order_blind bridge haar_load haar_tree inflation haar_energy
+for name in cover model_bounds global_pair supply select_cover background twin_panel twin_directions multiple reserve high_order scaled_pool last_axis signed_height repair paired radius thin_sample trace_recover order_blind bridge haar_load haar_tree inflation haar_energy ray_energy
 do
     python3 -I -B -S "code/$name.py"
 done
@@ -246,6 +248,7 @@ done
 |准确高度的完整正反表|重取 25424041 颗原生标号的联合阶，125000 个奇阶，59189 个压缩周期；另核 513623 个小范围有序对。|[SCREEN §§3–4](SCREEN.md)、[BRIDGE §6](BRIDGE.md)|
 |何时能从计数恢复函数|612 份原生条件直方图，恢复 85800 格。另在 768 颗的小面板上，存在覆盖的断定恰需完整查明 256 颗。|[RECOVERY §3](RECOVERY.md)、[ORDER_BLIND §6](ORDER_BLIND.md)|
 |Haar 与实际历史|1061 颗真实标号上的局部底数，固定 C 取 $\sqrt I$ 费用 $<.978$ 仍全盖。十亿原生前缀 50931238 个公因子桶，另用 4540 个有序对逐轮直验。|[HAAR_TREE §1](HAAR_TREE.md)、[HAAR_LOAD §2](HAAR_LOAD.md)、[HAAR_WHOLE §3](HAAR_WHOLE.md)|
+|短方向与行价|67373 个周期有序项中，不计两轴不平衡会错 10268 项。另核 8582 个原生投影格和 507604 个同轮格。|[RAY_ENERGY §4](RAY_ENERGY.md)|
 |共同素因子|1850 个斜率有 274 对行和真实见证，其中 264 对周期严格下降。模 33 核验 54 种分配。|[PAIRED §4](PAIRED.md)|
 |最短关系|原生 85488 个纤维。模型 $257^2$ 格用 242 条零线和 4096 个点达到 (SR4)。另核 1888 项高度关系的小标号抽样。|[RADIUS §3](RADIUS.md)、[TRADEOFF §4](TRADEOFF.md)|
 |原生增量与端点|预筛取整 1718 步。六个窄段的最大一组 10270 颗光滑素数。16 颗 601 位二进制素数逐个除数核对。|[DIVISOR_INTERVAL §6](DIVISOR_INTERVAL.md)、[MAJORITY §6](MAJORITY.md)、[ENDPOINTS §4](ENDPOINTS.md)|
@@ -280,20 +283,20 @@ python3 -I -B -S code/twin_replay.py check
 
 ```text
 === RESULT CARD ===
-Claim ID: P-WALL-79
-Lane / sub-task / target: A / (i)(iii)(iv)(N) / 全部 Haar 子集筛仍误判 / P196 与 (N)
-Headline (one sentence): 同一对模型整表都过每个子集的 Haar 投影和未放大 (9)，但 (N) 真值相反。
-Claim type: NEGATIVE STRUCTURAL
-Polarity: NEGATIVE
-Exact statement(s): (HT10) 对全表所有有限子集成立。每个 parity 可共用 Haar 满足全部 (U2)，费用 ≤.255 倍投影熵。两表指定低位 trace 相同、相互只差 Z^o(1) 颗、整表满足 (FQ4)。负表任意晚有全盖，正表 (X1) 真实并集二阶 <.955。
-Hypotheses / conditions (verbatim): 局部底数，至十亿原生。四类全 targets 最大真实价，未放大版 (HT1) 中 F≡1，非插入标签甚至可收 1/H。起点未有效化。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-29–30、70、73–78。
-Proof location (section numbers of this report): HAAR_WHOLE.md §§1–4。
-Most fragile step: 补表自身用 (HT7) 另付；混合项分子必须取插入端的价；所有投影与实核按不同的正确测度分别检验。
-Numerical checks done (what, code location, result): code/haar_load.py、code/haar_tree.py、code/haar_energy.py，(HT13) 三列 .69913732、.87657790、.97035153 以内。
-What this does NOT show: 没有构造原生覆盖，未检验原生 3,5 在晚窗的实际方向；全标签取行价时也未作此断言。
-Inputs still missing for the target: 跨标签的原生共同支持仍未知。
+Claim ID: P-WALL-80
+Lane / sub-task / target: A / (iii)(N) / 同轮短方向上的单位投影 / P196 与 (N)
+Headline (one sentence): 短方向的全部单位标量迫使单窗内同阶补点的裸行价发散，解释真实最大价的作用。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): 全盖要求 (RE1)，从而 (RE2)。在 (X,2X]，原生或满足 (LQ1) 时，行价和下界为 (RE3)。h=g 的补点若每颗至多用常数个点，其未乘 I、κ 的行价和至少为常数乘 log X/log log X。P76 在同一批标签上由此区分真实最大价和行价。
+Hypotheses / conditions (verbatim): 一份固定目标，零线加指定点。2R²<D，零线 λ>R，RE3 用 log(2X)≥48。只给一窗，不假定任意跨窗盖能切成一窗。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-62、66、76，P-NTAIL-33，R01/S1 §§3–5。
+Proof location (section numbers of this report): RAY_ENERGY.md §§1–4。
+Most fragile step: 单位标量计数需在两坐标恢复真实 parity。共同低位 gcd 必须分两轴控制，异长损失 A 可能取等。
+Numerical checks done (what, code location, result): code/ray_energy.py，共 67373 个周期对、8582 个原生投影格、507604 个同轮格。RADIUS 的 257² 测试在 (RE1) 取等。
+What this does NOT show: 未断言所有 1/H 无放大判据都充分。非零目标点数大或两轴不平衡时有损失。
+Inputs still missing for the target: 逐方向相加的测试仍要求 D 跨过 P196 型门槛。
 Suggested target status: DONE
-Proposed next sub-task (at most 3 lines): 核清为何这组反例需要按真实最大价收费。
+Proposed next sub-task (at most 3 lines): 与真实最大价的反例分开，归入误判边界。
 === END CARD ===
 ```
