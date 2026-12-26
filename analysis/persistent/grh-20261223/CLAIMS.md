@@ -577,3 +577,21 @@ Inputs still missing for the target: 较低共同阶和超出曲线的部分。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用单颗方差与多陪集界替换 D/H，计更多非零目标。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-33
+Lane / sub-task / target: A / 桥段的单颗投影 / N-COND
+Headline (one sentence): 当 AB≤√M/20 时，非零目标在同轮共同阶核中最多付 1/√C 份。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): PROJECT (128),(129)，包括所有共同低位 d|r 的二阶上界。AB≤√M/100 时 C W<0.515，q|n 时 <0.265。
+Hypotheses / conditions (verbatim): p≥11 惰性，任一固定 parity、非零目标在全部低位与行上固定。Haar 点先付原 schedule C 的 inflation 后用于真实历史。无 GRH 输入。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-13、25，基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P225 (C2)、P226 投影公式。可选 P-GRH-24。
+Proof location (section numbers of this report): PROJECT.md §§1–1.4。
+Most fragile step: v/n 小时对未减中心的二阶界及真实方差取小，另支用 v/n 区间两端。不能把上界的平均值当作方差的中心。
+Numerical checks done (what, code location, result): code/low_projection.py，三档有理比较，真实 33 颗共 7905 个投影全部通过，含 13 个凸性分支。
+What this does NOT show: 对零端只有一份的界。大的非零目标指标也不保证可付 1/√C。
+Inputs still missing for the target: 中等 C 在桥段的总量及其它未付余集。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 将 C 的第一矩按两类目标分开，提前 (74) 的起点。
+=== END CARD ===
