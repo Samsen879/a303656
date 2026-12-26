@@ -1135,3 +1135,21 @@ Inputs still missing for the target: 完整偏差的算术上界。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 直接用可核验的共同阶代替更大一段的条件模拟，核对真实截断。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-64
+Lane / sub-task / target: A / 有限桥段的共同阶支撑 / N-COND
+Headline (one sentence): 300001<D≤2^20、q≤97 时，全部惰性素数只有 2758 颗，p≤866745331，不限 C。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): COMPLETE §1 表，含小表的第二实现检验。以上共同阶在 (1) 中不贡献 R_N 标签。
+Hypotheses / conditions (verbatim): 无 GRH 假设。D=[ord_p 9,ord_p 25]，q 为 D 的最大素因子，p>3 为 3 mod 4 素数。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P93 §6 饱和算法及 fibrekit。素性用整除证书。
+Proof location (section numbers of this report): COMPLETE.md §§1.1–1.2。
+Most fragile step: 惰性符号约束不得删真素数，残余试除必须一直到当前余数的平方根，漏行检验须重算 gcd。
+Numerical checks done (what, code location, result): code/complete.sh 与 code/complete.py，两张表 1190、12924 个 D，小表另核 10^5 内 391 颗。
+What this does NOT show: 不控制未列的 D，也不外推任意大 C 的重数。
+Inputs still missing for the target: 原生偏差 (220)。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 检查到 2^22 的 q≤31。
+=== END CARD ===
