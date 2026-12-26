@@ -168,6 +168,22 @@ $$
 
 本版正表的核预算只覆盖替换集合和原生 $p\le10^9$。另一版对**任意充分晚的整个尾部**给相反的 (N)，放弃与原生的稀疏差异。都未声称满足真整除或多方向的共同 gcd 检验。
 
+### 3.8 一条真实方向和一张完整覆盖之间还差什么
+
+**两条整数关系要有同一颗见证。** [PAIRED](PAIRED.md) 将覆盖分为 $c=01$ 的零线 $2b+1=s(2a)\bmod D$ 与模 $D$ 的单点。任一真实惰性素数能以一个固定 target 接下整条线，当且仅当它整除 $\gcd(5^D+1,9-25^s)$。接下单点及它的所有 lift 则等价于整除 $\gcd(9^D-1,25^D-1)$。可以用比 $D$ 更小的周期。
+
+若最小命中重数为 $r$，输入空间为 $G$，以 $\mathcal W(I)$ 记请求子表 $I$ 的不同原生见证的并，则原生 (N) 必须有
+$$
+      \max_I\big(|I|-k|\mathcal W(I)|\big)
+               \ge r-\frac{\log |G|}{-\log(1-1/k)}
+                   \qquad(k\ge2).
+$$
+$k=1$ 时右边取 $r$。左边是每颗至多接 $k$ 行时最少要丢弃的行数。分配之后，每颗在分给它的行里随机选**一次**目标。若不等式失败，则未命中点数的期望小于 1，会有真盖。对 §3.6 的反例，哪怕一颗可接约 $X^{.2v}/2$ 行，仍需有一个联合缺口至少 $r/2$。单方向的整数大小上界没有给出这个限制。
+
+**短关系半径的临界主幂。** 设最短非零关系 $e_p(i,j)=1$ 的无穷范数为 $\lambda_p$。等阶 $h=g=D_p=X^{1/2+o(1)}$ 时，如果零线都满足 $\lambda_p>R$，则它们错过半径 $R$ 内全部本原方向的单位倍数。取这些方向和标量均匀分布，行列式间距给单点概率 $\ll1/(R^2\varphi(D_p))$，先取 $2R^2<\min D_p$。因此全盖的单点数至少 $R^2 X^{1/2-o(1)}$。另一方面 (LQ1) 蕴涵 rank 2 高度，整批总人数至多 $X^{3/4+o(1)}$，所以 $R\le X^{1/8+o(1)}$。不等阶和真实多点公式见 [RADIUS (SR1)](RADIUS.md)。
+
+[RADIAL_COVER](RADIAL_COVER.md)、[TRADEOFF](TRADEOFF.md) 同时达到这两个主幂。任意 $0\le t\le1/8$，最短关系逐颗 $\ge X^{t-o(1)}$，用 $X^{1/2+2t+o(1)}$ 颗即可任意晚地全盖，仍有全表 (LQ1)。真实前缀可任给，至 $Z$ 的改动数例如可压到 $Z\exp(-\sqrt{\log Z})$。$1/8$ 只限零线加单点的请求方式。全体非零目标可能有许多点，不能照搬这个临界值。
+
 ## 4. 数值与重放命令
 
 从仓库根运行。每个脚本开头说明重放入口。除已注明的 C++17、GMP 外只需 Python 3 标准库。各组可单独执行，长计算分开运行。
@@ -188,7 +204,7 @@ for name in macro_sieve band native_gap majority endpoints critical ratio_classe
 do
     python3 -I -B -S "code/$name.py"
 done
-for name in cover model_bounds global_pair supply select_cover background twin_panel twin_directions multiple reserve high_order scaled_pool last_axis signed_height repair
+for name in cover model_bounds global_pair supply select_cover background twin_panel twin_directions multiple reserve high_order scaled_pool last_axis signed_height repair paired radius thin_sample
 do
     python3 -I -B -S "code/$name.py"
 done
@@ -207,6 +223,8 @@ done
 |提前报坏|96 棵树，16872 个未报坏父节点。另有九个及四个近等份的真实标号各 48 颗。|[EARLY §3](EARLY.md)、[THREEQUARTERS §4](THREEQUARTERS.md)|
 |首次实际命中|153710 格与 4104 个加权分布。411928 组完整目标与配置，另有 298116 个低位状态。32 棵树中 2 棵首次费用严格小于重复费用。|[RATIO §3](RATIO.md)、[PREFIX §3](PREFIX.md)、[FIRST §4](FIRST.md)|
 |符号与高度|9216 次非本原分解。另用 404 颗素数每阶段核对 6720 条不等式，加入 6079 后，释放 3631 仍超支，再释放 1879 后全部通过。|[HEADROOM §3](HEADROOM.md)、[REPAIR §4](REPAIR.md)|
+|共同素因子|1850 个斜率有 274 对行和真实见证，其中 264 对周期严格下降。模 33 核验 54 种分配。|[PAIRED §4](PAIRED.md)|
+|最短关系|原生 85488 个纤维。模型 $257^2$ 格用 242 条零线和 4096 个点达到 (SR4)。另核 1888 项高度关系的小标号抽样。|[RADIUS §3](RADIUS.md)、[TRADEOFF §4](TRADEOFF.md)|
 |原生增量与端点|预筛取整 1718 步。六个窄段的最大一组 10270 颗光滑素数。16 颗 601 位二进制素数逐个除数核对。|[DIVISOR_INTERVAL §6](DIVISOR_INTERVAL.md)、[MAJORITY §6](MAJORITY.md)、[ENDPOINTS §4](ENDPOINTS.md)|
 
 同一目录另行复算实际前缀和背景参照。
@@ -235,24 +253,24 @@ python3 -I -B -S code/twin_replay.py check
 
 ## 7. 唯一最好的下一步
 
-在原生 $3,5$ 上找一个**能检测同支撑内多个方向同时出现**的必要限制，先测试能否排除 (K7) 尚允许的高重覆盖。最具体的靶子是 [COMMON (U2)](COMMON.md) 中只取短支撑子集、异号零线和补点的共同投影预算。单独强化固定比例的大阶结论不会区分这两张表。
+在原生 $3,5$ 上先攻 [PAIRED (JZ2)](PAIRED.md) 的**共同见证亏空**。固定 (B10) 的短支撑族，把零线按 $G_0(D,s)$、补点按 $G_1(D)$ 挂到同一批真实素因子上。目标是只靠算术证明每个这种高重表必有一个行子集的见证太少。它能直接检验反例用到而 (LQ1) 漏掉的输入。单独强化固定比例的大阶结论不会区分两份同阶表。
 
 ```text
 === RESULT CARD ===
-Claim ID: P-WALL-64
-Lane / sub-task / target: A / (N) / 包括原生标号的带符号高度 / P196 与 (N)
-Headline (one sentence): 保留全部逐颗统计至固定幂误差，且通过每个原生齐次分圆整数的精确大小检验，仍能在任意晚的光滑窗内全盖。
+Claim ID: P-WALL-68
+Lane / sub-task / target: A / (N) / 短关系与高度的同时实现 / P196 与 (N)
+Headline (one sentence): 1/8 的半径与 3/4 的行数在主幂上同时能达，精确单方向高度和原生逐颗密度都可保留。
 Claim type: NEGATIVE STRUCTURAL
 Polarity: NEGATIVE
-Exact statement(s): 任给真实前缀、f=p^o(1)≥1、η→0，两张表在 Z 以下至多 Z^(8/9+o(1)) 颗与真数据不同，彼此只差 ≤Z^(.5+o(1)) 颗。全表满足 (LQ1) 所有 W,r。替换处两表都满足 (B21)。负表任意晚有 X^(.5+o(1)) 颗的全盖。正表在替换集和真前缀至 10^9 上对所有固定 targets 真实二阶 <.955。
-Hypotheses / conditions (verbatim): 局部非零剩余模型，惰性 p>3，r≥1，W≠0。负面 c=01，每颗一个固定 target。起点未有效化。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-57–58、62–63。
-Proof location (section numbers of this report): REPAIR.md §§1–4。
-Most fragile step: 先计全部候补量，再按符号从最大原生贡献者起释放。若动到 Z 以下则更大的贡献不够，必落在 (LQ4) 中。
-Numerical checks done (what, code location, result): code/repair.py，404 颗、336 向量、每阶段 6720 式。6079 加入，3631 释放不够，再释放 1879 后全部恢复。
-What this does NOT show: 没有保留整除或多方向 gcd。对含未知原生部分的整个正表未断言 (N)。
-Inputs still missing for the target: 需要能识别原生同一性或跨标号共同交叠的输入。
+Exact statement(s): 给 t∈[0,1/8] 及趋零的非增 b(Z)=Z^(−o(1))。可在原生前缀后改动到 Z ≤Z b(Z) 颗，保留全表 (LQ1)。任意晚有原 S 内面板，每颗 h=g=D=X^(.5+o(1))>√p，最短关系 ≥X^(t−o(1))，用 X^(.5+2t+o(1)) 个单点及零线以 c=01 全盖。t≤1/12 时第二表在指定部分实核二阶 <.955。
+Hypotheses / conditions (verbatim): 局部底数，起点未有效化，b 先给，负面每颗一个固定 target。正面只用替换集合与 p≤10^9 真前缀，对每份固定 targets 和四类。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-62–67，P195。
+Proof location (section numbers of this report): TRADEOFF.md §§1–4。
+Most fragile step: 小标号一次共同选取，通过概率与全部关系求和。大标号每项分开，按 T⁴<p 反求关系数；先计所有候补的加入预算。
+Numerical checks done (what, code location, result): code/thin_sample.py 在 1888 条关系上验证两类贡献者与 3192 种小标号选取。code/radius.py 验 12 档幂和 4338 颗整表。
+What this does NOT show: 1/8 是零线加单点、两阶相同近根号的主幂，不是一般多点纤维的极限。不保留整除。
+Inputs still missing for the target: 需要多方向的原生支持或约束指定目标在各投影上的共同作用。
 Suggested target status: DONE
-Proposed next sub-task (at most 3 lines): 检验是否能把分方向的高度前推到真正共同的整数约束。
+Proposed next sub-task (at most 3 lines): 把单点计算同多点原生 incidence 的差距列入报告。
 === END CARD ===
 ```
