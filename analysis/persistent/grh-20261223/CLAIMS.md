@@ -919,3 +919,21 @@ Inputs still missing for the target: (204) 中的类内偏差上界。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 让类内偏差直接连接有限面板和 (185) 的截顶权。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-52
+Lane / sub-task / target: A / 原生共同阶面板 / N-COND
+Headline (one sentence): 37≤q≤97 的受限面板含 44054970 颗真素数，原 (12) 范数 <.003825075。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): NATIVE (174) 的 (l,b,c,q₁,q₂)=(38,52,63,37,97)，(175) 三个区间见 §4。任意固定 targets、任一共同历史和有限子集。
+Hypotheses / conditions (verbatim): 原 schedule C。p≡3 mod 4 为素数，p>2^38，D=[ord_p 9,ord_p 25]<2^52，C=(p−1)/(2D)≤63，37≤P⁺(D)≤97。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–6、§10，P-GRH-39–40、42–43。
+Proof location (section numbers of this report): NATIVE.md §§1–2、4。
+Most fragile step: 对每个 D 的素因子均取至少一轴的非零差，积必须与候选互素。
+Numerical checks done (what, code location, result): code/native.cpp 枚举 389027103 个 D 和 12384622456 个候选，code/native.py 按 2^160 还原并核完整 top 列表。大于单位价的有 7506 颗。
+What this does NOT show: 不覆盖 C≥65 或 D≥2^52，也不把本面板的正偏差当全段正偏差。
+Inputs still missing for the target: 余下素数上的投影误差。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用校准中心代入同一变换。
+=== END CARD ===
