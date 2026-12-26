@@ -1639,3 +1639,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 用一个已读块先分方向，恢复全方向高度。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-83
+Lane / sub-task / target: A / (i)(iii)(N) / 非空低位和全部准确阶高度 / P196 与 (N)
+Headline (one sentence): 保留准确阶高度后，任何对数低于平方根尺度的历史价格仍能让全覆盖的同轮相加费用趋零。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): (SS9) 同时给 (SS10) 与 (SS11)。全表有 (FQ4) 的模型内，无空低位的一窗面板若只按支撑数收取 f_s，则 (SS5) 强制 liminf log(f_s)/√s ≥ √(b/f₁)。b=1 时 A^s 对 1≤A<4/3 不充分。
+Hypotheses / conditions (verbatim): 支撑均 >31，0≤f_s≤C^(s+1)，C≥2 固定，给有限面板按四类真正最大价收 (SS1)。先定批数和比例，再选 r 充分大。只对插入面板有误价，起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-09、70、76、79、81–82。
+Proof location (section numbers of this report): ONE_GATE.md §§1–5。
+Most fragile step: 在每批之内各终点标签只用自己的新块，每颗批素数指明它所属的初始方向。准确阶为 1 的分枝不能重复按所有节点付费。
+Numerical checks done (what, code location, result): code/one_gate.py，2738 组输入，23822 个阶桶，30416 条普通末端线，240 条交补救的请求。6 个几何底数、3 个独立批规模。
+What this does NOT show: 没有给出高约束模型的最佳首项常数。不能从插入面板自己的费用推出全表合并费用。
+Inputs still missing for the target: 在允许一次空低位收费的原始门槛上还须区别其真实大小。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 用同一停止路径核查门槛为 1 时的正面折扣。
+=== END CARD ===
+```
