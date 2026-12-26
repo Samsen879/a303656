@@ -289,3 +289,21 @@ Inputs still missing for the target: j<31778 及大指标未控部分的原生�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 缩小早期窗中需原生计数的集合。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-17
+Lane / sub-task / target: A / 早期桥段的短模数 / N-COND
+Headline (one sentence): 以互补平方自由约数中较小者的对数分布得到截断权总价至多 S_eta log X，eta=0.4 可取 6。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): EARLY (64)、表和 (67)，log X≥640，每个奇 n≤X，奇平方自由 d≤X^eta 上一套非负权同时支配所有 2^ω(n)，以 1/φ(d) 计价。
+Hypotheses / conditions (verbatim): 不需 GRH，仅适用于 (64) 所列 14 个 η（或放大对应支撑）。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-05、13、15 的初等和式，746e4ff051208df29c8ecaf2069cc1875ced14c8 的 EXCESS §3 阶乘估计。
+Proof location (section numbers of this report): EARLY.md §§1.1–1.3。
+Most fragile step: 每个 k 都要事先加入权，配对只保证一个较小约数，不能直接假定大量约数落在短区间中。
+Numerical checks done (what, code location, result): code/complement.py，4900 次停点和 4339 组配对、方差核验，(65)–(67) 的有理数上界全部通过。
+What this does NOT show: 不约束分裂模数高于误差分辨能力时的真实标签数。
+Inputs still missing for the target: 需要拼入 GRH 下的短模数计数，控制剩余标签。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在早期窗分零目标与非零目标，分别用 C 和 A 的分裂。
+=== END CARD ===
