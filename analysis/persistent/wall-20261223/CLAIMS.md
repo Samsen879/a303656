@@ -1539,3 +1539,43 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 合并全表 Haar 子集余量并区分 1/H 行价。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-78
+Lane / sub-task / target: A / (iii)(N) / 整表未放大 (9) 的数值上界 / P196 与 (N)
+Headline (one sentence): 按 gcd 变换完整核至十亿，再从参照中扣回旧面板损失，得到三套未放大上界。
+Claim type: FINITE COMPUTATION
+Polarity: NEUTRAL
+Exact statement(s): 25424041 颗原生惰性标号，4777856 个 top，50931238 个非空 (q,d) 桶，(HT13) 在 δ≡1/2、C、(X1) 上分别 <.700、.877、.971。
+Hypotheses / conditions (verbatim): 前缀及背景收 1/H。系数 2^56 向上，旧收据 whole10.txt、ordinary15.txt 按 P30 的字节重放，增量范数与误差按 (HT13)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-30、73，P-NTAIL-04、29–31。
+Proof location (section numbers of this report): HAAR_WHOLE.md §§2–3。
+Most fragile step: 先对大核用范数，再仅在旧块扣回下界。r=s=1 的项不能扣成 4/5。
+Numerical checks done (what, code location, result): code/haar_energy.py、code/haar_energy.cpp 三次正式筛，六段平方和整数相同。fibrekit 在一万内逐轮比对 4540 个有序对。
+What this does NOT show: (HT13) 没有给带上 inflation 后的 (9) 免费提供折扣。
+Inputs still missing for the target: 需整表同一高度、同一核和全部投影。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 拼接不同负荷。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-79
+Lane / sub-task / target: A / (i)(iii)(iv)(N) / 全部 Haar 子集筛仍误判 / P196 与 (N)
+Headline (one sentence): 同一对模型整表都过每个子集的 Haar 投影和未放大 (9)，但 (N) 真值相反。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): (HT10) 对全表所有有限子集成立。每个 parity 可共用 Haar 满足全部 (U2)，费用 ≤.255 倍投影熵。两表指定低位 trace 相同、相互只差 Z^o(1) 颗、整表满足 (FQ4)。负表任意晚有全盖，正表 (X1) 真实并集二阶 <.955。
+Hypotheses / conditions (verbatim): 局部底数，至十亿原生。四类全 targets 最大真实价，未放大版 (HT1) 中 F≡1，非插入标签甚至可收 1/H。起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-29–30、70、73–78。
+Proof location (section numbers of this report): HAAR_WHOLE.md §§1–4。
+Most fragile step: 补表自身用 (HT7) 另付；混合项分子必须取插入端的价；所有投影与实核按不同的正确测度分别检验。
+Numerical checks done (what, code location, result): code/haar_load.py、code/haar_tree.py、code/haar_energy.py，(HT13) 三列 .69913732、.87657790、.97035153 以内。
+What this does NOT show: 没有构造原生覆盖，未检验原生 3,5 在晚窗的实际方向；全标签取行价时也未作此断言。
+Inputs still missing for the target: 跨标签的原生共同支持仍未知。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 核清为何这组反例需要按真实最大价收费。
+=== END CARD ===
+```

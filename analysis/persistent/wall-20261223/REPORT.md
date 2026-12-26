@@ -19,7 +19,7 @@ $$
 $$
 $N$ 在原来的 $h\times g$ 环面上计数。各事件拉回到两轴分别取周期 lcm 的共同环面 $G_V$，Haar 均匀测度记作 $\mu$。(N) 要求对每个 $V,c,z$ 都有一个共同点避开全部事件。一个 $z_p$ 在所有行、低位和历史中不变。
 
-相对模型只把每个标号上的 $3,5$ 换成一对局部非零剩余，四类和所有 fibres、阶、terminal blocks 按同一对值取。保留真实有限域内的加法和乘法，逐颗检查行结构、零线、L3、L4、SC 和 trace 的适用性。另保留哪些全局信息见 §§3.4、3.7、3.9。原生问题还指定了在**每个**素域用同一对小整数 $3,5$。反例不满足这条，因而结论是相对障碍。
+相对模型只把每个标号上的 $3,5$ 换成一对局部非零剩余，四类和所有 fibres、阶、terminal blocks 按同一对值取。保留真实有限域内的加法和乘法，逐颗检查行结构、零线、L3、L4、SC 和 trace 的适用性。另保留哪些全局信息见 §§3.4、3.7、3.9–3.10。原生问题还指定了在**每个**素域用同一对小整数 $3,5$。反例不满足这条，因而结论是相对障碍。
 
 ### 1.2 树、核和账目
 
@@ -53,7 +53,7 @@ $b_u=(\alpha_u-\delta_u)_+/(1-\delta_u)$，其余质量给好子集，内部各�
 |P、Z 的行价|$.7735$|$.8483673350\ldots$|BLOCKED，P196 与 P-WALL-36|
 |Z 的第三幂公式|$.580125$|$.6362755013\ldots$|BLOCKED，已计 $h\ne g$|
 |Z 的平方根公式|$.63675$|$.6741836675\ldots$|BLOCKED，同上|
-|Z 的真正最大值|$w_p^c$ 衰减幂 $.7735$；$d=3$ 上 $D$ 的幂 $.7735$|前两量的相应幂 $.8483673350\ldots$|最大 incidence BLOCKED，同幂的 $H$ OPEN|
+|Z 的真正最大值|$w_p^c$ 衰减幂 $.7735$；$d=3$ 上 $D$ 的幂 $.7735$|前两量的相应幂 $.8483673350\ldots$|最大 incidence BLOCKED，同幂的 $H$ OPEN。即使过了全体未放大 (9) 也不能判 (N)，见 §3.10|
 |D 的 (D4)；行价|$.6282$；$.698$，两者含端点|$.7180408020\ldots$；$.7978231134\ldots$|BLOCKED，P-WALL-06–07|
 |D 的一般有效非零价|$H\le p^{.547}$ 的光滑例外倒数和有限，另有非零最大值二择一|细窗对应倒数和幂趋近 $.6967346701\ldots$|倒数和 BLOCKED，更强的逐窗幂 OPEN|
 |F、A 守恒价|随对应原价|随对应原价|BLOCKED，P-WALL-11。改变读序可以增加可见的交叠信息，见 P-WALL-71–72|
@@ -196,6 +196,14 @@ $k=1$ 时右边取 $r$。左边是每颗至多接 $k$ 行时最少要丢弃的�
 
 所以单序的全部单颗条件计数仍不足，哪怕是看完覆盖表才选的一份顺序。对这些有限面板，要求总是正确的逐颗答询判定必须把 $X^{1/2+o(1)}$ 量级的标号查完整。反过来，两轴都非平凡时，先第一轴与先第二轴的两套条件直方图合起来就能恢复所有输出。自适应树的两个分支可以给出这两套资料。**可变序能多看到交叠，仍不能增加一路的支撑位数。** 这是模型里的信息下界，不是对计算时间或已知原生底数的限制。
 
+### 3.10 即使保留全部同轮 pair，Haar 仍会误判
+
+[HAAR_TREE](HAAR_TREE.md) 与 [HAAR_WHOLE](HAAR_WHOLE.md) 给出另一对完整的正反表。前 $10^9$ 原生，全表通过 (FQ4)，两张表之间只差 $Z^{o(1)}$ 颗，每颗只改第一底数的 top 分量。取每颗四个 parity、全部 targets 中最大的真实价。在 (9) 中仅将所有历史因子 $I$ 换成 1，其余各项连同自项、低位公因子损失、$\kappa$ 全保留。则两表每个有限子集在 **schedule C 上均小于 $.877$，在 (X1) 上均小于 $.971$**，而且 (U2) 对全部子集同时可用 Haar，费用至多为相应投影熵的 $25.5\%$。正表的 (X1) 真实并集二阶仍 $<.955$。负表有任意晚的全盖子集，甚至可使这批覆盖标签自己的未放大 (9) 任意小。
+
+做法是把一条初始方向记录延长为一棵树。每个方向前缀分到自己的下一个素数。剩 $t$ 层时约 $2/(t+1)$ 比例的方向在这里终止，配一条零线，其余继续，末层全部终止。补点换用两个底数都是平方的进程，四类再无零线。在每轮，低位联合阶 $R$ 相同，$m$ 条终止线逐对（含自项）都取到 (9) 的单价 $1/(Rq^2)$。Haar 对此只收 $(m/q)^2/R$。层和为 $O(1/T)$，$T$ 为方向树深度；但实际每个输入都能沿自己的方向找到一条终止线或一个补点。未放大费用很小并非高度重叠所致，负表在 $1-o(1)$ 的 Haar 质量上恰好只命中一次。
+
+[INFLATION](INFLATION.md) 还给一个边界。只按数值将 $I$ 换成 $0\le F(I)\le I$，若要求对局部底数模型且**对所有逐轮参数**都充分，就必须处处 $F(I)=I$。终止比例取 $2\delta$ 使各层原价望远镜相消，可把一项安排在任意给定 $I>1$，$I=1$ 另以一束线处理。固定 C 的数值例把 $I$ 换为 $\sqrt I$ 就已出错。这些反例都容许按真实最大 fibre 定价，不说明全部取 $1/H$ 时也能如此。也没有否定依据已见实际坏集或跨标签相交位置的改进。
+
 ## 4. 数值与重放命令
 
 从仓库根运行。每个脚本开头说明重放入口。除已注明的 C++17、GMP 外只需 Python 3 标准库。各组可单独执行，长计算分开运行。
@@ -216,7 +224,7 @@ for name in macro_sieve band native_gap majority endpoints critical ratio_classe
 do
     python3 -I -B -S "code/$name.py"
 done
-for name in cover model_bounds global_pair supply select_cover background twin_panel twin_directions multiple reserve high_order scaled_pool last_axis signed_height repair paired radius thin_sample trace_recover order_blind bridge
+for name in cover model_bounds global_pair supply select_cover background twin_panel twin_directions multiple reserve high_order scaled_pool last_axis signed_height repair paired radius thin_sample trace_recover order_blind bridge haar_load haar_tree inflation haar_energy
 do
     python3 -I -B -S "code/$name.py"
 done
@@ -237,6 +245,7 @@ done
 |符号与高度|9216 次非本原分解。另用 404 颗素数每阶段核对 6720 条不等式，加入 6079 后，释放 3631 仍超支，再释放 1879 后全部通过。|[HEADROOM §3](HEADROOM.md)、[REPAIR §4](REPAIR.md)|
 |准确高度的完整正反表|重取 25424041 颗原生标号的联合阶，125000 个奇阶，59189 个压缩周期；另核 513623 个小范围有序对。|[SCREEN §§3–4](SCREEN.md)、[BRIDGE §6](BRIDGE.md)|
 |何时能从计数恢复函数|612 份原生条件直方图，恢复 85800 格。另在 768 颗的小面板上，存在覆盖的断定恰需完整查明 256 颗。|[RECOVERY §3](RECOVERY.md)、[ORDER_BLIND §6](ORDER_BLIND.md)|
+|Haar 与实际历史|1061 颗真实标号上的局部底数，固定 C 取 $\sqrt I$ 费用 $<.978$ 仍全盖。十亿原生前缀 50931238 个公因子桶，另用 4540 个有序对逐轮直验。|[HAAR_TREE §1](HAAR_TREE.md)、[HAAR_LOAD §2](HAAR_LOAD.md)、[HAAR_WHOLE §3](HAAR_WHOLE.md)|
 |共同素因子|1850 个斜率有 274 对行和真实见证，其中 264 对周期严格下降。模 33 核验 54 种分配。|[PAIRED §4](PAIRED.md)|
 |最短关系|原生 85488 个纤维。模型 $257^2$ 格用 242 条零线和 4096 个点达到 (SR4)。另核 1888 项高度关系的小标号抽样。|[RADIUS §3](RADIUS.md)、[TRADEOFF §4](TRADEOFF.md)|
 |原生增量与端点|预筛取整 1718 步。六个窄段的最大一组 10270 颗光滑素数。16 颗 601 位二进制素数逐个除数核对。|[DIVISOR_INTERVAL §6](DIVISOR_INTERVAL.md)、[MAJORITY §6](MAJORITY.md)、[ENDPOINTS §4](ENDPOINTS.md)|
@@ -255,7 +264,7 @@ python3 -I -B -S code/twin_replay.py check
 ## 5. 走不通的路线及原因
 
 1. 换非零点数公式或只提高矩数。$z=0$ 和 $b<1/3$ 的正比例子窗都能单独造成强制条件。按幂公式收费与有证据的逐素数平均必须区别。未从文献最优性作任何反推。
-2. 只靠分拆或分岔增加轮数。同一路径的数字总数不变。只靠逐点去重确能省钱，但 (U2) 仍须同时适用于全部子集，(K7) 也没有排除覆盖。
+2. 只靠分拆或分岔增加轮数。同一路径的数字总数不变。只靠逐点去重确能省钱，但 (U2) 仍须同时适用于全部子集，(K7) 也没有排除覆盖。只按 $I$ 统一打折也会失去充分性，见 §3.10。
 3. 希望由大阶分布直接得到 (N)。同一颗的全部 fibre 点数也看不到不同标号在共同环面上的方向兼容性。把一切次数的代数高度当作已给输入同样不行，见 [POWER §1](POWER.md) 的 P55 下界。
 4. 文献边界见 [SOURCES](SOURCES.md)。已核 Erdős–Murty 与 Pappalardi 两份原文。Agrawal–Pollack、Kurlberg–Pomerance、García–Voloch、Heath-Brown–Konyagin、Vyugin–Shkredov、Shkredov、Corvaja–Zannier 及 Ford 的其余定位均为 **UNVERIFIED**，不靠它们定案。没有声称已穷尽更新的进展。
 
@@ -271,20 +280,20 @@ python3 -I -B -S code/twin_replay.py check
 
 ```text
 === RESULT CARD ===
-Claim ID: P-WALL-72
-Lane / sub-task / target: A / (i)(v)(N) / 任意一份读序与按需答询 / P196 与 (N)
-Headline (one sentence): 先给同一张覆盖表，每颗事后任意保留一个未读位置，仍可用同一份查询记录得到能避开的整表。
+Claim ID: P-WALL-79
+Lane / sub-task / target: A / (i)(iii)(iv)(N) / 全部 Haar 子集筛仍误判 / P196 与 (N)
+Headline (one sentence): 同一对模型整表都过每个子集的 Haar 投影和未放大 (9)，但 (N) 真值相反。
 Claim type: NEGATIVE STRUCTURAL
 Polarity: NEGATIVE
-Exact statement(s): 存在 S 内 X^(.5+o(1)) 颗的全盖面板。完整查明不超过 X^(.5+4δ) 颗（δ 逐窗取 v/120）时，任给其余各颗缺任一位的查询，另有 (N) 真表保持全部回答、短方向同阶与整表 (FQ4)。总是正确的逐颗答询判定在这些面板需完整查明 X^(.5+o(1)) 量级的标签。
-Hypotheses / conditions (verbatim): 局部底数。查询给各模数格内所有 targets 的单颗计数，完整查明按 (RQ1)。正面全部有限输入和固定 targets，负面 c=01。整表可提前报零；指定单序的 U 本身按真实并集。存在性起点未有效化。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-56–58、63、69–71。
-Proof location (section numbers of this report): ORDER_BLIND.md §§1–6。
-Most fragile step: 每颗变动的素数和轴都可不同。所有回答共用预先选定的中段，(RQ7) 必须对它们一致。完整查明的行按实际单颗上界另算。
-Numerical checks done (what, code location, result): code/order_blind.py 试 6 种改变位置、2640 次积幂与 560 次条件检查。另验 768 颗全盖 66049 格；有限负表存在覆盖的确定性断定恰需完整查明 256 颗。
-What this does NOT show: 未给有误差随机算法或运算时间下界。不将整棵自适应树的资料当作一份固定序。
-Inputs still missing for the target: 原生算术能否以共同支持排除模型的交叠安排仍开。
+Exact statement(s): (HT10) 对全表所有有限子集成立。每个 parity 可共用 Haar 满足全部 (U2)，费用 ≤.255 倍投影熵。两表指定低位 trace 相同、相互只差 Z^o(1) 颗、整表满足 (FQ4)。负表任意晚有全盖，正表 (X1) 真实并集二阶 <.955。
+Hypotheses / conditions (verbatim): 局部底数，至十亿原生。四类全 targets 最大真实价，未放大版 (HT1) 中 F≡1，非插入标签甚至可收 1/H。起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-29–30、70、73–78。
+Proof location (section numbers of this report): HAAR_WHOLE.md §§1–4。
+Most fragile step: 补表自身用 (HT7) 另付；混合项分子必须取插入端的价；所有投影与实核按不同的正确测度分别检验。
+Numerical checks done (what, code location, result): code/haar_load.py、code/haar_tree.py、code/haar_energy.py，(HT13) 三列 .69913732、.87657790、.97035153 以内。
+What this does NOT show: 没有构造原生覆盖，未检验原生 3,5 在晚窗的实际方向；全标签取行价时也未作此断言。
+Inputs still missing for the target: 跨标签的原生共同支持仍未知。
 Suggested target status: DONE
-Proposed next sub-task (at most 3 lines): 归入读序分类，并区分整表早报与局部原并集。
+Proposed next sub-task (at most 3 lines): 核清为何这组反例需要按真实最大价收费。
 === END CARD ===
 ```
