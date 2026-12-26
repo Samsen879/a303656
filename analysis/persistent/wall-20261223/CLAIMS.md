@@ -1379,3 +1379,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 选向时另外排除太短的关系，计同时命中高尾。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-70
+Lane / sub-task / target: A / (N) / 守住准确阶高度的完整正反表 / P196 与 (N)
+Headline (one sentence): 同阶、同指定低位 trace、准确分圆大小和完整面板上的相反 (N) 可以同时保持。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 高阶对和低指数对都可在 p≤10⁹ 的原生前缀后接成完整表，分别通过所有 W,r 的 (FQ4)。每对在至多 Z^(.5+o(1)) 处不同。高阶正表满足 (X1) 二阶 <.955，负表任意晚固定目标全盖。另一对正表 C_first<.965，模型 req≤3/4 且 req₁=1/2，负表同样全盖。
+Hypotheses / conditions (verbatim): 局部底数，全表任意有限面板，正面每种 parity 每份固定 targets，负面 c=01 的固定覆盖。两对单列。比例上界按 WALL §4，密度一等号要有趋零增量基线。起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-58、61、62、69，P01 引理 1，P29–31 及列明的正表费用界。
+Proof location (section numbers of this report): BRIDGE.md §§1–6。
+Most fragile step: 两符号前缀的用量，须给每个本原方向和准确奇阶同时留出四分之一，且中段 H=D=n 只吸收一份参照。
+Numerical checks done (what, code location, result): code/bridge.py 整数验 (FQ5) 分离分数、(FQ7) 和 (FQ8) 并界，P69 全前缀，OPPOSITE §5 的二阶旧账重放。
+What this does NOT show: 未给真整除或双方向支持，不兼称与原生整表只有稀疏差异。
+Inputs still missing for the target: 原生见证能否按支持同时指派仍开。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 对单颗 trace 检查一份任意指定的读序和两种相反读序。
+=== END CARD ===
+```
