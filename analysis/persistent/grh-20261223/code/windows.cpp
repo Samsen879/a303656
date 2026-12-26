@@ -28,7 +28,13 @@ static string dec(T x) {
     do {s.push_back(char(48+x%10)); x/=10;} while(x);
     reverse(s.begin(),s.end());return s;
 }
+#ifdef APPEND_WINDOW
+constexpr int W=58,N=2,K=6;
+constexpr U MAXR=54975581388ull, MAXH=1ull<<38;
+#else
 constexpr int W=58, N=16, K=6;
+constexpr U MAXR=27487790694ull, MAXH=1ull<<37;
+#endif
 constexpr U ONE=U(1)<<W;
 constexpr I SMALL=32768;
 int origin,cut,split;
@@ -45,12 +51,16 @@ static_assert(sizeof(Raw)==16);
 struct Label {U p,q,h,g;};
 int band(U q) {return (q>3)+(q>31)+(q>97)+(q>997)+(q>9973);}
 int binof(U p) {
+#ifdef APPEND_WINDOW
+    return p>(1ull<<origin);
+#else
     int j=63-__builtin_clzll(p);
     int b=j-origin+(split&&p>4000000000ULL);
 #ifdef BRIDGE_PRICE
     if(split==2&&(p==5415470351ULL||p==8705089891ULL))b=8;
 #endif
     insist(0<=b&&b<N);return b;
+#endif
 }
 U strip(U x,U q){while(x%q==0)x/=q;return x;}
 struct Fee {
@@ -115,7 +125,7 @@ struct Inf {
     void use(I l){if(l<=31){z+=2;v*=3;}else z++;}
 };
 template<class Fn> void factor(U x,Fn fn){
-    insist(x>0&&x%2&&x<=UINT64_C(27487790694));
+    insist(x>0&&x%2&&x<=MAXR);
     if(x/2>=spf.size()){
         for(U p:primes){
             if(p*p>x||x/2<spf.size())break;
@@ -158,7 +168,7 @@ struct Row{
         j=binof(p);U t=gcd(h,g);
         a=h/t;b=g/t;H=max(h,g);m=strip(h,q);n=strip(g,q);x=gcd(m,n);
         r=(m/x)*n;f=inflation(r);
-        insist(f.z<=20&&H<(1ULL<<37));
+        insist(f.z<=20&&H<MAXH);
         T value=(T(ONE)<<f.z)/(H*f.v);
         insist(value>0&&value<UINT64_MAX);w=U(value);
     }
@@ -182,7 +192,7 @@ inline U first_weight(const Row &x,const Rate &r,U u,U v,Inf common) {
     T t;
     if(top<=(~T(0)>>W)) t=(top<<W)/bot;
     else {
-        insist(bot<(T(1)<<74));
+        insist(bot<T(MAXH)*MAXH);
         T z=top<<48;
         t=((z/bot)<<10)+(((z%bot)<<10)/bot);
     }
@@ -381,7 +391,13 @@ int main(int argc,char**argv){
     if(argc!=6&&argc!=8&&argc!=9)throw invalid_argument("blocks first_slice last_excluded threads slotbits [upper cut [prefix]]");
     int blocks=stoi(argv[1]),s=stoi(argv[2]),last=stoi(argv[3]),threads=stoi(argv[4]);
     slotbits=stoi(argv[5]);cut=16;origin=23;split=2;
+#ifdef APPEND_WINDOW
+    split=3;origin=31+__builtin_ctz(unsigned(blocks))-1;
+    insist(blocks>=2&&blocks<=256&&(blocks&(blocks-1))==0);
+    insist(threads>=1&&threads<=4&&slotbits>=17&&slotbits<=23&&(argc==6||argc==9));
+#else
     insist(blocks>=1&&blocks<=128&&threads>=1&&threads<=4&&slotbits>=17&&slotbits<=23);
+#endif
     insist(slotbits<23||threads<=3);
     rlimit lim{6840ull<<20,6840ull<<20};insist(!setrlimit(RLIMIT_AS,&lim));
     double start=now();
