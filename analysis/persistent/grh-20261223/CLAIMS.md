@@ -1441,3 +1441,21 @@ Inputs still missing for the target: 真实方向、阶和素数的联合算术�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 检验包含多素因子的大阶上能否给严格改进。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-81
+Lane / sub-task / target: A / 检验能否由联合次数和逐域估计推到 (12) / N-COND
+Headline (one sentence): 保留所有扭点多项式的次数小上界、完整投影、右半平面零极点和混合分裂估计后，实际逐行核仍可在形式表上无限超支。
+Claim type: CONDITIONAL
+Polarity: NEGATIVE (against a method)
+Exact statement(s): REPEATED §§1–6，(275)–(279) 同时成立；任意给定有界前缀后实际原核平方价 >.13F，形式表 (274) 四行均破坏。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 对真实数据选模数用 (1,1,1) 两域，筛用 (Dd,u,u)、u|D 两域，各 (255)–(256) 用 SUBFIELD §1.4 所列两族，参照用 (1,1,1) 第一域。形式信息类允许每处 3、5 同升到依赖 p 的正整数次幂，面板量词限 §1。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §3、P55 (D2)、P92、P98–99；P-GRH-08–09、58、74–80。
+Proof location (section numbers of this report): REPEATED.md §§1–7。
+Most fragile step: N_D/φ(D) 求和必须包括全部先出现的轮次。只有已固定的低位事件的概率能保留，不对不同 q 的命中并集使用下界加法。
+Numerical checks done (what, code location, result): code/repeated.sh 50 9 和 code/repeated.py，73008 颗互异素数逐个验幂、阶和投影，真实核平方价 1.1070283961，均匀核为 .5982987360，均在改动后计算。
+What this does NOT show: 未保留完整函数方程和原整数幂同余；不能证明真实 GRH 不蕴涵 T 或 (N)。没有给出覆盖。
+Inputs still missing for the target: 同时约束多轮的原生算术，例如 (274) 的一整行。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 检查 (274) 的真实候选和最适合利用原局部等式的范围。
+=== END CARD ===
