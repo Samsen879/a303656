@@ -559,3 +559,43 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 将最简的 257² 例放入摘要。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-29
+Lane / sub-task / target: A / (N) 在完整相对数据中的区分 / P196 与 (N)
+Headline (one sentence): 所有标签逐颗同阶、同全部目标点数且几乎处处接近满阶，模型版 (N) 的真值仍可相反。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 在全部真实惰性素数上有两份表，至 10^9 用原生 3,5，改变处在 p≤Z 内仅有 Z^o(1) 颗（两表彼此比较）。逐颗同 h,g、同第二底数、同每个 c,z 的点数及各完整块的 trace 多重集。每个固定方向的阶两表最终相同，每个固定 k 的幂剩余商最终与原生相同。两表均有 (O1)，对所有固定 a<1 都仅 Z^o(1) 个 min(h,g)≤p^a 的例外，按光滑位数放宽的 (W0) 晚窗尾和趋零。正表对每个有限面板、任意 c,z 的真实并集归一化二阶 <.955，负表在任意晚尾部都有同一 S 窗 c=01 的固定目标全覆盖。
+Hypotheses / conditions (verbatim): 按 MODEL §1 允许每颗有各自的一对非零底数。正表用 EXCESS (X1)，两表共用 BACKGROUND 和 TWIN 的稀疏版插入。相同的近满阶背景未指定为原生 3,5。插入窗依保护精度的起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-NTAIL-29–31、33 及 GROWTH (G15)，R01/S1 §§2–5，P-WALL-09、10、24、26、30（数值重放）。
+Proof location (section numbers of this report): OPPOSITE.md §§1–5，TWIN.md §§1–3、5。
+Most fragile step: 整份真实并集核中的背景子面板及特殊子面板都要在同一历史下估价，不能拼接独立优化的测度。
+Numerical checks done (what, code location, result): P-WALL-25、28 的同阶有限正反检验，P-WALL-30 的原始四份整数收据复算，code/background.py。巨大窗口仅核参数与缩尺情形。
+What this does NOT show: 两表同阶并不表示与真实 3,5 同阶。未证明原生 (N) 或其否定，也未证明其对原生大阶的必要性。
+Inputs still missing for the target: 需要对固定小整数底数真正敏感、能控制稀疏簇相对方向的额外输入。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 检验一种沿共同支撑比较不同素数零线方向的原生约束。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-30
+Lane / sub-task / target: A / 正侧前缀、参照与残差核对 / P196 与 (N)
+Headline (one sentence): 复算四份整数收据及有理数合计，通过正面对照所需的费用接口。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE
+Exact statement(s): P30 的 whole10、ex400、ordinary15、res1000 在原参数上全部逐字节重现。四类 (X10) 最大值 ≤.931578920450065，(X11) E 上界 16163532758915/144115188075855872，与 (O3) 合并给背景二阶 <.953。
+Hypotheses / conditions (verbatim): R01 的 refined_cap.json 小面板包络作为固定输入。EXCESS (X1)，同原整数程序。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-NTAIL-04、13、29–31、33。
+Proof location (section numbers of this report): OPPOSITE.md §§2、5。
+Most fragile step: 原表 psi 采用未归一化价格，整数桶重建历史上界时要乘新的 κ 和 inflation。
+Numerical checks done (what, code location, result): code/twin_replay.py 的 exterior、ordinary、excess、check 四条全部通过，逐份摘要见 §5。
+What this does NOT show: 仅为同代码重放和合计，未独立重写全部旧计算或给出后续原生算术。
+Inputs still missing for the target: 无，重放完成。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 作为 P-WALL-29 的有限接口。
+=== END CARD ===
+```
