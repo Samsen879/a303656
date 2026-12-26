@@ -41,3 +41,6 @@
 - 12-26 14:01:52　Lean 单文件核验 `Conditional.lean` 通过。
 - 12-26 14:02:23　Lean 单文件核验 `Conditional.lean` 通过。
 - 14:02　用有限群平移和核的满射参数化证明共同商上两次计数相等，并验证三个候选上界的最小值。兼容性与满射条件将在具体 CRT 乘积上逐条构造。
+- 12-26 14:03:49　Lean 单文件核验 `Moment.lean` 通过。
+- 12-26 14:04:17　Lean 单文件核验 `Moment.lean` 通过。
+- 14:04　AC.square_decomp 严格用 R.erase p 分离有序交叉项，AC.second_le_phi 和 AC.phi_le_psi 与独立子族版 AC.union_second 通过。依赖集合使用 J p ∪ J q。
