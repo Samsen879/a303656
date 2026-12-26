@@ -973,3 +973,21 @@ Inputs still missing for the target: 留下的共同阶在真素数上的联合�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 在同一检验向量下扣除这些标签，再比较校准中心。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-55
+Lane / sub-task / target: A / 已付类型和逐轮额度 / N-COND
+Headline (one sentence): (185) 的目标筛除共用 .001642，另有可逐组扣除、总范数小于 .007297677 的增长参照。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): ALLOWANCE (215)–(217)。同一固定 parity 与同一全体历史，n≥1/5 时只对 p>2^38、D>300001 用 §1 的逐类型删除。对所有 t≥0，扣除 T(F°) 的内积最多按 §2 的各组 f_G|t|_G 付回。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 各个三元组按 ALLOWANCE §1.1 列表，§2 只要第一族 (1,1,1)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §10，P-GRH-14、19、23、24、30、35、36、44、45、47、54。
+Proof location (section numbers of this report): ALLOWANCE.md §§1–2。
+Most fragile step: (216) 中 V 的下界仅代入单调递减的整体，不能直接代入分子；同一 (51) 只取已付类型的并集。
+Numerical checks done (what, code location, result): code/allowance.py 核 985 档 (216)、1152 窗的 .001052309 及 23 组份额。两单项全范数上界分别 .006565214 和 .001054706。
+What this does NOT show: .007297677 不是全部未付标签的范数。参照超出的部分须另付。
+Inputs still missing for the target: 相对于校准主项和增长参照的剩余价格。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 固定一个有理检验族，写出以类内偏差为唯一额外假设的界。
+=== END CARD ===
