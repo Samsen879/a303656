@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 164 个主定理条目，连同实例共检查 233 个不同声明。
+共 170 个主定理条目，连同实例共检查 243 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -2496,6 +2496,104 @@ AC.Small.three_first : AC.Local.badFraction3 1 1 0 = 0 ∧
 ```
 
 共用前文实例 `AC.Small.three_deep`。
+
+## F7 · `AC.Local.f_congr`
+
+```text
+#print axioms AC.Local.f_congr
+'AC.Local.f_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 的 50 与 −70 得到同一个 profile 值。
+
+[`AC.Small.witness120`](A303656lean/ModelExample.lean#L45)
+
+```text
+AC.Small.witness120 : AC.Local.f 120 50 = Real.pi * (7 / 15) ∧
+  AC.Local.f 120 (-70) = AC.Local.f 120 50 ∧
+    ∃ x y, ∀ p ∈ Nat.primeFactors 120, 0 < AC.Local.factor p ((Nat.factorization 120) p) 50 x y
+#print axioms AC.Small.witness120
+'AC.Small.witness120' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.Local.summand_mul`
+
+```text
+#print axioms AC.Local.summand_mul
+'AC.Local.summand_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 按 8、3、5 分解后计算得到 7π/15，周期为 4、2。
+
+共用前文实例 `AC.Small.witness120`。
+
+[`AC.Small.periods120`](A303656lean/Profile120.lean#L22)
+
+```text
+AC.Small.periods120 : AC.Local.axis 120 3 = 4 ∧ AC.Local.axis 120 5 = 2
+#print axioms AC.Small.periods120
+'AC.Small.periods120' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.Local.f_pos_iff`
+
+```text
+#print axioms AC.Local.f_pos_iff
+'AC.Local.f_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+q=120、A=50 的值和共同见证，以及所有整数 A 的正性。
+
+共用前文实例 `AC.Small.witness120`。
+
+[`AC.Small.positive120`](A303656lean/ModelExample.lean#L39)
+
+```text
+AC.Small.positive120 : ∀ (A : ℤ), 0 < AC.Local.f 120 A
+#print axioms AC.Small.positive120
+'AC.Small.positive120' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.Local.LP_iff`
+
+```text
+#print axioms AC.Local.LP_iff
+'AC.Local.LP_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+q=120 的全部整数目标均为正。
+
+共用前文实例 `AC.Small.positive120`。
+
+## F7 · `AC.Small.minimum120`
+
+```text
+#print axioms AC.Small.minimum120
+'AC.Small.minimum120' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+50 是取等余数，f=7π/15。
+
+共用前文实例 `AC.Small.witness120`。
+
+## F7 · `AC.Small.moments120`
+
+```text
+#print axioms AC.Small.moments120
+'AC.Small.moments120' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+全部 120 个计数之和与平方和分别为 14400、1926000。
+
+[`AC.Small.raw120`](A303656lean/ModelExample.lean#L15)
+
+```text
+AC.Small.raw120 : (∀ (x : ZMod 120),
+    56 ≤ AC.Small.num120 ↑x.val ∧ (AC.Small.num120 ↑x.val = 56 ↔ x.val ∈ {50, 70, 80, 100})) ∧
+  ∑ x, AC.Small.num120 ↑x.val = 14400 ∧ ∑ x, AC.Small.num120 ↑x.val ^ 2 = 1926000
+#print axioms AC.Small.raw120
+'AC.Small.raw120' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
 
 ## F4 · fibrekit 逐项核对
 

@@ -236,3 +236,14 @@
 - 12-26 16:17:06　Lean 单文件核验 `ThreeProportion.lean` 通过。
 - 12-26 16:17:37　Lean 单文件核验 `ThreeExample.lean` 通过。
 - 16:18　F7 的 3 处完整条件和实例通过。模 81 的坏比例 20/27 且平均质量 1/3。审计 164 条、233 个声明。
+- 12-26 16:19:21　Lean 单文件核验 `Profile.lean` 通过。
+- 12-26 16:19:31　Lean 单文件核验 `Profile.lean` 通过。
+- 12-26 16:20:35　Lean 单文件核验 `ProfileProduct.lean` 未通过（2 处），L14:71: error: unsolved goals。
+- 12-26 16:20:44　Lean 单文件核验 `ProfileProduct.lean` 通过。
+- 12-26 16:21:13　Lean 单文件核验 `ProfileAverage.lean` 通过。
+- 12-26 16:21:55　Lean 单文件核验 `Profile120.lean` 未通过（3 处），L61:4: error: No goals to be solved。
+- 12-26 16:22:09　Lean 单文件核验 `Profile120.lean` 通过。
+- 12-26 16:22:57　Lean 单文件核验 `ModelExample.lean` 通过。
+- 16:23　ModelExample 单文件通过，合并构建发现 AC.Small.count3 与 CellExample 同名，改名 normCount3、normCount5 后重建。
+- 16:24　StepPeriod 单文件预检退出码 0。
+- 16:24　F7 完成 profile 定义与 q=120 的 120 个余数核验。合并修复后构建通过，增量审计共 170 条、243 个声明。

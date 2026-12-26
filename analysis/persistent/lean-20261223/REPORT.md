@@ -1,4 +1,4 @@
-F1–F6 已完成，F7 已完成 L2 在 2、3 处的条件、质量公式及惰性素数的点态判据。
+F1–F6 已完成，F7 已核验 L2 的局部条件、真实 f_q 和 q=120 的完整数值表。
 
 ## 已形式化的定理
 
@@ -47,6 +47,8 @@ F1–F6 已完成，F7 已完成 L2 在 2、3 处的条件、质量公式及惰�
 |`AC.Local.L2_two`、`AC.Local.L2_two_low`、`AC.Local.two_pattern`、`AC.Local.choose_two`、`AC.Local.support2_cylinder`|R4 L11、L13，ACP REPORT L49|
 |`AC.Local.beta_unit`、`AC.Local.beta_split`、`AC.Local.beta_inert`、`AC.Local.bad_fibre`|R4 L9、L13，ACP model.py L36–48|
 |`AC.Local.period25_three`、`AC.Local.mass3_eq`、`AC.Local.L2_three_safe`、`AC.Local.three_point`、`AC.Local.L2_three`|R4 L11，ACP REPORT L50|
+|`AC.Local.f_congr`、`AC.Local.summand_mul`、`AC.Local.f_pos_iff`、`AC.Local.LP_iff`|ACP model.py L4–7、L59–99，DOSSIER L46–48|
+|`AC.Small.minimum120`、`AC.Small.moments120`|ACP REPORT L70，核验最小值 7/15、四个取等余数、均值 1 和二阶矩 107/96|
 
 ## FINDINGS
 
@@ -64,4 +66,4 @@ F1–F6 已完成，F7 已完成 L2 在 2、3 处的条件、质量公式及惰�
 
 ## 唯一最好的下一步
 
-从 eventual powers、精确周期和两平方解数的乘积均值构造 f_q，证明正性等价于同一对指数同时存活。
+用指数平移的周期平均证明 R4 L12 的同目标精确截断与正性截断。

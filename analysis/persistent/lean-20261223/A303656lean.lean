@@ -99,3 +99,8 @@ public import A303656lean.ThreeMass
 public import A303656lean.ThreePoint
 public import A303656lean.ThreeProportion
 public import A303656lean.ThreeExample
+public import A303656lean.Profile
+public import A303656lean.ProfileProduct
+public import A303656lean.ProfileAverage
+public import A303656lean.Profile120
+public import A303656lean.ModelExample

@@ -2085,5 +2085,86 @@
       "Small.three_deep"
     ],
     "test": "k=1 时坏比例为零，k=4 为 20/27。两者质量都是 1/3。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.f_congr",
+    "refs": [
+      "P:46-48",
+      "M:4-7",
+      "M:83-99"
+    ],
+    "comparison": "等价的代表元无关性。f 使用整数 A 表达，投影到各 p^k 后再计算。h 是 A 与 B 在 ZMod q 相等。",
+    "examples": [
+      "Small.witness120"
+    ],
+    "test": "模 120 的 50 与 −70 得到同一个 profile 值。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.summand_mul",
+    "refs": [
+      "M:6-7",
+      "M:83-99"
+    ],
+    "comparison": "精确重写互素模数下的逐点局部因子乘积。两边使用同一对指数，没有分离相关的期望。",
+    "examples": [
+      "Small.witness120",
+      "Small.periods120"
+    ],
+    "test": "模 120 按 8、3、5 分解后计算得到 7π/15，周期为 4、2。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.f_pos_iff",
+    "refs": [
+      "M:4-7",
+      "M:59-80",
+      "M:83-99",
+      "R:13-13"
+    ],
+    "comparison": "正性等价。真实 f 是 π 乘以两个 lcm 周期上的有序两平方解密度乘积的均值。零掉 p 整除底数的项指 T 而非 β，含指数零。右侧要求同一对非负指数逐 prime 存活，由周期性可回到有限范围。",
+    "examples": [
+      "Small.witness120",
+      "Small.positive120"
+    ],
+    "test": "q=120、A=50 的值和共同见证，以及所有整数 A 的正性。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.LP_iff",
+    "refs": [
+      "P:46-48"
+    ],
+    "comparison": "等价。LP 对正模数和 ZMod q 量化，等价的整数表述方便在不同精度沿用同一 A。",
+    "examples": [
+      "Small.positive120"
+    ],
+    "test": "q=120 的全部整数目标均为正。"
+  },
+  {
+    "goal": "F7",
+    "name": "Small.minimum120",
+    "refs": [
+      "A:70-70",
+      "M:83-99"
+    ],
+    "comparison": "等价。核验模型的整个最小值及取等集合。raw120 仅通过内核约化有限和求值，F120 将其连接到原始定义。",
+    "examples": [
+      "Small.witness120"
+    ],
+    "test": "50 是取等余数，f=7π/15。"
+  },
+  {
+    "goal": "F7",
+    "name": "Small.moments120",
+    "refs": [
+      "A:70-70"
+    ],
+    "comparison": "等价。期望按 ZMod 120 均匀平均，二阶矩对 F 求平方。",
+    "examples": [
+      "Small.raw120"
+    ],
+    "test": "全部 120 个计数之和与平方和分别为 14400、1926000。"
   }
 ]

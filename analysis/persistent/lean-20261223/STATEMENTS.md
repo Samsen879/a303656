@@ -6342,3 +6342,286 @@ theorem L2_three {k : ℕ} (hk : 1 ≤ k) {A : ℤ} {j : Fin 2} (h : Matches A j
 等价。给出匹配中心、坏点、坏比例及条件质量。badFraction3 直接平均失败指示函数。非负整数幂 (1/9)^(k/2) 等于 9 的负 floor(k/2) 次幂。证明先按精确赋值分割互斥圆柱，再求有限几何和。
 
 实例见 `AC.Small.three_first`、`AC.Small.three_deep`。
+
+## F7 · `AC.Local.f_congr`
+
+[`A303656lean/Profile.lean` L71](A303656lean/Profile.lean#L71)
+
+```lean
+theorem f_congr {q : ℕ} {A B : ℤ} (h : (A : ZMod q) = B) :
+    f q A = f q B
+```
+
+```text
+@AC.Local.f_congr : ∀ {q : ℕ} {A B : ℤ}, ↑A = ↑B → AC.Local.f q A = AC.Local.f q B
+```
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L46–48](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L46-L48)
+
+~~~~text
+Notation: `f_q` is the eventual-power local density profile at level `q`, and
+`f_∞` its profinite limit. LP means `f_q(a) > 0` for every `q` and every
+`a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py` L4–7](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py#L4-L7)
+
+~~~~text
+  beta_{p^k}(y) = #{(u,v) mod p^k : u^2+v^2 = y} / p^k            (mean 1)
+  T_b(alpha)_p  = b^alpha (p != b),  0 (p == b)                    (eventual powers)
+  F_q(a)        = E_{(alpha,beta)} prod_{p^k || q} beta_{p^k}(a - T_b1(alpha) - T_b2(beta)),
+  f_q(a)        = pi * F_q(a).
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py` L83–99](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py#L83-L99)
+
+~~~~text
+def F_q(q, a, b1=3, b2=5):
+    """Exact F_q(a) = f_q(a)/pi as a Fraction."""
+    N1, N2, res = s_residues(q, b1, b2)
+    tabs = {pk: beta_table(pk) for pk in res}
+    tot = 0
+    den = 1
+    for pk in res:
+        den *= pk
+    for al in range(N1):
+        for be in range(N2):
+            prod = 1
+            for pk, (t1, t2) in res.items():
+                prod *= tabs[pk][(a - t1[al] - t2[be]) % pk]
+                if prod == 0:
+                    break
+            tot += prod
+    return Fraction(tot, den * N1 * N2)
+~~~~
+
+等价的代表元无关性。f 使用整数 A 表达，投影到各 p^k 后再计算。h 是 A 与 B 在 ZMod q 相等。
+
+实例见 `AC.Small.witness120`。
+
+## F7 · `AC.Local.summand_mul`
+
+[`A303656lean/ProfileProduct.lean` L43](A303656lean/ProfileProduct.lean#L43)
+
+```lean
+theorem summand_mul (hu : u ≠ 0) (hv : v ≠ 0) (hc : Nat.Coprime u v) (A : ℤ) (x y : ℕ) :
+    summand (u*v) A x y = summand u A x y * summand v A x y
+```
+
+```text
+@AC.Local.summand_mul : ∀ {u v : ℕ},
+  u ≠ 0 →
+    v ≠ 0 →
+      u.Coprime v →
+        ∀ (A : ℤ) (x y : ℕ), AC.Local.summand (u * v) A x y = AC.Local.summand u A x y * AC.Local.summand v A x y
+```
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py` L6–7](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py#L6-L7)
+
+~~~~text
+  F_q(a)        = E_{(alpha,beta)} prod_{p^k || q} beta_{p^k}(a - T_b1(alpha) - T_b2(beta)),
+  f_q(a)        = pi * F_q(a).
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py` L83–99](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py#L83-L99)
+
+~~~~text
+def F_q(q, a, b1=3, b2=5):
+    """Exact F_q(a) = f_q(a)/pi as a Fraction."""
+    N1, N2, res = s_residues(q, b1, b2)
+    tabs = {pk: beta_table(pk) for pk in res}
+    tot = 0
+    den = 1
+    for pk in res:
+        den *= pk
+    for al in range(N1):
+        for be in range(N2):
+            prod = 1
+            for pk, (t1, t2) in res.items():
+                prod *= tabs[pk][(a - t1[al] - t2[be]) % pk]
+                if prod == 0:
+                    break
+            tot += prod
+    return Fraction(tot, den * N1 * N2)
+~~~~
+
+精确重写互素模数下的逐点局部因子乘积。两边使用同一对指数，没有分离相关的期望。
+
+实例见 `AC.Small.witness120`、`AC.Small.periods120`。
+
+## F7 · `AC.Local.f_pos_iff`
+
+[`A303656lean/Profile.lean` L112](A303656lean/Profile.lean#L112)
+
+```lean
+theorem f_pos_iff (q : ℕ) (A : ℤ) :
+    0 < f q A ↔ ∃ x y : ℕ, ∀ p ∈ q.primeFactors, 0 < factor p (q.factorization p) A x y
+```
+
+```text
+AC.Local.f_pos_iff : ∀ (q : ℕ) (A : ℤ),
+  0 < AC.Local.f q A ↔ ∃ x y, ∀ p ∈ q.primeFactors, 0 < AC.Local.factor p (q.factorization p) A x y
+```
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py` L4–7](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py#L4-L7)
+
+~~~~text
+  beta_{p^k}(y) = #{(u,v) mod p^k : u^2+v^2 = y} / p^k            (mean 1)
+  T_b(alpha)_p  = b^alpha (p != b),  0 (p == b)                    (eventual powers)
+  F_q(a)        = E_{(alpha,beta)} prod_{p^k || q} beta_{p^k}(a - T_b1(alpha) - T_b2(beta)),
+  f_q(a)        = pi * F_q(a).
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py` L59–80](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py#L59-L80)
+
+~~~~text
+def exponent_moduli(q, b1=3, b2=5):
+    """Periods N1, N2 of the eventual sequences T_b1, T_b2 modulo q."""
+    N1 = N2 = 1
+    for p, k in factorint(q).items():
+        pk = p ** k
+        if p != b1 and gcd(b1, p) == 1:
+            N1 = lcm(N1, order_mod(b1, pk))
+        if p != b2 and gcd(b2, p) == 1:
+            N2 = lcm(N2, order_mod(b2, pk))
+    return N1, N2
+
+
+def s_residues(q, b1=3, b2=5):
+    """Dict pk -> (list over alpha of T_b1 mod pk, list over beta of T_b2 mod pk)."""
+    N1, N2 = exponent_moduli(q, b1, b2)
+    out = {}
+    for p, k in factorint(q).items():
+        pk = p ** k
+        t1 = [0] * N1 if b1 % p == 0 else [pow(b1, al, pk) for al in range(N1)]
+        t2 = [0] * N2 if b2 % p == 0 else [pow(b2, be, pk) for be in range(N2)]
+        out[pk] = (t1, t2)
+    return N1, N2, out
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py` L83–99](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py#L83-L99)
+
+~~~~text
+def F_q(q, a, b1=3, b2=5):
+    """Exact F_q(a) = f_q(a)/pi as a Fraction."""
+    N1, N2, res = s_residues(q, b1, b2)
+    tabs = {pk: beta_table(pk) for pk in res}
+    tot = 0
+    den = 1
+    for pk in res:
+        den *= pk
+    for al in range(N1):
+        for be in range(N2):
+            prod = 1
+            for pk, (t1, t2) in res.items():
+                prod *= tabs[pk][(a - t1[al] - t2[be]) % pk]
+                if prod == 0:
+                    break
+            tot += prod
+    return Fraction(tot, den * N1 * N2)
+~~~~
+
+[`analysis/wave3/R4/card.md` L13–13](../../../analysis/wave3/R4/card.md#L13-L13)
+
+~~~~text
+| **P1 · ACCEPT 正向及有条件逆向** | 真实 \(f_q(A)=0\) 强制至少一个完整 parity class 被普通 fibres 覆盖。取 \(T=\{p>3:p\equiv3\bmod4,\ p^2\mid q\}\)，每个 target 固定为 \(A\bmod p\)。选择在 3 处整条安全的 \(\beta\)-parity，再选在 2 处有正支撑的 class。若有共同 ACP avoider，其奇数周期数据可与 \(2\)-primary 好相位经 CRT 拼成**同一对指数**，从而 \(f_q(A)>0\)。故 \((N)\Rightarrow\mathrm{LP}\) 无需 H1/H2。反向已证条件要求**同一组 targets 覆盖同一 \(\alpha\)-parity 的两个 classes**；模 4 选行并逐 prime 选坏 lift，得到 pretend zero。 |
+~~~~
+
+正性等价。真实 f 是 π 乘以两个 lcm 周期上的有序两平方解密度乘积的均值。零掉 p 整除底数的项指 T 而非 β，含指数零。右侧要求同一对非负指数逐 prime 存活，由周期性可回到有限范围。
+
+实例见 `AC.Small.witness120`、`AC.Small.positive120`。
+
+## F7 · `AC.Local.LP_iff`
+
+[`A303656lean/Profile.lean` L84](A303656lean/Profile.lean#L84)
+
+```lean
+theorem LP_iff : LP ↔ ∀ q : ℕ, 0 < q → ∀ A : ℤ, 0 < f q A
+```
+
+```text
+AC.Local.LP_iff : AC.Local.LP ↔ ∀ (q : ℕ), 0 < q → ∀ (A : ℤ), 0 < AC.Local.f q A
+```
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L46–48](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L46-L48)
+
+~~~~text
+Notation: `f_q` is the eventual-power local density profile at level `q`, and
+`f_∞` its profinite limit. LP means `f_q(a) > 0` for every `q` and every
+`a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
+~~~~
+
+等价。LP 对正模数和 ZMod q 量化，等价的整数表述方便在不同精度沿用同一 A。
+
+实例见 `AC.Small.positive120`。
+
+## F7 · `AC.Small.minimum120`
+
+[`A303656lean/ModelExample.lean` L22](A303656lean/ModelExample.lean#L22)
+
+```lean
+theorem minimum120 (x : ZMod 120) :
+    7/15 ≤ F 120 x.val ∧ (F 120 x.val = 7/15 ↔ x.val ∈ ({50,70,80,100} : Finset ℕ))
+```
+
+```text
+AC.Small.minimum120 : ∀ (x : ZMod 120),
+  7 / 15 ≤ AC.Local.F 120 ↑x.val ∧ (AC.Local.F 120 ↑x.val = 7 / 15 ↔ x.val ∈ {50, 70, 80, 100})
+```
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L70–70](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L70-L70)
+
+~~~~text
+| V1 | 复现 A2 audit：`q = 120` 时 `min F = 7/15`，恰在 `50, 70, 80, 100`；`E F = 1`，`E F² = 107/96` |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py` L83–99](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py#L83-L99)
+
+~~~~text
+def F_q(q, a, b1=3, b2=5):
+    """Exact F_q(a) = f_q(a)/pi as a Fraction."""
+    N1, N2, res = s_residues(q, b1, b2)
+    tabs = {pk: beta_table(pk) for pk in res}
+    tot = 0
+    den = 1
+    for pk in res:
+        den *= pk
+    for al in range(N1):
+        for be in range(N2):
+            prod = 1
+            for pk, (t1, t2) in res.items():
+                prod *= tabs[pk][(a - t1[al] - t2[be]) % pk]
+                if prod == 0:
+                    break
+            tot += prod
+    return Fraction(tot, den * N1 * N2)
+~~~~
+
+等价。核验模型的整个最小值及取等集合。raw120 仅通过内核约化有限和求值，F120 将其连接到原始定义。
+
+实例见 `AC.Small.witness120`。
+
+## F7 · `AC.Small.moments120`
+
+[`A303656lean/ModelExample.lean` L32](A303656lean/ModelExample.lean#L32)
+
+```lean
+theorem moments120 :
+    avg (fun x : ZMod 120 => F 120 x.val) = 1 ∧
+    avg (fun x : ZMod 120 => (F 120 x.val)^2) = 107/96
+```
+
+```text
+AC.Small.moments120 : (AC.avg fun x => AC.Local.F 120 ↑x.val) = 1 ∧
+  (AC.avg fun x => AC.Local.F 120 ↑x.val ^ 2) = 107 / 96
+```
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L70–70](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L70-L70)
+
+~~~~text
+| V1 | 复现 A2 audit：`q = 120` 时 `min F = 7/15`，恰在 `50, 70, 80, 100`；`E F = 1`，`E F² = 107/96` |
+~~~~
+
+等价。期望按 ZMod 120 均匀平均，二阶矩对 F 求平方。
+
+实例见 `AC.Small.raw120`。
