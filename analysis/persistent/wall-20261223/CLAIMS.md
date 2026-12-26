@@ -319,3 +319,43 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 核对实际核能否翻译为共同的最大概率界。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-17
+Lane / sub-task / target: A / 实际核、分数和共同测度 / P196 与 (N)
+Headline (one sentence): 任意整批自适应树的避点保证能同时压低一份共同测度的全部最大概率，并显式限制其熵。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): 实际核在 E 上每路至多 R 个触及节点，E 相关避开质量≥c*>0，触及节点 α^j 之和的 P 期望为 B 时，负对数 Haar 避开率≤−log c*+min(R log2,2 log2 R^(1−1/j)(B/c*)^(1/j))。若所有 z 都有上界 M，则存在一个 ν 使 KL(ν||μ)+Σ max_z ν(F_p(z))≤M。
+Hypotheses / conditions (verbatim): 有限独立坐标，WALL §3 实核，先选批后读值，触及节点按全坏集收费。共同测度只在给定面板和 parity 上，对全部固定目标的保证必须统一。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P60 (U1)–(U3)，P138 §3，R01/S1 §3，P-WALL-15。
+Proof location (section numbers of this report): INFORMATION.md §§1–2、4。
+Most fragile step: 投影密度要逐步换核，Gibbs 测度在所有目标上共用但与 Haar 不同。
+Numerical checks done (what, code location, result): code/information.py 核 144 个投影，23、67 的 θ=log(4/3) 精确 Gibbs 最优值，Z=1849/1936。
+What this does NOT show: 该 ν 不能免费换回 Haar，不排除 Proposition H。纯正部与 (N) 只给较弱的轮数界。
+Inputs still missing for the target: 把低位压低或高位集中连接到真实算术。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 在条件高位上定量检验相交的必要程度。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-18
+Lane / sub-task / target: A / 任意合批与高位支撑 / P196 与 (N)
+Headline (one sentence): 真实二阶核若允许正比例小联合阶，必须在同一低位测度下强烈压低命中或出现高位相交对集中。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): 在 (I3) 下，σ=ν低×Haar高，每颗读至多 k 个高块，T 为 σ 期望命中，J 为高位相交的有序异标签对共命中和。T²≤kM(T+J)/(1−exp(−k)) 对所有固定 targets 同时成立。在 .399 窗 d=3 的正比例 D≤p^(.8005−η) 子集上，真实二阶统一余量蕴涵 (I6) 的压低或 (I7) 的 X^.0505/√log X 比值增益。
+Hypotheses / conditions (verbatim): I3 的全部前提。用于子窗时 c=10、全零目标、实际二阶预算≤b<1，ρ、η>0 固定，高块为 q>(2X)^.25 的完整两轴块。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-02、13、17。自界熵计算在本报告内证明。
+Proof location (section numbers of this report): INFORMATION.md §§3–4。
+Most fragile step: 同一投影测度下对命中集合取最大不交子集。支撑相交是按素数高块，不按树的批次。
+Numerical checks done (what, code location, result): code/information.py 以 7900 个固定低位条件检验最大不交数、组合式和两个熵不等式，含空支撑。
+What this does NOT show: 未证 (I6)(a) 不可能。J 是 σ 下的量，不能把结论写作真实 Haar 单对普遍的大相关。
+Inputs still missing for the target: 需要排除稀疏真实面板上的低成本压低或高度集中。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 确认能否在保留更多原生信息时仍有同窗相对覆盖。
+=== END CARD ===
+```
