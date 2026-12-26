@@ -1369,3 +1369,39 @@ Inputs still missing for the target: 结合真实全局恒等式的同轮联合�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 检查 (249) 若再给全部次数上界还有哪些缺口，区别原历史与截顶上界。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-77
+Lane / sub-task / target: A / 在同一轮按方向计零目标并集 / N-COND
+Headline (one sentence): 给定单块密度上界后，逆序分数上尾平均给加权零线并集的最优上界，投影重数给近线性的替代。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): RAYCAP (262)–(265)，完整顺序和任意固定 parity，允许两轴不等和非原始坐标。
+Hypotheses / conditions (verbatim): 原 schedule C，低位每块的条件密度不超过 I(ℓ)，本轮取 Haar；同一有限面板，所有 targets 固定。无 GRH 输入。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、P26 (L1)、P321 (A1)，P-GRH-47。
+Proof location (section numbers of this report): RAYCAP.md §§1–2、4。
+Most fragile step: (263) 必须先在整块的实际深度约去公因子；只对各单块密度约束的放宽类证明最优。
+Numerical checks done (what, code location, result): code/raycap.py，63 个尾概率表，220 个投影最大值，112 个实际历史，28 组直接整环面和方向树相同。
+What this does NOT show: 该最坏核不必由原 targets 实现，不能仅凭某个放宽价格高推出原价高。
+Inputs still missing for the target: 把此价格同时用于零和非零标签的证明。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 给候选保留单独的最小非零费用，接入投影超额。
+=== END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-78
+Lane / sub-task / target: A / 方向和非零上界接入有限归约 / N-COND
+Headline (one sentence): 同参数 (249) 蕴涵更宽的 (267)，后者在指定 GRH 下已足以推出原 (12)。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): RAYCAP (266)–(268)，G 或 U 的整行，验每个 n≥38 的有限有理检验。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 (121) 用 (1,1,1) 的第一域，G 版另在 (215) 用 ALLOWANCE §1.1 各行。归约还要求 (267) 的一整行，未证。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §10，P-GRH-47、54–55、65–66、68、71、74、77。
+Proof location (section numbers of this report): RAYCAP.md §§3–4。
+Most fragile step: 单个命中点可以在三个份额间分开；同一点多个零标签共享最大值，非零标签的份额仍要另付一次。
+Numerical checks done (what, code location, result): code/raycap.py 的真实 112 次比较，价格常数与 CLIP 表相同；两处网格向下取整只增加一次和。
+What this does NOT show: 未给出全部真实阶上的 (267)。
+Inputs still missing for the target: 任一组 (267) 的全截断上界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在多素因子共同阶上检验 (249) 和 (267) 的差距。
+=== END CARD ===
