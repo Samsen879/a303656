@@ -433,3 +433,21 @@ Inputs still missing for the target: 大指数费用和更早的桥段。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 降低远端起点，量化能让 (101) 仍然有效的 inflation 成本。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-25
+Lane / sub-task / target: A / 原 (12) 的非零目标 / N-COND
+Headline (one sentence): 在共同低位的 Haar 积分中分离均值和协方差，可由三个逐共同阶的非负和控制整个非零目标价格。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): CENTER (104)–(106) 对所有有限非零目标子面板、原历史成立，包括自项、不等阶和任意窗口交叉。
+Hypotheses / conditions (verbatim): 惰性素数，固定 parity，每个目标固定且非零。集合外标签不作这项限制。原 schedule C，无 GRH 输入。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P140 (L3)、PINNED (R2)、D-CRIT (4)，P-GRH-13 §1.3，(104) 的可选整面值用 P-GRH-24 §1.1 的无条件部分。
+Proof location (section numbers of this report): CENTER.md §§1–1.2。
+Most fragile step: 对非负的乘积先付 inflation，方可在 Haar 下中心化，单独的协方差可以为负。
+Numerical checks done (what, code location, result): code/center.py 核 4733 个投影和 339 个同轮有序对，全部通过。
+What this does NOT show: 没有给零目标同样的方差衰减，不界定所有共同阶的三列总量。
+Inputs still missing for the target: 三列的总费用、零目标及早期交叉。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 对可界定的三列用离散 Euler 递推覆盖到新计算前缀。
+=== END CARD ===
