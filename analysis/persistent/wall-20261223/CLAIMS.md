@@ -1719,3 +1719,43 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 把典型表和最坏表区分开，汇总检验。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-87
+Lane / sub-task / target: A / (i)(iii) / 低位仍有解的重数 / P196 与 (N)
+Headline (one sentence): 用低位有解事件的二阶矩，可由一份全零输入给出整轮 Haar 并集的相加下界。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): 在同一轮，同一 parity 的非空零目标子面板 U，任意 A_p≥0，有 (∑_U A_p/D_p)²≤G_q(U;A) E_μ α_q²，G_q=∑_{p,t}A_p A_t/[r_p,r_t]。若在 S(X,3) 对每轮强求 G_q≤X^o(1)，则 A=1 已要求 D>p^a 对每个 a<1 达密度一，A=D/H 时同理为 H。
+Hypotheses / conditions (verbatim): primary 整块按素数升序揭示，r_p 为 D_p 去尽 top q 后的低部。旧块 Haar，所有目标固定。有限不等式有效，渐近要求未给有效起点。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-02、11、86 的零线分解，P-NTAIL-195 的 d=3 正比例子窗。
+Proof location (section numbers of this report): LIVE_ZERO.md §1。
+Most fragile step: E_p 是旧块仍有解的事件，新块比例在 E_p 上为 1/L_p。不可把受先前事件影响的历史分布换成 Haar。
+Numerical checks done (what, code location, result): code/live_zero.py，X=1072 的 4 个真实零目标按 fibrekit 与 CRT 得 (12244/765765)²<11722423/11286610335<13688/13018005。
+What this does NOT show: 不说明全部目标和任意读序均有相加下界，也不把 G 的渐近代价归给 (N)。
+Inputs still missing for the target: 从局部重叠转到整棵实核树仍无同等下界。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 有限核验原生光滑窗，止于 (LZ2)。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-88
+Lane / sub-task / target: A / (i)(iii) / 原生整轮光滑窗 / P196 与 (N)
+Headline (one sentence): 在五亿以内每个整数光滑窗，用统一零目标可保住最大纤维价的 Haar 相加下界，行价则连单颗也可失败。
+Claim type: FINITE COMPUTATION
+Polarity: NEUTRAL
+Exact statement(s): 每轮每个 parity 的非空零目标子面板均有 (LZ3)，两系数分别为 .870 和 .379。S(X,3) 统一 c=10 时为 .779 和 .311，另限 X≥10⁷ 则为 .499 和 .055。S(10⁸,3) 中单颗 103859419 对所有 targets 与 parity 均满足 (LZ4)。
+Hypotheses / conditions (verbatim): 整数 1≤X≤500000000，S(X,1) 取 β=.453，原生 3,5。按素数升序揭示两轴完整 primary 块，先前各块取 Haar，子面板固定零目标。明确例外 (LZ4) 在全部单颗输入上取最大。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-02、70、87，P-NTAIL 的 PINNED §3 (R2) 对两个完整乘法陪集与非零和的界。
+Proof location (section numbers of this report): LIVE_ZERO.md §§2–3。
+Most fragile step: 上界用所有候选标签，包括零目标为空者，但应用只对相应子集。同一位置的所有事件更新后才取峰值，逐项向上舍入并防止溢出。
+Numerical checks done (what, code location, result): code/live_zero.py 调用 live_zero.cpp 和 rare_fibres.cpp。25424041 颗中 5227239 颗入某窗，15 颗双符号轨道数 975482109，小窗独立复算 5724 项。全范围 6 组峰值断言全部通过。
+What this does NOT show: 没有从有限窗推出尾部结论。没有把前面有真实事件的到达分布当成 Haar。
+Inputs still missing for the target: (N) 仍缺原生跨素数兼容性约束。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 原生转用的后续检验聚焦 (WD3) 的最坏对齐情形。
+=== END CARD ===
+```

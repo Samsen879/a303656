@@ -30,7 +30,7 @@ $$
 |Agrawal–Pollack (2020)，[arXiv:2006.15200](https://arxiv.org/abs/2006.15200)，引言、式 (1) 线索|原文请求 CONNECT 403，公开问题的原话及有无后续突破均未核定。这里不以「仍为公开问题」作逻辑前提。|
 |Kurlberg–Pomerance，题述无条件正比例结论，具体年份与定理号未核得|不把基于大素因子的结论套给 $S$。R01/S3 另列的 2013 年 Theorem 2 是条件算术平均，不能替代。|
 |García–Voloch (1988)，Corollary 1 线索。Heath-Brown–Konyagin (2000)，Lemma 5 线索|等阶非零单移位或多个异陪集代表的和。后者所录条件 $h^4t<p^3$，总量 $\ll(ht)^{2/3}$。不用于零目标。|
-|I. V. Vyugin、I. D. Shkredov (2012)，[Corollary 1.2](https://arxiv.org/abs/1102.1172) 线索|同一子群 $R$，$k\ge1$ 个互异非零平移，前序记录的条件为 $32k\,2^{20k\log_2(k+1)}\le r=|R|$ 且 $p\ge4kr(r^{1/(2k+1)}+1)$。多个平移同时命中不是单个平移的上界。|
+|I. V. Vyugin、I. D. Shkredov (2012)，[Corollary 1.2](https://arxiv.org/abs/1102.1172) 线索|同一子群 $R$，$k\ge1$ 个互异非零平移，前序记录的条件为 $32k\,2^{20k\log_2(k+1)}\le r=\lvert R\rvert$ 且 $p\ge4kr(r^{1/(2k+1)}+1)$。多个平移同时命中不是单个平移的上界。|
 |I. D. Shkredov (2016)，[*On tripling constant of multiplicative subgroups*](https://emis.de/ft/19629)，Lemma 1 (8) 线索|一个素域，两群大小 $r,s$，$t$ 个不同的陪集代表对，$(rs)^2t<p^3$ 且 $t\le rs/33^3$ 时所录总界 $\ll(rs\,t^2)^{1/3}$。$t=1$ 不改善幂，多素域不能拼成一个 $t$。|
 |Corvaja–Zannier (2013)，[Theorem 2](https://ems.press/content/serial-article-files/31918) 线索|前序在 $\mathbb P^1$ 上对 $r,s\mid p-1$、非零目标记为 $N\le\max(3(2rs)^{1/3},12rs/p)$。本轮使用仓库的三角形支撑自证界。|
 

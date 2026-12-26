@@ -96,6 +96,13 @@ $$
 
 在同一历史，命中重数 $m$ 给 $t=\mathbb E m,\ \alpha=\Pr(m>0)$。逐点分数合计至少 1 的最优价恰为 $\alpha$，可在命中处各取 $1/m$。$t-\alpha=\mathbb E(m-1)_+$。Haar 下若 $W=\sum\omega_p$，总重数折损均值为 $L$，则正确下界是 $(W-L)^2/R$。[ORDERS (A5)](ORDERS.md) 还给压低所需的成对相交量。真实 $23,67$ 的 $01$ 类只有一轮，两颗各有 11 个零点，交一点。对**全部** targets 最大化后实际二阶仍只有 $(21/121)^2$，严格小于 $(22/121)^2$。换成真实核后连单颗条件比例的历史均值也未必等于 $\omega_p$。
 
+**真正的光滑窗有何不同。** [LIVE_ZERO (LZ1)–(LZ4)](LIVE_ZERO.md) 用同一份全零输入，对每颗记 $r_p$ 为 $D_p$ 去尽 top $q$ 后的余因子。给定低位仍有解的事件 $E_p$ 概率为 $1/r_p$，在 $E_p$ 上单颗命中率为 $r_p/D_p$。用 $\sum A_p\mathbf1_{E_p}$ 乘并集比例，再用 Cauchy，得到
+$$
+  \left(\sum A_p/D_p\right)^2
+     \le\left(\sum_{p,t}A_pA_t/[r_p,r_t]\right)\mathbb E_\mu\alpha_q^2 .
+$$
+升序读整块，对每个整数 $1\le X\le5\cdot10^8$，每个 $q$ 和每个 parity 的非空零目标子面板，实算上式括号内的系数在 $A_p=D_p\max_{c'}w_p^{c'}$ 时 $<.870$，在 $A_p=1$ 时 $<.379$。在 $S(X,3)$ 上可统一用 $c=10$，两上界为 $.779,.311$。这是**旧块 Haar 下**能保住相加下界的一种选法。换成行价，即使只取 $S(10^8,3)$ 中的 $103859419$，让 parity 和 target 都取最优，仍有 $H^2\mathbb E_\mu\alpha_q^2<.0045$。想靠同一系数渐近地保住各轮下界，会先撞上 (LZ2) 的近满阶要求。
+
 但 [COMMON (U1)–(U2)](COMMON.md) 给出直接适用于 (N) 的约束。在同一 parity 上，若每份 targets 都有共同避点，则存在**同一个**概率 $\nu$，同时对每个标签子集 $A$ 有
 $$
    \sum_{p\in A}-\log(1-\max_z\nu(F_p^c(z)))
@@ -113,7 +120,9 @@ $$
 |所有固定方向最终逐颗有固定超半幂，每个 $a<1$ 都密度一|[HIGHORDER §8](HIGHORDER.md) 第一对 $\mathcal H_\pm$。真实二阶 $<.955$ 对任意晚全覆盖。两表逐颗同 $h,g$、各 $N_p^c(z)$、支撑与 trace 多重集。|两表彼此在 $p\le Z$ 至多 $2Z^{.651}$ 处不同。实际原生前缀至 $10^9$。其共同背景是模型。|
 |全部趋零增量的阶分布基线，且每个固定方向最终逐颗大于 $\sqrt p\exp(\log p/\log\log p)$|[WHOLE](WHOLE.md) 在 [HIGHORDER §8](HIGHORDER.md) 第二对上给出 $\mathcal W_\pm$。正表实核正部 $<.965$，负表仍任意晚全覆盖。对所有 $c>1/2$，二者都不满足 $E_1(c)$，对任何 $a>7/9$ 连 $E(a)$ 也不满足。|区别正部与二阶。第二对不再声称每个 $a<1$ 都有密度一大阶，也不把原生阶分布逐项复制给背景。|
 
-**全覆盖的机制。** 第一行用高素数幂支撑的方向分表，短方向被删后用较小支撑的标量点补齐。还可仅在一个有限窗内要求两个底数各自来自一个共同的大整数，连同前缀和固定幂剩余商一起保留，见 [GLOBAL](GLOBAL.md)。这个变体放弃了无限稀疏的改动数保证。
+**最短的 B(2) 证明。** 第一行只需 [MODEL (M2)–(M9)](MODEL.md)。P195 提供同一个光滑窗内的真实素数，令 $(p-1)/2$ 都含选定的一组大素数幂。固定 $c=01$，将输入写成 $(2a,2b+1)$。每个局部方向用两位数字决定记录深度，给一个标号配底数 $x,-y$，使零目标恰取这条方向上的全部标量倍。与短整数向量在太多位置吻合的记录会使同一阶的标签过多，先删掉它们。每条被删方向上的输入在这些位置都是该短向量的标量倍，按标量的最低位决定一组更低的模数。给补表中每个点另取一颗素数，以该点的输出作固定目标。任何输入逐处除去两坐标的共同素因子后都有方向。乘回去仍在原线上，若该线已删，CRT 给一个共同标量，故必有补表命中。这样连非本原输入也没有遗漏。全部改动在 $p\le Z$ 仅 $Z^{o(1)}$ 颗，原生阶的任意密度结论均保留。
+
+还可仅在一个有限窗内要求两个底数各自来自一个共同的大整数，连同前缀和固定幂剩余商一起保留，见 [GLOBAL](GLOBAL.md)。这个变体放弃了无限稀疏的改动数保证。
 
 第二、三行共用 [RESERVE](RESERVE.md) 和 [HIGHORDER §§1–6](HIGHORDER.md)。取 $S_{.4}(X,1)$ 的真实标号，在负表用两底数 $w^s,-w$，$w$ 为 $D$ 阶元，$s$ 为模 $D$ 的单位。对固定 $\delta=10^{-5}2^{-256}$，每个改动处都有
 $$
@@ -244,7 +253,7 @@ for name in macro_sieve band native_gap majority endpoints critical ratio_classe
 do
     python3 -I -B -S "code/$name.py"
 done
-for name in cover model_bounds global_pair supply select_cover background twin_panel twin_directions multiple reserve high_order scaled_pool last_axis signed_height repair paired radius thin_sample trace_recover order_blind bridge haar_load haar_tree inflation haar_energy ray_energy stop_square square_cover one_gate path_credit witness_sparsity fractional_witness
+for name in cover model_bounds global_pair supply select_cover background twin_panel twin_directions multiple reserve high_order scaled_pool last_axis signed_height repair paired radius thin_sample trace_recover order_blind bridge haar_load haar_tree inflation haar_energy ray_energy stop_square square_cover one_gate path_credit witness_sparsity fractional_witness live_zero
 do
     python3 -I -B -S "code/$name.py"
 done
@@ -254,6 +263,8 @@ done
 |---|---|---|
 |fibrekit、最大 incidence|15 项通过。另有 7264 颗的全目标轨道计数。|[TARGETS §4](TARGETS.md)、[MOMENTS §4](MOMENTS.md)|
 |同轮重叠|51 对四类共 7676428 组 targets，191470 组原相加 Cauchy 下界失败。左右各自取最大后仍失败的有 20 个素数对与 parity 组合。光滑小窗 848 组指定最大 targets 中失败 0 组。|[ORDERS §§3–4](ORDERS.md) 的双重枚举和两份 CSV|
+|原生整轮|扫描 25424041 颗素数，5227239 颗进入某个光滑窗，15 颗直接枚举 975482109 个轨道代表的两种符号。另逐对复核 5724 项。|[LIVE_ZERO §§2–3](LIVE_ZERO.md)|
+|完整局部覆盖|用 96、676 个真实素数标号和模型底数，分别覆盖 $77^2$、$2187^2$ 的每一点，删冗剩 68、606 颗。|[MODEL §7](MODEL.md)，缩尺实例只检验局部条件和全盖|
 |可变顺序|真实 $105^2$ 环面八例，实核二阶有三例严格改善，正部有一例。|[ORDERS §5](ORDERS.md)|
 |极光滑子窗|$X=2^{22}$ 时 $S_{.304}$ 有 2035 颗，$3\mid p-1$ 有 1451 颗。|[HALVES §7](HALVES.md)、[LIMITS §5](LIMITS.md)|
 |有限同阶两表|$S_{.304}(10^9,1)$ 取 1248 颗，局部 $h=g=53$。负表 2809 点至少八重全盖。正表同目标只中 131 点，异号、同号所有目标最大 1300、2496 点。|[MULTIPLE §4](MULTIPLE.md)，有限例允许方向重复|
@@ -303,20 +314,20 @@ python3 -I -B -S code/twin_replay.py check
 
 ```text
 === RESULT CARD ===
-Claim ID: P-WALL-86
-Lane / sub-task / target: A / (N)(iv) / 分数接手模型线 / P196 与 (N)
-Headline (one sentence): 即使分数接手、任意共同块置换，典型表回收正比例的零线质量仍需每行平均对数级零目标份额或幂级非零份额。
-Claim type: NEGATIVE STRUCTURAL
-Polarity: NEGATIVE
-Exact statement(s): 典型表以 1−o(1) 概率同时满足 (FW1)–(FW2)，真素数当中容许周期不整除模型周期者，允许不同指派选不同 parity、target。纯非零版不要求随机斜率。
-Hypotheses / conditions (verbatim): P85 的抽样和模数，v 先固定，起点未有效化。每颗真素数总份额至多 k=⌊X^(.2v)/2⌋。每次指派在全部 lifts 上固定，按点截断为 1 后对零线平均。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-15、57、63、65、85。P-NTAIL-20 (T1)，陪集大小 a,b 满足 (ab)^(1/3)≥300，非零和。
-Proof location (section numbers of this report): FRACTIONAL_WITNESS.md §§1–5。
-Most fragile step: 共同活跃块上的 l 个点相关，只能用完整笛卡尔积交点数充当分子。没有此块时先按小阶高度删除有限批真素数。
-Numerical checks done (what, code location, result): code/fractional_witness.py，3360 组零投影、635040 个共同环面点、448 条非零测试线全部通过。
-What this does NOT show: 不限制原生覆盖的构造，也不排除刻意选择的对齐表。
-Inputs still missing for the target: 若企图转回原生，仍缺足够多具有共同真素因子的指定方向。
+Claim ID: P-WALL-88
+Lane / sub-task / target: A / (i)(iii) / 原生整轮光滑窗 / P196 与 (N)
+Headline (one sentence): 在五亿以内每个整数光滑窗，用统一零目标可保住最大纤维价的 Haar 相加下界，行价则连单颗也可失败。
+Claim type: FINITE COMPUTATION
+Polarity: NEUTRAL
+Exact statement(s): 每轮每个 parity 的非空零目标子面板均有 (LZ3)，两系数分别为 .870 和 .379。S(X,3) 统一 c=10 时为 .779 和 .311，另限 X≥10⁷ 则为 .499 和 .055。S(10⁸,3) 中单颗 103859419 对所有 targets 与 parity 均满足 (LZ4)。
+Hypotheses / conditions (verbatim): 整数 1≤X≤500000000，S(X,1) 取 β=.453，原生 3,5。按素数升序揭示两轴完整 primary 块，先前各块取 Haar，子面板固定零目标。明确例外 (LZ4) 在全部单颗输入上取最大。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-02、70、87，P-NTAIL 的 PINNED §3 (R2) 对两个完整乘法陪集与非零和的界。
+Proof location (section numbers of this report): LIVE_ZERO.md §§2–3。
+Most fragile step: 上界用所有候选标签，包括零目标为空者，但应用只对相应子集。同一位置的所有事件更新后才取峰值，逐项向上舍入并防止溢出。
+Numerical checks done (what, code location, result): code/live_zero.py 调用 live_zero.cpp 和 rare_fibres.cpp。25424041 颗中 5227239 颗入某窗，15 颗双符号轨道数 975482109，小窗独立复算 5724 项。全范围 6 组峰值断言全部通过。
+What this does NOT show: 没有从有限窗推出尾部结论。没有把前面有真实事件的到达分布当成 Haar。
+Inputs still missing for the target: (N) 仍缺原生跨素数兼容性约束。
 Suggested target status: DONE
-Proposed next sub-task (at most 3 lines): 把典型表和最坏表区分开，汇总检验。
+Proposed next sub-task (at most 3 lines): 原生转用的后续检验聚焦 (WD3) 的最坏对齐情形。
 === END CARD ===
 ```
