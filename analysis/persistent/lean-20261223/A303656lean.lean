@@ -5,3 +5,4 @@ public import A303656lean.Kernel
 public import A303656lean.Average
 public import A303656lean.Adaptive
 public import A303656lean.Lemma32
+public import A303656lean.Coin32

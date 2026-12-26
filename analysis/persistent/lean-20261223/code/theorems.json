@@ -71,5 +71,78 @@
       "kernelEdges"
     ],
     "test": "核表首行、分界点和末行各有计算。"
+  },
+  {
+    "goal": "F1",
+    "name": "P_step",
+    "refs": [
+      "D:50-61"
+    ],
+    "comparison": "等价。参数 x 是完整样本，update x k y 覆盖第 k 个坐标。P 由核表乘数的积除以已揭示坐标基数的积给出，空积为 1。AC.prefix_atom 将这个点质量与期望定义相连。递推本身不依赖 δ 的界。",
+    "examples": [
+      "Coin.coinAtom"
+    ],
+    "test": "两轮都代入 x = (false, true)，该路径的点质量依次为 2/3 和 2/3。"
+  },
+  {
+    "goal": "F1",
+    "name": "P_marginal",
+    "refs": [
+      "D:54-61"
+    ],
+    "comparison": "等价。精确求和遍历当前块 G k。AC.preserve 还证明对所有不读这块的函数都保持期望。",
+    "examples": [
+      "Coin.coinAtom"
+    ],
+    "test": "第二轮两个子点求和，得到第一轮未命中状态的质量 2/3。"
+  },
+  {
+    "goal": "F1",
+    "name": "prefix_atom",
+    "refs": [
+      "D:50-61"
+    ],
+    "comparison": "表示等价的核验。E 在完整有限乘积上按乘数之积加权，未揭示部分为均匀分布。这里证明单个前缀事件的质量就是原文 P_k 的点质量。该恒等式不需要 δ 的范围。",
+    "examples": [
+      "Coin.coinAtom"
+    ],
+    "test": "同一个点分别用前缀点质量和全空间事件两种方法计算。"
+  },
+  {
+    "goal": "F1",
+    "name": "final_mass",
+    "refs": [
+      "D:61"
+    ],
+    "comparison": "等价。完整有限有序指标集 univ 对应 n，through k 为前 k 个坐标。AC.E_restrict 给出对任意前缀函数的保存性。",
+    "examples": [
+      "Coin.twoCoins"
+    ],
+    "test": "第二个事件读取第一个坐标，真实坏质量分别为 1/3 和 0。"
+  },
+  {
+    "goal": "F1",
+    "name": "lemma32",
+    "refs": [
+      "D:48-75"
+    ],
+    "comparison": "与 (2)–(3) 等价。假设 Adapted 允许任意只读前缀的事件，Schedule 逐坐标要求 0 < δ ≤ 1/2。AC.alpha_card 是原式的坏点计数除以块大小。P_k 用完整空间上的均匀延拓表示，AC.P_step、AC.P_marginal、AC.prefix_atom 和 AC.final_mass 验证递推与边际。指标可空，各块必须有限非空，否则均匀概率无定义。结论保留精确正部费用和两级不等式。",
+    "examples": [
+      "Coin.twoCoins"
+    ],
+    "test": "取 δ = (1/4, 1/2)，两个非空事件依次为第一位为真、两位相等。二阶费用为 7/12，实际费用为 1/3，未覆盖质量至少为 2/3。"
+  },
+  {
+    "goal": "F1",
+    "name": "exists_uncovered",
+    "refs": [
+      "D:69-75",
+      "D:81"
+    ],
+    "comparison": "等价。结论为存在同时不在任何 B k 中的点，即并集不等于全空间。允许单点因子和零轮。",
+    "examples": [
+      "Coin.twoCoins"
+    ],
+    "test": "同一实例从 7/12 < 1 调用本定理得到避点，另外给出同时落入两个坏集的点。"
   }
 ]

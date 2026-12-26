@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 6 个主定理条目，连同实例共检查 8 个不同声明。
+共 12 个主定理条目，连同实例共检查 16 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -86,3 +86,93 @@ AC.kernelEdges : AC.r 0 (1 / 2) False = 1 ∧
 核表首行、分界点和末行各有计算。
 
 共用前文实例 `AC.kernelEdges`。
+
+## F1 · `AC.P_step`
+
+```text
+#print axioms AC.P_step
+'AC.P_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+两轮都代入 x = (false, true)，该路径的点质量依次为 2/3 和 2/3。
+
+[`AC.Coin.coinAtom`](A303656lean/Coin32.lean#L53)
+
+```text
+AC.Coin.coinAtom : (AC.P AC.Coin.bad AC.Coin.δ (AC.through false) fun i => i) = 2 / 3 ∧
+  (AC.P AC.Coin.bad AC.Coin.δ (AC.through true) fun i => i) = 2 / 3 ∧
+    ∑ y, AC.P AC.Coin.bad AC.Coin.δ (AC.through true) (Function.update (fun i => i) true y) = 2 / 3 ∧
+      (AC.mass AC.Coin.bad AC.Coin.δ (AC.through true) fun x => ∀ i ∈ AC.through true, x i = i) = 2 / 3
+#print axioms AC.Coin.coinAtom
+'AC.Coin.coinAtom' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F1 · `AC.P_marginal`
+
+```text
+#print axioms AC.P_marginal
+'AC.P_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+第二轮两个子点求和，得到第一轮未命中状态的质量 2/3。
+
+共用前文实例 `AC.Coin.coinAtom`。
+
+## F1 · `AC.prefix_atom`
+
+```text
+#print axioms AC.prefix_atom
+'AC.prefix_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+同一个点分别用前缀点质量和全空间事件两种方法计算。
+
+共用前文实例 `AC.Coin.coinAtom`。
+
+## F1 · `AC.final_mass`
+
+```text
+#print axioms AC.final_mass
+'AC.final_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+第二个事件读取第一个坐标，真实坏质量分别为 1/3 和 0。
+
+[`AC.Coin.twoCoins`](A303656lean/Coin32.lean#L37)
+
+```text
+AC.Coin.twoCoins : AC.Schedule AC.Coin.δ ∧
+  AC.Adapted AC.Coin.bad ∧
+    ∑ k,
+          (AC.E AC.Coin.bad AC.Coin.δ (AC.past k) fun x => AC.alpha AC.Coin.bad k x ^ 2) /
+            (4 * AC.Coin.δ k * (1 - AC.Coin.δ k)) =
+        7 / 12 ∧
+      AC.mass AC.Coin.bad AC.Coin.δ (AC.through false) (AC.Coin.bad false) = 1 / 3 ∧
+        AC.mass AC.Coin.bad AC.Coin.δ (AC.through true) (AC.Coin.bad true) = 0 ∧
+          2 / 3 ≤ AC.mass AC.Coin.bad AC.Coin.δ Finset.univ (AC.uncovered AC.Coin.bad) ∧
+            (∃ x, ∀ (k : Bool), ¬AC.Coin.bad k x) ∧ ∃ x, AC.Coin.bad false x ∧ AC.Coin.bad true x
+#print axioms AC.Coin.twoCoins
+'AC.Coin.twoCoins' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F1 · `AC.lemma32`
+
+```text
+#print axioms AC.lemma32
+'AC.lemma32' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+取 δ = (1/4, 1/2)，两个非空事件依次为第一位为真、两位相等。二阶费用为 7/12，实际费用为 1/3，未覆盖质量至少为 2/3。
+
+共用前文实例 `AC.Coin.twoCoins`。
+
+## F1 · `AC.exists_uncovered`
+
+```text
+#print axioms AC.exists_uncovered
+'AC.exists_uncovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+同一实例从 7/12 < 1 调用本定理得到避点，另外给出同时落入两个坏集的点。
+
+共用前文实例 `AC.Coin.twoCoins`。
