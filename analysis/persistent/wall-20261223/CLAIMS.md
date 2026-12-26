@@ -259,3 +259,63 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 逐项重算必要指数及高阶矩阈值。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-14
+Lane / sub-task / target: A / 新窗 req 与分数混合矩 / P196 与 (N)
+Headline (one sentence): 较小光滑窗把原 T 的正比例必要指数提高到 .8005，实际最大权的联合阶测试到第六阶仍超过 2/3。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): 按 (J2) 守恒的 j 次矩需 A_j=1−β+β/j，开端点。β=.399，j=2 时原价、第三幂、平方根各需 H 幂 .8005、.600375、.65025。真 w 需最大 incidence 及 d=3 的 D 幂 .8005，j=6 仍需 D 幂 .6675。P182 无界混合行价需 .601。D4 迫使 .6606 含端点，Dopt 的 H≤p^.601 例外倒数和收敛。
+Hypotheses / conditions (verbatim): P-WALL-13 的 S₁ 窗及相应公理。J2 需平均守恒及有界 j 次矩费用。混合用 P182 全部前件，D 用 P-WALL-06–07 的 (C0)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-02–03、06–07、11、13，P180、P182，P196 位数。
+Proof location (section numbers of this report): MOMENTS.md §§1–2。
+Most fragile step: 对子窗的密度一只推出原窗正比例。价格等级必须和实际 w 分开。
+Numerical checks done (what, code location, result): code/moments.py 的两个指数网格、224 次真权分组不等式和 P-WALL-16。
+What this does NOT show: 不证明原 S 的密度一指数 .8005，更不证明真实并集会支配相加矩。
+Inputs still missing for the target: 混合以外需要独立处理并集或实际到达概率。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 检查通过粗门槛和支付全部高阶项的区别。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-15
+Lane / sub-task / target: A / 真实最大价的无条件上界 / P196 与 (N)
+Headline (one sentence): 在 .399 子窗，第七阶起的单纯轮数总量测试已有无条件输入。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): X≥exp(20000)，任意该窗惰性素数子集的 Σ max_c w_p^c≤185X^(1/3)/log X。因此 (J5) 的放宽金额在固定 j≥7 时二进可和，原 .453 窗固定 j≥4 即可。
+Hypotheses / conditions (verbatim): 使用实际最大 fibre 或 1/D 加非零第三幂上界。只测试将 R 放宽到 (J1) 后的 (J2) 右端。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。TRIANGLE (T1)，EXCESS §3，P-WALL-14。
+Proof location (section numbers of this report): MOMENTS.md §3。
+Most fragile step: 累计小阶人数的部分和必须保留零目标，不能仅用几乎处处结果。
+Numerical checks done (what, code location, result): code/moments.py 对 j=2 至 8 核阈值、四类计数及实际非零第三幂适用项。数值窗不在 e^20000 的起点内。
+What this does NOT show: 没有控制实际轮数、同轮高阶相关、历史扭曲或给出 C′。
+Inputs still missing for the target: 真实的集中与交叠。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 在真实核与 (N) 的必要测试中对照此总量。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-16
+Lane / sub-task / target: A / 两套光滑窗全量枚举 / P196 与 (N)
+Headline (one sentence): 全窗截至 X=10^6 的四个量级上，两个阈值的越线均来自零目标。
+Claim type: FINITE COMPUTATION
+Polarity: NEUTRAL
+Exact statement(s): X=10^3、10^4、10^5、10^6，β=.453 或 .399。枚举 S_β 上四类全部最大 fibre。末两窗分别有 6366 和 3469 颗，非零超过 p^(−1+β/2) 均为 0，含零有 30 和 48 个 (p,c)。
+Hypotheses / conditions (verbatim): 只限所列四个 X 和两个 β，素数幂条件逐项。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。fibrekit，P-WALL-05 轨道计数，P-WALL-14。
+Proof location (section numbers of this report): MOMENTS.md §4，code/moments.py、code/orbits.cpp、code/receipts/orbits.txt。
+Most fragile step: 符号为负时要在对应输出上整体变号，零的轨道长度与非零不同。
+Numerical checks done (what, code location, result): 7264 颗，420 份小直方图并额外 26 颗较大素数交叉核查，SHA-256 2c49aabaf2a3786f3c15d84437aa6616adad01d08d0ee1b7ae4de6fc718b5cef。
+What this does NOT show: 没有外推非零界。
+Inputs still missing for the target: 无限窗口的投影与叠加。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 核对实际核能否翻译为共同的最大概率界。
+=== END CARD ===
+```

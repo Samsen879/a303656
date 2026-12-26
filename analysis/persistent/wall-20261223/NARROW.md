@@ -34,7 +34,7 @@ $$
  \sum_{\substack{f_1\mid m\\m\in\mathcal D}}1/\varphi(m)
  \le (1+V)^2/\varphi(f_1)\le 2(1+V)^2/f_1.
 $$
-第一步用 $\sum_{n\le X}1/\varphi(n)\le\sum_{n\le X}\tau(n)/n\le(1+V)^2$，最后一步用两个大素因子。$a_0$ 只引入模 1 的系数。
+第一步用 $\sum_{n\le X}1/\varphi(n)\le\sum_{n\le X}\tau(n)/n\le(1+V)^2$，最后一步用两个大素因子。$a_0$ 只引入模长为 1 的系数。
 
 **核对本原部分。** 对 $R<f_1\le2R$ 的截段，$X^\xi\le R<X^\alpha$，使用 P194 证明中 (P5) 之后的分段上界。为说明为什么可增加复合导子，逐项列出所需替代。
 
