@@ -7,6 +7,9 @@
 #include <string>
 #include <tuple>
 #include <vector>
+#ifdef BRIDGE_FRAMES
+#include <zstd.h>
+#endif
 namespace packed {
 using Word=uint64_t;
 struct Entry {
@@ -19,6 +22,11 @@ constexpr Word cuts[]={3,5,37,101,251,401,601,751,1001,1401,2001,3001,5001,7501,
     1000001,2000001,4000001,8000001,1ull<<24,1ull<<27,1ull<<30,1ull<<33,1ull<<37,1ull<<40};
 constexpr int count=sizeof(cuts)/sizeof(Word)-1;
 constexpr Word magic=2026122601ull;
+#ifdef BRIDGE_FRAMES
+constexpr Word output_version=magic+1;
+#else
+constexpr Word output_version=magic;
+#endif
 struct Header {Word version,lo,hi,pos[count+1],rows[count+1];};
 static_assert(sizeof(Header)==8*(3+2*(count+1)));
 inline Word border(Word i){return i?(i<<31):10000000;}
@@ -26,6 +34,45 @@ inline std::string path(std::string prefix,int i){return prefix+std::to_string(i
 struct File {
     FILE *f;
     Header head{};
+#ifdef BRIDGE_FRAMES
+    // Version 2 compresses independent pieces of each slice. A reader built
+    // for these blocks can also open version 1 (raw byte stream).
+    static constexpr size_t chunk=65536;
+    std::vector<unsigned char> plain=std::vector<unsigned char>(chunk);
+    std::vector<unsigned char> code=std::vector<unsigned char>(ZSTD_compressBound(chunk));
+    size_t len=0,at=0;
+    void flushFrame(){
+        if(!len)return;
+        size_t n=ZSTD_compress(code.data(),code.size(),plain.data(),len,2);
+        chk(!ZSTD_isError(n)&&n<=code.size());
+        uint32_t size=n;
+        chk(fwrite(&size,sizeof size,1,f)==1&&fwrite(code.data(),1,n,f)==n);
+        len=0;
+    }
+    void putByte(unsigned char z){
+        if(len==chunk)flushFrame();
+        plain[len++]=z;
+    }
+    int getByte(){
+        if(head.version==magic)return getc_unlocked(f);
+        if(at==len){
+            uint32_t size=0;chk(fread(&size,sizeof size,1,f)==1&&size&&size<=code.size());
+            chk(fread(code.data(),1,size,f)==size);
+            len=ZSTD_decompress(plain.data(),chunk,code.data(),size);
+            chk(!ZSTD_isError(len)&&len&&len<=chunk);
+            at=0;
+        }
+        return plain[at++];
+    }
+    void resetFrame(){at=len=0;}
+    bool ended()const{return at==len;}
+#else
+    void flushFrame(){}
+    void putByte(unsigned char z){chk(putc_unlocked(z,f)!=EOF);}
+    int getByte(){return getc_unlocked(f);}
+    void resetFrame(){}
+    bool ended()const{return true;}
+#endif
     File(std::string name,const char *mode):f(fopen(name.c_str(),mode)){chk(f);}
     File(const File&)=delete;
     File& operator=(const File&)=delete;
@@ -34,15 +81,15 @@ struct File {
 };
 struct Writer: File{
     void put(Word x){
-        for(;x>=128;x>>=7)chk(putc_unlocked((x&127)|128,f)!=EOF);
-        chk(putc_unlocked(x,f)!=EOF);
+        for(;x>=128;x>>=7)putByte((x&127)|128);
+        putByte(x);
     }
     Writer(std::string name,Word lo,Word hi,const std::vector<Entry>& rows):File(name,"wb"){
-        head.version=magic;head.lo=lo;head.hi=hi;
+        head.version=output_version;head.lo=lo;head.hi=hi;
         chk(fwrite(&head,sizeof head,1,f)==1);
         size_t j=0;
         for(int s=0;s<=count;s++){
-            long off=ftell(f);chk(off>0);head.pos[s]=off;head.rows[s]=j;
+            flushFrame();long off=ftell(f);chk(off>0);head.pos[s]=off;head.rows[s]=j;
             if(s==count)break;
             Word q=1,m=0;
             while(j<rows.size()&&rows[j].q<cuts[s+1]){
@@ -50,7 +97,7 @@ struct Writer: File{
                 chk(!j||rows[j-1]<e);chk(e.p>lo&&e.p<=hi);
                 chk(e.a%2&&e.b%2&&(e.p/2)%e.q==0);
                 unsigned a=std::min<Word>(10,e.a/2),b=std::min<Word>(10,e.b/2);
-                chk(putc_unlocked(a+11*b+128*(e.q!=q),f)!=EOF);
+                putByte(a+11*b+128*(e.q!=q));
                 if(e.q!=q){put((e.q-q)/2-1);q=e.q;m=lo/(4*q);}
                 chk(e.p/(4*q)>=m);put(e.p/(4*q)-m);m=e.p/(4*q);
                 if(a==10)put(e.a/2-10);
@@ -66,7 +113,7 @@ struct Reader: File{
     Word q=1,m=0,left=0;
     int slice=-1;
     explicit Reader(std::string name):File(name,"rb"){
-        chk(fread(&head,sizeof head,1,f)==1&&head.version==magic);
+        chk(fread(&head,sizeof head,1,f)==1&&(head.version==magic||head.version==output_version));
         chk(head.lo%4==0&&head.hi%4==0&&head.lo<head.hi&&head.hi<=(1ull<<39));
         chk(head.pos[0]==sizeof head&&!head.rows[0]);
         chk(!fseek(f,0,SEEK_END)&&Word(ftell(f))==head.pos[count]);
@@ -74,26 +121,26 @@ struct Reader: File{
             chk(head.rows[i]<=head.rows[i+1]&&head.pos[i]<=head.pos[i+1]);
     }
     void start(int s) {
-        chk(s>=0&&s<count);slice=s;
+        chk(s>=0&&s<count);slice=s;resetFrame();
         chk(!fseek(f,long(head.pos[s]),SEEK_SET));q=1;m=0;left=head.rows[s+1]-head.rows[s];
     }
     Word get() {
         Word t=0;
         for(unsigned r=0;r<42;r+=7){
-            int b=getc_unlocked(f);chk(b>=0);t|=Word(b&127)<<r;
+            int b=getByte();chk(b>=0);t|=Word(b&127)<<r;
             if(b<128)return t;
         }
         chk(false);return 0;
     }
     Entry next(){
-        chk(left>0);int c=getc_unlocked(f);chk(c>=0&&c%128<=120);
+        chk(left>0);int c=getByte();chk(c>=0&&c%128<=120);
         if(c>=128){q+=2*(get()+1);m=head.lo/(4*q);c-=128;}
         m+=get();Word a=c%11,b=c/11;
         if(a==10)a+=get();
         if(b==10)b+=get();
         Word p=(4*m+2)*q+1;
         chk(cuts[slice]<=q&&q<cuts[slice+1]&&head.lo<p&&p<=head.hi);
-        if(!--left)chk(Word(ftell(f))==head.pos[slice+1]);
+        if(!--left)chk(ended()&&Word(ftell(f))==head.pos[slice+1]);
         return {q,p,2*a+1,2*b+1};
     }
 };

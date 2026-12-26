@@ -70,7 +70,11 @@ int main(int argc,char**argv){
     Blocks data(n);
     Stats st[packed::count];
     ifstream old(".work/full4.bin",ios::binary);chk(bool(old));
+    #ifdef BRIDGE_FRAMES
+    ofstream examples(".work/endpoints39.csv");
+#else
     ofstream examples(".work/endpoints.csv");
+#endif
     Word qold=0,nold=0,nfixed=0;int idx=-1;
     vector<Shape> v;
     prepare();

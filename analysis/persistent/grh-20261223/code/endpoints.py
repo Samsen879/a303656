@@ -5,7 +5,7 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parents[3]/'wave4'/'tools'))
 import fibrekit as fk
 n=int(sys.argv[1])
-rows=[tuple(map(int,row)) for row in csv.reader(open('.work/endpoints.csv'))]
+rows=[tuple(map(int,row)) for row in csv.reader(open('.work/endpoints.csv' if len(sys.argv)==2 else sys.argv[2]))]
 expected=[]
 for i in range(0,n+1):
     b=i*2**31 or 10**7
