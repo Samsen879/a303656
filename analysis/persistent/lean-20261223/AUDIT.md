@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 189 个主定理条目，连同实例共检查 274 个不同声明。
+共 196 个主定理条目，连同实例共检查 283 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -2922,6 +2922,104 @@ AC.Small.two_obstructions : (∀ (x y : ℕ),
 共用前文实例 `AC.Small.crt_numbers`。
 
 共用前文实例 `AC.Small.integer_pairs`。
+
+## F8 · `AC.Limit.cylinder_mass`
+
+```text
+#print axioms AC.Limit.cylinder_mass
+'AC.Limit.cylinder_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 的余数 50 给出质量 1/120。
+
+[`AC.Small.profinite120`](A303656lean/LimitExample.lean#L14)
+
+```text
+AC.Small.profinite120 : AC.Limit.H.real (AC.Limit.cylinder 120 50) = 1 / 120 ∧
+  (∀ (x : AC.Limit.Zhat), 0 < AC.Limit.finite 120 x) ∧
+    ∫ (x : AC.Limit.Zhat), AC.Limit.finite 120 x ∂AC.Limit.H = Real.pi ∧
+      ∫ (x : AC.Limit.Zhat), AC.Limit.finite 120 x ^ 2 ∂AC.Limit.H = Real.pi ^ 2 * (107 / 96)
+#print axioms AC.Small.profinite120
+'AC.Small.profinite120' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Limit.proj_integral`
+
+```text
+#print axioms AC.Limit.proj_integral
+'AC.Limit.proj_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+f₁₂₀ 的积分和二阶矩分别是 π 和 π²·107/96。
+
+共用前文实例 `AC.Small.profinite120`。
+
+## F8 · `AC.Limit.LP_iff_null`
+
+```text
+#print axioms AC.Limit.LP_iff_null
+'AC.Limit.LP_iff_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+q=120 的全部有限剩余类为正，且每个圆柱都非零测。全称 LP 未假定为真。
+
+共用前文实例 `AC.Small.profinite120`。
+
+## F8 · `AC.Limit.POS_iff_LP`
+
+```text
+#print axioms AC.Limit.POS_iff_LP
+'AC.Limit.POS_iff_LP' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+核验模 120 层的严格正性。原模型的 ZeroLaw 未获得独立实例。
+
+共用前文实例 `AC.Small.profinite120`。
+
+## F8 · `AC.Limit.density_of_windows`
+
+```text
+#print axioms AC.Limit.density_of_windows
+'AC.Limit.density_of_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+集合 {3,7} 的 X=2 窗口比率 1/2，之后上极限与自然密度为零。
+
+[`AC.Small.sparse_window`](A303656lean/LimitExample.lean#L32)
+
+```text
+AC.Small.sparse_window : AC.Limit.windowOn AC.Small.twoPoints 2 = 1 / 2 ∧
+  Filter.limsup (AC.Limit.windowOn AC.Small.twoPoints) Filter.atTop = 0 ∧
+    Filter.Tendsto (AC.Limit.rateOn AC.Small.twoPoints) Filter.atTop (nhds 0)
+#print axioms AC.Small.sparse_window
+'AC.Small.sparse_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Limit.V_density`
+
+```text
+#print axioms AC.Limit.V_density
+'AC.Limit.V_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+核验一般窗口引理的实例，不将原问题的 POS 当作已有事实。
+
+共用前文实例 `AC.Small.sparse_window`。
+
+## F8 · `AC.Limit.chain`
+
+```text
+#print axioms AC.Limit.chain
+'AC.Limit.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+分别验证非空活跃面板的全输出正性、有限柱集和任意集合的窗口推导。这不是三项全称前提同时成立的实例。
+
+共用前文实例 `AC.Small.composeQ`。
+
+共用前文实例 `AC.Small.profinite120`。
+
+共用前文实例 `AC.Small.sparse_window`。
 
 ## F4 · fibrekit 逐项核对
 

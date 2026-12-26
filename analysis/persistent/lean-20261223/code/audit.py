@@ -22,6 +22,8 @@ refs = {
     "E": "analysis/persistent/n-tail-20261213/ENERGY.md",
     "Y": "analysis/persistent/n-tail-20261213/SHAPES.md",
     "R": "analysis/wave3/R4/card.md",
+    "A2": "analysis/wave3/R2/card.md",
+    "V": "analysis/wave3/R1/card.md",
     "P": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
     "A": "analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md",
     "M": "analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py",
@@ -157,8 +159,34 @@ statement = ["# 主定理逐项对照",
 audit = ["# 公理与实例审计",
          "在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。",
          f"共 {len(entries)} 个主定理条目，连同实例共检查 {len(names)} 个不同声明。"]
+def append_obligations():
+    source = (here / "A303656lean/Limit.lean").read_text()
+    cut = source.index("def finite ")
+    lines = source[cut:source.index("end AC.Limit")].strip()
+    path = "analysis/triage_wave_2026_11_14/source/full_reports/"
+    statement.extend([
+        "## F8 · A2、V 的目标陈述（未证）",
+        "下列 Prop 定义只陈述目标。已证明的条件推论列在后文，未将目标充当公理。",
+        "[AC.Limit 的极限空间及归一化 Haar 测度](A303656lean/Zhat.lean) 由正整数索引的相容剩余类构成。"
+        "[以下定义](A303656lean/Limit.lean) 直接使用 F7 的 Local.f 与 IntCRT.exceptional。",
+        f"```lean\n{lines}\n```", citation("A2:9-9"), citation("V:17-21"), citation("P:46-54"),
+        "A2 对应 [主定理 A 与式 (1)、(2)](../../../" + path + "a303656_lane_a2_report.pdf#page=3)"
+        "及 [定理 12 和命题 13](../../../" + path + "a303656_lane_a2_report.pdf#page=12)。"
+        "这里使用 f∞=πF。阶乘序列逐点取 limUnder 再截到非负，Limit.limit_agrees 证明在收敛点是原极限。"
+        "A2 包含二次均值和几乎处处收敛、积分以及零集等式。不在此定义中宣称输出测度的构造结果。",
+        "V 对应 [式 (1)](../../../" + path + "a303656_lane_v_audit_20261112.pdf#page=4)"
+        "和 [§7.2](../../../" + path + "a303656_lane_v_audit_20261112.pdf#page=30)。"
+        "指标为自然数，闭区间 [X,2X] 的分母为 X。X=0 的取值不影响上极限。"
+        "该表述以阶乘序列指定的极限代表计算零集，需另外核实 Convergence。",
+    ])
+
+
 listed_examples = set()
+obligations_shown = False
 for row in entries:
+    if row["goal"] == "F8" and not obligations_shown:
+        append_obligations()
+        obligations_shown = True
     name = "AC." + row["name"]
     file, line, src = locate(name)
     heading = f'## {row["goal"]} · `{name}`'

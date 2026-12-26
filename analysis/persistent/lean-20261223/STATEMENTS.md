@@ -7307,3 +7307,321 @@ Let `R(n) = #{(c,d) : n − 3^c − 5^d ≥ 0 is a sum of two squares}` and
 原文的特例，显式保留 genuine joint-nonregular 条件，即模 p² 两个 (p−1) 次幂都等于 1。前一加强版显示此条件在已有全称赋值假设后无需调用。
 
 实例见 `AC.Small.crt_numbers`、`AC.Small.integer_pairs`。
+
+## F8 · A2、V 的目标陈述（未证）
+
+下列 Prop 定义只陈述目标。已证明的条件推论列在后文，未将目标充当公理。
+
+[AC.Limit 的极限空间及归一化 Haar 测度](A303656lean/Zhat.lean) 由正整数索引的相容剩余类构成。[以下定义](A303656lean/Limit.lean) 直接使用 F7 的 Local.f 与 IntCRT.exceptional。
+
+```lean
+def finite (q : ℕ+) (x : Zhat) := Local.f q.val (proj q x).val
+
+def fac (j : ℕ) : ℕ+ := ⟨j.factorial,Nat.factorial_pos _⟩
+
+def along (j : ℕ) := finite (fac j)
+
+/-- Fixed representative. Clipping to zero only matters off the convergence set. -/
+def limit (x : Zhat) : ℝ := max 0 (limUnder atTop (fun j => along j x))
+
+def Convergence : Prop :=
+  MemLp limit 2 H ∧ (∫ x, limit x ∂H) = Real.pi ∧
+  (∀ᵐ x ∂H, Tendsto (fun j => along j x) atTop (𝓝 (limit x))) ∧
+  Tendsto (fun j => eLpNorm (fun x => along j x - limit x) 2 H) atTop (𝓝 0)
+
+def zeroSet : Set Zhat := {x | limit x = 0}
+def finiteZeros : Set Zhat := ⋃ q : ℕ+, {x | finite q x = 0}
+
+/-- The almost-everywhere equality of zero sets in the A2 card. -/
+def ZeroLaw : Prop := zeroSet =ᵐ[H] finiteZeros
+
+def A2 : Prop := Convergence ∧ ZeroLaw
+
+def POS : Prop := ∀ᵐ x ∂H, 0 < limit x
+
+open scoped Classical
+
+def countOn (S : ℕ → Prop) (s : Finset ℕ) : ℕ := (s.filter S).card
+
+def windowOn (S : ℕ → Prop) (X : ℕ) : ℝ := (countOn S (Finset.Icc X (2*X)) : ℝ) / X
+
+def rateOn (S : ℕ → Prop) (N : ℕ) : ℝ := (countOn S (Finset.Icc 1 N) : ℝ) / N
+
+def window := windowOn IntCRT.exceptional
+def initialRate := rateOn IntCRT.exceptional
+
+def DensityZero : Prop := Tendsto initialRate atTop (𝓝 0)
+
+/-- Lane V, closed window with X+1 entries and denominator X. -/
+def V : Prop := limsup window atTop ≤ H.real zeroSet
+```
+
+[`analysis/wave3/R2/card.md` L9–9](../../../analysis/wave3/R2/card.md#L9-L9)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L46–54](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L46-L54)
+
+~~~~text
+Notation: `f_q` is the eventual-power local density profile at level `q`, and
+`f_∞` its profinite limit. LP means `f_q(a) > 0` for every `q` and every
+`a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
+
+| Step | Statement | Review status |
+|---|---|---|
+| V | `limsup_{X→∞} X⁻¹ #(E ∩ [X, 2X]) ≤ H(f_∞ = 0)`; hence POS ⇒ density(E) = 0 | AI-refereed (wave 3 R1: ACCEPT) |
+| A2 | `{f_∞ = 0} = ∪_q {f_q = 0}` Haar-a.e.; hence POS ⇔ LP | AI-refereed (wave 3 R2: ACCEPT with corrected literature scope; uses Pomerance–Shparlinski smooth orders). Deepest step; human review recommended |
+| P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
+~~~~
+
+A2 对应 [主定理 A 与式 (1)、(2)](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3)及 [定理 12 和命题 13](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。这里使用 f∞=πF。阶乘序列逐点取 limUnder 再截到非负，Limit.limit_agrees 证明在收敛点是原极限。A2 包含二次均值和几乎处处收敛、积分以及零集等式。不在此定义中宣称输出测度的构造结果。
+
+V 对应 [式 (1)](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=4)和 [§7.2](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。指标为自然数，闭区间 [X,2X] 的分母为 X。X=0 的取值不影响上极限。该表述以阶乘序列指定的极限代表计算零集，需另外核实 Convergence。
+
+## F8 · `AC.Limit.cylinder_mass`
+
+[`A303656lean/Cylinder.lean` L25](A303656lean/Cylinder.lean#L25)
+
+```lean
+theorem cylinder_mass (q : ℕ+) (a : ZMod q.val) : H.real (cylinder q a) = 1/q.val
+```
+
+```text
+AC.Limit.cylinder_mass : ∀ (q : ℕ+) (a : ZMod ↑q), AC.Limit.H.real (AC.Limit.cylinder q a) = 1 / ↑↑q
+```
+
+[`analysis/wave3/R2/card.md` L9–9](../../../analysis/wave3/R2/card.md#L9-L9)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L46–48](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L46-L48)
+
+~~~~text
+Notation: `f_q` is the eventual-power local density profile at level `q`, and
+`f_∞` its profinite limit. LP means `f_q(a) > 0` for every `q` and every
+`a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
+~~~~
+
+基础步骤。Zhat 取所有正模数上相容剩余类的闭加法子群，H 是用整个紧空间归一化的 Haar 测度。每个剩余类的质量精确为 1/q。
+
+实例见 `AC.Small.profinite120`。
+
+## F8 · `AC.Limit.proj_integral`
+
+[`A303656lean/Cylinder.lean` L38](A303656lean/Cylinder.lean#L38)
+
+```lean
+theorem proj_integral (q : ℕ+) (g : ZMod q.val → ℝ) :
+    (∫ x, g (proj q x) ∂H) = avg g
+```
+
+```text
+AC.Limit.proj_integral : ∀ (q : ℕ+) (g : ZMod ↑q → ℝ),
+  ∫ (x : AC.Limit.Zhat), g ((AC.Limit.proj q) x) ∂AC.Limit.H = AC.avg g
+```
+
+[`analysis/wave3/R2/card.md` L9–9](../../../analysis/wave3/R2/card.md#L9-L9)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L46–48](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L46-L48)
+
+~~~~text
+Notation: `f_q` is the eventual-power local density profile at level `q`, and
+`f_∞` its profinite limit. LP means `f_q(a) > 0` for every `q` and every
+`a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
+~~~~
+
+有限投影公式。适用于任意实函数，结论是 Haar 积分等于有限均匀均值。
+
+实例见 `AC.Small.profinite120`。
+
+## F8 · `AC.Limit.LP_iff_null`
+
+[`A303656lean/PosLP.lean` L52](A303656lean/PosLP.lean#L52)
+
+```lean
+theorem LP_iff_null : Local.LP ↔ H finiteZeros = 0
+```
+
+```text
+AC.Limit.LP_iff_null : AC.Local.LP ↔ AC.Limit.H AC.Limit.finiteZeros = 0
+```
+
+[`analysis/wave3/R2/card.md` L9–9](../../../analysis/wave3/R2/card.md#L9-L9)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+~~~~
+
+原 A2 的有限零集部分。无条件证明 LP 当且仅当所有有限零柱集的并为零测集。LP_iff_empty 还给出点态空集版本。未取用极限密度的零集等式。
+
+实例见 `AC.Small.profinite120`。
+
+## F8 · `AC.Limit.POS_iff_LP`
+
+[`A303656lean/PosLP.lean` L61](A303656lean/PosLP.lean#L61)
+
+```lean
+theorem POS_iff_LP (h : ZeroLaw) : POS ↔ Local.LP
+```
+
+```text
+AC.Limit.POS_iff_LP : AC.Limit.ZeroLaw → (AC.Limit.POS ↔ AC.Local.LP)
+```
+
+[`analysis/wave3/R2/card.md` L9–9](../../../analysis/wave3/R2/card.md#L9-L9)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L46–54](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L46-L54)
+
+~~~~text
+Notation: `f_q` is the eventual-power local density profile at level `q`, and
+`f_∞` its profinite limit. LP means `f_q(a) > 0` for every `q` and every
+`a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
+
+| Step | Statement | Review status |
+|---|---|---|
+| V | `limsup_{X→∞} X⁻¹ #(E ∩ [X, 2X]) ≤ H(f_∞ = 0)`; hence POS ⇒ density(E) = 0 | AI-refereed (wave 3 R1: ACCEPT) |
+| A2 | `{f_∞ = 0} = ∪_q {f_q = 0}` Haar-a.e.; hence POS ⇔ LP | AI-refereed (wave 3 R2: ACCEPT with corrected literature scope; uses Pomerance–Shparlinski smooth orders). Deepest step; human review recommended |
+| P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
+~~~~
+
+条件式，弱于无条件的 A2。给定 ZeroLaw 后，利用有限零柱集的正测性推出 POS 与 LP 等价。ZeroLaw 本身尚未证明。
+
+实例见 `AC.Small.profinite120`。
+
+## F8 · `AC.Limit.density_of_windows`
+
+[`A303656lean/Windows.lean` L61](A303656lean/Windows.lean#L61)
+
+```lean
+theorem density_of_windows (S : ℕ → Prop) (h : limsup (windowOn S) atTop ≤ 0) :
+    Tendsto (rateOn S) atTop (𝓝 0)
+```
+
+```text
+AC.Limit.density_of_windows : ∀ (S : ℕ → Prop),
+  Filter.limsup (AC.Limit.windowOn S) Filter.atTop ≤ 0 → Filter.Tendsto (AC.Limit.rateOn S) Filter.atTop (nhds 0)
+```
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L26–30](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L26-L30)
+
+~~~~text
+**Conjecture (Z.-W. Sun, OEIS A303656).** Every integer `n > 1` can be written
+as `a² + b² + 3^c + 5^d` with `a, b, c, d ≥ 0`.
+
+Let `R(n) = #{(c,d) : n − 3^c − 5^d ≥ 0 is a sum of two squares}` and
+`E = {n > 1 : R(n) = 0}`.
+~~~~
+
+V 的最后一步，对任意自然数集合。若闭区间计数除以 X 的实数上极限非正，则 [1,N] 计数除以 N 趋于零。另证每个窗口比率最终有界，排除无界实数 limsup 的歧义。
+
+实例见 `AC.Small.sparse_window`。
+
+## F8 · `AC.Limit.V_density`
+
+[`A303656lean/Windows.lean` L77](A303656lean/Windows.lean#L77)
+
+```lean
+theorem V_density (v : V) (h : POS) : DensityZero
+```
+
+```text
+AC.Limit.V_density : AC.Limit.V → AC.Limit.POS → AC.Limit.DensityZero
+```
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L52–52](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L52-L52)
+
+~~~~text
+| V | `limsup_{X→∞} X⁻¹ #(E ∩ [X, 2X]) ≤ H(f_∞ = 0)`; hence POS ⇒ density(E) = 0 | AI-refereed (wave 3 R1: ACCEPT) |
+~~~~
+
+条件式。从 V 的上极限不等式与 POS 推出原整数问题的例外集自然密度为零。未证明 V 本体。
+
+实例见 `AC.Small.sparse_window`。
+
+## F8 · `AC.Limit.chain`
+
+[`A303656lean/Windows.lean` L82](A303656lean/Windows.lean#L82)
+
+```lean
+theorem chain (a : ZeroLaw) (v : V) (n : NoCover) : DensityZero
+```
+
+```text
+AC.Limit.chain : AC.Limit.ZeroLaw → AC.Limit.V → AC.NoCover → AC.Limit.DensityZero
+```
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L46–54](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L46-L54)
+
+~~~~text
+Notation: `f_q` is the eventual-power local density profile at level `q`, and
+`f_∞` its profinite limit. LP means `f_q(a) > 0` for every `q` and every
+`a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
+
+| Step | Statement | Review status |
+|---|---|---|
+| V | `limsup_{X→∞} X⁻¹ #(E ∩ [X, 2X]) ≤ H(f_∞ = 0)`; hence POS ⇒ density(E) = 0 | AI-refereed (wave 3 R1: ACCEPT) |
+| A2 | `{f_∞ = 0} = ∪_q {f_q = 0}` Haar-a.e.; hence POS ⇔ LP | AI-refereed (wave 3 R2: ACCEPT with corrected literature scope; uses Pomerance–Shparlinski smooth orders). Deepest step; human review recommended |
+| P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
+~~~~
+
+[`analysis/wave3/R2/card.md` L9–9](../../../analysis/wave3/R2/card.md#L9-L9)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+有条件的逻辑合成。显式前提是零集等式 ZeroLaw、闭区间界 V 与全称 (N)。不宣称已证 A2、V 或 (N)。
+
+实例见 `AC.Small.composeQ`、`AC.Small.profinite120`、`AC.Small.sparse_window`。

@@ -1,4 +1,4 @@
-F1–F7 全部完成，已由 Lean 验证 D-CRIT、P05 / P113、L2、(N) ⇒ LP 和整数 CRT 条件推论。
+F1–F7 全部完成。F8 已写出 A2、V 的陈述，在零集等式、V 和 (N) 的前提下证明了例外集密度为零。
 
 ## 已形式化的定理
 
@@ -56,6 +56,9 @@ F1–F7 全部完成，已由 Lean 验证 D-CRIT、P05 / P113、L2、(N) ⇒ LP 
 |`AC.IntCRT.unique_class`、`AC.IntCRT.obstruction_iff`、`AC.IntCRT.integer_point`、`AC.IntCRT.integer_CRT_for`|R4 L16，整数 CRT 的单点及选定指数集合版本|
 |`AC.IntCRT.integer_CRT`、`AC.IntCRT.genuine_integer_CRT`|R4 L16，DOSSIER L26–30、L56|
 |`AC.Small.F120` 与 `AC.Small.raw120` 的独立重放|ACP model.py L22–48、L59–99，数值见 AUDIT.md|
+|`AC.Limit.cylinder_mass`、`AC.Limit.proj_integral`、`AC.Small.profinite120`|R1 L9 及 dossier L46–48，有限投影与 q=120 检验|
+|`AC.Limit.LP_iff_null`、`AC.Limit.POS_iff_LP`|R1 L9，后者显式以 ZeroLaw 为假设|
+|`AC.Limit.density_of_windows`、`AC.Limit.V_density`、`AC.Limit.chain`|R2 L17–21、dossier L46–54，V 和合成均为条件式|
 
 ## FINDINGS
 
@@ -73,10 +76,12 @@ P1 的真实零值前提与 (N) 的全称前提均未声称有独立证明。非
 
 整数 CRT 假设每个非负指数对都被某个赋值 1 的素数排除。未证明该全称假设或构造 genuine joint-nonregular 素数。实例取 7、19 和 lifts 9、23，得到 7604 mod 17689，排除 (0,0)、(1,0)，并证明 (0,1) 未被这组 lifts 排除。因此实例没有给出整数反例。
 
+F8 中 A2 的 L² 收敛和零集等式、V 的算术估计均未证。A2、V 是可展开的命题定义，未加入任何公理。
+
 ## 复现命令
 
 在本目录按 [TOOLCHAIN.md](TOOLCHAIN.md) 设置环境，运行 `lake build && python3 -I -B code/compare.py --check && python3 -I -B code/compare_model.py --check && python3 -B code/audit.py --check`。
 
 ## 唯一最好的下一步
 
-在整库编译完成后验证顶层 `import Mathlib` 和最终可复现构建。
+对 A2 先验证有限零柱集上的极限为零，分离 POS ⇒ LP 的无条件方向。

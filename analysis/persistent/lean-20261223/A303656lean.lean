@@ -117,3 +117,9 @@ public import A303656lean.PanelQ
 public import A303656lean.SquareCRT
 public import A303656lean.IntegerCRT
 public import A303656lean.IntegerExample
+public import A303656lean.Zhat
+public import A303656lean.Limit
+public import A303656lean.PosLP
+public import A303656lean.Windows
+public import A303656lean.Cylinder
+public import A303656lean.LimitExample

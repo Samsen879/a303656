@@ -2425,5 +2425,98 @@
       "Small.integer_pairs"
     ],
     "test": "原文没有给出已知 genuine 素数。实例使用 7 和 19 以及两个指数对，只核验强化版的 CRT 机制。未将其称为 genuine 或全称反例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.cylinder_mass",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "基础步骤。Zhat 取所有正模数上相容剩余类的闭加法子群，H 是用整个紧空间归一化的 Haar 测度。每个剩余类的质量精确为 1/q。",
+    "examples": [
+      "Small.profinite120"
+    ],
+    "test": "模 120 的余数 50 给出质量 1/120。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.proj_integral",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "有限投影公式。适用于任意实函数，结论是 Haar 积分等于有限均匀均值。",
+    "examples": [
+      "Small.profinite120"
+    ],
+    "test": "f₁₂₀ 的积分和二阶矩分别是 π 和 π²·107/96。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.LP_iff_null",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "原 A2 的有限零集部分。无条件证明 LP 当且仅当所有有限零柱集的并为零测集。LP_iff_empty 还给出点态空集版本。未取用极限密度的零集等式。",
+    "examples": [
+      "Small.profinite120"
+    ],
+    "test": "q=120 的全部有限剩余类为正，且每个圆柱都非零测。全称 LP 未假定为真。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.POS_iff_LP",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "条件式，弱于无条件的 A2。给定 ZeroLaw 后，利用有限零柱集的正测性推出 POS 与 LP 等价。ZeroLaw 本身尚未证明。",
+    "examples": [
+      "Small.profinite120"
+    ],
+    "test": "核验模 120 层的严格正性。原模型的 ZeroLaw 未获得独立实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.density_of_windows",
+    "refs": [
+      "V:17-21",
+      "P:26-30"
+    ],
+    "comparison": "V 的最后一步，对任意自然数集合。若闭区间计数除以 X 的实数上极限非正，则 [1,N] 计数除以 N 趋于零。另证每个窗口比率最终有界，排除无界实数 limsup 的歧义。",
+    "examples": [
+      "Small.sparse_window"
+    ],
+    "test": "集合 {3,7} 的 X=2 窗口比率 1/2，之后上极限与自然密度为零。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.V_density",
+    "refs": [
+      "V:17-21",
+      "P:52-52"
+    ],
+    "comparison": "条件式。从 V 的上极限不等式与 POS 推出原整数问题的例外集自然密度为零。未证明 V 本体。",
+    "examples": [
+      "Small.sparse_window"
+    ],
+    "test": "核验一般窗口引理的实例，不将原问题的 POS 当作已有事实。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.chain",
+    "refs": [
+      "P:46-54",
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "有条件的逻辑合成。显式前提是零集等式 ZeroLaw、闭区间界 V 与全称 (N)。不宣称已证 A2、V 或 (N)。",
+    "examples": [
+      "Small.composeQ",
+      "Small.profinite120",
+      "Small.sparse_window"
+    ],
+    "test": "分别验证非空活跃面板的全输出正性、有限柱集和任意集合的窗口推导。这不是三项全称前提同时成立的实例。"
   }
 ]

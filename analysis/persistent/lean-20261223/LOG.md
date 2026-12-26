@@ -281,3 +281,17 @@
 - 16:45　Dyadic 单文件预检退出码 1。
 - 16:45　Dyadic 单文件预检退出码 0。
 - 16:45　F7 DONE。lake build 6013 jobs，fibrekit 二次比对通过，189 条定理和 274 个不同声明全部重新执行 #print axioms。无不许可依赖。Phase 0 的全库构建继续，并核对最后的 A2、V 接口。
+- 16:46　已推送 F7，351cd809b → 26b04793c。整库编译期间把 F8 的陈述和已预检的引理收进正常构建，保留开放部分为命题定义。
+- 12-26 16:46:10　Lean 单文件核验 `Zhat.lean` 通过。
+- 12-26 16:46:28　Lean 单文件核验 `Limit.lean` 通过。
+- 12-26 16:46:44　Lean 单文件核验 `PosLP.lean` 通过。
+- 12-26 16:46:55　Lean 单文件核验 `Windows.lean` 通过。
+- 12-26 16:48:21　Lean 单文件核验 `Cylinder.lean` 未通过（1 处），L43:13: error: typeclass instance problem is stuck。
+- 12-26 16:48:35　Lean 单文件核验 `Cylinder.lean` 通过。
+- 12-26 16:49:32　Lean 单文件核验 `LimitExample.lean` 未通过（1 处），L25:2: error: unsolved goals。
+- 12-26 16:49:39　Lean 单文件核验 `LimitExample.lean` 通过。
+- 16:50　Persistence 单文件预检退出码 1。
+- 16:50　Persistence 单文件预检退出码 1。
+- 16:51　Persistence 单文件预检退出码 1。
+- 16:51　Persistence 单文件预检退出码 0。
+- 16:54　F8 初步结果。lake build 6649 jobs，196 条定理及 283 个传递公理列表全量通过。完成相容剩余类、Haar 归一化、有限积分和条件链。
