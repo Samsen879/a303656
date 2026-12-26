@@ -1359,3 +1359,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 把单点计算同多点原生 incidence 的差距列入报告。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-69
+Lane / sub-task / target: A / (N) / 原生前缀的重方向 / P196 与 (N)
+Headline (one sentence): 真实前缀中已占至少四分之三权重的方向，在每个候选奇周期上排除率不超过 .645295836。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE
+Exact statement(s): P₀=10⁹，Tₑ 是 SCREEN §1 的六边形半径乘 φ(e)。对 Tₑ≥2000 且原生两符号合计 ≥3Tₑ/4 的本原 W 模正负号组成 Bₑ。全部奇 n≥5·10⁸ 均有 Σ_{e|n}e|Bₑ|/n ≤322647918/500000000。
+Hypotheses / conditions (verbatim): 原生 3,5，惰性素数 3<p≤10⁹，使用平方阶 e。候选 n 不要求 2n+1 为素数。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-62，P30 的 code/exterior.cpp 取阶函数。
+Proof location (section numbers of this report): SCREEN.md §§1–4。
+Most fragile step: 原生轴的模长转六边形后边界参数，第二矩含全对角，不同 n 的约数须一一压缩。
+Numerical checks done (what, code location, result): code/bridge.py 调用 prefix_ranks.cpp、prefix_screen.cpp，25424041 个原生标号、125000 个奇 e、59189 个压缩周期，直接与 fibrekit 对照 618 颗和 513623 个有序对。
+What this does NOT show: 数值是可去掉的候选占比上界，未给真实覆盖判定，也未声称有同样大的方向必须删除。
+Inputs still missing for the target: 接入全表必须再控新增部分的共同用量。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 选向时另外排除太短的关系，计同时命中高尾。
+=== END CARD ===
+```
