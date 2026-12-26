@@ -1117,3 +1117,21 @@ Inputs still missing for the target: 该单格中的大 C、较小共同阶和�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 先核 D<2^96 的全部 C<2^20 候选，以及若干小 D 族的无 C 截断证书。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-63
+Lane / sub-task / target: A / 联合检验的量级 / N-COND
+Headline (one sentence): 在共同截断和已校准的模型中，双侧偏差范数估计约 .00898，大 C 频率加倍时约 .01056。
+Claim type: HEURISTIC
+Polarity: NEUTRAL
+Exact statement(s): GRH §9，165120000 个样本，N>2^38、300001<D<2^300、q≤10^8 的两端同范围，Γ 按 (173)。无解析、有限面板或增长扣除。
+Hypotheses / conditions (verbatim): 抽样模型不作为 GRH 的推论。模型端用独立 Euler 局部亏阶和边际频率 G(D)/C²，真实小 C 以 GMP probable prime 后的实际幂同余计。异候选按边际相乘，同一 N 的不同阶互斥。各项如 GRH §9.2。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P209 (W2)，P-GRH-02、40、42、46、48–51、57。
+Proof location (section numbers of this report): GRH.md §9，给出模型与复查，无证明声称。
+Most fragile step: 三项相减的抽样方差和大 C 高重数共现，不受单次频率加倍保证。
+Numerical checks done (what, code location, result): code/residual.sh，6624 行批次结果，(m,t,ρ)=(0,2,.996) 平方量 .00008067664，批间 SE .00000869730。
+What this does NOT show: 没有证明 (220)，没有给未采区域或极端共现的上界。
+Inputs still missing for the target: 完整偏差的算术上界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 直接用可核验的共同阶代替更大一段的条件模拟，核对真实截断。
+=== END CARD ===
