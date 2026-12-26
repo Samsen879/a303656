@@ -65,3 +65,7 @@
 - 12-26 14:17:35　Lean 单文件核验 `PairExample.lean` 未通过（3 处），L46:12: error: don't know how to synthesize implicit argument `k`。
 - 12-26 14:17:59　Lean 单文件核验 `PairExample.lean` 通过。
 - 14:21　F3 的 lake build 成功。23 个主定理、含实例 30 条传递公理清单通过，模 15 的两条不相交直线给出 1/75 的共同低位乘积和 8/75 的整轮 Ψ。运行提交前构建和指定分支 push。
+- 12-26 14:22:55　Lean 单文件核验 `Inert.lean` 通过。
+- 12-26 14:23:41　Lean 单文件核验 `SmallPrimes.lean` 未通过（2 处），L38:4: error: Type mismatch: After simplification, term。
+- 12-26 14:23:48　Lean 单文件核验 `SmallPrimes.lean` 通过。
+- 14:24　指定分支已收到 F3 a68984dce。F4 首批构建成功。阶的最小性在四个小素数上直接用 decide 逐指数验证，另有 v₂、奇数部分和支撑的通用证明。后台 CRT 模块批次通过，最高 PSS 2098 MiB。

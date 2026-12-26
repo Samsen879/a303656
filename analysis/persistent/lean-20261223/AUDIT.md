@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 23 个主定理条目，连同实例共检查 30 个不同声明。
+共 27 个主定理条目，连同实例共检查 35 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -327,3 +327,63 @@ D=9，两个 H_{p|d} 均为 5，W=W′=1/15。证明 0 < 期望 ≤ 1/75。
 共用前文实例 `AC.Lines.linesMoment`。
 
 共用前文实例 `AC.Lines.linesEquation`。
+
+## F4 · `AC.IP.v2`
+
+```text
+#print axioms AC.IP.v2
+'AC.IP.v2' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+核验 31−1 的 2 进指数等于 1。
+
+[`AC.Small.inertExamples`](A303656lean/SmallPrimes.lean#L53)
+
+```text
+AC.Small.inertExamples : (AC.Small.p7.h = 3 ∧ AC.Small.p7.g = 3) ∧
+  (AC.Small.p19.h = 9 ∧ AC.Small.p19.g = 9) ∧
+    (AC.Small.p31.h = 15 ∧ AC.Small.p31.g = 3) ∧
+      (AC.Small.p43.h = 21 ∧ AC.Small.p43.g = 21) ∧
+        Odd AC.Small.p31.h ∧
+          Odd AC.Small.p31.g ∧
+            AC.Small.p31.h ∣ 15 ∧
+              AC.Small.p31.g ∣ 15 ∧
+                AC.Small.p31.grid.primes.Nonempty ∧
+                  (∀ j ∈ AC.Small.p31.grid.primes, Odd j) ∧
+                    (↑AC.Small.p31 - 1).factorization 2 = 1 ∧ AC.value 7 (0, 1) 2 2 = 0
+#print axioms AC.Small.inertExamples
+'AC.Small.inertExamples' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F4 · `AC.IP.periods`
+
+```text
+#print axioms AC.IP.periods
+'AC.IP.periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+以有限个正指数检验最小性，内核计算 7、19、31、43 的周期，结果依次为 (3,3)、(9,9)、(15,3)、(21,21)。
+
+共用前文实例 `AC.Small.inertExamples`。
+
+## F4 · `AC.IP.support_nonempty`
+
+```text
+#print axioms AC.IP.support_nonempty
+'AC.IP.support_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+31 的两轴深度不同，在其支撑上验证非空与逐个奇性。
+
+共用前文实例 `AC.Small.inertExamples`。
+
+## F4 · `AC.value_exp`
+
+```text
+#print axioms AC.value_exp
+'AC.value_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=7、c=(0,1)、a=b=2 时值为零。
+
+共用前文实例 `AC.Small.inertExamples`。

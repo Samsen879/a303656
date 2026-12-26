@@ -17,3 +17,5 @@ public import A303656lean.Primary
 public import A303656lean.Trace
 public import A303656lean.Panel
 public import A303656lean.PairExample
+public import A303656lean.Inert
+public import A303656lean.SmallPrimes

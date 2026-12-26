@@ -976,3 +976,124 @@ $$
 式 (9) 与二阶矩上界的合成。A 是任意正周期对，F 是逐行逐列至多一点的真实集合。hfit 仅为两个轴的整除，hw 是实际密度上界。AC.Psi 取 top=k 的标签、低位素因子集合、L=max(s,t)、逐轴 gcd 和三项 C。用 R.erase p 实现有序异标签对，AC.psi_onGrid 保证共享坐标只计一次。取 W=1/H 即 TARGET 版本。F4–F5 将验证惰性素数的具体代入。
 
 实例见 `AC.Lines.linesMoment`、`AC.Lines.linesEquation`。
+
+## F4 · `AC.IP.v2`
+
+[`A303656lean/Inert.lean` L53](A303656lean/Inert.lean#L53)
+
+```lean
+theorem v2 : (p.val - 1).factorization 2 = 1
+```
+
+```text
+AC.IP.v2 : ∀ (p : AC.IP), (↑p - 1).factorization 2 = 1
+```
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L73–73](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L73-L73)
+
+~~~~text
+- **Inert prime:** a prime `p > 3` with `p ≡ 3 (mod 4)`; then `v₂(p − 1) = 1`.
+~~~~
+
+等价。Inert 是原文三个条件的合取，IP 是满足条件的自然数子类型，v₂ 直接用 Nat.factorization。
+
+实例见 `AC.Small.inertExamples`。
+
+## F4 · `AC.IP.periods`
+
+[`A303656lean/Inert.lean` L113](A303656lean/Inert.lean#L113)
+
+```lean
+theorem periods :
+    p.h = ordCompl[2] (orderOf (3 : ZMod p.val)) ∧
+    p.g = ordCompl[2] (orderOf (5 : ZMod p.val)) ∧
+    Odd p.h ∧ Odd p.g ∧ p.h ∣ (p.val - 1) / 2 ∧ p.g ∣ (p.val - 1) / 2
+```
+
+```text
+AC.IP.periods : ∀ (p : AC.IP),
+  p.h = orderOf 3 / 2 ^ (orderOf 3).factorization 2 ∧
+    p.g = orderOf 5 / 2 ^ (orderOf 5).factorization 2 ∧ Odd p.h ∧ Odd p.g ∧ p.h ∣ (↑p - 1) / 2 ∧ p.g ∣ (↑p - 1) / 2
+```
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L73–76](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L73-L76)
+
+~~~~text
+- **Inert prime:** a prime `p > 3` with `p ≡ 3 (mod 4)`; then `v₂(p − 1) = 1`.
+- `h3(p) = ord_p 9 = oddpart(ord_p 3)` and `h5(p) = ord_p 25 = oddpart(ord_p 5)`.
+  Both are **odd** and both divide `(p − 1)/2`. Put `H_p = max(h3, h5)`.
+  `supp(p)` is the set of primes dividing `h3(p)·h5(p)`; all of them are odd.
+~~~~
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L15–17](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L15-L17)
+
+~~~~text
+**PROVED（乘积表示）**　本文的统一条件为「固定 $c\in\{0,1\}^2$，$T$ 为有限个互异的素数 $p>3,\ p\equiv3\bmod4$，每个 $z_p\in\mathbb F_p$ 在所有行和低位状态中固定，按素数递增揭示完整 prime-primary 坐标，$0<\delta_k\le1/2$。」空 $T$ 的空并集有避点，以下取非空 $T$。
+
+记 $h_p=\operatorname{ord}_p9,\ g_p=\operatorname{ord}_p25,\ H_p=\max(h_p,g_p)$，两周期均整除奇数 $(p-1)/2$。事实上，乘以非零域元素会置换全部非零剩余类，将它们相乘即得该元素的 $(p-1)$ 次幂为 1，再分别取底 3 和 5 即可。设 $N_3=\operatorname{lcm}_{p\in T}h_p,\ N_5=\operatorname{lcm}_{p\in T}g_p$。取 $\ell_1<\cdots<\ell_n$ 为 $N_3N_5$ 的不同素因子，写
+~~~~
+
+等价。周期逐字定义为 ZMod 上的 orderOf，奇数部分采用 ordCompl[2]。先在非零元素构成的有限群用群阶，再用平方的阶及 v₂(p−1)=1。
+
+实例见 `AC.Small.inertExamples`。
+
+## F4 · `AC.IP.support_nonempty`
+
+[`A303656lean/Inert.lean` L134](A303656lean/Inert.lean#L134)
+
+```lean
+theorem support_nonempty : p.grid.primes.Nonempty
+```
+
+```text
+AC.IP.support_nonempty : ∀ (p : AC.IP), p.grid.primes.Nonempty
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L25–28](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L25-L28)
+
+~~~~text
+F_p=\{(a,b):3^{c_1}9^a+5^{c_2}25^b=z_p\bmod p\},\quad
+\omega_p=\mu(F_p),\qquad w_p=w_p^c=\max_{v\in\mathbb F_p}\mu(F_p^c(v)).
+$$
+权重在原 $h_p\times g_p$ 环面和在 $G$ 中相同，因为每个原点的 lift 数相等。支撑非空，因为 $h_p=1$ 将要求 $p\mid8$。将 $p$ 分配给其支撑中最大素因子 $\ell=\ell_k$ 所在的轮 $R_k$。记 $J_p=\{j<k:\ell_j\mid h_pg_p\}$。整块揭示保留 dossier §4 的 $\operatorname{top}(p)$ 分组，也使每次计算都对应一个真实完整的 slice。
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L73–76](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L73-L76)
+
+~~~~text
+- **Inert prime:** a prime `p > 3` with `p ≡ 3 (mod 4)`; then `v₂(p − 1) = 1`.
+- `h3(p) = ord_p 9 = oddpart(ord_p 3)` and `h5(p) = ord_p 25 = oddpart(ord_p 5)`.
+  Both are **odd** and both divide `(p − 1)/2`. Put `H_p = max(h3, h5)`.
+  `supp(p)` is the set of primes dividing `h3(p)·h5(p)`; all of them are odd.
+~~~~
+
+等价。支撑定义为周期乘积的不同素因子集，证明 h=1 会给出 p∣2。support_odd 另证每个支撑素数为奇数。
+
+实例见 `AC.Small.inertExamples`。
+
+## F4 · `AC.value_exp`
+
+[`A303656lean/Inert.lean` L25](A303656lean/Inert.lean#L25)
+
+```lean
+theorem value_exp (n : ℕ) (c : Parity) (a b : ℕ) :
+    value n c a b = 3 ^ (c.1.val + 2 * a) + 5 ^ (c.2.val + 2 * b)
+```
+
+```text
+AC.value_exp : ∀ (n : ℕ) (c : AC.Parity) (a b : ℕ), AC.value n c a b = 3 ^ (↑c.1 + 2 * a) + 5 ^ (↑c.2 + 2 * b)
+```
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L77–81](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L77-L81)
+
+~~~~text
+- **Parity class** `c = (c1, c2) ∈ {0,1}²`: the exponents are `α = c1 + 2a` and
+  `β = c2 + 2b`.
+- **Fibre:** `F_p^c(z) = {(a, b) ∈ Z/h3 × Z/h5 : 3^{c1}·9^a + 5^{c2}·25^b ≡ z (mod p)}`,
+  read as a periodic subset of `Z²` (or of `Ẑ²`). For fixed `p` and `c`, the
+  fibres over `z ∈ F_p` partition the class.
+~~~~
+
+更强。对每个自然数模数以及两非负坐标成立；在惰性素数上专门给出 parity class 的指数等式。
+
+实例见 `AC.Small.inertExamples`。

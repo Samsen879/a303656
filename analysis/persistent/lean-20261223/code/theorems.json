@@ -282,5 +282,55 @@
       "Lines.linesEquation"
     ],
     "test": "模 15 两线在第 5 块同时计费，δ=1/2，J={3}，Ψ=8/75。第二个实例排除了把比例乘积误换成同点相交。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.v2",
+    "refs": [
+      "P:73"
+    ],
+    "comparison": "等价。Inert 是原文三个条件的合取，IP 是满足条件的自然数子类型，v₂ 直接用 Nat.factorization。",
+    "examples": [
+      "Small.inertExamples"
+    ],
+    "test": "核验 31−1 的 2 进指数等于 1。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.periods",
+    "refs": [
+      "P:73-76",
+      "D:15-17"
+    ],
+    "comparison": "等价。周期逐字定义为 ZMod 上的 orderOf，奇数部分采用 ordCompl[2]。先在非零元素构成的有限群用群阶，再用平方的阶及 v₂(p−1)=1。",
+    "examples": [
+      "Small.inertExamples"
+    ],
+    "test": "以有限个正指数检验最小性，内核计算 7、19、31、43 的周期，结果依次为 (3,3)、(9,9)、(15,3)、(21,21)。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.support_nonempty",
+    "refs": [
+      "D:25-28",
+      "P:73-76"
+    ],
+    "comparison": "等价。支撑定义为周期乘积的不同素因子集，证明 h=1 会给出 p∣2。support_odd 另证每个支撑素数为奇数。",
+    "examples": [
+      "Small.inertExamples"
+    ],
+    "test": "31 的两轴深度不同，在其支撑上验证非空与逐个奇性。"
+  },
+  {
+    "goal": "F4",
+    "name": "value_exp",
+    "refs": [
+      "P:77-81"
+    ],
+    "comparison": "更强。对每个自然数模数以及两非负坐标成立；在惰性素数上专门给出 parity class 的指数等式。",
+    "examples": [
+      "Small.inertExamples"
+    ],
+    "test": "p=7、c=(0,1)、a=b=2 时值为零。"
   }
 ]
