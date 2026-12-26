@@ -53,7 +53,7 @@ $b_u=(\alpha_u-\delta_u)_+/(1-\delta_u)$，其余质量给好子集，内部各�
 |D 的一般有效非零价|$H\le p^{.547}$ 的光滑例外倒数和有限，另有非零最大值二择一|细窗对应倒数和幂趋近 $.6967346701\ldots$|倒数和 BLOCKED，更强的逐窗幂 OPEN|
 |F、A 守恒价|随对应原价|随对应原价|BLOCKED，P-WALL-11|
 |U、逐点去重、实核变序|原相加式 NOT BLOCKED，统一二阶预算仍需共同测度下的最大 incidence|二阶相应幂 $.8483673350\ldots$，正部 $.6967346701\ldots$|P-WALL-11–12、17、37。原生 $H$ 超半密度一 OPEN|
-|(N)|共同测度下同时约束一切投影；原生 $H$ 超半密度一 OPEN|共同测度最大 incidence 幂 $.6967346701\ldots$|B(2) 成立。相对模型中 (N) 与实核正部的 $\operatorname{req}_1$ 恰为 $1/2$|
+|(N)|共同测度下同时约束一切投影；原生 $H$ 超半密度一 OPEN|共同测度最大 incidence 幂 $.6967346701\ldots$|B(2) 成立。相对模型中 (N) 与实核正部的 $\operatorname{req}_1$ 恰为 $1/2$，$\operatorname{req}\le7/9$|
 
 表内 $w,D,\nu$ 的幂都按各自对象读，不能直接填到 $H$ 栏。「NOT BLOCKED」只指已反驳相加下界。原生正部或二阶的完整无条件充分性均未由此通过。
 
@@ -92,13 +92,15 @@ $$
 $$
 用独立目标先验作一次后验 KL 比较，按每颗输出频率更新先验，混合极限同时取到各颗最大值。任意给定的避点选择都适用。该式和 [INFORMATION (I1)–(I3)](INFORMATION.md) 进一步给实际核必要量。若实核二阶有统一预算 $b_0<1$，相应最大值之和 $O(\sqrt R)$，若仅正部有统一余量则为 $O(R)$。直接 (N) 有 $O(X^b)$。特别在 $S_{.304}$ 上，直接 (N) 已迫使同一 $\nu$ 在几乎所有标签上对每个目标给出 $\le p^{-.69}$ 的界。这里 $\nu$ 可以偏离 Haar。Proposition H 的 $\sum1/p$ 正是不能把全体标签的一阶和压成小常数的理由，并不反驳上面的投影预算。
 
+在原生输入上，[DIRECTIONS (U11)–(U17)](DIRECTIONS.md) 给出一种通过大投影测试的共同测度。先选两颗不同的小素数作方向，给第二轴随机符号，再乘同一个随机单位。零目标用整数积的高度，非零点用方向间行列式的间距。当 $h=g\le X^{7/9}$ 时，有 $\sum l_p(\nu)\le2^{26}(\log X)^3 X^{7/27}$。这比 $b=.304$ 的放宽整窗容量小。但 (U2) 还含许多实际支撑很短的子面板，不能由整窗推出。
+
 ### 3.4 相对障碍的三条独立读法
 
 |要保留的输入|正面与负面|代价和边界|
 |---|---|---|
 |实际原生阶分布和任意前缀|[MODEL](MODEL.md)、[POWER](POWER.md)、[MULTIPLE](MULTIPLE.md)。只动 $Z^{o(1)}$ 颗，仍有真正全覆盖。加强版甚至在 $S_{.304}$ 的子面板上违背上面的共同测度预算无界倍。|只取负面时未改处全用原生底数，允许极稀疏的小阶。|
 |所有固定方向最终逐颗有固定超半幂，每个 $a<1$ 都密度一|[HIGHORDER §8](HIGHORDER.md) 第一对 $\mathcal H_\pm$。真实二阶 $<.955$ 对任意晚全覆盖。两表逐颗同 $h,g$、各 $N_p^c(z)$、支撑与 trace 多重集。|两表彼此在 $p\le Z$ 至多 $2Z^{.651}$ 处不同。实际原生前缀至 $10^9$。其共同背景是模型。|
-|全部趋零增量的阶分布基线，且每个固定方向最终逐颗大于 $\sqrt p\exp(\log p/\log\log p)$|[HIGHORDER §8](HIGHORDER.md) 第二对 $\mathcal H'_\pm$。正表实核正部 $<.965$，负表仍任意晚全覆盖。对所有 $c>1/2$，二者都不满足 $E_1(c)$。|区别正部与二阶。第二对不再声称每个 $a<1$ 都有密度一大阶，也不把原生阶分布逐项复制给背景。|
+|全部趋零增量的阶分布基线，且每个固定方向最终逐颗大于 $\sqrt p\exp(\log p/\log\log p)$|[WHOLE](WHOLE.md) 在 [HIGHORDER §8](HIGHORDER.md) 第二对上给出 $\mathcal W_\pm$。正表实核正部 $<.965$，负表仍任意晚全覆盖。对所有 $c>1/2$，二者都不满足 $E_1(c)$，对任何 $a>7/9$ 连 $E(a)$ 也不满足。|区别正部与二阶。第二对不再声称每个 $a<1$ 都有密度一大阶，也不把原生阶分布逐项复制给背景。|
 
 **全覆盖的机制。** 第一行用高素数幂支撑的方向分表，短方向被删后用较小支撑的标量点补齐。还可仅在一个有限窗内要求两个底数各自来自一个共同的大整数，连同前缀和固定幂剩余商一起保留，见 [GLOBAL](GLOBAL.md)。这个变体放弃了无限稀疏的改动数保证。
 
@@ -115,6 +117,17 @@ $$
 
 **逆向检验。** 第三行另按 [SWITCH](SWITCH.md) 和 [NOEXPONENT (L6)](NOEXPONENT.md) 在每个固定奇模数的每个惰性单位类、每个足够晚的窗中插入正比例的两阶近根号标签。对每个 $c>1/2$ 和 $b>e^{-1/4}/2$，这些标签有 $\sqrt p<\min(h,g)\le H<p^c$。比例依赖 $c,b$ 和进程。它们的联合阶接近满阶，且 $q\ge X^{.3894}$。[LIGHT](LIGHT.md) 在相同历史下把七次相加矩连同全部交叉项付清，接入正部。于是**正表能避，但相加原价的 (W0) 已失败**。这就给出相对模型中 $\operatorname{req}_1=1/2$ 的上界。这里的联合阶及最大素因子输入没有推广到所有原生光滑标签。
 
+### 3.5 正比例本身的反向检验
+
+第三行同时满足比上面逆向检验更强的性质。对每个 $\alpha>7/9$，在每个充分晚的 $S(Y,1)$ 中 $H>p^\alpha$ 只占 $o(1)$。这说明在所列信息类中，**(N) 与实核正部的正比例 req 至多为 $7/9$**。相加行价则至少为 $.848367\ldots$。两个界都针对原来的 $S$。
+
+证明见 [SHARED](SHARED.md)、[PACKING](PACKING.md)、[WHOLE](WHOLE.md)。在原来两组特殊标签之外的标号，令 $n=(p-1)/2$。保留小素数部分 $F$，从其余完整素数幂里抽出两组互素的 $A,B'$，均至少 $X^{2/9-\epsilon}$。两轴分别缺少其中一组。$D\ge n/F$，而 $H\le X^{7/9+\epsilon}$。总体费用的关键是同一个 $q$ 轮上 $n/q$ 互异。$s=\log_X(AB')$ 较小时用 P276 低位二阶矩。其余在 $\log_X q=Q$ 处，用 P361 先在完整环面标出高占用格，再对余项计高次矩。两种可付的范围合起来在 $Q\ge\epsilon$ 时包括
+$$
+            s\le\max(1/2+Q,(3+\lambda)Q)-\epsilon,
+            \qquad \lambda=\mathbf1_{q\mid(h,g)} .
+$$
+P-WALL-46 把两组同时配到所需范围，关键小段是没有子集能达到 $[1,5/4]$ 倍最低缺额的情形。此时中等大小因子的三元组只能全部落在区间同一侧，用最小六项或八项。让精度逐窗递增，并把 $S$ 略放宽到 $.46$ 做分配，最后回到任意平移的 $S$。保留全部方向的准确阶高度用 (Y11) 中公共部分的单位斜率。所有费用在同一实际历史中用 (Y13)–(Y14) 拼接。这些可付条件依赖模型里安排好的因子分配，原生 $3,5$ 没有这项输入。
+
 ## 4. 数值与重放命令
 
 从仓库根运行。每个脚本开头说明重放入口。除已注明的 C++17、GMP 外只需 Python 3 标准库。各组可单独执行，长计算分开运行。
@@ -122,12 +135,12 @@ $$
 ```sh
 python3 -I -B analysis/wave4/tools/test_fibrekit.py
 cd analysis/persistent/wall-20261223
-for name in baseline targets caps overlap trees information common
+for name in baseline targets caps overlap trees information common directions
 do
     python3 -I -B -S "code/$name.py"
 done
 python3 -I -B -S code/overlap.py --direct
-for name in shifted moments reflection halves thresholds switch light no_exponent
+for name in shifted moments reflection halves thresholds switch light no_exponent shared packing whole
 do
     python3 -I -B -S "code/$name.py"
 done
@@ -145,6 +158,7 @@ done
 |极光滑子窗|$X=2^{22}$ 时 $S_{.304}$ 有 2035 颗，$3\mid p-1$ 有 1451 颗。|[HALVES §7](HALVES.md)、[LIMITS §5](LIMITS.md)|
 |有限同阶两表|$S_{.304}(10^9,1)$ 取 1248 颗，局部 $h=g=53$。负表 2809 点至少八重全盖。正表同目标只中 131 点，异号、同号所有目标最大 1300、2496 点。|[MULTIPLE §4](MULTIPLE.md)，有限例允许方向重复|
 |逐颗超半版|2048 个子集缩尺选位最小数 37。另在 $D=1309$ 逐点核验 1713481 个局部输入的补点规则及 44 组两表 fibre。|[RESERVE §4](RESERVE.md)、[HIGHORDER §7](HIGHORDER.md)，这两项未枚举天文尺度的完整覆盖|
+|整窗反向检验|9468 次低位投影，652074 个整数分拆先按间隔筛选，30852 颗惰性标号做缩尺分组。另有 5528 颗做赋值。|[SHARED §4](SHARED.md)、[PACKING §3](PACKING.md)、[WHOLE §5](WHOLE.md)|
 
 同一目录另行复算实际前缀和背景参照。
 
@@ -176,20 +190,20 @@ python3 -I -B -S code/twin_replay.py check
 
 ```text
 === RESULT CARD ===
-Claim ID: P-WALL-42
-Lane / sub-task / target: A / 逐颗超半的完整同阶两表 / P196 与 (N)
-Headline (one sentence): 每个固定方向最终逐颗超半、每个小于 1 的阶指数都密度一、所有已得光滑窗放宽总量测试都通过，(N) 仍可有相反真值。
+Claim ID: P-WALL-47
+Lane / sub-task / target: A / 对原 S 的正比例 req 上界 / P196 与 (N)
+Headline (one sentence): 在同阶正反模型中，正表实核正部可付且原 S 上 H 的每个高于 7/9 的指数只有密度零，两表仍有相反的 (N)。
 Claim type: NEGATIVE STRUCTURAL
 Polarity: NEGATIVE
-Exact statement(s): 第一对 H± 满足 (K16)、(O1)、所有 β>.302 的 (W0)、(Z1) 放宽尾任意小，一面实核二阶 <.955，一面任意晚覆盖且 (U7) ≥X^.016。第二对 H′± 以 (K17) 逐颗保护替代 (K16)，保留 (L6) 和 (L7) 的相对 req₁ 等式，一面正部 <.965、一面覆盖。两对各自逐颗同 h,g、点数和 trace，差异 ≤2Z^.651。
-Hypotheses / conditions (verbatim): HIGHORDER §8 的全部真实惰性素数上的局部底数模型，二进选窗、B₀,B₁ 逐窗增长。每种正表对全部有限面板、所有固定目标。起点未有效化。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-24、29–30、32–33、37、40–41；EXCESS、GROWTH 见 P-WALL-29。
-Proof location (section numbers of this report): HIGHORDER.md §8。
-Most fragile step: 先固定每窗的稀薄度再选起点。第二对用正部并保留同一历史，一般不声称全体二阶界或 (W0)。
-Numerical checks done (what, code location, result): code/high_order.py 重放单窗并用分数核两项预算；背景前缀收据 P30，近根号插入 P32–33。
-What this does NOT show: 不证明原生阶逐颗越过平方根，也不以改变过的两表决定原生 (N)。
-Inputs still missing for the target: 要判定原生结论仍需真实跨标签兼容性。
+Exact statement(s): 在 P42 第二对保留的约束下另有两表 W± 满足 (Y9)。W+ 真实 (X1) 正部 <.965，W− 任意晚固定覆盖。相对模型中 (N) 和该正部预算的 req≤7/9，req₁=1/2。两表各自保留 (K17) 及 (L6)，D=p^(1−o(1)) 除 O(Z^.651) 颗，所有方向准确阶满足 (O1)。
+Hypotheses / conditions (verbatim): WHOLE §§1–2 的完整局部底数表，真实前缀至 10^9。正表任意固定 parity 和 targets。上界要求模型类含正表，req₁ 下界还用分布基线。起点未有效化，费用常数有效。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P195；P-WALL-24、29–33、41–42、45–46。
+Proof location (section numbers of this report): WHOLE.md §§1–4。
+Most fragile step: C′ 与 e 的 gcd 在分组内固定；正部划分须按二进窗共同分摊，在同一历史上调用费用。
+Numerical checks done (what, code location, result): code/whole.py 验 5528 颗标号的方向与分组，18522 个分摊，P46 另验缩尺 (Y7)。
+What this does NOT show: 未给出固定 3,5 的 H 上界、(N) 或 T。未断言该正表的实际二阶必小。
+Inputs still missing for the target: 欲进一步分离正比例要求，需要减少共用因子在次大素数处造成的条件损失。
 Suggested target status: DONE
-Proposed next sub-task (at most 3 lines): 区分子面板障碍和正比例整窗本身的约束。
+Proposed next sub-task (at most 3 lines): 检验提前启动与 1/4 的两组缺额。
 === END CARD ===
 ```
