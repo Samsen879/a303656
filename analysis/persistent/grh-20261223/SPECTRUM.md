@@ -103,3 +103,80 @@ python3 -I -B -S code/spectral.py
 ~~~
 
 从素数幂反向枚举 $11\le N<65536,\ N\equiv3\bmod4$，共 16382 个候选。中心为素数 3282 个，中心为真素数幂 10 个。115 个可能的异位项与逐 $\ell\mid M$ 枚举相符，其中底数 $3\bmod4$ 且幂次奇的有 10 个。另在 $\ell\le181,\ 3\le a,\ \ell^a\le2^{31}$ 的反查中得到 346 个 $N>10^7$ 的例子，含 $N=1073315883,\ n=1073283121$。核 $24\le b\le1024$ 的有理端点，再选 26 例以有理区间检查 $I_2$ 和归一化，其中 21 例有异位项、3 例为真幂。此处 $\int_{-1}^1t^j(1-t^2)^Bdt$ 用分部积分递推，$e^{t/3}$ 取到 32 次并加余项，$2c_2$ 取 $[1.320,1.322]$。没有用机器求实际零点。
+
+## 4. 只用指定域的联合零点和（P-GRH-61 · CONDITIONAL）
+
+假设为 §1 原文和 [RESIDUE §1](RESIDUE.md) 的确定参数 $Q,\mathcal L$。对每个 $c,t$，下述谱检验与 (220) 相差至多 $4\cdot10^{-10}$。也可用单次舍入给出无误差版本。将有限的点态替换放在 (220) 的同一个检验向量内，才保留不同域的相消。
+
+### 4.1 完全确定的形式权
+
+对每个奇 $M,\ N=2M+1>10^7$ 和 $h,g\mid M$，**不测 $N$ 素性**。$D=[h,g]$。把 (219) 依原定义代入 $N,M,h,g$，得 $W^\natural(M,h,g)$，只作下列说明。
+
+* $D=1$ 或 $N>2^{38},D\le300001$ 取 0。前者在实际素数上不出现，后者由 [P-NTAIL-93](../n-tail-20261213/COMPRESS.md) 排除。$N\le2^{38},q<Q$ 及 $(C,D)\in\mathcal L$ 一律取 0。在 $N\le2^{38}$ 的未付前缀按 RESIDUE §1.2 原系数。
+* 零目标的模幂检验直接改成 $\epsilon_3(N)^{c_1}\epsilon_5(N)^{c_2}=-1$。这里 $\epsilon_3=-1$ 当 $N\equiv1\bmod3$，其余 $+1$。$\epsilon_5=+1$ 当 $N\equiv\pm1\bmod5$，其余 $-1$。确实对于实际素数，$M/D$ 为奇数，故 $3^D,5^D$ 分别是两个平方符号。由 [HEIGHT §2 的符号筛](../n-tail-20261213/HEIGHT.md) 的单位根证明，$-3$ 是平方等价于有非平凡三次单位根（方程 $x^2+x+1=0$），而 $-1$ 非平方。取代数闭包内本原五次单位根 $z$，$x=z+z^{-1}$ 满足 $x^2+x-1=0$，有 $x^N=x$ 等价于 $z^N=z$ 或 $z^{-1}$，故 5 为平方恰在 $N\equiv\pm1\bmod5$。对合数只按定义取值。
+* (215) 只测试该类型的表列条件，包括 (216) 的两条补充和 (207)–(208)。不需知道实际目标。$N>2^{38}$ 时有 $0\le W^\natural\le W_0$，其中 $W_0$ 见 RESIDUE §1.3，包含 $\Gamma$、不删类型、不截顶。这里 (173) 的 $\Gamma\ge1$，因为第二支有 $41/(16\sqrt[3]{16})>1$。
+
+沿用 (220) 的 $\sigma=\sigma_j(M,h,g),\ \psi_j,\ B_{j\sigma}$，以 $\nu^\dagger=L(M)\varphi(h)\varphi(g)/(M^2\log N)$ 写
+$$
+ \begin{split}
+ W^\flat(M,h,g)&=W^\natural(M,h,g)
+                  -\log N\sum_{j\ge38}\psi_j(N) B_{j\sigma}(t),\\
+ \mathcal A_c(t)&=\sum_{M,h,g}\nu^\dagger\big(W_0-W^\natural\big),\\
+ \mathcal F(t)&=\sum_{D>1,\ D\ {\rm odd}}d_D F^\circ(D) S_D(t),\\
+ K_{M,u,v}(c,t)&=\frac1{\log N}
+    \sum_{x\mid u,\ y\mid v}\mu(u/x)\mu(v/y)\,W^\flat(M,M/x,M/y).
+ \end{split}                                                       \tag{230}
+$$
+上式 $M$ 的范围是本节开头所定。$\mathcal A_c$ 在 $Q=\infty$ 时非负。若 $Q$ 有限，须保留其中来自未收前缀的负项。各形式量仅由整数、因子分解及规定的实函数确定。
+
+### 4.2 有误差和无误差两种陈述
+
+记 (220) 左边为 $\mathcal D_c(t)$。定义
+$$
+ \begin{split}
+ \Sigma_c(t)&=\lim_{x\to\infty}
+       \sum_{\substack{M\ {\rm odd}\\10^7<2M+1\le x}}
+           \sum_{u,v\mid M} K_{M,u,v}(c,t)\,Z_{M,u,v},\\
+ \mathcal D_c(t)&=\Sigma_c(t)-\mathcal A_c(t)-\mathcal F(t)+E_c(t),
+                    \qquad |E_c(t)|<4\cdot10^{-10}.                 \tag{231}
+ \end{split}
+$$
+两端同时有限或同时为正无穷，误差按下节的绝对收敛级数定义。若 $Q=\infty$，可换为 $|E_c|<3\cdot10^{-16}$。因此 $\Sigma_c(t)-\mathcal A_c(t)-\mathcal F(t)\le\delta-4\cdot10^{-10}$ 对所有 $c,t$ 是 (220) 的充分条件。也可在 (231) 中以
+$$
+ \widehat Z_{M,u,v}
+     =(\log N)\left\lfloor\frac{L(M)/(uv)+Z_{M,u,v}}{\log N}
+                                   +\frac12\right\rfloor-\frac{L(M)}{uv}
+                                                                    \tag{232}
+$$
+替换 $Z$。此时 $E_c=0$，右端不超过 $\delta$ 对所有 $c,t$ **等价于** (220)。由 (228) 舍入不会落在平局。检验只含指定 Dedekind zeta 函数在显式高度内的零点和形式权，未用素性或真实阶作输入。未给这项计算的可行性承诺，也未由逐域 GRH 估计证明所需上界。
+
+### 4.3 证明
+
+每个有限的 $M$ 段由 [CENTERING (188)–(190)](CENTERING.md) 精确给
+$$
+ \sum_{M,u,v}K_{M,u,v}
+       \left(\Theta_{M,u,v}(2M)-\frac{L(M)}{uv}\right)
+    =\sum_{p=N\ {\rm inert}} W^\flat(M,h_p,g_p)
+       -\sum_{M,h,g}\nu^\dagger W^\flat .
+$$
+两边的 $M$ 限同一段。这里主项是 (189) 中把 $J(M)$ 换成 $L(M)$。在整个模型对 $W^\flat$ 求和时，减去的类均值总和是
+$\sum_{j,\sigma}P_{j\sigma} B_{j\sigma}=\sum_{M,h,g}\nu^\dagger W_0$。等号使用 $W_0$ 只在 $N>2^{38}$ 非零、这些点上三角形权之和为 1；在分母则连首窗左肩也保留。故模型总和等于 $-\mathcal A_c(t)$，实际素数上的 $W^\flat$ 总和等于 $\mathcal D_c(t)+\mathcal F(t)$。这些换序仅对非负项逐支使用。模型正负项有限由 (198) 和有限首段，真表的负项由 (222)、(217) 有限。这里只用 $(1,1,1)$ 第一域的 RH 和 (203) 中 $(D_0r,A_0s,B_0t)$ 的两域 GRH，记号同 ATOMS §2。无限真表正项允许发散。由 (228) 使用各 $(M,u,v)$ 两域的 GRH 得 (232) 的精确恢复。整个推导不任意重排不同 $M$ 的带符号项。
+
+为去掉舍入，先对 $u,v$ 的系数绝对值求和。因 $I(r)\le\sqrt r$（分别检查 $\ell=3,\ 5\le\ell\le31,\ \ell>31$），$D/H\le\sqrt D$，有 $W^\natural\le20/3,\ W_0\le(20/3)\tau(r)\le7N$。若 $N,N'$ 同在一个 $\psi_j$ 的开支撑中，则 $N/4<N'<4N$ 且 $\log N/\log N'<2$。所以 $\log N B_{j\sigma}\le56N$，$|W^\flat|\le64N$。每个 $M$ 共有至多
+$$
+ \left(\sum_{u\mid M}\tau(u)\right)^2\le\tau(M)^4\le16M^2<4N^2
+$$
+个乘积项。用 $\log N>16$，总截断误差至多
+$$
+  \sum_{N>10^7}16 N^3 N^{-11/2}
+       \le \frac{32}{3}(10^7)^{-3/2}<4\cdot10^{-10}.
+$$
+这里把 $N$ 放宽到所有整数。若 $Q=\infty$，则 $N\le2^{37}$ 的 $W^\flat=0$，用 $(32/3)2^{-111/2}<3\cdot10^{-16}$ 即可。这个绝对误差保证 (231) 的极限存在，不能用它把 $\Sigma$ 内各域、各零点分成互不相关的随机数。
+
+### 4.4 检验
+
+~~~sh
+python3 -I -B -S code/joint_zeros.py
+~~~
+
+用 fibrekit 至 250000 的 11046 颗惰性素数比对两个符号。另取 $17\le M<512$ 奇数、$6\le j\le9$、$K_j=3$。四种 parity、4869 个形式阶对、20 个类、82 个真素数。测试中以十位二进有理对数、$2c_2=33/25$、小型截顶与删项代替正式权，用真实分裂指示减模型代替完整谱，再人为加入正负 $N^{-6}$ 的误差。每个 $c$ 都核得主项差、带符号和与原检验的等式，以及舍入和误差方向。每次至少有 153 个正、557 个负的合并系数。这只检验有限等式和符号，不能证明无限偏差上界。

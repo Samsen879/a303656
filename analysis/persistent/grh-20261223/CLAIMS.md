@@ -1081,3 +1081,21 @@ Inputs still missing for the target: 共同检验权下的带符号和。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 在 (220) 上合并整组谱，检查误差和、同一计数的确切重建及最难的方向。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-61
+Lane / sub-task / target: A / 指定两域的联合谱 / N-COND
+Headline (one sentence): (220) 可以只用高度 256⌈log₂N⌉ 以下的指定零点和形式权表达，不舍入的总误差小于 4·10^(−10)。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): SPECTRUM §4 对每个获准 Q、面板、c、t 的 (230)–(232)，按 M 截断。Q=∞ 时总误差小于 3·10^(−16)。舍入后严格等价。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 只用 (M,u,v)、ATOMS §2 的 (D_0r,A_0s,B_0t) 两域及 (1,1,1) 第一域。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P14、P93，P-GRH-48–51、55、57、60。
+Proof location (section numbers of this report): SPECTRUM.md §4。
+Most fragile step: 模型差在未收前缀有相反符号，所有 R、P 和 B 必须用整类，且只交换非负项。
+Numerical checks done (what, code location, result): code/joint_zeros.py 核 11046 颗素数的符号及 4869 个形式阶对上四种算术身份，人工加噪声核舍入和误差界。
+What this does NOT show: 给定谱的算术检验仍未证。没有实际求大判别式域的零点。
+Inputs still missing for the target: (231) 的带符号和上界或 (220)。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 分析能否统一控制联合和，在单格检验上先核对原生数据。
+=== END CARD ===
