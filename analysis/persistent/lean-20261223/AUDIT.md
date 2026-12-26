@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 377 个主定理条目，连同实例共检查 490 个不同声明。
+共 393 个主定理条目，连同实例共检查 511 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -3099,6 +3099,268 @@ AC.Small.two_obstructions : (∀ (x y : ℕ),
 共用前文实例 `AC.Small.crt_numbers`。
 
 共用前文实例 `AC.Small.integer_pairs`。
+
+## F7 · `AC.IntCRT.raise_congr`
+
+```text
+#print axioms AC.IntCRT.raise_congr
+'AC.IntCRT.raise_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。
+
+[`AC.Small.tame_panel`](A303656lean/LiftExample.lean#L20)
+
+```text
+AC.Small.tame_panel : AC.Small.reductions AC.Small.p7 = 2 ∧
+  AC.Small.reductions AC.Small.p19 = 4 ∧
+    ¬AC.IntCRT.jointNR AC.Small.p7 ∧
+      ¬AC.IntCRT.jointNR AC.Small.p19 ∧
+        ∀ p ∈ AC.Small.both,
+          (∀ (a : ZMod ↑p),
+              a ≠ 0 → AC.Small.sampleLifts p ≠ AC.IntCRT.tame p a + AC.IntCRT.tame p (AC.Small.reductions p - a)) ∧
+            3 ^ 1729 = 3 ^ ↑p ∧ 5 ^ 1729 = 5 ^ ↑p
+#print axioms AC.Small.tame_panel
+'AC.Small.tame_panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[`AC.Small.scaled_equivalence`](A303656lean/LiftExample.lean#L29)
+
+```text
+AC.Small.scaled_equivalence : (∀ p ∈ AC.Small.both,
+    ∀ (x y : ℕ),
+      AC.IntCRT.obstructs p AC.Small.sampleLifts (1729 * x) (1729 * y) ↔ 3 ^ x + 5 ^ y = AC.Small.reductions p) ∧
+  ((∀ (x y : ℕ), ∃ p ∈ AC.Small.both, AC.IntCRT.obstructs p AC.Small.sampleLifts (1729 * x) (1729 * y)) ↔
+    ∀ (c : AC.Parity), ¬AC.Avoids c AC.Small.both AC.Small.reductions)
+#print axioms AC.Small.scaled_equivalence
+'AC.Small.scaled_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.IntCRT.tame_nat`
+
+```text
+#print axioms AC.IntCRT.tame_nat
+'AC.IntCRT.tame_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。
+
+共用前文实例 `AC.Small.tame_panel`。
+
+共用前文实例 `AC.Small.scaled_equivalence`。
+
+## F7 · `AC.IntCRT.lift_counts`
+
+```text
+#print axioms AC.IntCRT.lift_counts
+'AC.IntCRT.lift_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。
+
+共用前文实例 `AC.Small.tame_panel`。
+
+共用前文实例 `AC.Small.scaled_equivalence`。
+
+## F7 · `AC.IntCRT.spare`
+
+```text
+#print axioms AC.IntCRT.spare
+'AC.IntCRT.spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。
+
+共用前文实例 `AC.Small.tame_panel`。
+
+共用前文实例 `AC.Small.scaled_equivalence`。
+
+## F7 · `AC.IntCRT.exact_iff`
+
+```text
+#print axioms AC.IntCRT.exact_iff
+'AC.IntCRT.exact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。
+
+共用前文实例 `AC.Small.tame_panel`。
+
+共用前文实例 `AC.Small.scaled_equivalence`。
+
+## F7 · `AC.IntCRT.tame_test`
+
+```text
+#print axioms AC.IntCRT.tame_test
+'AC.IntCRT.tame_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。
+
+共用前文实例 `AC.Small.tame_panel`。
+
+共用前文实例 `AC.Small.scaled_equivalence`。
+
+## F7 · `AC.IntCRT.tame_lift`
+
+```text
+#print axioms AC.IntCRT.tame_lift
+'AC.IntCRT.tame_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。
+
+共用前文实例 `AC.Small.tame_panel`。
+
+共用前文实例 `AC.Small.scaled_equivalence`。
+
+## F7 · `AC.IntCRT.scale_test`
+
+```text
+#print axioms AC.IntCRT.scale_test
+'AC.IntCRT.scale_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。
+
+共用前文实例 `AC.Small.tame_panel`。
+
+共用前文实例 `AC.Small.scaled_equivalence`。
+
+## F7 · `AC.IntCRT.L1_lift`
+
+```text
+#print axioms AC.IntCRT.L1_lift
+'AC.IntCRT.L1_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。并证明每个 parity 都有未被排除的指数对。该例检验共用 lift 和 CRT 的有限部分，不提供 genuine 素数或全覆盖。
+
+共用前文实例 `AC.Small.tame_panel`。
+
+共用前文实例 `AC.Small.scaled_equivalence`。
+
+[`AC.Small.tame_CRT`](A303656lean/LiftExample.lean#L40)
+
+```text
+AC.Small.tame_CRT : (∀ (n : ℤ),
+    ↑n = 7604 →
+      ∀ (x y : ℕ),
+        3 ^ x + 5 ^ y = 2 ∨ 3 ^ x + 5 ^ y = 4 → ∀ (a b : ℤ), n ≠ a ^ 2 + b ^ 2 + 3 ^ (1729 * x) + 5 ^ (1729 * y)) ∧
+  (∀ (c : AC.Parity),
+      ∃ a b, ∀ p ∈ AC.Small.both, ¬AC.IntCRT.obstructs p AC.Small.sampleLifts (↑c.1 + 2 * a) (↑c.2 + 2 * b)) ∧
+    ∀ (a b : ℤ), 7604 ≠ a ^ 2 + b ^ 2 + 3 ^ 1729 + 5 ^ 0
+#print axioms AC.Small.tame_CRT
+'AC.Small.tame_CRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.IntCRT.all_parities`
+
+```text
+#print axioms AC.IntCRT.all_parities
+'AC.IntCRT.all_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。并证明每个 parity 都有未被排除的指数对。该例检验共用 lift 和 CRT 的有限部分，不提供 genuine 素数或全覆盖。
+
+共用前文实例 `AC.Small.tame_panel`。
+
+共用前文实例 `AC.Small.scaled_equivalence`。
+
+共用前文实例 `AC.Small.tame_CRT`。
+
+## F7 · `AC.IntCRT.cover_iff`
+
+```text
+#print axioms AC.IntCRT.cover_iff
+'AC.IntCRT.cover_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。并证明每个 parity 都有未被排除的指数对。该例检验共用 lift 和 CRT 的有限部分，不提供 genuine 素数或全覆盖。
+
+共用前文实例 `AC.Small.tame_panel`。
+
+共用前文实例 `AC.Small.scaled_equivalence`。
+
+共用前文实例 `AC.Small.tame_CRT`。
+
+## F7 · `AC.IntCRT.CRT_from_all_classes`
+
+```text
+#print axioms AC.IntCRT.CRT_from_all_classes
+'AC.IntCRT.CRT_from_all_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。并证明每个 parity 都有未被排除的指数对。该例检验共用 lift 和 CRT 的有限部分，不提供 genuine 素数或全覆盖。
+
+共用前文实例 `AC.Small.tame_panel`。
+
+共用前文实例 `AC.Small.scaled_equivalence`。
+
+共用前文实例 `AC.Small.tame_CRT`。
+
+## F7 · `AC.IntCRT.no_obstructions`
+
+```text
+#print axioms AC.IntCRT.no_obstructions
+'AC.IntCRT.no_obstructions' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。并证明每个 parity 都有未被排除的指数对。该例检验共用 lift 和 CRT 的有限部分，不提供 genuine 素数或全覆盖。
+
+共用前文实例 `AC.Small.tame_panel`。
+
+共用前文实例 `AC.Small.scaled_equivalence`。
+
+共用前文实例 `AC.Small.tame_CRT`。
+
+## F7 · `AC.Local.depth_three`
+
+```text
+#print axioms AC.Local.depth_three
+'AC.Local.depth_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+取 p=7、A=345、α=β=0，残差 343 同时在模 49 和模 343 有正支撑。
+
+[`AC.Small.precision7`](A303656lean/R4Replay.lean#L46)
+
+```text
+AC.Small.precision7 : AC.IntCRT.residual 345 0 0 = 343 ∧
+  345 = 3 ^ 0 + 5 ^ 0 ∧ 0 < AC.Local.beta 343 ∧ 0 < AC.Local.beta 343 ∧ AC.Local.beta 343 = 0
+#print axioms AC.Small.precision7
+'AC.Small.precision7' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.Local.depth_four`
+
+```text
+#print axioms AC.Local.depth_four
+'AC.Local.depth_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=7 时 A=345，模 2401 的 β(343) 恰为 0。这里没有假定 7 是 joint-nonregular。
+
+共用前文实例 `AC.Small.precision7`。
+
+## F7 · `AC.Small.shared_phase`
+
+```text
+#print axioms AC.Small.shared_phase
+'AC.Small.shared_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+逐点核验 (0,195)、(54,45)、(27,59)，且后两点在 3 处无正支撑。
+
+[`AC.Small.shared_numbers`](A303656lean/R4Replay.lean#L81)
+
+```text
+AC.Small.shared_numbers : (5 - 5 ^ 1 = 0 ∧ 3 ^ 19 + 5 ^ 1 = 195) ∧
+  (5 - 5 ^ 19 = 54 ∧ 3 ^ 19 + 5 ^ 19 = 45) ∧
+    (5 - 5 ^ 37 = 27 ∧ 3 ^ 19 + 5 ^ 37 = 59) ∧ 0 < AC.Small.phase3 1 ∧ ¬0 < AC.Small.phase3 19 ∧ ¬0 < AC.Small.phase3 37
+#print axioms AC.Small.shared_numbers
+'AC.Small.shared_numbers' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
 
 ## F8 · `AC.Limit.cylinder_mass`
 

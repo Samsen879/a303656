@@ -59,6 +59,9 @@ F1–F7 已完成，F8 已将 A2 归约到引理 8 的底数 5 版本，并证�
 |`AC.IntCRT.unique_class`、`AC.IntCRT.obstruction_iff`、`AC.IntCRT.integer_point`、`AC.IntCRT.integer_CRT_for`|R4 L16，整数 CRT 的单点及选定指数集合版本|
 |`AC.IntCRT.integer_CRT`、`AC.IntCRT.genuine_integer_CRT`|R4 L16，DOSSIER L26–30、L56|
 |`AC.Small.F120` 与 `AC.Small.raw120` 的独立重放|ACP model.py L22–48、L59–99，数值见 AUDIT.md|
+|`AC.IntCRT.lift_counts`、`AC.IntCRT.spare`、`AC.IntCRT.tame_lift`、`AC.IntCRT.L1_lift`|R4 L9、ACP REPORT L42–43，p² 上选出同一 lift|
+|`AC.IntCRT.all_parities`、`AC.IntCRT.cover_iff`、`AC.IntCRT.CRT_from_all_classes`、`AC.IntCRT.no_obstructions`|R4 L9、L16，固定所有 targets 后合并四个 parity，及避点对全称障碍的限制|
+|`AC.Local.depth_three`、`AC.Local.depth_four`、`AC.Small.shared_phase`|R4 L20–30 的精度限定和三个真实相位的复验|
 |`AC.Limit.cylinder_mass`、`AC.Limit.proj_integral`、`AC.Small.profinite120`|R2 L9 及 dossier L46–48，有限投影与 q=120 检验|
 |`AC.Limit.LP_iff_null`、`AC.Limit.POS_iff_LP`|R2 L9，后者显式以 ZeroLaw 为假设|
 |`AC.Limit.density_of_windows`、`AC.Limit.V_density`、`AC.Limit.chain`|R1 L17–21、dossier L46–54，V 和合成均为条件式|
@@ -103,7 +106,11 @@ F1–F7 已完成，F8 已将 A2 归约到引理 8 的底数 5 版本，并证�
 
 ## FINDINGS
 
-目前未发现已核实的数学缺口。逐条对照见 [STATEMENTS.md](STATEMENTS.md)，公理和非空实例见 [AUDIT.md](AUDIT.md)。F1–F7 共 201 条主定理、288 个不同声明。含 F8 在内共 377 条主定理、490 个不同声明。公理依赖均在许可范围内。
+未发现新的数学错误。已在 Lean 中重放 R4 指出的两处限定，详见 [FINDINGS.md](FINDINGS.md)。
+
+取 p=7、A=345、α=β=0，残差 343 在模 49 和模 343 有正支撑，模 2401 密度为零。另取 α=19，β∈{1,19,37}，在模 81 唯一有正支撑的相位恰好命中 271 的目标 195。这些例子限定了原文推理的范围，没有推翻 P1 正向。
+
+逐条对照见 [STATEMENTS.md](STATEMENTS.md)，公理和非空实例见 [AUDIT.md](AUDIT.md)。F1–F7 共 217 条主定理、309 个不同声明。含 F8 在内共 393 条主定理、511 个不同声明。公理依赖均在许可范围内。
 
 与 fibrekit 对照 400 个纤维和 11816 个切片，与 ACP model.py 对照 353 个局部解数及零判定、1904 个幂项、960 个乘积项和模 120 的全部 120 个输出，均一致。
 
@@ -115,7 +122,7 @@ F1–F7 已完成，F8 已将 A2 归约到引理 8 的底数 5 版本，并证�
 
 P1 的真实零值前提与 (N) 的全称前提均未声称有独立证明。非空验证取 q=2⁵·3³·5²·7²·19²·11，活跃面板恰为 {7,19}，对所有输出由 F5 推出 f_q>0。没有证明单 class 逆向。
 
-整数 CRT 假设每个非负指数对都被某个赋值 1 的素数排除。未证明该全称假设或构造 genuine joint-nonregular 素数。实例取 7、19 和 lifts 9、23，得到 7604 mod 17689，排除 (0,0)、(1,0)，并证明 (0,1) 未被这组 lifts 排除。因此实例没有给出整数反例。
+整数 CRT 假设每个非负指数对都被某个赋值 1 的素数排除。未证明该全称假设，也未构造 genuine joint-nonregular 素数。实例取 7、19 和 lifts 9、23，得到 7604 mod 17689，排除 (0,0)、(1,0)，并证明 (0,1) 未被这组 lifts 排除。因此实例没有给出整数反例。
 
 F8 的 SecondBound、L² 与几乎处处收敛、ρ 的密度和条件期望均已证明。若给出引理 8 的底数 5 版本 PrimeTail，已证支集内零集为零测集。尚未证明 PrimeTail 和 V 的算术估计。A2、V 是可展开的命题定义，未加入任何公理。
 
@@ -135,7 +142,9 @@ A2 式 (16) 的前提 RelativeBound 要求同一个正实数控制所有素数�
 
 Romanoff 级数采用阶的二进分段，保留 5 的全部幂。所证辅助上界是 O((log T)²)，只用于收敛性。未证明 V 对 T1、T2 的定量尾界。
 
-F6 同时保留有限阶梯和和 Lebesgue 积分两种写法。实极限 l 满足 l≤11/250，不要求 l<11/250。在面板 {7,19} 上，(E2)、(E3)、(Y3) 的实极限都等于 64/243。
+F6 同时给出有限阶梯和与 Lebesgue 积分两种写法。实极限 l 满足 l≤11/250，不要求 l<11/250。在面板 {7,19} 上，(E2)、(E3)、(Y3) 的实极限都等于 64/243。
+
+在整数 CRT 接口之前，AC.IntCRT.L1_lift 对每个 genuine 素数证明一个 lift 同时适用四个 parity。对于普通的 7、19，另证同一倍率 1729 的全部指数对上的精确判据，以及原始每个 parity 都有漏点。
 
 ## 复现命令
 

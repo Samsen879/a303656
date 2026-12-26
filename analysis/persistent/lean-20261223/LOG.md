@@ -465,3 +465,8 @@
 - 18:28　再次确认原始 commit 为祖先，身份、路径和忽略状态符合要求。181 个模块均从库入口可达。顶层 MathlibSmoke 与项目主库合并构建。
 - 18:29　Lake 构建 Lebesgue、CutLimit、CutExample 返回 0。
 - 18:30　P05/P113 实积分和实极限版本 的默认构建和增量审计退出码 0，Checked 377 statements and 490 axiom lists (14 fresh).
+- 18:31　R4Replay 单文件预检退出码 1。
+- 18:31　Lake 构建 SharedLift、LiftPanel、LiftExample 返回 0。
+- 18:31　R4Replay 单文件预检退出码 0。
+- 18:32　R4 的共同 lift、整数 CRT 衔接及两项精度复验 的默认构建和增量审计退出码 0，Checked 393 statements and 511 axiom lists (21 fresh).
+- 18:32　复核 ACP REPORT L45 的精度措辞及 R4 L20–30。记录 k=4 反例及固定相位三点切片，区分已有修正和新发现。更新 FINDINGS.md。

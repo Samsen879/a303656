@@ -8280,6 +8280,686 @@ Let `R(n) = #{(c,d) : n − 3^c − 5^d ≥ 0 is a sum of two squares}` and
 
 实例见 `AC.Small.crt_numbers`、`AC.Small.integer_pairs`。
 
+## F7 · `AC.IntCRT.raise_congr`
+
+[`A303656lean/SharedLift.lean` L20](A303656lean/SharedLift.lean#L20)
+
+```lean
+theorem raise_congr {a b : ℤ} (h : (a : ZMod p.val) = b) :
+    (a : ZMod (p.val^2))^p.val = (b : ZMod (p.val^2))^p.val
+```
+
+```text
+AC.IntCRT.raise_congr : ∀ (p : AC.IP) {a b : ℤ}, ↑a = ↑b → ↑a ^ ↑p = ↑b ^ ↑p
+```
+
+[`analysis/wave3/R4/card.md` L9–9](../../../analysis/wave3/R4/card.md#L9-L9)
+
+~~~~text
+| **L1 · ACCEPT，修正精度措辞** | 对每个 inert \(p>3\)、每个 \(k\ge1\) 及任意目标 \(A\)，点态失败恰为 \(v_p(A-s(e)_p)\) 为奇数且严格小于 \(k\)，故坏集包含于 \(F_p^c(A\bmod p)\)。只固定该 prime 的 tame class \((a_0,b_0)\) 时，令 \(w=\min_{i=3,5}v_p(i^{p-1}-1)\)、\(\tau=\omega(3)^{a_0}+\omega(5)^{b_0}\)。整个 class 失败恰为 \(v_p(A-\tau)\) 奇且 \(<\min(k,w)\)。达到 \(k\) 或达到 \(w<k\) 时均有正支撑。genuine joint-nonregular \(p\) 的每个 \(z\bmod p\) 至多占用 \(p-1\) 个模 \(p^2\) lifts，所以存在**同一个**剩余 lift，使四个 parities 上该 fibre 内的 valuation 全为 1。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L42–43](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L42-L43)
+
+~~~~text
+(c) 因此 `p` 处的 bad set 总是包含在 `F_p(a mod p)` 中；并且对每个 `z` 存在 lift `a ≡ z (mod p)`（mod `p²`），使整个 fibre 都是 bad（取 `k = 2`）。
+*证明。* fibre 中至多 `ord_p 3 ≤ p − 1` 个 tame classes，每个 class 的 `τ mod p²` 只排除 `z` 的一个 lift，而 lift 共 `p` 个（pigeonhole）。∎
+~~~~
+
+[`analysis/wave3/R4/card.md` L16–16](../../../analysis/wave3/R4/card.md#L16-L16)
+
+~~~~text
+| **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
+~~~~
+
+模 p 相等的整数的 p 次幂模 p² 相等，精度恰用到二阶整除性。作为构造 τ mod p² 的基础引理。
+
+实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`。
+
+## F7 · `AC.IntCRT.tame_nat`
+
+[`A303656lean/SharedLift.lean` L32](A303656lean/SharedLift.lean#L32)
+
+```lean
+theorem tame_nat (n : ℕ) :
+    tame p n = (n : ZMod (p.val^2))^p.val
+```
+
+```text
+AC.IntCRT.tame_nat : ∀ (p : AC.IP) (n : ℕ), AC.IntCRT.tame p ↑n = ↑n ^ ↑p
+```
+
+[`analysis/wave3/R4/card.md` L9–9](../../../analysis/wave3/R4/card.md#L9-L9)
+
+~~~~text
+| **L1 · ACCEPT，修正精度措辞** | 对每个 inert \(p>3\)、每个 \(k\ge1\) 及任意目标 \(A\)，点态失败恰为 \(v_p(A-s(e)_p)\) 为奇数且严格小于 \(k\)，故坏集包含于 \(F_p^c(A\bmod p)\)。只固定该 prime 的 tame class \((a_0,b_0)\) 时，令 \(w=\min_{i=3,5}v_p(i^{p-1}-1)\)、\(\tau=\omega(3)^{a_0}+\omega(5)^{b_0}\)。整个 class 失败恰为 \(v_p(A-\tau)\) 奇且 \(<\min(k,w)\)。达到 \(k\) 或达到 \(w<k\) 时均有正支撑。genuine joint-nonregular \(p\) 的每个 \(z\bmod p\) 至多占用 \(p-1\) 个模 \(p^2\) lifts，所以存在**同一个**剩余 lift，使四个 parities 上该 fibre 内的 valuation 全为 1。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L42–43](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L42-L43)
+
+~~~~text
+(c) 因此 `p` 处的 bad set 总是包含在 `F_p(a mod p)` 中；并且对每个 `z` 存在 lift `a ≡ z (mod p)`（mod `p²`），使整个 fibre 都是 bad（取 `k = 2`）。
+*证明。* fibre 中至多 `ord_p 3 ≤ p − 1` 个 tame classes，每个 class 的 `τ mod p²` 只排除 `z` 的一个 lift，而 lift 共 `p` 个（pigeonhole）。∎
+~~~~
+
+[`analysis/wave3/R4/card.md` L16–16](../../../analysis/wave3/R4/card.md#L16-L16)
+
+~~~~text
+| **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
+~~~~
+
+有限精度版本。任意自然数代表的 p 次幂均给出同一个模 p² 的 tame lift。无需 p-adic 极限。
+
+实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`。
+
+## F7 · `AC.IntCRT.lift_counts`
+
+[`A303656lean/SharedLift.lean` L44](A303656lean/SharedLift.lean#L44)
+
+```lean
+theorem lift_counts (z : ZMod p.val) :
+    (forbidden p z).card ≤ p.val - 1 ∧ (options p z).card = p.val
+```
+
+```text
+AC.IntCRT.lift_counts : ∀ (p : AC.IP) (z : ZMod ↑p),
+  (AC.IntCRT.forbidden p z).card ≤ ↑p - 1 ∧ (AC.IntCRT.options p z).card = ↑p
+```
+
+[`analysis/wave3/R4/card.md` L9–9](../../../analysis/wave3/R4/card.md#L9-L9)
+
+~~~~text
+| **L1 · ACCEPT，修正精度措辞** | 对每个 inert \(p>3\)、每个 \(k\ge1\) 及任意目标 \(A\)，点态失败恰为 \(v_p(A-s(e)_p)\) 为奇数且严格小于 \(k\)，故坏集包含于 \(F_p^c(A\bmod p)\)。只固定该 prime 的 tame class \((a_0,b_0)\) 时，令 \(w=\min_{i=3,5}v_p(i^{p-1}-1)\)、\(\tau=\omega(3)^{a_0}+\omega(5)^{b_0}\)。整个 class 失败恰为 \(v_p(A-\tau)\) 奇且 \(<\min(k,w)\)。达到 \(k\) 或达到 \(w<k\) 时均有正支撑。genuine joint-nonregular \(p\) 的每个 \(z\bmod p\) 至多占用 \(p-1\) 个模 \(p^2\) lifts，所以存在**同一个**剩余 lift，使四个 parities 上该 fibre 内的 valuation 全为 1。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L42–43](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L42-L43)
+
+~~~~text
+(c) 因此 `p` 处的 bad set 总是包含在 `F_p(a mod p)` 中；并且对每个 `z` 存在 lift `a ≡ z (mod p)`（mod `p²`），使整个 fibre 都是 bad（取 `k = 2`）。
+*证明。* fibre 中至多 `ord_p 3 ≤ p − 1` 个 tame classes，每个 class 的 `τ mod p²` 只排除 `z` 的一个 lift，而 lift 共 `p` 个（pigeonhole）。∎
+~~~~
+
+[`analysis/wave3/R4/card.md` L16–16](../../../analysis/wave3/R4/card.md#L16-L16)
+
+~~~~text
+| **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
+~~~~
+
+原文按 tame classes 计数。这里直接把全部候选坏值包含在非零第一坐标 a 映出的 tame(a)+tame(z−a) 内。得到至多 p−1 个排除值，模 p 的每个剩余类恰有 p 个 lift。
+
+实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`。
+
+## F7 · `AC.IntCRT.spare`
+
+[`A303656lean/SharedLift.lean` L54](A303656lean/SharedLift.lean#L54)
+
+```lean
+theorem spare (z : ZMod p.val) :
+    ∃ r : ZMod (p.val^2), (r.val : ZMod p.val) = z ∧
+      ∀ a : ZMod p.val, a ≠ 0 → r ≠ tame p a + tame p (z-a)
+```
+
+```text
+AC.IntCRT.spare : ∀ (p : AC.IP) (z : ZMod ↑p),
+  ∃ r, ↑r.val = z ∧ ∀ (a : ZMod ↑p), a ≠ 0 → r ≠ AC.IntCRT.tame p a + AC.IntCRT.tame p (z - a)
+```
+
+[`analysis/wave3/R4/card.md` L9–9](../../../analysis/wave3/R4/card.md#L9-L9)
+
+~~~~text
+| **L1 · ACCEPT，修正精度措辞** | 对每个 inert \(p>3\)、每个 \(k\ge1\) 及任意目标 \(A\)，点态失败恰为 \(v_p(A-s(e)_p)\) 为奇数且严格小于 \(k\)，故坏集包含于 \(F_p^c(A\bmod p)\)。只固定该 prime 的 tame class \((a_0,b_0)\) 时，令 \(w=\min_{i=3,5}v_p(i^{p-1}-1)\)、\(\tau=\omega(3)^{a_0}+\omega(5)^{b_0}\)。整个 class 失败恰为 \(v_p(A-\tau)\) 奇且 \(<\min(k,w)\)。达到 \(k\) 或达到 \(w<k\) 时均有正支撑。genuine joint-nonregular \(p\) 的每个 \(z\bmod p\) 至多占用 \(p-1\) 个模 \(p^2\) lifts，所以存在**同一个**剩余 lift，使四个 parities 上该 fibre 内的 valuation 全为 1。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L42–43](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L42-L43)
+
+~~~~text
+(c) 因此 `p` 处的 bad set 总是包含在 `F_p(a mod p)` 中；并且对每个 `z` 存在 lift `a ≡ z (mod p)`（mod `p²`），使整个 fibre 都是 bad（取 `k = 2`）。
+*证明。* fibre 中至多 `ord_p 3 ≤ p − 1` 个 tame classes，每个 class 的 `τ mod p²` 只排除 `z` 的一个 lift，而 lift 共 `p` 个（pigeonhole）。∎
+~~~~
+
+[`analysis/wave3/R4/card.md` L16–16](../../../analysis/wave3/R4/card.md#L16-L16)
+
+~~~~text
+| **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
+~~~~
+
+更强的有限抽屉结论。一次选择一个 r 避开全部非零 a 的 tame 和，故兼顾所有 parity。还没有使用 jointNR。
+
+实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`。
+
+## F7 · `AC.IntCRT.exact_iff`
+
+[`A303656lean/SharedLift.lean` L63](A303656lean/SharedLift.lean#L63)
+
+```lean
+theorem exact_iff (r : ZMod (p.val^2)) (x y : ℕ) :
+    Exact p.val 1 (residual r.val x y) ↔
+      (3:ZMod p.val)^x + 5^y = r.val ∧ (3:ZMod (p.val^2))^x + 5^y ≠ r
+```
+
+```text
+AC.IntCRT.exact_iff : ∀ (p : AC.IP) (r : ZMod (↑p ^ 2)) (x y : ℕ),
+  AC.Local.Exact (↑p) 1 (AC.IntCRT.residual (↑r.val) x y) ↔ 3 ^ x + 5 ^ y = ↑r.val ∧ 3 ^ x + 5 ^ y ≠ r
+```
+
+[`analysis/wave3/R4/card.md` L9–9](../../../analysis/wave3/R4/card.md#L9-L9)
+
+~~~~text
+| **L1 · ACCEPT，修正精度措辞** | 对每个 inert \(p>3\)、每个 \(k\ge1\) 及任意目标 \(A\)，点态失败恰为 \(v_p(A-s(e)_p)\) 为奇数且严格小于 \(k\)，故坏集包含于 \(F_p^c(A\bmod p)\)。只固定该 prime 的 tame class \((a_0,b_0)\) 时，令 \(w=\min_{i=3,5}v_p(i^{p-1}-1)\)、\(\tau=\omega(3)^{a_0}+\omega(5)^{b_0}\)。整个 class 失败恰为 \(v_p(A-\tau)\) 奇且 \(<\min(k,w)\)。达到 \(k\) 或达到 \(w<k\) 时均有正支撑。genuine joint-nonregular \(p\) 的每个 \(z\bmod p\) 至多占用 \(p-1\) 个模 \(p^2\) lifts，所以存在**同一个**剩余 lift，使四个 parities 上该 fibre 内的 valuation 全为 1。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L42–43](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L42-L43)
+
+~~~~text
+(c) 因此 `p` 处的 bad set 总是包含在 `F_p(a mod p)` 中；并且对每个 `z` 存在 lift `a ≡ z (mod p)`（mod `p²`），使整个 fibre 都是 bad（取 `k = 2`）。
+*证明。* fibre 中至多 `ord_p 3 ≤ p − 1` 个 tame classes，每个 class 的 `τ mod p²` 只排除 `z` 的一个 lift，而 lift 共 `p` 个（pigeonhole）。∎
+~~~~
+
+[`analysis/wave3/R4/card.md` L16–16](../../../analysis/wave3/R4/card.md#L16-L16)
+
+~~~~text
+| **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
+~~~~
+
+等价。整数差恰有一次 p 因子当且仅当模 p 命中且模 p² 未命中，含零和负差。
+
+实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`。
+
+## F7 · `AC.IntCRT.tame_test`
+
+[`A303656lean/SharedLift.lean` L73](A303656lean/SharedLift.lean#L73)
+
+```lean
+theorem tame_test {z : ZMod p.val} {r : ZMod (p.val^2)} (hr : (r.val : ZMod p.val) = z)
+    (ha : ∀ a : ZMod p.val, a ≠ 0 → r ≠ tame p a + tame p (z-a)) (x y : ℕ) :
+    Exact p.val 1 (residual r.val (p.val*x) (p.val*y)) ↔ (3:ZMod p.val)^x + 5^y = z
+```
+
+```text
+AC.IntCRT.tame_test : ∀ (p : AC.IP) {z : ZMod ↑p} {r : ZMod (↑p ^ 2)},
+  ↑r.val = z →
+    (∀ (a : ZMod ↑p), a ≠ 0 → r ≠ AC.IntCRT.tame p a + AC.IntCRT.tame p (z - a)) →
+      ∀ (x y : ℕ), AC.Local.Exact (↑p) 1 (AC.IntCRT.residual (↑r.val) (↑p * x) (↑p * y)) ↔ 3 ^ x + 5 ^ y = z
+```
+
+[`analysis/wave3/R4/card.md` L9–9](../../../analysis/wave3/R4/card.md#L9-L9)
+
+~~~~text
+| **L1 · ACCEPT，修正精度措辞** | 对每个 inert \(p>3\)、每个 \(k\ge1\) 及任意目标 \(A\)，点态失败恰为 \(v_p(A-s(e)_p)\) 为奇数且严格小于 \(k\)，故坏集包含于 \(F_p^c(A\bmod p)\)。只固定该 prime 的 tame class \((a_0,b_0)\) 时，令 \(w=\min_{i=3,5}v_p(i^{p-1}-1)\)、\(\tau=\omega(3)^{a_0}+\omega(5)^{b_0}\)。整个 class 失败恰为 \(v_p(A-\tau)\) 奇且 \(<\min(k,w)\)。达到 \(k\) 或达到 \(w<k\) 时均有正支撑。genuine joint-nonregular \(p\) 的每个 \(z\bmod p\) 至多占用 \(p-1\) 个模 \(p^2\) lifts，所以存在**同一个**剩余 lift，使四个 parities 上该 fibre 内的 valuation 全为 1。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L42–43](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L42-L43)
+
+~~~~text
+(c) 因此 `p` 处的 bad set 总是包含在 `F_p(a mod p)` 中；并且对每个 `z` 存在 lift `a ≡ z (mod p)`（mod `p²`），使整个 fibre 都是 bad（取 `k = 2`）。
+*证明。* fibre 中至多 `ord_p 3 ≤ p − 1` 个 tame classes，每个 class 的 `τ mod p²` 只排除 `z` 的一个 lift，而 lift 共 `p` 个（pigeonhole）。∎
+~~~~
+
+[`analysis/wave3/R4/card.md` L16–16](../../../analysis/wave3/R4/card.md#L16-L16)
+
+~~~~text
+| **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
+~~~~
+
+有限的充分条件。给定一个未排除的输出 lift，指数取 p 的倍数时可在任意惰性素数上用整个普通 fibre 精确判定赋值 1。
+
+实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`。
+
+## F7 · `AC.IntCRT.tame_lift`
+
+[`A303656lean/SharedLift.lean` L86](A303656lean/SharedLift.lean#L86)
+
+```lean
+theorem tame_lift (z : ZMod p.val) :
+    ∃ r : ZMod (p.val^2), (r.val : ZMod p.val) = z ∧ ∀ x y : ℕ,
+      Exact p.val 1 (residual r.val (p.val*x) (p.val*y)) ↔ (3:ZMod p.val)^x + 5^y = z
+```
+
+```text
+AC.IntCRT.tame_lift : ∀ (p : AC.IP) (z : ZMod ↑p),
+  ∃ r,
+    ↑r.val = z ∧ ∀ (x y : ℕ), AC.Local.Exact (↑p) 1 (AC.IntCRT.residual (↑r.val) (↑p * x) (↑p * y)) ↔ 3 ^ x + 5 ^ y = z
+```
+
+[`analysis/wave3/R4/card.md` L9–9](../../../analysis/wave3/R4/card.md#L9-L9)
+
+~~~~text
+| **L1 · ACCEPT，修正精度措辞** | 对每个 inert \(p>3\)、每个 \(k\ge1\) 及任意目标 \(A\)，点态失败恰为 \(v_p(A-s(e)_p)\) 为奇数且严格小于 \(k\)，故坏集包含于 \(F_p^c(A\bmod p)\)。只固定该 prime 的 tame class \((a_0,b_0)\) 时，令 \(w=\min_{i=3,5}v_p(i^{p-1}-1)\)、\(\tau=\omega(3)^{a_0}+\omega(5)^{b_0}\)。整个 class 失败恰为 \(v_p(A-\tau)\) 奇且 \(<\min(k,w)\)。达到 \(k\) 或达到 \(w<k\) 时均有正支撑。genuine joint-nonregular \(p\) 的每个 \(z\bmod p\) 至多占用 \(p-1\) 个模 \(p^2\) lifts，所以存在**同一个**剩余 lift，使四个 parities 上该 fibre 内的 valuation 全为 1。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L42–43](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L42-L43)
+
+~~~~text
+(c) 因此 `p` 处的 bad set 总是包含在 `F_p(a mod p)` 中；并且对每个 `z` 存在 lift `a ≡ z (mod p)`（mod `p²`），使整个 fibre 都是 bad（取 `k = 2`）。
+*证明。* fibre 中至多 `ord_p 3 ≤ p − 1` 个 tame classes，每个 class 的 `τ mod p²` 只排除 `z` 的一个 lift，而 lift 共 `p` 个（pigeonhole）。∎
+~~~~
+
+[`analysis/wave3/R4/card.md` L16–16](../../../analysis/wave3/R4/card.md#L16-L16)
+
+~~~~text
+| **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
+~~~~
+
+固定模 p²，把原文 tame 和写成 3^(px)+5^(py)，对全部惰性素数和目标选出一个共用 lift。
+
+实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`。
+
+## F7 · `AC.IntCRT.scale_test`
+
+[`A303656lean/SharedLift.lean` L92](A303656lean/SharedLift.lean#L92)
+
+```lean
+theorem scale_test {z : ZMod p.val} {r : ZMod (p.val^2)} (hr : (r.val : ZMod p.val) = z)
+    (ha : ∀ a : ZMod p.val, a ≠ 0 → r ≠ tame p a + tame p (z-a)) {e : ℕ}
+    (h₃ : (3:ZMod (p.val^2))^e = 3^p.val) (h₅ : (5:ZMod (p.val^2))^e = 5^p.val)
+    (x y : ℕ) :
+    Exact p.val 1 (residual r.val (e*x) (e*y)) ↔ (3:ZMod p.val)^x + 5^y = z
+```
+
+```text
+AC.IntCRT.scale_test : ∀ (p : AC.IP) {z : ZMod ↑p} {r : ZMod (↑p ^ 2)},
+  ↑r.val = z →
+    (∀ (a : ZMod ↑p), a ≠ 0 → r ≠ AC.IntCRT.tame p a + AC.IntCRT.tame p (z - a)) →
+      ∀ {e : ℕ},
+        3 ^ e = 3 ^ ↑p →
+          5 ^ e = 5 ^ ↑p →
+            ∀ (x y : ℕ), AC.Local.Exact (↑p) 1 (AC.IntCRT.residual (↑r.val) (e * x) (e * y)) ↔ 3 ^ x + 5 ^ y = z
+```
+
+[`analysis/wave3/R4/card.md` L9–9](../../../analysis/wave3/R4/card.md#L9-L9)
+
+~~~~text
+| **L1 · ACCEPT，修正精度措辞** | 对每个 inert \(p>3\)、每个 \(k\ge1\) 及任意目标 \(A\)，点态失败恰为 \(v_p(A-s(e)_p)\) 为奇数且严格小于 \(k\)，故坏集包含于 \(F_p^c(A\bmod p)\)。只固定该 prime 的 tame class \((a_0,b_0)\) 时，令 \(w=\min_{i=3,5}v_p(i^{p-1}-1)\)、\(\tau=\omega(3)^{a_0}+\omega(5)^{b_0}\)。整个 class 失败恰为 \(v_p(A-\tau)\) 奇且 \(<\min(k,w)\)。达到 \(k\) 或达到 \(w<k\) 时均有正支撑。genuine joint-nonregular \(p\) 的每个 \(z\bmod p\) 至多占用 \(p-1\) 个模 \(p^2\) lifts，所以存在**同一个**剩余 lift，使四个 parities 上该 fibre 内的 valuation 全为 1。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L42–43](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L42-L43)
+
+~~~~text
+(c) 因此 `p` 处的 bad set 总是包含在 `F_p(a mod p)` 中；并且对每个 `z` 存在 lift `a ≡ z (mod p)`（mod `p²`），使整个 fibre 都是 bad（取 `k = 2`）。
+*证明。* fibre 中至多 `ord_p 3 ≤ p − 1` 个 tame classes，每个 class 的 `τ mod p²` 只排除 `z` 的一个 lift，而 lift 共 `p` 个（pigeonhole）。∎
+~~~~
+
+[`analysis/wave3/R4/card.md` L16–16](../../../analysis/wave3/R4/card.md#L16-L16)
+
+~~~~text
+| **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
+~~~~
+
+实例的验证引理。若两个 e 次幂模 p² 均等于各自 p 次幂，指数同时扩大为 e 倍时保留同一判据。该有限计算只检验 tame 步骤。
+
+实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`。
+
+## F7 · `AC.IntCRT.L1_lift`
+
+[`A303656lean/SharedLift.lean` L106](A303656lean/SharedLift.lean#L106)
+
+```lean
+theorem L1_lift (hp : jointNR p) (z : ZMod p.val) :
+    ∃ r : ZMod (p.val^2), (r.val : ZMod p.val) = z ∧ ∀ x y : ℕ,
+      Exact p.val 1 (residual r.val x y) ↔ (3:ZMod p.val)^x + 5^y = z
+```
+
+```text
+AC.IntCRT.L1_lift : ∀ (p : AC.IP),
+  AC.IntCRT.jointNR p →
+    ∀ (z : ZMod ↑p),
+      ∃ r, ↑r.val = z ∧ ∀ (x y : ℕ), AC.Local.Exact (↑p) 1 (AC.IntCRT.residual (↑r.val) x y) ↔ 3 ^ x + 5 ^ y = z
+```
+
+[`analysis/wave3/R4/card.md` L9–9](../../../analysis/wave3/R4/card.md#L9-L9)
+
+~~~~text
+| **L1 · ACCEPT，修正精度措辞** | 对每个 inert \(p>3\)、每个 \(k\ge1\) 及任意目标 \(A\)，点态失败恰为 \(v_p(A-s(e)_p)\) 为奇数且严格小于 \(k\)，故坏集包含于 \(F_p^c(A\bmod p)\)。只固定该 prime 的 tame class \((a_0,b_0)\) 时，令 \(w=\min_{i=3,5}v_p(i^{p-1}-1)\)、\(\tau=\omega(3)^{a_0}+\omega(5)^{b_0}\)。整个 class 失败恰为 \(v_p(A-\tau)\) 奇且 \(<\min(k,w)\)。达到 \(k\) 或达到 \(w<k\) 时均有正支撑。genuine joint-nonregular \(p\) 的每个 \(z\bmod p\) 至多占用 \(p-1\) 个模 \(p^2\) lifts，所以存在**同一个**剩余 lift，使四个 parities 上该 fibre 内的 valuation 全为 1。 |
+~~~~
+
+[`analysis/wave3/R4/card.md` L16–16](../../../analysis/wave3/R4/card.md#L16-L16)
+
+~~~~text
+| **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L42–43](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L42-L43)
+
+~~~~text
+(c) 因此 `p` 处的 bad set 总是包含在 `F_p(a mod p)` 中；并且对每个 `z` 存在 lift `a ≡ z (mod p)`（mod `p²`），使整个 fibre 都是 bad（取 `k = 2`）。
+*证明。* fibre 中至多 `ord_p 3 ≤ p − 1` 个 tame classes，每个 class 的 `τ mod p²` 只排除 `z` 的一个 lift，而 lift 共 `p` 个（pigeonhole）。∎
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L56–57](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L56-L57)
+
+~~~~text
+> **ACP_c(T, z)。** 给定 parity class `c`、有限集 `T`（distinct inert primes `> 3`）和 residues `z_p ∈ F_p`。令 `N3 = lcm h3(p)`，`N5 = lcm h5(p)`。问：`⋃_{p∈T} π_p^{-1}(F_p^c(z_p)) = Z/N3 × Z/N5`？
+> **(N)** ⟺ 对所有 `c, T, z` 答案为否。任何 zero 都给出某个 `c` 的 yes-instance（P1 + L1）。
+~~~~
+
+等价于 R4 修正版 L1 在 genuine 素数上的共同 lift 结论。使用两条 p−1 次幂模 p² 为 1，从而去掉指数中的 p 倍数。此处只论赋值 1，不主张高精度的一般 converse。
+
+实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`、`AC.Small.tame_CRT`。
+
+## F7 · `AC.IntCRT.all_parities`
+
+[`A303656lean/LiftPanel.lean` L15](A303656lean/LiftPanel.lean#L15)
+
+```lean
+theorem all_parities {V : Panel} (h : ∀ p ∈ V, jointNR p) (z : Targets) :
+    ∃ r : Lifts, ∀ p ∈ V, ((r p).val : ZMod p.val) = z p ∧ ∀ c : Parity, ∀ a b : ℕ,
+      obstructs p r (c.1.val + 2*a) (c.2.val + 2*b) ↔ value p.val c a b = z p
+```
+
+```text
+@AC.IntCRT.all_parities : ∀ {V : AC.Panel},
+  (∀ p ∈ V, AC.IntCRT.jointNR p) →
+    ∀ (z : AC.Targets),
+      ∃ r,
+        ∀ p ∈ V,
+          ↑(r p).val = z p ∧
+            ∀ (c : AC.Parity) (a b : ℕ),
+              AC.IntCRT.obstructs p r (↑c.1 + 2 * a) (↑c.2 + 2 * b) ↔ AC.value (↑p) c a b = z p
+```
+
+[`analysis/wave3/R4/card.md` L9–9](../../../analysis/wave3/R4/card.md#L9-L9)
+
+~~~~text
+| **L1 · ACCEPT，修正精度措辞** | 对每个 inert \(p>3\)、每个 \(k\ge1\) 及任意目标 \(A\)，点态失败恰为 \(v_p(A-s(e)_p)\) 为奇数且严格小于 \(k\)，故坏集包含于 \(F_p^c(A\bmod p)\)。只固定该 prime 的 tame class \((a_0,b_0)\) 时，令 \(w=\min_{i=3,5}v_p(i^{p-1}-1)\)、\(\tau=\omega(3)^{a_0}+\omega(5)^{b_0}\)。整个 class 失败恰为 \(v_p(A-\tau)\) 奇且 \(<\min(k,w)\)。达到 \(k\) 或达到 \(w<k\) 时均有正支撑。genuine joint-nonregular \(p\) 的每个 \(z\bmod p\) 至多占用 \(p-1\) 个模 \(p^2\) lifts，所以存在**同一个**剩余 lift，使四个 parities 上该 fibre 内的 valuation 全为 1。 |
+~~~~
+
+[`analysis/wave3/R4/card.md` L16–16](../../../analysis/wave3/R4/card.md#L16-L16)
+
+~~~~text
+| **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L42–43](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L42-L43)
+
+~~~~text
+(c) 因此 `p` 处的 bad set 总是包含在 `F_p(a mod p)` 中；并且对每个 `z` 存在 lift `a ≡ z (mod p)`（mod `p²`），使整个 fibre 都是 bad（取 `k = 2`）。
+*证明。* fibre 中至多 `ord_p 3 ≤ p − 1` 个 tame classes，每个 class 的 `τ mod p²` 只排除 `z` 的一个 lift，而 lift 共 `p` 个（pigeonhole）。∎
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L56–57](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L56-L57)
+
+~~~~text
+> **ACP_c(T, z)。** 给定 parity class `c`、有限集 `T`（distinct inert primes `> 3`）和 residues `z_p ∈ F_p`。令 `N3 = lcm h3(p)`，`N5 = lcm h5(p)`。问：`⋃_{p∈T} π_p^{-1}(F_p^c(z_p)) = Z/N3 × Z/N5`？
+> **(N)** ⟺ 对所有 `c, T, z` 答案为否。任何 zero 都给出某个 `c` 的 yes-instance（P1 + L1）。
+~~~~
+
+L1(c) 的有限面板版本。先对每个 p、固定输出 z_p 选 r_p，然后才量化四个 classes 和全部非负半指数。每个素数只用一个 lift。
+
+实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`、`AC.Small.tame_CRT`。
+
+## F7 · `AC.IntCRT.cover_iff`
+
+[`A303656lean/LiftPanel.lean` L30](A303656lean/LiftPanel.lean#L30)
+
+```lean
+theorem cover_iff {V : Panel} {z : Targets} {r : Lifts} {e : ℕ}
+    (hl : ∀ p ∈ V, ∀ c : Parity, ∀ a b : ℕ,
+      obstructs p r (e*(c.1.val + 2*a)) (e*(c.2.val + 2*b)) ↔ value p.val c a b = z p) :
+    (∀ x y : ℕ, ∃ p ∈ V, obstructs p r (e*x) (e*y)) ↔ (∀ c, ¬ Avoids c V z)
+```
+
+```text
+@AC.IntCRT.cover_iff : ∀ {V : AC.Panel} {z : AC.Targets} {r : AC.IntCRT.Lifts} {e : ℕ},
+  (∀ p ∈ V,
+      ∀ (c : AC.Parity) (a b : ℕ),
+        AC.IntCRT.obstructs p r (e * (↑c.1 + 2 * a)) (e * (↑c.2 + 2 * b)) ↔ AC.value (↑p) c a b = z p) →
+    ((∀ (x y : ℕ), ∃ p ∈ V, AC.IntCRT.obstructs p r (e * x) (e * y)) ↔ ∀ (c : AC.Parity), ¬AC.Avoids c V z)
+```
+
+[`analysis/wave3/R4/card.md` L9–9](../../../analysis/wave3/R4/card.md#L9-L9)
+
+~~~~text
+| **L1 · ACCEPT，修正精度措辞** | 对每个 inert \(p>3\)、每个 \(k\ge1\) 及任意目标 \(A\)，点态失败恰为 \(v_p(A-s(e)_p)\) 为奇数且严格小于 \(k\)，故坏集包含于 \(F_p^c(A\bmod p)\)。只固定该 prime 的 tame class \((a_0,b_0)\) 时，令 \(w=\min_{i=3,5}v_p(i^{p-1}-1)\)、\(\tau=\omega(3)^{a_0}+\omega(5)^{b_0}\)。整个 class 失败恰为 \(v_p(A-\tau)\) 奇且 \(<\min(k,w)\)。达到 \(k\) 或达到 \(w<k\) 时均有正支撑。genuine joint-nonregular \(p\) 的每个 \(z\bmod p\) 至多占用 \(p-1\) 个模 \(p^2\) lifts，所以存在**同一个**剩余 lift，使四个 parities 上该 fibre 内的 valuation 全为 1。 |
+~~~~
+
+[`analysis/wave3/R4/card.md` L16–16](../../../analysis/wave3/R4/card.md#L16-L16)
+
+~~~~text
+| **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L42–43](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L42-L43)
+
+~~~~text
+(c) 因此 `p` 处的 bad set 总是包含在 `F_p(a mod p)` 中；并且对每个 `z` 存在 lift `a ≡ z (mod p)`（mod `p²`），使整个 fibre 都是 bad（取 `k = 2`）。
+*证明。* fibre 中至多 `ord_p 3 ≤ p − 1` 个 tame classes，每个 class 的 `τ mod p²` 只排除 `z` 的一个 lift，而 lift 共 `p` 个（pigeonhole）。∎
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L56–57](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L56-L57)
+
+~~~~text
+> **ACP_c(T, z)。** 给定 parity class `c`、有限集 `T`（distinct inert primes `> 3`）和 residues `z_p ∈ F_p`。令 `N3 = lcm h3(p)`，`N5 = lcm h5(p)`。问：`⋃_{p∈T} π_p^{-1}(F_p^c(z_p)) = Z/N3 × Z/N5`？
+> **(N)** ⟺ 对所有 `c, T, z` 答案为否。任何 zero 都给出某个 `c` 的 yes-instance（P1 + L1）。
+~~~~
+
+等价的量词整理。给定各点的 fibre 与赋值 1 对应关系，全体非负整数指数对的覆盖等价于同一组 targets 覆盖四种 parity。一般系数 e 用来检验有限实例，原文取 e=1。
+
+实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`、`AC.Small.tame_CRT`。
+
+## F7 · `AC.IntCRT.CRT_from_all_classes`
+
+[`A303656lean/LiftPanel.lean` L48](A303656lean/LiftPanel.lean#L48)
+
+```lean
+theorem CRT_from_all_classes (V : Panel) (z : Targets) (h : ∀ p ∈ V, jointNR p)
+    (hc : ∀ c, ¬ Avoids c V z) :
+    ∃ r : Lifts, (∀ p ∈ V, ((r p).val : ZMod p.val) = z p) ∧
+      ∀ n : ℕ, 1 < n → n ≡ crtRep V r [MOD modulus V] → exceptional n
+```
+
+```text
+AC.IntCRT.CRT_from_all_classes : ∀ (V : AC.Panel) (z : AC.Targets),
+  (∀ p ∈ V, AC.IntCRT.jointNR p) →
+    (∀ (c : AC.Parity), ¬AC.Avoids c V z) →
+      ∃ r,
+        (∀ p ∈ V, ↑(r p).val = z p) ∧
+          ∀ (n : ℕ), 1 < n → n ≡ AC.IntCRT.crtRep V r [MOD AC.IntCRT.modulus V] → AC.IntCRT.exceptional n
+```
+
+[`analysis/wave3/R4/card.md` L9–9](../../../analysis/wave3/R4/card.md#L9-L9)
+
+~~~~text
+| **L1 · ACCEPT，修正精度措辞** | 对每个 inert \(p>3\)、每个 \(k\ge1\) 及任意目标 \(A\)，点态失败恰为 \(v_p(A-s(e)_p)\) 为奇数且严格小于 \(k\)，故坏集包含于 \(F_p^c(A\bmod p)\)。只固定该 prime 的 tame class \((a_0,b_0)\) 时，令 \(w=\min_{i=3,5}v_p(i^{p-1}-1)\)、\(\tau=\omega(3)^{a_0}+\omega(5)^{b_0}\)。整个 class 失败恰为 \(v_p(A-\tau)\) 奇且 \(<\min(k,w)\)。达到 \(k\) 或达到 \(w<k\) 时均有正支撑。genuine joint-nonregular \(p\) 的每个 \(z\bmod p\) 至多占用 \(p-1\) 个模 \(p^2\) lifts，所以存在**同一个**剩余 lift，使四个 parities 上该 fibre 内的 valuation 全为 1。 |
+~~~~
+
+[`analysis/wave3/R4/card.md` L16–16](../../../analysis/wave3/R4/card.md#L16-L16)
+
+~~~~text
+| **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L42–43](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L42-L43)
+
+~~~~text
+(c) 因此 `p` 处的 bad set 总是包含在 `F_p(a mod p)` 中；并且对每个 `z` 存在 lift `a ≡ z (mod p)`（mod `p²`），使整个 fibre 都是 bad（取 `k = 2`）。
+*证明。* fibre 中至多 `ord_p 3 ≤ p − 1` 个 tame classes，每个 class 的 `τ mod p²` 只排除 `z` 的一个 lift，而 lift 共 `p` 个（pigeonhole）。∎
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L56–57](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L56-L57)
+
+~~~~text
+> **ACP_c(T, z)。** 给定 parity class `c`、有限集 `T`（distinct inert primes `> 3`）和 residues `z_p ∈ F_p`。令 `N3 = lcm h3(p)`，`N5 = lcm h5(p)`。问：`⋃_{p∈T} π_p^{-1}(F_p^c(z_p)) = Z/N3 × Z/N5`？
+> **(N)** ⟺ 对所有 `c, T, z` 答案为否。任何 zero 都给出某个 `c` 的 yes-instance（P1 + L1）。
+~~~~
+
+R4 L1(c) 和整数 CRT 两条结论的合成。使用同一组 targets 在四个 classes 上全部覆盖以及 genuine 性质作为前提。没有主张单 class converse。
+
+实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`、`AC.Small.tame_CRT`。
+
+## F7 · `AC.IntCRT.no_obstructions`
+
+[`A303656lean/LiftPanel.lean` L58](A303656lean/LiftPanel.lean#L58)
+
+```lean
+theorem no_obstructions {V : Panel} (r : Lifts) {c : Parity}
+    (ha : Avoids c V (fun p => ((r p).val : ZMod p.val))) :
+    ∃ a b : ℕ, ∀ p ∈ V, ¬ obstructs p r (c.1.val + 2*a) (c.2.val + 2*b)
+```
+
+```text
+@AC.IntCRT.no_obstructions : ∀ {V : AC.Panel} (r : AC.IntCRT.Lifts) {c : AC.Parity},
+  (AC.Avoids c V fun p => ↑(r p).val) → ∃ a b, ∀ p ∈ V, ¬AC.IntCRT.obstructs p r (↑c.1 + 2 * a) (↑c.2 + 2 * b)
+```
+
+[`analysis/wave3/R4/card.md` L9–9](../../../analysis/wave3/R4/card.md#L9-L9)
+
+~~~~text
+| **L1 · ACCEPT，修正精度措辞** | 对每个 inert \(p>3\)、每个 \(k\ge1\) 及任意目标 \(A\)，点态失败恰为 \(v_p(A-s(e)_p)\) 为奇数且严格小于 \(k\)，故坏集包含于 \(F_p^c(A\bmod p)\)。只固定该 prime 的 tame class \((a_0,b_0)\) 时，令 \(w=\min_{i=3,5}v_p(i^{p-1}-1)\)、\(\tau=\omega(3)^{a_0}+\omega(5)^{b_0}\)。整个 class 失败恰为 \(v_p(A-\tau)\) 奇且 \(<\min(k,w)\)。达到 \(k\) 或达到 \(w<k\) 时均有正支撑。genuine joint-nonregular \(p\) 的每个 \(z\bmod p\) 至多占用 \(p-1\) 个模 \(p^2\) lifts，所以存在**同一个**剩余 lift，使四个 parities 上该 fibre 内的 valuation 全为 1。 |
+~~~~
+
+[`analysis/wave3/R4/card.md` L16–16](../../../analysis/wave3/R4/card.md#L16-L16)
+
+~~~~text
+| **整数 CRT 推论 · ACCEPT** | 有限个不同的 genuine joint-nonregular inert primes \(p>5\) 各带一个固定 \(A_p\bmod p^2\)。若对**每个**非负指数对，都有列表中某个 \(p\) 使 \(v_p(A_p-3^\alpha-5^\beta)=1\)，则 CRT 合并所得类模 \(\prod p^2\) 的每个 \(n>1\) 都是整数反例。负残差不能为两平方和，零残差与 valuation 1 冲突，正残差含奇次 inert 因子。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L42–43](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L42-L43)
+
+~~~~text
+(c) 因此 `p` 处的 bad set 总是包含在 `F_p(a mod p)` 中；并且对每个 `z` 存在 lift `a ≡ z (mod p)`（mod `p²`），使整个 fibre 都是 bad（取 `k = 2`）。
+*证明。* fibre 中至多 `ord_p 3 ≤ p − 1` 个 tame classes，每个 class 的 `τ mod p²` 只排除 `z` 的一个 lift，而 lift 共 `p` 个（pigeonhole）。∎
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L56–57](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L56-L57)
+
+~~~~text
+> **ACP_c(T, z)。** 给定 parity class `c`、有限集 `T`（distinct inert primes `> 3`）和 residues `z_p ∈ F_p`。令 `N3 = lcm h3(p)`，`N5 = lcm h5(p)`。问：`⋃_{p∈T} π_p^{-1}(F_p^c(z_p)) = Z/N3 × Z/N5`？
+> **(N)** ⟺ 对所有 `c, T, z` 答案为否。任何 zero 都给出某个 `c` 的 yes-instance（P1 + L1）。
+~~~~
+
+由赋值 1 必须命中普通 fibre 推出的逆否检查。若任一 parity 有共同避点，给定 lifts 不可能排除全部指数。无须 genuine 假设。
+
+实例见 `AC.Small.tame_panel`、`AC.Small.scaled_equivalence`、`AC.Small.tame_CRT`。
+
+## F7 · `AC.Local.depth_three`
+
+[`A303656lean/R4Replay.lean` L14](A303656lean/R4Replay.lean#L14)
+
+```lean
+theorem depth_three (p : IP) {a : ℤ} (h : (p.val:ℤ)^2 ∣ a) (k : ℕ) (hk : k ≤ 3) :
+    0 < beta (a : ZMod (p.val^k))
+```
+
+```text
+AC.Local.depth_three : ∀ (p : AC.IP) {a : ℤ}, ↑↑p ^ 2 ∣ a → ∀ k ≤ 3, 0 < AC.Local.beta ↑a
+```
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L42–45](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L42-L45)
+
+~~~~text
+(c) 因此 `p` 处的 bad set 总是包含在 `F_p(a mod p)` 中；并且对每个 `z` 存在 lift `a ≡ z (mod p)`（mod `p²`），使整个 fibre 都是 bad（取 `k = 2`）。
+*证明。* fibre 中至多 `ord_p 3 ≤ p − 1` 个 tame classes，每个 class 的 `τ mod p²` 只排除 `z` 的一个 lift，而 lift 共 `p` 个（pigeonhole）。∎
+
+**结论。** 对固定的 `(q, a)`，真正的 zero condition 严格强于 “unit-avoidance 处处失败”：`s ≡ a (mod p²)` 的 class 是 good；深度 `≥ w` 处不再 rigid，bad 部分依赖 `p`-primary 坐标。但作为**存在性**命题两者等价：bad sets ⊆ fibres（⇒），而任何 fibre covering 都能通过选 lift 变成真正的 zero（⇐）。regular prime `q` 的 bad set `{v_q(a − s) 奇且 < k}` 同样 ⊆ `F_q(a mod q)`。所以在 pretend model 里可以把所有 inert primes 都放进 `T`，搜索时用 fibre 是 exact 的。
+~~~~
+
+[`analysis/wave3/R4/card.md` L9–9](../../../analysis/wave3/R4/card.md#L9-L9)
+
+~~~~text
+| **L1 · ACCEPT，修正精度措辞** | 对每个 inert \(p>3\)、每个 \(k\ge1\) 及任意目标 \(A\)，点态失败恰为 \(v_p(A-s(e)_p)\) 为奇数且严格小于 \(k\)，故坏集包含于 \(F_p^c(A\bmod p)\)。只固定该 prime 的 tame class \((a_0,b_0)\) 时，令 \(w=\min_{i=3,5}v_p(i^{p-1}-1)\)、\(\tau=\omega(3)^{a_0}+\omega(5)^{b_0}\)。整个 class 失败恰为 \(v_p(A-\tau)\) 奇且 \(<\min(k,w)\)。达到 \(k\) 或达到 \(w<k\) 时均有正支撑。genuine joint-nonregular \(p\) 的每个 \(z\bmod p\) 至多占用 \(p-1\) 个模 \(p^2\) lifts，所以存在**同一个**剩余 lift，使四个 parities 上该 fibre 内的 valuation 全为 1。 |
+~~~~
+
+[`analysis/wave3/R4/card.md` L18–21](../../../analysis/wave3/R4/card.md#L18-L21)
+
+~~~~text
+**必须修订的文字与剩余缺口**
+
+- **L1 第 45 行、L4 第 98 行。** \(s\equiv A\bmod p^2\) 保证该点在 \(k=2,3\) 有支撑；从 \(k=4\) 起，valuation 3 可以失败。L4 同陪集证明须比较到 \(T^{M-3}\)：若唯一漏点为 \(t_0\)，则 \(t_0=-(M-1)z/2\) 与 \(t_0^2=(M-1)(M-2)z^2/6\) 同时成立会迫使 \(M(M-1)(M+1)z^3/12=0\)，与 \(p\ge2M+1\) 矛盾。[L1 原文](https://github.com/Samsen879/a303656/blob/4548059e32dbbec29cc6bf597bea3591698a380c/analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L34-L45) · [L4 原文](https://github.com/Samsen879/a303656/blob/4548059e32dbbec29cc6bf597bea3591698a380c/analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L91-L100)
+- **最危险的步骤是 README 第 38 行与 handoff 第 23 行的单 class `iff`。** 固定完整奇数目标 \(y\)，令 \(W_{ij}(y)\) 为 parity \((i,j)\) 中有共同真实 odd-prime survivor 的第二 half-exponent 标签模 \(3^h\)。自由选小素数目标时，精确条件是存在同一行 \(i\)、匹配 parity \(b\) 和中心 \(L\)，使 \(W_{i,1-b}(y)=\varnothing\)，且 \(W_{ib}(y)\subseteq\{t\ne L:v_3(t-L)\text{ 为偶数}\}\)。原生普通单 class covering 能否推出这组兼容条件，仍待独立证明或 native 反例。全局 (N)、LP、A303656 均保持开放。[#50 实际 P1](https://github.com/Samsen879/a303656/blob/4548059e32dbbec29cc6bf597bea3591698a380c/analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L47-L57) · [后续条件替代，#3729 固定 head](https://github.com/Samsen879/a303656/blob/4812922ceaaca845b59d21f87cdb61acac6e1da2/analysis/wave3/R2/card.md#L11-L24)
+~~~~
+
+R4 对 L1 第 45 行的精度修正。把模 p² 的命中写成 p²∣a。对任意惰性 p 和深度 k≤3 都有正支撑，含低精度。
+
+实例见 `AC.Small.precision7`。
+
+## F7 · `AC.Local.depth_four`
+
+[`A303656lean/R4Replay.lean` L22](A303656lean/R4Replay.lean#L22)
+
+```lean
+theorem depth_four (p : IP) (k : ℕ) (hk : 4 ≤ k) :
+    let A : ℤ := 2 + (p.val:ℤ)^3
+    (A : ZMod (p.val^2)) = 3^0 + 5^0 ∧
+    0 < beta ((residual A 0 0 : ℤ) : ZMod (p.val^3)) ∧
+    beta ((residual A 0 0 : ℤ) : ZMod (p.val^k)) = 0
+```
+
+```text
+AC.Local.depth_four : ∀ (p : AC.IP) (k : ℕ),
+  4 ≤ k →
+    have A := 2 + ↑↑p ^ 3;
+    ↑A = 3 ^ 0 + 5 ^ 0 ∧ 0 < AC.Local.beta ↑(AC.IntCRT.residual A 0 0) ∧ AC.Local.beta ↑(AC.IntCRT.residual A 0 0) = 0
+```
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L42–45](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L42-L45)
+
+~~~~text
+(c) 因此 `p` 处的 bad set 总是包含在 `F_p(a mod p)` 中；并且对每个 `z` 存在 lift `a ≡ z (mod p)`（mod `p²`），使整个 fibre 都是 bad（取 `k = 2`）。
+*证明。* fibre 中至多 `ord_p 3 ≤ p − 1` 个 tame classes，每个 class 的 `τ mod p²` 只排除 `z` 的一个 lift，而 lift 共 `p` 个（pigeonhole）。∎
+
+**结论。** 对固定的 `(q, a)`，真正的 zero condition 严格强于 “unit-avoidance 处处失败”：`s ≡ a (mod p²)` 的 class 是 good；深度 `≥ w` 处不再 rigid，bad 部分依赖 `p`-primary 坐标。但作为**存在性**命题两者等价：bad sets ⊆ fibres（⇒），而任何 fibre covering 都能通过选 lift 变成真正的 zero（⇐）。regular prime `q` 的 bad set `{v_q(a − s) 奇且 < k}` 同样 ⊆ `F_q(a mod q)`。所以在 pretend model 里可以把所有 inert primes 都放进 `T`，搜索时用 fibre 是 exact 的。
+~~~~
+
+[`analysis/wave3/R4/card.md` L9–9](../../../analysis/wave3/R4/card.md#L9-L9)
+
+~~~~text
+| **L1 · ACCEPT，修正精度措辞** | 对每个 inert \(p>3\)、每个 \(k\ge1\) 及任意目标 \(A\)，点态失败恰为 \(v_p(A-s(e)_p)\) 为奇数且严格小于 \(k\)，故坏集包含于 \(F_p^c(A\bmod p)\)。只固定该 prime 的 tame class \((a_0,b_0)\) 时，令 \(w=\min_{i=3,5}v_p(i^{p-1}-1)\)、\(\tau=\omega(3)^{a_0}+\omega(5)^{b_0}\)。整个 class 失败恰为 \(v_p(A-\tau)\) 奇且 \(<\min(k,w)\)。达到 \(k\) 或达到 \(w<k\) 时均有正支撑。genuine joint-nonregular \(p\) 的每个 \(z\bmod p\) 至多占用 \(p-1\) 个模 \(p^2\) lifts，所以存在**同一个**剩余 lift，使四个 parities 上该 fibre 内的 valuation 全为 1。 |
+~~~~
+
+[`analysis/wave3/R4/card.md` L18–21](../../../analysis/wave3/R4/card.md#L18-L21)
+
+~~~~text
+**必须修订的文字与剩余缺口**
+
+- **L1 第 45 行、L4 第 98 行。** \(s\equiv A\bmod p^2\) 保证该点在 \(k=2,3\) 有支撑；从 \(k=4\) 起，valuation 3 可以失败。L4 同陪集证明须比较到 \(T^{M-3}\)：若唯一漏点为 \(t_0\)，则 \(t_0=-(M-1)z/2\) 与 \(t_0^2=(M-1)(M-2)z^2/6\) 同时成立会迫使 \(M(M-1)(M+1)z^3/12=0\)，与 \(p\ge2M+1\) 矛盾。[L1 原文](https://github.com/Samsen879/a303656/blob/4548059e32dbbec29cc6bf597bea3591698a380c/analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L34-L45) · [L4 原文](https://github.com/Samsen879/a303656/blob/4548059e32dbbec29cc6bf597bea3591698a380c/analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L91-L100)
+- **最危险的步骤是 README 第 38 行与 handoff 第 23 行的单 class `iff`。** 固定完整奇数目标 \(y\)，令 \(W_{ij}(y)\) 为 parity \((i,j)\) 中有共同真实 odd-prime survivor 的第二 half-exponent 标签模 \(3^h\)。自由选小素数目标时，精确条件是存在同一行 \(i\)、匹配 parity \(b\) 和中心 \(L\)，使 \(W_{i,1-b}(y)=\varnothing\)，且 \(W_{ib}(y)\subseteq\{t\ne L:v_3(t-L)\text{ 为偶数}\}\)。原生普通单 class covering 能否推出这组兼容条件，仍待独立证明或 native 反例。全局 (N)、LP、A303656 均保持开放。[#50 实际 P1](https://github.com/Samsen879/a303656/blob/4548059e32dbbec29cc6bf597bea3591698a380c/analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L47-L57) · [后续条件替代，#3729 固定 head](https://github.com/Samsen879/a303656/blob/4812922ceaaca845b59d21f87cdb61acac6e1da2/analysis/wave3/R2/card.md#L11-L24)
+~~~~
+
+按 R4 明示的 valuation 3 例子，对所有惰性 p 取 A=2+p³、α=β=0。模 p² 命中，k=3 正，所有 k≥4 零。这只反驳脱离精度的点态推广。
+
+实例见 `AC.Small.precision7`。
+
+## F7 · `AC.Small.shared_phase`
+
+[`A303656lean/R4Replay.lean` L60](A303656lean/R4Replay.lean#L60)
+
+```lean
+theorem shared_phase :
+    (∀ b ∈ ({1,19,37}:Finset ℕ), 0 < phase3 b ↔ b = 1) ∧
+    (∀ b ∈ ({1,19,37}:Finset ℕ), (3:ZMod 271)^19 + 5^b = 195 ↔ b = 1) ∧
+    (∀ b ∈ ({1,19,37}:Finset ℕ), 0 < phase3 b → (3:ZMod 271)^19 + 5^b = 195)
+```
+
+```text
+AC.Small.shared_phase : (∀ b ∈ {1, 19, 37}, 0 < AC.Small.phase3 b ↔ b = 1) ∧
+  (∀ b ∈ {1, 19, 37}, 3 ^ 19 + 5 ^ b = 195 ↔ b = 1) ∧ ∀ b ∈ {1, 19, 37}, 0 < AC.Small.phase3 b → 3 ^ 19 + 5 ^ b = 195
+```
+
+[`analysis/wave3/R4/card.md` L13–13](../../../analysis/wave3/R4/card.md#L13-L13)
+
+~~~~text
+| **P1 · ACCEPT 正向及有条件逆向** | 真实 \(f_q(A)=0\) 强制至少一个完整 parity class 被普通 fibres 覆盖。取 \(T=\{p>3:p\equiv3\bmod4,\ p^2\mid q\}\)，每个 target 固定为 \(A\bmod p\)。选择在 3 处整条安全的 \(\beta\)-parity，再选在 2 处有正支撑的 class。若有共同 ACP avoider，其奇数周期数据可与 \(2\)-primary 好相位经 CRT 拼成**同一对指数**，从而 \(f_q(A)>0\)。故 \((N)\Rightarrow\mathrm{LP}\) 无需 H1/H2。反向已证条件要求**同一组 targets 覆盖同一 \(\alpha\)-parity 的两个 classes**；模 4 选行并逐 prime 选坏 lift，得到 pretend zero。 |
+~~~~
+
+[`analysis/wave3/R4/card.md` L21–30](../../../analysis/wave3/R4/card.md#L21-L30)
+
+~~~~text
+- **最危险的步骤是 README 第 38 行与 handoff 第 23 行的单 class `iff`。** 固定完整奇数目标 \(y\)，令 \(W_{ij}(y)\) 为 parity \((i,j)\) 中有共同真实 odd-prime survivor 的第二 half-exponent 标签模 \(3^h\)。自由选小素数目标时，精确条件是存在同一行 \(i\)、匹配 parity \(b\) 和中心 \(L\)，使 \(W_{i,1-b}(y)=\varnothing\)，且 \(W_{ib}(y)\subseteq\{t\ne L:v_3(t-L)\text{ 为偶数}\}\)。原生普通单 class covering 能否推出这组兼容条件，仍待独立证明或 native 反例。全局 (N)、LP、A303656 均保持开放。[#50 实际 P1](https://github.com/Samsen879/a303656/blob/4548059e32dbbec29cc6bf597bea3591698a380c/analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L47-L57) · [后续条件替代，#3729 固定 head](https://github.com/Samsen879/a303656/blob/4812922ceaaca845b59d21f87cdb61acac6e1da2/analysis/wave3/R2/card.md#L11-L24)
+
+**最短 adverse replay**　以下四项依次检出 L1 的非严格端点、L3 的对角线误用、L4 漏写 \(M\ge5\)，以及 P1 中丢失共享 \(3\)-primary 相位。最后一项固定 \(\alpha=19\)：在所列切片上，3 处有支撑的唯一一行恰好命中 \(271\) 的 target 195。
+
+```python
+assert sorted((344-pow(19,6*t,2401))%2401 for t in range(7)) == list(range(0,2401,343))
+assert all((3*pow(9,(40+135*t)%405,163)+pow(25,(-9*t)%27,163))%163 == 0 for t in range(3))
+assert sum((3-x)%7 in {1,2,4} for x in (1,2,4)) == 2
+assert [((5-pow(5,b,81))%81, (pow(3,19,271)+pow(5,b,271))%271)
+        for b in (1,19,37)] == [(0,195),(54,45),(27,59)]
+~~~~
+
+等价地复验 R4 的最后一条三点切片。模 81 在 5−5^β 处只允许 β=1，恰好该点在模 271 命中 195。范围只含 α=19 及 β=1、19、37 三点，未推出全局 converse 或其否定。
+
+实例见 `AC.Small.shared_numbers`。
+
 ## F8 · A2、V 的目标陈述（未证）
 
 下列 Prop 定义只陈述目标。已证明的条件推论列在后文，未将目标充当公理。

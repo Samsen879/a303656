@@ -1,3 +1,37 @@
 # FINDINGS
 
-尚无经核实的数学缺口。
+本次没有发现 D-CRIT §§2–5、P05、P113、R4 的 L2、P1 正向和整数 CRT 推论中新的数学错误。以下两点均为 R4 已经标明的适用范围，在这里用 Lean 独立重放。
+
+## 1. 模 p² 的命中不能保证任意高精度的点态正性
+
+[ACP 报告第 45 行](../../acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L45) 的原句是 “`s ≡ a (mod p²)` 的 class 是 good”。[R4 卡第 20 行](../../wave3/R4/card.md#L20) 已限定精度。
+
+[AC.Local.depth_three 和 AC.Local.depth_four](A303656lean/R4Replay.lean) 分别给出有效范围和端点外的反例。设 p 是大于 3 的惰性素数，`a` 表示残差。若 p²∣a，则 k≤3 时 `0 < AC.Local.beta (a : ZMod (p^k))`。原因是奇数赋值必须严格小于 k 才能导致局部失败。
+
+若把上面的点态正性理解为所有 k 都成立，会在下列具体目标上失败。
+
+```lean
+0 < AC.Local.beta (343 : ZMod 2401)
+```
+
+[AC.Small.precision7](A303656lean/R4Replay.lean#L46) 证明这里的 β 值等于 0。取 p=7，A=345，α=β=0，幂和是 2，残差 343 的精确赋值为 3。模 49 和 343 的 β 均严格为正，模 2401 的 β 恰好为零。一般式用 A=2+p³，对任意惰性 p 和所有 k≥4 都给出失败。这里检验的是点态说法，7 不满足 joint-nonregular，也没有从单点推断整个 tame class 都失败。
+
+这不影响在 k=2 下选择共同 lift 的结论，也不影响 P1 正向。
+
+## 2. 共享的指数相位不能拆开选取
+
+[R4 卡第 21–30 行](../../wave3/R4/card.md#L21-L30) 的最后一个检验固定 α=19，β 只遍历 1、19、37。模 81 的局部目标为 5，模 271 的纤维目标为 195。
+
+|β|5−5^β mod 81|模 81 正支撑|3¹⁹+5^β mod 271|
+|---|---|---|---|
+|1|0|是|195|
+|19|54|否|45|
+|37|27|否|59|
+
+[AC.Small.shared_phase 和 AC.Small.shared_numbers](A303656lean/R4Replay.lean#L60) 证明三个点中，唯一在 3 处存活的指数恰好命中 271 的目标。其余两点的残差精确赋值均为 3。这个切片检验说明局部选择须兼容。它没有证明或否定普通单 class converse。
+
+## 3. 全称条件与实例边界
+
+[AC.IntCRT.no_obstructions](A303656lean/LiftPanel.lean) 证明，任一 parity 的普通共同避点都给出未被当前 lifts 排除的真实指数对。因而给出满足全称赋值假设的非空实例就会否定 (N)，再用整数 CRT 会得到整数反例。同样，[AC.Local.P1](A303656lean/P1.lean) 证明真实 f_q(A)=0 会否定 (N)。这些全称或零值前提没有在实例中假设为真。
+
+[AC.Small.tame_panel、AC.Small.scaled_equivalence 和 AC.Small.tame_CRT](A303656lean/LiftExample.lean) 使用实际模 49、361 的 lifts 9、23。两素数均非 genuine。把实际指数写成 (1729x,1729y) 后，底数 3、5 在模 p² 的 1729 次幂均等于各自的 p 次幂。对全部 x,y 验证了两组相应纤维与赋值 1 的等价，且对未缩放指数的每个 parity 都证明存在漏点。这些定理只检验可实例化的部分。

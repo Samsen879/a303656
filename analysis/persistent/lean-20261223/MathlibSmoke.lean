@@ -12,3 +12,6 @@ import A303656lean
 #check @AC.IntCRT.genuine_integer_CRT
 #check @AC.Tail.A2_of_L8
 #check @AC.Limit.V_from_I3
+#check @AC.Energy.T_iff_integral
+#check @AC.IntCRT.L1_lift
+#check @AC.Limit.from_inputs

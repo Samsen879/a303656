@@ -2596,6 +2596,252 @@
     "test": "原文没有给出已知 genuine 素数。实例使用 7 和 19 以及两个指数对，只核验强化版的 CRT 机制。未将其称为 genuine 或全称反例。"
   },
   {
+    "goal": "F7",
+    "name": "IntCRT.raise_congr",
+    "refs": [
+      "R:9-9",
+      "A:42-43",
+      "R:16-16"
+    ],
+    "comparison": "模 p 相等的整数的 p 次幂模 p² 相等，精度恰用到二阶整除性。作为构造 τ mod p² 的基础引理。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.tame_nat",
+    "refs": [
+      "R:9-9",
+      "A:42-43",
+      "R:16-16"
+    ],
+    "comparison": "有限精度版本。任意自然数代表的 p 次幂均给出同一个模 p² 的 tame lift。无需 p-adic 极限。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.lift_counts",
+    "refs": [
+      "R:9-9",
+      "A:42-43",
+      "R:16-16"
+    ],
+    "comparison": "原文按 tame classes 计数。这里直接把全部候选坏值包含在非零第一坐标 a 映出的 tame(a)+tame(z−a) 内。得到至多 p−1 个排除值，模 p 的每个剩余类恰有 p 个 lift。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.spare",
+    "refs": [
+      "R:9-9",
+      "A:42-43",
+      "R:16-16"
+    ],
+    "comparison": "更强的有限抽屉结论。一次选择一个 r 避开全部非零 a 的 tame 和，故兼顾所有 parity。还没有使用 jointNR。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.exact_iff",
+    "refs": [
+      "R:9-9",
+      "A:42-43",
+      "R:16-16"
+    ],
+    "comparison": "等价。整数差恰有一次 p 因子当且仅当模 p 命中且模 p² 未命中，含零和负差。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.tame_test",
+    "refs": [
+      "R:9-9",
+      "A:42-43",
+      "R:16-16"
+    ],
+    "comparison": "有限的充分条件。给定一个未排除的输出 lift，指数取 p 的倍数时可在任意惰性素数上用整个普通 fibre 精确判定赋值 1。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.tame_lift",
+    "refs": [
+      "R:9-9",
+      "A:42-43",
+      "R:16-16"
+    ],
+    "comparison": "固定模 p²，把原文 tame 和写成 3^(px)+5^(py)，对全部惰性素数和目标选出一个共用 lift。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.scale_test",
+    "refs": [
+      "R:9-9",
+      "A:42-43",
+      "R:16-16"
+    ],
+    "comparison": "实例的验证引理。若两个 e 次幂模 p² 均等于各自 p 次幂，指数同时扩大为 e 倍时保留同一判据。该有限计算只检验 tame 步骤。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.L1_lift",
+    "refs": [
+      "R:9-9",
+      "R:16-16",
+      "A:42-43",
+      "A:56-57"
+    ],
+    "comparison": "等价于 R4 修正版 L1 在 genuine 素数上的共同 lift 结论。使用两条 p−1 次幂模 p² 为 1，从而去掉指数中的 p 倍数。此处只论赋值 1，不主张高精度的一般 converse。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence",
+      "Small.tame_CRT"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。并证明每个 parity 都有未被排除的指数对。该例检验共用 lift 和 CRT 的有限部分，不提供 genuine 素数或全覆盖。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.all_parities",
+    "refs": [
+      "R:9-9",
+      "R:16-16",
+      "A:42-43",
+      "A:56-57"
+    ],
+    "comparison": "L1(c) 的有限面板版本。先对每个 p、固定输出 z_p 选 r_p，然后才量化四个 classes 和全部非负半指数。每个素数只用一个 lift。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence",
+      "Small.tame_CRT"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。并证明每个 parity 都有未被排除的指数对。该例检验共用 lift 和 CRT 的有限部分，不提供 genuine 素数或全覆盖。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.cover_iff",
+    "refs": [
+      "R:9-9",
+      "R:16-16",
+      "A:42-43",
+      "A:56-57"
+    ],
+    "comparison": "等价的量词整理。给定各点的 fibre 与赋值 1 对应关系，全体非负整数指数对的覆盖等价于同一组 targets 覆盖四种 parity。一般系数 e 用来检验有限实例，原文取 e=1。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence",
+      "Small.tame_CRT"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。并证明每个 parity 都有未被排除的指数对。该例检验共用 lift 和 CRT 的有限部分，不提供 genuine 素数或全覆盖。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.CRT_from_all_classes",
+    "refs": [
+      "R:9-9",
+      "R:16-16",
+      "A:42-43",
+      "A:56-57"
+    ],
+    "comparison": "R4 L1(c) 和整数 CRT 两条结论的合成。使用同一组 targets 在四个 classes 上全部覆盖以及 genuine 性质作为前提。没有主张单 class converse。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence",
+      "Small.tame_CRT"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。并证明每个 parity 都有未被排除的指数对。该例检验共用 lift 和 CRT 的有限部分，不提供 genuine 素数或全覆盖。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.no_obstructions",
+    "refs": [
+      "R:9-9",
+      "R:16-16",
+      "A:42-43",
+      "A:56-57"
+    ],
+    "comparison": "由赋值 1 必须命中普通 fibre 推出的逆否检查。若任一 parity 有共同避点，给定 lifts 不可能排除全部指数。无须 genuine 假设。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence",
+      "Small.tame_CRT"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。并证明每个 parity 都有未被排除的指数对。该例检验共用 lift 和 CRT 的有限部分，不提供 genuine 素数或全覆盖。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.depth_three",
+    "refs": [
+      "A:42-45",
+      "R:9-9",
+      "R:18-21"
+    ],
+    "comparison": "R4 对 L1 第 45 行的精度修正。把模 p² 的命中写成 p²∣a。对任意惰性 p 和深度 k≤3 都有正支撑，含低精度。",
+    "examples": [
+      "Small.precision7"
+    ],
+    "test": "取 p=7、A=345、α=β=0，残差 343 同时在模 49 和模 343 有正支撑。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.depth_four",
+    "refs": [
+      "A:42-45",
+      "R:9-9",
+      "R:18-21"
+    ],
+    "comparison": "按 R4 明示的 valuation 3 例子，对所有惰性 p 取 A=2+p³、α=β=0。模 p² 命中，k=3 正，所有 k≥4 零。这只反驳脱离精度的点态推广。",
+    "examples": [
+      "Small.precision7"
+    ],
+    "test": "p=7 时 A=345，模 2401 的 β(343) 恰为 0。这里没有假定 7 是 joint-nonregular。"
+  },
+  {
+    "goal": "F7",
+    "name": "Small.shared_phase",
+    "refs": [
+      "R:13-13",
+      "R:21-30"
+    ],
+    "comparison": "等价地复验 R4 的最后一条三点切片。模 81 在 5−5^β 处只允许 β=1，恰好该点在模 271 命中 195。范围只含 α=19 及 β=1、19、37 三点，未推出全局 converse 或其否定。",
+    "examples": [
+      "Small.shared_numbers"
+    ],
+    "test": "逐点核验 (0,195)、(54,45)、(27,59)，且后两点在 3 处无正支撑。"
+  },
+  {
     "goal": "F8",
     "name": "Limit.cylinder_mass",
     "refs": [

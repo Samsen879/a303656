@@ -183,3 +183,7 @@ public import A303656lean.VExample
 public import A303656lean.Lebesgue
 public import A303656lean.CutLimit
 public import A303656lean.CutExample
+public import A303656lean.SharedLift
+public import A303656lean.LiftPanel
+public import A303656lean.LiftExample
+public import A303656lean.R4Replay
