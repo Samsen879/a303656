@@ -27,3 +27,7 @@ public import A303656lean.Phi
 public import A303656lean.ScheduleC
 public import A303656lean.Prices
 public import A303656lean.CriterionExample
+public import A303656lean.Grouping
+public import A303656lean.Extension
+public import A303656lean.OneRound
+public import A303656lean.ExtensionExample

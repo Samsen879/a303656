@@ -586,5 +586,130 @@
       "Small.certificate7"
     ],
     "test": "小截断 L=7 的前提在 Lean 中由 4/27 ≤ 0.892035 确认。未以此验证 L=10^7。"
+  },
+  {
+    "goal": "F5",
+    "name": "extension12",
+    "refs": [
+      "D:395-401"
+    ],
+    "comparison": "等价。secondBill 是按轮除以 4δ(1−δ) 后的二阶和。三处期望均由 rounds M c (O ∪ V) z 的同一历史产生。把轮和全样本合为一个有限索引后对带权向量应用 Cauchy–Schwarz，得到相同的界。",
+    "examples": [
+      "Small.demo12"
+    ],
+    "test": "旧 7、新 19 均在第 3 轮，两个平方根内分别为 4/27、4/243。"
+  },
+  {
+    "goal": "F5",
+    "name": "extension12_period",
+    "refs": [
+      "D:395-401",
+      "T:41-49"
+    ],
+    "comparison": "式 (12) 的具体推论。两个输入取各自面板的 Ψ 费用，W=1/H。可在包含新旧两组的任意网格中使用。",
+    "examples": [
+      "Small.demo12"
+    ],
+    "test": "用两个真实的非空纤维核验不同的二阶费用上界。"
+  },
+  {
+    "goal": "F5",
+    "name": "pos_split",
+    "refs": [
+      "D:407-413"
+    ],
+    "comparison": "更强。先允许 x≤a+b，再分割正部。该代数不等式对任意实数 l 成立，二次包络另要求 l<1。",
+    "examples": [
+      "Small.demo14"
+    ],
+    "test": "在新旧真实覆盖比例上应用 l=78/100 的拆分。"
+  },
+  {
+    "goal": "F5",
+    "name": "extension14",
+    "refs": [
+      "D:407-418"
+    ],
+    "comparison": "更强。逐一固定完整历史并要求 K 覆盖该历史下的旧轮正部；统一证书可以在每个历史上套用。没有替换历史分布中的 δ，只有正部阈值乘以 l。仅需 l<1。",
+    "examples": [
+      "Small.demo14"
+    ],
+    "test": "O={7},V={19}。由旧组自身费用给出满足要求的 K，完整历史下总坏质量上界严格小于 1。"
+  },
+  {
+    "goal": "F5",
+    "name": "extension44",
+    "refs": [
+      "D:458-460"
+    ],
+    "comparison": "对应 §10 条件命题的有限步。只要给定 O,V 的两个显式严格度相符的前提，便得扩集避点。旧上界可取非严格，适用范围包括其他截断。",
+    "examples": [
+      "Small.demo14"
+    ],
+    "test": "旧、新均非空，旧证书由 4/27 除以 0.78 控制，新费用 4/243 < 0.044。"
+  },
+  {
+    "goal": "F5",
+    "name": "from_tail",
+    "refs": [
+      "T:50-54",
+      "T:60-61",
+      "D:458-460"
+    ],
+    "comparison": "更强。L 与所要求的面板族可自选；对每个面板先按素数大小截断、补全旧 targets，再投回。对全部有限面板取 L=10^7 即给出原条件推论。",
+    "examples": [
+      "Small.restricted_tail"
+    ],
+    "test": "L=7，所要求的面板为 {7,19}，所有 parity 与 targets 的两项前提和结论都已证。"
+  },
+  {
+    "goal": "F5",
+    "name": "tail_implies_N",
+    "refs": [
+      "D:458-460",
+      "T:50-54"
+    ],
+    "comparison": "from_tail 的全称特化。等价于将原文旧证书与未决 T 都作为前提的推论。OldCertificate 明确要求对每个 V、c、z 的完整历史成立。未证明大面板证书或 T。",
+    "examples": [
+      "Small.restricted_tail"
+    ],
+    "test": "这条闭合的条件命题不另作无条件结果。非空性实例对其参数化定理 from_tail 取 L=7、面板 {7,19}。验证全称特化的全部前提会要求解开放的 T，未作此断言。"
+  },
+  {
+    "goal": "F5",
+    "name": "first_fraction",
+    "refs": [
+      "D:163",
+      "D:448"
+    ],
+    "comparison": "适用于面板全部素数在环境首轮的情况，证明在完整 lcm 平面上计算的联合覆盖率等于逐状态的真实 α。其余各轮未作限制。",
+    "examples": [
+      "Small.fractions"
+    ],
+    "test": "直接内核计算 9 × 9 的三个覆盖数 18,4,21。"
+  },
+  {
+    "goal": "F5",
+    "name": "Small.fractions",
+    "refs": [
+      "D:448"
+    ],
+    "comparison": "等价。以 p=7,z=3 和 p=19,z=1 在同一 9 × 9 平面上对全部状态证明三个覆盖率。",
+    "examples": [
+      "Small.adaptive_values"
+    ],
+    "test": "两子面板各自覆盖率为 2/9 与 4/81，并集为 7/27。"
+  },
+  {
+    "goal": "F5",
+    "name": "Small.adaptive_values",
+    "refs": [
+      "D:448"
+    ],
+    "comparison": "等价。三个费用由实际自适应核与二阶期望定义计算，且把新组的二阶矩放在完整历史下。",
+    "examples": [
+      "Small.fractions"
+    ],
+    "test": "旧坏质量为 0，并集坏质量 1/81，严格大于新组二阶费用 64/19683。"
   }
 ]

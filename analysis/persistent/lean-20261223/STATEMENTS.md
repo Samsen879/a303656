@@ -1864,3 +1864,375 @@ $$
 条件式更一般。L 可变，取 10^7 即得到论文的有限推论。0.892035 是显式上界前提，不在 Lean 中计算或断言大面板的数值。子集推广通过原共同避点的自然数代表投影实现。
 
 实例见 `AC.Small.certificate7`。
+
+## F5 · `AC.extension12`
+
+[`A303656lean/Extension.lean` L46](A303656lean/Extension.lean#L46)
+
+```lean
+theorem extension12 (c : Parity) (z : Targets) (O V : Panel)
+    (hd : Schedule (onGrid M δ)) {u v : ℝ}
+    (ho : secondBill (rounds M c (O ∪ V) z) (onGrid M δ) (alpha (rounds M c O z)) ≤ u)
+    (hn : secondBill (rounds M c (O ∪ V) z) (onGrid M δ) (alpha (rounds M c V z)) ≤ v) :
+    secondBill (rounds M c (O ∪ V) z) (onGrid M δ) (alpha (rounds M c (O ∪ V) z)) ≤
+      (√u + √v)^2
+```
+
+```text
+@AC.extension12 : ∀ {M : AC.Grid} {δ : ℕ → ℝ} (c : AC.Parity) (z : AC.Targets) (O V : AC.Panel),
+  AC.Schedule (AC.onGrid M δ) →
+    ∀ {u v : ℝ},
+      AC.secondBill (AC.rounds M c (O ∪ V) z) (AC.onGrid M δ) (AC.alpha (AC.rounds M c O z)) ≤ u →
+        AC.secondBill (AC.rounds M c (O ∪ V) z) (AC.onGrid M δ) (AC.alpha (AC.rounds M c V z)) ≤ v →
+          AC.secondBill (AC.rounds M c (O ∪ V) z) (AC.onGrid M δ) (AC.alpha (AC.rounds M c (O ∪ V) z)) ≤ (√u + √v) ^ 2
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L395–401](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L395-L401)
+
+~~~~text
+**PROVED（同一 distorted measure 上的分组）**　把每轮的素数分为旧集 $O$ 与新集 $V$。令 $\alpha_{O,k},\alpha_{V,k}$ 分别为两子族在同一个低位状态上的覆盖比例。全轮的比例最多为两者之和。无论哪些低位 targets 已经揭示，(4) 和 (5) 都分别给出 $\mathbb E_{P_{k-1}}\alpha_{O,k}^2\le\Phi_{O,k}$、$\mathbb E_{P_{k-1}}\alpha_{V,k}^2\le\Phi_{V,k}$；两者均在**全体新旧先前 targets 共同决定的** $P_{k-1}$ 下成立。把每个子族自身的 (5) 或 (9) 的已认证上界除以 $4\delta_k(1-\delta_k)$ 后求和，记作 $B_O,B_V$。先逐轮对交叉项使用 Cauchy–Schwarz，再对轮索引使用同一不等式，得
+$$
+\sum_k\frac{\mathbb E_{P_{k-1}}\alpha_k^2}{4\delta_k(1-\delta_k)}
+\le (\sqrt{B_O}+\sqrt{B_V})^2 .
+\tag{12}
+$$
+例如 C 的有限旧集按 §9.1 有 $B_O<0.64$。若能对只含 $p>10^7$ 的每个有限新集在同一 schedule 下证明 $B_V<0.04$，则右边 $<(0.8+0.2)^2=1$。该接口不需要估计旧新 pair。新集条件本身尚未证明。
+~~~~
+
+等价。secondBill 是按轮除以 4δ(1−δ) 后的二阶和。三处期望均由 rounds M c (O ∪ V) z 的同一历史产生。把轮和全样本合为一个有限索引后对带权向量应用 Cauchy–Schwarz，得到相同的界。
+
+实例见 `AC.Small.demo12`。
+
+## F5 · `AC.extension12_period`
+
+[`A303656lean/Extension.lean` L54](A303656lean/Extension.lean#L54)
+
+```lean
+theorem extension12_period (c : Parity) (z : Targets) (h : (ambient (O ∪ V)).Fits M)
+    (hd : Schedule (onGrid M δ)) :
+    secondBill (rounds M c (O ∪ V) z) (onGrid M δ) (alpha (rounds M c (O ∪ V) z)) ≤
+      (√(bill O δ periodWeight) + √(bill V δ periodWeight))^2
+```
+
+```text
+@AC.extension12_period : ∀ {M : AC.Grid} {δ : ℕ → ℝ} {O V : AC.Panel} (c : AC.Parity) (z : AC.Targets),
+  (AC.ambient (O ∪ V)).Fits M →
+    AC.Schedule (AC.onGrid M δ) →
+      AC.secondBill (AC.rounds M c (O ∪ V) z) (AC.onGrid M δ) (AC.alpha (AC.rounds M c (O ∪ V) z)) ≤
+        (√(AC.bill O δ AC.periodWeight) + √(AC.bill V δ AC.periodWeight)) ^ 2
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L395–401](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L395-L401)
+
+~~~~text
+**PROVED（同一 distorted measure 上的分组）**　把每轮的素数分为旧集 $O$ 与新集 $V$。令 $\alpha_{O,k},\alpha_{V,k}$ 分别为两子族在同一个低位状态上的覆盖比例。全轮的比例最多为两者之和。无论哪些低位 targets 已经揭示，(4) 和 (5) 都分别给出 $\mathbb E_{P_{k-1}}\alpha_{O,k}^2\le\Phi_{O,k}$、$\mathbb E_{P_{k-1}}\alpha_{V,k}^2\le\Phi_{V,k}$；两者均在**全体新旧先前 targets 共同决定的** $P_{k-1}$ 下成立。把每个子族自身的 (5) 或 (9) 的已认证上界除以 $4\delta_k(1-\delta_k)$ 后求和，记作 $B_O,B_V$。先逐轮对交叉项使用 Cauchy–Schwarz，再对轮索引使用同一不等式，得
+$$
+\sum_k\frac{\mathbb E_{P_{k-1}}\alpha_k^2}{4\delta_k(1-\delta_k)}
+\le (\sqrt{B_O}+\sqrt{B_V})^2 .
+\tag{12}
+$$
+例如 C 的有限旧集按 §9.1 有 $B_O<0.64$。若能对只含 $p>10^7$ 的每个有限新集在同一 schedule 下证明 $B_V<0.04$，则右边 $<(0.8+0.2)^2=1$。该接口不需要估计旧新 pair。新集条件本身尚未证明。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L41–49](../../../analysis/persistent/n-tail-20261213/TARGET.md#L41-L49)
+
+~~~~text
+**T 全程取 $\bar w_p=1/H_p$**。令
+$$
+ C_{pq}=\min\left\{D\bar w_p\bar w_q,\ \frac{\bar w_p}{H_{q|d}},\ \frac{\bar w_q}{H_{p|d}}\right\},
+$$
+$$
+ \Psi_{V,k}=\sum_{p\in V\cap R_k}\frac{I(J_p)\bar w_p}{L_p}
+ +\sum_{\substack{p,q\in V\cap R_k\\p\ne q}} I(J_p\cup J_q) C_{pq},\qquad
+ B_V=\sum_{k=1}^n\frac{\Psi_{V,k}}{4\delta_k(1-\delta_k)} .
+$$
+~~~~
+
+式 (12) 的具体推论。两个输入取各自面板的 Ψ 费用，W=1/H。可在包含新旧两组的任意网格中使用。
+
+实例见 `AC.Small.demo12`。
+
+## F5 · `AC.pos_split`
+
+[`A303656lean/Grouping.lean` L77](A303656lean/Grouping.lean#L77)
+
+```lean
+theorem pos_split {x a b d : ℝ} (h : x ≤ a + b) (l : ℝ) :
+    max (x - d) 0 ≤ max (a - l*d) 0 + max (b - (1-l)*d) 0
+```
+
+```text
+@AC.pos_split : ∀ {x a b d : ℝ}, x ≤ a + b → ∀ (l : ℝ), max (x - d) 0 ≤ max (a - l * d) 0 + max (b - (1 - l) * d) 0
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L407–413](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L407-L413)
+
+~~~~text
+(1) 及完整环面上 fibre 总点数的上界保证 $0\le\alpha_{O,k}\le A_k$。若旧集单独运行，$A_k\le\delta_k$ 的轮可在 (2) 中精确记零。更一般地，若有全轮的点态覆盖上界 $A_k$，核表给出每个子点的密度至多 $1/(1-\min(A_k,\delta_k))$，可在 (4) 中逐坐标替换原有因子。这个更细的因子随所控制的素数族改变。下述扩集证书始终使用与新 targets 无关的原始 $I$。加入未列举素数后，仍要处理该轮的新坏集。正确的联合估计可由
+$$
+(x+y-\delta)_+\le(x-\lambda\delta)_+
+                  +(y-(1-\lambda)\delta)_+,\qquad 0<\lambda<1
+\tag{13}
+$$
+得到。把新集的正部用二次包络处理。若 $K_O(\lambda)$ 是各轮 $\mathbb E_{P_{k-1}}[(\alpha_{O,k}-\lambda\delta_k)_+]/(1-\delta_k)$ 的**对任何先前新旧 targets 均有效**的总上界，则
+~~~~
+
+更强。先允许 x≤a+b，再分割正部。该代数不等式对任意实数 l 成立，二次包络另要求 l<1。
+
+实例见 `AC.Small.demo14`。
+
+## F5 · `AC.extension14`
+
+[`A303656lean/Extension.lean` L74](A303656lean/Extension.lean#L74)
+
+```lean
+theorem extension14 (c : Parity) (z : Targets) (h : (ambient (O ∪ V)).Fits M)
+    (hd : Schedule (onGrid M δ)) {l K v : ℝ} (hl : l < 1)
+    (ho : oldCharge M c z O V δ l ≤ K)
+    (hn : secondBill (rounds M c (O ∪ V) z) (onGrid M δ) (alpha (rounds M c V z)) ≤ v) :
+    let B := rounds M c (O ∪ V) z
+    ∑ k, mass B (onGrid M δ) (through k) (B k) ≤ K + v / (1-l)
+```
+
+```text
+@AC.extension14 : ∀ {M : AC.Grid} {δ : ℕ → ℝ} {O V : AC.Panel} (c : AC.Parity) (z : AC.Targets),
+  (AC.ambient (O ∪ V)).Fits M →
+    AC.Schedule (AC.onGrid M δ) →
+      ∀ {l K v : ℝ},
+        l < 1 →
+          AC.oldCharge M c z O V δ l ≤ K →
+            AC.secondBill (AC.rounds M c (O ∪ V) z) (AC.onGrid M δ) (AC.alpha (AC.rounds M c V z)) ≤ v →
+              have B := AC.rounds M c (O ∪ V) z;
+              ∑ k, AC.mass B (AC.onGrid M δ) (AC.through k) (B k) ≤ K + v / (1 - l)
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L407–418](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L407-L418)
+
+~~~~text
+(1) 及完整环面上 fibre 总点数的上界保证 $0\le\alpha_{O,k}\le A_k$。若旧集单独运行，$A_k\le\delta_k$ 的轮可在 (2) 中精确记零。更一般地，若有全轮的点态覆盖上界 $A_k$，核表给出每个子点的密度至多 $1/(1-\min(A_k,\delta_k))$，可在 (4) 中逐坐标替换原有因子。这个更细的因子随所控制的素数族改变。下述扩集证书始终使用与新 targets 无关的原始 $I$。加入未列举素数后，仍要处理该轮的新坏集。正确的联合估计可由
+$$
+(x+y-\delta)_+\le(x-\lambda\delta)_+
+                  +(y-(1-\lambda)\delta)_+,\qquad 0<\lambda<1
+\tag{13}
+$$
+得到。把新集的正部用二次包络处理。若 $K_O(\lambda)$ 是各轮 $\mathbb E_{P_{k-1}}[(\alpha_{O,k}-\lambda\delta_k)_+]/(1-\delta_k)$ 的**对任何先前新旧 targets 均有效**的总上界，则
+$$
+\sum_kP_k(B_k)\le K_O(\lambda)+\frac{B_V}{1-\lambda}.
+\tag{14}
+$$
+这是对坏集质量的界；原先 $\Phi$ 的数值本身无需满足 (14)。
+~~~~
+
+更强。逐一固定完整历史并要求 K 覆盖该历史下的旧轮正部；统一证书可以在每个历史上套用。没有替换历史分布中的 δ，只有正部阈值乘以 l。仅需 l<1。
+
+实例见 `AC.Small.demo14`。
+
+## F5 · `AC.extension44`
+
+[`A303656lean/Extension.lean` L94](A303656lean/Extension.lean#L94)
+
+```lean
+theorem extension44 (c : Parity) (z : Targets) (O V : Panel)
+    (ho : oldCharge (ambient (O ∪ V)) c z O V schedC (78/100) ≤ 798137/1000000)
+    (hn : tailBill V < 44/1000) : Avoids c (O ∪ V) z
+```
+
+```text
+AC.extension44 : ∀ (c : AC.Parity) (z : AC.Targets) (O V : AC.Panel),
+  AC.oldCharge (AC.ambient (O ∪ V)) c z O V AC.schedC (78 / 100) ≤ 798137 / 1000000 →
+    AC.tailBill V < 44 / 1000 → AC.Avoids c (O ∪ V) z
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L458–460](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L458-L460)
+
+~~~~text
+**FINITE COMPUTATION（用同一小素数的轨道收紧旧集）**　在 (14) 中，同样取 $\lambda=0.78$，把小面板各轮的二阶矩进一步用 §9.4 的逐轮证书控制，再用仅含二阶矩与 $A_k$ 的正部不等式。四个 $K_O$ 分别小于 $.388184,.691321,.798137,.570077$，最小余量大于 $.044409$。这些数是 refined_cap.py 的 orbit 参数和 reserve.py 的结果。因而上文的条件命题还有一个稍宽的版本。
+
+**CONDITIONAL**　唯一的额外假设为「对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。」由 (14)，总坏质量小于 $.798137+.044/.22=.998137<1$，故 (N) 成立。证明对扩展族的所有早期 targets 同时有效。这条假设目前仍然缺失。
+~~~~
+
+对应 §10 条件命题的有限步。只要给定 O,V 的两个显式严格度相符的前提，便得扩集避点。旧上界可取非严格，适用范围包括其他截断。
+
+实例见 `AC.Small.demo14`。
+
+## F5 · `AC.from_tail`
+
+[`A303656lean/Extension.lean` L114](A303656lean/Extension.lean#L114)
+
+```lean
+theorem from_tail (L : ℕ) (family : Panel → Prop)
+    (old : ∀ U, family U → ∀ c z, let O := initial L; let V := afterCut L U
+      oldCharge (ambient (O ∪ V)) c z O V schedC (78/100) ≤ 798137/1000000)
+    (tail : ∀ U, family U → tailBill (afterCut L U) < 44/1000) :
+    ∀ c U z, family U → Avoids c U z
+```
+
+```text
+AC.from_tail : ∀ (L : ℕ) (family : AC.Panel → Prop),
+  (∀ (U : AC.Panel),
+      family U →
+        ∀ (c : AC.Parity) (z : AC.Targets),
+          have O := AC.initial L;
+          have V := AC.afterCut L U;
+          AC.oldCharge (AC.ambient (O ∪ V)) c z O V AC.schedC (78 / 100) ≤ 798137 / 1000000) →
+    (∀ (U : AC.Panel), family U → AC.tailBill (AC.afterCut L U) < 44 / 1000) →
+      ∀ (c : AC.Parity) (U : AC.Panel) (z : AC.Targets), family U → AC.Avoids c U z
+```
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L50–54](../../../analysis/persistent/n-tail-20261213/TARGET.md#L50-L54)
+
+~~~~text
+**T · UNRESOLVED**，§10 最后一条 CONDITIONAL 的假设逐字为
+
+> 对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。
+
+$V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断按 $p$ 的值实施，所有 top 均计，包括 $\ell=3$。同轮 pair 在 Haar 上条件于共同低位后计算两个比例的乘积，只对支撑并集付一次 inflation。§§3–4 用全部先前新旧 targets 决定的自适应 $P_{k-1}$，以 (4) 回到 Haar，不在 $P_{k-1}$ 内假设独立。不得丢掉 P-z0 的整线或由 P-proj 误推投影界。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L60–61](../../../analysis/persistent/n-tail-20261213/TARGET.md#L60-L61)
+
+~~~~text
+- §10 (12) 在全部历史下以同一测度两次用 Cauchy–Schwarz，总二阶费用至多 $(\sqrt{B_O}+\sqrt{B_V})^2$。若 §9.1 的 $B_O<0.64$ 成立，$B_V<0.04$ 足够。
+- §10 (13)–(14) 以原始 $\delta$ 建立 inflation。$K_O(\lambda)$ 控制各轮 $\mathbb E_{P_{k-1}}(\alpha_{O,k}-\lambda\delta_k)_+/(1-\delta_k)$ 之和，对任何先前新旧 targets 均须有效。总坏质量 $\le K_O(\lambda)+B_V/(1-\lambda)$。$\lambda=0.78$ 时 §9.1 路线的 $0.803313$ 对应充分门槛 $0.043$，§9.4 路线的 $0.798137$ 对应 $0.044$。通过门槛后，对任意给定面板补齐旧素数 targets，再从全环面共同避点投回原面板。需分清旧数值重放和 T 的无穷证明。
+~~~~
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L458–460](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L458-L460)
+
+~~~~text
+**FINITE COMPUTATION（用同一小素数的轨道收紧旧集）**　在 (14) 中，同样取 $\lambda=0.78$，把小面板各轮的二阶矩进一步用 §9.4 的逐轮证书控制，再用仅含二阶矩与 $A_k$ 的正部不等式。四个 $K_O$ 分别小于 $.388184,.691321,.798137,.570077$，最小余量大于 $.044409$。这些数是 refined_cap.py 的 orbit 参数和 reserve.py 的结果。因而上文的条件命题还有一个稍宽的版本。
+
+**CONDITIONAL**　唯一的额外假设为「对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。」由 (14)，总坏质量小于 $.798137+.044/.22=.998137<1$，故 (N) 成立。证明对扩展族的所有早期 targets 同时有效。这条假设目前仍然缺失。
+~~~~
+
+更强。L 与所要求的面板族可自选；对每个面板先按素数大小截断、补全旧 targets，再投回。对全部有限面板取 L=10^7 即给出原条件推论。
+
+实例见 `AC.Small.restricted_tail`。
+
+## F5 · `AC.tail_implies_N`
+
+[`A303656lean/Extension.lean` L126](A303656lean/Extension.lean#L126)
+
+```lean
+theorem tail_implies_N (old : OldCertificate) (tail : TailCondition) : NoCover
+```
+
+```text
+AC.tail_implies_N : AC.OldCertificate → AC.TailCondition → AC.NoCover
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L458–460](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L458-L460)
+
+~~~~text
+**FINITE COMPUTATION（用同一小素数的轨道收紧旧集）**　在 (14) 中，同样取 $\lambda=0.78$，把小面板各轮的二阶矩进一步用 §9.4 的逐轮证书控制，再用仅含二阶矩与 $A_k$ 的正部不等式。四个 $K_O$ 分别小于 $.388184,.691321,.798137,.570077$，最小余量大于 $.044409$。这些数是 refined_cap.py 的 orbit 参数和 reserve.py 的结果。因而上文的条件命题还有一个稍宽的版本。
+
+**CONDITIONAL**　唯一的额外假设为「对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。」由 (14)，总坏质量小于 $.798137+.044/.22=.998137<1$，故 (N) 成立。证明对扩展族的所有早期 targets 同时有效。这条假设目前仍然缺失。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L50–54](../../../analysis/persistent/n-tail-20261213/TARGET.md#L50-L54)
+
+~~~~text
+**T · UNRESOLVED**，§10 最后一条 CONDITIONAL 的假设逐字为
+
+> 对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。
+
+$V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断按 $p$ 的值实施，所有 top 均计，包括 $\ell=3$。同轮 pair 在 Haar 上条件于共同低位后计算两个比例的乘积，只对支撑并集付一次 inflation。§§3–4 用全部先前新旧 targets 决定的自适应 $P_{k-1}$，以 (4) 回到 Haar，不在 $P_{k-1}$ 内假设独立。不得丢掉 P-z0 的整线或由 P-proj 误推投影界。
+~~~~
+
+from_tail 的全称特化。等价于将原文旧证书与未决 T 都作为前提的推论。OldCertificate 明确要求对每个 V、c、z 的完整历史成立。未证明大面板证书或 T。
+
+实例见 `AC.Small.restricted_tail`。
+
+## F5 · `AC.first_fraction`
+
+[`A303656lean/OneRound.lean` L27](A303656lean/OneRound.lean#L27)
+
+```lean
+theorem first_fraction {M : Grid} {U : Panel} (h : (ambient U).Fits M)
+    (c : Parity) (z : Targets) (k : M.Ix) (hfirst : ∀ j : M.Ix, ¬j < k)
+    (htop : ∀ p ∈ U, p.grid.top = k.val) (x : M.States) :
+    alpha (rounds M c U z) k x = (blockedCard M U c z : ℝ) / M.size
+```
+
+```text
+@AC.first_fraction : ∀ {M : AC.Grid} {U : AC.Panel},
+  (AC.ambient U).Fits M →
+    ∀ (c : AC.Parity) (z : AC.Targets) (k : M.Ix),
+      (∀ (j : M.Ix), ¬j < k) →
+        (∀ p ∈ U, p.grid.top = ↑k) →
+          ∀ (x : M.States), AC.alpha (AC.rounds M c U z) k x = ↑(AC.blockedCard M U c z) / ↑M.size
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L163–163](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L163-L163)
+
+~~~~text
+**PROVED（第一轮可精确解释）**　当一轮中所有 $p$ 都没有低位支撑时，$\tau_p=\omega_p$ 是常数，(5) 的最大值恰为 $(\sum_p w_p)^2$。事实上它的对角线为 $\sum_p\omega_pw_p$，交叉项为 $\sum_{p\ne q}\omega_p\omega_q$，对每一真实质量均单调。各素数的最大质量可以分别由一个固定 target 实现。该结论针对名义 $\Phi_k$，本轮的实际并集覆盖量还可能因 fibre 交叠而更小。
+~~~~
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L448–448](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L448-L448)
+
+~~~~text
+**FINITE COMPUTATION（为什么扩集后不能沿用两个单独的零费用）**　取 $c=00,\delta_3=1/4$，旧素数 $p=7,z_7=3$，新素数 $p=19,z_{19}=1$。在 $9\times9$ 完整平面上，旧、新、并集的比例分别为 $2/9,4/81,7/27$。旧费用为零。合并后的真实坏质量等于 $1/81$，大于只按新素数算出来的二阶费用 $64/19683$。这是 extension_control.py 对全部四类和这两个素数的 targets 逐一核查时得到的实例。该例解释 (12) 或 (13) 中的额外价格为什么必须记入。
+~~~~
+
+适用于面板全部素数在环境首轮的情况，证明在完整 lcm 平面上计算的联合覆盖率等于逐状态的真实 α。其余各轮未作限制。
+
+实例见 `AC.Small.fractions`。
+
+## F5 · `AC.Small.fractions`
+
+[`A303656lean/OneRound.lean` L84](A303656lean/OneRound.lean#L84)
+
+```lean
+theorem fractions (x : (ambient both).States) :
+    alpha (demo old) k3 x = 2/9 ∧ alpha (demo fresh) k3 x = 4/81 ∧
+      alpha (demo both) k3 x = 7/27
+```
+
+```text
+AC.Small.fractions : ∀ (x : (AC.ambient AC.Small.both).States),
+  AC.alpha (AC.Small.demo AC.Small.old) AC.Small.k3 x = 2 / 9 ∧
+    AC.alpha (AC.Small.demo AC.Small.fresh) AC.Small.k3 x = 4 / 81 ∧
+      AC.alpha (AC.Small.demo AC.Small.both) AC.Small.k3 x = 7 / 27
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L448–448](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L448-L448)
+
+~~~~text
+**FINITE COMPUTATION（为什么扩集后不能沿用两个单独的零费用）**　取 $c=00,\delta_3=1/4$，旧素数 $p=7,z_7=3$，新素数 $p=19,z_{19}=1$。在 $9\times9$ 完整平面上，旧、新、并集的比例分别为 $2/9,4/81,7/27$。旧费用为零。合并后的真实坏质量等于 $1/81$，大于只按新素数算出来的二阶费用 $64/19683$。这是 extension_control.py 对全部四类和这两个素数的 targets 逐一核查时得到的实例。该例解释 (12) 或 (13) 中的额外价格为什么必须记入。
+~~~~
+
+等价。以 p=7,z=3 和 p=19,z=1 在同一 9 × 9 平面上对全部状态证明三个覆盖率。
+
+实例见 `AC.Small.adaptive_values`。
+
+## F5 · `AC.Small.adaptive_values`
+
+[`A303656lean/OneRound.lean` L98](A303656lean/OneRound.lean#L98)
+
+```lean
+theorem adaptive_values :
+    mass (demo old) δ3 (through k3) (demo old k3) = 0 ∧
+    mass (demo both) δ3 (through k3) (demo both k3) = 1/81 ∧
+    secondBill (demo both) δ3 (alpha (demo fresh)) = 64/19683 ∧
+    (64 : ℝ)/19683 < 1/81
+```
+
+```text
+AC.Small.adaptive_values : AC.mass (AC.Small.demo AC.Small.old) AC.Small.δ3 (AC.through AC.Small.k3)
+      (AC.Small.demo AC.Small.old AC.Small.k3) =
+    0 ∧
+  AC.mass (AC.Small.demo AC.Small.both) AC.Small.δ3 (AC.through AC.Small.k3) (AC.Small.demo AC.Small.both AC.Small.k3) =
+      1 / 81 ∧
+    AC.secondBill (AC.Small.demo AC.Small.both) AC.Small.δ3 (AC.alpha (AC.Small.demo AC.Small.fresh)) = 64 / 19683 ∧
+      64 / 19683 < 1 / 81
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L448–448](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L448-L448)
+
+~~~~text
+**FINITE COMPUTATION（为什么扩集后不能沿用两个单独的零费用）**　取 $c=00,\delta_3=1/4$，旧素数 $p=7,z_7=3$，新素数 $p=19,z_{19}=1$。在 $9\times9$ 完整平面上，旧、新、并集的比例分别为 $2/9,4/81,7/27$。旧费用为零。合并后的真实坏质量等于 $1/81$，大于只按新素数算出来的二阶费用 $64/19683$。这是 extension_control.py 对全部四类和这两个素数的 targets 逐一核查时得到的实例。该例解释 (12) 或 (13) 中的额外价格为什么必须记入。
+~~~~
+
+等价。三个费用由实际自适应核与二阶期望定义计算，且把新组的二阶矩放在完整历史下。
+
+实例见 `AC.Small.fractions`。

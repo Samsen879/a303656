@@ -1,4 +1,4 @@
-F1–F4 与 F5 的有限 D-CRIT 判据已证，截断面板的数值证书作为显式前提保留。
+已完成 F1–F5，有限 D-CRIT 与两种扩集接口已证，旧集数值证书与尾部条件 T 均为显式前提。
 
 ## 已形式化的定理
 
@@ -20,6 +20,9 @@ F1–F4 与 F5 的有限 D-CRIT 判据已证，截断面板的数值证书作为
 |`AC.second_le_Phi`、`AC.Phi_le_Psi`、`AC.dcrit_phi`|D-CRIT §§4–5 式 (5)、(6)、(9)|
 |`AC.dcrit`、`AC.dcrit_period`、`AC.finite_certificate`|D-CRIT §§2–6，尤其 L103–107、131–137、153–161|
 |`AC.subpanel_bound`|D-CRIT §10 L395，TARGET §2 L46–54|
+|`AC.extension12`、`AC.extension14`、`AC.extension44`|D-CRIT §10 L395–418、458–460|
+|`AC.from_tail`、`AC.tail_implies_N`|TARGET §2 L50–54、§3 L60–61，D-CRIT §10 L460|
+|`AC.Small.fractions`、`AC.Small.adaptive_values`|D-CRIT §10 L448|
 
 ## FINDINGS
 
@@ -28,6 +31,7 @@ F1–F4 与 F5 的有限 D-CRIT 判据已证，截断面板的数值证书作为
 ## 剩余的 sorry 和难点
 
 当前 0 处 sorry，尚未写出的结论见 STATUS.md。当前账户没有预装 Lean。工具链与依赖均已安装，官方缓存 CONNECT 403，改在本地分批编译。
+n条件推论 `tail_implies_N` 未证明大截断的 OldCertificate 或全称 TailCondition。可验证的非空实例取参数化定理 `from_tail` 的 L=7 与面板 {7,19}，所有 c、z 都适用。
 
 ## 复现命令
 
@@ -35,4 +39,4 @@ F1–F4 与 F5 的有限 D-CRIT 判据已证，截断面板的数值证书作为
 
 ## 唯一最好的下一步
 
-在同一自适应测度下验证新旧二阶费用的合并及正部拆分，连接 §10 式 (12)、(14)。
+先将 TARGET 的周期版 Ψ 在有限面板上化为包含自配对的 (E4)，再进行两种等价改写。

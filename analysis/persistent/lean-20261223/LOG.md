@@ -90,3 +90,12 @@
 - 12-26 14:36:17　Lean 单文件核验 `CriterionExample.lean` 未通过（2 处），L17:13: error: failed to synthesize。
 - 12-26 14:36:24　Lean 单文件核验 `CriterionExample.lean` 通过。
 - 14:37　F4 fa224253d 已推送。AC.dcrit / AC.dcrit_phi 在 lcm 环面上成功。{7,19} 的 periodWeight 总费用 64/243，targets=(3,1) 的两个实际纤维都非空，另有直接避点。附 L=7 的 0.892035 显式证书实例。预备提交 F5 主体。
+- 12-26 14:38:44　Lean 单文件核验 `Grouping.lean` 通过。
+- 12-26 14:39:17　Lean 单文件核验 `Grouping.lean` 通过。
+- 12-26 14:40:16　Lean 单文件核验 `Extension.lean` 未通过（1 处），L99:2: error: linarith failed to find a contradiction。
+- 12-26 14:40:25　Lean 单文件核验 `Extension.lean` 通过。
+- 12-26 14:41:33　Lean 单文件核验 `OneRound.lean` 未通过（1 处），L70:6: error: Tactic `rewrite` failed: motive is not type correct:。
+- 12-26 14:41:54　Lean 单文件核验 `OneRound.lean` 通过。
+- 12-26 14:42:28　Lean 单文件核验 `ExtensionExample.lean` 未通过（1 处），L47:46: error: unsolved goals。
+- 12-26 14:42:38　Lean 单文件核验 `ExtensionExample.lean` 通过。
+- 14:44　式 (12) 用轮与状态的积索引作一次 Cauchy–Schwarz，式 (14) 保留 1−δ 分母。§10 L448 的 18、4、21 个点及费用 0、1/81、64/19683 在内核中复核。扩集的显式数值前提在小截断实例下验证。执行 F5 构建提交与指定推送。

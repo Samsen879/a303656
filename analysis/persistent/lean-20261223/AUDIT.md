@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 47 个主定理条目，连同实例共检查 65 个不同声明。
+共 57 个主定理条目，连同实例共检查 78 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -708,6 +708,164 @@ AC.Small.certificate7 : AC.tailBill (AC.initial 7) ≤ 892035 / 1000000 ∧ AC.A
 #print axioms AC.Small.certificate7
 'AC.Small.certificate7' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
+
+## F5 · `AC.extension12`
+
+```text
+#print axioms AC.extension12
+'AC.extension12' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+旧 7、新 19 均在第 3 轮，两个平方根内分别为 4/27、4/243。
+
+[`AC.Small.demo12`](A303656lean/ExtensionExample.lean#L13)
+
+```text
+AC.Small.demo12 : AC.secondBill (AC.Small.demo AC.Small.both) AC.Small.δ3 (AC.alpha (AC.Small.demo AC.Small.both)) ≤
+  (√(4 / 27) + √(4 / 243)) ^ 2
+#print axioms AC.Small.demo12
+'AC.Small.demo12' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F5 · `AC.extension12_period`
+
+```text
+#print axioms AC.extension12_period
+'AC.extension12_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+用两个真实的非空纤维核验不同的二阶费用上界。
+
+共用前文实例 `AC.Small.demo12`。
+
+## F5 · `AC.pos_split`
+
+```text
+#print axioms AC.pos_split
+'AC.pos_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+在新旧真实覆盖比例上应用 l=78/100 的拆分。
+
+[`AC.Small.demo14`](A303656lean/ExtensionExample.lean#L30)
+
+```text
+AC.Small.demo14 : ∑ k,
+      AC.mass (AC.Small.demo AC.Small.both) AC.Small.δ3 (AC.through k) (AC.Small.demo AC.Small.both k) ≤
+    798137 / 1000000 + 4 / 243 / (1 - 78 / 100) ∧
+  798137 / 1000000 + 4 / 243 / (1 - 78 / 100) < 1 ∧ AC.Avoids (0, 0) (AC.Small.old ∪ AC.Small.fresh) AC.Small.targets
+#print axioms AC.Small.demo14
+'AC.Small.demo14' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F5 · `AC.extension14`
+
+```text
+#print axioms AC.extension14
+'AC.extension14' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+O={7},V={19}。由旧组自身费用给出满足要求的 K，完整历史下总坏质量上界严格小于 1。
+
+共用前文实例 `AC.Small.demo14`。
+
+## F5 · `AC.extension44`
+
+```text
+#print axioms AC.extension44
+'AC.extension44' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+旧、新均非空，旧证书由 4/27 除以 0.78 控制，新费用 4/243 < 0.044。
+
+共用前文实例 `AC.Small.demo14`。
+
+## F5 · `AC.from_tail`
+
+```text
+#print axioms AC.from_tail
+'AC.from_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+L=7，所要求的面板为 {7,19}，所有 parity 与 targets 的两项前提和结论都已证。
+
+[`AC.Small.restricted_tail`](A303656lean/ExtensionExample.lean#L50)
+
+```text
+AC.Small.restricted_tail : (∀ (c : AC.Parity) (z : AC.Targets),
+    AC.oldCharge (AC.ambient (AC.initial 7 ∪ AC.afterCut 7 AC.Small.both)) c z (AC.initial 7)
+        (AC.afterCut 7 AC.Small.both) AC.schedC (78 / 100) ≤
+      798137 / 1000000) ∧
+  AC.tailBill (AC.afterCut 7 AC.Small.both) < 44 / 1000 ∧
+    ∀ (c : AC.Parity) (U : AC.Panel) (z : AC.Targets), U = AC.Small.both → AC.Avoids c U z
+#print axioms AC.Small.restricted_tail
+'AC.Small.restricted_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F5 · `AC.tail_implies_N`
+
+```text
+#print axioms AC.tail_implies_N
+'AC.tail_implies_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+这条闭合的条件命题不另作无条件结果。非空性实例对其参数化定理 from_tail 取 L=7、面板 {7,19}。验证全称特化的全部前提会要求解开放的 T，未作此断言。
+
+共用前文实例 `AC.Small.restricted_tail`。
+
+## F5 · `AC.first_fraction`
+
+```text
+#print axioms AC.first_fraction
+'AC.first_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+直接内核计算 9 × 9 的三个覆盖数 18,4,21。
+
+[`AC.Small.fractions`](A303656lean/OneRound.lean#L84)
+
+```text
+AC.Small.fractions : ∀ (x : (AC.ambient AC.Small.both).States),
+  AC.alpha (AC.Small.demo AC.Small.old) AC.Small.k3 x = 2 / 9 ∧
+    AC.alpha (AC.Small.demo AC.Small.fresh) AC.Small.k3 x = 4 / 81 ∧
+      AC.alpha (AC.Small.demo AC.Small.both) AC.Small.k3 x = 7 / 27
+#print axioms AC.Small.fractions
+'AC.Small.fractions' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F5 · `AC.Small.fractions`
+
+```text
+#print axioms AC.Small.fractions
+'AC.Small.fractions' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+两子面板各自覆盖率为 2/9 与 4/81，并集为 7/27。
+
+[`AC.Small.adaptive_values`](A303656lean/OneRound.lean#L98)
+
+```text
+AC.Small.adaptive_values : AC.mass (AC.Small.demo AC.Small.old) AC.Small.δ3 (AC.through AC.Small.k3)
+      (AC.Small.demo AC.Small.old AC.Small.k3) =
+    0 ∧
+  AC.mass (AC.Small.demo AC.Small.both) AC.Small.δ3 (AC.through AC.Small.k3) (AC.Small.demo AC.Small.both AC.Small.k3) =
+      1 / 81 ∧
+    AC.secondBill (AC.Small.demo AC.Small.both) AC.Small.δ3 (AC.alpha (AC.Small.demo AC.Small.fresh)) = 64 / 19683 ∧
+      64 / 19683 < 1 / 81
+#print axioms AC.Small.adaptive_values
+'AC.Small.adaptive_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F5 · `AC.Small.adaptive_values`
+
+```text
+#print axioms AC.Small.adaptive_values
+'AC.Small.adaptive_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+旧坏质量为 0，并集坏质量 1/81，严格大于新组二阶费用 64/19683。
+
+共用前文实例 `AC.Small.fractions`。
 
 ## F4 · fibrekit 逐项核对
 
