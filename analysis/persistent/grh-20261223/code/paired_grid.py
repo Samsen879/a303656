@@ -55,7 +55,7 @@ def verify():
             assert t[i][j]==tot[i][j] and r[i*u][j*u]==low[i][j]
     print("small paired DP",ct,"primes checked")
 
-def bounds():
+def bounds(steps=None):
     h,tot,m=read("code/receipts/paired_grid.csv")
     Q,u,L,ct,S0,_=h
     assert h[:5]==[262144,16,52,22999,1<<40]
@@ -83,6 +83,8 @@ def bounds():
         m=[[x+rem for x in row] for row in m]
         y=ceil(m[0][0]*(F(R,R-1)**2-1))
         t=ceil(S*(F('.722')+F('1.53')*frac)/(k*R))
+        if steps is not None:
+            steps[k]=F(div(t*(m[max(0,37-b)][max(0,37-b)]+y),S),S)
         for i in range(n):
             for j in range(n):
                 tot[i][j]+=div(t*(m[max(0,i-b)][max(0,j-b)]+y),S)
@@ -90,6 +92,7 @@ def bounds():
     assert F(L,L-1)**7/(1-F(1,2)*F(L+1,L)**7)<4
     assert (F('.722')+F('1.53')/16)*F(2**16,2**16-1)**2<1
     tail=div(4*m[0][0],L*2**L)
+    if steps is not None:steps[L]=F(tail,S)
     assert all(row[j]==tot[j][i] for i,row in enumerate(tot) for j in range(n))
     assert all(all(x>=y for x,y in zip(row,row[1:])) for row in tot)
     return [[F(x+tail,S) for x in row] for row in tot]

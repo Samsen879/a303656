@@ -1,4 +1,4 @@
-// Replay here: bash code/paired_grid.sh
+// Replay here: bash code/paired_grid.sh, or bash code/compare.sh with GRID_TRACE
 #include <algorithm>
 #include <cstdint>
 #include <cstdio>
@@ -19,6 +19,9 @@ int main(int argc,char **argv){
     vector<F> a(n*n),x(n*n),z(n*n),out((L+1)*(L+1));
     vector<bool> comp(Q+1);
     a[0]=S;
+#ifdef GRID_TRACE
+    chk(L>=37);puts("q,upper");
+#endif
     mpz_class P;int cnt=0;
     for(int p=3;p<=Q;p+=2)if(!comp[p]){
         if(p<=Q/p)for(int i=p*p;i<=Q;i+=2*p)comp[i]=true;
@@ -41,6 +44,9 @@ int main(int argc,char **argv){
             F& val=out[i*(L+1)+j];
             chk(v<=(F(1)<<58)&&val<(F(1)<<60));
             val+=(p<=31?4:3)*v;
+#ifdef GRID_TRACE
+            if(i==37&&j==37)printf("%d,%lu\n",p,(p<=31?4:3)*v);
+#endif
         }
         // z=H_diag(a+x+x^t), keep old a until all z have been computed.
         for(int i=0;i<n;i++){
@@ -58,11 +64,13 @@ int main(int argc,char **argv){
             a[n*i+j]=a[n*j+i]=w;
         }
     }
+#ifndef GRID_TRACE
     printf("# %d %d %d %d %lu %lu\n",Q,u,L,cnt,S,a[0]);
     puts("left,right,bound");
     for(int i=0;i<=L;i++)for(int j=0;j<=i;j++)
         printf("%d,%d,%lu\n",i,j,out[i*(L+1)+j]);
     for(int i=0;i<=L;i++)for(int j=0;j<=i;j++)
         printf("%d,%d,%lu\n",i+L+1,j,a[n*u*i+u*j]);
+#endif
     fprintf(stderr,"n=%d, primes=%d, CPU=%.2f\n",n,cnt,double(clock())/CLOCKS_PER_SEC);
 }

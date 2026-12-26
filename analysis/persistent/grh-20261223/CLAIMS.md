@@ -703,3 +703,21 @@ Inputs still missing for the target: 同一低位聚集和例外大 k 的总量�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 与双端的共同阶参照量相减，估尚须输入的余项。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-40
+Lane / sub-task / target: A / 共同阶增长与局部偏差 / N-COND
+Headline (one sentence): 先在每个共同阶扣除可付份额，再于相同 top 和共同低位约数内只收正偏差，前十组前缀与全参照范数 <.130758。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): DIFFERENCE (169)–(171)。前缀只取 10^7<p≤2^38 且 q≤9973，参照取所有奇 D≥2^37 的 1/16，不限 top。(169) 本身不需 GRH。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 此处只用第一族 (1,1,1)。原 schedule C，任意有限面板、任一 parity、每个素数全行固定目标，同一历史。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P209 (W2)、P33 (G2)、D-CRIT (4)–(5)，P-GRH-12、30、33、37。
+Proof location (section numbers of this report): DIFFERENCE.md §§1–3。
+Most fragile step: 单格正部在组内求和后才用，原历史只对非负乘积使用 (4)。高段余项在后续各组全额收取。
+Numerical checks done (what, code location, result): code/compare.sh 重放小端 22999 个 top，合计与原表相等。含复制尾的总上界 .659337922697，两重截断在 347 个非空共同阶上同直接双循环比较。
+What this does NOT show: (171) 尚不含较大 top 的前缀，也没有证出真实正偏差小。
+Inputs still missing for the target: 真实正偏差、全前缀合并费用。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 按 top 分配不同的可付增长率，在 (169) 里逐组扣除。
+=== END CARD ===
