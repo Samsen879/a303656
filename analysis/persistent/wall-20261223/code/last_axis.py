@@ -111,6 +111,16 @@ def single():
                 raise AssertionError("unfilled row")
         assert (len(negative),len(same),len(optimal),len(even)) == (
             q*q, 1+(q-1)*(L+2), cap, 2*m)
+        # On this one-block panel run the actual kernel at delta=1/5.
+        alpha = F(len(same),q*q)
+        bad_cost = max(0,alpha-F(1,5))/F(4,5)
+        delta_rows = q-1-L
+        difference = F(q-1,q*q)*delta_rows
+        assert 1-alpha == difference
+        assert 1-bad_cost <= F(5,4)*difference
+        if r==15:
+            assert 1-bad_cost == F(5,4)*difference == F(320,66049)
+            print("one changed row, equality",1-bad_cost)
         print("radius, protected slopes, changed labels, sizes -, same, +01, +00:",
               r,len(reserved),q-1-L,len(negative),len(same),len(optimal),len(even))
 
@@ -154,6 +164,25 @@ def lower():
     minus, plus, fixed = zeros(p,d,w,s), zeros(p,d,w,t), zeros(p2,d2,w2,t)
     assert plus<=fixed and len(minus & fixed)==low
     assert len(minus|fixed)-len(plus|fixed)==d-low
+    # In these two examples the only terminal round is 17. At earlier
+    # rounds there are no bad children, hence the lower state is Haar.
+    def counts(S):
+        hist = [0]*(low*low)
+        for a,b in S:
+            hist[(a%low)*low+b%low] += 1
+        return hist
+    left_count = counts(minus)
+    right_count = counts(plus)
+    assert left_count==right_count
+    old = counts(plus|fixed)
+    new = counts(minus|fixed)
+    assert max(old)*5 < q*q and max(new)*5 < q*q
+    # At each state the good children are uniform. This is also the
+    # increment for any subsequently inserted events computed on this law.
+    mass = sum((F(y-x,q*q-x) for x,y in zip(old,new)),F(0))/low**2
+    bound = F(5,4)*F(len(minus-fixed),d*d)
+    assert 0<mass<=bound
+    print("conditional mass and terminal bound",mass,bound)
     print("D, s-, s+, p2, tested cells, order discrepancies at 4, unions -/+:",
           d,s,t,p2,4*d*d,checks,len(minus|fixed),len(plus|fixed))
 

@@ -1139,3 +1139,23 @@ Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 插入整表，确定阶和标签规模的量词。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-58
+Lane / sub-task / target: A / 相反数据的最少改动 / P196 与 (N)
+Headline (one sentence): 从有固定余量的实核翻成晚窗全盖，逐颗超半时最少改动的主幂是 1/2，逐状态 trace 也可以完全相同。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): (B22) 给改动行的新增质量下界。改动处 H>√p 时至少改 X^(.5−o(1)) 行。对任意 f(p)=p^o(1), η(p)→0，存在两完整表对半径 f 的全部方向逐颗同阶、最终同时超 p^(.5+η(p))，单颗 τ_p(y;z) 及 (5) 逐项相同，任意晚 S(X,1) 中仅改 X^(.5+o(1)) 行，从二阶 <.955 翻成全盖。另一背景保留 (B15)、(K17) 与模型 req≤3/4、req₁=1/2。
+Hypotheses / conditions (verbatim): 完整真实惰性素数，局部底数，前缀到 10^9。下界要正表有固定成功余量及逐块有界密度。正表对所有面板、parity 和固定目标；负表 c=01 一份固定 targets。存在起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。R01/S1 §§3–4；P-WALL-24、29–30、32–33、42、47、50、56–57。
+Proof location (section numbers of this report): DISTANCE.md §§1–4。
+Most fragile step: 差集须用两表支撑并集的 inflation。对不同窗用互不相交的标记素数范围及同一历史中的二阶费用。
+Numerical checks done (what, code location, result): code/last_axis.py 对半径 15 的改一行例在 (B22) 前两步恰取等值 320/66049，另核非平凡低位的新增质量和全部指数、费用常数。
+What this does NOT show: 不能把下界前提换成仅有 (N)，不声称原生 3,5 的真值或 req 上界。两种背景的分布要求须区别。
+Inputs still missing for the target: 排除同一批数字上分布极不均匀的重合方向，须用底数特有的算术。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 检验哪些跨标签关系能区别同一低位的两种联合律。
+=== END CARD ===
+```
