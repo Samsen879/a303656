@@ -359,3 +359,43 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 确认能否在保留更多原生信息时仍有同窗相对覆盖。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-19
+Lane / sub-task / target: A / 共用整数的相容性 / P196 与 (N)
+Headline (one sentence): 共同整数、有限精度同余和任意预定有限族幂剩余商仍容许全空间覆盖。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 任意固定 m≥1、30|C，在充分远 S 的 P-WALL-09 表 I 上存在共同 A=3u^m、B=5v^m 实现同一覆盖，A,B 互素非完全幂，模 C 为 3,5。每个惰性 p>3 上任意 k|m 的全部积幂商类与原值相同。log max(A,B)≤log5+m(log8+6log(C∏_{p∈I}p))。
+Hypotheses / conditions (verbatim): 底数对可随窗口变化。I 上要求 P-WALL-09 的局部性质及准确阶高度，I 外只对 C 与各 k 施加上述保留要求。非有效起点。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-09–10。
+Proof location (section numbers of this report): GLOBAL.md §§1–2。
+Most fragile step: 两次平方和必须互素表示以免给另一惰性素数引入零底数。
+Numerical checks done (what, code location, result): code/global_pair.py 以 m=30 检查有限实现，P-WALL-20。
+What this does NOT show: 不允许把共同底数结论与 P-WALL-09 的无限稀疏版叠加。不说明 3,5 的原生覆盖。
+Inputs still missing for the target: 指明底数大小和固定跨窗整除的何种输入足够。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 考察还能否保留原生短整除在薄例外上的一致性。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-20
+Lane / sub-task / target: A / 共同底数有限证书 / P196 与 (N)
+Headline (one sentence): 一对保留全部 332397 个旧标签的整数在 68 个新标签上实现 77² 覆盖。
+Claim type: FINITE COMPUTATION
+Polarity: NEGATIVE
+Exact statement(s): m=30，C 为 30 乘旧集素数之积，采用 GLOBAL (G1) 的整数对，在 c=01、固定 targets 下命中全部 5929 点，每项有独占点。
+Hypotheses / conditions (verbatim): 旧集为 7≤p≤10^7 惰性素数，新标签为 cover.csv 的 77 表 kept=1。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。fibrekit，P-WALL-08、19。
+Proof location (section numbers of this report): GLOBAL.md §3。
+Most fragile step: 先用未约化 C 定义整数，只有在表内求值时可把 C 模 P 化简。
+Numerical checks done (what, code location, result): python3 -I -B -S code/global_pair.py，P 为 1602 bits，摘要 1b2ab99f4e09cee8d5e1fd96b18e707f9f2f0501600e45742f701c87b306cfea。
+What this does NOT show: 不是原生证书，不检验巨型参数高度。
+Inputs still missing for the target: 无，有限核查已完成。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 将该检查与相对模型的量词说明并列。
+=== END CARD ===
+```
