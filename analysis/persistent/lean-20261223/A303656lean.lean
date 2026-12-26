@@ -110,3 +110,7 @@ public import A303656lean.Strides
 public import A303656lean.Truncate
 public import A303656lean.Trim
 public import A303656lean.TrimExample
+public import A303656lean.Glue
+public import A303656lean.Synchronize
+public import A303656lean.P1
+public import A303656lean.PanelQ

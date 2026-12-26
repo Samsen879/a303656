@@ -2221,5 +2221,129 @@
       "Small.trim_witness"
     ],
     "test": "m=1 时删掉 3 处，m=19 时从深度 5 截至 2，A=2 有明确正支撑。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.mem_active",
+    "refs": [
+      "R:13-13"
+    ],
+    "comparison": "等价。IP 已含 p>3、素性和惰性。正 q 的活跃集合只保留平方整除者。",
+    "examples": [
+      "Small.panelQ"
+    ],
+    "test": "2^5·3^3·5²·7²·19²·11 只留下 7、19。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.glue",
+    "refs": [
+      "R:13-13",
+      "A:49-49"
+    ],
+    "comparison": "稍强。量化任意有限 V 和任意 targets。分别对两个半指数拼接一个 2 幂同余类和所有奇周期，保留同一对相位。",
+    "examples": [
+      "Small.jointQ"
+    ],
+    "test": "A=2，c=(0,0)，(0,0) 同时落入两个纤维，但存在一对避开两者且在模 32 存活的半指数。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.synchronize",
+    "refs": [
+      "R:13-13"
+    ],
+    "comparison": "等价于 P1 的构造步骤。只要求在 q 对应的 2 处深度有支撑，3 处选不匹配的整条 parity。所得同一对真实非负指数同时满足所有素数幂。",
+    "examples": [
+      "Small.jointQ"
+    ],
+    "test": "测试模数同时含 2、3、5、深层的 7 与 19 以及浅层的 11。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.P1_positive",
+    "refs": [
+      "R:13-13",
+      "A:52-52"
+    ],
+    "comparison": "原文的正向构造。Safe 要求同一 parity 在 2 处每个精度各有支撑，且在 3 处整条不匹配。safe_exists 无条件给出这样的类。",
+    "examples": [
+      "Small.jointQ"
+    ],
+    "test": "上述非空活跃面板、A=2，验出严格正性。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.P1_alternative",
+    "refs": [
+      "R:13-13",
+      "P:155-155"
+    ],
+    "comparison": "等价的析取形式。任意目标先选一个全精度安全类，再得 f>0 或该类被覆盖。用 f 非负及安全类总存在可恢复零值版本。",
+    "examples": [
+      "Small.jointQ",
+      "Small.composeQ"
+    ],
+    "test": "在同一测试面板构造正支，任意 A。没有假设或构造真实零值。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.P1",
+    "refs": [
+      "R:13-13",
+      "A:52-52",
+      "P:54-54"
+    ],
+    "comparison": "正向，强在安全性对所有精度成立。每个目标固定为 A 在该素数的投影。末项对所有非负半指数的覆盖由 covered_iff 等价于覆盖完整有限 lcm 环面。未断言逆向。",
+    "examples": [
+      "Small.jointQ",
+      "Small.composeQ"
+    ],
+    "test": "零值前提本身会排除 (N)，未找到也未声称有这样的实例。以等价的 P1_alternative 和 P1_positive 核验非空安全类与正支。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.P1_panel",
+    "refs": [
+      "R:13-13",
+      "A:56-57"
+    ],
+    "comparison": "有限局部版本。任意覆盖 q 的活跃素数集的面板 V 上的全称非覆盖，足以推出该 q 的所有目标正性。",
+    "examples": [
+      "Small.panelQ",
+      "Small.composeQ"
+    ],
+    "test": "V={7,19}，由 F5 的非空旧、新面板例子得所有输出为正。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.N_implies_LP",
+    "refs": [
+      "R:13-13",
+      "A:56-57",
+      "P:46-48",
+      "P:54-54"
+    ],
+    "comparison": "等价。NoCover 量化全部有限惰性素数集、parity 与 targets。LP 量化全部正 q 和 ZMod q。无 H1/H2 或数值假设。",
+    "examples": [
+      "Small.panelQ",
+      "Small.composeQ"
+    ],
+    "test": "全称前提 (N) 是原开放命题。核验 P1_panel 针对真实非空面板及所有输出的实例，不把开放前提视作已证。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.tail_implies_LP",
+    "refs": [
+      "D:393-418",
+      "T:41-54",
+      "R:13-13"
+    ],
+    "comparison": "F5 与 P1 的直接合成。大截断的 OldCertificate 与 TailCondition 均为显式前提，前者取统一覆盖所有相关完整历史的版本。",
+    "examples": [
+      "Small.restricted_tail",
+      "Small.composeQ"
+    ],
+    "test": "使用同一个参数化拼接定理，在截断 7、面板 {7,19} 得到测试模数全部目标的正性。全称假设未验证。"
   }
 ]

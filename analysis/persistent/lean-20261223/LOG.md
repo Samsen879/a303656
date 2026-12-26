@@ -257,3 +257,10 @@
 - 12-26 16:28:03　Lean 单文件核验 `TrimExample.lean` 通过。
 - 16:29　Glue 单文件预检退出码 0。
 - 16:29　F7 同目标截断的两条陈述、精确序数和实例均通过。增量审计 174 条、252 个声明。
+- 12-26 16:29:30　Lean 单文件核验 `Glue.lean` 通过。
+- 12-26 16:30:09　Lean 单文件核验 `Synchronize.lean` 通过。
+- 12-26 16:30:37　Lean 单文件核验 `P1.lean` 通过。
+- 12-26 16:32:28　Lean 单文件核验 `PanelQ.lean` 未通过（1 处），L59:4: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached。
+- 12-26 16:32:48　Lean 单文件核验 `PanelQ.lean` 通过。
+- 16:34　SquareCRT 单文件预检退出码 0。
+- 16:34　F7 的 P1 正向、(N) 到 LP 及带 OldCertificate 与 TailCondition 的合成全部通过。q=4202906400 在 {7,19} 上的所有输出有正支撑。增量审计 183 条，264 个声明。

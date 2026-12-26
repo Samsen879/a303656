@@ -1,4 +1,4 @@
-F1–F6 已完成，F7 已完成 L2 全部局部公式、真实 f_q 的固定输出截断和 q=120 核验。
+F1–F6 已完成，F7 已证明完整 L2、P1 正向和 (N) ⇒ LP。
 
 ## 已形式化的定理
 
@@ -50,6 +50,9 @@ F1–F6 已完成，F7 已完成 L2 全部局部公式、真实 f_q 的固定输
 |`AC.Local.f_congr`、`AC.Local.summand_mul`、`AC.Local.f_pos_iff`、`AC.Local.LP_iff`|ACP model.py L4–7、L59–99，DOSSIER L46–48|
 |`AC.Small.minimum120`、`AC.Small.moments120`|ACP REPORT L70，核验最小值 7/15、四个取等余数、均值 1 和二阶矩 107/96|
 |`AC.Local.InertMod.period_odd`、`AC.Local.f_resample`、`AC.Local.L2_truncate`、`AC.Local.L2_truncate_pos`|R4 L12，固定同一整数目标，含 m=1、49、19 的实例|
+|`AC.Local.mem_active`、`AC.Local.glue`、`AC.Local.synchronize`、`AC.Local.P1_positive`|R4 L13，ACP REPORT L49、L52|
+|`AC.Local.P1_alternative`、`AC.Local.P1`、`AC.Local.P1_panel`、`AC.Local.N_implies_LP`|R4 L13，ACP REPORT L52、L56–57，DOSSIER L46–54|
+|`AC.Local.tail_implies_LP`|D-CRIT §10、TARGET L41–54、R4 L13 的条件合成|
 
 ## FINDINGS
 
@@ -61,10 +64,12 @@ F1–F6 已完成，F7 已完成 L2 全部局部公式、真实 f_q 的固定输
 
 条件推论 `tail_implies_N` 未证明大截断的 OldCertificate 或全称 TailCondition。可验证的非空实例取参数化定理 `from_tail` 的 L=7 与面板 {7,19}，所有 c、z 都适用。
 
+P1 的真实零值前提与 (N) 的全称前提均未声称有独立证明。非空验证取 q=2⁵·3³·5²·7²·19²·11，活跃面板恰为 {7,19}，对所有输出由 F5 推出 f_q>0。没有证明单 class 逆向。
+
 ## 复现命令
 
 在本目录按 [TOOLCHAIN.md](TOOLCHAIN.md) 设置环境，运行 `lake build && python3 -I -B code/compare.py --check && python3 -B code/audit.py --check`。
 
 ## 唯一最好的下一步
 
-证明任意 q 上的同步 CRT 拼接，从真实 f_q 的零值推出一个安全 parity class 的覆盖。
+证明整数 CRT 推论，明确区分局部 valuation 1 的逐对指数障碍与全称覆盖假设。

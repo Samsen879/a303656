@@ -6785,3 +6785,339 @@ theorem L2_truncate_pos (hm : InertMod m) (l k : ℕ) (A : ℤ) :
 等价。自然数除法 (h+1)/2 等于 ceil(h/2)。先做数值截断，再用点态奇赋值判据证明多一层奇精度无法增加失败。
 
 实例见 `AC.Small.trim_empty`、`AC.Small.trim_both`、`AC.Small.trim_witness`。
+
+## F7 · `AC.Local.mem_active`
+
+[`A303656lean/Glue.lean` L17](A303656lean/Glue.lean#L17)
+
+```lean
+theorem mem_active {q : ℕ} (hq : q ≠ 0) {p : IP} :
+    p ∈ active q ↔ p.val^2 ∣ q
+```
+
+```text
+@AC.Local.mem_active : ∀ {q : ℕ}, q ≠ 0 → ∀ {p : AC.IP}, p ∈ AC.Local.active q ↔ ↑p ^ 2 ∣ q
+```
+
+[`analysis/wave3/R4/card.md` L13–13](../../../analysis/wave3/R4/card.md#L13-L13)
+
+~~~~text
+| **P1 · ACCEPT 正向及有条件逆向** | 真实 \(f_q(A)=0\) 强制至少一个完整 parity class 被普通 fibres 覆盖。取 \(T=\{p>3:p\equiv3\bmod4,\ p^2\mid q\}\)，每个 target 固定为 \(A\bmod p\)。选择在 3 处整条安全的 \(\beta\)-parity，再选在 2 处有正支撑的 class。若有共同 ACP avoider，其奇数周期数据可与 \(2\)-primary 好相位经 CRT 拼成**同一对指数**，从而 \(f_q(A)>0\)。故 \((N)\Rightarrow\mathrm{LP}\) 无需 H1/H2。反向已证条件要求**同一组 targets 覆盖同一 \(\alpha\)-parity 的两个 classes**；模 4 选行并逐 prime 选坏 lift，得到 pretend zero。 |
+~~~~
+
+等价。IP 已含 p>3、素性和惰性。正 q 的活跃集合只保留平方整除者。
+
+实例见 `AC.Small.panelQ`。
+
+## F7 · `AC.Local.glue`
+
+[`A303656lean/Glue.lean` L38](A303656lean/Glue.lean#L38)
+
+```lean
+theorem glue {c : Parity} {V : Panel} {z : Targets} {k : ℕ} {A : ℤ}
+    (ht : Supports2 k A c) (ha : Avoids c V z) :
+    ∃ a b : ℕ, 0 < beta ((A:ZMod (2^k)) - value (2^k) c a b) ∧
+      ∀ p ∈ V, value p.val c a b ≠ z p
+```
+
+```text
+@AC.Local.glue : ∀ {c : AC.Parity} {V : AC.Panel} {z : AC.Targets} {k : ℕ} {A : ℤ},
+  AC.Local.Supports2 k A c →
+    AC.Avoids c V z → ∃ a b, 0 < AC.Local.beta (↑A - AC.value (2 ^ k) c a b) ∧ ∀ p ∈ V, AC.value (↑p) c a b ≠ z p
+```
+
+[`analysis/wave3/R4/card.md` L13–13](../../../analysis/wave3/R4/card.md#L13-L13)
+
+~~~~text
+| **P1 · ACCEPT 正向及有条件逆向** | 真实 \(f_q(A)=0\) 强制至少一个完整 parity class 被普通 fibres 覆盖。取 \(T=\{p>3:p\equiv3\bmod4,\ p^2\mid q\}\)，每个 target 固定为 \(A\bmod p\)。选择在 3 处整条安全的 \(\beta\)-parity，再选在 2 处有正支撑的 class。若有共同 ACP avoider，其奇数周期数据可与 \(2\)-primary 好相位经 CRT 拼成**同一对指数**，从而 \(f_q(A)>0\)。故 \((N)\Rightarrow\mathrm{LP}\) 无需 H1/H2。反向已证条件要求**同一组 targets 覆盖同一 \(\alpha\)-parity 的两个 classes**；模 4 选行并逐 prime 选坏 lift，得到 pretend zero。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L49–49](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L49-L49)
+
+~~~~text
+- 2-adic：class `c` 上 `s` 在 `r_c + 8Z_2` 上 Haar，`r_{(0,0)} = 2`，`r_{(1,0)} = 4`，`r_{(0,1)} = 6`，`r_{(1,1)} = 0`（`9` 与 `25` 各自生成 `1 + 8Z_2`）。class `c` 被 2-norm 完全杀死 ⟺ `(a − r_c) mod 8 ∈ {3, 6, 7}`（`k ≥ 3`）。于是 `a` 为奇数时杀死一个 `α`-parity（两个 classes），`a` 为偶数时恰好杀死一个 class。未被完全杀死的 class 保留一个与 odd 坐标独立的正测度 2-primary cylinder。
+~~~~
+
+稍强。量化任意有限 V 和任意 targets。分别对两个半指数拼接一个 2 幂同余类和所有奇周期，保留同一对相位。
+
+实例见 `AC.Small.jointQ`。
+
+## F7 · `AC.Local.synchronize`
+
+[`A303656lean/Synchronize.lean` L57](A303656lean/Synchronize.lean#L57)
+
+```lean
+theorem synchronize (hq : 0 < q) (ht : Supports2 (q.factorization 2) A c)
+    (hs : ¬ Matches A c.2) (ha : Avoids c (active q) (output A)) :
+    ∃ a b : ℕ, ∀ p ∈ q.primeFactors,
+      0 < factor p (q.factorization p) A (c.1.val+2*a) (c.2.val+2*b)
+```
+
+```text
+@AC.Local.synchronize : ∀ {q : ℕ} {A : ℤ} {c : AC.Parity},
+  0 < q →
+    AC.Local.Supports2 (q.factorization 2) A c →
+      ¬AC.Local.Matches A c.2 →
+        AC.Avoids c (AC.Local.active q) (AC.Local.output A) →
+          ∃ a b, ∀ p ∈ q.primeFactors, 0 < AC.Local.factor p (q.factorization p) A (↑c.1 + 2 * a) (↑c.2 + 2 * b)
+```
+
+[`analysis/wave3/R4/card.md` L13–13](../../../analysis/wave3/R4/card.md#L13-L13)
+
+~~~~text
+| **P1 · ACCEPT 正向及有条件逆向** | 真实 \(f_q(A)=0\) 强制至少一个完整 parity class 被普通 fibres 覆盖。取 \(T=\{p>3:p\equiv3\bmod4,\ p^2\mid q\}\)，每个 target 固定为 \(A\bmod p\)。选择在 3 处整条安全的 \(\beta\)-parity，再选在 2 处有正支撑的 class。若有共同 ACP avoider，其奇数周期数据可与 \(2\)-primary 好相位经 CRT 拼成**同一对指数**，从而 \(f_q(A)>0\)。故 \((N)\Rightarrow\mathrm{LP}\) 无需 H1/H2。反向已证条件要求**同一组 targets 覆盖同一 \(\alpha\)-parity 的两个 classes**；模 4 选行并逐 prime 选坏 lift，得到 pretend zero。 |
+~~~~
+
+等价于 P1 的构造步骤。只要求在 q 对应的 2 处深度有支撑，3 处选不匹配的整条 parity。所得同一对真实非负指数同时满足所有素数幂。
+
+实例见 `AC.Small.jointQ`。
+
+## F7 · `AC.Local.P1_positive`
+
+[`A303656lean/Synchronize.lean` L77](A303656lean/Synchronize.lean#L77)
+
+```lean
+theorem P1_positive (hq : 0 < q) (hc : Safe A c) (ha : Avoids c (active q) (output A)) :
+    0 < f q A
+```
+
+```text
+@AC.Local.P1_positive : ∀ {q : ℕ} {A : ℤ} {c : AC.Parity},
+  0 < q → AC.Local.Safe A c → AC.Avoids c (AC.Local.active q) (AC.Local.output A) → 0 < AC.Local.f q A
+```
+
+[`analysis/wave3/R4/card.md` L13–13](../../../analysis/wave3/R4/card.md#L13-L13)
+
+~~~~text
+| **P1 · ACCEPT 正向及有条件逆向** | 真实 \(f_q(A)=0\) 强制至少一个完整 parity class 被普通 fibres 覆盖。取 \(T=\{p>3:p\equiv3\bmod4,\ p^2\mid q\}\)，每个 target 固定为 \(A\bmod p\)。选择在 3 处整条安全的 \(\beta\)-parity，再选在 2 处有正支撑的 class。若有共同 ACP avoider，其奇数周期数据可与 \(2\)-primary 好相位经 CRT 拼成**同一对指数**，从而 \(f_q(A)>0\)。故 \((N)\Rightarrow\mathrm{LP}\) 无需 H1/H2。反向已证条件要求**同一组 targets 覆盖同一 \(\alpha\)-parity 的两个 classes**；模 4 选行并逐 prime 选坏 lift，得到 pretend zero。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L52–52](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L52-L52)
+
+~~~~text
+**Proposition P1 — PROVED。** `f_q(a) = 0` ⟹ 存在一个 parity class `c`，它不受 2 和 3 的影响，并被 inert primes `> 3` 的 fibres 完全覆盖。（`a` 奇：剩两个 class，3 至多影响其中一个 `β`-parity；`a` 偶：剩三个。）反向的充分条件：fibres 覆盖同一 `α`-parity 的两个 classes，就可取 `a` 为奇数、`3 | a` 得到 pretend zero。
+~~~~
+
+原文的正向构造。Safe 要求同一 parity 在 2 处每个精度各有支撑，且在 3 处整条不匹配。safe_exists 无条件给出这样的类。
+
+实例见 `AC.Small.jointQ`。
+
+## F7 · `AC.Local.P1_alternative`
+
+[`A303656lean/P1.lean` L23](A303656lean/P1.lean#L23)
+
+```lean
+theorem P1_alternative {q : ℕ} (hq : 0 < q) (A : ℤ) :
+    ∃ c : Parity, Safe A c ∧ (0 < f q A ∨ Covered q A c)
+```
+
+```text
+@AC.Local.P1_alternative : ∀ {q : ℕ},
+  0 < q → ∀ (A : ℤ), ∃ c, AC.Local.Safe A c ∧ (0 < AC.Local.f q A ∨ AC.Local.Covered q A c)
+```
+
+[`analysis/wave3/R4/card.md` L13–13](../../../analysis/wave3/R4/card.md#L13-L13)
+
+~~~~text
+| **P1 · ACCEPT 正向及有条件逆向** | 真实 \(f_q(A)=0\) 强制至少一个完整 parity class 被普通 fibres 覆盖。取 \(T=\{p>3:p\equiv3\bmod4,\ p^2\mid q\}\)，每个 target 固定为 \(A\bmod p\)。选择在 3 处整条安全的 \(\beta\)-parity，再选在 2 处有正支撑的 class。若有共同 ACP avoider，其奇数周期数据可与 \(2\)-primary 好相位经 CRT 拼成**同一对指数**，从而 \(f_q(A)>0\)。故 \((N)\Rightarrow\mathrm{LP}\) 无需 H1/H2。反向已证条件要求**同一组 targets 覆盖同一 \(\alpha\)-parity 的两个 classes**；模 4 选行并逐 prime 选坏 lift，得到 pretend zero。 |
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L155–155](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L155-L155)
+
+~~~~text
+| P1 | `f_q(a) = 0` ⇒ a parity class unaffected by 2 and 3 is covered by inert fibres (`a` odd: two classes remain and 3 affects at most one `β`-parity; `a` even: three remain). | Forward direction ACCEPTED (W3 R4); converse see §2.4 |
+~~~~
+
+等价的析取形式。任意目标先选一个全精度安全类，再得 f>0 或该类被覆盖。用 f 非负及安全类总存在可恢复零值版本。
+
+实例见 `AC.Small.jointQ`、`AC.Small.composeQ`。
+
+## F7 · `AC.Local.P1`
+
+[`A303656lean/P1.lean` L31](A303656lean/P1.lean#L31)
+
+```lean
+theorem P1 {q : ℕ} (hq : 0 < q) {A : ℤ} (hz : f q A = 0) :
+    ∃ c : Parity, (∀ k, Supports2 k A c) ∧ (∀ k b, 0 < threeBeta k A c.2 b) ∧
+      ∀ a b : ℕ, ∃ p : IP, p.val^2 ∣ q ∧ value p.val c a b = (A:ZMod p.val)
+```
+
+```text
+@AC.Local.P1 : ∀ {q : ℕ},
+  0 < q →
+    ∀ {A : ℤ},
+      AC.Local.f q A = 0 →
+        ∃ c,
+          (∀ (k : ℕ), AC.Local.Supports2 k A c) ∧
+            (∀ (k b : ℕ), 0 < AC.Local.threeBeta k A c.2 b) ∧ ∀ (a b : ℕ), ∃ p, ↑p ^ 2 ∣ q ∧ AC.value (↑p) c a b = ↑A
+```
+
+[`analysis/wave3/R4/card.md` L13–13](../../../analysis/wave3/R4/card.md#L13-L13)
+
+~~~~text
+| **P1 · ACCEPT 正向及有条件逆向** | 真实 \(f_q(A)=0\) 强制至少一个完整 parity class 被普通 fibres 覆盖。取 \(T=\{p>3:p\equiv3\bmod4,\ p^2\mid q\}\)，每个 target 固定为 \(A\bmod p\)。选择在 3 处整条安全的 \(\beta\)-parity，再选在 2 处有正支撑的 class。若有共同 ACP avoider，其奇数周期数据可与 \(2\)-primary 好相位经 CRT 拼成**同一对指数**，从而 \(f_q(A)>0\)。故 \((N)\Rightarrow\mathrm{LP}\) 无需 H1/H2。反向已证条件要求**同一组 targets 覆盖同一 \(\alpha\)-parity 的两个 classes**；模 4 选行并逐 prime 选坏 lift，得到 pretend zero。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L52–52](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L52-L52)
+
+~~~~text
+**Proposition P1 — PROVED。** `f_q(a) = 0` ⟹ 存在一个 parity class `c`，它不受 2 和 3 的影响，并被 inert primes `> 3` 的 fibres 完全覆盖。（`a` 奇：剩两个 class，3 至多影响其中一个 `β`-parity；`a` 偶：剩三个。）反向的充分条件：fibres 覆盖同一 `α`-parity 的两个 classes，就可取 `a` 为奇数、`3 | a` 得到 pretend zero。
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L54–54](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L54-L54)
+
+~~~~text
+| P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
+~~~~
+
+正向，强在安全性对所有精度成立。每个目标固定为 A 在该素数的投影。末项对所有非负半指数的覆盖由 covered_iff 等价于覆盖完整有限 lcm 环面。未断言逆向。
+
+实例见 `AC.Small.jointQ`、`AC.Small.composeQ`。
+
+## F7 · `AC.Local.P1_panel`
+
+[`A303656lean/P1.lean` L40](A303656lean/P1.lean#L40)
+
+```lean
+theorem P1_panel {q : ℕ} (hq : 0 < q) {V : Panel} (hv : active q ⊆ V)
+    (h : ∀ c z, Avoids c V z) (A : ℤ) : 0 < f q A
+```
+
+```text
+@AC.Local.P1_panel : ∀ {q : ℕ},
+  0 < q →
+    ∀ {V : AC.Panel},
+      AC.Local.active q ⊆ V → (∀ (c : AC.Parity) (z : AC.Targets), AC.Avoids c V z) → ∀ (A : ℤ), 0 < AC.Local.f q A
+```
+
+[`analysis/wave3/R4/card.md` L13–13](../../../analysis/wave3/R4/card.md#L13-L13)
+
+~~~~text
+| **P1 · ACCEPT 正向及有条件逆向** | 真实 \(f_q(A)=0\) 强制至少一个完整 parity class 被普通 fibres 覆盖。取 \(T=\{p>3:p\equiv3\bmod4,\ p^2\mid q\}\)，每个 target 固定为 \(A\bmod p\)。选择在 3 处整条安全的 \(\beta\)-parity，再选在 2 处有正支撑的 class。若有共同 ACP avoider，其奇数周期数据可与 \(2\)-primary 好相位经 CRT 拼成**同一对指数**，从而 \(f_q(A)>0\)。故 \((N)\Rightarrow\mathrm{LP}\) 无需 H1/H2。反向已证条件要求**同一组 targets 覆盖同一 \(\alpha\)-parity 的两个 classes**；模 4 选行并逐 prime 选坏 lift，得到 pretend zero。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L56–57](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L56-L57)
+
+~~~~text
+> **ACP_c(T, z)。** 给定 parity class `c`、有限集 `T`（distinct inert primes `> 3`）和 residues `z_p ∈ F_p`。令 `N3 = lcm h3(p)`，`N5 = lcm h5(p)`。问：`⋃_{p∈T} π_p^{-1}(F_p^c(z_p)) = Z/N3 × Z/N5`？
+> **(N)** ⟺ 对所有 `c, T, z` 答案为否。任何 zero 都给出某个 `c` 的 yes-instance（P1 + L1）。
+~~~~
+
+有限局部版本。任意覆盖 q 的活跃素数集的面板 V 上的全称非覆盖，足以推出该 q 的所有目标正性。
+
+实例见 `AC.Small.panelQ`、`AC.Small.composeQ`。
+
+## F7 · `AC.Local.N_implies_LP`
+
+[`A303656lean/P1.lean` L45](A303656lean/P1.lean#L45)
+
+```lean
+theorem N_implies_LP (h : NoCover) : LP
+```
+
+```text
+AC.Local.N_implies_LP : AC.NoCover → AC.Local.LP
+```
+
+[`analysis/wave3/R4/card.md` L13–13](../../../analysis/wave3/R4/card.md#L13-L13)
+
+~~~~text
+| **P1 · ACCEPT 正向及有条件逆向** | 真实 \(f_q(A)=0\) 强制至少一个完整 parity class 被普通 fibres 覆盖。取 \(T=\{p>3:p\equiv3\bmod4,\ p^2\mid q\}\)，每个 target 固定为 \(A\bmod p\)。选择在 3 处整条安全的 \(\beta\)-parity，再选在 2 处有正支撑的 class。若有共同 ACP avoider，其奇数周期数据可与 \(2\)-primary 好相位经 CRT 拼成**同一对指数**，从而 \(f_q(A)>0\)。故 \((N)\Rightarrow\mathrm{LP}\) 无需 H1/H2。反向已证条件要求**同一组 targets 覆盖同一 \(\alpha\)-parity 的两个 classes**；模 4 选行并逐 prime 选坏 lift，得到 pretend zero。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L56–57](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L56-L57)
+
+~~~~text
+> **ACP_c(T, z)。** 给定 parity class `c`、有限集 `T`（distinct inert primes `> 3`）和 residues `z_p ∈ F_p`。令 `N3 = lcm h3(p)`，`N5 = lcm h5(p)`。问：`⋃_{p∈T} π_p^{-1}(F_p^c(z_p)) = Z/N3 × Z/N5`？
+> **(N)** ⟺ 对所有 `c, T, z` 答案为否。任何 zero 都给出某个 `c` 的 yes-instance（P1 + L1）。
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L46–48](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L46-L48)
+
+~~~~text
+Notation: `f_q` is the eventual-power local density profile at level `q`, and
+`f_∞` its profinite limit. LP means `f_q(a) > 0` for every `q` and every
+`a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L54–54](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L54-L54)
+
+~~~~text
+| P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
+~~~~
+
+等价。NoCover 量化全部有限惰性素数集、parity 与 targets。LP 量化全部正 q 和 ZMod q。无 H1/H2 或数值假设。
+
+实例见 `AC.Small.panelQ`、`AC.Small.composeQ`。
+
+## F7 · `AC.Local.tail_implies_LP`
+
+[`A303656lean/P1.lean` L49](A303656lean/P1.lean#L49)
+
+```lean
+theorem tail_implies_LP (old : OldCertificate) (tail : TailCondition) : LP
+```
+
+```text
+AC.Local.tail_implies_LP : AC.OldCertificate → AC.TailCondition → AC.Local.LP
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L393–418](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L393-L418)
+
+~~~~text
+## 10. 控制未截断部分时可省去旧新 pair
+
+**PROVED（同一 distorted measure 上的分组）**　把每轮的素数分为旧集 $O$ 与新集 $V$。令 $\alpha_{O,k},\alpha_{V,k}$ 分别为两子族在同一个低位状态上的覆盖比例。全轮的比例最多为两者之和。无论哪些低位 targets 已经揭示，(4) 和 (5) 都分别给出 $\mathbb E_{P_{k-1}}\alpha_{O,k}^2\le\Phi_{O,k}$、$\mathbb E_{P_{k-1}}\alpha_{V,k}^2\le\Phi_{V,k}$；两者均在**全体新旧先前 targets 共同决定的** $P_{k-1}$ 下成立。把每个子族自身的 (5) 或 (9) 的已认证上界除以 $4\delta_k(1-\delta_k)$ 后求和，记作 $B_O,B_V$。先逐轮对交叉项使用 Cauchy–Schwarz，再对轮索引使用同一不等式，得
+$$
+\sum_k\frac{\mathbb E_{P_{k-1}}\alpha_k^2}{4\delta_k(1-\delta_k)}
+\le (\sqrt{B_O}+\sqrt{B_V})^2 .
+\tag{12}
+$$
+例如 C 的有限旧集按 §9.1 有 $B_O<0.64$。若能对只含 $p>10^7$ 的每个有限新集在同一 schedule 下证明 $B_V<0.04$，则右边 $<(0.8+0.2)^2=1$。该接口不需要估计旧新 pair。新集条件本身尚未证明。
+
+**PROVED（保留旧轮的最大覆盖比例）**　考虑同一案件的更精细输入。对旧集一轮令
+$$
+A_k=\min\left(1,\sum_{p\in O\cap R_k}\min(1/L_p,m_pn_p\bar w_p)\right).
+$$
+(1) 及完整环面上 fibre 总点数的上界保证 $0\le\alpha_{O,k}\le A_k$。若旧集单独运行，$A_k\le\delta_k$ 的轮可在 (2) 中精确记零。更一般地，若有全轮的点态覆盖上界 $A_k$，核表给出每个子点的密度至多 $1/(1-\min(A_k,\delta_k))$，可在 (4) 中逐坐标替换原有因子。这个更细的因子随所控制的素数族改变。下述扩集证书始终使用与新 targets 无关的原始 $I$。加入未列举素数后，仍要处理该轮的新坏集。正确的联合估计可由
+$$
+(x+y-\delta)_+\le(x-\lambda\delta)_+
+                  +(y-(1-\lambda)\delta)_+,\qquad 0<\lambda<1
+\tag{13}
+$$
+得到。把新集的正部用二次包络处理。若 $K_O(\lambda)$ 是各轮 $\mathbb E_{P_{k-1}}[(\alpha_{O,k}-\lambda\delta_k)_+]/(1-\delta_k)$ 的**对任何先前新旧 targets 均有效**的总上界，则
+$$
+\sum_kP_k(B_k)\le K_O(\lambda)+\frac{B_V}{1-\lambda}.
+\tag{14}
+$$
+这是对坏集质量的界；原先 $\Phi$ 的数值本身无需满足 (14)。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L41–54](../../../analysis/persistent/n-tail-20261213/TARGET.md#L41-L54)
+
+~~~~text
+**T 全程取 $\bar w_p=1/H_p$**。令
+$$
+ C_{pq}=\min\left\{D\bar w_p\bar w_q,\ \frac{\bar w_p}{H_{q|d}},\ \frac{\bar w_q}{H_{p|d}}\right\},
+$$
+$$
+ \Psi_{V,k}=\sum_{p\in V\cap R_k}\frac{I(J_p)\bar w_p}{L_p}
+ +\sum_{\substack{p,q\in V\cap R_k\\p\ne q}} I(J_p\cup J_q) C_{pq},\qquad
+ B_V=\sum_{k=1}^n\frac{\Psi_{V,k}}{4\delta_k(1-\delta_k)} .
+$$
+**T · UNRESOLVED**，§10 最后一条 CONDITIONAL 的假设逐字为
+
+> 对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。
+
+$V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断按 $p$ 的值实施，所有 top 均计，包括 $\ell=3$。同轮 pair 在 Haar 上条件于共同低位后计算两个比例的乘积，只对支撑并集付一次 inflation。§§3–4 用全部先前新旧 targets 决定的自适应 $P_{k-1}$，以 (4) 回到 Haar，不在 $P_{k-1}$ 内假设独立。不得丢掉 P-z0 的整线或由 P-proj 误推投影界。
+~~~~
+
+[`analysis/wave3/R4/card.md` L13–13](../../../analysis/wave3/R4/card.md#L13-L13)
+
+~~~~text
+| **P1 · ACCEPT 正向及有条件逆向** | 真实 \(f_q(A)=0\) 强制至少一个完整 parity class 被普通 fibres 覆盖。取 \(T=\{p>3:p\equiv3\bmod4,\ p^2\mid q\}\)，每个 target 固定为 \(A\bmod p\)。选择在 3 处整条安全的 \(\beta\)-parity，再选在 2 处有正支撑的 class。若有共同 ACP avoider，其奇数周期数据可与 \(2\)-primary 好相位经 CRT 拼成**同一对指数**，从而 \(f_q(A)>0\)。故 \((N)\Rightarrow\mathrm{LP}\) 无需 H1/H2。反向已证条件要求**同一组 targets 覆盖同一 \(\alpha\)-parity 的两个 classes**；模 4 选行并逐 prime 选坏 lift，得到 pretend zero。 |
+~~~~
+
+F5 与 P1 的直接合成。大截断的 OldCertificate 与 TailCondition 均为显式前提，前者取统一覆盖所有相关完整历史的版本。
+
+实例见 `AC.Small.restricted_tail`、`AC.Small.composeQ`。

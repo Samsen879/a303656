@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 174 个主定理条目，连同实例共检查 252 个不同声明。
+共 183 个主定理条目，连同实例共检查 264 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -2681,6 +2681,141 @@ AC.Small.trim_witness : 0 < AC.Local.f (2 ^ 6 * 3 ^ 5 * 19) 2
 #print axioms AC.Small.trim_witness
 'AC.Small.trim_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
+
+## F7 · `AC.Local.mem_active`
+
+```text
+#print axioms AC.Local.mem_active
+'AC.Local.mem_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+2^5·3^3·5²·7²·19²·11 只留下 7、19。
+
+[`AC.Small.panelQ`](A303656lean/PanelQ.lean#L17)
+
+```text
+AC.Small.panelQ : AC.Local.active AC.Small.testQ = AC.Small.both
+#print axioms AC.Small.panelQ
+'AC.Small.panelQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.Local.glue`
+
+```text
+#print axioms AC.Local.glue
+'AC.Local.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+A=2，c=(0,0)，(0,0) 同时落入两个纤维，但存在一对避开两者且在模 32 存活的半指数。
+
+[`AC.Small.jointQ`](A303656lean/PanelQ.lean#L49)
+
+```text
+AC.Small.jointQ : AC.Local.Safe 2 (0, 0) ∧
+  (∀ p ∈ AC.Local.active AC.Small.testQ, AC.value ↑p (0, 0) 0 0 = AC.Local.output 2 p) ∧
+    (∃ a b,
+        0 < AC.Local.beta (↑2 - AC.value (2 ^ 5) (0, 0) a b) ∧
+          ∀ p ∈ AC.Local.active AC.Small.testQ, AC.value ↑p (0, 0) a b ≠ AC.Local.output 2 p) ∧
+      (∃ a b,
+          ∀ p ∈ AC.Small.testQ.primeFactors,
+            0 < AC.Local.factor p (AC.Small.testQ.factorization p) 2 (↑0 + 2 * a) (↑0 + 2 * b)) ∧
+        0 < AC.Local.f AC.Small.testQ 2
+#print axioms AC.Small.jointQ
+'AC.Small.jointQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.Local.synchronize`
+
+```text
+#print axioms AC.Local.synchronize
+'AC.Local.synchronize' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+测试模数同时含 2、3、5、深层的 7 与 19 以及浅层的 11。
+
+共用前文实例 `AC.Small.jointQ`。
+
+## F7 · `AC.Local.P1_positive`
+
+```text
+#print axioms AC.Local.P1_positive
+'AC.Local.P1_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+上述非空活跃面板、A=2，验出严格正性。
+
+共用前文实例 `AC.Small.jointQ`。
+
+## F7 · `AC.Local.P1_alternative`
+
+```text
+#print axioms AC.Local.P1_alternative
+'AC.Local.P1_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+在同一测试面板构造正支，任意 A。没有假设或构造真实零值。
+
+共用前文实例 `AC.Small.jointQ`。
+
+[`AC.Small.composeQ`](A303656lean/PanelQ.lean#L46)
+
+```text
+AC.Small.composeQ : ∀ (A : ℤ), 0 < AC.Local.f AC.Small.testQ A
+#print axioms AC.Small.composeQ
+'AC.Small.composeQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.Local.P1`
+
+```text
+#print axioms AC.Local.P1
+'AC.Local.P1' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+零值前提本身会排除 (N)，未找到也未声称有这样的实例。以等价的 P1_alternative 和 P1_positive 核验非空安全类与正支。
+
+共用前文实例 `AC.Small.jointQ`。
+
+共用前文实例 `AC.Small.composeQ`。
+
+## F7 · `AC.Local.P1_panel`
+
+```text
+#print axioms AC.Local.P1_panel
+'AC.Local.P1_panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+V={7,19}，由 F5 的非空旧、新面板例子得所有输出为正。
+
+共用前文实例 `AC.Small.panelQ`。
+
+共用前文实例 `AC.Small.composeQ`。
+
+## F7 · `AC.Local.N_implies_LP`
+
+```text
+#print axioms AC.Local.N_implies_LP
+'AC.Local.N_implies_LP' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+全称前提 (N) 是原开放命题。核验 P1_panel 针对真实非空面板及所有输出的实例，不把开放前提视作已证。
+
+共用前文实例 `AC.Small.panelQ`。
+
+共用前文实例 `AC.Small.composeQ`。
+
+## F7 · `AC.Local.tail_implies_LP`
+
+```text
+#print axioms AC.Local.tail_implies_LP
+'AC.Local.tail_implies_LP' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+使用同一个参数化拼接定理，在截断 7、面板 {7,19} 得到测试模数全部目标的正性。全称假设未验证。
+
+共用前文实例 `AC.Small.restricted_tail`。
+
+共用前文实例 `AC.Small.composeQ`。
 
 ## F4 · fibrekit 逐项核对
 
