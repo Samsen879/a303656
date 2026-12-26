@@ -1219,3 +1219,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 直接检验同一小支撑上很多方向是否符合原生底数的跨标签约束。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-62
+Lane / sub-task / target: A / 原生准确阶与前缀对数用量 / P196 与 (N)
+Headline (one sentence): 真实前缀中已耗去至少 T/8 的本原方向按准确阶 e 计数，一致至多 P^(8/9+o(1))/e。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): (LQ1) 是以 3,5 代入的分符号大小检验，对本原 W 验过即由 (LQ2) 给任意整数倍。T≥2^40 有 (LQ3)。原生 p≤P，T=‖W‖φ(e)；使 R_P(W,e)≥T/8 的本原 W 个数满足 (LQ4)。
+Hypotheses / conditions (verbatim): p>3 惰性；W=(i,j)≠0；(LQ4) 针对平方底数原生准确阶，奇 e≥1，起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-NTAIL-01 TOWER §1、P-NTAIL-472 §1；P-WALL-15、24。
+Proof location (section numbers of this report): HEADROOM.md §§1–3。
+Most fragile step: 双计用 [D,D′]/e 而非 DD′/e；短于 P^(5/9) 的部分需一次矩。两个符号分别检验时预算的下界。
+Numerical checks done (what, code location, result): code/signed_height.py 对 2304 个齐次值、9216 次非本原分解及至 4096 的三个前缀核查。末窗 311875 个行列式。
+What this does NOT show: (LQ1) 的数值大小不代表真实整除；未由前缀估计推出原生 (N)。
+Inputs still missing for the target: 同时保护无误差大小与全覆盖。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 安排补位表，按每一笔所需数额从最大的真实贡献者开始替换。
+=== END CARD ===
+```
