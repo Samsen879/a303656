@@ -415,3 +415,21 @@ Inputs still missing for the target: (98) 及其上方的短轴、早期桥段�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 查明 (98) 下的危险行，并核能否从 d 已含的素因子上获得额外节省。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-24
+Lane / sub-task / target: A / 原 (12) 向 1/4 右侧推进 / N-COND
+Headline (one sentence): 八点的完整周期上界与分裂和高度加权配合，在 log log X≥180 处理非零目标到 X^.251。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): PAIRS (101) 可在 PRICE (42)、(50) 取代 Z_i，沿用 (51) 整笔范数 <10^−13。特别覆盖 (102) 非零目标 X^.22≤A≤X^.251 及 (103) 零目标 A≥X^.115、C≤X^.2494，二者均取 log log X≥180。再加 P-GRH-19、23 的费用，得到该起点后的完整 A≤X^.2494 范围。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-13–14，合并时 P-GRH-19、23。746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P298 (W1)、P299 (W2)、P301 (M1)。
+Proof location (section numbers of this report): PAIRS.md §§1–1.3，PRICE.md §§1.3–2.4。
+Most fragile step: 三平移第三项的类均值含空类，最后一项用真实参数总数，不能在同一低位格直接代八点计数。指数最后余量约 0.00000892。
+Numerical checks done (what, code location, result): code/eight.py 全部端点、525 个原生完整周期、90 组三平移的 13260259 个类通过。
+What this does NOT show: 没有得到 T 原价改进，没有消除大 C 零目标或早期窗。
+Inputs still missing for the target: 大指数费用和更早的桥段。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 降低远端起点，量化能让 (101) 仍然有效的 inflation 成本。
+=== END CARD ===
