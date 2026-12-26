@@ -1261,3 +1261,21 @@ Inputs still missing for the target: (220) 或阶计数的正偏差上界。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 接入 (240) 并把剩余量化为逐共同阶的有限有理检验。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-71
+Lane / sub-task / target: A / 以有理数计逐阶正偏差 / N-COND
+Headline (one sentence): 在指定 GRH 下，只要每个二进上端的 (244) 在 Q=30001 时以 .0478 成立，即有 (12)。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): RATIONAL (242)–(245)，或 Q=100001、.0471。输入每行有限，只用整数和有理数。与极限正部平方和界等价。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 只用 (1,1,1) 第一域的 $\zeta_{\mathbb Q}$，位置在 (121)。另要求 (244) 的相应一行，未证。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (12)，P-GRH-42、50、56、59、65–66、68、70。
+Proof location (section numbers of this report): RATIONAL.md §§1.1–1.5。
+Most fragile step: 正部按格取，活跃格总权与逐格截断损失必须同时控制；(240) 混合组仍须用 h 而非 y 付误差。
+Numerical checks done (what, code location, result): code/orderprice.py rational、code/rational_fee.py。450089878 行混合收据，两行上界 .199988750948、.199986166072，另核 29913 项小例。
+What this does NOT show: 没有推导 (244) 或 T；此简化同时撤掉了短轴删项。
+Inputs still missing for the target: 两行任一行的 (244)。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 区分一次和可付的稀疏误差与二次偏差，再检验单格必要条件。
+=== END CARD ===
