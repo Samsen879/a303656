@@ -39,9 +39,14 @@ $b_u=(\alpha_u-\delta_u)_+/(1-\delta_u)$，其余质量给好子集，内部各�
 
 ## 2. req 表
 
-记 $S_b(X,d)$ 为 $(X,2X]$ 中 $d\mid p-1$ 且每个素数幂因子均 $\le X^b$ 的惰性素数。$S=S_{.453}(X,1)$。$\operatorname{req}(C)$ 为 $C$ 蕴涵「每个充分大的 $S$ 中至少固定正比例有 $H>p^a$」的指数上确界。$\operatorname{req}_1$ 将正比例换成密度一。下表为**已证下界**，除特别注明均按开端点读。实际固定底数下没有凭空给出最优上界。见 [WALL §4](WALL.md)、[LIMITS](LIMITS.md)。
+记 $S_b(X,d)$ 为 $(X,2X]$ 中 $d\mid p-1$ 且每个素数幂因子均 $\le X^b$ 的惰性素数。$S=S_{.453}(X,1)$。$\operatorname{req}(C)$ 为 $C$ 蕴涵「每个充分大的 $S$ 中至少固定正比例有 $H>p^a$」的指数上确界。$\operatorname{req}_1$ 将正比例换成密度一。下表给出**已证下界**。固定光滑窗内 $H,D$ 的密度一门槛均含端点，可再加任意趋零增量。真正的 incidence 幂和由细窗取极限得到的正比例幂仍按开端点读。实际固定底数下没有凭空给出最优上界。见 [WALL §4](WALL.md)、[LIMITS](LIMITS.md)。
 
-**先看量词。** Erdős–Murty (1999) Theorem 5(1) 的原文容许任意趋零增量。由 [P-WALL-04](SOURCES.md) 的不交窗反证，给定任意固定例外比例 $\eta>0$，已有某个固定 $\gamma>0$ 使每个充分晚的 $S$ 中至少 $1-\eta$ 比例同时有 $\min(h,g)>p^{1/2+\gamma},\ D>p^{2/3+\gamma}$。同样适用于任何可证固定正密度的素数族。因此所有行无条件有 $\operatorname{req}>1/2,\operatorname{req}_1\ge1/2$。$\gamma$ 可依赖 $\eta$，未有效化。这不提供一个对全部 $\eta$ 通用的 $\gamma$。
+**先看量词。** Erdős–Murty (1999) Theorem 5(1) 的原文容许任意趋零增量。由 [P-WALL-04](SOURCES.md) 的不交窗反证，给定任意固定例外比例 $\eta>0$，已有某个固定 $\gamma>0$ 使每个充分晚的 $S$ 中至少 $1-\eta$ 比例同时有 $\min(h,g)>p^{1/2+\gamma},\ D>p^{2/3+\gamma}$。同样适用于任何可证固定正密度的素数族。这里的 $\gamma$ 可依赖 $\eta$，该论证未有效化。固定一个 $\gamma$ 让例外比例趋零，是强得多的要求。
+
+**原生数值版。** 两个独立的初等上筛与除数论证还给出
+
+* [P-WALL-52](DIVISOR_INTERVAL.md) 在每个充分晚的原 $S$ 中，无条件有 $\ge5\cdot10^{-14}X/\log X$ 颗素数满足 $\min(h,g)>p^{.5002}$。起点未有效化。这使所有行（甚至前提恒真）都有 $\operatorname{req}\ge.5002,\operatorname{req}_1\ge1/2$。
+* [P-WALL-53](MAJORITY.md) 给出有效的多数版。$\log X\ge10^{240}$ 时，P196 的**每个合格进程**的 $S(X,d)$ 中，至少 $99.99\%$ 有 $\min(h,g)>p^{1/2+10^{-200}},\ D>p^{2/3+10^{-200}}$。增量极小，起点极大。给任何固定例外比例也有显式选法。下述同阶正反表在各自充分晚的窗同样满足这些输入。
 
 |对象|原 $S$ 的密度一 $\operatorname{req}_1$ 或相应必要量|原 $S$ 正比例 $\operatorname{req}$ 或相应必要量|判定范围|
 |---|---|---|---|
@@ -53,7 +58,7 @@ $b_u=(\alpha_u-\delta_u)_+/(1-\delta_u)$，其余质量给好子集，内部各�
 |D 的一般有效非零价|$H\le p^{.547}$ 的光滑例外倒数和有限，另有非零最大值二择一|细窗对应倒数和幂趋近 $.6967346701\ldots$|倒数和 BLOCKED，更强的逐窗幂 OPEN|
 |F、A 守恒价|随对应原价|随对应原价|BLOCKED，P-WALL-11|
 |U、逐点去重、实核变序|原相加式 NOT BLOCKED，统一二阶预算仍需共同测度下的最大 incidence|二阶相应幂 $.8483673350\ldots$，正部 $.6967346701\ldots$|P-WALL-11–12、17、37。原生 $H$ 超半密度一 OPEN|
-|(N)|共同测度下同时约束一切投影；原生 $H$ 超半密度一 OPEN|共同测度最大 incidence 幂 $.6967346701\ldots$|B(2) 成立。相对模型中 (N) 与实核正部的 $\operatorname{req}_1$ 恰为 $1/2$，$\operatorname{req}\le7/9$|
+|(N)|共同测度下同时约束一切投影；原生 $H$ 超半密度一 OPEN|共同测度最大 incidence 幂 $.6967346701\ldots$|B(2) 成立。相对模型中 $\operatorname{req}_1=1/2$。正比例 $\operatorname{req}$ 对 (N) 与提前报坏树 $\le3/4$，对原 (X1) 正部 $\le7/9$|
 
 表内 $w,D,\nu$ 的幂都按各自对象读，不能直接填到 $H$ 栏。「NOT BLOCKED」只指已反驳相加下界。原生正部或二阶的完整无条件充分性均未由此通过。
 
@@ -80,6 +85,10 @@ $$
 起点未有效化，只用于必要条件。证明在平方根左边对粗糙无平方因子除数作有符号平均。主项的符号由 $1-2\log(.5/b)$ 决定。有一个大素因子时，把负项取补除数变到平方根右边。两侧**逐个整数先相减、取绝对值再平均**的误差用 $2^{\omega(T)}$ 倾斜，给一颗因子加标记后按二进段人数条件化，Fourier 二阶衰减超过 1。最后把那个大素因子作为双式上筛变量，模数内只筛一个根，损失只含一次 $d/\varphi(d)$。
 
 因此 $d=1,3$ 均有正比例子窗。先固定 $b$，在此子窗证密度一，再令 $b\downarrow b_*$，得到表中原 $S$ 的正比例下界。也解释了为何只提高矩的次数仍不够。连次数无界的共享阈值相加法，也要在 $d=3$ 子窗将 $D$ 的幂推至 $1-b$，极限 $.6967346701\ldots>2/3$。即使只按非零第三幂公式收费，也要 $H$ 的幂越过 $3(1-b)/4$，极限 $.5225510026\ldots>1/2$。这些阈值没有断言实际 $w$ 违反相应不等式。
+
+**端点由什么决定。** [MACRO](MACRO.md) 与 [DIVISOR_INTERVAL](DIVISOR_INTERVAL.md) 在 $(p-1)/2=qR$ 中标记 $q\approx X^{.453}$。若有近半幂除数，取它和补除数中含 $q$ 的一项，$R$ 就在约 $X^{.047}$ 处有除数。用精确平方预筛，换元上筛仅作用于平方权减保留示性后的非负差，可在原 $S$ 内留下一小块明确的无除数区间。低于区间的阶则用整数乘积的高度扣除，得 $.5002$。
+
+[MAJORITY](MAJORITY.md) 与 [ENDPOINTS](ENDPOINTS.md) 走另一方向。对固定 $0<a<1$，随窗口允许的进程，在指数 $a$ 的宽度 $O(\Delta)$ 内有任一除数的 $p-1$，只占 $O_a(\Delta^{.0860713320})$，范围见 (Q1)、(E1)。在除数与补除数中选不含最大素因子的项，使最大素因子可以另作双式上筛变量。其余子集按固定因子个数先取两界的小者，再求和。任何 $p-1$ 的单个除数都适用，故 (W0) 的对数损失不妨碍 $H>p^{.7735}$ 的密度一，甚至可加趋零增量。真正最大概率和两阶乘积没有这个除数性质。反向将例外人数与累计高度合用，[P-WALL-55](CRITICAL.md) 还给出 $\sum_p p^{-1/3}\max_c w_p^c<\infty$。所以纯总量按放宽轮数测试，在 $b=j/(3(j-1))$ 的临界也能付。$b=.304$ 则已越过这条线。
 
 ### 3.3 真实并集丢掉了什么，(N) 还必须留下什么
 
@@ -119,7 +128,7 @@ $$
 
 ### 3.5 正比例本身的反向检验
 
-第三行同时满足比上面逆向检验更强的性质。对每个 $\alpha>7/9$，在每个充分晚的 $S(Y,1)$ 中 $H>p^\alpha$ 只占 $o(1)$。这说明在所列信息类中，**(N) 与实核正部的正比例 req 至多为 $7/9$**。相加行价则至少为 $.848367\ldots$。两个界都针对原来的 $S$。
+第三行同时满足比上面逆向检验更强的性质。对每个 $\alpha>7/9$，在每个充分晚的 $S(Y,1)$ 中 $H>p^\alpha$ 只占 $o(1)$。这说明在所列信息类中，**未经改动的 (X1) 真实并集正部的正比例 req 至多为 $7/9$**。相加行价则至少为 $.848367\ldots$。两个界都针对原来的 $S$。
 
 证明见 [SHARED](SHARED.md)、[PACKING](PACKING.md)、[WHOLE](WHOLE.md)。在原来两组特殊标签之外的标号，令 $n=(p-1)/2$。保留小素数部分 $F$，从其余完整素数幂里抽出两组互素的 $A,B'$，均至少 $X^{2/9-\epsilon}$。两轴分别缺少其中一组。$D\ge n/F$，而 $H\le X^{7/9+\epsilon}$。总体费用的关键是同一个 $q$ 轮上 $n/q$ 互异。$s=\log_X(AB')$ 较小时用 P276 低位二阶矩。其余在 $\log_X q=Q$ 处，用 P361 先在完整环面标出高占用格，再对余项计高次矩。两种可付的范围合起来在 $Q\ge\epsilon$ 时包括
 $$
@@ -127,6 +136,13 @@ $$
             \qquad \lambda=\mathbf1_{q\mid(h,g)} .
 $$
 P-WALL-46 把两组同时配到所需范围，关键小段是没有子集能达到 $[1,5/4]$ 倍最低缺额的情形。此时中等大小因子的三元组只能全部落在区间同一侧，用最小六项或八项。让精度逐窗递增，并把 $S$ 略放宽到 $.46$ 做分配，最后回到任意平移的 $S$。保留全部方向的准确阶高度用 (Y11) 中公共部分的单位斜率。所有费用在同一实际历史中用 (Y13)–(Y14) 拼接。这些可付条件依赖模型里安排好的因子分配，原生 $3,5$ 没有这项输入。
+
+**允许提前报坏就能再降。** [QUARTER](QUARTER.md)、[EARLY](EARLY.md) 和 [THREEQUARTERS](THREEQUARTERS.md) 给出另一对 $\mathcal Q_\pm$，保持第三行的共同约束。在同样的全部晚窗内，只要 $\alpha>3/4$，$H>p^\alpha$ 就只有密度零。正表将各组最低缺额改为 $1/4-\epsilon$。若只在 top 结算，九个近等份已有某些输入不满足前述两种可付界。改在读取 $X^z$ 以上的第一个支撑素数前启动一批，按 P268 的势标出危险子点。从第一次报坏起不再计费。对仍存活的子概率直接证势下降。在几乎所有标号上可做到原两种界或
+$$
+                  s\le c_z+3z-\epsilon',\quad
+             c_z=\sum_{\ell\ge X^z}\log_X\ell^{v_\ell((h,g))}.
+$$
+这时多个共同高位都可分担。正面在实际历史的正部总额 $<.965$，四类和全部固定 targets 有共同避点；反面仍可在任意晚的尾部固定目标全盖。因此 **(N) 和这种树的模型正比例 req 至多为 $3/4$**，已低于 P196 对原 $S$ 的密度一门槛。这个数字不能移给只报真实并集的原核。
 
 ## 4. 数值与重放命令
 
@@ -140,7 +156,11 @@ do
     python3 -I -B -S "code/$name.py"
 done
 python3 -I -B -S code/overlap.py --direct
-for name in shifted moments reflection halves thresholds switch light no_exponent shared packing whole
+for name in shifted moments reflection halves thresholds switch light no_exponent shared packing whole quarter early three_quarters
+do
+    python3 -I -B -S "code/$name.py"
+done
+for name in macro_sieve band native_gap majority endpoints critical
 do
     python3 -I -B -S "code/$name.py"
 done
@@ -159,6 +179,8 @@ done
 |有限同阶两表|$S_{.304}(10^9,1)$ 取 1248 颗，局部 $h=g=53$。负表 2809 点至少八重全盖。正表同目标只中 131 点，异号、同号所有目标最大 1300、2496 点。|[MULTIPLE §4](MULTIPLE.md)，有限例允许方向重复|
 |逐颗超半版|2048 个子集缩尺选位最小数 37。另在 $D=1309$ 逐点核验 1713481 个局部输入的补点规则及 44 组两表 fibre。|[RESERVE §4](RESERVE.md)、[HIGHORDER §7](HIGHORDER.md)，这两项未枚举天文尺度的完整覆盖|
 |整窗反向检验|9468 次低位投影，652074 个整数分拆先按间隔筛选，30852 颗惰性标号做缩尺分组。另有 5528 颗做赋值。|[SHARED §4](SHARED.md)、[PACKING §3](PACKING.md)、[WHOLE §5](WHOLE.md)|
+|提前报坏|96 棵树，16872 个未报坏父节点。另有九个及四个近等份的真实标号各 48 颗。|[EARLY §3](EARLY.md)、[THREEQUARTERS §4](THREEQUARTERS.md)|
+|原生增量与端点|预筛取整 1718 步。六个窄段的最大一组 10270 颗光滑素数。16 颗 601 位二进制素数逐个除数核对。|[DIVISOR_INTERVAL §6](DIVISOR_INTERVAL.md)、[MAJORITY §6](MAJORITY.md)、[ENDPOINTS §4](ENDPOINTS.md)|
 
 同一目录另行复算实际前缀和背景参照。
 
@@ -176,7 +198,7 @@ python3 -I -B -S code/twin_replay.py check
 1. 换非零点数公式或只提高矩数。$z=0$ 和 $b<1/3$ 的正比例子窗都能单独造成强制条件。按幂公式收费与有证据的逐素数平均必须区别。未从文献最优性作任何反推。
 2. 只靠分拆或分岔增加轮数。同一路径的数字总数不变。只靠逐点去重确能省钱，但 (U2) 仍须同时适用于全部子集，(K7) 也没有排除覆盖。
 3. 希望由大阶分布直接得到 (N)。同一颗的全部 fibre 点数也看不到不同标号在共同环面上的方向兼容性。把一切次数的代数高度当作已给输入同样不行，见 [POWER §1](POWER.md) 的 P55 下界。
-4. 文献边界见 [SOURCES](SOURCES.md)。已核 Erdős–Murty 与 Pappalardi 两份原文。Agrawal–Pollack、Kurlberg–Pomerance、García–Voloch、Heath-Brown–Konyagin、Vyugin–Shkredov、Shkredov、Corvaja–Zannier 的其余定位均为 **UNVERIFIED**，不靠它们定案。没有声称已穷尽更新的进展。
+4. 文献边界见 [SOURCES](SOURCES.md)。已核 Erdős–Murty 与 Pappalardi 两份原文。Agrawal–Pollack、Kurlberg–Pomerance、García–Voloch、Heath-Brown–Konyagin、Vyugin–Shkredov、Shkredov、Corvaja–Zannier 及 Ford 的其余定位均为 **UNVERIFIED**，不靠它们定案。没有声称已穷尽更新的进展。
 
 ## 6. 人工最该先查的三处
 
@@ -190,20 +212,20 @@ python3 -I -B -S code/twin_replay.py check
 
 ```text
 === RESULT CARD ===
-Claim ID: P-WALL-47
-Lane / sub-task / target: A / 对原 S 的正比例 req 上界 / P196 与 (N)
-Headline (one sentence): 在同阶正反模型中，正表实核正部可付且原 S 上 H 的每个高于 7/9 的指数只有密度零，两表仍有相反的 (N)。
+Claim ID: P-WALL-50
+Lane / sub-task / target: A / 对原 S 正比例要求的进一步分离 / P196 与 (N)
+Headline (one sentence): 提前报坏的树和 (N) 的模型 req 至多 3/4，低于 P196 原密度一要求，同阶同单颗点数仍容许任意晚全覆盖。
 Claim type: NEGATIVE STRUCTURAL
 Polarity: NEGATIVE
-Exact statement(s): 在 P42 第二对保留的约束下另有两表 W± 满足 (Y9)。W+ 真实 (X1) 正部 <.965，W− 任意晚固定覆盖。相对模型中 (N) 和该正部预算的 req≤7/9，req₁=1/2。两表各自保留 (K17) 及 (L6)，D=p^(1−o(1)) 除 O(Z^.651) 颗，所有方向准确阶满足 (O1)。
-Hypotheses / conditions (verbatim): WHOLE §§1–2 的完整局部底数表，真实前缀至 10^9。正表任意固定 parity 和 targets。上界要求模型类含正表，req₁ 下界还用分布基线。起点未有效化，费用常数有效。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P195；P-WALL-24、29–33、41–42、45–46。
-Proof location (section numbers of this report): WHOLE.md §§1–4。
-Most fragile step: C′ 与 e 的 gcd 在分组内固定；正部划分须按二进窗共同分摊，在同一历史上调用费用。
-Numerical checks done (what, code location, result): code/whole.py 验 5528 颗标号的方向与分组，18522 个分摊，P46 另验缩尺 (Y7)。
-What this does NOT show: 未给出固定 3,5 的 H 上界、(N) 或 T。未断言该正表的实际二阶必小。
-Inputs still missing for the target: 欲进一步分离正比例要求，需要减少共用因子在次大素数处造成的条件损失。
+Exact statement(s): 两完整表 Q± 保留 WHOLE §1 的共同约束，各有 (ZQ9)。Q+ 在 (X1) 参数下按 EARLY 首报停止的正部 <.965，对任意有限面板和所有固定 targets 有 (N)。Q− 在任意晚尾部全覆盖。相对模型中 (ZQ10) 成立，有趋零增量输入时 req₁=1/2。
+Hypotheses / conditions (verbatim): THREEQUARTERS §§1–3 的局部底数与精度选择。模型类须含正表。真实惰性素数与前缀至 10^9，起点未有效化，费用常数有效。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P195、268；P-WALL-32–33、41–42、45–49。
+Proof location (section numbers of this report): THREEQUARTERS.md §§1–3。
+Most fragile step: 用完整低位 gcd 后共有的高部从分子扣走；每个高素数都能按 n/l 计数。精度趋零的阶分布另需两颗近四分之一次幂的计数。
+Numerical checks done (what, code location, result): code/three_quarters.py 在 48 颗九项标号上证明只用 top 的 (Y2) 不过，提前主幂有严格余量；48 颗四项另查。code/early.py 核联合预算。
+What this does NOT show: 不将提前报坏归给未经改动的真实 (X1) 正部，也没有给出原生 3,5 的 req 上界或 A 档。
+Inputs still missing for the target: 对原生问题仍需底数特有的跨标签信息。
 Suggested target status: DONE
-Proposed next sub-task (at most 3 lines): 检验提前启动与 1/4 的两组缺额。
+Proposed next sub-task (at most 3 lines): 区分允许提前报坏与只收真实并集的可达范围。
 === END CARD ===
 ```
