@@ -68,7 +68,7 @@ def value(option,allowance):
     assert amt<2*10**11
     return l,d,A,R,amt,ix
 
-def simple(stage,mixstop,n=128,rate=F('.0698')):
+def simple(stage,mixstop,n=128,rate=F('.0698'),paid=F()):
     # Complete finite rational comparison, no model class, target masks or growth term.
     from damp import values
     xs=[sqhi(x) for x in values()[0]]
@@ -82,7 +82,7 @@ def simple(stage,mixstop,n=128,rate=F('.0698')):
     else:raw.extend([F()]*(len(nm)-len(raw)))
     zero=[F()]*len(nm)
     opts=sequence(raw,groups,xs,zero,zero,nm,alpha,F())
-    return max(value(u,F()) for u in opts)
+    return max(value(u,paid) for u in opts)
 def rows(stage,mixstop,damp=0,n=128):
     print('prefix',stage,'mixstop',mixstop,'damp',damp,'blocks',n)
     for s,z,cap in (('1.004',1,'0.001642'),('.996',0,'0.001642'),('.996',0,'0')):

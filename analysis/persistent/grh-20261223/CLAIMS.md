@@ -1315,3 +1315,21 @@ Inputs still missing for the target: 需要固定底数的算术集中控制。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 对 (244) 以共同阶为单位截顶，并保留 (215) 的已付范围。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-74
+Lane / sub-task / target: A / 保留截顶的有理数检验 / N-COND
+Headline (one sentence): 在指定 GRH 下，逐格分段二次式的 (249) 只需 .0462 余量即可推出原 (12)。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): CLIP (248)–(252)。用 G 版、Q=30001，或 §1.1 任一整行；孤立 √D 改动的增量趋零，原 P-GRH-58 多阶表仍可超支。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 在 (215) 只用 ALLOWANCE §1.1 的各域，(121) 用 (1,1,1) 第一域。方法限制部分构造用 P-GRH-73 中同一批域。归约另要求 (249) 的相应整行，未证。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (12)，P-GRH-47、55、58、68、70–71、73。
+Proof location (section numbers of this report): CLIP.md §§1.1–2.3。
+Most fragile step: 逐格上界放宽真价一次；有限上端的截断误差须在取单格最大值之后仍然一致。
+Numerical checks done (what, code location, result): code/clip.py test 与 price。2500 个分段式、3 个转折测试、803 个标签与 33 个向量；G 版前两价 .199985065993、.199982479947。
+What this does NOT show: 尚未控制真表多格联合集中，未证明 (249)。
+Inputs still missing for the target: (249) 的一整行或对应 (251) 的第一式左侧不超过 δ。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 核查有限截断和各 top 组的真偏差，用完整前缀重算余量。
+=== END CARD ===
