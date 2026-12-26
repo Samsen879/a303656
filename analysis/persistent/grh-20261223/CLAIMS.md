@@ -55,3 +55,21 @@ Inputs still missing for the target: 大指标例外及有权桥段。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 将分裂估计和同轮权结合，核算允许的模数范围。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-04
+Lane / sub-task / target: A / 桥段算术标签 / N-COND
+Headline (one sentence): 将精确阶标签从四十亿扩展到 2^34，并核对所有旧记录和两颗越界素数。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 381138900 个标签，64194504 个 top，同轮有序项总数 3809080508036，最大轮 85017 人。
+Hypotheses / conditions (verbatim): 10^7 < p ≤ 2^34 的全部 p≡3 mod 4 素数。h=ord_p 9，g=ord_p 25，q=P^+([h,g])。无 GRH 输入。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P208 旧表和 fibrekit 只用于核验。无外部输入。
+Proof location (section numbers of this report): BRIDGE §§1–2。
+Most fragile step: 64 位运算与压缩流中块、top 交界的 k 增量。
+Numerical checks done (what, code location, result): bash code/extend.sh 0 8，bash code/profile.sh 8。写入回读全通过，94650316 条与 P208 相同，额外两颗确认，1445 个端点 PASS。
+What this does NOT show: 没有凭人数估计加权费用。
+Inputs still missing for the target: 逐项价格与其后余集。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 按 top 段定资源上限，验证扩展区与前缀的双向价格。
+=== END CARD ===

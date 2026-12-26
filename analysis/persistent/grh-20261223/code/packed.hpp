@@ -1,0 +1,100 @@
+// Data format used by "bash code/extend.sh 0 2". All sizes in bytes.
+#pragma once
+#include <algorithm>
+#include <cstdint>
+#include <cstdio>
+#include <stdexcept>
+#include <string>
+#include <tuple>
+#include <vector>
+namespace packed {
+using Word=uint64_t;
+struct Entry {
+    Word q,p,a,b; // the last two fields are M/h, M/g (not sorted)
+    bool operator<(const Entry& t) const {return std::tie(q,p)<std::tie(t.q,t.p);}
+};
+inline void chk(bool ok) { if(!ok)throw std::logic_error("packed data invariant"); }
+constexpr Word cuts[]={3,5,37,101,251,401,601,751,1001,1401,2001,3001,5001,7501,
+    9974,15001,20001,30001,50001,70001,100001,150001,200001,300001,500001,700001,
+    1000001,2000001,4000001,8000001,1ull<<24,1ull<<27,1ull<<30,1ull<<33,1ull<<37,1ull<<40};
+constexpr int count=sizeof(cuts)/sizeof(Word)-1;
+constexpr Word magic=2026122601ull;
+struct Header {Word version,lo,hi,pos[count+1],rows[count+1];};
+static_assert(sizeof(Header)==8*(3+2*(count+1)));
+inline Word border(Word i){return i?(i<<31):10000000;}
+inline std::string path(std::string prefix,int i){return prefix+std::to_string(i)+".pack";}
+struct File {
+    FILE *f;
+    Header head{};
+    File(std::string name,const char *mode):f(fopen(name.c_str(),mode)){chk(f);}
+    File(const File&)=delete;
+    File& operator=(const File&)=delete;
+    void close(){if(f){chk(!fclose(f));f=nullptr;}}
+    ~File(){if(f)fclose(f);}
+};
+struct Writer: File{
+    void put(Word x){
+        for(;x>=128;x>>=7)chk(putc_unlocked((x&127)|128,f)!=EOF);
+        chk(putc_unlocked(x,f)!=EOF);
+    }
+    Writer(std::string name,Word lo,Word hi,const std::vector<Entry>& rows):File(name,"wb"){
+        head.version=magic;head.lo=lo;head.hi=hi;
+        chk(fwrite(&head,sizeof head,1,f)==1);
+        size_t j=0;
+        for(int s=0;s<=count;s++){
+            long off=ftell(f);chk(off>0);head.pos[s]=off;head.rows[s]=j;
+            if(s==count)break;
+            Word q=1,m=0;
+            while(j<rows.size()&&rows[j].q<cuts[s+1]){
+                auto e=rows[j];chk(e.q>=cuts[s]&&e.q%2&&e.p%4==3);
+                chk(!j||rows[j-1]<e);chk(e.p>lo&&e.p<=hi);
+                chk(e.a%2&&e.b%2&&(e.p/2)%e.q==0);
+                unsigned a=std::min<Word>(10,e.a/2),b=std::min<Word>(10,e.b/2);
+                chk(putc_unlocked(a+11*b+128*(e.q!=q),f)!=EOF);
+                if(e.q!=q){put((e.q-q)/2-1);q=e.q;m=lo/(4*q);}
+                chk(e.p/(4*q)>=m);put(e.p/(4*q)-m);m=e.p/(4*q);
+                if(a==10)put(e.a/2-10);
+                if(b==10)put(e.b/2-10);
+                j++;
+            }
+        }
+        chk(j==rows.size());chk(!fseek(f,0,SEEK_SET));chk(fwrite(&head,sizeof head,1,f)==1);
+        close();
+    }
+};
+struct Reader: File{
+    Word q=1,m=0,left=0;
+    int slice=-1;
+    explicit Reader(std::string name):File(name,"rb"){
+        chk(fread(&head,sizeof head,1,f)==1&&head.version==magic);
+        chk(head.lo%4==0&&head.hi%4==0&&head.lo<head.hi&&head.hi<=(1ull<<39));
+        chk(head.pos[0]==sizeof head&&!head.rows[0]);
+        chk(!fseek(f,0,SEEK_END)&&Word(ftell(f))==head.pos[count]);
+        for(int i=0;i<count;i++)
+            chk(head.rows[i]<=head.rows[i+1]&&head.pos[i]<=head.pos[i+1]);
+    }
+    void start(int s) {
+        chk(s>=0&&s<count);slice=s;
+        chk(!fseek(f,long(head.pos[s]),SEEK_SET));q=1;m=0;left=head.rows[s+1]-head.rows[s];
+    }
+    Word get() {
+        Word t=0;
+        for(unsigned r=0;r<42;r+=7){
+            int b=getc_unlocked(f);chk(b>=0);t|=Word(b&127)<<r;
+            if(b<128)return t;
+        }
+        chk(false);return 0;
+    }
+    Entry next(){
+        chk(left>0);int c=getc_unlocked(f);chk(c>=0&&c%128<=120);
+        if(c>=128){q+=2*(get()+1);m=head.lo/(4*q);c-=128;}
+        m+=get();Word a=c%11,b=c/11;
+        if(a==10)a+=get();
+        if(b==10)b+=get();
+        Word p=(4*m+2)*q+1;
+        chk(cuts[slice]<=q&&q<cuts[slice+1]&&head.lo<p&&p<=head.hi);
+        if(!--left)chk(Word(ftell(f))==head.pos[slice+1]);
+        return {q,p,2*a+1,2*b+1};
+    }
+};
+}

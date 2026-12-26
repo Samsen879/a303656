@@ -28,3 +28,11 @@
 - 13:52–13:56　查仓库和当前 Cloud 的可用文献来源，白名单未覆盖 arXiv、数学期刊或常用原文站点，没有尝试绕过。SPLIT §1 明列 UNVERIFIED。改为从已存的 P98、P205 出发自证。基线 code 下的 coindex.py、splitting.py、weighted.py 均用 python3 -I -B -S 运行通过。P207 已有覆盖 P196 的 (F9)，按号引用。
 - 13:56–14:02　先用单域的平滑 explicit formula，注意到主项仍多计分裂进 i 的部分。改在两域作差，检查 2 处的分歧和 χ4(NI) 的格积分，利用按重数包含去掉一次额外零点误差。m=1 的 Gamma 因子不同，单独积分。
 - 14:03–14:04　python3 -I -B -S code/split.py 通过，见 P-GRH-03。起点只对计数有效，未把主项套到大模数。
+
+- 14:04　Phase 1 提交 55ff5ccc2，git push origin HEAD:persistent/grh-20261223 成功。
+- 14:05–14:07　与短轴估计并行准备 Phase 3 数值。直接按每条 32 字节存到 2^36 会超过 40 GiB，放弃。按 q 分段、p 差分和两半指标编码。试算 g++ -O3 -Wall -Wextra -std=c++17 code/extend.cpp -o .work/extend && timeout 180 .work/extend 4000000000 4010000000 .work/mini.pack，226173 颗，约 0.42 秒。
+- 14:07　bash code/extend.sh 0 8 开始到 2^34 的算术标签。预计每个至多 2^31 宽区间约 100–250 秒，最多三进程，每个限 2016 MiB、1450 秒。回读逐行核对。大文件 .work/p*.pack 的哈希在 code/receipts/packs.sha256，按生成区间记录。
+- 14:08–14:10　试验全二轴 divisor square 表的工作量。bash code/profile.sh 2 对前 101309442 条执行计数和端点核验，P208 的 94650316 条逐条相同，413 个端点实测 PASS，约 13.61 秒、33588 KiB。双轴直积查询对小 top 代价太高，先保留按阶比分组，再决定分段。
+
+- 14:11　第一批 8 块生成完毕，72–78 秒/块，峰值单进程 1639680 KiB。bash code/profile.sh 8 估 70 秒、<1 GiB。早先一次文档写入因 JS 定界符有误未执行，修正后写入 BRIDGE.md。
+- 14:11–14:12　bash code/extend.sh 8 16 开始下一批，资源限额同上。profile8 实测 43.004 秒、35540 KiB，381138900 条，1445 个边界标签 PASS。按增幅推算 2^38 全部 top 一次计价会超过 3 小时，不运行该整算。按 top 独立计数，先估每段时间和内存。2^39 估压缩数据约 27 GiB，接近全部剩余空间，暂不采用。
