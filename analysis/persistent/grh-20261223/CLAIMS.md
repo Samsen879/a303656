@@ -325,3 +325,21 @@ Inputs still missing for the target: 指标分裂的误差余量与更早的桥�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用 (64) 及六阶矩补小指标以外的长轴部分。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-19
+Lane / sub-task / target: A / 原 (12) 跨早期窗的长轴及部分短轴 / N-COND
+Headline (one sentence): 整条 A≤X^0.115 从第 960 窗起有显式价格，第 1280 窗起连同两类短轴合计范数小于 0.0054。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): EARLY (74) 表全部九组。任意有限面板及原历史、固定 parity 和 targets，j≥J 的零目标 C≤X^β、非零目标 A≤X^α 或 (A≤X^0.27 且 B≤X^0.41) 之并，范数严格小于表末列。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、13、14、17–18，746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P33、EXCESS §3。
+Proof location (section numbers of this report): EARLY.md §§3–3.6。
+Most fragile step: (80) 与 (81) 的两种选法必须取同一标签的因子，后者以 ℓ>A 保证 q≥ℓ。跨窗使用 (42) 时 Y 固定为 exp(V_0−1)。
+Numerical checks done (what, code location, result): code/early.py，有理 Euler 上界和九行 (84) 通过，77822 颗真实标签含直接、贪心和过大的三类因子选择通过。
+What this does NOT show: 不计 j<960 的一般标签，也未控制很大共同半指数及其余非零目标。不能代回 T 的原价。
+Inputs still missing for the target: 更早桥段与短轴残余的原生算术控制。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 针对早期窗研究按共同阶、斜率和 inflation 选择的可核算术命题。
+=== END CARD ===
