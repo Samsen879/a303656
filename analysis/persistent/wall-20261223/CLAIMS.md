@@ -1259,3 +1259,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 从最大的原生贡献者起逐个释放。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-64
+Lane / sub-task / target: A / (N) / 包括原生标号的带符号高度 / P196 与 (N)
+Headline (one sentence): 保留全部逐颗统计至固定幂误差，且通过每个原生齐次分圆整数的精确大小检验，仍能在任意晚的光滑窗内全盖。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 任给真实前缀、f=p^o(1)≥1、η→0，两张表在 Z 以下至多 Z^(8/9+o(1)) 颗与真数据不同，彼此只差 ≤Z^(.5+o(1)) 颗。全表满足 (LQ1) 所有 W,r。替换处两表都满足 (B21)。负表任意晚有 X^(.5+o(1)) 颗的全盖。正表在替换集和真前缀至 10^9 上对所有固定 targets 真实二阶 <.955。
+Hypotheses / conditions (verbatim): 局部非零剩余模型，惰性 p>3，r≥1，W≠0。负面 c=01，每颗一个固定 target。起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-57–58、62–63。
+Proof location (section numbers of this report): REPAIR.md §§1–4。
+Most fragile step: 先计全部候补量，再按符号从最大原生贡献者起释放。若动到 Z 以下则更大的贡献不够，必落在 (LQ4) 中。
+Numerical checks done (what, code location, result): code/repair.py，404 颗、336 向量、每阶段 6720 式。6079 加入，3631 释放不够，再释放 1879 后全部恢复。
+What this does NOT show: 没有保留整除或多方向 gcd。对含未知原生部分的整个正表未断言 (N)。
+Inputs still missing for the target: 需要能识别原生同一性或跨标号共同交叠的输入。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 检验是否能把分方向的高度前推到真正共同的整数约束。
+=== END CARD ===
+```
