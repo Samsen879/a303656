@@ -451,3 +451,21 @@ Inputs still missing for the target: 三列的总费用、零目标及早期交�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 对可界定的三列用离散 Euler 递推覆盖到新计算前缀。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-26
+Lane / sub-task / target: A / 从新前缀接无穷和 / N-COND
+Headline (one sentence): 不筛素性也能从 2^38 起同时控制 C=1 且 D/(h,g)≤32 的非零目标，原历史范数 <0.0405。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): CENTER (107) 的七行，每行独立给所有 M≥2^j、C≤c_*、k≤k_* 的非零目标一个严格范数上限。使用 (108) 的五列上界和全部大 top 尾项。
+Hypotheses / conditions (verbatim): 原 schedule C、任意有限面板、固定 parity，所计部分目标非零，全部 targets 跨行固定。无 GRH 输入。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-25、17 (65)–(66)、18 §2.2，746e4ff051208df29c8ecaf2069cc1875ced14c8 的 EXCESS §3。
+Proof location (section numbers of this report): CENTER.md §§2–2.4。
+Most fragile step: top 的两个幂必须为正，且不在 d 的幂里。均值项先去掉分母 I(d) 再用 Cauchy。截断上方所有素数的费用另计。
+Numerical checks done (what, code location, result): bash code/center_tables.sh，1857858 和 148932 个奇素数的收据逐字节相同。另核 90 格和 29524 个有序对，有理数尾界通过。
+What this does NOT show: 没有支付同一范围的零目标，也没有把范数直接当作 W5 原价。
+Inputs still missing for the target: 余集、更多共同半指数及零目标的同轮集中。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 加入 p=2CD+1 的素性筛，减小 (109) 的均值项。
+=== END CARD ===
