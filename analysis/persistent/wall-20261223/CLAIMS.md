@@ -879,3 +879,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 检查哪些原生窗有足够多的实际数字。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-45
+Lane / sub-task / target: A / 实核整窗求和 / P196 与 (N)
+Headline (one sentence): 联合阶接近满阶时，用 n/q 的互异性和多陪集标记可直接支付一批两阶各自欠缺不同因子的标签。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): 在 (Y1) 下，q≥V^40 且 s≤.5，或 .5<s≤.5+.75Q−ε 可按 §1 付二阶。Q≥ε 且 s≤max(.5+Q,(3+λ)Q)−ε，λ 指 q 在两阶中共有，则按 (Y3) 付标记部分一阶、余下部分任意固定高次，含自项。
+Hypotheses / conditions (verbatim): SHARED §1，X=2^k，V=log X≥2，0<ε≤.001。原生或局部非零底数，全部固定 targets，同一 (X1) 逐步密度上界下任意历史。常数有效。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P180、225、276、361；P-WALL-32 的约数界。
+Proof location (section numbers of this report): SHARED.md §§1–3。
+Most fragile step: 高占用格按完整环面命中取并，前项补到两轴共同周期后才用 (Y6)，m_p=n/q 的互异性来自真实标号。
+Numerical checks done (what, code location, result): code/shared.py 5236 组 targets，9468 个投影，27 个真正标记，5528 个有序对和 521 个前缀组。
+What this does NOT show: 不把 (Y1)–(Y2) 当作原生 S 的无条件输入，(Y3) 不直接给二阶。
+Inputs still missing for the target: 整窗分配与绝对费用拼接。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 寻找两个不交的阶缺因子，覆盖几乎所有实际 p−1 的因子形状。
+=== END CARD ===
+```
