@@ -959,3 +959,23 @@ Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用 P268 与 P45 在共同历史下拼接。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-49
+Lane / sub-task / target: A / 提前报坏的可预测树 / P196 与 (N)
+Headline (one sentence): 在同一正部核中可以靠多个共同高素数控制初值，只为首次报坏付费。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): 在 (Y1)、(ZQ7) 下，S=X^z，按批使用提前启动的 (J4) 与全部真实终轮并集，首次报坏后不再收费。初值满足 (ZQ8)，各批和普通标签的合计满足 (ZQ6)。
+Hypotheses / conditions (verbatim): EARLY §§1–2，依 (X1) 逐块，m≥2 整数、C≥(4R)^(1/(m−1))、0<η≤1/6、同轮 η 合计≤δ。各批至少一高素数；0<γ≤z；可用任意局部底数与固定 targets。常数有效。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P180、225、268；P-WALL-45。
+Proof location (section numbers of this report): EARLY.md §§1–2。
+Most fragile step: 只在启动后按未归一化的存活子概率用下降式。初值每个高部素数 l 都使用 n/l 的互异性。
+Numerical checks done (what, code location, result): code/early.py 96 棵树，16872 个父节点，1284256 个存活叶子，744 个投影。
+What this does NOT show: 没有证明取消提前预警之后的 (X1) 真实并集也达到同一上界。
+Inputs still missing for the target: 接入全部窗口，核验阶的分布。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 以 (ZQ1) 选择实际截点，给出相对 3/4 的要求。
+=== END CARD ===
+```
