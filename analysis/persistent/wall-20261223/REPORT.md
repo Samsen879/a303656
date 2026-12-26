@@ -1,6 +1,6 @@
 # P196 到底挡在哪里
 
-**B(2) · 同一批真实光滑素数上，两份局部数据可以逐颗同阶、同目标点数、对每个给定低位也同 trace，甚至每个固定方向最终逐颗越过平方根，却一份能用实际并集核避开全部固定目标，另一份在任意晚的尾部全覆盖。**
+**B(2) · 在真实光滑素数上，即使两份局部底数表逐颗同阶、同目标点数、同指定低位 trace，均满足原生整数的全部单方向分圆大小界，仍可一份用真实并集核避开任意固定目标，另一份在任意晚的尾部全覆盖。**
 
 ## 1. 判据类的精确定义
 
@@ -19,7 +19,7 @@ $$
 $$
 $N$ 在原来的 $h\times g$ 环面上计数。各事件拉回到两轴分别取周期 lcm 的共同环面 $G_V$，Haar 均匀测度记作 $\mu$。(N) 要求对每个 $V,c,z$ 都有一个共同点避开全部事件。一个 $z_p$ 在所有行、低位和历史中不变。
 
-相对模型只把每个标号上的 $3,5$ 换成一对局部非零剩余，四类和所有 fibres、阶、terminal blocks 按同一对值取。保留真实有限域内的加法和乘法，逐颗检查行结构、零线、L3、L4、SC 和 trace 的适用性。另保留哪些全局信息见 §§3.4、3.7。原生问题还指定了在**每个**素域用同一对小整数 $3,5$。反例不满足这条，因而结论是相对障碍。
+相对模型只把每个标号上的 $3,5$ 换成一对局部非零剩余，四类和所有 fibres、阶、terminal blocks 按同一对值取。保留真实有限域内的加法和乘法，逐颗检查行结构、零线、L3、L4、SC 和 trace 的适用性。另保留哪些全局信息见 §§3.4、3.7、3.9。原生问题还指定了在**每个**素域用同一对小整数 $3,5$。反例不满足这条，因而结论是相对障碍。
 
 ### 1.2 树、核和账目
 
@@ -56,11 +56,11 @@ $b_u=(\alpha_u-\delta_u)_+/(1-\delta_u)$，其余质量给好子集，内部各�
 |Z 的真正最大值|$w_p^c$ 衰减幂 $.7735$；$d=3$ 上 $D$ 的幂 $.7735$|前两量的相应幂 $.8483673350\ldots$|最大 incidence BLOCKED，同幂的 $H$ OPEN|
 |D 的 (D4)；行价|$.6282$；$.698$，两者含端点|$.7180408020\ldots$；$.7978231134\ldots$|BLOCKED，P-WALL-06–07|
 |D 的一般有效非零价|$H\le p^{.547}$ 的光滑例外倒数和有限，另有非零最大值二择一|细窗对应倒数和幂趋近 $.6967346701\ldots$|倒数和 BLOCKED，更强的逐窗幂 OPEN|
-|F、A 守恒价|随对应原价|随对应原价|BLOCKED，P-WALL-11|
+|F、A 守恒价|随对应原价|随对应原价|BLOCKED，P-WALL-11。改变读序可以增加可见的交叠信息，见 P-WALL-71–72|
 |U、逐点去重、实核变序|原相加式 NOT BLOCKED，统一二阶预算仍需共同测度下的最大 incidence|二阶相应幂 $.8483673350\ldots$，正部 $.6967346701\ldots$|P-WALL-11–12、17、37。原生 $H$ 超半密度一 OPEN|
 |(N)|共同测度下同时约束一切投影；原生 $H$ 超半密度一 OPEN|共同测度最大 incidence 幂 $.6967346701\ldots$|B(2) 成立。相对模型中 $\operatorname{req}_1=1/2$。正比例 $\operatorname{req}$ 对 (N)、提前报坏树与 $C_{\rm first}$ 均 $\le3/4$，对 (X1) 正部重复计费 $\le7/9$|
 
-表内 $w,D,\nu$ 的幂都按各自对象读，不能直接填到 $H$ 栏。「NOT BLOCKED」只指已反驳相加下界。原生正部或二阶的完整无条件充分性均未由此通过。
+表内 $w,D,\nu$ 的幂都按各自对象读，不能直接填到 $H$ 栏。「NOT BLOCKED」只指已反驳相加下界。原生正部或二阶的完整无条件充分性均未由此通过。后两行的模型上界在加入原生的**全部单方向准确阶大小界**后仍成立，见 [BRIDGE](BRIDGE.md)。
 
 ## 3. 主要证明
 
@@ -166,7 +166,11 @@ $$
 
 关键是先把**所有候补**的用量计入。对本原方向 $W$、奇 $e$ 和 $r=e,2e$，写 $T=\|W\|_\infty\varphi(e)$。两表的候补总对数用量 $A_*$ 同时至多 $T^{o(1)}$ 和 $T/8$。真实前缀已用 $T/8$ 的方向，候补必须避开。若原生整表在某个符号已用 $T/4$ 且 $A_*>0$，就从原生贡献者里由大到小释放至少 $A_*$。其它关系由 (LQ3) 直接有余量。若释放到 $Z$ 以下，真实 $Z$ 前缀已用至少 $T/8$。用行列式间距分别作一次、二次计数，这种方向数乘 $e$ 至多 $Z^{8/9+o(1)}$，因此全体替换仍是稀疏的。
 
-本版正表的核预算只覆盖替换集合和原生 $p\le10^9$。另一版对**任意充分晚的整个尾部**给相反的 (N)，放弃与原生的稀疏差异。都未声称满足真整除或多方向的共同 gcd 检验。
+**保留原生密度的版本**中，正表的核预算仍只覆盖替换集合和原生 $p\le10^9$。这已足够给 B(2) 的负表。**要让正表在全体标号上都能避开**，另用 [SCREEN](SCREEN.md) 和 [BRIDGE](BRIDGE.md)，此时放弃与原生之间的稀疏差异。两表彼此仍只差 $Z^{1/2+o(1)}$ 颗。§3.6 的高阶二阶对、§3.5 的低指数正部对都可分别这样加强。
+
+具体地，在原生 $10^9$ 前缀与上述构造能够安全开始的截点 $P$ 之间，让一条轴取满奇阶，另一条轴按独立斜率赋值。记 $\lambda=\max(i_++3j_+/2,i_-+3j_-/2),\ T_e=\lambda\varphi(e)$。六边形的行列式间距给出前缀中已用 $3T_e/4$ 的本原方向数界，再把任意奇周期的素因子依次压到最小的若干个奇素数。穷举 59189 个压缩周期，需排除的斜率占比至多 $.645295836$。将 $T_e<2000(n/(5\cdot10^8))^{2/5}$ 的关系一并排除，仍有四分之一以上可选。独立抽取时，对全部方向、全部准确阶求失败概率和，能使这个中段的所有用量均不超过 $T_e/4$。晚窗则用 (O1) 取一致的小尾部，未出现新增量的关系完全依靠旧前缀的真整除。正表的费用另由 $H=D=n$ 落在 (X2) 每个周期恰有的一份参照内，从而接上全部面板。
+
+两个版本都没有要求模型满足原生整数的真整除或多方向的共同 gcd 检验。
 
 ### 3.8 一条真实方向和一张完整覆盖之间还差什么
 
@@ -183,6 +187,14 @@ $k=1$ 时右边取 $r$。左边是每颗至多接 $k$ 行时最少要丢弃的�
 **短关系半径的临界主幂。** 设最短非零关系 $e_p(i,j)=1$ 的无穷范数为 $\lambda_p$。等阶 $h=g=D_p=X^{1/2+o(1)}$ 时，如果零线都满足 $\lambda_p>R$，则它们错过半径 $R$ 内全部本原方向的单位倍数。取这些方向和标量均匀分布，行列式间距给单点概率 $\ll1/(R^2\varphi(D_p))$，先取 $2R^2<\min D_p$。因此全盖的单点数至少 $R^2 X^{1/2-o(1)}$。另一方面 (LQ1) 蕴涵 rank 2 高度，整批总人数至多 $X^{3/4+o(1)}$，所以 $R\le X^{1/8+o(1)}$。不等阶和真实多点公式见 [RADIUS (SR1)](RADIUS.md)。
 
 [RADIAL_COVER](RADIAL_COVER.md)、[TRADEOFF](TRADEOFF.md) 同时达到这两个主幂。任意 $0\le t\le1/8$，最短关系逐颗 $\ge X^{t-o(1)}$，用 $X^{1/2+2t+o(1)}$ 颗即可任意晚地全盖，仍有全表 (LQ1)。真实前缀可任给，至 $Z$ 的改动数例如可压到 $Z\exp(-\sqrt{\log Z})$。$1/8$ 只限零线加单点的请求方式。全体非零目标可能有许多点，不能照搬这个临界值。
+
+### 3.9 为什么一种读序会看不到，而换个顺序就能看到
+
+这里给每个标号的查询是指定 $a\bmod d,\ b\bmod e$ 的每一格上**全部** targets 的单颗计数，$d\mid h,\ e\mid g$。每个输入实际仍只选一份固定 targets。[RECOVERY](RECOVERY.md) 证明查询能唯一恢复局部输出函数，当且仅当两轴上各次查询模数的 lcm 分别为 $h,g$。例如对第一轴，在素域里取 $m=h/d$ 次矩，只留下 $u^{m(2a+c_1)}$ 和可能的一项第二轴常值。按三个连续的低位作差相除，恢复 $u^{2m}$ 和 $u^{c_1m}$，再对各次的 $m$ 作 Bézout 合并。若缺一位，则可对相应轴做一次单位幂置换，所有已给的格完全不动。
+
+[ORDER_BLIND](ORDER_BLIND.md) 证明这个缺口足以让 (N) 真值改变。先固定负表、覆盖面板和目标，再让观察者任意选择每颗缺哪一轴的哪一位。正表只在缺位处改动，使改后同一素数位上的零线取共同斜率。可先按该位报告，实核二阶的代价是 $\sum_{l>X^u}O(l^{-2})$。非零目标另按逐颗上界付。仍能容许 (RQ4) 那么多标号直接查明全部输出。对整表同时保留 (FQ4) 时用 (RQ7) 给全部回答一致的尾部上界。对任意一份固定的逐位或逐素数块读序，选每颗的最后一位作为缺位，该子面板本身可只用末轮真实并集。
+
+所以单序的全部单颗条件计数仍不足，哪怕是看完覆盖表才选的一份顺序。对这些有限面板，要求总是正确的逐颗答询判定必须把 $X^{1/2+o(1)}$ 量级的标号查完整。反过来，两轴都非平凡时，先第一轴与先第二轴的两套条件直方图合起来就能恢复所有输出。自适应树的两个分支可以给出这两套资料。**可变序能多看到交叠，仍不能增加一路的支撑位数。** 这是模型里的信息下界，不是对计算时间或已知原生底数的限制。
 
 ## 4. 数值与重放命令
 
@@ -204,7 +216,7 @@ for name in macro_sieve band native_gap majority endpoints critical ratio_classe
 do
     python3 -I -B -S "code/$name.py"
 done
-for name in cover model_bounds global_pair supply select_cover background twin_panel twin_directions multiple reserve high_order scaled_pool last_axis signed_height repair paired radius thin_sample
+for name in cover model_bounds global_pair supply select_cover background twin_panel twin_directions multiple reserve high_order scaled_pool last_axis signed_height repair paired radius thin_sample trace_recover order_blind bridge
 do
     python3 -I -B -S "code/$name.py"
 done
@@ -223,6 +235,8 @@ done
 |提前报坏|96 棵树，16872 个未报坏父节点。另有九个及四个近等份的真实标号各 48 颗。|[EARLY §3](EARLY.md)、[THREEQUARTERS §4](THREEQUARTERS.md)|
 |首次实际命中|153710 格与 4104 个加权分布。411928 组完整目标与配置，另有 298116 个低位状态。32 棵树中 2 棵首次费用严格小于重复费用。|[RATIO §3](RATIO.md)、[PREFIX §3](PREFIX.md)、[FIRST §4](FIRST.md)|
 |符号与高度|9216 次非本原分解。另用 404 颗素数每阶段核对 6720 条不等式，加入 6079 后，释放 3631 仍超支，再释放 1879 后全部通过。|[HEADROOM §3](HEADROOM.md)、[REPAIR §4](REPAIR.md)|
+|准确高度的完整正反表|重取 25424041 颗原生标号的联合阶，125000 个奇阶，59189 个压缩周期；另核 513623 个小范围有序对。|[SCREEN §§3–4](SCREEN.md)、[BRIDGE §6](BRIDGE.md)|
+|何时能从计数恢复函数|612 份原生条件直方图，恢复 85800 格。另在 768 颗的小面板上，存在覆盖的断定恰需完整查明 256 颗。|[RECOVERY §3](RECOVERY.md)、[ORDER_BLIND §6](ORDER_BLIND.md)|
 |共同素因子|1850 个斜率有 274 对行和真实见证，其中 264 对周期严格下降。模 33 核验 54 种分配。|[PAIRED §4](PAIRED.md)|
 |最短关系|原生 85488 个纤维。模型 $257^2$ 格用 242 条零线和 4096 个点达到 (SR4)。另核 1888 项高度关系的小标号抽样。|[RADIUS §3](RADIUS.md)、[TRADEOFF §4](TRADEOFF.md)|
 |原生增量与端点|预筛取整 1718 步。六个窄段的最大一组 10270 颗光滑素数。16 颗 601 位二进制素数逐个除数核对。|[DIVISOR_INTERVAL §6](DIVISOR_INTERVAL.md)、[MAJORITY §6](MAJORITY.md)、[ENDPOINTS §4](ENDPOINTS.md)|
@@ -248,7 +262,7 @@ python3 -I -B -S code/twin_replay.py check
 ## 6. 人工最该先查的三处
 
 1. [RESERVE §§2–3](RESERVE.md) 与 [SCALED §§2–3](SCALED.md) 对任意临时子集的一致性，尤其分固定进程后的小导子、主项 $1/\varphi(4B)$ 和标记稀薄度的极限顺序。
-2. [LAST §§3–5](LAST.md) 从每点成功概率到一张固定表，再到去重指派、(B14) 和正面的同历史并集费用。可先用 [MODEL §§3–5](MODEL.md) 核查不依赖这条新供给的 B(2) 版本。
+2. [LAST §§3–5](LAST.md) 从每点成功概率到一张固定表，再到去重指派、(B14) 和同历史费用。若检查全表 (FQ4)，接着看 [SCREEN §2](SCREEN.md) 的两矩常数和 [BRIDGE §5](BRIDGE.md) 的三段拼接。较短的 B(2) 证明可先读 [MODEL §§3–5](MODEL.md)。
 3. [REFLECTION §§3–5](REFLECTION.md) 和 [HALVES §§4–6](HALVES.md) 的绝对值位置、条件化 Fourier 界与双式筛中的单次 $d/\varphi(d)$。这是加强 req 数字的独立依赖，B(2) 的基础版不需要它。
 
 ## 7. 唯一最好的下一步
@@ -257,20 +271,20 @@ python3 -I -B -S code/twin_replay.py check
 
 ```text
 === RESULT CARD ===
-Claim ID: P-WALL-68
-Lane / sub-task / target: A / (N) / 短关系与高度的同时实现 / P196 与 (N)
-Headline (one sentence): 1/8 的半径与 3/4 的行数在主幂上同时能达，精确单方向高度和原生逐颗密度都可保留。
+Claim ID: P-WALL-72
+Lane / sub-task / target: A / (i)(v)(N) / 任意一份读序与按需答询 / P196 与 (N)
+Headline (one sentence): 先给同一张覆盖表，每颗事后任意保留一个未读位置，仍可用同一份查询记录得到能避开的整表。
 Claim type: NEGATIVE STRUCTURAL
 Polarity: NEGATIVE
-Exact statement(s): 给 t∈[0,1/8] 及趋零的非增 b(Z)=Z^(−o(1))。可在原生前缀后改动到 Z ≤Z b(Z) 颗，保留全表 (LQ1)。任意晚有原 S 内面板，每颗 h=g=D=X^(.5+o(1))>√p，最短关系 ≥X^(t−o(1))，用 X^(.5+2t+o(1)) 个单点及零线以 c=01 全盖。t≤1/12 时第二表在指定部分实核二阶 <.955。
-Hypotheses / conditions (verbatim): 局部底数，起点未有效化，b 先给，负面每颗一个固定 target。正面只用替换集合与 p≤10^9 真前缀，对每份固定 targets 和四类。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-62–67，P195。
-Proof location (section numbers of this report): TRADEOFF.md §§1–4。
-Most fragile step: 小标号一次共同选取，通过概率与全部关系求和。大标号每项分开，按 T⁴<p 反求关系数；先计所有候补的加入预算。
-Numerical checks done (what, code location, result): code/thin_sample.py 在 1888 条关系上验证两类贡献者与 3192 种小标号选取。code/radius.py 验 12 档幂和 4338 颗整表。
-What this does NOT show: 1/8 是零线加单点、两阶相同近根号的主幂，不是一般多点纤维的极限。不保留整除。
-Inputs still missing for the target: 需要多方向的原生支持或约束指定目标在各投影上的共同作用。
+Exact statement(s): 存在 S 内 X^(.5+o(1)) 颗的全盖面板。完整查明不超过 X^(.5+4δ) 颗（δ 逐窗取 v/120）时，任给其余各颗缺任一位的查询，另有 (N) 真表保持全部回答、短方向同阶与整表 (FQ4)。总是正确的逐颗答询判定在这些面板需完整查明 X^(.5+o(1)) 量级的标签。
+Hypotheses / conditions (verbatim): 局部底数。查询给各模数格内所有 targets 的单颗计数，完整查明按 (RQ1)。正面全部有限输入和固定 targets，负面 c=01。整表可提前报零；指定单序的 U 本身按真实并集。存在性起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-56–58、63、69–71。
+Proof location (section numbers of this report): ORDER_BLIND.md §§1–6。
+Most fragile step: 每颗变动的素数和轴都可不同。所有回答共用预先选定的中段，(RQ7) 必须对它们一致。完整查明的行按实际单颗上界另算。
+Numerical checks done (what, code location, result): code/order_blind.py 试 6 种改变位置、2640 次积幂与 560 次条件检查。另验 768 颗全盖 66049 格；有限负表存在覆盖的确定性断定恰需完整查明 256 颗。
+What this does NOT show: 未给有误差随机算法或运算时间下界。不将整棵自适应树的资料当作一份固定序。
+Inputs still missing for the target: 原生算术能否以共同支持排除模型的交叠安排仍开。
 Suggested target status: DONE
-Proposed next sub-task (at most 3 lines): 把单点计算同多点原生 incidence 的差距列入报告。
+Proposed next sub-task (at most 3 lines): 归入读序分类，并区分整表早报与局部原并集。
 === END CARD ===
 ```
