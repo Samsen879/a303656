@@ -379,3 +379,21 @@ Inputs still missing for the target: 其它短轴和桥段。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 对 (85) 的剩余高 d 行区分其两轴共享的因子。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-22
+Lane / sub-task / target: A / 原 (12) 的格内异点对 / N-COND
+Headline (one sentence): 把固定长比转成同一目标的陪集对，按交群大小限制重复度，得到 (95)–(97)。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): TWO_RATIOS §1 对素域上非零目标、d|r 的投影证明 (95)。在 X<p≤2X、C<Q、B<Q√(AX) 与 Q≥1 下，A R_p(d)/d≤100 Q²(1+W)，W 如 (97)。
+Hypotheses / conditions (verbatim): 固定非零目标，两轴为固定 parity 下完整的乘法陪集，给定两轴模 d 余数后仍按 Haar 计未读位置。无 GRH 输入。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-20 §2 的代数部分，746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P225 (C1)、P226、P337 (I8)。
+Proof location (section numbers of this report): TWO_RATIOS.md §§1–1.3。
+Most fragile step: 固定 λ 后两项能恢复 w 及 w'，不同 λ 对应的陪集对可能重复，必须分层计。短轴读完不消去自项。
+Numerical checks done (what, code location, result): code/longratio.py，3351 个实际投影，28 个合成陪集族，88 个重复层全部通过。
+What this does NOT show: 不适用于零目标，不是整面第一矩的同等节省。
+Inputs still missing for the target: 在 (C4) 的实际行内与分裂误差匹配。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用 (97) 同时限制 q、d 和 A，在 3/13 的左侧排除全部未付行。
+=== END CARD ===
