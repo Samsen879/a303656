@@ -819,3 +819,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 放回近满阶背景，检查逐颗超半的完整正反模型和加法账。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-42
+Lane / sub-task / target: A / 逐颗超半的完整同阶两表 / P196 与 (N)
+Headline (one sentence): 每个固定方向最终逐颗超半、每个小于 1 的阶指数都密度一、所有已得光滑窗放宽总量测试都通过，(N) 仍可有相反真值。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 第一对 H± 满足 (K16)、(O1)、所有 β>.302 的 (W0)、(Z1) 放宽尾任意小，一面实核二阶 <.955，一面任意晚覆盖且 (U7) ≥X^.016。第二对 H′± 以 (K17) 逐颗保护替代 (K16)，保留 (L6) 和 (L7) 的相对 req₁ 等式，一面正部 <.965、一面覆盖。两对各自逐颗同 h,g、点数和 trace，差异 ≤2Z^.651。
+Hypotheses / conditions (verbatim): HIGHORDER §8 的全部真实惰性素数上的局部底数模型，二进选窗、B₀,B₁ 逐窗增长。每种正表对全部有限面板、所有固定目标。起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-24、29–30、32–33、37、40–41；EXCESS、GROWTH 见 P-WALL-29。
+Proof location (section numbers of this report): HIGHORDER.md §8。
+Most fragile step: 先固定每窗的稀薄度再选起点。第二对用正部并保留同一历史，一般不声称全体二阶界或 (W0)。
+Numerical checks done (what, code location, result): code/high_order.py 重放单窗并用分数核两项预算；背景前缀收据 P30，近根号插入 P32–33。
+What this does NOT show: 不证明原生阶逐颗越过平方根，也不以改变过的两表决定原生 (N)。
+Inputs still missing for the target: 要判定原生结论仍需真实跨标签兼容性。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 区分子面板障碍和正比例整窗本身的约束。
+=== END CARD ===
+```

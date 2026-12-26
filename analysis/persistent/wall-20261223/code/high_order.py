@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Replay from wall-20261223: python3 -I -B -S code/high_order.py"""
-from collections import Counter, defaultdict
+from collections import Counter
+from fractions import Fraction as F
 from itertools import product
 from math import gcd, prod
 from pathlib import Path
@@ -29,7 +30,12 @@ def exponents():
     assert 651 < 700-4
     assert 3*651 < 2000 and 2*(651-500) < 303
     assert 2*651-1000 < 304
-    print("powers OK")
+    # K16: geometric sum of counts and of insertion norm bounds.
+    assert 4**651 > 2**1000
+    assert F(9761,10000)+F(2,10**5) < F(977,1000)
+    assert F(977,1000)**2 < F(955,1000)
+    assert F(955,1000)/F(99,100)+2*500**6*F(1,10**5)**7 < F(965,1000)
+    print("powers and norm budgets OK")
 
 
 def prim(B):
