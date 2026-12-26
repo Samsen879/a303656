@@ -1333,3 +1333,21 @@ Inputs still missing for the target: (249) 的一整行或对应 (251) 的第一
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 核查有限截断和各 top 组的真偏差，用完整前缀重算余量。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-75
+Lane / sub-task / target: A / 从原 GRH 传递到混合方向 / N-COND
+Headline (one sentence): 任意奇次混合幂系统的零点条件可由原假设传递，指定方向有显式双侧主项和误差。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): SUBFIELD (253)–(256)，含三角形窗。正奇 m、t|m，任意 W≤(Z/t)² 和循环 L，主项按 φ(|L|)/t² 分配。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 对每个 m,t 只用 (m,u,u)、u|t 的相应一族或两族。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P26 (L1)、P98 (Z1)–(Z2)、P205 (F1)–(F3)，P-GRH-03、08、38、51。
+Proof location (section numbers of this report): SUBFIELD.md §§1–4。
+Most fragile step: (254) 在坏素数删项后要比较带内零点重数，双重归纳靠指数严格下降或同指数时群阶严格上升。
+Numerical checks done (what, code location, result): code/subfield.py，571 子群，572900 次局部系数，106 格整数迹判别式，10164 个小窗，7278 项方向反演。
+What this does NOT show: 指定投影不能恢复完整的共同指标或同轮广义二阶矩。
+Inputs still missing for the target: 跨很多模数的同轮质量控制。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 保留真实方向和全部无粗因子的幂检验，检验该方法是否仍有障碍。
+=== END CARD ===
