@@ -919,3 +919,23 @@ Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 从 (Y7) 建立正比例 req 的相对上界。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-47
+Lane / sub-task / target: A / 对原 S 的正比例 req 上界 / P196 与 (N)
+Headline (one sentence): 在同阶正反模型中，正表实核正部可付且原 S 上 H 的每个高于 7/9 的指数只有密度零，两表仍有相反的 (N)。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 在 P42 第二对保留的约束下另有两表 W± 满足 (Y9)。W+ 真实 (X1) 正部 <.965，W− 任意晚固定覆盖。相对模型中 (N) 和该正部预算的 req≤7/9，req₁=1/2。两表各自保留 (K17) 及 (L6)，D=p^(1−o(1)) 除 O(Z^.651) 颗，所有方向准确阶满足 (O1)。
+Hypotheses / conditions (verbatim): WHOLE §§1–2 的完整局部底数表，真实前缀至 10^9。正表任意固定 parity 和 targets。上界要求模型类含正表，req₁ 下界还用分布基线。起点未有效化，费用常数有效。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P195；P-WALL-24、29–33、41–42、45–46。
+Proof location (section numbers of this report): WHOLE.md §§1–4。
+Most fragile step: C′ 与 e 的 gcd 在分组内固定；正部划分须按二进窗共同分摊，在同一历史上调用费用。
+Numerical checks done (what, code location, result): code/whole.py 验 5528 颗标号的方向与分组，18522 个分摊，P46 另验缩尺 (Y7)。
+What this does NOT show: 未给出固定 3,5 的 H 上界、(N) 或 T。未断言该正表的实际二阶必小。
+Inputs still missing for the target: 欲进一步分离正比例要求，需要减少共用因子在次大素数处造成的条件损失。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 检验提前启动与 1/4 的两组缺额。
+=== END CARD ===
+```
