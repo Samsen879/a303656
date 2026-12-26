@@ -1099,3 +1099,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 在 B(2) 中核对覆盖是否过度依赖改动处的联合阶或标号稀疏性。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-56
+Lane / sub-task / target: A / 真实标号与增长的方向方框 / P196 与 (N)
+Headline (one sentence): 原 S 可为任意固定小宽度的因子池供给近半模数，标号的原生阶可同时保护增长的方向方框。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): SCALED §1 的两种备选计数对所有 E 一致，D 满足 (B10)–(B11)，实际标号原先满足该节第 3 条。另有 (Q1) 下的 (B12) 及在 (GQ1) 同时保护所有非零模长≤p^.0001 的方向。
+Hypotheses / conditions (verbatim): 固定 0<v≤.001 和 B₀≥5，u=v/12、δ=v/120。选位和 (GQ1) 的起点未有效化。(B12) 使用 (Q1)，常数有效。无 targets。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P193–195；P-WALL-15、31、35、40、52–53。
+Proof location (section numbers of this report): SCALED.md §§1–4。
+Most fragile step: 对每个 E 的不同 L 只使用全区间 q 的字符抵消。十二次权必须在每个 R 非负；对所有方向只付一次存在除数的例外。
+Numerical checks done (what, code location, result): code/scaled_pool.py 的 16 素数精确展开、501 个二项式和、500 个截点。2^22 原生样本 1811 颗通过方向过滤，2048 个 E 在两种缩尺上限分别最少 0、10 个候选。
+What this does NOT show: 没有保证任一原生 D 恰好为候选 D，也未给固定 K√X 上限的供给。
+Inputs still missing for the target: 需解决同阶两表的 top 位保留和所有点的固定指派。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 将可识别的斜率原值保留，只有其它斜率转向。
+=== END CARD ===
+```
