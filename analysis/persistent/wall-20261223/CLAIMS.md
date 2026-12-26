@@ -1319,3 +1319,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 放宽 P57 补点用量并把最短关系下界移到固定幂。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-67
+Lane / sub-task / target: A / 最短关系 / 单窗实现 / P196 与 (N)
+Headline (one sentence): 把每颗最短关系的下限提至任意固定 ρ<1/8，零线加单点的全盖人数逼近 P66 下界。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 取 0≤ρ<1/8，0<v≤(1/8−ρ)/100。充分大的 S(X,1) 内有两表满足 (B15)、(SR5)、(SR7)。第一表 c=01、固定 targets、最少 X^(2.5v) 重覆盖，行数 ≤X^(.5+2ρ+25v)，零线 λ≥X^(ρ+6.8v)，补点 λ≥X^(.25−2v)。ρ<1/12 且 v≤(1/12−ρ)/100 时第二表所有固定 targets 实核二阶 ≤X^(−.03v)。
+Hypotheses / conditions (verbatim): 真素域，局部替代底数；整数 B₀≥5。第一表每补点只用一个点。费用对所有有限子面板和所有 parity；起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-41、56–57、65–66。
+Proof location (section numbers of this report): RADIAL_COVER.md §§1–3。
+Most fragile step: 三条零线重合只用 N⁰_D，不得用全部候补人数。选补点时见证下限与事后新底数的最短关系下限不同。
+Numerical checks done (what, code location, result): code/radius.py 两组共 12 种分数精度核对幂余量；D=257 小表核对单点实现；code/last_axis.py 低位和原核核验。
+What this does NOT show: 临界 1/8 处一般不保证第二表通过。单窗尚非含原生标号的全表高度检验。
+Inputs still missing for the target: 合成达到 1/8 极限的整表并保护原生分布。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 按 T 的次幂相对余量回收原生高度。
+=== END CARD ===
+```
