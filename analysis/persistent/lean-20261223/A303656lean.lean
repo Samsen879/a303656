@@ -128,3 +128,6 @@ public import A303656lean.PersistenceExample
 public import A303656lean.Periodic
 public import A303656lean.Weight
 public import A303656lean.WeightExample
+public import A303656lean.Threshold
+public import A303656lean.Transfer
+public import A303656lean.TransferExample

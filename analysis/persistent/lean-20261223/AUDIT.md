@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 209 个主定理条目，连同实例共检查 299 个不同声明。
+共 217 个主定理条目，连同实例共检查 310 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -3195,6 +3195,134 @@ AC.Small.closed_three : AC.Limit.empirical (fun n => AC.Small.oneModThree ↑n) 
 模 3 的余数 1 指示函数在 X=2 时的平均是 1/2，X 趋于无穷时是 1/3。
 
 共用前文实例 `AC.Small.closed_three`。
+
+## F8 · `AC.Limit.small_frequency`
+
+```text
+#print axioms AC.Limit.small_frequency
+'AC.Limit.small_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 的真实权重在最小值 7π/15 上有四个余类，质量 1/30。只在这四类把权重置零，以 7π/30 为阈值，定模均方误差为 (7π/15)²/30，I4a_fixed 给出 2/15，上极限实际为 1/30。
+
+[`AC.Small.small120`](A303656lean/TransferExample.lean#L28)
+
+```text
+AC.Small.small120 : AC.Limit.H.real (AC.Limit.small 120 AC.Small.low) = 1 / 30 ∧
+  AC.Limit.small 120 (AC.Small.low / 2) = ∅
+#print axioms AC.Small.small120
+'AC.Small.small120' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[`AC.Small.mask_error`](A303656lean/TransferExample.lean#L66)
+
+```text
+AC.Small.mask_error : Filter.Tendsto (AC.Limit.empirical (AC.Limit.errorAt AC.Small.masked 120)) Filter.atTop
+  (nhds (AC.Small.low ^ 2 * (1 / 30)))
+#print axioms AC.Small.mask_error
+'AC.Small.mask_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[`AC.Small.mask_test`](A303656lean/TransferExample.lean#L78)
+
+```text
+AC.Small.mask_test : Filter.limsup (AC.Limit.windowOn AC.Small.minimal) Filter.atTop = 1 / 30 ∧
+  Filter.limsup (AC.Limit.windowOn AC.Small.minimal) Filter.atTop ≤ 2 / 15 ∧
+    (MeasureTheory.eLpNorm (AC.Limit.finite 120) 2 AC.Limit.H).toReal ^ 2 = Real.pi ^ 2 * (107 / 96)
+#print axioms AC.Small.mask_test
+'AC.Small.mask_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Limit.I4a_fixed`
+
+```text
+#print axioms AC.Limit.I4a_fixed
+'AC.Limit.I4a_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 的真实权重在最小值 7π/15 上有四个余类，质量 1/30。只在这四类把权重置零，以 7π/30 为阈值，定模均方误差为 (7π/15)²/30，I4a_fixed 给出 2/15，上极限实际为 1/30。
+
+共用前文实例 `AC.Small.small120`。
+
+共用前文实例 `AC.Small.mask_error`。
+
+共用前文实例 `AC.Small.mask_test`。
+
+## F8 · `AC.Limit.I4a`
+
+```text
+#print axioms AC.Limit.I4a
+'AC.Limit.I4a' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 的真实权重在最小值 7π/15 上有四个余类，质量 1/30。只在这四类把权重置零，以 7π/30 为阈值，定模均方误差为 (7π/15)²/30，I4a_fixed 给出 2/15，上极限实际为 1/30。此例不声称原始 W 的 (I.3)。
+
+共用前文实例 `AC.Small.mask_test`。
+
+共用前文实例 `AC.Small.W_values`。
+
+## F8 · `AC.Limit.integral_sq`
+
+```text
+#print axioms AC.Limit.integral_sq
+'AC.Limit.integral_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+实际 f₁₂₀ 的范数平方为 π²·107/96。
+
+共用前文实例 `AC.Small.mask_test`。
+
+## F8 · `AC.Limit.energy_zero`
+
+```text
+#print axioms AC.Limit.energy_zero
+'AC.Limit.energy_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+检验真实模 120 的 L² 范数、最小值集和非零定模误差模型。全称收敛和原始 W 的 I3 未作为已证实例。
+
+共用前文实例 `AC.Small.profinite120`。
+
+共用前文实例 `AC.Small.mask_test`。
+
+## F8 · `AC.Limit.tail_mass`
+
+```text
+#print axioms AC.Limit.tail_mass
+'AC.Limit.tail_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+检验真实模 120 的 L² 范数、最小值集和非零定模误差模型。全称收敛和原始 W 的 I3 未作为已证实例。
+
+共用前文实例 `AC.Small.profinite120`。
+
+共用前文实例 `AC.Small.mask_test`。
+
+## F8 · `AC.Limit.V_of_I3`
+
+```text
+#print axioms AC.Limit.V_of_I3
+'AC.Limit.V_of_I3' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+检验真实模 120 的 L² 范数、最小值集和非零定模误差模型。全称收敛和原始 W 的 I3 未作为已证实例。
+
+共用前文实例 `AC.Small.profinite120`。
+
+共用前文实例 `AC.Small.mask_test`。
+
+## F8 · `AC.Limit.chain_I3`
+
+```text
+#print axioms AC.Limit.chain_I3
+'AC.Limit.chain_I3' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+检验真实模 120 的 L² 范数、最小值集和非零定模误差模型。全称收敛和原始 W 的 I3 未作为已证实例。
+
+共用前文实例 `AC.Small.profinite120`。
+
+共用前文实例 `AC.Small.mask_test`。
 
 ## F4 · fibrekit 逐项核对
 

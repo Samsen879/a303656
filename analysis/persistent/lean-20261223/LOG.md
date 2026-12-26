@@ -308,3 +308,12 @@
 - 12-26 16:58:30　Lean 单文件核验 `WeightExample.lean` 通过。
 - 16:59　Threshold 单文件预检退出码 0。
 - 16:59　F8 验证完整指数域、所有有符号有序平方对、W 的支持和闭区间平均。lake build 6659 jobs，209 个条目、299 个声明。
+- 12-26 17:00:01　Lean 单文件核验 `Threshold.lean` 通过。
+- 17:00　Transfer 单文件预检退出码 0。
+- 12-26 17:01:09　Lean 单文件核验 `Transfer.lean` 通过。
+- 12-26 17:01:28　Lean 单文件核验 `Threshold.lean` 通过。
+- 12-26 17:02:06　Lean 单文件核验 `TransferExample.lean` 未通过（1 处），L36:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 17:02:15　Lean 单文件核验 `TransferExample.lean` 未通过（1 处），L36:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 17:02:24　Lean 单文件核验 `TransferExample.lean` 通过。
+- 17:04　BetaCRT 单文件预检退出码 0。
+- 17:04　F8 以 I3 与 Convergence 推出 V，及假定 A2、I3、(N) 的合成。217 个条目，310 个声明通过。定模实例得到实际频率 1/30，界 2/15。

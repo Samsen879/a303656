@@ -2689,5 +2689,114 @@
       "Small.closed_three"
     ],
     "test": "模 3 的余数 1 指示函数在 X=2 时的平均是 1/2，X 趋于无穷时是 1/3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.small_frequency",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "固定阈值集合的 Haar 质量等于闭区间频率的极限。等价于将有限商等分布用于一个指标函数。[原文 PDF 第 30 页 L46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)",
+    "examples": [
+      "Small.small120",
+      "Small.mask_error",
+      "Small.mask_test"
+    ],
+    "test": "模 120 的真实权重在最小值 7π/15 上有四个余类，质量 1/30。只在这四类把权重置零，以 7π/30 为阈值，定模均方误差为 (7π/15)²/30，I4a_fixed 给出 2/15，上极限实际为 1/30。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.I4a_fixed",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L36–40（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 式 (I.4a) 原式为 limsup X⁻¹#{n∈I_X : R(n)=0} ≤ H{f_q≤τ}+(C−‖f_q‖₂²)/τ²。定模版本，对任意 S、权重 u 与该模数下的均方误差极限 E，假设 u 在 S 上为零。与数值例子共用同一证明。",
+    "examples": [
+      "Small.small120",
+      "Small.mask_error",
+      "Small.mask_test"
+    ],
+    "test": "模 120 的真实权重在最小值 7π/15 上有四个余类，质量 1/30。只在这四类把权重置零，以 7π/30 为阈值，定模均方误差为 (7π/15)²/30，I4a_fixed 给出 2/15，上极限实际为 1/30。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.I4a",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L36–40（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 式 (I.4a) 原式为 limsup X⁻¹#{n∈I_X : R(n)=0} ≤ H{f_q≤τ}+(C−‖f_q‖₂²)/τ²。[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.3) 原式为 lim_X ‖W−f_q‖²₂,ₓ = ‖F−f_q‖²_{L²(H)} = ‖F‖²₂−‖f_q‖²₂。条件式，以 (I.3) 第一等式为显式假设。分子保留 ‖F−f_q‖² 而非平方差，尚未使用投影正交。考察的权重与例外集均为原问题的实际定义。",
+    "examples": [
+      "Small.mask_test",
+      "Small.W_values"
+    ],
+    "test": "模 120 的真实权重在最小值 7π/15 上有四个余类，质量 1/30。只在这四类把权重置零，以 7π/30 为阈值，定模均方误差为 (7π/15)²/30，I4a_fixed 给出 2/15，上极限实际为 1/30。此例不声称原始 W 的 (I.3)。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.integral_sq",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.3) 原式为 lim_X ‖W−f_q‖²₂,ₓ = ‖F−f_q‖²_{L²(H)} = ‖F‖²₂−‖f_q‖²₂。L² 的实值积分与 Mathlib 的扩展非负实数范数之间的恒等式，无条件。",
+    "examples": [
+      "Small.mask_test"
+    ],
+    "test": "实际 f₁₂₀ 的范数平方为 π²·107/96。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.energy_zero",
+    "refs": [
+      "V:17-21",
+      "A2:9-9"
+    ],
+    "comparison": "[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.3) 原式为 lim_X ‖W−f_q‖²₂,ₓ = ‖F−f_q‖²_{L²(H)} = ‖F‖²₂−‖f_q‖²₂。由 Convergence 的 L² 部分推得 ‖F−f_{j!}‖² → 0。未证明该输入。",
+    "examples": [
+      "Small.profinite120",
+      "Small.mask_test"
+    ],
+    "test": "检验真实模 120 的 L² 范数、最小值集和非零定模误差模型。全称收敛和原始 W 的 I3 未作为已证实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.tail_mass",
+    "refs": [
+      "V:17-21",
+      "A2:9-9"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L46–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)按原文先固定阈值后取极限，使用单调递减的可测集合，避开阈值处有原子的歧义。足以推出零集上界，不涵盖弱收敛的其他测试函数。",
+    "examples": [
+      "Small.profinite120",
+      "Small.mask_test"
+    ],
+    "test": "检验真实模 120 的 L² 范数、最小值集和非零定模误差模型。全称收敛和原始 W 的 I3 未作为已证实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.V_of_I3",
+    "refs": [
+      "V:17-21",
+      "A2:9-9"
+    ],
+    "comparison": "[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.3) 原式为 lim_X ‖W−f_q‖²₂,ₓ = ‖F−f_q‖²_{L²(H)} = ‖F‖²₂−‖f_q‖²₂。V 的条件证明，假设 (I.3) 第一等式与 Convergence，先固定 q、τ 取 X 极限，再沿阶乘取 q 极限，最后阈值趋零。无需统一误差率。",
+    "examples": [
+      "Small.profinite120",
+      "Small.mask_test"
+    ],
+    "test": "检验真实模 120 的 L² 范数、最小值集和非零定模误差模型。全称收敛和原始 W 的 I3 未作为已证实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.chain_I3",
+    "refs": [
+      "V:17-21",
+      "A2:9-9"
+    ],
+    "comparison": "[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.3) 原式为 lim_X ‖W−f_q‖²₂,ₓ = ‖F−f_q‖²_{L²(H)} = ‖F‖²₂−‖f_q‖²₂。把 V 输入替换为 (I.3) 的第一等式和 A2 中的收敛条件，显式保留 A2 和 (N)。没有声称无条件密度零。",
+    "examples": [
+      "Small.profinite120",
+      "Small.mask_test"
+    ],
+    "test": "检验真实模 120 的 L² 范数、最小值集和非零定模误差模型。全称收敛和原始 W 的 I3 未作为已证实例。"
   }
 ]
