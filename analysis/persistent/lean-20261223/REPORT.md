@@ -1,4 +1,4 @@
-F1–F5 及 P05 的等价改写已证，P113 与后续局部链条待核验。
+F1–F5 与 P05 主归约（含正系数充分条件）已证，F6 继续核验 §4 和 P113。
 
 ## 已形式化的定理
 
@@ -28,6 +28,8 @@ F1–F5 及 P05 的等价改写已证，P113 与后续局部链条待核验。
 |`AC.E1_exact`、`AC.E1_cyclo`|ENERGY §1 L5–12 (E1)|
 |`AC.stair_square`、`AC.Energy.collapse`、`AC.Energy.signed_pair`|ENERGY §1 L22–38、§2 L63–80|
 |`AC.Energy.E2_finite`、`AC.Energy.T_iff_equal`|ENERGY (E2) L22–38、L55–82，TARGET L41–54|
+|`AC.Positive.b_pos`、`AC.Positive.cap_bound`、`AC.Positive.cap_exact`|ENERGY §3 L84–106|
+|`AC.Positive.E3_panel`、`AC.Positive.E3_equal_panel`、`AC.Positive.plus_implies_T`|ENERGY (E3) L40–55、L94–106|
 
 ## FINDINGS
 
@@ -45,4 +47,4 @@ F1–F5 及 P05 的等价改写已证，P113 与后续局部链条待核验。
 
 ## 唯一最好的下一步
 
-推导正系数的充分界 (E3)，再核验 P113 的一元整除和。
+核验 ENERGY §4 的必要条件与剩余费用接口，再完成 P113。

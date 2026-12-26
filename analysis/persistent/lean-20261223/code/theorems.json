@@ -1070,5 +1070,135 @@
       "Small.actual_tail_nonempty"
     ],
     "test": "参数化版本有已知数值的小面板实例，原截断下还直接验证惰性素数 10000019 给出的非空面板有正费用且符合 (E2)。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.b_pos",
+    "refs": [
+      "E:40-46",
+      "E:96-106"
+    ],
+    "comparison": "原式的二元 Möbius 和，实数根号。证明对全部正 d,e 成立，含未进入奇阶格求和的偶数。依赖 mixed_mult 和素数幂差分，未把正性设为输入。",
+    "examples": [
+      "Small.coeff_example"
+    ],
+    "test": "核对 b(3,3) 的角项及 b(2,1)、b(9,15)、b(37,1) 的正性。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.cap_bound",
+    "refs": [
+      "E:84-94"
+    ],
+    "comparison": "等价的逐对乘积界。core 是 I([r,s]) C*，cap 是两份单格权重乘 √(uv)/I(uv)。证明不要求同 top，可先用任意给定 k 去掉两端的 k 份。",
+    "examples": [
+      "Small.nonSquare31"
+    ],
+    "test": "p=31 时 h=15、g=3。单素数费用正且受正平方和控制。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.cap_exact",
+    "refs": [
+      "E:86-94"
+    ],
+    "comparison": "在 h=g、h′=g′ 时 core 和 cap 相等，允许两端不同阶。一般 k 的结论包含原文同 top 取值。",
+    "examples": [
+      "Small.E3_example"
+    ],
+    "test": "{7,19} 的阶为 (3,3) 与 (9,9)，同一 top 包含两个交叉方向。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.Z_zero",
+    "refs": [
+      "E:40-53"
+    ],
+    "comparison": "证明 (E3) 只须取 d,e 为 M 以内奇数，其余 Z 自动为零。S 可为 X_M 的任意子集，代入指定 top 的 row 即原文。",
+    "examples": [
+      "Small.nonSquare31"
+    ],
+    "test": "(d,e)=(2,1) 的 Z 在真实 p=31 所在截断行消失。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.E3_bound",
+    "refs": [
+      "E:40-55",
+      "E:106-106"
+    ],
+    "comparison": "(E3) 有限截断充分界，适用于任意非负实计数 c。Tplus 用显式双重约数和及平方。c 取 E1 时得到原文，对有限面板则取实际格子数。",
+    "examples": [
+      "Small.nonSquare31",
+      "Small.positive_cut_example"
+    ],
+    "test": "p=31 的非等阶实例及超过 10⁷ 的真实 p=10000019 单点下界。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.E3_panel",
+    "refs": [
+      "E:40-53",
+      "E:59-59",
+      "E:106-106"
+    ],
+    "comparison": "对任意有限 V 及足够大的 M，保留原式最大权重的 (9) 费用。通过 group_cells 和 E3_bound 化成 (E3) 上界。",
+    "examples": [
+      "Small.nonSquare31"
+    ],
+    "test": "真实不等阶面板的正费用及上界。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.E3_equal_panel",
+    "refs": [
+      "E:55-55",
+      "E:94-94"
+    ],
+    "comparison": "等价的有限面板版本。每个素数自身两阶相等，不要求不同素数之间同阶。两端逐对用 cap_exact。",
+    "examples": [
+      "Small.E3_example"
+    ],
+    "test": "{7,19} 与 L=3、M=3 的完整截断分别取 64/243 与 4/27。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.E3_mono",
+    "refs": [
+      "E:48-53"
+    ],
+    "comparison": "把极限解释为全体截断上确界的依据。对每个固定非负计数函数证明 M 递增时 Tplus 不减，包含所有 E1。",
+    "examples": [
+      "Small.E3_example"
+    ],
+    "test": "L=3 时 M 从 3 增加到 9，核对单调性及 3 处的非零值。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.plus_implies_equal",
+    "refs": [
+      "E:40-55",
+      "E:106-106"
+    ],
+    "comparison": "等价，参数化下限 L 和实数阈值 t。PlusCondition 指所有 M≥1 的上界，按原文允许上确界为无穷，逐个有限 M 推出 EqualCondition。",
+    "examples": [
+      "Small.E3_example",
+      "Small.positive_cut_example"
+    ],
+    "test": "实证非空有限截断，L=3、t=4/27 的全称估计为假。未证明开放的全称 S₊ 前提。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.plus_implies_T",
+    "refs": [
+      "E:48-55",
+      "T:41-54"
+    ],
+    "comparison": "等价的原阈值推论，11/250=44/1000。用 plus_implies_equal 和 T_iff_equal，不假设严格上确界。",
+    "examples": [
+      "Small.positive_cut_example",
+      "Small.E3_example"
+    ],
+    "test": "以 p=10000019 证原门槛以上的实际非空截断。全称输入未解，实例只验证有限归约和小门槛反例。"
   }
 ]

@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 85 个主定理条目，连同实例共检查 116 个不同声明。
+共 95 个主定理条目，连同实例共检查 130 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -1264,6 +1264,154 @@ AC.Small.actual_tail_nonempty : AC.Beyond (10 ^ 7) {AC.Small.large} ∧
 共用前文实例 `AC.Small.E2_example`。
 
 共用前文实例 `AC.Small.actual_tail_nonempty`。
+
+## F6 · `AC.Positive.b_pos`
+
+```text
+#print axioms AC.Positive.b_pos
+'AC.Positive.b_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+核对 b(3,3) 的角项及 b(2,1)、b(9,15)、b(37,1) 的正性。
+
+[`AC.Small.coeff_example`](A303656lean/PlusExample.lean#L14)
+
+```text
+AC.Small.coeff_example : AC.Positive.b 3 3 = 3 / 4 * (√3 - 1) ^ 2 + 1 / 4 ∧
+  0 < AC.Positive.b 3 3 ∧ 0 < AC.Positive.b 2 1 ∧ 0 < AC.Positive.b 9 15 ∧ 0 < AC.Positive.b 37 1
+#print axioms AC.Small.coeff_example
+'AC.Small.coeff_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Positive.cap_bound`
+
+```text
+#print axioms AC.Positive.cap_bound
+'AC.Positive.cap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=31 时 h=15、g=3。单素数费用正且受正平方和控制。
+
+[`AC.Small.nonSquare31`](A303656lean/PlusExample.lean#L35)
+
+```text
+AC.Small.nonSquare31 : AC.Small.p31.h ≠ AC.Small.p31.g ∧
+  0 < AC.tailBill {AC.Small.p31} ∧
+    AC.tailBill {AC.Small.p31} ≤ AC.Positive.Tplus 15 (AC.multiplicity {AC.Small.p31}) ∧
+      AC.Positive.Z (AC.row (AC.cells 15) 5) (AC.multiplicity {AC.Small.p31}) 5 2 1 = 0
+#print axioms AC.Small.nonSquare31
+'AC.Small.nonSquare31' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Positive.cap_exact`
+
+```text
+#print axioms AC.Positive.cap_exact
+'AC.Positive.cap_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+{7,19} 的阶为 (3,3) 与 (9,9)，同一 top 包含两个交叉方向。
+
+[`AC.Small.E3_example`](A303656lean/PlusExample.lean#L23)
+
+```text
+AC.Small.E3_example : AC.Positive.Tplus 9 (AC.multiplicity AC.Small.both) = 64 / 243 ∧
+  AC.Positive.Tplus 3 (AC.E1 3) = 4 / 27 ∧
+    AC.Positive.Tplus 3 (AC.E1 3) ≤ AC.Positive.Tplus 9 (AC.E1 3) ∧ ¬AC.Positive.PlusCondition 3 (4 / 27)
+#print axioms AC.Small.E3_example
+'AC.Small.E3_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Positive.Z_zero`
+
+```text
+#print axioms AC.Positive.Z_zero
+'AC.Positive.Z_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+(d,e)=(2,1) 的 Z 在真实 p=31 所在截断行消失。
+
+共用前文实例 `AC.Small.nonSquare31`。
+
+## F6 · `AC.Positive.E3_bound`
+
+```text
+#print axioms AC.Positive.E3_bound
+'AC.Positive.E3_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=31 的非等阶实例及超过 10⁷ 的真实 p=10000019 单点下界。
+
+共用前文实例 `AC.Small.nonSquare31`。
+
+[`AC.Small.positive_cut_example`](A303656lean/PlusExample.lean#L50)
+
+```text
+AC.Small.positive_cut_example : AC.Beyond (10 ^ 7) {AC.Small.large} ∧
+  0 < AC.tailBill {AC.Small.large} ∧
+    AC.tailBill {AC.Small.large} ≤ AC.Positive.Tplus AC.Small.large.grid.D (AC.E1 (10 ^ 7))
+#print axioms AC.Small.positive_cut_example
+'AC.Small.positive_cut_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F6 · `AC.Positive.E3_panel`
+
+```text
+#print axioms AC.Positive.E3_panel
+'AC.Positive.E3_panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实不等阶面板的正费用及上界。
+
+共用前文实例 `AC.Small.nonSquare31`。
+
+## F6 · `AC.Positive.E3_equal_panel`
+
+```text
+#print axioms AC.Positive.E3_equal_panel
+'AC.Positive.E3_equal_panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+{7,19} 与 L=3、M=3 的完整截断分别取 64/243 与 4/27。
+
+共用前文实例 `AC.Small.E3_example`。
+
+## F6 · `AC.Positive.E3_mono`
+
+```text
+#print axioms AC.Positive.E3_mono
+'AC.Positive.E3_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+L=3 时 M 从 3 增加到 9，核对单调性及 3 处的非零值。
+
+共用前文实例 `AC.Small.E3_example`。
+
+## F6 · `AC.Positive.plus_implies_equal`
+
+```text
+#print axioms AC.Positive.plus_implies_equal
+'AC.Positive.plus_implies_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+实证非空有限截断，L=3、t=4/27 的全称估计为假。未证明开放的全称 S₊ 前提。
+
+共用前文实例 `AC.Small.E3_example`。
+
+共用前文实例 `AC.Small.positive_cut_example`。
+
+## F6 · `AC.Positive.plus_implies_T`
+
+```text
+#print axioms AC.Positive.plus_implies_T
+'AC.Positive.plus_implies_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+以 p=10000019 证原门槛以上的实际非空截断。全称输入未解，实例只验证有限归约和小门槛反例。
+
+共用前文实例 `AC.Small.positive_cut_example`。
+
+共用前文实例 `AC.Small.E3_example`。
 
 ## F4 · fibrekit 逐项核对
 

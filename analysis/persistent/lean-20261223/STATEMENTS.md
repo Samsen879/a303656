@@ -3333,3 +3333,393 @@ $$
 原文等价式的直接特化。0.044=11/250 在 Lean 中精确化简。仅证两命题等价，未断言其中任一个成立。
 
 实例见 `AC.Small.E2_example`、`AC.Small.actual_tail_nonempty`。
+
+## F6 · `AC.Positive.b_pos`
+
+[`A303656lean/LocalPositive.lean` L134](A303656lean/LocalPositive.lean#L134)
+
+```lean
+theorem b_pos {d e : ℕ} (hd : 0 < d) (he : 0 < e) :
+    0 < ∑ a ∈ d.divisors, ∑ t ∈ e.divisors, mu (d/a) * mu (e/t) * (√((a*t : ℕ) : ℝ) / I (a*t))
+```
+
+```text
+@AC.Positive.b_pos : ∀ {d e : ℕ},
+  0 < d → 0 < e → 0 < ∑ a ∈ d.divisors, ∑ t ∈ e.divisors, AC.mu (d / a) * AC.mu (e / t) * (√↑(a * t) / AC.I (a * t))
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L40–46](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L40-L46)
+
+~~~~text
+**充分命题 $S_+$（UNRESOLVED）。** 定义只用两个整除参数的非负量
+$$
+ \begin{aligned}
+ b(d,e)&=\sum_{a\mid d,\ b'\mid e}\mu(d/a)\mu(e/b')\frac{\sqrt{ab'}}{I(ab')},\\
+ Z_{\ell,d,e}(M)&=\sum_{\substack{x\in X_M,\ \ell_x=\ell\\d\mid m_x,\ e\mid n_x}}
+ \frac{I(r_x)c(h_x,g_x)}{(H_x^2 h_x g_x)^{1/4}} .
+ \end{aligned}
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L96–106](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L96-L106)
+
+~~~~text
+对 $F(d,e)=\sqrt{de}/I(de)$ 作二维整除反演，$F(u,v)=\sum_{d\mid u,e\mid v}b(d,e)$。证明 $b>0$ 只需看各奇素数 $q$。记 $B=\sqrt q,\ \gamma=1-\delta_q$。局部函数为 $F(1,1)=1$，其余 $F(q^i,q^j)=\gamma B^{i+j}$。故局部 $b$ 为
+$$
+ \begin{cases}
+ 1 &(i,j)=(0,0),\\
+ \gamma B-1 &(i,j)=(1,0),(0,1),\\
+ \gamma B^{i+j-1}(B-1)& ij=0,\ i+j\ge2,\\
+ \delta_q+\gamma(B-1)^2 &(i,j)=(1,1),\\
+ \gamma B^{i+j-2}(B-1)^2 & i,j\ge1,\ i+j\ge3 .
+ \end{cases}
+$$
+$\gamma B>1$ 因小素数最小为 3 且 $\gamma=3/4$，大素数至少为 37 且 $\gamma=1/2$。乘性来自两变量逐素数的独立相消。将正系数代回并对有序项求和，正是 (E3) 的有限截断，故 $S_+$ 充分。与 R01 §7 (11) 的不同点在于同时保留两个低位约数、对称处理两条轴、并使同一权重包括对角。这里给的是新的充分输入，未声称它逐项优于单轴式。
+~~~~
+
+原式的二元 Möbius 和，实数根号。证明对全部正 d,e 成立，含未进入奇阶格求和的偶数。依赖 mixed_mult 和素数幂差分，未把正性设为输入。
+
+实例见 `AC.Small.coeff_example`。
+
+## F6 · `AC.Positive.cap_bound`
+
+[`A303656lean/Geometric.lean` L55](A303656lean/Geometric.lean#L55)
+
+```lean
+theorem cap_bound (A B : Grid) (k : ℕ) : A.core B k ≤ cap A B k
+```
+
+```text
+AC.Positive.cap_bound : ∀ (A B : AC.Grid) (k : ℕ), A.core B k ≤ AC.Positive.cap A B k
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L84–94](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L84-L94)
+
+~~~~text
+## 3. 全正的两轴输入（P-NTAIL-05 证明）
+
+(E4) 的四数最小值不超过几何平均，故
+$$
+ C^*_{pq}\le\frac{\sqrt{uv}}{(H_p^2 h_p g_p)^{1/4}(H_q^2 h_q g_q)^{1/4}}.
+$$
+同时 $\operatorname{rad}(uv)\mid\gcd(r_p,r_q)$，其中 $\operatorname{rad}$ 是不同素因子之积。于是
+$$
+ I([r_p,r_q])\le I(r_p) I(r_q)/I(uv).
+$$
+这一放宽只在某个低位素因子同时存在于两端、但不在任何同轴 gcd 中时多付。若两端各自等阶，$u=v=\gcd(r_p,r_q)$，两步都等号。
+~~~~
+
+等价的逐对乘积界。core 是 I([r,s]) C*，cap 是两份单格权重乘 √(uv)/I(uv)。证明不要求同 top，可先用任意给定 k 去掉两端的 k 份。
+
+实例见 `AC.Small.nonSquare31`。
+
+## F6 · `AC.Positive.cap_exact`
+
+[`A303656lean/Geometric.lean` L76](A303656lean/Geometric.lean#L76)
+
+```lean
+theorem cap_exact {A B : Grid} (ha : A.h = A.g) (hb : B.h = B.g) (k : ℕ) :
+    A.core B k = cap A B k
+```
+
+```text
+@AC.Positive.cap_exact : ∀ {A B : AC.Grid}, A.h = A.g → B.h = B.g → ∀ (k : ℕ), A.core B k = AC.Positive.cap A B k
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L86–94](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L86-L94)
+
+~~~~text
+(E4) 的四数最小值不超过几何平均，故
+$$
+ C^*_{pq}\le\frac{\sqrt{uv}}{(H_p^2 h_p g_p)^{1/4}(H_q^2 h_q g_q)^{1/4}}.
+$$
+同时 $\operatorname{rad}(uv)\mid\gcd(r_p,r_q)$，其中 $\operatorname{rad}$ 是不同素因子之积。于是
+$$
+ I([r_p,r_q])\le I(r_p) I(r_q)/I(uv).
+$$
+这一放宽只在某个低位素因子同时存在于两端、但不在任何同轴 gcd 中时多付。若两端各自等阶，$u=v=\gcd(r_p,r_q)$，两步都等号。
+~~~~
+
+在 h=g、h′=g′ 时 core 和 cap 相等，允许两端不同阶。一般 k 的结论包含原文同 top 取值。
+
+实例见 `AC.Small.E3_example`。
+
+## F6 · `AC.Positive.Z_zero`
+
+[`A303656lean/PositiveForm.lean` L52](A303656lean/PositiveForm.lean#L52)
+
+```lean
+theorem Z_zero {S : Finset Grid} {M : ℕ} (hs : S ⊆ cells M)
+    (c : Grid → ℝ) (k d e : ℕ) (he : ¬ (d ∈ odds M ∧ e ∈ odds M)) :
+    Z S c k d e = 0
+```
+
+```text
+@AC.Positive.Z_zero : ∀ {S : Finset AC.Grid} {M : ℕ},
+  S ⊆ AC.cells M → ∀ (c : AC.Grid → ℝ) (k d e : ℕ), ¬(d ∈ AC.odds M ∧ e ∈ AC.odds M) → AC.Positive.Z S c k d e = 0
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L40–53](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L40-L53)
+
+~~~~text
+**充分命题 $S_+$（UNRESOLVED）。** 定义只用两个整除参数的非负量
+$$
+ \begin{aligned}
+ b(d,e)&=\sum_{a\mid d,\ b'\mid e}\mu(d/a)\mu(e/b')\frac{\sqrt{ab'}}{I(ab')},\\
+ Z_{\ell,d,e}(M)&=\sum_{\substack{x\in X_M,\ \ell_x=\ell\\d\mid m_x,\ e\mid n_x}}
+ \frac{I(r_x)c(h_x,g_x)}{(H_x^2 h_x g_x)^{1/4}} .
+ \end{aligned}
+$$
+命题是**一个**关于 (E1) 的平方和估计
+$$
+ \mathcal T:=\lim_{M\to\infty}\sum_{\ell}\kappa_\ell\sum_{d,e\ge1}
+ b(d,e)\, Z_{\ell,d,e}(M)^2\ \le\ 11/250 .\tag{E3}
+$$
+每个系数正，故可把极限理解为所有有限截断的上确界，允许其为无穷。没有 prime pair、目标、行、低位分布或揭示过程出现在输入中。用单个 $Z$ 同时统计所有不同阶比，代价是下文的几何平均放宽。
+~~~~
+
+证明 (E3) 只须取 d,e 为 M 以内奇数，其余 Z 自动为零。S 可为 X_M 的任意子集，代入指定 top 的 row 即原文。
+
+实例见 `AC.Small.nonSquare31`。
+
+## F6 · `AC.Positive.E3_bound`
+
+[`A303656lean/Plus.lean` L73](A303656lean/Plus.lean#L73)
+
+```lean
+theorem E3_bound {c : Grid → ℝ} (hc : ∀ A, 0 ≤ c A) (M : ℕ) :
+    cellBill (cells M) c ≤ Tplus M c
+```
+
+```text
+@AC.Positive.E3_bound : ∀ {c : AC.Grid → ℝ},
+  (∀ (A : AC.Grid), 0 ≤ c A) → ∀ (M : ℕ), AC.cellBill (AC.cells M) c ≤ AC.Positive.Tplus M c
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L40–55](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L40-L55)
+
+~~~~text
+**充分命题 $S_+$（UNRESOLVED）。** 定义只用两个整除参数的非负量
+$$
+ \begin{aligned}
+ b(d,e)&=\sum_{a\mid d,\ b'\mid e}\mu(d/a)\mu(e/b')\frac{\sqrt{ab'}}{I(ab')},\\
+ Z_{\ell,d,e}(M)&=\sum_{\substack{x\in X_M,\ \ell_x=\ell\\d\mid m_x,\ e\mid n_x}}
+ \frac{I(r_x)c(h_x,g_x)}{(H_x^2 h_x g_x)^{1/4}} .
+ \end{aligned}
+$$
+命题是**一个**关于 (E1) 的平方和估计
+$$
+ \mathcal T:=\lim_{M\to\infty}\sum_{\ell}\kappa_\ell\sum_{d,e\ge1}
+ b(d,e)\, Z_{\ell,d,e}(M)^2\ \le\ 11/250 .\tag{E3}
+$$
+每个系数正，故可把极限理解为所有有限截断的上确界，允许其为无穷。没有 prime pair、目标、行、低位分布或揭示过程出现在输入中。用单个 $Z$ 同时统计所有不同阶比，代价是下文的几何平均放宽。
+
+**归约定理。** $S_=\iff\mathrm T$，且 $S_+\Rightarrow S_=$。$S_+$ 限于 $h=g$ 的子阵时，(E3) 的几何平均与 inflation 两步都没有损失。$S_=$ 只需非严格不等式。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L106–106](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L106-L106)
+
+~~~~text
+$\gamma B>1$ 因小素数最小为 3 且 $\gamma=3/4$，大素数至少为 37 且 $\gamma=1/2$。乘性来自两变量逐素数的独立相消。将正系数代回并对有序项求和，正是 (E3) 的有限截断，故 $S_+$ 充分。与 R01 §7 (11) 的不同点在于同时保留两个低位约数、对称处理两条轴、并使同一权重包括对角。这里给的是新的充分输入，未声称它逐项优于单轴式。
+~~~~
+
+(E3) 有限截断充分界，适用于任意非负实计数 c。Tplus 用显式双重约数和及平方。c 取 E1 时得到原文，对有限面板则取实际格子数。
+
+实例见 `AC.Small.nonSquare31`、`AC.Small.positive_cut_example`。
+
+## F6 · `AC.Positive.E3_panel`
+
+[`A303656lean/PlusPanel.lean` L18](A303656lean/PlusPanel.lean#L18)
+
+```lean
+theorem Positive.E3_panel {M : ℕ} {V : Panel} (hv : ∀ p ∈ V, p.grid.D ≤ M) :
+    tailBill V ≤ Tplus M (multiplicity V)
+```
+
+```text
+@AC.Positive.E3_panel : ∀ {M : ℕ} {V : AC.Panel},
+  (∀ p ∈ V, p.grid.D ≤ M) → AC.tailBill V ≤ AC.Positive.Tplus M (AC.multiplicity V)
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L40–53](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L40-L53)
+
+~~~~text
+**充分命题 $S_+$（UNRESOLVED）。** 定义只用两个整除参数的非负量
+$$
+ \begin{aligned}
+ b(d,e)&=\sum_{a\mid d,\ b'\mid e}\mu(d/a)\mu(e/b')\frac{\sqrt{ab'}}{I(ab')},\\
+ Z_{\ell,d,e}(M)&=\sum_{\substack{x\in X_M,\ \ell_x=\ell\\d\mid m_x,\ e\mid n_x}}
+ \frac{I(r_x)c(h_x,g_x)}{(H_x^2 h_x g_x)^{1/4}} .
+ \end{aligned}
+$$
+命题是**一个**关于 (E1) 的平方和估计
+$$
+ \mathcal T:=\lim_{M\to\infty}\sum_{\ell}\kappa_\ell\sum_{d,e\ge1}
+ b(d,e)\, Z_{\ell,d,e}(M)^2\ \le\ 11/250 .\tag{E3}
+$$
+每个系数正，故可把极限理解为所有有限截断的上确界，允许其为无穷。没有 prime pair、目标、行、低位分布或揭示过程出现在输入中。用单个 $Z$ 同时统计所有不同阶比，代价是下文的几何平均放宽。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L59–59](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L59-L59)
+
+~~~~text
+暂时在任意有限面板内计数，用其实际计数代替 $c$。同轮 $p,q$ 令 $u=\gcd(m_p,m_q),v=\gcd(n_p,n_q)$。按 [TARGET.md §2](TARGET.md)，乘上权重分母 $H_p H_q$ 后，(9) 的 pair 取最小值的三个候选变成
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L106–106](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L106-L106)
+
+~~~~text
+$\gamma B>1$ 因小素数最小为 3 且 $\gamma=3/4$，大素数至少为 37 且 $\gamma=1/2$。乘性来自两变量逐素数的独立相消。将正系数代回并对有序项求和，正是 (E3) 的有限截断，故 $S_+$ 充分。与 R01 §7 (11) 的不同点在于同时保留两个低位约数、对称处理两条轴、并使同一权重包括对角。这里给的是新的充分输入，未声称它逐项优于单轴式。
+~~~~
+
+对任意有限 V 及足够大的 M，保留原式最大权重的 (9) 费用。通过 group_cells 和 E3_bound 化成 (E3) 上界。
+
+实例见 `AC.Small.nonSquare31`。
+
+## F6 · `AC.Positive.E3_equal_panel`
+
+[`A303656lean/PlusPanel.lean` L23](A303656lean/PlusPanel.lean#L23)
+
+```lean
+theorem Positive.E3_equal_panel {M : ℕ} {V : Panel} (hv : ∀ p ∈ V, p.grid.D ≤ M)
+    (he : ∀ p ∈ V, p.h = p.g) : tailBill V = Tplus M (multiplicity V)
+```
+
+```text
+@AC.Positive.E3_equal_panel : ∀ {M : ℕ} {V : AC.Panel},
+  (∀ p ∈ V, p.grid.D ≤ M) → (∀ p ∈ V, p.h = p.g) → AC.tailBill V = AC.Positive.Tplus M (AC.multiplicity V)
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L55–55](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L55-L55)
+
+~~~~text
+**归约定理。** $S_=\iff\mathrm T$，且 $S_+\Rightarrow S_=$。$S_+$ 限于 $h=g$ 的子阵时，(E3) 的几何平均与 inflation 两步都没有损失。$S_=$ 只需非严格不等式。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L94–94](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L94-L94)
+
+~~~~text
+这一放宽只在某个低位素因子同时存在于两端、但不在任何同轴 gcd 中时多付。若两端各自等阶，$u=v=\gcd(r_p,r_q)$，两步都等号。
+~~~~
+
+等价的有限面板版本。每个素数自身两阶相等，不要求不同素数之间同阶。两端逐对用 cap_exact。
+
+实例见 `AC.Small.E3_example`。
+
+## F6 · `AC.Positive.E3_mono`
+
+[`A303656lean/Plus.lean` L92](A303656lean/Plus.lean#L92)
+
+```lean
+theorem E3_mono {c : Grid → ℝ} (hc : ∀ A, 0 ≤ c A) : Monotone (fun M => Tplus M c)
+```
+
+```text
+@AC.Positive.E3_mono : ∀ {c : AC.Grid → ℝ}, (∀ (A : AC.Grid), 0 ≤ c A) → Monotone fun M => AC.Positive.Tplus M c
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L48–53](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L48-L53)
+
+~~~~text
+命题是**一个**关于 (E1) 的平方和估计
+$$
+ \mathcal T:=\lim_{M\to\infty}\sum_{\ell}\kappa_\ell\sum_{d,e\ge1}
+ b(d,e)\, Z_{\ell,d,e}(M)^2\ \le\ 11/250 .\tag{E3}
+$$
+每个系数正，故可把极限理解为所有有限截断的上确界，允许其为无穷。没有 prime pair、目标、行、低位分布或揭示过程出现在输入中。用单个 $Z$ 同时统计所有不同阶比，代价是下文的几何平均放宽。
+~~~~
+
+把极限解释为全体截断上确界的依据。对每个固定非负计数函数证明 M 递增时 Tplus 不减，包含所有 E1。
+
+实例见 `AC.Small.E3_example`。
+
+## F6 · `AC.Positive.plus_implies_equal`
+
+[`A303656lean/Plus.lean` L103](A303656lean/Plus.lean#L103)
+
+```lean
+theorem plus_implies_equal {L : ℕ} {t : ℝ} (h : PlusCondition L t) :
+    Energy.EqualCondition L t
+```
+
+```text
+@AC.Positive.plus_implies_equal : ∀ {L : ℕ} {t : ℝ}, AC.Positive.PlusCondition L t → AC.Energy.EqualCondition L t
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L40–55](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L40-L55)
+
+~~~~text
+**充分命题 $S_+$（UNRESOLVED）。** 定义只用两个整除参数的非负量
+$$
+ \begin{aligned}
+ b(d,e)&=\sum_{a\mid d,\ b'\mid e}\mu(d/a)\mu(e/b')\frac{\sqrt{ab'}}{I(ab')},\\
+ Z_{\ell,d,e}(M)&=\sum_{\substack{x\in X_M,\ \ell_x=\ell\\d\mid m_x,\ e\mid n_x}}
+ \frac{I(r_x)c(h_x,g_x)}{(H_x^2 h_x g_x)^{1/4}} .
+ \end{aligned}
+$$
+命题是**一个**关于 (E1) 的平方和估计
+$$
+ \mathcal T:=\lim_{M\to\infty}\sum_{\ell}\kappa_\ell\sum_{d,e\ge1}
+ b(d,e)\, Z_{\ell,d,e}(M)^2\ \le\ 11/250 .\tag{E3}
+$$
+每个系数正，故可把极限理解为所有有限截断的上确界，允许其为无穷。没有 prime pair、目标、行、低位分布或揭示过程出现在输入中。用单个 $Z$ 同时统计所有不同阶比，代价是下文的几何平均放宽。
+
+**归约定理。** $S_=\iff\mathrm T$，且 $S_+\Rightarrow S_=$。$S_+$ 限于 $h=g$ 的子阵时，(E3) 的几何平均与 inflation 两步都没有损失。$S_=$ 只需非严格不等式。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L106–106](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L106-L106)
+
+~~~~text
+$\gamma B>1$ 因小素数最小为 3 且 $\gamma=3/4$，大素数至少为 37 且 $\gamma=1/2$。乘性来自两变量逐素数的独立相消。将正系数代回并对有序项求和，正是 (E3) 的有限截断，故 $S_+$ 充分。与 R01 §7 (11) 的不同点在于同时保留两个低位约数、对称处理两条轴、并使同一权重包括对角。这里给的是新的充分输入，未声称它逐项优于单轴式。
+~~~~
+
+等价，参数化下限 L 和实数阈值 t。PlusCondition 指所有 M≥1 的上界，按原文允许上确界为无穷，逐个有限 M 推出 EqualCondition。
+
+实例见 `AC.Small.E3_example`、`AC.Small.positive_cut_example`。
+
+## F6 · `AC.Positive.plus_implies_T`
+
+[`A303656lean/Plus.lean` L109](A303656lean/Plus.lean#L109)
+
+```lean
+theorem plus_implies_T (h : PlusCondition (10^7) (11/250)) : TailCondition
+```
+
+```text
+AC.Positive.plus_implies_T : AC.Positive.PlusCondition (10 ^ 7) (11 / 250) → AC.TailCondition
+```
+
+[`analysis/persistent/n-tail-20261213/ENERGY.md` L48–55](../../../analysis/persistent/n-tail-20261213/ENERGY.md#L48-L55)
+
+~~~~text
+命题是**一个**关于 (E1) 的平方和估计
+$$
+ \mathcal T:=\lim_{M\to\infty}\sum_{\ell}\kappa_\ell\sum_{d,e\ge1}
+ b(d,e)\, Z_{\ell,d,e}(M)^2\ \le\ 11/250 .\tag{E3}
+$$
+每个系数正，故可把极限理解为所有有限截断的上确界，允许其为无穷。没有 prime pair、目标、行、低位分布或揭示过程出现在输入中。用单个 $Z$ 同时统计所有不同阶比，代价是下文的几何平均放宽。
+
+**归约定理。** $S_=\iff\mathrm T$，且 $S_+\Rightarrow S_=$。$S_+$ 限于 $h=g$ 的子阵时，(E3) 的几何平均与 inflation 两步都没有损失。$S_=$ 只需非严格不等式。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L41–54](../../../analysis/persistent/n-tail-20261213/TARGET.md#L41-L54)
+
+~~~~text
+**T 全程取 $\bar w_p=1/H_p$**。令
+$$
+ C_{pq}=\min\left\{D\bar w_p\bar w_q,\ \frac{\bar w_p}{H_{q|d}},\ \frac{\bar w_q}{H_{p|d}}\right\},
+$$
+$$
+ \Psi_{V,k}=\sum_{p\in V\cap R_k}\frac{I(J_p)\bar w_p}{L_p}
+ +\sum_{\substack{p,q\in V\cap R_k\\p\ne q}} I(J_p\cup J_q) C_{pq},\qquad
+ B_V=\sum_{k=1}^n\frac{\Psi_{V,k}}{4\delta_k(1-\delta_k)} .
+$$
+**T · UNRESOLVED**，§10 最后一条 CONDITIONAL 的假设逐字为
+
+> 对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。
+
+$V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断按 $p$ 的值实施，所有 top 均计，包括 $\ell=3$。同轮 pair 在 Haar 上条件于共同低位后计算两个比例的乘积，只对支撑并集付一次 inflation。§§3–4 用全部先前新旧 targets 决定的自适应 $P_{k-1}$，以 (4) 回到 Haar，不在 $P_{k-1}$ 内假设独立。不得丢掉 P-z0 的整线或由 P-proj 误推投影界。
+~~~~
+
+等价的原阈值推论，11/250=44/1000。用 plus_implies_equal 和 T_iff_equal，不假设严格上确界。
+
+实例见 `AC.Small.positive_cut_example`、`AC.Small.E3_example`。

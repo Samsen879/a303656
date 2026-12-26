@@ -135,3 +135,16 @@
 - 12-26 15:06:01　Lean 单文件核验 `EnergyExample.lean` 未通过（0 处），Lean exit -15。
 - 12-26 15:06:20　Lean 单文件核验 `EnergyExample.lean` 通过。
 - 15:07　(E2) 五重求和、阶梯积分和与 T 的等价式全部通过。重复断点和反向长轴的实例已证。10000019 使用 NormNum.Prime 成功认证，给出实际尾部非空面板。增量核对新增 15 个声明，累计 85 个主定理条目，116 个声明。
+- 12-26 15:09:10　Lean 单文件核验 `DivisorProducts.lean` 通过。
+- 12-26 15:10:23　Lean 单文件核验 `LocalPositive.lean` 未通过（4 处），L26:26: error(lean.unknownIdentifier): Unknown constant `Nat.mul_eq_one.mp`。
+- 12-26 15:10:35　Lean 单文件核验 `LocalPositive.lean` 通过。
+- 12-26 15:11:42　Lean 单文件核验 `Geometric.lean` 通过。
+- 12-26 15:12:50　Lean 单文件核验 `PositiveForm.lean` 未通过（3 处），L38:2: error: Tactic `apply` failed: could not unify the conclusion of `sum_congr rfl`。
+- 12-26 15:15:44　Lean 单文件核验 `PositiveForm.lean` 未通过（1 处），L38:16: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 15:15:55　Lean 单文件核验 `PositiveForm.lean` 通过。
+- 12-26 15:16:44　Lean 单文件核验 `Plus.lean` 通过。
+- 12-26 15:17:18　Lean 单文件核验 `LocalPositive.lean` 通过。
+- 12-26 15:17:38　Lean 单文件核验 `PlusPanel.lean` 未通过（1 处），L1:0: error: object file '/workspace/a303656/analysis/persistent/lean-20261223/.lake/build/lib/lean/A303656lean/Plus.olean' o。
+- 12-26 15:17:46　Lean 单文件核验 `PlusPanel.lean` 通过。
+- 12-26 15:18:19　Lean 单文件核验 `PlusExample.lean` 通过。
+- 15:19　( E3 ) 核对所有正 d,e 的严格正性、偶数/越界时 Z=0、有限平方和的单调性、等阶精确性和充分条件。lake build 通过，已审计 95 条主陈述、130 份公理列表。本地选取 N=5·3^k 的非空实例，k=4 时 p=811 可供下一项核验。

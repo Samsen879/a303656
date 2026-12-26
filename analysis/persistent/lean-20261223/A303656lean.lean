@@ -48,3 +48,10 @@ public import A303656lean.FiveSum
 public import A303656lean.EnergyPair
 public import A303656lean.Energy
 public import A303656lean.EnergyExample
+public import A303656lean.DivisorProducts
+public import A303656lean.LocalPositive
+public import A303656lean.Geometric
+public import A303656lean.PositiveForm
+public import A303656lean.Plus
+public import A303656lean.PlusPanel
+public import A303656lean.PlusExample
