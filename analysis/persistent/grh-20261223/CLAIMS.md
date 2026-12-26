@@ -235,3 +235,21 @@ Inputs still missing for the target: 对保留标签总量的原生算术控制�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 结合两轴分裂模数和整除高度，对大 p 列出可删除的明确范围。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-14
+Lane / sub-task / target: A / 很大半指数与共同分裂 / N-COND
+Headline (one sentence): 原历史中采用全部两轴分裂和短阶高度，零目标允许共同半指数至趋于 1/4 的指数，无须限制另一半指数的上端。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): PRICE (49)–(56)。在 log log X≥10 的所有二进窗，满足 (50) 的标签合并范数 <10^−13。尤其零目标 A≥X^0.026 且 C≤X^0.21 全覆盖，非零目标 X^0.115≤A≤X^0.31 且 B≤X^0.38 全覆盖。每个有限面板、固定 parity 与 targets，同一全体历史。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、06 (15)、13，746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P228、P236 (R2)、P246 的启发。
+Proof location (section numbers of this report): PRICE.md §§2.1–2.6。
+Most fragile step: m 取 lcm，不能要求 uv|M。跳过因子区间时必须证明跳跃素因子不能藏在 C 里。
+Numerical checks done (what, code location, result): code/large.py，参数及 14214 个真实标签上的 25903 对分裂参数复核通过。
+What this does NOT show: 大 C、小 q，尤其共同阶远小于素数时仍可能没有足够的分裂模数。未证 T。
+Inputs still missing for the target: (27)、(50) 以外未付的标签，有限桥段及交叉。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用共同阶 Euler 乘积和显式素数筛缩短小指数桥段。
+=== END CARD ===
