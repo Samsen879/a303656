@@ -66,3 +66,98 @@ python3 -I -B -S code/cost39.py old
 合成及真实共 1543 行（真实 695），705 个 top，40920 个含新端的有序项。Python 以 $\gcd(z,z')/I(\gcd(z,z'))$ 逐对代替按约数累加，整数结果逐列相同；对原核另用 Fraction 逐项夹逼。在原价收据的整窗复核，第 11 桶（$2^{33}$ 之后至 $2^{34}$）$q\le241$ 的 56177171679 项，第 15 桶 $q\le97$ 的 36626458891 项均与重算总数相同，上下界相容。第 11 桶从 P211 分组恢复为自然窗时把 $p=8705089891,q=109$ 的全部配对逐对重算，内部项增加 27037 个，跨窗净增加 36434 个。
 
 另以 python3 -I -B -S code/mixcheck.py 检查 1024 组非负向量上的平方展开与 11264 次有理单调性比较，含 $h_0=y$ 和零余量。
+
+## 2. 在模型中固定一个共同约数（P-GRH-66 · PROVED）
+
+### 2.1 逐素数校正
+
+这里只在正的形式主项上计算，不使用零点或真阶独立。取 $J=38,39$，写
+$$
+   U_J(D)=\frac{J\min(1,D/2^{J-1})}{\max(J,1+\log_2D)},\qquad
+   s_\ell^\dagger=\frac{\ell^2-1}{\ell^2-\ell-1},\quad
+   S^\dagger(D)=\prod_{\ell\mid D}s_\ell^\dagger .
+$$
+由 [CALIBRATION (197)](CALIBRATION.md) 同一计算，$N>2^J,\ D>300001$ 的校准模型按 (173) 计，逐共同阶质量至多
+$$
+ \mathcal B_J^\dagger(D)=
+   \frac{1.846}{J\log 2}\left(S^\dagger(D)U_J(D)+
+                 \frac{41R^\dagger(D)}{16 b_J}\right),
+ \qquad b_{38}=5159,\ b_{39}=6501.                               \tag{236}
+$$
+确实 $C\ge 2^{J-1}/D$，因为 $2CD$ 是整数且 $2CD+1>2^J$；$\log N\ge\log 2\max(J,1+\log_2D)$，且 $b_J^3<2^{J-1}$。$R^\dagger$ 保留原定义。这里没有把适用于 $D>300001$ 的事件界用于更小的真素数。
+
+对 $q<2^{18}$ 的奇素数，$e$ 只含更小的奇素因子，定义
+$$
+ H_{q,J}(e)=\sum_{D:P^+(D)=q}\frac{I(r)S^\dagger(D)}{D}U_J(eD),
+ \qquad r=D/q^{v_q(D)}.
+$$
+这是**无 $e\mid r$ 限制**的平移和。记 $b_\ell'=\lceil10\log_2\ell\rceil$，
+$w_\ell=I(\ell)s_\ell^\dagger$，$t_\ell=(\ell-1+\ell b_\ell'/380)^{-1}$，
+$$
+ \beta(\ell^a)=
+ \frac{\ell-\xi}{\ell}s_\ell^\dagger
+          \frac{1+t_\ell}{1+w_\ell t_\ell},
+ \qquad
+ \xi=\begin{cases}I(\ell),&a=1,\\1,&a>1,\end{cases}
+ \qquad \beta(e)=\prod_{\ell^a\Vert e}\beta(\ell^a).
+$$
+则
+$$
+ \boxed{\quad
+ j(e)T_{qe}(S^\dagger U_J)
+         \ \le\ \beta(e)\,H_{q,J}(e).
+ \quad}                                                           \tag{237}
+$$
+
+**证明。** 先提取 $e$，令原共同阶为 $eD$。对每个 $\ell^a\Vert e$，提取的系数是 $j(\ell^a)w_\ell/\ell^a=(1-\xi/\ell)s_\ell^\dagger$；余下 $\ell$ 指数 $v\ge0$ 的系数只有 $\ell^{-v}$，不再含 $w_\ell$。固定其它一切量，写 $f_v=U_J(y\ell^v)$。有
+$$
+ \frac{f_v}{f_0}\ge\frac1{1+v b_\ell'/380},\qquad
+ z=\sum_{v\ge1}\ell^{-v} f_v/f_0
+       \ge\frac{1}{\ell-1}\frac1{1+\ell b_\ell'/[380(\ell-1)]}
+       =t_\ell.
+$$
+第一步因分子非降，分母增加不超过 $v\log_2\ell$，且初值至少为 38。第二步对概率 $(\ell-1)\ell^{-v},\,v\ge1$ 用凸函数在均值 $\ell/(\ell-1)$ 处的切线。于是 $(1+z)/(1+w_\ell z)\le(1+t_\ell)/(1+w_\ell t_\ell)$。对每个这样的素数依次恢复正常的正指数因子 $w_\ell$，即得 (237)。所有乘积只有有限种素数，每个幂尾几何可加；比较在每次固定其它指数后成立。$e=1$ 时上式为等号。
+
+### 2.2 计算方式
+
+对每个前缀标签，可用下式累加 (235) 中一部分 $c$。定义
+$$
+ C_J(v;G)=\sum_{q\in G}\kappa_q\sum_e v_{qe}\,\beta(e) H_{q,J}(e).
+$$
+由 (237)，在 $q<2^{18}$ 的组有
+$$
+ \langle v,T(\mathcal B_J^\dagger)\rangle_G
+ \le \frac{1.846}{J\log2}
+   \left(C_J(v;G)+\frac{41\|v\|_G\|T(R^\dagger)\|_G}{16b_J}\right).
+                                                                    \tag{238}
+$$
+在其它组直接使用 Cauchy 或 (221)。实际主项还需计入 $R_{j\sigma}/P_{j\sigma}$ 上界，(238) 本身只涉及形式和。
+
+code/modelmix.hpp 以 [MAIN §2](MAIN.md) 的网格在单一轴上迭代。以一个素数 $\ell$ 的代价 $b_\ell'$ 累加得到 $a$，截顶 1200，仍满足 $\log_2D\ge .963a/10$。从
+$$
+ A(a)=\min\{1,\ 2^{a/10-(J-1)},\ 10000J/(10000+963a)\}
+$$
+起（末项即 $J/(1+.963a/10)$），上界 $U_J$。对当前素数 $q$，设
+$$
+ X(a)=\sum_{i\ge1}q^{-i} A(\min(1200,a+i b_q')).
+$$
+于是 $X(1200)=A(1200)/(q-1)$，其余由 $(A(y)+X(y))/q$ 给出，$y=\min(1200,a+b_q')$。先输出 $s_q^\dagger X(a)$，再更新 $A\leftarrow A+w_qX$。因位移算子相互交换，输出来的正好上界 $H_{q,J}(e)$，$a=\sum_{\ell^i\Vert e} i b_\ell'$。表仅保留 $a<400$，因为前缀 $e<2^{38}/5$ 给 $a<10\cdot36/.963<400$。
+
+$A,X$ 及输出按 $2^{44}$ 定点逐次上整，含初值十次根用 GMP 上整。所有 $A<2^{60}$ 由逐次断言检查。$\beta(\ell^a)$ 由整式
+$$
+ \frac{(\ell d-\xi d)(\ell^2-1)(D+380)}
+ {\ell(dD(\ell^2-\ell-1)+380n(\ell^2-1))},
+ \qquad I(\ell)=n/d,\quad D=380(\ell-1)+\ell b_\ell'
+$$
+按 $2^{32}$ 上整。$q<2^{18}$ 使分子乘单位后小于 $2^{120}$，分母小于 $2^{90}$。每个局部值 $\le1$ 由逐项检验；按素因子递增顺序上整乘积，再乘平移和回到 $2^{44}$。每个 $q,e$ 的质量用 §1.3 的 $2^{64}$ 上整，二者积用 256 位累加。列 A38、B38、A39、B39 单位为 $2^{-108}$，尚未乘 $\kappa_q$。A 为分界点前，B 为分界点后，只计 $q<2^{18}$，不可误作全部 top。
+
+### 2.3 独立核对
+
+~~~sh
+bash code/cost39.sh 8 4 0 4 2 20
+bash code/mixed.sh 8 4 0 4 2 20
+python3 -I -B -S code/mixed.py test
+python3 -I -B -S code/mixed.py direct
+~~~
+
+两个编译版本在旧列上逐整数相同。对 22999 个素数逐个核 $\beta(\ell),\beta(\ell^2)$ 的有理值范围。Python 以逆向编号另做平移递推，1543 行测试的四个混合价格列逐整数相同。另枚举 $1<D\le2^{51},\ q\le13$ 的 40704 个奇共同阶，对每个 $q$ 及只含较小奇因子的 $1\le e\le150$，共 62 个 $(q,e)$ 格，直接累加 $e\mid r$ 的 (237) 左侧有限和。分母的 $\log_2D$ 用 $\lfloor30\log_2D\rfloor/30$，每项按 $2^{100}$ 向上取整，两个 $J$ 皆通过。(237) 本身对无限和的证明在 §2.1。

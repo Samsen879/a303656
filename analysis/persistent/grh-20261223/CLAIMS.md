@@ -1171,3 +1171,21 @@ Inputs still missing for the target: 实际混合价格和真标签余量。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用校准 Euler 积逐格上界计算前缀与中心的内积。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-66
+Lane / sub-task / target: A / 计价时固定共同约数 / N-COND
+Headline (one sentence): (237) 用逐个素因子的 β 校正消去主项中的整除要求，(238) 一维递推即可估交叉。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): MIXED §2 的 (236)–(238)，支撑 $q<2^{18}$，窗口起点 38 或 39。仅为形式主项，不在此使用实际分裂估计。
+Hypotheses / conditions (verbatim): 无 GRH 假设。按 (197) 的校准 Euler 权，$e$ 只含小于 $q$ 的奇素因子，模型取 $N>2^J,D>300001$，价格用 (173)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P209 (W2)，P-GRH-40、42、48、49、50 §2 的有限递推、65。
+Proof location (section numbers of this report): MIXED.md §§2.1–2.3。
+Most fragile step: 抽走 e 后，正指数的 w_ℓ 不能再乘一次；恢复时 (1+z)/(1+w_ℓ z) 对 z 递减。
+Numerical checks done (what, code location, result): code/mixed.py direct 按每项上整核 40704 个 D、62 格、两个 J；test 独立核 22999 个局部因子和四列整数。
+What this does NOT show: 主项的上界不约束真实样本的带符号和。
+Inputs still missing for the target: 混合全表、真实余项界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 比较交叉实付与原来的分组 Cauchy。
+=== END CARD ===

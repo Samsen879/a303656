@@ -44,12 +44,21 @@ struct Big {
         reverse(a.begin(),a.end());return a;
     }
 };
+#ifdef MIXED_BILL
+#include "modelmix.hpp"
+#endif
 struct Stats {
+#ifdef MIXED_BILL
+    Big mix[2][2]; // rates at 38/39; before and after the cut
+#endif
     U groups=0,old=0,fresh=0,outer=0,inner=0,peak=0,unique=0,visits=0,large=0;
     Big G0;
     Big sum[3][2]; // raw lower, raw upper, projection upper; new inner and both mixed
     void merge(const Stats& a){
         G0.merge(a.G0);
+#ifdef MIXED_BILL
+        for(int i=0;i<2;i++)for(int k=0;k<2;k++)mix[i][k].merge(a.mix[i][k]);
+#endif
         add(groups,a.groups);add(old,a.old);add(fresh,a.fresh);
         add(outer,a.outer);add(inner,a.inner);add(visits,a.visits);add(large,a.large);
         peak=max(peak,a.peak);unique=max(unique,a.unique);
@@ -59,7 +68,11 @@ struct Stats {
         cout<<s<<","<<groups<<","<<old<<","<<fresh<<","<<outer<<","<<inner<<","<<peak
             <<","<<unique<<","<<visits<<","<<large;
         for(auto& a:sum)for(auto& b:a)cout<<","<<b.str();
-        cout<<","<<G0.str()<<endl;
+        cout<<","<<G0.str();
+#ifdef MIXED_BILL
+        for(auto& a:mix)for(auto& b:a)cout<<","<<b.str();
+#endif
+        cout<<endl;
     }
 };
 vector<uint16_t> spf;
@@ -82,10 +95,24 @@ inline U gamma16(U D,U k,U H){
     }
     return b;
 }
-struct Div{U d,j;};
+struct Div{
+    U d,j;
+#ifdef MIXED_BILL
+    U beta=MixedRates::F;
+    I step=0;
+#endif
+};
 struct Work {
     struct Slot{I id,pos;};
-    struct Cell{U d,j,w[2][3];};
+    struct Cell{
+        U d,j,w[2][3];
+#ifdef MIXED_BILL
+        U price[2]{};
+#endif
+    };
+#ifdef MIXED_BILL
+    const MixedRates::Rates* grid=nullptr;
+#endif
     I shift,mask,id=0;
     vector<Slot> slots;
     vector<Cell> cells;
@@ -101,12 +128,31 @@ struct Work {
         num+=base==4?2:1;den*=base-1;
         if(x%p==0){nx+=base==4?2:1;dx*=base-1;}
         int k=n;U w=1,a=(base-1)*p-base;
+#ifdef MIXED_BILL
+        I step=0;
+#endif
         do{
             w*=p;r/=p;chk(n+k<=2048);
+#ifdef MIXED_BILL
+            U beta=0;
+            if(grid){
+                chk(p<MixedRates::Q);
+                const auto&l=rates.local[p];chk(l.b);
+                step+=l.b;
+                beta=w==p?l.first:l.higher;
+            }
+#endif
             for(int i=0;i<k;i++){
                 U j=ds[i].j/base;
                 chk(j*base==ds[i].j);
-                ds[n++]={ds[i].d*w,j*a};
+                ds[n]={ds[i].d*w,j*a};
+#ifdef MIXED_BILL
+                if(grid){
+                    ds[n].beta=MixedRates::mul(ds[i].beta,beta);
+                    ds[n].step=ds[i].step+step;
+                }
+#endif
+                n++;
             }
             a=(base-1)*(p-1)*w;
         }while(r%p==0);
@@ -126,7 +172,7 @@ struct Work {
         }
         chk(num<=20&&nx<=num);stat.visits+=n;
     }
-    inline Cell* locate(Div a,bool active){
+    inline Cell* locate(const Div& a){
         U d=a.d;
         I i=d<SMALL?I(d):SMALL+I((d*0x9e3779b97f4a7c15ULL)>>shift);
         while(slots[i].id==id){
@@ -134,10 +180,15 @@ struct Work {
             chk(i>=SMALL);
             i=SMALL+((i+1-SMALL)&mask);
         }
-        if(!active)return nullptr;
         chk(cells.size()<(mask+1)*3/4);
         slots[i]={id,I(cells.size())};
         cells.push_back({a.d,a.j,{}});
+#ifdef MIXED_BILL
+        if(grid){
+            chk(a.step<MixedRates::width);
+            for(int k=0;k<2;k++)cells.back().price[k]=MixedRates::mul(grid->v[k][a.step],a.beta);
+        }
+#endif
         return &cells.back();
     }
     void one(const Entry&e,bool fresh){
@@ -153,7 +204,7 @@ struct Work {
         U cap=t==16*(D/H)?hi:fit(((S<<num)*t+16*den*D-1)/(16*den*D));
         chk(lo&&hi&&cap&&cap<=hi);
         if(fresh)stat.large+=t>16;
-        for(int j=0;j<n;j++)if(auto*c=locate(ds[j],true)){
+        for(int j=0;j<n;j++)if(auto*c=locate(ds[j])){
             U *w=c->w[fresh];
             if(x==r||x%c->d==0)add(w[0],lo);
             add(w[1],hi);add(w[2],cap);
@@ -165,12 +216,19 @@ struct Work {
         stat.groups++;stat.old+=no;stat.fresh+=nn;
         stat.inner+=nn*nn;stat.outer+=2*nn*no;stat.peak=max(stat.peak,no+nn);
         chk(++id);cells.clear();
+#ifdef MIXED_BILL
+        grid=rates.at(a->q);
+#endif
         for(auto p=m;p!=b;p++)one(*p,true);
         for(auto p=a;p!=m;p++)one(*p,false);
         stat.unique=max<U>(stat.unique,cells.size());
         for(const auto&c:cells){
             chk(c.j&&c.j<=J*c.d);
             stat.G0.term(c.j,c.w[0][2],c.w[0][2]);
+#ifdef MIXED_BILL
+            if(grid)for(int k=0;k<2;k++)for(int s=0;s<2;s++)
+                stat.mix[k][s].term(1,c.w[s][2],c.price[k]);
+#endif
             for(int k=0;k<3;k++){
                 U y=c.w[1][k];
                 stat.sum[k][0].term(c.j,y,y);
@@ -189,10 +247,17 @@ int main(int argc,char**argv){
     auto start=chrono::steady_clock::now();
     Blocks blocks(n,argc==8?argv[7]:".work/p");
     init();U edge=border(e);
+#ifdef MIXED_BILL
+    rates.setup();
+#endif
     vector<Work> wk;wk.reserve(nt);for(int k=0;k<nt;k++)wk.emplace_back(bits);
     vector<Entry> data;data.reserve(5500000);
     vector<I> ptr;ptr.reserve(3800002);
-    cout<<"slice,groups,old,new,cross,inner,peak,unique,visits,special,Li,Lc,Ui,Uc,Gi,Gc,G0"<<endl;
+    cout<<"slice,groups,old,new,cross,inner,peak,unique,visits,special,Li,Lc,Ui,Uc,Gi,Gc,G0"
+#ifdef MIXED_BILL
+      <<",A38,B38,A39,B39"
+#endif
+      <<endl;
     auto flush=[&](){
         if(!data.size())return;
         long m=ptr.size();ptr.push_back(I(data.size()));

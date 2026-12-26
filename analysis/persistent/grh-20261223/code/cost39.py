@@ -133,6 +133,7 @@ def toy():
             if k in ('slice','unique'):continue
             assert expected[i][k]==z,(i,k,z,expected[i][k])
     print('labels',len(rows),'groups',len(groups),'pairs',nr,'exact comparison PASS')
+    return groups
 
 def correction():
     # The P211 prefix puts this prime in bin 8. Move it into bin 11.
