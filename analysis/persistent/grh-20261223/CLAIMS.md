@@ -1351,3 +1351,21 @@ Inputs still missing for the target: 跨很多模数的同轮质量控制。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 保留真实方向和全部无粗因子的幂检验，检验该方法是否仍有障碍。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-76
+Lane / sub-task / target: A / 混合分裂检验是否足以控制原并集 / N-COND
+Headline (one sentence): 形式表可保留投影的完整真实方向、混合分裂界、右半平面零极点和短混合高度，仍在任意原历史上超支。
+Claim type: CONDITIONAL
+Polarity: NEGATIVE (against a method)
+Exact statement(s): DIRECTIONS §1 四条同时成立，无限多个 V≥10^60 的窗，每窗有限标签 (257) 的平方费用 >.10249。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 只对真实数据，筛用 (Dd,u,u)、u|D 两域，逐模数用 SUBFIELD §§1–3 的两族，扣款用 (1,1,1) 第一域及 ATOMS §2 的两域。局部可取同时依赖于 p 的同一个指数，仍固定 parity 10 和零 targets。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §3、P55 (D2)、P98–99，P-GRH-08–09、51、58、74、75。
+Proof location (section numbers of this report): DIRECTIONS.md §§1–7。
+Most fragile step: (259) 留出低位自由度以支付混合高度；真实向量方向与各阶的定义只在保留的直因子上相同。
+Numerical checks done (what, code location, result): code/directions.py 的 405000 个筛组合，432 个真实素数改动，529200 个解，152064 个局部次数检验，均通过。
+What this does NOT show: 形式表不保留原函数方程、原幂同余或全多项式次数小上界，不能判定 GRH 的逻辑蕴涵或反驳 (N)。
+Inputs still missing for the target: 结合真实全局恒等式的同轮联合估计。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 检查 (249) 若再给全部次数上界还有哪些缺口，区别原历史与截顶上界。
+=== END CARD ===
