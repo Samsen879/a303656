@@ -487,3 +487,21 @@ Inputs still missing for the target: 高重数、短阶及零目标。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 保留零线的方向因子，并单独估计一端零、一端非零的交叉项。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-28
+Lane / sub-task / target: A / 零目标与非零目标的同轮交叉 / N-COND
+Headline (one sentence): 一端为零时，另一端完整陪集的精确重数给出带中心项 D/t 的交叉界。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): ANGLES (113)–(115)，在共同阶模 d=(r_p,r_t) 上用零端方向的生成元 (a,b)，非零端的乘法像重数为 k(d,bh,ag)/d。用方差界得到 D/t+k(d,bh,ag)√t/D。
+Hypotheses / conditions (verbatim): 原 schedule C 的有限惰性面板，任一固定 parity，targets 对全部行固定，同轮 p 的目标为零、t 的目标非零。Haar 公式在历史中只乘 inflation 后作上界。无 GRH 输入。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4),(9)，P26 (L1)–(L2)，可选第三界 P399 (C10)，同类配对 P-GRH-25。
+Proof location (section numbers of this report): ANGLES.md §§1–1.1。
+Most fragile step: 条件于共同低位时两端其余坐标独立，零端的条件把整环面限制为一个陪集，核的交数须按 px−qy 型线性式在原核上的像计算。
+Numerical checks done (what, code location, result): code/angles.py，56 颗惰性素数、172 个相交数、36 个非平凡模数下的异素数核、12781 组混合命中数通过。
+What this does NOT show: 两端均为零时的方向相合仍可很大。
+Inputs still missing for the target: 大阶的真实方向分布和高重数例外端点等。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 将混合界与 (105) 共用同一均值表。
+=== END CARD ===
