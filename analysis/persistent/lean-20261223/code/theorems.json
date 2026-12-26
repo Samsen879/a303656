@@ -2798,5 +2798,251 @@
       "Small.mask_test"
     ],
     "test": "检验真实模 120 的 L² 范数、最小值集和非零定模误差模型。全称收敛和原始 W 的 I3 未作为已证实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.splitSolution_bij",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "[A2 原文 PDF 第 4 页 L48–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文 β_q(y)=q⁻¹#{(u,v) mod q : u²+v²≡y (mod q)}。对解集本身的 CRT 双射，无需先引用任何局部密度表。",
+    "examples": [
+      "Small.beta12"
+    ],
+    "test": "模 12 的同余 u²+v²=1 有 32 组解，β₁₂(1)=8/3=β₄(1)β₃(1)。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.beta_crt",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "[A2 原文 PDF 第 4 页 L48–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文 β_q(y)=q⁻¹#{(u,v) mod q : u²+v²≡y (mod q)}。等价乘法分解，从解集的双射推导，空积也成立。",
+    "examples": [
+      "Small.beta12"
+    ],
+    "test": "模 12 的同余 u²+v²=1 有 32 组解，β₁₂(1)=8/3=β₄(1)β₃(1)。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.powerAt_project",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "[A2 原文 PDF 第 4 页 L17–43（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文「其中第二行通过 α mod ord_{pᵏ}(b) 在各有限深度定义，彼此相容。它是连续映射。」素幂定义在任意整除投影下相容。",
+    "examples": [
+      "Small.eventual120"
+    ],
+    "test": "α=0 时 3、5 的 eventual powers 分别是 81、25 mod 120，与普通的 1 不同。α=120 时与普通幂相等。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.powerAt_eventual",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "[A2 原文 PDF 第 4 页 L17–43（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文「其中第二行通过 α mod ord_{pᵏ}(b) 在各有限深度定义，彼此相容。它是连续映射。」固定 q 的充分界，j≥q 时与普通幂相等。原文更小的起始指数不是这里的结论。",
+    "examples": [
+      "Small.eventual120"
+    ],
+    "test": "α=0 时 3、5 的 eventual powers 分别是 81、25 mod 120，与普通的 1 不同。α=120 时与普通幂相等。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.continuous_eventualPower",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "[A2 原文 PDF 第 4 页 L17–43（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文「其中第二行通过 α mod ord_{pᵏ}(b) 在各有限深度定义，彼此相容。它是连续映射。」T_b 的连续性，推广到任意自然数底数。",
+    "examples": [
+      "Small.eventual120"
+    ],
+    "test": "α=0 时 3、5 的 eventual powers 分别是 81、25 mod 120，与普通的 1 不同。α=120 时与普通幂相等。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.proj_power_large",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "[A2 原文 PDF 第 4 页 L17–43（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文「其中第二行通过 α mod ord_{pᵏ}(b) 在各有限深度定义，彼此相容。它是连续映射。」嵌入大整数时的定模公式。未将任意小指数都认作普通幂。",
+    "examples": [
+      "Small.eventual120"
+    ],
+    "test": "α=0 时 3、5 的 eventual powers 分别是 81、25 mod 120，与普通的 1 不同。α=120 时与普通幂相等。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.output_integral",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "[A2 原文 PDF 第 4 页 L23–26（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 与 [A2 原文 PDF 第 4 页 L48–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4)。用四个独立 Haar 输入直接计算和的分布，等于原文两个独立分布的卷积在有限商上的积分，任意实测试函数。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.summand_beta",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "[A2 原文 PDF 第 4 页 L48–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文 β_q(y)=q⁻¹#{(u,v) mod q : u²+v²≡y (mod q)}。F7 局部乘积等于对真实组合余数取 β_q，同一对指数传递到所有素数。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.finite_count",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "实际 profile 的等价计数式，q 倍的有限均匀概率，同时涉及两个指数、两个平方变量。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.rho_cylinder",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "R2 第 9 行的等价式 F_q(a)=qρ(a+qℤ̂)。ρ 用四个独立 Haar 输入的像测度定义。已证概率归一化。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.finite_eq_mass",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "等价，明确 F7 的 f_q=πF_q，实数 π>0，归一因子没有省略。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.finite_zero_iff",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "有限模数下的零值等价于输出柱集为零测集，正因子不影响。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.K_eq_range",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "原文支集定义的等价描述。连续映射在紧空间上的像闭，输入测度对所有非空开集赋正质量。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.support_finite",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L40–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13) 的点态等式。用阶乘模数的柱集构造邻域基，不依赖 L² 收敛。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.LP_iff_full",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "等价于原文 LP ⇔ K=G 部分，点态支集公式已经足够。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.LP_iff_surjective",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "用已经证明的紧像公式把满支集改写为实际输出映射满射，等价。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.off_support_zero",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "点态包含 Kᶜ ⊆ {f∞=0}。原文只要求几乎处处，此方向用有限零值传播得到逐点结论。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.zeroLaw_on_K",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "等价，不是对 ZeroLaw 的证明。留下的集合恰为支集内仍满足 f∞=0 的点。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
   }
 ]

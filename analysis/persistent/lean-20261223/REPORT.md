@@ -1,4 +1,4 @@
-F1–F7 全部完成。F8 已证明 POS ⇒ LP，还把 V 化到收敛与定模均方估计两个显式前提。
+F1–F7 全部完成。F8 已证明有限零集与支集补集点态相等、LP 等价于满支集、POS ⇒ LP 和 V 的条件推导。
 
 ## 已形式化的定理
 
@@ -65,6 +65,9 @@ F1–F7 全部完成。F8 已证明 POS ⇒ LP，还把 V 化到收敛与定模�
 |`AC.Limit.small_frequency`、`AC.Limit.I4a_fixed`、`AC.Limit.I4a`|Lane V PDF 第 30 页 (I.4a)，保留积分误差|
 |`AC.Limit.integral_sq`、`AC.Limit.energy_zero`、`AC.Limit.tail_mass`、`AC.Limit.V_of_I3`|Lane V PDF 第 29–30 页 (I.3)–(I.4) 的条件推导|
 |`AC.Limit.chain_I3`、`AC.Small.mask_test`|R1 L17–21、R2 L9，条件合成和定模检验|
+|`AC.Limit.beta_crt`、`AC.Limit.powerAt_project`、`AC.Limit.continuous_eventualPower`、`AC.Limit.proj_power_large`|A2 PDF 第 4 页 §2，真实平方对和 eventual powers|
+|`AC.Limit.output_integral`、`AC.Limit.summand_beta`、`AC.Limit.finite_count`、`AC.Limit.rho_cylinder`、`AC.Limit.finite_eq_mass`|R2 L9，F_q=qρ(柱集)，f_q=πF_q|
+|`AC.Limit.K_eq_range`、`AC.Limit.support_finite`、`AC.Limit.LP_iff_full`、`AC.Limit.off_support_zero`、`AC.Limit.zeroLaw_on_K`|A2 PDF 第 13 页 L40–42，R2 L9，支集与点态零集|
 
 ## FINDINGS
 
@@ -86,10 +89,12 @@ F8 中 A2 的 L² 收敛和零集等式、V 的算术估计均未证。A2、V �
 
 `I3` 是原文 (I.3) 第一等式，即每个固定 q 上实际 W 与 f_q 之差的窗口均方趋于 ‖f∞−f_q‖²。保留了完整指数域和零余数。模 120 的定模实例只把真实 f₁₂₀ 在四个最小值类上置零，证明对应频率 1/30 与上界 2/15。该实例没有代替 W 的算术估计。
 
+四个独立 Haar 输入的连续像给出实际输出律 ρ。核验模 120 余类 50 的 ρ 质量为 7/1800，四个零输入的输出模 120 为 106。已知支集外逐点为零，尚需 H({f∞=0} ∩ supp ρ)=0。
+
 ## 复现命令
 
 在本目录按 [TOOLCHAIN.md](TOOLCHAIN.md) 设置环境，运行 `lake build && python3 -I -B code/compare.py --check && python3 -I -B code/compare_model.py --check && python3 -B code/audit.py --check`。
 
 ## 唯一最好的下一步
 
-核验 profinite 输出测度在所有有限圆柱上的质量与 F7 的实际 f_q 一致。
+由有限投影公式证明阶乘层构成非负鞅，再将 L² 收敛化为一致二阶矩上界。

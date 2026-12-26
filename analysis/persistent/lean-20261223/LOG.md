@@ -317,3 +317,20 @@
 - 12-26 17:02:24　Lean 单文件核验 `TransferExample.lean` 通过。
 - 17:04　BetaCRT 单文件预检退出码 0。
 - 17:04　F8 以 I3 与 Convergence 推出 V，及假定 A2、I3、(N) 的合成。217 个条目，310 个声明通过。定模实例得到实际频率 1/30，界 2/15。
+- 12-26 17:04:41　Lean 单文件核验 `BetaCRT.lean` 通过。
+- 12-26 17:05:16　Lean 单文件核验 `Eventual.lean` 未通过（8 处），L29:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 17:05:31　Lean 单文件核验 `Eventual.lean` 未通过（1 处），L38:15: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 17:05:40　Lean 单文件核验 `Eventual.lean` 通过。
+- 12-26 17:06:39　Lean 单文件核验 `Output.lean` 未通过（8 处），L49:28: error(lean.synthInstanceFailed): failed to synthesize instance of type class。
+- 17:06　InstanceTest 单文件预检退出码 1。
+- 12-26 17:07:08　Lean 单文件核验 `Output.lean` 未通过（2 处），L19:2: error: failed to synthesize。
+- 12-26 17:07:33　Lean 单文件核验 `Output.lean` 通过。
+- 12-26 17:07:56　Lean 单文件核验 `Marginal.lean` 未通过（2 处），L27:57: error: unsolved goals。
+- 12-26 17:08:09　Lean 单文件核验 `Marginal.lean` 通过。
+- 17:08　InstanceTest 单文件预检退出码 1。
+- 12-26 17:09:01　Lean 单文件核验 `OutputSupport.lean` 通过。
+- 12-26 17:09:38　Lean 单文件核验 `OutputExample.lean` 未通过（5 处），L17:42: error: Tactic `decide` failed to reduce。
+- 12-26 17:10:14　Lean 单文件核验 `OutputExample.lean` 通过。
+- 17:12　TestProjection 单文件预检退出码 1。
+- 17:12　TestProjection 单文件预检退出码 0。
+- 17:12　F8 完成 β 的 CRT、相容 eventual powers、实际输出律、点态有限零集等式和 LP ⇔ 满支集。235 个条目、331 个声明通过。Support.olean 不存在时正常调用 Lake 编译对应依赖，成功。

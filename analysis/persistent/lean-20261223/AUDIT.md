@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 217 个主定理条目，连同实例共检查 310 个不同声明。
+共 235 个主定理条目，连同实例共检查 331 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -3323,6 +3323,251 @@ AC.Small.mask_test : Filter.limsup (AC.Limit.windowOn AC.Small.minimal) Filter.a
 共用前文实例 `AC.Small.profinite120`。
 
 共用前文实例 `AC.Small.mask_test`。
+
+## F8 · `AC.Limit.splitSolution_bij`
+
+```text
+#print axioms AC.Limit.splitSolution_bij
+'AC.Limit.splitSolution_bij' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 12 的同余 u²+v²=1 有 32 组解，β₁₂(1)=8/3=β₄(1)β₃(1)。
+
+[`AC.Small.beta12`](A303656lean/OutputExample.lean#L12)
+
+```text
+AC.Small.beta12 : AC.Local.beta 1 = AC.Local.beta 1 * AC.Local.beta 1 ∧
+  AC.Local.beta 1 = 8 / 3 ∧ ∏ p ∈ Nat.primeFactors 12, AC.Local.beta ((AC.Grid.red ⋯) 1) = 8 / 3
+#print axioms AC.Small.beta12
+'AC.Small.beta12' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Limit.beta_crt`
+
+```text
+#print axioms AC.Limit.beta_crt
+'AC.Limit.beta_crt' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 12 的同余 u²+v²=1 有 32 组解，β₁₂(1)=8/3=β₄(1)β₃(1)。
+
+共用前文实例 `AC.Small.beta12`。
+
+## F8 · `AC.Limit.powerAt_project`
+
+```text
+#print axioms AC.Limit.powerAt_project
+'AC.Limit.powerAt_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+α=0 时 3、5 的 eventual powers 分别是 81、25 mod 120，与普通的 1 不同。α=120 时与普通幂相等。
+
+[`AC.Small.eventual120`](A303656lean/OutputExample.lean#L33)
+
+```text
+AC.Small.eventual120 : (AC.Limit.proj 120) (AC.Limit.eventualPower 3 (AC.Limit.embed 0)) = 81 ∧
+  (AC.Limit.proj 120) (AC.Limit.eventualPower 5 (AC.Limit.embed 0)) = 25 ∧
+    (AC.Limit.proj 120) (AC.Limit.eventualPower 3 (AC.Limit.embed 120)) = 3 ^ 120
+#print axioms AC.Small.eventual120
+'AC.Small.eventual120' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Limit.powerAt_eventual`
+
+```text
+#print axioms AC.Limit.powerAt_eventual
+'AC.Limit.powerAt_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+α=0 时 3、5 的 eventual powers 分别是 81、25 mod 120，与普通的 1 不同。α=120 时与普通幂相等。
+
+共用前文实例 `AC.Small.eventual120`。
+
+## F8 · `AC.Limit.continuous_eventualPower`
+
+```text
+#print axioms AC.Limit.continuous_eventualPower
+'AC.Limit.continuous_eventualPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+α=0 时 3、5 的 eventual powers 分别是 81、25 mod 120，与普通的 1 不同。α=120 时与普通幂相等。
+
+共用前文实例 `AC.Small.eventual120`。
+
+## F8 · `AC.Limit.proj_power_large`
+
+```text
+#print axioms AC.Limit.proj_power_large
+'AC.Limit.proj_power_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+α=0 时 3、5 的 eventual powers 分别是 81、25 mod 120，与普通的 1 不同。α=120 时与普通幂相等。
+
+共用前文实例 `AC.Small.eventual120`。
+
+## F8 · `AC.Limit.output_integral`
+
+```text
+#print axioms AC.Limit.output_integral
+'AC.Limit.output_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。
+
+[`AC.Small.law120`](A303656lean/OutputExample.lean#L45)
+
+```text
+AC.Small.law120 : AC.Limit.rho.real (AC.Limit.cylinder 120 50) = 7 / 1800 ∧
+  (∀ (x : AC.Limit.Zhat), 0 < AC.Limit.rho (AC.Limit.cylinder 120 ((AC.Limit.proj 120) x))) ∧
+    ∃ x ∈ AC.Limit.K, (AC.Limit.proj 120) x = 106 ∧ x ∉ AC.Limit.finiteZeros
+#print axioms AC.Small.law120
+'AC.Small.law120' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.eventual120`。
+
+## F8 · `AC.Limit.summand_beta`
+
+```text
+#print axioms AC.Limit.summand_beta
+'AC.Limit.summand_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。
+
+共用前文实例 `AC.Small.law120`。
+
+共用前文实例 `AC.Small.eventual120`。
+
+## F8 · `AC.Limit.finite_count`
+
+```text
+#print axioms AC.Limit.finite_count
+'AC.Limit.finite_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。
+
+共用前文实例 `AC.Small.law120`。
+
+共用前文实例 `AC.Small.eventual120`。
+
+## F8 · `AC.Limit.rho_cylinder`
+
+```text
+#print axioms AC.Limit.rho_cylinder
+'AC.Limit.rho_cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。
+
+共用前文实例 `AC.Small.law120`。
+
+共用前文实例 `AC.Small.eventual120`。
+
+## F8 · `AC.Limit.finite_eq_mass`
+
+```text
+#print axioms AC.Limit.finite_eq_mass
+'AC.Limit.finite_eq_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。
+
+共用前文实例 `AC.Small.law120`。
+
+共用前文实例 `AC.Small.eventual120`。
+
+## F8 · `AC.Limit.finite_zero_iff`
+
+```text
+#print axioms AC.Limit.finite_zero_iff
+'AC.Limit.finite_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。
+
+共用前文实例 `AC.Small.law120`。
+
+共用前文实例 `AC.Small.eventual120`。
+
+## F8 · `AC.Limit.K_eq_range`
+
+```text
+#print axioms AC.Limit.K_eq_range
+'AC.Limit.K_eq_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。
+
+共用前文实例 `AC.Small.law120`。
+
+共用前文实例 `AC.Small.eventual120`。
+
+## F8 · `AC.Limit.support_finite`
+
+```text
+#print axioms AC.Limit.support_finite
+'AC.Limit.support_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。
+
+共用前文实例 `AC.Small.law120`。
+
+共用前文实例 `AC.Small.eventual120`。
+
+## F8 · `AC.Limit.LP_iff_full`
+
+```text
+#print axioms AC.Limit.LP_iff_full
+'AC.Limit.LP_iff_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。
+
+共用前文实例 `AC.Small.law120`。
+
+共用前文实例 `AC.Small.eventual120`。
+
+## F8 · `AC.Limit.LP_iff_surjective`
+
+```text
+#print axioms AC.Limit.LP_iff_surjective
+'AC.Limit.LP_iff_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。
+
+共用前文实例 `AC.Small.law120`。
+
+共用前文实例 `AC.Small.eventual120`。
+
+## F8 · `AC.Limit.off_support_zero`
+
+```text
+#print axioms AC.Limit.off_support_zero
+'AC.Limit.off_support_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。
+
+共用前文实例 `AC.Small.law120`。
+
+共用前文实例 `AC.Small.eventual120`。
+
+## F8 · `AC.Limit.zeroLaw_on_K`
+
+```text
+#print axioms AC.Limit.zeroLaw_on_K
+'AC.Limit.zeroLaw_on_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。
+
+共用前文实例 `AC.Small.law120`。
+
+共用前文实例 `AC.Small.eventual120`。
 
 ## F4 · fibrekit 逐项核对
 
