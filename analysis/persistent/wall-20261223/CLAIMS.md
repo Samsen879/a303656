@@ -1339,3 +1339,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 按 T 的次幂相对余量回收原生高度。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-68
+Lane / sub-task / target: A / (N) / 短关系与高度的同时实现 / P196 与 (N)
+Headline (one sentence): 1/8 的半径与 3/4 的行数在主幂上同时能达，精确单方向高度和原生逐颗密度都可保留。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 给 t∈[0,1/8] 及趋零的非增 b(Z)=Z^(−o(1))。可在原生前缀后改动到 Z ≤Z b(Z) 颗，保留全表 (LQ1)。任意晚有原 S 内面板，每颗 h=g=D=X^(.5+o(1))>√p，最短关系 ≥X^(t−o(1))，用 X^(.5+2t+o(1)) 个单点及零线以 c=01 全盖。t≤1/12 时第二表在指定部分实核二阶 <.955。
+Hypotheses / conditions (verbatim): 局部底数，起点未有效化，b 先给，负面每颗一个固定 target。正面只用替换集合与 p≤10^9 真前缀，对每份固定 targets 和四类。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-62–67，P195。
+Proof location (section numbers of this report): TRADEOFF.md §§1–4。
+Most fragile step: 小标号一次共同选取，通过概率与全部关系求和。大标号每项分开，按 T⁴<p 反求关系数；先计所有候补的加入预算。
+Numerical checks done (what, code location, result): code/thin_sample.py 在 1888 条关系上验证两类贡献者与 3192 种小标号选取。code/radius.py 验 12 档幂和 4338 颗整表。
+What this does NOT show: 1/8 是零线加单点、两阶相同近根号的主幂，不是一般多点纤维的极限。不保留整除。
+Inputs still missing for the target: 需要多方向的原生支持或约束指定目标在各投影上的共同作用。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 把单点计算同多点原生 incidence 的差距列入报告。
+=== END CARD ===
+```
