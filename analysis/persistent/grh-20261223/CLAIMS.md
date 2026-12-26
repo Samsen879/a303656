@@ -217,3 +217,21 @@ Inputs still missing for the target: 其它段、远端未控标签及交叉。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 对每个可独立重放的 top 段直接计费，最终同原价合表。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-13
+Lane / sub-task / target: A / 大 top 的跨窗 Schur 估计 / N-COND
+Headline (one sentence): 在真实素数上消去一个对数，得到适用于全部窗合并的逐颗并集二阶费用上界。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): PRICE (42)–(48)，Y≥e^24，任一 M≥Y 的有限惰性素数子面板，第一矩和二阶矩按各自价格在同一标签处分配，κ 保持原值。整组只付第一矩亦可。
+Hypotheses / conditions (verbatim): 真实底数 9 和 25，原递增 schedule C，统一 parity、各素数的 targets 固定。同一历史允许面板其它素数任意。无 GRH 输入。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P20、P135、P209、P218，R01 §4。
+Proof location (section numbers of this report): PRICE.md §§1.1–1.5。
+Most fragile step: 条件配对转 Haar 后才使用独立性，(45) 中 n 下端的点质量和 (47) 中 J(d) 消去。
+Numerical checks done (what, code location, result): code/price.py 的 55798 个筛命中、10000 个系数、14828 个大 M 行、37634 个投影及 36900 个分配比较通过。
+What this does NOT show: 不证明所有素数相加会收敛，不允许把各个 Z_i 替换进 T。
+Inputs still missing for the target: 对保留标签总量的原生算术控制。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 结合两轴分裂模数和整除高度，对大 p 列出可删除的明确范围。
+=== END CARD ===
