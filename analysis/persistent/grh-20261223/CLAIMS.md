@@ -397,3 +397,21 @@ Inputs still missing for the target: 在 (C4) 的实际行内与分裂误差匹�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用 (97) 同时限制 q、d 和 A，在 3/13 的左侧排除全部未付行。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-23
+Lane / sub-task / target: A / 原 (12) 在 3/13 左侧 / N-COND
+Headline (one sentence): 短比与长比给出互补的 d 行限制，把原历史下的临界非零目标压到六颗加十六颗大素因子。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): TWO_RATIOS §2，V≥10^15，X^.115<A≤X^.231/P，除 (98) 外的全部标签在任意有限面板、同一完整历史下合计范数 <10^−17。特别是 A≤X^(3/13)/Q³ 无残余，Q=exp(2·10^10)P^10000。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、05、07、10、20 §3、22，746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P20 (T1)、P226 (C4)。
+Proof location (section numbers of this report): TWO_RATIOS.md §§2–2.5，RATIO.md §3。
+Most fragile step: dW 太大时由短比推出 h_* 很大，接着才能由长比压低 W。在补乘因子时 q 已给定这一点仍不可丢。
+Numerical checks done (what, code location, result): code/sixteen.py，固定参数和仿射端点全通过，26 组 1196 项极值和 5120 个缩尺投影行过检。
+What this does NOT show: (98) 本身的费用未知，未解大 C 和早期桥段。
+Inputs still missing for the target: (98) 及其上方的短轴、早期桥段算术输入。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 查明 (98) 下的危险行，并核能否从 d 已含的素因子上获得额外节省。
+=== END CARD ===
