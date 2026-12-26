@@ -307,3 +307,21 @@ Inputs still missing for the target: 需要拼入 GRH 下的短模数计数，�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 在早期窗分零目标与非零目标，分别用 C 和 A 的分裂。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-18
+Lane / sub-task / target: A / 桥段早期的逐共同阶总量 / N-COND
+Headline (one sentence): 自 j=960 等九个起点可按共同阶的对数幂为所有零目标小 C 和非零目标小 A、B 支付全窗费用。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): EARLY (68)–(69) 及表。对所有奇 D>1，低于 t_0 的权为零，其余 a_D≤K(log D/t_0)^u，则共同阶平方费用 ≤K²e^−R。实际历史的 U_0 取零目标 C≤Y_0 或非零目标 A≤Y_1、B≤X^0.3。
+Hypotheses / conditions (verbatim): (68) 用原 schedule C 和非负权，(69) 用任意有限原生面板、任意固定 parity 和 targets、同一原历史。不需 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-13、15、17；746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P33 (G5)。
+Proof location (section numbers of this report): EARLY.md §§2–2.3。
+Most fragile step: (73) 中须取 log D 无上界的完整上确界 G_u，不能总取 t=t_0。
+Numerical checks done (what, code location, result): code/grid.py，九组比率均 <0.819，(69) 的小规模共同阶计数和倒数和上界均通过。
+What this does NOT show: 不是从 j=960 起全体长轴的价格，未处理 U_0 外指标。
+Inputs still missing for the target: 指标分裂的误差余量与更早的桥段。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用 (64) 及六阶矩补小指标以外的长轴部分。
+=== END CARD ===
