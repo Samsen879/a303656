@@ -1,3 +1,3 @@
 module
 
-public import Mathlib.Init
+public import A303656lean.Coin

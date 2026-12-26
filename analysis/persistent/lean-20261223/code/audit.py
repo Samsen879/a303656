@@ -1,0 +1,126 @@
+"""Run from the Lake root with python3 -B code/audit.py [--check]."""
+from pathlib import Path
+import argparse
+import json
+import re
+import subprocess
+
+here = Path(__file__).resolve().parent.parent
+repo = here.parents[2]
+parser = argparse.ArgumentParser()
+parser.add_argument("--check", action="store_true", help="verify the committed documents without writing")
+args = parser.parse_args()
+refs = {
+    "D": "analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md",
+    "T": "analysis/persistent/n-tail-20261213/TARGET.md",
+    "E": "analysis/persistent/n-tail-20261213/ENERGY.md",
+    "Y": "analysis/persistent/n-tail-20261213/SHAPES.md",
+    "R": "analysis/wave3/R4/card.md",
+    "P": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+    "A": "analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md",
+    "M": "analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py",
+}
+entries = json.loads((here / "code/theorems.json").read_text())
+allowed = {"propext", "Classical.choice", "Quot.sound"}
+files = sorted((here / "A303656lean").glob("**/*.lean")) + [here / "A303656lean.lean"]
+for file in files:
+    source = file.read_text()
+    banned = re.search(r"\b(sorry|admit|axiom|native_decide|sorryAx|implemented_by)\b", source)
+    if banned:
+        raise SystemExit(f"{file}: prohibited token {banned.group()}")
+
+names = list(dict.fromkeys("AC." + n for row in entries
+                          for n in [row["name"], *row["examples"]]))
+if not names or any(not row["examples"] for row in entries):
+    raise SystemExit("Every result requires a named example")
+directives = ["import A303656lean"]
+for n in names:
+    directives += [f"#check @{n}", f"#print axioms {n}"]
+run = subprocess.run(["lake", "env", "lean", "--stdin"], input="\n".join(directives) + "\n",
+                     text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, cwd=here)
+if run.returncode:
+    raise SystemExit(run.stdout)
+proofs, types = {}, {}
+text = run.stdout
+for name in names:
+    marker = f"'{name}' "
+    check, sep, tail = text.partition(marker)
+    if not sep:
+        raise SystemExit(f"No #print axioms for {name}\n{text}")
+    match = re.match(r"(does not depend on any axioms|depends on axioms:\s*\[[^\]]*\])", tail, re.S)
+    if not match:
+        raise SystemExit(tail)
+    axioms = match[0]
+    text = tail[match.end():].lstrip()
+    proofs[name] = marker + axioms
+    types[name] = check.strip()
+    if axioms == "does not depend on any axioms":
+        continue
+    match = re.fullmatch(r"depends on axioms:\s*\[([^\]]*)\]", axioms, re.S)
+    if not match or set(re.split(r",\s*", match[1])) - allowed:
+        raise SystemExit(f"Unexpected dependencies for {name}\n{axioms}")
+if set(proofs) != set(names):
+    raise SystemExit("The audit output did not cover every requested theorem")
+
+def locate(name):
+    short = name.split(".")[-1]
+    hits = []
+    for f in files:
+        # Main theorems and their examples use an explicit ':= by' proof.
+        match = re.search(rf"^(?:theorem|lemma) (?:[\w.]+\.)?{re.escape(short)}(?=[ \n(\[])(.*?) := by\s*\n",
+                          f.read_text(), re.M | re.S)
+        if match:
+            line = f.read_text().count("\n", 0, match.start()) + 1
+            hits.append((f.relative_to(here), line, match.group(0).split(" := by\n")[0].strip()))
+    if len(hits) != 1:
+        raise SystemExit(f"Expected one source for {name}, got {len(hits)}")
+    return hits[0]
+
+def citation(spec):
+    key, span = spec.split(":")
+    first, *end = map(int, span.split("-"))
+    last = end[0] if end else first
+    path = refs[key]
+    lines = (repo / path).read_text().splitlines()
+    if not (0 < first <= last <= len(lines)):
+        raise SystemExit(spec)
+    excerpt = "\n".join(lines[first-1:last])
+    return (f"[`{path}` L{first}–{last}](../../../{path}#L{first}-L{last})\n\n"
+            f"~~~~text\n{excerpt}\n~~~~")
+
+statement = ["# 主定理逐项对照",
+             "源文件摘录保留 Lean 原文。其下的 `#check @…` 给出包含节变量的完整类型。原文行号对应基准提交 `746e4ff051208df29c8ecaf2069cc1875ced14c8`。"]
+audit = ["# 公理与实例审计",
+         "在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。",
+         f"共 {len(entries)} 个主定理条目，连同实例共检查 {len(names)} 个不同声明。"]
+listed_examples = set()
+for row in entries:
+    name = "AC." + row["name"]
+    file, line, src = locate(name)
+    heading = f'## {row["goal"]} · `{name}`'
+    statement.extend([heading, f"[`{file}` L{line}]({file}#L{line})", f"```lean\n{src}\n```",
+                      f"```text\n{types[name]}\n```"])
+    statement.extend(citation(spec) for spec in row["refs"])
+    statement.append(row["comparison"])
+    ex = ["AC." + e for e in row["examples"]]
+    statement.append("实例见 " + "、".join(f"`{e}`" for e in ex) + "。")
+    audit.extend([heading, f"```text\n#print axioms {name}\n{proofs[name]}\n```", row["test"]])
+    for e in ex:
+        if e in listed_examples:
+            audit.append(f"共用前文实例 `{e}`。")
+            continue
+        listed_examples.add(e)
+        example_file, example_line, _ = locate(e)
+        audit.extend([f"[`{e}`]({example_file}#L{example_line})",
+                      f"```text\n{types[e]}\n#print axioms {e}\n{proofs[e]}\n```"])
+extra = here / "code/fibrekit-output.md"
+if extra.exists():
+    audit.append(extra.read_text().strip())
+for doc, paragraphs in [("STATEMENTS.md", statement), ("AUDIT.md", audit)]:
+    expected = "\n\n".join(paragraphs) + "\n"
+    if args.check:
+        if (here / doc).read_text() != expected:
+            raise SystemExit(f"Stale {doc}")
+    else:
+        (here / doc).write_text(expected)
+print(f"Checked {len(entries)} statements and {len(names)} axiom lists.")
