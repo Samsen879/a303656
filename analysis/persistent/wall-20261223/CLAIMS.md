@@ -1159,3 +1159,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 检验哪些跨标签关系能区别同一低位的两种联合律。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-59
+Lane / sub-task / target: A / 低位逐格各取最大 target / P196 与 (N)
+Headline (one sentence): 同一对乘法子群的投影格按比值分组后，逐格取最大再平均仍有三次根界。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): (V1) 平均非零最大点数 ≤1+4(Lλ)^(1/3)+4L/p，其中 λ 是商群中比值的最大原子。对 (Y11) 随机方向，任一给定 d,低位，(V2) 含零；(V3) 及 e₀≤X^(3γ) 给 (V4)。
+Hypotheses / conditions (verbatim): p 奇素数，L 为两个乘法子群阶之积。模型应用为 RATIO §2 惰性素数，F,A,B′,C′ 两两互素，各公共完整素数幂上独立抽取两个单位，比例允许按至少半数单位筛选。常数有效。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-NTAIL-225 §1 (C1)；P-WALL-47 (Y11) 的参数化。
+Proof location (section numbers of this report): RATIO.md §§1–3。
+Most fragile step: 选到最大值的 target 可各自不同，归一到 1 后只有不同比值给出的有序陪集对必互异。余位全子群的积的阶为 D/d。
+Numerical checks done (what, code location, result): code/ratio_classes.py。153710 格，18762 前缀，另做 4104 个带权分布，其中 488 个有 e₀>1，全部通过。
+What this does NOT show: 不能去掉比值最大原子因子，局部底数的条件平均不是原生 3,5 的逐颗上界。
+Inputs still missing for the target: 给定同轮一组前缀时需要控制实际比值的联合分布。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用同一份方向实现全部前缀的条件上界，转为原核首次命中概率。
+=== END CARD ===
+```
