@@ -91,3 +91,21 @@ Inputs still missing for the target: 正常部分的二阶计价、更大的 A �
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 把 (10)–(11) 与双指标、真实 μ 和 Euler 小 top 合并。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-06
+Lane / sub-task / target: A / 显式长轴起点及跨窗项 / N-COND
+Headline (one sentence): 将 P212 的 k=100 长轴范围在 D-CRIT (12) 中的起点降至窗号 524288，合并范数至多 0.000002。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): MOMENTS §3 (13)。任意有限惰性面板、任意固定 parity 和每颗的固定 targets，在同一原始 schedule C 历史上，合并所有 X=2^j<p≤2X、j≥524288、A≤X^(1/8) exp(−0.39√log X) 的标签，∑κ_q E α_q² 的平方根至多 2·10^−6。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、P-GRH-05；746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P209 (W1)–(W4)、P212 (W7)、D-CRIT §§2–5、10。无外部输入。
+Proof location (section numbers of this report): MOMENTS §§1、3.1–3.4，(16)–(18)。
+Most fragile step: 对所有窗的例外及小 top 合并再用真实二阶矩的线性界，不能逐项操作 (9)。
+Numerical checks done (what, code location, result): python3 -I -B -S code/long.py 核有理常数、11518 个标签、83530 个有序项、2484 次光滑因子选择，全通过。
+What this does NOT show: 不是原 (W6) 在同一起点的 Y 上界，也未将 p 起点降至可筛范围。
+Inputs still missing for the target: 其它短轴、桥段与总余量。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 从此处分离更短轴，用有权分裂计数及非零交点处理。
+=== END CARD ===
