@@ -4726,5 +4726,140 @@
       "Small.mask_test"
     ],
     "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.empirical_mixed",
+    "refs": [
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。原文将所述固定模数余类一阶矩乘 f_q(a) 求和。这里对任意实权重、任意 X 给出该有限恒等式。闭区间端点和分母不变。",
+    "examples": [
+      "Small.window120"
+    ],
+    "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.first_mixed",
+    "refs": [
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。原文的 q/X 归一化改写为 1/X 及极限 f_q(a)/q，q 正故等价。由逐类极限推出混合矩，任意序列适用。未在此处证明原文的算术输入。",
+    "examples": [
+      "Small.window120"
+    ],
+    "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.second_periodic",
+    "refs": [
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。与文中周期性一步等价，使用完整 f_q 和真实 Haar 二阶矩。",
+    "examples": [
+      "Small.window120"
+    ],
+    "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.expand_error",
+    "refs": [
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。逐个 X 展开式 (12) 左边，适用于任意实序列。",
+    "examples": [
+      "Small.window120"
+    ],
+    "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.error_iff_second",
+    "refs": [
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。给定逐类一阶矩，均方差的极限是 c−‖f_q‖² 当且仅当二阶矩极限为 c。原文使用正向的充分性，此处另证必要性。",
+    "examples": [
+      "Small.window120"
+    ],
+    "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.first_profile",
+    "refs": [
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 与 [原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。用周期函数 f_q 测试模 d 的逐类一阶矩，d∣q 时无条件成立。这只是周期权重的检验。",
+    "examples": [
+      "Small.window120"
+    ],
+    "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.profile_error",
+    "refs": [
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29)。在真实周期函数 f_q 与它的投影 f_d 上无条件验证相应的极限差公式，适用于每个 d∣q。未用周期函数替换 (I.3) 陈述中的 W。",
+    "examples": [
+      "Small.window120"
+    ],
+    "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.I3_iff_second",
+    "refs": [
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 与 [原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29)。保留 W 的固定剩余类一阶矩为前提。在这一前提下原文 (I.3) 与 W 的窗口二阶矩极限 C 等价，反推只用模 1。原文中从矩形到 W 的带权转移尚未形式化。",
+    "examples": [
+      "Small.window120"
+    ],
+    "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.V_by_moments",
+    "refs": [
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 与 [原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29)。由 W 的逐类一阶矩和全局二阶矩推出 R1 的窗口结论。两项都是尚待证明的显式算术假设，故比无条件 V 弱。",
+    "examples": [
+      "Small.window120"
+    ],
+    "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.from_inputs",
+    "refs": [
+      "V:17-21",
+      "P:46-54",
+      "A2:9-9",
+      "T:46-54"
+    ],
+    "comparison": "[A2 原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)、[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 与 [原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29)。把实际函数 W 的两个矩、底数 5 的引理 8、旧证书及全称尾条件合成例外集密度结论。此条件推论未给出五项输入的证明。",
+    "examples": [
+      "Small.window120",
+      "Small.sample_tail",
+      "Small.frozen147",
+      "Small.mask_test"
+    ],
+    "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。另用模 7、49、147 核验引理 8 到相对二阶矩的有限步骤。"
   }
 ]

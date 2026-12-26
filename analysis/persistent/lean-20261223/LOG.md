@@ -444,3 +444,22 @@
 - 18:15　VMoments 单文件预检退出码 0。
 - 18:15　把整库合并导入设为 Lake 默认构建目标 MathlibSmoke。lake build 返回 0。
 - 18:15　核对整库构建日志，31 批分别由 Lake 完成。最长一批 948 秒，采样最高 PSS 3097 MiB。更新 TOOLCHAIN.md。
+- 18:15　Lake 构建 VMoments 返回 0。
+- 18:15　VExample 单文件预检退出码 0。
+- 18:16　Lake 构建 VExample 返回 0。
+- 18:18　V 的逐类矩与均方差等价改写、模 120/24/1 的周期权重实例编译通过。检查新增定义索引和 161 段 PDF 对照摘录的路径与页内行号。开始不复用审计缓存的全量核验。
+- 18:20　Lebesgue 单文件预检退出码 1。
+- 18:20　Lebesgue 单文件预检退出码 1。
+- 18:20　Lebesgue 单文件预检退出码 0。
+- 18:20　CutLimit 单文件预检退出码 0。
+- 18:21　CutCheck 单文件预检退出码 0。
+- 18:23　SharedLift 单文件预检退出码 1。
+- 18:23　SharedLift 单文件预检退出码 0。
+- 18:24　LiftPanel 单文件预检退出码 0。
+- 18:25　LiftPanel 单文件预检退出码 0。
+- 18:26　LiftCheck 单文件预检退出码 1。
+- 18:26　LiftCheck 单文件预检退出码 0。
+- 18:27　按 R4 的整数推论回查 genuine 假设的作用。在 .lake 预检模平方 tame lift、四类共享和倍率 1729 的双向判据。复核 7、19 的输出 lifts 9、23 没有覆盖任一完整 parity。
+- 18:28　再次运行 fibrekit.py 与 ACP model.py 对照，两个 --check 串行返回 0。
+- 18:28　全量生成公理与陈述审计返回 0，Checked 365 statements and 476 axiom lists (476 fresh).
+- 18:28　再次确认原始 commit 为祖先，身份、路径和忽略状态符合要求。181 个模块均从库入口可达。顶层 MathlibSmoke 与项目主库合并构建。

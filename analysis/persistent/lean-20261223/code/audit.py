@@ -30,7 +30,7 @@ refs = {
 }
 entries = json.loads((here / "code/theorems.json").read_text())
 allowed = {"propext", "Classical.choice", "Quot.sound"}
-files = sorted((here / "A303656lean").glob("**/*.lean")) + [here / "A303656lean.lean"]
+files = sorted((here / "A303656lean").glob("**/*.lean")) + sorted(here.glob("*.lean"))
 for file in files + sorted((here / "code").glob("*.lean")):
     source = file.read_text()
     banned = re.search(r"\b(sorry|admit|axiom|native_decide|sorryAx|implemented_by)\b", source)
@@ -154,11 +154,77 @@ def citation(spec):
     return (f"[`{path}` L{first}–{last}](../../../{path}#L{first}-L{last})\n\n"
             f"~~~~text\n{excerpt}\n~~~~")
 
+def definitions(module, identifiers):
+    """Include the actual definitions, without retyping the hypotheses."""
+    file = Path("A303656lean") / (module + ".lean")
+    lines = (here / file).read_text().splitlines()
+    blocks = []
+    for ident in identifiers.split():
+        decl = re.compile(r"^(?:noncomputable )?(?:abbrev|def) " + re.escape(ident) + r"(?=\s|$)")
+        found = [i for i, line in enumerate(lines) if decl.match(line)]
+        if len(found) != 1:
+            raise SystemExit(f"Missing or ambiguous definition {file} {ident}")
+        start = found[0]
+        end = start + 1
+        while end < len(lines) and lines[end].startswith(" "):
+            end += 1
+        blocks.append((start+1, "\n".join(lines[start:end])))
+    refs = "、".join(f"[L{i}]({file}#L{i})" for i, _ in blocks)
+    snippet = "\n\n".join(block for _, block in blocks)
+    return f"`{file}` {refs}\n\n```lean\n{snippet}\n```"
+
+@cache
+def pdf_pages(path):
+    full = (repo / path).resolve()
+    if full.parent != repo / "analysis/triage_wave_2026_11_14/source/full_reports":
+        raise SystemExit(f"Unexpected PDF path {path}")
+    pages = subprocess.check_output(["pdftotext", "-layout", str(full), "-"]).decode().split("\f")
+    return [page.splitlines() for page in pages]
+
+def pdf_citations(comparison):
+    pattern = (r"\[[^\]]+? PDF 第 (\d+) 页 L(\d+)(?:–(\d+))?（按 pdftotext -layout 逐页计行）\]"
+               r"\(\.\./\.\./\.\./([^)]+?)#page=(\d+)\)")
+    for page, begin, end, path, target in re.findall(pattern, comparison):
+        lines = pdf_pages(path)[int(page)-1]
+        first, last = int(begin), int(end or begin)
+        if page != target or not (0 < first <= last <= len(lines)):
+            raise SystemExit(f"Invalid PDF range {path} {page} {first}–{last}")
+        # Escape embedded font control codes rather than guessing a mathematical glyph.
+        def safe(line):
+            return "".join(c if ord(c) >= 32 else f"\\x{ord(c):02x}" for c in line).rstrip()
+        block = "\n".join(f"{i:2d} | {safe(lines[i-1])}".rstrip() for i in range(first, last+1))
+        yield (f"<details><summary>{path} 第 {page} 页 L{first}–{last} 原文摘录</summary>\n\n"
+               f"~~~~text\n{block}\n~~~~\n\n</details>")
+
 statement = ["# 主定理逐项对照",
              "源文件摘录保留 Lean 原文。其下的 `#check @…` 给出包含节变量的完整类型。原文行号对应基准提交 `746e4ff051208df29c8ecaf2069cc1875ced14c8`。"]
 audit = ["# 公理与实例审计",
          "在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。",
          f"共 {len(entries)} 个主定理条目，连同实例共检查 {len(names)} 个不同声明。"]
+
+statement.extend([
+    "## 定义和条件的索引",
+    "下列摘录保留源文件中的节变量。各主定理的完整量词见相应的类型输出。",
+    "### F1–F3 的概率核和代价",
+    definitions("Coordinates", "Point Adapted"),
+    definitions("Kernel", "Schedule badFactor goodFactor r charge κ bit"),
+    definitions("Adaptive", "past through alpha multiplier density E mass P"),
+    definitions("Moment", "phi psi"),
+    definitions("Panel", "roundAt Psi"),
+    definitions("Trace", "lower shared C"),
+    "### F4–F6 的素数、纤维与量词",
+    definitions("Inert", "Inert IP Parity value h g grid"),
+    definitions("Fibre", "fibreOn fibreSize largest fibre omega weight"),
+    definitions("Criterion", "Panel Targets ambient Avoids NoCover tops bill periodWeight"),
+    definitions("ScheduleC", "schedC initial Beyond tailBill TailBound TailCondition"),
+    definitions("Extension", "oldCharge OldCertificate"),
+    definitions("Energy", "J EqualCondition"),
+    definitions("Ratio", "Y3 RatioCondition"),
+    "### F7 的局部函数和整数障碍",
+    definitions("Profile", "term termPeriod axis factor summand F f LP"),
+    definitions("IntegerCRT", "residual obstructs jointNR exceptional"),
+])
+
 def append_obligations():
     source = (here / "A303656lean/Limit.lean").read_text()
     cut = source.index("def finite ")
@@ -177,7 +243,20 @@ def append_obligations():
         "V 对应 [式 (1)](../../../" + path + "a303656_lane_v_audit_20261112.pdf#page=4)"
         "和 [§7.2](../../../" + path + "a303656_lane_v_audit_20261112.pdf#page=30)。"
         "指标为自然数，闭区间 [X,2X] 的分母为 X。X=0 的取值不影响上极限。"
-        "该表述以阶乘序列指定的极限代表计算零集，需另外核实 Convergence。",
+        "该表述以阶乘序列指定的极限代表计算零集。AC.Limit.convergence 已无条件证明 Convergence，早期接口中显式的收敛前提在后面的合成定理中已解除。",
+        "### F8 仍需的算术输入",
+        "AC.Tail.A2_of_L8 使用底数 5 的 PrimeTail。整数 P=n+5，axis 见 F7 定义。"
+        "AC.Limit.V_from_I3 使用真实 W 的 I3。AC.Limit.V_by_moments 给出一组充分条件 First 与 Second。",
+        definitions("PrimeFiltration", "primes"),
+        definitions("Rough", "Smooth"),
+        definitions("EulerBound", "PrimeTail"),
+        definitions("Weight", "pairs r2 shift domain totalR W"),
+        definitions("Periodic", "empirical"),
+        definitions("L2Limit", "C"),
+        definitions("Threshold", "residue errorAt squareErr energy I3"),
+        definitions("VMoments", "progression FirstAt First Second"),
+        "以下 PDF 摘录来自 Poppler 25.03.0 的 pdftotext -layout，按页用 splitlines() 编号。"
+        "控制字符转义，删除行尾空白。公式的根号、上下标及部分运算符可能在文本层缺失，原版式见每条链接所指页面。",
     ])
 
 
@@ -194,6 +273,7 @@ for row in entries:
                       f"```text\n{types[name]}\n```"])
     statement.extend(citation(spec) for spec in row["refs"])
     statement.append(row["comparison"])
+    statement.extend(pdf_citations(row["comparison"]))
     ex = ["AC." + e for e in row["examples"]]
     statement.append("实例见 " + "、".join(f"`{e}`" for e in ex) + "。")
     audit.extend([heading, f"```text\n#print axioms {name}\n{proofs[name]}\n```", row["test"]])

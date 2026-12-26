@@ -1,4 +1,4 @@
-F1–F7 全部完成。F8 已将 A2 归约到引理 8 的底数 5 输入，并将 V 归约到 (I.3) 第一等式。
+F1–F7 已完成，F8 已将 A2 归约到引理 8 的底数 5 版本，并证明 W 的两个矩估计足以推出 V。
 
 ## 已形式化的定理
 
@@ -93,6 +93,10 @@ F1–F7 全部完成。F8 已将 A2 归约到引理 8 的底数 5 输入，并�
 | `AC.Tail.weight_drop`、`AC.Tail.tail_horizon`、`AC.Tail.tail_band`、`AC.Tail.T9` | A2 第 8–9 页，引理 8 ⇒ 定理 9 的底数 5 版本 |
 | `AC.Tail.A2_of_L8`、`AC.Tail.POS_iff_LP_of_L8`、`AC.Tail.density_of_L8`、`AC.Tail.from_tail` | R2 L9、R1 L17–21、D-CRIT §10 的条件合成 |
 | `AC.Small.orders7`、`AC.Small.sample_tail`、`AC.Small.frozen147` | A2 式 (11)、(16) 的有限实例 |
+|`AC.Limit.empirical_mixed`、`AC.Limit.first_mixed`、`AC.Limit.second_periodic`、`AC.Limit.expand_error`|V 第 19 页 §4.3，闭区间上逐类求和与混合矩|
+|`AC.Limit.first_profile`、`AC.Limit.profile_error`、`AC.Small.window120`|V 第 18–19 页，实际周期函数和约数投影的无条件实例|
+|`AC.Limit.error_iff_second`、`AC.Limit.I3_iff_second`、`AC.Limit.V_by_moments`|V 第 19、29 页，在一阶矩条件下 (I.3) 与二阶矩的等价性及条件推论|
+|`AC.Limit.from_inputs`|R1 L17–21、R2 L9、TARGET L41–54 的条件合成|
 
 ## FINDINGS
 
@@ -114,6 +118,10 @@ F8 的 SecondBound、L² 与几乎处处收敛、ρ 的密度和条件期望均�
 
 `I3` 是原文 (I.3) 第一等式，即每个固定 q 上实际 W 与 f_q 之差的窗口均方趋于 ‖f∞−f_q‖²。保留了完整指数域和零余数。模 120 的定模实例只把真实 f₁₂₀ 在四个最小值类上置零，证明对应频率 1/30 与上界 2/15。该实例没有代替 W 的算术估计。
 
+在原始 W 上，`First` 要求每个固定 q、a 的 [X,2X] 剩余类和除以 X 趋于 f_q(a)/q。`Second` 要求 W² 的同窗平均趋于 C=∫f∞²dH。给定 First，(I.3) 与 Second 等价。尚缺格点一阶矩、平移相关的二阶矩和带权区域转移。由真实周期函数 f₁₂₀ 检验模 24 全部类，模 120 的 50 类极限为 7π/1800，和模 1 的均方差极限为 11π²/96。
+
+`AC.Limit.from_inputs` 的五项前提是 PrimeTail、First、Second、OldCertificate 与 TailCondition。没有无条件推出 (N)、LP、POS 或 density(E)=0。
+
 四个独立 Haar 输入的连续像给出实际输出律 ρ。核验模 120 余类 50 的 ρ 质量为 7/1800，四个零输入的输出模 120 为 106。50 类的极限函数积分为 π·7/1800，存在支集内极限严格为正的点。已知支集外逐点为零，在 PrimeTail 下亦有 H({f∞=0} ∩ supp ρ)=0。
 
 命题 13 对任意有限素数集 P，采用公共步长 2∏(p−1)，p=5 选底数 3，其他坐标选 5。所得模数充分，未要求最小。验证 P={5} 时 f₆₂₅=f₅，模 5 零类上 μ 质量为 0，ρ 质量为 4/25。
@@ -130,4 +138,4 @@ Romanoff 级数采用阶的二进分段，保留 5 的全部幂。所证辅助�
 
 ## 唯一最好的下一步
 
-分离 V 的固定剩余类一阶矩与二阶矩输入，验证它们如何给出 (I.3) 第一等式。
+按 A2 第 8–9 页的证明形式化底数 5 的引理 8，先精确陈述 PS02 在有限区间 (7) 上的输入。

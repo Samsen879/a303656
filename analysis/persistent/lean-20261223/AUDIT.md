@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 355 个主定理条目，连同实例共检查 465 个不同声明。
+共 365 个主定理条目，连同实例共检查 476 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -5360,6 +5360,135 @@ P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 4
 P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。
 
 共用前文实例 `AC.Small.orders7`。
+
+共用前文实例 `AC.Small.sample_tail`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+共用前文实例 `AC.Small.mask_test`。
+
+## F8 · `AC.Limit.empirical_mixed`
+
+```text
+#print axioms AC.Limit.empirical_mixed
+'AC.Limit.empirical_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。
+
+[`AC.Small.window120`](A303656lean/VExample.lean#L14)
+
+```text
+AC.Small.window120 : AC.Limit.FirstAt (AC.Limit.profile 120) 24 ∧
+  Filter.Tendsto (AC.Limit.empirical (AC.Limit.progression (AC.Limit.profile 120) 120 50)) Filter.atTop
+      (nhds (Real.pi * (7 / 1800))) ∧
+    Filter.Tendsto (AC.Limit.empirical fun n => AC.Limit.profile 120 n ^ 2) Filter.atTop
+        (nhds (Real.pi ^ 2 * (107 / 96))) ∧
+      Filter.Tendsto (AC.Limit.empirical (AC.Limit.errorAt (AC.Limit.profile 120) 1)) Filter.atTop
+          (nhds (Real.pi ^ 2 * (11 / 96))) ∧
+        0 < Real.pi ^ 2 * (11 / 96)
+#print axioms AC.Small.window120
+'AC.Small.window120' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Limit.first_mixed`
+
+```text
+#print axioms AC.Limit.first_mixed
+'AC.Limit.first_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。
+
+共用前文实例 `AC.Small.window120`。
+
+## F8 · `AC.Limit.second_periodic`
+
+```text
+#print axioms AC.Limit.second_periodic
+'AC.Limit.second_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。
+
+共用前文实例 `AC.Small.window120`。
+
+## F8 · `AC.Limit.expand_error`
+
+```text
+#print axioms AC.Limit.expand_error
+'AC.Limit.expand_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。
+
+共用前文实例 `AC.Small.window120`。
+
+## F8 · `AC.Limit.error_iff_second`
+
+```text
+#print axioms AC.Limit.error_iff_second
+'AC.Limit.error_iff_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。
+
+共用前文实例 `AC.Small.window120`。
+
+## F8 · `AC.Limit.first_profile`
+
+```text
+#print axioms AC.Limit.first_profile
+'AC.Limit.first_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。
+
+共用前文实例 `AC.Small.window120`。
+
+## F8 · `AC.Limit.profile_error`
+
+```text
+#print axioms AC.Limit.profile_error
+'AC.Limit.profile_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。
+
+共用前文实例 `AC.Small.window120`。
+
+## F8 · `AC.Limit.I3_iff_second`
+
+```text
+#print axioms AC.Limit.I3_iff_second
+'AC.Limit.I3_iff_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。
+
+共用前文实例 `AC.Small.window120`。
+
+## F8 · `AC.Limit.V_by_moments`
+
+```text
+#print axioms AC.Limit.V_by_moments
+'AC.Limit.V_by_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。
+
+共用前文实例 `AC.Small.window120`。
+
+## F8 · `AC.Limit.from_inputs`
+
+```text
+#print axioms AC.Limit.from_inputs
+'AC.Limit.from_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。另用模 7、49、147 核验引理 8 到相对二阶矩的有限步骤。
+
+共用前文实例 `AC.Small.window120`。
 
 共用前文实例 `AC.Small.sample_tail`。
 

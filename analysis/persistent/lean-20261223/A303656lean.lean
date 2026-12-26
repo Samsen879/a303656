@@ -178,3 +178,5 @@ public import A303656lean.PassTail
 public import A303656lean.EulerBound
 public import A303656lean.T9
 public import A303656lean.TailExample
+public import A303656lean.VMoments
+public import A303656lean.VExample
