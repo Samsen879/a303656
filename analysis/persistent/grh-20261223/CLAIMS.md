@@ -631,3 +631,21 @@ Inputs still missing for the target: 过大共同半指数、长短悬殊的非�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 在有大素因子的 B 上用按素数幂调整的行权。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-36
+Lane / sub-task / target: A / 长轴而短边半指数很大 / N-COND
+Headline (one sentence): 在第 640 窗起非零目标 A≤X^.115 且 B>X^.30 的范数小于 .020312，因而同一起点的完整长轴小于 .059652。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): CROSSING §1 (147) 全部 20 行，任取一行，J 以上所有窗同时计费。第 720 窗起同一 .115 部分 <.006161，第 2048 窗起 a=.130 时 <.003589，第 3072 窗起 a=.134 时 <.009746。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 原 schedule C，任一 parity 和逐素数全行固定 targets，全部历史。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、13、19、30、35；基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4) 和 P20 (T1)。
+Proof location (section numbers of this report): CROSSING.md §§1–6，长轴合并用 BANDS (135)。
+Most fragile step: (150) 按降序且带重数。小因子剩积小于 L u^(1/3) 后，(154) 才能强制三颗大素因子，并要容许重复。
+Numerical checks done (what, code location, result): code/crossing.py 有理比较 20 行。30525 组越线检查和 161 个大素因子积通过。
+What this does NOT show: 未控制所有更短两轴，未给 Y 估值。
+Inputs still missing for the target: 小窗和极短轴的原生价格。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 合并各次仅用第一矩的子集，在同一历史中联合付款。
+=== END CARD ===
