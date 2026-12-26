@@ -361,3 +361,21 @@ Inputs still missing for the target: 更大半指数、共同半指数以及早�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 对 (85) 中四个大因子同时收取倒数权，越过 2/9 端点。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-21
+Lane / sub-task / target: A / 原 (12) 的 2/9 端点 / N-COND
+Headline (one sentence): log log X≥200 时，原历史覆盖包括 2/9 在内并再乘一个超多对数因子的整段。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): RATIO (90)，V=log X，log V≥200，Δ=V^ρ/(e^50(log V)^2)，ρ=3/(2·4^(1/3)+7/3)。每窗 X^0.115<A≤X^(2/9)exp(Δ) 的并在所有原历史下范数小于 3·10^−14。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、11、17、19–20；746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P20 (T1)、P228。
+Proof location (section numbers of this report): RATIO.md §§6.1–6.4。
+Most fragile step: (93) 的短约数只给 N_0 在 R 以上的部分；Euler 积要除去 J_odd(R)，每个有效 z_k 都必须超过 R。高度侧不能对所有 A 重计 f。
+Numerical checks done (what, code location, result): code/four.py，534 个粗数支撑、10868 颗实际标签的幂次分配、4500 个卷积和常数均通过。
+What this does NOT show: ρ 是增量对数的指数，未覆盖 2/9 以上任何固定正幂，也不涉及零目标的大 C 难题。
+Inputs still missing for the target: 其它短轴和桥段。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 对 (85) 的剩余高 d 行区分其两轴共享的因子。
+=== END CARD ===
