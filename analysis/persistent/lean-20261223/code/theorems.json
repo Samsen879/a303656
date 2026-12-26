@@ -2166,5 +2166,60 @@
       "Small.raw120"
     ],
     "test": "全部 120 个计数之和与平方和分别为 14400、1926000。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.InertMod.period_odd",
+    "refs": [
+      "R:12-12",
+      "A:27-28"
+    ],
+    "comparison": "原文截断需要的周期事实。显式处理正的 m、任意惰性素数幂与空积。用 Euler 定理和逐素数幂投影证明 ord_m(25) 为奇数。",
+    "examples": [
+      "Small.depths"
+    ],
+    "test": "m=1、49、19 的阶为 1、21、9，三进赋值为 0、1、2。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.f_resample",
+    "refs": [
+      "R:12-12",
+      "M:59-80",
+      "M:83-99"
+    ],
+    "comparison": "固定同一目标的通用有限平均恒等式。若按任一有限非空等权步长族平移第二指数后逐点化为另一模数的 integrand，则真实 f 相等。截断中这条逐点等式分别由两个素数的轨道均匀性证明。",
+    "examples": [
+      "Small.trim_power"
+    ],
+    "test": "m=49，2、3 的深度从 4、4 缩至 3、2，全部整数目标。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.L2_truncate",
+    "refs": [
+      "R:12-12"
+    ],
+    "comparison": "等价。InertMod m 要求 m 非零且每个素因子均为大于 3 的惰性素数。depthM 为 ord_m(25) 的 3-adic 赋值，m=1 时取 0。左右 f 按定义投影同一整数 A。",
+    "examples": [
+      "Small.trim_empty",
+      "Small.trim_power",
+      "Small.trim_both"
+    ],
+    "test": "m=1、49、19，分别核验 3 处深度截到 1、2、3。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.L2_truncate_pos",
+    "refs": [
+      "R:12-12"
+    ],
+    "comparison": "等价。自然数除法 (h+1)/2 等于 ceil(h/2)。先做数值截断，再用点态奇赋值判据证明多一层奇精度无法增加失败。",
+    "examples": [
+      "Small.trim_empty",
+      "Small.trim_both",
+      "Small.trim_witness"
+    ],
+    "test": "m=1 时删掉 3 处，m=19 时从深度 5 截至 2，A=2 有明确正支撑。"
   }
 ]

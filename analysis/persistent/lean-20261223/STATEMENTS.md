@@ -6625,3 +6625,163 @@ AC.Small.moments120 : (AC.avg fun x => AC.Local.F 120 ↑x.val) = 1 ∧
 等价。期望按 ZMod 120 均匀平均，二阶矩对 F 求平方。
 
 实例见 `AC.Small.raw120`。
+
+## F7 · `AC.Local.InertMod.period_odd`
+
+[`A303656lean/InertMod.lean` L59](A303656lean/InertMod.lean#L59)
+
+```lean
+theorem InertMod.period_odd (hm : InertMod m) : Odd (periodM m)
+```
+
+```text
+@AC.Local.InertMod.period_odd : ∀ {m : ℕ}, AC.Local.InertMod m → Odd (AC.Local.periodM m)
+```
+
+[`analysis/wave3/R4/card.md` L12–12](../../../analysis/wave3/R4/card.md#L12-L12)
+
+~~~~text
+| **L2 · 固定输出截断** | 对 \(q=2^\lambda3^\kappa m\)，其中 \(m\) 只含 inert \(p>3\) 的幂，令 \(h=v_3(\operatorname{ord}_m25)\)，空积取 \(h=0\)。投影**同一目标 \(A\)**，精确 profile 数值保留到深度 \((\min(\lambda,3),\min(\kappa,h+1))\)；仅判 positivity 时可取 \((\min(\lambda,3),\min(\kappa,2\lceil h/2\rceil))\)。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md` L27–28](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/REPORT.md#L27-L28)
+
+~~~~text
+- inert prime：`p ≡ 3 (mod 4)`，`p > 3`。`h3(p) = oddpart(ord_p 3)`，`h5(p) = oddpart(ord_p 5)`，`H_p = max(h3, h5)`，`L_p = lcm(ord_p 3, ord_p 5)`，`supp(p)` = 整除 `h3·h5` 的 odd primes。因为 `v_2(p−1) = 1`，`ord_p b ∈ {h, 2h}`。
+- parity class `c = (c1, c2) ∈ {0,1}²`：`α = c1 + 2a`，`β = c2 + 2b`，`(a, b) ∈ Ẑ²`。odd primes 的事件只依赖 `(a, b)` 的 odd-primary 坐标 `E_odd = ∏_{ℓ odd} Z_ℓ²`。
+~~~~
+
+原文截断需要的周期事实。显式处理正的 m、任意惰性素数幂与空积。用 Euler 定理和逐素数幂投影证明 ord_m(25) 为奇数。
+
+实例见 `AC.Small.depths`。
+
+## F7 · `AC.Local.f_resample`
+
+[`A303656lean/ProfileAverage.lean` L38](A303656lean/ProfileAverage.lean#L38)
+
+```lean
+theorem f_resample {q q' : ℕ} {A : ℤ} {S : Type*} [Fintype S] [Nonempty S]
+    (r : S → ℕ)
+    (h : ∀ x y : ℕ, avg (fun t => summand q A x (y + r t)) = summand q' A x y) :
+    f q A = f q' A
+```
+
+```text
+@AC.Local.f_resample : ∀ {q q' : ℕ} {A : ℤ} {S : Type u_1} [inst : Fintype S] [Nonempty S] (r : S → ℕ),
+  (∀ (x y : ℕ), (AC.avg fun t => AC.Local.summand q A x (y + r t)) = AC.Local.summand q' A x y) →
+    AC.Local.f q A = AC.Local.f q' A
+```
+
+[`analysis/wave3/R4/card.md` L12–12](../../../analysis/wave3/R4/card.md#L12-L12)
+
+~~~~text
+| **L2 · 固定输出截断** | 对 \(q=2^\lambda3^\kappa m\)，其中 \(m\) 只含 inert \(p>3\) 的幂，令 \(h=v_3(\operatorname{ord}_m25)\)，空积取 \(h=0\)。投影**同一目标 \(A\)**，精确 profile 数值保留到深度 \((\min(\lambda,3),\min(\kappa,h+1))\)；仅判 positivity 时可取 \((\min(\lambda,3),\min(\kappa,2\lceil h/2\rceil))\)。 |
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py` L59–80](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py#L59-L80)
+
+~~~~text
+def exponent_moduli(q, b1=3, b2=5):
+    """Periods N1, N2 of the eventual sequences T_b1, T_b2 modulo q."""
+    N1 = N2 = 1
+    for p, k in factorint(q).items():
+        pk = p ** k
+        if p != b1 and gcd(b1, p) == 1:
+            N1 = lcm(N1, order_mod(b1, pk))
+        if p != b2 and gcd(b2, p) == 1:
+            N2 = lcm(N2, order_mod(b2, pk))
+    return N1, N2
+
+
+def s_residues(q, b1=3, b2=5):
+    """Dict pk -> (list over alpha of T_b1 mod pk, list over beta of T_b2 mod pk)."""
+    N1, N2 = exponent_moduli(q, b1, b2)
+    out = {}
+    for p, k in factorint(q).items():
+        pk = p ** k
+        t1 = [0] * N1 if b1 % p == 0 else [pow(b1, al, pk) for al in range(N1)]
+        t2 = [0] * N2 if b2 % p == 0 else [pow(b2, be, pk) for be in range(N2)]
+        out[pk] = (t1, t2)
+    return N1, N2, out
+~~~~
+
+[`analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py` L83–99](../../../analysis/acp_wave2_2026_11_16/source/acp_packet/src/model.py#L83-L99)
+
+~~~~text
+def F_q(q, a, b1=3, b2=5):
+    """Exact F_q(a) = f_q(a)/pi as a Fraction."""
+    N1, N2, res = s_residues(q, b1, b2)
+    tabs = {pk: beta_table(pk) for pk in res}
+    tot = 0
+    den = 1
+    for pk in res:
+        den *= pk
+    for al in range(N1):
+        for be in range(N2):
+            prod = 1
+            for pk, (t1, t2) in res.items():
+                prod *= tabs[pk][(a - t1[al] - t2[be]) % pk]
+                if prod == 0:
+                    break
+            tot += prod
+    return Fraction(tot, den * N1 * N2)
+~~~~
+
+固定同一目标的通用有限平均恒等式。若按任一有限非空等权步长族平移第二指数后逐点化为另一模数的 integrand，则真实 f 相等。截断中这条逐点等式分别由两个素数的轨道均匀性证明。
+
+实例见 `AC.Small.trim_power`。
+
+## F7 · `AC.Local.L2_truncate`
+
+[`A303656lean/Truncate.lean` L30](A303656lean/Truncate.lean#L30)
+
+```lean
+theorem L2_truncate (hm : InertMod m) (l k : ℕ) (A : ℤ) :
+    f (2^l * 3^k * m) A =
+      f (2^min l 3 * 3^min k (depthM m+1) * m) A
+```
+
+```text
+@AC.Local.L2_truncate : ∀ {m : ℕ},
+  AC.Local.InertMod m →
+    ∀ (l k : ℕ) (A : ℤ),
+      AC.Local.f (2 ^ l * 3 ^ k * m) A = AC.Local.f (2 ^ min l 3 * 3 ^ min k (AC.Local.depthM m + 1) * m) A
+```
+
+[`analysis/wave3/R4/card.md` L12–12](../../../analysis/wave3/R4/card.md#L12-L12)
+
+~~~~text
+| **L2 · 固定输出截断** | 对 \(q=2^\lambda3^\kappa m\)，其中 \(m\) 只含 inert \(p>3\) 的幂，令 \(h=v_3(\operatorname{ord}_m25)\)，空积取 \(h=0\)。投影**同一目标 \(A\)**，精确 profile 数值保留到深度 \((\min(\lambda,3),\min(\kappa,h+1))\)；仅判 positivity 时可取 \((\min(\lambda,3),\min(\kappa,2\lceil h/2\rceil))\)。 |
+~~~~
+
+等价。InertMod m 要求 m 非零且每个素因子均为大于 3 的惰性素数。depthM 为 ord_m(25) 的 3-adic 赋值，m=1 时取 0。左右 f 按定义投影同一整数 A。
+
+实例见 `AC.Small.trim_empty`、`AC.Small.trim_power`、`AC.Small.trim_both`。
+
+## F7 · `AC.Local.L2_truncate_pos`
+
+[`A303656lean/Trim.lean` L29](A303656lean/Trim.lean#L29)
+
+```lean
+theorem L2_truncate_pos (hm : InertMod m) (l k : ℕ) (A : ℤ) :
+    0 < f (2^l * 3^k * m) A ↔
+      0 < f (2^min l 3 * 3^min k (2*((depthM m+1)/2)) * m) A
+```
+
+```text
+@AC.Local.L2_truncate_pos : ∀ {m : ℕ},
+  AC.Local.InertMod m →
+    ∀ (l k : ℕ) (A : ℤ),
+      0 < AC.Local.f (2 ^ l * 3 ^ k * m) A ↔
+        0 < AC.Local.f (2 ^ min l 3 * 3 ^ min k (2 * ((AC.Local.depthM m + 1) / 2)) * m) A
+```
+
+[`analysis/wave3/R4/card.md` L12–12](../../../analysis/wave3/R4/card.md#L12-L12)
+
+~~~~text
+| **L2 · 固定输出截断** | 对 \(q=2^\lambda3^\kappa m\)，其中 \(m\) 只含 inert \(p>3\) 的幂，令 \(h=v_3(\operatorname{ord}_m25)\)，空积取 \(h=0\)。投影**同一目标 \(A\)**，精确 profile 数值保留到深度 \((\min(\lambda,3),\min(\kappa,h+1))\)；仅判 positivity 时可取 \((\min(\lambda,3),\min(\kappa,2\lceil h/2\rceil))\)。 |
+~~~~
+
+等价。自然数除法 (h+1)/2 等于 ceil(h/2)。先做数值截断，再用点态奇赋值判据证明多一层奇精度无法增加失败。
+
+实例见 `AC.Small.trim_empty`、`AC.Small.trim_both`、`AC.Small.trim_witness`。

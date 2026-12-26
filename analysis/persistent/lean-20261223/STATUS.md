@@ -1,4 +1,4 @@
-F1–F6 DONE。F7 已核验 L2 的局部条件、真实 f_q 和 q=120 的完整数值表。
+F1–F6 DONE。F7 已完成 L2 全部局部公式、真实 f_q 的固定输出截断和 q=120 核验。
 
 |目标|状态|主定理|
 |---|---|---|
@@ -8,5 +8,5 @@ F1–F6 DONE。F7 已核验 L2 的局部条件、真实 f_q 和 q=120 的完整�
 |F4|DONE|AC.IP.periods、AC.IP.fibre_matching、AC.IP.row_class、AC.IP.weight_bound、AC.IP.count_bound、AC.IP.trace_one|
 |F5|DONE|AC.dcrit_phi、AC.dcrit、AC.dcrit_period、AC.extension12、AC.extension14、AC.from_tail|
 |F6|DONE|AC.Energy.T_iff_equal、AC.Positive.plus_implies_T、AC.Ratio.E6、AC.Ratio.T_iff_ratio、AC.Ratio.Y3_finite、AC.Ratio.Y4_finite、AC.Ratio.Y5_panel、AC.Ratio.via_array|
-|F7|PARTIAL（0 sorry，尚余 固定输出截断、P1 和 CRT）|AC.Local.L2_two、AC.Local.beta_inert、AC.Local.L2_three、AC.Local.f_pos_iff|
+|F7|PARTIAL（0 sorry，尚余 P1 正向和整数 CRT）|AC.Local.L2_two、AC.Local.beta_inert、AC.Local.L2_three、AC.Local.f_pos_iff、AC.Local.L2_truncate、AC.Local.L2_truncate_pos|
 |F8|NOT STARTED|—|

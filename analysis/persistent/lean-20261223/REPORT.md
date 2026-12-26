@@ -1,4 +1,4 @@
-F1–F6 已完成，F7 已核验 L2 的局部条件、真实 f_q 和 q=120 的完整数值表。
+F1–F6 已完成，F7 已完成 L2 全部局部公式、真实 f_q 的固定输出截断和 q=120 核验。
 
 ## 已形式化的定理
 
@@ -49,6 +49,7 @@ F1–F6 已完成，F7 已核验 L2 的局部条件、真实 f_q 和 q=120 的�
 |`AC.Local.period25_three`、`AC.Local.mass3_eq`、`AC.Local.L2_three_safe`、`AC.Local.three_point`、`AC.Local.L2_three`|R4 L11，ACP REPORT L50|
 |`AC.Local.f_congr`、`AC.Local.summand_mul`、`AC.Local.f_pos_iff`、`AC.Local.LP_iff`|ACP model.py L4–7、L59–99，DOSSIER L46–48|
 |`AC.Small.minimum120`、`AC.Small.moments120`|ACP REPORT L70，核验最小值 7/15、四个取等余数、均值 1 和二阶矩 107/96|
+|`AC.Local.InertMod.period_odd`、`AC.Local.f_resample`、`AC.Local.L2_truncate`、`AC.Local.L2_truncate_pos`|R4 L12，固定同一整数目标，含 m=1、49、19 的实例|
 
 ## FINDINGS
 
@@ -66,4 +67,4 @@ F1–F6 已完成，F7 已核验 L2 的局部条件、真实 f_q 和 q=120 的�
 
 ## 唯一最好的下一步
 
-用指数平移的周期平均证明 R4 L12 的同目标精确截断与正性截断。
+证明任意 q 上的同步 CRT 拼接，从真实 f_q 的零值推出一个安全 parity class 的覆盖。

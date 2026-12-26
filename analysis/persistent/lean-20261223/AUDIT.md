@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 170 个主定理条目，连同实例共检查 243 个不同声明。
+共 174 个主定理条目，连同实例共检查 252 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -2593,6 +2593,93 @@ AC.Small.raw120 : (∀ (x : ZMod 120),
   ∑ x, AC.Small.num120 ↑x.val = 14400 ∧ ∑ x, AC.Small.num120 ↑x.val ^ 2 = 1926000
 #print axioms AC.Small.raw120
 'AC.Small.raw120' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.Local.InertMod.period_odd`
+
+```text
+#print axioms AC.Local.InertMod.period_odd
+'AC.Local.InertMod.period_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+m=1、49、19 的阶为 1、21、9，三进赋值为 0、1、2。
+
+[`AC.Small.depths`](A303656lean/TrimExample.lean#L20)
+
+```text
+AC.Small.depths : (AC.Local.InertMod 1 ∧ AC.Local.periodM 1 = 1 ∧ AC.Local.depthM 1 = 0) ∧
+  (AC.Local.InertMod 49 ∧ AC.Local.periodM 49 = 21 ∧ AC.Local.depthM 49 = 1) ∧
+    AC.Local.InertMod 19 ∧ AC.Local.periodM 19 = 9 ∧ AC.Local.depthM 19 = 2
+#print axioms AC.Small.depths
+'AC.Small.depths' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.Local.f_resample`
+
+```text
+#print axioms AC.Local.f_resample
+'AC.Local.f_resample' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+m=49，2、3 的深度从 4、4 缩至 3、2，全部整数目标。
+
+[`AC.Small.trim_power`](A303656lean/TrimExample.lean#L47)
+
+```text
+AC.Small.trim_power : ∀ (A : ℤ), AC.Local.f (2 ^ 4 * 3 ^ 4 * 49) A = AC.Local.f (2 ^ 3 * 3 ^ 2 * 49) A
+#print axioms AC.Small.trim_power
+'AC.Small.trim_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.Local.L2_truncate`
+
+```text
+#print axioms AC.Local.L2_truncate
+'AC.Local.L2_truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+m=1、49、19，分别核验 3 处深度截到 1、2、3。
+
+[`AC.Small.trim_empty`](A303656lean/TrimExample.lean#L53)
+
+```text
+AC.Small.trim_empty : ∀ (A : ℤ),
+  AC.Local.f (2 ^ 5 * 3 ^ 3 * 1) A = AC.Local.f 24 A ∧ (0 < AC.Local.f (2 ^ 5 * 3 ^ 3 * 1) A ↔ 0 < AC.Local.f 8 A)
+#print axioms AC.Small.trim_empty
+'AC.Small.trim_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.trim_power`。
+
+[`AC.Small.trim_both`](A303656lean/TrimExample.lean#L37)
+
+```text
+AC.Small.trim_both : ∀ (A : ℤ),
+  AC.Local.f (2 ^ 6 * 3 ^ 5 * 19) A = AC.Local.f (2 ^ 3 * 3 ^ 3 * 19) A ∧
+    (0 < AC.Local.f (2 ^ 6 * 3 ^ 5 * 19) A ↔ 0 < AC.Local.f (2 ^ 3 * 3 ^ 2 * 19) A)
+#print axioms AC.Small.trim_both
+'AC.Small.trim_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F7 · `AC.Local.L2_truncate_pos`
+
+```text
+#print axioms AC.Local.L2_truncate_pos
+'AC.Local.L2_truncate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+m=1 时删掉 3 处，m=19 时从深度 5 截至 2，A=2 有明确正支撑。
+
+共用前文实例 `AC.Small.trim_empty`。
+
+共用前文实例 `AC.Small.trim_both`。
+
+[`AC.Small.trim_witness`](A303656lean/TrimExample.lean#L61)
+
+```text
+AC.Small.trim_witness : 0 < AC.Local.f (2 ^ 6 * 3 ^ 5 * 19) 2
+#print axioms AC.Small.trim_witness
+'AC.Small.trim_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
 ## F4 · fibrekit 逐项核对

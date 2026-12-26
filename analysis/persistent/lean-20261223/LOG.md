@@ -247,3 +247,13 @@
 - 16:23　ModelExample 单文件通过，合并构建发现 AC.Small.count3 与 CellExample 同名，改名 normCount3、normCount5 后重建。
 - 16:24　StepPeriod 单文件预检退出码 0。
 - 16:24　F7 完成 profile 定义与 q=120 的 120 个余数核验。合并修复后构建通过，增量审计共 170 条、243 个声明。
+- 12-26 16:24:50　Lean 单文件核验 `StepPeriod.lean` 通过。
+- 12-26 16:25:26　Lean 单文件核验 `InertMod.lean` 未通过（4 处），L72:43: error: don't know how to synthesize placeholder for argument `h`。
+- 12-26 16:25:36　Lean 单文件核验 `InertMod.lean` 通过。
+- 12-26 16:26:12　Lean 单文件核验 `Strides.lean` 未通过（2 处），L24:2: error: Type mismatch。
+- 12-26 16:26:28　Lean 单文件核验 `Strides.lean` 通过。
+- 12-26 16:26:50　Lean 单文件核验 `Truncate.lean` 通过。
+- 12-26 16:27:19　Lean 单文件核验 `Trim.lean` 通过。
+- 12-26 16:28:03　Lean 单文件核验 `TrimExample.lean` 通过。
+- 16:29　Glue 单文件预检退出码 0。
+- 16:29　F7 同目标截断的两条陈述、精确序数和实例均通过。增量审计 174 条、252 个声明。

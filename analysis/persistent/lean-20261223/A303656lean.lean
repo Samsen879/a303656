@@ -104,3 +104,9 @@ public import A303656lean.ProfileProduct
 public import A303656lean.ProfileAverage
 public import A303656lean.Profile120
 public import A303656lean.ModelExample
+public import A303656lean.StepPeriod
+public import A303656lean.InertMod
+public import A303656lean.Strides
+public import A303656lean.Truncate
+public import A303656lean.Trim
+public import A303656lean.TrimExample
