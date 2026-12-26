@@ -1,0 +1,17 @@
+name = "a303656lean"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["A303656lean"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.38.0-rc2"
+
+[[lean_lib]]
+name = "A303656lean"

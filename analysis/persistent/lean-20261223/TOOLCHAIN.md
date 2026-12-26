@@ -1,0 +1,24 @@
+# Lean 4 + Mathlib
+
+|项目|版本|
+|---|---|
+|仓库基准|746e4ff051208df29c8ecaf2069cc1875ced14c8|
+|elan|4.5.0 (36ddaff58)|
+|Lean|4.38.0-rc2，Linux x86_64，f0762daa887268d43a6198ba4c4eed7f8e3ad59b|
+|Lake|5.0.0-src+f0762da|
+|Mathlib|v4.38.0-rc2，3b556f815b813d7d43e156c4ffc2c07abb413ce0|
+
+当前环境没有预装项目。工具链和缓存只在本目录的 `.lake/` 中，Git 忽略。此环境运行前用 `source .lake/setup/env.sh`。已有 elan 的新环境用 `source ~/.elan/env`，相同版本由 `lean-toolchain` 指定。
+
+在 `analysis/persistent/lean-20261223/` 下执行
+
+```sh
+lean --version
+lake --version
+lake exe cache get
+lake build
+```
+
+构建验证中。
+
+若官方缓存不可用，安装并锁定依赖后可在当前目录执行 `python3 -B code/build_mathlib.py`。该脚本按依赖分批调用 Lake，单批上限 320 个目标，2 小时或 7 GiB PSS 终止，最后仍由 Lake 构建整库。已生成的中间文件可复用。此环境的 `lake build` 已通过对 `Mathlib.Init` 的导入检查。
