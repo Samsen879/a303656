@@ -1519,3 +1519,23 @@ Suggested target status: DONE
 Proposed next sub-task (at most 3 lines): 检查任意单点 inflation 折扣及全部子集投影。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-77
+Lane / sub-task / target: A / (i)(iii) / 历史因子的点值分界 / P196 与 (N)
+Headline (one sentence): 若式 (9) 的通用降价只依赖 I 的值，要求对全部允许的参数有效就必须处处不降。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 在 (HT8) 范围内，任意 0≤F(u)≤u，B_F<1 对所有面板和允许参数充分，当且仅当 F(u)=u 处处。若规则还看本轮 δ，则在 u>1 的每个 (u,δ) 都不能单独省。反例可任意晚，保留 (HT2)。
+Hypotheses / conditions (verbatim): 局部底数，递增完整块，逐轮 0<δ≤1/2 可预设，(HT1) 用四类最大真实价。反例起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-76，R01/S1 §§2–5。
+Proof location (section numbers of this report): INFLATION.md §§1–4。
+Most fragile step: 任意 u>1 用精确乘积到达。u=1 需一小束线，使原点重复费用比折扣小；不能只放一颗。
+Numerical checks done (what, code location, result): code/inflation.py 32 个内点组合和 20 个空低位估计，折扣 10^−12 均通过，code/haar_tree.py 另验方向纤维和层递推。
+What this does NOT show: 不禁止同一规则在别处加价、看真实交叠或只对一个固定 schedule 有效。不是对原生小整数的降价不可能性。
+Inputs still missing for the target: 原生额外算术约束。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 合并全表 Haar 子集余量并区分 1/H 行价。
+=== END CARD ===
+```
