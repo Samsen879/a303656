@@ -17,3 +17,12 @@
 - 12-26 13:46:33　Lean 单文件核验 `Kernel.lean` 通过。
 - 12-26 13:47:08　Lean 单文件核验 `Kernel.lean` 未通过（2 处），L143:35: error: Type mismatch。
 - 12-26 13:47:19　Lean 单文件核验 `Kernel.lean` 通过。
+- 12-26 13:48:44　Lean 单文件核验 `Average.lean` 通过。
+- 12-26 13:49:40　Lean 单文件核验 `Average.lean` 未通过（2 处），L104:0: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached。
+- 13:49　基础批次 lake build 成功（2208 jobs，约 14 分钟）。启动逐批源码构建完整 Mathlib，各阶段输出保留在 .lake/source-build。
+- 12-26 13:50:03　Lean 单文件核验 `Average.lean` 通过。
+- 12-26 13:51:18　Lean 单文件核验 `Adaptive.lean` 通过。
+- 12-26 13:51:33　Lean 单文件核验 `Adaptive.lean` 通过。
+- 12-26 13:52:09　Lean 单文件核验 `Adaptive.lean` 通过。
+- 12-26 13:53:11　Lean 单文件核验 `Lemma32.lean` 未通过（1 处），L32:80: error: unsolved goals。
+- 12-26 13:53:24　Lean 单文件核验 `Lemma32.lean` 通过。
