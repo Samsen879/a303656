@@ -1299,3 +1299,23 @@ Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 查仅凭最短关系可否限制这类覆盖。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-66
+Lane / sub-task / target: A / 零线与补点 / 覆盖半径 / P196 与 (N)
+Headline (one sentence): 两阶近根号且相等时，零线加单点要全盖，最短乘法关系不能全比 X^(1/8+o(1)) 长。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): 任意 parity 和固定 targets，所有 2R²<D_p，有 r b_R≤#{p∈Z:λ_p≤R}+Σ_{p∈U} m_p D_p/(d_p φ(D_p))。若同阶 D_p=X^(.5+o(1))、(LQ1)、m_p=1、零线 λ>R，r≥1 则 R≤X^(.125+o(1)) 且单点数 ≥r R² X^(.5−o(1))。
+Hypotheses / conditions (verbatim): λ 是非零关系最短无穷范数，Z 用整个零目标，U 只用指定 m_p 点。幂估计只取 X<p≤2X，r 为最小命中数。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P-WALL-15、24、43、62。
+Proof location (section numbers of this report): RADIUS.md §§1–3。
+Most fragile step: 短方向及单位倍数在模 D 的二轴上单射，下降到模 h,g 要付 D²/(hg)，不能删掉。
+Numerical checks done (what, code location, result): code/radius.py 原生 85488 个 fibres。257² 整环面用合格 242 条线与 4096 个单点达到 (SR4) 等号。
+What this does NOT show: 整颗非零纤维一般不止一点。有限例未要求超半与原生总高度。
+Inputs still missing for the target: 能否在高度限制下达到 1/8，且达到所需补点数。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 放宽 P57 补点用量并把最短关系下界移到固定幂。
+=== END CARD ===
+```
