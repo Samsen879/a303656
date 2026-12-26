@@ -1,4 +1,4 @@
-已完成 F1–F4，真实惰性素数纤维满足 pair 界所需的行列条件，Lean 与 fibrekit 在 400 个纤维和 11816 个切片上逐项一致。
+F1–F4 与 F5 的有限 D-CRIT 判据已证，截断面板的数值证书作为显式前提保留。
 
 ## 已形式化的定理
 
@@ -16,6 +16,10 @@
 |`AC.IP.fibre_nat`、`AC.IP.partition`、`AC.IP.row_formula`、`AC.IP.row_class`、`AC.IP.fibre_matching`|dossier §2.1 L77–86|
 |`AC.IP.weight_eq`、`AC.IP.weight_bound`、`AC.IP.lifted_density`|D-CRIT §2 L24–28，TARGET §2 L23|
 |`AC.Grid.sliceCard_eq`、`AC.IP.count_bound`、`AC.IP.trace_one`|D-CRIT §2 式 (1)，L30–46|
+|`AC.avoids_iff`、`AC.bill_eq`|dossier §2.2 L90–108，TARGET §2 L46–54|
+|`AC.second_le_Phi`、`AC.Phi_le_Psi`、`AC.dcrit_phi`|D-CRIT §§4–5 式 (5)、(6)、(9)|
+|`AC.dcrit`、`AC.dcrit_period`、`AC.finite_certificate`|D-CRIT §§2–6，尤其 L103–107、131–137、153–161|
+|`AC.subpanel_bound`|D-CRIT §10 L395，TARGET §2 L46–54|
 
 ## FINDINGS
 
@@ -31,4 +35,4 @@
 
 ## 唯一最好的下一步
 
-在两轴最小公倍数环面上合成有限面板的 D-CRIT 共同避点定理。
+在同一自适应测度下验证新旧二阶费用的合并及正部拆分，连接 §10 式 (12)、(14)。

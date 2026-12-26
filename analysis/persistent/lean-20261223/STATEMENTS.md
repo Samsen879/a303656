@@ -1455,3 +1455,412 @@ $$
 更强。式 (1) 的逐点等式、Haar 平均和逐点上界合并成一个合取式，对任何容纳本周期的环境和任意实际轮成立。前缀用全空间的 lift 表示，在 top 轮由 Fits.trace_dep 保证只读低位。
 
 实例见 `AC.Small.seven_trace`、`AC.Small.seven_count`。
+
+## F5 · `AC.avoids_iff`
+
+[`A303656lean/Criterion.lean` L54](A303656lean/Criterion.lean#L54)
+
+```lean
+theorem avoids_iff (c : Parity) (V : Panel) (z : Targets) :
+    Avoids c V z ↔ ∃ a b : ℕ, ∀ p ∈ V, value p.val c a b ≠ z p
+```
+
+```text
+AC.avoids_iff : ∀ (c : AC.Parity) (V : AC.Panel) (z : AC.Targets),
+  AC.Avoids c V z ↔ ∃ a b, ∀ p ∈ V, AC.value (↑p) c a b ≠ z p
+```
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L90–99](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L90-L99)
+
+~~~~text
+**ACP_c(T, z).** Fix a class `c`, a finite set `T` of distinct inert primes,
+and targets `z = (z_p)_{p∈T}` with `z_p ∈ F_p`. Put `N3 = lcm h3(p)` and
+`N5 = lcm h5(p)`. Is `⋃_{p∈T} F_p^c(z_p) = Z/N3 × Z/N5`?
+
+**(N).** For every `c ∈ {0,1}²`, every `T` and every `z`, the answer is no.
+Equivalently:
+
+```
+∀c ∀T ∀(z_p)_{p∈T} ∃(u, v) ∈ Z/N3 × Z/N5 ∀p ∈ T :  3^{c1}·9^u + 5^{c2}·25^v ≢ z_p (mod p).
+```
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L105–108](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L105-L108)
+
+~~~~text
+Points to keep exact:
+
+1. Each `z_p` is fixed once. It is the same in every lower fibre and every
+   row, and the avoider `(u, v)` must work for all primes simultaneously.
+~~~~
+
+等价。左侧 Avoids 用 ZMod 的 lcm 环面，右侧是非负整数代表。Targets 取所有惰性素数上的依赖函数，extendTarget 以 0 延拓只在给定面板定义的目标，extendTarget_apply 证明面板内不变。
+
+实例见 `AC.Small.both_criterion`。
+
+## F5 · `AC.bill_eq`
+
+[`A303656lean/Criterion.lean` L114](A303656lean/Criterion.lean#L114)
+
+```lean
+theorem bill_eq {M : Grid} {V : Panel} (h : (ambient V).Fits M) (δ : ℕ → ℝ) (W : IP → ℝ) :
+    bill V δ W = ∑ k : M.Ix, κ (δ k.val) * Psi IP.grid V δ W k.val
+```
+
+```text
+@AC.bill_eq : ∀ {M : AC.Grid} {V : AC.Panel},
+  (AC.ambient V).Fits M → ∀ (δ : ℕ → ℝ) (W : AC.IP → ℝ), AC.bill V δ W = ∑ k, AC.κ (δ ↑k) * AC.Psi AC.IP.grid V δ W ↑k
+```
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L46–54](../../../analysis/persistent/n-tail-20261213/TARGET.md#L46-L54)
+
+~~~~text
+ \Psi_{V,k}=\sum_{p\in V\cap R_k}\frac{I(J_p)\bar w_p}{L_p}
+ +\sum_{\substack{p,q\in V\cap R_k\\p\ne q}} I(J_p\cup J_q) C_{pq},\qquad
+ B_V=\sum_{k=1}^n\frac{\Psi_{V,k}}{4\delta_k(1-\delta_k)} .
+$$
+**T · UNRESOLVED**，§10 最后一条 CONDITIONAL 的假设逐字为
+
+> 对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。
+
+$V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断按 $p$ 的值实施，所有 top 均计，包括 $\ell=3$。同轮 pair 在 Haar 上条件于共同低位后计算两个比例的乘积，只对支撑并集付一次 inflation。§§3–4 用全部先前新旧 targets 决定的自适应 $P_{k-1}$，以 (4) 回到 Haar，不在 $P_{k-1}$ 内假设独立。不得丢掉 P-z0 的整线或由 P-proj 误推投影界。
+~~~~
+
+更强。同一个有限 V 的费用可以在任意包含各个周期的环境中对所有素因子求和。未占用的轮为零，所以既可只取 tops V，也可放进旧面板的环境。
+
+实例见 `AC.Small.both_bill`、`AC.Small.both_history`。
+
+## F5 · `AC.second_le_Phi`
+
+[`A303656lean/Phi.lean` L18](A303656lean/Phi.lean#L18)
+
+```lean
+theorem second_le_Phi {M : Grid} {V : Panel} (hf : (ambient V).Fits M)
+    (c : Parity) (z : Targets) {δ : ℕ → ℝ} (hd : Schedule (onGrid M δ))
+    {B : M.Ix → M.States → Prop} (hb : Adapted B) (k : M.Ix) :
+    E B (onGrid M δ) (past k) (fun x => alpha (rounds M c V z) k x ^ 2) ≤
+      Phi M c V z δ k
+```
+
+```text
+@AC.second_le_Phi : ∀ {M : AC.Grid} {V : AC.Panel},
+  (AC.ambient V).Fits M →
+    ∀ (c : AC.Parity) (z : AC.Targets) {δ : ℕ → ℝ},
+      AC.Schedule (AC.onGrid M δ) →
+        ∀ {B : M.Ix → M.States → Prop},
+          AC.Adapted B →
+            ∀ (k : M.Ix),
+              (AC.E B (AC.onGrid M δ) (AC.past k) fun x => AC.alpha (AC.rounds M c V z) k x ^ 2) ≤ AC.Phi M c V z δ k
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L92–103](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L92-L103)
+
+~~~~text
+**PROVED（含有序 pair 的判据）**　定义
+$$
+\Phi_k=\sum_{p\in R_k}I(J_p)\|\tau_p\|_\infty w_p+
+\sum_{\substack{p,q\in R_k\\p\ne q}}I(J_p\cup J_q)\mathbb E_\mu[\tau_p\tau_q].
+\tag{5}
+$$
+后一和是有序对。Haar 乘积是在同一低位状态处将两个**比例**相乘。原来两条 fibre 在同一个新点相交的概率是另一个量。点态并集界 $0\le\alpha_k\le\sum_{p\in R_k}\tau_p$，故平方展开只含非负项。对角线上
+$$
+\mathbb E_{P_{k-1}}\tau_p^2\le\|\tau_p\|_\infty\mathbb E_{P_{k-1}}\tau_p
+\le\|\tau_p\|_\infty I(J_p)\omega_p\le\|\tau_p\|_\infty I(J_p)w_p.
+$$
+交叉项的乘积只依赖 $J_p\cup J_q$，用 (4) 即得 $\mathbb E_{P_{k-1}}\alpha_k^2\le\Phi_k$。共享坐标只乘一次，本轮新坐标也不付 inflation。代入 (3) 得
+~~~~
+
+更强。Phi 用所有实际低位上的最大 trace 与同一低位下两比例的 Haar 乘积，权重取真正的 w。历史 B 可由任意更大适应族给出。
+
+实例见 `AC.Small.both_history`。
+
+## F5 · `AC.Phi_le_Psi`
+
+[`A303656lean/Phi.lean` L35](A303656lean/Phi.lean#L35)
+
+```lean
+theorem Phi_le_Psi {M : Grid} {V : Panel} (hf : (ambient V).Fits M)
+    (c : Parity) (z : Targets) {δ : ℕ → ℝ} (hd : Schedule (onGrid M δ))
+    {W : IP → ℝ} (hw : ∀ p ∈ V, p.weight c ≤ W p) (k : M.Ix) :
+    Phi M c V z δ k ≤ Psi IP.grid V δ W k.val
+```
+
+```text
+@AC.Phi_le_Psi : ∀ {M : AC.Grid} {V : AC.Panel},
+  (AC.ambient V).Fits M →
+    ∀ (c : AC.Parity) (z : AC.Targets) {δ : ℕ → ℝ},
+      AC.Schedule (AC.onGrid M δ) →
+        ∀ {W : AC.IP → ℝ}, (∀ p ∈ V, p.weight c ≤ W p) → ∀ (k : M.Ix), AC.Phi M c V z δ k ≤ AC.Psi AC.IP.grid V δ W ↑k
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L125–137](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L125-L137)
+
+~~~~text
+若 $\bar w_p\ge w_p$，则 $b_p(u)\le D\bar w_p$。原环面每行、每列各至多一个点，因此 $K_p(u)\le\min(h_p/d_3,g_p/d_5)$，给出 $b_p(u)\le1/H_{p|d}$。用 $\mathbb E_u b_p=\omega_p\le\bar w_p$ 得
+$$
+C_{pq}=\min\left\{D\bar w_p\bar w_q,\ \frac{\bar w_p}{H_{q|d}},\ \frac{\bar w_q}{H_{p|d}}\right\}
+\ \ge\ \mathbb E_\mu[\tau_p\tau_q].
+\tag{8}
+$$
+当 $D=1$，精确值是 $\omega_p\omega_q$。对重叠周期，(8) 保留共同低位的代价。由 (1)、(5) 得
+$$
+\Psi_k=\sum_{p\in R_k}\frac{I(J_p)\bar w_p}{L_p}
++\sum_{\substack{p,q\in R_k\\p\ne q}}I(J_p\cup J_q) C_{pq}\ \ge\ \Phi_k .
+\tag{9}
+$$
+原环面的行列计数给出 $w_p\le1/H_p$，因此 (9) 总有一个只用周期的版本。
+~~~~
+
+等价。具体化到真实素数、固定 targets 及任意认证权重上界；支撑并集只付一次 inflation。
+
+实例见 `AC.Small.both_phi`。
+
+## F5 · `AC.dcrit_phi`
+
+[`A303656lean/Phi.lean` L56](A303656lean/Phi.lean#L56)
+
+```lean
+theorem dcrit_phi (c : Parity) (V : Panel) (z : Targets) (δ : ℕ → ℝ)
+    (hd : Schedule (onGrid (ambient V) δ))
+    (h : (∑ k : (ambient V).Ix,
+      Phi (ambient V) c V z δ k / (4 * δ k.val * (1 - δ k.val))) < 1) :
+    Avoids c V z
+```
+
+```text
+AC.dcrit_phi : ∀ (c : AC.Parity) (V : AC.Panel) (z : AC.Targets) (δ : ℕ → ℝ),
+  AC.Schedule (AC.onGrid (AC.ambient V) δ) →
+    ∑ k, AC.Phi (AC.ambient V) c V z δ k / (4 * δ ↑k * (1 - δ ↑k)) < 1 → AC.Avoids c V z
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L92–107](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L92-L107)
+
+~~~~text
+**PROVED（含有序 pair 的判据）**　定义
+$$
+\Phi_k=\sum_{p\in R_k}I(J_p)\|\tau_p\|_\infty w_p+
+\sum_{\substack{p,q\in R_k\\p\ne q}}I(J_p\cup J_q)\mathbb E_\mu[\tau_p\tau_q].
+\tag{5}
+$$
+后一和是有序对。Haar 乘积是在同一低位状态处将两个**比例**相乘。原来两条 fibre 在同一个新点相交的概率是另一个量。点态并集界 $0\le\alpha_k\le\sum_{p\in R_k}\tau_p$，故平方展开只含非负项。对角线上
+$$
+\mathbb E_{P_{k-1}}\tau_p^2\le\|\tau_p\|_\infty\mathbb E_{P_{k-1}}\tau_p
+\le\|\tau_p\|_\infty I(J_p)\omega_p\le\|\tau_p\|_\infty I(J_p)w_p.
+$$
+交叉项的乘积只依赖 $J_p\cup J_q$，用 (4) 即得 $\mathbb E_{P_{k-1}}\alpha_k^2\le\Phi_k$。共享坐标只乘一次，本轮新坐标也不付 inflation。代入 (3) 得
+$$
+\boxed{\ \sum_{k=1}^n\frac{\Phi_k}{4\delta_k(1-\delta_k)}<1\quad\Longrightarrow\quad U\ne\varnothing.\ }
+\tag{6}
+$$
+~~~~
+
+等价。Phi 保存原版 (5) 的权重和精确 Haar 乘积，结论在原两轴 lcm 环面上给出同一避点。
+
+实例见 `AC.Small.both_phi`。
+
+## F5 · `AC.subpanel_bound`
+
+[`A303656lean/Criterion.lean` L123](A303656lean/Criterion.lean#L123)
+
+```lean
+theorem subpanel_bound {M : Grid} {V : Panel} (h : (ambient V).Fits M)
+    (c : Parity) (z : Targets) {δ : ℕ → ℝ} (hd : Schedule (onGrid M δ))
+    {W : IP → ℝ} (hw : ∀ p ∈ V, p.weight c ≤ W p)
+    {B : M.Ix → M.States → Prop} (hb : Adapted B) :
+    (∑ k, E B (onGrid M δ) (past k) (fun x => alpha (rounds M c V z) k x ^ 2) /
+      (4 * δ k.val * (1 - δ k.val))) ≤ bill V δ W
+```
+
+```text
+@AC.subpanel_bound : ∀ {M : AC.Grid} {V : AC.Panel},
+  (AC.ambient V).Fits M →
+    ∀ (c : AC.Parity) (z : AC.Targets) {δ : ℕ → ℝ},
+      AC.Schedule (AC.onGrid M δ) →
+        ∀ {W : AC.IP → ℝ},
+          (∀ p ∈ V, p.weight c ≤ W p) →
+            ∀ {B : M.Ix → M.States → Prop},
+              AC.Adapted B →
+                ∑ k,
+                    (AC.E B (AC.onGrid M δ) (AC.past k) fun x => AC.alpha (AC.rounds M c V z) k x ^ 2) /
+                      (4 * δ ↑k * (1 - δ ↑k)) ≤
+                  AC.bill V δ W
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L395–395](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L395-L395)
+
+~~~~text
+**PROVED（同一 distorted measure 上的分组）**　把每轮的素数分为旧集 $O$ 与新集 $V$。令 $\alpha_{O,k},\alpha_{V,k}$ 分别为两子族在同一个低位状态上的覆盖比例。全轮的比例最多为两者之和。无论哪些低位 targets 已经揭示，(4) 和 (5) 都分别给出 $\mathbb E_{P_{k-1}}\alpha_{O,k}^2\le\Phi_{O,k}$、$\mathbb E_{P_{k-1}}\alpha_{V,k}^2\le\Phi_{V,k}$；两者均在**全体新旧先前 targets 共同决定的** $P_{k-1}$ 下成立。把每个子族自身的 (5) 或 (9) 的已认证上界除以 $4\delta_k(1-\delta_k)$ 后求和，记作 $B_O,B_V$。先逐轮对交叉项使用 Cauchy–Schwarz，再对轮索引使用同一不等式，得
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L46–54](../../../analysis/persistent/n-tail-20261213/TARGET.md#L46-L54)
+
+~~~~text
+ \Psi_{V,k}=\sum_{p\in V\cap R_k}\frac{I(J_p)\bar w_p}{L_p}
+ +\sum_{\substack{p,q\in V\cap R_k\\p\ne q}} I(J_p\cup J_q) C_{pq},\qquad
+ B_V=\sum_{k=1}^n\frac{\Psi_{V,k}}{4\delta_k(1-\delta_k)} .
+$$
+**T · UNRESOLVED**，§10 最后一条 CONDITIONAL 的假设逐字为
+
+> 对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。
+
+$V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断按 $p$ 的值实施，所有 top 均计，包括 $\ell=3$。同轮 pair 在 Haar 上条件于共同低位后计算两个比例的乘积，只对支撑并集付一次 inflation。§§3–4 用全部先前新旧 targets 决定的自适应 $P_{k-1}$，以 (4) 回到 Haar，不在 $P_{k-1}$ 内假设独立。不得丢掉 P-z0 的整线或由 P-proj 误推投影界。
+~~~~
+
+更强。按子面板自身的有序对和对角线计费。期望使用任意满足 Adapted 的全历史，环境只需容纳子面板。
+
+实例见 `AC.Small.both_history`。
+
+## F5 · `AC.dcrit`
+
+[`A303656lean/Criterion.lean` L150](A303656lean/Criterion.lean#L150)
+
+```lean
+theorem dcrit (c : Parity) (V : Panel) (z : Targets) (δ : ℕ → ℝ)
+    (hd : Schedule (onGrid (ambient V) δ)) (W : IP → ℝ)
+    (hw : ∀ p ∈ V, p.weight c ≤ W p)
+    (h : (∑ k : (ambient V).Ix, κ (δ k.val) * Psi IP.grid V δ W k.val) < 1) :
+    ∃ x : (ambient V).Torus, ∀ p (hp : p ∈ V), ¬p.fibre c (z p) ((fits_ambient hp).proj x)
+```
+
+```text
+AC.dcrit : ∀ (c : AC.Parity) (V : AC.Panel) (z : AC.Targets) (δ : ℕ → ℝ),
+  AC.Schedule (AC.onGrid (AC.ambient V) δ) →
+    ∀ (W : AC.IP → ℝ),
+      (∀ p ∈ V, p.weight c ≤ W p) →
+        ∑ k, AC.κ (δ ↑k) * AC.Psi AC.IP.grid V δ W ↑k < 1 → ∃ x, ∀ (p : AC.IP) (hp : p ∈ V), ¬p.fibre c (z p) (⋯.proj x)
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L15–21](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L15-L21)
+
+~~~~text
+**PROVED（乘积表示）**　本文的统一条件为「固定 $c\in\{0,1\}^2$，$T$ 为有限个互异的素数 $p>3,\ p\equiv3\bmod4$，每个 $z_p\in\mathbb F_p$ 在所有行和低位状态中固定，按素数递增揭示完整 prime-primary 坐标，$0<\delta_k\le1/2$。」空 $T$ 的空并集有避点，以下取非空 $T$。
+
+记 $h_p=\operatorname{ord}_p9,\ g_p=\operatorname{ord}_p25,\ H_p=\max(h_p,g_p)$，两周期均整除奇数 $(p-1)/2$。事实上，乘以非零域元素会置换全部非零剩余类，将它们相乘即得该元素的 $(p-1)$ 次幂为 1，再分别取底 3 和 5 即可。设 $N_3=\operatorname{lcm}_{p\in T}h_p,\ N_5=\operatorname{lcm}_{p\in T}g_p$。取 $\ell_1<\cdots<\ell_n$ 为 $N_3N_5$ 的不同素因子，写
+$$
+G=\mathbb Z/N_3\times\mathbb Z/N_5=\prod_{k=1}^{n}G_k,\qquad
+G_k=\mathbb Z/\ell_k^{v_{\ell_k}(N_3)}\times\mathbb Z/\ell_k^{v_{\ell_k}(N_5)},\qquad
+Q_k=\prod_{j\le k}G_j .
+~~~~
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L103–107](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L103-L107)
+
+~~~~text
+交叉项的乘积只依赖 $J_p\cup J_q$，用 (4) 即得 $\mathbb E_{P_{k-1}}\alpha_k^2\le\Phi_k$。共享坐标只乘一次，本轮新坐标也不付 inflation。代入 (3) 得
+$$
+\boxed{\ \sum_{k=1}^n\frac{\Phi_k}{4\delta_k(1-\delta_k)}<1\quad\Longrightarrow\quad U\ne\varnothing.\ }
+\tag{6}
+$$
+~~~~
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L131–137](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L131-L137)
+
+~~~~text
+当 $D=1$，精确值是 $\omega_p\omega_q$。对重叠周期，(8) 保留共同低位的代价。由 (1)、(5) 得
+$$
+\Psi_k=\sum_{p\in R_k}\frac{I(J_p)\bar w_p}{L_p}
++\sum_{\substack{p,q\in R_k\\p\ne q}}I(J_p\cup J_q) C_{pq}\ \ge\ \Phi_k .
+\tag{9}
+$$
+原环面的行列计数给出 $w_p\le1/H_p$，因此 (9) 总有一个只用周期的版本。
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L90–99](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L90-L99)
+
+~~~~text
+**ACP_c(T, z).** Fix a class `c`, a finite set `T` of distinct inert primes,
+and targets `z = (z_p)_{p∈T}` with `z_p ∈ F_p`. Put `N3 = lcm h3(p)` and
+`N5 = lcm h5(p)`. Is `⋃_{p∈T} F_p^c(z_p) = Z/N3 × Z/N5`?
+
+**(N).** For every `c ∈ {0,1}²`, every `T` and every `z`, the answer is no.
+Equivalently:
+
+```
+∀c ∀T ∀(z_p)_{p∈T} ∃(u, v) ∈ Z/N3 × Z/N5 ∀p ∈ T :  3^{c1}·9^u + 5^{c2}·25^v ≢ z_p (mod p).
+```
+~~~~
+
+等价。δ 是自然数函数，只在 lcm 乘积的素因子处要求合法，每个有限 schedule 都可延拓。W 是显式的任意 w 上界。用升序素数子类型作轮索引。结论逐点展开 Avoids，空面板也成立。
+
+实例见 `AC.Small.both_criterion`。
+
+## F5 · `AC.dcrit_period`
+
+[`A303656lean/Criterion.lean` L157](A303656lean/Criterion.lean#L157)
+
+```lean
+theorem dcrit_period (c : Parity) (V : Panel) (z : Targets) (δ : ℕ → ℝ)
+    (hd : Schedule (onGrid (ambient V) δ))
+    (h : (∑ k : (ambient V).Ix, κ (δ k.val) * Psi IP.grid V δ periodWeight k.val) < 1) :
+    Avoids c V z
+```
+
+```text
+AC.dcrit_period : ∀ (c : AC.Parity) (V : AC.Panel) (z : AC.Targets) (δ : ℕ → ℝ),
+  AC.Schedule (AC.onGrid (AC.ambient V) δ) →
+    ∑ k, AC.κ (δ ↑k) * AC.Psi AC.IP.grid V δ AC.periodWeight ↑k < 1 → AC.Avoids c V z
+```
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L41–49](../../../analysis/persistent/n-tail-20261213/TARGET.md#L41-L49)
+
+~~~~text
+**T 全程取 $\bar w_p=1/H_p$**。令
+$$
+ C_{pq}=\min\left\{D\bar w_p\bar w_q,\ \frac{\bar w_p}{H_{q|d}},\ \frac{\bar w_q}{H_{p|d}}\right\},
+$$
+$$
+ \Psi_{V,k}=\sum_{p\in V\cap R_k}\frac{I(J_p)\bar w_p}{L_p}
+ +\sum_{\substack{p,q\in V\cap R_k\\p\ne q}} I(J_p\cup J_q) C_{pq},\qquad
+ B_V=\sum_{k=1}^n\frac{\Psi_{V,k}}{4\delta_k(1-\delta_k)} .
+$$
+~~~~
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L131–137](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L131-L137)
+
+~~~~text
+当 $D=1$，精确值是 $\omega_p\omega_q$。对重叠周期，(8) 保留共同低位的代价。由 (1)、(5) 得
+$$
+\Psi_k=\sum_{p\in R_k}\frac{I(J_p)\bar w_p}{L_p}
++\sum_{\substack{p,q\in R_k\\p\ne q}}I(J_p\cup J_q) C_{pq}\ \ge\ \Phi_k .
+\tag{9}
+$$
+原环面的行列计数给出 $w_p\le1/H_p$，因此 (9) 总有一个只用周期的版本。
+~~~~
+
+等价。取 W=1/H 后由 IP.weight_bound 解除权重前提，适用于任意合法 schedule。
+
+实例见 `AC.Small.both_criterion`。
+
+## F5 · `AC.finite_certificate`
+
+[`A303656lean/ScheduleC.lean` L49](A303656lean/ScheduleC.lean#L49)
+
+```lean
+theorem finite_certificate (L : ℕ)
+    (hc : tailBill (initial L) ≤ 892035 / 1000000)
+    (c : Parity) (V : Panel) (hv : ∀ p ∈ V, p.val ≤ L) (z : Targets) :
+    Avoids c V z
+```
+
+```text
+AC.finite_certificate : ∀ (L : ℕ),
+  AC.tailBill (AC.initial L) ≤ 892035 / 1000000 →
+    ∀ (c : AC.Parity) (V : AC.Panel), (∀ p ∈ V, ↑p ≤ L) → ∀ (z : AC.Targets), AC.Avoids c V z
+```
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L153–161](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L153-L161)
+
+~~~~text
+有限结论也覆盖样本的每个子集：将该子集上的固定 targets 任意延拓至整个样本，(6) 给出全样本环面上的一个共同避点，投回子集的周期环面仍然避开全部已给 targets。
+
+严格有效上界指实际量小于等于所列数。每组 targets 的 $\Phi_k$ 均可能更小。计算中有理数比较和最终向上取整均发生在转为显示小数之前。仅模型列取最近小数。
+
+**FINITE COMPUTATION（门槛落在哪里）**　C 在 $\ell>31$ 的费用上界依次为 $.028012,.037030,.037170,.036845$。四类最紧的 $10$，head 的费用约 $.662843$，而 dossier 的 head 一阶质量约 $1.250$。若把所有素数的权重都放宽为 $1/H_p$，则四类有同一个候选证书。A、B、C 的 $\sum\Psi_k$ 分别约为 $1.118197,0.676219,0.681552$，付费后上界向上取整分别为 $1.118197,0.901626,0.892035$。因此常数 $1/2$ 的 schedule 在粗权重下已经越过门槛；在实际小素数权重加入后，它对截断样本仍有余量。A 的粗上界越过 1 不能用来判断存在 covering。C 的粗权重费用的精确向上包络为
+$$
+\frac{26336861318087946002093}{29524500000000000000000}<\frac{892035}{10^6}<1 .
+$$
+这一项单独就足以认证整个有限样本，且复跑不需要计算任何 fibre 的 target 最大值。
+~~~~
+
+条件式更一般。L 可变，取 10^7 即得到论文的有限推论。0.892035 是显式上界前提，不在 Lean 中计算或断言大面板的数值。子集推广通过原共同避点的自然数代表投影实现。
+
+实例见 `AC.Small.certificate7`。

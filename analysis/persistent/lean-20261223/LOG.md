@@ -79,3 +79,14 @@
 - 12-26 14:28:34　Lean 单文件核验 `FibreExample.lean` 通过。
 - 14:30　F4 有 38 个主定理条目通过。FibreEval 的首次直接运行产生 12246 行；加 module 后解释器找不到外部 Decidable 实现，恢复普通 import 调用。
 - 14:31　F4 的点集、基数、支撑、top、H、w 与全部支撑轮的切片逐项一致，400 个纤维、11816 个切片。公式 (1) 在 7 的整条线取等，3 × 3 到 15 × 15 的 lift 保持 1/3。38 个主定理、含实例 51 个声明通过传递公理审计。执行提交前构建与推送。
+- 12-26 14:33:00　Lean 单文件核验 `Criterion.lean` 通过。
+- 12-26 14:33:13　Lean 单文件核验 `Criterion.lean` 通过。
+- 12-26 14:33:55　Lean 单文件核验 `Phi.lean` 未通过（2 处），L24:16: error: Type mismatch。
+- 12-26 14:34:07　Lean 单文件核验 `Phi.lean` 通过。
+- 12-26 14:34:30　Lean 单文件核验 `ScheduleC.lean` 通过。
+- 12-26 14:34:50　Lean 单文件核验 `ScheduleC.lean` 通过。
+- 12-26 14:35:30　Lean 单文件核验 `Prices.lean` 未通过（4 处），L80:42: error: unsolved goals。
+- 12-26 14:35:43　Lean 单文件核验 `Prices.lean` 通过。
+- 12-26 14:36:17　Lean 单文件核验 `CriterionExample.lean` 未通过（2 处），L17:13: error: failed to synthesize。
+- 12-26 14:36:24　Lean 单文件核验 `CriterionExample.lean` 通过。
+- 14:37　F4 fa224253d 已推送。AC.dcrit / AC.dcrit_phi 在 lcm 环面上成功。{7,19} 的 periodWeight 总费用 64/243，targets=(3,1) 的两个实际纤维都非空，另有直接避点。附 L=7 的 0.892035 显式证书实例。预备提交 F5 主体。

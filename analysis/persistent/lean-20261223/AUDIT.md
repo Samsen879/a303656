@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 38 个主定理条目，连同实例共检查 51 个不同声明。
+共 47 个主定理条目，连同实例共检查 65 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -559,6 +559,155 @@ AC.Small.seven_count : ∀ (u : (AC.Small.p7.grid.low 3).Torus), AC.Small.p7.N (
 共用前文实例 `AC.Small.seven_trace`。
 
 共用前文实例 `AC.Small.seven_count`。
+
+## F5 · `AC.avoids_iff`
+
+```text
+#print axioms AC.avoids_iff
+'AC.avoids_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=7,19 的固定 targets 分别为 3,1，c=00。两纤维分别含 (0,2)、(1,6)。两轴 lcm 均为 9，含两个有序交叉项的费用为 64/243。由判据得到避点，另证 (0,0) 实际可用。
+
+[`AC.Small.both_criterion`](A303656lean/CriterionExample.lean#L31)
+
+```text
+AC.Small.both_criterion : AC.ambient AC.Small.both = AC.Small.square9 ∧
+  AC.tailBill AC.Small.both = 64 / 243 ∧
+    AC.value ↑AC.Small.p7 (0, 0) 0 2 = AC.Small.targets AC.Small.p7 ∧
+      AC.value ↑AC.Small.p19 (0, 0) 1 6 = AC.Small.targets AC.Small.p19 ∧
+        (∀ p ∈ AC.Small.both, AC.value ↑p (0, 0) 0 0 ≠ AC.Small.targets p) ∧
+          AC.Avoids (0, 0) AC.Small.both AC.Small.targets
+#print axioms AC.Small.both_criterion
+'AC.Small.both_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F5 · `AC.bill_eq`
+
+```text
+#print axioms AC.bill_eq
+'AC.bill_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+两素数面板的所有轮总和为 64/243；用完整历史对只含 19 的子面板计费，界仍为 4/243。
+
+[`AC.Small.both_bill`](A303656lean/CriterionExample.lean#L25)
+
+```text
+AC.Small.both_bill : ∑ k, AC.κ (AC.schedC ↑k) * AC.Psi AC.IP.grid AC.Small.both AC.schedC AC.periodWeight ↑k = 64 / 243
+#print axioms AC.Small.both_bill
+'AC.Small.both_bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[`AC.Small.both_history`](A303656lean/CriterionExample.lean#L54)
+
+```text
+AC.Small.both_history : have B := AC.rounds (AC.ambient AC.Small.both) (0, 0) AC.Small.both AC.Small.targets;
+have δ := AC.onGrid (AC.ambient AC.Small.both) AC.schedC;
+(∀ (k : (AC.ambient AC.Small.both).Ix),
+    (AC.E B δ (AC.past k) fun x => AC.alpha B k x ^ 2) ≤
+      AC.Phi (AC.ambient AC.Small.both) (0, 0) AC.Small.both AC.Small.targets AC.schedC k) ∧
+  ∑ k,
+      (AC.E B δ (AC.past k) fun x =>
+          AC.alpha (AC.rounds (AC.ambient AC.Small.both) (0, 0) {AC.Small.p19} AC.Small.targets) k x ^ 2) /
+        (4 * δ k * (1 - δ k)) ≤
+    4 / 243
+#print axioms AC.Small.both_history
+'AC.Small.both_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F5 · `AC.second_le_Phi`
+
+```text
+#print axioms AC.second_le_Phi
+'AC.second_le_Phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+7 与 19 在一个实际 lcm 环面上，先用全族历史证明 Φ 界，再取 19 的子族。
+
+共用前文实例 `AC.Small.both_history`。
+
+## F5 · `AC.Phi_le_Psi`
+
+```text
+#print axioms AC.Phi_le_Psi
+'AC.Phi_le_Psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+以周期上界逐轮控制 Φ，得归一化 Φ 总和不超过 64/243。
+
+[`AC.Small.both_phi`](A303656lean/CriterionExample.lean#L39)
+
+```text
+AC.Small.both_phi : ∑ k,
+      AC.Phi (AC.ambient AC.Small.both) (0, 0) AC.Small.both AC.Small.targets AC.schedC k /
+        (4 * AC.schedC ↑k * (1 - AC.schedC ↑k)) ≤
+    64 / 243 ∧
+  AC.Avoids (0, 0) AC.Small.both AC.Small.targets
+#print axioms AC.Small.both_phi
+'AC.Small.both_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F5 · `AC.dcrit_phi`
+
+```text
+#print axioms AC.dcrit_phi
+'AC.dcrit_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+同轮的两个实际素数由 (6) 得共同避点，既有非空纤维也有严格余量。
+
+共用前文实例 `AC.Small.both_phi`。
+
+## F5 · `AC.subpanel_bound`
+
+```text
+#print axioms AC.subpanel_bound
+'AC.subpanel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+固定 7、19 的全体 targets 后，只用 19 的 Ψ 控制它自身的二阶费用。
+
+共用前文实例 `AC.Small.both_history`。
+
+## F5 · `AC.dcrit`
+
+```text
+#print axioms AC.dcrit
+'AC.dcrit' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=7,19 的固定 targets 分别为 3,1，c=00。两纤维分别含 (0,2)、(1,6)。两轴 lcm 均为 9，含两个有序交叉项的费用为 64/243。由判据得到避点，另证 (0,0) 实际可用。
+
+共用前文实例 `AC.Small.both_criterion`。
+
+## F5 · `AC.dcrit_period`
+
+```text
+#print axioms AC.dcrit_period
+'AC.dcrit_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=7,19 的固定 targets 分别为 3,1，c=00。两纤维分别含 (0,2)、(1,6)。两轴 lcm 均为 9，含两个有序交叉项的费用为 64/243。由判据得到避点，另证 (0,0) 实际可用。
+
+共用前文实例 `AC.Small.both_criterion`。
+
+## F5 · `AC.finite_certificate`
+
+```text
+#print axioms AC.finite_certificate
+'AC.finite_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+小截断 L=7 的前提在 Lean 中由 4/27 ≤ 0.892035 确认。未以此验证 L=10^7。
+
+[`AC.Small.certificate7`](A303656lean/Prices.lean#L112)
+
+```text
+AC.Small.certificate7 : AC.tailBill (AC.initial 7) ≤ 892035 / 1000000 ∧ AC.Avoids (0, 0) {AC.Small.p7} AC.Small.targets
+#print axioms AC.Small.certificate7
+'AC.Small.certificate7' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
 
 ## F4 · fibrekit 逐项核对
 

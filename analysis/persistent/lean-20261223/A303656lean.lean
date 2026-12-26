@@ -22,3 +22,8 @@ public import A303656lean.SmallPrimes
 public import A303656lean.Fibre
 public import A303656lean.Slice
 public import A303656lean.FibreExample
+public import A303656lean.Criterion
+public import A303656lean.Phi
+public import A303656lean.ScheduleC
+public import A303656lean.Prices
+public import A303656lean.CriterionExample

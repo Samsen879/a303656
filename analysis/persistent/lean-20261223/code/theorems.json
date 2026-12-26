@@ -471,5 +471,120 @@
       "Small.seven_count"
     ],
     "test": "7 的唯一轮在所有状态上的 trace 均为 1/3，均值亦为 1/3。"
+  },
+  {
+    "goal": "F5",
+    "name": "avoids_iff",
+    "refs": [
+      "P:90-99",
+      "P:105-108"
+    ],
+    "comparison": "等价。左侧 Avoids 用 ZMod 的 lcm 环面，右侧是非负整数代表。Targets 取所有惰性素数上的依赖函数，extendTarget 以 0 延拓只在给定面板定义的目标，extendTarget_apply 证明面板内不变。",
+    "examples": [
+      "Small.both_criterion"
+    ],
+    "test": "p=7,19 的固定 targets 分别为 3,1，c=00。两纤维分别含 (0,2)、(1,6)。两轴 lcm 均为 9，含两个有序交叉项的费用为 64/243。由判据得到避点，另证 (0,0) 实际可用。"
+  },
+  {
+    "goal": "F5",
+    "name": "bill_eq",
+    "refs": [
+      "T:46-54"
+    ],
+    "comparison": "更强。同一个有限 V 的费用可以在任意包含各个周期的环境中对所有素因子求和。未占用的轮为零，所以既可只取 tops V，也可放进旧面板的环境。",
+    "examples": [
+      "Small.both_bill",
+      "Small.both_history"
+    ],
+    "test": "两素数面板的所有轮总和为 64/243；用完整历史对只含 19 的子面板计费，界仍为 4/243。"
+  },
+  {
+    "goal": "F5",
+    "name": "second_le_Phi",
+    "refs": [
+      "D:92-103"
+    ],
+    "comparison": "更强。Phi 用所有实际低位上的最大 trace 与同一低位下两比例的 Haar 乘积，权重取真正的 w。历史 B 可由任意更大适应族给出。",
+    "examples": [
+      "Small.both_history"
+    ],
+    "test": "7 与 19 在一个实际 lcm 环面上，先用全族历史证明 Φ 界，再取 19 的子族。"
+  },
+  {
+    "goal": "F5",
+    "name": "Phi_le_Psi",
+    "refs": [
+      "D:125-137"
+    ],
+    "comparison": "等价。具体化到真实素数、固定 targets 及任意认证权重上界；支撑并集只付一次 inflation。",
+    "examples": [
+      "Small.both_phi"
+    ],
+    "test": "以周期上界逐轮控制 Φ，得归一化 Φ 总和不超过 64/243。"
+  },
+  {
+    "goal": "F5",
+    "name": "dcrit_phi",
+    "refs": [
+      "D:92-107"
+    ],
+    "comparison": "等价。Phi 保存原版 (5) 的权重和精确 Haar 乘积，结论在原两轴 lcm 环面上给出同一避点。",
+    "examples": [
+      "Small.both_phi"
+    ],
+    "test": "同轮的两个实际素数由 (6) 得共同避点，既有非空纤维也有严格余量。"
+  },
+  {
+    "goal": "F5",
+    "name": "subpanel_bound",
+    "refs": [
+      "D:395",
+      "T:46-54"
+    ],
+    "comparison": "更强。按子面板自身的有序对和对角线计费。期望使用任意满足 Adapted 的全历史，环境只需容纳子面板。",
+    "examples": [
+      "Small.both_history"
+    ],
+    "test": "固定 7、19 的全体 targets 后，只用 19 的 Ψ 控制它自身的二阶费用。"
+  },
+  {
+    "goal": "F5",
+    "name": "dcrit",
+    "refs": [
+      "D:15-21",
+      "D:103-107",
+      "D:131-137",
+      "P:90-99"
+    ],
+    "comparison": "等价。δ 是自然数函数，只在 lcm 乘积的素因子处要求合法，每个有限 schedule 都可延拓。W 是显式的任意 w 上界。用升序素数子类型作轮索引。结论逐点展开 Avoids，空面板也成立。",
+    "examples": [
+      "Small.both_criterion"
+    ],
+    "test": "p=7,19 的固定 targets 分别为 3,1，c=00。两纤维分别含 (0,2)、(1,6)。两轴 lcm 均为 9，含两个有序交叉项的费用为 64/243。由判据得到避点，另证 (0,0) 实际可用。"
+  },
+  {
+    "goal": "F5",
+    "name": "dcrit_period",
+    "refs": [
+      "T:41-49",
+      "D:131-137"
+    ],
+    "comparison": "等价。取 W=1/H 后由 IP.weight_bound 解除权重前提，适用于任意合法 schedule。",
+    "examples": [
+      "Small.both_criterion"
+    ],
+    "test": "p=7,19 的固定 targets 分别为 3,1，c=00。两纤维分别含 (0,2)、(1,6)。两轴 lcm 均为 9，含两个有序交叉项的费用为 64/243。由判据得到避点，另证 (0,0) 实际可用。"
+  },
+  {
+    "goal": "F5",
+    "name": "finite_certificate",
+    "refs": [
+      "D:153-161"
+    ],
+    "comparison": "条件式更一般。L 可变，取 10^7 即得到论文的有限推论。0.892035 是显式上界前提，不在 Lean 中计算或断言大面板的数值。子集推广通过原共同避点的自然数代表投影实现。",
+    "examples": [
+      "Small.certificate7"
+    ],
+    "test": "小截断 L=7 的前提在 Lean 中由 4/27 ≤ 0.892035 确认。未以此验证 L=10^7。"
   }
 ]
