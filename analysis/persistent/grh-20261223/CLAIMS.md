@@ -1027,3 +1027,21 @@ Inputs still missing for the target: 仅 S₁₇，即 (218)、(220) 指定的�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 核 (220) 对局部集中障碍的敏感度，并将未收前缀移入 y_G。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-58
+Lane / sub-task / target: A / 局部集中与余项 / N-COND
+Headline (one sentence): 对逐模数估计和两轴高度都许可的形式表，单格有理数检验就能使 (220) 左边超过 5.41797。
+Claim type: CONDITIONAL
+Polarity: NEGATIVE (against a method)
+Exact statement(s): OBSTRUCTION §1，对任意已核有限面板，在其后可用 P-GRH-09 的局部替代表保持 (3)、(23)、(25)、(201) 及使用的联合分类不变或在上界内，且有 (225)。真数据另有必要条件 (226)。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 使用 (24) 的 (Dd,u,v)，(3)、(23)、(201) 的各 (m,u,v)，(203) 的 (D_0r,A_0s,B_0t) 所对应的两域及 (121) 的第一域 (1,1,1)。全部 GRH 调用都在真实固定底数上。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P98、P228 经 P-GRH-03、08–09，另用 P-GRH-50–51、54–55、57。
+Proof location (section numbers of this report): OBSTRUCTION.md §§1–2。
+Most fragile step: 必须排除零类型的一切删项，并保留实际使用的 R 的分类，不能给换底表套原生 Euler 恒等式。
+Numerical checks done (what, code location, result): code/escape.py 有理端点与 1137 个指数例，通过 96 个小规模局部改动和 25200 个 fibre 点。
+What this does NOT show: 不是固定底数上的反例，也未证明 GRH 逻辑上推不出 (220)。
+Inputs still missing for the target: 原生共同阶的带权集中界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 只保留能把原生底数和局部替代表区分开的新输入，核实际共同阶及 Euler 系数。
+=== END CARD ===
