@@ -73,3 +73,21 @@ Inputs still missing for the target: 逐项价格与其后余集。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 按 top 段定资源上限，验证扩展区与前缀的双向价格。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-05
+Lane / sub-task / target: A / 短轴例外矩 / N-COND
+Headline (one sentence): 对一次 inflation 的例外权用小素因子整个前缀及平方因子，得到显式可调的加权界。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): MOMENTS §§2–2.4 的 (10) 和 (11)，X=2^j，V=log X，P=1+V，0<η≤1/4，b≥2，β≥1，ηβ>(1−η)log b，V≥max(100,16 exp(β)/(5η))，A≤X^(1/4−η/2)/P，w≥1，1≤y≤X^(η/4)。常数见 (9)，五组代入表均向外取整。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03；746e4ff051208df29c8ecaf2069cc1875ced14c8 的 EXCESS §3、P228 §1 初等素数乘积，P209 及 D-CRIT §§2–5、10 仅用于接口。无外部定理。
+Proof location (section numbers of this report): MOMENTS §§1–2.4。
+Most fragile step: 计数约数 d 整除 M/a，模数 ad 的全部重数必须保留。平方因子来自两部分，不要求互素。
+Numerical checks done (what, code location, result): python3 -I -B -S code/moments.py 五行有理核验、30000 个奇数、11526 个真实标签，全部通过。
+What this does NOT show: 异常大 τ 的实际二阶矩上界不能反向用作原价 T。
+Inputs still missing for the target: 正常部分的二阶计价、更大的 A 和桥段。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 把 (10)–(11) 与双指标、真实 μ 和 Euler 小 top 合并。
+=== END CARD ===
