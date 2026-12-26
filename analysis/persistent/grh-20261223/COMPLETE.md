@@ -37,3 +37,19 @@ python3 -I -B -S code/complete.py code/receipts/complete_1_4201_3_251.csv code/r
 ~~~
 
 第二行实耗 CPU 2584.323 秒，峰值 9584 KiB。大项为求 gcd，不转十进制输出原始幂。
+
+## 2. 向上连续衔接的范围（P-GRH-72 · FINITE COMPUTATION）
+
+保持 §1 的定义和两种独立枚举方法，补下列一块。这里的最大值包含 $p\le10^7$。
+
+|$D$ 左开右闭|$q$ 闭区间|共同阶数|$\sum D$|余数 $>1$ 行|惰性素数数|最大惰性素数|
+|---|---|---:|---:|---:|---:|---:|
+|$(2^{20},2^{22}]$|3–31|3672|8795013274|970|836|2871284599|
+
+因此 $300001<D\le2^{22},\,q\le31$ 的**每一颗**真标签都在 $p\le4\cdot10^9$。不需要从 $D$ 的大小外推到大的 $C$，也不需要 GRH。运行 CPU 3341.431 秒，峰值 25516 KiB。
+
+~~~sh
+bash code/complete.sh 1048576 4194304 3 31
+cmp .work/complete_1048576_4194304_3_31.csv code/receipts/complete_1048576_4194304_3_31.csv
+python3 -I -B -S code/complete.py code/receipts/complete_*.csv
+~~~

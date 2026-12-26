@@ -45,10 +45,11 @@ def prefix(stop=35):
         h,b,t,d=read(f)
         assert h==(10**7,2**38,23,2)
         if j==3:y.extend(total(t,lambda k:k[0]==s)[2] for s in (0,1,2))
+        elif i>=30:y[-1]+=total(t)[2] # [26,35) may be split at 30
         else:y.append(total(t)[2])
         pos=j
-    assert pos in (14,17,20,26,35)
-    assert len(y)=={14:10,17:11,20:12,26:13,35:14}[pos]
+    assert pos in (14,17,20,26,30,35)
+    assert len(y)=={14:10,17:11,20:12,26:13,30:14,35:14}[pos]
     return y
 def report():
     h=reference();y=prefix()

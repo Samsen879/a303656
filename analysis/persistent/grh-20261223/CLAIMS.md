@@ -1279,3 +1279,21 @@ Inputs still missing for the target: 两行任一行的 (244)。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 区分一次和可付的稀疏误差与二次偏差，再检验单格必要条件。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-72
+Lane / sub-task / target: A / 低 top 共同阶与原前缀衔接 / N-COND
+Headline (one sentence): q≤31、300001<D≤2^22 的惰性素数全部 ≤2871284599。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): COMPLETE §2，新增 3672 个阶，不限 C；这些阶上有 836 颗惰性素数。
+Hypotheses / conditions (verbatim): 无其它假设，D 是两阶最小公倍数，q 为其最大素因子。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P93 §6，P-GRH-64。
+Proof location (section numbers of this report): COMPLETE.md §§1.1、2。
+Most fragile step: 必须先去掉所有真因子共同阶的素因子，再以 1 mod 2D 的试除完整分解，保留惰性者。
+Numerical checks done (what, code location, result): code/complete.sh 与 code/complete.py，970 个非空余数逐个分解，fibrekit 核两阶。
+What this does NOT show: D>2^22 的部分依然可能有 p>2^38。
+Inputs still missing for the target: 完整偏差界 (220) 或 (244)。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): q≤13 衔接到 2^24；另与限定 p 的直接证书合用。
+=== END CARD ===
