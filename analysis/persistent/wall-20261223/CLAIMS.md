@@ -139,3 +139,43 @@ Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 停止三份费用内调参，转测保总价与并集。
 === END CARD ===
 ```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-08
+Lane / sub-task / target: A / 全环面有限检验 / P196 与 (N)
+Headline (one sentence): 两组局部可变底数的完整模型在删冗后分别由 68、606 颗覆盖。
+Claim type: FINITE COMPUTATION
+Polarity: NEUTRAL
+Exact statement(s): 按给定表在 77²、2187² 的整个 CRT 环面实查覆盖，逐项复核固定目标、末位 trace、两轴 L3 与每标签独占点。后者同阶方向互异。
+Hypotheses / conditions (verbatim): 只在这两组取值，X 分别 10^7、10^9，c 分别 01、10。改后底数按表，保留符号和真实 S 素数。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。wave4/tools/fibrekit.py，dossier §3。
+Proof location (section numbers of this report): MODEL.md §7，code/cover.py，code/receipts/cover.csv。
+Most fragile step: 用原周期拉回全部点，不能只测方向或投影。
+Numerical checks done (what, code location, result): python3 -I -B -S code/cover.py。2160 项对照，5929 与 4782969 点全覆盖，772 条记录，SHA-256 4394aab67aff6d64ffabfe2acf8fded40d21d592b97c3a18dfb9ef2b07e47539。
+What this does NOT show: 不声称小参数通过大参数高度，不是原底数的覆盖。
+Inputs still missing for the target: 真实标号须检查原生模幂身份。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 对一般参数用两张表验证方向、阶和高度。
+=== END CARD ===
+```
+
+```text
+=== RESULT CARD ===
+Claim ID: P-WALL-09
+Lane / sub-task / target: A / (N) 的全空间相对障碍 / P196 与 (N)
+Headline (one sentence): 同一真实光滑窗内改动 X^{o(1)} 颗的局部底数，即可盖完全环面并同时满足全方向准确阶高度界。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 任给 P₀、B₀≥5 和充分大整数 r，取 X=2^(2r^16)。只改 S(X,1) 内 ≤exp(r²/100) 颗且保留前缀、二次特征及所有 ℓ≤B₀ primary 分量。同阶方向互异，所有本原 W 和 e≥1 的新增准确阶对数和 ≤2^(−r)‖W‖∞φ(e)。c=01 每个非零 fibre 至多一点，存在固定 targets 覆盖全共同环面。可在无穷多窗同时实现，所有逐素数判定计数改动 Z^{o(1)}。
+Hypotheses / conditions (verbatim): 素数全真，未改处用 3,5，改处用同一对局部非零剩余的两轴幂，周期取其平方阶。仅要求所列局部、分布及高度输入，不要求改处底数为 3,5 的原生剩余。依赖 B₀ 的起点未有效化。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8。P193–195（仅 P7 第一式的单位类推广），GROWTH §2，SYMBOLS §3.1 无条件非零段，dossier §3，P-WALL-08。点线思路见 P104、P109。
+Proof location (section numbers of this report): MODEL.md §§1–6 和 §7 数值核查。
+Most fragile step: 按两位选深度后删短方向的同时，补表要有足够多互异、避开短关系的方向，还须在非单位输入上有固定目标。
+Numerical checks done (what, code location, result): code/cover.py 两个全环面；code/model_bounds.py 查 1037858 个方向及 7447360 次二项式比较，原参数只查代数常数。
+What this does NOT show: 不是原生覆盖，不证明 (N) 迫使或不迫使真实大阶。没有保留原生整除等式或全部精确高度余额。
+Inputs still missing for the target: 越过相对障碍需使用与固定整数底数相关的额外信息。
+Suggested target status: DONE
+Proposed next sub-task (at most 3 lines): 确定一个在稀疏例外上真正利用共同小整数的输入。
+=== END CARD ===
+```
