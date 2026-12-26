@@ -991,3 +991,21 @@ Inputs still missing for the target: 相对于校准主项和增长参照的剩�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 固定一个有理检验族，写出以类内偏差为唯一额外假设的界。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-56
+Lane / sub-task / target: A / 按 top 计价的第二前缀 / N-COND
+Headline (one sentence): 2^38 以内 q<30001 的 773766394 颗实际标签原 (9) 总价至多 .009233491034226634。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): BRIDGE §5 的 4 个整数区间，合计 233689492933182 项；在该 top 范围超过 F 的原价增量在 [.004061488351602988,.004061488375355134]。
+Hypotheses / conditions (verbatim): p≡3 mod 4 为素数，10^7<p≤2^38，q=P⁺([ord_p 9,ord_p 25])<30001。原 schedule C、原 (9) 取 1/H。F 含两颗越界标签。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P113、P208 及 D-CRIT §5，P-GRH-01、04、12。
+Proof location (section numbers of this report): BRIDGE.md §§2–5。
+Most fragile step: 按 top 与前缀分别切割，交叉有两个方向，额外两颗按 F 处理。
+Numerical checks done (what, code location, result): code/progress.py 17 核九份收据及基础标签表；code/bill.py 128 code/receipts 14 核前五个原 top 段对 F 的所有格子。
+What this does NOT show: 未计入较大 top 的这部分前缀。
+Inputs still missing for the target: 更大 top 的前缀和无穷余项。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 暂将未计前缀放在算术假设中，完成后以原价替换。
+=== END CARD ===

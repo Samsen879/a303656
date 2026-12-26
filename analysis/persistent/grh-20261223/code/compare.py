@@ -36,10 +36,12 @@ def reference():
     assert sum(q0)<=upper+3*tail[52]<F('.659338')
     return q0
 
-def prefix():
+def prefix(stop=35):
     y=[];pos=0
     for f in sorted(Path('code/receipts').glob('fee128_*.csv'),key=lambda s:int(s.stem.split('_')[1])):
-        _,i,j=map(int,f.stem[3:].split('_'));assert i==pos
+        _,i,j=map(int,f.stem[3:].split('_'))
+        if i>=stop:break
+        assert i==pos and j<=stop
         h,b,t,d=read(f)
         assert h==(10**7,2**38,23,2)
         if j==3:y.extend(total(t,lambda k:k[0]==s)[2] for s in (0,1,2))
