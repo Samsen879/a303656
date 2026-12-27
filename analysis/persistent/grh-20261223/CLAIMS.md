@@ -1567,3 +1567,21 @@ Inputs still missing for the target: 全部 C 和 D 上的统一控制。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 以两个端点间的实算投影增量交叉核对。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-88
+Lane / sub-task / target: A / 原核的当前命中与后续历史 / N-COND
+Headline (one sentence): 当前的坏点同时限制零线贡献与下一步偏置，(297) 不再需要模型参照。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (290)–(294) 不需 GRH。(297) 蕴涵原 (12) 全体历史的新集平方价 <.04，进而给 (N)。P-GRH-86 第一行假设 (274) 蕴涵 (297)。候选的 (295) 全投影范数 ≤.1021 是另一充分输入。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另需对每个整数 $n\ge38$、$c\in\{0,1\}^2$，存在 (295) 三份变量、$0\le\beta<1$ 与 $0\le\rho,\sigma\le1$，均在 $2^{-6n}$ 网格，满足 $.001642+K+5C_1+5\mathcal H_{\beta,\rho,\sigma}((v_p)_p)<(1-\beta)/5$，定义见 HITFLOW §§1.1、2.1。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10，P-GRH-47、55、65、77–80、84–86。
+Proof location (section numbers of this report): HITFLOW.md §§1–2。
+Most fragile step: 本轮的乘子为新集比例，转移用新旧并集，(290) 两份罚项在停止轮前终止。
+Numerical checks done (what, code location, result): code/hitflow.py 核 1392 组数量，144 个停止实例，3366 个一次和分配及表中常数。
+What this does NOT show: 模型吻合不能替代 (297)。形式表的原历史超支仍在。
+Inputs still missing for the target: 在真实大阶和大 C 上验证 (297)。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用真前缀实算的全投影增量核对 (297) 的首个非空实例。
+=== END CARD ===
