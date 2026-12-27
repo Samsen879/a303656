@@ -1,0 +1,153 @@
+"""Here: python3 -I -B -S code/markscheck.py test .work/marks_24_1_401_test.txt
+Here: python3 -I -B -S code/markscheck.py table code/receipts/marks_56_4_401.txt
+"""
+from array import array
+from bisect import bisect_left
+from collections import Counter
+from functools import lru_cache
+from fractions import Fraction as F
+from itertools import product
+from math import ceil,gcd,isqrt
+from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from pairedsift import fk,mask
+from allowold import phi
+from blend import up,sq,root
+S,T,M,Q=2**48,2**58,23,2**24
+bands=[31,47,67,97,151,199,251,397,499,601,997,1999]
+sigma=[0,7,12,25,45,75,115,200,330,500,800,1000,1000]
+def rate(p):
+    w=F(11) if p<=97 else F(2) if p<401 else F(5,4)
+    s=F(sigma[bisect_left(bands,p)],1000)
+    return w,s/(1+w*s)
+def parse(path):
+    rows=[l.split() for l in Path(path).read_text().splitlines()]
+    j,u,start,tiny,m,s,t,n=map(int,rows[0][1:])
+    assert rows[0][0]=='setup' and (m,s,t)==(M,S,T) and start>=401
+    assert rows[1]==['gain','766374']
+    groups=[];steps={};upper={}
+    for tag,*x in rows[2:]:
+        v=tuple(map(int,x))
+        if tag=='group':groups.append(v)
+        elif tag=='step':
+            assert v[:-1] not in steps
+            steps[v[:-1]]=v[-1]
+        elif tag=='initial':init=v
+        else:
+            assert tag=='upper' and v[0] not in upper
+            upper[v[0]]=v[1:]
+    assert n==len(groups)
+    P=[p for p in fk.primes_upto(521 if tiny else Q) if p>13]
+    at=0
+    for l,h,b,r,z in groups:
+        g=P[at:at+r]
+        assert (l,h)==(g[0],g[-1]) and (l**u).bit_length()==b==(h**u).bit_length()
+        assert rate(l)==rate(h) and (l>=start)==(h>=start) and (l>31)==(h>31)
+        assert z==sum(-(-T//p) for p in g)
+        assert r==1 or z<=T//128
+        at+=r
+    assert at==len(P) and len(steps)==(n if tiny else 1)*3*24
+    assert init[:3]==(44361,22545579,2880) and init[4]>0
+    total=F(1)
+    for p in [3,5,7,11,13]:total*=1+F(4,3*(p-1))
+    assert init[3]+init[4]==ceil(2**128*total)
+    assert init[5]==steps[0,17,17,M,j*u,j*u]
+    for c in (1,2,3):
+        v,x=upper[c]
+        assert x==v+ceil(F(init[4]*init[5],S))
+    print('grid',j,u,start,'groups prime-count states',n,at,len(steps),'PASS')
+    return (j,u,start,tiny),groups,steps,init,upper
+def table(path):
+    (j,u,s,t),g,d,meta,y=parse(path)
+    assert not t
+    print('terminal and normalized omitted mass x1e15',up(F(meta[-1],S),15),up(F(meta[-2],2**128),15))
+    for k in (1,2,3):
+        w=F(y[k][1],2**128)
+        print('parity',k,'W and root x1e15',up(w,15),up(sq(w),15))
+def maximum(d,c,x):
+    if c==0 or x>=2048:return 2*d
+    bound=d
+    for i in range(0,2048,512):
+        e=i+512
+        if e<=x:bound=max(bound,-((-d*4096)//(4096-e)));continue
+        a=-((-d*4096)//(4096-i))
+        b=-((-d*4096)//((4096-i)*(4096-e)))
+        if b+2*c*x<=2*c*i:val=a-c*(i-x)**2
+        elif b+2*c*x>=2*c*e:val=a+512*b-c*(e-x)**2
+        else:val=a+(x-i)*b-((-b*b)//(4*c))
+        bound=max(bound,val)
+    return min(2*d,bound)
+def test(path):
+    (j,u,start,tiny),groups,steps,meta,yref=parse(path)
+    assert (j,u,start,tiny)==(24,1,401,1)
+    n=j*u;L=n+1;A=L*L;size=A*(M+1)
+    ctr=Counter()
+    @lru_cache(maxsize=None)
+    def move(b,v,t):
+        return [min(n,x+v*b)*L+min(n,z+t*b) for x in range(L) for z in range(L)]
+    def jump(values,p,q,b):
+        K=1
+        mx=max(values)
+        while 2*(K+2)*mx>512*p**K:K+=1
+        w=[512]*size
+        for k in range(1,K+1):
+            r=(k+1).bit_length()-1
+            a=F(2**(1+r),k+1)-1
+            ratio=F(T*(q-1),q*p**(k-1))
+            l=ceil(a*ratio);h=ceil((1-a)*ratio)
+            for m in range(M+1):
+                i=min(m+r,M)*A;o=min(m+r+1,M)*A;z=m*A
+                for a in range(k+1):
+                    # Shift the array by its inverse index map.
+                    for t,x in enumerate(move(b,a,k-a)):
+                        w[z+t]-=(-l*values[i+x]-h*values[o+x])//T
+        ctr['op']+=1
+        return w
+    tables=[]
+    for color in range(3):
+        W=[(S>>37)*(8*Q if m==M else min(5<<m,8*Q)) for m in range(M+1) for _ in range(A)]
+        W=list(map(int,W))
+        for p,q,b,count,summ in reversed(groups):
+            V=jump(W,p,q,b)
+            w,lam=rate(p)
+            def first(i):return max(1,ceil(F(n-i,b)))
+            y=[F(1,(p-1)*p**(first(i)-1))*p if p>97 else F(0) for i in range(L)]
+            G=[]
+            @lru_cache(maxsize=None)
+            def get(m,a,d):
+                tau=2**m
+                c=0 if m==M else int(S*p*lam/(tau*4096**2))
+                def scaled(z):return 2*z if m==M else phi(w*tau*z/p)*p/(w*tau)
+                x=(a+d)/2
+                fee=scaled(x)
+                l=int(a>=1);r=int(d>=1)
+                if p>=start and (l+r):
+                    fee-=F((r if color else 0)+(l if color==2 else 0),l+r)*scaled(F(l+r,2))
+                return c,ceil(4096*w*tau*x/p),ceil(S*fee)
+            for m in range(M+1):
+                for a,d in product(y,y):
+                    c,x,h=get(m,a,d)
+                    k=len(G);z=max(0,V[k]-W[k])
+                    val=maximum(z,c,x) if p>31 else -((-4*z)//3)
+                    G.append((-(-(h+val)*summ//T)))
+            W=[x+y for x,y in zip(W,G)]
+            for r in range(2,count+1):
+                if max(G)<=1024:
+                    W=[x+64 for x in W];break
+                v=jump(G,p,q,b);m=-((-2*summ)//r)
+                G=[-((-m*x)//T) for x in v]
+                W=[x+y for x,y in zip(W,G)]
+            for m in (0,3,8,16,21,23):
+                for i,z in ((0,n),(0,0),(n//2,n//4),(n,n)):
+                    a=W[m*A+i*L+z]
+                    assert steps[color,p,q,m,i,z]==a,(color,p,q,m,i,z,a,steps[color,p,q,m,i,z])
+                    ctr['check']+=1
+        tables.append(W)
+    print('direct transfers',ctr['op'],'sampled outputs',ctr['check'],'PASS')
+    import marksinitial
+    marksinitial.check(tables,meta,yref,start)
+if __name__=='__main__':
+    mode,*paths=sys.argv[1:]
+    assert mode in ('test','table')
+    for f in paths:(test if mode=='test' else table)(f)

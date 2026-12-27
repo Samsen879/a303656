@@ -2035,3 +2035,21 @@ Inputs still missing for the target: 真实余表通过 (336) 或 (421) 的一�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 在多轮压缩中保留 (423) 的扣款和原密度上限。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-114
+Lane / sub-task / target: A / 共同指标为一的桥段与原 (12) / N-COND
+Headline (one sentence): 用两个随机约数和同余筛把共同指标为一的全零型续接点推进到 $D=2^{56}$。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (425) 在 $(J,u,s)=(56,4,401)$ 时 (418) 的三类非平凡递推价格分别不超过 $.008763738935983,.022479829672345,.021355413568570$，本项无 GRH。按 (431) 与 (432) 合并，以下假设蕴含 (12) 的新集部分，因而 (N)。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 对每个 $c=00,01,10,11$ 及每个整数 $n\ge39$，从 $2^{39}<p\le2^n$ 的惰性素数表按 BLEND §1 三条和 TWOMARKS §6 四行（$J=56$）删除已付类型后，存在 (335) 所许的有理份额使 (336) 左端 $R'$ 分别不超过 $.0752,.0445,.0035,.0095$。原 schedule C，每颗一次指定目标，同一 parity、同一全体新旧历史。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–6、10 及 fibrekit，P-GRH-100、106、112、113。
+Proof location (section numbers of this report): TWOMARKS.md §§1–7。
+Most fragile step: 压缩之前固定策略，对压缩的期望用 (417) 的凸性后才改为可观察两枚标记。扣款 (423) 在扩大后用，角点按效率系数插值。已付的外层内积按 (419) 处理。
+Numerical checks done (what, code location, result): code/twomarks.sh、code/markscheck.py、code/marksinitial.py 和 code/marksum.py。228 组 1077865 颗，766374 个动作测试，独立小表 5184 个输出、44361 个初始积、22545579 个约数和三类初值一致。
+What this does NOT show: 不是 (9) 上界，尚未付完其余 $C>1$、小 $D$ 和非零型。
+Inputs still missing for the target: 余表在每个有限截断均有满足条件的份额。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 检查不同共同指标和低位方向条件能否同时用于剩余表的计数。
+=== END CARD ===

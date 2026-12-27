@@ -1,0 +1,354 @@
+// Here: bash code/twomarks.sh 56 4 401
+// Upper dynamic program. m=M includes every tau >= 2^M; scale by tau.
+#include <algorithm>
+#include <array>
+#include <cstdint>
+#include <cstdio>
+#include <cstdlib>
+#include <ctime>
+#include <fstream>
+#include <gmpxx.h>
+#include <iostream>
+#include <numeric>
+#include <stdexcept>
+#include <string>
+#include <sstream>
+#include <vector>
+using namespace std;
+using U=uint64_t;
+using B=__uint128_t;
+using Z=mpz_class;
+using F=mpq_class;
+using V=vector<U>;
+constexpr int M=23,Q=1<<24,R=15015,H=48,C=58;
+constexpr U S=U(1)<<H,T=U(1)<<C,LIM=S*2048;
+constexpr int seg=512,one=4096;
+int J,u,start,N,L,A;
+bool tiny=false;
+array<array<int,4>,R+1> bet;
+vector<U> thresh;
+V W,G,H1;
+array<V,3> answer;
+void check(bool b){if(!b)throw logic_error("two marks");}
+U ceilq(U x,U y){return x/y+bool(x%y);}
+U ceilw(B x,U y){return U((x+y-1)/y);}
+U grouped(U x,U y){return (B(x)*y+T-1)>>C;}
+Z wide(B x){return (Z(U(x>>64))<<64)+U(x);}
+Z ceilz(const Z& x,const Z& y){Z f;check(x>=0&&y>0);mpz_cdiv_q(f.get_mpz_t(),x.get_mpz_t(),y.get_mpz_t());return f;}
+U narrow(const Z& x){check(mpz_fits_ulong_p(x.get_mpz_t()));return x.get_ui();}
+U upper(const F& x,U scale){return narrow(ceilz(x.get_num()*scale,x.get_den()));}
+U lower(const F& x,U scale){check(x>=0);return narrow(x.get_num()*scale/x.get_den());}
+F frac(U x,U y){check(y>0);F r(x,y);r.canonicalize();return r;}
+U floorlog(U x){check(x>0);return 63-__builtin_clzll(x);}
+int length(U d){
+    auto it=lower_bound(thresh.begin(),thresh.end(),d);
+    return min(N,int(it-thresh.begin()));
+}
+void thresholds(){
+    for(int i=0;i<=N;i++){
+        Z x=Z(1)<<i,z;mpz_root(z.get_mpz_t(),x.get_mpz_t(),u);
+        thresh.push_back(mpz_fits_ulong_p(z.get_mpz_t())?z.get_ui():UINT64_MAX);
+    }
+    check(thresh[0]==1);
+}
+struct Group{
+    int lo,hi,b,count;U sum;
+};
+int oldtag(int p){
+    constexpr int cut[]={31,47,67,97,151,199,251,397,499,601,997,1999};
+    return int(lower_bound(begin(cut),end(cut),p)-begin(cut));
+}
+F sigma(int p){
+    constexpr int price[]={0,7,12,25,45,75,115,200,330,500,800,1000,1000};
+    return frac(price[oldtag(p)],1000);
+}
+F wgt(int p){return p<=97?F(11):p<401?F(2):frac(5,4);}
+vector<Group> primes(){
+    vector<Group> out;
+    vector<bool> co(Q);int count=0;
+    for(int p=3;p<Q;p+=2)if(!co[p]){
+        if(p<Q/p)for(int i=p*p;i<Q;i+=p+p)co[i]=true;
+        if(p<=13)continue;
+        if(tiny&&p>521)break;
+        int b=length(p);
+        check(b>0&&u*24<=N);
+        U s=ceilq(T,p);
+        if(out.empty()||out.back().lo<307||out.back().b!=b||out.back().sum+s>T/128||
+           oldtag(p)!=oldtag(out.back().lo)||(p>=start&&out.back().lo<start)){
+            out.push_back({p,p,b,0,0});
+        }
+        auto&g=out.back();g.hi=p;g.sum+=s;g.count++;
+        if(p>97)count++;
+    }
+    if(!tiny)check(count==1077846);
+    for(auto&g:out)check(g.count==1||g.sum<=T/128);
+    return out;
+}
+// Scaled upper maximization on chords of r=1/(1-h), h in [0,1/2].
+U gain(U d,U cost,int x){
+    if(d==0)return 0;
+    if(x>=one/2||cost==0)return 2*d;
+    U best=d;
+    for(int l=0;l<one/2;l+=seg){
+        int h=l+seg;
+        if(h<=x){best=max(best,ceilw(B(d)*one,one-h));continue;}
+        U a=ceilw(B(d)*one,one-l),b=ceilw(B(d)*one,U(one-l)*(one-h));
+        U t=max(0,l-x),y=h-x;
+        // b(y'-l) - cost*(y'-x)_+^2
+        if(b>=2*cost*y)best=max(best,a+b*seg-cost*y*y);
+        else if(b<=2*cost*t){
+            if(B(cost)*t*t<a)best=max(best,a-cost*t*t);
+        }else{
+            U q=b/(4*cost),r=b%(4*cost);
+            U sq=b*q+U((B(b)*r+4*cost-1)/(4*cost));
+            U pos=a+b*max(0,x-l)+sq,neg=b*max(0,l-x);
+            if(pos>neg)best=max(best,pos-neg);
+        }
+    }
+    return min(best,2*d);
+}
+// A bound for one successful jump, including all exponents.
+void jump(const V& x,V& out,const Group& g,U mx){
+    check(mx<LIM);
+    int p=g.lo,q=g.hi,b=g.b;
+    check(p>13);
+    // For k>K the loss is bounded by 2(K+2)*mx/p^K.
+    int K=1;B z=p;
+    while(B(2*(K+2))*mx>z*512){z*=p;K++;check(K<24);}
+    fill(out.begin(),out.end(),512);
+    B pow=1;
+    for(int k=1;k<=K;k++,pow*=p){
+        int dm=floorlog(k+1);
+        U num=(2<<dm)-(k+1),den=k+1;
+        B div=pow*q*den;
+        auto cf=[&](U f){return U((B(q-1)*T*f+div-1)/div);};
+        U a=cf(num),c=cf(den-num);
+        for(int j=0;j<=k;j++){
+            int dx=min(N,b*j),dy=min(N,b*(k-j));
+            for(int m=0;m<=M;m++){
+                int from=min(M,m+dm),to=min(from+1,M);
+                for(int i=0;i<L;i++){
+                    int h=L*min(N,i+dx);
+                    const U*s=x.data()+A*from+h,*t=x.data()+A*to+h;
+                    U*v=out.data()+A*m+L*i;
+                    if(c){
+                        for(int l=0;l<L-dy;l++)v[l]+=U((B(a)*s[l+dy]+B(c)*t[l+dy]+T-1)>>C);
+                        U y=U((B(a)*s[N]+B(c)*t[N]+T-1)>>C);
+                        for(int l=L-dy;l<L;l++)v[l]+=y;
+                    }else{
+                        for(int l=0;l<L-dy;l++)v[l]+=grouped(a,s[l+dy]);
+                        U y=grouped(a,s[N]);
+                        for(int l=L-dy;l<L;l++)v[l]+=y;
+                    }
+                }
+            }
+        }
+    }
+}
+struct Fee{U y;int x;};
+struct Charges{
+    int p,b,k,hue;
+    vector<int> bins;
+    vector<Fee> table;
+    array<U,M+1> cost;
+    Charges(const Group& g,int label):p(g.lo),b(g.b),k(max(1,(N+b-1)/b)),hue(label),bins(L),table(k*k*(M+1)){
+        F w=wgt(p),z=sigma(p);
+        F lam=z/(1+w*z);
+        vector<F> a(k);
+        if(p>97){
+            a[0]=frac(p,p-1);
+            if(k>=2)a[1]=frac(1,p-1);
+            for(int i=2;i<k;i++)a[i]=a[i-1]/p;
+        }
+        for(int i=0;i<L;i++)bins[i]=max(0,(N-i+b-1)/b-1);
+        for(int m=0;m<=M;m++){
+            U tau=U(1)<<m;
+            cost[m]=m==M?0:lower(p*lam/tau,S/(one*one));
+            check(cost[m]<=S);
+            auto F0=[&](F t)->F{
+                if(m==M)return 2*t;
+                F h=w*tau*t/p;
+                if(h<=1)return t*h;
+                return t*(2-1/h);
+            };
+            for(int i=0;i<k;i++)for(int j=0;j<k;j++){
+                F y=(a[i]+a[j])/2,paid=F0(y);
+                if(p>=start&&hue){
+                    int cnt=(i==0)+(j==0),marked=(j==0)+(hue>1&&i==0);
+                    if(marked)paid-=F0(frac(cnt,2))*marked/cnt;
+                }
+                U x=upper(w*y*tau/p,one);
+                table[(m*k+i)*k+j]={upper(paid,S),int(min(U(one/2),x))};
+            }
+        }
+    }
+};
+void run(const vector<Group>& groups,int hue){
+    for(int m=0;m<=M;m++){
+        U y=S>>(35+2);
+        y*=m==M?(U(8)*Q):min(U(5)<<m,U(8)*Q);
+        fill(W.begin()+m*A,W.begin()+(m+1)*A,y);
+    }
+    int cnt=0;
+    for(auto it=groups.rbegin();it!=groups.rend();it++){
+        const auto&g=*it;
+        U maxw=*max_element(W.begin(),W.end());
+        jump(W,H1,g,maxw);
+        Charges fees(g,hue);
+        U mx=0;
+        for(int m=0;m<=M;m++)for(int i=0;i<L;i++){
+            int pos=m*A+i*L;U cost=fees.cost[m];
+            auto f=fees.table.data()+(m*fees.k+fees.bins[i])*fees.k;
+            for(int j=0;j<L;j++,pos++){
+                auto [reward,h]=f[fees.bins[j]];
+                U a=H1[pos],z=W[pos],d=a>z?a-z:0;
+                check(d<4096*S);
+                U r=g.lo<=31?ceilq(4*d,3):gain(d,cost,h);
+                U step=grouped(g.sum,reward+r);
+                G[pos]=step;W[pos]+=step;mx=max(mx,step);
+            }
+        }
+        for(int k=2;k<=g.count;k++){
+            if(mx<=1024){for(auto&x:W)x+=64;break;}
+            check(k<=16);
+            jump(G,H1,g,mx);
+            mx=0;
+            U s=ceilq(2*g.sum,k);
+            for(size_t i=0;i<W.size();i++){
+                U v=grouped(s,H1[i]);
+                G[i]=v;W[i]+=v;mx=max(mx,v);
+            }
+        }
+        cnt++;
+        U peak=*max_element(W.begin(),W.end());
+        check(peak<LIM);
+        if(cnt%20==0||g.lo==17){
+            cerr<<hue<<" "<<cnt<<" "<<g.lo<<" "<<W[0]<<" "<<peak<<" "<<double(clock())/CLOCKS_PER_SEC<<endl;
+        }
+        if(tiny||g.lo==17){
+            for(int m:{0,3,8,16,21,23})for(auto [i,j]:{pair{0,N},pair{0,0},pair{N/2,N/4},pair{N,N}})
+              cout<<"step "<<hue<<" "<<g.lo<<" "<<g.hi<<" "<<m<<" "<<i<<" "<<j<<" "<<W[m*A+i*L+j]<<"\n";
+        }
+    }
+    answer[hue]=W;
+}
+
+// Initial exponents on 3,5,7,11,13.
+constexpr int small[]={3,5,7,11,13};
+int powers[5];
+struct Div{U n;int g;int b;};
+Z Y=Z(1)<<128,paid[4],covered;
+U cases=0,visits=0,peak=0;
+bool possible(int c,int g){
+    // At least one unit multiplier modulo 15 passes.
+    bool a=g%3==0,b=g%5==0;
+    return c==1?!b:c==2?a:a||!b;
+}
+B color(int m,int i,int j,int h,int k){
+    int a=m*A+L*i+j,b=m*A+L*j+i;
+    auto ev=[&](int r){
+        return B(1000-h-k+r)*answer[0][a]+B(h-r)*answer[1][b]+B(k-r)*answer[1][a]+B(r)*answer[2][a];
+    };
+    return min(ev(max(0,h+k-1000)),ev(min(h,k)));
+}
+void initial(int j,U n,U prod){
+    if(j<5){
+        int p=small[j];U t=n;
+        for(int k=0;t<=(U(1)<<52);k++,t*=p){
+            powers[j]=k;
+            initial(j+1,t,prod*(k?4*(p-1):3*p-4));
+        }
+        return;
+    }
+    cases++;
+    vector<Div> D={{1,1,0}};
+    for(int i=0;i<5;i++){
+        size_t size=D.size();
+        U t=1;
+        for(int k=1;k<=powers[i];k++){
+            t*=small[i];
+            for(size_t u=0;u<size;u++){
+                U d=D[u].n*t;
+                D.push_back({d,D[u].g*small[i],length(d)});
+            }
+        }
+    }
+    sort(D.begin(),D.end(),[](const Div& a,const Div& b){return a.n<b.n;});
+    check(D.back().n==n&&D.size()<=(1<<13));
+    visits+=D.size();peak=max(peak,U(D.size()));
+    Z den=Z(243*R)*n;
+    covered+=Y*prod*D.size()/den;
+    for(int c=1;c<=3;c++){
+        vector<pair<int,int>> val;
+        for(auto&d:D)if(possible(c,d.g)){
+            int u=bet[d.g][c];
+            check(u>=0&&u<=1000);
+            val.emplace_back(d.b,u);
+        }
+        int t=int(val.size());
+        if(!t)continue;
+        int m=floorlog(t);
+        int a=(2<<m)-t,b=t-a;
+        check(m+1<M&&a>=0&&b>=0);
+        B sum=0;
+        for(int i=0;i<t;i++){
+            auto [r,h]=val[i];auto [s,k]=val[t-1-i];
+            sum+=a*color(m,r,s,h,k)+b*color(m+1,r,s,h,k);
+        }
+        paid[c]+=ceilz(Y*wide(sum)*prod,den*t*1000*S);
+    }
+}
+void load(){
+    ifstream f("code/receipts/blocked.csv");
+    string line;
+    for(auto&v:bet)v.fill(-1);
+    getline(f,line);getline(f,line);
+    int n=0;
+    while(getline(f,line)){
+        for(char&c:line)if(c==',')c=' ';
+        int h,g,b,d,p;istringstream s(line);
+        s>>h>>g;if(h!=start)continue;
+        check(g>0&&g<=R&&R%g==0&&bet[g][1]==-1);
+        for(int i=1;i<=3;i++){s>>b>>d>>p;check(bool(s));bet[g][i]=b;}
+        n++;
+    }
+    check(n==32);
+}
+void testgain(){
+    U n=0;
+    for(U z:{U(0),U(1),U(130),U(1)<<18,U(1)<<36,(U(1)<<48)-1})
+      for(U d:{U(0),U(1),U(555),U(1)<<23,S,S*50,S*4096-1})
+       for(int i=0;i<=one/2;i+=29){
+           auto y=gain(d,z,i);
+           check(y<=2*d&&y>=d);
+           for(int k=0;k<=one/2;k+=8){
+               U g=max(0,k-i);
+               check((B(y)+B(z)*g*g)*(one-k)>=B(d)*one);n++;
+           }
+       }
+    cout<<"gain "<<n<<"\n";
+}
+int main(int argc,char**argv){
+    check(argc==4||argc==5);
+    J=stoi(argv[1]);u=stoi(argv[2]);start=stoi(argv[3]);
+    tiny=argc==5;
+    check(J>=24&&J<=120&&u>0&&u<=16&&J*u<=600&&start>=401);
+    N=u*J;L=N+1;A=L*L;
+    thresholds();load();
+    auto ps=primes();
+    cout<<"setup "<<J<<" "<<u<<" "<<start<<" "<<tiny<<" "<<M<<" "<<S<<" "<<T<<" "<<ps.size()<<"\n";
+    testgain();
+    W.resize(A*(M+1));H1=G=W;
+    for(auto&g:ps)cout<<"group "<<g.lo<<" "<<g.hi<<" "<<g.b<<" "<<g.count<<" "<<g.sum<<"\n";
+    for(int hue:{0,1,2})run(ps,hue);
+    initial(0,1,1);
+    F total=1;
+    for(auto p:small)total*=1+frac(4,3*(p-1));
+    Z missing=ceilz(total.get_num()*Y,total.get_den())-covered;
+    check(missing>0);
+    auto&A0=answer[0];
+    U tail=*max_element(A0.begin(),A0.end());
+    cout<<"initial "<<cases<<" "<<visits<<" "<<peak<<" "<<covered<<" "<<missing<<" "<<tail<<"\n";
+    for(int c=1;c<=3;c++)cout<<"upper "<<c<<" "<<paid[c]<<" "<<(paid[c]+ceilz(missing*tail,S))<<"\n";
+    cerr<<"cpu "<<double(clock())/CLOCKS_PER_SEC<<endl;
+}
