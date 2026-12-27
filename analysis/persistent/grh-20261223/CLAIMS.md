@@ -1693,3 +1693,21 @@ Inputs still missing for the target: 其它 top 与无穷尾。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 以约数方向的汇总替代其余轮的二次枚举。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-95
+Lane / sub-task / target: A / 约数和零线方向共用的上界 / N-COND
+Headline (one sentence): 三个非零 Fourier 上界可以与部分辨认的零线方向一起用于原 (12)。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 按 (316) 赋价且同一方向必同号，(317) 给所选子面板的平方费用上界。可独立给零、非零类型非负份额。
+Hypotheses / conditions (verbatim): 原 schedule C 和 D-CRIT (12)，任意有限惰性素数面板、任何共同 parity，每颗的目标固定于全部低位与行，历史包括新旧两集。只对所需的一个子面板 $P$ 计费。取 $A_p\ge I(r_p)/D_p$ 和满足 (316) 的非负 $R_{pe}$。不使用 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4)、P19 (R2)、P26，P-GRH-38、42、47、93。
+Proof location (section numbers of this report): ORIENT.md §§1–2。
+Most fragile step: (164) 在跨分母后成立。合并只容许把不同方向放在一起，不能把同一方向的贡献拆散。
+Numerical checks done (what, code location, result): code/orient.py test，三种截断下逐一核对 710 颗、18217 个约数格，13 段 11 个累积整数分别相等，parity 位至 50000 通过。
+What this does NOT show: 没有证明足量的真方向在任意远的截断上分散。
+Inputs still missing for the target: 未付部分在同一历史中的统一上界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 分组计算至 2^39，对比实际跨窗与未分方向的 Gram 上界。
+=== END CARD ===

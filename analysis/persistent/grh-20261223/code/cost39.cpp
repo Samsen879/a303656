@@ -237,6 +237,7 @@ struct Work {
         }
     }
 };
+#ifndef BRIDGE_SHARED_ONLY
 int main(int argc,char**argv){
     chk(argc==7||argc==8);
     int n=stoi(argv[1]),e=stoi(argv[2]),first=stoi(argv[3]),end=stoi(argv[4]);
@@ -288,3 +289,4 @@ int main(int argc,char**argv){
             <<" peak KiB "<<ru.ru_maxrss<<endl;
     }
 }
+#endif
