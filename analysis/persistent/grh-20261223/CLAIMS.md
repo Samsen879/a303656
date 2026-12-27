@@ -2019,3 +2019,21 @@ Inputs still missing for the target: 真实 (336) 的合计估计。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 在 (12) 中对这些标签保留不同 D 的低位交叉项。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-122
+Lane / sub-task / target: A / GRH 下把零型的跨阶项压至同阶方向重数 / N-COND
+Headline (one sentence): 在 (498)–(499) 内，未付零型必须满足同一阶同方向的 (501)，从而把 (491) 的 I 收到 (509)。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 对 (499) 的全体或指定子集，在小 top、约数过多或每个 $e\mid r,\ e>F$ 的组内同阶同向重数 $\le q^{v_q(D)}/W$ 时允许置零，(500) 全部组的检验内积合计 $<2^{-110}$。在 $j\ge2^{64}, C\le X^{.296329}$ 若未付者属于 (491) 的 I，则在 (509) 有 $e>X^{.047}$，组内同阶同向标号数 $>Q_D^{63/64}$。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 原 (12)、schedule C、同一全体历史，只取零型。$X=2^j,\ L=\lceil\lg j\rceil,\ j\ge2^{20},\ 6\le A\le j,\ 1\le b\le j$ 均取整数参数。$U=2^b,\ N=A(2A^2+56\cdot2^A+16L), T=2^{2N+14+18L}, W=T^3 2^{24L}, Q=2^{5j/(6N)}, F=\sqrt X/(U^3 W)$。$Q\ge W,\ U^3(X/U)^{1/A}j^2\le\sqrt X$。$X<p\le2X$ 惰性，有 $u\mid C,\ U/2\le u<U,\ C\le j^2u^2$。小 top 与约数多分别为 $q\le Q,\ \tau(D)>T$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–6、10，P-GRH-03、47、92、100、115、120 及 SPREAD §1。
+Proof location (section numbers of this report): ALIGN.md §§1–4。
+Most fragile step: (502) 只固定整除，保留整段小素数幂。(505) 在每个被加的 D' 上另选一颗代表，不能只要求本颗的 D 通过重数检验。
+Numerical checks done (what, code location, result): code/align.py 核 18 行端点、33243 个迟截点和 40401 个有序直线对。code/alignsample.py 在 P-GRH-115 样本提取全部 1548 个同阶异素数对，712 对同窗，最大共同方向模数 69。
+What this does NOT show: 未证明 (501) 对真值不能出现，不排除 (491) 的 II，不处理全部非零型。
+Inputs still missing for the target: (336) 中余下标签的合计估计。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 研究 C 仅有一个大素因子时，能否在同一历史保留大分母方向的联合限制。
+=== END CARD ===
