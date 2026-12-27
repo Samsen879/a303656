@@ -1,0 +1,9 @@
+constants, odd Euler factors 23 PASS
+sieve systems, ordered terms, root checks 56 11312 3456 PASS
+one-coordinate laws, modified entries, full projections 748 1529 975 PASS
+subgroup columns, primitive vectors 741 10065 PASS
+rounding tables, steps, preserved active rows, reversals 12 199 233 104 PASS
+short relation tables, directions, bad, hits 453 62084 8420 12322 PASS
+round, cost before kappa, A, inner product, second 5 26411/421875 109/5625 1274/28125 1183/33750
+round, cost before kappa, A, inner product, second 7 103499/3176523 205/21609 3298/151263 289/18522
+panel labels, fibre cells, hits, union cells, toy cost 20 830340 2952 245106 18897598456/148899515625 PASS
