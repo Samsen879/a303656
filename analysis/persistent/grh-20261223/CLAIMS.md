@@ -2075,3 +2075,21 @@ Inputs still missing for the target: 余表的算术上界与近端未付群。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 检查能否把表示数的稀疏大值与一次低位多重性同时估计。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-133
+Lane / sub-task / target: A / 两轴共同约数截断 / T 与 N-COND
+Headline (one sentence): 把两条轴各自的条件上界放进 (W2) 得逐项更小或相同的非负 Gram 核，并允许在 (336) 的每轮内使用 (612)–(614)。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): AXISCUT (607)–(610) 对 (9)，(611)–(614) 对 (12)，允许用公共有理参数，在每个 q,e 中单独选取，取 1 时两步均不涨价。
+Hypotheses / conditions (verbatim): (9) 用原 schedule C、单颗权 1/H、任意有限奇阶对、D>1。对 (12) 固定任意 parity、任意有限惰性面板和每颗一次指定的目标，沿用原 schedule C 的同一个新旧全体历史。候选为 p>2^39 的惰性素数，份额与 (334)–(336) 相同，(184) 与 (334) 的单颗界按原范围使用。无零点假设。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4)–(5)、P113 (Y3)、P209 (W2)，P-GRH-47、65、84、98、100。
+Proof location (section numbers of this report): AXISCUT.md §§1–2。
+Most fragile step: (611) 先对非负乘积用原历史的 inflation，再转 Haar 条件化。两种类型取最大值后，(614) 的单调性须对整个初段的积分证明。
+Numerical checks done (what, code location, result): python3 -I -B -S code/axiscut.py 逐对核两组 P51 反例及 3134 个实际有序项，976 组实际投影，20480 个参数与类型核对全过。
+What this does NOT show: 没有将 (9) 本身作半正定处理。D=H 时 (608) 的新核仍等于 (W1)，无法排除 P123 所示的集中。
+Inputs still missing for the target: 短轴与桥段的余项，尤其大共同指标的零型与双指标大表示数的非零型。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 将实际方差按共同约数直接送入 (542) 的行和，再接已核的分裂权。
+=== END CARD ===

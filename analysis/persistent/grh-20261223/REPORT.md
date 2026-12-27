@@ -49,6 +49,8 @@ $$
 
 其中不含目标或实际历史变量。在原 $2^{39}$ 截断取 $u=\chi$ 且 $\sum_q G_q\le .1608^2$ 是更强的充分条件。比较早的 [HITFLOW (297)](HITFLOW.md) 版本使用较小前缀，允许对零线重合与历史变化做有限排序，仍为另一独立充分条件。
 
+另可在 §3.2 的 $G_q$ 位置代入 [AXISCUT (612)–(614)](AXISCUT.md)。不改变任何付款或零点假设。令 $S_p(e)=\min\{(D/h,D/e),(D/g,D/e)\}$，则单颗在两轴模 $d$ 投影后的条件比例至多为 $d S_p(e)/D$（$e\mid d\mid r$）。把该上界与 (334) 的二阶矩同时送进 $j(e)$ 的积分，公共参数取 1 时不会增加费用。该文 (608) 给原 T 另一条正半定上界，逐项不超过 (W1)。
+
 [TWIN (343)](TWIN.md) 还给出只用第一族奇模数 $(M,u,u),\ u\mid M$ 的另一充分条件。对每个 $N=2M+1$ 用次数 $M\varphi(M)$ 的单混合根域的零点，把准确阶和方向指示写成两个方向差的乘积，完整投影范数误差 $<2^{-172}$。只需 (341) 的范数 $\le .1627$。这是绕开解析预删的备选输入，并不要求同时证明两条。
 
 ## 4. 证明
@@ -141,6 +143,7 @@ python3 -I -B -S code/orderprice.py suite 35 3
 python3 -I -B -S code/hitflow.py
 python3 -I -B -S code/indexscale.py
 python3 -I -B -S code/kernelprice.py table | cmp - code/receipts/kernelprice.csv
+python3 -I -B -S code/axiscut.py | cmp - code/receipts/axiscut.txt
 python3 -I -B -S code/kernelcheck.py | cmp - code/receipts/kernelcheck.txt
 python3 -I -B -S code/ratioprice.py | cmp - code/receipts/ratioprice.txt
 python3 -I -B -S code/anglemean.py | cmp - code/receipts/anglemean.txt
