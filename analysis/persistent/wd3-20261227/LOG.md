@@ -15,3 +15,7 @@
 - 15:21　查 Murty–Srinivasan (1987) Thm 4 后 Remark、Murty–Wong (2002) Thm 2、Murty–Séguin (2019) Props 2.1、Thms 1.5、2.4。源码同作者 GitHub。大素因子下界不能当共同因子个数上界。
 - 15:22　双侧记录汇总。粗模型分母缺平方子群归一化且未计 φ(d)。精确模型负号列 3631.47，实际 3615。启动串行全重放以核对脚本，按首轮实测约 16 min。
 - 15:25　用 GROWTH §2 得阶数的显式双侧界。Brun–Titchmarsh 对模型权重给 X^(.5−.8v)/V² 上界。真实 3、5 没有这一权重假设。Phase 0.5 的两侧计算、启发式与检验边界已写出。
+- 15:26　Phase 0.5 commit 0ca2b2f1f 已推送。进入 Phase 1。
+- 15:29–15:32　按论文题名检索公开 GitHub 文献目录，定位 BCZ 作者稿未编号 Theorem、Kovač–Luca 猜想 2 的底数 2 限制、Levin 的 Theorem 1.1、2026 的 Nguyen-Dang 与 Yasufuku 两篇。区分作者原文、转写和二手笔记。
+- 15:33　GitHub 连接器给出的 Ailon–Rudnick、Nguyen-Dang、Yasufuku 三份 PDF 均为 Git LFS 指针。首篇按标准 Git LFS 获取收到 Resource not accessible by integration。立即停止该渠道，不绕过。相关转写只作线索，若未核原件标 UNVERIFIED。下转精确计数与稀疏短关系。
+- 15:36　P09–11。分圆原始性在 d>P⁺(d)² 时自动成立。精确等价到 S，顺带消去 e、λ、d、log ℓ 的端段。reduction.py 在有限代理窗找到 26 个非本原惰性配对，17 个 d 无平方，均不误入 (7)。

@@ -161,3 +161,63 @@ Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 转查实际同阶 gcd 的非加权素因子计数。
 === END CARD ===
 ~~~
+
+~~~text
+=== RESULT CARD ===
+Claim ID: P-WD3-09
+Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
+Headline (one sentence): 无任何素数截点的带符号分圆公因子平均 (S) 与 WD3-count 等价。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): W(d)=ω₃(gcd(Φ_d(9),Φ_{2d}(5)))。0≤∑_{𝒟}W−N_v≤L₀+44Y^(3/2)/H。目标等价于平均 W=o_v(X^(97v/60) log X)，也可删除 d 的下限。
+Hypotheses / conditions (verbatim): 固定 0<v≤.001，u=v/12，X 趋于无穷，𝒟 为 WD3 §1 的阶集，ω₃ 只计不同惰性素因子。误差式取 X^u>5。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-01、02、07，P-WALL-15。M. R. Murty、F. Séguin (2019) Proposition 2.1 p.5，p∤ma 时 ord_p(a)=m 当且仅当 p|Φ_m(a)，正文也给出检验。
+Proof location (section numbers of this report): ARITHMETIC.md §§1、3。
+Most fragile step: 先用 d>P⁺(d)² 排除 ℓ|d 的非本原因子。扩大阶集时必须另计这类因子。
+Numerical checks done (what, code location, result): code/reduction.py，见 P-WD3-11。
+What this does NOT show: 没有证明 (S)，也没有给一般 log-gcd 平均的必要性。
+Inputs still missing for the target: 原生 (S) 中尚缺平均上界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 定位足以承载反例的剩余范围。
+=== END CARD ===
+~~~
+
+~~~text
+=== RESULT CARD ===
+Claim ID: P-WD3-10
+Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
+Headline (one sentence): 删去短关系、较小阶、小指标及过大素数后只剩 (9) 仍与原目标等价。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): V=log X，U=V/log V。只需数 λ>(TU)^(1/3)、d>(TU)^(2/3)、ℓ>TU、log ℓ≤(Y^(3/2)/T)log V、e>(T/Y)VU 的 WD3 见证。删去量 O_v(T/log V)。
+Hypotheses / conditions (verbatim): 固定 0<v≤.001，u=v/12，X 充分大，λ 为 9、25 最短非零关系的无穷范数，e=(ℓ−1)/(2d)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-07–09，P-WALL-15。Murty–Séguin 2019 p.6 Theorem 2.4，θ<1 固定、模数<x^θ、x 充分大。
+Proof location (section numbers of this report): ARITHMETIC.md §4。
+Most fragile step: e 截点须在所有 d 上使用一致的 Brun–Titchmarsh 范围。
+Numerical checks done (what, code location, result): code/reduction.py 核指数与缩小参数后的截点、最短半径。
+What this does NOT show: 没有估出同时落在这些条件内的总量。
+Inputs still missing for the target: (9) 中去重的二底数因子平均。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 测 rank 2 预算和逐项界尚差多少。
+=== END CARD ===
+~~~
+
+~~~text
+=== RESULT CARD ===
+Claim ID: P-WD3-11
+Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
+Headline (one sentence): d≤10^5 带符号表中所有非本原惰性项均落在 (7) 排除的形状之外。
+Claim type: FINITE COMPUTATION
+Polarity: NEUTRAL
+Exact statement(s): 26 个非本原惰性配对，17 个 d 无平方因子。无平方且 d>P⁺(d)² 的 5453 个 d 上 W 总和 305，平方和 315。
+Hypotheses / conditions (verbatim): 3≤d≤100000 奇，A_d 为带符号 gcd，只取惰性素数。另在 7≤ℓ≤5000 惰性同阶负号处检查最短关系。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-04、05，fibrekit。
+Proof location (section numbers of this report): ARITHMETIC.md §4 末段。
+Most fragile step: 原始小 d 数据若直接读 W，不能省略 ℓ|d 的项。
+Numerical checks done (what, code location, result): code/reduction.py，45 组截点、四组参数及 42 个非空半径格。
+What this does NOT show: 不是实参范围中 (S) 的检验。
+Inputs still missing for the target: 更大尺度的证明。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用相同口径继续检验算术约束。
+=== END CARD ===
+~~~
