@@ -21,7 +21,7 @@ def test(program):
         assert (a,b)==(bisect.bisect_right(pr,n),bisect.bisect_right(ps,n)),(n,a,b)
     print('both classes, small endpoints',len(vals),'PASS')
 def ends():
-    return [10**7,4*10**9]+[i<<31 for i in (2,8,16,32,64,128,256,257,272,384,512,768,1024)]
+    return [10**7,4*10**9]+[i<<31 for i in (2,8,16,32,64,128,256,257,272,384,512,768,1024,1280,1536,1792,2048)]
 def read(path=dest):
     rows=[tuple(map(int,row.split(','))) for row in Path(path).read_text().splitlines()]
     assert [r[0] for r in rows]==ends()
@@ -40,4 +40,4 @@ if __name__=='__main__':
         f=Path('.work/pi4.csv');f.write_text(s)
         d=read(f)
         print('P208 and full counts through 2^39, block 256 PASS')
-        print('target counts 2^40 and 2^41',d[1<<40]-d[10**7],d[1<<41]-d[10**7])
+        print('target counts 2^40 to 2^42',*(d[1<<i]-d[10**7] for i in (40,41,42)))
