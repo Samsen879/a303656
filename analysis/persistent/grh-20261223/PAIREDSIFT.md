@@ -188,3 +188,28 @@ python3 -I -B -S code/siftsum.py | cmp - code/receipts/siftsum.txt
 ~~~
 
 最后两行只需已提交的收据。第一项独立检查按素数幂进入剩余类循环后的几何和，以有理数验证 21150 对 $(W_i,T_i)$ 的方向和误差；并用 fibrekit 生成到 $2^{24}$ 的素数，逐行检查 130 个小组与 (370) 的 160 个区间。第二项用逆像列表复算小参数直到 $2^{64}$ 的 253 个整数，含各次有向取整。
+
+## 6. 逐位起点（P-GRH-106 续）
+
+在 (366) 到 (371) 改用 $b_\ell=\lfloor16\log_2\ell\rfloor+1$，$N=52\cdot16$。同一次递推可按 $16J$ 读出 $38\le J\le52$ 所有整数起点。超出 $N$ 的 $W$ 质量放在 $N$，这些项查 $T$ 时一律取第 0 格，所以截断仍合法。其余权及上整不变。对 (537) 的 $x_i$，逐组取本表和 §3 旧表中起点不超过所求 $J$ 者的最小值。取小用的是同一子和的两个上界，无需比较两张质量表中同名格的大小。第 11 组沿用 $.000000003610$。在 $J=47$，$\sqrt{\sum_{i=6}^{11}x_i}$ 的上整如下。
+
+|$c$|§3 用 44|逐位表|
+|---|---:|---:|
+|01|.016207713288153|.016128998647629|
+|10|.024058883012546|.023977260261025|
+|11|.021704116722969|.021615873784694|
+
+重放如下，末行只用收据。第一轮的 3 个主程序各用不到 114 CPU 秒，独立重算的 418 组含 160 个四分之一区间。小表核验分别覆盖 21150 对真权和 165 个终值。
+
+~~~sh
+for c in 1 2 3
+do
+    bash code/close.sh 15015 251 16 "$c"
+    cmp ".work/close_15015_251_16_$c.csv" "code/receipts/close_15015_251_16_$c.csv"
+    cmp ".work/close_15015_251_16_$c.txt" code/receipts/close_15015_251_16_2.txt
+done
+python3 -I -B -S code/closecheck.py --test | cmp - code/receipts/closetest.txt
+bash code/close.sh 15 61 4 3
+python3 -I -B -S code/siftcheck.py .work/close_15_61_4_3
+python3 -I -B -S code/closecheck.py | cmp - code/receipts/closecheck.txt
+~~~

@@ -18,7 +18,11 @@ using Z=mpz_class;
 using V=vector<U>;
 constexpr U unit=1ull<<44;
 const Z S=Z(1)<<150;
+#ifdef CLOSE_STEPS
+constexpr int J[]={38,39,40,41,42,43,44,45,46,47,48,49,50,51,52};
+#else
 constexpr int J[]={38,40,44,48,52,56,60,64,68,70,72,74,76,78,80,84,88,92,96,100,104,112,120};
+#endif
 constexpr int steps=sizeof(J)/sizeof(int);
 void check(bool x){if(!x)throw logic_error("paired sieve");}
 inline U add(U x,U y){U t;check(!__builtin_add_overflow(x,y,&t));return t;}

@@ -1596,12 +1596,12 @@ Lane / sub-task / target: A / 共同指标一的零型桥段 / N-COND
 Headline (one sentence): 在共同低位约数上分开两端作剩余类筛，付掉 $C=1,\ D\ge2^{68}$ 的所有零目标后仍可留出严格正的范数余额。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): PAIREDSIFT §§3–4 两表。$q>31$ 的 (364) 开根在 $J=68,80,120$ 对全部 $c$ 分别不超过 $.147223505833,.099978173568,.027466974924$。合用 (372) 后，余下类型验证 (336) 的充分上限可统一取 $.0047,.0524,.1186$。
+Exact statement(s): PAIREDSIFT §§3–4 两表及 §6 的 45 行逐位起点。在 J=47 对 10 的高六组范数至多 .023977260261025。$q>31$ 的 (364) 开根在 $J=68,80,120$ 对全部 $c$ 分别不超过 $.147223505833,.099978173568,.027466974924$。合用 (372) 后，余下类型验证 (336) 的充分上限可统一取 $.0047,.0524,.1186$。
 Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 原 schedule C、共同 parity、每颗固定目标、同一新旧历史，初始前缀 $10^7<p\le 2^{39}$。额外付款只在 $p>2^{39}$ 按 PAIREDSIFT §4 的四条，已付类型不得再收费。前一个范数命题只用 $(1,1,1)$ 第一域。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §10。P-GRH-30、43–44、52、65、95、98、100。
-Proof location (section numbers of this report): PAIREDSIFT.md §§1–4，重放 §5。
+Proof location (section numbers of this report): PAIREDSIFT.md §§1–4、6，重放 §§5–6。
 Most fragile step: 用上侧步长重新分组后才更新范数。乘法不是每个剩余类上的置换，直至越过筛积里全部素数才能在 gcd 类内用 (369)。
-Numerical checks done (what, code location, result): code/pairedsift.py 核 21150 对局部真权及 290 行素数权。code/siftcheck.py 独立复算 253 项整数，code/siftsum.py 复价 23 个起点的 4 种 parity。
+Numerical checks done (what, code location, result): code/pairedsift.py 核 21150 对局部真权及 290 行素数权。code/siftcheck.py 独立复算 253 项整数，code/siftsum.py 复价 23 个起点的 4 种 parity。closecheck.py 核 418 组，siftcheck.py 另验 165 项。
 What this does NOT show: $J=38$ 用同法会超支。上界偏大不能当作失败的下界。
 Inputs still missing for the target: 未付近端，尤其 $q>97$ 的零线，以及其它 $C,k_p$ 的未付类型。
 Suggested target status: PARTIAL

@@ -85,4 +85,4 @@ def check(base='.work/pairedsift_15_61_4_3'):
                 paid[k][g]+=up(w*t,S**3)
     for j in ans:assert tuple(paid[j])==ans[j],(j,paid[j],ans[j])
     print('end to end',dims,'all',len(ans)*11,'integer prices PASS')
-if __name__=='__main__':check()
+if __name__=='__main__':check(*sys.argv[1:])

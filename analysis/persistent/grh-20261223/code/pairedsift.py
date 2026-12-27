@@ -99,7 +99,9 @@ def extraction(file):
     r=list(csv.reader(open(file)));name,R,P,u,c,Z=r[0]
     assert name=='sieve' and int(Z)==S
     a={int(t[0]):tuple(map(int,t[1:])) for t in r[1:]}
-    assert list(a)==[38,40,44,48,52,56,60,64,68,70,72,74,76,78,80,84,88,92,96,100,104,112,120]
+    want=[38,40,44,48,52,56,60,64,68,70,72,74,76,78,80,84,88,92,96,100,104,112,120]
+    if Path(file).name.startswith('close_'):want=list(range(38,53))
+    assert list(a)==want
     assert len(r)==len(a)+1
     prev=None
     for v in a.values():
