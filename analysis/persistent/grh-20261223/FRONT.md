@@ -39,3 +39,15 @@ python3 -I -B -S code/front.py fused .work/fused0_512_2_3.csv
 ~~~
 
 两次提取均得同一份 54727 行，新增 8697 行。每行的惰性、$(h,g,q)$ 由 fibrekit 复算且全体旧行按原序逐个相符。90 颗抽样还检验 492 项和 8411 个选型。第 2 片的 1668232 颗合计 204535359 次约数访问，257675874802 个有序项。
+
+~~~sh
+bash code/fused.sh 512 3 5
+bash code/fused.sh 512 5 6
+for f in fused0_512_3_5 fused0_512_5_6
+do
+    cmp ".work/$f.csv" "code/receipts/$f.csv"
+    python3 -I -B -S code/front.py fused ".work/$f.csv"
+done
+~~~
+
+第 3、4 片共 38074902 颗，2704684903 次约数访问，30454236212742 个有序项。第 5 片 36659009 颗，1910749370 次访问，43445930216515 项。两批的主程序墙钟 2966.43 与 2356.41 秒，各批最高内存 2196604 与 2272128 KiB。
