@@ -2109,3 +2109,21 @@ Inputs still missing for the target: (336) 对有限桥段与两类远端余表�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 在 (546) 中按共同指标保留确切角度，先检查同一低位方向重叠的实际价格。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-127
+Lane / sub-task / target: A / 真实前缀与 (12) 六组交叉 / N-COND
+Headline (one sentence): (12) 的完整前缀至 2^40 共 20601232713 颗，四种 parity 的平方费用均不超过 .001489597461886。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 前缀上界本身不使用 GRH。在下列假设和 FRONT (550a) 下得原 (12) 及 (N)。仅在 2^39 之后取余项时，也可按该式使用 .18294743、.17002402、.16081570、.16474833。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 对每个 $c=00,01,10,11$、每个整数 $n\ge40$，考虑 $2^{40}<p\le2^n$ 的全部惰性素数，按 REPORT §3.2 的同时删除及 BLEND (334)–(335) 取有理数 $0\le u_{ip}\le\chi_{ip}$，要求存在选择使 $5L+\sqrt{\sum_q\min\{G_q,M_{0q}+Z'_q+2\sqrt{Z_qB_{0q}}+B_{0q}\}}\le t_c$，顺序为 $(.18225432,.16881013,.15945688,.16350438)$。较小前缀的版本改为 $n\ge39,\ 2^{39}<p\le2^n$ 及上列相应数字。所有定价用原 (12) 共同新旧历史及每颗一次指定的目标。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 中 fibrekit 和 D-CRIT §§2–6、10，P-GRH-91、93–95、97、100、109、120、122、124、126。FOLD 和 FRONT 的前 8 片至 d88e80975。
+Proof location (section numbers of this report): FOLD.md §§1–2 及 FRONT.md §§1–3。
+Most fragile step: 在同一历史中按 top 分配实际平方价。片 22、27、31、32 可跨界，(550a) 用支持上的最大系数，每片在每个线性上界内只收一次。
+Numerical checks done (what, code location, result): code/fold.py、front.py、frontbands.py。旧前缀和增段 10025598557 颗的计数独立复核，54727 个 q≤31 标签用 fibrekit 复算。两前缀 8 行的两项交叉和均与可行分配相差 ≤10^−20。
+What this does NOT show: 前缀价格没有用于 P211 的原价。(336) 还没有对无界截断证明。
+Inputs still missing for the target: 从任一对应端点起的 (336)，或其它保留原 (12) 的足量估计。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用后续批次检验余表的实算成本和集中程度。
+=== END CARD ===

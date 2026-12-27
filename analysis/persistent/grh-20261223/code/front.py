@@ -118,6 +118,7 @@ def price(n,stop):
         k=ceil((F(1,5)-base)*10000)-1
         assert 0<k<2000 and base+F(k,10000)<F(1,5)
         print(c,*(up(x,15) for x in (sq(sm[c]),piece(2,stop),piece(stop),y,sq(y),base)),k,up(base+F(k,10000),15))
+    return sm,d
 if __name__=='__main__':
     mode,*args=sys.argv[1:]
     if mode=='direct':direct(int(args[0]))
