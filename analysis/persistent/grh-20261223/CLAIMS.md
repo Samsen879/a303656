@@ -1783,3 +1783,21 @@ Inputs still missing for the target: 真底数上方向偏差与非零型的费�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 保留 (333) 的投影后对同一总域内的零点重数与权进行归并。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-100
+Lane / sub-task / target: A / (12) 前缀与未付方向 / N-COND
+Headline (one sentence): 至 $2^{39}$ 的全部前缀和解析删除合付至多 .049353420052095，余下只需 (336)。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 在下列两条假设下，原 (12) 所有有限新集在全体历史上平方价格 <1/25，从而 (N) 成立。前缀平方价本身 ≤.002264550683226450，无须两条假设。只在第一条假设下有形式表的方法障碍 (338)。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另需对每个 $c=00,01,10,11$ 和每个整数 $n\ge39$，按 BLEND §1 的 (334)–(335) 对 $2^{39}<p\le2^n$ 的全部惰性素数，存在有理数 $0\le u_{ip}\le\chi_{ip}$ 使 $5L+\sqrt{\sum_q\min\{G_q,M_{0q}+Z'_q+2\sqrt{Z_qB_{0q}}+B_{0q}\}}\le t_c$，按上述顺序取 $\mathbf t=(.1630,.1567,.1506,.1532)$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10 及 P208，P-GRH-25、47、55、65、81、85、89、91–98。
+Proof location (section numbers of this report): BLEND.md §§1–4。
+Most fragile step: 先固定同一实际目标和全体历史，逐轮取两种上界的较小值。前缀的分组上界可以重叠，平方总价只能用一次。
+Numerical checks done (what, code location, result): code/orient.py、code/blend.py，292 轮 217650414 颗的 G 分子一致，前缀 10575634156 颗四种 parity 全部通过 (337) 与本表 $t_c$ 的比较。
+What this does NOT show: (336) 尚未在全部真素数上证明。(338) 只涉及形式底数，不能推出 GRH 对真底数不蕴涵 (336)。
+Inputs still missing for the target: 证明 $\mathbf S_{\rm GRH}(\mathbf t)$ 或给出更强的目标费用估计。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 对未付共同指标和方向控制联合分裂的加权和，特别检查大 C 上多重同向集中。
+=== END CARD ===
