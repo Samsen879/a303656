@@ -121,7 +121,7 @@ def maximum(d,c,x):
     return min(2*d,bound)
 def tangent_slope(v,p):
     return F(2) if p<=97 else F(v if v else 1600 if p<401 else 1550 if p<1001 else 1500 if p<3001 else 1480 if p<9974 else 1460,1000)
-def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangent=None):
+def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangent=None,couple=False):
     (j,u,start,tiny),groups,steps,meta,yref=parse(path) if expanded is None else expanded
     assert (j,u,tiny)==(24,1,1) and start in (101,401)
     tags=dict(x.split() for x in Path(path).read_text().splitlines()[1:5] if x.startswith(('pair ','priority ','cap ','extra ')))
@@ -183,7 +183,7 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
         ctr['op']+=1
         return w
     source=[(S>>37)*(8*Q if m==M else min(5<<m,8*Q)) for m in range(M+1) for _ in range(A)]
-    tables=[source]*(6 if bonus else 3)
+    tables=[source]*(6 if bonus else 4 if couple else 3)
     for p,q,b,count,summ in reversed(groups):
         future=tables;tables=[]
         for label,W in enumerate(future):
@@ -214,7 +214,10 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
                 x=(a+d)/2
                 line=0
                 if tangent is not None:
-                    v0=tangent_slope(tangent,p)
+                    if couple:
+                        from jointparam import slope
+                        v0=slope(p)
+                    else:v0=tangent_slope(tangent,p)
                     def scaled(t):
                         if m==M:return v0*t
                         return phi(2*w*tau*t/(v0*p))*v0*v0*p/(4*w*tau)
@@ -227,7 +230,8 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
                 l=int(a>=1);r=int(d>=1)
                 if p>=start and (l+r):
                     v=(r if color else 0)+(l if color==2 else 0)
-                    if priority:pay=scaled(F(l+r,2))-scaled(F(l+r-v,2))
+                    if couple and label==3:pay=scaled(F(l+r,2))-scaled(F(l,2))-scaled(F(r,2))
+                    elif priority:pay=scaled(F(l+r,2))-scaled(F(l+r-v,2))
                     else:pay=F(v,l+r)*scaled(F(l+r,2))
                     fee-=(ratio if ratios is None else ratios)(start,p,extra)*F(cap,1000)*pay
                     if bonus:

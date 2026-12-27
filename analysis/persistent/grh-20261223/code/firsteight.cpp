@@ -87,7 +87,11 @@ void initial_sum(int j,U x,U factor){
     int n=int(raw.size());
     check(n>0&&n<=8192&&n*(1+pow0[0])==int(cnt)*pow0[0]&&raw.back().value==x);
     entries+=n;
+#ifdef COUPLE
+    for(auto d:raw)rec.emplace_back(length(d.value),d.mask);
+#else
     for(auto d:raw)rec.emplace_back(length(d.value),table[d.mask]);
+#endif
     int m=floorlog(n);
     pairinit(rec,2,m,(2<<m)-n,2*(n-(1<<m)),den,factor);
 #endif
@@ -112,6 +116,9 @@ void load_table(){
         f>>t>>b;
         check(bool(f)&&t==i&&b>=0&&b<=cap);
         table[i]=b;
+#ifdef COUPLE
+        coeffs[i]=b;
+#endif
     }
 #endif
 }
@@ -128,7 +135,9 @@ int main(int argc,char**argv){
     auto ps=primes();
     check(ps[0].lo==17&&ps[1].lo==19&&ps[2].lo==23&&ps[3].lo==29);
     ps.erase(ps.begin(),ps.begin()+3);
-#ifdef TANGENT
+#ifdef COUPLE
+    cout<<"couple ";
+#elif defined(TANGENT)
     cout<<"tangent"<<TANGENT<<" ";
 #elif defined(MANY)
     cout<<"many ";
@@ -147,7 +156,7 @@ int main(int argc,char**argv){
 #ifdef BOOST
     for(int h=0;h<3;h++)check(answer[h]==answer[h+3]);
 #endif
-    for(int h=0;h<=2;h++){
+    for(int h=0;h<min(4,colors==6?3:colors);h++){
         for(int m:{0,3,8,16,21,23})for(auto [i,j]:{pair{0,N},pair{0,0},pair{N/2,N/4},pair{N,N}})
             cout<<"root "<<h<<" "<<m<<" "<<i<<" "<<j<<" "<<answer[h][m*A+i*L+j]<<"\n";
     }

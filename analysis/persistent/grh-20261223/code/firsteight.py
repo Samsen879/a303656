@@ -24,7 +24,7 @@ def products(b):
             yield from rec(m,i+1,k*4*(p-1),cnt*(e+1))
             e+=1;m*=p
     yield from rec(1,0,1,1)
-def replay(tables,bits,beta,c=2,cap=550):
+def replay(tables,bits,beta,c=2,cap=550,couple=False):
     if c==2:assert set(beta)==set(range(128)) and min(beta.values())>=0 and max(beta.values())==cap
     else:assert c in (1,3) and set(beta)==set(range(256)) and min(beta.values())==-1 and max(beta.values())<=cap
     # A direct product of powers for the tiny case. Do not use the CSP traversal.
@@ -52,12 +52,20 @@ def replay(tables,bits,beta,c=2,cap=550):
                     k=sum(1<<i for i,p in enumerate(base) if d%p==0)
                     assert (beta[k]>=0)==(d%5!=0 or c==3 and d%3==0)
                     if beta[k]>=0:arr.append((min(24,(d-1).bit_length()),beta[k]))
+            if couple:
+                arr=[(min(24,(d-1).bit_length()),sum(1<<i for i,p in enumerate(base[1:]) if d%p==0))
+                     for d in ds if d%3==0]
             visits+=len(arr)
             n=len(arr)
             m=n.bit_length()-1;lo=max(0,m-3);hi=m+4
             def cell(a,b,s):
                 i,u=a;j,v=b
                 ix=s*625+i*25+j;jx=s*625+j*25+i
+                if couple:
+                    h=beta[u&v]
+                    u,v=beta[u],beta[v]
+                    values=[tables[k][ix] for k in range(4)]
+                    return (cap-h)*values[0]+(h-max(u,v))*values[3]+abs(u-v)*tables[1][jx if u>v else ix]+min(u,v)*values[2]
                 t=min(u,v)
                 return (cap-max(u,v))*tables[0][ix]+(u-t)*tables[1][jx]+(v-t)*tables[1][ix]+t*tables[2][ix]
             costs=[[cell(a,b,s) for s in range(hi+1)] for a,b in zip(arr,reversed(arr))]
@@ -83,6 +91,8 @@ def check(path):
     bonus=t[0].startswith('bonus ')
     many=t[0].startswith('many ')
     tangent=int(t[0].split()[0][7:]) if t[0].startswith('tangent') else None
+    couple=t[0].startswith('couple ')
+    if couple:tangent=0
     steep=t[0].startswith('steep ') or bonus or many or tangent is not None
     if many:
         from multibeta import cap
@@ -97,7 +107,8 @@ def check(path):
             last=y
     assert (steep or t[0].startswith('eight ')) and (m,s,z)==(M,S,T) and t[1]=='gain 766374'
     if steep:
-        import slopeparam as slope
+        if couple:import jointparam as slope
+        else:import slopeparam as slope
         fr=slope.rate
         fx,beta=slope.schedule(many)
     else:
@@ -134,17 +145,20 @@ def check(path):
         if bonus and not tiny:assert bisect_right(edges,l)==bisect_right(edges,h)
         if tangent is not None and l>97:
             from markscheck import tangent_slope
-            v0=tangent_slope(tangent,l)
-            assert 1<v0==tangent_slope(tangent,h)<=2
+            fn=slope.slope if couple else (lambda p:tangent_slope(tangent,p))
+            v0=fn(l)
+            assert 1<v0==fn(h)<=2
             w=fr(l)[0]
-            assert v0*l/w>=prev
-            prev=v0*h/w
+            div=slope.wt(l) if couple else w
+            assert v0*l/div>=prev
+            prev=v0*h/div
             assert (v0*v0-w*(2-v0)**2)*1000>=550*v0*v0
         assert den==sum(-(-T//p) for p in block) and (num==1 or 128*den<=T)
         at+=num
     assert at==len(ps)
-    assert len(boundary)==72 and init[5]==boundary[0,M,j*u,j*u]
-    assert len(steps)==((144 if bonus else 72)*n if tiny else 0)
+    if couple:slope.conditions()
+    assert len(boundary)==(96 if couple else 72) and init[5]==boundary[0,M,j*u,j*u]
+    assert len(steps)==((144 if bonus else 96 if couple else 72)*n if tiny else 0)
     nprod=allvis=peak=cov=enabled=retained=0
     n1=n3=0
     den=prod(3*p for p in base)
@@ -196,9 +210,9 @@ def check(path):
     if tiny:
         assert (j,u,b)==(24,1,16)
         for (h,m,i,z),v in boundary.items():assert steps[h,29,29,m,i,z]==v
-        tables,nact=test(path,info,fr,fx,bonus=bonus,tangent=tangent)
+        tables,nact=test(path,info,fr,fx,bonus=bonus,tangent=tangent,couple=couple)
         assert nact==changes
-        assert replay(tables,b,beta)==(value[0],eq,actions,used,visits,cov)
+        assert replay(tables,b,beta,couple=couple)==(value[0],eq,actions,used,visits,cov)
         print('eight direct PASS')
     else:
         from intersections import price as capprice,common

@@ -46,7 +46,10 @@ int rate(int p){
 }
 vector<U> thresh;
 V W,G,H1;
-#ifdef BOOST
+#ifdef COUPLE
+constexpr int colors=4;
+int coeffs[128];
+#elif defined(BOOST)
 constexpr int colors=6;
 #else
 constexpr int colors=3;
@@ -86,6 +89,16 @@ int oldtag(int p){
                          4999,9973,20000,100000,1000000,5000000};
     return int(lower_bound(begin(cut),end(cut),p)-begin(cut));
 }
+#ifdef REPRICE
+F sigma(int p){
+    constexpr int price[]={0,65,133,220,320,445,600,895,1190,1280,1600,1600,
+                           1800,2500,3500,5000,8000,15000,30000};
+    return frac(price[oldtag(p)],1000);
+}
+F wgt(int p){
+    return p<101?frac(5,2):p<401?frac(163,100):p<1001?frac(13,10):p<3001?frac(6,5):p<9974?frac(113,100):frac(11,10);
+}
+#else
 F sigma(int p){
     constexpr int price[]={0,22,38,74,108,180,253,394,510,720,1100,1400,
                            1800,2500,3500,5000,8000,15000,30000};
@@ -94,6 +107,7 @@ F sigma(int p){
 F wgt(int p){
     return p<101?F(6):p<401?frac(12,5):p<1001?frac(3,2):p<3001?frac(4,3):p<9974?frac(6,5):frac(23,20);
 }
+#endif
 #else
 int oldtag(int p){
     constexpr int cut[]={31,47,67,97,151,199,251,397,499,601,997,1999};
@@ -206,6 +220,9 @@ void jump(const V& x,V& out,const Group& g,U mx){
 struct Fee{U y;int x;int64_t line;};
 F slope(int p){
     if(p<=97)return F(2);
+#ifdef REPRICE
+    return p<401?frac(7,5):p<1001?frac(3,2):p<3001?frac(33,20):p<9974?frac(17,10):frac(9,5);
+#endif
     if(TANGENT>0)return frac(TANGENT,1000);
     return p<401?frac(8,5):p<1001?frac(31,20):p<3001?frac(3,2):p<9974?frac(37,25):frac(73,50);
 }
@@ -250,6 +267,10 @@ struct Charges{
             };
             for(int i=0;i<k;i++)for(int j=0;j<k;j++){
                 F y=(a[i]+a[j])/2,paid=F0(y);
+#ifdef COUPLE
+                if(p>=start&&label==3&&i==0&&j==0)
+                    paid-=(F0(F(1))-2*F0(frac(1,2)))*rate(p)*cap/1000000;
+#endif
                 if(p>=start&&hue){
                     int cnt=(i==0)+(j==0),marked=(j==0)+(hue>1&&i==0);
 #ifdef SHARE_CROSS
@@ -401,6 +422,13 @@ bool possible(int c,int g){
 }
 B color(int m,int i,int j,int h,int k){
     int a=m*A+L*i+j,b=m*A+L*j+i;
+#ifdef COUPLE
+    int l=coeffs[h&k];h=coeffs[h];k=coeffs[k];
+    check(max(h,k)<=l&&l<=cap);
+    int r=min(h,k);
+    return B(cap-l)*answer[0][a]+B(l-max(h,k))*answer[3][a]+
+           B(h-r)*answer[1][b]+B(k-r)*answer[1][a]+B(r)*answer[2][a];
+#endif
     auto ev=[&](int r){
         return B(cap-h-k+r)*answer[0][a]+B(h-r)*answer[1][b]+B(k-r)*answer[1][a]+B(r)*answer[2][a];
     };
