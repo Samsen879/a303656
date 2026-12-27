@@ -358,7 +358,7 @@ Numerical checks done (what, code location, result): code/mss.py，前 31 项全
 What this does NOT show: 没有证明该猜想、无条件 WD3-count 或原生 (N)。常数和起点取决于未证假设。
 Inputs still missing for the target: 去掉该假设仍缺 (S) 的平均上界。
 Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 直接估计 (S) 中两个分圆值共享的不同惰性因子。
+Proposed next sub-task (at most 3 lines): 估计 DIRECTIONS (41) 中最大素因子处同斜率的不同素数对。
 === END CARD ===
 ~~~
 
@@ -529,10 +529,10 @@ Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
 Headline (one sentence): 若整表违反 (JZ2)，至少 (2−o_v(1))T 颗已配素数在每个局部原斜率上都要有很多已配同伴。
 Claim type: PROVED
 Polarity: POSITIVE
-Exact statement(s): 同一余集中每颗对每个 q|d，至少另有 ⌊X^(12v/5)/(q−1)⌋≥⌊X^(v/4)⌋ 颗同阶且同模 q 斜率，且满足 (39)。(40) 充分推出 (JZ2)。
+Exact statement(s): 同一余集中每颗对每个 q|d，至少另有 ⌊X^(12v/5)/(q−1)⌋≥⌊X^(v/4)⌋ 颗同阶且同模 q 斜率，且满足 (39)、(41) 的有序对下界。(40) 充分推出 (JZ2)。
 Hypotheses / conditions (verbatim): 固定 0<v≤.001，u=v/12，LAST 或 THIN 原始去重请求按 TABLE §1 条件，X 充分大。只数已配零线，排除 (9) 外真素数。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-07、10、12、13、26。
-Proof location (section numbers of this report): DIRECTIONS §3 (39)–(40)。
+Proof location (section numbers of this report): DIRECTIONS §3 (39)–(41)。
 Most fragile step: 必须对获配集合执行筛选，再按每颗实际行质量及各阶倒数和控制损失。按素数数目直接扣不足以证明。
 Numerical checks done (what, code location, result): code/collisions.py、capacity.py 和 repetitions.cpp，见 P-WD3-14、28。
 What this does NOT show: 没有用“每个 q 都有同伴”代替“同一个同伴适用于全部 q”。未无条件排除整表。

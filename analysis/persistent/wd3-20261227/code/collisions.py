@@ -124,11 +124,20 @@ def sample(doubles):
         all(k==1 for k in fk.factorize(d).values())}
     results={'sf251':Counter(),'sf7-251-cap':Counter()}
     hi=[]
+    reciprocal=sum(F(1,d) for d in G)
+    weights={min:[F(0),F(0)],max:[F(0),F(0)]}
     for d,ps in G.items():
         fac=fk.factorize(d)
         assert all(e==1 for e in fac.values()) and max(fac)<=251
         rows=[admissible(fac,d,p) for p in ps]
         s,t=rows
+        for which,(mass,energy) in weights.items():
+            q=which(fac)
+            c=Counter(v[q] for v in rows)
+            kept=sum(m for m in c.values() if m>=2)
+            pairs=(q-1)*sum(m*(m-1) for m in c.values())
+            assert kept*kept<=2*pairs
+            weights[which]=[mass+F(kept,d),energy+F(pairs,d)]
         match={q for q in fac if s[q]==t[q]}
         if max(fac) in match:
             hi.append((d,ps,max(fac),s[max(fac)]))
@@ -146,6 +155,10 @@ def sample(doubles):
             assert int(wanted[group][k])==n,(group,k)
         print(group,dict(counts))
     print('top prime matches',hi)
+    for which,(mass,energy) in weights.items():
+        assert mass*mass<=2*reciprocal*energy
+        print(which.__name__,'repeated mass',float(mass),'weighted pairs',float(energy))
+    assert weights[max][1]==2*(F(138,6404981)+F(150,19263221))
 
 
 if __name__=='__main__':
