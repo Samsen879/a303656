@@ -36,7 +36,7 @@ def dual(y,first):
     l=sum(2*w[i]*(x[i]-F(1,10**24)) for i in range(first,len(w)))
     assert l<=u and u-l<=F(1,10**20)
     return u,sum(v*v for v in w[first:]),sum(a0)
-def batch(n,stop,smaller=None):
+def batch(n,stop,smaller=None,values=None):
     if n==256:
         sm,span=prefix()
         d=[[F(0),F(0)]+[span(c,i,i+1) for i in range(2,35)] for c in range(4)]
@@ -47,6 +47,10 @@ def batch(n,stop,smaller=None):
     if smaller is not None:
         assert len(smaller)==4 and all(0<=x<=y for x,y in zip(smaller,sm))
         sm=smaller
+    if values is not None:
+        assert len(values)==4 and all(len(r)==35 for r in values)
+        assert all(0<=x<=y for a0,b0 in zip(values,d) for x,y in zip(a0,b0))
+        d=values
     assert all(support(i) for i in range(35))
     print('n',n,'stop',stop,'crossings',*(i for i in range(35) if len(support(i))>1))
     print('x1e15 c square cross highcross highcharge base extended allow1e8 total')

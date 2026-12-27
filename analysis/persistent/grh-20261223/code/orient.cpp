@@ -16,6 +16,9 @@ inline U root(B x){
     while(B(t)*t<x)++t;
     chk(B(t)*t>=x&&(!t||B(t-1)*(t-1)<x));return t;
 }
+#ifdef BRIDGE_POLAR
+#include "polar.hpp"
+#endif
 inline U powm(U a,U e,U p){
     U x=1;
     while(e){if(e&1)x=B(x)*a%p;a=B(a)*a%p;e>>=1;}
@@ -28,7 +31,11 @@ I scramble(U a){
     return I((a^(a>>31))&(MOD-1));
 }
 struct Node{U d,v,j,scale;I sig;};
-struct Cell{U d,j,R,G;};
+struct Cell{U d,j,R,G;
+#ifdef BRIDGE_POLAR
+    U single=0;
+#endif
+};
 struct Item{U key,x;};
 struct Codes{
     U l,m,direction;
@@ -161,9 +168,17 @@ struct Worker{
             }
             Cell& t=cells[pos];
             add(t.R,R);add(t.G,G);
+#ifdef BRIDGE_POLAR
+            B bound=j&&T0<R?up(T0*d.scale,FIX):B(R);
+            add(t.single,U(min(B(R),bound)));
+#endif
             if(flag&&R<A){
                 chk(a.size()<item_limit);
-                a.push_back({(U(pos)<<25)|(U(d.sig)<<2)|flag,A-R});
+                U key=(U(pos)<<25)|(U(d.sig)<<2)|flag;
+#ifdef BRIDGE_POLAR
+                key=pack(key,A-R,R,D/r==e.q);
+#endif
+                a.push_back({key,A-R});
             }
             if(detail)cout<<"term,"<<p<<','<<d.d<<','<<d.v<<','<<d.j<<','<<d.scale<<','<<d.sig<<','
                  <<flag<<','<<A<<','<<R<<','<<G<<'\n';
@@ -192,6 +207,23 @@ struct Worker{
             auto& c=cells[pos];U plain[3]{};B ss[3]{};
             stat.G.term(c.j,c.G,c.G);
             stat.R.term(c.j,c.R,c.R);
+#ifdef BRIDGE_POLAR
+            Polar polar[3];
+            while(t<a.size()&&((a[t].key&keymask)>>25)==pos){
+                U key=(a[t].key&keymask)>>2;
+                Focus mass[4]{};
+                do{
+                    auto f=a[t++];
+                    mass[f.key&3].insert(f.x,unpack(f.key,f.x),f.key>>63);
+                }while(t<a.size()&&((a[t].key&keymask)>>2)==key);
+                stat.angles++;
+                for(int i=0;i<3;i++){
+                    auto f=mass[i==2?1:i+1];f.join(mass[i==2?2:3]);
+                    add(plain[i],f.x);ss[i]=sum(ss[i],B(f.x)*f.x);
+                    polar[i].angle(f);
+                }
+            }
+#else
             while(t<a.size()&&(a[t].key>>25)==pos){
                 U key=a[t].key>>2,x[4]{};
                 do{add(x[a[t].key&3],a[t].x);++t;}while(t<a.size()&&(a[t].key>>2)==key);
@@ -201,8 +233,18 @@ struct Worker{
                     add(plain[i],y);ss[i]=sum(ss[i],B(y)*y);
                 }
             }
+#endif
             for(int i=0;i<3;i++){
-                U v=root(ss[i]);chk(v<=plain[i]);add(v,c.R);add(plain[i],c.R);
+                U v=root(ss[i]);chk(v<=plain[i]);
+#ifdef BRIDGE_POLAR
+                v=polar[i].value(v);
+#endif
+                add(v,c.R);add(plain[i],c.R);
+#ifdef BRIDGE_POLAR
+                auto q=rows.front().q;
+                v=polar[i].discount(v,c.R,q);
+                v=polar[i].single_bound(v,c.R,c.single,q,plain[i]-c.R,ss[i]);
+#endif
                 stat.pay[i].term(c.j,v,v);
                 stat.flat[i].term(c.j,plain[i],plain[i]);
                 stat.zero[i].part(0,B(U(ss[i]))*c.j);
