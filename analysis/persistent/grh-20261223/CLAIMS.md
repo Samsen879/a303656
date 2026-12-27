@@ -2093,3 +2093,39 @@ Inputs still missing for the target: 短轴与桥段的余项，尤其大共同�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 将实际方差按共同约数直接送入 (542) 的行和，再接已核的分裂权。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-134
+Lane / sub-task / target: A / 按阶的带权矩 / N-COND
+Headline (one sentence): 用并集上界、按阶选组和同一历史的核差估计，将原临界常数推广到带权二次矩、三次矩及趋向一次的矩。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): AVERAGECAP §§1–4 的 (633)–(642)，特别是新集按实际见证抽取的平方费用至多 $2Z_m^{1-1/m}(4/X^8)^{1/m}$，$Z_m=\sum_D\kappa_q A_D(B_D/F(D))^{2/(m-1)}/D$。§6 给 (643) 的范数付款，允许随尺度换 $m$。
+Hypotheses / conditions (verbatim): 原 (12)、原 schedule C、固定 parity、每颗一个固定目标、新旧同一历史。计至新集首次达到 $1/25$ 的整轮，若始终未达到则到最后。只对新集坏点的一个实际见证取给定的 $0\le v_p\le1$ 份额，正份额限 $\log D>X^4$。整数 $m\ge2$，$X\ge\exp(\exp(\max(10000,1024m^2)))$。$F$ 为 (380) 的 $c=-2-\log2$，$A_D,B_D$ 用 (633)，$L_p=J_p=1$ 对可解零型。范数付款要求 $Z_m\le1$。这些局部不等式无 GRH 假设。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–5、10、GROWTH §2，P-GRH-25、38、42、107、109。
+Proof location (section numbers of this report): AVERAGECAP.md §§1–4、6。向 (336) 的条件应用沿用 P-GRH-100 的假设。
+Most fragile step: (637) 对一对标签的平方上界用一次条件最大值和一次 Haar 均值。(639) 只对一个因子的差取平方，其余先付最坏价格。(641) 在 $i=0$ 必须用总个数限制。
+Numerical checks done (what, code location, result): code/avgcheck.py 核端点、大 k 的 56 格、1932 个公共约数和 800 次 (639) 核差。code/avgdata.cpp 对 P115 样本作诊断，未用浮点作为证明。
+What this does NOT show: 这是充分的算术输入，未证明真实尾部满足它，不能将其价格转到 (9)。
+Inputs still missing for the target: 真实表上同阶素数的矩及 (643) 下端以前的估计。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在 (638) 保留 top 分组，求较小尺度的显式允许权。
+=== END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-135
+Lane / sub-task / target: A / 带权矩的常数反向检验 / N-COND
+Headline (one sentence): 在保留 P111 各项检验的形式表中，(634) 的常数不能提高任意正量。
+Claim type: CONDITIONAL
+Polarity: NEGATIVE (against a method)
+Exact statement(s): 固定 $m\ge2$，任取 $c>-2-\log2$、$X\ge X_m$，存在 P111 的形式改动，改后 $F_c$ 的 $Z_m\le1$，原历史在停止轮已达 $1/25$，违反用该 $F_c$ 的 (634)。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 仅改动前用。$m$ 在结论中为整数矩参数，和域的模数分开取值。$X_m=\exp(\exp(\max(10000,1024m^2)))$。取 THRESHOLD (403) 的 $a\ge\max(X,m,2^{30},(1024/\min(1,c+2+\log2))^2)$，面板只含改动标号，目标全零，parity 10，$v_p=1$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §10，P-GRH-111、134。
+Proof location (section numbers of this report): AVERAGECAP.md §5，THRESHOLD.md §§1–5。
+Most fragile step: 要用 (409) 的上界限制末轮全部阶的调和和，并保留 (408) 中指数级余量。停止时只取门槛下界。
+Numerical checks done (what, code location, result): code/threshold.py 的选择参数及 §5 的不等式按 code/avgcheck.py 和 AVERAGECAP §7 核对。未构造此巨大素数窗。
+What this does NOT show: 形式表没有真实的有理整数相容性，未否定 GRH 对真表的其它推论。
+Inputs still missing for the target: 排除真实阶在这些窄带中的集中。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 为算术输入使用涉及不同阶的相容性，不能仅把 (634) 的常数调大。
+=== END CARD ===
