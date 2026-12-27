@@ -2073,3 +2073,21 @@ Inputs still missing for the target: 全部真素数余项在 (336) 的合计费
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 把真底数可提供的方向及同阶重数信息直接同 (528) 比较，尤其检查 $a=1$ 的大素指标。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-125
+Lane / sub-task / target: A / 不跳段筛及两端点转移 / N-COND
+Headline (one sentence): 对 (425) 额外使用 29 至 97 共 16 颗素数，六张角点表能控制两个不同约数的全部跳转数。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): REST (539) 在有序 (449) 中有效，终点补偿不增加。对前 n 颗已有 s 次正跳转，两个端点 0,n 的线性插值及 (540) 给续表的上界。
+Hypotheses / conditions (verbatim): 无 GRH。原 (12) 同一新旧历史，parity 10，零目标，$C=1,D\ge2^J,97<q\le Q=2^{24},3^D=-1\bmod p$。$w,\sigma$ 按 EIGHT §3，$K=2^{-35}$，初值为 3 至 23 的八颗素数，$3\mid z$，两个有序记录的 $\beta_F$ 按 (538)，$l=550$，$(x_j,\beta_F)$ 取 slopebeta.txt。$R=(29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97)$，$K'=5$，$g_j$ 按 bonus.txt，10007 以前为零。各表采用同一对称抽取政策。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–5、10，P-GRH-112–114、117、119。EIGHT §§2–3 在 e65f4f9e6、00213167b。
+Proof location (section numbers of this report): REST.md §§1–4。
+Most fragile step: (539) 可以为负。筛除的交集按两端各付一半，先舍非正项再论并集。未枚举初值仍有 s=0。不能在实际跳转发生以前按其结果选动作。
+Numerical checks done (what, code location, result): code/rest.sh、restcross.sh 全验 128112 个整数最小值，restcurve.py 核 16014 项。code/bonus.sh 与 firsteight.py 小表比对 534 次正转移的 10800 格和 28774 次初始分配。
+What this does NOT show: 未将有限测试中人为取的 $g=100$ 当作扣款结论。未证明非零型或 $C>1$ 的全额预算。
+Inputs still missing for the target: 对付费之后的真实标签继续验证统一余项条件。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 代入完整 (537) 检查 J=49 的四类上限。
+=== END CARD ===

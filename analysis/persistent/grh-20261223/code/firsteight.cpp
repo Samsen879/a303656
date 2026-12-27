@@ -84,7 +84,9 @@ int main(int argc,char**argv){
     auto ps=primes();
     check(ps[0].lo==17&&ps[1].lo==19&&ps[2].lo==23&&ps[3].lo==29);
     ps.erase(ps.begin(),ps.begin()+3);
-#ifdef SLOPE
+#ifdef BOOST
+    cout<<"bonus ";
+#elif defined(SLOPE)
     cout<<"steep ";
 #else
     cout<<"eight ";
@@ -94,6 +96,9 @@ int main(int argc,char**argv){
     W.resize(A*(M+1));H1=G=W;
     for(auto&g:ps)cout<<"group "<<g.lo<<" "<<g.hi<<" "<<g.b<<" "<<g.count<<" "<<g.sum<<"\n";
     run(ps,0);
+#ifdef BOOST
+    for(int h=0;h<3;h++)check(answer[h]==answer[h+3]);
+#endif
     for(int h=0;h<=2;h++){
         for(int m:{0,3,8,16,21,23})for(auto [i,j]:{pair{0,N},pair{0,0},pair{N/2,N/4},pair{N,N}})
             cout<<"root "<<h<<" "<<m<<" "<<i<<" "<<j<<" "<<answer[h][m*A+i*L+j]<<"\n";

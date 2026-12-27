@@ -119,7 +119,7 @@ def maximum(d,c,x):
         else:val=a+(x-i)*b-((-b*b)//(4*c))
         bound=max(bound,val)
     return min(2*d,bound)
-def test(path,expanded=None,rates=None,ratios=None):
+def test(path,expanded=None,rates=None,ratios=None,bonus=False):
     (j,u,start,tiny),groups,steps,meta,yref=parse(path) if expanded is None else expanded
     assert (j,u,tiny)==(24,1,1) and start in (101,401)
     tags=dict(x.split() for x in Path(path).read_text().splitlines()[1:5] if x.startswith(('pair ','priority ','cap ','extra ')))
@@ -180,12 +180,23 @@ def test(path,expanded=None,rates=None,ratios=None):
                         w[z+t]-=(-l*values[i+x]-h*values[o+x])//T
         ctr['op']+=1
         return w
-    tables=[]
-    for color in range(3):
-        W=[(S>>37)*(8*Q if m==M else min(5<<m,8*Q)) for m in range(M+1) for _ in range(A)]
-        W=list(map(int,W))
-        for p,q,b,count,summ in reversed(groups):
-            V=jump(W,p,q,b,color==0)
+    source=[(S>>37)*(8*Q if m==M else min(5<<m,8*Q)) for m in range(M+1) for _ in range(A)]
+    tables=[source]*(6 if bonus else 3)
+    for p,q,b,count,summ in reversed(groups):
+        future=tables;tables=[]
+        for label,W in enumerate(future):
+            color=label%3
+            plus=W
+            if bonus and p<=97:
+                from restcurve import active
+                assert p==q and count==1 and p in active
+                k=active.index(p)
+                f,g=future[color],future[color+3]
+                def mix(j):
+                    return [-(-((k+1-j)*a+j*z)//(k+1)) for a,z in zip(f,g)]
+                j0=0 if label<3 else k
+                W,plus=mix(j0),mix(j0+1)
+            V=jump(plus,p,q,b,label==0)
             if extra and p in mult:
                 assert count==1
                 if color==0:zero[p]=V.copy()
@@ -207,6 +218,9 @@ def test(path,expanded=None,rates=None,ratios=None):
                     if priority:pay=scaled(F(l+r,2))-scaled(F(l+r-v,2))
                     else:pay=F(v,l+r)*scaled(F(l+r,2))
                     fee-=(ratio if ratios is None else ratios)(start,p,extra)*F(cap,1000)*pay
+                    if bonus:
+                        assert tiny
+                        fee-=F(1,10)*(1 if label<3 else -F(11,5))*scaled(F(l+r,2))
                 return c,ceil(4096*w*tau*x/p),ceil(S*fee)
             for m in range(M+1):
                 for a,d in product(y,y):
@@ -224,9 +238,10 @@ def test(path,expanded=None,rates=None,ratios=None):
             for m in (0,3,8,16,21,23):
                 for i,z in ((0,n),(0,0),(n//2,n//4),(n,n)):
                     a=W[m*A+i*L+z]
-                    assert steps[color,p,q,m,i,z]==a,(color,p,q,m,i,z,a,steps[color,p,q,m,i,z])
+                    assert steps[label,p,q,m,i,z]==a,(label,p,q,m,i,z,a,steps[label,p,q,m,i,z])
                     ctr['check']+=1
-        tables.append(W)
+            tables.append(W)
+    if bonus:assert tables[:3]==tables[3:]
     print('direct transfers',ctr['op'],'sampled outputs',ctr['check'],'PASS')
     import marksinitial
     if depth:print('nonuniform moves',ctr['actions'])

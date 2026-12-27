@@ -46,7 +46,12 @@ int rate(int p){
 }
 vector<U> thresh;
 V W,G,H1;
-array<V,3> answer;
+#ifdef BOOST
+constexpr int colors=6;
+#else
+constexpr int colors=3;
+#endif
+array<V,colors> answer;
 void check(bool b){if(!b)throw logic_error("two marks");}
 U ceilq(U x,U y){return x/y+bool(x%y);}
 U ceilw(B x,U y){return U((x+y-1)/y);}
@@ -73,6 +78,9 @@ struct Group{
     int lo,hi,b,count;U sum;
 };
 #ifdef SLOPE
+#ifdef BOOST
+#include "bonus.hpp"
+#endif
 int oldtag(int p){
     constexpr int cut[]={31,47,67,97,151,199,251,397,499,601,997,1999,
                          4999,9973,20000,100000,1000000,5000000};
@@ -110,6 +118,9 @@ vector<Group> primes(){
         if(out.empty()||out.back().lo<307||out.back().b!=b||out.back().sum+s>T/128||
 #ifdef SLOPE
            (p>=3001&&out.back().lo<3001)||
+#ifdef BOOST
+           bonus(p)!=bonus(out.back().lo)||
+#endif
 #endif
            oldtag(p)!=oldtag(out.back().lo)||rate(p)!=rate(out.back().lo)||(p>=start&&out.back().lo<start)){
             out.push_back({p,p,b,0,0});
@@ -197,7 +208,7 @@ struct Charges{
     vector<int> bins;
     vector<Fee> table;
     array<U,M+1> cost;
-    Charges(const Group& g,int label):p(g.lo),b(g.b),k(max(1,(N+b-1)/b)),hue(label),bins(L),table(k*k*(M+1)){
+    Charges(const Group& g,int label):p(g.lo),b(g.b),k(max(1,(N+b-1)/b)),hue(label%3),bins(L),table(k*k*(M+1)){
         F w=wgt(p),z=sigma(p);
         F lam=z/(1+w*z);
         vector<F> a(k);
@@ -227,6 +238,13 @@ struct Charges{
 #endif
                     if(marked)paid-=F0(frac(cnt,2))*marked*rate(p)*cap/(1000000*cnt);
                 }
+#ifdef BOOST
+                if(p>=start&&bonus(p)&&(i==0||j==0)){
+                    F all=F0(frac((i==0)+(j==0),2));
+                    paid-=all*(label<3?bonus_cut:bonus_cut-16)*bonus(p)/(1000*bonus_cut);
+                    check(paid>=0);
+                }
+#endif
                 U x=upper(w*y*tau/p,one);
                 table[(m*k+i)*k+j]={upper(paid,S),int(min(U(one/2),x))};
             }
@@ -247,13 +265,17 @@ void run(const vector<Group>& groups,int hue){
 #endif
     for(auto it=groups.rbegin();it!=groups.rend();it++){
 #ifdef PAIRWEIGHT
-        for(hue=0;hue<=2;hue++){
+        for(hue=0;hue<colors;hue++){
         W.swap(answer[hue]);
         selecting=hue==0;
 #endif
         const auto&g=*it;
+#ifdef BOOST
+        twostates(g,hue);
+#else
         U maxw=*max_element(W.begin(),W.end());
         jump(W,H1,g,maxw);
+#endif
 #ifdef SIGN10
         if(g.lo<=23&&multiplier[g.lo]){
             check(g.count==1);
@@ -410,6 +432,9 @@ void initial(int j,U n,U prod){
 }
 void load(){
 #ifdef SLOPE
+#ifdef BOOST
+    readbonus();
+#endif
     ifstream f("code/receipts/slopebeta.txt");
     string line,name;
     getline(f,line);

@@ -72,7 +72,16 @@ def replay(tables,bits,beta):
 def check(path):
     t=path.read_text().splitlines()
     j,u,b,tiny,m,s,z,n=map(int,t[0].split()[1:])
-    steep=t[0].startswith('steep ')
+    bonus=t[0].startswith('bonus ')
+    steep=t[0].startswith('steep ') or bonus
+    if bonus:
+        import restcurve as rc
+        from bisect import bisect_right
+        ratebonus=rc.parse(root/'bonus.txt')
+        edges=[];last=0
+        for q,y in ratebonus.items():
+            if y!=last:edges.append(q)
+            last=y
     assert (steep or t[0].startswith('eight ')) and (m,s,z)==(M,S,T) and t[1]=='gain 766374'
     if steep:
         import slopeparam as slope
@@ -105,11 +114,12 @@ def check(path):
         assert fr(l)==fr(h) and (l>31)==(h>31) and (l>97)==(h>97)
         assert all(fx(101,p,7)==fx(101,l,7) for p in block if p<=100003)
         assert fx(101,l,7)==fx(101,h,7)
+        if bonus and not tiny:assert bisect_right(edges,l)==bisect_right(edges,h)
         assert den==sum(-(-T//p) for p in block) and (num==1 or 128*den<=T)
         at+=num
     assert at==len(ps)
     assert len(boundary)==72 and init[5]==boundary[0,M,j*u,j*u]
-    assert len(steps)==(72*n if tiny else 0)
+    assert len(steps)==((144 if bonus else 72)*n if tiny else 0)
     nprod=allvis=peak=cov=enabled=retained=0
     den=prod(3*p for p in base)
     for d,k,w in products(b):
@@ -130,7 +140,7 @@ def check(path):
     if tiny:
         assert (j,u,b)==(24,1,16)
         for (h,m,i,z),v in boundary.items():assert steps[h,29,29,m,i,z]==v
-        tables,nact=test(path,info,fr,fx)
+        tables,nact=test(path,info,fr,fx,bonus=bonus)
         assert nact==changes
         assert replay(tables,b,beta)==(value[0],eq,actions,used,visits,cov)
         print('eight direct PASS')
