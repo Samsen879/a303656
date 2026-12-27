@@ -8,7 +8,7 @@ CXXFLAGS=(-std=c++17 -O3 -Wall -Wextra)
 g++ "${CXXFLAGS[@]}" code/cyclo.cpp -lgmpxx -lgmp -o .work/cyclo
 g++ "${CXXFLAGS[@]}" code/inert.cpp -o .work/inert
 g++ "${CXXFLAGS[@]}" code/model.cpp -lgmpxx -lgmp -o .work/model
-python3 -I -B -S code/check_wd3.py
+bash code/quick.sh
 .work/inert 100000 .work/small.bin
 .work/model 100000 .work/small.bin .work/small
 python3 -I -B -S code/audit.py .work/small .work/small.bin
