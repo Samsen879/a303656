@@ -56,7 +56,7 @@ $$
 取使累计新集平方费用首次达到 $1/25$ 的轮，保留这一整轮和此前全部选择。以 $t$ 表示每轮新集坏点占比，$\nu^2=\sum_q\kappa_q\mathbb E t_q^2\ge1/25$，期望用新旧全体历史。于是 $f=t/\nu$ 范数为 1 且 $0\le f\le5$。取 $n$ 包含整个有限面板。逐点选一颗新坏点的见证，把 $\nu=\langle f,t\rangle$ 分项计费。
 
 * $10^7<p\le2^{39}$ 的前缀已实算。[SELECTOR (314)](SELECTOR.md) 对 $q\le31$ 用固定选型，[ORIENT (317)](ORIENT.md) 对 $37\le q\le100000$ 保留共同分母上的方向，余下用 [GRAM (299)](GRAM.md)。逐轮正交相加，四种 parity 中最大平方价为 $.001387453491079992$。这里用的是原 (12) 上界，不能从 W5 扣除这笔费用。
-* 对更大 $p$ 的已付类型，[UNIONBANDS (301)](UNIONBANDS.md) 用六个 top 组连同前缀计费。含 [ALLOWANCE §1](ALLOWANCE.md)、[POWER (286)](POWER.md)、[CORRIDOR (298)](CORRIDOR.md)，再加 [QUARTER §1](QUARTER.md)、[INDEXSCALE (320)](INDEXSCALE.md)。按 [BLEND §§2–3](BLEND.md) 的 (337)，共同上界按 $00,01,10,11$ 顺序为
+* 对更大 $p$ 的已付类型，[UNIONBANDS (301)](UNIONBANDS.md) 用六个 top 组连同前缀计费。含 [ALLOWANCE §1](ALLOWANCE.md)、[POWER (286)](POWER.md)、[CORRIDOR (298)](CORRIDOR.md)，再加 [QUARTER §1](QUARTER.md)（零目标从第 $2^{23}$ 窗起另可并入 (460)，费用不变）、[INDEXSCALE (320)](INDEXSCALE.md)。按 [BLEND §§2–3](BLEND.md) 的 (337)，共同上界按 $00,01,10,11$ 顺序为
 $$
     .017019618202220,\quad .029932761711857,\quad
     .039138074954742,\quad .035206530536845 .
