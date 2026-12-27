@@ -35,18 +35,27 @@ def parse(path):
     if rows[1][0]=='iid':
         assert 0<=int(rows[1][1])<=1000 and start==101
         rows.pop(1)
+    pair=rows[1][0] in ('pair','priority')
+    if pair:
+        assert 1<=int(rows[1][1])<=12 and start==101
+        rows.pop(1)
     if rows[1][0]=='cap':
         assert 1<=int(rows[1][1])<1000 and start==101
         rows.pop(1)
+    single=rows[1][0]=='single'
+    if single:
+        _,bucket,depth=rows.pop(1)
+        assert start==101 and 0<=int(bucket)<=1000 and 1<=int(depth)<=20
     assert rows[1]==['gain','766374']
-    groups=[];steps={};upper={}
+    groups=[];steps={};upper={};uniform={}
     for tag,*x in rows[2:]:
         v=tuple(map(int,x))
         if tag=='group':groups.append(v)
-        elif tag=='step':
+        elif tag==('cell' if single else 'step'):
             assert v[:-1] not in steps
             steps[v[:-1]]=v[-1]
         elif tag=='initial':init=v
+        elif tag=='fixed':uniform[v[0]]=v[1]
         else:
             assert tag=='upper' and v[0] not in upper
             upper[v[0]]=v[1:]
@@ -61,14 +70,25 @@ def parse(path):
         assert z==sum(-(-T//p) for p in g)
         assert r==1 or z<=T//128
         at+=r
-    assert at==len(P) and len(steps)==(n if tiny else 1)*3*24
-    assert init[:3]==(44361,22545579,2880) and init[4]>0
+    assert at==len(P)
+    if single:
+        assert len(steps)==(n if tiny else 1)*len({k[0] for k in steps})*24
+        assert max(steps.values())==init[5]==steps[0,17,17,M,j*u]
+    else:
+        assert len(steps)==(n if tiny else 1)*3*24
+        assert init[5]==steps[0,17,17,M,j*u,j*u]
+    if pair:
+        for c in (1,2,3):
+            assert upper[c][0]<=uniform[c]
+            upper[c]+=uniform[c],
+    else:assert not uniform
+    if not (single or pair) or not tiny:assert init[:3]==(44361,22545579,2880)
+    assert init[4]>0
     total=F(1)
     for p in [3,5,7,11,13]:total*=1+F(4,3*(p-1))
     assert init[3]+init[4]==ceil(2**128*total)
-    assert init[5]==steps[0,17,17,M,j*u,j*u]
     for c in (1,2,3):
-        v,x=upper[c]
+        v,x=upper[c][:2]
         assert x==v+ceil(F(init[4]*init[5],S))
     print('grid',j,u,start,'groups prime-count states',n,at,len(steps),'PASS')
     return (j,u,start,tiny),groups,steps,init,upper
@@ -95,19 +115,46 @@ def maximum(d,c,x):
 def test(path):
     (j,u,start,tiny),groups,steps,meta,yref=parse(path)
     assert (j,u,tiny)==(24,1,1) and start in (101,401)
-    tag=Path(path).read_text().splitlines()[1].split()
-    cap=int(tag[1]) if tag[0]=='cap' else 1000
+    tags=dict(x.split() for x in Path(path).read_text().splitlines()[1:4] if x.startswith(('pair ','priority ','cap ')))
+    cap=int(tags.get('cap',1000));priority='priority' in tags
+    depth=int(tags.get('pair',tags.get('priority',0)));policies={}
     n=j*u;L=n+1;A=L*L;size=A*(M+1)
     ctr=Counter()
     @lru_cache(maxsize=None)
     def move(b,v,t):
         return [min(n,x+v*b)*L+min(n,z+t*b) for x in range(L) for z in range(L)]
-    def jump(values,p,q,b):
+    def weighted(values,p,q,b,w,c,first):
+        if not c:
+            policies[p]=array('b')
+        policy=policies[p]
+        rate=-(-(q-1)*T//q)
+        for m in range(M+1):
+            prev=m*A;s=min(m+1,M)*A
+            for a,d in zip(move(b,0,1),move(b,1,0)):
+                cell=len(policy) if not c else first[0]
+                def cost(t):
+                    f,h=(a,d) if t>0 else (d,a)
+                    u=abs(t);r=1<<(u-1)
+                    price=((r-1)*values[prev+f]+values[s+f]+r-1)//r
+                    return price+values[min(M,m+u)*A+h]
+                if not c:
+                    i,j=divmod(cell%A,L)
+                    moves=[1]
+                    if i!=j and m<M:
+                        sign=1 if i<j else -1
+                        for v in range(2,depth+1):moves.extend([v*sign,-v*sign])
+                    best=min(moves,key=cost)
+                    policy.append(best);ctr['actions']+=best!=1
+                w[cell]+=(-(-rate*cost(policy[cell])//T))
+                first[0]+=1
+    def jump(values,p,q,b,choose=False):
         K=1
         mx=max(values)
         while 2*(K+2)*mx>512*p**K:K+=1
         w=[512]*size
         for k in range(1,K+1):
+            if k==1 and depth:
+                weighted(values,p,q,b,w,not choose,[0]);continue
             r=(k+1).bit_length()-1
             a=F(2**(1+r),k+1)-1
             ratio=F(T*(q-1),q*p**(k-1))
@@ -125,7 +172,7 @@ def test(path):
         W=[(S>>37)*(8*Q if m==M else min(5<<m,8*Q)) for m in range(M+1) for _ in range(A)]
         W=list(map(int,W))
         for p,q,b,count,summ in reversed(groups):
-            V=jump(W,p,q,b)
+            V=jump(W,p,q,b,color==0)
             w,lam=rate(p)
             def first(i):return max(1,ceil(F(n-i,b)))
             y=[F(1,(p-1)*p**(first(i)-1))*p if p>97 else F(0) for i in range(L)]
@@ -139,7 +186,10 @@ def test(path):
                 fee=scaled(x)
                 l=int(a>=1);r=int(d>=1)
                 if p>=start and (l+r):
-                    fee-=ratio(start,p)*F(cap,1000)*F((r if color else 0)+(l if color==2 else 0),l+r)*scaled(F(l+r,2))
+                    v=(r if color else 0)+(l if color==2 else 0)
+                    if priority:pay=scaled(F(l+r,2))-scaled(F(l+r-v,2))
+                    else:pay=F(v,l+r)*scaled(F(l+r,2))
+                    fee-=ratio(start,p)*F(cap,1000)*pay
                 return c,ceil(4096*w*tau*x/p),ceil(S*fee)
             for m in range(M+1):
                 for a,d in product(y,y):
@@ -162,7 +212,8 @@ def test(path):
         tables.append(W)
     print('direct transfers',ctr['op'],'sampled outputs',ctr['check'],'PASS')
     import marksinitial
-    marksinitial.check(tables,meta,yref,start,cap=cap)
+    if depth:print('nonuniform moves',ctr['actions'])
+    marksinitial.check(tables,meta,yref,start,cap=cap,pair=depth>0,priority=priority)
 if __name__=='__main__':
     mode,*paths=sys.argv[1:]
     assert mode in ('test','table')

@@ -123,6 +123,9 @@ U gain(U d,U cost,int x){
 #ifdef IID
 #include "iid.hpp"
 #else
+#ifdef PAIRWEIGHT
+#include "pairweight.hpp"
+#endif
 // A bound for one successful jump, including all exponents.
 void jump(const V& x,V& out,const Group& g,U mx){
     check(mx<LIM);
@@ -134,6 +137,9 @@ void jump(const V& x,V& out,const Group& g,U mx){
     fill(out.begin(),out.end(),512);
     B pow=1;
     for(int k=1;k<=K;k++,pow*=p){
+#ifdef PAIRWEIGHT
+        if(k==1){weightedjump(x,out,g);continue;}
+#endif
         int dm=floorlog(k+1);
         U num=(2<<dm)-(k+1),den=k+1;
         B div=pow*q*den;
@@ -191,6 +197,10 @@ struct Charges{
                 F y=(a[i]+a[j])/2,paid=F0(y);
                 if(p>=start&&hue){
                     int cnt=(i==0)+(j==0),marked=(j==0)+(hue>1&&i==0);
+#ifdef SHARE_CROSS
+                    if(marked==1&&cnt==2)paid-=(F0(F(1))-F0(frac(1,2)))*rate(p)*cap/1000000;
+                    else
+#endif
                     if(marked)paid-=F0(frac(cnt,2))*marked*rate(p)*cap/(1000000*cnt);
                 }
                 U x=upper(w*y*tau/p,one);
@@ -207,10 +217,22 @@ void run(const vector<Group>& groups,int hue){
         fill(W.begin()+m*A,W.begin()+(m+1)*A,y);
     }
     int cnt=0;
+#ifdef PAIRWEIGHT
+    for(auto&v:answer)v=W;
+    policy_pair.resize(W.size());
+#endif
     for(auto it=groups.rbegin();it!=groups.rend();it++){
+#ifdef PAIRWEIGHT
+        for(hue=0;hue<=2;hue++){
+        W.swap(answer[hue]);
+        selecting=hue==0;
+#endif
         const auto&g=*it;
         U maxw=*max_element(W.begin(),W.end());
         jump(W,H1,g,maxw);
+#ifdef PAIRWEIGHT
+        selecting=false;
+#endif
         Charges fees(g,hue);
         U mx=0;
         for(int m=0;m<=M;m++)for(int i=0;i<L;i++){
@@ -244,7 +266,11 @@ void run(const vector<Group>& groups,int hue){
                 G[i]=v;W[i]+=v;mx=max(mx,v);
             }
         }
+#ifdef PAIRWEIGHT
+        if(!hue)cnt++;
+#else
         cnt++;
+#endif
         U peak=*max_element(W.begin(),W.end());
         check(peak<LIM);
         if(cnt%20==0||g.lo==17){
@@ -254,8 +280,14 @@ void run(const vector<Group>& groups,int hue){
             for(int m:{0,3,8,16,21,23})for(auto [i,j]:{pair{0,N},pair{0,0},pair{N/2,N/4},pair{N,N}})
               cout<<"step "<<hue<<" "<<g.lo<<" "<<g.hi<<" "<<m<<" "<<i<<" "<<j<<" "<<W[m*A+i*L+j]<<"\n";
         }
+#ifdef PAIRWEIGHT
+        W.swap(answer[hue]);
+        }
+#endif
     }
+#ifndef PAIRWEIGHT
     answer[hue]=W;
+#endif
 }
 
 // Initial exponents on 3,5,7,11,13.
@@ -274,12 +306,23 @@ B color(int m,int i,int j,int h,int k){
     auto ev=[&](int r){
         return B(cap-h-k+r)*answer[0][a]+B(h-r)*answer[1][b]+B(k-r)*answer[1][a]+B(r)*answer[2][a];
     };
+#ifdef SHARE_CROSS
+    return ev(min(h,k));
+#else
     return min(ev(max(0,h+k-cap)),ev(min(h,k)));
+#endif
 }
+#ifdef PAIRWEIGHT
+#include "pairinitial.hpp"
+#endif
 void initial(int j,U n,U prod){
     if(j<5){
         int p=small[j];U t=n;
-        for(int k=0;t<=(U(1)<<52);k++,t*=p){
+        int cutoff=52;
+#ifdef PAIRWEIGHT
+        if(tiny)cutoff=22;
+#endif
+        for(int k=0;t<=(U(1)<<cutoff);k++,t*=p){
             powers[j]=k;
             initial(j+1,t,prod*(k?4*(p-1):3*p-4));
         }
@@ -318,6 +361,8 @@ void initial(int j,U n,U prod){
 #ifdef IID
         B sum=iid_initial(val,m,a,b);
         paid[c]+=ceilz(Y*wide(sum)*prod,den*t*t*1000000*S);
+#elif defined(PAIRWEIGHT)
+        pairinit(val,c,m,a,b,den,prod);
 #else
         B sum=0;
         for(int i=0;i<t;i++){
@@ -374,6 +419,9 @@ int main(int argc,char**argv){
 #ifdef IID
     policy=start;check(policy>=0&&policy<=1000);start=101;
 #endif
+#ifdef PAIRWEIGHT
+    depth_pair=start;start=101;check(depth_pair>=1&&depth_pair<=12);
+#endif
     tiny=argc==5;
     check(J>=24&&J<=120&&u>0&&u<=16&&J*u<=600&&(start==101||start>=401));
     N=u*J;L=N+1;A=L*L;
@@ -383,11 +431,22 @@ int main(int argc,char**argv){
 #ifdef IID
     cout<<"iid "<<policy<<endl;
 #endif
+#ifdef PAIRWEIGHT
+#ifdef SHARE_CROSS
+    cout<<"priority "<<depth_pair<<endl;
+#else
+    cout<<"pair "<<depth_pair<<endl;
+#endif
+#endif
     if(cap<1000)cout<<"cap "<<cap<<endl;
     testgain();
     W.resize(A*(M+1));H1=G=W;
     for(auto&g:ps)cout<<"group "<<g.lo<<" "<<g.hi<<" "<<g.b<<" "<<g.count<<" "<<g.sum<<"\n";
+#ifdef PAIRWEIGHT
+    run(ps,0);
+#else
     for(int hue:{0,1,2})run(ps,hue);
+#endif
     initial(0,1,1);
     F total=1;
     for(auto p:small)total*=1+frac(4,3*(p-1));
@@ -399,6 +458,10 @@ int main(int argc,char**argv){
     for(int c=1;c<=3;c++)cout<<"upper "<<c<<" "<<paid[c]<<" "<<(paid[c]+ceilz(missing*tail,S))<<"\n";
 #ifdef IID
     cerr<<"iid "<<policy<<" pairs "<<pairs<<" maxJump "<<maxJ<<" ops "<<opcount<<endl;
+#endif
+#ifdef PAIRWEIGHT
+    for(int c=1;c<=3;c++)cout<<"fixed "<<c<<" "<<equalprice[c]<<"\n";
+    cerr<<"changes "<<changes<<" selections "<<auxsteps<<endl;
 #endif
     cerr<<"cpu "<<double(clock())/CLOCKS_PER_SEC<<endl;
 }

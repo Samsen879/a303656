@@ -2125,3 +2125,21 @@ Inputs still missing for the target: 对未付阶的统一估计。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用反向配对配合分轮付款，检查能否降低 J。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-119
+Lane / sub-task / target: A / (12) 的逐约数概率和交叉扣款 / N-COND
+Headline (one sentence): 一或两条记录允许依状态改变概率，分配筛除的交叉项时可优先计入扣款系数较大的一端。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): WEIGHTMARK (447)–(449)，包括 (442) 的加权扣款替换和不变的终点项，及 §5 中基于同一 00 角点的两记录更新。
+Hypotheses / conditions (verbatim): 无 GRH。固定原 (12) 的同一历史，(425) 取 $C=1,D\ge2^J,97<q\le2^{24},(3^{c_1}5^{c_2})^D=-1\bmod p$ 的零型。抽取时对每个扩展或每对扩展有 $\pi_{v,j}\ge0,\sum_j\pi_{v,j}=1,\sum_{v,j}2^{-j}\pi_{v,j}\le1$，$j$ 为非负整数且选择只看已知状态。按 (442) 取 $Q=2^{24},R=15015,K=2^{-35}$、CURVE §2 的 $b,\xi$，允许把 $b$ 截小，采用有序插值时 $l=475$。单独 (449) 适用 P-GRH-117 的任意列表，每段有固定顺序。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§3、10，P-GRH-112、113、114 的无条件递推及 P-GRH-117。
+Proof location (section numbers of this report): WEIGHTMARK.md §§1–6。
+Most fragile step: 先对原策略做无偏抽取，再优化动作。同一组的各次转移和三个角点用同一抽取决定。(449) 的末项取满列表增量之和。
+Numerical checks done (what, code location, result): code/priorityproof.py 核 127500 种掩码，code/weightcheck.py 和 code/markscheck.py 分别核 7488 项、两次 5616 项及 1226 个初值积；两记录普通扣款 52 4 475 4 的 10 递推上界 .029683295239175。
+What this does NOT show: 不保证最优，不给真费用下界，尚未付清大 C。
+Inputs still missing for the target: 真实的 (336) 或分项付款后的余表估计。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用 (449) 对 (446) 做同一 J 的三类比较。
+=== END CARD ===

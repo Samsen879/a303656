@@ -5,10 +5,11 @@ from math import gcd,prod
 from fractions import Fraction as F
 from pathlib import Path
 from pairedsift import mask
-def check(tables,meta,yref,start,independent=False,cap=1000):
+def check(tables,meta,yref,start,independent=False,cap=1000,pair=False,priority=False):
     assert not independent or cap==1000
     root=Path(__file__).resolve().parent/'receipts'
     small=(3,5,7,11,13);R=prod(small);S=2**48;Y=2**128;limit=2**52
+    if pair:limit=2**22
     possible={}
     weights={}
     for line in (root/('curve.csv' if start==101 else 'blocked.csv')).read_text().splitlines()[2:]:
@@ -28,7 +29,7 @@ def check(tables,meta,yref,start,independent=False,cap=1000):
         def at(m):
             ix=m*625+i*25+j;jx=m*625+j*25+i
             A,B,C,D=tables[0][ix],tables[1][ix],tables[1][jx],tables[2][ix]
-            h=max(0,x+y-cap) if A+D>=B+C else min(x,y)
+            h=min(x,y) if priority or A+D<B+C else max(0,x+y-cap)
             return A*cap+(B-A)*y+(C-A)*x+(A+D-B-C)*h
         return at(m),at(m+1)
     @lru_cache(maxsize=512)
@@ -54,6 +55,25 @@ def check(tables,meta,yref,start,independent=False,cap=1000):
         T+=more
     assert len(T)==len({n for n,g in T})==meta[0]
     totals=[0]*4;cnt=peak=cover=0
+    uniform=[0]*4;changes=0
+    def greedy(choices,m):
+        from heapq import heappush,heappop
+        t=len(choices);lo=max(0,m-3);hi=m+4
+        src=[[price(level,x,y)[0] for level in range(lo,hi+1)] for x,y in zip(choices,reversed(choices))]
+        queue=[]
+        def put(i,rank):
+            w=src[i];h=rank-lo
+            heappush(queue,(-max(0,w[h]-w[h-1])*(1<<rank),i,rank))
+        for i in range(t):put(i,hi)
+        rem=(1<<hi)-t;amount=sum(x[-1] for x in src);visits=0
+        while rem and queue:
+            key,i,rank=heappop(queue)
+            if key==0:break
+            use=min(rem,1<<(hi-rank))
+            amount-=(-key)*use//(1<<hi)
+            rem-=use;visits+=1
+            if rank-1>lo:put(i,rank-1)
+        return amount,visits
     for n,g in T:
         # Do not retain the full list of divisors across all products.
         e=n
@@ -96,7 +116,14 @@ def check(tables,meta,yref,start,independent=False,cap=1000):
             for a,b in zip(choices,reversed(choices)):
                 l,h=price(m,a,b);lhs+=l;rhs+=h
             x=((1<<(m+1))-t)*lhs+2*(t-(1<<m))*rhs
+            if pair:
+                cost,jumps=greedy(choices,m)
+                changes+=jumps;uniform[c]-=(-u*x)//(t*cap*S*v)
+                x=min(x,cost*t)
             totals[c]-=(-u*x)//(t*cap*S*v)
+    if pair:
+        assert all(uniform[c]==yref[c][2] for c in (1,2,3))
+        print('weighted selections',changes)
     assert (cnt,peak,cover)==meta[1:4]
     assert all(totals[c]==yref[c][0] for c in (1,2,3))
     print('initial products visits maximum target prices',len(T),cnt,peak,3,'PASS')
