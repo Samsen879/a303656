@@ -281,3 +281,63 @@ Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 把方向信息独立地加入必要条件。
 === END CARD ===
 ~~~
+
+~~~text
+=== RESULT CARD ===
+Claim ID: P-WD3-15
+Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
+Headline (one sentence): 违反 (JZ2) 迫使单个序列 9^n+5 在每段指定长度内几乎处处有很多不同素因子。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): 令 γ=(β−77v/30)/2、Δ=X^(−u)/u。在任何长度≤D_* 的正整数区间，ω(9^n+5)≤X^(2.3v) 者少于 1+2X^(2γ)/(1−Δ)。更强的带筛选方向界见 (16)–(17)，TABLE §4.2 两个低分位上界各自足以推出 (JZ2)。
+Hypotheses / conditions (verbatim): 固定 0<v≤.001，u=v/12。WD3 §3，P≤X^(.5+β)，LAST 的 β=24v，THIN 的 β=4a、v=a²、0<a≤.001。X 充分大。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-01、02，PAIRED §2、RADIUS §1。
+Proof location (section numbers of this report): TABLE §4 (16)–(18)。
+Most fragile step: 用模 D 不整除行列式代替小方框，(2n,1) 间行列式是 2(n−m)。5 非剩余决定加号。
+Numerical checks done (what, code location, result): code/directions.py 逐方向核 312544 个单位倍数点，见 P-WD3-17。
+What this does NOT show: 没有证明所需分位估计，也没有把它当成标准猜想。
+Inputs still missing for the target: 序列小值个数的下界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 查短方向留给补点的匹配代价。
+=== END CARD ===
+~~~
+
+~~~text
+=== RESULT CARD ===
+Claim ID: P-WD3-16
+Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
+Headline (one sentence): B16 和整表的匹配共同要求另有规模 TX^(2ρ) 的真补点支持。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): 若违反 (JZ2)，至少 (1−o_v(1))M₁ 个不同惰性真素数获配指定补点并满足 (19)，其中 M₁=T X^(2ρ)。
+Hypotheses / conditions (verbatim): 固定 0<v≤.001，u=v/12。WD3 §3，P≤X^(.5+β)，LAST 的 β=24v，THIN 的 β=4a、v=a²、0<a≤.001。X 充分大。 原负表的所有零线对每个本原 (i,j) 有 D‖(i,j)‖∞/gcd(D,si+j)≥X^ρ，LAST ρ=9v，THIN ρ=a。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-02，RADIUS §§1–2 (SR1)，MOMENTS §3，GROWTH §2。
+Proof location (section numbers of this report): TABLE §5 (19)。
+Most fragile step: 只用指定补点作一次收费，两阶只需 lcm 整除 D。两组素数可以重合。
+Numerical checks done (what, code location, result): code/directions.py 有 61 个共享补点见证配对，其中 8 个异阶。
+What this does NOT show: 不主张 (19) 有足够强的上界，不将它和 (10) 的颗数直接相加。
+Inputs still missing for the target: 联合阶及两阶公因子的上界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 量化已知高度与实际需求的差距。
+=== END CARD ===
+~~~
+
+~~~text
+=== RESULT CARD ===
+Claim ID: P-WD3-17
+Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
+Headline (one sentence): 小方框和长单变量方向的单位倍数及两种因子计数逐项相合。
+Claim type: FINITE COMPUTATION
+Polarity: NEUTRAL
+Exact statement(s): TABLE §6 的两组三行统计。至 d=100000 的 3615 个带符号本原惰性配对在 10000 个单变量方向有 10198 次贡献，3384 个方向一次都没有。
+Hypotheses / conditions (verbatim): 奇无平方因子 3≤D<130、惰性 7≤ℓ≤10000 的模数检验，P-WD3-04 的 d≤100000 见证全表，偶奇本原方框 1≤i,j≤96，1≤n≤10000。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-04，fibrekit。
+Proof location (section numbers of this report): TABLE §6。
+Most fragile step: 在阶上截断后，得到的是受限的不同素因子计数。
+Numerical checks done (what, code location, result): python3 -I -B -S code/directions.py 全部通过。
+What this does NOT show: 没有穷尽任一大方向值的所有素因子。
+Inputs still missing for the target: 渐近上界仍缺。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 比较高度上界与 (S) 要求的平均。
+=== END CARD ===
+~~~
