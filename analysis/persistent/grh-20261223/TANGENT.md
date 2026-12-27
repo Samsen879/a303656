@@ -257,3 +257,22 @@ cmp .work/combined_47_12_50.txt code/receipts/combined_47_12_50.txt
 python3 -I -B -S code/firsteight.py .work/combined_47_12_50.txt | cmp - code/receipts/pricecombined_47_12_50.txt
 python3 -I -B -S code/fixedcaps.py combined_47_12_50 | cmp - code/receipts/fixedcombined47.txt
 ~~~
+
+## 8. 另两种 parity 的分段斜率（P-GRH-129 续）
+
+对 [EIGHT §5](EIGHT.md) 的 $c=01,11$，保留 $c_*=.855$ 及全部 CRT 系数、次序、分组和初始约数规则。§7 的较低上限不足以容纳这些系数，故只用 §§1–4、三个角点。在 $q>97$ 各段取满足 (570) 的最小千分位 $v$，即最小的整数 $i>1000$ 满足 $1000w(2000-i)^2\le145i^2$，取 $v=i/1000$。依 (570) 的直接代入及 $v/w$ 的非降性，(569)、(571) 和 (572) 均成立。此处没有增加 GRH 的使用。
+
+|$q$|$w$|$i$|$v/w$|
+|---|---:|---:|---:|
+|101–400|$12/5$|1606|$803/1200$|
+|401–1000|$3/2$|1526|$763/750$|
+|1001–3000|$4/3$|1505|$903/800$|
+|3001–9973|$6/5$|1485|$99/80$|
+|9974–$2^{24}$|$23/20$|1476|$738/575$|
+
+在 [小表](code/receipts/testmanyline.txt) 上 Python 按分数选 $i$，C++ 取上表整数。核对 267 次转移、5400 格、154602 次非均匀动作。对 01、11 各 1001 个初始积按 EIGHT §5.1 的独立保留数公式另验，分别直接枚举 38746、46959 次降层分配。测试表的 $q$ 上限只有 521，后面三段只核斜率和组端点，实际价格须用全表。
+
+~~~sh
+bash code/manyline.sh 24 1 16 test
+python3 -I -B -S code/firsteight.py .work/manyline_24_1_16_test.txt | cmp - code/receipts/testmanyline.txt
+~~~

@@ -94,9 +94,10 @@ def check(path):
     selected=0
     combined=t[0].startswith('combined ') or clone>0
     bonus=t[0].startswith('bonus ') or combined
-    many=t[0].startswith('many ')
+    many=t[0].startswith(('many ','manyline '))
     tangent=int(t[0].split()[0][7:]) if t[0].startswith('tangent') else None
     couple=t[0].startswith('couple ') or combined
+    if t[0].startswith('manyline '):tangent=-1
     if couple:tangent=0
     steep=t[0].startswith('steep ') or bonus or many or tangent is not None
     if many:
@@ -161,7 +162,7 @@ def check(path):
             div=slope.wt(l) if couple else w
             assert v0*l/div>=prev
             prev=v0*h/div
-            topcap=550+(ratebonus[max(p for p in ratebonus if p<=l)] if combined and l>=10007 else 100 if combined and tiny else 0)
+            topcap=855 if many else 550+(ratebonus[max(p for p in ratebonus if p<=l)] if combined and l>=10007 else 100 if combined and tiny else 0)
             assert (v0*v0-w*(2-v0)**2)*1000>=topcap*v0*v0
         assert den==sum(-(-T//p) for p in block) and (num==1 or 128*den<=T)
         at+=num
@@ -193,7 +194,7 @@ def check(path):
         if tiny:
             assert (j,u,b)==(24,1,16)
             for (h,m,i,z),v in boundary.items():assert steps[h,29,29,m,i,z]==v
-            tables,nact=test(path,info,fr,fx,newcap=cap)
+            tables,nact=test(path,info,fr,fx,newcap=cap,tangent=tangent)
         else:
             from intersections import price as capprice,common
             inp=common()

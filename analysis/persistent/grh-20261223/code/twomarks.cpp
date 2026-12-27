@@ -238,6 +238,8 @@ F slope(int p){
     if(p<=97)return F(2);
 #ifdef COMBINED
     return p<401?frac(73,50):p<1001?frac(151,100):p<3001?frac(29,20):p<9974?frac(57,40):frac(69,50);
+#elif defined(MANY)
+    return frac(p<401?1606:p<1001?1526:p<3001?1505:p<9974?1485:1476,1000);
 #elif defined(REPRICE)
     return p<401?frac(7,5):p<1001?frac(3,2):p<3001?frac(33,20):p<9974?frac(17,10):frac(9,5);
 #endif

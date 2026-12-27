@@ -119,7 +119,13 @@ def maximum(d,c,x):
         else:val=a+(x-i)*b-((-b*b)//(4*c))
         bound=max(bound,val)
     return min(2*d,bound)
+@lru_cache(None)
 def tangent_slope(v,p):
+    if v==-1:
+        if p<=97:return F(2)
+        from slopecert import wt
+        w=wt(p)
+        return F(next(k for k in range(1001,2001) if 1000*w*(2000-k)**2<=145*k*k),1000)
     return F(2) if p<=97 else F(v if v else 1600 if p<401 else 1550 if p<1001 else 1500 if p<3001 else 1480 if p<9974 else 1460,1000)
 def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangent=None,couple=False,cloned=0,selected=0,rect=False):
     (j,u,start,tiny),groups,steps,meta,yref=parse(path) if expanded is None else expanded

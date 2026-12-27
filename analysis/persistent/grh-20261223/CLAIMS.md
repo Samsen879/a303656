@@ -1922,12 +1922,12 @@ Lane / sub-task / target: A / 原历史的饱和费用及后缀筛 / N-COND
 Headline (one sentence): 用上端支撑线和另一条增量下界，保留原角点递推并在同参数下严格减少 (425) 的证书价格。
 Claim type: PROVED
 Polarity: POSITIVE (toward (N))
-Exact statement(s): TANGENT §§1–4 的 (567) 可代替 (417)，用 (568)–(569) 扣款；在 (570) 下 (571) 仍可用组首及合并层的界，取整按 (572)。§5 首例在 $J=45$ 对 10 给 $W_*\le.041611028884231$。§6 的 (575) 另给同轮一次幂交叉一笔 CRT 扣款及第四个角点，改权例 $W_*\le.032227486281439$。§7 (597) 允许再加入十六颗的共同筛除。CLONE (623)–(625) 对等长任意两列成立，(626)–(627) 增加保留两种指数的选项，§5 得 $W_*\le.037482225567395$。
+Exact statement(s): TANGENT §§1–4 的 (567) 可代替 (417)，用 (568)–(569) 扣款；在 (570) 下 (571) 仍可用组首及合并层的界，取整按 (572)。§5 首例在 $J=45$ 对 10 给 $W_*\le.041611028884231$。§6 的 (575) 另给同轮一次幂交叉一笔 CRT 扣款及第四个角点，改权例 $W_*\le.032227486281439$。§7 (597) 允许再加入十六颗的共同筛除。§8 在上限 .855 时给 01、11 的另一组合法斜率。CLONE (623)–(625) 对等长任意两列成立，(626)–(627) 增加保留两种指数的选项，§5 得 $W_*\le.037482225567395$。
 Hypotheses / conditions (verbatim): D-CRIT §10 原 (12) 同一历史、同一 parity，一颗一个目标。PAST (419) 取 $\rho=y_q=0$，在 $101\le q\le2^{24}$ 取 $1<m_q<\infty,\ w_q=m_q/(m_q-1),\ \sigma_q\ge0$，$1<v_q\le2,\ t_q=v_q/2,\ b_q=t_q^2-w_q(1-t_q)^2\ge0$。用筛时 $v_q q/w_q$ 非降、EIGHT §3 的权和 (538)，用组时 $0\le c_i(q)\le c_*,\ c_* t_q^2\le b_q$，组内切线参数不变。首例为 TANGENT §5 分段和 $u=3,B=38$。§6 另用 (573)–(574) 的两条非降条件及 $g_q\le w_0$，(575) 用原 §3 同一 CRT 表、$F_3=F_1\cap F_2$，取 §6.4 的整套参数。§7 改取 §7.1 参数，在三个乘子上均用 REST §2 的附加项，$s$ 取 REST §3 定义，此时允许 $c_i$ 带符号，(570) 只用上界。CLONE 用 §7，另要求 $v_q/w_q$ 非降及 $w_q\ge23/20$，复制只在 $q>97,\ k=1$ 做一次，示例 $J=45,u=3,B=38,\Delta=24$。这些局部断言不需要 GRH。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10，P-GRH-112、113、114 的无条件递推及 P-GRH-117、119。八表另用 P-GRH-125。
-Proof location (section numbers of this report): TANGENT.md §§1–7，CLONE.md §§1–5。
+Proof location (section numbers of this report): TANGENT.md §§1–8，CLONE.md §§1–5。
 Most fragile step: 不能直接在 (567) 的尖角使用 (449) 的单调性，须换成 (568) 并分别检查 (571) 的两项对组参数的单调性。
-Numerical checks done (what, code location, result): code/tangent.py 核 64035 个标量点、57888 次归一费率；code/firsteight.py 逆像重算小表 5400 格及 28774 次初始分配。斜率 2 逐整数复现原表，改斜率后 $W_*$ 证书上端降低 .00282954 以上。四角点另验 7200 格、16384 组系数。combinedparam.py 与 firsteight.py 核八表的 14400 个输出及 28774 次初始分配。(623) 穷举 401408 个例子，两种保留法各验 25728 格，见 CLONE §§4–5。
+Numerical checks done (what, code location, result): code/tangent.py 核 64035 个标量点、57888 次归一费率；code/firsteight.py 逆像重算小表 5400 格及 28774 次初始分配。斜率 2 逐整数复现原表，改斜率后 $W_*$ 证书上端降低 .00282954 以上。四角点另验 7200 格、16384 组系数。combinedparam.py 与 firsteight.py 核八表的 14400 个输出及 28774 次初始分配。上限 .855 的小表另核 5400 格、85705 次初始分配。(623) 穷举 401408 个例子，两种保留法各验 25728 格，见 CLONE §§4–5。
 What this does NOT show: 第一行的价格未通过 .04 门槛，不能推断真实的 (12) 超支。
 Inputs still missing for the target: 覆盖余下的桥段及全部指标的无界估计。
 Suggested target status: PARTIAL

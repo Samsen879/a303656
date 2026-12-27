@@ -143,6 +143,8 @@ int main(int argc,char**argv){
     cout<<"combined ";
 #elif defined(COUPLE)
     cout<<"couple ";
+#elif defined(MANY) && defined(TANGENT)
+    cout<<"manyline ";
 #elif defined(TANGENT)
     cout<<"tangent"<<TANGENT<<" ";
 #elif defined(MANY)
