@@ -1855,3 +1855,21 @@ Inputs still missing for the target: 能够排除 (338) 式稀疏聚集的整体
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 核对这些层在有限 Fourier 支撑显式公式中的相容性。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-104
+Lane / sub-task / target: A / 有限支撑的共同显式公式 / N-COND
+Headline (one sentence): 多个子域相容的中心线整数点列即使通过了 (355) 的全部检验，也能令 (343) 与 (346) 的价格无界。
+Claim type: CONDITIONAL
+Polarity: NEGATIVE (against a method)
+Exact statement(s): TRACEFIT §§1、5 的 (355)–(363)。对每个奇数 $M$ 且 $\log M=L\ge2^{1024}$，$W\le\mathcal A_M$，对所有 $g\in C_c^4(\mathbb R)$、支撑在 $[-B,B]$，$B=2L-12\log L$，用真实常数与指定的局部系数精确实现 (355)。同时有 (350) 的点列叠加和 (356)。可选取局部改动使 (363) 无界。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 限真域之公式及稀疏位置的选取。点列构造本身无 GRH 假设。在每颗 $p>5$ 同选两个非零剩余类，$p\nmid30M$ 按 LAYERS §1.1 读出该域上所有幂次，$p\mid30M$ 保留真系数。(363) 取 REPEATED §§1–4、QUARTER §4 的选择，首窗 $\log X_0\ge2^{2048}$，$R=2$，(341) 取全 $\Gamma$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P98、P205，P-GRH-02、47、65、75、76、81、92、99–103。
+Proof location (section numbers of this report): TRACEFIT.md §§1–5。
+Most fragile step: 量化后用 (357) 消掉全部指定频率，(360) 先卷积再作 Möbius 差以校正真因子的点列，(356) 处理支撑外的纵坐标。
+Numerical checks done (what, code location, result): code/tracefit.py 核常数、28728 个层次中 13119 次指定频率匹配，五例周期小模型校正后低频误差均小于 10^-10。
+What this does NOT show: 形式点列不满足已知的完整 Euler 乘积要求。没有证明真 GRH 不蕴涵 (336)，也没有得到真表的下界反例。
+Inputs still missing for the target: 必须对真实底数排除 (338) 型聚集，或控制同一整体亚纯函数所强迫的相关。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 停止仅由 (355) 推导统一上界的路线，回到直接控制真素数及未付方向。
+=== END CARD ===

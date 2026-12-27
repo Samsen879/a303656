@@ -101,6 +101,10 @@ python3 -I -B -S code/indexscale.py
 python3 -I -B -S code/spread.py
 python3 -I -B -S code/primitive.py
 python3 -I -B -S code/twin.py
+python3 -I -B -S code/packet.py
+python3 -I -B -S code/smallpacket.py
+python3 -I -B -S code/layers.py
+python3 -I -B -S code/tracefit.py
 python3 -I -B -S code/gram.py 256 35 8
 python3 -I -B -S code/orient.py report 256 10
 python3 -I -B -S code/blend.py 10
@@ -123,13 +127,14 @@ python3 -I -B -S code/measured.py report code/receipts/measured_222712_40000_16_
 
 1. [GRH §§2–4](GRH.md) 列出 W5 每笔交叉。P207 在第一族 $(d,d,1),(d,1,d)$ 对应奇数分母的 Dedekind zeta GRH 下直接越过 P196 的大阶必要条件。例外素数仍可能在同一低位方向和多个 top 集中。P212 从 $j_0=2^{10017}$ 起只付长轴的内部项。原 (9) 也没有已证的跨窗正定性。
 2. [SPECTRUM (227)–(231)](SPECTRUM.md) 对 $(M,u,v)$ 两域的零点使用 GRH，取高度 $256\lceil\log_2(2M+1)\rceil$ 可把单候选分裂指示恢复到可取整。需要带符号的联合零点和控制，逐域绝对值的平方根误差无法支持这个精度。[OBSTRUCTION (226)](OBSTRUCTION.md) 给出了较早条件的单格压力测试。
-3. [REPEATED (275)–(276)](REPEATED.md) 给出严格的方法限制。仅在改动前的真实域使用 §2 假设，方向计数通过 [SUBFIELD §1.4](SUBFIELD.md) 使用 $(Dd,u,u)$ 的两族，$u\mid D$；选取辅助素数用 $(1,1,1)$ 两域。把稀少位置的底数同时升至依赖 $p$ 的幂后，保留 (255)、(256)、混合整数高度 (261)、联合次数界 (275) 和右半平面全部形式零极点，却能使原核对一组固定零目标的平方费用大于 $.13F$，其中 $F$ 可任意大。[BLEND §4 (338)](BLEND.md) 在新删除表下证明 (336) 左端也可大于 $\sqrt{.13F}$。故仅靠这些信息不能推出 (336)。形式改动不能保留原函数方程与带符号显式公式。**未证明 GRH 对真实的 9、25 在逻辑上不蕴涵 (336)。** 这是上述已证推论的局限。
+3. [REPEATED (275)–(276)](REPEATED.md) 给出严格的方法限制。仅在改动前的真实域使用 §2 假设，方向计数通过 [SUBFIELD §1.4](SUBFIELD.md) 使用 $(Dd,u,u)$ 的两族，$u\mid D$；选取辅助素数用 $(1,1,1)$ 两域。把稀少位置的底数同时升至依赖 $p$ 的幂后，保留 (255)、(256)、混合整数高度 (261)、联合次数界 (275) 和右半平面全部形式零极点，却能使原核对一组固定零目标的平方费用大于 $.13F$，其中 $F$ 可任意大。[BLEND §4 (338)](BLEND.md) 在新删除表下证明 (336) 左端也可大于 $\sqrt{.13F}$。故仅靠这些信息不能推出 (336)。形式 Euler 乘积与原函数方程不相容。**未证明 GRH 对真实的 9、25 在逻辑上不蕴涵 (336)。** 这是上述已证推论的局限。
+4. [TWIN (339)–(343)](TWIN.md)、[PACKET (346)–(348)](PACKET.md) 把余项化为第一族奇数 $(M,u,u)$ 的单混合根子域的联合零点和。即使采用正半定平方和也仍缺其估计。[TRACEFIT (355)–(363)](TRACEFIT.md) 证明上述稀疏改动可以另配一套对称、正整数重数、按 [LAYERS (350)](LAYERS.md) 共享的点列，均在实部 $1/2$。对 $\log M\ge2^{1024}$，每个域的显式公式对所有 Fourier 支撑在 $[-B,B]$ 的 (355) 测试精确成立，$e^B=M^2/(\log M)^{12}$，截断误差满足 (330)，而两种检验范数都可以无界。这些点并非改动 Euler 乘积的零点，未要求任意大支撑的公式。
 
 ## 7. 人工最该先查的三处
 
 1. [SPLIT §§2–4](SPLIT.md) 的两域零点重数和显式误差，以及 [UNIONBANDS §§2–4](UNIONBANDS.md) 各项是否仍只用登记的域。
 2. [SPREAD §1.2](SPREAD.md) 把零零内积与常数项合并后再用 $j(e)$，以及 [BLEND §§1–3](BLEND.md) 的同一历史、截顶和分组加法。
-3. [REPEATED §§2–4](REPEATED.md) 的形式表究竟保留了哪些信息，以及 [PRIMITIVE §§2–4](PRIMITIVE.md) 使用的原函数方程为何不在其中。
+3. [REPEATED §§2–4](REPEATED.md) 的形式表究竟保留了哪些信息，以及 [TRACEFIT §§2–5](TRACEFIT.md) 给定支撑的显式公式与完整函数方程的区别。
 
 ## 8. 唯一最好的下一步
 
