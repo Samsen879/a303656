@@ -2001,3 +2001,21 @@ Inputs still missing for the target: (336) 中未付标签的合计估计。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 检验近等因子时能否强制得到第二次分裂或同一批低位上的平均。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-121
+Lane / sub-task / target: A / GRH 分裂计数的一次和障碍 / N-COND
+Headline (one sentence): 保留每个奇模数、每个混合子群、每个子区间的分裂估计，仍容许 $C$ 恰为两个近等素数之积时，$1/4$ 右方任意小的幂次带内零型的一次和发散。
+Claim type: CONDITIONAL
+Polarity: NEGATIVE (against a method)
+Exact statement(s): 在 BALANCED §1 的真实惰性素数位置上，一次性指定一对局部底数，至 $2^J$ 不改，其后保留两符号和至 $B$ 的完整素数幂投影。对每个 $x\ge2^{J+1}$ 保持 (255)、(492) 和混合 (201) 的第一行。对所有 $j\ge J$ 同时有 (493)，$\sum_{p\in E_j}1/\widetilde D\ge \epsilon/(2^{25}j)$，每项均为 parity 10 的完整零型 Haar 概率且不通过 (486)–(488)。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 用在真域。$0<\epsilon\le1/1024$，整数 $J\ge2^{20}/\epsilon^2$，$31\le B\le2^{J/100}$。$E_j$ 要求 $2^j<p\le2^{j+1}$ 惰性，$3\mid M$，$\widetilde C=uv$，$2^k<u<v\le2^{k+1}$ 均为素数，整数 $\lceil(1/8+\epsilon)j\rceil\le k\le\lfloor(1/8+2\epsilon)j\rfloor-1$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit 定义；P-GRH-03、30、51、75、120。
+Proof location (section numbers of this report): BALANCED.md §§1–4。
+Most fragile step: 只含一颗段内素数时，用 $mv$ 与 $m$ 两个真实主项消去联合动作带来的变化。取整必须同时保留所有前缀，并在分裂检验中保持 $W_0$ 跨窗相同。
+Numerical checks done (what, code location, result): code/balanced.py 核 513 个动作状态、32 个单项边际、24 个联合增益、992 个投影符号向量、40 个前缀和 306 份 CRT 指定，其中 184 份逐点数零线。全通过。
+What this does NOT show: 不是真底数的反例，不给平方或并集下界，没有证明 GRH 对真实算术在逻辑上不能推出 (336)。
+Inputs still missing for the target: 真实 (336) 的合计估计。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在 (12) 中对这些标签保留不同 D 的低位交叉项。
+=== END CARD ===
