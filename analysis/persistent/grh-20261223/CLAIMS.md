@@ -1495,3 +1495,21 @@ Inputs still missing for the target: 高位余段的统一算术付款。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 在有限层实际运行截断 C 的枚举，远端按 (280)–(281)。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-84
+Lane / sub-task / target: A / 首个完整延伸端点 / N-COND
+Headline (one sentence): 算完所有 top 至 2^38 后，P211 的充分额度还剩 .034735672147921183。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): BRIDGE §§8–8.1，$Y(P_{38})\le.009264327851967869$，$Y(L)+2Y(F,L)\le.004082847840329694$。按真实端点第 31–37 窗原价增量严格递减。
+Hypotheses / conditions (verbatim): $P_{38}$ 收全部 $10^7<p\le2^{38},p\equiv3\bmod4$ 素数，$F$ 如 GRH §2，$L=P_{38}\setminus F$。schedule C 和 (9) 取 $1/H$，无 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P208、P211 及 D-CRIT (9)，P-GRH-01、12、56、59。
+Proof location (section numbers of this report): BRIDGE.md §§1–6、8，GRH.md §2。
+Most fragile step: 计 P211 余量含越界两颗，按窗口比较要另作相反的归类。两者均含新旧的两个方向。
+Numerical checks done (what, code location, result): code/progress.py、code/bill.py、code/chrono.py，5432816255 颗、285236105247603 个有序项，13 份整数收据，F 的每一格含自项重验相交。另重放 192868 项作分窗调整。
+What this does NOT show: 31–37 六个相邻比不能作无穷尾的统一界。大 top 两段增量仍严格上升。
+Inputs still missing for the target: (284) 对含更大端点的有序项或 (12) 的相应算术输入。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 计算至 2^39 并在统一的前缀上替换 (240) 的组价格。
+=== END CARD ===
