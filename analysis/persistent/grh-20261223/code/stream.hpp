@@ -10,7 +10,11 @@ struct Blocks {
     Blocks(int n,std::string prefix=".work/p",int first=0){
         chk(0<=first&&first<n&&n<=(1<<(maxbits-31)));
         for(int i=first;i<n;i++){
+#ifdef BRIDGE_FUSED
+            parts.emplace_back(new Reader(path(i<256?".work/p":prefix,i)));
+#else
             parts.emplace_back(new Reader(path(prefix,i)));
+#endif
             const auto &h=parts.back()->head;
             chk(h.lo==border(i)&&h.hi==border(i+1));
         }

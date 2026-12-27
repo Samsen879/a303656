@@ -51,7 +51,7 @@ struct Row{
     T diag,lin;
     bool on[4]{};
     Row(U p,U q,U h,U g):p(p),q(q),h(h),g(g){
-        check(7<=p&&p<(1ull<<39)&&q<=31&&h&&g&&p%4==3);
+        check(7<=p&&p<(1ull<<42)&&q<=31&&h&&g&&p%4==3);
         U P=p-1;check(!(P/2%h)&&!(P/2%g));
         n=gcd(h,g);D=h/n*g;
         m=h;l=g;while(m%q==0)m/=q;while(l%q==0)l/=q;
@@ -164,7 +164,7 @@ struct Price{
     }
 };
 void block(const vector<Row>& v,bool detail){
-    int n=v.size();check(n<=20000&&(v[0].p>=10000000||n<=100));
+    check(!v.empty()&&v.size()<=65536);int n=v.size();check(v[0].p>=10000000||n<=100);
     vector<Price> z(4,Price(n));Counts t;
     for(int i=0;i<n;i++)for(int j=0;j<=i;j++){
         Edge e=pairfee(v[i],v[j],t);

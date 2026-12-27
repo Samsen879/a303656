@@ -91,9 +91,9 @@ def active(p,o):
     D=params(p)[5]
     return pow(3**(o//2)*5**(o%2),D,p)==p-1
 
-def compare(rows):
+def compare(rows,program='.work/selector'):
     data=''.join('%d,%d,%d,%d\n'%(p,*params(p)[1:4]) for p in rows)
-    result=subprocess.check_output(['.work/selector','3','31','detail'],text=True,input=data)
+    result=subprocess.check_output([program,'3','31','detail'],text=True,input=data)
     edges={};summary={}
     for r in csv.reader(result.splitlines()):
         if r[0]=='edge':

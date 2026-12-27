@@ -69,10 +69,11 @@ def load(file,files=False):
     file=Path(file);it=csv.reader(open(file))
     tag,*head=next(it)
     lo,hi,i,j=map(int,head)
-    assert 256<=lo<hi<=2048
+    assert 256<=lo<hi<=2048 or tag=='fused' and lo==0 and 256<=hi<=1024
     G,O,R,B={},{},{},{}
     size=0
-    if tag=='low':
+    if tag in ('low','fused'):
+        assert tag!='fused' or lo==0 and 256<=hi<=1024
         assert 0<=i<j<=16
         for s in range(i,j):
             G[s],O[s]=decode(it,s,s>=2)
@@ -132,7 +133,8 @@ def part(file):
     tag,G,O,R,B,z=load(file)
     assert tag[0]=='low'
     return tag,G,O,R
-def window(lo,hi,folder=root):
+def window(lo,hi,folder=root,start=0):
+    assert 0<=start<=16
     assert 256<=lo<hi<=2048 and hi-lo<=512
     counts=[0]*35
     agg=[F(0)]*35
@@ -152,7 +154,7 @@ def window(lo,hi,folder=root):
     out=[agg.copy() for _ in range(4)];H={};A={};cost=0;visits=0;terms=0
     for f in sorted(folder.glob(f'low{lo}_{hi}_*_*.csv'),key=lambda p:int(p.stem.split('_')[2])):
         tag,G,O,R=part(f)
-        assert tag[1:4]==(lo,hi,len(H)) and list(G)==list(range(len(H),tag[-1]))
+        assert tag[1:4]==(lo,hi,start+len(H)) and list(G)==list(range(start+len(H),tag[-1]))
         for s,t in G.items():
             assert R[s]==counts[s]
             fresh+=t['special'];visits+=t['visits'];terms+=t['inner']
@@ -162,7 +164,8 @@ def window(lo,hi,folder=root):
                 out[c][s]=agg[s] if s<2 else min(agg[s],sq(O[s][k]*factor(s)))
             if O[s]:cost+=O[s]['items']
         H.update(G);A.update(O)
-    assert list(H)==list(range(16))
+    assert list(H)==list(range(start,16))
+    if start:print('partial starting at slice',start)
     print('special',fresh,'low visits',visits,'low ordered',terms,'low items',cost)
     print('norms x1e15 high G, low G, full G, four parities')
     print(*(up(sq(sum(z*z for z in v)),15) for v in [agg[16:],agg[:16],agg,*out]))

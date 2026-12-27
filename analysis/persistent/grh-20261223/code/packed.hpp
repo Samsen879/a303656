@@ -133,7 +133,12 @@ struct Reader: File{
         chk(head.pos[0]==sizeof head&&!head.rows[0]);
 #ifdef BRIDGE_LOW
         static_assert(BRIDGE_LOW>0&&BRIDGE_LOW<count);
-        chk(!fseek(f,0,SEEK_END)&&Word(ftell(f))==head.pos[BRIDGE_LOW]);
+#ifdef BRIDGE_FUSED
+        int stop=head.hi<=(1ull<<39)?count:BRIDGE_LOW;
+#else
+        const int stop=BRIDGE_LOW;
+#endif
+        chk(!fseek(f,0,SEEK_END)&&Word(ftell(f))==head.pos[stop]);
 #else
         chk(!fseek(f,0,SEEK_END)&&Word(ftell(f))==head.pos[count]);
 #endif

@@ -1,0 +1,24 @@
+# 合并读入完整流和短流
+
+## 1. 范围及数值检查
+
+这是 [FOLD](FOLD.md) 的补充。在计算小 top 的前缀价格时，可利用第 256 块以前的完整流，直接把更大的前缀作为一个矩形，按 $(q,p)$ 归并所有素数后再算一次 (314) 或 (317)。这样保留了方向和跨窗重叠。只在定义 BRIDGE_FUSED 时，读取器以 $2^{39}$ 为分界对旧文件检查全部 35 片的完整长度，对新文件检查前 16 片的长度，仍只准提取前 16 片。两边分别使用 .work/p 和 .work/lo 加块号与 .pack。
+
+* [selplus.cpp](code/selplus.cpp) 提取 $q\le31$ 的 $(p,q,h,g)$，在 [front.py](code/front.py) 与每批 kept 计数相核对、逐行核旧标签和 fibrekit 真阶。新旧合并后按 [SELECTOR §3.1](SELECTOR.md) 的同一公式计价。放宽入口检查至 $p<2^{42}$、一轮不超过 65536 颗，仍检查单值小于 $2^{70}$ 或保留原小测试的限制。全部 signed 累积量绝对值小于 $16\cdot65536^2\cdot2^{90}=2^{126}$。最初确定 $E$ 的 $N$ 小于 $2^{84}$，根号分子小于 $2^{31}$，故 $N$ 乘它加 $2^{55}$ 小于 $2^{116}$。低侧分子先乘 $S$ 后除以 $1024nD$，再乘轴长时因轴长不超过 $D$，结果小于 $2^{82}$。计算 $w_i$ 的乘积至多 $D$，其它乘加与开根沿用原跨界检查。
+* 对 $q\ge37$，按 (299) 和 (317) 使用 [low.cpp](code/low.cpp) 的编译选项，检查两套 $G$ 分子相同。合并块至多 1024 个，故按 [FOLD §2.1](FOLD.md) 的单轮限制同片有序对至多翻倍到 $2^{58}$ 以下。旧前缀恰有该段的全部素数轮时才允许用旧轮数相等作检查。新旧合计必须与独立的 profile 旧人数加每批的 kept 新人数相符。对每个 $s$，新旧合计的 $G$ 分子不得低于旧的三列之和。
+
+重放入口检查，预先执行 BRIDGE 的前 256 个整块和 FOLD 的第 256 至 271 块。已有结果来自不同的编译选项，$G$ 分子不受方向识别长度影响。
+
+~~~sh
+bash code/selplus.sh 256 3 13
+cmp .work/selplus_256_3_13.rows.csv code/receipts/sel.csv
+cmp .work/selplus_256_3_13.csv code/receipts/sel_3_13.csv
+bash code/selplus.sh 272 3 13
+cmp .work/selplus_272_3_13.csv code/receipts/selplus_272_3_13.csv
+python3 -I -B -S code/front.py direct 272 | cmp - code/receipts/selplus_272.txt
+bash code/fused.sh 256 0 3
+cmp .work/fused0_256_0_3.csv code/receipts/fused0_256_0_3.csv
+python3 -I -B -S code/front.py fused .work/fused0_256_0_3.csv
+~~~
+
+前三个命令重现旧表，两次 selector 提取的上端分别为第 255、271 块末端。增加 713 颗后核 46743 颗的 $(h,g,q)$，抽样 80 颗、408 个非重复表项，另枚举 5475 个选型。最后三步在旧的 1317663 颗上核 144267292 次约数访问及 147599905709 个有序项，三个 $G$ 分子全部一致。仅为交叉检验，不重复计价。
