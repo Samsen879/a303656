@@ -24,7 +24,10 @@ using Pieces=vector<Z>;
 static Pieces *pieces=nullptr;
 void charge(int i,int n,int u,const Z& z,const Z& den){
     if(!pieces)return;
-    int k=i==n?int(pieces->size())-1:(2*i+u-1)/u;
+#if defined(JGRID) && !defined(JGRID_END)
+    n=min(n,GCD_GRID*u);
+#endif
+    int k=i>=n?int(pieces->size())-1:(2*i+u-1)/u;
     if(k<0||k>=int(pieces->size()))throw logic_error("piece");
     (*pieces)[k]+=(z+den-1)/den;
 }
@@ -54,7 +57,11 @@ struct Table{
     V W,T,H;
     vector<int> next;
     Table(int r,int x,int b,int c,bool test):R(r),P(x),u(b),parity(c),
+#ifdef JGRID
+        N(b*(test?12:52)),len(N+1),detail(test),W(R*len),T(R*len),H(R*len),next(R){
+#else
         N(b*(test?12:J[steps-1])),len(N+1),detail(test),W(R*len),T(R*len),H(R*len),next(R){
+#endif
         W[1]=unit;
         for(int a=0;a<R;a++){
             int t=2*a+1,s=2*(t%3==1)+(t%5==2||t%5==3);
@@ -113,7 +120,7 @@ struct Table{
         copy(z.begin(),z.end(),h);
         U num=p<=31?4:2,den=p<=31?3:1;
         U d=den*den*p*p,l=num*(p*den-num),r=num*den*(p-1);
-#ifdef GCD_GRID
+#if defined(GCD_GRID) && !defined(JGRID)
         l=r=num*den*p; // exact-gcd upper weight I(d)/d
 #endif
         // Descend so W[i] stays unchanged until it has been used as a source.

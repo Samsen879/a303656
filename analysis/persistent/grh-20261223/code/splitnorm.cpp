@@ -21,7 +21,11 @@ int main(int argc,char** argv){
     Table t(R,P,u,4,false);
     cout<<"norm,"<<R<<','<<P<<','<<u<<','<<4<<','<<S<<endl;
 #ifdef GCD_GRID
+#ifdef JGRID_END
+    constexpr int N=2*JGRID_END+2;
+#else
     constexpr int N=2*GCD_GRID+2;
+#endif
     static_assert(steps==1&&GCD_GRID>=38);
     auto dump=[](const Pieces& a,const Z& bound,const Z& err){
         Z tot=0;for(auto&x:a){tot+=x;cout<<','<<x;}

@@ -8,6 +8,15 @@ constexpr int radii[]={1,3,5,7,9,11,13,15,17,21,25,31,65,101};
 constexpr int count0=sizeof(radii)/sizeof(int);
 using Out=array<Z,count0>;
 constexpr U grid=U(1)<<32;
+#ifdef TRACK_EXTRA
+#ifndef JGRID_END
+#define JGRID_END 38
+#endif
+constexpr int bands=2*JGRID_END+2;
+using Histogram=array<Z,bands>;
+int bucket(int i){return i>=JGRID_END*16?bands-1:(i+7)/8;}
+Histogram* hist=nullptr;
+#endif
 Z power(Z a,int n){Z y;mpz_pow_ui(y.get_mpz_t(),a.get_mpz_t(),n);return y;}
 Z floorroot(const Z& a){Z y;mpz_sqrt(y.get_mpz_t(),a.get_mpz_t());return y;}
 int digits(const Z& z){check(z>0);return int(mpz_sizeinbase(z.get_mpz_t(),2));}
@@ -107,8 +116,14 @@ struct Small:Table{
             int m=threshold_index(b,u,r);check(0<m&&m<=N);
             B z=0;
             for(int i=0;i<=N;i++){
+#ifdef TRACK_EXTRA
+                B saved=z;
+#endif
                 U* w=at(W,i),*t=at(f2,max(0,m-i));
                 for(int a=0;a<R;a++)check(!__builtin_add_overflow(z,B(w[a])*t[a],&z));
+#ifdef TRACK_EXTRA
+                if(r==TRACK_EXTRA&&hist)(*hist)[bucket(i)]+=ceilz(wide(z-saved)*S,Z(p)*p*unit*unit);
+#endif
             }
             cout<<','<<ceilz(wide(z)*S,Z(p)*p*unit*unit);
         }
