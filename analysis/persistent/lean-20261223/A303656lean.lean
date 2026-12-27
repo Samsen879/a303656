@@ -217,3 +217,9 @@ public import A303656lean.ShiftCongruence
 public import A303656lean.DivisorHorizon
 public import A303656lean.CorrTail
 public import A303656lean.DivisorExample
+public import A303656lean.LinearLower
+public import A303656lean.OddBasel
+public import A303656lean.PrimitiveClass
+public import A303656lean.LayerPrice
+public import A303656lean.LayerParity
+public import A303656lean.LayerExample

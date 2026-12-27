@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 472 个主定理条目，连同实例共检查 611 个不同声明。
+共 484 个主定理条目，连同实例共检查 626 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -7097,6 +7097,173 @@ X=7813 内平移 32 与 2 的差为 30。Y=2 的尾恰为 3/5，3 和 5 在中�
 共用前文实例 `AC.Small.split30`。
 
 共用前文实例 `AC.Small.row120`。
+
+## F8 · `AC.Quad.linear_lower`
+
+```text
+#print axioms AC.Quad.linear_lower
+'AC.Quad.linear_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 12 向量 (2,0) 的 content 等于 2，差 4 的纤维给出 12·entry≥4。
+
+[`AC.Small.primitive12`](A303656lean/LayerExample.lean#L26)
+
+```text
+AC.Small.primitive12 : AC.Quad.content (2, 0) = 2 ∧
+  4 ≤ 12 * AC.Quad.entry (2, 0) 4 ∧
+    AC.Quad.cell {3} 2 true false (2, 0) ∧
+      (AC.avg fun a => AC.bit (AC.Quad.cell {3} 2 true false a)) = 1 / 18 ∧
+        2 ≤ AC.avg fun a => Real.pi ^ 2 * 4 * AC.bit (AC.Quad.cell {3} 2 true false a)
+#print axioms AC.Small.primitive12
+'AC.Small.primitive12' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Quad.entry_lower`
+
+```text
+#print axioms AC.Quad.entry_lower
+'AC.Quad.entry_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 12 向量 (2,0) 的 content 等于 2，差 4 的纤维给出 12·entry≥4。
+
+共用前文实例 `AC.Small.primitive12`。
+
+## F8 · `AC.Quad.sifted_sum`
+
+```text
+#print axioms AC.Quad.sifted_sum
+'AC.Quad.sifted_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+去掉 2 和 3 的倍数后和为 π²/9，5 的项为 1/25，9 的项为 0。
+
+[`AC.Small.sieve23`](A303656lean/LayerExample.lean#L14)
+
+```text
+AC.Small.sieve23 : AC.Quad.primitiveFactor {3} = 8 / 9 ∧
+  8 ≤ Real.pi ^ 2 * AC.Quad.primitiveFactor {3} ∧
+    HasSum (AC.Quad.sifted {2, 3}) (Real.pi ^ 2 / 9) ∧ AC.Quad.sifted {2, 3} 5 = 1 / 25 ∧ AC.Quad.sifted {2, 3} 9 = 0
+#print axioms AC.Small.sieve23
+'AC.Small.sieve23' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Quad.primitive_lower`
+
+```text
+#print axioms AC.Quad.primitive_lower
+'AC.Quad.primitive_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+去掉 2 和 3 的倍数后和为 π²/9，5 的项为 1/25，9 的项为 0。
+
+共用前文实例 `AC.Small.sieve23`。
+
+## F8 · `AC.Quad.cell_avg`
+
+```text
+#print axioms AC.Quad.cell_avg
+'AC.Quad.cell_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 12，r=2 时奇偶类含向量 (2,0)，密度 1/18，每类下界 2。差 4 时两组相加。
+
+共用前文实例 `AC.Small.primitive12`。
+
+[`AC.Small.prices12`](A303656lean/LayerExample.lean#L56)
+
+```text
+AC.Small.prices12 : 8 / 3 ≤ AC.Quad.price 12 3 3 ∧
+  4 ≤ AC.Quad.price 12 4 1 ∧ 6 ≤ AC.Quad.price 12 4 2 ∧ 10 ≤ Real.pi ^ 2 * AC.Quad.kernel 12 0 4
+#print axioms AC.Small.prices12
+'AC.Small.prices12' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Quad.cell_content`
+
+```text
+#print axioms AC.Quad.cell_content
+'AC.Quad.cell_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 12，r=2 时奇偶类含向量 (2,0)，密度 1/18，每类下界 2。差 4 时两组相加。
+
+共用前文实例 `AC.Small.primitive12`。
+
+共用前文实例 `AC.Small.prices12`。
+
+## F8 · `AC.Quad.cell_value`
+
+```text
+#print axioms AC.Quad.cell_value
+'AC.Quad.cell_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 12，r=2 时奇偶类含向量 (2,0)，密度 1/18，每类下界 2。差 4 时两组相加。
+
+共用前文实例 `AC.Small.primitive12`。
+
+共用前文实例 `AC.Small.prices12`。
+
+## F8 · `AC.Quad.price_lower`
+
+```text
+#print axioms AC.Quad.price_lower
+'AC.Quad.price_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 12，r=2 时奇偶类含向量 (2,0)，密度 1/18，每类下界 2。差 4 时两组相加。
+
+共用前文实例 `AC.Small.primitive12`。
+
+共用前文实例 `AC.Small.prices12`。
+
+## F8 · `AC.Quad.sum_price`
+
+```text
+#print axioms AC.Quad.sum_price
+'AC.Quad.sum_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 12，r=2 时奇偶类含向量 (2,0)，密度 1/18，每类下界 2。差 4 时两组相加。
+
+共用前文实例 `AC.Small.primitive12`。
+
+共用前文实例 `AC.Small.prices12`。
+
+## F8 · `AC.Quad.price_odd`
+
+```text
+#print axioms AC.Quad.price_odd
+'AC.Quad.price_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 12，差 3 在 r=3 的下界是 8/3，差 4 在 r=1、2 的下界分别是 4 和 6。
+
+共用前文实例 `AC.Small.prices12`。
+
+## F8 · `AC.Quad.price_first`
+
+```text
+#print axioms AC.Quad.price_first
+'AC.Quad.price_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 12，差 3 在 r=3 的下界是 8/3，差 4 在 r=1、2 的下界分别是 4 和 6。
+
+共用前文实例 `AC.Small.prices12`。
+
+## F8 · `AC.Quad.price_later`
+
+```text
+#print axioms AC.Quad.price_later
+'AC.Quad.price_later' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 12，差 3 在 r=3 的下界是 8/3，差 4 在 r=1、2 的下界分别是 4 和 6。
+
+共用前文实例 `AC.Small.prices12`。
 
 ## F4 · fibrekit 逐项核对
 

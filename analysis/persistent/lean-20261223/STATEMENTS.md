@@ -23282,6 +23282,692 @@ theorem tail_small {ε : ℝ} (he : 0 < ε) :
 
 实例见 `AC.Small.split30`、`AC.Small.row120`。
 
+## F8 · `AC.Quad.linear_lower`
+
+[`A303656lean/LinearLower.lean` L44](A303656lean/LinearLower.lean#L44)
+
+```lean
+theorem linear_lower (a : Plane q) (hq : 2 * content a ∣ q.val)
+    {b : ZMod q.val} (hb : 2 * content a ∣ b.val) :
+    2 * (content a:ℝ) ≤ q.val * avg (fun x => bit (form a x = b))
+```
+
+```text
+@AC.Quad.linear_lower : ∀ {q : ℕ+} (a : AC.Quad.Plane q),
+  2 * AC.Quad.content a ∣ ↑q →
+    ∀ {b : ZMod ↑q},
+      2 * AC.Quad.content a ∣ b.val → 2 * ↑(AC.Quad.content a) ≤ ↑↑q * AC.avg fun x => AC.bit ((AC.Quad.form a) x = b)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 14 页 L20–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14) 及 [原文 PDF 第 14 页 L53–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14)。采用既有 kernel_identity 的平移线性化。若 r 为向量与模数的公因子且 2r|q，线性像含 2r，且都被 2r 整除。用商坐标注入 [0,q/(2r))，从均匀纤维得到 q·entry≥2r。只需证明下界。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 14 页 L20–29 原文摘录</summary>
+
+~~~~text
+20 | 3.4   Local autocorrelation kernels 的直接推导
+21 |
+22 | 定义
+23 |                              1
+24 |                      βq (a) = #{(u, v) mod q : u2 + v 2 ≡ a (mod q)},
+25 |                              q
+26 |                          X                               1 X
+27 |             fq (a) = π       µq (b)βq (a − b),  Kq (t) =       βq (a)βq (a + t).
+28 |                                                          q
+29 |                      b mod q                                                    a mod q
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 14 页 L53–65 原文摘录</summary>
+
+~~~~text
+53 | Proof. Normalized Fourier transform 满足
+54 |                                                                        X
+55 |                     βbq (h) = q −2 Gq (−h)2 ,          Gq (h) =                     e(hu2 /q).
+56 |                                                                      u mod q
+57 |
+58 | 对 primitive h，展开 Gauss norm：
+59 |                                         X                        X
+60 |                         |Gq (h)|2 =              e(hz 2 /q)             e(2hzu/q).
+61 |                                       z mod q                 u mod q
+62 |
+63 | Odd q = pj 时只剩 z = 0，值为 q；q = 2 时两个 terms 相消；q = 2j , j ≥ 2 时 z = 0, q/2 的
+64 | phases 都为 1，值为 2q。对 nonprimitive h 按 conductor reduction 分组，再用 Parseval，
+65 | 便得到(7)、(8)。                                                              □
+~~~~
+
+</details>
+
+实例见 `AC.Small.primitive12`。
+
+## F8 · `AC.Quad.entry_lower`
+
+[`A303656lean/LinearLower.lean` L69](A303656lean/LinearLower.lean#L69)
+
+```lean
+theorem entry_lower (a : Plane q) {m r : ℕ} (hr : content a = r)
+    (hq : 2*r ∣ q.val) (hm : m ≡ a.1.val^2 + a.2.val^2 [MOD 2*r]) :
+    2 * (r:ℝ) ≤ q.val * entry a (m:ZMod q.val)
+```
+
+```text
+@AC.Quad.entry_lower : ∀ {q : ℕ+} (a : AC.Quad.Plane q) {m r : ℕ},
+  AC.Quad.content a = r → 2 * r ∣ ↑q → m ≡ a.1.val ^ 2 + a.2.val ^ 2 [MOD 2 * r] → 2 * ↑r ≤ ↑↑q * AC.Quad.entry a ↑m
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 14 页 L20–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14) 及 [原文 PDF 第 14 页 L53–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14)。采用既有 kernel_identity 的平移线性化。若 r 为向量与模数的公因子且 2r|q，线性像含 2r，且都被 2r 整除。用商坐标注入 [0,q/(2r))，从均匀纤维得到 q·entry≥2r。只需证明下界。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 14 页 L20–29 原文摘录</summary>
+
+~~~~text
+20 | 3.4   Local autocorrelation kernels 的直接推导
+21 |
+22 | 定义
+23 |                              1
+24 |                      βq (a) = #{(u, v) mod q : u2 + v 2 ≡ a (mod q)},
+25 |                              q
+26 |                          X                               1 X
+27 |             fq (a) = π       µq (b)βq (a − b),  Kq (t) =       βq (a)βq (a + t).
+28 |                                                          q
+29 |                      b mod q                                                    a mod q
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 14 页 L53–65 原文摘录</summary>
+
+~~~~text
+53 | Proof. Normalized Fourier transform 满足
+54 |                                                                        X
+55 |                     βbq (h) = q −2 Gq (−h)2 ,          Gq (h) =                     e(hu2 /q).
+56 |                                                                      u mod q
+57 |
+58 | 对 primitive h，展开 Gauss norm：
+59 |                                         X                        X
+60 |                         |Gq (h)|2 =              e(hz 2 /q)             e(2hzu/q).
+61 |                                       z mod q                 u mod q
+62 |
+63 | Odd q = pj 时只剩 z = 0，值为 q；q = 2 时两个 terms 相消；q = 2j , j ≥ 2 时 z = 0, q/2 的
+64 | phases 都为 1，值为 2q。对 nonprimitive h 按 conductor reduction 分组，再用 Parseval，
+65 | 便得到(7)、(8)。                                                              □
+~~~~
+
+</details>
+
+实例见 `AC.Small.primitive12`。
+
+## F8 · `AC.Quad.sifted_sum`
+
+[`A303656lean/OddBasel.lean` L35](A303656lean/OddBasel.lean#L35)
+
+```lean
+theorem sifted_sum (s : Finset ℕ) (hs : ∀ p ∈ s, p.Prime) :
+    HasSum (sifted s) (π^2 / 6 * primitiveFactor s)
+```
+
+```text
+AC.Quad.sifted_sum : ∀ (s : Finset ℕ),
+  (∀ p ∈ s, Nat.Prime p) → HasSum (AC.Quad.sifted s) (Real.pi ^ 2 / 6 * AC.Quad.primitiveFactor s)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L14–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15) 和 [原文 PDF 第 15 页 L46–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。对有限素数集 s 从 Basel 级数中逐个减去倍数，得到恰好 π²/6 乘有限积。额外筛掉 2 后保留 n=1 的一项，得到 8≤π²∏(1−p⁻²)。使用 Mathlib 的 hasSum_zeta_two。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L14–27 原文摘录</summary>
+
+~~~~text
+14 | 若 Q 为 q 的 odd part，则
+15 |                                 X 1d|T                                          Y
+16 |                  KQ (T ) =                   wq (d),         wq (d) =                       (1 − p−2 ) ∈ [0, 1].
+17 |                                        d
+18 |                                 d|Q                                             p|Q
+19 |                                                                            vp (d)<vp (Q)
+20 |
+21 |
+22 | 把 d ∤ Q 的 coefficient 视为 0。对固定 odd d，沿 qj = j!，
+23 |                                                         Y
+24 |                                            wqj (d) −→             (1 − p−2 ) = 8/π 2 .
+25 |                                                         p odd
+26 |
+27 | 这只是 fixed‑d convergence；不是对全部 divisors 的 uniform statement。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L46–51 原文摘录</summary>
+
+~~~~text
+46 | [PROVED] 对 nonzero ordinary integer t，
+47 |                            Y                                                        Y
+48 |                       π2        Kp∞ (t) = 8κ2 (t)σ−1 (todd ),                  π2           (1 − p−2 ) = 8.
+49 |                             p                                                       p odd
+50 |
+51 | 这与 Chamizo 的 main coefficient 完全一致。
+~~~~
+
+</details>
+
+实例见 `AC.Small.sieve23`。
+
+## F8 · `AC.Quad.primitive_lower`
+
+[`A303656lean/OddBasel.lean` L65](A303656lean/OddBasel.lean#L65)
+
+```lean
+theorem primitive_lower (s : Finset ℕ) (hs : ∀ p ∈ s, p.Prime) (ho : 2 ∉ s) :
+    8 ≤ π^2 * primitiveFactor s
+```
+
+```text
+AC.Quad.primitive_lower : ∀ (s : Finset ℕ), (∀ p ∈ s, Nat.Prime p) → 2 ∉ s → 8 ≤ Real.pi ^ 2 * AC.Quad.primitiveFactor s
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L14–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15) 和 [原文 PDF 第 15 页 L46–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。对有限素数集 s 从 Basel 级数中逐个减去倍数，得到恰好 π²/6 乘有限积。额外筛掉 2 后保留 n=1 的一项，得到 8≤π²∏(1−p⁻²)。使用 Mathlib 的 hasSum_zeta_two。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L14–27 原文摘录</summary>
+
+~~~~text
+14 | 若 Q 为 q 的 odd part，则
+15 |                                 X 1d|T                                          Y
+16 |                  KQ (T ) =                   wq (d),         wq (d) =                       (1 − p−2 ) ∈ [0, 1].
+17 |                                        d
+18 |                                 d|Q                                             p|Q
+19 |                                                                            vp (d)<vp (Q)
+20 |
+21 |
+22 | 把 d ∤ Q 的 coefficient 视为 0。对固定 odd d，沿 qj = j!，
+23 |                                                         Y
+24 |                                            wqj (d) −→             (1 − p−2 ) = 8/π 2 .
+25 |                                                         p odd
+26 |
+27 | 这只是 fixed‑d convergence；不是对全部 divisors 的 uniform statement。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L46–51 原文摘录</summary>
+
+~~~~text
+46 | [PROVED] 对 nonzero ordinary integer t，
+47 |                            Y                                                        Y
+48 |                       π2        Kp∞ (t) = 8κ2 (t)σ−1 (todd ),                  π2           (1 − p−2 ) = 8.
+49 |                             p                                                       p odd
+50 |
+51 | 这与 Chamizo 的 main coefficient 完全一致。
+~~~~
+
+</details>
+
+实例见 `AC.Small.sieve23`。
+
+## F8 · `AC.Quad.cell_avg`
+
+[`A303656lean/PrimitiveClass.lean` L86](A303656lean/PrimitiveClass.lean#L86)
+
+```lean
+theorem cell_avg {r : ℕ} (hq : 2*r ∣ q.val) (u v : Bool) (s : Finset ℕ)
+    (hs : ∀ p ∈ s, p.Prime ∧ p ≠ 2 ∧ r*p ∣ q.val) :
+    avg (fun a : Plane q => bit (cell s r u v a)) =
+      primitiveFactor s / (2 * (r:ℝ))^2
+```
+
+```text
+@AC.Quad.cell_avg : ∀ {q : ℕ+} {r : ℕ},
+  2 * r ∣ ↑q →
+    ∀ (u v : Bool) (s : Finset ℕ),
+      (∀ p ∈ s, Nat.Prime p ∧ p ≠ 2 ∧ r * p ∣ ↑q) →
+        (AC.avg fun a => AC.bit (AC.Quad.cell s r u v a)) = AC.Quad.primitiveFactor s / (2 * ↑r) ^ 2
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L4–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。在 2r|q 时指定两坐标除 r 后的奇偶性。对 p|(q/r) 逐个排除两坐标都被 rp 整除的情形，精确均值为 ∏(1−p⁻²)/(2r)²，积只取奇素数。非全偶类恰有 content=r，按 content 和奇偶性分组互不重计。每个允许类乘 π² 后至少贡献 4/r。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L4–27 原文摘录</summary>
+
+~~~~text
+ 4 | Lemma L4：positive divisor expansion. [PROVED]
+ 5 | 由 cpj (t) = pj 1pj |t − pj−1 1pj−1 |t ，
+ 6 |
+ 7 |                                                                  X
+ 8 |                                                                  a−1
+ 9 |                                                         −2
+10 |                                   K (t) = (1 − p
+11 |                                       pa                     )         p−k 1pk |t + p−a 1pa |t .                          (9)
+12 |                                                                  k=0
+13 |
+14 | 若 Q 为 q 的 odd part，则
+15 |                                 X 1d|T                                          Y
+16 |                  KQ (T ) =                   wq (d),         wq (d) =                       (1 − p−2 ) ∈ [0, 1].
+17 |                                        d
+18 |                                 d|Q                                             p|Q
+19 |                                                                            vp (d)<vp (Q)
+20 |
+21 |
+22 | 把 d ∤ Q 的 coefficient 视为 0。对固定 odd d，沿 qj = j!，
+23 |                                                         Y
+24 |                                            wqj (d) −→             (1 − p−2 ) = 8/π 2 .
+25 |                                                         p odd
+26 |
+27 | 这只是 fixed‑d convergence；不是对全部 divisors 的 uniform statement。
+~~~~
+
+</details>
+
+实例见 `AC.Small.primitive12`、`AC.Small.prices12`。
+
+## F8 · `AC.Quad.cell_content`
+
+[`A303656lean/LayerPrice.lean` L28](A303656lean/LayerPrice.lean#L28)
+
+```lean
+theorem cell_content {r : ℕ} {u v : Bool} {a : Plane q} (hq : 2*r ∣ q.val)
+    (hn : (u,v) ≠ (false,false)) (h : cell (avoid q r) r u v a) : content a = r
+```
+
+```text
+@AC.Quad.cell_content : ∀ {q : ℕ+} {r : ℕ} {u v : Bool} {a : AC.Quad.Plane q},
+  2 * r ∣ ↑q → (u, v) ≠ (false, false) → AC.Quad.cell (AC.Quad.avoid q r) r u v a → AC.Quad.content a = r
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L4–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。在 2r|q 时指定两坐标除 r 后的奇偶性。对 p|(q/r) 逐个排除两坐标都被 rp 整除的情形，精确均值为 ∏(1−p⁻²)/(2r)²，积只取奇素数。非全偶类恰有 content=r，按 content 和奇偶性分组互不重计。每个允许类乘 π² 后至少贡献 4/r。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L4–27 原文摘录</summary>
+
+~~~~text
+ 4 | Lemma L4：positive divisor expansion. [PROVED]
+ 5 | 由 cpj (t) = pj 1pj |t − pj−1 1pj−1 |t ，
+ 6 |
+ 7 |                                                                  X
+ 8 |                                                                  a−1
+ 9 |                                                         −2
+10 |                                   K (t) = (1 − p
+11 |                                       pa                     )         p−k 1pk |t + p−a 1pa |t .                          (9)
+12 |                                                                  k=0
+13 |
+14 | 若 Q 为 q 的 odd part，则
+15 |                                 X 1d|T                                          Y
+16 |                  KQ (T ) =                   wq (d),         wq (d) =                       (1 − p−2 ) ∈ [0, 1].
+17 |                                        d
+18 |                                 d|Q                                             p|Q
+19 |                                                                            vp (d)<vp (Q)
+20 |
+21 |
+22 | 把 d ∤ Q 的 coefficient 视为 0。对固定 odd d，沿 qj = j!，
+23 |                                                         Y
+24 |                                            wqj (d) −→             (1 − p−2 ) = 8/π 2 .
+25 |                                                         p odd
+26 |
+27 | 这只是 fixed‑d convergence；不是对全部 divisors 的 uniform statement。
+~~~~
+
+</details>
+
+实例见 `AC.Small.primitive12`、`AC.Small.prices12`。
+
+## F8 · `AC.Quad.cell_value`
+
+[`A303656lean/LayerPrice.lean` L55](A303656lean/LayerPrice.lean#L55)
+
+```lean
+theorem cell_value {r : ℕ} (hq : 2*r ∣ q.val) (w : Bool × Bool) :
+    4/(r:ℝ) ≤ avg (fun a : Plane q =>
+      π^2 * (2 * (r:ℝ)) * bit (cell (avoid q r) r w.1 w.2 a))
+```
+
+```text
+@AC.Quad.cell_value : ∀ {q : ℕ+} {r : ℕ},
+  2 * r ∣ ↑q →
+    ∀ (w : Bool × Bool),
+      4 / ↑r ≤ AC.avg fun a => Real.pi ^ 2 * (2 * ↑r) * AC.bit (AC.Quad.cell (AC.Quad.avoid q r) r w.1 w.2 a)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L4–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。在 2r|q 时指定两坐标除 r 后的奇偶性。对 p|(q/r) 逐个排除两坐标都被 rp 整除的情形，精确均值为 ∏(1−p⁻²)/(2r)²，积只取奇素数。非全偶类恰有 content=r，按 content 和奇偶性分组互不重计。每个允许类乘 π² 后至少贡献 4/r。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L4–27 原文摘录</summary>
+
+~~~~text
+ 4 | Lemma L4：positive divisor expansion. [PROVED]
+ 5 | 由 cpj (t) = pj 1pj |t − pj−1 1pj−1 |t ，
+ 6 |
+ 7 |                                                                  X
+ 8 |                                                                  a−1
+ 9 |                                                         −2
+10 |                                   K (t) = (1 − p
+11 |                                       pa                     )         p−k 1pk |t + p−a 1pa |t .                          (9)
+12 |                                                                  k=0
+13 |
+14 | 若 Q 为 q 的 odd part，则
+15 |                                 X 1d|T                                          Y
+16 |                  KQ (T ) =                   wq (d),         wq (d) =                       (1 − p−2 ) ∈ [0, 1].
+17 |                                        d
+18 |                                 d|Q                                             p|Q
+19 |                                                                            vp (d)<vp (Q)
+20 |
+21 |
+22 | 把 d ∤ Q 的 coefficient 视为 0。对固定 odd d，沿 qj = j!，
+23 |                                                         Y
+24 |                                            wqj (d) −→             (1 − p−2 ) = 8/π 2 .
+25 |                                                         p odd
+26 |
+27 | 这只是 fixed‑d convergence；不是对全部 divisors 的 uniform statement。
+~~~~
+
+</details>
+
+实例见 `AC.Small.primitive12`、`AC.Small.prices12`。
+
+## F8 · `AC.Quad.price_lower`
+
+[`A303656lean/LayerPrice.lean` L85](A303656lean/LayerPrice.lean#L85)
+
+```lean
+theorem price_lower {m r : ℕ} (hq : 2*r ∣ q.val) (s : Finset (Bool × Bool))
+    (hs : ∀ w ∈ s, allowed q m r w) :
+    (s.card:ℝ) * (4 / r) ≤ price q m r
+```
+
+```text
+@AC.Quad.price_lower : ∀ {q : ℕ+} {m r : ℕ},
+  2 * r ∣ ↑q →
+    ∀ (s : Finset (Bool × Bool)), (∀ w ∈ s, AC.Quad.allowed q m r w) → ↑s.card * (4 / ↑r) ≤ AC.Quad.price q m r
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L4–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。在 2r|q 时指定两坐标除 r 后的奇偶性。对 p|(q/r) 逐个排除两坐标都被 rp 整除的情形，精确均值为 ∏(1−p⁻²)/(2r)²，积只取奇素数。非全偶类恰有 content=r，按 content 和奇偶性分组互不重计。每个允许类乘 π² 后至少贡献 4/r。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L4–27 原文摘录</summary>
+
+~~~~text
+ 4 | Lemma L4：positive divisor expansion. [PROVED]
+ 5 | 由 cpj (t) = pj 1pj |t − pj−1 1pj−1 |t ，
+ 6 |
+ 7 |                                                                  X
+ 8 |                                                                  a−1
+ 9 |                                                         −2
+10 |                                   K (t) = (1 − p
+11 |                                       pa                     )         p−k 1pk |t + p−a 1pa |t .                          (9)
+12 |                                                                  k=0
+13 |
+14 | 若 Q 为 q 的 odd part，则
+15 |                                 X 1d|T                                          Y
+16 |                  KQ (T ) =                   wq (d),         wq (d) =                       (1 − p−2 ) ∈ [0, 1].
+17 |                                        d
+18 |                                 d|Q                                             p|Q
+19 |                                                                            vp (d)<vp (Q)
+20 |
+21 |
+22 | 把 d ∤ Q 的 coefficient 视为 0。对固定 odd d，沿 qj = j!，
+23 |                                                         Y
+24 |                                            wqj (d) −→             (1 − p−2 ) = 8/π 2 .
+25 |                                                         p odd
+26 |
+27 | 这只是 fixed‑d convergence；不是对全部 divisors 的 uniform statement。
+~~~~
+
+</details>
+
+实例见 `AC.Small.primitive12`、`AC.Small.prices12`。
+
+## F8 · `AC.Quad.sum_price`
+
+[`A303656lean/LayerPrice.lean` L108](A303656lean/LayerPrice.lean#L108)
+
+```lean
+theorem sum_price (q : ℕ+) (m : ℕ) (s : Finset ℕ) {x y : ZMod q.val}
+    (he : y - x = (m:ZMod q.val)) :
+    ∑ r ∈ s, price q m r ≤ π^2 * kernel q x y
+```
+
+```text
+AC.Quad.sum_price : ∀ (q : ℕ+) (m : ℕ) (s : Finset ℕ) {x y : ZMod ↑q},
+  y - x = ↑m → ∑ r ∈ s, AC.Quad.price q m r ≤ Real.pi ^ 2 * AC.Quad.kernel q x y
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L4–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。在 2r|q 时指定两坐标除 r 后的奇偶性。对 p|(q/r) 逐个排除两坐标都被 rp 整除的情形，精确均值为 ∏(1−p⁻²)/(2r)²，积只取奇素数。非全偶类恰有 content=r，按 content 和奇偶性分组互不重计。每个允许类乘 π² 后至少贡献 4/r。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L4–27 原文摘录</summary>
+
+~~~~text
+ 4 | Lemma L4：positive divisor expansion. [PROVED]
+ 5 | 由 cpj (t) = pj 1pj |t − pj−1 1pj−1 |t ，
+ 6 |
+ 7 |                                                                  X
+ 8 |                                                                  a−1
+ 9 |                                                         −2
+10 |                                   K (t) = (1 − p
+11 |                                       pa                     )         p−k 1pk |t + p−a 1pa |t .                          (9)
+12 |                                                                  k=0
+13 |
+14 | 若 Q 为 q 的 odd part，则
+15 |                                 X 1d|T                                          Y
+16 |                  KQ (T ) =                   wq (d),         wq (d) =                       (1 − p−2 ) ∈ [0, 1].
+17 |                                        d
+18 |                                 d|Q                                             p|Q
+19 |                                                                            vp (d)<vp (Q)
+20 |
+21 |
+22 | 把 d ∤ Q 的 coefficient 视为 0。对固定 odd d，沿 qj = j!，
+23 |                                                         Y
+24 |                                            wqj (d) −→             (1 − p−2 ) = 8/π 2 .
+25 |                                                         p odd
+26 |
+27 | 这只是 fixed‑d convergence；不是对全部 divisors 的 uniform statement。
+~~~~
+
+</details>
+
+实例见 `AC.Small.primitive12`、`AC.Small.prices12`。
+
+## F8 · `AC.Quad.price_odd`
+
+[`A303656lean/LayerParity.lean` L47](A303656lean/LayerParity.lean#L47)
+
+```lean
+theorem price_odd (hq : 2*r ∣ q.val) (hr : ¬2 ∣ r) (hm : r ∣ m) (ho : ¬2 ∣ m) :
+    8/(r:ℝ) ≤ price q m r
+```
+
+```text
+@AC.Quad.price_odd : ∀ {q : ℕ+} {m r : ℕ}, 2 * r ∣ ↑q → ¬2 ∣ r → r ∣ m → ¬2 ∣ m → 8 / ↑r ≤ AC.Quad.price q m r
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L29–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。奇 r|m 时，m 奇取一奇一偶两类，m 偶取两奇一类。偶 r 且 2r|m 时三个非全偶类都允许。分别给出 8/r、4/r、12/r，不要求有限核精确等于极限核。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L29–51 原文摘录</summary>
+
+~~~~text
+29 | Lemma L5：2‑adic factor. [PROVED]
+30 | K2a 一致收敛到连续有界函数
+31 |                                               
+32 |                                               
+33 |                                               
+34 |                                               
+35 |                                               
+36 |                                                 1,                        v2 (t) = 0,
+37 |                                       κ2 (t) = 2 − 3 · 2−k ,              v2 (t) = k ≥ 1,                               (10)
+38 |                                               
+39 |                                               
+40 |                                               
+41 |                                               2,                         t = 0 in Z2 .
+42 |
+43 | 具体地 1/2 ≤ κ2 ≤ 2，kK2a − κ2 k∞ ≤ 21−a 。这可直接代入 Ramanujan sums 的三种取值；
+44 | tail 在 t = 0 时最大，按 geometric series 求和。连续性在 t 6= 0 来自 valuation 的 local
+45 | constancy，在 0 来自 2 − 3 · 2−k → 2。
+46 | [PROVED] 对 nonzero ordinary integer t，
+47 |                            Y                                                        Y
+48 |                       π2        Kp∞ (t) = 8κ2 (t)σ−1 (todd ),                  π2           (1 − p−2 ) = 8.
+49 |                             p                                                       p odd
+50 |
+51 | 这与 Chamizo 的 main coefficient 完全一致。
+~~~~
+
+</details>
+
+实例见 `AC.Small.prices12`。
+
+## F8 · `AC.Quad.price_first`
+
+[`A303656lean/LayerParity.lean` L61](A303656lean/LayerParity.lean#L61)
+
+```lean
+theorem price_first (hq : 2*r ∣ q.val) (hr : ¬2 ∣ r) (hm : r ∣ m) (he : 2 ∣ m) :
+    4/(r:ℝ) ≤ price q m r
+```
+
+```text
+@AC.Quad.price_first : ∀ {q : ℕ+} {m r : ℕ}, 2 * r ∣ ↑q → ¬2 ∣ r → r ∣ m → 2 ∣ m → 4 / ↑r ≤ AC.Quad.price q m r
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L29–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。奇 r|m 时，m 奇取一奇一偶两类，m 偶取两奇一类。偶 r 且 2r|m 时三个非全偶类都允许。分别给出 8/r、4/r、12/r，不要求有限核精确等于极限核。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L29–51 原文摘录</summary>
+
+~~~~text
+29 | Lemma L5：2‑adic factor. [PROVED]
+30 | K2a 一致收敛到连续有界函数
+31 |                                               
+32 |                                               
+33 |                                               
+34 |                                               
+35 |                                               
+36 |                                                 1,                        v2 (t) = 0,
+37 |                                       κ2 (t) = 2 − 3 · 2−k ,              v2 (t) = k ≥ 1,                               (10)
+38 |                                               
+39 |                                               
+40 |                                               
+41 |                                               2,                         t = 0 in Z2 .
+42 |
+43 | 具体地 1/2 ≤ κ2 ≤ 2，kK2a − κ2 k∞ ≤ 21−a 。这可直接代入 Ramanujan sums 的三种取值；
+44 | tail 在 t = 0 时最大，按 geometric series 求和。连续性在 t 6= 0 来自 valuation 的 local
+45 | constancy，在 0 来自 2 − 3 · 2−k → 2。
+46 | [PROVED] 对 nonzero ordinary integer t，
+47 |                            Y                                                        Y
+48 |                       π2        Kp∞ (t) = 8κ2 (t)σ−1 (todd ),                  π2           (1 − p−2 ) = 8.
+49 |                             p                                                       p odd
+50 |
+51 | 这与 Chamizo 的 main coefficient 完全一致。
+~~~~
+
+</details>
+
+实例见 `AC.Small.prices12`。
+
+## F8 · `AC.Quad.price_later`
+
+[`A303656lean/LayerParity.lean` L67](A303656lean/LayerParity.lean#L67)
+
+```lean
+theorem price_later (hq : 2*r ∣ q.val) (hr : 2 ∣ r) (hm : 2*r ∣ m) :
+    12/(r:ℝ) ≤ price q m r
+```
+
+```text
+@AC.Quad.price_later : ∀ {q : ℕ+} {m r : ℕ}, 2 * r ∣ ↑q → 2 ∣ r → 2 * r ∣ m → 12 / ↑r ≤ AC.Quad.price q m r
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L29–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。奇 r|m 时，m 奇取一奇一偶两类，m 偶取两奇一类。偶 r 且 2r|m 时三个非全偶类都允许。分别给出 8/r、4/r、12/r，不要求有限核精确等于极限核。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L29–51 原文摘录</summary>
+
+~~~~text
+29 | Lemma L5：2‑adic factor. [PROVED]
+30 | K2a 一致收敛到连续有界函数
+31 |                                               
+32 |                                               
+33 |                                               
+34 |                                               
+35 |                                               
+36 |                                                 1,                        v2 (t) = 0,
+37 |                                       κ2 (t) = 2 − 3 · 2−k ,              v2 (t) = k ≥ 1,                               (10)
+38 |                                               
+39 |                                               
+40 |                                               
+41 |                                               2,                         t = 0 in Z2 .
+42 |
+43 | 具体地 1/2 ≤ κ2 ≤ 2，kK2a − κ2 k∞ ≤ 21−a 。这可直接代入 Ramanujan sums 的三种取值；
+44 | tail 在 t = 0 时最大，按 geometric series 求和。连续性在 t 6= 0 来自 valuation 的 local
+45 | constancy，在 0 来自 2 − 3 · 2−k → 2。
+46 | [PROVED] 对 nonzero ordinary integer t，
+47 |                            Y                                                        Y
+48 |                       π2        Kp∞ (t) = 8κ2 (t)σ−1 (todd ),                  π2           (1 − p−2 ) = 8.
+49 |                             p                                                       p odd
+50 |
+51 | 这与 Chamizo 的 main coefficient 完全一致。
+~~~~
+
+</details>
+
+实例见 `AC.Small.prices12`。
+
 ### G1 · 一致常数的构造
 
 见 (PS) 修正稿第 78–163 行及上面逐项摘录。令 L=log y。在 L≥exp(10)、y≥x₀ 时，合法范围给出 768A，远端分别给出 3 和 3648 exp(28)。对任何其余 y=n+5，先支付截止到 anchor x₀+5 的全整数倒数和，再把光滑条件放宽到 max n (anchor x₀)+5。由此见 B 不依赖 n 或所选有限素数集。B 的表达式依赖 PS02 的未知常数，不给出其数值证书。
@@ -23517,4 +24203,43 @@ def tailMass (Y m : ℕ) := ∑ d ∈ tailDiv Y m, 1/(d:ℝ)
 def middle (Y k : ℕ) := Icc (Y+1) ⌊exp (√k)⌋₊
 
 def leftover (Y : ℕ) := (∑' d, term5 d) - ∑ d ∈ range (Y+1), term5 d
+```
+
+### G3d · 有限核的公因子分组
+
+V audit PDF 第 14–15 页 L3–L5。沿用 Quad.kernel 和范数差的有限线性化。这里只取证明二阶矩上界需要的正项。
+
+`A303656lean/OddBasel.lean` [L16](A303656lean/OddBasel.lean#L16)、[L18](A303656lean/OddBasel.lean#L18)
+
+```lean
+def primitiveFactor (s : Finset ℕ) := ∏ p ∈ s, (1 - 1/(p:ℝ)^2)
+
+def sifted (s : Finset ℕ) (n : ℕ) : ℝ :=
+  if ∀ p ∈ s, ¬p ∣ n then 1/(n:ℝ)^2 else 0
+```
+
+`A303656lean/PrimitiveClass.lean` [L19](A303656lean/PrimitiveClass.lean#L19)、[L21](A303656lean/PrimitiveClass.lean#L21)、[L23](A303656lean/PrimitiveClass.lean#L23)
+
+```lean
+def tag (r : ℕ) (b : Bool) (x : ℕ) : Prop := r ∣ x ∧ (2*r ∣ x ↔ b = false)
+
+def both (r : ℕ) (a : Plane q) : Prop := r ∣ a.1.val ∧ r ∣ a.2.val
+
+def cell (s : Finset ℕ) (r : ℕ) (u v : Bool) (a : Plane q) : Prop :=
+  tag r u a.1.val ∧ tag r v a.2.val ∧ ∀ p ∈ s, ¬ both (r*p) a
+```
+
+`A303656lean/LayerPrice.lean` [L17](A303656lean/LayerPrice.lean#L17)、[L19](A303656lean/LayerPrice.lean#L19)、[L22](A303656lean/LayerPrice.lean#L22)、[L81](A303656lean/LayerPrice.lean#L81)
+
+```lean
+def avoid (q : ℕ+) (r : ℕ) := (q.val/r).primeFactors.erase 2
+
+def portion (q : ℕ+) (m r : ℕ) (a : Plane q) :=
+  bit (content a = r) * (π^2 * (q.val * entry a (m:ZMod q.val)))
+
+def price (q : ℕ+) (m r : ℕ) := avg (portion q m r)
+
+def allowed (q : ℕ+) (m r : ℕ) (w : Bool × Bool) : Prop :=
+  w ≠ (false,false) ∧ ∀ a : Plane q, cell (avoid q r) r w.1 w.2 a →
+    m ≡ a.1.val^2 + a.2.val^2 [MOD 2*r]
 ```

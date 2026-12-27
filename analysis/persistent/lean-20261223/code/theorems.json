@@ -6307,5 +6307,154 @@
       "Small.row120"
     ],
     "test": "X=7813 内平移 32 与 2 的差为 30。Y=2 的尾恰为 3/5，3 和 5 在中段，15 在大段，整个矩形的尾均值严格为正且满足估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.linear_lower",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 14 页 L20–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14) 及 [原文 PDF 第 14 页 L53–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14)。采用既有 kernel_identity 的平移线性化。若 r 为向量与模数的公因子且 2r|q，线性像含 2r，且都被 2r 整除。用商坐标注入 [0,q/(2r))，从均匀纤维得到 q·entry≥2r。只需证明下界。",
+    "examples": [
+      "Small.primitive12"
+    ],
+    "test": "模 12 向量 (2,0) 的 content 等于 2，差 4 的纤维给出 12·entry≥4。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.entry_lower",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 14 页 L20–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14) 及 [原文 PDF 第 14 页 L53–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14)。采用既有 kernel_identity 的平移线性化。若 r 为向量与模数的公因子且 2r|q，线性像含 2r，且都被 2r 整除。用商坐标注入 [0,q/(2r))，从均匀纤维得到 q·entry≥2r。只需证明下界。",
+    "examples": [
+      "Small.primitive12"
+    ],
+    "test": "模 12 向量 (2,0) 的 content 等于 2，差 4 的纤维给出 12·entry≥4。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.sifted_sum",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L14–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15) 和 [原文 PDF 第 15 页 L46–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。对有限素数集 s 从 Basel 级数中逐个减去倍数，得到恰好 π²/6 乘有限积。额外筛掉 2 后保留 n=1 的一项，得到 8≤π²∏(1−p⁻²)。使用 Mathlib 的 hasSum_zeta_two。",
+    "examples": [
+      "Small.sieve23"
+    ],
+    "test": "去掉 2 和 3 的倍数后和为 π²/9，5 的项为 1/25，9 的项为 0。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.primitive_lower",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L14–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15) 和 [原文 PDF 第 15 页 L46–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。对有限素数集 s 从 Basel 级数中逐个减去倍数，得到恰好 π²/6 乘有限积。额外筛掉 2 后保留 n=1 的一项，得到 8≤π²∏(1−p⁻²)。使用 Mathlib 的 hasSum_zeta_two。",
+    "examples": [
+      "Small.sieve23"
+    ],
+    "test": "去掉 2 和 3 的倍数后和为 π²/9，5 的项为 1/25，9 的项为 0。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.cell_avg",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L4–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。在 2r|q 时指定两坐标除 r 后的奇偶性。对 p|(q/r) 逐个排除两坐标都被 rp 整除的情形，精确均值为 ∏(1−p⁻²)/(2r)²，积只取奇素数。非全偶类恰有 content=r，按 content 和奇偶性分组互不重计。每个允许类乘 π² 后至少贡献 4/r。",
+    "examples": [
+      "Small.primitive12",
+      "Small.prices12"
+    ],
+    "test": "模 12，r=2 时奇偶类含向量 (2,0)，密度 1/18，每类下界 2。差 4 时两组相加。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.cell_content",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L4–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。在 2r|q 时指定两坐标除 r 后的奇偶性。对 p|(q/r) 逐个排除两坐标都被 rp 整除的情形，精确均值为 ∏(1−p⁻²)/(2r)²，积只取奇素数。非全偶类恰有 content=r，按 content 和奇偶性分组互不重计。每个允许类乘 π² 后至少贡献 4/r。",
+    "examples": [
+      "Small.primitive12",
+      "Small.prices12"
+    ],
+    "test": "模 12，r=2 时奇偶类含向量 (2,0)，密度 1/18，每类下界 2。差 4 时两组相加。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.cell_value",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L4–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。在 2r|q 时指定两坐标除 r 后的奇偶性。对 p|(q/r) 逐个排除两坐标都被 rp 整除的情形，精确均值为 ∏(1−p⁻²)/(2r)²，积只取奇素数。非全偶类恰有 content=r，按 content 和奇偶性分组互不重计。每个允许类乘 π² 后至少贡献 4/r。",
+    "examples": [
+      "Small.primitive12",
+      "Small.prices12"
+    ],
+    "test": "模 12，r=2 时奇偶类含向量 (2,0)，密度 1/18，每类下界 2。差 4 时两组相加。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.price_lower",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L4–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。在 2r|q 时指定两坐标除 r 后的奇偶性。对 p|(q/r) 逐个排除两坐标都被 rp 整除的情形，精确均值为 ∏(1−p⁻²)/(2r)²，积只取奇素数。非全偶类恰有 content=r，按 content 和奇偶性分组互不重计。每个允许类乘 π² 后至少贡献 4/r。",
+    "examples": [
+      "Small.primitive12",
+      "Small.prices12"
+    ],
+    "test": "模 12，r=2 时奇偶类含向量 (2,0)，密度 1/18，每类下界 2。差 4 时两组相加。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.sum_price",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L4–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。在 2r|q 时指定两坐标除 r 后的奇偶性。对 p|(q/r) 逐个排除两坐标都被 rp 整除的情形，精确均值为 ∏(1−p⁻²)/(2r)²，积只取奇素数。非全偶类恰有 content=r，按 content 和奇偶性分组互不重计。每个允许类乘 π² 后至少贡献 4/r。",
+    "examples": [
+      "Small.primitive12",
+      "Small.prices12"
+    ],
+    "test": "模 12，r=2 时奇偶类含向量 (2,0)，密度 1/18，每类下界 2。差 4 时两组相加。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.price_odd",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L29–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。奇 r|m 时，m 奇取一奇一偶两类，m 偶取两奇一类。偶 r 且 2r|m 时三个非全偶类都允许。分别给出 8/r、4/r、12/r，不要求有限核精确等于极限核。",
+    "examples": [
+      "Small.prices12"
+    ],
+    "test": "模 12，差 3 在 r=3 的下界是 8/3，差 4 在 r=1、2 的下界分别是 4 和 6。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.price_first",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L29–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。奇 r|m 时，m 奇取一奇一偶两类，m 偶取两奇一类。偶 r 且 2r|m 时三个非全偶类都允许。分别给出 8/r、4/r、12/r，不要求有限核精确等于极限核。",
+    "examples": [
+      "Small.prices12"
+    ],
+    "test": "模 12，差 3 在 r=3 的下界是 8/3，差 4 在 r=1、2 的下界分别是 4 和 6。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.price_later",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L29–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。奇 r|m 时，m 奇取一奇一偶两类，m 偶取两奇一类。偶 r 且 2r|m 时三个非全偶类都允许。分别给出 8/r、4/r、12/r，不要求有限核精确等于极限核。",
+    "examples": [
+      "Small.prices12"
+    ],
+    "test": "模 12，差 3 在 r=3 的下界是 8/3，差 4 在 r=1、2 的下界分别是 4 和 6。"
   }
 ]

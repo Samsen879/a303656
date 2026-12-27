@@ -101,6 +101,24 @@
           "tailDiv tailMass middle leftover"
         ]
       ]
+    },
+    {
+      "title": "G3d · 有限核的公因子分组",
+      "source": "V audit PDF 第 14–15 页 L3–L5。沿用 Quad.kernel 和范数差的有限线性化。这里只取证明二阶矩上界需要的正项。",
+      "definitions": [
+        [
+          "OddBasel",
+          "primitiveFactor sifted"
+        ],
+        [
+          "PrimitiveClass",
+          "tag both cell"
+        ],
+        [
+          "LayerPrice",
+          "avoid portion price allowed"
+        ]
+      ]
     }
   ],
   "samples": [
