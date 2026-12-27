@@ -66,7 +66,7 @@ def cut(x,y,d):
         lo*=v;hi*=l**e if v*l>4096 else v
     return lo,gcd(hi,w(x,y,d),w(y,x,d))
 
-def formula(p,t):
+def formula(p,t,top=False):
     x,y=params(p),params(t)
     assert x[1]==y[1]
     u,v,d=[gcd(i,j) for i,j in zip(x[-3:],y[-3:])]
@@ -84,21 +84,33 @@ def formula(p,t):
         *_,s,z=coeff(p);x=z+s*u*v
         return isqrt(x-1)+1
     a,b,c,*_=coeff(p);l,m,n,*_=coeff(t)
-    z=(a*l*hi,mixed(x,y),mixed(y,x),min(moment(p)*moment(t),b*m+c*n*(u*v-1)))
+    zero=a*l*hi
+    if top and p!=t:
+        q=x[1];Q=x[5]//x[-1];R=y[5]//y[-1]
+        z=1
+        while z*q<=min(Q,R,4096):
+            u0,v0=gen(p,z*q)
+            if pow(9,u0*(y[5]//(z*q)),t)!=pow(25,v0*(y[5]//(z*q)),t):break
+            z*=q
+        if min(Q,R)<=64:
+            assert len(line(p,min(Q,R))&line(t,min(Q,R)))==z
+        zero=ceil(zero*F(Q-z,Q))
+        zero=ceil(zero*F(R-z,R))
+    z=(zero,mixed(x,y),mixed(y,x),min(moment(p)*moment(t),b*m+c*n*(u*v-1)))
     return tuple(int(infl(x,y)*N*ceil(F(t,2**38))/2**84) for t in z)
 
 def active(p,o):
     D=params(p)[5]
     return pow(3**(o//2)*5**(o%2),D,p)==p-1
 
-def compare(rows,program='.work/selector'):
+def compare(rows,program='.work/selector',top=False):
     data=''.join('%d,%d,%d,%d\n'%(p,*params(p)[1:4]) for p in rows)
     result=subprocess.check_output([program,'3','31','detail'],text=True,input=data)
     edges={};summary={}
     for r in csv.reader(result.splitlines()):
         if r[0]=='edge':
             p,t,*e=map(int,r[1:])
-            assert (p,t) not in edges and tuple(e)==formula(p,t)
+            assert (p,t) not in edges and tuple(e)==formula(p,t,top)
             edges[p,t]=tuple(e)
         else:
             q,n,pairs,_,_,_,*rest=map(int,r[1:])

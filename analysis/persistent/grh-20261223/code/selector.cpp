@@ -47,6 +47,9 @@ struct Dir{U top; unsigned cap,a,b;};
 struct Row{
     U p,q,h,g,n,D,m,l,r,mask=0;
     array<Dir,9> theta{};
+#ifdef REDUCE_ZERO_TOP
+    Dir topdir{};
+#endif
     U Z,B,C,Fh,Fg,Fn;
     T diag,lin;
     bool on[4]{};
@@ -82,6 +85,17 @@ struct Row{
             theta[k]={power,unsigned(v),unsigned(flip?i:1),unsigned(flip?1:i)};
         }
         check(rest==1);
+#ifdef REDUCE_ZERO_TOP
+        U Q=D/r,v=q;
+        while(v*q<=4096&&Q%(v*q)==0)v*=q;
+        check(Q%v==0);
+        U A=powm(9,D/v,p),B0=powm(25,D/v,p);
+        bool flip=(D/g)%q==0;
+        U x=flip?A:B0,y=flip?B0:A,i=0,z=1;
+        for(;i<v&&z!=y;i++)z=T(z)*x%p;
+        check(i<v&&z==y);
+        topdir={Q,unsigned(v),unsigned(flip?i:1),unsigned(flip?1:i)};
+#endif
     }
     T second(T uv)const{return plusT(diag,mul(lin,uv));}
 };
@@ -124,6 +138,17 @@ Edge pairfee(const Row& x,const Row& y,Counts &t){
         return mul(a.Z,v0-loss);
     };
     T a=mul(T(x.Z)*y.Z,hi),b=mixed(x,y,w1),c=mixed(y,x,w2);
+#ifdef REDUCE_ZERO_TOP
+    if(x.p!=y.p){
+        // Distinct zero witnesses. Keep diagonal, discount both overlaps.
+        Dir l=x.topdir,r=y.topdir;
+        U den=min(l.cap,r.cap);
+        U low=gcd(den,U(abs(int(l.a*r.b)-int(l.b*r.a))));
+        check(x.q==y.q&&low&&l.top%low==0&&r.top%low==0);
+        a-=a/(l.top/low);
+        a-=a/(r.top/low);
+    }
+#endif
     T f=plusT(T(x.B)*y.B,mul(T(x.C)*y.C,uv-1));
     T g=T(root(x.second(uv)))*root(y.second(uv));
     T l=min(f,g);

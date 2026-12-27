@@ -1058,12 +1058,12 @@ Lane / sub-task / target: A / 在同一轮按方向计零目标并集 / N-COND
 Headline (one sentence): 给定单块密度上界后，逆序分数上尾平均给加权零线并集的最优上界，投影重数给近线性的替代。
 Claim type: PROVED
 Polarity: POSITIVE (toward (N))
-Exact statement(s): RAYCAP (262)–(265)，完整顺序和任意固定 parity，允许两轴不等和非原始坐标。TOPLINES (758)–(772) 对 b=1,…,8 各选至多 2^b 个方向，按 (759)、(765)、(768) 和直接分支同时支付零型，另加 (768) 的 t=1，合计原 (12) 范数 <2^−39。
+Exact statement(s): RAYCAP (262)–(265)，完整顺序和任意固定 parity，允许两轴不等和非原始坐标。TOPLINES (758)–(772) 对 b=1,…,8 各选至多 2^b 个方向，按 (759)、(765)、(768) 和直接分支同时支付零型，另加 (768) 的 t=1，合计原 (12) 范数 <2^−39。可从同轮见证对中逐行剔除 (774) 上界所容纳的部分，(775)、(778) 给出额外平方价上界。
 Hypotheses / conditions (verbatim): 原 schedule C，低位每块的条件密度不超过 I(ℓ)，本轮取 Haar；同一有限面板，所有 targets 固定。对 (768) 另限首次越线及其之前的整轮，用原 (12) 新旧全部转移及 (767)。无 GRH 输入。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、9.9–10、P26 (L1)、P321 (A1)，P-GRH-47。
-Proof location (section numbers of this report): RAYCAP.md §§1–2、4，TOPLINES.md §§1–7。
+Proof location (section numbers of this report): RAYCAP.md §§1–2、4，TOPLINES.md §§1–7，TOPPAIR.md §§1–2、5.1。
 Most fragile step: (263) 必须先在整块的实际深度约去公因子；只对各单块密度约束的放宽类证明最优。(772) 先按进入本轮前的值分段，不能对已条件化的路径套用 (767)。
-Numerical checks done (what, code location, result): code/raycap.py，63 个尾概率表，220 个投影最大值，112 个实际历史，28 组直接整环面和方向树相同。toplines.py、topcert.cjs 的 1904 个整数门槛全部通过，b=1 时最大正向门槛 1889。topverify.js 对 291 颗实际素数验证 4356048 个方向同余。
+Numerical checks done (what, code location, result): code/raycap.py，63 个尾概率表，220 个投影最大值，112 个实际历史，28 组直接整环面和方向树相同。toplines.py、topcert.cjs 的 1904 个整数门槛全部通过，b=1 时最大正向门槛 1889。topverify.js 对 291 颗实际素数验证 4356048 个方向同余，核 371259 个三线交、117649 个逐行省略界及 705894 个下降乘积。
 What this does NOT show: 该最坏核不必由原 targets 实现，不能仅凭某个放宽价格高推出原价高。
 Inputs still missing for the target: 把此价格同时用于零和非零标签的证明。
 Suggested target status: PARTIAL
@@ -1310,12 +1310,12 @@ Lane / sub-task / target: A / 固定目标的配对与共享选择 / N-COND
 Headline (one sentence): 在两轴公周期上，非零端的特殊 Jacobi 项和每颗只选择一次的约束都能保留。
 Claim type: PROVED
 Polarity: POSITIVE (toward (N))
-Exact statement(s): (311)–(313) 的三种配对上界、(314) 及其三值线性规划加强均成立。
+Exact statement(s): (311)–(313) 的三种配对上界、(314) 及其三值线性规划加强均成立。对原 (12) 的实际加权并集，TOPPAIR (779)–(782) 成立，取空森林可把 (780) 乘性折扣直接用于异素数零零项。
 Hypotheses / conditions (verbatim): 任意有限惰性素数面板，采用 D-CRIT 的原 (12)、原 schedule C 及同一个新旧全体历史。任一共同 parity，每颗各取一个在所有低位与行上固定的目标。上界计算时 $1\le c_-\le c\le c_+$。不需要 GRH。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4)、P19 (R2)、P26 (L1)–(L2)，P-GRH-28、38。
-Proof location (section numbers of this report): SELECTOR.md §§1–2。
-Most fragile step: (313) 扣除三种字符对，频率条件本身可有交。在混合项需要相合阶下界。
-Numerical checks done (what, code location, result): code/selector.py 核 488446 次真实配对，大小面板 59、14146 条选择串，全部通过。
+Proof location (section numbers of this report): SELECTOR.md §§1–2，TOPPAIR.md §§1、3–5。
+Most fragile step: (313) 扣除三种字符对，频率条件本身可有交。在混合项需要相合阶下界。(781) 只能把子项差整体转到 Haar。
+Numerical checks done (what, code location, result): code/selector.py 核 488446 次真实配对，大小面板 59、14146 条选择串，全部通过。toppair.py 核 2304 个二元等式、110592 个三元界、2336 组实际 CRT 投影和 270 个有权零零对。topsel.py 新计价至 2^41 的 64785 颗小 top，按 606 个样本表核整数公式。
 What this does NOT show: 线性规划没有声称能取到原二元问题的极值。对 T 不作扣除。
 Inputs still missing for the target: 大面板上 (297) 一类的总尾价。
 Suggested target status: PARTIAL
@@ -1886,10 +1886,10 @@ Lane / sub-task / target: A / 真实前缀与 (12) 六组交叉 / N-COND
 Headline (one sentence): (12) 的完整前缀至 2^40 共 20601232713 颗，四种 parity 的平方费用均不超过 .001489597461886。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): 前缀上界本身不使用 GRH。在下列假设和 FRONT (550a) 下得原 (12) 及 (N)。仅在 2^39 之后取余项时，也可按该式使用 .18294743、.17002402、.16081570、.16474833。
+Exact statement(s): 前缀上界本身不使用 GRH。在下列假设和 FRONT (550a) 下得原 (12) 及 (N)。若用 TOPPAIR §5.2，2^39 后可取 .18294743、.17002405、.16081616、.16474871。至 2^40 的上界可降到 .001489562392986，四种余项阈值可改取 .18225432、.16881016、.15945733、.16350474。仅在 2^39 之后取余项时，也可按该式使用 .18294743、.17002402、.16081570、.16474833。
 Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 对每个 $c=00,01,10,11$、每个整数 $n\ge40$，考虑 $2^{40}<p\le2^n$ 的全部惰性素数，按 REPORT §3.2 的同时删除及 BLEND (334)–(335) 取有理数 $0\le u_{ip}\le\chi_{ip}$，要求存在选择使 $5L+\sqrt{\sum_q\min\{G_q,M_{0q}+Z'_q+2\sqrt{Z_qB_{0q}}+B_{0q}\}}\le t_c$，顺序为 $(.18225432,.16881013,.15945688,.16350438)$。较小前缀的版本改为 $n\ge39,\ 2^{39}<p\le2^n$ 及上列相应数字。所有定价用原 (12) 共同新旧历史及每颗一次指定的目标。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 中 fibrekit 和 D-CRIT §§2–6、10，P-GRH-91、93–95、97、100、109、120、122、124、126。FOLD 和 FRONT 的前 8 片至 d88e80975。
-Proof location (section numbers of this report): FOLD.md §§1–2 及 FRONT.md §§1–3。
+Proof location (section numbers of this report): FOLD.md §§1–2 及 FRONT.md §§1–4、TOPPAIR.md §5。
 Most fragile step: 在同一历史中按 top 分配实际平方价。片 22、27、31、32 可跨界，(550a) 用支持上的最大系数，每片在每个线性上界内只收一次。
 Numerical checks done (what, code location, result): code/fold.py、front.py、frontbands.py。旧前缀和增段 10025598557 颗的计数独立复核，54727 个 q≤31 标签用 fibrekit 复算。两前缀 8 行的两项交叉和均与可行分配相差 ≤10^−20。
 What this does NOT show: 前缀价格没有用于 P211 的原价。(336) 还没有对无界截断证明。

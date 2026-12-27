@@ -47,6 +47,8 @@ $$
 
 也可用 [FRONT §3 (550a)](FRONT.md) 的分组。这时 $2^{39}$ 后可取 $(.18294743,.17002402,.16081570,.16474833)$。若用较大的已核前缀，则把此处的 $n\ge39,\ 2^{39}<p\le 2^n$ 一并改为 $n\ge40,\ 2^{40}<p\le 2^n$，对应的 $\mathbf t=(.18225432,.16881013,.15945688,.16350438)$。每个 parity 可独立选一个端点及其额度。
 
+若以 [TOPPAIR §5.2](TOPPAIR.md) 重算前两片，$2^{39}$ 后可改取 $(.18294743,.17002405,.16081616,.16474871)$，$2^{40}$ 后可改取 $(.18225432,.16881016,.15945733,.16350474)$。此外可以在 (336) 的逐轮最小值中加入 (775) 和 (782) 的值，按同一个 $u$ 与同一轮计算。原始版本不需要这些选项。
+
 其中不含目标或实际历史变量。在原 $2^{39}$ 截断取 $u=\chi$ 且 $\sum_q G_q\le .1608^2$ 是更强的充分条件。比较早的 [HITFLOW (297)](HITFLOW.md) 版本使用较小前缀，允许对零线重合与历史变化做有限排序，仍为另一独立充分条件。
 
 另可在 §3.2 的 $G_q$ 位置代入 [AXISCUT (612)–(614)](AXISCUT.md)。不改变任何付款或零点假设。令 $S_p(e)=\min\{(D/h,D/e),(D/g,D/e)\}$，则单颗在两轴模 $d$ 投影后的条件比例至多为 $d S_p(e)/D$（$e\mid d\mid r$）。把该上界与 (334) 的二阶矩同时送进 $j(e)$ 的积分，公共参数取 1 时不会增加费用。该文 (608) 给原 T 另一条正半定上界，逐项不超过 (W1)。
@@ -60,6 +62,7 @@ $$
 取使累计新集平方费用首次达到 $1/25$ 的轮，保留这一整轮和此前全部选择。以 $t$ 表示每轮新集坏点占比，$\nu^2=\sum_q\kappa_q\mathbb E t_q^2\ge1/25$，期望用新旧全体历史。于是 $f=t/\nu$ 范数为 1 且 $0\le f\le5$。取 $n$ 包含整个有限面板。逐点选一颗新坏点的见证，把 $\nu=\langle f,t\rangle$ 分项计费。
 
 * $10^7<p\le2^{39}$ 的前缀已实算。[SELECTOR (314)](SELECTOR.md) 对 $q\le31$ 用固定选型，[ORIENT (317)](ORIENT.md) 对 $37\le q\le100000$ 保留共同分母上的方向，余下用 [GRAM (299)](GRAM.md)。逐轮正交相加，四种 parity 中最大平方价为 $.001387453491079992$。这里用的是原 (12) 上界，不能从 W5 扣除这笔费用。
+* [TOPPAIR (773)–(782)](TOPPAIR.md) 把命中点分给见证素数。用两份独立的终止轮 Haar 坐标表示给定低位后的加权并集平方。每个异对只收超过自身两对角最大值的正部。对两颗零型可把它写成原低位乘积乘 (780) 的两个因子，分别由真实终止方向交集和份额给定。高位重叠先扣，余下非负函数再用 (4)。也可逐行删去若干方向后解一个二次式。两种方式都无 GRH 使用点。
 * 对更大 $p$ 的已付类型，[UNIONBANDS (301)](UNIONBANDS.md) 用六个 top 组连同前缀计费。含 [ALLOWANCE §1](ALLOWANCE.md)、[POWER (286)](POWER.md)、[CORRIDOR (298)](CORRIDOR.md)，再加 [QUARTER §1](QUARTER.md)（零目标从第 $2^{23}$ 窗起另可并入 (460)，费用不变）、[INDEXSCALE (320)](INDEXSCALE.md)。按 [BLEND §§2–3](BLEND.md) 的 (337)，共同上界按 $00,01,10,11$ 顺序为
 $$
     .017019618202220,\quad .029932761711857,\quad
@@ -175,6 +178,8 @@ python3 -I -B -S code/toplines.py >.work/toplines.csv
 cmp .work/toplines.csv code/receipts/toplines.csv
 node code/topcert.cjs
 node code/topverify.js
+python3 -I -B -S code/toppair.py
+python3 -I -B -S code/topsel.py 512 bands
 python3 -I -B -S code/split.py
 python3 -I -B -S code/allowance.py
 python3 -I -B -S code/power.py
