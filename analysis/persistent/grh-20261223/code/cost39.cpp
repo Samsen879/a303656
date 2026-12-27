@@ -242,7 +242,7 @@ int main(int argc,char**argv){
     chk(argc==7||argc==8);
     int n=stoi(argv[1]),e=stoi(argv[2]),first=stoi(argv[3]),end=stoi(argv[4]);
     int nt=stoi(argv[5]),bits=stoi(argv[6]);
-    chk(n<=256&&0<e&&e<n&&0<=first&&first<end&&end<=packed::count);
+    chk(n<=256&&0<=e&&e<n&&0<=first&&first<end&&end<=packed::count);
     chk(1<=nt&&nt<=4&&16<=bits&&bits<=23);
     rlimit lim{6200ull<<20,6200ull<<20};chk(!setrlimit(RLIMIT_AS,&lim));
     auto start=chrono::steady_clock::now();
