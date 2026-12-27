@@ -1,9 +1,9 @@
-G0 DONE。基准 2b1cd817 从源码重建和 1432 个证明体重放通过。G1 正在核对 PS02。
+G0 DONE。G1 PARTIAL，已构造 Dickman 函数并写出 PS02，正在证明引理 8。
 
 |目标|状态|主定理或检查|剩余前提|
 |---|---|---|---|
 |G0|DONE|[构建和五项复核](TOOLCHAIN.md)，1432 个证明体|无|
-|G1|PARTIAL|AC.Tail.A2_of_L8|PrimeTail|
+|G1|PARTIAL|AC.Dickman.renewal、AC.Dickman.decay、AC.Tail.psMain_upper|待由 AC.Tail.PS02 推出 PrimeTail|
 |G2|NOT STARTED|AC.Limit.First|原始 W 的一阶矩|
 |G3|NOT STARTED|AC.Limit.Second|原始 W 的二阶矩|
 |G4|NOT STARTED|AC.Limit.from_inputs|PrimeTail、First、Second、OldCertificate、TailCondition|

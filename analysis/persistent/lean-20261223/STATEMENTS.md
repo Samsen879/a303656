@@ -19064,3 +19064,457 @@ $V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断�
 </details>
 
 实例见 `AC.Small.window120`、`AC.Small.sample_tail`、`AC.Small.frozen147`、`AC.Small.mask_test`。
+
+## 第二轮 · G1 的已发表输入与定义
+
+以上 407 项保留第一轮的陈述和当时的进度说明。第二轮仍使用 F8 作为隔离分组。本轮状态与现有输入见 [STATUS.md](STATUS.md) 和 [REPORT.md](REPORT.md)。
+
+`A303656lean/Dickman.lean` [L20](A303656lean/Dickman.lean#L20)、[L22](A303656lean/Dickman.lean#L22)、[L24](A303656lean/Dickman.lean#L24)、[L60](A303656lean/Dickman.lean#L60)
+
+```lean
+def slope (f : ℝ → ℝ) (t : ℝ) := f (t-1) / max 1 t
+
+def step (f : ℝ → ℝ) (x : ℝ) := 1 - ∫ t in (1:ℝ)..max 1 x, slope f t
+
+def approx : ℕ → ℝ → ℝ
+  | 0 => fun _ => 1
+  | n+1 => step (approx n)
+
+def rho (x : ℝ) := approx ⌈x⌉₊ x
+```
+
+`A303656lean/PS02.lean` [L20](A303656lean/PS02.lean#L20)、[L23](A303656lean/PS02.lean#L23)、[L31](A303656lean/PS02.lean#L31)、[L37](A303656lean/PS02.lean#L37)
+
+```lean
+def psPrimes (x y : ℝ) := (Nat.primesLE ⌊x⌋₊).filter fun p =>
+  ¬ p ∣ 5 ∧ ∀ l ∈ (orderOf (5 : ZMod p)).primeFactors, (l:ℝ) ≤ y
+
+def psMain (x y : ℝ) : ℝ :=
+  let u := log x / log y
+  (u * Dickman.rho (u/2) / log (2*u)) * Nat.primeCounting ⌊x⌋₊
+
+def PSBound (A x₀ : ℝ) : Prop :=
+  ∀ x ≥ x₀, ∀ y ≥ (2:ℝ), exp (√(log x * log (log x))) ≤ y → y ≤ x →
+    ((psPrimes x y).card : ℝ) ≤ A * psMain x y
+
+def PS02 : Prop := ∃ A > 0, ∃ x₀ : ℝ, PSBound A x₀
+```
+
+固定底数 5。π(x) 取 Nat.primeCounting ⌊x⌋₊。ρ 在非负半轴用连续初值及延迟微分方程唯一刻画，负半轴为实现方便延为 1，PS02 中 u/2 ≥ 1/2。x、y 取实数。A 与 x₀ 展开原文的 ≪，在整个规定范围内统一。y≥2 保证 log y 正，对足够大的 x 自动成立。p 不整除 5 和光滑阶直接在有限素数集上筛选。若阶为 1，素因子集为空。引文逐字取自仓库修正稿 (PS)，印刷页号据该稿及 R2，未宣称独立下载原版。
+
+## F8 · `AC.Dickman.renewal`
+
+[`A303656lean/Dickman.lean` L94](A303656lean/Dickman.lean#L94)
+
+```lean
+theorem renewal {x : ℝ} (hx : 1 ≤ x) :
+    x * rho x = ∫ t in x-1..x, rho t
+```
+
+```text
+@AC.Dickman.renewal : ∀ {x : ℝ}, 1 ≤ x → x * AC.Dickman.rho x = ∫ (t : ℝ) in x - 1..x, AC.Dickman.rho t
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L117–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L117-L126)
+
+~~~~text
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[原文 PDF 第 9 页 L28–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。从积分迭代构造而非假设 Dickman ρ。证明递推稳定、连续、初值、延迟微分方程、积分恒等式，以及非负半轴上满足初值和微分方程的连续解唯一。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L28–32 原文摘录</summary>
+
+~~~~text
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.dickman_two`。
+
+## F8 · `AC.Dickman.unique`
+
+[`A303656lean/Dickman.lean` L195](A303656lean/Dickman.lean#L195)
+
+```lean
+theorem unique {f : ℝ → ℝ} (hc : ContinuousOn f (Set.Ici 0))
+    (h₀ : ∀ x ∈ Set.Icc (0:ℝ) 1, f x = 1)
+    (hd : ∀ x > 1, HasDerivAt f (-(f (x-1) / x)) x) :
+    Set.EqOn f rho (Set.Ici 0)
+```
+
+```text
+@AC.Dickman.unique : ∀ {f : ℝ → ℝ},
+  ContinuousOn f (Set.Ici 0) →
+    (∀ x ∈ Set.Icc 0 1, f x = 1) → (∀ x > 1, HasDerivAt f (-(f (x - 1) / x)) x) → Set.EqOn f AC.Dickman.rho (Set.Ici 0)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L117–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L117-L126)
+
+~~~~text
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[原文 PDF 第 9 页 L28–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。从积分迭代构造而非假设 Dickman ρ。证明递推稳定、连续、初值、延迟微分方程、积分恒等式，以及非负半轴上满足初值和微分方程的连续解唯一。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L28–32 原文摘录</summary>
+
+~~~~text
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.dickman_two`。
+
+## F8 · `AC.Dickman.pos`
+
+[`A303656lean/Dickman.lean` L140](A303656lean/Dickman.lean#L140)
+
+```lean
+theorem pos (x : ℝ) : 0 < rho x
+```
+
+```text
+AC.Dickman.pos : ∀ (x : ℝ), 0 < AC.Dickman.rho x
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L52–57](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L52-L57)
+
+~~~~text
+其中使用 \((v-1)\rho(v-1)\le\rho(v-2)\)。区间 \(1\le u\le2\) 直接用 \(\pi(x,y)\le\pi(x)\)；不把大参数 asymptotic 声称为 bounded \(u\) 的一致渐近式。
+
+### 2.2 Theorem 3 的内部参数
+
+先对 \(1\le u\le4\) 使用 trivial bound：连续正函数
+\(u\rho(u/2)/\log(2u)\) 在此 compact interval 上有正下界。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L126–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L126-L126)
+
+~~~~text
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[原文 PDF 第 9 页 L28–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用单位区间的积分公式先证明非负性、正性和单调性。只迭代两次得到 u²ρ(u/2)≤16，已足够作分段求和，不依赖阶乘衰减的外部引用。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L28–32 原文摘录</summary>
+
+~~~~text
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.dickman_two`。
+
+## F8 · `AC.Dickman.decreasing`
+
+[`A303656lean/Dickman.lean` L159](A303656lean/Dickman.lean#L159)
+
+```lean
+theorem decreasing : Antitone rho
+```
+
+```text
+AC.Dickman.decreasing : Antitone AC.Dickman.rho
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L52–57](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L52-L57)
+
+~~~~text
+其中使用 \((v-1)\rho(v-1)\le\rho(v-2)\)。区间 \(1\le u\le2\) 直接用 \(\pi(x,y)\le\pi(x)\)；不把大参数 asymptotic 声称为 bounded \(u\) 的一致渐近式。
+
+### 2.2 Theorem 3 的内部参数
+
+先对 \(1\le u\le4\) 使用 trivial bound：连续正函数
+\(u\rho(u/2)/\log(2u)\) 在此 compact interval 上有正下界。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L126–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L126-L126)
+
+~~~~text
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[原文 PDF 第 9 页 L28–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用单位区间的积分公式先证明非负性、正性和单调性。只迭代两次得到 u²ρ(u/2)≤16，已足够作分段求和，不依赖阶乘衰减的外部引用。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L28–32 原文摘录</summary>
+
+~~~~text
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.dickman_two`。
+
+## F8 · `AC.Dickman.decay`
+
+[`A303656lean/Dickman.lean` L183](A303656lean/Dickman.lean#L183)
+
+```lean
+theorem decay {u : ℝ} (h : 1 ≤ u) : u^2 * rho (u/2) ≤ 16
+```
+
+```text
+@AC.Dickman.decay : ∀ {u : ℝ}, 1 ≤ u → u ^ 2 * AC.Dickman.rho (u / 2) ≤ 16
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L52–57](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L52-L57)
+
+~~~~text
+其中使用 \((v-1)\rho(v-1)\le\rho(v-2)\)。区间 \(1\le u\le2\) 直接用 \(\pi(x,y)\le\pi(x)\)；不把大参数 asymptotic 声称为 bounded \(u\) 的一致渐近式。
+
+### 2.2 Theorem 3 的内部参数
+
+先对 \(1\le u\le4\) 使用 trivial bound：连续正函数
+\(u\rho(u/2)/\log(2u)\) 在此 compact interval 上有正下界。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L126–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L126-L126)
+
+~~~~text
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[原文 PDF 第 9 页 L28–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用单位区间的积分公式先证明非负性、正性和单调性。只迭代两次得到 u²ρ(u/2)≤16，已足够作分段求和，不依赖阶乘衰减的外部引用。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L28–32 原文摘录</summary>
+
+~~~~text
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.dickman_two`。
+
+## F8 · `AC.Tail.axis_prime`
+
+[`A303656lean/PS02.lean` L39](A303656lean/PS02.lean#L39)
+
+```lean
+theorem axis_prime {p : ℕ} (hp : p.Prime) (h : ¬p ∣ 5) :
+    axis p 5 = orderOf (5 : ZMod p)
+```
+
+```text
+@AC.Tail.axis_prime : ∀ {p : ℕ}, Nat.Prime p → ¬p ∣ 5 → AC.Local.axis p 5 = orderOf 5
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L27)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+~~~~
+
+原文对固定底数的计数取 b=5。对 p∤5，项目中的最终周期严格等于 ZMod p 上的乘法阶。把 y=n+5 代入计数定义得到与原引理逐素数相同的光滑条件。
+
+实例见 `AC.Small.ps_seven`、`AC.Small.orders7`。
+
+## F8 · `AC.Tail.mem_ps`
+
+[`A303656lean/PS02.lean` L46](A303656lean/PS02.lean#L46)
+
+```lean
+theorem mem_ps {x : ℝ} {p n : ℕ} (hx : 0 ≤ x) :
+    p ∈ psPrimes x (↑(n+5:ℕ)) ↔
+    p.Prime ∧ (p:ℝ) ≤ x ∧ ¬p ∣ 5 ∧ Smooth n (axis p 5)
+```
+
+```text
+@AC.Tail.mem_ps : ∀ {x : ℝ} {p n : ℕ},
+  0 ≤ x → (p ∈ AC.Tail.psPrimes x ↑(n + 5) ↔ Nat.Prime p ∧ ↑p ≤ x ∧ ¬p ∣ 5 ∧ AC.Tail.Smooth n (AC.Local.axis p 5))
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L27)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+~~~~
+
+原文对固定底数的计数取 b=5。对 p∤5，项目中的最终周期严格等于 ZMod p 上的乘法阶。把 y=n+5 代入计数定义得到与原引理逐素数相同的光滑条件。
+
+实例见 `AC.Small.ps_seven`、`AC.Small.orders7`。
+
+## F8 · `AC.Tail.pi_upper`
+
+[`A303656lean/PS02.lean` L60](A303656lean/PS02.lean#L60)
+
+```lean
+theorem pi_upper {x : ℝ} (hx : 1 < x) :
+    (Nat.primeCounting ⌊x⌋₊ : ℝ) ≤ 8*x/log x
+```
+
+```text
+@AC.Tail.pi_upper : ∀ {x : ℝ}, 1 < x → ↑⌊x⌋₊.primeCounting ≤ 8 * x / Real.log x
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L11–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L11-L24)
+
+~~~~text
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L117–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L117-L126)
+
+~~~~text
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+由 Mathlib 的 Chebyshev.pi_le_log4_mul_div 和 Dickman 衰减给出 π(x)≤8x/log x 及原主项 ≤256x log y/(log x)²。此处还未用 PS02。
+
+实例见 `AC.Small.ps_seven`。
+
+## F8 · `AC.Tail.psMain_upper`
+
+[`A303656lean/PS02.lean` L75](A303656lean/PS02.lean#L75)
+
+```lean
+theorem psMain_upper {x y : ℝ} (hy : 1 < y) (hxy : y ≤ x) :
+    psMain x y ≤ 256 * x * log y / (log x)^2
+```
+
+```text
+@AC.Tail.psMain_upper : ∀ {x y : ℝ}, 1 < y → y ≤ x → AC.Tail.psMain x y ≤ 256 * x * Real.log y / Real.log x ^ 2
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L11–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L11-L24)
+
+~~~~text
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L117–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L117-L126)
+
+~~~~text
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+由 Mathlib 的 Chebyshev.pi_le_log4_mul_div 和 Dickman 衰减给出 π(x)≤8x/log x 及原主项 ≤256x log y/(log x)²。此处还未用 PS02。
+
+实例见 `AC.Small.ps_seven`。

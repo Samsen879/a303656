@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 407 个主定理条目，连同实例共检查 525 个不同声明。
+共 416 个主定理条目，连同实例共检查 536 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -6107,6 +6107,124 @@ AC.Small.window120 : AC.Limit.FirstAt (AC.Limit.profile 120) 24 ∧
 
 共用前文实例 `AC.Small.mask_test`。
 
+## F8 · `AC.Dickman.renewal`
+
+```text
+#print axioms AC.Dickman.renewal
+'AC.Dickman.renewal' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+ρ(2)=1−log 2>0，直接积分，代 u=4 验证衰减不等式为严格不等式。
+
+[`AC.Small.dickman_two`](A303656lean/PSExample.lean#L14)
+
+```text
+AC.Small.dickman_two : 0 < AC.Dickman.rho 2 ∧ AC.Dickman.rho 2 = 1 - Real.log 2 ∧ 4 ^ 2 * AC.Dickman.rho (4 / 2) < 16
+#print axioms AC.Small.dickman_two
+'AC.Small.dickman_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Dickman.unique`
+
+```text
+#print axioms AC.Dickman.unique
+'AC.Dickman.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+ρ(2)=1−log 2>0，直接积分，代 u=4 验证衰减不等式为严格不等式。
+
+共用前文实例 `AC.Small.dickman_two`。
+
+## F8 · `AC.Dickman.pos`
+
+```text
+#print axioms AC.Dickman.pos
+'AC.Dickman.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+取 u=4，ρ(2)=1−log 2，验证取值严格正且 16ρ(2)<16。
+
+共用前文实例 `AC.Small.dickman_two`。
+
+## F8 · `AC.Dickman.decreasing`
+
+```text
+#print axioms AC.Dickman.decreasing
+'AC.Dickman.decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+取 u=4，ρ(2)=1−log 2，验证取值严格正且 16ρ(2)<16。
+
+共用前文实例 `AC.Small.dickman_two`。
+
+## F8 · `AC.Dickman.decay`
+
+```text
+#print axioms AC.Dickman.decay
+'AC.Dickman.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+取 u=4，ρ(2)=1−log 2，验证取值严格正且 16ρ(2)<16。
+
+共用前文实例 `AC.Small.dickman_two`。
+
+## F8 · `AC.Tail.axis_prime`
+
+```text
+#print axioms AC.Tail.axis_prime
+'AC.Tail.axis_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+x=7、y=5 时，7 被计入，5 被排除，阶 6 是 5-smooth。原范围和 A=2 的单点估计均在 Lean 检查。此例不证明统一常数的存在。
+
+[`AC.Small.ps_seven`](A303656lean/PSExample.lean#L32)
+
+```text
+AC.Small.ps_seven : Real.exp √(Real.log 7 * Real.log (Real.log 7)) ≤ 5 ∧
+  7 ∈ AC.Tail.psPrimes 7 5 ∧
+    5 ∉ AC.Tail.psPrimes 7 5 ∧
+      ↑(AC.Tail.psPrimes 7 5).card ≤ 2 * AC.Tail.psMain 7 5 ∧ AC.Tail.psMain 7 5 ≤ 256 * 7 * Real.log 5 / Real.log 7 ^ 2
+#print axioms AC.Small.ps_seven
+'AC.Small.ps_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.orders7`。
+
+## F8 · `AC.Tail.mem_ps`
+
+```text
+#print axioms AC.Tail.mem_ps
+'AC.Tail.mem_ps' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+x=7、y=5 时，7 被计入，5 被排除，阶 6 是 5-smooth。原范围和 A=2 的单点估计均在 Lean 检查。此例不证明统一常数的存在。
+
+共用前文实例 `AC.Small.ps_seven`。
+
+共用前文实例 `AC.Small.orders7`。
+
+## F8 · `AC.Tail.pi_upper`
+
+```text
+#print axioms AC.Tail.pi_upper
+'AC.Tail.pi_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+x=7、y=5 时直接检查下端、非空计数、A=2 的局部上界和主项的上界。
+
+共用前文实例 `AC.Small.ps_seven`。
+
+## F8 · `AC.Tail.psMain_upper`
+
+```text
+#print axioms AC.Tail.psMain_upper
+'AC.Tail.psMain_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+x=7、y=5 时直接检查下端、非空计数、A=2 的局部上界和主项的上界。
+
+共用前文实例 `AC.Small.ps_seven`。
+
 ## F4 · fibrekit 逐项核对
 
 执行 `python3 -I -B code/compare.py --check`。程序调用 `lake env lean code/FibreEval.lean`，再逐行与 `analysis/wave4/tools/fibrekit.py` L111–255 独立计算的结果比较，缺行、多行、次序或数值不符均报错。
@@ -6182,3 +6300,38 @@ Inert 在 [2, 3, 5, 7, 15, 19, 27, 31, 37, 43] 上全部一致。四个惰性素
 全部 353 个解数及零判定、1904 个幂项匹配。每个素数幂对底数 3、5 各检验指数 0 至 55，模 1 采用唯一剩余类。
 
 模 120 的 4×2 个指数对和全部 120 个目标共有 960 个乘积项。逐项比较 tab120 / 15 和参考实现的解数乘积除以 120。全部 960 个乘积项、120 个 F 值一致。最小值 7/15，取等余数 [50, 70, 80, 100]，均值 1，二阶矩 107/96。
+
+## G1 · PS02 的范围与有限倒数和
+
+运行 `python3 -I -B code/ps_sample.py --check`。对 p≤10⁷ 且 p≠5，由 p−1 的分解求阶 t，复验 5ᵗ≡1 和每个素数 ℓ∣t 下 5^(t/ℓ)≢1。p≤1000 时另用逐次乘法比对。规定 P⁺(1)=1，π(x) 计入 5，L₅ 不计 5。共检查 664578 个阶。表中 y 从修正下端向上取整，另列 x=y 的边界。除 x=7、y=5 的 Lean 实例外，这些都是 Python 数值核对。
+
+|x|y|u|π(x)|L₅(x,y)|L₅ / psMain|
+|---:|---:|---:|---:|---:|---:|
+|7|4|1.403677|4|3|0.55153842|
+|7|5|1.209062|4|3|0.54773372|
+|7|7|1.000000|4|3|0.51986039|
+|100|15|1.700548|25|21|0.60465336|
+|100|100|1.000000|25|24|0.66542129|
+|10000|93|2.032022|1229|655|0.37369566|
+|10000|10000|1.000000|1229|1228|0.69258319|
+|1000000|413|2.293622|78498|25138|0.24644017|
+|1000000|1000000|1.000000|78498|78497|0.69313835|
+|10000000|808|2.407640|664579|167827|0.20240823|
+|10000000|10000000|1.000000|664579|664578|0.69314614|
+
+这些点均有 u/2≤2，直接使用初值与 ρ(v)=1−log v（1≤v≤2）。试取 A=2，表中每一行均满足不等式。这不确定论文隐常数。下表固定上端 10⁷。
+
+|y|满足 p>y 且阶为 y-smooth 的素数个数|倒数和|
+|---:|---:|---:|
+|5|309|0.6582204486|
+|7|684|0.6339124314|
+|10|684|0.6339124314|
+|50|15445|0.6017194083|
+|100|34670|0.5942244729|
+|500|131819|0.5564815832|
+|1000|186051|0.5334625242|
+|10000|370254|0.4284100448|
+|100000|506946|0.2928608926|
+|1000000|545080|0.1468586370|
+
+计数为整数，实函数和倒数和为双精度近似。这些样本不能验证无穷尾部、任意实参数的一致估计或任何数值证书。

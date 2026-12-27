@@ -70,3 +70,7 @@ G0 在空的项目缓存中开始。原报告的 Git blob 为 `45a23108a239192c5
 |`python3 -I -B code/replay.py`|1432 个证明体，传递闭包 40051 条定理，340020856 字节。公理仅 Classical.choice、Quot.sound、propext|
 
 `leanexport` 11.6 秒，采样 RSS 峰值 4037 MiB。`leanchecker-paranoid --from-export` 45.9 秒，采样峰值 460 MiB，输出 `Lean default kernel accepts the solution`。
+
+## 本轮新增检查
+
+G1 使用同一锁文件和同一个 Lake 项目。新增的检查只用 Python 标准库和项目中的 Lean 声明。运行 `python3 -I -B code/ps_sample.py --check` 重算 664578 个乘法阶和表中有限子和。开发时运行 `python3 -B code/audit.py --incremental`，仅复用由同一锁文件、检查器、导入图及二进制指纹标识的输出。最终的 `--check` 仍复算全部输出。

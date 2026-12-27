@@ -508,3 +508,9 @@
 - 19:00　累计 26 批退出码 0，已编译 7988/8801 个 Mathlib 子模块。未产生可通过默认构建的提交，G0 后再首次推送。
 - 19:12–19:49　rest-17 通过，已看到前 28 批均成功。rest-18 启动后终端断开，重连报 502。恢复后仍在原工作区，确认进程已结束，复用 .lake 下的构建文件从中断批次重开。尚未运行项目默认构建。
 - 19:49–19:59　重启后保留 8647 个子模块，rest-18 余 102 个目标、rest-19 余 52 个和 all 均成功。lake build 18865 jobs、compare、compare_model、audit --check、check_sources --core、replay 全部通过。重放 1432 个目标，闭包 40051 条定理，公理仅三项。原始输出数据见 TOOLCHAIN.md。未改动任何上轮代码。G0 DONE。
+- 19:59　提交 b1b21f509。git push origin HEAD:persistent/lean2-20261227 成功。
+- 20:01–20:07　Mathlib 源码没有 Dickman ρ。新增 Dickman.lean 构造连续解，在非负半轴证明唯一、正、递减、积分恒等式和二次衰减。PS02.lean 以实参数写修正 (PS) 的底数 5 版，保留统一常数与起点，证明与 axis 对接及主项上界。PSExample.lean 验证 x=7、y=5 及 ρ(2)。三个文件均通过，默认 lake --wfail build 18871 jobs。外部期刊站点不在当前网络允许列表，原文采用已冻结 correction 和报告，区分二手转录和独立核验。
+- 20:07　code/ps_sample.py 核对 p≤10⁷ 的 664578 个阶及十个截断尾和。仅作 sanity check。新引文键和样本附录扩充 audit.py，原检查不变。
+- 20:08–21:06　PSRange.lean 通过单文件检查。20:09 执行服务再次断开（HTTP 502），上次 audit 和定向构建没有完成结果。会话内保存 G1 剩余证明草稿，按已推送提交和 lock 引用的 Mathlib 源码只读核对定义，预备后续格点计数的草稿。恢复时分支、工作树和构建产物均保留。没有在断开时提交或变更环境。
+- 21:06–21:08　重启 audit --incremental，.lake 中没有上次的结果缓存。G1b,c 的定向构建通过，另检查同一个 y=5 的实际界外样本。先按 G1a 的主入口和文档记录前一子结果，继而纳入 G1b,c。
+- 21:12　G1a 默认 lake --wfail build 18871 jobs。audit --incremental 用时 359 秒，416 条陈述，536 项公理全部重新检查。check_sources --core 通过 714 段文本、166 段 PDF、123 个实例及 323 个隔离声明。

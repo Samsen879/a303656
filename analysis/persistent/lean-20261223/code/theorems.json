@@ -5456,5 +5456,120 @@
       "Small.mask_test"
     ],
     "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。另用模 7、49、147 核验引理 8 到相对二阶矩的有限步骤。"
+  },
+  {
+    "goal": "F8",
+    "name": "Dickman.renewal",
+    "refs": [
+      "PS:117-126"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L28–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。从积分迭代构造而非假设 Dickman ρ。证明递推稳定、连续、初值、延迟微分方程、积分恒等式，以及非负半轴上满足初值和微分方程的连续解唯一。",
+    "examples": [
+      "Small.dickman_two"
+    ],
+    "test": "ρ(2)=1−log 2>0，直接积分，代 u=4 验证衰减不等式为严格不等式。"
+  },
+  {
+    "goal": "F8",
+    "name": "Dickman.unique",
+    "refs": [
+      "PS:117-126"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L28–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。从积分迭代构造而非假设 Dickman ρ。证明递推稳定、连续、初值、延迟微分方程、积分恒等式，以及非负半轴上满足初值和微分方程的连续解唯一。",
+    "examples": [
+      "Small.dickman_two"
+    ],
+    "test": "ρ(2)=1−log 2>0，直接积分，代 u=4 验证衰减不等式为严格不等式。"
+  },
+  {
+    "goal": "F8",
+    "name": "Dickman.pos",
+    "refs": [
+      "PS:52-57",
+      "PS:126-126"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L28–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用单位区间的积分公式先证明非负性、正性和单调性。只迭代两次得到 u²ρ(u/2)≤16，已足够作分段求和，不依赖阶乘衰减的外部引用。",
+    "examples": [
+      "Small.dickman_two"
+    ],
+    "test": "取 u=4，ρ(2)=1−log 2，验证取值严格正且 16ρ(2)<16。"
+  },
+  {
+    "goal": "F8",
+    "name": "Dickman.decreasing",
+    "refs": [
+      "PS:52-57",
+      "PS:126-126"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L28–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用单位区间的积分公式先证明非负性、正性和单调性。只迭代两次得到 u²ρ(u/2)≤16，已足够作分段求和，不依赖阶乘衰减的外部引用。",
+    "examples": [
+      "Small.dickman_two"
+    ],
+    "test": "取 u=4，ρ(2)=1−log 2，验证取值严格正且 16ρ(2)<16。"
+  },
+  {
+    "goal": "F8",
+    "name": "Dickman.decay",
+    "refs": [
+      "PS:52-57",
+      "PS:126-126"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L28–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用单位区间的积分公式先证明非负性、正性和单调性。只迭代两次得到 u²ρ(u/2)≤16，已足够作分段求和，不依赖阶乘衰减的外部引用。",
+    "examples": [
+      "Small.dickman_two"
+    ],
+    "test": "取 u=4，ρ(2)=1−log 2，验证取值严格正且 16ρ(2)<16。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.axis_prime",
+    "refs": [
+      "PS:7-27"
+    ],
+    "comparison": "原文对固定底数的计数取 b=5。对 p∤5，项目中的最终周期严格等于 ZMod p 上的乘法阶。把 y=n+5 代入计数定义得到与原引理逐素数相同的光滑条件。",
+    "examples": [
+      "Small.ps_seven",
+      "Small.orders7"
+    ],
+    "test": "x=7、y=5 时，7 被计入，5 被排除，阶 6 是 5-smooth。原范围和 A=2 的单点估计均在 Lean 检查。此例不证明统一常数的存在。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.mem_ps",
+    "refs": [
+      "PS:7-27"
+    ],
+    "comparison": "原文对固定底数的计数取 b=5。对 p∤5，项目中的最终周期严格等于 ZMod p 上的乘法阶。把 y=n+5 代入计数定义得到与原引理逐素数相同的光滑条件。",
+    "examples": [
+      "Small.ps_seven",
+      "Small.orders7"
+    ],
+    "test": "x=7、y=5 时，7 被计入，5 被排除，阶 6 是 5-smooth。原范围和 A=2 的单点估计均在 Lean 检查。此例不证明统一常数的存在。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.pi_upper",
+    "refs": [
+      "PS:11-24",
+      "PS:117-126"
+    ],
+    "comparison": "由 Mathlib 的 Chebyshev.pi_le_log4_mul_div 和 Dickman 衰减给出 π(x)≤8x/log x 及原主项 ≤256x log y/(log x)²。此处还未用 PS02。",
+    "examples": [
+      "Small.ps_seven"
+    ],
+    "test": "x=7、y=5 时直接检查下端、非空计数、A=2 的局部上界和主项的上界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.psMain_upper",
+    "refs": [
+      "PS:11-24",
+      "PS:117-126"
+    ],
+    "comparison": "由 Mathlib 的 Chebyshev.pi_le_log4_mul_div 和 Dickman 衰减给出 π(x)≤8x/log x 及原主项 ≤256x log y/(log x)²。此处还未用 PS02。",
+    "examples": [
+      "Small.ps_seven"
+    ],
+    "test": "x=7、y=5 时直接检查下端、非空计数、A=2 的局部上界和主项的上界。"
   }
 ]

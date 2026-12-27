@@ -187,3 +187,6 @@ public import A303656lean.SharedLift
 public import A303656lean.LiftPanel
 public import A303656lean.LiftExample
 public import A303656lean.R4Replay
+public import A303656lean.Dickman
+public import A303656lean.PS02
+public import A303656lean.PSExample
