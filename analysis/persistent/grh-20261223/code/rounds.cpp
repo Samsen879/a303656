@@ -14,6 +14,9 @@
 #include "twomarks.cpp"
 #include <cmath>
 #include <iomanip>
+#ifdef PATHCOST
+#include "pathcost.hpp"
+#endif
 namespace diagnostic{
 using D=double;
 using Arr=vector<D>;
@@ -151,6 +154,9 @@ void stage(const Group&g,Decision* act){
                     bool top=g1>g0-pen;
                     D gross=top?g1:g0;
                     if(top)pen=0;
+#ifdef PATHCOST
+                    pathcost::data.add(gain,i,j,cnt,p,gross-pen,cut,y,a,w,w*lam,D(ac.r[h])/bins,coeff,marked,J);
+#endif
                     D pay=gain*(gross-pen-cut);
                     row.bill+=pay;row.cut+=gain*cut;row.penalty+=gain*pen;row.gross+=gain*gross;
                     if(cnt==2)row.both+=pay;
@@ -173,6 +179,9 @@ void stage(const Group&g,Decision* act){
 }
 void solve(){
     thresholds();load();
+#ifdef PATHCOST
+    pathcost::setup();
+#endif
     ifstream in("code/receipts/slopebeta.txt");string line;getline(in,line);
     for(int i=0;i<128;i++){int index;in>>index>>co[i];check(bool(in)&&index==i);}
     auto ps=primes();ps.erase(ps.begin(),ps.begin()+3);
@@ -192,6 +201,9 @@ void solve(){
     for(int h=0;h<3;h++)for(int k=0;k<size0;k++)end+=V0[h][k]*last(k/A);
     cerr<<setprecision(14)<<cost0<<" "<<totalpaid<<" "<<end<<" "<<clock()/1e6<<" CPU\n";
     check(abs(cost0-totalpaid-end)<1e-9);
+#ifdef PATHCOST
+    pathcost::data.print();
+#endif
 }
 }
 int main(int argc,char**argv){
