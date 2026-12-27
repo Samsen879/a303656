@@ -1477,3 +1477,21 @@ Inputs still missing for the target: 其它候选的总费用。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 对照全部前缀的 (240) 份额。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-83
+Lane / sub-task / target: A / 小 top 有限桥段 / N-COND
+Headline (one sentence): 在 3–13 的 top 上，全 C 的检查连续接到共同阶 2^24。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): $300001<D\le2^{24},\ q\le13$ 的惰性素数一律 $p\le4\cdot10^9$。新段 $2^{22}<D\le2^{24}$ 有 121 颗，最大 342897787。
+Hypotheses / conditions (verbatim): $D=[\operatorname{ord}_p9,\operatorname{ord}_p25]$，$q=P^+(D)$，$p>3$ 且 $p\equiv3\bmod4$。不使用 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P93 §6 及 fibrekit，P-GRH-64、72。
+Proof location (section numbers of this report): COMPLETE.md §§1–3。CORRIDOR §2 的衔接点。
+Most fragile step: 余数只输出非空行，复算必须包括 C++ 的全枚举。
+Numerical checks done (what, code location, result): code/complete.sh、code/complete.py，495 个 D，144 个非空余数，全部素因子逐一核共同阶。
+What this does NOT show: 无法外推至更大 D 或更大 q。
+Inputs still missing for the target: 高位余段的统一算术付款。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在有限层实际运行截断 C 的枚举，远端按 (280)–(281)。
+=== END CARD ===

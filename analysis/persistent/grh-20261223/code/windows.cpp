@@ -304,8 +304,8 @@ struct Worker{
             insist(total==end-start);
         }
     }
-    void round(const Label *a,const Label *b){
-        U q=a->q;int k=band(q);
+    void prepare(const Label *a,const Label *b,int k){
+        groups.clear();
         tab.group[k]++;tab.terms[k]+=U(b-a)*(b-a);
         v.clear();
         for(;a!=b;++a){
@@ -316,7 +316,7 @@ struct Worker{
             U z=ONE/L;
             record(tab.diag[k][x.j],{z,z+1},x.w,1,1);
         }
-        I first=0;insist(v.size()<(1u<<31));
+        insist(v.size()<(1u<<31));
         if(v.size()>=I(cut)){
             sort(v.begin(),v.end(),[](const Row &x,const Row &y){return tie(x.a,x.b)<tie(y.a,y.b);});
             groups.clear();
@@ -328,6 +328,13 @@ struct Worker{
             temp.clear();temp.reserve(v.size());
             for(auto [pos,n]:groups)temp.insert(temp.end(),v.begin()+pos,v.begin()+pos+n);
             v.swap(temp);
+        }
+    }
+    void round(const Label *a,const Label *b){
+        int k=band(a->q);
+        prepare(a,b,k);
+        I first=0;
+        {
             for(auto g:groups){
                 if(g.n<I(cut))break;
                 heavy(first,first+g.n,k);first+=g.n;
@@ -386,6 +393,12 @@ int main(int argc,char **argv){
     cerr<<"wall "<<now()-start<<" peak KiB "<<r.ru_maxrss<<"\n";
 }
 #else
+#ifdef COMPACT
+#include "compact.hpp"
+#endif
+#ifdef SWEEP
+#include "sweep.hpp"
+#endif
 // Replay here: bash code/price.sh 32 0 3 3 22
 int main(int argc,char**argv){
     if(argc!=6&&argc!=8&&argc!=9)throw invalid_argument("blocks first_slice last_excluded threads slotbits [upper cut [prefix]]");
@@ -405,7 +418,13 @@ int main(int argc,char**argv){
     lower=10000000;upper=data.limit;
     if(argc>=8){upper=stoull(argv[6]);cut=stoi(argv[7]);insist(upper>lower&&upper<=data.limit&&cut>=1);}
     build();
+#ifdef SWEEP
+    vector<Sweep> wk(threads);
+#elif defined(COMPACT)
+    vector<Compact> wk(threads);
+#else
     vector<Worker> wk(threads);
+#endif
     vector<Label> rows;vector<I> ptr;
     U num=0,peak=0,rounds=0;
     constexpr I threshold=3800000;
@@ -438,10 +457,17 @@ int main(int argc,char**argv){
     flush();insist(upper<data.limit||num==count);
     Table out;
     size_t maxused=0;
-    for(auto& w:wk){out.merge(w.tab);maxused=max(maxused,w.mass.size());}
+    for(auto& w:wk){out.merge(w.tab);
+#if defined(COMPACT)||defined(SWEEP)
+        maxused=max(maxused,w.nodes.size());
+#else
+        maxused=max(maxused,w.mass.size());
+#endif
+    }
     out.print();
     rusage r{};getrusage(RUSAGE_SELF,&r);
     cerr<<"blocks "<<blocks<<" slices ["<<s<<","<<last<<") rounds "<<rounds<<" peak "<<peak
         <<" largest table "<<maxused<<" wall "<<now()-start<<" peak KiB "<<r.ru_maxrss<<"\n";
+    return 0;
 }
 #endif
