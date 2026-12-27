@@ -2055,3 +2055,21 @@ Inputs still missing for the target: 真底数下的同向重数和剩余总和�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 在正向判据中按完整 top 幂和真实的同阶重数计费，分出不能由现有 GRH 计数消去的窄区间。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-124
+Lane / sub-task / target: A / 完整 top 幂与实际阶计数 / N-COND
+Headline (one sentence): 在原范数预算内，按完整 top 幂扩张 (463)、(473) 并加入 (528)，得到非零型全部 C 的 (536) 范围。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 在原 (336) 中可把 (463)、(473) 右边的 q 换成 (527) 的 $\widehat Q$，另可删 $B\ge128$ 且逐组满足 (528) 者，两笔范数仍小于 $.000048,.0000011$。非零型 $\lg D\ge512$ 时，$Q\ge D^{.963238}$ 对全部阶比足够，$k=1$ 时 $Q\ge D^{.880693}$ 即可。对每个 $\epsilon>0$，在 TOPPOWER §4 的 $L_\epsilon$ 后两指数可换成 $16/19+\epsilon,2/3+\epsilon$，排除 $a=2$ 时全体阶比的指数可取 $5/6+\epsilon$。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 原 (12)、schedule C、同一全体历史、$p>2^{39}$ 惰性、$D=[h,g]>300001,\ n=(h,g), k=D/n,\ h=\operatorname{ord}_p9,\ g=\operatorname{ord}_p25,\ q=P^+(D),\ a=v_q(D),\ Q=q^a,\ r=D/Q,\ B=\lfloor\lg D\rfloor$。$t,\alpha_t,\Lambda_t,G$ 按 KERNELPRICE §1，(473) 连同原来的 $B\ge128$ 按整组检查。(528) 要求 $2^{44}B^3(a+1)^2q(\Lambda_t/\alpha_t)r^t A_{D,t}^2\le\widehat Q Q$，$A_{D,t}$ 为该组每颗所选类型中最大 $\sqrt G$ 的和。$\widehat Q=q+(257/(128\kappa_q)-q/(q-1))Q/(a(a+1))$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–6、10，P-NTAIL-360，P-GRH-03、42–43、85、96、100、115、120、123。
+Proof location (section numbers of this report): TOPPOWER.md §§1–5。
+Most fragile step: (529) 在同一轮先按所有幂次做带权 Cauchy，(534) 对固定 D,U 的所有窗只算一次人数。分半针对 A 而非平方。
+Numerical checks done (what, code location, result): code/toppower.py 核 6012 个幂次前缀、13321 对阶、21730 颗小惰性素数及 P-GRH-115 的 3242249 行，后者中高幂 2171 行。两笔范数至多 $.000047973340121$ 和 $.000001096261885$。
+What this does NOT show: 零型不享受 (536) 的无 C 上限结论。P-GRH-123 的方法限制可同时容纳本改进。
+Inputs still missing for the target: 全部真素数余项在 (336) 的合计费用。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 把真底数可提供的方向及同阶重数信息直接同 (528) 比较，尤其检查 $a=1$ 的大素指标。
+=== END CARD ===
