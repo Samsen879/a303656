@@ -88,3 +88,5 @@ G4 的完整目标 `lake --wfail build` 为 18959 jobs。可在 `import A303656l
 G5a、G5b 的有界参数与筛法均无额外依赖。默认目标 18975 jobs。模 4 的六个素数和实际筛选的五个下标由 [SieveExample](A303656lean/SieveExample.lean) 在内核中检查。使用的是锁定的 Mathlib 的 Möbius 反演、有限和、因子分解等引理。
 
 G5c 用 `python3 -I -B code/sieve_sample.py --check` 核对 [筛权、等差数列与弱计数界](code/sieve-output.md)。Python 标准库，p≤10⁶。默认目标 18981 jobs。Lean 的具体小例子 [OrderExample.lean](A303656lean/OrderExample.lean) 在 x=17 时枚举完整集合，涵盖两段和高次幂截断。
+
+G5d 的 [MathlibSmoke](MathlibSmoke.lean) 在原检查后增加 13 个类型约束，包含三个完整终定理的签名。运行 `lake --wfail build` 时，Lean 必须在同时导入完整 Mathlib 和项目根的环境中接受这些类型。F1–F7 的独立导入检查另排除六个新增的解析命题定义，原入口、原检查和全部 407 项旧审计记录保留。

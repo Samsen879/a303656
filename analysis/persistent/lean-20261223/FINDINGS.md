@@ -65,3 +65,11 @@
 [BoxLimit](A303656lean/BoxLimit.lean) 另给出正文内矩形的主项极限、平方均值极限，以及完整 W 与内矩形之差的均方趋零。这里没有另证式 (11) 的无穷乘积表示、式 (21) 的定量速度，或 (Q.15) 的增长模数版本。它们均未成为条件。实际需要的 [Second、I3 和 V](A303656lean/WindowSecond.lean) 都只依赖 [Chamizo2022](A303656lean/Chamizo.lean)。
 
 在 [X=64 的核算](A303656lean/MomentExample.lean) 中，两个内平移 2、4 的相关性非零，等平移贡献仍高达 15。有限窗口下不能删去这一项；[tieMass_limit](A303656lean/ShiftTies.lean) 控制其极限。
+
+## 8. 对 A2 只需光滑阶计数的弱推论
+
+[修正稿第 7–29 行](../../triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L29) 的 (PS) 含 Dickman 因子和指定的二变量范围。[WeakBound](A303656lean/WeakPS.lean) 保留范围，只用到上界 A·256 x log y/(log x)²。由原估计到弱界的步骤、弱界到 A2 的步骤均已证明。完整 PS02 的其余内容未证，不能将一个弱上界的数值检验当成较强原命题的验证。
+
+对于引理 8 实际需要的弱计数，本轮 G5 在 [PowerLevels](A303656lean/PowerLevels.lean) 保留 ℓ≤√x 的低次幂。直接把每个 vℓ(d) 截到 K=⌊log_ℓ⌊√x⌋⌋ 后不乘常数会出错。例如 x=p=17、d=16 时 v₂(d)=4，而 K=2。用 ℓ^(2(K+1))>x 且 K≥1 后有 vℓ(d)≤3 min(vℓ(d),K)，另外单独处理 y>√x 的情形。见 [power17](A303656lean/OrderExample.lean)。这是对弱界实现的检查，原文未使用这项截断。
+
+[weak_count](A303656lean/OrderMoment.lean) 对实数 2≤y≤x 均成立，所以可以把它用于全部分段，直接得到 [PrimeTail 38400](A303656lean/UnconditionalA2.lean)。没有在修正范围外调用 PS02。B 是显式的统一上界，无最优性主张。此步骤不需要任何 10⁷ 的数值证书。

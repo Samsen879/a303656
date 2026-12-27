@@ -34,7 +34,7 @@ theorem far_high {n : ℕ} (hL : 1 ≤ log (↑(n+5:ℕ))) (s : Finset ℕ)
 
 def largeCharge (A : ℝ) := 768 * A + (3 + 3648 * exp 28)
 
-theorem large_tail {A x₀ : ℝ} {n : ℕ} (ha : 0 < A) (hps : PSBound A x₀)
+theorem large_tail_weak {A x₀ : ℝ} {n : ℕ} (ha : 0 < A) (hps : WeakBound A x₀)
     (hl : exp 10 ≤ log (↑(n+5:ℕ))) (hx : x₀ ≤ ↑(n+5:ℕ))
     (s : Finset ℕ) (hs : ∀ p ∈ s, goodPrime n p) :
     ∑ p ∈ s, 1/(p:ℝ) ≤ largeCharge A := by
@@ -43,7 +43,7 @@ theorem large_tail {A x₀ : ℝ} {n : ℕ} (ha : 0 < A) (hps : PSBound A x₀)
   have he : exp L = ↑(n+5:ℕ) := exp_log (by positivity)
   have hL : 1 ≤ L := (one_le_exp_iff.mpr (by norm_num : (0:ℝ) ≤ 10)).trans hl
   rw [largeCharge,← sum_filter_add_sum_filter_not _ (fun p : ℕ => log p ≤ 8*L*log L)]
-  refine add_le_add (ps_near ha hps hl he (hx.trans_eq he.symm) _ ?_) ?_
+  refine add_le_add (weak_near ha hps hl he (hx.trans_eq he.symm) _ ?_) ?_
   · exact fun p hp => ⟨hs p (mem_filter.mp hp).1,(mem_filter.mp hp).2⟩
   rw [← sum_filter_add_sum_filter_not _ (fun p => (axis p 5:ℝ) ≤ exp z)]
   apply add_le_add
@@ -61,13 +61,19 @@ theorem large_tail {A x₀ : ℝ} {n : ℕ} (ha : 0 < A) (hps : PSBound A x₀)
   obtain ⟨hu,hv⟩ := mem_filter.mp hp
   exact ⟨hs p (mem_filter.mp hu).1,lt_of_not_ge hv⟩
 
+theorem large_tail {A x₀ : ℝ} {n : ℕ} (ha : 0 < A) (hps : PSBound A x₀)
+    (hl : exp 10 ≤ log (↑(n+5:ℕ))) (hx : x₀ ≤ ↑(n+5:ℕ))
+    (s : Finset ℕ) (hs : ∀ p ∈ s, goodPrime n p) :
+    ∑ p ∈ s, 1/(p:ℝ) ≤ largeCharge A := by
+  exact large_tail_weak ha (weak_of_bound ha hps) hl hx s hs
+
 /-- Round a single auxiliary threshold upward. For smaller y the extra
 strip costs at most 1+log(Y) by the harmonic sum over all integers. -/
 def anchor (x₀ : ℝ) : ℕ := ⌈max x₀ (exp (exp 10))⌉₊
 
 def witnessB (A x₀ : ℝ) := 1 + log (↑(anchor x₀+5:ℕ)) + largeCharge A
 
-theorem primeTail_of_bound {A x₀ : ℝ} (ha : 0 < A) (hps : PSBound A x₀) :
+theorem primeTail_of_weak {A x₀ : ℝ} (ha : 0 < A) (hps : WeakBound A x₀) :
     PrimeTail (witnessB A x₀) := by
   intro n s hs
   let m := max n (anchor x₀)
@@ -79,7 +85,7 @@ theorem primeTail_of_bound {A x₀ : ℝ} (ha : 0 < A) (hps : PSBound A x₀) :
     ((le_max_right _ _).trans h₁)
   rw [witnessB,← sum_filter_add_sum_filter_not _ (· ≤ anchor x₀+5)]
   refine add_le_add (Romanoff.harmonic_upper (by push_cast; linarith) ?_)
-    (large_tail ha hps hl hx _ ?_)
+    (large_tail_weak ha hps hl hx _ ?_)
   · intro p hp
     obtain ⟨he,ht⟩ := mem_filter.mp hp
     exact ⟨(hs p he).1.pos,Nat.cast_le.mpr ht⟩
@@ -88,6 +94,18 @@ theorem primeTail_of_bound {A x₀ : ℝ} (ha : 0 < A) (hps : PSBound A x₀) :
   obtain ⟨hr,hg,hh⟩ := hs p he
   refine ⟨hr,by unfold m; omega,?_⟩
   exact hh.trans (Precision.primes_mono (le_max_left _ _))
+
+theorem primeTail_of_bound {A x₀ : ℝ} (ha : 0 < A) (hps : PSBound A x₀) :
+    PrimeTail (witnessB A x₀) := by
+  exact primeTail_of_weak ha (weak_of_bound ha hps)
+
+theorem primeTail_of_H_PS (h : H_PS) : ∃ B, PrimeTail B := by
+  obtain ⟨A,ha,x₀,hps⟩ := h
+  exact ⟨witnessB A x₀,primeTail_of_weak ha hps⟩
+
+theorem A2_of_H_PS (h : H_PS) : A2 := by
+  obtain ⟨_,hb⟩ := primeTail_of_H_PS h
+  exact A2_of_L8 hb
 
 theorem primeTail_of_PS02 (h : PS02) : ∃ B, PrimeTail B := by
   obtain ⟨A,ha,x₀,hps⟩ := h

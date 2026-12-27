@@ -19598,7 +19598,7 @@ PS 的实际 range 在整个 \(y\le x\le X_0\) 成立，因为
 
 ## F8 · `AC.Tail.ps_near`
 
-[`A303656lean/PSRange.lean` L141](A303656lean/PSRange.lean#L141)
+[`A303656lean/PSRange.lean` L172](A303656lean/PSRange.lean#L172)
 
 ```lean
 theorem ps_near {A x₀ L : ℝ} {n : ℕ} (ha : 0 < A) (hps : PSBound A x₀)
@@ -20210,7 +20210,7 @@ theorem far_high {n : ℕ} (hL : 1 ≤ log (↑(n+5:ℕ))) (s : Finset ℕ)
 
 ## F8 · `AC.Tail.primeTail_of_bound`
 
-[`A303656lean/LemmaEight.lean` L70](A303656lean/LemmaEight.lean#L70)
+[`A303656lean/LemmaEight.lean` L98](A303656lean/LemmaEight.lean#L98)
 
 ```lean
 theorem primeTail_of_bound {A x₀ : ℝ} (ha : 0 < A) (hps : PSBound A x₀) :
@@ -20295,7 +20295,7 @@ PS 的实际 range 在整个 \(y\le x\le X_0\) 成立，因为
 
 ## F8 · `AC.Tail.primeTail_of_PS02`
 
-[`A303656lean/LemmaEight.lean` L92](A303656lean/LemmaEight.lean#L92)
+[`A303656lean/LemmaEight.lean` L110](A303656lean/LemmaEight.lean#L110)
 
 ```lean
 theorem primeTail_of_PS02 (h : PS02) : ∃ B, PrimeTail B
@@ -20379,7 +20379,7 @@ PS 的实际 range 在整个 \(y\le x\le X_0\) 成立，因为
 
 ## F8 · `AC.Tail.A2_of_PS02`
 
-[`A303656lean/LemmaEight.lean` L96](A303656lean/LemmaEight.lean#L96)
+[`A303656lean/LemmaEight.lean` L114](A303656lean/LemmaEight.lean#L114)
 
 ```lean
 theorem A2_of_PS02 (h : PS02) : A2
@@ -20468,7 +20468,7 @@ Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确
 
 ## F8 · `AC.Tail.POS_iff_LP_of_PS02`
 
-[`A303656lean/LemmaEight.lean` L100](A303656lean/LemmaEight.lean#L100)
+[`A303656lean/LemmaEight.lean` L118](A303656lean/LemmaEight.lean#L118)
 
 ```lean
 theorem POS_iff_LP_of_PS02 (h : PS02) : POS ↔ LP
@@ -21744,7 +21744,7 @@ AC.Corr.E3 : AC.Corr.Chamizo2022 →
 1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
 ~~~~
 
-[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 与 [原文 PDF 第 8 页 L4–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。使用 Theorem 1.1 可代入的 θ=7/64，保留四个区间和 m^{−ε}。第二支的 39/128 乘以 64/89 得 39/178。若 m≤x，由此上界 x^{71/96} 控制前三支。最后取 ε=1/96 得 x^{3/4}。
+[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 与 [原文 PDF 第 8 页 L4–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。使用 Theorem 1.1 可代入的 θ=7/64，保留四个区间和 m^{−ε}。第二支的 39/128 乘以 64/89 得 39/178。若 m≤x，由此上界 x^{71/96} 控制前三支。最后取 ε=1/96 得 x^{3/4}。 书目见 [原文 PDF 第 62 页 L7–10（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=62)。
 
 <details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 7 页 L13–58 原文摘录</summary>
 
@@ -21814,6 +21814,17 @@ AC.Corr.E3 : AC.Corr.Chamizo2022 →
 13 | 第三支至多 x7/96+2/3 = x71/96 。因为 64/89 < 71/96，并且 mε ≤ xε ，结论成立。 第四支在本
 14 | 题的这一调用中不出现。我们不使用 Ramanujan–Petersson conjecture，也不需要 Corol‑
 15 | lary 1.5 的更小指数。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 62 页 L7–10 原文摘录</summary>
+
+~~~~text
+ 7 |  [1] F. Chamizo, The Additive Problem for the Number of Representations as a Sum of
+ 8 |      Two Squares, Mediterr. J. Math. 19 (2022), Article 44, 17 pp. Theorem 1.1, Lemma
+ 9 |      2.3, Section 2. https://doi.org/10.1007/s00009-021-01959-3. 使用 final journal ver‑
+10 |      sion；主证明只用 Theorem 1.1 的 stated uniform estimate。
 ~~~~
 
 </details>
@@ -26921,6 +26932,1376 @@ Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确
 
 实例见 `AC.Small.ps17`、`AC.Small.log17`、`AC.Small.cut17`。
 
+## F8 · `AC.Tail.weak_of_bound`
+
+[`A303656lean/WeakPS.lean` L27](A303656lean/WeakPS.lean#L27)
+
+```lean
+theorem weak_of_bound {A x₀ : ℝ} (ha : 0 < A) (h : PSBound A x₀) :
+    WeakBound A x₀
+```
+
+```text
+@AC.Tail.weak_of_bound : ∀ {A x₀ : ℝ}, 0 < A → AC.Tail.PSBound A x₀ → AC.Tail.WeakBound A x₀
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L27)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+~~~~
+
+[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。在修正范围内保持 A 和 x₀，使用已证 psMain_upper。ρ 的二次衰减来自延迟方程，π(x)≤8x/log x 来自 Mathlib 的 Chebyshev 界。推出 H_PS 无额外输入。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L56–66 原文摘录</summary>
+
+~~~~text
+56 | PROVED. 引理 8：smooth‑order primes 的 harmonic tail 一致有界
+57 |
+58 | 对固定 b ≥ 2，存在 Kb < ∞，使所有 y ≥ 2 满足
+59 |                                                           X           1
+60 |                                         Mb (y) :=                       ≤ Kb .                                      (9)
+61 |                                                                       p
+62 |                                                         p>y, p-b
+63 |                                                      P + (ordp b)≤y
+64 |
+65 |
+66 | 约定 P + (1) = 1。
+~~~~
+
+</details>
+
+实例见 `AC.Small.ps_seven`、`AC.Small.weak_instance`。
+
+## F8 · `AC.Tail.H_PS_of_PS02`
+
+[`A303656lean/WeakPS.lean` L33](A303656lean/WeakPS.lean#L33)
+
+```lean
+theorem H_PS_of_PS02 (h : PS02) : H_PS
+```
+
+```text
+AC.Tail.H_PS_of_PS02 : AC.Tail.PS02 → AC.Tail.H_PS
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L27)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+~~~~
+
+[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。在修正范围内保持 A 和 x₀，使用已证 psMain_upper。ρ 的二次衰减来自延迟方程，π(x)≤8x/log x 来自 Mathlib 的 Chebyshev 界。推出 H_PS 无额外输入。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L56–66 原文摘录</summary>
+
+~~~~text
+56 | PROVED. 引理 8：smooth‑order primes 的 harmonic tail 一致有界
+57 |
+58 | 对固定 b ≥ 2，存在 Kb < ∞，使所有 y ≥ 2 满足
+59 |                                                           X           1
+60 |                                         Mb (y) :=                       ≤ Kb .                                      (9)
+61 |                                                                       p
+62 |                                                         p>y, p-b
+63 |                                                      P + (ordp b)≤y
+64 |
+65 |
+66 | 约定 P + (1) = 1。
+~~~~
+
+</details>
+
+实例见 `AC.Small.ps_seven`、`AC.Small.weak_instance`。
+
+## F8 · `AC.Tail.weak_near`
+
+[`A303656lean/PSRange.lean` L157](A303656lean/PSRange.lean#L157)
+
+```lean
+theorem weak_near {A x₀ L : ℝ} {n : ℕ} (ha : 0 < A) (hps : WeakBound A x₀)
+    (hL : exp 10 ≤ L) (hn : exp L = ↑(n+5:ℕ)) (hx : x₀ ≤ exp L)
+    (s : Finset ℕ) (hs : ∀ p ∈ s, goodPrime n p ∧ log p ≤ 8*L*log L) :
+    ∑ p ∈ s, 1/(p:ℝ) ≤ 768 * A
+```
+
+```text
+@AC.Tail.weak_near : ∀ {A x₀ L : ℝ} {n : ℕ},
+  0 < A →
+    AC.Tail.WeakBound A x₀ →
+      Real.exp 10 ≤ L →
+        Real.exp L = ↑(n + 5) →
+          x₀ ≤ Real.exp L →
+            ∀ (s : Finset ℕ),
+              (∀ p ∈ s, AC.Tail.goodPrime n p ∧ Real.log ↑p ≤ 8 * L * Real.log L) → ∑ p ∈ s, 1 / ↑p ≤ 768 * A
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L102–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L102-L126)
+
+~~~~text
+### 3.2 PS 的实际合法截断
+
+对充分大的 \(y\)，令 \(L=\log y\) 和
+
+\[
+ X_0=y^{8\log\log y}=\exp(8L\log L).
+\]
+
+PS 的实际 range 在整个 \(y\le x\le X_0\) 成立，因为
+
+\[
+ \log X_0\log\log X_0
+ =8L\log L\cdot\log(8L\log L)=o(L^2).
+\]
+
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L154–163](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L154-L163)
+
+~~~~text
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+
+\[
+ \sum_{\substack{t>\sqrt{X_0}\\P^+(t)\le y}}\frac{\log(2t)}t
+ \le X_0^{-\varepsilon/2}
+ \sum_{P^+(t)\le y}\frac{\log(2t)}{t^\sigma}
+ \ll L^{-4}L^2=L^{-2}.
+\]
+
+这证明 (H) 对大 \(y\) 一致成立。Bounded \(y\) 只有有限多个 smooth-prime sets；各自有限 Euler product 在 \(s=1\) 的值和 derivative 均有限，再用 (E) 即可统一吸收。没有把 finite-range PS estimate 直接延伸至全部 \(p\)。
+~~~~
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。将 (PS) 用到的一步单独抽出。只在修正范围内假设 WeakBound，保留 G1 的合法截断、Rankin 远端及小参数锚点。原有 PS02 版本由 weak_of_bound 得到，陈述不变。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L14–32 原文摘录</summary>
+
+~~~~text
+14 | 第二步：文献范围内的区间。 对充分大的 y，取
+15 |                                    X0 = y 8 log log y .
+16 |  p                                 p
+17 | 有 log X0 log log X0 = o(log y)。 函数 log t log log t 最终单调，故 (7) 对所有 y ≤ t ≤ X0 同
+18 | 时成立。由 (8)、 π(t)
+19 |  t/ log t 与 partial summation，
+20 |                           X              Z X0
+21 |                                 1               ϱ(log t/(2 log y))
+22 |
+23 | b 1 +                           dt
+24 |                                 p         y             t log y
+25 |                          y<p≤X0
+26 |                       P + (ordp b)≤y
+27 |                                                           Z ∞             !
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.weak_instance`、`AC.Small.band7`、`AC.Small.far257`、`AC.Small.support120`。
+
+## F8 · `AC.Tail.primeTail_of_weak`
+
+[`A303656lean/LemmaEight.lean` L76](A303656lean/LemmaEight.lean#L76)
+
+```lean
+theorem primeTail_of_weak {A x₀ : ℝ} (ha : 0 < A) (hps : WeakBound A x₀) :
+    PrimeTail (witnessB A x₀)
+```
+
+```text
+@AC.Tail.primeTail_of_weak : ∀ {A x₀ : ℝ}, 0 < A → AC.Tail.WeakBound A x₀ → AC.Tail.PrimeTail (AC.Tail.witnessB A x₀)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L102–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L102-L126)
+
+~~~~text
+### 3.2 PS 的实际合法截断
+
+对充分大的 \(y\)，令 \(L=\log y\) 和
+
+\[
+ X_0=y^{8\log\log y}=\exp(8L\log L).
+\]
+
+PS 的实际 range 在整个 \(y\le x\le X_0\) 成立，因为
+
+\[
+ \log X_0\log\log X_0
+ =8L\log L\cdot\log(8L\log L)=o(L^2).
+\]
+
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L154–163](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L154-L163)
+
+~~~~text
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+
+\[
+ \sum_{\substack{t>\sqrt{X_0}\\P^+(t)\le y}}\frac{\log(2t)}t
+ \le X_0^{-\varepsilon/2}
+ \sum_{P^+(t)\le y}\frac{\log(2t)}{t^\sigma}
+ \ll L^{-4}L^2=L^{-2}.
+\]
+
+这证明 (H) 对大 \(y\) 一致成立。Bounded \(y\) 只有有限多个 smooth-prime sets；各自有限 Euler product 在 \(s=1\) 的值和 derivative 均有限，再用 (E) 即可统一吸收。没有把 finite-range PS estimate 直接延伸至全部 \(p\)。
+~~~~
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。将 (PS) 用到的一步单独抽出。只在修正范围内假设 WeakBound，保留 G1 的合法截断、Rankin 远端及小参数锚点。原有 PS02 版本由 weak_of_bound 得到，陈述不变。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L14–32 原文摘录</summary>
+
+~~~~text
+14 | 第二步：文献范围内的区间。 对充分大的 y，取
+15 |                                    X0 = y 8 log log y .
+16 |  p                                 p
+17 | 有 log X0 log log X0 = o(log y)。 函数 log t log log t 最终单调，故 (7) 对所有 y ≤ t ≤ X0 同
+18 | 时成立。由 (8)、 π(t)
+19 |  t/ log t 与 partial summation，
+20 |                           X              Z X0
+21 |                                 1               ϱ(log t/(2 log y))
+22 |
+23 | b 1 +                           dt
+24 |                                 p         y             t log y
+25 |                          y<p≤X0
+26 |                       P + (ordp b)≤y
+27 |                                                           Z ∞             !
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.weak_instance`、`AC.Small.band7`、`AC.Small.far257`、`AC.Small.support120`。
+
+## F8 · `AC.Tail.primeTail_of_H_PS`
+
+[`A303656lean/LemmaEight.lean` L102](A303656lean/LemmaEight.lean#L102)
+
+```lean
+theorem primeTail_of_H_PS (h : H_PS) : ∃ B, PrimeTail B
+```
+
+```text
+AC.Tail.primeTail_of_H_PS : AC.Tail.H_PS → ∃ B, AC.Tail.PrimeTail B
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L102–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L102-L126)
+
+~~~~text
+### 3.2 PS 的实际合法截断
+
+对充分大的 \(y\)，令 \(L=\log y\) 和
+
+\[
+ X_0=y^{8\log\log y}=\exp(8L\log L).
+\]
+
+PS 的实际 range 在整个 \(y\le x\le X_0\) 成立，因为
+
+\[
+ \log X_0\log\log X_0
+ =8L\log L\cdot\log(8L\log L)=o(L^2).
+\]
+
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L154–163](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L154-L163)
+
+~~~~text
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+
+\[
+ \sum_{\substack{t>\sqrt{X_0}\\P^+(t)\le y}}\frac{\log(2t)}t
+ \le X_0^{-\varepsilon/2}
+ \sum_{P^+(t)\le y}\frac{\log(2t)}{t^\sigma}
+ \ll L^{-4}L^2=L^{-2}.
+\]
+
+这证明 (H) 对大 \(y\) 一致成立。Bounded \(y\) 只有有限多个 smooth-prime sets；各自有限 Euler product 在 \(s=1\) 的值和 derivative 均有限，再用 (E) 即可统一吸收。没有把 finite-range PS estimate 直接延伸至全部 \(p\)。
+~~~~
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。将 (PS) 用到的一步单独抽出。只在修正范围内假设 WeakBound，保留 G1 的合法截断、Rankin 远端及小参数锚点。原有 PS02 版本由 weak_of_bound 得到，陈述不变。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L14–32 原文摘录</summary>
+
+~~~~text
+14 | 第二步：文献范围内的区间。 对充分大的 y，取
+15 |                                    X0 = y 8 log log y .
+16 |  p                                 p
+17 | 有 log X0 log log X0 = o(log y)。 函数 log t log log t 最终单调，故 (7) 对所有 y ≤ t ≤ X0 同
+18 | 时成立。由 (8)、 π(t)
+19 |  t/ log t 与 partial summation，
+20 |                           X              Z X0
+21 |                                 1               ϱ(log t/(2 log y))
+22 |
+23 | b 1 +                           dt
+24 |                                 p         y             t log y
+25 |                          y<p≤X0
+26 |                       P + (ordp b)≤y
+27 |                                                           Z ∞             !
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.weak_instance`、`AC.Small.band7`、`AC.Small.far257`、`AC.Small.support120`。
+
+## F8 · `AC.Tail.A2_of_H_PS`
+
+[`A303656lean/LemmaEight.lean` L106](A303656lean/LemmaEight.lean#L106)
+
+```lean
+theorem A2_of_H_PS (h : H_PS) : A2
+```
+
+```text
+AC.Tail.A2_of_H_PS : AC.Tail.H_PS → AC.Limit.A2
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L102–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L102-L126)
+
+~~~~text
+### 3.2 PS 的实际合法截断
+
+对充分大的 \(y\)，令 \(L=\log y\) 和
+
+\[
+ X_0=y^{8\log\log y}=\exp(8L\log L).
+\]
+
+PS 的实际 range 在整个 \(y\le x\le X_0\) 成立，因为
+
+\[
+ \log X_0\log\log X_0
+ =8L\log L\cdot\log(8L\log L)=o(L^2).
+\]
+
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L154–163](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L154-L163)
+
+~~~~text
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+
+\[
+ \sum_{\substack{t>\sqrt{X_0}\\P^+(t)\le y}}\frac{\log(2t)}t
+ \le X_0^{-\varepsilon/2}
+ \sum_{P^+(t)\le y}\frac{\log(2t)}{t^\sigma}
+ \ll L^{-4}L^2=L^{-2}.
+\]
+
+这证明 (H) 对大 \(y\) 一致成立。Bounded \(y\) 只有有限多个 smooth-prime sets；各自有限 Euler product 在 \(s=1\) 的值和 derivative 均有限，再用 (E) 即可统一吸收。没有把 finite-range PS estimate 直接延伸至全部 \(p\)。
+~~~~
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。将 (PS) 用到的一步单独抽出。只在修正范围内假设 WeakBound，保留 G1 的合法截断、Rankin 远端及小参数锚点。原有 PS02 版本由 weak_of_bound 得到，陈述不变。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L14–32 原文摘录</summary>
+
+~~~~text
+14 | 第二步：文献范围内的区间。 对充分大的 y，取
+15 |                                    X0 = y 8 log log y .
+16 |  p                                 p
+17 | 有 log X0 log log X0 = o(log y)。 函数 log t log log t 最终单调，故 (7) 对所有 y ≤ t ≤ X0 同
+18 | 时成立。由 (8)、 π(t)
+19 |  t/ log t 与 partial summation，
+20 |                           X              Z X0
+21 |                                 1               ϱ(log t/(2 log y))
+22 |
+23 | b 1 +                           dt
+24 |                                 p         y             t log y
+25 |                          y<p≤X0
+26 |                       P + (ordp b)≤y
+27 |                                                           Z ∞             !
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.weak_instance`、`AC.Small.band7`、`AC.Small.far257`、`AC.Small.support120`。
+
+## F8 · `AC.Tail.weak_bound`
+
+[`A303656lean/UnconditionalA2.lean` L21](A303656lean/UnconditionalA2.lean#L21)
+
+```lean
+theorem weak_bound : WeakBound 50 2
+```
+
+```text
+AC.Tail.weak_bound : AC.Tail.WeakBound 50 2
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L29)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+已证的全参数弱界给出 A=50、x₀=2。它只证明 H_PS。当 u 不受限时，这个上界没有给出完整 (PS) 的 Dickman 衰减。
+
+实例见 `AC.Small.weak_instance`、`AC.Small.log17`。
+
+## F8 · `AC.Tail.H_PS_proved`
+
+[`A303656lean/UnconditionalA2.lean` L25](A303656lean/UnconditionalA2.lean#L25)
+
+```lean
+theorem H_PS_proved : H_PS
+```
+
+```text
+AC.Tail.H_PS_proved : AC.Tail.H_PS
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L29)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+已证的全参数弱界给出 A=50、x₀=2。它只证明 H_PS。当 u 不受限时，这个上界没有给出完整 (PS) 的 Dickman 衰减。
+
+实例见 `AC.Small.weak_instance`、`AC.Small.log17`。
+
+## F8 · `AC.Tail.all_bands`
+
+[`A303656lean/UnconditionalA2.lean` L28](A303656lean/UnconditionalA2.lean#L28)
+
+```lean
+theorem all_bands {L : ℝ} {n k : ℕ} (hl : 0 < L) (hn : exp L = ↑(n+5:ℕ))
+    (s : Finset ℕ) (hs : ∀ p ∈ s, goodPrime n p ∧ shell L p = k) :
+    ∑ p ∈ s, 1/(p:ℝ) ≤ 38400 * gap L k
+```
+
+```text
+@AC.Tail.all_bands : ∀ {L : ℝ} {n k : ℕ},
+  0 < L →
+    Real.exp L = ↑(n + 5) →
+      ∀ (s : Finset ℕ),
+        (∀ p ∈ s, AC.Tail.goodPrime n p ∧ AC.Tail.shell L p = k) → ∑ p ∈ s, 1 / ↑p ≤ 38400 * AC.Tail.gap L k
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L119–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L119-L126)
+
+~~~~text
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。在 G5 独立证明的全参数界下，无须 X₀ 截断。对 y=n+5、L=log y，按 k=⌊log p−L⌋ 分组，每组至多 38400·(L/(L+k)−L/(L+k+1))。有限和望远镜给出原版 PrimeTail 38400。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L56–66 原文摘录</summary>
+
+~~~~text
+56 | PROVED. 引理 8：smooth‑order primes 的 harmonic tail 一致有界
+57 |
+58 | 对固定 b ≥ 2，存在 Kb < ∞，使所有 y ≥ 2 满足
+59 |                                                           X           1
+60 |                                         Mb (y) :=                       ≤ Kb .                                      (9)
+61 |                                                                       p
+62 |                                                         p>y, p-b
+63 |                                                      P + (ordp b)≤y
+64 |
+65 |
+66 | 约定 P + (1) = 1。
+~~~~
+
+</details>
+
+实例见 `AC.Small.checked_tail`、`AC.Small.cut17`。
+
+## F8 · `AC.Tail.primeTail`
+
+[`A303656lean/UnconditionalA2.lean` L38](A303656lean/UnconditionalA2.lean#L38)
+
+```lean
+theorem primeTail : PrimeTail 38400
+```
+
+```text
+AC.Tail.primeTail : AC.Tail.PrimeTail 38400
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L119–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L119-L126)
+
+~~~~text
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。在 G5 独立证明的全参数界下，无须 X₀ 截断。对 y=n+5、L=log y，按 k=⌊log p−L⌋ 分组，每组至多 38400·(L/(L+k)−L/(L+k+1))。有限和望远镜给出原版 PrimeTail 38400。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L56–66 原文摘录</summary>
+
+~~~~text
+56 | PROVED. 引理 8：smooth‑order primes 的 harmonic tail 一致有界
+57 |
+58 | 对固定 b ≥ 2，存在 Kb < ∞，使所有 y ≥ 2 满足
+59 |                                                           X           1
+60 |                                         Mb (y) :=                       ≤ Kb .                                      (9)
+61 |                                                                       p
+62 |                                                         p>y, p-b
+63 |                                                      P + (ordp b)≤y
+64 |
+65 |
+66 | 约定 P + (1) = 1。
+~~~~
+
+</details>
+
+实例见 `AC.Small.checked_tail`、`AC.Small.cut17`。
+
+## F8 · `AC.Tail.A2_unconditional`
+
+[`A303656lean/UnconditionalA2.lean` L51](A303656lean/UnconditionalA2.lean#L51)
+
+```lean
+theorem A2_unconditional : A2
+```
+
+```text
+AC.Tail.A2_unconditional : AC.Limit.A2
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[原文 PDF 第 12 页 L36–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12) 和 [原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。沿原 T9 至 A2 的命题，不改收敛代表、零集或 Haar 测度。去掉光滑阶输入后得到无条件 A2、POS↔LP 和支撑集上两个方向的绝对连续性。没有断言 POS 或 LP。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L36–49 原文摘录</summary>
+
+~~~~text
+36 | PROVED. 定理 12：没有 finite‑prime 层看不见的正测零集
+37 |
+38 |                                          [
+39 |                        {F = 0} =             {F≤P = 0}        mod H‑null.                  (19)
+40 |                                      P ≥5
+41 |
+42 |                            T
+43 | 证明。 置 A = {F > 0}、B =          P ≥5 {F≤P > 0}。 非负性给 A ⊂ B modulo null sets。定理 11
+44 | 给
+45 |                                EH [1A | FP ] ≥ C0−1 1{F≤P >0} .
+46 | 这里只需整数 P ≥ 5，所以所有 exceptional null sets 的并仍为 null。 FP 增大生成 G 的全部
+47 | Borel sigma‑field，Lévy upward theorem 给 EH [1A | FP ] → 1A a.e.。 在 B 上，左侧每一步
+48 | 至少为 C0−1 ，故其极限不可能为 0。 所以 B ⊂ A modulo null，得证。 此处常数独立于 P 是关
+49 | 键；只有每个固定 P 的有限界并不够。                                                        □
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L31–42 原文摘录</summary>
+
+~~~~text
+31 | PROVED. 主定理 A 的完成
+32 |
+33 | 对 P = {p : p ≤ P }，命题 13 把定理 12 的每个零集变成 finite quotient zero‑cylinders。反
+34 | 向，若 Fq (a) = 0，取 P 含 q 的所有 prime factors，则 非负 continuous function F≤P 在该
+35 | cylinder 上的积分为 0，故在其中处处为 0。 因此
+36 |                       [             [
+37 |                          {F≤P = 0} = {Fq (x mod q) = 0}.
+38 |                            P               q
+39 |
+40 | 每个右侧 cylinder 是 open 且 ρ‑null，所以在 supp ρ 之外。 反过来，support 外的点有一个
+41 | ρ‑null finite cylinder 邻域，故属于右侧。 配合 (19) 得 (1)。 最后，G \ K open；非空 open set
+42 | 的 Haar measure 严格正， 所以 H(G \ K) = 0 当且仅当 K = G，得到 (2)。                 □
+~~~~
+
+</details>
+
+实例见 `AC.Small.support120`、`AC.Small.weak_instance`、`AC.Small.checked_tail`。
+
+## F8 · `AC.Tail.POS_iff_LP_unconditional`
+
+[`A303656lean/UnconditionalA2.lean` L54](A303656lean/UnconditionalA2.lean#L54)
+
+```lean
+theorem POS_iff_LP_unconditional : POS ↔ LP
+```
+
+```text
+AC.Tail.POS_iff_LP_unconditional : AC.Limit.POS ↔ AC.Local.LP
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[原文 PDF 第 12 页 L36–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12) 和 [原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。沿原 T9 至 A2 的命题，不改收敛代表、零集或 Haar 测度。去掉光滑阶输入后得到无条件 A2、POS↔LP 和支撑集上两个方向的绝对连续性。没有断言 POS 或 LP。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L36–49 原文摘录</summary>
+
+~~~~text
+36 | PROVED. 定理 12：没有 finite‑prime 层看不见的正测零集
+37 |
+38 |                                          [
+39 |                        {F = 0} =             {F≤P = 0}        mod H‑null.                  (19)
+40 |                                      P ≥5
+41 |
+42 |                            T
+43 | 证明。 置 A = {F > 0}、B =          P ≥5 {F≤P > 0}。 非负性给 A ⊂ B modulo null sets。定理 11
+44 | 给
+45 |                                EH [1A | FP ] ≥ C0−1 1{F≤P >0} .
+46 | 这里只需整数 P ≥ 5，所以所有 exceptional null sets 的并仍为 null。 FP 增大生成 G 的全部
+47 | Borel sigma‑field，Lévy upward theorem 给 EH [1A | FP ] → 1A a.e.。 在 B 上，左侧每一步
+48 | 至少为 C0−1 ，故其极限不可能为 0。 所以 B ⊂ A modulo null，得证。 此处常数独立于 P 是关
+49 | 键；只有每个固定 P 的有限界并不够。                                                        □
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L31–42 原文摘录</summary>
+
+~~~~text
+31 | PROVED. 主定理 A 的完成
+32 |
+33 | 对 P = {p : p ≤ P }，命题 13 把定理 12 的每个零集变成 finite quotient zero‑cylinders。反
+34 | 向，若 Fq (a) = 0，取 P 含 q 的所有 prime factors，则 非负 continuous function F≤P 在该
+35 | cylinder 上的积分为 0，故在其中处处为 0。 因此
+36 |                       [             [
+37 |                          {F≤P = 0} = {Fq (x mod q) = 0}.
+38 |                            P               q
+39 |
+40 | 每个右侧 cylinder 是 open 且 ρ‑null，所以在 supp ρ 之外。 反过来，support 外的点有一个
+41 | ρ‑null finite cylinder 邻域，故属于右侧。 配合 (19) 得 (1)。 最后，G \ K open；非空 open set
+42 | 的 Haar measure 严格正， 所以 H(G \ K) = 0 当且仅当 K = G，得到 (2)。                 □
+~~~~
+
+</details>
+
+实例见 `AC.Small.support120`、`AC.Small.weak_instance`、`AC.Small.checked_tail`。
+
+## F8 · `AC.Tail.support_equiv`
+
+[`A303656lean/UnconditionalA2.lean` L59](A303656lean/UnconditionalA2.lean#L59)
+
+```lean
+theorem support_equiv : H.restrict K ≪ rho ∧ rho ≪ H.restrict K
+```
+
+```text
+AC.Tail.support_equiv : (AC.Limit.H.restrict AC.Limit.K).AbsolutelyContinuous AC.Limit.rho ∧
+  AC.Limit.rho.AbsolutelyContinuous (AC.Limit.H.restrict AC.Limit.K)
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[原文 PDF 第 12 页 L36–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12) 和 [原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。沿原 T9 至 A2 的命题，不改收敛代表、零集或 Haar 测度。去掉光滑阶输入后得到无条件 A2、POS↔LP 和支撑集上两个方向的绝对连续性。没有断言 POS 或 LP。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L36–49 原文摘录</summary>
+
+~~~~text
+36 | PROVED. 定理 12：没有 finite‑prime 层看不见的正测零集
+37 |
+38 |                                          [
+39 |                        {F = 0} =             {F≤P = 0}        mod H‑null.                  (19)
+40 |                                      P ≥5
+41 |
+42 |                            T
+43 | 证明。 置 A = {F > 0}、B =          P ≥5 {F≤P > 0}。 非负性给 A ⊂ B modulo null sets。定理 11
+44 | 给
+45 |                                EH [1A | FP ] ≥ C0−1 1{F≤P >0} .
+46 | 这里只需整数 P ≥ 5，所以所有 exceptional null sets 的并仍为 null。 FP 增大生成 G 的全部
+47 | Borel sigma‑field，Lévy upward theorem 给 EH [1A | FP ] → 1A a.e.。 在 B 上，左侧每一步
+48 | 至少为 C0−1 ，故其极限不可能为 0。 所以 B ⊂ A modulo null，得证。 此处常数独立于 P 是关
+49 | 键；只有每个固定 P 的有限界并不够。                                                        □
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L31–42 原文摘录</summary>
+
+~~~~text
+31 | PROVED. 主定理 A 的完成
+32 |
+33 | 对 P = {p : p ≤ P }，命题 13 把定理 12 的每个零集变成 finite quotient zero‑cylinders。反
+34 | 向，若 Fq (a) = 0，取 P 含 q 的所有 prime factors，则 非负 continuous function F≤P 在该
+35 | cylinder 上的积分为 0，故在其中处处为 0。 因此
+36 |                       [             [
+37 |                          {F≤P = 0} = {Fq (x mod q) = 0}.
+38 |                            P               q
+39 |
+40 | 每个右侧 cylinder 是 open 且 ρ‑null，所以在 supp ρ 之外。 反过来，support 外的点有一个
+41 | ρ‑null finite cylinder 邻域，故属于右侧。 配合 (19) 得 (1)。 最后，G \ K open；非空 open set
+42 | 的 Haar measure 严格正， 所以 H(G \ K) = 0 当且仅当 K = G，得到 (2)。                 □
+~~~~
+
+</details>
+
+实例见 `AC.Small.support120`、`AC.Small.weak_instance`、`AC.Small.checked_tail`。
+
+## F8 · `AC.density_zero_of_uniform`
+
+[`A303656lean/AlmostAll.lean` L14](A303656lean/AlmostAll.lean#L14)
+
+```lean
+theorem density_zero_of_uniform {A : ℝ} (ha : 0 < A) (hu : Corr.uniform A)
+    (hl : Local.LP) : Limit.DensityZero
+```
+
+```text
+@AC.density_zero_of_uniform : ∀ {A : ℝ}, 0 < A → AC.Corr.uniform A → AC.Local.LP → AC.Limit.DensityZero
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 和 [原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。第一式可直接用 1≤m≤x 的 x^(3/4) 误差，第二式由 Chamizo2022 导出这个界。只另需 Local.LP，不再使用 PS02。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 7 页 L13–58 原文摘录</summary>
+
+~~~~text
+13 | 2.1   Chamizo 原文：main term 与全部四个 ranges
+14 |
+15 | E1：已发表的 uniform correlation theorem. [PROVED]
+16 | 沿用 Chamizo 的 notation，令 m ∈ Z>0 、2k k m，
+17 |                                  X
+18 |                        S(x, m) =      r2 (t)r2 (t + m),
+19 |                                             0≤t≤x
+20 |
+21 | 并令                                                               \x10m\x11 x
+22 |                           E(x, m) = S(x, m) − 8 2k+1 − 3 σ                    .
+23 |                                                                      2k   m
+24 | 论文将 Hecke eigenvalue exponent 定义为
+25 |
+26 |                                θ = inf{t ≥ 0 : |λj (m)| = O(mt )},
+27 |
+28 | 其中 λj (m) 采用该文的 Maass–Hecke normalization。 其 Theorem 1.1 给出的四段 estimate
+29 | 是：对每个 ε > 0，
+30 |                           
+31 |                           
+32 |                            x2/3 ,          m3/2+3θ ≤ x,
+33 |                           
+34 |                           
+35 |                           
+36 |                           
+37 |                           m(1+2θ)/4 x1/2 , m3/2−θ ≤ x < m3/2+3θ ,
+38 |               −ε
+39 |              m E(x, m)
+40 | ε                                           (E1)
+41 |                           
+42 |                              2θ/3 x2/3 ,     ≤       3/2−θ ,
+43 |                           
+44 |                            m               m   x < m
+45 |                           
+46 |                           
+47 |                            (1+2θ)/3 1/3
+48 |                             m          x , x < m.
+49 |
+50 | 这里的 implied constant 不依赖于变动的 x, m。 本报告只在 x ≥ 1、事实上 x \x10 X → ∞
+51 | 时调用它。 论文 Lemma 2.3 给出 unconditional θ ≤ 7/64，且 Theorem 1.1 之后说明可
+52 | 用这个 admissible upper exponent 代入。[1] 这里严格沿用 (1.3)、Lemma 2.3 的 spectral
+53 | convention； 7/64 bound 不把 spectral expansion 中另列的 constant eigenfunction 包含
+54 |                                      √
+55 | 进去，后者的 eigenvalue 为 λ0 (m) = σ(m)/ m。本报告无需重新证明 spectral expansion。
+56 | 原文 §2 把 S(x, m) 与满足 c2 + d2 ≤ x 的 quadruple count 对应，因而包含原点的 convention
+57 | 如上。若选择从 t = 1 开始定义 S，须减去 r2 (m)；本报告随后使用的两端 difference 会将该项
+58 | 恰好抵消。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L53–58 原文摘录</summary>
+
+~~~~text
+53 | I3：R1‑c 的结论. [CONDITIONAL (POS)]
+54 | 若 H(F = 0) = 0，则
+55 |                                  #{n ∈ [X, 2X] : R(n) = 0} = o(X).
+56 |
+57 | 对 dyadic intervals 求和也得到 #{n ≤ N : R(n) = 0} = o(N )。因此 R1‑c 可以接受；该论证不
+58 | 给 effective exceptional‑set rate。
+~~~~
+
+</details>
+
+实例见 `AC.Small.almost_inputs`、`AC.Small.support120`、`AC.Small.mixed2`、`AC.Small.sparse_window`。
+
+## F8 · `AC.density_zero_of_LP`
+
+[`A303656lean/AlmostAll.lean` L20](A303656lean/AlmostAll.lean#L20)
+
+```lean
+theorem density_zero_of_LP (hc : Corr.Chamizo2022) (hl : Local.LP) :
+    Limit.DensityZero
+```
+
+```text
+AC.density_zero_of_LP : AC.Corr.Chamizo2022 → AC.Local.LP → AC.Limit.DensityZero
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 和 [原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。第一式可直接用 1≤m≤x 的 x^(3/4) 误差，第二式由 Chamizo2022 导出这个界。只另需 Local.LP，不再使用 PS02。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 7 页 L13–58 原文摘录</summary>
+
+~~~~text
+13 | 2.1   Chamizo 原文：main term 与全部四个 ranges
+14 |
+15 | E1：已发表的 uniform correlation theorem. [PROVED]
+16 | 沿用 Chamizo 的 notation，令 m ∈ Z>0 、2k k m，
+17 |                                  X
+18 |                        S(x, m) =      r2 (t)r2 (t + m),
+19 |                                             0≤t≤x
+20 |
+21 | 并令                                                               \x10m\x11 x
+22 |                           E(x, m) = S(x, m) − 8 2k+1 − 3 σ                    .
+23 |                                                                      2k   m
+24 | 论文将 Hecke eigenvalue exponent 定义为
+25 |
+26 |                                θ = inf{t ≥ 0 : |λj (m)| = O(mt )},
+27 |
+28 | 其中 λj (m) 采用该文的 Maass–Hecke normalization。 其 Theorem 1.1 给出的四段 estimate
+29 | 是：对每个 ε > 0，
+30 |                           
+31 |                           
+32 |                            x2/3 ,          m3/2+3θ ≤ x,
+33 |                           
+34 |                           
+35 |                           
+36 |                           
+37 |                           m(1+2θ)/4 x1/2 , m3/2−θ ≤ x < m3/2+3θ ,
+38 |               −ε
+39 |              m E(x, m)
+40 | ε                                           (E1)
+41 |                           
+42 |                              2θ/3 x2/3 ,     ≤       3/2−θ ,
+43 |                           
+44 |                            m               m   x < m
+45 |                           
+46 |                           
+47 |                            (1+2θ)/3 1/3
+48 |                             m          x , x < m.
+49 |
+50 | 这里的 implied constant 不依赖于变动的 x, m。 本报告只在 x ≥ 1、事实上 x \x10 X → ∞
+51 | 时调用它。 论文 Lemma 2.3 给出 unconditional θ ≤ 7/64，且 Theorem 1.1 之后说明可
+52 | 用这个 admissible upper exponent 代入。[1] 这里严格沿用 (1.3)、Lemma 2.3 的 spectral
+53 | convention； 7/64 bound 不把 spectral expansion 中另列的 constant eigenfunction 包含
+54 |                                      √
+55 | 进去，后者的 eigenvalue 为 λ0 (m) = σ(m)/ m。本报告无需重新证明 spectral expansion。
+56 | 原文 §2 把 S(x, m) 与满足 c2 + d2 ≤ x 的 quadruple count 对应，因而包含原点的 convention
+57 | 如上。若选择从 t = 1 开始定义 S，须减去 r2 (m)；本报告随后使用的两端 difference 会将该项
+58 | 恰好抵消。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L53–58 原文摘录</summary>
+
+~~~~text
+53 | I3：R1‑c 的结论. [CONDITIONAL (POS)]
+54 | 若 H(F = 0) = 0，则
+55 |                                  #{n ∈ [X, 2X] : R(n) = 0} = o(X).
+56 |
+57 | 对 dyadic intervals 求和也得到 #{n ≤ N : R(n) = 0} = o(N )。因此 R1‑c 可以接受；该论证不
+58 | 给 effective exceptional‑set rate。
+~~~~
+
+</details>
+
+实例见 `AC.Small.almost_inputs`、`AC.Small.support120`、`AC.Small.mixed2`、`AC.Small.sparse_window`。
+
+## F8 · `AC.density_zero_of_NoCover`
+
+[`A303656lean/AlmostAll.lean` L25](A303656lean/AlmostAll.lean#L25)
+
+```lean
+theorem density_zero_of_NoCover (hc : Corr.Chamizo2022) (hn : NoCover) :
+    Limit.DensityZero
+```
+
+```text
+AC.density_zero_of_NoCover : AC.Corr.Chamizo2022 → AC.NoCover → AC.Limit.DensityZero
+```
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L46–54](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L46-L54)
+
+~~~~text
+Notation: `f_q` is the eventual-power local density profile at level `q`, and
+`f_∞` its profinite limit. LP means `f_q(a) > 0` for every `q` and every
+`a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
+
+| Step | Statement | Review status |
+|---|---|---|
+| V | `limsup_{X→∞} X⁻¹ #(E ∩ [X, 2X]) ≤ H(f_∞ = 0)`; hence POS ⇒ density(E) = 0 | AI-refereed (wave 3 R1: ACCEPT) |
+| A2 | `{f_∞ = 0} = ∪_q {f_q = 0}` Haar-a.e.; hence POS ⇔ LP | AI-refereed (wave 3 R2: ACCEPT with corrected literature scope; uses Pomerance–Shparlinski smooth orders). Deepest step; human review recommended |
+| P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
+~~~~
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。调用已有 N_implies_LP，给出只要 Chamizo2022 与 NoCover 的版本。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L53–58 原文摘录</summary>
+
+~~~~text
+53 | I3：R1‑c 的结论. [CONDITIONAL (POS)]
+54 | 若 H(F = 0) = 0，则
+55 |                                  #{n ∈ [X, 2X] : R(n) = 0} = o(X).
+56 |
+57 | 对 dyadic intervals 求和也得到 #{n ≤ N : R(n) = 0} = o(N )。因此 R1‑c 可以接受；该论证不
+58 | 给 effective exceptional‑set rate。
+~~~~
+
+</details>
+
+实例见 `AC.Small.almost_inputs`、`AC.Small.panelQ`、`AC.Small.rate32`。
+
+## F8 · `AC.density_zero`
+
+[`A303656lean/AlmostAll.lean` L29](A303656lean/AlmostAll.lean#L29)
+
+```lean
+theorem density_zero (hc : Corr.Chamizo2022) (old : OldCertificate)
+    (tail : TailCondition) : Limit.DensityZero
+```
+
+```text
+AC.density_zero : AC.Corr.Chamizo2022 → AC.OldCertificate → AC.TailCondition → AC.Limit.DensityZero
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L458–460](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L458-L460)
+
+~~~~text
+**FINITE COMPUTATION（用同一小素数的轨道收紧旧集）**　在 (14) 中，同样取 $\lambda=0.78$，把小面板各轮的二阶矩进一步用 §9.4 的逐轮证书控制，再用仅含二阶矩与 $A_k$ 的正部不等式。四个 $K_O$ 分别小于 $.388184,.691321,.798137,.570077$，最小余量大于 $.044409$。这些数是 refined_cap.py 的 orbit 参数和 reserve.py 的结果。因而上文的条件命题还有一个稍宽的版本。
+
+**CONDITIONAL**　唯一的额外假设为「对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。」由 (14)，总坏质量小于 $.798137+.044/.22=.998137<1$，故 (N) 成立。证明对扩展族的所有早期 targets 同时有效。这条假设目前仍然缺失。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L46–54](../../../analysis/persistent/n-tail-20261213/TARGET.md#L46-L54)
+
+~~~~text
+ \Psi_{V,k}=\sum_{p\in V\cap R_k}\frac{I(J_p)\bar w_p}{L_p}
+ +\sum_{\substack{p,q\in V\cap R_k\\p\ne q}} I(J_p\cup J_q) C_{pq},\qquad
+ B_V=\sum_{k=1}^n\frac{\Psi_{V,k}}{4\delta_k(1-\delta_k)} .
+$$
+**T · UNRESOLVED**，§10 最后一条 CONDITIONAL 的假设逐字为
+
+> 对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。
+
+$V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断按 $p$ 的值实施，所有 top 均计，包括 $\ell=3$。同轮 pair 在 Haar 上条件于共同低位后计算两个比例的乘积，只对支撑并集付一次 inflation。§§3–4 用全部先前新旧 targets 决定的自适应 $P_{k-1}$，以 (4) 回到 Haar，不在 $P_{k-1}$ 内假设独立。不得丢掉 P-z0 的整线或由 P-proj 误推投影界。
+~~~~
+
+[原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。最少文献输入版本。仅 Chamizo2022、OldCertificate、TailCondition 三项。使用原 tail_implies_N。没有将 0.892035 当成 0.798137，也没有假设 LP 已知。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L53–58 原文摘录</summary>
+
+~~~~text
+53 | I3：R1‑c 的结论. [CONDITIONAL (POS)]
+54 | 若 H(F = 0) = 0，则
+55 |                                  #{n ∈ [X, 2X] : R(n) = 0} = o(X).
+56 |
+57 | 对 dyadic intervals 求和也得到 #{n ≤ N : R(n) = 0} = o(N )。因此 R1‑c 可以接受；该论证不
+58 | 给 effective exceptional‑set rate。
+~~~~
+
+</details>
+
+实例见 `AC.Small.almost_inputs`、`AC.Small.restricted_tail`、`AC.Small.avg64`、`AC.Small.sparse_window`。
+
 ### G1 · 一致常数的构造
 
 见 (PS) 修正稿第 78–163 行及上面逐项摘录。令 L=log y。在 L≥exp(10)、y≥x₀ 时，合法范围给出 768A，远端分别给出 3 和 3648 exp(28)。对任何其余 y=n+5，先支付截止到 anchor x₀+5 的全整数倒数和，再把光滑条件放宽到 max n (anchor x₀)+5。由此见 B 不依赖 n 或所选有限素数集。B 的表达式依赖 PS02 的未知常数，不给出其数值证书。
@@ -26948,7 +28329,7 @@ def tiltVal (L : ℝ) (N p : ℕ) :=
 def tiltLog (L : ℝ) (N : ℕ) := ∑ d ∈ N.divisors, log d * tilt L d
 ```
 
-`A303656lean/LemmaEight.lean` [L35](A303656lean/LemmaEight.lean#L35)、[L66](A303656lean/LemmaEight.lean#L66)、[L68](A303656lean/LemmaEight.lean#L68)
+`A303656lean/LemmaEight.lean` [L35](A303656lean/LemmaEight.lean#L35)、[L72](A303656lean/LemmaEight.lean#L72)、[L74](A303656lean/LemmaEight.lean#L74)
 
 ```lean
 def largeCharge (A : ℝ) := 768 * A + (3 + 3648 * exp 28)
@@ -27032,6 +28413,24 @@ def block (s : Finset (ℕ × ℕ)) (X n : ℕ) := num s n / (box X).card
 ### G3 · 唯一的平移相关文献输入
 
 F. Chamizo, *The Additive Problem for the Number of Representations as a Sum of Two Squares*, Mediterr. J. Math. 19 (2022), Article 44, 17 pp., [DOI](https://doi.org/10.1007/s00009-021-01959-3)，Theorem 1.1 和 Lemma 2.3，§2 的计数约定。上面 (E1) 的逐页转录来自 V audit PDF 第 7 页（印刷第 6 页），见 Corr.E3 一节。公式保留全部分支，θ 代 7/64，(3/2+3θ,3/2−θ)=(117/64,89/64)，另三指数 (1+2θ)/4、2θ/3、(1+2θ)/3 分别为 39/128、7/96、13/32。仅取 x≥1 的整数端点，m 是任意正整数，≪_ε 展开为与 x、m 无关的 A。S 从 t=0 计起，即使两个前缀都从 t=1 计，相关差也不变。另核对了 [L 报告附录 C §2](../../triage_wave_2026_11_14/source/full_reports/A303656_L_Research_Report_2026-11-14.md#L657-L677) 的主项。其 §3 的 Corollary 1.5 分段更细，不作为输入。受网络范围限制，未独立打开 Springer 正式版，不能将审查稿的转录称作本次独立抄录。
+
+为便于逐符号核对，下列公式按 V audit 第 7 页 (E1) 的版面重排。上面的 PDF 文本层摘录保留原来的拼写及行号。取 $m=2^k m_0$、$m_0$ 为奇数、$r_2(0)=1$，令
+
+$$
+S(x,m)=\sum_{0\le t\le x}r_2(t)r_2(t+m),\qquad E(x,m)=S(x,m)-8\left|2^{k+1}-3\right|\sigma(m_0)\frac{x}{m}.
+$$
+
+$$
+m^{-\varepsilon}|E(x,m)|\ll_{\varepsilon}
+\begin{cases}
+x^{2/3} & m^{3/2+3\theta}\le x,\\
+m^{(1+2\theta)/4} x^{1/2} & m^{3/2-\theta}\le x<m^{3/2+3\theta},\\
+m^{2\theta/3} x^{2/3} & m\le x<m^{3/2-\theta},\\
+m^{(1+2\theta)/3} x^{1/3} & x<m.
+\end{cases}
+$$
+
+式中 $\ll_\varepsilon$ 按绝对值解释。每个 $\varepsilon>0$ 只取一个常数，四支共用。$x,m$ 在 Lean 中均为正整数。第 4 支在闭窗口的证明中不会调用。
 
 `A303656lean/Chamizo.lean` [L16](A303656lean/Chamizo.lean#L16)、[L18](A303656lean/Chamizo.lean#L18)、[L22](A303656lean/Chamizo.lean#L22)、[L25](A303656lean/Chamizo.lean#L25)、[L29](A303656lean/Chamizo.lean#L29)、[L41](A303656lean/Chamizo.lean#L41)、[L45](A303656lean/Chamizo.lean#L45)、[L48](A303656lean/Chamizo.lean#L48)、[L50](A303656lean/Chamizo.lean#L50)
 
@@ -27293,4 +28692,18 @@ def occurrences (x : ℝ) (l p : ℕ) :=
 
 ```lean
 def orderCut (x : ℝ) := ⌊x^(1/4:ℝ)⌋₊
+```
+
+### G5 · H_PS 与最终结论的前提
+
+修正稿 (PS) 的原文见 H_PS_of_PS02 一项。(PS) 经 Dickman.decay 和以 Chebyshev.pi_le_log4_mul_div 证明的 pi_upper 得到 psMain_upper，再由 weak_of_bound 保留原起点和隐常数，得到下面的 WeakBound。H_PS 的全称参数仍在修正范围内。primeTail_of_weak 证明这一弱命题已经足够。另一路由 weak_count 对实数 2≤y≤x 取绝对系数 12800=50·256，既能证明 H_PS，也能直接给出各段统一估计，得 B=38400。以上步骤全由 Lean 证明。主入口 AC.density_zero 仍需 Chamizo2022、OldCertificate 和 TailCondition。G4 的 AC.Limit.density_zero 保留 PS02 参数以供比对。
+
+`A303656lean/WeakPS.lean` [L18](A303656lean/WeakPS.lean#L18)、[L25](A303656lean/WeakPS.lean#L25)
+
+```lean
+def WeakBound (A x₀ : ℝ) : Prop :=
+  ∀ x ≥ x₀, ∀ y ≥ (2:ℝ), exp (√(log x * log (log x))) ≤ y → y ≤ x →
+    ((psPrimes x y).card : ℝ) ≤ A * (256 * x * log y / (log x)^2)
+
+def H_PS : Prop := ∃ A > 0, ∃ x₀ : ℝ, WeakBound A x₀
 ```

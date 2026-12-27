@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 533 个主定理条目，连同实例共检查 694 个不同声明。
+共 550 个主定理条目，连同实例共检查 715 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -8083,6 +8083,304 @@ AC.Small.ps17 : AC.Tail.psPrimes 17 2 = {2, 3, 13, 17}
 共用前文实例 `AC.Small.log17`。
 
 共用前文实例 `AC.Small.cut17`。
+
+## F8 · `AC.Tail.weak_of_bound`
+
+```text
+#print axioms AC.Tail.weak_of_bound
+'AC.Tail.weak_of_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+在原范围内 x=7、y=5，核对含 ρ 与弱上界两侧，并另给出实际满足 WeakBound 的整组参数。
+
+共用前文实例 `AC.Small.ps_seven`。
+
+[`AC.Small.weak_instance`](A303656lean/AlmostExample.lean#L17)
+
+```text
+AC.Small.weak_instance : AC.Tail.WeakBound 50 2 ∧
+  7 ∈ AC.Tail.psPrimes 7 5 ∧
+    ↑(AC.Tail.psPrimes 7 5).card ≤ 50 * (256 * 7 * Real.log 5 / Real.log 7 ^ 2) ∧
+      AC.Tail.PrimeTail (AC.Tail.witnessB 50 2) ∧ AC.Limit.A2
+#print axioms AC.Small.weak_instance
+'AC.Small.weak_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Tail.H_PS_of_PS02`
+
+```text
+#print axioms AC.Tail.H_PS_of_PS02
+'AC.Tail.H_PS_of_PS02' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+在原范围内 x=7、y=5，核对含 ρ 与弱上界两侧，并另给出实际满足 WeakBound 的整组参数。
+
+共用前文实例 `AC.Small.ps_seven`。
+
+共用前文实例 `AC.Small.weak_instance`。
+
+## F8 · `AC.Tail.weak_near`
+
+```text
+#print axioms AC.Tail.weak_near
+'AC.Tail.weak_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+以真实 WeakBound 50 2 生成 PrimeTail (witnessB 50 2) 和 A2。另有合法外壳端点、远端及模 120 的例子。
+
+共用前文实例 `AC.Small.weak_instance`。
+
+共用前文实例 `AC.Small.band7`。
+
+共用前文实例 `AC.Small.far257`。
+
+[`AC.Small.support120`](A303656lean/AlmostExample.lean#L36)
+
+```text
+AC.Small.support120 : AC.Limit.H.real (AC.Limit.cylinder 120 50) = 1 / 120 ∧
+  AC.Limit.rho.real (AC.Limit.cylinder 120 50) = 7 / 1800 ∧
+    0 < AC.Limit.H (AC.Limit.cylinder 120 50 ∩ AC.Limit.K) ∧
+      AC.Limit.H (AC.Limit.zeroSet ∩ (AC.Limit.cylinder 120 50 ∩ AC.Limit.K)) = 0 ∧
+        (∀ (a : ZMod 120), 0 < AC.Local.f 120 ↑a.val) ∧ (AC.Limit.POS ↔ AC.Local.LP)
+#print axioms AC.Small.support120
+'AC.Small.support120' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Tail.primeTail_of_weak`
+
+```text
+#print axioms AC.Tail.primeTail_of_weak
+'AC.Tail.primeTail_of_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+以真实 WeakBound 50 2 生成 PrimeTail (witnessB 50 2) 和 A2。另有合法外壳端点、远端及模 120 的例子。
+
+共用前文实例 `AC.Small.weak_instance`。
+
+共用前文实例 `AC.Small.band7`。
+
+共用前文实例 `AC.Small.far257`。
+
+共用前文实例 `AC.Small.support120`。
+
+## F8 · `AC.Tail.primeTail_of_H_PS`
+
+```text
+#print axioms AC.Tail.primeTail_of_H_PS
+'AC.Tail.primeTail_of_H_PS' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+以真实 WeakBound 50 2 生成 PrimeTail (witnessB 50 2) 和 A2。另有合法外壳端点、远端及模 120 的例子。
+
+共用前文实例 `AC.Small.weak_instance`。
+
+共用前文实例 `AC.Small.band7`。
+
+共用前文实例 `AC.Small.far257`。
+
+共用前文实例 `AC.Small.support120`。
+
+## F8 · `AC.Tail.A2_of_H_PS`
+
+```text
+#print axioms AC.Tail.A2_of_H_PS
+'AC.Tail.A2_of_H_PS' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+以真实 WeakBound 50 2 生成 PrimeTail (witnessB 50 2) 和 A2。另有合法外壳端点、远端及模 120 的例子。
+
+共用前文实例 `AC.Small.weak_instance`。
+
+共用前文实例 `AC.Small.band7`。
+
+共用前文实例 `AC.Small.far257`。
+
+共用前文实例 `AC.Small.support120`。
+
+## F8 · `AC.Tail.weak_bound`
+
+```text
+#print axioms AC.Tail.weak_bound
+'AC.Tail.weak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+检查 x=7、y=5 及下端之外的 x=17、y=2。WeakBound 50 2 对正确的整个范围成立。
+
+共用前文实例 `AC.Small.weak_instance`。
+
+共用前文实例 `AC.Small.log17`。
+
+## F8 · `AC.Tail.H_PS_proved`
+
+```text
+#print axioms AC.Tail.H_PS_proved
+'AC.Tail.H_PS_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+检查 x=7、y=5 及下端之外的 x=17、y=2。WeakBound 50 2 对正确的整个范围成立。
+
+共用前文实例 `AC.Small.weak_instance`。
+
+共用前文实例 `AC.Small.log17`。
+
+## F8 · `AC.Tail.all_bands`
+
+```text
+#print axioms AC.Tail.all_bands
+'AC.Tail.all_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=7 落在第 0 段。对 y=5 的集合 {7,31,257}，倒数和精确为 9983/55769，直接套用无条件引理 8。
+
+[`AC.Small.checked_tail`](A303656lean/AlmostExample.lean#L24)
+
+```text
+AC.Small.checked_tail : AC.Tail.shell (Real.log 5) 7 = 0 ∧
+  1 / 7 ≤ 38400 * AC.Tail.gap (Real.log 5) 0 ∧ ∑ p ∈ {7, 31, 257}, 1 / ↑p = 9983 / 55769 ∧ 9983 / 55769 ≤ 38400
+#print axioms AC.Small.checked_tail
+'AC.Small.checked_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.cut17`。
+
+## F8 · `AC.Tail.primeTail`
+
+```text
+#print axioms AC.Tail.primeTail
+'AC.Tail.primeTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=7 落在第 0 段。对 y=5 的集合 {7,31,257}，倒数和精确为 9983/55769，直接套用无条件引理 8。
+
+共用前文实例 `AC.Small.checked_tail`。
+
+共用前文实例 `AC.Small.cut17`。
+
+## F8 · `AC.Tail.A2_unconditional`
+
+```text
+#print axioms AC.Tail.A2_unconditional
+'AC.Tail.A2_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 的类 50 的 Haar 质量为 1/120，输出质量为 7/1800。类与支撑交集的 Haar 质量为正，此交集里的极限零点测度为 0。还检查该模数全部局部值为正。
+
+共用前文实例 `AC.Small.support120`。
+
+共用前文实例 `AC.Small.weak_instance`。
+
+共用前文实例 `AC.Small.checked_tail`。
+
+## F8 · `AC.Tail.POS_iff_LP_unconditional`
+
+```text
+#print axioms AC.Tail.POS_iff_LP_unconditional
+'AC.Tail.POS_iff_LP_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 的类 50 的 Haar 质量为 1/120，输出质量为 7/1800。类与支撑交集的 Haar 质量为正，此交集里的极限零点测度为 0。还检查该模数全部局部值为正。
+
+共用前文实例 `AC.Small.support120`。
+
+共用前文实例 `AC.Small.weak_instance`。
+
+共用前文实例 `AC.Small.checked_tail`。
+
+## F8 · `AC.Tail.support_equiv`
+
+```text
+#print axioms AC.Tail.support_equiv
+'AC.Tail.support_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 的类 50 的 Haar 质量为 1/120，输出质量为 7/1800。类与支撑交集的 Haar 质量为正，此交集里的极限零点测度为 0。还检查该模数全部局部值为正。
+
+共用前文实例 `AC.Small.support120`。
+
+共用前文实例 `AC.Small.weak_instance`。
+
+共用前文实例 `AC.Small.checked_tail`。
+
+## F8 · `AC.density_zero_of_uniform`
+
+```text
+#print axioms AC.density_zero_of_uniform
+'AC.density_zero_of_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+相关和 x=m=1 的原界和 x^(3/4) 界、模 120 的局部值、真实窗口及非空稀疏集。
+
+[`AC.Small.almost_inputs`](A303656lean/AlmostExample.lean#L52)
+
+```text
+AC.Small.almost_inputs : 1 ^ (-(1 / 96)) * |AC.Corr.E 1 1| ≤ 16 * AC.Corr.branches 1 1 ∧
+  |AC.Corr.E 1 1| ≤ 16 * 1 ^ (3 / 4) ∧
+    (∀ (c : AC.Parity) (z : AC.Targets),
+        AC.oldCharge (AC.ambient (AC.initial 7 ∪ AC.afterCut 7 AC.Small.both)) c z (AC.initial 7)
+            (AC.afterCut 7 AC.Small.both) AC.schedC (78 / 100) ≤
+          798137 / 1000000) ∧
+      AC.tailBill (AC.afterCut 7 AC.Small.both) < 44 / 1000 ∧
+        (∀ (c : AC.Parity) (z : AC.Targets), AC.Avoids c AC.Small.both z) ∧
+          (∀ (a : ZMod 120), 0 < AC.Local.f 120 ↑a.val) ∧
+            (∀ n ∈ Finset.Icc 2 32, 0 < AC.Limit.W n) ∧ AC.Limit.initialRate 32 = 0
+#print axioms AC.Small.almost_inputs
+'AC.Small.almost_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.support120`。
+
+共用前文实例 `AC.Small.mixed2`。
+
+共用前文实例 `AC.Small.sparse_window`。
+
+## F8 · `AC.density_zero_of_LP`
+
+```text
+#print axioms AC.density_zero_of_LP
+'AC.density_zero_of_LP' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+相关和 x=m=1 的原界和 x^(3/4) 界、模 120 的局部值、真实窗口及非空稀疏集。
+
+共用前文实例 `AC.Small.almost_inputs`。
+
+共用前文实例 `AC.Small.support120`。
+
+共用前文实例 `AC.Small.mixed2`。
+
+共用前文实例 `AC.Small.sparse_window`。
+
+## F8 · `AC.density_zero_of_NoCover`
+
+```text
+#print axioms AC.density_zero_of_NoCover
+'AC.density_zero_of_NoCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+两个素数的有限面板对全部参数满足 Avoids。独立验证 2 到 32 每个整数都有所需表示。
+
+共用前文实例 `AC.Small.almost_inputs`。
+
+共用前文实例 `AC.Small.panelQ`。
+
+共用前文实例 `AC.Small.rate32`。
+
+## F8 · `AC.density_zero`
+
+```text
+#print axioms AC.density_zero
+'AC.density_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+用两素数面板检查旧项与尾项，模 120 检查 LP 的有限截面，X=64 检查真实平移，X=16 检查零例外窗口。有限例子不验证三个全称输入。
+
+共用前文实例 `AC.Small.almost_inputs`。
+
+共用前文实例 `AC.Small.restricted_tail`。
+
+共用前文实例 `AC.Small.avg64`。
+
+共用前文实例 `AC.Small.sparse_window`。
 
 ## F4 · fibrekit 逐项核对
 

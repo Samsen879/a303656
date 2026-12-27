@@ -50,7 +50,7 @@
     },
     {
       "title": "G3 · 唯一的平移相关文献输入",
-      "source": "F. Chamizo, *The Additive Problem for the Number of Representations as a Sum of Two Squares*, Mediterr. J. Math. 19 (2022), Article 44, 17 pp., [DOI](https://doi.org/10.1007/s00009-021-01959-3)，Theorem 1.1 和 Lemma 2.3，§2 的计数约定。上面 (E1) 的逐页转录来自 V audit PDF 第 7 页（印刷第 6 页），见 Corr.E3 一节。公式保留全部分支，θ 代 7/64，(3/2+3θ,3/2−θ)=(117/64,89/64)，另三指数 (1+2θ)/4、2θ/3、(1+2θ)/3 分别为 39/128、7/96、13/32。仅取 x≥1 的整数端点，m 是任意正整数，≪_ε 展开为与 x、m 无关的 A。S 从 t=0 计起，即使两个前缀都从 t=1 计，相关差也不变。另核对了 [L 报告附录 C §2](../../triage_wave_2026_11_14/source/full_reports/A303656_L_Research_Report_2026-11-14.md#L657-L677) 的主项。其 §3 的 Corollary 1.5 分段更细，不作为输入。受网络范围限制，未独立打开 Springer 正式版，不能将审查稿的转录称作本次独立抄录。",
+      "source": "F. Chamizo, *The Additive Problem for the Number of Representations as a Sum of Two Squares*, Mediterr. J. Math. 19 (2022), Article 44, 17 pp., [DOI](https://doi.org/10.1007/s00009-021-01959-3)，Theorem 1.1 和 Lemma 2.3，§2 的计数约定。上面 (E1) 的逐页转录来自 V audit PDF 第 7 页（印刷第 6 页），见 Corr.E3 一节。公式保留全部分支，θ 代 7/64，(3/2+3θ,3/2−θ)=(117/64,89/64)，另三指数 (1+2θ)/4、2θ/3、(1+2θ)/3 分别为 39/128、7/96、13/32。仅取 x≥1 的整数端点，m 是任意正整数，≪_ε 展开为与 x、m 无关的 A。S 从 t=0 计起，即使两个前缀都从 t=1 计，相关差也不变。另核对了 [L 报告附录 C §2](../../triage_wave_2026_11_14/source/full_reports/A303656_L_Research_Report_2026-11-14.md#L657-L677) 的主项。其 §3 的 Corollary 1.5 分段更细，不作为输入。受网络范围限制，未独立打开 Springer 正式版，不能将审查稿的转录称作本次独立抄录。\n\n为便于逐符号核对，下列公式按 V audit 第 7 页 (E1) 的版面重排。上面的 PDF 文本层摘录保留原来的拼写及行号。取 $m=2^k m_0$、$m_0$ 为奇数、$r_2(0)=1$，令\n\n$$\nS(x,m)=\\sum_{0\\le t\\le x}r_2(t)r_2(t+m),\\qquad E(x,m)=S(x,m)-8\\left|2^{k+1}-3\\right|\\sigma(m_0)\\frac{x}{m}.\n$$\n\n$$\nm^{-\\varepsilon}|E(x,m)|\\ll_{\\varepsilon}\n\\begin{cases}\nx^{2/3} & m^{3/2+3\\theta}\\le x,\\\\\nm^{(1+2\\theta)/4} x^{1/2} & m^{3/2-\\theta}\\le x<m^{3/2+3\\theta},\\\\\nm^{2\\theta/3} x^{2/3} & m\\le x<m^{3/2-\\theta},\\\\\nm^{(1+2\\theta)/3} x^{1/3} & x<m.\n\\end{cases}\n$$\n\n式中 $\\ll_\\varepsilon$ 按绝对值解释。每个 $\\varepsilon>0$ 只取一个常数，四支共用。$x,m$ 在 Lean 中均为正整数。第 4 支在闭窗口的证明中不会调用。",
       "definitions": [
         [
           "Chamizo",
@@ -185,6 +185,16 @@
         [
           "OrderMoment",
           "orderCut"
+        ]
+      ]
+    },
+    {
+      "title": "G5 · H_PS 与最终结论的前提",
+      "source": "修正稿 (PS) 的原文见 H_PS_of_PS02 一项。(PS) 经 Dickman.decay 和以 Chebyshev.pi_le_log4_mul_div 证明的 pi_upper 得到 psMain_upper，再由 weak_of_bound 保留原起点和隐常数，得到下面的 WeakBound。H_PS 的全称参数仍在修正范围内。primeTail_of_weak 证明这一弱命题已经足够。另一路由 weak_count 对实数 2≤y≤x 取绝对系数 12800=50·256，既能证明 H_PS，也能直接给出各段统一估计，得 B=38400。以上步骤全由 Lean 证明。主入口 AC.density_zero 仍需 Chamizo2022、OldCertificate 和 TailCondition。G4 的 AC.Limit.density_zero 保留 PS02 参数以供比对。",
+      "definitions": [
+        [
+          "WeakPS",
+          "WeakBound H_PS"
         ]
       ]
     }

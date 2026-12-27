@@ -6036,7 +6036,7 @@
     "refs": [
       "VR:23-23"
     ],
-    "comparison": "[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 与 [原文 PDF 第 8 页 L4–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。使用 Theorem 1.1 可代入的 θ=7/64，保留四个区间和 m^{−ε}。第二支的 39/128 乘以 64/89 得 39/178。若 m≤x，由此上界 x^{71/96} 控制前三支。最后取 ε=1/96 得 x^{3/4}。",
+    "comparison": "[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 与 [原文 PDF 第 8 页 L4–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。使用 Theorem 1.1 可代入的 θ=7/64，保留四个区间和 m^{−ε}。第二支的 39/128 乘以 64/89 得 39/178。若 m≤x，由此上界 x^{71/96} 控制前三支。最后取 ε=1/96 得 x^{3/4}。 书目见 [原文 PDF 第 62 页 L7–10（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=62)。",
     "examples": [
       "Small.correlation_one",
       "Small.parity_factor"
@@ -7120,5 +7120,270 @@
       "Small.cut17"
     ],
     "test": "逐一验证 17 以内素数的阶并核对整集 {2,3,13,17} 及计数上界。这里 y=2 低于 (PS) 的原下端。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.weak_of_bound",
+    "refs": [
+      "PS:7-27"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。在修正范围内保持 A 和 x₀，使用已证 psMain_upper。ρ 的二次衰减来自延迟方程，π(x)≤8x/log x 来自 Mathlib 的 Chebyshev 界。推出 H_PS 无额外输入。",
+    "examples": [
+      "Small.ps_seven",
+      "Small.weak_instance"
+    ],
+    "test": "在原范围内 x=7、y=5，核对含 ρ 与弱上界两侧，并另给出实际满足 WeakBound 的整组参数。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.H_PS_of_PS02",
+    "refs": [
+      "PS:7-27"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。在修正范围内保持 A 和 x₀，使用已证 psMain_upper。ρ 的二次衰减来自延迟方程，π(x)≤8x/log x 来自 Mathlib 的 Chebyshev 界。推出 H_PS 无额外输入。",
+    "examples": [
+      "Small.ps_seven",
+      "Small.weak_instance"
+    ],
+    "test": "在原范围内 x=7、y=5，核对含 ρ 与弱上界两侧，并另给出实际满足 WeakBound 的整组参数。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.weak_near",
+    "refs": [
+      "PS:78-86",
+      "PS:102-126",
+      "PS:154-163",
+      "A2:9-10"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。将 (PS) 用到的一步单独抽出。只在修正范围内假设 WeakBound，保留 G1 的合法截断、Rankin 远端及小参数锚点。原有 PS02 版本由 weak_of_bound 得到，陈述不变。",
+    "examples": [
+      "Small.weak_instance",
+      "Small.band7",
+      "Small.far257",
+      "Small.support120"
+    ],
+    "test": "以真实 WeakBound 50 2 生成 PrimeTail (witnessB 50 2) 和 A2。另有合法外壳端点、远端及模 120 的例子。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.primeTail_of_weak",
+    "refs": [
+      "PS:78-86",
+      "PS:102-126",
+      "PS:154-163",
+      "A2:9-10"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。将 (PS) 用到的一步单独抽出。只在修正范围内假设 WeakBound，保留 G1 的合法截断、Rankin 远端及小参数锚点。原有 PS02 版本由 weak_of_bound 得到，陈述不变。",
+    "examples": [
+      "Small.weak_instance",
+      "Small.band7",
+      "Small.far257",
+      "Small.support120"
+    ],
+    "test": "以真实 WeakBound 50 2 生成 PrimeTail (witnessB 50 2) 和 A2。另有合法外壳端点、远端及模 120 的例子。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.primeTail_of_H_PS",
+    "refs": [
+      "PS:78-86",
+      "PS:102-126",
+      "PS:154-163",
+      "A2:9-10"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。将 (PS) 用到的一步单独抽出。只在修正范围内假设 WeakBound，保留 G1 的合法截断、Rankin 远端及小参数锚点。原有 PS02 版本由 weak_of_bound 得到，陈述不变。",
+    "examples": [
+      "Small.weak_instance",
+      "Small.band7",
+      "Small.far257",
+      "Small.support120"
+    ],
+    "test": "以真实 WeakBound 50 2 生成 PrimeTail (witnessB 50 2) 和 A2。另有合法外壳端点、远端及模 120 的例子。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.A2_of_H_PS",
+    "refs": [
+      "PS:78-86",
+      "PS:102-126",
+      "PS:154-163",
+      "A2:9-10"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。将 (PS) 用到的一步单独抽出。只在修正范围内假设 WeakBound，保留 G1 的合法截断、Rankin 远端及小参数锚点。原有 PS02 版本由 weak_of_bound 得到，陈述不变。",
+    "examples": [
+      "Small.weak_instance",
+      "Small.band7",
+      "Small.far257",
+      "Small.support120"
+    ],
+    "test": "以真实 WeakBound 50 2 生成 PrimeTail (witnessB 50 2) 和 A2。另有合法外壳端点、远端及模 120 的例子。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.weak_bound",
+    "refs": [
+      "PS:7-29",
+      "PS:78-86"
+    ],
+    "comparison": "已证的全参数弱界给出 A=50、x₀=2。它只证明 H_PS。当 u 不受限时，这个上界没有给出完整 (PS) 的 Dickman 衰减。",
+    "examples": [
+      "Small.weak_instance",
+      "Small.log17"
+    ],
+    "test": "检查 x=7、y=5 及下端之外的 x=17、y=2。WeakBound 50 2 对正确的整个范围成立。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.H_PS_proved",
+    "refs": [
+      "PS:7-29",
+      "PS:78-86"
+    ],
+    "comparison": "已证的全参数弱界给出 A=50、x₀=2。它只证明 H_PS。当 u 不受限时，这个上界没有给出完整 (PS) 的 Dickman 衰减。",
+    "examples": [
+      "Small.weak_instance",
+      "Small.log17"
+    ],
+    "test": "检查 x=7、y=5 及下端之外的 x=17、y=2。WeakBound 50 2 对正确的整个范围成立。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.all_bands",
+    "refs": [
+      "PS:78-86",
+      "PS:119-126"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。在 G5 独立证明的全参数界下，无须 X₀ 截断。对 y=n+5、L=log y，按 k=⌊log p−L⌋ 分组，每组至多 38400·(L/(L+k)−L/(L+k+1))。有限和望远镜给出原版 PrimeTail 38400。",
+    "examples": [
+      "Small.checked_tail",
+      "Small.cut17"
+    ],
+    "test": "p=7 落在第 0 段。对 y=5 的集合 {7,31,257}，倒数和精确为 9983/55769，直接套用无条件引理 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.primeTail",
+    "refs": [
+      "PS:78-86",
+      "PS:119-126"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。在 G5 独立证明的全参数界下，无须 X₀ 截断。对 y=n+5、L=log y，按 k=⌊log p−L⌋ 分组，每组至多 38400·(L/(L+k)−L/(L+k+1))。有限和望远镜给出原版 PrimeTail 38400。",
+    "examples": [
+      "Small.checked_tail",
+      "Small.cut17"
+    ],
+    "test": "p=7 落在第 0 段。对 y=5 的集合 {7,31,257}，倒数和精确为 9983/55769，直接套用无条件引理 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.A2_unconditional",
+    "refs": [
+      "A2:9-10",
+      "PS:78-86"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L36–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12) 和 [原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。沿原 T9 至 A2 的命题，不改收敛代表、零集或 Haar 测度。去掉光滑阶输入后得到无条件 A2、POS↔LP 和支撑集上两个方向的绝对连续性。没有断言 POS 或 LP。",
+    "examples": [
+      "Small.support120",
+      "Small.weak_instance",
+      "Small.checked_tail"
+    ],
+    "test": "模 120 的类 50 的 Haar 质量为 1/120，输出质量为 7/1800。类与支撑交集的 Haar 质量为正，此交集里的极限零点测度为 0。还检查该模数全部局部值为正。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.POS_iff_LP_unconditional",
+    "refs": [
+      "A2:9-10",
+      "PS:78-86"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L36–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12) 和 [原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。沿原 T9 至 A2 的命题，不改收敛代表、零集或 Haar 测度。去掉光滑阶输入后得到无条件 A2、POS↔LP 和支撑集上两个方向的绝对连续性。没有断言 POS 或 LP。",
+    "examples": [
+      "Small.support120",
+      "Small.weak_instance",
+      "Small.checked_tail"
+    ],
+    "test": "模 120 的类 50 的 Haar 质量为 1/120，输出质量为 7/1800。类与支撑交集的 Haar 质量为正，此交集里的极限零点测度为 0。还检查该模数全部局部值为正。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.support_equiv",
+    "refs": [
+      "A2:9-10",
+      "PS:78-86"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L36–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12) 和 [原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。沿原 T9 至 A2 的命题，不改收敛代表、零集或 Haar 测度。去掉光滑阶输入后得到无条件 A2、POS↔LP 和支撑集上两个方向的绝对连续性。没有断言 POS 或 LP。",
+    "examples": [
+      "Small.support120",
+      "Small.weak_instance",
+      "Small.checked_tail"
+    ],
+    "test": "模 120 的类 50 的 Haar 质量为 1/120，输出质量为 7/1800。类与支撑交集的 Haar 质量为正，此交集里的极限零点测度为 0。还检查该模数全部局部值为正。"
+  },
+  {
+    "goal": "F8",
+    "name": "density_zero_of_uniform",
+    "refs": [
+      "A2:9-10",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 和 [原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。第一式可直接用 1≤m≤x 的 x^(3/4) 误差，第二式由 Chamizo2022 导出这个界。只另需 Local.LP，不再使用 PS02。",
+    "examples": [
+      "Small.almost_inputs",
+      "Small.support120",
+      "Small.mixed2",
+      "Small.sparse_window"
+    ],
+    "test": "相关和 x=m=1 的原界和 x^(3/4) 界、模 120 的局部值、真实窗口及非空稀疏集。"
+  },
+  {
+    "goal": "F8",
+    "name": "density_zero_of_LP",
+    "refs": [
+      "A2:9-10",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 和 [原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。第一式可直接用 1≤m≤x 的 x^(3/4) 误差，第二式由 Chamizo2022 导出这个界。只另需 Local.LP，不再使用 PS02。",
+    "examples": [
+      "Small.almost_inputs",
+      "Small.support120",
+      "Small.mixed2",
+      "Small.sparse_window"
+    ],
+    "test": "相关和 x=m=1 的原界和 x^(3/4) 界、模 120 的局部值、真实窗口及非空稀疏集。"
+  },
+  {
+    "goal": "F8",
+    "name": "density_zero_of_NoCover",
+    "refs": [
+      "P:46-54",
+      "A2:9-10",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。调用已有 N_implies_LP，给出只要 Chamizo2022 与 NoCover 的版本。",
+    "examples": [
+      "Small.almost_inputs",
+      "Small.panelQ",
+      "Small.rate32"
+    ],
+    "test": "两个素数的有限面板对全部参数满足 Avoids。独立验证 2 到 32 每个整数都有所需表示。"
+  },
+  {
+    "goal": "F8",
+    "name": "density_zero",
+    "refs": [
+      "A2:9-10",
+      "V:17-21",
+      "D:458-460",
+      "T:46-54"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。最少文献输入版本。仅 Chamizo2022、OldCertificate、TailCondition 三项。使用原 tail_implies_N。没有将 0.892035 当成 0.798137，也没有假设 LP 已知。",
+    "examples": [
+      "Small.almost_inputs",
+      "Small.restricted_tail",
+      "Small.avg64",
+      "Small.sparse_window"
+    ],
+    "test": "用两素数面板检查旧项与尾项，模 120 检查 LP 的有限截面，X=64 检查真实平移，X=16 检查零例外窗口。有限例子不验证三个全称输入。"
   }
 ]

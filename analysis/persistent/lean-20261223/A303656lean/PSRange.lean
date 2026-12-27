@@ -1,6 +1,6 @@
 module
 
-public import A303656lean.PS02
+public import A303656lean.WeakPS
 
 /-! Corrected (PS) in the finite range of A2 Lemma 8. We use unit
 intervals in log x, so the very last right endpoint may cost one extra
@@ -101,44 +101,60 @@ theorem band_charge {A L : ℝ} (ha : 0 ≤ A) (hl : 0 < L) (k : ℕ) (s : Finse
       mul_le_mul (mul_le_mul_of_nonneg_right (by linarith [exp_one_lt_three]) ha)
         (gap_ge hl k) (by positivity) (by positivity)
 
+theorem shell_bounds {L : ℝ} {n p k : ℕ} (hn : exp L = ↑(n+5:ℕ)) (hp : goodPrime n p)
+    (hk : shell L p = k) : L+k ≤ log p ∧ log p < L+k+1 := by
+  have h : L ≤ log p := by
+    rw [le_log_iff_exp_le (Nat.cast_pos.mpr hp.1.pos),hn]
+    exact Nat.cast_le.mpr hp.2.1.le
+  rw [← hk,shell]
+  constructor
+  · linarith [Nat.floor_le (sub_nonneg.mpr h)]
+  linarith [Nat.lt_floor_add_one (log p - L)]
+
+theorem band_of_count {A L : ℝ} {n k : ℕ} (ha : 0 ≤ A) (hl : 0 < L)
+    (hn : exp L = ↑(n+5:ℕ)) (s : Finset ℕ)
+    (hs : ∀ p ∈ s, goodPrime n p ∧ shell L p = k)
+    (hc : s.Nonempty → ((psPrimes (exp (L+k+1)) (exp L)).card:ℝ) ≤
+      A * (256 * exp (L+k+1) * L / (L+k+1)^2)) :
+    ∑ p ∈ s, 1/(p:ℝ) ≤ 768 * A * gap L k := by
+  apply band_charge ha hl
+  · intro p hp
+    obtain ⟨hg,he⟩ := hs p hp
+    rw [← le_log_iff_exp_le (Nat.cast_pos.mpr hg.1.pos)]
+    exact (shell_bounds hn hg he).1
+  rcases s.eq_empty_or_nonempty with he|he
+  · rw [he,card_empty,Nat.cast_zero]
+    positivity
+  have hsub : s ⊆ psPrimes (exp (L+k+1)) (exp L) := by
+    intro p hp
+    obtain ⟨hg,he⟩ := hs p hp
+    rw [hn,mem_ps (exp_pos _).le]
+    exact ⟨hg.1,(log_le_iff_le_exp (Nat.cast_pos.mpr hg.1.pos)).mp
+      (shell_bounds hn hg he).2.le,good_not_dvd hg,hg.2.2⟩
+  exact (Nat.cast_le.mpr (card_le_card hsub)).trans (hc he)
+
+theorem weak_band {A x₀ L : ℝ} {n k : ℕ} (ha : 0 < A) (hps : WeakBound A x₀)
+    (hL : exp 10 ≤ L) (hn : exp L = ↑(n+5:ℕ)) (hx : x₀ ≤ exp L)
+    (s : Finset ℕ) (hs : ∀ p ∈ s, goodPrime n p ∧ log p ≤ 8*L*log L ∧ shell L p = k) :
+    ∑ p ∈ s, 1/(p:ℝ) ≤ 768 * A * gap L k := by
+  refine band_of_count ha.le ((exp_pos _).trans_le hL) hn s
+    (fun p hp => ⟨(hs p hp).1,(hs p hp).2.2⟩) ?_
+  rintro ⟨p,hp⟩
+  obtain ⟨hg,hu,he⟩ := hs p hp
+  have hy : 2 ≤ exp L := by rw [hn]; push_cast; linarith
+  have hr : L ≤ L+k+1 := by linarith [Nat.cast_nonneg (α := ℝ) k]
+  have ht := exp_le_exp.mpr hr
+  have hv := hps _ (hx.trans ht) _ hy
+    (ps_range hL hr (by linarith [(shell_bounds hn hg he).1])) ht
+  rwa [log_exp,log_exp] at hv
+
 theorem ps_band {A x₀ L : ℝ} {n k : ℕ} (ha : 0 < A) (hps : PSBound A x₀)
     (hL : exp 10 ≤ L) (hn : exp L = ↑(n+5:ℕ)) (hx : x₀ ≤ exp L)
     (s : Finset ℕ) (hs : ∀ p ∈ s, goodPrime n p ∧ log p ≤ 8*L*log L ∧ shell L p = k) :
     ∑ p ∈ s, 1/(p:ℝ) ≤ 768 * A * gap L k := by
-  have hl := (exp_pos _).trans_le hL
-  have hy : 2 ≤ exp L := by rw [hn]; push_cast; linarith
-  have hlp (p : ℕ) (hp : p ∈ s) : L ≤ log p := by
-    have hh := (hs p hp).1
-    rw [le_log_iff_exp_le (Nat.cast_pos.mpr hh.1.pos),hn]
-    exact Nat.cast_le.mpr hh.2.1.le
-  have hk (p : ℕ) (hp : p ∈ s) : L+k ≤ log p ∧ log p < L+k+1 := by
-    rw [← (hs p hp).2.2,shell]
-    constructor
-    · linarith [Nat.floor_le (sub_nonneg.mpr (hlp p hp))]
-    linarith [Nat.lt_floor_add_one (log p - L)]
-  apply band_charge ha.le hl
-  · intro p hp
-    rw [← le_log_iff_exp_le (Nat.cast_pos.mpr (hs p hp).1.1.pos)]
-    exact (hk p hp).1
-  rcases s.eq_empty_or_nonempty with he|⟨p,hp⟩
-  · rw [he,card_empty,Nat.cast_zero]
-    positivity
-  have hr : L ≤ L+k+1 := by linarith [Nat.cast_nonneg (α := ℝ) k]
-  have ht := exp_le_exp.mpr hr
-  have hv := hps _ (hx.trans ht) _ hy
-    (ps_range hL hr (by linarith [(hk p hp).1,(hs p hp).2.1])) ht
-  have hsub : s ⊆ psPrimes (exp (L+k+1)) (exp L) := by
-    intro q hq
-    have hg := (hs q hq).1
-    rw [hn,mem_ps (exp_pos _).le]
-    exact ⟨hg.1,(log_le_iff_le_exp (Nat.cast_pos.mpr hg.1.pos)).mp
-      (hk q hq).2.le,good_not_dvd hg,hg.2.2⟩
-  have hq := psMain_upper (by linarith : 1 < exp L) ht
-  rw [log_exp,log_exp] at hq
-  exact (Nat.cast_le.mpr (card_le_card hsub)).trans
-    (hv.trans (mul_le_mul_of_nonneg_left hq ha.le))
+  exact weak_band ha (weak_of_bound ha hps) hL hn hx s hs
 
-theorem ps_near {A x₀ L : ℝ} {n : ℕ} (ha : 0 < A) (hps : PSBound A x₀)
+theorem weak_near {A x₀ L : ℝ} {n : ℕ} (ha : 0 < A) (hps : WeakBound A x₀)
     (hL : exp 10 ≤ L) (hn : exp L = ↑(n+5:ℕ)) (hx : x₀ ≤ exp L)
     (s : Finset ℕ) (hs : ∀ p ∈ s, goodPrime n p ∧ log p ≤ 8*L*log L) :
     ∑ p ∈ s, 1/(p:ℝ) ≤ 768 * A := by
@@ -148,9 +164,15 @@ theorem ps_near {A x₀ L : ℝ} {n : ℕ} (ha : 0 < A) (hps : PSBound A x₀)
   rw [mul_sum]
   apply sum_le_sum
   intro k _
-  apply ps_band ha hps hL hn hx
+  apply weak_band ha hps hL hn hx
   intro p hp
   obtain ⟨hu,he⟩ := mem_filter.mp hp
   exact ⟨(hs p hu).1,(hs p hu).2,he⟩
+
+theorem ps_near {A x₀ L : ℝ} {n : ℕ} (ha : 0 < A) (hps : PSBound A x₀)
+    (hL : exp 10 ≤ L) (hn : exp L = ↑(n+5:ℕ)) (hx : x₀ ≤ exp L)
+    (s : Finset ℕ) (hs : ∀ p ∈ s, goodPrime n p ∧ log p ≤ 8*L*log L) :
+    ∑ p ∈ s, 1/(p:ℝ) ≤ 768 * A := by
+  exact weak_near ha (weak_of_bound ha hps) hL hn hx s hs
 
 end AC.Tail
