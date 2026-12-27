@@ -282,6 +282,7 @@ python3 -I -B -S code/polarprice.py "$n" "$t" sign | cmp - "code/receipts/signpr
 |512|4|.001429887637544|.18295943|.16938589|.16022659|.16424194|.199999993704143|
 |256|5|.001317179144870|.18380145|.17073175|.16175664|.16564417|.199999997026443|
 |256|6|.001312222222618|.18383900|.17077680|.16182392|.16570372|.199999998146424|
+|256|7|.001309975909894|.18385917|.17079840|.16185445|.16573097|.199999999175722|
 
 以上 $256,512$ 块第 2 片的墙钟分别为 47.5248、58.4735 秒，峰值 716448、1011472 KiB。$1024$ 块同片也通过，2179552 颗，墙钟 92.1168 秒，峰值 1470420 KiB。其余片齐备后才可用作该端点的总价。
 
@@ -306,4 +307,11 @@ python3 -I -B -S code/polarprice.py 256 5 sign | cmp - code/receipts/signprice_2
 ~~~sh
 python3 -I -B -S code/shard.py code/receipts/shards sign 0 256 5 4 | cmp - code/receipts/sign0_256_5_6.csv
 python3 -I -B -S code/polarprice.py 256 6 sign | cmp - code/receipts/signprice_256_6.txt
+~~~
+
+第 6 片用 $(\mathrm{sign},0,256,6,4)$。19374248 颗，799414311 次约数访问。四部分墙钟之和 607.969 秒，CPU 429.2432 秒，峰值 1397360 KiB。
+
+~~~sh
+python3 -I -B -S code/shard.py code/receipts/shards sign 0 256 6 4 | cmp - code/receipts/sign0_256_6_7.csv
+python3 -I -B -S code/polarprice.py 256 7 sign | cmp - code/receipts/signprice_256_7.txt
 ~~~

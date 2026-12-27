@@ -241,3 +241,9 @@ python3 -I -B -S code/shard.py .work "$mode" "$i" "$j" "$s" "$d" >".work/$file.c
 cmp ".work/$file.csv" "code/receipts/$file.csv"
 python3 -I -B -S code/fold.py check ".work/$file.csv"
 ~~~
+
+第 10 片按本小节的 $d=3$ 示例运行。三部分分别为 50566944、0、58167917 颗，合计 108734861 颗。墙钟和 1846.01134 秒，CPU 1380.25176 秒，峰值 1530924 KiB。中间一组仍因 $3\mid q$ 的限制而为空。可直接核整数分片
+
+~~~sh
+python3 -I -B -S code/shard.py code/receipts/shards low 512 1024 10 3 | cmp - code/receipts/low512_1024_10_11.csv
+~~~
