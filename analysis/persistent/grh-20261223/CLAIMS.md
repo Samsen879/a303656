@@ -2,7 +2,7 @@
 
 A303656 尚未解决。P-GRH 按取得结果的顺序编号。基线引用 P-NTAIL 均指 746e4ff051208df29c8ecaf2069cc1875ced14c8。前置定义不另记成果卡。
 
-合并索引（原卡见 31339ba9e）。P-GRH-04、12、56、59 是 P-GRH-84 的前缀分段，52、53、69 合入 82，64、72 合入 83。原号仍用于逐段引用，各段均为 FINITE COMPUTATION、PARTIAL。其余卡沿用原号，新号从 121 继续。
+合并索引（原卡见 31339ba9e）。P-GRH-04、12、56、59 是 P-GRH-84 的前缀分段，52、53、69 合入 82，64、72 合入 83。原号仍用于逐段引用，各段均为 FINITE COMPUTATION、PARTIAL。原卡见 ae94dd898 的第二组合并为 07 入 06、11 入 10、21 入 20，三组均为 CONDITIONAL、PARTIAL。每组两行界分别使用，不把它们的额度相加。各正文、编号、证明与引用保留。
 
 === RESULT CARD ===
 Claim ID: P-GRH-01
@@ -79,35 +79,17 @@ Proposed next sub-task (at most 3 lines): 把 (10)–(11) 与双指标、真实 
 === RESULT CARD ===
 Claim ID: P-GRH-06
 Lane / sub-task / target: A / 显式长轴起点及跨窗项 / N-COND
-Headline (one sentence): 将 P212 的 k=100 长轴范围在 D-CRIT (12) 中的起点降至窗号 524288，合并范数至多 0.000002。
+Headline (one sentence): 在第 524288 窗起分别控制长轴和至 (19) 余集的短轴。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): MOMENTS §3 (13)。任意有限惰性面板、任意固定 parity 和每颗的固定 targets，在同一原始 schedule C 历史上，合并所有 X=2^j<p≤2X、j≥524288、A≤X^(1/8) exp(−0.39√log X) 的标签，∑κ_q E α_q² 的平方根至多 2·10^−6。
+Exact statement(s): (06) MOMENTS §3 (13)。任意有限惰性面板、任意固定 parity 和每颗的固定 targets，在同一原始 schedule C 历史上，合并所有 X=2^j<p≤2X、j≥524288、A≤X^(1/8) exp(−0.39√log X) 的标签，∑κ_q E α_q² 的平方根至多 2·10^−6。 (07) SHORT §1 的 (19)–(20)。任意固定 parity、targets 及有限惰性面板的同一原始历史中，合并 j≥524288、X^0.115<A≤Z 且不满足 (19) 的标签，实际二阶矩的加权平方根至多 3·10^−7。两行参数逐项见 SHORT §1。加 P-GRH-06，所有 A≤Z_* 的合并范数至多 2.3·10^−6。
 Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、P-GRH-05；746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P209 (W1)–(W4)、P212 (W7)、D-CRIT §§2–5、10。无外部输入。
-Proof location (section numbers of this report): MOMENTS §§1、3.1–3.4，(16)–(18)。
-Most fragile step: 对所有窗的例外及小 top 合并再用真实二阶矩的线性界，不能逐项操作 (9)。
-Numerical checks done (what, code location, result): python3 -I -B -S code/long.py 核有理常数、11518 个标签、83530 个有序项、2484 次光滑因子选择，全通过。
-What this does NOT show: 不是原 (W6) 在同一起点的 Y 上界，也未将 p 起点降至可筛范围。
-Inputs still missing for the target: 其它短轴、桥段与总余量。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 从此处分离更短轴，用有权分裂计数及非零交点处理。
-=== END CARD ===
-
-=== RESULT CARD ===
-Claim ID: P-GRH-07
-Lane / sub-task / target: A / 中等半指数 / N-COND
-Headline (one sentence): 从 j=524288 起把实际 (12) 的覆盖范围推进至 A≤X^(7/40)/(1+log X)，随后到 1/5 的显式对数损失以内。
-Claim type: CONDITIONAL
-Polarity: POSITIVE (toward (N))
-Exact statement(s): SHORT §1 的 (19)–(20)。任意固定 parity、targets 及有限惰性面板的同一原始历史中，合并 j≥524288、X^0.115<A≤Z 且不满足 (19) 的标签，实际二阶矩的加权平方根至多 3·10^−7。两行参数逐项见 SHORT §1。加 P-GRH-06，所有 A≤Z_* 的合并范数至多 2.3·10^−6。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、05、06；746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P20 (T1)、P216 §1 因子论证、P217 区分目标的方法，D-CRIT §§2–5、10。无外部输入。
-Proof location (section numbers of this report): SHORT §§1.1–1.3。
-Most fragile step: P216 的实参数范围，允许 [a,b] 整除 M 而 ab 不整除 M。非零交点界只在完整环面调用。
-Numerical checks done (what, code location, result): python3 -I -B -S code/short.py 核两组常数、20989 个真实半指数因子对和 4727 组形式面板，全部通过。
-What this does NOT show: 未处理 (19) 的全部非零目标，未证明任意更大半指数可接受。
-Inputs still missing for the target: 极短阶、临界投影、计算终点至 2^524288 的桥段。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、P-GRH-05；746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P209 (W1)–(W4)、P212 (W7)、D-CRIT §§2–5、10。无外部输入。 另用基线 P20 (T1)、P216 §1、P217。
+Proof location (section numbers of this report): (06) MOMENTS §§1、3.1–3.4，(16)–(18)。 (07) SHORT §§1.1–1.3。
+Most fragile step: (06) 对所有窗的例外及小 top 合并再用真实二阶矩的线性界，不能逐项操作 (9)。 (07) P216 的实参数范围，允许 [a,b] 整除 M 而 ab 不整除 M。非零交点界只在完整环面调用。
+Numerical checks done (what, code location, result): (06) python3 -I -B -S code/long.py 核有理常数、11518 个标签、83530 个有序项、2484 次光滑因子选择，全通过。 (07) python3 -I -B -S code/short.py 核两组常数、20989 个真实半指数因子对和 4727 组形式面板，全部通过。
+What this does NOT show: (06) 不是原 (W6) 在同一起点的 Y 上界，也未将 p 起点降至可筛范围。 (07) 未处理 (19) 的全部非零目标，未证明任意更大半指数可接受。
+Inputs still missing for the target: (06) 其它短轴、桥段与总余量。 (07) 极短阶、临界投影、计算终点至 2^524288 的桥段。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 尝试将固定短阶的整除上界与真实低位投影合并。
 === END CARD ===
@@ -151,35 +133,17 @@ Proposed next sub-task (at most 3 lines): 停止只靠逐模数人数和两条�
 === RESULT CARD ===
 Claim ID: P-GRH-10
 Lane / sub-task / target: A / 临界带的 top 与两轴的素因子 / N-COND
-Headline (one sentence): 在确定的余集中，A≤X^0.205 强制两颗彼此接近的大素因子，其余行可从原 (12) 中小代价分出。
+Headline (one sentence): (27) 外有显式价格，配合约数权还可消去 (33) 的整个区间。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): BALANCE (27)–(29)。V=log X≥10^15、X^0.115<A≤X^(9/40)/P，删去 (27) 之外的全部标签，在任意固定 targets、同一原历史下合计范数 <10^−14。余集在 A≤X^0.205 时 l1/l2<Q^201。
+Exact statement(s): (10) BALANCE (27)–(29)。V=log X≥10^15、X^0.115<A≤X^(9/40)/P，删去 (27) 之外的全部标签，在任意固定 targets、同一原历史下合计范数 <10^−14。余集在 A≤X^0.205 时 l1/l2<Q^201。 (11) BALANCE (33)。令 V=log X，L=log V≥100000，γ=2·8^(1/4)−3/4，Δ=V^(1/γ)/(e^160 L^6)，所有这样的窗中 X^0.115<A≤X^0.2 exp(Δ) 合并范数 <2·10^−14，对每个有限面板、所有 parity 和固定 targets、同一全体历史成立。
 Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、05、07。746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P20、P216、P226–227。
-Proof location (section numbers of this report): BALANCE.md §§1.1–1.4。
-Most fragile step: q|AB 时 e 不能取走 q，q∤AB 时 v/n≤1/q，误差中分解数要计两种 b。
-Numerical checks done (what, code location, result): code/balance.py，仿射边界、22,210 个真实 d 与 1,008 个形式行，六分支全覆盖。
-What this does NOT show: 没有从 (27) 排除 A>X^0.205，也没有得到 T 的原价上界。
-Inputs still missing for the target: (27) 本身，超出 Z 的大指标及桥段。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 以不同小素数权合并短阶乘积上界和分裂计数。
-=== END CARD ===
-
-=== RESULT CARD ===
-Claim ID: P-GRH-11
-Lane / sub-task / target: A / 原 (12) 越过 1/5 的区间 / N-COND
-Headline (one sentence): 互补约数和两种 inflation 权使可控上限越过 X^(1/5) 至少一个 exp((log X)^0.38) 因子。
-Claim type: CONDITIONAL
-Polarity: POSITIVE (toward (N))
-Exact statement(s): BALANCE (33)。令 V=log X，L=log V≥100000，γ=2·8^(1/4)−3/4，Δ=V^(1/γ)/(e^160 L^6)，所有这样的窗中 X^0.115<A≤X^0.2 exp(Δ) 合并范数 <2·10^−14，对每个有限面板、所有 parity 和固定 targets、同一全体历史成立。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、05、10。746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P20、P228–229。
-Proof location (section numbers of this report): BALANCE.md §§2.1–2.5。
-Most fragile step: 补集法 (37) 仅用于 Q 以上的素因子，B 的六颗大因子逐重剔除。两个不同的权用精确 3/4、1/4 合并。
-Numerical checks done (what, code location, result): code/interpolate.py，常数、37945 个约数项、10868 个真实权重和 4500 次卷积 PASS。
-What this does NOT show: 不能把额外的 log 增量换成固定正幂，未证 T。
-Inputs still missing for the target: (27) 剩下的非零区间及更大指标、桥段。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、05、07。746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P20、P216、P226–227。 另用基线 P228–229。
+Proof location (section numbers of this report): (10) BALANCE.md §§1.1–1.4。 (11) BALANCE.md §§2.1–2.5。
+Most fragile step: (10) q|AB 时 e 不能取走 q，q∤AB 时 v/n≤1/q，误差中分解数要计两种 b。 (11) 补集法 (37) 仅用于 Q 以上的素因子，B 的六颗大因子逐重剔除。两个不同的权用精确 3/4、1/4 合并。
+Numerical checks done (what, code location, result): (10) code/balance.py，仿射边界、22,210 个真实 d 与 1,008 个形式行，六分支全覆盖。 (11) code/interpolate.py，常数、37945 个约数项、10868 个真实权重和 4500 次卷积 PASS。
+What this does NOT show: (10) 没有从 (27) 排除 A>X^0.205，也没有得到 T 的原价上界。 (11) 不能把额外的 log 增量换成固定正幂，未证 T。
+Inputs still missing for the target: (10) (27) 本身，超出 Z 的大指标及桥段。 (11) (27) 剩下的非零区间及更大指标、桥段。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 为很大的半指数比较共同分裂模数、短阶和 q 三种信息。
 === END CARD ===
@@ -313,35 +277,17 @@ Proposed next sub-task (at most 3 lines): 针对早期窗研究按共同阶、�
 === RESULT CARD ===
 Claim ID: P-GRH-20
 Lane / sub-task / target: A / 原 (12) 的低位模数与分裂行和 / N-COND
-Headline (one sentence): 保留原历史可把短轴连续控制到 2/9−6 log_X Q，邻近上方只留四加十一的大因子形状。
+Headline (one sentence): (85) 约束余集，(90) 则在明列的远窗支付超过 2/9 的一个区间。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): RATIO (85)–(89)。log X≥10^15，X^0.115<A≤X^(9/40)/P，只保留 BALANCE (27) 兼 (85)。删去集合所有窗同一原历史合计范数 <2·10^−14，任意有限面板、固定 parity 及所有 targets。
+Exact statement(s): (20) RATIO (85)–(89)。log X≥10^15，X^0.115<A≤X^(9/40)/P，只保留 BALANCE (27) 兼 (85)。删去集合所有窗同一原历史合计范数 <2·10^−14，任意有限面板、固定 parity 及所有 targets。 (21) RATIO (90)，V=log X，log V≥200，Δ=V^ρ/(e^50(log V)^2)，ρ=3/(2·4^(1/3)+7/3)。每窗 X^0.115<A≤X^(2/9)exp(Δ) 的并在所有原历史下范数小于 3·10^−14。
 Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、05、10，746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P226 (C4)、P337 (I7)–(I8)。
-Proof location (section numbers of this report): RATIO.md §§1–5。
-Most fragile step: (87) 须保留格内自项，(88) 中 q 已固定，可用在 b 或 n/v 至少一边，(89) 必须对混合乘积成立。
-Numerical checks done (what, code location, result): code/ratiorows.py，9042 个投影、5120 个合成行和 589824 个混合因子通过。
-What this does NOT show: 尚未支付 (85)，未覆盖 A>X^0.225/P。不能以此按 T 原价结账。
-Inputs still missing for the target: 更大半指数、共同半指数以及早期窗。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 对 (85) 中四个大因子同时收取倒数权，越过 2/9 端点。
-=== END CARD ===
-
-=== RESULT CARD ===
-Claim ID: P-GRH-21
-Lane / sub-task / target: A / 原 (12) 的 2/9 端点 / N-COND
-Headline (one sentence): log log X≥200 时，原历史覆盖包括 2/9 在内并再乘一个超多对数因子的整段。
-Claim type: CONDITIONAL
-Polarity: POSITIVE (toward (N))
-Exact statement(s): RATIO (90)，V=log X，log V≥200，Δ=V^ρ/(e^50(log V)^2)，ρ=3/(2·4^(1/3)+7/3)。每窗 X^0.115<A≤X^(2/9)exp(Δ) 的并在所有原历史下范数小于 3·10^−14。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、11、17、19–20；746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P20 (T1)、P228。
-Proof location (section numbers of this report): RATIO.md §§6.1–6.4。
-Most fragile step: (93) 的短约数只给 N_0 在 R 以上的部分；Euler 积要除去 J_odd(R)，每个有效 z_k 都必须超过 R。高度侧不能对所有 A 重计 f。
-Numerical checks done (what, code location, result): code/four.py，534 个粗数支撑、10868 颗实际标签的幂次分配、4500 个卷积和常数均通过。
-What this does NOT show: ρ 是增量对数的指数，未覆盖 2/9 以上任何固定正幂，也不涉及零目标的大 C 难题。
-Inputs still missing for the target: 其它短轴和桥段。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03、05、10，746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P226 (C4)、P337 (I7)–(I8)。 另用 P-GRH-11、17、19，基线 P20 (T1)、P228。
+Proof location (section numbers of this report): (20) RATIO.md §§1–5。 (21) RATIO.md §§6.1–6.4。
+Most fragile step: (20) (87) 须保留格内自项，(88) 中 q 已固定，可用在 b 或 n/v 至少一边，(89) 必须对混合乘积成立。 (21) (93) 的短约数只给 N_0 在 R 以上的部分；Euler 积要除去 J_odd(R)，每个有效 z_k 都必须超过 R。高度侧不能对所有 A 重计 f。
+Numerical checks done (what, code location, result): (20) code/ratiorows.py，9042 个投影、5120 个合成行和 589824 个混合因子通过。 (21) code/four.py，534 个粗数支撑、10868 颗实际标签的幂次分配、4500 个卷积和常数均通过。
+What this does NOT show: (20) 尚未支付 (85)，未覆盖 A>X^0.225/P。不能以此按 T 原价结账。 (21) ρ 是增量对数的指数，未覆盖 2/9 以上任何固定正幂，也不涉及零目标的大 C 难题。
+Inputs still missing for the target: (20) 更大半指数、共同半指数以及早期窗。 (21) 其它短轴和桥段。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 对 (85) 的剩余高 d 行区分其两轴共享的因子。
 === END CARD ===
