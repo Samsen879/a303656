@@ -2,63 +2,75 @@
 
 ## 1. 一句话结论
 
-**C 档（阶段性）**。在指定 GRH 下，原 D-CRIT (12) 已归约到一条显式的算术不等式 [S₁₇](RESIDUE.md)，允许偏差 .0296，尚未证明 GRH 本身足以给出这条界。
+**C 档（阶段性）。** 在下述 GRH 下，原 (12) 到 (N) 的证明只缺一条明确的算术不等式 [$(297)$](HITFLOW.md)；所有 top 至 $2^{38}$ 的原价已经算完，尚未从 GRH 证明无穷尾满足它。
 
 ## 2. GRH 假设原文
 
 > 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
 
-以下记作 $\mathrm{GRH}_{9,25}$。沿用 [P212](../n-tail-20261213/WEIGHTED.md)，没有增添其它零点假设。基线为 746e4ff051208df29c8ecaf2069cc1875ced14c8。A303656、(N) 和 T 的状态均为 OPEN。审阅状态只指已有 AI 审阅，本文尚待人工核查。
+下文记作 $\mathrm{GRH}_{9,25}$。沿用 [P212](../n-tail-20261213/WEIGHTED.md)，不增加零点假设。基线为 746e4ff051208df29c8ecaf2069cc1875ced14c8。A303656、(N)、T 均为 OPEN。项目既有审阅指 AI 审阅，此处无人工核准声明。
 
-## 3. 定理与待证输入
+## 3. 定理与待证算术命题
 
-### 3.1 条件归约（P-GRH-57 · CONDITIONAL）
+### 3.1 CONDITIONAL
 
-在 §2 的假设下，若再有 §3.2 的 $\mathbf S_{17}$，则对每个 $c=(c_1,c_2)\in\{0,1\}^2$、每个有限互异惰性素数集 $P$ 和所有一次选定的 $z_p\in\mathbb F_p$，有
+在 $\mathrm{GRH}_{9,25}$ 下，若 §3.2 的 $\mathbf S_{\rm hit}$ 成立，则 [D-CRIT §10 (12)](../../wave4/rounds/R01/S1-A-D-CRIT/report.md) 在原 schedule C、同一个新旧全体历史下，对每个有限面板的新集 $V$ 有 $B_V<1/25$。因而得到 **(N)**。即对每个 $c=(c_1,c_2)\in\{0,1\}^2$、每个有限互异惰性素数集 $P$ 和所有一次选定的 $z_p\in\mathbb F_p$，有
 $$
  \exists(a,b)\in\mathbb Z^2\quad\forall p\in P,\qquad
        3^{c_1}9^a+5^{c_2}25^b\ne z_p\pmod p .
 $$
-可取 $a,b$ 为两轴公共周期内的非负代表。这里惰性指 $p>3,\ p\equiv3\bmod4$。这就是 (N)。结合已审阅的 P1 正向，得到 LP。若再用 A2 和 V，得到
+可取两轴周期内的非负代表。再用 P1 正向得 LP，另加 A2、V 得
 $$
  E=\{n>1:n\ne u^2+v^2+3^s+5^t\ \text{对所有非负整数 }u,v,s,t\},
  \qquad \#(E\cap[2,x])=o(x).
 $$
-此处有一个附加的未证输入 $\mathbf S_{17}$，**未得到单独的 $\mathrm{GRH}_{9,25}\Rightarrow(N)$**。
+这里有一条未证的附加假设。**没有得出单独的 $\mathrm{GRH}_{9,25}\Rightarrow(N)$，也没有得出 T。**
 
-### 3.2 算术不等式的量词和形式
+### 3.2 唯一待证输入 $\mathbf S_{\rm hit}$
 
-采用 [RESIDUE §§1.1–1.3](RESIDUE.md) 的全部显式定义，取 $Q=30001,\ \mathcal L=\{(38,54,127,3,31)\}$。写
-$M=(p-1)/2,\ h=\operatorname{ord}_p9,\ g=\operatorname{ord}_p25,\ D=[h,g],\ C=M/D,\ q=P^+(D),\ r=D/q^{v_q(D)}$。
-原 schedule C 为 $\delta_q=1/4$ 对 $q\le31$、其余 $1/2$。令 $I(r)=\prod_{\ell\mid r,\ \ell\ {\rm prime}}(1-\delta_\ell)^{-1},\ \kappa_q=1/(4\delta_q(1-\delta_q)),\ d_D=\kappa_q I(r)/D$。在每个奇素数 $q$ 和仅有较小奇素因子的 $e\ge1$ 上，取有限支撑有理数 $0\le t_{qe}\le5$，
+惰性素数为 $p>3,\ p\equiv3\bmod4$。记
 $$
-   j(e)=\sum_{l\mid e}\mu(e/l)l/I(l),\quad
-   \sum_{q,e}\kappa_q t_{qe}^2/j(e)\le1,\qquad S_D(t)=\sum_{e\mid r}t_{qe}.
+ h=\operatorname{ord}_p9,\quad g=\operatorname{ord}_p25,\quad
+ D=[h,g],\quad k=D/(h,g),\quad C=(p-1)/(2D),\quad
+ q=P^+(D),\quad L_p=q^{v_q(D)},\quad r=D/L_p .
 $$
-待证的是对每个 $c$ 和每个这样的 $t$ 都有
+$\delta_q=1/4$ 对 $q\le31$，其余为 $1/2$。$I(r)=\prod_{\ell\mid r,\ \ell\ {\rm prime}}(1-\delta_\ell)^{-1}$，$\kappa_q=1/(4\delta_q(1-\delta_q))$。前缀 $P_{38}$ 取 $10^7<p\le2^{38}$。对每个整数 $n\ge38$ 和每个 $c$，取余下候选 $2^{38}<p\le2^n$。
+
+1. 先按 [HISTORY §4.1](HISTORY.md) 的 $G^+$、(289) 及该节最后的取小，得到零和非零两套有理数 $s_{i,p},g_{i,p}$。只在 $i=0$ 检验 $(3^{c_1}5^{c_2})^D=-1\bmod p$，不符时零类型取 0。已付类型也取 0。删除范围为 [ALLOWANCE §1](ALLOWANCE.md) 和 [POWER (286)](POWER.md)。还可按 [CORRIDOR §3](CORRIDOR.md) 删去 (280) 及其有限段。以下以不做最后这项额外删除的版本为准。
+2. 每颗选 $0\le\lambda_{0,p},\lambda_{1,p},\eta_p\le1,\ \lambda_{0,p}+\eta_p\le1$，分别代表投影和零线。按 [HITFLOW (295)](HITFLOW.md) 对两种类型的投影权取最大得到 $z'_p$，对剩余的一次和权取最大得到 $u_p$，另以 $v_p=g_{0,p}\eta_p$ 记零线权。写
 $$
- \sum_{p>10^7\ {\rm inert}} d_{D_p}\min(5b_p,\gamma_p S_{D_p}(t))
- -\sum_{j\ge38,\sigma} R_{j\sigma} B_{j\sigma}(t)
- -\sum_{D>1\ {\rm odd}} d_D F^\circ(D) S_D(t)
- \le .0296 .
+ U_{qe}=\sum_{p:q_p=q,\ e\mid r_p} I(r_p)z'_p/D_p,\qquad
+ C_1=\sum_p\kappa_{q_p} I(r_p)u_p/D_p .
 $$
-第一项只检验素数、阶、固定幂的符号、约数和大小。$b_p,\gamma_p$ 是 (219) 的两个系数，已收前缀、面板和已付类型不再收取。第二项在同一联合 gcd 类中将真计数乘以校准模型的平均价格。第三项取 (217) 的固定序列。每项作为非负和分别取极限。没有任意 targets、适应测度或历史。完整有限截断量词、等价的凸最小化式 (224) 见 [RESIDUE §3](RESIDUE.md)。单格给出的必要条件见 [OBSTRUCTION (226)](OBSTRUCTION.md)。
+3. $q$ 处内积用权 $\kappa_q j(e)$，$j(e)=\sum_{d\mid e}\mu(e/d)d/I(d)$。取 $P_{38}$ 的 (9) 原价 $Y_q$，以及以 [MIXED (234)](MIXED.md) 的 $\gamma$ 代替 $z'$ 的前缀投影 $v^P$。令 $y_q=\min(\sqrt{Y_q},\|v^P\|_q)$，并取
+$$
+ K^2=\sum_q\left(y_q^2+\|U\|_q^2+
+    2\min(y_q\|U\|_q,\langle v^P,U\rangle_q)\right),\qquad K\ge0 .
+$$
+4. $\mathcal H_{\beta,\rho,\sigma}(v)$ 是 [HITFLOW §1.1 (292)–(294)](HITFLOW.md) 的有限有理排序。零线读模 $D$ 的 $9^A=25^B\bmod p$，$A=2x+c_1,\ B=2y+c_2$，取过点的最大权。转移只读当前块各点的这个值和后续值。本步保留历史可能使用的全部候选，包括已付项。
+
+**命题。** 对每个上述 $n,c$，存在第 2 步的变量和 $0\le\beta<1,\ 0\le\rho,\sigma\le1$，全部为 $2^{-6n}$ 的整数倍，满足
+$$
+        .001642 + K + 5C_1+5\mathcal H_{\beta,\rho,\sigma}(v)
+                                      <(1-\beta)/5 .                 \tag{297}
+$$
+这是每个有限截断上一条代数数比较，无须假设随 $n$ 一致的严格差。没有目标 $z_p$ 或未知历史的量词。更方便但较强的**充分检验**是只取两种 $\lambda=1$、其它变量全零，证明 $\|U\|\le.1021$；再一个方案是证 [HISTORY (274)、(288)](HISTORY.md) 第一行的有理参照偏差 $\le.0460$（有限网格另有 $2^{1-2n}$）。两者不要求同时成立。都不把外推当作上界。
 
 ## 4. 证明
 
-### 4.1 按原历史反证
+### 4.1 从 (297) 到 (N)
 
-1. [D-CRIT §§2–6、10](../../wave4/rounds/R01/S1-A-D-CRIT/report.md) 在所有素数的同一个先前历史下，按递增素数一次揭示完整 primary 块。对 $U$ 记真实并集的条件比例为 $\alpha_{U,q}$，令 $\mathcal N(U)^2=\sum_q\kappa_q\mathbb E_{P_{q^-}}\alpha_{U,q}^2$。旧集 $p\le10^7$ 有 $B_O<.64$，故新集只须 $\mathcal N<.2$。如此总坏质量严格小于 $(.8+.2)^2=1$，给共同避点。只用原 (12)，不抬阈值。前缀可用 [MOMENTS (8a)](MOMENTS.md) 中的原价 (9) 平方上界。
-2. 若新集 $\mathcal N=n\ge.2$，实际并集比例除以 $n$ 得同一个非负检验，逐点不超过 5。[CAPPED (183)–(186)](CAPPED.md) 用共同低位的内积上界和有限凸最小化，给一个共同 $t$ 和分组模长 $w_G\ge|t|_G,\sum w_G^2=1$。由 [UNIFORM (173)](UNIFORM.md)、[SUPPORT](SUPPORT.md) 的真实条件投影和目标大小限制，每颗只需收 (219)，无需在各行选择不同目标。实向量可按有限截断用有理下逼近。
-3. [ALLOWANCE (215)](ALLOWANCE.md) 付 $.001642$。其 §1.1 逐行列出各 $(m,u,v)$ 的两域调用及第一域 $(1,1,1)$ 的 RH。包括 $j\ge1152$ 的部分零目标、$j\ge600$ 的部分非零目标及远端的大半指数估计。$j\ge2^{51}$ 付至 $A=M/\max(h,g)\le X^{.23069}$，$j\ge2^{262}$ 另付零类型 $C\le X^{.2494}$、非零类型 $A\le X^{.251}$。支持分配 (207)–(209) 只在反证中收一次和。
-4. 模型取全部奇 $M,\ N=2M+1,\ h,g\mid M$，权 $L(M)\varphi(h)\varphi(g)/(M^2\log N)$，其中 $L(M)$ 见 [CALIBRATION (194)](CALIBRATION.md)。[MAIN (198)](MAIN.md) 给完整参照范数 $<.084637858$，(217) 另给 $<.007297677$，此两处只用 $(1,1,1)$ 第一域 $\zeta_{\mathbb Q}$ 的 RH。[ATOMS (201)–(203)](ATOMS.md) 对各类的 $(D_0r,A_0s,B_0t)$ 两域用 GRH，证明 $.996\le R/P\le1.004$。它控制整类质量，类内协方差仍须 (220)。有限面板以 $.996$ 先扣模型再收正偏差，和 (220) 内模型的候选互不重叠。
-5. 设 $y_G,m_G,f_G,\eta_G$ 分别为前缀、校准主项、(217)、面板正偏差的分组范数上界。[RESIDUE §§2–3](RESIDUE.md) 逐项合并给
+取一个反例，选 $n$ 包含整个面板。在累计新集平方费用首次达到 $1/25$ 的轮 $q_*$ 停下，**保留整轮**，此前所有目标和转移不动。以 $t_\ell$ 和 $a_\ell$ 表示当前状态下新集与总坏集的本轮 Haar 比例，$n_*^2=\sum_{\ell\le q_*}\kappa_\ell\mathbb E t_\ell^2$。有 $n_*\ge1/5$，先前各轮的 $t_\ell^2$ 总价小于 $1/25$，$(a_\ell-t_\ell)^2$ 的总价小于 $16/25$，后者来自 D-CRIT §10 的旧集证书。
+
+* [ALLOWANCE (215)](ALLOWANCE.md) 和 [POWER §1](POWER.md) 在与 $t/n_*$ 的内积中共付 $.001642$。前六行用范数，支持分配用一次和。分裂工具为 [SPLIT (3)](SPLIT.md) 的自证显式估计。次数和判别式对实际使用的奇模数按该篇 §2 核，$i$ 的扩域分别处理。具体 GRH 使用点在 ALLOWANCE §1.1 逐行列出。依次为 $(Cd,C,C)$，$([u,w],u,w)$，$(Cd,C,C),(Ad,A,1),(u_1\ell,u_1,\ell)$，$(Ad,A,1),([u,w],u,w),([qd,u,w],u,w)$，$([u,v],u,v)$ 以及相应交换后两参数的两域；大素数加权和用 $(1,1,1)$ 第一域 $\zeta_{\mathbb Q}$ 的 RH。这里的约数变量各取被引用行中的范围。(286) 重用最后这笔两域的估计，加入一个由真实混合幂的整数高度支付的项。例如在 $j\ge2^{262}, C\le D,\ q\ge D^{.931}$ 已付非零类型。新增 (298) 仅用确定性算术。
+* 在每个新点上，对真实命中类型按 (295) 分配。由 [CAPPED (184)](CAPPED.md)、[MIXED (234)](MIXED.md) 和 [HITFLOW §2.2](HITFLOW.md)，前缀与投影项合计的实际范数至多 $K$，一次和项乘 $t_\ell\le1$ 后至多 $C_1$。低位共同模数通过条件投影计算，未假定适应后测度上各素数独立。
+* 对留下的零类型，若新点命中，其剩余份额被同一点零线的最大权 $H_\ell$ 覆盖。设 $E_\ell$ 是本轮新坏集。则 (291) 的 $Z=\sum_{\ell\le q_*}\kappa_\ell\mathbb E[t_\ell\int\mathbf1_{E_\ell} H_\ell]$ 支付这笔贡献。真实转移的总坏点集包含 $E_\ell$，在 (292) 取实际点数和集合，再从停止轮向前迭代，即 $Z\le\beta n_*^2+\mathcal H_{\beta,\rho,\sigma}$。排序最大值的证明见 (294)。
+
+把新集并集比例与自身作内积，得到
 $$
- .2\le n\le .0296+\underbrace{.001642+
-       \left(\sum_G(y_G+1.004m_G+f_G+\eta_G)^2\right)^{1/2}}_{U}
-   \le .199900889099 .
+ (1-\beta)n_*^2\le n_*(.001642+K)+C_1+\mathcal H_{\beta,\rho,\sigma}.
 $$
-矛盾。此处 $U\le .170300889099$。计入 [BRIDGE §6](BRIDGE.md) 后可另取 $Q=100001,\delta=.0290,\ U\le .170987830139$，此时 (220) 首项也须相应更改。两套数值不能混用。
+除以 $n_*$ 并用 $1/n_*\le5$，与 (297) 矛盾。因此每个有限面板都有 $B_V<.04$。由 D-CRIT (12) 和 (3)，总坏质量 $<(.8+.2)^2=1$，存在共同避点。简化检验只需 $.001642+\sqrt{.009264327851967869}+.1021<.2$。模型参照检验与 (297) 的比较见 HITFLOW §2.2。
 
 ### 4.2 后续蕴涵的精确范围
 
@@ -72,58 +84,68 @@ $$
 
 ## 5. 数值与重放命令
 
-仓库根运行下行，15 项 PASS。
+从仓库根运行，15 项 PASS。
 
 ~~~sh
 python3 -I -B -S analysis/wave4/tools/test_fibrekit.py
 ~~~
 
-下列命令均从本报告所在目录运行。完整重建的顺序见 [GRH §§5–8](GRH.md)、[BRIDGE §§2–6](BRIDGE.md)、[MAIN §4](MAIN.md) 和 [NATIVE §§3–5](NATIVE.md)，各大任务分开运行。用附带收据复核部分关键值的短命令如下。
+其余命令均从本报告目录运行。完整生成、散列、依赖和核验顺序见 [GRH §§5–10](GRH.md)、[BRIDGE §§1–8](BRIDGE.md)、[COMPLETE](COMPLETE.md)、[CORRIDOR](CORRIDOR.md) 和 [HISTORY §4.3](HISTORY.md)。只读命中行不能验证未遗漏。使用已有收据的部分复核如下。
 
 ~~~sh
 python3 -I -B -S code/split.py
-python3 -I -B -S code/progress.py 20
-python3 -I -B -S code/panel.py code/receipts/panel_38_54_127_3_31.csv
 python3 -I -B -S code/allowance.py
-python3 -I -B -S code/finalprice.py 17 1
-python3 -I -B -S code/finalprice.py 20 1
-python3 -I -B -S code/residue.py
-python3 -I -B -S code/escape.py
+python3 -I -B -S code/power.py
+python3 -I -B -S code/progress.py 35
+python3 -I -B -S code/bill.py 128 code/receipts
+python3 -I -B -S code/chrono.py
+python3 -I -B -S code/complete.py code/receipts/complete_*.csv
+python3 -I -B -S code/corridor.py full
+python3 -I -B -S code/orderprice.py suite 35 3
+python3 -I -B -S code/hitflow.py
+python3 -I -B -S code/measured.py report code/receipts/measured_222712_40000_16_*.csv
 ~~~
 
-* **有限计算。** P-GRH-01 复核 P208 的 94650316 颗及越界两颗，完整 $Y(F)\le .005181480011638148$。$2^{38}$ 以下已生成 5432816255 颗，P-GRH-59 给 $q<100001$ 的 1205330439 颗 $Y\le .009257787757231802$。$2^{38}$ 后的 $q\le31,\ D<2^{54},C\le127$ 正偏差范数 $<.000118443$。
-* **HEURISTIC。** Phase 0.5 的 W5 估计 .01279062，含 .00566 的双向交叉，低于 .038818519988250877。后续 429600000 次抽样，对 $2^{38}$ 后的原价含交叉估计 .00866–.00874。新算 $q\le9973$ 部分实测 .004001892，三个模型误差约 $-.21\%,-.20\%,+1.67\%$。原价与 (220) 的单位不同。稀有集中不在抽样误差界内。数据尚不支持 D 档。
+|项目|结果|状态|
+|---|---|---|
+|P211 的 $F$，含两颗越界素数|$Y(F)\le.005181480011638148$|[P-GRH-01](GRH.md) · FINITE COMPUTATION|
+|全部 $10^7<p\le2^{38}$|5432816255 颗，285236105247603 个有序项，$Y\le.009264327851967869$|[P-GRH-84](BRIDGE.md) · FINITE COMPUTATION|
+|新增段 $L$，双向交叉一并计算|$2Y(F,L)+Y(L)\le.004082847840329694$，P211 的充分余额为 $.034735672147921183$|[P-GRH-84](BRIDGE.md) · FINITE COMPUTATION|
+|$p>2^{38}$ 以后的两个小 top 范围|六段含复用共 61766 颗，$q\le7$ 接到 $2^{52}$，$q=11,13$ 接到 $2^{48}$|[P-GRH-89](CORRIDOR.md) · FINITE COMPUTATION|
+|当前命中与转移的共同排序|1392 个固定数量组合，144 个面板与停止轮组合，均通过|[P-GRH-88](HITFLOW.md) 的局部核验|
+
+**HEURISTIC。** Phase 0.5 的 W5 估计 .01279062，交叉约 .00566。更新后的 429600000 次抽取给 $2^{38}$ 以后原价含交叉约 .00866–.00874（$q\le10^8$）。三列对新算增量的相对差约 $-.2271\%,-.2126\%,+1.5740\%$。按最大实际端点落窗，第 31–37 窗总增量下降，但 $q\ge1009$ 的两个大组均上升。另 82560000 次抽取在 $D<2^{300},C\le4095,q\le10^8$ 用真阶给出投影范数约 .0698；$\|A-.996B\|$ 约 .00868。在 $C>511$ 只命中 43 次。不同核、正部和参考的数值不能相互代替。未见足以转 D 档的外推证据，也没有对稀有大 $C$ 集中的可靠排除。
 
 ## 6. 走不通的路线及原因
 
-原价 (9) 的跨窗合并未取得所需正定性。[GRH §§2–4](GRH.md) 列出 W5 的每笔交叉，说明 P207 在 $(n,n,1),(n,1,n)$ 第一域的 GRH 下越过 P196 的大阶必要条件。它不控制例外素数的加权集中。P212 的起点和余集仍不足以处理 (2)。[SPLIT](SPLIT.md) 自行推显式公式，没有依赖未核实的外部常数。
-
-[RESOLUTION (24)–(26)](RESOLUTION.md) 和 [OBSTRUCTION](OBSTRUCTION.md) 在 §2 的 GRH 下证明，只用已得的逐模数计数、同余位置和两轴 cyclotomic 高度，仍容许一种换底数表。它在一轮的真实平方费用大于 .10，在 $q=7,\ e=3^{20}$ 一格的 (220) 偏差大于 5.41797。此处 (24) 用 $(Dd,u,v)$ 两域，数值误差用 (3)、(23)、(201) 中各自 $(m,u,v)$ 两域。这个障碍给出了已证 GRH 估计还缺什么，未断言对原生底数 GRH 逻辑上不能给出更强结论。
+1. [GRH §§2–4](GRH.md) 列出 W5 每笔交叉。P207 在第一族 $(d,d,1),(d,1,d)$ 对应奇数分母的 Dedekind zeta GRH 下直接越过 P196 的大阶必要条件。例外素数仍可能在同一低位方向和多个 top 集中。P212 从 $j_0=2^{10017}$ 起只付长轴的内部项。原 (9) 也没有已证的跨窗正定性。
+2. [SPECTRUM (227)–(231)](SPECTRUM.md) 对 $(M,u,v)$ 两域的零点使用 GRH，取高度 $256\lceil\log_2(2M+1)\rceil$ 可把单候选分裂指示恢复到可取整。需要带符号的联合零点和控制，逐域绝对值的平方根误差无法支持这个精度。[OBSTRUCTION (226)](OBSTRUCTION.md) 给出了较早条件的单格压力测试。
+3. [REPEATED (275)–(276)](REPEATED.md) 给出严格的方法限制。仅在改动前的真实域使用 §2 假设，方向计数通过 [SUBFIELD §1.4](SUBFIELD.md) 使用 $(Dd,u,u)$ 的两族，$u\mid D$；选取辅助素数用 $(1,1,1)$ 两域。把稀少位置的底数同时升至依赖 $p$ 的幂后，保留 (255)、(256)、混合整数高度 (261)、联合次数界 (275) 和右半平面全部形式零极点，却能使原核对一组固定零目标的平方费用大于 $.13F$，其中 $F$ 可任意大。故仅靠这些信息不能推出 (297)。形式改动不能保留原函数方程与带符号显式公式。**未证明 GRH 对真实的 9、25 在逻辑上不蕴涵 (297)。** 这是上述已证推论的局限。
 
 ## 7. 人工最该先查的三处
 
-1. [SPLIT §§2–4](SPLIT.md) 的零点重数、Gamma 差和 [ATOMS §2](ATOMS.md) 的类误差。
-2. [CAPPED §1](CAPPED.md) 同一历史下的截顶与 [RESIDUE §2](RESIDUE.md) 两次扣款的范围。
-3. [MAIN §§2–4](MAIN.md) 的无限尾项和向外取整，以及 (221) 分组与真素数面板的衔接。
+1. [SPLIT §§2–4](SPLIT.md) 的两域零点重数和显式误差，以及 [POWER §1](POWER.md) 在同一分裂矩中增加混合高度的余量。
+2. [HITFLOW §§1–2](HITFLOW.md) 对新旧坏集、同一真实历史、停止轮和零类型重合的处理，尤其是 (290)、(293)、(295)。
+3. [BRIDGE §8](BRIDGE.md) 对两个越界标签和有序交叉项的记账，以及 [REPEATED §§2–4](REPEATED.md) 的形式表究竟保留了哪些信息。
 
 ## 8. 唯一最好的下一步
 
-控制 (223) 中带符号的类内和，保留固定底数的联合 Euler 系数，以 (226) 的单格集中作为必要检验。
+约束未付零线在真实底数下的联合重数，保留不同 $D$ 在同一低位方向的关联。优先检验 (277) 那类同时共享多个低位、却分散在不同 top 的簇。检验需要使用改底数时确实被破坏的算术恒等式。
 
 === RESULT CARD ===
-Claim ID: P-GRH-57
-Lane / sub-task / target: A / 类内偏差归约 / N-COND
-Headline (one sentence): 在所列 GRH 下，任何原 (12) 的反例均推出某个非负有理检验的 (220) 失败。
+Claim ID: P-GRH-88
+Lane / sub-task / target: A / 原核的当前命中与后续历史 / N-COND
+Headline (one sentence): 当前的坏点同时限制零线贡献与下一步偏置，(297) 不再需要模型参照。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): RESIDUE §§1–3，在 (221) 的 U+δ<.2 时，原新集范数 ≥.2 蕴涵存在 c,t 使 (220) 左边 >δ。特别 (218) 取 δ=.0296 可用。等价算术检验为 (224)，不是等价于 (N)。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 只使用 ALLOWANCE §1.1 所列域、(121) 的第一域 (1,1,1)、ATOMS §2 的各 (D_0 r,A_0 s,B_0 t) 两域。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §10 (12)、P-NTAIL-93，P-GRH-47–51、53–56。
-Proof location (section numbers of this report): RESIDUE.md §§1–3。
-Most fragile step: 在 (222) 内外候选完全不交，分母却要保留全类。按所有有限面板同一历史的 n≥1/5 导出 t，不能在单个子面板随意截顶。
-Numerical checks done (what, code location, result): code/finalprice.py 17 1 给 U≤.170300889099。code/residue.py 核 12022 个形式阶对，25 个联合类，79 颗真素数，16 个有理恒等式，4 个严格截顶。
-What this does NOT show: 未证 (220) 或 T。δ 也不是 W5 的原价余量。
-Inputs still missing for the target: 仅 S₁₇，即 (218)、(220) 指定的算术不等式，或同一族中另一个合格实例。
+Exact statement(s): (290)–(294) 不需 GRH。(297) 蕴涵原 (12) 全体历史的新集平方价 <.04，进而给 (N)。P-GRH-86 第一行假设 (274) 蕴涵 (297)。候选的 (295) 全投影范数 ≤.1021 是另一充分输入。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另需对每个整数 $n\ge38$、$c\in\{0,1\}^2$，存在 (295) 三份变量、$0\le\beta<1$ 与 $0\le\rho,\sigma\le1$，均在 $2^{-6n}$ 网格，满足 $.001642+K+5C_1+5\mathcal H_{\beta,\rho,\sigma}((v_p)_p)<(1-\beta)/5$，定义见 HITFLOW §§1.1、2.1。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10，P-GRH-47、55、65、77–80、84–86。
+Proof location (section numbers of this report): HITFLOW.md §§1–2。
+Most fragile step: 本轮的乘子为新集比例，转移用新旧并集，(290) 两份罚项在停止轮前终止。
+Numerical checks done (what, code location, result): code/hitflow.py 核 1392 组数量，144 个停止实例，3366 个一次和分配及表中常数。
+What this does NOT show: 模型吻合不能替代 (297)。形式表的原历史超支仍在。
+Inputs still missing for the target: 在真实大阶和大 C 上验证 (297)。
 Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 核 (220) 对局部集中障碍的敏感度，并将未收前缀移入 y_G。
+Proposed next sub-task (at most 3 lines): 用真前缀实算的全投影增量核对 (297) 的首个非空实例。
 === END CARD ===
