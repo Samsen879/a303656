@@ -6,18 +6,18 @@
 #include <sys/resource.h>
 using namespace std;
 using namespace packed;
-using Big=__uint128_t;
+using GenWide=__uint128_t;
 using I=uint32_t;
 
 struct Arithmetic{
     Word p,r,neg;
-    explicit Arithmetic(Word p0):p(p0),r((Big(1)<<64)%p),neg(1){
+    explicit Arithmetic(Word p0):p(p0),r((GenWide(1)<<64)%p),neg(1){
         for(int j=0;j<6;j++)neg*=2-p*neg;
         neg=0-neg;chk(neg*p==~Word(0));
     }
     inline Word mul(Word a,Word b)const {
-        Big z=Big(a)*b;
-        Word t=(z+Big(Word(z)*neg)*p)>>64;
+        GenWide z=GenWide(a)*b;
+        Word t=(z+GenWide(Word(z)*neg)*p)>>64;
         return t>=p?t-p:t;
     }
     bool one(Word base,Word n)const{
@@ -46,13 +46,8 @@ struct Factorization{
         return {q,p,M/h,M/g};
     }
 };
-int main(int argc,char **argv){
-    if(argc!=4)throw invalid_argument("lo hi path");
-    Word lo=stoull(argv[1]),hi=stoull(argv[2]);
-    chk(lo>=10000000&&lo<hi&&hi<=(1ull<<39)&&hi-lo<=(1ull<<31)&&lo%4==0&&hi%4==0);
-    rlimit lim{2016ull<<20,2016ull<<20};chk(!setrlimit(RLIMIT_AS,&lim));
-    auto start=chrono::steady_clock::now();
-    auto elapsed=[&](){return chrono::duration<double>(chrono::steady_clock::now()-start).count();};
+static vector<Entry> generate_rows(Word lo,Word hi){
+    chk(lo>=10000000&&lo<hi&&hi<=(1ull<<42)&&hi-lo<=(1ull<<31)&&lo%4==0&&hi%4==0);
     vector<I> primes;
     for(Word i=3;i*i<hi;i+=2){
         bool yes=true;
@@ -76,6 +71,17 @@ int main(int argc,char **argv){
         }
         u=v;
     }
+    return rows;
+}
+#ifndef BRIDGE_GENERATOR_ONLY
+int main(int argc,char **argv){
+    if(argc!=4)throw invalid_argument("lo hi path");
+    Word lo=stoull(argv[1]),hi=stoull(argv[2]);
+    chk(lo>=10000000&&lo<hi&&hi<=(1ull<<39)&&hi-lo<=(1ull<<31)&&lo%4==0&&hi%4==0);
+    rlimit lim{2016ull<<20,2016ull<<20};chk(!setrlimit(RLIMIT_AS,&lim));
+    auto start=chrono::steady_clock::now();
+    auto elapsed=[&](){return chrono::duration<double>(chrono::steady_clock::now()-start).count();};
+    auto rows=generate_rows(lo,hi);
     double sieve=elapsed();
     sort(rows.begin(),rows.end());
     Writer out(argv[3],lo,hi,rows);
@@ -93,3 +99,4 @@ int main(int argc,char **argv){
     cerr<<lo<<" "<<hi<<" rows "<<j<<" bytes "<<out.head.pos[packed::count]<<" sieve "<<sieve
         <<" wall "<<elapsed()<<" peak KiB "<<ru.ru_maxrss<<"\n";
 }
+#endif

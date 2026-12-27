@@ -17,9 +17,20 @@ struct Entry {
     bool operator<(const Entry& t) const {return std::tie(q,p)<std::tie(t.q,t.p);}
 };
 inline void chk(bool ok) { if(!ok)throw std::logic_error("packed data invariant"); }
+#ifdef BRIDGE_MEMORY
+constexpr unsigned maxbits=42;
+constexpr unsigned divcap=8192;
+constexpr unsigned rootlimit=1048576;
+constexpr Word lastcut=1ull<<41;
+#else
+constexpr unsigned maxbits=39;
+constexpr unsigned divcap=2048;
+constexpr unsigned rootlimit=524288;
+constexpr Word lastcut=1ull<<40;
+#endif
 constexpr Word cuts[]={3,5,37,101,251,401,601,751,1001,1401,2001,3001,5001,7501,
     9974,15001,20001,30001,50001,70001,100001,150001,200001,300001,500001,700001,
-    1000001,2000001,4000001,8000001,1ull<<24,1ull<<27,1ull<<30,1ull<<33,1ull<<37,1ull<<40};
+    1000001,2000001,4000001,8000001,1ull<<24,1ull<<27,1ull<<30,1ull<<33,1ull<<37,lastcut};
 constexpr int count=sizeof(cuts)/sizeof(Word)-1;
 constexpr Word magic=2026122601ull;
 #ifdef BRIDGE_FRAMES
@@ -73,7 +84,11 @@ struct File {
     void resetFrame(){}
     bool ended()const{return true;}
 #endif
+#ifdef BRIDGE_MEMORY
+    File(std::string name,const char *mode):f(buffer_file(name,mode)){chk(f);}
+#else
     File(std::string name,const char *mode):f(fopen(name.c_str(),mode)){chk(f);}
+#endif
     File(const File&)=delete;
     File& operator=(const File&)=delete;
     void close(){if(f){chk(!fclose(f));f=nullptr;}}
@@ -114,7 +129,7 @@ struct Reader: File{
     int slice=-1;
     explicit Reader(std::string name):File(name,"rb"){
         chk(fread(&head,sizeof head,1,f)==1&&(head.version==magic||head.version==output_version));
-        chk(head.lo%4==0&&head.hi%4==0&&head.lo<head.hi&&head.hi<=(1ull<<39));
+        chk(head.lo%4==0&&head.hi%4==0&&head.lo<head.hi&&head.hi<=(1ull<<maxbits));
         chk(head.pos[0]==sizeof head&&!head.rows[0]);
         chk(!fseek(f,0,SEEK_END)&&Word(ftell(f))==head.pos[count]);
         for(int i=0;i<count;i++)

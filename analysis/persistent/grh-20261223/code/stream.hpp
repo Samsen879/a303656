@@ -7,9 +7,9 @@ namespace packed{
 struct Blocks {
     std::vector<std::unique_ptr<Reader>> parts;
     Word limit;
-    Blocks(int n,std::string prefix=".work/p"){
-        chk(1<=n&&n<=256);
-        for(int i=0;i<n;i++){
+    Blocks(int n,std::string prefix=".work/p",int first=0){
+        chk(0<=first&&first<n&&n<=(1<<(maxbits-31)));
+        for(int i=first;i<n;i++){
             parts.emplace_back(new Reader(path(prefix,i)));
             const auto &h=parts.back()->head;
             chk(h.lo==border(i)&&h.hi==border(i+1));

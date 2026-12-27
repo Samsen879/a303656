@@ -66,7 +66,7 @@ struct Totals{
 struct Worker{
     struct Slot{I now,pos;};
     static constexpr I bits=22,mask=(1u<<bits)-1;
-    Node ds[2048];
+    Node ds[divcap];
     vector<Slot> slots;
     vector<Cell> cells;
     vector<Item> a,aux;
@@ -99,7 +99,7 @@ struct Worker{
         U w=1,v=1,jw=(base-1)*ell-base;
         while(w<full){
             w*=ell;if(n%w==0)v=w;
-            chk(size+last<=2048);
+            chk(size+last<=int(divcap));
             // (2 ell - 1)/(2(ell - I)) at ell, and (2 ell - 1)/(2(ell - 1)) thereafter.
             U ratio=fit(up(B(FIX)*(2*ell-1)*(base-1),2*(w==ell?jw:(ell-1)*(base-1))));
             I code=active?c.code(w):0;
@@ -127,7 +127,7 @@ struct Worker{
     }
     void one(const Entry& e){
         U p=e.p,M=p/2,h=M/e.a,g=M/e.b,D=M/gcd(e.a,e.b),n=gcd(h,g),k=D/n,r=D;
-        chk(p<(1ull<<39)&&p%4==3&&e.q>=37&&D%e.q==0&&M%e.a==0&&M%e.b==0);
+        chk(p<(1ull<<maxbits)&&p%4==3&&e.q>=37&&D%e.q==0&&M%e.a==0&&M%e.b==0);
         do{r/=e.q;}while(r%e.q==0);
         // Legendre signs by p mod 3 and mod 5 (p == 3 mod 4).
         U flag=2*(p%3==1)+(p%5==2||p%5==3);
@@ -207,6 +207,7 @@ struct Worker{
     }
 };
 } // namespace orient
+#ifndef BRIDGE_DIRECTION_ONLY
 int main(int argc,char**argv){
     chk(argc==5||argc==6);
     int n=stoi(argv[1]),first=stoi(argv[2]),end=stoi(argv[3]);U lim=stoull(argv[4]);
@@ -243,3 +244,4 @@ int main(int argc,char**argv){
             <<" peak KiB "<<ru.ru_maxrss<<endl;
     }
 }
+#endif

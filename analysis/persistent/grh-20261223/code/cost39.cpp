@@ -81,7 +81,7 @@ void init(){
     spf.resize(15000001);
     for(U i=3;i*i<=30000001;i+=2)if(!spf[i/2])
         for(U j=i*i;j<=30000001;j+=2*i)if(!spf[j/2])spf[j/2]=uint16_t(i);
-    for(I i=3;i<=524288;i+=2)if(!spf[i/2])primes.push_back(i);
+    for(I i=3;i<=rootlimit;i+=2)if(!spf[i/2])primes.push_back(i);
 }
 inline U gamma16(U D,U k,U H){
     U t=D/H;
@@ -117,7 +117,7 @@ struct Work {
     vector<Slot> slots;
     vector<Cell> cells;
     Stats stat;
-    Div ds[2048];
+    Div ds[divcap];
     int n=0;
     U num=0,den=1,nx=0,dx=1;
     explicit Work(int bits):shift(64-bits),mask((1u<<bits)-1),slots(SMALL+(1u<<bits)){
@@ -132,7 +132,7 @@ struct Work {
         I step=0;
 #endif
         do{
-            w*=p;r/=p;chk(n+k<=2048);
+            w*=p;r/=p;chk(n+k<=int(divcap));
 #ifdef MIXED_BILL
             U beta=0;
             if(grid){
@@ -197,7 +197,7 @@ struct Work {
         U r=D,x=D/k;
         do{r/=e.q;}while(r%e.q==0);
         while(x%e.q==0)x/=e.q;
-        chk(r%x==0&&r<(1ull<<38));
+        chk(r%x==0&&r<(1ull<<(maxbits-1)));
         divisors(r,x);
         U t=gamma16(D,k,H);
         U lo=fit((S<<nx)/(dx*H)),hi=fit(((S<<num)+den*H-1)/(den*H));
