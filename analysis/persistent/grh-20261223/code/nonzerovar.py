@@ -40,7 +40,7 @@ def price(i,r,T):
         m=min(v[1],div(c*v[2],T))
         return div(s*m,T)+div(min(w*v[0],p*m,b*v[3]),T)
     return pay
-def exactcheck(rows):
+def exactcheck(rows,correction=None,price=price):
     R=105;N=40;W=R*(N+1)
     before=[[0]*W]+[[A if gcd(2*a+1,R)==1 and i==0 else 0 for i in range(N+1) for a in range(R)] for _ in range(4)]
     before[0][1]=A
@@ -87,6 +87,7 @@ def exactcheck(rows):
                 res=(after[k][j]-before[k][j])*w*D-z*m
                 assert 0<=res<=1000000*w*D,(l,k,j,res)
                 checked+=1;slack=max(slack,div(res,w*D))
+        if correction is not None and l==31:correction(rows,after)
         before=after
         if l<=97:continue
         v=0
@@ -102,7 +103,7 @@ def exactcheck(rows):
     assert next(rows)==['small',10,R,113,4,A,S,0,costs]+[0]*9
     print('columns checked with geometric cycles, max integer slack, fee',checked,slack,costs,'PASS')
     return before,costs
-def upper_groups(columns,initial,groups):
+def upper_groups(columns,initial,groups,price=price):
     R,N=105,40
     grand=[0,initial]+[0]*9
     ix=defaultdict(list)

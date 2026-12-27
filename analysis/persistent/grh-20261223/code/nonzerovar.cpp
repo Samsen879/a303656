@@ -54,9 +54,15 @@ template<class Num>struct Fees{
         // s=sqrt(b/q), r=sqrt(P K/q), t=sqrt(K/d),
         // p=(P K^3/(dq))^1/4, a=sqrt(K).
         s=one(5001*iq,10000*S);
+#ifdef SIGNVAR
+        r=one(52*iq,S);
+        t=one(42*K*Dplus[i],100*S);
+        p=one(42*52*K*K*iq*Dplus[i],100*S*S,4);
+#else
         r=one(2001*K*iq,1000*S);
         t=one(K*Dplus[i],S);
         p=one(2001*K*K*K*iq*Dplus[i],1000*S*S,4);
+#endif
         a=one(K,1);
     }
     Num apply(Num A,Num L,Num V,Num Z4)const{
@@ -126,6 +132,9 @@ struct Small{
             }
         }
     }
+#ifdef SIGNVAR
+#include "signvar.hpp"
+#endif
     void update(int l){
         for(int a=0;a<R;a++)go[a]=U(a)*l%R;
         Z lw=power(l,u);
@@ -141,6 +150,9 @@ struct Small{
                 cout<<"step,"<<l<<','<<i<<','<<a<<','<<w[k];for(auto &row:x)cout<<','<<row[k];cout<<'\n';
             }
         }
+#ifdef SIGNVAR
+        if(l==31)correct();
+#endif
         if(l<=97)return;
         B value=0;
         Z iq=up(S,l);

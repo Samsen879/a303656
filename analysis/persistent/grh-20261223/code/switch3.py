@@ -39,7 +39,7 @@ def make():
     print('slices count all zero no3, full minus no3 squared price x1e15 floor',len(bare),tot,lbl,int(10**15*diff))
     assert len(bare)==18
     return inp,base,alt,orig,fixed,price,bare
-def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=None,kernel=None):
+def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=None,kernel=None,front=None):
     inp,base,alt,orig,fixed,price,bare=ctx
     U,sm,span,x=base
     w=combinedparam if tag.startswith(('combined','clone','rect')) else slopeparam
@@ -78,6 +78,15 @@ def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=No
         high=max(M[2:])*b*b+2*b*sq(sum((t*y+f)**2 for t,y,f in zip(groupfee[2:],M[2:],p[2:])))
         return h*W,main,extra,high,B
     assert [up(v) for v in pay(F(1),F(1),Oo,x[c][check[0]])]==check[1:]
+    if front is not None:
+        # At and below slice 29 the full prices are disjoint. Use only proved improvements.
+        small,terms0=front
+        assert 0<=small[c]<=sm[c]
+        F0=sq(small[c])+p0
+        for i in range(2,30):
+            assert 0<=terms0[c][i]<=pp[i]
+            pp[i]=terms0[c][i]
+        bare={i:min(v,pp[i]) for i,v in bare.items()}
     if override is not None:
         # Independently verified upper bounds on slices 3,...,29.
         assert len(override)==len(U0)==31 and override[30]==U0[30]
