@@ -115,8 +115,8 @@ def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=No
             assert not mix and c in (1,2) and F(0)<=W0<=W
             assert (c==2 and not W0) or (c==1 and W0 and lift in (0,6))
             if split:
-                from roundmass import bound
-                return bound(pay,main,cases,T,W0,W,Of,row,split)
+                from roundmass import bound as mass_bound
+                return mass_bound(pay,main,cases,T,W0,W,Of,row,split)
             ratios=dec(main,cases,T)
             vals=[F(2,5)*(a+T)+sum(pay(h,l,Of,row))+(1-h)*W0 for h,l in ratios]
             return tuple(h for h,l in ratios),vals

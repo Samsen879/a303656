@@ -115,3 +115,15 @@ bash code/rotmean.sh 2 45
 cmp .work/rotmean_2_45.csv code/receipts/rotmean_2_45.csv
 python3 -I -B -S code/price45.py 10 16 combined_shift_45_3_38 combined_old_45_3_38 | cmp - code/receipts/prices_coarse45.txt
 ~~~
+
+### 5.1 同一下端的细表对照
+
+未作 (823) 和 (831) 的 $J=45,u=12,B=50$ 行，CPU 1867.6 秒，(597) 下 $W_*\le .033784721964827$。同样按 $t=10,m=16$ 且暂置 $T=0$，$R',R_M$ 的上界各为 .041721410436071、.041704780830959。它和上表使用不同的 $u,B$。
+
+~~~sh
+bash code/combined.sh 45 12 50
+cmp .work/combined_45_12_50.txt code/receipts/combined_45_12_50.txt
+python3 -I -B -S code/firsteight.py .work/combined_45_12_50.txt | cmp - code/receipts/pricecombined_45_12_50.txt
+python3 -I -B -S code/rotprice.py 2 45 combined_45_12_50 | cmp - code/receipts/rot_combined_45_12_50.txt
+python3 -I -B -S code/price45.py 10 16 combined_45_12_50 | cmp - code/receipts/total_combined_45_12_50.txt
+~~~
