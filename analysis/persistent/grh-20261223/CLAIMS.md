@@ -2,6 +2,8 @@
 
 A303656 尚未解决。P-GRH 按取得结果的顺序编号。基线引用 P-NTAIL 均指 746e4ff051208df29c8ecaf2069cc1875ced14c8。前置定义不另记成果卡。
 
+合并索引（原卡见 31339ba9e）。P-GRH-04、12、56、59 是 P-GRH-84 的前缀分段，52、53、69 合入 82，64、72 合入 83。原号仍用于逐段引用，各段均为 FINITE COMPUTATION、PARTIAL。其余卡沿用原号，新号从 121 继续。
+
 === RESULT CARD ===
 Claim ID: P-GRH-01
 Lane / sub-task / target: A / 原价分窗 / N-COND
@@ -54,24 +56,6 @@ What this does NOT show: 不能把主项当作大模数真密度，不能把数�
 Inputs still missing for the target: 大指标例外及有权桥段。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 将分裂估计和同轮权结合，核算允许的模数范围。
-=== END CARD ===
-
-=== RESULT CARD ===
-Claim ID: P-GRH-04
-Lane / sub-task / target: A / 桥段算术标签 / N-COND
-Headline (one sentence): 将精确阶标签从四十亿扩展到 2^34，并核对所有旧记录和两颗越界素数。
-Claim type: FINITE COMPUTATION
-Polarity: POSITIVE (toward (N))
-Exact statement(s): 381138900 个标签，64194504 个 top，同轮有序项总数 3809080508036，最大轮 85017 人。
-Hypotheses / conditions (verbatim): 10^7 < p ≤ 2^34 的全部 p≡3 mod 4 素数。h=ord_p 9，g=ord_p 25，q=P^+([h,g])。无 GRH 输入。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P208 旧表和 fibrekit 只用于核验。无外部输入。
-Proof location (section numbers of this report): BRIDGE §§1–2。
-Most fragile step: 64 位运算与压缩流中块、top 交界的 k 增量。
-Numerical checks done (what, code location, result): bash code/extend.sh 0 8，bash code/profile.sh 8。写入回读全通过，94650316 条与 P208 相同，额外两颗确认，1445 个端点 PASS。
-What this does NOT show: 没有凭人数估计加权费用。
-Inputs still missing for the target: 逐项价格与其后余集。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 按 top 段定资源上限，验证扩展区与前缀的双向价格。
 === END CARD ===
 
 === RESULT CARD ===
@@ -198,24 +182,6 @@ What this does NOT show: 不能把额外的 log 增量换成固定正幂，未�
 Inputs still missing for the target: (27) 剩下的非零区间及更大指标、桥段。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 为很大的半指数比较共同分裂模数、短阶和 q 三种信息。
-=== END CARD ===
-
-=== RESULT CARD ===
-Claim ID: P-GRH-12
-Lane / sub-task / target: A / 2^38 桥段标签与最小 top / N-COND
-Headline (one sentence): 2^38 以内共有 5432816255 条新集标签，最小 24 轮相对 P211 前缀新增不足 0.000378529830。
-Claim type: FINITE COMPUTATION
-Polarity: POSITIVE (toward (N))
-Exact statement(s): BRIDGE §4 两表，831680240 轮，285236105247603 个有序项。q≤97 的 83435983675 项计价完毕。
-Hypotheses / conditions (verbatim): 取 10^7<p≤2^38 的全部惰性素数，按 schedule C 的原 (9) 与 1/H 计价。F 取 P211 含两额外标签的前缀。无 GRH 输入。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-01、04，746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P113、P208，R01 §5。
-Proof location (section numbers of this report): BRIDGE.md §§1–4。
-Most fragile step: 换块时 q 的编码与相同大质因子整轮合并，以及按 F 重置两颗越界标签的窗号。
-Numerical checks done (what, code location, result): code/profile.sh 128、code/price.sh 128 0 3 3 22、code/part.py，20289 个端点、94650316 行与前缀同格逐一 PASS。
-What this does NOT show: 只给 q≤97 的价格，表中其它 top 的标签数不作费用用。
-Inputs still missing for the target: 其它段、远端未控标签及交叉。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 对每个可独立重放的 top 段直接计费，最终同原价合表。
 === END CARD ===
 
 === RESULT CARD ===
@@ -921,42 +887,6 @@ Proposed next sub-task (at most 3 lines): 让类内偏差直接连接有限面�
 === END CARD ===
 
 === RESULT CARD ===
-Claim ID: P-GRH-52
-Lane / sub-task / target: A / 原生共同阶面板 / N-COND
-Headline (one sentence): 37≤q≤97 的受限面板含 44054970 颗真素数，原 (12) 范数 <.003825075。
-Claim type: FINITE COMPUTATION
-Polarity: POSITIVE (toward (N))
-Exact statement(s): NATIVE (174) 的 (l,b,c,q₁,q₂)=(38,52,63,37,97)，(175) 三个区间见 §4。任意固定 targets、任一共同历史和有限子集。
-Hypotheses / conditions (verbatim): 原 schedule C。p≡3 mod 4 为素数，p>2^38，D=[ord_p 9,ord_p 25]<2^52，C=(p−1)/(2D)≤63，37≤P⁺(D)≤97。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–6、§10，P-GRH-39–40、42–43。
-Proof location (section numbers of this report): NATIVE.md §§1–2、4。
-Most fragile step: 对每个 D 的素因子均取至少一轴的非零差，积必须与候选互素。
-Numerical checks done (what, code location, result): code/native.cpp 枚举 389027103 个 D 和 12384622456 个候选，code/native.py 按 2^160 还原并核完整 top 列表。大于单位价的有 7506 颗。
-What this does NOT show: 不覆盖 C≥65 或 D≥2^52，也不把本面板的正偏差当全段正偏差。
-Inputs still missing for the target: 余下素数上的投影误差。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 用校准中心代入同一变换。
-=== END CARD ===
-
-=== RESULT CARD ===
-Claim ID: P-GRH-53
-Lane / sub-task / target: A / 校准后逐共同约数正偏差 / N-COND
-Headline (one sentence): q≤31 的同一真素数面板按 .996 倍的同范围单位校准中心计，只须额外支付不到 .000118443。
-Claim type: FINITE COMPUTATION
-Polarity: POSITIVE (toward (N))
-Exact statement(s): NATIVE §§5.1–5.2 的三组区间。相对 (205) 的正偏差范数在 q=3 为零，在 5≤q≤31 小于 .000118443。
-Hypotheses / conditions (verbatim): (174) 以 (l,b,c,q₁,q₂)=(38,54,127,3,31) 定义，真质量用 (173)，参照含同范围合数候选，单价为 1，仅用 (205) 显式数值。不要求 GRH。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit，P-GRH-40、42–43、48、49 的素数积算术界。
-Proof location (section numbers of this report): NATIVE.md §§2、5。
-Most fragile step: 真实价格向上时须减参照的下端点，且只比较相同 (C,D) 域。
-Numerical checks done (what, code location, result): code/panel.py 校验 3392 个对数格和 1802 个小表约数格，再核 10 行公共列和三项有理总计。
-What this does NOT show: .996 只是一个选择，未把真素数逐 D 地夹在校准主项附近。
-Inputs still missing for the target: 参照余项及面板外的正偏差。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 将 (205) 付掉的模型部分从 (204) 的类内检验中移出。
-=== END CARD ===
-
-=== RESULT CARD ===
 Claim ID: P-GRH-54
 Lane / sub-task / target: A / 对极大共同半指数按目标类型截顶 / N-COND
 Headline (one sentence): 给原 (185) 付 1/5000，可在每个固定素因子集合上最终只留 (212) 内的零目标。
@@ -993,24 +923,6 @@ Proposed next sub-task (at most 3 lines): 固定一个有理检验族，写出�
 === END CARD ===
 
 === RESULT CARD ===
-Claim ID: P-GRH-56
-Lane / sub-task / target: A / 按 top 计价的第二前缀 / N-COND
-Headline (one sentence): 2^38 以内 q<30001 的 773766394 颗实际标签原 (9) 总价至多 .009233491034226634。
-Claim type: FINITE COMPUTATION
-Polarity: POSITIVE (toward (N))
-Exact statement(s): BRIDGE §5 的 4 个整数区间，合计 233689492933182 项；在该 top 范围超过 F 的原价增量在 [.004061488351602988,.004061488375355134]。
-Hypotheses / conditions (verbatim): p≡3 mod 4 为素数，10^7<p≤2^38，q=P⁺([ord_p 9,ord_p 25])<30001。原 schedule C、原 (9) 取 1/H。F 含两颗越界标签。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P113、P208 及 D-CRIT §5，P-GRH-01、04、12。
-Proof location (section numbers of this report): BRIDGE.md §§2–5。
-Most fragile step: 按 top 与前缀分别切割，交叉有两个方向，额外两颗按 F 处理。
-Numerical checks done (what, code location, result): code/progress.py 17 核九份收据及基础标签表；code/bill.py 128 code/receipts 14 核前五个原 top 段对 F 的所有格子。
-What this does NOT show: 未计入较大 top 的这部分前缀。
-Inputs still missing for the target: 更大 top 的前缀和无穷余项。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 暂将未计前缀放在算术假设中，完成后以原价替换。
-=== END CARD ===
-
-=== RESULT CARD ===
 Claim ID: P-GRH-57
 Lane / sub-task / target: A / 类内偏差归约 / N-COND
 Headline (one sentence): 在所列 GRH 下，任何原 (12) 的反例均推出某个非负有理检验的 (220) 失败。
@@ -1044,24 +956,6 @@ What this does NOT show: 不是固定底数上的反例，也未证明 GRH 逻�
 Inputs still missing for the target: 原生共同阶的带权集中界。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 只保留能把原生底数和局部替代表区分开的新输入，核实际共同阶及 Euler 系数。
-=== END CARD ===
-
-=== RESULT CARD ===
-Claim ID: P-GRH-59
-Lane / sub-task / target: A / 第二前缀到十万轮 / N-COND
-Headline (one sentence): 原 (9) 在 2^38 前 q<100001 的上界为 .009257787757231802。
-Claim type: FINITE COMPUTATION
-Polarity: POSITIVE (toward (N))
-Exact statement(s): 10^7<p≤2^38 的惰性素数限 q<100001，1205330439 颗，见 BRIDGE §6 四行整数区间。
-Hypotheses / conditions (verbatim): 无 GRH 假设。schedule C，原价 (9) 取 1/H，自项和有序异项均计入。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §5，P-GRH-01、12、56。
-Proof location (section numbers of this report): BRIDGE.md §§2–6。
-Most fragile step: 第 6 个原 top 段尚未收全，所以只和同一标签集的 profile 比对组数、对数、标签数。
-Numerical checks done (what, code location, result): code/price.sh 128 17 20 4 21 单段加 431564045 颗，code/progress.py 20 核 10 份，265246351729053 个有序项。
-What this does NOT show: 尚未覆盖 q≥100001 的素数。
-Inputs still missing for the target: 更大 top 与无穷尾段。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 补到全部 35 片并对 F 的每个格子重新核验。
 === END CARD ===
 
 === RESULT CARD ===
@@ -1137,24 +1031,6 @@ Proposed next sub-task (at most 3 lines): 直接用可核验的共同阶代替�
 === END CARD ===
 
 === RESULT CARD ===
-Claim ID: P-GRH-64
-Lane / sub-task / target: A / 有限桥段的共同阶支撑 / N-COND
-Headline (one sentence): 300001<D≤2^20、q≤97 时，全部惰性素数只有 2758 颗，p≤866745331，不限 C。
-Claim type: FINITE COMPUTATION
-Polarity: POSITIVE (toward (N))
-Exact statement(s): COMPLETE §1 表，含小表的第二实现检验。以上共同阶在 (1) 中不贡献 R_N 标签。
-Hypotheses / conditions (verbatim): 无 GRH 假设。D=[ord_p 9,ord_p 25]，q 为 D 的最大素因子，p>3 为 3 mod 4 素数。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P93 §6 饱和算法及 fibrekit。素性用整除证书。
-Proof location (section numbers of this report): COMPLETE.md §§1.1–1.2。
-Most fragile step: 惰性符号约束不得删真素数，残余试除必须一直到当前余数的平方根，漏行检验须重算 gcd。
-Numerical checks done (what, code location, result): code/complete.sh 与 code/complete.py，两张表 1190、12924 个 D，小表另核 10^5 内 391 颗。
-What this does NOT show: 不控制未列的 D，也不外推任意大 C 的重数。
-Inputs still missing for the target: 原生偏差 (220)。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 检查到 2^22 的 q≤31。
-=== END CARD ===
-
-=== RESULT CARD ===
 Claim ID: P-GRH-65
 Lane / sub-task / target: A / 保留原价的主项交叉 / N-COND
 Headline (one sentence): 给定 (224) 的余量，(235) 只在混合项上需要前缀投影，前缀内部可继续用原价。
@@ -1227,24 +1103,6 @@ Proposed next sub-task (at most 3 lines): 扩展实算交叉，进一步估计�
 === END CARD ===
 
 === RESULT CARD ===
-Claim ID: P-GRH-69
-Lane / sub-task / target: A / 扣除第二面板的保守中心 / N-COND
-Headline (one sentence): 37–97 的第一份面板扣 (205) 后，正偏差范数小于 .000844845。
-Claim type: FINITE COMPUTATION
-Polarity: POSITIVE (toward (N))
-Exact statement(s): NATIVE §5.3 三个整数区间，面板 (38,52,63,37,97) 共有 44054970 颗真素数。
-Hypotheses / conditions (verbatim): 面板本身无 GRH 假设。按 (174)、(205) 取 $.996$ 倍的指定校准质量，不把估计中的 R/P 用在面板内。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit，P-GRH-42–43、49、52–53。连入混合判据仅作校验，需另用 P-GRH-68 的完整假设。
-Proof location (section numbers of this report): NATIVE.md §§2、5.1、5.3。
-Most fragile step: 正部在低位约数格相减后再取；上端用真标签上界减去模型下界。
-Numerical checks done (what, code location, result): code/panel.sh、code/panel.py，3392 个对数桶和 14 个公共行，输出上端 713762896188·10^−18。
-What this does NOT show: 其它 C 和 D 未在本表核验；接入时须同时移除 (220) 的对应候选。
-Inputs still missing for the target: 面板以外的算术和。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 接续下一组 101–241。
-=== END CARD ===
-
-=== RESULT CARD ===
 Claim ID: P-GRH-70
 Lane / sub-task / target: A / 大 top 校准费用 / N-COND
 Headline (one sentence): 对数分母与两端大素因子的数目一起保留后，(198) 校准版的总范数上界降到 .078012252。
@@ -1278,24 +1136,6 @@ What this does NOT show: 没有推导 (244) 或 T；此简化同时撤掉了短�
 Inputs still missing for the target: 两行任一行的 (244)。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 区分一次和可付的稀疏误差与二次偏差，再检验单格必要条件。
-=== END CARD ===
-
-=== RESULT CARD ===
-Claim ID: P-GRH-72
-Lane / sub-task / target: A / 低 top 共同阶与原前缀衔接 / N-COND
-Headline (one sentence): q≤31、300001<D≤2^22 的惰性素数全部 ≤2871284599。
-Claim type: FINITE COMPUTATION
-Polarity: POSITIVE (toward (N))
-Exact statement(s): COMPLETE §2，新增 3672 个阶，不限 C；这些阶上有 836 颗惰性素数。
-Hypotheses / conditions (verbatim): 无其它假设，D 是两阶最小公倍数，q 为其最大素因子。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P93 §6，P-GRH-64。
-Proof location (section numbers of this report): COMPLETE.md §§1.1、2。
-Most fragile step: 必须先去掉所有真因子共同阶的素因子，再以 1 mod 2D 的试除完整分解，保留惰性者。
-Numerical checks done (what, code location, result): code/complete.sh 与 code/complete.py，970 个非空余数逐个分解，fibrekit 核两阶。
-What this does NOT show: D>2^22 的部分依然可能有 p>2^38。
-Inputs still missing for the target: 完整偏差界 (220) 或 (244)。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): q≤13 衔接到 2^24；另与限定 p 的直接证书合用。
 === END CARD ===
 
 === RESULT CARD ===
@@ -1462,17 +1302,17 @@ Proposed next sub-task (at most 3 lines): 检查 (274) 的真实候选和最适�
 
 === RESULT CARD ===
 Claim ID: P-GRH-82
-Lane / sub-task / target: A / 101–241 的校准面板 / N-COND
-Headline (one sentence): 第三个面板有 79692407 颗，扣 (205) 后正偏差范数小于 .001886654。
+Lane / sub-task / target: A / 三段真实候选及校准偏差 / N-COND
+Headline (one sentence): 三个受限面板上，扣 (205) 后的正偏差范数依次小于 .000118443、.000844845、.001886654。
 Claim type: FINITE COMPUTATION
 Polarity: POSITIVE (toward (N))
-Exact statement(s): NATIVE §5.4 的三个整数区间，面板 $(38,44,7,101,241)$。
-Hypotheses / conditions (verbatim): $2^{38}<p,\ D<2^{44},\ C\le7,\ 101\le q\le241$，按 (174)、(205) 取指定校准质量的 .996 倍。无 GRH 假设。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit，P-GRH-42–43、49、52–53。
-Proof location (section numbers of this report): NATIVE.md §§2、5.1、5.4。
-Most fragile step: 正部在每个投影格内取，混合应用时只删本面板的精确范围。
-Numerical checks done (what, code location, result): code/panel.sh、code/panel.py，3392 个对数桶，正部平方和上端 3559461722920·10^−18。
-What this does NOT show: 未界任意 C 或任意 D 的偏差。
+Exact statement(s): [52] 37≤q≤97 的受限面板含 44054970 颗真素数，原 (12) 范数 <.003825075。NATIVE (174) 的 (l,b,c,q₁,q₂)=(38,52,63,37,97)，(175) 三个区间见 §4。任意固定 targets、任一共同历史和有限子集。 [53] q≤31 的同一真素数面板按 .996 倍的同范围单位校准中心计，只须额外支付不到 .000118443。NATIVE §§5.1–5.2 的三组区间。相对 (205) 的正偏差范数在 q=3 为零，在 5≤q≤31 小于 .000118443。 [69] 37–97 的第一份面板扣 (205) 后，正偏差范数小于 .000844845。NATIVE §5.3 三个整数区间，面板 (38,52,63,37,97) 共有 44054970 颗真素数。 [82] 第三个面板有 79692407 颗，扣 (205) 后正偏差范数小于 .001886654。NATIVE §5.4 的三个整数区间，面板 $(38,44,7,101,241)$。
+Hypotheses / conditions (verbatim): [52] 原 schedule C。p≡3 mod 4 为素数，p>2^38，D=[ord_p 9,ord_p 25]<2^52，C=(p−1)/(2D)≤63，37≤P⁺(D)≤97。 [53] (174) 以 (l,b,c,q₁,q₂)=(38,54,127,3,31) 定义，真质量用 (173)，参照含同范围合数候选，单价为 1，仅用 (205) 显式数值。不要求 GRH。 [69] 面板本身无 GRH 假设。按 (174)、(205) 取 $.996$ 倍的指定校准质量，不把估计中的 R/P 用在面板内。 [82] $2^{38}<p,\ D<2^{44},\ C\le7,\ 101\le q\le241$，按 (174)、(205) 取指定校准质量的 .996 倍。无 GRH 假设。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit、D-CRIT §§2–6、10，P-GRH-39–40、42–43、48–49 的算术部分。连入混合判据时另需 P-GRH-68 的完整假设。
+Proof location (section numbers of this report): NATIVE.md §§1–2、4–5。
+Most fragile step: 候选表含同范围合数，实际质量只能计惰性素数。先保持各自的 D、C、q 端点，再作逐格比较和上整。
+Numerical checks done (what, code location, result): [52] code/native.cpp 枚举 389027103 个 D 和 12384622456 个候选，code/native.py 按 2^160 还原并核完整 top 列表。大于单位价的有 7506 颗。 [53] code/panel.py 校验 3392 个对数格和 1802 个小表约数格，再核 10 行公共列和三项有理总计。 [69] code/panel.sh、code/panel.py，3392 个对数桶和 14 个公共行，输出上端 713762896188·10^−18。 [82] code/panel.sh、code/panel.py，3392 个对数桶，正部平方和上端 3559461722920·10^−18。
+What this does NOT show: 面板外的正偏差及后续价格不由这些数字控制。
 Inputs still missing for the target: 其它候选的总费用。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 对照全部前缀的 (240) 份额。
@@ -1480,17 +1320,17 @@ Proposed next sub-task (at most 3 lines): 对照全部前缀的 (240) 份额。
 
 === RESULT CARD ===
 Claim ID: P-GRH-83
-Lane / sub-task / target: A / 小 top 有限桥段 / N-COND
-Headline (one sentence): 在 3–13 的 top 上，全 C 的检查连续接到共同阶 2^24。
+Lane / sub-task / target: A / 共同阶分段的全指标检验 / T
+Headline (one sentence): 不限制 C 排除了小 top、有限共同阶的全部前缀外惰性素数，最远到 2^24。
 Claim type: FINITE COMPUTATION
 Polarity: POSITIVE (toward (N))
-Exact statement(s): $300001<D\le2^{24},\ q\le13$ 的惰性素数一律 $p\le4\cdot10^9$。新段 $2^{22}<D\le2^{24}$ 有 121 颗，最大 342897787。
-Hypotheses / conditions (verbatim): $D=[\operatorname{ord}_p9,\operatorname{ord}_p25]$，$q=P^+(D)$，$p>3$ 且 $p\equiv3\bmod4$。不使用 GRH。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P93 §6 及 fibrekit，P-GRH-64、72。
-Proof location (section numbers of this report): COMPLETE.md §§1–3。CORRIDOR §2 的衔接点。
-Most fragile step: 余数只输出非空行，复算必须包括 C++ 的全枚举。
-Numerical checks done (what, code location, result): code/complete.sh、code/complete.py，495 个 D，144 个非空余数，全部素因子逐一核共同阶。
-What this does NOT show: 无法外推至更大 D 或更大 q。
+Exact statement(s): [64] 300001<D≤2^20、q≤97 时，全部惰性素数只有 2758 颗，p≤866745331，不限 C。COMPLETE §1 表，含小表的第二实现检验。以上共同阶在 (1) 中不贡献 R_N 标签。 [72] q≤31、300001<D≤2^22 的惰性素数全部 ≤2871284599。COMPLETE §2，新增 3672 个阶，不限 C；这些阶上有 836 颗惰性素数。 [83] 在 3–13 的 top 上，全 C 的检查连续接到共同阶 2^24。$300001<D\le2^{24},\ q\le13$ 的惰性素数一律 $p\le4\cdot10^9$。新段 $2^{22}<D\le2^{24}$ 有 121 颗，最大 342897787。
+Hypotheses / conditions (verbatim): [64] 无 GRH 假设。D=[ord_p 9,ord_p 25]，q 为 D 的最大素因子，p>3 为 3 mod 4 素数。 [72] 无其它假设，D 是两阶最小公倍数，q 为其最大素因子。 [83] $D=[\operatorname{ord}_p9,\operatorname{ord}_p25]$，$q=P^+(D)$，$p>3$ 且 $p\equiv3\bmod4$。不使用 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P93 §6 及 fibrekit，素性用整除证书。
+Proof location (section numbers of this report): COMPLETE.md §§1–3，衔接点在 CORRIDOR §2。
+Most fragile step: 需饱和去除非原生因子，并复核全部余数的素性、完整分解和实际共同阶。
+Numerical checks done (what, code location, result): [64] code/complete.sh 与 code/complete.py，两张表 1190、12924 个 D，小表另核 10^5 内 391 颗。 [72] code/complete.sh 与 code/complete.py，970 个非空余数逐个分解，fibrekit 核两阶。 [83] code/complete.sh、code/complete.py，495 个 D，144 个非空余数，全部素因子逐一核共同阶。
+What this does NOT show: 不涉及各 top 段共同阶上限外的素数。
 Inputs still missing for the target: 高位余段的统一算术付款。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 在有限层实际运行截断 C 的枚举，远端按 (280)–(281)。
@@ -1498,17 +1338,17 @@ Proposed next sub-task (at most 3 lines): 在有限层实际运行截断 C 的�
 
 === RESULT CARD ===
 Claim ID: P-GRH-84
-Lane / sub-task / target: A / 首个完整延伸端点 / N-COND
-Headline (one sentence): 算完所有 top 至 2^38 后，P211 的充分额度还剩 .034735672147921183。
+Lane / sub-task / target: A / 同一前缀的分段与全表 / T
+Headline (one sentence): 按原 (9) 从 2^34 接到 2^38，P211 尚余 .034735672147921183。
 Claim type: FINITE COMPUTATION
 Polarity: POSITIVE (toward (N))
-Exact statement(s): BRIDGE §§8–8.1，$Y(P_{38})\le.009264327851967869$，$Y(L)+2Y(F,L)\le.004082847840329694$。按真实端点第 31–37 窗原价增量严格递减。
-Hypotheses / conditions (verbatim): $P_{38}$ 收全部 $10^7<p\le2^{38},p\equiv3\bmod4$ 素数，$F$ 如 GRH §2，$L=P_{38}\setminus F$。schedule C 和 (9) 取 $1/H$，无 GRH。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P208、P211 及 D-CRIT (9)，P-GRH-01、12、56、59。
+Exact statement(s): [04] 将精确阶标签从四十亿扩展到 2^34，并核对所有旧记录和两颗越界素数。381138900 个标签，64194504 个 top，同轮有序项总数 3809080508036，最大轮 85017 人。 [12] 2^38 以内共有 5432816255 条新集标签，最小 24 轮相对 P211 前缀新增不足 0.000378529830。BRIDGE §4 两表，831680240 轮，285236105247603 个有序项。q≤97 的 83435983675 项计价完毕。 [56] 2^38 以内 q<30001 的 773766394 颗实际标签原 (9) 总价至多 .009233491034226634。BRIDGE §5 的 4 个整数区间，合计 233689492933182 项；在该 top 范围超过 F 的原价增量在 [.004061488351602988,.004061488375355134]。 [59] 原 (9) 在 2^38 前 q<100001 的上界为 .009257787757231802。10^7<p≤2^38 的惰性素数限 q<100001，1205330439 颗，见 BRIDGE §6 四行整数区间。 [84] 算完所有 top 至 2^38 后，P211 的充分额度还剩 .034735672147921183。BRIDGE §§8–8.1，$Y(P_{38})\le.009264327851967869$，$Y(L)+2Y(F,L)\le.004082847840329694$。按真实端点第 31–37 窗原价增量严格递减。
+Hypotheses / conditions (verbatim): [04] 10^7 < p ≤ 2^34 的全部 p≡3 mod 4 素数。h=ord_p 9，g=ord_p 25，q=P^+([h,g])。无 GRH 输入。 [12] 取 10^7<p≤2^38 的全部惰性素数，按 schedule C 的原 (9) 与 1/H 计价。F 取 P211 含两额外标签的前缀。无 GRH 输入。 [56] p≡3 mod 4 为素数，10^7<p≤2^38，q=P⁺([ord_p 9,ord_p 25])<30001。原 schedule C、原 (9) 取 1/H。F 含两颗越界标签。 [59] 无 GRH 假设。schedule C，原价 (9) 取 1/H，自项和有序异项均计入。 [84] $P_{38}$ 收全部 $10^7<p\le2^{38},p\equiv3\bmod4$ 素数，$F$ 如 GRH §2，$L=P_{38}\setminus F$。schedule C 和 (9) 取 $1/H$，无 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit、P113、P208、P211 及 D-CRIT §5 (9)，P-GRH-01。
 Proof location (section numbers of this report): BRIDGE.md §§1–6、8，GRH.md §2。
-Most fragile step: 计 P211 余量含越界两颗，按窗口比较要另作相反的归类。两者均含新旧的两个方向。
-Numerical checks done (what, code location, result): code/progress.py、code/bill.py、code/chrono.py，5432816255 颗、285236105247603 个有序项，13 份整数收据，F 的每一格含自项重验相交。另重放 192868 项作分窗调整。
-What this does NOT show: 31–37 六个相邻比不能作无穷尾的统一界。大 top 两段增量仍严格上升。
+Most fragile step: 一律合计自项和有序异项，F 包含两颗越界素数，调整窗口时只移动格子，不得重复或取消计价。
+Numerical checks done (what, code location, result): [04] bash code/extend.sh 0 8，bash code/profile.sh 8。写入回读全通过，94650316 条与 P208 相同，额外两颗确认，1445 个端点 PASS。 [12] code/profile.sh 128、code/price.sh 128 0 3 3 22、code/part.py，20289 个端点、94650316 行与前缀同格逐一 PASS。 [56] code/progress.py 17 核九份收据及基础标签表；code/bill.py 128 code/receipts 14 核前五个原 top 段对 F 的所有格子。 [59] code/price.sh 128 17 20 4 21 单段加 431564045 颗，code/progress.py 20 核 10 份，265246351729053 个有序项。 [84] code/progress.py、code/bill.py、code/chrono.py，5432816255 颗、285236105247603 个有序项，13 份整数收据，F 的每一格含自项重验相交。另重放 192868 项作分窗调整。
+What this does NOT show: 这里的上界只覆盖至 2^38 的原价，后续窗口和双向交叉仍需另计。
 Inputs still missing for the target: (284) 对含更大端点的有序项或 (12) 的相应算术输入。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 计算至 2^39 并在统一的前缀上替换 (240) 的组价格。
