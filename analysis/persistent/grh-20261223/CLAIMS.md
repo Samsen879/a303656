@@ -1918,12 +1918,12 @@ Lane / sub-task / target: A / 非零目标真实条件均值及偏差 / N-COND
 Headline (one sentence): 共同指标一、$k\le31,q>97$ 的非零型在 $2^{39}$ 后的范数至多 .013218385025235。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): NONZERO (433)–(440) 及 §4 的 (432) 新额度。J=55 四类余项上限 .0821、.0503、.0079、.0140。J=54 改取 .0821、.0482、.0031、.0093。§6 分片 (446) 对 J=54 进一步放至 .0903、.0539、.0076、.0145，对 J=53 可取 .0903、.0532、.0056、.0120，对 J=52 可取 .0903、.0503、.0003、.0056，(449) 进一步把 10 放至 .0026。§6.6 对 J=51 可取 .0903、.0509、.0006、.0114。再用 (537) 可取 .0904、.0520、.0025、.0130。J=50 以 (538) 及 (537) 可取 .0904、.0493、.0014、.0075。
+Exact statement(s): NONZERO (433)–(440) 及 §4 的 (432) 新额度。J=55 四类余项上限 .0821、.0503、.0079、.0140。J=54 改取 .0821、.0482、.0031、.0093。§6 分片 (446) 对 J=54 进一步放至 .0903、.0539、.0076、.0145，对 J=53 可取 .0903、.0532、.0056、.0120，对 J=52 可取 .0903、.0503、.0003、.0056，(449) 进一步把 10 放至 .0026。§6.6 对 J=51 可取 .0903、.0509、.0006、.0114。再用 (537) 可取 .0904、.0520、.0025、.0130。J=50 以 (538) 及 (537) 可取 .0904、.0493、.0014、.0075，10 类按 EIGHT §§3、4.1 可放至 .0090。
 Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 原 D-CRIT (12) 同一 history、固定 parity 及各标签一个固定目标。对每个只含 $p>2^{39},C=1,k=D/(h,g)\le31,z_p\ne0,q>97$ 的有限子表用 (440)，只需 $(1,1,1)$ 第一族。合并用 TWOMARKS §6 的原全部条件和相应 GRH 域，要求每个 parity、每个 $n\ge39$ 余表的 (336) 左端有有理份额符合 §4 或 §6 对应上限。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 中 D-CRIT §§2–5、10 和 P140 所引 PINNED (R2)，P-GRH-25、26、39、44、100、106、114。
 Proof location (section numbers of this report): NONZERO.md §§1–6。§6 的 53、52、51 行另用后续 P-GRH-117，51 及 52 的 (449) 比较另用 P-GRH-119。EIGHT.md §1 的 (537) 用同样的递推，§4 的 J=50 另用 §2 的 (538)。
 Most fragile step: 两截止之后若仍有共同低位必须先对非负乘积用 (4)，否则按较晚截止、较早截止依次作 Haar 条件平均。不能从偏置期望直接减去完整均值。
-Numerical checks done (what, code location, result): code/firstmean.sh、nonzerovar.sh、firstmean.py、nonzerovar.py、histcheck.py、joint.py。均值 149205 格和偏差 624225 格的独立精确幂循环检查，231 个大素数组、6520 个真实投影对的截止组合通过。code/nonzeroparts.py 核 377 组及 (446)，包含 J=51 时三份独立计算的上整价格。code/intersections.py 核对全部 6 组范围及 8 个 (537) 价。J=50 再由 code/firsteight.py 核对 451903 个初值乘积和第 9 个 (537) 价。
+Numerical checks done (what, code location, result): code/firstmean.sh、nonzerovar.sh、firstmean.py、nonzerovar.py、histcheck.py、joint.py。均值 149205 格和偏差 624225 格的独立精确幂循环检查，231 个大素数组、6520 个真实投影对的截止组合通过。code/nonzeroparts.py 核 377 组及 (446)，包含 J=51 时三份独立计算的上整价格。code/intersections.py 核对全部 6 组范围及 11 个 (537) 价。J=50 再由 code/firsteight.py 核对 451903 和 586302 个初值乘积及两个 (537) 价。
 What this does NOT show: 未支付非零型的任意指标，也没有由 GRH 证明 (336)。
 Inputs still missing for the target: (336) 或 §4 余表的统一验证。
 Suggested target status: PARTIAL

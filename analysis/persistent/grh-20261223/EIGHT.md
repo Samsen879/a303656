@@ -167,3 +167,30 @@ bash code/firsteight.sh 50 12 48
 cmp .work/eight_50_12_48.txt code/receipts/eight_50_12_48.txt
 python3 -I -B -S code/firsteight.py code/receipts/eight_50_12_48.txt | cmp - code/receipts/priceeight_50_12_48.txt
 ~~~
+
+### 4.1 改用 §3 的权
+
+$J=50,\ u=12$，10 的初值上端取 $2^{50}$，按 §3 的轮权和旧表系数重新算全部。586302 个初值积和 455008137 个约数，最大 6144；合格约数 320938559 个。上整后的质量差 $.000000331146947$，乘以续表最大值上整为 $.000006894093982$。在 [pricesteep_50_12_50.txt](code/receipts/pricesteep_50_12_50.txt) 的末行，(537) 各项向上至 $10^{-15}$ 如下。以分数相加到最后，故单独显示的末位不可当作取整前的相同数。
+
+|$W_*$|各片平方|六组|高段|旧表|$D_\cap$|允许 $R'$|
+|---:|---:|---:|---:|---:|---:|---:|
+|.024215768261331|.008335234165936|.000356272066968|.000023492269633|.002940681439751|.036381865403618|.0090|
+
+原 $2a/5$ 同时包含在 $D_\cap$ 中。$D_\cap+.4\cdot.0090\le.039981865403618$。其它三类不变。
+
+~~~sh
+bash code/steep.sh 50 12 50
+cmp .work/steep_50_12_50.txt code/receipts/steep_50_12_50.txt
+python3 -I -B -S code/firsteight.py code/receipts/steep_50_12_50.txt | cmp - code/receipts/pricesteep_50_12_50.txt
+~~~
+
+### 4.2 其它 parity 在 $J=49$ 的三行
+
+保持 §1.1 的权与 $.815$ 端点，$u=12$，三行按 (537) 的 $D_\cap$ 上整及可取的 $R'$ 分别为 00 的 $.003838179607422,.0904$，01 的 $.021601603167357,.0459$ 和 11 的 $.039679986668887,.0008$。最后一个严格比较上界为 $.039999986668887$，旧 (446) 在该行的上界为 $.040332772153888$，不能在该行省略组间修正。
+
+~~~sh
+bash code/priority.sh 49 12 815 4
+cmp .work/priority_49_12_815_4.txt code/receipts/priority_49_12_815_4.txt
+python3 -I -B -S code/nonzeroparts.py code/receipts/priority_49_12_815_4.txt | cmp - code/receipts/pricepriority_49_12_815_4.txt
+python3 -I -B -S code/intersections.py | cmp - code/receipts/intersections.txt
+~~~

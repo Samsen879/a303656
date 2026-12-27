@@ -62,8 +62,9 @@ def main():
     inputs=common()
     print('support',*((g[0],g[-1]+1) for g in support0))
     print('pay J row c W main extra high old D Lx1e4 D+.4L x1e15')
-    for j,u in [(51,10),(50,12)]:
+    for j,u in [(51,10),(50,12),(49,12)]:
         files=[f'priority_{j}_{u}_815_4.txt',f'aux_{j}_{u}_7_4.txt']
+        if j==49:files=files[:1]
         for f,cases in zip(files,((0,1,3),(2,))):
             meta,groups,_,_,val=parse(root/f)
             assert meta==(j,u,101,0)
