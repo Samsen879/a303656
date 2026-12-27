@@ -161,3 +161,17 @@ python3 -I -B -S code/markscheck.py test .work/aux_24_1_6_4_test.txt | cmp - cod
 
 $s=6$ 的 89472 个不等式全过。对每类限制系数的一个见证独立按 CRT 还原 $d$，用 fibrekit 重列 1077846 颗素数，合计 68900596 次直接 gcd 检验，与变换值全同。
 小表主程序 13.924 秒，独立 Python 252.350 秒。76 组、92 颗素数、276 次转移，5472 个输出和 1226 个初值的三张角点表均相符。
+
+### 5.4 再加 23
+
+$s=7$ 的相同检验取 $(880,900,930)$，四个暂定系数为 $550,396,446,243$，最终这四项为 $550,396,446,207$。全部系数与时间段见 [aux7.txt](code/receipts/aux7.txt)。$l=550$，三个公共缩放在 17、19、23 的正跳转分别操作。沿用 §5.1–5.2；这个变体与 $s=6$ 是独立的两套上界。取最后一轴 0 时与 $s=6$ 的 89472 格完全相同。原数据 SHA-256 见 [auxcheck7.txt](code/receipts/auxcheck7.txt)。
+
+~~~sh
+bash code/sign10.sh 7
+python3 -I -B -S code/sign10.py build 7 | cmp - code/receipts/aux7.txt
+python3 -I -B -S code/sign10.py check 7 | cmp - code/receipts/auxcheck7.txt
+bash code/auxmarks.sh 24 1 7 4 test
+python3 -I -B -S code/markscheck.py test .work/aux_24_1_7_4_test.txt | cmp - code/receipts/auxtest7.txt
+~~~
+
+在 §5.3 后执行。变换 1334.411 秒、主程序 506.365 CPU 秒。独立检查用 77.687 秒，178944 个 (450)、128 个限制处、137770147 次直接 gcd 检验均通过。78 组小表与 Python 核对分别用 18.435 秒和 226.260 秒，核 276 次转移、5616 个数值，初值核 1226 组。
