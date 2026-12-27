@@ -2057,3 +2057,21 @@ Inputs still missing for the target: (336) 的实际算术上界，可带 (588) 
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 研究 (587) 对表示数的对数节省及对两个指标的真实平均。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-132
+Lane / sub-task / target: A / 双指标非零表示数门槛 / N-COND
+Headline (one sentence): 在 (543) 原预算内，按 $\omega(b)$ 添加 (598) 的八个可选删除范围。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): LAYERSHAPE (598)–(606)，在 (336) 中允许同时删去 (542) 和 (598) 所选类型，总价仍小于 $2^{-22}$。包括 $b=1$ 时 $R\le2^{-22+7i/8}\sqrt q$，任一 $b$ 时 $R\le2^{-108-8i}\sqrt{qd}$。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 原 (12) 同一历史、原 schedule C、每颗一个目标，固定 parity。$j\ge2048,\ X=2^j<p=2qtb+1\le2X,\ q>t>X^{2/5}$ 为素数、$b<X^{1/5},\ u,v\mid b,\ u,v<X^{1/10}$，$h=\ell_2 b/u,\ g=\ell_1 b/v,\ \{\ell_1,\ell_2\}=\{q,t\}$。只取非零型，$d=[b/u,b/v]$，$800\cdot2^i\le\log_2 q<1600\cdot2^i$。新增范围只用 $(b,u,v)$ 两族及 $(1,1,1)$ 第一族。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 中 D-CRIT §§2–5、10 及 n-tail-20261213/WINDOWS §2.1，P-GRH-03、17、30、100、120、126、130、131。
+Proof location (section numbers of this report): LAYERSHAPE.md §§1–4。
+Most fragile step: 在 (601) 先对给定的两套小周期作 q 上的 Cauchy，局部取 (587) 两种价格的较大者。$k=0$ 的局部项不可除去 $I(\ell)$。
+Numerical checks done (what, code location, result): code/layershape.py 有理数核 193600 个局部非零对、至 10000 的奇素数 Euler 因子及正尾、七列范数。另对 25281 组小因子核分解，1324 组中仅取第二支不够。
+What this does NOT show: 仍缺 (598) 以外的表示数或人数控制，未证明 (336)。
+Inputs still missing for the target: 余表的算术上界与近端未付群。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 检查能否把表示数的稀疏大值与一次低位多重性同时估计。
+=== END CARD ===
