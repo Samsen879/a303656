@@ -2078,7 +2078,7 @@ Lane / sub-task / target: A / 非零目标真实条件均值及偏差 / N-COND
 Headline (one sentence): 共同指标一、$k\le31,q>97$ 的非零型在 $2^{39}$ 后的范数至多 .013218385025235。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): NONZERO (433)–(440) 及 §4 的 (432) 新额度。J=55 四类余项上限 .0821、.0503、.0079、.0140。
+Exact statement(s): NONZERO (433)–(440) 及 §4 的 (432) 新额度。J=55 四类余项上限 .0821、.0503、.0079、.0140。J=54 改取 .0821、.0482、.0031、.0093。
 Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 原 D-CRIT (12) 同一 history、固定 parity 及各标签一个固定目标。对每个只含 $p>2^{39},C=1,k=D/(h,g)\le31,z_p\ne0,q>97$ 的有限子表用 (440)，只需 $(1,1,1)$ 第一族。合并用 TWOMARKS §6 的原全部条件和相应 GRH 域，要求每个 parity、每个 $n\ge39$ 余表的 (336) 左端有有理份额符合 §4 上限。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 中 D-CRIT §§2–5、10 和 P140 所引 PINNED (R2)，P-GRH-25、26、39、44、100、106、114。
 Proof location (section numbers of this report): NONZERO.md §§1–5。
