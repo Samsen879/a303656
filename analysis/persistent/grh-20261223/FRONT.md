@@ -103,3 +103,11 @@ python3 -I -B -S code/fold.py check .work/low256_512_13_14.csv
 ~~~
 
 第 13 片 94455980 颗，墙钟 2453.40 秒，峰值 565356 KiB。
+
+~~~sh
+bash code/low.sh 256 512 14 15
+cmp .work/low256_512_14_15.csv code/receipts/low256_512_14_15.csv
+python3 -I -B -S code/fold.py check .work/low256_512_14_15.csv
+~~~
+
+第 14 片 149207462 颗，墙钟 3919.08 秒，峰值 501084 KiB。
