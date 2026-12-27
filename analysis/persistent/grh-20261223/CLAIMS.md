@@ -4,6 +4,8 @@ A303656 尚未解决。P-GRH 按取得结果的顺序编号。基线引用 P-NTA
 
 合并索引（原卡见 31339ba9e）。P-GRH-04、12、56、59 是 P-GRH-84 的前缀分段，52、53、69 合入 82，64、72 合入 83。原号仍用于逐段引用，各段均为 FINITE COMPUTATION、PARTIAL。原卡见 ae94dd898 的第二组合并为 07 入 06、11 入 10、21 入 20，三组均为 CONDITIONAL、PARTIAL。每组两行界分别使用，不把它们的额度相加。各正文、编号、证明与引用保留。
 
+第三组（原卡见 49b322579）按同文的引理与应用合并。18 入 17、27 入 26、29 入 28、31 入 30、61 入 60。每张卡的两段分别保留原量词与费用，原号用于定位正文。
+
 === RESULT CARD ===
 Claim ID: P-GRH-01
 Lane / sub-task / target: A / 原价分窗 / N-COND
@@ -223,34 +225,16 @@ Proposed next sub-task (at most 3 lines): 缩小早期窗中需原生计数的�
 === RESULT CARD ===
 Claim ID: P-GRH-17
 Lane / sub-task / target: A / 早期桥段的短模数 / N-COND
-Headline (one sentence): 以互补平方自由约数中较小者的对数分布得到截断权总价至多 S_eta log X，eta=0.4 可取 6。
+Headline (one sentence): 互补约数的短模数权与九个早期窗的逐共同阶上界可在相同 schedule 下使用。
 Claim type: PROVED
 Polarity: POSITIVE (toward (N))
-Exact statement(s): EARLY (64)、表和 (67)，log X≥640，每个奇 n≤X，奇平方自由 d≤X^eta 上一套非负权同时支配所有 2^ω(n)，以 1/φ(d) 计价。
-Hypotheses / conditions (verbatim): 不需 GRH，仅适用于 (64) 所列 14 个 η（或放大对应支撑）。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-05、13、15 的初等和式，746e4ff051208df29c8ecaf2069cc1875ced14c8 的 EXCESS §3 阶乘估计。
-Proof location (section numbers of this report): EARLY.md §§1.1–1.3。
-Most fragile step: 每个 k 都要事先加入权，配对只保证一个较小约数，不能直接假定大量约数落在短区间中。
-Numerical checks done (what, code location, result): code/complement.py，4900 次停点和 4339 组配对、方差核验，(65)–(67) 的有理数上界全部通过。
-What this does NOT show: 不约束分裂模数高于误差分辨能力时的真实标签数。
-Inputs still missing for the target: 需要拼入 GRH 下的短模数计数，控制剩余标签。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 在早期窗分零目标与非零目标，分别用 C 和 A 的分裂。
-=== END CARD ===
-
-=== RESULT CARD ===
-Claim ID: P-GRH-18
-Lane / sub-task / target: A / 桥段早期的逐共同阶总量 / N-COND
-Headline (one sentence): 自 j=960 等九个起点可按共同阶的对数幂为所有零目标小 C 和非零目标小 A、B 支付全窗费用。
-Claim type: PROVED
-Polarity: POSITIVE (toward (N))
-Exact statement(s): EARLY (68)–(69) 及表。对所有奇 D>1，低于 t_0 的权为零，其余 a_D≤K(log D/t_0)^u，则共同阶平方费用 ≤K²e^−R。实际历史的 U_0 取零目标 C≤Y_0 或非零目标 A≤Y_1、B≤X^0.3。
-Hypotheses / conditions (verbatim): (68) 用原 schedule C 和非负权，(69) 用任意有限原生面板、任意固定 parity 和 targets、同一原历史。不需 GRH。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-13、15、17；746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P33 (G5)。
-Proof location (section numbers of this report): EARLY.md §§2–2.3。
-Most fragile step: (73) 中须取 log D 无上界的完整上确界 G_u，不能总取 t=t_0。
-Numerical checks done (what, code location, result): code/grid.py，九组比率均 <0.819，(69) 的小规模共同阶计数和倒数和上界均通过。
-What this does NOT show: 不是从 j=960 起全体长轴的价格，未处理 U_0 外指标。
+Exact statement(s): EARLY (64)、表和 (67)，log X≥640，每个奇 n≤X，奇平方自由 d≤X^eta 上一套非负权同时支配所有 2^ω(n)，以 1/φ(d) 计价。 EARLY (68)–(69) 及表。对所有奇 D>1，低于 t_0 的权为零，其余 a_D≤K(log D/t_0)^u，则共同阶平方费用 ≤K²e^−R。实际历史的 U_0 取零目标 C≤Y_0 或非零目标 A≤Y_1、B≤X^0.3。
+Hypotheses / conditions (verbatim): 不需 GRH，仅适用于 (64) 所列 14 个 η（或放大对应支撑）。 原 P-GRH-18 段适用下述条件。(68) 用原 schedule C 和非负权，(69) 用任意有限原生面板、任意固定 parity 和 targets、同一原历史。不需 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-05、13、15 的初等和式，746e4ff051208df29c8ecaf2069cc1875ced14c8 的 EXCESS §3 阶乘估计。 基线 P33 (G5) 及前段。
+Proof location (section numbers of this report): EARLY.md §§1.1–1.3。 EARLY.md §§2–2.3。
+Most fragile step: 每个 k 都要事先加入权，配对只保证一个较小约数，不能直接假定大量约数落在短区间中。 (73) 中须取 log D 无上界的完整上确界 G_u，不能总取 t=t_0。
+Numerical checks done (what, code location, result): code/complement.py，4900 次停点和 4339 组配对、方差核验，(65)–(67) 的有理数上界全部通过。 code/grid.py，九组比率均 <0.819，(69) 的小规模共同阶计数和倒数和上界均通过。
+What this does NOT show: 不约束分裂模数高于误差分辨能力时的真实标签数。 不是从 j=960 起全体长轴的价格，未处理 U_0 外指标。
 Inputs still missing for the target: 指标分裂的误差余量与更早的桥段。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用 (64) 及六阶矩补小指标以外的长轴部分。
@@ -367,34 +351,16 @@ Proposed next sub-task (at most 3 lines): 对可界定的三列用离散 Euler �
 === RESULT CARD ===
 Claim ID: P-GRH-26
 Lane / sub-task / target: A / 从新前缀接无穷和 / N-COND
-Headline (one sentence): 不筛素性也能从 2^38 起同时控制 C=1 且 D/(h,g)≤32 的非零目标，原历史范数 <0.0405。
+Headline (one sentence): 同一套共同低位积分给出 (107) 的无筛界和 (111) 的筛后界。
 Claim type: PROVED
 Polarity: POSITIVE (toward (N))
-Exact statement(s): CENTER (107) 的七行，每行独立给所有 M≥2^j、C≤c_*、k≤k_* 的非零目标一个严格范数上限。使用 (108) 的五列上界和全部大 top 尾项。
-Hypotheses / conditions (verbatim): 原 schedule C、任意有限面板、固定 parity，所计部分目标非零，全部 targets 跨行固定。无 GRH 输入。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-25、17 (65)–(66)、18 §2.2，746e4ff051208df29c8ecaf2069cc1875ced14c8 的 EXCESS §3。
-Proof location (section numbers of this report): CENTER.md §§2–2.4。
-Most fragile step: top 的两个幂必须为正，且不在 d 的幂里。均值项先去掉分母 I(d) 再用 Cauchy。截断上方所有素数的费用另计。
-Numerical checks done (what, code location, result): bash code/center_tables.sh，1857858 和 148932 个奇素数的收据逐字节相同。另核 90 格和 29524 个有序对，有理数尾界通过。
-What this does NOT show: 没有支付同一范围的零目标，也没有把范数直接当作 W5 原价。
-Inputs still missing for the target: 余集、更多共同半指数及零目标的同轮集中。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 加入 p=2CD+1 的素性筛，减小 (109) 的均值项。
-=== END CARD ===
-
-=== RESULT CARD ===
-Claim ID: P-GRH-27
-Lane / sub-task / target: A / 桥段整周期均值 / N-COND
-Headline (one sentence): 用乘数的余数和 gcd 压缩素性筛，C=1、D/(h,g)≤32 的非零目标从 2^38 后起范数 <0.02284。
-Claim type: PROVED
-Polarity: POSITIVE (toward (N))
-Exact statement(s): CENTER (111) 八行，各自在任意有限面板中同时取所有 M≥2^j，C≤c_*，M/(h,g)≤K 的非零目标标签。G_1(37)<0.001084230。
-Hypotheses / conditions (verbatim): 原 schedule C，固定 parity，所计部分非零目标，全体 targets 在所有行上固定，用全体历史。无 GRH 输入。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-25、26，间接引用基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P140。
-Proof location (section numbers of this report): CENTER.md §§3–3.2。
-Most fragile step: 只在未来乘数与被移去的素数均互素时合并该素数的坐标，保留 c 自带的 gcd。最后按 t_0 的对应最大值延伸 Euler 积。
-Numerical checks done (what, code location, result): code/sift_mean.sh，五列 61 个截点的两轮相同，74976 次合并及 11515 个直接枚举 D 通过，八个不等式有理核对通过。
-What this does NOT show: 未计零目标。偏差项仍用放掉素性的 P-GRH-26 表。
+Exact statement(s): CENTER (107) 的七行，每行独立给所有 M≥2^j、C≤c_*、k≤k_* 的非零目标一个严格范数上限。使用 (108) 的五列上界和全部大 top 尾项。 CENTER (111) 八行，各自在任意有限面板中同时取所有 M≥2^j，C≤c_*，M/(h,g)≤K 的非零目标标签。G_1(37)<0.001084230。
+Hypotheses / conditions (verbatim): 原 schedule C、任意有限面板、固定 parity，所计部分目标非零，全部 targets 跨行固定。无 GRH 输入。 原 P-GRH-27 段适用下述条件。原 schedule C，固定 parity，所计部分非零目标，全体 targets 在所有行上固定，用全体历史。无 GRH 输入。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-25、17 (65)–(66)、18 §2.2，746e4ff051208df29c8ecaf2069cc1875ced14c8 的 EXCESS §3。 P-GRH-25、前段与基线 P140。
+Proof location (section numbers of this report): CENTER.md §§2–2.4。 CENTER.md §§3–3.2。
+Most fragile step: top 的两个幂必须为正，且不在 d 的幂里。均值项先去掉分母 I(d) 再用 Cauchy。截断上方所有素数的费用另计。 只在未来乘数与被移去的素数均互素时合并该素数的坐标，保留 c 自带的 gcd。最后按 t_0 的对应最大值延伸 Euler 积。
+Numerical checks done (what, code location, result): bash code/center_tables.sh，1857858 和 148932 个奇素数的收据逐字节相同。另核 90 格和 29524 个有序对，有理数尾界通过。 code/sift_mean.sh，五列 61 个截点的两轮相同，74976 次合并及 11515 个直接枚举 D 通过，八个不等式有理核对通过。
+What this does NOT show: 没有支付同一范围的零目标，也没有把范数直接当作 W5 原价。 未计零目标。偏差项仍用放掉素性的 P-GRH-26 表。
 Inputs still missing for the target: 高重数、短阶及零目标。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 保留零线的方向因子，并单独估计一端零、一端非零的交叉项。
@@ -403,34 +369,16 @@ Proposed next sub-task (at most 3 lines): 保留零线的方向因子，并单�
 === RESULT CARD ===
 Claim ID: P-GRH-28
 Lane / sub-task / target: A / 零目标与非零目标的同轮交叉 / N-COND
-Headline (one sentence): 一端为零时，另一端完整陪集的精确重数给出带中心项 D/t 的交叉界。
+Headline (one sentence): 由 (113)–(115) 的共同余类配对可同时支付 (116) 表中的零目标与非零目标。
 Claim type: PROVED
 Polarity: POSITIVE (toward (N))
-Exact statement(s): ANGLES (113)–(115)，在共同阶模 d=(r_p,r_t) 上用零端方向的生成元 (a,b)，非零端的乘法像重数为 k(d,bh,ag)/d。用方差界得到 D/t+k(d,bh,ag)√t/D。
-Hypotheses / conditions (verbatim): 原 schedule C 的有限惰性面板，任一固定 parity，targets 对全部行固定，同轮 p 的目标为零、t 的目标非零。Haar 公式在历史中只乘 inflation 后作上界。无 GRH 输入。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4),(9)，P26 (L1)–(L2)，可选第三界 P399 (C10)，同类配对 P-GRH-25。
-Proof location (section numbers of this report): ANGLES.md §§1–1.1。
-Most fragile step: 条件于共同低位时两端其余坐标独立，零端的条件把整环面限制为一个陪集，核的交数须按 px−qy 型线性式在原核上的像计算。
-Numerical checks done (what, code location, result): code/angles.py，56 颗惰性素数、172 个相交数、36 个非平凡模数下的异素数核、12781 组混合命中数通过。
-What this does NOT show: 两端均为零时的方向相合仍可很大。
-Inputs still missing for the target: 大阶的真实方向分布和高重数例外端点等。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 将混合界与 (105) 共用同一均值表。
-=== END CARD ===
-
-=== RESULT CARD ===
-Claim ID: P-GRH-29
-Lane / sub-task / target: A / 桥段四项合价 / N-COND
-Headline (one sentence): 从 2^38 起同时处理零与非零目标，C=1 且只在非零端限制 k≤32 时只留方向余项，余下平方价格小于 0.001889。
-Claim type: PROVED
-Polarity: POSITIVE (toward (N))
-Exact statement(s): ANGLES (116) 的八行及前三行的 R₉ 变式。一般填法按 (117)，仅 R_m 计不同低位和方向相合的额外价格。
-Hypotheses / conditions (verbatim): 原 schedule C，任一固定 parity，targets 对所有行固定，用全体历史。M≥2^j 且 C≤c_*，非零目标另限 C k≤K。或依 §2.1 用具有相同 D 的真实标签填位置，满足 (117) 全部四个条件。无 GRH 输入。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-25–28，沿用基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4),(9) 和 P26。
-Proof location (section numbers of this report): ANGLES.md §§2–2.3。
-Most fragile step: 同低位时第二个 top 幂直接求完整和，异低位的方向余项不能据均值丢掉。混合项合计另需 (117) 中的 D/p。
-Numerical checks done (what, code location, result): bash code/hybrid.sh，10473366150 个位置，61 行各五列逐字相同。八档有理核对通过，额外四个方向的合计上界 0.002717282。
-What this does NOT show: R₁ 或 R₉ 本身的价格及与余集的交叉仍然缺失。
+Exact statement(s): ANGLES (113)–(115)，在共同阶模 d=(r_p,r_t) 上用零端方向的生成元 (a,b)，非零端的乘法像重数为 k(d,bh,ag)/d。用方差界得到 D/t+k(d,bh,ag)√t/D。 ANGLES (116) 的八行及前三行的 R₉ 变式。一般填法按 (117)，仅 R_m 计不同低位和方向相合的额外价格。
+Hypotheses / conditions (verbatim): 原 schedule C 的有限惰性面板，任一固定 parity，targets 对全部行固定，同轮 p 的目标为零、t 的目标非零。Haar 公式在历史中只乘 inflation 后作上界。无 GRH 输入。 原 P-GRH-29 段适用下述条件。原 schedule C，任一固定 parity，targets 对所有行固定，用全体历史。M≥2^j 且 C≤c_*，非零目标另限 C k≤K。或依 §2.1 用具有相同 D 的真实标签填位置，满足 (117) 全部四个条件。无 GRH 输入。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4),(9)，P26 (L1)–(L2)，可选第三界 P399 (C10)，同类配对 P-GRH-25。 P-GRH-25–27、前段与基线 D-CRIT (4),(9) 和 P26。
+Proof location (section numbers of this report): ANGLES.md §§1–1.1。 ANGLES.md §§2–2.3。
+Most fragile step: 条件于共同低位时两端其余坐标独立，零端的条件把整环面限制为一个陪集，核的交数须按 px−qy 型线性式在原核上的像计算。 同低位时第二个 top 幂直接求完整和，异低位的方向余项不能据均值丢掉。混合项合计另需 (117) 中的 D/p。
+Numerical checks done (what, code location, result): code/angles.py，56 颗惰性素数、172 个相交数、36 个非平凡模数下的异素数核、12781 组混合命中数通过。 bash code/hybrid.sh，10473366150 个位置，61 行各五列逐字相同。八档有理核对通过，额外四个方向的合计上界 0.002717282。
+What this does NOT show: 两端均为零时的方向相合仍可很大。 R₁ 或 R₉ 本身的价格及与余集的交叉仍然缺失。
 Inputs still missing for the target: 有效的原生方向集中度或更强的重数控制。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 把 (108) 的 P₀ 延展过 80 bit，保留大 top 中低位乘积的大小限制。
@@ -439,34 +387,16 @@ Proposed next sub-task (at most 3 lines): 把 (108) 的 P₀ 延展过 80 bit，
 === RESULT CARD ===
 Claim ID: P-GRH-30
 Lane / sub-task / target: A / 大 top 的两种 dyadic 权 / N-COND
-Headline (one sentence): 在有理域 RH 下，以零点和的精确中心给出 2^16 起的 dyadic 一次及二次倒数素数和上界。
+Headline (one sentence): 在有理域 RH 下由 (121) 得到 (123)–(125) 对全部 801 个截点的上界。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): DYADIC (121)，x≥2^16 时 |ψ(x)−x|≤0.45x^(3/4)，R=2^k、k≥16 时两个上界依次为 (1+1.62 R^(−1/4))/k 及 (0.722+1.53 R^(−1/4))/(kR)。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 本卡仅用 (1,1,1) 第一族。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03 的 (6) 及反演证明，基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P205 §1.3。
-Proof location (section numbers of this report): DYADIC.md §§1–1.3。
-Most fragile step: 从 1 开始的连续左肩令常数项消失，Gamma 的首项恰好抵消 W(0)，两个端点的 ψ 误差均须计。
-Numerical checks done (what, code location, result): code/rational_primes.py，零点和上界 0.046314，平滑总系数 0.441900，295947 个素数，289715 个跳点及端点，六个区间通过。
-What this does NOT show: 无法据此给每个共同阶上的真实素数重数估计。
-Inputs still missing for the target: 在 Euler 正递推中保留 DD' 的阈值，并另控高重数。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 按整个 dyadic 区间对正系数乘积作指数上界。
-=== END CARD ===
-
-=== RESULT CARD ===
-Claim ID: P-GRH-31
-Lane / sub-task / target: A / 大 top 的完整同轮乘积尾 / N-COND
-Headline (one sentence): 对所有奇共同阶不筛素性，保留 DD' 阈值可把 200 bit 的同轮核上界压到 0.00010922。
-Claim type: CONDITIONAL
-Polarity: POSITIVE (toward (N))
-Exact statement(s): DYADIC (123)–(125) 全部 801 个截点，含任意大的 top 及其全部高次幂。T(120)<0.009979，T(400)<1.889·10^−9，T(800)<1.157·10^−17。这里 T(l) 是表函数。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 只在 (121) 用 (1,1,1) 第一族。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-26、30，基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P33 (G2) 说明同轮核意义。
-Proof location (section numbers of this report): DYADIC.md §§2–2.4。
-Most fragile step: 先放大整个区间的正系数低位积，再计两个正 top 幂，位移和分母的方向相反。指数截断后必须付清所有余项。
-Numerical checks done (what, code location, result): bash code/dyadic.sh，22999 奇素数、222 大段、801 行价格及无穷尾。独立 Python 重算 6541 奇素数和 16 段，全部通过。
-What this does NOT show: 还没有把实际每个共同阶的多重标签视作至多一个标签。
+Exact statement(s): DYADIC (121)，x≥2^16 时 |ψ(x)−x|≤0.45x^(3/4)，R=2^k、k≥16 时两个上界依次为 (1+1.62 R^(−1/4))/k 及 (0.722+1.53 R^(−1/4))/(kR)。 DYADIC (123)–(125) 全部 801 个截点，含任意大的 top 及其全部高次幂。T(120)<0.009979，T(400)<1.889·10^−9，T(800)<1.157·10^−17。这里 T(l) 是表函数。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 本卡仅用 (1,1,1) 第一族。 原 P-GRH-31 段适用下述条件。只在 (121) 用 (1,1,1) 第一族。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-03 的 (6) 及反演证明，基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P205 §1.3。 P-GRH-26、前段及基线 P33 (G2)。
+Proof location (section numbers of this report): DYADIC.md §§1–1.3。 DYADIC.md §§2–2.4。
+Most fragile step: 从 1 开始的连续左肩令常数项消失，Gamma 的首项恰好抵消 W(0)，两个端点的 ψ 误差均须计。 先放大整个区间的正系数低位积，再计两个正 top 幂，位移和分母的方向相反。指数截断后必须付清所有余项。
+Numerical checks done (what, code location, result): code/rational_primes.py，零点和上界 0.046314，平滑总系数 0.441900，295947 个素数，289715 个跳点及端点，六个区间通过。 bash code/dyadic.sh，22999 奇素数、222 大段、801 行价格及无穷尾。独立 Python 重算 6541 奇素数和 16 段，全部通过。
+What this does NOT show: 无法据此给每个共同阶上的真实素数重数估计。 还没有把实际每个共同阶的多重标签视作至多一个标签。
 Inputs still missing for the target: 各阶权的高值和较低共同阶上的桥段。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用平方阈值和 log 凹的增长曲线付同一共同阶的多份费用。
@@ -907,34 +837,16 @@ Proposed next sub-task (at most 3 lines): 只保留能把原生底数和局部�
 === RESULT CARD ===
 Claim ID: P-GRH-60
 Lane / sub-task / target: A / 有限高度的单候选校准 / N-COND
-Headline (one sentence): 对 N=2M+1，只取高度 256⌈log₂N⌉ 以下的两域零点即可复原完全分裂权相对 L(M)/(uv) 的偏差，误差小于 N^(−11/2)。
+Headline (one sentence): 用 (227)–(229) 的有限高度零点可以等价表示 (220) 的算术输入。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): SPECTRUM (227)–(229)，每个奇正整数 M、N>10^7、每对 u,v∣M，按重数包括高度端点。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 对每次 (228) 只用 (M,u,v) 两域。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P98 (Z1)、P-GRH-03、48–49。
-Proof location (section numbers of this report): SPECTRUM.md §§1–3。
-Most fragile step: 只按与模数互素的 cyclotomic 部分判断可能混入的素数幂，随后消掉每个分歧底数至多一个候选。积分调主项时保留 s=0。
-Numerical checks done (what, code location, result): code/spectral.py 反查 16382 个候选、115 个异位项、346 个大例、26 个权的归一化区间。没有数值求零。
-What this does NOT show: 单颗舍入不提供各模数之间的相消。
-Inputs still missing for the target: 共同检验权下的带符号和。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 在 (220) 上合并整组谱，检查误差和、同一计数的确切重建及最难的方向。
-=== END CARD ===
-
-=== RESULT CARD ===
-Claim ID: P-GRH-61
-Lane / sub-task / target: A / 指定两域的联合谱 / N-COND
-Headline (one sentence): (220) 可以只用高度 256⌈log₂N⌉ 以下的指定零点和形式权表达，不舍入的总误差小于 4·10^(−10)。
-Claim type: CONDITIONAL
-Polarity: POSITIVE (toward (N))
-Exact statement(s): SPECTRUM §4 对每个获准 Q、面板、c、t 的 (230)–(232)，按 M 截断。Q=∞ 时总误差小于 3·10^(−16)。舍入后严格等价。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 只用 (M,u,v)、ATOMS §2 的 (D_0r,A_0s,B_0t) 两域及 (1,1,1) 第一域。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P14、P93，P-GRH-48–51、55、57、60。
-Proof location (section numbers of this report): SPECTRUM.md §4。
-Most fragile step: 模型差在未收前缀有相反符号，所有 R、P 和 B 必须用整类，且只交换非负项。
-Numerical checks done (what, code location, result): code/joint_zeros.py 核 11046 颗素数的符号及 4869 个形式阶对上四种算术身份，人工加噪声核舍入和误差界。
-What this does NOT show: 给定谱的算术检验仍未证。没有实际求大判别式域的零点。
+Exact statement(s): SPECTRUM (227)–(229)，每个奇正整数 M、N>10^7、每对 u,v∣M，按重数包括高度端点。 SPECTRUM §4 对每个获准 Q、面板、c、t 的 (230)–(232)，按 M 截断。Q=∞ 时总误差小于 3·10^(−16)。舍入后严格等价。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 对每次 (228) 只用 (M,u,v) 两域。 原 P-GRH-61 段适用下述条件。只用 (M,u,v)、ATOMS §2 的 (D_0r,A_0s,B_0t) 两域及 (1,1,1) 第一域。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P98 (Z1)、P-GRH-03、48–49。 基线 P14 和 P93、P-GRH-48–51、55、57 及前段。
+Proof location (section numbers of this report): SPECTRUM.md §§1–3。 SPECTRUM.md §4。
+Most fragile step: 只按与模数互素的 cyclotomic 部分判断可能混入的素数幂，随后消掉每个分歧底数至多一个候选。积分调主项时保留 s=0。 模型差在未收前缀有相反符号，所有 R、P 和 B 必须用整类，且只交换非负项。
+Numerical checks done (what, code location, result): code/spectral.py 反查 16382 个候选、115 个异位项、346 个大例、26 个权的归一化区间。没有数值求零。 code/joint_zeros.py 核 11046 颗素数的符号及 4869 个形式阶对上四种算术身份，人工加噪声核舍入和误差界。
+What this does NOT show: 单颗舍入不提供各模数之间的相消。 给定谱的算术检验仍未证。没有实际求大判别式域的零点。
 Inputs still missing for the target: (231) 的带符号和上界或 (220)。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 分析能否统一控制联合和，在单格检验上先核对原生数据。
