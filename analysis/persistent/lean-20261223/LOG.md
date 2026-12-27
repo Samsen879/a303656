@@ -495,3 +495,16 @@
 - 18:54　最终原文、F1–F7 独立导入和全项目重放退出码 0。Export verified: 1432 requested theorem bodies in a closure of 40051 theorems, axioms ['Classical.choice', 'Quot.sound', 'propext']. Lean default kernel accepts the solution leanchecker-paranoid succeeded in 83.3s, sampled peak RSS 459 MiB
 - 18:58　全量复现退出码 0。Build completed successfully (18865 jobs). Matched 400 fibres and 11816 slices. Verified 353 counts, 1904 terms, 960 summands and 120 full profiles. Checked 407 statements and 525 axiom lists (525 fresh). real 12m51.170s
 - 18:58　F1–F7 全部 DONE。F8 PARTIAL，0 sorry，开放输入见 REPORT.md。复核路径和文档后执行提交前 lake build、大小与范围检查、最终提交和仅向 persistent/lean-20261223 的指定推送。
+
+## 2026-12-27 · persistent/lean2-20261227（以下均为 UTC）
+
+- 14:59–15:00　初始 HEAD 5bceb98c256a54b3defd4ad80db7348511ae546a 缺目标提交。按指示 git fetch origin persistent/n-tail-20261213，checkout 2b1cd817 后完整 SHA 为 2b1cd817f893f9400ad3fd704d34d83537c1ccf3，merge-base --is-ancestor 返回 0。新建 persistent/lean2-20261227，配置仓库内作者。首先原样复制 REPORT.md 为 REPORT_R1.md，cmp 通过。
+- 15:00–15:01　无 ~/.elan 和 .lake 缓存。沿用工具链记录，官方 elan-init.sh 安装到 .lake/setup/elan，不改用户配置。官方 GitHub Lean v4.38.0-rc2 发行包下载中。按原清单逐个检出并比对 9 个 Git 提交。cgroup 16 GiB，限单任务 8 GiB。Poppler 25.03.0。
+- 15:01–15:02　官方发行包 zstd -t 通过，elan toolchain link 后 Lean f0762daa887268d43a6198ba4c4eed7f8e3ad59b、Lake 5.0.0-src+f0762da。lake exe cache get 成功编译 cache:exe，但 cache.mathlib.org 的下载报 curl 56 / CONNECT 403。确认拒绝后结束批量下载，不重试该站点，按说明改用 code/build_mathlib.py。
+- 15:03–15:04　源码构建开始。读取上轮状态、报告、工具链、问题记录、F8 入口及 G0 脚本，核对 R1、R2、A2 §§4–6、PS02 correction、V §§2、4、7.1–7.2 和 R2 独立审稿报告的范围。原文预检 python3 -I -B code/check_sources.py 通过（700 段文本，161 段 PDF，407 条主陈述，121 个不同实例）。九份依赖 URL/HEAD 与清单一致，已跟踪文件无差异。G0 前不改任何 Lean 源码或检查脚本。重建期间若跨过每小时的提交点，待 lake build 通过再提交。
+- 16:00　五批 base 与两批 crt 退出码均为 0，采样最高 PSS 2107 MiB，已有 2287 个 Mathlib 子模块。默认 lake build 尚待整库，暂不提交。
+- 17:06　energy 三批和 rest-00 至 rest-04 均通过，累计 15 批，采样最高 PSS 2313 MiB，Mathlib 已有 4279 个子模块编译完成。项目源码和锁文件保持原样。
+- 18:00　累计 19 批通过，已有 5819 个 Mathlib 子模块，采样最高 PSS 3071 MiB，可用磁盘 18 GiB。未触及脚本内任一停止阈值。
+- 19:00　累计 26 批退出码 0，已编译 7988/8801 个 Mathlib 子模块。未产生可通过默认构建的提交，G0 后再首次推送。
+- 19:12–19:49　rest-17 通过，已看到前 28 批均成功。rest-18 启动后终端断开，重连报 502。恢复后仍在原工作区，确认进程已结束，复用 .lake 下的构建文件从中断批次重开。尚未运行项目默认构建。
+- 19:49–19:59　重启后保留 8647 个子模块，rest-18 余 102 个目标、rest-19 余 52 个和 all 均成功。lake build 18865 jobs、compare、compare_model、audit --check、check_sources --core、replay 全部通过。重放 1432 个目标，闭包 40051 条定理，公理仅三项。原始输出数据见 TOOLCHAIN.md。未改动任何上轮代码。G0 DONE。

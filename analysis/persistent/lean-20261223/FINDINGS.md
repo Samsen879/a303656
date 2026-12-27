@@ -35,3 +35,9 @@
 [AC.IntCRT.no_obstructions](A303656lean/LiftPanel.lean) 证明，任一 parity 的普通共同避点都给出未被当前 lifts 排除的真实指数对。因而给出满足全称赋值假设的非空实例就会否定 (N)，再用整数 CRT 会得到整数反例。同样，[AC.Local.P1](A303656lean/P1.lean) 证明真实 f_q(A)=0 会否定 (N)。这些全称或零值前提没有在实例中假设为真。
 
 [AC.Small.tame_panel、AC.Small.scaled_equivalence 和 AC.Small.tame_CRT](A303656lean/LiftExample.lean) 使用实际模 49、361 的 lifts 9、23。两素数均非 genuine。把实际指数写成 (1729x,1729y) 后，底数 3、5 在模 p² 的 1729 次幂均等于各自的 p 次幂。对全部 x,y 验证了两组相应纤维与赋值 1 的等价，且对未缩放指数的每个 parity 都证明存在漏点。这些定理只检验可实例化的部分。
+
+## 4. 第二轮核对的原文范围
+
+[A2 报告 PDF 第 8 页式 (7)](../../triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8) 把下端写为 exp(√(log x) · log log x)，并称原文的根号只覆盖 log x。[修正说明](../../triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L26) 和 [Wave 3 R2](../../wave3/R2/card.md#L10) 给出的原下端是 exp(√(log x · log log x))。当 log log x ≥ 1 时，前一个条件更强，不能把它当作原定理的完整适用范围。核对时还须保留 x 的上截断，不能在其外继续调用光滑阶计数。
+
+[2026-11-14 的 R2 PDF 第 1 页](../../triage_wave_2026_11_14/source/full_reports/A303656_R2_referee_report.pdf#page=1) 限定了自己的审稿范围，只涉及有限局部障碍等结论。它没有核验 PS02 或整数窗口的 L² 转移。本文的零集结论参照 Wave 3 R2，整数窗口参照 [Wave 3 R1](../../wave3/R1/card.md#L17-L21)。

@@ -1,3 +1,16 @@
+G0 DONE。基准 2b1cd817 从源码重建和 1432 个证明体重放通过。G1 正在核对 PS02。
+
+|目标|状态|主定理或检查|剩余前提|
+|---|---|---|---|
+|G0|DONE|[构建和五项复核](TOOLCHAIN.md)，1432 个证明体|无|
+|G1|PARTIAL|AC.Tail.A2_of_L8|PrimeTail|
+|G2|NOT STARTED|AC.Limit.First|原始 W 的一阶矩|
+|G3|NOT STARTED|AC.Limit.Second|原始 W 的二阶矩|
+|G4|NOT STARTED|AC.Limit.from_inputs|PrimeTail、First、Second、OldCertificate、TailCondition|
+|G5|NOT STARTED|尝试去除外部输入|G1–G4 完成后启动|
+
+## 上轮结果（详见 [原报告](REPORT_R1.md)）
+
 F1–F7 DONE。F8 已把 A2 和 V 分别归约到引理 8 的底数 5 版本、W 的一阶与二阶矩。完整 Mathlib 导入通过。
 
 |目标|状态|主定理|

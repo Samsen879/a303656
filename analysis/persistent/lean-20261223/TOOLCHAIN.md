@@ -47,3 +47,26 @@ python3 -I -B code/check_sources.py --core
 脚本枚举 `A303656lean/` 内所有显式命名的 `theorem` 和 `lemma`，并要求审计清单包含的每个声明都在其中。它读取导出文件，核对目标都有证明体，核对公理集合，再把导出交给检查器。临时文件位于被 Git 忽略的 `.lake/`，重放后自动清理。每个可执行程序限制为 1 小时、7 GiB RSS，资源采样使用 Linux 的 `/proc`。
 
 本次重放选中 1432 个目标，含主定理和实例清单的全部 525 个声明。导出含依赖的 40051 条定理，公理仅有 `propext`、`Classical.choice`、`Quot.sound`。临时导出 340020856 字节，最终一轮导出和检查采样最高 RSS 分别为 4099 MiB 和 459 MiB。检查器返回 `Lean default kernel accepts the solution`。
+
+## 第二轮 · 基准 2b1cd817f893f9400ad3fd704d34d83537c1ccf3
+
+G0 在空的项目缓存中开始。原报告的 Git blob 为 `45a23108a239192c53ba2c81865bb7348fdee2cc`，副本 [REPORT_R1.md](REPORT_R1.md) 相同。当前项目使用 Linux x86_64、Python 3.12.14、Poppler 25.03.0 和表中的同一套 elan、Lean、Lake、Mathlib。上一轮的文献比对基准仍为 `746e4ff051208df29c8ecaf2069cc1875ced14c8`。
+
+本机通过官方 elan-init.sh 的 `--no-modify-path --default-toolchain none` 选项在 `.lake/setup/elan` 安装 elan。从 Lean 官方 GitHub release 取 `lean-4.38.0-rc2-linux.tar.zst`，`zstd -t` 验证后解压，使用 `elan toolchain link leanprover/lean4:v4.38.0-rc2` 指向该发行包。九个依赖均检出清单中的确切 Git SHA，已核对 origin、HEAD 和已跟踪源码。未更新清单。项目根目录中执行 `source .lake/setup/env.sh` 可使用此安装。
+
+`lake exe cache get` 建好客户端后，cache.mathlib.org 返回 CONNECT 403，停止请求。用 `python3 -B code/build_mathlib.py` 分批构建，脚本将每个 Lake 进程组的采样 PSS 限制在 7 GiB，并设 2 小时单批上限。此次 cgroup 上限为 16 GiB。
+
+### G0 独立重建与重放（2026-12-27 UTC）
+
+原项目 188 个库模块和两个入口从空项目缓存构建。15:03 开始，rest-18 期间执行服务断线，19:49 恢复后复用 8647 个 Mathlib 子模块，从余下 102 个 rest-18 目标续跑。31 批最终均以 0 退出，已完成批次采样 PSS 最高 3071 MiB，最长一次成功调用 761 秒。19:51 整库通过，19:52 默认构建完成，19:58 检查和重放全部完成。下表保留添加本轮证明前的结果。
+
+|命令|实测结果，退出码均为 0|
+|---|---|
+|`lake build`|整库 18481 jobs，项目默认目标 18865 jobs，MathlibSmoke 导入 Mathlib 和 A303656lean|
+|`python3 -I -B code/compare.py --check`|400 个 fibres、11816 个 slices 一致|
+|`python3 -I -B code/compare_model.py --check`|353 个 counts、1904 个 terms、960 个 summands、120 个 profiles 一致|
+|`python3 -B code/audit.py --check`|407 条主陈述，525 个公理列表，525 个全部重算|
+|`python3 -I -B code/check_sources.py --core`|700 段文本，161 个 PDF 摘录，121 个实例，323 个 F1–F7 声明在无 F8 环境通过|
+|`python3 -I -B code/replay.py`|1432 个证明体，传递闭包 40051 条定理，340020856 字节。公理仅 Classical.choice、Quot.sound、propext|
+
+`leanexport` 11.6 秒，采样 RSS 峰值 4037 MiB。`leanchecker-paranoid --from-export` 45.9 秒，采样峰值 460 MiB，输出 `Lean default kernel accepts the solution`。
