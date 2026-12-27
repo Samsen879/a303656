@@ -22,3 +22,20 @@ python3 -I -B -S code/front.py fused .work/fused0_256_0_3.csv
 ~~~
 
 前三个命令重现旧表，两次 selector 提取的上端分别为第 255、271 块末端。增加 713 颗后核 46743 颗的 $(h,g,q)$，抽样 80 颗、408 个非重复表项，另枚举 5475 个选型。最后三步在旧的 1317663 颗上核 144267292 次约数访问及 147599905709 个有序项，三个 $G$ 分子全部一致。仅为交叉检验，不重复计价。
+
+## 2. $2^{40}$ 端点
+
+(256,512) 的 9 批完整流合计 10025598557 颗，其中前 16 片 775705852 颗，压缩后 1298991540 字节。总数与 [FOLD §1](FOLD.md) 的独立计数差一致，$(10^7,2^{40}]$ 因而共 20601232713 颗。各批的保存部分按系列 SHA-256 验收，重放见 FOLD §§2.3–2.4。以下费用计算从第 0 块和已核对的旧数据起，不能再加一个旧表。
+
+~~~sh
+bash code/selplus.sh 512 3 13
+bash code/selplus.sh 512 17 31
+cmp .work/selplus_512_3_13.csv code/receipts/selplus_512_3_13.csv
+cmp .work/selplus_512_17_31.csv code/receipts/selplus_512_17_31.csv
+python3 -I -B -S code/front.py direct 512 | cmp - code/receipts/selplus_512.txt
+bash code/fused.sh 512 2 3
+cmp .work/fused0_512_2_3.csv code/receipts/fused0_512_2_3.csv
+python3 -I -B -S code/front.py fused .work/fused0_512_2_3.csv
+~~~
+
+两次提取均得同一份 54727 行，新增 8697 行。每行的惰性、$(h,g,q)$ 由 fibrekit 复算且全体旧行按原序逐个相符。90 颗抽样还检验 492 项和 8411 个选型。第 2 片的 1668232 颗合计 204535359 次约数访问，257675874802 个有序项。
