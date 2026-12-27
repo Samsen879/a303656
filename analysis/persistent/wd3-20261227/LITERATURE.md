@@ -16,7 +16,7 @@
    = x\sum_{(b,a)=1}\frac1{b f_a(b)}+o(x).
    $$
    一个很大的素数在内和的直接贡献仅 $1/p$。(S) 要每颗共同本原因子权重 1。本文实际使用该文的 Theorem 2.4 (Brun–Titchmarsh, p.6)，适用范围及代入见 [ARITHMETIC §§2、4](ARITHMETIC.md)。Proposition 2.1 (p.5) 的前提为 $p\nmid ma$，故对 $p\mid m$ 另作了判断。
-4. **已核。** Abhishek Jha、Ayan Nath、Emanuele Tron，[The moments of split greatest common divisors](https://arxiv.org/abs/2408.05820v3)，v3 (2025)，[TeX](https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/main/editable-corpus/sources/163646/source0.tex)，Theorem 1.4。对非退化 Lucas 序列（文中两个递推系数互素）及固定正整数 $\lambda$，上界为
+4. **已核。** Abhishek Jha、Ayan Nath、Emanuele Tron，[The moments of split greatest common divisors](https://arxiv.org/abs/2408.05820v3)，2024 年首发，核 v3，[TeX](https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/main/editable-corpus/sources/163646/source0.tex)，Theorem 1.4。对非退化 Lucas 序列（文中两个递推系数互素）及固定正整数 $\lambda$，上界为
    $$
    \sum_{n\le x}\gcd(n,u_n)^\lambda
         \le x^{\lambda+1-(1/2+o_\lambda(1))\log\log\log x/\log\log x}.

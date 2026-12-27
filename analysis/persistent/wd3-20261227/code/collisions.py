@@ -3,7 +3,7 @@
 from collections import Counter, defaultdict
 from fractions import Fraction as F
 from itertools import combinations
-from math import gcd,prod
+from math import gcd,prod,isqrt
 from pathlib import Path
 import sys
 
@@ -14,12 +14,14 @@ base=Path(__file__).resolve().parent/'receipts'
 
 
 def limits():
-    for v in (F(1,1000),F(1,10**6),F(1,10**10)):
+    for v in (F(1,1000),F(1,2000),F(1,10000),F(1,10**6),F(1,10**10)):
         a=F(12,5)*v
         t=F(1,2)+F(71,30)*v
         b=F(1,2)+F(3,4)*v
         c=F(43,20)*v
+        assert (c+3*b)/2-2*a==F(3,4)-F(13,5)*v
         assert a-c==v/4 and a+v/10==5*v/2
+        assert a-(t-b)==47*v/60 and (1-v)*a>b*v and b+a<1
         assert t-b==F(97,60)*v
         assert t-b-3*v/2==7*v/60 and c-3*v/2==13*v/20
     for A in range(1,31):
@@ -36,6 +38,10 @@ def odd_d():
     for d,p,e,k,neg in cyclo_pairs(base/'cyclo.csv'):
         if neg and p%4==3:
             G[d].append(p)
+    for E,n,peak in zip((2,3,9,31,64,256),(2912,3396,3499,3579,3598,3613),(1,2,2,2,2,2)):
+        present=[sum((p-1)//(2*d)<=E for p in ps) for d,ps in G.items()]
+        assert sum(present)==n and max(present)==peak<=E
+        print('index cutoff, count, max per order',E,n,peak)
     counts=Counter()
     matched=[]
     for d,ps in G.items():
@@ -124,6 +130,7 @@ def sample(doubles):
         all(k==1 for k in fk.factorize(d).values())}
     results={'sf251':Counter(),'sf7-251-cap':Counter()}
     hi=[]
+    short_count=0
     reciprocal=sum(F(1,d) for d in G)
     weights={min:[F(0),F(0)],max:[F(0),F(0)]}
     for d,ps in G.items():
@@ -138,6 +145,19 @@ def sample(doubles):
             pairs=(q-1)*sum(m*(m-1) for m in c.values())
             assert kept*kept<=2*pairs
             weights[which]=[mass+F(kept,d),energy+F(pairs,d)]
+        # Verify the short relation for each occupied position modulo max(q).
+        q=max(fac)
+        for slot in {s[q],t[q]}:
+            for a in range(1,isqrt(q)+1):
+                b=(a*slot+q//2)%q-q//2
+                if abs(b)<=isqrt(q):
+                    break
+            assert 0<abs(b)<=isqrt(q) and (a*slot-b)%q==0
+            N=prod(p for p,row in zip(ps,rows) if row[q]==slot)
+            x=pow(9,a*(d//q),N)
+            y=pow(25,abs(b)*(d//q),N)
+            assert (x-y if b>0 else x*y-1)%N==0
+            short_count+=1
         match={q for q in fac if s[q]==t[q]}
         if max(fac) in match:
             hi.append((d,ps,max(fac),s[max(fac)]))
@@ -154,7 +174,8 @@ def sample(doubles):
         for k,n in counts.items():
             assert int(wanted[group][k])==n,(group,k)
         print(group,dict(counts))
-    print('top prime matches',hi)
+    assert short_count==686
+    print('top prime matches',hi,'short relations',short_count)
     for which,(mass,energy) in weights.items():
         assert mass*mass<=2*reciprocal*energy
         print(which.__name__,'repeated mass',float(mass),'weighted pairs',float(energy))

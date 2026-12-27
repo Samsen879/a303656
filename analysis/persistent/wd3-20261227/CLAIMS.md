@@ -352,7 +352,7 @@ Polarity: POSITIVE
 Exact statement(s): 每个固定 0<v≤.001，u=v/12，N=⌊Y⌋≥N₀ 时，N_v(X)≤K Y log Y=o_v(T)，故 LAST、THIN 的这类原始表充分大时全部满足 (JZ2)。
 Hypotheses / conditions (verbatim): 存在实常数 K>0 及整数 N₀≥2，使得对每个整数 N≥N₀，ω(∏_{n=1}^N ((9^n−1)/8))≤K N log N。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-01、02。M. Ram Murty、François Séguin、Cameron L. Stewart (2019), J. Number Theory 194, 8–29, DOI 10.1016/j.jnt.2018.06.017，p.10 Conjecture 1.4 上半部，p.11 §2 (2.1)。原文与实例见 CONDITIONAL §1。
-Proof location (section numbers of this report): CONDITIONAL §§1–2 (20)，WD3 §§3–4。
+Proof location (section numbers of this report): REPORT §§3.1–3.2，CONDITIONAL §§1–2 (20)，WD3 §§3–4。
 Most fragile step: 取 u₀=0、u₁=1、r=10、s=−9，u_n=(9^n−1)/8 非退化，ℓ>3 故归一化不丢 ℓ。ω 对整个乘积只计一次。
 Numerical checks done (what, code location, result): code/mss.py，前 31 项全分解，3615 个带符号配对逐项核验，见 P-WD3-20。
 What this does NOT show: 没有证明该猜想、无条件 WD3-count 或原生 (N)。常数和起点取决于未证假设。
@@ -529,10 +529,10 @@ Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
 Headline (one sentence): 若整表违反 (JZ2)，至少 (2−o_v(1))T 颗已配素数在每个局部原斜率上都要有很多已配同伴。
 Claim type: PROVED
 Polarity: POSITIVE
-Exact statement(s): 同一余集中每颗对每个 q|d，至少另有 ⌊X^(12v/5)/(q−1)⌋≥⌊X^(v/4)⌋ 颗同阶且同模 q 斜率，且满足 (39)、(41) 的有序对下界。(40) 充分推出 (JZ2)。
+Exact statement(s): 同一余集中每颗对每个 q|d，至少另有 ⌊X^(12v/5)/(q−1)⌋≥⌊X^(v/4)⌋ 颗同阶且同模 q 斜率，且满足 (39) 的行质量、(41) 的有序对下界。还可要求 (42) 的 e>X^(12v/5)V^(3/2)/log V。(40) 充分推出 (JZ2)。
 Hypotheses / conditions (verbatim): 固定 0<v≤.001，u=v/12，LAST 或 THIN 原始去重请求按 TABLE §1 条件，X 充分大。只数已配零线，排除 (9) 外真素数。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-07、10、12、13、26。
-Proof location (section numbers of this report): DIRECTIONS §3 (39)–(41)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-07、10、12、13、26。Murty–Séguin (2019) Theorem 2.4，精确前提同 P-WD3-10。
+Proof location (section numbers of this report): DIRECTIONS §3 (39)–(43)。
 Most fragile step: 必须对获配集合执行筛选，再按每颗实际行质量及各阶倒数和控制损失。按素数数目直接扣不足以证明。
 Numerical checks done (what, code location, result): code/collisions.py、capacity.py 和 repetitions.cpp，见 P-WD3-14、28。
 What this does NOT show: 没有用“每个 q 都有同伴”代替“同一个同伴适用于全部 q”。未无条件排除整表。
@@ -554,7 +554,7 @@ Hypotheses / conditions (verbatim): 7≤ℓ≤4·10^9 惰性，h_ℓ=g_ℓ=d，5
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-04、05。
 Proof location (section numbers of this report): DIRECTIONS §4，code/repetitions.cpp、collisions.py、receipts/{double,repetitions}.csv。
 Most fragile step: 仅在限定素数上端内观测重数。局部相同需逐 q 检查，没有把某个因子处相同当作整阶相同。
-Numerical checks done (what, code location, result): C++ 分组及逐轮删除，Python 核 688 颗素数及全部子集。分圆样本 95 次比较有 8 次相同。
+Numerical checks done (what, code location, result): C++ 分组及逐轮删除，Python 核 688 颗素数、686 个位置的短关系及全部子集。分圆样本 95 次比较有 8 次相同。
 What this does NOT show: 真正的 WD3 窗口在这些尺度内为空。不能推出 (40) 或无限范围上的结论。
 Inputs still missing for the target: 从有限重复数转入理论平均。
 Suggested target status: PARTIAL
