@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 447 个主定理条目，连同实例共检查 578 个不同声明。
+共 456 个主定理条目，连同实例共检查 590 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -6723,6 +6723,137 @@ q=3 时无条件给出整个 FirstAt W 3。X=2 的三类经验值为 2、5/4、1
 
 共用前文实例 `AC.Small.first_three`。
 
+## F8 · `AC.Corr.coeff_eq`
+
+```text
+#print axioms AC.Corr.coeff_eq
+'AC.Corr.coeff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+平移 1、2、4、8 的主系数为 8、4、10、13，奇平移 3 为 32/3。
+
+[`AC.Small.parity_factor`](A303656lean/CorrExample.lean#L19)
+
+```text
+AC.Small.parity_factor : AC.Corr.coeff 1 = 8 ∧
+  AC.Corr.coeff 2 = 4 ∧ AC.Corr.coeff 4 = 10 ∧ AC.Corr.coeff 8 = 13 ∧ AC.Corr.coeff 3 = 32 / 3
+#print axioms AC.Small.parity_factor
+'AC.Small.parity_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Corr.kappa_bounds`
+
+```text
+#print axioms AC.Corr.kappa_bounds
+'AC.Corr.kappa_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+平移 1、2、4、8 的主系数为 8、4、10、13，奇平移 3 为 32/3。
+
+共用前文实例 `AC.Small.parity_factor`。
+
+## F8 · `AC.Corr.branches_le`
+
+```text
+#print axioms AC.Corr.branches_le
+'AC.Corr.branches_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+x=m=1，S=20，E=12，验证第一支边界及 A=16、ε=1/96 的单点不等式。附录另检验四个区间，均不把有限样本当作一致假设的证明。
+
+[`AC.Small.correlation_one`](A303656lean/CorrExample.lean#L35)
+
+```text
+AC.Small.correlation_one : AC.Corr.S 1 1 = 20 ∧
+  AC.Corr.E 1 1 = 12 ∧
+    1 ^ (-(1 / 96)) * |AC.Corr.E 1 1| ≤ 16 * AC.Corr.branches 1 1 ∧ AC.Corr.branches 1 1 ≤ 1 ^ (71 / 96)
+#print axioms AC.Small.correlation_one
+'AC.Small.correlation_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.parity_factor`。
+
+## F8 · `AC.Corr.E3`
+
+```text
+#print axioms AC.Corr.E3
+'AC.Corr.E3' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+x=m=1，S=20，E=12，验证第一支边界及 A=16、ε=1/96 的单点不等式。附录另检验四个区间，均不把有限样本当作一致假设的证明。
+
+共用前文实例 `AC.Small.correlation_one`。
+
+共用前文实例 `AC.Small.parity_factor`。
+
+## F8 · `AC.Corr.specialize`
+
+```text
+#print axioms AC.Corr.specialize
+'AC.Corr.specialize' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+x=m=1，S=20，E=12，验证第一支边界及 A=16、ε=1/96 的单点不等式。附录另检验四个区间，均不把有限样本当作一致假设的证明。
+
+共用前文实例 `AC.Small.correlation_one`。
+
+共用前文实例 `AC.Small.parity_factor`。
+
+## F8 · `AC.Corr.corr_prefix`
+
+```text
+#print axioms AC.Corr.corr_prefix
+'AC.Corr.corr_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=8，s=4，t=2。前缀为 S(3,2)=20、S(12,2)=52，两端误差为 8 和 4。两种次序的实际均值都是 4，减去含端点因子的主项为 −1/2。
+
+[`AC.Small.endpoints8`](A303656lean/CorrExample.lean#L48)
+
+```text
+AC.Small.endpoints8 : AC.Corr.S 3 2 = 20 ∧
+  AC.Corr.S 12 2 = 52 ∧
+    AC.Corr.E 3 2 = 8 ∧
+      AC.Corr.E 12 2 = 4 ∧
+        AC.Corr.corr 8 4 2 = 4 ∧
+          AC.Corr.corr 8 2 4 = 4 ∧ AC.Corr.corr 8 4 2 - AC.Corr.scale 8 * AC.Corr.coeff 2 = -1 / 2
+#print axioms AC.Small.endpoints8
+'AC.Small.endpoints8' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Corr.corr_identity`
+
+```text
+#print axioms AC.Corr.corr_identity
+'AC.Corr.corr_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=8，s=4，t=2。前缀为 S(3,2)=20、S(12,2)=52，两端误差为 8 和 4。两种次序的实际均值都是 4，减去含端点因子的主项为 −1/2。
+
+共用前文实例 `AC.Small.endpoints8`。
+
+## F8 · `AC.Corr.corr_error_dist`
+
+```text
+#print axioms AC.Corr.corr_error_dist
+'AC.Corr.corr_error_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=8，s=4，t=2。前缀为 S(3,2)=20、S(12,2)=52，两端误差为 8 和 4。两种次序的实际均值都是 4，减去含端点因子的主项为 −1/2。
+
+共用前文实例 `AC.Small.endpoints8`。
+
+## F8 · `AC.Corr.rem_limit`
+
+```text
+#print axioms AC.Corr.rem_limit
+'AC.Corr.rem_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=8，s=4，t=2。前缀为 S(3,2)=20、S(12,2)=52，两端误差为 8 和 4。两种次序的实际均值都是 4，减去含端点因子的主项为 −1/2。
+
+共用前文实例 `AC.Small.endpoints8`。
+
 ## F4 · fibrekit 逐项核对
 
 执行 `python3 -I -B code/compare.py --check`。程序调用 `lake env lean code/FibreEval.lean`，再逐行与 `analysis/wave4/tools/fibrekit.py` L111–255 独立计算的结果比较，缺行、多行、次序或数值不符均报错。
@@ -6869,3 +7000,16 @@ y=5 时实际分界为 X₀≈458.17849、√X₀≈21.40510。另按同一截�
 |120|37440|99.046226|0.000136|0.674193|
 
 计数与 W 的平均用整数或分数核算，含 π、根号的比较和表格展示用浮点数。有限数据不能推出极限，模数始终先固定。
+
+## G3 · Chamizo 四段、等号与主项
+
+运行 `python3 -I -B code/chamizo_sample.py --check`。带符号有序格点直接枚举至 9216，计入 t=0。对 1≤m≤1024，逐个比对 |2^(k+1)−3|σ(m₀)/m、带符号除数和除以 m、κ₂ 乘奇除数倒数和这三种有理数，主项另乘 8。取 ε=1/96、试验 A=64。x 取 1 到 8192 的 2 的幂以及 3、7、11、12、31、127、511。分界用整数幂精确比较，R 表示当前分支右端（不含 A）。
+
+|分段|样本数|最大 m^(−ε)·\|E\|/R|对应 (x,m)|S(x,m)|
+|---|---:|---:|---:|---:|
+|m^(117/64)≤x|489|12.00000000|(1,1)|20|
+|m^(89/64)≤x<m^(117/64)|1309|9.32271616|(64,17)|360|
+|m≤x<m^(89/64)|4023|9.44444094|(8,5)|120|
+|x<m|15683|14.59200663|(1,4)|36|
+
+在 m≤x 的样本中，|E|/x^(3/4) 最大为 12.00000000，位于 (1,1)。对每个 4≤X≤256 和所有 2≤t<s≤X/2 的实际幂和（保留指数重数），另验 15851 组前缀差和端点范围。X=8、s=4、t=2 对应 S(12,2)−S(3,2)=52−20=32。全部计数及有理主项精确，分数次幂和比值的展示用双精度。这些样本不决定文献常数，也不证明统一估计。

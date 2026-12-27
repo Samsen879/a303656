@@ -21505,6 +21505,700 @@ AC.Limit.first_W : AC.Limit.First
 
 实例见 `AC.Small.rect125`、`AC.Small.first_three`。
 
+## F8 · `AC.Corr.coeff_eq`
+
+[`A303656lean/Chamizo.lean` L87](A303656lean/Chamizo.lean#L87)
+
+```lean
+theorem coeff_eq {m : ℕ} (hm : 0 < m) :
+    coeff m = 8 * kappa m * oddMass m
+```
+
+```text
+@AC.Corr.coeff_eq : ∀ {m : ℕ}, 0 < m → AC.Corr.coeff m = 8 * AC.Corr.kappa m * AC.Corr.oddMass m
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–23](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L23)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+~~~~
+
+[原文 PDF 第 7 页 L13–23（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 及 [原文 PDF 第 7 页 L56–69（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7)。逐项把 σ(u)/u 换为正除数倒数和，u 为 m 的奇部。保留绝对值，分别检查 v₂=0 与 v₂≥1，得到主项 8κ₂(m)Σ_{d|m,2∤d}1/d。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 7 页 L13–23 原文摘录</summary>
+
+~~~~text
+13 | 2.1   Chamizo 原文：main term 与全部四个 ranges
+14 |
+15 | E1：已发表的 uniform correlation theorem. [PROVED]
+16 | 沿用 Chamizo 的 notation，令 m ∈ Z>0 、2k k m，
+17 |                                  X
+18 |                        S(x, m) =      r2 (t)r2 (t + m),
+19 |                                             0≤t≤x
+20 |
+21 | 并令                                                               \x10m\x11 x
+22 |                           E(x, m) = S(x, m) − 8 2k+1 − 3 σ                    .
+23 |                                                                      2k   m
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 7 页 L56–69 原文摘录</summary>
+
+~~~~text
+56 | 原文 §2 把 S(x, m) 与满足 c2 + d2 ≤ x 的 quadruple count 对应，因而包含原点的 convention
+57 | 如上。若选择从 t = 1 开始定义 S，须减去 r2 (m)；本报告随后使用的两端 difference 会将该项
+58 | 恰好抵消。
+59 | 写 m = 2k m0 ，m0 odd，定义
+60 |                                                     
+61 |                                      2k+1 − 3       1,               k = 0,
+62 |                           κ2 (m) =              =
+63 |                                        2k           2 − 3 · 2−k ,    k ≥ 1.
+64 |
+65 | 因此 main coefficient 精确为
+66 |
+67 |                    S(m) = 8κ2 (m)σ−1 (m0 ),         S(x, m) = xS(m) + E(x, m).                        (E2)
+68 |
+69 | 特别地 1/2 ≤ κ2 (m) < 2。不能删掉这个 2‑adic factor。
+~~~~
+
+</details>
+
+实例见 `AC.Small.parity_factor`。
+
+## F8 · `AC.Corr.kappa_bounds`
+
+[`A303656lean/Chamizo.lean` L52](A303656lean/Chamizo.lean#L52)
+
+```lean
+theorem kappa_bounds (m : ℕ) : 1/2 ≤ kappa m ∧ kappa m < 2
+```
+
+```text
+AC.Corr.kappa_bounds : ∀ (m : ℕ), 1 / 2 ≤ AC.Corr.kappa m ∧ AC.Corr.kappa m < 2
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–23](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L23)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+~~~~
+
+[原文 PDF 第 7 页 L13–23（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 及 [原文 PDF 第 7 页 L56–69（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7)。逐项把 σ(u)/u 换为正除数倒数和，u 为 m 的奇部。保留绝对值，分别检查 v₂=0 与 v₂≥1，得到主项 8κ₂(m)Σ_{d|m,2∤d}1/d。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 7 页 L13–23 原文摘录</summary>
+
+~~~~text
+13 | 2.1   Chamizo 原文：main term 与全部四个 ranges
+14 |
+15 | E1：已发表的 uniform correlation theorem. [PROVED]
+16 | 沿用 Chamizo 的 notation，令 m ∈ Z>0 、2k k m，
+17 |                                  X
+18 |                        S(x, m) =      r2 (t)r2 (t + m),
+19 |                                             0≤t≤x
+20 |
+21 | 并令                                                               \x10m\x11 x
+22 |                           E(x, m) = S(x, m) − 8 2k+1 − 3 σ                    .
+23 |                                                                      2k   m
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 7 页 L56–69 原文摘录</summary>
+
+~~~~text
+56 | 原文 §2 把 S(x, m) 与满足 c2 + d2 ≤ x 的 quadruple count 对应，因而包含原点的 convention
+57 | 如上。若选择从 t = 1 开始定义 S，须减去 r2 (m)；本报告随后使用的两端 difference 会将该项
+58 | 恰好抵消。
+59 | 写 m = 2k m0 ，m0 odd，定义
+60 |                                                     
+61 |                                      2k+1 − 3       1,               k = 0,
+62 |                           κ2 (m) =              =
+63 |                                        2k           2 − 3 · 2−k ,    k ≥ 1.
+64 |
+65 | 因此 main coefficient 精确为
+66 |
+67 |                    S(m) = 8κ2 (m)σ−1 (m0 ),         S(x, m) = xS(m) + E(x, m).                        (E2)
+68 |
+69 | 特别地 1/2 ≤ κ2 (m) < 2。不能删掉这个 2‑adic factor。
+~~~~
+
+</details>
+
+实例见 `AC.Small.parity_factor`。
+
+## F8 · `AC.Corr.branches_le`
+
+[`A303656lean/CorrRange.lean` L15](A303656lean/CorrRange.lean#L15)
+
+```lean
+theorem branches_le {x m : ℝ} (hm : 1 ≤ m) (h : m ≤ x) :
+    branches x m ≤ x^(71/96:ℝ)
+```
+
+```text
+@AC.Corr.branches_le : ∀ {x m : ℝ}, 1 ≤ m → m ≤ x → AC.Corr.branches x m ≤ x ^ (71 / 96)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–23](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L23)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+~~~~
+
+[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 与 [原文 PDF 第 8 页 L4–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。使用 Theorem 1.1 可代入的 θ=7/64，保留四个区间和 m^{−ε}。第二支的 39/128 乘以 64/89 得 39/178。若 m≤x，由此上界 x^{71/96} 控制前三支。最后取 ε=1/96 得 x^{3/4}。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 7 页 L13–58 原文摘录</summary>
+
+~~~~text
+13 | 2.1   Chamizo 原文：main term 与全部四个 ranges
+14 |
+15 | E1：已发表的 uniform correlation theorem. [PROVED]
+16 | 沿用 Chamizo 的 notation，令 m ∈ Z>0 、2k k m，
+17 |                                  X
+18 |                        S(x, m) =      r2 (t)r2 (t + m),
+19 |                                             0≤t≤x
+20 |
+21 | 并令                                                               \x10m\x11 x
+22 |                           E(x, m) = S(x, m) − 8 2k+1 − 3 σ                    .
+23 |                                                                      2k   m
+24 | 论文将 Hecke eigenvalue exponent 定义为
+25 |
+26 |                                θ = inf{t ≥ 0 : |λj (m)| = O(mt )},
+27 |
+28 | 其中 λj (m) 采用该文的 Maass–Hecke normalization。 其 Theorem 1.1 给出的四段 estimate
+29 | 是：对每个 ε > 0，
+30 |                           
+31 |                           
+32 |                            x2/3 ,          m3/2+3θ ≤ x,
+33 |                           
+34 |                           
+35 |                           
+36 |                           
+37 |                           m(1+2θ)/4 x1/2 , m3/2−θ ≤ x < m3/2+3θ ,
+38 |               −ε
+39 |              m E(x, m)
+40 | ε                                           (E1)
+41 |                           
+42 |                              2θ/3 x2/3 ,     ≤       3/2−θ ,
+43 |                           
+44 |                            m               m   x < m
+45 |                           
+46 |                           
+47 |                            (1+2θ)/3 1/3
+48 |                             m          x , x < m.
+49 |
+50 | 这里的 implied constant 不依赖于变动的 x, m。 本报告只在 x ≥ 1、事实上 x \x10 X → ∞
+51 | 时调用它。 论文 Lemma 2.3 给出 unconditional θ ≤ 7/64，且 Theorem 1.1 之后说明可
+52 | 用这个 admissible upper exponent 代入。[1] 这里严格沿用 (1.3)、Lemma 2.3 的 spectral
+53 | convention； 7/64 bound 不把 spectral expansion 中另列的 constant eigenfunction 包含
+54 |                                      √
+55 | 进去，后者的 eigenvalue 为 λ0 (m) = σ(m)/ m。本报告无需重新证明 spectral expansion。
+56 | 原文 §2 把 S(x, m) 与满足 c2 + d2 ≤ x 的 quadruple count 对应，因而包含原点的 convention
+57 | 如上。若选择从 t = 1 开始定义 S，须减去 r2 (m)；本报告随后使用的两端 difference 会将该项
+58 | 恰好抵消。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 8 页 L4–15 原文摘录</summary>
+
+~~~~text
+ 4 | E2：本题所需的简洁 uniform consequence. [PROVED]
+ 5 | 一致于全部 1 ≤ m ≤ x，
+ 6 |                                         E(x, m)
+ 7 | ε x71/96+ε .                                 (E3)
+ 8 |
+ 9 | Proof. 代入 θ0 = 7/64。第一支为 x2/3 。第二支为 m39/128 x1/2 ，其 hypothesis 给出 m89/64 ≤
+10 | x，所以该支至多
+11 |                         x(39/128)(64/89)+1/2 = x64/89 .
+12 |
+13 | 第三支至多 x7/96+2/3 = x71/96 。因为 64/89 < 71/96，并且 mε ≤ xε ，结论成立。 第四支在本
+14 | 题的这一调用中不出现。我们不使用 Ramanujan–Petersson conjecture，也不需要 Corol‑
+15 | lary 1.5 的更小指数。
+~~~~
+
+</details>
+
+实例见 `AC.Small.correlation_one`、`AC.Small.parity_factor`。
+
+## F8 · `AC.Corr.E3`
+
+[`A303656lean/CorrRange.lean` L35](A303656lean/CorrRange.lean#L35)
+
+```lean
+theorem E3 (hc : Chamizo2022) {ε : ℝ} (hε : 0 < ε) :
+    ∃ A : ℝ, 0 < A ∧ ∀ x m : ℕ, 1 ≤ m → m ≤ x →
+      |E x m| ≤ A * (x:ℝ)^(71/96+ε:ℝ)
+```
+
+```text
+AC.Corr.E3 : AC.Corr.Chamizo2022 →
+  ∀ {ε : ℝ}, 0 < ε → ∃ A, 0 < A ∧ ∀ (x m : ℕ), 1 ≤ m → m ≤ x → |AC.Corr.E x m| ≤ A * ↑x ^ (71 / 96 + ε)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–23](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L23)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+~~~~
+
+[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 与 [原文 PDF 第 8 页 L4–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。使用 Theorem 1.1 可代入的 θ=7/64，保留四个区间和 m^{−ε}。第二支的 39/128 乘以 64/89 得 39/178。若 m≤x，由此上界 x^{71/96} 控制前三支。最后取 ε=1/96 得 x^{3/4}。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 7 页 L13–58 原文摘录</summary>
+
+~~~~text
+13 | 2.1   Chamizo 原文：main term 与全部四个 ranges
+14 |
+15 | E1：已发表的 uniform correlation theorem. [PROVED]
+16 | 沿用 Chamizo 的 notation，令 m ∈ Z>0 、2k k m，
+17 |                                  X
+18 |                        S(x, m) =      r2 (t)r2 (t + m),
+19 |                                             0≤t≤x
+20 |
+21 | 并令                                                               \x10m\x11 x
+22 |                           E(x, m) = S(x, m) − 8 2k+1 − 3 σ                    .
+23 |                                                                      2k   m
+24 | 论文将 Hecke eigenvalue exponent 定义为
+25 |
+26 |                                θ = inf{t ≥ 0 : |λj (m)| = O(mt )},
+27 |
+28 | 其中 λj (m) 采用该文的 Maass–Hecke normalization。 其 Theorem 1.1 给出的四段 estimate
+29 | 是：对每个 ε > 0，
+30 |                           
+31 |                           
+32 |                            x2/3 ,          m3/2+3θ ≤ x,
+33 |                           
+34 |                           
+35 |                           
+36 |                           
+37 |                           m(1+2θ)/4 x1/2 , m3/2−θ ≤ x < m3/2+3θ ,
+38 |               −ε
+39 |              m E(x, m)
+40 | ε                                           (E1)
+41 |                           
+42 |                              2θ/3 x2/3 ,     ≤       3/2−θ ,
+43 |                           
+44 |                            m               m   x < m
+45 |                           
+46 |                           
+47 |                            (1+2θ)/3 1/3
+48 |                             m          x , x < m.
+49 |
+50 | 这里的 implied constant 不依赖于变动的 x, m。 本报告只在 x ≥ 1、事实上 x \x10 X → ∞
+51 | 时调用它。 论文 Lemma 2.3 给出 unconditional θ ≤ 7/64，且 Theorem 1.1 之后说明可
+52 | 用这个 admissible upper exponent 代入。[1] 这里严格沿用 (1.3)、Lemma 2.3 的 spectral
+53 | convention； 7/64 bound 不把 spectral expansion 中另列的 constant eigenfunction 包含
+54 |                                      √
+55 | 进去，后者的 eigenvalue 为 λ0 (m) = σ(m)/ m。本报告无需重新证明 spectral expansion。
+56 | 原文 §2 把 S(x, m) 与满足 c2 + d2 ≤ x 的 quadruple count 对应，因而包含原点的 convention
+57 | 如上。若选择从 t = 1 开始定义 S，须减去 r2 (m)；本报告随后使用的两端 difference 会将该项
+58 | 恰好抵消。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 8 页 L4–15 原文摘录</summary>
+
+~~~~text
+ 4 | E2：本题所需的简洁 uniform consequence. [PROVED]
+ 5 | 一致于全部 1 ≤ m ≤ x，
+ 6 |                                         E(x, m)
+ 7 | ε x71/96+ε .                                 (E3)
+ 8 |
+ 9 | Proof. 代入 θ0 = 7/64。第一支为 x2/3 。第二支为 m39/128 x1/2 ，其 hypothesis 给出 m89/64 ≤
+10 | x，所以该支至多
+11 |                         x(39/128)(64/89)+1/2 = x64/89 .
+12 |
+13 | 第三支至多 x7/96+2/3 = x71/96 。因为 64/89 < 71/96，并且 mε ≤ xε ，结论成立。 第四支在本
+14 | 题的这一调用中不出现。我们不使用 Ramanujan–Petersson conjecture，也不需要 Corol‑
+15 | lary 1.5 的更小指数。
+~~~~
+
+</details>
+
+实例见 `AC.Small.correlation_one`、`AC.Small.parity_factor`。
+
+## F8 · `AC.Corr.specialize`
+
+[`A303656lean/CorrRange.lean` L55](A303656lean/CorrRange.lean#L55)
+
+```lean
+theorem specialize (hc : Chamizo2022) : ∃ A : ℝ, 0 < A ∧ uniform A
+```
+
+```text
+AC.Corr.specialize : AC.Corr.Chamizo2022 → ∃ A, 0 < A ∧ AC.Corr.uniform A
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–23](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L23)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+~~~~
+
+[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 与 [原文 PDF 第 8 页 L4–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。使用 Theorem 1.1 可代入的 θ=7/64，保留四个区间和 m^{−ε}。第二支的 39/128 乘以 64/89 得 39/178。若 m≤x，由此上界 x^{71/96} 控制前三支。最后取 ε=1/96 得 x^{3/4}。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 7 页 L13–58 原文摘录</summary>
+
+~~~~text
+13 | 2.1   Chamizo 原文：main term 与全部四个 ranges
+14 |
+15 | E1：已发表的 uniform correlation theorem. [PROVED]
+16 | 沿用 Chamizo 的 notation，令 m ∈ Z>0 、2k k m，
+17 |                                  X
+18 |                        S(x, m) =      r2 (t)r2 (t + m),
+19 |                                             0≤t≤x
+20 |
+21 | 并令                                                               \x10m\x11 x
+22 |                           E(x, m) = S(x, m) − 8 2k+1 − 3 σ                    .
+23 |                                                                      2k   m
+24 | 论文将 Hecke eigenvalue exponent 定义为
+25 |
+26 |                                θ = inf{t ≥ 0 : |λj (m)| = O(mt )},
+27 |
+28 | 其中 λj (m) 采用该文的 Maass–Hecke normalization。 其 Theorem 1.1 给出的四段 estimate
+29 | 是：对每个 ε > 0，
+30 |                           
+31 |                           
+32 |                            x2/3 ,          m3/2+3θ ≤ x,
+33 |                           
+34 |                           
+35 |                           
+36 |                           
+37 |                           m(1+2θ)/4 x1/2 , m3/2−θ ≤ x < m3/2+3θ ,
+38 |               −ε
+39 |              m E(x, m)
+40 | ε                                           (E1)
+41 |                           
+42 |                              2θ/3 x2/3 ,     ≤       3/2−θ ,
+43 |                           
+44 |                            m               m   x < m
+45 |                           
+46 |                           
+47 |                            (1+2θ)/3 1/3
+48 |                             m          x , x < m.
+49 |
+50 | 这里的 implied constant 不依赖于变动的 x, m。 本报告只在 x ≥ 1、事实上 x \x10 X → ∞
+51 | 时调用它。 论文 Lemma 2.3 给出 unconditional θ ≤ 7/64，且 Theorem 1.1 之后说明可
+52 | 用这个 admissible upper exponent 代入。[1] 这里严格沿用 (1.3)、Lemma 2.3 的 spectral
+53 | convention； 7/64 bound 不把 spectral expansion 中另列的 constant eigenfunction 包含
+54 |                                      √
+55 | 进去，后者的 eigenvalue 为 λ0 (m) = σ(m)/ m。本报告无需重新证明 spectral expansion。
+56 | 原文 §2 把 S(x, m) 与满足 c2 + d2 ≤ x 的 quadruple count 对应，因而包含原点的 convention
+57 | 如上。若选择从 t = 1 开始定义 S，须减去 r2 (m)；本报告随后使用的两端 difference 会将该项
+58 | 恰好抵消。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 8 页 L4–15 原文摘录</summary>
+
+~~~~text
+ 4 | E2：本题所需的简洁 uniform consequence. [PROVED]
+ 5 | 一致于全部 1 ≤ m ≤ x，
+ 6 |                                         E(x, m)
+ 7 | ε x71/96+ε .                                 (E3)
+ 8 |
+ 9 | Proof. 代入 θ0 = 7/64。第一支为 x2/3 。第二支为 m39/128 x1/2 ，其 hypothesis 给出 m89/64 ≤
+10 | x，所以该支至多
+11 |                         x(39/128)(64/89)+1/2 = x64/89 .
+12 |
+13 | 第三支至多 x7/96+2/3 = x71/96 。因为 64/89 < 71/96，并且 mε ≤ xε ，结论成立。 第四支在本
+14 | 题的这一调用中不出现。我们不使用 Ramanujan–Petersson conjecture，也不需要 Corol‑
+15 | lary 1.5 的更小指数。
+~~~~
+
+</details>
+
+实例见 `AC.Small.correlation_one`、`AC.Small.parity_factor`。
+
+## F8 · `AC.Corr.corr_prefix`
+
+[`A303656lean/CorrRange.lean` L96](A303656lean/CorrRange.lean#L96)
+
+```lean
+theorem corr_prefix {X s t : ℕ} (hst : t ≤ s) (hs : s < X) :
+    corr X s t = (S (2*X-s) (s-t) - S (X-s-1) (s-t)) / X
+```
+
+```text
+@AC.Corr.corr_prefix : ∀ {X s t : ℕ},
+  t ≤ s → s < X → AC.Corr.corr X s t = (AC.Corr.S (2 * X - s) (s - t) - AC.Corr.S (X - s - 1) (s - t)) / ↑X
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–23](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L23)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–20](../../../analysis/wave3/R1/card.md#L17-L20)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+~~~~
+
+[原文 PDF 第 8 页 L19–47（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。对 0<t<s、2s≤X 的闭区间取 2X−s 和 X−s−1，均大于等于正差 m=s−t。按自然数距离统一两种排列。整项保留 (X+1)/X，不需另外估计主系数的最大值。余项为 2A(2X)^{3/4}/X。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 8 页 L19–47 原文摘录</summary>
+
+~~~~text
+19 | 2.2   Dyadic endpoints 与 pair averaging
+20 |
+21 | E3：所有 shifts 的 endpoints 均在允许范围内. [PROVED]
+22 | 设 2 ≤ s′ ≤ s ≤ X/2，m = s − s′ > 0。记
+23 |
+24 |                              uX = dXe − s − 1,        vX = b2Xc − s.
+25 |
+26 | 则
+27 |                       X
+28 |                              r2 (n − s)r2 (n − s′ ) = S(vX , m) − S(uX , m),
+29 |                       n∈IX
+30 |
+31 | 两个 endpoints 都为 Θ(X)，而且
+32 |
+33 |                          uX − m = dXe − 2s + s′ − 1 ≥ s′ − 1 ≥ 1.
+34 |
+35 | 所以即使保留 floor、ceiling 和 lower endpoint 的 −1， 仍严格满足 m ≤ x。由 (E3)，
+36 |                                                                   \x12      \x13
+37 |         1 X                                                         S(m)
+38 |              r2 (n − s)r2 (n − s′ ) = S(m) + Oε (X −25/96+ε ) + O          .                  (E4)
+39 |        X                                                             X
+40 |                n∈IX
+41 |
+42 | 最后一项来自 vX − uX = X + O(1)；例如由 σ−1 (m)
+43 |  log log(3m)，它一致为 o(1)。
+44 | 若共有 M 个 shifts（保留 exponent multiplicity），second moment 中每个 ordered pair
+45 | 前的 normalization 为 M −2 。因此即使有 O((log X)4 ) 个 ordered pairs，将 (E4) 的 uniform
+46 | error 求和后 仍为 Oε (X −25/96+ε )。两个 endpoints 只增加 常数倍。固定任意 0 < ε < 25/96 即
+47 | 可。
+~~~~
+
+</details>
+
+实例见 `AC.Small.endpoints8`。
+
+## F8 · `AC.Corr.corr_identity`
+
+[`A303656lean/CorrRange.lean` L119](A303656lean/CorrRange.lean#L119)
+
+```lean
+theorem corr_identity {X s t : ℕ} (hst : t ≤ s) (hs : s < X) :
+    corr X s t - scale X * coeff (s-t) =
+      (E (2*X-s) (s-t) - E (X-s-1) (s-t)) / X
+```
+
+```text
+@AC.Corr.corr_identity : ∀ {X s t : ℕ},
+  t ≤ s →
+    s < X →
+      AC.Corr.corr X s t - AC.Corr.scale X * AC.Corr.coeff (s - t) =
+        (AC.Corr.E (2 * X - s) (s - t) - AC.Corr.E (X - s - 1) (s - t)) / ↑X
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–23](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L23)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–20](../../../analysis/wave3/R1/card.md#L17-L20)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+~~~~
+
+[原文 PDF 第 8 页 L19–47（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。对 0<t<s、2s≤X 的闭区间取 2X−s 和 X−s−1，均大于等于正差 m=s−t。按自然数距离统一两种排列。整项保留 (X+1)/X，不需另外估计主系数的最大值。余项为 2A(2X)^{3/4}/X。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 8 页 L19–47 原文摘录</summary>
+
+~~~~text
+19 | 2.2   Dyadic endpoints 与 pair averaging
+20 |
+21 | E3：所有 shifts 的 endpoints 均在允许范围内. [PROVED]
+22 | 设 2 ≤ s′ ≤ s ≤ X/2，m = s − s′ > 0。记
+23 |
+24 |                              uX = dXe − s − 1,        vX = b2Xc − s.
+25 |
+26 | 则
+27 |                       X
+28 |                              r2 (n − s)r2 (n − s′ ) = S(vX , m) − S(uX , m),
+29 |                       n∈IX
+30 |
+31 | 两个 endpoints 都为 Θ(X)，而且
+32 |
+33 |                          uX − m = dXe − 2s + s′ − 1 ≥ s′ − 1 ≥ 1.
+34 |
+35 | 所以即使保留 floor、ceiling 和 lower endpoint 的 −1， 仍严格满足 m ≤ x。由 (E3)，
+36 |                                                                   \x12      \x13
+37 |         1 X                                                         S(m)
+38 |              r2 (n − s)r2 (n − s′ ) = S(m) + Oε (X −25/96+ε ) + O          .                  (E4)
+39 |        X                                                             X
+40 |                n∈IX
+41 |
+42 | 最后一项来自 vX − uX = X + O(1)；例如由 σ−1 (m)
+43 |  log log(3m)，它一致为 o(1)。
+44 | 若共有 M 个 shifts（保留 exponent multiplicity），second moment 中每个 ordered pair
+45 | 前的 normalization 为 M −2 。因此即使有 O((log X)4 ) 个 ordered pairs，将 (E4) 的 uniform
+46 | error 求和后 仍为 Oε (X −25/96+ε )。两个 endpoints 只增加 常数倍。固定任意 0 < ε < 25/96 即
+47 | 可。
+~~~~
+
+</details>
+
+实例见 `AC.Small.endpoints8`。
+
+## F8 · `AC.Corr.corr_error_dist`
+
+[`A303656lean/CorrRange.lean` L142](A303656lean/CorrRange.lean#L142)
+
+```lean
+theorem corr_error_dist {A : ℝ} (ha : 0 < A) (hu : uniform A)
+    {X s t : ℕ} (hs : 0 < s) (ht : 0 < t) (hsx : 2*s ≤ X) (htx : 2*t ≤ X) (hne : s ≠ t) :
+    |corr X s t - scale X * coeff (Nat.dist s t)| ≤ rem A X
+```
+
+```text
+@AC.Corr.corr_error_dist : ∀ {A : ℝ},
+  0 < A →
+    AC.Corr.uniform A →
+      ∀ {X s t : ℕ},
+        0 < s →
+          0 < t →
+            2 * s ≤ X →
+              2 * t ≤ X → s ≠ t → |AC.Corr.corr X s t - AC.Corr.scale X * AC.Corr.coeff (s.dist t)| ≤ AC.Corr.rem A X
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–23](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L23)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–20](../../../analysis/wave3/R1/card.md#L17-L20)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+~~~~
+
+[原文 PDF 第 8 页 L19–47（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。对 0<t<s、2s≤X 的闭区间取 2X−s 和 X−s−1，均大于等于正差 m=s−t。按自然数距离统一两种排列。整项保留 (X+1)/X，不需另外估计主系数的最大值。余项为 2A(2X)^{3/4}/X。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 8 页 L19–47 原文摘录</summary>
+
+~~~~text
+19 | 2.2   Dyadic endpoints 与 pair averaging
+20 |
+21 | E3：所有 shifts 的 endpoints 均在允许范围内. [PROVED]
+22 | 设 2 ≤ s′ ≤ s ≤ X/2，m = s − s′ > 0。记
+23 |
+24 |                              uX = dXe − s − 1,        vX = b2Xc − s.
+25 |
+26 | 则
+27 |                       X
+28 |                              r2 (n − s)r2 (n − s′ ) = S(vX , m) − S(uX , m),
+29 |                       n∈IX
+30 |
+31 | 两个 endpoints 都为 Θ(X)，而且
+32 |
+33 |                          uX − m = dXe − 2s + s′ − 1 ≥ s′ − 1 ≥ 1.
+34 |
+35 | 所以即使保留 floor、ceiling 和 lower endpoint 的 −1， 仍严格满足 m ≤ x。由 (E3)，
+36 |                                                                   \x12      \x13
+37 |         1 X                                                         S(m)
+38 |              r2 (n − s)r2 (n − s′ ) = S(m) + Oε (X −25/96+ε ) + O          .                  (E4)
+39 |        X                                                             X
+40 |                n∈IX
+41 |
+42 | 最后一项来自 vX − uX = X + O(1)；例如由 σ−1 (m)
+43 |  log log(3m)，它一致为 o(1)。
+44 | 若共有 M 个 shifts（保留 exponent multiplicity），second moment 中每个 ordered pair
+45 | 前的 normalization 为 M −2 。因此即使有 O((log X)4 ) 个 ordered pairs，将 (E4) 的 uniform
+46 | error 求和后 仍为 Oε (X −25/96+ε )。两个 endpoints 只增加 常数倍。固定任意 0 < ε < 25/96 即
+47 | 可。
+~~~~
+
+</details>
+
+实例见 `AC.Small.endpoints8`。
+
+## F8 · `AC.Corr.rem_limit`
+
+[`A303656lean/CorrRange.lean` L79](A303656lean/CorrRange.lean#L79)
+
+```lean
+theorem rem_limit (A : ℝ) : Tendsto (rem A) atTop (𝓝 0)
+```
+
+```text
+AC.Corr.rem_limit : ∀ (A : ℝ), Filter.Tendsto (AC.Corr.rem A) Filter.atTop (nhds 0)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–23](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L23)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–20](../../../analysis/wave3/R1/card.md#L17-L20)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+~~~~
+
+[原文 PDF 第 8 页 L19–47（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。对 0<t<s、2s≤X 的闭区间取 2X−s 和 X−s−1，均大于等于正差 m=s−t。按自然数距离统一两种排列。整项保留 (X+1)/X，不需另外估计主系数的最大值。余项为 2A(2X)^{3/4}/X。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 8 页 L19–47 原文摘录</summary>
+
+~~~~text
+19 | 2.2   Dyadic endpoints 与 pair averaging
+20 |
+21 | E3：所有 shifts 的 endpoints 均在允许范围内. [PROVED]
+22 | 设 2 ≤ s′ ≤ s ≤ X/2，m = s − s′ > 0。记
+23 |
+24 |                              uX = dXe − s − 1,        vX = b2Xc − s.
+25 |
+26 | 则
+27 |                       X
+28 |                              r2 (n − s)r2 (n − s′ ) = S(vX , m) − S(uX , m),
+29 |                       n∈IX
+30 |
+31 | 两个 endpoints 都为 Θ(X)，而且
+32 |
+33 |                          uX − m = dXe − 2s + s′ − 1 ≥ s′ − 1 ≥ 1.
+34 |
+35 | 所以即使保留 floor、ceiling 和 lower endpoint 的 −1， 仍严格满足 m ≤ x。由 (E3)，
+36 |                                                                   \x12      \x13
+37 |         1 X                                                         S(m)
+38 |              r2 (n − s)r2 (n − s′ ) = S(m) + Oε (X −25/96+ε ) + O          .                  (E4)
+39 |        X                                                             X
+40 |                n∈IX
+41 |
+42 | 最后一项来自 vX − uX = X + O(1)；例如由 σ−1 (m)
+43 |  log log(3m)，它一致为 o(1)。
+44 | 若共有 M 个 shifts（保留 exponent multiplicity），second moment 中每个 ordered pair
+45 | 前的 normalization 为 M −2 。因此即使有 O((log X)4 ) 个 ordered pairs，将 (E4) 的 uniform
+46 | error 求和后 仍为 Oε (X −25/96+ε )。两个 endpoints 只增加 常数倍。固定任意 0 < ε < 25/96 即
+47 | 可。
+~~~~
+
+</details>
+
+实例见 `AC.Small.endpoints8`。
+
 ### G1 · 一致常数的构造
 
 见 (PS) 修正稿第 78–163 行及上面逐项摘录。令 L=log y。在 L≥exp(10)、y≥x₀ 时，合法范围给出 768A，远端分别给出 3 和 3648 exp(28)。对任何其余 y=n+5，先支付截止到 anchor x₀+5 的全整数倒数和，再把光滑条件放宽到 max n (anchor x₀)+5。由此见 B 不依赖 n 或所选有限素数集。B 的表达式依赖 PS02 的未知常数，不给出其数值证书。
@@ -21611,4 +22305,51 @@ def boxFirst (q : ℕ+) (a : ZMod q.val) (X : ℕ) := mean (box X) (row q a X)
 def num (s : Finset (ℕ × ℕ)) (n : ℕ) := ∑ t ∈ s, move (shift t) n
 
 def block (s : Finset (ℕ × ℕ)) (X n : ℕ) := num s n / (box X).card
+```
+
+### G3 · 唯一的平移相关文献输入
+
+F. Chamizo, *The Additive Problem for the Number of Representations as a Sum of Two Squares*, Mediterr. J. Math. 19 (2022), Article 44, 17 pp., [DOI](https://doi.org/10.1007/s00009-021-01959-3)，Theorem 1.1 和 Lemma 2.3，§2 的计数约定。上面 (E1) 的逐页转录来自 V audit PDF 第 7 页（印刷第 6 页），见 Corr.E3 一节。公式保留全部分支，θ 代 7/64，(3/2+3θ,3/2−θ)=(117/64,89/64)，另三指数 (1+2θ)/4、2θ/3、(1+2θ)/3 分别为 39/128、7/96、13/32。仅取 x≥1 的整数端点，m 是任意正整数，≪_ε 展开为与 x、m 无关的 A。S 从 t=0 计起，即使两个前缀都从 t=1 计，相关差也不变。另核对了 [L 报告附录 C §2](../../triage_wave_2026_11_14/source/full_reports/A303656_L_Research_Report_2026-11-14.md#L657-L677) 的主项。其 §3 的 Corollary 1.5 分段更细，不作为输入。受网络范围限制，未独立打开 Springer 正式版，不能将审查稿的转录称作本次独立抄录。
+
+`A303656lean/Chamizo.lean` [L16](A303656lean/Chamizo.lean#L16)、[L18](A303656lean/Chamizo.lean#L18)、[L22](A303656lean/Chamizo.lean#L22)、[L25](A303656lean/Chamizo.lean#L25)、[L29](A303656lean/Chamizo.lean#L29)、[L41](A303656lean/Chamizo.lean#L41)、[L45](A303656lean/Chamizo.lean#L45)、[L48](A303656lean/Chamizo.lean#L48)、[L50](A303656lean/Chamizo.lean#L50)
+
+```lean
+def S (x m : ℕ) := ∑ t ∈ range (x+1), (r2 t:ℝ) * r2 (t+m)
+
+def sigma (u : ℕ) := ∑ d ∈ u.divisors, (d:ℝ)
+
+def coeff (m : ℕ) :=
+  8 * |(2:ℝ)^(m.factorization 2 + 1) - 3| * sigma (ordCompl[2] m) / m
+
+def E (x m : ℕ) := S x m - (x:ℝ)*coeff m
+
+def branches (x m : ℝ) :=
+  if m ^ (117/64:ℝ) ≤ x then x ^ (2/3:ℝ)
+  else if m ^ (89/64:ℝ) ≤ x then m ^ (39/128:ℝ) * x ^ (1/2:ℝ)
+  else if m ≤ x then m ^ (7/96:ℝ) * x ^ (2/3:ℝ)
+  else m ^ (13/32:ℝ) * x ^ (1/3:ℝ)
+
+def Chamizo2022 : Prop :=
+  ∀ ε : ℝ, 0 < ε → ∃ A : ℝ, 0 < A ∧ ∀ x m : ℕ, 1 ≤ x → 1 ≤ m →
+    (m:ℝ) ^ (-ε) * |E x m| ≤ A * branches x m
+
+def kappa (m : ℕ) : ℝ :=
+  if m.factorization 2 = 0 then 1 else 2 - 3/(2:ℝ)^(m.factorization 2)
+
+def oddDiv (m : ℕ) := m.divisors.filter fun d => ¬2 ∣ d
+
+def oddMass (m : ℕ) := ∑ d ∈ oddDiv m, 1/(d:ℝ)
+```
+
+`A303656lean/CorrRange.lean` [L52](A303656lean/CorrRange.lean#L52)、[L60](A303656lean/CorrRange.lean#L60)、[L62](A303656lean/CorrRange.lean#L62)、[L64](A303656lean/CorrRange.lean#L64)
+
+```lean
+def uniform (A : ℝ) : Prop :=
+  ∀ x m : ℕ, 1 ≤ m → m ≤ x → |E x m| ≤ A * (x:ℝ)^(3/4:ℝ)
+
+def corr (X s t : ℕ) := empirical (fun n => move s n * move t n) X
+
+def scale (X : ℕ) : ℝ := ((X:ℝ)+1)/X
+
+def rem (A : ℝ) (X : ℕ) := 2*A*(2*(X:ℝ))^(3/4:ℝ) / X
 ```

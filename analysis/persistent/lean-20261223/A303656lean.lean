@@ -205,3 +205,6 @@ public import A303656lean.DiskCount
 public import A303656lean.ShiftWindow
 public import A303656lean.WindowFirst
 public import A303656lean.FirstExample
+public import A303656lean.Chamizo
+public import A303656lean.CorrRange
+public import A303656lean.CorrExample

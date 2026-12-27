@@ -47,10 +47,25 @@
           "num block"
         ]
       ]
+    },
+    {
+      "title": "G3 · 唯一的平移相关文献输入",
+      "source": "F. Chamizo, *The Additive Problem for the Number of Representations as a Sum of Two Squares*, Mediterr. J. Math. 19 (2022), Article 44, 17 pp., [DOI](https://doi.org/10.1007/s00009-021-01959-3)，Theorem 1.1 和 Lemma 2.3，§2 的计数约定。上面 (E1) 的逐页转录来自 V audit PDF 第 7 页（印刷第 6 页），见 Corr.E3 一节。公式保留全部分支，θ 代 7/64，(3/2+3θ,3/2−θ)=(117/64,89/64)，另三指数 (1+2θ)/4、2θ/3、(1+2θ)/3 分别为 39/128、7/96、13/32。仅取 x≥1 的整数端点，m 是任意正整数，≪_ε 展开为与 x、m 无关的 A。S 从 t=0 计起，即使两个前缀都从 t=1 计，相关差也不变。另核对了 [L 报告附录 C §2](../../triage_wave_2026_11_14/source/full_reports/A303656_L_Research_Report_2026-11-14.md#L657-L677) 的主项。其 §3 的 Corollary 1.5 分段更细，不作为输入。受网络范围限制，未独立打开 Springer 正式版，不能将审查稿的转录称作本次独立抄录。",
+      "definitions": [
+        [
+          "Chamizo",
+          "S sigma coeff E branches Chamizo2022 kappa oddDiv oddMass"
+        ],
+        [
+          "CorrRange",
+          "uniform corr scale rem"
+        ]
+      ]
     }
   ],
   "samples": [
     "ps-output.md",
-    "window-output.md"
+    "window-output.md",
+    "chamizo-output.md"
   ]
 }

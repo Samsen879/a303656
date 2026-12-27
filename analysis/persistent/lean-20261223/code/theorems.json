@@ -5992,5 +5992,120 @@
       "Small.first_three"
     ],
     "test": "q=3 时无条件给出整个 FirstAt W 3。X=2 的三类经验值为 2、5/4、1/2，既保留闭区间右端，也保留值为 1 的原点项。另在非空内矩形验证分母夹逼。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.coeff_eq",
+    "refs": [
+      "VR:23-23"
+    ],
+    "comparison": "[原文 PDF 第 7 页 L13–23（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 及 [原文 PDF 第 7 页 L56–69（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7)。逐项把 σ(u)/u 换为正除数倒数和，u 为 m 的奇部。保留绝对值，分别检查 v₂=0 与 v₂≥1，得到主项 8κ₂(m)Σ_{d|m,2∤d}1/d。",
+    "examples": [
+      "Small.parity_factor"
+    ],
+    "test": "平移 1、2、4、8 的主系数为 8、4、10、13，奇平移 3 为 32/3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.kappa_bounds",
+    "refs": [
+      "VR:23-23"
+    ],
+    "comparison": "[原文 PDF 第 7 页 L13–23（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 及 [原文 PDF 第 7 页 L56–69（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7)。逐项把 σ(u)/u 换为正除数倒数和，u 为 m 的奇部。保留绝对值，分别检查 v₂=0 与 v₂≥1，得到主项 8κ₂(m)Σ_{d|m,2∤d}1/d。",
+    "examples": [
+      "Small.parity_factor"
+    ],
+    "test": "平移 1、2、4、8 的主系数为 8、4、10、13，奇平移 3 为 32/3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.branches_le",
+    "refs": [
+      "VR:23-23"
+    ],
+    "comparison": "[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 与 [原文 PDF 第 8 页 L4–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。使用 Theorem 1.1 可代入的 θ=7/64，保留四个区间和 m^{−ε}。第二支的 39/128 乘以 64/89 得 39/178。若 m≤x，由此上界 x^{71/96} 控制前三支。最后取 ε=1/96 得 x^{3/4}。",
+    "examples": [
+      "Small.correlation_one",
+      "Small.parity_factor"
+    ],
+    "test": "x=m=1，S=20，E=12，验证第一支边界及 A=16、ε=1/96 的单点不等式。附录另检验四个区间，均不把有限样本当作一致假设的证明。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.E3",
+    "refs": [
+      "VR:23-23"
+    ],
+    "comparison": "[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 与 [原文 PDF 第 8 页 L4–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。使用 Theorem 1.1 可代入的 θ=7/64，保留四个区间和 m^{−ε}。第二支的 39/128 乘以 64/89 得 39/178。若 m≤x，由此上界 x^{71/96} 控制前三支。最后取 ε=1/96 得 x^{3/4}。",
+    "examples": [
+      "Small.correlation_one",
+      "Small.parity_factor"
+    ],
+    "test": "x=m=1，S=20，E=12，验证第一支边界及 A=16、ε=1/96 的单点不等式。附录另检验四个区间，均不把有限样本当作一致假设的证明。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.specialize",
+    "refs": [
+      "VR:23-23"
+    ],
+    "comparison": "[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 与 [原文 PDF 第 8 页 L4–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。使用 Theorem 1.1 可代入的 θ=7/64，保留四个区间和 m^{−ε}。第二支的 39/128 乘以 64/89 得 39/178。若 m≤x，由此上界 x^{71/96} 控制前三支。最后取 ε=1/96 得 x^{3/4}。",
+    "examples": [
+      "Small.correlation_one",
+      "Small.parity_factor"
+    ],
+    "test": "x=m=1，S=20，E=12，验证第一支边界及 A=16、ε=1/96 的单点不等式。附录另检验四个区间，均不把有限样本当作一致假设的证明。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.corr_prefix",
+    "refs": [
+      "VR:23-23",
+      "V:17-20"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L19–47（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。对 0<t<s、2s≤X 的闭区间取 2X−s 和 X−s−1，均大于等于正差 m=s−t。按自然数距离统一两种排列。整项保留 (X+1)/X，不需另外估计主系数的最大值。余项为 2A(2X)^{3/4}/X。",
+    "examples": [
+      "Small.endpoints8"
+    ],
+    "test": "X=8，s=4，t=2。前缀为 S(3,2)=20、S(12,2)=52，两端误差为 8 和 4。两种次序的实际均值都是 4，减去含端点因子的主项为 −1/2。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.corr_identity",
+    "refs": [
+      "VR:23-23",
+      "V:17-20"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L19–47（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。对 0<t<s、2s≤X 的闭区间取 2X−s 和 X−s−1，均大于等于正差 m=s−t。按自然数距离统一两种排列。整项保留 (X+1)/X，不需另外估计主系数的最大值。余项为 2A(2X)^{3/4}/X。",
+    "examples": [
+      "Small.endpoints8"
+    ],
+    "test": "X=8，s=4，t=2。前缀为 S(3,2)=20、S(12,2)=52，两端误差为 8 和 4。两种次序的实际均值都是 4，减去含端点因子的主项为 −1/2。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.corr_error_dist",
+    "refs": [
+      "VR:23-23",
+      "V:17-20"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L19–47（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。对 0<t<s、2s≤X 的闭区间取 2X−s 和 X−s−1，均大于等于正差 m=s−t。按自然数距离统一两种排列。整项保留 (X+1)/X，不需另外估计主系数的最大值。余项为 2A(2X)^{3/4}/X。",
+    "examples": [
+      "Small.endpoints8"
+    ],
+    "test": "X=8，s=4，t=2。前缀为 S(3,2)=20、S(12,2)=52，两端误差为 8 和 4。两种次序的实际均值都是 4，减去含端点因子的主项为 −1/2。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.rem_limit",
+    "refs": [
+      "VR:23-23",
+      "V:17-20"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L19–47（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。对 0<t<s、2s≤X 的闭区间取 2X−s 和 X−s−1，均大于等于正差 m=s−t。按自然数距离统一两种排列。整项保留 (X+1)/X，不需另外估计主系数的最大值。余项为 2A(2X)^{3/4}/X。",
+    "examples": [
+      "Small.endpoints8"
+    ],
+    "test": "X=8，s=4，t=2。前缀为 S(3,2)=20、S(12,2)=52，两端误差为 8 和 4。两种次序的实际均值都是 4，减去含端点因子的主项为 −1/2。"
   }
 ]

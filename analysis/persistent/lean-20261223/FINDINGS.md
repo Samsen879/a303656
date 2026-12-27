@@ -51,3 +51,9 @@
 ## 5. 原始窗口的一阶矩
 
 [式 (19) 与两端相减](../../triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 在固定 q 下成立。整数闭窗口需要下端 X−s−1。若 s≤X/2 且 X>0，两前缀的主项相差 X+1 倍系数。若 s>X，定义中的自然数减法会截到 0，直接写 r₂(n−s) 会给负残差误加一个原点。[move](A303656lean/ShiftWindow.lean) 明确截零，n=s 才计原点。用非负性和同一圆盘估计直接控制外层，已证明 [完整的 First](A303656lean/WindowFirst.lean)。此处理不要求二阶矩。
+
+## 6. Chamizo 引用的版本、原点与归一化
+
+[V 审查报告 PDF 第 7–8 页](../../triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 采用正式版 Theorem 1.1 与 Lemma 2.3。[独立审查](../../triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23) 明列本题区间及主系数。另见 [L 附录 C](../../triage_wave_2026_11_14/source/full_reports/A303656_L_Research_Report_2026-11-14.md#L651-L697)。后者从 t=1 开始，另引 Corollary 1.5 的更精细分段。两份资料并不需要合并成更强的假设。本轮未能独立取得期刊版，公式来源为上述仓库内转录，页码以 V PDF 为准。
+
+[AC.Corr.Chamizo2022](A303656lean/Chamizo.lean) 严格沿用 V 的 t=0 起点。两个前缀都去掉原点只会同时减去 r₂(m)。不能在一个端点单独删去该项，也不能对偶 m 省略绝对值处理后的 κ₂。比如 S(12,2)−S(3,2)=32，八分之一为 4，移位系数是 4。九个整数项给出的主项为 9·4/8，与实际值相差 −1/2，见 [endpoints8](A303656lean/CorrExample.lean)。

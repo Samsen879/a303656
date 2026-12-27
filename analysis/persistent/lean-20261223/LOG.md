@@ -517,3 +517,6 @@
 - 21:12–21:13　G1a 已提交 73de08c50。G1b,c 加入总入口。PSRange 检查分段末端，ExactOrders 给出两个阶区间的估计，PrimeLog、Tilt、Rankin 在任意有限除数集上证明光滑阶界，LemmaEight 将所有 y=n+5 归入显式常数。新实例包括 y=5、p=829,1171 的真实界外划分和 N=45 的质量界。lake --wfail build 18887 jobs，ps_sample --check，audit 430 条陈述和 558 项公理，check_sources --core 734 段文本、182 段 PDF、131 个实例、323 个隔离声明通过。G1 DONE，PS02 未证。
 - 21:13　G1 提交 707371869。git push origin HEAD:persistent/lean2-20261227 成功。转入 G2。
 - 21:14–21:16　G2 由 q×q 的半开方块比较内外圆盘。逐剩余类证明统一误差，精确保留 [X,2X] 两端及原点。用两个固定宽差的指数矩形和有限预周期过渡到完整 W。无条件得到 AC.Limit.first_W。修正 #eval 长数组的默认截断，改用 IO.println，逐项与独立枚举核对。lake --wfail build 18901 jobs，audit 447 条主陈述和 578 项公理，check_sources --core 757 段文本、203 个 PDF 摘录、134 个实例和 323 个隔离声明通过。
+- 21:17　G2 提交 3773e721f。window_sample --check 通过。git push origin HEAD:persistent/lean2-20261227 成功。开始 G3，复查 V audit 第 7–8 页的 (E1)–(E4) 与第二份文献摘录。
+- 21:18–21:21　依 V audit (E1) 写 Chamizo2022，用 7/64 展开四个分支。证明主项改写、(E3)、ε=1/96 时的 uniform 和闭窗口 (E4)，保留 (X+1)/X。特殊点测试最后一次构建时执行服务断开，21:26 在原工作区恢复。
+- 21:26–21:28　重跑 CorrExample，样本与 --check 均通过。四区间核对 21504 组参数及 15851 个窗口差。lake --wfail build 18907 jobs，audit 456 条主陈述、590 项公理，check_sources --core 770 段文本、217 段 PDF、137 个实例和 323 个隔离声明通过。G3a 完成。
