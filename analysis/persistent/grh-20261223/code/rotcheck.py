@@ -39,7 +39,9 @@ def direct():
         ctr['both' if a==b==1 else 'h' if a>1 else 'g']+=1
     print('classes',*sorted(ctr.items()))
 
-def reduce97(c,R,u,J,H,gap):
+def lift(half):
+    return F(1,10 if half==97 else 5) if half else F(16,31)
+def reduce97(c,R,u,J,H,gap,half=0):
     delta=[0]*((H+1)*R);count=cap=hi=0
     for d in range(1,1<<10,2):
         factors=sorted(fac(d).items())
@@ -53,13 +55,17 @@ def reduce97(c,R,u,J,H,gap):
             a=min(a,max(x,y))
         m=max(i for i in range(1,32,2) if i%3 and d%i==0)
         share=F(1+m,2*m)
+        if half:
+            divs=[t for t in range(1,half+1,2) if t%3 and not d%t]
+            share=min((F(1,x)+F(1,y))/2 for x in divs for y in divs if x*y<=half)
+            assert share>=lift(half)
         s=sum(b*(p**u).bit_length() for p,b in factors)
         old=s+gap;hi=max(hi,old)
         new=gap+(d**u).bit_length()-1
         far=H
         while 2**((H-far)*6)*d**(6*u+1)<2**(J*(6*u+1)):far-=1
         assert s<=far<=new<=old<=H
-        ab,ad,bc,bd=[floor(A*t/invI(d)/d) for t in (base,-base*F(16,31),-a,a*share)]
+        ab,ad,bc,bd=[floor(A*t/invI(d)/d) for t in (base,-base*lift(half),-a,a*share)]
         cap+=sum(map(abs,(ab,ad,bc,bd)))
         for x in range(R):
             if gcd(2*x*d+1,R)>1:continue
@@ -70,18 +76,20 @@ def reduce97(c,R,u,J,H,gap):
     return ['fixed',count,cap,hi],delta
 
 def verify(path):
+    half=int(Path(path).stem.split('_')[1]) if Path(path).stem.startswith('halfrot_') else 0
+    assert half in (0,31,97)
     name,c,J,R,u,Q,L,H,gap,Z=rec=next(it:=rows(path))
     assert rec==['setup',c,15,105,4,113,10,75,27,A]
     prev=[0]*((H+1)*R)
     for x in range(R):
         if gcd(2*x+1,R)!=1:continue
         for i in range(gap+1):
-            prev[i*R+x]=ceil(A*base*(F(15,31) if i==0 and sign(c,x) else 1))
+            prev[i*R+x]=ceil(A*base*(1-lift(half) if i==0 and sign(c,x) else 1))
     expected=[0]*31;checked=slack=0
     for k,p in enumerate(fk.primes_upto(Q)[1:],1):
         change=[0]*len(prev)
         if p==97:
-            head,change=reduce97(c,R,u,J,H,gap)
+            head,change=reduce97(c,R,u,J,H,gap,half)
             assert next(it)==head
         post=[];step=[]
         for i in range(H+1):

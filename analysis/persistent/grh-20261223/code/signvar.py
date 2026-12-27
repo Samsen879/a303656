@@ -7,7 +7,7 @@ import gzip,sys,csv
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from nonzerovar import exactcheck,upper_groups,A,S,K,div,rt,coeff,dpl,fk,rows,out,sq
 from nonzeroparts import root,tail,A as mean_unit
-def testcost(i,r,T):
+def testcost(i,r,T,half=False):
     h=dpl(i)
     s=coeff(5001*r,10000*S,2,T)
     p=coeff(52*r,S,2,T)
@@ -15,14 +15,17 @@ def testcost(i,r,T):
     b=coeff(42*52*K*K*r*h,100*S*S,4,T)
     c=coeff(K,1,2,T)
     def pay(v):
-        m=min(v[1],div(c*v[2],T))
+        m=div(c*v[2],T) if half else min(v[1],div(c*v[2],T))
         return div(s*m,T)+div(min(w*v[0],p*m,b*v[3]),T)
     return pay
-def check(limit):
+def check(limit,half=False):
     R=105;N=40
     @lru_cache(None)
     def credit(n,t,k):
         m=max(j for j in range(1,32) if n%j==0)
+        if half:
+            D=[a for a in range(1,32) if n%a==0]
+            m=max(i*j for i in D for j in D if i*j<=31)
         r=F((4**t*A)**k,(3**t)**k*n**(k+1))
         z=r*m/K
         lower=rt(int(r))
@@ -54,16 +57,18 @@ def check(limit):
                     assert columns[3+k][j]>=0
         print('discounted terms, both tables, cells',count,2*R*(N+1),'PASS')
     return correct
-def test(limit):
-    base=f'.work/signvar_105_113_4_{limit}_test'
+def test(limit,half=False):
+    label='halfvar' if half else 'signvar'
+    base=f'.work/{label}_105_113_4_{limit}_test'
+    price=lambda i,r,T:testcost(i,r,T,half)
     with gzip.open(base+'.csv.gz','rt') as f:
         it=([label,*map(int,row)] for label,*row in csv.reader(f))
-        t,fees=exactcheck(it,check(limit),testcost)
+        t,fees=exactcheck(it,check(limit,half),price)
         with open(base+'.txt') as src:
             p,b,n,u=map(int,next(src).split())
             groups=[tuple(map(int,line.split())) for line in src]
         assert p==113 and b==4 and n==len(groups) and u==S
-        paid=upper_groups(t,fees,groups,testcost)
+        paid=upper_groups(t,fees,groups,price)
         assert next(it)==['total',*paid,sum(paid)] and next(it,None) is None
         print('all grouped prices, groups, sum',len(groups),sum(paid),'PASS')
 

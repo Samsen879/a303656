@@ -66,7 +66,12 @@ template<class Num>struct Fees{
         a=one(K,1);
     }
     Num apply(Num A,Num L,Num V,Num Z4)const{
+#ifdef HALF_INDEX
+        (void)L;
+        Num U1=ce(a,V);
+#else
         Num U1=min(L,ce(a,V));
+#endif
         Num other=min({ce(t,A),ce(r,U1),ce(p,Z4)});
         if constexpr(is_same_v<Num,U>)return add(ce(s,U1),other);
         else return ce(s,U1)+other;

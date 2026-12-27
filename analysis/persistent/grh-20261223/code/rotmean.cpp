@@ -24,7 +24,12 @@ Wide bands[31];
 void test(bool v){if(!v)throw logic_error("rotmean");}
 Z big(Wide x){return (Z(U(x>>64))<<64)+U(x);}
 F rat(U a,U b){F x(a,b);x.canonicalize();return x;}
+#ifdef HALF_LIMIT
+static_assert(HALF_LIMIT==31 || HALF_LIMIT==97);
+const F base=rat(5001,10000),least=rat(1,HALF_LIMIT==31?5:10);
+#else
 const F base=rat(5001,10000),least=rat(16,31);
+#endif
 I lower(F x){
     Z z;Z a=x.get_num()*A;
     mpz_fdiv_q(z.get_mpz_t(),a.get_mpz_t(),x.get_den_mpz_t());
@@ -124,7 +129,14 @@ struct Grid{
                 F point=(rat(1,2)+rat(84,1000000)*e*e)/inf;
                 if(max(lim,point)<cost)cost=max(lim,point);
             }
+#ifdef HALF_LIMIT
+            F share=1;
+            for(int a=1;a<=HALF_LIMIT;a+=2)if(a%3&&d%a==0)
+                for(int b=a;a*b<=HALF_LIMIT;b+=2)if(b%3&&d%b==0)
+                    share=min(share,rat(a+b,2*a*b));
+#else
             F share=rat(t+1,2*t);
+#endif
             int end=gap+lg(d,u),far=H-((6*u+1)*J-lg(d,6*u+1)+5)/6;
             test(e==U(d)&&s<=far&&far<=end&&end<=s+gap&&s+gap<=H&&share>=least);
             auto push=[&](int pos,F val,bool only){

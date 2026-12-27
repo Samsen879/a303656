@@ -30,7 +30,13 @@ void correct(){
     int count=0;
     auto visit=[&](auto&& self,int l,int from,int degree,int many)->void{
         int m=K;
+#ifdef HALF_INDEX
+        m=1;
+        for(int a=1;a<=K;a+=2)if(l%a==0)
+            for(int b=1;a*b<=K;b+=2)if(l%b==0)m=max(m,a*b);
+#else
         while(l%m)m-=2;
+#endif
         if(m<K){
             ++count;
             U c2[11]{},c4[11]{};

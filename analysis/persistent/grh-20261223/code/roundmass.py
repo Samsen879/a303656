@@ -27,14 +27,14 @@ def bound(pay,main,choices,T,W0,W,Of,row,split):
             Y.append(add+z0+z1+z2+z3+z4+(1-h)*W0)
     return H,Y
 
-def scheme(inputs,c,J,tag,split=16,cases0=None,seed=None):
+def scheme(inputs,c,J,tag,split=16,cases0=None,seed=None,calc=build):
     ctx,front,cost,top=inputs
     with contextlib.redirect_stdout(io.StringIO()):
         main,_,cases=first(c)
     if cases0 is not None:
         assert all(u<=v and d==e for (u,d),(v,e) in zip(cases0,cases,strict=True))
         cases=cases0
-    U=build(ctx,c,J,cost)
+    U=calc(ctx,c,J,cost)
     W0=F(0)
     op=lambda a:(root/('price'+a+'.txt')).read_text().splitlines()
     if c==1:
