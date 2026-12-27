@@ -178,6 +178,7 @@ void block(const vector<Row>& v,bool detail){
     for(auto &s:z)s.output();
     cout<<endl;
 }
+#ifndef SELECTOR_LIBRARY
 int main(int argc,char**argv){
     check(argc==3||argc==4);
     rlimit lim{768ull<<20,768ull<<20};check(!setrlimit(RLIMIT_AS,&lim));
@@ -199,3 +200,4 @@ int main(int argc,char**argv){
     check(!v.empty()&&feof(stdin));
     block(v,argc==4);
 }
+#endif
