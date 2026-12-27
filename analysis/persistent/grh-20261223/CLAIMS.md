@@ -1729,3 +1729,21 @@ Inputs still missing for the target: (301) 的余下跨轮费用。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 对 $C$ 含很大素因子的部分保留真实阶对应的整数整除信息。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-97
+Lane / sub-task / target: A / 2^39 的完整投影和前缀交叉 / N-COND
+Headline (one sentence): 所有 10575634156 颗标签在 (12) 的平方价至多 .009991316980514641，(297) 已验至 n=39。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (324)，新窗投影范数 ≤.005640781231496，新增投影平方价的交叉占比在 [.956232613,.956232617]。保留原前缀价格后，全取投影的 (297) 左端 ≤.101598575474126。
+Hypotheses / conditions (verbatim): 仅取惰性素数 $10^7<p\le2^{39}$，按 (299) 在 $2^{38}$ 分段。任一共同 parity、每颗固定目标、原 schedule C 下的任一新旧全体历史，所有标签及自项均计。费用界不使用 GRH。(297) 的数值检验将所有类型保留，删除只使本次左端变小。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit、D-CRIT (4)，P-GRH-65、84、88、90 及 d2c1cc3ab 的 256 块。
+Proof location (section numbers of this report): BRIDGE.md §§2、8–9，GRAM.md §§1–3。
+Most fragile step: 旧前缀平方价与含新端的两项分别给上界，不能从投影总价直接减原前缀价。
+Numerical checks done (what, code location, result): code/gram.py 256 35 8 核全部片逐整数衔接、88682123880 次约数访问及 8 片独立原价相交，PASS。
+What this does NOT show: 未给出整个第 38 窗的原 (9) 精确增量，不证明任意 n。
+Inputs still missing for the target: 大于 $2^{39}$ 的无穷尾。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用识别方向的前缀替换内部价，并给剩余 (12) 输入留下更多余量。
+=== END CARD ===
