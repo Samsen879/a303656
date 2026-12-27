@@ -135,7 +135,9 @@ int main(int argc,char**argv){
     auto ps=primes();
     check(ps[0].lo==17&&ps[1].lo==19&&ps[2].lo==23&&ps[3].lo==29);
     ps.erase(ps.begin(),ps.begin()+3);
-#ifdef COUPLE
+#ifdef COMBINED
+    cout<<"combined ";
+#elif defined(COUPLE)
     cout<<"couple ";
 #elif defined(TANGENT)
     cout<<"tangent"<<TANGENT<<" ";
@@ -154,7 +156,7 @@ int main(int argc,char**argv){
     for(auto&g:ps)cout<<"group "<<g.lo<<" "<<g.hi<<" "<<g.b<<" "<<g.count<<" "<<g.sum<<"\n";
     run(ps,0);
 #ifdef BOOST
-    for(int h=0;h<3;h++)check(answer[h]==answer[h+3]);
+    for(int h=0;h<vertices;h++)check(answer[h]==answer[h+vertices]);
 #endif
     for(int h=0;h<min(4,colors==6?3:colors);h++){
         for(int m:{0,3,8,16,21,23})for(auto [i,j]:{pair{0,N},pair{0,0},pair{N/2,N/4},pair{N,N}})

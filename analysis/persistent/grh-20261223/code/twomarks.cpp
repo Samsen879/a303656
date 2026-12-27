@@ -47,8 +47,15 @@ int rate(int p){
 vector<U> thresh;
 V W,G,H1;
 #ifdef COUPLE
-constexpr int colors=4;
+constexpr int vertices=4;
 int coeffs[128];
+#else
+constexpr int vertices=3;
+#endif
+#if defined(BOOST) && defined(COUPLE)
+constexpr int colors=8;
+#elif defined(COUPLE)
+constexpr int colors=4;
 #elif defined(BOOST)
 constexpr int colors=6;
 #else
@@ -89,7 +96,16 @@ int oldtag(int p){
                          4999,9973,20000,100000,1000000,5000000};
     return int(lower_bound(begin(cut),end(cut),p)-begin(cut));
 }
-#ifdef REPRICE
+#ifdef COMBINED
+F sigma(int p){
+    constexpr int price[]={0,42,82,130,183,256,330,433,620,830,1150,1400,
+                           1800,2500,3500,5000,8000,15000,30000};
+    return frac(price[oldtag(p)],1000);
+}
+F wgt(int p){
+    return p<101?frac(5,2):p<401?frac(91,50):p<1001?frac(29,20):p<3001?frac(4,3):p<9974?frac(6,5):frac(23,20);
+}
+#elif defined(REPRICE)
 F sigma(int p){
     constexpr int price[]={0,65,133,220,320,445,600,895,1190,1280,1600,1600,
                            1800,2500,3500,5000,8000,15000,30000};
@@ -220,7 +236,9 @@ void jump(const V& x,V& out,const Group& g,U mx){
 struct Fee{U y;int x;int64_t line;};
 F slope(int p){
     if(p<=97)return F(2);
-#ifdef REPRICE
+#ifdef COMBINED
+    return p<401?frac(73,50):p<1001?frac(151,100):p<3001?frac(29,20):p<9974?frac(57,40):frac(69,50);
+#elif defined(REPRICE)
     return p<401?frac(7,5):p<1001?frac(3,2):p<3001?frac(33,20):p<9974?frac(17,10):frac(9,5);
 #endif
     if(TANGENT>0)return frac(TANGENT,1000);
@@ -234,7 +252,7 @@ struct Charges{
     vector<int> bins;
     vector<Fee> table;
     array<U,M+1> cost;
-    Charges(const Group& g,int label):p(g.lo),b(g.b),k(max(1,(N+b-1)/b)),hue(label%3),bins(L),table(k*k*(M+1)){
+    Charges(const Group& g,int label):p(g.lo),b(g.b),k(max(1,(N+b-1)/b)),hue((label%vertices)%3),bins(L),table(k*k*(M+1)){
         F w=wgt(p),z=sigma(p);
         F lam=z/(1+w*z);
 #ifdef TANGENT
@@ -268,7 +286,7 @@ struct Charges{
             for(int i=0;i<k;i++)for(int j=0;j<k;j++){
                 F y=(a[i]+a[j])/2,paid=F0(y);
 #ifdef COUPLE
-                if(p>=start&&label==3&&i==0&&j==0)
+                if(p>=start&&label%vertices==3&&i==0&&j==0)
                     paid-=(F0(F(1))-2*F0(frac(1,2)))*rate(p)*cap/1000000;
 #endif
                 if(p>=start&&hue){
@@ -282,7 +300,7 @@ struct Charges{
 #ifdef BOOST
                 if(p>=start&&bonus(p)&&(i==0||j==0)){
                     F all=F0(frac((i==0)+(j==0),2));
-                    paid-=all*(label<3?bonus_cut:bonus_cut-16)*bonus(p)/(1000*bonus_cut);
+                    paid-=all*(label<vertices?bonus_cut:bonus_cut-16)*bonus(p)/(1000*bonus_cut);
                     check(paid>=0);
                 }
 #endif

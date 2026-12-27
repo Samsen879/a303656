@@ -20,7 +20,7 @@ int bonus(int p){
     if(it==bonus_list.begin())return 0;
     return prev(it)->second;
 }
-array<V,3> pending;
+array<V,vertices> pending;
 void jump(const V&,V&,const Group&,U);
 void twostates(const Group&g,int hue){
     if(g.lo>97){
@@ -30,9 +30,9 @@ void twostates(const Group&g,int hue){
     // At the point just before g.lo, n opportunities have already passed.
     int n=int(lower_bound(begin(extra_primes),end(extra_primes),g.lo)-begin(extra_primes));
     check(n<16&&extra_primes[n]==g.lo&&g.lo==g.hi);
-    if(hue<3){
+    if(hue<vertices){
         auto&delay=pending[hue];
-        const auto&post=answer[hue+3];
+        const auto&post=answer[hue+vertices];
         delay.resize(W.size());
         U hi=0;
         for(size_t i=0;i<W.size();i++){
@@ -43,6 +43,6 @@ void twostates(const Group&g,int hue){
         jump(G,H1,g,hi);
     }else{
         jump(W,H1,g,*max_element(W.begin(),W.end()));
-        W.swap(pending[hue-3]);
+        W.swap(pending[hue-vertices]);
     }
 }

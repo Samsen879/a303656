@@ -88,10 +88,11 @@ def replay(tables,bits,beta,c=2,cap=550,couple=False):
 def check(path):
     t=path.read_text().splitlines()
     j,u,b,tiny,m,s,z,n=map(int,t[0].split()[1:])
-    bonus=t[0].startswith('bonus ')
+    combined=t[0].startswith('combined ')
+    bonus=t[0].startswith('bonus ') or combined
     many=t[0].startswith('many ')
     tangent=int(t[0].split()[0][7:]) if t[0].startswith('tangent') else None
-    couple=t[0].startswith('couple ')
+    couple=t[0].startswith('couple ') or combined
     if couple:tangent=0
     steep=t[0].startswith('steep ') or bonus or many or tangent is not None
     if many:
@@ -107,7 +108,8 @@ def check(path):
             last=y
     assert (steep or t[0].startswith('eight ')) and (m,s,z)==(M,S,T) and t[1]=='gain 766374'
     if steep:
-        if couple:import jointparam as slope
+        if combined:import combinedparam as slope
+        elif couple:import jointparam as slope
         else:import slopeparam as slope
         fr=slope.rate
         fx,beta=slope.schedule(many)
@@ -152,13 +154,14 @@ def check(path):
             div=slope.wt(l) if couple else w
             assert v0*l/div>=prev
             prev=v0*h/div
-            assert (v0*v0-w*(2-v0)**2)*1000>=550*v0*v0
+            topcap=550+(ratebonus[max(p for p in ratebonus if p<=l)] if combined and l>=10007 else 100 if combined and tiny else 0)
+            assert (v0*v0-w*(2-v0)**2)*1000>=topcap*v0*v0
         assert den==sum(-(-T//p) for p in block) and (num==1 or 128*den<=T)
         at+=num
     assert at==len(ps)
     if couple:slope.conditions()
     assert len(boundary)==(96 if couple else 72) and init[5]==boundary[0,M,j*u,j*u]
-    assert len(steps)==((144 if bonus else 96 if couple else 72)*n if tiny else 0)
+    assert len(steps)==((192 if combined else 144 if bonus else 96 if couple else 72)*n if tiny else 0)
     nprod=allvis=peak=cov=enabled=retained=0
     n1=n3=0
     den=prod(3*p for p in base)

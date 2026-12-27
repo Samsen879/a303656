@@ -183,20 +183,21 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
         ctr['op']+=1
         return w
     source=[(S>>37)*(8*Q if m==M else min(5<<m,8*Q)) for m in range(M+1) for _ in range(A)]
-    tables=[source]*(6 if bonus else 4 if couple else 3)
+    vertices=4 if couple else 3
+    tables=[source]*(vertices*(2 if bonus else 1))
     for p,q,b,count,summ in reversed(groups):
         future=tables;tables=[]
         for label,W in enumerate(future):
-            color=label%3
+            color=(label%vertices)%3
             plus=W
             if bonus and p<=97:
                 from restcurve import active
                 assert p==q and count==1 and p in active
                 k=active.index(p)
-                f,g=future[color],future[color+3]
+                f,g=future[label%vertices],future[label%vertices+vertices]
                 def mix(j):
                     return [-(-((k+1-j)*a+j*z)//(k+1)) for a,z in zip(f,g)]
-                j0=0 if label<3 else k
+                j0=0 if label<vertices else k
                 W,plus=mix(j0),mix(j0+1)
             V=jump(plus,p,q,b,label==0)
             if extra and p in mult:
@@ -215,7 +216,8 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
                 line=0
                 if tangent is not None:
                     if couple:
-                        from jointparam import slope
+                        if bonus:from combinedparam import slope
+                        else:from jointparam import slope
                         v0=slope(p)
                     else:v0=tangent_slope(tangent,p)
                     def scaled(t):
@@ -230,13 +232,13 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
                 l=int(a>=1);r=int(d>=1)
                 if p>=start and (l+r):
                     v=(r if color else 0)+(l if color==2 else 0)
-                    if couple and label==3:pay=scaled(F(l+r,2))-scaled(F(l,2))-scaled(F(r,2))
+                    if couple and label%vertices==3:pay=scaled(F(l+r,2))-scaled(F(l,2))-scaled(F(r,2))
                     elif priority:pay=scaled(F(l+r,2))-scaled(F(l+r-v,2))
                     else:pay=F(v,l+r)*scaled(F(l+r,2))
                     fee-=(ratio if ratios is None else ratios)(start,p,extra)*F(cap,1000)*pay
                     if bonus:
                         assert tiny
-                        fee-=F(1,10)*(1 if label<3 else -F(11,5))*scaled(F(l+r,2))
+                        fee-=F(1,10)*(1 if label<vertices else -F(11,5))*scaled(F(l+r,2))
                 return c,ceil(4096*w*tau*x/p),ceil(S*fee),line
             for m in range(M+1):
                 for a,d in product(y,y):
@@ -258,7 +260,7 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
                     assert steps[label,p,q,m,i,z]==a,(label,p,q,m,i,z,a,steps[label,p,q,m,i,z])
                     ctr['check']+=1
             tables.append(W)
-    if bonus:assert tables[:3]==tables[3:]
+    if bonus:assert tables[:vertices]==tables[vertices:]
     print('direct transfers',ctr['op'],'sampled outputs',ctr['check'],'PASS')
     import marksinitial
     if depth:print('nonuniform moves',ctr['actions'])
