@@ -1639,3 +1639,21 @@ Inputs still missing for the target: (301) 的余项，尤其集中的大 C 零�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 直接按 $I(r)$ 付有利的大 C，比较高矩界与逐标签界的适用范围。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-92
+Lane / sub-task / target: A / 共同指标的有限表与无穷序列 / N-COND
+Headline (one sentence): 零端的无条件于 top 的指数从 .192 逐步趋近 1/4，并可按 top 与可用分裂因子移出更大 C。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 在 (301) 中同时增加 QUARTER §1 表、(306) 指定的零目标和 (309) 指定的两类目标，$a$ 改为 .00127534 即可。特别 $j\ge2^{224}$ 的零端 $C\le X^{.2494}$，以及 $j\ge768$、$q\ge D^{.9}$ 的零端 $C\le X^{.320}$ 都在内。余项全投影范数 .1022 的充分性不变。进一步限制斜率后的 (277) 形式表仍可超支。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 取原 schedule C、同一个新旧全体历史、固定 parity 和逐素数固定的目标；只在首次实际新集范数 $\ge1/5$ 的论证中，移出标签限 $p>2^{38}$、$D>300001$。第 4 节的形式变更只对变更前的真域使用 GRH，不把变更表当作真域。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10；P-GRH-03、13–14、35、81、85、91。
+Proof location (section numbers of this report): QUARTER.md §§1–4。
+Most fragile step: 在 (307) 固定真 C 后应用 Hölder，(309) 的一次矩与平方范数的付款各自不同，非本原关系必须按公因子计。
+Numerical checks done (what, code location, result): code/quarter.py 的 18 行有理核算、R=12 至 2000、3233 颗实际惰性素数样本和 26098 组短关系，见 code/receipts/quarter.txt。
+What this does NOT show: 指数趋近 1/4 不包含完整的 1/4 端点，更未包含大共同指标的零目标。
+Inputs still missing for the target: 按剩余实际阶和方向验证 (301) 版本的有限不等式。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 改用实际低位方向的联合费用，检验形式改动未能保留的输入。
+=== END CARD ===
