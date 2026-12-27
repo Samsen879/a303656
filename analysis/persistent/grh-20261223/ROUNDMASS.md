@@ -107,3 +107,10 @@ python3 -I -B -S code/oldjoint.py 4 1000000 16 | cmp - code/receipts/priceoldjoi
 python3 -I -B -S code/oldjoint.py 4 1000000 64 | cmp - code/receipts/priceoldjoint4_64.txt
 python3 -I -B -S code/masscheck.py 4 1000000 256 | cmp - code/receipts/masscheck4.txt
 ~~~
+
+用 [SIGNENERGY §6](SIGNENERGY.md) 的 256 块第 4 片替换相应前缀价格。仍按 §1–3，取 $m=64$，此时 (808) 通过的 $R',R_M$ 依次为 10 的 $J=46$ 时 $(.0026,.0026)$、$J=47$ 时 $(.0090,.0090)$ 和 01 在 $J=38$ 时 $(.0050,.0043)$。六项最大为 $.039994385493969$。各自的所有分支上界均列在第二份收据中。第一份检验只取 SIGNVAR §3 的旧公式。
+
+~~~sh
+python3 -I -B -S code/signprice.py 5 1000000 | cmp - code/receipts/signprice5.txt
+python3 -I -B -S code/oldjoint.py 5 1000000 64 | cmp - code/receipts/priceoldjoint5_64.txt
+~~~
