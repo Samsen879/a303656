@@ -1,0 +1,45 @@
+// From here: bash code/low.sh 256 272 0 4
+// Merge the stored full top slices within a complete dyadic interval.
+#define BRIDGE_DIRECTION_ONLY
+#include "orient.cpp"
+int main(int argc,char** argv){
+    chk(argc==5);
+    int lo=stoi(argv[1]),end=stoi(argv[2]),s0=stoi(argv[3]),s1=stoi(argv[4]);
+    chk(256<=lo&&lo<end&&end<=2048&&end-lo<=512&&0<=s0&&s0<s1&&s1<=BRIDGE_LOW);
+    rlimit mem{6480ull<<20,6480ull<<20};chk(!setrlimit(RLIMIT_AS,&mem));
+    const auto start=chrono::steady_clock::now();
+    Blocks blocks(end,".work/lo",lo);
+    init();
+    Work base(23);orient::Worker w(997);
+    vector<Entry> rows;
+    cout<<"low,"<<lo<<','<<end<<','<<s0<<','<<s1<<endl;
+    for(int s=s0;s<s1;s++){
+        base.stat=Stats{};w.stat=orient::Totals{};
+        auto finish=[&](){
+            if(rows.empty())return;
+            base.round(rows.data(),rows.data()+rows.size(),0);
+            if(s>=2)w.group(rows);
+            rows.clear();
+        };
+        auto take=[&](int j,const Entry&e){
+            chk(s==j&&e.a&&e.b&&e.p/2%e.a==0&&e.p/2%e.b==0);
+            if(!rows.empty()&&rows.back().q!=e.q)finish();
+            chk(rows.size()<4000000);
+            rows.push_back(e);
+        };
+        U size=blocks.range(s,s+1,take);finish();
+        const auto& a=base.stat;
+        chk(a.fresh==size&&!a.old&&a.groups<=size);
+        cout<<"gram,";base.stat.print(s);
+        if(s>=2){
+            auto& b=w.stat;
+            chk(a.fresh==b.labels&&a.groups==b.groups&&a.peak==b.peak&&a.visits==b.divs
+                &&a.inner==b.ordered&&a.sum[2][0].str()==b.G.str());
+            cout<<"orient,";b.print(s);
+        }
+        rusage ru{};getrusage(RUSAGE_SELF,&ru);
+        cerr<<"slice "<<s<<" labels "<<size<<" unique "<<a.unique<<" items "<<w.stat.maxitems
+            <<" wall "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()
+            <<" cpu "<<double(clock())/CLOCKS_PER_SEC<<" peak KiB "<<ru.ru_maxrss<<endl;
+    }
+}

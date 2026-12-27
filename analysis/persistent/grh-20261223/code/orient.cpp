@@ -65,7 +65,13 @@ struct Totals{
 };
 struct Worker{
     struct Slot{I now,pos;};
-    static constexpr I bits=22,mask=(1u<<bits)-1;
+#ifdef BRIDGE_LOW
+    static constexpr I bits=23,item_limit=110000000;
+#else
+    static constexpr I bits=22,item_limit=40000000;
+#endif
+    static constexpr I mask=(1u<<bits)-1;
+    static_assert(bits+25<=48);
     Node ds[divcap];
     vector<Slot> slots;
     vector<Cell> cells;
@@ -77,7 +83,7 @@ struct Worker{
     bool detail=false;
     Worker(U lim):slots(SMALL+mask+1),cut(lim){
         cells.reserve(3u*((mask+1)/4));
-        a.reserve(40000000);aux.reserve(40000000);
+        a.reserve(item_limit);aux.reserve(item_limit);
     }
     inline I locate(const Node& d){
         I i=d.d<SMALL?I(d.d):SMALL+I((d.d*0x9e3779b97f4a7c15ULL)>>(64-bits));
@@ -156,7 +162,7 @@ struct Worker{
             Cell& t=cells[pos];
             add(t.R,R);add(t.G,G);
             if(flag&&R<A){
-                chk(a.size()<40000000);
+                chk(a.size()<item_limit);
                 a.push_back({(U(pos)<<25)|(U(d.sig)<<2)|flag,A-R});
             }
             if(detail)cout<<"term,"<<p<<','<<d.d<<','<<d.v<<','<<d.j<<','<<d.scale<<','<<d.sig<<','

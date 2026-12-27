@@ -34,6 +34,27 @@ FILE *buffer_file(const string& name,const char *mode){
     return fmemopen(v.data.get(),h.pos[count],"rb");
 }
 }
+#ifdef BRIDGE_FOLD
+// Save exactly the first 'cut' slices. The header still records the original
+// counts and offsets, so a regular full Reader refuses these shorter files.
+static void short_file(int i,U n){
+    string file=path(".work/lo",i);
+    const char *src=buf[i].data.get();
+    FILE *old=fopen(file.c_str(),"rb");
+    if(old){
+        vector<char> compare(n);
+        chk(fread(compare.data(),1,n,old)==n&&getc(old)==EOF&&feof(old));
+        chk(!memcmp(compare.data(),src,n)&&!fclose(old));
+    }else{
+        FILE *out=fopen(file.c_str(),"wbx");chk(out);
+        chk(fwrite(src,1,n,out)==n&&!fclose(out));
+        old=fopen(file.c_str(),"rb");chk(old);
+        vector<char> compare(n);
+        chk(fread(compare.data(),1,n,old)==n&&getc(old)==EOF&&feof(old));
+        chk(!memcmp(compare.data(),src,n)&&!fclose(old));
+    }
+}
+#endif
 int main(int argc,char** argv){
     chk(argc==5);
     int lo=stoi(argv[1]),hi=stoi(argv[2]),stop=stoi(argv[3]),cap=stoi(argv[4]);
@@ -46,6 +67,10 @@ int main(int argc,char** argv){
             <<" cpu "<<double(clock())/CLOCKS_PER_SEC<<" peak KiB "<<ru.ru_maxrss<<endl;
     };
     U labels=0;
+#ifdef BRIDGE_FOLD
+    chk(stop==BRIDGE_FOLD&&cap==1);
+    U kept[packed::count]{};
+#endif
     cout<<"range,"<<lo<<','<<hi<<','<<stop<<','<<cap<<endl;
     for(int i=lo;i<hi;i++){
         U a=border(i),b=border(i+1);
@@ -73,6 +98,11 @@ int main(int argc,char** argv){
         }
         chk(ptr==rows.size());labels+=ptr;
         cout<<"block,"<<i<<','<<a<<','<<b<<','<<ptr<<endl;
+#ifdef BRIDGE_FOLD
+        short_file(i,in.head.pos[stop]);
+        cout<<"saved,"<<i<<','<<in.head.rows[stop]<<','<<in.head.pos[stop]<<endl;
+        for(int s=0;s<stop;s++)kept[s]+=in.head.rows[s+1]-in.head.rows[s];
+#endif
         cerr<<"block "<<i<<" labels "<<ptr<<" bytes "<<out.head.pos[packed::count];report();
     }
     Blocks blocks(hi,"",lo);
@@ -81,6 +111,9 @@ int main(int argc,char** argv){
     vector<Entry> rows;
     U seen=0;
     for(int s=0;s<packed::count;s++){
+#ifdef BRIDGE_FOLD
+        if(s<stop){cout<<"kept,"<<s<<','<<kept[s]<<endl;seen+=kept[s];continue;}
+#endif
         core.stat=Stats{};angle.stat=orient::Totals{};
         bool use=s>=2&&s<stop;
         auto finish=[&](){

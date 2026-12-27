@@ -17,7 +17,7 @@ struct Entry {
     bool operator<(const Entry& t) const {return std::tie(q,p)<std::tie(t.q,t.p);}
 };
 inline void chk(bool ok) { if(!ok)throw std::logic_error("packed data invariant"); }
-#ifdef BRIDGE_MEMORY
+#if defined(BRIDGE_MEMORY) || defined(BRIDGE_LOW)
 constexpr unsigned maxbits=42;
 constexpr unsigned divcap=8192;
 constexpr unsigned rootlimit=1048576;
@@ -131,11 +131,19 @@ struct Reader: File{
         chk(fread(&head,sizeof head,1,f)==1&&(head.version==magic||head.version==output_version));
         chk(head.lo%4==0&&head.hi%4==0&&head.lo<head.hi&&head.hi<=(1ull<<maxbits));
         chk(head.pos[0]==sizeof head&&!head.rows[0]);
+#ifdef BRIDGE_LOW
+        static_assert(BRIDGE_LOW>0&&BRIDGE_LOW<count);
+        chk(!fseek(f,0,SEEK_END)&&Word(ftell(f))==head.pos[BRIDGE_LOW]);
+#else
         chk(!fseek(f,0,SEEK_END)&&Word(ftell(f))==head.pos[count]);
+#endif
         for(int i=0;i<count;i++)
             chk(head.rows[i]<=head.rows[i+1]&&head.pos[i]<=head.pos[i+1]);
     }
     void start(int s) {
+#ifdef BRIDGE_LOW
+        chk(s<BRIDGE_LOW);
+#endif
         chk(s>=0&&s<count);slice=s;resetFrame();
         chk(!fseek(f,long(head.pos[s]),SEEK_SET));q=1;m=0;left=head.rows[s+1]-head.rows[s];
     }

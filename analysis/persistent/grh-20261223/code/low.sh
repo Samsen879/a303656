@@ -1,0 +1,9 @@
+#!/bin/bash
+# From here: bash code/low.sh 256 272 0 4
+set -euo pipefail
+mkdir -p .work
+export TMPDIR="$PWD/.work"
+name=".work/low$1_$2_$3_$4"
+g++ -std=c++17 -Wall -Wextra -O3 -fopenmp -DBRIDGE_FRAMES -DBRIDGE_LOW=16 code/low.cpp -lzstd -o "$name"
+timeout 10080 "$name" "$@" >"$name.csv" 2>"$name.log"
+tail -1 "$name.log"
