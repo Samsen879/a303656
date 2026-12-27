@@ -244,6 +244,14 @@ python3 -I -B -S code/nearhalf.py >.work/nearhalf.csv
 cmp .work/nearhalf.csv code/receipts/nearhalf.csv
 ~~~
 
+完整投影的独立小样见 [FULLPROJECTION §7](FULLPROJECTION.md)，3993 颗候选，1331 条匹配方向，共用的低位逐点枚举。其总价约 $.002286$，只核对机制。
+
+~~~sh
+bash code/fullprojection.sh
+cmp .work/fullprojection.csv code/receipts/fullprojection.csv
+python3 -I -B -S code/fullprojection.py | cmp - code/receipts/fullprojection.txt
+~~~
+
 ## 6. 走不通的路线及原因
 
 1. [GRH §§2–4](GRH.md) 列出 W5 每笔交叉。P207 在第一族 $(d,d,1),(d,1,d)$ 对应奇数分母的 Dedekind zeta GRH 下直接越过 P196 的大阶必要条件。例外素数仍可能在同一低位方向和多个 top 集中。P212 从 $j_0=2^{10017}$ 起只付长轴的内部项。原 (9) 也没有已证的跨窗正定性。
@@ -259,11 +267,13 @@ cmp .work/nearhalf.csv code/receipts/nearhalf.csv
 
 8. [NEARHALF §§1–6](NEARHALF.md) 在两个窗把阶提高到 $\sqrt p/(\log p)^{2002}$ 以上，仍能同时保留任意固定范围内的小素数分量、混合高度、全多项式次数和 (255)、(256)、(492)、(201) 第一行。只在真域使用两族 $(b,u,u),u\mid b$ 的 GRH，具体筛选见该文 §2.3，取素数另用第一族 $(1,1,1)$。在同一组真实标号、$s=2^a,a\ge2^{20}$ 上，真实底数的 (12) 并集平方价 $<s^{-390}$，局部替换后 $>s^{100}/4$。即使允许 §3.2 第 1 条的删除，(336) 左边仍超过 $s^{50}/2-2$。代价是模完整 $D$ 的真实方向和函数方程可以变化。与第 7 点及保留真方向的例子各自独立，不能把不同形式表的性质叠加，也未证明 GRH 逻辑上不足。
 
+9. [FULLPROJECTION §§1–6](FULLPROJECTION.md) 的第二张表把第 8 点的改后阶调到 $p^{.299}$ 以上，指数能任意接近 $.30$，而模完整 $D$ 的两底数投影全部为真。用两族 $(Dd,e,e)$、$(Dz,e,e)$、$(D,e,e)$ 的 GRH，参数见该文 §3，及第 8 点任意奇模数的原假设。对每个 top 配很多不同的辅助素数，按 (753) 的容量匹配来确定局部方向。先行轮共用辅助坐标时 (755) 用条件化与凸性，得到与第 8 点相同的三项价格对照。故连这种真投影约束仍有缺口。此例在 $C$ 部分改动真实底数，未保留原函数方程。
+
 ## 7. 人工最该先查的三处
 
 1. [SPLIT §§2–4](SPLIT.md) 的两域零点重数和显式误差，以及 [UNIONBANDS §§2–4](UNIONBANDS.md) 各项是否仍只用登记的域。
 2. [SPREAD §1.2](SPREAD.md) 把零零内积与常数项合并后再用 $j(e)$，以及 [BLEND §§1–3](BLEND.md) 的同一历史、截顶和分组加法。
-3. [THRESHOLD §§3–6](THRESHOLD.md) 如何在保留分裂计数、混合高度和次数的条件下给出 (416)，以及 [LONGTRACE §§2–7](LONGTRACE.md) 从 (553) 到 (552) 的条件方差、反演及给定支撑与完整函数方程的区别。
+3. [FULLPROJECTION §§3–6](FULLPROJECTION.md) 如何在保留完整投影、混合高度和次数的条件下给出 (756)，以及 [LONGTRACE §§2–7](LONGTRACE.md) 从 (553) 到 (552) 的条件方差、反演及给定支撑与完整函数方程的区别。
 
 ## 8. 唯一最好的下一步
 
