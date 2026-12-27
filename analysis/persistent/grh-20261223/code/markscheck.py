@@ -22,11 +22,14 @@ def rate(p):
     s=F(sigma[bisect_left(bands,p)],1000)
     return w,s/(1+w*s)
 @lru_cache(None)
-def ratio(start,p):
+def ratio(start,p,extra=0):
     if p<start:return F(0)
     if start!=101:return F(1)
     import curve
-    _,values,_=curve.read(root/'curve.csv')
+    if extra:
+        data=(root/f'aux{extra}.txt').read_text().splitlines()[1].split()[1:]
+        values=dict(zip(*[iter(map(int,data))]*2))
+    else:_,values,_=curve.read(root/'curve.csv')
     return F(values[curve.boundary(p)],1000)
 def parse(path):
     rows=[l.split() for l in Path(path).read_text().splitlines()]
@@ -35,6 +38,10 @@ def parse(path):
     if rows[1][0]=='iid':
         assert 0<=int(rows[1][1])<=1000 and start==101
         rows.pop(1)
+    extra=0
+    if rows[1][0]=='extra':
+        extra=int(rows.pop(1)[1])
+        assert extra in (6,7)
     pair=rows[1][0] in ('pair','priority')
     if pair:
         assert 1<=int(rows[1][1])<=12 and start==101
@@ -66,7 +73,7 @@ def parse(path):
         g=P[at:at+r]
         assert (l,h)==(g[0],g[-1]) and (l**u).bit_length()==b==(h**u).bit_length()
         assert rate(l)==rate(h) and (l>=start)==(h>=start) and (l>31)==(h>31)
-        if start==101:assert all(ratio(start,p)==ratio(start,l) for p in g if p<=100003) and ratio(start,h)==ratio(start,l)
+        if start==101:assert all(ratio(start,p,extra)==ratio(start,l,extra) for p in g if p<=100003) and ratio(start,h,extra)==ratio(start,l,extra)
         assert z==sum(-(-T//p) for p in g)
         assert r==1 or z<=T//128
         at+=r
@@ -115,7 +122,12 @@ def maximum(d,c,x):
 def test(path):
     (j,u,start,tiny),groups,steps,meta,yref=parse(path)
     assert (j,u,tiny)==(24,1,1) and start in (101,401)
-    tags=dict(x.split() for x in Path(path).read_text().splitlines()[1:4] if x.startswith(('pair ','priority ','cap ')))
+    tags=dict(x.split() for x in Path(path).read_text().splitlines()[1:5] if x.startswith(('pair ','priority ','cap ','extra ')))
+    extra=int(tags.get('extra',0))
+    if extra:
+        f=(root/f'aux{extra}.txt').read_text().splitlines()
+        mult=dict(zip((17,19,23),map(int,f[0].split()[2:])))
+        zero={}
     cap=int(tags.get('cap',1000));priority='priority' in tags
     depth=int(tags.get('pair',tags.get('priority',0)));policies={}
     n=j*u;L=n+1;A=L*L;size=A*(M+1)
@@ -173,6 +185,10 @@ def test(path):
         W=list(map(int,W))
         for p,q,b,count,summ in reversed(groups):
             V=jump(W,p,q,b,color==0)
+            if extra and p in mult:
+                assert count==1
+                if color==0:zero[p]=V.copy()
+                else:V=[a-((a-v)*mult[p]//1000) for a,v in zip(zero[p],V)]
             w,lam=rate(p)
             def first(i):return max(1,ceil(F(n-i,b)))
             y=[F(1,(p-1)*p**(first(i)-1))*p if p>97 else F(0) for i in range(L)]
@@ -189,7 +205,7 @@ def test(path):
                     v=(r if color else 0)+(l if color==2 else 0)
                     if priority:pay=scaled(F(l+r,2))-scaled(F(l+r-v,2))
                     else:pay=F(v,l+r)*scaled(F(l+r,2))
-                    fee-=ratio(start,p)*F(cap,1000)*pay
+                    fee-=ratio(start,p,extra)*F(cap,1000)*pay
                 return c,ceil(4096*w*tau*x/p),ceil(S*fee)
             for m in range(M+1):
                 for a,d in product(y,y):
@@ -213,7 +229,7 @@ def test(path):
     print('direct transfers',ctr['op'],'sampled outputs',ctr['check'],'PASS')
     import marksinitial
     if depth:print('nonuniform moves',ctr['actions'])
-    marksinitial.check(tables,meta,yref,start,cap=cap,pair=depth>0,priority=priority)
+    marksinitial.check(tables,meta,yref,start,cap=cap,pair=depth>0,priority=priority,extra=extra)
 if __name__=='__main__':
     mode,*paths=sys.argv[1:]
     assert mode in ('test','table')

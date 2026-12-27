@@ -32,6 +32,11 @@ int J,u,start,N,L,A;
 bool tiny=false;
 array<array<int,4>,R+1> bet;
 vector<pair<int,int>> rates;
+#ifdef SIGN10
+constexpr int extra=SIGN10;
+int multiplier[24];
+V zero_move;
+#endif
 int rate(int p){
     if(p<start)return 0;
     if(start!=101)return 1000;
@@ -230,6 +235,17 @@ void run(const vector<Group>& groups,int hue){
         const auto&g=*it;
         U maxw=*max_element(W.begin(),W.end());
         jump(W,H1,g,maxw);
+#ifdef SIGN10
+        if(g.lo<=23&&multiplier[g.lo]){
+            check(g.count==1);
+            if(hue==0)zero_move=H1;
+            else{
+                U a=multiplier[g.lo];
+                for(size_t l=0;l<H1.size();l++)
+                    H1[l]=U((B(a)*H1[l]+B(1000-a)*zero_move[l]+999)/1000);
+            }
+        }
+#endif
 #ifdef PAIRWEIGHT
         selecting=false;
 #endif
@@ -374,6 +390,27 @@ void initial(int j,U n,U prod){
     }
 }
 void load(){
+#ifdef SIGN10
+    ifstream f("code/receipts/aux"+to_string(extra)+".txt");
+    string tag;int t;
+    f>>tag>>t;
+    check(bool(f)&&tag=="extra"&&t==extra&&(t==6||t==7));
+    for(int p:{17,19,23})if(p<=19||t==7){
+        f>>multiplier[p];check(0<multiplier[p]&&multiplier[p]<1000);
+    }
+    f>>tag;check(tag=="rates");
+    for(int j=0;j<61;j++){
+        int p,x;f>>p>>x;
+        check(bool(f)&&p>=101&&x>=0&&x<=1000&&(rates.empty()||p>rates.back().first));
+        rates.emplace_back(p,x);
+    }
+    for(auto&v:bet)v.fill(0);
+    for(int i=0;i<16;i++){
+        int g,h;f>>g>>h;
+        check(bool(f)&&g>0&&R%g==0&&g%3==0&&h>=0&&h<=cap);
+        bet[g][2]=h;
+    }
+#else
     ifstream f(start==101?"code/receipts/curve.csv":"code/receipts/blocked.csv");
     string line;
     for(auto&v:bet)v.fill(-1);
@@ -397,6 +434,7 @@ void load(){
         n++;
     }
     check(n==32);
+#endif
 }
 void testgain(){
     U n=0;
@@ -432,6 +470,9 @@ int main(int argc,char**argv){
     cout<<"iid "<<policy<<endl;
 #endif
 #ifdef PAIRWEIGHT
+#ifdef SIGN10
+    cout<<"extra "<<extra<<endl;
+#endif
 #ifdef SHARE_CROSS
     cout<<"priority "<<depth_pair<<endl;
 #else

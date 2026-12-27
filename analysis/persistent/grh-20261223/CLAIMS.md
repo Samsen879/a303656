@@ -2096,12 +2096,12 @@ Lane / sub-task / target: A / 原 (12) 逐轮支出的变权筛 / N-COND
 Headline (one sentence): 在 401 改变轮权时仍能从 101 起作后缀扣款，保留一次终点补偿。
 Claim type: PROVED
 Polarity: POSITIVE (toward (N))
-Exact statement(s): CURVE (441)–(443)，在原三类符号和 32 个 gcd 类上取同一组 61 段时间系数，(442) 对所有列表成立。
-Hypotheses / conditions (verbatim): 无 GRH。$Q=2^{24},R=15015,K=2^{-35}$，$101\le q\le Q$ 逐素数，$w_q=2$ 对 $q<401$，其余 $5/4$。列表每项为 $(z_i,d_i,Y_i,a_i)$，$z_i$ 整数，$d_i,Y_i>0,a_i\ge0$，可依先前历史选择，未跳转不变，条件跳转概率不超过 $r_q/q,\ 1\le r_q\le2$，每次跳转可任意改变列表。用 (417) 和 CREDIT §2.1 的 $X,X',B\ge0,A_i,\mathcal A$，一次固定 $c=01,10,11$。$b,\xi$ 按 CURVE §2。
+Exact statement(s): CURVE (441)–(443)，在原三类符号和 32 个 gcd 类上取同一组 61 段时间系数，(442) 对所有列表成立。另有 (450) 在 10 上增强的 (441)–(442)。
+Hypotheses / conditions (verbatim): 无 GRH。$Q=2^{24},R=15015,K=2^{-35}$，$101\le q\le Q$ 逐素数，$w_q=2$ 对 $q<401$，其余 $5/4$。列表每项为 $(z_i,d_i,Y_i,a_i)$，$z_i$ 整数，$d_i,Y_i>0,a_i\ge0$，可依先前历史选择，未跳转不变，条件跳转概率不超过 $r_q/q,\ 1\le r_q\le2$，每次跳转可任意改变列表。用 (417) 和 CREDIT §2.1 的 $X,X',B\ge0,A_i,\mathcal A$，一次固定 $c=01,10,11$。$b,\xi$ 按 CURVE §2。增强版只取 $c=10$，$3\mid d$，用 $s=6,R_s=1616615,\mathcal M_{10,s}(dq)=\mathbf1_{(2dq+1,R_s)=1}$，以 §5 的 $b(d),\xi_q$ 替换原系数。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 中 D-CRIT §3 和 fibrekit，P-GRH-112、113，P-GRH-114 的无条件递推。
-Proof location (section numbers of this report): CURVE.md §§1–4。含缩短角点距离时的相同不等式。
+Proof location (section numbers of this report): CURVE.md §§1–5。含缩短角点距离时的相同不等式。
 Most fragile step: 先把 $w_q/(5/4)$ 放进阻塞后缀，再对除掉这个因子的非降量分部求和。不能把 $\xi_q$ 当作非降函数。
-Numerical checks done (what, code location, result): code/curve.sh、curve.py、curveproof.py、twomarks.sh、markscheck.py。134208 个后缀约束、96 个限制位置、12276 个短树节点和 5616 个小动态表输出，均通过。
+Numerical checks done (what, code location, result): code/curve.sh、curve.py、curveproof.py、twomarks.sh、markscheck.py。134208 个后缀约束、96 个限制位置、12276 个短树节点和 5616 个小动态表输出，均通过。code/sign10.sh、sign10.py 与 auxmarks.sh 的 89472 个新约束、68900596 次试除和 5472 个表项均通过。
 What this does NOT show: 算术筛本身不给所有 $C$ 的剩余费用估计。
 Inputs still missing for the target: (336) 或 (421) 的全体有限余表验证。
 Suggested target status: PARTIAL
@@ -2133,9 +2133,9 @@ Headline (one sentence): 一或两条记录允许依状态改变概率，分配�
 Claim type: PROVED
 Polarity: POSITIVE (toward (N))
 Exact statement(s): WEIGHTMARK (447)–(449)，包括 (442) 的加权扣款替换和不变的终点项，及 §5 中基于同一 00 角点的两记录更新。
-Hypotheses / conditions (verbatim): 无 GRH。固定原 (12) 的同一历史，(425) 取 $C=1,D\ge2^J,97<q\le2^{24},(3^{c_1}5^{c_2})^D=-1\bmod p$ 的零型。抽取时对每个扩展或每对扩展有 $\pi_{v,j}\ge0,\sum_j\pi_{v,j}=1,\sum_{v,j}2^{-j}\pi_{v,j}\le1$，$j$ 为非负整数且选择只看已知状态。按 (442) 取 $Q=2^{24},R=15015,K=2^{-35}$、CURVE §2 的 $b,\xi$，允许把 $b$ 截小，采用有序插值时 $l=475$。单独 (449) 适用 P-GRH-117 的任意列表，每段有固定顺序。
+Hypotheses / conditions (verbatim): 无 GRH。固定原 (12) 的同一历史，(425) 取 $C=1,D\ge2^J,97<q\le2^{24},(3^{c_1}5^{c_2})^D=-1\bmod p$ 的零型。抽取时对每个扩展或每对扩展有 $\pi_{v,j}\ge0,\sum_j\pi_{v,j}=1,\sum_{v,j}2^{-j}\pi_{v,j}\le1$，$j$ 为非负整数且选择只看已知状态。按 (442) 取 $Q=2^{24},R=15015,K=2^{-35}$、CURVE §2 的 $b,\xi$，允许把 $b$ 截小，采用有序插值时 $l=475$。或取 P-GRH-117 的增强版，$l=530$，正跳转时按 CURVE §5.2 公共缩小两记录的扣款。单独 (449) 适用 P-GRH-117 的任意列表，每段有固定顺序。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§3、10，P-GRH-112、113、114 的无条件递推及 P-GRH-117。
-Proof location (section numbers of this report): WEIGHTMARK.md §§1–6。
+Proof location (section numbers of this report): WEIGHTMARK.md §§1–6、CURVE.md §5.2。
 Most fragile step: 先对原策略做无偏抽取，再优化动作。同一组的各次转移和三个角点用同一抽取决定。(449) 的末项取满列表增量之和。
 Numerical checks done (what, code location, result): code/priorityproof.py 核 127500 种掩码，code/weightcheck.py 和 code/markscheck.py 分别核 7488 项、两次 5616 项及 1226 个初值积；两记录普通扣款 52 4 475 4 的 10 递推上界 .029683295239175。
 What this does NOT show: 不保证最优，不给真费用下界，尚未付清大 C。

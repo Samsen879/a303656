@@ -5,7 +5,7 @@ from math import gcd,prod
 from fractions import Fraction as F
 from pathlib import Path
 from pairedsift import mask
-def check(tables,meta,yref,start,independent=False,cap=1000,pair=False,priority=False):
+def check(tables,meta,yref,start,independent=False,cap=1000,pair=False,priority=False,extra=0):
     assert not independent or cap==1000
     root=Path(__file__).resolve().parent/'receipts'
     small=(3,5,7,11,13);R=prod(small);S=2**48;Y=2**128;limit=2**52
@@ -23,6 +23,10 @@ def check(tables,meta,yref,start,independent=False,cap=1000,pair=False,priority=
         for c in range(1,4):
             possible[c,g]=min(cap,t[3*(c-1)]) if any(mask(g*a,c,15) for a in range(15) if gcd(15,a)==1) else None
     assert len(weights)==32
+    if extra:
+        vals=dict(map(int,r.split()) for r in (root/f'aux{extra}.txt').read_text().splitlines()[2:])
+        for (c,g),b in list(possible.items()):
+            if b is not None:possible[c,g]=vals[g] if c==2 else 0
     @lru_cache(300000)
     def price(m,a,b):
         i,x=a;j,y=b
