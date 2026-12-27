@@ -266,6 +266,30 @@ struct Charges{
             for(int i=2;i<k;i++)a[i]=a[i-1]/p;
         }
         for(int i=0;i<L;i++)bins[i]=max(0,(N-i+b-1)/b-1);
+#ifdef CLONEGAP
+        vector<int> first(k,0);if(p>97)first[0]=2;
+        if(is_kept){
+            // The upper endpoints of both exponents can always be tracked
+            // by the lower endpoint and a fixed difference, with truncation.
+            check(p>97);
+            auto prev=bins;
+            vector<pair<int,int>> keys;
+            vector<F> halfs;
+            first.clear();
+            for(int i=0;i<L;i++){
+                int z=prev[i],t=prev[min(N,i+CLONEGAP*u)];
+                pair<int,int> h{z,t};
+                if(keys.empty()||keys.back()!=h){
+                    keys.push_back(h);
+                    halfs.emplace_back((a[z]+a[t])/2);
+                    first.push_back((z==0)+(t==0));
+                }
+                bins[i]=int(keys.size())-1;
+            }
+            k=int(keys.size());a.swap(halfs);
+            table.resize(k*k*(M+1));
+        }
+#endif
         for(int m=0;m<=M;m++){
             U tau=U(1)<<m;
             cost[m]=m==M?0:lower(p*lam/tau,S/(one*one));
@@ -285,6 +309,19 @@ struct Charges{
             };
             for(int i=0;i<k;i++)for(int j=0;j<k;j++){
                 F y=(a[i]+a[j])/2,paid=F0(y);
+#ifdef CLONEGAP
+                if(is_kept){
+                    F all=F0(frac(first[i]+first[j],4));
+#ifdef RECTANGLE
+                    if(label%vertices==3)
+                        paid-=(all-F0(frac(first[i],4))-F0(frac(first[j],4)))*rate(p)*cap/1000000;
+#endif
+                    if(hue==1)paid-=(all-F0(frac(first[i],4)))*rate(p)*cap/1000000;
+                    if(hue==2)paid-=all*rate(p)*cap/1000000;
+                    if(bonus(p))paid-=all*(label<vertices?bonus_cut:bonus_cut-16)*bonus(p)/(1000*bonus_cut);
+                    check(paid>=0);
+                }else{
+#endif
 #ifdef COUPLE
                 if(p>=start&&label%vertices==3&&i==0&&j==0)
                     paid-=(F0(F(1))-2*F0(frac(1,2)))*rate(p)*cap/1000000;
@@ -302,6 +339,9 @@ struct Charges{
                     F all=F0(frac((i==0)+(j==0),2));
                     paid-=all*(label<vertices?bonus_cut:bonus_cut-16)*bonus(p)/(1000*bonus_cut);
                     check(paid>=0);
+                }
+#endif
+#ifdef CLONEGAP
                 }
 #endif
                 U x=upper(w*y*tau/p,one);
@@ -336,13 +376,26 @@ void run(const vector<Group>& groups,int hue){
     for(auto&v:answer)v=W;
     policy_pair.resize(W.size());
 #endif
+#ifdef CLONEGAP
+    static_assert(CLONEGAP>=1&&CLONEGAP<=24);
+    kept=answer;
+#endif
     for(auto it=groups.rbegin();it!=groups.rend();it++){
+#ifdef CLONEGAP
+        for(int stage=it->lo>97;stage>=0;--stage){
+            is_kept=stage;
+            if(is_kept)kept.swap(answer);
+#endif
 #ifdef PAIRWEIGHT
         for(hue=0;hue<colors;hue++){
         W.swap(answer[hue]);
         selecting=hue==0;
 #endif
         const auto&g=*it;
+#ifdef CLONEGAP
+        extra_step=false;
+        other=!is_kept&&g.lo>97?&kept[hue]:nullptr;
+#endif
 #ifdef BOOST
         twostates(g,hue);
 #else
@@ -362,6 +415,9 @@ void run(const vector<Group>& groups,int hue){
 #endif
 #ifdef PAIRWEIGHT
         selecting=false;
+#endif
+#ifdef CLONEGAP
+        extra_step=true;
 #endif
         Charges fees(g,hue);
         U mx=0;
@@ -404,7 +460,11 @@ void run(const vector<Group>& groups,int hue){
             }
         }
 #ifdef PAIRWEIGHT
+#ifdef CLONEGAP
+        if(!hue&&!is_kept)cnt++;
+#else
         if(!hue)cnt++;
+#endif
 #else
         cnt++;
 #endif
@@ -414,11 +474,20 @@ void run(const vector<Group>& groups,int hue){
             cerr<<hue<<" "<<cnt<<" "<<g.lo<<" "<<W[0]<<" "<<peak<<" "<<double(clock())/CLOCKS_PER_SEC<<endl;
         }
         if(tiny||g.lo==17){
+#ifdef CLONEGAP
+            const int tag=hue+colors*is_kept;
+#else
+            const int tag=hue;
+#endif
             for(int m:{0,3,8,16,21,23})for(auto [i,j]:{pair{0,N},pair{0,0},pair{N/2,N/4},pair{N,N}})
-              cout<<"step "<<hue<<" "<<g.lo<<" "<<g.hi<<" "<<m<<" "<<i<<" "<<j<<" "<<W[m*A+i*L+j]<<"\n";
+              cout<<"step "<<tag<<" "<<g.lo<<" "<<g.hi<<" "<<m<<" "<<i<<" "<<j<<" "<<W[m*A+i*L+j]<<"\n";
         }
 #ifdef PAIRWEIGHT
         W.swap(answer[hue]);
+        }
+#endif
+#ifdef CLONEGAP
+            if(is_kept)kept.swap(answer);
         }
 #endif
     }

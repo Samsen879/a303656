@@ -19,7 +19,7 @@ def weight(p):
 def slope(p):
     return F(2) if p<101 else F(73,50) if p<401 else F(151,100) if p<1001 else F(29,20) if p<3001 else F(57,40) if p<9974 else F(69,50)
 def conditions():
-    a=b=g=0
+    a=b=g=d=0
     for p in (101,401,1001,3001,9974):
         v=slope(p);t=v/2
         z=w(p)/wt(p)
@@ -28,7 +28,8 @@ def conditions():
         print('first w v ratio v/w_old cap',p,w(p),v,z,y,s)
         cross=v*v/(w(p)*wt(p))
         assert a<=z<=1 and b<=y and 1<v<=2 and s>=(F(672,1000) if p>=9974 else F(65,100)) and g<=cross
-        a=z;b=y;g=cross
+        assert d<=v/w(p)
+        a=z;b=y;g=cross;d=v/w(p)
     _,beta=schedule()
     assert min(beta.values())>=0 and max(beta.values())==550
     gaps=[beta[i&j]-max(beta[i],beta[j]) for i in range(128) for j in range(128)]

@@ -88,7 +88,11 @@ def replay(tables,bits,beta,c=2,cap=550,couple=False):
 def check(path):
     t=path.read_text().splitlines()
     j,u,b,tiny,m,s,z,n=map(int,t[0].split()[1:])
-    combined=t[0].startswith('combined ')
+    clone=int(t[0].split()[0][5:]) if t[0].startswith('clone') else 0
+    rect=t[0].startswith('rect')
+    if rect:clone=int(t[0].split()[0][4:])
+    selected=0
+    combined=t[0].startswith('combined ') or clone>0
     bonus=t[0].startswith('bonus ') or combined
     many=t[0].startswith('many ')
     tangent=int(t[0].split()[0][7:]) if t[0].startswith('tangent') else None
@@ -125,6 +129,9 @@ def check(path):
             d=steps if tag=='step' else boundary
             assert r[:-1] not in d
             d[r[:-1]]=r[-1]
+        elif tag=='selected':
+            selected,=r
+            assert 1<=clone<=24 and selected>0
         elif tag=='initial':init=r
         elif many and tag in ('use','upper','fixed'):
             assert tag not in multi[r[0]]
@@ -161,7 +168,8 @@ def check(path):
     assert at==len(ps)
     if couple:slope.conditions()
     assert len(boundary)==(96 if couple else 72) and init[5]==boundary[0,M,j*u,j*u]
-    assert len(steps)==((192 if combined else 144 if bonus else 96 if couple else 72)*n if tiny else 0)
+    rows=n+(sum(l>97 for l,*_ in groups) if clone else 0)
+    assert len(steps)==((192 if combined else 144 if bonus else 96 if couple else 72)*rows if tiny else 0)
     nprod=allvis=peak=cov=enabled=retained=0
     n1=n3=0
     den=prod(3*p for p in base)
@@ -213,7 +221,7 @@ def check(path):
     if tiny:
         assert (j,u,b)==(24,1,16)
         for (h,m,i,z),v in boundary.items():assert steps[h,29,29,m,i,z]==v
-        tables,nact=test(path,info,fr,fx,bonus=bonus,tangent=tangent,couple=couple)
+        tables,nact=test(path,info,fr,fx,bonus=bonus,tangent=tangent,couple=couple,cloned=clone,selected=selected,rect=rect)
         assert nact==changes
         assert replay(tables,b,beta,couple=couple)==(value[0],eq,actions,used,visits,cov)
         print('eight direct PASS')

@@ -135,7 +135,11 @@ int main(int argc,char**argv){
     auto ps=primes();
     check(ps[0].lo==17&&ps[1].lo==19&&ps[2].lo==23&&ps[3].lo==29);
     ps.erase(ps.begin(),ps.begin()+3);
-#ifdef COMBINED
+#ifdef RECTANGLE
+    cout<<"rect"<<CLONEGAP<<" ";
+#elif defined(CLONEGAP)
+    cout<<"clone"<<CLONEGAP<<" ";
+#elif defined(COMBINED)
     cout<<"combined ";
 #elif defined(COUPLE)
     cout<<"couple ";
@@ -155,6 +159,10 @@ int main(int argc,char**argv){
     W.resize(A*(M+1));H1=G=W;
     for(auto&g:ps)cout<<"group "<<g.lo<<" "<<g.hi<<" "<<g.b<<" "<<g.count<<" "<<g.sum<<"\n";
     run(ps,0);
+#ifdef CLONEGAP
+    cerr<<"selected "<<selected<<endl;
+    cout<<"selected "<<selected<<endl;
+#endif
 #ifdef BOOST
     for(int h=0;h<vertices;h++)check(answer[h]==answer[h+vertices]);
 #endif

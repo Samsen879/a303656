@@ -121,7 +121,7 @@ def maximum(d,c,x):
     return min(2*d,bound)
 def tangent_slope(v,p):
     return F(2) if p<=97 else F(v if v else 1600 if p<401 else 1550 if p<1001 else 1500 if p<3001 else 1480 if p<9974 else 1460,1000)
-def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangent=None,couple=False):
+def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangent=None,couple=False,cloned=0,selected=0,rect=False):
     (j,u,start,tiny),groups,steps,meta,yref=parse(path) if expanded is None else expanded
     assert (j,u,tiny)==(24,1,1) and start in (101,401)
     tags=dict(x.split() for x in Path(path).read_text().splitlines()[1:5] if x.startswith(('pair ','priority ','cap ','extra ')))
@@ -148,6 +148,12 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
             for a,d in zip(move(b,0,1),move(b,1,0)):
                 cell=len(policy) if not c else first[0]
                 def cost(t):
+                    if not t:
+                        assert cloned and p>97 and not twin
+                        if residual:return 0
+                        i0,j0=divmod(cell%A,L)
+                        upper=max(0,b-gap)
+                        return 2*left_table[label][s+min(n,i0+upper)*L+min(n,j0+upper)]
                     f,h=(a,d) if t>0 else (d,a)
                     u=abs(t);r=1<<(u-1)
                     price=((r-1)*values[prev+f]+values[s+f]+r-1)//r
@@ -158,7 +164,9 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
                     if i!=j and m<M:
                         sign=1 if i<j else -1
                         for v in range(2,depth+1):moves.extend([v*sign,-v*sign])
+                    if cloned and p>97 and not twin:moves.append(0)
                     best=min(moves,key=cost)
+                    if not best:ctr['clone']+=1
                     policy.append(best);ctr['actions']+=best!=1
                 w[cell]+=(-(-rate*cost(policy[cell])//T))
                 first[0]+=1
@@ -185,9 +193,16 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
     source=[(S>>37)*(8*Q if m==M else min(5<<m,8*Q)) for m in range(M+1) for _ in range(A)]
     vertices=4 if couple else 3
     tables=[source]*(vertices*(2 if bonus else 1))
+    gap=u*cloned;left_table=tables.copy();ncols=len(tables)
     for p,q,b,count,summ in reversed(groups):
         future=tables;tables=[]
-        for label,W in enumerate(future):
+        sequence=list(enumerate(future))
+        if cloned and p>97:
+            sequence=list(enumerate(left_table,ncols))+sequence
+            left_table=[]
+        for label,W in sequence:
+            twin=label>=ncols
+            residual=False
             color=(label%vertices)%3
             plus=W
             if bonus and p<=97:
@@ -199,7 +214,8 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
                     return [-(-((k+1-j)*a+j*z)//(k+1)) for a,z in zip(f,g)]
                 j0=0 if label<vertices else k
                 W,plus=mix(j0),mix(j0+1)
-            V=jump(plus,p,q,b,label==0)
+            V=jump(plus,p,q,b,label%ncols==0)
+            residual=True
             if extra and p in mult:
                 assert count==1
                 if color==0:zero[p]=V.copy()
@@ -207,11 +223,16 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
             w,lam=(rate if rates is None else rates)(p)
             def first(i):return max(1,ceil(F(n-i,b)))
             y=[F(1,(p-1)*p**(first(i)-1))*p if p>97 else F(0) for i in range(L)]
+            if twin:
+                def make(v,z):
+                    return ((v+z)/2,F((v>=1)+(z>=1),2))
+                y=[make(y[i],y[min(n,i+gap)]) for i in range(L)]
             G=[]
             @lru_cache(maxsize=None)
             def get(m,a,d):
                 tau=2**m
                 c=0 if m==M else int(S*p*lam/(tau*4096**2))
+                if twin:(a,l),(d,r)=a,d
                 x=(a+d)/2
                 line=0
                 if tangent is not None:
@@ -229,16 +250,16 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
                 else:
                     def scaled(z):return 2*z if m==M else phi(w*tau*z/p)*p/(w*tau)
                 fee=scaled(x)
-                l=int(a>=1);r=int(d>=1)
+                if not twin:l=int(a>=1);r=int(d>=1)
                 if p>=start and (l+r):
                     v=(r if color else 0)+(l if color==2 else 0)
-                    if couple and label%vertices==3:pay=scaled(F(l+r,2))-scaled(F(l,2))-scaled(F(r,2))
+                    if couple and (not twin or rect) and label%vertices==3:pay=scaled(F(l+r,2))-scaled(F(l,2))-scaled(F(r,2))
                     elif priority:pay=scaled(F(l+r,2))-scaled(F(l+r-v,2))
                     else:pay=F(v,l+r)*scaled(F(l+r,2))
                     fee-=(ratio if ratios is None else ratios)(start,p,extra)*F(cap,1000)*pay
                     if bonus:
                         assert tiny
-                        fee-=F(1,10)*(1 if label<vertices else -F(11,5))*scaled(F(l+r,2))
+                        fee-=F(1,10)*(1 if label%ncols<vertices else -F(11,5))*scaled(F(l+r,2))
                 return c,ceil(4096*w*tau*x/p),ceil(S*fee),line
             for m in range(M+1):
                 for a,d in product(y,y):
@@ -259,7 +280,10 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
                     a=W[m*A+i*L+z]
                     assert steps[label,p,q,m,i,z]==a,(label,p,q,m,i,z,a,steps[label,p,q,m,i,z])
                     ctr['check']+=1
-            tables.append(W)
+            (left_table if twin else tables).append(W)
+    if cloned:
+        assert ctr['clone']==selected
+        print('kept splits',selected,'PASS')
     if bonus:assert tables[:vertices]==tables[vertices:]
     print('direct transfers',ctr['op'],'sampled outputs',ctr['check'],'PASS')
     import marksinitial

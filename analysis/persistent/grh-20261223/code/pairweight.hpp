@@ -4,6 +4,12 @@ int depth_pair;
 bool selecting=false;
 vector<int8_t> policy_pair;
 U changes=0,auxsteps=0;
+#ifdef CLONEGAP
+array<V,colors> kept;
+bool is_kept=false,extra_step=false;
+const V *other=nullptr;
+U selected=0;
+#endif
 void weightedjump(const V& x,V& out,const Group&g){
     U cf=ceilw(B(g.hi-1)*T,g.hi);
     for(int m=0;m<=M;m++){
@@ -20,6 +26,14 @@ void weightedjump(const V& x,V& out,const Group&g){
                     U t=a0<=a1?a0+((a1-a0+(U(1)<<(h-1))-1)>>(h-1)):a0-((a0-a1)>>(h-1));
                     return t+x[e+min(M-m,h)*A];
                 };
+#ifdef CLONEGAP
+                auto use_both=[&](){
+                    check(other&&g.lo>97&&!is_kept);
+                    int shift=max(0,g.b-CLONEGAP*u);
+                    int row=min(m+1,M)*A+min(N,i+shift)*L+min(N,j+shift);
+                    return extra_step?U(0):2*(*other)[row];
+                };
+#endif
                 if(selecting){
                     int h=1;
                     if(i!=j&&m<M){
@@ -33,9 +47,15 @@ void weightedjump(const V& x,V& out,const Group&g){
                             if(q<v){v=q;h=-sign*k;}
                         }
                     }
+#ifdef CLONEGAP
+                    if(other&&use_both()<v){h=0;v=use_both();selected++;}
+#endif
                     changes+=h!=1;policy_pair[pos]=h;
                 }else{
                     int h=policy_pair[pos];
+#ifdef CLONEGAP
+                    if(!h)v=use_both();else
+#endif
                     if(h!=1)v=h>0?alt(left,right,h):alt(right,left,-h);
                 }
                 out[pos]+=grouped(cf,v);
