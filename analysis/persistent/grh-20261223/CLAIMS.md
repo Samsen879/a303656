@@ -2059,3 +2059,21 @@ Inputs still missing for the target: 余下重数、方向分散及 D<2^1024 的
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用真实阶和方向将未付部分压到这些可验证的矩以内。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-137
+Lane / sub-task / target: A / (418) 中跨块的非零目标 / N-COND
+Headline (one sentence): 原始零线和输出可依赖未来输入的图像能在同一张表上逐位重排，所需的非零到期重量由 (657) 的最大行和决定。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): FIBREGRAPH §§1–3 (655)–(659)。局部条件与图像条件可合用 (418)，系数为每块深度的倒幂。以第一轴为输入时，非零到期重量可取 $D/(gQ_p)$。所有局部零线仍用 $1/Q_p$。
+Hypotheses / conditions (verbatim): 无 GRH。原 D-CRIT (12)、schedule C、同一新旧全体历史、每颗一次固定目标、同一 parity，在 (373) 首次达到时含当轮停止，保留 (418) 或 (375) 的奖励及各自条件。有限表，各块改写在每个深度都是双射且为全表公用。局部要求的每个通过前缀至多有 $\ell$ 个通过的子位对。图像的本块输入与输出深度一致，恰为 $a_{i\ell}$，不读到期或更晚各块，全部函数固定于实际表。各张表可作共同凸组合。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10 和 P-NTAIL-181。P-GRH-107、112、129 的无条件局部递推。
+Proof location (section numbers of this report): FIBREGRAPH.md §§1–4。
+Most fragile step: 直接给定真实未来会改变核。只对非负增量在 (656) 收一次密度上界，辅助积分中每位先处理局部条件，才固定该位输入处理图像。
+Numerical checks done (what, code location, result): code/fibregraph.py 的 7776 个真实状态和 96 个首轮上界比较全部通过。另核 99 颗真素数和 3719766 个非空行。
+What this does NOT show: 两个相反输出方向的非零图像不能由本证明任意逐颗混用，未证一般 $\mathcal L_p\le1$。
+Inputs still missing for the target: 用于余表的实际各阶总重量和方向重数。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在已经结算的 (425) 各格中分配到期重量，允许真实指标大于一。
+=== END CARD ===
