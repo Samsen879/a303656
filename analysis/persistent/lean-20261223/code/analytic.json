@@ -17,9 +17,40 @@
           "largeCharge anchor witnessB"
         ]
       ]
+    },
+    {
+      "title": "G2 · 圆盘、指数矩形与完整窗口",
+      "source": "沿用 Weight、Periodic、VMoments 中的原定义。L₃、L₅ 在下列实现中记为 width 3 X、width 5 X。原点的贡献由 move 的非严格分支和 r₂(0)=1 保留。令 a、q 固定，内层平移产生的归一化误差至多 (2 err q X + π)/X，外层贡献上界为外层点数除以内层点数再乘 (2π + err q X/X)。两者都趋于 0。无需额外未证输入。",
+      "definitions": [
+        [
+          "Tiles",
+          "points coset tile tiles"
+        ],
+        [
+          "DiskCount",
+          "err countTo"
+        ],
+        [
+          "Rectangles",
+          "width box frame strip"
+        ],
+        [
+          "WindowLaw",
+          "mean Matches"
+        ],
+        [
+          "ShiftWindow",
+          "move progSum row boxFirst"
+        ],
+        [
+          "WindowFirst",
+          "num block"
+        ]
+      ]
     }
   ],
   "samples": [
-    "ps-output.md"
+    "ps-output.md",
+    "window-output.md"
   ]
 }

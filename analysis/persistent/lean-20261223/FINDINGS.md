@@ -47,3 +47,7 @@
 [AC.Tail.ps_band](A303656lean/PSRange.lean) 在区间右端调用 PS，最后一个区间可能越过文中 X₀。若 L=log y≥exp(10)，[ps_range](A303656lean/PSRange.lean) 已验证 log x≤8L log L+1 仍合法。超出原截断的两段 [far_low](A303656lean/ExactOrders.lean) 和 [far_high](A303656lean/LemmaEight.lean) 均不调用 PS。此处只要上界一致，无需原文的衰减速度。
 
 [AC.Tail.primeTail_of_bound](A303656lean/LemmaEight.lean) 给出的 B 依赖原文隐常数 A 和起点 x₀。对任意 y=n+5 先按单个固定门槛分割，前缀用调和和控制，大素数的光滑条件可以向上放宽。这样包含全部小参数，不需要对每个小 y 再假设 Euler 乘积的导数界。按 [修正稿](../../triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L163) 的范围，形式化中未发现还需补充的输入。
+
+## 5. 原始窗口的一阶矩
+
+[式 (19) 与两端相减](../../triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 在固定 q 下成立。整数闭窗口需要下端 X−s−1。若 s≤X/2 且 X>0，两前缀的主项相差 X+1 倍系数。若 s>X，定义中的自然数减法会截到 0，直接写 r₂(n−s) 会给负残差误加一个原点。[move](A303656lean/ShiftWindow.lean) 明确截零，n=s 才计原点。用非负性和同一圆盘估计直接控制外层，已证明 [完整的 First](A303656lean/WindowFirst.lean)。此处理不要求二阶矩。

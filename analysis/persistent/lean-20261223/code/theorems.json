@@ -5772,5 +5772,225 @@
       "Small.profinite120"
     ],
     "test": "上游计数以 x=7、y=5 对照，尾和用实际 {7,31,257}，条件二阶矩取模 147，模 120 取实际投影和柱集质量。不能由有限例子断言统一的 PS02 假设。"
+  },
+  {
+    "goal": "F8",
+    "name": "Disk.tiles_volume",
+    "refs": [
+      "VR:28-28"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L47–57（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。按每个坐标的模 q 剩余类铺半开正方形。用 Complex.volume_preserving_equiv_real_prod 和圆盘面积，内球半径 max(0,√Y−2q)，外闭球半径 √Y+2q。对每个 Y≤2X，将格点数乘 q² 后的绝对误差 ≤π(4q√(2X)+4q²)。",
+    "examples": [
+      "Small.disk9"
+    ],
+    "test": "半径 3 的闭圆盘有 29 点，其中 (0,0) mod 3 的类恰有 5 点，包含四个边界点。"
+  },
+  {
+    "goal": "F8",
+    "name": "Disk.coset_error",
+    "refs": [
+      "VR:28-28"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L47–57（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。按每个坐标的模 q 剩余类铺半开正方形。用 Complex.volume_preserving_equiv_real_prod 和圆盘面积，内球半径 max(0,√Y−2q)，外闭球半径 √Y+2q。对每个 Y≤2X，将格点数乘 q² 后的绝对误差 ≤π(4q√(2X)+4q²)。",
+    "examples": [
+      "Small.disk9"
+    ],
+    "test": "半径 3 的闭圆盘有 29 点，其中 (0,0) mod 3 的类恰有 5 点，包含四个边界点。"
+  },
+  {
+    "goal": "F8",
+    "name": "Disk.prefix_cosets",
+    "refs": [
+      "VR:28-28"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L45–57（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。等式 (19) 的带常数版。先按 m 分组再按两个坐标分组，允许的格点类数严格等于 qβ_q(a)。整数 Y≥0，包含 m=0，误差与剩余类无关。",
+    "examples": [
+      "Small.disk9"
+    ],
+    "test": "q=3，a=1，Y=5 时 r₂(1)+r₂(4)=8。另检验 Y=0 的零剩余类值为 1。"
+  },
+  {
+    "goal": "F8",
+    "name": "Disk.prefix_bound",
+    "refs": [
+      "VR:28-28"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L45–57（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。等式 (19) 的带常数版。先按 m 分组再按两个坐标分组，允许的格点类数严格等于 qβ_q(a)。整数 Y≥0，包含 m=0，误差与剩余类无关。",
+    "examples": [
+      "Small.disk9"
+    ],
+    "test": "q=3，a=1，Y=5 时 r₂(1)+r₂(4)=8。另检验 Y=0 的零剩余类值为 1。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.domain_bounds",
+    "refs": [
+      "VR:29-29"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L23–37（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 与 [原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。内矩形的两边分别选为 max(0,⌊log_b(2X)⌋−2)，b=3、5。外矩形各延长 3，所有 n∈[X,2X] 的 domain 夹在其间。内层平移 2s≤X。外层点数至多 9(L₅+3)，内层至少 L₅²。",
+    "examples": [
+      "Small.rect125"
+    ],
+    "test": "X=125，内层 3 个点，外层多 21 个点，对闭窗口中的每一个 n 检查两侧包含。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.strip_ratio",
+    "refs": [
+      "VR:29-29"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L23–37（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 与 [原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。内矩形的两边分别选为 max(0,⌊log_b(2X)⌋−2)，b=3、5。外矩形各延长 3，所有 n∈[X,2X] 的 domain 夹在其间。内层平移 2s≤X。外层点数至多 9(L₅+3)，内层至少 L₅²。",
+    "examples": [
+      "Small.rect125"
+    ],
+    "test": "X=125，内层 3 个点，外层多 21 个点，对闭窗口中的每一个 n 检查两侧包含。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.short_shift",
+    "refs": [
+      "VR:29-29"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L23–37（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 与 [原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。内矩形的两边分别选为 max(0,⌊log_b(2X)⌋−2)，b=3、5。外矩形各延长 3，所有 n∈[X,2X] 的 domain 夹在其间。内层平移 2s≤X。外层点数至多 9(L₅+3)，内层至少 L₅²。",
+    "examples": [
+      "Small.rect125"
+    ],
+    "test": "X=125，内层 3 个点，外层多 21 个点，对闭窗口中的每一个 n 检查两侧包含。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.powers",
+    "refs": [
+      "VR:27-28"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–16（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对固定 q，先去掉每个底数的有限前段，再在两个完整轴周期上作有限平均。同一底数的各个素幂分量用同一指数。这里只证极限，无需原文给的速率。",
+    "examples": [
+      "Small.rect125",
+      "Small.profinite120"
+    ],
+    "test": "取 q=3，3⁰=1 但 powerAt 3 3 0=0。检验真实前段和周期项有别。模 120 用原有的联合局部平均。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.shifts",
+    "refs": [
+      "VR:27-28"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–16（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对固定 q，先去掉每个底数的有限前段，再在两个完整轴周期上作有限平均。同一底数的各个素幂分量用同一指数。这里只证极限，无需原文给的速率。",
+    "examples": [
+      "Small.rect125",
+      "Small.profinite120"
+    ],
+    "test": "取 q=3，3⁰=1 但 powerAt 3 3 0=0。检验真实前段和周期项有别。模 120 用原有的联合局部平均。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.first_box",
+    "refs": [
+      "VR:27-28"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–16（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对固定 q，先去掉每个底数的有限前段，再在两个完整轴周期上作有限平均。同一底数的各个素幂分量用同一指数。这里只证极限，无需原文给的速率。",
+    "examples": [
+      "Small.rect125",
+      "Small.profinite120"
+    ],
+    "test": "取 q=3，3⁰=1 但 powerAt 3 3 0=0。检验真实前段和周期项有别。模 120 用原有的联合局部平均。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.kernel_box",
+    "refs": [
+      "VR:27-28"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L58–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17) 与 [原文 PDF 第 18 页 L9–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。对两个指数对的乘积经验分布使用相同极限定理，并结合 V (16)。只在固定 q 下使用。",
+    "examples": [
+      "Small.profinite120",
+      "Small.window120"
+    ],
+    "test": "模 120 代入已有局部二阶矩和混合矩实例，所用指数在各个素幂分量中保持一致。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.prog_prefix",
+    "refs": [
+      "V:17-20",
+      "VR:28-28"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–19（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对每个 s<X 取两个前缀 2X−s 和 X−s−1，主项长度为 X+1。分母保留 X，余下的单项至多 π。对所有内层平移统一成立。",
+    "examples": [
+      "Small.disk9",
+      "Small.first_three"
+    ],
+    "test": "同时检查两个前缀所用的格点定义，平移 4 在 n=3 时为 0，在 n=4 时计原点。X=2 时三类合起来计入三个 n。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.prog_error",
+    "refs": [
+      "V:17-20",
+      "VR:28-28"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–19（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对每个 s<X 取两个前缀 2X−s 和 X−s−1，主项长度为 X+1。分母保留 X，余下的单项至多 π。对所有内层平移统一成立。",
+    "examples": [
+      "Small.disk9",
+      "Small.first_three"
+    ],
+    "test": "同时检查两个前缀所用的格点定义，平移 4 在 n=3 时为 0，在 n=4 时计原点。X=2 时三类合起来计入三个 n。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.boxFirst_limit",
+    "refs": [
+      "V:17-20",
+      "VR:28-28"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–19（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对每个 s<X 取两个前缀 2X−s 和 X−s−1，主项长度为 X+1。分母保留 X，余下的单项至多 π。对所有内层平移统一成立。",
+    "examples": [
+      "Small.disk9",
+      "Small.first_three"
+    ],
+    "test": "同时检查两个前缀所用的格点定义，平移 4 在 n=3 时为 0，在 n=4 时计原点。X=2 时三类合起来计入三个 n。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.block_bounds",
+    "refs": [
+      "V:17-20",
+      "VR:28-29"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对原 W 从逐点夹逼开始，再按非负权在剩余类上求和。外层平移即使大于 X，仍可由半径 √(2X) 的圆盘估计总贡献，故 G2 不调用平移相关或二阶矩。结论就是原定义 First，未改变 a、q 的量词。",
+    "examples": [
+      "Small.rect125",
+      "Small.first_three"
+    ],
+    "test": "q=3 时无条件给出整个 FirstAt W 3。X=2 的三类经验值为 2、5/4、1/2，既保留闭区间右端，也保留值为 1 的原点项。另在非空内矩形验证分母夹逼。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.first_sandwich",
+    "refs": [
+      "V:17-20",
+      "VR:28-29"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对原 W 从逐点夹逼开始，再按非负权在剩余类上求和。外层平移即使大于 X，仍可由半径 √(2X) 的圆盘估计总贡献，故 G2 不调用平移相关或二阶矩。结论就是原定义 First，未改变 a、q 的量词。",
+    "examples": [
+      "Small.rect125",
+      "Small.first_three"
+    ],
+    "test": "q=3 时无条件给出整个 FirstAt W 3。X=2 的三类经验值为 2、5/4、1/2，既保留闭区间右端，也保留值为 1 的原点项。另在非空内矩形验证分母夹逼。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.first_W",
+    "refs": [
+      "V:17-20",
+      "VR:28-29"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对原 W 从逐点夹逼开始，再按非负权在剩余类上求和。外层平移即使大于 X，仍可由半径 √(2X) 的圆盘估计总贡献，故 G2 不调用平移相关或二阶矩。结论就是原定义 First，未改变 a、q 的量词。",
+    "examples": [
+      "Small.rect125",
+      "Small.first_three"
+    ],
+    "test": "q=3 时无条件给出整个 FirstAt W 3。X=2 的三类经验值为 2、5/4、1/2，既保留闭区间右端，也保留值为 1 的原点项。另在非空内矩形验证分母夹逼。"
   }
 ]

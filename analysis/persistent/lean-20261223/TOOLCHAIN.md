@@ -74,3 +74,5 @@ G0 在空的项目缓存中开始。原报告的 Git blob 为 `45a23108a239192c5
 ## 本轮新增检查
 
 G1 使用同一锁文件和同一个 Lake 项目。新增的检查只用 Python 标准库和项目中的 Lean 声明。运行 `python3 -I -B code/ps_sample.py --check` 重算 664578 个乘法阶和表中有限子和。开发时运行 `python3 -B code/audit.py --incremental`，仅复用由同一锁文件、检查器、导入图及二进制指纹标识的输出。最终的 `--check` 仍复算全部输出。
+
+G2 运行 `python3 -I -B code/window_sample.py --check`。由 `code/WindowEval.lean` 输出原始 r₂ 和 domain 数据，与 Python 枚举有序带符号整数对的结果交叉核对。误差表和 9 组闭窗口结果存于 [window-output.md](code/window-output.md)。G1、G2 分别在新增模块之后通过 18887、18901 jobs 的默认目标构建，均开启 `--wfail`。

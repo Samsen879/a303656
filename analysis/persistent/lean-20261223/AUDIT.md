@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 430 个主定理条目，连同实例共检查 558 个不同声明。
+共 447 个主定理条目，连同实例共检查 578 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -6490,6 +6490,239 @@ A=2、x₀=7、y=5 时核对 {7,31,257} 全部成员及 B 的有限结论。另�
 
 共用前文实例 `AC.Small.profinite120`。
 
+## F8 · `AC.Disk.tiles_volume`
+
+```text
+#print axioms AC.Disk.tiles_volume
+'AC.Disk.tiles_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+半径 3 的闭圆盘有 29 点，其中 (0,0) mod 3 的类恰有 5 点，包含四个边界点。
+
+[`AC.Small.disk9`](A303656lean/FirstExample.lean#L15)
+
+```text
+AC.Small.disk9 : (AC.Disk.points 9).card = 29 ∧
+  (AC.Disk.coset 3 (0, 0) 9).card = 5 ∧ AC.Disk.countTo 3 1 5 = 8 ∧ AC.Disk.countTo 3 0 0 = 1
+#print axioms AC.Small.disk9
+'AC.Small.disk9' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Disk.coset_error`
+
+```text
+#print axioms AC.Disk.coset_error
+'AC.Disk.coset_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+半径 3 的闭圆盘有 29 点，其中 (0,0) mod 3 的类恰有 5 点，包含四个边界点。
+
+共用前文实例 `AC.Small.disk9`。
+
+## F8 · `AC.Disk.prefix_cosets`
+
+```text
+#print axioms AC.Disk.prefix_cosets
+'AC.Disk.prefix_cosets' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+q=3，a=1，Y=5 时 r₂(1)+r₂(4)=8。另检验 Y=0 的零剩余类值为 1。
+
+共用前文实例 `AC.Small.disk9`。
+
+## F8 · `AC.Disk.prefix_bound`
+
+```text
+#print axioms AC.Disk.prefix_bound
+'AC.Disk.prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+q=3，a=1，Y=5 时 r₂(1)+r₂(4)=8。另检验 Y=0 的零剩余类值为 1。
+
+共用前文实例 `AC.Small.disk9`。
+
+## F8 · `AC.Window.domain_bounds`
+
+```text
+#print axioms AC.Window.domain_bounds
+'AC.Window.domain_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=125，内层 3 个点，外层多 21 个点，对闭窗口中的每一个 n 检查两侧包含。
+
+[`AC.Small.rect125`](A303656lean/FirstExample.lean#L28)
+
+```text
+AC.Small.rect125 : (AC.Window.box 125).card = 3 ∧
+  (AC.Window.strip 125).card = 21 ∧
+    (∀ n ∈ Finset.Icc 125 250, AC.Window.box 125 ⊆ AC.Limit.domain n ∧ AC.Limit.domain n ⊆ AC.Window.frame 125) ∧
+      AC.Limit.powerAt 3 3 0 = 0 ∧ 3 ^ 0 ≠ 0
+#print axioms AC.Small.rect125
+'AC.Small.rect125' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Window.strip_ratio`
+
+```text
+#print axioms AC.Window.strip_ratio
+'AC.Window.strip_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=125，内层 3 个点，外层多 21 个点，对闭窗口中的每一个 n 检查两侧包含。
+
+共用前文实例 `AC.Small.rect125`。
+
+## F8 · `AC.Window.short_shift`
+
+```text
+#print axioms AC.Window.short_shift
+'AC.Window.short_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=125，内层 3 个点，外层多 21 个点，对闭窗口中的每一个 n 检查两侧包含。
+
+共用前文实例 `AC.Small.rect125`。
+
+## F8 · `AC.Window.powers`
+
+```text
+#print axioms AC.Window.powers
+'AC.Window.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+取 q=3，3⁰=1 但 powerAt 3 3 0=0。检验真实前段和周期项有别。模 120 用原有的联合局部平均。
+
+共用前文实例 `AC.Small.rect125`。
+
+共用前文实例 `AC.Small.profinite120`。
+
+## F8 · `AC.Window.shifts`
+
+```text
+#print axioms AC.Window.shifts
+'AC.Window.shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+取 q=3，3⁰=1 但 powerAt 3 3 0=0。检验真实前段和周期项有别。模 120 用原有的联合局部平均。
+
+共用前文实例 `AC.Small.rect125`。
+
+共用前文实例 `AC.Small.profinite120`。
+
+## F8 · `AC.Window.first_box`
+
+```text
+#print axioms AC.Window.first_box
+'AC.Window.first_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+取 q=3，3⁰=1 但 powerAt 3 3 0=0。检验真实前段和周期项有别。模 120 用原有的联合局部平均。
+
+共用前文实例 `AC.Small.rect125`。
+
+共用前文实例 `AC.Small.profinite120`。
+
+## F8 · `AC.Window.kernel_box`
+
+```text
+#print axioms AC.Window.kernel_box
+'AC.Window.kernel_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+模 120 代入已有局部二阶矩和混合矩实例，所用指数在各个素幂分量中保持一致。
+
+共用前文实例 `AC.Small.profinite120`。
+
+共用前文实例 `AC.Small.window120`。
+
+## F8 · `AC.Window.prog_prefix`
+
+```text
+#print axioms AC.Window.prog_prefix
+'AC.Window.prog_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+同时检查两个前缀所用的格点定义，平移 4 在 n=3 时为 0，在 n=4 时计原点。X=2 时三类合起来计入三个 n。
+
+共用前文实例 `AC.Small.disk9`。
+
+[`AC.Small.first_three`](A303656lean/FirstExample.lean#L46)
+
+```text
+AC.Small.first_three : AC.Window.move 4 3 = 0 ∧
+  AC.Window.move 4 4 = 1 ∧
+    AC.Limit.empirical (AC.Limit.progression AC.Limit.W 3 0) 2 = 2 ∧
+      AC.Limit.empirical (AC.Limit.progression AC.Limit.W 3 1) 2 = 5 / 4 ∧
+        AC.Limit.empirical (AC.Limit.progression AC.Limit.W 3 2) 2 = 1 / 2 ∧ AC.Limit.FirstAt AC.Limit.W 3
+#print axioms AC.Small.first_three
+'AC.Small.first_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Window.prog_error`
+
+```text
+#print axioms AC.Window.prog_error
+'AC.Window.prog_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+同时检查两个前缀所用的格点定义，平移 4 在 n=3 时为 0，在 n=4 时计原点。X=2 时三类合起来计入三个 n。
+
+共用前文实例 `AC.Small.disk9`。
+
+共用前文实例 `AC.Small.first_three`。
+
+## F8 · `AC.Window.boxFirst_limit`
+
+```text
+#print axioms AC.Window.boxFirst_limit
+'AC.Window.boxFirst_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+同时检查两个前缀所用的格点定义，平移 4 在 n=3 时为 0，在 n=4 时计原点。X=2 时三类合起来计入三个 n。
+
+共用前文实例 `AC.Small.disk9`。
+
+共用前文实例 `AC.Small.first_three`。
+
+## F8 · `AC.Window.block_bounds`
+
+```text
+#print axioms AC.Window.block_bounds
+'AC.Window.block_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+q=3 时无条件给出整个 FirstAt W 3。X=2 的三类经验值为 2、5/4、1/2，既保留闭区间右端，也保留值为 1 的原点项。另在非空内矩形验证分母夹逼。
+
+共用前文实例 `AC.Small.rect125`。
+
+共用前文实例 `AC.Small.first_three`。
+
+## F8 · `AC.Window.first_sandwich`
+
+```text
+#print axioms AC.Window.first_sandwich
+'AC.Window.first_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+q=3 时无条件给出整个 FirstAt W 3。X=2 的三类经验值为 2、5/4、1/2，既保留闭区间右端，也保留值为 1 的原点项。另在非空内矩形验证分母夹逼。
+
+共用前文实例 `AC.Small.rect125`。
+
+共用前文实例 `AC.Small.first_three`。
+
+## F8 · `AC.Limit.first_W`
+
+```text
+#print axioms AC.Limit.first_W
+'AC.Limit.first_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+q=3 时无条件给出整个 FirstAt W 3。X=2 的三类经验值为 2、5/4、1/2，既保留闭区间右端，也保留值为 1 的原点项。另在非空内矩形验证分母夹逼。
+
+共用前文实例 `AC.Small.rect125`。
+
+共用前文实例 `AC.Small.first_three`。
+
 ## F4 · fibrekit 逐项核对
 
 执行 `python3 -I -B code/compare.py --check`。程序调用 `lake env lean code/FibreEval.lean`，再逐行与 `analysis/wave4/tools/fibrekit.py` L111–255 独立计算的结果比较，缺行、多行、次序或数值不符均报错。
@@ -6604,3 +6837,35 @@ Inert 在 [2, 3, 5, 7, 15, 19, 27, 31, 37, 43] 上全部一致。四个惰性素
 y=5 时实际分界为 X₀≈458.17849、√X₀≈21.40510。另按同一截断核验 Lean 实例。7 落在第一段，829 和 1171 落在远端。
 
 计数为整数，实函数和倒数和为双精度近似。这些样本不能验证无穷尾部、任意实参数的一致估计或任何数值证书。
+
+## G2 · 原始 W、闭窗口与局部均值
+
+在项目目录运行 `python3 -I -B code/window_sample.py --check`。用带符号有序整数对直接枚举圆盘，按指数对累加贡献，保留相同平移的重数。与 `code/WindowEval.lean` 的 #eval 核对 m=0…64 的 r₂、n=0…32 的 (domain.card, totalR) 和九组矩形数据。所有闭窗口都含 X+1 项而除以 X。
+
+|X|内矩形|外层点数|分母范围|W 窗口均值|W² 窗口均值|
+|---:|---:|---:|---:|---:|---:|
+|2|0×0|9|1–2|3.75000000|11.62500000|
+|64|2×1|18|12–17|3.16169236|10.88266403|
+|125|3×1|21|15–22|3.14497171|10.74428482|
+|256|3×1|21|22–24|3.14805730|10.82545222|
+|1024|4×2|27|34–35|3.14227121|11.09675984|
+|4096|6×3|36|47–53|3.14284326|10.98640479|
+|16384|7×4|42|61–69|3.14106839|11.09074565|
+|65536|8×5|48|76–87|3.14149605|11.12101833|
+|262144|9×6|54|96–107|3.14160476|11.13212748|
+
+对每个 q 检查全部剩余类。圆盘的数值误差取九个窗口、每个窗口所有内矩形平移 s 及两个端点 2X−s、X−s−1 的最大值。末列为 X=262144 时 maxₐ |q·empirical(progression W q a)−πF_q(a)|，F_q 用仓库的 ACP model.py 求取。
+
+|q|检查的圆盘余数项|最大绝对偏差|偏差 / 显式误差上界的最大值|一阶矩差|
+|---:|---:|---:|---:|---:|
+|1|312|152.205306|0.033342|0.000012|
+|3|936|92.217107|0.022369|0.124345|
+|5|1560|158.342969|0.014869|0.093147|
+|8|2496|119.677633|0.006716|0.082670|
+|9|2808|180.072369|0.005814|0.244103|
+|12|3744|92.802825|0.003323|0.235226|
+|25|7800|138.511632|0.001399|0.225862|
+|35|10920|117.871253|0.000918|0.137581|
+|120|37440|99.046226|0.000136|0.674193|
+
+计数与 W 的平均用整数或分数核算，含 π、根号的比较和表格展示用浮点数。有限数据不能推出极限，模数始终先固定。

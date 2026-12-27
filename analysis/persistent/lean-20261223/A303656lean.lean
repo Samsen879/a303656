@@ -198,3 +198,10 @@ public import A303656lean.Rankin
 public import A303656lean.LemmaEight
 public import A303656lean.LemmaExample
 public import A303656lean.CutoffExample
+public import A303656lean.Rectangles
+public import A303656lean.WindowLaw
+public import A303656lean.Tiles
+public import A303656lean.DiskCount
+public import A303656lean.ShiftWindow
+public import A303656lean.WindowFirst
+public import A303656lean.FirstExample

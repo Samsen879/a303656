@@ -515,3 +515,5 @@
 - 21:06–21:08　重启 audit --incremental，.lake 中没有上次的结果缓存。G1b,c 的定向构建通过，另检查同一个 y=5 的实际界外样本。先按 G1a 的主入口和文档记录前一子结果，继而纳入 G1b,c。
 - 21:12　G1a 默认 lake --wfail build 18871 jobs。audit --incremental 用时 359 秒，416 条陈述，536 项公理全部重新检查。check_sources --core 通过 714 段文本、166 段 PDF、123 个实例及 323 个隔离声明。
 - 21:12–21:13　G1a 已提交 73de08c50。G1b,c 加入总入口。PSRange 检查分段末端，ExactOrders 给出两个阶区间的估计，PrimeLog、Tilt、Rankin 在任意有限除数集上证明光滑阶界，LemmaEight 将所有 y=n+5 归入显式常数。新实例包括 y=5、p=829,1171 的真实界外划分和 N=45 的质量界。lake --wfail build 18887 jobs，ps_sample --check，audit 430 条陈述和 558 项公理，check_sources --core 734 段文本、182 段 PDF、131 个实例、323 个隔离声明通过。G1 DONE，PS02 未证。
+- 21:13　G1 提交 707371869。git push origin HEAD:persistent/lean2-20261227 成功。转入 G2。
+- 21:14–21:16　G2 由 q×q 的半开方块比较内外圆盘。逐剩余类证明统一误差，精确保留 [X,2X] 两端及原点。用两个固定宽差的指数矩形和有限预周期过渡到完整 W。无条件得到 AC.Limit.first_W。修正 #eval 长数组的默认截断，改用 IO.println，逐项与独立枚举核对。lake --wfail build 18901 jobs，audit 447 条主陈述和 578 项公理，check_sources --core 757 段文本、203 个 PDF 摘录、134 个实例和 323 个隔离声明通过。
