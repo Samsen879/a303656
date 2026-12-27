@@ -1787,15 +1787,15 @@ Proposed next sub-task (at most 3 lines): 保留 (333) 的投影后对同一总�
 === RESULT CARD ===
 Claim ID: P-GRH-100
 Lane / sub-task / target: A / (12) 前缀与未付方向 / N-COND
-Headline (one sentence): 至 $2^{39}$ 的全部前缀和解析删除合付至多 .039481040034650，余下只需 (336)。
+Headline (one sentence): 至 $2^{39}$ 的全部前缀和解析删除合付至多 .039138074954742，余下只需 (336)。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): 在下列两条假设下，原 (12) 所有有限新集在全体历史上平方价格 <1/25，从而 (N) 成立。前缀平方价本身 ≤.001413514763498584，无须两条假设。只在第一条假设下有形式表的方法障碍 (338)。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另需对每个 $c=00,01,10,11$ 和每个整数 $n\ge39$，按 BLEND §1 的 (334)–(335) 对 $2^{39}<p\le2^n$ 的全部惰性素数，存在有理数 $0\le u_{ip}\le\chi_{ip}$ 使 $5L+\sqrt{\sum_q\min\{G_q,M_{0q}+Z'_q+2\sqrt{Z_qB_{0q}}+B_{0q}\}}\le t_c$，按上述顺序取 $\mathbf t=(.1819,.1695,.1605,.1643)$。
+Exact statement(s): 在下列两条假设下，原 (12) 所有有限新集在全体历史上平方价格 <1/25，从而 (N) 成立。前缀平方价本身 ≤.001387453491079992，无须两条假设。只在第一条假设下有形式表的方法障碍 (338)。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另需对每个 $c=00,01,10,11$ 和每个整数 $n\ge39$，按 BLEND §1 的 (334)–(335) 对 $2^{39}<p\le2^n$ 的全部惰性素数，存在有理数 $0\le u_{ip}\le\chi_{ip}$ 使 $5L+\sqrt{\sum_q\min\{G_q,M_{0q}+Z'_q+2\sqrt{Z_qB_{0q}}+B_{0q}\}}\le t_c$，按上述顺序取 $\mathbf t=(.1829,.1700,.1608,.1647)$。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10 及 P208，P-GRH-25、47、55、65、81、85、89、91–98。
 Proof location (section numbers of this report): BLEND.md §§1–4。
 Most fragile step: 先固定同一实际目标和全体历史，逐轮取两种上界的较小值。前缀的分组上界可以重叠，平方总价只能用一次。
-Numerical checks done (what, code location, result): code/orient.py、code/blend.py，3234 轮 1333128976 颗的 G 分子一致，前缀 10575634156 颗四种 parity 全部通过 (337) 与本表 $t_c$ 的比较。
+Numerical checks done (what, code location, result): code/orient.py、code/blend.py，9581 轮 2118791260 颗的 G 分子一致，前缀 10575634156 颗四种 parity 全部通过 (337) 与本表 $t_c$ 的比较。
 What this does NOT show: (336) 尚未在全部真素数上证明。(338) 只涉及形式底数，不能推出 GRH 对真底数不蕴涵 (336)。
 Inputs still missing for the target: 证明 $\mathbf S_{\rm GRH}(\mathbf t)$ 或给出更强的目标费用估计。
 Suggested target status: PARTIAL
@@ -1809,7 +1809,7 @@ Headline (one sentence): 两种相互分开的提升之差在 (340) 恢复指定
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
 Exact statement(s): 在零点假设下，(339)–(342) 对任意有限 $Y\ge2^{39},1\le R\le16,0\le w\le\Gamma$，全投影加权范数的绝对误差小于 $2^{-13}R^{-159}$。再加 (343) 即得原 (12) 和 (N)。
-Hypotheses / conditions (verbatim): 对每个正奇数 $M$ 和每个正因子 $u\mid M$，取 $\zeta_M=\exp(2\pi i/M)$ 和正实根。数域 $\mathbb Q(\zeta_M,9^{1/u},25^{1/u})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 (343) 为对每个整数 $n\ge39$，(341) 用 $Y=2^n,\ R=2,\ w=\Gamma_{d,\theta}$ 时 $\mathcal B_{\rm z}(2^n)\le .1624$。可在每个 $n$ 存在 TWIN §1 允许的提升和凸平均。
+Hypotheses / conditions (verbatim): 对每个正奇数 $M$ 和每个正因子 $u\mid M$，取 $\zeta_M=\exp(2\pi i/M)$ 和正实根。数域 $\mathbb Q(\zeta_M,9^{1/u},25^{1/u})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 (343) 为对每个整数 $n\ge39$，(341) 用 $Y=2^n,\ R=2,\ w=\Gamma_{d,\theta}$ 时 $\mathcal B_{\rm z}(2^n)\le .1627$。可在每个 $n$ 存在 TWIN §1 允许的提升和凸平均。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10，P-GRH-65、75、99、100 的前缀部分。
 Proof location (section numbers of this report): TWIN.md §§1–3。
 Most fragile step: 纤维在每处至少有三个方向。两个正项须在实阶更高时互异，两个负项已在所求层互异，且两次差分别去掉所有常数项。
@@ -1827,7 +1827,7 @@ Headline (one sentence): (346) 对每一候选和每一分母均为非负平方�
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
 Exact statement(s): (344)–(348) 在下列零点假设下，$\mathcal B(Y)\le\mathcal P(Y),\ |\mathcal P(Y)-\mathcal P_{\rm z}(Y)|<2^{-15}R^{-159}$。加下列谱不等式得原 (12) 和 (N)。
-Hypotheses / conditions (verbatim): 对每个正奇数 $M$ 和每个正因子 $u\mid M$，取 $\zeta_M=\exp(2\pi i/M)$ 和正实根。数域 $\mathbb Q(\zeta_M,9^{1/u},25^{1/u})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 谱不等式为对每个整数 $n\ge39$，按 PACKET §§1–2 在 $R=2$ 有 $\mathcal P_{\rm z}(2^n)\le.1624$。
+Hypotheses / conditions (verbatim): 对每个正奇数 $M$ 和每个正因子 $u\mid M$，取 $\zeta_M=\exp(2\pi i/M)$ 和正实根。数域 $\mathbb Q(\zeta_M,9^{1/u},25^{1/u})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 谱不等式为对每个整数 $n\ge39$，按 PACKET §§1–2 在 $R=2$ 有 $\mathcal P_{\rm z}(2^n)\le.1627$。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10、P208，P-GRH-65、89、99、100 的前缀部分、101 的 (339)。
 Proof location (section numbers of this report): PACKET.md §§1–4。
 Most fragile step: 局部块同时要有逐层差的精确对角、零行和与正半定性。$f\nmid D$ 时消去，$f\mid D$ 才能按真实阶望远镜。
