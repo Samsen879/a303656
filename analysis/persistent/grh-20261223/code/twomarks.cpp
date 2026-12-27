@@ -113,6 +113,12 @@ int oldtag(int p){
                          4999,9973,20000,100000,1000000,5000000};
     return int(lower_bound(begin(cut),end(cut),p)-begin(cut));
 }
+#ifdef OLDSHIFT
+int oldcount(int p){
+    constexpr int ks[]={0,1,1,2,2,2,3,3,4,4,5,6,6,0,0,0,0,0,0};
+    return ks[oldtag(p)];
+}
+#endif
 #ifdef COMBINED
 F sigma(int p){
     constexpr int price[]={0,42,82,130,183,256,330,433,620,830,1150,1400,
@@ -263,6 +269,10 @@ void jump(const V& x,V& out,const Group& g,U mx){
 struct Fee{U y;int x;int64_t line;
 #ifdef SHIFTCRT
     U allowance;
+#ifdef OLDSHIFT
+    int halfshift;
+    U correction;
+#endif
 #endif
 };
 F slope(int p){
@@ -405,7 +415,20 @@ struct Charges{
 #ifdef SHIFTCRT
                 U credit=allowance(g,label,m,i,j,y,w,half,inter);
                 check(credit<=upper(paid,S));
+#ifdef OLDSHIFT
+                int cnt0=oldcount(p);
+                U alt=x,rest=0;
+                if(cnt0&&m<M){
+                    F delta=frac(cnt0,p);
+                    alt=upper(w*y*tau/p+delta/2,one);
+                    x=upper(w*y*tau/p+delta,one);
+                    rest=upper(z*cnt0*cnt0/(4*p*tau),S);
+                    check(alt<=x&&rest<=S);
+                }
+                table[(m*k+i)*k+j]={upper(paid,S),int(min(U(one/2),x)),line,credit,int(min(U(one/2),alt)),rest};
+#else
                 table[(m*k+i)*k+j]={upper(paid,S),int(min(U(one/2),x)),line,credit};
+#endif
 #else
                 table[(m*k+i)*k+j]={upper(paid,S),int(min(U(one/2),x)),line};
 #endif
@@ -486,7 +509,11 @@ void run(const vector<Group>& groups,int hue){
 #else
 #ifdef TANGENT
 #ifdef SHIFTCRT
+#ifdef OLDSHIFT
+                auto [reward,h,line,credit,alt,rest]=f[fees.bins[j]];
+#else
                 auto [reward,h,line,credit]=f[fees.bins[j]];
+#endif
 #else
                 auto [reward,h,line]=f[fees.bins[j]];
 #endif
@@ -497,6 +524,9 @@ void run(const vector<Group>& groups,int hue){
                 U a=H1[pos],z=W[pos],d=a>z?a-z:0;
                 check(d<4096*S);
                 U r=g.lo<=31?ceilq(4*d,3):gain(d,cost,h);
+#ifdef OLDSHIFT
+                if(rest&&d>rest&&alt<h)r=min(r,gain(d,cost,alt)+rest);
+#endif
 #ifdef TANGENT
                 if(g.lo>97)r=max<int64_t>(int64_t(r),int64_t(2*d)-line);
 #endif

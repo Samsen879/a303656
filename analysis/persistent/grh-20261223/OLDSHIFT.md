@@ -74,3 +74,44 @@ python3 -I -B -S code/oldaction.py | cmp - code/receipts/oldaction.txt
 ~~~
 
 每轮未删价均与 PASTFIX 对应列整数相同。独立 Python 在 25 组各取首尾五颗，共 5500 个无序项与 parity 的组合，直接枚举 3585 次类型选择，核对 1750 个行与 $k$ 组合及 13272 次完整选择后的余项。另以有理数比较 (831) 的 14994 个直接值、2142 次 (832) 和 58212 个动作点，其中按各段最大值的两种上界比较，417 组严格以 $\eta=1/2$ 为优。
+
+## 4. 动作表比较（P-GRH-129 续）
+
+在本目录按 [OFFSET §4](OFFSET.md) 及上节重放后，执行
+
+~~~sh
+bash code/oldfee.sh 24 1 16 test
+python3 -I -B -S code/firsteight.py .work/combined_old_24_1_16_test.txt | cmp - code/receipts/oldtest.txt
+bash code/oldfee.sh 45 3 38
+cmp .work/combined_old_45_3_38.txt code/receipts/combined_old_45_3_38.txt
+python3 -I -B -S code/firsteight.py .work/combined_old_45_3_38.txt | cmp - code/receipts/pricecombined_old_45_3_38.txt
+~~~
+
+独立重算合成小表的 712 次转移，14592 个输出格、164178 次非均匀选择及 28774 次初始分配完全相同。10 的 $J=45,u=3,B=38$ 取 (833) 得
+$$
+               W_*\le .035799550597774 .                            \tag{834}
+$$
+和 (828) 的两个上整值差 .000377035812183。合成小表与粗表的 CPU 各 1.48097、108.561 秒。两份 pricecombined 文件内的 pay 行用**原有的** PAST 未扣价 $O_o$ 交叉检查，尚未计 (830) 的节省。该行 $W_*$ 列可直接用于 (831)，后续定价才改动旧集表。
+
+## 5. 原 (12) 的同一首轮核（P-GRH-116 续 · CONDITIONAL）
+
+> 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
+
+仅按 [ROUNDMASS §1](ROUNDMASS.md) 所列两族 $(Cd,C,C),([u,v],u,v),(Ad,A,1),(u_1\ell,u_1,\ell),([qd,u,v],u,v),(\ell d,\ell,1),(u,u,1)$ 及互换两根分母的域，另用第一族 $(1,1,1)$；零点使用位置和范围同该节。其余皆为有限整数核算及局部不等式。
+
+固定原假设、10、$2^{39}$ 前缀和该文 $R',R_M$ 两种余表。在 (808)、(809) 中，改到 [SIGNENERGY §6](SIGNENERGY.md) 的 $n=256,t=10$ 并用 [SIGNVAR §3](SIGNVAR.md) 的非零价，$k$ 按本篇 §3。前缀 (797) 先在同一个 Haar 有序项上估计每端（对二阶矩作 Cauchy），故可在 (653) 之后只用于全表，另一笔仍用 (654) 与全表上界取小。对旧集按 §1 计算 $O_f,O_r$，仍有 $0\le O_r\le O_f$。对缩小后的 $D_d$，用与 ROUNDMASS 完全相同的单调上界；(831) 只在 $q>31$ 用，不影响 (805) 或 (807) 中首轮保留的负项。$W_0=0$，(418) 无指标值仍为 0，首轮上 $h_d$ 作用于整个新动作表。(831) 保证给定 $r$ 的到期价和 $r$ 之间的递增差，故同样支持首轮的重排。所有新旧项始终为同一批目标、同一历史。
+
+以 $m=16$ 在 $T=0$ 比较上端。$R'$、$R_M$ 同列各用自己的删除，未相加。
+
+|$J$|$u$|$B$|动作|$R'$ 总价|$R_M$ 总价|
+|---:|---:|---:|:---|---:|---:|
+|45|3|38|(828)|.043204242105394|.043187573419614|
+|45|3|38|(834)|.042056383894017|.042039726362067|
+
+两行都未过门槛；(834) 的 $R_M$ 上整值较 (828) 下降 .001147847057547。重放如下。负的 $T$ 栏为未通过的标记，显示的是 $T=0$ 的检验。
+
+~~~sh
+bash code/rotmean.sh 2 45
+cmp .work/rotmean_2_45.csv code/receipts/rotmean_2_45.csv
+python3 -I -B -S code/price45.py 10 16 combined_shift_45_3_38 combined_old_45_3_38 | cmp - code/receipts/prices_coarse45.txt
+~~~

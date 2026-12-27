@@ -127,7 +127,7 @@ def tangent_slope(v,p):
         w=wt(p)
         return F(next(k for k in range(1001,2001) if 1000*w*(2000-k)**2<=145*k*k),1000)
     return F(2) if p<=97 else F(v if v else 1600 if p<401 else 1550 if p<1001 else 1500 if p<3001 else 1480 if p<9974 else 1460,1000)
-def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangent=None,couple=False,cloned=0,selected=0,rect=False,shift=False):
+def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangent=None,couple=False,cloned=0,selected=0,rect=False,shift=False,old=False):
     (j,u,start,tiny),groups,steps,meta,yref=parse(path) if expanded is None else expanded
     assert (j,u,tiny)==(24,1,1) and start in (101,401)
     tags=dict(x.split() for x in Path(path).read_text().splitlines()[1:5] if x.startswith(('pair ','priority ','cap ','extra ')))
@@ -299,13 +299,22 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
                         save=max(0,min(value(q,x),t*t-w*(1-t)**2)-cut)
                         shiftmean=max(F(0),F(count*T,summ)-p)
                         credit=int(S*F(T-summ,T)*shiftmean*save/L0)
-                return c,ceil(4096*w*tau*x/p),ceil(S*fee),line,credit
+                dist=w*tau*x/p
+                if old and m<M:
+                    from oldparam import take,sigma
+                    removed=take(p)
+                    alt=ceil(4096*(dist+F(removed,2*p)))
+                    rest=ceil(S*sigma(p)*removed**2/(4*p*tau))
+                    dist+=F(removed,p)
+                else:alt=rest=0
+                return c,ceil(4096*dist),ceil(S*fee),line,credit,alt,rest
             D=[]
             for m in range(M+1):
                 for a,d in product(y,y):
-                    c,x,h,line,credit=get(m,a,d)
+                    c,x,h,line,credit,alt,rest=get(m,a,d)
                     k=len(G);z=max(0,V[k]-W[k])
                     val=maximum(z,c,x,256 if shift else 512) if p>31 else -((-4*z)//3)
+                    if old and p>31 and rest:val=min(val,maximum(z,c,alt,256)+rest)
                     if tangent is not None and p>97:val=max(val,2*z+line)
                     G.append((-(-(h+val)*summ//T)))
                     if shift:D.append(-(-(h+val-credit)*scale//T))

@@ -172,6 +172,8 @@ $$
 
 [OFFSET §§1–4](OFFSET.md) 对相同的 (425) 用 128 个掩码、允许负扣款的截距和整组折减。10 类 $J=45,u=3,B=38$ 的 $W_*$ 降至 $.035422514785591$，这笔局部价格不需 GRH，单独不能推出 (12)。独立重算命令在该文 §4。
 
+[OLDSHIFT §§1–5](OLDSHIFT.md) 用 (829) 逐行删旧集有序项，对 (831) 计足动作加价。10 的 $J=45,u=3,B=38$ 即使暂置 $R_M=0$，按 (808) 所得总上界仍为 $.042039726362067$，同参数未删为 $.043187573419614$。这两行都不足以推出 (12)。
+
 ### 4.2 后续蕴涵的精确范围
 
 采用 Wave 3 b8c83cdd85da440eb3ee5064b83f94a16f4ab3fa 的 [W 模型](../../wave3/W/A303656-Wave3.tex)。在 $\widehat{\mathbb Z}$ 上取独立 Haar 变量 $\alpha,\beta,U_0,V_0$，令 $T_b(\gamma)$ 在 $p\ne b$ 的 $p^k$ 坐标为 $b^{\gamma\bmod\operatorname{ord}_{p^k} b}$，在 $b$ 坐标为 0。令 $\rho$ 为 $T_3(\alpha)+T_5(\beta)+U_0^2+V_0^2$ 的分布，$f_m(a)=\pi m\rho(a+m\widehat{\mathbb Z}),\ f_\infty=\pi\,d\rho/dH$，$H$ 为 Haar 概率。所有素数共用这两个指数。

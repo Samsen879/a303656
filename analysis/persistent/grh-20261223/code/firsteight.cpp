@@ -167,6 +167,8 @@ int main(int argc,char**argv){
     cout<<"rect"<<CLONEGAP<<" ";
 #elif defined(CLONEGAP)
     cout<<"clone"<<CLONEGAP<<" ";
+#elif defined(OLDSHIFT)
+    cout<<"combined_old ";
 #elif defined(SHIFTCRT)
     cout<<"combined_shift ";
 #elif defined(COMBINED)

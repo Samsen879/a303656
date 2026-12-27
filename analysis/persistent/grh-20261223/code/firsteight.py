@@ -96,7 +96,8 @@ def check(path):
     if rect:clone=int(t[0].split()[0][4:])
     selected=0
     subset=None
-    shift=t[0].startswith('combined_shift ')
+    old=t[0].startswith('combined_old ')
+    shift=old or t[0].startswith('combined_shift ')
     grid=j*u+1-(101**u).bit_length() if shift else j*u
     combined=t[0].startswith('combined ') or clone>0 or shift
     bonus=t[0].startswith('bonus ') or combined
@@ -258,7 +259,7 @@ def check(path):
     if tiny:
         assert (j,u,b)==(24,1,16)
         for (h,m,i,z),v in boundary.items():assert steps[h,29,29,m,i,z]==v
-        tables,nact=test(path,info,fr,fx,bonus=bonus,tangent=tangent,couple=couple,cloned=clone,selected=selected,rect=rect,shift=shift)
+        tables,nact=test(path,info,fr,fx,bonus=bonus,tangent=tangent,couple=couple,cloned=clone,selected=selected,rect=rect,shift=shift,old=old)
         assert nact==changes
         assert replay(tables,b,beta,couple=couple,grid=grid)==(value[0],eq,actions,used,visits,cov)
         print('eight direct PASS')

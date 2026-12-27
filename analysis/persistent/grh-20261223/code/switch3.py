@@ -49,6 +49,10 @@ def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=No
     assert min(m[1:])>=1
     assert all(w.sigma(t[0]+1)==w.sigma(t[1])>=0 for t in price)
     def old(T,k):return sum(w.sigma(t[1])*F(t[k],V) for t in T)
+    if tag.startswith('combined_old_'):
+        from oldparam import replace
+        assert c==2
+        fixed,price=replace(fixed,price)
     Oo=old(orig,6+c);Of=old(fixed,6+c);Or=old(price,6) if c==2 else Of
     assert Or<=Of<=Oo
     p0,p1=native()
