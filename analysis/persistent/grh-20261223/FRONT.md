@@ -259,3 +259,9 @@ python3 -I -B -S code/shard.py code/receipts/shards low 512 1024 11 8 | cmp - co
 ~~~sh
 python3 -I -B -S code/shard.py code/receipts/shards low 512 1024 12 8 | cmp - code/receipts/low512_1024_12_13.csv
 ~~~
+
+第 13 片用 $(\mathrm{low},512,1024,13,8)$ 八部分。162262334 颗，279 轮，3974445294 次约数访问，特殊项计数 5945。墙钟和 2513.245 秒，CPU 1595.645 秒，峰值 902272 KiB。
+
+~~~sh
+python3 -I -B -S code/shard.py code/receipts/shards low 512 1024 13 8 | cmp - code/receipts/low512_1024_13_14.csv
+~~~
