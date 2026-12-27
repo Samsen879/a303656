@@ -84,7 +84,7 @@ $$
 python3 -I -B -S analysis/wave4/tools/test_fibrekit.py
 ~~~
 
-其余命令均从本报告目录运行。完整生成、散列、依赖和核验顺序见 [GRH §§5–10](GRH.md)、[BRIDGE §§1–9](BRIDGE.md)、[BLEND §3](BLEND.md)、[COMPLETE](COMPLETE.md)、[CORRIDOR](CORRIDOR.md) 和 [HISTORY §4.3](HISTORY.md)。只读命中行不能验证未遗漏。使用已有收据的部分复核如下。
+其余命令均从本报告目录运行。完整生成、散列、依赖和核验顺序见 [GRH §§5–11](GRH.md)、[BRIDGE §§1–9](BRIDGE.md)、[BLEND §3](BLEND.md)、[COMPLETE](COMPLETE.md)、[CORRIDOR](CORRIDOR.md) 和 [HISTORY §4.3](HISTORY.md)。只读命中行不能验证未遗漏。使用已有收据的部分复核如下。
 
 ~~~sh
 python3 -I -B -S code/split.py
@@ -109,6 +109,7 @@ python3 -I -B -S code/gram.py 256 35 8
 python3 -I -B -S code/orient.py report 256 10
 python3 -I -B -S code/blend.py 10
 python3 -I -B -S code/measured.py report code/receipts/measured_222712_40000_16_*.csv
+python3 -I -B -S code/polar.py report code/receipts/polar_334860_60000_16_*_3_4096.csv
 ~~~
 
 |项目|结果|状态|
@@ -121,7 +122,7 @@ python3 -I -B -S code/measured.py report code/receipts/measured_222712_40000_16_
 |同一前缀的 (12) 费用|方向分组到 $q\le2000$，四组最大平方价 $\le.002264550683226450$|[P-GRH-100 §3](BLEND.md) 的前缀实算|
 |当前命中与转移的共同排序|1392 个固定数量组合，144 个面板与停止轮组合，均通过|[P-GRH-88](HITFLOW.md) 的局部核验|
 
-**HEURISTIC。** Phase 0.5 的 W5 估计 .01279062，交叉约 .00566。更新后的 429600000 次抽取给 $2^{38}$ 以后原价含交叉约 .00866–.00874（$q\le10^8$）。三列对新算增量的相对差约 $-.2271\%,-.2126\%,+1.5740\%$。按最大实际端点落窗，第 31–37 窗总增量下降，但 $q\ge1009$ 的两个大组均上升。另 82560000 次抽取在 $D<2^{300},C\le4095,q\le10^8$ 用真阶给出投影范数约 .0698；$\|A-.996B\|$ 约 .00868。在 $C>511$ 只命中 43 次。不同核、正部和参考的数值不能相互代替。未见足以转 D 档的外推证据，也没有对稀有大 $C$ 集中的可靠排除。
+**HEURISTIC。** Phase 0.5 的 W5 估计 .01279062，交叉约 .00566。更新后的 429600000 次抽取给 $2^{38}$ 以后原价含交叉约 .00866–.00874（$q\le10^8$）。三列对新算增量的相对差约 $-.2271\%,-.2126\%,+1.5740\%$。按最大实际端点落窗，第 31–37 窗总增量下降，但 $q\ge1009$ 的两个大组均上升。另 82560000 次抽取在 $D<2^{300},C\le4095,q\le10^8$ 用真阶给出投影范数约 .0698；$\|A-.996B\|$ 约 .00868。在 $C>511$ 只命中 43 次。[GRH §11](GRH.md) 另用 123840000 次抽取直接测 $p>2^{39}$、同样截断的 (326)。投影范数约 .06655，保留方向后最坏 parity 10 在两种提升处理下约 .01172 和 .01251，此次 $C>511$ 只命中 30 次。不同核、正部和参考的数值不能相互代替。未见足以转 D 档的外推证据，也没有对稀有大 $C$ 集中的可靠排除。
 
 ## 6. 走不通的路线及原因
 

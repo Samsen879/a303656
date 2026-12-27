@@ -1873,3 +1873,21 @@ Inputs still missing for the target: 必须对真实底数排除 (338) 型聚集
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 停止仅由 (355) 推导统一上界的路线，回到直接控制真素数及未付方向。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-105
+Lane / sub-task / target: A / (326) 真方向抽样 / N-COND
+Headline (one sentence): 同批真阶试验中，全投影范数约 .06655，按 (326) 保留方向的上侧处理最坏约 .01251。
+Claim type: HEURISTIC
+Polarity: POSITIVE (toward (N))
+Exact statement(s): GRH §11 表是截断抽样结果。最坏为 10，$C\le4095$ 时 $\mathcal T_{10}$ 的两种提升处理得到 .01172313 和 .01250630，后者批间 SE 约 .00006100。
+Hypotheses / conditions (verbatim): $p>2^{39},\ 300001<D<2^{300},\ q\le10^8,\ C\le C_0\in\{1,7,127,4095\}$。不作解析删除，取 (334)，按 §11.1 取局部方向至 4096。依 §11.2 给定种子及浮点程序。无需 GRH 假设。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit，P-GRH-01、87、98、100。
+Proof location (section numbers of this report): GRH.md §§11.1–11.3 给出估计量和样本，没有将抽样当作证明。
+Most fragile step: 单端自项只乘一次抽样长度。大 C 稀有命中及未决提升使样本对集中现象不敏感。
+Numerical checks done (what, code location, result): code/polar.cpp 和 code/polar.py，123840000 次抽取、6116042 次命中，另核 2561 个候选及 24114 次方向比较，见 code/receipts/polar.txt。
+What this does NOT show: 不是有保证的截断上界。$C>511$ 仅 30 次命中，无无限尾证明。
+Inputs still missing for the target: (336) 的真素数控制。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用真筛出的阶独立支付更多桥段，同时保留方向。
+=== END CARD ===
