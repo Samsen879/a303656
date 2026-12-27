@@ -8,6 +8,10 @@
 #include <numeric>
 #include <stdexcept>
 #include <vector>
+#ifdef BYSLICE
+#include "nonzeroparts.hpp"
+__uint128_t bands[31];
+#endif
 using namespace std;
 using U=uint64_t;
 using B=__uint128_t;
@@ -160,6 +164,9 @@ int main(int argc,char **argv){
             U v=x.g[x.r*N+1%x.r];
             check(v<(U(1)<<61));
             check(!__builtin_add_overflow(sum,B(v)*v,&sum));
+#ifdef BYSLICE
+            bands[part(l)]+=B(v)*v;
+#endif
         }
         if(toy){
             for(int i=0;i<=N;i++)for(int j=0;j<x.r;j++)
@@ -169,5 +176,8 @@ int main(int argc,char **argv){
     U bound=0;
     for(int j=0;j<x.r;j++)if(gcd(j,x.r)==1)bound=max(bound,x.a[j]);
     cout<<"total,"<<ct<<','<<wide(sum)<<','<<bound<<endl;
+#ifdef BYSLICE
+    for(int i=0;i<=30;i++) cout<<"slice,"<<i<<','<<cutpoints[i]<<','<<wide(bands[i])<<'\n';
+#endif
     cerr<<"total cpu "<<double(clock())/CLOCKS_PER_SEC<<endl;
 }

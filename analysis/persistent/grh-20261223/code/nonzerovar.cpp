@@ -66,7 +66,12 @@ template<class Num>struct Fees{
         else return ce(s,U1)+other;
     }
 };
+#ifdef BYSLICE
+#include "nonzeroparts.hpp"
+array<Z,31> total;
+#else
 array<Z,11> total;
+#endif
 struct Small{
     V w,z;
     array<V,4> x;
@@ -150,7 +155,11 @@ struct Small{
             }
         }
         Z fee=up(wide(value)*S,Z(l)*l*unit*unit);
+#ifdef BYSLICE
+        total[part(l)]+=fee;
+#else
         total[(l>97)+(l>997)]+=fee;
+#endif
         if(testonly)cout<<"cost,"<<l<<','<<fee<<'\n';
     }
     void build(){
@@ -169,7 +178,7 @@ struct Group{
     vector<Fees<Z>> price;
     array<Z,4> m;
     Group(int g,int b,Z s,Z z,Z w):g(g),b(b),s(s),y(up(s+z,2)),iq(z),w(w){
-        check(g>=1&&g<=10&&b>0&&s>=z&&z>0&&s+z<S&&w>0);
+        check(g>=1&&size_t(g)<total.size()&&b>0&&s>=z&&z>0&&s+z<S&&w>0);
         m={S,rt(S*z),rt(S*z),rt(S*S*S*z,4)};
         for(int i=0;i<=N;i++)price.emplace_back(i,z,S);
     }
