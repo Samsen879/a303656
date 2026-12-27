@@ -213,3 +213,7 @@ public import A303656lean.NormPairs
 public import A303656lean.CorrDiagonal
 public import A303656lean.ShiftTies
 public import A303656lean.TieExample
+public import A303656lean.ShiftCongruence
+public import A303656lean.DivisorHorizon
+public import A303656lean.CorrTail
+public import A303656lean.DivisorExample

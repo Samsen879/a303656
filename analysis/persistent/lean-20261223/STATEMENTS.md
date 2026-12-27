@@ -22641,6 +22641,647 @@ AC.Corr.tieMass_limit : Filter.Tendsto AC.Corr.tieMass Filter.atTop (nhds 0)
 
 实例见 `AC.Small.tie28`、`AC.Small.twins5`。
 
+## F8 · `AC.Corr.period_of_pow_eq`
+
+[`A303656lean/ShiftCongruence.lean` L62](A303656lean/ShiftCongruence.lean#L62)
+
+```lean
+theorem period_of_pow_eq {d x y : ℕ} (hd : 0 < d) (h : 5^x ≡ 5^y [MOD d]) :
+    x ≡ y [MOD axis d 5]
+```
+
+```text
+@AC.Corr.period_of_pow_eq : ∀ {d x y : ℕ}, 0 < d → 5 ^ x ≡ 5 ^ y [MOD d] → x ≡ y [MOD AC.Local.axis d 5]
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L25–26](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L25-L26)
+
+~~~~text
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+~~~~
+
+[原文 PDF 第 12 页 L61–71（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 和 [原文 PDF 第 13 页 L4–10（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。矩形内对有序对平均。对碰撞等式两边同乘 5^D，再用 period_iff 和加法消去。每个纤维按 j ÷ axis D 5 注入一段整数，保留 t=0 和所有含 5 的模数。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 12 页 L61–71 原文摘录</summary>
+
+~~~~text
+61 | 3.2   Finite‑box collision congruence 与正确 limit order
+62 |
+63 | Lemma T3. [PROVED]
+64 | 在任意 L3 × L5 rectangle 的 ordered pair product 上，令
+65 |                                                                ′        ′
+66 |                                        t = 3 c + 5 d − 3c − 5d .
+67 |
+68 | 对任意 D ≥ 1，
+69 |                                                            1            1
+70 |                                   P(D | t) ≤                        +      .                              (4)
+71 |                                                      ordD0 (5)          L5
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 13 页 L4–10 原文摘录</summary>
+
+~~~~text
+ 4 | 固定 c, c′ , d′ 后，只需解
+ 5 |                                         ′         ′
+ 6 |                               5d ≡ 3c + 5d − 3c                (mod D0 ).
+ 7 |
+ 8 | 若右边不是 unit，则无解；否则在一个 order period 中至多一次。长度 L5 的 interval 因而至
+ 9 | 多有 L5 / ordD0 (5) + 1 个解。丢弃原来的 5‑part 条件只扩大上界。该 inequality 包含 t = 0，因
+10 | 此也可用于 off‑diagonal upper bound。
+~~~~
+
+</details>
+
+实例见 `AC.Small.row120`。
+
+## F8 · `AC.Corr.row_card`
+
+[`A303656lean/ShiftCongruence.lean` L73](A303656lean/ShiftCongruence.lean#L73)
+
+```lean
+theorem row_card {d : ℕ} (hd : 0 < d) (i : Index) (c k : ℕ) :
+    ((range k).filter fun j => d ∣ gap (i,c,j)).card ≤ k / axis d 5 + 1
+```
+
+```text
+@AC.Corr.row_card : ∀ {d : ℕ},
+  0 < d →
+    ∀ (i : AC.Corr.Index) (c k : ℕ), {j ∈ Finset.range k | d ∣ AC.Corr.gap (i, c, j)}.card ≤ k / AC.Local.axis d 5 + 1
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L25–26](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L25-L26)
+
+~~~~text
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+~~~~
+
+[原文 PDF 第 12 页 L61–71（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 和 [原文 PDF 第 13 页 L4–10（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。矩形内对有序对平均。对碰撞等式两边同乘 5^D，再用 period_iff 和加法消去。每个纤维按 j ÷ axis D 5 注入一段整数，保留 t=0 和所有含 5 的模数。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 12 页 L61–71 原文摘录</summary>
+
+~~~~text
+61 | 3.2   Finite‑box collision congruence 与正确 limit order
+62 |
+63 | Lemma T3. [PROVED]
+64 | 在任意 L3 × L5 rectangle 的 ordered pair product 上，令
+65 |                                                                ′        ′
+66 |                                        t = 3 c + 5 d − 3c − 5d .
+67 |
+68 | 对任意 D ≥ 1，
+69 |                                                            1            1
+70 |                                   P(D | t) ≤                        +      .                              (4)
+71 |                                                      ordD0 (5)          L5
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 13 页 L4–10 原文摘录</summary>
+
+~~~~text
+ 4 | 固定 c, c′ , d′ 后，只需解
+ 5 |                                         ′         ′
+ 6 |                               5d ≡ 3c + 5d − 3c                (mod D0 ).
+ 7 |
+ 8 | 若右边不是 unit，则无解；否则在一个 order period 中至多一次。长度 L5 的 interval 因而至
+ 9 | 多有 L5 / ordD0 (5) + 1 个解。丢弃原来的 5‑part 条件只扩大上界。该 inequality 包含 t = 0，因
+10 | 此也可用于 off‑diagonal upper bound。
+~~~~
+
+</details>
+
+实例见 `AC.Small.row120`。
+
+## F8 · `AC.Corr.congruence_mean`
+
+[`A303656lean/ShiftCongruence.lean` L91](A303656lean/ShiftCongruence.lean#L91)
+
+```lean
+theorem congruence_mean {X d : ℕ} (hw : 0 < width 5 X) (hd : 0 < d) :
+    mean (pairBox X) (fun z => bit (d ∣ gap z)) ≤
+      1 / (axis d 5:ℝ) + 1 / width 5 X
+```
+
+```text
+@AC.Corr.congruence_mean : ∀ {X d : ℕ},
+  0 < AC.Window.width 5 X →
+    0 < d →
+      (AC.Window.mean (AC.Corr.pairBox X) fun z => AC.bit (d ∣ AC.Corr.gap z)) ≤
+        1 / ↑(AC.Local.axis d 5) + 1 / ↑(AC.Window.width 5 X)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L25–26](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L25-L26)
+
+~~~~text
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+~~~~
+
+[原文 PDF 第 12 页 L61–71（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 和 [原文 PDF 第 13 页 L4–10（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。矩形内对有序对平均。对碰撞等式两边同乘 5^D，再用 period_iff 和加法消去。每个纤维按 j ÷ axis D 5 注入一段整数，保留 t=0 和所有含 5 的模数。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 12 页 L61–71 原文摘录</summary>
+
+~~~~text
+61 | 3.2   Finite‑box collision congruence 与正确 limit order
+62 |
+63 | Lemma T3. [PROVED]
+64 | 在任意 L3 × L5 rectangle 的 ordered pair product 上，令
+65 |                                                                ′        ′
+66 |                                        t = 3 c + 5 d − 3c − 5d .
+67 |
+68 | 对任意 D ≥ 1，
+69 |                                                            1            1
+70 |                                   P(D | t) ≤                        +      .                              (4)
+71 |                                                      ordD0 (5)          L5
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 13 页 L4–10 原文摘录</summary>
+
+~~~~text
+ 4 | 固定 c, c′ , d′ 后，只需解
+ 5 |                                         ′         ′
+ 6 |                               5d ≡ 3c + 5d − 3c                (mod D0 ).
+ 7 |
+ 8 | 若右边不是 unit，则无解；否则在一个 order period 中至多一次。长度 L5 的 interval 因而至
+ 9 | 多有 L5 / ordD0 (5) + 1 个解。丢弃原来的 5‑part 条件只扩大上界。该 inequality 包含 t = 0，因
+10 | 此也可用于 off‑diagonal upper bound。
+~~~~
+
+</details>
+
+实例见 `AC.Small.row120`。
+
+## F8 · `AC.Corr.prime_budget`
+
+[`A303656lean/DivisorHorizon.lean` L19](A303656lean/DivisorHorizon.lean#L19)
+
+```lean
+theorem prime_budget {X m : ℕ} (hw : 0 < width 5 X) (hm : m ≤ 2*X) :
+    primeWeight m ≤ budget (width 5 X)
+```
+
+```text
+@AC.Corr.prime_budget : ∀ {X m : ℕ},
+  0 < AC.Window.width 5 X → m ≤ 2 * X → AC.Romanoff.primeWeight m ≤ AC.Corr.budget (AC.Window.width 5 X)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L25–26](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L25-L26)
+
+~~~~text
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+~~~~
+
+[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 以及 [原文 PDF 第 13 页 L29–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。形式化复用已有的对数矩上界，令 k=L₅。对 m≤2X 有 Σ_{p|m}(log p)/p ≤ b=2 log k+4 log 5，前半用 prime_log，后半用 log m/k。对 D>exp(√k)，用 log D≥√k 和 log_weight 得右端 2(10+8b)b/√k→0。m=0 的正除数表按 Mathlib 约定为空。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 12 页 L4–31 原文摘录</summary>
+
+~~~~text
+ 4 | 所用的 elementary bound σ−1 (N )
+ 5 |  log log(3N ) 可如下证明。取 z = max(3, log N )；p > z
+ 6 | 的 prime factors 对 Euler product 的 logarithm 贡献至多
+ 7 |                                        X1            2 log N
+ 8 |                                   2              ≤           = O(1).
+ 9 |                                              p       z log z
+10 |                                        p|N
+11 |                                        p>z
+12 |                                       P
+13 | 对 p ≤ z，Chebyshev 的 θ(t)
+14 |  t 蕴含 p≤z (log p)/p
+15 |  log z。取 u = 1 + 1/ log z，比较
+16 | Q           −1 −1 与 ζ(u)：logarithm 的 difference 为
+17 |   p≤z (1 − p )
+18 |                                                           
+19 |                                              X log p
+20 |                          O(u − 1)                          + O(1) = O(1).
+21 |                                                      p
+22 |                                              p≤z
+23 |
+24 |
+25 | 而 ζ(u) ≤ 1 + (u − 1)−1
+26 |  log z。所用 Chebyshev bound 也可直接得到：(n, 2n] 内的 prime
+27 |                  \x01
+28 | product 整除 2n   n ≤ 2 ，故 θ(2n) − θ(n) ≤ 2n log 2；在 powers of 2 上求和并向上取整给出
+29 |                      2n
+30 |
+31 | θ(y) ≤ 4(log 2)y。这里不需 prime number theorem。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 13 页 L29–45 原文摘录</summary>
+
+~~~~text
+29 | 对 D > X δ ，明确使用 t 6= 0 和 |t| ≤ X/2，得到
+30 |                                X 1
+31 |                                    ≤ X −δ τ (|t|)
+32 | δ X −δ/2 .
+33 |                                  D
+34 |                                D||t|
+35 |                               D>X δ
+36 |
+37 | 其中 divisor bound 取 exponent δ/2，其常数允许依赖固定 δ。于是
+38 |                                    1 XX 1
+39 |                        lim sup      2     ≤ T5 (Y ) + δ log 5.
+40 |                           X       NX    D
+41 |                                             t̸=0 D||t|
+42 |                                                  D>Y
+43 |
+44 | 合法顺序严格是：固定 Y, δ，令 X → ∞；再令 δ ↓ 0；最后令 Y → ∞。没有令 δ 随 X 变化，也
+45 | 没有假设 divisor‑bound constants 对 δ 一致。                    □
+~~~~
+
+</details>
+
+实例见 `AC.Small.split30`。
+
+## F8 · `AC.Corr.large_divisors`
+
+[`A303656lean/DivisorHorizon.lean` L51](A303656lean/DivisorHorizon.lean#L51)
+
+```lean
+theorem large_divisors {X m : ℕ} (hw : 0 < width 5 X) (hm : m ≤ 2*X)
+    (s : Finset ℕ) (hs : s ⊆ m.divisors) (hd : ∀ d ∈ s, exp (√(width 5 X)) < d) :
+    (∑ d ∈ s, 1 / (d:ℝ)) ≤ largeErr (width 5 X)
+```
+
+```text
+@AC.Corr.large_divisors : ∀ {X m : ℕ},
+  0 < AC.Window.width 5 X →
+    m ≤ 2 * X →
+      ∀ s ⊆ m.divisors,
+        (∀ d ∈ s, Real.exp √↑(AC.Window.width 5 X) < ↑d) → ∑ d ∈ s, 1 / ↑d ≤ AC.Corr.largeErr (AC.Window.width 5 X)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L25–26](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L25-L26)
+
+~~~~text
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+~~~~
+
+[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 以及 [原文 PDF 第 13 页 L29–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。形式化复用已有的对数矩上界，令 k=L₅。对 m≤2X 有 Σ_{p|m}(log p)/p ≤ b=2 log k+4 log 5，前半用 prime_log，后半用 log m/k。对 D>exp(√k)，用 log D≥√k 和 log_weight 得右端 2(10+8b)b/√k→0。m=0 的正除数表按 Mathlib 约定为空。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 12 页 L4–31 原文摘录</summary>
+
+~~~~text
+ 4 | 所用的 elementary bound σ−1 (N )
+ 5 |  log log(3N ) 可如下证明。取 z = max(3, log N )；p > z
+ 6 | 的 prime factors 对 Euler product 的 logarithm 贡献至多
+ 7 |                                        X1            2 log N
+ 8 |                                   2              ≤           = O(1).
+ 9 |                                              p       z log z
+10 |                                        p|N
+11 |                                        p>z
+12 |                                       P
+13 | 对 p ≤ z，Chebyshev 的 θ(t)
+14 |  t 蕴含 p≤z (log p)/p
+15 |  log z。取 u = 1 + 1/ log z，比较
+16 | Q           −1 −1 与 ζ(u)：logarithm 的 difference 为
+17 |   p≤z (1 − p )
+18 |                                                           
+19 |                                              X log p
+20 |                          O(u − 1)                          + O(1) = O(1).
+21 |                                                      p
+22 |                                              p≤z
+23 |
+24 |
+25 | 而 ζ(u) ≤ 1 + (u − 1)−1
+26 |  log z。所用 Chebyshev bound 也可直接得到：(n, 2n] 内的 prime
+27 |                  \x01
+28 | product 整除 2n   n ≤ 2 ，故 θ(2n) − θ(n) ≤ 2n log 2；在 powers of 2 上求和并向上取整给出
+29 |                      2n
+30 |
+31 | θ(y) ≤ 4(log 2)y。这里不需 prime number theorem。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 13 页 L29–45 原文摘录</summary>
+
+~~~~text
+29 | 对 D > X δ ，明确使用 t 6= 0 和 |t| ≤ X/2，得到
+30 |                                X 1
+31 |                                    ≤ X −δ τ (|t|)
+32 | δ X −δ/2 .
+33 |                                  D
+34 |                                D||t|
+35 |                               D>X δ
+36 |
+37 | 其中 divisor bound 取 exponent δ/2，其常数允许依赖固定 δ。于是
+38 |                                    1 XX 1
+39 |                        lim sup      2     ≤ T5 (Y ) + δ log 5.
+40 |                           X       NX    D
+41 |                                             t̸=0 D||t|
+42 |                                                  D>Y
+43 |
+44 | 合法顺序严格是：固定 Y, δ，令 X → ∞；再令 δ ↓ 0；最后令 Y → ∞。没有令 δ 随 X 变化，也
+45 | 没有假设 divisor‑bound constants 对 δ 一致。                    □
+~~~~
+
+</details>
+
+实例见 `AC.Small.split30`。
+
+## F8 · `AC.Corr.largeErr_limit`
+
+[`A303656lean/DivisorHorizon.lean` L73](A303656lean/DivisorHorizon.lean#L73)
+
+```lean
+theorem largeErr_limit : Tendsto largeErr atTop (𝓝 0)
+```
+
+```text
+AC.Corr.largeErr_limit : Filter.Tendsto AC.Corr.largeErr Filter.atTop (nhds 0)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L25–26](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L25-L26)
+
+~~~~text
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+~~~~
+
+[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 以及 [原文 PDF 第 13 页 L29–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。形式化复用已有的对数矩上界，令 k=L₅。对 m≤2X 有 Σ_{p|m}(log p)/p ≤ b=2 log k+4 log 5，前半用 prime_log，后半用 log m/k。对 D>exp(√k)，用 log D≥√k 和 log_weight 得右端 2(10+8b)b/√k→0。m=0 的正除数表按 Mathlib 约定为空。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 12 页 L4–31 原文摘录</summary>
+
+~~~~text
+ 4 | 所用的 elementary bound σ−1 (N )
+ 5 |  log log(3N ) 可如下证明。取 z = max(3, log N )；p > z
+ 6 | 的 prime factors 对 Euler product 的 logarithm 贡献至多
+ 7 |                                        X1            2 log N
+ 8 |                                   2              ≤           = O(1).
+ 9 |                                              p       z log z
+10 |                                        p|N
+11 |                                        p>z
+12 |                                       P
+13 | 对 p ≤ z，Chebyshev 的 θ(t)
+14 |  t 蕴含 p≤z (log p)/p
+15 |  log z。取 u = 1 + 1/ log z，比较
+16 | Q           −1 −1 与 ζ(u)：logarithm 的 difference 为
+17 |   p≤z (1 − p )
+18 |                                                           
+19 |                                              X log p
+20 |                          O(u − 1)                          + O(1) = O(1).
+21 |                                                      p
+22 |                                              p≤z
+23 |
+24 |
+25 | 而 ζ(u) ≤ 1 + (u − 1)−1
+26 |  log z。所用 Chebyshev bound 也可直接得到：(n, 2n] 内的 prime
+27 |                  \x01
+28 | product 整除 2n   n ≤ 2 ，故 θ(2n) − θ(n) ≤ 2n log 2；在 powers of 2 上求和并向上取整给出
+29 |                      2n
+30 |
+31 | θ(y) ≤ 4(log 2)y。这里不需 prime number theorem。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 13 页 L29–45 原文摘录</summary>
+
+~~~~text
+29 | 对 D > X δ ，明确使用 t 6= 0 和 |t| ≤ X/2，得到
+30 |                                X 1
+31 |                                    ≤ X −δ τ (|t|)
+32 | δ X −δ/2 .
+33 |                                  D
+34 |                                D||t|
+35 |                               D>X δ
+36 |
+37 | 其中 divisor bound 取 exponent δ/2，其常数允许依赖固定 δ。于是
+38 |                                    1 XX 1
+39 |                        lim sup      2     ≤ T5 (Y ) + δ log 5.
+40 |                           X       NX    D
+41 |                                             t̸=0 D||t|
+42 |                                                  D>Y
+43 |
+44 | 合法顺序严格是：固定 Y, δ，令 X → ∞；再令 δ ↓ 0；最后令 Y → ∞。没有令 δ 随 X 变化，也
+45 | 没有假设 divisor‑bound constants 对 δ 一致。                    □
+~~~~
+
+</details>
+
+实例见 `AC.Small.split30`。
+
+## F8 · `AC.Corr.middle_bound`
+
+[`A303656lean/CorrTail.lean` L56](A303656lean/CorrTail.lean#L56)
+
+```lean
+theorem middle_bound {X : ℕ} (hw : 0 < width 5 X) (Y : ℕ) :
+    mean (pairBox X) (fun z => ∑ d ∈ middle Y (width 5 X), 1/(d:ℝ) * bit (d ∣ gap z)) ≤
+    leftover Y + (1 + √(width 5 X)) / width 5 X
+```
+
+```text
+@AC.Corr.middle_bound : ∀ {X : ℕ},
+  0 < AC.Window.width 5 X →
+    ∀ (Y : ℕ),
+      (AC.Window.mean (AC.Corr.pairBox X) fun z =>
+          ∑ d ∈ AC.Corr.middle Y (AC.Window.width 5 X), 1 / ↑d * AC.bit (d ∣ AC.Corr.gap z)) ≤
+        AC.Corr.leftover Y + (1 + √↑(AC.Window.width 5 X)) / ↑(AC.Window.width 5 X)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L25–26](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L25-L26)
+
+~~~~text
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+~~~~
+
+[原文 PDF 第 13 页 L12–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。仅需正奇除数，按正文排除零差，其 tailMass 取零。截断点 exp(√k) 以下的余项为 (1+√k)/k，不用依赖 δ 的除数估计。固定 Y 后先令 X 增大，所得上界只剩 ∑_{d>Y} term5 d，再用已有 summable5。结论给出按此顺序选 Y 与 X 的 ε 形式。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 13 页 L12–45 原文摘录</summary>
+
+~~~~text
+12 | Lemma T4：uniform integrability. [PROVED]
+13 | 对标准 rectangle BX ，有
+14 |                                                     1 XX 1
+15 |                               lim lim sup            2     = 0.                                   (5)
+16 |                            Y →∞        X→∞         NX    D
+17 |                                                            t̸=0 D||t|
+18 |                                                                 D>Y
+19 |
+20 | 外层 sum 始终计数 ordered exponent pairs。
+21 | Proof. 先固定 Y ≥ 1、0 < δ < 1。对 Y < D ≤ X δ ，由(4)，相应平均至多
+22 |
+23 |                                   1 X 1              1 + δ log X
+24 |                       T5 (Y ) +          ≤ T5 (Y ) +             .
+25 |                                   L5 δ
+26 |                                        D                 L5
+27 |                                        D≤X
+28 |
+29 | 对 D > X δ ，明确使用 t 6= 0 和 |t| ≤ X/2，得到
+30 |                                X 1
+31 |                                    ≤ X −δ τ (|t|)
+32 | δ X −δ/2 .
+33 |                                  D
+34 |                                D||t|
+35 |                               D>X δ
+36 |
+37 | 其中 divisor bound 取 exponent δ/2，其常数允许依赖固定 δ。于是
+38 |                                    1 XX 1
+39 |                        lim sup      2     ≤ T5 (Y ) + δ log 5.
+40 |                           X       NX    D
+41 |                                             t̸=0 D||t|
+42 |                                                  D>Y
+43 |
+44 | 合法顺序严格是：固定 Y, δ，令 X → ∞；再令 δ ↓ 0；最后令 Y → ∞。没有令 δ 随 X 变化，也
+45 | 没有假设 divisor‑bound constants 对 δ 一致。                    □
+~~~~
+
+</details>
+
+实例见 `AC.Small.split30`、`AC.Small.row120`。
+
+## F8 · `AC.Corr.tail_bound`
+
+[`A303656lean/CorrTail.lean` L80](A303656lean/CorrTail.lean#L80)
+
+```lean
+theorem tail_bound {X : ℕ} (hw : 0 < width 5 X) (Y : ℕ) :
+    mean (pairBox X) (fun z => tailMass Y (gap z)) ≤
+      leftover Y + (1 + √(width 5 X)) / width 5 X + largeErr (width 5 X)
+```
+
+```text
+@AC.Corr.tail_bound : ∀ {X : ℕ},
+  0 < AC.Window.width 5 X →
+    ∀ (Y : ℕ),
+      (AC.Window.mean (AC.Corr.pairBox X) fun z => AC.Corr.tailMass Y (AC.Corr.gap z)) ≤
+        AC.Corr.leftover Y + (1 + √↑(AC.Window.width 5 X)) / ↑(AC.Window.width 5 X) +
+          AC.Corr.largeErr (AC.Window.width 5 X)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L25–26](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L25-L26)
+
+~~~~text
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+~~~~
+
+[原文 PDF 第 13 页 L12–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。仅需正奇除数，按正文排除零差，其 tailMass 取零。截断点 exp(√k) 以下的余项为 (1+√k)/k，不用依赖 δ 的除数估计。固定 Y 后先令 X 增大，所得上界只剩 ∑_{d>Y} term5 d，再用已有 summable5。结论给出按此顺序选 Y 与 X 的 ε 形式。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 13 页 L12–45 原文摘录</summary>
+
+~~~~text
+12 | Lemma T4：uniform integrability. [PROVED]
+13 | 对标准 rectangle BX ，有
+14 |                                                     1 XX 1
+15 |                               lim lim sup            2     = 0.                                   (5)
+16 |                            Y →∞        X→∞         NX    D
+17 |                                                            t̸=0 D||t|
+18 |                                                                 D>Y
+19 |
+20 | 外层 sum 始终计数 ordered exponent pairs。
+21 | Proof. 先固定 Y ≥ 1、0 < δ < 1。对 Y < D ≤ X δ ，由(4)，相应平均至多
+22 |
+23 |                                   1 X 1              1 + δ log X
+24 |                       T5 (Y ) +          ≤ T5 (Y ) +             .
+25 |                                   L5 δ
+26 |                                        D                 L5
+27 |                                        D≤X
+28 |
+29 | 对 D > X δ ，明确使用 t 6= 0 和 |t| ≤ X/2，得到
+30 |                                X 1
+31 |                                    ≤ X −δ τ (|t|)
+32 | δ X −δ/2 .
+33 |                                  D
+34 |                                D||t|
+35 |                               D>X δ
+36 |
+37 | 其中 divisor bound 取 exponent δ/2，其常数允许依赖固定 δ。于是
+38 |                                    1 XX 1
+39 |                        lim sup      2     ≤ T5 (Y ) + δ log 5.
+40 |                           X       NX    D
+41 |                                             t̸=0 D||t|
+42 |                                                  D>Y
+43 |
+44 | 合法顺序严格是：固定 Y, δ，令 X → ∞；再令 δ ↓ 0；最后令 Y → ∞。没有令 δ 随 X 变化，也
+45 | 没有假设 divisor‑bound constants 对 δ 一致。                    □
+~~~~
+
+</details>
+
+实例见 `AC.Small.split30`、`AC.Small.row120`。
+
+## F8 · `AC.Corr.tail_small`
+
+[`A303656lean/CorrTail.lean` L87](A303656lean/CorrTail.lean#L87)
+
+```lean
+theorem tail_small {ε : ℝ} (he : 0 < ε) :
+    ∃ Y : ℕ, 0 < Y ∧ ∀ᶠ X in atTop,
+      mean (pairBox X) (fun z => tailMass Y (gap z)) ≤ ε
+```
+
+```text
+@AC.Corr.tail_small : ∀ {ε : ℝ},
+  0 < ε →
+    ∃ Y,
+      0 < Y ∧
+        ∀ᶠ (X : ℕ) in Filter.atTop, (AC.Window.mean (AC.Corr.pairBox X) fun z => AC.Corr.tailMass Y (AC.Corr.gap z)) ≤ ε
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L25–26](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L25-L26)
+
+~~~~text
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+~~~~
+
+[原文 PDF 第 13 页 L12–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。仅需正奇除数，按正文排除零差，其 tailMass 取零。截断点 exp(√k) 以下的余项为 (1+√k)/k，不用依赖 δ 的除数估计。固定 Y 后先令 X 增大，所得上界只剩 ∑_{d>Y} term5 d，再用已有 summable5。结论给出按此顺序选 Y 与 X 的 ε 形式。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 13 页 L12–45 原文摘录</summary>
+
+~~~~text
+12 | Lemma T4：uniform integrability. [PROVED]
+13 | 对标准 rectangle BX ，有
+14 |                                                     1 XX 1
+15 |                               lim lim sup            2     = 0.                                   (5)
+16 |                            Y →∞        X→∞         NX    D
+17 |                                                            t̸=0 D||t|
+18 |                                                                 D>Y
+19 |
+20 | 外层 sum 始终计数 ordered exponent pairs。
+21 | Proof. 先固定 Y ≥ 1、0 < δ < 1。对 Y < D ≤ X δ ，由(4)，相应平均至多
+22 |
+23 |                                   1 X 1              1 + δ log X
+24 |                       T5 (Y ) +          ≤ T5 (Y ) +             .
+25 |                                   L5 δ
+26 |                                        D                 L5
+27 |                                        D≤X
+28 |
+29 | 对 D > X δ ，明确使用 t 6= 0 和 |t| ≤ X/2，得到
+30 |                                X 1
+31 |                                    ≤ X −δ τ (|t|)
+32 | δ X −δ/2 .
+33 |                                  D
+34 |                                D||t|
+35 |                               D>X δ
+36 |
+37 | 其中 divisor bound 取 exponent δ/2，其常数允许依赖固定 δ。于是
+38 |                                    1 XX 1
+39 |                        lim sup      2     ≤ T5 (Y ) + δ log 5.
+40 |                           X       NX    D
+41 |                                             t̸=0 D||t|
+42 |                                                  D>Y
+43 |
+44 | 合法顺序严格是：固定 Y, δ，令 X → ∞；再令 δ ↓ 0；最后令 Y → ∞。没有令 δ 随 X 变化，也
+45 | 没有假设 divisor‑bound constants 对 δ 一致。                    □
+~~~~
+
+</details>
+
+实例见 `AC.Small.split30`、`AC.Small.row120`。
+
 ### G1 · 一致常数的构造
 
 见 (PS) 修正稿第 78–163 行及上面逐项摘录。令 L=log y。在 L≥exp(10)、y≥x₀ 时，合法范围给出 768A，远端分别给出 3 和 3648 exp(28)。对任何其余 y=n+5，先支付截止到 anchor x₀+5 的全整数倒数和，再把光滑条件放宽到 max n (anchor x₀)+5。由此见 B 不依赖 n 或所选有限素数集。B 的表达式依赖 PS02 的未知常数，不给出其数值证书。
@@ -22846,4 +23487,34 @@ def reconstruct (z : Index) : Index × Index :=
   ((c,d+z.2),(c+z.1,d))
 
 def tieMass (X : ℕ) := (∑ z ∈ ties X, value X z) / ((box X).card:ℝ)^2
+```
+
+### G3c · V 的除数尾
+
+V audit PDF 第 12–13 页 T2–T4。仅取奇除数，用 exp(√k) 分界并对较大除数用已证的对数矩界。没有增加假设。
+
+`A303656lean/ShiftCongruence.lean` [L45](A303656lean/ShiftCongruence.lean#L45)
+
+```lean
+def gap (z : Index × Index) := Nat.dist (shift z.1) (shift z.2)
+```
+
+`A303656lean/DivisorHorizon.lean` [L15](A303656lean/DivisorHorizon.lean#L15)、[L17](A303656lean/DivisorHorizon.lean#L17)
+
+```lean
+def budget (k : ℕ) := 2 * log k + 4 * log 5
+
+def largeErr (k : ℕ) := 2 * (10 + 8 * budget k) * budget k / √k
+```
+
+`A303656lean/CorrTail.lean` [L14](A303656lean/CorrTail.lean#L14)、[L16](A303656lean/CorrTail.lean#L16)、[L18](A303656lean/CorrTail.lean#L18)、[L20](A303656lean/CorrTail.lean#L20)
+
+```lean
+def tailDiv (Y m : ℕ) := (oddDiv m).filter fun d => Y < d
+
+def tailMass (Y m : ℕ) := ∑ d ∈ tailDiv Y m, 1/(d:ℝ)
+
+def middle (Y k : ℕ) := Icc (Y+1) ⌊exp (√k)⌋₊
+
+def leftover (Y : ℕ) := (∑' d, term5 d) - ∑ d ∈ range (Y+1), term5 d
 ```

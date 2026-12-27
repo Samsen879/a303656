@@ -6196,5 +6196,116 @@
       "Small.twins5"
     ],
     "test": "3¹+5²=3³+5⁰=28，两种次序均被计入。X=1563 的 5×3 矩形有 15 对相同指数，实际数值相等共 17 对。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.period_of_pow_eq",
+    "refs": [
+      "VR:25-26"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L61–71（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 和 [原文 PDF 第 13 页 L4–10（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。矩形内对有序对平均。对碰撞等式两边同乘 5^D，再用 period_iff 和加法消去。每个纤维按 j ÷ axis D 5 注入一段整数，保留 t=0 和所有含 5 的模数。",
+    "examples": [
+      "Small.row120"
+    ],
+    "test": "D=120 的周期为 2，前九项中 4 个命中，j=0 不命中。在 X=7813 的矩形上代入得上界 3/4。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.row_card",
+    "refs": [
+      "VR:25-26"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L61–71（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 和 [原文 PDF 第 13 页 L4–10（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。矩形内对有序对平均。对碰撞等式两边同乘 5^D，再用 period_iff 和加法消去。每个纤维按 j ÷ axis D 5 注入一段整数，保留 t=0 和所有含 5 的模数。",
+    "examples": [
+      "Small.row120"
+    ],
+    "test": "D=120 的周期为 2，前九项中 4 个命中，j=0 不命中。在 X=7813 的矩形上代入得上界 3/4。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.congruence_mean",
+    "refs": [
+      "VR:25-26"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L61–71（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 和 [原文 PDF 第 13 页 L4–10（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。矩形内对有序对平均。对碰撞等式两边同乘 5^D，再用 period_iff 和加法消去。每个纤维按 j ÷ axis D 5 注入一段整数，保留 t=0 和所有含 5 的模数。",
+    "examples": [
+      "Small.row120"
+    ],
+    "test": "D=120 的周期为 2，前九项中 4 个命中，j=0 不命中。在 X=7813 的矩形上代入得上界 3/4。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.prime_budget",
+    "refs": [
+      "VR:25-26"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 以及 [原文 PDF 第 13 页 L29–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。形式化复用已有的对数矩上界，令 k=L₅。对 m≤2X 有 Σ_{p|m}(log p)/p ≤ b=2 log k+4 log 5，前半用 prime_log，后半用 log m/k。对 D>exp(√k)，用 log D≥√k 和 log_weight 得右端 2(10+8b)b/√k→0。m=0 的正除数表按 Mathlib 约定为空。",
+    "examples": [
+      "Small.split30"
+    ],
+    "test": "X=7813、k=4，exp(2) 严格介于 5 和 15 之间。以 15|30 检验大除数界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.large_divisors",
+    "refs": [
+      "VR:25-26"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 以及 [原文 PDF 第 13 页 L29–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。形式化复用已有的对数矩上界，令 k=L₅。对 m≤2X 有 Σ_{p|m}(log p)/p ≤ b=2 log k+4 log 5，前半用 prime_log，后半用 log m/k。对 D>exp(√k)，用 log D≥√k 和 log_weight 得右端 2(10+8b)b/√k→0。m=0 的正除数表按 Mathlib 约定为空。",
+    "examples": [
+      "Small.split30"
+    ],
+    "test": "X=7813、k=4，exp(2) 严格介于 5 和 15 之间。以 15|30 检验大除数界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.largeErr_limit",
+    "refs": [
+      "VR:25-26"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 以及 [原文 PDF 第 13 页 L29–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。形式化复用已有的对数矩上界，令 k=L₅。对 m≤2X 有 Σ_{p|m}(log p)/p ≤ b=2 log k+4 log 5，前半用 prime_log，后半用 log m/k。对 D>exp(√k)，用 log D≥√k 和 log_weight 得右端 2(10+8b)b/√k→0。m=0 的正除数表按 Mathlib 约定为空。",
+    "examples": [
+      "Small.split30"
+    ],
+    "test": "X=7813、k=4，exp(2) 严格介于 5 和 15 之间。以 15|30 检验大除数界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.middle_bound",
+    "refs": [
+      "VR:25-26"
+    ],
+    "comparison": "[原文 PDF 第 13 页 L12–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。仅需正奇除数，按正文排除零差，其 tailMass 取零。截断点 exp(√k) 以下的余项为 (1+√k)/k，不用依赖 δ 的除数估计。固定 Y 后先令 X 增大，所得上界只剩 ∑_{d>Y} term5 d，再用已有 summable5。结论给出按此顺序选 Y 与 X 的 ε 形式。",
+    "examples": [
+      "Small.split30",
+      "Small.row120"
+    ],
+    "test": "X=7813 内平移 32 与 2 的差为 30。Y=2 的尾恰为 3/5，3 和 5 在中段，15 在大段，整个矩形的尾均值严格为正且满足估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.tail_bound",
+    "refs": [
+      "VR:25-26"
+    ],
+    "comparison": "[原文 PDF 第 13 页 L12–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。仅需正奇除数，按正文排除零差，其 tailMass 取零。截断点 exp(√k) 以下的余项为 (1+√k)/k，不用依赖 δ 的除数估计。固定 Y 后先令 X 增大，所得上界只剩 ∑_{d>Y} term5 d，再用已有 summable5。结论给出按此顺序选 Y 与 X 的 ε 形式。",
+    "examples": [
+      "Small.split30",
+      "Small.row120"
+    ],
+    "test": "X=7813 内平移 32 与 2 的差为 30。Y=2 的尾恰为 3/5，3 和 5 在中段，15 在大段，整个矩形的尾均值严格为正且满足估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.tail_small",
+    "refs": [
+      "VR:25-26"
+    ],
+    "comparison": "[原文 PDF 第 13 页 L12–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。仅需正奇除数，按正文排除零差，其 tailMass 取零。截断点 exp(√k) 以下的余项为 (1+√k)/k，不用依赖 δ 的除数估计。固定 Y 后先令 X 增大，所得上界只剩 ∑_{d>Y} term5 d，再用已有 summable5。结论给出按此顺序选 Y 与 X 的 ε 形式。",
+    "examples": [
+      "Small.split30",
+      "Small.row120"
+    ],
+    "test": "X=7813 内平移 32 与 2 的差为 30。Y=2 的尾恰为 3/5，3 和 5 在中段，15 在大段，整个矩形的尾均值严格为正且满足估计。"
   }
 ]

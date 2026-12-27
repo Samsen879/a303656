@@ -83,6 +83,24 @@
           "pairBox ties unequal reconstruct tieMass"
         ]
       ]
+    },
+    {
+      "title": "G3c · V 的除数尾",
+      "source": "V audit PDF 第 12–13 页 T2–T4。仅取奇除数，用 exp(√k) 分界并对较大除数用已证的对数矩界。没有增加假设。",
+      "definitions": [
+        [
+          "ShiftCongruence",
+          "gap"
+        ],
+        [
+          "DivisorHorizon",
+          "budget largeErr"
+        ],
+        [
+          "CorrTail",
+          "tailDiv tailMass middle leftover"
+        ]
+      ]
     }
   ],
   "samples": [

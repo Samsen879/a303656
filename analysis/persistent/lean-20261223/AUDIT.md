@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 463 个主定理条目，连同实例共检查 600 个不同声明。
+共 472 个主定理条目，连同实例共检查 611 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -6968,6 +6968,135 @@ AC.Small.tie28 : AC.Limit.shift (1, 2) = 28 ∧
 共用前文实例 `AC.Small.tie28`。
 
 共用前文实例 `AC.Small.twins5`。
+
+## F8 · `AC.Corr.period_of_pow_eq`
+
+```text
+#print axioms AC.Corr.period_of_pow_eq
+'AC.Corr.period_of_pow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+D=120 的周期为 2，前九项中 4 个命中，j=0 不命中。在 X=7813 的矩形上代入得上界 3/4。
+
+[`AC.Small.row120`](A303656lean/DivisorExample.lean#L15)
+
+```text
+AC.Small.row120 : AC.Local.axis 120 5 = 2 ∧
+  ¬120 ∣ AC.Corr.gap ((0, 1), 0, 0) ∧
+    {j ∈ Finset.range 9 | 120 ∣ AC.Corr.gap ((0, 1), 0, j)}.card = 4 ∧
+      {j ∈ Finset.range 9 | 120 ∣ AC.Corr.gap ((0, 1), 0, j)}.card ≤ 9 / AC.Local.axis 120 5 + 1 ∧
+        (AC.Window.mean (AC.Corr.pairBox 7813) fun z => AC.bit (120 ∣ AC.Corr.gap z)) ≤ 3 / 4
+#print axioms AC.Small.row120
+'AC.Small.row120' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Corr.row_card`
+
+```text
+#print axioms AC.Corr.row_card
+'AC.Corr.row_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+D=120 的周期为 2，前九项中 4 个命中，j=0 不命中。在 X=7813 的矩形上代入得上界 3/4。
+
+共用前文实例 `AC.Small.row120`。
+
+## F8 · `AC.Corr.congruence_mean`
+
+```text
+#print axioms AC.Corr.congruence_mean
+'AC.Corr.congruence_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+D=120 的周期为 2，前九项中 4 个命中，j=0 不命中。在 X=7813 的矩形上代入得上界 3/4。
+
+共用前文实例 `AC.Small.row120`。
+
+## F8 · `AC.Corr.prime_budget`
+
+```text
+#print axioms AC.Corr.prime_budget
+'AC.Corr.prime_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=7813、k=4，exp(2) 严格介于 5 和 15 之间。以 15|30 检验大除数界。
+
+[`AC.Small.split30`](A303656lean/DivisorExample.lean#L25)
+
+```text
+AC.Small.split30 : AC.Corr.gap ((3, 1), 0, 0) = 30 ∧
+  AC.Corr.tailMass 2 30 = 3 / 5 ∧
+    3 ∈ AC.Corr.middle 2 4 ∧
+      5 ∈ AC.Corr.middle 2 4 ∧
+        15 ∉ AC.Corr.middle 2 4 ∧
+          1 / 15 ≤ AC.Corr.largeErr 4 ∧
+            (0 < AC.Window.mean (AC.Corr.pairBox 7813) fun z => AC.Corr.tailMass 2 (AC.Corr.gap z)) ∧
+              (AC.Window.mean (AC.Corr.pairBox 7813) fun z => AC.Corr.tailMass 2 (AC.Corr.gap z)) ≤
+                AC.Corr.leftover 2 + (1 + √4) / 4 + AC.Corr.largeErr 4
+#print axioms AC.Small.split30
+'AC.Small.split30' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Corr.large_divisors`
+
+```text
+#print axioms AC.Corr.large_divisors
+'AC.Corr.large_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=7813、k=4，exp(2) 严格介于 5 和 15 之间。以 15|30 检验大除数界。
+
+共用前文实例 `AC.Small.split30`。
+
+## F8 · `AC.Corr.largeErr_limit`
+
+```text
+#print axioms AC.Corr.largeErr_limit
+'AC.Corr.largeErr_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=7813、k=4，exp(2) 严格介于 5 和 15 之间。以 15|30 检验大除数界。
+
+共用前文实例 `AC.Small.split30`。
+
+## F8 · `AC.Corr.middle_bound`
+
+```text
+#print axioms AC.Corr.middle_bound
+'AC.Corr.middle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=7813 内平移 32 与 2 的差为 30。Y=2 的尾恰为 3/5，3 和 5 在中段，15 在大段，整个矩形的尾均值严格为正且满足估计。
+
+共用前文实例 `AC.Small.split30`。
+
+共用前文实例 `AC.Small.row120`。
+
+## F8 · `AC.Corr.tail_bound`
+
+```text
+#print axioms AC.Corr.tail_bound
+'AC.Corr.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=7813 内平移 32 与 2 的差为 30。Y=2 的尾恰为 3/5，3 和 5 在中段，15 在大段，整个矩形的尾均值严格为正且满足估计。
+
+共用前文实例 `AC.Small.split30`。
+
+共用前文实例 `AC.Small.row120`。
+
+## F8 · `AC.Corr.tail_small`
+
+```text
+#print axioms AC.Corr.tail_small
+'AC.Corr.tail_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=7813 内平移 32 与 2 的差为 30。Y=2 的尾恰为 3/5，3 和 5 在中段，15 在大段，整个矩形的尾均值严格为正且满足估计。
+
+共用前文实例 `AC.Small.split30`。
+
+共用前文实例 `AC.Small.row120`。
 
 ## F4 · fibrekit 逐项核对
 
