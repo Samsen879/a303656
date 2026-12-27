@@ -2071,3 +2071,21 @@ Inputs still missing for the target: (336) 在真实余表上的一致估计。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 在此前出现重数风险的共同阶上向计算前缀以外作定向复查。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-116
+Lane / sub-task / target: A / 非零目标真实条件均值及偏差 / N-COND
+Headline (one sentence): 共同指标一、$k\le31,q>97$ 的非零型在 $2^{39}$ 后的范数至多 .013218385025235。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): NONZERO (433)–(440) 及 §4 的 (432) 新额度。J=55 四类余项上限 .0821、.0503、.0079、.0140。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 原 D-CRIT (12) 同一 history、固定 parity 及各标签一个固定目标。对每个只含 $p>2^{39},C=1,k=D/(h,g)\le31,z_p\ne0,q>97$ 的有限子表用 (440)，只需 $(1,1,1)$ 第一族。合并用 TWOMARKS §6 的原全部条件和相应 GRH 域，要求每个 parity、每个 $n\ge39$ 余表的 (336) 左端有有理份额符合 §4 上限。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 中 D-CRIT §§2–5、10 和 P140 所引 PINNED (R2)，P-GRH-25、26、39、44、100、106、114。
+Proof location (section numbers of this report): NONZERO.md §§1–5。
+Most fragile step: 两截止之后若仍有共同低位必须先对非负乘积用 (4)，否则按较晚截止、较早截止依次作 Haar 条件平均。不能从偏置期望直接减去完整均值。
+Numerical checks done (what, code location, result): code/firstmean.sh、nonzerovar.sh、firstmean.py、nonzerovar.py、histcheck.py、joint.py。均值 149205 格和偏差 624225 格的独立精确幂循环检查，231 个大素数组、6520 个真实投影对的截止组合通过。
+What this does NOT show: 未支付非零型的任意指标，也没有由 GRH 证明 (336)。
+Inputs still missing for the target: (336) 或 §4 余表的统一验证。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 合入更低 J 的零型和更长的实算前缀。
+=== END CARD ===

@@ -19,7 +19,7 @@ def prefix():
         return sq(sum(v[t] if t>=20 else min(v[t],F(o[t]['P'+format(c,'02b') if c else 'R'],2**148))
                       for t in range(i,j)))
     return sm,span
-def funds(path):
+def funds(path,nu=None):
     (j,u,start,tiny),groups,_,_,value=parse(path)
     assert not tiny and 38<=j<=120
     # The volume bound is monotone in J. Round down to an available row.
@@ -32,7 +32,7 @@ def funds(path):
         return r/(1-w*r)
     assert len(past)==17 and all(sigma(r[0]+1)==sigma(r[1]) for r in past)
     p0,p1=native()
-    A=a+nonzero()
+    A=a+(nonzero() if nu is None else nu)
     assert A<=F(1,5)
     small,large=F(11,10),F(5)
     print('J u s secondary J',j,u,start,low)
