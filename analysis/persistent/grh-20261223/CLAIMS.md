@@ -1603,3 +1603,21 @@ Inputs still missing for the target: (297) 的其它候选，尤其未删去的�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 在不增加 (215) 费用下继续约束大 C 例外。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-90
+Lane / sub-task / target: A / 真实阶投影基准 / N-COND
+Headline (one sentence): 全 35 片在第 37 窗的投影增量约 95.23% 来自两个方向的跨窗项。
+Claim type: FINITE COMPUTATION
+Polarity: NEUTRAL
+Exact statement(s): (299) 在 J=38 的区间见 GRAM §2，$G_c/(G_c+G_i)\in[.952317208,.952317211]$，$\|v(P_{38})\|\le.107977899031560$，$\sqrt{G_i}\le.006040171248834$。
+Hypotheses / conditions (verbatim): 全部 $10^7<p\le2^{38}$ 惰性素数，$W$ 为其中 $p>2^{37}$，用 MIXED §1 (234) 的 $v$，不使用 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit，P-GRH-65、84。
+Proof location (section numbers of this report): GRAM.md §§1–2。
+Most fragile step: 原价用另两列夹逼，G 列只用已证的投影范数比较，不能代替对原价的夹逼。
+Numerical checks done (what, code location, result): code/cost39.sh、code/mixed.sh、code/gram.py，44388385264 次约数访问，188771988725193 个含新端有序项核对通过。
+What this does NOT show: 跨窗比例不能外推，也不保证尾部算术命题。
+Inputs still missing for the target: 全体大于 2^38 的候选。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在 2^39 重用每个切片的三个整数分子之和作为旧端校验。
+=== END CARD ===
