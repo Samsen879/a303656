@@ -1058,12 +1058,12 @@ Lane / sub-task / target: A / 在同一轮按方向计零目标并集 / N-COND
 Headline (one sentence): 给定单块密度上界后，逆序分数上尾平均给加权零线并集的最优上界，投影重数给近线性的替代。
 Claim type: PROVED
 Polarity: POSITIVE (toward (N))
-Exact statement(s): RAYCAP (262)–(265)，完整顺序和任意固定 parity，允许两轴不等和非原始坐标。
-Hypotheses / conditions (verbatim): 原 schedule C，低位每块的条件密度不超过 I(ℓ)，本轮取 Haar；同一有限面板，所有 targets 固定。无 GRH 输入。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、P26 (L1)、P321 (A1)，P-GRH-47。
-Proof location (section numbers of this report): RAYCAP.md §§1–2、4。
-Most fragile step: (263) 必须先在整块的实际深度约去公因子；只对各单块密度约束的放宽类证明最优。
-Numerical checks done (what, code location, result): code/raycap.py，63 个尾概率表，220 个投影最大值，112 个实际历史，28 组直接整环面和方向树相同。
+Exact statement(s): RAYCAP (262)–(265)，完整顺序和任意固定 parity，允许两轴不等和非原始坐标。TOPLINES (758)–(772) 对 b=1,…,8 各选至多 2^b 个方向，按 (759)、(765)、(768) 和直接分支同时支付零型，另加 (768) 的 t=1，合计原 (12) 范数 <2^−39。
+Hypotheses / conditions (verbatim): 原 schedule C，低位每块的条件密度不超过 I(ℓ)，本轮取 Haar；同一有限面板，所有 targets 固定。对 (768) 另限首次越线及其之前的整轮，用原 (12) 新旧全部转移及 (767)。无 GRH 输入。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、9.9–10、P26 (L1)、P321 (A1)，P-GRH-47。
+Proof location (section numbers of this report): RAYCAP.md §§1–2、4，TOPLINES.md §§1–7。
+Most fragile step: (263) 必须先在整块的实际深度约去公因子；只对各单块密度约束的放宽类证明最优。(772) 先按进入本轮前的值分段，不能对已条件化的路径套用 (767)。
+Numerical checks done (what, code location, result): code/raycap.py，63 个尾概率表，220 个投影最大值，112 个实际历史，28 组直接整环面和方向树相同。toplines.py、topcert.cjs 的 1904 个整数门槛全部通过，b=1 时最大正向门槛 1889。topverify.js 对 291 颗实际素数验证 4356048 个方向同余。
 What this does NOT show: 该最坏核不必由原 targets 实现，不能仅凭某个放宽价格高推出原价高。
 Inputs still missing for the target: 把此价格同时用于零和非零标签的证明。
 Suggested target status: PARTIAL
@@ -1868,9 +1868,9 @@ Lane / sub-task / target: A / 两指标与全周期表示数 / N-COND
 Headline (one sentence): 每窗余下至多 10 X^.9 个例外素数，另有两个大素因子分居两轴且非零表示数超过 (549) 的形状。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): (542) 的整批实际类型给原 (12) 贡献的范数小于 2^-22。(544) 与 (548) 中 R 不超过 (549) 首项的部分合计满足 (542)。按 (615)–(618) 同价把 (544) 扩至 (617)，C≥X^.2、j≥2048 的行和可乘 .132344231。在 (336) 相应地扩大删除范围，四个 t_c 不变。使用全部自动删除后，不在 (546) 中的未付标签必满足 (548)–(549)。(725)–(729) 允许逐个删除，合计新加范数 <.00000000654，连 (606) 仍在 2^-22 内。删到底须 (730)–(731)，包括 j≥2^128、X^.326<C≤4X^.326、Q≥X^.1739 下同窗同阶超过 X^.010071 条不同的完整零线（先按 §1.1 合并）。
+Exact statement(s): (542) 的整批实际类型给原 (12) 贡献的范数小于 2^-22。(544) 与 (548) 中 R 不超过 (549) 首项的部分合计满足 (542)。按 (615)–(618) 同价把 (544) 扩至 (617)，C≥X^.2、j≥2048 的行和可乘 .132344231。在 (336) 相应地扩大删除范围，四个 t_c 不变。使用全部自动删除后，不在 (546) 中的未付标签必满足 (548)–(549)。(725)–(729) 允许逐个删除，合计新加范数 <.00000000654，连 (606) 及 TOPLINES §7 的 2^−39 仍在 2^-22 内。删到底须 (730)–(731)，包括 j≥2^128、X^.326<C≤4X^.326、Q≥X^.1739 下同窗同阶超过 X^.010071 条不同的完整零线（先按 §1.1 合并）。
 Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 原 schedule C，原 (12) 的同一新旧历史，固定 parity，每颗固定一个目标。$j\ge2048,\ X=2^j<p\le2X,\ p\equiv3\bmod4$ 为素数，$M=(p-1)/2,\ h=\operatorname{ord}_p9,\ g=\operatorname{ord}_p25,\ D=[h,g]>300001$。余表按 BLEND §1 三组表先付，(542) 的集合与其它所选删项和份额同时存在。人数 (547) 本身不要求 D 下限。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 中 D-CRIT §§2–5、10、P209 (W2)，P-GRH-03、13、55、85、92、100。扩张另用 P-GRH-133 的 (607) 和 PRICE (43)，P-GRH-122 的 (503)、P-GRH-132 的 (606)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 中 D-CRIT §§2–5、10、P209 (W2)，P-GRH-03、13、55、85、92、100。扩张另用 P-GRH-133 的 (607) 和 PRICE (43)，P-GRH-122 的 (503)、P-GRH-132 的 (606)、P-GRH-77 的 (759)、(765)、(768)。
 Proof location (section numbers of this report): TWOINDICES.md §§1–3.1，ARITHROW.md §§1–3，ORDERLOAD.md §§1–3。
 Most fragile step: 同窗同 q 同幂次的行和中必须有 Qe 整除 M'，不同幂次另用 Cauchy。(550) 先对 (b,u,v) 用两域，才按 b 忘掉分解；形式上允许的 b 不一定真有对应素数。(729) 取同一阶最后一次用第二支时的 H*。
 Numerical checks done (what, code location, result): code/twoindices.py 核对 10000 个奇数、196 个真实 parity 面板、88904 次条件投影与 55 个行和配对。code/twoindices.sh 的前缀形状统计见 §4。code/arithrow.py 核 2480 组余数、5102 实际有序对、548 个大标签样本。orderload.py 核 10080 个顺序截断、14300 个零线点和 1981 个重复阶投影。
