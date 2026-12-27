@@ -248,3 +248,21 @@ bash code/profile39.sh 256
 ~~~
 
 前两步重建 128 至 255 号块和检查散列。最后一步从全部 256 个块重新取标签，含对两个越界素数的专门检查。
+
+[256 块复扫](code/receipts/profile256.csv) 有 10575634156 颗，含 P208 的 94650316 颗及两颗越界素数。有 1583575134 个非空 top、846341148057962 个有序项。相减得到第 38 窗 5142817901 颗，561105042810359 个新增有序项。最大一轮 888924 颗，端点抽取的 39546 颗与 fibrekit 一致。端点只作抽查，完整性靠重放压缩块构建和有序流的比较。
+
+~~~sh
+bash code/sweep.sh 256 0 3 3 22
+bash code/sweep.sh 256 3 4 3 22
+bash code/sweep.sh 256 4 5 3 23
+bash code/mixed.sh 256 128 0 8 2 22
+bash code/mixed.sh 256 128 8 14 2 23
+for f in add256_0_3 add256_3_4 add256_4_5 mixed256_128_0_8 mixed256_128_8_14
+do
+  cmp ".work/$f.csv" "code/receipts/$f.csv"
+done
+python3 -I -B -S code/append.py report 5
+python3 -I -B -S code/gram.py 256 14 5
+~~~
+
+前 5 片的旧段对角与有序价逐组相交，新增 7670817637379 个有序项。前 14 片的逐 top 投影复算与旧段的三列整数之和逐片相等。其它片完成以前，这些只作交叉核对。
