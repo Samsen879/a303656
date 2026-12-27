@@ -1,0 +1,17 @@
+small primes, large factor, product, remaining, projections 89 376 5221 601
+Euler 3 2 log upper x1e8 1597214173
+Euler 4 4 log upper x1e8 2402770268
+six prefix bounds, incl. raw PASS
+mean 1e-12 122715592
+variance 1e-12 170308793 combined 293024385
+first x5 1e-12 0 520618069 22161 3605 735
+first x5 1e-12 1 61661179 76307958 8698341 365478
+early split pieces 1e-12 182518273 4809151 4616798 cells 6201 3039
+5x first except other masks, 1e-12 859621744
+group 0 1e-12, combined 1e-9 1 38859571 38860
+group 1 1e-12, combined 1e-9 1 1585082223 1585083
+group 2 1e-12, combined 1e-9 2 1019089249 1019090
+group 3 1e-12, combined 1e-9 2156 722947650 722950
+group 4 1e-12, combined 1e-9 286799 438998314 439286
+group 5 1e-12, combined 1e-9 4894445973 395689877 5290136
+slack, b x1e7; shared x1e15 12617 2931 199972581437655

@@ -1621,3 +1621,21 @@ Inputs still missing for the target: 全体大于 2^38 的候选。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 在 2^39 重用每个切片的三个整数分子之和作为旧端校验。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-91
+Lane / sub-task / target: A / 与前缀共同计价的桥段 / N-COND
+Headline (one sentence): (301) 将零端和非零端的两段起点提前到 768、288，保留 .1022 的余项充分范数。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 在原 (12) 的首次 $n\ge1/5$ 轮用 (300) 代替 (215) 前两行时，(297) 的 $.001642+K$ 可换为 $a+\min(K^\sharp(U),K^\sharp(0)+\|U\|)$，且 (302) 成立。非零限 $AB\le\sqrt M/20$，零限 $C\le X^{.18}$，在 $j\ge2048$ 用旧行续接。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 其余为原 schedule C、同一新旧历史、每颗目标固定、任意固定 parity、$P_{38}$ 与所有 $p>2^{38}$ 的候选，移出标签限 $D>300001$。本卡只给上述估计，不假设 $\|U\|\le.1022$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10，P-GRH-03、25、30–35、44、47、55、65、84、85、88–90。
+Proof location (section numbers of this report): UNIONBANDS.md §§1–5。
+Most fragile step: (303) 大素因子可以不是 top，仍须先验 $I(r)\le I(M/\ell)$。逐组范数平方与总 Y 不能混用，(304) 必须先作 inflation。
+Numerical checks done (what, code location, result): code/unionbands.py，9240 格、5686 个小素数分支、601 个实际条件投影及六组前缀。收据终值 .199972581437655。
+What this does NOT show: 两段以外还有很大的共同半指数。本卡没有给出 $\|U\|$ 或 (297) 余下算术部分的上界。
+Inputs still missing for the target: (301) 的余项，尤其集中的大 C 零线。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 直接按 $I(r)$ 付有利的大 C，比较高矩界与逐标签界的适用范围。
+=== END CARD ===
