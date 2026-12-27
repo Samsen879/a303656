@@ -1,0 +1,14 @@
+corridor_24_56_3_7_20_52 orders 3040 reused 184 positions 5204451791 peak 65369314 hits 281
+corridor_56_80_3_7_20_38 orders 5971 reused 1436 positions 2377646080 peak 524288 hits 399
+corridor_80_96_3_7_20_38 orders 6478 reused 2319 positions 2180513792 peak 524288 hits 286
+corridor_24_56_11_13_12_48 orders 56918 reused 0 positions 1937883612 peak 4182356 hits 6532
+corridor_56_80_11_13_12_38 orders 243833 reused 0 positions 499369984 peak 2048 hits 23139
+corridor_80_96_11_13_12_38 orders 407873 reused 0 positions 835323904 peak 2048 hits 30812
+D 3939 candidates 2065170432 success 318 p<=2^38 1 outside first panel+prefix 298 maxC 183
+up/unit 1e-24 all 11469454158181 left 135541595 over unit 0 left C>127 1
+reused hits 317
+by q [(3, 4), (5, 87), (7, 1192), (11, 8956), (13, 51527)] over one 0 max C 41825
+linear 5 d w up x1e18 [(3, 32380), (5, 226057932), (7, 3104884436), (11, 15655140795), (13, 66559657253)]
+expanded tail m 2 23 57 up x1e18 148809150510 132274800453
+expanded tail m 4 16 50 up x1e18 233395776661 207462912587
+hits 61766 linear price up x1e18 85545772794 with tails 807488413003

@@ -1585,3 +1585,21 @@ Inputs still missing for the target: 在真实大阶和大 C 上验证 (297)。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用真前缀实算的全投影增量核对 (297) 的首个非空实例。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-89
+Lane / sub-task / target: A / 原生小 top 桥段 / N-COND
+Headline (one sentence): 3–13 的六段有限部分共有 61766 颗，连同增长上限 (280) 的无穷段总价可纳入原有余量。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): COMPLETE §4 及 CORRIDOR §3 的全部计数。$p>2^{38},D<2^{96}$ 按 CORRIDOR §1 两行筛，全部 $\Gamma=1$，价 ≤.000000085545772794。用 (281) 得 (298)。
+Hypotheses / conditions (verbatim): 惰性素数 $p$, $D=[h,g]>300001$, $C=(p-1)/(2D)$，$q=P^+(D)$。3–7 取 $C<2^{20}$ 或 $p\le2^{52}$，11–13 取 $C<4096$ 或 $p\le2^{48}$。共同阶检查不限 C 的另段为 $2^{24}<D\le2^{27},q\le5$。计算和 (281) 均不用 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P93 和 fibrekit，P-GRH-42、62、64、67、72、83。
+Proof location (section numbers of this report): COMPLETE.md §§1–4，CORRIDOR.md §§1–3。
+Most fragile step: 复用只取三种素因子和原 C 区间，增长段的相邻比先放掉下整，计算上整放在各有限和最后。
+Numerical checks done (what, code location, result): code/complete.sh、code/corridor.sh 及对应 Python。新增全 C 的 23 个 D，有限六段和复用 3939 个 D，最大 C=41825。
+What this does NOT show: 未控制无穷多阶上的剩余大 C。
+Inputs still missing for the target: (297) 的其它候选，尤其未删去的零线。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在不增加 (215) 费用下继续约束大 C 例外。
+=== END CARD ===

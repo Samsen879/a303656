@@ -63,3 +63,13 @@ bash code/complete.sh 4194304 16777216 3 13
 cmp .work/complete_4194304_16777216_3_13.csv code/receipts/complete_4194304_16777216_3_13.csv
 python3 -I -B -S code/complete.py code/receipts/complete_4194304_16777216_3_13.csv
 ~~~
+
+## 4. 延伸到 $2^{27}$（P-GRH-89）
+
+对 $2^{24}<D\le 2^{27},\ 3\le q\le5$ 重放 §1 的完整饱和删除。共有 23 个 $D$，和 1321002689，余数大于 1 的 10 行，7 颗惰性素数，最大 258280327。于是 $300001<D\le2^{27},\ q\le5$ 不限 $C$ 均在 $4\cdot10^9$ 内。CPU 1055.637 秒，峰值 583508 KiB。
+
+~~~sh
+bash code/complete.sh 16777216 134217728 3 5
+cmp .work/complete_16777216_134217728_3_5.csv code/receipts/complete_16777216_134217728_3_5.csv
+python3 -I -B -S code/complete.py code/receipts/complete_*.csv
+~~~
