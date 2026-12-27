@@ -1531,3 +1531,21 @@ Inputs still missing for the target: (274) 在新增删除外的算术估计。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 核准低 top 的逐阶结果与 (215) 的可用差额。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-86
+Lane / sub-task / target: A / 全前缀混合计价 / N-COND
+Headline (one sentence): 只剩 2^38 以外标签，(274) 在 G+ 版允许 .0460，在 U 版允许 .0476。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): HISTORY §4 (288) 任一行的 (274) 可推出每个有限面板、同一全体历史上的 (12)，新集范数分别至多 .199913749354、.199917900642，故推出 (N)。备选 (220) 四组常数见该节。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另需 (274) 即对每个整数 $n\ge38$、每个 $c\in\{0,1\}^2$ 有 $R_{\rm hist,grid}(n,7n^2)\le\delta+2^{1-2n}$，取 (288) 同一行、$Q=\infty$ 和该节给定的系数。备选输入用 (220) 替换此句，取 §4.2 指定的同一列面板及常数。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (12)，P-GRH-55、65–71、74、77–80、82、84、85。
+Proof location (section numbers of this report): HISTORY.md §§2、4，MIXED.md §3.1。
+Most fragile step: Q 变成无穷时把 100001 以上的参照另作平方和开方，前缀与参照双向混合只在确有计价的组使用。
+Numerical checks done (what, code location, result): code/orderprice.py suite 35 3 有理重放六行，code/receipts/suite35.txt 逐字相同。
+What this does NOT show: 还未排除超过算术界的真实尾部。
+Inputs still missing for the target: (274) 或备选 (220) 的统一估计。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 让当前轮的零线奖励和该轮真实的转移核共用坏点集。
+=== END CARD ===
