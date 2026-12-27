@@ -36,7 +36,7 @@ $$
 $$
 $\delta_q=1/4$ 对 $q\le31$，其余为 $1/2$。$I(r)=\prod_{\ell\mid r,\ \ell\ {\rm prime}}(1-\delta_\ell)^{-1}$，$\kappa_q=1/(4\delta_q(1-\delta_q))$。
 
-1. 对每颗按 [BLEND §1](BLEND.md) 的三组删除规则，允许再选 [KERNELPRICE (463)–(464)](KERNELPRICE.md) 和 [RATIOPRICE (473)](RATIOPRICE.md) 的额外删除，得到尚未付款的零型、非零型标志 $\chi_{0p},\chi_{1p}$。零型还要求 $(3^{c_1}5^{c_2})^D=-1\bmod p$。只需看素数和实际阶。每种类型选一个有理数 $0\le u_{ip}\le\chi_{ip}$。
+1. 对每颗按 [BLEND §1](BLEND.md) 的三组删除规则，允许再选 [KERNELPRICE (463)–(464)](KERNELPRICE.md)、[RATIOPRICE (473)](RATIOPRICE.md) 和 [ANGLEMEAN (486)–(488)](ANGLEMEAN.md) 的额外删除，得到尚未付款的零型、非零型标志 $\chi_{0p},\chi_{1p}$。零型还要求 $(3^{c_1}5^{c_2})^D=-1\bmod p$。只需看素数和实际阶。每种类型选一个有理数 $0\le u_{ip}\le\chi_{ip}$。
 2. 按 (334)–(335) 算逐颗投影系数、一次和 $L$ 和每轮共同低位投影平方价 $G_q$。按 [SPREAD (325)](SPREAD.md) 算均值平方价 $M_{0q}$、非零条件方差价格 $B_{0q}$ 和零方向平方价 $Z_q$。方向由每个 $1<e\mid r$ 上 $9^{(D/e)x}=25^{(D/e)y}\bmod p$ 的原始解在同时乘单位下的类给出。将 $Z_q$ 的 $H(e)$ 换成 $j(e)$ 得 $Z'_q$。
 3. **命题**要求对每个 $n,c$ 存在第 1 步的份额，满足
 $$
@@ -70,7 +70,9 @@ $$
 
 (337) 上界加对应的 $t_c$ 后距 $.2$ 至少还差 $.000061925045258$。[KERNELPRICE §§1–4](KERNELPRICE.md) 对同一阶的实际指标用不同正奇数之和至少为个数的平方，按素数幂分解 (46)，将跨窗项一次计入。在 (463) 对两族 $(C,C,C)$、$([u,v]w,u,v)$ 及第一族 $(1,1,1)$ 的 GRH 下支付 $.000048$ 的范数；在 (464) 以两轴整除支付 $.00000477$ 的内积。总价至多 $.199990844954742$。例如 $q\ge D^{.9}$ 的两型从第 96 窗起到 $C\le X^{.1734}$，第 512 窗起到 $C\le X^{.3148}$。这里 $X=2^{\lfloor\lg p\rfloor}$。
 
-再用 [RATIOPRICE §§1–3](RATIOPRICE.md) 的固定阶比计数 P-NTAIL-360，(473) 在 (465) 的第一族 $(1,1,1)$ 假设下另付 $.0000011$，总价至多 $.199991944954742$。例如 $D\ge2^{512}$ 时，非零目标的 $q\ge D^{.937284}$ 部分不用限制 $C$，$h=g=D$ 时只须 $q\ge D^{.838876}$。显式 $L(\epsilon)$ 以后，指数分别可用 $5/6+\epsilon$ 和 $2/3+\epsilon$。新增的三条只加入 (336) 主版本，其它计费未单独说明时沿用原表。此处额外删除须与份额同时存在，不能把 (473) 单独通过的组一概取并。
+再用 [RATIOPRICE §§1–3](RATIOPRICE.md) 的固定阶比计数 P-NTAIL-360，(473) 在 (465) 的第一族 $(1,1,1)$ 假设下另付 $.0000011$，总价至多 $.199991944954742$。例如 $D\ge2^{512}$ 时，非零目标的 $q\ge D^{.937284}$ 部分不用限制 $C$，$h=g=D$ 时只须 $q\ge D^{.838876}$。显式 $L(\epsilon)$ 以后，指数分别可用 $5/6+\epsilon$ 和 $2/3+\epsilon$。上述新增规则只加入 (336) 主版本，其它计费未单独说明时沿用原表。此处额外删除须与份额同时存在，不能把 (473) 单独通过的组一概取并。
+
+对零型还可用 [ANGLEMEAN (478)](ANGLEMEAN.md) 的方向平均。取奇数 $u\mid C$，把 $M/u$ 的小素数幂整段投影到低位。给定一个低位点，穿过它的方向可由一个子群作上界。对 §3 的 $m=uef[a,b]$、$v\mid ue$ 只用两族 $(m,v,v)$，正权筛除遗漏的小因子，再对原历史的点积分，得到含 $1/\log X$ 的上界。由此 (486)、(488) 和另用两族 $(u,u,u)$ 的 (487) 在相同 $t_c$ 下再付 $.00000141$，总价至多 $.199993354954742$。同时 (462) 第一项可换成 (487) 的 $W_p^*$。例如 $j\ge2^{64}$，$C\le X^{.296329}$ 的未付零型只剩 (491) 的 I 或 II 中 $b$ 为素数的情形；$C\le X^{.303356}$ 时 II 允许两个素因子。这里 $b$ 为 $C$ 不小于平方根的最小约数。两类都不保证空。
 
 每行加对应的 $t_c$ 和新增费用后严格小于 $.2$，与 $\nu\ge1/5$ 矛盾。旧集平方费用由 [D-CRIT §10](../../wave4/rounds/R01/S1-A-D-CRIT/report.md) 小于 $16/25$，于是 (12) 和 (3) 给总坏质量 $<(.8+.2)^2=1$，存在共同避点。
 
@@ -125,6 +127,7 @@ python3 -I -B -S code/indexscale.py
 python3 -I -B -S code/kernelprice.py table | cmp - code/receipts/kernelprice.csv
 python3 -I -B -S code/kernelcheck.py | cmp - code/receipts/kernelcheck.txt
 python3 -I -B -S code/ratioprice.py | cmp - code/receipts/ratioprice.txt
+python3 -I -B -S code/anglemean.py | cmp - code/receipts/anglemean.txt
 python3 -I -B -S code/spread.py
 python3 -I -B -S code/primitive.py
 python3 -I -B -S code/twin.py
