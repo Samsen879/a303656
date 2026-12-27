@@ -290,3 +290,17 @@ bash code/auxmarks.sh 51 4 6 4
 cmp .work/aux_51_4_6_4.txt code/receipts/aux_51_4_6_4.txt
 python3 -I -B -S code/nonzeroparts.py code/receipts/aux_51_4_6_4.txt | cmp - code/receipts/priceaux_51_4_6_4.txt
 ~~~
+
+### 6.5 使用有序扣款
+
+只将 §6.4 的 $c=10$ 换成 [WEIGHTMARK §§5–6](WEIGHTMARK.md) 的 $J=52,u=10,l=475,d_*=4$，从 101 起用 (449)。正跳转仍按 00 角点在本格选定同一抽取概率。$W_*\le.027356487226734$，$D''\le.038953330146056$，加 $.4\cdot.0026$ 后至多 $.039993330146056$。故 (446) 对 $J=52$ 的余项数组可用
+$$
+                    (.0903,\ .0503,\ .0026,\ .0056).
+$$
+上两节其它条件全部保留。计算 266 组，主程序 832.993 CPU 秒，共 2170.389 秒。
+
+~~~sh
+bash code/priority.sh 52 10 475 4
+cmp .work/priority_52_10_475_4.txt code/receipts/priority_52_10_475_4.txt
+python3 -I -B -S code/nonzeroparts.py code/receipts/priority_52_10_475_4.txt | cmp - code/receipts/pricepriority_52_10_475_4.txt
+~~~

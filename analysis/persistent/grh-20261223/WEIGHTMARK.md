@@ -141,3 +141,7 @@ bash code/pairweight.sh 52 4 475 4
 cmp .work/pair_52_4_475_4.txt code/receipts/pair_52_4_475_4.txt
 python3 -I -B -S code/nonzeroparts.py code/receipts/pair_52_4_475_4.txt | cmp - code/receipts/pair52_4.txt
 ~~~
+
+### 6.3 有序扣款下的 10 表
+
+完整重放见 [NONZERO §6.5](NONZERO.md)。$J=52,u=10,l=475,d_*=4$，(449) 的动态表记录 113085906 次非均匀选择和 149374666 次初始分配。$W_*$ 在 $c=10$ 时至多 $.027356487226734$。此数是 (425) 那一部分的递推值上界，不单独用作 (336) 的范数。它与 §6.2 的差别包括网格从 4 改为 10。
