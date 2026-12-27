@@ -18,7 +18,11 @@ using U=uint64_t;
 using B=__uint128_t;
 using V=vector<U>;
 using C=vector<Z>;
+#ifdef WIDE_HALF
+constexpr int K=97,H=44;
+#else
 constexpr int K=31,H=44;
+#endif
 constexpr U unit=U(1)<<H;
 const Z S=Z(1)<<150;
 int N,R,u,P;
@@ -54,7 +58,11 @@ template<class Num>struct Fees{
         // s=sqrt(b/q), r=sqrt(P K/q), t=sqrt(K/d),
         // p=(P K^3/(dq))^1/4, a=sqrt(K).
         s=one(5001*iq,10000*S);
-#ifdef SIGNVAR
+#ifdef WIDE_HALF
+        r=one(176*iq,S);
+        t=one(455*K*Dplus[i],1000*S);
+        p=one(455*176*K*K*iq*Dplus[i],1000*S*S,4);
+#elif defined(SIGNVAR)
         r=one(52*iq,S);
         t=one(42*K*Dplus[i],100*S);
         p=one(42*52*K*K*iq*Dplus[i],100*S*S,4);
@@ -156,7 +164,7 @@ struct Small{
             }
         }
 #ifdef SIGNVAR
-        if(l==31)correct();
+        if(l==K)correct();
 #endif
         if(l<=97)return;
         B value=0;

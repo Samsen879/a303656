@@ -39,7 +39,7 @@ def make():
     print('slices count all zero no3, full minus no3 squared price x1e15 floor',len(bare),tot,lbl,int(10**15*diff))
     assert len(bare)==18
     return inp,base,alt,orig,fixed,price,bare
-def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=None,kernel=None,front=None,split=0,goal=None):
+def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=None,kernel=None,front=None,split=0,goal=None,reprice_half=False):
     inp,base,alt,orig,fixed,price,bare=ctx
     U,sm,span,x=base
     w=combinedparam if tag.startswith(('combined','clone','rect')) else slopeparam
@@ -68,7 +68,7 @@ def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=No
         def pre(s):
             if c!=2 or l==1 or s not in bare:return pp[s]
             return sq(l*pp[s]**2+(1-l)*bare[s]**2)
-        tail=F(0) if mode==6 else U[30]
+        tail=F(0) if mode==6 else U0[30]
         v=[0,F0]+[pre(s)+U0[s] for s in range(2,30)]+[P(30,35)+tail+z()]
         main=sum(y*t*t for y,t in zip(m,v))
         p=[sq(sum((m[i]*v[i])**2 for i in g)) for g in support0[:3]]
@@ -88,10 +88,10 @@ def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=No
             pp[i]=terms0[c][i]
         bare={i:min(v,pp[i]) for i,v in bare.items()}
     if override is not None:
-        # Independently verified upper bounds on slices 3,...,29.
-        assert len(override)==len(U0)==31 and override[30]==U0[30]
-        for i in range(3,30):
-            assert 0<=override[i]<=U0[i]
+        # The half-period estimates can cover additional types at a higher fee.
+        assert len(override)==len(U0)==31 and (reprice_half or override[30]==U0[30])
+        for i in range(3,31 if reprice_half else 30):
+            assert 0<=override[i] and (reprice_half or override[i]<=U0[i])
             U0[i]=override[i]
     row=alt[c][j]
     if lift:

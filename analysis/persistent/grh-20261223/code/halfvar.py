@@ -73,15 +73,17 @@ def local():
     for c in (1,3,5):assert counts[f'fibres {c}']>=1
     print('real powers, rows and centred projections',sorted(counts.items()),'PASS')
 
-def read(limit=10**6,show=True):
-    small,big=list(rows(root/f'halfvar_15015_251_12_{limit}.csv'))
+def read(limit=10**6,show=True,cap=31):
+    assert cap in (31,97)
+    tag='widevar' if cap==97 else 'halfvar'
+    small,big=list(rows(root/f'{tag}_15015_251_12_{limit}.csv'))
     assert small[:7]==['small',38,15015,251,12,A,S]
     assert big[0]=='total' and len(big)==33 and sum(big[1:-1])==big[-1]>0
     assert len(small)==38 and all(0<=t<=v for t,v in zip(small[7:],big[1:-1]))
     _,prev=list(rows(root/'nonzeroparts_var.csv'))
     V=[F(t,S) for t in big[1:-1]]
     assert len(V)==31 and not any(V[:3])
-    assert all(v<=u for v,u in zip(big[1:-1],prev[1:-1]))
+    if cap==31:assert all(v<=u for v,u in zip(big[1:-1],prev[1:-1]))
     V[30]+=F(3610,10**12)
     if show:
         for s in range(3,31):
@@ -94,7 +96,13 @@ def read(limit=10**6,show=True):
     return V
 
 if __name__=='__main__':
-    if sys.argv[1]=='test':
+    if sys.argv[1]=='wide':
+        b=F(5001,10**4)
+        pk=F(2001,1000)*97
+        assert (pk-b-176)**2<=4*176*b and 9**2*pk<=191**2*b
+        test(1000,True,97)
+    elif sys.argv[1]=='widecost':read(cap=97)
+    elif sys.argv[1]=='test':
         test(1000,True)
         local()
     else:

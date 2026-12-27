@@ -40,7 +40,7 @@ def price(i,r,T):
         m=min(v[1],div(c*v[2],T))
         return div(s*m,T)+div(min(w*v[0],p*m,b*v[3]),T)
     return pay
-def exactcheck(rows,correction=None,price=price):
+def exactcheck(rows,correction=None,price=price,stop=31):
     R=105;N=40;W=R*(N+1)
     before=[[0]*W]+[[A if gcd(2*a+1,R)==1 and i==0 else 0 for i in range(N+1) for a in range(R)] for _ in range(4)]
     before[0][1]=A
@@ -50,7 +50,7 @@ def exactcheck(rows,correction=None,price=price):
         kind,p,b,*rate=next(rows)
         assert kind=='rates' and p==l and b==(l**4).bit_length()
         t=div(A,l);r=coeff(1,l**3,2,A)
-        assert rate==[t,t if l<=31 else r,r,coeff(1,l**5,4,A)]
+        assert rate==[t,t if l<=stop else r,r,coeff(1,l**5,4,A)]
         after=[[0]*W for _ in range(5)]
         for j in range(W):
             kind,lp,i,a,*v=next(rows)
@@ -87,7 +87,7 @@ def exactcheck(rows,correction=None,price=price):
                 res=(after[k][j]-before[k][j])*w*D-z*m
                 assert 0<=res<=1000000*w*D,(l,k,j,res)
                 checked+=1;slack=max(slack,div(res,w*D))
-        if correction is not None and l==31:correction(rows,after)
+        if correction is not None and l==stop:correction(rows,after)
         before=after
         if l<=97:continue
         v=0

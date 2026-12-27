@@ -27,7 +27,7 @@ def bound(pay,main,choices,T,W0,W,Of,row,split):
             Y.append(add+z0+z1+z2+z3+z4+(1-h)*W0)
     return H,Y
 
-def scheme(inputs,c,J,tag,split=16,cases0=None,seed=None,calc=build):
+def scheme(inputs,c,J,tag,split=16,cases0=None,seed=None,calc=build,reprice_half=False):
     ctx,front,cost,top=inputs
     with contextlib.redirect_stdout(io.StringIO()):
         main,_,cases=first(c)
@@ -49,7 +49,7 @@ def scheme(inputs,c,J,tag,split=16,cases0=None,seed=None,calc=build):
     for lift in (0,6):
         cfg=dict(lift=6,highrow=top) if lift else {}
         def trial(goal):
-            H,Y=val(ctx,tag,c,j,W,[k]+v[:5],**cfg,override=U,front=front,kernel=(main,cases,W0),report=False,split=split,goal=goal)
+            H,Y=val(ctx,tag,c,j,W,[k]+v[:5],**cfg,override=U,front=front,kernel=(main,cases,W0),report=False,split=split,goal=goal,reprice_half=reprice_half)
             assert len(H)==len(Y)==split*len(cases)
             bound=max(Y)
             return bound,Y.index(bound),[max(Y[i::len(cases)]) for i in range(len(cases))]

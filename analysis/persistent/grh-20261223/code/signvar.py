@@ -7,27 +7,29 @@ import gzip,sys,csv
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from nonzerovar import exactcheck,upper_groups,A,S,K,div,rt,coeff,dpl,fk,rows,out,sq
 from nonzeroparts import root,tail,A as mean_unit
-def testcost(i,r,T,half=False):
+def testcost(i,r,T,half=False,cap=K):
     h=dpl(i)
     s=coeff(5001*r,10000*S,2,T)
-    p=coeff(52*r,S,2,T)
-    w=coeff(42*K*h,100*S,2,T)
-    b=coeff(42*52*K*K*r*h,100*S*S,4,T)
-    c=coeff(K,1,2,T)
+    assert cap in (31,97)
+    num,den,P=(42,100,52) if cap==31 else (455,1000,176)
+    p=coeff(P*r,S,2,T)
+    w=coeff(num*cap*h,den*S,2,T)
+    b=coeff(num*P*cap*cap*r*h,den*S*S,4,T)
+    c=coeff(cap,1,2,T)
     def pay(v):
         m=div(c*v[2],T) if half else min(v[1],div(c*v[2],T))
         return div(s*m,T)+div(min(w*v[0],p*m,b*v[3]),T)
     return pay
-def check(limit,half=False):
+def check(limit,half=False,cap=K):
     R=105;N=40
     @lru_cache(None)
     def credit(n,t,k):
-        m=max(j for j in range(1,32) if n%j==0)
+        m=max(j for j in range(1,cap+1) if n%j==0)
         if half:
-            D=[a for a in range(1,32) if n%a==0]
-            m=max(i*j for i in D for j in D if i*j<=31)
+            D=[a for a in range(1,cap+1) if n%a==0]
+            m=max(i*j for i in D for j in D if i*j<=cap)
         r=F((4**t*A)**k,(3**t)**k*n**(k+1))
-        z=r*m/K
+        z=r*m/cap
         lower=rt(int(r))
         if k==4:lower=rt(int(r),4)
         if lower**k>r:lower-=1
@@ -39,7 +41,7 @@ def check(limit,half=False):
         count=0
         for n in range(1,limit+1,2):
             f=fk.factorize(n)
-            if any(t>31 for t in f) or n%31==0:continue
+            if any(t>cap for t in f) or n%cap==0:continue
             count+=1
             degree=min(N,sum(v*(l**4).bit_length() for l,v in f.items()))
             for a in range(R):
@@ -57,13 +59,13 @@ def check(limit,half=False):
                     assert columns[3+k][j]>=0
         print('discounted terms, both tables, cells',count,2*R*(N+1),'PASS')
     return correct
-def test(limit,half=False):
-    label='halfvar' if half else 'signvar'
+def test(limit,half=False,cap=K):
+    label='widevar' if cap==97 else 'halfvar' if half else 'signvar'
     base=f'.work/{label}_105_113_4_{limit}_test'
-    price=lambda i,r,T:testcost(i,r,T,half)
+    price=lambda i,r,T:testcost(i,r,T,half,cap)
     with gzip.open(base+'.csv.gz','rt') as f:
         it=([label,*map(int,row)] for label,*row in csv.reader(f))
-        t,fees=exactcheck(it,check(limit,half),price)
+        t,fees=exactcheck(it,check(limit,half,cap),price,cap)
         with open(base+'.txt') as src:
             p,b,n,u=map(int,next(src).split())
             groups=[tuple(map(int,line.split())) for line in src]

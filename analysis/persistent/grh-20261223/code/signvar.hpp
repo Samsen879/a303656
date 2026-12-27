@@ -1,21 +1,27 @@
 // From here: bash code/signvar.sh 15015 251 12 1000000
-// Included inside Small, after admitting all primes through 31.
+// Included inside Small, after admitting all primes through K.
 void correct(){
     const int limit=SIGNVAR;
-    check(31<=limit&&limit<=10000000);
-    const int primes[]={3,5,7,11,13,17,19,23,29,31};
+    check(K<=limit&&limit<=10000000);
+    vector<int> primes;
+    for(int p=3;p<=K;p+=2){
+        bool ok=true;
+        for(int d:primes)if(p%d==0)ok=false;
+        if(ok)primes.push_back(p);
+    }
+    const int total=int(primes.size());
     vector<int> factors(R);
     for(int a=1;a<R;a++)for(int p:primes)
         if(a%p==0&&R%p==0)factors[a]++;
     for(int p:primes)if(R%p==0)factors[0]++;
     vector<bool> ok(R);
     for(int a=0;a<R;a++)ok[a]=gcd(2*a+1,R)==1;
-    array<int,10> step{};
-    for(int i=0;i<10;i++){
+    vector<int> step(total);
+    for(int i=0;i<total;i++){
         Z v=power(primes[i],u);
         step[i]=int(mpz_sizeinbase(v.get_mpz_t(),2));
     }
-    // A downward bound on (4/3)^t (1-(m/31)^(1/k)) / l^(1+1/k).
+    // A downward bound on (4/3)^t (1-(m/K)^(1/k)) / l^(1+1/k).
     auto credit=[](int l,int t,int k,int m){
         Z b=power(Z(unit)*power(4,t),k),c=power(3,t*k)*power(l,k+1);
         Z z=b/c;
@@ -28,6 +34,8 @@ void correct(){
     fill(z.begin(),z.end(),0);
     vector<int> num(R);
     int count=0;
+    const int slots=total+1;
+    vector<U> c2(slots),c4(slots);
     auto visit=[&](auto&& self,int l,int from,int degree,int many)->void{
         int m=K;
 #ifdef HALF_INDEX
@@ -39,7 +47,7 @@ void correct(){
 #endif
         if(m<K){
             ++count;
-            U c2[11]{},c4[11]{};
+            check(0<=many&&many<slots);
             for(int t=0;t<=many;t++){
                 c2[t]=credit(l,t,2,m);c4[t]=credit(l,t,4,m);
             }
@@ -56,7 +64,7 @@ void correct(){
                 if(++j==common)j=0;
             }
         }
-        for(int i=from;i<10&&l<=limit/primes[i];i++)
+        for(int i=from;i<total&&l<=limit/primes[i];i++)
             self(self,l*primes[i],i,degree+step[i],many+(l%primes[i]!=0));
     };
     visit(visit,1,0,0,0);

@@ -37,11 +37,11 @@ def build(ctx,c,J,cost):
         U[s]=new
     return U
 
-def run(setup0,c,J,tag,t0=None,use_kernel=True):
+def run(setup0,c,J,tag,t0=None,use_kernel=True,calc=build,reprice_half=False):
     ctx,front,cost,top=setup0
     with contextlib.redirect_stdout(io.StringIO()):
         if use_kernel:main,_,cases=first(c)
-    U=build(ctx,c,J,cost)
+    U=calc(ctx,c,J,cost)
     W0=F(0)
     op=lambda a:(root/('price'+a+'.txt')).read_text().splitlines()
     if t0 is not None:
@@ -57,7 +57,7 @@ def run(setup0,c,J,tag,t0=None,use_kernel=True):
     assert cc==c and 38<=k<=j<=J and (c==2)==tag.startswith(('combined','clone','rect'))
     for lift in (0,6):
         cfg=dict(lift=6,highrow=top) if lift else {}
-        z,h,y=val(ctx,tag,c,j,F(v[0],10**15),[k]+v[:5],**cfg,override=U,front=front,kernel=kernel,report=False)
+        z,h,y=val(ctx,tag,c,j,F(v[0],10**15),[k]+v[:5],**cfg,override=U,front=front,kernel=kernel,report=False,reprice_half=reprice_half)
         if use_kernel:
             ratios=dec(main,cases,F(max(z,0),10000))
             assert tuple(v0 for v0,l in ratios)==h
