@@ -1776,12 +1776,12 @@ Lane / sub-task / target: A / 非零目标真实条件均值及偏差 / N-COND
 Headline (one sentence): 共同指标一、$k\le31,q>97$ 的非零型在 $2^{39}$ 后的范数至多 .013218385025235。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): NONZERO (433)–(440) 及 §4 的 (432) 新额度。J=55 四类余项上限 .0821、.0503、.0079、.0140。J=54 改取 .0821、.0482、.0031、.0093。§6 分片 (446) 对 J=54 进一步放至 .0903、.0539、.0076、.0145，对 J=53 可取 .0903、.0532、.0056、.0120，对 J=52 可取 .0903、.0503、.0003、.0056，(449) 进一步把 10 放至 .0026。§6.6 对 J=51 可取 .0903、.0509、.0006、.0114。再用 (537) 可取 .0904、.0520、.0025、.0130。J=50 以 (538) 及 (537) 可取 .0904、.0493、.0014、.0075，10 类按 EIGHT §§3、4.1 可放至 .0090。J=49 结合 REST (539)–(540)，四类可取 .0904、.0459、.0036、.0008。J=48 用 (567)–(572) 对 10 可取 .0006。
+Exact statement(s): NONZERO (433)–(440) 及 §4 的 (432) 新额度。J=55 四类余项上限 .0821、.0503、.0079、.0140。J=54 改取 .0821、.0482、.0031、.0093。§6 分片 (446) 对 J=54 进一步放至 .0903、.0539、.0076、.0145，对 J=53 可取 .0903、.0532、.0056、.0120，对 J=52 可取 .0903、.0503、.0003、.0056，(449) 进一步把 10 放至 .0026。§6.6 对 J=51 可取 .0903、.0509、.0006、.0114。再用 (537) 可取 .0904、.0520、.0025、.0130。J=50 以 (538) 及 (537) 可取 .0904、.0493、.0014、.0075，10 类按 EIGHT §§3、4.1 可放至 .0090。J=49 结合 REST (539)–(540)，四类可取 .0904、.0459、.0036、.0008。J=48 用 (567)–(572) 和 (538) 可取 .0904、.0498、.0006、.0099。
 Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 原 D-CRIT (12) 同一 history、固定 parity 及各标签一个固定目标。对每个只含 $p>2^{39},C=1,k=D/(h,g)\le31,z_p\ne0,q>97$ 的有限子表用 (440)，只需 $(1,1,1)$ 第一族。合并用 TWOMARKS §6 的原全部条件和相应 GRH 域，要求每个 parity、每个 $n\ge39$ 余表的 (336) 左端有有理份额符合 §4 或 §6 对应上限。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 中 D-CRIT §§2–5、10 和 P140 所引 PINNED (R2)，P-GRH-25、26、39、44、100、106、114。
-Proof location (section numbers of this report): NONZERO.md §§1–6。§6 的 53、52、51 行另用后续 P-GRH-117，51 及 52 的 (449) 比较另用 P-GRH-119。EIGHT.md §1 的 (537) 用同样的递推，§4 的 J=50 另用 §2 的 (538)。J=49 用 EIGHT §4.2、REST §5 及 P-GRH-125。J=48 用 TANGENT §5.1 及 P-GRH-129。
+Proof location (section numbers of this report): NONZERO.md §§1–6。§6 的 53、52、51 行另用后续 P-GRH-117，51 及 52 的 (449) 比较另用 P-GRH-119。EIGHT.md §1 的 (537) 用同样的递推，§4 的 J=50 另用 §2 的 (538)。J=49 用 EIGHT §4.2、REST §5 及 P-GRH-125。J=48 用 TANGENT §5.1、P-GRH-129 及 EIGHT §5.2。
 Most fragile step: 两截止之后若仍有共同低位必须先对非负乘积用 (4)，否则按较晚截止、较早截止依次作 Haar 条件平均。不能从偏置期望直接减去完整均值。
-Numerical checks done (what, code location, result): code/firstmean.sh、nonzerovar.sh、firstmean.py、nonzerovar.py、histcheck.py、joint.py。均值 149205 格和偏差 624225 格的独立精确幂循环检查，231 个大素数组、6520 个真实投影对的截止组合通过。code/nonzeroparts.py 核 377 组及 (446)，包含 J=51 时三份独立计算的上整价格。code/intersections.py 核对全部 6 组范围及 11 个 (537) 价。J=50 再由 code/firsteight.py 核对 451903 和 586302 个初值乘积及两个 (537) 价。J=49 四类用 code/receipts/pricepriority_49_12_815_4.txt、pricebonus_49_12_50.txt 和 (537)。
+Numerical checks done (what, code location, result): code/firstmean.sh、nonzerovar.sh、firstmean.py、nonzerovar.py、histcheck.py、joint.py。均值 149205 格和偏差 624225 格的独立精确幂循环检查，231 个大素数组、6520 个真实投影对的截止组合通过。code/nonzeroparts.py 核 377 组及 (446)，包含 J=51 时三份独立计算的上整价格。code/intersections.py 核对全部 6 组范围及 11 个 (537) 价。J=50 再由 code/firsteight.py 核对 451903 和 586302 个初值乘积及两个 (537) 价。J=49 四类用 code/receipts/pricepriority_49_12_815_4.txt、pricebonus_49_12_50.txt 和 (537)。J=48 在 pricemany_48_12_50.txt 和 pricetangent0_48_12_50.txt 再核 299、298 组。
 What this does NOT show: 未支付非零型的任意指标，也没有由 GRH 证明 (336)。
 Inputs still missing for the target: (336) 或 §4 余表的统一验证。
 Suggested target status: PARTIAL
@@ -2010,12 +2010,12 @@ Lane / sub-task / target: A / 原历史的饱和费用及后缀筛 / N-COND
 Headline (one sentence): 用上端支撑线和另一条增量下界，保留原角点递推并在同参数下严格减少 (425) 的证书价格。
 Claim type: PROVED
 Polarity: POSITIVE (toward (N))
-Exact statement(s): TANGENT §§1–4 的 (567) 可代替 (417)，用 (568)–(569) 扣款；在 (570) 下 (571) 仍可用组首及合并层的界，取整按 (572)。§5 首例在 $J=45$ 对 10 给 $W_*\le.041611028884231$。§6 的 (575) 另给同轮一次幂交叉一笔 CRT 扣款及第四个角点，改权例 $W_*\le.032227486281439$。
-Hypotheses / conditions (verbatim): D-CRIT §10 原 (12) 同一历史、同一 parity，一颗一个目标。PAST (419) 取 $\rho=y_q=0$，在 $101\le q\le2^{24}$ 取 $1<m_q<\infty,\ w_q=m_q/(m_q-1),\ \sigma_q\ge0$，$1<v_q\le2,\ t_q=v_q/2,\ b_q=t_q^2-w_q(1-t_q)^2\ge0$。用筛时 $v_q q/w_q$ 非降、EIGHT §3 的权和 (538)，用组时 $0\le c_i(q)\le c_*,\ c_* t_q^2\le b_q$，组内切线参数不变。首例为 TANGENT §5 分段和 $u=3,B=38$。§6 另用 (573)–(574) 的两条非降条件及 $g_q\le w_0$，(575) 用原 §3 同一 CRT 表、$F_3=F_1\cap F_2$，取 §6.4 的整套参数。这些局部断言不需要 GRH。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10，P-GRH-112、113、114 的无条件递推及 P-GRH-117、119。
-Proof location (section numbers of this report): TANGENT.md §§1–6。
+Exact statement(s): TANGENT §§1–4 的 (567) 可代替 (417)，用 (568)–(569) 扣款；在 (570) 下 (571) 仍可用组首及合并层的界，取整按 (572)。§5 首例在 $J=45$ 对 10 给 $W_*\le.041611028884231$。§6 的 (575) 另给同轮一次幂交叉一笔 CRT 扣款及第四个角点，改权例 $W_*\le.032227486281439$。§7 (597) 允许再加入十六颗的共同筛除。
+Hypotheses / conditions (verbatim): D-CRIT §10 原 (12) 同一历史、同一 parity，一颗一个目标。PAST (419) 取 $\rho=y_q=0$，在 $101\le q\le2^{24}$ 取 $1<m_q<\infty,\ w_q=m_q/(m_q-1),\ \sigma_q\ge0$，$1<v_q\le2,\ t_q=v_q/2,\ b_q=t_q^2-w_q(1-t_q)^2\ge0$。用筛时 $v_q q/w_q$ 非降、EIGHT §3 的权和 (538)，用组时 $0\le c_i(q)\le c_*,\ c_* t_q^2\le b_q$，组内切线参数不变。首例为 TANGENT §5 分段和 $u=3,B=38$。§6 另用 (573)–(574) 的两条非降条件及 $g_q\le w_0$，(575) 用原 §3 同一 CRT 表、$F_3=F_1\cap F_2$，取 §6.4 的整套参数。§7 改取 §7.1 参数，在三个乘子上均用 REST §2 的附加项，$s$ 取 REST §3 定义，此时允许 $c_i$ 带符号，(570) 只用上界。这些局部断言不需要 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10，P-GRH-112、113、114 的无条件递推及 P-GRH-117、119。八表另用 P-GRH-125。
+Proof location (section numbers of this report): TANGENT.md §§1–7。
 Most fragile step: 不能直接在 (567) 的尖角使用 (449) 的单调性，须换成 (568) 并分别检查 (571) 的两项对组参数的单调性。
-Numerical checks done (what, code location, result): code/tangent.py 核 64035 个标量点、57888 次归一费率；code/firsteight.py 逆像重算小表 5400 格及 28774 次初始分配。斜率 2 逐整数复现原表，改斜率后 $W_*$ 证书上端降低 .00282954 以上。四角点另验 7200 格、16384 组系数。
+Numerical checks done (what, code location, result): code/tangent.py 核 64035 个标量点、57888 次归一费率；code/firsteight.py 逆像重算小表 5400 格及 28774 次初始分配。斜率 2 逐整数复现原表，改斜率后 $W_*$ 证书上端降低 .00282954 以上。四角点另验 7200 格、16384 组系数。combinedparam.py 与 firsteight.py 核八表的 14400 个输出及 28774 次初始分配。
 What this does NOT show: 第一行的价格未通过 .04 门槛，不能推断真实的 (12) 超支。
 Inputs still missing for the target: 覆盖余下的桥段及全部指标的无界估计。
 Suggested target status: PARTIAL
