@@ -83,3 +83,15 @@ python3 -I -B -S code/fold.py check .work/low256_512_10_11.csv
 ~~~
 
 第 10 片 65682570 颗，耗时 2032.94 秒，峰值 936300 KiB。
+
+~~~sh
+for s in 11 12
+do
+    bash code/low.sh 256 512 "$s" "$((s+1))"
+    file="low256_512_${s}_$((s+1)).csv"
+    cmp ".work/$file" "code/receipts/$file"
+    python3 -I -B -S code/fold.py check ".work/$file"
+done
+~~~
+
+第 11、12 片分别为 109807595、110031706 颗。墙钟 3128.91、2889.80 秒，峰值 817004、669808 KiB。各自只合并第 256 至 511 块的新段，交叉尚须在定价时加入。
