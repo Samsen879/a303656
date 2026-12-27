@@ -26,9 +26,15 @@ constexpr int selected[]={3,5,7,11,13,17,19,23};
 struct Decision{int8_t k;uint8_t r[3];};
 struct Row{
     D bill=0,gross=0,cut=0,penalty=0,both=0,one0=0,one1=0,zero=0,line=0,dc=0,dw=0,ds=0,dv=0;
+#ifdef SHIFTPRICE
+    D derivative=0;
+#endif
     void print(int p,int q)const{
         cout<<p<<" "<<q;
         for(auto v:{bill,gross,cut,penalty,both,one0,one1,zero,line,dc,dw,ds,dv})cout<<" "<<v;
+#ifdef SHIFTPRICE
+        cout<<" "<<derivative;
+#endif
         cout<<"\n";
     }
 };
@@ -154,6 +160,10 @@ void stage(const Group&g,Decision* act){
                     bool top=g1>g0-pen;
                     D gross=top?g1:g0;
                     if(top)pen=0;
+#ifdef SHIFTPRICE
+                    // y=eta/q: derivative of the payment with respect to eta.
+                    if(!top)row.derivative+=gain*2*lam*e/tau;
+#endif
 #ifdef PATHCOST
                     pathcost::data.add(gain,i,j,cnt,p,gross-pen,cut,y,a,w,w*lam,D(ac.r[h])/bins,coeff,marked,J);
 #endif
@@ -195,7 +205,11 @@ void solve(){
     for(auto&x:V1)fill(x.begin(),x.end(),0.);
     swap(V0,V1);seed(0,1,1.);
     for(int h=0;h<3;h++)cost0+=inner_product(V0[h].begin(),V0[h].end(),V1[h].begin(),0.);
-    cout<<setprecision(14)<<"p q bill gross cut penalty both one0 one1 none line dc dw ds dv\n";
+    cout<<setprecision(14)<<"p q bill gross cut penalty both one0 one1 none line dc dw ds dv";
+#ifdef SHIFTPRICE
+    cout<<" shift";
+#endif
+    cout<<"\n";
     for(int i=0;i<int(ps.size());i++)stage<false>(ps[i],actions.data()+i*size0);
     D end=0;
     for(int h=0;h<3;h++)for(int k=0;k<size0;k++)end+=V0[h][k]*last(k/A);

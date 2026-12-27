@@ -1616,12 +1616,12 @@ Lane / sub-task / target: A / 用原历史控制 (12) 的剩余算术条件 / N-
 Headline (one sentence): (417) 同时计算当前零线与分布变化，给 (336) 的可选放宽 (421) 及旧集 17 段历史费用。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): 同一历史上 (419) 成立，不用 GRH。下述两个条件足以推出 (12) 的新集部分和 (N)。第二个条件包含 P-GRH-100 的充分范围。PASTFIX (632) 及其 §2 可上界旧集在 (419) 中的转移价，$q>997$ 的四种范数 ≤.015223953595。
+Exact statement(s): 同一历史上 (419) 成立，不用 GRH。下述两个条件足以推出 (12) 的新集部分和 (N)。第二个条件包含 P-GRH-100 的充分范围。PASTFIX (632) 及其 §2 可上界旧集在 (419) 中的转移价，$q>997$ 的四种范数 ≤.015223953595。另可用 (829)–(831) 逐行计价，取 OLDSHIFT §3 的 10 例，旧集前十二段加权上界为 .001424248347954，同时改动 (418) 的奖励。
 Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另需对每个 $c=00,01,10,11$ 与整数 $n\ge39$，在 BLEND §1 三组付款后可取有理数 $0\le v_p\le\chi_{0p}$，把零型权 $v_p/q_p^{v_{q_p}(D_p)}$ 按 (418) 计算，(334)–(336) 在 $\chi_{0p}-v_p,\chi_{1p}$ 上可取合格有理份额 $u_{ip}$。按 PAST §3 任一套参数，$A\le1/5$，$B+W_*+.4A-\rho A^2<.04$，各常数、分组与插值同该处。固定原 schedule C、parity、每颗一次指定目标及同一全体新旧历史。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–6、10 和 fibrekit，P-GRH-79、91、95、100、107。旧集改进另用 P-GRH-93、94。
-Proof location (section numbers of this report): PAST.md §§1–4，PASTFIX.md §§1–2。
+Proof location (section numbers of this report): PAST.md §§1–4，PASTFIX.md §§1–2，OLDSHIFT.md §§1–3。
 Most fragile step: (420) 在 $wx<h$ 的二阶系数用 $s\le1$，对 $r$ 取上确界时必须有联合的 supermodularity。最外层内积界不能当成范数。
-Numerical checks done (what, code location, result): code/past.sh 核旧集 330252 颗、53016710 个有序项，$q>997$ 旧项四类范数均 ≤.015829065077。code/allowold.py 核 46512 个标量点、36 个小面板、3936 个集合不等式。pastfixed.sh、pastfixed.py 复核 77638 轮及样本 2648 项与 1628 组选择。
+Numerical checks done (what, code location, result): code/past.sh 核旧集 330252 颗、53016710 个有序项，$q>997$ 旧项四类范数均 ≤.015829065077。code/allowold.py 核 46512 个标量点、36 个小面板、3936 个集合不等式。pastfixed.sh、pastfixed.py 复核 77638 轮及样本 2648 项与 1628 组选择。oldshift.sh 复核 658 轮，独立样本 13272 次选择与 k 组合全部通过。
 What this does NOT show: 未在真实无穷尾部得到 (421)，未更改旧集证书或 1/25 门槛。
 Inputs still missing for the target: 无界截断上 (421) 所需的剩余标签上界。
 Suggested target status: PARTIAL

@@ -1,5 +1,6 @@
 """Here after past.sh and pastfixed.sh: python3 -I -B -S code/pastfixed.py 32768
 Also: python3 -I -B -S code/pastfixed.py 32768 test
+Old-row variant: python3 -I -B -S code/pastfixed.py 32768 test shift
 """
 from fractions import Fraction as F
 from math import ceil,gcd,lcm,prod,isqrt
@@ -107,8 +108,11 @@ def verify(ex):
         den=3**10*prod(F(4,3) if l<=31 else F(2) for l in set(fac(x[-1]))|set(fac(y[-1])))
         assert int(den)==den
         return [int(den)*ceil(F(z,2**32)) for z in (a*h*c,mixed(x,y),mixed(y,x),db)]
+    shifted="shift" in sys.argv
     ctr=Counter();panels=[]
     wanted={37,41,47,53,101,251,401,601,1009,2003,4001,9973,100003,4999523}
+    if shifted:
+        wanted={q for q in wanted if q<=4999}|{59,71,97,137,151,181,199,223,307,397,499,997,1999,4999}
     for q,gg in groupby(src('pastlabels'),lambda t:t[1]):
         if q not in wanted:continue
         a=list(gg)
@@ -119,6 +123,10 @@ def verify(ex):
     exe=f'.work/pastfixed_{ex}'
     ans=subprocess.check_output([exe,str(ex)],input=inp,text=True,stderr=subprocess.DEVNULL).splitlines()
     assert len(ans)==len(panels)+1
+    if shifted:
+        checks=subprocess.check_output(['.work/oldshift_4999','4999'],input=inp,text=True,stderr=subprocess.DEVNULL).splitlines()
+        assert len(checks)==len(panels)
+        results=iter(checks)
     for table,output in zip(panels,ans):
         v=[row[0] for row in table]
         q,n,*vals=map(int,output.split(','))
@@ -153,6 +161,44 @@ def verify(ex):
                     z+=max(0,cost(p,t,ref[i],ref[j])+cost(p,t,1,1)-cost(p,t,1,ref[j])-cost(p,t,ref[i],1))
                 other+=max(0,z)
             assert best<=min(star,other)==vals[o]
+            if shifted and o==2:
+                q0,n0,f0,off,*st=map(int,next(results).split(','))
+                assert (q0,n0,f0)==(q,n,vals[o]) and len(st)==7 and st[0]==star
+                def row(p,i):
+                    return sorted([cost(p,p,i,i)]+[max(cost(p,t,i,j) for j in opt[t]) for t in v if p!=t])
+                for k in range(7):
+                    assert st[k]==sum(max(sum(row(p,i)[:max(0,n-k)]) for i in opt[p]) for p in v)
+                    ctr['row']+=n
+                def diagonal(k):
+                    return sum(cost(p,p,i,i) for p,i in zip(v,k))
+                offbase=value(ref)-diagonal(ref)
+                offstar=sum(max(sum(max(cost(p,t,i,j) for j in opt[t]) for t in v if p!=t)
+                            for i in opt[p]) for p in v)
+                total=offbase
+                def delta(i):
+                    r=list(ref);r[i]=1
+                    return value(r)-diagonal(r)-offbase
+                for i,p in enumerate(v):
+                    z=delta(i)
+                    for j,t in enumerate(v):
+                        if i==j:continue
+                        a=list(ref);a[i]=a[j]=1
+                        diff=value(a)-diagonal(a)-offbase-delta(i)-delta(j)
+                        assert diff%2==0
+                        z+=max(0,diff//2)
+                    total+=max(0,z)
+                assert min(offstar,total)==off
+                for k in product(*(opt[p] for p in v)):
+                    assert value(k)-diagonal(k)<=off
+                    for z in range(7):
+                        def selected(p,i):
+                            r=sorted(((cost(p,p,i,i) if t==p else max(cost(p,t,i,f) for f in opt[t])),
+                                      cost(p,t,i,j)) for t,j in zip(v,k))
+                            return sum(b for a,b in r[:max(0,n-z)])
+                        keep=sum(selected(p,i) for p,i in zip(v,k))
+                        assert keep<=st[z]
+                        ctr['kept']+=1
+    if shifted:print('shifted row maxima, complete assignments x k',ctr['row'],ctr['kept'])
     print('checked groups labels edges choices literal orbits',len(panels),sum(map(len,panels)),*(ctr[k] for k in ('edges','assign','literal','orbits')))
 if __name__=='__main__':
     ex=int(sys.argv[1])
