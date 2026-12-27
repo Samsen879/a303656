@@ -6547,5 +6547,270 @@
       "Small.compare12"
     ],
     "test": "14 和 2 是实际平移。两种次序的差都取 12，κ₂=5/4，相关系数 40/3。用 Y=1,a=4 时还有 1/3 的奇除数尾和 3/2 的二进损失。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.main_bound",
+    "refs": [
+      "VR:26-28"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L50–67（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17) 和 [原文 PDF 第 18 页 L4–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。对零差显式置 coeff 0=0，先选 Y 使经验尾足够小，再选 a 使 loss 足够小，固定模数后让 X→∞。有限投影的二阶矩均不超过 C。此上界无条件。",
+    "examples": [
+      "Small.finite64",
+      "Small.mean64"
+    ],
+    "test": "X=64 时只有两种内平移，平均系数恰为 2。Y=1 时奇除数尾为零，a=5 的有限核均值至少 5/4。另核验 q=120 的实际收敛常数。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.second_le_C",
+    "refs": [
+      "VR:26-28"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L50–67（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17) 和 [原文 PDF 第 18 页 L4–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。对零差显式置 coeff 0=0，先选 Y 使经验尾足够小，再选 a 使 loss 足够小，固定模数后让 X→∞。有限投影的二阶矩均不超过 C。此上界无条件。",
+    "examples": [
+      "Small.finite64",
+      "Small.mean64"
+    ],
+    "test": "X=64 时只有两种内平移，平均系数恰为 2。Y=1 时奇除数尾为零，a=5 的有限核均值至少 5/4。另核验 q=120 的实际收敛常数。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.main_upper",
+    "refs": [
+      "VR:26-28"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L50–67（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17) 和 [原文 PDF 第 18 页 L4–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。对零差显式置 coeff 0=0，先选 Y 使经验尾足够小，再选 a 使 loss 足够小，固定模数后让 X→∞。有限投影的二阶矩均不超过 C。此上界无条件。",
+    "examples": [
+      "Small.finite64",
+      "Small.mean64"
+    ],
+    "test": "X=64 时只有两种内平移，平均系数恰为 2。Y=1 时奇除数尾为零，a=5 的有限核均值至少 5/4。另核验 q=120 的实际收敛常数。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.avg_error",
+    "refs": [
+      "VR:23-24"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L35–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。把闭窗口长度修正 scale=(X+1)/X 保留在主项上。全部不等平移平均误差由 rem 控制，等平移用 tieMass。前者只用 uniform A，它在 Corr.specialize 中从 Chamizo2022 推出。",
+    "examples": [
+      "Small.avg64",
+      "Small.mean64",
+      "Small.corr64_off"
+    ],
+    "test": "X=64 的 65 项逐项用有序带符号整数对计数，异平移均值为 13/4，主项修正后为 65/16，误差恰为 13/16。等平移均值贡献 15，原矩形均方 133/8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.moment_error",
+    "refs": [
+      "VR:23-24"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L35–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。把闭窗口长度修正 scale=(X+1)/X 保留在主项上。全部不等平移平均误差由 rem 控制，等平移用 tieMass。前者只用 uniform A，它在 Corr.specialize 中从 Chamizo2022 推出。",
+    "examples": [
+      "Small.avg64",
+      "Small.mean64",
+      "Small.corr64_off"
+    ],
+    "test": "X=64 的 65 项逐项用有序带符号整数对计数，异平移均值为 13/4，主项修正后为 65/16，误差恰为 13/16。等平移均值贡献 15，原矩形均方 133/8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.box_upper",
+    "refs": [
+      "VR:23-24"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L35–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。把闭窗口长度修正 scale=(X+1)/X 保留在主项上。全部不等平移平均误差由 rem 控制，等平移用 tieMass。前者只用 uniform A，它在 Corr.specialize 中从 Chamizo2022 推出。",
+    "examples": [
+      "Small.avg64",
+      "Small.mean64",
+      "Small.corr64_off"
+    ],
+    "test": "X=64 的 65 项逐项用有序带符号整数对计数，异平移均值为 13/4，主项修正后为 65/16，误差恰为 13/16。等平移均值贡献 15，原矩形均方 133/8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.weighted_bound",
+    "refs": [
+      "VR:29-29"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。逐点使用 W 的实际分母、W 非负与两块之和上界。平方时以 t=√L₅ 分配交叉项，边界项 ≤1296D(1+√L₅)/L₅。故任意 b>C 都是充分大窗口的严格上界。",
+    "examples": [
+      "Small.avg64",
+      "Small.strip64"
+    ],
+    "test": "X=64 时取 t=1，以 133/8 和严格为正的外层均方控制 W²。外层含恰好贡献 r₂(0) 的点。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.W_upper",
+    "refs": [
+      "VR:29-29"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。逐点使用 W 的实际分母、W 非负与两块之和上界。平方时以 t=√L₅ 分配交叉项，边界项 ≤1296D(1+√L₅)/L₅。故任意 b>C 都是充分大窗口的严格上界。",
+    "examples": [
+      "Small.avg64",
+      "Small.strip64"
+    ],
+    "test": "X=64 时取 t=1，以 133/8 和严格为正的外层均方控制 W²。外层含恰好贡献 r₂(0) 的点。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.mixed_lower",
+    "refs": [
+      "VR:28-28"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。由一阶矩、周期平方均值和平方非负先在固定模数上给出下界，再用 j! 上的二阶矩趋于 C。无外部前提。",
+    "examples": [
+      "Small.mixed2"
+    ],
+    "test": "W² 在 [2,4] 除以 2 的实测均值为 93/8。模 120 混合矩极限是 π²·107/96，故 energy 1>0 且 W² 的窗口均值最终严格超过 π²。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.W_lower",
+    "refs": [
+      "VR:28-28"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。由一阶矩、周期平方均值和平方非负先在固定模数上给出下界，再用 j! 上的二阶矩趋于 C。无外部前提。",
+    "examples": [
+      "Small.mixed2"
+    ],
+    "test": "W² 在 [2,4] 除以 2 的实测均值为 93/8。模 120 混合矩极限是 π²·107/96，故 energy 1>0 且 W² 的窗口均值最终严格超过 π²。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.second_of_uniform",
+    "refs": [
+      "V:17-21",
+      "VR:23-29"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L26–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 和 [原文 PDF 第 30 页 L30–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。合并上下极限，得到项目原有的 Second，再用 I3_iff_second 与 V_by_moments。First 无条件，统一误差由 Chamizo2022 专门化，未使用 PS02、LP 或任何数值证书。",
+    "examples": [
+      "Small.avg64",
+      "Small.mixed2",
+      "Small.window120",
+      "Small.endpoints8"
+    ],
+    "test": "分别在闭窗口实际代入误差界、验证混合矩下界、以非恒定的模 120 profile 检验有限层误差极限，并用 X=8 交叉检查两个前缀。实例只验证相应有限假设，不把全称相关定理当作已证。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.second_of_Chamizo",
+    "refs": [
+      "V:17-21",
+      "VR:23-29"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L26–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 和 [原文 PDF 第 30 页 L30–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。合并上下极限，得到项目原有的 Second，再用 I3_iff_second 与 V_by_moments。First 无条件，统一误差由 Chamizo2022 专门化，未使用 PS02、LP 或任何数值证书。",
+    "examples": [
+      "Small.avg64",
+      "Small.mixed2",
+      "Small.window120",
+      "Small.endpoints8"
+    ],
+    "test": "分别在闭窗口实际代入误差界、验证混合矩下界、以非恒定的模 120 profile 检验有限层误差极限，并用 X=8 交叉检查两个前缀。实例只验证相应有限假设，不把全称相关定理当作已证。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.I3_of_Chamizo",
+    "refs": [
+      "V:17-21",
+      "VR:23-29"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L26–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 和 [原文 PDF 第 30 页 L30–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。合并上下极限，得到项目原有的 Second，再用 I3_iff_second 与 V_by_moments。First 无条件，统一误差由 Chamizo2022 专门化，未使用 PS02、LP 或任何数值证书。",
+    "examples": [
+      "Small.avg64",
+      "Small.mixed2",
+      "Small.window120",
+      "Small.endpoints8"
+    ],
+    "test": "分别在闭窗口实际代入误差界、验证混合矩下界、以非恒定的模 120 profile 检验有限层误差极限，并用 X=8 交叉检查两个前缀。实例只验证相应有限假设，不把全称相关定理当作已证。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.V_of_Chamizo",
+    "refs": [
+      "V:17-21",
+      "VR:23-29"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L26–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 和 [原文 PDF 第 30 页 L30–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。合并上下极限，得到项目原有的 Second，再用 I3_iff_second 与 V_by_moments。First 无条件，统一误差由 Chamizo2022 专门化，未使用 PS02、LP 或任何数值证书。",
+    "examples": [
+      "Small.avg64",
+      "Small.mixed2",
+      "Small.window120",
+      "Small.endpoints8"
+    ],
+    "test": "分别在闭窗口实际代入误差界、验证混合矩下界、以非恒定的模 120 profile 检验有限层误差极限，并用 X=8 交叉检查两个前缀。实例只验证相应有限假设，不把全称相关定理当作已证。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.inner_mixed",
+    "refs": [
+      "VR:28-29"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L50–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 18 页 L4–11（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 和 [原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。V14 给出 (14) 右侧主项的极限，V15 给出内矩形均方极限。V21 以 W 与内矩形直接比较，得到均方差趋零，对应 (21) 和前面矩形替换的合并定性结论。没有声称 (21) 的定量速率。",
+    "examples": [
+      "Small.mean64",
+      "Small.avg64",
+      "Small.mixed2"
+    ],
+    "test": "分别核对 X=64 内层各项、完整 W 的带权比较和非零混合矩，保留分母 X。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.inner_lower",
+    "refs": [
+      "VR:28-29"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L50–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 18 页 L4–11（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 和 [原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。V14 给出 (14) 右侧主项的极限，V15 给出内矩形均方极限。V21 以 W 与内矩形直接比较，得到均方差趋零，对应 (21) 和前面矩形替换的合并定性结论。没有声称 (21) 的定量速率。",
+    "examples": [
+      "Small.mean64",
+      "Small.avg64",
+      "Small.mixed2"
+    ],
+    "test": "分别核对 X=64 内层各项、完整 W 的带权比较和非零混合矩，保留分母 X。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.V14",
+    "refs": [
+      "VR:28-29"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L50–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 18 页 L4–11（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 和 [原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。V14 给出 (14) 右侧主项的极限，V15 给出内矩形均方极限。V21 以 W 与内矩形直接比较，得到均方差趋零，对应 (21) 和前面矩形替换的合并定性结论。没有声称 (21) 的定量速率。",
+    "examples": [
+      "Small.mean64",
+      "Small.avg64",
+      "Small.mixed2"
+    ],
+    "test": "分别核对 X=64 内层各项、完整 W 的带权比较和非零混合矩，保留分母 X。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.V15",
+    "refs": [
+      "VR:28-29"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L50–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 18 页 L4–11（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 和 [原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。V14 给出 (14) 右侧主项的极限，V15 给出内矩形均方极限。V21 以 W 与内矩形直接比较，得到均方差趋零，对应 (21) 和前面矩形替换的合并定性结论。没有声称 (21) 的定量速率。",
+    "examples": [
+      "Small.mean64",
+      "Small.avg64",
+      "Small.mixed2"
+    ],
+    "test": "分别核对 X=64 内层各项、完整 W 的带权比较和非零混合矩，保留分母 X。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.V21",
+    "refs": [
+      "VR:28-29"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L50–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 18 页 L4–11（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 和 [原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。V14 给出 (14) 右侧主项的极限，V15 给出内矩形均方极限。V21 以 W 与内矩形直接比较，得到均方差趋零，对应 (21) 和前面矩形替换的合并定性结论。没有声称 (21) 的定量速率。",
+    "examples": [
+      "Small.mean64",
+      "Small.avg64",
+      "Small.mixed2"
+    ],
+    "test": "分别核对 X=64 内层各项、完整 W 的带权比较和非零混合矩，保留分母 X。"
   }
 ]

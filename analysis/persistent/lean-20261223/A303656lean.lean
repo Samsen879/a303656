@@ -226,3 +226,9 @@ public import A303656lean.LayerExample
 public import A303656lean.PriceSum
 public import A303656lean.KernelComparison
 public import A303656lean.ComparisonExample
+public import A303656lean.MainAverage
+public import A303656lean.BoxMoment
+public import A303656lean.WindowSecond
+public import A303656lean.BoxLimit
+public import A303656lean.Box64
+public import A303656lean.MomentExample

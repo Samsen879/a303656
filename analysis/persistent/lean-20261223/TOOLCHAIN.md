@@ -80,3 +80,5 @@ G2 运行 `python3 -I -B code/window_sample.py --check`。由 `code/WindowEval.l
 G3 的四段平移相关样本由 `python3 -I -B code/chamizo_sample.py --check` 复核。固定 1≤m≤1024 和 21 个整数上端，另对 4≤X≤256 全部满足内层范围的平移对做闭窗口比较。该脚本不使用任何未证输入。
 
 G3b 的等范数和碰撞例子在 [TieExample.lean](A303656lean/TieExample.lean) 用内核化简及已证估计检查。默认目标 `lake --wfail build` 18917 jobs 通过，`audit.py --incremental` 覆盖 600 条声明，`check_sources.py --core` 继续单独导入并检查 323 项。
+
+G3d 直接导入锁定版本的 `Mathlib.NumberTheory.ZetaValues`，用 `hasSum_zeta_two` 筛出有限乘积下界。G3e 的 [Box64](A303656lean/Box64.lean) 先证明窗口所需的所有坐标绝对值至多 11，再用 `decide +kernel` 数出 65 项。它位于默认构建和 replay 的覆盖范围内。算得交叉和 208、两条平方和之和 3840。

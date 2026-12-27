@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 491 个主定理条目，连同实例共检查 635 个不同声明。
+共 510 个主定理条目，连同实例共检查 659 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -7372,6 +7372,323 @@ AC.Small.compare12 : 17 / 6 ≤ ∑ j ∈ Finset.range 4, AC.Quad.price 96 12 (2
 共用前文实例 `AC.Small.diff12`。
 
 共用前文实例 `AC.Small.compare12`。
+
+## F8 · `AC.Corr.main_bound`
+
+```text
+#print axioms AC.Corr.main_bound
+'AC.Corr.main_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=64 时只有两种内平移，平均系数恰为 2。Y=1 时奇除数尾为零，a=5 的有限核均值至少 5/4。另核验 q=120 的实际收敛常数。
+
+[`AC.Small.finite64`](A303656lean/MomentExample.lean#L51)
+
+```text
+AC.Small.finite64 : (AC.Window.mean (AC.Corr.pairBox 64) fun z => AC.Corr.tailMass 1 (AC.Corr.gap z)) = 0 ∧
+  5 / 4 ≤ AC.Window.mean (AC.Corr.pairBox 64) (AC.Corr.finiteMain (AC.Corr.modulus 1 5)) ∧
+    Filter.Tendsto (fun X => AC.Window.mean (AC.Corr.pairBox X) (AC.Corr.finiteMain 120)) Filter.atTop
+      (nhds (Real.pi ^ 2 * (107 / 96)))
+#print axioms AC.Small.finite64
+'AC.Small.finite64' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[`AC.Small.mean64`](A303656lean/MomentExample.lean#L19)
+
+```text
+AC.Small.mean64 : AC.Corr.mainAvg 64 = 2 ∧ AC.Corr.tieMass 64 = 15 ∧ AC.Corr.moment 64 (AC.Window.box 64) = 133 / 8
+#print axioms AC.Small.mean64
+'AC.Small.mean64' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Corr.second_le_C`
+
+```text
+#print axioms AC.Corr.second_le_C
+'AC.Corr.second_le_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=64 时只有两种内平移，平均系数恰为 2。Y=1 时奇除数尾为零，a=5 的有限核均值至少 5/4。另核验 q=120 的实际收敛常数。
+
+共用前文实例 `AC.Small.finite64`。
+
+共用前文实例 `AC.Small.mean64`。
+
+## F8 · `AC.Corr.main_upper`
+
+```text
+#print axioms AC.Corr.main_upper
+'AC.Corr.main_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=64 时只有两种内平移，平均系数恰为 2。Y=1 时奇除数尾为零，a=5 的有限核均值至少 5/4。另核验 q=120 的实际收敛常数。
+
+共用前文实例 `AC.Small.finite64`。
+
+共用前文实例 `AC.Small.mean64`。
+
+## F8 · `AC.Corr.avg_error`
+
+```text
+#print axioms AC.Corr.avg_error
+'AC.Corr.avg_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=64 的 65 项逐项用有序带符号整数对计数，异平移均值为 13/4，主项修正后为 65/16，误差恰为 13/16。等平移均值贡献 15，原矩形均方 133/8。
+
+[`AC.Small.avg64`](A303656lean/MomentExample.lean#L34)
+
+```text
+AC.Small.avg64 : (∀ z ∈ AC.Corr.unequal 64,
+    |AC.Corr.value 64 z - AC.Corr.scale 64 * AC.Corr.coeff (AC.Corr.gap z)| ≤ 13 / 16) ∧
+  |AC.Corr.moment 64 (AC.Window.box 64) - AC.Corr.scale 64 * AC.Corr.mainAvg 64| ≤ AC.Corr.tieMass 64 + 13 / 16 ∧
+    AC.Limit.empirical (fun n => AC.Limit.W n ^ 2) 64 ≤ 2 * (133 / 8) + 2 * AC.Corr.moment 64 (AC.Window.strip 64)
+#print axioms AC.Small.avg64
+'AC.Small.avg64' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.mean64`。
+
+[`AC.Small.corr64_off`](A303656lean/Box64.lean#L46)
+
+```text
+AC.Small.corr64_off : AC.Corr.corr 64 4 2 = 13 / 4
+#print axioms AC.Small.corr64_off
+'AC.Small.corr64_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Corr.moment_error`
+
+```text
+#print axioms AC.Corr.moment_error
+'AC.Corr.moment_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=64 的 65 项逐项用有序带符号整数对计数，异平移均值为 13/4，主项修正后为 65/16，误差恰为 13/16。等平移均值贡献 15，原矩形均方 133/8。
+
+共用前文实例 `AC.Small.avg64`。
+
+共用前文实例 `AC.Small.mean64`。
+
+共用前文实例 `AC.Small.corr64_off`。
+
+## F8 · `AC.Corr.box_upper`
+
+```text
+#print axioms AC.Corr.box_upper
+'AC.Corr.box_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=64 的 65 项逐项用有序带符号整数对计数，异平移均值为 13/4，主项修正后为 65/16，误差恰为 13/16。等平移均值贡献 15，原矩形均方 133/8。
+
+共用前文实例 `AC.Small.avg64`。
+
+共用前文实例 `AC.Small.mean64`。
+
+共用前文实例 `AC.Small.corr64_off`。
+
+## F8 · `AC.Corr.weighted_bound`
+
+```text
+#print axioms AC.Corr.weighted_bound
+'AC.Corr.weighted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=64 时取 t=1，以 133/8 和严格为正的外层均方控制 W²。外层含恰好贡献 r₂(0) 的点。
+
+共用前文实例 `AC.Small.avg64`。
+
+共用前文实例 `AC.Small.strip64`。
+
+## F8 · `AC.Corr.W_upper`
+
+```text
+#print axioms AC.Corr.W_upper
+'AC.Corr.W_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=64 时取 t=1，以 133/8 和严格为正的外层均方控制 W²。外层含恰好贡献 r₂(0) 的点。
+
+共用前文实例 `AC.Small.avg64`。
+
+共用前文实例 `AC.Small.strip64`。
+
+## F8 · `AC.Limit.mixed_lower`
+
+```text
+#print axioms AC.Limit.mixed_lower
+'AC.Limit.mixed_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+W² 在 [2,4] 除以 2 的实测均值为 93/8。模 120 混合矩极限是 π²·107/96，故 energy 1>0 且 W² 的窗口均值最终严格超过 π²。
+
+[`AC.Small.mixed2`](A303656lean/MomentExample.lean#L66)
+
+```text
+AC.Small.mixed2 : AC.Limit.empirical (fun n => AC.Limit.W n ^ 2) 2 = 93 / 8 ∧
+  2 * AC.Limit.empirical (fun n => AC.Limit.W n * AC.Limit.profile 120 n) 2 -
+        AC.Limit.empirical (fun n => AC.Limit.profile 120 n ^ 2) 2 ≤
+      93 / 8 ∧
+    Filter.Tendsto (AC.Limit.empirical fun n => AC.Limit.W n * AC.Limit.profile 120 n) Filter.atTop
+        (nhds (Real.pi ^ 2 * (107 / 96))) ∧
+      0 < AC.Limit.energy 1 ∧ ∀ᶠ (X : ℕ) in Filter.atTop, Real.pi ^ 2 < AC.Limit.empirical (fun n => AC.Limit.W n ^ 2) X
+#print axioms AC.Small.mixed2
+'AC.Small.mixed2' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Limit.W_lower`
+
+```text
+#print axioms AC.Limit.W_lower
+'AC.Limit.W_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+W² 在 [2,4] 除以 2 的实测均值为 93/8。模 120 混合矩极限是 π²·107/96，故 energy 1>0 且 W² 的窗口均值最终严格超过 π²。
+
+共用前文实例 `AC.Small.mixed2`。
+
+## F8 · `AC.Limit.second_of_uniform`
+
+```text
+#print axioms AC.Limit.second_of_uniform
+'AC.Limit.second_of_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+分别在闭窗口实际代入误差界、验证混合矩下界、以非恒定的模 120 profile 检验有限层误差极限，并用 X=8 交叉检查两个前缀。实例只验证相应有限假设，不把全称相关定理当作已证。
+
+共用前文实例 `AC.Small.avg64`。
+
+共用前文实例 `AC.Small.mixed2`。
+
+共用前文实例 `AC.Small.window120`。
+
+共用前文实例 `AC.Small.endpoints8`。
+
+## F8 · `AC.Limit.second_of_Chamizo`
+
+```text
+#print axioms AC.Limit.second_of_Chamizo
+'AC.Limit.second_of_Chamizo' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+分别在闭窗口实际代入误差界、验证混合矩下界、以非恒定的模 120 profile 检验有限层误差极限，并用 X=8 交叉检查两个前缀。实例只验证相应有限假设，不把全称相关定理当作已证。
+
+共用前文实例 `AC.Small.avg64`。
+
+共用前文实例 `AC.Small.mixed2`。
+
+共用前文实例 `AC.Small.window120`。
+
+共用前文实例 `AC.Small.endpoints8`。
+
+## F8 · `AC.Limit.I3_of_Chamizo`
+
+```text
+#print axioms AC.Limit.I3_of_Chamizo
+'AC.Limit.I3_of_Chamizo' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+分别在闭窗口实际代入误差界、验证混合矩下界、以非恒定的模 120 profile 检验有限层误差极限，并用 X=8 交叉检查两个前缀。实例只验证相应有限假设，不把全称相关定理当作已证。
+
+共用前文实例 `AC.Small.avg64`。
+
+共用前文实例 `AC.Small.mixed2`。
+
+共用前文实例 `AC.Small.window120`。
+
+共用前文实例 `AC.Small.endpoints8`。
+
+## F8 · `AC.Limit.V_of_Chamizo`
+
+```text
+#print axioms AC.Limit.V_of_Chamizo
+'AC.Limit.V_of_Chamizo' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+分别在闭窗口实际代入误差界、验证混合矩下界、以非恒定的模 120 profile 检验有限层误差极限，并用 X=8 交叉检查两个前缀。实例只验证相应有限假设，不把全称相关定理当作已证。
+
+共用前文实例 `AC.Small.avg64`。
+
+共用前文实例 `AC.Small.mixed2`。
+
+共用前文实例 `AC.Small.window120`。
+
+共用前文实例 `AC.Small.endpoints8`。
+
+## F8 · `AC.Corr.inner_mixed`
+
+```text
+#print axioms AC.Corr.inner_mixed
+'AC.Corr.inner_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+分别核对 X=64 内层各项、完整 W 的带权比较和非零混合矩，保留分母 X。
+
+共用前文实例 `AC.Small.mean64`。
+
+共用前文实例 `AC.Small.avg64`。
+
+共用前文实例 `AC.Small.mixed2`。
+
+## F8 · `AC.Corr.inner_lower`
+
+```text
+#print axioms AC.Corr.inner_lower
+'AC.Corr.inner_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+分别核对 X=64 内层各项、完整 W 的带权比较和非零混合矩，保留分母 X。
+
+共用前文实例 `AC.Small.mean64`。
+
+共用前文实例 `AC.Small.avg64`。
+
+共用前文实例 `AC.Small.mixed2`。
+
+## F8 · `AC.Corr.V14`
+
+```text
+#print axioms AC.Corr.V14
+'AC.Corr.V14' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+分别核对 X=64 内层各项、完整 W 的带权比较和非零混合矩，保留分母 X。
+
+共用前文实例 `AC.Small.mean64`。
+
+共用前文实例 `AC.Small.avg64`。
+
+共用前文实例 `AC.Small.mixed2`。
+
+## F8 · `AC.Corr.V15`
+
+```text
+#print axioms AC.Corr.V15
+'AC.Corr.V15' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+分别核对 X=64 内层各项、完整 W 的带权比较和非零混合矩，保留分母 X。
+
+共用前文实例 `AC.Small.mean64`。
+
+共用前文实例 `AC.Small.avg64`。
+
+共用前文实例 `AC.Small.mixed2`。
+
+## F8 · `AC.Corr.V21`
+
+```text
+#print axioms AC.Corr.V21
+'AC.Corr.V21' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+分别核对 X=64 内层各项、完整 W 的带权比较和非零混合矩，保留分母 X。
+
+共用前文实例 `AC.Small.mean64`。
+
+共用前文实例 `AC.Small.avg64`。
+
+共用前文实例 `AC.Small.mixed2`。
 
 ## F4 · fibrekit 逐项核对
 

@@ -133,6 +133,20 @@
           "modulus loss finiteMain"
         ]
       ]
+    },
+    {
+      "title": "G3e · 主项与均方极限",
+      "source": "V audit §4、§7。C 仍取项目定义的 f∞ 平方积分。mainAvg 对零差赋零，实际等平移相关另计。",
+      "definitions": [
+        [
+          "MainAverage",
+          "mainAvg"
+        ],
+        [
+          "BoxLimit",
+          "inner"
+        ]
+      ]
     }
   ],
   "samples": [
