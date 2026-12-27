@@ -1,6 +1,7 @@
 """Here: python3 -I -B -S code/front.py direct 272
 Here: python3 -I -B -S code/front.py fused .work/fused0_256_0_3.csv
 Here: python3 -I -B -S code/front.py price 512 8
+Here: python3 -I -B -S code/front.py count 1024
 """
 from collections import Counter
 from fractions import Fraction as F
@@ -28,6 +29,29 @@ def booked(n):
         pos=j
     assert pos==n
     return c
+def count(n):
+    from pi4 import read
+    d=read()
+    total=d[1<<39]-d[10**7]
+    print('first 256',total)
+    pos=256
+    rows=parts=kept=size=0
+    for f in sorted(root.glob('fold*_*.csv'),key=lambda f:int(f.stem[4:].split('_')[0])):
+        i,j=map(int,f.stem[4:].split('_'))
+        if j>n:continue
+        t,_,_,R,B,z=load(f)
+        assert t==('range',i,j,kept_count(i,j),1) and i==pos
+        pos=j
+        rows+=sum(B.values())
+        parts+=1;size+=z
+        kept+=sum(R[s] for s in range(t[3]))
+        if j<<31 in d:assert total+rows==d[j<<31]-d[10**7]
+        if j==512 or j%512==0:
+            total+=rows
+            print('end, batches, full labels, kept, bytes, total',j,parts,rows,kept,size,total)
+            rows=parts=kept=size=0
+    assert pos==n and not rows and total==d[n<<31]-d[10**7]
+    print('vs pi4 PASS')
 def direct(n):
     name=Path(f'.work/selplus_{n}_3_13')
     f=Path(str(name)+'.rows.csv')
@@ -122,6 +146,7 @@ def price(n,stop):
 if __name__=='__main__':
     mode,*args=sys.argv[1:]
     if mode=='direct':direct(int(args[0]))
+    elif mode=='count':count(int(args[0]))
     elif mode=='fused':fused(args[0])
     else:
         assert mode=='price'

@@ -168,3 +168,20 @@ $$
     .00005277+.0000011+.00000141+2^{-22}+2^{-90}.
 $$
 前两项分别用 KERNELPRICE (463)–(464) 和 RATIOPRICE (473)，允许 TOPPOWER (527)–(528)。第三项用 ANGLEMEAN (486)–(488)，第四项用 TWOINDICES (542)。末项包括 ALIGN (500) 的 $2^{-110}$ 及 FIRSTFACTORS (389) 的 $2/X^4$（$X\ge\exp(\exp(10000))$）。按 [REPORT §4.1](REPORT.md) 明列的每个 GRH 三元组及该项的第一族或两族取用，(542) 仅在自动删除上用 (3) 的 $(m,u,v),(b,u,v),(d,d,1),(d,1,d)$ 两族。所有付款共同选取，不可在同一标签重复使用。每一行的最后两列按表中有理数相加已严格小于 $.2$，尚须检验余项。$2^{39}$ 行的 $Y$ 为便于统一格式向上至 $10^{-15}$，[BLEND §3](BLEND.md) 中的较细上界仍保留。
+
+## 4. $2^{41}$ 的前两片与分片进度
+
+沿用 §1 的四种定向、SELECTOR 原规则和同一 $10^7$ 分界。先按 [FOLD](FOLD.md) 生成至第 1023 块的短流。
+
+~~~sh
+bash code/selplus.sh 1024 3 13
+bash code/selplus.sh 1024 17 31
+cmp .work/selplus_1024_3_13.rows.csv .work/selplus_1024_17_31.rows.csv
+for k in 3_13 17_31
+do
+    cmp ".work/selplus_1024_$k.csv" "code/receipts/selplus_1024_$k.csv"
+done
+python3 -I -B -S code/front.py direct 1024 | cmp - code/receipts/selplus_1024.txt
+~~~
+
+得到全前缀 64785 颗，其中 $p>2^{39}$ 的有 18755 颗，$p>2^{40}$ 的有 10058 颗。两次读取逐字节相同，按 fibrekit 重算全部阶、top 和惰性，抽样 100 行，606 个表项及 23515 个选型另行检验。这里的比较仍不依赖 GRH。首两片在 (550a) 走 SELECTOR；给 W5 的另一种计价在 BRIDGE 单列。
