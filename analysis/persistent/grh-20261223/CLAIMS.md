@@ -1747,3 +1747,21 @@ Inputs still missing for the target: 大于 $2^{39}$ 的无穷尾。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用识别方向的前缀替换内部价，并给剩余 (12) 输入留下更多余量。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-98
+Lane / sub-task / target: A / 零方向平均与偏差的分离 / N-COND
+Headline (one sentence): 通过对共同模数的素数幂作有限平均，抽出零线的方向偏差且保持非零端 (105) 的方差价格。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (325)–(326)。对 $p>2^{39},C=1$ 的全部零型以及 $k\le31$ 的非零型，(327) 的三项成立。代入 $\Delta=.02$ 时上界为 .059266098027 以内。
+Hypotheses / conditions (verbatim): 原 schedule C，原 D-CRIT (12) 同一个新旧全体历史，任一共同 parity、每颗固定目标、任一有限惰性面板及子面板，两类型任意非负份额。$b_p$ 为非零型整体均值乘 $D_p$ 的上界，$v_p(d)$ 同时上界所有非零目标的 $V_p(m),m\mid d$，定义见 CENTER (106)。不使用 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4)、P26，P-GRH-25–27、38、65。
+Proof location (section numbers of this report): SPREAD.md §§1–2。
+Most fragile step: 随机因子仅作有限恒等式，须按整块保留。实际并集与零型子表扩大只对未拆分的非负方向平方和单调。
+Numerical checks done (what, code location, result): code/spread.py，10108 个分布恒等式、528 个真实标签和各类比较通过。原已算 (108)、(112) 表按有理数重用，e>65535 有解析上界。
+What this does NOT show: 未证真实方向偏差 ≤.02。仅用方向平均不足以计价。
+Inputs still missing for the target: 未付标签的方向偏差及其余投影。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 实测含真实素数和共同阶的两个偏差部分。
+=== END CARD ===
