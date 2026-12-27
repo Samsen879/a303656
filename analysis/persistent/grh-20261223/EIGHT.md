@@ -58,3 +58,53 @@ done
 # 只用已提交的收据即可重放 (537)
 python3 -I -B -S code/intersections.py | cmp - code/receipts/intersections.txt
 ~~~
+
+## 2. 在第一次抽取前固定七个筛选坐标（P-GRH-119 续）
+
+仅对 $c=10$ 的 (425)，本节不需要 GRH。取
+$$
+ {\cal B}=\{3,5,7,11,13,17,19,23\},\quad
+ T_0=\prod_{\ell\in{\cal B}}\ell^{k_\ell},\qquad
+ \Pr(k_\ell\ge a)=\frac4{3\ell^a}\quad(a\ge1),
+$$
+各指数独立。按 TWOMARKS §2.1 同一耦合，因这些轮 $I_\ell=4/3$ 且奖励恒为 0，可先取所有这些轮的最大动作。动作若在真实记录上依赖于过去，仍在相同均匀随机数下模拟原策略。至 23 为止没有到期，后续所有非零奖励的指标仅被增加。多出的信息不限制后续动作。
+
+候选约数取全部 $d\mid T_0,\ 3\mid d$，必要性同 CURVE §5。对每个 $d$ 令 $F(d)$ 记录 $5,7,11,13,17,19,23$ 中哪些整除 $d$，从小到大分别用位 0 至 6。往后一切乘子与这些素数互素，故即使两条记录的扩展指数不同，也始终各自保留第一次抽取时的 $F$。不再要求看到 17、19、23 之一时两个系数都要缩小。
+
+令 $a_j(F),m_j,x_j$ 是 [CURVE §5 (450)](CURVE.md) 的 CRT 下界、上侧总质量和每千单位扣款，取 $s=7$；$j$ 以组首递增编号，与二进窗编号无关。在 $l=550$ 时改取
+$$
+ \beta_F=\min\left(l,\,
+      \min_{j:\,T_j>0}\left\lfloor\frac{10^6 a_j(F)}{T_j}\right\rfloor\right),
+ \quad T_j=\sum_{i\ge j}m_i x_i,\qquad
+ b(d)=\beta_{F(d)}/1000 .                                          \tag{538}
+$$
+(441) 在 $3\mid d$ 上仍成立，因每组的负项上界用全组、正项下界只在单元素组含本身。这里 $m_j$ 为 CRT 质量，与 (537) 的轮权无关。直接用 (449) 的有序扣款，所有不跳段对各自 $b(d)$ 按相同顺序插值。跳转后这两个系数都不变。故 [WEIGHTMARK §5](WEIGHTMARK.md) 的三个角点、非均匀抽取深度 4、(428)–(429) 均仍适用，只将第一轮改为 29。
+
+### 2.1 初值与余量
+
+设 $T_0=d_0\le 2^B$。枚举其全部合格约数，排序并按相反的次序组合。若没有合格者给 0。$n$ 为合格个数，初始层 $m=\lfloor\log_2 n\rfloor$，按 WEIGHTMARK §5 在 $[\max(0,m-3),m+4]$ 作 (447)，同均匀方案取小。每对的两条记录各取自己的 $\beta_F$。对 $d_0=\prod\ell^{e_\ell}$，
+$$
+ \Pr(T_0=d_0)=\frac{\prod_{\ell\in{\cal B}} f_\ell(e_\ell)}
+                        {d_0\prod_{\ell\in{\cal B}}3\ell},\qquad
+ f_\ell(0)=3\ell-4,\qquad f_\ell(e>0)=4(\ell-1).
+$$
+因为 $\Pr(k_\ell=e)=4(\ell-1)/(3\ell^{e+1})$ 对 $e\ge1$，上式归一。每个初值的期望价向上至 $2^{-128}$。未枚举部分另加
+$$
+ \max V^{00}\cdot\left[
+    \left\lceil\prod_{\ell\in{\cal B}}(1+4/(3(\ell-1)))\right\rceil_{128}
+       -\sum_{d_0\le2^B}\left\lfloor \Pr(T_0=d_0)\tau(d_0)\right\rfloor_{128}
+                         \right] ,
+$$
+最后向上至 $2^{-128}$，下标指以 $2^{-128}$ 为单位。这里 $V^{00}$ 是在 29 轮之前的整个未扣款表，已除以当前总权。确实余下情形可直接用均匀抽取，扣款全取零，并用全表最大值控制每单位，合格数至多为 $\tau(d_0)$。乘积即 $\mathbf E\tau(T_0)$。这一论证无需对递推存储的上界再假定任何单调性。$B\le52$，从头至尾 $\prod f_\ell(e_\ell)<4^8\prod\ell<2^{44}$，$d_0\ell<2^{57}$。乘概率和取整均转成 GMP。$B=48$ 时 $(\#d_0,\sum\tau,\#\{3\mid d_0\},\sum n,\max\tau)=(451903,292527149,365336,204204231,5184)$，括号中的质量上界 $<.000000865693$。
+
+### 2.2 不靠主表的局部复核
+
+~~~sh
+# 需要 CURVE §5.4 的原 CRT 文件
+bash code/sign10.sh 7
+python3 -I -B -S code/eightbeta.py | cmp - code/receipts/eightbeta.txt
+bash code/firsteight.sh 24 1 16 test
+python3 -I -B -S code/firsteight.py .work/eight_24_1_16_test.txt | cmp - code/receipts/eighttest.txt
+~~~
+
+[系数](code/receipts/eightbeta.txt) 前四项为 550、396、446、243，逐组核 $1398\cdot128=178944$ 个整数不等式。小表只推至 521，不把完整区间的扣款证明用于较短区间。按逆像复核 267 次正转移、5400 个输出、159698 次非均匀选择。另由 8 个素数幂的直积和直接约数枚举，核 1001 个初始积，618 个有合格约数，共 7958 个合格约数。每次全扫重算最优的下一个降层，28774 次分配及总值均与优先队列一致。

@@ -119,10 +119,11 @@ def maximum(d,c,x):
         else:val=a+(x-i)*b-((-b*b)//(4*c))
         bound=max(bound,val)
     return min(2*d,bound)
-def test(path):
-    (j,u,start,tiny),groups,steps,meta,yref=parse(path)
+def test(path,expanded=None):
+    (j,u,start,tiny),groups,steps,meta,yref=parse(path) if expanded is None else expanded
     assert (j,u,tiny)==(24,1,1) and start in (101,401)
     tags=dict(x.split() for x in Path(path).read_text().splitlines()[1:5] if x.startswith(('pair ','priority ','cap ','extra ')))
+    if expanded is not None:tags={'extra':7,'cap':550,'priority':4}
     extra=int(tags.get('extra',0))
     if extra:
         f=(root/f'aux{extra}.txt').read_text().splitlines()
@@ -229,6 +230,7 @@ def test(path):
     print('direct transfers',ctr['op'],'sampled outputs',ctr['check'],'PASS')
     import marksinitial
     if depth:print('nonuniform moves',ctr['actions'])
+    if expanded is not None:return tables,ctr['actions']
     marksinitial.check(tables,meta,yref,start,cap=cap,pair=depth>0,priority=priority,extra=extra)
 if __name__=='__main__':
     mode,*paths=sys.argv[1:]

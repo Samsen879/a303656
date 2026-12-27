@@ -1,0 +1,135 @@
+"""Here: python3 -I -B -S code/firsteight.py .work/eight_24_1_16_test.txt
+Here: python3 -I -B -S code/firsteight.py code/receipts/eight_50_12_48.txt
+"""
+from pathlib import Path
+from fractions import Fraction as F
+from math import ceil,prod
+from itertools import product
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from markscheck import Q,S,T,M,fk,rate,ratio,test,root
+from moments import divisors
+from nonzeroparts import parts,prefix,price
+base=(3,5,7,11,13,17,19,23)
+Y=2**128
+def products(b):
+    def rec(n,i,k,cnt):
+        if i==len(base):
+            yield n,k,cnt
+            return
+        p=base[i]
+        yield from rec(n,i+1,k*(3*p-4),cnt)
+        m=n*p;e=1
+        while m<=2**b:
+            yield from rec(m,i+1,k*4*(p-1),cnt*(e+1))
+            e+=1;m*=p
+    yield from rec(1,0,1,1)
+def replay(tables,bits):
+    beta=dict(tuple(map(int,l.split())) for l in (root/'eightbeta.txt').read_text().splitlines())
+    assert set(beta)==set(range(128)) and min(beta.values())>=0 and max(beta.values())==550
+    # A direct product of powers for the tiny case. Do not use the CSP traversal.
+    sums=unif=actions=used=visits=mass=alln=0
+    exps=[]
+    for p in base:
+        powers=[1]
+        while powers[-1]*p<=2**bits:powers.append(powers[-1]*p)
+        exps.append(powers)
+    for e in product(*exps):
+        x=prod(e)
+        if x>2**bits:continue
+        alln+=1
+        pr=prod(F(4*(p-1),3*p*n) if n>1 else 1-F(4,3*p) for p,n in zip(base,e))
+        ds=sorted(divisors(x))
+        mass+=int(Y*len(ds)*pr)
+        if not x%3:
+            used+=1
+            arr=[(min(24,(d-1).bit_length()),beta[sum(1<<i for i,p in enumerate(base[1:]) if d%p==0)])
+                for d in ds if d%3==0]
+            visits+=len(arr)
+            n=len(arr)
+            m=n.bit_length()-1;lo=max(0,m-3);hi=m+4
+            def cell(a,b,s):
+                i,u=a;j,v=b
+                ix=s*625+i*25+j;jx=s*625+j*25+i
+                t=min(u,v)
+                return (550-max(u,v))*tables[0][ix]+(u-t)*tables[1][jx]+(v-t)*tables[1][ix]+t*tables[2][ix]
+            costs=[[cell(a,b,s) for s in range(hi+1)] for a,b in zip(arr,reversed(arr))]
+            eq=sum((2**(m+1)-n)*c[m]+2*(n-2**m)*c[m+1] for c in costs)
+            val=sum(c[hi] for c in costs)
+            left=(1<<hi)-n;current=[hi]*n
+            while left:
+                # Compare all eligible choices each time, without a priority queue.
+                best,i=max(((c[t]-c[t-1])*(1<<t),-i)
+                    if t>lo else (0,-i) for i,(c,t) in enumerate(zip(costs,current)))
+                if best<=0:break
+                i=-i
+                cost=min(left,1<<(hi-current[i]))
+                val-=best*cost//(1<<hi)
+                current[i]-=1;left-=cost;actions+=1
+            unit=Y*pr/(n*550*S)
+            sums+=ceil(min(eq,val*n)*unit);unif+=ceil(eq*unit)
+    print('eight tiny cases, retained, visits, allocations',alln,used,visits,actions)
+    return sums,unif,actions,used,visits,mass
+def check(path):
+    t=path.read_text().splitlines()
+    j,u,b,tiny,m,s,z,n=map(int,t[0].split()[1:])
+    assert t[0].startswith('eight ') and (m,s,z)==(M,S,T) and t[1]=='gain 766374'
+    assert 24<=j<=120 and 0<u<=16 and j*u<=600 and 14<=b<=52
+    groups=[];steps={};boundary={}
+    for row in t[2:]:
+        tag,*vals=row.split();r=tuple(map(int,vals))
+        if tag=='group':groups.append(r)
+        elif tag in ('step','root'):
+            d=steps if tag=='step' else boundary
+            assert r[:-1] not in d
+            d[r[:-1]]=r[-1]
+        elif tag=='initial':init=r
+        elif tag=='use':used,visits,changes,actions=r
+        elif tag=='upper':assert r[0]==2;value=r[1:]
+        elif tag=='fixed':assert r[0]==2;eq=r[1]
+        else:raise ValueError(tag)
+    assert n==len(groups)
+    ps=[p for p in fk.primes_upto(521 if tiny else Q) if p>23]
+    at=0
+    for l,h,k,num,den in groups:
+        block=ps[at:at+num]
+        assert (l,h)==(block[0],block[-1])
+        assert (l**u).bit_length()==k==(h**u).bit_length()
+        assert rate(l)==rate(h) and (l>31)==(h>31) and (l>97)==(h>97)
+        assert all(ratio(101,p,7)==ratio(101,l,7) for p in block if p<=100003)
+        assert ratio(101,l,7)==ratio(101,h,7)
+        assert den==sum(-(-T//p) for p in block) and (num==1 or 128*den<=T)
+        at+=num
+    assert at==len(ps)
+    assert len(boundary)==72 and init[5]==boundary[0,M,j*u,j*u]
+    assert len(steps)==(72*n if tiny else 0)
+    nprod=allvis=peak=cov=enabled=retained=0
+    den=prod(3*p for p in base)
+    for d,k,w in products(b):
+        nprod+=1;allvis+=w;peak=max(peak,w);cov+=Y*w*k//(den*d)
+        if d%3==0:
+            x=d;t0=1
+            while x%3==0:t0+=1;x//=3
+            assert w%t0==0
+            enabled+=1;retained+=w-w//t0
+    assert (nprod,allvis,peak,cov)==init[:4]
+    assert (used,visits)==(enabled,retained)
+    assert 0<visits<=allvis and peak<=8192 and changes>0 and actions>0
+    assert init[3]+init[4]==ceil(Y*prod(1+F(4,3*(p-1)) for p in base))
+    assert 0<value[0]<=eq and value[1]==value[0]+ceil(F(init[4]*init[5],S))
+    info=((j,u,101,tiny),groups,steps,init,{2:value})
+    print('eight origin, groups, primes, products, visits, active, retained, peak',j,u,b,len(groups),at,nprod,allvis,used,visits,peak)
+    print('mass gap, gap times max, W up x1e15',ceil(F(init[4]*10**15,Y)),ceil(F(init[4]*init[5]*10**15,S*Y)),ceil(F(value[1]*10**15,Y)))
+    if tiny:
+        assert (j,u,b)==(24,1,16)
+        for (h,m,i,z),v in boundary.items():assert steps[h,29,29,m,i,z]==v
+        tables,nact=test(path,info)
+        assert nact==changes
+        assert replay(tables,b)==(value[0],eq,actions,used,visits,cov)
+        print('eight direct PASS')
+    else:
+        price(path,parts(),*prefix(),expanded=info)
+        from intersections import price as capprice,common
+        capprice(common(),j,2,F(value[1],Y))
+if __name__=='__main__':
+    check(Path(sys.argv[1]))

@@ -33,8 +33,8 @@ def parts():
         print(cuts[i],cuts[i+1]-1 if i<30 else 'inf',up(M[i]),up(V[i]),up(sq(M[i]+V[i])))
     print('squared mean variance and norm x1e18',up(sum(M)),up(sum(V)),up(sq(sum(M)+sum(V))))
     return [sq(x+y) for x,y in zip(M,V)]
-def price(path,U,sm,span):
-    (j,u,start,test),groups,_,_,cents=parse(path)
+def price(path,U,sm,span,expanded=None):
+    (j,u,start,test),groups,_,_,cents=parse(path) if expanded is None else expanded
     assert 38<=j<=120 and not test
     x=read()
     row=max(h for h in x[2] if h<=j)
@@ -47,7 +47,7 @@ def price(path,U,sm,span):
     small,large=F(11,10),F(5)
     print('J u start secondary J',j,u,start,row)
     print('x1e15 c W base groups high old paid total_with_outer allowance_x1e4')
-    for c in range(4):
+    for c in (range(4) if expanded is None else (2,)):
         W=F(cents[c][1],2**128) if c else F(0)
         def z(i=6):return sq(sum(x[c][row][i:]))
         def L(i,k=35):return span(c,i,k)
