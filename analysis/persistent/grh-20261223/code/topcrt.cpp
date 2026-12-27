@@ -72,8 +72,13 @@ struct Exact:Small{
         for(int i=1;i<=N;i++)tt.muladd(at(T,i),at(T,max(0,i-b)));
         V y(T.size()),v(R);
         for(int i=0;i<=N;i++){
+#ifdef TOPFACTOR
+            mark.evaluate(b-i,T,v);
+            for(U& z:v)z=upw(B(z)*z,unit);
+#else
             auto t=at(T,i);
             for(int j=0;j<R;j++)v[j]=upw(B(t[j])*t[j],unit);
+#endif
             vv.muladd(at(y,i),v.data(),44); // scale 2^60
         }
         for(int j=0;j<count0;j++){
@@ -83,7 +88,11 @@ struct Exact:Small{
 #ifdef TRACK_EXTRA
                 B saved=z;
 #endif
+#ifdef TOPFACTOR
+                auto x=at(W,i),a=at(y,i);
+#else
                 auto x=at(W,i),a=at(y,max(0,m-i));
+#endif
                 for(int t=0;t<R;t++)check(!__builtin_add_overflow(z,B(x[t])*a[t],&z));
 #ifdef TRACK_EXTRA
                 if(radii[j]==TRACK_EXTRA&&hist)(*hist)[bucket(i)]+=ceilz(wide(z-saved)*S,Z(K)*unit);
@@ -109,7 +118,11 @@ int main(int argc,char**argv){
     vector<bool> composite(end+1);
     map<pair<int,int>,Bucket> groups;
     if(!tiny){
+#ifdef TOPFACTOR
+        cout<<"factor,"<<TOPFACTOR<<','<<R<<','<<251<<','<<16<<','<<S;
+#else
         cout<<"loss,"<<R<<','<<251<<','<<16<<','<<S;
+#endif
         for(int r:radii)cout<<','<<r;
         cout<<endl;
     }

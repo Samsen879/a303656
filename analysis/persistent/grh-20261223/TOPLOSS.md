@@ -222,3 +222,82 @@ for z in base_0 base_3 crt_105; do
 done
 python3 -I -B -S code/topgprice.py 10 3 16 105 38 146 248 249 348 | cmp - code/receipts/topgprice_10_3_16_105.txt
 ~~~
+
+### 5.5 再筛 11
+
+用 $R=1155,H=52,r_0=1$。310 个组重新算未分格的价格，与分格程序写出的父列逐整数相同。原端仍 ≤ .000133981778251919，新增端 ≤ .000160295402435516，合并后按片上整且加入末片得 .000401455164846586。10 用 32 个等分区间，(808) 其它步骤不变。四类检验如下。
+
+|parity|$J$|$R'$|检验上界|$R_M$|检验上界|
+|---|---:|---:|---:|---:|---:|
+|00|38|.1599|.199925901443054|.1520|.199982173874050|
+|01|46|.0358|.039967234287365|.0351|.039980412040202|
+|10|48|0|.039973566574572|.0001|.039998478867992|
+|10|49|.0027|.039971261383995|.0028|.039997680604660|
+|11|48|.0020|.039969611675356|.0019|.039976710447795|
+
+第 3 行 $R'=0$ 只作整付验算。10、11 的 $J=47$ 在这套表里未过。§5.4、§5.5 的两套检验可以对每个 parity 任选，但不能用一套的 $J$ 配另一套的余量。
+
+~~~sh
+bash code/topcrt.sh 1155
+cmp .work/topcrt_1155.csv code/receipts/topcrt_1155.csv
+bash code/topgrid.sh base 0 52
+bash code/topgrid.sh base 3 52
+bash code/topgrid.sh crt 1155 52
+for z in base_0 base_3 crt_1155; do
+    cmp ".work/topgrid_${z}_52.csv" "code/receipts/topgrid_${z}_52.csv"
+done
+python3 -I -B -S code/topgprice.py 10 3 32 1155 38 146 247 248 249 347 348 | cmp - code/receipts/topgprice_10_3_32_1155.txt
+~~~
+
+## 6. 把 $k/q$ 的约数放回每一个余因子
+
+### 6.1 非零型 $k=q t$
+
+下文同 §1 及 RISING §6，$r_0=1$。另取奇整数 $K_0\le31$，在 (835) 之外也可全付
+$$
+ \boxed{\quad C=1,\quad k=q t,\quad 1\le t\le K_0,\quad
+                       s\le\tau \quad}                             \tag{843}
+$$
+的非零型，前提是相应 $K_0$ 的数值检验通过。仍然只能选同一套表中的一条规则。令 $\alpha=M/h,\ \beta=M/g$。由于 $h,g\mid M$，$d=M/(qf)$，有
+$$
+     A=\frac{(\alpha,q f)(\beta,q f)}{q f} .
+$$
+确实 $(d,h)=d(\alpha,q f)/\alpha$，另一轴同理。在 (843) 下 $(\alpha,\beta)=1,\ \alpha\beta=q t$，从而 **$A=(t,f)/f$**，且 $M\ge 2(qt/\tau)^2$。取 $D_{1/2}(l)=\sqrt l\prod_{\ell\mid l}(1-\ell^{-1/2})$，此处 $\ell$ 是素数。逐个素数幂求和给出 $\sum_{l\mid h}D_{1/2}(l)=\sqrt h$。把 (836) 中的 $z_p$ 换成
+$$
+ z_p(d)=\sqrt{\frac{bq}M}
+      \sum_{\substack{1\le l\le K_0,\ l\mid f_{p,d}\\
+                      M\ge 2(ql/\tau)^2}} D_{1/2}(l) .              \tag{844}
+$$
+于是 $z_p(d)\sqrt d\ge\sqrt{b(t,f)/f}$，(816) 和 (836) 的证明给出同样的末式。在 (835) 只须保留 $l=1$。$e\mid d$ 时 $z_p(e)\ge z_p(d)$，所以 (837) 的四项分别展开后可将新增端换成 $z_p(e)$。**使用 $l\mid f$ 是关键**，例如 $t=3$ 只需在 $3\mid f$ 时才把 $1/\sqrt f$ 改成 $\sqrt{3/f}$。
+
+### 6.2 只移动列下标
+
+设 $m_q(l)$ 是 §3.1 中 $r_0=l$ 的 $m_q$。在 $W_i$ 上逐个余类令 $a$ 表示 $e q\bmod R$，在平方之前把 (841) 对应的 $T'_{\max(0,m_q(1)-i)}(a)$ 换成
+$$
+ T_i^+(a)=\sum_{1\le l\le K_0,\ l\ {\rm odd}}
+ \frac{I_{a,R}(l)}{l}
+ \prod_{\ell\mid l}(1-1/\sqrt\ell)
+ T'_{\max(0,m_q(l)-i-L_0(l))}(al).                                \tag{845}
+$$
+对 $101\le q\le251$ 用相同公式和 §3.1 的小素数表。证明只需在 (838) 内层对 (844) 各项置 $f=lf'$。每个 $l$ 的所有素因子已经进入表中。筛因子满足
+$I_{a,R}(lf')\le I_{a,R}(l)I_{al,R}(f')$，因为 $f'$ 与 $l$ 共有的素因子最多重复收费。加法长度正好减少 $L_0(l)$。同一组所有 $q$ 的步长相同，故可以先构造列，再逐格平方，最后施 $\mathcal V$。没有在 $(e,q)$ 固定时将不同 $l$ 的贡献误作平方和。
+
+程序 [toploss.cpp](code/toploss.cpp) 的 Marked 先用 $2^{-32}$ 向下的 $1/\sqrt\ell$，各列系数整体上整至 $2^{-32}$；与列乘积上整回 $2^{-44}$，加法验 64 位。从 (845) 到 (842) 只改 (841) 的输入。测试 $R=15,K_0=7$ 包括 $7\nmid R$；[factverify.py](code/factverify.py) 对 32670 个整数、两个价格和 212 个分格重算精确结果。在 $p\le2^{19}$ 的真阶上核对了 1805 个 $d$，其中 $k/q=1,3,5,7$ 分别有 107、41、13、4 颗。这个检验只验证恒等式，不要求小样本也满足 $s\le\tau$。
+
+~~~sh
+bash code/topfactor.sh 15 7 test
+python3 -I -B -S code/factverify.py | cmp - code/receipts/factverify.txt
+~~~
+
+### 6.3 大素数组的检验
+
+先用模 105、$H=52$。$K_0=3$ 时 (842) 的末片也计入后的和 ≤ .000506545619496640。对 $R_M$ 的 00、01、10 分别在 $J=38,46,49$ 可取 .1504、.0329、.0004，检验数分别为 .199992285108100、.039966338394192、.039987088996950。11 在 $J=48$ 余项为零时上界仍为 .040125996126027；不使用这一行。$K_0=7$ 的平方价上界升至 .000615067702643107，暂只作列比较。这里的观察不能给出实际花费的下界。
+
+~~~sh
+for k in 3 7; do
+    bash code/topfactor.sh 105 "$k"
+    cmp ".work/topfactor_105_$k.csv" "code/receipts/topfactor_105_$k.csv"
+done
+python3 -I -B -S code/factprice.py 10 3 16 105 3 38 146 249 348 | cmp - code/receipts/factprice_10_3_16_105_3.txt
+python3 -I -B -S code/factprice.py 10 3 16 105 7 | cmp - code/receipts/factprice_10_3_16_105_7.txt
+~~~

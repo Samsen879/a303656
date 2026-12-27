@@ -4,7 +4,11 @@
 #define GCD_GRID 68
 #include "pairedsift.cpp"
 namespace toploss {
+#ifdef TOPFACTOR
+constexpr int radii[]={1};
+#else
 constexpr int radii[]={1,3,5,7,9,11,13,15,17,21,25,31,65,101};
+#endif
 constexpr int count0=sizeof(radii)/sizeof(int);
 using Out=array<Z,count0>;
 constexpr U grid=U(1)<<32;
@@ -32,8 +36,56 @@ U coeff(int p){
     Z t=d*p*grid-n*a;
     return small(ceilz(n*t*t,d*d*p*(d*p-n)*grid));
 }
+#ifdef TOPFACTOR
+// Multiplying f by a marked divisor r changes the length and the residue.
+struct Marked{
+    static_assert(TOPFACTOR>=1&&TOPFACTOR<=31&&TOPFACTOR%2);
+    int R,N;
+    struct data{int shift;V fac;vector<int> col;};
+    vector<data> rows;
+    explicit Marked(int r0,int n):R(r0),N(n){
+        for(int r=1;r<=TOPFACTOR;r+=2){
+            int d=threshold_index(0,16,r),k=r;
+            Z num=1,den=r;vector<int> primes;
+            for(int p=3;k>1;p+=2)if(k%p==0){
+                primes.push_back(p);
+                num*=grid-floorroot(Z(grid)*grid/p);
+                den*=grid;
+                do{k/=p;d-=step(p,16);}while(k%p==0);
+            }
+            rows.push_back(data{d,V(R),vector<int>(R)});
+            auto& z=rows.back();
+            for(int a=0;a<R;a++){
+                Z t=num,y=den;
+                for(int p:primes)if(R%p||a%p){t*=4;y*=3;}
+                z.fac[a]=small(ceilz(t*grid,y));
+                check(z.fac[a]<=grid);
+                z.col[a]=(a*r)%R;
+            }
+        }
+        check(rows.at(0).fac.at(0)==grid);
+    }
+    void evaluate(int delta,const V& table,V& out)const{
+        fill(out.begin(),out.end(),0);
+        for(auto& z:rows){
+            int i=max(0,z.shift+delta);
+            check(i<=N);
+            auto p=table.data()+i*R;
+            for(int a=0;a<R;a++){
+                B t=B(p[z.col[a]])*z.fac[a];
+                out[a]=add(out[a],fit((t+grid-1)>>32));
+            }
+        }
+    }
+};
+#endif
 struct Small:Table{
+#ifdef TOPFACTOR
+    Marked mark;
+    Small(int r,int u0,bool test):Table(r,251,u0,4,false),mark(r,N){detail=test;check(u==16);}
+#else
     Small(int r,int u0,bool test):Table(r,251,u0,4,false){detail=test;}
+#endif
     void addfactor(int p,int b){
         const U m=small(floorroot(Z(grid)*grid/p));
         check(m<=grid);
@@ -107,10 +159,21 @@ struct Small:Table{
         }
         if(p<=97)return;
         V f2(T.size());
+#ifdef TOPFACTOR
+        V adjusted(R);
+        for(int i=0;i<=N;i++){
+            mark.evaluate(b-i,T,adjusted);
+            for(int a=0;a<R;a++){
+                U t=adjusted[next[a]];
+                f2[R*i+a]=upw(B(t)*t,unit);
+            }
+        }
+#else
         for(int i=0;i<=N;i++)for(int a=0;a<R;a++){
             U t=T[R*i+next[a]];
             f2[R*i+a]=fit((B(t)*t>>44)+bool(B(t)*t%(U(1)<<44)));
         }
+#endif
         cout<<"prime,"<<p;
         for(int r:radii){
             int m=threshold_index(b,u,r);check(0<m&&m<=N);
@@ -119,7 +182,11 @@ struct Small:Table{
 #ifdef TRACK_EXTRA
                 B saved=z;
 #endif
+#ifdef TOPFACTOR
+                U* w=at(W,i),*t=at(f2,i);
+#else
                 U* w=at(W,i),*t=at(f2,max(0,m-i));
+#endif
                 for(int a=0;a<R;a++)check(!__builtin_add_overflow(z,B(w[a])*t[a],&z));
 #ifdef TRACK_EXTRA
                 if(r==TRACK_EXTRA&&hist)(*hist)[bucket(i)]+=ceilz(wide(z-saved)*S,Z(p)*p*unit*unit);

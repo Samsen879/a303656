@@ -41,8 +41,8 @@ def estimate(B,q,a,d):
     z=sq(h)
     s=min(z,(z-sq(bound(tau,F(1,q))))/(1-sqdown(F(1,B))))
     return min(h*a,((z-s)*sq(a)+s*sq(d))**2)
-def total(B,mod,report=True,alternatives=None):
-    H=52 if mod==1155 else 38
+def total(B,mod,report=True,alternatives=None,extras=None):
+    H=52 if mod==1155 or extras is not None else 38
     W=combined(B,tau,False)
     check=[F(0)]*31
     pay=[F(0)]*31
@@ -56,7 +56,7 @@ def total(B,mod,report=True,alternatives=None):
         assert s<30
         bins=[estimate(B,q,x,y) for x,y in zip(A,D,strict=True)]
         reg=min(orig,sum(bins))
-        V=[mu*x for x in special(mod,H)[j]]
+        V=[mu*x for x in (special(mod,H) if extras is None else extras)[j]]
         extra=sum(V)
         coarse=sq(reg*extra)
         fine=sum(sq(x*y) for x,y in zip(bins,V))

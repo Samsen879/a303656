@@ -49,7 +49,7 @@ def init():
             for a,t in enumerate(v):
                 W[min(i+b,N)][t]+=up(coeff*(prev[i][a]+A[i][a]),G*p)
     return W,T
-def paint(W,T,ps,b):
+def paint(W,T,ps,b,save_only=False):
     w,t,v=([0]*R for i in range(3))
     for p in ps:
         w[p%R]+=up(2*K,p-2)
@@ -76,6 +76,7 @@ def paint(W,T,ps,b):
     T[0]=last(T[0],t,-1)
     for i in range(1,N+1):
         T[i]=add(T[i],mul(T[max(0,i-b)],t,-1))
+    if save_only:return v
     Y=[mul([up(x*x,Q) for x in z],v,-1,44) for z in T]
     points=[]
     for r in radii:
