@@ -26,12 +26,33 @@ struct Arithmetic{
         return mul(y,x)==r;
     }
 };
+#if defined(BRIDGE_LADDER) || defined(BRIDGE_COMPARE)
+struct PairPowers{
+    const Arithmetic& z;
+    Word nine[41],twentyfive[41];
+    explicit PairPowers(const Arithmetic& a):z(a){
+        chk(z.p<(1ull<<42));
+        nine[0]=9*z.r%z.p;twentyfive[0]=25*z.r%z.p;
+        for(int i=1;i<=40;++i){
+            nine[i]=z.mul(nine[i-1],nine[i-1]);
+            twentyfive[i]=z.mul(twentyfive[i-1],twentyfive[i-1]);
+        }
+    }
+    inline bool one(Word base,Word n)const{
+        chk(n&&n<=(z.p>>1)&&(base==9||base==25));
+        const Word* powers=base==9?nine:twentyfive;
+        Word y=powers[__builtin_ctzll(n)];
+        while((n&=n-1))y=z.mul(y,powers[__builtin_ctzll(n)]);
+        return y==z.r;
+    }
+};
+#endif
 struct Factorization{
     I f[11],k=0;
     void append(I l){chk(k<11&&(!k||l>f[k-1]));f[k++]=l;}
-    Entry compute(Word p)const {
+    template<class Pow>
+    Entry order_row(Word p,const Pow& z)const {
         Word M=p/2,h=M,g=M,t=M,q=0;
-        Arithmetic z(p);
         auto use=[&](Word l){
             chk(t%l==0);
             do{t/=l;}while(!(t%l));
@@ -45,8 +66,23 @@ struct Factorization{
         chk(z.one(9,h)&&z.one(25,g));
         return {q,p,M/h,M/g};
     }
+    Entry compute(Word p)const{
+        Arithmetic z(p);
+#if defined(BRIDGE_LADDER) || defined(BRIDGE_COMPARE)
+        PairPowers w(z);
+        Entry out=order_row(p,w);
+#ifdef BRIDGE_COMPARE
+        Entry ref=order_row(p,z);
+        chk(ref.q==out.q&&ref.p==out.p&&ref.a==out.a&&ref.b==out.b);
+#endif
+        return out;
+#else
+        return order_row(p,z);
+#endif
+    }
 };
-static vector<Entry> generate_rows(Word lo,Word hi){
+#if !defined(BRIDGE_OFFSET) || defined(BRIDGE_COMPARE)
+static vector<Entry> generate_reference(Word lo,Word hi){
     chk(lo>=10000000&&lo<hi&&hi<=(1ull<<42)&&hi-lo<=(1ull<<31)&&lo%4==0&&hi%4==0);
     vector<I> primes;
     for(Word i=3;i*i<hi;i+=2){
@@ -72,6 +108,72 @@ static vector<Entry> generate_rows(Word lo,Word hi){
         u=v;
     }
     return rows;
+}
+#endif
+#ifdef BRIDGE_OFFSET
+static vector<Entry> generate_offset(Word lo,Word hi){
+    chk(lo>=10000000&&lo<hi&&hi<=(1ull<<42)&&hi-lo<=(1ull<<31)&&lo%4==0&&hi%4==0);
+    struct Step{I prime,first;};
+    vector<Step> ps,fs;
+    vector<uint8_t> composite(1u<<21);
+    for(I l=3;Word(l)*l<hi;l+=2)if(!composite[l]){
+        Word d=l%4==1?(3*l-3)/4:(l-3)/4;
+        I pos=I((lo/4)%l);
+        ps.push_back({l,I((d+l-pos)%l)});
+        if(Word(l)*l<hi/2)fs.push_back({l,((l-1)/2+l-pos)%l});
+        for(Word i=Word(l)*l;i<composite.size();i+=2*l)composite[i]=1;
+    }
+    vector<Entry> rows;
+    rows.reserve(min<Word>(57000000,(hi-lo)/4));
+    vector<I> idx,candidates;
+    vector<Factorization> fac;
+    for(Word u=lo/4;u<hi/4;){
+        const I n=I(min<Word>(1u<<18,hi/4-u));
+        idx.assign(n,0);
+        for(auto& s:ps){
+            I i=s.first;
+            for(;i<n;i+=s.prime)idx[i]=~I(0);
+            s.first=i-n;
+        }
+        candidates.clear();
+        for(I i=0;i<n;++i)if(!idx[i]){
+            idx[i]=I(candidates.size());
+            candidates.push_back(i);
+        }
+        fac.resize(candidates.size());
+        for(auto& r:fac)r.k=0;
+        for(auto& s:fs){
+            I i=s.first;
+            for(;i<n;i+=s.prime){
+                I a=idx[i];
+                if(a!=~I(0))fac[a].append(s.prime);
+            }
+            s.first=i-n;
+        }
+        for(I a=0;a<candidates.size();++a){
+            chk(rows.size()<rows.capacity());
+            rows.push_back(fac[a].compute(4*(u+candidates[a])+3));
+        }
+        u+=n;
+    }
+    return rows;
+}
+#endif
+static vector<Entry> generate_rows(Word lo,Word hi){
+#ifdef BRIDGE_OFFSET
+    auto rows=generate_offset(lo,hi);
+#ifdef BRIDGE_COMPARE
+    auto ref=generate_reference(lo,hi);
+    chk(rows.size()==ref.size());
+    for(size_t i=0;i<rows.size();++i){
+        auto& a=rows[i];auto& b=ref[i];
+        chk(a.p==b.p&&a.q==b.q&&a.a==b.a&&a.b==b.b);
+    }
+#endif
+    return rows;
+#else
+    return generate_reference(lo,hi);
+#endif
 }
 #ifndef BRIDGE_GENERATOR_ONLY
 int main(int argc,char **argv){

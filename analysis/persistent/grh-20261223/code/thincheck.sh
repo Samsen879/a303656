@@ -4,7 +4,7 @@ set -euo pipefail
 export TMPDIR="$PWD/.work"
 mkdir -p .work/thincheck/.work
 out=.work/thincheck
-g++ -std=c++17 -O3 -Wall -Wextra -fopenmp -DBRIDGE_FRAMES -DSHORT_INTERVAL_TEST -DBRIDGE_FOLD=11 code/memory.cpp -lzstd -o "$out/short"
+g++ -std=c++17 -O3 -Wall -Wextra -fopenmp -DBRIDGE_FRAMES -DSHORT_INTERVAL_TEST -DBRIDGE_LADDER -DBRIDGE_OFFSET -DBRIDGE_FOLD=11 code/memory.cpp -lzstd -o "$out/short"
 g++ -std=c++17 -O3 -Wall -Wextra -fopenmp -DBRIDGE_FRAMES -DBRIDGE_LOW=11 code/low.cpp -lzstd -o "$out/early"
 (
     cd "$out"

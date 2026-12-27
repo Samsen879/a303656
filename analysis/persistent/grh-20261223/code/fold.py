@@ -73,11 +73,11 @@ def load(file,files=False):
     file=Path(file);it=csv.reader(open(file))
     tag,*head=next(it)
     lo,hi,i,j=map(int,head)
-    assert 256<=lo<hi<=2048 or tag=='fused' and lo==0 and 256<=hi<=1024
+    assert 256<=lo<hi<=2048 or tag=='fused' and lo==0 and 256<=hi<=2048
     G,O,R,B={},{},{},{}
     size=0
     if tag in ('low','fused'):
-        assert tag!='fused' or lo==0 and 256<=hi<=1024
+        assert tag!='fused' or lo==0 and 256<=hi<=2048 and (hi<=1024 or j<=2)
         assert 0<=i<j<=(16 if tag=='fused' else kept_count(lo,hi))
         for s in range(i,j):
             G[s],O[s]=decode(it,s,s>=2)

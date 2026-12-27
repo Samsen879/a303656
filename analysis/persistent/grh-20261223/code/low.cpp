@@ -6,7 +6,7 @@ int main(int argc,char** argv){
     chk(argc==5);
     int lo=stoi(argv[1]),end=stoi(argv[2]),s0=stoi(argv[3]),s1=stoi(argv[4]);
 #ifdef BRIDGE_FUSED
-    chk(lo==0&&end>=256&&end<=1024&&0<=s0&&s0<s1&&s1<=BRIDGE_LOW);
+    chk(lo==0&&end>=256&&end<=2048&&(end<=1024||s1<=2)&&0<=s0&&s0<s1&&s1<=BRIDGE_LOW);
 #else
     chk(256<=lo&&lo<end&&end<=2048&&end-lo<=512&&0<=s0&&s0<s1&&s1<=BRIDGE_LOW);
 #endif
