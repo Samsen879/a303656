@@ -6,6 +6,8 @@ A303656 尚未解决。P-GRH 按取得结果的顺序编号。基线引用 P-NTA
 
 第三组（原卡见 49b322579）按同文的引理与应用合并。18 入 17、27 入 26、29 入 28、31 入 30、61 入 60。每张卡的两段分别保留原量词与费用，原号用于定位正文。
 
+第四组（原卡见 892258716）合并 66 入 65、78 入 74、92 入 91、94 入 97、102 入 101。方括号给出分项的原尾号，条件、依赖与结论各自对应，旧号仍可定位。
+
 === RESULT CARD ===
 Claim ID: P-GRH-01
 Lane / sub-task / target: A / 原价分窗 / N-COND
@@ -894,34 +896,16 @@ Lane / sub-task / target: A / 保留原价的主项交叉 / N-COND
 Headline (one sentence): 给定 (224) 的余量，(235) 只在混合项上需要前缀投影，前缀内部可继续用原价。
 Claim type: PROVED
 Polarity: POSITIVE (toward (N))
-Exact statement(s): MIXED §1 的 (234)–(235)。$P$ 的投影范数取 $h_0$，内部统一上界取 $y\le h_0$；交叉用 $c$。另有原核逐项下界和逐项上界，不以 (12) 投影作原核上界。
-Hypotheses / conditions (verbatim): 无 GRH 假设。固定原 schedule 及任意全体历史、相同目标。每个有限剩余子面板满足 MIXED §1.2 的最小值不等式，(184) 成立，所有上界非负。对前缀任意部分使用同一内部上界。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4)、(9)、P209 (W2) 和 P-GRH-40、42、47。
-Proof location (section numbers of this report): MIXED.md §§1.1–1.3。
-Most fragile step: 只对 $1-\lambda$ 部分用界 5，剩余投影价格必须含 $2d\langle v+B,u/d\rangle$。
-Numerical checks done (what, code location, result): code/cost39.py 和 code/mixcheck.py，40920 个有序项、两个实窗、1024 组非负向量、11264 次有理比较。
-What this does NOT show: 尚未核实 (224)，也未证明 (235) 对给定主项一定优于 (221)。
-Inputs still missing for the target: 实际混合价格和真标签余量。
+Exact statement(s): [65] MIXED §1 的 (234)–(235)。$P$ 的投影范数取 $h_0$，内部统一上界取 $y\le h_0$；交叉用 $c$。另有原核逐项下界和逐项上界，不以 (12) 投影作原核上界。 [66] MIXED §2 的 (236)–(238)，支撑 $q<2^{18}$，窗口起点 38 或 39。仅为形式主项，不在此使用实际分裂估计。
+Hypotheses / conditions (verbatim): [65] 无 GRH 假设。固定原 schedule 及任意全体历史、相同目标。每个有限剩余子面板满足 MIXED §1.2 的最小值不等式，(184) 成立，所有上界非负。对前缀任意部分使用同一内部上界。 [66] 无 GRH 假设。按 (197) 的校准 Euler 权，$e$ 只含小于 $q$ 的奇素因子，模型取 $N>2^J,D>300001$，价格用 (173)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): [65] 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4)、(9)、P209 (W2) 和 P-GRH-40、42、47。 [66] 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P209 (W2)，P-GRH-40、42、48、49、50 §2 的有限递推、65。
+Proof location (section numbers of this report): [65] MIXED.md §§1.1–1.3。 [66] MIXED.md §§2.1–2.3。
+Most fragile step: [65] 只对 $1-\lambda$ 部分用界 5，剩余投影价格必须含 $2d\langle v+B,u/d\rangle$。 [66] 抽走 e 后，正指数的 w_ℓ 不能再乘一次；恢复时 (1+z)/(1+w_ℓ z) 对 z 递减。
+Numerical checks done (what, code location, result): [65] code/cost39.py 和 code/mixcheck.py，40920 个有序项、两个实窗、1024 组非负向量、11264 次有理比较。 [66] code/mixed.py direct 按每项上整核 40704 个 D、62 格、两个 J；test 独立核 22999 个局部因子和四列整数。
+What this does NOT show: [65] 尚未核实 (224)，也未证明 (235) 对给定主项一定优于 (221)。 [66] 主项的上界不约束真实样本的带符号和。
+Inputs still missing for the target: [65] 实际混合价格和真标签余量。 [66] 混合全表、真实余项界。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用校准 Euler 积逐格上界计算前缀与中心的内积。
-=== END CARD ===
-
-=== RESULT CARD ===
-Claim ID: P-GRH-66
-Lane / sub-task / target: A / 计价时固定共同约数 / N-COND
-Headline (one sentence): (237) 用逐个素因子的 β 校正消去主项中的整除要求，(238) 一维递推即可估交叉。
-Claim type: PROVED
-Polarity: POSITIVE (toward (N))
-Exact statement(s): MIXED §2 的 (236)–(238)，支撑 $q<2^{18}$，窗口起点 38 或 39。仅为形式主项，不在此使用实际分裂估计。
-Hypotheses / conditions (verbatim): 无 GRH 假设。按 (197) 的校准 Euler 权，$e$ 只含小于 $q$ 的奇素因子，模型取 $N>2^J,D>300001$，价格用 (173)。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P209 (W2)，P-GRH-40、42、48、49、50 §2 的有限递推、65。
-Proof location (section numbers of this report): MIXED.md §§2.1–2.3。
-Most fragile step: 抽走 e 后，正指数的 w_ℓ 不能再乘一次；恢复时 (1+z)/(1+w_ℓ z) 对 z 递减。
-Numerical checks done (what, code location, result): code/mixed.py direct 按每项上整核 40704 个 D、62 格、两个 J；test 独立核 22999 个局部因子和四列整数。
-What this does NOT show: 主项的上界不约束真实样本的带符号和。
-Inputs still missing for the target: 混合全表、真实余项界。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 比较交叉实付与原来的分组 Cauchy。
 === END CARD ===
 
 === RESULT CARD ===
@@ -1020,14 +1004,14 @@ Lane / sub-task / target: A / 保留截顶的有理数检验 / N-COND
 Headline (one sentence): 在指定 GRH 下，逐格分段二次式的 (249) 只需 .0462 余量即可推出原 (12)。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): CLIP (248)–(252)。用 G 版、Q=30001，或 §1.1 任一整行；孤立 √D 改动的增量趋零，原 P-GRH-58 多阶表仍可超支。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 在 (215) 只用 ALLOWANCE §1.1 的各域，(121) 用 (1,1,1) 第一域。方法限制部分构造用 P-GRH-73 中同一批域。归约另要求 (249) 的相应整行，未证。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (12)，P-GRH-47、55、58、68、70–71、73。
-Proof location (section numbers of this report): CLIP.md §§1.1–2.3。
-Most fragile step: 逐格上界放宽真价一次；有限上端的截断误差须在取单格最大值之后仍然一致。
-Numerical checks done (what, code location, result): code/clip.py test 与 price。2500 个分段式、3 个转折测试、803 个标签与 33 个向量；G 版前两价 .199985065993、.199982479947。
-What this does NOT show: 尚未控制真表多格联合集中，未证明 (249)。
-Inputs still missing for the target: (249) 的一整行或对应 (251) 的第一式左侧不超过 δ。
+Exact statement(s): [74] CLIP (248)–(252)。用 G 版、Q=30001，或 §1.1 任一整行；孤立 √D 改动的增量趋零，原 P-GRH-58 多阶表仍可超支。 [78] RAYCAP (266)–(268)，G 或 U 的整行，验每个 n≥38 的有限有理检验。
+Hypotheses / conditions (verbatim): [74] 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 在 (215) 只用 ALLOWANCE §1.1 的各域，(121) 用 (1,1,1) 第一域。方法限制部分构造用 P-GRH-73 中同一批域。归约另要求 (249) 的相应整行，未证。 [78] 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 (121) 用 (1,1,1) 的第一域，G 版另在 (215) 用 ALLOWANCE §1.1 各行。归约还要求 (267) 的一整行，未证。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): [74] 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (12)，P-GRH-47、55、58、68、70–71、73。 [78] 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §10，P-GRH-47、54–55、65–66、68、71、74、77。
+Proof location (section numbers of this report): [74] CLIP.md §§1.1–2.3。 [78] RAYCAP.md §§3–4。
+Most fragile step: [74] 逐格上界放宽真价一次；有限上端的截断误差须在取单格最大值之后仍然一致。 [78] 单个命中点可以在三个份额间分开；同一点多个零标签共享最大值，非零标签的份额仍要另付一次。
+Numerical checks done (what, code location, result): [74] code/clip.py test 与 price。2500 个分段式、3 个转折测试、803 个标签与 33 个向量；G 版前两价 .199985065993、.199982479947。 [78] code/raycap.py 的真实 112 次比较，价格常数与 CLIP 表相同；两处网格向下取整只增加一次和。
+What this does NOT show: [74] 尚未控制真表多格联合集中，未证明 (249)。 [78] 未给出全部真实阶上的 (267)。
+Inputs still missing for the target: [74] (249) 的一整行或对应 (251) 的第一式左侧不超过 δ。 [78] 任一组 (267) 的全截断上界。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 核查有限截断和各 top 组的真偏差，用完整前缀重算余量。
 === END CARD ===
@@ -1084,24 +1068,6 @@ What this does NOT show: 该最坏核不必由原 targets 实现，不能仅凭�
 Inputs still missing for the target: 把此价格同时用于零和非零标签的证明。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 给候选保留单独的最小非零费用，接入投影超额。
-=== END CARD ===
-
-=== RESULT CARD ===
-Claim ID: P-GRH-78
-Lane / sub-task / target: A / 方向和非零上界接入有限归约 / N-COND
-Headline (one sentence): 同参数 (249) 蕴涵更宽的 (267)，后者在指定 GRH 下已足以推出原 (12)。
-Claim type: CONDITIONAL
-Polarity: POSITIVE (toward (N))
-Exact statement(s): RAYCAP (266)–(268)，G 或 U 的整行，验每个 n≥38 的有限有理检验。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 (121) 用 (1,1,1) 的第一域，G 版另在 (215) 用 ALLOWANCE §1.1 各行。归约还要求 (267) 的一整行，未证。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §10，P-GRH-47、54–55、65–66、68、71、74、77。
-Proof location (section numbers of this report): RAYCAP.md §§3–4。
-Most fragile step: 单个命中点可以在三个份额间分开；同一点多个零标签共享最大值，非零标签的份额仍要另付一次。
-Numerical checks done (what, code location, result): code/raycap.py 的真实 112 次比较，价格常数与 CLIP 表相同；两处网格向下取整只增加一次和。
-What this does NOT show: 未给出全部真实阶上的 (267)。
-Inputs still missing for the target: 任一组 (267) 的全截断上界。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 在多素因子共同阶上检验 (249) 和 (267) 的差距。
 === END CARD ===
 
 === RESULT CARD ===
@@ -1326,34 +1292,16 @@ Lane / sub-task / target: A / 与前缀共同计价的桥段 / N-COND
 Headline (one sentence): (301) 将零端和非零端的两段起点提前到 768、288，保留 .1022 的余项充分范数。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): 在原 (12) 的首次 $n\ge1/5$ 轮用 (300) 代替 (215) 前两行时，(297) 的 $.001642+K$ 可换为 $a+\min(K^\sharp(U),K^\sharp(0)+\|U\|)$，且 (302) 成立。非零限 $AB\le\sqrt M/20$，零限 $C\le X^{.18}$，在 $j\ge2048$ 用旧行续接。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 其余为原 schedule C、同一新旧历史、每颗目标固定、任意固定 parity、$P_{38}$ 与所有 $p>2^{38}$ 的候选，移出标签限 $D>300001$。本卡只给上述估计，不假设 $\|U\|\le.1022$。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10，P-GRH-03、25、30–35、44、47、55、65、84、85、88–90。
-Proof location (section numbers of this report): UNIONBANDS.md §§1–5。
-Most fragile step: (303) 大素因子可以不是 top，仍须先验 $I(r)\le I(M/\ell)$。逐组范数平方与总 Y 不能混用，(304) 必须先作 inflation。
-Numerical checks done (what, code location, result): code/unionbands.py，9240 格、5686 个小素数分支、601 个实际条件投影及六组前缀。收据终值 .199972581437655。
-What this does NOT show: 两段以外还有很大的共同半指数。本卡没有给出 $\|U\|$ 或 (297) 余下算术部分的上界。
-Inputs still missing for the target: (301) 的余项，尤其集中的大 C 零线。
+Exact statement(s): [91] 在原 (12) 的首次 $n\ge1/5$ 轮用 (300) 代替 (215) 前两行时，(297) 的 $.001642+K$ 可换为 $a+\min(K^\sharp(U),K^\sharp(0)+\|U\|)$，且 (302) 成立。非零限 $AB\le\sqrt M/20$，零限 $C\le X^{.18}$，在 $j\ge2048$ 用旧行续接。 [92] 在 (301) 中同时增加 QUARTER §1 表、(306)、(460) 指定的零目标和 (309) 指定的两类目标，$a$ 改为 .00127534 即可。特别 $j\ge2^{224}$ 的零端 $C\le X^{.2494}$，以及 $j\ge768$、$q\ge D^{.9}$ 的零端 $C\le X^{.320}$ 都在内。余项全投影范数 .1022 的充分性不变。进一步限制斜率后的 (277) 形式表仍可超支。
+Hypotheses / conditions (verbatim): [91] 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 其余为原 schedule C、同一新旧历史、每颗目标固定、任意固定 parity、$P_{38}$ 与所有 $p>2^{38}$ 的候选，移出标签限 $D>300001$。本卡只给上述估计，不假设 $\|U\|\le.1022$。 [92] 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 取原 schedule C、同一个新旧全体历史、固定 parity 和逐素数固定的目标；只在首次实际新集范数 $\ge1/5$ 的论证中，移出标签限 $p>2^{38}$、$D>300001$。第 4 节的形式变更只对变更前的真域使用 GRH，不把变更表当作真域。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): [91] 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10，P-GRH-03、25、30–35、44、47、55、65、84、85、88–90。 [92] 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10；P-GRH-03、13–14、30、35、81、85、91。
+Proof location (section numbers of this report): [91] UNIONBANDS.md §§1–5。 [92] QUARTER.md §§1–5。
+Most fragile step: [91] (303) 大素因子可以不是 top，仍须先验 $I(r)\le I(M/\ell)$。逐组范数平方与总 Y 不能混用，(304) 必须先作 inflation。 [92] 在 (307) 固定真 C 后应用 Hölder，(309) 的一次矩与平方范数的付款各自不同，非本原关系必须按公因子计。
+Numerical checks done (what, code location, result): [91] code/unionbands.py，9240 格、5686 个小素数分支、601 个实际条件投影及六组前缀。收据终值 .199972581437655。 [92] code/quarter.py 的 18 行有理核算、R=12 至 2000、3233 颗实际惰性素数样本和 26098 组短关系，见 code/receipts/quarter.txt。code/saddle.py 以有理数核实 (461) 和 12 行 (460) 的比较，见 code/receipts/saddle.txt。
+What this does NOT show: [91] 两段以外还有很大的共同半指数。本卡没有给出 $\|U\|$ 或 (297) 余下算术部分的上界。 [92] 指数趋近 1/4 不包含完整的 1/4 端点，更未包含大共同指标的零目标。
+Inputs still missing for the target: [91] (301) 的余项，尤其集中的大 C 零线。 [92] 按剩余实际阶和方向验证 (301) 版本的有限不等式。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 直接按 $I(r)$ 付有利的大 C，比较高矩界与逐标签界的适用范围。
-=== END CARD ===
-
-=== RESULT CARD ===
-Claim ID: P-GRH-92
-Lane / sub-task / target: A / 共同指标的有限表与无穷序列 / N-COND
-Headline (one sentence): 零端的无条件于 top 的指数从 .192 逐步趋近 1/4，并可按 top 与可用分裂因子移出更大 C。
-Claim type: CONDITIONAL
-Polarity: POSITIVE (toward (N))
-Exact statement(s): 在 (301) 中同时增加 QUARTER §1 表、(306)、(460) 指定的零目标和 (309) 指定的两类目标，$a$ 改为 .00127534 即可。特别 $j\ge2^{224}$ 的零端 $C\le X^{.2494}$，以及 $j\ge768$、$q\ge D^{.9}$ 的零端 $C\le X^{.320}$ 都在内。余项全投影范数 .1022 的充分性不变。进一步限制斜率后的 (277) 形式表仍可超支。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 取原 schedule C、同一个新旧全体历史、固定 parity 和逐素数固定的目标；只在首次实际新集范数 $\ge1/5$ 的论证中，移出标签限 $p>2^{38}$、$D>300001$。第 4 节的形式变更只对变更前的真域使用 GRH，不把变更表当作真域。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10；P-GRH-03、13–14、30、35、81、85、91。
-Proof location (section numbers of this report): QUARTER.md §§1–5。
-Most fragile step: 在 (307) 固定真 C 后应用 Hölder，(309) 的一次矩与平方范数的付款各自不同，非本原关系必须按公因子计。
-Numerical checks done (what, code location, result): code/quarter.py 的 18 行有理核算、R=12 至 2000、3233 颗实际惰性素数样本和 26098 组短关系，见 code/receipts/quarter.txt。code/saddle.py 以有理数核实 (461) 和 12 行 (460) 的比较，见 code/receipts/saddle.txt。
-What this does NOT show: 指数趋近 1/4 不包含完整的 1/4 端点，更未包含大共同指标的零目标。
-Inputs still missing for the target: 按剩余实际阶和方向验证 (301) 版本的有限不等式。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 改用实际低位方向的联合费用，检验形式改动未能保留的输入。
 === END CARD ===
 
 === RESULT CARD ===
@@ -1372,24 +1320,6 @@ What this does NOT show: 线性规划没有声称能取到原二元问题的极�
 Inputs still missing for the target: 大面板上 (297) 一类的总尾价。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 在完整小 top 组和较大 top 的稀疏方向上核算。
-=== END CARD ===
-
-=== RESULT CARD ===
-Claim ID: P-GRH-94
-Lane / sub-task / target: A / 混合目标在真实前缀的价格 / N-COND
-Headline (one sentence): 截至 $2^{39}$ 的首十轮在 (12) 只需平方价 .000041212071528469。
-Claim type: FINITE COMPUTATION
-Polarity: POSITIVE (toward (N))
-Exact statement(s): 46030 颗，263261306 个含对角半矩阵项，按 (312)–(314) 的四种上界如 SELECTOR §3。替换后 (315) 的分数版本 ≤.009091124935034729，§3.3 的合计为 .199984687445425 以内。
-Hypotheses / conditions (verbatim): 全部 $10^7<p\le 2^{39},\ q\le31$ 的惰性素数，原 (12)、原 schedule C、任一共同 parity、每颗固定目标、原全体历史。不从价格中删除任何类型。数值合计用 (301) 的各组常数、$a=.00127534$、余项范数参数 $.1031$，没有假设已证真实余项满足它。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit，P-GRH-84、91–93 和 d2c1cc3ab 的全块核对。
-Proof location (section numbers of this report): BRIDGE.md §§2、8–9，SELECTOR.md §3。
-Most fragile step: 上端与负项内的下端分开取整。首十轮替换时先从原价扣除其下界。
-Numerical checks done (what, code location, result): bash code/selector_rows.sh、bash code/selector.sh 3 13、bash code/selector.sh 17 31，code/selector.py 对照全部真阶并独立核对 2202 张表。
-What this does NOT show: 不能据此减少 W5 左边。没有针对单独真目标作等号断言。
-Inputs still missing for the target: 其它 top 与无穷尾。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 以约数方向的汇总替代其余轮的二次枚举。
 === END CARD ===
 
 === RESULT CARD ===
@@ -1434,14 +1364,14 @@ Lane / sub-task / target: A / 2^39 的完整投影和前缀交叉 / N-COND
 Headline (one sentence): 所有 10575634156 颗标签在 (12) 的平方价至多 .009991316980514641，(297) 已验至 n=39。
 Claim type: FINITE COMPUTATION
 Polarity: POSITIVE (toward (N))
-Exact statement(s): (324)，新窗投影范数 ≤.005640781231496，新增投影平方价的交叉占比在 [.956232613,.956232617]。保留原前缀价格后，全取投影的 (297) 左端 ≤.101598575474126。
-Hypotheses / conditions (verbatim): 仅取惰性素数 $10^7<p\le2^{39}$，按 (299) 在 $2^{38}$ 分段。任一共同 parity、每颗固定目标、原 schedule C 下的任一新旧全体历史，所有标签及自项均计。费用界不使用 GRH。(297) 的数值检验将所有类型保留，删除只使本次左端变小。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit、D-CRIT (4)，P-GRH-65、84、88、90 及 d2c1cc3ab 的 256 块。
-Proof location (section numbers of this report): BRIDGE.md §§2、8–9，GRAM.md §§1–3。独立计数见 FOLD.md §1。
-Most fragile step: 旧前缀平方价与含新端的两项分别给上界，不能从投影总价直接减原前缀价。
-Numerical checks done (what, code location, result): code/gram.py 256 35 8 核全部片逐整数衔接、88682123880 次约数访问及 8 片独立原价相交，PASS。code/pi4.sh 从模 4 计数独立核对 10575634156，另用 code/ramcheck.sh 核 6623 个扩位算例。
-What this does NOT show: 未给出整个第 38 窗的原 (9) 精确增量，不证明任意 n。
-Inputs still missing for the target: 大于 $2^{39}$ 的无穷尾。
+Exact statement(s): [97] (324)，新窗投影范数 ≤.005640781231496，新增投影平方价的交叉占比在 [.956232613,.956232617]。保留原前缀价格后，全取投影的 (297) 左端 ≤.101598575474126。 [94] 46030 颗，263261306 个含对角半矩阵项，按 (312)–(314) 的四种上界如 SELECTOR §3。替换后 (315) 的分数版本 ≤.009091124935034729，§3.3 的合计为 .199984687445425 以内。
+Hypotheses / conditions (verbatim): [97] 仅取惰性素数 $10^7<p\le2^{39}$，按 (299) 在 $2^{38}$ 分段。任一共同 parity、每颗固定目标、原 schedule C 下的任一新旧全体历史，所有标签及自项均计。费用界不使用 GRH。(297) 的数值检验将所有类型保留，删除只使本次左端变小。 [94] 全部 $10^7<p\le 2^{39},\ q\le31$ 的惰性素数，原 (12)、原 schedule C、任一共同 parity、每颗固定目标、原全体历史。不从价格中删除任何类型。数值合计用 (301) 的各组常数、$a=.00127534$、余项范数参数 $.1031$，没有假设已证真实余项满足它。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): [97] 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit、D-CRIT (4)，P-GRH-65、84、88、90 及 d2c1cc3ab 的 256 块。 [94] 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit，P-GRH-84、91–93 和 d2c1cc3ab 的全块核对。
+Proof location (section numbers of this report): [97] BRIDGE.md §§2、8–9，GRAM.md §§1–3。独立计数见 FOLD.md §1。 [94] BRIDGE.md §§2、8–9，SELECTOR.md §3。
+Most fragile step: [97] 旧前缀平方价与含新端的两项分别给上界，不能从投影总价直接减原前缀价。 [94] 上端与负项内的下端分开取整。首十轮替换时先从原价扣除其下界。
+Numerical checks done (what, code location, result): [97] code/gram.py 256 35 8 核全部片逐整数衔接、88682123880 次约数访问及 8 片独立原价相交，PASS。code/pi4.sh 从模 4 计数独立核对 10575634156，另用 code/ramcheck.sh 核 6623 个扩位算例。 [94] bash code/selector_rows.sh、bash code/selector.sh 3 13、bash code/selector.sh 17 31，code/selector.py 对照全部真阶并独立核对 2202 张表。
+What this does NOT show: [97] 未给出整个第 38 窗的原 (9) 精确增量，不证明任意 n。 [94] 不能据此减少 W5 左边。没有针对单独真目标作等号断言。
+Inputs still missing for the target: [97] 大于 $2^{39}$ 的无穷尾。 [94] 其它 top 与无穷尾。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用识别方向的前缀替换内部价，并给剩余 (12) 输入留下更多余量。
 === END CARD ===
@@ -1506,34 +1436,16 @@ Lane / sub-task / target: A / 同次数域的方向相关 / N-COND
 Headline (one sentence): 两种相互分开的提升之差在 (340) 恢复指定阶和方向，(341) 只读第一族导出的单混合根域。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): 在零点假设下，(339)–(342) 对任意有限 $Y\ge2^{39},1\le R\le16,0\le w\le\Gamma$，全投影加权范数的绝对误差小于 $2^{-13}R^{-159}$。再加 (343) 即得原 (12) 和 (N)。
-Hypotheses / conditions (verbatim): 对每个正奇数 $M$ 和每个正因子 $u\mid M$，取 $\zeta_M=\exp(2\pi i/M)$ 和正实根。数域 $\mathbb Q(\zeta_M,9^{1/u},25^{1/u})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 (343) 为对每个整数 $n\ge39$，(341) 用 $Y=2^n,\ R=2,\ w=\Gamma_{d,\theta}$ 时 $\mathcal B_{\rm z}(2^n)\le .1627$。可在每个 $n$ 存在 TWIN §1 允许的提升和凸平均。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10，P-GRH-65、75、99、100 的前缀部分。
-Proof location (section numbers of this report): TWIN.md §§1–3。
-Most fragile step: 纤维在每处至少有三个方向。两个正项须在实阶更高时互异，两个负项已在所求层互异，且两次差分别去掉所有常数项。
-Numerical checks done (what, code location, result): code/twin.py 核 6074 对泛函，25 个素数位置，2233810 组形式标签和 9999 个模数的常数上界，通过。
-What this does NOT show: 未核验零点，未从 GRH 证明 (343)。混合域次数较低不改变最初假设的域。
-Inputs still missing for the target: 同一 M 上单根域间的带权相关估计。
+Exact statement(s): [101] 在零点假设下，(339)–(342) 对任意有限 $Y\ge2^{39},1\le R\le16,0\le w\le\Gamma$，全投影加权范数的绝对误差小于 $2^{-13}R^{-159}$。再加 (343) 即得原 (12) 和 (N)。 [102] (344)–(348) 在下列零点假设下，$\mathcal B(Y)\le\mathcal P(Y),\ |\mathcal P(Y)-\mathcal P_{\rm z}(Y)|<2^{-15}R^{-159}$。加下列谱不等式得原 (12) 和 (N)。
+Hypotheses / conditions (verbatim): [101] 对每个正奇数 $M$ 和每个正因子 $u\mid M$，取 $\zeta_M=\exp(2\pi i/M)$ 和正实根。数域 $\mathbb Q(\zeta_M,9^{1/u},25^{1/u})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 (343) 为对每个整数 $n\ge39$，(341) 用 $Y=2^n,\ R=2,\ w=\Gamma_{d,\theta}$ 时 $\mathcal B_{\rm z}(2^n)\le .1627$。可在每个 $n$ 存在 TWIN §1 允许的提升和凸平均。 [102] 对每个正奇数 $M$ 和每个正因子 $u\mid M$，取 $\zeta_M=\exp(2\pi i/M)$ 和正实根。数域 $\mathbb Q(\zeta_M,9^{1/u},25^{1/u})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 谱不等式为对每个整数 $n\ge39$，按 PACKET §§1–2 在 $R=2$ 有 $\mathcal P_{\rm z}(2^n)\le.1627$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): [101] 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10，P-GRH-65、75、99、100 的前缀部分。 [102] 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10、P208，P-GRH-65、89、99、100 的前缀部分、101 的 (339)。
+Proof location (section numbers of this report): [101] TWIN.md §§1–3。 [102] PACKET.md §§1–4。
+Most fragile step: [101] 纤维在每处至少有三个方向。两个正项须在实阶更高时互异，两个负项已在所求层互异，且两次差分别去掉所有常数项。 [102] 局部块同时要有逐层差的精确对角、零行和与正半定性。$f\nmid D$ 时消去，$f\mid D$ 才能按真实阶望远镜。
+Numerical checks done (what, code location, result): [101] code/twin.py 核 6074 对泛函，25 个素数位置，2233810 组形式标签和 9999 个模数的常数上界，通过。 [102] code/packet.py 核 144 套局部块、2608 个合计。code/smallpacket.py 实算 61570 颗小 top 真素数，$\mathcal P/\mathcal B\in(1.00773517999,1.00773518000)$。
+What this does NOT show: [101] 未核验零点，未从 GRH 证明 (343)。混合域次数较低不改变最初假设的域。 [102] 没有对任意候选的 (346) 给上界，小 top 放大比不能外推。
+Inputs still missing for the target: [101] 同一 M 上单根域间的带权相关估计。 [102] 第一族方向零点和在 (346) 上的加权平方平均。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 寻找有正系数且可按素因子分解的谱二次型上界。
-=== END CARD ===
-
-=== RESULT CARD ===
-Claim ID: P-GRH-102
-Lane / sub-task / target: A / 第一族的非负二次型 / N-COND
-Headline (one sentence): (346) 对每一候选和每一分母均为非负平方和，逐颗放大恰为 (348)。
-Claim type: CONDITIONAL
-Polarity: POSITIVE (toward (N))
-Exact statement(s): (344)–(348) 在下列零点假设下，$\mathcal B(Y)\le\mathcal P(Y),\ |\mathcal P(Y)-\mathcal P_{\rm z}(Y)|<2^{-15}R^{-159}$。加下列谱不等式得原 (12) 和 (N)。
-Hypotheses / conditions (verbatim): 对每个正奇数 $M$ 和每个正因子 $u\mid M$，取 $\zeta_M=\exp(2\pi i/M)$ 和正实根。数域 $\mathbb Q(\zeta_M,9^{1/u},25^{1/u})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 谱不等式为对每个整数 $n\ge39$，按 PACKET §§1–2 在 $R=2$ 有 $\mathcal P_{\rm z}(2^n)\le.1627$。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10、P208，P-GRH-65、89、99、100 的前缀部分、101 的 (339)。
-Proof location (section numbers of this report): PACKET.md §§1–4。
-Most fragile step: 局部块同时要有逐层差的精确对角、零行和与正半定性。$f\nmid D$ 时消去，$f\mid D$ 才能按真实阶望远镜。
-Numerical checks done (what, code location, result): code/packet.py 核 144 套局部块、2608 个合计。code/smallpacket.py 实算 61570 颗小 top 真素数，$\mathcal P/\mathcal B\in(1.00773517999,1.00773518000)$。
-What this does NOT show: 没有对任意候选的 (346) 给上界，小 top 放大比不能外推。
-Inputs still missing for the target: 第一族方向零点和在 (346) 上的加权平方平均。
-Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 检查单混合根域的周期分解能否提供随共同指标衰减的均方界。
 === END CARD ===
 
 === RESULT CARD ===
