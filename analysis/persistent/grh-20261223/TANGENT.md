@@ -242,3 +242,18 @@ python3 -I -B -S code/combinedparam.py | cmp - code/receipts/combinedparam.txt
 bash code/combined.sh 24 1 16 test
 python3 -I -B -S code/firsteight.py .work/combined_24_1_16_test.txt | cmp - code/receipts/combinedtest.txt
 ~~~
+
+### 7.2 原 (597) 的 47 位表（P-GRH-116 续）
+
+沿用 [EIGHT §1](EIGHT.md) 的 GRH 原文与全部调用（(370)、$U_s$ 及 $z_0,z_1$ 只取 $\zeta_{\mathbb Q}$，(337) 取 [TWOMARKS §6](TWOMARKS.md) 的两族域），原 (12)、同一新旧实际历史、固定 parity 10、每颗只取一个目标。按 (537)、(630)、(632) 及 §7.1，令 $J=47,u=12$，初值上限 $2^{50}$，$Q=2^{24}$，未使用 (626)。$J$ 是 (425) 中**共同阶**的二进下限；前缀仍是 $p\le2^{39}$。高 top 的 $x_i$ 用已有 $J=44$ 行，覆盖所需子集。
+
+[主表](code/receipts/combined_47_12_50.txt) 有 315 组 1077862 颗，586302 个初值乘积，455008137 个约数，最大 6144。含 3 的 477315 个乘积共保留 320938559 次访问。初值截断外的质量乘最大值向上为 $.000004668512328$。C++ 共用 3380.92 CPU 秒。
+
+按 [整数重算](code/receipts/pricecombined_47_12_50.txt)，$W_*\le.027697395739244$，(537) 的三个正项 $\sum m_s v_s^2$、$a_G$ 组及 $b$ 项依次至多 $.008982537953167,.000356976675317,.000023536144719$。原旧项 $.004154693199161$ 改为 (632) 的 $.003131138004503$ 以内。加 $.4\cdot .001276043$，此时未改首轮的总价至多 $.040702001716950$，未过门槛。按 (629)–(630) 在 $T=.0037$ 取 $\lambda(T)\le.920952260422288$，[合计](code/receipts/fixedcombined47.txt)（含 $.4T$）至多 $.039992585191573$。因此若在 [THREE §1](THREE.md) 的条件下每个有限截断的余表满足 $R'\le.0037$，则可以排除这一类的反例。未证明余表实值满足该条件。
+
+~~~sh
+bash code/combined.sh 47 12 50
+cmp .work/combined_47_12_50.txt code/receipts/combined_47_12_50.txt
+python3 -I -B -S code/firsteight.py .work/combined_47_12_50.txt | cmp - code/receipts/pricecombined_47_12_50.txt
+python3 -I -B -S code/fixedcaps.py combined_47_12_50 | cmp - code/receipts/fixedcombined47.txt
+~~~
