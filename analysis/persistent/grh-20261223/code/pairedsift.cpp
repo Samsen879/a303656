@@ -18,7 +18,17 @@ using Z=mpz_class;
 using V=vector<U>;
 constexpr U unit=1ull<<44;
 const Z S=Z(1)<<150;
-#ifdef CLOSE_STEPS
+#ifdef GCD_GRID
+constexpr int J[]={GCD_GRID};
+using Pieces=vector<Z>;
+static Pieces *pieces=nullptr;
+void charge(int i,int n,int u,const Z& z,const Z& den){
+    if(!pieces)return;
+    int k=i==n?int(pieces->size())-1:(2*i+u-1)/u;
+    if(k<0||k>=int(pieces->size()))throw logic_error("piece");
+    (*pieces)[k]+=(z+den-1)/den;
+}
+#elif defined(CLOSE_STEPS)
 constexpr int J[]={38,39,40,41,42,43,44,45,46,47,48,49,50,51,52};
 #else
 constexpr int J[]={38,40,44,48,52,56,60,64,68,70,72,74,76,78,80,84,88,92,96,100,104,112,120};
@@ -103,6 +113,9 @@ struct Table{
         copy(z.begin(),z.end(),h);
         U num=p<=31?4:2,den=p<=31?3:1;
         U d=den*den*p*p,l=num*(p*den-num),r=num*den*(p-1);
+#ifdef GCD_GRID
+        l=r=num*den*p; // exact-gcd upper weight I(d)/d
+#endif
         // Descend so W[i] stays unchanged until it has been used as a source.
         // At N the source and destination coincide, so copy its original values.
         copy(w,w+R,v.begin());
@@ -135,7 +148,13 @@ struct Table{
             B z=0;
             for(int i=0;i<=N;i++){
                 U* w=at(W,i),*t=at(f2,max(0,m-i));
+#ifdef GCD_GRID
+                B prev=z;
+#endif
                 for(int a=0;a<R;a++)check(!__builtin_add_overflow(z,B(w[a])*t[a],&z));
+#ifdef GCD_GRID
+                charge(i,N,u,wide(z-prev)*S,Z(p)*p*unit*unit);
+#endif
             }
             paid[g][j]+=ceilz(wide(z)*S,Z(p)*p*unit*unit);
         }
@@ -202,6 +221,9 @@ struct Norms{
                 a=M[1][i]*square[1][k];if(t>a)t=a;
                 a=M[2][i]*square[2][k];if(t>a)t=a;
                 z+=t;
+#ifdef GCD_GRID
+                charge(i,N,u,w*t,Z(1)<<450);
+#endif
             }
             paid[g][j]+=ceilz(w*z,Z(1)<<450);
         }

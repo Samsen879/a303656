@@ -41,7 +41,7 @@ def scheme(inputs,c,J,tag,split=16,cases0=None,seed=None,calc=build,reprice_half
         r,=[r for r in op('filter3_38_6_44') if r.startswith('no3 ')]
         W0=F(int(r.split()[-1]),10**15)
         assert J==38 and tag.startswith('manyline_38_')
-    else:assert c==2 and tag.startswith('combined_')
+    else:assert c==2 and (tag.startswith('combined_') or tag in ('tangent0_48_12_50','bonus_49_12_50'))
     line,=[r for r in op(tag) if r.startswith('pay ') and int(r.split()[3])==c]
     j,k,cc,*v=map(int,line.split()[1:])
     assert cc==c and 38<=k<=j<=J
