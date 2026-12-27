@@ -36,7 +36,7 @@ $$
 $$
 $\delta_q=1/4$ 对 $q\le31$，其余为 $1/2$。$I(r)=\prod_{\ell\mid r,\ \ell\ {\rm prime}}(1-\delta_\ell)^{-1}$，$\kappa_q=1/(4\delta_q(1-\delta_q))$。
 
-1. 对每颗按 [BLEND §1](BLEND.md) 的三组删除规则得到尚未付款的零型、非零型标志 $\chi_{0p},\chi_{1p}$。零型还要求 $(3^{c_1}5^{c_2})^D=-1\bmod p$。只需看素数和实际阶。每种类型选一个有理数 $0\le u_{ip}\le\chi_{ip}$。
+1. 对每颗按 [BLEND §1](BLEND.md) 的三组删除规则并加入 [KERNELPRICE (463)–(464)](KERNELPRICE.md) 得到尚未付款的零型、非零型标志 $\chi_{0p},\chi_{1p}$。零型还要求 $(3^{c_1}5^{c_2})^D=-1\bmod p$。只需看素数和实际阶。每种类型选一个有理数 $0\le u_{ip}\le\chi_{ip}$。
 2. 按 (334)–(335) 算逐颗投影系数、一次和 $L$ 和每轮共同低位投影平方价 $G_q$。按 [SPREAD (325)](SPREAD.md) 算均值平方价 $M_{0q}$、非零条件方差价格 $B_{0q}$ 和零方向平方价 $Z_q$。方向由每个 $1<e\mid r$ 上 $9^{(D/e)x}=25^{(D/e)y}\bmod p$ 的原始解在同时乘单位下的类给出。将 $Z_q$ 的 $H(e)$ 换成 $j(e)$ 得 $Z'_q$。
 3. **命题**要求对每个 $n,c$ 存在第 1 步的份额，满足
 $$
@@ -61,14 +61,16 @@ $$
     .017019618202220,\quad .029932761711857,\quad
     .039138074954742,\quad .035206530536845 .
 $$
-  GRH 只在此项使用。分裂工具为自证的 [SPLIT (3)](SPLIT.md)。逐笔范围见 BLEND §2 及所引各行。用两族 $(Cd,C,C),(m,u,w),(Ad,A,1),(u_1\ell,u_1,\ell),([qd,u,w],u,w),(\ell d,\ell,1),(u,u,1)$ 和互换后两个根指数的域，$m=[u,w]$。大素数和用 $(1,1,1)$ 第一域的 RH。没有对方向的独立性加假设。
+  本项的 GRH 使用如下。分裂工具为自证的 [SPLIT (3)](SPLIT.md)。逐笔范围见 BLEND §2 及所引各行。用两族 $(Cd,C,C),(m,u,w),(Ad,A,1),(u_1\ell,u_1,\ell),([qd,u,w],u,w),(\ell d,\ell,1),(u,u,1)$ 和互换后两个根指数的域，$m=[u,w]$。大素数和用 $(1,1,1)$ 第一域的 RH。没有对方向的独立性加假设。
 
 还可把上述 (320) 的两个额度同时扩张为 [INDEXSCALE (451)–(452)](INDEXSCALE.md)，费用仍为 $.000000703$，已含在 (337) 的 $a$ 中。把 $w\mid M/[u,v]$ 与两指标的分裂条件合用，分别在 $([u,v]w,u,v)$ 的两族上调 (3)。$j\ge 2^{64}$、$P^+(D)\le j$ 时对 $C$ 的素因子没有限制，零型可到 $C\le X^{.4659}$，任意非零型可到 $C\le X^{.3525}$，此处 $X=2^j$。若两边都只含至 $j$ 的素因子，分别升到 $.8867,.8301$ 次幂。这是在 (336) 中可进一步删掉的范围。
 
 按同篇 [§6 (455)–(459)](INDEXSCALE.md)，用八个固定光滑上限及逐素数幂乘积，可在较早的窗做以下删除。只要 $q\le97,j\ge256$，零型可付至 $C\le X^{.2586}$，任意非零型至 $C\le X^{.0903}$。在 $j\ge512$ 时分别至 $.3596,.2214$ 次幂；若再有 $P^+(C)\le97$ 可到 $.5875,.3732$ 次幂。上述几行的新增项只按 $(C,D)$ 计数。另在 $j\ge4096$，仅限制 $P^+(C)\le99991$，零型可付至 $X^{.2734}$，使用 $(u,u,u)$ 的两族 GRH 及 (300)、(215)。不额外收费。
 * 尚未支付的实际类型用 $1-u_{ip}$ 份额与 $f\le5$ 配对，按 D-CRIT (4) 付至多 $5L$。另 $u_{ip}$ 份额的本轮平方价由 [CAPPED (184)](CAPPED.md) 和 [SPREAD §1.2](SPREAD.md) 给出两个上界。各用相同历史，均保留全部同轮有序项，故可逐轮取小并与 $f$ 作 Cauchy。只在非负乘积转入 Haar 后分离均值。合计得到 (336) 左边。
 
-每行加对应的 $t_c$ 后严格小于 $.2$，与 $\nu\ge1/5$ 矛盾。旧集平方费用由 [D-CRIT §10](../../wave4/rounds/R01/S1-A-D-CRIT/report.md) 小于 $16/25$，于是 (12) 和 (3) 给总坏质量 $<(.8+.2)^2=1$，存在共同避点。
+(337) 上界加对应的 $t_c$ 后距 $.2$ 至少还差 $.000061925045258$。[KERNELPRICE §§1–4](KERNELPRICE.md) 对同一阶的实际指标用不同正奇数之和至少为个数的平方，按素数幂分解 (46)，将跨窗项一次计入。在 (463) 对两族 $(C,C,C)$、$([u,v]w,u,v)$ 及第一族 $(1,1,1)$ 的 GRH 下支付 $.000048$ 的范数；在 (464) 以两轴整除支付 $.00000477$ 的内积。总价至多 $.199990844954742$。例如 $q\ge D^{.9}$ 的两型从第 96 窗起到 $C\le X^{.1734}$，第 512 窗起到 $C\le X^{.3148}$。这里 $X=2^{\lfloor\lg p\rfloor}$。额外两条只加入 (336) 主版本，所有前述可选计费中凡未单独说明者，都按未加两条的 (336) 定义余表。
+
+每行加对应的 $t_c$ 和新增费用后严格小于 $.2$，与 $\nu\ge1/5$ 矛盾。旧集平方费用由 [D-CRIT §10](../../wave4/rounds/R01/S1-A-D-CRIT/report.md) 小于 $16/25$，于是 (12) 和 (3) 给总坏质量 $<(.8+.2)^2=1$，存在共同避点。
 
 (336) 还可放宽。按 [FIRSTFACTORS (389)](FIRSTFACTORS.md) 在三组删除后对 $D>\exp(X^4)$ 再抽取份额，只用余量检验 (336)。这里 $X\ge\exp(\exp(10000))$，逐阶加权份额总和至多 $\exp\sqrt{t(\log t+\log\log t-2-\log2)_+/2}$，$t=\log D$，零型权 1，非零型权 $D/\max(h,g)$。由 (380) 与同一 $f$ 的内积至多再付 $2/X^4$，合计仍严格小于 $1/5$。关键在只对较早的低位因子改用真实核的累计预算，并为两对标签各保留一份独立的未来平均。这一步不增加零点假设，也未断言真实重数都满足该界。
 
@@ -118,6 +120,8 @@ python3 -I -B -S code/corridor.py full
 python3 -I -B -S code/orderprice.py suite 35 3
 python3 -I -B -S code/hitflow.py
 python3 -I -B -S code/indexscale.py
+python3 -I -B -S code/kernelprice.py table | cmp - code/receipts/kernelprice.csv
+python3 -I -B -S code/kernelcheck.py | cmp - code/receipts/kernelcheck.txt
 python3 -I -B -S code/spread.py
 python3 -I -B -S code/primitive.py
 python3 -I -B -S code/twin.py
@@ -178,15 +182,15 @@ python3 -I -B -S code/polar.py report code/receipts/polar_334860_60000_16_*_3_40
 === RESULT CARD ===
 Claim ID: P-GRH-100
 Lane / sub-task / target: A / (12) 前缀与未付方向 / N-COND
-Headline (one sentence): 至 $2^{39}$ 的全部前缀和解析删除合付至多 .039138074954742，余下只需 (336)。
+Headline (one sentence): 至 $2^{39}$ 的前缀与 (337) 各项合付至多 .039138074954742，再加 (463)–(464) 后仍只需 (336) 的原额度。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): 在下列两条假设下，原 (12) 所有有限新集在全体历史上平方价格 <1/25，从而 (N) 成立。前缀平方价本身 ≤.001387453491079992，无须两条假设。只在第一条假设下有形式表的方法障碍 (338)。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另需对每个 $c=00,01,10,11$ 和每个整数 $n\ge39$，按 BLEND §1 的 (334)–(335) 对 $2^{39}<p\le2^n$ 的全部惰性素数，存在有理数 $0\le u_{ip}\le\chi_{ip}$ 使 $5L+\sqrt{\sum_q\min\{G_q,M_{0q}+Z'_q+2\sqrt{Z_qB_{0q}}+B_{0q}\}}\le t_c$，按上述顺序取 $\mathbf t=(.1829,.1700,.1608,.1647)$。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10 及 P208，P-GRH-25、47、55、65、81、85、89、91–98。
-Proof location (section numbers of this report): BLEND.md §§1–4。
+Exact statement(s): 在下列两条假设下，原 (12) 所有有限新集在全体历史上平方价格 <1/25，从而 (N) 成立。前缀平方价本身 ≤.001387453491079992，无须两条假设。只在第一条假设下有形式表的方法障碍 (338)。另加 (463)–(464) 仍有相同 $t_c$ 及 (338)，见 KERNELPRICE §5。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另需对每个 $c=00,01,10,11$ 和每个整数 $n\ge39$，按 BLEND §1 的 (334)–(335) 对 $2^{39}<p\le2^n$ 的全部惰性素数，存在有理数 $0\le u_{ip}\le\chi_{ip}$ 使 $5L+\sqrt{\sum_q\min\{G_q,M_{0q}+Z'_q+2\sqrt{Z_qB_{0q}}+B_{0q}\}}\le t_c$，按上述顺序取 $\mathbf t=(.1829,.1700,.1608,.1647)$。允许将 (463)–(464) 的类型也置为 0，参数逐行用 KERNELPRICE §1，其中 $j\ge39$ 且 $D>300001$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10 及 P208，P-GRH-03、13、25、30、43、47、55、65、81、85、89、91–98。
+Proof location (section numbers of this report): BLEND.md §§1–4，KERNELPRICE.md §§1–5。
 Most fragile step: 先固定同一实际目标和全体历史，逐轮取两种上界的较小值。前缀的分组上界可以重叠，平方总价只能用一次。
-Numerical checks done (what, code location, result): code/orient.py、code/blend.py，9581 轮 2118791260 颗的 G 分子一致，前缀 10575634156 颗四种 parity 全部通过 (337) 与本表 $t_c$ 的比较。
+Numerical checks done (what, code location, result): code/orient.py、code/blend.py，9581 轮 2118791260 颗的 G 分子一致，前缀 10575634156 颗四种 parity 全部通过 (337) 与本表 $t_c$ 的比较。code/kernelprice.py 核 32 行乘积，kernelcheck.py 核 10208 个主子式和 10438 个共同阶项。
 What this does NOT show: (336) 尚未在全部真素数上证明。(338) 只涉及形式底数，不能推出 GRH 对真底数不蕴涵 (336)。
 Inputs still missing for the target: 证明 $\mathbf S_{\rm GRH}(\mathbf t)$ 或给出更强的目标费用估计。
 Suggested target status: PARTIAL
