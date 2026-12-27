@@ -36,7 +36,7 @@ $$
 $$
 $\delta_q=1/4$ 对 $q\le31$，其余为 $1/2$。$I(r)=\prod_{\ell\mid r,\ \ell\ {\rm prime}}(1-\delta_\ell)^{-1}$，$\kappa_q=1/(4\delta_q(1-\delta_q))$。
 
-1. 对每颗按 [BLEND §1](BLEND.md) 的三组删除规则，允许再选 [KERNELPRICE (463)–(464)](KERNELPRICE.md)、[RATIOPRICE (473)](RATIOPRICE.md)、[ANGLEMEAN (486)–(488)](ANGLEMEAN.md)、[ALIGN (500)](ALIGN.md)、[TOPPOWER (527)–(528)](TOPPOWER.md)、[POWERSTRIP (681)](POWERSTRIP.md)、[TWOINDICES (542)](TWOINDICES.md) 和 [LAYERSHAPE (598)](LAYERSHAPE.md) 的额外删除，得到尚未付款的零型、非零型标志 $\chi_{0p},\chi_{1p}$。零型还要求 $(3^{c_1}5^{c_2})^D=-1\bmod p$。只需看素数和实际阶。每种类型选一个有理数 $0\le u_{ip}\le\chi_{ip}$。
+1. 对每颗按 [BLEND §1](BLEND.md) 的三组删除规则，允许再选 [KERNELPRICE (463)–(464)](KERNELPRICE.md)、[RATIOPRICE (473)](RATIOPRICE.md)、[ANGLEMEAN (486)–(488)](ANGLEMEAN.md)、[ALIGN (500)](ALIGN.md)、[TOPPOWER (527)–(528)](TOPPOWER.md)、[POWERSTRIP (681)](POWERSTRIP.md)、[RADICAL (690)、(694)](RADICAL.md)、[TWOINDICES (542)](TWOINDICES.md) 和 [LAYERSHAPE (598)](LAYERSHAPE.md) 的额外删除，得到尚未付款的零型、非零型标志 $\chi_{0p},\chi_{1p}$。零型还要求 $(3^{c_1}5^{c_2})^D=-1\bmod p$。只需看素数和实际阶。每种类型选一个有理数 $0\le u_{ip}\le\chi_{ip}$。
 2. 按 (334)–(335) 算逐颗投影系数、一次和 $L$ 和每轮共同低位投影平方价 $G_q$。按 [SPREAD (325)](SPREAD.md) 算均值平方价 $M_{0q}$、非零条件方差价格 $B_{0q}$ 和零方向平方价 $Z_q$。方向由每个 $1<e\mid r$ 上 $9^{(D/e)x}=25^{(D/e)y}\bmod p$ 的原始解在同时乘单位下的类给出。将 $Z_q$ 的 $H(e)$ 换成 $j(e)$ 得 $Z'_q$。
 3. **命题**要求对每个 $n,c$ 存在第 1 步的份额，满足
 $$
@@ -101,6 +101,8 @@ $$
 [AVERAGECAP (633)–(643)](AVERAGECAP.md) 放宽逐阶要求。另取一个不重叠份额，令 $F(D)$ 是上段的指数函数。在相同 $X$ 下，$h=g$ 的这一份只要各阶总份额 $A_D$ 满足 $\sum_D\kappa_q A_D^2/(DF(D))\le1$，就可再付范数 $2X^{-4/3}$ 以内。对任意 $h,g$，用 (633) 的两种权 $A_D,B_D$ 把分子换成 $A_D B_D$。证明是 (638) 每阶选一次或二次上界，再用 (639) 同时控制多个期望的乘积。只对一个期望的变化作平方估计，故先前的公因子只出现一次。(634) 还给要求的矩次数趋于 1 的版本，不额外使用零点假设。该文 §7 估计 $C\ge33$ 子表的这个和约为 $.00042125$，只作有限示数。没有把这个量外推成证明。
 
 [POWERSTRIP §§1–4](POWERSTRIP.md) 保留 $Q=q^a$ 在真实共同阶中的整除性，只沿 (529) 使用第一族 $(1,1,1)$ 的 RH。在 (683) 的显式下端后，若 $a\ge6$ 且 $Q\ge D^{4/5+\epsilon}$，或者 $a\ge16$ 且 $Q\ge D^{96/125+\epsilon}$，不限制 $C$ 即可移出全部非零型。$a=2$ 另按两轴是否都含 $q^2$ 分开，(680) 给出高重数和非零表示数同时很大的必要条件。额外范数小于 $2^{-34}$，(529) 后的 $.0000011$ 总价不变。该法要求 $a\ge2$，与 §6 第 7 点的一次 top 不冲突。逐项重放见该文 §5。
+
+[RADICAL (690)–(705)](RADICAL.md) 在同一 $.0000011$ 内再按素因子计费。只在 (529) 用第一族 $(1,1,1)$ 的 RH。令 $\operatorname{rad}(d)$ 为不同素因子乘积，在 (703) 下端后，一轴缺少 $q$ 时零型、非零型分别只须 $Q\ge D^{1/2+\epsilon},D^{2/3+\epsilon}$。若 $a=1,q\mid(h,g),\operatorname{rad}(k)\le\sqrt r$，非零型只须 $Q\ge D^{7/9+\epsilon}$。若 $a\ge2,\operatorname{rad}(r)\le\sqrt r$，同一类对任意阶比只须 $Q\ge D^{13/16+\epsilon}$。一般齐全的零型仍未付清。数值与整数复核见该文 §5。
 
 [CAPRANGE (644)–(651)](CAPRANGE.md) 对同一并集直接作 Hölder 插值，(634) 的系数 2 可省。只用第一族 $(1,1,1)$ 的 RH 放大低位 Euler 乘积，得到从 $D\ge2^{1024}$ 每阶可以抽一单位，全部平方价 $\le2^{-65}$。单位用 $L_p$ 即 (633) 的低位二阶范数上界，零型用 1。还可用 §6 的六类不重叠份额，三次矩、二次矩按 (651) 计，方向分散按 (647) 计，范数一共加 $.0000000028$ 以内。实际采用时只对扣掉这些份额后的余额验 (336)。只要使用的 (550a) 表价与 $t_c$ 相加离 $.2$ 至少有 $.00000000488$ 余量就可并用；到 $2^{40}$ 的八行均满足。核算见 python3 -I -B -S code/caprange.py 及 code/capcheck.py。
 
