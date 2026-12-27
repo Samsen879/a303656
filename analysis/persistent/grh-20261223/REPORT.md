@@ -2,7 +2,7 @@
 
 ## 1. 一句话结论
 
-**C 档（阶段性）。** 在下述 GRH 下，原 (12) 到 (N) 只缺 [算术命题 (336)](BLEND.md)，全前缀已延到 $2^{39}$，余项范数与截顶费用合计不超过 $.1592$ 就足够。
+**C 档（阶段性）。** 在下述 GRH 下，原 (12) 到 (N) 只缺 [算术命题 (336)](BLEND.md)，全前缀已延到 $2^{39}$，余项范数与截顶费用合计不超过 $.1605$ 就足够。
 
 ## 2. GRH 假设原文
 
@@ -42,12 +42,12 @@ $\delta_q=1/4$ 对 $q\le31$，其余为 $1/2$。$I(r)=\prod_{\ell\mid r,\ \ell\ 
 $$
      5L+\sqrt{\sum_q\min\{G_q,M_{0q}+Z'_q+2\sqrt{Z_qB_{0q}}+B_{0q}\}}
                   \ \le t_c,\qquad
-     (t_{00},t_{01},t_{10},t_{11})=(.1787,.1678,.1592,.1629).
+     (t_{00},t_{01},t_{10},t_{11})=(.1819,.1695,.1605,.1643).
 $$
 
-其中不含目标或实际历史变量。取 $u=\chi$ 且 $\sum_q G_q\le .1592^2$ 是更强的充分条件。比较早的 [HITFLOW (297)](HITFLOW.md) 版本使用较小前缀，允许对零线重合与历史变化做有限排序，仍为另一独立充分条件。
+其中不含目标或实际历史变量。取 $u=\chi$ 且 $\sum_q G_q\le .1605^2$ 是更强的充分条件。比较早的 [HITFLOW (297)](HITFLOW.md) 版本使用较小前缀，允许对零线重合与历史变化做有限排序，仍为另一独立充分条件。
 
-[TWIN (343)](TWIN.md) 还给出只用第一族奇模数 $(M,u,u),\ u\mid M$ 的另一充分条件。对每个 $N=2M+1$ 用次数 $M\varphi(M)$ 的单混合根域的零点，把准确阶和方向指示写成两个方向差的乘积，完整投影范数误差 $<2^{-172}$。只需 (341) 的范数 $\le .1611$。这是绕开解析预删的备选输入，并不要求同时证明两条。
+[TWIN (343)](TWIN.md) 还给出只用第一族奇模数 $(M,u,u),\ u\mid M$ 的另一充分条件。对每个 $N=2M+1$ 用次数 $M\varphi(M)$ 的单混合根域的零点，把准确阶和方向指示写成两个方向差的乘积，完整投影范数误差 $<2^{-172}$。只需 (341) 的范数 $\le .1624$。这是绕开解析预删的备选输入，并不要求同时证明两条。
 
 ## 4. 证明
 
@@ -55,11 +55,11 @@ $$
 
 取使累计新集平方费用首次达到 $1/25$ 的轮，保留这一整轮和此前全部选择。以 $t$ 表示每轮新集坏点占比，$\nu^2=\sum_q\kappa_q\mathbb E t_q^2\ge1/25$，期望用新旧全体历史。于是 $f=t/\nu$ 范数为 1 且 $0\le f\le5$。取 $n$ 包含整个有限面板。逐点选一颗新坏点的见证，把 $\nu=\langle f,t\rangle$ 分项计费。
 
-* $10^7<p\le2^{39}$ 的前缀已实算。[SELECTOR (314)](SELECTOR.md) 对 $q\le31$ 用固定选型，[ORIENT (317)](ORIENT.md) 对 $37\le q\le9973$ 保留共同分母上的方向，余下用 [GRAM (299)](GRAM.md)。逐轮正交相加，四种 parity 中最大平方价为 $.001512139888356921$。这里用的是原 (12) 上界，不能从 W5 扣除这笔费用。
+* $10^7<p\le2^{39}$ 的前缀已实算。[SELECTOR (314)](SELECTOR.md) 对 $q\le31$ 用固定选型，[ORIENT (317)](ORIENT.md) 对 $37\le q\le30000$ 保留共同分母上的方向，余下用 [GRAM (299)](GRAM.md)。逐轮正交相加，四种 parity 中最大平方价为 $.001413514763498584$。这里用的是原 (12) 上界，不能从 W5 扣除这笔费用。
 * 对更大 $p$ 的已付类型，[UNIONBANDS (301)](UNIONBANDS.md) 用六个 top 组连同前缀计费。含 [ALLOWANCE §1](ALLOWANCE.md)、[POWER (286)](POWER.md)、[CORRIDOR (298)](CORRIDOR.md)，再加 [QUARTER §1](QUARTER.md)、[INDEXSCALE (320)](INDEXSCALE.md)。按 [BLEND §§2–3](BLEND.md) 的 (337)，共同上界按 $00,01,10,11$ 顺序为
 $$
-    .021278959412760,\quad .032195475072895,\quad
-    .040751948860932,\quad .037093872695488 .
+    .018021377677896,\quad .030422776545422,\quad
+    .039481040034650,\quad .035611553228000 .
 $$
   GRH 只在此项使用。分裂工具为自证的 [SPLIT (3)](SPLIT.md)。逐笔范围见 BLEND §2 及所引各行。用两族 $(Cd,C,C),(m,u,w),(Ad,A,1),(u_1\ell,u_1,\ell),([qd,u,w],u,w),(\ell d,\ell,1),(u,u,1)$ 和互换后两个根指数的域，$m=[u,w]$。大素数和用 $(1,1,1)$ 第一域的 RH。没有对方向的独立性加假设。
 * 尚未支付的实际类型用 $1-u_{ip}$ 份额与 $f\le5$ 配对，按 D-CRIT (4) 付至多 $5L$。另 $u_{ip}$ 份额的本轮平方价由 [CAPPED (184)](CAPPED.md) 和 [SPREAD §1.2](SPREAD.md) 给出两个上界。各用相同历史，均保留全部同轮有序项，故可逐轮取小并与 $f$ 作 Cauchy。只在非负乘积转入 Haar 后分离均值。合计得到 (336) 左边。
@@ -113,8 +113,8 @@ python3 -I -B -S code/controlcheck.py
 python3 -I -B -S code/control.py panel
 python3 -I -B -S code/firstfactors.py | cmp - code/receipts/firstfactors.txt
 python3 -I -B -S code/gram.py 256 35 8
-python3 -I -B -S code/orient.py report 256 14
-python3 -I -B -S code/blend.py 14
+python3 -I -B -S code/orient.py report 256 17
+python3 -I -B -S code/blend.py 17
 python3 -I -B -S code/measured.py report code/receipts/measured_222712_40000_16_*.csv
 python3 -I -B -S code/polar.py report code/receipts/polar_334860_60000_16_*_3_4096.csv
 ~~~
@@ -126,7 +126,7 @@ python3 -I -B -S code/polar.py report code/receipts/polar_334860_60000_16_*_3_40
 |新增段 $L$，双向交叉一并计算|$2Y(F,L)+Y(L)\le.004082847840329694$，P211 的充分余额为 $.034735672147921183$|[P-GRH-84](BRIDGE.md) · FINITE COMPUTATION|
 |$p>2^{38}$ 以后的两个小 top 范围|六段含复用共 61766 颗，$q\le7$ 接到 $2^{52}$，$q=11,13$ 接到 $2^{48}$|[P-GRH-89](CORRIDOR.md) · FINITE COMPUTATION|
 |全部 $10^7<p\le2^{39}$ 的投影|10575634156 颗，新窗 5142817901 颗，新增投影平方价中的双向交叉占比超过 95.62%|[P-GRH-97](GRAM.md) · FINITE COMPUTATION|
-|同一前缀的 (12) 费用|方向分组到 $q\le9973$，四组最大平方价 $\le.001512139888356921$|[P-GRH-100 §3](BLEND.md) 的前缀实算|
+|同一前缀的 (12) 费用|方向分组到 $q\le30000$，四组最大平方价 $\le.001413514763498584$|[P-GRH-100 §3](BLEND.md) 的前缀实算|
 |$C=1$ 零型的两个续接点|取 $D\ge2^{68}$ 或 $D\ge2^{80}$，按 (372) 同付其余三条后，余项可用 $.0047$ 或 $.0524$|[P-GRH-106 §4](PAIREDSIFT.md) · CONDITIONAL|
 |首次到达前的低位预算|119415 颗的双层面板，含同轮交叉的上界小于原 (9) 单算对角的 .433867 倍|[P-GRH-107–108](CONTROL.md) 的局部检验|
 |当前命中与转移的共同排序|1392 个固定数量组合，144 个面板与停止轮组合，均通过|[P-GRH-88](HITFLOW.md) 的局部核验|
@@ -153,15 +153,15 @@ python3 -I -B -S code/polar.py report code/receipts/polar_334860_60000_16_*_3_40
 === RESULT CARD ===
 Claim ID: P-GRH-100
 Lane / sub-task / target: A / (12) 前缀与未付方向 / N-COND
-Headline (one sentence): 至 $2^{39}$ 的全部前缀和解析删除合付至多 .040751948860932，余下只需 (336)。
+Headline (one sentence): 至 $2^{39}$ 的全部前缀和解析删除合付至多 .039481040034650，余下只需 (336)。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): 在下列两条假设下，原 (12) 所有有限新集在全体历史上平方价格 <1/25，从而 (N) 成立。前缀平方价本身 ≤.001512139888356921，无须两条假设。只在第一条假设下有形式表的方法障碍 (338)。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另需对每个 $c=00,01,10,11$ 和每个整数 $n\ge39$，按 BLEND §1 的 (334)–(335) 对 $2^{39}<p\le2^n$ 的全部惰性素数，存在有理数 $0\le u_{ip}\le\chi_{ip}$ 使 $5L+\sqrt{\sum_q\min\{G_q,M_{0q}+Z'_q+2\sqrt{Z_qB_{0q}}+B_{0q}\}}\le t_c$，按上述顺序取 $\mathbf t=(.1787,.1678,.1592,.1629)$。
+Exact statement(s): 在下列两条假设下，原 (12) 所有有限新集在全体历史上平方价格 <1/25，从而 (N) 成立。前缀平方价本身 ≤.001413514763498584，无须两条假设。只在第一条假设下有形式表的方法障碍 (338)。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另需对每个 $c=00,01,10,11$ 和每个整数 $n\ge39$，按 BLEND §1 的 (334)–(335) 对 $2^{39}<p\le2^n$ 的全部惰性素数，存在有理数 $0\le u_{ip}\le\chi_{ip}$ 使 $5L+\sqrt{\sum_q\min\{G_q,M_{0q}+Z'_q+2\sqrt{Z_qB_{0q}}+B_{0q}\}}\le t_c$，按上述顺序取 $\mathbf t=(.1819,.1695,.1605,.1643)$。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10 及 P208，P-GRH-25、47、55、65、81、85、89、91–98。
 Proof location (section numbers of this report): BLEND.md §§1–4。
 Most fragile step: 先固定同一实际目标和全体历史，逐轮取两种上界的较小值。前缀的分组上界可以重叠，平方总价只能用一次。
-Numerical checks done (what, code location, result): code/orient.py、code/blend.py，1218 轮 754695614 颗的 G 分子一致，前缀 10575634156 颗四种 parity 全部通过 (337) 与本表 $t_c$ 的比较。
+Numerical checks done (what, code location, result): code/orient.py、code/blend.py，3234 轮 1333128976 颗的 G 分子一致，前缀 10575634156 颗四种 parity 全部通过 (337) 与本表 $t_c$ 的比较。
 What this does NOT show: (336) 尚未在全部真素数上证明。(338) 只涉及形式底数，不能推出 GRH 对真底数不蕴涵 (336)。
 Inputs still missing for the target: 证明 $\mathbf S_{\rm GRH}(\mathbf t)$ 或给出更强的目标费用估计。
 Suggested target status: PARTIAL
