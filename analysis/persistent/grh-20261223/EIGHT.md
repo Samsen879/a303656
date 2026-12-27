@@ -263,3 +263,23 @@ bash code/multieight.sh 48 12 50
 cmp .work/many_48_12_50.txt code/receipts/many_48_12_50.txt
 python3 -I -B -S code/firsteight.py code/receipts/many_48_12_50.txt | cmp - code/receipts/pricemany_48_12_50.txt
 ~~~
+
+### 5.3 四类合并到 $J=47$（P-GRH-116 续）
+
+沿用 §1 的 GRH 两族及各具体参数，无新调用。仍是 $2^{39}$ 后按 (425) 付 $C=1,D\ge2^{47}, q>97$ 的活跃零型（大 top 另用 (364)），以及 NONZERO §6.1 原有各笔。01 和 11 用 §5 的同一三角点程序，主参数 $(J,u,B)=(47,12,50)$，299 组，586302 个初始乘积，主程序 1982.51 CPU 秒。10 用 TANGENT §7.2 的八表。统一改用 (632) 的旧端和 PAIREDSIFT §6 的逐位表，10 再用 (652)。按 (537) 用有理数和向上根号得到下表。00 仍用 §5.2。
+
+|$c$|$W_*$ 未折减时上界|可用 $R'$ 上限|加入该上限后总价至多|
+|---|---:|---:|---:|
+|01|.012008982225146|.0480|.039982597831480|
+|10|.027697395739244|.0048|.039990269643810|
+|11|.027969847522574|.0048|.039995861495058|
+
+故 $J=47$ 时可用 $(.0904,.0480,.0048,.0048)$。单看 11，若只改旧端并对 $x_i$ 向下取至 44 则是 $.0047$。实际的未付余表仍须逐个截断验证。
+
+~~~sh
+bash code/multieight.sh 47 12 50
+cmp .work/many_47_12_50.txt code/receipts/many_47_12_50.txt
+python3 -I -B -S code/firsteight.py code/receipts/many_47_12_50.txt | cmp - code/receipts/pricemany_47_12_50.txt
+python3 -I -B -S code/fixedcaps.py many_47_12_50 combined_47_12_50 | cmp - code/receipts/fix47.txt
+python3 -I -B -S code/switch3.py many_47_12_50 combined_47_12_50 | cmp - code/receipts/sw47.txt
+~~~

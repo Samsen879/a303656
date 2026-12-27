@@ -39,7 +39,7 @@ def make():
     print('slices count all zero no3, full minus no3 squared price x1e15 floor',len(bare),tot,lbl,int(10**15*diff))
     assert len(bare)==18
     return inp,base,alt,orig,fixed,price,bare
-def val(ctx,tag,c,j,W,check):
+def val(ctx,tag,c,j,W,check,mix=F(0),report=True):
     inp,base,alt,orig,fixed,price,bare=ctx
     U,sm,span,x=base
     w=combinedparam if tag.startswith(('combined','clone','rect')) else slopeparam
@@ -77,7 +77,8 @@ def val(ctx,tag,c,j,W,check):
     def val0(r):
         T=F(r,10**4)
         hs=bound(inp,T)[1:] if c==2 else (F(1),)*3
-        vals=[F(2,5)*(a+T)+sum(pay(h,h if k==2 else F(1),Of,row)) for k,h in enumerate(hs)]
+        vals=[F(2,5)*(a+T)+sum(pay(h,h if k==2 else F(1),Of,row))
+              +(mix*(1-h)*W if k<2 else 0) for k,h in enumerate(hs)]
         return hs,vals
     z=val0(0)[1]
     if max(z)>=F(1,25):lo=-1
@@ -90,7 +91,8 @@ def val(ctx,tag,c,j,W,check):
         assert a+F(lo,10**4)<=F(1,5)
     H,Y=val0(max(lo,0))
     if lo>=0:assert max(Y)<F(1,25)
-    print('pay',tag,c,up(Of),up(Or),*(up(t) for t in z),lo,*(up(t) for t in H),*(up(t) for t in Y))
+    if report:print('pay',tag,c,up(Of),up(Or),*(up(t) for t in z),lo,*(up(t) for t in H),*(up(t) for t in Y))
+    return lo,H,Y
 def run(tags):
     ctx=make()
     print('tag c Of Or, 3 cases with R zero, admissible R x1e4 (-1 fails), 3 ratios, 3 totals at R (else 0), all other x1e15')
