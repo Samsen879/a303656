@@ -232,3 +232,5 @@ public import A303656lean.WindowSecond
 public import A303656lean.BoxLimit
 public import A303656lean.Box64
 public import A303656lean.MomentExample
+public import A303656lean.DensityZero
+public import A303656lean.DensityExample

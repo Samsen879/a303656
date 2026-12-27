@@ -6812,5 +6812,69 @@
       "Small.mixed2"
     ],
     "test": "分别核对 X=64 内层各项、完整 W 的带权比较和非零混合矩，保留分母 X。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.I4a_of_Chamizo",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L36–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。用 I3_of_Chamizo 与已有 I4a_difference。τ 和 q 均为固定参数，收敛时不移动门槛。",
+    "examples": [
+      "Small.threshold120",
+      "Small.mask_test",
+      "Small.mixed2"
+    ],
+    "test": "q=120、τ=7π/15 时小值集合的实测度为 1/30，second=107π²/96。另有非恒定的无条件有限型掩码例子和实际 W 的混合矩验证。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.density_zero_of_LP",
+    "refs": [
+      "A2:9-10",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。由 PS02 得到 POS↔LP，由 Chamizo2022 得到 V。按原项目 DensityZero 定义对 [1,N] 除以 N。",
+    "examples": [
+      "Small.finite_inputs",
+      "Small.profinite120",
+      "Small.sparse_window"
+    ],
+    "test": "联检两个有限解析样本与模 120 上的所有正值。实际初始段 [1,32] 例外率为零。另以非空稀疏集验证由窗口到前缀的转移。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.density_zero_of_NoCover",
+    "refs": [
+      "A2:9-10",
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。从 (N) 到 LP 仅用原已证正向蕴含，再应用上式。不使用单覆盖类的逆命题。",
+    "examples": [
+      "Small.finite_inputs",
+      "Small.restricted_tail",
+      "Small.panelQ",
+      "Small.rate32"
+    ],
+    "test": "原非空两素数面板的全部 parity 和 targets 通过 Avoids。另核对模 120 的 LP 截面和 [16,32] 中每个实际整数的表示。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.density_zero",
+    "refs": [
+      "A2:9-10",
+      "V:17-21",
+      "D:458-460",
+      "T:46-54"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。用 tail_implies_N 将 OldCertificate 和 TailCondition 转成 NoCover。除两项已声明的解析文献输入和这两项既有条件外无其他前提。没有在 Lean 中验算 10⁷ 数值证书。",
+    "examples": [
+      "Small.finite_inputs",
+      "Small.restricted_tail",
+      "Small.avg64",
+      "Small.sparse_window"
+    ],
+    "test": "PS 的 x=7、y=5，相关和的 x=m=1 和 X=64，原有面板阈值 7，实际 W 的初始段 [1,32]。有限例子不声称任何全称未证输入成立。"
   }
 ]

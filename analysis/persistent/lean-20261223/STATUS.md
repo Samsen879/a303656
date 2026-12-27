@@ -1,4 +1,4 @@
-G0–G3 DONE。First 无条件，Second、I3 和 V 只需 Chamizo2022，正在汇总 G4。
+G0–G4 DONE。已推出有条件的密度零定理，进入 G5。
 
 |目标|状态|主定理或检查|剩余前提|
 |---|---|---|---|
@@ -6,8 +6,8 @@ G0–G3 DONE。First 无条件，Second、I3 和 V 只需 Chamizo2022，正在�
 |G1|DONE|[AC.Tail.primeTail_of_bound、AC.Tail.A2_of_PS02、AC.Tail.POS_iff_LP_of_PS02](A303656lean/LemmaEight.lean)|[AC.Tail.PS02](A303656lean/PS02.lean)，修正后的固定底数 5 估计|
 |G2|DONE|[AC.Limit.first_W](A303656lean/WindowFirst.lean)、[AC.Disk.prefix_bound](A303656lean/DiskCount.lean)|无|
 |G3|DONE|[AC.Limit.second_of_Chamizo、I3_of_Chamizo、V_of_Chamizo](A303656lean/WindowSecond.lean)、[AC.Corr.V14、V15、V21](A303656lean/BoxLimit.lean)|[AC.Corr.Chamizo2022](A303656lean/Chamizo.lean)，V audit 第 7 页 (E1)|
-|G4|NOT STARTED|AC.Limit.from_inputs|PS02、Chamizo2022、OldCertificate、TailCondition|
-|G5|NOT STARTED|尝试去除外部输入|G1–G4 完成后启动|
+|G4|DONE|[AC.Limit.density_zero、density_zero_of_NoCover、density_zero_of_LP、I4a_of_Chamizo](A303656lean/DensityZero.lean)|PS02、Chamizo2022，另加 OldCertificate ∧ TailCondition 或 NoCover 或 Local.LP。I4a 仅需 Chamizo2022|
+|G5|NOT STARTED|尝试证明解析输入的特例|PS02、Chamizo2022|
 
 ## 上轮结果（详见 [原报告](REPORT_R1.md)）
 

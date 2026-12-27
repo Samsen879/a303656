@@ -25978,6 +25978,237 @@ theorem V21 {A : ℝ} (ha : 0 < A) (hu : uniform A) :
 
 实例见 `AC.Small.mean64`、`AC.Small.avg64`、`AC.Small.mixed2`。
 
+## F8 · `AC.Limit.I4a_of_Chamizo`
+
+[`A303656lean/DensityZero.lean` L16](A303656lean/DensityZero.lean#L16)
+
+```lean
+theorem I4a_of_Chamizo (hc : Corr.Chamizo2022) (q : ℕ+) {τ : ℝ} (ht : 0 < τ) :
+    limsup window atTop ≤ H.real (small q τ) + (C - second q) / τ^2
+```
+
+```text
+AC.Limit.I4a_of_Chamizo : AC.Corr.Chamizo2022 →
+  ∀ (q : ℕ+) {τ : ℝ},
+    0 < τ →
+      Filter.limsup AC.Limit.window Filter.atTop ≤
+        AC.Limit.H.real (AC.Limit.small q τ) + (AC.Limit.C - AC.Limit.second q) / τ ^ 2
+```
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[原文 PDF 第 30 页 L36–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。用 I3_of_Chamizo 与已有 I4a_difference。τ 和 q 均为固定参数，收敛时不移动门槛。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L36–51 原文摘录</summary>
+
+~~~~text
+36 | 更具体地，记 C = kF k22 。对每个 fixed q 和 fixed τ > 0，
+37 |                                                                                    2
+38 |                              1                                     C − kfq k2
+39 |                    lim sup     #{n ∈ IX : R(n) = 0} ≤ H{fq ≤ τ } +            .                (I.4a)
+40 |                      X       X                                        τ2
+41 |
+42 | 证明。 对 bounded Lipschitz function ϕ，固定 q 后，Cauchy–Schwarz 给出
+43 |
+44 |                     |EX ϕ(W ) − EX ϕ(fq )| ≤ (1 + o(1)) Lip(ϕ) kW − fq k2,X .
+45 |                                                       R
+46 | 固定 q 时整数 residue classes equidistribute，因此第二项趋于 ϕ(fq ) dH。先 X → ∞，再沿
+47 | factorial moduli 令 q → ∞，利用 (I.3) 和 fq → F in L2 ，得到 weak convergence。
+48 | 例如用 ϕε (t) = max(0, 1 − t/ε)，有 1W =0 ≤ ϕε (W )。先取 X → ∞，再取 ε ↓ 0，dominated
+49 | convergence 给出 (I.4)。这没有把 shrinking threshold 放进 qualitative L2 estimate。
+50 | (I.4a) 直接来自：在 W = 0, fq > τ 上有 |W − fq |2 > τ 2 ，然后使用 (I.3) 与 finite‑quotient
+51 | equidistribution。
+~~~~
+
+</details>
+
+实例见 `AC.Small.threshold120`、`AC.Small.mask_test`、`AC.Small.mixed2`。
+
+## F8 · `AC.Limit.density_zero_of_LP`
+
+[`A303656lean/DensityZero.lean` L20](A303656lean/DensityZero.lean#L20)
+
+```lean
+theorem density_zero_of_LP (hp : Tail.PS02) (hc : Corr.Chamizo2022)
+    (hl : Local.LP) : DensityZero
+```
+
+```text
+AC.Limit.density_zero_of_LP : AC.Tail.PS02 → AC.Corr.Chamizo2022 → AC.Local.LP → AC.Limit.DensityZero
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。由 PS02 得到 POS↔LP，由 Chamizo2022 得到 V。按原项目 DensityZero 定义对 [1,N] 除以 N。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L53–58 原文摘录</summary>
+
+~~~~text
+53 | I3：R1‑c 的结论. [CONDITIONAL (POS)]
+54 | 若 H(F = 0) = 0，则
+55 |                                  #{n ∈ [X, 2X] : R(n) = 0} = o(X).
+56 |
+57 | 对 dyadic intervals 求和也得到 #{n ≤ N : R(n) = 0} = o(N )。因此 R1‑c 可以接受；该论证不
+58 | 给 effective exceptional‑set rate。
+~~~~
+
+</details>
+
+实例见 `AC.Small.finite_inputs`、`AC.Small.profinite120`、`AC.Small.sparse_window`。
+
+## F8 · `AC.Limit.density_zero_of_NoCover`
+
+[`A303656lean/DensityZero.lean` L24](A303656lean/DensityZero.lean#L24)
+
+```lean
+theorem density_zero_of_NoCover (hp : Tail.PS02) (hc : Corr.Chamizo2022)
+    (hn : NoCover) : DensityZero
+```
+
+```text
+AC.Limit.density_zero_of_NoCover : AC.Tail.PS02 → AC.Corr.Chamizo2022 → AC.NoCover → AC.Limit.DensityZero
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L46–54](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L46-L54)
+
+~~~~text
+Notation: `f_q` is the eventual-power local density profile at level `q`, and
+`f_∞` its profinite limit. LP means `f_q(a) > 0` for every `q` and every
+`a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
+
+| Step | Statement | Review status |
+|---|---|---|
+| V | `limsup_{X→∞} X⁻¹ #(E ∩ [X, 2X]) ≤ H(f_∞ = 0)`; hence POS ⇒ density(E) = 0 | AI-refereed (wave 3 R1: ACCEPT) |
+| A2 | `{f_∞ = 0} = ∪_q {f_q = 0}` Haar-a.e.; hence POS ⇔ LP | AI-refereed (wave 3 R2: ACCEPT with corrected literature scope; uses Pomerance–Shparlinski smooth orders). Deepest step; human review recommended |
+| P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
+~~~~
+
+[原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。从 (N) 到 LP 仅用原已证正向蕴含，再应用上式。不使用单覆盖类的逆命题。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L53–58 原文摘录</summary>
+
+~~~~text
+53 | I3：R1‑c 的结论. [CONDITIONAL (POS)]
+54 | 若 H(F = 0) = 0，则
+55 |                                  #{n ∈ [X, 2X] : R(n) = 0} = o(X).
+56 |
+57 | 对 dyadic intervals 求和也得到 #{n ≤ N : R(n) = 0} = o(N )。因此 R1‑c 可以接受；该论证不
+58 | 给 effective exceptional‑set rate。
+~~~~
+
+</details>
+
+实例见 `AC.Small.finite_inputs`、`AC.Small.restricted_tail`、`AC.Small.panelQ`、`AC.Small.rate32`。
+
+## F8 · `AC.Limit.density_zero`
+
+[`A303656lean/DensityZero.lean` L28](A303656lean/DensityZero.lean#L28)
+
+```lean
+theorem density_zero (hp : Tail.PS02) (hc : Corr.Chamizo2022)
+    (old : OldCertificate) (tail : TailCondition) : DensityZero
+```
+
+```text
+AC.Limit.density_zero : AC.Tail.PS02 → AC.Corr.Chamizo2022 → AC.OldCertificate → AC.TailCondition → AC.Limit.DensityZero
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L458–460](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L458-L460)
+
+~~~~text
+**FINITE COMPUTATION（用同一小素数的轨道收紧旧集）**　在 (14) 中，同样取 $\lambda=0.78$，把小面板各轮的二阶矩进一步用 §9.4 的逐轮证书控制，再用仅含二阶矩与 $A_k$ 的正部不等式。四个 $K_O$ 分别小于 $.388184,.691321,.798137,.570077$，最小余量大于 $.044409$。这些数是 refined_cap.py 的 orbit 参数和 reserve.py 的结果。因而上文的条件命题还有一个稍宽的版本。
+
+**CONDITIONAL**　唯一的额外假设为「对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。」由 (14)，总坏质量小于 $.798137+.044/.22=.998137<1$，故 (N) 成立。证明对扩展族的所有早期 targets 同时有效。这条假设目前仍然缺失。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L46–54](../../../analysis/persistent/n-tail-20261213/TARGET.md#L46-L54)
+
+~~~~text
+ \Psi_{V,k}=\sum_{p\in V\cap R_k}\frac{I(J_p)\bar w_p}{L_p}
+ +\sum_{\substack{p,q\in V\cap R_k\\p\ne q}} I(J_p\cup J_q) C_{pq},\qquad
+ B_V=\sum_{k=1}^n\frac{\Psi_{V,k}}{4\delta_k(1-\delta_k)} .
+$$
+**T · UNRESOLVED**，§10 最后一条 CONDITIONAL 的假设逐字为
+
+> 对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。
+
+$V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断按 $p$ 的值实施，所有 top 均计，包括 $\ell=3$。同轮 pair 在 Haar 上条件于共同低位后计算两个比例的乘积，只对支撑并集付一次 inflation。§§3–4 用全部先前新旧 targets 决定的自适应 $P_{k-1}$，以 (4) 回到 Haar，不在 $P_{k-1}$ 内假设独立。不得丢掉 P-z0 的整线或由 P-proj 误推投影界。
+~~~~
+
+[原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。用 tail_implies_N 将 OldCertificate 和 TailCondition 转成 NoCover。除两项已声明的解析文献输入和这两项既有条件外无其他前提。没有在 Lean 中验算 10⁷ 数值证书。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L53–58 原文摘录</summary>
+
+~~~~text
+53 | I3：R1‑c 的结论. [CONDITIONAL (POS)]
+54 | 若 H(F = 0) = 0，则
+55 |                                  #{n ∈ [X, 2X] : R(n) = 0} = o(X).
+56 |
+57 | 对 dyadic intervals 求和也得到 #{n ≤ N : R(n) = 0} = o(N )。因此 R1‑c 可以接受；该论证不
+58 | 给 effective exceptional‑set rate。
+~~~~
+
+</details>
+
+实例见 `AC.Small.finite_inputs`、`AC.Small.restricted_tail`、`AC.Small.avg64`、`AC.Small.sparse_window`。
+
 ### G1 · 一致常数的构造
 
 见 (PS) 修正稿第 78–163 行及上面逐项摘录。令 L=log y。在 L≥exp(10)、y≥x₀ 时，合法范围给出 768A，远端分别给出 3 和 3648 exp(28)。对任何其余 y=n+5，先支付截止到 anchor x₀+5 的全整数倒数和，再把光滑条件放宽到 max n (anchor x₀)+5。由此见 B 不依赖 n 或所选有限素数集。B 的表达式依赖 PS02 的未知常数，不给出其数值证书。

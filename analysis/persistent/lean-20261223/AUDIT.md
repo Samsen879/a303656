@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 510 个主定理条目，连同实例共检查 659 个不同声明。
+共 514 个主定理条目，连同实例共检查 666 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -7689,6 +7689,96 @@ W² 在 [2,4] 除以 2 的实测均值为 93/8。模 120 混合矩极限是 π²
 共用前文实例 `AC.Small.avg64`。
 
 共用前文实例 `AC.Small.mixed2`。
+
+## F8 · `AC.Limit.I4a_of_Chamizo`
+
+```text
+#print axioms AC.Limit.I4a_of_Chamizo
+'AC.Limit.I4a_of_Chamizo' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+q=120、τ=7π/15 时小值集合的实测度为 1/30，second=107π²/96。另有非恒定的无条件有限型掩码例子和实际 W 的混合矩验证。
+
+[`AC.Small.threshold120`](A303656lean/DensityExample.lean#L17)
+
+```text
+AC.Small.threshold120 : AC.Corr.Chamizo2022 →
+  0 < AC.Small.low ∧
+    AC.Limit.H.real (AC.Limit.small 120 AC.Small.low) = 1 / 30 ∧
+      Filter.limsup AC.Limit.window Filter.atTop ≤ 1 / 30 + (AC.Limit.C - Real.pi ^ 2 * (107 / 96)) / AC.Small.low ^ 2
+#print axioms AC.Small.threshold120
+'AC.Small.threshold120' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.mask_test`。
+
+共用前文实例 `AC.Small.mixed2`。
+
+## F8 · `AC.Limit.density_zero_of_LP`
+
+```text
+#print axioms AC.Limit.density_zero_of_LP
+'AC.Limit.density_zero_of_LP' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+联检两个有限解析样本与模 120 上的所有正值。实际初始段 [1,32] 例外率为零。另以非空稀疏集验证由窗口到前缀的转移。
+
+[`AC.Small.finite_inputs`](A303656lean/DensityExample.lean#L44)
+
+```text
+AC.Small.finite_inputs : 7 ∈ AC.Tail.psPrimes 7 5 ∧
+  ↑(AC.Tail.psPrimes 7 5).card ≤ 2 * AC.Tail.psMain 7 5 ∧
+    1 ^ (-(1 / 96)) * |AC.Corr.E 1 1| ≤ 16 * AC.Corr.branches 1 1 ∧
+      (∀ (c : AC.Parity) (z : AC.Targets), AC.Avoids c AC.Small.both z) ∧
+        (∀ (A : ZMod 120), 0 < AC.Local.f 120 ↑A.val) ∧
+          AC.Limit.empirical (fun n => AC.Limit.W n ^ 2) 2 = 93 / 8 ∧ AC.Limit.initialRate 32 = 0
+#print axioms AC.Small.finite_inputs
+'AC.Small.finite_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.profinite120`。
+
+共用前文实例 `AC.Small.sparse_window`。
+
+## F8 · `AC.Limit.density_zero_of_NoCover`
+
+```text
+#print axioms AC.Limit.density_zero_of_NoCover
+'AC.Limit.density_zero_of_NoCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+原非空两素数面板的全部 parity 和 targets 通过 Avoids。另核对模 120 的 LP 截面和 [16,32] 中每个实际整数的表示。
+
+共用前文实例 `AC.Small.finite_inputs`。
+
+共用前文实例 `AC.Small.restricted_tail`。
+
+共用前文实例 `AC.Small.panelQ`。
+
+[`AC.Small.rate32`](A303656lean/DensityExample.lean#L26)
+
+```text
+AC.Small.rate32 : (∀ n ∈ Finset.Icc 2 32, 0 < AC.Limit.W n) ∧ AC.Limit.initialRate 32 = 0 ∧ AC.Limit.window 16 = 0
+#print axioms AC.Small.rate32
+'AC.Small.rate32' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Limit.density_zero`
+
+```text
+#print axioms AC.Limit.density_zero
+'AC.Limit.density_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+PS 的 x=7、y=5，相关和的 x=m=1 和 X=64，原有面板阈值 7，实际 W 的初始段 [1,32]。有限例子不声称任何全称未证输入成立。
+
+共用前文实例 `AC.Small.finite_inputs`。
+
+共用前文实例 `AC.Small.restricted_tail`。
+
+共用前文实例 `AC.Small.avg64`。
+
+共用前文实例 `AC.Small.sparse_window`。
 
 ## F4 · fibrekit 逐项核对
 

@@ -526,3 +526,5 @@
 - 21:46–21:49　G3d 第一部分。证明非空线性纤维的下界、从 Basel 级数筛出有限奇素数乘积的下界，并对公因子 r 和除 r 后的奇偶类精确计数。核对模 12 的三个下界。lake --wfail build 18937 jobs，audit 484 条主陈述、626 项公理，check_sources --core 798 段文本、260 段 PDF、145 个实例和 323 个隔离声明通过。
 - 21:49–21:51　c33e61c49 后完成 G3d 的主项比较。对 d、j 分层求和，得到有限核至少覆盖 Chamizo 主项扣去两个显式误差。以 14、2 两种次序和两个截断检验。lake --wfail build 18943 jobs，audit 491 条主陈述、635 项公理，check_sources --core 805 段文本、267 段 PDF、147 个实例、323 个隔离声明通过。
 - 21:52–21:59　30f31b803 后完成 G3e。无条件证明 main_upper 与 W_lower。由统一相关估计得到 W_upper、Second、I3、V，并另证内矩形主项极限、均方极限和带权替换。内核直接计算 X=64 的全部 65 项，实际异平移误差 13/16。lake --wfail build 18955 jobs，audit 510 条主陈述和 659 项公理，check_sources --core 828 段文本、307 段 PDF、152 个实例、323 个隔离声明通过。G3 DONE，剩余 Chamizo2022。
+- 21:59　G3 提交 0683ac566。git push origin HEAD:persistent/lean2-20261227 成功。
+- 21:59–22:01　G4 证出 AC.Limit.density_zero 与 NoCover、Local.LP 两种版本。I4a 给出固定门槛的数量界。见 DensityExample.lean 的有限实例和真整数前缀。lake --wfail build 18959 jobs，audit 514 条主陈述、666 项公理，check_sources --core 838 段文本、311 段 PDF、155 个实例和 323 个隔离声明通过。三个终定理均只用标准三公理，没有替换 F1–F7 的声明。G4 DONE。
