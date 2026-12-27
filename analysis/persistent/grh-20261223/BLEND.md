@@ -26,7 +26,7 @@ $\chi_{0p}=\mathbf1_{(3^{c_1}5^{c_2})^D=-1\bmod p}$ 和 $\chi_{1p}=1$。满足�
 
 1. [ALLOWANCE §1](ALLOWANCE.md) 的全表，含 (207)–(208)、(216) 的补充。前两行从 [UNIONBANDS (300)](UNIONBANDS.md) 的起点算，第六行外加 [POWER (286)](POWER.md) 的范围。
 2. [CORRIDOR §1](CORRIDOR.md) 的两行小 top，含 (280) 及其有限段。第二分支零型用 1，非零型用 $\Gamma_p$。
-3. [QUARTER §1](QUARTER.md) 的表、(306)、(309) 和 [INDEXSCALE (320)](INDEXSCALE.md)。各篇的局部符号 $G,b$ 仍用各自定义。
+3. [QUARTER §1](QUARTER.md) 的表、(306)、(309) 和 [INDEXSCALE (320)](INDEXSCALE.md)。各篇的局部符号 $G,b$ 仍用各自定义。可选扩张为 [INDEXSCALE §5](INDEXSCALE.md) 的 (451)–(452)，不改变 (337)。用扩张时另取两族 $(nw,u,v)$ 的零点假设，其中 $n=[u,v],nw\mid M$。后文沿用未扩张的 (336) 时不需要这一步。
 
 对两种类型各选一个 $0\le u_{ip}\le\chi_{ip}$，$i=0,1$。置
 $$
