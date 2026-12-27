@@ -2127,3 +2127,21 @@ Inputs still missing for the target: (336) 中的余表估计，包括对 $M$ �
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 控制同一个 $(q,t)$ 对应多个 $b$ 的重叠和任意较小共同低位。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-131
+Lane / sub-task / target: A / 同一 top 的多颗双指标素数 / N-COND
+Headline (one sentence): 对全部 (548) 可在原 (12) 历史上只按小因子收费，$j\ge2^{24}$ 时密度偏差的检验费用小于 $2^{-24000}$。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): TWOLEVEL (587)–(588)、(590)–(596)。可用 $P+P^{\rm near}+2^{-80}$ 替换 (336) 中所选类型的价格，$P^{\rm near}$ 只计 $2048\le j<2^{24}$ 的两端。
+Hypotheses / conditions (verbatim): 无 GRH。原 (12)、schedule C、同一新旧历史在首次到达 $1/25$ 的整轮截断，固定 parity 及每颗一个固定目标。任意子表满足 $2^j=X<p=2qtb+1\le2X,\ j\ge2048,\ q>t>X^{2/5}$ 为素数，$b<X^{1/5}$，$h=\ell_2 b/u,\ g=\ell_1 b/v,\ \{\ell_1,\ell_2\}=\{q,t\}$，$u,v\mid b$ 且均小于 $X^{1/10}$。$R_p$ 对应所抽的全部类型。$0\le f_q\le5,\ \|f\|=1$，各使用的 $t$ 的新集平方费用和小于 $1/25$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 中 D-CRIT §§2–5、10、n-tail-20261213/WINDOWS.md §1.2，P-GRH-39、79、100、126。局部上界不调用 (547) 的 GRH。
+Proof location (section numbers of this report): TWOLEVEL.md §§1–5。
+Most fragile step: (590) 先付真实共同的 $t$ 块，再平均未固定的小轴。只有在 (593) 中已取 $t$ 块单颗均值才分别积分，重复的 $b$ 由逐次最小公倍数的商计重数。
+Numerical checks done (what, code location, result): code/twolevel.py 核有理常数，四个小素数的指定阶陪集共 120 个目标、9624 个有序对及 4096 个重复六元组。均通过，不把合成底数当作真实的 9、25。
+What this does NOT show: 未估计 (587) 的真素数总价，也未支付 (546) 或小于 2048 窗的全部费用。
+Inputs still missing for the target: (336) 的实际算术上界，可带 (588) 的可选替换。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 研究 (587) 对表示数的对数节省及对两个指标的真实平均。
+=== END CARD ===
