@@ -2091,3 +2091,21 @@ Inputs still missing for the target: 对付费之后的真实标签继续验证�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 代入完整 (537) 检查 J=49 的四类上限。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-126
+Lane / sub-task / target: A / 两指标与全周期表示数 / N-COND
+Headline (one sentence): 每窗余下至多 10 X^.9 个例外素数，另有两个大素因子分居两轴且非零表示数超过 (549) 的形状。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (542) 的整批实际类型给原 (12) 贡献的范数小于 2^-22。(544) 与 (548) 中 R 不超过 (549) 首项的部分合计满足 (542)。在 (336) 相应地扩大删除范围，四个 t_c 不变。使用全部自动删除后，不在 (546) 中的未付标签必满足 (548)–(549)。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 原 schedule C，原 (12) 的同一新旧历史，固定 parity，每颗固定一个目标。$j\ge2048,\ X=2^j<p\le2X,\ p\equiv3\bmod4$ 为素数，$M=(p-1)/2,\ h=\operatorname{ord}_p9,\ g=\operatorname{ord}_p25,\ D=[h,g]>300001$。余表按 BLEND §1 三组表先付，(542) 的集合与其它所选删项和份额同时存在。人数 (547) 本身不要求 D 下限。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 中 D-CRIT §§2–5、10、P209 (W2)，P-GRH-03、13、55、85、92、100。
+Proof location (section numbers of this report): TWOINDICES.md §§1–3.1。
+Most fragile step: 同窗同 q 同幂次的行和中必须有 Qe 整除 M'，不同幂次另用 Cauchy。(550) 先对 (b,u,v) 用两域，才按 b 忘掉分解；形式上允许的 b 不一定真有对应素数。
+Numerical checks done (what, code location, result): code/twoindices.py 核对 10000 个奇数、196 个真实 parity 面板、88904 次条件投影与 55 个行和配对。code/twoindices.sh 的前缀形状统计见 §4。
+What this does NOT show: (547) 的例外并未付费，不能将其人数上界作为费用。未得 (549) 右侧对实际最大非零表示数的统一上界。
+Inputs still missing for the target: (336) 对有限桥段与两类远端余表的联合估计。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在 (546) 中按共同指标保留确切角度，先检查同一低位方向重叠的实际价格。
+=== END CARD ===
