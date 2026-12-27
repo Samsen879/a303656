@@ -2060,12 +2060,12 @@ Lane / sub-task / target: A / (336) 所余的大共同指标 / N-COND
 Headline (one sentence): $2^{39}$ 前缀中共同指标大于 511 的 12383 颗共同阶两两不同，补入小指标后最大重数为三。
 Claim type: FINITE COMPUTATION
 Polarity: NEUTRAL
-Exact statement(s): RARE §§1–2 的 12 个阈值重数表、同轮共同低位和方向的二张表，包括 6073 个大指标内部的异素数对、1617 个同阶小指标搭配和全部自项。
-Hypotheses / conditions (verbatim): $10^7<p\le2^{39}$ 的惰性素数，$D=[h,g],C=(p-1)/(2D)$，原 schedule C，$E=\{p:C>511\}$，同阶搭配限一端在 $E$、一端 $C\le511$。无 GRH。
+Exact statement(s): RARE §§1–2 的 12 个阈值重数表、同轮共同低位和方向的二张表，包括 6073 个大指标内部的异素数对、1617 个同阶小指标搭配和全部自项。另在 §4 对已出现的 3240702 个阶追查 $C<4096$，有 1414 个阶各补入一颗。
+Hypotheses / conditions (verbatim): $10^7<p\le2^{39}$ 的惰性素数，$D=[h,g],C=(p-1)/(2D)$，原 schedule C，$E=\{p:C>511\}$，同阶搭配限一端在 $E$、一端 $C\le511$。§4 单独从前缀 $C>31$ 的共同阶出发，查同阶 $p>2^{39}$、$32<C<4096$ 及其与前缀 $C>31$ 的同阶交叉。无 GRH。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit 和 D-CRIT §§2–6，P-GRH-97、98、100。
-Proof location (section numbers of this report): RARE.md §§1–3。
+Proof location (section numbers of this report): RARE.md §§1–4。
 Most fragile step: 交换坐标时斜率的模素数归一化不同，不能直接比整数；同阶搭配不是小指标与大指标的全部交叉。
-Numerical checks done (what, code location, result): code/rare.sh、rareclusters.sh、rarecheck.py、rarejoins.py。读 10575634156 颗，独立解码 3242249 颗，fibrekit 复算大指标全体，另试 3169275 个小指标，核 9771 个方向局部值。
+Numerical checks done (what, code location, result): code/rare.sh、rareclusters.sh、rarecheck.py、rarejoins.py。读 10575634156 颗，独立解码 3242249 颗，fibrekit 复算大指标全体，另试 3169275 个小指标，核 9771 个方向局部值。code/again.sh 与 code/againcheck.py 再验 6104087036 个候选、1524 个幂同余命中。
 What this does NOT show: 没有证明重数在远端受控，不能把异素数上的平均分摊用于自项。
 Inputs still missing for the target: (336) 在真实余表上的一致估计。
 Suggested target status: PARTIAL

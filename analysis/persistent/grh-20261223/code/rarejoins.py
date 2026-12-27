@@ -23,12 +23,27 @@ class Row:
     H:int
     a:F
     mask:int
+small_primes=fk.primes_upto(100000)
+@lru_cache(None)
+def audited(n):
+    table=fac(n)
+    assert n<=10**10 and prod(t**a for t,a in table.items())==n
+    for t,a in table.items():
+        assert t>1 and a>0
+        for l in small_primes:
+            if l*l>t:break
+            assert t%l
+    return tuple(table)
 def label(p,d,c):
     assert fk.is_inert(p)
     h,g=fk.periods(p)
     assert lcm(h,g)==d and (p-1)==2*d*c
     q=fk.top_prime(p)
+    assert max(audited(d))==q
+    for t,e in ((9,h),(25,g)):
+        assert pow(t,e,p)==1 and all(pow(t,e//l,p)!=1 for l in audited(e))
     r=strip(d,q)
+    audited(r)
     mask=sum((1<<i) for i,(u,v) in enumerate(fk.CLASSES)
              if pow(3**u*5**v,d,p)==p-1)
     assert not mask&1
@@ -112,9 +127,10 @@ def prices(v,extra):
     def up(x):return ceil(x*S)
     ct=Counter();z=defaultdict(Counter)
     def pair(s,t,kind):
-        d=gcd(s.r,t.r);m=common(s,t,d)
+        d=gcd(s.r,t.r);audited(d);m=common(s,t,d)
         assert s.q==t.q and d%m==0
         b=kappa(s.q)*s.a*t.a
+        assert all(l in fac(s.r) or l in fac(t.r) for l in fac(lcm(s.r,t.r)))
         k=1 if s==t else 2
         c=kind
         ct[c,'pairs']+=1
