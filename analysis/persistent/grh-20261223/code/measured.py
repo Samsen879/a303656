@@ -112,6 +112,13 @@ def report(paths):
     print('cutoff maxC A2 B2 AB omitted_same_p residual2 SE norm rawRMS largest')
     for j in (38,39):
         for z in limits:line(j,z,ks)
+    print('paired differences per batch: V38-V39, SE, positive batches, V38(4095)-V38(C), SE, positive batches')
+    def paired(first,second):
+        d=[fsum(data[(b,k,o)+first][4]-data[(b,k,o)+second][4]
+                for k in ks for o in (0,1)) for b in range(N)]
+        return [*stat(d),sum(x>0 for x in d)]
+    for z in limits:
+        print(2**z-1,fmt(paired((38,z),(39,z))+paired((38,limits[-1]),(38,z))))
     for k in ks:
         print('band',k)
         line(38,limits[-1],[k])

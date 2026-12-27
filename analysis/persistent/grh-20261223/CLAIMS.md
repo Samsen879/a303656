@@ -1549,3 +1549,21 @@ Inputs still missing for the target: (274) 或备选 (220) 的统一估计。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 让当前轮的零线奖励和该轮真实的转移核共用坏点集。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-87
+Lane / sub-task / target: A / 两个起点的真阶比较 / N-COND
+Headline (one sentence): 8256 万次配对抽样测得截止 C=4095 的偏差范数约 .00868 和 .00844，端点间的差异证据弱。
+Claim type: HEURISTIC
+Polarity: NEUTRAL
+Exact statement(s): GRH §10.3 的各分量和配对差。平方偏差两端之差估约 .00000409，批间 SE .00000395。
+Hypotheses / conditions (verbatim): 只取 $2^J<p=2CD+1,\ 300001<D<2^{300},\ q\le10^8,\ C\le C_0$，$J=38,39$，$C_0=1,7,31,127,511,4095$。采用 §10.1 分层和 .996 倍模型，GMP 验阶。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit，P-GRH-41、42、49、62、63。
+Proof location (section numbers of this report): GRH.md §§10.1–10.3，属估值。
+Most fragile step: C>511 的原始命中只有 43 次，最大单项与 SE 同量级。
+Numerical checks done (what, code location, result): code/measured.cpp、code/measured.py 对照 10725 个候选，分批重读 3456 行，见 measured.txt。
+What this does NOT show: 非置信上界，不能替代 (274) 的全称量词。
+Inputs still missing for the target: 全部 C 和 D 上的统一控制。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 以两个端点间的实算投影增量交叉核对。
+=== END CARD ===
