@@ -75,3 +75,11 @@ python3 -I -B -S code/fold.py check .work/low256_512_8_10.csv
 ~~~
 
 这两片共 73052845 颗，耗时 2628.48 秒，峰值 1111536 KiB。
+
+~~~sh
+bash code/low.sh 256 512 10 11
+cmp .work/low256_512_10_11.csv code/receipts/low256_512_10_11.csv
+python3 -I -B -S code/fold.py check .work/low256_512_10_11.csv
+~~~
+
+第 10 片 65682570 颗，耗时 2032.94 秒，峰值 936300 KiB。
