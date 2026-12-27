@@ -1909,3 +1909,39 @@ Inputs still missing for the target: 未付近端，尤其 $q>97$ 的零线，�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 刻画 (367) 在较大剩余类筛下的损失，优先处理大 $C$ 共阶重数。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-107
+Lane / sub-task / target: A / 同一历史内去掉部分 inflation / N-COND
+Headline (one sentence): 首次达到新集门槛前的同一份二阶预算可同时约束各有序对的低位重排和前缀增量。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): CONTROL §§1–3 的 (375)–(378)。任意非负递增 supermodular 到达奖励用一次 (376)。任意非负低位函数分任意坐标子集用 (377)，旧部分的范数取 .8 时根号系数为 1。
+Hypotheses / conditions (verbatim): 原 schedule C、同一 parity、每颗固定目标、全体新旧实际历史，停在累计新集 (12) 平方价首次达到 $1/25$ 的整轮，末轮之后不再收费。指标的本块集合在 Haar 下比例 $0<b_{u\ell}\le1/\ell$，总代价期望至多 $B$，$C_\ell\ge0,C_\ell(1)=0$。所有表有限，(377) 只需 CONTROL §3 的非负低位函数及其上界。无 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§3–5、10，P-NTAIL-181。P-GRH-79、88、100。
+Proof location (section numbers of this report): CONTROL.md §§1–3。
+Most fragile step: 只给定过去。固定 $r$ 的未来值用同一均匀数保留下标，$r$ 的系数对保留集不减，故优化后仍有 supermodularity。
+Numerical checks done (what, code location, result): code/controlcheck.py，36 个小面板、329 个局部条件、45 个双条件、19920 个二元增量。真子点排序值不超过付费嵌套值，再不超过免费嵌套值。
+What this does NOT show: 不允许把任意非零目标当成一条线。不能把 (377) 直接代回 (9) 的算术价格。
+Inputs still missing for the target: 高度重合的真实方向上的算术重数仍未控制。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 检验两层先前坐标同时去掉 inflation 时是否仍能节省。
+=== END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-108
+Lane / sub-task / target: A / (377) 双层实例 / N-COND
+Headline (one sentence): 在 119415 颗真素数上，即使付足异素数有序项，(377) 的估计也低于原 (9) 单算对角的 .433867 倍。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): CONTROL §4.2 (379)。两轴均满阶的指定面板或其任意子表，在 P-GRH-107 场景的 (12) 自身平方价至多 $964319602199\cdot10^{-24}$。
+Hypotheses / conditions (verbatim): $q=65537$，$1000<\ell\le5000<s\le60000$ 中的素数，$D=\ell s q$，$p=2D+1$ 为素数，$\operatorname{ord}_p9=\operatorname{ord}_p25=D$。任意固定 targets，真实新旧全体历史，schedule C，$q$ 不晚于 (373) 的首次达到轮。无需 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit、D-CRIT (4)、(7)、(9)，P-GRH-107。
+Proof location (section numbers of this report): CONTROL.md §§4.2–4.3。
+Most fragile step: 固定第一层后 Haar 平均的上界是 $1/s$，从而第二层平方和中同一第一层的系数只需 $2\ell$。
+Numerical checks done (what, code location, result): code/control.py panel 穷举 2699388 个候选，两轴全部幂与 gcd 测试，另直接核验 3600 个有序项。
+What this does NOT show: 不估计这张表与其余同轮标签的交叉。绝对费用很小，不能把节省比例外推到大指标。
+Inputs still missing for the target: (336) 余下的大尺度同轮重数。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 将 (377) 的条件平均进一步用于 GRH 分裂项，测试能否省下一整个素数区间的最坏 inflation。
+=== END CARD ===
