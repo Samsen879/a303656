@@ -66,6 +66,8 @@ $$
 
 每行加对应的 $t_c$ 后严格小于 $.2$，与 $\nu\ge1/5$ 矛盾。旧集平方费用由 [D-CRIT §10](../../wave4/rounds/R01/S1-A-D-CRIT/report.md) 小于 $16/25$，于是 (12) 和 (3) 给总坏质量 $<(.8+.2)^2=1$，存在共同避点。
 
+(336) 还可放宽。按 [FIRSTFACTORS (389)](FIRSTFACTORS.md) 在三组删除后对 $D>\exp(X^4)$ 再抽取份额，只用余量检验 (336)。这里 $X\ge\exp(\exp(10000))$，逐阶加权份额总和至多 $\exp\sqrt{t(\log t+\log\log t-2-\log2)_+/2}$，$t=\log D$，零型权 1，非零型权 $D/\max(h,g)$。由 (380) 与同一 $f$ 的内积至多再付 $2/X^4$，合计仍严格小于 $1/5$。关键在只对较早的低位因子改用真实核的累计预算，并为两对标签各保留一份独立的未来平均。这一步不增加零点假设，也未断言真实重数都满足该界。
+
 ### 4.2 后续蕴涵的精确范围
 
 采用 Wave 3 b8c83cdd85da440eb3ee5064b83f94a16f4ab3fa 的 [W 模型](../../wave3/W/A303656-Wave3.tex)。在 $\widehat{\mathbb Z}$ 上取独立 Haar 变量 $\alpha,\beta,U_0,V_0$，令 $T_b(\gamma)$ 在 $p\ne b$ 的 $p^k$ 坐标为 $b^{\gamma\bmod\operatorname{ord}_{p^k} b}$，在 $b$ 坐标为 0。令 $\rho$ 为 $T_3(\alpha)+T_5(\beta)+U_0^2+V_0^2$ 的分布，$f_m(a)=\pi m\rho(a+m\widehat{\mathbb Z}),\ f_\infty=\pi\,d\rho/dH$，$H$ 为 Haar 概率。所有素数共用这两个指数。
@@ -109,6 +111,7 @@ python3 -I -B -S code/pairedsift.py report code/receipts/pairedsift_15015_251_8_
 python3 -I -B -S code/siftsum.py
 python3 -I -B -S code/controlcheck.py
 python3 -I -B -S code/control.py panel
+python3 -I -B -S code/firstfactors.py | cmp - code/receipts/firstfactors.txt
 python3 -I -B -S code/gram.py 256 35 8
 python3 -I -B -S code/orient.py report 256 14
 python3 -I -B -S code/blend.py 14

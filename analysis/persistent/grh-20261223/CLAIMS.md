@@ -1945,3 +1945,21 @@ Inputs still missing for the target: (336) 余下的大尺度同轮重数。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 将 (377) 的条件平均进一步用于 GRH 分裂项，测试能否省下一整个素数区间的最坏 inflation。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-109
+Lane / sub-task / target: A / 首批因子和真实历史下的重数额度 / N-COND
+Headline (one sentence): 原 schedule C 不改参数，用同一历史的前缀平均可以把逐阶重数额度付到临界常数 $-2-\log2$。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): FIRSTFACTORS (380)。$F(D)=\exp\sqrt{t(\log t+\log\log t-2-\log2)_+/2}$，$t=\log D$。在下列假设下，各轮所选单颗比例和的累计平方价至多 $4/X^8$。
+Hypotheses / conditions (verbatim): $X\ge\exp(\exp(10000))$。原 schedule C，同一 parity，任意固定真实目标和有限新旧全体历史，停在 (373) 首次达到的整轮。$v_p\ge0$ 仅在 $D_p>\exp(X^4)$ 非零，零型只取有解者。$c_p=1$ 对零型，$c_p=D_p/\max(h_p,g_p)$ 对非零型。每阶 $\sum_{p:D_p=D}v_p c_p\le F(D)$。无需 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4)、(12)，P-NTAIL-33、180，P-GRH-107。P-NTAIL-168 仅作常数比较。
+Proof location (section numbers of this report): FIRSTFACTORS.md §§1–5。§6 给出与 P-GRH-100 合用的条件推论。
+Most fragile step: (381) 对已揭示的两对共用一次先前坐标，两个未来独立，故 (386) 在当前因子得到 $A_\ell^2$，此前的占位数在每一对各限一次。
+Numerical checks done (what, code location, result): code/firstfactors.py 复查常数、132 个归并支撑配对、249200 个真实前缀平均的乘积，含 53648 个共享过去且有未来的情形，均通过。
+What this does NOT show: 不估计超过该额度的部分。不推出 (9) 的相同改进，也没有给出最佳性。
+Inputs still missing for the target: (389) 允许抽去一部分后的 (336)。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在较小 top 的一段区间用具体的低位乘积和 GRH 分裂项，测试能否实际扩大删除表。
+=== END CARD ===
