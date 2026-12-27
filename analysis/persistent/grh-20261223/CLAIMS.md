@@ -2078,12 +2078,12 @@ Lane / sub-task / target: A / 非零目标真实条件均值及偏差 / N-COND
 Headline (one sentence): 共同指标一、$k\le31,q>97$ 的非零型在 $2^{39}$ 后的范数至多 .013218385025235。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): NONZERO (433)–(440) 及 §4 的 (432) 新额度。J=55 四类余项上限 .0821、.0503、.0079、.0140。J=54 改取 .0821、.0482、.0031、.0093。§6 分片 (446) 对 J=54 进一步放至 .0903、.0539、.0076、.0145，对 J=53 可取 .0903、.0532、.0056、.0120，对 J=52 可取 .0903、.0503、.0003、.0056，(449) 进一步把 10 放至 .0026。
+Exact statement(s): NONZERO (433)–(440) 及 §4 的 (432) 新额度。J=55 四类余项上限 .0821、.0503、.0079、.0140。J=54 改取 .0821、.0482、.0031、.0093。§6 分片 (446) 对 J=54 进一步放至 .0903、.0539、.0076、.0145，对 J=53 可取 .0903、.0532、.0056、.0120，对 J=52 可取 .0903、.0503、.0003、.0056，(449) 进一步把 10 放至 .0026。§6.6 对 J=51 可取 .0903、.0509、.0006、.0114。
 Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 原 D-CRIT (12) 同一 history、固定 parity 及各标签一个固定目标。对每个只含 $p>2^{39},C=1,k=D/(h,g)\le31,z_p\ne0,q>97$ 的有限子表用 (440)，只需 $(1,1,1)$ 第一族。合并用 TWOMARKS §6 的原全部条件和相应 GRH 域，要求每个 parity、每个 $n\ge39$ 余表的 (336) 左端有有理份额符合 §4 或 §6 对应上限。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 中 D-CRIT §§2–5、10 和 P140 所引 PINNED (R2)，P-GRH-25、26、39、44、100、106、114。
-Proof location (section numbers of this report): NONZERO.md §§1–6。§6 的 53、52 行另用后续 P-GRH-117，51 及 52 的 (449) 比较另用 P-GRH-119。
+Proof location (section numbers of this report): NONZERO.md §§1–6。§6 的 53、52、51 行另用后续 P-GRH-117，51 及 52 的 (449) 比较另用 P-GRH-119。
 Most fragile step: 两截止之后若仍有共同低位必须先对非负乘积用 (4)，否则按较晚截止、较早截止依次作 Haar 条件平均。不能从偏置期望直接减去完整均值。
-Numerical checks done (what, code location, result): code/firstmean.sh、nonzerovar.sh、firstmean.py、nonzerovar.py、histcheck.py、joint.py。均值 149205 格和偏差 624225 格的独立精确幂循环检查，231 个大素数组、6520 个真实投影对的截止组合通过。code/nonzeroparts.py 核 377 组及 (446)。
+Numerical checks done (what, code location, result): code/firstmean.sh、nonzerovar.sh、firstmean.py、nonzerovar.py、histcheck.py、joint.py。均值 149205 格和偏差 624225 格的独立精确幂循环检查，231 个大素数组、6520 个真实投影对的截止组合通过。code/nonzeroparts.py 核 377 组及 (446)，包含 J=51 时三份独立计算的上整价格。
 What this does NOT show: 未支付非零型的任意指标，也没有由 GRH 证明 (336)。
 Inputs still missing for the target: (336) 或 §4 余表的统一验证。
 Suggested target status: PARTIAL
@@ -2133,13 +2133,13 @@ Headline (one sentence): 一或两条记录允许依状态改变概率，分配�
 Claim type: PROVED
 Polarity: POSITIVE (toward (N))
 Exact statement(s): WEIGHTMARK (447)–(449)，包括 (442) 的加权扣款替换和不变的终点项，及 §5 中基于同一 00 角点的两记录更新。
-Hypotheses / conditions (verbatim): 无 GRH。固定原 (12) 的同一历史，(425) 取 $C=1,D\ge2^J,97<q\le2^{24},(3^{c_1}5^{c_2})^D=-1\bmod p$ 的零型。抽取时对每个扩展或每对扩展有 $\pi_{v,j}\ge0,\sum_j\pi_{v,j}=1,\sum_{v,j}2^{-j}\pi_{v,j}\le1$，$j$ 为非负整数且选择只看已知状态。按 (442) 取 $Q=2^{24},R=15015,K=2^{-35}$、CURVE §2 的 $b,\xi$，允许把 $b$ 截小，采用有序插值时 $l=475$。或取 P-GRH-117 的增强版，$s=6,7$ 分别用 $l=530,550$，正跳转时按 CURVE §5.2 公共缩小两记录的扣款。单独 (449) 适用 P-GRH-117 的任意列表，每段有固定顺序。
+Hypotheses / conditions (verbatim): 无 GRH。固定原 (12) 的同一历史，(425) 取 $C=1,D\ge2^J,97<q\le2^{24},(3^{c_1}5^{c_2})^D=-1\bmod p$ 的零型。抽取时对每个扩展或每对扩展有 $\pi_{v,j}\ge0,\sum_j\pi_{v,j}=1,\sum_{v,j}2^{-j}\pi_{v,j}\le1$，$j$ 为非负整数且选择只看已知状态。按 (442) 取 $Q=2^{24},R=15015,K=2^{-35}$、CURVE §2 的 $b,\xi$，允许把 $b$ 截小，采用有序插值时 $l=475,815$。或取 P-GRH-117 的增强版，$s=6,7$ 分别用 $l=530,550$，正跳转时按 CURVE §5.2 公共缩小两记录的扣款。单独 (449) 适用 P-GRH-117 的任意列表，每段有固定顺序。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§3、10，P-GRH-112、113、114 的无条件递推及 P-GRH-117。
 Proof location (section numbers of this report): WEIGHTMARK.md §§1–6、CURVE.md §5.2。
 Most fragile step: 先对原策略做无偏抽取，再优化动作。同一组的各次转移和三个角点用同一抽取决定。(449) 的末项取满列表增量之和。
-Numerical checks done (what, code location, result): code/priorityproof.py 核 127500 种掩码，code/weightcheck.py 和 code/markscheck.py 分别核 7488 项、两次 5616 项及 1226 个初值积；两记录普通扣款 52 4 475 4 的 10 递推上界 .029683295239175，有序 52 10 475 4 为 .027356487226734。
+Numerical checks done (what, code location, result): code/priorityproof.py 核 127500 种掩码，code/weightcheck.py 和 code/markscheck.py 分别核 7488 项、两次 5616 项及 1226 个初值积；两记录普通扣款 52 4 475 4 的 10 递推上界 .029683295239175，有序 52 10 475 4 为 .027356487226734。加 17、19、23 的 51 10 7 4 为 .028112158322357。
 What this does NOT show: 不保证最优，不给真费用下界，尚未付清大 C。
 Inputs still missing for the target: 真实的 (336) 或分项付款后的余表估计。
 Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 用 (449) 对 (446) 做同一 J 的三类比较。
+Proposed next sub-task (at most 3 lines): 在同一 (446) 下比较更低的 J，勿将三种初值的不同轮拼接。
 === END CARD ===
