@@ -2095,3 +2095,21 @@ Inputs still missing for the target: 为全部截断证明可用分配及其余�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 估计真实低位投影的归一化行和，缩小两个轴缺因子时的分配损失。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-139
+Lane / sub-task / target: A / 共同投影、非零目标 / N-COND
+Headline (one sentence): 在整个表上共用一次本原投影，非零目标的最小图像覆盖由 (666) 的割给出，并有仅依赖两轴阶和素数的 (670)–(671)。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): ROWMIX §§1–3 (666)–(672)。固定每个块共有的投影分布，允许每个输入点抽至多一列时最小价为 (666)。对实际非零目标，用均匀本原方向可以在 (657) 用 $b_p^{\rm row}$ 代替最大行和，在 (661) 用 (667)。$q\nmid k, Q\ge2^{20}, k\le125,\Omega(r)\le5$ 时此价 $b_p^{\rm row}\le.931410894$。
+Hypotheses / conditions (verbatim): 有限表、非负有理权、每个素数块对所有标签使用同一次可逆坐标改写、各约数上由约化得到。D-CRIT (12) 原 schedule C，同一新旧全体历史、固定 parity、每颗先定的实际目标和 (373) 停止规则，按 (418) 或 (375) 使用。$D=[h,g], k=D/(h,g), q=P^+(D), Q=q^{v_q(D)}, r=D/Q$。不使用 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 PINNED (R2) 证明及 fibrekit，P-GRH-137，UNIFORM (165)。应用到 (661) 时还需 P-GRH-138 的全部条件。
+Proof location (section numbers of this report): ROWMIX.md §§1–4。
+Most fragile step: (668) 先对共用方向求期望再取最坏点。(667) 在已经实现的每张图像上投影再扩张，方向不能因颗而异。
+Numerical checks done (what, code location, result): code/rowmix.py、rowlarge.py、rowrange.py。17429 个差向量、36468 个割、3300 个实际目标、94926 个非空低位点、6426 个局部恒等式。另有 3168 颗经认证的大 top 样本都通过 (670) 的单位检验，含 80 颗两轴均非满阶。
+What this does NOT show: 有小例子 (666) 大于 1。未证明所有大 top 通过或同阶重数可控，未证明完整尾界。
+Inputs still missing for the target: 对 (336) 证明全截断的算术估计。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在 3 的首轮直接按到期权折算非齐次项，减少分表损失。
+=== END CARD ===

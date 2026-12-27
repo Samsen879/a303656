@@ -126,6 +126,8 @@ $$
 
 [SLOTS (660)–(665)](SLOTS.md) 可替换 (425) 的整笔分配。对 $P^+(M)=q_p$ 且真零线活跃的素数，模数 $M$ 在第二张表允许同时预留零端 $1/C_p$ 和非零端 $g_p/M$。还可用 $T\mid D_p$ 且 $2T+1$ 是合数的空位。在 $J=47$ 仍用上述四类额度，10 的第二张表权重为 $.18$。这一步沿用 (537) 的 GRH 域。定向抽取的 6954 颗真素数中取得 134 颗 $C>1$ 的整额跨阶分配，重放见 §5。未证明所有截断的分配和剩余费用。
 
+[ROWMIX (666)–(672)](ROWMIX.md) 在全表共用同一次本原投影，由整数流给出最小图像覆盖。记 $Q_p=q^{v_q(D)},r=D/Q_p,k=D/(h,g)$。若 $q\nmid k,Q_p\ge2^{20},k\le125,\Omega(r)\le5$，每颗非零目标的归一化价至多 $.931410894$。由投影碰撞求和得到的 (670) 对 3168 颗刻意选取的大 top 真素数均不超过 1，包括两轴均未满阶的 80 颗。此步不需 GRH。
+
 [CLONE §§1–5](CLONE.md) 允许在一次跳转同时保留两种指数。按 (623) 把每一对的共同 CRT 筛除分别计入 (625)。在相同参数 $J=45,u=3,B=38$ 下，10 类的 $W_*$ 上界从 $.037967842691560$ 降到 $.037482225567395$，连同旧项等仍只能给 $.047388656479904$，即使把未付量暂置零也未过门槛。
 
 ### 4.2 后续蕴涵的精确范围
@@ -164,6 +166,11 @@ python3 -I -B -S code/kernelprice.py table | cmp - code/receipts/kernelprice.csv
 python3 -I -B -S code/arithrow.py | cmp - code/receipts/arithrow.txt
 python3 -I -B -S code/axiscut.py | cmp - code/receipts/axiscut.txt
 python3 -I -B -S code/kernelcheck.py | cmp - code/receipts/kernelcheck.txt
+python3 -I -B -S code/fibregraph.py | cmp - code/receipts/fibregraph.txt
+python3 -I -B -S code/slots.py combined_47_12_50 tangent0_48_12_50 bonus_49_12_50 | cmp - code/receipts/slots.txt
+python3 -I -B -S code/slotcheck.py | cmp - code/receipts/slotcheck.txt
+python3 -I -B -S code/rowmix.py test | cmp - code/receipts/rowmixtest.txt
+for p in rowmix rowlarge rowrange; do python3 -I -B -S code/$p.py | cmp - code/receipts/$p.txt; done
 python3 -I -B -S code/ratioprice.py | cmp - code/receipts/ratioprice.txt
 python3 -I -B -S code/anglemean.py | cmp - code/receipts/anglemean.txt
 python3 -I -B -S code/spread.py
