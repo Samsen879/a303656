@@ -37,6 +37,7 @@ template<int p,int stride=1> void axis(U* a,int n){
         }
     }
 }
+#ifndef AXES_ONLY
 int main(int argc,char**argv){
     check(argc==2);int s=stoi(argv[1]);check(4<=s&&s<=7);
     int n=1;for(int i=0;i<s;i++)n*=primes[i];
@@ -111,3 +112,4 @@ int main(int argc,char**argv){
             cerr<<cnt<<" low "<<low<<" cpu "<<double(clock())/CLOCKS_PER_SEC<<endl;
     }
 }
+#endif

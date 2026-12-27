@@ -18,8 +18,12 @@ def weight(q):
     if q<37 or q>top:return F(1)
     x=wt(q)
     return x/(x-1)
-def schedule():
-    a,b=unpack(Path(__file__).resolve().parent/'receipts'/'slopebeta.txt')
+def schedule(many=False):
+    root=Path(__file__).resolve().parent/'receipts'
+    if many:
+        from multibeta import unpack as unpack_m
+        a,b=unpack_m(root/'multibeta.txt')
+    else:a,b=unpack(root/'slopebeta.txt')
     edges=list(a)
     @lru_cache(maxsize=4096)
     def ratio(s,p,h):

@@ -202,7 +202,16 @@ void jump(const V& x,V& out,const Group& g,U mx){
         }
     }
 }
+#ifdef TANGENT
+struct Fee{U y;int x;int64_t line;};
+F slope(int p){
+    if(p<=97)return F(2);
+    if(TANGENT>0)return frac(TANGENT,1000);
+    return p<401?frac(8,5):p<1001?frac(31,20):p<3001?frac(3,2):p<9974?frac(37,25):frac(73,50);
+}
+#else
 struct Fee{U y;int x;};
+#endif
 struct Charges{
     int p,b,k,hue;
     vector<int> bins;
@@ -211,6 +220,10 @@ struct Charges{
     Charges(const Group& g,int label):p(g.lo),b(g.b),k(max(1,(N+b-1)/b)),hue(label%3),bins(L),table(k*k*(M+1)){
         F w=wgt(p),z=sigma(p);
         F lam=z/(1+w*z);
+#ifdef TANGENT
+        F v=slope(p),half=v/2,loss=w*(1-half)*(1-half),inter=half*half-loss;
+        check(v>1&&v<=2&&inter>=half*half*cap/1000);
+#endif
         vector<F> a(k);
         if(p>97){
             a[0]=frac(p,p-1);
@@ -223,10 +236,17 @@ struct Charges{
             cost[m]=m==M?0:lower(p*lam/tau,S/(one*one));
             check(cost[m]<=S);
             auto F0=[&](F t)->F{
+#ifdef TANGENT
+                if(m==M)return v*t;
+                F h=w*tau*t/p;
+                if(h<=half)return t*h;
+                return t*(v-half*half/h);
+#else
                 if(m==M)return 2*t;
                 F h=w*tau*t/p;
                 if(h<=1)return t*h;
                 return t*(2-1/h);
+#endif
             };
             for(int i=0;i<k;i++)for(int j=0;j<k;j++){
                 F y=(a[i]+a[j])/2,paid=F0(y);
@@ -246,7 +266,21 @@ struct Charges{
                 }
 #endif
                 U x=upper(w*y*tau/p,one);
+#ifdef TANGENT
+                int64_t line=0;
+                if(m!=M){
+                    F gap=max(F(0),F(half-w*tau*y/p));
+                    F levy=(gap*gap-loss)*p/(w*tau);
+                    check(levy>=-16);
+                    if(levy>=4096)line=int64_t(4096*S);
+                    else if(levy>=0)line=int64_t(lower(levy,S));
+                    else line=-int64_t(upper(-levy,S));
+                }
+                check(paid>=0);
+                table[(m*k+i)*k+j]={upper(paid,S),int(min(U(one/2),x)),line};
+#else
                 table[(m*k+i)*k+j]={upper(paid,S),int(min(U(one/2),x))};
+#endif
             }
         }
     }
@@ -303,11 +337,18 @@ void run(const vector<Group>& groups,int hue){
                 auto [reward,cost]=f[fees.bins[j]];
                 constexpr int h=0;
 #else
+#ifdef TANGENT
+                auto [reward,h,line]=f[fees.bins[j]];
+#else
                 auto [reward,h]=f[fees.bins[j]];
+#endif
 #endif
                 U a=H1[pos],z=W[pos],d=a>z?a-z:0;
                 check(d<4096*S);
                 U r=g.lo<=31?ceilq(4*d,3):gain(d,cost,h);
+#ifdef TANGENT
+                if(g.lo>97)r=max<int64_t>(int64_t(r),int64_t(2*d)-line);
+#endif
                 U step=grouped(g.sum,reward+r);
                 G[pos]=step;W[pos]+=step;mx=max(mx,step);
             }
@@ -435,7 +476,11 @@ void load(){
 #ifdef BOOST
     readbonus();
 #endif
+#ifdef MANY
+    ifstream f("code/receipts/multibeta.txt");
+#else
     ifstream f("code/receipts/slopebeta.txt");
+#endif
     string line,name;
     getline(f,line);
     istringstream s(line);s>>name;check(name=="rates");

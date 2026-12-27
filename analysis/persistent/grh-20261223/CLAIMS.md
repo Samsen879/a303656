@@ -2091,3 +2091,21 @@ Inputs still missing for the target: 要用真实全局算术或比 (552) 及上
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 停止只把截断延长的尝试，检查真实整数在不同阶共同方向上的约束。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-129
+Lane / sub-task / target: A / 原历史的饱和费用及后缀筛 / N-COND
+Headline (one sentence): 用上端支撑线和另一条增量下界，保留原角点递推并在同参数下严格减少 (425) 的证书价格。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): TANGENT §§1–4 的 (567) 可代替 (417)，用 (568)–(569) 扣款；在 (570) 下 (571) 仍可用组首及合并层的界，取整按 (572)。§5 首例在 $J=45$ 对 10 给 $W_*\le.041611028884231$。
+Hypotheses / conditions (verbatim): D-CRIT §10 原 (12) 同一历史、同一 parity，一颗一个目标。PAST (419) 取 $\rho=y_q=0$，在 $101\le q\le2^{24}$ 取 $1<m_q<\infty,\ w_q=m_q/(m_q-1),\ \sigma_q\ge0$，$1<v_q\le2,\ t_q=v_q/2,\ b_q=t_q^2-w_q(1-t_q)^2\ge0$。用筛时 $v_qq/w_q$ 非降、EIGHT §3 的权和 (538)，用组时 $0\le c_i(q)\le c_*,\ c_* t_q^2\le b_q$，组内切线参数不变。首例为 TANGENT §5 分段和 $u=3,B=38$。这些局部断言不需要 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10，P-GRH-112、113、114 的无条件递推及 P-GRH-117、119。
+Proof location (section numbers of this report): TANGENT.md §§1–5。
+Most fragile step: 不能直接在 (567) 的尖角使用 (449) 的单调性，须换成 (568) 并分别检查 (571) 的两项对组参数的单调性。
+Numerical checks done (what, code location, result): code/tangent.py 核 64035 个标量点、57888 次归一费率；code/firsteight.py 逆像重算小表 5400 格及 28774 次初始分配。斜率 2 逐整数复现原表，改斜率后 $W_*$ 证书上端降低 .00282954 以上。
+What this does NOT show: 第一行的价格未通过 .04 门槛，不能推断真实的 (12) 超支。
+Inputs still missing for the target: 覆盖余下的桥段及全部指标的无界估计。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用细格计算同一支撑线的起点，接到 (537)。
+=== END CARD ===

@@ -119,11 +119,13 @@ def maximum(d,c,x):
         else:val=a+(x-i)*b-((-b*b)//(4*c))
         bound=max(bound,val)
     return min(2*d,bound)
-def test(path,expanded=None,rates=None,ratios=None,bonus=False):
+def tangent_slope(v,p):
+    return F(2) if p<=97 else F(v if v else 1600 if p<401 else 1550 if p<1001 else 1500 if p<3001 else 1480 if p<9974 else 1460,1000)
+def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangent=None):
     (j,u,start,tiny),groups,steps,meta,yref=parse(path) if expanded is None else expanded
     assert (j,u,tiny)==(24,1,1) and start in (101,401)
     tags=dict(x.split() for x in Path(path).read_text().splitlines()[1:5] if x.startswith(('pair ','priority ','cap ','extra ')))
-    if expanded is not None:tags={'extra':7,'cap':550,'priority':4}
+    if expanded is not None:tags={'extra':7,'cap':newcap,'priority':4}
     extra=int(tags.get('extra',0))
     if extra:
         f=(root/f'aux{extra}.txt').read_text().splitlines()
@@ -209,8 +211,18 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False):
             def get(m,a,d):
                 tau=2**m
                 c=0 if m==M else int(S*p*lam/(tau*4096**2))
-                def scaled(z):return 2*z if m==M else phi(w*tau*z/p)*p/(w*tau)
                 x=(a+d)/2
+                line=0
+                if tangent is not None:
+                    v0=tangent_slope(tangent,p)
+                    def scaled(t):
+                        if m==M:return v0*t
+                        return phi(2*w*tau*t/(v0*p))*v0*v0*p/(4*w*tau)
+                    if m!=M:
+                        g=v0*x-p*(v0*v0-w*(2-v0)**2)/(4*w*tau)
+                        line=max(-4096*S,ceil(S*(g-scaled(x))))
+                else:
+                    def scaled(z):return 2*z if m==M else phi(w*tau*z/p)*p/(w*tau)
                 fee=scaled(x)
                 l=int(a>=1);r=int(d>=1)
                 if p>=start and (l+r):
@@ -221,12 +233,13 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False):
                     if bonus:
                         assert tiny
                         fee-=F(1,10)*(1 if label<3 else -F(11,5))*scaled(F(l+r,2))
-                return c,ceil(4096*w*tau*x/p),ceil(S*fee)
+                return c,ceil(4096*w*tau*x/p),ceil(S*fee),line
             for m in range(M+1):
                 for a,d in product(y,y):
-                    c,x,h=get(m,a,d)
+                    c,x,h,line=get(m,a,d)
                     k=len(G);z=max(0,V[k]-W[k])
                     val=maximum(z,c,x) if p>31 else -((-4*z)//3)
+                    if tangent is not None and p>97:val=max(val,2*z+line)
                     G.append((-(-(h+val)*summ//T)))
             W=[x+y for x,y in zip(W,G)]
             for r in range(2,count+1):

@@ -1,10 +1,12 @@
 // From here: bash code/firsteight.sh 50 12 48
-// Parity 10 only. Pay for all initial divisors, retaining 5 through 23 in the mask.
+// Default 10, MANY for 01 and 11. Retain every initial sieve coordinate.
 #define MARK_TABLES
 #define PAIRWEIGHT
 #define SHARE_CROSS
 #define SIGN10 7
+#ifndef BETAMAX
 #define BETAMAX 550
+#endif
 #include "twomarks.cpp"
 
 namespace eight{
@@ -19,7 +21,12 @@ struct Row{
 using Vec=vector<Row>;
 Vec raw;
 vector<pair<int,int>> rec;
+#ifdef MANY
+U entries[4],active[4],allocs[4];
+int allcoef[4][256];
+#else
 U entries=0,active=0;
+#endif
 void initial_sum(int j,U x,U factor){
     if(j<m0){
         U p=base[j];
@@ -35,6 +42,32 @@ void initial_sum(int j,U x,U factor){
     visits+=cnt;peak=max(peak,cnt);
     Z den=Z(mass0)*x;
     covered+=Y*factor*cnt/den;
+#ifdef MANY
+    raw.clear();raw.push_back({1,0});
+    for(int i=0;i<m0;i++){
+        U mul=1;int old=int(raw.size());
+        for(int e=1;e<=pow0[i];e++){
+            mul*=base[i];
+            for(int k=0;k<old;k++)
+                raw.push_back({raw[k].value*mul,raw[k].mask|(1<<i)});
+        }
+    }
+    sort(raw.begin(),raw.end());
+    check(raw.size()==cnt&&cnt<=8192&&raw.back().value==x);
+    for(int c:{1,3}){
+        rec.clear();
+        for(auto d:raw){
+            int b=allcoef[c][d.mask];
+            if(b>=0)rec.emplace_back(length(d.value),b);
+        }
+        int n=int(rec.size());
+        check(n>0);active[c]++;entries[c]+=n;
+        int m=floorlog(n);
+        U z=auxsteps;
+        pairinit(rec,c,m,(2<<m)-n,2*(n-(1<<m)),den,factor);
+        allocs[c]+=auxsteps-z;
+    }
+#else
     if(!pow0[0])return;
     ++active;
     raw.clear();rec.clear();
@@ -57,8 +90,18 @@ void initial_sum(int j,U x,U factor){
     for(auto d:raw)rec.emplace_back(length(d.value),table[d.mask]);
     int m=floorlog(n);
     pairinit(rec,2,m,(2<<m)-n,2*(n-(1<<m)),den,factor);
+#endif
 }
 void load_table(){
+#ifdef MANY
+    ifstream f("code/receipts/multibeta.txt");string line;getline(f,line);
+    for(int i=0;i<256;i++){
+        int t,b,v;f>>t>>b>>v;check(bool(f)&&i==t);
+        check(b>=-1&&b<=cap&&v>=-1&&v<=cap);
+        check((b>=0)==!(i&2)&&(v>=0)==((i&3)!=2));
+        allcoef[1][i]=b;allcoef[3][i]=v;
+    }
+#else
 #ifdef SLOPE
     ifstream f("code/receipts/slopebeta.txt");string line;getline(f,line);
 #else
@@ -70,6 +113,7 @@ void load_table(){
         check(bool(f)&&t==i&&b>=0&&b<=cap);
         table[i]=b;
     }
+#endif
 }
 }
 int main(int argc,char**argv){
@@ -84,7 +128,11 @@ int main(int argc,char**argv){
     auto ps=primes();
     check(ps[0].lo==17&&ps[1].lo==19&&ps[2].lo==23&&ps[3].lo==29);
     ps.erase(ps.begin(),ps.begin()+3);
-#ifdef BOOST
+#ifdef TANGENT
+    cout<<"tangent"<<TANGENT<<" ";
+#elif defined(MANY)
+    cout<<"many ";
+#elif defined(BOOST)
     cout<<"bonus ";
 #elif defined(SLOPE)
     cout<<"steep ";
@@ -111,8 +159,17 @@ int main(int argc,char**argv){
     check(missing>0);
     U tail=*max_element(answer[0].begin(),answer[0].end());
     cout<<"initial "<<cases<<" "<<visits<<" "<<peak<<" "<<covered<<" "<<missing<<" "<<tail<<"\n";
+#ifdef MANY
+    check(eight::allocs[1]+eight::allocs[3]==auxsteps);
+    for(int c:{1,3}){
+        cout<<"use "<<c<<" "<<eight::active[c]<<" "<<eight::entries[c]<<" "<<changes<<" "<<eight::allocs[c]<<"\n";
+        cout<<"upper "<<c<<" "<<paid[c]<<" "<<(paid[c]+ceilz(missing*tail,S))<<"\n";
+        cout<<"fixed "<<c<<" "<<equalprice[c]<<"\n";
+    }
+#else
     cout<<"use "<<eight::active<<" "<<eight::entries<<" "<<changes<<" "<<auxsteps<<"\n";
     cout<<"upper 2 "<<paid[2]<<" "<<(paid[2]+ceilz(missing*tail,S))<<"\n";
     cout<<"fixed 2 "<<equalprice[2]<<"\n";
+#endif
     cerr<<"cpu "<<double(clock())/CLOCKS_PER_SEC<<endl;
 }

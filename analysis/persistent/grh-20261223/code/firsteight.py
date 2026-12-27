@@ -24,8 +24,9 @@ def products(b):
             yield from rec(m,i+1,k*4*(p-1),cnt*(e+1))
             e+=1;m*=p
     yield from rec(1,0,1,1)
-def replay(tables,bits,beta):
-    assert set(beta)==set(range(128)) and min(beta.values())>=0 and max(beta.values())==550
+def replay(tables,bits,beta,c=2,cap=550):
+    if c==2:assert set(beta)==set(range(128)) and min(beta.values())>=0 and max(beta.values())==cap
+    else:assert c in (1,3) and set(beta)==set(range(256)) and min(beta.values())==-1 and max(beta.values())<=cap
     # A direct product of powers for the tiny case. Do not use the CSP traversal.
     sums=unif=actions=used=visits=mass=alln=0
     exps=[]
@@ -40,10 +41,17 @@ def replay(tables,bits,beta):
         pr=prod(F(4*(p-1),3*p*n) if n>1 else 1-F(4,3*p) for p,n in zip(base,e))
         ds=sorted(divisors(x))
         mass+=int(Y*len(ds)*pr)
-        if not x%3:
+        if c!=2 or not x%3:
             used+=1
-            arr=[(min(24,(d-1).bit_length()),beta[sum(1<<i for i,p in enumerate(base[1:]) if d%p==0)])
-                for d in ds if d%3==0]
+            if c==2:
+                arr=[(min(24,(d-1).bit_length()),beta[sum(1<<i for i,p in enumerate(base[1:]) if d%p==0)])
+                    for d in ds if d%3==0]
+            else:
+                arr=[]
+                for d in ds:
+                    k=sum(1<<i for i,p in enumerate(base) if d%p==0)
+                    assert (beta[k]>=0)==(d%5!=0 or c==3 and d%3==0)
+                    if beta[k]>=0:arr.append((min(24,(d-1).bit_length()),beta[k]))
             visits+=len(arr)
             n=len(arr)
             m=n.bit_length()-1;lo=max(0,m-3);hi=m+4
@@ -51,7 +59,7 @@ def replay(tables,bits,beta):
                 i,u=a;j,v=b
                 ix=s*625+i*25+j;jx=s*625+j*25+i
                 t=min(u,v)
-                return (550-max(u,v))*tables[0][ix]+(u-t)*tables[1][jx]+(v-t)*tables[1][ix]+t*tables[2][ix]
+                return (cap-max(u,v))*tables[0][ix]+(u-t)*tables[1][jx]+(v-t)*tables[1][ix]+t*tables[2][ix]
             costs=[[cell(a,b,s) for s in range(hi+1)] for a,b in zip(arr,reversed(arr))]
             eq=sum((2**(m+1)-n)*c[m]+2*(n-2**m)*c[m+1] for c in costs)
             val=sum(c[hi] for c in costs)
@@ -65,7 +73,7 @@ def replay(tables,bits,beta):
                 cost=min(left,1<<(hi-current[i]))
                 val-=best*cost//(1<<hi)
                 current[i]-=1;left-=cost;actions+=1
-            unit=Y*pr/(n*550*S)
+            unit=Y*pr/(n*cap*S)
             sums+=ceil(min(eq,val*n)*unit);unif+=ceil(eq*unit)
     print('eight tiny cases, retained, visits, allocations',alln,used,visits,actions)
     return sums,unif,actions,used,visits,mass
@@ -73,7 +81,12 @@ def check(path):
     t=path.read_text().splitlines()
     j,u,b,tiny,m,s,z,n=map(int,t[0].split()[1:])
     bonus=t[0].startswith('bonus ')
-    steep=t[0].startswith('steep ') or bonus
+    many=t[0].startswith('many ')
+    tangent=int(t[0].split()[0][7:]) if t[0].startswith('tangent') else None
+    steep=t[0].startswith('steep ') or bonus or many or tangent is not None
+    if many:
+        from multibeta import cap
+        multi={1:{},3:{}}
     if bonus:
         import restcurve as rc
         from bisect import bisect_right
@@ -86,7 +99,7 @@ def check(path):
     if steep:
         import slopeparam as slope
         fr=slope.rate
-        fx,beta=slope.schedule()
+        fx,beta=slope.schedule(many)
     else:
         fr,fx=rate,ratio
         beta=dict(tuple(map(int,l.split())) for l in (root/'eightbeta.txt').read_text().splitlines())
@@ -100,6 +113,9 @@ def check(path):
             assert r[:-1] not in d
             d[r[:-1]]=r[-1]
         elif tag=='initial':init=r
+        elif many and tag in ('use','upper','fixed'):
+            assert tag not in multi[r[0]]
+            multi[r[0]][tag]=r[1:]
         elif tag=='use':used,visits,changes,actions=r
         elif tag=='upper':assert r[0]==2;value=r[1:]
         elif tag=='fixed':assert r[0]==2;eq=r[1]
@@ -107,6 +123,7 @@ def check(path):
     assert n==len(groups)
     ps=[p for p in fk.primes_upto(521 if tiny else Q) if p>23]
     at=0
+    prev=F(0)
     for l,h,k,num,den in groups:
         block=ps[at:at+num]
         assert (l,h)==(block[0],block[-1])
@@ -115,21 +132,60 @@ def check(path):
         assert all(fx(101,p,7)==fx(101,l,7) for p in block if p<=100003)
         assert fx(101,l,7)==fx(101,h,7)
         if bonus and not tiny:assert bisect_right(edges,l)==bisect_right(edges,h)
+        if tangent is not None and l>97:
+            from markscheck import tangent_slope
+            v0=tangent_slope(tangent,l)
+            assert 1<v0==tangent_slope(tangent,h)<=2
+            w=fr(l)[0]
+            assert v0*l/w>=prev
+            prev=v0*h/w
+            assert (v0*v0-w*(2-v0)**2)*1000>=550*v0*v0
         assert den==sum(-(-T//p) for p in block) and (num==1 or 128*den<=T)
         at+=num
     assert at==len(ps)
     assert len(boundary)==72 and init[5]==boundary[0,M,j*u,j*u]
     assert len(steps)==((144 if bonus else 72)*n if tiny else 0)
     nprod=allvis=peak=cov=enabled=retained=0
+    n1=n3=0
     den=prod(3*p for p in base)
     for d,k,w in products(b):
         nprod+=1;allvis+=w;peak=max(peak,w);cov+=Y*w*k//(den*d)
-        if d%3==0:
+        if many:
+            x=d;t0=t1=1
+            while x%3==0:t0+=1;x//=3
+            while x%5==0:t1+=1;x//=5
+            assert w%(t0*t1)==0
+            n1+=w//t1;n3+=w-(t1-1)*(w//(t0*t1))
+        elif d%3==0:
             x=d;t0=1
             while x%3==0:t0+=1;x//=3
             assert w%t0==0
             enabled+=1;retained+=w-w//t0
     assert (nprod,allvis,peak,cov)==init[:4]
+    if many:
+        assert peak<=8192 and init[3]+init[4]==ceil(Y*prod(1+F(4,3*(p-1)) for p in base))
+        info=((j,u,101,tiny),groups,steps,init,{c:t['upper'] for c,t in multi.items()})
+        if tiny:
+            assert (j,u,b)==(24,1,16)
+            for (h,m,i,z),v in boundary.items():assert steps[h,29,29,m,i,z]==v
+            tables,nact=test(path,info,fr,fx,newcap=cap)
+        else:
+            from intersections import price as capprice,common
+            inp=common()
+        for c,t in multi.items():
+            value=t['upper'];eq,=t['fixed']
+            used,visits,changes,actions=t['use']
+            assert used==nprod and visits==(n1 if c==1 else n3) and changes>0 and actions>0
+            assert 0<value[0]<=eq and value[1]==value[0]+ceil(F(init[4]*init[5],S))
+            print('parity groups primes products visits retained peak',c,len(groups),at,nprod,allvis,visits,peak)
+            print('mass gap, gap times max, W up x1e15',ceil(F(init[4]*10**15,Y)),ceil(F(init[4]*init[5]*10**15,S*Y)),ceil(F(value[1]*10**15,Y)))
+            if tiny:
+                assert nact==changes
+                coeff={i:v[c//2] for i,v in beta.items()}
+                assert replay(tables,b,coeff,c,cap)==(value[0],eq,actions,used,visits,cov)
+                print('many direct PASS')
+            else:capprice(inp,j,c,F(value[1],Y),slope.weight,slope.sigma)
+        return
     assert (used,visits)==(enabled,retained)
     assert 0<visits<=allvis and peak<=8192 and changes>0 and actions>0
     assert init[3]+init[4]==ceil(Y*prod(1+F(4,3*(p-1)) for p in base))
@@ -140,7 +196,7 @@ def check(path):
     if tiny:
         assert (j,u,b)==(24,1,16)
         for (h,m,i,z),v in boundary.items():assert steps[h,29,29,m,i,z]==v
-        tables,nact=test(path,info,fr,fx,bonus=bonus)
+        tables,nact=test(path,info,fr,fx,bonus=bonus,tangent=tangent)
         assert nact==changes
         assert replay(tables,b,beta)==(value[0],eq,actions,used,visits,cov)
         print('eight direct PASS')
