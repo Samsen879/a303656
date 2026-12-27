@@ -441,3 +441,63 @@ Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 记录大小截断外的障碍。
 === END CARD ===
 ~~~
+
+~~~text
+=== RESULT CARD ===
+Claim ID: P-WD3-23
+Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
+Headline (one sentence): 联合阶前缀高度加上全体 n 的近平方根约数和约束仍推不出 (S)。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 在 LIMITS (31) 两组纯数值约束下，Σ⌊w_d/J⌋ 的上确界为 Θ_v(Y^(3/2)/J)，特别 J=V² 时仍远大于 T。
+Hypotheses / conditions (verbatim): 固定 0<v≤.001，u=v/12，V=log X，X 充分大。只问所列不等式的蕴涵。 V≤J≤Y^(3/2) log V/T，变量非负且只在允许的 d 上取值。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-07，MOMENTS §3。
+Proof location (section numbers of this report): LIMITS §1 (31)–(32)。
+Most fragile step: 一切 n 的约数和须同时满足，利用只能选 n 中大于 X^u 的素因子。
+Numerical checks done (what, code location, result): code/budgets.py 在三个区间核前缀与约数数量。
+What this does NOT show: 不赋值给任何素数，没断言真实高度能接近上确界。
+Inputs still missing for the target: 实际共同整除带来的额外信息。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 检验表的行数约束可否单独补足。
+=== END CARD ===
+~~~
+
+~~~text
+=== RESULT CARD ===
+Claim ID: P-WD3-24
+Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
+Headline (one sentence): 把相同数值约束限制到有记录的 D 并加行数预算，仍不能单凭这些上界排除 (10)。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): 加 (33)、J=V² 后，TABLE 的提升质量泛函除以 X^(5v/2) 的上确界仍趋于无穷。
+Hypotheses / conditions (verbatim): 固定 0<v≤.001，u=v/12，V=log X，X 充分大。只问所列不等式的蕴涵。 Q 是 SCALED §1 有记录的模数，B₀≥5 固定，B 取 TABLE §1 的两种之一。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-12、23，SCALED §1（P-WALL-56）。
+Proof location (section numbers of this report): LIMITS §2 (33)–(34)。
+Most fragile step: E 为空时第二个供给选项不可能，每个 D 对应的板内素数至多 X/D。
+Numerical checks done (what, code location, result): code/budgets.py 核零线数、B/e 和幂次余量。
+What this does NOT show: 没有给一套实际方向或覆盖数据，未处理所有方向的联立命中。
+Inputs still missing for the target: 真共同因子在每个可用方向上的分布。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 比较按指标逐个估计的误差量级。
+=== END CARD ===
+~~~
+
+~~~text
+=== RESULT CARD ===
+Claim ID: P-WD3-25
+Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
+Headline (one sentence): 对所有按大小列出的奇指标逐项付平方根误差，账面在 d² 的尺度之前就已超出目标。
+Claim type: NEGATIVE STRUCTURAL
+Polarity: NEGATIVE
+Exact statement(s): P≥8Y 时固定允许 d，P<2ed+1≤2P 的奇 e 至少 P/(8Y) 个。每项按 √P 计，和至少 P^(3/2)/(8Y)。密度主项的和满足 (35)。
+Hypotheses / conditions (verbatim): 固定 0<v≤.001，u=v/12，V=log X，X 充分大。只问所列不等式的蕴涵。 不假设误差有同号或下界，不作 GRH 条件推论。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-21 的 (26) 与约数和估计。
+Proof location (section numbers of this report): LIMITS §3 (35)。
+Most fragile step: 指标先按整数区间列出，不适用于在求和前已大幅筛过的集合。
+Numerical checks done (what, code location, result): code/budgets.py 逐数 3020 组指标区间。
+What this does NOT show: 不排除整体误差抵消或其它方法，未推所谓 d² 全段估计。
+Inputs still missing for the target: 大指标的实际总余项。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 尽量直接控制同阶的分圆共同因子计数。
+=== END CARD ===
+~~~
