@@ -2017,3 +2017,21 @@ Inputs still missing for the target: 无界截断上 (421) 所需的剩余标签
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 在共同指标为一的活跃零型上，保留历史能量和粗糙算术筛共同的节约。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-113
+Lane / sub-task / target: A / 原 (12) 的同余条件与历史 / N-COND
+Headline (one sentence): (423) 用所有未跳段的后缀筛控制活跃零型，末端补偿只需计一次。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): CREDIT §1 表的 1056 个系数满足 (422)，因而对 §2 的完整区间、按实际历史选转移的策略有 (423) 和正权替换 (424)。
+Hypotheses / conditions (verbatim): 取 $c=01,10,11$，$R=15015,Q=2^{24},K=2^{-35}$，$s\in\{101,151,251,401,601,1009,2003,4001,10007,30011,100003\}$。$s\le q\le Q$ 逐素数，$w_q\ge1$ 非降，$H_q$ 如 (417)。列表 $(z_i,d_i,Y_i,a_i)$ 有限，$z_i$ 整数，$d_i,Y_i>0,a_i\ge0$，只在跳转时改变，给定历史下跳转概率至多 $r_q/q$，$1\le r_q\le2$。$B\ge0$，不要求独立。无 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit，P-GRH-106、112。
+Proof location (section numbers of this report): CREDIT.md §§1–3。
+Most fragile step: 续段概率要除以 $D_q^0$ 才非降；补偿的概率须含末轮也未跳转，只有最后一段能收费。
+Numerical checks done (what, code location, result): code/blocked.sh 对 1077846 颗算 1398 组。code/blocked.py 重算全部取小见证，code/credit.py 用真分数核 9207 个有限节点及一个不可省终点补偿的例子。
+What this does NOT show: 未控制所有奇指标的联合费用，未证明原无界 (421)。
+Inputs still missing for the target: 真实余表通过 (336) 或 (421) 的一致估计。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在多轮压缩中保留 (423) 的扣款和原密度上限。
+=== END CARD ===
