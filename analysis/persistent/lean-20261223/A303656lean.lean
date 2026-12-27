@@ -234,3 +234,5 @@ public import A303656lean.Box64
 public import A303656lean.MomentExample
 public import A303656lean.DensityZero
 public import A303656lean.DensityExample
+public import A303656lean.BoundedPS
+public import A303656lean.BoundedExample

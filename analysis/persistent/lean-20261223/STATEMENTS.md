@@ -26209,6 +26209,114 @@ $V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断�
 
 实例见 `AC.Small.finite_inputs`、`AC.Small.restricted_tail`、`AC.Small.avg64`、`AC.Small.sparse_window`。
 
+## F8 · `AC.Tail.ps_bounded`
+
+[`A303656lean/BoundedPS.lean` L19](A303656lean/BoundedPS.lean#L19)
+
+```lean
+theorem ps_bounded {x y U : ℝ} (hy : 1 < y) (hxy : y ≤ x)
+    (hu : log x / log y ≤ U) :
+    ((psPrimes x y).card:ℝ) ≤ 2 / Dickman.rho (U/2) * psMain x y
+```
+
+```text
+@AC.Tail.ps_bounded : ∀ {x y U : ℝ},
+  1 < y →
+    y ≤ x → Real.log x / Real.log y ≤ U → ↑(AC.Tail.psPrimes x y).card ≤ 2 / AC.Dickman.rho (U / 2) * AC.Tail.psMain x y
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L54–57](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L54-L57)
+
+~~~~text
+### 2.2 Theorem 3 的内部参数
+
+先对 \(1\le u\le4\) 使用 trivial bound：连续正函数
+\(u\rho(u/2)/\log(2u)\) 在此 compact interval 上有正下界。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L27)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+~~~~
+
+在 1<y≤x、log x / log y≤U 上，ρ 的正性及单调性给出 2/ρ(U/2) 的显式统一常数。U=4 时由 ρ(2)=1−log 2 取 7。无需根号条件，包含修正稿所需的整个有界参数区间。没有将固定 U 的常数用于无界 u。
+
+实例见 `AC.Small.ps_endpoint`、`AC.Small.ps_seven`。
+
+## F8 · `AC.Tail.ps_four`
+
+[`A303656lean/BoundedPS.lean` L33](A303656lean/BoundedPS.lean#L33)
+
+```lean
+theorem ps_four {x y : ℝ} (hy : 1 < y) (hxy : y ≤ x) (hu : log x / log y ≤ 4) :
+    ((psPrimes x y).card:ℝ) ≤ 7 * psMain x y
+```
+
+```text
+@AC.Tail.ps_four : ∀ {x y : ℝ},
+  1 < y → y ≤ x → Real.log x / Real.log y ≤ 4 → ↑(AC.Tail.psPrimes x y).card ≤ 7 * AC.Tail.psMain x y
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L54–57](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L54-L57)
+
+~~~~text
+### 2.2 Theorem 3 的内部参数
+
+先对 \(1\le u\le4\) 使用 trivial bound：连续正函数
+\(u\rho(u/2)/\log(2u)\) 在此 compact interval 上有正下界。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L27)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+~~~~
+
+在 1<y≤x、log x / log y≤U 上，ρ 的正性及单调性给出 2/ρ(U/2) 的显式统一常数。U=4 时由 ρ(2)=1−log 2 取 7。无需根号条件，包含修正稿所需的整个有界参数区间。没有将固定 U 的常数用于无界 u。
+
+实例见 `AC.Small.ps_endpoint`、`AC.Small.ps_seven`。
+
 ### G1 · 一致常数的构造
 
 见 (PS) 修正稿第 78–163 行及上面逐项摘录。令 L=log y。在 L≥exp(10)、y≥x₀ 时，合法范围给出 768A，远端分别给出 3 和 3648 exp(28)。对任何其余 y=n+5，先支付截止到 anchor x₀+5 的全整数倒数和，再把光滑条件放宽到 max n (anchor x₀)+5。由此见 B 不依赖 n 或所选有限素数集。B 的表达式依赖 PS02 的未知常数，不给出其数值证书。

@@ -528,3 +528,5 @@
 - 21:52–21:59　30f31b803 后完成 G3e。无条件证明 main_upper 与 W_lower。由统一相关估计得到 W_upper、Second、I3、V，并另证内矩形主项极限、均方极限和带权替换。内核直接计算 X=64 的全部 65 项，实际异平移误差 13/16。lake --wfail build 18955 jobs，audit 510 条主陈述和 659 项公理，check_sources --core 828 段文本、307 段 PDF、152 个实例、323 个隔离声明通过。G3 DONE，剩余 Chamizo2022。
 - 21:59　G3 提交 0683ac566。git push origin HEAD:persistent/lean2-20261227 成功。
 - 21:59–22:01　G4 证出 AC.Limit.density_zero 与 NoCover、Local.LP 两种版本。I4a 给出固定门槛的数量界。见 DensityExample.lean 的有限实例和真整数前缀。lake --wfail build 18959 jobs，audit 514 条主陈述、666 项公理，check_sources --core 838 段文本、311 段 PDF、155 个实例和 323 个隔离声明通过。三个终定理均只用标准三公理，没有替换 F1–F7 的声明。G4 DONE。
+- 22:01–22:04　G4 提交 8242394cf，git push origin HEAD:persistent/lean2-20261227 成功。中期运行 code/replay.py，1733 个项目证明体、48754 条定理，leanexport 16.1 秒、4197 MiB，leanchecker-paranoid 81.3 秒、1403 MiB，Lean default kernel accepts the solution。开始 G5，目标限于原 (PS) 的有界参数和引理 8 实际使用的弱计数界。
+- 22:04–22:05　G5a 完成修正稿 §2.2 的 bounded-u 步骤。任意固定 U 有常数 2/ρ(U/2)，u≤4 时可取 7。x=e^80、y=e^20 处含素数 7 且满足正确下端。lake --wfail build 18963 jobs，audit 516 条主陈述和 669 项公理，check_sources --core 842 段文本、311 段 PDF、156 个实例和 323 个隔离声明通过。

@@ -6876,5 +6876,33 @@
       "Small.sparse_window"
     ],
     "test": "PS 的 x=7、y=5，相关和的 x=m=1 和 X=64，原有面板阈值 7，实际 W 的初始段 [1,32]。有限例子不声称任何全称未证输入成立。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.ps_bounded",
+    "refs": [
+      "PS:54-57",
+      "PS:7-27"
+    ],
+    "comparison": "在 1<y≤x、log x / log y≤U 上，ρ 的正性及单调性给出 2/ρ(U/2) 的显式统一常数。U=4 时由 ρ(2)=1−log 2 取 7。无需根号条件，包含修正稿所需的整个有界参数区间。没有将固定 U 的常数用于无界 u。",
+    "examples": [
+      "Small.ps_endpoint",
+      "Small.ps_seven"
+    ],
+    "test": "x=exp(80)、y=exp(20) 有 u=4，满足原下端且 7 在计数集合中。另以 x=7、y=5 检验计数和常数 2。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.ps_four",
+    "refs": [
+      "PS:54-57",
+      "PS:7-27"
+    ],
+    "comparison": "在 1<y≤x、log x / log y≤U 上，ρ 的正性及单调性给出 2/ρ(U/2) 的显式统一常数。U=4 时由 ρ(2)=1−log 2 取 7。无需根号条件，包含修正稿所需的整个有界参数区间。没有将固定 U 的常数用于无界 u。",
+    "examples": [
+      "Small.ps_endpoint",
+      "Small.ps_seven"
+    ],
+    "test": "x=exp(80)、y=exp(20) 有 u=4，满足原下端且 7 在计数集合中。另以 x=7、y=5 检验计数和常数 2。"
   }
 ]

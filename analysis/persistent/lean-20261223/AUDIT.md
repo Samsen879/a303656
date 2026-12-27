@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 514 个主定理条目，连同实例共检查 666 个不同声明。
+共 516 个主定理条目，连同实例共检查 669 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -7779,6 +7779,41 @@ PS 的 x=7、y=5，相关和的 x=m=1 和 X=64，原有面板阈值 7，实际 W
 共用前文实例 `AC.Small.avg64`。
 
 共用前文实例 `AC.Small.sparse_window`。
+
+## F8 · `AC.Tail.ps_bounded`
+
+```text
+#print axioms AC.Tail.ps_bounded
+'AC.Tail.ps_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+x=exp(80)、y=exp(20) 有 u=4，满足原下端且 7 在计数集合中。另以 x=7、y=5 检验计数和常数 2。
+
+[`AC.Small.ps_endpoint`](A303656lean/BoundedExample.lean#L14)
+
+```text
+AC.Small.ps_endpoint : Real.log (Real.exp 80) / Real.log (Real.exp 20) = 4 ∧
+  Real.exp √(Real.log (Real.exp 80) * Real.log (Real.log (Real.exp 80))) ≤ Real.exp 20 ∧
+    7 ∈ AC.Tail.psPrimes (Real.exp 80) (Real.exp 20) ∧
+      ↑(AC.Tail.psPrimes (Real.exp 80) (Real.exp 20)).card ≤ 7 * AC.Tail.psMain (Real.exp 80) (Real.exp 20)
+#print axioms AC.Small.ps_endpoint
+'AC.Small.ps_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.ps_seven`。
+
+## F8 · `AC.Tail.ps_four`
+
+```text
+#print axioms AC.Tail.ps_four
+'AC.Tail.ps_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+x=exp(80)、y=exp(20) 有 u=4，满足原下端且 7 在计数集合中。另以 x=7、y=5 检验计数和常数 2。
+
+共用前文实例 `AC.Small.ps_endpoint`。
+
+共用前文实例 `AC.Small.ps_seven`。
 
 ## F4 · fibrekit 逐项核对
 
