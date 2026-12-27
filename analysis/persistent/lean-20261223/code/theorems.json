@@ -6456,5 +6456,96 @@
       "Small.prices12"
     ],
     "test": "模 12，差 3 在 r=3 的下界是 8/3，差 4 在 r=1、2 的下界分别是 4 和 6。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.even_sum",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L14–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。对奇 d|m，按 r=2^j d 分层。若 m 偶，取 k=min(a,v₂(m))，累加得到 (16−24/2^k)/d；奇数直接取 8/d。用 v₂ 恢复 j，注入后求和。有限层统一取下界 (8κ₂−24/2^a)/d。此处只需单向下界，常数 24 允许比文中双向收敛估计多损失末层。",
+    "examples": [
+      "Small.diff12",
+      "Small.compare12"
+    ],
+    "test": "差 12、a=4、d=3 时，各层价格之和至少 17/6。保留奇除数 1、3 后，模 96 的 π²K 至少 34/3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.price_sum",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L14–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。对奇 d|m，按 r=2^j d 分层。若 m 偶，取 k=min(a,v₂(m))，累加得到 (16−24/2^k)/d；奇数直接取 8/d。用 v₂ 恢复 j，注入后求和。有限层统一取下界 (8κ₂−24/2^a)/d。此处只需单向下界，常数 24 允许比文中双向收敛估计多损失末层。",
+    "examples": [
+      "Small.diff12",
+      "Small.compare12"
+    ],
+    "test": "差 12、a=4、d=3 时，各层价格之和至少 17/6。保留奇除数 1、3 后，模 96 的 π²K 至少 34/3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.kernel_head",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L14–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。对奇 d|m，按 r=2^j d 分层。若 m 偶，取 k=min(a,v₂(m))，累加得到 (16−24/2^k)/d；奇数直接取 8/d。用 v₂ 恢复 j，注入后求和。有限层统一取下界 (8κ₂−24/2^a)/d。此处只需单向下界，常数 24 允许比文中双向收敛估计多损失末层。",
+    "examples": [
+      "Small.diff12",
+      "Small.compare12"
+    ],
+    "test": "差 12、a=4、d=3 时，各层价格之和至少 17/6。保留奇除数 1、3 后，模 96 的 π²K 至少 34/3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.loss_limit",
+    "refs": [
+      "VR:27-28"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L43–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。选定 Y,a 并固定 q=2^a Y!。在整个有序指数对上保留联合律。对 m>0 有 coeff m≤π²Kq +16 tailMass Y m +24(1+log Y)/2^a。此界连同 kernel_box 足以求上极限，反向由混合矩得到，无需将各素数处的期望分解。",
+    "examples": [
+      "Small.diff12",
+      "Small.compare12"
+    ],
+    "test": "14 和 2 是实际平移。两种次序的差都取 12，κ₂=5/4，相关系数 40/3。用 Y=1,a=4 时还有 1/3 的奇除数尾和 3/2 的二进损失。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.compare_coeff",
+    "refs": [
+      "VR:27-28"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L43–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。选定 Y,a 并固定 q=2^a Y!。在整个有序指数对上保留联合律。对 m>0 有 coeff m≤π²Kq +16 tailMass Y m +24(1+log Y)/2^a。此界连同 kernel_box 足以求上极限，反向由混合矩得到，无需将各素数处的期望分解。",
+    "examples": [
+      "Small.diff12",
+      "Small.compare12"
+    ],
+    "test": "14 和 2 是实际平移。两种次序的差都取 12，κ₂=5/4，相关系数 40/3。用 Y=1,a=4 时还有 1/3 的奇除数尾和 3/2 的二进损失。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.compare_gap",
+    "refs": [
+      "VR:27-28"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L43–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。选定 Y,a 并固定 q=2^a Y!。在整个有序指数对上保留联合律。对 m>0 有 coeff m≤π²Kq +16 tailMass Y m +24(1+log Y)/2^a。此界连同 kernel_box 足以求上极限，反向由混合矩得到，无需将各素数处的期望分解。",
+    "examples": [
+      "Small.diff12",
+      "Small.compare12"
+    ],
+    "test": "14 和 2 是实际平移。两种次序的差都取 12，κ₂=5/4，相关系数 40/3。用 Y=1,a=4 时还有 1/3 的奇除数尾和 3/2 的二进损失。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.finiteMain_limit",
+    "refs": [
+      "VR:27-28"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L43–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。选定 Y,a 并固定 q=2^a Y!。在整个有序指数对上保留联合律。对 m>0 有 coeff m≤π²Kq +16 tailMass Y m +24(1+log Y)/2^a。此界连同 kernel_box 足以求上极限，反向由混合矩得到，无需将各素数处的期望分解。",
+    "examples": [
+      "Small.diff12",
+      "Small.compare12"
+    ],
+    "test": "14 和 2 是实际平移。两种次序的差都取 12，κ₂=5/4，相关系数 40/3。用 Y=1,a=4 时还有 1/3 的奇除数尾和 3/2 的二进损失。"
   }
 ]

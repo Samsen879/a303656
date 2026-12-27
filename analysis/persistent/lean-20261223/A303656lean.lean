@@ -223,3 +223,6 @@ public import A303656lean.PrimitiveClass
 public import A303656lean.LayerPrice
 public import A303656lean.LayerParity
 public import A303656lean.LayerExample
+public import A303656lean.PriceSum
+public import A303656lean.KernelComparison
+public import A303656lean.ComparisonExample

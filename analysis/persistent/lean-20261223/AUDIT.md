@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 484 个主定理条目，连同实例共检查 626 个不同声明。
+共 491 个主定理条目，连同实例共检查 635 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -7264,6 +7264,114 @@ AC.Small.prices12 : 8 / 3 ≤ AC.Quad.price 12 3 3 ∧
 模 12，差 3 在 r=3 的下界是 8/3，差 4 在 r=1、2 的下界分别是 4 和 6。
 
 共用前文实例 `AC.Small.prices12`。
+
+## F8 · `AC.Corr.even_sum`
+
+```text
+#print axioms AC.Corr.even_sum
+'AC.Corr.even_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+差 12、a=4、d=3 时，各层价格之和至少 17/6。保留奇除数 1、3 后，模 96 的 π²K 至少 34/3。
+
+[`AC.Small.diff12`](A303656lean/ComparisonExample.lean#L14)
+
+```text
+AC.Small.diff12 : AC.Corr.gap ((2, 1), 0, 0) = 12 ∧
+  AC.Corr.kappa 12 = 5 / 4 ∧
+    AC.Corr.coeff 12 = 40 / 3 ∧ AC.Corr.headMass 3 12 = 4 / 3 ∧ AC.Corr.tailMass 1 12 = 1 / 3 ∧ AC.Corr.loss 1 4 = 3 / 2
+#print axioms AC.Small.diff12
+'AC.Small.diff12' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[`AC.Small.compare12`](A303656lean/ComparisonExample.lean#L33)
+
+```text
+AC.Small.compare12 : 17 / 6 ≤ ∑ j ∈ Finset.range 4, AC.Quad.price 96 12 (2 ^ j * 3) ∧
+  34 / 3 ≤ Real.pi ^ 2 * AC.Quad.kernel 96 2 14 ∧
+    40 / 3 ≤ AC.Corr.finiteMain (AC.Corr.modulus 1 4) ((2, 1), 0, 0) + 16 * (1 / 3) + 3 / 2 ∧
+      40 / 3 ≤ AC.Corr.finiteMain (AC.Corr.modulus 1 4) ((0, 0), 2, 1) + 16 * (1 / 3) + 3 / 2
+#print axioms AC.Small.compare12
+'AC.Small.compare12' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Corr.price_sum`
+
+```text
+#print axioms AC.Corr.price_sum
+'AC.Corr.price_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+差 12、a=4、d=3 时，各层价格之和至少 17/6。保留奇除数 1、3 后，模 96 的 π²K 至少 34/3。
+
+共用前文实例 `AC.Small.diff12`。
+
+共用前文实例 `AC.Small.compare12`。
+
+## F8 · `AC.Corr.kernel_head`
+
+```text
+#print axioms AC.Corr.kernel_head
+'AC.Corr.kernel_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+差 12、a=4、d=3 时，各层价格之和至少 17/6。保留奇除数 1、3 后，模 96 的 π²K 至少 34/3。
+
+共用前文实例 `AC.Small.diff12`。
+
+共用前文实例 `AC.Small.compare12`。
+
+## F8 · `AC.Corr.loss_limit`
+
+```text
+#print axioms AC.Corr.loss_limit
+'AC.Corr.loss_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+14 和 2 是实际平移。两种次序的差都取 12，κ₂=5/4，相关系数 40/3。用 Y=1,a=4 时还有 1/3 的奇除数尾和 3/2 的二进损失。
+
+共用前文实例 `AC.Small.diff12`。
+
+共用前文实例 `AC.Small.compare12`。
+
+## F8 · `AC.Corr.compare_coeff`
+
+```text
+#print axioms AC.Corr.compare_coeff
+'AC.Corr.compare_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+14 和 2 是实际平移。两种次序的差都取 12，κ₂=5/4，相关系数 40/3。用 Y=1,a=4 时还有 1/3 的奇除数尾和 3/2 的二进损失。
+
+共用前文实例 `AC.Small.diff12`。
+
+共用前文实例 `AC.Small.compare12`。
+
+## F8 · `AC.Corr.compare_gap`
+
+```text
+#print axioms AC.Corr.compare_gap
+'AC.Corr.compare_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+14 和 2 是实际平移。两种次序的差都取 12，κ₂=5/4，相关系数 40/3。用 Y=1,a=4 时还有 1/3 的奇除数尾和 3/2 的二进损失。
+
+共用前文实例 `AC.Small.diff12`。
+
+共用前文实例 `AC.Small.compare12`。
+
+## F8 · `AC.Corr.finiteMain_limit`
+
+```text
+#print axioms AC.Corr.finiteMain_limit
+'AC.Corr.finiteMain_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+14 和 2 是实际平移。两种次序的差都取 12，κ₂=5/4，相关系数 40/3。用 Y=1,a=4 时还有 1/3 的奇除数尾和 3/2 的二进损失。
+
+共用前文实例 `AC.Small.diff12`。
+
+共用前文实例 `AC.Small.compare12`。
 
 ## F4 · fibrekit 逐项核对
 

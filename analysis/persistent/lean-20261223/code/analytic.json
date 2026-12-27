@@ -119,6 +119,20 @@
           "avoid portion price allowed"
         ]
       ]
+    },
+    {
+      "title": "G3d · 截断主项",
+      "source": "V audit PDF 第 15 页 L4–L5。先固定奇除数界 Y 和二进截断 a，再对模数 2^a Y! 应用 kernel_box。",
+      "definitions": [
+        [
+          "PriceSum",
+          "smallDiv headMass layerIndex"
+        ],
+        [
+          "KernelComparison",
+          "modulus loss finiteMain"
+        ]
+      ]
     }
   ],
   "samples": [
