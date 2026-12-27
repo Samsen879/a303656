@@ -501,3 +501,63 @@ Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 尽量直接控制同阶的分圆共同因子计数。
 === END CARD ===
 ~~~
+
+~~~text
+=== RESULT CARD ===
+Claim ID: P-WD3-26
+Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
+Headline (one sentence): WD3-count 等价于只数在每个局部斜率上经短乘法调整后仍有很多同伴的见证。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): 对每个 q|d 取 U_q=⌈(q−1)X^(−3v/2)⌉、R_q=⌊X^(7v/60)⌋，逐次删掉在某个 q 上没有一个位置 (36) 有 R_q 颗其它见证的素数。最大余集唯一，(38) 给其总量与 N_v(X) 之差为 o_v(T)。
+Hypotheses / conditions (verbatim): 固定 0<v≤.001，u=v/12，X^u>5，d∈𝒟_v(X)，初始集合为 ω₃(A_d) 中的全部素数。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-01、07、09。
+Proof location (section numbers of this report): DIRECTIONS §§1–2 (36)–(38)。
+Most fragile step: 同一位置第一次记账时尚存至多 R_q 颗，未来收费也只在这几颗中。每次删除同时计入 U_q 个不同位置。
+Numerical checks done (what, code location, result): code/collisions.py 穷举 344 个重复阶的子集，另核指数和局部条件，见 P-WD3-28。
+What this does NOT show: 不同 q 的同伴不一定相同。未得余集的无条件平均上界。
+Inputs still missing for the target: 估计各阶余集总量。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在精确局部同斜率情形先估计同一位置有大量共同因子的贡献。
+=== END CARD ===
+~~~
+
+~~~text
+=== RESULT CARD ===
+Claim ID: P-WD3-27
+Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
+Headline (one sentence): 若整表违反 (JZ2)，至少 (2−o_v(1))T 颗已配素数在每个局部原斜率上都要有很多已配同伴。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): 同一余集中每颗对每个 q|d，至少另有 ⌊X^(12v/5)/(q−1)⌋≥⌊X^(v/4)⌋ 颗同阶且同模 q 斜率，且满足 (39)。(40) 充分推出 (JZ2)。
+Hypotheses / conditions (verbatim): 固定 0<v≤.001，u=v/12，LAST 或 THIN 原始去重请求按 TABLE §1 条件，X 充分大。只数已配零线，排除 (9) 外真素数。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-07、10、12、13、26。
+Proof location (section numbers of this report): DIRECTIONS §3 (39)–(40)。
+Most fragile step: 必须对获配集合执行筛选，再按每颗实际行质量及各阶倒数和控制损失。按素数数目直接扣不足以证明。
+Numerical checks done (what, code location, result): code/collisions.py、capacity.py 和 repetitions.cpp，见 P-WD3-14、28。
+What this does NOT show: 没有用“每个 q 都有同伴”代替“同一个同伴适用于全部 q”。未无条件排除整表。
+Inputs still missing for the target: 对局部公共因子的多重性给出有效平均。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 先考察 (40) 中 q=P⁺(d) 的那些高重数位置。
+=== END CARD ===
+~~~
+
+~~~text
+=== RESULT CARD ===
+Claim ID: P-WD3-28
+Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
+Headline (one sentence): 四十亿内带符号同阶惰性素数有 86308 个重复阶，指定的无平方因子样本中局部同斜率很少。
+Claim type: FINITE COMPUTATION
+Polarity: NEUTRAL
+Exact statement(s): 四十亿内 32939440 颗按阶分为 32853094 组，最大重数 3。无平方且 P⁺≤251 的 344 对有 1527 次 q 比较，64 次相同，在最大 q 上 2 次相同，全分量同时相同 0 对。
+Hypotheses / conditions (verbatim): 7≤ℓ≤4·10^9 惰性，h_ℓ=g_ℓ=d，5^d=−1 mod ℓ。另检验分圆侧 d≤10^5 的全体 48 个有两颗的阶。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-04、05。
+Proof location (section numbers of this report): DIRECTIONS §4，code/repetitions.cpp、collisions.py、receipts/{double,repetitions}.csv。
+Most fragile step: 仅在限定素数上端内观测重数。局部相同需逐 q 检查，没有把某个因子处相同当作整阶相同。
+Numerical checks done (what, code location, result): C++ 分组及逐轮删除，Python 核 688 颗素数及全部子集。分圆样本 95 次比较有 8 次相同。
+What this does NOT show: 真正的 WD3 窗口在这些尺度内为空。不能推出 (40) 或无限范围上的结论。
+Inputs still missing for the target: 从有限重复数转入理论平均。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 转向大组的算术上界，不用有限观察外推。
+=== END CARD ===
+~~~

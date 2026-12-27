@@ -6,7 +6,7 @@ mkdir -p .work
 export TMPDIR="$PWD/.work"
 py=(python3 -I -B -S)
 for script in ../../wave4/tools/test_fibrekit.py ../wall-20261223/code/{paired,witness_sparsity}.py \
-              code/{check_wd3,window,reduction,capacity,directions,mss,sieve,budgets}.py; do
+              code/{check_wd3,window,reduction,capacity,directions,mss,sieve,budgets,collisions}.py; do
     echo "== $script =="
     "${py[@]}" "$script"
 done
