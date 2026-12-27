@@ -2149,3 +2149,21 @@ Inputs still missing for the target: (336) 的剩余算术估计及低位桥段�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 针对真实的同阶零线，检查除了低位根基外还有哪些方向信息可和分裂误差合用。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-142
+Lane / sub-task / target: A / 接近平方根的零型和先行轮 / N-COND
+Headline (one sentence): 在真实惰性素数的两个窗中，保留小分量、混合分裂界、混合高度及全多项式次数检验的局部替换，仍能把同一组标签的 (12) 平方价从小于 $s^{-390}$ 变至大于 $s^{100}/4$。
+Claim type: CONDITIONAL
+Polarity: NEGATIVE (toward a covering, or against a method)
+Exact statement(s): NEARHALF §§1–6，含 (737)–(745)。任意整数 $a\ge2^{20}$，$s=2^a$，在 $j=s,s^4$ 各改至多 $\sqrt X/s^{1400}$ 个位置，改后阶均超过 $\sqrt p/(\log p)^{2002}$。对 $c=10$ 和每个 $n\ge s^4+1$，允许 REPORT §3 的额外删除后，(336) 左侧仍大于 $s^{50}/2-2$。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 只在真实底数下使用。局部表按 NEARHALF §§2、4.2，原 schedule C，空旧面板，所有改动标签为整个新面板，目标均为零。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–6、10 和 P-NTAIL-55、98–99。P-GRH-08、30、75–76、81、96、100、111、124、126、141。
+Proof location (section numbers of this report): NEARHALF.md §§1–6，计算 §7。
+Most fragile step: 取两个窗分别提供低位分支和后组；后组完整遍历未被先行轮删去的每项斜率组合。只用未改的域筛选真实位置，并明确放弃模整个 D 的真分量与原函数方程。
+Numerical checks done (what, code location, result): code/nearhalf.py 用 2438 个真实素数核对缩小构造、两种符号、起始投影、零型与邻点和原核转移。两先行轮 δ=1/4，含原点的后组低位支撑质量 45539/2462229，总平方价在 (.16728899,.16728900)。
+What this does NOT show: 没有真底数反例，未证明 GRH 在逻辑上不蕴涵 (12) 或 (336)，未保留与每个原 Euler 因子相同的数域。
+Inputs still missing for the target: 真实底数下排除同方向簇的总量或直接估计 (336)。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 比较改动前后的整条 D 投影。检查精确局部幂剩余约束是否能给出超出逐域分裂误差的联合节省。
+=== END CARD ===
