@@ -207,6 +207,7 @@ struct Norms{
         }
     }
 };
+#ifndef SIFT_LIBRARY
 int main(int argc,char** argv){
     check(argc==5||argc==6);
     int r=stoi(argv[1]),p=stoi(argv[2]),u=stoi(argv[3]),c=stoi(argv[4]);bool test=argc==6;
@@ -237,3 +238,4 @@ int main(int argc,char** argv){
         cout<<J[j];for(auto& row:paid)cout<<','<<row[j];cout<<endl;
     }
 }
+#endif

@@ -39,7 +39,7 @@ def make():
     print('slices count all zero no3, full minus no3 squared price x1e15 floor',len(bare),tot,lbl,int(10**15*diff))
     assert len(bare)==18
     return inp,base,alt,orig,fixed,price,bare
-def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0):
+def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=None):
     inp,base,alt,orig,fixed,price,bare=ctx
     U,sm,span,x=base
     w=combinedparam if tag.startswith(('combined','clone','rect')) else slopeparam
@@ -91,6 +91,9 @@ def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0):
         mode=lift
         row=alt[c][38][:mode]+exact(4)[38][mode:] if mode<11 else alt[c][38]
         if c==0:assert mode==6
+        if highrow is not None:
+            assert len(highrow)==12 and min(highrow[6:])>0
+            row=highrow
     def val0(r):
         T=F(r,10**4)
         hs=bound(inp,T)[1:] if c==2 else (F(1),)*3
