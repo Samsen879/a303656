@@ -36,7 +36,7 @@ $$
 $$
 $\delta_q=1/4$ 对 $q\le31$，其余为 $1/2$。$I(r)=\prod_{\ell\mid r,\ \ell\ {\rm prime}}(1-\delta_\ell)^{-1}$，$\kappa_q=1/(4\delta_q(1-\delta_q))$。
 
-1. 对每颗按 [BLEND §1](BLEND.md) 的三组删除规则，允许再选 [KERNELPRICE (463)–(464)](KERNELPRICE.md)、[RATIOPRICE (473)](RATIOPRICE.md)、[ANGLEMEAN (486)–(488)](ANGLEMEAN.md)、[ALIGN (500)](ALIGN.md)、[TOPPOWER (527)–(528)](TOPPOWER.md)、[POWERSTRIP (681)](POWERSTRIP.md)、[RADICAL (690)、(694)](RADICAL.md)、[TWOINDICES (542)](TWOINDICES.md) 和 [LAYERSHAPE (598)](LAYERSHAPE.md) 的额外删除，得到尚未付款的零型、非零型标志 $\chi_{0p},\chi_{1p}$。零型还要求 $(3^{c_1}5^{c_2})^D=-1\bmod p$。只需看素数和实际阶。每种类型选一个有理数 $0\le u_{ip}\le\chi_{ip}$。
+1. 对每颗按 [BLEND §1](BLEND.md) 的三组删除规则，允许再选 [KERNELPRICE (463)–(464)](KERNELPRICE.md)、[RATIOPRICE (473)](RATIOPRICE.md)、[ANGLEMEAN (486)–(488)](ANGLEMEAN.md)、[ALIGN (500)](ALIGN.md)、[TOPPOWER (527)–(528)](TOPPOWER.md)、[POWERSTRIP (681)](POWERSTRIP.md)、[RADICAL (690)、(694)](RADICAL.md)、[TWOINDICES (542)](TWOINDICES.md)、[LAYERSHAPE (598)](LAYERSHAPE.md) 和 [ORDERLOAD (727)](ORDERLOAD.md) 的额外删除，得到尚未付款的零型、非零型标志 $\chi_{0p},\chi_{1p}$。零型还要求 $(3^{c_1}5^{c_2})^D=-1\bmod p$。只需看素数和实际阶。每种类型选一个有理数 $0\le u_{ip}\le\chi_{ip}$。
 2. 按 (334)–(335) 算逐颗投影系数、一次和 $L$ 和每轮共同低位投影平方价 $G_q$。按 [SPREAD (325)](SPREAD.md) 算均值平方价 $M_{0q}$、非零条件方差价格 $B_{0q}$ 和零方向平方价 $Z_q$。方向由每个 $1<e\mid r$ 上 $9^{(D/e)x}=25^{(D/e)y}\bmod p$ 的原始解在同时乘单位下的类给出。将 $Z_q$ 的 $H(e)$ 换成 $j(e)$ 得 $Z'_q$。
 3. **命题**要求对每个 $n,c$ 存在第 1 步的份额，满足
 $$
@@ -91,6 +91,8 @@ $$
 在 (548) 的 $b=1$ 子表上，[HARDY (578)–(579)](HARDY.md) 给出双向检验。把每颗在该 parity 的最大表示数除以 $qt$，按 top 相加得 $M_q$。若 (12) 成立，必须有 $\|M\|_2<.201$。反向可以从 §3.2 单独取出这些素数，在左端另加 $\|M\|_2+2^{-167}$。这一步不需要 GRH，也没有得出该范数的算术上界。
 
 对全部 (548)，[TWOLEVEL (587)–(588)](TWOLEVEL.md) 给另一种可选付款。只对两轴中小于 $t$ 的周期计共同因子，保留每颗最大表示数，按 (587) 计算 $P$。可在 §3.2 中另付 $P+P^{\rm near}+2^{-80}$，其中 $P^{\rm near}$ 只取 $2048\le j<2^{24}$。证明用同一个 $t$ 块上的二阶矩与较小位的十四阶矩，不用 GRH。上式与 (579) 不能在同一颗上重复抵扣。
+
+[ORDERLOAD (725)–(731)](ORDERLOAD.md) 在各个分母上择用同阶重数或跨阶总量，删掉一颗后重算，可与 (606) 合用。两型合计新增范数 $<.00000000654$，仍在 $2^{-22}$ 内，只在 (545) 用 $(m,u,v)$ 的两族。零型可先合并同阶同完整方向。在 $j\ge2^{128}$、$X^{.326}<C\le4X^{.326}$ 为素数、$Q\ge X^{.1739}$ 的单独一表上删到底，若仍有零型，它在同窗同阶要有超过 $X^{.010071}$ 条不同的完整方向。
 
 以 (587) 和每个小因子组合的分裂界相配，可在 (543) 的总额内再删 [LAYERSHAPE (598)](LAYERSHAPE.md) 的八种类型。用两族 $(b,u,v)$ 和第一族 $(1,1,1)$。若 $800\cdot2^i\le\log_2q<1600\cdot2^i$，则 $b=1$ 的未付者须有 $R>2^{-22+7i/8}\sqrt q$。对 $b$ 为素数幂者，须有 $R>2^{-36+3i/8}\sqrt{q[b/u,b/v]}$。由 (606)，这不占用 (550a) 以外的余额。
 
@@ -187,6 +189,7 @@ python3 -I -B -S code/rowmix.py test | cmp - code/receipts/rowmixtest.txt
 for p in rowmix rowlarge rowrange rootshare rootcheck; do python3 -I -B -S code/$p.py | cmp - code/receipts/$p.txt; done
 python3 -I -B -S code/ratioprice.py | cmp - code/receipts/ratioprice.txt
 python3 -I -B -S code/anglemean.py | cmp - code/receipts/anglemean.txt
+python3 -I -B -S code/orderload.py | cmp - code/receipts/orderload.txt
 python3 -I -B -S code/branchpairs.py
 python3 -I -B -S code/spread.py
 python3 -I -B -S code/primitive.py

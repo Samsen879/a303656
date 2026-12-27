@@ -1,0 +1,15 @@
+old + fee < 2^-22 by x1e15 3427941
+L,bounds x1e6 40 100100 30641 -26088
+L,bounds x1e6 64 124049 53197 -4670
+L,bounds x1e6 80 131030 59766 1563
+L,bounds x1e6 96 135410 63885 5469
+L,bounds x1e6 128 140575 68741 10071
+L,bounds x1e6 224 146702 74494 15520
+L,bounds x1e6 256 147665 75398 16376
+L,bounds x1e6 512 150899 78431 19244
+L,bounds x1e6 1024 152431 79867 20601
+L,bounds x1e6 2048 153174 80563 21259
+local factors 15000
+permutations Counter({'all': 35366, 'order': 17554, 'tests': 10080, 'shrunk': 312}) max ratio x1e6 down 1491235
+real Counter({'point checks': 14300, 'all': 6897, 'cells': 1929, 'pairs': 1772, 'order': 465, 'labels': 354, 'cross D': 308, 'multi': 308, 'hits': 280, 'active': 220, 'shrunk': 0})
+duplicate orders Counter({'layers': 1981, 'pairs': 712, 'matched': 555, 'small r': 458})
