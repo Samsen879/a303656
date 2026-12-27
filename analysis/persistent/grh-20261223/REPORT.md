@@ -128,6 +128,8 @@ $$
 
 [ROWMIX (666)–(672)](ROWMIX.md) 在全表共用同一次本原投影，由整数流给出最小图像覆盖。记 $Q_p=q^{v_q(D)},r=D/Q_p,k=D/(h,g)$。若 $q\nmid k,Q_p\ge2^{20},k\le125,\Omega(r)\le5$，每颗非零目标的归一化价至多 $.931410894$。由投影碰撞求和得到的 (670) 对 3168 颗刻意选取的大 top 真素数均不超过 1，包括两轴均未满阶的 80 颗。此步不需 GRH。
 
+对 10 可整体换为 [SLOTS §6](SLOTS.md) 的 (673)–(676)。在 3 先保留实际的齐次条件，名义深度用随机抽取补齐。非零目标用首轮以后的图像覆盖和全周期平均两者的较大值。$J=47,\beta=.9082$ 时，(674) 的三支总价至多 $.039999338299821$，余表额度仍为 $.0048$。此时 (676) 给上述大 top 面板的每颗非零目标全额，包含 348 颗 $C>1$ 的素数。该替换沿用 (537) 的 GRH 域。
+
 [CLONE §§1–5](CLONE.md) 允许在一次跳转同时保留两种指数。按 (623) 把每一对的共同 CRT 筛除分别计入 (625)。在相同参数 $J=45,u=3,B=38$ 下，10 类的 $W_*$ 上界从 $.037967842691560$ 降到 $.037482225567395$，连同旧项等仍只能给 $.047388656479904$，即使把未付量暂置零也未过门槛。
 
 ### 4.2 后续蕴涵的精确范围
@@ -170,7 +172,7 @@ python3 -I -B -S code/fibregraph.py | cmp - code/receipts/fibregraph.txt
 python3 -I -B -S code/slots.py combined_47_12_50 tangent0_48_12_50 bonus_49_12_50 | cmp - code/receipts/slots.txt
 python3 -I -B -S code/slotcheck.py | cmp - code/receipts/slotcheck.txt
 python3 -I -B -S code/rowmix.py test | cmp - code/receipts/rowmixtest.txt
-for p in rowmix rowlarge rowrange; do python3 -I -B -S code/$p.py | cmp - code/receipts/$p.txt; done
+for p in rowmix rowlarge rowrange rootshare rootcheck; do python3 -I -B -S code/$p.py | cmp - code/receipts/$p.txt; done
 python3 -I -B -S code/ratioprice.py | cmp - code/receipts/ratioprice.txt
 python3 -I -B -S code/anglemean.py | cmp - code/receipts/anglemean.txt
 python3 -I -B -S code/spread.py

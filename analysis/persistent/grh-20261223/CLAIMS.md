@@ -2084,16 +2084,16 @@ Lane / sub-task / target: A / (425) 内的跨阶分配 / N-COND
 Headline (one sentence): 在四十七位起点的原价内，允许把 (425) 的整颗零线、非零目标份额和不属于共同指标一的标签共同分配到 (660) 的模数。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): SLOTS §§1–4 (660)–(665)。通过该分配和余表检验即可推出原 (12) 与 (N)。$J=47,\theta=.18$ 在 10 仍可用 $.0048$，$J=48,49,\theta=1$ 在 10 可用 $.0024,.0054$。01、11 在 $J=47$ 各可取 $\theta=1$，上限不变。真 $M$ 及其余合数位置允许同时使用。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 原 D-CRIT (12)、schedule C、同一新旧全体历史、固定 parity、每颗一次指定的目标。对每个 $n\ge39,c$ 按 EIGHT §1 的 $2^{39}$ 前缀及各项付款，在 (425) 那一笔**改用** SLOTS (660)–(663)，每张表固定共同坐标，10 的第一张表只用齐次 3 条件，凸组合如 §2。另要求对该截断存在上述有理分配和 (336) 的有理份额，使替换后的余表价格不超过所选上限。00 的 $.0904$ 不变。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–5、10 和 fibrekit。P-GRH-100、106、112、114、116、119、125、129、137。
-Proof location (section numbers of this report): SLOTS.md §§1–5、EIGHT.md §5.3、THREE.md §6。
-Most fragile step: 在真实动作上先作整表凸组合，原始零目标与非零目标不并存。只在同一模数、同样深度的离散重排后合并到期权，第一张表不得在 3 增深。
-Numerical checks done (what, code location, result): code/slots.py 的 30 组、slotcheck.py 的 96 对低位模数及 69120 次提升核验。6954 颗已认证真素数中，另给 134 颗 $C>1$ 找到互异的合数位置。
+Exact statement(s): SLOTS §§1–4、6 (660)–(665)、(673)–(676)。10 另可用 (673)，取 $J=47,\beta=.9082$ 时余表 $.0048$ 不变，(676) 允许 $3\mid C$。通过该分配和余表检验即可推出原 (12) 与 (N)。$J=47,\theta=.18$ 在 10 仍可用 $.0048$，$J=48,49,\theta=1$ 在 10 可用 $.0024,.0054$。01、11 在 $J=47$ 各可取 $\theta=1$，上限不变。真 $M$ 及其余合数位置允许同时使用。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 原 D-CRIT (12)、schedule C、同一新旧全体历史、固定 parity、每颗一次指定的目标。对每个 $n\ge39,c$ 按 EIGHT §1 的 $2^{39}$ 前缀及各项付款，在 (425) 那一笔**改用** SLOTS (660)–(663)，每张表固定共同坐标，10 的第一张表只用齐次 3 条件，凸组合如 §2。10 也可单独改用 §6 的整张表，$\beta$ 如 §6.4。另要求对该截断存在上述有理分配和 (336) 的有理份额，使替换后的余表价格不超过所选上限。00 的 $.0904$ 不变。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–5、10 和 fibrekit。P-GRH-100、106、112、114、116、119、125、129、137、139（仅 §6 用）。
+Proof location (section numbers of this report): SLOTS.md §§1–6、EIGHT.md §5.3、THREE.md §6。
+Most fragile step: 在真实动作上先作整表凸组合，原始零目标与非零目标不并存。只在同一模数、同样深度的离散重排后合并到期权，§2 第一张表不得在 3 增深。§6 在辅助积分中按 (675) 另计保留概率，不能对真实未来条件化。
+Numerical checks done (what, code location, result): code/slots.py 的 30 组、slotcheck.py 的 96 对低位模数及 69120 次提升核验。6954 颗已认证真素数中，另给 134 颗 $C>1$ 找到互异的合数位置。rootshare.py 核三行额度和 (676)，rootcheck.py 核 300 张表、24300 个历史。
 What this does NOT show: 未证明 (663) 模数充足，未证明真实余表小于该上限。样本有意选在光滑的 $M$，不估计全体密度。
 Inputs still missing for the target: 为全部截断证明可用分配及其余表的界。
 Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 估计真实低位投影的归一化行和，缩小两个轴缺因子时的分配损失。
+Proposed next sub-task (at most 3 lines): 检验其它初始轮能否同样利用均值并支付更大共同指标。
 === END CARD ===
 
 === RESULT CARD ===
