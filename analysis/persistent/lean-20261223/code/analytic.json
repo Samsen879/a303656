@@ -173,11 +173,26 @@
           "depth"
         ]
       ]
+    },
+    {
+      "title": "G5 · 用有限对数和得到弱计数界",
+      "source": "沿用修正稿第 29 行的两部分。令 d(p)=ordₚ5。除 p=5 外，d(p)∣p−1。在 y≤√x 的分支，对每个 ℓ≤y 截断至 height x ℓ，余项由 3 倍已计次数覆盖。log_moment 的系数 3168=3·264·2·2。log d(p)>log x/4 的部分给出 12672，小阶部分由 log²x≤16√x 和 log y≥1/2 得到 96。两项合并取 12800。y>√x 时用 π(x)≤8x/log x 即够。该界只代替引理 8 使用的弱推论。正式的 (PS) 记号和下端不变。",
+      "definitions": [
+        [
+          "PowerLevels",
+          "height occurrences"
+        ],
+        [
+          "OrderMoment",
+          "orderCut"
+        ]
+      ]
     }
   ],
   "samples": [
     "ps-output.md",
     "window-output.md",
-    "chamizo-output.md"
+    "chamizo-output.md",
+    "sieve-output.md"
   ]
 }

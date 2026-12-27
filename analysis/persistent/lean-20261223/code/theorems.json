@@ -7002,5 +7002,123 @@
       "Small.sieve13"
     ],
     "test": "x=49、ℓ^k=4，逐项检查完整集合 5、13、17、29、37、41，包括筛选时另计的小素数 5。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.valuation_cap",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "d∣p−1，ℓ≤√x 为素数，K=⌊log_ℓ⌊√x⌋⌋。由 ℓ^(2(K+1))>x 得 vℓ(d)≤3 min(vℓ(d),K)。因此只需对 ℓ,…,ℓ^K 的等差数列求和，逐项套用 264 界，再用有限几何和 ≤2/ℓ。",
+    "examples": [
+      "Small.power17"
+    ],
+    "test": "x=p=17，d=16，ℓ=2 时 v₂(d)=4，K=2，只保留 2、4 两个幂。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.valuation_charge",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "d∣p−1，ℓ≤√x 为素数，K=⌊log_ℓ⌊√x⌋⌋。由 ℓ^(2(K+1))>x 得 vℓ(d)≤3 min(vℓ(d),K)。因此只需对 ℓ,…,ℓ^K 的等差数列求和，逐项套用 264 界，再用有限几何和 ≤2/ℓ。",
+    "examples": [
+      "Small.power17"
+    ],
+    "test": "x=p=17，d=16，ℓ=2 时 v₂(d)=4，K=2，只保留 2、4 两个幂。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.total_occurrences",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "d∣p−1，ℓ≤√x 为素数，K=⌊log_ℓ⌊√x⌋⌋。由 ℓ^(2(K+1))>x 得 vℓ(d)≤3 min(vℓ(d),K)。因此只需对 ℓ,…,ℓ^K 的等差数列求和，逐项套用 264 界，再用有限几何和 ≤2/ℓ。",
+    "examples": [
+      "Small.power17"
+    ],
+    "test": "x=p=17，d=16，ℓ=2 时 v₂(d)=4，K=2，只保留 2、4 两个幂。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.smooth_log",
+    "refs": [
+      "PS:29-29",
+      "PS:11-24"
+    ],
+    "comparison": "对任意整值选择 d(p)∣p−1，利用乘积的对数展开、截断后的估计、∑_{ℓ≤y} log ℓ/ℓ≤2 log y 逐项求和。对 y≤√x 的光滑 d(p) 得 ∑ log d(p)≤3168 x log y/log x。此处是 (PS) 弱推论所需的初等步骤，无需假设原文中更强的渐近式。",
+    "examples": [
+      "Small.log17",
+      "Small.power17"
+    ],
+    "test": "x=17、y=2，集合内四个阶的对数和为 7 log 2。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.log_moment",
+    "refs": [
+      "PS:29-29",
+      "PS:11-24"
+    ],
+    "comparison": "对任意整值选择 d(p)∣p−1，利用乘积的对数展开、截断后的估计、∑_{ℓ≤y} log ℓ/ℓ≤2 log y 逐项求和。对 y≤√x 的光滑 d(p) 得 ∑ log d(p)≤3168 x log y/log x。此处是 (PS) 弱推论所需的初等步骤，无需假设原文中更强的渐近式。",
+    "examples": [
+      "Small.log17",
+      "Small.power17"
+    ],
+    "test": "x=17、y=2，集合内四个阶的对数和为 7 log 2。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.small_orders",
+    "refs": [
+      "PS:29-29",
+      "PS:88-100"
+    ],
+    "comparison": "底数 5，截断在 ⌊x^(1/4)⌋。小阶的素数乘积整除 ∏(5^t−1)，个数≤3√x。大阶贡献至少 log x/4。分别给出 96 和 12672 的计数常数。",
+    "examples": [
+      "Small.cut17"
+    ],
+    "test": "⌊17^(1/4)⌋=2，p=2、3 的阶在下段，p=13、17 在上段。两个非空分支分别应用估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.small_charge",
+    "refs": [
+      "PS:29-29",
+      "PS:88-100"
+    ],
+    "comparison": "底数 5，截断在 ⌊x^(1/4)⌋。小阶的素数乘积整除 ∏(5^t−1)，个数≤3√x。大阶贡献至少 log x/4。分别给出 96 和 12672 的计数常数。",
+    "examples": [
+      "Small.cut17"
+    ],
+    "test": "⌊17^(1/4)⌋=2，p=2、3 的阶在下段，p=13、17 在上段。两个非空分支分别应用估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.large_charge",
+    "refs": [
+      "PS:29-29",
+      "PS:88-100"
+    ],
+    "comparison": "底数 5，截断在 ⌊x^(1/4)⌋。小阶的素数乘积整除 ∏(5^t−1)，个数≤3√x。大阶贡献至少 log x/4。分别给出 96 和 12672 的计数常数。",
+    "examples": [
+      "Small.cut17"
+    ],
+    "test": "⌊17^(1/4)⌋=2，p=2、3 的阶在下段，p=13、17 在上段。两个非空分支分别应用估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.weak_count",
+    "refs": [
+      "PS:7-29",
+      "PS:78-86"
+    ],
+    "comparison": "对 2≤y≤x 的全部实参数无条件证明 L₅(x,y)≤12800 x log y/(log x)²。y≤√x 时使用上述两段并以 ⌊y⌋ 计素数，y>√x 时直接用 Chebyshev 上界。只声称所需的弱界，未得到完整 Dickman 因子。",
+    "examples": [
+      "Small.ps17",
+      "Small.log17",
+      "Small.cut17"
+    ],
+    "test": "逐一验证 17 以内素数的阶并核对整集 {2,3,13,17} 及计数上界。这里 y=2 低于 (PS) 的原下端。"
   }
 ]

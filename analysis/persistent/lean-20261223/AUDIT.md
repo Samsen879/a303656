@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 524 个主定理条目，连同实例共检查 681 个不同声明。
+共 533 个主定理条目，连同实例共检查 694 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -7943,6 +7943,147 @@ x=49、ℓ^k=4，逐项检查完整集合 5、13、17、29、37、41，包括筛
 
 共用前文实例 `AC.Small.sieve13`。
 
+## F8 · `AC.Tail.Sieve.valuation_cap`
+
+```text
+#print axioms AC.Tail.Sieve.valuation_cap
+'AC.Tail.Sieve.valuation_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+x=p=17，d=16，ℓ=2 时 v₂(d)=4，K=2，只保留 2、4 两个幂。
+
+[`AC.Small.power17`](A303656lean/OrderExample.lean#L44)
+
+```text
+AC.Small.power17 : AC.Tail.Sieve.height 17 2 = 2 ∧
+  AC.Tail.Sieve.occurrences 17 2 17 = 2 ∧
+    (Nat.factorization 16) 2 = 4 ∧
+      ↑((Nat.factorization 16) 2) ≤ 3 * AC.Tail.Sieve.occurrences 17 2 17 ∧
+        ∑ p ∈ AC.Tail.psPrimes 17 2, AC.Tail.Sieve.occurrences 17 2 p ≤ 528 * 17 / Real.log 17 / 2
+#print axioms AC.Small.power17
+'AC.Small.power17' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Tail.Sieve.valuation_charge`
+
+```text
+#print axioms AC.Tail.Sieve.valuation_charge
+'AC.Tail.Sieve.valuation_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+x=p=17，d=16，ℓ=2 时 v₂(d)=4，K=2，只保留 2、4 两个幂。
+
+共用前文实例 `AC.Small.power17`。
+
+## F8 · `AC.Tail.Sieve.total_occurrences`
+
+```text
+#print axioms AC.Tail.Sieve.total_occurrences
+'AC.Tail.Sieve.total_occurrences' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+x=p=17，d=16，ℓ=2 时 v₂(d)=4，K=2，只保留 2、4 两个幂。
+
+共用前文实例 `AC.Small.power17`。
+
+## F8 · `AC.Tail.Sieve.smooth_log`
+
+```text
+#print axioms AC.Tail.Sieve.smooth_log
+'AC.Tail.Sieve.smooth_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+x=17、y=2，集合内四个阶的对数和为 7 log 2。
+
+[`AC.Small.log17`](A303656lean/OrderExample.lean#L67)
+
+```text
+AC.Small.log17 : ∑ p ∈ AC.Tail.psPrimes 17 2, Real.log ↑(AC.Local.axis p 5) = 7 * Real.log 2 ∧
+  ∑ p ∈ AC.Tail.psPrimes 17 2, Real.log ↑(AC.Local.axis p 5) ≤ 3168 * 17 / Real.log 17 * Real.log 2 ∧
+    4 ≤ 12800 * 17 * Real.log 2 / Real.log 17 ^ 2
+#print axioms AC.Small.log17
+'AC.Small.log17' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.power17`。
+
+## F8 · `AC.Tail.Sieve.log_moment`
+
+```text
+#print axioms AC.Tail.Sieve.log_moment
+'AC.Tail.Sieve.log_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+x=17、y=2，集合内四个阶的对数和为 7 log 2。
+
+共用前文实例 `AC.Small.log17`。
+
+共用前文实例 `AC.Small.power17`。
+
+## F8 · `AC.Tail.small_orders`
+
+```text
+#print axioms AC.Tail.small_orders
+'AC.Tail.small_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+⌊17^(1/4)⌋=2，p=2、3 的阶在下段，p=13、17 在上段。两个非空分支分别应用估计。
+
+[`AC.Small.cut17`](A303656lean/OrderExample.lean#L90)
+
+```text
+AC.Small.cut17 : AC.Tail.orderCut 17 = 2 ∧
+  {p ∈ AC.Tail.psPrimes 17 2 | AC.Local.axis p 5 ≤ AC.Tail.orderCut 17} = {2, 3} ∧
+    2 * Real.log 17 ^ 2 ≤ 96 * 17 * Real.log 2 ∧
+      {p ∈ AC.Tail.psPrimes 17 2 | ¬AC.Local.axis p 5 ≤ AC.Tail.orderCut 17} = {13, 17} ∧
+        2 * Real.log 17 ^ 2 ≤ 12672 * 17 * Real.log 2
+#print axioms AC.Small.cut17
+'AC.Small.cut17' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Tail.small_charge`
+
+```text
+#print axioms AC.Tail.small_charge
+'AC.Tail.small_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+⌊17^(1/4)⌋=2，p=2、3 的阶在下段，p=13、17 在上段。两个非空分支分别应用估计。
+
+共用前文实例 `AC.Small.cut17`。
+
+## F8 · `AC.Tail.large_charge`
+
+```text
+#print axioms AC.Tail.large_charge
+'AC.Tail.large_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+⌊17^(1/4)⌋=2，p=2、3 的阶在下段，p=13、17 在上段。两个非空分支分别应用估计。
+
+共用前文实例 `AC.Small.cut17`。
+
+## F8 · `AC.Tail.weak_count`
+
+```text
+#print axioms AC.Tail.weak_count
+'AC.Tail.weak_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+逐一验证 17 以内素数的阶并核对整集 {2,3,13,17} 及计数上界。这里 y=2 低于 (PS) 的原下端。
+
+[`AC.Small.ps17`](A303656lean/OrderExample.lean#L25)
+
+```text
+AC.Small.ps17 : AC.Tail.psPrimes 17 2 = {2, 3, 13, 17}
+#print axioms AC.Small.ps17
+'AC.Small.ps17' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.log17`。
+
+共用前文实例 `AC.Small.cut17`。
+
 ## F4 · fibrekit 逐项核对
 
 执行 `python3 -I -B code/compare.py --check`。程序调用 `lake env lean code/FibreEval.lean`，再逐行与 `analysis/wave4/tools/fibrekit.py` L111–255 独立计算的结果比较，缺行、多行、次序或数值不符均报错。
@@ -8102,3 +8243,55 @@ y=5 时实际分界为 X₀≈458.17849、√X₀≈21.40510。另按同一截�
 |x<m|15683|14.59200663|(1,4)|36|
 
 在 m≤x 的样本中，|E|/x^(3/4) 最大为 12.00000000，位于 (1,1)。对每个 4≤X≤256 和所有 2≤t<s≤X/2 的实际幂和（保留指数重数），另验 15851 组前缀差和端点范围。X=8、s=4、t=2 对应 S(12,2)−S(3,2)=52−20=32。全部计数及有理主项精确，分数次幂和比值的展示用双精度。这些样本不决定文献常数，也不证明统一估计。
+
+## G5 · 逐层核对筛法与弱计数界
+
+运行 `python3 -I -B code/sieve_sample.py --check`。先用有理数直接展开每个平方权。记 S={j<N | hj+1 是大于 z 的素数}，G 为保留水平的倒数和。逐项检查 |S|G²≤∑ⱼ(∑ᵣ row(r,hj+1))²≤NG+z⁴。
+
+|h|z|N|比 z 大的素数个数|G|平方和|NG+z⁴|
+|---:|---:|---:|---:|---:|---:|---:|
+|4|6|13|5|23/15|4072/225|19739/15|
+|9|12|140|32|783/385|983691/4235|231228/11|
+|5|20|1000|162|1612459/646646|1824199853598047/940839860961|52537909500/323323|
+
+对所有 2≤ℓ^k≤√x 的素数幂 h=ℓ^k，逐条扫描 1+h, 1+2h, …。下表列出 π(x;h,1) h log x/x 最大的模数，Lean 上界为 264。
+
+|x|模数个数|达到最大值的 h|对应计数|最大比值|
+|---:|---:|---:|---:|---:|
+|17|3|2|6|1.99991530|
+|49|5|2|14|2.22389731|
+|1000|17|2|167|2.30719026|
+|10000|35|2|1228|2.26205960|
+|1000000|193|32|4912|2.17157721|
+
+独立分解 p−1，求 5 的阶并核对所有极大真因子。共检查 78497 个阶。小阶指 t≤⌊x^(1/4)⌋。M 是入选各阶 log t 之和乘以 log x/(x log y)，当 y≤√x 时上界为 3168。R=L₅(x,y) log²x/(x log y) 的统一上界为 12800。
+
+|x|y|截断|小阶|大阶|M|R|
+|---:|---:|---:|---:|---:|---:|---:|
+|17|2|2|2|2|1.16661726|2.72485983|
+|17|3|2|2|3|1.00786365|2.14899392|
+|17|4|2|2|3|0.79871305|1.70303739|
+|17|5|2|2|4|直接估计|1.76029988|
+|17|17|2|2|4|直接估计|0.99995765|
+|49|2|2|2|2|0.55597433|1.78379116|
+|49|3|2|2|6|0.97766478|2.25089384|
+|49|5|2|2|8|0.89462273|1.92059260|
+|49|7|2|2|10|1.00020582|1.90619770|
+|49|49|2|2|12|直接估计|1.11194866|
+|1000|2|5|3|5|0.21414041|0.55072959|
+|1000|3|5|4|19|0.47744778|0.99898110|
+|1000|5|5|6|31|0.53675701|1.09698675|
+|1000|31|5|6|101|0.96500838|1.48682205|
+|1000|1000|5|6|161|直接估计|1.15359513|
+|10000|2|10|4|5|0.03315723|0.11014592|
+|10000|3|10|8|28|0.12219954|0.27797735|
+|10000|5|10|11|63|0.19153144|0.39003973|
+|10000|100|10|11|656|0.88803206|1.22865941|
+|10000|10000|10|11|1217|直接估计|1.13102980|
+|1000000|2|31|6|8|0.00135392|0.00385511|
+|1000000|3|31|17|59|0.00612444|0.01320392|
+|1000000|5|31|29|184|0.01336720|0.02526034|
+|1000000|1000|31|46|35400|0.80669819|0.97940917|
+|1000000|1000000|31|46|78451|直接估计|1.08447613|
+
+计数和分解均使用整数。表中的对数用双精度近似。另见 G1 对 p≤10⁷ 的倒数和表，十组和均小于 1，也就小于 3·12800=38400。无穷范围的证明独立于本脚本。

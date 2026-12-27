@@ -242,3 +242,6 @@ public import A303656lean.SieveQuadratic
 public import A303656lean.SieveMass
 public import A303656lean.SievePrimes
 public import A303656lean.SieveExample
+public import A303656lean.PowerLevels
+public import A303656lean.OrderMoment
+public import A303656lean.OrderExample

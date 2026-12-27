@@ -26543,6 +26543,384 @@ theorem prime_progression {x : ℝ} (hx : 1 < x) {p : ℕ} (hp : p.Prime)
 
 实例见 `AC.Small.bt4`、`AC.Small.sieve13`。
 
+## F8 · `AC.Tail.Sieve.valuation_cap`
+
+[`A303656lean/PowerLevels.lean` L27](A303656lean/PowerLevels.lean#L27)
+
+```lean
+theorem valuation_cap {x : ℝ} {l d : ℕ} (hl : l.Prime) (hm : (l:ℝ) ≤ √x)
+    (hd : 0 < d) (hx : (d:ℝ) ≤ x) :
+    d.factorization l ≤ 3 * min (d.factorization l) (height x l)
+```
+
+```text
+@AC.Tail.Sieve.valuation_cap : ∀ {x : ℝ} {l d : ℕ},
+  Nat.Prime l → ↑l ≤ √x → 0 < d → ↑d ≤ x → d.factorization l ≤ 3 * min (d.factorization l) (AC.Tail.Sieve.height x l)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+d∣p−1，ℓ≤√x 为素数，K=⌊log_ℓ⌊√x⌋⌋。由 ℓ^(2(K+1))>x 得 vℓ(d)≤3 min(vℓ(d),K)。因此只需对 ℓ,…,ℓ^K 的等差数列求和，逐项套用 264 界，再用有限几何和 ≤2/ℓ。
+
+实例见 `AC.Small.power17`。
+
+## F8 · `AC.Tail.Sieve.valuation_charge`
+
+[`A303656lean/PowerLevels.lean` L42](A303656lean/PowerLevels.lean#L42)
+
+```lean
+theorem valuation_charge {x : ℝ} {l d p : ℕ} (hl : l.Prime) (hm : (l:ℝ) ≤ √x)
+    (hd : 0 < d) (hx : (d:ℝ) ≤ x) (ht : d ∣ p-1) :
+    (d.factorization l:ℝ) ≤ 3 * occurrences x l p
+```
+
+```text
+@AC.Tail.Sieve.valuation_charge : ∀ {x : ℝ} {l d p : ℕ},
+  Nat.Prime l → ↑l ≤ √x → 0 < d → ↑d ≤ x → d ∣ p - 1 → ↑(d.factorization l) ≤ 3 * AC.Tail.Sieve.occurrences x l p
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+d∣p−1，ℓ≤√x 为素数，K=⌊log_ℓ⌊√x⌋⌋。由 ℓ^(2(K+1))>x 得 vℓ(d)≤3 min(vℓ(d),K)。因此只需对 ℓ,…,ℓ^K 的等差数列求和，逐项套用 264 界，再用有限几何和 ≤2/ℓ。
+
+实例见 `AC.Small.power17`。
+
+## F8 · `AC.Tail.Sieve.total_occurrences`
+
+[`A303656lean/PowerLevels.lean` L75](A303656lean/PowerLevels.lean#L75)
+
+```lean
+theorem total_occurrences {x : ℝ} {l : ℕ} (hx : 1 < x) (hl : l.Prime) (hm : (l:ℝ) ≤ √x)
+    (s : Finset ℕ) (hs : ∀ p ∈ s, p.Prime ∧ (p:ℝ) ≤ x) :
+    ∑ p ∈ s, occurrences x l p ≤ 528 * x / log x / l
+```
+
+```text
+@AC.Tail.Sieve.total_occurrences : ∀ {x : ℝ} {l : ℕ},
+  1 < x →
+    Nat.Prime l →
+      ↑l ≤ √x →
+        ∀ (s : Finset ℕ),
+          (∀ p ∈ s, Nat.Prime p ∧ ↑p ≤ x) → ∑ p ∈ s, AC.Tail.Sieve.occurrences x l p ≤ 528 * x / Real.log x / ↑l
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+d∣p−1，ℓ≤√x 为素数，K=⌊log_ℓ⌊√x⌋⌋。由 ℓ^(2(K+1))>x 得 vℓ(d)≤3 min(vℓ(d),K)。因此只需对 ℓ,…,ℓ^K 的等差数列求和，逐项套用 264 界，再用有限几何和 ≤2/ℓ。
+
+实例见 `AC.Small.power17`。
+
+## F8 · `AC.Tail.Sieve.smooth_log`
+
+[`A303656lean/PowerLevels.lean` L100](A303656lean/PowerLevels.lean#L100)
+
+```lean
+theorem smooth_log {x : ℝ} {p d y : ℕ} (hy : (y:ℝ) ≤ √x)
+    (hd : 0 < d) (hx : (d:ℝ) ≤ x) (ht : d ∣ p-1)
+    (hs : ∀ l ∈ d.primeFactors, l ≤ y) :
+    log d ≤ ∑ l ∈ Nat.primesLE y, 3 * occurrences x l p * log l
+```
+
+```text
+@AC.Tail.Sieve.smooth_log : ∀ {x : ℝ} {p d y : ℕ},
+  ↑y ≤ √x →
+    0 < d →
+      ↑d ≤ x →
+        d ∣ p - 1 →
+          (∀ l ∈ d.primeFactors, l ≤ y) →
+            Real.log ↑d ≤ ∑ l ∈ y.primesLE, 3 * AC.Tail.Sieve.occurrences x l p * Real.log ↑l
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L11–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L11-L24)
+
+~~~~text
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+~~~~
+
+对任意整值选择 d(p)∣p−1，利用乘积的对数展开、截断后的估计、∑_{ℓ≤y} log ℓ/ℓ≤2 log y 逐项求和。对 y≤√x 的光滑 d(p) 得 ∑ log d(p)≤3168 x log y/log x。此处是 (PS) 弱推论所需的初等步骤，无需假设原文中更强的渐近式。
+
+实例见 `AC.Small.log17`、`AC.Small.power17`。
+
+## F8 · `AC.Tail.Sieve.log_moment`
+
+[`A303656lean/PowerLevels.lean` L116](A303656lean/PowerLevels.lean#L116)
+
+```lean
+theorem log_moment {x : ℝ} {y : ℕ} (hx : 1 < x) (hy : (y:ℝ) ≤ √x) (hy' : 0 < y)
+    (s : Finset ℕ) (d : ℕ → ℕ) (hs : ∀ p ∈ s, p.Prime ∧ (p:ℝ) ≤ x ∧
+      0 < d p ∧ d p ∣ p-1 ∧ ∀ l ∈ (d p).primeFactors, l ≤ y) :
+    ∑ p ∈ s, log (d p) ≤ 3168 * x / log x * log y
+```
+
+```text
+@AC.Tail.Sieve.log_moment : ∀ {x : ℝ} {y : ℕ},
+  1 < x →
+    ↑y ≤ √x →
+      0 < y →
+        ∀ (s : Finset ℕ) (d : ℕ → ℕ),
+          (∀ p ∈ s, Nat.Prime p ∧ ↑p ≤ x ∧ 0 < d p ∧ d p ∣ p - 1 ∧ ∀ l ∈ (d p).primeFactors, l ≤ y) →
+            ∑ p ∈ s, Real.log ↑(d p) ≤ 3168 * x / Real.log x * Real.log ↑y
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L11–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L11-L24)
+
+~~~~text
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+~~~~
+
+对任意整值选择 d(p)∣p−1，利用乘积的对数展开、截断后的估计、∑_{ℓ≤y} log ℓ/ℓ≤2 log y 逐项求和。对 y≤√x 的光滑 d(p) 得 ∑ log d(p)≤3168 x log y/log x。此处是 (PS) 弱推论所需的初等步骤，无需假设原文中更强的渐近式。
+
+实例见 `AC.Small.log17`、`AC.Small.power17`。
+
+## F8 · `AC.Tail.small_orders`
+
+[`A303656lean/OrderMoment.lean` L28](A303656lean/OrderMoment.lean#L28)
+
+```lean
+theorem small_orders {x y : ℝ} (hx : 0 ≤ x) (s : Finset ℕ)
+    (hs : ∀ p ∈ s, p ∈ psPrimes x y ∧ axis p 5 ≤ orderCut x) :
+    (s.card:ℝ) ≤ 3*√x
+```
+
+```text
+@AC.Tail.small_orders : ∀ {x y : ℝ},
+  0 ≤ x →
+    ∀ (s : Finset ℕ), (∀ p ∈ s, p ∈ AC.Tail.psPrimes x y ∧ AC.Local.axis p 5 ≤ AC.Tail.orderCut x) → ↑s.card ≤ 3 * √x
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L88–100](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L88-L100)
+
+~~~~text
+### 3.1 Exact-order harmonic estimate
+
+固定 \(t\ge2\)，把 order 恰为 \(t\) 的 primes 排为 \(p_1<\cdots<p_J\)。因为 \(p_j\equiv1\pmod t\)，所以 \(p_j\ge jt+1\)；又因 \(\prod_jp_j\mid b^t-1\)，所以
+\(J\log(t+1)\le t\log b\)。因此
+
+\[
+ \sum_{\operatorname{ord}_p b=t}\frac1p
+ \le\frac{1+\log(\max(1,J))}{t}
+ \ll_b\frac{\log(2t)}t.
+ \tag{E}
+\]
+
+\(t=1\) 只涉及 \(b-1\) 的有限 prime factors，可另吸收。
+~~~~
+
+底数 5，截断在 ⌊x^(1/4)⌋。小阶的素数乘积整除 ∏(5^t−1)，个数≤3√x。大阶贡献至少 log x/4。分别给出 96 和 12672 的计数常数。
+
+实例见 `AC.Small.cut17`。
+
+## F8 · `AC.Tail.small_charge`
+
+[`A303656lean/OrderMoment.lean` L46](A303656lean/OrderMoment.lean#L46)
+
+```lean
+theorem small_charge {x y : ℝ} (hx : 1 < x) (hy : 2 ≤ y) (s : Finset ℕ)
+    (hs : ∀ p ∈ s, p ∈ psPrimes x y ∧ axis p 5 ≤ orderCut x) :
+    (s.card:ℝ) * (log x)^2 ≤ 96*x*log y
+```
+
+```text
+@AC.Tail.small_charge : ∀ {x y : ℝ},
+  1 < x →
+    2 ≤ y →
+      ∀ (s : Finset ℕ),
+        (∀ p ∈ s, p ∈ AC.Tail.psPrimes x y ∧ AC.Local.axis p 5 ≤ AC.Tail.orderCut x) →
+          ↑s.card * Real.log x ^ 2 ≤ 96 * x * Real.log y
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L88–100](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L88-L100)
+
+~~~~text
+### 3.1 Exact-order harmonic estimate
+
+固定 \(t\ge2\)，把 order 恰为 \(t\) 的 primes 排为 \(p_1<\cdots<p_J\)。因为 \(p_j\equiv1\pmod t\)，所以 \(p_j\ge jt+1\)；又因 \(\prod_jp_j\mid b^t-1\)，所以
+\(J\log(t+1)\le t\log b\)。因此
+
+\[
+ \sum_{\operatorname{ord}_p b=t}\frac1p
+ \le\frac{1+\log(\max(1,J))}{t}
+ \ll_b\frac{\log(2t)}t.
+ \tag{E}
+\]
+
+\(t=1\) 只涉及 \(b-1\) 的有限 prime factors，可另吸收。
+~~~~
+
+底数 5，截断在 ⌊x^(1/4)⌋。小阶的素数乘积整除 ∏(5^t−1)，个数≤3√x。大阶贡献至少 log x/4。分别给出 96 和 12672 的计数常数。
+
+实例见 `AC.Small.cut17`。
+
+## F8 · `AC.Tail.large_charge`
+
+[`A303656lean/OrderMoment.lean` L61](A303656lean/OrderMoment.lean#L61)
+
+```lean
+theorem large_charge {x y : ℝ} (hx : 1 < x) (hy : 2 ≤ y) (hm : y ≤ √x) (s : Finset ℕ)
+    (hs : ∀ p ∈ s, p ∈ psPrimes x y ∧ orderCut x < axis p 5) :
+    (s.card:ℝ) * (log x)^2 ≤ 12672*x*log y
+```
+
+```text
+@AC.Tail.large_charge : ∀ {x y : ℝ},
+  1 < x →
+    2 ≤ y →
+      y ≤ √x →
+        ∀ (s : Finset ℕ),
+          (∀ p ∈ s, p ∈ AC.Tail.psPrimes x y ∧ AC.Tail.orderCut x < AC.Local.axis p 5) →
+            ↑s.card * Real.log x ^ 2 ≤ 12672 * x * Real.log y
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L88–100](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L88-L100)
+
+~~~~text
+### 3.1 Exact-order harmonic estimate
+
+固定 \(t\ge2\)，把 order 恰为 \(t\) 的 primes 排为 \(p_1<\cdots<p_J\)。因为 \(p_j\equiv1\pmod t\)，所以 \(p_j\ge jt+1\)；又因 \(\prod_jp_j\mid b^t-1\)，所以
+\(J\log(t+1)\le t\log b\)。因此
+
+\[
+ \sum_{\operatorname{ord}_p b=t}\frac1p
+ \le\frac{1+\log(\max(1,J))}{t}
+ \ll_b\frac{\log(2t)}t.
+ \tag{E}
+\]
+
+\(t=1\) 只涉及 \(b-1\) 的有限 prime factors，可另吸收。
+~~~~
+
+底数 5，截断在 ⌊x^(1/4)⌋。小阶的素数乘积整除 ∏(5^t−1)，个数≤3√x。大阶贡献至少 log x/4。分别给出 96 和 12672 的计数常数。
+
+实例见 `AC.Small.cut17`。
+
+## F8 · `AC.Tail.weak_count`
+
+[`A303656lean/OrderMoment.lean` L86](A303656lean/OrderMoment.lean#L86)
+
+```lean
+theorem weak_count {x y : ℝ} (hy : 2 ≤ y) (hxy : y ≤ x) :
+    ((psPrimes x y).card:ℝ) ≤ 12800 * x * log y / (log x)^2
+```
+
+```text
+@AC.Tail.weak_count : ∀ {x y : ℝ},
+  2 ≤ y → y ≤ x → ↑(AC.Tail.psPrimes x y).card ≤ 12800 * x * Real.log y / Real.log x ^ 2
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L29)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+对 2≤y≤x 的全部实参数无条件证明 L₅(x,y)≤12800 x log y/(log x)²。y≤√x 时使用上述两段并以 ⌊y⌋ 计素数，y>√x 时直接用 Chebyshev 上界。只声称所需的弱界，未得到完整 Dickman 因子。
+
+实例见 `AC.Small.ps17`、`AC.Small.log17`、`AC.Small.cut17`。
+
 ### G1 · 一致常数的构造
 
 见 (PS) 修正稿第 78–163 行及上面逐项摘录。令 L=log y。在 L≥exp(10)、y≥x₀ 时，合法范围给出 768A，远端分别给出 3 和 3648 exp(28)。对任何其余 y=n+5，先支付截止到 anchor x₀+5 的全整数倒数和，再把光滑条件放宽到 max n (anchor x₀)+5。由此见 B 不依赖 n 或所选有限素数集。B 的表达式依赖 PS02 的未知常数，不给出其数值证书。
@@ -26896,4 +27274,23 @@ def levels (p z : ℕ) := (units p z).filter Squarefree
 
 ```lean
 def depth (x : ℝ) := ⌊x^(1/16:ℝ)⌋₊
+```
+
+### G5 · 用有限对数和得到弱计数界
+
+沿用修正稿第 29 行的两部分。令 d(p)=ordₚ5。除 p=5 外，d(p)∣p−1。在 y≤√x 的分支，对每个 ℓ≤y 截断至 height x ℓ，余项由 3 倍已计次数覆盖。log_moment 的系数 3168=3·264·2·2。log d(p)>log x/4 的部分给出 12672，小阶部分由 log²x≤16√x 和 log y≥1/2 得到 96。两项合并取 12800。y>√x 时用 π(x)≤8x/log x 即够。该界只代替引理 8 使用的弱推论。正式的 (PS) 记号和下端不变。
+
+`A303656lean/PowerLevels.lean` [L16](A303656lean/PowerLevels.lean#L16)、[L18](A303656lean/PowerLevels.lean#L18)
+
+```lean
+def height (x : ℝ) (l : ℕ) := Nat.log l ⌊√x⌋₊
+
+def occurrences (x : ℝ) (l p : ℕ) :=
+  ∑ j ∈ range (height x l), bit (l^(j+1) ∣ p-1)
+```
+
+`A303656lean/OrderMoment.lean` [L16](A303656lean/OrderMoment.lean#L16)
+
+```lean
+def orderCut (x : ℝ) := ⌊x^(1/4:ℝ)⌋₊
 ```

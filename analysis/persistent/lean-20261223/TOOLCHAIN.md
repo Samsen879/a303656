@@ -86,3 +86,5 @@ G3d 直接导入锁定版本的 `Mathlib.NumberTheory.ZetaValues`，用 `hasSum_
 G4 的完整目标 `lake --wfail build` 为 18959 jobs。可在 `import A303656lean.DensityZero` 后直接运行 `#print axioms AC.Limit.density_zero`、`#print axioms AC.Limit.density_zero_of_NoCover` 和 `#print axioms AC.Limit.density_zero_of_LP`。这三个输出都为 `[propext, Classical.choice, Quot.sound]`。命题参数保留在定理签名中。
 
 G5a、G5b 的有界参数与筛法均无额外依赖。默认目标 18975 jobs。模 4 的六个素数和实际筛选的五个下标由 [SieveExample](A303656lean/SieveExample.lean) 在内核中检查。使用的是锁定的 Mathlib 的 Möbius 反演、有限和、因子分解等引理。
+
+G5c 用 `python3 -I -B code/sieve_sample.py --check` 核对 [筛权、等差数列与弱计数界](code/sieve-output.md)。Python 标准库，p≤10⁶。默认目标 18981 jobs。Lean 的具体小例子 [OrderExample.lean](A303656lean/OrderExample.lean) 在 x=17 时枚举完整集合，涵盖两段和高次幂截断。
