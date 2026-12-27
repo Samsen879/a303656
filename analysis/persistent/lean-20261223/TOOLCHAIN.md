@@ -1,5 +1,9 @@
 # Lean 4 + Mathlib
 
+本轮从 `2b1cd817f893f9400ad3fd704d34d83537c1ccf3` 开始，沿用上轮锁文件。复现本轮结果请用 [REPORT.md 的命令](REPORT.md#复现命令)。本文先保留旧环境记录，第二轮的 G0 和 G5 结果列在后面。
+
+## 第一轮 · 版本与原始重建记录
+
 |项目|版本|
 |---|---|
 |仓库基准|746e4ff051208df29c8ecaf2069cc1875ced14c8|
@@ -25,7 +29,7 @@ lake build
 
 若官方缓存不可用，先确保 `lake-manifest.json` 锁定的依赖源码已就位，再在当前目录执行 `python3 -B code/build_mathlib.py`。该脚本按依赖分批调用 Lake，单批上限 320 个目标，2 小时或 7 GiB PSS 终止，最后仍由 Lake 构建整库。已生成的中间文件可复用。本机测得 31 批，最长单批 948 秒，按 4 秒间隔采样的单批最高 PSS 为 3097 MiB。
 
-## 复核
+### 第一轮复核
 
 审计要求 Python 3.10 或更新版本及 Poppler 的 `pdftotext`。本次逐页摘录使用 Poppler 25.03.0。不同版本的 PDF 文本布局可能改变分页内行号。下列命令从当前项目目录运行。`code/audit.py` 默认模式及 `--check` 都重新执行全部 Lean 公理检查。开发阶段的 `--incremental` 仅复用未变的本地结果。
 
@@ -40,7 +44,7 @@ python3 -I -B code/check_sources.py --core
 
 加上 `--core` 会另启 Lean，只导入覆盖 F1–F7 的 14 个项目入口，逐个检查这七项的主定理和实例。脚本要求环境中没有 F8 主定理，也没有 `AC.Limit.A2`、`AC.Limit.V`、`AC.Tail.PrimeTail`、`AC.Limit.First` 和 `AC.Limit.Second`。
 
-## 证明体重放
+### 第一轮证明体重放
 
 本机使用 Python 3.12.14 和 Linux。执行 `python3 -I -B code/replay.py`，调用本版本 Lean 发行包自带的 `leanexport` 和 `leanchecker-paranoid --from-export`。这与上面的公理清单互补，重放使用 Lean 默认内核。
 
@@ -90,3 +94,21 @@ G5a、G5b 的有界参数与筛法均无额外依赖。默认目标 18975 jobs�
 G5c 用 `python3 -I -B code/sieve_sample.py --check` 核对 [筛权、等差数列与弱计数界](code/sieve-output.md)。Python 标准库，p≤10⁶。默认目标 18981 jobs。Lean 的具体小例子 [OrderExample.lean](A303656lean/OrderExample.lean) 在 x=17 时枚举完整集合，涵盖两段和高次幂截断。
 
 G5d 的 [MathlibSmoke](MathlibSmoke.lean) 在原检查后增加 13 个类型约束，包含三个完整终定理的签名。运行 `lake --wfail build` 时，Lean 必须在同时导入完整 Mathlib 和项目根的环境中接受这些类型。F1–F7 的独立导入检查另排除六个新增的解析命题定义，原入口、原检查和全部 407 项旧审计记录保留。
+
+## 第二轮 · 最终复核
+
+### 从已提交源码独立重建
+
+以 `098a842ec8c223c6f9b6f6da43df09bbdfc608f6` 为程序版本。在本目录的 `.lake/` 下新建空项目，逐文件比较 Git 对象。只复制 250 个库模块、两个入口与三份配置文件。先确认清单中 9 个依赖的 HEAD 与锁值一致，已跟踪源码无改动。只复用已构建的 `.lake/packages`，不复制项目构建目录。清除 `LEAN_PATH`，核对新项目搜索路径不含原项目的 `.lake/build`，随后运行
+
+```sh
+LEAN_NUM_THREADS=2 lake --no-cache --fail-fast --wfail build
+```
+
+输出 `Build completed successfully (18989 jobs).` 用时 144.7 秒，进程组每 3 秒采样一次的 PSS 峰值 1935 MiB。新项目中 252 个 Lean 源文件均有对应模块产物。按相对路径和 SHA-256 逐个比对两次构建，全部 252 份 `.olean`、252 份 `.olean.private`、252 份 `.olean.server` 和 252 份 `.ilean` 各自字节相同。原工作树的 `lake --no-cache --rehash --no-build --wfail build` 返回 `All targets up-to-date (18989 jobs).`
+
+原有 407 项 `code/theorems.json` 的解析结果与基线相同，新增 143 项全部是 F8。第一轮的 188 个库模块未改动。两个入口只追加导入和带类型的检查。第一轮报告副本与基准 `REPORT.md` 的 Git 对象都是 `45a23108a239192c53ba2c81865bb7348fdee2cc`。
+
+### 直接核对终定理的数学陈述
+
+`lake env lean code/FinalCheck.lean` 在单独导入 [AlmostAll](A303656lean/AlmostAll.lean) 后运行 10 次 `#check (show ... from ...)`。包括乘法阶计数、引理 8、展开的 A2 和 POS ↔ LP、两个矩、V、NoCover 版本、统一相关误差版本与含全部三个前提的终定理。最后一次检查直接展开四段估计的区间、主项、余项、旧段及新段的阈值、例外整数的谓词、前缀和分母。这里对整个例外谓词使用与 `countOn` 相同的 `Classical.propDecidable`，使筛选项按定义相等。该文件只检查类型，没有增加定理或输入。10 项均通过。
