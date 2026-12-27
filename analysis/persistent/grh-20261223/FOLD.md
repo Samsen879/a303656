@@ -61,3 +61,15 @@ $$
 bash code/low.sh 256 257 0 16
 grep -E '^(gram|orient),' code/receipts/ram256_257_20_997.csv | head -n 30 | cmp - <(tail -n+2 .work/low256_257_0_16.csv)
 ~~~
+
+### 2.3 逐批核验
+
+每批重放 bash code/fold.sh 后运行下面的命令，示例给出首批。代码同时读回独立计数、每个短块的 75 个小端整数与已提交的散列。在有独立计数端点时才会对单批另核 $\pi(x;4,3)$，整窗必须有独立端点。
+
+~~~sh
+python3 -I -B -S code/fold.py check .work/fold256_272.csv
+cmp .work/fold256_272.csv code/receipts/fold256_272.csv
+cmp .work/fold256_272.sha256 code/receipts/fold256_272.sha256
+~~~
+
+首批 [256,272) 的 634808175 颗中，52688031 颗在前 16 片，保留字节 87255234。全批用时 2809.19 秒，CPU 1522.65 秒、峰值 2225052 KiB。每个短块的 SHA-256 列在 [收据](code/receipts/fold256_272.sha256)，不提交大文件。
