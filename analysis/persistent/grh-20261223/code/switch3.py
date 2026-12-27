@@ -39,7 +39,7 @@ def make():
     print('slices count all zero no3, full minus no3 squared price x1e15 floor',len(bare),tot,lbl,int(10**15*diff))
     assert len(bare)==18
     return inp,base,alt,orig,fixed,price,bare
-def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None):
+def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0):
     inp,base,alt,orig,fixed,price,bare=ctx
     U,sm,span,x=base
     w=combinedparam if tag.startswith(('combined','clone','rect')) else slopeparam
@@ -56,19 +56,24 @@ def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None):
     F0=sq(sm[c])+p0
     pp=[0,0]+[P(s,s+1) for s in range(2,30)]
     U0=[0,0,p1]+[U[s] for s in range(3,31)]
+    mode=0
     def pay(h,l,O,row):
-        # h applies to zero-zero pairs at high q, l to all pairs reading 3.
+        # In the lifted row, l replaces h on signed entries. The unsigned ones always cost full price.
         assert 0<h<=l<=1 and (c==2 or h==1)
         B=O*l+Or*(1-l)
-        def z(i=6,k=12):return sq(sum(t*(h if d<11 else 1) for d,t in enumerate(row) if i<=d<k))
+        def factor(d):
+            if d>=11 or (mode and d>=mode):return F(1)
+            return l if mode else h
+        def z(i=6,k=12):return sq(sum(t*factor(d) for d,t in enumerate(row) if i<=d<k))
         def pre(s):
             if c!=2 or l==1 or s not in bare:return pp[s]
             return sq(l*pp[s]**2+(1-l)*bare[s]**2)
-        v=[0,F0]+[pre(s)+U0[s] for s in range(2,30)]+[P(30,35)+U[30]+z()]
+        tail=F(0) if mode==6 else U[30]
+        v=[0,F0]+[pre(s)+U0[s] for s in range(2,30)]+[P(30,35)+tail+z()]
         main=sum(y*t*t for y,t in zip(m,v))
         p=[sq(sum((m[i]*v[i])**2 for i in g)) for g in support0[:3]]
         for g,(i,k) in zip(support0[3:],[(6,7),(7,8),(8,12)]):
-            p.append(P(g[0],g[-1]+1)+U[30]+z(i,k))
+            p.append(P(g[0],g[-1]+1)+tail+z(i,k))
         extra=sum(t*(t*y+2*f) for t,y,f in zip(groupfee,M,p))
         high=max(M[2:])*b*b+2*b*sq(sum((t*y+f)**2 for t,y,f in zip(groupfee[2:],M[2:],p[2:])))
         return h*W,main,extra,high,B
@@ -80,6 +85,12 @@ def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None):
             assert 0<=override[i]<=U0[i]
             U0[i]=override[i]
     row=alt[c][j]
+    if lift:
+        from closecheck import exact
+        assert 6<=lift<=11
+        mode=lift
+        row=alt[c][38][:mode]+exact(4)[38][mode:] if mode<11 else alt[c][38]
+        if c==0:assert mode==6
     def val0(r):
         T=F(r,10**4)
         hs=bound(inp,T)[1:] if c==2 else (F(1),)*3

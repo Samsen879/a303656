@@ -12,6 +12,7 @@ from spread import fk
 def mask(a,c,R):
     p=2*a+1
     if gcd(p,R)>1:return 0
+    if c==4:return 1
     return (int(p%3==1)*(c//2)+int(p%5 in (2,3))*(c%2))%2
 def direct(program,r,u,c):
     # Exact local Euler factors via the eventual residue period, no fixed point.

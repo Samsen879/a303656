@@ -48,7 +48,7 @@ struct Table{
         W[1]=unit;
         for(int a=0;a<R;a++){
             int t=2*a+1,s=2*(t%3==1)+(t%5==2||t%5==3);
-            if(gcd(t,R)==1&&__builtin_parity(unsigned(s&parity)))T[a]=unit;
+            if(gcd(t,R)==1&&(parity==4||__builtin_parity(unsigned(s&parity))))T[a]=unit;
         }
     }
     U* at(V& x,int i){return &x[R*i];}
@@ -211,7 +211,7 @@ int main(int argc,char** argv){
     check(argc==5||argc==6);
     int r=stoi(argv[1]),p=stoi(argv[2]),u=stoi(argv[3]),c=stoi(argv[4]);bool test=argc==6;
     check(15<=r&&r<=15015&&15015%r==0&&r%15==0&&31<=p&&p<=4000);
-    check(0<u&&u<=16&&c>=1&&c<=3);
+    check(0<u&&u<=16&&c>=1&&c<=4);
     Table t(r,p,u,c,test);
     Upper paid{};t.init(paid);
     cerr<<"sieve "<<r<<" parity "<<c<<" small cpu "<<clock()/1e6<<endl;
