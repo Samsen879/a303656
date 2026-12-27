@@ -1,0 +1,139 @@
+=== A303656 WAVE 4 · COMMON RULES (read before anything else) ===
+Round 01 · slot S5 · target DESCENT · sub-task B0
+
+You are one of several parallel research sessions on the core open problem of the A303656 project. The attached file 01_PROBLEM_DOSSIER.md is your shared context. Read it fully before you start. Its sections 2-3 define the problem (N) and list what is already known.
+
+1. STATUS. A303656 is UNRESOLVED. Everything in the dossier is AI-derived and AI-refereed with exact programs; no human has reviewed it. Do not describe any result as established beyond its recorded status.
+
+2. ONE TARGET. Work only on the registered target and sub-task named above and in the TASK block. A result that does not advance a registered target is recorded as DRIFT and discarded. If you believe the target is mis-stated, say so in a separate section and still work on it as stated.
+
+3. TAGS. Every claim carries exactly one tag:
+   PROVED · CONDITIONAL (list every hypothesis verbatim) · FINITE COMPUTATION (say exactly what was enumerated and give code) · NEGATIVE STRUCTURAL (a theorem showing a method or construction cannot work) · HEURISTIC · UNRESOLVED.
+   Never upgrade a tag. "Should follow", "standard", "clearly" without proof means UNRESOLVED.
+
+4. RIGOR. Give complete proofs with every inequality checkable and every constant explicit. When you cite a theorem, quote its exact hypotheses and ranges, with the source and theorem number. If you cannot check a citation at the source, mark it UNVERIFIED and do not rely on it for a PROVED claim.
+
+5. KNOWN TRAPS (dossier section 3):
+   - a zero target gives a full line (P-z0);
+   - bounds for one M x M block do not transfer to higher digits, projections or lift sections (P-proj);
+   - Proposition H rules out fixed-measure certificates, not adaptive ones;
+   - the single-class converse is not an iff;
+   - targets z_p are fixed across all rows and lower fibres, and the avoider must be common to all primes.
+
+6. CLOSED ROUTES (dossier section 6). Do not re-enter them:
+   - ppm improvements;
+   - measure-budget threshold raising;
+   - pointwise averaging attacks;
+   - joint-Wieferich searches;
+   - the old GAP24/D13/H91/PELL_JR/CLASS8_Q4/RANK7 lines;
+   - re-deriving known lemmas without new content.
+
+7. FROZEN RESULTS. If you find an error in V, A2, P1, L3, L4, SC, Theorem A, R(146) or Proposition H, stop and report it first, with the smallest counterexample or failing inequality you can give.
+
+8. COMPUTATION. You may write and run code. Include it. Every finite claim needs a verifier that someone else can run with the Python standard library (or a clearly named package). The reference definitions are in tools/fibrekit.py of the wave-4 package; your definitions must agree with them.
+
+9. HONESTY ABOUT PROGRESS. A clear negative result, such as "this inequality is false: here is the configuration", is a valuable output. Do not pad. Do not claim a step you did not do.
+
+10. LANGUAGE AND OUTPUT. Write in Chinese, with technical terms in English. Organize the report in numbered sections. End with the RESULT CARD below, exactly in this format, with every field filled.
+
+=== RESULT CARD ===
+Claim ID: W4-R01-S5
+Lane / sub-task / target: B / B0 / DESCENT
+Headline (one sentence):
+Claim type: PROVED | CONDITIONAL | FINITE COMPUTATION | NEGATIVE STRUCTURAL | HEURISTIC | UNRESOLVED | MEMO
+Polarity: POSITIVE (toward (N)) | NEGATIVE (toward a covering, or against a method) | NEUTRAL
+Exact statement(s):
+Hypotheses / conditions (verbatim):
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references):
+Proof location (section numbers of this report):
+Most fragile step:
+Numerical checks done (what, code location, result):
+What this does NOT show:
+Inputs still missing for the target:
+Suggested target status: OPEN | PARTIAL | DONE | KILL-RECOMMENDED
+Proposed next sub-task (at most 3 lines):
+=== END CARD ===
+
+=== WAVE 4 · LANE B · INTEGRALITY DESCENT ===
+Target: DESCENT · Sub-task: B0
+
+Goal of the lane. Decide whether the Theorem F / N2a descent can close (N). Extract lemmas that lane A (distortion) can reuse.
+
+Inputs you must use (dossier section 3):
+ - Theorem F (exact tiling forces parallel lines of one type);
+ - L3, both versions;
+ - the section 5.3 count L >= M - s - floor(2s/(M-1));
+ - SC ((M+1)/2);
+ - L4;
+ - pitfalls P-z0 and P-proj;
+ - the N2a candidate (card.zh.md, report.zh.md, n2a_replay.py at commit eb24e40).
+
+In N2a's notation: K = {u : pi^{-1}(u) subset D}, and ACP <=> S_L subset K. The gap is to show S_L \ K nonempty for t = M with an arbitrary lower family (all V or all H, m | A0, all d_p = 1); the case t > M is open.
+
+Browsing: off.
+
+Sub-task menu:
+ B0  Referee N2a with the rules of REFEREE.txt. Then extract every lemma that is correct and usable outside t = M, and rewrite each as a standalone statement with hypotheses. Say whether B1 looks within reach, and why.
+ B1  Prove S_L \ K nonempty for t = M with an arbitrary lower family; or find a lower family where it fails, and say what that means for the descent.
+ B2  Give a route for t > M, or prove a NEGATIVE STRUCTURAL theorem: an explicit infinite family with t > M where every local count (L3, section 5.3, SC) is satisfied but no descent step applies.
+
+Expected deliverable. Exact statements, full proofs, and Python-standard-library replays for any finite panel. A general statement is required for acceptance; new finite panels alone do not count.
+
+== FRONTIER NOTE ==
+# Frontier · Lane B (integrality descent) · state at seed (2026-12-07)
+
+## 1. Accepted
+
+No wave 4 claims yet.
+
+Inherited: Theorem F; L3, both versions; the §5.3 count; SC; Corollary F'
+(if the lower good set has `μ(U) > 1/3`, then `t = M ≥ 13` actives cannot
+cover).
+
+## 2. Under review
+
+N2a candidate (commit `eb24e40`), unrefereed. Claims:
+
+- for `t = M` with a lower survivor, the top primes are all of type V or all
+  of type H;
+- each real row has at most one fillable class mod `m`, with `m ≥ 3`;
+- conditional finite panels (nine and ten primes; 18 primes).
+
+## 3. Failed or rejected approaches (do not repeat)
+
+- Moving `M × M` block bounds to projections or lift sections (P-proj; the
+  `p = 19` control).
+- Dropping nonempty zero-target lines from counts (P-z0).
+- Inferring the extinction of a whole class from one matched pair or one
+  matched cell (R2 control with `p = 7, 43`: `t = 15` fails, `t = 267`
+  survives).
+
+## 4. Open sub-questions
+
+1. B1: `S_L ∖ K ≠ ∅` for `t = M`, with all V/H, `m ∣ A₀` and all `d_p = 1`,
+   for an arbitrary lower family.
+2. B2: `t > M`. The local count `L ≥ M − s − ⌊2s/(M − 1)⌋` does not force
+   parallel lines. Either find a route, or prove a negative structural
+   theorem.
+
+## 5. Next suggested sub-task
+
+B0 (referee N2a and extract reusable lemmas), as the queued slot of R1.
+
+== TASK ==
+Referee the N2a candidate (card, report and replay) with the rules of
+`REFEREE.txt`, giving a verdict for each claim. Then extract every lemma that
+is correct and usable outside the `t = M` setting (CRT escape, the
+classification of exact tilings, the bound on fillable classes per row).
+Rewrite each as a standalone statement with hypotheses, in a form a
+distortion argument could cite. Say whether B1 (`S_L ∖ K ≠ ∅` for a general
+lower family) looks within reach, and why.
+
+== ATTACHMENTS ==
+- analysis/wave4/_seed/01_PROBLEM_DOSSIER.md
+- analysis/wave4/frontier/B.md
+- analysis/wave4/tools/fibrekit.py
+- analysis/wave3/N2a/card.zh.md
+- analysis/wave3/N2a/report.zh.md
+- analysis/wave3/N2a/n2a_replay.py
+- analysis/wave4/_seed/prompts/REFEREE.txt

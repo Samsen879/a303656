@@ -1,0 +1,19 @@
+# CORE-X130: Pointwise two-square correlation on an X119 rectangle
+
+On the fixed legal rectangle with c in {4,6} and d in {0,18}, every finite inert-prime screen admits infinitely many represented targets with exactly the two diagonal residuals sums of two squares. There are also infinitely many with exactly the two residuals in row c=4 sums of two squares. In both families no pair of residuals shares an inert prime other than 3, whose valuation is two. The result falsifies a local positive axis-correlation lower bound on this rectangle, not on growing menus. A303656 remains unresolved.
+
+## Exact construction
+
+Use column-major order for the shifts S = (82, 730, 3814697265706, 3814697266354). For the diagonal choose (x,y,e) = (167669949,167658573,3), and for the row choose (317891438805,317891438799,2). In both cases put A = S[0]+x² = S[e]+y² and n = A+t². The pairs come from x = (S[e]-S[0])/(4h)+h and y = (S[e]-S[0])/(4h)-h, with h = 5688 or 3 respectively. A is 91 modulo 108 and exceeds twice the largest shift. Take t = 0 modulo 18. All residuals R[j] = n-S[j] then lie in [n/2,n), are 9 modulo 108, and have exact 3-adic valuation two. The two designated residuals have coordinates (x,t) and (y,t).
+
+For the two other cells, K[j] = A-S[j] is positive, odd and nonsquare. The integer square roots in undesignated index order are (167669948,167658573) and (317891438804,317891438798). The odd squarefree part of K[j] therefore exceeds one. Fix the residue 3 modulo 4 and use quadratic reciprocity to choose unit residue classes at the prime divisors of that squarefree part so that the Legendre symbol (K[j]/p) equals -1. Dirichlet's theorem supplies distinct inert primes p in those classes larger than both the finite screen and every shift difference. Since (-K[j]/p) = 1, the congruence t²+K[j] = 0 modulo p has a nonzero root. Exactly one lift of that root modulo p² makes the residual zero modulo p². Any other lift gives exact valuation one at the matched cell. The witness cannot divide any other residual because it exceeds all differences.
+
+For every inert p from 7 to the prescribed cutoff, avoid every root of t²+A-S[j]. At most eight residues are forbidden when p is at least 11; t=0 is allowed at 7 for both patterns. For any remaining inert p dividing a nonzero shift difference, only repeated residues of S[j] modulo p can cause collisions. There are at most two repeated residues, giving at most four forbidden t residues and an allowed choice for p at least 7. Together with the congruence at 18 and the two prescribed witness digits, the Chinese remainder theorem gives infinitely many t. The resulting targets form quadratic families, not progressions of n.
+
+## Pointwise correlation consequence
+
+For either axis orient the two edges consistently. Let W(R) be the signed ordered two-square count divided by four, and H_B(R) indicate that all inert prime valuations up to B are even. An inequality saying that the mean of W(R_u)W(R_v) across the edges is at least a strictly positive multiplier times the product of the two H_B marginal means would force a norm pair when both sieve marginals are positive. In the diagonal pattern both sieve marginals equal one, both true W marginals are positive, and the product mean is zero. In the row pattern, using the Boolean true norm indicator, horizontal covariance is strictly positive. The sieve mask is identical, so it cannot determine the sign of the covariance. Neither example speaks to averaged correlation or to inequalities on growing menus.
+
+## Exact replay
+
+Run python check.py (Python 3.8 or later). It constructs the CRT parameters for cutoff 1000, verifies every cell and inert collision prime, and checks the axis covariance signs. The exact valuation-one witness digits (cell index, prime, t mod p²) are (1,1019,109) and (2,1031,122) for the diagonal, and (1,1019,181) and (3,1087,87) for the row.

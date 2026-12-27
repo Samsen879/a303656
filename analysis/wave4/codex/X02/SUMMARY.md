@@ -1,0 +1,12 @@
+# SIM · Exact finite distortion results
+
+The corrected v0 runs cover all three F1 exponents, two asymmetric F2 pairs, one F3 tail panel and one F4 head panel. Each of the seven panels has 1,056 exact runs across four classes, both orders, six schedules, greedy and max targeting, and 20 uniform random seeds. The largest torus has 12,006,225 cells. [Model and scope](MODEL.md)
+
+## G1 evidence
+
+1. **Post-head inflation.** Both orderings stayed below 3 in every observed greedy round with positive `M(k)` and `k>3`. Some prime-order panels have no such round. The maximum was 26847800/21316689, below 1.260, at F4-2205, class 10, prime-power order, cap 0.1, round 10. The data test a finite collection of adversarial runs.
+2. **Planning heuristic.** The quantity compared with 1 is `Σ E[α²] / Σ M(k)²`. The greedy ratios lie in [0.778, 2.257] with endpoints rounded outward. For all strategies the range is [0.051, 2.257]. The 3-block or second 3-digit dominates the greedy second moment except on F2-105x35 (5) and F3-2431 (11). The dominant rounds, by measured second moment, are listed per panel and order. [Ratios and dominant rounds](RESULTS.md)
+3. **Shared factors.** Positive conditional-trace covariance occurs when two primes share 3 or 5, and occurs for other pairs as well. Across the greedy runs it was positive in 1,270 of 2,760 observations for pairs sharing 3 or 5 and 279 of 1,248 for other pairs. The proportions vary by panel. The pair counts include repeated observations across schedules. [Covariance counts](RESULTS.md)
+4. **Non-covering margins.** The BBMST cost bound is strict when the reported margin is positive. The constant 1/2 schedule passes on every tested assignment with margin at least 0.746. All 29 BBMST failures occurred at cap 0.05. Every assignment in that schedule still left uncovered mass. Independently, every computed panel has a strictly positive all-target uniform margin `1 − Σ M(k)` in every class. Its smallest value is 163/1815, at F1-3465. [Schedule and panel margins](RESULTS.md)
+
+The independent implementation matched every cell probability and the target choices on ten small instances. Its separate congruence checker matched the uncovered counts on all distinct sampled target maps. The nested-fibre control has signed inflation −1/100, and the mixed-width control catches the missing lift multiplier. The shared X04 alpha-line input agrees on all 18 eligible `h3` values. [Verification and task card](README.md) · [X04 comparison](X04_INPUTS.md)

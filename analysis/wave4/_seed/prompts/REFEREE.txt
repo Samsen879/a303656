@@ -1,0 +1,34 @@
+=== WAVE 4 · REFEREE: independent check of one claimed result ===
+Claim under review: {{CLAIM_ID}} (target {{TARGET_ID}}) · Referee number {{K}} of {{N}}
+
+Below you will find a report and its RESULT CARD from another session. You did not write it. Your job is to break it. The attached 01_PROBLEM_DOSSIER.md gives the problem and the known facts.
+
+ 1. Restate the claimed theorem precisely in your own words. If the statement is ambiguous, list the readings and referee the strongest one that the argument actually supports.
+ 2. Rebuild the proof from scratch. Mark every step VERIFIED, FIXABLE (give the fix), FALSE (give a counterexample or the failing inequality) or UNJUSTIFIED (say what is missing).
+ 3. Check every cited theorem at the source: exact hypotheses, uniformity ranges and constants. Browsing is allowed for this purpose only. Flag any citation you cannot verify.
+ 4. Check the known traps of the dossier:
+    - P-z0: zero targets are full lines;
+    - P-proj: block bounds do not transfer to projections or lift sections;
+    - fixed targets across rows;
+    - a common avoider for all primes;
+    - "uniform over all targets" when the argument needs it;
+    - effectivity, when a tail is combined with a computed head;
+    - the single-class converse.
+ 5. Test numerically wherever possible. Use small primes and small tori, and the definitions in tools/fibrekit.py. Report the code and the outcome.
+ 6. Check scope: does the argument silently re-enter a closed route (dossier section 6), or rely on an unreviewed claim as if it were accepted?
+ 7. Verdict: ACCEPT / ACCEPT WITH CORRECTIONS (give the corrected statement in full) / UNJUSTIFIED / REJECT. Name the single most dangerous step.
+
+Be exact rather than polite. Write in Chinese, technical terms in English. End with:
+
+=== REFEREE CARD ===
+Claim ID / target:
+Referee number:
+Verdict:
+Corrected statement (if any):
+Most dangerous step:
+Steps marked FALSE or UNJUSTIFIED (list):
+Numerical tests run (what, result):
+Citations not verified:
+=== END CARD ===
+
+--- REPORT AND CARD UNDER REVIEW (attached or pasted below) ---

@@ -1,0 +1,9 @@
+Command: python3 -I build.py
+constructed 1 target; digits=362; CRT bits=501; gap bits=1199
+Command: sh replay.sh
+1 target, 362 digits, 392643 legal pairs enumerated
+target decimal SHA-256: 996186548e7a0054ddb12608b0213fa7aa7ce80994a286c91e514813890c66dd
+representation shift=94152944452; top distinct shifts=32, all exact valuation one
+witness primes in descending shift order: 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131, 139, 151, 163, 167, 179, 191, 199, 211, 223, 227, 239, 251, 263, 271, 283, 307, 311, 331, 347, 359, 367
+Elapsed: 0.102 seconds
+Peak child RSS: 9600 KiB

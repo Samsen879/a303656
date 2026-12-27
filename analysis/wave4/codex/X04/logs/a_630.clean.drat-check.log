@@ -1,0 +1,20 @@
+argv=["timeout", "-k", "5s", "600s", "drat-trim/drat-trim", "a_630.clean.cnf", "a_630.clean.cadical.drat"]
+
+c turning on binary mode checking
+
+c parsing input formula with 2142 variables and 339925 clauses
+
+c finished parsing, read 148471 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 986 of 339925 clauses in core
+
+c 333 of 3508 lemmas in core using 8429 resolution steps
+
+c 0 RAT lemmas in core; 29 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 0.547 seconds
+wall_ms=563 peak_kib=74496 exit=0

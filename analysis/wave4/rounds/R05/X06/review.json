@@ -1,0 +1,83 @@
+[
+  {
+    "check": "s1_margins",
+    "command": "python3 -I code/controls.py s1_margins",
+    "files": {
+      "code/controls.py": "70f3d2e5323f1ade55c295ffed86e6de39890090be106d68f3aa748c223b0dcb"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s2_scalar",
+    "command": "python3 -I code/controls.py s2_scalar",
+    "files": {
+      "code/controls.py": "70f3d2e5323f1ade55c295ffed86e6de39890090be106d68f3aa748c223b0dcb"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s2_native",
+    "command": "python3 -I code/controls.py s2_native",
+    "files": {
+      "code/controls.py": "70f3d2e5323f1ade55c295ffed86e6de39890090be106d68f3aa748c223b0dcb"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s2_cofactor",
+    "command": "python3 -I code/controls.py s2_cofactor",
+    "files": {
+      "code/controls.py": "70f3d2e5323f1ade55c295ffed86e6de39890090be106d68f3aa748c223b0dcb"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s3_pairing",
+    "command": "python3 -I code/controls.py s3_pairing",
+    "files": {
+      "code/controls.py": "70f3d2e5323f1ade55c295ffed86e6de39890090be106d68f3aa748c223b0dcb"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s3_head",
+    "command": "python3 -I code/controls.py s3_head",
+    "files": {
+      "code/controls.py": "70f3d2e5323f1ade55c295ffed86e6de39890090be106d68f3aa748c223b0dcb"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s5_premise",
+    "command": "python3 -I code/controls.py s5_premise",
+    "files": {
+      "code/controls.py": "70f3d2e5323f1ade55c295ffed86e6de39890090be106d68f3aa748c223b0dcb"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s5_phases",
+    "command": "python3 -I code/controls.py s5_phases",
+    "files": {
+      "code/controls.py": "70f3d2e5323f1ade55c295ffed86e6de39890090be106d68f3aa748c223b0dcb"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s2_cutoff",
+    "command": "python3 -I code/cutoff.py",
+    "files": {
+      "code/cutoff.py": "c0d40763af629fed658fc00f27e70d770ae1f6c9e9e01786430411d5d1f4c9ec"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  }
+]

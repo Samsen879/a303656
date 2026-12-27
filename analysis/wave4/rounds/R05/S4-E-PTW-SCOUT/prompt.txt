@@ -1,0 +1,107 @@
+=== A303656 WAVE 4 · COMMON RULES (read before anything else) ===
+Round {{ROUND}} · slot {{SLOT}} · target {{TARGET_ID}} · sub-task {{SUBTASK}}
+
+You are one of several parallel research sessions on the core open problem of the A303656 project. The attached file 01_PROBLEM_DOSSIER.md is your shared context. Read it fully before you start. Its sections 2-3 define the problem (N) and list what is already known.
+
+1. STATUS. A303656 is UNRESOLVED. Everything in the dossier is AI-derived and AI-refereed with exact programs; no human has reviewed it. Do not describe any result as established beyond its recorded status.
+
+2. ONE TARGET. Work only on the registered target and sub-task named above and in the TASK block. A result that does not advance a registered target is recorded as DRIFT and discarded. If you believe the target is mis-stated, say so in a separate section and still work on it as stated.
+
+3. TAGS. Every claim carries exactly one tag:
+   PROVED · CONDITIONAL (list every hypothesis verbatim) · FINITE COMPUTATION (say exactly what was enumerated and give code) · NEGATIVE STRUCTURAL (a theorem showing a method or construction cannot work) · HEURISTIC · UNRESOLVED.
+   Never upgrade a tag. "Should follow", "standard", "clearly" without proof means UNRESOLVED.
+
+4. RIGOR. Give complete proofs with every inequality checkable and every constant explicit. When you cite a theorem, quote its exact hypotheses and ranges, with the source and theorem number. If you cannot check a citation at the source, mark it UNVERIFIED and do not rely on it for a PROVED claim.
+
+5. KNOWN TRAPS (dossier section 3):
+   - a zero target gives a full line (P-z0);
+   - bounds for one M x M block do not transfer to higher digits, projections or lift sections (P-proj);
+   - Proposition H rules out fixed-measure certificates, not adaptive ones;
+   - the single-class converse is not an iff;
+   - targets z_p are fixed across all rows and lower fibres, and the avoider must be common to all primes.
+
+6. CLOSED ROUTES (dossier section 6). Do not re-enter them:
+   - ppm improvements;
+   - measure-budget threshold raising;
+   - pointwise averaging attacks;
+   - joint-Wieferich searches;
+   - the old GAP24/D13/H91/PELL_JR/CLASS8_Q4/RANK7 lines;
+   - re-deriving known lemmas without new content.
+
+7. FROZEN RESULTS. If you find an error in V, A2, P1, L3, L4, SC, Theorem A, R(146) or Proposition H, stop and report it first, with the smallest counterexample or failing inequality you can give.
+
+8. COMPUTATION. You may write and run code. Include it. Every finite claim needs a verifier that someone else can run with the Python standard library (or a clearly named package). The reference definitions are in tools/fibrekit.py of the wave-4 package; your definitions must agree with them.
+
+9. HONESTY ABOUT PROGRESS. A clear negative result, such as "this inequality is false: here is the configuration", is a valuable output. Do not pad. Do not claim a step you did not do.
+
+10. LANGUAGE AND OUTPUT. Write in Chinese, with technical terms in English. Organize the report in numbered sections. End with the RESULT CARD below, exactly in this format, with every field filled.
+
+=== RESULT CARD ===
+Claim ID: W4-R{{ROUND}}-{{SLOT}}
+Lane / sub-task / target: {{LANE}} / {{SUBTASK}} / {{TARGET_ID}}
+Headline (one sentence):
+Claim type: PROVED | CONDITIONAL | FINITE COMPUTATION | NEGATIVE STRUCTURAL | HEURISTIC | UNRESOLVED | MEMO
+Polarity: POSITIVE (toward (N)) | NEGATIVE (toward a covering, or against a method) | NEUTRAL
+Exact statement(s):
+Hypotheses / conditions (verbatim):
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references):
+Proof location (section numbers of this report):
+Most fragile step:
+Numerical checks done (what, code location, result):
+What this does NOT show:
+Inputs still missing for the target:
+Suggested target status: OPEN | PARTIAL | DONE | KILL-RECOMMENDED
+Proposed next sub-task (at most 3 lines):
+=== END CARD ===
+
+=== WAVE 4 · LANE E · EVERY-N SCOUTING (browsing on) ===
+Target: PTW-SCOUT · Sub-task: E1-E4
+
+Goal. Keep a small watch on the conjecture itself: every n > 1 is a^2 + b^2 + 3^c + 5^d. For a fixed n there are only Theta((log n)^2) residuals. Averaging tools (sieve, circle method, second moments, dispersion) do not reach a single n, and the routes N-001..N-010, PF-N-001..PF-N-004 and L5,3 are closed. Do not re-enter them.
+
+Questions:
+ E1. Is there any theorem of the form "every sufficiently large n lies in A + B", where A has (log n)^{O(1)} elements and B is a density-zero multiplicative set such as the sums of two squares? Give exact references, or say none is known.
+ E2. Is there any conditional every-n theorem for problems of A303656 type under a standard hypothesis (GRH, Elliott-Halberstam type, Hardy-Littlewood type)? What exactly would it need?
+ E3. Is there any algebraic identity or parametrization that yields representations for structured infinite families of n (for example via quadratic forms or norm equations), and could such families cover all large n?
+ E4. Since the last scouting memo, has any new pointwise mechanism appeared in the literature?
+
+"Nothing new" is an acceptable and useful answer. Give reasons and references.
+
+Output. A memo in Chinese (technical terms in English), then the RESULT CARD (claim type MEMO, or CONDITIONAL if you prove something).
+
+== FRONTIER NOTE ==
+# Frontier · Lane E (every-n scouting) · state at seed (2026-12-07)
+
+## 1. Accepted
+
+No wave 4 claims yet.
+
+## 2. Under review
+
+None.
+
+## 3. Closed routes (do not re-enter)
+
+N-001…N-010, PF-N-001…PF-N-004, and the L5,3 lemma: every pointwise attack
+built on sieve, circle-method, second-moment or dispersion averages. For a
+fixed `n` there are only `Θ((log n)²)` residuals.
+
+## 4. Open sub-questions
+
+- E1: theorems of the form "every large `n ∈ A + B`" with `|A| = (log n)^{O(1)}`
+  and `B` a density-zero multiplicative set.
+- E2: conditional every-n theorems under standard hypotheses.
+- E3: algebraic parametrizations covering structured infinite families of `n`.
+- E4: new pointwise mechanisms since the last memo.
+
+## 5. Next suggested sub-task
+
+First scouting memo around R5, in the flex slot.
+
+== TASK ==
+First scheduled pointwise scouting memo under PTW-SCOUT. Seek exact, source-verified new pointwise mechanisms or a conditional every-n theorem under standard assumptions; separate them from density-one and finite results, and show why any mechanism really handles a thin residual menu. Do not reopen the closed sieve/averaging routes or claim a Tier-S result, and make no repo changes. Nothing suitable is a valid answer.
+
+== ATTACHMENTS ==
+- 01_PROBLEM_DOSSIER.md (analysis/wave4/_seed/01_PROBLEM_DOSSIER.md)
+- E.md (analysis/wave4/frontier/E.md)
+- R01-LIT-report.md (analysis/wave4/rounds/R01/S3-L-LIT/report.md)

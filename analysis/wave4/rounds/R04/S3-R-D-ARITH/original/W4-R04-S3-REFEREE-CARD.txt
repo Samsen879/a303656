@@ -1,0 +1,10 @@
+=== REFEREE CARD ===
+Claim ID / target: W4-R03-S2 / D-ARITH
+Referee number: 1 of 2 (W4-R04-S3)
+Verdict: ACCEPT WITH CORRECTIONS
+Corrected statement (if any): 在 X=10^7、p>X 为惰性素数、h3=ord_p(9) 与 h5=ord_p(25) 均为 3 幂、H=max(h3,h5)=3^k>1、m=(p−1)/(2H) 下，只计互异 p。置 s_x=1+log x，t_x=1+log s_x，E_k=ceil(2000 s_k t_k²)，w(x)=1/(x s_x t_x²)。若每个 q|m 是形如 1+2·3^a 的生成素数(a≥0)，或 v_q(m)≥min(12k,E_k)，则 Σ1/H<4/9；其中 m=1 或单个生成素数的任意正次幂子和 <1/20。m>1、Q=P⁺(m)、a=m/Q 且 [2304(a/φ(a))²+160]Q/(1+log Q)²≤Hw(k)w(a)/100 的子和 <9/1000；H/min(h3,h5)≥243 s_k t_k² 的子和 <4/405。K=0,J=1 时，(*) 中 m=1 至 λ=741504677411、m⁸≤H 至 λ=12005313824 的整族子和各等于 3^(−16)1_{λ≥45991}+3^(−17)1_{λ≥132861}+3^(−30)1_{λ≥87538746639}。对原式 (2) 的奇整数计数，Y=(k/M)²、固定 M>0 时，(log Y)/(k log 3)·log(N_k/H)→1−log(M log 3/2)；M=2e/log 3 时整数包络的级数发散。§4.6 的 λL_j²/(64 s_k t_k²) 是取整前立方阈值比的下界；若 x³=H/(2048 s_k t_k²)、x≥1 且 U_j≥1，整数比 R_k³/U_j³ 可用下界 λL_j²/(512 s_k t_k²)。一般真实 (*) 尾和仍开放。
+Most dangerous step: 累积乘积只约束不同的真实 p；Abel 分部求和在每个区间的首层系数为 1，后续的 2/3 不能逐层套用。整数 P=1+2Hm 与抽象群里的准确阶也不能反推出真实 p|Q_k。
+Steps marked FALSE or UNJUSTIFIED (list): FALSE 仅指 §4.6 把分母 64 的界用于已取整半径的读法：k=11、λ=1 时 R=1、U=4，实际比 1/64 严格小于所称下界。实阈值读法 VERIFIED。未发现使主卡各限域结论失效的 UNJUSTIFIED 步骤。
+Numerical tests run (what, result): Q_1…Q_9 直接整数 gcd；原三个半群窗口计数 44/32/89，5,100 个系数给中段 (0.23402469,0.23402470)。217 对、154 个模数只留三个原生素数；首入 λ=45991/132861/87538746639，最短关系半径 4450/7596/13959020，两项整族端点及周期余宽均复现。四个小环面全类全目标及五层 toy 整数计数通过。
+Citations not verified: 无裁决所依赖的未核验外部定理。R02 的 (*) 已按固定提交核对；Pomerance–Shparlinski Thm. 3 未核验、未使用。大型目录未重筛，低层结论由九个精确 gcd 商直接核对。
+=== END CARD ===

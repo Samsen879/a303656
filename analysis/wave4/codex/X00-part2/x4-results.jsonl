@@ -1,0 +1,58 @@
+{"checked_cells": 315, "chosen": [[7, 2], [11, 10], [19, 10], [31, 6], [43, 18], [71, 2], [127, 3], [211, 65], [379, 94], [631, 6], [883, 229], [1171, 15], [5167, 26], [7603, 26], [19531, 2], [23311, 1251], [34651, 3154], [169831, 626]], "cnf_clauses": 3177, "cnf_variables": 1938, "decision": "COVER", "decision_variables": 978, "instance": "control-beta-315", "solver": "CaDiCaL 1.9.5"}
+{"checked_cells": 24, "chosen": [[3, 2], [5, 4], [7, 2], [13, 9], [17, 16], [241, 1]], "cnf_clauses": 158, "cnf_variables": 99, "decision": "COVER", "decision_variables": 53, "instance": "control-erdos-24", "solver": "CaDiCaL 1.9.5"}
+{"decision": "UNSAT (exact fibre bound)", "density": "661/1225", "instance": "negative-3-5-c00-n315"}
+{"decision": "UNSAT (exact fibre bound)", "density": "68666/99225", "instance": "negative-3-5-c01-n315"}
+{"decision": "UNSAT (exact fibre bound)", "density": "47/63", "instance": "negative-3-5-c10-n315"}
+{"decision": "UNSAT (exact fibre bound)", "density": "2356/3969", "instance": "negative-3-5-c11-n315"}
+{"decision": "UNSAT (exact fibre bound)", "density": "55141/99225", "instance": "negative-3-5-c00-n945"}
+{"decision": "UNSAT (exact fibre bound)", "density": "478/675", "instance": "negative-3-5-c01-n945"}
+{"decision": "UNSAT (exact fibre bound)", "density": "433/567", "instance": "negative-3-5-c10-n945"}
+{"decision": "UNSAT (exact fibre bound)", "density": "2426/3969", "instance": "negative-3-5-c11-n945"}
+{"decision": "UNSAT (exact fibre bound)", "density": "169402/266805", "instance": "negative-3-5-c00-n3465"}
+{"decision": "UNSAT (exact fibre bound)", "density": "2133958/2401245", "instance": "negative-3-5-c01-n3465"}
+{"decision": "UNSAT (exact fibre bound)", "density": "1652/1815", "instance": "negative-3-5-c10-n3465"}
+{"decision": "UNSAT (exact fibre bound)", "density": "1774706/2401245", "instance": "negative-3-5-c11-n3465"}
+{"decision": "UNSAT (exact fibre bound)", "density": "14486488/25050025", "instance": "negative-3-5-c00-n15015"}
+{"decision": "UNSAT (exact fibre bound)", "density": "183653242/225450225", "instance": "negative-3-5-c01-n15015"}
+{"decision": "UNSAT (exact fibre bound)", "density": "11942797/15030015", "instance": "negative-3-5-c10-n15015"}
+{"decision": "UNSAT (exact fibre bound)", "density": "28944871/45090045", "instance": "negative-3-5-c11-n15015"}
+{"decision": "UNSAT (exact fibre bound)", "density": "51998/99225", "instance": "cal-2-3-inert-n315"}
+{"decision": "UNSAT (exact fibre bound)", "density": "51998/99225", "instance": "cal-2-3-all-n315"}
+{"decision": "UNSAT (exact fibre bound)", "density": "475208/893025", "instance": "cal-2-3-inert-n945"}
+{"decision": "UNSAT (exact fibre bound)", "density": "475208/893025", "instance": "cal-2-3-all-n945"}
+{"decision": "UNSAT (exact fibre bound)", "density": "7284391/12006225", "instance": "cal-2-3-inert-n3465"}
+{"decision": "UNSAT (exact fibre bound)", "density": "7285813/12006225", "instance": "cal-2-3-all-n3465"}
+{"decision": "UNSAT (exact fibre bound)", "density": "3566642/6441435", "instance": "cal-2-3-inert-n15015"}
+{"decision": "UNSAT (exact fibre bound)", "density": "41620519/75150075", "instance": "cal-2-3-all-n15015"}
+{"checked_cells": 1, "chosen": [[3, 2]], "decision": "COVER", "instance": "cal-2-5-inert-n315", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[3, 2]], "decision": "COVER", "instance": "cal-2-5-all-n315", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[3, 2]], "decision": "COVER", "instance": "cal-2-5-inert-n945", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[3, 2]], "decision": "COVER", "instance": "cal-2-5-all-n945", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[3, 2]], "decision": "COVER", "instance": "cal-2-5-inert-n3465", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[3, 2]], "decision": "COVER", "instance": "cal-2-5-all-n3465", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[3, 2]], "decision": "COVER", "instance": "cal-2-5-inert-n15015", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[3, 2]], "decision": "COVER", "instance": "cal-2-5-all-n15015", "presolve": "constant fibre"}
+{"decision": "UNSAT (exact fibre bound)", "density": "34078/99225", "instance": "cal-3-7-inert-n315"}
+{"checked_cells": 1, "chosen": [[2, 0]], "decision": "COVER", "instance": "cal-3-7-all-n315", "presolve": "constant fibre"}
+{"decision": "UNSAT (exact fibre bound)", "density": "313928/893025", "instance": "cal-3-7-inert-n945"}
+{"checked_cells": 1, "chosen": [[2, 0]], "decision": "COVER", "instance": "cal-3-7-all-n945", "presolve": "constant fibre"}
+{"decision": "UNSAT (exact fibre bound)", "density": "5109233/12006225", "instance": "cal-3-7-inert-n3465"}
+{"checked_cells": 1, "chosen": [[2, 0]], "decision": "COVER", "instance": "cal-3-7-all-n3465", "presolve": "constant fibre"}
+{"decision": "UNSAT (exact fibre bound)", "density": "6689636/20495475", "instance": "cal-3-7-inert-n15015"}
+{"checked_cells": 1, "chosen": [[2, 0]], "decision": "COVER", "instance": "cal-3-7-all-n15015", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[3, 2]], "decision": "COVER", "instance": "cal-5-7-inert-n315", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[2, 0]], "decision": "COVER", "instance": "cal-5-7-all-n315", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[3, 2]], "decision": "COVER", "instance": "cal-5-7-inert-n945", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[2, 0]], "decision": "COVER", "instance": "cal-5-7-all-n945", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[3, 2]], "decision": "COVER", "instance": "cal-5-7-inert-n3465", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[2, 0]], "decision": "COVER", "instance": "cal-5-7-all-n3465", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[3, 2]], "decision": "COVER", "instance": "cal-5-7-inert-n15015", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[2, 0]], "decision": "COVER", "instance": "cal-5-7-all-n15015", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[3, 2]], "decision": "COVER", "instance": "cal-7-13-inert-n315", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[2, 0]], "decision": "COVER", "instance": "cal-7-13-all-n315", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[3, 2]], "decision": "COVER", "instance": "cal-7-13-inert-n945", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[2, 0]], "decision": "COVER", "instance": "cal-7-13-all-n945", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[3, 2]], "decision": "COVER", "instance": "cal-7-13-inert-n3465", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[2, 0]], "decision": "COVER", "instance": "cal-7-13-all-n3465", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[3, 2]], "decision": "COVER", "instance": "cal-7-13-inert-n15015", "presolve": "constant fibre"}
+{"checked_cells": 1, "chosen": [[2, 0]], "decision": "COVER", "instance": "cal-7-13-all-n15015", "presolve": "constant fibre"}

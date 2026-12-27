@@ -1,0 +1,13 @@
+=== WAVE 4 · RED TEAM: try to falsify one lemma or inequality ===
+Object under attack: {{OBJECT}} (from claim {{CLAIM_ID}}, target {{TARGET_ID}})
+
+You are not refereeing line by line. Your only job is to find a concrete configuration where the stated lemma or inequality fails, or to show convincingly, by computation plus argument, that small configurations cannot break it.
+
+Method:
+ 1. Restate the object exactly, with all quantifiers: over which primes, targets, parity classes, slices, measures and rounds.
+ 2. Identify the regime most likely to break it, for example: small primes; repeated periods; z = 0 lines; primes sharing small factors in their periods; adversarial targets; the first rounds of a distortion; projections versus blocks.
+ 3. Search computationally, using tools/fibrekit.py definitions (attached) or your own code that agrees with them on the regression tests. Report search ranges exhaustively.
+ 4. If you find a counterexample, minimize it and verify it twice by independent code paths.
+ 5. If you find none, state the exact searched space, and say what that does and does not support.
+
+Write in Chinese, technical terms in English. End with the RESULT CARD of the common rules (claim type FINITE COMPUTATION or NEGATIVE STRUCTURAL; polarity NEGATIVE if you break the object).

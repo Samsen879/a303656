@@ -1,0 +1,24 @@
+=== WAVE 4 · LANE B · INTEGRALITY DESCENT ===
+Target: DESCENT · Sub-task: {{SUBTASK}}
+
+Goal of the lane. Decide whether the Theorem F / N2a descent can close (N). Extract lemmas that lane A (distortion) can reuse.
+
+Inputs you must use (dossier section 3):
+ - Theorem F (exact tiling forces parallel lines of one type);
+ - L3, both versions;
+ - the section 5.3 count L >= M - s - floor(2s/(M-1));
+ - SC ((M+1)/2);
+ - L4;
+ - pitfalls P-z0 and P-proj;
+ - the N2a candidate (card.zh.md, report.zh.md, n2a_replay.py at commit eb24e40).
+
+In N2a's notation: K = {u : pi^{-1}(u) subset D}, and ACP <=> S_L subset K. The gap is to show S_L \ K nonempty for t = M with an arbitrary lower family (all V or all H, m | A0, all d_p = 1); the case t > M is open.
+
+Browsing: off.
+
+Sub-task menu:
+ B0  Referee N2a with the rules of REFEREE.txt. Then extract every lemma that is correct and usable outside t = M, and rewrite each as a standalone statement with hypotheses. Say whether B1 looks within reach, and why.
+ B1  Prove S_L \ K nonempty for t = M with an arbitrary lower family; or find a lower family where it fails, and say what that means for the descent.
+ B2  Give a route for t > M, or prove a NEGATIVE STRUCTURAL theorem: an explicit infinite family with t > M where every local count (L3, section 5.3, SC) is satisfied but no descent step applies.
+
+Expected deliverable. Exact statements, full proofs, and Python-standard-library replays for any finite panel. A general statement is required for acceptance; new finite panels alone do not count.

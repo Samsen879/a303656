@@ -1,0 +1,146 @@
+argv=["timeout", "-k", "5s", "120s", "cadical/build/cadical", "-t", "110", "a_630.clean.cnf", "a_630.clean.cadical.drat"]
+c --- [ banner ] -------------------------------------------------------------
+c
+c CaDiCaL SAT Solver
+c Copyright (c) 2016-2025
+c A. Biere, M. Fleury, N. Froleyks, K. Fazekas, F. Pollitt, T. Faller
+c JKU Linz, University of Freiburg, TU Wien
+c
+c Version 2.2.1 4198d817d0dcde5b1240eefbff70b555b7df2af9
+c g++ (Debian 14.2.0-19) 14.2.0 -Wall -Wextra -O3 -DNDEBUG
+c Sun Dec 6 21:20:24 PST 2026 Linux 30396a6df930 6.18.64 x86_64
+c
+c --- [ limit ] --------------------------------------------------------------
+c
+c setting time limit to 110 seconds real time (due to '-t 110')
+c
+c --- [ proof tracing ] ------------------------------------------------------
+c
+c opening file to write 'a_630.clean.cadical.drat'
+c writing binary proof trace to 'a_630.clean.cadical.drat'
+c
+c --- [ parsing input ] ------------------------------------------------------
+c
+c reading DIMACS file from 'a_630.clean.cnf'
+c opening file to read 'a_630.clean.cnf'
+c found 'p cnf 2142 339925' header
+c parsed 339925 clauses in 0.09 seconds process time
+c
+c --- [ options ] ------------------------------------------------------------
+c
+c all options are set to their default value
+c
+c --- [ solving ] ------------------------------------------------------------
+c
+c time measured in process time since initialization
+c
+c  seconds  reduction conflicts       size tier2       variables
+c         MB    restarts   redundant    glue  trail         remaining
+c          level     rate       size/glu tier1  irredundant
+c
+c *  0.09 37  0 0   0  0    0    0 0.0 0 0 2 6  0% 339861 1967 92%
+c (  0.10 37  0 0   0  0    0    0 0.0 0 0 2 6  0% 339861 1967 92%
+c .  0.10 37  0 0   0  0    0    0 0.0 0 0 2 6  0% 334681 1967 92%
+c c  0.24 56  0 0   0  0    0    0 0.0 0 0 2 6  0% 334684 1967 92%
+c d  0.25 48  0 0   0  0    0    0 0.0 0 0 2 6  0% 334678 1964 92%
+c e  0.27 49  0 0   0  0    0    0 0.0 0 0 2 6  0% 330741 1805 84%
+c s  0.32 63  0 0   0  0    0    0 0.0 0 0 2 6  0% 330741 1805 84%
+c s  0.34 63  0 0   0  0    0    0 0.0 0 0 2 6  0% 330741 1805 84%
+c s  0.35 63  0 0   0  0    0    0 0.0 0 0 2 6  0% 330741 1805 84%
+c P  0.37 61  0 0   0  0    0    0 0.0 0 0 2 6  0% 330741 1805 84%
+c )  0.38 61  0 0   0  0    0    0 0.0 0 0 2 6  0% 330741 1805 84%
+c {  0.40 61  0 0   0  0    0    0 0.0 0 0 2 6  0% 330741 1805 84%
+c -  0.42 61 150 1   0 24  300  300 2.0 2 1 2 6 43% 330741 1805 84%
+c i  0.43 61 135 1  27 17  701  530 1.4 4 3 2 6 60% 330741 1804 84%
+c i  0.44 61 118 1  41 15  806  598 1.4 4 3 2 6 62% 330741 1803 84%
+c i  0.44 61 113 1  49 14  849  618 1.4 4 3 2 6 63% 330741 1802 84%
+c i  0.44 61 108 1  53 14  890  642 1.4 4 3 2 6 63% 330741 1782 83%
+c i  0.44 61 105 1  56 13  917  650 1.4 4 3 2 6 64% 330741 1644 77%
+c i  0.44 61 105 1  56 13  918  650 1.4 4 3 2 6 64% 330741 1643 77%
+c }  0.44 61 104 1  56 13  927  656 1.4 4 3 2 6 64% 330741 429 20%
+c
+c  seconds   reduction conflicts       size tier2       variables
+c         MB     restarts   redundant    glue  trail        remaining
+c           level     rate       size/glu tier1  irredundant
+c
+c 0  0.44 61 104 1  56 13  927  656 1.4 4 3 2 6 64% 330741 429 20%
+c
+c --- [ closing proof ] ------------------------------------------------------
+c
+c DRAT proof file 'a_630.clean.cadical.drat' closed
+c DRAT 3507 added clauses 25.07%
+c DRAT 10483 deleted clauses 74.93%
+c DRAT 148471 bytes (0.14 MB)
+c
+c --- [ result ] -------------------------------------------------------------
+c
+s UNSATISFIABLE
+c
+c --- [ run-time profiling ] -------------------------------------------------
+c
+c process time taken by individual solving procedures
+c (percentage relative to process time for solving)
+c
+c         0.27   78.37% preprocess
+c         0.26   73.56% simplify
+c         0.13   37.53% congruence
+c         0.09   25.66% parse
+c         0.08   21.58% search
+c         0.06   17.00% subsume
+c         0.05   14.70% fastelim
+c         0.04   11.65% unstable
+c         0.03    9.92% lucky
+c         0.00    0.08% backbone
+c   =================================
+c         0.35   79.55% solve
+c
+c last line shows process time for solving
+c (percentage relative to total process time)
+c
+c --- [ statistics ] ---------------------------------------------------------
+c
+c chronological:               654        70.55 %  of conflicts
+c conflicts:                   927      2654.93    per second
+c backbone:                  17203       803.13 %  of vars
+c decisions:                 12379     35453.46    per second
+c eliminated:                  159         7.42 %  of all variables
+c fixed:                      1551        72.41 %  of all variables
+c learned:                     848        91.48 %  per conflict
+c learned_lits:               6113       100.00 %  learned literals
+c minimized:                     0         0.00 %  learned literals
+c shrunken:                   2557        41.83 %  learned literals
+c minishrunken:                 12         0.20 %  learned literals
+c otfs:                         71         7.66 %  of conflict
+c propagations:             358689         1.03 M  per second
+c restarts:                     56        16.55    interval
+c substituted:                   3         0.14 %  of all variables
+c subsumed:                    193         0.06 %  of all clauses
+c strengthened:                155         0.05 %  of all clauses
+c ticks:                   1260503         3.51    propagation
+c weakened:                   4118         4.21    average size
+c congruence:                    1       927.00    interval
+c
+c seconds are measured in process time for solving
+c
+c --- [ glue usage ] ---------------------------------------------------------
+c
+c focused glue 3 used 197 clauses 26.47% accumulated 60.34% tier1
+c focused glue 4 used 187 clauses 25.13% accumulated 85.48% tier2
+c
+c stable glue 2 used 0 clauses 0.000% accumulated 0.000% tier1
+c stable glue 3 used 0 clauses 0.000% accumulated 0.000%
+c stable glue 4 used 0 clauses 0.000% accumulated 0.000%
+c stable glue 5 used 0 clauses 0.000% accumulated 0.000%
+c stable glue 6 used 0 clauses 0.000% accumulated 0.000% tier2
+c
+c
+c --- [ resources ] ----------------------------------------------------------
+c
+c total process time since initialization:         0.44    seconds
+c total real time since initialization:            1.08    seconds
+c maximum resident set size of process:           63.18    MB
+c
+c --- [ shutting down ] ------------------------------------------------------
+c
+c exit 20
+wall_ms=1135 peak_kib=64692 exit=20

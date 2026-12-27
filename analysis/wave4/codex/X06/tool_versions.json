@@ -1,0 +1,7 @@
+{
+  "python_host_minimum": "3.11",
+  "python_host_tested": "3.12.14",
+  "docker_cli_tested": "29.9.2",
+  "docker_engine_tested": "29.9.2",
+  "replay_image": "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016"
+}

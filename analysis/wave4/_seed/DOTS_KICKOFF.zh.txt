@@ -1,0 +1,19 @@
+Wave 4 开工。附件 a303656_wave4.zip 是这一阶段的完整方案包，按包里的 README 执行。要点如下：
+
+1. 先确认 overnight archive merge 已经结束。结束后从最新 main 开 wave4/integration。不要动 main、STATUS.md、README.md、docs/、.github/、scripts/。
+2. 把包原样提交到 analysis/wave4/_seed/（先校验 SHA256SUMS），再按 06_ROUND_01_AND_EARLY_PLAN.md 的 Round 0 复制工作副本。
+3. Codex 先跑 X00（第 1 部分）和 X06。G0 通过后再开 Round 1，G0 的判据在 05_GATES_AND_KILL.md。
+4. Round 1 的分派：
+   - 4 个 Web Pro 槽位按 06 分派：S1 跑 A1/D-CRIT，S2 跑 A2/D-INC，S3 跑文献 LIT，S4 跑 C1/EQBASE。
+   - 第 5 个排队，跑 B0（N2a 复核）。
+   - Codex 同时跑 X01、X02、X04、X05。
+   - prompt 一律按 04 §5 拼装（P00 + 线模板 + frontier note + TASK + 附件），存档为 prompt.txt。
+5. 之后每一轮按 04_ROUND_PROTOCOL.md 执行。目标只认 targets.json 里的 20 个 ID，其余一律记 DRIFT。S/A 级的 PROVED 结论要两个独立 referee，其中一个我会转给 Claude 做跨模型复核。
+6. R6 结束后跑 G1 synthesis。G1、G2 的决定贴出后 12 小时内我没有否决就执行。以下情况一律停下等我：
+   - G3、G4 的决定；
+   - 任何 STOP 或 PUSH 决定；
+   - 任何 S 级结果；
+   - 推翻冻结结果；
+   - 修改目标陈述；
+   - 计算超预算。
+7. 每天在 analysis/wave4/DIGEST.md 写不超过 15 行的摘要，升级事项放在最上面。

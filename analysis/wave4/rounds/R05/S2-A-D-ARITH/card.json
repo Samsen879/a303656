@@ -1,0 +1,60 @@
+{
+  "schema_version": "wave4-card-1",
+  "claim_id": "W4-R05-S2",
+  "round": 5,
+  "slot": "S2",
+  "lane": "A",
+  "subtask": "A4",
+  "target_id": "D-ARITH",
+  "session": {
+    "kind": "WEB_PRO",
+    "model": "6 Pro",
+    "started_at": "2026-12-07T20:00:50.380000Z",
+    "ended_at": "2026-12-07T21:35:08.223663Z",
+    "followups": 0
+  },
+  "headline": "每个准确中间深度的原生首次出现整数等于一个标量 cyclotomic integer 和一个二次式的 gcd，其两个互素分量按真实离散对数的下一位误差分开并保留全部重数。",
+  "claim_type": "PROVED",
+  "polarity": "POSITIVE",
+  "depends_on": {
+    "prs": [],
+    "claims": [
+      "W4-R04-S2"
+    ],
+    "repo": [
+      "ACP 4548059e32dbbec29cc6bf597bea3591698a380c，Wave 3 b8c83cdd85da440eb3ee5064b83f94a16f4ab3fa，W4-R04-S2 §§2、2.1、7 的定义与 (11a)，§7.2 的待证目标及 §8 两个已点名输入。原件 SHA-256 见本报告 §8，(11a) 的所用部分在 §3.3 自证，无外部定理依赖。"
+    ],
+    "external": []
+  },
+  "numerical_checks": [
+    {
+      "what": "Self-reported; NOT independent X06 evidence",
+      "command": "",
+      "result": "§§7、9 的 Python 标准库程序通过。两个真实输入的 88 个有序格点逐格对照四角商，均在误差位 2 命中且 m=1。模 361 每分支穷举 116964 对任意单位，12 对保留 19²。指定 CRT 验出两个互素非平方自由分量 361 和 1369。另核验 128 层标签、形式循环群、余类、4000 个整分式上界及严格 (10c) 的有理比较。"
+    }
+  ],
+  "suggested_target_status": "PARTIAL",
+  "verification": "SELF_CHECK",
+  "referee": {
+    "status": "PENDING",
+    "required": 2,
+    "verdicts": []
+  },
+  "ledger": {
+    "route": "LOCAL_POSITIVITY",
+    "subroute": "D-ARITH",
+    "status": "PENDING",
+    "confidence": "MEDIUM"
+  },
+  "statements": [
+    "H=3^k，N=3^(s+1)，Λ=H/N。取 r²+2≡0 (mod N)、1+εr≡0 (mod 3) 的唯一标签 0≤r<N，令 Φ_H(w)=w^(2H/3)+w^(H/3)+1，x=b^Λ，y=c^Λ，z=x^r，D(b,c)=gcd(Φ_H(b),y²+yz+z²)。则 D(9,25)=Cε，D(−3,κ5)=gcd(Cε,Φ_H(−3),Φ_H(κ5))。D=E₁E₂，Eᵢ=gcd(Φ_H(b),|y−x^dᵢ|) 两两互素，其中 0≤dᵢ<N 是 r mod 3^s 的提升，满足 (dᵢ²+2)/3^s≡i (mod 3)，i=1,2。每个实际惰性 p∣Cε 的完整 p 部分进入唯一 κ=χ₅(p)，χ₅ 在模 5 的 1、4 类上为 +1，在 2、3 类上为 −1。在认证的带符号分量上，式 (8) 给出指定 a 的全部真素因子的 Q 上界，可对 (10c) 严格补集作一次排除。"
+  ],
+  "conditions": [
+    "k≥2、1≤s<k 为整数，ε∈{−1,+1}，(b,c)∈{(9,25),(−3,5),(−3,−5)}。Cε 对 ε=+1 取 C*_(k,k−s)，对 ε=−1 取 C*_(k−s,k)。应用 (10c) 时 X=10^7，K≥0、J≥1、λ≥1 为整数，p>X 为惰性素数，ord_p 9=ord_p 25=H，m=(p−1)/(2H)>1，Q=P⁺(m)，a=m/Q，并保留冻结准入条件及其余五行删除。式 (8) 要求 p∣D 且 p<D，D 为指定带符号分量或其已证正因子。"
+  ],
+  "proof_location": "§§2–3 给出标量 gcd、两个误差位和逐素数幂对接，§4 证明惰性符号，§5 给出 (10c) 排除式，§6 说明两种求值法及有理端点比较。",
+  "fragile_step": "对每个 q∣Φ_H(b)，两个线性项的根在模 q 下已不同，所以赋值只能来自其中一项；反推带符号条件时，平方可逆性仅在已证的 H 次单位根群中使用。",
+  "does_not_show": "两个原生控制均在六行后的实际余集之外。未得到中间深度平均 (12)、一般余集预算或 (N)；R04 的质量界保持其待审状态。本卡尚无独立 referee 票或人类审查。",
+  "missing_inputs": "需要随 k 增长的深度范围内，冻结余集真实不同素因子对数质量的有效统一节省，以及相应有限桥段费用。",
+  "next_subtask": "对固定的 χ₅ 符号和误差位，估计通过 (10c) 严格补集的真实素因子在增长深度范围内的对数质量。"
+}

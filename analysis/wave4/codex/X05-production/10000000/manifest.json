@@ -1,0 +1,39 @@
+{
+  "exact_prefix_sha256": "7b0fde90bc29bf775463e0ad44f86162f818c70ce84ccb1d76519b8f193c76bb",
+  "kernel_tsv_shards": [
+    {
+      "bytes": 13909519,
+      "hi": 10000000,
+      "lo": 1,
+      "rows": 332397,
+      "sha256": "7c94c7a797a83574c09f9a090661590589db394baa9396d492583bee33eefc69"
+    }
+  ],
+  "products": {
+    "joint-0.bin.gz": {
+      "bytes": 323619,
+      "sha256": "94c75ebcd53f3795f16e38a338e12bf368ab12800a2ff696e3a72a686d92451c"
+    },
+    "masses.json": {
+      "bytes": 2324,
+      "sha256": "cbd5e7d272eb154f093c055bf99e8baec2ee142eb44aa068c78a773c692aa2dc"
+    },
+    "top-classes-0.bin.gz": {
+      "bytes": 47311,
+      "sha256": "a96a4120d3ecc11669221c640421c0009dbc3ce7332fdcc0702787a19f2d3f84"
+    },
+    "top-profile-0.bin.gz": {
+      "bytes": 664983,
+      "sha256": "fac10337c6ca8035b6d6843a30bee958bdbe7f601dd8211e38ca7ecdf9a26e28"
+    },
+    "top_pp-classes-0.bin.gz": {
+      "bytes": 48246,
+      "sha256": "fff9fa2611edecb8be715867bac4cbc4777c229ab4507ff85451aeb133cfde61"
+    },
+    "top_pp-profile-0.bin.gz": {
+      "bytes": 666668,
+      "sha256": "0885eda40a77220cbd2a5b63fb0fc24ee5649f632ad0e4c633bf743ef3ede06c"
+    }
+  },
+  "x": 10000000
+}

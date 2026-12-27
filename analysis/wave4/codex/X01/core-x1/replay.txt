@@ -1,0 +1,10 @@
+Command: sh replay.sh
+M=19263321 depth histogram=[11459973, 5387348, 1912864, 383640, 106536, 12960, 0]
+least lift=3445 residues=(7, 15, 57, 196)
+pairs=46 panel-blocked=23 norms=9 first=(32, 3, 1, 3413)
+independent histogram=[11459973, 5387348, 1912864, 383640, 106536, 12960, 0]; least lift=3445
+first norm=(32, 3, 1, 3413, (7, 58)); equality pairs=0; nonnorm pairs=37
+pooled constructive check: 979 < 1463 at n=180
+Exit status: 0
+Elapsed: 0.197 seconds
+Peak child RSS: 20480 KiB

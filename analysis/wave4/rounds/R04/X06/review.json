@@ -1,0 +1,101 @@
+[
+  {
+    "check": "s1_witness",
+    "command": "python3 -I code/controls.py s1_witness",
+    "files": {
+      "code/controls.py": "316a320fb6a4f01f0d88175cd610ed0d92ca4238f7d4a5e7738e3364ae2796c7"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s1_gcd",
+    "command": "python3 -I code/controls.py s1_gcd",
+    "files": {
+      "code/controls.py": "316a320fb6a4f01f0d88175cd610ed0d92ca4238f7d4a5e7738e3364ae2796c7"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s2_depths",
+    "command": "python3 -I code/controls.py s2_depths",
+    "files": {
+      "code/controls.py": "316a320fb6a4f01f0d88175cd610ed0d92ca4238f7d4a5e7738e3364ae2796c7"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s2_bridge",
+    "command": "python3 -I code/controls.py s2_bridge",
+    "files": {
+      "code/controls.py": "316a320fb6a4f01f0d88175cd610ed0d92ca4238f7d4a5e7738e3364ae2796c7"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s3_rounding",
+    "command": "python3 -I code/controls.py s3_rounding",
+    "files": {
+      "code/controls.py": "316a320fb6a4f01f0d88175cd610ed0d92ca4238f7d4a5e7738e3364ae2796c7"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s4_stride",
+    "command": "python3 -I code/controls.py s4_stride",
+    "files": {
+      "code/controls.py": "316a320fb6a4f01f0d88175cd610ed0d92ca4238f7d4a5e7738e3364ae2796c7"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s4_head",
+    "command": "python3 -I code/controls.py s4_head",
+    "files": {
+      "code/controls.py": "316a320fb6a4f01f0d88175cd610ed0d92ca4238f7d4a5e7738e3364ae2796c7"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s5_fresh",
+    "command": "python3 -I code/controls.py s5_fresh",
+    "files": {
+      "code/controls.py": "316a320fb6a4f01f0d88175cd610ed0d92ca4238f7d4a5e7738e3364ae2796c7"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s2_g6_1",
+    "command": "python3 -I code/controls.py s2_g6 1",
+    "files": {
+      "code/controls.py": "316a320fb6a4f01f0d88175cd610ed0d92ca4238f7d4a5e7738e3364ae2796c7"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s2_g6_-1",
+    "command": "python3 -I code/controls.py s2_g6 -1",
+    "files": {
+      "code/controls.py": "316a320fb6a4f01f0d88175cd610ed0d92ca4238f7d4a5e7738e3364ae2796c7"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s2_g6_divisibility",
+    "command": "python3 -I code/g6_divisibility.py",
+    "files": {
+      "code/g6_divisibility.py": "0903ce99e439107ca1a2ec61140dac7fda45003894b4303a2a905fd7a4a54265"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  }
+]

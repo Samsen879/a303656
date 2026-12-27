@@ -1,0 +1,10 @@
+=== REFEREE CARD ===
+Claim ID / target: W4-R05-S2 / D-ARITH（本票 W4-R06-S3，Lane A / A4）
+Referee number: 1 of 2
+Verdict: ACCEPT
+Corrected statement (if any): 无需修正。接受原 RESULT CARD 在 k≥2、1≤s<k、指定取向和底数下的整数等式、逐素数幂重数和惰性符号划分。(8) 在固定 a、已认证的带符号分量或其正因子 D、实际惰性 p∣D 且 p<D 的范围内给 Q=P⁺(m) 的必要上界；进入严格 (10c) 补集及冻结余集仍须通过原判据。
+Most dangerous step: 从平方后的原生四角条件反推带符号轴条件。必须对同一个 q^e 同时保留 Cε、Φ_H(−3)、Φ_H(κ5) 的整除，再在 H 次单位根群上逆平方，才能保住全部重数。
+Steps marked FALSE or UNJUSTIFIED (list): 无。省略任一 signed cyclotomic 条件、对 Q=5 使用 Q≠5 的细化、将 (8) 用于 p=D，均超出原稿命题。
+Numerical tests run (what, result): 原 §9 与 fibrekit 重放 PASS。两个点名原生素数的 88 格、352 次带符号比较一致，均为误差位 2、m=1。模 361 每取向 116964 对中 12 对保留 19²。独立程序的 3024 次形式素数幂比较、15390 项有限 group-ring 系数、两个符号守卫反例、CRT 截短标签、Q=5 与重复因子边界、四个有理端点、两个小 torus 全部通过。
+Citations not verified: 数学证明无未核验的外部定理。R05 所记旧 intake、未附 R04 card／X06 的来源和历史工时未独立核验，均未用作前提。
+=== END CARD ===

@@ -1,0 +1,21 @@
+=== WAVE 4 · LANE L · LITERATURE POSITIONING (browsing on) ===
+Target: LIT · Sub-task: {{SUBTASK}}
+
+Goal. Position the covering problem (N) of the dossier in the literature, and inventory exact tools. Verify every citation at the source and give a page, theorem or section number. Keep a separate "unverified" list.
+
+Questions:
+ Q1. Is positive density of odd n not of the form p + 2^a + 2^b open as of 2026? Is any covering construction, or any non-existence result, known for its two-parameter covering problem? (Starting points: Crocker 1971; Pan 2011.)
+ Q2. Status of Platt-Trudgian's Question 2 (density of integers that are not x^2 + y^2 + 2^a + 2^b), and of x^2 + y^2 + 2^k.
+ Q3. Covering congruences in two exponential parameters with different bases (a^m + b^n): Sierpinski-type, Romanoff-type, or Erdos-type results.
+ Q4. The distortion method beyond cosets: coverings by curves, polynomial images, or other structured non-coset sets in Z^d or in groups. The exact scope of arXiv:2611.03290 and of Cremona-Koymans (arXiv:2601.03212).
+ Q5. Exact statements and ranges of the bounds for x + y = z with x in uG and y in u'G', including different subgroups G != G': Garcia-Voloch; Heath-Brown-Konyagin; Shkredov-Vyugin; Corvaja-Zannier (cosets); Betsumiya-Hirasaka-Komatsu-Munemasa; Mattarei.
+ Q6. Effective bounds or averages for gcd(a^m - 1, b^n - 1), and for the number or reciprocal mass of primes p with both ord_p a and ord_p b small or smooth. Include Pomerance-Shparlinski Theorem 3 (exact range), Kurlberg-Pomerance, Erdos-Murty, Matthews.
+ Q7. Results on sums of two squares plus sparse exponential sets: almost-all or every-n theorems; Sun's papers on A303656 and relatives; anything that already proves almost-all for any similar problem.
+ Q8. Progress in 2024-2026 on the Erdos-Selfridge odd covering problem, on minimum modulus for restricted families, and on coverings with bounded index multiplicity.
+
+Required final verdict, with reasons:
+ (i) Is (N), or an obviously equivalent statement, a recognized open problem?
+ (ii) Is it implied or contradicted by a known theorem?
+ (iii) Which two or three tools are most directly usable for lane A, with exact statements?
+
+Output. A memo in Chinese (technical terms in English), with one numbered section per question, then the verdict, then the unverified list, then the RESULT CARD (claim type MEMO).

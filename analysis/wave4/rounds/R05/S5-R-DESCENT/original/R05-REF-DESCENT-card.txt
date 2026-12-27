@@ -1,0 +1,10 @@
+=== REFEREE CARD ===
+Claim ID / target: W4-R01-S5 / DESCENT
+Referee number: 1 of 1 (W4-R05-S5 / REF-DESCENT)
+Verdict: ACCEPT WITH CORRECTIONS
+Corrected statement (if any): 固定一个 parity、互异 inert primes 的每个 target 和完整 native 商。任意 t 有 ACP ⇔ S_L⊆K。冻结入口为 t=M 且至少一张完整真实 M-primary 层由 top family 盖满。此时全体同轴一级，每条实际行的可填满部分为空或一个模 m 类，m≥3。m∤A₀ 时 K=∅，有 lower survivor 即逃逸。m∣A₀ 时同一真实行两个不同模 m 的 lower survivors 足以逃逸。在 t=M、m∣A₀ 的给定 state 上，任意指定的首相排列唯一决定一份在首相实现它的 top targets。每一种首相排列都能以各自一份固定 targets 覆盖该 state 的全部 lifts，当且仅当每个 d_p=1。已给 targets 须用全相 matching 判据。任意数目的同轴一级供应者须取所有相容 CRT transversals 的并，或在 m∣A₀ 时逐 digit 取所有相位类的并。九、十、十八素数命题限于列明面板。余量的 floor 界应引后来的半阶结果与直接计数。ACP §5.3 记录的是当时的条件估计。
+Most dangerous step: 把“每个真实 lift 有可用见证”换成“一个见证适用于所有 lifts”，或在换行、换相时暗中重选本应全程固定的 targets。
+Steps marked FALSE or UNJUSTIFIED (list): FALSE：仅凭 t=M 和 lower survivor 强制全 V/H。在给定 family 有 d_p>1 时仍声称任意首相排列都能延续。在局部行引理中用一子族失败、一次碰撞或两条截面代替全 lift 检验。移植 block 界到投影。预指定行必有两类 survivors、十组逐行均好或整个纯周期总共至多一条坏行。把 31051 的阶 3 orbit 换成任意三个 phases。UNJUSTIFIED：把具名面板的 gate 提升到任意 lower family、固定最大 M 的保护两点降密度、一般 B1/B2、从单个 parity 的覆盖反推 pretend/genuine zero。DESCENT 维持 PARTIAL。
+Numerical tests run (what, result): 原 R01 §11 全回放通过。独立核对 444 个原生 fibres、39,304 张 partial-matching 表、1,771 个 23 阶根三元组及四个整数 resultants。七素数真实 15/15、15/15、59/75。ACP 原 23 targets 的固定 cofactor 仅一条 passive 行填满。九／十组每行 sharp 下界 24／21，十组每 123 行至少有 122 行各含两个不同模 3 类的 survivors。十八组的 survivor 密度下界为 26090215879394/76044560066475。五组 7,800,716 份原始 labels 的最大值 853/1575、全局取等向量唯一。原版 fibrekit 逐一核对 22,876 份三元组、27,621 份临界五元组、1,728 份具名纯面板行实例及 31051 的四个 parity 全部 labels，结果一致。
+Citations not verified: 旧 REF-N1a 签署链、W3 integration 归档状态、早期 main/P1 的历史证明未独立审计，均未作为本次正向结论的证明输入。已核 N2a、ACP、N1a 的作者原文与 Betsumiya–Hirasaka–Komatsu–Munemasa Theorem 1.1(i) 原 PDF。
+=== END CARD ===

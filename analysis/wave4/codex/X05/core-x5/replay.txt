@@ -1,0 +1,13 @@
+Command: python3 -I build.py
+x=1000, gap=(1354,2000), shifts=34, k=2, residues=(0, 2, 2, 17), cost bits=(30, 32), lifts=0
+x=1000000, gap=(1000000,1594324), shifts=116, k=16, residues=(8, 8, 42, 30), cost bits=(118, 123), lifts=0
+x=1000000000, gap=(1608123614,2000000000), shifts=278, k=44, residues=(0, 2, 7, 32), cost bits=(365, 371), lifts=0
+x=500000000000, gap=(500000000000,762939453126), shifts=424, k=61, residues=(0, 2, 7, 50), cost bits=(531, 537), lifts=0
+Command: sh replay.sh
+raw CRT tuples=1707552 x=1000: k=2, verified exact list, no completion lift
+raw CRT tuples=1707552 x=1000000: k=16, verified exact list, no completion lift
+raw CRT tuples=1707552 x=1000000000: k=44, verified exact list, no completion lift
+raw CRT tuples=1707552 x=500000000000: k=61, verified exact list, no completion lift
+two-spoiled-lift control passes (11, 53, 95)
+Elapsed: 1.893 seconds
+Peak child RSS: 8960 KiB

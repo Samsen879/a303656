@@ -1,0 +1,128 @@
+[
+  {
+    "check": "s1_pair",
+    "command": "python3 -I code/controls.py s1_pair",
+    "files": {
+      "code/controls.py": "898da76469180bc119d894c9d36cee4b86c662481969f4333c903c2f7bdbef9b"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s1_shared",
+    "command": "python3 -I code/controls.py s1_shared",
+    "files": {
+      "code/controls.py": "898da76469180bc119d894c9d36cee4b86c662481969f4333c903c2f7bdbef9b"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s2_prefix",
+    "command": "python3 -I code/controls.py s2_prefix",
+    "files": {
+      "code/controls.py": "898da76469180bc119d894c9d36cee4b86c662481969f4333c903c2f7bdbef9b"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s2_inclusion",
+    "command": "python3 -I code/controls.py s2_inclusion",
+    "files": {
+      "code/controls.py": "898da76469180bc119d894c9d36cee4b86c662481969f4333c903c2f7bdbef9b"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s3_common",
+    "command": "python3 -I code/controls.py s3_common",
+    "files": {
+      "code/controls.py": "898da76469180bc119d894c9d36cee4b86c662481969f4333c903c2f7bdbef9b"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s3_assembly",
+    "command": "python3 -I code/controls.py s3_assembly",
+    "files": {
+      "code/controls.py": "898da76469180bc119d894c9d36cee4b86c662481969f4333c903c2f7bdbef9b"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "receipt arithmetic"
+  },
+  {
+    "check": "s4_order",
+    "command": "python3 -I code/controls.py s4_order",
+    "files": {
+      "code/controls.py": "898da76469180bc119d894c9d36cee4b86c662481969f4333c903c2f7bdbef9b"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s4_phase",
+    "command": "python3 -I code/controls.py s4_phase",
+    "files": {
+      "code/controls.py": "898da76469180bc119d894c9d36cee4b86c662481969f4333c903c2f7bdbef9b"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s5_layers",
+    "command": "python3 -I code/controls.py s5_layers",
+    "files": {
+      "code/controls.py": "898da76469180bc119d894c9d36cee4b86c662481969f4333c903c2f7bdbef9b"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s5_pins",
+    "command": "python3 -I code/controls.py s5_pins",
+    "files": {
+      "code/controls.py": "898da76469180bc119d894c9d36cee4b86c662481969f4333c903c2f7bdbef9b"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s5_projection_00",
+    "command": "python3 -I code/controls.py s5_projection 0 0",
+    "files": {
+      "code/controls.py": "898da76469180bc119d894c9d36cee4b86c662481969f4333c903c2f7bdbef9b"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s5_projection_01",
+    "command": "python3 -I code/controls.py s5_projection 0 1",
+    "files": {
+      "code/controls.py": "898da76469180bc119d894c9d36cee4b86c662481969f4333c903c2f7bdbef9b"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s5_projection_10",
+    "command": "python3 -I code/controls.py s5_projection 1 0",
+    "files": {
+      "code/controls.py": "898da76469180bc119d894c9d36cee4b86c662481969f4333c903c2f7bdbef9b"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  },
+  {
+    "check": "s5_projection_11",
+    "command": "python3 -I code/controls.py s5_projection 1 1",
+    "files": {
+      "code/controls.py": "898da76469180bc119d894c9d36cee4b86c662481969f4333c903c2f7bdbef9b"
+    },
+    "reviewer": "X06 (Codex)",
+    "method": "independent"
+  }
+]

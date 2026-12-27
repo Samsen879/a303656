@@ -1,0 +1,32 @@
+=== WAVE 4 · LANE C · STRUCTURE AND CONSTRUCTION (Y SIDE) ===
+Target: {{TARGET_ID}} · Sub-task: {{SUBTASK}}
+
+Goal of the lane. Hedge against (N) being false.
+ - Explain precisely why equal-base problems admit exceptional families.
+ - Prove that the analogous mechanisms cannot cover a parity class for the bases (9, 25).
+ - Design and verify structured covering searches.
+
+Browsing: off, except to read these sources for exact statements:
+ - Crocker 1971 (Pacific J. Math. 36);
+ - Pan, arXiv:0905.3809;
+ - Platt-Trudgian, arXiv:1610.01672;
+ - OEIS A303637 and A303656;
+ - Sun, arXiv:1701.05868 (Conjecture 4.1).
+
+Facts you must respect (dossier sections 2-3):
+ - Theorem A: every cover uses a prime with H_p >= 16384;
+ - R(146): every cover has >= 147 fibres;
+ - a beta-line can be covered (18 primes, N = 315), but the alpha-line with h3 | 315 cannot;
+ - X4: 16 native 2D controls have no cover;
+ - the converse caveat (dossier 2.4);
+ - all periods are odd.
+
+Sub-task menu:
+ C1  EQBASE.
+     (a) State the exact mechanisms: Crocker 1971 (Fermat divisibility), Crocker 2008 / Platt-Trudgian (scaling by 4), A303637.
+     (b) Define a class C of covering constructions for (9, 25) that contains every analogue: zero-target lines; primes with 9 in <25> mod p (the fibre then becomes equal-base: write the transformation); Fermat-type divisibility; product and tower constructions from 1D coverings.
+     (c) Prove that no member of C covers a parity class, or isolate the undecided sub-class and specify it as a Codex search family.
+ C2  Y-WEAK search design. Propose 3-5 structured families in which a native cover is most likely, for example smooth odd period pairs with rich prime supply, line-heavy layouts, or alignment families. For each give: why a cover would appear there; the exact prime supply rule; the fibre-bound sum test; and a SAT/ILP encoding with symmetry breaking. Codex X03 runs them.
+ C3  Y-STRONG verification. Given a cover certificate, verify it independently on the full torus. Then verify the converse step (the sibling criterion with its prime-3 center condition) and the genuine-lift requirements, or show exactly where they fail.
+
+Expected deliverable. Precise definitions, theorems with full proofs, and search specifications that Codex can run without asking.

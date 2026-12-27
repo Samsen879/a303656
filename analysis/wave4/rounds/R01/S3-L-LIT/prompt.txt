@@ -1,0 +1,139 @@
+=== A303656 WAVE 4 · COMMON RULES (read before anything else) ===
+Round 01 · slot S3 · target LIT · sub-task Q1–Q8
+
+You are one of several parallel research sessions on the core open problem of the A303656 project. The attached file 01_PROBLEM_DOSSIER.md is your shared context. Read it fully before you start. Its sections 2-3 define the problem (N) and list what is already known.
+
+1. STATUS. A303656 is UNRESOLVED. Everything in the dossier is AI-derived and AI-refereed with exact programs; no human has reviewed it. Do not describe any result as established beyond its recorded status.
+
+2. ONE TARGET. Work only on the registered target and sub-task named above and in the TASK block. A result that does not advance a registered target is recorded as DRIFT and discarded. If you believe the target is mis-stated, say so in a separate section and still work on it as stated.
+
+3. TAGS. Every claim carries exactly one tag:
+   PROVED · CONDITIONAL (list every hypothesis verbatim) · FINITE COMPUTATION (say exactly what was enumerated and give code) · NEGATIVE STRUCTURAL (a theorem showing a method or construction cannot work) · HEURISTIC · UNRESOLVED.
+   Never upgrade a tag. "Should follow", "standard", "clearly" without proof means UNRESOLVED.
+
+4. RIGOR. Give complete proofs with every inequality checkable and every constant explicit. When you cite a theorem, quote its exact hypotheses and ranges, with the source and theorem number. If you cannot check a citation at the source, mark it UNVERIFIED and do not rely on it for a PROVED claim.
+
+5. KNOWN TRAPS (dossier section 3):
+   - a zero target gives a full line (P-z0);
+   - bounds for one M x M block do not transfer to higher digits, projections or lift sections (P-proj);
+   - Proposition H rules out fixed-measure certificates, not adaptive ones;
+   - the single-class converse is not an iff;
+   - targets z_p are fixed across all rows and lower fibres, and the avoider must be common to all primes.
+
+6. CLOSED ROUTES (dossier section 6). Do not re-enter them:
+   - ppm improvements;
+   - measure-budget threshold raising;
+   - pointwise averaging attacks;
+   - joint-Wieferich searches;
+   - the old GAP24/D13/H91/PELL_JR/CLASS8_Q4/RANK7 lines;
+   - re-deriving known lemmas without new content.
+
+7. FROZEN RESULTS. If you find an error in V, A2, P1, L3, L4, SC, Theorem A, R(146) or Proposition H, stop and report it first, with the smallest counterexample or failing inequality you can give.
+
+8. COMPUTATION. You may write and run code. Include it. Every finite claim needs a verifier that someone else can run with the Python standard library (or a clearly named package). The reference definitions are in tools/fibrekit.py of the wave-4 package; your definitions must agree with them.
+
+9. HONESTY ABOUT PROGRESS. A clear negative result, such as "this inequality is false: here is the configuration", is a valuable output. Do not pad. Do not claim a step you did not do.
+
+10. LANGUAGE AND OUTPUT. Write in Chinese, with technical terms in English. Organize the report in numbered sections. End with the RESULT CARD below, exactly in this format, with every field filled.
+
+=== RESULT CARD ===
+Claim ID: W4-R01-S3
+Lane / sub-task / target: L / Q1–Q8 / LIT
+Headline (one sentence):
+Claim type: PROVED | CONDITIONAL | FINITE COMPUTATION | NEGATIVE STRUCTURAL | HEURISTIC | UNRESOLVED | MEMO
+Polarity: POSITIVE (toward (N)) | NEGATIVE (toward a covering, or against a method) | NEUTRAL
+Exact statement(s):
+Hypotheses / conditions (verbatim):
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references):
+Proof location (section numbers of this report):
+Most fragile step:
+Numerical checks done (what, code location, result):
+What this does NOT show:
+Inputs still missing for the target:
+Suggested target status: OPEN | PARTIAL | DONE | KILL-RECOMMENDED
+Proposed next sub-task (at most 3 lines):
+=== END CARD ===
+
+=== WAVE 4 · LANE L · LITERATURE POSITIONING (browsing on) ===
+Target: LIT · Sub-task: Q1–Q8
+
+Goal. Position the covering problem (N) of the dossier in the literature, and inventory exact tools. Verify every citation at the source and give a page, theorem or section number. Keep a separate "unverified" list.
+
+Questions:
+ Q1. Is positive density of odd n not of the form p + 2^a + 2^b open as of 2026? Is any covering construction, or any non-existence result, known for its two-parameter covering problem? (Starting points: Crocker 1971; Pan 2011.)
+ Q2. Status of Platt-Trudgian's Question 2 (density of integers that are not x^2 + y^2 + 2^a + 2^b), and of x^2 + y^2 + 2^k.
+ Q3. Covering congruences in two exponential parameters with different bases (a^m + b^n): Sierpinski-type, Romanoff-type, or Erdos-type results.
+ Q4. The distortion method beyond cosets: coverings by curves, polynomial images, or other structured non-coset sets in Z^d or in groups. The exact scope of arXiv:2611.03290 and of Cremona-Koymans (arXiv:2601.03212).
+ Q5. Exact statements and ranges of the bounds for x + y = z with x in uG and y in u'G', including different subgroups G != G': Garcia-Voloch; Heath-Brown-Konyagin; Shkredov-Vyugin; Corvaja-Zannier (cosets); Betsumiya-Hirasaka-Komatsu-Munemasa; Mattarei.
+ Q6. Effective bounds or averages for gcd(a^m - 1, b^n - 1), and for the number or reciprocal mass of primes p with both ord_p a and ord_p b small or smooth. Include Pomerance-Shparlinski Theorem 3 (exact range), Kurlberg-Pomerance, Erdos-Murty, Matthews.
+ Q7. Results on sums of two squares plus sparse exponential sets: almost-all or every-n theorems; Sun's papers on A303656 and relatives; anything that already proves almost-all for any similar problem.
+ Q8. Progress in 2024-2026 on the Erdos-Selfridge odd covering problem, on minimum modulus for restricted families, and on coverings with bounded index multiplicity.
+
+Required final verdict, with reasons:
+ (i) Is (N), or an obviously equivalent statement, a recognized open problem?
+ (ii) Is it implied or contradicted by a known theorem?
+ (iii) Which two or three tools are most directly usable for lane A, with exact statements?
+
+Output. A memo in Chinese (technical terms in English), with one numbered section per question, then the verdict, then the unverified list, then the RESULT CARD (claim type MEMO).
+
+== FRONTIER NOTE ==
+# Frontier · Lane L (literature) · state at seed (2026-12-07)
+
+## 1. Accepted
+
+No wave 4 claims yet. The references below were checked by the planning
+session at the level of the abstract or the stated theorem only.
+
+They still need checking at the source (theorem number and hypotheses):
+
+- Hough, Ann. of Math. 2015.
+- BBMST: Acta Math. Hungar. 2020 (Theorem 2.1, Lemmas 3.2, 4.1, 4.2 seen in
+  the arXiv text); Invent. Math. 2022; ANT 2021.
+- Hough–Nielsen, Duke 2019.
+- Duan–Ge–Wang–Wang–Xue, arXiv:2611.03290: distortion over nilpotent groups,
+  cosets only; Theorem 1.4 allows repeated indices under summability.
+- arXiv:2611.15110 (odd distinct covering ⇒ `45 ∣ lcm`).
+- arXiv:2607.25628 (odd covering ⇒ lcm > 10000, kernel-checked).
+- Cremona–Koymans, arXiv:2601.03212 (lattice coverings of `Z²`).
+- Garcia–Voloch 1988 (`|G ∩ (G + q)| ≤ 4|G|^{2/3}` for
+  `|G| < (p − 1)/((p − 1)^{1/4} + 1)`).
+- Heath-Brown–Konyagin 2000; Shkredov–Vyugin 2012.
+- Bugeaud–Corvaja–Zannier 2003 (ineffective `gcd(aⁿ − 1, bⁿ − 1) < exp(εn)`).
+- Pan, Acta Arith. 148 (2011) (lower bound for non-`p + 2^a + 2^b`).
+- Crocker, Pacific J. Math. 36 (1971).
+- Platt–Trudgian, arXiv:1610.01672 (Question 2: density for two squares plus
+  at most two powers of 2).
+- Sun, arXiv:1701.05868 (Conjecture 4.1(i) is A303656).
+
+## 2. Under review
+
+None.
+
+## 3. Failed or rejected approaches
+
+None.
+
+## 4. Open sub-questions
+
+Q1–Q8 of lane L (`03_LANES.md`), and the final positioning verdict.
+
+## 5. Next suggested sub-task
+
+R1: the full LIT memo.
+
+== TASK ==
+Answer Q1–Q8 of lane L.
+
+For each question give:
+- a verdict;
+- the exact citation (journal, year, theorem or proposition number, page);
+- the statement with exact hypotheses;
+- whether you verified it in the source.
+
+Keep an "unverified" list. End with the positioning verdict: is (N), or an
+obviously equivalent statement, a recognized open problem, or implied or
+contradicted by a known theorem?
+
+== ATTACHMENTS ==
+- analysis/wave4/_seed/01_PROBLEM_DOSSIER.md
+- analysis/wave4/frontier/L.md

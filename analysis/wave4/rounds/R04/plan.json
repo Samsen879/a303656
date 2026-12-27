@@ -1,0 +1,194 @@
+{
+  "round": "04",
+  "state": "DISPATCHED",
+  "base": "e56a41a8e24da3456ec0b2d91016b7e316f6a47e",
+  "scope_adjustments": [
+    "Convert held A5 slot to a referee under 04 §4; no global tail, no approval assumed.",
+    "Old owner cross-model packets remain reserved; no automatic external submission.",
+    "S4 is the existing C1 fixed-family follow-up, with held sources and large pool excluded."
+  ],
+  "slots": [
+    {
+      "slot": "S1",
+      "lane": "R",
+      "target": "D-INC",
+      "subtask": "REF-DINC",
+      "status": "RUNNING_AT_DISPATCH",
+      "prompt": "analysis/wave4/rounds/R04/S1-R-D-INC/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/A.md",
+          "upload_name": "A.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R03/S1-A-D-INC/original/W4-R03-S1-report.md",
+          "upload_name": "R03-DINC-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R03/S1-A-D-INC/original/W4-R03-S1-card.txt",
+          "upload_name": "R03-DINC-card.txt"
+        },
+        {
+          "path": "analysis/wave4/rounds/R03/X06/VERIFICATION.md",
+          "upload_name": "R03-X06.md"
+        }
+      ],
+      "model": "6 Pro",
+      "sent_at_utc": "2026-12-07T17:43:55.734000Z",
+      "displayed_prompt_filename": "prompt(20261207-174341).txt"
+    },
+    {
+      "slot": "S2",
+      "lane": "A",
+      "target": "D-ARITH",
+      "subtask": "A4",
+      "status": "RUNNING_AT_DISPATCH",
+      "prompt": "analysis/wave4/rounds/R04/S2-A-D-ARITH/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/A.md",
+          "upload_name": "A.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R03/S2-A-D-ARITH/original/W4-R03-S2_D-ARITH.md",
+          "upload_name": "R03-DARITH-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R03/S2-A-D-ARITH/original/W4-R03-S2_RESULT_CARD.txt",
+          "upload_name": "R03-DARITH-card.txt"
+        },
+        {
+          "path": "analysis/wave4/rounds/R03/X06/VERIFICATION.md",
+          "upload_name": "R03-X06.md"
+        }
+      ],
+      "model": "6 Pro",
+      "sent_at_utc": "2026-12-07T17:43:59.495000Z",
+      "displayed_prompt_filename": "prompt(20261207-174343).txt"
+    },
+    {
+      "slot": "S3",
+      "lane": "R",
+      "target": "D-ARITH",
+      "subtask": "REF-DARITH",
+      "status": "RUNNING_AT_DISPATCH",
+      "prompt": "analysis/wave4/rounds/R04/S3-R-D-ARITH/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/A.md",
+          "upload_name": "A.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R03/S2-A-D-ARITH/original/W4-R03-S2_D-ARITH.md",
+          "upload_name": "R03-DARITH-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R03/S2-A-D-ARITH/original/W4-R03-S2_RESULT_CARD.txt",
+          "upload_name": "R03-DARITH-card.txt"
+        },
+        {
+          "path": "analysis/wave4/rounds/R03/X06/VERIFICATION.md",
+          "upload_name": "R03-X06.md"
+        }
+      ],
+      "model": "6 Pro",
+      "sent_at_utc": "2026-12-07T17:44:03.876000Z",
+      "displayed_prompt_filename": "prompt(20261207-174344).txt"
+    },
+    {
+      "slot": "S4",
+      "lane": "C",
+      "target": "EQBASE",
+      "subtask": "C1",
+      "status": "RUNNING_AT_DISPATCH",
+      "prompt": "analysis/wave4/rounds/R04/S4-C-EQBASE/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/C.md",
+          "upload_name": "C.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/S4-C-EQBASE/report.md",
+          "upload_name": "R01-EQBASE-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/S4-C-EQBASE/card.md",
+          "upload_name": "R01-EQBASE-card.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/X06/VERIFICATION.md",
+          "upload_name": "R01-X06.md"
+        }
+      ],
+      "model": "6 Pro",
+      "sent_at_utc": "2026-12-07T17:44:07.927000Z",
+      "displayed_prompt_filename": "prompt(20261207-174346).txt"
+    },
+    {
+      "slot": "S5",
+      "lane": "R",
+      "target": "D-CORR",
+      "subtask": "REF-DCORR",
+      "status": "QUEUED",
+      "prompt": "analysis/wave4/rounds/R04/S5-R-D-CORR/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/A.md",
+          "upload_name": "A.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R03/S5-R-D-CORR/original/W4-R03-S5-REDTEAM-DCORR.md",
+          "upload_name": "R03-DCORR-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R03/S5-R-D-CORR/original/W4-R03-S5-RESULT-CARD.txt",
+          "upload_name": "R03-DCORR-card.txt"
+        },
+        {
+          "path": "analysis/wave4/rounds/R03/X06/VERIFICATION.md",
+          "upload_name": "R03-X06.md"
+        }
+      ]
+    }
+  ]
+}

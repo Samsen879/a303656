@@ -1,0 +1,4 @@
+argv=["timeout", "-k", "5s", "120s", "python3", "-I", "/workspace/work/a303656/analysis/wave4/codex/X04/verify.py", "acp", "/workspace/work/a303656/analysis/wave4/codex/X04/instances/a_6930.json", "--cnf", "a_6930.plain.cnf", "--crt", "a_6930.clean.cnf"]
+PASS frozen all-odd N=24 witness and three adverse mutations
+PASS independent checks for a_6930
+wall_ms=1662 peak_kib=32912 exit=0

@@ -1,0 +1,182 @@
+{
+  "round": "05",
+  "state": "DISPATCHED",
+  "base": "4c441ae5c35faf428b26b2e3d95304f1f6b13754",
+  "scope_adjustments": [
+    "A5 HOLD: replace with first independent referee of eligible R04 Tier A.",
+    "Do not retry capped G6 exact equality, change frozen statements, or submit to Claude.",
+    "Old Tier A second votes remain in owner cross-model queue; reserve S4 for first planned E memo."
+  ],
+  "slots": [
+    {
+      "slot": "S1",
+      "lane": "R",
+      "target": "D-ARITH",
+      "subtask": "REF-DARITH",
+      "status": "RUNNING_AT_DISPATCH",
+      "prompt": "analysis/wave4/rounds/R05/S1-R-D-ARITH/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/A.md",
+          "upload_name": "A.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R04/S2-A-D-ARITH/original/W4-R04-S2_D-ARITH.md",
+          "upload_name": "R04-DARITH-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R04/S2-A-D-ARITH/original/W4-R04-S2_RESULT_CARD.txt",
+          "upload_name": "R04-DARITH-card.txt"
+        },
+        {
+          "path": "analysis/wave4/rounds/R04/X06/VERIFICATION.md",
+          "upload_name": "R04-X06.md"
+        }
+      ],
+      "model": "6 Pro",
+      "sent_at_utc": "2026-12-07T19:59:56.916000Z",
+      "displayed_prompt_filename": "prompt(20261207-195948).txt"
+    },
+    {
+      "slot": "S2",
+      "lane": "A",
+      "target": "D-ARITH",
+      "subtask": "A4",
+      "status": "RUNNING_AT_DISPATCH",
+      "prompt": "analysis/wave4/rounds/R05/S2-A-D-ARITH/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/A.md",
+          "upload_name": "A.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R04/S2-A-D-ARITH/original/W4-R04-S2_D-ARITH.md",
+          "upload_name": "R04-DARITH-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R04/S2-A-D-ARITH/original/W4-R04-S2_RESULT_CARD.txt",
+          "upload_name": "R04-DARITH-card.txt"
+        },
+        {
+          "path": "analysis/wave4/rounds/R04/X06/VERIFICATION.md",
+          "upload_name": "R04-X06.md"
+        }
+      ],
+      "model": "6 Pro",
+      "sent_at_utc": "2026-12-07T20:00:50.380000Z",
+      "displayed_prompt_filename": "prompt(20261207-200044).txt"
+    },
+    {
+      "slot": "S3",
+      "lane": "R",
+      "target": "EQBASE",
+      "subtask": "REF-EQBASE",
+      "status": "RUNNING_AT_DISPATCH",
+      "prompt": "analysis/wave4/rounds/R05/S3-R-EQBASE/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/C.md",
+          "upload_name": "C.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R04/S4-C-EQBASE/original/W4-R04-S4-report.md",
+          "upload_name": "R04-EQBASE-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R04/S4-C-EQBASE/original/W4-R04-S4-RESULT-CARD.txt",
+          "upload_name": "R04-EQBASE-card.txt"
+        },
+        {
+          "path": "analysis/wave4/rounds/R04/X06/VERIFICATION.md",
+          "upload_name": "R04-X06.md"
+        }
+      ],
+      "model": "6 Pro",
+      "sent_at_utc": "2026-12-07T20:00:33.233000Z",
+      "displayed_prompt_filename": "prompt(20261207-200020).txt"
+    },
+    {
+      "slot": "S4",
+      "lane": "E",
+      "target": "PTW-SCOUT",
+      "subtask": "E1-E4",
+      "status": "RUNNING_AT_DISPATCH",
+      "prompt": "analysis/wave4/rounds/R05/S4-E-PTW-SCOUT/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/E.md",
+          "upload_name": "E.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/S3-L-LIT/report.md",
+          "upload_name": "R01-LIT-report.md"
+        }
+      ],
+      "model": "6 Pro",
+      "sent_at_utc": "2026-12-07T20:00:34.678000Z",
+      "displayed_prompt_filename": "prompt(20261207-200028).txt"
+    },
+    {
+      "slot": "S5",
+      "lane": "R",
+      "target": "DESCENT",
+      "subtask": "REF-DESCENT",
+      "status": "QUEUED",
+      "prompt": "analysis/wave4/rounds/R05/S5-R-DESCENT/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/B.md",
+          "upload_name": "B.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/S5-B-DESCENT/report.md",
+          "upload_name": "R01-DESCENT-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/S5-B-DESCENT/card.md",
+          "upload_name": "R01-DESCENT-card.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/X06/VERIFICATION.md",
+          "upload_name": "R01-X06.md"
+        }
+      ]
+    }
+  ]
+}

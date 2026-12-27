@@ -1,0 +1,17 @@
+=== RESULT CARD ===
+Claim ID: W4-R04-S2
+Lane / sub-task / target: A / A4 / D-ARITH
+Headline (one sentence): 从 p>10^7 起，R03 §9 余集中按真实二次根深度与最大余因子选出的 primitive 素数总质量小于 1/3150，λ=1 时小于 1/3500。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 令 S=1+ln(max(k,18)/18)，T=1+ln S，U=1+ln T。对满足 3^(r_p/2)(k+log₃Q)≥3^9 k S T² U² 的剩余不同 p，有 Σ 3^(−k)<1/3150；λ=1 时 <1/3500。一般 k≤14 为空，λ=1 时 k≤18 为空。两分支 (18,6) 的混合 gcd 都精确等于 G₆=13431978358904。完整根 r_p=k 在真实余集中的子预算 <1/211646，λ=1 时 <1/270000。
+Hypotheses / conditions (verbatim): X=10^7；K≥0、J≥1、λ≥1 均为整数；p>X 为不同惰性素数，p|Q_k，H=max(ord_p 9,ord_p 25)=3^k，m=(p−1)/(2H)>1，Q=P⁺(m)。采用报告 §2 的冻结 (*) 与 §2.1 的原六行删除顺序。两阶不等时 r_p=0；两阶都等于 H 时 25≡9^d_p (mod p)，0≤d_p<H，r_p=min(k,v₃(d_p²+2))。不假设 R03 的 4/9。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): ACP 4548059e32dbbec29cc6bf597bea3591698a380c；Wave 3 b8c83cdd85da440eb3ee5064b83f94a16f4ab3fa；W4-R02-S2 冻结接口、W4-R03-S2 §§2、8–9 与 R03-X06 的有界控制，附件标识见 §8；未调用外部定理。
+Proof location (section numbers of this report): §§2–3 为原生阶与矩形乘积，§4.1 为有限桥段，§§5–5.3 为总预算及子预算，§§6–7.2 为端点反模型、首次出现的精确 binomial/cyclotomic gcd 公式及所缺平均，§§8–9 为冻结回放及完整程序。
+Most fragile step: 不同层和不同高位标签只通过分裂理想包含关系合并；二维分部求和切换到第 19 层时必须补足交接费用，即使此前实际质量为零。
+Numerical checks done (what, code location, result): §9 标准库程序复算两对定点混合 gcd、800 个关系深度、3000 个定向积分格及 4372 个抽象坐标；原 217 对、154 个模数仍只留下三个点名素数，深度 1、0、2，原进入阈值、两个端点及周期误差项全部匹配。
+What this does NOT show: 真实第一命中素数未知；真实端点 U¹、未取走余集的总预算、D-TAIL 与 (N) 均未解决。反模型未提供 P 的素性或 P|Q_k。本卡是作者证明，尚无独立 referee 票或人类审查。
+Inputs still missing for the target: 还需对未被 (1) 及冻结规则取走的真实共同因子给出从指定窗口起有效的加权计数；§7.2 的深度平均 (12) 或单层对数乘积 ≤C·3^k/S(k) 都足以处理 U¹ 端点，二者均待证明。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 对 §7 中混合 gcd 的首次出现因子 C*_{u,v}，在 (10c) 补集上证明式 (12) 的中间深度平均，并给出有限桥段费用。
+=== END CARD ===

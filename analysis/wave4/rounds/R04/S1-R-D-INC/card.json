@@ -1,0 +1,60 @@
+{
+  "schema_version": "wave4-card-1",
+  "claim_id": "W4-R04-S1",
+  "round": 4,
+  "slot": "S1",
+  "lane": "R",
+  "subtask": "REF-DINC",
+  "target_id": "D-INC",
+  "session": {
+    "kind": "WEB_PRO",
+    "model": "6 Pro",
+    "started_at": "2026-12-07T17:43:55.734000Z",
+    "ended_at": "2026-12-07T18:02:00.049523Z",
+    "followups": 0
+  },
+  "headline": "ACCEPT — first referee, exact R03 scope only",
+  "claim_type": "REFEREE",
+  "polarity": "NEUTRAL",
+  "depends_on": {
+    "prs": [],
+    "claims": [
+      "W4-R03-S1"
+    ],
+    "repo": [],
+    "external": [
+      "新全素数断言不依赖外部文献定理。历史 R01/R02 报告、额外 single-pin 证书与 Wronskian 原件本次未核，均未用作该断言的前提。"
+    ]
+  },
+  "numerical_checks": [
+    {
+      "what": "Author/reviewer reported controls; not X06 replay",
+      "command": "",
+      "result": "六个 3 主 gcd 为 (56,56)、(56,56)、(1064,1064)。独立 CRT 重建 161 个五阶 norm，24 个绝对值，两方向 gcd 均为 11。七阶行列式位数 1387、1377，gcd=2^26·5^13·7^144；独立 Bézout 常数 gcd=2^4·5^2·7^23。4051 固定 z=6 的原子直方图为 (6360,198,3)，三个二点原子一同二异；已核 40 个带类目标轨道、14 个素数的必要同余数列及 11 个冻结 fibrekit 切片。完整代码和其余小控制见报告。"
+    }
+  ],
+  "suggested_target_status": "PARTIAL",
+  "verification": "NONE",
+  "referee": {
+    "status": "NOT_REQUIRED",
+    "required": 0,
+    "verdicts": []
+  },
+  "ledger": {
+    "route": "META",
+    "subroute": "D-INC",
+    "status": "PENDING",
+    "confidence": "MEDIUM"
+  },
+  "statements": [
+    "无需修正。原卡保留 FINITE COMPUTATION 标签。全素数断言另判 ACCEPT：对每个惯性素数、固定 parity 和固定非零目标，若按素数递增揭示完整主坐标，实际末轮两侧主阶均大于 1 且不等，则每个有效低位原子的完整均匀直积 trace 至多为 2/125。等号恰在 {5,25} 的二点原子取得；4051、c=(0,0)、z=6 在不同原子同时实现同、异大陪集等号。"
+  ],
+  "conditions": [],
+  "proof_location": "Original referee report",
+  "fragile_step": "从 5×25 的三点几何证书返回有序原阶时，必须用 5=max supp(p) 并分别筛 (5,25) 和 (25,5)。1051 的实际末轮为 7，在其完整 5 主层上固定 c=(1,0)、z=107 已有 3/125。",
+  "does_not_show": "受审新主张范围内均无。本票仅计 W4-R03-S1，R01 的 2/27 保留原审查记录。",
+  "missing_inputs": "Second independent referee; any correction requires re-check",
+  "next_subtask": "",
+  "reviewed_claim_id": "W4-R03-S1",
+  "verdict": "ACCEPT"
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "wave4-card-1",
+  "claim_id": "W4-R03-S2",
+  "round": 3,
+  "slot": "S2",
+  "lane": "A",
+  "subtask": "A4",
+  "target_id": "D-ARITH",
+  "session": {
+    "kind": "WEB_PRO",
+    "model": "6 Pro",
+    "started_at": "2026-12-07T15:21:35.225Z",
+    "ended_at": "2026-12-07T16:52:04.227886Z",
+    "followups": 0
+  },
+  "headline": "从 X=10^7 起，真实 top-3 primitive 素因子的一个无界指数子族质量小于 4/9，最大素因子判据另给小于 9/1000 的预算，整数候选法的临界常数为 2e/log 3。",
+  "claim_type": "PROVED",
+  "polarity": "POSITIVE",
+  "depends_on": {
+    "prs": [],
+    "claims": [
+      "W4-R02-S2"
+    ],
+    "repo": [
+      "冻结 dossier §§3–4（ACP 4548059e32dbbec29cc6bf597bea3591698a380c）、W4-R02-S2 §§2、5、6、8 及 R02-X06 有限回执（integration base 9f29a785f7bc03297738410e5e9d609a0dedf71a）；附件摘要见 §9；未调用外部定理。"
+    ],
+    "external": []
+  },
+  "numerical_checks": [
+    {
+      "what": "Reported controls; not intake replay",
+      "command": "",
+      "result": "§11 标准库验证器通过；重算三个素性/阶/零目标证书、准确离散对数、最短关系和首次进入 (*) 的 λ，重放冻结的 217 个增长指数候选、16 个及另 20 个纯幂指数，核验 5,100 个形式系数、窗口组合数及临界常数；未扩大素数筛或整数分解范围。"
+    }
+  ],
+  "suggested_target_status": "PARTIAL",
+  "verification": "SELF_CHECK",
+  "referee": {
+    "status": "PENDING",
+    "required": 2,
+    "verdicts": []
+  },
+  "ledger": {
+    "route": "LOCAL_POSITIVITY",
+    "subroute": "D-ARITH",
+    "status": "PENDING",
+    "confidence": "MEDIUM"
+  },
+  "statements": [
+    "记 E_k=ceil(2000(1+log k)[1+log(1+log k)]^2)。若每个 q|m 要么为素数 1+2·3^a (a≥0)，要么 v_q(m)≥min(12k,E_k)，则 Σ1/H<4/9；m=1 或单个此类生成素数的任意正整次幂时 Σ1/H<1/20。置 w(x)=1/{x(1+log x)[1+log(1+log x)]^2}。m>1、Q=P⁺(m)、a=m/Q 且 [2304(a/φ(a))²+160]Q/(1+log Q)²≤Hw(k)w(a)/100 时 Σ1/H<9/1000；H/min(h_3,h_5)≥243/[k w(k)] 时 Σ1/H<4/405。K=0、J=1 时，m=1 到 λ=741504677411、m⁸≤H 到 λ=12005313824 的整个剩余子和精确等于式 (23) 的三项阶梯。N_k 数 m≤H^(3/2) 的正奇数，其中 q|m、q>Y 且 q−1 去尽 2,3,5 后大于 √k 的不同素数之积至多 √H。固定 M>0、Y=(k/M)^2 时有 lim (log Y)/(k log 3)·log(N_k/H)=1−log(M log 3/2)；等号 M=2e/log 3 的未删减整数计数包络也发散。"
+  ],
+  "conditions": [
+    "X=10^7；p>X 为惰性素数（p≡3 mod 4）；h_3=ord_p(9)、h_5=ord_p(25) 均为 3 的幂，H=max(h_3,h_5)=3^k>1，m=(p−1)/(2H)；实际剩余集另加 R02 S2 的 (*)；所有 log 均为自然对数。"
+  ],
+  "proof_location": "§§2–3.4 为原生窗口预算；§§4–4.6 为其余指数与最大素因子界；§§5–7、10 为有效临界界及整数反例；§8 为三个控制；§§9、11 给缺失输入及验证器。",
+  "fragile_step": "原生 4/9 界须按不同素数的累积乘积做分部求和；临界等号下界须同时保留倾斜分布的质量、可恢复的大素因子及从连续参数向整数偶数层的单向取整。",
+  "does_not_show": "一般 (*) 总量、(N)、A303656 均未解决；整数候选反例没有给出原生 primitive 素数的发散或新的覆盖。",
+  "missing_inputs": "对 §9 明确的剩余不同惰性 p|Q_k，给出从指定窗口起的有效加权上界；若需任意精度，还需覆盖有限桥段的尾模数。",
+  "next_subtask": "对通过 (*) 且未被 §9 的已计费子族覆盖的实际 p|Q_k，利用模 p 的两底数准确阶来约束计数；优先处理 Q=P⁺(m) 超过式 (10c) 的区间。"
+}

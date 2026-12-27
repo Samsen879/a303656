@@ -1,0 +1,59 @@
+{
+  "schema_version": "wave4-card-1",
+  "claim_id": "W4-R02-S2",
+  "round": 2,
+  "slot": "S2",
+  "lane": "A",
+  "subtask": "A4",
+  "target_id": "D-ARITH",
+  "session": {
+    "kind": "WEB_PRO",
+    "model": "6 Pro",
+    "started_at": "2026-12-07T08:57:59.001Z",
+    "followups": 0
+  },
+  "headline": "单轮质量可归约到显式剩余和，且第 3 轮在冻结窗口外满足 m⁸≤H 或 p=2·3ʳ+1 的全部实际零目标质量小于 10⁻⁵。",
+  "claim_type": "PROVED",
+  "polarity": "POSITIVE",
+  "statements": [
+    "按报告 §2 的定义，0≤A(V)−S(V)−Z(V)≤B+[(16Eℓ+12)/r_J+1/J]/λ+1_{ℓ=3}·3/n_X。K=0、J=1 时，对任一固定 λ，被剔除部分有可计算的收敛模数。ℓ=3、c=(1,0) 时实际质量等于 A(V)。X=10⁷ 时，m⁸≤H 子族的质量在 [6377293/205891132094649, 280601755/9059209812164556] 内，并入所有 p=2·3ʳ+1 后仍小于 10⁻⁵。"
+  ],
+  "conditions": [
+    "令 $\\ell$ 为奇素数，$X\\ge2$ 为实数，$K,J,\\lambda$ 为整数，满足 $K\\ge0$、$J\\ge1$、$\\lambda\\ge1$。令 $V$ 为任意有限个互异素数 $p>X,\\ p>3,\\ p\\equiv3\\pmod4,\\ \\operatorname{top}(p)=\\ell$ 的集合，且 $c\\in\\{0,1\\}^2$。"
+  ],
+  "depends_on": {
+    "prs": [],
+    "claims": [],
+    "repo": [
+      "4548059e32dbbec29cc6bf597bea3591698a380c"
+    ],
+    "external": [
+      "ACP 定义 4548059e32dbbec29cc6bf597bea3591698a380c 和冻结 fibrekit。W4-R01-S1 与 X06 仅提供窗口和反控制的出处。证明自足，未使用外部定理或 S1 的条件扩展。"
+    ]
+  },
+  "proof_location": "§§2–5 给出单轮不等式、逐项预算和筛证明。§6 给出有效归约、准确阶计数及取等。§7 说明有效性缺口。§8 给出窗口实例、整数证书和完整验证器。",
+  "fragile_step": "两条一次式的平方筛需按不同禁余类计误差。带符号 packing 需同时排除分子等于分母及其相反数的模 p 碰撞。",
+  "numerical_checks": [
+    {
+      "what": "Author receipt, independent replay pending",
+      "command": "",
+      "result": "§8 和 W4-R02-S2_verify.py。保留 86,093,443 的两个 3¹⁶ 阶；217 个指数对恰有三个命中；172 个指定指数全通过归入 m⁸≤H 的检验；另核对 16 个纯幂候选、有序 primitive 桶、两种筛权、零目标与非零目标。全部 PASS。"
+    }
+  ],
+  "does_not_show": "一般剩余和的有效总上界、未截断 distorted second moment、(N) 和 A303656 均未解决。",
+  "missing_inputs": "对 §2 (*) 内、从给定 X 开始的不同惰性 primitive 素因子作有效加权计数，或给出能覆盖未知起点及中间例外的同等预算。",
+  "suggested_target_status": "PARTIAL",
+  "next_subtask": "固定 ℓ=3，将 §6 的 Q_k 限制到 (*)，证明其不同惰性素因子计数具有从 X=10⁷ 开始的可核验加权余量。",
+  "verification": "SELF_CHECK",
+  "referee": {
+    "status": "PENDING",
+    "required": 2,
+    "verdicts": []
+  },
+  "ledger": {
+    "route": "LOCAL_POSITIVITY",
+    "subroute": "D-ARITH",
+    "status": "PENDING",
+    "confidence": "MEDIUM"
+  }
+}

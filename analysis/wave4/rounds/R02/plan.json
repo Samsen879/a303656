@@ -1,0 +1,186 @@
+{
+  "round": "02",
+  "state": "IN_PROGRESS",
+  "base": "ea6542a25829f0d6f7da36ef7debf1b8bdb65c94",
+  "hold": [
+    "S1 §10 global extension; N-COND/N-FULL assembly",
+    "unapproved large numerical replay",
+    "source-policy provenance pending"
+  ],
+  "slots": [
+    {
+      "slot": "S1",
+      "lane": "A",
+      "target": "D-CORR",
+      "subtask": "A3",
+      "status": "RUNNING",
+      "prompt": "analysis/wave4/rounds/R02/S1-A-D-CORR/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/A.md",
+          "upload_name": "A.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md",
+          "upload_name": "D-CRIT-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/S2-A-D-INC/report.md",
+          "upload_name": "D-INC-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/X06/VERIFICATION.md",
+          "upload_name": "X06-VERIFICATION.md"
+        }
+      ],
+      "model": "6 Pro",
+      "sent_at": "2026-12-07T08:57:53.985Z"
+    },
+    {
+      "slot": "S2",
+      "lane": "A",
+      "target": "D-ARITH",
+      "subtask": "A4",
+      "status": "RUNNING",
+      "prompt": "analysis/wave4/rounds/R02/S2-A-D-ARITH/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/A.md",
+          "upload_name": "A.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md",
+          "upload_name": "D-CRIT-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/X06/VERIFICATION.md",
+          "upload_name": "X06-VERIFICATION.md"
+        }
+      ],
+      "model": "6 Pro",
+      "sent_at": "2026-12-07T08:57:59.001Z"
+    },
+    {
+      "slot": "S3",
+      "lane": "R",
+      "target": "D-CRIT",
+      "subtask": "R1-DCRIT",
+      "status": "RUNNING",
+      "prompt": "analysis/wave4/rounds/R02/S3-R-D-CRIT/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/A.md",
+          "upload_name": "A.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md",
+          "upload_name": "D-CRIT-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/S1-A-D-CRIT/card.md",
+          "upload_name": "D-CRIT-card.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/X06/VERIFICATION.md",
+          "upload_name": "X06-VERIFICATION.md"
+        }
+      ],
+      "model": "6 Pro",
+      "sent_at": "2026-12-07T08:56:59.294Z"
+    },
+    {
+      "slot": "S4",
+      "lane": "R",
+      "target": "D-INC",
+      "subtask": "R1-DINC",
+      "status": "RUNNING",
+      "prompt": "analysis/wave4/rounds/R02/S4-R-D-INC/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/A.md",
+          "upload_name": "A.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/S2-A-D-INC/report.md",
+          "upload_name": "D-INC-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/S2-A-D-INC/card.md",
+          "upload_name": "D-INC-card.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/X06/VERIFICATION.md",
+          "upload_name": "X06-VERIFICATION.md"
+        }
+      ],
+      "model": "6 Pro",
+      "sent_at": "2026-12-07T08:57:34.721Z"
+    },
+    {
+      "slot": "S5",
+      "lane": "R",
+      "target": "D-INC",
+      "subtask": "REDTEAM-DINC",
+      "status": "QUEUED",
+      "prompt": "analysis/wave4/rounds/R02/S5-R-D-INC/prompt.txt",
+      "attachments": [
+        {
+          "path": "analysis/wave4/_seed/01_PROBLEM_DOSSIER.md",
+          "upload_name": "01_PROBLEM_DOSSIER.md"
+        },
+        {
+          "path": "analysis/wave4/frontier/A.md",
+          "upload_name": "A.md"
+        },
+        {
+          "path": "analysis/wave4/tools/fibrekit.py",
+          "upload_name": "fibrekit.py"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/S2-A-D-INC/report.md",
+          "upload_name": "D-INC-report.md"
+        },
+        {
+          "path": "analysis/wave4/rounds/R01/S2-A-D-INC/card.md",
+          "upload_name": "D-INC-card.md"
+        },
+        {
+          "path": "analysis/wave4/codex/X01/SUMMARY.md",
+          "upload_name": "X01-SUMMARY.md"
+        }
+      ]
+    }
+  ]
+}
