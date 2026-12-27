@@ -2113,3 +2113,21 @@ Inputs still missing for the target: 对 (336) 证明全截断的算术估计。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 在 3 的首轮直接按到期权折算非齐次项，减少分表损失。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-140
+Lane / sub-task / target: A / 同阶矩中的重复 top 幂 / N-COND
+Headline (one sentence): 沿完整 top 幂限制共同阶下标，可以在 (529) 的原价内按 (677)–(681) 增删两型，并将顶幂高于一次时的非零型缺口进一步集中到具体阶对。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): POWERSTRIP §§1–3 全部六行，(681) 可整组判定。(683) 的下端后，对每个 $\epsilon>0$，$Q\ge D^{z_0+\epsilon}$ 时可移出所列类型。$a\ge A\ge2$ 的所有非零型可取 (678)，$A=6,16$ 时分别 $4/5,96/125$。$a=2$ 时，若两轴都含 $Q$，非零型可取 $4/5$；一轴少一个 $q$ 时零型也可取 $4/5$，非零型在 $5/6$ 一行还需余下的同阶情形 (680)。合计另付 $<2^{-34}$ 范数，在 TOPPOWER 原 $.0000011$ 以内。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 本篇只用其中第一族 $(1,1,1)$。原 (12)、schedule C、同一整个新旧历史、固定 parity、每颗一次指定目标。惰性 $p>2^{39}$，$D=[h,g],k=D/(h,g),q=P^+(D),Q=q^a\Vert D,r=D/Q,U=q^b=(k,Q),a\ge2,Q\ge r,B=\lfloor\lg D\rfloor\ge512$。每个 $(B,s_0,a,b)$ 每行按 (681) 选一对参数，I 只能用一版，V 只按 (680) 前后的删项规则。其余各笔保留原有假设。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P-NTAIL-360 (M2)，P-GRH-85、100、124、139。
+Proof location (section numbers of this report): POWERSTRIP.md §§1–5。
+Most fragile step: (688) 的弱界不按不同 q 重付。I 在已有矩估计的距离集合中同乘 Q，III 固定阶比已定 q。按 (529) 合并同阶权后先对 b 和行收 $6(B+1)$，再按 t 计跨组 Cauchy。
+Numerical checks done (what, code location, result): code/powerstrip.py 核 1998 个 a 的端点、有限常数表、77830 颗惰性素数。powerpartial.py 有 834367 个定向候选及 12 颗证书，partialhit.cpp 在 $p=14112071$ 的四类各计 633631943 对，最大非零表示数都为 70。
+What this does NOT show: 未排除 (680) 的组，未解决 $a=1$ 或两轴都含完整顶幂的零型一般情形。P-GRH-123 仍相容。
+Inputs still missing for the target: 真实 $a=1$ 等候选在全部有限截断的余表估计。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在 (529) 保留 r 的形状筛，特别考察一次 top 下仍含大幂的低位部分。
+=== END CARD ===
