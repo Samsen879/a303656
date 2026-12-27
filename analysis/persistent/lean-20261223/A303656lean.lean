@@ -190,3 +190,11 @@ public import A303656lean.R4Replay
 public import A303656lean.Dickman
 public import A303656lean.PS02
 public import A303656lean.PSExample
+public import A303656lean.PSRange
+public import A303656lean.PrimeLog
+public import A303656lean.ExactOrders
+public import A303656lean.Tilt
+public import A303656lean.Rankin
+public import A303656lean.LemmaEight
+public import A303656lean.LemmaExample
+public import A303656lean.CutoffExample

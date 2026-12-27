@@ -1,4 +1,25 @@
 {
-  "inputs": [],
-  "samples": ["ps-output.md"]
+  "inputs": [
+    {
+      "title": "G1 · 一致常数的构造",
+      "source": "见 (PS) 修正稿第 78–163 行及上面逐项摘录。令 L=log y。在 L≥exp(10)、y≥x₀ 时，合法范围给出 768A，远端分别给出 3 和 3648 exp(28)。对任何其余 y=n+5，先支付截止到 anchor x₀+5 的全整数倒数和，再把光滑条件放宽到 max n (anchor x₀)+5。由此见 B 不依赖 n 或所选有限素数集。B 的表达式依赖 PS02 的未知常数，不给出其数值证书。",
+      "definitions": [
+        [
+          "PSRange",
+          "shell gap goodPrime"
+        ],
+        [
+          "Tilt",
+          "tilt mass tiltVal tiltLog"
+        ],
+        [
+          "LemmaEight",
+          "largeCharge anchor witnessB"
+        ]
+      ]
+    }
+  ],
+  "samples": [
+    "ps-output.md"
+  ]
 }

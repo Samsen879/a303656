@@ -5571,5 +5571,206 @@
       "Small.ps_seven"
     ],
     "test": "x=7、y=5 时直接检查下端、非空计数、A=2 的局部上界和主项的上界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.ps_range",
+    "refs": [
+      "PS:102-126"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。L=log y，L≥exp(10)。单位 log 区间的末端可能比 log X₀ 大 1，也证明了这个放大后的范围。用 ρ 的二次衰减代替因子更小的阶乘衰减，每段对上界的贡献由 768A·(L/(L+k)−L/(L+k+1)) 控制。上端求和 ≤768A，不要求换序或极限。",
+    "examples": [
+      "Small.band7",
+      "Small.ps_seven"
+    ],
+    "test": "用 L=exp 10、z=L+1 检验范围；另用 y=5、p=7 检验首段归类和 A=2 下单段的实际不等式。后者不要求大参数，未把它用于统一范围。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.ps_near",
+    "refs": [
+      "PS:102-126"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。L=log y，L≥exp(10)。单位 log 区间的末端可能比 log X₀ 大 1，也证明了这个放大后的范围。用 ρ 的二次衰减代替因子更小的阶乘衰减，每段对上界的贡献由 768A·(L/(L+k)−L/(L+k+1)) 控制。上端求和 ≤768A，不要求换序或极限。",
+    "examples": [
+      "Small.band7",
+      "Small.ps_seven"
+    ],
+    "test": "用 L=exp 10、z=L+1 检验范围；另用 y=5、p=7 检验首段归类和 A=2 下单段的实际不等式。后者不要求大参数，未把它用于统一范围。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.prime_count_product",
+    "refs": [
+      "PS:88-100"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L4–13（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。有限素数集上由 ∑log p≤t log 5 得个数≤3t。p≤t² 时注入 j=(p−1)/t∈[1,t]，其余直接用个数界，总和≤(4+log t)/t。t=1 也覆盖。",
+    "examples": [
+      "Small.exact31",
+      "Small.orders7"
+    ],
+    "test": "p=31 的阶为 3，检验大于 t² 的分支。p=7 的阶为 6，落在较小分支。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.exact_reciprocals",
+    "refs": [
+      "PS:88-100"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L4–13（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。有限素数集上由 ∑log p≤t log 5 得个数≤3t。p≤t² 时注入 j=(p−1)/t∈[1,t]，其余直接用个数界，总和≤(4+log t)/t。t=1 也覆盖。",
+    "examples": [
+      "Small.exact31",
+      "Small.orders7"
+    ],
+    "test": "p=31 的阶为 3，检验大于 t² 的分支。p=7 的阶为 6，落在较小分支。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.far_low",
+    "refs": [
+      "PS:128-136"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L33–43（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。所有小阶素数均整除 ∏_{j≤T}(5ʲ−1)，T=⌊√X₀⌋。用乘积≤5^(T²) 和 log p≥log 2 得常数 3。较原文的 1/log X₀ 弱，足够一致有界。",
+    "examples": [
+      "Small.far31",
+      "Small.far5"
+    ],
+    "test": "z=log 3、p=31，严格大于 exp(2z)=9，阶刚好等于 exp z，实际参与小阶和。同取 y=5 再验证 829、1171 都超过实际截断，阶 9 和 45 分处两侧。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.prime_log",
+    "refs": [
+      "PS:144-154"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L51–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用 Legendre 阶乘赋值和 y!≤yʸ 得 ∑_{p≤y} log p/p≤2log y。用有限除数和、剥去一个素因子后的单射和对数矩控制，代替 Euler 乘积微分。ε=1/(2L)，对任意有限子集不漏素数幂。",
+    "examples": [
+      "Small.order257",
+      "Small.far257",
+      "Small.tilt45"
+    ],
+    "test": "256=2⁸，y=5 时有实际光滑阶 256，验证 p=257 的大阶段和其阈值。对 N=45 的全部除数，验证两个素因子均 ≤5、加权质量严格超过 1 以及三项估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.tilt_log_le",
+    "refs": [
+      "PS:144-154"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L51–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用 Legendre 阶乘赋值和 y!≤yʸ 得 ∑_{p≤y} log p/p≤2log y。用有限除数和、剥去一个素因子后的单射和对数矩控制，代替 Euler 乘积微分。ε=1/(2L)，对任意有限子集不漏素数幂。",
+    "examples": [
+      "Small.order257",
+      "Small.far257",
+      "Small.tilt45"
+    ],
+    "test": "256=2⁸，y=5 时有实际光滑阶 256，验证 p=257 的大阶段和其阈值。对 N=45 的全部除数，验证两个素因子均 ≤5、加权质量严格超过 1 以及三项估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.mass_bound",
+    "refs": [
+      "PS:144-154"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L51–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用 Legendre 阶乘赋值和 y!≤yʸ 得 ∑_{p≤y} log p/p≤2log y。用有限除数和、剥去一个素因子后的单射和对数矩控制，代替 Euler 乘积微分。ε=1/(2L)，对任意有限子集不漏素数幂。",
+    "examples": [
+      "Small.order257",
+      "Small.far257",
+      "Small.tilt45"
+    ],
+    "test": "256=2⁸，y=5 时有实际光滑阶 256，验证 p=257 的大阶段和其阈值。对 N=45 的全部除数，验证两个素因子均 ≤5、加权质量严格超过 1 以及三项估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.smooth_rankin",
+    "refs": [
+      "PS:138-163"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L44–78（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。有限阶集合嵌入其乘积的除数集，保留所有重数。t>exp(4L log L) 时 exp(log t/(2L))≥L²。取原文一半的指数，只得到常数量级，仍得统一常数 3648 exp(28)。",
+    "examples": [
+      "Small.far257",
+      "Small.far5"
+    ],
+    "test": "取 p=257，乘法阶为 256。验证 log 5 的界以及大阶阈值的严格不等式，代入非空单元素集合。同取 y=5 再验证 829、1171 都超过实际截断，阶 9 和 45 分处两侧。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.far_high",
+    "refs": [
+      "PS:138-163"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L44–78（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。有限阶集合嵌入其乘积的除数集，保留所有重数。t>exp(4L log L) 时 exp(log t/(2L))≥L²。取原文一半的指数，只得到常数量级，仍得统一常数 3648 exp(28)。",
+    "examples": [
+      "Small.far257",
+      "Small.far5"
+    ],
+    "test": "取 p=257，乘法阶为 256。验证 log 5 的界以及大阶阈值的严格不等式，代入非空单元素集合。同取 y=5 再验证 829、1171 都超过实际截断，阶 9 和 45 分处两侧。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.primeTail_of_bound",
+    "refs": [
+      "PS:78-86",
+      "PS:102-117",
+      "PS:154-163"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。对底数 5 和整数 y=n+5 证明所有有限子和统一有界。B 由 witnessB 给出。小 y 升至统一锚点，漏出的前缀以全部整数的调和和支付，覆盖了 PS 的未知起点 x₀。",
+    "examples": [
+      "Small.small_B",
+      "Small.ps_seven",
+      "Small.far31",
+      "Small.far257",
+      "Small.far5"
+    ],
+    "test": "A=2、x₀=7、y=5 时核对 {7,31,257} 全部成员及 B 的有限结论。另检验 PS 单点和两个非空阶分支。统一 PS02 仍为显式前提。同取 y=5 再验证 829、1171 都超过实际截断，阶 9 和 45 分处两侧。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.primeTail_of_PS02",
+    "refs": [
+      "PS:78-86",
+      "PS:102-117",
+      "PS:154-163"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。对底数 5 和整数 y=n+5 证明所有有限子和统一有界。B 由 witnessB 给出。小 y 升至统一锚点，漏出的前缀以全部整数的调和和支付，覆盖了 PS 的未知起点 x₀。",
+    "examples": [
+      "Small.small_B",
+      "Small.ps_seven",
+      "Small.far31",
+      "Small.far257",
+      "Small.far5"
+    ],
+    "test": "A=2、x₀=7、y=5 时核对 {7,31,257} 全部成员及 B 的有限结论。另检验 PS 单点和两个非空阶分支。统一 PS02 仍为显式前提。同取 y=5 再验证 829、1171 都超过实际截断，阶 9 和 45 分处两侧。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.A2_of_PS02",
+    "refs": [
+      "A2:9-10",
+      "PS:7-27"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L36–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12) 与 [原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。在 PS02 条件下调用原有底数 5 的引理 8 接口。零集等式为 Haar 几乎处处等式，两方向都保留原 LP 的全称量词。未给出 LP 的无条件证明。",
+    "examples": [
+      "Small.ps_seven",
+      "Small.small_B",
+      "Small.frozen147",
+      "Small.profinite120"
+    ],
+    "test": "上游计数以 x=7、y=5 对照，尾和用实际 {7,31,257}，条件二阶矩取模 147，模 120 取实际投影和柱集质量。不能由有限例子断言统一的 PS02 假设。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.POS_iff_LP_of_PS02",
+    "refs": [
+      "A2:9-10",
+      "PS:7-27"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L36–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12) 与 [原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。在 PS02 条件下调用原有底数 5 的引理 8 接口。零集等式为 Haar 几乎处处等式，两方向都保留原 LP 的全称量词。未给出 LP 的无条件证明。",
+    "examples": [
+      "Small.ps_seven",
+      "Small.small_B",
+      "Small.frozen147",
+      "Small.profinite120"
+    ],
+    "test": "上游计数以 x=7、y=5 对照，尾和用实际 {7,31,257}，条件二阶矩取模 147，模 120 取实际投影和柱集质量。不能由有限例子断言统一的 PS02 假设。"
   }
 ]

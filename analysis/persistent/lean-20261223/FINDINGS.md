@@ -41,3 +41,9 @@
 [A2 报告 PDF 第 8 页式 (7)](../../triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8) 把下端写为 exp(√(log x) · log log x)，并称原文的根号只覆盖 log x。[修正说明](../../triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L26) 和 [Wave 3 R2](../../wave3/R2/card.md#L10) 给出的原下端是 exp(√(log x · log log x))。当 log log x ≥ 1 时，前一个条件更强，不能把它当作原定理的完整适用范围。核对时还须保留 x 的上截断，不能在其外继续调用光滑阶计数。
 
 [2026-11-14 的 R2 PDF 第 1 页](../../triage_wave_2026_11_14/source/full_reports/A303656_R2_referee_report.pdf#page=1) 限定了自己的审稿范围，只涉及有限局部障碍等结论。它没有核验 PS02 或整数窗口的 L² 转移。本文的零集结论参照 Wave 3 R2，整数窗口参照 [Wave 3 R1](../../wave3/R1/card.md#L17-L21)。
+
+### G1 对统一性的处理
+
+[AC.Tail.ps_band](A303656lean/PSRange.lean) 在区间右端调用 PS，最后一个区间可能越过文中 X₀。若 L=log y≥exp(10)，[ps_range](A303656lean/PSRange.lean) 已验证 log x≤8L log L+1 仍合法。超出原截断的两段 [far_low](A303656lean/ExactOrders.lean) 和 [far_high](A303656lean/LemmaEight.lean) 均不调用 PS。此处只要上界一致，无需原文的衰减速度。
+
+[AC.Tail.primeTail_of_bound](A303656lean/LemmaEight.lean) 给出的 B 依赖原文隐常数 A 和起点 x₀。对任意 y=n+5 先按单个固定门槛分割，前缀用调和和控制，大素数的光滑条件可以向上放宽。这样包含全部小参数，不需要对每个小 y 再假设 Euler 乘积的导数界。按 [修正稿](../../triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L163) 的范围，形式化中未发现还需补充的输入。

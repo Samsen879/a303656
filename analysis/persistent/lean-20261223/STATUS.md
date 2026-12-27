@@ -1,12 +1,12 @@
-G0 DONE。G1 PARTIAL，已构造 Dickman 函数并写出 PS02，正在证明引理 8。
+G0、G1 DONE。A2 和 POS ↔ LP 已归约到 PS02。G2 正在验证完整 W 的一阶矩。
 
 |目标|状态|主定理或检查|剩余前提|
 |---|---|---|---|
 |G0|DONE|[构建和五项复核](TOOLCHAIN.md)，1432 个证明体|无|
-|G1|PARTIAL|AC.Dickman.renewal、AC.Dickman.decay、AC.Tail.psMain_upper|待由 AC.Tail.PS02 推出 PrimeTail|
-|G2|NOT STARTED|AC.Limit.First|原始 W 的一阶矩|
+|G1|DONE|[AC.Tail.primeTail_of_bound、AC.Tail.A2_of_PS02、AC.Tail.POS_iff_LP_of_PS02](A303656lean/LemmaEight.lean)|[AC.Tail.PS02](A303656lean/PS02.lean)，修正后的固定底数 5 估计|
+|G2|PARTIAL|AC.Limit.First|固定剩余类的格点计数、指数平均及原 domain 过渡|
 |G3|NOT STARTED|AC.Limit.Second|原始 W 的二阶矩|
-|G4|NOT STARTED|AC.Limit.from_inputs|PrimeTail、First、Second、OldCertificate、TailCondition|
+|G4|NOT STARTED|AC.Limit.from_inputs|PS02、First、Second、OldCertificate、TailCondition|
 |G5|NOT STARTED|尝试去除外部输入|G1–G4 完成后启动|
 
 ## 上轮结果（详见 [原报告](REPORT_R1.md)）

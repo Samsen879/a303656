@@ -514,3 +514,4 @@
 - 20:08–21:06　PSRange.lean 通过单文件检查。20:09 执行服务再次断开（HTTP 502），上次 audit 和定向构建没有完成结果。会话内保存 G1 剩余证明草稿，按已推送提交和 lock 引用的 Mathlib 源码只读核对定义，预备后续格点计数的草稿。恢复时分支、工作树和构建产物均保留。没有在断开时提交或变更环境。
 - 21:06–21:08　重启 audit --incremental，.lake 中没有上次的结果缓存。G1b,c 的定向构建通过，另检查同一个 y=5 的实际界外样本。先按 G1a 的主入口和文档记录前一子结果，继而纳入 G1b,c。
 - 21:12　G1a 默认 lake --wfail build 18871 jobs。audit --incremental 用时 359 秒，416 条陈述，536 项公理全部重新检查。check_sources --core 通过 714 段文本、166 段 PDF、123 个实例及 323 个隔离声明。
+- 21:12–21:13　G1a 已提交 73de08c50。G1b,c 加入总入口。PSRange 检查分段末端，ExactOrders 给出两个阶区间的估计，PrimeLog、Tilt、Rankin 在任意有限除数集上证明光滑阶界，LemmaEight 将所有 y=n+5 归入显式常数。新实例包括 y=5、p=829,1171 的真实界外划分和 N=45 的质量界。lake --wfail build 18887 jobs，ps_sample --check，audit 430 条陈述和 558 项公理，check_sources --core 734 段文本、182 段 PDF、131 个实例、323 个隔离声明通过。G1 DONE，PS02 未证。

@@ -80,7 +80,23 @@ def document(rows):
     for y in (5, 7, 10, 50, 100, 500, 1000, 10000, 100000, 1000000):
         good = [p for p, l in rows if l <= y < p]
         mass = fsum(1 / p for p in good)
+        assert 0 < mass < 1
         lines.append(f"|{y}|{len(good)}|{mass:.10f}|")
+    # Use a lower bound on witnessB, avoiding evaluation of exp(exp 10).
+    # This compares finite sums with the displayed constant only.
+    Bmin = 1 + exp(10) + 768*2 + 3 + 3648*exp(28)
+    lines += ["", "用 A=2、x₀=7 代入 AC.Tail.witnessB。由于向上取整不减小数值，"
+        "B≥1+exp(10)+1536+3+3648 exp(28)，右端约为 "
+        f"{Bmin:.6g}。只计算这个下界，避免在机器浮点数上直接构造双重指数。"
+        "表中各项均小于 1，从而小于 B。这个代入没有确定原定理的 A 或起点。",
+        "", "y=5 时实际分界为 X₀≈458.17849、√X₀≈21.40510。"
+        "另按同一截断核验 Lean 实例。7 落在第一段，829 和 1171 落在远端。"]
+    L = log(5)
+    cutoff = exp(8*L*log(L))
+    for p, t in [(7, 6), (31, 3), (257, 256), (829, 9), (1171, 45)]:
+        assert p in {q for q, l in rows if q <= 1171 and l <= 5}
+        assert pow(5, t, p) == 1 and all(pow(5, j, p) != 1 for j in range(1, t))
+    assert 7 < cutoff < 829 < 1171 and 9 <= sqrt(cutoff) < 45
     lines += ["", "计数为整数，实函数和倒数和为双精度近似。这些样本不能验证无穷尾部、"
               "任意实参数的一致估计或任何数值证书。"]
     return "\n".join(lines) + "\n"

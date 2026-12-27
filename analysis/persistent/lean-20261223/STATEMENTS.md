@@ -19518,3 +19518,1076 @@ Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确
 由 Mathlib 的 Chebyshev.pi_le_log4_mul_div 和 Dickman 衰减给出 π(x)≤8x/log x 及原主项 ≤256x log y/(log x)²。此处还未用 PS02。
 
 实例见 `AC.Small.ps_seven`。
+
+## F8 · `AC.Tail.ps_range`
+
+[`A303656lean/PSRange.lean` L34](A303656lean/PSRange.lean#L34)
+
+```lean
+theorem ps_range {L z : ℝ} (hL : exp 10 ≤ L) (hl : L ≤ z)
+    (hu : z ≤ 8 * L * log L + 1) :
+    exp (√(log (exp z) * log (log (exp z)))) ≤ exp L
+```
+
+```text
+@AC.Tail.ps_range : ∀ {L z : ℝ},
+  Real.exp 10 ≤ L →
+    L ≤ z →
+      z ≤ 8 * L * Real.log L + 1 → Real.exp √(Real.log (Real.exp z) * Real.log (Real.log (Real.exp z))) ≤ Real.exp L
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L102–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L102-L126)
+
+~~~~text
+### 3.2 PS 的实际合法截断
+
+对充分大的 \(y\)，令 \(L=\log y\) 和
+
+\[
+ X_0=y^{8\log\log y}=\exp(8L\log L).
+\]
+
+PS 的实际 range 在整个 \(y\le x\le X_0\) 成立，因为
+
+\[
+ \log X_0\log\log X_0
+ =8L\log L\cdot\log(8L\log L)=o(L^2).
+\]
+
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。L=log y，L≥exp(10)。单位 log 区间的末端可能比 log X₀ 大 1，也证明了这个放大后的范围。用 ρ 的二次衰减代替因子更小的阶乘衰减，每段对上界的贡献由 768A·(L/(L+k)−L/(L+k+1)) 控制。上端求和 ≤768A，不要求换序或极限。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L14–32 原文摘录</summary>
+
+~~~~text
+14 | 第二步：文献范围内的区间。 对充分大的 y，取
+15 |                                    X0 = y 8 log log y .
+16 |  p                                 p
+17 | 有 log X0 log log X0 = o(log y)。 函数 log t log log t 最终单调，故 (7) 对所有 y ≤ t ≤ X0 同
+18 | 时成立。由 (8)、 π(t)
+19 |  t/ log t 与 partial summation，
+20 |                           X              Z X0
+21 |                                 1               ϱ(log t/(2 log y))
+22 |
+23 | b 1 +                           dt
+24 |                                 p         y             t log y
+25 |                          y<p≤X0
+26 |                       P + (ordp b)≤y
+27 |                                                           Z ∞             !
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.band7`、`AC.Small.ps_seven`。
+
+## F8 · `AC.Tail.ps_near`
+
+[`A303656lean/PSRange.lean` L141](A303656lean/PSRange.lean#L141)
+
+```lean
+theorem ps_near {A x₀ L : ℝ} {n : ℕ} (ha : 0 < A) (hps : PSBound A x₀)
+    (hL : exp 10 ≤ L) (hn : exp L = ↑(n+5:ℕ)) (hx : x₀ ≤ exp L)
+    (s : Finset ℕ) (hs : ∀ p ∈ s, goodPrime n p ∧ log p ≤ 8*L*log L) :
+    ∑ p ∈ s, 1/(p:ℝ) ≤ 768 * A
+```
+
+```text
+@AC.Tail.ps_near : ∀ {A x₀ L : ℝ} {n : ℕ},
+  0 < A →
+    AC.Tail.PSBound A x₀ →
+      Real.exp 10 ≤ L →
+        Real.exp L = ↑(n + 5) →
+          x₀ ≤ Real.exp L →
+            ∀ (s : Finset ℕ),
+              (∀ p ∈ s, AC.Tail.goodPrime n p ∧ Real.log ↑p ≤ 8 * L * Real.log L) → ∑ p ∈ s, 1 / ↑p ≤ 768 * A
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L102–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L102-L126)
+
+~~~~text
+### 3.2 PS 的实际合法截断
+
+对充分大的 \(y\)，令 \(L=\log y\) 和
+
+\[
+ X_0=y^{8\log\log y}=\exp(8L\log L).
+\]
+
+PS 的实际 range 在整个 \(y\le x\le X_0\) 成立，因为
+
+\[
+ \log X_0\log\log X_0
+ =8L\log L\cdot\log(8L\log L)=o(L^2).
+\]
+
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。L=log y，L≥exp(10)。单位 log 区间的末端可能比 log X₀ 大 1，也证明了这个放大后的范围。用 ρ 的二次衰减代替因子更小的阶乘衰减，每段对上界的贡献由 768A·(L/(L+k)−L/(L+k+1)) 控制。上端求和 ≤768A，不要求换序或极限。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L14–32 原文摘录</summary>
+
+~~~~text
+14 | 第二步：文献范围内的区间。 对充分大的 y，取
+15 |                                    X0 = y 8 log log y .
+16 |  p                                 p
+17 | 有 log X0 log log X0 = o(log y)。 函数 log t log log t 最终单调，故 (7) 对所有 y ≤ t ≤ X0 同
+18 | 时成立。由 (8)、 π(t)
+19 |  t/ log t 与 partial summation，
+20 |                           X              Z X0
+21 |                                 1               ϱ(log t/(2 log y))
+22 |
+23 | b 1 +                           dt
+24 |                                 p         y             t log y
+25 |                          y<p≤X0
+26 |                       P + (ordp b)≤y
+27 |                                                           Z ∞             !
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.band7`、`AC.Small.ps_seven`。
+
+## F8 · `AC.Tail.prime_count_product`
+
+[`A303656lean/ExactOrders.lean` L15](A303656lean/ExactOrders.lean#L15)
+
+```lean
+theorem prime_count_product {N u : ℕ} (hn : 0 < N) (hu : N ≤ 5^u)
+    (s : Finset ℕ) (hs : ∀ p ∈ s, Nat.Prime p ∧ p ∣ N) :
+    (s.card:ℝ) ≤ 3*u
+```
+
+```text
+@AC.Tail.prime_count_product : ∀ {N u : ℕ},
+  0 < N → N ≤ 5 ^ u → ∀ (s : Finset ℕ), (∀ p ∈ s, Nat.Prime p ∧ p ∣ N) → ↑s.card ≤ 3 * ↑u
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L88–100](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L88-L100)
+
+~~~~text
+### 3.1 Exact-order harmonic estimate
+
+固定 \(t\ge2\)，把 order 恰为 \(t\) 的 primes 排为 \(p_1<\cdots<p_J\)。因为 \(p_j\equiv1\pmod t\)，所以 \(p_j\ge jt+1\)；又因 \(\prod_jp_j\mid b^t-1\)，所以
+\(J\log(t+1)\le t\log b\)。因此
+
+\[
+ \sum_{\operatorname{ord}_p b=t}\frac1p
+ \le\frac{1+\log(\max(1,J))}{t}
+ \ll_b\frac{\log(2t)}t.
+ \tag{E}
+\]
+
+\(t=1\) 只涉及 \(b-1\) 的有限 prime factors，可另吸收。
+~~~~
+
+[原文 PDF 第 9 页 L4–13（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。有限素数集上由 ∑log p≤t log 5 得个数≤3t。p≤t² 时注入 j=(p−1)/t∈[1,t]，其余直接用个数界，总和≤(4+log t)/t。t=1 也覆盖。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L4–13 原文摘录</summary>
+
+~~~~text
+ 4 | 证明的第一步：exact order。 对 t ≥ 2，将 ordp (b) = t 的 primes 排为 p1 < · · · < pJ 。 因 pj ≡ 1
+ 5 | (mod t)，有 pj ≥ jt + 1；又这些 distinct primes 的积整除 bt − 1，所以 J log(t + 1) ≤ t log b。
+ 6 | 于是
+ 7 |                             X 1       HJ    log(2t)
+ 8 |                                     ≤
+ 9 | b         .                        (10)
+10 |                                  p     t       t
+11 |                                   ordp b=t
+12 |
+13 | t = 1 的 primes 均整除 b − 1，吸收入 fixed‑base constant。
+~~~~
+
+</details>
+
+实例见 `AC.Small.exact31`、`AC.Small.orders7`。
+
+## F8 · `AC.Tail.exact_reciprocals`
+
+[`A303656lean/ExactOrders.lean` L95](A303656lean/ExactOrders.lean#L95)
+
+```lean
+theorem exact_reciprocals {n t : ℕ} (ht : 0 < t) (s : Finset ℕ)
+    (hs : ∀ p ∈ s, goodPrime n p ∧ axis p 5 = t) :
+    ∑ p ∈ s, 1/(p:ℝ) ≤ (4 + log t) / t
+```
+
+```text
+@AC.Tail.exact_reciprocals : ∀ {n t : ℕ},
+  0 < t →
+    ∀ (s : Finset ℕ),
+      (∀ p ∈ s, AC.Tail.goodPrime n p ∧ AC.Local.axis p 5 = t) → ∑ p ∈ s, 1 / ↑p ≤ (4 + Real.log ↑t) / ↑t
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L88–100](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L88-L100)
+
+~~~~text
+### 3.1 Exact-order harmonic estimate
+
+固定 \(t\ge2\)，把 order 恰为 \(t\) 的 primes 排为 \(p_1<\cdots<p_J\)。因为 \(p_j\equiv1\pmod t\)，所以 \(p_j\ge jt+1\)；又因 \(\prod_jp_j\mid b^t-1\)，所以
+\(J\log(t+1)\le t\log b\)。因此
+
+\[
+ \sum_{\operatorname{ord}_p b=t}\frac1p
+ \le\frac{1+\log(\max(1,J))}{t}
+ \ll_b\frac{\log(2t)}t.
+ \tag{E}
+\]
+
+\(t=1\) 只涉及 \(b-1\) 的有限 prime factors，可另吸收。
+~~~~
+
+[原文 PDF 第 9 页 L4–13（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。有限素数集上由 ∑log p≤t log 5 得个数≤3t。p≤t² 时注入 j=(p−1)/t∈[1,t]，其余直接用个数界，总和≤(4+log t)/t。t=1 也覆盖。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L4–13 原文摘录</summary>
+
+~~~~text
+ 4 | 证明的第一步：exact order。 对 t ≥ 2，将 ordp (b) = t 的 primes 排为 p1 < · · · < pJ 。 因 pj ≡ 1
+ 5 | (mod t)，有 pj ≥ jt + 1；又这些 distinct primes 的积整除 bt − 1，所以 J log(t + 1) ≤ t log b。
+ 6 | 于是
+ 7 |                             X 1       HJ    log(2t)
+ 8 |                                     ≤
+ 9 | b         .                        (10)
+10 |                                  p     t       t
+11 |                                   ordp b=t
+12 |
+13 | t = 1 的 primes 均整除 b − 1，吸收入 fixed‑base constant。
+~~~~
+
+</details>
+
+实例见 `AC.Small.exact31`、`AC.Small.orders7`。
+
+## F8 · `AC.Tail.far_low`
+
+[`A303656lean/ExactOrders.lean` L117](A303656lean/ExactOrders.lean#L117)
+
+```lean
+theorem far_low {n : ℕ} {z : ℝ} (s : Finset ℕ)
+    (hs : ∀ p ∈ s, goodPrime n p ∧ exp (2*z) < p ∧ (axis p 5:ℝ) ≤ exp z) :
+    ∑ p ∈ s, 1/(p:ℝ) ≤ 3
+```
+
+```text
+@AC.Tail.far_low : ∀ {n : ℕ} {z : ℝ} (s : Finset ℕ),
+  (∀ p ∈ s, AC.Tail.goodPrime n p ∧ Real.exp (2 * z) < ↑p ∧ ↑(AC.Local.axis p 5) ≤ Real.exp z) → ∑ p ∈ s, 1 / ↑p ≤ 3
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L128–136](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L128-L136)
+
+~~~~text
+### 3.3 \(p>X_0\) 的两段
+
+若 \(\operatorname{ord}_p b=t\le\sqrt{X_0}\)，则 prime-product bound 给出这些 \(p>X_0\) 的个数至多 \(t\log b/\log X_0\)。不使用 smoothness 即得
+
+\[
+ \sum_{\substack{p>X_0\\\operatorname{ord}_p b\le\sqrt{X_0}}}\frac1p
+ \le\frac{\log b}{X_0\log X_0}\sum_{t\le\sqrt{X_0}}t
+ \ll_b\frac1{\log X_0}.
+\]
+~~~~
+
+[原文 PDF 第 9 页 L33–43（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。所有小阶素数均整除 ∏_{j≤T}(5ʲ−1)，T=⌊√X₀⌋。用乘积≤5^(T²) 和 log p≥log 2 得常数 3。较原文的 1/log X₀ 弱，足够一致有界。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L33–43 原文摘录</summary>
+
+~~~~text
+33 |                                          √
+34 | 第三步：p > X0 且 order 不大。 若 t = ordp (b) ≤ X0 ，所有这样的 p 均整除 bt − 1，且各
+35 | p > X0 。 因此对每个 t，数量至多 t log b/ log X0 ，故
+36 |                     X    1       log b  X         1
+37 |                            ≤               t
+38 | b        .
+39 |                          p    X0 log X0 √       log X0
+40 |                           p>X√0                           t≤ X0
+41 |                        ordp b≤ X0
+42 |
+43 | 这一步不需要 smoothness。
+~~~~
+
+</details>
+
+实例见 `AC.Small.far31`、`AC.Small.far5`。
+
+## F8 · `AC.Tail.prime_log`
+
+[`A303656lean/PrimeLog.lean` L30](A303656lean/PrimeLog.lean#L30)
+
+```lean
+theorem prime_log {y : ℕ} (hy : 0 < y) (s : Finset ℕ)
+    (hs : ∀ p ∈ s, p.Prime ∧ p ≤ y) : ∑ p ∈ s, log p / p ≤ 2 * log y
+```
+
+```text
+@AC.Tail.prime_log : ∀ {y : ℕ},
+  0 < y → ∀ (s : Finset ℕ), (∀ p ∈ s, Nat.Prime p ∧ p ≤ y) → ∑ p ∈ s, Real.log ↑p / ↑p ≤ 2 * Real.log ↑y
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L144–154](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L144-L154)
+
+~~~~text
+取 \(\varepsilon=1/L,\sigma=1-\varepsilon\ge1/2\)，并令
+\(Z_y(s)=\prod_{\ell\le y}(1-\ell^{-s})^{-1}\)。对 \(\sigma\le s\le1\)，
+
+\[
+ -\frac{d}{ds}\log Z_y(s)
+ =\sum_{\ell\le y}\frac{\log\ell}{\ell^s-1}
+ \ll\sum_{\ell\le y}\frac{\log\ell}{\ell}
+ \ll L,
+\]
+
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+~~~~
+
+[原文 PDF 第 9 页 L51–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用 Legendre 阶乘赋值和 y!≤yʸ 得 ∑_{p≤y} log p/p≤2log y。用有限除数和、剥去一个素因子后的单射和对数矩控制，代替 Euler 乘积微分。ε=1/(2L)，对任意有限子集不漏素数幂。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L51–66 原文摘录</summary>
+
+~~~~text
+51 | 令 ε = 1/ log y、σ = 1 − ε，并取 y 大到 σ ≥ 1/2。 对 finite Euler product Zy (s) = ℓ≤y (1 −
+52 | ℓ−s )−1 ，有
+53 |                   d             X log ℓ
+54 |                 − log Zy (s) =
+55 |  log y (1 − 1/ log y ≤ s ≤ 1).
+56 |                   ds                 ℓs − 1
+57 |                                 ℓ≤y
+58 |                                                                             P
+59 | 这个估计的常数是 absolute：ℓ1−s ≤ e， (1 − ℓ−s )−1 ≤ (1 − 2−1/2 )−1 ，再用 ℓ≤y log ℓ/ℓ
+60 |
+61 | log y。 积分长度为 1/ log y，配合 Mertens product bound，得到
+62 |                                             X
+63 |                      Zy (σ)
+64 |  log y,            log(2t)t−σ
+65 |  (log y)2 .
+66 |                                               P + (t)≤y
+~~~~
+
+</details>
+
+实例见 `AC.Small.order257`、`AC.Small.far257`、`AC.Small.tilt45`。
+
+## F8 · `AC.Tail.tilt_log_le`
+
+[`A303656lean/Tilt.lean` L91](A303656lean/Tilt.lean#L91)
+
+```lean
+theorem tilt_log_le {N y : ℕ} (hy : 1 < y)
+    (hs : ∀ p ∈ N.primeFactors, p ≤ y) :
+    tiltLog (log y) N ≤ 28 * log y * mass (log y) N
+```
+
+```text
+@AC.Tail.tilt_log_le : ∀ {N y : ℕ},
+  1 < y →
+    (∀ p ∈ N.primeFactors, p ≤ y) → AC.Tail.tiltLog (Real.log ↑y) N ≤ 28 * Real.log ↑y * AC.Tail.mass (Real.log ↑y) N
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L144–154](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L144-L154)
+
+~~~~text
+取 \(\varepsilon=1/L,\sigma=1-\varepsilon\ge1/2\)，并令
+\(Z_y(s)=\prod_{\ell\le y}(1-\ell^{-s})^{-1}\)。对 \(\sigma\le s\le1\)，
+
+\[
+ -\frac{d}{ds}\log Z_y(s)
+ =\sum_{\ell\le y}\frac{\log\ell}{\ell^s-1}
+ \ll\sum_{\ell\le y}\frac{\log\ell}{\ell}
+ \ll L,
+\]
+
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+~~~~
+
+[原文 PDF 第 9 页 L51–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用 Legendre 阶乘赋值和 y!≤yʸ 得 ∑_{p≤y} log p/p≤2log y。用有限除数和、剥去一个素因子后的单射和对数矩控制，代替 Euler 乘积微分。ε=1/(2L)，对任意有限子集不漏素数幂。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L51–66 原文摘录</summary>
+
+~~~~text
+51 | 令 ε = 1/ log y、σ = 1 − ε，并取 y 大到 σ ≥ 1/2。 对 finite Euler product Zy (s) = ℓ≤y (1 −
+52 | ℓ−s )−1 ，有
+53 |                   d             X log ℓ
+54 |                 − log Zy (s) =
+55 |  log y (1 − 1/ log y ≤ s ≤ 1).
+56 |                   ds                 ℓs − 1
+57 |                                 ℓ≤y
+58 |                                                                             P
+59 | 这个估计的常数是 absolute：ℓ1−s ≤ e， (1 − ℓ−s )−1 ≤ (1 − 2−1/2 )−1 ，再用 ℓ≤y log ℓ/ℓ
+60 |
+61 | log y。 积分长度为 1/ log y，配合 Mertens product bound，得到
+62 |                                             X
+63 |                      Zy (σ)
+64 |  log y,            log(2t)t−σ
+65 |  (log y)2 .
+66 |                                               P + (t)≤y
+~~~~
+
+</details>
+
+实例见 `AC.Small.order257`、`AC.Small.far257`、`AC.Small.tilt45`。
+
+## F8 · `AC.Tail.mass_bound`
+
+[`A303656lean/Rankin.lean` L15](A303656lean/Rankin.lean#L15)
+
+```lean
+theorem mass_bound {N y : ℕ} (hy : 1 < y) (hL : 1 ≤ log y)
+    (hs : ∀ p ∈ N.primeFactors, p ≤ y) :
+    mass (log y) N ≤ 114 * exp 28 * log y
+```
+
+```text
+@AC.Tail.mass_bound : ∀ {N y : ℕ},
+  1 < y →
+    1 ≤ Real.log ↑y → (∀ p ∈ N.primeFactors, p ≤ y) → AC.Tail.mass (Real.log ↑y) N ≤ 114 * Real.exp 28 * Real.log ↑y
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L144–154](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L144-L154)
+
+~~~~text
+取 \(\varepsilon=1/L,\sigma=1-\varepsilon\ge1/2\)，并令
+\(Z_y(s)=\prod_{\ell\le y}(1-\ell^{-s})^{-1}\)。对 \(\sigma\le s\le1\)，
+
+\[
+ -\frac{d}{ds}\log Z_y(s)
+ =\sum_{\ell\le y}\frac{\log\ell}{\ell^s-1}
+ \ll\sum_{\ell\le y}\frac{\log\ell}{\ell}
+ \ll L,
+\]
+
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+~~~~
+
+[原文 PDF 第 9 页 L51–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用 Legendre 阶乘赋值和 y!≤yʸ 得 ∑_{p≤y} log p/p≤2log y。用有限除数和、剥去一个素因子后的单射和对数矩控制，代替 Euler 乘积微分。ε=1/(2L)，对任意有限子集不漏素数幂。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L51–66 原文摘录</summary>
+
+~~~~text
+51 | 令 ε = 1/ log y、σ = 1 − ε，并取 y 大到 σ ≥ 1/2。 对 finite Euler product Zy (s) = ℓ≤y (1 −
+52 | ℓ−s )−1 ，有
+53 |                   d             X log ℓ
+54 |                 − log Zy (s) =
+55 |  log y (1 − 1/ log y ≤ s ≤ 1).
+56 |                   ds                 ℓs − 1
+57 |                                 ℓ≤y
+58 |                                                                             P
+59 | 这个估计的常数是 absolute：ℓ1−s ≤ e， (1 − ℓ−s )−1 ≤ (1 − 2−1/2 )−1 ，再用 ℓ≤y log ℓ/ℓ
+60 |
+61 | log y。 积分长度为 1/ log y，配合 Mertens product bound，得到
+62 |                                             X
+63 |                      Zy (σ)
+64 |  log y,            log(2t)t−σ
+65 |  (log y)2 .
+66 |                                               P + (t)≤y
+~~~~
+
+</details>
+
+实例见 `AC.Small.order257`、`AC.Small.far257`、`AC.Small.tilt45`。
+
+## F8 · `AC.Tail.smooth_rankin`
+
+[`A303656lean/Rankin.lean` L68](A303656lean/Rankin.lean#L68)
+
+```lean
+theorem smooth_rankin {y : ℕ} (hy : 1 < y) (hL : 1 ≤ log y) (s : Finset ℕ)
+    (hs : ∀ d ∈ s, exp (4*log y*log (log y)) < d ∧ ∀ p ∈ d.primeFactors, p ≤ y) :
+    ∑ d ∈ s, (4 + log d)/d ≤ 3648 * exp 28
+```
+
+```text
+@AC.Tail.smooth_rankin : ∀ {y : ℕ},
+  1 < y →
+    1 ≤ Real.log ↑y →
+      ∀ (s : Finset ℕ),
+        (∀ d ∈ s, Real.exp (4 * Real.log ↑y * Real.log (Real.log ↑y)) < ↑d ∧ ∀ p ∈ d.primeFactors, p ≤ y) →
+          ∑ d ∈ s, (4 + Real.log ↑d) / ↑d ≤ 3648 * Real.exp 28
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L138–163](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L138-L163)
+
+~~~~text
+其余使用 (E)，归结为
+
+\[
+ \sum_{\substack{t>\sqrt{X_0}\\P^+(t)\le y}}\frac{\log(2t)}t.
+\]
+
+取 \(\varepsilon=1/L,\sigma=1-\varepsilon\ge1/2\)，并令
+\(Z_y(s)=\prod_{\ell\le y}(1-\ell^{-s})^{-1}\)。对 \(\sigma\le s\le1\)，
+
+\[
+ -\frac{d}{ds}\log Z_y(s)
+ =\sum_{\ell\le y}\frac{\log\ell}{\ell^s-1}
+ \ll\sum_{\ell\le y}\frac{\log\ell}{\ell}
+ \ll L,
+\]
+
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+
+\[
+ \sum_{\substack{t>\sqrt{X_0}\\P^+(t)\le y}}\frac{\log(2t)}t
+ \le X_0^{-\varepsilon/2}
+ \sum_{P^+(t)\le y}\frac{\log(2t)}{t^\sigma}
+ \ll L^{-4}L^2=L^{-2}.
+\]
+
+这证明 (H) 对大 \(y\) 一致成立。Bounded \(y\) 只有有限多个 smooth-prime sets；各自有限 Euler product 在 \(s=1\) 的值和 derivative 均有限，再用 (E) 即可统一吸收。没有把 finite-range PS estimate 直接延伸至全部 \(p\)。
+~~~~
+
+[原文 PDF 第 9 页 L44–78（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。有限阶集合嵌入其乘积的除数集，保留所有重数。t>exp(4L log L) 时 exp(log t/(2L))≥L²。取原文一半的指数，只得到常数量级，仍得统一常数 3648 exp(28)。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L44–78 原文摘录</summary>
+
+~~~~text
+44 | 第四步：p > X0 且 order 很大。 利用 (10)，剩余部分至多
+45 |                               X log(2t)
+46 |                           Cb            .
+47 |                                √   t
+48 |                                               t> X0
+49 |                                              P + (t)≤y
+50 |                                                                               Q
+51 | 令 ε = 1/ log y、σ = 1 − ε，并取 y 大到 σ ≥ 1/2。 对 finite Euler product Zy (s) = ℓ≤y (1 −
+52 | ℓ−s )−1 ，有
+53 |                   d             X log ℓ
+54 |                 − log Zy (s) =
+55 |  log y (1 − 1/ log y ≤ s ≤ 1).
+56 |                   ds                 ℓs − 1
+57 |                                 ℓ≤y
+58 |                                                                             P
+59 | 这个估计的常数是 absolute：ℓ1−s ≤ e， (1 − ℓ−s )−1 ≤ (1 − 2−1/2 )−1 ，再用 ℓ≤y log ℓ/ℓ
+60 |
+61 | log y。 积分长度为 1/ log y，配合 Mertens product bound，得到
+62 |                                             X
+63 |                      Zy (σ)
+64 |  log y,            log(2t)t−σ
+65 |  (log y)2 .
+66 |                                               P + (t)≤y
+67 |
+68 | Rankin 因而给
+69 |                      X        log(2t)    −ε/2
+70 |                                       ≤ X0    O((log y)2 ) = O((log y)−2 ).
+71 |                         √        t
+72 |                      t> X0
+73 |                       +
+74 |                     P (t)≤y
+75 |
+76 | 四部分均 uniform in y。对剩余的 bounded y，允许的 smooth‑prime 集合只有有限种； 每种
+77 | 集合的 (10) 和由 finite Euler product 及其导数收敛，取有限个常数最大值即可。 这完成全部
+78 | y ≥ 2 的证明。                                                  □
+~~~~
+
+</details>
+
+实例见 `AC.Small.far257`、`AC.Small.far5`。
+
+## F8 · `AC.Tail.far_high`
+
+[`A303656lean/LemmaEight.lean` L18](A303656lean/LemmaEight.lean#L18)
+
+```lean
+theorem far_high {n : ℕ} (hL : 1 ≤ log (↑(n+5:ℕ))) (s : Finset ℕ)
+    (hs : ∀ p ∈ s, goodPrime n p ∧
+      exp (4*log (↑(n+5:ℕ))*log (log (↑(n+5:ℕ)))) < axis p 5) :
+    ∑ p ∈ s, 1/(p:ℝ) ≤ 3648 * exp 28
+```
+
+```text
+@AC.Tail.far_high : ∀ {n : ℕ},
+  1 ≤ Real.log ↑(n + 5) →
+    ∀ (s : Finset ℕ),
+      (∀ p ∈ s,
+          AC.Tail.goodPrime n p ∧
+            Real.exp (4 * Real.log ↑(n + 5) * Real.log (Real.log ↑(n + 5))) < ↑(AC.Local.axis p 5)) →
+        ∑ p ∈ s, 1 / ↑p ≤ 3648 * Real.exp 28
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L138–163](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L138-L163)
+
+~~~~text
+其余使用 (E)，归结为
+
+\[
+ \sum_{\substack{t>\sqrt{X_0}\\P^+(t)\le y}}\frac{\log(2t)}t.
+\]
+
+取 \(\varepsilon=1/L,\sigma=1-\varepsilon\ge1/2\)，并令
+\(Z_y(s)=\prod_{\ell\le y}(1-\ell^{-s})^{-1}\)。对 \(\sigma\le s\le1\)，
+
+\[
+ -\frac{d}{ds}\log Z_y(s)
+ =\sum_{\ell\le y}\frac{\log\ell}{\ell^s-1}
+ \ll\sum_{\ell\le y}\frac{\log\ell}{\ell}
+ \ll L,
+\]
+
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+
+\[
+ \sum_{\substack{t>\sqrt{X_0}\\P^+(t)\le y}}\frac{\log(2t)}t
+ \le X_0^{-\varepsilon/2}
+ \sum_{P^+(t)\le y}\frac{\log(2t)}{t^\sigma}
+ \ll L^{-4}L^2=L^{-2}.
+\]
+
+这证明 (H) 对大 \(y\) 一致成立。Bounded \(y\) 只有有限多个 smooth-prime sets；各自有限 Euler product 在 \(s=1\) 的值和 derivative 均有限，再用 (E) 即可统一吸收。没有把 finite-range PS estimate 直接延伸至全部 \(p\)。
+~~~~
+
+[原文 PDF 第 9 页 L44–78（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。有限阶集合嵌入其乘积的除数集，保留所有重数。t>exp(4L log L) 时 exp(log t/(2L))≥L²。取原文一半的指数，只得到常数量级，仍得统一常数 3648 exp(28)。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L44–78 原文摘录</summary>
+
+~~~~text
+44 | 第四步：p > X0 且 order 很大。 利用 (10)，剩余部分至多
+45 |                               X log(2t)
+46 |                           Cb            .
+47 |                                √   t
+48 |                                               t> X0
+49 |                                              P + (t)≤y
+50 |                                                                               Q
+51 | 令 ε = 1/ log y、σ = 1 − ε，并取 y 大到 σ ≥ 1/2。 对 finite Euler product Zy (s) = ℓ≤y (1 −
+52 | ℓ−s )−1 ，有
+53 |                   d             X log ℓ
+54 |                 − log Zy (s) =
+55 |  log y (1 − 1/ log y ≤ s ≤ 1).
+56 |                   ds                 ℓs − 1
+57 |                                 ℓ≤y
+58 |                                                                             P
+59 | 这个估计的常数是 absolute：ℓ1−s ≤ e， (1 − ℓ−s )−1 ≤ (1 − 2−1/2 )−1 ，再用 ℓ≤y log ℓ/ℓ
+60 |
+61 | log y。 积分长度为 1/ log y，配合 Mertens product bound，得到
+62 |                                             X
+63 |                      Zy (σ)
+64 |  log y,            log(2t)t−σ
+65 |  (log y)2 .
+66 |                                               P + (t)≤y
+67 |
+68 | Rankin 因而给
+69 |                      X        log(2t)    −ε/2
+70 |                                       ≤ X0    O((log y)2 ) = O((log y)−2 ).
+71 |                         √        t
+72 |                      t> X0
+73 |                       +
+74 |                     P (t)≤y
+75 |
+76 | 四部分均 uniform in y。对剩余的 bounded y，允许的 smooth‑prime 集合只有有限种； 每种
+77 | 集合的 (10) 和由 finite Euler product 及其导数收敛，取有限个常数最大值即可。 这完成全部
+78 | y ≥ 2 的证明。                                                  □
+~~~~
+
+</details>
+
+实例见 `AC.Small.far257`、`AC.Small.far5`。
+
+## F8 · `AC.Tail.primeTail_of_bound`
+
+[`A303656lean/LemmaEight.lean` L70](A303656lean/LemmaEight.lean#L70)
+
+```lean
+theorem primeTail_of_bound {A x₀ : ℝ} (ha : 0 < A) (hps : PSBound A x₀) :
+    PrimeTail (witnessB A x₀)
+```
+
+```text
+@AC.Tail.primeTail_of_bound : ∀ {A x₀ : ℝ}, 0 < A → AC.Tail.PSBound A x₀ → AC.Tail.PrimeTail (AC.Tail.witnessB A x₀)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L102–117](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L102-L117)
+
+~~~~text
+### 3.2 PS 的实际合法截断
+
+对充分大的 \(y\)，令 \(L=\log y\) 和
+
+\[
+ X_0=y^{8\log\log y}=\exp(8L\log L).
+\]
+
+PS 的实际 range 在整个 \(y\le x\le X_0\) 成立，因为
+
+\[
+ \log X_0\log\log X_0
+ =8L\log L\cdot\log(8L\log L)=o(L^2).
+\]
+
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L154–163](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L154-L163)
+
+~~~~text
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+
+\[
+ \sum_{\substack{t>\sqrt{X_0}\\P^+(t)\le y}}\frac{\log(2t)}t
+ \le X_0^{-\varepsilon/2}
+ \sum_{P^+(t)\le y}\frac{\log(2t)}{t^\sigma}
+ \ll L^{-4}L^2=L^{-2}.
+\]
+
+这证明 (H) 对大 \(y\) 一致成立。Bounded \(y\) 只有有限多个 smooth-prime sets；各自有限 Euler product 在 \(s=1\) 的值和 derivative 均有限，再用 (E) 即可统一吸收。没有把 finite-range PS estimate 直接延伸至全部 \(p\)。
+~~~~
+
+[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。对底数 5 和整数 y=n+5 证明所有有限子和统一有界。B 由 witnessB 给出。小 y 升至统一锚点，漏出的前缀以全部整数的调和和支付，覆盖了 PS 的未知起点 x₀。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L56–66 原文摘录</summary>
+
+~~~~text
+56 | PROVED. 引理 8：smooth‑order primes 的 harmonic tail 一致有界
+57 |
+58 | 对固定 b ≥ 2，存在 Kb < ∞，使所有 y ≥ 2 满足
+59 |                                                           X           1
+60 |                                         Mb (y) :=                       ≤ Kb .                                      (9)
+61 |                                                                       p
+62 |                                                         p>y, p-b
+63 |                                                      P + (ordp b)≤y
+64 |
+65 |
+66 | 约定 P + (1) = 1。
+~~~~
+
+</details>
+
+实例见 `AC.Small.small_B`、`AC.Small.ps_seven`、`AC.Small.far31`、`AC.Small.far257`、`AC.Small.far5`。
+
+## F8 · `AC.Tail.primeTail_of_PS02`
+
+[`A303656lean/LemmaEight.lean` L92](A303656lean/LemmaEight.lean#L92)
+
+```lean
+theorem primeTail_of_PS02 (h : PS02) : ∃ B, PrimeTail B
+```
+
+```text
+AC.Tail.primeTail_of_PS02 : AC.Tail.PS02 → ∃ B, AC.Tail.PrimeTail B
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L102–117](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L102-L117)
+
+~~~~text
+### 3.2 PS 的实际合法截断
+
+对充分大的 \(y\)，令 \(L=\log y\) 和
+
+\[
+ X_0=y^{8\log\log y}=\exp(8L\log L).
+\]
+
+PS 的实际 range 在整个 \(y\le x\le X_0\) 成立，因为
+
+\[
+ \log X_0\log\log X_0
+ =8L\log L\cdot\log(8L\log L)=o(L^2).
+\]
+
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L154–163](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L154-L163)
+
+~~~~text
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+
+\[
+ \sum_{\substack{t>\sqrt{X_0}\\P^+(t)\le y}}\frac{\log(2t)}t
+ \le X_0^{-\varepsilon/2}
+ \sum_{P^+(t)\le y}\frac{\log(2t)}{t^\sigma}
+ \ll L^{-4}L^2=L^{-2}.
+\]
+
+这证明 (H) 对大 \(y\) 一致成立。Bounded \(y\) 只有有限多个 smooth-prime sets；各自有限 Euler product 在 \(s=1\) 的值和 derivative 均有限，再用 (E) 即可统一吸收。没有把 finite-range PS estimate 直接延伸至全部 \(p\)。
+~~~~
+
+[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。对底数 5 和整数 y=n+5 证明所有有限子和统一有界。B 由 witnessB 给出。小 y 升至统一锚点，漏出的前缀以全部整数的调和和支付，覆盖了 PS 的未知起点 x₀。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L56–66 原文摘录</summary>
+
+~~~~text
+56 | PROVED. 引理 8：smooth‑order primes 的 harmonic tail 一致有界
+57 |
+58 | 对固定 b ≥ 2，存在 Kb < ∞，使所有 y ≥ 2 满足
+59 |                                                           X           1
+60 |                                         Mb (y) :=                       ≤ Kb .                                      (9)
+61 |                                                                       p
+62 |                                                         p>y, p-b
+63 |                                                      P + (ordp b)≤y
+64 |
+65 |
+66 | 约定 P + (1) = 1。
+~~~~
+
+</details>
+
+实例见 `AC.Small.small_B`、`AC.Small.ps_seven`、`AC.Small.far31`、`AC.Small.far257`、`AC.Small.far5`。
+
+## F8 · `AC.Tail.A2_of_PS02`
+
+[`A303656lean/LemmaEight.lean` L96](A303656lean/LemmaEight.lean#L96)
+
+```lean
+theorem A2_of_PS02 (h : PS02) : A2
+```
+
+```text
+AC.Tail.A2_of_PS02 : AC.Tail.PS02 → AC.Limit.A2
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L27)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+~~~~
+
+[原文 PDF 第 12 页 L36–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12) 与 [原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。在 PS02 条件下调用原有底数 5 的引理 8 接口。零集等式为 Haar 几乎处处等式，两方向都保留原 LP 的全称量词。未给出 LP 的无条件证明。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L36–49 原文摘录</summary>
+
+~~~~text
+36 | PROVED. 定理 12：没有 finite‑prime 层看不见的正测零集
+37 |
+38 |                                          [
+39 |                        {F = 0} =             {F≤P = 0}        mod H‑null.                  (19)
+40 |                                      P ≥5
+41 |
+42 |                            T
+43 | 证明。 置 A = {F > 0}、B =          P ≥5 {F≤P > 0}。 非负性给 A ⊂ B modulo null sets。定理 11
+44 | 给
+45 |                                EH [1A | FP ] ≥ C0−1 1{F≤P >0} .
+46 | 这里只需整数 P ≥ 5，所以所有 exceptional null sets 的并仍为 null。 FP 增大生成 G 的全部
+47 | Borel sigma‑field，Lévy upward theorem 给 EH [1A | FP ] → 1A a.e.。 在 B 上，左侧每一步
+48 | 至少为 C0−1 ，故其极限不可能为 0。 所以 B ⊂ A modulo null，得证。 此处常数独立于 P 是关
+49 | 键；只有每个固定 P 的有限界并不够。                                                        □
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L31–42 原文摘录</summary>
+
+~~~~text
+31 | PROVED. 主定理 A 的完成
+32 |
+33 | 对 P = {p : p ≤ P }，命题 13 把定理 12 的每个零集变成 finite quotient zero‑cylinders。反
+34 | 向，若 Fq (a) = 0，取 P 含 q 的所有 prime factors，则 非负 continuous function F≤P 在该
+35 | cylinder 上的积分为 0，故在其中处处为 0。 因此
+36 |                       [             [
+37 |                          {F≤P = 0} = {Fq (x mod q) = 0}.
+38 |                            P               q
+39 |
+40 | 每个右侧 cylinder 是 open 且 ρ‑null，所以在 supp ρ 之外。 反过来，support 外的点有一个
+41 | ρ‑null finite cylinder 邻域，故属于右侧。 配合 (19) 得 (1)。 最后，G \ K open；非空 open set
+42 | 的 Haar measure 严格正， 所以 H(G \ K) = 0 当且仅当 K = G，得到 (2)。                 □
+~~~~
+
+</details>
+
+实例见 `AC.Small.ps_seven`、`AC.Small.small_B`、`AC.Small.frozen147`、`AC.Small.profinite120`。
+
+## F8 · `AC.Tail.POS_iff_LP_of_PS02`
+
+[`A303656lean/LemmaEight.lean` L100](A303656lean/LemmaEight.lean#L100)
+
+```lean
+theorem POS_iff_LP_of_PS02 (h : PS02) : POS ↔ LP
+```
+
+```text
+AC.Tail.POS_iff_LP_of_PS02 : AC.Tail.PS02 → (AC.Limit.POS ↔ AC.Local.LP)
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L27)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+~~~~
+
+[原文 PDF 第 12 页 L36–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12) 与 [原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。在 PS02 条件下调用原有底数 5 的引理 8 接口。零集等式为 Haar 几乎处处等式，两方向都保留原 LP 的全称量词。未给出 LP 的无条件证明。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L36–49 原文摘录</summary>
+
+~~~~text
+36 | PROVED. 定理 12：没有 finite‑prime 层看不见的正测零集
+37 |
+38 |                                          [
+39 |                        {F = 0} =             {F≤P = 0}        mod H‑null.                  (19)
+40 |                                      P ≥5
+41 |
+42 |                            T
+43 | 证明。 置 A = {F > 0}、B =          P ≥5 {F≤P > 0}。 非负性给 A ⊂ B modulo null sets。定理 11
+44 | 给
+45 |                                EH [1A | FP ] ≥ C0−1 1{F≤P >0} .
+46 | 这里只需整数 P ≥ 5，所以所有 exceptional null sets 的并仍为 null。 FP 增大生成 G 的全部
+47 | Borel sigma‑field，Lévy upward theorem 给 EH [1A | FP ] → 1A a.e.。 在 B 上，左侧每一步
+48 | 至少为 C0−1 ，故其极限不可能为 0。 所以 B ⊂ A modulo null，得证。 此处常数独立于 P 是关
+49 | 键；只有每个固定 P 的有限界并不够。                                                        □
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L31–42 原文摘录</summary>
+
+~~~~text
+31 | PROVED. 主定理 A 的完成
+32 |
+33 | 对 P = {p : p ≤ P }，命题 13 把定理 12 的每个零集变成 finite quotient zero‑cylinders。反
+34 | 向，若 Fq (a) = 0，取 P 含 q 的所有 prime factors，则 非负 continuous function F≤P 在该
+35 | cylinder 上的积分为 0，故在其中处处为 0。 因此
+36 |                       [             [
+37 |                          {F≤P = 0} = {Fq (x mod q) = 0}.
+38 |                            P               q
+39 |
+40 | 每个右侧 cylinder 是 open 且 ρ‑null，所以在 supp ρ 之外。 反过来，support 外的点有一个
+41 | ρ‑null finite cylinder 邻域，故属于右侧。 配合 (19) 得 (1)。 最后，G \ K open；非空 open set
+42 | 的 Haar measure 严格正， 所以 H(G \ K) = 0 当且仅当 K = G，得到 (2)。                 □
+~~~~
+
+</details>
+
+实例见 `AC.Small.ps_seven`、`AC.Small.small_B`、`AC.Small.frozen147`、`AC.Small.profinite120`。
+
+### G1 · 一致常数的构造
+
+见 (PS) 修正稿第 78–163 行及上面逐项摘录。令 L=log y。在 L≥exp(10)、y≥x₀ 时，合法范围给出 768A，远端分别给出 3 和 3648 exp(28)。对任何其余 y=n+5，先支付截止到 anchor x₀+5 的全整数倒数和，再把光滑条件放宽到 max n (anchor x₀)+5。由此见 B 不依赖 n 或所选有限素数集。B 的表达式依赖 PS02 的未知常数，不给出其数值证书。
+
+`A303656lean/PSRange.lean` [L56](A303656lean/PSRange.lean#L56)、[L58](A303656lean/PSRange.lean#L58)、[L79](A303656lean/PSRange.lean#L79)
+
+```lean
+def shell (L : ℝ) (p : ℕ) := ⌊log p - L⌋₊
+
+def gap (L : ℝ) (k : ℕ) : ℝ := L/(L+k) - L/(L+(↑(k+1:ℕ):ℝ))
+
+def goodPrime (n p : ℕ) := p.Prime ∧ n+5 < p ∧ Smooth n (axis p 5)
+```
+
+`A303656lean/Tilt.lean` [L15](A303656lean/Tilt.lean#L15)、[L17](A303656lean/Tilt.lean#L17)、[L19](A303656lean/Tilt.lean#L19)、[L22](A303656lean/Tilt.lean#L22)
+
+```lean
+def tilt (L : ℝ) (d : ℕ) : ℝ := exp (log d / (2*L)) / d
+
+def mass (L : ℝ) (N : ℕ) := ∑ d ∈ N.divisors, tilt L d
+
+def tiltVal (L : ℝ) (N p : ℕ) :=
+  ∑ d ∈ N.divisors, (d.factorization p:ℝ) * tilt L d
+
+def tiltLog (L : ℝ) (N : ℕ) := ∑ d ∈ N.divisors, log d * tilt L d
+```
+
+`A303656lean/LemmaEight.lean` [L35](A303656lean/LemmaEight.lean#L35)、[L66](A303656lean/LemmaEight.lean#L66)、[L68](A303656lean/LemmaEight.lean#L68)
+
+```lean
+def largeCharge (A : ℝ) := 768 * A + (3 + 3648 * exp 28)
+
+def anchor (x₀ : ℝ) : ℕ := ⌈max x₀ (exp (exp 10))⌉₊
+
+def witnessB (A x₀ : ℝ) := 1 + log (↑(anchor x₀+5:ℕ)) + largeCharge A
+```

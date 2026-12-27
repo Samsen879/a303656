@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 416 个主定理条目，连同实例共检查 536 个不同声明。
+共 430 个主定理条目，连同实例共检查 558 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -6225,6 +6225,271 @@ x=7、y=5 时直接检查下端、非空计数、A=2 的局部上界和主项的
 
 共用前文实例 `AC.Small.ps_seven`。
 
+## F8 · `AC.Tail.ps_range`
+
+```text
+#print axioms AC.Tail.ps_range
+'AC.Tail.ps_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+用 L=exp 10、z=L+1 检验范围；另用 y=5、p=7 检验首段归类和 A=2 下单段的实际不等式。后者不要求大参数，未把它用于统一范围。
+
+[`AC.Small.band7`](A303656lean/LemmaExample.lean#L87)
+
+```text
+AC.Small.band7 : AC.Tail.shell (Real.log 5) 7 = 0 ∧
+  ∑ p ∈ {7}, 1 / ↑p ≤ 768 * 2 * AC.Tail.gap (Real.log 5) 0 ∧
+    Real.exp √(Real.log (Real.exp (Real.exp 10 + 1)) * Real.log (Real.log (Real.exp (Real.exp 10 + 1)))) ≤
+      Real.exp (Real.exp 10)
+#print axioms AC.Small.band7
+'AC.Small.band7' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.ps_seven`。
+
+## F8 · `AC.Tail.ps_near`
+
+```text
+#print axioms AC.Tail.ps_near
+'AC.Tail.ps_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+用 L=exp 10、z=L+1 检验范围；另用 y=5、p=7 检验首段归类和 A=2 下单段的实际不等式。后者不要求大参数，未把它用于统一范围。
+
+共用前文实例 `AC.Small.band7`。
+
+共用前文实例 `AC.Small.ps_seven`。
+
+## F8 · `AC.Tail.prime_count_product`
+
+```text
+#print axioms AC.Tail.prime_count_product
+'AC.Tail.prime_count_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=31 的阶为 3，检验大于 t² 的分支。p=7 的阶为 6，落在较小分支。
+
+[`AC.Small.exact31`](A303656lean/LemmaExample.lean#L15)
+
+```text
+AC.Small.exact31 : AC.Tail.goodPrime 0 31 ∧ AC.Local.axis 31 5 = 3 ∧ 1 / 31 ≤ (4 + Real.log 3) / 3
+#print axioms AC.Small.exact31
+'AC.Small.exact31' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.orders7`。
+
+## F8 · `AC.Tail.exact_reciprocals`
+
+```text
+#print axioms AC.Tail.exact_reciprocals
+'AC.Tail.exact_reciprocals' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=31 的阶为 3，检验大于 t² 的分支。p=7 的阶为 6，落在较小分支。
+
+共用前文实例 `AC.Small.exact31`。
+
+共用前文实例 `AC.Small.orders7`。
+
+## F8 · `AC.Tail.far_low`
+
+```text
+#print axioms AC.Tail.far_low
+'AC.Tail.far_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+z=log 3、p=31，严格大于 exp(2z)=9，阶刚好等于 exp z，实际参与小阶和。同取 y=5 再验证 829、1171 都超过实际截断，阶 9 和 45 分处两侧。
+
+[`AC.Small.far31`](A303656lean/LemmaExample.lean#L24)
+
+```text
+AC.Small.far31 : Real.exp (2 * Real.log 3) < 31 ∧ ↑(AC.Local.axis 31 5) ≤ Real.exp (Real.log 3) ∧ ∑ p ∈ {31}, 1 / ↑p ≤ 3
+#print axioms AC.Small.far31
+'AC.Small.far31' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[`AC.Small.far5`](A303656lean/CutoffExample.lean#L96)
+
+```text
+AC.Small.far5 : (∀ p ∈ {829, 1171},
+    AC.Tail.goodPrime 0 p ∧ Real.exp (2 * (4 * Real.log 5 * Real.log (Real.log 5))) < ↑p) ∧
+  ∑ p ∈ {829}, 1 / ↑p ≤ 3 ∧ ∑ p ∈ {1171}, 1 / ↑p ≤ 3648 * Real.exp 28
+#print axioms AC.Small.far5
+'AC.Small.far5' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Tail.prime_log`
+
+```text
+#print axioms AC.Tail.prime_log
+'AC.Tail.prime_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+256=2⁸，y=5 时有实际光滑阶 256，验证 p=257 的大阶段和其阈值。对 N=45 的全部除数，验证两个素因子均 ≤5、加权质量严格超过 1 以及三项估计。
+
+[`AC.Small.order257`](A303656lean/LemmaExample.lean#L37)
+
+```text
+AC.Small.order257 : AC.Tail.goodPrime 0 257 ∧ AC.Local.axis 257 5 = 256
+#print axioms AC.Small.order257
+'AC.Small.order257' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[`AC.Small.far257`](A303656lean/LemmaExample.lean#L45)
+
+```text
+AC.Small.far257 : Real.exp (4 * Real.log 5 * Real.log (Real.log 5)) < ↑(AC.Local.axis 257 5) ∧
+  ∑ p ∈ {257}, 1 / ↑p ≤ 3648 * Real.exp 28
+#print axioms AC.Small.far257
+'AC.Small.far257' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[`AC.Small.tilt45`](A303656lean/CutoffExample.lean#L117)
+
+```text
+AC.Small.tilt45 : 1 < AC.Tail.mass (Real.log 5) 45 ∧
+  ∑ p ∈ Nat.primeFactors 45, Real.log ↑p / ↑p ≤ 2 * Real.log 5 ∧
+    AC.Tail.tiltLog (Real.log 5) 45 ≤ 28 * Real.log 5 * AC.Tail.mass (Real.log 5) 45 ∧
+      AC.Tail.mass (Real.log 5) 45 ≤ 114 * Real.exp 28 * Real.log 5
+#print axioms AC.Small.tilt45
+'AC.Small.tilt45' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Tail.tilt_log_le`
+
+```text
+#print axioms AC.Tail.tilt_log_le
+'AC.Tail.tilt_log_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+256=2⁸，y=5 时有实际光滑阶 256，验证 p=257 的大阶段和其阈值。对 N=45 的全部除数，验证两个素因子均 ≤5、加权质量严格超过 1 以及三项估计。
+
+共用前文实例 `AC.Small.order257`。
+
+共用前文实例 `AC.Small.far257`。
+
+共用前文实例 `AC.Small.tilt45`。
+
+## F8 · `AC.Tail.mass_bound`
+
+```text
+#print axioms AC.Tail.mass_bound
+'AC.Tail.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+256=2⁸，y=5 时有实际光滑阶 256，验证 p=257 的大阶段和其阈值。对 N=45 的全部除数，验证两个素因子均 ≤5、加权质量严格超过 1 以及三项估计。
+
+共用前文实例 `AC.Small.order257`。
+
+共用前文实例 `AC.Small.far257`。
+
+共用前文实例 `AC.Small.tilt45`。
+
+## F8 · `AC.Tail.smooth_rankin`
+
+```text
+#print axioms AC.Tail.smooth_rankin
+'AC.Tail.smooth_rankin' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+取 p=257，乘法阶为 256。验证 log 5 的界以及大阶阈值的严格不等式，代入非空单元素集合。同取 y=5 再验证 829、1171 都超过实际截断，阶 9 和 45 分处两侧。
+
+共用前文实例 `AC.Small.far257`。
+
+共用前文实例 `AC.Small.far5`。
+
+## F8 · `AC.Tail.far_high`
+
+```text
+#print axioms AC.Tail.far_high
+'AC.Tail.far_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+取 p=257，乘法阶为 256。验证 log 5 的界以及大阶阈值的严格不等式，代入非空单元素集合。同取 y=5 再验证 829、1171 都超过实际截断，阶 9 和 45 分处两侧。
+
+共用前文实例 `AC.Small.far257`。
+
+共用前文实例 `AC.Small.far5`。
+
+## F8 · `AC.Tail.primeTail_of_bound`
+
+```text
+#print axioms AC.Tail.primeTail_of_bound
+'AC.Tail.primeTail_of_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+A=2、x₀=7、y=5 时核对 {7,31,257} 全部成员及 B 的有限结论。另检验 PS 单点和两个非空阶分支。统一 PS02 仍为显式前提。同取 y=5 再验证 829、1171 都超过实际截断，阶 9 和 45 分处两侧。
+
+[`AC.Small.small_B`](A303656lean/LemmaExample.lean#L72)
+
+```text
+AC.Small.small_B : (∀ p ∈ {7, 31, 257}, AC.Tail.goodPrime 0 p) ∧ ∑ p ∈ {7, 31, 257}, 1 / ↑p ≤ AC.Tail.witnessB 2 7
+#print axioms AC.Small.small_B
+'AC.Small.small_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.ps_seven`。
+
+共用前文实例 `AC.Small.far31`。
+
+共用前文实例 `AC.Small.far257`。
+
+共用前文实例 `AC.Small.far5`。
+
+## F8 · `AC.Tail.primeTail_of_PS02`
+
+```text
+#print axioms AC.Tail.primeTail_of_PS02
+'AC.Tail.primeTail_of_PS02' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+A=2、x₀=7、y=5 时核对 {7,31,257} 全部成员及 B 的有限结论。另检验 PS 单点和两个非空阶分支。统一 PS02 仍为显式前提。同取 y=5 再验证 829、1171 都超过实际截断，阶 9 和 45 分处两侧。
+
+共用前文实例 `AC.Small.small_B`。
+
+共用前文实例 `AC.Small.ps_seven`。
+
+共用前文实例 `AC.Small.far31`。
+
+共用前文实例 `AC.Small.far257`。
+
+共用前文实例 `AC.Small.far5`。
+
+## F8 · `AC.Tail.A2_of_PS02`
+
+```text
+#print axioms AC.Tail.A2_of_PS02
+'AC.Tail.A2_of_PS02' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+上游计数以 x=7、y=5 对照，尾和用实际 {7,31,257}，条件二阶矩取模 147，模 120 取实际投影和柱集质量。不能由有限例子断言统一的 PS02 假设。
+
+共用前文实例 `AC.Small.ps_seven`。
+
+共用前文实例 `AC.Small.small_B`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+共用前文实例 `AC.Small.profinite120`。
+
+## F8 · `AC.Tail.POS_iff_LP_of_PS02`
+
+```text
+#print axioms AC.Tail.POS_iff_LP_of_PS02
+'AC.Tail.POS_iff_LP_of_PS02' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+上游计数以 x=7、y=5 对照，尾和用实际 {7,31,257}，条件二阶矩取模 147，模 120 取实际投影和柱集质量。不能由有限例子断言统一的 PS02 假设。
+
+共用前文实例 `AC.Small.ps_seven`。
+
+共用前文实例 `AC.Small.small_B`。
+
+共用前文实例 `AC.Small.frozen147`。
+
+共用前文实例 `AC.Small.profinite120`。
+
 ## F4 · fibrekit 逐项核对
 
 执行 `python3 -I -B code/compare.py --check`。程序调用 `lake env lean code/FibreEval.lean`，再逐行与 `analysis/wave4/tools/fibrekit.py` L111–255 独立计算的结果比较，缺行、多行、次序或数值不符均报错。
@@ -6333,5 +6598,9 @@ Inert 在 [2, 3, 5, 7, 15, 19, 27, 31, 37, 43] 上全部一致。四个惰性素
 |10000|370254|0.4284100448|
 |100000|506946|0.2928608926|
 |1000000|545080|0.1468586370|
+
+用 A=2、x₀=7 代入 AC.Tail.witnessB。由于向上取整不减小数值，B≥1+exp(10)+1536+3+3648 exp(28)，右端约为 5.27595e+15。只计算这个下界，避免在机器浮点数上直接构造双重指数。表中各项均小于 1，从而小于 B。这个代入没有确定原定理的 A 或起点。
+
+y=5 时实际分界为 X₀≈458.17849、√X₀≈21.40510。另按同一截断核验 Lean 实例。7 落在第一段，829 和 1171 落在远端。
 
 计数为整数，实函数和倒数和为双精度近似。这些样本不能验证无穷尾部、任意实参数的一致估计或任何数值证书。
