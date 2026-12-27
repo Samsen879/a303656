@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 516 个主定理条目，连同实例共检查 669 个不同声明。
+共 524 个主定理条目，连同实例共检查 681 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -7814,6 +7814,134 @@ x=exp(80)、y=exp(20) 有 u=4，满足原下端且 7 在计数集合中。另以
 共用前文实例 `AC.Small.ps_endpoint`。
 
 共用前文实例 `AC.Small.ps_seven`。
+
+## F8 · `AC.Tail.Sieve.ramanujan_inner`
+
+```text
+#print axioms AC.Tail.Sieve.ramanujan_inner
+'AC.Tail.Sieve.ramanujan_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+r=3 时，s=5 和 s=3 的未归一化二次型分别为 0 和 2。
+
+[`AC.Small.diagonal35`](A303656lean/SieveExample.lean#L14)
+
+```text
+AC.Small.diagonal35 : ∑ d ∈ Nat.divisors 3,
+      ∑ e ∈ Nat.divisors 5, ↑(ArithmeticFunction.moebius (3 / d)) * ↑(ArithmeticFunction.moebius (5 / e)) * ↑(d.gcd e) =
+    0 ∧
+  ∑ d ∈ Nat.divisors 3,
+      ∑ e ∈ Nat.divisors 3, ↑(ArithmeticFunction.moebius (3 / d)) * ↑(ArithmeticFunction.moebius (3 / e)) * ↑(d.gcd e) =
+    2
+#print axioms AC.Small.diagonal35
+'AC.Small.diagonal35' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Tail.Sieve.weight_main`
+
+```text
+#print axioms AC.Tail.Sieve.weight_main
+'AC.Tail.Sieve.weight_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+r=3 时，s=5 和 s=3 的未归一化二次型分别为 0 和 2。
+
+共用前文实例 `AC.Small.diagonal35`。
+
+## F8 · `AC.Tail.Sieve.discrepancy`
+
+```text
+#print axioms AC.Tail.Sieve.discrepancy
+'AC.Tail.Sieve.discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+h=4、d=15、N=13，恰有 j=11，绝对误差 2/15。
+
+[`AC.Small.discrepancy15`](A303656lean/SieveExample.lean#L23)
+
+```text
+AC.Small.discrepancy15 : {j ∈ Finset.range 13 | 15 ∣ AC.Tail.Sieve.progression 4 j} = {11} ∧
+  |∑ j ∈ Finset.range 13, AC.bit (15 ∣ AC.Tail.Sieve.progression 4 j) - 13 / 15| = 2 / 15 ∧
+    |∑ j ∈ Finset.range 13, AC.bit (15 ∣ AC.Tail.Sieve.progression 4 j) - 13 / 15| ≤ 1
+#print axioms AC.Small.discrepancy15
+'AC.Small.discrepancy15' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Tail.Sieve.square_sum`
+
+```text
+#print axioms AC.Tail.Sieve.square_sum
+'AC.Tail.Sieve.square_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=2、z=6 留下 1、3、5，G=23/15。j<13 时，4j+1 是大于 6 的素数当且仅当 j=3、4、7、9、10。
+
+[`AC.Small.sieve13`](A303656lean/SieveExample.lean#L35)
+
+```text
+AC.Small.sieve13 : AC.Tail.Sieve.levels 2 6 = {1, 3, 5} ∧
+  AC.Tail.Sieve.normalizer (AC.Tail.Sieve.levels 2 6) = 23 / 15 ∧
+    Real.log 7 ≤ 8 * (23 / 15) ∧
+      {j ∈ Finset.range 13 | 6 < AC.Tail.Sieve.progression 4 j ∧ Nat.Prime (AC.Tail.Sieve.progression 4 j)} =
+          {3, 4, 7, 9, 10} ∧
+        5 * AC.Tail.Sieve.normalizer (AC.Tail.Sieve.levels 2 6) ^ 2 ≤ 13 * (23 / 15) + 6 ^ 4
+#print axioms AC.Small.sieve13
+'AC.Small.sieve13' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.Tail.Sieve.sift_bound`
+
+```text
+#print axioms AC.Tail.Sieve.sift_bound
+'AC.Tail.Sieve.sift_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=2、z=6 留下 1、3、5，G=23/15。j<13 时，4j+1 是大于 6 的素数当且仅当 j=3、4、7、9、10。
+
+共用前文实例 `AC.Small.sieve13`。
+
+## F8 · `AC.Tail.Sieve.levels_bound`
+
+```text
+#print axioms AC.Tail.Sieve.levels_bound
+'AC.Tail.Sieve.levels_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+p=2、z=6 留下 1、3、5，G=23/15。j<13 时，4j+1 是大于 6 的素数当且仅当 j=3、4、7、9、10。
+
+共用前文实例 `AC.Small.sieve13`。
+
+## F8 · `AC.Tail.Sieve.sift_primes`
+
+```text
+#print axioms AC.Tail.Sieve.sift_primes
+'AC.Tail.Sieve.sift_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+x=49、ℓ^k=4，逐项检查完整集合 5、13、17、29、37、41，包括筛选时另计的小素数 5。
+
+[`AC.Small.bt4`](A303656lean/SieveExample.lean#L52)
+
+```text
+AC.Small.bt4 : {n ∈ Nat.primesLE 49 | 4 ∣ n - 1} = {5, 13, 17, 29, 37, 41} ∧ 6 ≤ 264 * 49 / 4 / Real.log 49
+#print axioms AC.Small.bt4
+'AC.Small.bt4' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.sieve13`。
+
+## F8 · `AC.Tail.Sieve.prime_progression`
+
+```text
+#print axioms AC.Tail.Sieve.prime_progression
+'AC.Tail.Sieve.prime_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+x=49、ℓ^k=4，逐项检查完整集合 5、13、17、29、37、41，包括筛选时另计的小素数 5。
+
+共用前文实例 `AC.Small.bt4`。
+
+共用前文实例 `AC.Small.sieve13`。
 
 ## F4 · fibrekit 逐项核对
 

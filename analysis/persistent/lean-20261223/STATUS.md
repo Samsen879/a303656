@@ -7,7 +7,7 @@ G0–G4 DONE。G5 正在证明引理 8 需要的较弱计数界。
 |G2|DONE|[AC.Limit.first_W](A303656lean/WindowFirst.lean)、[AC.Disk.prefix_bound](A303656lean/DiskCount.lean)|无|
 |G3|DONE|[AC.Limit.second_of_Chamizo、I3_of_Chamizo、V_of_Chamizo](A303656lean/WindowSecond.lean)、[AC.Corr.V14、V15、V21](A303656lean/BoxLimit.lean)|[AC.Corr.Chamizo2022](A303656lean/Chamizo.lean)，V audit 第 7 页 (E1)|
 |G4|DONE|[AC.Limit.density_zero、density_zero_of_NoCover、density_zero_of_LP、I4a_of_Chamizo](A303656lean/DensityZero.lean)|PS02、Chamizo2022，另加 OldCertificate ∧ TailCondition 或 NoCover 或 Local.LP。I4a 仅需 Chamizo2022|
-|G5|PARTIAL|[AC.Tail.ps_bounded、ps_four](A303656lean/BoundedPS.lean) 无条件。正在形式化较弱计数界|无界 u 的估计、Chamizo2022|
+|G5|PARTIAL|[AC.Tail.ps_bounded、ps_four](A303656lean/BoundedPS.lean) 和 [prime_progression](A303656lean/SievePrimes.lean) 无条件。正在形式化较弱计数界|无界 u 的估计、Chamizo2022|
 
 ## 上轮结果（详见 [原报告](REPORT_R1.md)）
 

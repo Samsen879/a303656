@@ -147,6 +147,32 @@
           "inner"
         ]
       ]
+    },
+    {
+      "title": "G5 · 素数幂模数的等差数列",
+      "source": "为核对引理 8 弱计数界中的素数条件，只需在模数 ℓ^k≤√x 时筛 1+ℓ^k j。采用 Selberg 上界筛的标准平方权恒等式。相关资料见锁定版 Mathlib/NumberTheory/SelbergSieve.lean 第 13–34 行及该文件列出的 Heath-Brown, Lectures on sieves。下列权的二次型主项为 ∑ μ²(r)φ(r)/r²≤G，G=∑1/r。每个内积的误差至多 z²。任取 squarefree 水平时先得 |S|G²≤NG+z⁴。对选定的 levels 另证 G≥1 和 log(z+1)≤8G，最后支付小素数与截断余项。没有假设 Brun–Titchmarsh 或任何筛余项。",
+      "definitions": [
+        [
+          "SieveDiagonal",
+          "weight"
+        ],
+        [
+          "SieveProgression",
+          "progression"
+        ],
+        [
+          "SieveQuadratic",
+          "row normalizer"
+        ],
+        [
+          "SieveMass",
+          "units levels"
+        ],
+        [
+          "SievePrimes",
+          "depth"
+        ]
+      ]
     }
   ],
   "samples": [

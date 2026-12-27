@@ -6904,5 +6904,103 @@
       "Small.ps_seven"
     ],
     "test": "x=exp(80)、y=exp(20) 有 u=4，满足原下端且 7 在计数集合中。另以 x=7、y=5 检验计数和常数 2。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.ramanujan_inner",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "G5 的初等辅助步骤。使用 Selberg 上界筛的平方权，参照锁定的 Mathlib.NumberTheory.SelbergSieve 中的 lambdaSquared_mainSum_eq_diag_quad_form。对密度 1/d 从头用 Möbius 反演及 φ 的求和公式对角化。这里和以下筛法常数均由 Lean 直接证明，修正稿第 29 行给出所需应用，并无这些常数。",
+    "examples": [
+      "Small.diagonal35"
+    ],
+    "test": "r=3 时，s=5 和 s=3 的未归一化二次型分别为 0 和 2。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.weight_main",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "G5 的初等辅助步骤。使用 Selberg 上界筛的平方权，参照锁定的 Mathlib.NumberTheory.SelbergSieve 中的 lambdaSquared_mainSum_eq_diag_quad_form。对密度 1/d 从头用 Möbius 反演及 φ 的求和公式对角化。这里和以下筛法常数均由 Lean 直接证明，修正稿第 29 行给出所需应用，并无这些常数。",
+    "examples": [
+      "Small.diagonal35"
+    ],
+    "test": "r=3 时，s=5 和 s=3 的未归一化二次型分别为 0 和 2。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.discrepancy",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "h 与 d 互素时，d∣1+hj 的计数和 N/d 相差至多 1。这里只计 j=0,…,N−1，包含零点。",
+    "examples": [
+      "Small.discrepancy15"
+    ],
+    "test": "h=4、d=15、N=13，恰有 j=11，绝对误差 2/15。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.square_sum",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "对 squarefree r≤z 且 p∤r 求和。用逐项绝对值和约数个数给出 z⁴ 的余项。去掉 p 的倍数，再以平方倒数和估计非 squarefree 项，得到 G≥log(z+1)/8。",
+    "examples": [
+      "Small.sieve13"
+    ],
+    "test": "p=2、z=6 留下 1、3、5，G=23/15。j<13 时，4j+1 是大于 6 的素数当且仅当 j=3、4、7、9、10。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.sift_bound",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "对 squarefree r≤z 且 p∤r 求和。用逐项绝对值和约数个数给出 z⁴ 的余项。去掉 p 的倍数，再以平方倒数和估计非 squarefree 项，得到 G≥log(z+1)/8。",
+    "examples": [
+      "Small.sieve13"
+    ],
+    "test": "p=2、z=6 留下 1、3、5，G=23/15。j<13 时，4j+1 是大于 6 的素数当且仅当 j=3、4、7、9、10。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.levels_bound",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "对 squarefree r≤z 且 p∤r 求和。用逐项绝对值和约数个数给出 z⁴ 的余项。去掉 p 的倍数，再以平方倒数和估计非 squarefree 项，得到 G≥log(z+1)/8。",
+    "examples": [
+      "Small.sieve13"
+    ],
+    "test": "p=2、z=6 留下 1、3、5，G=23/15。j<13 时，4j+1 是大于 6 的素数当且仅当 j=3、4、7、9、10。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.sift_primes",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "用于 p−1 的光滑因子计数。取 z=⌊x^(1/16)⌋，得到 Brun–Titchmarsh 上界所需的素数幂特例。对 1<x、ℓ 素、ℓ^k≤√x 的整段使用同一常数 264，也可对任意子集使用。",
+    "examples": [
+      "Small.bt4",
+      "Small.sieve13"
+    ],
+    "test": "x=49、ℓ^k=4，逐项检查完整集合 5、13、17、29、37、41，包括筛选时另计的小素数 5。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.prime_progression",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "用于 p−1 的光滑因子计数。取 z=⌊x^(1/16)⌋，得到 Brun–Titchmarsh 上界所需的素数幂特例。对 1<x、ℓ 素、ℓ^k≤√x 的整段使用同一常数 264，也可对任意子集使用。",
+    "examples": [
+      "Small.bt4",
+      "Small.sieve13"
+    ],
+    "test": "x=49、ℓ^k=4，逐项检查完整集合 5、13、17、29、37、41，包括筛选时另计的小素数 5。"
   }
 ]

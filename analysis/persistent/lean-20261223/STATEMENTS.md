@@ -26317,6 +26317,232 @@ Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确
 
 实例见 `AC.Small.ps_endpoint`、`AC.Small.ps_seven`。
 
+## F8 · `AC.Tail.Sieve.ramanujan_inner`
+
+[`A303656lean/SieveDiagonal.lean` L49](A303656lean/SieveDiagonal.lean#L49)
+
+```lean
+theorem ramanujan_inner {r s : ℕ} (hr : 0 < r) (hs : 0 < s) :
+    (∑ d ∈ r.divisors, ∑ e ∈ s.divisors,
+      (μ (r/d):ℝ) * (μ (s/e):ℝ) * d.gcd e) =
+    (r.totient:ℝ) * bit (r=s)
+```
+
+```text
+@AC.Tail.Sieve.ramanujan_inner : ∀ {r s : ℕ},
+  0 < r →
+    0 < s →
+      ∑ d ∈ r.divisors,
+          ∑ e ∈ s.divisors, ↑(ArithmeticFunction.moebius (r / d)) * ↑(ArithmeticFunction.moebius (s / e)) * ↑(d.gcd e) =
+        ↑r.totient * AC.bit (r = s)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+G5 的初等辅助步骤。使用 Selberg 上界筛的平方权，参照锁定的 Mathlib.NumberTheory.SelbergSieve 中的 lambdaSquared_mainSum_eq_diag_quad_form。对密度 1/d 从头用 Möbius 反演及 φ 的求和公式对角化。这里和以下筛法常数均由 Lean 直接证明，修正稿第 29 行给出所需应用，并无这些常数。
+
+实例见 `AC.Small.diagonal35`。
+
+## F8 · `AC.Tail.Sieve.weight_main`
+
+[`A303656lean/SieveDiagonal.lean` L83](A303656lean/SieveDiagonal.lean#L83)
+
+```lean
+theorem weight_main {r s : ℕ} (hr : Squarefree r) (hs : Squarefree s) :
+    (∑ d ∈ r.divisors, ∑ e ∈ s.divisors,
+      weight r d * weight s e / (d.lcm e:ℝ)) ≤ bit (r=s) / r
+```
+
+```text
+@AC.Tail.Sieve.weight_main : ∀ {r s : ℕ},
+  Squarefree r →
+    Squarefree s →
+      ∑ d ∈ r.divisors, ∑ e ∈ s.divisors, AC.Tail.Sieve.weight r d * AC.Tail.Sieve.weight s e / ↑(d.lcm e) ≤
+        AC.bit (r = s) / ↑r
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+G5 的初等辅助步骤。使用 Selberg 上界筛的平方权，参照锁定的 Mathlib.NumberTheory.SelbergSieve 中的 lambdaSquared_mainSum_eq_diag_quad_form。对密度 1/d 从头用 Möbius 反演及 φ 的求和公式对角化。这里和以下筛法常数均由 Lean 直接证明，修正稿第 29 行给出所需应用，并无这些常数。
+
+实例见 `AC.Small.diagonal35`。
+
+## F8 · `AC.Tail.Sieve.discrepancy`
+
+[`A303656lean/SieveProgression.lean` L57](A303656lean/SieveProgression.lean#L57)
+
+```lean
+theorem discrepancy {h d : ℕ} (hd : 0 < d) (hc : h.Coprime d) (N : ℕ) :
+    |(∑ j ∈ range N, bit (d ∣ progression h j)) - (N:ℝ)/d| ≤ 1
+```
+
+```text
+@AC.Tail.Sieve.discrepancy : ∀ {h d : ℕ},
+  0 < d → h.Coprime d → ∀ (N : ℕ), |∑ j ∈ Finset.range N, AC.bit (d ∣ AC.Tail.Sieve.progression h j) - ↑N / ↑d| ≤ 1
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+h 与 d 互素时，d∣1+hj 的计数和 N/d 相差至多 1。这里只计 j=0,…,N−1，包含零点。
+
+实例见 `AC.Small.discrepancy15`。
+
+## F8 · `AC.Tail.Sieve.square_sum`
+
+[`A303656lean/SieveQuadratic.lean` L66](A303656lean/SieveQuadratic.lean#L66)
+
+```lean
+theorem square_sum {h z : ℕ} (s : Finset ℕ)
+    (hs : ∀ r ∈ s, Squarefree r ∧ h.Coprime r ∧ r ≤ z) (N : ℕ) :
+    (∑ j ∈ range N, (∑ r ∈ s, row r (progression h j))^2) ≤
+      (N:ℝ)*normalizer s + (z:ℝ)^4
+```
+
+```text
+@AC.Tail.Sieve.square_sum : ∀ {h z : ℕ} (s : Finset ℕ),
+  (∀ r ∈ s, Squarefree r ∧ h.Coprime r ∧ r ≤ z) →
+    ∀ (N : ℕ),
+      ∑ j ∈ Finset.range N, (∑ r ∈ s, AC.Tail.Sieve.row r (AC.Tail.Sieve.progression h j)) ^ 2 ≤
+        ↑N * AC.Tail.Sieve.normalizer s + ↑z ^ 4
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+对 squarefree r≤z 且 p∤r 求和。用逐项绝对值和约数个数给出 z⁴ 的余项。去掉 p 的倍数，再以平方倒数和估计非 squarefree 项，得到 G≥log(z+1)/8。
+
+实例见 `AC.Small.sieve13`。
+
+## F8 · `AC.Tail.Sieve.sift_bound`
+
+[`A303656lean/SieveQuadratic.lean` L94](A303656lean/SieveQuadratic.lean#L94)
+
+```lean
+theorem sift_bound {h z N : ℕ} (s : Finset ℕ)
+    (hs : ∀ r ∈ s, Squarefree r ∧ h.Coprime r ∧ r ≤ z)
+    (t : Finset ℕ) (ht : ∀ j ∈ t,
+      j < N ∧ z < progression h j ∧ (progression h j).Prime) :
+    (t.card:ℝ)*normalizer s^2 ≤ (N:ℝ)*normalizer s + (z:ℝ)^4
+```
+
+```text
+@AC.Tail.Sieve.sift_bound : ∀ {h z N : ℕ} (s : Finset ℕ),
+  (∀ r ∈ s, Squarefree r ∧ h.Coprime r ∧ r ≤ z) →
+    ∀ (t : Finset ℕ),
+      (∀ j ∈ t, j < N ∧ z < AC.Tail.Sieve.progression h j ∧ Nat.Prime (AC.Tail.Sieve.progression h j)) →
+        ↑t.card * AC.Tail.Sieve.normalizer s ^ 2 ≤ ↑N * AC.Tail.Sieve.normalizer s + ↑z ^ 4
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+对 squarefree r≤z 且 p∤r 求和。用逐项绝对值和约数个数给出 z⁴ 的余项。去掉 p 的倍数，再以平方倒数和估计非 squarefree 项，得到 G≥log(z+1)/8。
+
+实例见 `AC.Small.sieve13`。
+
+## F8 · `AC.Tail.Sieve.levels_bound`
+
+[`A303656lean/SieveMass.lean` L110](A303656lean/SieveMass.lean#L110)
+
+```lean
+theorem levels_bound {p : ℕ} (hp : p.Prime) (z : ℕ) :
+    log ((z:ℝ)+1) ≤ 8 * normalizer (levels p z)
+```
+
+```text
+@AC.Tail.Sieve.levels_bound : ∀ {p : ℕ},
+  Nat.Prime p → ∀ (z : ℕ), Real.log (↑z + 1) ≤ 8 * AC.Tail.Sieve.normalizer (AC.Tail.Sieve.levels p z)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+对 squarefree r≤z 且 p∤r 求和。用逐项绝对值和约数个数给出 z⁴ 的余项。去掉 p 的倍数，再以平方倒数和估计非 squarefree 项，得到 G≥log(z+1)/8。
+
+实例见 `AC.Small.sieve13`。
+
+## F8 · `AC.Tail.Sieve.sift_primes`
+
+[`A303656lean/SievePrimes.lean` L21](A303656lean/SievePrimes.lean#L21)
+
+```lean
+theorem sift_primes {p z : ℕ} (hp : p.Prime) (hz : 0 < z) (k N : ℕ)
+    (s : Finset ℕ) (hs : ∀ n ∈ s, n.Prime ∧ (n-1)/p^k < N ∧ p^k ∣ n-1) :
+    (s.card:ℝ) ≤ z + (N:ℝ) / normalizer (levels p z) + (z:ℝ)^4
+```
+
+```text
+@AC.Tail.Sieve.sift_primes : ∀ {p z : ℕ},
+  Nat.Prime p →
+    0 < z →
+      ∀ (k N : ℕ) (s : Finset ℕ),
+        (∀ n ∈ s, Nat.Prime n ∧ (n - 1) / p ^ k < N ∧ p ^ k ∣ n - 1) →
+          ↑s.card ≤ ↑z + ↑N / AC.Tail.Sieve.normalizer (AC.Tail.Sieve.levels p z) + ↑z ^ 4
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+用于 p−1 的光滑因子计数。取 z=⌊x^(1/16)⌋，得到 Brun–Titchmarsh 上界所需的素数幂特例。对 1<x、ℓ 素、ℓ^k≤√x 的整段使用同一常数 264，也可对任意子集使用。
+
+实例见 `AC.Small.bt4`、`AC.Small.sieve13`。
+
+## F8 · `AC.Tail.Sieve.prime_progression`
+
+[`A303656lean/SievePrimes.lean` L88](A303656lean/SievePrimes.lean#L88)
+
+```lean
+theorem prime_progression {x : ℝ} (hx : 1 < x) {p : ℕ} (hp : p.Prime)
+    (k : ℕ) (hm : (↑(p^k:ℕ):ℝ) ≤ √x) (s : Finset ℕ)
+    (hs : ∀ n ∈ s, n.Prime ∧ (n:ℝ) ≤ x ∧ p^k ∣ n-1) :
+    (s.card:ℝ) ≤ 264 * x / (↑(p^k:ℕ):ℝ) / log x
+```
+
+```text
+@AC.Tail.Sieve.prime_progression : ∀ {x : ℝ},
+  1 < x →
+    ∀ {p : ℕ},
+      Nat.Prime p →
+        ∀ (k : ℕ),
+          ↑(p ^ k) ≤ √x →
+            ∀ (s : Finset ℕ),
+              (∀ n ∈ s, Nat.Prime n ∧ ↑n ≤ x ∧ p ^ k ∣ n - 1) → ↑s.card ≤ 264 * x / ↑(p ^ k) / Real.log x
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+用于 p−1 的光滑因子计数。取 z=⌊x^(1/16)⌋，得到 Brun–Titchmarsh 上界所需的素数幂特例。对 1<x、ℓ 素、ℓ^k≤√x 的整段使用同一常数 264，也可对任意子集使用。
+
+实例见 `AC.Small.bt4`、`AC.Small.sieve13`。
+
 ### G1 · 一致常数的构造
 
 见 (PS) 修正稿第 78–163 行及上面逐项摘录。令 L=log y。在 L≥exp(10)、y≥x₀ 时，合法范围给出 768A，远端分别给出 3 和 3648 exp(28)。对任何其余 y=n+5，先支付截止到 anchor x₀+5 的全整数倒数和，再把光滑条件放宽到 max n (anchor x₀)+5。由此见 B 不依赖 n 或所选有限素数集。B 的表达式依赖 PS02 的未知常数，不给出其数值证书。
@@ -26632,4 +26858,42 @@ def mainAvg (X : ℕ) := mean (pairBox X) (fun z => coeff (gap z))
 
 ```lean
 def inner (X : ℕ) := block (box X) X
+```
+
+### G5 · 素数幂模数的等差数列
+
+为核对引理 8 弱计数界中的素数条件，只需在模数 ℓ^k≤√x 时筛 1+ℓ^k j。采用 Selberg 上界筛的标准平方权恒等式。相关资料见锁定版 Mathlib/NumberTheory/SelbergSieve.lean 第 13–34 行及该文件列出的 Heath-Brown, Lectures on sieves。下列权的二次型主项为 ∑ μ²(r)φ(r)/r²≤G，G=∑1/r。每个内积的误差至多 z²。任取 squarefree 水平时先得 |S|G²≤NG+z⁴。对选定的 levels 另证 G≥1 和 log(z+1)≤8G，最后支付小素数与截断余项。没有假设 Brun–Titchmarsh 或任何筛余项。
+
+`A303656lean/SieveDiagonal.lean` [L68](A303656lean/SieveDiagonal.lean#L68)
+
+```lean
+def weight (r d : ℕ) : ℝ := (μ r:ℝ) / r * (μ (r/d):ℝ) * d
+```
+
+`A303656lean/SieveProgression.lean` [L14](A303656lean/SieveProgression.lean#L14)
+
+```lean
+def progression (h j : ℕ) := h * j + 1
+```
+
+`A303656lean/SieveQuadratic.lean` [L15](A303656lean/SieveQuadratic.lean#L15)、[L64](A303656lean/SieveQuadratic.lean#L64)
+
+```lean
+def row (r n : ℕ) := ∑ d ∈ r.divisors, weight r d * bit (d ∣ n)
+
+def normalizer (s : Finset ℕ) := ∑ r ∈ s, 1/(r:ℝ)
+```
+
+`A303656lean/SieveMass.lean` [L15](A303656lean/SieveMass.lean#L15)、[L17](A303656lean/SieveMass.lean#L17)
+
+```lean
+def units (p z : ℕ) := (Icc 1 z).filter fun n => ¬p ∣ n
+
+def levels (p z : ℕ) := (units p z).filter Squarefree
+```
+
+`A303656lean/SievePrimes.lean` [L56](A303656lean/SievePrimes.lean#L56)
+
+```lean
+def depth (x : ℝ) := ⌊x^(1/16:ℝ)⌋₊
 ```
