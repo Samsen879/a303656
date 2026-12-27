@@ -5,7 +5,7 @@ from math import gcd,prod
 from fractions import Fraction as F
 from pathlib import Path
 from pairedsift import mask
-def check(tables,meta,yref,start):
+def check(tables,meta,yref,start,independent=False):
     root=Path(__file__).resolve().parent/'receipts'
     small=(3,5,7,11,13);R=prod(small);S=2**48;Y=2**128;limit=2**52
     possible={}
@@ -71,6 +71,26 @@ def check(tables,meta,yref,start):
             t=len(choices)
             if t==0:continue
             m=t.bit_length()-1
+            if independent:
+                # Initial double average, grouped only after summing each
+                # independent mark's two barycentric weights.
+                atom={}
+                for coord,beta in choices:
+                    r=atom.setdefault(coord,[0,0])
+                    r[0]+=1000-beta;r[1]+=beta
+                def subtotal(k):
+                    x=0
+                    for i,(lo,hi) in atom.items():
+                        for j,(le,he) in atom.items():
+                            s=k*625+i*25+j
+                            z=k*625+j*25+i
+                            x+=lo*(le*tables[0][s]+he*tables[1][s])
+                            x+=hi*(le*tables[1][z]+he*tables[2][s])
+                    return x
+                x=((1<<(m+1))-t)*subtotal(m)
+                if t!=1<<m:x+=2*(t-(1<<m))*subtotal(m+1)
+                totals[c]-=(-u*x)//(t*t*10**6*S*v)
+                continue
             lhs=rhs=0
             for a,b in zip(choices,reversed(choices)):
                 l,h=price(m,a,b);lhs+=l;rhs+=h

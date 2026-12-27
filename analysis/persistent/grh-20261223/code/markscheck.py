@@ -32,6 +32,9 @@ def parse(path):
     rows=[l.split() for l in Path(path).read_text().splitlines()]
     j,u,start,tiny,m,s,t,n=map(int,rows[0][1:])
     assert rows[0][0]=='setup' and (m,s,t)==(M,S,T) and (start==101 or start>=401)
+    if rows[1][0]=='iid':
+        assert 0<=int(rows[1][1])<=1000 and start==101
+        rows.pop(1)
     assert rows[1]==['gain','766374']
     groups=[];steps={};upper={}
     for tag,*x in rows[2:]:

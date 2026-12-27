@@ -2107,3 +2107,21 @@ Inputs still missing for the target: (336) 或 (421) 的全体有限余表验证
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用该筛重算 (425) 并比较可用下限。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-118
+Lane / sub-task / target: A / 原 (12) 独立抽样的比较 / N-COND
+Headline (one sentence): 后缀筛后允许改用独立的两个约数，但在 J=52、每位四格的测试中，三类的递推上界都较大。
+Claim type: PROVED
+Polarity: NEGATIVE (toward a covering, or against a method)
+Exact statement(s): IID (444)–(445) 的上界及 §4 两列 $W_*$ 的有限比较。§4 总计两列只是按 P-GRH-116 同一份数字比较，不声称真实费用达到这些值。
+Hypotheses / conditions (verbatim): 无 GRH。原 (425)，$C=1,D\ge2^J,97<q\le2^{24},(3^{c_1}5^{c_2})^D=-1\bmod p$ 的零型。按 TWOMARKS §§1–2 取轮权与动作，对每条路径先以相同权保留所有约数，按 CURVE §2 与 (442) 付筛，后取两个条件独立均匀约数。$A>0,\ 0\le l,\tau\le1$ 在本轮抽取前固定，大小坐标上整。比较取 $J=52,u=4,s=101,\ \tau=.4\min(1,2/A_0)$ 和 §3 所列截断。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§3、10，P-GRH-112、113、114 的无条件递推，P-GRH-117。
+Proof location (section numbers of this report): IID.md §§1–4。
+Most fragile step: 动作必须先沿原路径固定。只能在扣款以前用凸性，不能把扣款后关于列表的函数当作凸函数。
+Numerical checks done (what, code location, result): code/iidproof.py 核 2500 张列表，code/iidcheck.py 核 5616 个表项、44361 个乘积的初值，code/iid.sh 与 code/twomarks.sh 的同网格价格均存收据。
+What this does NOT show: 不是独立配对在所有上界或全部参数下都无用，也没有得到真费用下界。
+Inputs still missing for the target: 对未付阶的统一估计。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用反向配对配合分轮付款，检查能否降低 J。
+=== END CARD ===

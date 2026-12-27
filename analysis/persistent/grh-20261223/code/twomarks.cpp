@@ -115,6 +115,9 @@ U gain(U d,U cost,int x){
     }
     return min(best,2*d);
 }
+#ifdef IID
+#include "iid.hpp"
+#else
 // A bound for one successful jump, including all exponents.
 void jump(const V& x,V& out,const Group& g,U mx){
     check(mx<LIM);
@@ -191,6 +194,7 @@ struct Charges{
         }
     }
 };
+#endif
 void run(const vector<Group>& groups,int hue){
     for(int m=0;m<=M;m++){
         U y=S>>(35+2);
@@ -205,10 +209,18 @@ void run(const vector<Group>& groups,int hue){
         Charges fees(g,hue);
         U mx=0;
         for(int m=0;m<=M;m++)for(int i=0;i<L;i++){
-            int pos=m*A+i*L;U cost=fees.cost[m];
+            int pos=m*A+i*L;
+#ifndef IID
+            U cost=fees.cost[m];
+#endif
             auto f=fees.table.data()+(m*fees.k+fees.bins[i])*fees.k;
             for(int j=0;j<L;j++,pos++){
+#ifdef IID
+                auto [reward,cost]=f[fees.bins[j]];
+                constexpr int h=0;
+#else
                 auto [reward,h]=f[fees.bins[j]];
+#endif
                 U a=H1[pos],z=W[pos],d=a>z?a-z:0;
                 check(d<4096*S);
                 U r=g.lo<=31?ceilq(4*d,3):gain(d,cost,h);
@@ -298,12 +310,17 @@ void initial(int j,U n,U prod){
         int m=floorlog(t);
         int a=(2<<m)-t,b=t-a;
         check(m+1<M&&a>=0&&b>=0);
+#ifdef IID
+        B sum=iid_initial(val,m,a,b);
+        paid[c]+=ceilz(Y*wide(sum)*prod,den*t*t*1000000*S);
+#else
         B sum=0;
         for(int i=0;i<t;i++){
             auto [r,h]=val[i];auto [s,k]=val[t-1-i];
             sum+=a*color(m,r,s,h,k)+b*color(m+1,r,s,h,k);
         }
         paid[c]+=ceilz(Y*wide(sum)*prod,den*t*1000*S);
+#endif
     }
 }
 void load(){
@@ -348,12 +365,18 @@ void testgain(){
 int main(int argc,char**argv){
     check(argc==4||argc==5);
     J=stoi(argv[1]);u=stoi(argv[2]);start=stoi(argv[3]);
+#ifdef IID
+    policy=start;check(policy>=0&&policy<=1000);start=101;
+#endif
     tiny=argc==5;
     check(J>=24&&J<=120&&u>0&&u<=16&&J*u<=600&&(start==101||start>=401));
     N=u*J;L=N+1;A=L*L;
     thresholds();load();
     auto ps=primes();
     cout<<"setup "<<J<<" "<<u<<" "<<start<<" "<<tiny<<" "<<M<<" "<<S<<" "<<T<<" "<<ps.size()<<"\n";
+#ifdef IID
+    cout<<"iid "<<policy<<endl;
+#endif
     testgain();
     W.resize(A*(M+1));H1=G=W;
     for(auto&g:ps)cout<<"group "<<g.lo<<" "<<g.hi<<" "<<g.b<<" "<<g.count<<" "<<g.sum<<"\n";
@@ -367,5 +390,8 @@ int main(int argc,char**argv){
     U tail=*max_element(A0.begin(),A0.end());
     cout<<"initial "<<cases<<" "<<visits<<" "<<peak<<" "<<covered<<" "<<missing<<" "<<tail<<"\n";
     for(int c=1;c<=3;c++)cout<<"upper "<<c<<" "<<paid[c]<<" "<<(paid[c]+ceilz(missing*tail,S))<<"\n";
+#ifdef IID
+    cerr<<"iid "<<policy<<" pairs "<<pairs<<" maxJump "<<maxJ<<" ops "<<opcount<<endl;
+#endif
     cerr<<"cpu "<<double(clock())/CLOCKS_PER_SEC<<endl;
 }
