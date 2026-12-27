@@ -1981,3 +1981,21 @@ Inputs still missing for the target: 在 (402) 取走份额后剩余的 (336)。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 尝试只在高密度标签所在的少数低位上花掉 (390) 的均匀额，改进对大指标的覆盖。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-111
+Lane / sub-task / target: A / GRH 下逐阶重数方法的界限 / N-COND
+Headline (one sentence): 只保留所列 GRH 分裂估计等信息，原历史 (380) 的逐阶重数常数 $-2-\log2$ 已不能再提高。
+Claim type: CONDITIONAL
+Polarity: NEGATIVE (against a method)
+Exact statement(s): 每个 $c>-2-\log2$、每个满足 (403) 的 $a$，可在一个真素数窗局部改底数实现 (404)–(405)、(413)–(416)。保留 (255)、(256)、(260)、(261) 和改动集的 (275)，但在原 schedule C 上固定零目标的实际平方价至少 $V^8/2$，抽去 (389)、(402) 两份后 (336) 左端仍大于 $.69 V^4$。逐阶上限只对该改动面板。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 零点条件只用于改动前的真数域。取 $\eta=\min(1,c+2+\log2),\ a\ge\max(2^{30},(1024/\eta)^2),\ x=e^a,\ j=\lceil4000x^2/\log2\rceil,\ X=2^j,\ V=\log X$，改动处同升到依赖素数的幂，只取该改动集、parity 10、每颗目标固定 0。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P-NTAIL-33、34、55、98、99、D-CRIT §§2–4、10，P-GRH-08、75、76、81、92、96、100、104、109、110。
+Proof location (section numbers of this report): THRESHOLD.md §§1–7。
+Most fragile step: (406) 的偏移须同时保证 (407)、(408)。先在整个 $R$ 上排除非本原短关系，随后只在不同 $(q,R)$ 之间用独立性。在 (416) 抽出先行轮份额时保留原转移。
+Numerical checks done (what, code location, result): code/threshold.py 核 49 个短关系格、928 个低位组合、2224 个混合方向。缩小示例限制状态的平方价至少 .099282626803，见证损失乘范数 ≤.000002763149。
+What this does NOT show: 未证明真实素数存在这些标签，未否定原生 GRH 推出 (336) 或 (12)，未给无条件障碍升档。
+Inputs still missing for the target: 在真实整数底数上对大量不同共同阶的联合约束。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 检查原数域不同分母间可区分 (411) 投影与真实全阶的带符号相关性。
+=== END CARD ===
