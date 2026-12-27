@@ -341,3 +341,63 @@ Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 比较高度上界与 (S) 要求的平均。
 === END CARD ===
 ~~~
+
+~~~text
+=== RESULT CARD ===
+Claim ID: P-WD3-18
+Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
+Headline (one sentence): 已发表的二阶递推猜想只取一例的上半部就推出 WD3-count。
+Claim type: CONDITIONAL
+Polarity: POSITIVE
+Exact statement(s): 每个固定 0<v≤.001，u=v/12，N=⌊Y⌋≥N₀ 时，N_v(X)≤K Y log Y=o_v(T)，故 LAST、THIN 的这类原始表充分大时全部满足 (JZ2)。
+Hypotheses / conditions (verbatim): 存在实常数 K>0 及整数 N₀≥2，使得对每个整数 N≥N₀，ω(∏_{n=1}^N ((9^n−1)/8))≤K N log N。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-01、02。M. Ram Murty、François Séguin、Cameron L. Stewart (2019), J. Number Theory 194, 8–29, DOI 10.1016/j.jnt.2018.06.017，p.10 Conjecture 1.4 上半部，p.11 §2 (2.1)。原文与实例见 CONDITIONAL §1。
+Proof location (section numbers of this report): CONDITIONAL §§1–2 (20)，WD3 §§3–4。
+Most fragile step: 取 u₀=0、u₁=1、r=10、s=−9，u_n=(9^n−1)/8 非退化，ℓ>3 故归一化不丢 ℓ。ω 对整个乘积只计一次。
+Numerical checks done (what, code location, result): code/mss.py，前 31 项全分解，3615 个带符号配对逐项核验，见 P-WD3-20。
+What this does NOT show: 没有证明该猜想、无条件 WD3-count 或原生 (N)。常数和起点取决于未证假设。
+Inputs still missing for the target: 去掉该假设仍缺 (S) 的平均上界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 直接估计 (S) 中两个分圆值共享的不同惰性因子。
+=== END CARD ===
+~~~
+
+~~~text
+=== RESULT CARD ===
+Claim ID: P-WD3-19
+Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
+Headline (one sentence): 对固定 v，单底数的阶计数允许有 3v 的指数余量。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): F₉(N)=1+#{p>3 素数:ord_p 9≤N}（N≥2）。若 F₉(N)=O_v(N^(1+3v)) 则 WD3-count 成立，临界 little-o 幂为 1+97v/(30(1+3v/2))。
+Hypotheses / conditions (verbatim): 固定 0<v≤.001，F₉ 为 CONDITIONAL §3 中规范化乘积的不同素因子数。这里只断言恒等式和蕴涵。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-02、09，CONDITIONAL §2 的初等整除关系。
+Proof location (section numbers of this report): CONDITIONAL §§2–3。
+Most fragile step: 2 从第二项才出现。阈值用 Y 的幂计，须除以 1/2+3v/4。
+Numerical checks done (what, code location, result): code/mss.py 核五组指数和小 N 恒等式。
+What this does NOT show: 未证单底数上界，与 (S) 的双底数计数不能等同。
+Inputs still missing for the target: 无条件控制大于 (9) 下端的候选素数。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 判断比 (S) 更粗的高度约束有多大损失。
+=== END CARD ===
+~~~
+
+~~~text
+=== RESULT CARD ===
+Claim ID: P-WD3-20
+Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
+Headline (one sentence): 规范化递推的整除及不同因子并集通过有限核验。
+Claim type: FINITE COMPUTATION
+Polarity: NEUTRAL
+Exact statement(s): F₉(31)=76，其中 30 个惰性且>3。对 3615 个本原带符号配对，全部有 9^d≡1 mod 8ℓ。d≤2001 的 106 个均在 1≤n≤d 有唯一 ℓ|9^n+5。
+Hypotheses / conditions (verbatim): 1≤n≤31 全项分解，3<p≤100000 的递推项检验到 n=64，奇数 d≤100000 的带符号配对取 P-WD3-04 全部本原解。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-04，fibrekit。
+Proof location (section numbers of this report): CONDITIONAL §4。
+Most fragile step: 试除拆成 3^n±1 两因子后再扣 8，以集合并集计数。
+Numerical checks done (what, code location, result): python3 -I -B -S code/mss.py 全通过。
+What this does NOT show: 有限计数不验证猜想的一致常数或所需渐近。
+Inputs still missing for the target: 无条件平均估计。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 完成条件假设与现有无条件定理的范围对照。
+=== END CARD ===
+~~~

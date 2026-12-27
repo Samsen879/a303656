@@ -4,7 +4,7 @@
 
 ## 1. 当前结论
 
-Phase 0 已完成。WD3-count 和最坏表的 (JZ2) 仍为 UNRESOLVED。
+B 档（条件）。[CONDITIONAL §§1–2](CONDITIONAL.md) 给出已核原页的 Murty–Séguin–Stewart (2019) Conjecture 1.4 的单例上界和条件证明。无条件 WD3-count 和最坏表的 (JZ2) 仍为 UNRESOLVED。
 
 ## 2. 当前可复核的结论
 
