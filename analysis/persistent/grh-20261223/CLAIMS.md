@@ -1657,3 +1657,39 @@ Inputs still missing for the target: 按剩余实际阶和方向验证 (301) 版
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 改用实际低位方向的联合费用，检验形式改动未能保留的输入。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-93
+Lane / sub-task / target: A / 固定目标的配对与共享选择 / N-COND
+Headline (one sentence): 在两轴公周期上，非零端的特殊 Jacobi 项和每颗只选择一次的约束都能保留。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (311)–(313) 的三种配对上界、(314) 及其三值线性规划加强均成立。
+Hypotheses / conditions (verbatim): 任意有限惰性素数面板，采用 D-CRIT 的原 (12)、原 schedule C 及同一个新旧全体历史。任一共同 parity，每颗各取一个在所有低位与行上固定的目标。上界计算时 $1\le c_-\le c\le c_+$。不需要 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4)、P19 (R2)、P26 (L1)–(L2)，P-GRH-28、38。
+Proof location (section numbers of this report): SELECTOR.md §§1–2。
+Most fragile step: (313) 扣除三种字符对，频率条件本身可有交。在混合项需要相合阶下界。
+Numerical checks done (what, code location, result): code/selector.py 核 488446 次真实配对，大小面板 59、14146 条选择串，全部通过。
+What this does NOT show: 线性规划没有声称能取到原二元问题的极值。对 T 不作扣除。
+Inputs still missing for the target: 大面板上 (297) 一类的总尾价。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 在完整小 top 组和较大 top 的稀疏方向上核算。
+=== END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-94
+Lane / sub-task / target: A / 混合目标在真实前缀的价格 / N-COND
+Headline (one sentence): 截至 $2^{39}$ 的首十轮在 (12) 只需平方价 .000041212071528469。
+Claim type: FINITE COMPUTATION
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 46030 颗，263261306 个含对角半矩阵项，按 (312)–(314) 的四种上界如 SELECTOR §3。替换后 (315) 的分数版本 ≤.009091124935034729，§3.3 的合计为 .199984687445425 以内。
+Hypotheses / conditions (verbatim): 全部 $10^7<p\le 2^{39},\ q\le31$ 的惰性素数，原 (12)、原 schedule C、任一共同 parity、每颗固定目标、原全体历史。不从价格中删除任何类型。数值合计用 (301) 的各组常数、$a=.00127534$、余项范数参数 $.1031$，没有假设已证真实余项满足它。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit，P-GRH-84、91–93 和 d2c1cc3ab 的全块核对。
+Proof location (section numbers of this report): BRIDGE.md §§2、8–9，SELECTOR.md §3。
+Most fragile step: 上端与负项内的下端分开取整。首十轮替换时先从原价扣除其下界。
+Numerical checks done (what, code location, result): bash code/selector_rows.sh、bash code/selector.sh 3 13、bash code/selector.sh 17 31，code/selector.py 对照全部真阶并独立核对 2202 张表。
+What this does NOT show: 不能据此减少 W5 左边。没有针对单独真目标作等号断言。
+Inputs still missing for the target: 其它 top 与无穷尾。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 以约数方向的汇总替代其余轮的二次枚举。
+=== END CARD ===
