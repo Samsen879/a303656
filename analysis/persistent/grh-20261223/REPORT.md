@@ -68,6 +68,12 @@ $$
 
 (336) 还可放宽。按 [FIRSTFACTORS (389)](FIRSTFACTORS.md) 在三组删除后对 $D>\exp(X^4)$ 再抽取份额，只用余量检验 (336)。这里 $X\ge\exp(\exp(10000))$，逐阶加权份额总和至多 $\exp\sqrt{t(\log t+\log\log t-2-\log2)_+/2}$，$t=\log D$，零型权 1，非零型权 $D/\max(h,g)$。由 (380) 与同一 $f$ 的内积至多再付 $2/X^4$，合计仍严格小于 $1/5$。关键在只对较早的低位因子改用真实核的累计预算，并为两对标签各保留一份独立的未来平均。这一步不增加零点假设，也未断言真实重数都满足该界。
 
+另一项可选付款 [ADAPT (390)–(402)](ADAPT.md) 用 (373) 的先前预算。$q>5000000$，设任意 $d\mid r_p$ 上、固定两个指数模 $d$ 后的 Haar 比例至多 $c_p d/D_p$。每轮每阶的加权份额不超过 $A$ 时，该轮的平方价至多 $290 A^2(\log q)^3/(q-1)^2$。在第一族 $(1,1,1)$ 的 $\zeta_{\mathbb Q}$ 的 RH 下，按 (397) 求和，对 $q>2^{40}$ 每阶可抽出
+$$
+ \frac{q-1}{7168\sqrt q(\log q)^{3/2}(1+\log(\log q/27.72))}
+$$
+个单位，(391) 规定两型的权。第 5 组范数另付 $.002376$，在 [17 片前缀](code/receipts/blend256_17.txt) 上按 (337) 结算后，(402) 的剩余检验可统一取 $.1601$。实际按哪一版取小须连同该版的扣款一起计算。仅靠此额度还不能覆盖剩余素数。
+
 ### 4.2 后续蕴涵的精确范围
 
 采用 Wave 3 b8c83cdd85da440eb3ee5064b83f94a16f4ab3fa 的 [W 模型](../../wave3/W/A303656-Wave3.tex)。在 $\widehat{\mathbb Z}$ 上取独立 Haar 变量 $\alpha,\beta,U_0,V_0$，令 $T_b(\gamma)$ 在 $p\ne b$ 的 $p^k$ 坐标为 $b^{\gamma\bmod\operatorname{ord}_{p^k} b}$，在 $b$ 坐标为 0。令 $\rho$ 为 $T_3(\alpha)+T_5(\beta)+U_0^2+V_0^2$ 的分布，$f_m(a)=\pi m\rho(a+m\widehat{\mathbb Z}),\ f_\infty=\pi\,d\rho/dH$，$H$ 为 Haar 概率。所有素数共用这两个指数。
@@ -112,6 +118,8 @@ python3 -I -B -S code/siftsum.py
 python3 -I -B -S code/controlcheck.py
 python3 -I -B -S code/control.py panel
 python3 -I -B -S code/firstfactors.py | cmp - code/receipts/firstfactors.txt
+python3 -I -B -S code/adapt.py | cmp - code/receipts/adapt.txt
+python3 -I -B -S code/adaptcheck.py | cmp - code/receipts/adaptcheck.txt
 python3 -I -B -S code/gram.py 256 35 8
 python3 -I -B -S code/orient.py report 256 17
 python3 -I -B -S code/blend.py 17
