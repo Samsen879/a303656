@@ -7,3 +7,4 @@ P-WD3-09–11　平均 ω₃(gcd(Φ_d(9),Φ_{2d}(5))) 要 o_v(X^(97v/60) log X)�
 P-WD3-12–14　同 (D,s) 去重使每颗至多花 O_v(√(k/V)/d)。违反 (JZ2) 需很多 d 同时拥有 ≫_v X^(2.4v)√V 颗真见证。
 P-WD3-15–17　(16)–(19) 迫使许多方向值含很多见证，特别是 9^n+5。整表还得提供 (1−o(1))T X^(2ρ) 颗补点见证，允许异阶。
 P-WD3-18–20　Murty–Séguin–Stewart (2019) Conjecture 1.4 的上界只需用于 (9^n−1)/8。由不同素因子并集直接得 N_v(X)≤KY log Y=o_v(T)。核过原页。
+P-WD3-21–22　无条件 Chebotarev 加 Selberg 权，用 P⁻(h)>X^u 再清 ℓ≤T V log V/log log V；有中间约数的 e 还可多清 (23)。

@@ -401,3 +401,43 @@ Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 完成条件假设与现有无条件定理的范围对照。
 === END CARD ===
 ~~~
+
+~~~text
+=== RESULT CARD ===
+Claim ID: P-WD3-21
+Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
+Headline (one sentence): 用真实 9 的阶没有小素因子，无条件多删除一段小素数和有中间约数的指标。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): V=log X，T≤x≤TV² 时，WD3 带符号见证落在 ℓ≤x 的至多 1000x/(log x log log x) 颗。因此 (22) 与任意固定 σ 的 (23) 各只含 o(T) 颗。
+Hypotheses / conditions (verbatim): 固定 0<v≤.001，u=v/12，X 充分大。(23) 取固定 0<σ<1/3，ℓ≤TV^(1+2σ)，存在 m|e 满足 V^σ log V≤m≤V^(1/3)/(5 log V)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。WINDOWS §2.1 单式 Selberg 权，M.R. Murty、V.K. Murty、N. Saradha (1988)，Amer. J. Math. 110, 253–281，Propositions 3.3、3.4，Theorem 6.2 证明 p.279 的 Stark 式。假设原页详 SIEVE §2.1。
+Proof location (section numbers of this report): SIEVE §§1–4 (21)–(30)。
+Most fragile step: 小阶因子筛所用 Frobenius 是单向必要筛选。二阶矩只到 s≤(log x)^(1/100)。所有例外实零点由正规扩张的根判别式估计吸收。
+Numerical checks done (what, code location, result): code/sieve.py 的仿射参数、指数、实际素数与平方权已核，见 P-WD3-22。
+What this does NOT show: 大素指标不满足 (23)。有效绝对常数未数值化，仍不能对全段求和。
+Inputs still missing for the target: 剩余大指标的大素数尾部。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 对照仅有联合阶总高度时的最优可能数量级。
+=== END CARD ===
+~~~
+
+~~~text
+=== RESULT CARD ===
+Claim ID: P-WD3-22
+Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
+Headline (one sentence): Frobenius 局部条件与带阶筛的精确平方展开均通过。
+Claim type: FINITE COMPUTATION
+Polarity: NEUTRAL
+Exact statement(s): 12 组共 1570486 个仿射参数命中数与 (26) 完全相符。9005 颗惰性素数上有 81045 次指数整除检验与 38620 个平方筛样本。
+Hypotheses / conditions (verbatim): code/sieve.py 明列 m,s，7≤ℓ≤200000 惰性，z=11,23,41,71。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。fibrekit，wall/code/switch.py。
+Proof location (section numbers of this report): SIEVE §5。
+Most fragile step: E_q 只要求充分地表明 q|h，不能当作等价。
+Numerical checks done (what, code location, result): python3 -I -B -S code/sieve.py 全部 PASS。
+What this does NOT show: 没有在小范围验证外部有效起点。
+Inputs still missing for the target: 无条件大指标估计。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 记录大小截断外的障碍。
+=== END CARD ===
+~~~
