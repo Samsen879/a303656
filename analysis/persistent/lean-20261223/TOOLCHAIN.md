@@ -78,3 +78,5 @@ G1 使用同一锁文件和同一个 Lake 项目。新增的检查只用 Python 
 G2 运行 `python3 -I -B code/window_sample.py --check`。由 `code/WindowEval.lean` 输出原始 r₂ 和 domain 数据，与 Python 枚举有序带符号整数对的结果交叉核对。误差表和 9 组闭窗口结果存于 [window-output.md](code/window-output.md)。G1、G2 分别在新增模块之后通过 18887、18901 jobs 的默认目标构建，均开启 `--wfail`。
 
 G3 的四段平移相关样本由 `python3 -I -B code/chamizo_sample.py --check` 复核。固定 1≤m≤1024 和 21 个整数上端，另对 4≤X≤256 全部满足内层范围的平移对做闭窗口比较。该脚本不使用任何未证输入。
+
+G3b 的等范数和碰撞例子在 [TieExample.lean](A303656lean/TieExample.lean) 用内核化简及已证估计检查。默认目标 `lake --wfail build` 18917 jobs 通过，`audit.py --incremental` 覆盖 600 条声明，`check_sources.py --core` 继续单独导入并检查 323 项。

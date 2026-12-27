@@ -1,11 +1,11 @@
-G0–G2 DONE。G3 已由 Chamizo2022 推出闭窗口平移相关估计，正在处理等平移项。
+G0–G2 DONE。G3 已处理相关估计、等平移和加权边界，正在证明除数尾估计。
 
 |目标|状态|主定理或检查|剩余前提|
 |---|---|---|---|
 |G0|DONE|[构建和五项复核](TOOLCHAIN.md)，1432 个证明体|无|
 |G1|DONE|[AC.Tail.primeTail_of_bound、AC.Tail.A2_of_PS02、AC.Tail.POS_iff_LP_of_PS02](A303656lean/LemmaEight.lean)|[AC.Tail.PS02](A303656lean/PS02.lean)，修正后的固定底数 5 估计|
 |G2|DONE|[AC.Limit.first_W](A303656lean/WindowFirst.lean)、[AC.Disk.prefix_bound](A303656lean/DiskCount.lean)|无|
-|G3|PARTIAL|[AC.Corr.E3、AC.Corr.corr_error_dist](A303656lean/CorrRange.lean)、[AC.Window.kernel_box](A303656lean/WindowLaw.lean)|[Chamizo2022](A303656lean/Chamizo.lean)，尚需等平移项、局部核下界、除数尾、加权边界和极限|
+|G3|PARTIAL|[AC.Corr.E3、AC.Corr.corr_error_dist](A303656lean/CorrRange.lean)、[AC.Window.kernel_box](A303656lean/WindowLaw.lean)、[AC.EqualNorm.diagonal](A303656lean/NormPairs.lean)、[AC.Corr.strip_limit](A303656lean/CorrDiagonal.lean)、[AC.Corr.tieMass_limit](A303656lean/ShiftTies.lean)|[Chamizo2022](A303656lean/Chamizo.lean)，尚需局部核下界、除数尾和极限|
 |G4|NOT STARTED|AC.Limit.from_inputs|PS02、Second、OldCertificate、TailCondition|
 |G5|NOT STARTED|尝试去除外部输入|G1–G4 完成后启动|
 

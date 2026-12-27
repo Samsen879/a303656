@@ -22199,6 +22199,448 @@ AC.Corr.rem_limit : ∀ (A : ℝ), Filter.Tendsto (AC.Corr.rem A) Filter.atTop (
 
 实例见 `AC.Small.endpoints8`。
 
+## F8 · `AC.EqualNorm.cover_bound`
+
+[`A303656lean/ProductPairs.lean` L101](A303656lean/ProductPairs.lean#L101)
+
+```lean
+theorem cover_bound {H : ℕ} (h : 0 < H) :
+    ((cover H).card:ℝ) ≤ 20*(H:ℝ)^2 * (1+log H)
+```
+
+```text
+@AC.EqualNorm.cover_bound : ∀ {H : ℕ}, 0 < H → ↑(AC.EqualNorm.cover H).card ≤ 20 * ↑H ^ 2 * (1 + Real.log ↑H)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L24–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L24-L24)
+
+~~~~text
+2. Numerical collisions：3^c(3^u−1)=5^d(5^v−1) 决定 c=v3(5^v−1)、d=v5(3^u−1)。故 L3×L5 rectangle 的 ordered collision count <3M。Diagonal weighted contribution O(log X/M)=o(1)。
+~~~~
+
+[原文 PDF 第 8 页 L50–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8) 与 [原文 PDF 第 10 页 L16–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=10)。只证需要的上界 1280Y(1+log(2Y))，含 m=0，未证主系数 4。两组等范数格点取差和与绝对值，得到 UA=VB、四个坐标 ≤2⌊√Y⌋。若 U≥V、U>0，写 U=du、V=dv 且 (u,v)=1，则 B=eu、A=ev。d,e≤H/u，求和得调和因子。单列 U=V=0，符号至多 16 种。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 8 页 L50–56 原文摘录</summary>
+
+~~~~text
+50 | 2.3   Diagonal 的 coefficient 4：自足 derivation
+51 |
+52 | D1：精确到 O(T ) 的 second moment. [PROVED]
+53 | 对 T ≥ 2，
+54 |                                  X
+55 |                                         r2 (n)2 = 4T log T + O(T ).                           (D1)
+56 |                                 1≤n≤T
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 10 页 L16–27 原文摘录</summary>
+
+~~~~text
+16 | D2：shifted diagonal 的 uniform form. [PROVED]
+17 | 一致于所有 integer shifts 0 ≤ s ≤ X/2，
+18 |
+19 |                             1 X
+20 |                                 r2 (n − s)2 = 4 log X + O(1).                                   (D6)
+21 |                             X
+22 |                                  n∈IX
+23 |
+24 |
+25 | Proof. 在 (D1) 中取 endpoints b2Xc − s 和 dXe − s − 1。 它们都位于 [X/2 − 1, 2X]，差为
+26 | X + O(1)。 在该范围 t log t 的 increment 为 X log X + O(X)，而两个 remainder 的总和为
+27 | O(X)。
+~~~~
+
+</details>
+
+实例见 `AC.Small.twins5`。
+
+## F8 · `AC.EqualNorm.diagonal`
+
+[`A303656lean/NormPairs.lean` L91](A303656lean/NormPairs.lean#L91)
+
+```lean
+theorem diagonal {Y : ℕ} (hy : 0 < Y) :
+    ∑ m ∈ range (Y+1), (r2 m:ℝ)^2 ≤ 1280*(Y:ℝ) * (1+log (2*(Y:ℝ)))
+```
+
+```text
+@AC.EqualNorm.diagonal : ∀ {Y : ℕ},
+  0 < Y → ∑ m ∈ Finset.range (Y + 1), ↑(AC.Limit.r2 m) ^ 2 ≤ 1280 * ↑Y * (1 + Real.log (2 * ↑Y))
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L24–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L24-L24)
+
+~~~~text
+2. Numerical collisions：3^c(3^u−1)=5^d(5^v−1) 决定 c=v3(5^v−1)、d=v5(3^u−1)。故 L3×L5 rectangle 的 ordered collision count <3M。Diagonal weighted contribution O(log X/M)=o(1)。
+~~~~
+
+[原文 PDF 第 8 页 L50–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8) 与 [原文 PDF 第 10 页 L16–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=10)。只证需要的上界 1280Y(1+log(2Y))，含 m=0，未证主系数 4。两组等范数格点取差和与绝对值，得到 UA=VB、四个坐标 ≤2⌊√Y⌋。若 U≥V、U>0，写 U=du、V=dv 且 (u,v)=1，则 B=eu、A=ev。d,e≤H/u，求和得调和因子。单列 U=V=0，符号至多 16 种。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 8 页 L50–56 原文摘录</summary>
+
+~~~~text
+50 | 2.3   Diagonal 的 coefficient 4：自足 derivation
+51 |
+52 | D1：精确到 O(T ) 的 second moment. [PROVED]
+53 | 对 T ≥ 2，
+54 |                                  X
+55 |                                         r2 (n)2 = 4T log T + O(T ).                           (D1)
+56 |                                 1≤n≤T
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 10 页 L16–27 原文摘录</summary>
+
+~~~~text
+16 | D2：shifted diagonal 的 uniform form. [PROVED]
+17 | 一致于所有 integer shifts 0 ≤ s ≤ X/2，
+18 |
+19 |                             1 X
+20 |                                 r2 (n − s)2 = 4 log X + O(1).                                   (D6)
+21 |                             X
+22 |                                  n∈IX
+23 |
+24 |
+25 | Proof. 在 (D1) 中取 endpoints b2Xc − s 和 dXe − s − 1。 它们都位于 [X/2 − 1, 2X]，差为
+26 | X + O(1)。 在该范围 t log t 的 increment 为 X log X + O(X)，而两个 remainder 的总和为
+27 | O(X)。
+~~~~
+
+</details>
+
+实例见 `AC.Small.twins5`。
+
+## F8 · `AC.Corr.corr_le`
+
+[`A303656lean/CorrDiagonal.lean` L63](A303656lean/CorrDiagonal.lean#L63)
+
+```lean
+theorem corr_le {X : ℕ} (hx : 0 < X) (hw : 0 < width 5 X) (s t : ℕ) :
+    corr X s t ≤ D * width 5 X
+```
+
+```text
+@AC.Corr.corr_le : ∀ {X : ℕ},
+  0 < X → 0 < AC.Window.width 5 X → ∀ (s t : ℕ), AC.Corr.corr X s t ≤ AC.Corr.D * ↑(AC.Window.width 5 X)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L29-L29)
+
+~~~~text
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对任意两个非负平移用 2ab≤a²+b² 归约到上个估计。非正残差恰分开 0 和负值。将外层点对全部展开，上界为 1296D/L₅，已控制权重的均方。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L23–59 原文摘录</summary>
+
+~~~~text
+23 | 4.4   Curved domain 与完整 domain 的 weighted transfer
+24 |
+25 | Step 5: weighted domain transfer. 写 h = |HX |、b = h − NX = O(log X)，ge (n) = r2 (n −
+26 | s(e))。由 diagonal bound，每个 s(e) ≤ 2X 都满足
+27 |                                            q
+28 |                                  kge k2,X
+29 |  log X.
+30 |
+31 | 因此 Minkowski 给出
+32 |                                       b
+33 |                    kZX − ZB,X k2,X ≤ 2 max kge k2,X
+34 |  (log X)−1/2 → 0.
+35 |                                       h e
+36 | Rectangle norms 已有界，所以 second moments 和 mixed moments 一并转移，证明 The‑
+37 | orem A。仅说 symmetric difference 占比趋零是不充分的；这里已经实际控制 weights。
+38 | □
+39 |
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+实例见 `AC.Small.strip64`、`AC.Small.twins5`。
+
+## F8 · `AC.Corr.strip_limit`
+
+[`A303656lean/CorrDiagonal.lean` L103](A303656lean/CorrDiagonal.lean#L103)
+
+```lean
+theorem strip_limit : Tendsto (fun X => moment X (strip X)) atTop (𝓝 0)
+```
+
+```text
+AC.Corr.strip_limit : Filter.Tendsto (fun X => AC.Corr.moment X (AC.Window.strip X)) Filter.atTop (nhds 0)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L29-L29)
+
+~~~~text
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对任意两个非负平移用 2ab≤a²+b² 归约到上个估计。非正残差恰分开 0 和负值。将外层点对全部展开，上界为 1296D/L₅，已控制权重的均方。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L23–59 原文摘录</summary>
+
+~~~~text
+23 | 4.4   Curved domain 与完整 domain 的 weighted transfer
+24 |
+25 | Step 5: weighted domain transfer. 写 h = |HX |、b = h − NX = O(log X)，ge (n) = r2 (n −
+26 | s(e))。由 diagonal bound，每个 s(e) ≤ 2X 都满足
+27 |                                            q
+28 |                                  kge k2,X
+29 |  log X.
+30 |
+31 | 因此 Minkowski 给出
+32 |                                       b
+33 |                    kZX − ZB,X k2,X ≤ 2 max kge k2,X
+34 |  (log X)−1/2 → 0.
+35 |                                       h e
+36 | Rectangle norms 已有界，所以 second moments 和 mixed moments 一并转移，证明 The‑
+37 | orem A。仅说 symmetric difference 占比趋零是不充分的；这里已经实际控制 weights。
+38 | □
+39 |
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+实例见 `AC.Small.strip64`、`AC.Small.twins5`。
+
+## F8 · `AC.Corr.reconstruct_eq`
+
+[`A303656lean/ShiftTies.lean` L43](A303656lean/ShiftTies.lean#L43)
+
+```lean
+theorem reconstruct_eq {i j k l : ℕ} (h : i < k)
+    (he : shift (i,j) = shift (k,l)) :
+    reconstruct (k-i,j-l) = ((i,j),(k,l))
+```
+
+```text
+@AC.Corr.reconstruct_eq : ∀ {i j k l : ℕ},
+  i < k → AC.Limit.shift (i, j) = AC.Limit.shift (k, l) → AC.Corr.reconstruct (k - i, j - l) = ((i, j), k, l)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L24–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L24-L24)
+
+~~~~text
+2. Numerical collisions：3^c(3^u−1)=5^d(5^v−1) 决定 c=v3(5^v−1)、d=v5(3^u−1)。故 L3×L5 rectangle 的 ordered collision count <3M。Diagonal weighted contribution O(log X/M)=o(1)。
+~~~~
+
+[原文 PDF 第 10 页 L31–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=10) 与 [原文 PDF 第 17 页 L43–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。包括所有数值相等而指数不相等的平移。用 3、5 处的赋值重建低指数，在原矩形的三个像上计数，得 ≤3M，亦适用于空矩形。乘以均方界后按 M² 归一，≤3D/L₅。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 10 页 L31–52 原文摘录</summary>
+
+~~~~text
+31 | 2.4   Numerical collisions：无需完整分类
+32 |
+33 | 令
+34 |                    B = {0, . . . , L3 − 1} × {0, . . . , L5 − 1},   M = L3 L5 ,
+35 |                        ′     ′
+36 | 并令 E(B) 为 3c + 5d = 3c + 5d 的 ordered‑pair count。
+37 |
+38 | D3：elementary collision‑energy bound. [PROVED]
+39 |
+40 |
+41 |                            E(B) ≤ M + 2(L3 − 1)(L5 − 1) < 3M.                                   (D7)
+42 |
+43 | Proof. c = c′ 强制 d = d′ ，共有 M 个 literal diagonals。 非平凡 equality 经交换两边可设
+44 | c > c′ ，这时 d′ > d。 令 u = c − c′ > 0、v = d′ − d > 0。则
+45 |                                         ′
+46 |                                    3c (3u − 1) = 5d (5v − 1),
+47 |
+48 | 取 valuations 得
+49 |                              c′ = v3 (5v − 1),       d = v5 (3u − 1).                           (D8)
+50 |
+51 | 所以每个 positive difference pair (u, v) 至多产生一个 equality。 可选 pairs 至多 (L3 −1)(L5 −
+52 | 1) 个；恢复两种 orderings 即得结果。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L43–48 原文摘录</summary>
+
+~~~~text
+43 | 展开其 second moment。第2节的 collision‑energy bound 及 diagonal estimate 给出所有
+44 | equal numerical shifts 的 contribution 为
+45 |                                    \x12       \x13
+46 |                                      log X
+47 |                                  O           = o(1).
+48 |                                       NX
+~~~~
+
+</details>
+
+实例见 `AC.Small.tie28`、`AC.Small.twins5`。
+
+## F8 · `AC.Corr.tie_count`
+
+[`A303656lean/ShiftTies.lean` L61](A303656lean/ShiftTies.lean#L61)
+
+```lean
+theorem tie_count (X : ℕ) : (ties X).card ≤ 3*(box X).card
+```
+
+```text
+AC.Corr.tie_count : ∀ (X : ℕ), (AC.Corr.ties X).card ≤ 3 * (AC.Window.box X).card
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L24–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L24-L24)
+
+~~~~text
+2. Numerical collisions：3^c(3^u−1)=5^d(5^v−1) 决定 c=v3(5^v−1)、d=v5(3^u−1)。故 L3×L5 rectangle 的 ordered collision count <3M。Diagonal weighted contribution O(log X/M)=o(1)。
+~~~~
+
+[原文 PDF 第 10 页 L31–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=10) 与 [原文 PDF 第 17 页 L43–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。包括所有数值相等而指数不相等的平移。用 3、5 处的赋值重建低指数，在原矩形的三个像上计数，得 ≤3M，亦适用于空矩形。乘以均方界后按 M² 归一，≤3D/L₅。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 10 页 L31–52 原文摘录</summary>
+
+~~~~text
+31 | 2.4   Numerical collisions：无需完整分类
+32 |
+33 | 令
+34 |                    B = {0, . . . , L3 − 1} × {0, . . . , L5 − 1},   M = L3 L5 ,
+35 |                        ′     ′
+36 | 并令 E(B) 为 3c + 5d = 3c + 5d 的 ordered‑pair count。
+37 |
+38 | D3：elementary collision‑energy bound. [PROVED]
+39 |
+40 |
+41 |                            E(B) ≤ M + 2(L3 − 1)(L5 − 1) < 3M.                                   (D7)
+42 |
+43 | Proof. c = c′ 强制 d = d′ ，共有 M 个 literal diagonals。 非平凡 equality 经交换两边可设
+44 | c > c′ ，这时 d′ > d。 令 u = c − c′ > 0、v = d′ − d > 0。则
+45 |                                         ′
+46 |                                    3c (3u − 1) = 5d (5v − 1),
+47 |
+48 | 取 valuations 得
+49 |                              c′ = v3 (5v − 1),       d = v5 (3u − 1).                           (D8)
+50 |
+51 | 所以每个 positive difference pair (u, v) 至多产生一个 equality。 可选 pairs 至多 (L3 −1)(L5 −
+52 | 1) 个；恢复两种 orderings 即得结果。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L43–48 原文摘录</summary>
+
+~~~~text
+43 | 展开其 second moment。第2节的 collision‑energy bound 及 diagonal estimate 给出所有
+44 | equal numerical shifts 的 contribution 为
+45 |                                    \x12       \x13
+46 |                                      log X
+47 |                                  O           = o(1).
+48 |                                       NX
+~~~~
+
+</details>
+
+实例见 `AC.Small.tie28`、`AC.Small.twins5`。
+
+## F8 · `AC.Corr.tieMass_limit`
+
+[`A303656lean/ShiftTies.lean` L104](A303656lean/ShiftTies.lean#L104)
+
+```lean
+theorem tieMass_limit : Tendsto tieMass atTop (𝓝 0)
+```
+
+```text
+AC.Corr.tieMass_limit : Filter.Tendsto AC.Corr.tieMass Filter.atTop (nhds 0)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L24–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L24-L24)
+
+~~~~text
+2. Numerical collisions：3^c(3^u−1)=5^d(5^v−1) 决定 c=v3(5^v−1)、d=v5(3^u−1)。故 L3×L5 rectangle 的 ordered collision count <3M。Diagonal weighted contribution O(log X/M)=o(1)。
+~~~~
+
+[原文 PDF 第 10 页 L31–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=10) 与 [原文 PDF 第 17 页 L43–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。包括所有数值相等而指数不相等的平移。用 3、5 处的赋值重建低指数，在原矩形的三个像上计数，得 ≤3M，亦适用于空矩形。乘以均方界后按 M² 归一，≤3D/L₅。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 10 页 L31–52 原文摘录</summary>
+
+~~~~text
+31 | 2.4   Numerical collisions：无需完整分类
+32 |
+33 | 令
+34 |                    B = {0, . . . , L3 − 1} × {0, . . . , L5 − 1},   M = L3 L5 ,
+35 |                        ′     ′
+36 | 并令 E(B) 为 3c + 5d = 3c + 5d 的 ordered‑pair count。
+37 |
+38 | D3：elementary collision‑energy bound. [PROVED]
+39 |
+40 |
+41 |                            E(B) ≤ M + 2(L3 − 1)(L5 − 1) < 3M.                                   (D7)
+42 |
+43 | Proof. c = c′ 强制 d = d′ ，共有 M 个 literal diagonals。 非平凡 equality 经交换两边可设
+44 | c > c′ ，这时 d′ > d。 令 u = c − c′ > 0、v = d′ − d > 0。则
+45 |                                         ′
+46 |                                    3c (3u − 1) = 5d (5v − 1),
+47 |
+48 | 取 valuations 得
+49 |                              c′ = v3 (5v − 1),       d = v5 (3u − 1).                           (D8)
+50 |
+51 | 所以每个 positive difference pair (u, v) 至多产生一个 equality。 可选 pairs 至多 (L3 −1)(L5 −
+52 | 1) 个；恢复两种 orderings 即得结果。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L43–48 原文摘录</summary>
+
+~~~~text
+43 | 展开其 second moment。第2节的 collision‑energy bound 及 diagonal estimate 给出所有
+44 | equal numerical shifts 的 contribution 为
+45 |                                    \x12       \x13
+46 |                                      log X
+47 |                                  O           = o(1).
+48 |                                       NX
+~~~~
+
+</details>
+
+实例见 `AC.Small.tie28`、`AC.Small.twins5`。
+
 ### G1 · 一致常数的构造
 
 见 (PS) 修正稿第 78–163 行及上面逐项摘录。令 L=log y。在 L≥exp(10)、y≥x₀ 时，合法范围给出 768A，远端分别给出 3 和 3648 exp(28)。对任何其余 y=n+5，先支付截止到 anchor x₀+5 的全整数倒数和，再把光滑条件放宽到 max n (anchor x₀)+5。由此见 B 不依赖 n 或所选有限素数集。B 的表达式依赖 PS02 的未知常数，不给出其数值证书。
@@ -22352,4 +22794,56 @@ def corr (X s t : ℕ) := empirical (fun n => move s n * move t n) X
 def scale (X : ℕ) : ℝ := ((X:ℝ)+1)/X
 
 def rem (A : ℝ) (X : ℕ) := 2*A*(2*(X:ℝ))^(3/4:ℝ) / X
+```
+
+### G3 · 等平移的计数和外层均方
+
+V 的 (D1) 与 (D6) 只用上界。等范数方程用整数计数证明，不需要 Borwein–Choi。V 的 (D7)、(D8) 用正差决定两个低指数。D 是本实现的通用上界常数。没有假设非平凡碰撞仅有平移 28。
+
+`A303656lean/ProductPairs.lean` [L18](A303656lean/ProductPairs.lean#L18)、[L22](A303656lean/ProductPairs.lean#L22)、[L29](A303656lean/ProductPairs.lean#L29)
+
+```lean
+def chart (H u : ℕ) : Finset (Four ℕ) :=
+  ((range (u+1)) ×ˢ (range (H/u+1) ×ˢ range (H/u+1))).image
+    (fun z => ((z.2.1*u,z.2.1*z.1),(z.2.2*z.1,z.2.2*u)))
+
+def half (H : ℕ) := (Icc 1 H).biUnion (chart H)
+
+def cover (H : ℕ) := (half H ∪ (half H).image swap) ∪ trivialPairs H
+```
+
+`A303656lean/NormPairs.lean` [L22](A303656lean/NormPairs.lean#L22)、[L25](A303656lean/NormPairs.lean#L25)
+
+```lean
+def mat (z : Four ℤ) : Four ℤ :=
+  ((z.1.1-z.2.1,z.1.2-z.2.2),(z.1.1+z.2.1,z.1.2+z.2.2))
+
+def twins (Y : ℕ) := (range (Y+1)).biUnion (fun m => pairs m ×ˢ pairs m)
+```
+
+`A303656lean/CorrDiagonal.lean` [L16](A303656lean/CorrDiagonal.lean#L16)、[L70](A303656lean/CorrDiagonal.lean#L70)、[L72](A303656lean/CorrDiagonal.lean#L72)
+
+```lean
+def D := 2560 * (1 + log 2 + 4*log 5)
+
+def value (X : ℕ) (z : (ℕ × ℕ) × (ℕ × ℕ)) := corr X (shift z.1) (shift z.2)
+
+def moment (X : ℕ) (s : Finset (ℕ × ℕ)) := empirical (fun n => (block s X n)^2) X
+```
+
+`A303656lean/ShiftTies.lean` [L17](A303656lean/ShiftTies.lean#L17)、[L19](A303656lean/ShiftTies.lean#L19)、[L21](A303656lean/ShiftTies.lean#L21)、[L23](A303656lean/ShiftTies.lean#L23)、[L87](A303656lean/ShiftTies.lean#L87)
+
+```lean
+def pairBox (X : ℕ) := box X ×ˢ box X
+
+def ties (X : ℕ) := (pairBox X).filter fun z => shift z.1 = shift z.2
+
+def unequal (X : ℕ) := (pairBox X).filter fun z => shift z.1 ≠ shift z.2
+
+def reconstruct (z : Index) : Index × Index :=
+  let c := (5^z.2-1 : ℕ).factorization 3
+  let d := (3^z.1-1 : ℕ).factorization 5
+  ((c,d+z.2),(c+z.1,d))
+
+def tieMass (X : ℕ) := (∑ z ∈ ties X, value X z) / ((box X).card:ℝ)^2
 ```

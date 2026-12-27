@@ -520,3 +520,4 @@
 - 21:17　G2 提交 3773e721f。window_sample --check 通过。git push origin HEAD:persistent/lean2-20261227 成功。开始 G3，复查 V audit 第 7–8 页的 (E1)–(E4) 与第二份文献摘录。
 - 21:18–21:21　依 V audit (E1) 写 Chamizo2022，用 7/64 展开四个分支。证明主项改写、(E3)、ε=1/96 时的 uniform 和闭窗口 (E4)，保留 (X+1)/X。特殊点测试最后一次构建时执行服务断开，21:26 在原工作区恢复。
 - 21:26–21:28　重跑 CorrExample，样本与 --check 均通过。四区间核对 21504 组参数及 15851 个窗口差。lake --wfail build 18907 jobs，audit 456 条主陈述、590 项公理，check_sources --core 770 段文本、217 段 PDF、137 个实例和 323 个隔离声明通过。G3a 完成。
+- 21:28–21:35　G3b 证明 r₂ 平方和的初等上界、所有平移的相关上界、外层权重均方和内层全部等平移的贡献趋零。核对 28 的两种表示并实数 17 对。拆开实例的 simp 和 decide，消除空目标和 linter 警告。lake --wfail build 18917 jobs，audit 463 条主陈述、600 项公理，check_sources --core 777 段文本、229 段 PDF、140 个实例和 323 个隔离声明通过。

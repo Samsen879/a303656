@@ -208,3 +208,8 @@ public import A303656lean.FirstExample
 public import A303656lean.Chamizo
 public import A303656lean.CorrRange
 public import A303656lean.CorrExample
+public import A303656lean.ProductPairs
+public import A303656lean.NormPairs
+public import A303656lean.CorrDiagonal
+public import A303656lean.ShiftTies
+public import A303656lean.TieExample

@@ -6107,5 +6107,94 @@
       "Small.endpoints8"
     ],
     "test": "X=8，s=4，t=2。前缀为 S(3,2)=20、S(12,2)=52，两端误差为 8 和 4。两种次序的实际均值都是 4，减去含端点因子的主项为 −1/2。"
+  },
+  {
+    "goal": "F8",
+    "name": "EqualNorm.cover_bound",
+    "refs": [
+      "VR:24-24"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L50–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8) 与 [原文 PDF 第 10 页 L16–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=10)。只证需要的上界 1280Y(1+log(2Y))，含 m=0，未证主系数 4。两组等范数格点取差和与绝对值，得到 UA=VB、四个坐标 ≤2⌊√Y⌋。若 U≥V、U>0，写 U=du、V=dv 且 (u,v)=1，则 B=eu、A=ev。d,e≤H/u，求和得调和因子。单列 U=V=0，符号至多 16 种。",
+    "examples": [
+      "Small.twins5"
+    ],
+    "test": "Y=5 时等范数有序对恰 113 个，含 (0,0) 的自配对。另核验 X=2、平移 2 的闭窗口平方均值 33/2。"
+  },
+  {
+    "goal": "F8",
+    "name": "EqualNorm.diagonal",
+    "refs": [
+      "VR:24-24"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L50–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8) 与 [原文 PDF 第 10 页 L16–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=10)。只证需要的上界 1280Y(1+log(2Y))，含 m=0，未证主系数 4。两组等范数格点取差和与绝对值，得到 UA=VB、四个坐标 ≤2⌊√Y⌋。若 U≥V、U>0，写 U=du、V=dv 且 (u,v)=1，则 B=eu、A=ev。d,e≤H/u，求和得调和因子。单列 U=V=0，符号至多 16 种。",
+    "examples": [
+      "Small.twins5"
+    ],
+    "test": "Y=5 时等范数有序对恰 113 个，含 (0,0) 的自配对。另核验 X=2、平移 2 的闭窗口平方均值 33/2。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.corr_le",
+    "refs": [
+      "VR:29-29"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对任意两个非负平移用 2ab≤a²+b² 归约到上个估计。非正残差恰分开 0 和负值。将外层点对全部展开，上界为 1296D/L₅，已控制权重的均方。",
+    "examples": [
+      "Small.strip64",
+      "Small.twins5"
+    ],
+    "test": "X=64，(4,0) 在外层，n=82 恰好计入原点。外层的均方严格正，且服从本文估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.strip_limit",
+    "refs": [
+      "VR:29-29"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对任意两个非负平移用 2ab≤a²+b² 归约到上个估计。非正残差恰分开 0 和负值。将外层点对全部展开，上界为 1296D/L₅，已控制权重的均方。",
+    "examples": [
+      "Small.strip64",
+      "Small.twins5"
+    ],
+    "test": "X=64，(4,0) 在外层，n=82 恰好计入原点。外层的均方严格正，且服从本文估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.reconstruct_eq",
+    "refs": [
+      "VR:24-24"
+    ],
+    "comparison": "[原文 PDF 第 10 页 L31–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=10) 与 [原文 PDF 第 17 页 L43–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。包括所有数值相等而指数不相等的平移。用 3、5 处的赋值重建低指数，在原矩形的三个像上计数，得 ≤3M，亦适用于空矩形。乘以均方界后按 M² 归一，≤3D/L₅。",
+    "examples": [
+      "Small.tie28",
+      "Small.twins5"
+    ],
+    "test": "3¹+5²=3³+5⁰=28，两种次序均被计入。X=1563 的 5×3 矩形有 15 对相同指数，实际数值相等共 17 对。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.tie_count",
+    "refs": [
+      "VR:24-24"
+    ],
+    "comparison": "[原文 PDF 第 10 页 L31–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=10) 与 [原文 PDF 第 17 页 L43–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。包括所有数值相等而指数不相等的平移。用 3、5 处的赋值重建低指数，在原矩形的三个像上计数，得 ≤3M，亦适用于空矩形。乘以均方界后按 M² 归一，≤3D/L₅。",
+    "examples": [
+      "Small.tie28",
+      "Small.twins5"
+    ],
+    "test": "3¹+5²=3³+5⁰=28，两种次序均被计入。X=1563 的 5×3 矩形有 15 对相同指数，实际数值相等共 17 对。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.tieMass_limit",
+    "refs": [
+      "VR:24-24"
+    ],
+    "comparison": "[原文 PDF 第 10 页 L31–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=10) 与 [原文 PDF 第 17 页 L43–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。包括所有数值相等而指数不相等的平移。用 3、5 处的赋值重建低指数，在原矩形的三个像上计数，得 ≤3M，亦适用于空矩形。乘以均方界后按 M² 归一，≤3D/L₅。",
+    "examples": [
+      "Small.tie28",
+      "Small.twins5"
+    ],
+    "test": "3¹+5²=3³+5⁰=28，两种次序均被计入。X=1563 的 5×3 矩形有 15 对相同指数，实际数值相等共 17 对。"
   }
 ]

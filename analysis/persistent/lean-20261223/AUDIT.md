@@ -2,7 +2,7 @@
 
 在项目目录执行 `lake build && python3 -B code/audit.py --check`。下列文本直接来自 Lean 的 `#print axioms`，含传递依赖。脚本只接受 `propext`、`Classical.choice`、`Quot.sound` 或空集，并扫描项目 Lean 源文件。
 
-共 456 个主定理条目，连同实例共检查 590 个不同声明。
+共 463 个主定理条目，连同实例共检查 600 个不同声明。
 
 ## F1 · `AC.adapted_iff`
 
@@ -6853,6 +6853,121 @@ X=8，s=4，t=2。前缀为 S(3,2)=20、S(12,2)=52，两端误差为 8 和 4。�
 X=8，s=4，t=2。前缀为 S(3,2)=20、S(12,2)=52，两端误差为 8 和 4。两种次序的实际均值都是 4，减去含端点因子的主项为 −1/2。
 
 共用前文实例 `AC.Small.endpoints8`。
+
+## F8 · `AC.EqualNorm.cover_bound`
+
+```text
+#print axioms AC.EqualNorm.cover_bound
+'AC.EqualNorm.cover_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+Y=5 时等范数有序对恰 113 个，含 (0,0) 的自配对。另核验 X=2、平移 2 的闭窗口平方均值 33/2。
+
+[`AC.Small.twins5`](A303656lean/TieExample.lean#L15)
+
+```text
+AC.Small.twins5 : (AC.EqualNorm.twins 5).card = 113 ∧
+  ∑ m ∈ Finset.range 6, ↑(AC.Limit.r2 m) ^ 2 ≤ 1280 * 5 * (1 + Real.log (2 * 5)) ∧ AC.Corr.corr 2 2 2 = 33 / 2
+#print axioms AC.Small.twins5
+'AC.Small.twins5' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## F8 · `AC.EqualNorm.diagonal`
+
+```text
+#print axioms AC.EqualNorm.diagonal
+'AC.EqualNorm.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+Y=5 时等范数有序对恰 113 个，含 (0,0) 的自配对。另核验 X=2、平移 2 的闭窗口平方均值 33/2。
+
+共用前文实例 `AC.Small.twins5`。
+
+## F8 · `AC.Corr.corr_le`
+
+```text
+#print axioms AC.Corr.corr_le
+'AC.Corr.corr_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=64，(4,0) 在外层，n=82 恰好计入原点。外层的均方严格正，且服从本文估计。
+
+[`AC.Small.strip64`](A303656lean/TieExample.lean#L25)
+
+```text
+AC.Small.strip64 : (4, 0) ∈ AC.Window.strip 64 ∧
+  AC.Window.move (AC.Limit.shift (4, 0)) 82 = 1 ∧
+    0 < AC.Corr.moment 64 (AC.Window.strip 64) ∧
+      AC.Corr.moment 64 (AC.Window.strip 64) ≤ 1296 * AC.Corr.D / ↑(AC.Window.width 5 64)
+#print axioms AC.Small.strip64
+'AC.Small.strip64' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.twins5`。
+
+## F8 · `AC.Corr.strip_limit`
+
+```text
+#print axioms AC.Corr.strip_limit
+'AC.Corr.strip_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+X=64，(4,0) 在外层，n=82 恰好计入原点。外层的均方严格正，且服从本文估计。
+
+共用前文实例 `AC.Small.strip64`。
+
+共用前文实例 `AC.Small.twins5`。
+
+## F8 · `AC.Corr.reconstruct_eq`
+
+```text
+#print axioms AC.Corr.reconstruct_eq
+'AC.Corr.reconstruct_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+3¹+5²=3³+5⁰=28，两种次序均被计入。X=1563 的 5×3 矩形有 15 对相同指数，实际数值相等共 17 对。
+
+[`AC.Small.tie28`](A303656lean/TieExample.lean#L44)
+
+```text
+AC.Small.tie28 : AC.Limit.shift (1, 2) = 28 ∧
+  AC.Limit.shift (3, 0) = 28 ∧
+    AC.Corr.reconstruct (2, 2) = ((1, 2), 3, 0) ∧
+      ((1, 2), 3, 0) ∈ AC.Corr.ties 1563 ∧
+        ((3, 0), 1, 2) ∈ AC.Corr.ties 1563 ∧
+          (AC.Window.box 1563).card = 15 ∧
+            (AC.Corr.ties 1563).card = 17 ∧ (AC.Corr.ties 1563).card ≤ 3 * (AC.Window.box 1563).card
+#print axioms AC.Small.tie28
+'AC.Small.tie28' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+共用前文实例 `AC.Small.twins5`。
+
+## F8 · `AC.Corr.tie_count`
+
+```text
+#print axioms AC.Corr.tie_count
+'AC.Corr.tie_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+3¹+5²=3³+5⁰=28，两种次序均被计入。X=1563 的 5×3 矩形有 15 对相同指数，实际数值相等共 17 对。
+
+共用前文实例 `AC.Small.tie28`。
+
+共用前文实例 `AC.Small.twins5`。
+
+## F8 · `AC.Corr.tieMass_limit`
+
+```text
+#print axioms AC.Corr.tieMass_limit
+'AC.Corr.tieMass_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+3¹+5²=3³+5⁰=28，两种次序均被计入。X=1563 的 5×3 矩形有 15 对相同指数，实际数值相等共 17 对。
+
+共用前文实例 `AC.Small.tie28`。
+
+共用前文实例 `AC.Small.twins5`。
 
 ## F4 · fibrekit 逐项核对
 

@@ -61,6 +61,28 @@
           "uniform corr scale rem"
         ]
       ]
+    },
+    {
+      "title": "G3 · 等平移的计数和外层均方",
+      "source": "V 的 (D1) 与 (D6) 只用上界。等范数方程用整数计数证明，不需要 Borwein–Choi。V 的 (D7)、(D8) 用正差决定两个低指数。D 是本实现的通用上界常数。没有假设非平凡碰撞仅有平移 28。",
+      "definitions": [
+        [
+          "ProductPairs",
+          "chart half cover"
+        ],
+        [
+          "NormPairs",
+          "mat twins"
+        ],
+        [
+          "CorrDiagonal",
+          "D value moment"
+        ],
+        [
+          "ShiftTies",
+          "pairBox ties unequal reconstruct tieMass"
+        ]
+      ]
     }
   ],
   "samples": [
