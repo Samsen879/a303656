@@ -3,7 +3,13 @@
 #define BRIDGE_DIRECTION_ONLY
 #include "orient.cpp"
 int main(int argc,char** argv){
+#ifdef BRIDGE_SHARD
+    chk(argc==7);
+    const int part=stoi(argv[5]),parts=stoi(argv[6]);
+    chk(2<=parts&&parts<=256&&0<=part&&part<parts);
+#else
     chk(argc==5);
+#endif
     int lo=stoi(argv[1]),end=stoi(argv[2]),s0=stoi(argv[3]),s1=stoi(argv[4]);
 #ifdef BRIDGE_FUSED
     chk(lo==0&&end>=256&&end<=2048&&(end<=1024||s1<=2)&&0<=s0&&s0<s1&&s1<=BRIDGE_LOW);
@@ -21,7 +27,12 @@ int main(int argc,char** argv){
 #else
     cout<<"low,";
 #endif
-    cout<<lo<<','<<end<<','<<s0<<','<<s1<<endl;
+    cout<<lo<<','<<end<<','<<s0<<','<<s1;
+#ifdef BRIDGE_SHARD
+    chk(s1==s0+1);
+    cout<<','<<part<<','<<parts;
+#endif
+    cout<<endl;
     for(int s=s0;s<s1;s++){
         base.stat=Stats{};w.stat=orient::Totals{};
         auto finish=[&](){
@@ -30,13 +41,24 @@ int main(int argc,char** argv){
             if(s>=2)w.group(rows);
             rows.clear();
         };
+#ifdef BRIDGE_SHARD
+        U kept=0;
+#endif
         auto take=[&](int j,const Entry&e){
             chk(s==j&&e.a&&e.b&&e.p/2%e.a==0&&e.p/2%e.b==0);
+#ifdef BRIDGE_SHARD
+            if((e.q/2)%U(parts)!=U(part))return;
+            ++kept;
+#endif
             if(!rows.empty()&&rows.back().q!=e.q)finish();
             chk(rows.size()<4000000);
             rows.push_back(e);
         };
         U size=blocks.range(s,s+1,take);finish();
+#ifdef BRIDGE_SHARD
+        cout<<"full,"<<size<<endl;
+        size=kept;
+#endif
         const auto& a=base.stat;
         chk(a.fresh==size&&!a.old&&a.groups<=size);
         cout<<"gram,";base.stat.print(s);

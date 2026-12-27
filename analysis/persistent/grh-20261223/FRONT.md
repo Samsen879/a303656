@@ -209,3 +209,33 @@ python3 -I -B -S code/fold.py check .work/fused0_1025_0_2.csv
 ~~~
 
 两片共 64798 颗。增加的 13 颗全在第二片，与短流头部行数相符。
+
+### 4.1 按 top 拆分长计算
+
+[shard.sh](code/shard.sh) 与 [shard.py](code/shard.py) 用于单个 $s\ge2$ 的低片。若 $2\le d\le256$，按 $\lfloor q/2\rfloor\bmod d$ 拆成 $d$ 个部分，每次完整读流，只把属于本次的标签送给同一份逐轮内核。不要求 $q$ 分布均匀。因为每个 $q$ 的全部 $p$ 始终在同一部分，组内顺序也不变，既不拆同一轮，也不丢跨块对。合并时对两张表的 peak、Gram 的 unique 和方向表的 maxitems 取最大，其余计数和收费列直接相加。逐表核相同的未分拆人数、各自的所有非负性与内积检查，末尾再核所读总数等于入账各部分之和。原表的临时诊断信息不进入价格。
+
+~~~sh
+for v in 0 1
+do
+    bash code/shard.sh sign 0 256 2 2 "$v"
+done
+python3 -I -B -S code/shard.py .work sign 0 256 2 2 | cmp - code/receipts/sign0_256_2_3.csv
+~~~
+
+独立实测两部分为 641676、629957 颗，分别用 24.0583、27.4183 秒，峰值均低于 717000 KiB。合并后与未分拆的 [SIGNENERGY §6](SIGNENERGY.md) 整片收据逐字节相等。对其余分片给出 $(\mathrm{mode},i,j,s,d)$，用下列命令，所有部分单独运行。mode 为 low 时合并上限为 512 块，mode 为 sign 时从 0 合并至多 1024 块。
+
+~~~sh
+mode=low
+i=512
+j=1024
+s=10
+d=3
+file="$mode$i"_"$j"_"$s"_"$((s+1))"
+for ((v=0; v<d; v++))
+do
+    bash code/shard.sh "$mode" "$i" "$j" "$s" "$d" "$v"
+done
+python3 -I -B -S code/shard.py .work "$mode" "$i" "$j" "$s" "$d" >".work/$file.csv"
+cmp ".work/$file.csv" "code/receipts/$file.csv"
+python3 -I -B -S code/fold.py check ".work/$file.csv"
+~~~
