@@ -185,3 +185,17 @@ python3 -I -B -S code/front.py direct 1024 | cmp - code/receipts/selplus_1024.tx
 ~~~
 
 得到全前缀 64785 颗，其中 $p>2^{39}$ 的有 18755 颗，$p>2^{40}$ 的有 10058 颗。两次读取逐字节相同，按 fibrekit 重算全部阶、top 和惰性，抽样 100 行，606 个表项及 23515 个选型另行检验。这里的比较仍不依赖 GRH。首两片在 (550a) 走 SELECTOR；给 W5 的另一种计价在 BRIDGE 单列。
+
+第三至第六片均只算新窗的同片内积。按块 512 至 1023 运行
+
+~~~sh
+for s in 2 3 4 5
+do
+    bash code/low.sh 512 1024 "$s" "$((s+1))"
+    file="low512_1024_${s}_$((s+1)).csv"
+    cmp ".work/$file" "code/receipts/$file"
+    python3 -I -B -S code/fold.py check ".work/$file"
+done
+~~~
+
+4 片合计 37501815 颗。墙钟秒依次为 88.7915、1467.28、1507.67、2160.02，峰值分别为 665852、1426116、1688948、1807748 KiB。
