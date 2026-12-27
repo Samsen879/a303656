@@ -247,3 +247,9 @@ python3 -I -B -S code/fold.py check ".work/$file.csv"
 ~~~sh
 python3 -I -B -S code/shard.py code/receipts/shards low 512 1024 10 3 | cmp - code/receipts/low512_1024_10_11.csv
 ~~~
+
+第 11 片用 $(\mathrm{low},512,1024,11,8)$ 八部分。185010764 颗，收据的 special 列合计 10557；墙钟和 3485.854 秒，CPU 2206.300 秒，峰值 1335172 KiB。
+
+~~~sh
+python3 -I -B -S code/shard.py code/receipts/shards low 512 1024 11 8 | cmp - code/receipts/low512_1024_11_12.csv
+~~~
