@@ -5,7 +5,8 @@ from math import gcd,prod
 from fractions import Fraction as F
 from pathlib import Path
 from pairedsift import mask
-def check(tables,meta,yref,start,independent=False):
+def check(tables,meta,yref,start,independent=False,cap=1000):
+    assert not independent or cap==1000
     root=Path(__file__).resolve().parent/'receipts'
     small=(3,5,7,11,13);R=prod(small);S=2**48;Y=2**128;limit=2**52
     possible={}
@@ -19,7 +20,7 @@ def check(tables,meta,yref,start,independent=False):
             w*=F(4*(p-1),3*p) if g%p==0 else F(3*p-4,3*p)
         weights[g]=(w.numerator*Y,w.denominator)
         for c in range(1,4):
-            possible[c,g]=t[3*(c-1)] if any(mask(g*a,c,15) for a in range(15) if gcd(15,a)==1) else None
+            possible[c,g]=min(cap,t[3*(c-1)]) if any(mask(g*a,c,15) for a in range(15) if gcd(15,a)==1) else None
     assert len(weights)==32
     @lru_cache(300000)
     def price(m,a,b):
@@ -27,8 +28,8 @@ def check(tables,meta,yref,start,independent=False):
         def at(m):
             ix=m*625+i*25+j;jx=m*625+j*25+i
             A,B,C,D=tables[0][ix],tables[1][ix],tables[1][jx],tables[2][ix]
-            h=max(0,x+y-1000) if A+D>=B+C else min(x,y)
-            return A*1000+(B-A)*y+(C-A)*x+(A+D-B-C)*h
+            h=max(0,x+y-cap) if A+D>=B+C else min(x,y)
+            return A*cap+(B-A)*y+(C-A)*x+(A+D-B-C)*h
         return at(m),at(m+1)
     @lru_cache(maxsize=512)
     def leaves(n,k):
@@ -95,7 +96,7 @@ def check(tables,meta,yref,start,independent=False):
             for a,b in zip(choices,reversed(choices)):
                 l,h=price(m,a,b);lhs+=l;rhs+=h
             x=((1<<(m+1))-t)*lhs+2*(t-(1<<m))*rhs
-            totals[c]-=(-u*x)//(t*1000*S*v)
+            totals[c]-=(-u*x)//(t*cap*S*v)
     assert (cnt,peak,cover)==meta[1:4]
     assert all(totals[c]==yref[c][0] for c in (1,2,3))
     print('initial products visits maximum target prices',len(T),cnt,peak,3,'PASS')

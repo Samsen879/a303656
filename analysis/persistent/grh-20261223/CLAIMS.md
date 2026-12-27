@@ -2099,7 +2099,7 @@ Polarity: POSITIVE (toward (N))
 Exact statement(s): CURVE (441)–(443)，在原三类符号和 32 个 gcd 类上取同一组 61 段时间系数，(442) 对所有列表成立。
 Hypotheses / conditions (verbatim): 无 GRH。$Q=2^{24},R=15015,K=2^{-35}$，$101\le q\le Q$ 逐素数，$w_q=2$ 对 $q<401$，其余 $5/4$。列表每项为 $(z_i,d_i,Y_i,a_i)$，$z_i$ 整数，$d_i,Y_i>0,a_i\ge0$，可依先前历史选择，未跳转不变，条件跳转概率不超过 $r_q/q,\ 1\le r_q\le2$，每次跳转可任意改变列表。用 (417) 和 CREDIT §2.1 的 $X,X',B\ge0,A_i,\mathcal A$，一次固定 $c=01,10,11$。$b,\xi$ 按 CURVE §2。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 中 D-CRIT §3 和 fibrekit，P-GRH-112、113，P-GRH-114 的无条件递推。
-Proof location (section numbers of this report): CURVE.md §§1–3。
+Proof location (section numbers of this report): CURVE.md §§1–4。含缩短角点距离时的相同不等式。
 Most fragile step: 先把 $w_q/(5/4)$ 放进阻塞后缀，再对除掉这个因子的非降量分部求和。不能把 $\xi_q$ 当作非降函数。
 Numerical checks done (what, code location, result): code/curve.sh、curve.py、curveproof.py、twomarks.sh、markscheck.py。134208 个后缀约束、96 个限制位置、12276 个短树节点和 5616 个小动态表输出，均通过。
 What this does NOT show: 算术筛本身不给所有 $C$ 的剩余费用估计。

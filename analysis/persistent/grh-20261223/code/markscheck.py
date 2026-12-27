@@ -35,6 +35,9 @@ def parse(path):
     if rows[1][0]=='iid':
         assert 0<=int(rows[1][1])<=1000 and start==101
         rows.pop(1)
+    if rows[1][0]=='cap':
+        assert 1<=int(rows[1][1])<1000 and start==101
+        rows.pop(1)
     assert rows[1]==['gain','766374']
     groups=[];steps={};upper={}
     for tag,*x in rows[2:]:
@@ -92,6 +95,8 @@ def maximum(d,c,x):
 def test(path):
     (j,u,start,tiny),groups,steps,meta,yref=parse(path)
     assert (j,u,tiny)==(24,1,1) and start in (101,401)
+    tag=Path(path).read_text().splitlines()[1].split()
+    cap=int(tag[1]) if tag[0]=='cap' else 1000
     n=j*u;L=n+1;A=L*L;size=A*(M+1)
     ctr=Counter()
     @lru_cache(maxsize=None)
@@ -134,7 +139,7 @@ def test(path):
                 fee=scaled(x)
                 l=int(a>=1);r=int(d>=1)
                 if p>=start and (l+r):
-                    fee-=ratio(start,p)*F((r if color else 0)+(l if color==2 else 0),l+r)*scaled(F(l+r,2))
+                    fee-=ratio(start,p)*F(cap,1000)*F((r if color else 0)+(l if color==2 else 0),l+r)*scaled(F(l+r,2))
                 return c,ceil(4096*w*tau*x/p),ceil(S*fee)
             for m in range(M+1):
                 for a,d in product(y,y):
@@ -157,7 +162,7 @@ def test(path):
         tables.append(W)
     print('direct transfers',ctr['op'],'sampled outputs',ctr['check'],'PASS')
     import marksinitial
-    marksinitial.check(tables,meta,yref,start)
+    marksinitial.check(tables,meta,yref,start,cap=cap)
 if __name__=='__main__':
     mode,*paths=sys.argv[1:]
     assert mode in ('test','table')

@@ -23,6 +23,11 @@ using V=vector<U>;
 constexpr int M=23,Q=1<<24,R=15015,H=48,C=58;
 constexpr U S=U(1)<<H,T=U(1)<<C,LIM=S*2048;
 constexpr int seg=512,one=4096;
+#ifndef BETAMAX
+#define BETAMAX 1000
+#endif
+constexpr int cap=BETAMAX;
+static_assert(cap>=1&&cap<=1000);
 int J,u,start,N,L,A;
 bool tiny=false;
 array<array<int,4>,R+1> bet;
@@ -186,7 +191,7 @@ struct Charges{
                 F y=(a[i]+a[j])/2,paid=F0(y);
                 if(p>=start&&hue){
                     int cnt=(i==0)+(j==0),marked=(j==0)+(hue>1&&i==0);
-                    if(marked)paid-=F0(frac(cnt,2))*marked*rate(p)/(1000*cnt);
+                    if(marked)paid-=F0(frac(cnt,2))*marked*rate(p)*cap/(1000000*cnt);
                 }
                 U x=upper(w*y*tau/p,one);
                 table[(m*k+i)*k+j]={upper(paid,S),int(min(U(one/2),x))};
@@ -267,9 +272,9 @@ bool possible(int c,int g){
 B color(int m,int i,int j,int h,int k){
     int a=m*A+L*i+j,b=m*A+L*j+i;
     auto ev=[&](int r){
-        return B(1000-h-k+r)*answer[0][a]+B(h-r)*answer[1][b]+B(k-r)*answer[1][a]+B(r)*answer[2][a];
+        return B(cap-h-k+r)*answer[0][a]+B(h-r)*answer[1][b]+B(k-r)*answer[1][a]+B(r)*answer[2][a];
     };
-    return min(ev(max(0,h+k-1000)),ev(min(h,k)));
+    return min(ev(max(0,h+k-cap)),ev(min(h,k)));
 }
 void initial(int j,U n,U prod){
     if(j<5){
@@ -303,7 +308,7 @@ void initial(int j,U n,U prod){
         for(auto&d:D)if(possible(c,d.g)){
             int u=bet[d.g][c];
             check(u>=0&&u<=1000);
-            val.emplace_back(d.b,u);
+            val.emplace_back(d.b,min(u,cap));
         }
         int t=int(val.size());
         if(!t)continue;
@@ -319,7 +324,7 @@ void initial(int j,U n,U prod){
             auto [r,h]=val[i];auto [s,k]=val[t-1-i];
             sum+=a*color(m,r,s,h,k)+b*color(m+1,r,s,h,k);
         }
-        paid[c]+=ceilz(Y*wide(sum)*prod,den*t*1000*S);
+        paid[c]+=ceilz(Y*wide(sum)*prod,den*t*cap*S);
 #endif
     }
 }
@@ -362,6 +367,7 @@ void testgain(){
        }
     cout<<"gain "<<n<<"\n";
 }
+#ifndef MARK_TABLES
 int main(int argc,char**argv){
     check(argc==4||argc==5);
     J=stoi(argv[1]);u=stoi(argv[2]);start=stoi(argv[3]);
@@ -377,6 +383,7 @@ int main(int argc,char**argv){
 #ifdef IID
     cout<<"iid "<<policy<<endl;
 #endif
+    if(cap<1000)cout<<"cap "<<cap<<endl;
     testgain();
     W.resize(A*(M+1));H1=G=W;
     for(auto&g:ps)cout<<"group "<<g.lo<<" "<<g.hi<<" "<<g.b<<" "<<g.count<<" "<<g.sum<<"\n";
@@ -395,3 +402,4 @@ int main(int argc,char**argv){
 #endif
     cerr<<"cpu "<<double(clock())/CLOCKS_PER_SEC<<endl;
 }
+#endif
