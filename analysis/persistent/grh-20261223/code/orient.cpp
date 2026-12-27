@@ -30,7 +30,14 @@ I scramble(U a){
     a^=a>>27;a*=0x94d049bb133111ebULL;
     return I((a^(a>>31))&(MOD-1));
 }
-struct Node{U d,v,j,scale;I sig;};
+struct Node{U d,v,j,scale;I sig;
+#ifdef BRIDGE_SIGN
+    I density=FIX,omega=0;
+    B retain(B value)const{
+        return (value>>30)*density+(((value&(FIX-1))*density+FIX-1)>>30);
+    }
+#endif
+};
 struct Cell{U d,j,R,G;
 #ifdef BRIDGE_POLAR
     U single=0;
@@ -119,6 +126,13 @@ struct Worker{
             for(int i=0;i<last;i++){
                 auto &d=ds[i];U j=d.j/base;chk(j*base==d.j);
                 ds[size++]={d.d*w,d.v*v,j*jw,fit((B(d.scale)*ratio+FIX-1)>>30),d.sig^code};
+#ifdef BRIDGE_SIGN
+                // Exact frequency support; round the surviving fraction up.
+                U m=ell*(v==w?ell:1);
+                auto& item=ds[size-1];
+                item.density=d.density-d.density/m;
+                item.omega=d.omega+1;
+#endif
             }
             jw=(base-1)*(ell-1)*w;
         }
@@ -161,9 +175,22 @@ struct Worker{
             if(j==0) R=fit(min<B>(G,up(B(A)*E,n)));
             else{
                 B b=cap,z;
+#ifdef BRIDGE_SIGN
+                if(T0<G&&!__builtin_mul_overflow(T,B(d.v),&z)){
+                    if(D==M&&k==1)z=up(z,4);
+                    b=min(b,d.retain(z));
+                }
+                B full=mul(d.v,C);
+                b=min(b,sum(up(K,2*d.d),full));
+                chk(d.omega>=1&&d.omega<=20);
+                B excess;
+                if(!__builtin_mul_overflow(up(K,4*d.d),B(1)<<d.omega,&excess)
+                   &&!__builtin_add_overflow(full,excess,&z))b=min(b,d.retain(z));
+#else
                 if(!__builtin_mul_overflow(T,B(d.v),&z)&&z<b)b=z;
                 B r=sum(up(K,d.d),mul(d.v,C));
                 if(r<b)b=r;
+#endif
                 R=fit((B(root(b))*d.scale+FIX-1)>>30);
             }
             Cell& t=cells[pos];

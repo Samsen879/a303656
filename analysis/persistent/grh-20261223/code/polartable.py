@@ -28,17 +28,17 @@ def price(group):
         counts['single']+=y<w
     return totals,counts
 
-def check():
+def check(sign=False):
     samples=sample()
     print('groups, labels',len(samples),sum(map(len,samples.values())))
     for lim in (1,127,997):
         counts=Counter()
         for s,v in sorted(samples.items()):
             inp=''.join('%d,%d,%d,%d\n'%(p,q,*fk.periods(p)) for q,p in v)
-            result=subprocess.run(['.work/polardetail','256',str(s),str(s+1),str(lim),'detail'],
+            result=subprocess.run(['.work/signdetail' if sign else '.work/polardetail','256',str(s),str(s+1),str(lim),'detail'],
                 capture_output=True,text=True,check=True,input=inp)
             rows=list(csv.reader(result.stdout.splitlines()))
-            group={(q,p):list(label(p,lim)) for q,p in v}
+            group={(q,p):list(label(p,lim,sign=sign)) for q,p in v}
             assert sorted(tuple(map(int,r[1:])) for r in rows[:-1])==sorted(t for g in group.values() for t in g)
             expected=table(group)
             new,ct=price(group)
@@ -49,4 +49,4 @@ def check():
             counts+=ct
         print(lim,counts)
 
-if __name__=='__main__':check()
+if __name__=='__main__':check(sys.argv[1:]==['sign'])

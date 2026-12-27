@@ -338,12 +338,12 @@ Lane / sub-task / target: A / 原 (12) 的非零目标 / N-COND
 Headline (one sentence): 在共同低位的 Haar 积分中分离均值和协方差，可由三个逐共同阶的非负和控制整个非零目标价格。
 Claim type: PROVED
 Polarity: POSITIVE (toward (N))
-Exact statement(s): CENTER (104)–(106) 对所有有限非零目标子面板、原历史成立，包括自项、不等阶和任意窗口交叉。
+Exact statement(s): CENTER (104)–(106) 对所有有限非零目标子面板、原历史成立，包括自项、不等阶和任意窗口交叉。另有 SIGNENERGY (791)–(796)、(799)，全平方群得精确谱，(105) 的 T_D 通项可乘 2^(−1/4)。
 Hypotheses / conditions (verbatim): 惰性素数，固定 parity，每个目标固定且非零。集合外标签不作这项限制。原 schedule C，无 GRH 输入。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P140 (L3)、PINNED (R2)、D-CRIT (4)，P-GRH-13 §1.3，(104) 的可选整面值用 P-GRH-24 §1.1 的无条件部分。
-Proof location (section numbers of this report): CENTER.md §§1–1.2。
+Proof location (section numbers of this report): CENTER.md §§1–1.2、SIGNENERGY.md §§1、2、4–5，单字符估计另用 SELECTOR §1.1 的独立 Jacobi 计算。
 Most fragile step: 对非负的乘积先付 inflation，方可在 Haar 下中心化，单独的协方差可以为负。
-Numerical checks done (what, code location, result): code/center.py 核 4733 个投影和 339 个同轮有序对，全部通过。
+Numerical checks done (what, code location, result): code/center.py 核 4733 个投影和 339 个同轮有序对，全部通过。signenergy.py 核 46072 个 fibre、62688 个等式层；signstrata.py 核 2628 个符号相关式。
 What this does NOT show: 没有给零目标同样的方差衰减，不界定所有共同阶的三列总量。
 Inputs still missing for the target: 三列的总费用、零目标及早期交叉。
 Suggested target status: PARTIAL
@@ -1328,12 +1328,12 @@ Lane / sub-task / target: A / 约数和零线方向共用的上界 / N-COND
 Headline (one sentence): 三个非零 Fourier 上界可以与部分辨认的零线方向一起用于原 (12)。
 Claim type: PROVED
 Polarity: POSITIVE (toward (N))
-Exact statement(s): 按 (316) 赋价且同一方向必同号，(317) 给所选子面板的平方费用上界。可独立给零、非零类型非负份额。可换用 (783)–(788)。在已分配实际见证的 (12) 并集上，(789)、(790) 可逐分母取小。
-Hypotheses / conditions (verbatim): 原 schedule C 和 D-CRIT (12)，任意有限惰性素数面板、任何共同 parity，每颗的目标固定于全部低位与行，历史包括新旧两集。只对所需的一个子面板 $P$ 计费。取 $A_p\ge I(r_p)/D_p$ 和满足 (316) 的非负 $R_{pe}$。使用份额时再对两型分别缩放。(789)、(790) 的折扣组限定 $Q_p=q$ 及相等的零型份额。不使用 GRH。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4)、P19 (R2)、P26，P-GRH-38、42、47、93。
-Proof location (section numbers of this report): ORIENT.md §§1–2，POLAR.md §§1–6。
+Exact statement(s): 按 (316) 赋价且同一方向必同号，(317) 给所选子面板的平方费用上界。可独立给零、非零类型非负份额。可换用 (783)–(788)。在已分配实际见证的 (12) 并集上，(789)、(790) 可逐分母取小。e>1 可按 (797)、(798) 替换 (316) 右端。
+Hypotheses / conditions (verbatim): 原 schedule C 和 D-CRIT (12)，任意有限惰性素数面板、任何共同 parity，每颗的目标固定于全部低位与行，历史包括新旧两集。只对所需的一个子面板 $P$ 计费。取 $A_p\ge I(r_p)/D_p$ 和满足 (316) 或 SIGNENERGY §3 替代式的非负 $R_{pe}$。使用份额时再对两型分别缩放。(789)、(790) 的折扣组限定 $Q_p=q$ 及相等的零型份额。不使用 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4)、P19 (R2)、P26，P-GRH-25、38、42、47、93。
+Proof location (section numbers of this report): ORIENT.md §§1–2，POLAR.md §§1–6，SIGNENERGY.md §§1–5。
 Most fragile step: (164) 在跨分母后成立。合并只容许把不同方向放在一起，不能把同一方向的贡献拆散。
-Numerical checks done (what, code location, result): code/orient.py test，三种截断下逐一核对 710 颗、18217 个约数格，13 段 11 个累积整数分别相等，parity 位至 50000 通过。polarprobe.py 比较 2318 组 154821 项，polartable.py 在同 710 颗逐格核算，三组各 21636 格，均通过。
+Numerical checks done (what, code location, result): signenergy.py 核 150248 个非常数层，signstrata.py 核 2188 个正权，polartable.py sign 每种 cutoff 核 21636 格。code/orient.py test，三种截断下逐一核对 710 颗、18217 个约数格，13 段 11 个累积整数分别相等，parity 位至 50000 通过。polarprobe.py 比较 2318 组 154821 项，polartable.py 在同 710 颗逐格核算，三组各 21636 格，均通过。
 What this does NOT show: 没有证明足量的真方向在任意远的截断上分散。
 Inputs still missing for the target: 未付部分在同一历史中的统一上界。
 Suggested target status: PARTIAL
@@ -1886,10 +1886,10 @@ Lane / sub-task / target: A / 真实前缀与 (12) 六组交叉 / N-COND
 Headline (one sentence): (12) 的完整前缀至 2^40 共 20601232713 颗，四种 parity 的平方费用均不超过 .001489597461886。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): 前缀上界本身不使用 GRH。在下列假设和 FRONT (550a) 下得原 (12) 及 (N)。若用 TOPPAIR §5.2，2^39 后可取 .18294743、.17002405、.16081616、.16474871。至 2^40 的上界可降到 .001489562392986，四种余项阈值可改取 .18225432、.16881016、.15945733、.16350474。POLAR §6.3 另得 2^39 后 .18294743、.17007133、.16098999、.16489128。§6.4 在 2^40 后可取 .18225432、.16891195、.15979541、.16377369。仅在 2^39 之后取余项时，也可按该式使用 .18294743、.17002402、.16081570、.16474833。
+Exact statement(s): 前缀上界本身不使用 GRH。在下列假设和 FRONT (550a) 下得原 (12) 及 (N)。若用 TOPPAIR §5.2，2^39 后可取 .18294743、.17002405、.16081616、.16474871。至 2^40 的上界可降到 .001489562392986，四种余项阈值可改取 .18225432、.16881016、.15945733、.16350474。POLAR §6.3 另得 2^39 后 .18294743、.17007133、.16098999、.16489128。§6.4 在 2^40 后可取 .18225432、.16891195、.15979541、.16377369。用 SIGNENERGY §6，在 2^39、2^40 后分别可取 (.18335058,.17032904,.16121952,.16514245)、(.18264101,.16910059,.15984003,.16388033)。仅在 2^39 之后取余项时，也可按该式使用 .18294743、.17002402、.16081570、.16474833。
 Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 对每个 $c=00,01,10,11$、每个整数 $n\ge40$，考虑 $2^{40}<p\le2^n$ 的全部惰性素数，按 REPORT §3.2 的同时删除及 BLEND (334)–(335) 取有理数 $0\le u_{ip}\le\chi_{ip}$，要求存在选择使 $5L+\sqrt{\sum_q\min\{G_q,M_{0q}+Z'_q+2\sqrt{Z_qB_{0q}}+B_{0q}\}}\le t_c$，顺序为 $(.18225432,.16881013,.15945688,.16350438)$。较小前缀的版本改为 $n\ge39,\ 2^{39}<p\le2^n$ 及上列相应数字。所有定价用原 (12) 共同新旧历史及每颗一次指定的目标。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 中 fibrekit 和 D-CRIT §§2–6、10，P-GRH-91、93–95、97、100、109、120、122、124、126。FOLD 和 FRONT 的前 8 片至 d88e80975。
-Proof location (section numbers of this report): FOLD.md §§1–2 及 FRONT.md §§1–4、TOPPAIR.md §5、POLAR.md §6。
+Proof location (section numbers of this report): FOLD.md §§1–2 及 FRONT.md §§1–4、TOPPAIR.md §5、POLAR.md §6、SIGNENERGY.md §§5–6。
 Most fragile step: 在同一历史中按 top 分配实际平方价。片 22、27、31、32 可跨界，(550a) 用支持上的最大系数，每片在每个线性上界内只收一次。
 Numerical checks done (what, code location, result): code/fold.py、front.py、frontbands.py。旧前缀和增段 10025598557 颗的计数独立复核，54727 个 q≤31 标签用 fibrekit 复算。两前缀 8 行的两项交叉和均与可行分配相差 ≤10^−20。
 What this does NOT show: 前缀价格没有用于 P211 的原价。(336) 还没有对无界截断证明。

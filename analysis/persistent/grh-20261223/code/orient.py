@@ -34,7 +34,7 @@ def slope(p,l,m):
         if pow(9,x*(D//m),p)==pow(25,D//m,p):return m+x
     raise ValueError((p,l,m))
 
-def label(p,lim):
+def label(p,lim,sign=False):
     _,q,h,g,n,D,m,l,r=params(p)
     k=D//n;f=int(active(p,1))+2*int(active(p,2))
     assert active(p,3)==(f in (1,2)) and not active(p,0)
@@ -45,9 +45,11 @@ def label(p,lim):
     C=ceil(F(A*A*E,n*n))
     T=ceil(rt*A/n)
     for d in divisors(r):
-        j=F(1);phi=1;sig=0;z=FIX
+        j=F(1);phi=1;sig=0;z=FIX;density=FIX;omega=0
         for ell,e in sorted(fac(d).items()):
             phi*=(ell-1)*ell**(e-1)
+            density-=density//(ell**(1+int(n%ell**e==0)))
+            omega+=1
             adjust=inflate(ell)
             j*=((ell-adjust) if e==1 else (ell-1)*ell**(e-1))/adjust
             ratio=(ell-F(1,2))/(ell-(adjust if e==1 else 1))
@@ -60,9 +62,25 @@ def label(p,lim):
         assert (z*inflate(d)*j)**2>=phi*d*FIX**2
         if d==1:R=min(G,ceil(F(A*E,n)))
         else:
-            V=min(G*G,T*T*v,ceil(F(A*A*k,d))+v*C)
+            if sign:
+                K=A*A*k
+                V=min(G*G,ceil(F(K,2*d))+v*C)
+                if T<G and (T*T*v).bit_length()<=128:
+                    value=T*T*v
+                    if D==n==p//2:value=ceil(F(value,4))
+                    V=min(V,ceil(F(value*density,FIX)))
+                alt=(ceil(F(K,4*d))<<omega)+v*C
+                if alt.bit_length()<=128:V=min(V,ceil(F(alt*density,FIX)))
+                cnt=sum((-1)**len(fac(d//e))*gcd(h,e)*gcd(g,e) for e in divisors(d)
+                        if all(z0==1 for z0 in fac(d//e).values()))
+                w=F(cnt,d*v)
+                assert w<=F(density,FIX)<=1
+                check=min(F(G*G),A*A*w*F(p*v,n*n*(4 if D==n==p//2 else 1)),
+                       A*A*(F(k,2*d)+F(v*E,n*n)),A*A*w*(F((1<<omega)*k,4*d)+F(v*E,n*n)))
+            else:
+                V=min(G*G,T*T*v,ceil(F(A*A*k,d))+v*C)
+                check=min(F(G*G),F(A*A*p*v,n*n),A*A*(F(k,d)+F(v*E,n*n)))
             R=ceil(F(z,FIX)*sq(V))
-            check=min(F(G*G),F(A*A*p*v,n*n),A*A*(F(k,d)+F(v*E,n*n)))
             assert R**2*(inflate(d)*j)**2>=phi*d*check
         assert (J*j).denominator==1
         yield (p,d,v,int(J*j),z,sig,f,A,R,G)
