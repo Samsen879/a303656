@@ -105,6 +105,8 @@ python3 -I -B -S code/packet.py
 python3 -I -B -S code/smallpacket.py
 python3 -I -B -S code/layers.py
 python3 -I -B -S code/tracefit.py
+python3 -I -B -S code/pairedsift.py report code/receipts/pairedsift_15015_251_8_*.csv
+python3 -I -B -S code/siftsum.py
 python3 -I -B -S code/gram.py 256 35 8
 python3 -I -B -S code/orient.py report 256 14
 python3 -I -B -S code/blend.py 14
@@ -120,6 +122,7 @@ python3 -I -B -S code/polar.py report code/receipts/polar_334860_60000_16_*_3_40
 |$p>2^{38}$ 以后的两个小 top 范围|六段含复用共 61766 颗，$q\le7$ 接到 $2^{52}$，$q=11,13$ 接到 $2^{48}$|[P-GRH-89](CORRIDOR.md) · FINITE COMPUTATION|
 |全部 $10^7<p\le2^{39}$ 的投影|10575634156 颗，新窗 5142817901 颗，新增投影平方价中的双向交叉占比超过 95.62%|[P-GRH-97](GRAM.md) · FINITE COMPUTATION|
 |同一前缀的 (12) 费用|方向分组到 $q\le9973$，四组最大平方价 $\le.001512139888356921$|[P-GRH-100 §3](BLEND.md) 的前缀实算|
+|$C=1$ 零型的两个续接点|取 $D\ge2^{68}$ 或 $D\ge2^{80}$，按 (372) 同付其余三条后，余项可用 $.0047$ 或 $.0524$|[P-GRH-106 §4](PAIREDSIFT.md) · CONDITIONAL|
 |当前命中与转移的共同排序|1392 个固定数量组合，144 个面板与停止轮组合，均通过|[P-GRH-88](HITFLOW.md) 的局部核验|
 
 **HEURISTIC。** Phase 0.5 的 W5 估计 .01279062，交叉约 .00566。更新后的 429600000 次抽取给 $2^{38}$ 以后原价含交叉约 .00866–.00874（$q\le10^8$）。三列对新算增量的相对差约 $-.2271\%,-.2126\%,+1.5740\%$。按最大实际端点落窗，第 31–37 窗总增量下降，但 $q\ge1009$ 的两个大组均上升。另 82560000 次抽取在 $D<2^{300},C\le4095,q\le10^8$ 用真阶给出投影范数约 .0698；$\|A-.996B\|$ 约 .00868。在 $C>511$ 只命中 43 次。[GRH §11](GRH.md) 另用 123840000 次抽取直接测 $p>2^{39}$、同样截断的 (326)。投影范数约 .06655，保留方向后最坏 parity 10 在两种提升处理下约 .01172 和 .01251，此次 $C>511$ 只命中 30 次。不同核、正部和参考的数值不能相互代替。未见足以转 D 档的外推证据，也没有对稀有大 $C$ 集中的可靠排除。
