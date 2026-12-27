@@ -282,3 +282,24 @@ do
     python3 -I -B -S code/kernelprice3.py "$R" 1 38 filter3_38_6_44 manyline_38_6_44 | cmp - "code/receipts/kernelprice3_${R}_1_38.txt"
 done
 ~~~
+
+### 8.4 改细整表（P-GRH-116 续 · FINITE COMPUTATION）
+
+仍用 (735) 的子表，整表改用 $u=15,B=50$。这两个上界可以来自不同精度，因为 (734) 的两系数非负，先把两个独立的真实价格作凸组合，再对每个作向上估算；绝不把两个向上舍入的值相减作增量上界。整表 586302 个初值，检验 455008137 个候选，01 保留 182901739 个，$W_*\le .032839819546247$。同一五支得到
+
+|余表|$T$|不用 (734)，$T=0$|用 (734)，含 $.4T$|
+|---|---:|---:|---:|
+|$R'$|.0041|.040529020375577|.039994844566846|
+|$R_M$|.0032|.040898517763778|.039978690648802|
+
+两行都通过。第一行没有使用 $P^+(M)=q$，支付的零型仍限于 §8.3 的范围。第二行与 §8.3 的 $R_M$ 用同一组参数。下述重放先备好 §8.3 和 PAIREDSIFT 对应的收据。细表的 11 行给 $W_*\le.067672576980536$，不能用这里的 01 分支。
+
+~~~sh
+bash code/manyline.sh 38 15 50
+cmp .work/manyline_38_15_50.txt code/receipts/manyline_38_15_50.txt
+python3 -I -B -S code/firsteight.py .work/manyline_38_15_50.txt | cmp - code/receipts/pricemanyline_38_15_50.txt
+for R in 0 15015
+do
+    python3 -I -B -S code/kernelprice3.py "$R" 1 38 filter3_38_6_44 manyline_38_6_44 manyline_38_15_50 | cmp - "code/receipts/kernelprice3_${R}_1_38_wide.txt"
+done
+~~~
