@@ -1,0 +1,5460 @@
+[
+  {
+    "goal": "F1",
+    "name": "adapted_iff",
+    "refs": [
+      "D:50-53"
+    ],
+    "comparison": "等价。左侧是完整乘积上前缀依赖的谓词，右侧给出原文的前缀集合。坐标用线性序索引，前缀为所有不大于 k 的指标。此处还无需有限性。",
+    "examples": [
+      "Coin.coinPrefix"
+    ],
+    "test": "两个二元坐标。第一轮看第一位，第二轮判断两位是否相等。实例还给出第二轮命中与未命中的两个点。"
+  },
+  {
+    "goal": "F1",
+    "name": "adapted_slice",
+    "refs": [
+      "D:50-53"
+    ],
+    "comparison": "对该步骤的加强。这是定义中的依赖性引理。固定新坐标 y 后，切片只读严格小于 k 的坐标。对任意线性序均成立。",
+    "examples": [
+      "Coin.coinPrefix"
+    ],
+    "test": "最后一位固定为 false 后，事件由第一位确定。"
+  },
+  {
+    "goal": "F1",
+    "name": "normalize",
+    "refs": [
+      "D:54-61"
+    ],
+    "comparison": "等价于核表的标量归一化计算。Lean 允许任意实数 a，除去了 0 ≤ a ≤ 1 的限制。实际代入的 a 是坏比例。",
+    "examples": [
+      "kernelEdges"
+    ],
+    "test": "取 δ = 1/2，在 α = 0、1/2、1 三处检验实际会用到的权数。"
+  },
+  {
+    "goal": "F1",
+    "name": "badFactor_mass",
+    "refs": [
+      "D:56-65"
+    ],
+    "comparison": "对该步骤的加强。给出 (2) 条件质量的标量部分。该恒等式只需 d > 0。在 d = 1 的总化除法上也成立，但概率使用时始终有 d ≤ 1/2。",
+    "examples": [
+      "kernelEdges"
+    ],
+    "test": "α = 1 时费用为 1，α = δ 时费用为 0。"
+  },
+  {
+    "goal": "F1",
+    "name": "charge_le",
+    "refs": [
+      "D:63-68"
+    ],
+    "comparison": "对该步骤的加强。(2) 取期望前的逐点不等式。结论对任意实数 a 成立，用 4d(a−d) ≤ (d+(a−d))² 证明。",
+    "examples": [
+      "kernelEdges"
+    ],
+    "test": "α = 1、δ = 1/2 时正部费用为 1，并用该引理检验上界。"
+  },
+  {
+    "goal": "F1",
+    "name": "r_le",
+    "refs": [
+      "D:56-61",
+      "D:90"
+    ],
+    "comparison": "对该步骤的加强。表中每个乘数均不超过 1/(1−δ)。证明包括事件为空的一侧，对任意实数 a 成立。",
+    "examples": [
+      "kernelEdges"
+    ],
+    "test": "核表首行、分界点和末行各有计算。"
+  },
+  {
+    "goal": "F1",
+    "name": "P_step",
+    "refs": [
+      "D:50-61"
+    ],
+    "comparison": "等价。参数 x 是完整样本，update x k y 覆盖第 k 个坐标。P 由核表乘数的积除以已揭示坐标基数的积给出，空积为 1。AC.prefix_atom 将这个点质量与期望定义相连。递推本身不依赖 δ 的界。",
+    "examples": [
+      "Coin.coinAtom"
+    ],
+    "test": "两轮都代入 x = (false, true)，该路径的点质量依次为 2/3 和 2/3。"
+  },
+  {
+    "goal": "F1",
+    "name": "P_marginal",
+    "refs": [
+      "D:54-61"
+    ],
+    "comparison": "等价。精确求和遍历当前块 G k。AC.preserve 还证明对所有不读这块的函数都保持期望。",
+    "examples": [
+      "Coin.coinAtom"
+    ],
+    "test": "第二轮两个子点求和，得到第一轮未命中状态的质量 2/3。"
+  },
+  {
+    "goal": "F1",
+    "name": "prefix_atom",
+    "refs": [
+      "D:50-61"
+    ],
+    "comparison": "表示等价的核验。E 在完整有限乘积上按乘数之积加权，未揭示部分为均匀分布。这里证明单个前缀事件的质量就是原文 P_k 的点质量。该恒等式不需要 δ 的范围。",
+    "examples": [
+      "Coin.coinAtom"
+    ],
+    "test": "同一个点分别用前缀点质量和全空间事件两种方法计算。"
+  },
+  {
+    "goal": "F1",
+    "name": "final_mass",
+    "refs": [
+      "D:61"
+    ],
+    "comparison": "等价。完整有限有序指标集 univ 对应 n，through k 为前 k 个坐标。AC.E_restrict 给出对任意前缀函数的保存性。",
+    "examples": [
+      "Coin.twoCoins"
+    ],
+    "test": "第二个事件读取第一个坐标，真实坏质量分别为 1/3 和 0。"
+  },
+  {
+    "goal": "F1",
+    "name": "lemma32",
+    "refs": [
+      "D:48-75"
+    ],
+    "comparison": "与 (2)–(3) 等价。假设 Adapted 允许任意只读前缀的事件，Schedule 逐坐标要求 0 < δ ≤ 1/2。AC.alpha_card 是原式的坏点计数除以块大小。P_k 用完整空间上的均匀延拓表示，AC.P_step、AC.P_marginal、AC.prefix_atom 和 AC.final_mass 验证递推与边际。指标可空，各块必须有限非空，否则均匀概率无定义。结论保留精确正部费用和两级不等式。",
+    "examples": [
+      "Coin.twoCoins"
+    ],
+    "test": "取 δ = (1/4, 1/2)，两个非空事件依次为第一位为真、两位相等。二阶费用为 7/12，实际费用为 1/3，未覆盖质量至少为 2/3。"
+  },
+  {
+    "goal": "F1",
+    "name": "exists_uncovered",
+    "refs": [
+      "D:69-75",
+      "D:81"
+    ],
+    "comparison": "等价。结论为存在同时不在任何 B k 中的点，即并集不等于全空间。允许单点因子和零轮。",
+    "examples": [
+      "Coin.twoCoins"
+    ],
+    "test": "同一实例从 7/12 < 1 调用本定理得到避点，另外给出同时落入两个坏集的点。"
+  },
+  {
+    "goal": "F1",
+    "name": "alpha_card",
+    "refs": [
+      "D:50-53"
+    ],
+    "comparison": "等价。把指示函数的均匀平均写成覆盖数除以块基数，不改变更新坐标时的固定前缀。",
+    "examples": [
+      "Coin.half"
+    ],
+    "test": "两个布尔坐标中每一轮的覆盖比例均为 1/2，第二轮依赖第一轮。"
+  },
+  {
+    "goal": "F1",
+    "name": "preserve",
+    "refs": [
+      "D:54-61"
+    ],
+    "comparison": "更强。S 可为任意较早轮的集合，f 可以是任何对当前块重新赋值不变的实函数。应用到旧前缀事件即得质量保存。",
+    "examples": [
+      "Coin.coinAtom",
+      "Coin.coinInflation"
+    ],
+    "test": "前缀原子质量为 2/3，在带前缀依赖的第二轮后仍为 2/3。"
+  },
+  {
+    "goal": "F1",
+    "name": "E_restrict",
+    "refs": [
+      "D:54-61"
+    ],
+    "comparison": "更强。按全部有限子集 S 陈述，对只读通过 k 的函数，期望可丢掉 S 中晚于 k 的全部乘子。取 S 为全集和指示函数即得到原文事件版本。",
+    "examples": [
+      "Coin.twoCoins",
+      "Coin.coinInflation"
+    ],
+    "test": "第二轮依赖前缀。第一轮的好事件在两轮结束后仍有质量 2/3。"
+  },
+  {
+    "goal": "F2",
+    "name": "inflate",
+    "refs": [
+      "D:85-90"
+    ],
+    "comparison": "函数版在原范围内等价，另允许任意指标子集。S 是已使用核的指标集，J ⊆ S。对任意 S 都成立，取前缀 S 得原文 P_m。证明对不在 J 的坐标用质量保存，对在 J 的坐标才乘一次 1/(1−δ)。",
+    "examples": [
+      "Coin.coinInflation"
+    ],
+    "test": "第一位为假的指标函数只读第一位，后加一轮也仍有均匀均值 1/2、自适应均值 2/3。事件版由本函数版推出。"
+  },
+  {
+    "goal": "F2",
+    "name": "density_inflation",
+    "refs": [
+      "D:83-90"
+    ],
+    "comparison": "较前缀形式更强。原式 (4) 的事件版，允许任意 S 而不限于前缀。D 在真实子积 (∀ j : J, G j) 上。uniformMass 是均匀平均，AC.uniformMass_eq 将它化为基数之比。J 可空，无须各块至少有两个点。",
+    "examples": [
+      "Coin.coinInflation"
+    ],
+    "test": "J 是两个坐标的真子集。该事件的质量为 2/3，恰等于 (4/3)·(1/2)，不需要再乘第二轮的因子 2。"
+  },
+  {
+    "goal": "F2",
+    "name": "uniformMass_eq",
+    "refs": [
+      "D:83-90"
+    ],
+    "comparison": "与对应步骤等价。定义对照。μ_J 是真实有限子积上被选原子数占全部原子数的比例。此处对任意有限类型 X 计算。",
+    "examples": [
+      "Coin.coinInflation"
+    ],
+    "test": "两坐标的真子积上只保留一个值，均匀质量 1/2，最终质量 2/3。"
+  },
+  {
+    "goal": "F3",
+    "name": "Grid.split_bij",
+    "refs": [
+      "D:15-23"
+    ],
+    "comparison": "等价。Grid 含两个正模数，索引 M.Ix 是乘积的不同素因子按自然序排列，两个 primary 轴为 ordProj。双射由有限 CRT 的满射和实际基数相等得到，指数为 0 的轴和空指标集均保留。",
+    "examples": [
+      "Lines.linesEquation"
+    ],
+    "test": "两轴模 15，主坐标为 3、5，非平凡共同低位有 9 个状态。"
+  },
+  {
+    "goal": "F3",
+    "name": "Grid.Fits.trace_count",
+    "refs": [
+      "D:30-45",
+      "T:27-31"
+    ],
+    "comparison": "等价。低位投影的逆像在原环面上计数，分母为两个 primary 块大小的积。AC.Grid.Fits.replace 和 AC.one_sample 保证从环境块投影到原环面上的所有 lift 等重。使用模低位的原像描述，F4 再与显式等差步长对应。",
+    "examples": [
+      "Lines.linesEquation"
+    ],
+    "test": "用同一低位上的两条线检验独立新块的计数，包含非空和空切片。"
+  },
+  {
+    "goal": "F3",
+    "name": "Grid.Fits.trace_avg",
+    "refs": [
+      "D:39-45"
+    ],
+    "comparison": "等价。左侧为完整环境均匀平均，trace 只读旧坐标，右侧为原始环面的实际目标密度。无需行列约束。",
+    "examples": [
+      "Lines.linesMoment"
+    ],
+    "test": "模 15 线族的权重界和二阶费用。"
+  },
+  {
+    "goal": "F3",
+    "name": "Grid.pair_identity",
+    "refs": [
+      "D:109-123",
+      "T:36-40"
+    ],
+    "comparison": "等价并稍强。shared 是两低位模数逐轴的 gcd，size 为 D，hits 为原环面中的 K，bMean = D·K/|原环面|。第二个等号也以左侧为起点。允许任意正模数、兼容的环境倍数和事件，甚至允许同一标签。AC.Grid.shared_lift 证明共同投影相等足以 lift，AC.two_samples 明确使用两个新点。",
+    "examples": [
+      "Lines.linesEquation"
+    ],
+    "test": "两条互不相交的线具有正的 trace 乘积期望。选取共同剩余类 (0,0)，两个 K 都严格为正。"
+  },
+  {
+    "goal": "F3",
+    "name": "Grid.pair_le",
+    "refs": [
+      "D:125-130",
+      "T:36-44"
+    ],
+    "comparison": "等价的三项上界，且只要求 W 支配本次目标的密度。C 和 pairCap 依次取 D·W·W′、W/H_{q|d}、W′/H_{p|d} 的最小值。Matching 明列两条单射性质，AC.Grid.grid_hits_le 证明 K 的原环面界。F4 的 AC.IP.fibre_matching 已从实际纤维定义证明两条单射。",
+    "examples": [
+      "Lines.linesEquation"
+    ],
+    "test": "D=9，两个 H_{p|d} 均为 5，W=W′=1/15。证明 0 < 期望 ≤ 1/75。"
+  },
+  {
+    "goal": "F3",
+    "name": "second_le_phi",
+    "refs": [
+      "D:92-103"
+    ],
+    "comparison": "对该步骤的加强。以可复用的逐项形式证明 (5) 对二阶矩的支配。w 可取任意均值上界，列明所有函数只读的坐标和逐点并集界。AC.frac_union 及 AC.subfamily_second 在实际块上提供这些前提。",
+    "examples": [
+      "Lines.linesMoment"
+    ],
+    "test": "不相交的两线均有正的 trace，测试含两种顺序的配对。"
+  },
+  {
+    "goal": "F3",
+    "name": "phi_le_psi",
+    "refs": [
+      "D:125-137"
+    ],
+    "comparison": "对该步骤的加强。(9) 的第二步。允许输入满足逐项不等式的任意上界。具体上界由 AC.Grid.pair_le 和 AC.Grid.Fits.trace_le 在下游无条件构造。",
+    "examples": [
+      "Lines.linesMoment"
+    ],
+    "test": "两条线给出两条对角项和两条有序交叉项，合计 8/75。"
+  },
+  {
+    "goal": "F3",
+    "name": "subfamily_second",
+    "refs": [
+      "D:131-137",
+      "D:393-399"
+    ],
+    "comparison": "对该步骤的加强。适用于任意满足前缀依赖的历史 B，故涵盖 §10 的全体新旧先前 targets 情形。B 与本轮取出的子族不要求相同。此处只证明逐轮子族上界，尚未使用跨组的 Cauchy–Schwarz。",
+    "examples": [
+      "Lines.linesMoment"
+    ],
+    "test": "把完整律特化为线族生成的律，验证本定理的推论。"
+  },
+  {
+    "goal": "F3",
+    "name": "second_le_psi",
+    "refs": [
+      "D:109-137",
+      "T:25-48"
+    ],
+    "comparison": "式 (9) 与二阶矩上界的合成。A 是任意正周期对，F 是逐行逐列至多一点的真实集合。hfit 仅为两个轴的整除，hw 是实际密度上界。AC.Psi 取 top=k 的标签、低位素因子集合、L=max(s,t)、逐轴 gcd 和三项 C。用 R.erase p 实现有序异标签对，AC.psi_onGrid 保证共享坐标只计一次。取 W=1/H 即 TARGET 版本。比惰性素数情形更强，F4–F5 已验证该具体代入。",
+    "examples": [
+      "Lines.linesMoment",
+      "Lines.linesEquation"
+    ],
+    "test": "模 15 两线在第 5 块同时计费，δ=1/2，J={3}，Ψ=8/75。第二个实例排除了把比例乘积误换成同点相交。"
+  },
+  {
+    "goal": "F3",
+    "name": "frac_union",
+    "refs": [
+      "D:92-103"
+    ],
+    "comparison": "与对应步骤等价。原文平方展开前的点态并集界。每一项都在同一个低位状态计算，新块取均匀平均。无需事件独立或互斥。",
+    "examples": [
+      "Lines.linesMoment",
+      "Small.fractions"
+    ],
+    "test": "两条平移不同的线以及真实的 7、19 同轮纤维。后者的两个比例是 2/9、4/81，并集为 7/27。"
+  },
+  {
+    "goal": "F3",
+    "name": "one_sample",
+    "refs": [
+      "D:35-45",
+      "D:116-123"
+    ],
+    "comparison": "对该步骤的加强。一般有限群版本。明确要求旧读数在新块更新下不变，且更新能遍历投影核。对实际 CRT 读数，Fits.trace_eq 用 Fits.replace 等证明这些条件。",
+    "examples": [
+      "Small.seven_trace"
+    ],
+    "test": "p=7、c=01、z=0，任何低位延拓的新块条件比例均为 1/3。"
+  },
+  {
+    "goal": "F3",
+    "name": "two_samples",
+    "refs": [
+      "D:95-103",
+      "D:116-123"
+    ],
+    "comparison": "与对应步骤等价。等价的两次抽样恒等式。在同一旧状态下给当前位置各取一个独立均匀值。两次覆盖比例的乘积通常与用同一新值的交集概率不同。",
+    "examples": [
+      "Lines.linesEquation"
+    ],
+    "test": "两条线在同一个点互斥，但比例乘积的 Haar 均值严格为正。"
+  },
+  {
+    "goal": "F3",
+    "name": "Grid.Fits.replace",
+    "refs": [
+      "D:30-45"
+    ],
+    "comparison": "与对应步骤等价。CRT 乘积上的逐点断言。若同一投影的低位相同，用后一状态的当前块替换前一状态的当前块，读数等于后一状态的全部读数。",
+    "examples": [
+      "Small.seven_trace",
+      "Small.seven_lift"
+    ],
+    "test": "p=7 的网格在自身及更大的 15×15 环面上检验完整投影。"
+  },
+  {
+    "goal": "F3",
+    "name": "Grid.Fits.trace_le",
+    "refs": [
+      "D:39-46",
+      "T:27-31"
+    ],
+    "comparison": "对该步骤的加强。由原环面的行列单射性给出式 (1) 的逐点界。网格可以小于环境网格，且不要求两个轴的素数幂相等。",
+    "examples": [
+      "Small.seven_trace"
+    ],
+    "test": "p=7、c=01、z=0 时整线恰有 3 个点，比例 1/3 达到上界。"
+  },
+  {
+    "goal": "F3",
+    "name": "Grid.grid_hits_le",
+    "refs": [
+      "D:123-129"
+    ],
+    "comparison": "与对应步骤等价。逐个共同低位 u 计算 K 的上界。除法在自然数中进行，由 d.Fits A 保证两轴均整除。",
+    "examples": [
+      "Small.seven_trace",
+      "Lines.linesEquation"
+    ],
+    "test": "模 7 的零目标给出满长切片，模 15 的两条线给出有 9 个共同低位的情形。"
+  },
+  {
+    "goal": "F3",
+    "name": "Grid.shared_lift",
+    "refs": [
+      "D:111-123"
+    ],
+    "comparison": "与对应步骤等价。原文 CRT 兼容性引理。给定在共同低位投影相等的两个原环面点，构造两份只在当前块可能不同的完整环境状态。均匀性另由商群平均证明。",
+    "examples": [
+      "Lines.linesEquation"
+    ],
+    "test": "两条模 15 的线具有共同的模 3 低位，trace 乘积均值严格为正。"
+  },
+  {
+    "goal": "F3",
+    "name": "psi_onGrid",
+    "refs": [
+      "D:131-137",
+      "T:36-49"
+    ],
+    "comparison": "等价。将有限子类型中的轮索引换为其素数标号，inflation 乘积、支撑并集和 κ 之外的 Ψ 各项不变。",
+    "examples": [
+      "Lines.linesMoment",
+      "Small.both_criterion"
+    ],
+    "test": "δ=1/2 的模 15 线对例给出 Ψ=8/75，schedule C 下 7 和 19 的总费用为 64/243。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.v2",
+    "refs": [
+      "P:73"
+    ],
+    "comparison": "等价。Inert 是原文三个条件的合取，IP 是满足条件的自然数子类型，v₂ 直接用 Nat.factorization。",
+    "examples": [
+      "Small.inertExamples"
+    ],
+    "test": "核验 31−1 的 2 进指数等于 1。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.periods",
+    "refs": [
+      "P:73-76",
+      "D:15-17"
+    ],
+    "comparison": "等价。周期逐字定义为 ZMod 上的 orderOf，奇数部分采用 ordCompl[2]。先在非零元素构成的有限群用群阶，再用平方的阶及 v₂(p−1)=1。",
+    "examples": [
+      "Small.inertExamples"
+    ],
+    "test": "以有限个正指数检验最小性，内核计算 7、19、31、43 的周期，结果依次为 (3,3)、(9,9)、(15,3)、(21,21)。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.support_nonempty",
+    "refs": [
+      "D:25-28",
+      "P:73-76"
+    ],
+    "comparison": "等价。支撑定义为周期乘积的不同素因子集，证明 h=1 会给出 p∣2。support_odd 另证每个支撑素数为奇数。",
+    "examples": [
+      "Small.inertExamples"
+    ],
+    "test": "31 的两轴深度不同，在其支撑上验证非空与逐个奇性。"
+  },
+  {
+    "goal": "F4",
+    "name": "value_exp",
+    "refs": [
+      "P:77-81"
+    ],
+    "comparison": "更强。对每个自然数模数以及两非负坐标成立。在惰性素数上专门给出 parity class 的指数等式。",
+    "examples": [
+      "Small.inertExamples"
+    ],
+    "test": "p=7、c=(0,1)、a=b=2 时值为零。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.fibre_nat",
+    "refs": [
+      "P:77-81",
+      "D:24-26"
+    ],
+    "comparison": "等价。fibre 是 ZMod h × ZMod g 上的谓词，fibre_nat 证明从任意自然数代表取模后所得的值不变。每个环面点都有自然数代表。",
+    "examples": [
+      "Small.seven_line"
+    ],
+    "test": "p=7、c=(0,1)、z=0 时三点 (0,1)、(1,0)、(2,2) 都在纤维中，(0,0) 不在。第 0 行在自然数中恰为 b≡1 (mod 3)。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.partition",
+    "refs": [
+      "P:79-81"
+    ],
+    "comparison": "等价。给定一对周期坐标，存在唯一的域元素 z 使其属于对应纤维。",
+    "examples": [
+      "Small.seven_line"
+    ],
+    "test": "p=7、c=(0,1)、z=0 时三点 (0,1)、(1,0)、(2,2) 都在纤维中，(0,0) 不在。第 0 行在自然数中恰为 b≡1 (mod 3)。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.row_formula",
+    "refs": [
+      "P:83-86"
+    ],
+    "comparison": "等价。分母 5^c₂ 在惰性素域中非零，直接在 ZMod p 上表述商。",
+    "examples": [
+      "Small.seven_line"
+    ],
+    "test": "p=7、c=(0,1)、z=0 时三点 (0,1)、(1,0)、(2,2) 都在纤维中，(0,0) 不在。第 0 行在自然数中恰为 b≡1 (mod 3)。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.fibre_matching",
+    "refs": [
+      "P:83-86",
+      "D:46"
+    ],
+    "comparison": "等价。Matching 的两个合取项分别要求在固定行、固定列上至多一解，包含零目标。",
+    "examples": [
+      "Small.seven_line"
+    ],
+    "test": "p=7、c=(0,1)、z=0 时三点 (0,1)、(1,0)、(2,2) 都在纤维中，(0,0) 不在。第 0 行在自然数中恰为 b≡1 (mod 3)。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.row_class",
+    "refs": [
+      "P:83-86"
+    ],
+    "comparison": "等价。完整周期上的行经取逆像给出自然数上的空行或单一同余类。每个同余类都有自然数代表，列的唯一性由 fibre_matching 的右半给出。",
+    "examples": [
+      "Small.seven_line"
+    ],
+    "test": "p=7、c=(0,1)、z=0 时三点 (0,1)、(1,0)、(2,2) 都在纤维中，(0,0) 不在。第 0 行在自然数中恰为 b≡1 (mod 3)。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.weight_eq",
+    "refs": [
+      "D:24-28",
+      "P:82"
+    ],
+    "comparison": "等价。左边是均匀测度对 z 的最大值，右边是可计算整数最大纤维基数除以原环面大小。",
+    "examples": [
+      "Small.seven_weight"
+    ],
+    "test": "p=7 下 c=(0,1) 的权重为 1/3，c=(0,0) 则为 2/9。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.weight_bound",
+    "refs": [
+      "P:81-86",
+      "T:23"
+    ],
+    "comparison": "等价。H 按两周期最大值定义，分母转换为实数。使用行列两边计数，无对目标的排除假设。",
+    "examples": [
+      "Small.seven_weight"
+    ],
+    "test": "分别验证取等和严格不等的 parity class。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.lifted_density",
+    "refs": [
+      "D:24-28"
+    ],
+    "comparison": "更强。对任意两轴分别被周期整除的正模数环境成立，也就适用于最小公倍数环境。",
+    "examples": [
+      "Small.seven_lift"
+    ],
+    "test": "将 3 × 3 环面的零目标整线提升到 15 × 15，概率仍为 1/3。"
+  },
+  {
+    "goal": "F4",
+    "name": "Grid.sliceCard_eq",
+    "refs": [
+      "D:30-39"
+    ],
+    "comparison": "更强。只要求两条轴的模数各为相应低位模数与枚举长度的乘积，对任意谓词成立。slicePoint 按 a₀+mi、b₀+nj 逐点枚举，沿轴用商和余数证明双射。",
+    "examples": [
+      "Small.seven_trace",
+      "Small.seven_count"
+    ],
+    "test": "3 × 3 切片枚举对实际纤维得到 3 个点。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.count_bound",
+    "refs": [
+      "D:30-46"
+    ],
+    "comparison": "更强。N 就是以 Fin s × Fin t 枚举的 sliceCard。对任意 k 和低位余数成立，特别适用于 top 轮。",
+    "examples": [
+      "Small.seven_trace",
+      "Small.seven_count"
+    ],
+    "test": "3 × 3 切片包含整线，计数恰为 min(3,3)。"
+  },
+  {
+    "goal": "F4",
+    "name": "IP.trace_one",
+    "refs": [
+      "D:35-46"
+    ],
+    "comparison": "更强。式 (1) 的逐点等式、Haar 平均和逐点上界合并成一个合取式，对任何容纳本周期的环境和任意实际轮成立。前缀用全空间的 lift 表示，在 top 轮由 Fits.trace_dep 保证只读低位。",
+    "examples": [
+      "Small.seven_trace",
+      "Small.seven_count"
+    ],
+    "test": "7 的唯一轮在所有状态上的 trace 均为 1/3，均值亦为 1/3。"
+  },
+  {
+    "goal": "F5",
+    "name": "avoids_iff",
+    "refs": [
+      "P:90-99",
+      "P:105-108"
+    ],
+    "comparison": "等价。左侧 Avoids 用 ZMod 的 lcm 环面，右侧是非负整数代表。Targets 取所有惰性素数上的依赖函数，extendTarget 以 0 延拓只在给定面板定义的目标，extendTarget_apply 证明面板内不变。",
+    "examples": [
+      "Small.both_criterion"
+    ],
+    "test": "p=7,19 的固定 targets 分别为 3,1，c=00。两纤维分别含 (0,2)、(1,6)。两轴 lcm 均为 9，含两个有序交叉项的费用为 64/243。由判据得到避点，另证 (0,0) 实际可用。"
+  },
+  {
+    "goal": "F5",
+    "name": "bill_eq",
+    "refs": [
+      "T:46-54"
+    ],
+    "comparison": "更强。同一个有限 V 的费用可以在任意包含各个周期的环境中对所有素因子求和。未占用的轮为零，所以既可只取 tops V，也可放进旧面板的环境。",
+    "examples": [
+      "Small.both_bill",
+      "Small.both_history"
+    ],
+    "test": "两素数面板的所有轮总和为 64/243；用完整历史对只含 19 的子面板计费，界仍为 4/243。"
+  },
+  {
+    "goal": "F5",
+    "name": "second_le_Phi",
+    "refs": [
+      "D:92-103"
+    ],
+    "comparison": "更强。Phi 用所有实际低位上的最大 trace 与同一低位下两比例的 Haar 乘积，权重取真正的 w。历史 B 可由任意更大适应族给出。",
+    "examples": [
+      "Small.both_history"
+    ],
+    "test": "7 与 19 在一个实际 lcm 环面上，先用全族历史证明 Φ 界，再取 19 的子族。"
+  },
+  {
+    "goal": "F5",
+    "name": "Phi_le_Psi",
+    "refs": [
+      "D:125-137"
+    ],
+    "comparison": "等价。具体化到真实素数、固定 targets 及任意认证权重上界。支撑并集只付一次 inflation。",
+    "examples": [
+      "Small.both_phi"
+    ],
+    "test": "以周期上界逐轮控制 Φ，得归一化 Φ 总和不超过 64/243。"
+  },
+  {
+    "goal": "F5",
+    "name": "dcrit_phi",
+    "refs": [
+      "D:92-107"
+    ],
+    "comparison": "等价。Phi 保存原版 (5) 的权重和精确 Haar 乘积，结论在原两轴 lcm 环面上给出同一避点。",
+    "examples": [
+      "Small.both_phi"
+    ],
+    "test": "同轮的两个实际素数由 (6) 得共同避点，既有非空纤维也有严格余量。"
+  },
+  {
+    "goal": "F5",
+    "name": "subpanel_bound",
+    "refs": [
+      "D:395",
+      "T:46-54"
+    ],
+    "comparison": "更强。按子面板自身的有序对和对角线计费。期望使用任意满足 Adapted 的全历史，环境只需容纳子面板。",
+    "examples": [
+      "Small.both_history"
+    ],
+    "test": "固定 7、19 的全体 targets 后，只用 19 的 Ψ 控制它自身的二阶费用。"
+  },
+  {
+    "goal": "F5",
+    "name": "dcrit",
+    "refs": [
+      "D:15-21",
+      "D:103-107",
+      "D:131-137",
+      "P:90-99"
+    ],
+    "comparison": "等价。δ 是自然数函数，只在 lcm 乘积的素因子处要求合法，每个有限 schedule 都可延拓。W 是显式的任意 w 上界。用升序素数子类型作轮索引。结论逐点展开 Avoids，空面板也成立。",
+    "examples": [
+      "Small.both_criterion"
+    ],
+    "test": "p=7,19 的固定 targets 分别为 3,1，c=00。两纤维分别含 (0,2)、(1,6)。两轴 lcm 均为 9，含两个有序交叉项的费用为 64/243。由判据得到避点，另证 (0,0) 实际可用。"
+  },
+  {
+    "goal": "F5",
+    "name": "dcrit_period",
+    "refs": [
+      "T:41-49",
+      "D:131-137"
+    ],
+    "comparison": "等价。取 W=1/H 后由 IP.weight_bound 解除权重前提，适用于任意合法 schedule。",
+    "examples": [
+      "Small.both_criterion"
+    ],
+    "test": "p=7,19 的固定 targets 分别为 3,1，c=00。两纤维分别含 (0,2)、(1,6)。两轴 lcm 均为 9，含两个有序交叉项的费用为 64/243。由判据得到避点，另证 (0,0) 实际可用。"
+  },
+  {
+    "goal": "F5",
+    "name": "finite_certificate",
+    "refs": [
+      "D:153-161"
+    ],
+    "comparison": "条件式更一般。L 可变，取 10^7 即得到论文的有限推论。0.892035 是显式上界前提，不在 Lean 中计算或断言大面板的数值。子集推广通过原共同避点的自然数代表投影实现。",
+    "examples": [
+      "Small.certificate7"
+    ],
+    "test": "小截断 L=7 的前提在 Lean 中由 4/27 ≤ 0.892035 确认。未以此验证 L=10^7。"
+  },
+  {
+    "goal": "F5",
+    "name": "extension12",
+    "refs": [
+      "D:395-401"
+    ],
+    "comparison": "等价。secondBill 是按轮除以 4δ(1−δ) 后的二阶和。三处期望均由 rounds M c (O ∪ V) z 的同一历史产生。把轮和全样本合为一个有限索引后对带权向量应用 Cauchy–Schwarz，得到相同的界。",
+    "examples": [
+      "Small.demo12"
+    ],
+    "test": "旧 7、新 19 均在第 3 轮，两个平方根内分别为 4/27、4/243。"
+  },
+  {
+    "goal": "F5",
+    "name": "extension12_period",
+    "refs": [
+      "D:395-401",
+      "T:41-49"
+    ],
+    "comparison": "式 (12) 固定权重后的特例，适用范围较窄。两个输入取各自面板的 Ψ 费用，W=1/H。可在包含新旧两组的任意网格中使用。",
+    "examples": [
+      "Small.demo12"
+    ],
+    "test": "用两个真实的非空纤维核验不同的二阶费用上界。"
+  },
+  {
+    "goal": "F5",
+    "name": "pos_split",
+    "refs": [
+      "D:407-413"
+    ],
+    "comparison": "更强。先允许 x≤a+b，再分割正部。该代数不等式对任意实数 l 成立，二次包络另要求 l<1。",
+    "examples": [
+      "Small.demo14"
+    ],
+    "test": "在新旧真实覆盖比例上应用 l=78/100 的拆分。"
+  },
+  {
+    "goal": "F5",
+    "name": "extension14",
+    "refs": [
+      "D:407-418"
+    ],
+    "comparison": "更强。逐一固定完整历史并要求 K 覆盖该历史下的旧轮正部。统一证书可以在每个历史上套用。没有替换历史分布中的 δ，只有正部阈值乘以 l。仅需 l<1。",
+    "examples": [
+      "Small.demo14"
+    ],
+    "test": "O={7},V={19}。由旧组自身费用给出满足要求的 K，完整历史下总坏质量上界严格小于 1。"
+  },
+  {
+    "goal": "F5",
+    "name": "extension44",
+    "refs": [
+      "D:458-460"
+    ],
+    "comparison": "加强了有限步的适用范围。对应 §10 条件命题的有限步。只要给定 O,V 的两个显式严格度相符的前提，便得扩集避点。旧上界可取非严格，适用范围包括其他截断。",
+    "examples": [
+      "Small.demo14"
+    ],
+    "test": "旧、新均非空，旧证书由 4/27 除以 0.78 控制，新费用 4/243 < 0.044。"
+  },
+  {
+    "goal": "F5",
+    "name": "from_tail",
+    "refs": [
+      "T:50-54",
+      "T:60-61",
+      "D:458-460"
+    ],
+    "comparison": "更强。L 与所要求的面板族可自选。对每个面板先按素数大小截断、补全旧 targets，再投回。对全部有限面板取 L=10^7 即给出原条件推论。",
+    "examples": [
+      "Small.restricted_tail"
+    ],
+    "test": "L=7，所要求的面板为 {7,19}，所有 parity 与 targets 的两项前提和结论都已证。"
+  },
+  {
+    "goal": "F5",
+    "name": "tail_implies_N",
+    "refs": [
+      "D:458-460",
+      "T:50-54"
+    ],
+    "comparison": "from_tail 的全称特化。等价于将原文旧证书与未决 T 都作为前提的推论。OldCertificate 明确要求对每个 V、c、z 的完整历史成立。未证明大面板证书或 T。",
+    "examples": [
+      "Small.restricted_tail"
+    ],
+    "test": "这条闭合的条件命题不另作无条件结果。非空性实例对其参数化定理 from_tail 取 L=7、面板 {7,19}。验证全称特化的全部前提会要求解开放的 T，未作此断言。"
+  },
+  {
+    "goal": "F5",
+    "name": "first_fraction",
+    "refs": [
+      "D:163",
+      "D:448"
+    ],
+    "comparison": "对该步骤的加强。适用于面板全部素数在环境首轮的情况，证明在完整 lcm 平面上计算的联合覆盖率等于逐状态的真实 α。其余各轮未作限制。",
+    "examples": [
+      "Small.fractions"
+    ],
+    "test": "直接内核计算 9 × 9 的三个覆盖数 18,4,21。"
+  },
+  {
+    "goal": "F5",
+    "name": "Small.fractions",
+    "refs": [
+      "D:448"
+    ],
+    "comparison": "等价。以 p=7,z=3 和 p=19,z=1 在同一 9 × 9 平面上对全部状态证明三个覆盖率。",
+    "examples": [
+      "Small.adaptive_values"
+    ],
+    "test": "两子面板各自覆盖率为 2/9 与 4/81，并集为 7/27。"
+  },
+  {
+    "goal": "F5",
+    "name": "Small.adaptive_values",
+    "refs": [
+      "D:448"
+    ],
+    "comparison": "等价。三个费用由实际自适应核与二阶期望定义计算，且把新组的二阶矩放在完整历史下。",
+    "examples": [
+      "Small.fractions"
+    ],
+    "test": "旧坏质量为 0，并集坏质量 1/81，严格大于新组二阶费用 64/19683。"
+  },
+  {
+    "goal": "F6",
+    "name": "Grid.C_eq_star",
+    "refs": [
+      "E:59-67"
+    ],
+    "comparison": "更强。对任意正整数双轴网格和任意轮标签成立。两侧明确取周期权重 1/H。star 由两端 relative 取最小再除以 H 乘积，relative 是每端的两轴最小值。",
+    "examples": [
+      "Small.price719"
+    ],
+    "test": "7 与 19 的同轮交叉项为 1/27，自配对 7 的费用在乘 κ 前为 1/9。"
+  },
+  {
+    "goal": "F6",
+    "name": "Grid.star_diag",
+    "refs": [
+      "E:63-67"
+    ],
+    "comparison": "等价。自配对直接化成 1/(H L)，无需任何外加对角修正。",
+    "examples": [
+      "Small.price719"
+    ],
+    "test": "7 与 19 的同轮交叉项为 1/27，自配对 7 的费用在乘 κ 前为 1/9。"
+  },
+  {
+    "goal": "F6",
+    "name": "Grid.D_decompose",
+    "refs": [
+      "E:14",
+      "T:27-31"
+    ],
+    "comparison": "更强。对任意素数 k，D 为两原周期的 lcm，remD 为两个低位周期的 lcm，primary.H 是 L。等式为 L·r=D。",
+    "examples": [
+      "Small.price719"
+    ],
+    "test": "7 与 19 的同轮交叉项为 1/27，自配对 7 的费用在乘 κ 前为 1/9。"
+  },
+  {
+    "goal": "F6",
+    "name": "round_E4",
+    "refs": [
+      "E:59-67",
+      "T:41-49"
+    ],
+    "comparison": "等价。把每轮的对角线与有序异素数项还原成包含自配对的完整双和。Grid.core 以低位联合周期的 inflation 乘 (E4)。",
+    "examples": [
+      "Small.strict719"
+    ],
+    "test": "有限面板从 {7} 扩张到 {7,19}，费用由 4/27 严格增至 64/243。"
+  },
+  {
+    "goal": "F6",
+    "name": "tailBill_pairs",
+    "refs": [
+      "E:59-67",
+      "T:46-49"
+    ],
+    "comparison": "等价。edge 的异轮项为零，同轮项含 κ。逐轮双和重排成有限 V 上的所有有序对，不对无穷和重排。",
+    "examples": [
+      "Small.strict719"
+    ],
+    "test": "有限面板从 {7} 扩张到 {7,19}，费用由 4/27 严格增至 64/243。"
+  },
+  {
+    "goal": "F6",
+    "name": "group_cells",
+    "refs": [
+      "E:14-20",
+      "E:63-67"
+    ],
+    "comparison": "等价。以实际有限 V 在各奇阶格的重数计费，空格重数为零，M 只需容纳 V 的共同阶。",
+    "examples": [
+      "Small.strict719"
+    ],
+    "test": "有限面板从 {7} 扩张到 {7,19}，费用由 4/27 严格增至 64/243。"
+  },
+  {
+    "goal": "F6",
+    "name": "self_cell",
+    "refs": [
+      "E:63-67",
+      "E:112-116"
+    ],
+    "comparison": "等价。单元格贡献是精确平方，适用于任意实数系数。",
+    "examples": [
+      "Small.duplicate_cell"
+    ],
+    "test": "取形式格 (3,3) 和重数 2，得到四倍单次费用。此模型重数未主张来自两个实际素数。"
+  },
+  {
+    "goal": "F6",
+    "name": "tailBill_strict",
+    "refs": [
+      "E:82"
+    ],
+    "comparison": "更强。任何真包含均严格增加费用，至少增加一个正自项，不要求已在截断以上。",
+    "examples": [
+      "Small.strict719"
+    ],
+    "test": "有限面板从 {7} 扩张到 {7,19}，费用由 4/27 严格增至 64/243。"
+  },
+  {
+    "goal": "F6",
+    "name": "inert_above",
+    "refs": [
+      "E:82"
+    ],
+    "comparison": "等价。取 4(L+3)!−1 的模 4 余 3 素因子，用阶乘同时排除全部小素数，再用有限集合的上界排除指定面板。",
+    "examples": [
+      "Small.strict719"
+    ],
+    "test": "19 是严格大于 7 的新惰性素数。"
+  },
+  {
+    "goal": "F6",
+    "name": "strict_iff_weak",
+    "refs": [
+      "E:82",
+      "T:50-54"
+    ],
+    "comparison": "更强。任意 L 与 b 下，对全部有限 V 的严格阈值和非严格阈值互推。没有推出上确界严格小于 b。",
+    "examples": [
+      "Small.cut_example"
+    ],
+    "test": "截断 L=3、M=3 恰含 7，唯一非空格 (3,3) 的精确计数为 1，总费用 4/27。取 b=4/27，较大截断会使两种全称界都失效。"
+  },
+  {
+    "goal": "F6",
+    "name": "mem_dividing",
+    "refs": [
+      "E:5-12"
+    ],
+    "comparison": "等价。dividing 从底数幂减一的整数 gcd 的不同素因子中筛选 p>L 的惰性素数。其成员恰对应两阶整除。",
+    "examples": [
+      "Small.cut_example"
+    ],
+    "test": "截断 L=3、M=3 恰含 7，唯一非空格 (3,3) 的精确计数为 1，总费用 4/27。"
+  },
+  {
+    "goal": "F6",
+    "name": "mem_jointCut",
+    "refs": [
+      "E:14-20",
+      "E:82"
+    ],
+    "comparison": "等价。jointCut 由各格实际有限素因子集的并构造，证明成员条件中仅有下截断 L 与共同阶上限 M。",
+    "examples": [
+      "Small.cut_example"
+    ],
+    "test": "截断 L=3、M=3 恰含 7，唯一非空格 (3,3) 的精确计数为 1，总费用 4/27。"
+  },
+  {
+    "goal": "F6",
+    "name": "jointCut_bill",
+    "refs": [
+      "E:59-67",
+      "E:82"
+    ],
+    "comparison": "等价。nativeCount 在实际 gcd 中再筛精确阶。对整个共同阶截断计费等于对精确阶重数的二次式计费。",
+    "examples": [
+      "Small.cut_example"
+    ],
+    "test": "截断 L=3、M=3 恰含 7，唯一非空格 (3,3) 的精确计数为 1，总费用 4/27。"
+  },
+  {
+    "goal": "F6",
+    "name": "tail_iff_joint",
+    "refs": [
+      "E:55-59",
+      "E:82"
+    ],
+    "comparison": "等价归约的中间步骤，对任意素数下限 L 和阈值 b 成立。右侧尚采用完整阶格双和。每个 V 由某个共同阶截断容纳，再通过严格单调性恢复严格号。",
+    "examples": [
+      "Small.cut_example"
+    ],
+    "test": "截断 L=3、M=3 恰含 7，唯一非空格 (3,3) 的精确计数为 1，总费用 4/27。并验证 b=4/27 时等价两侧均为假。"
+  },
+  {
+    "goal": "F6",
+    "name": "sum_orders",
+    "refs": [
+      "E:5-12"
+    ],
+    "comparison": "等价。先对 h|a、g|b 的各精确阶格求和，反演前恰还原 W。以素数的精确阶二元组分组，重数按不同素数计。",
+    "examples": [
+      "Small.inversion9"
+    ],
+    "test": "gcd(9⁹−1,25⁹−1)=1064，其中 7 与 19 都被 W 计入。精确阶 (9,9) 只保留 19，Möbius 和为 1。"
+  },
+  {
+    "goal": "F6",
+    "name": "E1_exact",
+    "refs": [
+      "E:5-12"
+    ],
+    "comparison": "更强。逐字展开 μ(h/a)μ(g/b)，用实数中的整数嵌入表达符号和。对任意正 h,g 与下限 L 成立。",
+    "examples": [
+      "Small.inversion9"
+    ],
+    "test": "gcd(9⁹−1,25⁹−1)=1064，其中 7 与 19 都被 W 计入。精确阶 (9,9) 只保留 19，Möbius 和为 1。"
+  },
+  {
+    "goal": "F6",
+    "name": "dvd_cyclo_iff",
+    "refs": [
+      "E:12",
+      "Y:8-10"
+    ],
+    "comparison": "等价。在 p∤n 的显式条件下，整数 cyclotomic 值模 p 为零当且仅当阶恰为 n。对整数值取 natAbs 不改变素因子。",
+    "examples": [
+      "Small.inversion9"
+    ],
+    "test": "gcd(9⁹−1,25⁹−1)=1064，其中 7 与 19 都被 W 计入。精确阶 (9,9) 只保留 19，Möbius 和为 1。"
+  },
+  {
+    "goal": "F6",
+    "name": "E1_cyclo",
+    "refs": [
+      "E:5-12"
+    ],
+    "comparison": "等价。cycloCell 是相应两个整数 cyclotomic 值绝对值之 gcd 的不同惰性素因子，按 p>L、p∤hg 过滤。精确阶时排除条件自动成立。",
+    "examples": [
+      "Small.inversion9"
+    ],
+    "test": "gcd(9⁹−1,25⁹−1)=1064，其中 7 与 19 都被 W 计入。精确阶 (9,9) 只保留 19，Möbius 和为 1。"
+  },
+  {
+    "goal": "F6",
+    "name": "stair_square",
+    "refs": [
+      "E:22-38",
+      "E:80"
+    ],
+    "comparison": "等价实现原文的有限阶梯积分。stepIntegral 对不同断点 z 逐一取 z 减去前一断点的宽度，首段从 0 开始，乘以右端函数值。各阶梯右闭，最大断点之外函数为零。用实数包含全部有理断点。允许重复断点与任意实数权重。",
+    "examples": [
+      "Small.stair_example"
+    ],
+    "test": "三个断点 3、2、2，系数 1、2、2。平方阶梯积分为 2·25+1·1=51。"
+  },
+  {
+    "goal": "F6",
+    "name": "cancel_axis",
+    "refs": [
+      "E:69-74"
+    ],
+    "comparison": "等价。以 1..M 上的条件求和表达除法不整除时的零值，两轴复用，证明只在 d=u 时为 1。",
+    "examples": [
+      "Small.cancellation_example"
+    ],
+    "test": "u=9 取 d=3 或 9，两个和分别为 0、1。r=3、de=1、M=15 时剩余和为 3/4。"
+  },
+  {
+    "goal": "F6",
+    "name": "cancel_shared",
+    "refs": [
+      "E:74-80"
+    ],
+    "comparison": "等价。r 为低位共同周期的 gcd，m=de。仅需不同素因子集合的包含，保留 f 与 m 互素条件。",
+    "examples": [
+      "Small.cancellation_example"
+    ],
+    "test": "u=9 取 d=3 或 9，两个和分别为 0、1。r=3、de=1、M=15 时剩余和为 3/4。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.collapse",
+    "refs": [
+      "E:69-80"
+    ],
+    "comparison": "更强。将三组相消合在同一个有限五重和中，保留任意与 a,b,f 无关的函数 P(d,e)。coeff 用互素过滤指标，sum5 的各指标均为 1..M。",
+    "examples": [
+      "Small.opposite_axes"
+    ],
+    "test": "水平 15 × 5 与垂直 5 × 15 的形式阶格在 k=5 时同轴 gcd 均为 1，公共低位仍含素数 3。五重和精确得到 4/675。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.signed_pair",
+    "refs": [
+      "E:22-38",
+      "E:63-80"
+    ],
+    "comparison": "等价。对一个有序项展开 (E2)，计入两个权重和重叠长度。没有省略 de=1、f 非平凡或同一格重复的情况。",
+    "examples": [
+      "Small.opposite_axes"
+    ],
+    "test": "水平 15 × 5 与垂直 5 × 15 的形式阶格在 k=5 时同轴 gcd 均为 1，公共低位仍含素数 3。五重和精确得到 4/675。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.integral_square",
+    "refs": [
+      "E:22-38",
+      "E:80"
+    ],
+    "comparison": "等价。U 使用原文的三项整除与两项实不等式，row 已负责筛选相同 top。额外的零权断点不改变分段积分。",
+    "examples": [
+      "Small.stair_example",
+      "Small.E2_example"
+    ],
+    "test": "先验证重复断点，再把同一条恒等式用于真实周期面板。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.J_eq",
+    "refs": [
+      "E:22-38",
+      "E:69-80"
+    ],
+    "comparison": "更强。任意实数阶格系数皆可，完整 X_M 筛掉 D≤1、D>M 或偶数轴，heads 是所有不超过 M 的奇素数。coeff 把 1/I(de) 按分配律移入有限和，互素条件外系数为零。",
+    "examples": [
+      "Small.E2_example"
+    ],
+    "test": "面板 {7,19} 取 M=9 得 64/243。下截断 3 取 M=3 得 4/27。另证较大的 M 会使阈值 4/27 失效。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.E2_finite",
+    "refs": [
+      "E:55-59",
+      "E:69-82"
+    ],
+    "comparison": "等价。有限 V 中精确阶重数替代 c，有符号的重排全在给定有限 M 内。无需对 p 值预设上限。",
+    "examples": [
+      "Small.E2_example",
+      "Small.actual_tail_nonempty"
+    ],
+    "test": "面板 {7,19} 取 M=9 得 64/243。下截断 3 取 M=3 得 4/27。另证较大的 M 会使阈值 4/27 失效。另取 p=10000019，核验证明其在实际尾部、费用为正且两式相等。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.P05",
+    "refs": [
+      "E:22-38",
+      "E:55-59",
+      "E:82"
+    ],
+    "comparison": "更强。在任意下截断 L 和实阈值 b，左侧逐有限面板严格，右侧逐 M 非严格。使用 E1 的 Möbius 公式。",
+    "examples": [
+      "Small.E2_example"
+    ],
+    "test": "面板 {7,19} 取 M=9 得 64/243。下截断 3 取 M=3 得 4/27。另证较大的 M 会使阈值 4/27 失效。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.T_iff_equal",
+    "refs": [
+      "T:41-54",
+      "E:22-38",
+      "E:55-59",
+      "E:82"
+    ],
+    "comparison": "原文等价式的直接特化。0.044=11/250 在 Lean 中精确化简。仅证两命题等价，未断言其中任一个成立。",
+    "examples": [
+      "Small.E2_example",
+      "Small.actual_tail_nonempty"
+    ],
+    "test": "参数化版本有已知数值的小面板实例，原截断下还直接验证惰性素数 10000019 给出的非空面板有正费用且符合 (E2)。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.b_pos",
+    "refs": [
+      "E:40-46",
+      "E:96-106"
+    ],
+    "comparison": "对该步骤的加强。原式的二元 Möbius 和，实数根号。证明对全部正 d,e 成立，含未进入奇阶格求和的偶数。依赖 mixed_mult 和素数幂差分，未把正性设为输入。",
+    "examples": [
+      "Small.coeff_example"
+    ],
+    "test": "核对 b(3,3) 的角项及 b(2,1)、b(9,15)、b(37,1) 的正性。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.cap_bound",
+    "refs": [
+      "E:84-94"
+    ],
+    "comparison": "等价的逐对乘积界。core 是 I([r,s]) C*，cap 是两份单格权重乘 √(uv)/I(uv)。证明不要求同 top，可先用任意给定 k 去掉两端的 k 份。",
+    "examples": [
+      "Small.nonSquare31"
+    ],
+    "test": "p=31 时 h=15、g=3。单素数费用正且受正平方和控制。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.cap_exact",
+    "refs": [
+      "E:86-94"
+    ],
+    "comparison": "对该步骤的加强。在 h=g、h′=g′ 时 core 和 cap 相等，允许两端不同阶。一般 k 的结论包含原文同 top 取值。",
+    "examples": [
+      "Small.E3_example"
+    ],
+    "test": "{7,19} 的阶为 (3,3) 与 (9,9)，同一 top 包含两个交叉方向。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.Z_zero",
+    "refs": [
+      "E:40-53"
+    ],
+    "comparison": "对该步骤的加强。证明 (E3) 只须取 d,e 为 M 以内奇数，其余 Z 自动为零。S 可为 X_M 的任意子集，代入指定 top 的 row 即原文。",
+    "examples": [
+      "Small.nonSquare31"
+    ],
+    "test": "(d,e)=(2,1) 的 Z 在真实 p=31 所在截断行消失。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.E3_bound",
+    "refs": [
+      "E:40-55",
+      "E:106-106"
+    ],
+    "comparison": "对该步骤的加强。(E3) 有限截断充分界，适用于任意非负实计数 c。Tplus 用显式双重约数和及平方。c 取 E1 时得到原文，对有限面板则取实际格子数。",
+    "examples": [
+      "Small.nonSquare31",
+      "Small.positive_cut_example"
+    ],
+    "test": "p=31 的非等阶实例及超过 10⁷ 的真实 p=10000019 单点下界。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.E3_panel",
+    "refs": [
+      "E:40-53",
+      "E:59-59",
+      "E:106-106"
+    ],
+    "comparison": "与有限面板上的相应结论等价。对任意有限 V 及足够大的 M，保留原式最大权重的 (9) 费用。通过 group_cells 和 E3_bound 化成 (E3) 上界。",
+    "examples": [
+      "Small.nonSquare31"
+    ],
+    "test": "真实不等阶面板的正费用及上界。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.E3_equal_panel",
+    "refs": [
+      "E:55-55",
+      "E:94-94"
+    ],
+    "comparison": "等价的有限面板版本。每个素数自身两阶相等，不要求不同素数之间同阶。两端逐对用 cap_exact。",
+    "examples": [
+      "Small.E3_example"
+    ],
+    "test": "{7,19} 与 L=3、M=3 的完整截断分别取 64/243 与 4/27。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.E3_mono",
+    "refs": [
+      "E:48-53"
+    ],
+    "comparison": "对该步骤的加强。把极限解释为全体截断上确界的依据。对每个固定非负计数函数证明 M 递增时 Tplus 不减，包含所有 E1。",
+    "examples": [
+      "Small.E3_example"
+    ],
+    "test": "L=3 时 M 从 3 增加到 9，核对单调性及 3 处的非零值。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.plus_implies_equal",
+    "refs": [
+      "E:40-55",
+      "E:106-106"
+    ],
+    "comparison": "等价，参数化下限 L 和实数阈值 t。PlusCondition 指所有 M≥1 的上界，按原文允许上确界为无穷，逐个有限 M 推出 EqualCondition。",
+    "examples": [
+      "Small.E3_example",
+      "Small.positive_cut_example"
+    ],
+    "test": "实证非空有限截断，L=3、t=4/27 的全称估计为假。未证明开放的全称 S₊ 前提。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.plus_implies_T",
+    "refs": [
+      "E:48-55",
+      "T:41-54"
+    ],
+    "comparison": "等价的原阈值推论，11/250=44/1000。用 plus_implies_equal 和 T_iff_equal，不假设严格上确界。",
+    "examples": [
+      "Small.positive_cut_example",
+      "Small.E3_example"
+    ],
+    "test": "以 p=10000019 证原门槛以上的实际非空截断。全称输入未解，实例只验证有限归约和小门槛反例。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.E5_finite",
+    "refs": [
+      "E:110-117",
+      "E:63-67"
+    ],
+    "comparison": "对该步骤的加强。任意有限格子集、非负实计数。selfCost 的 c² 保留整个相同阶格的有序项，用其在 cellBill 中的对角子和作下界。",
+    "examples": [
+      "Small.E5_example"
+    ],
+    "test": "{7,19} 的同格费用严格正，且至多 64/243。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.E5",
+    "refs": [
+      "E:110-117",
+      "E:82-82"
+    ],
+    "comparison": "更强的有限子和形式。每个有限 S 的费用严格小于 b，故取所有有限子和的上确界至多 b。未断言上确界严格小于 b。代入 L=10⁷、b=11/250 即原命题。",
+    "examples": [
+      "Small.E5_example",
+      "Small.E7_example"
+    ],
+    "test": "有限面板下界及 N=405 的非空单格，未以实例声称证明全称 T。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.square35_lt",
+    "refs": [
+      "E:124-126"
+    ],
+    "comparison": "对该步骤的加强。对任意非负计数和单格严格费用界推出同一根号式。保留 N=5·3^k 及 k≥1，独立核验 top=5、L=5 和 I(r)=I(3)。",
+    "examples": [
+      "Small.E7_example"
+    ],
+    "test": "811 的 9、25 均有阶 405。单点计数为 1，在原阈值下验证单格费用及根号界。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.E7",
+    "refs": [
+      "E:124-126"
+    ],
+    "comparison": "与严格必要条件相同。square35 k 的两轴都是 5·3^k，E1 取 L=10⁷。只使用 T 作为显式前提。",
+    "examples": [
+      "Small.E7_example"
+    ],
+    "test": "命题的条件性保留。有限例用 811 和计数 1 验证一般式 square35_lt，未假定该小素数超过 10⁷。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.E8_finite",
+    "refs": [
+      "E:128-130"
+    ],
+    "comparison": "有限截断上的等价实数计数版本。用两个有序方向的 crossBill，相等性由核对称给出。form_dot 展开成 √(κ·b)Z 的内积，再用 Cauchy。允许在同格内拆分。",
+    "examples": [
+      "Small.E8_example"
+    ],
+    "test": "两单点面板的交叉界取等。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.E8_panels",
+    "refs": [
+      "E:128-130"
+    ],
+    "comparison": "等价的任意不交有限面板版本，M 同时容纳两部分即可。按素数分拆，不要求整格。",
+    "examples": [
+      "Small.E8_example"
+    ],
+    "test": "U={7}、V={19}，β=η=4/27，ξ=4/243，右侧恰为 64/243。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.E8",
+    "refs": [
+      "E:128-130",
+      "E:82-82"
+    ],
+    "comparison": "余量用 E1 减去实际有限面板的逐格计数，非负性由 Beyond 证明。只需在足够大的一个 M₀ 验证前缀，余项用所有有限 M 的上界。结论 TailBound 为所有有限 V 的严格界，等价于非负总和的弱界。",
+    "examples": [
+      "Small.E8_example"
+    ],
+    "test": "移除 p=7 后 19 所在格余量仍为正，实证有限拆分时 Cauchy 取等。没有假设剩余无限尾已获数值估计。"
+  },
+  {
+    "goal": "F6",
+    "name": "Grid.shape_unique",
+    "refs": [
+      "Y:7-11",
+      "Y:42-46"
+    ],
+    "comparison": "与唯一性等价。每个 Grid 用 n=gcd(h,g)、a=g/n、b=h/n 定义 shape。若任意互素数对满足两式，则只能取此值。存在性见 shape_mul_h、shape_mul_g、shape_cop，奇性由 validCell.reduced 证明。",
+    "examples": [
+      "Small.Y1_example"
+    ],
+    "test": "真实 p=31 时 (h,g)=(15,3)，对应 (a,b)=(1,5)、n=3。"
+  },
+  {
+    "goal": "F6",
+    "name": "Shape.Y1_mem",
+    "refs": [
+      "Y:7-11",
+      "Y:42-42"
+    ],
+    "comparison": "原文 cyclotomic gcd 过滤 p∤abn。与 p∤(bn)(an) 等价，复用 E1 的 cyclotomic 精确阶判别。任意 L 与正 a,b,n，实际用于奇正互素阶比。",
+    "examples": [
+      "Small.Y1_example"
+    ],
+    "test": "31 落入 (1,5;3)，7 不在 (1,1;9)。"
+  },
+  {
+    "goal": "F6",
+    "name": "Shape.Y1",
+    "refs": [
+      "Y:7-11",
+      "Y:42-42",
+      "E:5-12"
+    ],
+    "comparison": "Y1set 的基数强制转换到 ℝ，与相应阶格的 E1 完全相同。L 参数化，正 n，不另需奇性、互素性。",
+    "examples": [
+      "Small.Y1_example"
+    ],
+    "test": "C_(1,1)(9)=1，实际素数 19，排除阶只有 3 的 7。"
+  },
+  {
+    "goal": "F6",
+    "name": "Grid.shape_axes",
+    "refs": [
+      "Y:7-7",
+      "Y:42-47"
+    ],
+    "comparison": "逐项等价。exponent 是 v_q(n)，rest 是 n/q^j，c 直接定义为 ab/(αβ)。D=abn 见 shape_D。对任意素数 q 成立，包含每个 top。",
+    "examples": [
+      "Small.shape31"
+    ],
+    "test": "p=31，D=15，q=5，j=0，x=r=3。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y2",
+    "refs": [
+      "Y:12-18",
+      "Y:42-47"
+    ],
+    "comparison": "有限 M 与逐格计数版本。js 用 0 至 M 枚举，mem_js 证明上下限与原式等价。exponent_mem、exponent_inj、exponent_surj 给出与对应格子层的双射，保留 j=0。",
+    "examples": [
+      "Small.Y2_example"
+    ],
+    "test": "q=5、阶比 (1,5) 时 j=0 的权重 4/45。q=3、阶比 (1,1) 时 j=1 与 j=2 合并为 4/9。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y2_native",
+    "refs": [
+      "Y:9-18",
+      "Y:42-47"
+    ],
+    "comparison": "与对应步骤等价。Y2 代入 Y1 的原始计数，等于对相应层的 E1 乘 I(r)/H 后求和。允许任意 L，在 L=10⁷ 时为原文。",
+    "examples": [
+      "Small.Y1_example",
+      "Small.Y2_example"
+    ],
+    "test": "分别核验原生计数 1 和零指数、两种正指数的有限面板汇总。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.numerator_shape",
+    "refs": [
+      "Y:18-24",
+      "Y:47-47",
+      "E:63-66"
+    ],
+    "comparison": "等价的 (E4) 分子。先按共同轴重排四个最小值，保留 A、B 的方向，暂不分离 S 内外因子。",
+    "examples": [
+      "Small.shape31",
+      "Small.E6_example"
+    ],
+    "test": "阶比 (1,5) 的真实格与等阶 (1,1) 两种非空情形。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.cellBill_shapes",
+    "refs": [
+      "Y:12-24",
+      "Y:42-47"
+    ],
+    "comparison": "在 S 内外因子拆分前的等价重排。Gamma 此处代入完整 x,y，pairCost 计入全部同 top 有序项。对实数计数也成立，有限面板取 multiplicity。",
+    "examples": [
+      "Small.E6_example"
+    ],
+    "test": "9 截断下的 7、19 面板，双线性费用恰为 64/243。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.E6_kernel",
+    "refs": [
+      "E:117-124",
+      "Y:51-58"
+    ],
+    "comparison": "等价的 (1,1) 阶比单项。flat_exps 证明余因子的素因子小于 q 且 j≥1。I 的 lcm 恒等式和 gcd·lcm=rs 给出原核。",
+    "examples": [
+      "Small.E6_example"
+    ],
+    "test": "A₃,₁=4/9，对应 16/81 的平凡阶比核总和。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.E6_finite",
+    "refs": [
+      "E:117-124"
+    ],
+    "comparison": "固定 D≤M 的等阶子阵等式。rests 取奇数 r 且 q∤r、P⁺(r)<q。内部 largest 1 的空集上确界取 0，与原文 1 在 q≥3 下等价。exps 取 1≤j≤M 且 qʲr≤M，覆盖原文所有有限截断。",
+    "examples": [
+      "Small.E6_example"
+    ],
+    "test": "7、19 两个不同 j，共同 r=s=1，费用含两个交叉方向。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.E6_panel",
+    "refs": [
+      "E:117-124"
+    ],
+    "comparison": "等价的等阶有限面板版本，直接连接未重排的 tailBill。",
+    "examples": [
+      "Small.E6_example"
+    ],
+    "test": "{7,19} 的完整 scalar 与原费用相等。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.E6",
+    "refs": [
+      "E:117-124",
+      "E:82-82"
+    ],
+    "comparison": "更强的逐截断结论。所有 D≤M 的有限和严格小于 b，故非负上确界至多 b。每个有限组的指数和阶格均可被某个 M 同时容纳，不主张极限严格小于。",
+    "examples": [
+      "Small.E6_example"
+    ],
+    "test": "实例验证有限等阶归约，不把全称 T 当作已证。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.split_low",
+    "refs": [
+      "Y:18-28",
+      "Y:47-47"
+    ],
+    "comparison": "等价的有限正整数分解。smooth 以素因子集包含关系定义，clean 条件为 z 与 Sq 互素，均显式要求奇正且不超过 M。",
+    "examples": [
+      "Small.split_example"
+    ],
+    "test": "S=9、q=5 时，21 的分解为 3·7。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.split_unique",
+    "refs": [
+      "Y:25-28",
+      "Y:47-47"
+    ],
+    "comparison": "与对应步骤等价。给定任意两种满足支撑和互素条件的分解，因子逐一相等，故 u 含 S 内全部幂次。",
+    "examples": [
+      "Small.split_example"
+    ],
+    "test": "验证 21 的所有合法分解均为 (3,7)。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Gamma_split",
+    "refs": [
+      "Y:18-28",
+      "Y:47-47"
+    ],
+    "comparison": "逐项等价。左边把完整 x,y 代入 Γ 的公式，右边只有 S 内 u,v 以及 S 外的共同因子 e/I(e)。三个 gcd 与 inflation 在同一对上分离。",
+    "examples": [
+      "Small.split_example",
+      "Small.skew_Gamma"
+    ],
+    "test": "真实阶比 (1,5)、(9,5)，Γ(3,3)=9/4。形式值 21,21 给出 189/16。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.J_local",
+    "refs": [
+      "Y:27-32"
+    ],
+    "comparison": "对该步骤的加强。i 从 1 开始写 i+1 次幂，故覆盖原文全部 i≥2。J 1、J p 另列。对素数 2 同样成立。乘性由 J_mult 证明。",
+    "examples": [
+      "Small.coeff_single_example"
+    ],
+    "test": "算得 J(3)=5/4、J(9)=9/2、J(37)=35/2、J(27)=27/2。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.J_pos",
+    "refs": [
+      "Y:27-32"
+    ],
+    "comparison": "原式的严格正性，证明推广到所有正整数。使用素数幂差分和乘性。",
+    "examples": [
+      "Small.coeff_single_example"
+    ],
+    "test": "核对混合数 45 及两个 schedule 区段的素数。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.X_expansion",
+    "refs": [
+      "Y:25-29",
+      "Y:47-47"
+    ],
+    "comparison": "与对应步骤等价。对 X 的乘积展开一元整除反演。clean M S q 取奇正、与 Sq 互素且 ≤M 的指标。Y2 中 W 在 x>M 时为零，故未漏项。",
+    "examples": [
+      "Small.ratio_cross"
+    ],
+    "test": "在同 top 异阶比的 31、271 面板上，展开后的单方向费用为 4/405。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.outer_nonneg",
+    "refs": [
+      "Y:25-40"
+    ],
+    "comparison": "对该步骤的加强。各 u,v 的非负性。Gamma_pos、J_pos、X_nonneg 分别给出正系数和非负权重。计数函数允许任意非负实数。",
+    "examples": [
+      "Small.ratio_cross"
+    ],
+    "test": "所有外层配对非负且存在严格正项，适用于任意 M≥135。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y3pair_eq",
+    "refs": [
+      "Y:34-47"
+    ],
+    "comparison": "相同的阶比对逐个保持费用。内层 d、z、w 用 clean，外层 u、v 用 smooth，q,S 的限制不变。W 从任意输入函数形成，包含原面板。",
+    "examples": [
+      "Small.ratio_cross"
+    ],
+    "test": "(1,5) 到 (9,5) 单向费用 4/405，未乘 κ。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y3_finite",
+    "refs": [
+      "Y:34-47",
+      "T:41-54"
+    ],
+    "comparison": "与有限面板上的相应结论等价。有限 V 的等式。以实际计数逐格代替 Y1，并要求共同阶截断容纳全部 V。左侧用完整 (Y3)，右侧为原 (9) 的 schedule C 费用。",
+    "examples": [
+      "Small.Y3_example",
+      "Small.ratio_tail_nonempty"
+    ],
+    "test": "31、271 的总费用为 128/2025。10000019 验证原门槛以上的真实非空情况。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y3_native",
+    "refs": [
+      "Y:7-18",
+      "Y:34-47"
+    ],
+    "comparison": "与对应步骤等价。严格保留 Y1 的 cyclotomic gcd 输入。Y3 与原生完整截断 jointCut 的 (9) 费用相等。",
+    "examples": [
+      "Small.Y3_example"
+    ],
+    "test": "L=3、M=3 的原生截断费用为 4/27。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y3_mono",
+    "refs": [
+      "Y:34-40"
+    ],
+    "comparison": "对该步骤的加强。按共同阶截断增加的非负总费不减，适用于任意门槛 L。用 Y3_native 和有限面板包含关系证明。",
+    "examples": [
+      "Small.Y3_example"
+    ],
+    "test": "验证原生 M=3 与 M=9 的比较。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.P113",
+    "refs": [
+      "Y:3-7",
+      "Y:34-47",
+      "T:41-54"
+    ],
+    "comparison": "等价的参数族。TailBound 量化所有有限 V，RatioCondition 量化所有 M≥1。严格/非严格转换调用 tail_iff_joint 的加素数引理。",
+    "examples": [
+      "Small.Y3_example"
+    ],
+    "test": "L=3、b=4/27 时全称条件不成立，真实非空例另核对 Y3_finite。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.T_iff_ratio",
+    "refs": [
+      "Y:3-7",
+      "Y:34-47",
+      "T:41-54"
+    ],
+    "comparison": "原门槛及阈值，44/1000=11/250。与 S_ratio 的有限 M 定义等价。未断言任一侧成立。",
+    "examples": [
+      "Small.ratio_tail_nonempty",
+      "Small.Y3_example"
+    ],
+    "test": "p=10000019 的 (Y3) 严格正且包含于原门槛的完整截断，另有可逐项核验的低门槛实例。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.JS_pos",
+    "refs": [
+      "Y:51-58"
+    ],
+    "comparison": "对该步骤的加强。严格正性。outsideI S 只乘 S 外素数，JS 是 baseS 的一元 Möbius 反演。证明对任意正 d 成立，不需要奇性。",
+    "examples": [
+      "Small.coeff_single_example"
+    ],
+    "test": "验证 JS 9 在 3、9 上分别等于 2、6。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.JS_euler",
+    "refs": [
+      "Y:51-58"
+    ],
+    "comparison": "与 S 内的 Euler φ 局部修正相同。指数 i+1 覆盖全部正指数。",
+    "examples": [
+      "Small.coeff_single_example"
+    ],
+    "test": "p=3、S=9，以 Mathlib 的 Nat.totient 验证前两个素数幂。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.same_Gamma",
+    "refs": [
+      "Y:49-58"
+    ],
+    "comparison": "等价的核恒等式。分子为 (t/c)·gcd(x,y)，分母分成 I(S) 与 outsideI S。仅需互素阶比、正 x 和素数 q。",
+    "examples": [
+      "Small.Y4_example"
+    ],
+    "test": "(1,1) 和 (9,5) 的实例，后者含非平凡 S。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y4_finite",
+    "refs": [
+      "Y:49-58"
+    ],
+    "comparison": "比原文具体计数的形式更强。(Y4) 的正平方和恰等于相同阶比和 top 的全部有序项，未乘 κ。W 合并所有 j，不删除不同指数的交叉项。对任意实际计数或实数权重成立。",
+    "examples": [
+      "Small.Y4_example"
+    ],
+    "test": "两种指数 j=1,2 的同阶面板得到 16/81，271 单点异轴子阵得到 4/405。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y4_native",
+    "refs": [
+      "Y:49-58"
+    ],
+    "comparison": "原始 Y1 输入的相同阶比等式，下限参数化，L=10⁷ 恢复原文。",
+    "examples": [
+      "Small.Y4_cut"
+    ],
+    "test": "L=M=q=3、(a,b)=(1,1) 的 cyclotomic 计数给出 1/9。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.E6_square",
+    "refs": [
+      "Y:58-58",
+      "E:117-124"
+    ],
+    "comparison": "与对应步骤等价。(1,1) 阶比的 (Y4) 加权逐轮求和恰为 (E6)。C 包含任意有限面板及原生两种输入。",
+    "examples": [
+      "Small.Y4_example"
+    ],
+    "test": "两指数合并的原始 64/243 不变。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.bucket_gcd",
+    "refs": [
+      "Y:62-72"
+    ],
+    "comparison": "对该步骤的加强。依靠两条低位轴都整除 r，分别将三个 gcd 中的 y 换为 gcd(y,r)。比原式更一般，不需先固定具体阶比对。",
+    "examples": [
+      "Small.Y5_example"
+    ],
+    "test": "同一轮 31、271 的异阶比分桶以及 L=3 的原生截断。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y5_finite",
+    "refs": [
+      "Y:62-77"
+    ],
+    "comparison": "比原文具体计数的形式更强。逐格版本，第一端 A 固定，第二阶比所有格子的 c 计数可取任意实数。显式 κ、I(r)/H、Y、四数最小值和 I(d_l)，未乘第一端计数。",
+    "examples": [
+      "Small.Y5_example"
+    ],
+    "test": "第一端 p=31 到 (9,5) 组的单向费用为 16/1215。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y5_panel",
+    "refs": [
+      "Y:62-77"
+    ],
+    "comparison": "等价的任意有限面板版本。p 是固定第一端素数，原始 edge 已含 κ，按实际素数取和而非按格子。",
+    "examples": [
+      "Small.Y5_example"
+    ],
+    "test": "同 top 的不同阶比情况，在有限面板上核对单向 (9)。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.Y5_native",
+    "refs": [
+      "Y:62-77"
+    ],
+    "comparison": "与对应步骤等价。用 Y1 cyclotomic 计数的原式。右侧将同格合并为 E1 乘原核。",
+    "examples": [
+      "Small.Y5_example"
+    ],
+    "test": "M=3、L=3 的唯一原生标签取 7，含自身对角的费用为 4/27。"
+  },
+  {
+    "goal": "F6",
+    "name": "Sieve.pass_partial",
+    "refs": [
+      "Y:62-66"
+    ],
+    "comparison": "对该步骤的加强。对按素因子 q 的指数递增排序的除数表，就地 foldl 更新任意前 i 项。已更新的索引达到新精度，其余保持旧精度，证明覆盖每一步。",
+    "examples": [
+      "Small.integer_sieve"
+    ],
+    "test": "r=45，在完成 5 的一趟后验证 3 的任意前缀，按 v₃ 包含 0、1、2 三层。"
+  },
+  {
+    "goal": "F6",
+    "name": "Sieve.intermediate_nonneg",
+    "refs": [
+      "Y:66-66"
+    ],
+    "comparison": "对该步骤的加强。任意已完成的无重素数列表、任意当前趟前缀、任意有效格子均非负。非负性要求权重非负，适用于 ℤ 与 ℝ。",
+    "examples": [
+      "Small.integer_sieve"
+    ],
+    "test": "整数数组在 r=45 时含两个素数，验证所有中间值非负。"
+  },
+  {
+    "goal": "F6",
+    "name": "Sieve.compute_eq",
+    "refs": [
+      "Y:62-66"
+    ],
+    "comparison": "对该步骤的加强。整张数组的 gcd 还原定理。initialArray 是原 Z，经每个素数一趟更新得到直接按 gcd 分桶的值。可用任意加法交换群。",
+    "examples": [
+      "Small.integer_sieve"
+    ],
+    "test": "Z(3)=6，Y(3)=1、Y(15)=2、Y(45)=2。"
+  },
+  {
+    "goal": "F6",
+    "name": "Sieve.round_bounds",
+    "refs": [
+      "Y:66-66"
+    ],
+    "comparison": "与对应步骤等价。对标签先逐个向下取整再合并。分桶后的整数下界加上同一算法的标签个数给出上界。保留放大系数 K，结论针对放大后的质量。",
+    "examples": [
+      "Small.duplicate_labels"
+    ],
+    "test": "两个同 y 标签各重 11/3，K=2 时数组区间 [14,16] 包含放大后质量 44/3。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.array_panel",
+    "refs": [
+      "Y:62-77"
+    ],
+    "comparison": "与对应步骤等价。将 Y5_panel 左侧替换为实际排序更新后的数组，右侧仍是 (9) 的实素数费用。",
+    "examples": [
+      "Small.Y5_example"
+    ],
+    "test": "异阶比方向及原生单格的两项检查。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.directions",
+    "refs": [
+      "Y:72-77"
+    ],
+    "comparison": "与对应步骤等价。两种方向以有序形状对的 Finset 表示，同阶比时自动去重，不同阶比才乘二。",
+    "examples": [
+      "Small.directions_example"
+    ],
+    "test": "不同阶比总费 32/1215，同阶比 (1,1) 总费 64/243。"
+  },
+  {
+    "goal": "F6",
+    "name": "Ratio.via_array",
+    "refs": [
+      "Y:62-79"
+    ],
+    "comparison": "与对应步骤等价。所有轮和有序阶比汇总的正确性推论。用实际计算出的 Z→Y 数组恢复逐格费用。",
+    "examples": [
+      "Small.Y5_example"
+    ],
+    "test": "31、271 的含全部方向与对角的总费 128/2025。"
+  },
+  {
+    "goal": "F6",
+    "name": "interval_price",
+    "refs": [
+      "E:22-38"
+    ],
+    "comparison": "对该步骤的加强。阶梯和与实积分对照的单个区间。对任意非负端点 t 和任意实权重 w，证明可积及积分 wt，含 t=0。",
+    "examples": [
+      "Small.leb_example",
+      "Small.actual_tail_nonempty"
+    ],
+    "test": "重复断点 3、2、2 的平方积分为 51。{7,19} 面板在 M=9 时的 (E2) 真积分为 64/243，L=3、M=3 的两种原生截断都为 4/27。另有 p=10000019 的实际尾部单点。"
+  },
+  {
+    "goal": "F6",
+    "name": "stair_lebesgue",
+    "refs": [
+      "E:22-38",
+      "E:63-80"
+    ],
+    "comparison": "等价。对任意非负端点和实权重，先证明平方在 [0,∞) 上 Lebesgue 可积，再用有限和展开证明积分等于原文指定的有理断点阶梯和。允许重复断点。",
+    "examples": [
+      "Small.leb_example",
+      "Small.actual_tail_nonempty"
+    ],
+    "test": "重复断点 3、2、2 的平方积分为 51。{7,19} 面板在 M=9 时的 (E2) 真积分为 64/243，L=3、M=3 的两种原生截断都为 4/27。另有 p=10000019 的实际尾部单点。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.U_integral",
+    "refs": [
+      "E:22-38"
+    ],
+    "comparison": "与对应步骤等价。逐个求和指标证明原文 U² 的 Lebesgue 积分等于 AC.Energy.integral。允许零重数和额外的有限阶格，无积分换序前提。",
+    "examples": [
+      "Small.leb_example",
+      "Small.actual_tail_nonempty"
+    ],
+    "test": "重复断点 3、2、2 的平方积分为 51。{7,19} 面板在 M=9 时的 (E2) 真积分为 64/243，L=3、M=3 的两种原生截断都为 4/27。另有 p=10000019 的实际尾部单点。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.Jreal_eq",
+    "refs": [
+      "E:22-38"
+    ],
+    "comparison": "与对应步骤等价。在固定 M 内，使用实积分的 Jreal 与采用原文有限阶梯和的 J 逐项相等。此处未对无穷带符号的和作任何交换。",
+    "examples": [
+      "Small.leb_example",
+      "Small.actual_tail_nonempty"
+    ],
+    "test": "重复断点 3、2、2 的平方积分为 51。{7,19} 面板在 M=9 时的 (E2) 真积分为 64/243，L=3、M=3 的两种原生截断都为 4/27。另有 p=10000019 的实际尾部单点。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.E2_lebesgue",
+    "refs": [
+      "E:22-38",
+      "E:59-82",
+      "T:41-54"
+    ],
+    "comparison": "与有限面板上的相应结论等价。逐面板的 (E2) 实积分版本。M 只须容纳 V，重数取该面板的实际阶格计数，结论为原始 schedule C 全费用。",
+    "examples": [
+      "Small.leb_example",
+      "Small.actual_tail_nonempty"
+    ],
+    "test": "重复断点 3、2、2 的平方积分为 51。{7,19} 面板在 M=9 时的 (E2) 真积分为 64/243，L=3、M=3 的两种原生截断都为 4/27。另有 p=10000019 的实际尾部单点。"
+  },
+  {
+    "goal": "F6",
+    "name": "Energy.T_iff_integral",
+    "refs": [
+      "E:22-38",
+      "E:55-55",
+      "T:41-54"
+    ],
+    "comparison": "等价。使用真实 Lebesgue 积分的全部有限 M 非严格界与 T 的逐个有限面板严格界双向等价。没有把上确界改成严格界。",
+    "examples": [
+      "Small.leb_example",
+      "Small.actual_tail_nonempty"
+    ],
+    "test": "重复断点 3、2、2 的平方积分为 51。{7,19} 面板在 M=9 时的 (E2) 真积分为 64/243，L=3、M=3 的两种原生截断都为 4/27。另有 p=10000019 的实际尾部单点。"
+  },
+  {
+    "goal": "F6",
+    "name": "cutoff_iff_limit",
+    "refs": [
+      "E:50-55",
+      "Y:34-40"
+    ],
+    "comparison": "通用实分析步骤。对单调实序列，全部 M≥1 的弱上界等价于存在满足该界的有限实极限。若上确界为无穷大，两侧均为假。",
+    "examples": [
+      "Small.limit_both",
+      "Small.leb_example"
+    ],
+    "test": "在 {7,19} 上，(E2)、(E3)、(Y3) 三个序列的实极限都是 64/243。原生下限 L=3 时，(E3) 不存在 ≤4/27 的实极限。实例未声称解决原门槛下的无穷估计。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.E3_limit",
+    "refs": [
+      "E:40-55"
+    ],
+    "comparison": "等价。将有限截断的界写为原文的实极限形式，存在量词是为了排除无穷上确界。证明使用已证的 E3_mono 与 E1_nonneg。",
+    "examples": [
+      "Small.limit_both",
+      "Small.leb_example"
+    ],
+    "test": "在 {7,19} 上，(E2)、(E3)、(Y3) 三个序列的实极限都是 64/243。原生下限 L=3 时，(E3) 不存在 ≤4/27 的实极限。实例未声称解决原门槛下的无穷估计。"
+  },
+  {
+    "goal": "F6",
+    "name": "Positive.E3_limit_panel",
+    "refs": [
+      "E:40-55",
+      "E:84-106"
+    ],
+    "comparison": "与有限面板上的相应结论等价。有限版本。任意面板的正系数截断从某处起恒等于所有有序对上的几何平均包络。没有在异阶情形将包络误当作原始费用。",
+    "examples": [
+      "Small.limit_both",
+      "Small.leb_example"
+    ],
+    "test": "在 {7,19} 上，(E2)、(E3)、(Y3) 三个序列的实极限都是 64/243。原生下限 L=3 时，(E3) 不存在 ≤4/27 的实极限。实例未声称解决原门槛下的无穷估计。"
+  },
+  {
+    "goal": "F6",
+    "name": "E2_Y3",
+    "refs": [
+      "E:22-38",
+      "Y:34-47"
+    ],
+    "comparison": "以任意下限 L 和共同阶截断 M 逐个比较原生 (E2)、(Y3)，证明两者相同。没有另加假设。",
+    "examples": [
+      "Small.limit_both",
+      "Small.leb_example"
+    ],
+    "test": "在 {7,19} 上，(E2)、(E3)、(Y3) 三个序列的实极限都是 64/243。原生下限 L=3 时，(E3) 不存在 ≤4/27 的实极限。实例未声称解决原门槛下的无穷估计。"
+  },
+  {
+    "goal": "F6",
+    "name": "E2_Y3_panel",
+    "refs": [
+      "E:22-38",
+      "Y:34-47",
+      "T:41-54"
+    ],
+    "comparison": "与有限面板上的相应结论等价。任意固定有限面板用自己的实际重数，(E2) 的实积分和 (Y3) 的正系数配对在 M 足够大后均恒等于原 (9) 费用。",
+    "examples": [
+      "Small.limit_both",
+      "Small.leb_example"
+    ],
+    "test": "在 {7,19} 上，(E2)、(E3)、(Y3) 三个序列的实极限都是 64/243。原生下限 L=3 时，(E3) 不存在 ≤4/27 的实极限。实例未声称解决原门槛下的无穷估计。"
+  },
+  {
+    "goal": "F6",
+    "name": "T_iff_limits",
+    "refs": [
+      "E:22-38",
+      "E:55-55",
+      "Y:34-47",
+      "T:41-54"
+    ],
+    "comparison": "等价。存在同一个 l≤11/250，使两种完整有限截断均收敛至 l。利用 (Y3) 的单调性和逐 M 的恒等式，保留所有自配对及严格的逐面板 T。",
+    "examples": [
+      "Small.limit_both",
+      "Small.leb_example"
+    ],
+    "test": "在 {7,19} 上，(E2)、(E3)、(Y3) 三个序列的实极限都是 64/243。原生下限 L=3 时，(E3) 不存在 ≤4/27 的实极限。实例未声称解决原门槛下的无穷估计。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.beta_pos_iff",
+    "refs": [
+      "M:4-7",
+      "M:22-33",
+      "R:10-11"
+    ],
+    "comparison": "等价。β 完全由有序两平方解数除以正模数定义。此处允许任意正整数模数，正性等价于存在解。",
+    "examples": [
+      "Small.two_counts"
+    ],
+    "test": "模 8 余数 1 有 16 解，余数 3 无解。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.coset_beta",
+    "refs": [
+      "R:10-11",
+      "M:4-4"
+    ],
+    "comparison": "对该步骤的加强。有限模数上的一般计数引理。任一小模 d 的单个同余类经过等权双射取样，模 n 的 β 平均恰为模 d 的 β。R4 使用的是其素数幂特例，这里不假设所需的幂轨道均匀性。",
+    "examples": [
+      "Small.two_coset"
+    ],
+    "test": "模 32 的四个相位给出 β 平均 2。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.period9",
+    "refs": [
+      "A:49-49"
+    ],
+    "comparison": "等价的各有限层表述。由幂差的 2-adic 赋值得到精确周期 2^(k−3)，自然数减法在零截断。",
+    "examples": [
+      "Small.two_periods"
+    ],
+    "test": "模 64，9 的阶为 8。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.period25_two",
+    "refs": [
+      "A:49-49"
+    ],
+    "comparison": "等价的各有限层表述。用 25 的精确周期给出所有层上的生成性。",
+    "examples": [
+      "Small.two_periods"
+    ],
+    "test": "模 64，25 的阶为 8。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.two_uniform",
+    "refs": [
+      "P:154-154",
+      "A:49-49"
+    ],
+    "comparison": "逐个有限投影的均匀分布公式，比两个半指数同时平均更强。固定 a，只平均 b，每个符合模 8 中心的 z 恰取概率 8/2^k，其余为零。原文的 Haar 语句只使用这些有限投影。",
+    "examples": [
+      "Small.two_coset"
+    ],
+    "test": "模 32，c=(0,0)，a=1，z=10 的概率为 1/4。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.mass2_fixed",
+    "refs": [
+      "R:11-11",
+      "A:49-49"
+    ],
+    "comparison": "更强。对每个固定的半指数 a 都成立，浅层 k=0,1,2 也适用。",
+    "examples": [
+      "Small.two_coset"
+    ],
+    "test": "模 32，A=3，固定 a=1。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.L2_two",
+    "refs": [
+      "R:11-11",
+      "A:49-49"
+    ],
+    "comparison": "等价。mass2 为两个精确半周期上的均匀均值，Supports2 直接量化非负半指数上的 β 正性。centers 与 table_eight 分别核对四个中心及质量表的全部项。",
+    "examples": [
+      "Local.centers",
+      "Local.table_eight",
+      "Small.two_high"
+    ],
+    "test": "模 32 的 (0,0) 类对 A=3 质量为 2，对 A=5 质量为零。另列完整表。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.L2_two_low",
+    "refs": [
+      "R:11-11"
+    ],
+    "comparison": "对该步骤的加强。包含原文的低精度全部支撑条件，还计算了 k≤2 的质量。k=0 表示模 1。",
+    "examples": [
+      "Small.two_shallow",
+      "Local.table_eight"
+    ],
+    "test": "A=5 的 (0,0) 类在 k=1 存活、k=2 被排除。A=4 在 k=2 存活。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.two_pattern",
+    "refs": [
+      "A:49-49",
+      "P:155-155"
+    ],
+    "comparison": "等价。只依赖 A 模 8，奇偶用其标准代表元的余数表达。x 奇时恰杀掉指定 i 一整行，偶时恰杀一个 class。",
+    "examples": [
+      "Small.two_rows"
+    ],
+    "test": "A=5 杀掉第一坐标为 0 的行，A=4 只杀 (0,1)。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.choose_two",
+    "refs": [
+      "R:13-13",
+      "A:49-49"
+    ],
+    "comparison": "更强。给定任意第二个 parity，可选同一个第一 parity，使所有精度分别有正支撑，允许各精度的见证相位不同。",
+    "examples": [
+      "Small.two_rows"
+    ],
+    "test": "取 A=5、j=1。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.support2_cylinder",
+    "refs": [
+      "A:49-49",
+      "R:13-13"
+    ],
+    "comparison": "等价的有限圆柱陈述。两个半指数各自只需指定模 2^(k−3) 的一个剩余类，均为正密度。与奇周期的同步由后续 CRT 证明。",
+    "examples": [
+      "Small.two_cylinder"
+    ],
+    "test": "模 32，A=3 的好相位沿模 4 的直积类保持。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.beta_unit",
+    "refs": [
+      "R:9-9",
+      "M:36-48"
+    ],
+    "comparison": "对该步骤的加强。P1 用到的局部充分条件。每个奇素数处，残差模 p 非零时所有精度均有正支撑。由模 p 的两平方表示逐位提升。",
+    "examples": [
+      "Small.odd_lifts"
+    ],
+    "test": "p=7、残差 −3，所有 k。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.beta_split",
+    "refs": [
+      "R:13-13",
+      "M:36-48"
+    ],
+    "comparison": "与 P1 所用的分裂素数正性等价。直接证明 P1 省略的分裂奇素数情形。p≡1 mod 4 时每个残差都可表示，含 p=5 以及模 p 为零的残差。",
+    "examples": [
+      "Small.odd_lifts"
+    ],
+    "test": "p=5、残差 125，所有 k。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.beta_inert",
+    "refs": [
+      "R:9-9",
+      "M:36-48"
+    ],
+    "comparison": "点态零判据等价，另含 p=3 与模 1。Exact p t a 表示 p^t 整除 a 且 p^(t+1) 不整除 a，零残差没有有限精确赋值。未使用 tame class 失败的更强假设。",
+    "examples": [
+      "Small.odd_threshold",
+      "Small.odd_lifts"
+    ],
+    "test": "残差 27 在模 27 有解、模 81 无解，残差 0 在模 81 有解。残差 49 在所有 7 幂都有解。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.bad_fibre",
+    "refs": [
+      "R:9-9",
+      "P:153-153",
+      "A:45-45"
+    ],
+    "comparison": "对该步骤的加强。L1 中 P1 所需的包含关系，加上失败必有 k≥2。只推出属于固定 A 的 fibre，未声称给定 lift 时逆命题成立。",
+    "examples": [
+      "Small.seven_point"
+    ],
+    "test": "同一模 7 纤维中 A=9 和 A=51 在模 49 有不同的支撑。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.period25_three",
+    "refs": [
+      "A:50-50",
+      "R:11-11"
+    ],
+    "comparison": "与对应步骤等价。匹配 parity 对应半指数的精确周期，对所有 k 直接证明 25^a=1 当且仅当 3^(k−1) 整除 a。",
+    "examples": [
+      "Small.two_periods"
+    ],
+    "test": "模 81 的 25 阶为 27。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.mass3_eq",
+    "refs": [
+      "A:50-50",
+      "R:11-11"
+    ],
+    "comparison": "等价。Matches A j 即 A 模 3 等于 5^j，三整除 A 时两个 parity 都不匹配。均值定义取半指数的精确周期。",
+    "examples": [
+      "Small.three_safe_examples",
+      "Small.three_deep"
+    ],
+    "test": "模 243 有两种安全情形，模 81 另验匹配类。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.L2_three_safe",
+    "refs": [
+      "R:11-11",
+      "A:50-50"
+    ],
+    "comparison": "等价。逐个非负半指数的正性与精确均值同时陈述。",
+    "examples": [
+      "Small.three_safe_examples"
+    ],
+    "test": "模 243 检验 A=1、j=1 不匹配与 A=3、j=0 时的全支撑及 4/3 均值。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.three_point",
+    "refs": [
+      "R:11-11",
+      "A:50-50"
+    ],
+    "comparison": "等价。任取满足幂同余的非负半指数 b₀，diff5 是两个完整指数的整数差。零差不能有有限精确赋值。t+2≤k 用以表达整数意义下的 t≤k−2。",
+    "examples": [
+      "Small.three_deep"
+    ],
+    "test": "模 81，中心 b₀=1，b=0、10 失败，b=1、4 存活。含负差与零差。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.L2_three",
+    "refs": [
+      "R:11-11",
+      "A:50-50"
+    ],
+    "comparison": "等价。给出匹配中心、坏点、坏比例及条件质量。badFraction3 直接平均失败指示函数。非负整数幂 (1/9)^(k/2) 等于 9 的负 floor(k/2) 次幂。证明先按精确赋值分割互斥圆柱，再求有限几何和。",
+    "examples": [
+      "Small.three_first",
+      "Small.three_deep"
+    ],
+    "test": "k=1 时坏比例为零，k=4 为 20/27。两者质量都是 1/3。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.f_congr",
+    "refs": [
+      "P:46-48",
+      "M:4-7",
+      "M:83-99"
+    ],
+    "comparison": "等价的代表元无关性。f 使用整数 A 表达，投影到各 p^k 后再计算。h 是 A 与 B 在 ZMod q 相等。",
+    "examples": [
+      "Small.witness120"
+    ],
+    "test": "模 120 的 50 与 −70 得到同一个 profile 值。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.summand_mul",
+    "refs": [
+      "M:6-7",
+      "M:83-99"
+    ],
+    "comparison": "与对应步骤等价。精确重写互素模数下的逐点局部因子乘积。两边使用同一对指数，没有分离相关的期望。",
+    "examples": [
+      "Small.witness120",
+      "Small.periods120"
+    ],
+    "test": "模 120 按 8、3、5 分解后计算得到 7π/15，周期为 4、2。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.f_pos_iff",
+    "refs": [
+      "M:4-7",
+      "M:59-80",
+      "M:83-99",
+      "R:13-13"
+    ],
+    "comparison": "正性等价。真实 f 是 π 乘以两个 lcm 周期上的有序两平方解密度乘积的均值。零掉 p 整除底数的项指 T 而非 β，含指数零。右侧要求同一对非负指数逐 prime 存活，由周期性可回到有限范围。",
+    "examples": [
+      "Small.witness120",
+      "Small.positive120"
+    ],
+    "test": "q=120、A=50 的值和共同见证，以及所有整数 A 的正性。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.LP_iff",
+    "refs": [
+      "P:46-48"
+    ],
+    "comparison": "等价。LP 对正模数和 ZMod q 量化，等价的整数表述方便在不同精度沿用同一 A。",
+    "examples": [
+      "Small.positive120"
+    ],
+    "test": "q=120 的全部整数目标均为正。"
+  },
+  {
+    "goal": "F7",
+    "name": "Small.minimum120",
+    "refs": [
+      "A:70-70",
+      "M:83-99"
+    ],
+    "comparison": "等价。核验模型的整个最小值及取等集合。raw120 仅通过内核约化有限和求值，F120 将其连接到原始定义。",
+    "examples": [
+      "Small.witness120"
+    ],
+    "test": "50 是取等余数，f=7π/15。"
+  },
+  {
+    "goal": "F7",
+    "name": "Small.moments120",
+    "refs": [
+      "A:70-70"
+    ],
+    "comparison": "等价。期望按 ZMod 120 均匀平均，二阶矩对 F 求平方。",
+    "examples": [
+      "Small.raw120"
+    ],
+    "test": "全部 120 个计数之和与平方和分别为 14400、1926000。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.InertMod.period_odd",
+    "refs": [
+      "R:12-12",
+      "A:27-28"
+    ],
+    "comparison": "与对应步骤等价。原文截断需要的周期事实。显式处理正的 m、任意惰性素数幂与空积。用 Euler 定理和逐素数幂投影证明 ord_m(25) 为奇数。",
+    "examples": [
+      "Small.depths"
+    ],
+    "test": "m=1、49、19 的阶为 1、21、9，三进赋值为 0、1、2。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.f_resample",
+    "refs": [
+      "R:12-12",
+      "M:59-80",
+      "M:83-99"
+    ],
+    "comparison": "对该步骤的加强。固定同一目标的通用有限平均恒等式。若按任一有限非空等权步长族平移第二指数后逐点化为另一模数的 integrand，则真实 f 相等。截断中这条逐点等式分别由两个素数的轨道均匀性证明。",
+    "examples": [
+      "Small.trim_power"
+    ],
+    "test": "m=49，2、3 的深度从 4、4 缩至 3、2，全部整数目标。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.L2_truncate",
+    "refs": [
+      "R:12-12"
+    ],
+    "comparison": "等价。InertMod m 要求 m 非零且每个素因子均为大于 3 的惰性素数。depthM 为 ord_m(25) 的 3-adic 赋值，m=1 时取 0。左右 f 按定义投影同一整数 A。",
+    "examples": [
+      "Small.trim_empty",
+      "Small.trim_power",
+      "Small.trim_both"
+    ],
+    "test": "m=1、49、19，分别核验 3 处深度截到 1、2、3。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.L2_truncate_pos",
+    "refs": [
+      "R:12-12"
+    ],
+    "comparison": "等价。自然数除法 (h+1)/2 等于 ceil(h/2)。先做数值截断，再用点态奇赋值判据证明多一层奇精度无法增加失败。",
+    "examples": [
+      "Small.trim_empty",
+      "Small.trim_both",
+      "Small.trim_witness"
+    ],
+    "test": "m=1 时删掉 3 处，m=19 时从深度 5 截至 2，A=2 有明确正支撑。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.mem_active",
+    "refs": [
+      "R:13-13"
+    ],
+    "comparison": "等价。IP 已含 p>3、素性和惰性。正 q 的活跃集合只保留平方整除者。",
+    "examples": [
+      "Small.panelQ"
+    ],
+    "test": "2^5·3^3·5²·7²·19²·11 只留下 7、19。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.glue",
+    "refs": [
+      "R:13-13",
+      "A:49-49"
+    ],
+    "comparison": "稍强。量化任意有限 V 和任意 targets。分别对两个半指数拼接一个 2 幂同余类和所有奇周期，保留同一对相位。",
+    "examples": [
+      "Small.jointQ"
+    ],
+    "test": "A=2，c=(0,0)，(0,0) 同时落入两个纤维，但存在一对避开两者且在模 32 存活的半指数。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.synchronize",
+    "refs": [
+      "R:13-13"
+    ],
+    "comparison": "等价于 P1 的构造步骤。只要求在 q 对应的 2 处深度有支撑，3 处选不匹配的整条 parity。所得同一对真实非负指数同时满足所有素数幂。",
+    "examples": [
+      "Small.jointQ"
+    ],
+    "test": "测试模数同时含 2、3、5、深层的 7 与 19 以及浅层的 11。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.P1_positive",
+    "refs": [
+      "R:13-13",
+      "A:52-52"
+    ],
+    "comparison": "与对应步骤等价。原文的正向构造。Safe 要求同一 parity 在 2 处每个精度各有支撑，且在 3 处整条不匹配。safe_exists 无条件给出这样的类。",
+    "examples": [
+      "Small.jointQ"
+    ],
+    "test": "上述非空活跃面板、A=2，验出严格正性。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.P1_alternative",
+    "refs": [
+      "R:13-13",
+      "P:155-155"
+    ],
+    "comparison": "等价的析取形式。任意目标先选一个全精度安全类，再得 f>0 或该类被覆盖。用 f 非负及安全类总存在可恢复零值版本。",
+    "examples": [
+      "Small.jointQ",
+      "Small.composeQ"
+    ],
+    "test": "在同一测试面板构造正支，任意 A。没有假设或构造真实零值。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.P1",
+    "refs": [
+      "R:13-13",
+      "A:52-52",
+      "P:54-54"
+    ],
+    "comparison": "正向，强在安全性对所有精度成立。每个目标固定为 A 在该素数的投影。末项对所有非负半指数的覆盖由 covered_iff 等价于覆盖完整有限 lcm 环面。未断言逆向。",
+    "examples": [
+      "Small.jointQ",
+      "Small.composeQ"
+    ],
+    "test": "零值前提本身会排除 (N)，未找到也未声称有这样的实例。以等价的 P1_alternative 和 P1_positive 核验非空安全类与正支。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.P1_panel",
+    "refs": [
+      "R:13-13",
+      "A:56-57"
+    ],
+    "comparison": "对该步骤的加强。有限局部版本。任意覆盖 q 的活跃素数集的面板 V 上的全称非覆盖，足以推出该 q 的所有目标正性。",
+    "examples": [
+      "Small.panelQ",
+      "Small.composeQ"
+    ],
+    "test": "V={7,19}，由 F5 的非空旧、新面板例子得所有输出为正。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.N_implies_LP",
+    "refs": [
+      "R:13-13",
+      "A:56-57",
+      "P:46-48",
+      "P:54-54"
+    ],
+    "comparison": "等价。NoCover 量化全部有限惰性素数集、parity 与 targets。LP 量化全部正 q 和 ZMod q。无 H1/H2 或数值假设。",
+    "examples": [
+      "Small.panelQ",
+      "Small.composeQ"
+    ],
+    "test": "全称前提 (N) 是原开放命题。核验 P1_panel 针对真实非空面板及所有输出的实例，不把开放前提视作已证。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.tail_implies_LP",
+    "refs": [
+      "D:393-418",
+      "T:41-54",
+      "R:13-13"
+    ],
+    "comparison": "与两步合成的条件推论等价。F5 与 P1 的直接合成。大截断的 OldCertificate 与 TailCondition 均为显式前提，前者取统一覆盖所有相关完整历史的版本。",
+    "examples": [
+      "Small.restricted_tail",
+      "Small.composeQ"
+    ],
+    "test": "使用同一个参数化拼接定理，在截断 7、面板 {7,19} 得到测试模数全部目标的正性。全称假设未验证。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.unique_class",
+    "refs": [
+      "R:16-16"
+    ],
+    "comparison": "对该步骤的加强。给出唯一剩余类，覆盖每个整数代表，含负整数。模数是面板中 p² 的乘积，crtRep 是小于模数的非负代表。不同性由有限集和 IP 的值相同即相等保证。",
+    "examples": [
+      "Small.crt_numbers"
+    ],
+    "test": "模 49 取 9、模 361 取 23，合为模 17689 的 7604。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.obstruction_iff",
+    "refs": [
+      "R:16-16"
+    ],
+    "comparison": "与对应步骤等价。精确赋值 1 对模 p² 代表元的选择不变。使用有符号整数残差及原始幂，不用 eventual powers。",
+    "examples": [
+      "Small.crt_numbers",
+      "Small.integer_pair_at_7604"
+    ],
+    "test": "n=7604 时两个剩余类各排除一对指数。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.integer_point",
+    "refs": [
+      "R:16-16"
+    ],
+    "comparison": "逐对指数的更强结论。允许有符号的 n、a、b，任一惰性素数已有精确赋值 1 即可。直接由两平方和不可能有奇赋值一并处理所有残差符号。",
+    "examples": [
+      "Small.integer_pair_at_7604"
+    ],
+    "test": "具体验证 n=7604 下的指数对 (0,0)、(1,0)。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.integer_CRT_for",
+    "refs": [
+      "R:16-16"
+    ],
+    "comparison": "原推论的参数化加强。任意指数对集合 S 上的假设可推出整条剩余类上这些指数对均不可能表示。取 S 恒真即得全部非负指数的版本。",
+    "examples": [
+      "Small.integer_pairs",
+      "Small.two_obstructions"
+    ],
+    "test": "S={(0,0),(1,0)}，两素数轮流给出障碍。明确证明 (0,1) 没有被这组 lifts 排除。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.integer_CRT",
+    "refs": [
+      "R:16-16",
+      "P:26-30"
+    ],
+    "comparison": "更强。保留对每个非负指数对的全称假设，joint-nonregular 不是从赋值 1 推出整数反例所必需的条件。结论与 Sun 表示的否定相同。",
+    "examples": [
+      "Small.crt_numbers",
+      "Small.integer_pairs",
+      "Small.two_obstructions"
+    ],
+    "test": "未给出全称覆盖实例，它本身将产生整数反例。非空实例核验同一参数化证明在两个实际指数对上的全部环节。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.genuine_integer_CRT",
+    "refs": [
+      "R:16-16",
+      "P:26-30",
+      "P:56-56"
+    ],
+    "comparison": "与 R4 整数 CRT 推论等价。作为 integer_CRT 的特例，显式保留 genuine joint-nonregular 条件，即模 p² 两个 (p−1) 次幂都等于 1。前一加强版显示此条件在已有全称赋值假设后无需调用。",
+    "examples": [
+      "Small.crt_numbers",
+      "Small.integer_pairs"
+    ],
+    "test": "原文没有给出已知 genuine 素数。实例使用 7 和 19 以及两个指数对，只核验强化版的 CRT 机制。未将其称为 genuine 或全称反例。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.raise_congr",
+    "refs": [
+      "R:9-9",
+      "A:42-43",
+      "R:16-16"
+    ],
+    "comparison": "只给出对应的模平方步骤。模 p 相等的整数的 p 次幂模 p² 相等，精度恰用到二阶整除性。作为构造 τ mod p² 的基础引理。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.tame_nat",
+    "refs": [
+      "R:9-9",
+      "A:42-43",
+      "R:16-16"
+    ],
+    "comparison": "只给出对应的模平方步骤。有限精度版本。任意自然数代表的 p 次幂均给出同一个模 p² 的 tame lift。无需 p-adic 极限。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.lift_counts",
+    "refs": [
+      "R:9-9",
+      "A:42-43",
+      "R:16-16"
+    ],
+    "comparison": "对该步骤的加强。原文按 tame classes 计数。这里直接把全部候选坏值包含在非零第一坐标 a 映出的 tame(a)+tame(z−a) 内。得到至多 p−1 个排除值，模 p 的每个剩余类恰有 p 个 lift。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.spare",
+    "refs": [
+      "R:9-9",
+      "A:42-43",
+      "R:16-16"
+    ],
+    "comparison": "更强的有限抽屉结论。一次选择一个 r 避开全部非零 a 的 tame 和，故兼顾所有 parity。还没有使用 jointNR。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.exact_iff",
+    "refs": [
+      "R:9-9",
+      "A:42-43",
+      "R:16-16"
+    ],
+    "comparison": "等价。整数差恰有一次 p 因子当且仅当模 p 命中且模 p² 未命中，含零和负差。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.tame_test",
+    "refs": [
+      "R:9-9",
+      "A:42-43",
+      "R:16-16"
+    ],
+    "comparison": "先限于指定的指数，弱于 genuine 情形下的全指数结论。有限的充分条件。给定一个未排除的输出 lift，指数取 p 的倍数时可在任意惰性素数上用整个普通 fibre 精确判定赋值 1。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.tame_lift",
+    "refs": [
+      "R:9-9",
+      "A:42-43",
+      "R:16-16"
+    ],
+    "comparison": "先限于指定的指数，弱于 genuine 情形下的全指数结论。固定模 p²，把原文 tame 和写成 3^(px)+5^(py)，对全部惰性素数和目标选出一个共用 lift。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.scale_test",
+    "refs": [
+      "R:9-9",
+      "A:42-43",
+      "R:16-16"
+    ],
+    "comparison": "先限于指定的指数，弱于 genuine 情形下的全指数结论。实例的验证引理。若两个 e 次幂模 p² 均等于各自 p 次幂，指数同时扩大为 e 倍时保留同一判据。该有限计算只检验 tame 步骤。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.L1_lift",
+    "refs": [
+      "R:9-9",
+      "R:16-16",
+      "A:42-43",
+      "A:56-57"
+    ],
+    "comparison": "等价于 R4 修正版 L1 在 genuine 素数上的共同 lift 结论。使用两条 p−1 次幂模 p² 为 1，从而去掉指数中的 p 倍数。此处只论赋值 1，不主张高精度的一般 converse。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence",
+      "Small.tame_CRT"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。并证明每个 parity 都有未被排除的指数对。该例检验共用 lift 和 CRT 的有限部分，不提供 genuine 素数或全覆盖。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.all_parities",
+    "refs": [
+      "R:9-9",
+      "R:16-16",
+      "A:42-43",
+      "A:56-57"
+    ],
+    "comparison": "与对应步骤等价。L1(c) 的有限面板版本。先对每个 p、固定输出 z_p 选 r_p，然后才量化四个 classes 和全部非负半指数。每个素数只用一个 lift。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence",
+      "Small.tame_CRT"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。并证明每个 parity 都有未被排除的指数对。该例检验共用 lift 和 CRT 的有限部分，不提供 genuine 素数或全覆盖。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.cover_iff",
+    "refs": [
+      "R:9-9",
+      "R:16-16",
+      "A:42-43",
+      "A:56-57"
+    ],
+    "comparison": "等价的量词整理。给定各点的 fibre 与赋值 1 对应关系，全体非负整数指数对的覆盖等价于同一组 targets 覆盖四种 parity。一般系数 e 用来检验有限实例，原文取 e=1。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence",
+      "Small.tame_CRT"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。并证明每个 parity 都有未被排除的指数对。该例检验共用 lift 和 CRT 的有限部分，不提供 genuine 素数或全覆盖。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.CRT_from_all_classes",
+    "refs": [
+      "R:9-9",
+      "R:16-16",
+      "A:42-43",
+      "A:56-57"
+    ],
+    "comparison": "与两步合成的条件推论等价。R4 L1(c) 和整数 CRT 两条结论的合成。使用同一组 targets 在四个 classes 上全部覆盖以及 genuine 性质作为前提。没有主张单 class converse。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence",
+      "Small.tame_CRT"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。并证明每个 parity 都有未被排除的指数对。该例检验共用 lift 和 CRT 的有限部分，不提供 genuine 素数或全覆盖。"
+  },
+  {
+    "goal": "F7",
+    "name": "IntCRT.no_obstructions",
+    "refs": [
+      "R:9-9",
+      "R:16-16",
+      "A:42-43",
+      "A:56-57"
+    ],
+    "comparison": "强于只对 genuine 素数作此判断。由赋值 1 必须命中普通 fibre 推出的逆否检查。若任一 parity 有共同避点，给定 lifts 不可能排除全部指数。无须 genuine 假设。",
+    "examples": [
+      "Small.tame_panel",
+      "Small.scaled_equivalence",
+      "Small.tame_CRT"
+    ],
+    "test": "模 49 的 9 与模 361 的 23 分别投影到模 7 的 2 和模 19 的 4。两个素数均非 jointNR。Lean 验证底数 3、5 在共同倍率 1729 下的幂同余条件，逐个指数对给出双向判据。并证明每个 parity 都有未被排除的指数对。该例检验共用 lift 和 CRT 的有限部分，不提供 genuine 素数或全覆盖。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.depth_three",
+    "refs": [
+      "A:42-45",
+      "R:9-9",
+      "R:18-21"
+    ],
+    "comparison": "对该步骤的加强。R4 对 L1 第 45 行的精度修正。把模 p² 的命中写成 p²∣a。对任意惰性 p 和深度 k≤3 都有正支撑，含低精度。",
+    "examples": [
+      "Small.precision7"
+    ],
+    "test": "取 p=7、A=345、α=β=0，残差 343 同时在模 49 和模 343 有正支撑。"
+  },
+  {
+    "goal": "F7",
+    "name": "Local.depth_four",
+    "refs": [
+      "A:42-45",
+      "R:9-9",
+      "R:18-21"
+    ],
+    "comparison": "对该步骤的加强。按 R4 明示的 valuation 3 例子，对所有惰性 p 取 A=2+p³、α=β=0。模 p² 命中，k=3 正，所有 k≥4 零。这只反驳脱离精度的点态推广。",
+    "examples": [
+      "Small.precision7"
+    ],
+    "test": "p=7 时 A=345，模 2401 的 β(343) 恰为 0。这里没有假定 7 是 joint-nonregular。"
+  },
+  {
+    "goal": "F7",
+    "name": "Small.shared_phase",
+    "refs": [
+      "R:13-13",
+      "R:21-30"
+    ],
+    "comparison": "等价地复验 R4 的最后一条三点切片。模 81 在 5−5^β 处只允许 β=1，恰好该点在模 271 命中 195。范围只含 α=19 及 β=1、19、37 三点，未推出全局 converse 或其否定。",
+    "examples": [
+      "Small.shared_numbers"
+    ],
+    "test": "逐点核验 (0,195)、(54,45)、(27,59)，且后两点在 3 处无正支撑。"
+  },
+  {
+    "goal": "F7",
+    "name": "Small.F120",
+    "refs": [
+      "A:70-70",
+      "M:59-99"
+    ],
+    "comparison": "与对应步骤等价。模 120 的逐余数恒等式。F 使用原始局部解数和两个共享指数，num120 是可在内核中约化的整数表。左右归一化完全相同。",
+    "examples": [
+      "Small.witness120"
+    ],
+    "test": "余数 50 与整数 −70 的 f 相等，均为 7π/15。"
+  },
+  {
+    "goal": "F7",
+    "name": "Small.raw120",
+    "refs": [
+      "A:70-70",
+      "M:59-99"
+    ],
+    "comparison": "与对应步骤等价。用整数表同时给出所有取等余数、一次及二次和。结合 F120 后由 minimum120 与 moments120 还原文中归一化。",
+    "examples": [
+      "Small.witness120"
+    ],
+    "test": "在 50 类取到整数表最小值 56，归一化后 f=7π/15。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.cylinder_mass",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "与该处有限商公式等价。基础步骤。Zhat 取所有正模数上相容剩余类的闭加法子群，H 是用整个紧空间归一化的 Haar 测度。每个剩余类的质量精确为 1/q。",
+    "examples": [
+      "Small.profinite120"
+    ],
+    "test": "模 120 的余数 50 给出质量 1/120。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.proj_integral",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "与该处有限商公式等价。有限投影公式。适用于任意实函数，结论是 Haar 积分等于有限均匀均值。",
+    "examples": [
+      "Small.profinite120"
+    ],
+    "test": "f₁₂₀ 的积分和二阶矩分别是 π 和 π²·107/96。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.LP_iff_null",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "仅此条不足以推出原结论。原 A2 的有限零集部分。无条件证明 LP 当且仅当所有有限零柱集的并为零测集。LP_iff_empty 还给出点态空集版本。未取用极限密度的零集等式。",
+    "examples": [
+      "Small.profinite120"
+    ],
+    "test": "q=120 的全部有限剩余类为正，且每个圆柱都非零测。全称 LP 未假定为真。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.POS_iff_LP",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "条件式，弱于无条件的 A2。给定 ZeroLaw 后，利用有限零柱集的正测性推出 POS 与 LP 等价。ZeroLaw 在 AC.Tail.A2_of_L8 中以 PrimeTail 为条件得到，尚缺无条件证明。",
+    "examples": [
+      "Small.profinite120"
+    ],
+    "test": "核验模 120 层的严格正性。原模型的 ZeroLaw 未获得独立实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.density_of_windows",
+    "refs": [
+      "V:17-21",
+      "P:26-30"
+    ],
+    "comparison": "比原文所需的这一步更强。V 的最后一步，对任意自然数集合。若闭区间计数除以 X 的实数上极限非正，则 [1,N] 计数除以 N 趋于零。另证每个窗口比率最终有界，排除无界实数 limsup 的歧义。",
+    "examples": [
+      "Small.sparse_window"
+    ],
+    "test": "集合 {3,7} 的 X=2 窗口比率 1/2，之后上极限与自然密度为零。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.V_density",
+    "refs": [
+      "V:17-21",
+      "P:52-52"
+    ],
+    "comparison": "与原文在这些前提下的推论等价。条件式。从 V 的上极限不等式与 POS 推出原整数问题的例外集自然密度为零。未证明 V 本体。",
+    "examples": [
+      "Small.sparse_window"
+    ],
+    "test": "核验一般窗口引理的实例，不将原问题的 POS 当作已有事实。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.chain",
+    "refs": [
+      "P:46-54",
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "与原文在这些前提下的推论等价。显式前提是零集等式 ZeroLaw、闭区间界 V 与全称 (N)。不宣称已证 A2、V 或 (N)。",
+    "examples": [
+      "Small.composeQ",
+      "Small.profinite120",
+      "Small.sparse_window"
+    ],
+    "test": "分别验证非空活跃面板的全输出正性、有限柱集和任意集合的窗口推导。这不是三项全称前提同时成立的实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.finite_pos_project",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "原文有限零集方向的等价逆否形式。对任意整除关系，把同一个输出在大模数上的正性投影到小模数，逐个素幂降低两平方见证的精度。",
+    "examples": [
+      "Small.profinite120",
+      "Small.project120"
+    ],
+    "test": "模 120 全输出为正，投影到模 24、15 仍为正。−70 的前两级剩余类为 50、2。未声称存在真实有限零值或全称 POS 的实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.finite_zero_lift",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "与该处有限商公式等价。无条件的有限层零值传播。它是正性投影的逆否推论，使用真实 f_q 的非负性。",
+    "examples": [
+      "Small.profinite120",
+      "Small.project120"
+    ],
+    "test": "模 120 全输出为正，投影到模 24、15 仍为正。−70 的前两级剩余类为 50、2。未声称存在真实有限零值或全称 POS 的实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.finite_zero_limit",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "A2 的一个方向加强到点态包含。每个零柱集上，从某一阶乘起所有更深层严格等于零，因此不以几乎处处收敛为前提。",
+    "examples": [
+      "Small.profinite120",
+      "Small.project120"
+    ],
+    "test": "模 120 全输出为正，投影到模 24、15 仍为正。−70 的前两级剩余类为 50、2。未声称存在真实有限零值或全称 POS 的实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.POS_implies_LP",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "仅证明 A2 的一个方向。对本文定义的阶乘极限代表，无需假定收敛或零集等式。",
+    "examples": [
+      "Small.profinite120",
+      "Small.project120"
+    ],
+    "test": "模 120 全输出为正，投影到模 24、15 仍为正。−70 的前两级剩余类为 50、2。未声称存在真实有限零值或全称 POS 的实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.zeroLaw_iff",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "与 ZeroLaw 等价。用已证的点态包含，剩下的目标恰为没有有限零见证而极限为零的集合是零测集。",
+    "examples": [
+      "Small.profinite120",
+      "Small.project120"
+    ],
+    "test": "模 120 全输出为正，投影到模 24、15 仍为正。−70 的前两级剩余类为 50、2。未声称存在真实有限零值或全称 POS 的实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.mem_pairs",
+    "refs": [
+      "V:17-21",
+      "P:26-30"
+    ],
+    "comparison": "[原文 PDF 第 5 页 L50–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=5) 原文「r₂(m) 计数全部 signed、ordered integer pairs (a,b)∈ℤ²」。等价有限化。用区间 [−m,m]，证明既无遗漏也无重复。只定义 m≥0，在本求和域已足够。",
+    "examples": [
+      "Small.W_values"
+    ],
+    "test": "核验 r₂(0)=1、r₂(1)=4，W(2)、W(3)、W(6) 依次为 1、4、3。n=2 的零余项确实给出表示。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.r2_pos",
+    "refs": [
+      "V:17-21",
+      "P:26-30"
+    ],
+    "comparison": "[原文 PDF 第 5 页 L50–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=5) 原文「r₂(m)>0 ⇐⇒ m∈S₂」。等价，绝对值把有符号解变成非负整数解。",
+    "examples": [
+      "Small.W_values"
+    ],
+    "test": "核验 r₂(0)=1、r₂(1)=4，W(2)、W(3)、W(6) 依次为 1、4、3。n=2 的零余项确实给出表示。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.mem_domain",
+    "refs": [
+      "V:17-21",
+      "P:26-30"
+    ],
+    "comparison": "[原文 PDF 第 5 页 L46–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=5) 原文 D(n)={(c,d)∈ℤ²≥0 : 3ᶜ+5ᵈ≤n}。等价，两个指数各截到 n 已包含全部可行对。",
+    "examples": [
+      "Small.W_values"
+    ],
+    "test": "核验 r₂(0)=1、r₂(1)=4，W(2)、W(3)、W(6) 依次为 1、4、3。n=2 的零余项确实给出表示。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.W_pos",
+    "refs": [
+      "V:17-21",
+      "P:26-30"
+    ],
+    "comparison": "[原文 PDF 第 29 页 L41–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.1) 采用完整 D(n)，原句为「则 W (n) > 0 当且仅当 R(n) > 0」。等价，右侧直接展开为非负整数解的存在性。",
+    "examples": [
+      "Small.W_values"
+    ],
+    "test": "核验 r₂(0)=1、r₂(1)=4，W(2)、W(3)、W(6) 依次为 1、4、3。n=2 的零余项确实给出表示。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.W_zero",
+    "refs": [
+      "V:17-21",
+      "P:26-30"
+    ],
+    "comparison": "[原文 PDF 第 29 页 L41–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.1) 采用完整 D(n)，原句为「则 W (n) > 0 当且仅当 R(n) > 0」。等价的零值形式，W 非负，且 exceptional 用同一个 n>1 限制。",
+    "examples": [
+      "Small.W_values"
+    ],
+    "test": "核验 r₂(0)=1、r₂(1)=4，W(2)、W(3)、W(6) 依次为 1、4、3。n=2 的零余项确实给出表示。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.full_period",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "只核验所引证明的这一步。[原文 PDF 第 30 页 L46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 原句为「固定 q 时整数 residue classes equidistribute」。完整周期的和恰好为 q 倍均值。",
+    "examples": [
+      "Small.closed_three"
+    ],
+    "test": "模 3 的余数 1 指示函数在 X=2 时的平均是 1/2，X 趋于无穷时是 1/3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.window_error",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "比原文所需的这一步更强。[原文 PDF 第 30 页 L46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 原句为「固定 q 时整数 residue classes equidistribute」。给出定量形式，未除以 X 的偏差由独立于 X 的常数控制，含闭区间多出的端点。",
+    "examples": [
+      "Small.closed_three"
+    ],
+    "test": "模 3 的余数 1 指示函数在 X=2 时的平均是 1/2，X 趋于无穷时是 1/3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.periodic",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 原句为「固定 q 时整数 residue classes equidistribute」。等价的任意有限商实函数版本，极限是 H 上对应柱函数的积分。",
+    "examples": [
+      "Small.closed_three"
+    ],
+    "test": "模 3 的余数 1 指示函数在 X=2 时的平均是 1/2，X 趋于无穷时是 1/3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.small_frequency",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "固定阈值集合的 Haar 质量等于闭区间频率的极限。等价于将有限商等分布用于一个指标函数。[原文 PDF 第 30 页 L46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)",
+    "examples": [
+      "Small.small120",
+      "Small.mask_error",
+      "Small.mask_test"
+    ],
+    "test": "模 120 的真实权重在最小值 7π/15 上有四个余类，质量 1/30。只在这四类把权重置零，以 7π/30 为阈值，定模均方误差为 (7π/15)²/30，I4a_fixed 给出 2/15，上极限实际为 1/30。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.I4a_fixed",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "比原文所需的这一步更强。[原文 PDF 第 30 页 L36–40（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 式 (I.4a) 原式为 limsup X⁻¹#{n∈I_X : R(n)=0} ≤ H{f_q≤τ}+(C−‖f_q‖₂²)/τ²。定模版本，对任意 S、权重 u 与该模数下的均方误差极限 E，假设 u 在 S 上为零。与数值例子共用同一证明。",
+    "examples": [
+      "Small.small120",
+      "Small.mask_error",
+      "Small.mask_test"
+    ],
+    "test": "模 120 的真实权重在最小值 7π/15 上有四个余类，质量 1/30。只在这四类把权重置零，以 7π/30 为阈值，定模均方误差为 (7π/15)²/30，I4a_fixed 给出 2/15，上极限实际为 1/30。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.I4a",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "比无条件的极限结论弱。[原文 PDF 第 30 页 L36–40（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 式 (I.4a) 原式为 limsup X⁻¹#{n∈I_X : R(n)=0} ≤ H{f_q≤τ}+(C−‖f_q‖₂²)/τ²。[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.3) 原式为 lim_X ‖W−f_q‖²₂,ₓ = ‖F−f_q‖²_{L²(H)} = ‖F‖²₂−‖f_q‖²₂。条件式，以 (I.3) 第一等式为显式假设。分子保留 ‖F−f_q‖² 而非平方差，尚未使用投影正交。考察的权重与例外集均为原问题的实际定义。",
+    "examples": [
+      "Small.mask_test",
+      "Small.W_values"
+    ],
+    "test": "模 120 的真实权重在最小值 7π/15 上有四个余类，质量 1/30。只在这四类把权重置零，以 7π/30 为阈值，定模均方误差为 (7π/15)²/30，I4a_fixed 给出 2/15，上极限实际为 1/30。此例不声称原始 W 的 (I.3)。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.integral_sq",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "与原文的 L² 记法等价。[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.3) 原式为 lim_X ‖W−f_q‖²₂,ₓ = ‖F−f_q‖²_{L²(H)} = ‖F‖²₂−‖f_q‖²₂。L² 的实值积分与 Mathlib 的扩展非负实数范数之间的恒等式，无条件。",
+    "examples": [
+      "Small.mask_test"
+    ],
+    "test": "实际 f₁₂₀ 的范数平方为 π²·107/96。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.energy_zero",
+    "refs": [
+      "V:17-21",
+      "A2:9-9"
+    ],
+    "comparison": "比无条件的极限结论弱。[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.3) 原式为 lim_X ‖W−f_q‖²₂,ₓ = ‖F−f_q‖²_{L²(H)} = ‖F‖²₂−‖f_q‖²₂。由 Convergence 的 L² 部分推得 ‖F−f_{j!}‖² → 0。这个输入已由 AC.Limit.convergence 无条件证明。",
+    "examples": [
+      "Small.profinite120",
+      "Small.mask_test"
+    ],
+    "test": "检验真实模 120 的 L² 范数、最小值集和非零定模误差模型。全称收敛和原始 W 的 I3 未作为已证实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.tail_mass",
+    "refs": [
+      "V:17-21",
+      "A2:9-9"
+    ],
+    "comparison": "只核验所引证明的这一步。[原文 PDF 第 30 页 L46–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)按原文先固定阈值后取极限，使用单调递减的可测集合，避开阈值处有原子的歧义。足以推出零集上界，不涵盖弱收敛的其他测试函数。",
+    "examples": [
+      "Small.profinite120",
+      "Small.mask_test"
+    ],
+    "test": "检验真实模 120 的 L² 范数、最小值集和非零定模误差模型。全称收敛和原始 W 的 I3 未作为已证实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.V_of_I3",
+    "refs": [
+      "V:17-21",
+      "A2:9-9"
+    ],
+    "comparison": "比无条件的极限结论弱。[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.3) 原式为 lim_X ‖W−f_q‖²₂,ₓ = ‖F−f_q‖²_{L²(H)} = ‖F‖²₂−‖f_q‖²₂。V 的条件证明，假设 (I.3) 第一等式与 Convergence，先固定 q、τ 取 X 极限，再沿阶乘取 q 极限，最后阈值趋零。无需统一误差率。",
+    "examples": [
+      "Small.profinite120",
+      "Small.mask_test"
+    ],
+    "test": "检验真实模 120 的 L² 范数、最小值集和非零定模误差模型。全称收敛和原始 W 的 I3 未作为已证实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.chain_I3",
+    "refs": [
+      "V:17-21",
+      "A2:9-9"
+    ],
+    "comparison": "比无条件的极限结论弱。[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) 式 (I.3) 原式为 lim_X ‖W−f_q‖²₂,ₓ = ‖F−f_q‖²_{L²(H)} = ‖F‖²₂−‖f_q‖²₂。把 V 输入替换为 (I.3) 的第一等式和 A2 中的收敛条件，显式保留 A2 和 (N)。没有声称无条件密度零。",
+    "examples": [
+      "Small.profinite120",
+      "Small.mask_test"
+    ],
+    "test": "检验真实模 120 的 L² 范数、最小值集和非零定模误差模型。全称收敛和原始 W 的 I3 未作为已证实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.splitSolution_bij",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "比原文所需的这一步更强。[A2 原文 PDF 第 4 页 L48–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文 β_q(y)=q⁻¹#{(u,v) mod q : u²+v²≡y (mod q)}。对解集本身的 CRT 双射，无需先引用任何局部密度表。",
+    "examples": [
+      "Small.beta12"
+    ],
+    "test": "模 12 的同余 u²+v²=1 有 32 组解，β₁₂(1)=8/3=β₄(1)β₃(1)。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.beta_crt",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "[A2 原文 PDF 第 4 页 L48–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文 β_q(y)=q⁻¹#{(u,v) mod q : u²+v²≡y (mod q)}。等价乘法分解，从解集的双射推导，空积也成立。",
+    "examples": [
+      "Small.beta12"
+    ],
+    "test": "模 12 的同余 u²+v²=1 有 32 组解，β₁₂(1)=8/3=β₄(1)β₃(1)。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.powerAt_project",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "与该处有限商公式等价。[A2 原文 PDF 第 4 页 L17–43（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文「其中第二行通过 α mod ord_{pᵏ}(b) 在各有限深度定义，彼此相容。它是连续映射。」素幂定义在任意整除投影下相容。",
+    "examples": [
+      "Small.eventual120"
+    ],
+    "test": "α=0 时 3、5 的 eventual powers 分别是 81、25 mod 120，与普通的 1 不同。α=120 时与普通幂相等。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.powerAt_eventual",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "比原文所需的这一步更强。[A2 原文 PDF 第 4 页 L17–43（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文「其中第二行通过 α mod ord_{pᵏ}(b) 在各有限深度定义，彼此相容。它是连续映射。」固定 q 的充分界，j≥q 时与普通幂相等。原文更小的起始指数不是这里的结论。",
+    "examples": [
+      "Small.eventual120"
+    ],
+    "test": "α=0 时 3、5 的 eventual powers 分别是 81、25 mod 120，与普通的 1 不同。α=120 时与普通幂相等。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.continuous_eventualPower",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "[A2 原文 PDF 第 4 页 L17–43（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文「其中第二行通过 α mod ord_{pᵏ}(b) 在各有限深度定义，彼此相容。它是连续映射。」T_b 的连续性，推广到任意自然数底数。",
+    "examples": [
+      "Small.eventual120"
+    ],
+    "test": "α=0 时 3、5 的 eventual powers 分别是 81、25 mod 120，与普通的 1 不同。α=120 时与普通幂相等。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.proj_power_large",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "比原文所需的这一步更强。[A2 原文 PDF 第 4 页 L17–43（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文「其中第二行通过 α mod ord_{pᵏ}(b) 在各有限深度定义，彼此相容。它是连续映射。」嵌入大整数时的定模公式。未将任意小指数都认作普通幂。",
+    "examples": [
+      "Small.eventual120"
+    ],
+    "test": "α=0 时 3、5 的 eventual powers 分别是 81、25 mod 120，与普通的 1 不同。α=120 时与普通幂相等。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.output_integral",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "与该处有限商公式等价。[A2 原文 PDF 第 4 页 L23–26（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 与 [A2 原文 PDF 第 4 页 L48–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4)。用四个独立 Haar 输入直接计算和的分布，等于原文两个独立分布的卷积在有限商上的积分，任意实测试函数。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.summand_beta",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "与该处有限商公式等价。[A2 原文 PDF 第 4 页 L48–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 原文 β_q(y)=q⁻¹#{(u,v) mod q : u²+v²≡y (mod q)}。F7 局部乘积等于对真实组合余数取 β_q，同一对指数传递到所有素数。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.finite_count",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "实际 profile 的等价计数式，q 倍的有限均匀概率，同时涉及两个指数、两个平方变量。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.rho_cylinder",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "R2 第 9 行的等价式 F_q(a)=qρ(a+qℤ̂)。ρ 用四个独立 Haar 输入的像测度定义。已证概率归一化。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.finite_eq_mass",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "等价，明确 F7 的 f_q=πF_q，实数 π>0，归一因子没有省略。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.finite_zero_iff",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "有限模数下的零值等价于输出柱集为零测集，正因子不影响。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.K_eq_range",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "原文支集定义的等价描述。连续映射在紧空间上的像闭，输入测度对所有非空开集赋正质量。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.support_finite",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "与原文的支集等式等价。[A2 原文 PDF 第 13 页 L40–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13) 的点态等式。用阶乘模数的柱集构造邻域基，不依赖 L² 收敛。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.LP_iff_full",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "等价于原文 LP ⇔ K=G 部分，点态支集公式已经足够。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.LP_iff_surjective",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "用已经证明的紧像公式把满支集改写为实际输出映射满射，等价。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.off_support_zero",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "比原文所需的这一步更强。点态包含 Kᶜ ⊆ {f∞=0}。原文只要求几乎处处，此方向用有限零值传播得到逐点结论。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.zeroLaw_on_K",
+    "refs": [
+      "A2:9-9",
+      "P:46-48"
+    ],
+    "comparison": "等价，不是对 ZeroLaw 的证明。留下的集合恰为支集内仍满足 f∞=0 的点。",
+    "examples": [
+      "Small.law120",
+      "Small.eventual120"
+    ],
+    "test": "模 120 柱集 50 的质量为 7/1800，任意模 120 柱集均为正测。四个零输入的输出在 K 中，模 120 等于 106，没有任何有限零见证。全称 LP 及其逆命题的实际反例均未知。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.test_dvd",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "与该处有限商公式等价。[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。在所有较粗商函数上测试，公共积分以实际输出测度书写。",
+    "examples": [
+      "Small.projection120",
+      "Small.law120"
+    ],
+    "test": "模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.finite_mean",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L39（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文「q⁻¹∑_a f_q(a)=π」。等价 Haar 积分式。",
+    "examples": [
+      "Small.projection120",
+      "Small.law120"
+    ],
+    "test": "模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.mixed",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "仅此条不足以推出原结论。[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。以较粗层函数自身作测试函数，得到两层内积等式。",
+    "examples": [
+      "Small.projection120",
+      "Small.law120"
+    ],
+    "test": "模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.difference",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "仅此条不足以推出原结论。[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。有限层的平方差版本。适用于任意整除关系。",
+    "examples": [
+      "Small.projection120",
+      "Small.law120"
+    ],
+    "test": "模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.second_mono",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "仅此条不足以推出原结论。二阶矩随模数整除单调。这里是期望的单调性，不把 V 的局部核当作逐点单调。[原文 PDF 第 18 页 L20–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)",
+    "examples": [
+      "Small.projection120",
+      "Small.law120"
+    ],
+    "test": "模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.finite_setIntegral",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "与该处有限商公式等价。[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。较粗层上任意可测事件的积分，含 π 因子。",
+    "examples": [
+      "Small.projection120",
+      "Small.law120"
+    ],
+    "test": "模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.cond_finite",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。原式，使用 Mathlib 的条件期望，等号为 H 几乎处处。",
+    "examples": [
+      "Small.projection120",
+      "Small.law120"
+    ],
+    "test": "模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.residue_Borel",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "与该处有限商公式等价。[原文 PDF 第 18 页 L39–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文「factorial sigma‑fields 生成 profinite Borel sigma‑field」。由所有有限余类事件生成，证明只用了阶乘邻域基。",
+    "examples": [
+      "Small.projection120",
+      "Small.law120"
+    ],
+    "test": "模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.along_martingale",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "仅此条不足以推出原结论。[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。无条件证明实际 f_{j!} 过程是鞅。",
+    "examples": [
+      "Small.projection120",
+      "Small.law120"
+    ],
+    "test": "模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.bounded_one",
+    "refs": [
+      "A2:9-9",
+      "P:46-54"
+    ],
+    "comparison": "仅此条不足以推出原结论。[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 (18) E_H(f_{q′} | n mod q)=f_q。使用 f_q≥0 与均值 π，得到一致 L¹ 上界。",
+    "examples": [
+      "Small.projection120",
+      "Small.law120"
+    ],
+    "test": "模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.along_ae",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "仅此条不足以推出原结论。[A2 原文 PDF 第 3 页 L25–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3)「f_{j!}→f∞ := πF 于 L²(H) 及 Haar‑a.e.」。此处只证明几乎处处部分，使用 L¹ 有界鞅收敛，不需要二阶矩输入。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.bound_iff",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "与 (17) 的有界性部分等价。所有正模数的一致界与只考虑阶乘的一致界相同，因为任一 q 整除 q!。[原文 PDF 第 18 页 L20–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.second_limit",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "比无条件的极限结论弱。[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) (I.3) 第二等式 ‖F−f_q‖² = ‖F‖²−‖f_q‖²。在 Convergence 前提下，阶乘层二阶矩趋于 C，即极限函数平方积分。这里的 Convergence 前提已由 AC.Limit.convergence 解除。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.energy_eq",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "比无条件的极限结论弱。[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29) (I.3) 第二等式 ‖F−f_q‖² = ‖F‖²−‖f_q‖²。原式，显式假定 Convergence，以有限层内积公式取极限。这里的 Convergence 前提已由 AC.Limit.convergence 解除。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.convergence_iff",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[A2 原文 PDF 第 8 页 L23–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8) 原文「由 finite quotient projection，Fq = E_H[F | x mod q]」。证明完整 Convergence 等价于所有有限层的二阶矩有共同上界 SecondBound，未在本定理证明该界。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.cond_limit",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "比无条件的极限结论弱。[A2 原文 PDF 第 8 页 L23–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8) 原文「由 finite quotient projection，Fq = E_H[F | x mod q]」。取 f∞=πF，等价地用 f_q 表达，显式假设 Convergence。这里的 Convergence 前提已由 AC.Limit.convergence 解除。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.density_L2",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "比无条件的极限结论弱。[A2 原文 PDF 第 3 页 L25–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3) 原文 ρ=µ∗ν 的密度 F∈L²(H)。此处 density=f∞/π，显式假设收敛。这里的 Convergence 前提已由 AC.Limit.convergence 解除。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.density_mean",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "比无条件的极限结论弱。归一化结论 ∫F=1，显式假定收敛。[A2 原文 PDF 第 3 页 L25（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3)这里的 Convergence 前提已由 AC.Limit.convergence 解除。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.rho_withDensity",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "比无条件的极限结论弱。[原文 PDF 第 20 页 L7–16（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=20) 原文 d(µ∗λ)/dH=f∞/π，以 H.withDensity 表述，给定 Convergence 后从有限柱集积分推出测度相等。这里的 Convergence 前提已由 AC.Limit.convergence 解除。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.rho_ac_support",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "比无条件的极限结论弱。[A2 原文 PDF 第 3 页 L19–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3) ρ 在支集上与 H 等价的一个方向，需要 Convergence。这里的 Convergence 前提已由 AC.Limit.convergence 解除。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.support_ac_iff",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[A2 原文 PDF 第 3 页 L19–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3) 在 Convergence 前提下，限制到支集的 Haar 测度对 ρ 绝对连续等价于零集公式。未推断此方向自动成立。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.A2_iff_bound_zero",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "与所列 A2 目标等价，精确拆成一致二阶矩界和支集内零集的测度为零。该改写本身无条件。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.I4a_difference",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "比无条件的极限结论弱。[原文 PDF 第 30 页 L36–40（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) 原式 (I.4a) 的分子为 C−‖f_q‖²。条件版，显式假设 SecondBound 与定模估计 I3。SecondBound 已由 AC.Quad.bounded 解除，I3 仍是算术假设。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.V_of_bound",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "比无条件的极限结论弱。[原文 PDF 第 30 页 L31–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30) V 的条件版，使用 SecondBound 代入已证明的 Convergence 等价式，另需算术输入 I3。SecondBound 已由 AC.Quad.bounded 解除，I3 仍是算术假设。",
+    "examples": [
+      "Small.projection120",
+      "Small.convergence_point",
+      "Small.law120"
+    ],
+    "test": "原序列在模 120 余类 50 对应的最小值柱集内确实有收敛点。模 24、120 对应阶乘第 4、5 层。验证条件期望等式及从模 1 到模 120 的平方差 π²·11/96。模 720 在模 120 余类 50 上的积分为 π·7/1800。该有限检验不证明全称二阶矩界或 I3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.valuation_le",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "只核验所引证明的这一步。[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 的辅助估计。把 p 的倍数 d 送到 d/p，按 1/d 加权的平均 v_p 不超过 2/p。与原证明所用调和估计用途相同。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.log_weight",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "只核验所引证明的这一步。[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 的辅助估计。将 log d 展开成各素数的赋值和，控制所有约数的对数矩。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.weight_bound",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "只核验所引证明的这一步。[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 的辅助估计。只需收敛性。利用对数矩上下分段，不依赖 Mertens 乘积界。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.prime_weight_bound",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 的辅助估计。把小素数放大到所有小整数，因此这里保留 log² 量级。弱于原文 log 量级，足以推出级数收敛。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.covers",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "比原文所需的这一步更强。[原文 PDF 第 11 页 L41–61（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=11) 原文 (3) J₅=∑_{(d,5)=1}1/(d ord_d(5))<∞。原文 P_T=∏_{1≤k≤⌊T⌋}(5ᵏ−1)。含 5 因子的 d 也允许，通过乘以额外的 5 幂覆盖。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.horizon",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 11 页 L41–61（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=11) 原文 (3) J₅=∑_{(d,5)=1}1/(d ord_d(5))<∞。原文 A(T)≪ log(T+2)，这里 T=2^{k+1}，给出较弱的显式 150(1+k²) 上界，允许任意有限模数集，含 5 的幂。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.partial_le",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "只核验所引证明的这一步。[原文 PDF 第 11 页 L41–61（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=11) 原文 (3) J₅=∑_{(d,5)=1}1/(d ord_d(5))<∞。按阶的二进区间求和，与 Abel 求和同样足以推出定性收敛。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.summable5",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "等价于定性部分。[原文 PDF 第 12 页 L50–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 原文 T2 的收敛断言为 ∑_{D≥1}1/(D ord_{D₀}(5))<∞，D₀=D/5^{v₅(D)}。先对 F7 真实周期 axis d 5 证明收敛。d=0 按实数除零约定为 0，无额外贡献。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.period_iff",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "[A2 原文 PDF 第 4 页 L17–36（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 等价，任意自然底数下相同 eventual power 当且仅当指数同余模 axis。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.axis_dvd_axis",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "与该处有限商公式等价。[A2 原文 PDF 第 4 页 L17–36（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=4) 由周期的极小性和模数间的相容性推出。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.axis_order",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "与该处有限商公式等价。[原文 PDF 第 12 页 L50–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 原文 T2 的收敛断言为 ∑_{D≥1}1/(D ord_{D₀}(5))<∞，D₀=D/5^{v₅(D)}。精确证明 axis d 5 等于去 5 幂后的乘法阶，d>0，含 D₀=1 的情形。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.T1_summable",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "等价于定性部分。[原文 PDF 第 11 页 L41–61（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=11) 原文 (3) J₅=∑_{(d,5)=1}1/(d ord_d(5))<∞。[A2 原文 PDF 第 7 页 L26–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=7) 引理 6 的 b=5 特例，即 V 的 T1 定性收敛原句。没有声称证明任意底数的版本或原文定量尾界。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Romanoff.T2_summable",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "等价于定性部分。[原文 PDF 第 12 页 L50–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 原文 T2 的收敛断言为 ∑_{D≥1}1/(D ord_{D₀}(5))<∞，D₀=D/5^{v₅(D)}。定性收敛原句，d=0 项为零。没有使用或断言 J₅*=5J₅/4 和大小尾界。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25、120 的周期为 1、2。验证模 120 指数 0 与 2 相同、与 1 不同，两个正项之和 53/1200，也是全级数下界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.linear_atom",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "只核验所引证明的这一步。[原文 PDF 第 14 页 L20–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14)。辅助计数，固定平移 a 后，二次型之差变成线性方程。像包含 2 gcd(q,a₁,a₂) 的倍数，所以任一纤维的相对大小至多为该量除以 q。",
+    "examples": [
+      "Small.linear12"
+    ],
+    "test": "模 12，平移 (2,0)，右端 4。144 个点中 48 个给出这个差值，线性上界取等。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.entry_price",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "只核验所引证明的这一步。[原文 PDF 第 18 页 L13–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。辅助界。有解时 content 整除右端，取公因子和的这一项并应用线性计数。未设 q 为奇数。",
+    "examples": [
+      "Small.linear12"
+    ],
+    "test": "模 12，平移 (2,0)，右端 4。144 个点中 48 个给出这个差值，线性上界取等。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.pair_bound",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "给出较弱的上界。[原文 PDF 第 18 页 L13–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。在两个坐标上平均整除指示函数，得 2∑_{d∣q, d∣t} 1/d。放入偶因子使此界较原文的 2V(T) 宽。",
+    "examples": [
+      "Small.linear12"
+    ],
+    "test": "模 12，平移 (2,0)，右端 4。144 个点中 48 个给出这个差值，线性上界取等。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.kernel_identity",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 14 页 L20–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14) 原文 Kq(t)=q⁻¹∑a βq(a)βq(a+t)。取变量 a=r−t，再交换两点的角色，得到等价的平移平均。",
+    "examples": [
+      "Small.kernel3"
+    ],
+    "test": "模 3 的自相关核在差 0、1 分别为 11/9、8/9，检验非零差的上界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.kernel_le",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L13–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 0≤Kq(T)≤2V(T)。这里仅证上界，其中除数和允许偶因子，故使用较弱的控制函数，仍能证明一致有界。",
+    "examples": [
+      "Small.kernel3"
+    ],
+    "test": "模 3 的自相关核在差 0、1 分别为 11/9、8/9，检验非零差的上界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.V16",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L9–11（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 原文 ‖fq‖₂²=π² E_{µ⊗µ} Kq(S−S′)。完全等价。独立抽两次有序指数对，有限求和对应 µ 的两个边缘。",
+    "examples": [
+      "Small.kernel3",
+      "Small.profinite120"
+    ],
+    "test": "模 3 的自相关核在差 0、1 分别为 11/9、8/9。模 120 实际二阶矩为 π²·107/96。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.power_atom",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 8 页 L12–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。辅助概率界。约化至 d 后，非空纤维恰为一个指数周期类。包含底数与模数不互素的情况。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25 和 120 的底数 5 最终周期分别为 1、2。模 120 指数 0 和 2 碰撞，0 和 1 不碰撞。对应级数两项之和为 53/1200。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.collision",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 8 页 L12–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。对应原文只用底数 5 控制分母。固定第一个指数，用第二个指数的最大点质量控制同余概率。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25 和 120 的底数 5 最终周期分别为 1、2。模 120 指数 0 和 2 碰撞，0 和 1 不碰撞。对应级数两项之和为 53/1200。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.mean_divSum",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 8 页 L12–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。把有限控制函数在一个平移量上平均，界为 ∑_{d∣q} 1/(d ord_{d/5^v₅(d)}(5))，有限版。",
+    "examples": [
+      "Small.axis_test",
+      "Small.series_test"
+    ],
+    "test": "模 25 和 120 的底数 5 最终周期分别为 1、2。模 120 指数 0 和 2 碰撞，0 和 1 不碰撞。对应级数两项之和为 53/1200。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.second_upper",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "就二阶矩的一致界而言结论相同。[A2 原文 PDF 第 8 页 L12–25（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。改用有限商的二次型平移，显式证 ‖f_q‖₂² ≤ 2π²∑_{d≥1} 1/(d ord_{d/5^v₅(d)}(5))。不主张得到了原文的 Fourier 系数公式。",
+    "examples": [
+      "Small.series_test",
+      "Small.profinite120"
+    ],
+    "test": "25、120 两项之和为 53/1200。模 120 的二阶矩严格大于模 1。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.bounded",
+    "refs": [
+      "A2:9-9",
+      "V:17-21"
+    ],
+    "comparison": "等价于定性部分。[A2 原文 PDF 第 8 页 L23–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。定性一致有界，由上一条和已证的级数收敛得出。对所有 q 同时成立。",
+    "examples": [
+      "Small.projection120"
+    ],
+    "test": "模 1 和模 120 的二阶矩之差为 π²·11/96。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.convergence",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 3 页 L25–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3) 原文 fj! → f∞ := πF 于 L²(H) 及 Haar-a.e.。等价，附带均值、极限的 L² 可积性，已解除一致有界前提。",
+    "examples": [
+      "Small.positive_on_50",
+      "Small.projection120"
+    ],
+    "test": "模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.A2_density",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 3 页 L21–25（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3) 原文 ρ=µ∗ν 有密度 F∈L²(H)，F≥0，∫F dH=1。等价。ρ 直接定义为四个独立 Haar 输入经同一和式所得的推前，F=f∞/π。",
+    "examples": [
+      "Small.positive_on_50",
+      "Small.projection120"
+    ],
+    "test": "模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.A2_projection",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 3 页 L25–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3) 原文 fq/π 是 F 关于 x mod q 的 conditional expectation。等价，Lean 用 H-a.e. 相等。",
+    "examples": [
+      "Small.positive_on_50",
+      "Small.projection120"
+    ],
+    "test": "模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.A2_iff_support",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 3 页 L28–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3)。支集外已逐点为零，ρ≪H 无条件成立。把 (1) 剩余部分改写为 H|K ≪ ρ，K 上不重新归一化。",
+    "examples": [
+      "Small.positive_on_50",
+      "Small.projection120"
+    ],
+    "test": "模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.A2_iff_zero_on_support",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 3 页 L28–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3) 原文 {f∞=0}=G∖K=⋃q{fq=0} mod H-null。点态有限零集与支集外的等式已证，故等价于 H({f∞=0}∩K)=0。此处未断言该值为零。",
+    "examples": [
+      "Small.positive_on_50",
+      "Small.projection120"
+    ],
+    "test": "模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.Aloc",
+    "refs": [
+      "V:17-21",
+      "A2:9-9"
+    ],
+    "comparison": "[原文 PDF 第 20 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=20) 原文 (POS) 等价于 H≪µ∗λ。ρ 是同一输出分布，先证 ρ≪H，再证明反向绝对连续与 POS 等价。",
+    "examples": [
+      "Small.positive_on_50",
+      "Small.projection120"
+    ],
+    "test": "模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.C_eq",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L19–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)、[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29)。原文 ‖fj!‖₂²→C 及 ‖F−fq‖² = ‖F‖²−‖fq‖²。这里 C 定义为极限函数的二阶矩，未识别为整数相关常数。",
+    "examples": [
+      "Small.positive_on_50",
+      "Small.projection120"
+    ],
+    "test": "模 120 的 50 类上 ∫f∞=π·7/1800，存在支集内极限严格为正的点，且 C≥π²·107/96。另有模 120 向模 24 的条件期望实例。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.I3_iff",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29)。原文 lim_X ‖W−fq‖²_{2,X} = ‖F−fq‖² = ‖F‖²−‖fq‖²。第二等号已证，无条件改写第一等号。",
+    "examples": [
+      "Small.mask_test",
+      "Small.positive_on_50"
+    ],
+    "test": "用模 120 在最小值类置零的受控权重检验定模转移，同时检验实际能量下界。未给出 W 的全模数算术估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.V_from_I3",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "比无条件的极限结论弱。[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29)。从 (I.3) 第一等式推出原文 V，已解除收敛及二阶矩假设。未证明算术前提。",
+    "examples": [
+      "Small.mask_test"
+    ],
+    "test": "模 120 的受控权重给出频率 1/30 和上界 2/15，实例只检验定模步骤。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.checked_chain",
+    "refs": [
+      "A2:9-9",
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "与原文在这些前提下的推论等价。合成推论。把 A2 和 V 替换为当前尚缺的两个具体目标，分别为支集内零集零测和 (I.3) 第一等式。第三个前提 (N) 仍是全称条件。",
+    "examples": [
+      "Small.mask_test",
+      "Small.positive_on_50"
+    ],
+    "test": "检验真实模 120 柱集上的严格正性及受控定模权重，未假设已经验证全称 (N) 或两个无限前提。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.tail_density",
+    "refs": [
+      "A2:9-9",
+      "V:17-21",
+      "T:46-54",
+      "P:46-54"
+    ],
+    "comparison": "与原文在这些前提下的推论等价。把 (N) 的充分条件替入 checked_chain。旧证书和全称尾条件为显式输入，没有加入任何浮点证书或无限前提的证明。",
+    "examples": [
+      "Small.mask_test",
+      "Small.positive_on_50"
+    ],
+    "test": "检验模 120 的严格正性、频率和局部均方，不能代替 OldCertificate、TailCondition 和两个无限前提。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.axis_stride",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "比原文所需的这一步更强。[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文按各底数分别选取公共步长。这里选 M=2∏_{p∈P}(p−1)，证明 m 的所有素因子在 P 中时 axis(m,b)∣M·m。因而平移 M·m 倍可固定 m 分量。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.local_period",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文 g 在每个 mod-pⁿ principal-unit group 中的 orbit 恰为全部 1+pᵏℤ/pⁿℤ。等价的周期式。选 p=5 时 b=3，其他素数 b=5，只需一个单位底数。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.cutoff_primes",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。从正深度得截断模数的素数支撑恰为 P。空集对应模 1。这里的精度不追求最小。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.cutoff_depth",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "截断模数可以更大，结论仍为等价的局部常值性。[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。截断模数是每个指定的 p^depth 之积。原文对两个底数取最小深度，取其中任一个有限深度可使模数更大，局部常值结论不变。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.spin_inj",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。对应原文的乘法轨道。平移一个指数时保持其余坐标固定，取模 p^(k−depth) 的参数彼此不同。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.spin_red",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。与原文的 additive ball 对应。对同一幂值投影到低层不变，和单射、大小等式一起给出全剩余类。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.single_reduce",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文把一个幂的条件分布写成 normalized additive Haar。这里用有限商的平移平均证明相同结论，允许再卷积两平方分布。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.two_reduce",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文对两个幂求和后再卷积。此处保留两个共享指数，只平移选出的一个，分别保留纯幂和及卷积值。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.stabilize",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。对应原文由某个有限 modulus 决定。对任一由 P 支撑且为截断模数的倍数的 q，两个有限密度均逐点稳定。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.finite_stable",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "与该处有限商公式等价。[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。ρ 的有限密度稳定式，乘 π 以后等价。目标取同一 x∈ℤ̂。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.f_stable",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "与该处有限商公式等价。[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。同一结论对实际整数目标表述，用 F7 的 f_q。由整数对每个有限商满射可还原任意有限目标。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.two_mass",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "与该处有限商公式等价。[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文 µP、ρP 的有限边缘分布。false 选取两个幂之和，true 加入两个独立平方。归一化为 q 倍余类质量。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.law_trim",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "与该处有限商公式等价。[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。以所有 P 支撑的有限商生成的 σ-代数表示完整 P 坐标。给出边缘律与截断密度乘 Haar 在该 σ-代数上的等式。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.Prop13",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文『对有限 prime set P，µP 有 locally constant Haar density。ρP 的 density 也局部常值，因而由某个有限 modulus 决定。』等价。二者分别由 false、true 选出。给出局部常值性、可测性和所有完整坐标事件上的积分等式。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.cond_complete",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L4–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。『使该 marginal density 恰为 F_mP 的 pullback。』等价。已证明主密度和完整坐标上的边缘公式，因此条件期望等于截断有限函数。等式两边均乘 π。",
+    "examples": [
+      "Small.panel5",
+      "Small.periods5",
+      "Small.stable5"
+    ],
+    "test": "P={5} 时截断模数为 5，周期为 4、1。对一切 A 有 f₆₂₅(A)=f₅(A)，在 0、1 两类分别为 4π/5 与 21π/20。幂和在零类的质量为 0，加入两平方后为 4/25。P={2} 的截断模数为 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.past_full",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 FP 增大生成 G 的全部 Borel sigma-field。等价。以 n+5 为素数界，由每个有限商被某层包含推出。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.low_cond",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 F≤P = EH[F | FP]。等价，两边均乘 π，并用已证的命题 13 确定右侧的局部常值版本。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.low_zeros",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。原文 ⋃P{F≤P=0}=⋃q{Fq=0}。等价。每个 q 和对应截断模数的公倍数仍由该组素数支撑，直接用同一输出降层。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.mark_limit",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "比原文所需的这一步更强。[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 Lévy upward theorem 给 EH[1A | FP]→1A a.e.。更一般，任一真实 L² 函数的正集均可，允许选取 a.e. 相等的可测版本。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.tangent",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。辅助条件 Cauchy–Schwarz 步骤。对任意固定实数 t，将非负函数满足的 2tg≤g²+t²1_{g>0} 取条件期望。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.relative_algebra",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。由式 (16) 到式 (17) 的实数不等式，代入 t=c·u 只需正的条件均值 u。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.inherit_bound",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文再用 Cauchy–Schwarz 得 (17)。对有限商可读的条件均值，实参只有有限多个值，可以先合并所有 a.e. 例外集再代入。此版本以 (16) 为前提。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.detect",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "比原文所需的这一步更强。[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。定理 12 在所有有限素数条件均值均为正之处的方向，对任何 L² 函数成立。需要统一下界 1/c，不能把 c 的存在量词移到每层之内。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.A2_17",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。式 (16) ⇒ (17)。RelativeBound 用条件二阶矩乘回正的分母，等价。此处保留 (16) 为输入。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.A2_19",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文定理 12，{F=0}=⋃_{P≥5}{F≤P=0} mod H-null。等价，输入是定理 11 的式 (17)。有限层零点属于极限零集的方向已逐点证明。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.A2_from_relative",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "比无条件的极限结论弱。[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。给定式 (16) 的一致常数，证明 A2 包括完整零集等式。后文 AC.Tail.A2_16 将这个相对二阶矩界归约到定理 9 的底数 5 版本。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.positive_iff",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "比无条件的极限结论弱。[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。给定式 (16) 推出 POS ⇔ LP ⇔ K=G，结论与主定理推论相同。",
+    "examples": [
+      "Small.relative5",
+      "Small.stable5"
+    ],
+    "test": "真实非恒定 f₅ 对所有层的相对二阶矩系数均可取 1，且存在正值处条件正集概率至少为 1。f₅ 在 0、1 两类取不同值。此检查针对一般引理，未假设已证 f∞ 的一致相对估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Precision.density_from_relative",
+    "refs": [
+      "A2:9-9",
+      "P:46-54",
+      "V:17-21"
+    ],
+    "comparison": "与原文在这些前提下的推论等价。[A2 原文 PDF 第 12 页 L4–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。合成条件推论，给定 (16)、V 的 (I.3) 第一等式和 (N) 可得 density(E)=0。",
+    "examples": [
+      "Small.relative5",
+      "Small.mask_test"
+    ],
+    "test": "分别验证实际模 5 密度的相对二阶矩和受控模 120 权重的频率界，未声称已验证三个全称输入。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.large_eq",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "与该处有限商公式等价。[A2 原文 PDF 第 10 页 L4–23（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。给出 r_P(t)=t/∏_{ℓ≤P}ℓ^{vℓ(t)}，以素因子分拆证明完全相等。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.orderTail_eq",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "与该处有限商公式等价。[A2 原文 PDF 第 10 页 L4–23（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。d 的所有素因子都大于 P≥5 时，底数 5 的周期就是 ord_d(5)。故 orderTail 恰为 r_P(ord_d 5)，包括 d=1。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.smooth_axis",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "比原文所需的这一步更强。[A2 原文 PDF 第 12 页 L15–19（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 ord_{p^k}(b) ∣ p^{k−1}(p−1)，所以所有 exponent-primary dependencies 都 ≤p。对任意由 ≤P 的素数支撑的 m，证明指数周期的所有素数也 ≤P。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.crt_atom",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "比原文所需的这一步更强。[A2 原文 PDF 第 11 页 L35–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。固定已见素数后，其余指数坐标保持均匀。这里直接证明互素模数的任意第一坐标权重与第二坐标单点事件的乘积平均分解。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.frozen_atom",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 11 页 L35–46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。原文条件 βℓ≤P 后，β mod t 的 small-primary part 固定，其他 part uniform。对任意非负小素数权重得碰撞质量上界。只需有限商，不主张联合可测密度的构造。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.weighted_collision",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 11 页 L35–50（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。对应原文 (15) 的计数用途。固定第一个指数后，第二个指数的同余给出所需的碰撞概率，所有素数使用同一指数对。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.weighted_divSum",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 11 页 L45–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。把 d 遍历粗糙模数的所有除数，权重与底数 5 尾周期的上界逐项相乘，包含全部幂次。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.weighted_kernel",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "[A2 原文 PDF 第 11 页 L45–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。直接对自相关核估计。控制函数含全部因子，给出系数 2，未证明原文 Parseval 恒等式。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.mix_eq",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "与该处有限商公式等价。[A2 原文 PDF 第 12 页 L15–21（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 (18) 的有限 CRT 版本。完全等价的有限和表述，过去和尾部分量使用同一对指数。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.blend_sq",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "与该处有限商公式等价。[A2 原文 PDF 第 12 页 L18–30（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。对应 (18) 的平方平均。用核展开有限混合的平方，保留两个相同与不同指数对的全部项。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.finite_local",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 12 页 L6–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。对应 (16) 的有限版本。只要求该尾模数所有除数的阶级数和 ≤c。给出绝对二阶矩 ≤2c 乘以小素数边缘的平方。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.finite_relative",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 12 页 L6–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文从 (11) 导出 (16)。在有限商上取同一个统一上界，保留系数 2。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.test_relative",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 12 页 L6–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。在小素数输出上乘任意非负权重，再用 Haar 积分。是 (16) 不除以条件均值的积分版本。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.set_relative",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 12 页 L23–34（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。任意有限小素数事件上的二阶矩积分上界，含条件均值为 0 的情形。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.set_limit",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 11 页 L58–62（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。由已证的 L² 收敛，对限制测度也有平方积分收敛。不需要逐点选取所有条件密度的版本。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.on_event",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 12 页 L23–34（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。对每个小素数有限商事件，先取阶乘层极限。精度最终达到命题 13 的截断，所以右端固定。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.stages_sup",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "与该处有限商公式等价。[A2 原文 PDF 第 11 页 L58–62（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11)。将 j! 的 ≤P 部分作为各素数完整坐标的共尾模数列，生成对应 σ-代数。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.relative_tail",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "相同条件下更强，含零均值情形。[A2 原文 PDF 第 12 页 L6–34（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。在完整的小素数坐标上证明条件二阶矩界。有限事件先取极限，后用 Lévy upward，包含零均值部分。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.A2_16",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "在定理 9 的前提下与式 (16) 等价。[A2 原文 PDF 第 12 页 L6–34（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12)。原文 (16) ∫_{G>P}(F(x,y)/F≤P(x))²dH>P(y)≤C₀。以条件期望书写，两边乘回正分母。给定定理 9 的 c，这里取 2c，仍与 P 无关。没有断言原文 (14) 每个 θ 的密度上界。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.A2_of_T9",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "比无条件的极限结论弱。[A2 原文 PDF 第 10 页 L4–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。合成定理。在 (11) 的底数 5 特例下推出完整 A2。Uniform 表示非负级数在任意有限子集的和均 ≤c，等价于整个级数收敛且和 ≤c。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.equivalence_of_T9",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "比无条件的极限结论弱。[A2 原文 PDF 第 3 页 L35–41（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3)。给定定理 9 的底数 5 输入推出原文 (2)，未证明 native bases 的 LP。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.density_of_T9",
+    "refs": [
+      "A2:9-9",
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "与原文在这些前提下的推论等价。[A2 原文 PDF 第 10 页 L14–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。在定理 9、V 的 (I.3) 第一等式与 (N) 下推出密度结论。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147",
+      "Small.mask_test"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.weight_drop",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 10 页 L33–46（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。有限 Euler product 估计，去掉完整 p 幂的代价至多 exp(2/p)，用从倍数上去掉一个 p 的单射证明。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.weight_small",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "给出较弱的上界。[A2 原文 PDF 第 10 页 L41–53（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。对小于等于 T=2^{k+1} 的素因子，仅用 O(1+k²) 的界替代 Mertens 比值。较弱但足以求和。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.weight_large",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 10 页 L33–53（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。按大素数归纳，保留所有素数幂。以有限 Euler 上界与小素因子的对数平方界相乘。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.smooth_prime_order",
+    "refs": [
+      "A2:9-9"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 10 页 L25–39（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。原文若 p|d，则 ord_p b | ord_d b。r_P(ord_d b)≤T 使其所有素因子 ≤max(P,T)。对 d 与 5 互素的粗糙部分等价，底数取 5。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.tail_horizon",
+    "refs": [
+      "A2:9-9",
+      "A2:10-10"
+    ],
+    "comparison": "给出较弱的上界。[A2 原文 PDF 第 10 页 L25–54（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。原文 (12)–(13)，用引理 8 控制 p>max(P,T) 的素数和。这里只取有限分母集合，得到常数乘以 1+(log T)² 的较宽上界。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.tail_band",
+    "refs": [
+      "A2:9-9",
+      "A2:10-10"
+    ],
+    "comparison": "只核验所引证明的这一步。[A2 原文 PDF 第 10 页 L54–70（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。原文 (11) 的单个二进层，系数 ∝(1+k²)·2^(−k)，可求和。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.T9",
+    "refs": [
+      "A2:9-9",
+      "A2:10-10"
+    ],
+    "comparison": "[A2 原文 PDF 第 10 页 L14–70（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=10)。原文 (11) ∑_{d≥1,(d,Q_P)=1}1/(d·r_P(ord_d 5))≤C₅。使用有限子和表述，非负项故等价。只做 b=5、整数 P≥5，PrimeTail B 对应引理 8 同范围的素数调和和上界。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.A2_of_L8",
+    "refs": [
+      "A2:9-9",
+      "A2:10-10"
+    ],
+    "comparison": "比无条件的极限结论弱。[A2 原文 PDF 第 8 页 L31–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。给定引理 8 的底数 5 情形，已证完整 A2。PrimeTail B 是对所有 n、任意有限素数集合 s，若每个 p>n+5 且 ord_p(5) 的全部素因子 ≤n+5，则 ∑_{p∈s}1/p≤B。未将 PS02 或其推论作为公理。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.POS_iff_LP_of_L8",
+    "refs": [
+      "A2:9-9",
+      "A2:10-10"
+    ],
+    "comparison": "比无条件的极限结论弱。[A2 原文 PDF 第 3 页 L35–41（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=3)。给定同一素数调和和上界，推出原文 POS ⇔ LP ⇔ K=G。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.density_of_L8",
+    "refs": [
+      "A2:9-9",
+      "A2:10-10",
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "与原文在这些前提下的推论等价。[A2 原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。给定同一引理 8、(I.3) 的算术收敛和 (N) 推出 density(E)=0。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147",
+      "Small.mask_test"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.from_tail",
+    "refs": [
+      "A2:9-9",
+      "A2:10-10",
+      "V:17-21",
+      "P:46-54",
+      "T:46-54"
+    ],
+    "comparison": "与原文在这些前提下的推论等价。[A2 原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。给定引理 8 的同一特例和 V 算术收敛，以旧证书和全称尾条件替换 (N)。",
+    "examples": [
+      "Small.orders7",
+      "Small.sample_tail",
+      "Small.frozen147",
+      "Small.mask_test"
+    ],
+    "test": "P=5 时，模 7 和 49 的阶是 6、42，删除小素因子后为 1、7。模 49 的除数和为 393/343。模 147 的小模 3、尾模 49 使用原始 f 和同一指数对，CRT 联合事件的质量为 1/14。实例检验有限部分，不是统一的无穷估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.empirical_mixed",
+    "refs": [
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "比原文所需的这一步更强。[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。原文将所述固定模数余类一阶矩乘 f_q(a) 求和。这里对任意实权重、任意 X 给出该有限恒等式。闭区间端点和分母不变。",
+    "examples": [
+      "Small.window120"
+    ],
+    "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.first_mixed",
+    "refs": [
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "比原文所需的这一步更强。[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。原文的 q/X 归一化改写为 1/X 及极限 f_q(a)/q，q 正故等价。由逐类极限推出混合矩，任意序列适用。未在此处证明原文的算术输入。",
+    "examples": [
+      "Small.window120"
+    ],
+    "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.second_periodic",
+    "refs": [
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。与文中周期性一步等价，使用完整 f_q 和真实 Haar 二阶矩。",
+    "examples": [
+      "Small.window120"
+    ],
+    "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.expand_error",
+    "refs": [
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "比原文所需的这一步更强。[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。逐个 X 展开式 (12) 左边，适用于任意实序列。",
+    "examples": [
+      "Small.window120"
+    ],
+    "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.error_iff_second",
+    "refs": [
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "比原文所需的这一步更强。[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。给定逐类一阶矩，均方差的极限是 c−‖f_q‖² 当且仅当二阶矩极限为 c。原文使用正向的充分性，此处另证必要性。",
+    "examples": [
+      "Small.window120"
+    ],
+    "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.first_profile",
+    "refs": [
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "仅核验周期情形，未涉及 W 的算术估计。[原文 PDF 第 18 页 L29–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 与 [原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。用周期函数 f_q 测试模 d 的逐类一阶矩，d∣q 时无条件成立。这只是周期权重的检验。",
+    "examples": [
+      "Small.window120"
+    ],
+    "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.profile_error",
+    "refs": [
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "仅核验周期情形，未涉及 W 的算术估计。[原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29)。在真实周期函数 f_q 与它的投影 f_d 上无条件验证相应的极限差公式，适用于每个 d∣q。未用周期函数替换 (I.3) 陈述中的 W。",
+    "examples": [
+      "Small.window120"
+    ],
+    "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.I3_iff_second",
+    "refs": [
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 与 [原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29)。保留 W 的固定剩余类一阶矩为前提。在这一前提下原文 (I.3) 与 W 的窗口二阶矩极限 C 等价，反推只用模 1。原文中从矩形到 W 的带权转移尚未形式化。",
+    "examples": [
+      "Small.window120"
+    ],
+    "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.V_by_moments",
+    "refs": [
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 与 [原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29)。由 W 的逐类一阶矩和全局二阶矩推出 R1 的窗口结论。两项都是尚待证明的显式算术假设，故比无条件 V 弱。",
+    "examples": [
+      "Small.window120"
+    ],
+    "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.from_inputs",
+    "refs": [
+      "V:17-21",
+      "P:46-54",
+      "A2:9-9",
+      "T:46-54"
+    ],
+    "comparison": "与原文在这些前提下的推论等价。[A2 原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)、[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 与 [原文 PDF 第 29 页 L53–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=29)。把实际函数 W 的两个矩、底数 5 的引理 8、旧证书及全称尾条件合成例外集密度结论。此条件推论未给出五项输入的证明。",
+    "examples": [
+      "Small.window120",
+      "Small.sample_tail",
+      "Small.frozen147",
+      "Small.mask_test"
+    ],
+    "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。另用模 7、49、147 核验引理 8 到相对二阶矩的有限步骤。"
+  }
+]

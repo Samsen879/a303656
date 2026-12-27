@@ -1,0 +1,497 @@
+# 工作日志（UTC）
+
+- 2026-12-26 13:31–13:32　初始分支 work，HEAD 5bceb98c256a54b3defd4ad80db7348511ae546a。按要求 git fetch origin persistent/n-tail-20261213，checkout 后 git rev-parse HEAD 为 746e4ff051208df29c8ecaf2069cc1875ced14c8。创建 persistent/lean-20261223，设置仓库内 Git 身份。
+- 13:32　source ~/.elan/env、lean --version、lake --version 均失败，当前用户 agent 无 ~/.elan、~/lean/a303656lean。转到项目内安装路线。内存上限 16 GiB，单次任务以 8 GiB 为界。
+- 13:33　从官方 elan-init.sh 在 .lake/elan 安装 elan 4.5.0 成功。lake +leanprover-community/mathlib4:lean-toolchain new a303656lean math 自动获取工具链时 CONNECT 403。保留网络策略，改为核对官方发布的工具链包和仓库依赖版本。
+- 13:33–13:34　用户确认在本地安装。官方 mathlib4 master 的 lean-toolchain 指向 leanprover/lean4:v4.38.0-rc2。取 GitHub Lean 官方同版本发行包，zstd -t 通过，解压至 .lake/setup，用 elan toolchain link 注册。lean 与 lake 均可运行。
+- 13:34　新建 math 模板成功，自动从 Reservoir 获取依赖时 curl 56。采用官方 mathlib4 v4.38.0-rc2 git 依赖，按模板写入版本和库设置。读完 dossier §§1–3、D-CRIT §§2–5/10、TARGET §2、SHAPES §§1–2、ENERGY §§1–4、R4、ACP §§1.1–1.5 和 fibrekit.py 的定义。
+- 13:35–13:36　lake update 成功，mathlib 和 8 个间接依赖已锁定并检出。lake exe cache get Mathlib.Init 编译 cache 成功，cache.mathlib.org 的 CONNECT 403，0/103 下载成功。保留策略，改为本地分批编译官方源码，第一批为有限和、实数及算术 tactics。
+- 13:38　lake build 成功导入 Mathlib.Init（217 jobs）。为完整 import Mathlib 准备分批源码构建脚本，先编译项目所需模块，再核验总入口。扫描到 8801 个 Mathlib 源模块。
+- 12-26 13:41:55　Lean 单文件核验 `Coordinates.lean` 通过。
+- 12-26 13:42:37　Lean 单文件核验 `Coin.lean` 未通过（2 处），L20:17: error: Application type mismatch: The argument。
+- 12-26 13:42:48　Lean 单文件核验 `Coin.lean` 通过。
+- 13:43　首轮文档自动核查识别出本版 Lean 无 pp.width 选项，已移除。改为直接读取 #check 和 #print axioms 顺序输出。
+- 13:44　两个二元坐标的依赖性实例和前缀引理通过，公理仅为许可的三项。独立审计入口使用普通 import 以在同一次 Lean 运行中读取全部证明体。
+- 12-26 13:45:48　Lean 单文件核验 `Kernel.lean` 未通过（2 处），L40:55: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 13:46:04　Lean 单文件核验 `Kernel.lean` 通过。
+- 12-26 13:46:33　Lean 单文件核验 `Kernel.lean` 通过。
+- 12-26 13:47:08　Lean 单文件核验 `Kernel.lean` 未通过（2 处），L143:35: error: Type mismatch。
+- 12-26 13:47:19　Lean 单文件核验 `Kernel.lean` 通过。
+- 12-26 13:48:44　Lean 单文件核验 `Average.lean` 通过。
+- 12-26 13:49:40　Lean 单文件核验 `Average.lean` 未通过（2 处），L104:0: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached。
+- 13:49　基础批次 lake build 成功（2208 jobs，约 14 分钟）。启动逐批源码构建完整 Mathlib，各阶段输出保留在 .lake/source-build。
+- 12-26 13:50:03　Lean 单文件核验 `Average.lean` 通过。
+- 12-26 13:51:18　Lean 单文件核验 `Adaptive.lean` 通过。
+- 12-26 13:51:33　Lean 单文件核验 `Adaptive.lean` 通过。
+- 12-26 13:52:09　Lean 单文件核验 `Adaptive.lean` 通过。
+- 12-26 13:53:11　Lean 单文件核验 `Lemma32.lean` 未通过（1 处），L32:80: error: unsolved goals。
+- 12-26 13:53:24　Lean 单文件核验 `Lemma32.lean` 通过。
+- 12-26 13:54:12　Lean 单文件核验 `Coin32.lean` 通过。
+- 13:55　F1 完成。已验证条件概率核、前缀原子、边际、(2)、(3) 和避点推论。δ=(1/4,1/2) 的二轮实例给出 7/12、1/3 和未覆盖质量下界 2/3。lake build 通过，审计与重复核查覆盖 12 个条目、16 个声明。
+- 13:55　F1 最终提交 b1416bc1d 推送成功。F2 对任意非负函数按最大已揭示指标归纳，再投影到子积。
+- 12-26 13:56:24　Lean 单文件核验 `Inflation.lean` 未通过（1 处），L77:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 13:56:33　Lean 单文件核验 `Inflation.lean` 通过。
+- 12-26 13:57:08　Lean 单文件核验 `CoinInflation.lean` 未通过（1 处），L29:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 13:57:27　Lean 单文件核验 `CoinInflation.lean` 通过。
+- 13:58　F2 完成。任意非负函数对 S∩J 支付一次 inflation，子积事件从均匀投影得到。真子积实例达到 2/3=(4/3)·(1/2)。lake build、14 条陈述和 19 份公理输出通过。
+- 13:59　F2 提交 9ae9fb926 推送成功。F3 从有限加法群的均匀平移与条件平均开始，在新块使用两个独立取样变量。
+- 12-26 14:00:40　Lean 单文件核验 `Conditional.lean` 未通过（5 处），L38:14: error: Function expected at。
+- 12-26 14:00:54　Lean 单文件核验 `Conditional.lean` 通过。
+- 12-26 14:01:34　Lean 单文件核验 `Conditional.lean` 未通过（1 处），L157:2: error: Type mismatch: After simplification, term。
+- 12-26 14:01:52　Lean 单文件核验 `Conditional.lean` 通过。
+- 12-26 14:02:23　Lean 单文件核验 `Conditional.lean` 通过。
+- 14:02　用有限群平移和核的满射参数化证明共同商上两次计数相等，并验证三个候选上界的最小值。兼容性与满射条件将在具体 CRT 乘积上逐条构造。
+- 12-26 14:03:49　Lean 单文件核验 `Moment.lean` 通过。
+- 12-26 14:04:17　Lean 单文件核验 `Moment.lean` 通过。
+- 14:04　AC.square_decomp 严格用 R.erase p 分离有序交叉项，AC.second_le_phi 和 AC.phi_le_psi 与独立子族版 AC.union_second 通过。依赖集合使用 J p ∪ J q。
+- 12-26 14:05:35　Lean 单文件核验 `Resampling.lean` 通过。
+- 12-26 14:07:08　Lean 单文件核验 `Matching.lean` 未通过（7 处），L73:29: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 14:07:28　Lean 单文件核验 `Matching.lean` 通过。
+- 14:08　AC.two_samples 将两个独立新坐标与同一低位的期望等同，AC.hits_le、AC.bMean_rect_le 从行列单射计算商纤维上界。lake build 通过（2189 jobs）。
+- 12-26 14:09:19　Lean 单文件核验 `Grid.lean` 未通过（2 处），L50:69: error: Type mismatch。
+- 12-26 14:09:28　Lean 单文件核验 `Grid.lean` 通过。
+- 12-26 14:10:11　Lean 单文件核验 `Grid.lean` 未通过（3 处），L180:2: error: Type mismatch: After simplification, term。
+- 12-26 14:10:25　Lean 单文件核验 `Grid.lean` 通过。
+- 14:10　AC.Grid 只含两个正模数。对每个模数用 ordProj、ordCompl 拆分，证明完整块与低位联合单射、兼容同余的二轴 CRT lift、K 及 b 的逐点界。
+- 12-26 14:12:13　Lean 单文件核验 `Primary.lean` 未通过（2 处），L34:67: error: unsolved goals。
+- 12-26 14:12:36　Lean 单文件核验 `Primary.lean` 未通过（1 处），L119:71: error: Application type mismatch: The argument。
+- 12-26 14:12:58　Lean 单文件核验 `Primary.lean` 通过。
+- 14:13　AC.Grid.split_bij、read_agree、low_agree、replace 通过。定位到 Subtype 与 LinearOrder 两个 DecidableEq 实例造成的 update 展开超时，统一索引作用域中的 DecidableEq 后消除。
+- 12-26 14:14:08　Lean 单文件核验 `Trace.lean` 通过。
+- 12-26 14:14:33　Lean 单文件核验 `Trace.lean` 通过。
+- 14:14　AC.Grid.shared_lift 先解两轴一般 CRT，再分别替换当前 primary 块，得到真实的独立新样本。AC.Grid.pair_identity、pair_le、Fits.trace_count、Fits.trace_dep 全部编译成功。
+- 12-26 14:16:03　Lean 单文件核验 `Panel.lean` 通过。
+- 12-26 14:17:13　Lean 单文件核验 `PairExample.lean` 未通过（3 处），L34:46: error: Tactic `decide` failed to reduce。
+- 12-26 14:17:35　Lean 单文件核验 `PairExample.lean` 未通过（3 处），L46:12: error: don't know how to synthesize implicit argument `k`。
+- 12-26 14:17:59　Lean 单文件核验 `PairExample.lean` 通过。
+- 14:21　F3 的 lake build 成功。23 个主定理、含实例 30 条传递公理清单通过，模 15 的两条不相交直线给出 1/75 的共同低位乘积和 8/75 的整轮 Ψ。运行提交前构建和指定分支 push。
+- 12-26 14:22:55　Lean 单文件核验 `Inert.lean` 通过。
+- 12-26 14:23:41　Lean 单文件核验 `SmallPrimes.lean` 未通过（2 处），L38:4: error: Type mismatch: After simplification, term。
+- 12-26 14:23:48　Lean 单文件核验 `SmallPrimes.lean` 通过。
+- 14:24　指定分支已收到 F3 a68984dce。F4 首批构建成功。阶的最小性在四个小素数上直接用 decide 逐指数验证，另有 v₂、奇数部分和支撑的通用证明。后台 CRT 模块批次通过，最高 PSS 2098 MiB。
+- 12-26 14:25:52　Lean 单文件核验 `Fibre.lean` 未通过（3 处），L33:42: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it d。
+- 12-26 14:26:06　Lean 单文件核验 `Fibre.lean` 通过。
+- 12-26 14:26:55　Lean 单文件核验 `Slice.lean` 通过。
+- 12-26 14:27:09　Lean 单文件核验 `Slice.lean` 通过。
+- 12-26 14:28:05　Lean 单文件核验 `FibreExample.lean` 未通过（1 处），L52:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 14:28:12　Lean 单文件核验 `FibreExample.lean` 通过。
+- 12-26 14:28:25　Lean 单文件核验 `FibreExample.lean` 未通过（1 处），L89:46: error: failed to synthesize。
+- 12-26 14:28:34　Lean 单文件核验 `FibreExample.lean` 通过。
+- 14:30　F4 有 38 个主定理条目通过。FibreEval 的首次直接运行产生 12246 行；加 module 后解释器找不到外部 Decidable 实现，恢复普通 import 调用。
+- 14:31　F4 的点集、基数、支撑、top、H、w 与全部支撑轮的切片逐项一致，400 个纤维、11816 个切片。公式 (1) 在 7 的整条线取等，3 × 3 到 15 × 15 的 lift 保持 1/3。38 个主定理、含实例 51 个声明通过传递公理审计。执行提交前构建与推送。
+- 12-26 14:33:00　Lean 单文件核验 `Criterion.lean` 通过。
+- 12-26 14:33:13　Lean 单文件核验 `Criterion.lean` 通过。
+- 12-26 14:33:55　Lean 单文件核验 `Phi.lean` 未通过（2 处），L24:16: error: Type mismatch。
+- 12-26 14:34:07　Lean 单文件核验 `Phi.lean` 通过。
+- 12-26 14:34:30　Lean 单文件核验 `ScheduleC.lean` 通过。
+- 12-26 14:34:50　Lean 单文件核验 `ScheduleC.lean` 通过。
+- 12-26 14:35:30　Lean 单文件核验 `Prices.lean` 未通过（4 处），L80:42: error: unsolved goals。
+- 12-26 14:35:43　Lean 单文件核验 `Prices.lean` 通过。
+- 12-26 14:36:17　Lean 单文件核验 `CriterionExample.lean` 未通过（2 处），L17:13: error: failed to synthesize。
+- 12-26 14:36:24　Lean 单文件核验 `CriterionExample.lean` 通过。
+- 14:37　F4 fa224253d 已推送。AC.dcrit / AC.dcrit_phi 在 lcm 环面上成功。{7,19} 的 periodWeight 总费用 64/243，targets=(3,1) 的两个实际纤维都非空，另有直接避点。附 L=7 的 0.892035 显式证书实例。预备提交 F5 主体。
+- 12-26 14:38:44　Lean 单文件核验 `Grouping.lean` 通过。
+- 12-26 14:39:17　Lean 单文件核验 `Grouping.lean` 通过。
+- 12-26 14:40:16　Lean 单文件核验 `Extension.lean` 未通过（1 处），L99:2: error: linarith failed to find a contradiction。
+- 12-26 14:40:25　Lean 单文件核验 `Extension.lean` 通过。
+- 12-26 14:41:33　Lean 单文件核验 `OneRound.lean` 未通过（1 处），L70:6: error: Tactic `rewrite` failed: motive is not type correct:。
+- 12-26 14:41:54　Lean 单文件核验 `OneRound.lean` 通过。
+- 12-26 14:42:28　Lean 单文件核验 `ExtensionExample.lean` 未通过（1 处），L47:46: error: unsolved goals。
+- 12-26 14:42:38　Lean 单文件核验 `ExtensionExample.lean` 通过。
+- 14:44　式 (12) 用轮与状态的积索引作一次 Cauchy–Schwarz，式 (14) 保留 1−δ 分母。§10 L448 的 18、4、21 个点及费用 0、1/81、64/19683 在内核中复核。扩集的显式数值前提在小截断实例下验证。执行 F5 构建提交与指定推送。
+- 14:45　F5 已成功推送至指定分支 5c664b7ab。57 项、含实例 78 个传递公理清单全部通过。开始 F6。
+- 12-26 14:46:06　Lean 单文件核验 `Numerator.lean` 通过。
+- 12-26 14:47:26　Lean 单文件核验 `Support.lean` 未通过（1 处），L64:4: error(lean.synthInstanceFailed): failed to synthesize instance of type class。
+- 12-26 14:47:34　Lean 单文件核验 `Support.lean` 未通过（1 处），L66:43: error: Function expected at。
+- 12-26 14:47:47　Lean 单文件核验 `Support.lean` 通过。
+- 12-26 14:48:41　Lean 单文件核验 `PairSum.lean` 通过。
+- 12-26 14:49:53　Lean 单文件核验 `Cells.lean` 通过。
+- 12-26 14:50:07　Lean 单文件核验 `Cells.lean` 通过。
+- 12-26 14:50:34　Lean 单文件核验 `Fresh.lean` 未通过（2 处），L17:2: error: Invalid alternative name `h`: Expected `ind`。
+- 12-26 14:50:44　Lean 单文件核验 `Fresh.lean` 通过。
+- 12-26 14:51:43　Lean 单文件核验 `JointCut.lean` 未通过（1 处），L93:14: error: Application type mismatch: The argument。
+- 12-26 14:51:52　Lean 单文件核验 `JointCut.lean` 通过。
+- 12-26 14:52:36　Lean 单文件核验 `CellExample.lean` 未通过（2 处），L43:46: error: unsolved goals。
+- 12-26 14:52:44　Lean 单文件核验 `CellExample.lean` 通过。
+- 14:54　完成 (E4) 与共同阶截断双向归约。71 项、96 个公理清单通过。严格号借助真扩集恢复，实例中小截断达到 4/27、扩集超出。
+- 12-26 14:55:02　Lean 单文件核验 `DivisorInverse.lean` 通过。
+- 12-26 14:55:41　Lean 单文件核验 `NativeCounts.lean` 通过。
+- 12-26 14:56:16　Lean 单文件核验 `CycloCounts.lean` 通过。
+- 12-26 14:56:24　Lean 单文件核验 `CycloCounts.lean` 通过。
+- 12-26 14:56:56　Lean 单文件核验 `NativeExample.lean` 通过。
+- 14:59　(E1) 两种计数均通过。gcd(9^9−1,25^9−1)=1064，W=2，精确阶重数为 1。新增开发时可选的 --incremental，按传递源码和私有 olean 指纹复用先前 Lean 输出。默认模式和 --check 全量核验。本次 75 条主定理、101 条传递公理清单全量通过。
+- 12-26 14:59:59　Lean 单文件核验 `Stair.lean` 通过。
+- 12-26 15:00:56　Lean 单文件核验 `Cancel.lean` 未通过（1 处），L36:61: error: Tactic `rewrite` failed: motive is not type correct:。
+- 12-26 15:01:04　Lean 单文件核验 `Cancel.lean` 通过。
+- 12-26 15:02:06　Lean 单文件核验 `FiveSum.lean` 未通过（2 处），L48:13: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 15:02:15　Lean 单文件核验 `FiveSum.lean` 未通过（1 处），L48:13: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 15:02:34　Lean 单文件核验 `FiveSum.lean` 未通过（1 处），L50:37: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 15:02:45　Lean 单文件核验 `FiveSum.lean` 通过。
+- 12-26 15:03:26　Lean 单文件核验 `EnergyPair.lean` 通过。
+- 12-26 15:04:23　Lean 单文件核验 `Energy.lean` 通过。
+- 12-26 15:05:07　Lean 单文件核验 `EnergyExample.lean` 通过。
+- 12-26 15:05:25　Lean 单文件核验 `EnergyExample.lean` 未通过（1 处），L65:29: error: unsolved goals。
+- 15:06　补充 T 实际下限以上的非空实例。直接对 10000019 归约素性需要较多内存，主动停止单文件测试，改用 Mathlib 的 NormNum.Prime 生成内核可检验证明。
+- 12-26 15:06:01　Lean 单文件核验 `EnergyExample.lean` 未通过（0 处），Lean exit -15。
+- 12-26 15:06:20　Lean 单文件核验 `EnergyExample.lean` 通过。
+- 15:07　(E2) 五重求和、阶梯积分和与 T 的等价式全部通过。重复断点和反向长轴的实例已证。10000019 使用 NormNum.Prime 成功认证，给出实际尾部非空面板。增量核对新增 15 个声明，累计 85 个主定理条目，116 个声明。
+- 12-26 15:09:10　Lean 单文件核验 `DivisorProducts.lean` 通过。
+- 12-26 15:10:23　Lean 单文件核验 `LocalPositive.lean` 未通过（4 处），L26:26: error(lean.unknownIdentifier): Unknown constant `Nat.mul_eq_one.mp`。
+- 12-26 15:10:35　Lean 单文件核验 `LocalPositive.lean` 通过。
+- 12-26 15:11:42　Lean 单文件核验 `Geometric.lean` 通过。
+- 12-26 15:12:50　Lean 单文件核验 `PositiveForm.lean` 未通过（3 处），L38:2: error: Tactic `apply` failed: could not unify the conclusion of `sum_congr rfl`。
+- 12-26 15:15:44　Lean 单文件核验 `PositiveForm.lean` 未通过（1 处），L38:16: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 15:15:55　Lean 单文件核验 `PositiveForm.lean` 通过。
+- 12-26 15:16:44　Lean 单文件核验 `Plus.lean` 通过。
+- 12-26 15:17:18　Lean 单文件核验 `LocalPositive.lean` 通过。
+- 12-26 15:17:38　Lean 单文件核验 `PlusPanel.lean` 未通过（1 处），L1:0: error: object file '/workspace/a303656/analysis/persistent/lean-20261223/.lake/build/lib/lean/A303656lean/Plus.olean' o。
+- 12-26 15:17:46　Lean 单文件核验 `PlusPanel.lean` 通过。
+- 12-26 15:18:19　Lean 单文件核验 `PlusExample.lean` 通过。
+- 15:19　( E3 ) 核对所有正 d,e 的严格正性、偶数/越界时 Z=0、有限平方和的单调性、等阶精确性和充分条件。lake build 通过，已审计 95 条主陈述、130 份公理列表。本地选取 N=5·3^k 的非空实例，k=4 时 p=811 可供下一项核验。
+- 12-26 15:20:42　Lean 单文件核验 `Diagonal.lean` 未通过（3 处），L27:13: error: Application type mismatch: The argument。
+- 12-26 15:20:53　Lean 单文件核验 `Diagonal.lean` 通过。
+- 12-26 15:21:26　Lean 单文件核验 `DiagonalExample.lean` 未通过（6 处），L14:25: error: maximum recursion depth has been reached。
+- 12-26 15:21:43　Lean 单文件核验 `DiagonalExample.lean` 通过。
+- 12-26 15:22:29　Lean 单文件核验 `Remainder.lean` 未通过（2 处），L20:33: error: Invalid argument name `occs` for function `cross_comm`。
+- 12-26 15:22:36　Lean 单文件核验 `Remainder.lean` 通过。
+- 12-26 15:22:54　Lean 单文件核验 `Remainder.lean` 通过。
+- 12-26 15:23:20　Lean 单文件核验 `RemainderExample.lean` 通过。
+- 15:24　(E5)、(E7)、(E8) 编译和增量审计均通过（102 条主陈述、140 份公理列表）。核验 p=811，阶均为 405。用 7、19 的两单点费用验证 E8 取等。E6 将与 Y2 的 a=b=1 分组共用证明。
+- 12-26 15:25:34　Lean 单文件核验 `Shape.lean` 未通过（2 处），L65:16: error: Tactic `rewrite` failed: motive is not type correct:。
+- 12-26 15:25:44　Lean 单文件核验 `Shape.lean` 通过。
+- 12-26 15:26:45　Lean 单文件核验 `ShapeAxes.lean` 通过。
+- 12-26 15:27:45　Lean 单文件核验 `ShapeWeight.lean` 未通过（2 处），L85:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 15:27:54　Lean 单文件核验 `ShapeWeight.lean` 通过。
+- 12-26 15:29:17　Lean 单文件核验 `RatioKernel.lean` 通过。
+- 12-26 15:30:07　Lean 单文件核验 `ShapeExample.lean` 通过。
+- 12-26 15:31:49　Lean 单文件核验 `EqualRatio.lean` 未通过（1 处），L88:69: error: unsolved goals。
+- 12-26 15:32:01　Lean 单文件核验 `EqualRatio.lean` 通过。
+- 12-26 15:32:13　Lean 单文件核验 `EqualRatio.lean` 通过。
+- 12-26 15:32:35　Lean 单文件核验 `EqualExample.lean` 未通过（1 处），L21:33: error: `simp` made no progress。
+- 12-26 15:32:49　Lean 单文件核验 `EqualExample.lean` 未通过（4 处），L21:43: error(lean.synthInstanceFailed): failed to synthesize instance of type class。
+- 12-26 15:32:58　Lean 单文件核验 `EqualExample.lean` 通过。
+- 15:34　(Y1)、(Y2)、精确分组及 (E6) 通过 lake build 与审计。114 条主陈述、156 份公理列表。p=31 核验 j=0；7 与 19 核验不同 top 幂、相同余因子的合并。
+- 12-26 15:35:32　Lean 单文件核验 `Smooth.lean` 未通过（2 处），L35:2: error: Invalid alternative name `h`: Expected `ind`。
+- 12-26 15:35:40　Lean 单文件核验 `Smooth.lean` 通过。
+- 12-26 15:36:27　Lean 单文件核验 `SplitKernel.lean` 通过。
+- 12-26 15:37:34　Lean 单文件核验 `SingleCoeff.lean` 未通过（2 处），L95:11: error: unsolved goals。
+- 12-26 15:37:50　Lean 单文件核验 `SingleCoeff.lean` 通过。
+- 12-26 15:38:36　Lean 单文件核验 `DivisorPair.lean` 未通过（3 处），L45:8: error: Tactic `rewrite` failed: motive is not type correct:。
+- 12-26 15:38:42　Lean 单文件核验 `DivisorPair.lean` 通过。
+- 12-26 15:39:33　Lean 单文件核验 `Ratio.lean` 通过。
+- 12-26 15:40:36　Lean 单文件核验 `SkewPanel.lean` 未通过（6 处），L15:25: error: maximum recursion depth has been reached。
+- 12-26 15:40:47　Lean 单文件核验 `SkewPanel.lean` 通过。
+- 15:40　SkewPanel 的首次决定性素性检查 p=271 超过默认递归深度，紧随其后的未完成定义触发 Lean rc2 的 ExplicitBoxing panic。只在该处调高 maxRecDepth，重新用普通 decide，完整文件已无报错。
+- 12-26 15:41:31　Lean 单文件核验 `RatioExample.lean` 通过。
+- 12-26 15:42:02　Lean 单文件核验 `RatioExample.lean` 未通过（1 处），L71:4: error: maximum recursion depth has been reached。
+- 12-26 15:42:17　Lean 单文件核验 `RatioExample.lean` 未通过（1 处），L74:13: error: maximum recursion depth has been reached。
+- 12-26 15:42:36　Lean 单文件核验 `RatioExample.lean` 未通过（2 处），L102:21: error(lean.unknownIdentifier): Unknown identifier `exists_pos_of_sum_pos`。
+- 12-26 15:42:53　Lean 单文件核验 `RatioExample.lean` 通过。
+- 15:44　P113 总入口 lake build 已通过，文档检查发现 Energy.J_eq 与 Ratio.J_eq 同短名。后者改为 J_eq_JS_one，避免源码定位歧义。
+- 15:44　(Y4) 内核分步预检退出码 1。
+- 15:44　第二次构建通过，短名检索又遇到 Small.split_low 和 Ratio.split_low。源码定位器改成核对 namespace 加定理全名，保留 named section 的栈层级。重跑完整公理审计。
+- 12-26 15:45:33　Lean 单文件核验 `Same.lean` 通过。
+- 12-26 15:46:25　Lean 单文件核验 `SameExample.lean` 通过。
+- 15:47　Bucket 单文件预检退出码 1。
+- 15:48　Bucket 单文件预检退出码 0。
+- 15:48　Y5Preview 单文件预检退出码 0。
+- 15:49　完整重查通过 175 份公理列表，增量加入 (Y4) 后累计 133 项主陈述、183 份公理列表。修正早期 STATEMENTS 中 split_bij 与 Fits.trace_avg 多摘录后续代码的问题，不改变 Lean 声明。31、271 异阶比单向 4/405，总费用 128/2025。
+- 12-26 15:50:15　Lean 单文件核验 `BucketStep.lean` 通过。
+- 12-26 15:51:31　Lean 单文件核验 `SievePass.lean` 通过。
+- 12-26 15:52:28　Lean 单文件核验 `SieveResult.lean` 通过。
+- 12-26 15:53:08　Lean 单文件核验 `Directions.lean` 通过。
+- 12-26 15:54:02　Lean 单文件核验 `BucketExample.lean` 未通过（1 处），L37:37: error: Tactic `decide` failed to reduce。
+- 12-26 15:54:15　Lean 单文件核验 `BucketExample.lean` 通过。
+- 12-26 15:55:10　Lean 单文件核验 `Rounding.lean` 通过。
+- 12-26 15:55:26　Lean 单文件核验 `Rounding.lean` 通过。
+- 15:57　F7 引入 LTE 所需 Mathlib.NumberTheory.Multiplicity，构建退出码 0。
+- 15:58　Beta 单文件预检退出码 1。
+- 15:59　Beta 单文件预检退出码 0。
+- 15:59　Coset 单文件预检退出码 1。
+- 16:00　Coset 单文件预检退出码 0。
+- 16:01　Orbits 单文件预检退出码 1。
+- 16:01　F6 完成。lake build 5931 jobs 通过，全量重查 144 条陈述、198 份公理清单。(Y5) 检查任意顺序的不同素数、每趟按指数递增、任意中间步骤和逐标签取整。F7 的预检仅在 .lake 内进行，下一阶段单独提交。按规定推送 F6。
+- 16:01　Orbits 单文件预检退出码 1。
+- 16:01　F6 由 5c664b7ab 推送至 351cd809b 成功。进入 F7，局部权重使用 model.py 中的计数定义。Beta 与 Coset 的预检通过。
+- 12-26 16:01:52　Lean 单文件核验 `Orbits.lean` 通过。
+- 12-26 16:02:45　Lean 单文件核验 `OrbitMass.lean` 通过。
+- 12-26 16:03:35　Lean 单文件核验 `NormTable.lean` 未通过（2 处），L57:2: error: No goals to be solved。
+- 12-26 16:03:44　Lean 单文件核验 `NormTable.lean` 通过。
+- 12-26 16:04:41　Lean 单文件核验 `TwoMass.lean` 未通过（3 处），L68:73: error: No goals to be solved。
+- 12-26 16:04:51　Lean 单文件核验 `TwoMass.lean` 通过。
+- 12-26 16:09:18　Lean 单文件核验 `TwoPhase.lean` 未通过（2 处），L46:9: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached。
+- 12-26 16:09:43　Lean 单文件核验 `TwoPhase.lean` 通过。
+- 12-26 16:10:05　Lean 单文件核验 `TwoExample.lean` 通过。
+- 16:11　OddLift 单文件预检退出码 0。
+- 16:11　F7 的 2 处验证通过。模 1、2、4、8 的整个表在 kernel 中计算，模 32 另有非平凡相位实例。增量审计共 155 条、218 个声明。
+- 12-26 16:12:05　Lean 单文件核验 `OddLift.lean` 通过。
+- 12-26 16:12:59　Lean 单文件核验 `OddNorm.lean` 通过。
+- 12-26 16:13:38　Lean 单文件核验 `Obstruction.lean` 通过。
+- 12-26 16:14:03　Lean 单文件核验 `OddExample.lean` 未通过（6 处），L16:9: error(lean.synthInstanceFailed): failed to synthesize instance of type class。
+- 12-26 16:14:14　Lean 单文件核验 `OddExample.lean` 通过。
+- 16:15　ThreeMass 单文件预检退出码 1。
+- 16:15　F7 完成惰性素数的点态失败判据，p=3、5、7 的核验和审计通过。
+- 12-26 16:15:26　Lean 单文件核验 `ThreeMass.lean` 通过。
+- 12-26 16:16:23　Lean 单文件核验 `ThreePoint.lean` 通过。
+- 12-26 16:17:06　Lean 单文件核验 `ThreeProportion.lean` 通过。
+- 12-26 16:17:37　Lean 单文件核验 `ThreeExample.lean` 通过。
+- 16:18　F7 的 3 处完整条件和实例通过。模 81 的坏比例 20/27 且平均质量 1/3。审计 164 条、233 个声明。
+- 12-26 16:19:21　Lean 单文件核验 `Profile.lean` 通过。
+- 12-26 16:19:31　Lean 单文件核验 `Profile.lean` 通过。
+- 12-26 16:20:35　Lean 单文件核验 `ProfileProduct.lean` 未通过（2 处），L14:71: error: unsolved goals。
+- 12-26 16:20:44　Lean 单文件核验 `ProfileProduct.lean` 通过。
+- 12-26 16:21:13　Lean 单文件核验 `ProfileAverage.lean` 通过。
+- 12-26 16:21:55　Lean 单文件核验 `Profile120.lean` 未通过（3 处），L61:4: error: No goals to be solved。
+- 12-26 16:22:09　Lean 单文件核验 `Profile120.lean` 通过。
+- 12-26 16:22:57　Lean 单文件核验 `ModelExample.lean` 通过。
+- 16:23　ModelExample 单文件通过，合并构建发现 AC.Small.count3 与 CellExample 同名，改名 normCount3、normCount5 后重建。
+- 16:24　StepPeriod 单文件预检退出码 0。
+- 16:24　F7 完成 profile 定义与 q=120 的 120 个余数核验。合并修复后构建通过，增量审计共 170 条、243 个声明。
+- 12-26 16:24:50　Lean 单文件核验 `StepPeriod.lean` 通过。
+- 12-26 16:25:26　Lean 单文件核验 `InertMod.lean` 未通过（4 处），L72:43: error: don't know how to synthesize placeholder for argument `h`。
+- 12-26 16:25:36　Lean 单文件核验 `InertMod.lean` 通过。
+- 12-26 16:26:12　Lean 单文件核验 `Strides.lean` 未通过（2 处），L24:2: error: Type mismatch。
+- 12-26 16:26:28　Lean 单文件核验 `Strides.lean` 通过。
+- 12-26 16:26:50　Lean 单文件核验 `Truncate.lean` 通过。
+- 12-26 16:27:19　Lean 单文件核验 `Trim.lean` 通过。
+- 12-26 16:28:03　Lean 单文件核验 `TrimExample.lean` 通过。
+- 16:29　Glue 单文件预检退出码 0。
+- 16:29　F7 同目标截断的两条陈述、精确序数和实例均通过。增量审计 174 条、252 个声明。
+- 12-26 16:29:30　Lean 单文件核验 `Glue.lean` 通过。
+- 12-26 16:30:09　Lean 单文件核验 `Synchronize.lean` 通过。
+- 12-26 16:30:37　Lean 单文件核验 `P1.lean` 通过。
+- 12-26 16:32:28　Lean 单文件核验 `PanelQ.lean` 未通过（1 处），L59:4: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached。
+- 12-26 16:32:48　Lean 单文件核验 `PanelQ.lean` 通过。
+- 16:34　SquareCRT 单文件预检退出码 0。
+- 16:34　F7 的 P1 正向、(N) 到 LP 及带 OldCertificate 与 TailCondition 的合成全部通过。q=4202906400 在 {7,19} 上的所有输出有正支撑。增量审计 183 条，264 个声明。
+- 12-26 16:34:41　Lean 单文件核验 `SquareCRT.lean` 通过。
+- 12-26 16:35:19　Lean 单文件核验 `IntegerCRT.lean` 通过。
+- 12-26 16:35:57　Lean 单文件核验 `IntegerExample.lean` 未通过（3 处），L26:38: error(lean.unknownIdentifier): Unknown identifier `forall_mem_singleton`。
+- 12-26 16:36:03　Lean 单文件核验 `IntegerExample.lean` 通过。
+- 16:37　F7 整数 CRT 的完整证明与实例通过。两素数模平方的类为 7604 mod 17689，只核验两个指定指数对。合并构建 6013 jobs。增量审计 189 条、274 个声明。
+- 16:37　ModelEval.lean 直接对照计数和 eventual powers，退出码 0。
+- 16:38　对照 model.py 的局部表、幂项、q=120 乘积项及全 profile，退出码 1。
+- 16:38　首次与 model.py 比较在第 5、7 素数幂的输出顺序处中断。改为逐素数循环后复核。
+- 16:39　F7 编译通过后按顺序读取 R1、R2 卡与两份本地 PDF。ModelEval 的 353 个解数、1904 个幂项、960 个乘积项与 120 个 profile 全同。
+- 16:41　构建 Mathlib.Topology.Instances.ZMod 以准确书写有限层极限陈述。退出码 0。
+- 16:41　Zhat 单文件预检退出码 1。
+- 16:42　Zhat 单文件预检退出码 0。
+- 16:43　LimitDefs 单文件预检退出码 0。
+- 16:43　PosLP 单文件预检退出码 0。
+- 16:45　Dyadic 单文件预检退出码 1。
+- 16:45　Dyadic 单文件预检退出码 0。
+- 16:45　F7 DONE。lake build 6013 jobs，fibrekit 二次比对通过，189 条定理和 274 个不同声明全部重新执行 #print axioms。无不许可依赖。Phase 0 的全库构建继续，并核对最后的 A2、V 接口。
+- 16:46　已推送 F7，351cd809b → 26b04793c。整库编译期间把 F8 的陈述和已预检的引理收进正常构建，保留开放部分为命题定义。
+- 12-26 16:46:10　Lean 单文件核验 `Zhat.lean` 通过。
+- 12-26 16:46:28　Lean 单文件核验 `Limit.lean` 通过。
+- 12-26 16:46:44　Lean 单文件核验 `PosLP.lean` 通过。
+- 12-26 16:46:55　Lean 单文件核验 `Windows.lean` 通过。
+- 12-26 16:48:21　Lean 单文件核验 `Cylinder.lean` 未通过（1 处），L43:13: error: typeclass instance problem is stuck。
+- 12-26 16:48:35　Lean 单文件核验 `Cylinder.lean` 通过。
+- 12-26 16:49:32　Lean 单文件核验 `LimitExample.lean` 未通过（1 处），L25:2: error: unsolved goals。
+- 12-26 16:49:39　Lean 单文件核验 `LimitExample.lean` 通过。
+- 16:50　Persistence 单文件预检退出码 1。
+- 16:50　Persistence 单文件预检退出码 1。
+- 16:51　Persistence 单文件预检退出码 1。
+- 16:51　Persistence 单文件预检退出码 0。
+- 16:54　F8 初步结果。lake build 6649 jobs，196 条定理及 283 个传递公理列表全量通过。完成相容剩余类、Haar 归一化、有限积分和条件链。
+- 12-26 16:55:10　Lean 单文件核验 `Persistence.lean` 通过。
+- 12-26 16:55:30　Lean 单文件核验 `PersistenceExample.lean` 通过。
+- 16:56　Periodic 单文件预检退出码 1。
+- 16:56　F8 证明 POS ⇒ LP 与剩余零集条件。201 条定理，289 个声明通过审计。纠正 REPORT.md 中 R1、R2 卡号，STATEMENTS.md 原引用已正确。
+- 16:56　Periodic 单文件预检退出码 1。
+- 12-26 16:56:44　Lean 单文件核验 `Periodic.lean` 通过。
+- 12-26 16:57:25　Lean 单文件核验 `Weight.lean` 未通过（2 处），L40:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 16:57:35　Lean 单文件核验 `Weight.lean` 未通过（1 处），L40:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 16:57:46　Lean 单文件核验 `Weight.lean` 通过。
+- 12-26 16:58:14　Lean 单文件核验 `WeightExample.lean` 未通过（2 处），L33:2: error: unsolved goals。
+- 12-26 16:58:30　Lean 单文件核验 `WeightExample.lean` 通过。
+- 16:59　Threshold 单文件预检退出码 0。
+- 16:59　F8 验证完整指数域、所有有符号有序平方对、W 的支持和闭区间平均。lake build 6659 jobs，209 个条目、299 个声明。
+- 12-26 17:00:01　Lean 单文件核验 `Threshold.lean` 通过。
+- 17:00　Transfer 单文件预检退出码 0。
+- 12-26 17:01:09　Lean 单文件核验 `Transfer.lean` 通过。
+- 12-26 17:01:28　Lean 单文件核验 `Threshold.lean` 通过。
+- 12-26 17:02:06　Lean 单文件核验 `TransferExample.lean` 未通过（1 处），L36:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 17:02:15　Lean 单文件核验 `TransferExample.lean` 未通过（1 处），L36:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 17:02:24　Lean 单文件核验 `TransferExample.lean` 通过。
+- 17:04　BetaCRT 单文件预检退出码 0。
+- 17:04　F8 以 I3 与 Convergence 推出 V，及假定 A2、I3、(N) 的合成。217 个条目，310 个声明通过。定模实例得到实际频率 1/30，界 2/15。
+- 12-26 17:04:41　Lean 单文件核验 `BetaCRT.lean` 通过。
+- 12-26 17:05:16　Lean 单文件核验 `Eventual.lean` 未通过（8 处），L29:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 17:05:31　Lean 单文件核验 `Eventual.lean` 未通过（1 处），L38:15: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 17:05:40　Lean 单文件核验 `Eventual.lean` 通过。
+- 12-26 17:06:39　Lean 单文件核验 `Output.lean` 未通过（8 处），L49:28: error(lean.synthInstanceFailed): failed to synthesize instance of type class。
+- 17:06　InstanceTest 单文件预检退出码 1。
+- 12-26 17:07:08　Lean 单文件核验 `Output.lean` 未通过（2 处），L19:2: error: failed to synthesize。
+- 12-26 17:07:33　Lean 单文件核验 `Output.lean` 通过。
+- 12-26 17:07:56　Lean 单文件核验 `Marginal.lean` 未通过（2 处），L27:57: error: unsolved goals。
+- 12-26 17:08:09　Lean 单文件核验 `Marginal.lean` 通过。
+- 17:08　InstanceTest 单文件预检退出码 1。
+- 12-26 17:09:01　Lean 单文件核验 `OutputSupport.lean` 通过。
+- 12-26 17:09:38　Lean 单文件核验 `OutputExample.lean` 未通过（5 处），L17:42: error: Tactic `decide` failed to reduce。
+- 12-26 17:10:14　Lean 单文件核验 `OutputExample.lean` 通过。
+- 17:12　TestProjection 单文件预检退出码 1。
+- 17:12　TestProjection 单文件预检退出码 0。
+- 17:12　F8 完成 β 的 CRT、相容 eventual powers、实际输出律、点态有限零集等式和 LP ⇔ 满支集。235 个条目、331 个声明通过。Support.olean 不存在时正常调用 Lake 编译对应依赖，成功。
+- 12-26 17:13:19　Lean 单文件核验 `FiniteProjection.lean` 通过。
+- 12-26 17:14:27　Lean 单文件核验 `L2Limit.lean` 未通过（4 处），L48:8: error: Application type mismatch: The argument。
+- 12-26 17:14:42　Lean 单文件核验 `L2Limit.lean` 通过。
+- 12-26 17:15:46　Lean 单文件核验 `QuotientSets.lean` 未通过（1 处），L49:2: error: Type mismatch。
+- 12-26 17:15:58　Lean 单文件核验 `QuotientSets.lean` 通过。
+- 12-26 17:16:57　Lean 单文件核验 `Expectation.lean` 通过。
+- 17:17　单独构建 Martingale.Convergence（缺 43 个依赖），退出码 0。
+- 12-26 17:17:48　Lean 单文件核验 `OutputDensity.lean` 未通过（2 处），L19:2: error: `simp` made no progress。
+- 12-26 17:17:57　Lean 单文件核验 `OutputDensity.lean` 通过。
+- 12-26 17:18:12　Lean 单文件核验 `Martingale.lean` 通过。
+- 12-26 17:19:48　Lean 单文件核验 `MartingaleExample.lean` 未通过（1 处），L23:28: error(lean.synthInstanceFailed): failed to synthesize instance of type class。
+- 12-26 17:19:57　Lean 单文件核验 `MartingaleExample.lean` 通过。
+- 17:21　单独构建 Harmonic.Bounds，退出码 0。
+- 17:22　LogDivisor 单文件预检退出码 1。
+- 17:22　LogDivisor 单文件预检退出码 1。
+- 17:22　LogDivisor 单文件预检退出码 0。
+- 17:23　SigmaDiv 单文件预检退出码 1。
+- 17:23　SigmaDiv 单文件预检退出码 0。
+- 17:24　F8 鞅和二阶矩等价完成。7253 jobs，259 个条目、357 个声明。模 24→120 的条件期望、1→120 的平方差、模 720 在 120 柱集 50 上的积分及最小值柱集内确有收敛点均已核验。
+- 17:24　Lake 构建 LogDivisor、SigmaDiv 返回 0。
+- 12-26 17:25:22　Lean 单文件核验 `SmallOrders.lean` 未通过（2 处），L63:54: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 17:25:39　Lean 单文件核验 `SmallOrders.lean` 通过。
+- 12-26 17:26:17　Lean 单文件核验 `Romanoff.lean` 通过。
+- 12-26 17:27:14　Lean 单文件核验 `PeriodOrder.lean` 未通过（2 处），L27:8: error: ambiguous term, use fully qualified name, possible interpretations [@_root_.lcm_dvd, @Finset.lcm_dvd]。
+- 12-26 17:27:24　Lean 单文件核验 `PeriodOrder.lean` 通过。
+- 12-26 17:27:44　Lean 单文件核验 `PeriodOrder.lean` 未通过（1 处），L93:64: error(lean.invalidField): Invalid field `not_dvd_of_left`: The environment does not contain `Eq.not_dvd_of_left`, so。
+- 12-26 17:28:08　Lean 单文件核验 `PeriodOrder.lean` 通过。
+- 12-26 17:28:32　Lean 单文件核验 `RomanoffExample.lean` 通过。
+- 17:29　Plane 单文件预检退出码 0。
+- 17:30　Entry 单文件预检退出码 1。
+- 17:30　F8 通过底数 5 的 Romanoff 级数定性收敛。精确核对 period 为去除 5 部分的模数上 5 的阶。7439 jobs，272 个条目、372 个声明。
+- 17:30　Entry 单文件预检退出码 0。
+- 17:31　Lake 构建 Plane、Entry 返回 0。
+- 12-26 17:31:45　Lean 单文件核验 `QuadKernel.lean` 通过。
+- 12-26 17:31:55　Lean 单文件核验 `QuadKernel.lean` 通过。
+- 12-26 17:32:25　Lean 单文件核验 `SecondBound.lean` 通过。
+- 12-26 17:33:09　Lean 单文件核验 `Profinite.lean` 未通过（1 处），L36:30: error(lean.invalidField): Invalid field `div_const`: The environment does not contain `Exists.div_const`, so it is no。
+- 12-26 17:33:18　Lean 单文件核验 `Profinite.lean` 通过。
+- 12-26 17:34:57　Lean 单文件核验 `ProfiniteExample.lean` 未通过（9 处），L23:43: error(lean.synthInstanceFailed): failed to synthesize instance of type class。
+- 12-26 17:37:49　Lean 单文件核验 `ProfiniteExample.lean` 未通过（1 处），L42:44: error: maximum recursion depth has been reached。
+- 12-26 17:38:00　Lean 单文件核验 `ProfiniteExample.lean` 通过。
+- 17:40　Tame 单文件预检退出码 1。
+- 17:41　Tame 单文件预检退出码 1。
+- 17:41　Tame 单文件预检退出码 0。
+- 17:42　模 3 核值、模 12 线性等号及模 120 极限严格正性均通过。lake build 7451 个任务完成，增量审计通过，共 294 个条目及 397 个不同声明。SecondBound 不再是前提。
+- 17:42　Lake 构建 Tame 返回 0。
+- 17:43　Cutoff 单文件预检退出码 0。
+- 17:44　Lake 构建 Cutoff 返回 0。
+- 17:44　Spin 单文件预检退出码 0。
+- 17:45　Lake 构建 Spin 返回 0。
+- 17:45　PowerMean 单文件预检退出码 1。
+- 17:45　PowerMean 单文件预检退出码 0。
+- 17:46　Lake 构建 PowerMean 返回 0。
+- 17:46　Stabilize 单文件预检退出码 0。
+- 17:46　Lake 构建 Stabilize 返回 0。
+- 12-26 17:47:42　Lean 单文件核验 `PowerLaw.lean` 未通过（4 处），L41:9: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern。
+- 12-26 17:48:01　Lean 单文件核验 `PowerLaw.lean` 通过。
+- 17:48　PrimeMarginal 单文件预检退出码 1。
+- 17:49　PrimeMarginal 单文件预检退出码 1。
+- 17:49　PrimeMarginal 单文件预检退出码 1。
+- 12-26 17:49:42　Lean 单文件核验 `PrimeMarginal.lean` 未通过（1 处），L113:101: error: Failed to rewrite using equation theorems for `Limit.density`。
+- 12-26 17:49:55　Lean 单文件核验 `PrimeMarginal.lean` 通过。
+- 17:51　PrecisionExample 单文件预检退出码 1。
+- 17:52　PrecisionExample 单文件预检退出码 1。
+- 17:52　First5 单文件预检退出码 1。
+- 12-26 17:52:19　Lean 单文件核验 `PrecisionExample.lean` 未通过（1 处），L48:15: error(lean.synthInstanceFailed): failed to synthesize instance of type class。
+- 12-26 17:52:52　Lean 单文件核验 `PrecisionExample.lean` 未通过（1 处），L48:38: error: failed to synthesize。
+- 12-26 17:53:03　Lean 单文件核验 `PrecisionExample.lean` 通过。
+- 17:54　PrimeFiltration 单文件预检退出码 1。
+- 17:54　A2 命题 13 对全部 P 的有限商稳定性和完整 σ-代数上的密度均已验证。尝试中改正了模 5 样例的指数 1 类型推断及非平凡环实例。lake build 7467 个任务成功，309 条主定理及 415 个不同声明审计通过。
+- 17:54　PrimeFiltration 单文件预检退出码 0。
+- 17:55　Lake 构建 PrimeFiltration 返回 0。
+- 17:55　Relative 单文件预检退出码 1。
+- 12-26 17:55:55　Lean 单文件核验 `Relative.lean` 通过。
+- 17:56　Detection 单文件预检退出码 1。
+- 17:56　Lake 构建 Detection 返回 0。
+- 17:57　DetectionExample 单文件预检退出码 1。
+- 17:57　DetectionExample 单文件预检退出码 0。
+- 17:59　Rough 单文件预检退出码 1。
+- 18:00　Rough 单文件预检退出码 0。
+- 18:00　RoughBoth 单文件预检退出码 1。
+- 18:00　定理 11 的条件正性、定理 12、式 (2) 的条件推论和模 5 非恒定实例通过。lake build 7475 个任务成功，审计 322 条主陈述与 429 份公理清单。
+- 18:01　RoughBoth 单文件预检退出码 0。
+- 18:01　Lake 构建 Rough、Frozen 返回 0。
+- 18:01　Weighted 单文件预检退出码 1。
+- 18:02　Lake 构建 Weighted 返回 0。
+- 18:02　Blend 单文件预检退出码 1。
+- 18:02　Blend 单文件预检退出码 0。
+- 18:03　Lake 构建 Blend 返回 0。
+- 18:03　TestTail 单文件预检退出码 1。
+- 18:03　TestTail 单文件预检退出码 0。
+- 12-26 18:04:05　Lean 单文件核验 `TestTail.lean` 未通过（1 处），L105:4: error: Application type mismatch: The argument。
+- 18:04　Lake 构建 TestTail 返回 0。
+- 18:05　PassTail 单文件预检退出码 1。
+- 18:05　Drop 单文件预检退出码 0。
+- 18:06　PassTail 单文件预检退出码 0。
+- 18:06　Lake 构建 Drop 返回 0。
+- 18:06　Lake 构建 PassTail 返回 0。
+- 18:07　EulerBound 单文件预检退出码 0。
+- 18:07　Lake 构建 EulerBound 返回 0。
+- 18:07　T9 单文件预检退出码 0。
+- 18:08　Lake 构建 T9 返回 0。
+- 18:08　Lake 构建 Weighted、Blend 返回 0。
+- 18:09　TailExample 单文件预检退出码 0。
+- 18:13　引理 8 的底数 5 版 ⇒ 定理 9 ⇒ 式 (16) ⇒ A2 通过 Lake 与增量审计。355 条主陈述，465 个传递公理清单。保留 PrimeTail 明示条件。
+- 18:14　Mathlib 全部 18481 个 Lake jobs 构建完成。直接合并导入 Mathlib 和 A303656lean 并检查 dcrit、A2_of_L8 返回 0。
+- 18:14　VMoments 单文件预检退出码 1。
+- 18:15　VMoments 单文件预检退出码 0。
+- 18:15　把整库合并导入设为 Lake 默认构建目标 MathlibSmoke。lake build 返回 0。
+- 18:15　核对整库构建日志，31 批分别由 Lake 完成。最长一批 948 秒，采样最高 PSS 3097 MiB。更新 TOOLCHAIN.md。
+- 18:15　Lake 构建 VMoments 返回 0。
+- 18:15　VExample 单文件预检退出码 0。
+- 18:16　Lake 构建 VExample 返回 0。
+- 18:18　V 的逐类矩与均方差等价改写、模 120/24/1 的周期权重实例编译通过。检查新增定义索引和 161 段 PDF 对照摘录的路径与页内行号。开始不复用审计缓存的全量核验。
+- 18:20　Lebesgue 单文件预检退出码 1。
+- 18:20　Lebesgue 单文件预检退出码 1。
+- 18:20　Lebesgue 单文件预检退出码 0。
+- 18:20　CutLimit 单文件预检退出码 0。
+- 18:21　CutCheck 单文件预检退出码 0。
+- 18:23　SharedLift 单文件预检退出码 1。
+- 18:23　SharedLift 单文件预检退出码 0。
+- 18:24　LiftPanel 单文件预检退出码 0。
+- 18:25　LiftPanel 单文件预检退出码 0。
+- 18:26　LiftCheck 单文件预检退出码 1。
+- 18:26　LiftCheck 单文件预检退出码 0。
+- 18:27　按 R4 的整数推论回查 genuine 假设的作用。在 .lake 预检模平方 tame lift、四类共享和倍率 1729 的双向判据。复核 7、19 的输出 lifts 9、23 没有覆盖任一完整 parity。
+- 18:28　再次运行 fibrekit.py 与 ACP model.py 对照，两个 --check 串行返回 0。
+- 18:28　全量生成公理与陈述审计返回 0，Checked 365 statements and 476 axiom lists (476 fresh).
+- 18:28　再次确认原始 commit 为祖先，身份、路径和忽略状态符合要求。181 个模块均从库入口可达。顶层 MathlibSmoke 与项目主库合并构建。
+- 18:29　Lake 构建 Lebesgue、CutLimit、CutExample 返回 0。
+- 18:30　P05/P113 实积分和实极限版本 的默认构建和增量审计退出码 0，Checked 377 statements and 490 axiom lists (14 fresh).
+- 18:31　R4Replay 单文件预检退出码 1。
+- 18:31　Lake 构建 SharedLift、LiftPanel、LiftExample 返回 0。
+- 18:31　R4Replay 单文件预检退出码 0。
+- 18:32　R4 的共同 lift、整数 CRT 衔接及两项精度复验 的默认构建和增量审计退出码 0，Checked 393 statements and 511 axiom lists (21 fresh).
+- 18:32　复核 ACP REPORT L45 的精度措辞及 R4 L20–30。记录 k=4 反例及固定相位三点切片，区分已有修正和新发现。更新 FINDINGS.md。
+- 18:33　启动最终复现，依次执行默认 lake build、两项 --check 对照与全量 code/audit.py --check。
+- 18:33　额外验证试运行，导出 AC.lemma32 与 AC.exists_uncovered 并交 leanchecker-paranoid 重放，退出码 0。
+- 18:34　用 leanexport 导出全部审计目标和依赖。检查 JSONL 中每个目标都有证明体、axiom 名单精确，再调用 leanchecker-paranoid --from-export 在空环境重放。临时导出文件在 .lake 下。
+- 18:36　首批 511 个声明的 kernel 重放退出码 0，含依赖共 40031 条定理，只有 3 个许可公理。检查耗时 81.4 秒，采样最高 RSS 为 454 MiB。
+- 18:37　把正文点名的两个辅助定理和引理对照中的其他明确引用列入单独的 #print axioms。扩大 kernel 导出到 1432 个显式 theorem/lemma，含尚未单独列为主陈述的辅助引理。
+- 18:38　全项目 kernel 重放退出码 0。导出 1432 个有证明体的目标，含依赖共 40051 条定理。公理仅为 Classical.choice、Quot.sound、propext。临时导出 340020856 字节，导出和核验用时 23.0 秒、73.8 秒，采样最高 RSS 为 4093 MiB、458 MiB。
+- 18:41　统计 F1–F7 主陈述及实例 231/323，含 F8 为 407/525。给 STATUS 与 REPORT 的定理名称加 Lean 源文件行链接，补充工具链重放方法，区分 T 的有限等价式和极限存在性。
+- 18:42　逐个检查已提交文件的路径、大小、分支父链、身份与模块可达性。Markdown 检查发现 fibrekit-output.md 中一个相对链接并入 AUDIT 后有效，独立打开时错一层。生成脚本改为仓库路径和行号，待重新生成。
+- 18:43　首轮复现退出码 0。完整构建、两个数值对照和 393 条主陈述、511 个声明的非增量审计通过。总墙钟 10 分 34.669 秒。
+- 18:44　400 个纤维和 11816 个切片已重新生成。检查所有 Markdown 相对路径和源码行号通过。逐项复核强弱、辅助结论、早期条件式与已解除的 Convergence 输入。运行补充后 407 条主陈述的生成。
+- 18:45　新增主陈述的生成退出码 0。Checked 407 statements and 525 axiom lists (14 fresh).
+- 18:45　启动锁定版本的全量复现。完整默认构建、两组数值核对和 525 个声明的 Lean 指令均重跑，不使用增量审计。
+- 18:45　在 .lake 内另开临时构建目录。只复制 HEAD 中的 Lean 文件和 Lake 清单，共享项目的 .lake/packages。清空 LEAN_PATH，不复用本项目产物，运行 lake --no-cache --fail-fast --wfail build。
+- 18:47　直接对基准提交核验 700 处文本引用、两份 PDF blob 和 407 份 Lean 签名。另写 code/check_sources.py，首次运行退出码 0。
+- 18:48　code/check_sources.py 正常输入检查 1877 个相对链接，另在内存修改引文、Lean 签名、公理和例名做四项负向检查，四项均被拒绝。未改磁盘输入。
+- 18:50　复核 .lake/packages 中 9 个源码依赖的实际 Git revision，均与 lake-manifest.json 一致。依赖图显示 F1–F7 共需 125 个本地模块，另 63 个仅用于 F8。准备单独导入 F1–F7。
+- 18:51　临时目录源码重建退出码 0。fresh compilation 0 304.5 s, peak PSS 1645 MiB Verified 190 independently rebuilt local oleans, including both root targets.
+- 18:51　F1–F7 单独导入并要求 F8 主定理和五个命题不在环境中，运行结果 0。
+- 18:51　内存负测。给独立检查额外引入 Limit，确认检查器能检出泄漏，退出码 0。
+- 18:51　检查所有锁定依赖的源码是否干净。以 --rehash --no-build --wfail 重新读取实际文件哈希，要求默认目标无需补建。
+- 18:52　依赖 diff 与实际哈希复核退出码 0。
+- 18:52　按报告命令在最终文献清单上重跑 code/check_sources.py --core 与 code/replay.py。先核对核心声明可单独载入，再从全部证明重新导出核验。
+- 18:54　最终原文、F1–F7 独立导入和全项目重放退出码 0。Export verified: 1432 requested theorem bodies in a closure of 40051 theorems, axioms ['Classical.choice', 'Quot.sound', 'propext']. Lean default kernel accepts the solution leanchecker-paranoid succeeded in 83.3s, sampled peak RSS 459 MiB
+- 18:58　全量复现退出码 0。Build completed successfully (18865 jobs). Matched 400 fibres and 11816 slices. Verified 353 counts, 1904 terms, 960 summands and 120 full profiles. Checked 407 statements and 525 axiom lists (525 fresh). real 12m51.170s
+- 18:58　F1–F7 全部 DONE。F8 PARTIAL，0 sorry，开放输入见 REPORT.md。复核路径和文档后执行提交前 lake build、大小与范围检查、最终提交和仅向 persistent/lean-20261223 的指定推送。
