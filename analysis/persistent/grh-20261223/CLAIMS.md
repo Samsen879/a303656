@@ -2109,3 +2109,21 @@ Inputs still missing for the target: 覆盖余下的桥段及全部指标的无�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用细格计算同一支撑线的起点，接到 (537)。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-130
+Lane / sub-task / target: A / 双指标未付素数的必要和充分费用 / N-COND
+Headline (one sentence): 在 (548) 的 $b=1$ 子表上，Haar 并集范数与真实历史双向可比，(12) 必须给出 (579) 的表示数平均。
+Claim type: PROVED
+Polarity: POSITIVE (toward (N))
+Exact statement(s): HARDY (578) 和 (579)，包括首次达到 $1/25$ 时对所选子表 $\|M\|_2+2^{-167}$ 的充分价格及 (585) 的必要平方可和性。
+Hypotheses / conditions (verbatim): 无 GRH。原 (12)、schedule C、同一新旧历史、固定 parity 和每颗一个固定目标，任一有限面板中任取满足 $X=2^j<p\le2X,\ j\ge2048,\ p=2qt+1,\ q>t>X^{2/5}$ 为素数、$\{\operatorname{ord}_p9,\operatorname{ord}_p25\}=\{q,t\}$ 的子表。(579)、(585) 以所有有限面板的原 (12) 成立为前件。充分价格用于首次到达，前面各轮新集范数严格小于 1/5。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 中 D-CRIT §§2–4、10、n-tail-20261213/WINDOWS.md §2.1 的权恒等式，P-GRH-39、79。接入 P-GRH-100 不改变该卡 GRH。
+Proof location (section numbers of this report): HARDY.md §§1–3。
+Most fragile step: (582) 只把未来因子换成 Haar，过去因子取原核的实际值。每个 $(q,t)$ 至多一颗才能在 (583) 直接用 $1/q$。允许同一 q 在不同轴上。
+Numerical checks done (what, code location, result): code/hardy.py 核 7349 个 Selberg 权对、32 个合成行的 8736 条路径及 3200 个条件核。真实小样本中有 21728 颗 $M=qt$，其中两个阶恰好分居两轴的为 0。
+What this does NOT show: 没有从 GRH 推出 (579)，没有说明满足 (576) 的真素数存在，亦未单靠必要条件证明 (12)。
+Inputs still missing for the target: (336) 中的余表估计，包括对 $M$ 或 $F^*$ 的足够上界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 控制同一个 $(q,t)$ 对应多个 $b$ 的重叠和任意较小共同低位。
+=== END CARD ===
