@@ -1711,3 +1711,21 @@ Inputs still missing for the target: 未付部分在同一历史中的统一上�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 分组计算至 2^39，对比实际跨窗与未分方向的 Gram 上界。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-96
+Lane / sub-task / target: A / 同时分裂指标的素因子大小 / N-COND
+Headline (one sentence): 共同指标上的同一组权允许把 (320) 的两组一起按 .000000703 计入 (301)。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 在相同的首次超支检验中，原 $a=.00127534$ 增为 $.001276043$，可一并扣除 (320)。特别地对 $j\ge2^{64}$、$P^+(C)\le j$ 的零目标，所有轮可至 $C\le X^{.4686}$，$q\ge D^{.9}$ 可至 $C\le X^{.8072}$。其它参数见 (322)–(323)。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 原 schedule C、共同 parity、每颗固定目标、全体新旧历史，$p>2^{38}$ 为惰性素数，$D>300001$，$X=2^j<p\le 2X$，按 (285)、(318)–(320) 的实际类型付款，重叠只取一次。使用 (290) 的首次超支或 (185) 的 $n\ge1/5$ 检验。指数推论用 (300) 处理 $C<X^{1/6}$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4)、P209 (W2)，P-GRH-03、13、47、85、88、91–92。
+Proof location (section numbers of this report): INDEXSCALE.md §§1–3，§4 给检验和限制。
+Most fragile step: 同窗 $D_t=qdw$ 后必须保留 $C_t$，行权的分子为 $C_t\pi(C_t)$。$W$ 的负幂损失在两次 Hölder 中均需扣除。
+Numerical checks done (what, code location, result): code/indexscale.py 的有理常数、指数表、6147 个真阶行和与 11199 个整除组合通过。
+What this does NOT show: 不能把光滑 $C$ 的特例用于 P-GRH-81 的大素因子 $C$。不证明真实底数的 GRH 不足。
+Inputs still missing for the target: (301) 的余下跨轮费用。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 对 $C$ 含很大素因子的部分保留真实阶对应的整数整除信息。
+=== END CARD ===
