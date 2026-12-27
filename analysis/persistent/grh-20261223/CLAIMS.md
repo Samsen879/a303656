@@ -2100,10 +2100,10 @@ Lane / sub-task / target: A / 按阶的带权矩 / N-COND
 Headline (one sentence): 用并集上界、按阶选组和同一历史的核差估计，将原临界常数推广到带权二次矩、三次矩及趋向一次的矩。
 Claim type: PROVED
 Polarity: POSITIVE (toward (N))
-Exact statement(s): AVERAGECAP §§1–4 的 (633)–(642)，特别是新集按实际见证抽取的平方费用至多 $2Z_m^{1-1/m}(4/X^8)^{1/m}$，$Z_m=\sum_D\kappa_q A_D(B_D/F(D))^{2/(m-1)}/D$。§6 给 (643) 的范数付款，允许随尺度换 $m$。
+Exact statement(s): AVERAGECAP §§1–4 的 (633)–(642)，特别是新集按实际见证抽取的平方费用至多 $2Z_m^{1-1/m}(4/X^8)^{1/m}$，$Z_m=\sum_D\kappa_q A_D(B_D/F(D))^{2/(m-1)}/D$。§6 给 (643) 的范数付款，允许随尺度换 $m$。CAPRANGE §1 (644) 将 (634) 右侧的 2 换成 1。
 Hypotheses / conditions (verbatim): 原 (12)、原 schedule C、固定 parity、每颗一个固定目标、新旧同一历史。计至新集首次达到 $1/25$ 的整轮，若始终未达到则到最后。只对新集坏点的一个实际见证取给定的 $0\le v_p\le1$ 份额，正份额限 $\log D>X^4$。整数 $m\ge2$，$X\ge\exp(\exp(\max(10000,1024m^2)))$。$F$ 为 (380) 的 $c=-2-\log2$，$A_D,B_D$ 用 (633)，$L_p=J_p=1$ 对可解零型。范数付款要求 $Z_m\le1$。这些局部不等式无 GRH 假设。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–5、10、GROWTH §2，P-GRH-25、38、42、107、109。
-Proof location (section numbers of this report): AVERAGECAP.md §§1–4、6。向 (336) 的条件应用沿用 P-GRH-100 的假设。
+Proof location (section numbers of this report): AVERAGECAP.md §§1–4、6 及 CAPRANGE.md §§1–2。向 (336) 的条件应用沿用 P-GRH-100 的假设。
 Most fragile step: (637) 对一对标签的平方上界用一次条件最大值和一次 Haar 均值。(639) 只对一个因子的差取平方，其余先付最坏价格。(641) 在 $i=0$ 必须用总个数限制。
 Numerical checks done (what, code location, result): code/avgcheck.py 核端点、大 k 的 56 格、1932 个公共约数和 800 次 (639) 核差。code/avgdata.cpp 对 P115 样本作诊断，未用浮点作为证明。
 What this does NOT show: 这是充分的算术输入，未证明真实尾部满足它，不能将其价格转到 (9)。
@@ -2128,4 +2128,22 @@ What this does NOT show: 形式表没有真实的有理整数相容性，未否�
 Inputs still missing for the target: 排除真实阶在这些窄带中的集中。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 为算术输入使用涉及不同阶的相容性，不能仅把 (634) 的常数调大。
+=== END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-136
+Lane / sub-task / target: A / 带权矩在有限起点的付款 / N-COND
+Headline (one sentence): 原 (12) 从 D≥2^1024 可按一阶一单位给平方价 2^-65，也可按 (651) 同时取六类份额并付范数 .0000000028 以内。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): CAPRANGE (648) 的 53 个常数行及两种无限行；(651) 在该文 §6 的段划分、次数及方向下成立。只用第一类固定一单位时，(W1) 对系数 D/H 的同阶总量≤1 也给 2^-65。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 其中 (648) 只用第一族 $(1,1,1)$。原 (12)、原 schedule C、固定 parity、新旧同一历史、每颗一个固定目标、每个坏点取一个实际见证。段内 $A_D,B_D$ 为 (645) 的上界，$H_*,m,\eta$ 用 §6 表和相应的 (648) 行，份额非负、不重复、总和不超过对应未付标志。$m=1$ 要求逐阶 $B_D\le H_*(D)$，$m=2,3$ 各段要求 $\sum_D\kappa_q I(r)A_D(B_D/H_*(D))^{2/(m-1)}/D\le1$。只付固定一单位的情形 $D\ge2^{1024},\eta=0,B_D\le1$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4) 及 P209 (W1)，P-GRH-30、42、65、112、127、134。
+Proof location (section numbers of this report): CAPRANGE.md §§1–6。
+Most fragile step: 每个 top 的 k 段先对整个小素数乘积固定 s，再取最小值。(645) 引入的方向因子改变非共同幂次的比值，不能只收最小指数。
+Numerical checks done (what, code location, result): code/caprange.py 的 54 个局部展开和整数表。code/capcheck.py 核两套各 29149 格及 32 组方向模数。证明不依赖浮点值。
+What this does NOT show: 没有证明全部真标签符合 (651)，也未处理 (W1) 该子表与其余标签的交叉项。
+Inputs still missing for the target: 余下重数、方向分散及 D<2^1024 的未付费用。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用真实阶和方向将未付部分压到这些可验证的矩以内。
 === END CARD ===
