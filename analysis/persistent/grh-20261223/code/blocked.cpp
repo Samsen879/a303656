@@ -7,6 +7,7 @@
 #include <numeric>
 #include <stdexcept>
 #include <vector>
+#include <string>
 using namespace std;
 using U=uint64_t;
 using B=__uint128_t;
@@ -19,7 +20,9 @@ using Row=array<array<Bound,4>,R+1>;
 static Row results[nstarts];
 void check(bool x){if(!x)throw logic_error("blocked");}
 B ceilb(B x,B y){return x/y+bool(x%y);}
-int main(){
+int main(int argc,char** argv){
+ bool curve=argc>1;
+ check(!curve||(argc==2&&std::string(argv[1])=="curve"));
  vector<bool> comp(Q);
  B lower=B(1)<<H,upper=lower, total=0;
  vector<Block> groups;
@@ -30,7 +33,8 @@ int main(){
        binary_search(begin(START),end(START),p))groups.push_back({p,p,0,{}});
     auto&g=groups.back();g.hi=p;
     B den=(B(p)*p)<<(H-W);
-    U l=lower/den;B u=ceilb(upper,den);
+    bool early=curve&&p<401;
+    U l=(lower*(early?8:1))/(den*(early?5:1));B u=ceilb(upper*(early?8:1),den*(early?5:1));
     total+=u;check(total<(B(1)<<64)&&l>0&&l<=u);
     g.all+=U(u);g.amount.push_back({p%R,l});
     lower=lower*(p-2)/p;upper=ceilb(upper*(p-2),p);
@@ -66,6 +70,8 @@ int main(){
        aux.swap(tmp);
     }
     if(single)for(auto [r,w]:g.amount)sum+=w;
+    static array<array<pair<U,int>,4>,R+1> best;
+    if(curve)for(int d:id)best[d].fill({UINT64_MAX,0});
     for(int i=0;i<R/15;i++){
       int pos[15];
       for(int a=i;a<R;a+=R/15)pos[a%15]=a;
@@ -80,6 +86,7 @@ int main(){
         }
         for(int c=1;c<=3;c++){
           check(pay[c]<=sum);
+          if(curve){best[u][c]=min(best[u][c],make_pair(sum-pay[c]+credit,d));continue;}
           int b0=min(B(1000),1000*B(sum-pay[c]+credit)/tail);
           for(int j=0;j<nstarts&&START[j]<=g.lo;j++){
             auto&t=results[j][u][c];
@@ -88,10 +95,19 @@ int main(){
         }
       }
     }
+    if(curve){
+      printf("%d %d %llu",g.lo,g.hi,(unsigned long long)g.all);
+      for(int d:id)for(int c=1;c<=3;c++){
+        auto [b,r]=best[d][c];check(b!=UINT64_MAX);
+        printf(" %llu %d",(unsigned long long)b,r);
+      }
+      puts("");
+    }
     if(!single)for(auto [r,w]:g.amount)mass[r]+=w,sum+=w;
     check(sum<=tail);
  }
  check(total==tail);
+ if(curve)return 0;
  printf("start,gcd,b1,d1,q1,b2,d2,q2,b3,d3,q3\n");
  for(int j=0;j<nstarts;j++)for(int t:id){
     printf("%d,%d",START[j],t);

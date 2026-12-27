@@ -26,6 +26,14 @@ constexpr int seg=512,one=4096;
 int J,u,start,N,L,A;
 bool tiny=false;
 array<array<int,4>,R+1> bet;
+vector<pair<int,int>> rates;
+int rate(int p){
+    if(p<start)return 0;
+    if(start!=101)return 1000;
+    auto it=upper_bound(rates.begin(),rates.end(),pair{p,1001});
+    if(it==rates.begin())throw logic_error("missing rate");
+    return prev(it)->second;
+}
 vector<U> thresh;
 V W,G,H1;
 array<V,3> answer;
@@ -74,7 +82,7 @@ vector<Group> primes(){
         check(b>0&&u*24<=N);
         U s=ceilq(T,p);
         if(out.empty()||out.back().lo<307||out.back().b!=b||out.back().sum+s>T/128||
-           oldtag(p)!=oldtag(out.back().lo)||(p>=start&&out.back().lo<start)){
+           oldtag(p)!=oldtag(out.back().lo)||rate(p)!=rate(out.back().lo)||(p>=start&&out.back().lo<start)){
             out.push_back({p,p,b,0,0});
         }
         auto&g=out.back();g.hi=p;g.sum+=s;g.count++;
@@ -175,7 +183,7 @@ struct Charges{
                 F y=(a[i]+a[j])/2,paid=F0(y);
                 if(p>=start&&hue){
                     int cnt=(i==0)+(j==0),marked=(j==0)+(hue>1&&i==0);
-                    if(marked)paid-=F0(frac(cnt,2))*marked/cnt;
+                    if(marked)paid-=F0(frac(cnt,2))*marked*rate(p)/(1000*cnt);
                 }
                 U x=upper(w*y*tau/p,one);
                 table[(m*k+i)*k+j]={upper(paid,S),int(min(U(one/2),x))};
@@ -299,10 +307,19 @@ void initial(int j,U n,U prod){
     }
 }
 void load(){
-    ifstream f("code/receipts/blocked.csv");
+    ifstream f(start==101?"code/receipts/curve.csv":"code/receipts/blocked.csv");
     string line;
     for(auto&v:bet)v.fill(-1);
     getline(f,line);getline(f,line);
+    if(start==101){
+        istringstream s(line);string name;
+        s>>name;check(name=="rates");
+        int p,x;while(s>>p>>x){
+            check(p>=101&&x>=0&&x<=1000&&(rates.empty()||p>rates.back().first));
+            rates.emplace_back(p,x);
+        }
+        check(rates.size()==61&&rates[0].first==101);
+    }
     int n=0;
     while(getline(f,line)){
         for(char&c:line)if(c==',')c=' ';
@@ -332,7 +349,7 @@ int main(int argc,char**argv){
     check(argc==4||argc==5);
     J=stoi(argv[1]);u=stoi(argv[2]);start=stoi(argv[3]);
     tiny=argc==5;
-    check(J>=24&&J<=120&&u>0&&u<=16&&J*u<=600&&start>=401);
+    check(J>=24&&J<=120&&u>0&&u<=16&&J*u<=600&&(start==101||start>=401));
     N=u*J;L=N+1;A=L*L;
     thresholds();load();
     auto ps=primes();

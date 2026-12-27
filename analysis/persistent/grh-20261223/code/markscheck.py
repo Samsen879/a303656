@@ -21,10 +21,17 @@ def rate(p):
     w=F(11) if p<=97 else F(2) if p<401 else F(5,4)
     s=F(sigma[bisect_left(bands,p)],1000)
     return w,s/(1+w*s)
+@lru_cache(None)
+def ratio(start,p):
+    if p<start:return F(0)
+    if start!=101:return F(1)
+    import curve
+    _,values,_=curve.read(root/'curve.csv')
+    return F(values[curve.boundary(p)],1000)
 def parse(path):
     rows=[l.split() for l in Path(path).read_text().splitlines()]
     j,u,start,tiny,m,s,t,n=map(int,rows[0][1:])
-    assert rows[0][0]=='setup' and (m,s,t)==(M,S,T) and start>=401
+    assert rows[0][0]=='setup' and (m,s,t)==(M,S,T) and (start==101 or start>=401)
     assert rows[1]==['gain','766374']
     groups=[];steps={};upper={}
     for tag,*x in rows[2:]:
@@ -44,6 +51,7 @@ def parse(path):
         g=P[at:at+r]
         assert (l,h)==(g[0],g[-1]) and (l**u).bit_length()==b==(h**u).bit_length()
         assert rate(l)==rate(h) and (l>=start)==(h>=start) and (l>31)==(h>31)
+        if start==101:assert all(ratio(start,p)==ratio(start,l) for p in g if p<=100003) and ratio(start,h)==ratio(start,l)
         assert z==sum(-(-T//p) for p in g)
         assert r==1 or z<=T//128
         at+=r
@@ -80,7 +88,7 @@ def maximum(d,c,x):
     return min(2*d,bound)
 def test(path):
     (j,u,start,tiny),groups,steps,meta,yref=parse(path)
-    assert (j,u,start,tiny)==(24,1,401,1)
+    assert (j,u,tiny)==(24,1,1) and start in (101,401)
     n=j*u;L=n+1;A=L*L;size=A*(M+1)
     ctr=Counter()
     @lru_cache(maxsize=None)
@@ -123,7 +131,7 @@ def test(path):
                 fee=scaled(x)
                 l=int(a>=1);r=int(d>=1)
                 if p>=start and (l+r):
-                    fee-=F((r if color else 0)+(l if color==2 else 0),l+r)*scaled(F(l+r,2))
+                    fee-=ratio(start,p)*F((r if color else 0)+(l if color==2 else 0),l+r)*scaled(F(l+r,2))
                 return c,ceil(4096*w*tau*x/p),ceil(S*fee)
             for m in range(M+1):
                 for a,d in product(y,y):

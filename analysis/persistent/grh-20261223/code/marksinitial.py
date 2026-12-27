@@ -10,7 +10,7 @@ def check(tables,meta,yref,start):
     small=(3,5,7,11,13);R=prod(small);S=2**48;Y=2**128;limit=2**52
     possible={}
     weights={}
-    for line in (root/'blocked.csv').read_text().splitlines()[2:]:
+    for line in (root/('curve.csv' if start==101 else 'blocked.csv')).read_text().splitlines()[2:]:
         h,g,*t=map(int,line.split(','))
         if h!=start:continue
         # Simultaneously impose the sign and the mod 15 test by trying all units.

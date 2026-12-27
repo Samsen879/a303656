@@ -1,0 +1,89 @@
+# 覆盖 $101\le q\le 2^{24}$ 的变权后缀筛
+
+## 1. 先吸收轮权再作分部求和（P-GRH-117 · PROVED）
+
+本节至 §3 不用 GRH。沿用 [CREDIT (422)–(423)](CREDIT.md) 的 $Q,R,K,\mathcal P,D_q^0,D_\infty^0,\mathcal M_c$、动作和列表过程。轮权是 [TWOMARKS §1](TWOMARKS.md) 的 $w_q$。在 $\mathcal P$ 上取
+$$
+ w_0=5/4,\qquad
+ \varphi_q=w_q/w_0=\begin{cases}8/5&q<401,\\1&q\ge401.\end{cases}
+$$
+下文 $\varphi_q$ 专指该比例。以前未计 $q<401$ 的后缀扣款，因为 $w_q$ 在 401 会下降。现在设 $0\le\xi_q,b_{c,g}\le1$。要求对每个 $z\bmod R,\ g=(z,R)$ 及每个 $u\in\mathcal P$，
+$$
+ \sum_{\substack{q\in\mathcal P\\q\ge u}}
+ \frac{\varphi_q D_q^0}{q^2}
+       \left(1-\mathcal M_c(qz)-b_{c,g}\xi_q\right)
+         +K D_\infty^0\ge0.                                       \tag{441}
+$$
+对所有按 CREDIT §2.1 产生的列表，无须 $\xi_q$ 单调，在 **全部** $\mathcal P$ 上有
+$$
+ \begin{split}
+ \sum_q\mathbf E H_q(X'+B,r_q)
+  &\le\sum_q\mathbf E\left[H_q(X+B,r_q)-
+         \frac{X_b}{X}\xi_q\frac{\Phi(w_q X)}{w_q}\right]
+       +K\mathbf E[\mathcal A\min(w_0\mathcal A,2Q)],\\
+ X_b&=\sum_i A_i(q)b_{c,(z_i,R)}/q .
+ \end{split}                                                       \tag{442}
+$$
+$X=0$ 时扣款仍为零。注意补偿用 $5/4$，即末轮的 $w_0$。
+
+**证明。** (423) 的逐点凸性不等式不要求跨轮比较。只需在每个不跳段内按 (441) 把真实排除标志换成 $b_{c,g}\xi_q$。冻结本段的列表。取 $L_i(q)$ 如 CREDIT §2.2。原来在后缀上乘 $P_q L_i(q)/D_q^0$，现在改乘
+$$
+              (P_q/D_q^0) L_i(q)/\varphi_q .
+$$
+$P_q/D_q^0$ 非降。令 $T_q=w_0\sum A_i(q)$，$y_q=q/\varphi_q$，二者非降。此时
+$$
+ L_i(q)/\varphi_q=A_i(q)
+       \begin{cases}T_q&T_q\le y_q,\\
+               2y_q-y_q^2/T_q&T_q>y_q.
+       \end{cases}
+$$
+右边也非降，且至多为 $a_i\min(w_0\sum a_i,2Q)$。因此包括最后一项在内可作同一非负增量分解，末项乘 $P_\infty/D_\infty^0$ 及上述上界。各段相加时只有最后无跳转段能用到末项。这里 $\xi_q$ 在方括号内，未对它作分部求和。即证 (442)。
+
+## 2. 绝对整数的选取
+
+采用 [curve.csv](code/receipts/curve.csv) 的第二行中交替出现的起点和整数 $x$，$\xi_q=x/1000$，直到下一起点之前。共有 61 段，其中 $q<401$ 各一段，后八段的起点和 $x$ 如下。
+
+|$q$ 起点|401|601|1009|2003|4001|10007|30011|100003|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+|$x$|840|828|854|929|929|966|989|1000|
+
+余下各行中前两列为 $101,g$，随后三组三元组为 $1000 b_{c,g}$、取到下界的剩余类和组首，按 $c=01,10,11$ 的次序。例 $c=10$ 时 $g=3,15,21$ 对应 $.475,.294,.367$。这些系数还要乘 $\xi_q$。
+
+下面给 (441) 的完整计算。按 [CREDIT §3](CREDIT.md) 的相同 1398 组、CRT 算法和 $2^{84}$ 倍的上下值推进 $D_q^0$，其中 $D_q^0$ 仍是按 $1-2/q$ 的乘积。只在每个 $q$ 取除法界时先乘 $\varphi_q$，即将 $2^{70}\varphi_q D_q^0/q^2$ 夹在两个整数之间。若 $q<401$，把当前的 $D_q^0$ 定点整数乘 8 后除以 $5q^2 2^{14}$，其余与原法相同。所有上侧之和为 2499021635201097851，末端下侧 $e=2698664226$ 不变。分子在 128 位内，总和加末端在 64 位内。
+
+每组 $i$ 上侧质量和为 $m_i$，$x_i$ 为该组的 $x$。令 $a_i(c,g)$ 是在 $(z,R)=g$ 的全部 $z$ 上，下述值的最小值
+$$
+ e+\sum_{\substack{\text{组 }i\text{ 之后的 }q\\
+                         \mathcal M_c(qz)=0}}
+       \left\lfloor 2^{70}\varphi_q\underline{D_q^0}/q^2\right\rfloor ,
+$$
+其中单元素组再包括本身，$\underline{D_q^0}$ 为下侧递推值。负项则始终包括全组。于是只需
+$$
+       (1000 b_{c,g})\sum_{j\ge i}x_jm_j\ \le\ 10^6 a_i(c,g)
+                    \qquad(\text{全部 }i,c,g).                     \tag{443}
+$$
+选取 $x$ 时从末段向前，每段取使 (443) 对 $c=10,\ g=3,15,21$ 和上述三个指定 $b$ 在该段每个组首成立的最大 $0\le x\le1000$ 整数。只用于选参数。再独立对所有组首取小，令 $1000 b_{c,g}$ 为不超过 1000 且符合 (443) 的最大整数。分母总和为 1458860641451927907488，乘法及后缀和用 Python 整数。此项复核覆盖 $1398\cdot96=134208$ 个不等式，各 $a_i$ 已取该 gcd 类所有剩余类的最小值。另用 fibrekit 的素数表独立重做上下取整，在输出的 96 个限制位置用 5760 个单位直接试除、复核下侧和与商，不走 CRT 张量。
+
+## 3. 递推中的替换和复核
+
+按 (425) 的相同范围。取 $s=101$，在 (426) 中将 $\theta$ 换为 $\xi_p\theta$，$b_1,b_2$ 用本篇的 $b_{c,(z_i,R)}$。两标记的 $z_i$ 以后只乘 $>13$ 的素因子，gcd 不变。101 起按 (442)，其余幂仍放在 $B$ 中。分组时在 TWOMARKS §4.1 的条件上另要求 $\xi_p$ 固定。组内 $0\le\xi_p\theta\le1$，(426) 的单调性、(427)–(430) 的递推、共用四角点以及整数位数证明逐项不变。
+
+在本目录运行
+
+~~~sh
+bash code/curve.sh
+python3 -I -B -S code/curve.py .work/curve.txt | cmp - code/receipts/curve.csv
+python3 -I -B -S code/curve.py check code/receipts/curve.csv | cmp - code/receipts/curvecheck.txt
+python3 -I -B -S code/curveproof.py | cmp - code/receipts/curveproof.txt
+~~~
+
+第一步保留了旧参数逐字节对照。末行取 $101\le q\le149$ 的十轮，$q=127$ 处将 $w$ 从 2 变为 $5/4$。在这个短区间用 $K=1/40000$、同一列 $\xi_q$，逐张重算短后缀允许的 $b$，不从全区间的 (441) 推出部分区间成立。12 棵完整树的全部 12276 个节点，计 49152 条初始及跳转新标签，按有理数核 (442) 均通过。
+
+小参数用相同的 61 段，但只重算其中 $p\le521$ 的算子，不以此为部分区间的费用上界。
+
+~~~sh
+bash code/twomarks.sh 24 1 101 test
+python3 -I -B -S code/markscheck.py test .work/marks_24_1_101_test.txt | cmp - code/receipts/curve_marks.txt
+~~~
+
+78 组、92 颗素数、三角点共 276 次正算子，独立复算 5616 个输出和 44361 个初始积的 22545579 次约数访问，最终三种价格整数一致。主程序 11.925 秒，Python 415.072 秒。
