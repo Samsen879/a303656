@@ -48,6 +48,9 @@ def block(it,i):
     assert 0<int(n)<=57000000
     counted(i,i+1,int(n))
     return int(n)
+def kept_count(lo,hi):
+    assert 256<=lo<hi<=1024 or 1024<=lo<hi<=2048
+    return 16 if hi<=1024 else 11
 def saved(it,line,i,n,files):
     key,j,rows,size=next(it)
     assert key=='saved' and int(j)==i and 0<=int(rows)<=n and 600<=int(size)<100<<20
@@ -58,8 +61,9 @@ def saved(it,line,i,n,files):
     assert len(data)==int(size) and sha256(data).hexdigest()==digest
     h=unpack('<75Q',data[:600]);pos=h[3:39];r=h[39:]
     assert h[:3]==(2026122602,i<<31,(i+1)<<31)
-    assert pos[0]==600 and pos[16]==len(data)<pos[-1]<100<<20
-    assert not r[0] and r[16]==int(rows) and r[-1]==n
+    cut=kept_count(i,i+1)
+    assert pos[0]==600 and pos[cut]==len(data)<pos[-1]<100<<20
+    assert not r[0] and r[cut]==int(rows) and r[-1]==n
     assert sorted(pos)==list(pos) and sorted(r)==list(r)
     return int(rows),int(size),[b-a for a,b in zip(r,r[1:])]
 def finish(it,total=None):
@@ -74,14 +78,15 @@ def load(file,files=False):
     size=0
     if tag in ('low','fused'):
         assert tag!='fused' or lo==0 and 256<=hi<=1024
-        assert 0<=i<j<=16
+        assert 0<=i<j<=(16 if tag=='fused' else kept_count(lo,hi))
         for s in range(i,j):
             G[s],O[s]=decode(it,s,s>=2)
             R[s]=G[s]['new']
         finish(it)
     else:
         assert tag=='range' and hi-lo<=32
-        fold=(i,j)==(16,1);assert fold or (i,j)==(20,997)
+        fold=(i,j)!=(20,997)
+        if fold:assert (i,j)==(kept_count(lo,hi),1)
         check=[0]*35
         kept=0
         if fold:
@@ -94,12 +99,12 @@ def load(file,files=False):
                 kept+=a;size+=b
                 if files:check=[x+y for x,y in zip(check,r)]
         if fold:
-            for s in range(16):
+            for s in range(i):
                 key,z,n=next(it)
                 assert key=='kept' and int(z)==s and int(n)>=0
                 R[s]=int(n)
             assert sum(R.values())==kept
-        for s in range(16 if fold else 0,35):
+        for s in range(i if fold else 0,35):
             G[s],O[s]=decode(it,s,2<=s<i)
             R[s]=G[s]['new']
         if fold and files:assert list(R.values())==check
@@ -111,7 +116,7 @@ def between(u,v,w):
     assert w>=u+v and (w-u-v)**2<=4*u*v,(u,v,w)
 def check(file):
     tag,G,O,R,B,z=load(file,True)
-    print(*tag,'labels',sum(R.values()),'kept',sum(R.get(s,0) for s in range(16)),
+    print(*tag,'labels',sum(R.values()),'kept',sum(R.get(s,0) for s in range(tag[3] if tag[-1]==1 else 16)),
           'bytes',z,'special',sum(t['special'] for t in G.values()),'PASS')
 def ram(file):
     tag,G,O,R,B,z=load(file)
@@ -134,7 +139,8 @@ def part(file):
     assert tag[0]=='low'
     return tag,G,O,R
 def window(lo,hi,folder=root,start=0):
-    assert 0<=start<=16
+    cut=kept_count(lo,hi)
+    assert 0<=start<=cut
     assert 256<=lo<hi<=2048 and hi-lo<=512
     counts=[0]*35
     agg=[F(0)]*35
@@ -143,14 +149,14 @@ def window(lo,hi,folder=root,start=0):
         a,b=map(int,f.stem[4:].split('_'))
         if a<lo or b>hi:continue
         tag,G,O,R,B,z=load(f)
-        assert a==cursor and tag==('range',a,b,16,1)
+        assert a==cursor and tag==('range',a,b,cut,1)
         cursor=b;size+=z;files+=1
         counts=[n+R[s] for s,n in enumerate(counts)]
         for s,t in G.items():
             fresh+=t['special']
             agg[s]+=sq(t['Gi']*factor(s))
     assert cursor==hi and counted(lo,hi,sum(counts))
-    print('blocks',lo,hi,'batches',files,'stored bytes',size,'labels',sum(counts),'kept',sum(counts[:16]))
+    print('blocks',lo,hi,'batches',files,'stored bytes',size,'labels',sum(counts),'kept',sum(counts[:cut]))
     out=[agg.copy() for _ in range(4)];H={};A={};cost=0;visits=0;terms=0
     for f in sorted(folder.glob(f'low{lo}_{hi}_*_*.csv'),key=lambda p:int(p.stem.split('_')[2])):
         tag,G,O,R=part(f)
@@ -164,11 +170,11 @@ def window(lo,hi,folder=root,start=0):
                 out[c][s]=agg[s] if s<2 else min(agg[s],sq(O[s][k]*factor(s)))
             if O[s]:cost+=O[s]['items']
         H.update(G);A.update(O)
-    assert list(H)==list(range(start,16))
+    assert list(H)==list(range(start,cut))
     if start:print('partial starting at slice',start)
     print('special',fresh,'low visits',visits,'low ordered',terms,'low items',cost)
     print('norms x1e15 high G, low G, full G, four parities')
-    print(*(up(sq(sum(z*z for z in v)),15) for v in [agg[16:],agg[:16],agg,*out]))
+    print(*(up(sq(sum(z*z for z in v)),15) for v in [agg[cut:],agg[:cut],agg,*out]))
     return out
 if __name__=='__main__':
     mode,*args=sys.argv[1:]

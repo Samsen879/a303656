@@ -9,7 +9,7 @@ from pathlib import Path
 from math import ceil
 import csv,sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from fold import load,window
+from fold import load,window,kept_count
 from blend import sq,up,a,b,groupfee,root
 from gram import items,profile
 from marksum import prefix
@@ -23,7 +23,7 @@ def booked(n):
         i,j=map(int,f.stem[4:].split('_'))
         if j>n:continue
         t,_,_,R,_,_=load(f)
-        assert t==('range',i,j,16,1) and pos==i
+        assert t==('range',i,j,kept_count(i,j),1) and pos==i
         c.update({s:R[s] for s in range(16)})
         pos=j
     assert pos==n
@@ -85,13 +85,13 @@ def fused(path):
           'terms',sum(t['inner'] for t in G.values()),'PASS')
     return norm
 def price(n,stop):
-    assert n in (512,1024) and 2<=stop<=16
+    assert n in (512,1024,1536,2048) and 2<=stop<=16
     sm=priced(n)
     _,span=prefix()
     first=min(n,512)
     d=window(256,first,start=stop)
-    if n>first:
-        e=window(first,n,start=2)
+    for k in range(first,n,512):
+        e=window(k,k+512,start=2)
         d=[[x+y for x,y in zip(r,s)] for r,s in zip(d,e)]
     pos=2
     for path in sorted(root.glob(f'fused0_{first}_*_*.csv'),key=lambda f:int(f.stem.split('_')[2])):

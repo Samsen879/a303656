@@ -134,7 +134,8 @@ struct Reader: File{
 #ifdef BRIDGE_LOW
         static_assert(BRIDGE_LOW>0&&BRIDGE_LOW<count);
 #ifdef BRIDGE_FUSED
-        int stop=head.hi<=(1ull<<39)?count:BRIDGE_LOW;
+        int stop=head.hi<=(1ull<<39)?count:(head.hi<=(1ull<<41)?16:11);
+        chk(BRIDGE_LOW<=stop);
 #else
         const int stop=BRIDGE_LOW;
 #endif
