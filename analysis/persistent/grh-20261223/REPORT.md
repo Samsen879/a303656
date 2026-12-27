@@ -84,6 +84,8 @@ $$
 
 [TWOINDICES §§1–3](TWOINDICES.md) 另付小于 $2^{-22}$，合计上界 $.199993593373323$。在整窗 $j\ge2048$ 上按双指标、同一 top 幂及 $(h,g)$ 的共同低位计算 (542)。只用两族 $(m,u,v)$、$(b,u,v)$、$(d,d,1)$、$(d,1,d)$ 的 (3)。采用 (544)、(550) 的全部自动删除后，每窗除 (546) 中至多 $10X^{.9}$ 个例外素数之外，未付者只能是 (548) 中两个不同 $>X^{.4}$ 的素因子分居两指标，且非零表示数超过 (549)。人数界本身不能支付例外费用。
 
+[ARITHROW (615)–(621)](ARITHROW.md) 在相同 (543) 预算内将 (544) 改为 (617)。按同一 $Q$ 内实际共同约数计算 (618) 的行和。只在 (545) 使用两族 $(m,u,v)$ 的分裂估计。$C\ge X^{.2},\ j\ge2048$ 时，行和右端可乘 $.132344231$，$j\ge65536$ 可乘 $.005684487$。这些系数只用于 (542)，不对其余组的范数作相同折扣。
+
 在 (548) 的 $b=1$ 子表上，[HARDY (578)–(579)](HARDY.md) 给出双向检验。把每颗在该 parity 的最大表示数除以 $qt$，按 top 相加得 $M_q$。若 (12) 成立，必须有 $\|M\|_2<.201$。反向可以从 §3.2 单独取出这些素数，在左端另加 $\|M\|_2+2^{-167}$。这一步不需要 GRH，也没有得出该范数的算术上界。
 
 对全部 (548)，[TWOLEVEL (587)–(588)](TWOLEVEL.md) 给另一种可选付款。只对两轴中小于 $t$ 的周期计共同因子，保留每颗最大表示数，按 (587) 计算 $P$。可在 §3.2 中另付 $P+P^{\rm near}+2^{-80}$，其中 $P^{\rm near}$ 只取 $2048\le j<2^{24}$。证明用同一个 $t$ 块上的二阶矩与较小位的十四阶矩，不用 GRH。上式与 (579) 不能在同一颗上重复抵扣。
@@ -143,6 +145,7 @@ python3 -I -B -S code/orderprice.py suite 35 3
 python3 -I -B -S code/hitflow.py
 python3 -I -B -S code/indexscale.py
 python3 -I -B -S code/kernelprice.py table | cmp - code/receipts/kernelprice.csv
+python3 -I -B -S code/arithrow.py | cmp - code/receipts/arithrow.txt
 python3 -I -B -S code/axiscut.py | cmp - code/receipts/axiscut.txt
 python3 -I -B -S code/kernelcheck.py | cmp - code/receipts/kernelcheck.txt
 python3 -I -B -S code/ratioprice.py | cmp - code/receipts/ratioprice.txt
