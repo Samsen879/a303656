@@ -15,12 +15,12 @@ lib=ct.CDLL('libzstd.so.1')
 dec=lib.ZSTD_decompress
 dec.argtypes=[ct.c_char_p,ct.c_size_t,ct.c_char_p,ct.c_size_t]
 dec.restype=ct.c_size_t
-def packed(path):
+def packed(path,plain=False):
     buf=ct.create_string_buffer(65536)
     f=Path(path).read_bytes()
     magic,lo,hi,*data=unpack_from('<75Q',f)
     offset=data[:36];count=data[36:]
-    assert magic==2026122602 and count[0]==0 and offset[0]==600 and offset[-1]==len(f)
+    assert magic==(2026122601 if plain else 2026122602) and count[0]==0 and offset[0]==600 and offset[-1]==len(f)
     def readint():
         n=0
         for k in range(6):
@@ -29,6 +29,7 @@ def packed(path):
         assert False
     for i in range(35):
         start=offset[i];raw=bytearray()
+        if plain:raw=f[start:offset[i+1]];start=offset[i+1]
         while start<offset[i+1]:
             n,=unpack_from('<I',f,start);start+=4
             t=dec(buf,len(buf),f[start:start+n],n)
