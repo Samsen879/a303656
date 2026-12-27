@@ -268,3 +268,25 @@ bash code/twomarks.sh 53 11 101
 cmp .work/marks_53_11_101.txt code/receipts/marks_53_11_101.txt
 python3 -I -B -S code/nonzeroparts.py code/receipts/marks_53_11_101.txt | cmp - code/receipts/pricemarks_53_11_101.txt
 ~~~
+
+### 6.4 在不同 parity 上分别定插值端点
+
+取 $J=52$。仅在 $c=10$ 用 [CURVE §4](CURVE.md) 的 $l=475$、每位 11 格，此类未截掉任何系数，$W_*\le .028258090404809$。其余各类仍用 §6.2 最后一行。若 $c=11$ 强行使用同一截短值，则 $D''$ 的本次上界反而到 $.051735661200419$。面板的 parity 在开始前就已固定，故可按其分开证明，并无逐轮切换。合并后的上界为
+$$
+ D''\le(.003878401784979,\ .019859568792566,\ .039854933324131,\ .037754697214189).
+$$
+取 $R'$ 上限为 $(.0903,.0503,.0003,.0056)$，最紧的两项 $10,11$ 在加 $.4R'$ 后分别至多 $.039974933324131$ 和 $.039994697214189$。付款的重叠按 §4、§6.1 处理。特别是已付的每颗 $C=1$ 零型，无论其 $k$ 为何，在 $D\ge2^{52}$ 不再列入余表。此结论全部使用 §4 同一 GRH 及其相同域。
+
+~~~sh
+bash code/halfcorners.sh 52 11 475
+cmp .work/half_52_11_475.txt code/receipts/half_52_11_475.txt
+python3 -I -B -S code/nonzeroparts.py code/receipts/half_52_11_475.txt | cmp - code/receipts/pricehalf_52_11_475.txt
+~~~
+
+270 组，主程序 934.174 CPU 秒，重放共 2418.909 秒。最后另算 10 的 $J=51,u=4$。按 CURVE §5 用 17、19，按 WEIGHTMARK §§5–6 取 $d_*=4$ 并用 (449)，上界为 $W_*\le.030196115727225$，$D''\le.041806146171321$。此行没有通过，不能据此判断真实费用。$q>2^{24}$ 的辅助行是 48。
+
+~~~sh
+bash code/auxmarks.sh 51 4 6 4
+cmp .work/aux_51_4_6_4.txt code/receipts/aux_51_4_6_4.txt
+python3 -I -B -S code/nonzeroparts.py code/receipts/aux_51_4_6_4.txt | cmp - code/receipts/priceaux_51_4_6_4.txt
+~~~
