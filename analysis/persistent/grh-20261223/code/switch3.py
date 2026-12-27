@@ -39,7 +39,7 @@ def make():
     print('slices count all zero no3, full minus no3 squared price x1e15 floor',len(bare),tot,lbl,int(10**15*diff))
     assert len(bare)==18
     return inp,base,alt,orig,fixed,price,bare
-def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=None):
+def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=None,kernel=None):
     inp,base,alt,orig,fixed,price,bare=ctx
     U,sm,span,x=base
     w=combinedparam if tag.startswith(('combined','clone','rect')) else slopeparam
@@ -59,7 +59,7 @@ def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=No
     mode=0
     def pay(h,l,O,row):
         # In the lifted row, l replaces h on signed entries. The unsigned ones always cost full price.
-        assert 0<h<=l<=1 and (c==2 or h==1)
+        assert 0<h<=l<=1 and (c==2 or h==1 or kernel is not None)
         B=O*l+Or*(1-l)
         def factor(d):
             if d>=11 or (mode and d>=mode):return F(1)
@@ -96,6 +96,14 @@ def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=No
             row=highrow
     def val0(r):
         T=F(r,10**4)
+        if kernel is not None:
+            from kernel3 import dec
+            main,cases,W0=kernel
+            assert not mix and c in (1,2) and F(0)<=W0<=W
+            assert (c==2 and not W0) or (c==1 and W0 and lift==6)
+            ratios=dec(main,cases,T)
+            vals=[F(2,5)*(a+T)+sum(pay(h,l,Of,row))+(1-h)*W0 for h,l in ratios]
+            return tuple(h for h,l in ratios),vals
         hs=bound(inp,T)[1:] if c==2 else (F(1),)*3
         vals=[F(2,5)*(a+T)+sum(pay(h,h if k==2 else F(1),Of,row))
               +(mix*(1-h)*W if k<2 else 0) for k,h in enumerate(hs)]
@@ -103,7 +111,7 @@ def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=No
     z=val0(0)[1]
     if max(z)>=F(1,25):lo=-1
     else:
-        lo=0;hi=(301 if c==2 else 1801)
+        lo=0;hi=(301 if c==2 or kernel is not None else 1801)
         while hi-lo>1:
             t=(lo+hi)//2
             if max(val0(t)[1])<F(1,25):lo=t
