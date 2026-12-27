@@ -62,7 +62,7 @@ def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=No
         assert 0<h<=l<=1 and (c==2 or h==1 or kernel is not None)
         B=O*l+Or*(1-l)
         def factor(d):
-            if d>=11 or (mode and d>=mode):return F(1)
+            if c!=2 or d>=11 or (mode and d>=mode):return F(1)
             return l if mode else h
         def z(i=6,k=12):return sq(sum(t*factor(d) for d,t in enumerate(row) if i<=d<k))
         def pre(s):
@@ -100,7 +100,7 @@ def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=No
             from kernel3 import dec
             main,cases,W0=kernel
             assert not mix and c in (1,2) and F(0)<=W0<=W
-            assert (c==2 and not W0) or (c==1 and W0 and lift==6)
+            assert (c==2 and not W0) or (c==1 and W0 and lift in (0,6))
             ratios=dec(main,cases,T)
             vals=[F(2,5)*(a+T)+sum(pay(h,l,Of,row))+(1-h)*W0 for h,l in ratios]
             return tuple(h for h,l in ratios),vals

@@ -24,6 +24,10 @@ vector<pair<int,int>> rec;
 #ifdef MANY
 U entries[4],active[4],allocs[4];
 int allcoef[4][256];
+#ifdef FILTER3
+Z bare[4],mass_bare;
+U count_bare;
+#endif
 #else
 U entries=0,active=0;
 #endif
@@ -43,6 +47,9 @@ void initial_sum(int j,U x,U factor){
     Z den=Z(mass0)*x;
     covered+=Y*factor*cnt/den;
 #ifdef MANY
+#ifdef FILTER3
+    if(!pow0[0]){mass_bare+=Y*factor*cnt/den;++count_bare;}
+#endif
     raw.clear();raw.push_back({1,0});
     for(int i=0;i<m0;i++){
         U mul=1;int old=int(raw.size());
@@ -64,7 +71,13 @@ void initial_sum(int j,U x,U factor){
         check(n>0);active[c]++;entries[c]+=n;
         int m=floorlog(n);
         U z=auxsteps;
+#ifdef FILTER3
+        Z before=paid[c];
+#endif
         pairinit(rec,c,m,(2<<m)-n,2*(n-(1<<m)),den,factor);
+#ifdef FILTER3
+        if(!pow0[0])bare[c]+=paid[c]-before;
+#endif
         allocs[c]+=auxsteps-z;
     }
 #else
@@ -182,6 +195,10 @@ int main(int argc,char**argv){
     cout<<"initial "<<cases<<" "<<visits<<" "<<peak<<" "<<covered<<" "<<missing<<" "<<tail<<"\n";
 #ifdef MANY
     check(eight::allocs[1]+eight::allocs[3]==auxsteps);
+#ifdef FILTER3
+    check(eight::bare[1]==eight::bare[3]&&eight::bare[1]>0);
+    cout<<"subset "<<eight::count_bare<<" "<<eight::mass_bare<<" "<<eight::bare[1]<<"\n";
+#endif
     for(int c:{1,3}){
         cout<<"use "<<c<<" "<<eight::active[c]<<" "<<eight::entries[c]<<" "<<changes<<" "<<eight::allocs[c]<<"\n";
         cout<<"upper "<<c<<" "<<paid[c]<<" "<<(paid[c]+ceilz(missing*tail,S))<<"\n";

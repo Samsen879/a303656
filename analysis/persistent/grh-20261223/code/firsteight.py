@@ -24,7 +24,7 @@ def products(b):
             yield from rec(m,i+1,k*4*(p-1),cnt*(e+1))
             e+=1;m*=p
     yield from rec(1,0,1,1)
-def replay(tables,bits,beta,c=2,cap=550,couple=False):
+def replay(tables,bits,beta,c=2,cap=550,couple=False,bare=None):
     if c==2:assert set(beta)==set(range(128)) and min(beta.values())>=0 and max(beta.values())==cap
     else:assert c in (1,3) and set(beta)==set(range(256)) and min(beta.values())==-1 and max(beta.values())<=cap
     # A direct product of powers for the tiny case. Do not use the CSP traversal.
@@ -83,6 +83,8 @@ def replay(tables,bits,beta,c=2,cap=550,couple=False):
                 current[i]-=1;left-=cost;actions+=1
             unit=Y*pr/(n*cap*S)
             sums+=ceil(min(eq,val*n)*unit);unif+=ceil(eq*unit)
+            if bare is not None and x%3:
+                bare[0]+=ceil(min(eq,val*n)*unit)
     print('eight tiny cases, retained, visits, allocations',alln,used,visits,actions)
     return sums,unif,actions,used,visits,mass
 def check(path):
@@ -92,6 +94,7 @@ def check(path):
     rect=t[0].startswith('rect')
     if rect:clone=int(t[0].split()[0][4:])
     selected=0
+    subset=None
     combined=t[0].startswith('combined ') or clone>0
     bonus=t[0].startswith('bonus ') or combined
     many=t[0].startswith(('many ','manyline '))
@@ -133,6 +136,9 @@ def check(path):
         elif tag=='selected':
             selected,=r
             assert 1<=clone<=24 and selected>0
+        elif tag=='subset':
+            assert many and subset is None and len(r)==3
+            subset=r
         elif tag=='initial':init=r
         elif many and tag in ('use','upper','fixed'):
             assert tag not in multi[r[0]]
@@ -172,11 +178,13 @@ def check(path):
     rows=n+(sum(l>97 for l,*_ in groups) if clone else 0)
     assert len(steps)==((192 if combined else 144 if bonus else 96 if couple else 72)*rows if tiny else 0)
     nprod=allvis=peak=cov=enabled=retained=0
-    n1=n3=0
+    n1=n3=cnt0=mass0=0
     den=prod(3*p for p in base)
     for d,k,w in products(b):
         nprod+=1;allvis+=w;peak=max(peak,w);cov+=Y*w*k//(den*d)
         if many:
+            if d%3:
+                cnt0+=1;mass0+=Y*w*k//(den*d)
             x=d;t0=t1=1
             while x%3==0:t0+=1;x//=3
             while x%5==0:t1+=1;x//=5
@@ -198,6 +206,13 @@ def check(path):
         else:
             from intersections import price as capprice,common
             inp=common()
+        if subset is not None:
+            ct,ms,ap=subset
+            assert (ct,ms)==(cnt0,mass0)
+            dif=ceil(Y*F(5,9)*prod(1+F(4,3*(p-1)) for p in base[1:]))-ms
+            assert 0<dif<=init[4] and 0<ap<=min(t['upper'][0] for t in multi.values())
+            val0=F(9,5)*(ap+ceil(F(dif*init[5],S)))/Y
+            print('no3 terms, mass gap, price up x1e15',ct,ceil(F(dif*10**15,Y)),ceil(val0*10**15))
         for c,t in multi.items():
             value=t['upper'];eq,=t['fixed']
             used,visits,changes,actions=t['use']
@@ -208,7 +223,9 @@ def check(path):
             if tiny:
                 assert nact==changes
                 coeff={i:v[c//2] for i,v in beta.items()}
-                assert replay(tables,b,coeff,c,cap)==(value[0],eq,actions,used,visits,cov)
+                sub=[0]
+                assert replay(tables,b,coeff,c,cap,bare=sub)==(value[0],eq,actions,used,visits,cov)
+                if subset is not None:assert sub[0]==ap
                 print('many direct PASS')
             else:capprice(inp,j,c,F(value[1],Y),slope.weight,slope.sigma)
         return

@@ -36,7 +36,7 @@ def check(R,c,J,t0,tags):
             assert int(t0.split('_')[1])==j and tag.startswith(('filter3_','manyline_'))
         route=dict(override=B)
         if R:route.update(lift=6,highrow=top)
-        else:assert c==2
+        else:assert c in (1,2)
         for change in (False,True):
             ky=(main,cases,W0) if change else None
             z,h,y=val(ctx,tag,c,j,F(v[0],10**15),[k]+v[:5],**route,kernel=ky)
