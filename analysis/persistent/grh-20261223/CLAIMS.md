@@ -1837,3 +1837,21 @@ Inputs still missing for the target: 第一族方向零点和在 (346) 上的加
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 检查单混合根域的周期分解能否提供随共同指标衰减的均方界。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-103
+Lane / sub-task / target: A / 共同显式公式的次数和判别式 / N-COND
+Headline (one sentence): 圆分模数与 Kummer 循环子群同时反演后，各层仍有正次数和 (351) 的判别式下界。
+Claim type: PROVED
+Polarity: NEUTRAL
+Exact statement(s): LAYERS (349)–(354)。$\widetilde d>0,\ \widetilde A/\widetilde d\ge(\log M)/4-2$。原极点重数、次数、判别式对数和每个局部 Dirichlet 系数均满足 (350)。
+Hypotheses / conditions (verbatim): $M$ 为任意正奇数，$W\le (M^{-1}\mathbb Z/\mathbb Z)^2\oplus\mathbb Z/2$，$H\le W$ 循环，域为 LAYERS §1 的 $E(M,W)$。$g^\circ,\widetilde g$ 依 (349)。对 (352) 另要求 $\log M\ge2^{1024}$。无 GRH 假设。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P98、205，P-GRH-75 的次数、迹配对及延拓部分。
+Proof location (section numbers of this report): LAYERS.md §§1–2。
+Most fragile step: 在 $\ell$ 处只对与 $\ell$ 互素的部分作整投影。用小格的相对迹提出其行列式后，余行的圆分整除给足秩差。反演圆分模数时还需要 (353) 的上界。
+Numerical checks done (what, code location, result): code/layers.py 核 462 个子群、29 个圆分迹矩阵、289564 次角色和、30456 个局部区间及相关赋值，均通过。
+What this does NOT show: 没有假定或证明相应的每个 zeta 商全纯。判别式下界不控制方向相关。
+Inputs still missing for the target: 能够排除 (338) 式稀疏聚集的整体解析控制。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 核对这些层在有限 Fourier 支撑显式公式中的相容性。
+=== END CARD ===
