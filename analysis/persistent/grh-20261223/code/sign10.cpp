@@ -13,7 +13,11 @@
 using namespace std;
 using U=uint64_t;using B=__uint128_t;
 constexpr int primes[]={5,7,11,13,17,19,23};
+#ifdef SLOPE
+constexpr int cuts[]={401,601,1009,2003,3001,4001,10007,30011,100003};
+#else
 constexpr int cuts[]={401,601,1009,2003,4001,10007,30011,100003};
+#endif
 constexpr int Q=1<<24;
 struct Batch{int lo,hi;U mass;vector<pair<int,U>> atoms;};
 #define check(t) do { if(!(t))throw logic_error(string("sign10 ")+to_string(__LINE__)); } while(0)
@@ -53,7 +57,12 @@ int main(int argc,char**argv){
         count++;
         if(g.empty()||p<=2048||U(p)*128>U(g.back().lo)*129||binary_search(begin(cuts),end(cuts),p))
             g.push_back({p,p,0,{}});
+#ifdef SLOPE
+        U x=p<401?48:p<1001?30:p<3001?80:p<9974?24:1;
+        U y=p>=9974?1:p>=1001&&p<3001?69:23;
+#else
         U x=p<401?8:1,y=p<401?5:1;
+#endif
         U div=(U(p)*p*y)<<14;
         check((div>>14)==U(p)*p*y);
         U l=a*x/div,h=up(b*x,div);
@@ -67,7 +76,11 @@ int main(int argc,char**argv){
     }
     U credit=a>>49;
     cerr<<"header "<<g.size()<<" "<<count<<" "<<credit<<" "<<U(total)<<endl;
+#ifdef SLOPE
+    check(g.size()>=1398&&g.size()<1500&&count==1077846&&credit==2698664226);
+#else
     check(g.size()==1398&&count==1077846&&credit==2698664226&&total==U(2499021635201097851));
+#endif
     cout<<"Q "<<Q<<" groups "<<g.size()<<" price "<<U(total)<<" credit "<<credit<<" mod "<<n<<'\n';
     vector<U> mass(n),row(n);U low=0;
     int cnt=0;
@@ -94,7 +107,7 @@ int main(int argc,char**argv){
         }
         cout<<'\n';
         if(!one)put();
-        if(++cnt%100==0||cnt==1398)
+        if(++cnt%100==0||cnt==int(g.size()))
             cerr<<cnt<<" low "<<low<<" cpu "<<double(clock())/CLOCKS_PER_SEC<<endl;
     }
 }

@@ -72,6 +72,21 @@ void thresholds(){
 struct Group{
     int lo,hi,b,count;U sum;
 };
+#ifdef SLOPE
+int oldtag(int p){
+    constexpr int cut[]={31,47,67,97,151,199,251,397,499,601,997,1999,
+                         4999,9973,20000,100000,1000000,5000000};
+    return int(lower_bound(begin(cut),end(cut),p)-begin(cut));
+}
+F sigma(int p){
+    constexpr int price[]={0,22,38,74,108,180,253,394,510,720,1100,1400,
+                           1800,2500,3500,5000,8000,15000,30000};
+    return frac(price[oldtag(p)],1000);
+}
+F wgt(int p){
+    return p<101?F(6):p<401?frac(12,5):p<1001?frac(3,2):p<3001?frac(4,3):p<9974?frac(6,5):frac(23,20);
+}
+#else
 int oldtag(int p){
     constexpr int cut[]={31,47,67,97,151,199,251,397,499,601,997,1999};
     return int(lower_bound(begin(cut),end(cut),p)-begin(cut));
@@ -81,6 +96,7 @@ F sigma(int p){
     return frac(price[oldtag(p)],1000);
 }
 F wgt(int p){return p<=97?F(11):p<401?F(2):frac(5,4);}
+#endif
 vector<Group> primes(){
     vector<Group> out;
     vector<bool> co(Q);int count=0;
@@ -92,6 +108,9 @@ vector<Group> primes(){
         check(b>0&&u*24<=N);
         U s=ceilq(T,p);
         if(out.empty()||out.back().lo<307||out.back().b!=b||out.back().sum+s>T/128||
+#ifdef SLOPE
+           (p>=3001&&out.back().lo<3001)||
+#endif
            oldtag(p)!=oldtag(out.back().lo)||rate(p)!=rate(out.back().lo)||(p>=start&&out.back().lo<start)){
             out.push_back({p,p,b,0,0});
         }
@@ -390,7 +409,17 @@ void initial(int j,U n,U prod){
     }
 }
 void load(){
-#ifdef SIGN10
+#ifdef SLOPE
+    ifstream f("code/receipts/slopebeta.txt");
+    string line,name;
+    getline(f,line);
+    istringstream s(line);s>>name;check(name=="rates");
+    int p,x;while(s>>p>>x){
+        check(p>=101&&x>=0&&x<=1000&&(rates.empty()||p>rates.back().first));
+        rates.emplace_back(p,x);
+    }
+    check(!rates.empty()&&rates[0].first==101);
+#elif defined(SIGN10)
     ifstream f("code/receipts/aux"+to_string(extra)+".txt");
     string tag;int t;
     f>>tag>>t;

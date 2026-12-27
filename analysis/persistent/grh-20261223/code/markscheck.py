@@ -119,7 +119,7 @@ def maximum(d,c,x):
         else:val=a+(x-i)*b-((-b*b)//(4*c))
         bound=max(bound,val)
     return min(2*d,bound)
-def test(path,expanded=None):
+def test(path,expanded=None,rates=None,ratios=None):
     (j,u,start,tiny),groups,steps,meta,yref=parse(path) if expanded is None else expanded
     assert (j,u,tiny)==(24,1,1) and start in (101,401)
     tags=dict(x.split() for x in Path(path).read_text().splitlines()[1:5] if x.startswith(('pair ','priority ','cap ','extra ')))
@@ -190,7 +190,7 @@ def test(path,expanded=None):
                 assert count==1
                 if color==0:zero[p]=V.copy()
                 else:V=[a-((a-v)*mult[p]//1000) for a,v in zip(zero[p],V)]
-            w,lam=rate(p)
+            w,lam=(rate if rates is None else rates)(p)
             def first(i):return max(1,ceil(F(n-i,b)))
             y=[F(1,(p-1)*p**(first(i)-1))*p if p>97 else F(0) for i in range(L)]
             G=[]
@@ -206,7 +206,7 @@ def test(path,expanded=None):
                     v=(r if color else 0)+(l if color==2 else 0)
                     if priority:pay=scaled(F(l+r,2))-scaled(F(l+r-v,2))
                     else:pay=F(v,l+r)*scaled(F(l+r,2))
-                    fee-=ratio(start,p,extra)*F(cap,1000)*pay
+                    fee-=(ratio if ratios is None else ratios)(start,p,extra)*F(cap,1000)*pay
                 return c,ceil(4096*w*tau*x/p),ceil(S*fee)
             for m in range(M+1):
                 for a,d in product(y,y):

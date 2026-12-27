@@ -59,7 +59,11 @@ void initial_sum(int j,U x,U factor){
     pairinit(rec,2,m,(2<<m)-n,2*(n-(1<<m)),den,factor);
 }
 void load_table(){
+#ifdef SLOPE
+    ifstream f("code/receipts/slopebeta.txt");string line;getline(f,line);
+#else
     ifstream f("code/receipts/eightbeta.txt");
+#endif
     for(int i=0;i<128;i++){
         int b,t;
         f>>t>>b;
@@ -80,7 +84,12 @@ int main(int argc,char**argv){
     auto ps=primes();
     check(ps[0].lo==17&&ps[1].lo==19&&ps[2].lo==23&&ps[3].lo==29);
     ps.erase(ps.begin(),ps.begin()+3);
-    cout<<"eight "<<J<<" "<<u<<" "<<eight::bits<<" "<<tiny<<" "<<M<<" "<<S<<" "<<T<<" "<<ps.size()<<"\n";
+#ifdef SLOPE
+    cout<<"steep ";
+#else
+    cout<<"eight ";
+#endif
+    cout<<J<<" "<<u<<" "<<eight::bits<<" "<<tiny<<" "<<M<<" "<<S<<" "<<T<<" "<<ps.size()<<"\n";
     testgain();
     W.resize(A*(M+1));H1=G=W;
     for(auto&g:ps)cout<<"group "<<g.lo<<" "<<g.hi<<" "<<g.b<<" "<<g.count<<" "<<g.sum<<"\n";

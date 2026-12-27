@@ -1973,11 +1973,11 @@ Headline (one sentence): 一或两条记录允许依状态改变概率，分配�
 Claim type: PROVED
 Polarity: POSITIVE (toward (N))
 Exact statement(s): WEIGHTMARK (447)–(449)，包括 (442) 的加权扣款替换和不变的终点项，及 §5 中基于同一 00 角点的两记录更新。EIGHT (538) 允许先读至 23，再按约数独立标记整除类。
-Hypotheses / conditions (verbatim): 无 GRH。固定原 (12) 的同一历史，(425) 取 $C=1,D\ge2^J,97<q\le2^{24},(3^{c_1}5^{c_2})^D=-1\bmod p$ 的零型。抽取时对每个扩展或每对扩展有 $\pi_{v,j}\ge0,\sum_j\pi_{v,j}=1,\sum_{v,j}2^{-j}\pi_{v,j}\le1$，$j$ 为非负整数且选择只看已知状态。按 (442) 取 $Q=2^{24},R=15015,K=2^{-35}$、CURVE §2 的 $b,\xi$，允许把 $b$ 截小，采用有序插值时 $l=475,815$。或取 P-GRH-117 的增强版，$s=6,7$ 分别用 $l=530,550$，正跳转时按 CURVE §5.2 公共缩小两记录的扣款。单独 (449) 适用 P-GRH-117 的任意列表，每段有固定顺序。对 (538) 取 10，七轴 5 至 23 的 (450) 原质量，$l=550$，三角形内插值，$B=48$。
+Hypotheses / conditions (verbatim): 无 GRH。固定原 (12) 的同一历史，(425) 取 $C=1,D\ge2^J,97<q\le2^{24},(3^{c_1}5^{c_2})^D=-1\bmod p$ 的零型。抽取时对每个扩展或每对扩展有 $\pi_{v,j}\ge0,\sum_j\pi_{v,j}=1,\sum_{v,j}2^{-j}\pi_{v,j}\le1$，$j$ 为非负整数且选择只看已知状态。按 (442) 取 $Q=2^{24},R=15015,K=2^{-35}$、CURVE §2 的 $b,\xi$，允许把 $b$ 截小，采用有序插值时 $l=475,815$。或取 P-GRH-117 的增强版，$s=6,7$ 分别用 $l=530,550$，正跳转时按 CURVE §5.2 公共缩小两记录的扣款。单独 (449) 适用 P-GRH-117 的任意列表，每段有固定顺序。对 (538) 取 10，七轴 5 至 23 的 (450) 原质量或 EIGHT §3 的 $w_0=23/20$ 及其完整权表，$l=550$，三角形内插值，$B=48,50$。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§3、10，P-GRH-112、113、114 的无条件递推及 P-GRH-117。
-Proof location (section numbers of this report): WEIGHTMARK.md §§1–6、CURVE.md §5.2、EIGHT.md §2。
+Proof location (section numbers of this report): WEIGHTMARK.md §§1–6、CURVE.md §5.2、EIGHT.md §§2–3。
 Most fragile step: 先对原策略做无偏抽取，再优化动作。同一组的各次转移和三个角点用同一抽取决定。(449) 的末项取满列表增量之和。
-Numerical checks done (what, code location, result): code/priorityproof.py 核 127500 种掩码，code/weightcheck.py 和 code/markscheck.py 分别核 7488 项、两次 5616 项及 1226 个初值积；两记录普通扣款 52 4 475 4 的 10 递推上界 .029683295239175，有序 52 10 475 4 为 .027356487226734。加 17、19、23 的 51 10 7 4 为 .028112158322357。code/eightbeta.py 核 178944 项，code/firsteight.py 小表 5400 格及 28774 次初始分配均通过。
+Numerical checks done (what, code location, result): code/priorityproof.py 核 127500 种掩码，code/weightcheck.py 和 code/markscheck.py 分别核 7488 项、两次 5616 项及 1226 个初值积；两记录普通扣款 52 4 475 4 的 10 递推上界 .029683295239175，有序 52 10 475 4 为 .027356487226734。加 17、19、23 的 51 10 7 4 为 .028112158322357。code/eightbeta.py 核 178944 项，code/firsteight.py 普通及变权小表各 5400 格及 28774 次初始分配均通过。code/slopecert.py 另验 178944 项及 137748933 个实余类整除测试。
 What this does NOT show: 不保证最优，不给真费用下界，尚未付清大 C。
 Inputs still missing for the target: 真实的 (336) 或分项付款后的余表估计。
 Suggested target status: PARTIAL

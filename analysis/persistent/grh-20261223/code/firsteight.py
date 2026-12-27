@@ -24,8 +24,7 @@ def products(b):
             yield from rec(m,i+1,k*4*(p-1),cnt*(e+1))
             e+=1;m*=p
     yield from rec(1,0,1,1)
-def replay(tables,bits):
-    beta=dict(tuple(map(int,l.split())) for l in (root/'eightbeta.txt').read_text().splitlines())
+def replay(tables,bits,beta):
     assert set(beta)==set(range(128)) and min(beta.values())>=0 and max(beta.values())==550
     # A direct product of powers for the tiny case. Do not use the CSP traversal.
     sums=unif=actions=used=visits=mass=alln=0
@@ -73,7 +72,15 @@ def replay(tables,bits):
 def check(path):
     t=path.read_text().splitlines()
     j,u,b,tiny,m,s,z,n=map(int,t[0].split()[1:])
-    assert t[0].startswith('eight ') and (m,s,z)==(M,S,T) and t[1]=='gain 766374'
+    steep=t[0].startswith('steep ')
+    assert (steep or t[0].startswith('eight ')) and (m,s,z)==(M,S,T) and t[1]=='gain 766374'
+    if steep:
+        import slopeparam as slope
+        fr=slope.rate
+        fx,beta=slope.schedule()
+    else:
+        fr,fx=rate,ratio
+        beta=dict(tuple(map(int,l.split())) for l in (root/'eightbeta.txt').read_text().splitlines())
     assert 24<=j<=120 and 0<u<=16 and j*u<=600 and 14<=b<=52
     groups=[];steps={};boundary={}
     for row in t[2:]:
@@ -95,9 +102,9 @@ def check(path):
         block=ps[at:at+num]
         assert (l,h)==(block[0],block[-1])
         assert (l**u).bit_length()==k==(h**u).bit_length()
-        assert rate(l)==rate(h) and (l>31)==(h>31) and (l>97)==(h>97)
-        assert all(ratio(101,p,7)==ratio(101,l,7) for p in block if p<=100003)
-        assert ratio(101,l,7)==ratio(101,h,7)
+        assert fr(l)==fr(h) and (l>31)==(h>31) and (l>97)==(h>97)
+        assert all(fx(101,p,7)==fx(101,l,7) for p in block if p<=100003)
+        assert fx(101,l,7)==fx(101,h,7)
         assert den==sum(-(-T//p) for p in block) and (num==1 or 128*den<=T)
         at+=num
     assert at==len(ps)
@@ -123,13 +130,16 @@ def check(path):
     if tiny:
         assert (j,u,b)==(24,1,16)
         for (h,m,i,z),v in boundary.items():assert steps[h,29,29,m,i,z]==v
-        tables,nact=test(path,info)
+        tables,nact=test(path,info,fr,fx)
         assert nact==changes
-        assert replay(tables,b)==(value[0],eq,actions,used,visits,cov)
+        assert replay(tables,b,beta)==(value[0],eq,actions,used,visits,cov)
         print('eight direct PASS')
     else:
-        price(path,parts(),*prefix(),expanded=info)
         from intersections import price as capprice,common
-        capprice(common(),j,2,F(value[1],Y))
+        if steep:
+            capprice(common(),j,2,F(value[1],Y),slope.weight,slope.sigma)
+        else:
+            price(path,parts(),*prefix(),expanded=info)
+            capprice(common(),j,2,F(value[1],Y))
 if __name__=='__main__':
     check(Path(sys.argv[1]))
