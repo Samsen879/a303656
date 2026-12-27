@@ -1,4 +1,4 @@
-G0–G5 DONE。A2 和 First 无条件成立。Second、I3、V 仅需 Chamizo2022。正在进行最终全量复核。
+G0–G5 DONE。A2 和 First 无条件成立。Second、I3、V 仅需 Chamizo2022。1812 个项目证明体已通过 Lean 默认内核重放。
 
 |目标|状态|主定理或检查|剩余前提|
 |---|---|---|---|

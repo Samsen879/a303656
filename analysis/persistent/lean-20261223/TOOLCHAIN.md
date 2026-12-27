@@ -112,3 +112,21 @@ LEAN_NUM_THREADS=2 lake --no-cache --fail-fast --wfail build
 ### 直接核对终定理的数学陈述
 
 `lake env lean code/FinalCheck.lean` 在单独导入 [AlmostAll](A303656lean/AlmostAll.lean) 后运行 10 次 `#check (show ... from ...)`。包括乘法阶计数、引理 8、展开的 A2 和 POS ↔ LP、两个矩、V、NoCover 版本、统一相关误差版本与含全部三个前提的终定理。最后一次检查直接展开四段估计的区间、主项、余项、旧段及新段的阈值、例外整数的谓词、前缀和分母。这里对整个例外谓词使用与 `countOn` 相同的 `Classical.propDecidable`，使筛选项按定义相等。该文件只检查类型，没有增加定理或输入。10 项均通过。
+
+### 完整检查结果（2026-12-27 UTC）
+
+主工程按 [复现命令](REPORT.md#复现命令) 执行。Lean 库的最后一次更改在 `098a842ec`。[展开类型检查](code/FinalCheck.lean) 在 `c89013655` 增加，只用 `#check`，不产生新证明体。该文件又通过了源码禁用项扫描。
+
+|检查|结果，退出码均为 0|
+|---|---|
+|`compare.py --check`|400 个 fibres，11816 个 slices|
+|`compare_model.py --check`|353 个 counts，1904 个 terms，960 个 summands，120 个完整 profiles|
+|`ps_sample.py --check`|664578 个阶，PS 界与 10 组有限尾和|
+|`window_sample.py --check`|有序带符号表示、实际 domain、9 组闭窗口和 9 个模数|
+|`chamizo_sample.py --check`|21504 组分段样本，15851 对实际平移|
+|`sieve_sample.py --check`|三组有理筛权、素数幂等差数列、78497 个阶|
+|`audit.py --check`|550 条主陈述，715 份公理列表，715 份全部重算，598.167 秒|
+|`check_sources.py --core`|12 份文本来源的 908 段引用，2 份 PDF 的 332 段逐页摘录，168 个不同实例，323 个 F1–F7 声明通过隔离测试|
+|`replay.py`|1812 个具名项目证明体，传递闭包中共有 48896 条定理，导出临时文件 445197688 字节|
+
+重放覆盖全部 715 个已审计名称。唯一出现的公理为 `propext`、`Classical.choice` 和 `Quot.sound`。`leanexport` 耗时 19.8 秒，采样峰值 RSS 4214 MiB。`leanchecker-paranoid --from-export` 耗时 90.0 秒，采样峰值 1405 MiB。最终输出为 `Lean default kernel accepts the solution`。这项检查核实的是给定前提下的证明，不会使引用的全称估计或数值条件自动成立。

@@ -187,6 +187,8 @@ python3 -I -B code/replay.py
 
 完整构建 18989 jobs。另在空构建目录通过 250 个库模块与两个入口的源码重建。原 F1–F7 的 323 个声明单独导入通过。$p\le10^7$ 的 [664578 个阶](code/ps-output.md)、[9 组窗口与 9 个模数](code/window-output.md)、[21504 组四段相关和及 15851 对平移](code/chamizo-output.md)、[筛法与弱界](code/sieve-output.md) 均已核对。这些数值只作检查，证明不读取其输出。
 
+全量重算 715 项 `#print axioms`，没有超出 `propext`、`Classical.choice`、`Quot.sound` 的依赖。项目 Lean 源文件中 `sorry`、`admit`、自定义 `axiom`、`native_decide` 均为 0。`leanchecker-paranoid` 用默认内核接受了全部 1812 个项目证明体，传递闭包中共有 48896 条定理。未证的前提保留在定理类型中。
+
 ## 唯一最好的下一步
 
 把剩余分析工作集中在 [AC.Corr.uniform](A303656lean/CorrRange.lean) 上。先按正式版 §2 的起点、主系数和谱归一化核对 (E1)，再以 $1\le m\le x$、误差 $O(x^{3/4})$ 为 Lean 目标。一旦得到 $\exists A>0,\ \mathrm{uniform}(A)$，已有 [`AC.Limit.second_of_uniform`](A303656lean/WindowSecond.lean#L68) 和 [`AC.density_zero_of_uniform`](A303656lean/AlmostAll.lean#L14) 就能直接去掉最后一条解析文献假设。
