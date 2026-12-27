@@ -194,3 +194,51 @@ cmp .work/priority_49_12_815_4.txt code/receipts/priority_49_12_815_4.txt
 python3 -I -B -S code/nonzeroparts.py code/receipts/priority_49_12_815_4.txt | cmp - code/receipts/pricepriority_49_12_815_4.txt
 python3 -I -B -S code/intersections.py | cmp - code/receipts/intersections.txt
 ~~~
+
+## 5. 保留模 15 的全部符号（P-GRH-119 续）
+
+在 (425)、§2 的八颗初始素数和 §3 轮权下，给 01、11 两类分别使用 (538)。本节局部估计不需要 GRH。令 $z$ 为实际记录，$A=\mathbf1_{3\mid z}+2\mathbf1_{5\mid z}$，在 $7,11,13,17,19,23$ 上用位 $0,\ldots,5$ 表示哪些整除 $z$，得到集合 $F$。之后所有乘子与 $3,5$ 及这六颗互素，故 $A,F$ 不变。模 15 的类别编号按下表，横杠表示初始时就能去掉该约数。
+
+|$A$|01|10|11|
+|---:|---:|---:|---:|
+|0|0|—|0|
+|1|1|4|2|
+|2|—|—|—|
+|3|—|3|3|
+
+**证明与最大值计算。** 当前一次幂的候选为 $p=2qz+1$，令 $u=qz$。$3\nmid z$ 时必须 $u\equiv2\bmod3$，此时 (365) 之前的第一个符号位为 0。$3\mid z$ 时第一位为 1，允许所有 $q\bmod3$ 的单位。$5\nmid z$ 时要排除 $u\equiv2\bmod5$，第二位为 1 当且仅当 $u\equiv1,3\bmod5$。$5\mid z$ 时第二位为 0，允许所有模 5 单位。按 (425) 的 xor 要求即得上表。该排除只须知道 $A$，故对乘以 $q^a$ 或尚未读的素因子也适用。
+
+对任一个与 7 至 23 六个坐标相容的模 15 质量表，写 $a_{ij}$ 表示 $q\bmod3=i,\ q\bmod5=j$ 的剩余质量，$s_j=a_{1j}+a_{2j}$。定义
+$$
+       B(x)=\max(x_1,x_4)+\max(x_2,x_3).
+$$
+类别 0 至 4 的通过质量的最大值依次为
+$$
+ \max_i B(a_{i*}),\qquad B(s),\qquad
+ \max_j s_j,\qquad \sum_j s_j,\qquad \sum_j s_j-\min_j s_j .
+$$
+因为 $z$ 的单位类使 $\{1,3\}$ 的四种倍数恰为从 $\{1,4\},\{2,3\}$ 各取一个元素的全部四种选择。类别 2 的唯一可用值为 $u\equiv4\bmod5$。两个模数独立于其他坐标，故可以分别取最大值。类别 3、4 的下侧排除质量应与 §3 中原七颗的 $2F+1,2F$ 完全相同。
+
+每一批对下侧质量按模 15 的八个单位分开，分别在 7 至 23 六个坐标做 CURVE §5 的轴变换。每根轴的非零下标为被禁止的 $q$ 的剩余类，零下标表示全部保留。按 $F$ 与类别取上面的最大值，从全下侧中减去并加 $2698664226$，即得 (538) 中的 $a_j$。每轴求和不增加全质量，每条中间和小于 $2^{64}$。后缀、分组、上侧质量、末端补偿均与 §3 相同。$83$ 个分段的 $x_j$ 用 [multibeta.txt](code/receipts/multibeta.txt) 第一行，每对数给起点与从此开始的千倍系数。用 (538) 计算 $l=855$ 时的 $\beta$，收据列 $4F+A$ 及 01、11 的两个系数，$-1$ 表示不保留。$F=0$ 时类别 0 至 4 得 $855,688,853,333,491$。三个角点及初始抽取完全沿用 §2.1，把分母内 550 也换为 855。
+
+### 5.1 重放
+
+~~~sh
+# 与 §3.1 的 slope7 交叉核验
+bash code/slope.sh 7
+bash code/multisign.sh 2
+bash code/multisign.sh 6
+python3 -I -B -S code/multibeta.py build | cmp - code/receipts/multibeta.txt
+python3 -I -B -S code/multibeta.py check code/receipts/multibeta.txt | cmp - code/receipts/multicheck.txt
+bash code/multieight.sh 24 1 16 test
+python3 -I -B -S code/firsteight.py .work/many_24_1_16_test.txt | cmp - code/receipts/manytest.txt
+~~~
+
+[整数收据](code/receipts/multicheck.txt) 核对 $1398\cdot320=447360$ 个不等式，原七颗的 178944 个值全同。对每一列下侧系数与累计权比例最小处，用达到最大值的轴下标，以 CRT 构造 $z$，对 $q$ 检验 $\gcd(2qz+1,7436429)=1$ 并重算模 15 的所有可能单位。总共 328090096 次直接互素检验，320 个最大值见证相符。另在六轴样本的 10391 个位置与二轴的全部 107646 个位置，直接代入 $z\bmod15$ 与相应的 parity 核对五个式子。六轴变换用 779.43 CPU 秒，959104 KiB，输出 9986103 字节，不入库，摘要在收据首行。
+
+小表核 267 次转移、5400 个格值、161248 个非均匀决定，1001 个初值积在 01、11 分别访问 10682、13282 个合格约数，直接复算 38746、47113 次分配。独立计数按 $e_\ell=v_\ell(d_0)$ 用
+$$
+ n_{01}=\tau(d_0)/(e_5+1),\qquad
+ n_{11}=\tau(d_0)-e_5\tau(d_0)/((1+e_3)(1+e_5)).
+$$
+两个定点总价都吻合。小表仍只检程序。
