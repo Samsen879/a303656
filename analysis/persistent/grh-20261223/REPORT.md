@@ -47,6 +47,8 @@ $$
 
 其中不含目标或实际历史变量。取 $u=\chi$ 且 $\sum_q G_q\le .1506^2$ 是更强的充分条件。比较早的 [HITFLOW (297)](HITFLOW.md) 版本使用较小前缀，允许对零线重合与历史变化做有限排序，仍为另一独立充分条件。
 
+[TWIN (343)](TWIN.md) 还给出只用第一族奇模数 $(M,u,u),\ u\mid M$ 的另一充分条件。对每个 $N=2M+1$ 用次数 $M\varphi(M)$ 的单混合根域的零点，把准确阶和方向指示写成两个方向差的乘积，完整投影范数误差 $<2^{-172}$。只需 (341) 的范数 $\le .1524$。这是绕开解析预删的备选输入，并不要求同时证明两条。
+
 ## 4. 证明
 
 ### 4.1 从 (336) 到 (N)
@@ -98,6 +100,7 @@ python3 -I -B -S code/hitflow.py
 python3 -I -B -S code/indexscale.py
 python3 -I -B -S code/spread.py
 python3 -I -B -S code/primitive.py
+python3 -I -B -S code/twin.py
 python3 -I -B -S code/gram.py 256 35 8
 python3 -I -B -S code/orient.py report 256 10
 python3 -I -B -S code/blend.py 10

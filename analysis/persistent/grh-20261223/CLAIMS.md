@@ -1801,3 +1801,21 @@ Inputs still missing for the target: 证明 $\mathbf S_{\rm GRH}(\mathbf t)$ 或
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 对未付共同指标和方向控制联合分裂的加权和，特别检查大 C 上多重同向集中。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-101
+Lane / sub-task / target: A / 同次数域的方向相关 / N-COND
+Headline (one sentence): 两种相互分开的提升之差在 (340) 恢复指定阶和方向，(341) 只读第一族导出的单混合根域。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): 在零点假设下，(339)–(342) 对任意有限 $Y\ge2^{39},1\le R\le16,0\le w\le\Gamma$，全投影加权范数的绝对误差小于 $2^{-13}R^{-159}$。再加 (343) 即得原 (12) 和 (N)。
+Hypotheses / conditions (verbatim): 对每个正奇数 $M$ 和每个正因子 $u\mid M$，取 $\zeta_M=\exp(2\pi i/M)$ 和正实根。数域 $\mathbb Q(\zeta_M,9^{1/u},25^{1/u})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 (343) 为对每个整数 $n\ge39$，(341) 用 $Y=2^n,\ R=2,\ w=\Gamma_{d,\theta}$ 时 $\mathcal B_{\rm z}(2^n)\le .1524$。可在每个 $n$ 存在 TWIN §1 允许的提升和凸平均。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10，P-GRH-65、75、99、100 的前缀部分。
+Proof location (section numbers of this report): TWIN.md §§1–3。
+Most fragile step: 纤维在每处至少有三个方向。两个正项须在实阶更高时互异，两个负项已在所求层互异，且两次差分别去掉所有常数项。
+Numerical checks done (what, code location, result): code/twin.py 核 6074 对泛函，25 个素数位置，2233810 组形式标签和 9999 个模数的常数上界，通过。
+What this does NOT show: 未核验零点，未从 GRH 证明 (343)。混合域次数较低不改变最初假设的域。
+Inputs still missing for the target: 同一 M 上单根域间的带权相关估计。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 寻找有正系数且可按素因子分解的谱二次型上界。
+=== END CARD ===
