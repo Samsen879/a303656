@@ -56,7 +56,7 @@ def test_targets():
     tests=nontriv=large=0
     for p in (606131,608659,615343,1084103,1164811,2161279,2161927):
         h,g=fk.periods(p)
-        n=gcd(h,g);D=lcm(h,g);t=D//max(h,g);s=D//min(h,g)
+        n=gcd(h,g);D=lcm(h,g);t=D//max(h,g);s=D//min(h,g);C=(p-1)//(2*D)
         assert D>300001 and fk.is_prime(p)
         k=D//n;q,r=tag(D)
         Q0=n//gcd(r,n)
@@ -77,8 +77,9 @@ def test_targets():
             nd=n//gcd(n,d)
             mx=F(max(vals.values()),nd)
             assert mx<=t
+            excess=mx-F(1,Q0)
+            assert excess<=F(2,C) or (excess/F('2.08'))**3<=F(k,Q0)
             if d>1:
-                excess=mx-F(1,Q0)
                 assert excess<=F(2,3) or (excess/F('2.08'))**3<=F(k,Q0)
             else:assert mx<=gamma
             tests+=1
@@ -103,6 +104,7 @@ def application():
         k=isqrt(int(num/D))
         assert k*k<=num/D<=num/d<(k+1)**2
         print(h,k)
+        if h==96:assert F('4.162')*2**16<k
     data=(root/'blend256_17.txt').read_text().splitlines()
     p=[F(int(x),10**12) for x in data[7].split()[-6:]]
     m=groupfee.copy();m[-1]+=cost
