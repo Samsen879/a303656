@@ -1819,3 +1819,21 @@ Inputs still missing for the target: 同一 M 上单根域间的带权相关估�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 寻找有正系数且可按素因子分解的谱二次型上界。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-102
+Lane / sub-task / target: A / 第一族的非负二次型 / N-COND
+Headline (one sentence): (346) 对每一候选和每一分母均为非负平方和，逐颗放大恰为 (348)。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (344)–(348) 在下列零点假设下，$\mathcal B(Y)\le\mathcal P(Y),\ |\mathcal P(Y)-\mathcal P_{\rm z}(Y)|<2^{-15}R^{-159}$。加下列谱不等式得原 (12) 和 (N)。
+Hypotheses / conditions (verbatim): 对每个正奇数 $M$ 和每个正因子 $u\mid M$，取 $\zeta_M=\exp(2\pi i/M)$ 和正实根。数域 $\mathbb Q(\zeta_M,9^{1/u},25^{1/u})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 谱不等式为对每个整数 $n\ge39$，按 PACKET §§1–2 在 $R=2$ 有 $\mathcal P_{\rm z}(2^n)\le.1524$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10、P208，P-GRH-65、89、99、100 的前缀部分、101 的 (339)。
+Proof location (section numbers of this report): PACKET.md §§1–4。
+Most fragile step: 局部块同时要有逐层差的精确对角、零行和与正半定性。$f\nmid D$ 时消去，$f\mid D$ 才能按真实阶望远镜。
+Numerical checks done (what, code location, result): code/packet.py 核 144 套局部块、2608 个合计。code/smallpacket.py 实算 61570 颗小 top 真素数，$\mathcal P/\mathcal B\in(1.00773517999,1.00773518000)$。
+What this does NOT show: 没有对任意候选的 (346) 给上界，小 top 放大比不能外推。
+Inputs still missing for the target: 第一族方向零点和在 (346) 上的加权平方平均。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 检查单混合根域的周期分解能否提供随共同指标衰减的均方界。
+=== END CARD ===
