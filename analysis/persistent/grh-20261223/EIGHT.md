@@ -283,3 +283,22 @@ python3 -I -B -S code/firsteight.py code/receipts/many_47_12_50.txt | cmp - code
 python3 -I -B -S code/fixedcaps.py many_47_12_50 combined_47_12_50 | cmp - code/receipts/fix47.txt
 python3 -I -B -S code/switch3.py many_47_12_50 combined_47_12_50 | cmp - code/receipts/sw47.txt
 ~~~
+
+### 5.4 在 $J=46$ 先用原三角点（P-GRH-116 续）
+
+用 §1 的 GRH 两族及其参数，(425) 的起点改为 $D\ge 2^{46}$，$q>97$，$C=1$，$u=12,B=50$，其余假设、旧表和向上取整按 §5.3。299 组，1077862 颗 top，586302 个初始乘积，共 455008137 个约数，01、11 分别保留 182901739、372523774 个。主程序 1546.57 CPU 秒。按 (632)、PAIREDSIFT §6 及 (537)，各项上整至 $10^{-15}$。
+
+|$c$|$W_*$|$R'=0$ 时总价|可取 $R'$|合入后的总价|
+|---|---:|---:|---:|---:|
+|01|.013426087069566|.022200748065639|.0444|.039960748065639|
+|11|.030904918367669|.041012441967397|未通过| |
+
+第一行是独立的条件额度。不同 parity 可以选不同起点。第二行只说明本上界未能认证。
+
+~~~sh
+bash code/multieight.sh 46 12 50
+cmp .work/many_46_12_50.txt code/receipts/many_46_12_50.txt
+python3 -I -B -S code/firsteight.py code/receipts/many_46_12_50.txt | cmp - code/receipts/pricemany_46_12_50.txt
+python3 -I -B -S code/fixedcaps.py many_46_12_50 | cmp - code/receipts/fixedmany46.txt
+python3 -I -B -S code/switch3.py many_46_12_50 | cmp - code/receipts/switchmany46.txt
+~~~
