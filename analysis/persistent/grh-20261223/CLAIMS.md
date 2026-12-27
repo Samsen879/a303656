@@ -1765,3 +1765,21 @@ Inputs still missing for the target: 未付标签的方向偏差及其余投影�
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 实测含真实素数和共同阶的两个偏差部分。
 === END CARD ===
+
+=== RESULT CARD ===
+Claim ID: P-GRH-99
+Lane / sub-task / target: A / 方向的联合零点和 / N-COND
+Headline (one sentence): 第一族高度 $16\lceil\log_2 N\rceil$ 的零点已给出方向偏差范数至 $2^{-42}$ 的统一精度。
+Claim type: CONDITIONAL
+Polarity: POSITIVE (toward (N))
+Exact statement(s): (329)–(333)。对单个候选，(330) 恢复任一混合子群的完全分裂指示。对任意有限上端的所有候选合并，(333) 与 (325) 的偏差范数误差 $<2^{-42} R^{-159}$，$1\le R\le16$。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。$M$ 奇，$N=2M+1>2^{39}$，$t\mid M$，$W\le(\mathbb Z/t)^2$。真幂候选直接跳过。对任意有限上端 $Y$，$N\le Y$ 和 $D\mid M$ 各给定 $0\le\alpha(N,D)\le1$，在真标签上代表已含 parity 标志的零目标份额。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P98、205，P-GRH-03、60、75、98。
+Proof location (section numbers of this report): PRIMITIVE.md §§1–4。
+Most fragile step: 忽略第二族时保留实积分。$P_f$ 只在方向的模 $f/\ell$ 纤维上取平均后去掉含 $\ell\mid(f,F)$ 的反演项。
+Numerical checks done (what, code location, result): code/primitive.py，16128 个候选、299 次大范围距离检查、184 次正交分拆、260 个群、2220 组方向反演均通过。
+What this does NOT show: 未控制不同域的联合零点和，不构成已证的 GRH ⇒ (N)。
+Inputs still missing for the target: 真底数上方向偏差与非零型的费用上界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 保留 (333) 的投影后对同一总域内的零点重数与权进行归并。
+=== END CARD ===
