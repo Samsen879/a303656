@@ -22,13 +22,20 @@ using F=mpq_class;
 using V=vector<U>;
 constexpr int M=23,Q=1<<24,R=15015,H=48,C=58;
 constexpr U S=U(1)<<H,T=U(1)<<C,LIM=S*2048;
+#ifdef SHIFTCRT
+constexpr int seg=256,one=4096;
+#else
 constexpr int seg=512,one=4096;
+#endif
 #ifndef BETAMAX
 #define BETAMAX 1000
 #endif
 constexpr int cap=BETAMAX;
 static_assert(cap>=1&&cap<=1000);
 int J,u,start,N,L,A;
+#ifdef SHIFTCRT
+int need;
+#endif
 bool tiny=false;
 array<array<int,4>,R+1> bet;
 vector<pair<int,int>> rates;
@@ -40,7 +47,7 @@ V zero_move;
 int rate(int p){
     if(p<start)return 0;
     if(start!=101)return 1000;
-    auto it=upper_bound(rates.begin(),rates.end(),pair{p,1001});
+    auto it=upper_bound(rates.begin(),rates.end(),pair{p,2001});
     if(it==rates.begin())throw logic_error("missing rate");
     return prev(it)->second;
 }
@@ -62,7 +69,11 @@ constexpr int colors=6;
 constexpr int colors=3;
 #endif
 array<V,colors> answer;
+#ifdef SHIFTCRT
+void check(bool b,int loc=__builtin_LINE()){if(!b)throw logic_error("two marks "+to_string(loc));}
+#else
 void check(bool b){if(!b)throw logic_error("two marks");}
+#endif
 U ceilq(U x,U y){return x/y+bool(x%y);}
 U ceilw(B x,U y){return U((x+y-1)/y);}
 U grouped(U x,U y){return (B(x)*y+T-1)>>C;}
@@ -86,10 +97,16 @@ void thresholds(){
 }
 struct Group{
     int lo,hi,b,count;U sum;
+#ifdef SHIFTCRT
+    U survival=0;
+#endif
 };
 #ifdef SLOPE
 #ifdef BOOST
 #include "bonus.hpp"
+#ifdef SHIFTCRT
+#include "offset.hpp"
+#endif
 #endif
 int oldtag(int p){
     constexpr int cut[]={31,47,67,97,151,199,251,397,499,601,997,1999,
@@ -143,19 +160,29 @@ vector<Group> primes(){
         if(p<=13)continue;
         if(tiny&&p>521)break;
         int b=length(p);
+        #ifdef SHIFTCRT
+        check(b>0&&b<=N&&b==int(lower_bound(thresh.begin(),thresh.end(),U(p))-thresh.begin()));
+#else
         check(b>0&&u*24<=N);
+#endif
         U s=ceilq(T,p);
         if(out.empty()||out.back().lo<307||out.back().b!=b||out.back().sum+s>T/128||
 #ifdef SLOPE
            (p>=3001&&out.back().lo<3001)||
 #ifdef BOOST
            bonus(p)!=bonus(out.back().lo)||
+#ifdef SHIFTCRT
+           intercept(p)!=intercept(out.back().lo)||
+#endif
 #endif
 #endif
            oldtag(p)!=oldtag(out.back().lo)||rate(p)!=rate(out.back().lo)||(p>=start&&out.back().lo<start)){
             out.push_back({p,p,b,0,0});
         }
         auto&g=out.back();g.hi=p;g.sum+=s;g.count++;
+#ifdef SHIFTCRT
+        g.survival=min(g.sum,ceilw(B(g.survival)*(p-1)+T,p));
+#endif
         if(p>97)count++;
     }
     if(!tiny)check(count==1077846);
@@ -233,7 +260,11 @@ void jump(const V& x,V& out,const Group& g,U mx){
     }
 }
 #ifdef TANGENT
-struct Fee{U y;int x;int64_t line;};
+struct Fee{U y;int x;int64_t line;
+#ifdef SHIFTCRT
+    U allowance;
+#endif
+};
 F slope(int p){
     if(p<=97)return F(2);
 #ifdef COMBINED
@@ -254,7 +285,13 @@ struct Charges{
     vector<int> bins;
     vector<Fee> table;
     array<U,M+1> cost;
-    Charges(const Group& g,int label):p(g.lo),b(g.b),k(max(1,(N+b-1)/b)),hue((label%vertices)%3),bins(L),table(k*k*(M+1)){
+    Charges(const Group& g,int label):p(g.lo),b(g.b),
+#ifdef SHIFTCRT
+        k(max(1,(need+b-1)/b)),
+#else
+        k(max(1,(N+b-1)/b)),
+#endif
+        hue((label%vertices)%3),bins(L),table(k*k*(M+1)){
         F w=wgt(p),z=sigma(p);
         F lam=z/(1+w*z);
 #ifdef TANGENT
@@ -267,7 +304,11 @@ struct Charges{
             if(k>=2)a[1]=frac(1,p-1);
             for(int i=2;i<k;i++)a[i]=a[i-1]/p;
         }
+#ifdef SHIFTCRT
+        for(int i=0;i<L;i++)bins[i]=max(0,(need-i+b-1)/b-1);
+#else
         for(int i=0;i<L;i++)bins[i]=max(0,(N-i+b-1)/b-1);
+#endif
 #ifdef CLONEGAP
         vector<int> first(k,0);if(p>97)first[0]=2;
         if(is_kept){
@@ -311,6 +352,9 @@ struct Charges{
             };
             for(int i=0;i<k;i++)for(int j=0;j<k;j++){
                 F y=(a[i]+a[j])/2,paid=F0(y);
+#ifdef SHIFTCRT
+                if(p>97&&(i==0||j==0))paid-=F0(frac((i==0)+(j==0),2))*intercept(p)/1000000;
+#endif
 #ifdef CLONEGAP
                 if(is_kept){
                     F all=F0(frac(first[i]+first[j],4));
@@ -358,7 +402,13 @@ struct Charges{
                     else line=-int64_t(upper(-levy,S));
                 }
                 check(paid>=0);
+#ifdef SHIFTCRT
+                U credit=allowance(g,label,m,i,j,y,w,half,inter);
+                check(credit<=upper(paid,S));
+                table[(m*k+i)*k+j]={upper(paid,S),int(min(U(one/2),x)),line,credit};
+#else
                 table[(m*k+i)*k+j]={upper(paid,S),int(min(U(one/2),x)),line};
+#endif
 #else
                 table[(m*k+i)*k+j]={upper(paid,S),int(min(U(one/2),x))};
 #endif
@@ -435,7 +485,11 @@ void run(const vector<Group>& groups,int hue){
                 constexpr int h=0;
 #else
 #ifdef TANGENT
+#ifdef SHIFTCRT
+                auto [reward,h,line,credit]=f[fees.bins[j]];
+#else
                 auto [reward,h,line]=f[fees.bins[j]];
+#endif
 #else
                 auto [reward,h]=f[fees.bins[j]];
 #endif
@@ -447,7 +501,11 @@ void run(const vector<Group>& groups,int hue){
                 if(g.lo>97)r=max<int64_t>(int64_t(r),int64_t(2*d)-line);
 #endif
                 U step=grouped(g.sum,reward+r);
+#ifdef SHIFTCRT
+                G[pos]=step;W[pos]+=grouped(g.survival,reward+r-credit);mx=max(mx,step);
+#else
                 G[pos]=step;W[pos]+=step;mx=max(mx,step);
+#endif
             }
         }
         for(int k=2;k<=g.count;k++){
@@ -593,7 +651,9 @@ void load(){
 #ifdef BOOST
     readbonus();
 #endif
-#ifdef MANY
+#ifdef SHIFTCRT
+    ifstream f("code/receipts/offset.txt");
+#elif defined(MANY)
     ifstream f("code/receipts/multibeta.txt");
 #else
     ifstream f("code/receipts/slopebeta.txt");
@@ -602,10 +662,13 @@ void load(){
     getline(f,line);
     istringstream s(line);s>>name;check(name=="rates");
     int p,x;while(s>>p>>x){
-        check(p>=101&&x>=0&&x<=1000&&(rates.empty()||p>rates.back().first));
+        check(p>=101&&x>=0&&x<=1700&&(rates.empty()||p>rates.back().first));
         rates.emplace_back(p,x);
     }
     check(!rates.empty()&&rates[0].first==101);
+#ifdef SHIFTCRT
+    read_intercepts(f);
+#endif
 #elif defined(SIGN10)
     ifstream f("code/receipts/aux"+to_string(extra)+".txt");
     string tag;int t;

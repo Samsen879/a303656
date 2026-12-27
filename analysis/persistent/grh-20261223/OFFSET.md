@@ -44,3 +44,86 @@ bash code/slope.sh 7
 python3 -I -B -S code/offset.py build 10007 406 | cmp - code/receipts/offset.txt
 python3 -I -B -S code/offset.py check code/receipts/offset.txt | cmp - code/receipts/offsetcheck.txt
 ~~~
+
+## 2. 严格门槛和截去已激活的坐标
+
+仍写 $b(n)=\lceil u\log_2 n\rceil$。令
+$$
+           N_*=uJ+1,\qquad N=N_*-b(101).                           \tag{825}
+$$
+记录的每一坐标先加对应的 $b$ 值（$k$ 次就加 $kb$），在 $N$ 截断，测试为 $i+a b(q)\ge N_*$。确实候选 $dq^a\ge2^J$ 是奇数而 $J\ge1$，所以在截断以前左侧是严格大于 $uJ$ 的整数。若已发生截断，则因 $q\ge101$，一次幂即通过。$q\le97$ 无到期贡献。由于 (825) 只用坐标作单调的下限检验，仍可逐段应用 (824)。$b(q)$ 在组内恒定。代码以 $q^u$ 的二进长度核验 $b(q)$，这里 $q$ 为奇素数。
+
+## 3. 把素数组的价格按位置分开
+
+### 3.1 每格的相同减项
+
+以下 $l,h$ 为某一动态组内的首末素数，$p$ 为组内素数。第一层仍用 (427) 的上界 $D=(A^+V-V)_+$，其中 $V$ 为组后的非负上界。$w,\sigma,v,\theta=v/2,\lambda=\sigma/(1+w\sigma),\,b_0=\theta^2-w(1-\theta)^2$ 和筛系数在该组不变，$r$ 是动作，$H=1-1/r$。只处理 $p\ge101$，$m<M$，$\tau=2^m$；其它格下述减项取零。令 $a_p=w\tau/p$，按 (426) 计算 $y_p$，可先将 $y_p$ 换成 $y_l$。高幂的贡献随 $p$ 非增，(571) 的两支对 $y$ 均不减，扣款只看两条记录的一次幂是否激活。在不变的 $y=y_l$ 上，记
+$$
+ f_p(x)=F_\theta(a_px)/a_p,\qquad
+ R_p(x)=\min(\theta^2,a_p^2x^2).
+$$
+有 $-w\tau\,df_p(x)/dp=R_p(x)$，两边在截点处也相等。对 $c\in\mathbb R$ 写 $U(c,x)=\max\{cR_l(x),cR_h(x)\}$。扣款 $C_p$ 及 $-w\tau\,dC_p/dp$ 的上界 $D_C$ 为
+
+|一次幂激活|$C_p$|$D_C$|
+|---|---|---|
+|无|0|0|
+|仅第 $i$ 条|$c_i f_p(1/2)$|$U(c_i,1/2)$|
+|两条|$c_3 f_p(1)-(2c_3-c_1-c_2)f_p(1/2)$|$U(c_3,1)-(2c_3-c_1-c_2)R_h(1/2)$|
+
+这里 $2c_3-c_1-c_2\ge0$。当第一支还要减 $w\lambda (H-a_p y)_+^2/a_p$ 时，这笔非负费用随 $p$ 非降。第二支在扣款之前是 $v y-b_0/a_p$。于是 (571) 的两支对所有同一动作 $r$，相对于 $l$ 都可减去
+$$
+        (p-l)\frac{\delta}{w\tau},\qquad
+        \delta=\big(\min\{R_h(y),b_0\}-D_C\big)_+.                \tag{826}
+$$
+去正部时由积分直接得到。加入正部是因为当 (826) 为零时仍可用组首。逐点验证如下。两个激活时 $-w\tau\,dC_p/dp\le c_* R_p(1)$，其中 $c_*\in\{.65,.672\}$ 为分段上界；单条用 $c_*R_p(1/2)$。两者均不超过 $R_p(y)$ 和 $b_0$，无激活时导数为零。取两支的最大值及动作上确界仍可减同一项。
+
+### 3.2 在整组内保留不跳概率
+
+设
+$$
+ D_p^{\rm surv}=\prod_{l\le t<p,\ t\in g}(1-1/t),\qquad
+ S_g=\sum_{p\in g}\lceil 2^{58}/p\rceil/2^{58},\qquad
+ S'_g\ge 1-\prod_{p\in g}(1-1/p),\quad S'_g\le S_g .
+$$
+$G_1=S_g g_0$ 及 $G_j$ 按 (428) 计算。整数实现中 $g_0$ 包括动作上界 (429) 和支撑线价，均用组首。把 (428) 给组前的 $V+G_1+\sum_{j\ge2}G_j$ 换成
+$$
+ V+S'_g(g_0-\varepsilon)+\sum_{j\ge2}G_j,\qquad
+ \varepsilon=(1-S_g)(\#g/S_g-l)_+\,\delta/(w\tau) .                \tag{827}
+$$
+在合并层、$p\le97$ 或单元素组用 $\varepsilon=0$。**算 $G_2$ 时仍输入完整的 $G_1$。**
+
+证明时可先使用组内项的无舍入实数值。若余段费用以 $V+E$ 控制，$E\ge0$，从 (427) 得当前值至多
+$$
+ V+(1-1/p)E+\frac1p\big[g_0-(p-l)\delta/(w\tau)+2A^+E\big].
+$$
+此处用 $1\le r\le2$。括号中不含 $E$ 的部分非负，因为在实际轮上取 $r=1$ 时奖励非负，$D\ge0$。展开，发生至少一次 $2A^+$ 的项全部扔掉相应的不跳折减和 (826) 的减项，照 (428) 收取 $j\ge2$ 的各层。其余项合计
+$$
+ \sum_{p\in g}\frac{D_p^{\rm surv}}{p}\,[g_0-(p-l)\delta/(w\tau)] .
+$$
+$D_p^{\rm surv}\ge1-S_g$，求和的正系数总和为 $1-\prod_{p\in g}(1-1/p)$。且
+$\sum(p-l)/p\ge(\#g-l S_g)_+$。所以减掉的量至少为 $S_g\varepsilon\ge S'_g\varepsilon$。这证明 (827)。中间被丢掉的高层余项仍可用原有的 64 个末位。
+
+### 3.3 实现边界
+
+令 $T'=2^{58}$。从 $d=0$ 起按每颗 $p$ 更新 $d\gets\lceil((p-1)d+T')/p\rceil$。每步可与相应前段的 $T'S_g$ 取小，最后取 $S'_g=d/T'$。乘法用无符号 128 位，因 $p<2^{24},d\le T'$。$\varepsilon$ 用 GMP 精确算后向下至 $2^{-48}$ 的整数格。程序逐格检查它不大于 (571) 第一支不计动作罚项时向上的值。组内各格照 (429) 将动作区间对分一次，即 $a=0,256,\ldots,1792$，$e=a+256$。分式斜率上界的分母仍至少 $2048^2$，且使用的线段更短。原 (429) 的位宽证明不变。
+
+实际 (823) 的负端在 $-.38$ 以上。全体 $y\le101/100$，扣款如为负，增加的归一化价至多 $.38\cdot2$。故不含 $rD$ 的第一支和第二支各不超过 $2\cdot1.01+.76<3$，§4.3 原 64 位求和仍够。小表的合成测试中对 $q\ge101$ 人为置 $g^{\rm add}=100$，只用作单元测试。此时 $c_i\ge-.60$、$c_i\le.75$，实测分段检查 (570)，$2\cdot1.01+1.20<4$，(428) 累计位宽以 $(4+8192)S/16$ 代替 $(3+8192)S/16$ 仍在 64 位内。
+
+## 4. 独立重算和 45 位对照
+
+先把 $J=24,u=1,B=16,q\le521$ 的合成表交给独立 Python。重算全部 712 次转移，逐层对照 14592 个输出格、164294 次非均匀决定、1001 个初始积和 28774 次分配，结果相同。小表只测试符号和转移。另以 $J=45,u=3,B=38$ 的真实素数组作分数检验，取长度在 $2,\ldots,12$ 的 40 个整组，覆盖八张表、四种一次幂激活、四个质量指数和三种测试动作。组内第二颗和末颗的两支最大值相对组首检验共 30720 次，另比较 5120 个在 $r=1$ 下的整组精确折减，全部通过。后者每格在整数化前的 (826) 均为正。计算的地址如下。
+
+~~~sh
+bash code/offset.sh 24 1 16 test
+python3 -I -B -S code/firsteight.py .work/combined_shift_24_1_16_test.txt | cmp - code/receipts/shifttest.txt
+bash code/offset.sh 45 3 38
+cmp .work/combined_shift_45_3_38.txt code/receipts/combined_shift_45_3_38.txt
+python3 -I -B -S code/firsteight.py .work/combined_shift_45_3_38.txt | cmp - code/receipts/pricecombined_shift_45_3_38.txt
+python3 -I -B -S code/offsetaudit.py code/receipts/combined_shift_45_3_38.txt | cmp - code/receipts/offsetaudit.txt
+~~~
+
+合成表 C++ CPU 1.02497 秒。粗表有 250 组，1077862 颗轮素数和 106062 个初始积，CPU 84.2493 秒。按 (823)–(827) 且保留一次幂以外的全部价格，对 (425) 在 parity 10 得
+$$
+                   W_*\le .035422514785591 .                      \tag{828}
+$$
+相同 $J,u,B$ 时 (597) 是 $.037967842691560$，(625) 版本是 $.037482225567395$。这三项均为同一批候选的**递推上界**，不能把上界差当成原 (12) 支出的差。

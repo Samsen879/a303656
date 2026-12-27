@@ -120,7 +120,11 @@ void load_table(){
     }
 #else
 #ifdef SLOPE
+#ifdef SHIFTCRT
+    ifstream f("code/receipts/offset.txt");string line;getline(f,line);
+#else
     ifstream f("code/receipts/slopebeta.txt");string line;getline(f,line);
+#endif
 #else
     ifstream f("code/receipts/eightbeta.txt");
 #endif
@@ -141,9 +145,20 @@ int main(int argc,char**argv){
     J=stoi(argv[1]);u=stoi(argv[2]);start=101;
     depth_pair=4;tiny=argc==5;
     eight::bits=stoi(argv[3]);
+#ifdef SHIFTCRT
+    check(J>=24&&J<=60&&u>0&&u<=20&&J*u<=820);
+#else
     check(J>=24&&J<=120&&u>0&&u<=16&&J*u<=600);
+#endif
     check(eight::bits>=14&&eight::bits<=52);
+#ifdef SHIFTCRT
+    need=u*J+1;
+    Z power;mpz_ui_pow_ui(power.get_mpz_t(),101,u);
+    N=need-int(mpz_sizeinbase(power.get_mpz_t(),2));
+    L=N+1;A=L*L;check(N>0&&N<=700);
+#else
     N=u*J;L=N+1;A=L*L;
+#endif
     thresholds();load();eight::load_table();
     auto ps=primes();
     check(ps[0].lo==17&&ps[1].lo==19&&ps[2].lo==23&&ps[3].lo==29);
@@ -152,6 +167,8 @@ int main(int argc,char**argv){
     cout<<"rect"<<CLONEGAP<<" ";
 #elif defined(CLONEGAP)
     cout<<"clone"<<CLONEGAP<<" ";
+#elif defined(SHIFTCRT)
+    cout<<"combined_shift ";
 #elif defined(COMBINED)
     cout<<"combined ";
 #elif defined(COUPLE)

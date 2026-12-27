@@ -24,7 +24,7 @@ def products(b):
             yield from rec(m,i+1,k*4*(p-1),cnt*(e+1))
             e+=1;m*=p
     yield from rec(1,0,1,1)
-def replay(tables,bits,beta,c=2,cap=550,couple=False,bare=None):
+def replay(tables,bits,beta,c=2,cap=550,couple=False,bare=None,grid=24):
     if c==2:assert set(beta)==set(range(128)) and min(beta.values())>=0 and max(beta.values())==cap
     else:assert c in (1,3) and set(beta)==set(range(256)) and min(beta.values())==-1 and max(beta.values())<=cap
     # A direct product of powers for the tiny case. Do not use the CSP traversal.
@@ -44,23 +44,24 @@ def replay(tables,bits,beta,c=2,cap=550,couple=False,bare=None):
         if c!=2 or not x%3:
             used+=1
             if c==2:
-                arr=[(min(24,(d-1).bit_length()),beta[sum(1<<i for i,p in enumerate(base[1:]) if d%p==0)])
+                arr=[(min(grid,(d-1).bit_length()),beta[sum(1<<i for i,p in enumerate(base[1:]) if d%p==0)])
                     for d in ds if d%3==0]
             else:
                 arr=[]
                 for d in ds:
                     k=sum(1<<i for i,p in enumerate(base) if d%p==0)
                     assert (beta[k]>=0)==(d%5!=0 or c==3 and d%3==0)
-                    if beta[k]>=0:arr.append((min(24,(d-1).bit_length()),beta[k]))
+                    if beta[k]>=0:arr.append((min(grid,(d-1).bit_length()),beta[k]))
             if couple:
-                arr=[(min(24,(d-1).bit_length()),sum(1<<i for i,p in enumerate(base[1:]) if d%p==0))
+                arr=[(min(grid,(d-1).bit_length()),sum(1<<i for i,p in enumerate(base[1:]) if d%p==0))
                      for d in ds if d%3==0]
             visits+=len(arr)
             n=len(arr)
             m=n.bit_length()-1;lo=max(0,m-3);hi=m+4
             def cell(a,b,s):
                 i,u=a;j,v=b
-                ix=s*625+i*25+j;jx=s*625+j*25+i
+                width=grid+1
+                ix=(s*width+i)*width+j;jx=(s*width+j)*width+i
                 if couple:
                     h=beta[u&v]
                     u,v=beta[u],beta[v]
@@ -95,7 +96,9 @@ def check(path):
     if rect:clone=int(t[0].split()[0][4:])
     selected=0
     subset=None
-    combined=t[0].startswith('combined ') or clone>0
+    shift=t[0].startswith('combined_shift ')
+    grid=j*u+1-(101**u).bit_length() if shift else j*u
+    combined=t[0].startswith('combined ') or clone>0 or shift
     bonus=t[0].startswith('bonus ') or combined
     many=t[0].startswith(('many ','manyline '))
     tangent=int(t[0].split()[0][7:]) if t[0].startswith('tangent') else None
@@ -121,10 +124,21 @@ def check(path):
         else:import slopeparam as slope
         fr=slope.rate
         fx,beta=slope.schedule(many)
+        if shift:
+            import offset
+            prices,co=offset.parse(root/'offset.txt')
+            beta=dict(enumerate(co))
+            from bisect import bisect_right
+            lookup=list(prices)
+            def fx(st,p,t):
+                if p<101:return F(0)
+                return F(prices[lookup[bisect_right(lookup,p)-1]][1],1000)
     else:
         fr,fx=rate,ratio
         beta=dict(tuple(map(int,l.split())) for l in (root/'eightbeta.txt').read_text().splitlines())
-    assert 24<=j<=120 and 0<u<=16 and j*u<=600 and 14<=b<=52
+    assert 14<=b<=52
+    if shift:assert 24<=j<=60 and 0<u<=20 and j*u<=820 and 0<grid<=700
+    else:assert 24<=j<=120 and 0<u<=16 and j*u<=600
     groups=[];steps={};boundary={}
     for row in t[2:]:
         tag,*vals=row.split();r=tuple(map(int,vals))
@@ -158,6 +172,8 @@ def check(path):
         assert fr(l)==fr(h) and (l>31)==(h>31) and (l>97)==(h>97)
         assert all(fx(101,p,7)==fx(101,l,7) for p in block if p<=100003)
         assert fx(101,l,7)==fx(101,h,7)
+        if shift:
+            assert k<=grid and (h<101 or all(prices[e]==offset.val(prices,l) for e in lookup if l<e<=h))
         if bonus and not tiny:assert bisect_right(edges,l)==bisect_right(edges,h)
         if tangent is not None and l>97:
             from markscheck import tangent_slope
@@ -169,12 +185,15 @@ def check(path):
             assert v0*l/div>=prev
             prev=v0*h/div
             topcap=855 if many else 550+(ratebonus[max(p for p in ratebonus if p<=l)] if combined and l>=10007 else 100 if combined and tiny else 0)
+            if shift:
+                o,z=offset.val(prices,l)
+                topcap=F(o+550*z,1000)+topcap-550
             assert (v0*v0-w*(2-v0)**2)*1000>=topcap*v0*v0
         assert den==sum(-(-T//p) for p in block) and (num==1 or 128*den<=T)
         at+=num
     assert at==len(ps)
     if couple:slope.conditions()
-    assert len(boundary)==(96 if couple else 72) and init[5]==boundary[0,M,j*u,j*u]
+    assert len(boundary)==(96 if couple else 72) and init[5]==boundary[0,M,grid,grid]
     rows=n+(sum(l>97 for l,*_ in groups) if clone else 0)
     assert len(steps)==((192 if combined else 144 if bonus else 96 if couple else 72)*rows if tiny else 0)
     nprod=allvis=peak=cov=enabled=retained=0
@@ -239,9 +258,9 @@ def check(path):
     if tiny:
         assert (j,u,b)==(24,1,16)
         for (h,m,i,z),v in boundary.items():assert steps[h,29,29,m,i,z]==v
-        tables,nact=test(path,info,fr,fx,bonus=bonus,tangent=tangent,couple=couple,cloned=clone,selected=selected,rect=rect)
+        tables,nact=test(path,info,fr,fx,bonus=bonus,tangent=tangent,couple=couple,cloned=clone,selected=selected,rect=rect,shift=shift)
         assert nact==changes
-        assert replay(tables,b,beta,couple=couple)==(value[0],eq,actions,used,visits,cov)
+        assert replay(tables,b,beta,couple=couple,grid=grid)==(value[0],eq,actions,used,visits,cov)
         print('eight direct PASS')
     else:
         from intersections import price as capprice,common

@@ -106,16 +106,16 @@ def table(path):
     for k in (1,2,3):
         w=F(y[k][1],2**128)
         print('parity',k,'W and root x1e15',up(w,15),up(sq(w),15))
-def maximum(d,c,x):
+def maximum(d,c,x,step=512):
     if c==0 or x>=2048:return 2*d
     bound=d
-    for i in range(0,2048,512):
-        e=i+512
+    for i in range(0,2048,step):
+        e=i+step
         if e<=x:bound=max(bound,-((-d*4096)//(4096-e)));continue
         a=-((-d*4096)//(4096-i))
         b=-((-d*4096)//((4096-i)*(4096-e)))
         if b+2*c*x<=2*c*i:val=a-c*(i-x)**2
-        elif b+2*c*x>=2*c*e:val=a+512*b-c*(e-x)**2
+        elif b+2*c*x>=2*c*e:val=a+step*b-c*(e-x)**2
         else:val=a+(x-i)*b-((-b*b)//(4*c))
         bound=max(bound,val)
     return min(2*d,bound)
@@ -127,7 +127,7 @@ def tangent_slope(v,p):
         w=wt(p)
         return F(next(k for k in range(1001,2001) if 1000*w*(2000-k)**2<=145*k*k),1000)
     return F(2) if p<=97 else F(v if v else 1600 if p<401 else 1550 if p<1001 else 1500 if p<3001 else 1480 if p<9974 else 1460,1000)
-def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangent=None,couple=False,cloned=0,selected=0,rect=False):
+def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangent=None,couple=False,cloned=0,selected=0,rect=False,shift=False):
     (j,u,start,tiny),groups,steps,meta,yref=parse(path) if expanded is None else expanded
     assert (j,u,tiny)==(24,1,1) and start in (101,401)
     tags=dict(x.split() for x in Path(path).read_text().splitlines()[1:5] if x.startswith(('pair ','priority ','cap ','extra ')))
@@ -139,7 +139,13 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
         zero={}
     cap=int(tags.get('cap',1000));priority='priority' in tags
     depth=int(tags.get('pair',tags.get('priority',0)));policies={}
-    n=j*u;L=n+1;A=L*L;size=A*(M+1)
+    n=need=j*u
+    if shift:
+        import offset
+        prices,_=offset.parse(root/'offset.txt')
+        need+=1;n=need-(101**u).bit_length()
+        plist=fk.primes_upto(521)
+    L=n+1;A=L*L;size=A*(M+1)
     ctr=Counter()
     @lru_cache(maxsize=None)
     def move(b,v,t):
@@ -202,6 +208,12 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
     gap=u*cloned;left_table=tables.copy();ncols=len(tables)
     for p,q,b,count,summ in reversed(groups):
         future=tables;tables=[]
+        if shift:
+            pp=[z for z in plist if p<=z<=q]
+            assert len(pp)==count
+            kept=T
+            for z in pp:kept=kept*(z-1)//z
+            scale=min(summ,T-kept)
         sequence=list(enumerate(future))
         if cloned and p>97:
             sequence=list(enumerate(left_table,ncols))+sequence
@@ -227,7 +239,7 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
                 if color==0:zero[p]=V.copy()
                 else:V=[a-((a-v)*mult[p]//1000) for a,v in zip(zero[p],V)]
             w,lam=(rate if rates is None else rates)(p)
-            def first(i):return max(1,ceil(F(n-i,b)))
+            def first(i):return max(1,ceil(F(need-i,b)))
             y=[F(1,(p-1)*p**(first(i)-1))*p if p>97 else F(0) for i in range(L)]
             if twin:
                 def make(v,z):
@@ -266,15 +278,38 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
                     if bonus:
                         assert tiny
                         fee-=F(1,10)*(1 if label%ncols<vertices else -F(11,5))*scaled(F(l+r,2))
-                return c,ceil(4096*w*tau*x/p),ceil(S*fee),line
+                credit=0
+                if shift and p>97:
+                    off,gain=offset.val(prices,p)
+                    fee-=F(off,10**6)*scaled(F(l+r,2))
+                    if m!=M and p<q:
+                        b0=F(off,10**6)+(F(1,10) if label<4 else -F(11,50))
+                        bump=F(550*gain,10**6)
+                        z0=label%4
+                        c1=b0+(z0==2)*bump
+                        c2=b0+(z0 in (1,2))*bump
+                        c3=b0+(z0!=0)*bump
+                        L0=w*tau
+                        t=v0/2
+                        def value(tau0,y0):return min(t*t,(L0*y0/tau0)**2)
+                        def reach(c,y):return max(c*value(p,y),c*value(q,y))
+                        if l and r:cut=reach(c3,1)+(c1+c2-2*c3)*value(q,F(1,2))
+                        elif l or r:cut=reach(c1 if l else c2,F(1,2))
+                        else:cut=0
+                        save=max(0,min(value(q,x),t*t-w*(1-t)**2)-cut)
+                        shiftmean=max(F(0),F(count*T,summ)-p)
+                        credit=int(S*F(T-summ,T)*shiftmean*save/L0)
+                return c,ceil(4096*w*tau*x/p),ceil(S*fee),line,credit
+            D=[]
             for m in range(M+1):
                 for a,d in product(y,y):
-                    c,x,h,line=get(m,a,d)
+                    c,x,h,line,credit=get(m,a,d)
                     k=len(G);z=max(0,V[k]-W[k])
-                    val=maximum(z,c,x) if p>31 else -((-4*z)//3)
+                    val=maximum(z,c,x,256 if shift else 512) if p>31 else -((-4*z)//3)
                     if tangent is not None and p>97:val=max(val,2*z+line)
                     G.append((-(-(h+val)*summ//T)))
-            W=[x+y for x,y in zip(W,G)]
+                    if shift:D.append(-(-(h+val-credit)*scale//T))
+            W=[x+y for x,y in zip(W,D if shift else G)]
             for r in range(2,count+1):
                 if max(G)<=1024:
                     W=[x+64 for x in W];break
