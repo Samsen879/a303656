@@ -67,6 +67,8 @@ $$
 $$
   本项的 GRH 使用如下。分裂工具为自证的 [SPLIT (3)](SPLIT.md)。逐笔范围见 BLEND §2 及所引各行。用两族 $(Cd,C,C),(m,u,w),(Ad,A,1),(u_1\ell,u_1,\ell),([qd,u,w],u,w),(\ell d,\ell,1),(u,u,1)$ 和互换后两个根指数的域，$m=[u,w]$。大素数和用 $(1,1,1)$ 第一域的 RH。没有对方向的独立性加假设。
 
+[PAIRS (720)–(724)](PAIRS.md) 先固定三个平移的交集，在大类上加第五对，按第四移位的条件方差计数。对 $\log\log X\ge180$ 的非零目标，同一份 (51) 现可处理 $X^{.22}\le A\le X^{205/814-2s/15-\epsilon}$，右端指数至少 $.251279$，$s,\epsilon$ 见 [PRICE (49)](PRICE.md)。没有另加 GRH，所用为 $m=[u,v],u\mid A,v\mid B$ 的上述两族和两个顺序。加 (215) 其余行后，该区间可以从 $A=1$ 起算。
+
 还可把上述 (320) 的两个额度同时扩张为 [INDEXSCALE (451)–(452)](INDEXSCALE.md)，费用仍为 $.000000703$，已含在 (337) 的 $a$ 中。把 $w\mid M/[u,v]$ 与两指标的分裂条件合用，分别在 $([u,v]w,u,v)$ 的两族上调 (3)。$j\ge 2^{64}$、$P^+(D)\le j$ 时对 $C$ 的素因子没有限制，零型可到 $C\le X^{.4659}$，任意非零型可到 $C\le X^{.3525}$，此处 $X=2^j$。若两边都只含至 $j$ 的素因子，分别升到 $.8867,.8301$ 次幂。这是在 (336) 中可进一步删掉的范围。
 
 按同篇 [§6 (455)–(459)](INDEXSCALE.md)，用八个固定光滑上限及逐素数幂乘积，可在较早的窗做以下删除。只要 $q\le97,j\ge256$，零型可付至 $C\le X^{.2586}$，任意非零型至 $C\le X^{.0903}$。在 $j\ge512$ 时分别至 $.3596,.2214$ 次幂；若再有 $P^+(C)\le97$ 可到 $.5875,.3732$ 次幂。上述几行的新增项只按 $(C,D)$ 计数。另在 $j\ge4096$，仅限制 $P^+(C)\le99991$，零型可付至 $X^{.2734}$，使用 $(u,u,u)$ 的两族 GRH 及 (300)、(215)。不额外收费。
@@ -185,6 +187,7 @@ python3 -I -B -S code/rowmix.py test | cmp - code/receipts/rowmixtest.txt
 for p in rowmix rowlarge rowrange rootshare rootcheck; do python3 -I -B -S code/$p.py | cmp - code/receipts/$p.txt; done
 python3 -I -B -S code/ratioprice.py | cmp - code/receipts/ratioprice.txt
 python3 -I -B -S code/anglemean.py | cmp - code/receipts/anglemean.txt
+python3 -I -B -S code/branchpairs.py
 python3 -I -B -S code/spread.py
 python3 -I -B -S code/primitive.py
 python3 -I -B -S code/twin.py
