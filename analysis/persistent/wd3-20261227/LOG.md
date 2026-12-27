@@ -19,3 +19,6 @@
 - 15:29–15:32　按论文题名检索公开 GitHub 文献目录，定位 BCZ 作者稿未编号 Theorem、Kovač–Luca 猜想 2 的底数 2 限制、Levin 的 Theorem 1.1、2026 的 Nguyen-Dang 与 Yasufuku 两篇。区分作者原文、转写和二手笔记。
 - 15:33　GitHub 连接器给出的 Ailon–Rudnick、Nguyen-Dang、Yasufuku 三份 PDF 均为 Git LFS 指针。首篇按标准 Git LFS 获取收到 Resource not accessible by integration。立即停止该渠道，不绕过。相关转写只作线索，若未核原件标 UNVERIFIED。下转精确计数与稀疏短关系。
 - 15:36　P09–11。分圆原始性在 d>P⁺(d)² 时自动成立。精确等价到 S，顺带消去 e、λ、d、log ℓ 的端段。reduction.py 在有限代理窗找到 26 个非本原惰性配对，17 个 d 无平方，均不误入 (7)。
+- 15:41　串行重放 code/replay.sh 结束，返回 0。94982713 条的 SHA-256、GMP 表与模型、样本核验均过。
+- 15:43　继续查平均 ω、Lang 误差、Murty–Srinivasan、gcd 新文献。查到 OpenAI 2026-12-11 两份 abc 与 Vojta 的论文 TeX，核主定理陈述。只分析其输出，不对预印本正确性作结论。Nguyen-Dang 有 v2 摘要，后述编号特指 v1。
+- 15:47　先验算 capacity.py，再写 TABLE (10)–(15)。提升数按 dm 的 φ(m) 计，同一颗的 k 格统一分摊。分散下界排除了只在有限多个 d 堆积见证的可能，未排除很多 d 同时异常。

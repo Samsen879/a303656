@@ -221,3 +221,63 @@ Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用相同口径继续检验算术约束。
 === END CARD ===
 ~~~
+
+~~~text
+=== RESULT CARD ===
+Claim ID: P-WD3-12
+Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
+Headline (one sentence): 每颗真素数获配行的总覆盖比例受全部单位提升的前 k 大项控制。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): 违反 (JZ2) 时，Σ_d min(W₁(d)D_*b_k(d)/k,B/(kd))≥(2−o_v(1))T。W₁ 只数满足 (9) 的见证，b_k(d) 取 TABLE §1 的多重集。
+Hypotheses / conditions (verbatim): 每个固定 0<v≤.001，u=v/12，THIN 时 v=a²、0<a≤.001。WD3 §3 的原始零线与指定补点表，同 (D,s) 不重复，e|D 的行数≤B/e，B=X^(.5+β)，LAST β=24v，THIN β=4a。X 充分大。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-01、02、09、10，PAIRED §2，LAST §4、THIN §3。
+Proof location (section numbers of this report): TABLE §1 (10)。
+Most fragile step: 求质量前先作统一匹配。同一素数能用 k 次，同一 (D,s) 只能用一次。
+Numerical checks done (what, code location, result): code/capacity.py，四个窗口的 1465 条真边，见 P-WD3-14。
+What this does NOT show: 不能对不去重的零线用同一上界，不能用于换坐标的见证。
+Inputs still missing for the target: 对 (10) 左侧的算术上界。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 用提升的整数计数估计 b_k(d)。
+=== END CARD ===
+~~~
+
+~~~text
+=== RESULT CARD ===
+Claim ID: P-WD3-13
+Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
+Headline (one sentence): 逐阶只需 o_v(X^(2.4v)√log X) 就够排除整类表的 (JZ2) 失败。
+Claim type: PROVED
+Polarity: POSITIVE
+Exact statement(s): b_k(d)≤(2+8/(5u))√(k/V)/d。(12)、(13)、(14) 各自足够。失败时至少 X^(1/3+(373/90)v−β)U^(2/3)/2 个阶过 TABLE §2 的重数门槛，合计至少 T 颗原生素数实际获配。
+Hypotheses / conditions (verbatim): 每个固定 0<v≤.001，u=v/12，THIN 时 v=a²、0<a≤.001。WD3 §3 的原始零线与指定补点表，同 (D,s) 不重复，e|D 的行数≤B/e，B=X^(.5+β)，LAST β=24v，THIN β=4a。X 充分大。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-07、10、12；GROWTH §2。
+Proof location (section numbers of this report): TABLE §2 (11)–(15)。
+Most fragile step: m≤√(kV) 时 m>1 必素，单 m 的全部提升合计至多 1/d，超过该段只数 k 格。
+Numerical checks done (what, code location, result): code/capacity.py，472 组容量检查及两族各四组指数。
+What this does NOT show: 算术上界自身未证，逐阶条件和 (S) 的平均条件不同。
+Inputs still missing for the target: 控制高重数的阶对总质量的贡献。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 查同一短整数方向能含多少种实际见证。
+=== END CARD ===
+~~~
+
+~~~text
+=== RESULT CARD ===
+Claim ID: P-WD3-14
+Lane / sub-task / target: A / 真实双方向见证 / WD3-count 与 (JZ2)
+Headline (one sentence): 小模数的真实邻接表通过总提升权重检验。
+Claim type: FINITE COMPUTATION
+Polarity: NEUTRAL
+Exact statement(s): 四窗口中含边的 59 个窗口与素数对，边共 1465 条，真约数 1420 条。10000<D≤100000、无平方、所有因子素数>7、k=16 的 2156 颗可用本原见证，归一权重和约 116.580498。
+Hypotheses / conditions (verbatim): code/capacity.py 中四窗口与所有 7≤ℓ≤10000 惰性素数，另用 P-WD3-04 的奇数 d≤100000 本原表做九个分组。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 2b1cd817f893f9400ad3fd704d34d83537c1ccf3。P-WD3-04，fibrekit。
+Proof location (section numbers of this report): TABLE §3。
+Most fragile step: 合并真约数时对同一颗的所有提升统一使用 k。
+Numerical checks done (what, code location, result): python3 -I -B -S code/capacity.py 全通过。
+What this does NOT show: 缩小参数没有满足 WD3 的全部渐近条件。
+Inputs still missing for the target: 不同尺度上的算术估计。
+Suggested target status: PARTIAL
+Proposed next sub-task (at most 3 lines): 把方向信息独立地加入必要条件。
+=== END CARD ===
+~~~
