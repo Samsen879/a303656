@@ -1760,12 +1760,12 @@ Lane / sub-task / target: A / GRH 下的真实历史方向平均 / N-COND
 Headline (one sentence): 在 (478) 中，分裂主项的 1/log X 可以在原历史平均以后保留，未付零型出现 (491) 的因子限制。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): $\sum_{X<p\le2X,\ p\ {\rm inert},\ u\mid C_p}D_pP_p\le2^{2A^2+30\cdot2^A}X/(u^2\varphi(u)\log X)$。在 (336) 增用 (486)–(488) 后原 $t_c$ 仍够，总价至多 .199993354954742，(338) 仍适用；(489)–(490) 下未付零型满足 (491)。 ZEROFRONT 的 (908)–(918) 在同一 .00000141 内加两行。j≥2^28，零型 C≤X^(1/4−Δ_j) 有 d|C, √C≤d≤X^.135 即可删。j≥2^1000000，C≤X^(1/4+w_j) 的未付零型只余该文第一分支。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 $j\ge39,\ X=2^j,\ A\ge6$，$j,A$ 整数，$u$ 正奇数，$H=\log(X/u)\ge2A^2,\ u^3\exp((2/A+1/A^2)H)(\log X)^2\le\sqrt X$。$P_p$ 是固定 parity 和原 schedule C 同一新旧全体历史下，只检验该颗零型的平均比例，本轮用 Haar。总价上界还假设 P-GRH-100 的 (336) 在允许 ANGLEMEAN §§5–5.1 的额外置零之后成立。 (908) 起执行 (286)，j≥2^15；Δ_j=2^16(⌊lg j⌋+1)/j，w_j=2^(-983700)/(⌊lg j⌋+1)^2。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–6、10，P135 及 EXCESS §3；P-GRH-13、17、51、75、92、96、100。 新增两行用 P-GRH-85、92 及 BANDS (138) 两域。
-Proof location (section numbers of this report): ANGLEMEAN.md §§1–7。 ZEROFRONT.md §§1–5。
-Most fragile step: 先固定同一历史和一处低位，再用整个子群筛。必须把小素数在 $M/u$ 中的幂次全部纳入，不能只筛根基或把终点当成一般转移。 (917) 中先按同一 u 用 (478)，另一颗素因子不重复计数。
-Numerical checks done (what, code location, result): code/anglemean.py 核 72 组筛权、26401 个子群、2057 个真实投影、124 个带历史的例子、15484 个截点、53994 组因子对和 20 行端点，均通过。 zeroforms.py 核起点、费用、9644 个网格状态及 7686 个实际因子证据。
+Exact statement(s): $\sum_{X<p\le2X,\ p\ {\rm inert},\ u\mid C_p}D_pP_p\le2^{2A^2+30\cdot2^A}X/(u^2\varphi(u)\log X)$。在 (336) 增用 (486)–(488) 后原 $t_c$ 仍够，总价至多 .199993354954742，(338) 仍适用；(489)–(490) 下未付零型满足 (491)。 ZEROFRONT 的 (908)–(918) 在同一 .00000141 内加两行。j≥2^28，零型 C≤X^(1/4−Δ_j) 有 d|C, √C≤d≤X^.135 即可删。j≥2^1000000，C≤X^(1/4+w_j) 的未付零型只余该文第一分支。 (933) 下，逐个 m,u,v 的 (934) 对零型、非零型均保留分裂主项的一次对数。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 $j\ge39,\ X=2^j,\ A\ge6$，$j,A$ 整数，$u$ 正奇数，$H=\log(X/u)\ge2A^2,\ u^3\exp((2/A+1/A^2)H)(\log X)^2\le\sqrt X$。$P_p$ 是固定 parity 和原 schedule C 同一新旧全体历史下，只检验该颗零型的平均比例，本轮用 Haar。总价上界还假设 P-GRH-100 的 (336) 在允许 ANGLEMEAN §§5–5.1 的额外置零之后成立。 (908) 起执行 (286)，j≥2^15；Δ_j=2^16(⌊lg j⌋+1)/j，w_j=2^(-983700)/(⌊lg j⌋+1)^2。 (934) 取 j≥2048、D>300001、A₀=4,…,256，m≤√X，muv(X/m)^{1/A₀}≤√X/(60 log X)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–6、10，P135 及 EXCESS §3；P-GRH-13、17、51、75、92、96、100。 新增两行用 P-GRH-85、92 及 BANDS (138) 两域。 P-GRH-03、42、79 及 TOPLINES (767)。
+Proof location (section numbers of this report): ANGLEMEAN.md §§1–7。 ZEROFRONT.md §§1–5。 SPENT.md §§1–5。
+Most fragile step: 先固定同一历史和一处低位，再用整个子群筛。必须把小素数在 $M/u$ 中的幂次全部纳入，不能只筛根基或把终点当成一般转移。 (917) 中先按同一 u 用 (478)，另一颗素因子不重复计数。 (938) 保留夹在中间的 m 坐标，(942) 对每个先行轮都取同一历史。
+Numerical checks done (what, code location, result): code/anglemean.py 核 72 组筛权、26401 个子群、2057 个真实投影、124 个带历史的例子、15484 个截点、53994 组因子对和 20 行端点，均通过。 zeroforms.py 核起点、费用、9644 个网格状态及 7686 个实际因子证据。 spent.py 的 15040 个正展开、4416 个实际投影对通过。
 What this does NOT show: 没有排除 (491) 的两支。K_A 很大，不是对全体 C 或全部早窗的上界。 (918) 仍未排除第一分支，正向扩展宽度趋于零。
 Inputs still missing for the target: (336) 中未付标签的合计估计。
 Suggested target status: PARTIAL
