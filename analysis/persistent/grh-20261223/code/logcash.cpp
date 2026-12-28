@@ -60,10 +60,15 @@ struct Win{
         rare++;
         B h=B(m/e.a)*(m/e.b);
         chk(m%e.a==0&&m%e.b==0&&h*P==B(m)*m);
-        U b=PairCash::root(PairCash::root(h)),v=PairCash::root((B(1)<<124)/h);
+        U v=PairCash::root((B(1)<<124)/h);
+#ifdef JOINT_SHORT
+        U a=gcd(m/e.a,m/e.b),b=PairCash::root(a);
+        chk(B(b)*b<=a&&B(b+1)*(b+1)>a&&b<R.size());
+#else
+        U b=PairCash::root(PairCash::root(h));
         chk(B(b)*b*b*b<=h&&B(b+1)*(b+1)*(b+1)*(b+1)>h&&b<R.size());
-        // q is known to divide M, so remove every factor q before trial division.
         U a=m;
+#endif
         U buf[2048];int n=1;
         buf[0]=1;
         auto put=[&](U t){
@@ -72,9 +77,12 @@ struct Win{
                 chk(n<2048);buf[n++]=t*buf[i];
             }
         };
+        // In the original test q divides M. For the narrower test it need not divide gcd(h,g).
+#ifndef JOINT_SHORT
         chk(e.q>=3&&a%e.q==0);
         if(e.q<=b)put(e.q);
         do{a/=e.q;}while(a%e.q==0);
+#endif
         for(U t:pr){
             if(t>b||t*t>a)break;
             if(a%t==0){

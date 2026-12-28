@@ -55,7 +55,17 @@ def caps():
     assert F('.0081')+F('.45')*F('.00086')==F('.008487')
     print('quadratic x1e15',ceil(10**15*(1+25*y/F('.45'))*F('.008487')))
     print('PASS')
-def sample():
+def kappa():
+    # The exact maximum of kappa I(r)/D^(1/6) above 300001.
+    L=tuple(l for l in fk.primes_upto(64) if l>2 and (F(4,3) if l<=31 else F(2))**6>l)
+    assert L==(3,5,37,41,43,47,53,59,61)
+    D=prod(L)
+    x=(F(4,3)**2*2**6)**6/D
+    assert D>300001 and F('.79227138')**6<x<F('.79227139')**6
+    assert max(F(4,3)**36/300001,F(4,3)**36/prod(small[:6]))<x
+    assert F('2.1')*F('.79227139')<F('1.664')
+    print('kappa optimum',D,'sixth',x,'price units /1e6',ceil(F('2.1')*F('.79227139')*10**6))
+def sample(narrow=False):
     n=0;rare=0;dtab=defaultdict(lambda:[0,0]);check=0;smax=0
     for p in range(10000003,10500001,4):
         if not fk.is_inert(p):continue
@@ -73,6 +83,7 @@ def sample():
         for i in range(1<<len(L)):
             d=prod(l for k,l in enumerate(L) if i>>k&1)
             if d**4>H:continue
+            if narrow and (u%d or d*d>u):continue
             b=sum(d%l==0 for l in small)
             w=den//3**b+den*(d==1)
             W+=w
@@ -100,6 +111,9 @@ def sample():
             y,d=max((x[i]*x[4],-x[0]) for x in T)
             r.extend([y,-d,sum(x[i]*x[5] for x in T),sum(x[i]**2*x[4]*x[5] for x in T)])
         data.append(' '.join(map(str,r)))
-    assert data==(R/'logcash_0_1_10500000.txt').read_text().splitlines()
+    name='commoncash' if narrow else 'logcash'
+    assert data==(R/(name+'_0_1_10500000.txt')).read_text().splitlines()
     print('sample PASS',n,rare,check,len(dtab),sum(v[0] for v in dtab.values()),smax)
-if __name__=='__main__':caps();sample()
+if __name__=='__main__':
+    if sys.argv[1:]==['common']:kappa();sample(True)
+    else:caps();sample()
