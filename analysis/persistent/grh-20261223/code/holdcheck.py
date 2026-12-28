@@ -88,7 +88,7 @@ def verify_bill(sums,p,h,g,primes,flags):
         if z:
             row=sums[t];row[0]+=1;row[1]+=v>S
             row[2]+=int(max(S,v-1)*A);row[3]+=ceil(v*A)
-def scalar(i,prices=False,extra=None):
+def scalar(i,prices=False,extra=None,cashrow=None):
     # Independent sieve on all consecutive integers. Factor only the surviving M.
     lo=i<<31;size=1<<22;last=lo+size
     ps=fk.primes_upto(isqrt(last))[1:]
@@ -132,6 +132,7 @@ def scalar(i,prices=False,extra=None):
                 steps[u]+=1;break
         else:steps[11]+=1
         c=cell(p,h,g)
+        if cashrow:cashrow(p,h,g)
         if extra and (h*g)**3<m**5:extra(p,h,g)
         if c:
             add(made,*c)

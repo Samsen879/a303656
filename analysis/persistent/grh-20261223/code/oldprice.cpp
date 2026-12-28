@@ -17,6 +17,7 @@ static string wide(B x){
 #include "holdcharge.hpp"
 #ifdef ROW_SPLIT
 #include "splitrows.hpp"
+#include "paircash.hpp"
 #endif
 int main(int argc,char**argv){
     chk(argc==3);
@@ -26,6 +27,7 @@ int main(int argc,char**argv){
     Account b[39]{};
 #ifdef ROW_SPLIT
     SplitRows v[39]{};
+    PairCash cash[39]{};
 #endif
     Word n[39]{};
     int first=39,last=0;
@@ -55,6 +57,7 @@ int main(int argc,char**argv){
                 b[j].pay(D,h,e.q,box,rare,act,ca||high);
 #ifdef ROW_SPLIT
                 if(rare)v[j].pay(e,j);
+                if(ca||high)cash[j].pay(j,M,C,D,P,h,ca,high);
 #endif
             }
         }
@@ -68,6 +71,9 @@ int main(int argc,char**argv){
     ofstream rows(".work/rowsold_"+to_string(lo)+"_"+to_string(hi)+".rows");
     for(int j=first;j<=last;j++)v[j].save(rows,j);
     rows.close();chk(rows.good());
+    ofstream w(".work/rowsold_"+to_string(lo)+"_"+to_string(hi)+".cash");
+    for(int j=first;j<=last;j++)cash[j].save(w,j);
+    w.close();chk(w.good());
 #endif
     rusage ru{};getrusage(RUSAGE_SELF,&ru);
     cerr<<"wall "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()

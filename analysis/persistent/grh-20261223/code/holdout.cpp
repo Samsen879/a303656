@@ -25,6 +25,7 @@ static string wide(B);
 #include "holdcharge.hpp"
 #ifdef ROW_SPLIT
 #include "splitrows.hpp"
+#include "paircash.hpp"
 #endif
 #endif
 struct Batch{
@@ -36,6 +37,7 @@ struct Batch{
     Account acct;
 #ifdef ROW_SPLIT
     SplitRows rows;
+    PairCash cash;
 #endif
 #endif
     explicit Batch(int window):j(window){chk(j>=38&&j<=42);}
@@ -55,6 +57,7 @@ struct Batch{
         acct.pay(D,h,e.q,box,rare,active,hi||high);
 #ifdef ROW_SPLIT
         if(rare)rows.pay(e,j);
+        if(hi||high)cash.pay(j,M,c,D,big,h,hi,high);
 #endif
 #endif
         Sums& t=cells[{d,w}];t.n++;
@@ -275,6 +278,8 @@ int main(int argc,char**argv){
 #ifdef ROW_SPLIT
     ofstream x(string(argv[4])+".rows");
     sum.rows.save(x,sum.j);x.close();chk(x.good());
+    ofstream w(string(argv[4])+".cash");
+    sum.cash.save(w,sum.j);w.close();chk(w.good());
 #endif
 #endif
 }
