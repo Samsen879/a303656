@@ -36,7 +36,7 @@ $$
 $$
 $\delta_q=1/4$ 对 $q\le31$，其余为 $1/2$。$I(r)=\prod_{\ell\mid r,\ \ell\ {\rm prime}}(1-\delta_\ell)^{-1}$，$\kappa_q=1/(4\delta_q(1-\delta_q))$。
 
-1. 对每颗按 [BLEND §1](BLEND.md) 的三组删除规则，允许再选 [KERNELPRICE (463)–(464)](KERNELPRICE.md)、[RATIOPRICE (473)](RATIOPRICE.md)、[ANGLEMEAN (486)–(488)](ANGLEMEAN.md)、[ALIGN (500)](ALIGN.md)、[TOPPOWER (527)–(528)](TOPPOWER.md)、[POWERSTRIP (681)](POWERSTRIP.md)、[RADICAL (690)、(694)](RADICAL.md)、[TWOINDICES (542)](TWOINDICES.md)、[LAYERSHAPE (598)](LAYERSHAPE.md)、[ORDERLOAD (727)](ORDERLOAD.md)、[TOPLINES §§1–7](TOPLINES.md)、[FOURGROUPS §§1–6](FOURGROUPS.md)、[OUTERSHAPE §§1–5](OUTERSHAPE.md)、[ZEROFRONT §§1–5](ZEROFRONT.md)、[ACROSS §§1–4](ACROSS.md) 及本节后文明确列入同一预算的 (960)–(965)、(975)、(984)、(997)–(998)、(1017) 的额外删除，得到尚未付款的零型、非零型标志 $\chi_{0p},\chi_{1p}$。零型还要求 $(3^{c_1}5^{c_2})^D=-1\bmod p$。只需看素数和实际阶。每种类型选一个有理数 $0\le u_{ip}\le\chi_{ip}$。
+1. 对每颗按 [BLEND §1](BLEND.md) 的三组删除规则，允许再选 [KERNELPRICE (463)–(464)](KERNELPRICE.md)、[RATIOPRICE (473)](RATIOPRICE.md)、[ANGLEMEAN (486)–(488)](ANGLEMEAN.md)、[ALIGN (500)](ALIGN.md)、[TOPPOWER (527)–(528)](TOPPOWER.md)、[POWERSTRIP (681)](POWERSTRIP.md)、[RADICAL (690)、(694)](RADICAL.md)、[TWOINDICES (542)](TWOINDICES.md)、[LAYERSHAPE (598)](LAYERSHAPE.md)、[ORDERLOAD (727)](ORDERLOAD.md)、[TOPLINES §§1–7](TOPLINES.md)、[FOURGROUPS §§1–6](FOURGROUPS.md)、[OUTERSHAPE §§1–5](OUTERSHAPE.md)、[ZEROFRONT §§1–5](ZEROFRONT.md)、[ACROSS §§1–4](ACROSS.md) 及本节后文明确列入同一预算的 (960)–(965)、(975)、(984)、(997)–(998)、(1017)、(1048)–(1049)、(1053) 的额外删除，得到尚未付款的零型、非零型标志 $\chi_{0p},\chi_{1p}$。零型还要求 $(3^{c_1}5^{c_2})^D=-1\bmod p$。只需看素数和实际阶。每种类型选一个有理数 $0\le u_{ip}\le\chi_{ip}$。
 2. 按 (334)–(335) 算逐颗投影系数、一次和 $L$ 和每轮共同低位投影平方价 $G_q$。按 [SPREAD (325)](SPREAD.md) 算均值平方价 $M_{0q}$、非零条件方差价格 $B_{0q}$ 和零方向平方价 $Z_q$。方向由每个 $1<e\mid r$ 上 $9^{(D/e)x}=25^{(D/e)y}\bmod p$ 的原始解在同时乘单位下的类给出。将 $Z_q$ 的 $H(e)$ 换成 $j(e)$ 得 $Z'_q$。
 3. **命题**要求对每个 $n,c$ 存在第 1 步的份额，满足
 $$
@@ -100,6 +100,8 @@ $$
 因此 $L\ge338$ 可统一越至 $1/5$。同一起点 $j\ge2^{262}$ 的零型在 $C\le X^{1/4+2^{-200}/(L+1)^2}$ 内，只剩 $C=\ell a$，$\ell>X^{.248947}$ 为素数，$a<X^{.001053},\ P^+(p-1)<X^{.252107}$。两行都只加 (956) 的 GRH 两域，按 $m=[u,v]$ 和 $m=u=v$ 分别使用。余项额度不变。重放用 python3 -I -B -S code/twowindows.py。
 
 [SMALLQUOTIENT (1048)–(1052)](SMALLQUOTIENT.md) 用 $n=(h,g)$ 或 $D$ 作商，在 (1041) 中只筛该商。将上式 320 在 $r=2,1$ 时分别改为 144、132，故 $L\ge262$ 已有 $Y>X^{1/5}$，在 $L=262$ 至少分别高出指数 $579.2/j,179.2/j$。同一零型界中把 $2^{-200}$ 改为 $2^{-94}$。费用依次小于 $2^{-96},2^{-53}$，取代原两笔。只在 (940) 用两域 $(mt,u,v)$，$t$ 为不超过 $e^{H/A_*}$ 的正奇数，$P^+(t)\le e^{H/g_*}$；$(H/\log X,A_*,g_*)$ 依次为 $(.200001,2.01,4),(.300001,3.1,4),(.751,6.25,8)$，$m=[u,v]$，两轴根次定义见该文 §§2、4。重放用 python3 -I -B -S code/smallquotient.py。
+
+**统一的更早起点。** [EARLYFIFTH (1053)–(1065)](EARLYFIFTH.md) 从 $j\ge2^{62}$ 起已付 $Y\le X^{1/5}$ 的全部标签。五颗用 (1057) 的真最大公因数和 19 次约数矩，四组用 (1060) 的较短商；费用 $<2^{-300}+.0000000032$，分别在 FRONT §3.2 末笔和第三笔内。新增 GRH 都是两域，(1055) 的 $(mf,u,v)$，(925) 的 $(qd,q,1),(q[d,\ell],\ell,1)$ 和交换两根，(1059) 的 $(a,u,v)$，(1060) 的 $(mt,u,v)$，精确范围见该文 §§1、3–5。重放用 python3 -I -B -S code/earlyfifth.py。
 
 [PRUNE (973)–(982)](PRUNE.md) 从 $j\ge2^{262}$ 起可以按 (975) 逐颗删除，每次更新同阶重数和同轮价格。所有删除次序得到同一剩余集。新增上界 $2^{-520}$，仅在 (977) 用 POWER §1 中的两族 $([u,v],u,v)$ 及交换两根，$u\mid A,v\mid B$。在 (961) 的单大素因子零型中，未付者必须在同一 $D$、同一模 $d$ 方向上有 $>q^{v_q(D)} X^{-.001049}$ 颗（某个 $d\mid r$，可为 1）。对 (950) 的共同一颗另三颗非零型，任何剩余的 $D$ 上必须有超过 $X^{.09763}$ 颗。这里未排除如此集中的情形。重放用 python3 -I -B -S code/prune.py。
 

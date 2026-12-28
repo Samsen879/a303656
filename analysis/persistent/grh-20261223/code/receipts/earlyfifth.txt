@@ -1,0 +1,10 @@
+A 2.01 E x1e8 up 258148765 xi x1e8 up 40642507 K upper 148 bits 8
+A 3.1 E x1e8 up 394440327 xi x1e8 up 74299715 K upper 3163 bits 12
+A 5.5 E x1e8 up 1064777833 xi x1e8 up 95376048 K upper 108338610 bits 27
+local J 120 PASS
+small H PASS
+local factors 82024 up x2^96 6930736266937322803443964143426 PASS
+R 19 loss up 1e15 9911812175774 price up 1e6 105401484 K 63192
+x1e18 up 3134664525 169772345 112 1408448479949
+exact gcd divisor moments 50000
+grid 400 [('any', 31252), ('five', 3033), ('small', 28219)]
