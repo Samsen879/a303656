@@ -308,3 +308,12 @@ cmp .work/rotmean_2_44.csv code/receipts/rotmean_2_44.csv
 python3 -I -B -S code/gateprice.py mid 16 44 9 50 | cmp - code/receipts/findmid_44_9_50.txt
 python3 -I -B -S code/gateprice.py mid 256 44 9 50 -1 -1 | cmp - code/receipts/midprice_44_9_50.txt
 ~~~
+
+### 5.6 $J=44,u=14,B=50$ 的中间表
+
+先独立完成 §5.4 的第一阶段，程序内 CPU 3424.48 秒，墙钟 7438.070 秒。压缩中间表 176748779 字节，仅存摘要和生成方法。读取前要比较两项及前段输出原文。该项本身无费用结论。
+
+~~~sh
+bash code/halfstage.sh save 44 14 50
+sha256sum -c code/receipts/mid_44_14_50.s1.sha256
+~~~
