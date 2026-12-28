@@ -75,6 +75,12 @@ def solve(B,H1,u,r,H,E,method=costs):
         c=np.maximum(money1,v.max(axis=0)*1e-5)
         fit=linprog(np.ones(len(c)),A_ub=sp.csc_matrix(-(v/c)),b_ub=-np.ones(len(active)),
                     method='highs-ds',options={'time_limit':30.0})
+        if not fit.success:
+            # Fall back when the simplex solver returns Unknown. Exact test
+            # and the independent integer auditor still check every weight.
+            print('retry IPM',B,H1,u,fit.message,file=sys.stderr,flush=True)
+            fit=linprog(np.ones(len(c)),A_ub=sp.csc_matrix(-(v/c)),b_ub=-np.ones(len(active)),
+                        method='highs-ipm',options={'time_limit':30.0,'presolve':False})
         assert fit.success,fit.message
         w=np.maximum(fit.x,0)/c
         d={k:ceil(Z*x) for k,x in zip(keys,w) if x>0}
