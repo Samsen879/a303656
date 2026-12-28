@@ -387,6 +387,41 @@ cmp .work/pi43.csv code/receipts/pi43.csv
 
 两种筛及两种取阶算法在七个宽 $2^{24}$ 的区间内逐一相符，合计 1992910 颗。另取起始块 2047、2559、3071、3583、4094，每组相邻两块的头尾各 8192 个整数，与 fibrekit 比较全部 2776 颗的素性、阶、top 及 35 片的聚合表，均通过；短区间样本恰无异颗同轮。由原 PI4 的整数递推另算端点，$10^7<p\le2^{43}$ 的目标人数为 152880549692。此数不代表已生成相应数量的完整标签。
 
+### 至 $5\cdot2^{40}$ 的完整核对
+
+§4.1 的前 16 批即 $2048\le i<2560$ 新增 18809358922 颗，其中前八片写入 53471563 颗、136277593 字节。加上旧端共 97139598054 颗，与 PI4 单独计数一致。头两片用全部 2560 块合计 80284 颗、13389061 次访问、1707864270 个求和项，峰值 511820 KiB。第 2 到第 7 片用新增 512 块，各片墙钟 43.2034、545.788、599.126、816.987、757.209、988.581 秒，峰值至多 1607808 KiB。
+
+两个 selector 读入的标签逐字节相同，全部 80284 颗通过 fibrekit，含 $2^{39}$ 以后 34254 颗。抽 108 行独立复算 726 个整数表和 30402 种赋值，591 次严格改进，26 次嵌套。再核 15 行、23 表和 59 种赋值，分别 8、1 次。两段 selplus 墙钟 12.280、680.623 秒，topsel 墙钟 2.392、841.179 秒。重放先用 §4.1 对应各行，再按下列命令。每个 bash 调用是单独的计算。
+
+~~~sh
+n=2560
+a=$((n-512))
+python3 -I -B -S code/front.py count "$n" | cmp - "code/receipts/count_${n}.txt"
+bash code/fused.sh "$n" 0 2
+cmp ".work/fused0_${n}_0_2.csv" "code/receipts/tiny0_${n}_0_2.csv"
+python3 -I -B -S code/front.py fused ".work/fused0_${n}_0_2.csv"
+for i in 2 3 4 5 6 7; do
+    bash code/low.sh "$a" "$n" "$i" "$((i+1))"
+    f="low${a}_${n}_${i}_$((i+1)).csv"
+    python3 -I -B -S code/fold.py check ".work/$f"
+    cmp ".work/$f" "code/receipts/$f"
+done
+for r in '3 13' '17 31'; do
+    bash code/selplus.sh "$n" $r
+    bash code/topsel.sh "$n" $r
+done
+cmp ".work/selplus_${n}_3_13.rows.csv" ".work/selplus_${n}_17_31.rows.csv"
+for k in selplus topsel; do
+    for s in 3_13 17_31; do
+        cmp ".work/${k}_${n}_${s}.csv" "code/receipts/${k}_${n}_${s}.csv"
+    done
+done
+python3 -I -B -S code/front.py direct "$n" | cmp - "code/receipts/selplus_${n}.txt"
+for mode in check price bands; do
+    python3 -I -B -S code/topsel.py "$n" "$mode" | cmp - "code/receipts/topsel_${n}_${mode}.txt"
+done
+~~~
+
 ### 4.1 第 2048 块以后的批次
 
 从这里起每批 32 块，仍逐批核对每片人数及 SHA-256。写入压缩流的只有前 8 片；其余在本批内计全价。用下列命令对每行的起点、终点分别替换 i、j。
@@ -425,3 +460,5 @@ sha256sum -c "code/receipts/fold$i""_$j.sha256"
 |2560|2592|1171024317|3191732|8165639|3154.29|2172.09|3064752|
 |2592|2624|1170536291|3179045|8136040|2936.39|2164.61|3063904|
 |2624|2656|1170038936|3162980|8097301|3335.00|2201.22|3063200|
+|2656|2688|1169561663|3146177|8057332|3577.31|2240.81|3062264|
+|2688|2720|1169087733|3132886|8026965|3099.23|2171.41|3061976|
