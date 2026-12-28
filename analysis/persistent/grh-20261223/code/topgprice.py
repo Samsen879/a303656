@@ -27,14 +27,20 @@ def basis(B,H=38):
 def special(mod,H=38):
     suffix='_52' if H==52 else ''
     lines=list(rows(root/f'topgrid_crt_{mod}{suffix}.csv'))
-    assert lines[0]==['loss',mod,251,16,S,*radii] and len(lines)==1+310*2
-    ref=list(rows(root/f'topcrt_{mod}.csv'))
+    count=171 if mod==15015 else 310
+    assert lines[0]==['loss',mod,251,16,S,*radii] and len(lines)==1+count*2
+    other='_16' if mod==15015 else ''
+    ref=list(rows(root/f'topcrt_{mod}{other}.csv'))
     assert lines[:1]+lines[1::2]==ref
     values=[]
-    for t,v,(key,_,_) in zip(lines[1::2],lines[2::2],basis(0,H)[:310],strict=True):
+    for t,v,(key,_,_) in zip(lines[1::2],lines[2::2],basis(0,H)[:count],strict=True):
         assert v[0]=='hist' and t[:len(key)]==key
         assert len(v)==2*H+3 and min(v[1:])>=0 and 0<=sum(v[1:])-t[len(key)]<=68*16+1
         values.append([F(z,S) for z in v[1:]])
+    if mod==15015:
+        assert H==52 and ref[-1][2]==256 and basis(0,H)[count][0][2]>256
+        v=special(1155,H)
+        return [list(map(min,x,y)) for x,y in zip(values,v)]+v[count:]
     return values
 def estimate(B,q,a,d):
     h=bound(tau,F(B,q))
@@ -42,7 +48,7 @@ def estimate(B,q,a,d):
     s=min(z,(z-sq(bound(tau,F(1,q))))/(1-sqdown(F(1,B))))
     return min(h*a,((z-s)*sq(a)+s*sq(d))**2)
 def total(B,mod,report=True,alternatives=None,extras=None):
-    H=52 if mod==1155 or extras is not None else 38
+    H=52 if mod in (1155,15015) or extras is not None else 38
     W=combined(B,tau,False)
     check=[F(0)]*31
     pay=[F(0)]*31
