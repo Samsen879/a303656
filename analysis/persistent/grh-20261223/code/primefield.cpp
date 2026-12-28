@@ -60,6 +60,7 @@ struct Factors{
         }
     }
 };
+#ifndef AXISCREDIT_USE_FACTORS
 inline Word fourth(Word b){return 400*b*b*b*b;}
 inline Word sixth(Word b){return b*b*b*b*b*b;}
 Word single[40],joint[40];
@@ -136,3 +137,4 @@ int main(int argc,char**argv){
     cerr<<"wall "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()
         <<" cpu "<<double(clock())/CLOCKS_PER_SEC<<" KiB "<<z.ru_maxrss<<endl;
 }
+#endif
