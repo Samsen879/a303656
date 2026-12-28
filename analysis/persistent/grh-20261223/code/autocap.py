@@ -43,10 +43,10 @@ def source(j,end):
     Y,R=Y[k:],R[k:]
     lo,_=outer(j,Y,m)
     return Y,B,R,late,lo
-def go(end,s,js,dim=((256,10),(512,4),(1024,9),(1536,9),(2048,9),(2560,9))):
+def go(end,s,js,dim=((256,10),(512,4),(1024,9),(1536,9),(2048,9),(2560,9)),fetch=source):
     vals,unbounded=load(root/'flatbands.txt')
     for j in js:
-        Y,B,R,late,lo=source(j,end)
+        Y,B,R,late,lo=fetch(j,end)
         for b in cuts:
             q,_=pick(vals[b],unbounded)
             print('b',b,'through',end,'s',s,'norm x1e12',ceil(q*10**12))

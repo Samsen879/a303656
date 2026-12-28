@@ -32,7 +32,7 @@ def independent(j,b,B,plan,s):
         q=min(cells(j,y)[k][t-4*y] for y in range(5,min(u,s)+1))
         r+=p;a+=min(p,q)
     return F(a,Z),F(r,Z)
-def verify(name,jset):
+def verify(name,jset,source=inputs):
     data=(root/f'{name}.txt').read_text().splitlines()
     rows=[j for j,x in enumerate(data) if x.startswith('b ')]+[len(data)]
     checked=set()
@@ -46,7 +46,7 @@ def verify(name,jset):
         j=int(p[1].split()[1]);assert (j,b) not in checked
         checked.add((j,b))
         B=list(map(int,p[2].split()[1:]));plan=list(map(int,p[3].split()[1:]))
-        Y,edges,R,m,late=inputs(j,end)
+        Y,edges,R,m,late=source(j,end)
         assert edges==B and b in B[:-1] and len(B)==len(plan)
         assert m==40 and Y[-1]==56-(256-j)//10
         assert sorted(plan)==plan and all(20<=t<=Y[-1] for t in plan)
