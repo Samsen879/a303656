@@ -47,9 +47,14 @@ def one(self,H0,H1,u,B,K):
         y=min(y,r+top((u+20)*r*G+d,den))
     x,y=note(self,x,y,p,r,H0,H1,u,B,K)
     v,a=short(B,H,E,u0,t)
-    x=2*min(x,p+v)+2*p
-    y=2*min(y,r+a)+2*r
     delta=top(8*(H1-2*u*G),G);i=2
+    change=getattr(self,'change',None)
+    if change:
+        self.B=B
+        v1,a1=change(1,h,delta,u,K,p,r)
+    else:v1,a1=p,r
+    x=2*min(x,p+v)+2*v1
+    y=2*min(y,r+a)+2*a1
     while True:
         b=top(delta,i-1)
         if b<=46:break
@@ -58,6 +63,7 @@ def one(self,H0,H1,u,B,K):
         if top(b,8)+u0-u>=B-6:
             w,z=terminal(B,H,E,u0,u,b)
             v=min(v,w);a=min(a,z)
+        if change:v,a=change(i,b,delta,u,K,v,a)
         x+=v<<i
         y+=a<<i
         i+=1
