@@ -109,7 +109,8 @@ struct Win {
             int z=63-__builtin_clzll(i);
             chk(z>=1&&z<32&&v.J>0);
 #ifdef GROUP_BY_EARLY
-            chk(v.ell<65536&&v.ell>1&&i%v.ell==0);
+            // ell*q divides M, q>ell. The last prime need not divide N.
+            chk(v.ell<(U(1)<<19)&&v.ell>1&&i%v.ell==0);
             z=int(v.ell);
 #endif
             for(int k=0;k<2;k++)H[k][z].add(v.s[k],v.J);
