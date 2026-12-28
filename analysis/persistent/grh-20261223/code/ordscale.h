@@ -21,10 +21,15 @@ struct PriceScale{
     void setup(int m,int n,const vector<int>& j){
         u=m;N=n;js=j;
         for(auto v:{&g,&delta,&off,&tail})v->resize(N+1);
-        g[0]=S;Z q=radical(64*u,1);
+#if defined(ORDANGLE) || defined(ORDSMALL)
+        constexpr int denom=32;
+#else
+        constexpr int denom=64;
+#endif
+        g[0]=S;Z q=radical(denom*u,1);
         for(int i=1;i<=N;i++)g[i]=hi(g[i-1]*q);
-        for(int k:js)coeff.push_back(radical(32,-k));
-        check(g.back()<=S*(Z(1)<<33)&&is_sorted(g.begin(),g.end()));
+        for(int k:js)coeff.push_back(radical(denom/2,-k));
+        check(g.back()<=S*(Z(1)<<(2048/denom+1))&&is_sorted(g.begin(),g.end()));
     }
     void update(int b,const V& x,const Z& w,const V& W,V& result){
         // Hold the common prefix sums exactly, then subtract two identical prefixes.

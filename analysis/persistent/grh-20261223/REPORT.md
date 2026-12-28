@@ -57,6 +57,8 @@ $$
 
 [TWIN (343)](TWIN.md) 还给出只用第一族奇模数 $(M,u,u),\ u\mid M$ 的另一充分条件。对每个 $N=2M+1$ 用次数 $M\varphi(M)$ 的单混合根域的零点，把准确阶和方向指示写成两个方向差的乘积，完整投影范数误差 $<2^{-172}$。只需 (341) 的范数 $\le .1627$。这是绕开解析预删的备选输入，并不要求同时证明两条。
 
+[DIRECTIONCOUNT (1104)–(1115)](DIRECTIONCOUNT.md) 仅对同一个 $D$ 的异素数对核低位方向重合。$p,t$ 重合模 $d\mid r$ 等价于 $d\mid D^2/|\langle9,25\rangle\bmod pt|$。取 $b_D=\mathbf1_{D\ge2^{100}}2^{(\min(\lg D,2048)-100)/64}$。用 (1114) 同时分配通常份额和额外零型后，只逐个检验 $\ell\mid r,\ell>251$ 的 (1109)，从 $2^{39}$ 起剩余部分的 (336) 可取 $(.04173511,.03870357,.03631288,.03750072)$。若在全部 $d\mid r$ 检验 (1108) 的中心化条件，可改取 $(.04211519,.03907785,.03668234,.03787252)$。两条均未假定不同 $D$ 之间互相独立，所需同阶人数和重合数的无穷上界尚未取得。
+
 [ORDCAP §§1–7](ORDCAP.md) 给出另一项可以单独检验的条件。仍从 $2^{39}$ 起，令 $m$ 是 (854) 的 $J=100$ 版，$R_D=(\sum_{p:D_p=D}D/H_p-m(D))_+$。若对每个有限截断 $\sqrt{\mathcal E(R)}\le.01278328$，则 T 成立。这里 $\mathcal E$ 取 P33 (G2)，不删任何标签。在 (12) 上用同一 $m$，可按 (846) 先支付份额，余下的 (336) 对四类各自只需达到 $.04186842,.03871323,.03619831,.03742171$。这两条结论取其一即可，各自仍缺真实重数的估计。原 (176) 的范数预算 .033631 也可覆盖 (854) 的 $J=150$ 版。
 
 [ROWENERGY §§1–2](ROWENERGY.md) 的 (865) 可直接上界这里的 $\mathcal E(R)$。按共同阶各低位素数的准确指数，将行和作概率归一化。相邻行的上尾同时不减且均值差至多 $1/2$，给出每个坐标在均值零空间上的 $L^2$ 收缩因子 $1/2$。只给出至多 $d$ 个坐标的联合边际时，未算的正交部分可以乘 $2^{-d-1}$。对 (12) 的并集另有 (861) 的逐阶截顶，不能把这项折扣转入 T。
@@ -388,6 +390,8 @@ bash code/fullprojection.sh
 cmp .work/fullprojection.csv code/receipts/fullprojection.csv
 python3 -I -B -S code/fullprojection.py | cmp - code/receipts/fullprojection.txt
 ~~~
+
+[DIRECTIONCOUNT §§4–5](DIRECTIONCOUNT.md) 的两个核付款见 ordangle、ordsmall、angleprice。$10^7<p\le2^{42},251\le q<3001$ 的 1282275233 颗中，同阶异对逐个 $\ell>251$ 作 9194543 次比较，重合 17406 次，17399 个 $D$ 有重合。均匀模型的期望约 17317.54，只作比较。汇总、详细样本及代数检验见 anglepairs、angleverify、anglealgebra。
 
 共同阶增长表的重放依次见 [ORDCAP §§5.1、6、7.4](ORDCAP.md)，其中 ordcap、ordcouple、ordweighted 重算原始整数，ordpay 和 ordweightprice 重算两种接口的余量。
 

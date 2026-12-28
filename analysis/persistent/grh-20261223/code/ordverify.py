@@ -44,9 +44,10 @@ def run(mode=0,special=None,weighted=False):
         assert u==4
         powers=[]
         for i in range(n+1):
-            z=L**256<<i
-            for _ in range(8):z=isqrt(z)
-            assert z**256<=L**256<<i<(z+1)**256
+            v=128 if mode in (4,5) else 256
+            z=L**v<<i
+            for _ in range(v.bit_length()-1):z=isqrt(z)
+            assert z**v<=L**v<<i<(z+1)**v
             powers.append(z)
     W=[L]+[0]*n
     T=W.copy()
@@ -72,7 +73,7 @@ def run(mode=0,special=None,weighted=False):
                         h=sum(mass[k]*powers[min(n,i+b+k)-j*u] for k in range(max(0,j*u-i-b),n+1))
                         t+=a*(h//L)**2
                 pay[g][ix]+=t*(4 if p<=31 else 3)//(3*p*p)
-            prev=W.copy();args=special(mode,p) if mode and p<=251 else None
+            prev=W.copy();args=special(mode,p) if mode and mode!=4 and p<=251 else None
             if args:W=[int(x*args[1]) for x in W]
             for i in range(n+1):T[i]+=int((H[i]-T[i])*(args[0] if args else I))
             c=F(1)
@@ -80,6 +81,10 @@ def run(mode=0,special=None,weighted=False):
                 c=(I-I**2/p if v==1 else I*F(p-1,p)-(I**2-1)*c/p)
                 val=(args[2] if v==1 else args[3]) if args else c
                 val=val/p**v;k=b*v
+                if mode==4:
+                    J=F(p,I)-1 if v==1 else F((p-1)*p**(v-1),I)
+                    val=I*I*J/((p+1)*p**(v-1)*p**(2*v))
+                if mode==5 and p>251:val=F(0)
                 for i,a in enumerate(prev):
                     W[min(n,k+i)]+=a*val.numerator//val.denominator
         for i in range(n+1):

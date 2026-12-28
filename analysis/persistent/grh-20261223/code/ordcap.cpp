@@ -71,10 +71,15 @@ struct Table{
         H[0]=up(p*T[0],p-1);
         for(int i=1;i<=N;i++)H[i]=T[i]+up(H[max(0,i-b)],p);
         charge(b,H,unit(k*r*r),ans);
-#if defined(ORDCOUPLE)
+#if defined(ORDANGLE)
+        // Average over the independent primitive directions.  W has step p^-2.
+        Z coef=unit(I*r);
+        for(int i=0;i<=N;i++)T[i]+=hi(coef*H[max(0,i-b)]);
+        mass(b,unit(I*(p-I)*r*r/(p+1)),unit(I*r*r*r*r*(p-1)/(p+1)),unit(r*r));
+#elif defined(ORDCOUPLE)
         // 1 = marginal-preserving product, 2 = condition on the minimum.
         R f,zero,first,second;
-        if(ORDCOUPLE==1||(ORDCOUPLE==3&&p<7)){
+        if(ORDCOUPLE==1||((ORDCOUPLE==3||ORDCOUPLE==5)&&p<7)){
             f=1;
             zero=1+(I-1)*r;
             first=(1-r)*(2*I-1)*r;
@@ -103,7 +108,14 @@ struct Table{
     void group(int b,const Z& s,const Z& rho,const Z& w,V& ans){
         check(rho>0&&s>=rho&&s+rho<S&&w>0);
         Z y=(s+rho+1)/2;
+#if defined(ORDSMALL)
+        // No common factor above 251.  Keep W unchanged, but include F on both arms.
+#elif defined(ORDANGLE)
+        Z x=2*w,c=(x+hi(rho*rho)+1)/2;
+        mass(b,x,hi(x*c),c);
+#else
         mass(b,s,hi(s*y),y);
+#endif
         H[0]=up(s*T[0],S-y);
         for(int i=1;i<=N;i++){
             int k=max(i-b,0);
