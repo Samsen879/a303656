@@ -244,6 +244,14 @@ do
 done
 ~~~
 
+第 7 片新段 24012397 颗，CPU 871.778 秒，墙钟 2388.84 秒，峰值 1722112 KiB。
+
+~~~sh
+bash code/low.sh 1024 1536 7 8
+cmp .work/low1024_1536_7_8.csv code/receipts/low1024_1536_7_8.csv
+python3 -I -B -S code/fold.py check .work/low1024_1536_7_8.csv
+~~~
+
 ### 3.4 在 1536 后的分批
 
 仍用 §3 同一命令和 11 片压缩。
