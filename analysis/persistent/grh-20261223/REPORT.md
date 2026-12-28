@@ -85,6 +85,8 @@ $$
 $$
 在 $L\ge67108945$ 这已含临界点 $1/5$。不影响此前额度。重放用 python3 -I -B -S code/spent.py 和 python3 -I -B -S code/across.py。
 
+[SMALLK (956)](SMALLK.md) 使用 $A_*=8.01$ 和 $m_0$ 的截点 $(X/m)^{1/10}$，在 $j\ge2^{128},\ muv(X/m)^{1/8.01}\le\sqrt X/(60\log X)$ 下把上述常数改为 $2^{128}$。GRH 仅用于 (940) 的两族 $(ma,u,v)$，$a\le (X/m)^{1/8.01}$。重放用 python3 -I -B -S code/smallk.py。
+
 从 $j\ge2^{262}$ 起，[OUTERSHAPE (950)–(955)](OUTERSHAPE.md) 把 $\log_XY_p\le.201$ 的未付者限为两型，且 $q\Vert D$。除小于 $X^{.00084}$ 的因子外，$AB$ 须为八颗不同的 $X^{.097}$ 至 $X^{.1011}$ 间素数的乘积，或两轴共有一颗约 $X^{.1}$ 的素数、另有三颗约 $X^{.2}$ 的素数。该文 §3 只用 (3) 的两族 $(Qd,q,1),(Q[d,\ell],\ell,1)$ 及交换两根和 $(Q[d,\ell_0],\ell_0,\ell_0)$，$Q$ 为完整 top 幂。重放用 python3 -I -B -S code/outershape.py。两种形状还没有全部付清。
 
 [ZEROFRONT (908)–(918)](ZEROFRONT.md) 在 (336) 中还可执行两项零型删除，合计不超过 (486)–(488) 原有的 .00000141 额度。置 $L=\lfloor\log_2 j\rfloor$。当 $j\ge2^{28}$，$C\le X^{1/4-2^{16}(L+1)/j}$ 且有 $u\mid C,\ \sqrt C\le u\le X^{.135}$ 时可删除。当 $j\ge2^{1000000}$，在 $C\le X^{1/4+2^{-983700}/(L+1)^2}$ 内，未付者只能为 $C=\ell a$，$\ell$ 为素数，$a<X^{.000001}$，$P^+(p-1)<X^{.250001}$。这两项只针对零型。
