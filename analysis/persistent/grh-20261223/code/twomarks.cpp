@@ -83,6 +83,12 @@ U narrow(const Z& x){check(mpz_fits_ulong_p(x.get_mpz_t()));return x.get_ui();}
 U upper(const F& x,U scale){return narrow(ceilz(x.get_num()*scale,x.get_den()));}
 U lower(const F& x,U scale){check(x>=0);return narrow(x.get_num()*scale/x.get_den());}
 F frac(U x,U y){check(y>0);F r(x,y);r.canonicalize();return r;}
+#ifdef HALFGRID
+bool half_phase=false;
+F scaled_mass(int m){return half_phase?frac(U(3)<<m,2):F(U(1)<<m);}
+#else
+U scaled_mass(int m){return U(1)<<m;}
+#endif
 U floorlog(U x){check(x>0);return 63-__builtin_clzll(x);}
 int length(U d){
     auto it=lower_bound(thresh.begin(),thresh.end(),d);
@@ -344,7 +350,7 @@ struct Charges{
         }
 #endif
         for(int m=0;m<=M;m++){
-            U tau=U(1)<<m;
+            auto tau=scaled_mass(m);
             cost[m]=m==M?0:lower(p*lam/tau,S/(one*one));
             check(cost[m]<=S);
             auto F0=[&](F t)->F{
@@ -444,6 +450,9 @@ void run(const vector<Group>& groups,int hue){
     for(int m=0;m<=M;m++){
         U y=S>>(35+2);
         y*=m==M?(U(8)*Q):min(U(5)<<m,U(8)*Q);
+#ifdef HALFGRID
+        if(half_phase&&m!=M)y=(S>>38)*min(U(15)<<m,U(16)*Q);
+#endif
         fill(W.begin()+m*A,W.begin()+(m+1)*A,y);
     }
     int cnt=0;
@@ -570,7 +579,11 @@ void run(const vector<Group>& groups,int hue){
             const int tag=hue;
 #endif
             for(int m:{0,3,8,16,21,23})for(auto [i,j]:{pair{0,N},pair{0,0},pair{N/2,N/4},pair{N,N}})
+#ifdef HALFGRID
+              cout<<(half_phase?"half step ":"step ")<<tag<<" "<<g.lo<<" "<<g.hi<<" "<<m<<" "<<i<<" "<<j<<" "<<W[m*A+i*L+j]<<"\n";
+#else
               cout<<"step "<<tag<<" "<<g.lo<<" "<<g.hi<<" "<<m<<" "<<i<<" "<<j<<" "<<W[m*A+i*L+j]<<"\n";
+#endif
         }
 #ifdef PAIRWEIGHT
         W.swap(answer[hue]);

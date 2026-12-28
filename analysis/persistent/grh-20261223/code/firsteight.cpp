@@ -8,6 +8,9 @@
 #define BETAMAX 550
 #endif
 #include "twomarks.cpp"
+#ifdef HALFGRID
+#include "halfgrid.hpp"
+#endif
 
 namespace eight{
 constexpr int base[]={3,5,7,11,13,17,19,23};
@@ -119,6 +122,9 @@ void initial_sum(int j,U x,U factor){
     pairinit(rec,2,m,(2<<m)-n,2*(n-(1<<m)),den,factor);
 #ifdef FIVEGATE
     gatepaid[g3][g5][g7]+=paid[2]-subtotal;
+#ifdef HALFGRID
+    halfgrid::paidmix[g3][g5][g7]+=halfgrid::improved_cost(rec,m,den,factor,paid[2]-subtotal);
+#endif
 #endif
 #endif
 }
@@ -205,6 +211,9 @@ int main(int argc,char**argv){
     testgain();
     W.resize(A*(M+1));H1=G=W;
     for(auto&g:ps)cout<<"group "<<g.lo<<" "<<g.hi<<" "<<g.b<<" "<<g.count<<" "<<g.sum<<"\n";
+#ifdef HALFGRID
+    halfgrid::preliminary(ps);
+#endif
     run(ps,0);
 #ifdef CLONEGAP
     cerr<<"selected "<<selected<<endl;
@@ -246,6 +255,9 @@ int main(int argc,char**argv){
             <<" "<<eight::gatepaid[t][v][w]<<"\n";
     }
 #endif
+#endif
+#ifdef HALFGRID
+    halfgrid::results();
 #endif
     cerr<<"cpu "<<double(clock())/CLOCKS_PER_SEC<<endl;
 }

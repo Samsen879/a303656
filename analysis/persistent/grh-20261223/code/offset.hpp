@@ -25,7 +25,7 @@ F sq_f(const F& v){return v*v;}
 U allowance(const Group& g,int label,int m,int i,int j,const F& y,
             const F& w,const F& half,const F& inter){
     if(g.count<2||m==M||g.lo<101)return 0;
-    U tau=U(1)<<m;
+    auto tau=scaled_mass(m);
     F lo=w*tau/g.lo,hi=w*tau/g.hi;
     // c1,c2,c3 are signed coefficients of the two single records and the union.
     F base=frac(bonus(g.lo),1000)*F((label<vertices?5:-11),5)+F(intercept(g.lo))/1000000;

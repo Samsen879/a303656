@@ -1,4 +1,5 @@
 """Here: python3 -I -B -S code/gateprice.py 16 45 3 38 -1 -1
+Here: python3 -I -B -S code/gateprice.py mid 16 45 3 38
 Here: python3 -I -B -S code/gateprice.py 256 45 14 50 27 27
 """
 from pathlib import Path
@@ -66,14 +67,16 @@ def charge(fr,ctx):
         # Both estimates are upper bounds for exactly the same actual W.
         return min(h*W,z)
     return gate
-def run(m,j,u,b,*trial):
+def run(m,j,u,b,*trial,kind='gate'):
     assert len(trial) in (0,2)
     tag=f'combined_old_{j}_{u}_{b}'
     ctx=local()
-    x=charge(root/f'gatecheck_{j}_{u}_{b}.txt',ctx)
+    x=charge(root/f'{kind}check_{j}_{u}_{b}.txt',ctx)
     I=setup(10,1000000)
     z=norm(15015,128)
     _,_,cases=tables(2)
     print('tag',tag,'split',m,'directional',len(cases),flush=True)
     scheme(I,2,j,tag,m,cases,dict(zip((0,6),trial)) if trial else None,native_cap=z,gate=x)
-if __name__=='__main__':run(*map(int,sys.argv[1:]))
+if __name__=='__main__':
+    mid=sys.argv[1]=='mid'
+    run(*map(int,sys.argv[1+mid:]),kind='mid' if mid else 'gate')

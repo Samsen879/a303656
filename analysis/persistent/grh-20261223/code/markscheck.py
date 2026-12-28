@@ -127,7 +127,7 @@ def tangent_slope(v,p):
         w=wt(p)
         return F(next(k for k in range(1001,2001) if 1000*w*(2000-k)**2<=145*k*k),1000)
     return F(2) if p<=97 else F(v if v else 1600 if p<401 else 1550 if p<1001 else 1500 if p<3001 else 1480 if p<9974 else 1460,1000)
-def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangent=None,couple=False,cloned=0,selected=0,rect=False,shift=False,old=False):
+def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangent=None,couple=False,cloned=0,selected=0,rect=False,shift=False,old=False,scale_mass=F(1)):
     (j,u,start,tiny),groups,steps,meta,yref=parse(path) if expanded is None else expanded
     assert (j,u,tiny)==(24,1,1) and start in (101,401)
     tags=dict(x.split() for x in Path(path).read_text().splitlines()[1:5] if x.startswith(('pair ','priority ','cap ','extra ')))
@@ -202,7 +202,8 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
                         w[z+t]-=(-l*values[i+x]-h*values[o+x])//T
         ctr['op']+=1
         return w
-    source=[(S>>37)*(8*Q if m==M else min(5<<m,8*Q)) for m in range(M+1) for _ in range(A)]
+    assert scale_mass in (1,F(3,2))
+    source=[int((S>>37)*(8*Q if m==M else min((5<<m)*scale_mass,8*Q))) for m in range(M+1) for _ in range(A)]
     vertices=4 if couple else 3
     tables=[source]*(vertices*(2 if bonus else 1))
     gap=u*cloned;left_table=tables.copy();ncols=len(tables)
@@ -248,7 +249,7 @@ def test(path,expanded=None,rates=None,ratios=None,bonus=False,newcap=550,tangen
             G=[]
             @lru_cache(maxsize=None)
             def get(m,a,d):
-                tau=2**m
+                tau=scale_mass*2**m
                 c=0 if m==M else int(S*p*lam/(tau*4096**2))
                 if twin:(a,l),(d,r)=a,d
                 x=(a+d)/2
