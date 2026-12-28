@@ -39,7 +39,9 @@ def schur(b):
         k+=sqrtup(F(x*y*(t+min(v[a] for v in rows)),U**3))
     return k
 def verify(name):
-    if name=='intervalcap':from fullinterval import inputs
+    if name in ('intervalcap','walkcap'):
+        from fullinterval import inputs as get
+        def inputs(k):return get(k,name[:-3])
     else:
         assert name=='flatcap'
         inputs=original

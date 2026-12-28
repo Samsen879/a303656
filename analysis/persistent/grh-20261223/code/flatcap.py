@@ -36,7 +36,9 @@ def moment(j,b,Y,end):
     return u+[[10**6*Z]*(len(Y)-1)+[0] for _ in range(80-b)]
 @cache
 def info(j,mode):
-    if mode=='interval':from fullinterval import inputs
+    if mode in ('interval','walk'):
+        from fullinterval import inputs as get
+        def inputs(k):return get(k,mode)
     else:
         assert mode=='flat'
         inputs=original
@@ -63,7 +65,7 @@ def table(j,b,z,end=9,mode='flat',dim=((256,10),(512,4),(1024,9),(2048,9),(2560,
 if __name__=='__main__':
     prices,unbounded=load(root/'flatbands.txt')
     args=sys.argv[1:]
-    mode=args.pop(0) if args[0]=='interval' else 'flat'
+    mode=args.pop(0) if args[0] in ('interval','walk') else 'flat'
     for j in map(int,args):
         for b in cuts:
             z,groups=pick(prices[b],unbounded)
