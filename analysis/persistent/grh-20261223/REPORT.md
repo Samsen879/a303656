@@ -89,6 +89,8 @@ $$
 
 [SMALLK (956)](SMALLK.md) 使用 $A_*=8.01$ 和 $m_0$ 的截点 $(X/m)^{1/10}$，在 $j\ge2^{128},\ muv(X/m)^{1/8.01}\le\sqrt X/(60\log X)$ 下把上述常数改为 $2^{128}$。GRH 仅用于 (940) 的两族 $(ma,u,v)$，$a\le (X/m)^{1/8.01}$。重放用 python3 -I -B -S code/smallk.py。
 
+[MARGINAL (1038)–(1047)](MARGINAL.md) 把同一历史的实际费用控制在一列除数和的 3 倍内，平方和常数 $<.994$。只控制短约数时有五个显式常数。原 (956) 的同一条件和同一两族 $(ma,u,v)$ 下，总因子可改为 $2^{72}I(m_0)^{3/2}\sqrt{m_0}I(m/m_0)$。重放用 python3 -I -B -S code/marginal.py。
+
 从 $j\ge2^{262}$ 起，[OUTERSHAPE (950)–(955)](OUTERSHAPE.md) 把 $\log_XY_p\le.201$ 的未付者限为两型，且 $q\Vert D$。除小于 $X^{.00084}$ 的因子外，$AB$ 须为八颗不同的 $X^{.097}$ 至 $X^{.1011}$ 间素数的乘积，或两轴共有一颗约 $X^{.1}$ 的素数、另有三颗约 $X^{.2}$ 的素数。该文 §3 只用 (3) 的两族 $(Qd,q,1),(Q[d,\ell],\ell,1)$ 及交换两根和 $(Q[d,\ell_0],\ell_0,\ell_0)$，$Q$ 为完整 top 幂。重放用 python3 -I -B -S code/outershape.py。两种形状还没有全部付清。
 
 [TWOWINDOWS (960)–(965)](TWOWINDOWS.md) 进一步给出 $j\ge2^{262}$ 的界。令 $k_L=\lceil\log_2(L+1)\rceil$，八颗取 $r=2$，共同一颗另三颗取 $r=1$。未付非零型在上述两行还须满足
