@@ -106,8 +106,8 @@ def branch():
             assert total>=sum(d[1] for d in A)
             n+=1
     print('first branch tests, depth',n,de)
-def divisors():
-    U=Edge()
+def divisors(both=False):
+    U=Edge(both)
     mult=3**10
     a=[(1,F(mult))]
     tests=0
@@ -124,7 +124,7 @@ def divisors():
                     d1+=f*x
                 for K in (1,8,60,75):
                     v,w=U.coef(h,t,u,K)
-                    price=F('3.11')*d1/(K*2**u)
+                    price=F('3.15' if both else '3.11')*d1/(K*2**u)
                     m=F('.95')*d0+price
                     if K>=60:m=min(m,d0)
                     g=min(m,F('.475')*(d0+d3)+price)

@@ -21,8 +21,9 @@ def constants():
     assert 36*V0>=4
     print('charged constants PASS')
 class Edge:
-    def __init__(self):
+    def __init__(self,both=False):
         self.T=tables()
+        self.both=both
     @lru_cache(180000)
     def coef(self,h,t,u,K):
         # Paired results when 3|C and 3 does not divide C. Both scaled by S.
@@ -34,13 +35,13 @@ class Edge:
             T=self.T[h][0]
             x=min(x,T[min(t,last)])
             w=min(w,top(T[min(max(0,t-2),last)],6))
-        e=top(837*S,1000*K)
+        e=top((848 if self.both else 837)*S,1000*K)
         # For narrow smooth tails the positive weighted sum of the suffix is cheaper.
         if h<=512 and e>3*x//K:
             v=x
             for d in range(t,u):
                 v=top(v+T[min(d,last)],2)
-            e=min(e,top(311*v,100*K))
+            e=min(e,top((315 if self.both else 311)*v,100*K))
         p=top(19*x,20)+e
         if K>=60:p=min(p,x)
         r=min(p,top(19*(x+w),40)+e)
@@ -152,10 +153,14 @@ def cell(T,j,l,h,B):
     a,b=mass(l,h)
     if not a:return 0
     p,r=T.bounds(j,l,h,B)
-    return top((a*r+b*(p-r))*1845500*out,j*693147*S*S)
-def run(J,m,y):
-    assert J>=288 and J<=352 and G%m==0
-    T=Edge()
+    v=top((a*r+b*(p-r))*1845500*out,j*693147*S*S)
+    if T.both and j<288:
+        assert 2*r>=p
+        return v+top(v*515*inv(l),1000*S)
+    return v
+def run(J,m,y,both=False):
+    assert (224<=J<288 if both else 288<=J<=352) and G%m==0
+    T=Edge(both)
     print('parameters',J,m,y,'grid',G,'scale',out)
     # k/4 is the left endpoint at j=J. Tail k>=56 gets no top restriction.
     bands=(18,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,0)
@@ -173,7 +178,7 @@ def run(J,m,y):
     tail=0
     for j in range(J,768):
         t=14*G+(j-J)*(G//m)
-        stop=(j-96)*(G//6)
+        stop=j*(G//6)-(1815 if both else 1920)
         assert t<stop
         inc=G//2
         z=0

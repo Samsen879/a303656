@@ -49,7 +49,7 @@ def small(g,m0,bits):
     print(0)
 def settings(J,m0,y,g,bits,which,unit):
     assert 200<=J<=384 and 28<=m0<=80 and 4<=y<=10 and g in (4,8)
-    assert 5<=bits<=16 and 0<=which<=3 and unit in (1,2)
+    assert 5<=bits<=16 and 0<=which<=4 and unit in (1,2)
     T=44*unit
     print(J,m0,y,g,bits,which,unit,T)
     rows=masks(y,bits,which,unit)

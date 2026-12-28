@@ -18,13 +18,13 @@ from blend import b,sq,root
 Z=10**28
 assert out==Z
 
-def files(J):
+def files(J,both=False):
     def lines(name):
         return (root/(name+str(J)+'.txt')).read_text().splitlines()
-    C=lines('charged')
+    C=lines('both' if both else 'charged')
     assert C[0]=='charged constants PASS'
     j,m,y,g,e=map(int,C[1].split()[1::1][:3]+C[1].split()[5::2])
-    assert (j,m,g,e)==(J,40,120,Z)
+    assert (j,g,e)==(J,120,Z) and (both or m==40)
     B=list(map(int,C[2].split()[1:]))
     assert B[0]==18 and B[-2:]==[64,0] and all(l<r for l,r in zip(B,B[1:-1]))
     a=[list(map(int,s.split()[1:])) for s in C if s.startswith('row')]
@@ -33,6 +33,7 @@ def files(J):
     assert all(len(r)==len(B) for r in R)
     tail=C[-1].split()
     assert tail[:2]==['tail','total'] and tail[-1]==sha256(repr(R).encode()).hexdigest()
+    if both:return list(range(y*4,57)),B,R,m,int(tail[2])
     V=lines('twosides')
     assert list(map(int,V[0].split()[1:4]))==[J,m,y]
     Y=list(range(y*4,57))
@@ -42,13 +43,13 @@ def files(J):
     assert all(len(r)==len(Y)+1 for r in T)
     return Y,B,R,[r[1:] for r in T],int(tail[2])
 
-def outer(J,Y):
+def outer(J,Y,m=40):
     g=tranches.split()
     assert len(g)==23
     # First 13 rows through 2^18, last two rows beyond 2^80.
     def costs(group):
         D=[F(sum(t),3*tranches.S) for t in zip(*group)]
-        z={y:ceil(Z*small(D,J,y,40,0,768)) for y in range(Y[0]//4,15)}
+        z={y:ceil(Z*small(D,J,y,m,0,768)) for y in range(Y[0]//4,15)}
         return [z[(k+3)//4] for k in Y]
     return costs(g[:13]),costs(g[21:])
 def rootup(n):
@@ -126,10 +127,10 @@ def pre(n,end):
         high=sq(sum(dual(y,1)))+b
         out.append((total,high))
     return out
-def cap(J,n,end,f,h):
+def cap(J,n,end,f,h,both=False):
     free=[];dmax=0
     for c,(T,H) in enumerate(pre(n,end)):
-        fixed,high=(f,h) if c else (0,0)
+        fixed,high=(f,h) if c or both else (0,0)
         z=F('.000369633')+A+fixed+sq(T+2*H*high+high*high)
         u=ceil((F(1,5)-z)*10**8)-1
         d=z+F(u,10**8)

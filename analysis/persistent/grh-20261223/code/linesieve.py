@@ -13,15 +13,16 @@ P=255255
 small=[3,5,7,11,13,17]
 Z=10**9
 root=Path(__file__).resolve().parent/'receipts'
-def data():
+def data(both=False):
     rows={}
-    for r in (root/'linemass.txt').read_text().splitlines()[1:]:
+    for r in (root/('bothmass.txt' if both else 'linemass.txt')).read_text().splitlines()[1:]:
         m,rho,i,tail,y,a,c,b=map(int,r.split())
         f=prod(l-1 for k,l in enumerate(small) if not m>>k&1)
         assert f==rho and tail<=c<=a<=Z and c*c<=b*Z+2*Z and b<=a+1
-        assert (m,y,i) not in rows and bool(a)==(not(i==1 and m&2))
+        assert (m,y,i) not in rows and bool(a)==(both or not(i==1 and m&2))
         rows[m,y,i]=(F(a,Z),F(c,Z),F(b,Z),f)
     assert len(rows)==64*3*11
+    if both:return rows
     for y in range(4,15):
         assert [top(max(rows[m,y,i][0] for i in range(3)).numerator*oldS,
                     max(rows[m,y,i][0] for i in range(3)).denominator)
@@ -81,10 +82,10 @@ def upper(a,c,b,rho,y,bits):
 def rounded(a,x):
     return top(a.numerator*x,a.denominator)
 def masks(y,bits,r,units=2,ceilbits=44):
-    A=data()
+    A=data(r==4)
     ans=[]
     for m in range(64):
-        sels=range(3) if r==3 else (r,)
+        sels=range(3) if r in (3,4) else (r,)
         M=[upper(*A[m,y,i],y,bits) for i in sels]
         a=max(A[m,y,i][0] for i in sels)
         # 2^(-j/units) upper

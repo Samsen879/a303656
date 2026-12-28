@@ -10,16 +10,32 @@ using namespace std;
 constexpr int P=255255,N=8192,K=64;
 constexpr int primes[]={3,5,7,11,13,17};
 constexpr U Q=1000000000;
-struct Counts{int high=0;U sum=0,sq=0;
+#ifdef BOTH
+// Here: g++ -std=c++17 -O3 -DBOTH code/linemass.cpp -o .work/bothmass && .work/bothmass
+constexpr U scale=32768;
+#else
+constexpr U scale=1;
+#endif
+struct Counts{int high=0;U sum=0;W sq=0;
    void add(int t){high=max(high,t);sum+=t;sq+=U(t)*t;}
 };
 Counts cnt[3][K][N+1];
 U outer[3][K],nt[K];
-int flags[P][3];
+int flags[P][3],weight[N+1];
+bool ok[P];
 U up(W a,W b){W t=(a+b-1)/b;assert(t<=Q);return t;}
 int main(){
+  for(int n=1;n<=N;n++){
+#ifdef BOTH
+    U z=0;
+    while(z*z*(2*n-1)*1000000<718*718*scale*scale)++z;
+    assert(z<=scale);
+    weight[n]=z;
+#endif
+  }
   for(int i=0;i<P;++i){
     int p=2*i+1;if(gcd(p,P)>1)continue;
+    ok[i]=true;
     int a=p%3==1,b=p%5==2||p%5==3;
     flags[i][0]=a;flags[i][1]=b;flags[i][2]=a^b;
   }
@@ -42,12 +58,17 @@ int main(){
     for(int z=0;z<3;++z){
       W num=W(a[z])*(N*h+v*w*s);
       W den=N*w*s;
+      #ifdef BOTH
+      // Extra weight <= .718 sqrt(2/N) = .718 / 64 for n>N.
+      num=num*64000+den*718;
+      den*=64000;
+#endif
       outer[z][mask]=max(outer[z][mask],up(Q*min(num,den),den));
     }
     int i=d,m=2*d%P; int b[3]={};
     for(int n=1;n<=N;n++){
       for(int z=0;z<3;z++){
-        b[z]+=flags[i][z];
+        b[z]+=flags[i][z]?int(scale):(ok[i]?weight[n]:0);
         cnt[z][mask][n].add(b[z]);
       }
       i+=m;if(i>=P)i-=P;
@@ -62,9 +83,9 @@ int main(){
       U h=outer[z][m],s=h,t=up(W(h)*h,Q);
       for(int n=1;n<=N;n++){
         auto r=cnt[z][m][n];
-        W q=max((1<<y)+1,2*n);
+        W q=max((1<<y)+1,2*n)*scale;
         h=max(h,up(2*Q*r.high,q));
-        s=max(s,up(2*Q*r.sum,q*sig));
+        s=max(s,up(W(2)*Q*r.sum,q*sig));
         t=max(t,up(W(4)*Q*r.sq,q*q*sig));
       }
       assert(s<=h&&t<=up(W(h)*h,Q));
