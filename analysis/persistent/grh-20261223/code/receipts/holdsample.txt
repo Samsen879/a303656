@@ -1,0 +1,12 @@
+j 38 bits 65 P below 2048
+j 39 bits 66 P below 4096
+j 40 bits 68 P below 4096
+j 41 bits 70 P below 4096
+j 42 bits 71 P below 8192
+sample 128 79661 ref 133 admit 1737 cells 38 rows 316
+sample 256 77639 ref 130 admit 917 cells 32 rows 161
+sample 512 75495 ref 126 admit 912 cells 33 rows 184
+sample 1024 73964 ref 124 admit 928 cells 36 rows 179
+sample 2048 72414 ref 121 admit 633 cells 31 rows 96
+sample 4095 70519 ref 118 admit 260 cells 20 rows 36
+total 449692 ref 752

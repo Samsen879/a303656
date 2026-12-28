@@ -669,6 +669,8 @@ done
 
 [SINGLETRACE §6](SINGLETRACE.md) 的 singletrace 对照 462 颗位置上两组局部底数的 (9) 价格、333040 个单组和两组迹检验。
 
+[HOLDCHECK §§1–3](HOLDCHECK.md) 独立核预留区间的六个小窗共 449692 颗，含 752 颗 fibrekit 比对。这里只认证样本和筛法。
+
 [ORDSCALE §5](ORDSCALE.md) 的 ordbins、ordscale、scalecheck 核验 $10^7<p\le2^{39}$ 的 10575634156 颗，缩小版本把区间下端改为 $\max(10^7,2^{J'})$，$23\le J'\le38$。以 $3(d+f)<5j$ 放大人数，406 格均不需要 $U_z$，仅用 $3.40719007\,V_z(J')$ 即通过。它没有覆盖无穷端。
 
 ## 6. 走不通的路线及原因
