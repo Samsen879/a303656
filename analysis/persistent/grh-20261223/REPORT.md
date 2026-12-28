@@ -61,6 +61,8 @@ $$
 |$3\cdot2^{40}$|.17919170|.16494120|.15570104|.15988520|
 |$2^{42}$|.17523747|.16104158|.15185148|.15606827|
 
+还可按 [CHARGED (1231)–(1241)](CHARGED.md) 把 $J\le j<768,\ C\le X^{1/6}$ 的零型一并删除。相应收紧 (336) 的 $\mathbf t$。取 $2^{42}$ 的前缀（签名计至第 7 片），$J=288$ 时可取 $(.17523747,.05414953,.04921956,.05157434)$，$J=320$ 时可取 $(.17523747,.10484494,.09878409,.10165538)$。另四种前缀的数值见该文 §5。这两版已在 $j\ge J$ 同时支付零型 $C\le X^{1/6}$ 和非零型 $AB\le\sqrt M/20$。
+
 其中不含目标或实际历史变量。在原 $2^{39}$ 截断取 $u=\chi$ 且 $\sum_q G_q\le .1608^2$ 是更强的充分条件。比较早的 [HITFLOW (297)](HITFLOW.md) 版本使用较小前缀，允许对零线重合与历史变化做有限排序，仍为另一独立充分条件。
 
 另可在 §3.2 的 $G_q$ 位置代入 [AXISCUT (612)–(614)](AXISCUT.md)。不改变任何付款或零点假设。令 $S_p(e)=\min\{(D/h,D/e),(D/g,D/e)\}$，则单颗在两轴模 $d$ 投影后的条件比例至多为 $d S_p(e)/D$（$e\mid d\mid r$）。把该上界与 (334) 的二阶矩同时送进 $j(e)$ 的积分，公共参数取 1 时不会增加费用。该文 (608) 给原 T 另一条正半定上界，逐项不超过 (W1)。
@@ -305,6 +307,8 @@ $$
 
 [EDGEWEIGHT (1208)–(1217)](EDGEWEIGHT.md) 在 $j\ge288,\ C\le X^{1/6}$ 按 $P^+(D)$ 改进了 (1156) 可用的分裂计数。在 $j=288,\ 2^7<C\le2^8,\ q\le2^{40}$，对每个这样的真实指标 $C$，有 $\sum I(D)/(p-1)\le .3691\cdot21.5741188/(VC^2\varphi(C))$。对小约数先用 (1215)，重复幂另付一次。新增 GRH 使用为第一族 $(1,1,1)$、两族 $(Ca,C,C)$，$a=d$ 或 $[d,\ell^v]$，其中 $d\le2^u,\ v\ge2,\ [d,\ell^v]\le X/C$。程序 edgeweight、transferbit、edgecheck，复核见该文 §5。
 
+为得到 (1231)，在 $3\nmid Ca$ 时对第一族 $([60,Ca],C,C)$ 的 Dedekind zeta 用 GRH。由 [PARITYEDGE (1219)–(1222)](PARITYEDGE.md) 的格积分消去，将可解零目标的 Legendre 符号用于分裂主项。其余仍用上段及两个 $(C,C,C)$ 域。对小 $C$ 用 [TWOSIDES (1224)](TWOSIDES.md)，保留两端的共同阶门槛；这项及 (137) 只需第一族 $(1,1,1)$ 的 RH。$J=288$ 时 (1232) 的各份及低 top 范数合计至多 $.067493383250$，其余范数 $.059315154967$ 只在 $q>2^{18}$，与 (550a) 对应部分的交叉按 (1241) 支付。$J=320$ 时两数为 $.032364605236,.040837923451$。
+
 ### 4.2 后续蕴涵的精确范围
 
 采用 Wave 3 b8c83cdd85da440eb3ee5064b83f94a16f4ab3fa 的 [W 模型](../../wave3/W/A303656-Wave3.tex)。在 $\widehat{\mathbb Z}$ 上取独立 Haar 变量 $\alpha,\beta,U_0,V_0$，令 $T_b(\gamma)$ 在 $p\ne b$ 的 $p^k$ 坐标为 $b^{\gamma\bmod\operatorname{ord}_{p^k} b}$，在 $b$ 坐标为 0。令 $\rho$ 为 $T_3(\alpha)+T_5(\beta)+U_0^2+V_0^2$ 的分布，$f_m(a)=\pi m\rho(a+m\widehat{\mathbb Z}),\ f_\infty=\pi\,d\rho/dH$，$H$ 为 Haar 概率。所有素数共用这两个指数。
@@ -487,6 +491,15 @@ bash code/triad.sh 8 256
 for name in triad triadlocal triadsplit
 do
     python3 -I -B -S "code/$name.py" | cmp - "code/receipts/$name.txt"
+done
+~~~
+
+(1219) 的实窗、(1225) 的全部 $255255$ 个剩余类、(1230) 的 62 格和 (1237) 的中段条带按 PARITYEDGE §4、TWOSIDES §4、CHARGED §6 顺序重放。独立核查了 292032 个计数、1248 个有限约数和、11101 个 totient 和截点比较。最后运行下式可对照 10 行前缀余量。
+
+~~~sh
+for j in 288 320
+do
+    python3 -I -B -S code/chargeplan.py "$j" | cmp - "code/receipts/chargeplan$j.txt"
 done
 ~~~
 
