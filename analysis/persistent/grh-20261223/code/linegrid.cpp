@@ -147,6 +147,9 @@ int main(){
     assert(scanf("%d",&k)==EOF);
     printf("J m y g level parity unit count %d %d %d %d %d %d %d %d\n",J,m,Y,g,bits,which,unit,rows);
     for(int i=18*g;i<=80*g+1;i++){
+#ifdef GRID_THROUGH
+        if(i>GRID_THROUGH*g+1)break;
+#endif
         auto b=large[i];
         step(A,W,B,i+1,b.t,b.f);step(A,W,B,i+1,0,b.h);
         if(i==18*g)continue;
