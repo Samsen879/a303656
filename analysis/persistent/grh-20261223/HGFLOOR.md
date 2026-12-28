@@ -52,3 +52,18 @@ bash code/hgfloor.sh 27 1 1001 39
 cmp .work/hgfloor_27_1_1001_39.csv code/receipts/hgfloor_27_1_1001_39.csv
 python3 -I -B -S code/hgverify.py 27 39 1 1001
 ~~~
+
+### 2.3 接到 5000
+
+$1\le u<5001$ 共 8667 组，8621 组执行乘积，410575028 个指数。2875 个非单位余数中 90 个超过 $2^{39}$，除出 111 个小因子后连同余因子在内最大仍为 510184964461。故在 (1599) 的范围内可排除 $\min(h,g)\le5000$ 的反例。新增四批的 CPU 秒为 163.952、222.277、266.561、307.308，最长 wall 为 1088.591 秒，峰值 2048 KiB。
+
+~~~sh
+set -euo pipefail
+for a in 1001 2001 3001 4001; do
+  b=$((a+1000))
+  bash code/hgfloor.sh 27 "$a" "$b" 39
+  f="hgfloor_27_$a""_$b""_39.csv"
+  cmp ".work/$f" "code/receipts/$f"
+done
+python3 -I -B -S code/hgverify.py 27 39 1 1001 2001 3001 4001 5001 | cmp - code/receipts/hg5000.txt
+~~~
