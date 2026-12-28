@@ -57,6 +57,8 @@ class Reduced(Inter):
             d=top(109*self.T[h][0][0]*G*K*B+600*S*H1,100*K*B)
             x=min(x,p+top((u+20)*p*G+d,den))
             y=min(y,r+top((u+20)*r*G+d,den))
+        if B and k>=14 and hasattr(self,'note'):
+            x,y=self.note(x,y,p,r,H0,H1,u,B,K)
         x=2*x+2*p
         y=2*y+2*r
         i=2
