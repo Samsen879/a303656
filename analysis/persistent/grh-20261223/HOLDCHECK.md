@@ -109,3 +109,34 @@ python3 -I -B -S code/feeaudit.py 0 | cmp - code/receipts/fees0.txt
 ~~~
 
 旧表需要 libzstd 和 BRIDGE 的本地原始块。feeaudit 的整数复核只需已提交的收据与 Python 3 标准库。
+
+## 5. 两个完整窗口，含首个未参与选参的窗口
+
+按 §2 的提前停止法另筛 $2^{38}<p\le2^{40}$ 的 15168416458 颗，149803566 颗走到完整求阶。第一窗与旧 ordbins 按全部 286 个非空格比较 $\mathcal B,\{C^6>X\},\mathcal L$ 和后二者并集的人数，另核整窗 $P^3>X$ 的人数及其 $C^2$ 和。第二窗逐块与 FOLD 的 256 个素数总数相同。在这两窗合计从 [FRONT §6](FRONT.md) 另取已逐阶验证的 16204 颗 $q\le31$ 记录，按 §1 规则入账的 865 颗在 139 格，每格十项都小于等于所算全集的对应项。子集比较只保证兼容。沿用看此表之前选的 $G=4$。
+
+|$j$|全部|$\mathcal B$|$P^3>M$|$P^3>X$|$C^6>X$|$\mathcal L$|
+|---:|---:|---:|---:|---:|---:|---:|
+|38|5142817901|12359637|3855425|3540927|245411|4863380|
+|39|10025598557|14006476|6161469|5624058|378543|7032305|
+
+$j=39$ 的 $|\mathcal B\cup\mathcal L|=14007106$，比 $|\mathcal B|$ 多 630。不能只取第一种筛选。两窗的 $P^3>X$ 上 $\sum\max(C^2,P^{3/5})/X$ 依次至多 .07563580 与 .10507691。后一窗仅由两个阶的档下端给 [JOINTCASH §4](JOINTCASH.md) 的 $X^{5/32}S_j,\ X^{1/6}S_j$ 的上界 .438167485、.580675607。
+
+按 (1593)–(1595) 对每个整数 $23\le J\le39$，取 $p>\max(10^7,2^J)$ 至 $2^{40}$、$3(d+f)<5j$。合计人数最多 43289786。全部逐档人数除以 $V_z(J)$ 的最大值在 $J=38,z=15$，落在 $(3.74816983,3.74816984]$。这两颗分别落在 $(d,f)=(37,0),(36,0)$，各一颗。只取 $J=39$ 时最大比在 $z=15$，至多 2.65073522。由 [ordscale.py](code/ordscale.py) 的 volume 以 $2^{-80}$ 格外取开方与开五次方，遍历用分母下端，胜出的一项用分母上端确认下界。这里未减 $U_z$。首窗上端旧对照在 [hold256.txt](code/receipts/hold256.txt)，延长的数见 [hold512_3072.txt](code/receipts/hold512_3072.txt)。计算没有检查 $p>2^{40}$ 的人数，也没有断言 (1595) 对任何正式起点成立。
+
+重放用前文小窗核过的程序。每次 64 个块。第一轮 128、256、320、384 开头用 holdout，其余两批用 holdprice，其输出的计数部分相同格式。wall 3110.05 至 3374.74 秒，CPU 856.855 至 915.007 秒，峰值不超过 10528 KiB。原始文件按 FRONT §6.9 重建。带 3072 参数的一项另需上述小 top 行表，其余 Python 重放只需已提交收据。
+
+~~~sh
+set -euo pipefail
+for i in 128 192 256 320 384 448; do
+  j=$((i+64))
+  prog=holdout
+  if ((i==192 || i==448)); then prog=holdprice; fi
+  bash "code/$prog.sh" "$i" "$j" run
+  p="${prog}_${i}_${j}_run"
+  cmp ".work/$p.txt" "code/receipts/holdout_${i}_${j}_run.txt"
+  if [[ $prog == holdprice ]]; then cmp ".work/$p.fees" "code/receipts/$p.fees"; fi
+done
+python3 -I -B -S code/holdcheck.py check 128 512 3072 | cmp - code/receipts/hold512_3072.txt
+python3 -I -B -S code/holdcheck.py check 128 256 0 | cmp - code/receipts/hold256.txt
+for n in 256 512; do python3 -I -B -S code/jointcash.py "$n" | cmp - "code/receipts/jointcash$n.txt"; done
+~~~
