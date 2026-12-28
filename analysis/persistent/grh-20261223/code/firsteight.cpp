@@ -14,6 +14,9 @@ constexpr int base[]={3,5,7,11,13,17,19,23};
 constexpr int m0=8;
 int bits=48,pow0[m0],table[128];
 U mass0=1;
+#ifdef FIVEGATE
+Z gatepaid[7][4][2],gatecov[7][4][2];
+#endif
 struct Row{
     U value;int mask;
     bool operator<(const Row& r)const{return value<r.value;}
@@ -46,6 +49,10 @@ void initial_sum(int j,U x,U factor){
     visits+=cnt;peak=max(peak,cnt);
     Z den=Z(mass0)*x;
     covered+=Y*factor*cnt/den;
+#ifdef FIVEGATE
+    int g3=min(6,pow0[0]),g5=min(3,pow0[1]),g7=pow0[2]>0;
+    gatecov[g3][g5][g7]+=Y*factor*cnt/den;
+#endif
 #ifdef MANY
 #ifdef FILTER3
     if(!pow0[0]){mass_bare+=Y*factor*cnt/den;++count_bare;}
@@ -106,7 +113,13 @@ void initial_sum(int j,U x,U factor){
     for(auto d:raw)rec.emplace_back(length(d.value),table[d.mask]);
 #endif
     int m=floorlog(n);
+#ifdef FIVEGATE
+    Z subtotal=paid[2];
+#endif
     pairinit(rec,2,m,(2<<m)-n,2*(n-(1<<m)),den,factor);
+#ifdef FIVEGATE
+    gatepaid[g3][g5][g7]+=paid[2]-subtotal;
+#endif
 #endif
 }
 void load_table(){
@@ -227,6 +240,12 @@ int main(int argc,char**argv){
     cout<<"use "<<eight::active<<" "<<eight::entries<<" "<<changes<<" "<<auxsteps<<"\n";
     cout<<"upper 2 "<<paid[2]<<" "<<(paid[2]+ceilz(missing*tail,S))<<"\n";
     cout<<"fixed 2 "<<equalprice[2]<<"\n";
+#ifdef FIVEGATE
+    for(int t=0;t<=6;t++)for(int v=0;v<=3;v++)for(int w=0;w<=1;w++){
+        cout<<"gate "<<t<<" "<<v<<" "<<w<<" "<<eight::gatecov[t][v][w]
+            <<" "<<eight::gatepaid[t][v][w]<<"\n";
+    }
+#endif
 #endif
     cerr<<"cpu "<<double(clock())/CLOCKS_PER_SEC<<endl;
 }

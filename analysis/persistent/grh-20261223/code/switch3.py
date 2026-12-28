@@ -39,7 +39,7 @@ def make():
     print('slices count all zero no3, full minus no3 squared price x1e15 floor',len(bare),tot,lbl,int(10**15*diff))
     assert len(bare)==18
     return inp,base,alt,orig,fixed,price,bare
-def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=None,kernel=None,front=None,split=0,goal=None,reprice_half=False,native_cap=None):
+def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=None,kernel=None,front=None,split=0,goal=None,reprice_half=False,native_cap=None,gate=None):
     inp,base,alt,orig,fixed,price,bare=ctx
     U,sm,span,x=base
     w=combinedparam if tag.startswith(('combined','clone','rect')) else slopeparam
@@ -122,7 +122,7 @@ def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=No
             assert (c==2 and not W0) or (c==1 and W0 and lift in (0,6))
             if split:
                 from roundmass import bound as mass_bound
-                return mass_bound(pay,main,cases,T,W0,W,Of,row,split)
+                return mass_bound(pay,main,cases,T,W0,W,Of,row,split,gate)
             ratios=dec(main,cases,T)
             vals=[F(2,5)*(a+T)+sum(pay(h,l,Of,row))+(1-h)*W0 for h,l in ratios]
             return tuple(h for h,l in ratios),vals

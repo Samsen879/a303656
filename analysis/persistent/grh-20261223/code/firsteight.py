@@ -24,7 +24,7 @@ def products(b):
             yield from rec(m,i+1,k*4*(p-1),cnt*(e+1))
             e+=1;m*=p
     yield from rec(1,0,1,1)
-def replay(tables,bits,beta,c=2,cap=550,couple=False,bare=None,grid=24):
+def replay(tables,bits,beta,c=2,cap=550,couple=False,bare=None,grid=24,gates=None):
     if c==2:assert set(beta)==set(range(128)) and min(beta.values())>=0 and max(beta.values())==cap
     else:assert c in (1,3) and set(beta)==set(range(256)) and min(beta.values())==-1 and max(beta.values())<=cap
     # A direct product of powers for the tiny case. Do not use the CSP traversal.
@@ -41,6 +41,9 @@ def replay(tables,bits,beta,c=2,cap=550,couple=False,bare=None,grid=24):
         pr=prod(F(4*(p-1),3*p*n) if n>1 else 1-F(4,3*p) for p,n in zip(base,e))
         ds=sorted(divisors(x))
         mass+=int(Y*len(ds)*pr)
+        if gates is not None:
+            fromgate=tuple(min(limit,exps[i].index(e[i])) for i,limit in enumerate((6,3,1)))
+            gates[fromgate][0]+=int(Y*len(ds)*pr)
         if c!=2 or not x%3:
             used+=1
             if c==2:
@@ -84,11 +87,12 @@ def replay(tables,bits,beta,c=2,cap=550,couple=False,bare=None,grid=24):
                 current[i]-=1;left-=cost;actions+=1
             unit=Y*pr/(n*cap*S)
             sums+=ceil(min(eq,val*n)*unit);unif+=ceil(eq*unit)
+            if gates is not None:gates[fromgate][1]+=ceil(min(eq,val*n)*unit)
             if bare is not None and x%3:
                 bare[0]+=ceil(min(eq,val*n)*unit)
     print('eight tiny cases, retained, visits, allocations',alln,used,visits,actions)
     return sums,unif,actions,used,visits,mass
-def check(path):
+def check(path,gates=None):
     t=path.read_text().splitlines()
     j,u,b,tiny,m,s,z,n=map(int,t[0].split()[1:])
     clone=int(t[0].split()[0][5:]) if t[0].startswith('clone') else 0
@@ -261,7 +265,7 @@ def check(path):
         for (h,m,i,z),v in boundary.items():assert steps[h,29,29,m,i,z]==v
         tables,nact=test(path,info,fr,fx,bonus=bonus,tangent=tangent,couple=couple,cloned=clone,selected=selected,rect=rect,shift=shift,old=old)
         assert nact==changes
-        assert replay(tables,b,beta,couple=couple,grid=grid)==(value[0],eq,actions,used,visits,cov)
+        assert replay(tables,b,beta,couple=couple,grid=grid,gates=gates)==(value[0],eq,actions,used,visits,cov)
         print('eight direct PASS')
     else:
         from intersections import price as capprice,common

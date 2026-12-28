@@ -6,7 +6,7 @@ import sys,io,contextlib
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from kernel3 import dec,current,a,first,sq
 from signprice import setup,build,up,root,val
-def bound(pay,main,choices,T,W0,W,Of,row,split):
+def bound(pay,main,choices,T,W0,W,Of,row,split,gate=None):
     A=a+T
     assert 0<=T<=F(3,100) and 0<A<F(1,5)
     B=current(main-a,0)
@@ -20,14 +20,17 @@ def bound(pay,main,choices,T,W0,W,Of,row,split):
         add=F(2,5)*A+2*b*u-v*u*u
         ratios=dec(main-a,choices,hi)
         assert all(F(3,4)<=h<=l<=1 for h,l in ratios)
-        for h,l in ratios:
+        for r,(h,l) in enumerate(ratios):
             z0,z1,z2,z3,z4=pay(h,l,Of,row)
             assert 0<=W0<=W and z0==h*W
+            if gate is not None:
+                assert not W0 and len(ratios)==7
+                z0=gate(W,r,h,T,current(main-a,hi))
             H.append(h)
             Y.append(add+z0+z1+z2+z3+z4+(1-h)*W0)
     return H,Y
 
-def scheme(inputs,c,J,tag,split=16,cases0=None,seed=None,calc=build,reprice_half=False,native_cap=None):
+def scheme(inputs,c,J,tag,split=16,cases0=None,seed=None,calc=build,reprice_half=False,native_cap=None,gate=None):
     ctx,front,cost,top=inputs
     with contextlib.redirect_stdout(io.StringIO()):
         main,_,cases=first(c)
@@ -49,7 +52,7 @@ def scheme(inputs,c,J,tag,split=16,cases0=None,seed=None,calc=build,reprice_half
     for lift in (0,6):
         cfg=dict(lift=6,highrow=top) if lift else {}
         def trial(goal):
-            H,Y=val(ctx,tag,c,j,W,[k]+v[:5],**cfg,override=U,front=front,kernel=(main,cases,W0),report=False,split=split,goal=goal,reprice_half=reprice_half,native_cap=native_cap)
+            H,Y=val(ctx,tag,c,j,W,[k]+v[:5],**cfg,override=U,front=front,kernel=(main,cases,W0),report=False,split=split,goal=goal,reprice_half=reprice_half,native_cap=native_cap,gate=gate)
             assert len(H)==len(Y)==split*len(cases)
             bound=max(Y)
             return bound,Y.index(bound),[max(Y[i::len(cases)]) for i in range(len(cases))]

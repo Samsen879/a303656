@@ -223,3 +223,19 @@ do
 done
 python3 -I -B -S code/front.py direct 1536 | cmp - code/receipts/selplus_1536.txt
 ~~~
+
+第 4 片新段 8997902 颗，CPU 407.506 秒、墙钟 834.426 秒、峰值 1546748 KiB。
+
+~~~sh
+bash code/low.sh 1024 1536 4 5
+cmp .work/low1024_1536_4_5.csv code/receipts/low1024_1536_4_5.csv
+python3 -I -B -S code/fold.py check .work/low1024_1536_4_5.csv
+~~~
+
+### 3.4 在 1536 后的分批
+
+仍用 §3 同一命令和 11 片压缩。
+
+|从|到（不含）|标签|保留|字节|墙钟秒|CPU 秒|峰值 KiB|
+|---:|---:|---:|---:|---:|---:|---:|---:|
+|1536|1552|595918669|7666840|16632300|1911.73|973.658|2130592|
