@@ -158,12 +158,12 @@ Lane / sub-task / target: A / 大 top 的跨窗 Schur 估计 / N-COND
 Headline (one sentence): 在真实素数上消去一个对数，得到适用于全部窗合并的逐颗并集二阶费用上界。
 Claim type: PROVED
 Polarity: POSITIVE (toward (N))
-Exact statement(s): PRICE (42)–(48)，Y≥e^24，任一 M≥Y 的有限惰性素数子面板，第一矩和二阶矩按各自价格在同一标签处分配，κ 保持原值。整组只付第一矩亦可。
-Hypotheses / conditions (verbatim): 真实底数 9 和 25，原递增 schedule C，统一 parity、各素数的 targets 固定。同一历史允许面板其它素数任意。无 GRH 输入。
+Exact statement(s): PRICE (42)–(48)，Y≥e^24，任一 M≥Y 的有限惰性素数子面板，第一矩和二阶矩按各自价格在同一标签处分配，κ 保持原值。整组只付第一矩亦可。ROWENERGY (859)–(866) 可按共同阶截顶；(G2) 保留至多 d 个坐标的边际，未计部分可用 2^(-d-1) 倍行和控制。
+Hypotheses / conditions (verbatim): 真实底数 9 和 25，原递增 schedule C，统一 parity、各素数的 targets 固定。同一历史允许面板其它素数任意。无 GRH 输入。ROWENERGY 的并集取 D>300001；(862) 按 §1.2 取下限；(865) 对任一有限支撑实列，d≥0 为整数。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P20、P135、P209、P218，R01 §4。
-Proof location (section numbers of this report): PRICE.md §§1.1–1.5。
+Proof location (section numbers of this report): PRICE.md §§1.1–1.5；ROWENERGY.md §§1–2。后者用基线 P33、71 及 P-GRH-33、42、65。
 Most fragile step: 条件配对转 Haar 后才使用独立性，(45) 中 n 下端的点质量和 (47) 中 J(d) 消去。
-Numerical checks done (what, code location, result): code/price.py 的 55798 个筛命中、10000 个系数、14828 个大 M 行、37634 个投影及 36900 个分配比较通过。
+Numerical checks done (what, code location, result): code/price.py 的 55798 个筛命中、10000 个系数、14828 个大 M 行、37634 个投影及 36900 个分配比较通过。gaptest.py 以 37752 个上尾比较、6783 个有序项、26100 个差价比较自检。
 What this does NOT show: 不证明所有素数相加会收敛，不允许把各个 Z_i 替换进 T。
 Inputs still missing for the target: 对保留标签总量的原生算术控制。
 Suggested target status: PARTIAL
@@ -1364,10 +1364,10 @@ Lane / sub-task / target: A / 2^39 的完整投影和前缀交叉 / N-COND
 Headline (one sentence): 所有 10575634156 颗标签在 (12) 的平方价至多 .009991316980514641，(297) 已验至 n=39。
 Claim type: FINITE COMPUTATION
 Polarity: POSITIVE (toward (N))
-Exact statement(s): [97] (324)，新窗投影范数 ≤.005640781231496，新增投影平方价的交叉占比在 [.956232613,.956232617]。保留原前缀价格后，全取投影的 (297) 左端 ≤.101598575474126。 [94] 46030 颗，263261306 个含对角半矩阵项，按 (312)–(314) 的四种上界如 SELECTOR §3。替换后 (315) 的分数版本 ≤.009091124935034729，§3.3 的合计为 .199984687445425 以内。
-Hypotheses / conditions (verbatim): [97] 仅取惰性素数 $10^7<p\le2^{39}$，按 (299) 在 $2^{38}$ 分段。任一共同 parity、每颗固定目标、原 schedule C 下的任一新旧全体历史，所有标签及自项均计。费用界不使用 GRH。(297) 的数值检验将所有类型保留，删除只使本次左端变小。 [94] 全部 $10^7<p\le 2^{39},\ q\le31$ 的惰性素数，原 (12)、原 schedule C、任一共同 parity、每颗固定目标、原全体历史。不从价格中删除任何类型。数值合计用 (301) 的各组常数、$a=.00127534$、余项范数参数 $.1031$，没有假设已证真实余项满足它。
+Exact statement(s): [97] (324)，新窗投影范数 ≤.005640781231496，新增投影平方价的交叉占比在 [.956232613,.956232617]。保留原前缀价格后，全取投影的 (297) 左端 ≤.101598575474126。ROWENERGY §3 的 503352305 颗，502578642 个不同的 D，(861) 的 G 列 ≤.006189227536041790。 [94] 46030 颗，263261306 个含对角半矩阵项，按 (312)–(314) 的四种上界如 SELECTOR §3。替换后 (315) 的分数版本 ≤.009091124935034729，§3.3 的合计为 .199984687445425 以内。
+Hypotheses / conditions (verbatim): [97] 仅取惰性素数 $10^7<p\le2^{39}$，按 (299) 在 $2^{38}$ 分段。任一共同 parity、每颗固定目标、原 schedule C 下的任一新旧全体历史，所有标签及自项均计。费用界不使用 GRH。ROWENERGY §3 另取 2^39<p≤2^41、q<3001 的全部惰性素数，仅计内部。(297) 的数值检验将所有类型保留，删除只使本次左端变小。 [94] 全部 $10^7<p\le 2^{39},\ q\le31$ 的惰性素数，原 (12)、原 schedule C、任一共同 parity、每颗固定目标、原全体历史。不从价格中删除任何类型。数值合计用 (301) 的各组常数、$a=.00127534$、余项范数参数 $.1031$，没有假设已证真实余项满足它。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): [97] 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit、D-CRIT (4)，P-GRH-65、84、88、90 及 d2c1cc3ab 的 256 块。 [94] 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit，P-GRH-84、91–93 和 d2c1cc3ab 的全块核对。
-Proof location (section numbers of this report): [97] BRIDGE.md §§2、8–9，GRAM.md §§1–3。独立计数见 FOLD.md §1。 [94] BRIDGE.md §§2、8–9，SELECTOR.md §3。
+Proof location (section numbers of this report): [97] BRIDGE.md §§2、8–9，GRAM.md §§1–3；ROWENERGY.md §3 用 P-GRH-13 的 (859)–(862)，rowcheck.sh 复核 58420 颗。独立计数见 FOLD.md §1。 [94] BRIDGE.md §§2、8–9，SELECTOR.md §3。
 Most fragile step: [97] 旧前缀平方价与含新端的两项分别给上界，不能从投影总价直接减原前缀价。 [94] 上端与负项内的下端分开取整。首十轮替换时先从原价扣除其下界。
 Numerical checks done (what, code location, result): [97] code/gram.py 256 35 8 核全部片逐整数衔接、88682123880 次约数访问及 8 片独立原价相交，PASS。code/pi4.sh 从模 4 计数独立核对 10575634156，另用 code/ramcheck.sh 核 6623 个扩位算例。 [94] bash code/selector_rows.sh、bash code/selector.sh 3 13、bash code/selector.sh 17 31，code/selector.py 对照全部真阶并独立核对 2202 张表。
 What this does NOT show: [97] 未给出整个第 38 窗的原 (9) 精确增量，不证明任意 n。 [94] 不能据此减少 W5 左边。没有针对单独真目标作等号断言。
