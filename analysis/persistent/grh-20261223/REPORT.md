@@ -36,7 +36,7 @@ $$
 $$
 $\delta_q=1/4$ 对 $q\le31$，其余为 $1/2$。$I(r)=\prod_{\ell\mid r,\ \ell\ {\rm prime}}(1-\delta_\ell)^{-1}$，$\kappa_q=1/(4\delta_q(1-\delta_q))$。
 
-1. 对每颗按 [BLEND §1](BLEND.md) 的三组删除规则，允许再选 [KERNELPRICE (463)–(464)](KERNELPRICE.md)、[RATIOPRICE (473)](RATIOPRICE.md)、[ANGLEMEAN (486)–(488)](ANGLEMEAN.md)、[ALIGN (500)](ALIGN.md)、[TOPPOWER (527)–(528)](TOPPOWER.md)、[POWERSTRIP (681)](POWERSTRIP.md)、[RADICAL (690)、(694)](RADICAL.md)、[TWOINDICES (542)](TWOINDICES.md)、[LAYERSHAPE (598)](LAYERSHAPE.md)、[ORDERLOAD (727)](ORDERLOAD.md)、[TOPLINES §§1–7](TOPLINES.md)、[FOURGROUPS §§1–6](FOURGROUPS.md)、[OUTERSHAPE §§1–5](OUTERSHAPE.md)、[ZEROFRONT §§1–5](ZEROFRONT.md) 和 [ACROSS §§1–4](ACROSS.md) 的额外删除，得到尚未付款的零型、非零型标志 $\chi_{0p},\chi_{1p}$。零型还要求 $(3^{c_1}5^{c_2})^D=-1\bmod p$。只需看素数和实际阶。每种类型选一个有理数 $0\le u_{ip}\le\chi_{ip}$。
+1. 对每颗按 [BLEND §1](BLEND.md) 的三组删除规则，允许再选 [KERNELPRICE (463)–(464)](KERNELPRICE.md)、[RATIOPRICE (473)](RATIOPRICE.md)、[ANGLEMEAN (486)–(488)](ANGLEMEAN.md)、[ALIGN (500)](ALIGN.md)、[TOPPOWER (527)–(528)](TOPPOWER.md)、[POWERSTRIP (681)](POWERSTRIP.md)、[RADICAL (690)、(694)](RADICAL.md)、[TWOINDICES (542)](TWOINDICES.md)、[LAYERSHAPE (598)](LAYERSHAPE.md)、[ORDERLOAD (727)](ORDERLOAD.md)、[TOPLINES §§1–7](TOPLINES.md)、[FOURGROUPS §§1–6](FOURGROUPS.md)、[OUTERSHAPE §§1–5](OUTERSHAPE.md)、[ZEROFRONT §§1–5](ZEROFRONT.md)、[ACROSS §§1–4](ACROSS.md) 及本节后文明确列入同一预算的 (960)–(965)、(975)、(984)、(997)–(998)、(1017) 的额外删除，得到尚未付款的零型、非零型标志 $\chi_{0p},\chi_{1p}$。零型还要求 $(3^{c_1}5^{c_2})^D=-1\bmod p$。只需看素数和实际阶。每种类型选一个有理数 $0\le u_{ip}\le\chi_{ip}$。
 2. 按 (334)–(335) 算逐颗投影系数、一次和 $L$ 和每轮共同低位投影平方价 $G_q$。按 [SPREAD (325)](SPREAD.md) 算均值平方价 $M_{0q}$、非零条件方差价格 $B_{0q}$ 和零方向平方价 $Z_q$。方向由每个 $1<e\mid r$ 上 $9^{(D/e)x}=25^{(D/e)y}\bmod p$ 的原始解在同时乘单位下的类给出。将 $Z_q$ 的 $H(e)$ 换成 $j(e)$ 得 $Z'_q$。
 3. **命题**要求对每个 $n,c$ 存在第 1 步的份额，满足
 $$
@@ -104,6 +104,8 @@ $$
 [ZEROCELLS (996)–(1009)](ZEROCELLS.md) 在 (961) 的零型上先删共同方向中人数过多的整组，再剔除人数不够的单颗，新增检验内积小于 $2^{-500}$。末表不要求次序无关。写 $Q=q^{v_q(D)}$，必有 $\ell\nmid D,\ Q<X^{.251033}$，且某个 $d\mid D/Q$ 在同组满足 $X^{.747330}<d N<X^{.751033}$，同阶人数 $>QX^{-.001033}$，$dQ<X^{.252670}$ 或 $d>X^{.247330}$。给定任一 $v\ge1$，其中含 $dv$ 且模 $dv$ 为某个指定方向的比例 $<X^{.003702}/v$。本步 (999) 和 (977) 的域相同；方向计数另用两族 $(Qd,u,u),u\mid d$、$(a'Qd,u,u),u\mid a'd$ 及 $(\ell,\ell,\ell)$。重放用 python3 -I -B -S code/zerocells.py。
 
 [DIRECTIONGAP (1010)–(1016)](DIRECTIONGAP.md) 在 (998) 的同一预算标记约数。$Q\ge X^{.010680}$ 为二次或更高 top 幂而 $d\le X^{.247330}$ 时，$k/(k,Q)<X^{.252670}/Q$。若 $d\le X^{.244195}$，则 $D/(Qd)$ 去掉 $d$ 的素因子、$2^{L-13-\lceil\log_2(L+1)\rceil}$ 内的素因子及本组删前指定的至多 $j/2^{20}$ 个素因子（全幂）后，仍必须超过 $X^{.494194}$。新增的混合分裂用两族 $(Qduv^2,t,t),\ t\mid du$ 及 $(Qdn,t,t),\ t\mid d$，其中 $uv^2,n\mid D/(Qd)$。重放用 python3 -I -B -S code/directiongap.py。
+
+[OUTSIDERAD (1017)–(1029)](OUTSIDERAD.md) 允许按分裂模数 $m$ 给 $a\mid M/m$ 单独分配随 $m$ 而变的权，总检验价小于 $2^{-500}$。所用 (255) 两域仅 $(ma,u,u),(mat,u,u)$，$u\mid m,\ t\le X^{1/12}$。在 (961) 中，不论 $d$ 大小，$D$ 的不同素因子之积都大于 $X^{.5-2^{-99}}$，还要避开 (1024) 的联合区间。在 (950) 两种非零配置，$n=(h,g)$ 去掉至多一个素数平方后为 $n_0$，$n_0/\operatorname{rad}n_0<X^{.000626}$。例外只在八颗、$q\mid k$ 时可能，且该素数在 $(X^{.097163},q)$。检查用 python3 -I -B -S code/outsiderad.py。
 
 [ZEROFRONT (908)–(918)](ZEROFRONT.md) 在 (336) 中还可执行两项零型删除，合计不超过 (486)–(488) 原有的 .00000141 额度。置 $L=\lfloor\log_2 j\rfloor$。当 $j\ge2^{28}$，$C\le X^{1/4-2^{16}(L+1)/j}$ 且有 $u\mid C,\ \sqrt C\le u\le X^{.135}$ 时可删除。当 $j\ge2^{1000000}$，在 $C\le X^{1/4+2^{-983700}/(L+1)^2}$ 内，未付者只能为 $C=\ell a$，$\ell$ 为素数，$a<X^{.000001}$，$P^+(p-1)<X^{.250001}$。这两项只针对零型。
 

@@ -1,0 +1,3 @@
+constants PASS b 244 loss scaled 1e12 up 835198046 local ratios 4999
+priors [('box', 62500), ('charged', 971), ('overlap', 114)]
+sample 100000 buckets 10183 [('Hsmall', 9076), ('bad', 2510), ('groups', 8130), ('labels', 4807), ('mixed', 8167), ('multiple', 536), ('overlap', 1220), ('trials', 20589)]
