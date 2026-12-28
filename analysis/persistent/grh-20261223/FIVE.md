@@ -317,3 +317,28 @@ python3 -I -B -S code/gateprice.py mid 256 44 9 50 -1 -1 | cmp - code/receipts/m
 bash code/halfstage.sh save 44 14 50
 sha256sum -c code/receipts/mid_44_14_50.s1.sha256
 ~~~
+
+第二段读取时检验散列和前段全部行相同，CPU 3860.25 秒，墙钟 6518.437 秒。$586302$ 个初始点，约数访问 $455008137$ 次。第二套有 132497580 次非均匀选择，移动次数 2259899564，465146 个初始状态严格改进。加初始尾以前，两上整值是 $.035933970183174$ 和 $.034013531026600$，节约向下 $.001920439156574$。
+
+由原 (886)、(857)，parity 10 两个方案已可在 $T=0$ 通过。由 [DEEPFIVE (1140)–(1143)](DEEPFIVE.md) 两个方案各可取 $T=.0008$。这一步仍假设该行对应余表对所有有限截断通过，GRH 原文和使用点同 §1、DEEPFIVE §1。旧估计使用相同的真实素数条件和 (808)，没有混用两种 $T$。
+
+|初始价格|分段|$T$|$R'$ 方案上界|$R_M$ 方案上界|
+|---|---:|---:|---:|---:|
+|(886)|16|0|.039979655845864|.039962166261687|
+|(886)|256|0|.039977178565642|.039959714452615|
+|(1143)|16|.0008|.039985910257592|.039968356789053|
+|(1143)|256|.0008|.039981912567721|.039964400952333|
+
+先备好 §5.5 的 rotmean_2_44 和 DEEPFIVE §5 所需的格子收据。
+
+~~~sh
+bash code/halfstage.sh load 44 14 50
+cmp .work/mid_44_14_50.txt code/receipts/mid_44_14_50.txt
+python3 -I -B -S code/midcheck.py 44 14 50 | cmp - code/receipts/midcheck_44_14_50.txt
+python3 -I -B -S code/firsteight.py .work/combined_old_44_14_50.txt | cmp - code/receipts/pricecombined_old_44_14_50.txt
+python3 -I -B -S code/gatecheck.py 44 14 50 | cmp - code/receipts/gatecheck_44_14_50.txt
+python3 -I -B -S code/gateprice.py mid 16 44 14 50 | cmp - code/receipts/findmid_44_14_50.txt
+python3 -I -B -S code/gateprice.py mid 256 44 14 50 0 0 | cmp - code/receipts/midprice_44_14_50.txt
+python3 -I -B -S code/deepprice.py mid 16 44 14 50 | cmp - code/receipts/deep16_44_14_50.txt
+python3 -I -B -S code/deepprice.py mid 256 44 14 50 8 8 | cmp - code/receipts/deep256_44_14_50.txt
+~~~
