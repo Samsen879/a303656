@@ -36,7 +36,7 @@ $$
 $$
 $\delta_q=1/4$ 对 $q\le31$，其余为 $1/2$。$I(r)=\prod_{\ell\mid r,\ \ell\ {\rm prime}}(1-\delta_\ell)^{-1}$，$\kappa_q=1/(4\delta_q(1-\delta_q))$。
 
-1. 对每颗按 [BLEND §1](BLEND.md) 的三组删除规则，允许再选 [KERNELPRICE (463)–(464)](KERNELPRICE.md)、[RATIOPRICE (473)](RATIOPRICE.md)、[ANGLEMEAN (486)–(488)](ANGLEMEAN.md)、[ALIGN (500)](ALIGN.md)、[TOPPOWER (527)–(528)](TOPPOWER.md)、[POWERSTRIP (681)](POWERSTRIP.md)、[RADICAL (690)、(694)](RADICAL.md)、[TWOINDICES (542)](TWOINDICES.md)、[LAYERSHAPE (598)](LAYERSHAPE.md)、[ORDERLOAD (727)](ORDERLOAD.md) 和 [TOPLINES §§1–7](TOPLINES.md) 的额外删除，得到尚未付款的零型、非零型标志 $\chi_{0p},\chi_{1p}$。零型还要求 $(3^{c_1}5^{c_2})^D=-1\bmod p$。只需看素数和实际阶。每种类型选一个有理数 $0\le u_{ip}\le\chi_{ip}$。
+1. 对每颗按 [BLEND §1](BLEND.md) 的三组删除规则，允许再选 [KERNELPRICE (463)–(464)](KERNELPRICE.md)、[RATIOPRICE (473)](RATIOPRICE.md)、[ANGLEMEAN (486)–(488)](ANGLEMEAN.md)、[ALIGN (500)](ALIGN.md)、[TOPPOWER (527)–(528)](TOPPOWER.md)、[POWERSTRIP (681)](POWERSTRIP.md)、[RADICAL (690)、(694)](RADICAL.md)、[TWOINDICES (542)](TWOINDICES.md)、[LAYERSHAPE (598)](LAYERSHAPE.md)、[ORDERLOAD (727)](ORDERLOAD.md)、[TOPLINES §§1–7](TOPLINES.md)、[FOURGROUPS §§1–6](FOURGROUPS.md)、[ZEROFRONT §§1–5](ZEROFRONT.md) 和 [ACROSS §§1–4](ACROSS.md) 的额外删除，得到尚未付款的零型、非零型标志 $\chi_{0p},\chi_{1p}$。零型还要求 $(3^{c_1}5^{c_2})^D=-1\bmod p$。只需看素数和实际阶。每种类型选一个有理数 $0\le u_{ip}\le\chi_{ip}$。
 2. 按 (334)–(335) 算逐颗投影系数、一次和 $L$ 和每轮共同低位投影平方价 $G_q$。按 [SPREAD (325)](SPREAD.md) 算均值平方价 $M_{0q}$、非零条件方差价格 $B_{0q}$ 和零方向平方价 $Z_q$。方向由每个 $1<e\mid r$ 上 $9^{(D/e)x}=25^{(D/e)y}\bmod p$ 的原始解在同时乘单位下的类给出。将 $Z_q$ 的 $H(e)$ 换成 $j(e)$ 得 $Z'_q$。
 3. **命题**要求对每个 $n,c$ 存在第 1 步的份额，满足
 $$
@@ -77,6 +77,13 @@ $$
        \log_XY_p>1/5-2^{14}(1+\lfloor\log_2j\rfloor)/j.
 $$
 此时在 $\log_XY_p\le.20005$ 内只留 (919) 的非零型，$AB$ 须分成四组且各组乘积都在 (919) 的窄区间。新增 GRH 只用 (3) 的两族 $(mf,u,v)$、$(qd,q,1)$、$(q[d,\ell],\ell,1)$、$(a,u,v)$ 及交换两根。前者 $m=[u,v]$，第二、三者在 $d\mid r$ 的同轮人数上用，最后者按最小两颗大因子之积 $a=uv$ 求和。判定范围及逐项检验见该文 §§3–6，可运行 python3 -I -B -S code/fourgroups.py。
+
+[SPENT (934)](SPENT.md) 把先行轮实际平方费用 (767) 用到两轴的条件平均。对 $muv(X/m)^{1/A_0}\le\sqrt X/(60\log X)$ 的分裂组保留 $1/\log X$，代价为 $2^{60\cdot 2^{2A_0+2}}I(m)^2\sqrt{m_0}$，$m_0$ 是 $m$ 在 $(X/m)^{1/(A_0+1)}$ 以内的完整素数幂之积。只在 (940) 对两族 $(ma,u,v)$ 使用 GRH，$a\le(X/m)^{1/A_0}$。[ACROSS (943)](ACROSS.md) 在每组取 $A_0=9$、$m=[u,v]$，从 $j\ge2^{128}$ 起还可要求所有未付者有
+$$
+  \log_XY_p>\frac15+\frac{8}{5j}
+      \left(L-3\lceil\log_2(L+1)\rceil-2^{26}\right),\qquad L=\lfloor\log_2j\rfloor .
+$$
+在 $L\ge67108945$ 这已含临界点 $1/5$。不影响此前额度。重放用 python3 -I -B -S code/spent.py 和 python3 -I -B -S code/across.py。
 
 [ZEROFRONT (908)–(918)](ZEROFRONT.md) 在 (336) 中还可执行两项零型删除，合计不超过 (486)–(488) 原有的 .00000141 额度。置 $L=\lfloor\log_2 j\rfloor$。当 $j\ge2^{28}$，$C\le X^{1/4-2^{16}(L+1)/j}$ 且有 $u\mid C,\ \sqrt C\le u\le X^{.135}$ 时可删除。当 $j\ge2^{1000000}$，在 $C\le X^{1/4+2^{-983700}/(L+1)^2}$ 内，未付者只能为 $C=\ell a$，$\ell$ 为素数，$a<X^{.000001}$，$P^+(p-1)<X^{.250001}$。这两项只针对零型。
 
