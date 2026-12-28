@@ -36,7 +36,7 @@ $$
 $$
 $\delta_q=1/4$ 对 $q\le31$，其余为 $1/2$。$I(r)=\prod_{\ell\mid r,\ \ell\ {\rm prime}}(1-\delta_\ell)^{-1}$，$\kappa_q=1/(4\delta_q(1-\delta_q))$。
 
-1. 对每颗按 [BLEND §1](BLEND.md) 的三组删除规则，允许再选 [KERNELPRICE (463)–(464)](KERNELPRICE.md)、[RATIOPRICE (473)](RATIOPRICE.md)、[ANGLEMEAN (486)–(488)](ANGLEMEAN.md)、[ALIGN (500)](ALIGN.md)、[TOPPOWER (527)–(528)](TOPPOWER.md)、[POWERSTRIP (681)](POWERSTRIP.md)、[RADICAL (690)、(694)](RADICAL.md)、[TWOINDICES (542)](TWOINDICES.md)、[LAYERSHAPE (598)](LAYERSHAPE.md)、[ORDERLOAD (727)](ORDERLOAD.md)、[TOPLINES §§1–7](TOPLINES.md)、[FOURGROUPS §§1–6](FOURGROUPS.md)、[OUTERSHAPE §§1–5](OUTERSHAPE.md)、[ZEROFRONT §§1–5](ZEROFRONT.md)、[ACROSS §§1–4](ACROSS.md) 及本节后文明确列入同一预算的 (960)–(965)、(975)、(984)、(997)–(998)、(1017)、(1048)–(1049)、(1053) 的额外删除，得到尚未付款的零型、非零型标志 $\chi_{0p},\chi_{1p}$。零型还要求 $(3^{c_1}5^{c_2})^D=-1\bmod p$。只需看素数和实际阶。每种类型选一个有理数 $0\le u_{ip}\le\chi_{ip}$。
+1. 对每颗按 [BLEND §1](BLEND.md) 的三组删除规则，允许再选 [KERNELPRICE (463)–(464)](KERNELPRICE.md)、[RATIOPRICE (473)](RATIOPRICE.md)、[ANGLEMEAN (486)–(488)](ANGLEMEAN.md)、[ALIGN (500)](ALIGN.md)、[TOPPOWER (527)–(528)](TOPPOWER.md)、[POWERSTRIP (681)](POWERSTRIP.md)、[RADICAL (690)、(694)](RADICAL.md)、[TWOINDICES (542)](TWOINDICES.md)、[LAYERSHAPE (598)](LAYERSHAPE.md)、[ORDERLOAD (727)](ORDERLOAD.md)、[TOPLINES §§1–7](TOPLINES.md)、[FOURGROUPS §§1–6](FOURGROUPS.md)、[OUTERSHAPE §§1–5](OUTERSHAPE.md)、[ZEROFRONT §§1–5](ZEROFRONT.md)、[ACROSS §§1–4](ACROSS.md) 及本节后文明确列入同一预算的 (960)–(965)、(975)、(984)、(997)–(998)、(1017)、(1048)–(1049)、(1053)、(1090) 的额外删除，得到尚未付款的零型、非零型标志 $\chi_{0p},\chi_{1p}$。零型还要求 $(3^{c_1}5^{c_2})^D=-1\bmod p$。只需看素数和实际阶。每种类型选一个有理数 $0\le u_{ip}\le\chi_{ip}$。
 2. 按 (334)–(335) 算逐颗投影系数、一次和 $L$ 和每轮共同低位投影平方价 $G_q$。按 [SPREAD (325)](SPREAD.md) 算均值平方价 $M_{0q}$、非零条件方差价格 $B_{0q}$ 和零方向平方价 $Z_q$。方向由每个 $1<e\mid r$ 上 $9^{(D/e)x}=25^{(D/e)y}\bmod p$ 的原始解在同时乘单位下的类给出。将 $Z_q$ 的 $H(e)$ 换成 $j(e)$ 得 $Z'_q$。
 3. **命题**要求对每个 $n,c$ 存在第 1 步的份额，满足
 $$
@@ -104,6 +104,8 @@ $$
 **统一的更早起点。** [EARLYFIFTH (1053)–(1065)](EARLYFIFTH.md) 从 $j\ge2^{62}$ 起已付 $Y\le X^{1/5}$ 的全部标签。五颗用 (1057) 的真最大公因数和 19 次约数矩，四组用 (1060) 的较短商；费用 $<2^{-300}+.0000000032$，分别在 FRONT §3.2 末笔和第三笔内。新增 GRH 都是两域，(1055) 的 $(mf,u,v)$，(925) 的 $(qd,q,1),(q[d,\ell],\ell,1)$ 和交换两根，(1059) 的 $(a,u,v)$，(1060) 的 $(mt,u,v)$，精确范围见该文 §§1、3–5。重放用 python3 -I -B -S code/earlyfifth.py。
 
 [HIGHHISTORY (1076)–(1083)](HIGHHISTORY.md) 在短约数平均下给每个实阶 $R\ge2$ 的放大倍数矩上界。若 $r_p\mid N_p B_p$，$\log N_p\le H$，$B_p$ 仅含至多 $w$ 个不同的 $>e^{H/g_*}$ 的素数，且 (1076) 对 $N_p$ 成立，则 $(T^{-1}\sum_p w_p ((M_p/F_p)P_p)^R)^{1/R}\le 2^{w+g_*+2^{(A_*+2)R+2A_*+5}}$。使用 (933)、(1037)，本条无 GRH。重放用 python3 -I -B -S code/highhistory.py。
+
+[同文 §§5–6 (1084)–(1092)](HIGHHISTORY.md) 在 (950) 的两种配置上用两域 $(ma,u,v)$，$uv$ 为四个组积的最大值，$m=[u,v]$，$a$ 为 (1076) 的短约数，其余 GRH 同 (950)、(1053)。当 $j\ge2^{262}$、$L=\lfloor\log_2 j\rfloor$，每窗可再付任一批 $.2<x\le.201$ 的该类非零型，只要人数不超过 $X^{.798988}$，或 $\sum Y_p\le2^{-100}X^{1-.00318/L}/(j(L+1)^2)$，更一般可用 (1090)。全部价格 $<2^{-103}$，属于 FRONT §3.2 末笔。没有证明余表全体过线。固定幂次 2 至 5 的 $k_R$ 可取 41、129、500、2171，重放用 python3 -I -B -S code/higheuler.py 及 python3 -I -B -S code/highapply.py。
 
 [AXISDIV (1066)–(1068)](AXISDIV.md) 给出另一条充分条件。令 $J=2^{62}$，先用同一额度检验前缀端点到 $2^J$ 的 (336)，再要求每个 $j\ge J,\ X=2^j$ 满足
 $$
