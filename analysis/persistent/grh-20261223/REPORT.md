@@ -270,6 +270,8 @@ $$
 
 [ZEROFRONT §§2–4](ZEROFRONT.md) 对零型取 (286) 两项的反面，按 $C$ 因子分成单大素数和两颗相近素数。先在 $u\mid C$ 上取 $I(D)^{12/11}$ 的条件矩，保留 $D$ 最小的 $\lfloor\omega(D)/11\rfloor$ 个素因子，用 $(ud,u,u)$ 的两族 GRH。再在极窄带内固定 $u=\ell_1 a$，用 (478) 保留真实历史，按 $\ell_1$ 的短区间求和，只调用 (482) 的 $m=u w [a',b'], v\mid ue'$ 两族 $(m,v,v)$。两段额外价格各低于 $2^{-210}$。
 
+[LOGSPLIT (1144)–(1149)](LOGSPLIT.md) 对同一奇数三元组的两域使用 (7) 的原权和除以自变量的权。由一族 (8) 的正积分，若 $V=\log X\ge20,\ d=uv\varphi(m)\le\sqrt X/(60V)$，则该窗中 (3) 的惰性素数个数至多 $.5322X/(dV)$，其 $1/(p-1)$ 之和至多 $.3691/(dV)$。两项在 5100 个实窗均通过数值检验。此处的 GRH 仅为 §2 指定两族中给定的 $(m,u,v)$。
+
 ### 4.2 后续蕴涵的精确范围
 
 采用 Wave 3 b8c83cdd85da440eb3ee5064b83f94a16f4ab3fa 的 [W 模型](../../wave3/W/A303656-Wave3.tex)。在 $\widehat{\mathbb Z}$ 上取独立 Haar 变量 $\alpha,\beta,U_0,V_0$，令 $T_b(\gamma)$ 在 $p\ne b$ 的 $p^k$ 坐标为 $b^{\gamma\bmod\operatorname{ord}_{p^k} b}$，在 $b$ 坐标为 0。令 $\rho$ 为 $T_3(\alpha)+T_5(\beta)+U_0^2+V_0^2$ 的分布，$f_m(a)=\pi m\rho(a+m\widehat{\mathbb Z}),\ f_\infty=\pi\,d\rho/dH$，$H$ 为 Haar 概率。所有素数共用这两个指数。
