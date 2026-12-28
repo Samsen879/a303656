@@ -143,3 +143,30 @@ for a in 128 256 512 1024 2048 4095; do
 done
 python3 -I -B -S code/cashsample.py | cmp - code/receipts/cashsample.txt
 ~~~
+
+### 5.2 逐颗定价的 16 个旧窗（P-GRH-84 续，FINITE COMPUTATION）
+
+以 (1635) 和紧接着的倒数权版本的各自条件取和。下表每列只上整，完整下端、上端、人数及极值见 [firsttest0_1.txt](code/receipts/firsttest0_1.txt)。$j=23$ 仍从 $10^7$ 开始。
+
+|$j$|$\sum C/X^{5/6}$|$\sum\sqrt P/X^{11/12}$|$X^{1/6}\sum 1/D$|$X^{1/12}\sum1/\sqrt{hg}$|
+|---:|---:|---:|---:|---:|
+|23|.015152252|.078981948|.019542401|.102022621|
+|24|.017802239|.090556848|.024827001|.126216334|
+|25|.017427142|.083522285|.024343044|.117245580|
+|36|.012037318|.029905452|.016698812|.041838636|
+|37|.011751993|.027087795|.016337160|.037892022|
+|38|.011484799|.024632864|.015946489|.034454026|
+
+四列各自上界的最大值均在 $j=24$。从全部 10575634156 颗按同一段重新计算。第一列按原 $C$ 整数相加，后三列用 §5.1 所述格。逐窗检查两个标志人数与并集，并核 (1609) 和 (1627) 两份旧表未变。在这个范围 $X<10^{12}$，$C^6>X$ 蕴涵 $10000P^2>M$。最后一步只检查上述 16 个缩小窗，不涉及 $j\ge256$。两批 wall 为 156.874、1396.3 秒，CPU 为 41.6626、379.217 秒，峰值各 1800 KiB。
+
+~~~sh
+set -euo pipefail
+for bounds in "0 32" "32 256"; do
+  set -- $bounds
+  bash code/rowsold.sh "$1" "$2"
+  f="rowsold_$1_$2"
+  cmp ".work/$f.fees" "code/receipts/oldprice_$1_$2.fees"
+  for z in rows cash; do cmp ".work/$f.$z" "code/receipts/$f.$z"; done
+done
+python3 -I -B -S code/firsttest.py 0 1 | cmp - code/receipts/firsttest0_1.txt
+~~~
