@@ -36,7 +36,7 @@ $$
 $$
 $\delta_q=1/4$ 对 $q\le31$，其余为 $1/2$。$I(r)=\prod_{\ell\mid r,\ \ell\ {\rm prime}}(1-\delta_\ell)^{-1}$，$\kappa_q=1/(4\delta_q(1-\delta_q))$。
 
-1. 对每颗按 [BLEND §1](BLEND.md) 的三组删除规则，允许再选 [KERNELPRICE (463)–(464)](KERNELPRICE.md)、[RATIOPRICE (473)](RATIOPRICE.md)、[ANGLEMEAN (486)–(488)](ANGLEMEAN.md)、[ALIGN (500)](ALIGN.md)、[TOPPOWER (527)–(528)](TOPPOWER.md)、[POWERSTRIP (681)](POWERSTRIP.md)、[RADICAL (690)、(694)](RADICAL.md)、[TWOINDICES (542)](TWOINDICES.md)、[LAYERSHAPE (598)](LAYERSHAPE.md)、[ORDERLOAD (727)](ORDERLOAD.md)、[TOPLINES §§1–7](TOPLINES.md)、[FOURGROUPS §§1–6](FOURGROUPS.md)、[ZEROFRONT §§1–5](ZEROFRONT.md) 和 [ACROSS §§1–4](ACROSS.md) 的额外删除，得到尚未付款的零型、非零型标志 $\chi_{0p},\chi_{1p}$。零型还要求 $(3^{c_1}5^{c_2})^D=-1\bmod p$。只需看素数和实际阶。每种类型选一个有理数 $0\le u_{ip}\le\chi_{ip}$。
+1. 对每颗按 [BLEND §1](BLEND.md) 的三组删除规则，允许再选 [KERNELPRICE (463)–(464)](KERNELPRICE.md)、[RATIOPRICE (473)](RATIOPRICE.md)、[ANGLEMEAN (486)–(488)](ANGLEMEAN.md)、[ALIGN (500)](ALIGN.md)、[TOPPOWER (527)–(528)](TOPPOWER.md)、[POWERSTRIP (681)](POWERSTRIP.md)、[RADICAL (690)、(694)](RADICAL.md)、[TWOINDICES (542)](TWOINDICES.md)、[LAYERSHAPE (598)](LAYERSHAPE.md)、[ORDERLOAD (727)](ORDERLOAD.md)、[TOPLINES §§1–7](TOPLINES.md)、[FOURGROUPS §§1–6](FOURGROUPS.md)、[OUTERSHAPE §§1–5](OUTERSHAPE.md)、[ZEROFRONT §§1–5](ZEROFRONT.md) 和 [ACROSS §§1–4](ACROSS.md) 的额外删除，得到尚未付款的零型、非零型标志 $\chi_{0p},\chi_{1p}$。零型还要求 $(3^{c_1}5^{c_2})^D=-1\bmod p$。只需看素数和实际阶。每种类型选一个有理数 $0\le u_{ip}\le\chi_{ip}$。
 2. 按 (334)–(335) 算逐颗投影系数、一次和 $L$ 和每轮共同低位投影平方价 $G_q$。按 [SPREAD (325)](SPREAD.md) 算均值平方价 $M_{0q}$、非零条件方差价格 $B_{0q}$ 和零方向平方价 $Z_q$。方向由每个 $1<e\mid r$ 上 $9^{(D/e)x}=25^{(D/e)y}\bmod p$ 的原始解在同时乘单位下的类给出。将 $Z_q$ 的 $H(e)$ 换成 $j(e)$ 得 $Z'_q$。
 3. **命题**要求对每个 $n,c$ 存在第 1 步的份额，满足
 $$
@@ -84,6 +84,8 @@ $$
       \left(L-3\lceil\log_2(L+1)\rceil-2^{26}\right),\qquad L=\lfloor\log_2j\rfloor .
 $$
 在 $L\ge67108945$ 这已含临界点 $1/5$。不影响此前额度。重放用 python3 -I -B -S code/spent.py 和 python3 -I -B -S code/across.py。
+
+从 $j\ge2^{262}$ 起，[OUTERSHAPE (950)–(955)](OUTERSHAPE.md) 把 $\log_XY_p\le.201$ 的未付者限为两型，且 $q\Vert D$。除小于 $X^{.00084}$ 的因子外，$AB$ 须为八颗不同的 $X^{.097}$ 至 $X^{.1011}$ 间素数的乘积，或两轴共有一颗约 $X^{.1}$ 的素数、另有三颗约 $X^{.2}$ 的素数。该文 §3 只用 (3) 的两族 $(Qd,q,1),(Q[d,\ell],\ell,1)$ 及交换两根和 $(Q[d,\ell_0],\ell_0,\ell_0)$，$Q$ 为完整 top 幂。重放用 python3 -I -B -S code/outershape.py。两种形状还没有全部付清。
 
 [ZEROFRONT (908)–(918)](ZEROFRONT.md) 在 (336) 中还可执行两项零型删除，合计不超过 (486)–(488) 原有的 .00000141 额度。置 $L=\lfloor\log_2 j\rfloor$。当 $j\ge2^{28}$，$C\le X^{1/4-2^{16}(L+1)/j}$ 且有 $u\mid C,\ \sqrt C\le u\le X^{.135}$ 时可删除。当 $j\ge2^{1000000}$，在 $C\le X^{1/4+2^{-983700}/(L+1)^2}$ 内，未付者只能为 $C=\ell a$，$\ell$ 为素数，$a<X^{.000001}$，$P^+(p-1)<X^{.250001}$。这两项只针对零型。
 

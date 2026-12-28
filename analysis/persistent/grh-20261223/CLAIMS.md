@@ -1184,12 +1184,12 @@ Lane / sub-task / target: A / 分裂和低位二阶矩 / N-COND
 Headline (one sentence): 保留共同轴阶中的 top 幂，扩大原第六行的删除条件而总价仍为 .001642。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): (285)–(287) 及 POWER §2 全表，特别在 $j\ge2^{262},\ D>300001,\ C\le D,\ q\ge D^{.931}$ 的非零类型可不限轴比一并删除，零类型在 $R_p\le D^{.33}$ 时无需 q 条件。 由 (286) 得 (901)–(907)，未付 $Y>X^{x_0}$，$x_0$ 趋向 3/16，$Y\le X^{x_5}$ 只余二三分配的五个不同大素因子。 FOURGROUPS (919)–(932) 删除 (902) 整段，另付小于 2^−200，j≥2^128 时未付 x>.2−2^14(L+1)/j。
+Exact statement(s): (285)–(287) 及 POWER §2 全表，特别在 $j\ge2^{262},\ D>300001,\ C\le D,\ q\ge D^{.931}$ 的非零类型可不限轴比一并删除，零类型在 $R_p\le D^{.33}$ 时无需 q 条件。 由 (286) 得 (901)–(907)，未付 $Y>X^{x_0}$，$x_0$ 趋向 3/16，$Y\le X^{x_5}$ 只余二三分配的五个不同大素因子。 FOURGROUPS (919)–(932) 删除 (902) 整段，另付小于 2^−200，j≥2^128 时未付 x>.2−2^14(L+1)/j。 j≥2^262，x≤.201 只留 (950) 后两种非零型，q∥D。
 Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 固定 schedule C、任意固定 parity、逐素固定目标及同一全体历史，删除条件限 $j\ge2^{15},\ D>300001$。 (901) 起还执行 (215) 第四行，按 (896) 定义 Y，(901) 的 s,e 用 (216)。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4)、(12)，P-GRH-13、14、24、39、42、54、55。 (923)、(925)、(931) 用 P-GRH-03。
-Proof location (section numbers of this report): POWER.md §§1–3。 FIVEFACTORS.md §§1–4。 FOURGROUPS.md §§1–6。
-Most fragile step: 第二分支直接在 (46) 用条件二阶矩，保留 $q\nmid d$，对所有窗只应用一次 (47)。 对 k 的所有子积分别在两个指标都带 C 与都不带 C 时使用 (905)，再借 q 排除单颗越界。 (927) 中 q 不整除 k 时，额外的 q 必须由 n/(n,d) 抵消。
-Numerical checks done (what, code location, result): code/power.py，有理端点、1045 颗最短关系及 11066 个真实投影均通过。 fivefactors.py 复核 15 行、143877 个子积、93632 个网格状态。 fourgroups.py 的 53369 个网格状态、8044 个有序项和 106476 个投影通过。
+Proof location (section numbers of this report): POWER.md §§1–3。 FIVEFACTORS.md §§1–4。 FOURGROUPS.md §§1–6。 OUTERSHAPE.md §§1–5。
+Most fragile step: 第二分支直接在 (46) 用条件二阶矩，保留 $q\nmid d$，对所有窗只应用一次 (47)。 对 k 的所有子积分别在两个指标都带 C 与都不带 C 时使用 (905)，再借 q 排除单颗越界。 (927) 中 q 不整除 k 时，额外的 q 必须由 n/(n,d) 抵消。 (954) 只在 q 不整除 k 的第二类用共同素因子计数。
+Numerical checks done (what, code location, result): code/power.py，有理端点、1045 颗最短关系及 11066 个真实投影均通过。 fivefactors.py 复核 15 行、143877 个子积、93632 个网格状态。 fourgroups.py 的 53369 个网格状态、8044 个有序项和 106476 个投影通过。 outershape.py 逐行核指数，四种幂次和 9803 个共同分裂键通过。
 What this does NOT show: 新增删除只用于原 (12)。不推出 T，尚未界 (919) 及更大指标的全部费用。
 Inputs still missing for the target: (274) 在新增删除外的算术估计。
 Suggested target status: PARTIAL
