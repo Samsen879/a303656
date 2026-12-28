@@ -63,9 +63,9 @@ def first(Y,B,R):
             A[i][t]=A[i][t+1]+p[i]-(p[i-1] if i else 0)
     return A
 
-def choose(J):
-    Y,B,R,T,late=files(J)
-    lo,hi=outer(J,Y)
+def choose(J,*,inputs=None,outer_prices=None,last_price=None):
+    Y,B,R,T,late=files(J) if inputs is None else inputs
+    lo,hi=outer(J,Y) if outer_prices is None else outer_prices
     A0=first(Y,B,R)
     U=[[0]*len(Y)]
     for l,h in zip(B,B[1:]):
@@ -104,7 +104,7 @@ def choose(J):
         z=[i for i,f in enumerate(sel) if f<=k]
         if z:pay+=min(r[max(z):])
     assert pay+rootup(lo[sel[0]])==sum(a[k] for a,k in zip(A0,sel))
-    right=sum(far7(J))
+    right=sum(far7(J)) if last_price is None else last_price
     # The very small top contribution for medium and large C is <1e-24.
     smallsum=sq(F(lo[sel[0]],Z))
     large=sq(F(square,Z))
