@@ -40,10 +40,10 @@ def price(J,growth):
     h=max(F('2.564'),pw(121*9-4*J,72))
     amount=5*h*pw(10-J,9)*growth/(1-pw(-1,10))
     return ceil(amount*10**8)
-def run(name,dim=(256,512,1024,2048,2560),sig=9,last=None):
+def run(name,dim=(256,512,1024,2048,2560),sig=9,last=None,label='both'):
     j,m,y,g,b,w,u=map(int,name.split('_'))
     assert 224<=j<288 and w==4 and 28<=m<=80 and G%m==0 and 4<=y<=10
-    Y,B,R,m1,late=files(j,True)
+    Y,B,R,m1,late=files(j,True,label)
     assert Y[0]==4*y and m==m1 and j*20-1815>14*G
     V=cost(name)
     if last is not None:

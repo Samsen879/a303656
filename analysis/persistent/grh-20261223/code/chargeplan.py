@@ -18,10 +18,10 @@ from blend import b,sq,root
 Z=10**28
 assert out==Z
 
-def files(J,both=False):
+def files(J,both=False,label='both'):
     def lines(name):
         return (root/(name+str(J)+'.txt')).read_text().splitlines()
-    C=lines('both' if both else 'charged')
+    C=lines(label if both else 'charged')
     assert C[0]=='charged constants PASS'
     j,m,y,g,e=map(int,C[1].split()[1::1][:3]+C[1].split()[5::2])
     assert (j,g,e)==(J,120,Z) and (both or m==40)

@@ -158,9 +158,10 @@ def cell(T,j,l,h,B):
         assert 2*r>=p
         return v+top(v*515*inv(l),1000*S)
     return v
-def run(J,m,y,both=False):
+def run(J,m,y,both=False,*,source=None):
     assert (224<=J<288 if both else 288<=J<=352) and G%m==0
-    T=Edge(both)
+    T=Edge(both) if source is None else source
+    get=(lambda j,l,h,b:cell(T,j,l,h,b)) if source is None else T.row
     print('parameters',J,m,y,'grid',G,'scale',out)
     # k/4 is the left endpoint at j=J. Tail k>=56 gets no top restriction.
     bands=(18,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,0)
@@ -172,7 +173,7 @@ def run(J,m,y,both=False):
             l=k*G//4+(j-J)*(G//m)
             h=l+G//4
             for i,b in enumerate(bands):
-                a[i]+=cell(T,j,l,h,b)
+                a[i]+=get(j,l,h,b)
         q.append(a)
         print('row',k,*a,flush=True)
     tail=0
@@ -184,7 +185,7 @@ def run(J,m,y,both=False):
         z=0
         while t<stop:
             h=min(stop,t+inc)
-            z+=cell(T,j,t,h,0)
+            z+=get(j,t,h,0)
             t=h
         tail+=z
         if (j-J)%32==0:print('tail j',j,z)
