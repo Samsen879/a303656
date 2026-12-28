@@ -1814,12 +1814,12 @@ Lane / sub-task / target: A / 大素数共同指标与分裂计数的极限 / N-
 Headline (one sentence): 即使两轴阶逐颗超过 $p^{.67}$，保持混合分裂计数、大阶例外界和符号仍允许一大素指标的形式表每窗违反原 (12) 及扩张后的 (336)。
 Claim type: CONDITIONAL
 Polarity: NEGATIVE (toward a covering, or against a method)
-Exact statement(s): 每颗惰性素数 $p>2^J$ 同时固定一对非零局部值，替代 3、5，保留平方剩余符号。在 $x\ge2^{J+1}$ 保留 (255)、(256)、(492)、(201) 第一行的上、下界。对 $j\ge J$ 的每窗有 (510)–(511)，且有 (512) 的 parity 10 零型面板，原历史实际并集满足 (513) 的平方下界 $>X^{.0009}$。在 $j\ge J+1,n\ge j+1$ 时对任意份额 (336) 左端 $>X^{.00045}$，含 PRIMEINDEX §8 各项删除。 TRIM §2 构造两表保持彼此逐颗 C,D,q,r、(511)、(897) 及上述分裂界，两阶 >p^.45，改变 (1072) 可在 (1073) 超出 (1066)，去掉这批即通过。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 只在改动前使用真实两族 $(m,1,1)$ 及第一族 $(1,1,1)$。$J=2^{1000000},\ X=2^j$，$X<p\le 2X$，$j$ 为整数。采用 D-CRIT 原 schedule C、每颗固定目标、无其它标签。改后局部值不要求来自一对共同整数。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–6、10，P135 §2.1，P-GRH-03、54、55、75、85、92、96、100、109、110、120–122。 比较 P-GRH-126 的 (897)、(1066)，构造不依赖这两式的成立性。
-Proof location (section numbers of this report): PRIMEINDEX.md §§1–8，数值见 §9。 TRIM.md §§2、3。
-Most fragile step: 先为整组低位方向耦合保留一批单位位置，最后才同时将两个指数在大素指标上置零。(517) 保证所有 B_D 保持联合 Haar。(526) 必须两支都留下同阶块。
-Numerical checks done (what, code location, result): code/primeindex.py 检查 56 套筛、975 个投影、741 个子群、199 次整组取整、62084 个短关系方向、830340 个 fibre 点和 245106 个并集点，精确分数通过。 code/trim.py 核 1015 个配置和 36540 次幂关系。
+Exact statement(s): 每颗惰性素数 $p>2^J$ 同时固定一对非零局部值，替代 3、5，保留平方剩余符号。在 $x\ge2^{J+1}$ 保留 (255)、(256)、(492)、(201) 第一行的上、下界。对 $j\ge J$ 的每窗有 (510)–(511)，且有 (512) 的 parity 10 零型面板，原历史实际并集满足 (513) 的平方下界 $>X^{.0009}$。在 $j\ge J+1,n\ge j+1$ 时对任意份额 (336) 左端 $>X^{.00045}$，含 PRIMEINDEX §8 各项删除。 TRIM §2 构造两表保持彼此逐颗 C,D,q,r、(511)、(897) 及上述分裂界，两阶 >p^.45，改变 (1072) 可在 (1073) 超出 (1066)，去掉这批即通过。 PRODUCTSIEVE (1094) 真实位置每窗至少 $X/j^4$。在另一张局部表上有 (1095)–(1096)，含 (527)–(528)，取 $k=20$ 可逐颗超过 $p^{.70353}$。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 只在改动前使用真实两族 $(m,1,1)$ 及第一族 $(1,1,1)$。$J=2^{1000000},\ X=2^j$，$X<p\le 2X$，$j$ 为整数。采用 D-CRIT 原 schedule C、每颗固定目标、无其它标签。改后局部值不要求来自一对共同整数。 (1093)–(1103) 用 $k\ge18$ 整数，$\epsilon=2^{-k}$，把 $J$ 换成 $J_k=2^{2^{4k}}$，再用第一族 $(b,1,1)$（奇或二倍奇 $b$）推 (1098)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–6、10，P135 §2.1，P-GRH-03、54、55、75、85、92、96、100、109、110、120–122。 比较 P-GRH-126 的 (897)、(1066)，构造不依赖这两式的成立性。 乘积筛另用基线 HIGH §2.1、SMOOTH §1.1、P-GRH-30、P-GRH-124 的 (527)–(528) 数值检验形式。
+Proof location (section numbers of this report): PRIMEINDEX.md §§1–8，数值见 §9。 TRIM.md §§2、3。 PRODUCTSIEVE.md §§1–5。
+Most fragile step: 先为整组低位方向耦合保留一批单位位置，最后才同时将两个指数在大素指标上置零。(517) 保证所有 B_D 保持联合 Haar。(526) 必须两支都留下同阶块。 (1100) 中奇数投影、(1102) 中常数 4 与每对强制因子的总数归一化。
+Numerical checks done (what, code location, result): code/primeindex.py 检查 56 套筛、975 个投影、741 个子群、199 次整组取整、62084 个短关系方向、830340 个 fibre 点和 245106 个并集点，精确分数通过。 code/trim.py 核 1015 个配置和 36540 次幂关系。 code/productsieve.py 三盒 2253 个字符、21 套筛、5 个小窗通过。
 What this does NOT show: 没有真实底数的反例，未证明 GRH 逻辑上不蕴涵 (336)，也未为形式局部值构造真数域。
 Inputs still missing for the target: 真底数下的同向重数和剩余总和的估计。
 Suggested target status: PARTIAL
