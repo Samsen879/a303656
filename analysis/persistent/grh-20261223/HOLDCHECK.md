@@ -57,3 +57,55 @@ for i in 128 256 512 1024 2048 4095; do
 done
 python3 -I -B -S code/holdcheck.py samples | cmp - code/receipts/holdsample.txt
 ~~~
+
+## 4. 同时记录无穷段收费的缩小检验
+
+### 4.1 价格和误差
+
+每颗按 [BARE (1609)](BARE.md) 的第二和，**仅在本次测量**把远端的 $p$ 区间换成各个小窗 $(2^j,2^{j+1}]$，仍要求 $p>10^7$。称参与 $P^3>M$ 的这一份为 $R_j^{\rm test}$。另对 $\mathcal B,\ P^3>X,\ \{C^6>X\}\cup\mathcal L$ 给同一非负函数求和，作定义差别的对照。没有用 $j<256$ 的测量值去证明 (1610)。
+
+用 [holdcharge.hpp](code/holdcharge.hpp) 与保存的最大素因子 $q$ 先求 $\kappa_q I(r)=a/b$。所有 $\ell\mid r$ 只乘一次。在
+$$
+     5\,\frac a{bD}\max\bigl(1,2.1(D/n^2)^{1/3}\bigr)
+$$
+中若 $2688^3D>1280^3 n^2$，记 $v$ 为满足 $v^3 n^2\ge2688^3D$ 的最小整数，以 $(v-1)/1280,\ v/1280$ 作最大值的两界。否则两界都取 1。逐项在 $2^{-64}$ 格上外取整。$n,D<2^{42}$，比较两支时右端小于 $2^{115}$。若需求根，对 $\lfloor(2688^3D-1)/n^2\rfloor$ 作立方下根再加 1，$v\le 2^{26}$。$\kappa$ 与 $I$ 合计至多 10 个小素数因子和总共 11 个因子，$a\le2^{22}, b\le59049$。最大中间乘积 $5\cdot2^{64}a v\le 5\cdot2^{112}$。每颗价格不超过 $5\cdot 2^{11}\cdot 2.1$，每批少于 $2^{39}$ 项，$2^{64}$ 倍的和用 unsigned 128 位足够。
+
+收据每行依次为 $j$、集合号（0 为 $\mathcal B$，1 为 $P^3>M$，2 为 $P^3>X$，3 为 $\{C^6>X\}\cup\mathcal L$）、人数、第二支严格胜出的人数、下端和、上端和。六个样本逐颗用 Python 从 $h,g$ 和 $M$ 的素因子求价，不读 C++ 给的 $q$。按原分数先三次方后比较，外层用倍增及二分找上格，24 份整数合计逐字一致。
+
+### 4.2 已有表的对照
+
+从 [BRIDGE](BRIDGE.md) 的两种格式读取 256 块，共 10575634156 颗。分别与 [ORDSCALE §5](ORDSCALE.md) 的逐档人数及 [PLAINPOWER §4](PLAINPOWER.md) 的 $P^3>X$ 人数核对，逐窗的 $\{C^6>X\}\cup\mathcal L$ 也与 ordbins 的三类之和相等。详表见 [fees0.txt](code/receipts/fees0.txt)。给定区间两端均向外取整。
+
+|$j$|$P^3>M$ 颗数|其中第二支|$R_j^{\rm test}$|$2^{j/6}R_j^{\rm test}$|
+|---:|---:|---:|---|---|
+|24|5651|739|[.036109188868,.036110302629]|[.57774702,.57776485]|
+|30|91902|5708|[.016549050231,.016549269466]|[.52956960,.52957663]|
+|34|595293|21879|[.010111159189,.010111222449]|[.51361487,.51361809]|
+|35|945962|30939|[.008972192936,.008972241244]|[.51157217,.51157493]|
+|36|1513893|43885|[.007994136563,.007994171422]|[.51162474,.51162698]|
+|37|2416226|60841|[.007108263076,.007108288447]|[.51064035,.51064218]|
+|38|3855425|86765|[.006293895797,.006293915088]|[.50750795,.50750952]|
+
+这些价格以单颗上界计算，包含一般的整数放大，不是 (W5) 的增量。$j=38$ 的 $\mathcal B$ 全收费用至多 $.012363767424$，接近相同窗只收 $P^3>M$ 的两倍，故实测时分列。
+
+~~~sh
+set -euo pipefail
+for i in 128 256 512 1024 2048 4095; do
+  j=$((i+1))
+  bash code/holdprice.sh "$i" "$j" sample
+  n="holdprice_$i""_$j""_sample"
+  cmp ".work/$n.fees" "code/receipts/$n.fees"
+  cmp ".work/$n.txt" "code/receipts/holdout_$i""_$j""_sample.txt"
+done
+python3 -I -B -S code/holdcheck.py pricing | cmp - code/receipts/holdpricing.txt
+for a in 0 32; do
+  b=32
+  if ((a==32)); then b=256; fi
+  bash code/oldprice.sh "$a" "$b"
+  n="oldprice_$a""_$b"
+  cmp ".work/$n.fees" "code/receipts/$n.fees"
+done
+python3 -I -B -S code/feeaudit.py 0 | cmp - code/receipts/fees0.txt
+~~~
+
+旧表需要 libzstd 和 BRIDGE 的本地原始块。feeaudit 的整数复核只需已提交的收据与 Python 3 标准库。

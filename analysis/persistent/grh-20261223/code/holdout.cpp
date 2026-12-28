@@ -19,11 +19,25 @@ struct Sums{
     B c2=0,p6=0,joint=0;
 };
 using Key=pair<int,int>;
+#ifdef RECORD_CHARGE
+#include <fstream>
+static string wide(B);
+#include "holdcharge.hpp"
+#ifdef ROW_SPLIT
+#include "splitrows.hpp"
+#endif
+#endif
 struct Batch{
     int j;
     U n=0,admit=0;
     U steps[12]{};
     map<Key,Sums> cells;
+#ifdef RECORD_CHARGE
+    Account acct;
+#ifdef ROW_SPLIT
+    SplitRows rows;
+#endif
+#endif
     explicit Batch(int window):j(window){chk(j>=38&&j<=42);}
     void record(const Entry& e){
         U M=e.p>>1,c=gcd(e.a,e.b),D=M/c,k=(e.a/c)*(e.b/c),h=D/k;
@@ -37,6 +51,12 @@ struct Batch{
         bool high=big>=1000000 || 10000*big*big>M;
         chk((!rare||box)&&(!active||rare)&&(!hi||active)&&j==lg(e.p));
         if(!box&&!high)return;
+#ifdef RECORD_CHARGE
+        acct.pay(D,h,e.q,box,rare,active,hi||high);
+#ifdef ROW_SPLIT
+        if(rare)rows.pay(e,j);
+#endif
+#endif
         Sums& t=cells[{d,w}];t.n++;
         t.box+=box;t.rare+=rare;t.active+=active;
         t.small+=hi;t.big+=high;t.second+=(hi||high);
@@ -216,7 +236,12 @@ void print(const Batch& t,int lo,int hi){
     }
 }
 int main(int argc,char**argv){
-    chk(argc==4);int lo=stoi(argv[1]),hi=stoi(argv[2]);
+#ifdef RECORD_CHARGE
+    chk(argc==5);
+#else
+    chk(argc==4);
+#endif
+    int lo=stoi(argv[1]),hi=stoi(argv[2]);
     string mode=argv[3];bool ref=mode=="sample";
     chk(lo>=128&&lo<hi&&hi<=4096&&hi-lo<=96&&lg(lo)==lg(hi-1)&&((ref&&hi==lo+1)||mode=="run"));
     const auto start=Clock::now();
@@ -244,4 +269,12 @@ int main(int argc,char**argv){
             <<chrono::duration<double>(Clock::now()-start).count()<<" rss "<<mem.ru_maxrss<<endl;
     }
     print(sum,lo,hi);
+#ifdef RECORD_CHARGE
+    ofstream out(argv[4]);
+    export_fee(out,sum.acct,sum.j);out.close();chk(out.good());
+#ifdef ROW_SPLIT
+    ofstream x(string(argv[4])+".rows");
+    sum.rows.save(x,sum.j);x.close();chk(x.good());
+#endif
+#endif
 }

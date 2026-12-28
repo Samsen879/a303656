@@ -64,7 +64,31 @@ def cell(p,h,g):
     return (d,w),(1,box,rare,active,small,high,small or high,x,y,max(x,y))
 def add(cells,d,t):
     cells[d]=tuple(x+y for x,y in zip(cells.get(d,(0,)*10),t,strict=True))
-def scalar(i):
+def verify_bill(sums,p,h,g,primes,flags):
+    # Work from the two orders and their support, independently of the C++ entry.
+    D=lcm(h,g)
+    roots=sorted(r for r in primes if D%r==0)
+    q=roots[-1]
+    k=F(4,3) if q<=31 else F(1)
+    w=k*prod(F(4,3) if r<=31 else 2 for r in roots[:-1])
+    S=1280
+    def fits(v):return (F(v,S*D))**3*(h*g)**2>=F(21,10)**3
+    v=S
+    if not fits(v):
+        hi=2*v
+        while not fits(hi):hi*=2
+        while hi>v+1:
+            mid=(hi+v)//2
+            if fits(mid):hi=mid
+            else:v=mid
+        v=hi
+    assert fits(v) and (v==S or not fits(v-1))
+    A=(1<<64)*5*w/(S*D)
+    for t,z in enumerate(flags):
+        if z:
+            row=sums[t];row[0]+=1;row[1]+=v>S
+            row[2]+=int(max(S,v-1)*A);row[3]+=ceil(v*A)
+def scalar(i,prices=False,extra=None):
     # Independent sieve on all consecutive integers. Factor only the surviving M.
     lo=i<<31;size=1<<22;last=lo+size
     ps=fk.primes_upto(isqrt(last))[1:]
@@ -78,6 +102,7 @@ def scalar(i):
         for m in range((lo//2//q+1)*q,last//2,q):
             if m in keys:keys[m].append(q)
     made={}
+    sums=[[0]*4 for _ in range(4)]
     steps=[0]*12;ref=0
     j=lg(lo)
     for idx,(m,L) in enumerate(keys.items()):
@@ -107,7 +132,15 @@ def scalar(i):
                 steps[u]+=1;break
         else:steps[11]+=1
         c=cell(p,h,g)
-        if c:add(made,*c)
+        if extra and (h*g)**3<m**5:extra(p,h,g)
+        if c:
+            add(made,*c)
+            if prices:verify_bill(sums,p,h,g,L,[c[1][z] for z in (1,2,3,6)])
+    if prices:
+        for idx,row in enumerate((R/f'holdprice_{i}_{i+1}_sample.fees').read_text().splitlines()):
+            assert [j,idx]+sums[idx]==list(map(int,row.split()))
+        assert idx==3
+        print('fees',i,'kept',*(v[0] for v in sums),'over',*(v[1] for v in sums),flush=True)
     b,a,t,tab=read(i,i+1,'sample')
     assert b=={i:len(keys)} and t==steps and a==steps[11] and tab==made
     print('sample',i,len(keys),'ref',ref,'admit',a,'cells',len(made),
@@ -121,9 +154,9 @@ def inclusion():
         assert 10000*(1<<(2*(2*j-cut))) < 1<<(j-1)
         assert 3*(cut-1)>=5*j
         print('j',j,'bits',cut,'P below',1<<(2*j-cut))
-if __name__=='__main__' and sys.argv[1:]==['samples']:
+if __name__=='__main__' and sys.argv[1:] in (['samples'],['pricing']):
     inclusion()
-    runs=[scalar(i) for i in samples]
+    runs=[scalar(i,sys.argv[1]=='pricing') for i in samples]
     print('total',sum(x for x,_ in runs),'ref',sum(t for _,t in runs))
 
 def combine(lo,hi):
