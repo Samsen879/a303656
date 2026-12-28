@@ -313,6 +313,40 @@ python3 -I -B -S code/fold.py check code/receipts/low1024_1536_10_11.csv
 |1984|2000|590679773|7052086|15442329|2570.83|1221.83|2117880|
 |2000|2016|590542072|7038022|15412660|2221.82|1175.42|2117576|
 |2016|2032|590364877|7017556|15372215|2252.15|1185.73|2117256|
+|2032|2048|590228049|6997692|15338312|2157.77|1143|2116684|
+
+### 3.5 至 $2^{42}$ 的标签核对
+
+在 §3.4 新增 32 批 18973491732 颗，前 11 片留 233965960 颗、510250920 字节。前面所有批合计 78330239132 颗。§1.1 独立得到 $4398046511104$ 以下模 4 余 3 的素数共 78330571530 颗，扣除 332398 后吻合。前两片合流的 (234) 计 76187 颗、12287641 次访问、1529489061 个求和项，峰值 443040 KiB。新段第 2、3 片峰值各 552104、1205708 KiB。
+
+~~~sh
+python3 -I -B -S code/front.py count 2048 | cmp - code/receipts/count_2048.txt
+bash code/fused.sh 2048 0 2
+cmp .work/fused0_2048_0_2.csv code/receipts/tiny0_2048_0_2.csv
+python3 -I -B -S code/front.py fused .work/fused0_2048_0_2.csv
+for i in 2 3
+do
+    bash code/low.sh 1536 2048 "$i" "$((i+1))"
+    f="low1536_2048_$i""_$((i+1)).csv"
+    python3 -I -B -S code/fold.py check ".work/$f"
+    cmp ".work/$f" "code/receipts/$f"
+done
+~~~
+
+$q\le31$ 的两次输入逐字节相符。逐颗用 fibrekit 核对 76187 个标签，其中 $2^{39}$ 之后 30157 个。抽验 107 行、707 个小表、30402 种显式赋值。两个 selector 含编译的墙钟 14.159、853.584 秒，第二段 CPU 446.279 秒。
+
+~~~sh
+bash code/selplus.sh 2048 3 13
+bash code/selplus.sh 2048 17 31
+cmp .work/selplus_2048_3_13.rows.csv .work/selplus_2048_17_31.rows.csv
+for k in 3_13 17_31
+do
+    cmp ".work/selplus_2048_$k.csv" "code/receipts/selplus_2048_$k.csv"
+done
+python3 -I -B -S code/front.py direct 2048 | cmp - code/receipts/selplus_2048.txt
+~~~
+
+本节人数已核，(12) 还需合并第 4–10 片与其余批的全表。
 
 ## 4. 预检至 $2^{43}$（P-GRH-127 续）
 

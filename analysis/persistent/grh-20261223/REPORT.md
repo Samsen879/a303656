@@ -356,7 +356,7 @@ python3 -I -B -S code/polar.py report code/receipts/polar_334860_60000_16_*_3_40
 |$2^{39}<p\le2^{41}$，$q<3001$ 内部|503352305 颗；(861) 用 $G$，平方价上界 .006189227536041790|[ROWENERGY §3](ROWENERGY.md)，python3 -I -B -S code/rowprice.py 1024|
 |同批的混合边际|$q<251$ 取 $d=3$，其余取 $d=2$，内部平方价上界 .000899730357047689|[ROWENERGY §4](ROWENERGY.md)，python3 -I -B -S code/margprice.py 256 1024 8 11 2 0 等三表|
 |同区间 $q<251$ 的 $G$ 列|三坐标边际 (865) 上界 .000116323636387083，直接 (G2) 上界 .000012759953084264|[ROWENERGY §4](ROWENERGY.md)，python3 -I -B -S code/margprice.py 256 1024 0 4 3 0|
-|$10^7<p\le3\cdot2^{40}$ 的标签|59356747400 颗，独立计数一致|[FOLD §3.3](FOLD.md)，python3 -I -B -S code/front.py count 1536|
+|$10^7<p\le2^{42}$ 的标签|78330239132 颗，独立计数一致。$q\le31$ 的 76187 颗逐一核对|[FOLD §3.5](FOLD.md)，python3 -I -B -S code/front.py count 2048|
 |原 (9) 至 $2^{41}$|相对 $2^{39}$ 原价增量上界 .009968337747887763，充分余额 .024190052548196201|[BRIDGE §11](BRIDGE.md)，python3 -I -B -S code/urange.py 1024 5|
 |同端点重算第 0–3 片|四片新增原价 $[.000246098414872621,.000246098436702802]$，全部充分余额 $.025498423333221466$|[BRIDGE §12](BRIDGE.md)，python3 -I -B -S code/wideraw.py 1024 5 1 1 1 8|
 |(12) 前缀至 $3\cdot2^{40}$|59356747400 颗，四类中最大平方价 $\le.001883707844710$|[FRONT §6.3](FRONT.md)，python3 -I -B -S code/polarprice.py 1536 4 7 sign|
