@@ -50,12 +50,12 @@ Lane / sub-task / target: A / 显式惰性完全分裂计数 / N-COND
 Headline (one sentence): 两域的平滑 explicit formula 给出从 X=2 起的双指标、附加同余一致上界。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): SPLIT §1 (3)。实数 X≥2，m 奇正整数，u,v|m，d=uvφ(m)，c=3^(1−1/u)5^(1−1/v)。X<p≤2X，p>3 惰性，m|M，u|M/h，v|M/g 的 log p 之和至多 1/(2d)+min{(29/40)X/d+(9/2)√X log(4dc),(59/100)X/d+(32/5)√X log(4dc)}。 同一范围还有 LOGSPLIT (1144) 的直接估计与倒数权估计。特别当 $V=\log X\ge20,d\le\sqrt X/(60V)$ 时，(3) 支撑的素数个数和 $\sum 1/(p-1)$ 各至多 $.5322 X/(dV)$、$.3691/(dV)$。 对奇 m≥3 还有 ZETAR (1188) 的有限高度调和和留数公式，零点项模≤log(64dc)/(√y log y)，y≥65536；(1184) 的有限修正满足 (1193)。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
+Exact statement(s): SPLIT §1 (3)。实数 X≥2，m 奇正整数，u,v|m，d=uvφ(m)，c=3^(1−1/u)5^(1−1/v)。X<p≤2X，p>3 惰性，m|M，u|M/h，v|M/g 的 log p 之和至多 1/(2d)+min{(29/40)X/d+(9/2)√X log(4dc),(59/100)X/d+(32/5)√X log(4dc)}。 同一范围还有 LOGSPLIT (1144) 的直接估计与倒数权估计。特别当 $V=\log X\ge20,d\le\sqrt X/(60V)$ 时，(3) 支撑的素数个数和 $\sum 1/(p-1)$ 各至多 $.5322 X/(dV)$、$.3691/(dV)$。 对奇 m≥3 还有 ZETAR (1188) 的有限高度调和和留数公式，零点项模≤log(64dc)/(√y log y)，y≥65536；(1184) 的有限修正满足 (1193)。 PARITYEDGE (1218)–(1220) 在 3∤m、可解零目标的 (1144) 两行主项各减半，log 内另乘 √20。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 (1219) 直接使用第一族 ([60,m],u,v)，中间域按 (1220) 推出。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P98 (Z1)–(Z2)、KUMMER (Z9)、P205 §§1.1–1.4、P206 §2 的边界乘积论证。无外部计数定理。 单位指数和体积用 MULTIPLICITY §3.1 的证明。
-Proof location (section numbers of this report): SPLIT §§2–4，具体 GRH 使用在 §4。 LOGSPLIT.md §§1–3，零点假设只在 §2。 ZETAR §§1–4.1，GRH 只在 (1188) 的零点项及 (1194) 的 (1144)，两个域都取本三元组。
-Most fragile step: χ4(NI) 的带权格积分在零频处严格抵消，给出按重数包含。m=1 的 Gamma 差单算。 (1148) 在实点区间的两个尾积分用端点有理函数放大。 (1188) 在移除 S 及高次幂时留正项 D，(1189) 的 0 极点不能丢。
-Numerical checks done (what, code location, result): python3 -I -B -S code/split.py，分数及整数开方核表，70 个迹矩阵、107 个模 4 范数、9900 个局部系数、104315 个分裂判定和 5100 个实窗均 PASS。 code/logsplit.py 以有理端点、5100 组实窗检验 (1144)。 code/zetar.sh、zetar.py、zetacheck.py 对 118 个三元组取八个交叠区间；四群共 16000 次检查，通过。
+Proof location (section numbers of this report): SPLIT §§2–4，具体 GRH 使用在 §4。 LOGSPLIT.md §§1–3，零点假设只在 §2。 ZETAR §§1–4.1，GRH 只在 (1188) 的零点项及 (1194) 的 (1144)，两个域都取本三元组。 PARITYEDGE.md §§1–3。
+Most fragile step: χ4(NI) 的带权格积分在零频处严格抵消，给出按重数包含。m=1 的 Gamma 差单算。 (1148) 在实点区间的两个尾积分用端点有理函数放大。 (1188) 在移除 S 及高次幂时留正项 D，(1189) 的 0 极点不能丢。 (1220) 在开带只需处理 t→0 的非零频和，零频仅在 s=1 出现极点。
+Numerical checks done (what, code location, result): python3 -I -B -S code/split.py，分数及整数开方核表，70 个迹矩阵、107 个模 4 范数、9900 个局部系数、104315 个分裂判定和 5100 个实窗均 PASS。 code/logsplit.py 以有理端点、5100 组实窗检验 (1144)。 code/zetar.sh、zetar.py、zetacheck.py 对 118 个三元组取八个交叠区间；四群共 16000 次检查，通过。 parityedge.py 核对 188 个独立性分量、18465 个 Legendre 符号和 3978 个窗。
 What this does NOT show: 不能把主项当作大模数真密度，不能把数值起点 X=2 用作加权尾界的起点。
 Inputs still missing for the target: 大指标例外及有权桥段。
 Suggested target status: PARTIAL
@@ -446,12 +446,12 @@ Lane / sub-task / target: A / 较早桥段的原 inflation / N-COND
 Headline (one sentence): 利用小素数折扣和有理域 RH，log X≥160 已有线性于 log X 的约数截断，其中 η=0.4 的常数仅 1.56。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): DISCOUNT (131) 十二档，支撑 d≤X^η，原 I(n) 对全部奇 n≤X 逐点成立。 REFILL (1150)–(1154) 对 $V\ge160,.16\le\eta<.5$ 给出新的统一覆盖；$.16,.17,\ldots,.46$ 各档常数取 refill.txt 相应行。 (1209) 至 (1211) 把素数的两种权改为 1/8 bit 的累计上界，(1208) 允许 θ=1 或 1/2，(1214) 在真共同阶光滑时额外压缩第一笔。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 只在 (132) 通过 P-GRH-30 使用 (1,1,1) 第一族。 (1208) 用 $j\ge288,X=2^j,V=\log X,C\le X^{1/6},H_0\le\lg(X/C)\le H_1$，整数 $K\ge1,36\le u<H_0/2,2^u C^3KV\le\sqrt X$，$18\le B\le64$ 整且 $P^+(D)\le2^B$，或 $B=0,u\le64$ 不限 top。
+Exact statement(s): DISCOUNT (131) 十二档，支撑 d≤X^η，原 I(n) 对全部奇 n≤X 逐点成立。 REFILL (1150)–(1154) 对 $V\ge160,.16\le\eta<.5$ 给出新的统一覆盖；$.16,.17,\ldots,.46$ 各档常数取 refill.txt 相应行。 (1209) 至 (1211) 把素数的两种权改为 1/8 bit 的累计上界，(1208) 允许 θ=1 或 1/2，(1214) 在真共同阶光滑时额外压缩第一笔。 PARITYEDGE (1221)–(1222) 在 C 与 3 互素、可解零目标时可代替 (1213)。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 只在 (132) 通过 P-GRH-30 使用 (1,1,1) 第一族。 (1208) 用 $j\ge288,X=2^j,V=\log X,C\le X^{1/6},H_0\le\lg(X/C)\le H_1$，整数 $K\ge1,36\le u<H_0/2,2^u C^3KV\le\sqrt X$，$18\le B\le64$ 整且 $P^+(D)\le2^B$，或 $B=0,u\le64$ 不限 top。 补用 (1219) 的第一族 ([60,Ca],C,C)。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-17、30，基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 中 EXCESS §3 的 θ 初等界。 (1208) 另用 P-GRH-03 (1144)–(1145)。
-Proof location (section numbers of this report): DISCOUNT.md §§1–1.4。 REFILL.md §§1–3，仅 §2.2 的 (132) 需要有理域 RH。 EDGEWEIGHT.md §§1–4。
+Proof location (section numbers of this report): DISCOUNT.md §§1–1.4。 REFILL.md §§1–3，仅 §2.2 的 (132) 需要有理域 RH。 EDGEWEIGHT.md §§1–4。 PARITYEDGE.md §3。
 Most fragile step: 先给等概率子集与补集配对，再按小因子删减。条件于配对后取较小者时每个小素数被选的概率仍至多一半。 (1151) 从末位乘回，遇到超出容量时之前各指标的支撑也必须满足。 (1210) 是右端累计，合并格最后一格的额外权不计到下一个上限。 (1215) 中只转移不同素因子，高次幂用 (1216) 和 (1217) 另付。
-Numerical checks done (what, code location, result): code/discount.py，至 65536 的素数网格和 12 条解析常数，22931 个有限分配路径，全部通过。 refill.py 核 74995 个小表和 62 个真范围例子，.40 的系数至多 .68312。 edgeweight、transferbit、edgecheck 核 512 个约数界、1056 个素数格、3283 个真实标签和 384 个合成例，重放见 EDGEWEIGHT §5。
+Numerical checks done (what, code location, result): code/discount.py，至 65536 的素数网格和 12 条解析常数，22931 个有限分配路径，全部通过。 refill.py 核 74995 个小表和 62 个真范围例子，.40 的系数至多 .68312。 edgeweight、transferbit、edgecheck 核 512 个约数界、1056 个素数格、3283 个真实标签和 384 个合成例，重放见 EDGEWEIGHT §5。 parityedge.py 的 384 个短约数和核对通过。
 What this does NOT show: 对 2^ω 或 τ(n) 没有相同的常数。尚未给出充分的总尾价。
 Inputs still missing for the target: 表中支撑允许的分裂计数范围和更大 C 区域。
 Suggested target status: PARTIAL
