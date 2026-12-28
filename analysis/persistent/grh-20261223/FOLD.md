@@ -346,7 +346,22 @@ done
 python3 -I -B -S code/front.py direct 2048 | cmp - code/receipts/selplus_2048.txt
 ~~~
 
-本节人数已核，(12) 还需合并第 4–10 片与其余批的全表。
+对同一表再用 TOPPAIR §5 的加强。两半分别用 0.865、468.900 CPU 秒，墙钟 2.157、766.364 秒。在上述 107 行小表有 581 个严格下降的比较，其中 26 个得到 0；补 15 行又有 8、1 个。前两片对 parity 10 的平方上界从 $.000041231940097406$ 降至 $.000041196850456946$。
+
+~~~sh
+bash code/topsel.sh 2048 3 13
+bash code/topsel.sh 2048 17 31
+for k in 3_13 17_31
+do
+    cmp ".work/topsel_2048_$k.csv" "code/receipts/topsel_2048_$k.csv"
+done
+for mode in check price
+do
+    python3 -I -B -S code/topsel.py 2048 "$mode" | cmp - "code/receipts/topsel_2048_$mode.txt"
+done
+~~~
+
+第 4、5 片的 CPU 分别 457.883 和 650.818 秒，峰值 1460900、1593548 KiB。重放同上将循环改为取 4、5。人数已核，(12) 还需合并第 6–10 片与其余批的全表。
 
 ## 4. 预检至 $2^{43}$（P-GRH-127 续）
 
@@ -362,3 +377,24 @@ cmp .work/pi43.csv code/receipts/pi43.csv
 ~~~
 
 两种筛及两种取阶算法在七个宽 $2^{24}$ 的区间内逐一相符，合计 1992910 颗。另取起始块 2047、2559、3071、3583、4094，每组相邻两块的头尾各 8192 个整数，与 fibrekit 比较全部 2776 颗的素性、阶、top 及 35 片的聚合表，均通过；短区间样本恰无异颗同轮。由原 PI4 的整数递推另算端点，$10^7<p\le2^{43}$ 的目标人数为 152880549692。此数不代表已生成相应数量的完整标签。
+
+### 4.1 第 2048 块以后的批次
+
+从这里起每批 32 块，仍逐批核对每片人数及 SHA-256。写入压缩流的只有前 8 片；其余在本批内计全价。用下列命令对每行的起点、终点分别替换 i、j。
+
+~~~sh
+i=2048
+j=2080
+bash code/fold43.sh "$i" "$j"
+python3 -I -B -S code/fold.py check ".work/fold$i""_$j.csv"
+for ext in csv sha256
+do
+    f="fold$i""_$j.$ext"
+    cmp ".work/$f" "code/receipts/$f"
+done
+sha256sum -c "code/receipts/fold$i""_$j.sha256"
+~~~
+
+|起|止|全体|保留|字节|墙钟秒|CPU 秒|峰值 KiB|
+|---:|---:|---:|---:|---:|---:|---:|---:|
+|2048|2080|1179912931|3490281|8866125|4144.31|2302.58|3076872|
