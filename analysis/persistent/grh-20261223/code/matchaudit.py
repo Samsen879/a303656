@@ -20,7 +20,26 @@ def new(j,s,c):
     assert sorted(data)==list(range(144,385))
     return data
 
-def verify(name,js,files):
+@cache
+def extra(y,c):
+    path=root/f'ownmany_{y}_{c}_5.txt'
+    meta,*lines=path.read_text().splitlines()
+    assert meta==f'ownmany y parity slope nrows unit {y} {c} 5 6 {Z}'
+    for text,h in zip(lines[:4],(14,18,24,28),strict=True):
+        h1,_h2,t,x,v,*s=text.split()
+        assert h1=='level' and int(_h2)==h and t=='sha256' and len(x)==len(v)==64
+        assert list(map(int,s))==[a for a in (24,40,54,68,84,102,120) if a<4*h+20]
+    price={}
+    for k,line in enumerate(lines[4:],144):
+        m,w,*v=line.split()
+        assert int(m)==k and len(w)==len(v)==24 and min(map(int,v))>0
+        for idx,x in enumerate(v):
+            j=226+10*(idx//6);t=4*y+idx%6
+            price[j,t,k]=int(x)
+    assert len(price)==5784
+    return price
+
+def verify(name,js,files,own=False):
     events={}
     for v in (root/'missingtop.txt').read_text().splitlines()[1:]:
         i,b,*_,w=map(int,v.split())
@@ -56,7 +75,9 @@ def verify(name,js,files):
             for s in range(5,min(9,t//4)+1):
                 col=t-4*s
                 opts.extend((ceil(grid(j,s)[k][col]*Z),cells(j,s)[k][col]))
-                if k>8*b0:v.append(new(j,s,c)[k][col])
+                if k>8*b0:
+                    v.append(new(j,s,c)[k][col])
+                    if own and t<=4*s+5:v.append(extra(s,c)[j,t,k])
             x=min(opts);a=min(opts+v)
             assert 0<a<=x
             sq+=a;old+=x;win+=int(a<x)
@@ -90,4 +111,6 @@ def verify(name,js,files):
     print('strict',strict,'slack x1e16',slack*10**16//1,'PASS')
 if __name__=='__main__':
     t=sys.argv.index('--')
-    verify(sys.argv[1],set(map(int,sys.argv[2:t])),tuple(sys.argv[t+1:]))
+    own=sys.argv[-1]=='--own'
+    if own:sys.argv.pop()
+    verify(sys.argv[1],set(map(int,sys.argv[2:t])),tuple(sys.argv[t+1:]),own)
