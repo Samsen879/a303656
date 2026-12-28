@@ -234,6 +234,8 @@ $$
 
 [RATIOHEIGHT (1550)–(1555)](RATIOHEIGHT.md) 在交群中对非零和按比值计数，(1539) 的直接价 $d_p$ 还可与 (1554) 取小。对于 $j\ge2^{180}$、$j^{5/2}\le D\le j^{13/5}$、$n\ge j^{3/4}$，逐项可取 $j^{-1/10}$，尚需合计。这一步在实际底数的完整周期上使用。
 
+[KERNELCUT (1556)–(1560)](KERNELCUT.md) 将 P-NTAIL-448 的现成格包上界用于 (1539)。$s=\lfloor\lg j\rfloor\ge128$ 时按 (1558) 先免去相应零型和非零型，新增费用不超过 $2^{-20}/127$，仍在 (1540) 的舍入余量内。特别地，当 $0<\epsilon\le1/4,\ s\ge\max(1024/\epsilon^2,2^{1/\epsilon}/\epsilon)$ 时，两类分别在 $D^4\le j^{10-6\epsilon}$ 和 $D^5\le n j^{12-6\epsilon}$ 付清。未用格包界处理 $D$ 为 $p$ 固定正次幂的情形。
+
 ## 4. 证明
 
 ### 4.1 从 (336) 到 (N)
@@ -654,6 +656,8 @@ done
 [WINDOWCLIP §5](WINDOWCLIP.md) 的 boxheight、boxcheck 核 264072 个真实点对和 166176 个小面板目标，逐阶价格用 116116 次立方比较复核。所有组的删项价格在 (1539) 下至多 $.00005211$。
 
 [RATIOHEIGHT §5](RATIOHEIGHT.md) 的 ratioheight 核过 112 个面板的 78624 个比值位置、6399 个差式和 195 个区间参数。七组假定阶仅比较公式。
+
+[KERNELCUT §4](KERNELCUT.md) 的 kernelcut 给 12 组起点，也用真实底数对 618 个关系格和 14832 条组合复核。
 
 ## 6. 走不通的路线及原因
 
