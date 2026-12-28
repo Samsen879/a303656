@@ -301,7 +301,7 @@ python3 -I -B -S code/polar.py report code/receipts/polar_334860_60000_16_*_3_40
 |同区间 $q<251$ 的 $G$ 列|三坐标边际 (865) 上界 .000116323636387083，直接 (G2) 上界 .000012759953084264|[ROWENERGY §4](ROWENERGY.md)，python3 -I -B -S code/margprice.py 256 1024 0 4 3 0|
 |$10^7<p\le3\cdot2^{40}$ 的标签|59356747400 颗，独立计数一致|[FOLD §3.3](FOLD.md)，python3 -I -B -S code/front.py count 1536|
 |原 (9) 至 $2^{41}$|相对 $2^{39}$ 原价增量上界 .009968337747887763，充分余额 .024190052548196201|[BRIDGE §11](BRIDGE.md)，python3 -I -B -S code/urange.py 1024 5|
-|同端点重算第 0–2 片|三片新增原价 $[.000041840966174678,.000041840970114257]$，全部充分余额 $.024567104326115568$|[BRIDGE §12](BRIDGE.md)，python3 -I -B -S code/wideraw.py 1024 5 1 1 1|
+|同端点重算第 0–3 片|四片新增原价 $[.000246098414872621,.000246098436702802]$，全部充分余额 $.025498423333221466$|[BRIDGE §12](BRIDGE.md)，python3 -I -B -S code/wideraw.py 1024 5 1 1 1 8|
 |(12) 前缀至 $2^{41}$|40157995052 颗，四类中最大平方价 $\le.001580884088865$|[FRONT §5.2](FRONT.md)，python3 -I -B -S code/polarprice.py 1024 4 5 sign|
 |(12) 前缀至 $2^{40}$|20601232713 颗，四类中最大平方价 $\le.001489597461886$，同一历史下按片计交叉|[FRONT §§2–3](FRONT.md)，python3 -I -B -S code/frontbands.py 512 8|
 |双指标形状至 $2^{39}$|37549415 颗双过 $X^{.1}$。9 颗共同过 $X^{.4}$，其余都含中等约数，(548) 共 0 颗|[TWOINDICES §4](TWOINDICES.md)，bash code/twoindices.sh 0 256|
