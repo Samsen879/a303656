@@ -49,7 +49,7 @@ def small(g,m0,bits):
     print(0)
 def settings(J,m0,y,g,bits,which,unit,variant=0):
     assert 200<=J<=384 and 28<=m0<=80 and 4<=y<=10 and g in (4,8)
-    if variant==1:
+    if variant in (1,2):
         from pairguard import guarded
         T,rows=guarded(y,bits,which,unit)
     else:
@@ -60,20 +60,24 @@ def settings(J,m0,y,g,bits,which,unit,variant=0):
     for a,v in rows:
         rho=sqrt_hi(v[26*unit]) if a else F(0)
         emit(rho,*[z/rho if rho else 0 for z in v])
-    small(g,m0,17 if variant==1 else bits)
+    small(g,m0,17 if variant else bits)
+    if variant==2:
+        from autohat import row as price
+    else:
+        price=hat
     mx=P*(1<<(2*bits))
     def loss(p,e):
         n=0
         while n<T and (1<<(n+1))*e**unit<=p**unit:n+=1
         return n
     for k in range(18*g,80*g+2):
-        p,e=hat(g,k,1,mx)
+        p,e=price(g,k,1,mx)
         x=2*p/k;d=pw(1-k,g)
         print(k,loss(p,e))
         put(g,m0,k+1,[(x,x/2)]*3)
         put(g,m0,k+1,[(x*d,sqrt_hi(d)+x*d/2)]*3)
         if k<=80*g:
-            p,e=hat(g,k,2,mx)
+            p,e=price(g,k,2,mx)
             print(loss(p,e))
             put(g,m0,k+1,[(d,d)]*3)
             emit(p*pw(-k,g)/k)
