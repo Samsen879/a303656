@@ -30,7 +30,7 @@ def booked(n):
     assert pos==n
     return c
 def count(n):
-    from pi4 import read
+    from pi4 import read_folds as read
     d=read()
     total=d[1<<39]-d[10**7]
     print('first 256',total)
@@ -109,7 +109,7 @@ def fused(path):
           'terms',sum(t['inner'] for t in G.values()),'PASS')
     return norm
 def price(n,stop):
-    assert n in (512,1024,1536,2048) and 2<=stop<=16
+    assert n in range(512,4097,512) and 2<=stop<=16
     sm=priced(n)
     _,span=prefix()
     first=min(n,512)

@@ -18,7 +18,7 @@ struct PackedBuffer{
     unique_ptr<char[]> data;
     bool opened=false;
 };
-static array<PackedBuffer,2048> buf;
+static array<PackedBuffer,1u<<(maxbits-31)> buf;
 FILE *buffer_file(const string& name,const char *mode){
     unsigned i=stoul(name);
     chk(i<buf.size()&&path("",i)==name);
@@ -58,7 +58,7 @@ static void short_file(int i,U n){
 int main(int argc,char** argv){
     chk(argc==5);
     int lo=stoi(argv[1]),hi=stoi(argv[2]),stop=stoi(argv[3]),cap=stoi(argv[4]);
-    chk(0<=lo&&lo<hi&&hi<=2048&&hi-lo<=32&&2<=stop&&stop<=35&&0<cap&&cap<=4096);
+    chk(0<=lo&&lo<hi&&hi<=int(buf.size())&&hi-lo<=32&&2<=stop&&stop<=35&&0<cap&&cap<=4096);
     rlimit limit{6220ull<<20,6220ull<<20};chk(!setrlimit(RLIMIT_AS,&limit));
     const auto start=chrono::steady_clock::now();
     auto report=[&](){

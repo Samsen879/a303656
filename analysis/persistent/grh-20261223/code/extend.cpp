@@ -9,6 +9,11 @@ using namespace packed;
 using GenWide=__uint128_t;
 using I=uint32_t;
 
+#ifdef BRIDGE_43
+constexpr unsigned expbits=42;
+#else
+constexpr unsigned expbits=41;
+#endif
 struct Arithmetic{
     Word p,r,neg;
     explicit Arithmetic(Word p0):p(p0),r((GenWide(1)<<64)%p),neg(1){
@@ -29,11 +34,11 @@ struct Arithmetic{
 #if defined(BRIDGE_LADDER) || defined(BRIDGE_COMPARE)
 struct PairPowers{
     const Arithmetic& z;
-    Word nine[41],twentyfive[41];
+    Word nine[expbits],twentyfive[expbits];
     explicit PairPowers(const Arithmetic& a):z(a){
-        chk(z.p<(1ull<<42));
+        chk(z.p<(1ull<<(expbits+1)));
         nine[0]=9*z.r%z.p;twentyfive[0]=25*z.r%z.p;
-        for(int i=1;i<=40;++i){
+        for(unsigned i=1;i<expbits;++i){
             nine[i]=z.mul(nine[i-1],nine[i-1]);
             twentyfive[i]=z.mul(twentyfive[i-1],twentyfive[i-1]);
         }
@@ -83,7 +88,7 @@ struct Factorization{
 };
 #if !defined(BRIDGE_OFFSET) || defined(BRIDGE_COMPARE)
 static vector<Entry> generate_reference(Word lo,Word hi){
-    chk(lo>=10000000&&lo<hi&&hi<=(1ull<<42)&&hi-lo<=(1ull<<31)&&lo%4==0&&hi%4==0);
+    chk(lo>=10000000&&lo<hi&&hi<=(1ull<<(expbits+1))&&hi-lo<=(1ull<<31)&&lo%4==0&&hi%4==0);
     vector<I> primes;
     for(Word i=3;i*i<hi;i+=2){
         bool yes=true;
@@ -112,10 +117,10 @@ static vector<Entry> generate_reference(Word lo,Word hi){
 #endif
 #ifdef BRIDGE_OFFSET
 static vector<Entry> generate_offset(Word lo,Word hi){
-    chk(lo>=10000000&&lo<hi&&hi<=(1ull<<42)&&hi-lo<=(1ull<<31)&&lo%4==0&&hi%4==0);
+    chk(lo>=10000000&&lo<hi&&hi<=(1ull<<(expbits+1))&&hi-lo<=(1ull<<31)&&lo%4==0&&hi%4==0);
     struct Step{I prime,first;};
     vector<Step> ps,fs;
-    vector<uint8_t> composite(1u<<21);
+    vector<uint8_t> composite(1u<<(expbits/2+1));
     for(I l=3;Word(l)*l<hi;l+=2)if(!composite[l]){
         Word d=l%4==1?(3*l-3)/4:(l-3)/4;
         I pos=I((lo/4)%l);

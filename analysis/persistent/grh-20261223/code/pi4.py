@@ -31,6 +31,17 @@ def read(path=dest):
         assert d[1<<j]-d[10**7]==z
     assert d[257<<31]-d[1<<39]==39719587
     return d
+def read_folds():
+    d=read()
+    extra=dest.with_name('pi43.csv')
+    if extra.is_file():
+        r=extra.read_text().splitlines()
+        assert r[0]==dest.read_text().splitlines()[-1]
+        rows=[tuple(map(int,line.split(','))) for line in r]
+        assert [x for x,a,b in rows]==[n<<31 for n in range(2048,4097,256)]
+        assert all(v[1]<w[1] and v[2]<w[2] for v,w in zip(rows,rows[1:]))
+        d.update((x,b) for x,a,b in rows)
+    return d
 if __name__=='__main__':
     if sys.argv[1]=='read':
         for n,b in read().items():print(n,b)

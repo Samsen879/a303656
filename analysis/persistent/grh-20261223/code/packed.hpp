@@ -17,7 +17,12 @@ struct Entry {
     bool operator<(const Entry& t) const {return std::tie(q,p)<std::tie(t.q,t.p);}
 };
 inline void chk(bool ok) { if(!ok)throw std::logic_error("packed data invariant"); }
-#if defined(BRIDGE_MEMORY) || defined(BRIDGE_LOW)
+#if defined(BRIDGE_43)
+constexpr unsigned maxbits=43;
+constexpr unsigned divcap=8192;
+constexpr unsigned rootlimit=1048576; // r=1 for q=3, otherwise r<M/5+1
+constexpr Word lastcut=1ull<<42;
+#elif defined(BRIDGE_MEMORY) || defined(BRIDGE_LOW)
 constexpr unsigned maxbits=42;
 constexpr unsigned divcap=8192;
 constexpr unsigned rootlimit=1048576;
@@ -134,7 +139,7 @@ struct Reader: File{
 #ifdef BRIDGE_LOW
         static_assert(BRIDGE_LOW>0&&BRIDGE_LOW<count);
 #ifdef BRIDGE_FUSED
-        int stop=head.hi<=(1ull<<39)?count:(head.hi<=(1ull<<41)?16:11);
+        int stop=head.hi<=(1ull<<39)?count:(head.hi<=(1ull<<41)?16:(head.hi<=(1ull<<42)?11:8));
         chk(BRIDGE_LOW<=stop);
 #else
         const int stop=BRIDGE_LOW;

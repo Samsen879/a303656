@@ -39,7 +39,7 @@ def one(blocks,s,mode='polar'):
     return [v[s] for v in z]
 
 def reprice(n,limits,mode='polar'):
-    assert n in (256,512,1024,1536,2048)
+    assert n==256 or n in range(512,4097,512)
     if n<1024:assert len(limits)==1
     else:assert len(limits)==2
     bases=(n,) if n<1024 else (512,1024)
