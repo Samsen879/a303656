@@ -46,6 +46,11 @@ int main(){
             qp[i]=a;
         }
     }
+#ifdef OWN_MANY
+    assert(J==256 && g==8 && 5<=Y && Y<=9 && rows>=6);
+    array<Scalar,4> lift;
+    for(auto& a:lift)a=num();
+#endif
     assert(scanf("%d",&k)==EOF);
     printf("J m y g level parity unit count %d %d %d %d %d %d %d %d\n",J,m,Y,g,bits,which,unit,rows);
     for(int i=18*g;i<=48*g+1;i++){
@@ -66,6 +71,16 @@ int main(){
         }
         for(auto& v:U)tail(v,R);
         printf("%d",k);
+#ifdef OWN_MANY
+        for(int a=0;a<4;a++)for(int j=0;j<6;j++){
+            int z=(226+10*a-1-Y)*g-j*(g/4)-k-1;
+            assert(0<z && z<N);
+            Scalar ysum=0;
+            for(int n=0;n<count;n++)ysum+=one(U[n],D,W[n],z);
+            double val=asdouble(f.base*f.fee[j]*lift[a]*ysum);
+            printf(" %a",val);
+        }
+#else
         for(int j=0;j<rows;j++){
             int z=(J-1-Y)*g-j*(g/4)-k-1;
             Scalar ysum=0;
@@ -73,6 +88,7 @@ int main(){
             double val=asdouble(f.base*f.fee[j]*ysum);
             printf(" %a",val);
         }
+#endif
         printf("\n");
         if(k%(8*g)==0)fprintf(stderr,"k %d CPU %.4f\n",k,double(clock())/CLOCKS_PER_SEC);
     }
