@@ -22,8 +22,34 @@ def price(end,n,r,js,files):
         lo,_=outer(j,Y[k:],m)
         return Y[k:],B,R[k:],late,lo
     go(end,9,js,parameters(n,r),fetch)
+@cache
+def reference(J,end,files):
+    # No positional indexing. Reconstruct by equality of physical interval
+    # endpoints using the two affine progressions, then reconcile every cell.
+    from stoprows import inputs,base
+    Y,B,R,m,late=inputs(J,end)
+    P=[r[:] for r in R]
+    seen=set()
+    lookup={(F(y,4)-F(J,m),F(z,4)-F(J,m)):r
+            for y,z,r in zip(Y[:-1],Y[1:],P,strict=True)}
+    assert len(lookup)==36
+    for name in files:
+        for line in (base/(name+'.txt')).read_text().splitlines():
+            if not line.startswith('gain '):continue
+            l,b,j,a,c,d=map(int,line.split()[1:])
+            assert (j,l,b) not in seen and a-c==d>=0
+            seen.add((j,l,b))
+            if J<=j<end:
+                pair=tuple(F(i,4)+F(j-256,40)-F(j,m) for i in (l,l+1))
+                row=lookup[pair]
+                n,=[k for k,v in enumerate(B) if v==b]
+                row[n]=row[n]-a+c
+                assert row[n]>=0
+    result=Y,B,P,m,late
+    assert result==better(J,end,files)
+    return result
 def validate(name,js,files):
-    def source(j,end):return better(j,end,files)
+    def source(j,end):return reference(j,end,files)
     verify(name,js,source)
 if __name__=='__main__':
     t=sys.argv.index('--')

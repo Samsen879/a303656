@@ -92,8 +92,13 @@ def better(J,end,files):
     Y,B,R,m,late=inputs(J,end)
     P=[v[:] for v in R]
     for l,b,j,d in improvements(files):
-        if j<J or l>=Y[-1]:continue
-        r=P[Y.index(l)]
+        if not J<=j<end:continue
+        # L is stored at J=256. The printed plan coordinates, unlike
+        # the row positions, shift by (J-256)/10.
+        assert 20<=l<56 and (256-J)%10==0
+        row=l-20
+        assert (Y[row]*G//4+(j-J)*(G//m),Y[row+1]*G//4+(j-J)*(G//m))==(real(j,l),real(j,l)+G//4)
+        r=P[row]
         i=B.index(b)
         r[i]-=d
         assert r[i]>=0
