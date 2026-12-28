@@ -15,7 +15,13 @@ using W=__uint128_t;
 constexpr Q one=Q(1)<<52;
 constexpr W big=W(1)<<64;
 constexpr int amb[4]={16,20,23,25};
+#ifdef JOINT_RES
+constexpr unsigned cap=63;
+constexpr bool extra(unsigned a,unsigned b){return a==b;}
+#else
 constexpr unsigned cap=41;
+constexpr bool extra(unsigned a,unsigned b){return a==1&&b==1;}
+#endif
 struct Item{unsigned u,v; Q count=0; array<W,4> fee={};};
 Q lp(Q a,Q b){
     // 1<=a/b<=2. 17 odd terms in 2*atanh((a-b)/(a+b)).
@@ -52,7 +58,7 @@ int main(int argc,char**argv){
     vector<Item> V[cap+1];
     for(unsigned m=3;m<=cap;m+=2)
         for(unsigned a=1;a<=m;a+=2)if(m%a==0)
-            for(unsigned b=1;b<=m;b+=2)if(m%b==0&&(lcm(a,b)==m||(a==1&&b==1)))V[m].push_back({a,b});
+            for(unsigned b=1;b<=m;b+=2)if(m%b==0&&(lcm(a,b)==m||extra(a,b)))V[m].push_back({a,b});
     unsigned w=1u<<20;
     Q count=0,all=0;
     for(unsigned L=0;L<lim;L+=w){

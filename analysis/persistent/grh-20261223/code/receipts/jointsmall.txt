@@ -1,0 +1,14 @@
+joint actions fields, translation tests 61 8945
+read 18 23000 11527 118
+rechecked 18 fields 235 common 118 hits 36097
+read 31 105097565 52549599 118
+rechecked 31 fields 235 common 118 hits 164805966
+all field signs [('both', 49), ('negative', 181), ('positive', 5)]
+type,bitlength,fields,hits,weighted mean x1e7 0 2 4 10 5794527 -21501776 -20017609
+type,bitlength,fields,hits,weighted mean x1e7 0 5 5 12 762691 -49020052 -6674731
+type,bitlength,fields,hits,weighted mean x1e7 0 6 6 35 1620461 -104962834 51736298
+type,bitlength,fields,hits,weighted mean x1e7 0 2 6 57 8177679 -33424326 -10718954
+type,bitlength,fields,hits,weighted mean x1e7 1 2 4 29 35542376 -19692163 -18928381
+type,bitlength,fields,hits,weighted mean x1e7 1 5 5 36 2785393 -32378966 -18385872
+type,bitlength,fields,hits,weighted mean x1e7 1 6 6 110 2184500 -61959441 6751334
+type,bitlength,fields,hits,weighted mean x1e7 1 2 6 175 40512269 -27366139 -15123052
