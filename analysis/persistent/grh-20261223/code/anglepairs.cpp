@@ -30,6 +30,7 @@ static U line(U p,U D,U l){
     }
     throw logic_error("no projective direction");
 }
+#ifndef BRIDGE_LINE_ONLY
 static void add(U& x,U y){chk(!__builtin_add_overflow(x,y,&x));}
 static U pairs(U n){return n*(n-1)/2;}
 struct Stat{
@@ -137,3 +138,4 @@ int main(int argc,char**argv){
         cerr<<"slice "<<s<<" cpu "<<clock()/1.e6<<" KiB "<<ru.ru_maxrss<<endl;
     }
 }
+#endif
