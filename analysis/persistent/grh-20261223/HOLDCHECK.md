@@ -140,3 +140,34 @@ python3 -I -B -S code/holdcheck.py check 128 512 3072 | cmp - code/receipts/hold
 python3 -I -B -S code/holdcheck.py check 128 256 0 | cmp - code/receipts/hold256.txt
 for n in 256 512; do python3 -I -B -S code/jointcash.py "$n" | cmp - "code/receipts/jointcash$n.txt"; done
 ~~~
+
+## 6. 用原阶重算现金权与分裂权
+
+在 §5 的独立筛上增加 [SPLITROWS §1](SPLITROWS.md) 和 [FIRSTCAP §5](FIRSTCAP.md) 的逐行量。重算 $j=38,39$ 的六批全部与 §5 计数逐字节相等，两批原有 fees 也逐字节相等。对 $j=38$ 另与全阶表按整窗对照所有 rows、cash、fees。第一轮 wall 3476.55–3692.09 秒，CPU 905.838–963.767 秒。下表各端点均**只取上界**，$T_j$ 是分裂权，末四列依 FIRSTCAP 的两个筛选各算各的集合，不扣交叠。$R_j$ 是 fees 中按 (1609) 稀有条件实测的一次费用，详见 §4.1 的定义。所有标准门槛均从远大于这些窗的位置开始，此处只作量级检查。
+
+|$j$|$R_j$|$T_j/X^{5/6}$|$\sum C/X^{5/6}$|$\sum\sqrt P/X^{11/12}$|$X^{1/6}\sum 1/D$|$X^{1/12}\sum 1/\sqrt{hg}$|
+|---:|---:|---:|---:|---:|---:|---:|
+|38|.006293915088|.253423419|.011484799|.024632864|.015946489|.034454026|
+|39|.005620129105|.251071727|.011241698|.022387933|.015600453|.031322263|
+
+重放以 512 为例。各个 64 块可分开运行。末三项仅依赖小收据。
+
+~~~sh
+set -euo pipefail
+for ((i=128;i<512;i+=64));do
+  j=$((i+64))
+  bash code/rowsrun.sh "$i" "$j" run
+  t="_${i}_${j}_run"
+  cmp ".work/rowsrun$t.txt" "code/receipts/holdout$t.txt"
+  cmp ".work/rowsrun$t.fees" "code/receipts/holdprice$t.fees"
+  for s in rows cash;do
+    f="rowsrun$t.fees.$s"
+    cmp ".work/$f" "code/receipts/$f"
+  done
+done
+for n in 256 512;do
+  python3 -I -B -S code/feeaudit.py "$n" | cmp - "code/receipts/fees$n.txt"
+  python3 -I -B -S code/firsttest.py "$n" 1 | cmp - "code/receipts/firsttest${n}_1.txt"
+  python3 -I -B -S code/rowaudit.py "$n" | cmp - "code/receipts/rowaudit$n.txt"
+done
+~~~

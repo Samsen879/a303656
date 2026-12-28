@@ -46,6 +46,7 @@ static Z certify(const Draw&x,int h,const Z&p){
     }
     return grade(D,ia,ib);
 }
+#ifndef RANGE_PROBE
 static Z reference(const Draw&x,int h){
     Z ia=1,ib=1;
     for(auto&t:x.loc)if(t.e[h]){
@@ -199,3 +200,4 @@ int main(int argc,char**argv){
         cout.flush();
     }
 }
+#endif
