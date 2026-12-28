@@ -320,6 +320,8 @@ python3 -I -B -S code/fullprojection.py | cmp - code/receipts/fullprojection.txt
 4. [TWIN (339)–(343)](TWIN.md)、[PACKET (346)–(348)](PACKET.md) 把余项化为第一族奇数 $(M,u,u)$ 的单混合根子域的联合零点和。即使采用正半定平方和也仍缺其估计。[TRACEFIT (355)–(363)](TRACEFIT.md) 证明上述稀疏改动可以另配一套对称、正整数重数、按 [LAYERS (350)](LAYERS.md) 共享的点列，均在实部 $1/2$。对 $\log M\ge2^{1024}$，每个域的显式公式对所有 Fourier 支撑在 $[-B,B]$ 的 (355) 测试精确成立，$e^B=M^2/(\log M)^{12}$，截断误差满足 (330)，而两种检验范数都可以无界。这些点并非改动 Euler 乘积的零点，未要求任意大支撑的公式。
 
    同一方向上更强的限制见 [LONGTRACE §§1–8](LONGTRACE.md)。先在无限稀疏面板指定局部剩余类，保留圆分域真点列，对非平凡奇阶层按本原角色的方差、平衡排列和有界重抽选取其余位置。此时同一份形式表可在 $\log M\ge2^{1024}$ 对每个域把整数支撑扩大至 $\exp(\sqrt M)$，素数 $M$ 时可到 $\exp(2^{-50} M\sqrt{\log M})$，并保留 (564)–(565) 和 $X\ge2^{J+2}$ 的分裂检验，$J=2^{2^{2048}}$。该选择仍可使原 (12) 的形式并集与 (363) 无界。这里没有保留 (260)，只说明加长截断后缺口仍在。数值核验命令为 python3 -I -B -S code/longtrace.py。
+
+   这里还可要求实际重数的整除。[MULTIPLICITY §§1–3](MULTIPLICITY.md) 把一个循环层的虚置换写成 $\varphi(t)$ 倍的整组合，得到真实域的 (869)。即使把 (350) 反演后每一层的重数强制为非负且被 $\varphi(t)$ 整除，按 [同文 §4](MULTIPLICITY.md) 对除过的密度取整再放大，仍可保留上段支撑及全部分裂检验。核验命令为 python3 -I -B -S code/zeromult.py。这里用 GRH 的域与 LONGTRACE 完全相同。
 5. [THRESHOLD §§1–6](THRESHOLD.md) 缩小上述方法限制所需的重数。只在改动前的真域上用第 3 点相同的 GRH。对任意 $c>-2-\log2$，每阶标号数压至 $F_c(D)$ 以内、$\operatorname{rad}(D)\ge D^{1-1/\log\log X}$，(405) 仍可任意大。按 (389)、(402) 同时抽取两份，(336) 左端仍有 (416) 的下界。因此 (380) 对这一类形式表的常数已到分界。缩小检验命令为 python3 -I -B -S code/threshold.py。
    [AVERAGECAP §5](AVERAGECAP.md) 对相同两族真域使用 (403)–(411)，可使换用该 $F_c$ 的 (634) 达到 $Z_m\le1$，而在停止轮平方价已达 $1/25$。这也限制按阶矩的临界常数。
 6. [BALANCED §§1–5](BALANCED.md) 给出较小指标处的限制。对 $1/4$ 右侧任意小的幂次带，允许 $C$ 恰由两个近等素数构成。只在真域上使用两族 $(m,v,v),v\mid t$ 的 GRH 和第一族 $(1,1,1)$ 的 RH。保留符号、固定小素数的全部投影、所有奇模数及混合子群在任意子区间的 (492)，仍可在局部表中使 parity 10 的完整零型 Haar 概率之和发散。命令为 python3 -I -B -S code/balanced.py。此处没有平方下界，不能据此否定 (12)。

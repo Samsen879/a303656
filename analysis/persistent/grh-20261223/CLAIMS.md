@@ -1454,12 +1454,12 @@ Lane / sub-task / target: A / 共同显式公式的次数和判别式 / N-COND
 Headline (one sentence): 圆分模数与 Kummer 循环子群同时反演后，各层仍有正次数和 (351) 的判别式下界。
 Claim type: PROVED
 Polarity: NEUTRAL
-Exact statement(s): LAYERS (349)–(354)。$\widetilde d>0,\ \widetilde A/\widetilde d\ge(\log M)/4-2$。原极点重数、次数、判别式对数和每个局部 Dirichlet 系数均满足 (350)。
+Exact statement(s): LAYERS (349)–(354)。$\widetilde d>0,\ \widetilde A/\widetilde d\ge(\log M)/4-2$。原极点重数、次数、判别式对数和每个局部 Dirichlet 系数均满足 (350)。MULTIPLICITY (869) 对开带任一点的真实零点重数作两种反演，所得有符号整数均被 φ(t) 整除。
 Hypotheses / conditions (verbatim): $M$ 为任意正奇数，$W\le (M^{-1}\mathbb Z/\mathbb Z)^2\oplus\mathbb Z/2$，$H\le W$ 循环，域为 LAYERS §1 的 $E(M,W)$。$g^\circ,\widetilde g$ 依 (349)。对 (352) 另要求 $\log M\ge2^{1024}$。无 GRH 假设。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P98、205，P-GRH-75 的次数、迹配对及延拓部分。
-Proof location (section numbers of this report): LAYERS.md §§1–2。
+Proof location (section numbers of this report): LAYERS.md §§1–2，另 MULTIPLICITY.md §§1–3，经 (871) 以整数个置换分解证明 (874)，不要求辅助域有 GRH。
 Most fragile step: 在 $\ell$ 处只对与 $\ell$ 互素的部分作整投影。用小格的相对迹提出其行列式后，余行的圆分整除给足秩差。反演圆分模数时还需要 (353) 的上界。
-Numerical checks done (what, code location, result): code/layers.py 核 462 个子群、29 个圆分迹矩阵、289564 次角色和、30456 个局部区间及相关赋值，均通过。
+Numerical checks done (what, code location, result): code/layers.py 核 462 个子群、29 个圆分迹矩阵、289564 次角色和、30456 个局部区间及相关赋值，均通过。zeromult.py 直接核 1165776 个群元素及 10260 行赋值。
 What this does NOT show: 没有假定或证明相应的每个 zeta 商全纯。判别式下界不控制方向相关。
 Inputs still missing for the target: 能够排除 (338) 式稀疏聚集的整体解析控制。
 Suggested target status: PARTIAL
@@ -1904,12 +1904,12 @@ Lane / sub-task / target: A / 共同显式公式与真实并集的距离 / N-CON
 Headline (one sentence): 即使显式公式的整数支撑达到 exp(√M)，各层点列相容、分裂计数和指定混合高度也能同一份满足，同时形式 (12) 无界。
 Claim type: CONDITIONAL
 Polarity: NEGATIVE (toward a covering, or against a method)
-Exact statement(s): LONGTRACE §1 及 §7。有同一套局部选择及正整数重数的相容中线点列，同时有 (552)、(356)、(564)–(565)、规定范围的 (255)、(256)、(492) 和三角形素数估计，(276) 及 (363) 仍成立。
+Exact statement(s): LONGTRACE §1 及 §7。有同一套局部选择及正整数重数的相容中线点列，同时有 (552)、(356)、(564)–(565)、规定范围的 (255)、(256)、(492) 和三角形素数估计，(276) 及 (363) 仍成立。按 (875)–(877) 可再同时要求每个反演层的点列重数被 φ(t) 整除，支撑不变。
 Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 仅对真实域。奇 M，$L=\log M\ge 2^{1024}$，$H$ 遍历 $W\le\mathcal A_M$ 的循环子群，$t$ 为 $|H|$ 的奇部。$B(M,W)$ 是 $2^{-48}\sqrt{L\varphi(M)\varphi(t)}\prod_{\ell\mid M,\ \ell\text{ 素}}(1-2/\ell)$ 在 $t>1$ 上的最小值，空时为无穷大。(552) 用所有 $g\in C_c^4(\mathbb R)$ 且支撑在 $[-B(M,W),B(M,W)]$ 的测试。$p\mid30M$ 保留真系数。分裂检验取 $X\ge 2^{J+2},\ J=2^{2^{2048}}$。混合高度用 $V_*=2^{300},\ j_*=2^{320}$。超支面板取 REPEATED §1 的 $j_0\ge4J$，原 schedule C、parity 10、零目标、同一历史。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–5、10、P135 (A11)，P-GRH-03、13、75、76、81、99、101–104。
-Proof location (section numbers of this report): LONGTRACE.md §§1–7。
+Proof location (section numbers of this report): LONGTRACE.md §§1–7，及 MULTIPLICITY.md §4。
 Most fragile step: 不放回排列须拆成两半以保存 1/φ(t) 方差，平方项 p≡−1 mod t 要按均值支付。反演用 (560) 的局部折扣，重抽须同时复核频率、分裂计数及所有本原方向。
-Numerical checks done (what, code location, result): code/longtrace.py，18234 种半块、44922 次揭示、15363 个反演行、48786 对支撑、2656000 个小素数混合幂。code/tracefit.py 原收据复核相同。
+Numerical checks done (what, code location, result): code/longtrace.py，18234 种半块、44922 次揭示、15363 个反演行、48786 对支撑、2656000 个小素数混合幂。code/tracefit.py 原收据复核相同。zeromult.py 核 (875) 的局部上界和 (876)–(877) 的乘子。
 What this does NOT show: 没有让点列成为改后 Euler 乘积的零点，没有给非平凡混合域任意支撑的公式。不是 GRH 对真实底数不蕴涵 (N) 的证明。
 Inputs still missing for the target: 要用真实全局算术或比 (552) 及上述条件更强的信息控制 (336)。
 Suggested target status: PARTIAL
