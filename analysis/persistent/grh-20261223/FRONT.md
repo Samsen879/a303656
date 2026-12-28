@@ -470,3 +470,23 @@ python3 -I -B -S code/topsel.py 2048 bands | cmp - code/receipts/topsel_2048_ban
 python3 -I -B -S code/polarprice.py 2048 4 8 sign | cmp - code/receipts/signprice_2048_4_8.txt
 python3 -I -B -S code/newcheck.py 2048_4_8 | cmp - code/receipts/front_2048_4_8.txt
 ~~~
+
+### 6.6 在前 1024 块上再合第 8 片
+
+第 8 片有 122998376 颗，用 [SIGNENERGY](SIGNENERGY.md) 同一合并，8 份逐份核对后用 §6.4 的小者规则，其余片照 §6.5。分片最大墙钟 1287.4 秒，CPU 624.446 秒，峰值 3685760 KiB。下列每行的 $t$ 都按 (1155)，原价向量逐项减 $.00090641$；取相应上端以上的全部素数检验 (336)。
+
+|上端|00|01|10|11|最大前缀平方上界|加余项后四类最大上界|
+|---|---:|---:|---:|---:|---:|---:|
+|$2^{41}$|.18282370|.16919340|.16009717|.16413891|.001507256897350|.199999999821835|
+|$3\cdot2^{40}$|.17921094|.16517412|.15601172|.16015598|.001842792709936|.199999994726939|
+|$2^{42}$|.17525375|.16125985|.15214968|.15632627|.002190947872765|.199999999675364|
+
+~~~sh
+for v in 0 1 2 3 4 5 6 7; do bash code/shard.sh sign 0 1024 8 8 "$v"; done
+python3 -I -B -S code/shard.py .work sign 0 1024 8 8 | cmp - code/receipts/sign0_1024_8_9.csv
+python3 -I -B -S code/front.py fused code/receipts/sign0_1024_8_9.csv
+for n in 1024 1536 2048; do
+  python3 -I -B -S code/polarprice.py "$n" 4 9 sign | cmp - "code/receipts/signprice_${n}_4_9.txt"
+  python3 -I -B -S code/newcheck.py "${n}_4_9" | cmp - "code/receipts/front_${n}_4_9.txt"
+done
+~~~
