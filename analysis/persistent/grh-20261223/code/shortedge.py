@@ -33,12 +33,12 @@ def parts(H,u):
         E+=min(1000*z,269*S)<<b
     return A,B,E
 @lru_cache(None)
-def row(j,l,h,depth=44):
-    assert 224<=j<=288 and 0<l<h<=G*j//9
+def row(j,l,h,depth=44,*,floor=36,component=parts):
+    assert 224<=j<=320 and 0<l<h<=G*j//6
     f,g=mass(l,h);best=None
-    for u in range(36,depth+1):
+    for u in range(floor,depth+1):
         if 2*u*G>=j*G-h:continue
-        A,B,E=parts(j*G-l,u)
+        A,B,E=component(j*G-l,u)
         # Error in units of S, using direct comparison and retaining all exponents.
         z=pw(u*G+3*h-j*G//2,G)
         v=F(602,100)*(F(121,10)+F(3*h,G)+u)*F(693148,10**6)*z
