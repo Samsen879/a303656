@@ -410,12 +410,12 @@ Lane / sub-task / target: A / 按共同阶扣除的质量 / N-COND
 Headline (one sentence): 共同阶质量可在 240 bit 后按 (126) 增长，这一份原判据的全程范数小于 0.00764。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): CAPACITY (126)–(127) 十二档。对任意非负质量满足每个共同阶的上限，含全部跨窗项。可给真实标签分配份额，仅余超出曲线的量。
+Exact statement(s): CAPACITY (126)–(127) 十二档。对任意非负质量满足每个共同阶的上限，含全部跨窗项。可给真实标签分配份额，仅余超出曲线的量。另见 ORDCAP (846)–(853)，以增长 (851) 的 J=92 为例，余下完整算术范数 ≤.00603332 即得 T，另一份 (12) 的 10 类余量可取 .02654848。
 Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 只在 (121) 用 (1,1,1) 第一族。若应用到真实比例和，用原 schedule C、同一历史、任一固定 parity 和 targets。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-13、18、31，基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P33 (G2),(G5)。
-Proof location (section numbers of this report): CAPACITY.md §§1–1.3。
+Proof location (section numbers of this report): CAPACITY.md §§1–1.3；续 ORDCAP.md §§1–6，依赖 BRIDGE (284a)、FRONT (550a)、CAPRANGE (646),(648)、PAIREDSIFT (370)，后两者在 (121) 用第一族 (1,1,1)，(12) 的删除另用 ORDCAP §1 原列各域。
 Most fragile step: 使用 (68) 末行的逐对证明时只有共同阶几何平均的下界，尾项需对乘积取 tilting，不能假设各端都过 1377。
-Numerical checks done (what, code location, result): bash code/capacity.sh，2049 行，短表 801 行逐项相等。十二档比较均通过。
+Numerical checks done (what, code location, result): bash code/capacity.sh，2049 行，短表 801 行逐项相等。十二档比较均通过。ordverify、coupverify 三种方法各核 4823 个双尾和、15222 格、48 个价格，32 细分见 couple2_32.txt。
 What this does NOT show: 不能保证所有真实质量自动落入这条曲线。
 Inputs still missing for the target: 较低共同阶和超出曲线的部分。
 Suggested target status: PARTIAL
@@ -626,12 +626,12 @@ Lane / sub-task / target: A / 按 top 提前共同阶的可付区间 / N-COND
 Headline (one sentence): (176) 的 23 段增长曲线在全部 D≥2^173 允许至少一单位，合计范数 <.033631。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): TRANCHES (176)–(178) 和 §1 表。另加 P-GRH-43 即可接上 q≤31、C≤127 的全零目标及文中列明的非零标签。
+Exact statement(s): TRANCHES (176)–(178) 和 §1 表。另加 P-GRH-43 即可接上 q≤31、C≤127 的全零目标及文中列明的非零标签。ORDCAP (854) 将原 (176) 的每个 b 换成 min(b,150) 且另付极远两项，合计范数 ≤.033012019，利用 (852) 可留 .06227063 的 T 余量。
 Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 此处只用第一族 (1,1,1)。原 schedule C 及同一原历史，固定 parity 与逐素数固定 targets。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-18、30–32、40、43，基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P33 (G2)。
-Proof location (section numbers of this report): TRANCHES.md §§1–2。
+Proof location (section numbers of this report): TRANCHES.md §§1–2，及 ORDCAP.md §7 (854)–(856)，另依赖 P-GRH-32 续。
 Most fragile step: (178) 对 DD' 的乘积取对数再平均，远端对每个组复用完整余项上界。组间只通过同轮内积平方和合并。
-Numerical checks done (what, code location, result): bash code/tranches.sh 的 2049 行合计与原收据整表相同，23 组全部上界通过，合计上整前约 .033630695。
+Numerical checks done (what, code location, result): bash code/tranches.sh 的 2049 行合计与原收据整表相同，23 组全部上界通过，合计上整前约 .033630695。ordwcheck 的 15222 格与 48 个含权价格通过，u=32 见 weighted3_32.txt。
 What this does NOT show: 每个共同阶超过已付质量的部分尚有余项。
 Inputs still missing for the target: 真实共同阶正偏差。
 Suggested target status: PARTIAL

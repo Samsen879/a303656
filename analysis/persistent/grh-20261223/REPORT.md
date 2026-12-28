@@ -57,6 +57,8 @@ $$
 
 [TWIN (343)](TWIN.md) 还给出只用第一族奇模数 $(M,u,u),\ u\mid M$ 的另一充分条件。对每个 $N=2M+1$ 用次数 $M\varphi(M)$ 的单混合根域的零点，把准确阶和方向指示写成两个方向差的乘积，完整投影范数误差 $<2^{-172}$。只需 (341) 的范数 $\le .1627$。这是绕开解析预删的备选输入，并不要求同时证明两条。
 
+[ORDCAP §§1–7](ORDCAP.md) 给出另一项可以单独检验的条件。仍从 $2^{39}$ 起，令 $m$ 是 (854) 的 $J=100$ 版，$R_D=(\sum_{p:D_p=D}D/H_p-m(D))_+$。若对每个有限截断 $\sqrt{\mathcal E(R)}\le.01278328$，则 T 成立。这里 $\mathcal E$ 取 P33 (G2)，不删任何标签。在 (12) 上用同一 $m$，可按 (846) 先支付份额，余下的 (336) 对四类各自只需达到 $.04186842,.03871323,.03619831,.03742171$。这两条结论取其一即可，各自仍缺真实重数的估计。原 (176) 的范数预算 .033631 也可覆盖 (854) 的 $J=150$ 版。
+
 ## 4. 证明
 
 ### 4.1 从 (336) 到 (N)
@@ -178,6 +180,8 @@ $$
 
 [OLDSHIFT §§1–5](OLDSHIFT.md) 用 (829) 逐行删旧集有序项，对 (831) 计足动作加价。10 的 $J=45,u=3,B=38$ 即使暂置 $R_M=0$，按 (808) 所得总上界仍为 $.042039726362067$，同参数未删为 $.043187573419614$。这两行都不足以推出 (12)。
 
+(852) 按共同阶两端分别施加下限，(853) 只在对两端指数分别非减的和上换核。再用 (855) 在同一表计算连续增长，(856) 支付截顶补差。这一项只在第一族 $(1,1,1)$ 使用 (121)，先前的 (12) 特定删除仍按原假设。
+
 ### 4.2 后续蕴涵的精确范围
 
 采用 Wave 3 b8c83cdd85da440eb3ee5064b83f94a16f4ab3fa 的 [W 模型](../../wave3/W/A303656-Wave3.tex)。在 $\widehat{\mathbb Z}$ 上取独立 Haar 变量 $\alpha,\beta,U_0,V_0$，令 $T_b(\gamma)$ 在 $p\ne b$ 的 $p^k$ 坐标为 $b^{\gamma\bmod\operatorname{ord}_{p^k} b}$，在 $b$ 坐标为 0。令 $\rho$ 为 $T_3(\alpha)+T_5(\beta)+U_0^2+V_0^2$ 的分布，$f_m(a)=\pi m\rho(a+m\widehat{\mathbb Z}),\ f_\infty=\pi\,d\rho/dH$，$H$ 为 Haar 概率。所有素数共用这两个指数。
@@ -298,6 +302,8 @@ bash code/fullprojection.sh
 cmp .work/fullprojection.csv code/receipts/fullprojection.csv
 python3 -I -B -S code/fullprojection.py | cmp - code/receipts/fullprojection.txt
 ~~~
+
+共同阶增长表的重放依次见 [ORDCAP §§5.1、6、7.4](ORDCAP.md)，其中 ordcap、ordcouple、ordweighted 重算原始整数，ordpay 和 ordweightprice 重算两种接口的余量。
 
 ## 6. 走不通的路线及原因
 
