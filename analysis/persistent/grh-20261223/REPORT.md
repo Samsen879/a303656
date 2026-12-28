@@ -278,7 +278,9 @@ python3 -I -B -S code/polar.py report code/receipts/polar_334860_60000_16_*_3_40
 |全部 $10^7<p\le2^{39}$ 的投影|10575634156 颗，新窗 5142817901 颗，新增投影平方价中的双向交叉占比超过 95.62%|[P-GRH-97](GRAM.md) · FINITE COMPUTATION|
 |同一前缀的 (12) 费用|方向分组到 $q\le100000$，四组最大平方价 $\le.001387453491079992$|[P-GRH-100 §3](BLEND.md) 的前缀实算|
 |$2^{39}<p\le2^{41}$，$q<3001$ 内部|503352305 颗；(861) 用 $G$，平方价上界 .006189227536041790|[ROWENERGY §3](ROWENERGY.md)，python3 -I -B -S code/rowprice.py 1024|
+|同批的混合边际|$q<251$ 取 $d=3$，其余取 $d=2$，内部平方价上界 .000899730357047689|[ROWENERGY §4](ROWENERGY.md)，python3 -I -B -S code/margprice.py 256 1024 8 11 2 0 等三表|
 |同区间 $q<251$ 的 $G$ 列|三坐标边际 (865) 上界 .000116323636387083，直接 (G2) 上界 .000012759953084264|[ROWENERGY §4](ROWENERGY.md)，python3 -I -B -S code/margprice.py 256 1024 0 4 3 0|
+|$10^7<p\le3\cdot2^{40}$ 的标签|59356747400 颗，独立计数一致|[FOLD §3.3](FOLD.md)，python3 -I -B -S code/front.py count 1536|
 |原 (9) 至 $2^{41}$|相对 $2^{39}$ 原价增量上界 .011107656322638899，充分余额 .023050733973445065|[BRIDGE §11](BRIDGE.md)，python3 -I -B -S code/urange.py 1024 4|
 |同端点重算第 0–2 片|三片新增原价 $[.000041840966174678,.000041840970114257]$，全部充分余额 $.023427785751364432$|[BRIDGE §12](BRIDGE.md)，python3 -I -B -S code/wideraw.py 1024 4 1 1 1|
 |(12) 前缀至 $2^{41}$|40157995052 颗，四类中最大平方价 $\le.001612882526278$|[FRONT §5.1](FRONT.md)，python3 -I -B -S code/polarprice.py 1024 4 4 sign|
