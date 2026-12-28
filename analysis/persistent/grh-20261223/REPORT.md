@@ -325,6 +325,8 @@ python3 -I -B -S code/fullprojection.py | cmp - code/receipts/fullprojection.txt
 
 共同阶增长表的重放依次见 [ORDCAP §§5.1、6、7.4](ORDCAP.md)，其中 ordcap、ordcouple、ordweighted 重算原始整数，ordpay 和 ordweightprice 重算两种接口的余量。
 
+[SCALAR §3](SCALAR.md) 的 10575634156 颗前缀矩实测与重放给出 (888) 的量级参照。完整的 $24\le j\le38$ 窗内，即使保留全部标签，相对候选上限最大为 .129757 以内，末窗不超过 .078954。第 33、37 窗有反升。
+
 ## 6. 走不通的路线及原因
 
 1. [GRH §§2–4](GRH.md) 列出 W5 每笔交叉。P207 在第一族 $(d,d,1),(d,1,d)$ 对应奇数分母的 Dedekind zeta GRH 下直接越过 P196 的大阶必要条件。例外素数仍可能在同一低位方向和多个 top 集中。P212 从 $j_0=2^{10017}$ 起只付长轴的内部项。原 (9) 也没有已证的跨窗正定性。
