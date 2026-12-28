@@ -285,6 +285,8 @@ $$
 
 [NEWBANDS §§2–5](NEWBANDS.md) 在 (300) 两笔第一矩里把 (1145) 与 (1154) 合用，限于两族 $(Cd,C,C),(\ell d,\ell,1),(\ell d,1,\ell),(u,u,1),(u,1,u)$ 及第一族 $(1,1,1)$，各变量范围同该文。原 $.0008597$ 改成 $.000121213991$。另由 (207)–(208) 的整数人数和 (210)，用去 (209) 额度的每个 $D$ 必有 $z_D\ge1$，无 GRH 地把 $.0002$ 改成 $.000032075136$。合计把 (337)、(550a) 的常数项从 $.001276043$ 改成 $.000369633$。§3.2 的新表将整笔 $.00090641$ 加在各自的余项，和原价的总和完全相同。
 
+[NEWBANDS §6 (1163)](NEWBANDS.md) 单独重算 (808) 和 (1143)。(1142) 的第 5 轮仍带完整 $T$。在 parity 10、$u_{\rm grid}=14,B_{\rm grid}=50$，$J=44$ 的 $R',R_M$ 限额分别为 $.001570,.001610$，$J=45$ 分别为 $.004330,.004365$。沿用 (857) 不含 (1142) 的表，10 在 $J=46,47$ 两种余表可取 $.00400641,.01040641$，01 在 $J=38$ 两种分别可取 $.00620641,.00550641$。这里均沿用同一行先前的余表定义，仍待证明对全部截断成立。
+
 ### 4.2 后续蕴涵的精确范围
 
 采用 Wave 3 b8c83cdd85da440eb3ee5064b83f94a16f4ab3fa 的 [W 模型](../../wave3/W/A303656-Wave3.tex)。在 $\widehat{\mathbb Z}$ 上取独立 Haar 变量 $\alpha,\beta,U_0,V_0$，令 $T_b(\gamma)$ 在 $p\ne b$ 的 $p^k$ 坐标为 $b^{\gamma\bmod\operatorname{ord}_{p^k} b}$，在 $b$ 坐标为 0。令 $\rho$ 为 $T_3(\alpha)+T_5(\beta)+U_0^2+V_0^2$ 的分布，$f_m(a)=\pi m\rho(a+m\widehat{\mathbb Z}),\ f_\infty=\pi\,d\rho/dH$，$H$ 为 Haar 概率。所有素数共用这两个指数。
@@ -435,6 +437,8 @@ python3 -I -B -S code/fullprojection.py | cmp - code/receipts/fullprojection.txt
 ~~~sh
 python3 -I -B -S code/newbands.py | cmp - code/receipts/newbands.txt
 python3 -I -B -S code/newcheck.py | cmp - code/receipts/newcheck.txt
+python3 -I -B -S code/newdeep.py 16 | cmp - code/receipts/newdeep16.txt
+python3 -I -B -S code/newdeep.py 256 | cmp - code/receipts/newdeep256.txt
 ~~~
 
 ## 6. 走不通的路线及原因
