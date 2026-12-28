@@ -1148,13 +1148,13 @@ Lane / sub-task / target: A / 共同阶分段的全指标检验 / T
 Headline (one sentence): 不限制 C 排除了小 top、有限共同阶的全部前缀外惰性素数，最远到 2^24。
 Claim type: FINITE COMPUTATION
 Polarity: POSITIVE (toward (N))
-Exact statement(s): [64] 300001<D≤2^20、q≤97 时，全部惰性素数只有 2758 颗，p≤866745331，不限 C。COMPLETE §1 表，含小表的第二实现检验。以上共同阶在 (1) 中不贡献 R_N 标签。 [72] q≤31、300001<D≤2^22 的惰性素数全部 ≤2871284599。COMPLETE §2，新增 3672 个阶，不限 C；这些阶上有 836 颗惰性素数。 [83] 在 3–13 的 top 上，全 C 的检查连续接到共同阶 2^24。$300001<D\le2^{24},\ q\le13$ 的惰性素数一律 $p\le4\cdot10^9$。新段 $2^{22}<D\le2^{24}$ 有 121 颗，最大 342897787。
-Hypotheses / conditions (verbatim): [64] 无 GRH 假设。D=[ord_p 9,ord_p 25]，q 为 D 的最大素因子，p>3 为 3 mod 4 素数。 [72] 无其它假设，D 是两阶最小公倍数，q 为其最大素因子。 [83] $D=[\operatorname{ord}_p9,\operatorname{ord}_p25]$，$q=P^+(D)$，$p>3$ 且 $p\equiv3\bmod4$。不使用 GRH。
+Exact statement(s): [64] 300001<D≤2^20、q≤97 时，全部惰性素数只有 2758 颗，p≤866745331，不限 C。COMPLETE §1 表，含小表的第二实现检验。以上共同阶在 (1) 中不贡献 R_N 标签。 [72] q≤31、300001<D≤2^22 的惰性素数全部 ≤2871284599。COMPLETE §2，新增 3672 个阶，不限 C；这些阶上有 836 颗惰性素数。 [83] 在 3–13 的 top 上，全 C 的检查连续接到共同阶 2^24。$300001<D\le2^{24},\ q\le13$ 的惰性素数一律 $p\le4\cdot10^9$。新段 $2^{22}<D\le2^{24}$ 有 121 颗，最大 342897787。 HGFLOOR §§1–2.2，p>2^39、min(h,g)≤1000 时 hg≥2^27，全 top。
+Hypotheses / conditions (verbatim): [64] 无 GRH 假设。D=[ord_p 9,ord_p 25]，q 为 D 的最大素因子，p>3 为 3 mod 4 素数。 [72] 无其它假设，D 是两阶最小公倍数，q 为其最大素因子。 [83] $D=[\operatorname{ord}_p9,\operatorname{ord}_p25]$，$q=P^+(D)$，$p>3$ 且 $p\equiv3\bmod4$。不使用 GRH。 h=ord_p 9，g=ord_p 25，p 为 3 mod 4 素数。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P93 §6 及 fibrekit，素性用整除证书。
-Proof location (section numbers of this report): COMPLETE.md §§1–3，衔接点在 CORRIDOR §2。
+Proof location (section numbers of this report): COMPLETE.md §§1–3，衔接点在 CORRIDOR §2。 HGFLOOR.md (1599)–(1600) 限已列 u。
 Most fragile step: 需饱和去除非原生因子，并复核全部余数的素性、完整分解和实际共同阶。
-Numerical checks done (what, code location, result): [64] code/complete.sh 与 code/complete.py，两张表 1190、12924 个 D，小表另核 10^5 内 391 颗。 [72] code/complete.sh 与 code/complete.py，970 个非空余数逐个分解，fibrekit 核两阶。 [83] code/complete.sh、code/complete.py，495 个 D，144 个非空余数，全部素因子逐一核共同阶。
-What this does NOT show: 不涉及各 top 段共同阶上限外的素数。
+Numerical checks done (what, code location, result): [64] code/complete.sh 与 code/complete.py，两张表 1190、12924 个 D，小表另核 10^5 内 391 颗。 [72] code/complete.sh 与 code/complete.py，970 个非空余数逐个分解，fibrekit 核两阶。 [83] code/complete.sh、code/complete.py，495 个 D，144 个非空余数，全部素因子逐一核共同阶。 code/hgfloor.sh、code/hgverify.py，小表支撑 195 项及实素数 120 颗全过，首批 58 个超限余数全部拆成小因子。
+What this does NOT show: 不涉及上述共同阶和已核阶积区间之外的素数。
 Inputs still missing for the target: 高位余段的统一算术付款。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 在有限层实际运行截断 C 的枚举，远端按 (280)–(281)。
