@@ -55,8 +55,16 @@ Z improved_cost(const vector<pair<int,int>>& rec,int m,const Z& den,U factor,con
     if(v<orig){++improved;return v;}
     return orig;
 }
+#if defined(SAVE_PRELIMINARY) || defined(LOAD_PRELIMINARY)
+#include "halfstage.hpp"
+#endif
 void preliminary(const vector<Group>& ps){
     half_phase=true;
+#ifdef LOAD_PRELIMINARY
+    reload_stage();
+    half_phase=false;
+    return;
+#endif
     run(ps,0);
     for(int h=0;h<vertices;h++){
         check(answer[h]==answer[h+vertices]);
@@ -65,6 +73,9 @@ void preliminary(const vector<Group>& ps){
             cout<<"half root "<<h<<" "<<m<<" "<<i<<" "<<j<<" "<<other[h][m*A+i*L+j]<<"\n";
     }
     midpolicy=changes;changes=0;
+#ifdef SAVE_PRELIMINARY
+    checkpoint(true);
+#endif
     half_phase=false;
     cerr<<"second phase cpu "<<double(clock())/CLOCKS_PER_SEC<<endl;
 }

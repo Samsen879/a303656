@@ -9,6 +9,10 @@
 #endif
 #include "twomarks.cpp"
 #ifdef HALFGRID
+#if defined(SAVE_PRELIMINARY) || defined(LOAD_PRELIMINARY)
+#include <zlib.h>
+#include <fstream>
+#endif
 #include "halfgrid.hpp"
 #endif
 
@@ -213,6 +217,9 @@ int main(int argc,char**argv){
     for(auto&g:ps)cout<<"group "<<g.lo<<" "<<g.hi<<" "<<g.b<<" "<<g.count<<" "<<g.sum<<"\n";
 #ifdef HALFGRID
     halfgrid::preliminary(ps);
+#ifdef SAVE_PRELIMINARY
+    return 0;
+#endif
 #endif
     run(ps,0);
 #ifdef CLONEGAP

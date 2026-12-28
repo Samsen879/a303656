@@ -269,3 +269,19 @@ cmp .work/mid_45_3_38.txt code/receipts/mid_45_3_38.txt
 python3 -I -B -S code/midcheck.py 45 3 38 | cmp - code/receipts/midcheck_45_3_38.txt
 python3 -I -B -S code/gateprice.py mid 16 45 3 38 | cmp - code/receipts/midprice_45_3_38.txt
 ~~~
+
+### 5.4 分开计算两套权重
+
+为在单个计算限时内核对细表，先独立完成奇格，再完成偶格及公共初始点。第一份进程只存四个根数组、动作计数及大小标志。第二份作 SHA-256 比较，读回相同端序的整数并核输入标志、表长及最大元。两份输出的公共输入和奇格部分逐字比较。对 $24,1,16$ 的完整测试，分步和连续两种二进制产生相同的 1125486 字节，摘要均为
+~~~
+d80d56b732d1cec27ce2ee015c703d631803ffb13803c559bab4b36c5bcc4fb3
+~~~
+两阶段 CPU 各 1.92764、1.96336 秒。第二份重放在已有连续输出时强制相等。
+
+~~~sh
+# 按 §5.3 先生成合成小表
+bash code/halfstage.sh save 24 1 16 test
+bash code/halfstage.sh load 24 1 16 test
+cmp .work/mid_24_1_16_test.s2.txt .work/mid_24_1_16_test.txt
+sha256sum .work/mid_24_1_16_test.s2.txt
+~~~

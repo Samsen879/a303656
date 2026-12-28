@@ -1,5 +1,6 @@
 """Here: python3 -I -B -S code/midcheck.py 24 1 16 test
 Here: python3 -I -B -S code/midcheck.py 45 3 38
+Here: python3 -I -B -S code/midcheck.py 44 9 50
 """
 from fractions import Fraction as F
 from pathlib import Path
@@ -86,11 +87,13 @@ def run(j,u,b,*opt):
     data=p.read_text().splitlines(True)
     old=''.join(r for r in data if not r.startswith(('half ','mid')))
     ref=Path('.work')/f'gate_{stem}.txt' if tiny else root/f'gate_{stem}.txt'
-    if ref.exists():assert ref.read_text()==old
-    else:
-        assert not tiny
-        (Path('.work')/f'gate_{stem}.txt').write_text(old)
-        (Path('.work')/f'combined_old_{stem}.txt').write_text(''.join(r for r in data if not r.startswith(('half ','mid','gate '))))
+    if tiny or ref.exists():assert ref.read_text()==old
+    if not tiny:
+        for basefile,lines in [('gate',old),('combined_old',''.join(r for r in data if not r.startswith(('half ','mid','gate '))))]:
+            for where in (root,Path('.work')):
+                file=where/f'{basefile}_{stem}.txt'
+                if file.exists():assert file.read_text()==lines
+                elif where!=root:file.write_text(lines)
     info,=[list(map(int,r.split()[1:])) for r in data if r.startswith('midinfo ')]
     groups=[tuple(map(int,r.split()[1:])) for r in data if r.startswith('group ')]
     gates={};new={}
