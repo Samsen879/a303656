@@ -353,3 +353,28 @@ python3 -I -B -S code/frontbands.py 1536 8 | cmp - code/receipts/frontbands1536_
 ~~~
 
 端点变大并不要求用这版，尤其当跨段范数的三角不等式损失较大时。把 $2^{41}$ 版的额度直接接到 $3\cdot 2^{40}$ 后不可取。
+
+### 6.1 至 1536 块的小轮重算和符号表
+
+对 §6 的同一原价用 TOPPAIR §5 的加强。以全部 71303 颗小轮标签为输入及同一选型。两半的 CPU 分别为 .931、402.324 秒，墙钟 2.329、955.224 秒，含每次读入。另用 §5.2 前段的符号表，在第 2、3 片对前 512 和前 1024 块均试，第 4 片只试前 1024 块。每次都计足高于该端点的各批范数之和，其他片同 §6。
+
+|parity|平方上界|可取 $t_c$|加余项后上界|
+|---|---:|---:|---:|
+|00|.000365366452417|.17821244|.199999998034953|
+|01|.001173146413905|.16363387|.199999998274741|
+|10|.001920482576141|.15422177|.199999990672571|
+|11|.001560271789457|.15848191|.199999998646840|
+
+~~~sh
+bash code/topsel.sh 1536 3 13
+bash code/topsel.sh 1536 17 31
+for k in 3_13 17_31
+do
+    cmp ".work/topsel_1536_$k.csv" "code/receipts/topsel_1536_$k.csv"
+done
+for mode in check price bands
+do
+    python3 -I -B -S code/topsel.py 1536 "$mode" | cmp - "code/receipts/topsel_1536_$mode.txt"
+done
+python3 -I -B -S code/polarprice.py 1536 4 5 sign | cmp - code/receipts/signprice_1536_4_5.txt
+~~~
