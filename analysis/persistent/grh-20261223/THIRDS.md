@@ -325,3 +325,7 @@ for c in 4 0 1 2; do
     cmp - "code/receipts/${t}_check.txt"
 done
 ~~~
+
+### 9.2 其余逐符号支的底表
+
+按 §9.1 的 matchcells 循环另取 246、256。仍然 $s=5,\ldots,9$，$c=0,1,2$ 共 30 份。matchaudit.new 和 matchcells.read 在 $144\le k\le384$ 的 209670 个候选值一致。两份程序都读已提交的整数表；重新构造使用同一 shell 命令。下节再在签名更新后汇总，不把 $c=0,1,2$ 的无效列作为候选。
