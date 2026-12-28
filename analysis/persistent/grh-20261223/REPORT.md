@@ -185,6 +185,8 @@ $$
 
 每行加对应的 $t_c$ 和新增费用后严格小于 $.2$，与 $\nu\ge1/5$ 矛盾。旧集平方费用由 [D-CRIT §10](../../wave4/rounds/R01/S1-A-D-CRIT/report.md) 小于 $16/25$，于是 (12) 和 (3) 给总坏质量 $<(.8+.2)^2=1$，存在共同避点。
 
+[PRIMEMEAN (1116)–(1121)](PRIMEMEAN.md) 无额外 GRH。在 $X\ge4\exp(2^{30}),\ D>\exp(X^4)$，$t=\log D$，若同阶零型人数不超过 $\exp\sqrt{t(\log t+\log\log t-2-\log16)_+}$，只须对 $\ell\mid r,\ell>q^{\theta_q}$ 的素数再核 (1117) 的方向重合，就能另付这些份额，(336) 左端另加 $X^{-4}$。这里 $.49\le\theta_q<1/2$。人数的指数主系数为 1，(1119) 两种正核各自的临界常数含等号。没有证明真实重数满足这些条件。
+
 (336) 还可放宽。按 [FIRSTFACTORS (389)](FIRSTFACTORS.md) 在三组删除后对 $D>\exp(X^4)$ 再抽取份额，只用余量检验 (336)。这里 $X\ge\exp(\exp(10000))$，逐阶加权份额总和至多 $\exp\sqrt{t(\log t+\log\log t-2-\log2)_+/2}$，$t=\log D$，零型权 1，非零型权 $D/\max(h,g)$。由 (380) 与同一 $f$ 的内积至多再付 $2/X^4$，合计仍严格小于 $1/5$。关键在只对较早的低位因子改用真实核的累计预算，并为两对标签各保留一份独立的未来平均。这一步不增加零点假设，也未断言真实重数都满足该界。
 
 [AVERAGECAP (633)–(643)](AVERAGECAP.md) 放宽逐阶要求。另取一个不重叠份额，令 $F(D)$ 是上段的指数函数。在相同 $X$ 下，$h=g$ 的这一份只要各阶总份额 $A_D$ 满足 $\sum_D\kappa_q A_D^2/(DF(D))\le1$，就可再付范数 $2X^{-4/3}$ 以内。对任意 $h,g$，用 (633) 的两种权 $A_D,B_D$ 把分子换成 $A_D B_D$。证明是 (638) 每阶选一次或二次上界，再用 (639) 同时控制多个期望的乘积。只对一个期望的变化作平方估计，故先前的公因子只出现一次。(634) 还给要求的矩次数趋于 1 的版本，不额外使用零点假设。该文 §7 估计 $C\ge33$ 子表的这个和约为 $.00042125$，只作有限示数。没有把这个量外推成证明。
@@ -392,6 +394,8 @@ python3 -I -B -S code/fullprojection.py | cmp - code/receipts/fullprojection.txt
 ~~~
 
 [DIRECTIONCOUNT §§4–5](DIRECTIONCOUNT.md) 的两个核付款见 ordangle、ordsmall、angleprice。$10^7<p\le2^{42},251\le q<3001$ 的 1282275233 颗中，同阶异对逐个 $\ell>251$ 作 9194543 次比较，重合 17406 次，17399 个 $D$ 有重合。均匀模型的期望约 17317.54，只作比较。汇总、详细样本及代数检验见 anglepairs、angleverify、anglealgebra。
+
+[PRIMEMEAN §5](PRIMEMEAN.md) 的 primemean.py 核两类 Euler 乘积和边界常数，包括 37184 个小阶有序对。
 
 共同阶增长表的重放依次见 [ORDCAP §§5.1、6、7.4](ORDCAP.md)，其中 ordcap、ordcouple、ordweighted 重算原始整数，ordpay 和 ordweightprice 重算两种接口的余量。
 
