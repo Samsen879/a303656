@@ -285,3 +285,26 @@ bash code/halfstage.sh load 24 1 16 test
 cmp .work/mid_24_1_16_test.s2.txt .work/mid_24_1_16_test.txt
 sha256sum .work/mid_24_1_16_test.s2.txt
 ~~~
+
+### 5.5 $J=44,u=9,B=50$ 仍然超出
+
+同样的 (886) 与 (857) 估价，初始点 586302 个，约数访问 455008137 次，第二套有 49359554 次非均匀选择。$K_3>0$ 的状态有 465157 个改进，移动 2259899583 次（计数用 64 位无符号）。加初始尾之前由 .036350984670889 改到 .034406532442787 以下，两者均上整，实际节约在这张上界表中至少 .001944452228101。CPU 2957.26 秒。另算 44 位的轮转均值表，CPU 169.977 秒。
+
+在 (808) 取 $T=0$。下表每项都是 10 的上界，仍然**不能**给出 44 位的充分条件。收据的 $-1$ 代表零处就未通过，不作负份额。
+
+|分段|$R'$|$R_M$|最大所在段、状态（从 0 起）|
+|---:|---:|---:|---|
+|16|.040332683201085|.040315193616908|1,4|
+|256|.040330191220421|.040312727107394|23,4|
+
+~~~sh
+bash code/halfgrid.sh 44 9 50
+cmp .work/mid_44_9_50.txt code/receipts/mid_44_9_50.txt
+python3 -I -B -S code/midcheck.py 44 9 50 | cmp - code/receipts/midcheck_44_9_50.txt
+python3 -I -B -S code/firsteight.py .work/combined_old_44_9_50.txt | cmp - code/receipts/pricecombined_old_44_9_50.txt
+python3 -I -B -S code/gatecheck.py 44 9 50 | cmp - code/receipts/gatecheck_44_9_50.txt
+bash code/rotmean.sh 2 44
+cmp .work/rotmean_2_44.csv code/receipts/rotmean_2_44.csv
+python3 -I -B -S code/gateprice.py mid 16 44 9 50 | cmp - code/receipts/findmid_44_9_50.txt
+python3 -I -B -S code/gateprice.py mid 256 44 9 50 -1 -1 | cmp - code/receipts/midprice_44_9_50.txt
+~~~
