@@ -335,3 +335,21 @@ python3 -I -B -S code/shard.py .work sign 0 1024 4 8 | cmp - code/receipts/sign0
 python3 -I -B -S code/front.py fused code/receipts/sign0_1024_4_5.csv
 python3 -I -B -S code/polarprice.py 1024 4 5 sign | cmp - code/receipts/signprice_1024_4_5.txt
 ~~~
+
+## 6. 至 $3\cdot 2^{40}$ 的完整前缀（P-GRH-127 续）
+
+取整数 $n\ge42$，在 $3\cdot 2^{40}<p\le2^n$ 按原 (336) 检验。各 $n$ 取同一前缀上界。全部 59356747400 颗由 [FOLD §3.3](FOLD.md) 对账。重算第 0、1 片的 selector，把新 512 块在第 2 至 10 片的各片投影范数加到 §5 当片的旧范数上。更高片按批加到相应旧范数上。再按 (550a) 付款。下表 $t_c$ 逐类下取到 $10^{-8}$，最后一列是 (12) 中加入该 $t_c$ 后的同一上界。没有修改 GRH 付款、常数或假设。
+
+|parity|基础平方上界|可取 $t_c$|加余项后上界|
+|---|---:|---:|---:|
+|00|.000395756411633|.17748118|.199999997128747|
+|01|.001246269756155|.16260423|.199999991754528|
+|10|.002059168445348|.15268678|.199999998396190|
+|11|.001674851870127|.15707939|.199999993294202|
+
+~~~sh
+python3 -I -B -S code/front.py price 1536 8 | cmp - code/receipts/front1536_8.txt
+python3 -I -B -S code/frontbands.py 1536 8 | cmp - code/receipts/frontbands1536_8.txt
+~~~
+
+端点变大并不要求用这版，尤其当跨段范数的三角不等式损失较大时。把 $2^{41}$ 版的额度直接接到 $3\cdot 2^{40}$ 后不可取。

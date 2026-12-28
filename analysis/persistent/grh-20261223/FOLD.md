@@ -260,6 +260,22 @@ cmp .work/low1024_1536_8_9.csv code/receipts/low1024_1536_8_9.csv
 python3 -I -B -S code/fold.py check .work/low1024_1536_8_9.csv
 ~~~
 
+第 9 片 60761176 颗，墙钟 4074.57 秒、CPU 1670.30 秒、峰值 1593476 KiB。第 10 片 93917624 颗，按 $\lfloor q/2\rfloor\bmod3$ 分三份，0、1、2 份依次 43671812、0、50245812 颗，墙钟各 2548.66、6.84894、2456.60 秒，CPU 各 1049.87、2.7067、1113.48 秒，峰值 1472896 KiB。中间份要求 $q\equiv3\bmod6$，在这里必空。
+
+~~~sh
+bash code/low.sh 1024 1536 9 10
+cmp .work/low1024_1536_9_10.csv code/receipts/low1024_1536_9_10.csv
+python3 -I -B -S code/fold.py check .work/low1024_1536_9_10.csv
+for v in 0 1 2; do bash code/shard.sh low 1024 1536 10 3 "$v"; done
+for path in .work code/receipts/shards
+do
+    python3 -I -B -S code/shard.py "$path" low 1024 1536 10 3 | cmp - code/receipts/low1024_1536_10_11.csv
+done
+python3 -I -B -S code/fold.py check code/receipts/low1024_1536_10_11.csv
+~~~
+
+最后两片补齐，见 [FRONT §6](FRONT.md)。低段从第 2 片起相加，前两片直接取全部历史的 selector。
+
 ### 3.4 在 1536 后的分批
 
 仍用 §3 同一命令和 11 片压缩。
@@ -273,6 +289,8 @@ python3 -I -B -S code/fold.py check .work/low1024_1536_8_9.csv
 |1600|1616|595059840|7562554|16432143|2850.27|1056.37|2128388|
 |1616|1632|594880437|7536355|16380323|2829.23|1061.87|2127952|
 |1632|1648|594667604|7514679|16342296|2733.73|1051.91|2127444|
+|1648|1664|594468865|7492630|16293474|2352.18|1056.77|2127304|
+|1664|1680|594262686|7465428|16242616|2439.47|1067.37|2126584|
 
 ## 4. 预检至 $2^{43}$（P-GRH-127 续）
 
