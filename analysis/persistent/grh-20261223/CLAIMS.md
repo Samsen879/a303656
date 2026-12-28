@@ -644,13 +644,13 @@ Lane / sub-task / target: A / 深 top 幂与光滑共同阶 / N-COND
 Headline (one sentence): 低位核按对角归一后的精确范数给出补充价格 (179)，且 (181) 可收下全部 C≤D^(1/40) 的真标签。
 Claim type: PROVED
 Polarity: POSITIVE (toward (N))
-Exact statement(s): PRIMARY (179)–(181)。联合费用范数 <3/2048，q 固定时第一项仅由低位主因子个数、总指数和顶幂深度确定。
-Hypotheses / conditions (verbatim): 奇数 D>1，q=P^+(D)。 (181) 要求 log D≥10000 且 q≤(log D/300)^(4/3)。原 schedule C，真标签 p=2CD+1，两阶任意。无 GRH。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P33 (G2),(G5)、P35 (G12)–(G14)、P71 (Z1)、P209 (W2)，P-GRH-40、42。
-Proof location (section numbers of this report): PRIMARY.md §§1–3。
-Most fragile step: 第 0 行的系数为平方根修正。先归一化再取权，s=3/4 只在固定 q 的有限 Euler 乘积使用。
-Numerical checks done (what, code location, result): code/primary.py 600 行、233781 个有序项、618 个真实顶幂及同比扩大后的形式阶检查通过。
-What this does NOT show: 极大 C 的增长仍未被完全控制。这些份额在每个 D 只使用一次。
+Exact statement(s): PRIMARY (179)–(181)。联合费用范数 <3/2048，q 固定时第一项仅由低位主因子个数、总指数和顶幂深度确定。 (966)–(972) 对 $D\le X,\ L=\log\log X\ge180$ 的非负支撑给 $\mathcal D\le\mathcal E\le e^{2.96\sqrt{(\log X)/L}}\mathcal D$。最优对数系数位于 (968) 两端，极限 $2\sqrt2$。
+Hypotheses / conditions (verbatim): 奇数 D>1，q=P^+(D)。 (181) 要求 log D≥10000 且 q≤(log D/300)^(4/3)。原 schedule C，真标签 p=2CD+1，两阶任意。无 GRH。 (966) 对任意非负列，D>1 为奇数，原 I、κ。形式下界允许选择非整数权。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P33 (G2),(G5)、P35 (G12)–(G14)、P71 (Z1)、P209 (W2)，P-GRH-40、42。 EARLY (65) 及基线 EXCESS §3。
+Proof location (section numbers of this report): PRIMARY.md §§1–3。 LOWKERNEL.md §§1–4。
+Most fragile step: 第 0 行的系数为平方根修正。先归一化再取权，s=3/4 只在固定 q 的有限 Euler 乘积使用。 (969) 去列约束后仍需行支撑，(972) 截断按二次型有序项。
+Numerical checks done (what, code location, result): code/primary.py 600 行、233781 个有序项、618 个真实顶幂及同比扩大后的形式阶检查通过。 lowkernel.py 核 4200 行、256 维截断、3283 颗真素数的 49463 个有序项。
+What this does NOT show: 极大 C 的增长仍未被完全控制。这些份额在每个 D 只使用一次。 (968) 的下界未用真实素数实现。
 Inputs still missing for the target: 补充价格外的高重数和过渡窗标签。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 将这一项与 (176) 合并到剩余算术命题。

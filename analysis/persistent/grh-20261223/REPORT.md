@@ -85,6 +85,8 @@ $$
 $$
 在 $L\ge67108945$ 这已含临界点 $1/5$。不影响此前额度。重放用 python3 -I -B -S code/spent.py 和 python3 -I -B -S code/across.py。
 
+[LOWKERNEL (966)–(972)](LOWKERNEL.md) 给出了跨阶平方和的显式代价。对任意 $D\le X,\ \log\log X\ge180$ 上的非负列，把相同 $q,r$、不同 $a$ 的 $B_{q^ar}/q^a$ 相加，所得对角和 $\mathcal D(B)$ 满足 $\mathcal D\le\mathcal E\le\mathcal D\exp(2.96\sqrt{\log X/\log\log X})$。$\mathcal E$ 为 (G2)，(W1) 用 $A_D$，(12) 用 $G_D$。对任意非负列，最优乘数的对数除以 $\sqrt{\log X/\log\log X}$ 趋于 $2\sqrt2$。该下界不对真素数作断言。证明不使用 GRH。重放用 python3 -I -B -S code/lowkernel.py。
+
 [SMALLK (956)](SMALLK.md) 使用 $A_*=8.01$ 和 $m_0$ 的截点 $(X/m)^{1/10}$，在 $j\ge2^{128},\ muv(X/m)^{1/8.01}\le\sqrt X/(60\log X)$ 下把上述常数改为 $2^{128}$。GRH 仅用于 (940) 的两族 $(ma,u,v)$，$a\le (X/m)^{1/8.01}$。重放用 python3 -I -B -S code/smallk.py。
 
 从 $j\ge2^{262}$ 起，[OUTERSHAPE (950)–(955)](OUTERSHAPE.md) 把 $\log_XY_p\le.201$ 的未付者限为两型，且 $q\Vert D$。除小于 $X^{.00084}$ 的因子外，$AB$ 须为八颗不同的 $X^{.097}$ 至 $X^{.1011}$ 间素数的乘积，或两轴共有一颗约 $X^{.1}$ 的素数、另有三颗约 $X^{.2}$ 的素数。该文 §3 只用 (3) 的两族 $(Qd,q,1),(Q[d,\ell],\ell,1)$ 及交换两根和 $(Q[d,\ell_0],\ell_0,\ell_0)$，$Q$ 为完整 top 幂。重放用 python3 -I -B -S code/outershape.py。两种形状还没有全部付清。
