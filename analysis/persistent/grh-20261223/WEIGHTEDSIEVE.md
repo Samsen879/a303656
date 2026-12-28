@@ -135,3 +135,31 @@ python3 -I -B -S code/matchaudit.py matchcap 256 246 236 226 -- tap01 tap27 tap2
 ~~~
 
 前两行的局部重放将两个命令的 256 246 去掉，比较 matchlower 及 matchlower_check 两份收据。每个 matchcells 保留四个支撑输入与十六进制输出的 SHA-256，以及逐格向上取整的最小值。四个 $J$ 各自的 208 个可替换格都严格减少。matchaudit 直接由 missingtop.txt 复加，按物理条带位置和所有 $k$ 重新核固定方案，$b_0=48$ 时与 THIRDS §8 的未替换价格比较。取 $b_0=18,20,\ldots,48$、七个前缀，1792 个严格比较通过，最小余量至少 $5056\cdot10^{-16}$。
+
+## 7. 只用实际的符号支
+
+(1447) 的三个 $\sigma_C$ 已给定 $c$ 后即可分别计算。取 0 表示 $10$ 一支（按 MISSINGTOP §4 可同时供 $00$ 使用），1 表示 $01$，2 表示 $11$，4 才表示 §6 的逐格最大。允许针对固定 $c$ 另选同一规则中的 $b_0$ 和非降上端。付款 (1446) 不随这种选择减少。下表仍用 $e=384,v=9,b=48$、3072 块、签名至第 9 片、$G_0=1000$、$b_0=22$ 和 §6 的条带收据与上端。
+$$
+ \begin{array}{c|cc}
+ J&00&10\\ \hline
+ 226&.01200392&.00155945\\
+ 236&.04808701&.03666512
+ \end{array}                                                            \tag{1500}
+$$
+这里是扣完 (1407) 的门槛，位置和 (1466) 一样。只使用下列检查程序打印的 best 行的非 NA 项。生成程序为复用上一步的四列布局仍算出全部四个数，未经相应符号支核验的列没有上界意义。
+
+~~~sh
+for J in 226 236; do
+  for s in 5 6 7 8 9; do
+    bash code/matchcells.sh "$J" "$s" 0 5
+    a="matchcells_$J""_$s""_0_5.txt"
+    cmp ".work/$a" "code/receipts/$a"
+  done
+done
+python3 -I -B -S code/matchcap.py 3072 9 226 236 -- tap01 tap27 tap284a tap284b --parity 0 |
+  cmp - code/receipts/match10.txt
+python3 -I -B -S code/matchaudit.py match10 226 236 -- tap01 tap27 tap284a tap284b |
+  cmp - code/receipts/match10_check.txt
+~~~
+
+共 $2\cdot16\cdot7\cdot2=448$ 个严格比较，最小余量 $\ge558982\cdot10^{-16}$。没有把符号支之间的差再从 (1466) 扣一次。
