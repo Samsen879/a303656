@@ -127,3 +127,26 @@ python3 -I -B -S code/firsteight.py .work/combined_45_12_50.txt | cmp - code/rec
 python3 -I -B -S code/rotprice.py 2 45 combined_45_12_50 | cmp - code/receipts/rot_combined_45_12_50.txt
 python3 -I -B -S code/price45.py 10 16 combined_45_12_50 | cmp - code/receipts/total_combined_45_12_50.txt
 ~~~
+
+### 5.2 用 (857) 重算两种余表
+
+仍按 §5 假设。01 的 (809) 取 5 行，10 取 7 行。新小 top 范数仅在 (808) 的非负上界中用，(805) 对首轮的独立上界原样保留。所有 $U_s$、$W_0$ 及 $O_f,O_r$ 仍按各原表。令 $m=128$，$t=10$，$B=50$，除首行用 (823) 以外，10 的两行用 (597)，01 用 [THREE §8](THREE.md)。本表**尚未**用 (831)。
+
+|$c$|$J,u$|$R'$ 可取|$R'$ 总价|$R_M$ 可取|$R_M$ 总价|
+|:---|---:|---:|---:|---:|---:|
+|10|45,14|无|.040099472072979|无|.040082878034265|
+|10|46,12|.0031|.039974837742388|.0031|.039959334882877|
+|10|47,12|.0095|.039978312348993|.0095|.039963825048305|
+|01|38,15|.0053|.039979135234117|.0046|.039988299671740|
+
+上表与 §5.1 同样的“无”表示置零仍不通过。第一行 $W_*\le.032180795997449$，CPU 2472.77 秒，339 组、586302 个初始点。未改 (857) 前，$m=16$，两个置零总价是 .040269350594501 和 .040252732741858。检查时先以原 $z_0,z_1$ 复原五个旧价格才允许传入更小值。命令如下，其他输入为 ROUNDMASS §4 已有表。
+
+~~~sh
+bash code/offset.sh 45 14 50
+cmp .work/combined_shift_45_14_50.txt code/receipts/combined_shift_45_14_50.txt
+python3 -I -B -S code/firsteight.py .work/combined_shift_45_14_50.txt | cmp - code/receipts/pricecombined_shift_45_14_50.txt
+python3 -I -B -S code/rotprice.py 2 45 combined_shift_45_14_50 | cmp - code/receipts/rot_combined_shift_45_14_50.txt
+python3 -I -B -S code/price45.py 10 16 combined_shift_45_14_50 | cmp - code/receipts/total_combined_shift_45_14_50.txt
+python3 -I -B -S code/nativeprice.py 64 10 16 combined_shift_45_14_50 combined_46_12_50 combined_47_12_50 manyline_38_15_50 | cmp - code/receipts/nativeprice_64.txt
+python3 -I -B -S code/nativeprice.py 128 10 128 combined_shift_45_14_50,-1,-1 combined_46_12_50,31,31 combined_47_12_50,95,95 manyline_38_15_50,53,46 | cmp - code/receipts/nativeprice_128.txt
+~~~

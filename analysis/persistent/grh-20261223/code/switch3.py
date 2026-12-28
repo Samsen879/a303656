@@ -39,7 +39,7 @@ def make():
     print('slices count all zero no3, full minus no3 squared price x1e15 floor',len(bare),tot,lbl,int(10**15*diff))
     assert len(bare)==18
     return inp,base,alt,orig,fixed,price,bare
-def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=None,kernel=None,front=None,split=0,goal=None,reprice_half=False):
+def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=None,kernel=None,front=None,split=0,goal=None,reprice_half=False,native_cap=None):
     inp,base,alt,orig,fixed,price,bare=ctx
     U,sm,span,x=base
     w=combinedparam if tag.startswith(('combined','clone','rect')) else slopeparam
@@ -82,6 +82,12 @@ def val(ctx,tag,c,j,W,check,mix=F(0),report=True,override=None,lift=0,highrow=No
         high=max(M[2:])*b*b+2*b*sq(sum((t*y+f)**2 for t,y,f in zip(groupfee[2:],M[2:],p[2:])))
         return h*W,main,extra,high,B
     assert [up(v) for v in pay(F(1),F(1),Oo,x[c][check[0]])]==check[1:]
+    if native_cap is not None:
+        x0,x1=native_cap
+        assert 0<=x0<=p0 and 0<=x1<=p1
+        p0,p1=x0,x1
+        F0=sq(sm[c])+p0
+        U0[2]=p1
     if front is not None:
         # At and below slice 29 the full prices are disjoint. Use only proved improvements.
         small,terms0=front
