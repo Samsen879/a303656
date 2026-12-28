@@ -47,16 +47,20 @@ def small(g,m0,bits):
         print(k)
         put(g,m0,k,[(2*a*v,F(1,p)+a*v) for v in (R,R,1)])
     print(0)
-def settings(J,m0,y,g,bits,which,unit):
+def settings(J,m0,y,g,bits,which,unit,variant=0):
     assert 200<=J<=384 and 28<=m0<=80 and 4<=y<=10 and g in (4,8)
-    assert 5<=bits<=16 and 0<=which<=4 and unit in (1,2)
-    T=44*unit
+    if variant==1:
+        from pairguard import guarded
+        T,rows=guarded(y,bits,which,unit)
+    else:
+        assert not variant and 5<=bits<=16 and 0<=which<=4 and unit in (1,2)
+        T=44*unit
+        rows=masks(y,bits,which,unit)
     print(J,m0,y,g,bits,which,unit,T)
-    rows=masks(y,bits,which,unit)
     for a,v in rows:
         rho=sqrt_hi(v[26*unit]) if a else F(0)
         emit(rho,*[z/rho if rho else 0 for z in v])
-    small(g,m0,bits)
+    small(g,m0,17 if variant==1 else bits)
     mx=P*(1<<(2*bits))
     def loss(p,e):
         n=0
