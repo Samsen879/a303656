@@ -299,3 +299,21 @@ python3 -I -B -S code/polarprice.py 1024 4 3 sign | cmp - code/receipts/signpric
 ~~~
 
 这些数字只用于 (12)。对原 (9) 的另行计算见 [BRIDGE §11](BRIDGE.md)。
+
+### 5.1 合并第 3 片的 1024 块历史
+
+按前节的同一 (550a) 和 SIGNENERGY §6，再合并第 3 片。以 $d=5,\ v=0,\ldots,4$，分组条件是 $\lfloor q/2\rfloor\bmod d=v$，故 $v=2$ 在本片必空。所有要求按序重放，各自输出固定表。共 20792128 颗，1953021859 次约数访问，16963458256504 个同轮有序对。各部分墙钟和 1643.6757 秒，CPU 和 1081.93625 秒，峰值 3119964 KiB。分开取平方只因为不同 top 正交。
+
+|parity|前缀平方上界|$t_c$|加余项后上界|
+|---|---:|---:|---:|
+|00|.000239311968637|.18167699|.199999999229123|
+|01|.000931645776157|.16732792|.199999990816140|
+|10|.001612882526278|.15787362|.199999995493684|
+|11|.001288205055640|.16207327|.199999998612430|
+
+~~~sh
+for v in 0 1 2 3 4; do bash code/shard.sh sign 0 1024 3 5 "$v"; done
+python3 -I -B -S code/shard.py .work sign 0 1024 3 5 | cmp - code/receipts/sign0_1024_3_4.csv
+python3 -I -B -S code/front.py fused code/receipts/sign0_1024_3_4.csv
+python3 -I -B -S code/polarprice.py 1024 4 4 sign | cmp - code/receipts/signprice_1024_4_4.txt
+~~~

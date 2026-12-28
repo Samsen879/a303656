@@ -150,3 +150,29 @@ python3 -I -B -S code/price45.py 10 16 combined_shift_45_14_50 | cmp - code/rece
 python3 -I -B -S code/nativeprice.py 64 10 16 combined_shift_45_14_50 combined_46_12_50 combined_47_12_50 manyline_38_15_50 | cmp - code/receipts/nativeprice_64.txt
 python3 -I -B -S code/nativeprice.py 128 10 128 combined_shift_45_14_50,-1,-1 combined_46_12_50,31,31 combined_47_12_50,95,95 manyline_38_15_50,53,46 | cmp - code/receipts/nativeprice_128.txt
 ~~~
+
+### 5.3 用 (831) 越过 45 位的价格门槛
+
+**结论（P-GRH-116、129 续，CONDITIONAL）。** 假设、所用各域和同一历史完全如 §5。取 parity 10，$J=45,u=14,B=50$，余表依然分别用 §5 的 $R'$ 或 $R_M$。即对 $C=1,q>97$ 的活跃零型从 $D\ge 2^{45}$ 起按相应余表支付，较低共同阶是否可删须依其余逐条规则。若每个有限截断上相应余表左侧都 $\le.0026$，此 parity 即通过 (12)。不假设任意余表都达到该值。
+
+证明沿用 §§1–5.2。将 (831) 的 $k$、(833) 的两项与 (823) 一起在 339 组上重算；与 §5.2 第一行相比，$W_*$ 从上整 .032180795997449 增至 .032539000587959，旧集两笔 $O_f,O_r$ 各不超过 .001486288740031、.000555104439268。注意 (809) 仍取 7 种第一轮状态，按各自的 $h_d,l_d$ 同时计价，不能把 $W_*$ 的变化直接当净变化。§5 的有理数和上根核验给
+
+|用 (857)|$m$|所检 $T$|$R'$ 总价|$R_M$ 总价|
+|:---|---:|---:|---:|---:|
+|否|16|.0022|.039992388213784|.039975595045831|
+|是|16|.0026|.039986241672451|.039969416618532|
+|是|256|.0026|.039978892922324|.039962151840876|
+
+末行最坏点分别在从 0 计的第 23、22 个区间，第 6 个状态。每个总价都是对连续 $0\le u_3\le A$ 的上界，$u_3$ 表示 (805) 的首轮量。严格小于 .04，且 $.001276043+.0026<.2$。由 (808) 得证。最后一行的两种选择是不同的充分条件，只需其中一个。
+
+~~~sh
+bash code/oldfee.sh 45 14 50
+cmp .work/combined_old_45_14_50.txt code/receipts/combined_old_45_14_50.txt
+python3 -I -B -S code/firsteight.py .work/combined_old_45_14_50.txt | cmp - code/receipts/pricecombined_old_45_14_50.txt
+python3 -I -B -S code/rotprice.py 2 45 combined_old_45_14_50 | cmp - code/receipts/rot_combined_old_45_14_50.txt
+python3 -I -B -S code/price45.py 10 16 combined_old_45_14_50 | cmp - code/receipts/total_combined_old_45_14_50.txt
+python3 -I -B -S code/nativeprice.py 128 10 16 combined_old_45_14_50 | cmp - code/receipts/oldnative_16.txt
+python3 -I -B -S code/nativeprice.py 128 10 256 combined_old_45_14_50,26,26 | cmp - code/receipts/oldnative_256.txt
+~~~
+
+动作表 CPU 2970.96 秒。两份细表的初始质量、455008137 次约数访问及 320938559 条有效记录一致，未计初始尾的分子和加价后分子见原始 upper 行。
