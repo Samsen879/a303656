@@ -236,6 +236,8 @@ $$
 
 [KERNELCUT (1556)–(1560)](KERNELCUT.md) 将 P-NTAIL-448 的现成格包上界用于 (1539)。$s=\lfloor\lg j\rfloor\ge128$ 时按 (1558) 先免去相应零型和非零型，新增费用不超过 $2^{-20}/127$，仍在 (1540) 的舍入余量内。特别地，当 $0<\epsilon\le1/4,\ s\ge\max(1024/\epsilon^2,2^{1/\epsilon}/\epsilon)$ 时，两类分别在 $D^4\le j^{10-6\epsilon}$ 和 $D^5\le n j^{12-6\epsilon}$ 付清。未用格包界处理 $D$ 为 $p$ 固定正次幂的情形。
 
+[EXACTSIEVE §§1–4](EXACTSIEVE.md) 用同一平滑核在分裂素数和中作容斥，先排除比真 $C$ 多出小素因子的指标。$[60,C[d,a]]$ 的符号扩张只用第一族，$a$ 取至多五颗指定素数的平方自由积。给出的 (1563) 可用于 (1436) 的两列。已列的 (1536)、(1540) 仍用原价。
+
 ## 4. 证明
 
 ### 4.1 从 (336) 到 (N)
@@ -658,6 +660,8 @@ done
 [RATIOHEIGHT §5](RATIOHEIGHT.md) 的 ratioheight 核过 112 个面板的 78624 个比值位置、6399 个差式和 195 个区间参数。七组假定阶仅比较公式。
 
 [KERNELCUT §4](KERNELCUT.md) 的 kernelcut 给 12 组起点，也用真实底数对 618 个关系格和 14832 条组合复核。
+
+[EXACTSIEVE §5](EXACTSIEVE.md) 的 exactsieve、exacttap 核过 28350 个次数项、26775 项局部素数幂及八个条带样本。
 
 ## 6. 走不通的路线及原因
 
