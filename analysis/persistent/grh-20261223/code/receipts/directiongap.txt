@@ -1,0 +1,4 @@
+support log upper scaled 1e12 3134982632
+endpoint checks [('gap', 7626), ('near top', 605), ('power', 29403)]
+arithmetic [('d,u overlap', 7664), ('splits', 91757), ('sum costs', 31120), ('u,v overlap', 1165)]
+directional [('d,u not coprime', 889), ('fixed coordinates', 11526), ('inert', 4051), ('lifts', 21642), ('split', 25860), ('v>1', 4218)]
