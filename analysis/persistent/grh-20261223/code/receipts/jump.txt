@@ -1,0 +1,13 @@
+B^3, U^8 upper 841536785953935 82935533082656269994646522448423
+costs x1e15 14319098241 1216145088 205 15535243533
+j small large bound x1e4 1024 5 123 9475
+j small large bound x1e4 1280 8 148 9926
+j small large bound x1e4 1536 7 174 10246
+j small large bound x1e4 2048 6 224 10678
+j small large bound x1e4 4096 6 409 11447
+j small large bound x1e4 8192 8 748 11960
+j small large bound x1e4 16384 8 1376 12321
+j small large bound x1e4 32768 8 2543 12587
+j small large bound x1e4 65536 8 4723 12793
+synthetic 97722 ('joint', 6821) ('large-again', 15051) ('large-only', 4105) ('single', 1558) ('split', 70187)
+fibrekit 15546 1596 ('joint', 247) ('large-again', 4) ('large-only', 15) ('single', 2) ('split', 1328)
