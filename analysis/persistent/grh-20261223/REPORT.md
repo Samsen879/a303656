@@ -303,6 +303,8 @@ $$
 
 [LOOSE §§2–5](LOOSE.md) 的 (1166) 按未读到的素因子个数分层，只在第一次乘积超界的位置停止，约数差分处使用 $b(ad)\le b(a)b(d)$。(1170) 的局部乘积只在高于 $R$ 的部分保留额外衰减，(1172) 从另一个因子上界保证有斜率的比较。得到 $K_j=2^{27}$ 或 $23\sqrt j$，再按 (1179) 求和，仍用 (1067) 的一笔费用。GRH 仅在所接的 (1053) 和有限检验的已付项中使用，域同该文 §1。
 
+[EDGEWEIGHT (1208)–(1217)](EDGEWEIGHT.md) 在 $j\ge288,\ C\le X^{1/6}$ 按 $P^+(D)$ 改进了 (1156) 可用的分裂计数。在 $j=288,\ 2^7<C\le2^8,\ q\le2^{40}$，对每个这样的真实指标 $C$，有 $\sum I(D)/(p-1)\le .3691\cdot21.5741188/(VC^2\varphi(C))$。对小约数先用 (1215)，重复幂另付一次。新增 GRH 使用为第一族 $(1,1,1)$、两族 $(Ca,C,C)$，$a=d$ 或 $[d,\ell^v]$，其中 $d\le2^u,\ v\ge2,\ [d,\ell^v]\le X/C$。程序 edgeweight、transferbit、edgecheck，复核见该文 §5。
+
 ### 4.2 后续蕴涵的精确范围
 
 采用 Wave 3 b8c83cdd85da440eb3ee5064b83f94a16f4ab3fa 的 [W 模型](../../wave3/W/A303656-Wave3.tex)。在 $\widehat{\mathbb Z}$ 上取独立 Haar 变量 $\alpha,\beta,U_0,V_0$，令 $T_b(\gamma)$ 在 $p\ne b$ 的 $p^k$ 坐标为 $b^{\gamma\bmod\operatorname{ord}_{p^k} b}$，在 $b$ 坐标为 0。令 $\rho$ 为 $T_3(\alpha)+T_5(\beta)+U_0^2+V_0^2$ 的分布，$f_m(a)=\pi m\rho(a+m\widehat{\mathbb Z}),\ f_\infty=\pi\,d\rho/dH$，$H$ 为 Haar 概率。所有素数共用这两个指数。
