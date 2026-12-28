@@ -32,6 +32,9 @@ Vec geom(const Vec&v,int k,Scalar x,Scalar end) {
     w[N]=(w[N]+x*v[N])*end;
     return w;
 }
+#ifdef SLOPE_GRID
+#include "slopebase.hpp"
+#else
 Vec init(){
     Vec r(64);
     vector<Vec> state(64,Vec(N+1)),price(64,Vec(R));
@@ -69,6 +72,7 @@ Vec init(){
     }
     return W;
 }
+#endif
 // B is length only; A pushes a score forward; W evaluates a function on the increased score.
 // Return only the increment H=a*z^k/(1-b*z^k), where one shift increases the score by t.
 void transfer(const Vec&v,Vec&w,int k,Step f,int t,int dir){

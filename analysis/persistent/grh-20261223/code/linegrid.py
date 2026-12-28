@@ -47,11 +47,11 @@ def small(g,m0,bits):
         print(k)
         put(g,m0,k,[(2*a*v,F(1,p)+a*v) for v in (R,R,1)])
     print(0)
-def settings(J,m0,y,g,bits,which,unit,variant=0):
+def settings(J,m0,y,g,bits,which,unit,variant=0,setup=small,match=False):
     assert 200<=J<=384 and 28<=m0<=80 and 4<=y<=10 and g in (4,8)
     if variant in (1,2):
         from pairguard import guarded
-        T,rows=guarded(y,bits,which,unit)
+        T,rows=guarded(y,bits,which,unit,match)
     else:
         assert not variant and 5<=bits<=16 and 0<=which<=4 and unit in (1,2)
         T=44*unit
@@ -60,7 +60,7 @@ def settings(J,m0,y,g,bits,which,unit,variant=0):
     for a,v in rows:
         rho=sqrt_hi(v[26*unit]) if a else F(0)
         emit(rho,*[z/rho if rho else 0 for z in v])
-    small(g,m0,17 if variant else bits)
+    setup(g,m0,17 if variant else bits)
     if variant==2:
         from autohat import row as price
     else:

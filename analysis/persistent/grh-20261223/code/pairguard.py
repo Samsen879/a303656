@@ -65,10 +65,10 @@ def counted(m,y,bits,r,unit,T,bank):
     u=[F(max(x),scale**2) for x in zip(*out)]
     assert all(a>=b>0 for a,b in zip(u,u[1:]))
     return u
-def guarded(y,bits,r=4,unit=2):
+def guarded(y,bits,r=4,unit=2,match=False):
     assert 4<=y<=10 and 10<=bits<=28 and r in (0,1,2,4) and unit in (1,2)
     T=(2*bits+10)*unit
-    bank=data(True)
+    bank=data(True,match)
     return T,[(1,counted(m,y,bits,r,unit,T,bank)) for m in range(64)]
 if __name__=='__main__':
     T,A=guarded(*map(int,sys.argv[1:]))

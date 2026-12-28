@@ -28,7 +28,12 @@ int main(){
   for(int n=1;n<=N;n++){
 #ifdef BOTH
     U z=0;
+#ifdef MATCH_TOP
+    // Here: g++ -std=c++17 -O3 -DBOTH -DMATCH_TOP code/linemass.cpp -o .work/matchmass && .work/matchmass
+    z=(515*scale+1000*(2*n-1)-1)/(1000*(2*n-1));
+#else
     while(z*z*(2*n-1)*1000000<718*718*scale*scale)++z;
+#endif
     assert(z<=scale);
     weight[n]=z;
 #endif
@@ -59,9 +64,15 @@ int main(){
       W num=W(a[z])*(N*h+v*w*s);
       W den=N*w*s;
       #ifdef BOTH
+      #ifdef MATCH_TOP
+      // .515(1+log(N))/N < .000632, decreasing thereafter.
+      num=num*1000000+den*632;
+      den*=1000000;
+      #else
       // Extra weight <= .718 sqrt(2/N) = .718 / 64 for n>N.
       num=num*64000+den*718;
       den*=64000;
+      #endif
 #endif
       outer[z][mask]=max(outer[z][mask],up(Q*min(num,den),den));
     }

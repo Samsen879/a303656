@@ -13,9 +13,11 @@ P=255255
 small=[3,5,7,11,13,17]
 Z=10**9
 root=Path(__file__).resolve().parent/'receipts'
-def data(both=False):
+def data(both=False,match=False):
     rows={}
-    for r in (root/('bothmass.txt' if both else 'linemass.txt')).read_text().splitlines()[1:]:
+    file='matchmass.txt' if match else 'bothmass.txt' if both else 'linemass.txt'
+    assert not match or both
+    for r in (root/file).read_text().splitlines()[1:]:
         m,rho,i,tail,y,a,c,b=map(int,r.split())
         f=prod(l-1 for k,l in enumerate(small) if not m>>k&1)
         assert f==rho and tail<=c<=a<=Z and c*c<=b*Z+2*Z and b<=a+1
