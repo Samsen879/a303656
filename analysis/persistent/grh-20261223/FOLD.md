@@ -207,3 +207,19 @@ bash code/low.sh 1024 1536 2 3
 cmp .work/low1024_1536_2_3.csv code/receipts/low1024_1536_2_3.csv
 python3 -I -B -S code/fold.py check .work/low1024_1536_2_3.csv
 ~~~
+
+第 3 片新段 4678694 颗，CPU 244.846 秒、墙钟 580.126 秒、峰值 1288552 KiB。小轮 selector 直接合并至 1536，71303 颗逐一验阶，103 行、644 个整数表项、枚举 36099 套取向。仅有局部表时不据此提高全前缀界。
+
+~~~sh
+bash code/low.sh 1024 1536 3 4
+cmp .work/low1024_1536_3_4.csv code/receipts/low1024_1536_3_4.csv
+python3 -I -B -S code/fold.py check .work/low1024_1536_3_4.csv
+bash code/selplus.sh 1536 3 13
+bash code/selplus.sh 1536 17 31
+cmp .work/selplus_1536_3_13.rows.csv .work/selplus_1536_17_31.rows.csv
+for k in 3_13 17_31
+do
+    cmp ".work/selplus_1536_$k.csv" "code/receipts/selplus_1536_$k.csv"
+done
+python3 -I -B -S code/front.py direct 1536 | cmp - code/receipts/selplus_1536.txt
+~~~

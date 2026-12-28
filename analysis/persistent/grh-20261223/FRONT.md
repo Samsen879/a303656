@@ -317,3 +317,21 @@ python3 -I -B -S code/shard.py .work sign 0 1024 3 5 | cmp - code/receipts/sign0
 python3 -I -B -S code/front.py fused code/receipts/sign0_1024_3_4.csv
 python3 -I -B -S code/polarprice.py 1024 4 4 sign | cmp - code/receipts/signprice_1024_4_4.txt
 ~~~
+
+### 5.2 合并第 4 片的 1024 块历史
+
+再加 $251\le q\le397$ 的完整分片，$d=8,\ v=0,\ldots,7$。共 34819356 颗，2456491432 次约数访问，48971545571912 个同轮有序对。墙钟和 2562.346 秒，CPU 和 1462.3715 秒，峰值 3573928 KiB。同一 (550a) 下充分阈值为
+
+|parity|前缀平方上界|$t_c$|加余项后上界|
+|---|---:|---:|---:|
+|00|.000234926515999|.18180686|.199999990193755|
+|01|.000914275207139|.16760665|.199999998261572|
+|10|.001580884088865|.15826810|.199999997910436|
+|11|.001262629711218|.16242477|.199999992414366|
+
+~~~sh
+for v in 0 1 2 3 4 5 6 7; do bash code/shard.sh sign 0 1024 4 8 "$v"; done
+python3 -I -B -S code/shard.py .work sign 0 1024 4 8 | cmp - code/receipts/sign0_1024_4_5.csv
+python3 -I -B -S code/front.py fused code/receipts/sign0_1024_4_5.csv
+python3 -I -B -S code/polarprice.py 1024 4 5 sign | cmp - code/receipts/signprice_1024_4_5.txt
+~~~
