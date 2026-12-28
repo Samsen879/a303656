@@ -11,7 +11,7 @@ from lowkernel import inflation
 
 def exact():
     L=262;j=1<<L;b=L-9-L.bit_length()
-    X=F(1,2**100);w=F(1,2**200)
+    X=F(1,2**100);w=F(1,2**110) # also covers SMALLQUOTIENT (1049)
     assert b==244 and (L+1)*2**b*512<=j
     H=F(517,200)
     assert 6**200<2**517 and 4**200<3**(517-200)
