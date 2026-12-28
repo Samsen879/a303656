@@ -410,12 +410,12 @@ Lane / sub-task / target: A / 按共同阶扣除的质量 / N-COND
 Headline (one sentence): 共同阶质量可在 240 bit 后按 (126) 增长，这一份原判据的全程范数小于 0.00764。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): CAPACITY (126)–(127) 十二档。对任意非负质量满足每个共同阶的上限，含全部跨窗项。可给真实标签分配份额，仅余超出曲线的量。另见 ORDCAP (846)–(853)，以增长 (851) 的 J=92 为例，余下完整算术范数 ≤.00603332 即得 T，另一份 (12) 的 10 类余量可取 .02654848。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 只在 (121) 用 (1,1,1) 第一族。若应用到真实比例和，用原 schedule C、同一历史、任一固定 parity 和 targets。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-13、18、31，基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P33 (G2),(G5)。
-Proof location (section numbers of this report): CAPACITY.md §§1–1.3；续 ORDCAP.md §§1–6，依赖 BRIDGE (284a)、FRONT (550a)、CAPRANGE (646),(648)、PAIREDSIFT (370)，后两者在 (121) 用第一族 (1,1,1)，(12) 的删除另用 ORDCAP §1 原列各域。
-Most fragile step: 使用 (68) 末行的逐对证明时只有共同阶几何平均的下界，尾项需对乘积取 tilting，不能假设各端都过 1377。
-Numerical checks done (what, code location, result): bash code/capacity.sh，2049 行，短表 801 行逐项相等。十二档比较均通过。ordverify、coupverify 三种方法各核 4823 个双尾和、15222 格、48 个价格，32 细分见 couple2_32.txt。
+Exact statement(s): CAPACITY (126)–(127) 十二档。对任意非负质量满足每个共同阶的上限，含全部跨窗项。可给真实标签分配份额，仅余超出曲线的量。另见 ORDCAP (846)–(853)，以增长 (851) 的 J=92 为例，余下完整算术范数 ≤.00603332 即得 T，另一份 (12) 的 10 类余量可取 .02654848。 TWOSIDES (1223)–(1230) 的可解零目标，J=288,320 的 m₀=40 全表按非降 y_b 加总。y_b=8 时两个范数分别低于 .080592022、.031188832。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 只在 (121) 用 (1,1,1) 第一族。若应用到真实比例和，用原 schedule C、同一历史、任一固定 parity 和 targets。 (1224) 本身只用第一族 (1,1,1) 的 RH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): P-GRH-13、18、31，基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P33 (G2),(G5)。 TWOSIDES 再用 P-GRH-03 的 (1218) 和 P-GRH-34 的 (1210)。
+Proof location (section numbers of this report): CAPACITY.md §§1–1.3；续 ORDCAP.md §§1–6，依赖 BRIDGE (284a)、FRONT (550a)、CAPRANGE (646),(648)、PAIREDSIFT (370)，后两者在 (121) 用第一族 (1,1,1)，(12) 的删除另用 ORDCAP §1 原列各域。 TWOSIDES.md §§1–4。
+Most fragile step: 使用 (68) 末行的逐对证明时只有共同阶几何平均的下界，尾项需对乘积取 tilting，不能假设各端都过 1377。 先对 top 用 (1210) 的非降检验，不把 (1230) 的格单独当上界。
+Numerical checks done (what, code location, result): bash code/capacity.sh，2049 行，短表 801 行逐项相等。十二档比较均通过。ordverify、coupverify 三种方法各核 4823 个双尾和、15222 格、48 个价格，32 细分见 couple2_32.txt。 linecount.cpp、twocheck.py 核 292032 个计数、34572 个符号、93 个边际项、496 个外层累计和 231 个点积。twosides.py 两表。
 What this does NOT show: 不能保证所有真实质量自动落入这条曲线。
 Inputs still missing for the target: 较低共同阶和超出曲线的部分。
 Suggested target status: PARTIAL
