@@ -558,3 +558,26 @@ python3 -I -B -S code/polarprice.py 3072 4 10 sign | cmp - code/receipts/signpri
 python3 -I -B -S code/newcheck.py 3072_4_10 | cmp - code/receipts/front_3072_4_10.txt
 python3 -I -B -S code/puregram.py 3072 | cmp - code/receipts/puregram_3072.txt
 ~~~
+
+### 6.10 第 10 片的签名（P-GRH-127 续，CONDITIONAL）
+
+在 §6.9 的前 1024 块，把第 10 片改用 §6.6 的签名；其余分组、(550a) 的历史、(1155) 的 GRH 用域和各上端的量词均不变。8 个分片的总数为 272595613 颗，约数访问 8586899602 次，展开项 585400209756297 个。单片墙钟最多 2643.99 秒，CPU 最多 1196.86 秒，峰值 3065776 KiB。下表为 (1155) 的 $t_c$，不用 (1155) 时各减 $.00090641$。平方上界本身无条件，最后一列包括相应余量。
+
+|上端|00|01|10|11|最大前缀平方上界|加余项后四类最大上界|
+|---|---:|---:|---:|---:|---:|---:|
+|$2^{41}$|.18285459|.16963558|.16064718|.16462356|.001464176202276|.199999997698719|
+|$3\cdot2^{40}$|.17923670|.16558779|.15654053|.16061859|.001797040819303|.199999999674521|
+|$2^{42}$|.17527552|.16164811|.15265806|.15676782|.002143026631417|.199999998850263|
+|$5\cdot2^{40}$|.17185104|.15803096|.14904518|.15319793|.002492967865016|.199999998835825|
+|$3\cdot2^{41}$|.16854466|.15465048|.14569109|.14986726|.002841257981781|.199999998574637|
+
+~~~sh
+for v in 0 1 2 3 4 5 6 7; do bash code/shard.sh sign 0 1024 10 8 "$v"; done
+python3 -I -B -S code/shard.py .work sign 0 1024 10 8 | cmp - code/receipts/sign0_1024_10_11.csv
+python3 -I -B -S code/front.py fused code/receipts/sign0_1024_10_11.csv
+for n in 1024 1536 2048 2560 3072; do
+  k="$n""_4_11"
+  python3 -I -B -S code/polarprice.py "$n" 4 11 sign | cmp - "code/receipts/signprice_$k.txt"
+  python3 -I -B -S code/newcheck.py "$k" | cmp - "code/receipts/front_$k.txt"
+done
+~~~
