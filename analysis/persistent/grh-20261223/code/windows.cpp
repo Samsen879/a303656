@@ -30,7 +30,11 @@ static string dec(T x) {
 }
 #ifdef APPEND_WINDOW
 constexpr int W=58,N=2,K=6;
+#ifdef WIDE_SWEEP
+constexpr U MAXR=(1ull<<41)/5, MAXH=1ull<<41;
+#else
 constexpr U MAXR=54975581388ull, MAXH=1ull<<38;
+#endif
 #else
 constexpr int W=58, N=16, K=6;
 constexpr U MAXR=27487790694ull, MAXH=1ull<<37;

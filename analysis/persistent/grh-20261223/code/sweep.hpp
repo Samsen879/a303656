@@ -4,7 +4,11 @@
 static_assert(N==2);
 struct Sweep:Worker{
     using Z=__int128_t;
+#ifdef WIDE_SWEEP
+    static constexpr int B=20;
+#else
     static constexpr int B=24;
+#endif
     static constexpr U scale=U(1)<<B;
     struct Node{
         U m,n;
