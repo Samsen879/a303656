@@ -208,7 +208,7 @@ $$
 
 ### 4.2 一个激活阶的一次真实并集下界
 
-parity 10 给变换 $x=2i+1,\ y=-2k$，其中 $i,k$ 为 D-CRIT 的两轴变量。因 $3\mid M$，在原值及改值中第一个底数都是非平方。故零型等价于 $x=t_p y\bmod D$，见 [PRIMEINDEX §7](PRIMEINDEX.md) 的奇偶检验。给每个激活的 $D$ 固定
+parity 10 给变换 $x=2i+1,\ y=2k$，其中 $i,k$ 为 D-CRIT 的两轴变量。因 $3\mid M$，在原值及改值中第一个底数都是非平方。故零型等价于 $x=t_p y\bmod D$，见 [PRIMEINDEX §7](PRIMEINDEX.md) 的奇偶检验。给每个激活的 $D$ 固定
 $$
        B_D=\{x=t_p y\bmod r\},\qquad
        A_D=\frac{n_D^2}{4Q D}.
