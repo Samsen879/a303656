@@ -84,10 +84,10 @@ def support():
         w+=coeff[a,d]/r;tot+=1
     assert tot==212487
     return (w+l/19)/5000
-def balances():
+def balances(tables=('256_10','512_4','1024_4_8','1536_4_8')):
     shift=1276043-369633
     assert shift==906410 and shift%10==0
-    for n in ('256_10','512_4','1024_4_8','1536_4_8'):
+    for n in tables:
         lines=(root/f'signprice_{n}.txt').read_text().splitlines()[-4:]
         print('table',n)
         for k,line in enumerate(lines):
@@ -114,4 +114,6 @@ def main():
     assert b+c+216343000<=369633000
     balances()
     print('PASS')
-if __name__=='__main__':main()
+if __name__=='__main__':
+    if sys.argv[1:]:balances(sys.argv[1:])
+    else:main()

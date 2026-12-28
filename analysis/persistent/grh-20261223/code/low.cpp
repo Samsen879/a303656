@@ -20,7 +20,12 @@ int main(int argc,char** argv){
     const auto start=chrono::steady_clock::now();
     Blocks blocks(end,".work/lo",lo);
     init();
-    Work base(23);orient::Worker w(997);
+    #ifdef BRIDGE_WIDE_SLOT
+    Work base(24);
+#else
+    Work base(23);
+#endif
+    orient::Worker w(997);
     vector<Entry> rows;
 #ifdef BRIDGE_FUSED
     cout<<"fused,";

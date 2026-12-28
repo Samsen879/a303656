@@ -13,6 +13,7 @@ low) (( i>=256 && j>i && j-i<=512 ));;
 sign) (( i==0 && j<=1024 ));extra=(-DBRIDGE_POLAR -DBRIDGE_SIGN -DBRIDGE_FUSED);;
 *) exit 2;;
 esac
+if [[ $mode == sign ]] && (( j==1024 && s>=8 ));then extra+=(-DBRIDGE_WIDE_SLOT);fi
 name=".work/${mode}${i}_${j}_${s}_$((s+1))_part${v}of${d}"
 g++ -std=c++17 -Wall -Wextra -O3 -fopenmp -DBRIDGE_FRAMES -DBRIDGE_SHARD -DBRIDGE_LOW="$cut" "${extra[@]}" code/low.cpp -lzstd -o "$name"
 timeout 9000 "$name" "$i" "$j" "$s" "$((s+1))" "$v" "$d" >"$name.csv" 2>"$name.log"

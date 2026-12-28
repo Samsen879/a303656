@@ -79,13 +79,15 @@ struct Totals{
 };
 struct Worker{
     struct Slot{I now,pos;};
-#ifdef BRIDGE_LOW
+#ifdef BRIDGE_WIDE_SLOT
+    static constexpr I bits=24,item_limit=110000000;
+#elif defined(BRIDGE_LOW)
     static constexpr I bits=23,item_limit=110000000;
 #else
     static constexpr I bits=22,item_limit=40000000;
 #endif
     static constexpr I mask=(1u<<bits)-1;
-    static_assert(bits+25<=48);
+    static_assert(bits<=24);  // position, checked separately in locate(), uses <=23 bits.
     Node ds[divcap];
     vector<Slot> slots;
     vector<Cell> cells;
@@ -106,7 +108,7 @@ struct Worker{
             if(cells[pos].d==d.d)return pos;
             chk(i>=SMALL);i=SMALL+((i+1-SMALL)&mask);
         }
-        I pos=cells.size();chk(pos<(mask+1)*3/4);
+        I pos=cells.size();chk(pos<(mask+1)*3/4&&pos<(1u<<23));
         slots[i]={id,pos};cells.push_back({d.d,d.j,0,0});return pos;
     }
     void extend(U& rest,U p,U D,U h,U g,U n,U ell,bool active){
