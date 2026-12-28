@@ -581,3 +581,23 @@ for n in 1024 1536 2048 2560 3072; do
   python3 -I -B -S code/newcheck.py "$k" | cmp - "code/receipts/front_$k.txt"
 done
 ~~~
+
+### 6.11 至 $7\cdot2^{40}$ 的完整前缀（P-GRH-127 续，CONDITIONAL）
+
+以 [FOLD §4](FOLD.md) 的第 3584 块为右开块号，采用与 §6.10 相同的前 1024 块签名。第 0、1 片在整个前缀重新合并。对 $7\cdot 2^{40}<p\le2^n$ 的原 (336)，每个 $n\ge43$，在 §6.9 的同一条件下足够取下表的一整列。数值前缀不需要 GRH。(1155) 的 GRH 用点与 §6.9 相同，为 NEWBANDS §§1–4 的两族 $(Cd,C,C),(\ell d,\ell,1),(\ell d,1,\ell),(u,u,1),(u,1,u)$ 及第一族 $(1,1,1)$，其余保留 BLEND §2 的逐条清单。
+
+|parity|前缀平方上界|(550a) 的 $t_c$|(1155) 的 $t_c$|总上界|
+|---|---:|---:|---:|---:|
+|00|.001104212116727|.16451645|.16542286|.199999997594187|
+|01|.002246703321583|.15060634|.15151275|.199999994536794|
+|10|.003183600374663|.14168099|.14258740|.199999992653814|
+|11|.002724090359441|.14586950|.14677591|.199999995149976|
+
+~~~sh
+set -euo pipefail
+python3 -I -B -S code/polarprice.py 3584 4 11 sign | cmp - code/receipts/signprice_3584_4_11.txt
+python3 -I -B -S code/newcheck.py 3584_4_11 | cmp - code/receipts/front_3584_4_11.txt
+python3 -I -B -S code/puregram.py 3584 | cmp - code/receipts/puregram_3584.txt
+~~~
+
+这张表适合拿 $7\cdot2^{40}$ 作为 (336) 的起点。对于只取两阶的 [BARE §1](BARE.md) 则仍固定 $2^{41}$ 为桥段下端。
