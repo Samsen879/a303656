@@ -602,6 +602,7 @@ python3 -I -B -S code/spacing.py "$a" "$b" 8
 |4536|4552|574393176|1271149|3313190|5989.05|1843.62|2087620|
 |4552|4568|574337477|1268616|3307140|5616.36|1851.9|2087512|
 |4568|4584|574272432|1266517|3301483|5264.05|1841.47|2087664|
+|4584|4600|574207273|1265417|3299425|4893.27|1795.95|2087296|
 |4600|4608|287071880|633264|1651203|2837.12|944.711|1605176|
 
 ### 4.5 在旧端点外读回低片（P-GRH-127 续，FINITE COMPUTATION）
@@ -640,4 +641,19 @@ mkdir -p .work
 bash code/count44.sh
 cmp .work/count44.csv code/receipts/count44.csv
 python3 -I -B -S code/front.py count 4096 | cmp - code/receipts/count_4096.txt
+~~~
+
+### 4.6 至 4608 块的计数与前两片（P-GRH-127、84 续，FINITE COMPUTATION）
+
+重放 §4.4 的 29 批（4096 至 4608），然后运行下列命令。新增 $18407832585$ 颗，全段 $(10^7,9\cdot2^{40}]$ 共 $171288382277$ 颗，计数同 PI4。29 批共保留 41414058 颗的八片，压缩流共 107754543 字节。按 [SPACING §3](SPACING.md) 仅在这些批次合并 8–34 片，节省下界为 $15706105601690$ 个 $10^{-18}$。这是对该块段的两个上界之差按指定取整给出的下界。
+
+同全体较早低位合并 0–1 两片，91799 颗、16650012 次约数访问、2265007625 个有序项。另有真实候选清单交叉核对。此节的计数不是对未付范围的算术上界。
+
+~~~sh
+set -euo pipefail
+python3 -I -B -S code/front.py count 4608 | cmp - code/receipts/count_4608.txt
+python3 -I -B -S code/spacing.py 4096 4608 8 | cmp - code/receipts/spacing4096_4608_8.txt
+bash code/fused.sh 4608 0 2
+python3 -I -B -S code/front.py fused .work/fused0_4608_0_2.csv
+cmp .work/fused0_4608_0_2.csv code/receipts/tiny0_4608_0_2.csv
 ~~~
