@@ -85,3 +85,23 @@ for a in 1 1001 2001 3001 4001 5001 6001 7001 8001 9001 10001 11001; do
 done
 python3 -I -B -S code/hgverify.py 27 39 1 1001 2001 3001 4001 5001 6001 7001 8001 9001 10001 11001 11586 | cmp - code/receipts/hgfinal.txt
 ~~~
+
+### 2.5 全部空行和全部另一轴指数的第二次检查
+
+[code/hgfull.cpp](code/hgfull.cpp) 不用 (1600) 的奇倍数压缩。每一行以真约数的递推重建 $m$。对于所有未由 $m\le2^J$ 直接排除的行，令 $b$ 如 §2。将所有允许的 $v$ 分成模 4 的两类，各自由最小的 $v$ 起递增，重复 $y\gets yb^4\bmod m$，求两个 $\prod(1-y)$ 再相乘。计算乘积时即使已为 0 仍不提前结束。若整个 gcd 为 1，原名单必须没有这一行；若为 $w>1$，检查原 $r\mid w$、$w\mid r^{1+\lfloor\lg w\rfloor}$，并从待核对列表移除该行。结束时每个列表必须为空。还记录 $w\ne r$ 的次数。每个非空 $w$ 实际上都等于 $r$，故可直接沿用 §2.4 的小因子拆分。
+
+$k=17,J=0$ 的 628 行含 779309 项，195 个非单位 gcd，最大 32 位。$k=27,J=39$ 的 20081 行中 20035 行遍历了 **655441711** 项，4156 个非单位 gcd，最大 71 位。Python 从 §2 的两个轴序分别重建每行长度，用递推原始分量核对是否该扫，另用 §2.1 的直接 Python 乘积核小表。大表单批墙钟至多 1681.93 秒、CPU 至多 425.023 秒、峰值 7040 KiB。该次遍历独立检查余数及空行，原有的黎曼假设、密度等论证均未用到。
+
+~~~sh
+set -euo pipefail
+bash code/hgfull.sh 17 1 362 0
+cmp .work/hgfull_17_1_362_0.txt code/receipts/hgfull_17_1_362_0.txt
+for a in 1 1001 2001 3001 4001 5001 6001 7001 8001 9001 10001 11001; do
+  b=$((a+1000))
+  if (( b>11586 )); then b=11586; fi
+  bash code/hgfull.sh 27 "$a" "$b" 39
+  f="hgfull_27_$a""_$b""_39.txt"
+  cmp ".work/$f" "code/receipts/$f"
+done
+python3 -I -B -S code/hgfull.py | cmp - code/receipts/hgfull.txt
+~~~

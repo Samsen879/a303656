@@ -752,6 +752,8 @@ done
 
 [ORDSCALE §5](ORDSCALE.md) 的 ordbins、ordscale、scalecheck 核验 $10^7<p\le2^{39}$ 的 10575634156 颗，缩小版本把区间下端改为 $\max(10^7,2^{J'})$，$23\le J'\le38$。以 $3(d+f)<5j$ 放大人数，406 格均不需要 $U_z$，仅用 $3.40719007\,V_z(J')$ 即通过。它没有覆盖无穷端。
 
+[HGFLOOR §2.5](HGFLOOR.md) 用 12 批独立验证 655441711 个允许指数，20035 个 gcd 全部相同，含空行。逐批命令见该节，汇总用 `python3 -I -B -S code/hgfull.py | cmp - code/receipts/hgfull.txt`。
+
 [BARE §4](BARE.md) 的 `python3 -I -B -S code/bare.py 3584 | cmp - code/receipts/bare3584.txt` 检查 §3.1.1 的有限段开头 $2^{41}<p\le7\cdot2^{40}$，共 94237202143 颗，限制到该段的 $\mathfrak G$ 在 $[.000020548113397,.000591189008812]$ 内。对剩余素数以及它们与这段的交叉项，仍需新界。
 
 [HOLDCHECK §4](HOLDCHECK.md) 从 10575634156 颗上量出 $\mathfrak R$ 的缩小版本，$j=38$ 有 3855425 颗满足 $P^3>M$，价格在 $[.006293895797,.006293915088]$。这是小窗测量，在原命题中只对 $j\ge256$ 收取。[SPLITROWS §5](SPLITROWS.md) 另按小窗中每个分裂条件直接枚举 $d$，4636 个三元组的和通过独立检查。命令为该节 splitlimit、rowsrun 与 divcheck 三组。
