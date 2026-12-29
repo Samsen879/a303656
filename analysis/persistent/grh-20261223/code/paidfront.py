@@ -10,11 +10,12 @@ from sievepin import audit,root
 import grantcheck
 def high(choice):
     late=root/'lateflat256.txt'
-    assert choice in ('late','pin','sieve','alt')
+    assert choice in ('late','pin','sieve','alt','cut')
     if choice=='late':return old(256,768,48,late)
     sheets=[]
-    if choice in ('sieve','alt'):sheets.append(root/'sievepin48.txt')
-    if choice=='alt':sheets.append(root/'sievealt48.txt')
+    if choice in ('sieve','alt','cut'):sheets.append(root/'sievepin48.txt')
+    if choice in ('alt','cut'):sheets.append(root/'sievealt48.txt')
+    if choice=='cut':sheets.extend((root/'cut48.txt',root/'cutsieve48.txt'))
     return audit(48,late,root/'qpin48.txt',sheets)
 def prices(sig,active,checking):
     if not active:return None

@@ -94,3 +94,33 @@ python3 -I -B -S code/topcut.py 48 sample | cmp - "$r/topcutsample.txt"
 ~~~
 
 两条实测各在墙钟 86 秒及用户 CPU 20 秒内。
+
+## 5. 全表的费用
+
+在 §1 逐字 GRH、同一范围及用域下，沿用 [PINROW §5.1](PINROW.md) 记号。在 $b=48$ 令 $L_a$ 为将 (2562) 换成 (2613)、取 $z\in\{11/8,3/2\}$ 后 $P_a$ 的对应量。令 $L_a^*$ 为在 (2569) 同样换入 (2613)、取 $z\in\{3/2,13/8\}$ 后 $S_a$ 的对应量。前者用 $h_a$，后者用 $h_a^*$。取 $t=1,2,3,4,6,8$，$u$ 的选择同 (2555) 和 QPIN 的整数最小化。在各自固定的 $a$ 上算完所有 $j$ 之和，再选 $z$ 与两种版本。得到
+$$
+  \sum_{a=0}^{26}\sqrt{m_a\left(
+         \min(B_a,P_a,S'_a,L_a,L_a^*)+U_a\right)}
+      \le .008146564760 .                                          \tag{2613a}
+$$
+只替换 (2569b) 的 $.010352230221$。原来 $q>2^{80}$ 的 $U_a$ 全保留，没有借用在不同 $a$ 之间的正交性。
+
+|$a$|最小整列|$z$|
+|---|---|---|
+|0–2|$L_a$|$11/8$|
+|3–8|$L_a$|$3/2$|
+|9–15|$L_a^*$|$3/2$|
+|16–26|$L_a^*$|$13/8$|
+
+[独立核对](code/pinaudit.py) 从各列的整数重新计算乘子、比较和上整开根，按 $10^{-24}$ 单位合计 $8146564759516283263993$。选中的 9 列和 18 列也与 [逐行价格](code/receipts/cutprice.txt) 相符。之前三份表未改，四组整列比较重放通过。前两条主计算墙钟约 3202、3186 秒，用户 CPU 794、782 秒，单项常驻约 338 MiB。
+
+~~~sh
+set -euo pipefail
+r=code/receipts
+python3 -I -B -S code/topcut.py 48 cut 11/8 3/2 | cmp - "$r/cut48.txt"
+python3 -I -B -S code/topcut.py 48 cutsieve 3/2 13/8 | cmp - "$r/cutsieve48.txt"
+python3 -I -B -S code/sievepin.py audit "$r/lateflat256.txt" "$r/qpin48.txt" \
+  "$r/sievepin48.txt" "$r/sievealt48.txt" "$r/cut48.txt" "$r/cutsieve48.txt" |
+  cmp - "$r/cutprice.txt"
+python3 -I -B -S code/pinaudit.py cut | cmp - "$r/pinaudit_cut.txt"
+~~~

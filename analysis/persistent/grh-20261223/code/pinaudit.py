@@ -72,10 +72,15 @@ assert X==Y==Z
 parts=[U,V,W]
 more=[]
 if len(sys.argv)>1:
-    assert sys.argv[1:]==['alt']
+    assert sys.argv[1:] in (['alt'],['cut'])
     H,Z=read('sievealt48','sieve',['11/8','13/8'],A[1:-1])
     assert H==X and not Z.keys()&W.keys()
     more=[(2,'altprice', [U,V,W|Z])]
+    if sys.argv[1]=='cut':
+        xx,K=read('cut48','cut',['11/8','3/2'],A[1:-1])
+        yy,J=read('cutsieve48','cutsieve',['3/2','13/8'],A[1:-1])
+        assert xx==yy==X
+        more.append((2,'cutprice',[U,V,W|Z,K,J]))
 scale,w=wheels()
 gt=10**24
 for level,price,scope in [(1,'pinprice',parts[:2]),(2,'sieveprice',parts)]+more:
@@ -89,7 +94,7 @@ for level,price,scope in [(1,'pinprice',parts[:2]),(2,'sieveprice',parts)]+more:
         y,ell=min(((h+15*e/(1<<a))*c,x) for x,e,c in w)
         wgt=min(u/scale,y+F(103,200)*u/(scale*(1<<a)))
         assert int(j)==a and (ell if level==2 else 0)==int(p)
-        g,idx,f=min((col[a]*(u if k<2 else wgt),k,f)
+        g,idx,f=min((col[a]*(wgt if k in (2,4) else u),k,f)
                     for k,t in enumerate(scope) for f,col in t.items())
         assert (int(i),F(z))==(idx,f)
         count[idx]+=1
@@ -101,5 +106,5 @@ for level,price,scope in [(1,'pinprice',parts[:2]),(2,'sieveprice',parts)]+more:
         total+=t
     n=(total+10**12-1)//10**12
     assert r[-1]==f'upper x1e12 {n}'
-    print(price,'best by table',*(count[j] for j in range(3)),'sum x1e24',total,'ceil x1e12',n)
+    print(price,'best by table',*(count[j] for j in range(max(3,len(scope)))),'sum x1e24',total,'ceil x1e12',n)
 print('PASS')

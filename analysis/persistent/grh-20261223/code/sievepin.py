@@ -97,19 +97,21 @@ def audit(b,late,pinned,sieved,detail=False):
     assert h==h1
     data=[X,P]
     if sieved:
-        V={}
+        trees={'sieve':{},'cut':{},'cutsieve':{}}
         for path in (sieved if isinstance(sieved,(list,tuple)) else [sieved]):
-            add,h2=load(path,'sieve')
+            tag=Path(path).read_text().splitlines()[0].split()[-1]
+            V=trees[tag]
+            add,h2=load(path,tag)
             assert h2==h and add and not V.keys()&add.keys()
             assert all(F(3,4)<=z<=2 for z in add)
             V.update(add)
-        data.append(V)
+        data.extend(trees.values())
     def row(a):
         hx,m=odd(a)
         v=F(hx,U)
         w=cost(a)[0] if sieved else v
         orig=v*min(c[a] for c in X.values())
-        y,i,z=min(((v if i<2 else w)*c[a],i,z)
+        y,i,z=min(((v if i in (0,1,3) else w)*c[a],i,z)
             for i,A in enumerate(data) for z,c in A.items())
         assert 0<y<=orig
         t=sqrtup(F(m,U**2)*(y+v*h[a]))
