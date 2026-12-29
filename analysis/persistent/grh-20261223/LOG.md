@@ -1234,3 +1234,4 @@ g++ -std=c++17 -O3 -Wall -Wextra code/unmerge.cpp -o .work/unmerge
 .work/unmerge check | cmp - code/receipts/unmerge.txt
 sha256sum .work/{rays2b,upper4,full4}.bin
 ~~~
+- 05:35–05:39　CROSSCOUNTS (2011)–(2019) 三行同窗判据。首次小表用开根下整值检测等号，两个向量成比例时可能根式不整，改为检查有理比例。全部 2047 个非空子表及 Euler 常数通过。原改表所有 $\Gamma=1$，按同两组重数下估仍过 $X^{1.522}$。筛出第 0 块的实标签 742250 颗。
