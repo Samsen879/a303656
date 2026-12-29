@@ -283,3 +283,167 @@ python3 -I -B -S code/overlap.py | cmp - code/receipts/overlap.txt
 **单一充分条件**为对每个 $n,c$ 的有限表都有上述选择，且剩余 (336) 在原门槛内。该算术条件未证明。表上可不等实际目标选出后再计算。取 $X=4\exp(2^{30})$，由 §1 和份额的单调性，在每个面板取实际目标后，新增范数至多 $2X^{-4}$。这里取两表时是两份范数相加，份额从同一个实际见证中分出。因 (337) 到 .2 的最小严格余量大于 $.00000452$，(336) 的首次越线证明不变，仍得 $B_V<1/25$，继而 (N)、LP，加 A2、V 得 [REPORT §3.1](REPORT.md) 的密度结论。
 
 GRH 仅由 (336) 的基础付款继承。具体使用 [REPORT §4.1](REPORT.md) 的两族 $(Cd,C,C),(m,u,w),(Ad,A,1),(u_1\ell,u_1,\ell),([qd,u,w],u,w),(\ell d,\ell,1),(u,u,1)$ 及交换两根指数、第一族 $(1,1,1)$，其各次参数范围逐行同该节。不额外取可选删除。此法不会给 $D\le\exp(X^4)$ 的桥段自动付款。
+
+## 6. 常数增大一点就可使放大后的零线价格发散（P-GRH-109 续，PROVED）
+
+### 6.1 结论的范围
+
+只用 (1106) 的**抽象方向价格**。每个奇数 $D=q r$，$q=P^+(D)$，只取 $D$ 无平方因子。可放若干标签，取份额 1，$h=g=D$。每个标签在 $D$ 的各素因子上给定一条斜率为单位的原点直线，在 top 上也可以要求同阶标签的斜率互异。升到合数用 CRT。记
+$$
+ \mathcal Z_{\rm line}
+      =\sum_{\substack{p,t\\q_p=q_t}}
+        \frac{\kappa_q I(r_p) I(r_t)}{D_pD_t}
+                   \sum_{u\mid(r_p,r_t)} J(u)
+                   \mathbf1_{\theta_p(u)=\theta_t(u)}.                \tag{2428}
+$$
+$p,t$ 在本节只是形式标签。也可把内和换成 $c_{pt}(e)/I(e)$，$e=(r_p,r_t)$。这给不大于 (2428) 的另一个价格，即零线在 Haar 下的精确交再按 (4) 乘放大因子。下述发散对二者均成立。
+
+**定理。** 任给 $0<\beta<1,\ \varepsilon>0$ 以及 $0<d_0\le\beta$。只对 $\gamma\in[\beta-d_0,\beta]$ 把 (2414) 的 $c_\gamma$ 增至 $c_\gamma+\varepsilon$，其余不动。则在任意大的共同阶下限以外，有符合全部所改条件（甚至逐个 $0\le\gamma\le1$ 均满足）的表，使 (2428) 的两个版本都发散。可取同阶每对不同标签 $b_{pt}<D^\beta$。所以在这个正价格和以 (2412) 计数的条件族上，开区间内的常数不能在任何一小段统一上移。
+
+不增常数时对 Z 表亦可直接控制 (2428)。在 (1106) 按 $D$ 先合并方向列，再对每个 $u$ 按 $D$ 取三角，得 (2416) 且 (2415) 的取小项改为 $\mathbf1_{u\mid b_{pt}}$。它不大于 §2 用的取小项，故 §§2–3 的上界适用。**没有**对原历史中的实际 (12)、原 (9) 或真实底数给发散结论。
+
+### 6.2 固定一个很大的 top
+
+以后 $\beta$ 固定，$l=1-\beta$，用 (2413) 的 $m,\rho$。设
+$$
+ \begin{gathered}
+  \eta=\min(1,\varepsilon),\qquad
+  L_0=10+|\log\beta|+|\log l|,\qquad
+  H=-\beta\log\beta-l\log l,\\
+  x=\log q,\quad a=\log(x/m),\quad
+  a\ge\max(2^{60}e^{4L_0}\eta^{-4},10/d_0),\\
+  t_0=x^2/(2\rho a),\qquad k_0=t_0/x,\qquad
+  \lambda_0=\beta-10/a^2,\quad \lambda_1=\lambda_2=l+10/a^2 .
+ \end{gathered}                                                     \tag{2429}
+$$
+这里 $k_0$ 只衡量因子个数。必有 $\min(\beta,l,\eta)\ge a^{-1/4},\ L_0<\log a/4,\ \eta a>10^4(\log a)^2$。还可用 $x\ge2e^a,\ e^{a/4}>a^{20}$，后一式取指数级数第 40 项。全节省略素数 2。
+
+取 $y_i>1$ 为
+$$
+      2x e^{y_i}/y_i=\lambda_i t_0,\qquad
+      U_i=\log\big(x\beta_i/(4\rho)\big),\qquad
+             (\beta_0,\beta_1,\beta_2)=(\beta,l,l)
+$$
+的第一式的大根。则
+$$
+       |y_i-a|\le2L_0,\qquad |y_i-U_i|\le5L_0/a,\qquad
+          \beta U_0+2l U_1=2\rho a-H .                             \tag{2430}
+$$
+确实 $y_i=U_i+\log(\lambda_i/\beta_i)+\log(y_i/a)$，$|U_i-a|<L_0$，在 $a\pm2L_0$ 用单调性可夹住唯一的大根，再把夹住的区间代入上式。最后的恒等式由 $2\rho\log(m/(4\rho))=-l\log l$。这里特意把 $y_0$ 的目标稍向下移，给同一阶上不同方向的交留出空间。
+
+### 6.3 一个素数只入三处中的一处
+
+对 $e^{x/2}<\ell<q$ 的各素数独立选择。每个素数有四种去处，空、0、1、2，权依次为 $1,z_{\ell0},z_{\ell1},z_{\ell2}$，其中
+$$
+ z_{\ell i}=2\ell^{-1+y_i/x},\qquad
+ Z=\prod_\ell(1+z_{\ell0}+z_{\ell1}+z_{\ell2}).
+$$
+三个非空去处分别组成 $u,v,w$。记 $T_i$ 为对应的对数，$N_i$ 为对应的素因子个数。三个数两两互素。则
+$$
+ \begin{gathered}
+       \log Z\ge x/a-x/a^3,\\
+ \Pr\left(\ \text{对所有 }i,\quad
+     |T_i-\lambda_i t_0|\le t_0/a^2,\quad
+     |N_i-\beta_i k_0|\le10k_0/a\ \right)\ge1/2 .
+ \end{gathered}                                                     \tag{2431}
+$$
+
+给出误差细节。用 (GROWTH §2) 在 $[x/2,x]$ 的指数权，
+$$
+ \left|\sum_\ell z_{\ell i}\log\ell
+       -\lambda_i t_0(1-e^{-y_i/2})\right|\le24 e^{y_i}.
+$$
+$e^{y_i}=\lambda_i xy_i/(4\rho a)<x$。从赔率换成概率，每列损失至多 $12x\sum_{n\ge2}n^{-3/2}\le24x$。于是均值 $\mathbf E T_i$ 距 $\lambda_i t_0$ 小于 $t_0/a^5$。$\log Z$ 用 $\log(1+z)\ge z-z^2/2$ 与 $\log\ell\le x$ 得下界 $\sum_i\lambda_i k_0-3k_0/a^5-36\ge x/a-x/a^3$。计数均值下界为 $\mathbf E T_i/x$，上界用 $e^{y_i t/x}/t$ 的分部求和，只取后一半积分，得到
+$$
+     \mathbf E N_i\le80+\lambda_i k_0(1+2/y_i).
+$$
+故 $|\mathbf E N_i-\beta_i k_0|<4k_0/a$。$\operatorname{Var} T_i\le2x t_0$，$\operatorname{Var} N_i\le2k_0$。对六个偏差用二阶矩，失败率不超过 $3(8a^4+2a^2)/k_0<1/2$。这证明 (2431)，不需要三列之间独立。
+
+### 6.4 每个低位只选一个公共约数
+
+对满足 (2431) 事件的三元组，考虑
+$$
+         r=uv,\quad r'=uw,\quad D=qr,\quad D'=qr' .
+$$
+$|\log D-t_0|,|\log D'-t_0|\le3t_0/a^2$，且
+$$
+               \log u\le\beta\log D-6t_0/a^2
+$$
+以及带撇版本。对任意无平方因子的 $r$，称 $f\mid r$ 合格，若 $f$ 满足 (2431) 的第 0 列，$r/f$ 满足第 1 列，所有素因子都在上述区间。可取的 $f$ 总数至多
+$$
+               J_*=\exp\{(H+10L_0/a)k_0\}.                         \tag{2432}
+$$
+这是因为给每个 $f$ 权 $\beta^{\omega(f)}l^{\omega(r/f)}$，全部约数的和是 1，合格约数逐个至少 $1/J_*$。
+
+对区间内素数组成的每个无平方因子乘积 $f$，独立以概率 $1/(4J_*)$ 标记。**标记属于整数 $f$，不属于某个 $r$。** 仅在 $r$ 恰好有一个被标记的合格约数时保留 $r$，并用这个约数作为它的公共部分。固定上述任一三元组，$u$ 同时成为 $r,r'$ 公共部分的概率至少
+$$
+           \frac1{4J_*}(1-2J_*/(4J_*))=\frac1{8J_*}.
+$$
+这避免了给同一个 $r$ 在不同配对上改换公共部分。$r$ 与 $r'$ 交的素因子恰为 $u$ 的素因子。这里 $v,w>1$，所以 $r\ne r'$。
+
+### 6.5 指派直线并核全部条件
+
+在每个保留的 $D=qr$ 上放
+$$
+      A_D=\left\lfloor B_{\rho,c_\beta+\eta}(D)\right\rfloor
+$$
+个标签。对 $|\log D-t_0|\le3t_0/a^2$，
+$$
+ \begin{split}
+    x\left(1-\frac1{2a}+\frac{\eta}{4a}
+                        -\frac{10\log a}{a^2}\right)
+       &\le\log B_{\rho,c_\beta+\eta}(D)
+         \le x(1-1/(8a)).                                         \tag{2433}
+ \end{split}
+$$
+写 $\nu=(\log D)/t_0$。如 (2423) 的 $t_0$ 计算，$n_{c_\beta+\eta}(\log D)$ 与 $2a-2+\eta$ 的差在 $[-3(\log a)/a,6/a^2]$ 内。再用 $\log B=x\sqrt{\nu n/(2a)}$ 及 $1+h/2-h^2\le\sqrt{1+h}\le1+h/2$（$|h|\le1/2$）即得 (2433)。
+
+对每个保留的 $r$，取它的唯一公共部分 $f$。在 $f$ 上各标签斜率都取 1。其余因子上分别取整数 $j$ 的剩余类，每个标签一个不同的 $1\le j\le2A_D$，选与 $r/f$ 互素的。由 $\omega(r/f)\le2 k_0$，排除的比例至多 $2k_0 e^{-x/2}<1/2$。在 $q$ 上可用同一批不同 $j$，因 $2A_D<q$。对于两个不同标签，现在
+$$
+       b_{pt}= f\,(r/f,|j-j'|)\le2A_D f<D^\beta .
+$$
+最后用 $6t_0/a^2>2x$。因此 $\gamma>\beta$ 的 (2412) 只可能含自项，至多 $A_D$；而 $B_{\rho_\gamma,c_\gamma}(D)^2\ge\exp(1.3x)$，用 $\rho_\gamma\ge1/2,\ c_\gamma\ge-2-\log32,\ \log D\ge(1-3/a^2)x^2/(2a)$ 即可。
+
+$\gamma\le\beta$ 时，令 $t=\log D$。在 $0\le\gamma\le\beta$ 上，
+$$
+   \frac{d}{d\gamma}\{\rho_\gamma n_{c_\gamma}(t)\}\le-a/3 .
+$$
+确实 $|\partial_\gamma c_\gamma|\le2|\log(1-\gamma)|+1\le2L_0+1$，$n_{c_\gamma}(t)\ge 2a-10$。增加同一个 $\eta$ 后导数更小。因此在 $[\beta-d_0,\beta]$ 可用 $A_D^2$，在更左边可用未改常数，因 $d_0 a/3>\rho_\beta\eta$。这证明全部所需的条件。
+
+### 6.6 汇总时抵消的两项
+
+在第 6.4 节的同一三元组上，若 $u$ 被两边同时选作公共部分，则任意跨阶配对的 $c_{pt}(e)=e=u$。两个价格恰好一致，所有 $A_D A_{D'}$ 对共给
+$$
+            \frac{2^{\omega(u)+\omega(v)+\omega(w)}}{q^2 uvw}
+                   A_D A_{D'} .
+$$
+不同有序三元组对应不同的有序 $(r,r')$，因为 $u=(r,r')$。用 (2431) 的概率表示以上求和，再对公共部分的标记取期望。用 $\lfloor z\rfloor\ge z/2$（$z\ge1$），得到本轮期望至少为
+$$
+ \frac{Z}{64q^2 J_*}
+       \min_{\text{(2431) 事件}}
+          \exp\left(\log B_{\rho,c_\beta+\eta}(D)
+                   +\log B_{\rho,c_\beta+\eta}(D')
+                   -\sum_{i=0}^2 y_i T_i/x\right).
+$$
+在该事件中，(2430) 给
+$$
+      \sum_i y_i T_i/x
+         \le (2\rho a-H+20L_0/a)k_0
+         =x-H k_0+20L_0 k_0/a .
+$$
+确实 $T_i/t_0$ 距 $\beta_i$ 至多 $11/a^2$，三项误差至多 $33(a+2L_0)/a^2$，再加 $(\beta+2l)5L_0/a$。这里的 $-H k_0$ 与 (2432) 的 $H k_0$ 相消，而 (2433) 两次出现的 $-x/(2a)$ 与 (2431) 的 $x/a$ 相消。因此期望至少为
+$$
+   \frac1{64q}
+       \exp\left(\frac{\eta x}{2a}-
+                      \frac{(20\log a+30L_0+1)x}{a^2}\right)
+           \ \ge\ \frac1{64q}\exp\left(\frac{\eta x}{4a}\right) .  \tag{2434}
+$$
+后一式用 (2429)。每轮选一个达到期望的实现。按所有满足下限的 top 素数求和，用 [GROWTH §4](../n-tail-20261213/GROWTH.md) 的有限 Euler 乘积证明的素数倒数和发散即可。也可只取足够多轮以超过任意指定上界。构造没有改变原 (12) 或给任何一条真实素数指定新的阶。
+
+### 6.7 数值核验
+
+~~~sh
+python3 -I -B -S code/overlapsharp.py | cmp - code/receipts/overlapsharp.txt
+~~~
+
+在三个大 $a$ 上核充分比较、在 99 个有理 $\beta$ 处核 (2430) 的对数消去。将三个 $\ell^{y_i/x}$ 另取三组有理权，枚举 37 至 59 的六个素数在四种去处的分配，核总重、期望、方差，并对三处均非空的 6300 项从概率还原有序价格。最后取 $q=97$、37 至 53 的五个素数，令 $r$ 有 $k$ 个因子，合格约数有 $j$ 个因子，分别取 $(k,j)=(2,1),(3,1),(3,2)$。核 1088 种标记及 150 个有序三元组，概率逐个等于 $p(1-p)^{2J-2}$，其中 $J=\binom kj,\ p=1/(4J)$。另核 24720 对同阶斜率的重合。这些检查针对构造的有限恒等式；没有用这批样本作 (2431) 渐近区间的证明。
