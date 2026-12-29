@@ -842,12 +842,12 @@ Lane / sub-task / target: A / 有限高度的单候选校准 / N-COND
 Headline (one sentence): 用 (227)–(229) 的有限高度零点可以等价表示 (220) 的算术输入。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): SPECTRUM (227)–(229)，每个奇正整数 M、N>10^7、每对 u,v∣M，按重数包括高度端点。 SPECTRUM §4 对每个获准 Q、面板、c、t 的 (230)–(232)，按 M 截断。Q=∞ 时总误差小于 3·10^(−16)。舍入后严格等价。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 对每次 (228) 只用 (M,u,v) 两域。 原 P-GRH-61 段适用下述条件。只用 (M,u,v)、ATOMS §2 的 (D_0r,A_0s,B_0t) 两域及 (1,1,1) 第一域。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P98 (Z1)、P-GRH-03、48–49。 基线 P14 和 P93、P-GRH-48–51、55、57 及前段。
-Proof location (section numbers of this report): SPECTRUM.md §§1–3。 SPECTRUM.md §4。
-Most fragile step: 只按与模数互素的 cyclotomic 部分判断可能混入的素数幂，随后消掉每个分歧底数至多一个候选。积分调主项时保留 s=0。 模型差在未收前缀有相反符号，所有 R、P 和 B 必须用整类，且只交换非负项。
-Numerical checks done (what, code location, result): code/spectral.py 反查 16382 个候选、115 个异位项、346 个大例、26 个权的归一化区间。没有数值求零。 code/joint_zeros.py 核 11046 颗素数的符号及 4869 个形式阶对上四种算术身份，人工加噪声核舍入和误差界。
+Exact statement(s): SPECTRUM (227)–(229)，每个奇正整数 M、N>10^7、每对 u,v∣M，按重数包括高度端点。 SPECTRUM §4 对每个获准 Q、面板、c、t 的 (230)–(232)，按 M 截断。Q=∞ 时总误差小于 3·10^(−16)。舍入后严格等价。 SPHERE (2273)–(2274) 对 N=2M+1>2^41 非完全幂的全体候选，仅第一族高度 11⌈lg N⌉，误差 <2^38 b^12 N^(7/2) 2^(−9b)，无实积分余项。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 对每次 (228) 只用 (M,u,v) 两域。 原 P-GRH-61 段适用下述条件。只用 (M,u,v)、ATOMS §2 的 (D_0r,A_0s,B_0t) 两域及 (1,1,1) 第一域。 SPHERE 只用其中 M 正奇、u,v∣M 的第一族对应域，L(M)∈[0,2M/φ(M)]。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P98 (Z1)、P-GRH-03、48–49。 基线 P14 和 P93、P-GRH-48–51、55、57 及前段。 P-GRH-03、99，PRIMITIVE §2.1、§2.3。
+Proof location (section numbers of this report): SPECTRUM.md §§1–3。 SPECTRUM.md §4。 SPHERE.md §§1–5。
+Most fragile step: 只按与模数互素的 cyclotomic 部分判断可能混入的素数幂，随后消掉每个分歧底数至多一个候选。积分调主项时保留 s=0。 模型差在未收前缀有相反符号，所有 R、P 和 B 必须用整类，且只交换非负项。 (2277) 先平方根表再取导，(2281) 要同时估 s 与 s−1 的圆盘。
+Numerical checks done (what, code location, result): code/spectral.py 反查 16382 个候选、115 个异位项、346 个大例、26 个权的归一化区间。没有数值求零。 code/joint_zeros.py 核 11046 颗素数的符号及 4869 个形式阶对上四种算术身份，人工加噪声核舍入和误差界。 sphere.py 精确核常数、1089 个球面矩、4290 个积分和 619 个分歧候选；spheretest.py 另作六次高精度诊断。
 What this does NOT show: 单颗舍入不提供各模数之间的相消。 给定谱的算术检验仍未证。没有实际求大判别式域的零点。
 Inputs still missing for the target: (231) 的带符号和上界或 (220)。
 Suggested target status: PARTIAL
