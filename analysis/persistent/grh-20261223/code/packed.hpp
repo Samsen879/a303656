@@ -17,7 +17,12 @@ struct Entry {
     bool operator<(const Entry& t) const {return std::tie(q,p)<std::tie(t.q,t.p);}
 };
 inline void chk(bool ok) { if(!ok)throw std::logic_error("packed data invariant"); }
-#if defined(BRIDGE_43)
+#if defined(BRIDGE_44)
+constexpr unsigned maxbits=44;
+constexpr unsigned divcap=8192;
+constexpr unsigned rootlimit=2097152;
+constexpr Word lastcut=1ull<<43;
+#elif defined(BRIDGE_43)
 constexpr unsigned maxbits=43;
 constexpr unsigned divcap=8192;
 constexpr unsigned rootlimit=1048576; // r=1 for q=3, otherwise r<M/5+1

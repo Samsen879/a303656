@@ -5,7 +5,8 @@ mkdir -p .work
 export TMPDIR="$PWD/.work"
 cut=16
 extra=()
-if (($1>=2048));then cut=8; extra=(-DBRIDGE_43); (($2<=4096))
+if (($1>=4096));then cut=8; extra=(-DBRIDGE_44); (($2<=4608))
+elif (($1>=2048));then cut=8; extra=(-DBRIDGE_43); (($2<=4096))
 elif (($1>=1024));then cut=11; (($2<=2048))
 else (($2<=1024));fi
 name=".work/low$1_$2_$3_$4"

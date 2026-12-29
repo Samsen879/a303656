@@ -4,7 +4,10 @@
 int main(){
     rlimit lim{512ull<<20,512ull<<20};chk(!setrlimit(RLIMIT_AS,&lim));
     constexpr Word width=1ull<<24;
-#ifdef BRIDGE_43
+#ifdef BRIDGE_44
+    for(Word lo:{(1ull<<43)-width,1ull<<43,4200ull<<31,4352ull<<31,
+                 4512ull<<31,(4608ull<<31)-width,(1ull<<44)-width}){
+#elif defined(BRIDGE_43)
     for(Word lo:{(1ull<<42)-width,1ull<<42,2560ull<<31,3072ull<<31,
                  3584ull<<31,4000ull<<31,(1ull<<43)-width}){
 #else

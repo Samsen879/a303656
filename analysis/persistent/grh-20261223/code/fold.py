@@ -49,7 +49,7 @@ def block(it,i):
     counted(i,i+1,int(n))
     return int(n)
 def kept_count(lo,hi):
-    assert 256<=lo<hi<=1024 or 1024<=lo<hi<=2048 or 2048<=lo<hi<=4096
+    assert 256<=lo<hi<=1024 or 1024<=lo<hi<=2048 or 2048<=lo<hi<=4096 or 4096<=lo<hi<=4608
     return 16 if hi<=1024 else (11 if hi<=2048 else 8)
 def saved(it,line,i,n,files):
     key,j,rows,size=next(it)
@@ -73,11 +73,11 @@ def load(file,files=False):
     file=Path(file);it=csv.reader(open(file))
     tag,*head=next(it)
     lo,hi,i,j=map(int,head)
-    assert 256<=lo<hi<=4096 or tag=='fused' and lo==0 and 256<=hi<=4096
+    assert 256<=lo<hi<=4608 or tag=='fused' and lo==0 and 256<=hi<=4608
     G,O,R,B={},{},{},{}
     size=0
     if tag in ('low','fused'):
-        assert tag!='fused' or lo==0 and 256<=hi<=4096 and (hi<=1024 or j<=2)
+        assert tag!='fused' or lo==0 and 256<=hi<=4608 and (hi<=1024 or j<=2)
         assert 0<=i<j<=(16 if tag=='fused' else kept_count(lo,hi))
         for s in range(i,j):
             G[s],O[s]=decode(it,s,s>=2)
@@ -141,7 +141,7 @@ def part(file):
 def window(lo,hi,folder=root,start=0):
     cut=kept_count(lo,hi)
     assert 0<=start<=cut
-    assert 256<=lo<hi<=4096 and hi-lo<=512
+    assert 256<=lo<hi<=4608 and hi-lo<=512
     counts=[0]*35
     agg=[F(0)]*35
     size=0;cursor=lo;files=0;fresh=0

@@ -12,7 +12,7 @@ struct Pair {U a=0,b=0;}; // 1 and 3 modulo 4, excluding 1
 void verify(bool ok){if(!ok)throw logic_error("count error");}
 Pair initial(U v){return {(v-1)/4,(v+1)/4};}
 Pair count_odd(U N){
-    verify(N>=1&&N<=(U(1)<<43));
+    verify(N>=1&&N<=(U(1)<<44));
     U r=1;
     while((r+1)*(r+1)<=N)++r;
     const U n=N/(r+1);

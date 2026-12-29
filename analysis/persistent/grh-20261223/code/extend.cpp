@@ -9,7 +9,9 @@ using namespace packed;
 using GenWide=__uint128_t;
 using I=uint32_t;
 
-#ifdef BRIDGE_43
+#ifdef BRIDGE_44
+constexpr unsigned expbits=43;
+#elif defined(BRIDGE_43)
 constexpr unsigned expbits=42;
 #else
 constexpr unsigned expbits=41;
