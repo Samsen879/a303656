@@ -135,9 +135,37 @@ def first():
         assert top[0]*(1<<18)<=r[9] and wtop[0]*Z**2<=r[17]
     print('fibrekit',len(primes),rare,len(data),sum(data.values()),'larger factor',miss,'PASS')
 
+def extremes():
+    for a,b in [(0,32),(32,256)]:
+        t=load(a,b)
+        for j in sorted({j for j,i in t}):
+            r=t[j,0]
+            # Upper i and lower ii via the outer endpoints.
+            assert r[8]**4<1<<(72+5*j)
+            assert (r[15]*j**4)**2>2700**2*Z**4*(1<<(3*j))
+            if j<36:continue
+            assert r[10:13]==r[18:21]
+            u,v,n=r[10:13];m=lcm(u,v)
+            assert n==1
+            hi=1<<j
+            found=[]
+            for c in range(((hi>>1)+m-1)//m,(hi-1)//m+1):
+                if c%2==0:continue
+                p=2*c*m+1
+                if p>=2*(u*v)**3:continue
+                if pow(9,c*m//u,p)==pow(25,c*m//v,p)==1 and fac(p)=={p:1}:found.append(p)
+            p,=found
+            h,g=fk.periods(p)
+            assert (p//2//h)%u==(p//2//g)%v==0
+            assert (p//2//h)*(p//2//g)>=u*v
+            y=t[j,2]
+            print('extreme',j,u,v,p,h,g,'large share ppm lower',y[7]*10**6//r[8],y[15]*10**6//r[16])
+    print('sixteen ratios i<1 ii>2700 PASS')
+
 if __name__=='__main__':
     mode,=sys.argv[1:]
-    if mode=='constants':verify()
+    if mode=='extremes':extremes()
+    elif mode=='constants':verify()
     elif mode=='first':first()
     else:
         assert mode in ('check','short')
