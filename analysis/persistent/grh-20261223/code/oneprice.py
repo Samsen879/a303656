@@ -56,14 +56,13 @@ def table(tags):
         solo+=min(5*k*lo,isqrt(3*k*z*lo*lo//U))
     return coef,weights,cells,solo
 
-def check(name,rows):
-    v,k,data,solo=table(rows)
+def check(name,rows,build=table):
+    v,k,data,solo=build(rows)
     y=[a for a,*_ in data]
     x=[0]*len(v)
     for i,(_,_,_,_,line) in enumerate(data):
         for z in line:x[z]+=y[i]
     def bound():return rootup(sum(a*b*t*t for a,b,t in zip(v,k,x,strict=True)),3*U)
-    first=bound()
     # Coordinate choice only. Rebuild and certify both bounds from integers below.
     for j in range(80):
         target=5*U*bound()
