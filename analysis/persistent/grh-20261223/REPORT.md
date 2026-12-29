@@ -845,6 +845,8 @@ done
 
 22. [ORDERBINS §§1–5](ORDERBINS.md)、[EMPIRICAL §§1–8](EMPIRICAL.md) 用第 17 项的 $j_0,j_1$，另设 $k=\lceil V_0^{5000}\rceil$，真两轴仅去掉公共素因子 $\ell$ 后均超过 $p^{.544}$。先行轮共用一个低位，后组按相同小分量分组，复制一份中随机真代表的投影。在原两族 GRH 下只对真位置用 (1098)、(1478) 等逐项估计，再证改后 (1891)、(1900)、(1904) 及 (1905) 可同时成立。均匀总量 $<V_0^{-800}$ 而实际并集平方价 $>\exp(V_0^{3000})$。这张表保留较高的阶下界，但放松了整个低位的真投影。重放 python3 -I -B -S code/orderbins.py 及 python3 -I -B -S code/empirical.py。
 
+23. [ORDTRIM (2008)](ORDTRIM.md) 在第 22 项的改表中，仅以 $E_1$ 代入 (1991)，全部 $\Gamma=1$，$\sum1/D<V_0^{-800}$，但余下三项对所有 $s,z\ge0$ 的下确界仍大于 $\exp(V_0^{4900})$。同阶人数为 $\lfloor q/V^{1000}\rfloor$，每个 $r$ 至少含 $k$ 个指定先行素因子，故 $I(r)\ge2^k$。只检验所列计数、留数和高度还不够。未在改表上使用 GRH，未证明 GRH 的逻辑独立性。重放 python3 -I -B -S code/trimbarrier.py。
+
 ## 7. 人工最该先查的三处
 
 1. [SPLIT §§2–4](SPLIT.md) 的两域零点重数和显式误差，以及 [UNIONBANDS §§2–4](UNIONBANDS.md) 各项是否仍只用登记的域。
