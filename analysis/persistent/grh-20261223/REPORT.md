@@ -143,7 +143,7 @@ $$
 $$
 $\delta_q=1/4$ 对 $q\le31$，其余为 $1/2$。$I(r)=\prod_{\ell\mid r,\ \ell\ {\rm prime}}(1-\delta_\ell)^{-1}$，$\kappa_q=1/(4\delta_q(1-\delta_q))$。
 
-1. 对每颗按 [BLEND §1](BLEND.md) 的三组删除规则，允许再选 [KERNELPRICE (463)–(464)](KERNELPRICE.md)、[RATIOPRICE (473)](RATIOPRICE.md)、[ANGLEMEAN (486)–(488)](ANGLEMEAN.md)、[ALIGN (500)](ALIGN.md)、[TOPPOWER (527)–(528)](TOPPOWER.md)、[POWERSTRIP (681)](POWERSTRIP.md)、[RADICAL (690)、(694)](RADICAL.md)、[PAIRDEGREES §3](PAIRDEGREES.md)、[AXISMASS (2087)](AXISMASS.md)、[SQUAREDEGREE §§1–3](SQUAREDEGREE.md)、[TWOINDICES (542)](TWOINDICES.md)、[LAYERSHAPE (598)](LAYERSHAPE.md)、[ORDERLOAD (727)](ORDERLOAD.md)、[TOPLINES §§1–7](TOPLINES.md)、[FOURGROUPS §§1–6](FOURGROUPS.md)、[OUTERSHAPE §§1–5](OUTERSHAPE.md)、[ZEROFRONT §§1–5](ZEROFRONT.md)、[ACROSS §§1–4](ACROSS.md) 及本节后文明确列入同一预算的 (960)–(965)、(975)、(984)、(997)–(998)、(1017)、(1048)–(1049)、(1053)、(1090) 的额外删除，得到尚未付款的零型、非零型标志 $\chi_{0p},\chi_{1p}$。零型还要求 $(3^{c_1}5^{c_2})^D=-1\bmod p$。只需看素数和实际阶。每种类型选一个有理数 $0\le u_{ip}\le\chi_{ip}$。
+1. 对每颗按 [BLEND §1](BLEND.md) 的三组删除规则，允许再选 [KERNELPRICE (463)–(464)](KERNELPRICE.md)、[RATIOPRICE (473)](RATIOPRICE.md)、[ANGLEMEAN (486)–(488)](ANGLEMEAN.md)、[ALIGN (500)](ALIGN.md)、[TOPPOWER (527)–(528)](TOPPOWER.md)、[POWERSTRIP (681)](POWERSTRIP.md)、[RADICAL (690)、(694)](RADICAL.md)、[PAIRDEGREES §3](PAIRDEGREES.md)、[AXISMASS (2087)](AXISMASS.md)、[SQUAREDEGREE §§1–3](SQUAREDEGREE.md)、[LOWPOWER (2113)](LOWPOWER.md)、[TWOINDICES (542)](TWOINDICES.md)、[LAYERSHAPE (598)](LAYERSHAPE.md)、[ORDERLOAD (727)](ORDERLOAD.md)、[TOPLINES §§1–7](TOPLINES.md)、[FOURGROUPS §§1–6](FOURGROUPS.md)、[OUTERSHAPE §§1–5](OUTERSHAPE.md)、[ZEROFRONT §§1–5](ZEROFRONT.md)、[ACROSS §§1–4](ACROSS.md) 及本节后文明确列入同一预算的 (960)–(965)、(975)、(984)、(997)–(998)、(1017)、(1048)–(1049)、(1053)、(1090) 的额外删除，得到尚未付款的零型、非零型标志 $\chi_{0p},\chi_{1p}$。零型还要求 $(3^{c_1}5^{c_2})^D=-1\bmod p$。只需看素数和实际阶。每种类型选一个有理数 $0\le u_{ip}\le\chi_{ip}$。
 2. 按 (334)–(335) 算逐颗投影系数、一次和 $L$ 和每轮共同低位投影平方价 $G_q$。按 [SPREAD (325)](SPREAD.md) 算均值平方价 $M_{0q}$、非零条件方差价格 $B_{0q}$ 和零方向平方价 $Z_q$。方向由每个 $1<e\mid r$ 上 $9^{(D/e)x}=25^{(D/e)y}\bmod p$ 的原始解在同时乘单位下的类给出。将 $Z_q$ 的 $H(e)$ 换成 $j(e)$ 得 $Z'_q$。
 3. **命题**要求对每个 $n,c$ 存在第 1 步的份额，满足
 $$
@@ -429,6 +429,8 @@ $$
 [AXISMASS (2087)–(2101)](AXISMASS.md) 先用含完整 top 幂一轴的阶来合计素数的对数，再用另一轴控制同阶各行。对 $B=\lfloor\lg D\rfloor\ge512$，只要 $Q^{2-1/a}\ge2^{124+4B/3}B^{22}$，非零型一律可付，包括一轴缺少任意次幂的情形。$a\ge A\ge3$ 的主指数为 $4A/(6A-3)$，显式下端与正余量见 (2089)。例如 $B\ge65536,\ a\ge4$ 时只须 $Q\ge D^{.766056}$。两项乘积和 1657368 个低位投影由 code/axismass.py 核算，新增范数小于 $2^{-42}$，仍在原 $.0000011$ 内，无额外零点条件。
 
 [SQUAREDEGREE (2102)–(2112)](SQUAREDEGREE.md) 在 $B\ge2^{2048},a\ge2,Q\ge D^{5/6}$ 后把非零型再缩至一轴缺一次 $q$ 的二次 top。每一条未付边都要能放进 (2103) 的长方形，含它在内的 21 种第二轴低位共用一种第一轴低位，超过 $Y^{.006}$ 个 top 同时出现，每个组合都有超过 $Y^{.569}$ 颗真素数，$Y=2^B$。第 5 步即使多次删同一顶点的边也只计同一个有序组至多 $M_*$ 次。另付 $<2^{-40}$，仍在原额度。调用 (677) 的 GRH 同上，数值核对见该文 §5。
+
+[LOWPOWER (2113)–(2121)](LOWPOWER.md) 把正幂余量改成显式对数幂。对所有非零型，无 $C$ 限制，$B=\lfloor\lg D\rfloor\ge512,1024,4096,65536$ 时，分别只须 $Q\ge D^z$ 且 $z=.997722,.919434,.856812,.842879$。$B\ge65536$ 时两轴完整者可取 $.835045$，一次缺幂的二次 top 成为最贵项。用 code/lowpower.py 直接核两个双变量 Euler 积。这一步收费小于 $2^{-40}$，并入同一 $.0000011$，不调用 GRH。
 
 [CAPRANGE (644)–(651)](CAPRANGE.md) 对同一并集直接作 Hölder 插值，(634) 的系数 2 可省。只用第一族 $(1,1,1)$ 的 RH 放大低位 Euler 乘积，得到从 $D\ge2^{1024}$ 每阶可以抽一单位，全部平方价 $\le2^{-65}$。单位用 $L_p$ 即 (633) 的低位二阶范数上界，零型用 1。还可用 §6 的六类不重叠份额，三次矩、二次矩按 (651) 计，方向分散按 (647) 计，范数一共加 $.0000000028$ 以内。实际采用时只对扣掉这些份额后的余额验 (336)。只要使用的 (550a) 表价与 $t_c$ 相加离 $.2$ 至少有 $.00000000488$ 余量就可并用；到 $2^{40}$ 的八行均满足。核算见 python3 -I -B -S code/caprange.py 及 code/capcheck.py。
 
