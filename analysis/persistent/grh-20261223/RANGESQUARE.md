@@ -104,3 +104,17 @@ python3 -I -B -S code/diagprobe.py 3 3072 | cmp - code/receipts/diagcompare3_307
 ~~~
 
 重放分开记录单个 $C$ 组和位数区间。按原来的各个累计范围重新合并，逐一比较 3072 组命中数、总权与峰值，浮点相对容差 $2\cdot10^{-14}$。另取小于 $2^{50}$ 的峰值对应的 706 颗不同素数，逐颗复核两阶、片号和抽样权。
+
+### 4.1 扩至抽样的全部九段
+
+另用下列命令。累计查询共 6912 组，逐颗复核 1732 个小于 $2^{50}$ 的不同峰值位置。
+
+~~~sh
+for t in 4_6 7_8; do
+  bash code/diagprobe.sh "${t%_*}" "${t#*_}"
+  cmp ".work/diagprobe_$t.txt" "code/receipts/diagprobe_$t.txt"
+done
+python3 -I -B -S code/diagprobe.py 8 3072 | cmp - code/receipts/diagcompare8_3072.txt
+~~~
+
+$2^{41}<p\le 2^{256},\ q\le99999989,\ C\le4095$ 合计 1010509 次对角命中，仅 109 次 $\Gamma>1$，其中 $q>997$ 仅一次，$1009\le q\le9973$ 的 129634 次中没有。原全段对角的 $\Gamma^2-1$ 增量估值为 $.000000062466$，而 §1.2 仅初段 $q\le997$ 的真增量已大于 $.00000029027$。后一个下界由 [diag3072.txt](code/receipts/diag3072.txt) 的 total 4 行下界减单位权上界。真增量非负可加，所以**该增量的全段点估计至少低估了 4.64 倍**。没有对其余部分的抽样误差假设符号。

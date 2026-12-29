@@ -20,19 +20,24 @@ static inline U bump(U v,U q){
     return v+up(v,q);
 #endif
 }
+#ifdef BRIDGE_CENTER
+constexpr int window=41;
+#else
+constexpr int window=38;
+#endif
 static U env(int a,int u){
-    // 2^(a/u-37), or 38/(1+.963*a/u), clipped at 1
-    if(a<37*u){
-        mpz_class r,t=mpz_class(1)<<(42*u+a-37*u);
+    // 2^(a/u+1-window), or window/(1+.963*a/u), clipped at 1
+    if(a<(window-1)*u){
+        mpz_class r,t=mpz_class(1)<<((43-window)*u+a);
         int exact=mpz_root(r.get_mpz_t(),t.get_mpz_t(),u);
         return r.get_ui()+!exact;
     }
-    return min(S,up(S*(38000*u),1000*u+963*a));
+    return min(S,up(S*(window*1000*u),1000*u+963*a));
 }
 int main(int argc,char**argv){
     check(argc==4);
     int Q=atoi(argv[1]),u=atoi(argv[2]),L=atoi(argv[3]);
-    check(3<=Q&&Q<=262144&&u==10&&37<=L&&L<=160);
+    check(3<=Q&&Q<=262144&&u==10&&window-1<=L&&L<=160);
     int n=L*u+1;
     vector<U> w(n),a(n*n),x(n*n),z(n*n);
     vector<bool> comp(Q+1);

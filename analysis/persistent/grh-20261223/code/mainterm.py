@@ -41,10 +41,10 @@ def constants():
     assert g/(1-g/2)<3
     assert A==F('2.5625') and F(5159)**3<2**37
 
-def check_small(path,corrected=False):
+def check_small(path,corrected=False,window=38):
     # Rebuild all entries by acting on the two axes independently.
-    u=10;L=38;n=L*u+1
-    w=[min(S,div(38000*u*S,1000*u+963*a),root_up(2**(5*u+a),u)) for a in range(n)]
+    u=10;L=window;n=L*u+1
+    w=[min(S,div(window*1000*u*S,1000*u+963*a),root_up(2**((43-window)*u+a),u)) for a in range(n)]
     w=w[::-1]
     d=[[div(x*y,S) for y in w] for x in w]
     receipt=list(csv.DictReader(open(path)))
