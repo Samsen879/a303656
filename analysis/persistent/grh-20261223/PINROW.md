@@ -106,3 +106,30 @@ python3 -I -B -S code/wheelcheck.py | cmp - code/receipts/wheelcheck.txt
 ~~~
 
 [wheelcheck.py](code/wheelcheck.py) 用整数容斥独立算了全部 18 个极值位置的函数值，核了 60 个符号余类和小周期全部子集。在 256 个固定种子样本取真正合格的候选调和和下端（含 207552 个通过素性初筛的位置）与 (2565) 的上端比较。另补齐几何尾，核了 (2566) 的 110 行。
+
+## 5. 第 256 窗以后的总价（P-GRH-32 续，CONDITIONAL）
+
+在 §1 的逐字 GRH 和范围下，保持 (2555) 的 $b=48$ 和基本类型。令 $B_a$ 为 (2554) 对应 $2^{48}<q\le2^{80}$ 的各原平方和去掉 $m_a$ 后的最小上界，另记 $P_a$ 为改用 (2562) 后同一量，$S_a$ 为用 (2569) 后同一量，均保留相应的 $h_a$ 或 $h_a^*$。记 $U_a=h_a\sum_j T(j,a,80,0)$，$q>2^{80}$ 不改。得到
+$$
+ \begin{aligned}
+  \sum_{a=0}^{26}\sqrt{m_a(\min(B_a,P_a)+U_a)}
+         &\le .012884876174,\\
+  \sum_{a=0}^{26}\sqrt{m_a(\min(B_a,P_a,S_a)+U_a)}
+         &\le .010386871748 .                                        \tag{2569a}
+ \end{aligned}
+$$
+这是 (2554) 的 $.023170184647$ 那一项的替换。**只替换这一项**。这里 $z$ 是同一 $a$ 的整列选择，不能在 $j$ 上逐窗取不同的 $z$。第一行在 $a\le4$ 取 (2562) 的 $11/8$，其余全取该式的 $3/2$。第二行 $a\le8$ 不变，$a=9,\ldots,26$ 改用 (2569) 的 $3/2$。所用 $t$ 在 (2562) 取 $0,1,2,3,4,6,8,12$，在 (2569) 取 $1,2,3,4,6,8$，在每一对 $(j,a)$ 上都只用其中的一种。两行各为 10691 个窗与指标段的组合，不重复支付两次。
+
+**核验。** [pinaudit.py](code/pinaudit.py) 不导入研究程序。它按最小素因子重算奇数的 $\varphi$ 及两个倒数和，按 (2568) 的整周期极差重算 $h_a^*$，核对 27 行的列选择和分子取整，再用整数平方根检验上下端。两行开根后累加的上整分子为 12884876173617504308711、10386871747153368127483，分母 $10^{24}$。该复算读取生成的三张合计表，独立核验的是三个表的合并，表中 $E_i$ 的递推仍按 FLATROW 和 QPIN 所述。原始表先按 PAIDMIX §4 和本篇 §4 生成。新表两次完整计算分别用墙钟 3108.20、1415.36 秒以内，用户 CPU 847.92、375.53 秒以内，各次常驻内存观察在 380 MiB 以内。
+
+~~~sh
+set -euo pipefail
+r=code/receipts
+python3 -I -B -S code/qpin.py 48 3/2 11/8 | cmp - "$r/qpin48.txt"
+python3 -I -B -S code/sievepin.py 48 3/2 | cmp - "$r/sievepin48.txt"
+python3 -I -B -S code/sievepin.py audit "$r/lateflat256.txt" "$r/qpin48.txt" |
+  cmp - "$r/pinprice.txt"
+python3 -I -B -S code/sievepin.py audit "$r/lateflat256.txt" "$r/qpin48.txt" "$r/sievepin48.txt" |
+  cmp - "$r/sieveprice.txt"
+python3 -I -B -S code/pinaudit.py | cmp - "$r/pinaudit.txt"
+~~~
