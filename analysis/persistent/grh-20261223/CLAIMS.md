@@ -2138,13 +2138,13 @@ Lane / sub-task / target: A / 低位根基与指定轴 / N-COND
 Headline (one sentence): 在 (336) 中可按指定一轴的根基及同阶的四种矩估计同时删项，一次 top 且两轴都含 q 的非零型在 rad(k)≤√r 时把主指数降至 7/9。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): RADICAL (690)、(694)、(695) 的新增检验内积合计小于 $2^{-34}$，在 TOPPOWER $.0000011$ 以内。有限起点见 (701)–(702)，任意正余量见 (703)–(705)。一轴完全缺 q 时，零型和任意非零型主指数为 $1/2,2/3$，若另有 $\operatorname{rad}(r)\le\sqrt r$ 则为 $1/3,5/9$。该根基限制下两轴任意、$a\ge2$ 的全部非零型可用 $13/16$。这些主指数均需加正余量。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 新增项仅在 (529) 使用第一族 (1,1,1)。原 (12)、schedule C、同一新旧全体历史，每个固定 parity、每颗一个固定目标，惰性 $p>2^{39},D>300001$，记号同 RADICAL §§1、4。(690) 的 f 为任一轴的阶，在 (701) 选缺 q 的轴。(694) 要求 $B\ge512$，按同一 $(D,t)$ 查并组，$g_p$ 的 (693) 替换和 (695) 限 $Q\ge r$ 的非零型。主指数还需 (703) 的下端。其余原付款保留各自假设。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P-NTAIL-360 (M2)，P-GRH-85、100、124、140。
-Proof location (section numbers of this report): RADICAL.md §§1–5。
-Most fragile step: 若 K 和 w 共享素因子，(697) 需在联合乘积中只计一次。主项按 (699) 先合并不同行对同一阶比的对数质量。短轴不足以代替指定轴。
-Numerical checks done (what, code location, result): code/radical.py 在 140202 个有序分解上核两种根基权和最大式，77830 颗惰性素数、77488 个阶对核对 (698) 和 (702) 的逐行代数，42107 次高次幂比较。首次检出 5 颗错误轴序，按缺 q 的轴修正后通过。
-What this does NOT show: q 同时整除两轴的一般零型和真实大素指标仍未控制，也没有由此证明 (12)。
+Exact statement(s): RADICAL (690)、(694)、(695) 的新增检验内积合计小于 $2^{-34}$，在 TOPPOWER $.0000011$ 以内。有限起点见 (701)–(702)，任意正余量见 (703)–(705)。一轴完全缺 q 时，零型和任意非零型主指数为 $1/2,2/3$，若另有 $\operatorname{rad}(r)\le\sqrt r$ 则为 $1/3,5/9$。该根基限制下两轴任意、$a\ge2$ 的全部非零型可用 $13/16$。这些主指数均需加正余量。 (2075)–(2086) 新删项的范数少于 $2^{-40}$。$B\ge2^{2048},Y=2^B$，一次 top 且 $q\ge D^{4/5}$ 的非零型余下须有三个固定的 $(h/q,g/q)$，阶比互异，共同邻点数 $>Y^{.12}$，每条边人数 $>Y^{.698}$，其余条件见 (2076) 及 §1。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 新增项仅在 (529) 使用第一族 (1,1,1)。原 (12)、schedule C、同一新旧全体历史，每个固定 parity、每颗一个固定目标，惰性 $p>2^{39},D>300001$，记号同 RADICAL §§1、4。(690) 的 f 为任一轴的阶，在 (701) 选缺 q 的轴。(694) 要求 $B\ge512$，按同一 $(D,t)$ 查并组，$g_p$ 的 (693) 替换和 (695) 限 $Q\ge r$ 的非零型。主指数还需 (703) 的下端。其余原付款保留各自假设。 PAIRDEGREES §1 取同一两族，(463) 只用 $(C,C,C)$ 两族及 $(1,1,1)$ 第一族。(2078)–(2086) 本身无零点条件。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P-NTAIL-360 (M2)，P-GRH-85、100、124、140。 P-GRH-100、124、140，(167) 证明，P-NTAIL-360 (M2)。
+Proof location (section numbers of this report): RADICAL.md §§1–5。 PAIRDEGREES.md §§1–5。
+Most fragile step: 若 K 和 w 共享素因子，(697) 需在联合乘积中只计一次。主项按 (699) 先合并不同行对同一阶比的对数质量。短轴不足以代替指定轴。 (2083) 用每一左点的阶比数，(2084) 用完整有序阶对除以 Q 后的度，删除合并时两种计数分开。
+Numerical checks done (what, code location, result): code/radical.py 在 140202 个有序分解上核两种根基权和最大式，77830 颗惰性素数、77488 个阶对核对 (698) 和 (702) 的逐行代数，42107 次高次幂比较。首次检出 5 颗错误轴序，按缺 q 的轴修正后通过。 code/pairdegrees.py 逐个核 5055186 个低位与目标组合，305 图 6277 边按完整右点剥离，合成对照 72 项。
+What this does NOT show: q 同时整除两轴的一般零型和真实大素指标仍未控制，也没有由此证明 (12)。 (2086) 不排除真阶出现此图。
 Inputs still missing for the target: (336) 的剩余算术估计及低位桥段。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 针对真实的同阶零线，检查除了低位根基外还有哪些方向信息可和分裂误差合用。
