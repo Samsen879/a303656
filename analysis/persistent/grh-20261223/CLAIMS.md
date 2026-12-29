@@ -1415,17 +1415,17 @@ Proposed next sub-task (at most 3 lines): 保留 (333) 的投影后对同一总�
 === RESULT CARD ===
 Claim ID: P-GRH-100
 Lane / sub-task / target: A / (12) 前缀与未付方向 / N-COND
-Headline (one sentence): 至 $2^{39}$ 的前缀与 (337) 各项合付至多 .039138074954742，增用 (463)–(464)、(473) 后仍只需 (336) 的原额度。
+Headline (one sentence): (12) 可从 (2664) 的真阶门槛 .101267939787 或 (336) 的四列输入分别推出。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): 在下列两条假设下，原 (12) 所有有限新集在全体历史上平方价格 <1/25，从而 (N) 成立。前缀平方价本身 ≤.001387453491079992，无须两条假设。只在第一条假设下有形式表的方法障碍 (338)。另加 (463)–(464)、(473) 仍有相同 $t_c$ 及 (338)。非零型允许 RATIOPRICE §3 的全 $C$ 区间。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另需对每个 $c=00,01,10,11$ 和每个整数 $n\ge39$，按 BLEND §1 的 (334)–(335) 对 $2^{39}<p\le2^n$ 的全部惰性素数，存在有理数 $0\le u_{ip}\le\chi_{ip}$ 使 $5L+\sqrt{\sum_q\min\{G_q,M_{0q}+Z'_q+2\sqrt{Z_qB_{0q}}+B_{0q}\}}\le t_c$，按上述顺序取 $\mathbf t=(.1829,.1700,.1608,.1647)$。允许将 (463)–(464) 的类型也置为 0，参数逐行用 KERNELPRICE §1，其中 $j\ge39$ 且 $D>300001$。还可同时取 RATIOPRICE §1 中 $\lfloor\lg D\rfloor\ge128$ 且每个 $(D,t)$ 组满足 (473) 的任一额外集合，置相应标志为 0。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10、P208 及 P-NTAIL-360，P-GRH-03、13、25、30、43、47、55、65、81、85、89、91–98。
-Proof location (section numbers of this report): BLEND.md §§1–4，KERNELPRICE.md §§1–5，RATIOPRICE.md §§1–4。
+Exact statement(s): 在下列两条假设下，原 (12) 所有有限新集在全体历史上平方价格 <1/25，从而 (N) 成立。前缀平方价本身 ≤.001387453491079992，无须两条假设。只在第一条假设下有形式表的方法障碍 (338)。另加 (463)–(464)、(473) 仍有相同 $t_c$ 及 (338)。非零型允许 RATIOPRICE §3 的全 $C$ 区间。 另一独立充分条件为 REPORT (2664)。在同一 GRH 加该条件下，(12) 中新并集的实际加权平方和在任意有限面板上小于 1/25，故有 (N)。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另需对每个 $c=00,01,10,11$ 和每个整数 $n\ge39$，按 BLEND §1 的 (334)–(335) 对 $2^{39}<p\le2^n$ 的全部惰性素数，存在有理数 $0\le u_{ip}\le\chi_{ip}$ 使 $5L+\sqrt{\sum_q\min\{G_q,M_{0q}+Z'_q+2\sqrt{Z_qB_{0q}}+B_{0q}\}}\le t_c$，按上述顺序取 $\mathbf t=(.1829,.1700,.1608,.1647)$。允许将 (463)–(464) 的类型也置为 0，参数逐行用 KERNELPRICE §1，其中 $j\ge39$ 且 $D>300001$。还可同时取 RATIOPRICE §1 中 $\lfloor\lg D\rfloor\ge128$ 且每个 $(D,t)$ 组满足 (473) 的任一额外集合，置相应标志为 0。 对这一替代版只取前述逐字 GRH，另要求对 p≡3 mod 4 的全部素数，按 REPORT §3.1.1 逐项定义的 $\sqrt{\mathfrak G_{\rm ax}}+\mathfrak R_{\rm cut}\le.101267939787$，即 (1875) 在 $(2^{41},2^{256}]$ 全部有序对的和开根，加 (2493) 在 $p>2^{256}$ 的非负单和。无需同时假设 (336)。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10、P208 及 P-NTAIL-360，P-GRH-03、13、25、30、43、47、55、65、81、85、89、91–98。 替代版另用 P-GRH-126 (2493)、(2511)–(2512)、(2522)、(2541)、(2617)，P-GRH-32 (2613a)，P-GRH-127 FRONT §6.12。
+Proof location (section numbers of this report): BLEND.md §§1–4，KERNELPRICE.md §§1–5，RATIOPRICE.md §§1–4。 REPORT.md §§3.1–4.1，旧 (336) 的详细链见 DETAILS.md §§3.2、4.1。
 Most fragile step: 先固定同一实际目标和全体历史，逐轮取两种上界的较小值。前缀的分组上界可以重叠，平方总价只能用一次。
-Numerical checks done (what, code location, result): code/orient.py、code/blend.py，9581 轮 2118791260 颗的 G 分子一致，前缀 10575634156 颗四种 parity 全部通过 (337) 与本表 $t_c$ 的比较。code/kernelprice.py 核 32 行乘积，kernelcheck.py 核 10208 个主子式和 10438 个共同阶项。ratioprice.py 核 333 个阶比窗与 42 个端点。
-What this does NOT show: (336) 尚未在全部真素数上证明。(338) 只涉及形式底数，不能推出 GRH 对真底数不蕴涵 (336)。
-Inputs still missing for the target: 证明 $\mathbf S_{\rm GRH}(\mathbf t)$ 或给出更强的目标费用估计。
+Numerical checks done (what, code location, result): code/orient.py、code/blend.py，9581 轮 2118791260 颗的 G 分子一致，前缀 10575634156 颗四种 parity 全部通过 (337) 与本表 $t_c$ 的比较。code/kernelprice.py 核 32 行乘积，kernelcheck.py 核 10208 个主子式和 10438 个共同阶项。ratioprice.py 核 333 个阶比窗与 42 个端点。 code/mixplancheck.py 12 cut 核四列四种方案，m=0 的最小严格余量 ≥2279·10^-18。
+What this does NOT show: (336) 尚未在全部真素数上证明。(338) 只涉及形式底数，不能推出 GRH 对真底数不蕴涵 (336)。 (2664) 的两项没有完成上界，不能推出 T。
+Inputs still missing for the target: 证明 $\mathbf S_{\rm GRH}(\mathbf t)$ 或给出更强的目标费用估计。 替代版缺 (2664)，或可改证 (2660)。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 对未付共同指标和方向控制联合分裂的加权和，特别检查大 C 上多重同向集中。
 === END CARD ===

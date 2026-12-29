@@ -1,0 +1,56 @@
+"""Here: python3 -I -B -S code/statement.py | cmp - code/receipts/statement.txt"""
+from fractions import Fraction as F
+from pathlib import Path
+import re
+
+def fields(path):
+    return [line.split() for line in Path(path).read_text().splitlines()]
+
+def read_row(markdown, prefix):
+    line, = [s for s in markdown.splitlines() if s.startswith('|' + prefix + '|')]
+    return line.split('|')[2:-1]
+
+def verified(key):
+    head, *lines, end = fields('code/receipts/mixcheck' + key + '.txt')
+    assert head[:5] == ['prefix', key.split('_')[0], 'high', '8146564760', 'slices']
+    assert end == ['PASS'] and len(lines) == 16
+    assert (not head[5:] and key.endswith('cut')) or '-'.join(head[5:]) == key.split('_')[-1]
+    tab = {}
+    for a, c, b, m, d, n, e, free, f, u, slack in lines:
+        assert (a, b, d, e, f, u) == ('col', 'm', 'plans', 'x1e12', 'slack', 'x1e18')
+        assert int(n) >= 1 and int(free) > 0 and int(slack) >= 1
+        tab[int(c), int(m)] = F(int(free), 10**12), int(slack)
+    assert len(tab) == 16
+    return tab
+
+doc = Path('REPORT.md').read_text()
+assert doc[doc.index('=== RESULT CARD ==='):] in Path('CLAIMS.md').read_text()
+assumption, = [l for l in doc.splitlines() if l.startswith('> 对每个正整数三元组')]
+for f in ('SPLIT', 'MIXPLAN', 'CONE', 'TOPCUT', 'ORDERGRID', 'GRH'):
+    assert assumption in Path(f + '.md').read_text().splitlines()
+print('GRH and card agree')
+bands = [(int(t[0]), int(t[3])) for t in fields('code/receipts/gapcover.txt')
+         if len(t) == 9 and all(x.isnumeric() for x in t)]
+assert len(bands) == 12 and bands == list(zip(
+    map(int, read_row(doc,'分界')), map(int,read_row(doc,'$1000z$')),strict=True))
+assert bands[0][0] == 256 and all(v > 0 for j, v in bands)
+assert all(x[0] < y[0] for x,y in zip(bands,bands[1:]))
+print('z', *[v for j,v in bands])
+early = verified('12_cut')
+uniform, = re.findall(r'\\le (\.\d+) \.\\qquad\}\s*\\tag\{2664\}',doc)
+assert F(uniform) == min(early[c,0][0] for c in range(4))
+for c in range(4):
+    a, b = read_row(doc,format(c,'02b'))
+    assert (F(a),int(b)) == early[c,0]
+    print('c',format(c,'02b'),'m 0 upper paid x1e18',
+          int((F(1,5)-F(a))*10**18)-int(b),'slack x1e18',b)
+rows = [s.split('|')[1:-1] for s in doc.splitlines() if s.startswith('|') and '_cut' in s and '，$m=' in s]
+for endpoint, tag, *vals in rows:
+    key, mode = tag.split('，')
+    assert mode in ('$m=0$', '$m=1$', '$m=2$', '$m=3$')
+    assert endpoint == ('$2^{41}$' if key.endswith('cut') else r'$9\cdot2^{40}$')
+    prices=verified(key)
+    assert list(map(F,vals)) == [prices[c,int(mode[3])][0] for c in range(4)]
+assert len(rows)>=3
+print('threshold',uniform,'rows',len(rows))
+print('PASS')
