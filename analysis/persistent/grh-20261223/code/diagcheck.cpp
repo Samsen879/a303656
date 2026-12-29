@@ -85,4 +85,5 @@ int main(int argc,char**argv){
         sums[s][l][c].show(s,l,c);
     rusage r{};chk(!getrusage(RUSAGE_SELF,&r));
     cerr<<"CPU "<<clock()/double(CLOCKS_PER_SEC)<<" wall "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<" RSS "<<r.ru_maxrss<<'\n';
+    return 0;
 }
