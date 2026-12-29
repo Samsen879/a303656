@@ -26,6 +26,7 @@ struct Acc {
     }
     void save()const{cout<<" "<<p<<" "<<pairs<<" "<<wide(lo)<<" "<<wide(hi);}
 };
+#ifndef DUALROW_TYPES
 struct Sums {
     Acc small,large,other;
     U n=0;
@@ -92,3 +93,4 @@ int main(int argc,char**argv){
     cerr<<"wall "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()
         <<" CPU "<<double(clock())/CLOCKS_PER_SEC<<" RSS "<<mem.ru_maxrss<<endl;
 }
+#endif
