@@ -149,3 +149,24 @@ done
 awk '$1=="prime"{print $2}' .work/cmpcost_1_0_1.log | cmp - code/receipts/cmpcost_small.txt
 python3 -I -B -S code/cmpcost.py 4 | cmp - code/receipts/cmpcost4.txt
 ~~~
+
+### 6.2 继续到 397
+
+沿用 §6.1 的同一上端、下端、顺序和单位。合计按未取整的各项加完再取整。每个 top 只出现于一行，故无需处理不同 top 间的配对。
+
+|$q$|颗数|$\Gamma>1$|异对上端|一次对角上端|$\mathcal Q^*$ 下端|上端|全平方上端|
+|---|---:|---:|---:|---:|---:|---:|---:|
+|251–397|41163626|8188|20085875847111|2366660556957|22438028610878|22452536404067|10380897904401494|
+|3–397|63284481|15670|51100495263484|5441946162682|56510532973357|56542441426166|25763000651948091|
+
+在 25 个新增 top 中，约数访问 4238458558 次，非空的 $(q,e)$ 共 212730036 个。与另一分组的 5 项整数逐项一致，详见 code/cmpcost.py 末段。两批 CPU 分别 422.23、349.176 秒，墙钟 1388、1243.66 秒，峰值不超过 962176 KiB。先按 §6.1 生成前四片，并按 CELLBUDGET §7 生成第 4 片收据，再运行
+
+~~~sh
+set -euo pipefail
+for i in 0 1;do
+  bash code/cmpcost.sh 4 "$i" 2
+  f="cmpcost_4_${i}_2.raw"
+  cmp ".work/$f" "code/receipts/$f"
+done
+python3 -I -B -S code/cmpcost.py 5 | cmp - code/receipts/cmpcost5.txt
+~~~
