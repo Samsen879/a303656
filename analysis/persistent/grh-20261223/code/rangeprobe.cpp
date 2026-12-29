@@ -92,6 +92,7 @@ struct Collect{
         }
     }
 };
+#ifndef DIAGPROBE
 int main(int argc,char**argv){
     insist(argc==7);
     U seed=stoull(argv[1]),scale=stoull(argv[2]);
@@ -120,3 +121,4 @@ int main(int argc,char**argv){
     }
     proof.close();insist(proof.good());
 }
+#endif
