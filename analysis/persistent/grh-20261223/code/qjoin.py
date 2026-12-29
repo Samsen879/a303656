@@ -62,7 +62,7 @@ def check_low(tab):
     assert 338478844715+202667307703-6619510482==534526641936
     return F(lo,Z),F(hi,Z),F(534526641936,Z)
 
-def make(N,s,v):
+def make(N,s,v,precise=False):
     n=(N-1024)//2
     cols=[[0]*(W//2+1) for _ in range(n)]
     hits=[0]*n
@@ -81,6 +81,10 @@ def make(N,s,v):
         log.append(f'{sha256(path.read_bytes()).hexdigest()}  {path}')
         l=t
     (work/f'{fbase}.sha256').write_text('\n'.join(log)+'\n')
+    extra=[[0]*(len(v)+1) for _ in v]
+    if precise:
+        from qmask import combine
+        extra=combine(N,s,v,log,cols)
     idx=[j for j,(a,b,_,_) in enumerate(v) for i in range(a,b,2)]
     header='\n'.join([f'{n} {len(v)} {W}']+[f'{a} {b}' for a,b,_,_ in v])+'\n'
     rows=[]
@@ -104,11 +108,12 @@ def make(N,s,v):
         for i,(a,b,t,g) in enumerate(v):
             m=sum(hits[(a-1024)//2:(b-1024)//2])
             p=sum(sum(z)for z in cols[(a-1024)//2:(b-1024)//2])
-            print(a,b,t,m,p,*mat[i],file=f)
+            new=[x+y for x,y in zip([p,*mat[i]],extra[i],strict=True)]
+            print(a,b,t,m,*new,file=f)
     return work/f'{fbase}.txt'
-def get(N,s,v,active,check):
+def get(N,s,v,active,check,precise=False):
     if not active:return 0,[0]*len(v),[[0]*len(v) for _ in v]
-    name=root/f'qmatrix_{N}_{s}.txt' if check else make(N,s,v)
+    name=root/f'qmatrix_{N}_{s}.txt' if check else make(N,s,v,precise)
     rows=[list(map(int,r.split())) for r in name.read_text().splitlines()]
     assert len(rows)==len(v)
     mass=[];M=[];cnt=0
@@ -128,7 +133,7 @@ def pair(v,M,a,b):
             h=v[j][3]
             ans+=2*ceilroot((g-M[i][j])*(h-M[j][i]))
     return F(ans,S)
-def main(N,active,check):
+def main(N,active,check,precise=False):
     assert len(active)==len(set(active)) and all(8<=s<=18 for s in active)
     spans,edge=ranges(N)
     lo,hi,save=check_low(spans)
@@ -149,7 +154,7 @@ def main(N,active,check):
         m=sum(1 for a,b,_,_ in v if b<=4096)
         assert v[m-1][1]==4096
         t=sum(a[2] for a in v);total+=t
-        cnt,mass,M=get(N,s,v,s in active,check)
+        cnt,mass,M=get(N,s,v,s in active,check,precise)
         orig=F(sum(ceilroot(g) for a,b,n,g in v)**2,S)
         val=pair(v,M,0,len(v))
         assert val<=orig
@@ -177,4 +182,8 @@ if __name__=='__main__':
         raise SystemExit
     check=args[-1]=='check'
     if check:args.pop()
-    main(int(args[0]),list(map(int,args[1:])),check)
+    precise=args[-1]=='sieve'
+    if precise:
+        assert len(args)==3 and not check
+        args.pop()
+    main(int(args[0]),list(map(int,args[1:])),check,precise)

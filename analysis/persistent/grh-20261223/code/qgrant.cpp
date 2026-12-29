@@ -1,5 +1,9 @@
 // Here: bash code/qgrant.sh 1024 4096 3001 3517
 #include "qdirect.hpp"
+#ifdef GRANT_SIEVE
+#include "qmask.hpp"
+using masked::wheel;
+#endif
 using namespace direct;
 namespace {
 constexpr int W=255;
@@ -14,6 +18,9 @@ struct Row{
         u+=v;
         must(u>=v);
         ++hits;
+#ifdef GRANT_SIEVE
+        wheel.add(w,v);
+#endif
     }
 };
 static Row G[4096];
@@ -54,6 +61,9 @@ struct Scan {
         ++z.cnt;
         if(c>W||s[0].power!=q)return;
         ++z.kept;
+#ifdef GRANT_SIEVE
+        wheel.start(p);
+#endif
         int t=0;U h=den;T N=(T(1)<<116)/(T(d)*d);
         must(N>0&&n>=1&&s[0].prime==q);
         U r=q;
@@ -73,12 +83,19 @@ struct Scan {
 };
 }
 int main(int argc,char**argv){
+#ifdef GRANT_SIEVE
+    must(argc==6);
+#else
     must(argc==5);
+#endif
     auto beg=chrono::steady_clock::now();
     build();
     int a=stoi(argv[1]),b=stoi(argv[2]),c=stoi(argv[3]),d=stoi(argv[4]);
     must(a%2==0&&b%2==0&&a>=4&&c>W);
     Search S(a,b,c,d);
+#ifdef GRANT_SIEVE
+    wheel.prepare(a,b);
+#endif
     Scan run;
     S.run(run);
     cout<<"grant "<<a<<' '<<b<<' '<<c<<' '<<d<<' '<<W<<' '<<S.nq<<'\n';
@@ -95,5 +112,8 @@ int main(int argc,char**argv){
     }
     must(cnt==S.atq&&kept<=cnt&&hits>=kept);
     cout<<"end "<<cnt<<' '<<kept<<' '<<hits<<' '<<digits(total)<<"\n";
+#ifdef GRANT_SIEVE
+    wheel.save(argv[5]);
+#endif
     resources(beg);
 }
