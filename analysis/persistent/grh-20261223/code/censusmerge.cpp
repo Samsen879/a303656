@@ -84,6 +84,7 @@ struct Hist {
             <<" "<<peak<<" "<<shared<<" "<<large<<" "<<dual<<" "<<same<<endl;
     }
 };
+#ifndef TRIM_VIEW
 int main(int argc,char**argv){
     chk(argc>=5);
     int j=stoi(argv[1]);chk(j>=38&&j<=43);
@@ -164,3 +165,4 @@ int main(int argc,char**argv){
     cerr<<"wall "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()
         <<" cpu "<<double(clock())/CLOCKS_PER_SEC<<" rss "<<m.ru_maxrss<<endl;
 }
+#endif
