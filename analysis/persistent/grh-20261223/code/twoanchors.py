@@ -14,7 +14,8 @@ def tests():
     assert F('.5')-F('.251')+F('.0001')<F('.2492')
     assert F('.251')+F('.4999')-F('.5')>F('.2508')
     assert 600+6+2000<2700 and 600-110-200>0
-    assert 3000+205*2+3<3500 and 10000-3500>6400
+    assert 3000+205*2+3<3500 and 9950-3500>6400
+    assert 100*(9950+2)<1000000
     assert 110+100-4>106 and 122+1000+100==1222
     # (1491), keeping the divisor gap as an explicit parameter.
     checked=0
