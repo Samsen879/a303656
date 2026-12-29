@@ -91,6 +91,8 @@ $m=0$ 不给同阶额度，$m=1$ 从 $D\ge2^{304}$ 开始给首个整单位。�
 
 更便于检查一次选权的是 [WITNESS (2690)–(2691)](WITNESS.md)。它在上段子假设中再只取不添 $i$ 的第一族。允许读取两种模 4 剩余类的素数、相应幂次条件及域判别式。首次移位中心为 $256Y^2$，全部底素数 $p>Y$。任意一份有理权若通过每域 $V_E\le1/32$，就能以小于 $.484$ 的误差恢复全部分裂位。已经证明存在通过的公共权，仍缺所得价格至多 1 的上界。在 $b\ge128$ 还可按 [PRIMEBANDS (2714)–(2716)](PRIMEBANDS.md) 只用 $p>255Y$ 的一次素数，误差小于 $.49$。其中用 [POWERCLASS (2706)](POWERCLASS.md) 合并平方项主项。
 
+最后只取 §2 的 $(t,1,1),(t,t,1),(t,1,t)$，$t=1$ 或奇素数正次幂，且均不添 $i$。[MAJORITY (2722)–(2723)](MAJORITY.md) 按各 $t$ 分别取多数，完全去掉判别式及中央校准带，只读 $p>255Y$ 一次素数。移位数至多 $2^{34}b^5Y$。这在位长上仍是指数规模。
+
 ## 4. 证明
 
 ### 4.1 (2664) 到 (12) 和 (N)
@@ -180,6 +182,7 @@ python3 -I -B -S code/angular.py | cmp - "$r/angular.txt"
 python3 -I -B -S code/witness.py | cmp - "$r/witness.txt"
 python3 -I -B -S code/powerclass.py | cmp - "$r/powerclass.txt"
 python3 -I -B -S code/primebands.py | cmp - "$r/primebands.txt"
+python3 -I -B -S code/majority.py | cmp - "$r/majority.txt"
 ~~~
 
 上游完整生成命令分别见 [GRH §5.1、§12](GRH.md)、[FOLD](FOLD.md)、[FRONT §6.12](FRONT.md)、[PAIDMIX §§6–7](PAIDMIX.md)、[TOPCUT §4](TOPCUT.md)、[MIXPLAN §4](MIXPLAN.md)。使用 Python 3 标准库、C++17，部分程序需 OpenMP 或 GMP。大文件只保留生成说明和 SHA-256，见 [LOG](LOG.md) 和 [收据目录](code/receipts/)。
