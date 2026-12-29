@@ -1,0 +1,10 @@
+ring tests, not full depth 39 17
+cutoff tests 264
+n 4608 total full small 91796 23386 3
+pairs b>1 oldhalf drop one newhalf
+all 1832 824 605 74 131 605
+full 131 74 0 74 131 0
+new 50 24 18 2 3 18
+old 1782 800 587 72 128 587
+other 1701 750 605 0 0 605
+PASS
