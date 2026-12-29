@@ -255,3 +255,22 @@ python3 -I -B -S code/holdcheck.py check 128 3072 3584 | cmp - code/receipts/hol
 ~~~
 
 16 批独立调用，末块计时 CPU 1021.72–1107.45 秒，wall 3388.09–4071.75 秒，峰值不超过 11892 KiB。
+
+### 6.4 第 42 窗的前三段（P-GRH-84 续，FINITE COMPUTATION）
+
+保持 $X=2^{42}$，从 $2^{42}$ 至 $7\cdot2^{40}$ 共 56064958063 颗。box、rare、active 分别为 45885444、19324967、17247642 颗，$C^6>X$ 和 high 分别 1043008、16521779 颗，并集 16567152 颗。与前缀核对到 3328 块。低 top 表含 2245 颗在 348 个格中。上端仍不完整，hold3584_3584.txt 末行仅是部分窗的读数。八批的末块计时 CPU 1097.76–1226.65 秒，wall 3949.09–4456.55 秒，峰值至多 83896 KiB。本次同一计算中另写出了后续使用的分裂命中记录，所以内存高于 §6.3。
+
+重放 §6.3，循环从 3072 至 3584（仍步长 64），其中每批的五个文件可从 rowsrun.sh 重放，也可用下式同时生成 CENSUS 的输入。用其他脚本已经生成的记录时，保持原名即可。对角部分独立重算 3072–4096 块，以包含本小节的全部位置。结合 [RANGESQUARE §5](RANGESQUARE.md) 的前文输入，核对 $2^{41}$ 之后 94237202143 颗的 2000 组和 738 个峰值。100 个可与独立对角程序对照的格中共有 39850 颗 $\Gamma>1$，取整合计差 19805 个 $2^{-64}$ 单位。
+
+~~~sh
+set -euo pipefail
+for ((i=3072;i<3584;i+=64)); do
+  j=$((i+64))
+  bash code/census.sh "$i" "$j" run
+  sha256sum --quiet -c ".work/rowsrun_${i}_${j}_run.census"
+done
+python3 -I -B -S code/holdcheck.py check 128 3584 3584 | cmp - code/receipts/hold3584_3584.txt
+bash code/diagcheck.sh 3072 4096 0 8
+cmp .work/diagcheck_3072_4096_0_8.txt code/receipts/diagcheck_3072_4096_0_8.txt
+python3 -I -B -S code/rowextra.py 3584 | cmp - code/receipts/extra3584.txt
+~~~
