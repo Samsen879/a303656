@@ -202,3 +202,34 @@ python3 -I -B -S code/jointcash.py 1024 | cmp - code/receipts/jointcash1024.txt
 ~~~
 
 每批最后一块的时间记录分别在 3349.22–3813.02 秒、CPU 942.964–1025.52 秒之间，最大峰值 10276 KiB。完整 128–1024 另验 768 个块的 fold 计数和 784 个非空格。
+
+### 6.2 继续到 $2^{42}$（P-GRH-84 续，FINITE COMPUTATION）
+
+$j=41$ 的 16 批共 38172244080 颗。$\mathcal B\cup\mathcal L$ 与 $\mathcal B$ 同为 53349839 颗。稀有条件有 15740211 颗，active 14377575 颗。$C^6>X$ 的 895362 颗与 high 的 14706591 颗合并为 14725733 颗，不能照前几窗假定前者都在后者中。$P^3>X$ 上 $\sum\max(C^2,P^{3/5})/X\le.08278131$。沿用 §6 的列序，各上界为
+$$
+  .004433515246,\quad .246921232,\quad .010572449,\quad
+  .018454014,\quad .014677002,\quad .025806145 .
+$$
+又 $R_{41}^{\rm test}\ge .004433507667$，相对区间宽度小于 $1.71\cdot10^{-6}$，分裂权用 32238811 个分母项。对合计 123968251 颗，按 (1593)–(1595) 作逐档替值，最大比仍在 $J=38,z=15$，第 41 窗单独取 $J=41$ 时最大比在 $z=34$，至多 1.07543599。按 JOINTCASH 的两种幂分别缩放，第 41 窗两个上界为 .518148796、.696657613。后一列比之前的窗都大，此处仍不作统一外推。在 128–2048 的独立筛区间中核 1792 个块的 fold 和 1078 个非空格，合计 72897422877 颗。
+
+~~~sh
+set -euo pipefail
+for ((i=1024;i<2048;i+=64));do
+  j=$((i+64))
+  bash code/rowsrun.sh "$i" "$j" run
+  t="_${i}_${j}_run"
+  cmp ".work/rowsrun$t.txt" "code/receipts/holdout$t.txt"
+  cmp ".work/rowsrun$t.fees" "code/receipts/holdprice$t.fees"
+  for s in rows cash;do
+    f="rowsrun$t.fees.$s"
+    cmp ".work/$f" "code/receipts/$f"
+  done
+done
+python3 -I -B -S code/holdcheck.py check 128 2048 3072 | cmp - code/receipts/hold2048_3072.txt
+python3 -I -B -S code/feeaudit.py 2048 | cmp - code/receipts/fees2048.txt
+python3 -I -B -S code/firsttest.py 2048 1 | cmp - code/receipts/firsttest2048_1.txt
+python3 -I -B -S code/rowaudit.py 2048 | cmp - code/receipts/rowaudit2048.txt
+python3 -I -B -S code/jointcash.py 2048 | cmp - code/receipts/jointcash2048.txt
+~~~
+
+每批为独立调用。回放附加对角价时，正在重放的两批另行计时。其余 14 批当下保存的末块 wall 3394.31–3878.8 秒，CPU 984.311–1074.61 秒，最大峰值 10484 KiB。
