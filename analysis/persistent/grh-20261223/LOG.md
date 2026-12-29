@@ -1575,3 +1575,5 @@ sha256sum .work/{rays2b,upper4,full4}.bin
 find .work -type f -size +5000000c -print0 | LC_ALL=C sort -z | xargs -0 -r sha256sum >.work/worklarge.sha256
 sha256sum -c code/receipts/worklarge.sha256
 ~~~
+
+- 22:19–22:25　ORDERGRID 补完 (2640)–(2652)。共同模数按因子表读取，取消 32 位限制。局部直线 181160 对，49 颗小素数的 151 对全目标及 4 列，另有 6734 颗大素数的 21065 对（含 3542 个大模数）。在 110 位精度逐项检查 381888 个系数，含上次出错的整数消去处，绝对容差取 0，相对容差 10^-10，通过两次。解析证明独立于这些浮点值。保留解析假设 (2652)，样本只作 HEURISTIC 用。
