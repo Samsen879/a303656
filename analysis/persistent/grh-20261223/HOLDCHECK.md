@@ -171,3 +171,34 @@ for n in 256 512;do
   python3 -I -B -S code/rowaudit.py "$n" | cmp - "code/receipts/rowaudit$n.txt"
 done
 ~~~
+
+### 6.1 继续到 $2^{41}$（P-GRH-84 续，FINITE COMPUTATION）
+
+$j=40$ 的八批共 19556762339 颗，独立于 fold 从头筛选。$\mathcal B\cup\mathcal L$ 与 $\mathcal B$ 同为 27328626 颗，稀有条件有 9839200 颗，active 8993117 颗。$C^6>X$ 有 574040 颗，high 和两者并集均 10168983 颗。$P^3>X$ 上 $\sum\max(C^2,P^{3/5})/X\le.08885897$。§6 的六列按同一顺序为
+$$
+   .004985627241,\quad .249032830,\quad .010801230,\quad
+   .020309048,\quad .015011280,\quad .028408410 .
+$$
+其中 $R_{40}^{\rm test}\ge .004985616945$，按 (1609) 试算的第 40 窗一次价夹在相对宽度 $2.1\cdot10^{-6}$ 内。分裂权涉及 20140155 个分母项。逐档 (1593)–(1595) 对照从最早处到 $2^{41}$ 合计 70618412 颗，最大比仍在 $J=38,z=15$，至多 3.74816984。对新增窗单独取 $J=40$，最大比在 $z=33$，至多 1.06528253。仍是较小窗替值，不能推得原无穷段的条件。
+
+~~~sh
+set -euo pipefail
+for ((i=512;i<1024;i+=64));do
+  j=$((i+64))
+  bash code/rowsrun.sh "$i" "$j" run
+  t="_${i}_${j}_run"
+  cmp ".work/rowsrun$t.txt" "code/receipts/holdout$t.txt"
+  cmp ".work/rowsrun$t.fees" "code/receipts/holdprice$t.fees"
+  for s in rows cash;do
+    f="rowsrun$t.fees.$s"
+    cmp ".work/$f" "code/receipts/$f"
+  done
+done
+python3 -I -B -S code/holdcheck.py check 128 1024 3072 | cmp - code/receipts/hold1024_3072.txt
+python3 -I -B -S code/feeaudit.py 1024 | cmp - code/receipts/fees1024.txt
+python3 -I -B -S code/firsttest.py 1024 1 | cmp - code/receipts/firsttest1024_1.txt
+python3 -I -B -S code/rowaudit.py 1024 | cmp - code/receipts/rowaudit1024.txt
+python3 -I -B -S code/jointcash.py 1024 | cmp - code/receipts/jointcash1024.txt
+~~~
+
+每批最后一块的时间记录分别在 3349.22–3813.02 秒、CPU 942.964–1025.52 秒之间，最大峰值 10276 KiB。完整 128–1024 另验 768 个块的 fold 计数和 784 个非空格。
