@@ -84,6 +84,10 @@ $$
 
 $m=0$ 不给同阶额度，$m=1$ 从 $D\ge2^{304}$ 开始给首个整单位。换前缀须一起改桥段左端点及余额。另一个独立的充分条件 (336) 和此前各方案的推导及重放见 [技术附录 §§3.2、4.1、5](DETAILS.md)。上述条件只须证成其一。
 
+### 3.3 一条与 T 等价的独立检验
+
+若要直接对原价 T 下手，只取 §2 两族中 $m$ 为奇数，$(u,v)=(t,1),(1,t)$，$t=1$ 或 $t$ 为整除 $m$ 的素数正次幂。在此子假设下，T 分别等价于 [TOEPLITZ (2668)](TOEPLITZ.md) 的行列式比较、[ANGULAR (2678)](ANGULAR.md) 的有理数乘积比较。两者只读远区间中惰性素数上的单轴分裂位。后者用同一角度重建所有候选的信号，例外角比例至多 $1/(4b^4)$，对数平均误差小于 $18/b^2$。这给出了另一种定位所缺相消的方法，规模远超可行计算，两个比较均未证。与 (2664) 不需合用。
+
 ## 4. 证明
 
 ### 4.1 (2664) 到 (12) 和 (N)
@@ -168,6 +172,8 @@ python3 -I -B -S code/mixplancheck.py 12 cut "$r/mixplan12_cut.txt" | cmp - "$r/
 python3 -I -B -S code/dualorder.py 12 | cmp - "$r/dualorder12.txt"
 python3 -I -B -S code/conecheck.py | cmp - "$r/conecheck.txt"
 python3 -I -B -S code/jointtrace.py | cmp - "$r/jointtrace.txt"
+python3 -I -B -S code/tdet.py | cmp - "$r/tdet.txt"
+python3 -I -B -S code/angular.py | cmp - "$r/angular.txt"
 ~~~
 
 上游完整生成命令分别见 [GRH §5.1、§12](GRH.md)、[FOLD](FOLD.md)、[FRONT §6.12](FRONT.md)、[PAIDMIX §§6–7](PAIDMIX.md)、[TOPCUT §4](TOPCUT.md)、[MIXPLAN §4](MIXPLAN.md)。使用 Python 3 标准库、C++17，部分程序需 OpenMP 或 GMP。大文件只保留生成说明和 SHA-256，见 [LOG](LOG.md) 和 [收据目录](code/receipts/)。
