@@ -109,7 +109,7 @@ def fused(path):
           'terms',sum(t['inner'] for t in G.values()),'PASS')
     return norm
 def price(n,stop):
-    assert n in range(512,4097,512) and 2<=stop<=16
+    assert n in range(512,8193,512) and 2<=stop<=16
     sm=priced(n)
     _,span=prefix()
     first=min(n,512)

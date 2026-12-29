@@ -580,3 +580,27 @@ python3 -I -B -S code/spacing.py "$a" "$b" 8
 |4144|4168|864166013|1977197|5136857|9898.88|2452.89|2584496|
 |4168|4188|720015773|1643298|4269950|7950.13|1980.06|2343192|
 |4188|4208|719894817|1639659|4260359|8289.02|2033.95|2342900|
+
+### 4.5 在旧端点外读回低片（P-GRH-127 续，FINITE COMPUTATION）
+
+从 $4096$ 到 $4608$ 前每块保留八片，之后每块保留五片。读文件时，依据**该块上端**核文件长度，不能用整个累计前缀的最后一块推断其它块。至 $8192$ 块时仍有 $p<2^{44}$，$D\le M<2^{43}$。于是压缩流中两个指标补数和相邻 top 之差的半值均小于 $2^{42}$，$p/(4q)$ 的整部增量也小于它，六个 7 位字节仍够。选择器 (314) 的 $P=p-1$ 和 $\lceil1024\sqrt p\rceil$ 分别小于 $2^{44}$ 和不超过 $2^{32}$，$N\le P^2<2^{88}$，其 $E$ 上整前的分子小于 $2^{121}$；低位向下取整量再乘 $h,g,n$ 都不超过 $2^{61}\lceil1024\sqrt p\rceil/1024$。保留原整数乘法和加法的溢出检验。对 [BARE §4](BARE.md) 的**下界**，新块每个正向量分量的取整倍数至多 $1+2^{-21}$，因为 $2^{64}/D>2^{21}$。旧块继续用 $1+2^{-22}$。
+
+先用到 4208 块的合并测试。前两片 $89917$ 颗，$16101704$ 次约数访问，$2167530503$ 有序项，逐颗与 fibrekit 一致，其中 $43887$ 颗大于 $2^{39}$。另对第 $4096,\ldots,4119$ 块的第 2 片 $7955$ 颗做单独测试。仅作为读回校验，不把它们额外加在任何价格中。
+
+~~~sh
+set -euo pipefail
+bash code/fused.sh 4208 0 2
+python3 -I -B -S code/front.py fused .work/fused0_4208_0_2.csv
+bash code/selplus.sh 4208 3 13
+python3 -I -B -S code/front.py direct 4208
+sha256sum -c code/receipts/smoke44/selplus_4208.sha256
+bash code/topsel.sh 4208 3 13
+bash code/low43.sh 4096 4120 2 3
+python3 -I -B -S code/fold.py check .work/low4096_4120_2_3.csv
+for f in fused0_4208_0_2 low4096_4120_2_3 selplus_4208_3_13 topsel_4208_3_13; do
+  cmp ".work/$f.csv" "code/receipts/smoke44/$f.csv"
+done
+python3 -I -B -S code/bare.py 4096 | cmp - code/receipts/bare4096.txt
+python3 -I -B -S code/front.py count 4096 | cmp - code/receipts/count_4096.txt
+python3 -I -B -S code/topsel.py 4096 bands | cmp - code/receipts/topsel_4096_bands.txt
+~~~

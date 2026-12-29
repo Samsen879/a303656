@@ -6,7 +6,7 @@ int main(int argc,char**argv){
     using namespace packed;
     chk(argc==2);int last=std::stoi(argv[1]);
     chk(256<=last&&last<=(1<<(maxbits-31)));
-    rlimit lim{900ull<<20,900ull<<20};chk(!setrlimit(RLIMIT_AS,&lim));
+    rlimit lim{1450ull<<20,1450ull<<20};chk(!setrlimit(RLIMIT_AS,&lim));
     Blocks b(last,".work/lo",0);Word old=0;
     Word n=b.range(0,2,[&](int,const Entry &v){
         auto [q,p,a,c]=v;auto m=p/2;chk(a&&c&&m%a==0&&m%c==0&&q<=31);

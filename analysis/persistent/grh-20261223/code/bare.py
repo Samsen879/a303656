@@ -44,7 +44,7 @@ def plan(J=256,n=1024):
     assert v0<F('0.00363') and F(9,100)+v0<F(943,10000)
     print('joint (256,5) x1e12',ceil(v0*10**12),'finite energy',81,10000)
 def chunks(n):
-    assert 1536<=n<=4096 and n%512==0
+    assert 1536<=n<=8192 and n%512==0
     U=[F(0)]*35
     lower=F(0);total=0
     for a in range(1024,n,512):
@@ -79,7 +79,9 @@ def chunks(n):
         assert all(v>=0 for v in u) and nB==sum(rows.values())
         total+=nB
         # All per-vector numerators are upward multiples of 2^-64.
-        lower+=L/(1+F(1,2**22))**2
+        bits=22 if b<=4096 else 21
+        assert b<<30<=1<<(64-bits)
+        lower+=L/(1+F(1,2**bits))**2
         for s in range(2,35):U[s]+=u[s]
         t0=load(root/'tiny0_1024_0_2.csv')[1]
         for s in range(2):
