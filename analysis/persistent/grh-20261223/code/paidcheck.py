@@ -66,8 +66,11 @@ def big(mode):
     g={1:[(304,0),(400,0)]+[(l,e-1)for l,e in parts if l>=480],2:parts,3:[(220,0)]+parts[1:]}[mode]
     tail=F(117,2**22)+F(1,2**14) if mode==3 else F(117,2**27)+F(1,2**18)
     return tail,[(sum(d[l][j]*2**e for l,e in g)**2,cover(a,b)) for j,(a,b) in enumerate(zip(ranges,ranges[1:]))]
-def verify(sig=12,path=None,late=None):
-    sm,d=prefix(sig)
+def verify(sig=12,path=None,late=None,early=None):
+    if early is None:
+        sm,d=prefix(sig)
+        early=[[sm[c],F(0)]+[v*v for v in d[c][2:]] for c in range(4)]
+    assert len(early)==4 and all(len(row)==35 and min(row)>=0 and not row[1] for row in early)
     lines=iter(Path(path or root/f'paidmix{sig}.txt').read_text().splitlines())
     for case in lines:
         _,_,_,s,m,v=case.split()
@@ -81,7 +84,7 @@ def verify(sig=12,path=None,late=None):
             paid,items=band(sig,[0,1,0,2][col],b0)
             total=paid+sum(F(t)for t in ('.00005277','.0000011','.00000141','.000369633',
                          '.000652790895','.000192225784'))+F(1,2**22)+F(1,2**90)
-            bounds={'P':[(sm[i],[0])]+[(d[i][j]**2,cover(cuts[j],cuts[j+1])) for j in range(2,35)],
+            bounds={'P':[(early[i][0],[0])]+[(early[i][j],cover(cuts[j],cuts[j+1])) for j in range(2,35)],
                 'R':items+[(F(late or 25304270327,u)**2,[31])],
                 'A':[(F(a,10**9)**2,list(range(l,h))) for l,h,a in zip([0,1,4,7,11,15],
                   [1,4,7,11,15,32],[38860,1585083,1019090,722950,439286,5290136])],

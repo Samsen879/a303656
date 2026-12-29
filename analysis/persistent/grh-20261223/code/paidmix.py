@@ -28,8 +28,8 @@ def front(sig):
     with contextlib.redirect_stdout(io.StringIO()):
         sm,d=reprice(1024,[4,sig],'sign')
     return [[sm[c],F(0)]+[v*v for v in a[2:]] for c,a in enumerate(d)]
-def original(rows,sig,col):
-    for s,z in enumerate(front(sig)[col]):
+def original(rows,sig,col,early=None):
+    for s,z in enumerate((front(sig) if early is None else early)[col]):
         append(rows,'P',sp(cuts[s],cuts[s+1]),z)
     h=[2]+[1<<e for e in [18,21,24,28,32]]+[bound[-1]]
     for l,u,v in zip(h,h[1:],fees):append(rows,'A',sp(l,u),v*v)
@@ -81,8 +81,8 @@ def Hvec(mode):
     else:rules=[(220,0)]+parts[1:]
     a=[sum(d[l][i]*2**e for l,e in rules) for i in range(52)]
     return (a,F(117,1<<27)+F(1,1<<18)) if mode!=3 else (a,F(117,1<<22)+F(1,1<<14))
-def rows_for(sig,col,b0,mode=0,late=None):
-    rows=defaultdict(F);original(rows,sig,col)
+def rows_for(sig,col,b0,mode=0,late=None,early=None):
+    rows=defaultdict(F);original(rows,sig,col,early)
     vals,low2,rest,high=band(sig,col,b0)
     append(rows,'R',(0,),low2)
     for u,v in vals:append(rows,'R',u,F(v,Z))
@@ -142,11 +142,11 @@ def estimate(rows):
     val=sqrtup(cert(rows,p))
     return val,old,p
 
-def solve(sig,mode,late,detail=True):
+def solve(sig,mode,late,detail=True,early=None):
     print('sig mode late',sig,mode,late)
     out=[]
     for col,b0 in enumerate((22,20,22,22)):
-        rows,rest=rows_for(sig,col,b0,mode,late)
+        rows,rest=rows_for(sig,col,b0,mode,late,early)
         newprice,old,piv=estimate(rows)
         M=10**12
         print('col b0 1e12 outside sum_joint sum_triangle free',
