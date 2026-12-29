@@ -14,7 +14,13 @@ using Z=mpz_class;
 constexpr int E=80,H=96;
 constexpr V one=V(1)<<E,lim=V(1)<<116;
 static void check(bool x){if(!x)throw logic_error("Euler budget");}
-static V up(V x,U d){return x/d+bool(x%d);}
+static V up(V x,U d){
+#ifdef CELL_LOWER
+    return x/d;
+#else
+    return x/d+bool(x%d);
+#endif
+}
 static V mul(V x,U a,U d){
     check(x<lim&&a<=2*d&&d<(U(1)<<41));return x/d*a+up(x%d*a,d);
 }
@@ -23,7 +29,7 @@ static Z wide(V x){return (Z(U(x>>64))<<64)+U(x);}
 int main(int argc,char**argv){
     check(argc==3);
     int last=stoi(argv[1]),b=stoi(argv[2]);
-    check(last>=5&&last<=17&&b>=1&&b<=64);
+    check(last>=5&&last<=17&&b>=1&&b<=8192);
     int n=b*H,m=1<<last;
     vector<V> w(n+1),z(n+1);
     vector<vector<V>> a(last,vector<V>(H+1));
@@ -36,6 +42,9 @@ int main(int argc,char**argv){
         Z v;mpz_ui_pow_ui(v.get_mpz_t(),p,b);
         int s=mpz_sizeinbase(v.get_mpz_t(),2);
         check(j*b<s&&s<=(j+1)*b);
+#ifdef CELL_LOWER
+        --s;
+#endif
         U l=p<=31?4:2,r=l-1,pp=U(p)*p;
         for(int k=0;k<=H;k++){
             V sum=0;
