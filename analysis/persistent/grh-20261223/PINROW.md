@@ -133,3 +133,21 @@ python3 -I -B -S code/sievepin.py audit "$r/lateflat256.txt" "$r/qpin48.txt" "$r
   cmp - "$r/sieveprice.txt"
 python3 -I -B -S code/pinaudit.py | cmp - "$r/pinaudit.txt"
 ~~~
+
+### 5.1 另两种指数
+
+在 §1 的同一 GRH、用域和范围下，(2569) 还可用 $z=11/8,13/8$，仍只在同一 $a$ 横跨所有窗的整列上取小。令 $S'_a$ 为这三个 $z$ 的最小价，则
+$$
+    \sum_{a=0}^{26}\sqrt{m_a(\min(B_a,P_a,S'_a)+U_a)}
+        \le .010352230221 .                                         \tag{2569b}
+$$
+(2569a) 第二行在 $17\le a\le23$ 的选择改成 $13/8$，其余选择不变。没有一行需要在 (2569) 用 $11/8$。根上整后的合计为 $10352230220120224141850\cdot10^{-24}$。生成补表实测墙钟 2764.59、用户 CPU 696.54 秒，独立合计按 §5 同法。
+
+~~~sh
+set -euo pipefail
+r=code/receipts
+python3 -I -B -S code/sievepin.py 48 11/8 13/8 | cmp - "$r/sievealt48.txt"
+python3 -I -B -S code/sievepin.py audit "$r/lateflat256.txt" "$r/qpin48.txt" \
+  "$r/sievepin48.txt" "$r/sievealt48.txt" | cmp - "$r/altprice.txt"
+python3 -I -B -S code/pinaudit.py alt | cmp - "$r/pinaudit_alt.txt"
+~~~

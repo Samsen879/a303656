@@ -97,8 +97,12 @@ def audit(b,late,pinned,sieved,detail=False):
     assert h==h1
     data=[X,P]
     if sieved:
-        V,h2=load(sieved,'sieve')
-        assert h2==h
+        V={}
+        for path in (sieved if isinstance(sieved,(list,tuple)) else [sieved]):
+            add,h2=load(path,'sieve')
+            assert h2==h and add and not V.keys()&add.keys()
+            assert all(F(3,4)<=z<=2 for z in add)
+            V.update(add)
         data.append(V)
     def row(a):
         hx,m=odd(a)
@@ -117,5 +121,5 @@ def audit(b,late,pinned,sieved,detail=False):
 
 if __name__=='__main__':
     if sys.argv[1]=='audit':
-        print('upper x1e12',audit(48,*sys.argv[2:4],sys.argv[4] if len(sys.argv)>4 else None,True))
+        print('upper x1e12',audit(48,*sys.argv[2:4],sys.argv[4:],True))
     else:replay(int(sys.argv[1]),sys.argv[2:])

@@ -4,6 +4,7 @@ from fractions import Fraction as F
 from math import ceil,prod,isqrt
 from pathlib import Path
 from collections import Counter
+import sys
 root=Path(__file__).resolve().parent/'receipts'
 T=1<<80
 def read(table,tag,zs,tilts):
@@ -69,9 +70,15 @@ Y,V=read('qpin48','pin',['3/2','11/8'],A)
 Z,W=read('sievepin48','sieve',['3/2'],A[1:-1])
 assert X==Y==Z
 parts=[U,V,W]
+more=[]
+if len(sys.argv)>1:
+    assert sys.argv[1:]==['alt']
+    H,Z=read('sievealt48','sieve',['11/8','13/8'],A[1:-1])
+    assert H==X and not Z.keys()&W.keys()
+    more=[(2,'altprice', [U,V,W|Z])]
 scale,w=wheels()
 gt=10**24
-for level,price in enumerate(('pinprice','sieveprice'),1):
+for level,price,scope in [(1,'pinprice',parts[:2]),(2,'sieveprice',parts)]+more:
     r=(root/(price+'.txt')).read_text().splitlines()
     assert len(r)==28
     count=Counter()
@@ -83,7 +90,7 @@ for level,price in enumerate(('pinprice','sieveprice'),1):
         wgt=min(u/scale,y+F(103,200)*u/(scale*(1<<a)))
         assert int(j)==a and (ell if level==2 else 0)==int(p)
         g,idx,f=min((col[a]*(u if k<2 else wgt),k,f)
-                    for k,t in enumerate(parts[:level+1]) for f,col in t.items())
+                    for k,t in enumerate(scope) for f,col in t.items())
         assert (int(i),F(z))==(idx,f)
         count[idx]+=1
         assert int(q)==ceil(10**6*g/(u*min(row[a] for row in U.values())))
