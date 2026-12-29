@@ -233,3 +233,25 @@ python3 -I -B -S code/jointcash.py 2048 | cmp - code/receipts/jointcash2048.txt
 ~~~
 
 每批为独立调用。回放附加对角价时，正在重放的两批另行计时。其余 14 批当下保存的末块 wall 3394.31–3878.8 秒，CPU 984.311–1074.61 秒，最大峰值 10484 KiB。
+
+### 6.3 第 42 窗的前半（P-GRH-84 续，FINITE COMPUTATION）
+
+在 $2^{42}<p\le 3\cdot2^{41}$ 共 37490021918 颗惰性素数。按本篇原来的检验，box 有 34627693 颗，rare 有 13254391 颗，active 有 11537212 颗。$C^6>X$ 和 high 依次为 698057 和 11477062 颗，并集 11490495 颗。此处 **$X=2^{42}$ 固定**。半窗的原数只用来复算对角价，完整窗才能进入本篇逐窗归一化比较。与 [FOLD](FOLD.md) 的块数比对从第 256 块起，至这里共 2816 块。另对 [FRONT](FRONT.md) 的 selplus_3584 低 top 表核 2159 颗在全部 336 个非空格中的逐项上界。
+
+~~~sh
+set -euo pipefail
+for ((i=2048;i<3072;i+=64));do
+  j=$((i+64))
+  bash code/rowsrun.sh "$i" "$j" run
+  t="_${i}_${j}_run"
+  cmp ".work/rowsrun$t.txt" "code/receipts/holdout$t.txt"
+  cmp ".work/rowsrun$t.fees" "code/receipts/holdprice$t.fees"
+  for s in rows cash extra;do
+    f="rowsrun$t.fees.$s"
+    cmp ".work/$f" "code/receipts/$f"
+  done
+done
+python3 -I -B -S code/holdcheck.py check 128 3072 3584 | cmp - code/receipts/hold3072_3584.txt
+~~~
+
+16 批独立调用，末块计时 CPU 1021.72–1107.45 秒，wall 3388.09–4071.75 秒，峰值不超过 11892 KiB。
