@@ -37,7 +37,13 @@ static string wide(B);
 #ifdef COLLECT_CRITICAL
 #include "critical.hpp"
 #endif
+#ifdef COLLECT_CROSS
+#include "crossdata.hpp"
+#endif
 struct Batch{
+#ifdef COLLECT_CROSS
+    crossdata::Group crosses;
+#endif
 #ifdef COLLECT_CRITICAL
     critical::Census census;
 #endif
@@ -69,6 +75,9 @@ struct Batch{
         chk((!rare||box)&&(!active||rare)&&(!hi||active)&&j==lg(e.p));
 #ifdef ROW_GAMMA
         extra.see(e,c,D,k,high);
+#endif
+#ifdef COLLECT_CROSS
+        if(hi||high)crosses.collect(e);
 #endif
         if(!box&&!high)return;
 #ifdef COLLECT_CRITICAL
@@ -282,6 +291,9 @@ int main(int argc,char**argv){
 #ifdef COLLECT_CRITICAL
             chk(sum.census.encode(lo,hi,sum.j,sum.n,true).b==r.census.encode(lo,hi,sum.j,sum.n,true).b);
 #endif
+#ifdef COLLECT_CROSS
+            chk(sum.crosses.encode(lo,hi,sum.n,true).b==r.crosses.encode(lo,hi,sum.n,true).b);
+#endif
 #ifdef ROW_GAMMA
             chk(sum.extra.report()==r.extra.report());
 #endif
@@ -299,6 +311,9 @@ int main(int argc,char**argv){
             <<chrono::duration<double>(Clock::now()-start).count()<<" rss "<<mem.ru_maxrss<<endl;
     }
     print(sum,lo,hi);
+#ifdef COLLECT_CROSS
+    sum.crosses.encode(lo,hi,sum.n,ref).write(string(argv[4])+".x");
+#endif
 #ifdef COLLECT_CRITICAL
     chk(sum.census.n==sum.rows.n&&sum.census.hits.size()==sum.rows.terms);
     sum.census.save(string(argv[4])+".bin",lo,hi,sum.j,sum.n,ref);
