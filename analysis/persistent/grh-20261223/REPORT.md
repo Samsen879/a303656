@@ -638,6 +638,8 @@ $$
 
 ## 5. 数值与重放命令
 
+[DISJOINT §6.1](DISJOINT.md) 的 $2^{41}<p,p'\le9\cdot2^{40}$ 有序平方和上界为 $G_{\rm ax}\le.000657341151716591$。这只是 (2540) 中 $\mathfrak G_{\rm ax}$ 的一个子方阵。重放用 code/qgrant.sh、code/qjoin.sh 和 code/qjoin.py。
+
 [DUALORDER §§1、2.1、3.3](DUALORDER.md) 分别核 192 个前缀严格比较、52 个 top 区间、1140 个零型、54 个非零投影和 512 组原对偶同值。主程序为 code/match12.sh、code/dualorder.py、code/dualprojection.py、code/dualshare.py，完整命令和收据见该文。
 
 [GAPCOVER §6](GAPCOVER.md) 在 $10^7<p<2^{39}$ 上将 (1609) 和 (2493) 的首行算式逐颗比较。new/old 全体在 $[.491823,.491824]$，第 38 窗在 $[.445941,.445943]$。后者的零型贡献占 $[.975472,.975473]$。这是早窗数据，未外推到第 256 窗。两次扫描及 fibrekit 对照见 bash code/gapdata.sh 和 python3 -I -B -S code/gapdata.py。
