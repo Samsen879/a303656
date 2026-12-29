@@ -623,3 +623,17 @@ python3 -I -B -S code/bare.py 4096 | cmp - code/receipts/bare4096.txt
 python3 -I -B -S code/front.py count 4096 | cmp - code/receipts/count_4096.txt
 python3 -I -B -S code/topsel.py 4096 bands | cmp - code/receipts/topsel_4096_bands.txt
 ~~~
+
+**再延长核对用的端点表。** 同一 PI4 递推独立计算 $x=N\cdot2^{31}$ 处两个剩余类的素数计数，$4608\le N\le6144$，每 128 块取一次。首个端点复算与 pi44.csv 两列一致。读回时核全体端点及两列严格递增，并重放旧端点 4096 块不变。下表仅给 $(10^7,x]$ 上惰性素数的目标数量，不表示已算出相应范围的阶或费用。
+
+|$N$|4608|5120|5632|6144|
+|---|---:|---:|---:|---:|
+|颗数|171288382277|189627829046|207906231035|226129417022|
+
+~~~sh
+set -euo pipefail
+mkdir -p .work
+bash code/count44.sh
+cmp .work/count44.csv code/receipts/count44.csv
+python3 -I -B -S code/front.py count 4096 | cmp - code/receipts/count_4096.txt
+~~~
