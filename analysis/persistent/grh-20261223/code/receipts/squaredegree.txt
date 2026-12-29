@@ -1,0 +1,11 @@
+t, floor(A,H,L,P,b) and ceil(G) exponents x1e6 3 532964 265928 110619 198524 86745 89697
+t, floor(A,H,L,P,b) and ceil(G) exponents x1e6 4 534049 269599 111732 205031 7168 87582
+t, floor(A,H,L,P,b) and ceil(G) exponents x1e6 21 569136 388273 147738 415436 6188 19193
+constants PASS
+actual q^2, Q>=r full/gone/minus-one, of last Q>=D^.8, projections 519 385 1 33 0 190
+graphs, cut left/right/leftover 32 33 0 0
+dynamic tests left/right/no tuple/light tuple deletions, charges, remaining 3931 185 6 931 7542 3995
+test graph t, good subsets, common q, peeled L/H 3 1330 47 3 2
+test graph t, good subsets, common q, peeled L/H 4 5985 47 3 2
+test graph t, good subsets, common q, peeled L/H 21 1 47 3 2
+PASS
