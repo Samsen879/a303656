@@ -107,3 +107,49 @@ for ab in '128 129' '3072 3073' '4096 4100';do
     python3 -I -B -S code/ordview.py $ab sample | awk '$2==6||$1=="blocks"||$1=="PASS"||$1=="fibrekit"'
 done | cmp - code/receipts/ordviewsamples.txt
 ~~~
+
+## 5. 第 39 窗开始的整窗对照（P-GRH-84 续，FINITE COMPUTATION）
+
+### 5.1 范围与重放
+
+沿用 §§1–4 的同一取整及先按窗合并的规则。表内每个 $j$ 取 $a=2^{j-31}, b=2a$，重放时每 64 个块单独算。$256\le a<3072$ 的批号使用 repeat，$3072\le a<4096$ 的批号使用 run。程序已到达 .census 检验并验过原有所有收据的批次，无须为了生成 (2011) 再算 .fees.bin。若另缺 .cross，只须按 [CROSSCOUNTS §6.4](CROSSCOUNTS.md) 用 crossonly 重取对应标签。
+
+~~~sh
+set -euo pipefail
+j=39
+a=$((1<<(j-31)))
+b=$((2*a))
+for ((i=a;i<b;i+=64));do
+   k=$((i+64))
+   mode=repeat
+   if ((i>=3072));then mode=run;fi
+   bash code/census.sh "$i" "$k" "$mode"
+done
+f="${a}_${b}_run"
+bash code/censusmerge.sh "$a" "$b"
+for s in sha256 stat pairs clip var;do cmp ".work/view_$f.$s" "code/receipts/view_$f.$s";done
+python3 -I -B -S code/censuscheck.py "$a" "$b" | cmp - "code/receipts/view_$f.txt"
+bash code/ordview.sh "$a" "$b"
+for s in sha256 raw;do cmp ".work/ordview_$f.$s" "code/receipts/ordview_$f.$s";done
+python3 -I -B -S code/ordview.py "$a" "$b" | cmp - "code/receipts/ordview_$f.txt"
+~~~
+
+### 5.2 实际人数与原费用
+
+|$j$|素数|贡献分母项的素数|分母项|非空行|$S$|$H$|交|并|并中同阶对|$H$ 中同阶对|
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|39|10025598557|6161469|12597717|970472|378543|3495|992|381046|23|0|
+
+(1913) 两列和 (1940) 的左边除以各自的右边，向上取整到 $10^{-9}$。列 0、2、3 在原 (1940) 中的占比向下取整，列 4 的占比向上取整，同一标度。列号仍为 §1。
+
+|$j$|(1913) 第一列|第二列|(1940)|列 0|列 2|列 3|列 4|
+|---:|---:|---:|---:|---:|---:|---:|---:|
+|39|9155792|4120397188820|733194|995482226|998604179|505627968|0|
+
+并集上按 §4 的 $10^{-15}$ 单位，每个 $D$ 留一单位时的两种超额如下。
+
+|$j$|$\Gamma>1$|$L$|$J$|$B$|$J+B$|
+|---:|---:|---:|---:|---:|---:|
+|39|1795|2443532794360–2443532794382|111804155–111804156|15564599427–15564599431|15676403582–15676403587|
+
+第 39 窗四批各自 CPU 不超过 1164.35 秒，墙钟不超过 4215.06 秒，峰值不超过 159748 KiB。两路归并各用 .994405、4.35983 CPU 秒。23 个重复组每组恰有两颗，只有一组两端都有所选的大素因子，两颗的最大指标素因子不同。$H$ 内部的所有 $D$ 均只出现一次。换成 §1 的列 3 后 (1940) 在本窗是原价的 .505627968 至 .505628052。
