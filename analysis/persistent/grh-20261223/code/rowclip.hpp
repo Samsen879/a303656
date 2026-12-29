@@ -43,9 +43,15 @@ struct Group{
     void add(U u,U v,U n,int j){
         U c=gcd(u,v),m=u/c*v,X=U(1)<<j;
         B P=B(u)*v;
-        chk(j>=23&&j<=38&&P<=B(m)*m&&m<X&&n<=X/m);
+        chk(P<=B(m)*m&&m<X&&n<=X/m);
         rows++;vis+=n;
+#ifdef CENSUS_VIEW
+        chk(j>=38&&j<=43&&P<(B(1)<<56)&&n>0&&n<(1ull<<32));
+        U f=critical::floors[j-38]/P;
+#else
+        chk(j>=23&&j<=38);
         U f=bound[j-23]/P;
+#endif
         freehits+=min(f,n);
         if(n<=f){base++;return;}
         n-=f;
@@ -58,10 +64,14 @@ struct Group{
         ++qrows;
         B a=s-up(num,den),b=s-num/den;
         chk(b>0&&b>=a&&b-a<=1);
+        chk(P<=B(-1)/b/b);
         B l=P*a*a,h=P*b*b;
-        chk(h>=l&&h<=B(X)*X*scale*scale);
+        chk(h>=l&&prelo+l/scale>=prelo&&prehi+up(h,scale)>=prehi);
+#ifndef CENSUS_VIEW
+        chk(h<=B(X)*X*scale*scale);
+#endif
         prelo+=l/scale;prehi+=up(h,scale);
-        U G=0,t=U(1)<<(j/2);
+        B G=0,t=U(1)<<(j/2);
         auto ds=SplitRows::divs(u),dt=SplitRows::divs(v);
         for(U i:ds)for(U k:dt)G+=min(B(i)*k,B(t/(i/gcd(i,k)*k)));
         B r=B(cap(X/c))*mincost(j,c,u,v)*scale;

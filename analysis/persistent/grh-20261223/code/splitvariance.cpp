@@ -27,7 +27,7 @@ static U totient(U n){
     if(n>1)f-=f/n;
     return f;
 }
-static vector<U> factors(U m,U q){
+[[maybe_unused]] static vector<U> factors(U m,U q){
     chk(m%q==0);
     // q is maximal in D. A factor of M/D may be larger than q.
     vector<U> primes{q};
@@ -42,7 +42,7 @@ static vector<U> factors(U m,U q){
     return primes;
 }
 static constexpr U Z=59049;
-static U infl(U n,const vector<U>& pp){
+[[maybe_unused]] static U infl(U n,const vector<U>& pp){
     U t=Z;
     for(U s:pp)if(n%s==0){
         if(s<=31){chk(t%3==0);t=t/3*4;}
@@ -66,6 +66,10 @@ struct Summary{
         if(m<=(U(1)<<(2*j/5))){num*=4;den=5*j*totient(m);}
         else{num*=5;den=4*m;}
         B g=num/den,d=P*unit;
+#ifdef CENSUS_VIEW
+        chk(j>=38&&j<=43&&P<(B(1)<<56)&&n>0&&n<(1ull<<32));
+        chk(g+1<(B(1)<<62)&&d<=(B(-1)/4)/n/n);
+#endif
         auto value=[&](B a,bool up)->B{
             if(a>=d*n)return 0;
             B t=d*n*n+(a*a+(up?d-1:0))/d;
@@ -85,6 +89,9 @@ struct Summary{
         B top=B(j)*X*row.ik,denom=2*m;
         chk(row.ik>=Z&&B(row.ik)<=B(m)*Z&&w>=n*Z);
         B x=top/denom;
+#ifdef CENSUS_VIEW
+        chk(w<(B(1)<<63)&&x+1<(B(1)<<62)&&P<=(B(-1)/4)/w/w);
+#endif
         chk(w*w<=B(-1)/P&&x+1<(B(1)<<64));
         auto weight=[&](B z,bool up)->B{
             if(z>=w*P)return 0;
@@ -110,6 +117,7 @@ struct Summary{
 #ifdef ROWCLIP
 #include "rowclip.hpp"
 #endif
+#ifndef CENSUS_VIEW
 struct Counts{
     int j=0;
     U positions=0,rare=0,terms=0;
@@ -189,3 +197,4 @@ int main(int argc,char**argv){
     cerr<<"wall "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()
         <<" cpu "<<double(clock())/CLOCKS_PER_SEC<<" rss "<<ru.ru_maxrss<<"\n";
 }
+#endif

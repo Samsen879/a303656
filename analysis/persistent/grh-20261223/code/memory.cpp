@@ -12,6 +12,9 @@ namespace packed { FILE *buffer_file(const std::string&,const char*); }
 #include "extend.cpp"
 #define BRIDGE_DIRECTION_ONLY
 #include "orient.cpp"
+#ifdef COLLECT_CRITICAL
+#include "critical.hpp"
+#endif
 namespace packed {
 struct PackedBuffer{
     static constexpr size_t cap=104857600;
@@ -73,6 +76,10 @@ int main(int argc,char** argv){
             <<" cpu "<<double(clock())/CLOCKS_PER_SEC<<" peak KiB "<<ru.ru_maxrss<<endl;
     };
     U labels=0;
+#ifdef COLLECT_CRITICAL
+    chk(lo>=4096&&hi<=8192);
+    critical::Census census;
+#endif
 #ifdef BRIDGE_FOLD
     chk(stop==BRIDGE_FOLD&&cap==1);
     U kept[packed::count]{};
@@ -88,6 +95,9 @@ int main(int argc,char** argv){
         for(const auto& d:rows)cout<<"sample,"<<d.p<<','<<d.q<<','<<d.p/2/d.a<<','<<d.p/2/d.b<<'\n';
 #else
         auto rows=generate_rows(a,b);
+#endif
+#ifdef COLLECT_CRITICAL
+        for(auto& e:rows)census.add(e,43);
 #endif
         sort(rows.begin(),rows.end());
         const string filename=path("",i);
@@ -111,6 +121,15 @@ int main(int argc,char** argv){
 #endif
         cerr<<"block "<<i<<" labels "<<ptr<<" bytes "<<out.head.pos[packed::count];report();
     }
+#ifdef COLLECT_CRITICAL
+#ifdef SHORT_INTERVAL_TEST
+    constexpr bool sample=true;
+#else
+    constexpr bool sample=false;
+#endif
+    census.save(string(argv[5])+".bin",lo,hi,43,labels,sample);
+    census=critical::Census{};
+#endif
     Blocks blocks(hi,"",lo);
     init();
     Work core(22);orient::Worker angle(cap);

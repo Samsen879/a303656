@@ -38,7 +38,7 @@ def constants():
 @cache
 def K(L):
     ps=fk.primes_upto(73)
-    assert ps[11]==37 and L<=1<<38
+    assert ps[11]==37 and L<=1<<43
     return max(F(4,3)**i*2**max(0,k-1)
                for i in range(11) for k in range(11)
                if prod(ps[1:1+i])*prod(ps[11:11+k])<=L)

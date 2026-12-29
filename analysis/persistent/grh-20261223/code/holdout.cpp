@@ -34,7 +34,13 @@ static string wide(B);
 #endif
 #endif
 #endif
+#ifdef COLLECT_CRITICAL
+#include "critical.hpp"
+#endif
 struct Batch{
+#ifdef COLLECT_CRITICAL
+    critical::Census census;
+#endif
     int j;
     U n=0,admit=0;
     U steps[12]{};
@@ -65,6 +71,9 @@ struct Batch{
         extra.see(e,c,D,k,high);
 #endif
         if(!box&&!high)return;
+#ifdef COLLECT_CRITICAL
+        if(rare)census.add(e,j);
+#endif
 #ifdef RECORD_CHARGE
         acct.pay(D,h,e.q,box,rare,active,hi||high);
 #ifdef ROW_SPLIT
@@ -270,6 +279,9 @@ int main(int argc,char**argv){
             Batch r(sum.j);
             for(auto& e:v)r.record(e);
             chk(sum.n==v.size());
+#ifdef COLLECT_CRITICAL
+            chk(sum.census.encode(lo,hi,sum.j,sum.n,true).b==r.census.encode(lo,hi,sum.j,sum.n,true).b);
+#endif
 #ifdef ROW_GAMMA
             chk(sum.extra.report()==r.extra.report());
 #endif
@@ -287,6 +299,10 @@ int main(int argc,char**argv){
             <<chrono::duration<double>(Clock::now()-start).count()<<" rss "<<mem.ru_maxrss<<endl;
     }
     print(sum,lo,hi);
+#ifdef COLLECT_CRITICAL
+    chk(sum.census.n==sum.rows.n&&sum.census.hits.size()==sum.rows.terms);
+    sum.census.save(string(argv[4])+".bin",lo,hi,sum.j,sum.n,ref);
+#endif
 #ifdef RECORD_CHARGE
     ofstream out(argv[4]);
     export_fee(out,sum.acct,sum.j);out.close();chk(out.good());
