@@ -180,3 +180,44 @@ python3 -I -B -S code/grantcheck.py 12 11 | cmp - code/receipts/grantcheck12_11.
 ~~~
 
 第二条需要 §6.1 的四个原始文件，先核各自 SHA-256。第三条只用已提交的收据，先把两组前缀各列与原总价核对至取整格，再逐个平方核相应分支。
+
+### 7.2 逐片扩展矩阵（P-GRH-84 续，FINITE COMPUTATION）
+
+仍按 §6.1 给两个右端点 $N=4096,4608$ 做各片的 (2515) 表。对完整的 $N=4608$ 下表记录新片、分段边界、原始表处理的颗数、未作扣除的颗数（同 FOLD 相减）、短倍数访问总次数和最大单次资源。相邻边界为左闭右开。每片均核了两个端点共有的前 $m$ 批在 $m\times m$ 的全部整数项；后端再增加 29 批。
+
+|新增片|边界|已处理|未访问|访问次数|$m$|最大墙钟秒|最大 CPU 秒|峰值 KiB|
+|---:|---|---:|---:|---:|---:|---:|---:|---:|
+|8|1001,1401|216731565|85|1795920972|66|2979.31|827.103|5248|
+
+下表最后列为 (2571) 用第 10 列 parity 的价格，其余三种也都不超过最后列。中间三列是 $10^{18}$ 单位的平方上界，分别是两个端点全部已用矩阵合并后的 $G_{\rm ax}$，以及右端点本次新增片的 $G$。第 11 片仍用 §6.1。
+
+|新增片|全部已用片|$G_{\rm ax}(4096)$|$G_{\rm ax}(4608)$|新增片价|完整前缀四列最大值|
+|---:|---|---:|---:|---:|---:|
+|8|8,11|547904476722075|608908739158363|23525657645657|.003304724245291|
+
+**重放。** 在 §7.1 之后，按表中顺序调用以下函数，第一参数为新增片，第二参数为全部已用片连字符拼接。用全部已用片的顺序重建联合表。先验证逐片矩阵，再直接从提交的矩阵重算。原始表只放在 .work，散列逐片列在两个端点对应的 .sha256 中。
+
+~~~sh
+set -euo pipefail
+verify_grant_slice() {
+  local s="$1" key="$2" n line name
+  local -a parts active
+  IFS=- read -r -a active <<< "$key"
+  while read -r line name;do
+    IFS=_ read -r -a parts <<< "$name"
+    bash code/qgrant.sh 1024 4608 "${parts[3]}" "${parts[4]%.txt}"
+  done <"code/receipts/qmatrix_4608_$s.sha256"
+  for n in 4096 4608;do
+    sha256sum -c "code/receipts/qmatrix_${n}_$s.sha256"
+    bash code/qjoin.sh "$n" "$s" | cmp - "code/receipts/qjoin_${n}_$s.txt"
+    cmp ".work/qmatrix_${n}_$s.txt" "code/receipts/qmatrix_${n}_$s.txt"
+    python3 -I -B -S code/qjoin.py "$n" "${active[@]}" check |
+      cmp - "code/receipts/qjoin_${n}_$key.txt"
+  done
+  python3 -I -B -S code/grantfront.py 12 "${active[@]}" |
+    cmp - "code/receipts/grantfront12_$key.txt"
+  python3 -I -B -S code/grantcheck.py 12 "${active[@]}" |
+    cmp - "code/receipts/grantcheck12_$key.txt"
+}
+verify_grant_slice 8 8-11
+~~~
