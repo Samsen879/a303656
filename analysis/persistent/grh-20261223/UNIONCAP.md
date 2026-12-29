@@ -214,3 +214,48 @@ set -euo pipefail
 python3 -I -B -S code/unioncheck.py | cmp - code/receipts/unioncheck.txt
 python3 -I -B -S code/unioncap.py 31 | cmp - code/receipts/unioncap31.txt
 ~~~
+
+### 4.2 只按格保存四个和的简化版
+
+对两窗 $2^{41}<p\le2^{43}$，把 §4.1 的 $S$ 改成 $2^{64}$，$\beta$ 为下述每格共用的整数。仍把 $\kappa_q J(u)/S^2$ 提出。每颗按 (2206) 计时直接用 [CELLBUDGET §7.1](CELLBUDGET.md) 中 $y$ 的上整，其余令 $m_p=x/(1000 C),\ b_p=z/(1000\sqrt C)$，其中 $x,z$ 为 (2207) 的两列数分别乘 1000，$z$ 包括第一行对 $q\mid n$ 的判别。用整数平方比较算
+$$
+ R_p=\lceil2^{40}z/\sqrt C\rceil,\qquad
+ h_p=\left\lceil\frac{2^{24}I(r_p)R_p}{1000 D_p}\right\rceil .
+$$
+上式只在 $400P^2\le M$ 使用。此时 $C\le324$，$2^{44}< R_p\le 2^{50}$，$\Gamma=1$。若 $s_c(p)=1$，仍按 (2206)。代码以 $p\equiv7\bmod12$ 和 $p\equiv2,3\bmod5$ 为两个负号，输出顺序是 $00,01,10,11$。各列上端点累加为 $h$，组内有 $n_0$ 个加数，按 (2205) 同一估计，下端
+$$
+ l=\max(0,h-n_0-1-\lfloor h/2^{39}\rfloor).
+$$
+新用到的根号内层相对上取误差小于 $2^{-44}$，所以这个扣量仍足够。
+
+取
+$$
+ \beta=\min\left(\{65535\}\ \cup\
+   \left\{\left\lfloor \frac{2^{56}x}{C R_p}\right\rfloor:
+                   400P^2\le M\right\}\right),\qquad
+ H'=\left\lfloor 2^{48}\frac{I(u)}u\beta\right\rfloor.
+$$
+第二个集合按组内所有可用位置取，包括因符号而付全价的行。(2206) 有 $m_p/b_p\ge1$，(2207) 有 $m_p/b_p\ge\beta/2^{16}$。所以 (2219) 左式在
+$[l\min(l,H'),h^2]$ 中。只有 $h>H'$ 时才**可能**发生严格截顶。这是整组充分条件，不能反推。将该区间减去一倍额度并截零时，使用 CELLBUDGET §7.1 同一组阈值端点。整数实现中 $C R_p<2^{59}$，$x2^{56}<2^{66}$，根式平方所需分子小于 $2^{100}$，$2^{24+a}R_p\le2^{94}$，$2^{48+a}\beta<2^{84}$，均在 128 位内。其它移位及合计同该节。
+
+下表用 $10^{-20}$。$q\le97$ 的合计上界直接用这套程序的输出，$q\le31$ 的直接版完整落在这些分片区间内，补充排除了 10、11 的各一个可能截顶格。$37\le q\le97$ 的四列都无可能截顶格。因此这一段所有 $q\le97$ 的四列均没有实际截顶。
+
+|$c$|总价下端|上端|超额下端|上端|
+|---|---:|---:|---:|---:|
+|00|15721824611914|15721825149770|902657992782|902657997491|
+|01|25551812615573|25551813282808|1563869845635|1563869884463|
+|10|62378140774697|62378174047417|4218705417911|4218737764094|
+|11|52300106568964|52300139748836|3463818341231|3463850661490|
+
+先按 CELLBUDGET §7.3 逐片运行。增加的四列没有改变原 .csv、.over，逐字节比较通过。三次 CPU 至多 89.327 秒、墙钟至多 403 秒、峰值不超过 675888 KiB。
+
+~~~sh
+set -euo pipefail
+for s in 0 1 2;do
+   f="weightbands_4096_$s.over.sign"
+   cmp ".work/$f" "code/receipts/$f"
+done
+for k in 2 3;do
+    python3 -I -B -S code/signedweight.py 4096 "$k" | cmp - "code/receipts/signedweight4096_$k.txt"
+done
+~~~

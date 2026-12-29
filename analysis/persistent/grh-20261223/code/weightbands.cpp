@@ -15,6 +15,8 @@ struct Point{
     B a,b;
     U d,j,w,x,y;
     I n,h,l,scale;
+    U signedSum[4]{};
+    U ratio=65535;
 };
 inline void add128(B& v,B x){chk(!__builtin_add_overflow(v,x,&v));}
 static B taugrid[10][42];
@@ -44,7 +46,47 @@ struct Exc {
         out<<' '<<lo<<' '<<hi<<' '<<base.str()<<' '<<sum.str()<<' '<<small.str()<<' '<<large.str();
     }
 };
+static ofstream signfile;
+static U ceilroot(B);
+struct SignedWeight{
+    U ratio=65535,amount=0;
+    int flag=0;
+    void fill(U M,U C,B P,U D,U num,U den,U t,bool divides){
+        if(P>M||B(P)*P*400>M)return;
+        chk(C<325&&t==16);
+        U x=571,b=1000;
+        if(B(P)*P*10000<=M){x=515;b=divides?515:718;}
+        else if(B(P)*P*900<=M){x=548;b=849;}
+        // R = ceil(2^40 b/sqrt(C)), by integer comparison
+        U R=ceilroot(((B(b*b)<<80)+C-1)/C);
+        chk(R>1ull<<44&&R<=1ull<<50);
+        ratio=min<U>(65535,fit((B(x)<<56)/(C*R)));
+        chk(ratio>=2000);
+        B s=B(1000)*den*D;
+        amount=fit(((B(R)<<(24+num))+s-1)/s);
+        U p=2*M+1;
+        int mask=int(p%12==7)|2*int(p%5==2||p%5==3);
+        flag=1;
+        for(int i=1;i<=3;i++)if(__builtin_parity(unsigned(i&mask))==0)flag|=1<<i;
+    }
+};
+struct Bracket{
+    Big low,high,exlow,exhigh;
+    U possible=0;
+    void addprice(U j,U l,U h,U cutoff,U t,U v){
+        chk(l<=h&&t<v);
+        B x=B(l)*min(l,cutoff),y=B(h)*h;
+        Exc::put(low,j,x);Exc::put(high,j,y);
+        if(x>B(v)*v)Exc::put(exlow,j,x-B(v)*v);
+        if(y>B(t)*t)Exc::put(exhigh,j,y-B(t)*t);
+        possible+=h>cutoff;
+    }
+    void show(ostream&out)const{
+        out<<' '<<possible<<' '<<low.str()<<' '<<high.str()<<' '<<exlow.str()<<' '<<exhigh.str();
+    }
+};
 struct Excess {
+    Bracket z[4];
     U n=0,h=0,t=0,e=0;
     Exc all,axis,one;
     void collect(U q,I i,const Point& p){
@@ -59,9 +101,18 @@ struct Excess {
         all.count(p.j,p.w-p.n,p.w,low,up);
         axis.count(p.j,p.y>err?p.y-err:0,p.y,low,up);
         one.count(p.j,p.x-p.h,p.x,low,up);
+        U cutoff=fit((B(p.ratio)<<(48+a))/(p.d*pow3[b]));
+        for(int c=0;c<4;c++){
+            U h=p.signedSum[c],e=p.n+1+(h>>39);
+            chk(h>=p.n&&h<=p.y);
+            z[c].addprice(p.j,h>e?h-e:0,h,cutoff,low,up);
+        }
     }
     void show(ostream& out,U q,int i)const{
         if(!n)return;
+        signfile<<q<<' '<<i<<' '<<n;
+        for(int k:{0,2,1,3})z[k].show(signfile);
+        signfile<<'\n';
         out<<q<<' '<<i<<' '<<n<<' '<<h<<' '<<t<<' '<<e;
         all.print(out);axis.print(out);one.print(out);
         out<<'\n';
@@ -118,7 +169,7 @@ struct Map{
     Work core;
     U top=0,labels=0,ones=0,visits=0,unitvisits=0,peak=0;
     explicit Map(int b):bits(b),slots(SMALL+(1u<<bits)),core(10){
-        values.reserve((1u<<bits)*7/8);
+        values.reserve(min(16000000u,(1u<<bits)*7/8));
     }
     inline Point& get(const Div&v){
         I a=v.d<SMALL?I(v.d):SMALL+I((v.d*0x9e3779b97f4a7c15ULL)>>(64-bits));
@@ -126,7 +177,7 @@ struct Map{
             auto& z=values[k-1];if(z.d==v.d){chk(z.j==v.j&&z.l==v.last&&z.scale==v.scale);return z;}
             chk(a>=SMALL);if(++a==slots.size())a=SMALL;
         }
-        chk(values.size()<(1u<<bits)*7/8&&v.j&&v.j<=v.d*J&&v.last<top);
+        chk(values.size()<16000000&&values.size()<(1u<<bits)*7/8&&v.j&&v.j<=v.d*J&&v.last<top);
         values.push_back({0,0,v.d,v.j,0,0,0,0,0,v.last,v.scale});
         slots[a]=I(values.size());
         return values.back();
@@ -161,6 +212,9 @@ struct Map{
         B a=B(w)*w,b=B(x)*x;
         U h=M/e.a,g=M/e.b;
         chk(t<(1ull<<25)&&core.num<=20);
+        SignedWeight sw;
+        sw.fill(M,C,B(e.a)*e.b,D,core.num,core.den,t,gcd(h,g)%e.q==0);
+        chk(!sw.flag||(sw.amount>0&&sw.amount<=w));
         for(int j=0;j<core.n;j++){
             auto& z=get(core.ds[j]);
             U y=w;
@@ -174,6 +228,8 @@ struct Map{
                     chk(x<=y&&y<=w);
                 }
             }
+            for(int c=0;c<4;c++)add(z.signedSum[c],(sw.flag>>c)&1?sw.amount:y);
+            z.ratio=min(z.ratio,sw.ratio);
             add(z.w,w);add(z.x,x);add(z.y,y);add128(z.a,a);add128(z.b,b);
             ++z.n;z.h+=bool(x);
         }
@@ -185,6 +241,7 @@ int main(int argc,char**argv){
     int part=stoi(argv[3]),parts=stoi(argv[4]);
     chk((n==3072||n==4096)&&0<=s&&s<8&&0<=part&&part<parts&&parts<=16);
     readcaps();excessfile.open(argv[5]);chk(bool(excessfile));
+    signfile.open(string(argv[5])+".sign");chk(bool(signfile));
     rlimit lim{3840ull<<20,3840ull<<20};chk(!setrlimit(RLIMIT_AS,&lim));
     const auto start=chrono::steady_clock::now();
     Blocks blocks(n,".work/lo",1024);init();
@@ -196,6 +253,8 @@ int main(int argc,char**argv){
     m.finish();U full=m.labels;chk(full<=rows);
     excessfile<<"end "<<n<<' '<<s<<' '<<part<<' '<<parts<<' '<<rows<<' '<<full<<'\n';
     excessfile.close();chk(bool(excessfile));
+    signfile<<"end "<<n<<' '<<s<<' '<<part<<' '<<parts<<' '<<rows<<' '<<full<<'\n';
+    signfile.close();chk(bool(signfile));
     cout<<"bands,"<<n<<','<<s<<','<<full<<','<<m.ones<<','<<m.visits<<','<<m.unitvisits<<','<<m.peak<<'\n';
     mesh.show();
     rusage r{};chk(!getrusage(RUSAGE_SELF,&r));
