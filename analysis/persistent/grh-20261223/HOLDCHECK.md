@@ -274,3 +274,42 @@ bash code/diagcheck.sh 3072 4096 0 8
 cmp .work/diagcheck_3072_4096_0_8.txt code/receipts/diagcheck_3072_4096_0_8.txt
 python3 -I -B -S code/rowextra.py 3584 | cmp - code/receipts/extra3584.txt
 ~~~
+
+### 6.5 第 42 窗收齐（P-GRH-84 续，FINITE COMPUTATION）
+
+区间 $2^{42}<p<2^{43}$ 的 74550310560 颗惰性素数按 §1 和前文各列合计如下。每颗 $p$ 都在筛的范围中，已足以排除的无需再分解全阶。
+
+|box|rare|active|$C^6>X$|high|后两者的并|分裂权的分母项数|
+|---:|---:|---:|---:|---:|---:|---:|
+|55218847|25121358|22927854|1386264|21237392|21326910|51452483|
+
+$R_{42}^{\rm test}$ 在 $[.003939325253,.003939330907]$。按 $2^{42/6}$ 归一化后夹在 $.50423363$ 与 $.50423436$ 之间。按 (1595) 原来的分档检查，$J=42$ 只看该窗，最大比在 $z=34$，上界 $1.04288991$。此窗 (1635) 的两笔未含右侧常数的左边除以各自 $X$ 的幂为 $.010323809$ 至 $.010323810$、$.016715315$ 至 $.016715316$。按 [JOINTCASH §4](JOINTCASH.md) 两种幂归一化的上界是 $.428695270$ 和 $.580562948$。
+
+从第 38 窗至第 42 窗，147447733437 颗惰性素数，1376 个非空格，逐块与 3840 个 fold 比较。对 selplus_4096 中相应位置的低 top 表检查了 350 格 2322 颗。对角审计的 1024–4096 块有 112722554640 颗，2400 组、882 个峰值，另有 120 个可核对的格和 45063 颗 $\Gamma>1$，合计上整差 22398 个 $2^{-64}$ 单位。复用 §6.4 的 diagcheck_3072_4096_0_8.txt。至此 20 个低窗共检验 179187098 颗 box 中的标签和 67181478 颗 rare 上的 137498823 个分母项。不能将这些低窗比例用作正式 $J$ 以上的上界。
+
+继续 §6.4 的逐批比较，将起止改为 3584、4096。每批 64 块的末块 CPU 1172.71–1213.62 秒、wall 4257.48–4728.16 秒，峰值至多 84340 KiB。所用 [FRONT](FRONT.md) 的低 top 表可独立于整份费用生成。
+
+~~~sh
+set -euo pipefail
+for ((i=3584;i<4096;i+=64));do
+   j=$((i+64))
+   bash code/census.sh "$i" "$j" run
+   t="_${i}_${j}_run"
+   sha256sum --quiet -c ".work/rowsrun$t.census"
+   cmp ".work/rowsrun$t.txt" "code/receipts/holdout$t.txt"
+   cmp ".work/rowsrun$t.fees" "code/receipts/holdprice$t.fees"
+   for s in cash rows extra;do
+      f="rowsrun$t.fees.$s"
+      cmp ".work/$f" "code/receipts/$f"
+   done
+done
+for ab in '3 13' '17 31';do bash code/selplus.sh 4096 $ab;done
+python3 -I -B -S code/front.py direct 4096 | cmp - code/receipts/selplus_4096.txt
+python3 -I -B -S code/holdcheck.py check 128 4096 4096 | cmp - code/receipts/hold4096_4096.txt
+python3 -I -B -S code/feeaudit.py 4096 | cmp - code/receipts/fees4096.txt
+python3 -I -B -S code/firsttest.py 4096 1 | cmp - code/receipts/firsttest4096_1.txt
+for s in rowaudit jointcash;do
+   python3 -I -B -S "code/$s.py" 4096 | cmp - "code/receipts/${s}4096.txt"
+done
+python3 -I -B -S code/rowextra.py 4096 | cmp - code/receipts/extra4096.txt
+~~~
