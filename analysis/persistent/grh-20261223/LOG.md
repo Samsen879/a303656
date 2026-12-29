@@ -1549,3 +1549,29 @@ sha256sum .work/{rays2b,upper4,full4}.bin
 - 21:12–22:07　两套 TOPCUT 全部取过六种 $t$，分别算两个固定 $z$ 的整列。27 个 $a$ 中前 9 个用普通版，后 18 个用短筛版。独立上整合计 .008146564760，比 (2569b) 低 .002205665461。原来 pin、sieve、alt 及新增 cut 的逐列选择再次重放通过。
 
 - 22:06–22:09　两套 cut 表完成 (2617)、(2619) 的 32 行独立复核。短前缀的 10 列 m=1 到 .101072611534。长前缀带第 13 片到 .090158223496。相同 (2622) 的第三组限制下短前缀可给同阶余项 .037656020209。尚未把任何抽样值当假设上界。
+
+- 21:59–22:14　为桥段按 parity 对比 SELECTOR、FREQMATCH、SIGNENERGY、PAIRORBIT、RINGPAIR 与本地基线。发现已有的长方格能量上端未用两端同格整数个数之差，补 (2645) 和 (2649)。只取完整阶还可在 (2641) 两赋值不同时定出最后相合层。外部原文访问限制同前，用计数证明。C++ 初编 GMP 与 long double 及 unsigned long long 比较不唯一，改显式转换。小表、带 32 位共同模数的初检与独立方向核对通过，后续不保留 32 位限制。
+- 22:15–22:19　独立 Decimal 检验第一次在 p=263、相等两轴的真整数 E=65 先除后乘，给出约 −5.8·10^-111 的假负方差。改成全平方群先计整数 E。继而在 p=292462472611、t=24415755070975468751、e=55 发现 C++ 两个近数相减导致 0.004742436420243929 与 0.004742436414834232 不合。只影响新抽样，尚未提交。改用整数 2E_0 先算分子；原试算第 0–4 段不用于统计，改后重算。同一式的解析计数没有改变。
+
+- 22:19–22:23　对 .work 下 **>5000000 字节** 的 447 个文件重新算 SHA-256，共 24861378697 字节，148 秒墙钟，17.17 秒用户 CPU。436 个文件名与散列在早先逐行清单中直接命中，9 个数据散列在其它旧收据或正文中，2 个为本地编译产物。没有发现冲突。只交 [worklarge.sha256](code/receipts/worklarge.sha256)。命令如下，均在本次输出目录执行，分段命令各自独立，不能把全段连成一次长计算。编译产物随编译器版本而异，复核以所算表为准。
+
+|文件|生成方式|
+|---|---|
+|full4.bin|bash code/regen.sh，见本日志开头|
+|p(i).pack|按 [BRIDGE](BRIDGE.md) 每八块 bash code/extend.sh i j|
+|lo(i).pack 的早期大块|按 [FOLD §2](FOLD.md) 逐批 bash code/fold.sh i j|
+|repeat_i_j_run.fees.x|按 [CENSUS §5.1](CENSUS.md) 每 64 块 bash code/census.sh i j repeat|
+|crossold_i_j.x|[CROSSCOUNTS](CROSSCOUNTS.md) 各行 bash code/crossold.sh i j|
+|firstmean、nonzerovar 的 test.csv|[NONZERO](NONZERO.md) 的 bash code/firstmean.sh 105 4 113 10 test、bash code/nonzerovar.sh 105 113 4 deep|
+|halfrot、rotmean 的 csv|[HALF](HALF.md) 的 bash code/halfrot.sh q 2 15 test，q=31,97。[ROTATION](ROTATION.md) 的 bash code/rotmean.sh c 15 test，c=1,2,3|
+|pastlabels、pastorient|bash code/past.sh|
+|rare0_256.pack|bash code/rare.sh 0 256|
+|multisign6.txt、orbitpairs.txt|bash code/multisign.sh 6、bash code/orbitfilter.sh|
+|mid_44_14_50.aux.gz|bash code/halfstage.sh save 44 14 50，见 [FIVE §5.6](FIVE.md)|
+|qbench_4_6_3001_3200.txt|bash code/qbench.sh 4 6 3001 3200 sample|
+|blocked、curve|g++ -O3 -Wall -Wextra -std=c++17 code/blocked.cpp -o .work/blocked 与把输出改为 .work/curve，分别对应本分支 f56aebcc0 与 d55a4d8e7 的源码|
+
+~~~sh
+find .work -type f -size +5000000c -print0 | LC_ALL=C sort -z | xargs -0 -r sha256sum >.work/worklarge.sha256
+sha256sum -c code/receipts/worklarge.sha256
+~~~
