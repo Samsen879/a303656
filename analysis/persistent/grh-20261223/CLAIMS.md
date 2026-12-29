@@ -1220,13 +1220,13 @@ Lane / sub-task / target: A / 两个起点的真阶比较 / N-COND
 Headline (one sentence): 8256 万次配对抽样测得截止 C=4095 的偏差范数约 .00868 和 .00844，端点间的差异证据弱。
 Claim type: HEURISTIC
 Polarity: NEUTRAL
-Exact statement(s): GRH §10.3 的各分量和配对差。平方偏差两端之差估约 .00000409，批间 SE .00000395。 §12 直接估 (1609) 有限和 .0036334540991，SE .00000901222633。 RANGESQUARE §3 的匹配子段对角差所报 SE 的 8.87 倍，约 74% 的差额来自 Γ 的额外权。 RANGESQUARE §4.1 的大 q 重放，原整段对角的 Γ²−1 增量估计不到已知下界的 1/4。 九段全范围抽样对角增量点估计至少低估 5.119 倍（由两窗的正项）。 原截断内 (1609) 约 92.68% 在 101–99991。
+Exact statement(s): GRH §10.3 的各分量和配对差。平方偏差两端之差估约 .00000409，批间 SE .00000395。 §12 直接估 (1609) 有限和 .0036334540991，SE .00000901222633。 RANGESQUARE §3 的匹配子段对角差所报 SE 的 8.87 倍，约 74% 的差额来自 Γ 的额外权。 RANGESQUARE §4.1 的大 q 重放，原整段对角的 Γ²−1 增量估计不到已知下界的 1/4。 九段全范围抽样对角增量点估计至少低估 5.119 倍（由两窗的正项）。 原截断内 (1609) 约 92.68% 在 101–99991。 GRH §13，截断 (2651) 最紧 10 列的范数，Y=2^41，K^(1) 约 .0291253，K^(2) 约 .00813247，后者对角占 57.4153%。
 Hypotheses / conditions (verbatim): 只取 $2^J<p=2CD+1,\ 300001<D<2^{300},\ q\le10^8,\ C\le C_0$，$J=38,39$，$C_0=1,7,31,127,511,4095$。采用 §10.1 分层和 .996 倍模型，GMP 验阶。 §12 改取实际 p 的两端 (2^41,2^256]、q≤99999989、C≤4095，按 §12 另报十个区间。
 Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 fibrekit，P-GRH-41、42、49、62、63。
-Proof location (section numbers of this report): GRH.md §§10.1–10.3，属估值。 GRH §12。 GRH §12.1、RANGESQUARE §§3–4。 RANGESQUARE §5.5。
+Proof location (section numbers of this report): GRH.md §§10.1–10.3，属估值。 GRH §12。 GRH §12.1、RANGESQUARE §§3–4。 RANGESQUARE §5.5。 GRH.md §13，ORDERGRID.md §5。
 Most fragile step: C>511 的原始命中只有 43 次，最大单项与 SE 同量级。
-Numerical checks done (what, code location, result): code/measured.cpp、code/measured.py 对照 10725 个候选，分批重读 3456 行，见 measured.txt。 rangeprobe 185760000 次，7020 行复算，见 probetotal.txt。 diagprobe 0–3 重放 3072 组，与原 rangeprobe 累计命中、总量、峰值相符，706 颗在 fibrekit 核验。 diagprobe 0–8 核 6912 个累计查询，1732 个小峰值。 GRH §12.3、probeshare.py 重合计 1152 项。
-What this does NOT show: 非置信上界，不能替代 (274) 的全称量词。 SE 不覆盖截断风险。
+Numerical checks done (what, code location, result): code/measured.cpp、code/measured.py 对照 10725 个候选，分批重读 3456 行，见 measured.txt。 rangeprobe 185760000 次，7020 行复算，见 probetotal.txt。 diagprobe 0–3 重放 3072 组，与原 rangeprobe 累计命中、总量、峰值相符，706 颗在 fibrekit 核验。 diagprobe 0–8 核 6912 个累计查询，1732 个小峰值。 GRH §12.3、probeshare.py 重合计 1152 项。 code/pairgrid.py 与 code/gridreport.py，185760000 次抽取，4608 个原字段逐字相符，五份 CSV 全核。
+What this does NOT show: 非置信上界，不能替代 (274) 的全称量词。 SE 不覆盖截断风险。 真实两窗仅低段 (1609)−(1875) 对角节省就超过全截断同批估值的 5.64 倍。不把抽样作为误差界。
 Inputs still missing for the target: 全部 C 和 D 上的统一控制。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 以两个端点间的实算投影增量交叉核对。
