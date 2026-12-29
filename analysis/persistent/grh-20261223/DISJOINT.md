@@ -135,3 +135,48 @@ done
 ~~~
 
 最后一条直接读已提交的两个矩阵；原始表在 .work 中，散列见上列文件。未估计 $p>9\cdot2^{40}$ 的搭档。
+
+## 7. 将 (2515) 用到同一实际历史下的前缀（P-GRH-47 续，PROVED）
+
+这里不使用 GRH。原 schedule C、固定 parity $c$、每颗一次选定目标，同一新旧全体历史下取 (12) 的各轮条件比例。写 $\mathcal A$ 为 $10^7<p\le 2^{41}$，$\mathcal B$ 为 $2^{41}<p\le9\cdot2^{40}$ 的惰性素数。取 [FRONT §3.1](FRONT.md) 的任一 $s\ge8$ 的 top 片。以下用上界
+$$
+ \begin{array}{c|l}
+ P_{As},P_{ABs}&\mathcal A,\ \mathcal A\cup\mathcal B\text{ 各自的签名平方价}\\
+ G_{As},G_{Bs}&\mathcal A,\ \mathcal B\text{ 各自的 (1609) 第一和}
+ \end{array}
+$$
+各段均限该片，$G_{Bs}$ 取 §6 或 §5 的上端。另置
+$$
+  L_s=\sum_{a=1024,1026,\ldots,4606}
+   \left(\underline B_{a,a+2,1}
+          +\mathbf1_{a\ge3072}\underline B_{a,a+2,3}\right).           \tag{2570}
+$$
+$\underline B$ 为 (2517) 的下端，可只纳入一部分位置或全取 0。则整段该片的平方价可改取
+$$
+ \boxed{\quad
+ \min\left\{P_{ABs},\ P_{As}+G_{Bs}+
+     2\min\{\sqrt{P_{As}G_{Bs}},\,\sqrt{G_{As}(G_{Bs}-L_s)}\}\right\}.
+ \quad}                                                               \tag{2571}
+$$
+这允许在两个端点之间采用有方向的签名上界，同时只在检验一笔内积时使用较宽的共同阶核。
+
+**证明。** 在真实历史上先把该片条件并集比例至多放成两段比例之和。对两段向量各自计平方，对交叉项先有通常 Cauchy。另将两段各放成逐颗比例之和，(1609) 上界逐有序项有效，故一侧的交叉项至多 $\langle F_A,F_B\rangle$，其中 $F_A,F_B$ 是 [SPACING §1](SPACING.md) 的非负向量。$F_A$ 的支撑全在 $x=qe\le M<2^{40}$。在 (2570) 的各坐标 $x=M/w$，由块下端、$M$ 为奇数得 $x>2^{40}$，属于支撑外。各单颗自项的和是这些坐标的平方和下界，故按支撑限制做 Cauchy 得第二个根号。这笔减量只用于 $\mathcal A,\mathcal B$ 间的交叉，$\mathcal B$ 内部即使也用了同一笔 (2517)，仍可在此再用。对各片可独立选较小价格。没有从 $P_{As}$ 扣任何属于无方向核的减量。
+
+### 7.1 回代第 11 片（P-GRH-84 续，FINITE COMPUTATION）
+
+沿用 §6.1 和 [FRONT §6.14](FRONT.md) 的输入。$P_{As}$、$P_{ABs}$ 取前 1024 块签名至第 11 片的版本，后者附加至第 4608 块。$G_{As}$ 取 [GRAM §1](GRAM.md) 到 256 块的三列之和，并把其后的两个窗按 [puregram.py](code/puregram.py) 分窗在该片取范数相加再平方。$G_{Bs}$ 取 qjoin 每片最后一列除 $10^{18}$，不扣 $G_{\rm ax}$ 额外节省。对 $s\le7$ 仍用原整段价，其中 $s=0,1$ 合并到前者。其余 $P,G_A$ 在 $10^{-21}$ 单位上整后才用 (2571)。$L_{11}$ 两项下界分子为 $2799761685479424,325015677698048$，分母 $2^{72}$。其它 $L_s=0$。
+
+|用到的 (2515) 片|00|01|10|11|
+|---|---:|---:|---:|---:|
+|11|.001267030681008|.002450067172613|.003415611379661|.002943910477046|
+
+四个数均为同一 $9\cdot 2^{40}$ 前缀的平方上界，上整到 $10^{-15}$。核算 140 项，其中 35 项可用原整段价，105 项可用常规三角。这里没有任何一项依赖 (2570) 的额外扣除；例如第 11 片 $G_{As}$ 比该片签名后的 $P_{As}$ 大得多，抵消了减掉 $L_s$ 的好处。第 11 片在 $\mathcal B$ 内的 (2515) 则已生效。此处只给有限前缀，不声称跨过上端的配对也已经支付。
+
+~~~sh
+set -euo pipefail
+python3 -I -B -S code/grantfront.py 12 | cmp - code/receipts/grantfront12.txt
+python3 -I -B -S code/grantfront.py 12 11 | cmp - code/receipts/grantfront12_11.txt
+python3 -I -B -S code/grantcheck.py 12 11 | cmp - code/receipts/grantcheck12_11.txt
+~~~
+
+第二条需要 §6.1 的四个原始文件，先核各自 SHA-256。第三条只用已提交的收据，先把两组前缀各列与原总价核对至取整格，再逐个平方核相应分支。
