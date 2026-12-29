@@ -559,7 +559,7 @@ python3 -I -B -S code/front.py count 4096 | cmp - code/receipts/count_4096.txt
 
 ### 4.4 从 4096 块起的批次（P-GRH-127、84 续，FINITE COMPUTATION）
 
-每批最多 24 块。与 §4.2 相同，在 4608 前保留前八片，另存 [SPACING (1844)](SPACING.md) 所需的分格和 [CENSUS §2](CENSUS.md) 的行数据。把表中两端分别代入 a,b。每批只算本批内的高片价，此处未声称累计价格。合并时改用总区间作 spacing 的前两个参数。
+每批最多 24 块。与 §4.2 相同，在 4608 前保留前八片，从 4608 起保留前五片，另存 [SPACING (1844)](SPACING.md) 所需的分格和 [CENSUS §2](CENSUS.md) 的行数据。把表中两端分别代入 a,b。每批只算本批内的高片价，此处未声称累计价格。分格合并只在片数相同的连续各批进行，取合并的两端作 spacing 的前两个参数。合并总价时，低片与高片的交界处须分开用各自的系数，不得将旧近似下界当作精确费用。
 
 ~~~sh
 set -euo pipefail
@@ -570,7 +570,9 @@ bash code/spaced.sh "$a" "$b" census
 for k in csv edge sha256 census;do cmp ".work/$n.$k" "code/receipts/$n.$k";done
 sha256sum --quiet -c "code/receipts/$n.sha256" "code/receipts/$n.census"
 python3 -I -B -S code/fold.py check ".work/$n.csv"
-python3 -I -B -S code/spacing.py "$a" "$b" 8
+c=8
+if ((a>=4608));then c=5;fi
+python3 -I -B -S code/spacing.py "$a" "$b" "$c"
 ~~~
 
 |起|止|全体|保留|短文件字节|墙钟秒|CPU 秒|峰值 KiB|
@@ -632,6 +634,7 @@ python3 -I -B -S code/topsel.py 4096 bands | cmp - code/receipts/topsel_4096_ban
 **再延长核对用的端点表。** 同一 PI4 递推独立计算 $x=N\cdot2^{31}$ 处两个剩余类的素数计数，$4608\le N\le6144$，每 128 块取一次。首个端点复算与 pi44.csv 两列一致。读回时核全体端点及两列严格递增，并重放旧端点 4096 块不变。下表仅给 $(10^7,x]$ 上惰性素数的目标数量，不表示已算出相应范围的阶或费用。
 
 |$N$|4608|5120|5632|6144|
+|4608|4624|574110978|236588|722780|5168.01|1903.37|2086972|
 |---|---:|---:|---:|---:|
 |颗数|171288382277|189627829046|207906231035|226129417022|
 
