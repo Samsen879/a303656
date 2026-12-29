@@ -103,6 +103,9 @@ inline U gamma16(U D,U k,U H){
 }
 struct Div{
     U d,j;
+#ifdef BRIDGE_WEIGHT_BANDS
+    I last=1,scale=0;
+#endif
 #ifdef MIXED_BILL
     U beta=MixedRates::F;
     I step=0;
@@ -152,6 +155,10 @@ struct Work {
                 U j=ds[i].j/base;
                 chk(j*base==ds[i].j);
                 ds[n]={ds[i].d*w,j*a};
+#ifdef BRIDGE_WEIGHT_BANDS
+                chk(p<1001&&ds[i].last<p);ds[n].last=I(p);
+                ds[n].scale=ds[i].scale+(p<=31?258:1);
+#endif
 #ifdef MIXED_BILL
                 if(grid){
                     ds[n].beta=MixedRates::mul(ds[i].beta,beta);
