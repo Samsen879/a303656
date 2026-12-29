@@ -107,6 +107,9 @@ struct Summary{
         chk(hi-lo==loss&&loss<=2*(terms+rows));
     }
 };
+#ifdef ROWCLIP
+#include "rowclip.hpp"
+#endif
 struct Counts{
     int j=0;
     U positions=0,rare=0,terms=0;
@@ -131,20 +134,34 @@ struct Counts{
     }
     void save()const{
         Summary all[3];
+#ifdef ROWCLIP
+        rc::Group extra[2];
+#endif
         for(auto& a:cnt){
             auto [x,y]=a.first;
             U m=x/gcd(x,y)*y;
             int i=m<=(U(1)<<(2*j/5))?1:2;
             all[0].add(x,y,a.second,j);
+#ifdef ROWCLIP
+            extra[a.second.n>1].add(x,y,a.second.n,j);
+#endif
             all[i].add(x,y,a.second,j);
         }
         chk(all[0].terms==terms);
         for(int i=0;i<3;i++)all[i].save(j,i,positions,rare);
         cout.flush();
+#ifdef ROWCLIP
+        for(int i=0;i<2;i++)extra[i].save(j,i);
+        clips.flush();chk(bool(clips));
+#endif
     }
 };
 int main(int argc,char**argv){
+#ifdef ROWCLIP
+    chk(argc==4);clips.open(argv[3]);chk(bool(clips));
+#else
     chk(argc==3);
+#endif
     int a=stoi(argv[1]),b=stoi(argv[2]);
     chk(0<=a&&a<b&&b<=256&&!(a&(a-1))&&!(b&(b-1)));
     auto start=chrono::steady_clock::now();
