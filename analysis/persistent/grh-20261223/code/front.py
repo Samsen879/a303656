@@ -46,7 +46,7 @@ def count(n):
         parts+=1;size+=z
         kept+=sum(R[s] for s in range(t[3]))
         if j<<31 in d:assert total+rows==d[j<<31]-d[10**7]
-        if j==512 or j%512==0:
+        if j==n or j%512==0:
             total+=rows
             print('end, batches, full labels, kept, bytes, total',j,parts,rows,kept,size,total)
             rows=parts=kept=size=0
