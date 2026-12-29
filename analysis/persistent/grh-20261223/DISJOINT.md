@@ -261,3 +261,49 @@ python3 -I -B -S code/qmask.py | cmp - "$r/qmask_pilot.txt"
 ~~~
 
 上述第三条会与已有普通 qgrant 输出逐字比较。第一条的完整逐颗表 SHA-256 在 [收据](code/receipts/qmask_pilot.txt) 第一行。独立检查实测墙钟 19.36 秒、用户 CPU 5.09 秒以内。
+
+### 8.2 逐片启用 (2574)（P-GRH-84 续，FINITE COMPUTATION）
+
+本节对 $w\le27$ 改用 (2574) 的逐颗检验。在每个长表重算时，先将正文 §7.2 的前 14 个奇数列清零，再加上逐颗得到的矩阵。按 §7.2 给出每片的分段和计数。下表的“进入”指实际作了短倍数检查的标签数。“小项”指 $w\le27$ 的访问次数，已经包含在全部 $w\le255$ 的次数内。“保留”按每一小项满足必要条件的不同搭档批个数求和，含本批，每批至多一次。时间、峰值各取一段的最大值。
+
+|片|边界|进入|未进入|全部次数|小项|保留|墙钟秒|CPU 秒|KiB|
+|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
+|13|7501,7963,8521,9001,9473,9974|867409620|2|5276359920|2819832960|7962053279|2702.92|714.692|5892|
+
+使用 §7.2 的全部旧片，新增片之间同样累加。前两列价格为 (2572) 整个区间内两端点的 $G_{\rm ax}$ 上界，第三列价格为新增片自身右端点的 $G$ 上界，三列均用 $10^{-18}$ 的整数单位。最后一列按 (2571)，符号子表仍只用到第 11 片。每片两个端点的矩阵大小为 $128,157$，共同 $128\times128$ 项逐一核对。未进入的标签仍在原上界中。
+
+|片|合计片|$G_{\rm ax}(4096)$|$G_{\rm ax}(4608)$|新增片价|完整前缀四列最大值|
+|---:|---|---:|---:|---:|---:|
+|13|8–13|319209200049098|364335995641405|6371956970264|.002812871757699|
+
+重放在 §7.2 后按下列顺序执行。每个分段产生普通 grant 和补充的 mask 两份原始输入，校验两份散列。各次独立从原始表建矩阵，另从已提交矩阵直接算合计。矩阵间重合部分的单独比较也在下方。
+
+~~~sh
+set -euo pipefail
+verify_mask_slice() {
+  local s="$1" key="$2" n hash name
+  local -a parts active
+  IFS=- read -r -a active <<< "$key"
+  while read -r hash name;do
+    IFS=_ read -r -a parts <<< "$name"
+    bash code/qmask.sh 1024 4608 "${parts[3]}" "${parts[4]%.txt}"
+  done <"code/receipts/qmask_4608_$s.sha256"
+  for n in 4096 4608;do
+    sha256sum -c "code/receipts/qmatrix_${n}_$s.sha256"
+    sha256sum -c "code/receipts/qmask_${n}_$s.sha256"
+    bash code/qjoin.sh "$n" "$s" sieve | cmp - "code/receipts/qjoin_${n}_$s.txt"
+    cmp ".work/qmatrix_${n}_$s.txt" "code/receipts/qmatrix_${n}_$s.txt"
+    python3 -I -B -S code/qjoin.py "$n" "$s" check |
+      cmp - "code/receipts/qjoin_${n}_$s.txt"
+    python3 -I -B -S code/qjoin.py "$n" "${active[@]}" check |
+      cmp - "code/receipts/qjoin_${n}_$key.txt"
+  done
+  head -n128 "code/receipts/qmatrix_4608_$s.txt" | cut -d' ' -f1-133 |
+    cmp - "code/receipts/qmatrix_4096_$s.txt"
+  python3 -I -B -S code/grantfront.py 12 "${active[@]}" |
+    cmp - "code/receipts/grantfront12_$key.txt"
+  python3 -I -B -S code/grantcheck.py 12 "${active[@]}" |
+    cmp - "code/receipts/grantcheck12_$key.txt"
+}
+verify_mask_slice 13 8-9-10-11-12-13
+~~~
