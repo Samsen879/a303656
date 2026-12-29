@@ -56,7 +56,13 @@ static void short_file(int i,U n){
 }
 #endif
 int main(int argc,char** argv){
+#ifdef BRIDGE_SPACING
+    chk(argc==6);
+    ofstream edges(argv[5]);
+    chk(edges.good());
+#else
     chk(argc==5);
+#endif
     int lo=stoi(argv[1]),hi=stoi(argv[2]),stop=stoi(argv[3]),cap=stoi(argv[4]);
     chk(0<=lo&&lo<hi&&hi<=int(buf.size())&&hi-lo<=32&&2<=stop&&stop<=35&&0<cap&&cap<=4096);
     rlimit limit{6220ull<<20,6220ull<<20};chk(!setrlimit(RLIMIT_AS,&limit));
@@ -132,6 +138,9 @@ int main(int argc,char** argv){
         auto& a=core.stat;
         chk(!a.old&&size==a.fresh);seen+=size;
         cout<<"gram,";a.print(s);
+#ifdef BRIDGE_SPACING
+        a.spacing.emit(edges,s,a.sum[2][0]);
+#endif
         if(use){
             auto& b=angle.stat;
             chk(b.labels==a.fresh&&b.groups==a.groups&&b.divs==a.visits&&b.peak==a.peak
@@ -141,6 +150,9 @@ int main(int argc,char** argv){
         cerr<<"slice "<<s<<" labels "<<size<<" unique "<<a.unique<<" items "<<angle.stat.maxitems;
         report();
     }
+#ifdef BRIDGE_SPACING
+    edges.close();chk(edges.good());
+#endif
     chk(labels==seen);
     cout<<"done,"<<seen<<endl;
 }

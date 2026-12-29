@@ -47,7 +47,13 @@ struct Big {
 #ifdef MIXED_BILL
 #include "modelmix.hpp"
 #endif
+#ifdef BRIDGE_SPACING
+#include "spacing.hpp"
+#endif
 struct Stats {
+#ifdef BRIDGE_SPACING
+    Spacing spacing;
+#endif
 #ifdef MIXED_BILL
     Big mix[2][2]; // rates at 38/39; before and after the cut
 #endif
@@ -225,6 +231,10 @@ struct Work {
         for(const auto&c:cells){
             chk(c.j&&c.j<=J*c.d);
             stat.G0.term(c.j,c.w[0][2],c.w[0][2]);
+#ifdef BRIDGE_SPACING
+            chk(!no&&nn);
+            stat.spacing.add(a->q,c.d,c.j,c.w[1][2]);
+#endif
 #ifdef MIXED_BILL
             if(grid)for(int k=0;k<2;k++)for(int s=0;s<2;s++)
                 stat.mix[k][s].term(1,c.w[s][2],c.price[k]);
