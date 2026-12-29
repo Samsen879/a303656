@@ -80,6 +80,8 @@ $$
 
 **两类同时收缩。** [DUALDIV (1750)–(1766)](DUALDIV.md) 在 (1740) 把 $F_j^>$ 再限制到 $u^3a>X^{3/4}/(2^{87}j^3\lceil\lg j\rceil^2)$，得 (1752)，门槛仍为 .09205。第一类剩余次数 $b>X^{3/4-\epsilon}$ 对每个 $0<\epsilon\le1$ 从 $j\ge\max\{256,(144+8\lg(1/\epsilon))/\epsilon\}$ 即成立。先给一颗的短约数平方和加权，再展开平方自由约数，用原来的整表范数控制，只有 $1/22$ 次幂返回。对有限窗先解不等式，新增费用至多 .0000034。重放为 dualdiv.py、dualsample.py。该文 §6 说明 (1752) 仍需要逐域数值约束以外的信息。
 
+**两类都只留 $b>X$ 的分裂差。** [ABOVEWINDOW (1784)–(1805)](ABOVEWINDOW.md) 把首类按从小到大的首次越线分解，次类按素数幂的对数路径分配权。可以只要求 $\mathfrak G\le.0081$，再要求每个 $j\ge256$ 有 $\mathcal U_j^++\mathcal V_j^+\le X^{1/16}\mathcal M_j$。这里 $\mathcal M_j$ 把每个完全分裂差的素数倒数和换成 $1/(2jb)$，$b$ 为第一族次数。新的提升模数从 $j=4096$ 起小于 $X^{7/8}$。以相同的外系数合计放大后的主项小于 .0032。应用时只需这些实际加权和的合价加 $\sqrt{\mathfrak G}$ 不超过 .094195。未核实实际分裂平均。用 abovewindow.py 和 abovesample.py 重放数值。
+
 **只余正的一次分裂和。** [TWODEGREES (1767)–(1783)](TWODEGREES.md) 的另一选项是
 $$
  \sqrt{\mathfrak G}+10\sum_{j\ge256}\frac{X}{X-1}
