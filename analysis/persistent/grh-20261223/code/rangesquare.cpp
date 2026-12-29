@@ -6,6 +6,9 @@
 #define BRIDGE_LOW 8
 #define BRIDGE_SHARED_ONLY
 #include "cost39.cpp"
+#ifdef AXIS_COUPON
+#include "axiscoupon.hpp"
+#endif
 constexpr int L=6;
 struct VectorCell { U d,j,w[L]; };
 struct Cut { I id,i; U cap; };
@@ -30,6 +33,9 @@ struct Map{
     vector<Cut> hi;
     Work core;
     Data z;
+#ifdef AXIS_COUPON
+    AxisCoupon coupons;
+#endif
     U top=0;
     Map(int b,int n_):bits(b),n(n_),slots(SMALL+(1u<<bits)),core(10){
         values.reserve((1u<<bits)*7/8);
@@ -50,6 +56,9 @@ struct Map{
         if(!top)return;
         for(const auto&v:values)for(int l=0;l<n;l++)if(v.w[l])
             for(int m=0;m<=l;m++)if(v.w[m])z.grid[l][m].term(v.j,v.w[l],v.w[m]);
+#ifdef AXIS_COUPON
+        coupons.finish(*this);
+#endif
         for(auto t:hi){
             auto &v=values[t.id];I l=t.i;
             chk(v.w[l]>=t.cap);
@@ -74,6 +83,9 @@ struct Map{
         U t=gamma16(D,k,H);chk(16<=t&&t<=16*(D/H));
         U den=16*core.den*D;
         U w=fit(((S<<core.num)*t+den-1)/den);
+#ifdef AXIS_COUPON
+        if(t>16)coupons.push(r,M/e.a,M/e.b,D,w,fit(((S<<core.num)*16+den-1)/den),t);
+#endif
         I l=I((e.p>>40)-2);chk(l<unsigned(n)&&w);
         z.labels[l]++;z.high[l]+=C>4095;z.visits[l]+=core.n;z.special[l]+=t!=16;
         z.largest[l]=max(z.largest[l],C);
@@ -88,7 +100,11 @@ struct Map{
     }
 };
 int main(int argc,char**argv){
+#ifdef AXIS_COUPON
+    chk(argc==6);
+#else
     chk(argc==5);
+#endif
     int end=stoi(argv[1]),s=stoi(argv[2]),part=stoi(argv[3]),parts=stoi(argv[4]);
     chk(1536<=end&&end<=4096&&end%512==0&&0<=s&&s<8&&0<=part&&part<parts&&parts<=64);
     rlimit lim{3400ull<<20,3400ull<<20};chk(!setrlimit(RLIMIT_AS,&lim));
@@ -107,6 +123,9 @@ int main(int argc,char**argv){
     });
     m.finish();
     cout<<"full,"<<full<<'\n';m.z.show(m.n);
+#ifdef AXIS_COUPON
+    m.coupons.report(argv[5]);
+#endif
     rusage r{};chk(!getrusage(RUSAGE_SELF,&r));
     cerr<<"CPU "<<clock()/double(CLOCKS_PER_SEC)<<" wall "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<" peak KiB "<<r.ru_maxrss<<'\n';
 }
