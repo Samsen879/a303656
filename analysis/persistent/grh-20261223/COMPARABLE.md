@@ -191,3 +191,22 @@ for i in 0 1;do
 done
 python3 -I -B -S code/cmpcost.py 6 | cmp - code/receipts/cmpcost6.txt
 ~~~
+
+### 6.4 继续到 743
+
+同 §6.2 的两窗与 $10^{-18}$ 单位。新增 23 个 top，4724760590 次约数访问，302350282 个非空格。三批索引为 $\lfloor q/2\rfloor\bmod3$。中间一批要求 $q\equiv3\bmod6$，无新 top，仍须检查重放末行的总读入数。三批 CPU 分别为 617.767、5.48081、395.844 秒，墙钟分别为 1777.64、17.2054、922.712 秒，峰值不超过 1105920 KiB。按权重和分组与 [CELLBUDGET §7.7](CELLBUDGET.md) 的独立运行核对。
+
+|$q$|颗数|$\Gamma>1$|异对上端|一次对角上端|$\mathcal Q^*$ 下端|上端|全平方上端|
+|---|---:|---:|---:|---:|---:|---:|---:|
+|601–743|66349557|7834|9833751169113|1365598601393|11191148628678|11199349770505|4766271324918716|
+|3–743|203365406|33889|79461742284756|9138959031075|88546404539534|88600701315830|39271007882806854|
+
+~~~sh
+set -euo pipefail
+for i in 0 1 2;do
+  bash code/cmpcost.sh 6 "$i" 3
+  f="cmpcost_6_${i}_3.raw"
+  cmp ".work/$f" "code/receipts/$f"
+done
+python3 -I -B -S code/cmpcost.py 7 | cmp - code/receipts/cmpcost7.txt
+~~~
