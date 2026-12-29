@@ -26,6 +26,12 @@ static string wide(B);
 #ifdef ROW_SPLIT
 #include "splitrows.hpp"
 #include "paircash.hpp"
+#ifndef ROW_GAMMA
+#define ROW_GAMMA
+#endif
+#ifdef ROW_GAMMA
+#include "rowextra.hpp"
+#endif
 #endif
 #endif
 struct Batch{
@@ -38,6 +44,9 @@ struct Batch{
 #ifdef ROW_SPLIT
     SplitRows rows;
     PairCash cash;
+#ifdef ROW_GAMMA
+    RowExtra extra;
+#endif
 #endif
 #endif
     explicit Batch(int window):j(window){chk(j>=38&&j<=42);}
@@ -52,6 +61,9 @@ struct Batch{
         bool hi=c>=256 || c*c*c*c*c*c>(1ull<<j);
         bool high=big>=1000000 || 10000*big*big>M;
         chk((!rare||box)&&(!active||rare)&&(!hi||active)&&j==lg(e.p));
+#ifdef ROW_GAMMA
+        extra.see(e,c,D,k,high);
+#endif
         if(!box&&!high)return;
 #ifdef RECORD_CHARGE
         acct.pay(D,h,e.q,box,rare,active,hi||high);
@@ -258,6 +270,9 @@ int main(int argc,char**argv){
             Batch r(sum.j);
             for(auto& e:v)r.record(e);
             chk(sum.n==v.size());
+#ifdef ROW_GAMMA
+            chk(sum.extra.report()==r.extra.report());
+#endif
             chk(r.cells.size()==sum.cells.size());
             for(auto& kv:r.cells){
                 auto& x=kv.second;auto& y=sum.cells.at(kv.first);
@@ -280,6 +295,10 @@ int main(int argc,char**argv){
     sum.rows.save(x,sum.j);x.close();chk(x.good());
     ofstream w(string(argv[4])+".cash");
     sum.cash.save(w,sum.j);w.close();chk(w.good());
+#ifdef ROW_GAMMA
+    ofstream u(string(argv[4])+".extra");
+    u<<sum.extra.report();u.close();chk(u.good());
+#endif
 #endif
 #endif
 }

@@ -118,3 +118,25 @@ python3 -I -B -S code/diagprobe.py 8 3072 | cmp - code/receipts/diagcompare8_307
 ~~~
 
 $2^{41}<p\le 2^{256},\ q\le99999989,\ C\le4095$ 合计 1010509 次对角命中，仅 109 次 $\Gamma>1$，其中 $q>997$ 仅一次，$1009\le q\le9973$ 的 129634 次中没有。原全段对角的 $\Gamma^2-1$ 增量估值为 $.000000062466$，而 §1.2 仅初段 $q\le997$ 的真增量已大于 $.00000029027$。后一个下界由 [diag3072.txt](code/receipts/diag3072.txt) 的 total 4 行下界减单位权上界。真增量非负可加，所以**该增量的全段点估计至少低估了 4.64 倍**。没有对其余部分的抽样误差假设符号。
+
+## 5. 任意 top 的真对角增量（P-GRH-84 续，FINITE COMPUTATION）
+
+对 $2^{41}<p\le2^{43}$，采用 (1608)。记
+$$
+       Z_p=\kappa_q(\Gamma_p^2-1)I(r)/(D Q),\quad Q=q^{v_q(D)} .
+$$
+这是对角项取实际 $\Gamma$ 和全部取 1 的差，非负。检验范围只按以下已完成的表，不包括仍在生成的批次。按 [HOLDCHECK §2](HOLDCHECK.md) 的筛法，提前停止算阶者有 $10000(AB)^2\le M$。而 $Z_p>0$ 必有 $16k^2>D$，即 $16(AB)^2>MC^3$，故任何正项都不会提前停算。对算完阶的每颗在 [rowextra.hpp](code/rowextra.hpp) 用原来整数还原 $G=16\Gamma$：浮点立方根只给循环初值，比较 $z^3D$ 和 $41^3 k^2$ 到两侧不等式均成立，再与 $16D/\max(h,g)$ 取小。$G=16$ 恰好不收费。
+
+对每个正项计 $\lfloor 2^{64}Z_p/\kappa_q\rfloor+1$，不用两个大数的近似值相减。若 $I(r)=L/R$，计算分子为 $2^{56}L(G^2-256)$，运行时断言 $L\le 2^{20},G<2^{26}$，$D,Q<2^{42},R\le 3^{10}$，分子分母均小于 $2^{128}$。每格保存正项数、总价整数、最大单项整数及见证 $p,A,B,G$。按 GRH §12 的九个 top 段再加 $q>99999989$，$C$ 五组上端为 $1,31,511,4095,+\infty$。按各格乘 $\kappa_q/2^{64}$，下界另从格总整数减该格正项数。
+
+### 5.1 首个正样本
+
+~~~sh
+set -euo pipefail
+bash code/rowsrun.sh 1027 1028 sample
+cmp .work/rowsrun_1027_1028_sample.txt code/receipts/holdout_1027_1028_sample.txt
+cmp .work/rowsrun_1027_1028_sample.fees.extra code/receipts/rowsrun_1027_1028_sample.fees.extra
+python3 -I -B -S code/rowextra.py sample | cmp - code/receipts/extrasample.txt
+~~~
+
+第 1027 块头 $2^{22}$ 个整数内共 73753 颗惰性素数。对全部素数用两种取阶方法，提前停止者也逐颗核对没有正项泄漏，50 格逐整数一致。唯一正项 $p=2205466942859$，$q=5779,h=190817351,g=1931231999,C=1,G=88$。其 $I(r)/(D Q)=8/6372696731388191$，价格整数为 677349。另用 fibrekit、$p-1$ 的完全分解和二分法核对见证。C++ 运行 CPU .322301 秒，墙钟 1.21022 秒，峰值 18080 KiB。
