@@ -2273,3 +2273,5 @@ python3 -I -B -S -c 'from pathlib import Path;p=Path("code/markedcap.py");exec(c
 - 21:18–21:21　为使轻量重放独立，比较两份 .work/selplus_1024_{3_13,17_31}.rows.csv 一致后随附 2469311 字节的 code/receipts/toptilt.rows.csv。SHA-256 db1c52ec22bbe1ad146af1bf43cec75a72767ff8a9ffa4634a36650b9530fbd5。toptilt 样本改用新编译的临时程序，sharednorm 及 toptilt 收据均相同。statement.py 已按 (5600) 核对报告、卡片、四列证书。
 
 - 21:19–21:23　独立读 COMMONGRID (5500)–(5567)，复算 (5520) 计数率 −1.048−.028(t−1)，复查各次触发只向同一段的首次失败记账，(5551) 按二倍段求和，(5559) 以后保留共用的行列、同余和进位。code/commongrid.py 及收据两次 cmp 通过。该文的 (5505) 支出小于 2^-71，仅在指定表内留下多行多列的必要条件，未估到 (5600)。
+
+- 21:23　(5600) 第四项允许在 (5201) 和 (5505) 中择一，固定加强版并明确允许数据，最后一笔仍只有 2^-71。statement.py 连同本次接入和主卡逐字重放通过。原四项合计数不变。

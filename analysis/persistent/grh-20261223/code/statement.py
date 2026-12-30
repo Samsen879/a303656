@@ -212,7 +212,7 @@ for c,cash,norm,limit,margin in full[-6:-2]:
     assert sl[-1]>F(841570,10**18)
 assert min(map(int,vals))>new*10**12
 print('parities x1e12',*vals,'rounded slack floor x1e18',*(int(s*10**18) for s in sl))
-for name in ('SHAREDCUT','SHAREDNORM','COMMONLINE','COMMONFIX','COMMONRECT'):
+for name in ('SHAREDCUT','SHAREDNORM','COMMONLINE','COMMONFIX','COMMONRECT','COMMONGRID'):
     txt=Path(name+'.md').read_text()
     assert assumption in txt.splitlines() and txt.count("$$")%2==0
 assert r'\tag{5600}' in current and r'\tag{5657}' in Path('SHAREDCUT.md').read_text()
