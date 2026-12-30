@@ -890,3 +890,41 @@ for n in 1024 1536 2048 2560 3072 3584 4096 4608 5120 5632;do
   python3 -I -B -S code/newcheck.py "$k" | cmp - "code/receipts/front_$k.txt"
 done
 ~~~
+
+### 6.21 至 $3\cdot2^{42}$ 的完整前缀（P-GRH-84 续，FINITE COMPUTATION）
+
+这里只取原 schedule C、原新旧历史、固定 parity 和每颗一次固定目标下的**前缀平方上界**。不使用 GRH。范围 $10^7<p\le3\cdot2^{42}$。[FOLD §§4.13–4.14](FOLD.md) 给第 6144 块为右开块号，合计 226129417022 颗。第 0、1 片的 97991 颗全部与 fibrekit 核对，低两片的共同清单及两份选择表已复验。第 5632 到 6144 块有 32 个子批，第 0 至 4 片保留合并，以上各片用全计数时的上界。按 §6.20 签名只覆盖前 1024 块。相邻上端的差不用于估计增量。
+
+|parity|签名止于第 14 片|签名止于第 15 片|
+|---|---:|---:|
+|00|.002740047017396|.002739906587364|
+|01|.004344261551876|.004336389558968|
+|10|.005555244997988|.005545494614339|
+|11|.004952302188042|.004943602534647|
+
+取 signprice 收据末四行的第二个整数乘 $10^{-15}$。其它列及 front 收据仅用于算术复验，没有把早期的余项费用移入 [REPORT](REPORT.md) 的全质量计划。参见 [CORRECTION](CORRECTION.md) 和 [FULLMASS §6](FULLMASS.md)。
+
+~~~sh
+set -euo pipefail
+for r in '3 13' '17 31';do
+  bash code/selplus.sh 6144 $r
+  bash code/topsel.sh 6144 $r
+done
+cmp .work/selplus_6144_3_13.rows.csv .work/selplus_6144_17_31.rows.csv
+for k in selplus topsel;do
+  for r in 3_13 17_31;do
+    f="${k}_6144_${r}.csv"
+    cmp ".work/$f" "code/receipts/$f"
+  done
+done
+python3 -I -B -S code/front.py direct 6144 | cmp - code/receipts/selplus_6144.txt
+for mode in check price bands;do
+  python3 -I -B -S code/topsel.py 6144 "$mode" | cmp - "code/receipts/topsel_6144_${mode}.txt"
+done
+for r in 15 16;do
+  k="6144_4_$r"
+  python3 -I -B -S code/polarprice.py 6144 4 "$r" sign | cmp - "code/receipts/signprice_$k.txt"
+  python3 -I -B -S code/newcheck.py "$k" | cmp - "code/receipts/front_$k.txt"
+done
+python3 -I -B -S code/puregram.py 6144 | cmp - code/receipts/puregram_6144.txt
+~~~
