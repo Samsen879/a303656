@@ -1959,3 +1959,5 @@ grep '  [.]work/full4[.]bin$' code/receipts/worklarge.sha256 | sha256sum -c -
 - 11:34　五素数额外筛生产表三类均通过。大文件 .work/radialextra_{1,2,3}.bin 各 19,279,260 字节，只存 code/receipts/radialextra_{1,2,3}.sha256，生成 for s in 1 2 3; do bash code/radialextra.sh "$s"; done。三份次数表原价对照与同次取小均重放。10 类第 11 次以上略增，保留旧并集价。均匀项和 16 次截断同时改进，未据此假定真方向。
 
 - 11:39　5680–5696 计 570117887 颗，低五片 213355 颗，累计从 5632 块起间距压缩的确定节约下界 222100115598·10^-18。16 文件和边缘流的 SHA 均重核，峰值 2076920 KiB，墙钟 5843.64 秒。尚不将未合计的段计入已付前缀。
+
+- 11:30–11:40　(3382) 用 β_h,j_h−β_h 直接分次数，(3384) 先固定旧表上界再对负号用下整。26 组有限轨道的无限尾由有理几何和逐格核对，135602 个贡献、1020 个大组系数，两遍输出相同。原两种开关的小表重编，六份逐字不变。新辅助测试原名误和本目录旧 powershift.py 共用 .work/powershift.txt，把旧临时输出覆盖；已将新文件、命令和 SHA 全改名 radialshift，用原 powershift.py 重建旧输出并与未变的 code/receipts/powershift.txt 逐字核对。新文件重放 SHA 也一致。

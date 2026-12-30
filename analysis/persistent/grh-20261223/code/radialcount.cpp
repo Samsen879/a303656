@@ -7,6 +7,9 @@ constexpr int cap=16;
 #else
 constexpr int cap=11;
 #endif
+#ifdef POWERSIFT
+#include "radialpowersift.hpp"
+#endif
 using Trip=array<Col,3>;
 struct Marked{
     int N,R;
@@ -21,6 +24,11 @@ struct Marked{
         int b=mpz_sizeinbase(power.get_mpz_t(),2);
         for(int a=0;a<R;a++)t.next[a]=U(a)*p%R;
         t.threshold(p,b);
+#ifdef POWERSIFT
+        PowerSift pass(t);
+        for(int j=min(last,cap);j>=0;j--)
+            pass.step(w[j],w[min(j+1,cap)],b,p);
+#else
         for(int j=min(last,cap);j>=0;j--){
             t.W=w[j];
             t.masses(p,b);
@@ -38,6 +46,7 @@ struct Marked{
                 w[j+1][a]=add(w[j+1][a],y-y/(p+1));
             }
         }
+#endif
         if(p<=97)return;
         array<B,cap+1> z{};
         for(int i=1;i<=N;i++){
@@ -72,6 +81,9 @@ struct Marked{
         for(const auto& h:ranges){
             int b=h.b;check(b>0&&b<=64*t.u);
             Z L=Z(1)<<((b-1)/t.u);++L;
+#ifdef POWERSIFT
+            L*=L-1;
+#endif
             Z den=2*L*S,rho=2*h.y-h.s,active=h.s*L;
             check(rho>0&&rho<=h.s+1);
             for(int j=0;j<3;j++){
@@ -147,7 +159,9 @@ int main(int argc,char **argv){
         acc.big(t,idx[g],ranges);
         cerr<<"gcd "<<g<<" CPU "<<double(clock())/CLOCKS_PER_SEC<<endl;
     }
-#ifdef EXPANDED_FILTER
+#ifdef POWERSIFT
+    cout<<"powers,";
+#elif defined(EXPANDED_FILTER)
     cout<<"filtered,";
 #else
     cout<<"count,";

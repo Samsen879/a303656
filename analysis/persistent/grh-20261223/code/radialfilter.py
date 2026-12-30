@@ -13,10 +13,11 @@ from radialcount import read as oldcount,inputs,S,hi,mask,price,fk,fac,invI,ds
 D=1<<28
 cap=16
 P=Path('code/receipts')
-def read(s,test=False):
+def read(s,test=False,powers=False):
+    name,head=('radialpowersift','powers')if powers else('radialfilter','filtered')
     p=Path('.work')if test else P
-    h,*lines=(p/('radialfilter_%d.'%s+('test'if test else'csv'))).read_text().splitlines()
-    assert h==('filtered,105,137,4,'if test else'filtered,15015,251,8,')+f'{s},{S},{cap}'
+    h,*lines=(p/(name+'_%d.'%s+('test'if test else'csv'))).read_text().splitlines()
+    assert h==head+(',105,137,4,'if test else',15015,251,8,')+f'{s},{S},{cap}'
     assert len(lines)==cap+1
     a=[]
     for j,r in enumerate(lines):
@@ -66,7 +67,7 @@ def local(e):
     if e<16384:assert w==price(e)
     assert sum(v)==1
     return [w*x for x in v]
-def direct():
+def direct(reader=read,local_price=local):
     a=defaultdict(Counter);n=0;hit=Counter()
     big={prod([l for l in fk.primes_upto(79)[1:]if l!=omit][:j])*f
          for omit in (1,5) for j in range(5,19) for f in (1,3,7,11,15)}
@@ -84,12 +85,12 @@ def direct():
                             hit[gcd(e,11*13*17)]+=1
     assert len(hit)==8 and min(hit.values())>0
     for s in (1,2,3):
-        d=read(s,True)
+        d=reader(s,True)
         t=Counter()
         for (c,q),b in a.items():
             if c!=s:continue
             for e,x in b.items():
-                for j,y in enumerate(local(e)):
+                for j,y in enumerate(local_price(e)):
                     if y:t[j]+=y*x*x
         for j in range(cap+1):assert 0<t[j]<=d[j][1],(s,j)
         print('explicit floors x1e30',s,*(int(t[j]*10**30)for j in range(cap+1)))
