@@ -19,7 +19,7 @@ def unpack(row):
         yield v<<a
 def read(path,stats=False):
     a,b,u,v=map(int,Path(path).stem.split('_')[1:])
-    assert 4<=a<b<=8192 and a%2==b%2==0 and W<u<v<=300001
+    assert 4<=a<b<=8192 and a%2==b%2==0 and W<u<v<=500001
     n=sum(map(prime,range(u,v)))
     assert 1<=n<=64
     with open(path) as f:

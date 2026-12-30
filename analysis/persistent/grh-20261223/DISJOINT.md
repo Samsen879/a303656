@@ -439,3 +439,17 @@ bash code/qbench.sh 4 16 299983 300001 list
 bash code/qmask.sh 4 16 299983 300001
 python3 -I -B -S code/qwide5.py | cmp - code/receipts/qwide5.txt
 ~~~
+
+### 8.9 第 23 片的边界（P-GRH-84 续，FINITE COMPUTATION）
+
+奇素数表容量为 48000，至 500001 实际为 41537 个，试除终止最多读 $709^2$。$2048\cdot500001<2^{32},\ 2^{36}\cdot500001<2^{55}$。$[300001,500001)$ 有 15541 个素数，第一颗 300007，分组从 300001 开始，242 组各 64 颗和最后 53 颗（从 499349 起）。只扩了检查边界和容量。
+
+在 $[4,16)$ 的末组核 6 行。最末两颗 499973、499979 独立从候选的最小素因子筛出，按 fibrekit 逐颗验 2246 个命中，$D^2\le p$ 的遗漏数为 0。矩阵的 36 格核短倍数访问 5836 次、搭档批 11306 次。这里仅为边界试验。
+
+~~~sh
+set -euo pipefail
+bash code/qmask.sh 4 16 499349 500001
+bash code/qbench.sh 4 16 499973 500001 list
+bash code/qmask.sh 4 16 499973 500001
+python3 -I -B -S code/qwide6.py | cmp - code/receipts/qwide6.txt
+~~~
