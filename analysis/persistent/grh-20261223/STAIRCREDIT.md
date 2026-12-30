@@ -195,3 +195,28 @@ python3 -I -B -S code/stairshare.py 15 >.work/stairshare15.txt
 cmp .work/stairshare15.txt code/receipts/stairshare15.txt
 python3 -I -B -S code/stairaudit.py 15 code/receipts/stairshare15.txt | cmp - code/receipts/stairaudit15.txt
 ~~~
+
+## 7. 加入第 15 片签名（P-GRH-126 续，CONDITIONAL）
+
+按 §5 拿 [FRONT §6.20](FRONT.md) 和 [16_cut 的重选系数](code/receipts/stairshare16.txt)，$H$ 仍有 52 行、18 阶。除前缀与权重外，(2858) 的量词、§§1–4 的逐字 GRH 和所用三元组均不变。[逐列复核](code/receipts/stairaudit16.txt) 得
+
+|列|可用 $b'$|$10^{18}$ 倍严格余量下界|
+|---|---:|---:|
+|00|.113543386061|752784|
+|01|.127565153029|853993|
+|10|.101432602122|901003|
+|11|.108988269082|46821|
+
+取最小的 $.101432602122$ 代入 (2858) 首项，得严格大于 $.101385282522571$。扣 $.000000106$ 后，按 (2999) 相同两组公式、相同条件与 $\epsilon$ 约定分别替换
+$$
+ \boxed{\qquad .101275996229\ \longmapsto\ .101385176522 ,
+                 \qquad .101276918729\ \longmapsto\ .101386099022 .\qquad}
+                                                                    \tag{3508}
+$$
+(3508)、(3338)、(2999) 和 REPORT (3507) 每次只能选一组权重。(3508) 自身不证明所需的左端界。第一式也可用在 [CUBICREAD (3506)](CUBICREAD.md)，因为最小行的未用余量仍大于 $571\cdot10^{-15}$，足以支付该节保留的 $2^{-800}$。
+
+~~~sh
+python3 -I -B -S code/stairshare.py 16 >.work/stairshare16.txt
+cmp .work/stairshare16.txt code/receipts/stairshare16.txt
+python3 -I -B -S code/stairaudit.py 16 code/receipts/stairshare16.txt | cmp - code/receipts/stairaudit16.txt
+~~~

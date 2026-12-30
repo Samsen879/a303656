@@ -2,7 +2,7 @@
 
 ## 1. 一句话结论
 
-**C 档。** 在 P212 的 GRH 下，原 schedule C 的 (12) 已归约为下文 (3337) 一条只看素数和两个真阶的不等式，仍缺有限桥段和远处大指标的联合上界，尚未得到 $\mathrm{GRH}\Rightarrow(N)$。
+**C 档。** 在 P212 的 GRH 下，原 schedule C 的 (12) 已归约为下文 (3507) 一条只看素数和两个真阶的不等式，仍缺有限桥段和远处大指标的联合上界，尚未得到 $\mathrm{GRH}\Rightarrow(N)$。
 
 ## 2. GRH 假设原文
 
@@ -16,7 +16,7 @@
 
 ### 3.1 CONDITIONAL（P-GRH-100 续）
 
-在 $\mathrm{GRH}_{9,25}$ 下，**另假设 §3.1.2 的 (3337)**，则 [D-CRIT §10 (12)](../../wave4/rounds/R01/S1-A-D-CRIT/report.md) 在原 schedule C 和同一个新旧全体历史下，对每个有限面板的新集给出严格小于 $1/25$ 的平方费用上界。因而得到 **(N)**。即对每个 $c=(c_1,c_2)\in\{0,1\}^2$、每个有限互异惰性素数集 $P$（$p>3,\ p\equiv3\bmod4$）和所有一次选定的 $z_p\in\mathbb F_p$，有
+在 $\mathrm{GRH}_{9,25}$ 下，**另假设 §3.1.2 的 (3507)**，则 [D-CRIT §10 (12)](../../wave4/rounds/R01/S1-A-D-CRIT/report.md) 在原 schedule C 和同一个新旧全体历史下，对每个有限面板的新集给出严格小于 $1/25$ 的平方费用上界。因而得到 **(N)**。即对每个 $c=(c_1,c_2)\in\{0,1\}^2$、每个有限互异惰性素数集 $P$（$p>3,\ p\equiv3\bmod4$）和所有一次选定的 $z_p\in\mathbb F_p$，有
 $$
  \exists(a,b)\in\mathbb Z^2\quad\forall p\in P,\qquad
        3^{c_1}9^a+5^{c_2}25^b\ne z_p\pmod p .
@@ -94,15 +94,25 @@ $$
 $$
 (2743a) 蕴涵 (2998)。下一式继续放宽同一右端。
 
-**本报告采用的唯一额外算术输入。** 完整前缀仍到 $2^{41}$，用到签名片 0 至 14，按上述定义对真素数取非负级数。
+**15 片的算术输入。** 完整前缀仍到 $2^{41}$，用到签名片 0 至 14，按上述定义对真素数取非负级数。
 $$
- \boxed{\quad \mathbf S_{\rm GRH}\colon\quad
+ \boxed{\quad \mathbf S_{15}\colon\quad
        \sqrt{\mathfrak G_{\rm ax}}
        +\left(\mathfrak R_{\rm cut}-5\sum_{p>2^{256}}
                         \frac{\kappa_q I(r)L_j(C)}M\right)
                      \le .101473512206 .\quad}                       \tag{3337}
 $$
-(2998) 蕴涵 (3337)。只需 (3337) 加 §2 的 GRH。**(3337) 未证。** 下列不同充分条件各自使用同一笔预算。凡从 (2998) 仅借用取整余量的 (3015)–(3177)，及从 (3203) 继续放宽桥段至 (3336) 的条件，均可把其出发右端换为 (3337)，推导见 §4.1。涉及 (2858) 的另见 [STAIRCREDIT (3338)](STAIRCREDIT.md)。
+(2998) 蕴涵 (3337)。再加一片即得到以下条件。
+
+**本报告采用的唯一额外算术输入。** 前缀仍到 $2^{41}$，签名用满第 0 至 15 片。上述所有量仍从真素数与真阶定义，括号为逐项非负的级数。
+$$
+ \boxed{\quad \mathbf S_{\rm GRH}\colon\quad
+       \sqrt{\mathfrak G_{\rm ax}}
+       +\left(\mathfrak R_{\rm cut}-5\sum_{p>2^{256}}
+                        \frac{\kappa_q I(r)L_j(C)}M\right)
+                     \le .101495495339 .\quad}                       \tag{3507}
+$$
+(3337) 蕴涵 (3507)。只需 (3507) 加 §2 的 GRH。**(3507) 未证。** 下列不同充分条件各自使用同一笔预算。凡从 (2998) 仅借用取整余量的 (3015)–(3177)，及从 (3203) 继续放宽桥段至 (3336) 的条件，均可把其出发右端换为 (3507)，推导见 §4.1。涉及 (2858) 的另见 [STAIRCREDIT (3508)](STAIRCREDIT.md)。
 
 [SOFTMOMENT (2755)–(2756)](SOFTMOMENT.md) 还能在 $v=1$ 的版本对所有 $d\mid C$ 同时扣除 $L_j(d)+U_j^+(d)$，逐颗取正部，右端仍为 $.101285807258$。这是因为固定 $d$ 后 $D\mid M/d$ 且 $M/d$ 互异。例如 $j\ge2^{23}$ 且 $C$ 有一个落在 $[X^{1/6-.01},X^{1/6+.02}]$ 内的约数时，即使 $C>X^{1/4}$，也可扣到 $X^{.292295003}$。
 
@@ -241,6 +251,7 @@ $$
 |$2^{41}$|13_cut，$m=0$|.113575243185|.127490916063|.101350033242|.108922536336|
 |$2^{41}$|14_cut，$m=0$|.113575712166|.127530469322|.101393877320|.108959909078|
 |$2^{41}$|15_cut，$m=0$|.113576118142|.127570372289|.101437262382|.108997160956|
+|$2^{41}$|16_cut，$m=0$|.113576303751|.127590888935|.101459245515|.109016078525|
 |$9\cdot2^{40}$|12_cut_8-9-10-11-12-13，$m=1$|.105901697726|.115867963530|.090158223496|.098209098353|
 |$9\cdot2^{40}$|12_cut_8-9-10-11-12-13-14，$m=1$|.106608150019|.116743298855|.090894098388|.098964651330|
 |$9\cdot2^{40}$|12_cut_8-9-10-11-12-13-14-15，$m=1$|.106993361396|.117219856130|.091290990032|.099372491368|
@@ -350,6 +361,13 @@ $$
 $$
 故 (3337) 给任意有限面板 $\langle F,\alpha\rangle<1/5$，按上文得到 (12) 与 (N)。与 (2998) 一样，取整留下 $650\cdot10^{-15}>6\cdot2^{-44}+2^{-55}+2^{-79}+2^{-48}+2^{-54}+2^{-60}$，可照用 (3177) 的全部付款。对 (3203) 的替换，只须在三角不等式前先用相同的 $m=0$ 额度。两处都不改变剩余的权和支持。GRH 调用同本节前文，前缀重算不增加调用。若使用 (2858) 的同阶分配，按 [STAIRCREDIT §6](STAIRCREDIT.md) 的独立系数，基数为 $.101363197428$，取 $\epsilon=0$ 含退款后为 $.101364119928$。
 
+**由 (3507) 完成归约。** 用 [FRONT §6.20](FRONT.md) 第一行，在同一上端 $2^{41}$ 以 [16_cut](code/receipts/mixplan16_cut.txt) 的 $m=0$ 权重代入 (2617)。§3.2 对应行的四个额度按[逐格重算](code/receipts/mixcheck16_cut.txt)，严格余量下界分别为 $10^{-18}$ 乘 $197302,301721,773357,433574$。最小额度仍在 10 列。由 (2752)
+$$
+  .101459245515+.000192225784-.000057489457350-.000061484
+                -.000037002502=.101495495339650 .
+$$
+故 (3507) 仍给 $\langle F,\alpha\rangle<1/5$，即任一有限面板均不能首次达到临界轮，(12) 与 (N) 如上。取整后同样留下 $650\cdot10^{-15}$，可作上一段给 (3177) 和 (3203) 的相同替换。无新增的 GRH 调用。独立采用同阶分配见 [STAIRCREDIT §7](STAIRCREDIT.md)，基数 $.101385176522$，取 $\epsilon=0$ 并退款后为 $.101386099022$。
+
 ### 4.2 后续蕴涵的精确范围
 
 采用 Wave 3 b8c83cdd85da440eb3ee5064b83f94a16f4ab3fa 的 [W 模型](../../wave3/W/A303656-Wave3.tex)。在 $\widehat{\mathbb Z}$ 上取独立 Haar 变量 $\alpha,\beta,U_0,V_0$，令 $T_b(\gamma)$ 在 $p\ne b$ 的 $p^k$ 坐标为 $b^{\gamma\bmod\operatorname{ord}_{p^k} b}$，在 $b$ 坐标为 0。令 $\rho$ 为 $T_3(\alpha)+T_5(\beta)+U_0^2+V_0^2$ 的分布，$f_m(a)=\pi m\rho(a+m\widehat{\mathbb Z}),\ f_\infty=\pi\,d\rho/dH$，$H$ 为 Haar 概率。所有素数共用这两个指数。
@@ -364,7 +382,7 @@ $$
 
 **FINITE COMPUTATION。** [GRH §§5–5.1](GRH.md) 把 $(10^7,4\cdot10^9]$ 的 94,650,316 颗按较大端所在二进窗、六个 top 段列出。第 24 至 30 个完整窗，窗内原价从 $.000275789$ 降到 $.000104805$，两方向跨窗却从 $.000132986$ 升到 $.000621680$（按 $10^{-9}$ 显示）。P211 的 $F$ 还含 $5415470351,8705089891$ 两颗，重核总价至多 $.005181480011638148$。仍用 **(W5) 原余额 $.038818519988250877$**。原价和本报告的 (12) 费用不能混加。
 
-[FOLD §§1–4](FOLD.md)、[FRONT §§5–6](FRONT.md) 对 $(10^7,2^{41}]$ 和 $(10^7,9\cdot2^{40}]$ 分别完整计过 40,157,995,052 和 171,288,382,277 颗。最大的完整计价上端已到 $11\cdot2^{40}$，[FRONT §6.19](FRONT.md) 对 207,906,231,035 颗给原 (336) 的四个平方上界，最大 $.004974605780943$。使用掩码的较长前缀见 [DISJOINT §§7–8](DISJOINT.md)，不必为重放 (3337) 先做较长前缀。进一步只核过人数和保留流的端点不计入上表。
+[FOLD §§1–4](FOLD.md)、[FRONT §§5–6](FRONT.md) 对 $(10^7,2^{41}]$ 和 $(10^7,9\cdot2^{40}]$ 分别完整计过 40,157,995,052 和 171,288,382,277 颗。最大的完整计价上端已到 $11\cdot2^{40}$，[FRONT §6.20](FRONT.md) 对 207,906,231,035 颗给原 (336) 的四个平方上界，最大 $.004965430317780$。使用掩码的较长前缀见 [DISJOINT §§7–8](DISJOINT.md)，不必为重放 (3507) 先做较长前缀。进一步只核过人数和保留流的端点不计入上表。
 
 **HEURISTIC。** Phase 0.5 的 [原价模型](GRH.md) 给 (W5) 约 $.01279$，含两方向前缀交叉 $.00566$、尾内 $.00713$，故继续。之后用真实两阶测 [BARE (1609)](BARE.md) 桥段，在 $C\le4095,\ q\le99999989$ 取样得 $.00363345410$，开根约 $.06028$。其中 $101\le q\le99991$ 约占 $92.68\%$。这是一项截断的、比 (1875) 较松的估值。大权重稀有事件、超出截断的素数和远段未受此估计控制。不能将余额减去样本值宣布剩余可用，也不能用批间标准差给无穷尾置信界。见 [GRH §§6、12](GRH.md) 及 [RANGESQUARE §4](RANGESQUARE.md) 的回测。
 
@@ -378,6 +396,8 @@ python3 -I -B analysis/wave4/tools/test_fibrekit.py
 cd analysis/persistent/grh-20261223
 r=code/receipts
 python3 -I -B -S code/statement.py | cmp - "$r/statement.txt"
+python3 -I -B -S code/mixplancheck.py 16 cut "$r/mixplan16_cut.txt" | cmp - "$r/mixcheck16_cut.txt"
+python3 -I -B -S code/stairaudit.py 16 "$r/stairshare16.txt" | cmp - "$r/stairaudit16.txt"
 python3 -I -B -S code/mixplancheck.py 15 cut "$r/mixplan15_cut.txt" | cmp - "$r/mixcheck15_cut.txt"
 python3 -I -B -S code/stairaudit.py 15 "$r/stairshare15.txt" | cmp - "$r/stairaudit15.txt"
 python3 -I -B -S code/mixplancheck.py 12 cut "$r/mixplan12_cut.txt" | cmp - "$r/mixcheck12_cut.txt"
@@ -436,7 +456,7 @@ python3 -I -B -S code/thinband.py | cmp - "$r/thinband.txt"
 
 5. **有限筛和外推。** 即便将前缀再翻一倍也不能直接枚举至 $2^{256}$，远段大共同指标的无穷和更无法这样核实。现有估计不足以报告 B 档，也没有 D 档所需的超支证据。
 
-6. **只保留历史总能量。** 在 [PAIRFLOW (3404)](PAIRFLOW.md) 的扩大表中，即使只计有限桥段、顶的一次幂，保留五颗素数的筛、凸截断，且把能量限到 .04，[PAIRCAP (3420)](PAIRCAP.md) 给出的可行动作仍使平方奖励至少 .010589738948466307，已超过 (3337) 的整笔平方余量。两份独立整数下和单独过线。这否定的是此扩大表作为唯一上界的用法，不对真素数给出下界。
+6. **只保留历史总能量。** 在 [PAIRFLOW (3404)](PAIRFLOW.md) 的扩大表中，即使只计有限桥段、顶的一次幂，保留五颗素数的筛、凸截断，且把能量限到 .04，[PAIRCAP (3420)](PAIRCAP.md) 给出的可行动作仍使平方奖励至少 .010589738948466307，已超过 (3507) 的整笔平方余量。两份独立整数下和单独过线。这否定的是此扩大表作为唯一上界的用法，不对真素数给出下界。
 
    [FIRSTSIEVE (3486)–(3491)](FIRSTSIEVE.md) 换成逐个保留首次筛掉位置的同余条件，补款只需在共同约数上记录至多两个素数。只对 (3185) 的 10 列活跃零型、每颗 $1/C$ 权，$97<q<2^{24}$，粗格平方上界从 .167091 降至 .127469。[RESCURVE (3496)](RESCURVE.md) 另用共同约数的条件质量，在同一格降到 .121485。把原方法的长度步长缩小为三分之一可降至 .115652，合并两种条件分带后为 .111807。仍不足以支付该部分。这里的上界和上述扩大表的下界针对不同的筛与不同的核，不能相减。
 
@@ -458,14 +478,14 @@ Lane / sub-task / target: A / (12) 前缀与未付方向 / N-COND
 Headline (one sentence): (12) 可从 (2664) 的真阶门槛 .101267939787 或 (336) 的四列输入分别推出。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): 在下列两条假设下，原 (12) 所有有限新集在全体历史上平方价格 <1/25，从而 (N) 成立。前缀平方价本身 ≤.001387453491079992，无须两条假设。只在第一条假设下有形式表的方法障碍 (338)。另加 (463)–(464)、(473) 仍有相同 $t_c$ 及 (338)。非零型允许 RATIOPRICE §3 的全 $C$ 区间。 另一独立充分条件为 REPORT (2664)。在同一 GRH 加该条件下，(12) 中新并集的实际加权平方和在任意有限面板上小于 1/25，故有 (N)。 在同一逐字 GRH 下可将 (2664) 放宽为 REPORT (2743a)。 (2998) 与 (2743a) 同左端。 (3337) 可替代 (2998)，为本报告采用的额外输入。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另需对每个 $c=00,01,10,11$ 和每个整数 $n\ge39$，按 BLEND §1 的 (334)–(335) 对 $2^{39}<p\le2^n$ 的全部惰性素数，存在有理数 $0\le u_{ip}\le\chi_{ip}$ 使 $5L+\sqrt{\sum_q\min\{G_q,M_{0q}+Z'_q+2\sqrt{Z_qB_{0q}}+B_{0q}\}}\le t_c$，按上述顺序取 $\mathbf t=(.1829,.1700,.1608,.1647)$。允许将 (463)–(464) 的类型也置为 0，参数逐行用 KERNELPRICE §1，其中 $j\ge39$ 且 $D>300001$。还可同时取 RATIOPRICE §1 中 $\lfloor\lg D\rfloor\ge128$ 且每个 $(D,t)$ 组满足 (473) 的任一额外集合，置相应标志为 0。 对这一替代版只取前述逐字 GRH，另要求对 p≡3 mod 4 的全部素数，按 REPORT §3.1.1 逐项定义的 $\sqrt{\mathfrak G_{\rm ax}}+\mathfrak R_{\rm cut}\le.101267939787$，即 (1875) 在 $(2^{41},2^{256}]$ 全部有序对的和开根，加 (2493) 在 $p>2^{256}$ 的非负单和。无需同时假设 (336)。 放宽版只另需 (2743a)，即 √G_ax+R_cut−5∑_{p>2^256}κ_q I(r)L_j(C)/M≤.101304189611，L_j(C)=C·1_{X^{1/6}<C≤X^{β(j)}}，β(j) 取 1/6 与 ENVELOPE §3 第五列除以 10^5 的所有 J≤j 值之最大者。 (2998) 版只在同一 GRH 外另假设对 (2743a) 的完全相同真阶、素数和权有 √G_ax+R_cut−5∑_{p>2^256}κ_q I(r)L_j(C)/M≤.101430127144。 (3337) 版在同一 GRH 外只假设对 (2743a) 完全相同的真阶、素数和权有 √G_ax+R_cut−5∑_{p>2^256}κ_q I(r)L_j(C)/M≤.101473512206。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10、P208 及 P-NTAIL-360，P-GRH-03、13、25、30、43、47、55、65、81、85、89、91–98。 替代版另用 P-GRH-126 (2493)、(2511)–(2512)、(2522)、(2541)、(2617)，P-GRH-32 (2613a)，P-GRH-127 FRONT §6.12。 P-GRH-126 (2744)–(2752)。 P-GRH-127 FRONT §6.17 与 P-GRH-126 MIXPLAN 14_cut。 P-GRH-127 FRONT §6.18、P-GRH-126 MIXPLAN 15_cut。
-Proof location (section numbers of this report): BLEND.md §§1–4，KERNELPRICE.md §§1–5，RATIOPRICE.md §§1–4。 REPORT.md §§3.1–4.1，旧 (336) 的详细链见 DETAILS.md §§3.2、4.1。 REPORT §3.1.2、§4.1 及 ENVELOPE §§1–4。 REPORT §4.1 最后一段。 REPORT §3.1.2、§4.1 的 (3337) 段。
+Exact statement(s): 在下列两条假设下，原 (12) 所有有限新集在全体历史上平方价格 <1/25，从而 (N) 成立。前缀平方价本身 ≤.001387453491079992，无须两条假设。只在第一条假设下有形式表的方法障碍 (338)。另加 (463)–(464)、(473) 仍有相同 $t_c$ 及 (338)。非零型允许 RATIOPRICE §3 的全 $C$ 区间。 另一独立充分条件为 REPORT (2664)。在同一 GRH 加该条件下，(12) 中新并集的实际加权平方和在任意有限面板上小于 1/25，故有 (N)。 在同一逐字 GRH 下可将 (2664) 放宽为 REPORT (2743a)。 (2998) 与 (2743a) 同左端。 (3337) 可替代 (2998)，进一步用 (3507) 替代 (3337)，为本报告采用的额外输入。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另需对每个 $c=00,01,10,11$ 和每个整数 $n\ge39$，按 BLEND §1 的 (334)–(335) 对 $2^{39}<p\le2^n$ 的全部惰性素数，存在有理数 $0\le u_{ip}\le\chi_{ip}$ 使 $5L+\sqrt{\sum_q\min\{G_q,M_{0q}+Z'_q+2\sqrt{Z_qB_{0q}}+B_{0q}\}}\le t_c$，按上述顺序取 $\mathbf t=(.1829,.1700,.1608,.1647)$。允许将 (463)–(464) 的类型也置为 0，参数逐行用 KERNELPRICE §1，其中 $j\ge39$ 且 $D>300001$。还可同时取 RATIOPRICE §1 中 $\lfloor\lg D\rfloor\ge128$ 且每个 $(D,t)$ 组满足 (473) 的任一额外集合，置相应标志为 0。 对这一替代版只取前述逐字 GRH，另要求对 p≡3 mod 4 的全部素数，按 REPORT §3.1.1 逐项定义的 $\sqrt{\mathfrak G_{\rm ax}}+\mathfrak R_{\rm cut}\le.101267939787$，即 (1875) 在 $(2^{41},2^{256}]$ 全部有序对的和开根，加 (2493) 在 $p>2^{256}$ 的非负单和。无需同时假设 (336)。 放宽版只另需 (2743a)，即 √G_ax+R_cut−5∑_{p>2^256}κ_q I(r)L_j(C)/M≤.101304189611，L_j(C)=C·1_{X^{1/6}<C≤X^{β(j)}}，β(j) 取 1/6 与 ENVELOPE §3 第五列除以 10^5 的所有 J≤j 值之最大者。 (2998) 版只在同一 GRH 外另假设对 (2743a) 的完全相同真阶、素数和权有 √G_ax+R_cut−5∑_{p>2^256}κ_q I(r)L_j(C)/M≤.101430127144。 (3337) 版在同一 GRH 外只假设对 (2743a) 完全相同的真阶、素数和权有 √G_ax+R_cut−5∑_{p>2^256}κ_q I(r)L_j(C)/M≤.101473512206。 主结论 (3507) 版只在同一 GRH 外假设对 (2743a) 完全相同的真阶、素数和权有 √G_ax+R_cut−5∑_{p>2^256}κ_q I(r)L_j(C)/M≤.101495495339。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10、P208 及 P-NTAIL-360，P-GRH-03、13、25、30、43、47、55、65、81、85、89、91–98。 替代版另用 P-GRH-126 (2493)、(2511)–(2512)、(2522)、(2541)、(2617)，P-GRH-32 (2613a)，P-GRH-127 FRONT §6.12。 P-GRH-126 (2744)–(2752)。 P-GRH-127 FRONT §6.17 与 P-GRH-126 MIXPLAN 14_cut。 P-GRH-127 FRONT §6.18、P-GRH-126 MIXPLAN 15_cut。 P-GRH-127 FRONT §6.20、P-GRH-126 MIXPLAN 16_cut。
+Proof location (section numbers of this report): BLEND.md §§1–4，KERNELPRICE.md §§1–5，RATIOPRICE.md §§1–4。 REPORT.md §§3.1–4.1，旧 (336) 的详细链见 DETAILS.md §§3.2、4.1。 REPORT §3.1.2、§4.1 及 ENVELOPE §§1–4。 REPORT §4.1 最后一段。 REPORT §3.1.2、§4.1 的 (3337) 段。 REPORT §3.1.2、§4.1 的 (3507) 段。
 Most fragile step: 先固定同一实际目标和全体历史，逐轮取两种上界的较小值。前缀的分组上界可以重叠，平方总价只能用一次。
-Numerical checks done (what, code location, result): code/orient.py、code/blend.py，9581 轮 2118791260 颗的 G 分子一致，前缀 10575634156 颗四种 parity 全部通过 (337) 与本表 $t_c$ 的比较。code/kernelprice.py 核 32 行乘积，kernelcheck.py 核 10208 个主子式和 10438 个共同阶项。ratioprice.py 核 333 个阶比窗与 42 个端点。 code/mixplancheck.py 12 cut 核四列四种方案，m=0 的最小严格余量 ≥2279·10^-18。 envelope.py 及 checkenvelope.py 复核 27 行有效起点及另外 3 行临界参数。 14_cut 四列 m=0 余量至少 35757·10^-18。statement.py 检查 (2998)、(2999)。 15_cut 的 m=0 四列严格余量至少 207618·10^-18，statement.py 核 (3337) 以及 (3338) 的公式。
+Numerical checks done (what, code location, result): code/orient.py、code/blend.py，9581 轮 2118791260 颗的 G 分子一致，前缀 10575634156 颗四种 parity 全部通过 (337) 与本表 $t_c$ 的比较。code/kernelprice.py 核 32 行乘积，kernelcheck.py 核 10208 个主子式和 10438 个共同阶项。ratioprice.py 核 333 个阶比窗与 42 个端点。 code/mixplancheck.py 12 cut 核四列四种方案，m=0 的最小严格余量 ≥2279·10^-18。 envelope.py 及 checkenvelope.py 复核 27 行有效起点及另外 3 行临界参数。 14_cut 四列 m=0 余量至少 35757·10^-18。statement.py 检查 (2998)、(2999)。 15_cut 的 m=0 四列严格余量至少 207618·10^-18，statement.py 核 (3337) 以及 (3338) 的公式。 16_cut 的 m=0 四列严格余量至少 197302·10^-18，statement.py 核 (3507)–(3508)。
 What this does NOT show: (336) 尚未在全部真素数上证明。(338) 只涉及形式底数，不能推出 GRH 对真底数不蕴涵 (336)。 (2664) 的两项没有完成上界，不能推出 T。
-Inputs still missing for the target: 证明 $\mathbf S_{\rm GRH}(\mathbf t)$ 或给出更强的目标费用估计。 替代版缺 (2664)，或可改证 (2660)。 可改证 (2743a)。 可改证 (2998)。 放宽至 (3337) 仍未证。
+Inputs still missing for the target: 证明 $\mathbf S_{\rm GRH}(\mathbf t)$ 或给出更强的目标费用估计。 替代版缺 (2664)，或可改证 (2660)。 可改证 (2743a)。 可改证 (2998)。 放宽至 (3337) 仍未证。 当前条件 (3507) 的算术左端未证。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 对未付共同指标和方向控制联合分裂的加权和，特别检查大 C 上多重同向集中。
 === END CARD ===

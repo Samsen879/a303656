@@ -86,7 +86,7 @@ paid = F(6,2**44) + sum(F(1,2**i) for i in (55,79,48,54,60))
 assert F(num) + paid < base + t - F(uniform) == F('.101473512206650')
 sa = fields('code/receipts/stairaudit15.txt')
 assert sa[-1] == ['PASS'] and len(sa)==8
-stair = Path('STAIRCREDIT.md').read_text().split('## 6. 加入第 14 片签名')[1]
+stair = Path('STAIRCREDIT.md').read_text().split('## 6. 加入第 14 片签名')[1].split('## 7.')[0]
 for c,row in enumerate(sa[1:5]):
     a,b = read_row(stair,format(c,'02b'))
     assert row[:6]==['col','plans','allowance','x1e12','margin','x1e18']
@@ -97,4 +97,25 @@ assert int(free*10**15)==int(sa[-2][-2])==101363303428571 < free*10**15
 base,refund = re.findall(r'\\longmapsto\\ (\.\d+)',stair)
 assert free-F('.000000106')>F(base)==F('.101363197428')==F(refund)-F('.000001845')/2
 print('15_cut',num,'stair x1e15',sa[-2][-2],'base',base,'refund',refund)
+latest = verified('16_cut')
+num, = re.findall(r'\\le (\.\d+) \.\\quad\}\s*\\tag\{3507\}', doc)
+base = min(latest[c,0][0] for c in range(4))
+assert [latest[c,0][1] for c in range(4)] == [197302,301721,773357,433574]
+assert base == F('.101459245515') and F(num) == F('.101495495339')
+paid = F(6,2**44) + sum(F(1,2**i) for i in (55,79,48,54,60))
+assert F(num) + paid < base + t - F(uniform) == F('.101495495339650')
+sa = fields('code/receipts/stairaudit16.txt')
+assert sa[-1] == ['PASS'] and len(sa)==8
+stair = Path('STAIRCREDIT.md').read_text().split('## 7. 加入第 15 片签名')[1]
+for c,row in enumerate(sa[1:5]):
+    a,b = read_row(stair,format(c,'02b'))
+    assert row[:6]==['col','plans','allowance','x1e12','margin','x1e18']
+    assert list(map(int,row[6:])) == [c,2,F(a)*10**12,int(b)] and int(b)>0
+adj = min(F(int(row[-2]),10**12) for row in sa[1:5])
+free = adj+t-F(uniform)-F('.000018382353')-F(5,4096*255)-F('.0000544')-F('.000006')
+assert int(free*10**15)==int(sa[-2][-2])==101385282522571 < free*10**15
+base,refund = re.findall(r'\\longmapsto\\ (\.\d+)',stair)
+assert free-F('.000000106')>F(base)==F('.101385176522')==F(refund)-F('.000001845')/2
+print('16_cut',num,'stair x1e15',sa[-2][-2],'base',base,'refund',refund)
+assert free-F('.000000106')-F(base)>F(571,10**15)>F(1,2**800)
 print('PASS')
