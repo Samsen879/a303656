@@ -720,3 +720,41 @@ for n in 1024 1536 2048 2560 3072 3584 4096 4608;do
   python3 -I -B -S code/newcheck.py "$k" | cmp - "code/receipts/front_$k.txt"
 done
 ~~~
+
+### 6.16 至 $10\cdot2^{40}$ 的完整前缀（P-GRH-127 续，CONDITIONAL）
+
+取 [FOLD §§4.9–4.10](FOLD.md) 第 5120 块为右开块号，完整计数 $189627829046$ 颗。第 0、1 片全体 94014 颗逐颗核 fibrekit，签名仍在前 1024 块取到第 12 片。下表数值前缀无条件。用 §§6.9、6.11 的同一条件，在原 (336) 的同一历史和目标量词下取任一整数 $n\ge44$，对 $10\cdot 2^{40}<p\le2^n$，以下任一整列配合对应付款仍然充分。GRH 清单与 §6.11 相同，特别是 (1155) 使用 NEWBANDS §§1–4 的两族 $(Cd,C,C),(\ell d,\ell,1),(\ell d,1,\ell),(u,u,1),(u,1,u)$ 和第一族 $(1,1,1)$，其余按 BLEND §2 原清单。
+
+|parity|前缀平方上界|(550a) 的 $t_c$|(1155) 的 $t_c$|总上界|
+|---|---:|---:|---:|---:|
+|00|.001957536257559|.15366271|.15456912|.199999998524469|
+|01|.003350216473084|.14019393|.14110034|.199999995428520|
+|10|.004440209877627|.13151230|.13241871|.199999996530544|
+|11|.003900446018643|.13566165|.13656806|.199999999857416|
+
+第 11 片止的 (1155) 四列依次为 $.15456236,.14090379,.13219676,.13636020$。本表数值用于 (336)，不直接更换 (1610) 或 (2540) 的分界。第 4608 至 5120 块有 32 个子批，与上组的 29 个子批各自用三角不等式。新组仅保留前五片，其余片仍由全计数时的上界承担。相邻整表的平方上界之差不能读成精确增量。
+
+~~~sh
+set -euo pipefail
+for r in '3 13' '17 31';do
+  bash code/selplus.sh 5120 $r
+  bash code/topsel.sh 5120 $r
+done
+cmp .work/selplus_5120_3_13.rows.csv .work/selplus_5120_17_31.rows.csv
+for k in selplus topsel;do
+  for r in 3_13 17_31;do
+    f="${k}_5120_${r}.csv"
+    cmp ".work/$f" "code/receipts/$f"
+  done
+done
+python3 -I -B -S code/front.py direct 5120 | cmp - code/receipts/selplus_5120.txt
+for mode in check price bands;do
+  python3 -I -B -S code/topsel.py 5120 "$mode" | cmp - "code/receipts/topsel_5120_${mode}.txt"
+done
+for r in 12 13;do
+  k="5120_4_$r"
+  python3 -I -B -S code/polarprice.py 5120 4 "$r" sign | cmp - "code/receipts/signprice_$k.txt"
+  python3 -I -B -S code/newcheck.py "$k" | cmp - "code/receipts/front_$k.txt"
+done
+python3 -I -B -S code/puregram.py 5120 | cmp - code/receipts/puregram_5120.txt
+~~~
