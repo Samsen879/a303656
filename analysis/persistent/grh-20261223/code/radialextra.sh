@@ -1,8 +1,8 @@
 #!/bin/bash
-# In this directory: bash code/radialextra.sh 2 (also 1 and 3).
+# In this directory: bash code/radialextra.sh 2 (also 1, 3 and 4).
 set -euo pipefail
 s=$1
-case "$s" in 1|2|3) ;; *)exit 2 ;; esac
+case "$s" in 1|2|3|4) ;; *)exit 2 ;; esac
 export TMPDIR="$PWD/.work"
 mkdir -p .work
 p=.work/radialextra_$s

@@ -1,4 +1,4 @@
-// Here: bash code/radialextra.sh 2 (also 1 and 3).
+// Here: bash code/radialextra.sh 2 (also 1, 3 and 4).
 // Lower one-residue and upper two-residue masses of the short factor.
 #include <algorithm>
 #include <cstdint>
@@ -29,7 +29,7 @@ struct Extra{
         loss((N+1)*R),covered(loss.size()),singles(loss.size()),pairs((N+1)*R0){}
     bool pass(int a,int r){
         int y=2*a+1,x=2*(y%3==1)+(y%5==2||y%5==3);
-        return gcd(y,r)==1&&__builtin_parity(unsigned(x&s));
+        return gcd(y,r)==1&&(s==4||__builtin_parity(unsigned(x&s)));
     }
     template<bool upper> V transform(int d){
         int r=upper?R0:R,K=r*d;ck(gcd(r,d)==1&&R%r==0&&Wide(N+1)*K<INT32_MAX);
@@ -107,6 +107,6 @@ struct Extra{
 };
 int main(int argc,char**argv){
     ck(argc==4);int s=stoi(argv[1]),test=stoi(argv[2]);
-    ck(s>=1&&s<=3&&(test==0||test==1));
+    ck(s>=1&&s<=4&&(test==0||test==1));
     Extra x(s,test);x.run(argv[3]);
 }

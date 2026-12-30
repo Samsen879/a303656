@@ -29,7 +29,7 @@ void certify(int s,int d,bool upper,istream& f){
     Grid w(N+1,vector<U>(r));vector<bool> ok(r);
     for(int a=0;a<R;a++){
         int v=2*a+1;
-        bool pass=gcd(v,R)==1&&(((s>>1)&(v%3==1))^((s&1)&(v%5==2||v%5==3)));
+        bool pass=gcd(v,R)==1&&(s==4||(((s>>1)&(v%3==1))^((s&1)&(v%5==2||v%5==3))));
         if(pass){w[0][a*d+1]=S;ok[a*d+1]=true;}
     }
     U err=0;
@@ -81,7 +81,11 @@ void certify(int s,int d,bool upper,istream& f){
 }
 int main(){
     cout<<"s d cells positive ceil gap x2^54 independent error\n";
+    #ifdef RADIAL_MEAN
+    for(int s=4;s<=4;s++){
+#else
     for(int s=1;s<=3;s++){
+#endif
         ifstream f(".work/radialextra_"+to_string(s)+".test");
         auto v=fields(f,"extra");
         check(v==vector<long long>{s,105,15,23,4,48,1<<28});

@@ -12,7 +12,11 @@
 using namespace std;
 using U=uint64_t;
 using D=unsigned __int128;
+#ifdef MEAN_TRIAL
+constexpr int R=105, countD=28;
+#else
 constexpr int R=15015, countD=28;
+#endif
 constexpr U unit=U(1)<<52;
 static string show(D n){
     string s;do{s+=char('0'+(n%10));n/=10;}while(n);
@@ -82,10 +86,20 @@ struct Block{
     }
     void advance(int p){
         int m=(n+1)*cells;
+#ifdef RADIAL_MEAN
+        if(R%p==0){
+            check(W==R&&p<=13);
+            for(int j=0;j<m;j++)t[j]+=(j%p? (4*g[j]+2)/3:g[j]);
+            return;
+        }
+#endif
         if(p<=31)for(int j=0;j<m;j++)t[j]+=(4*g[j]+2)/3;
         else for(int j=0;j<m;j++)t[j]+=2*g[j];
     }
 };
+#ifdef RADIAL_MEAN
+#include "radialmean.hpp"
+#endif
 int main(int argc,char**argv){
     check(argc==3);
     int s=stoi(argv[1]),small=stoi(argv[2]);
@@ -93,6 +107,10 @@ int main(int argc,char**argv){
     int Q=small?137:30000000,u=small?3:20,L=small?9:40;
     array<int,4> cuts=small?array<int,4>{13,17,23,31}:array<int,4>{2500,50000,1300000,7000000};
     array<int,4> lost{13,11,7,5};
+#ifdef RADIAL_MEAN
+    check(s>=4&&bool(small)==(R==105));
+    if(small){cuts={31,43,109,1000};lost={7,5,3,1};}
+#endif
     array<int,countD> floors{};
     for(int i=0;i<countD;i++)floors[i]=L*u-bits(2*i+1,u)+1;
     Block a(R,L*u);
@@ -137,6 +155,9 @@ int main(int argc,char**argv){
             }
         }
         a.advance(p);
+#ifdef RADIAL_MEAN
+        if(p==(small?23:97))subtract_extra(a,s,u,small);
+#endif
     }
     cerr<<"end "<<Q<<" cells "<<a.cells<<" ops "<<ops<<" CPU "<<double(clock())/CLOCKS_PER_SEC<<"\n";
     cout<<"# "<<s<<" "<<Q<<" "<<u<<" "<<L<<" "<<R<<" "<<count<<" "<<used<<" "<<unit<<" "<<ops;
