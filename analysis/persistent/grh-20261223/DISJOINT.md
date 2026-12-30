@@ -316,3 +316,23 @@ verify_mask_slice 14 8-9-10-11-12-13-14
 verify_mask_slice 15 8-9-10-11-12-13-14-15
 verify_mask_slice 16 8-9-10-11-12-13-14-15-16
 ~~~
+
+### 8.3 用前 13 个签名片重定价（P-GRH-84 续，FINITE COMPUTATION）
+
+保留 §8.2 的全部搭档批和短倍数核验。前 1024 块采用 [FRONT §6.15](FRONT.md)，即签名取到编号 12。上端 $9\cdot2^{40}$，下表为 (2571) 的完整前缀平方上界，四项均以 $10^{-21}$ 为单位。重新从整数表逐片合计，检查所有自项与跨段三角估计。
+
+|签名片数|矩阵片|00|01|10|11|
+|---:|---|---:|---:|---:|---:|
+|13|8–16|717720955395735267|1680749693032619507|2561532329090698327|2140479432117546807|
+
+~~~sh
+set -euo pipefail
+python3 -I -B -S code/grantfront.py 13 | cmp - code/receipts/grantfront13.txt
+verify_sign_matrix() {
+  local k="$1"
+  shift
+  python3 -I -B -S code/grantfront.py "$@" | cmp - "code/receipts/grantfront$k.txt"
+  python3 -I -B -S code/grantcheck.py "$@" | cmp - "code/receipts/grantcheck$k.txt"
+}
+verify_sign_matrix 13_8-9-10-11-12-13-14-15-16 13 8 9 10 11 12 13 14 15 16
+~~~
