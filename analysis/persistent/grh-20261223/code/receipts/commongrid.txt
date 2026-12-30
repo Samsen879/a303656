@@ -1,0 +1,17 @@
+constants (5504),(5513)-(5516),(5520)-(5526),(5533)-(5537),(5544)-(5564) OK
+translated tuples {'positions': 11991, 'survivors': 1575, 'tests': 21, 'weights': 304, 'omit': 48}
+actual triple 669611 (1339223, 4017667, 41515883) theta 0 e (230136, 84994, 158052) a,b,N 47 299 22
+actual triple 2727173 (5454347, 38180423, 332715107) theta 1 e (124425, 1099487, 1771083) a,b,N 500 571 -166
+projective comparisons {'agreements_0': 426996, 'agreements_1': 88704, 'agreements_2': 418260, 'evaluations': 12660, 'maps': 1776}
+three-prime Jacobi {'positions': 48, 'products': 192, 'both': 48, 'one': 24, 'neither': 24}
+disjoint groups {'graphs': 3072, 'edge_count': 30720}
+lifted short relations {'leader_sets': 1544, 'collisions': 78240, 'disjoint_pairs': 70860}
+marker averaging {'instances': 1250, 'multi_round': 302, 'removed': 14865, 'empty': 1072}
+concentration and pair charging {'values': 12503, 'scales': 198}
+projected powers {'records': 944, 'shared_factor': 124, 'parameters': 3179, 'pairs': 1398, 'equal': 31, 'equal_varying_order': 31}
+equal projected pair 73 16994417 11 e 240 split 19 [8, 1]
+equal projected pair 89 450307 1 e 13 split 11 [10, 5]
+actual two-by-two {'prime_checks': 30, 'readable': 13, 'integer_zero': 9} [[220792253456251, 662376760368751], [536765106915451, 1610295320746351]]
+four-prime Jacobi {'pair_shifts': 12, 'pass': 9, 'fail': 3}
+common directions and CRT carries {'tables': 14641, 'common_at_least_two': 14185, 'uncut_rectangles': 51975, 'nonzero_carry': 21600, 'median_cuts': 5775}
+shared offsets {'offset_sets': 45, 'triple_integers': 6090}
