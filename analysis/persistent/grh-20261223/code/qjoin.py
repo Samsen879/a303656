@@ -134,7 +134,7 @@ def pair(v,M,a,b):
             ans+=2*ceilroot((g-M[i][j])*(h-M[j][i]))
     return F(ans,S)
 def main(N,active,check,precise=False):
-    assert len(active)==len(set(active)) and all(8<=s<=25 for s in active)
+    assert len(active)==len(set(active)) and all(8<=s<=26 for s in active)
     spans,edge=ranges(N)
     lo,hi,save=check_low(spans)
     # At s=0,1 the subtraction keeps cross terms with the old range.

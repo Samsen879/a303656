@@ -92,16 +92,16 @@ int main(int argc,char**argv){
     build();
     int a=stoi(argv[1]),b=stoi(argv[2]),c=stoi(argv[3]),d=stoi(argv[4]);
     must(a%2==0&&b%2==0&&a>=4&&c>W);
-    must(c<d&&d<=1000001);
+    must(c<d&&d<=2000001);
     auto first=lower_bound(primes,primes+npr,c);
     auto last=lower_bound(first,primes+npr,d);
     int count=int(last-first);
-    must(count>0&&count<=(c>=500001?512:64));
+    must(count>0&&count<=(c>=1000001?1024:c>=500001?512:64));
 #ifdef GRANT_SIEVE
     wheel.prepare(a,b);
 #endif
     Scan run;
-    // The rejection mask has 64 bits. Aggregation over at most eight
+    // The rejection mask has 64 bits. Aggregation over at most sixteen
     // consecutive packets happens BEFORE rounding the output mantissas.
     Packet S;
     for(int off=0;off<count;off+=64) {
