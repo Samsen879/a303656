@@ -185,6 +185,9 @@ assert F(2,2**64)+F(1,2**75)+F(1,2**63)<F(1,2**60)
 total=cutcost+F(1,2**60)
 assert total<F(242000,10**18)
 assert min(ss)-total>F(181770,10**18)
-assert (Path('code/receipts/commonpair.txt').read_text().splitlines()[-1].endswith('integer tail checks 24'))
+pdata=Path('code/receipts/commonpair.txt').read_text().splitlines()
+assert sum(line.endswith('integer tail checks 24') for line in pdata)==1
+assert pdata[-1]=='(3964) groups 20 atoms 4612 true smooth projections 19794 direct line counts 15850'
+assert F(2,2**64)+sum(F(1,2**i) for i in (75,63,70,100))<F(1,2**60)
 print('common-index cut',pairlim,'rounded slack net floor x1e18',int(10**18*(min(ss)-total)))
 print('PASS')
