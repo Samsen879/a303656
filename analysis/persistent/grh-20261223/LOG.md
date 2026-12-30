@@ -1757,3 +1757,6 @@ sha256sum -c code/receipts/worklarge.sha256
 - 04:29　5232–5248 计 571675069 颗，低五片 221675 颗，累计从 5120 块起间距压缩的确定节约下界 1144821621223·10^-18。16 文件和边缘流的 SHA 均重核，峰值 2080880 KiB，墙钟 4325.4 秒。尚不将未合计的段计入已付前缀。
 
 - 04:29　5248–5264 计 571615043 颗，低五片 221279 颗，累计从 5120 块起间距压缩的确定节约下界 1469618671788·10^-18。16 文件和边缘流的 SHA 均重核，峰值 2080596 KiB，墙钟 4107.88 秒。尚不将未合计的段计入已付前缀。
+
+- 04:30–04:35　按 (2961) 的等式逐约数核算时发现新脚本 anglediagonal.py 初版调用 fibrekit.top_prime_power。这个函数是所有极大素数幂中的数值最大者，这里须先取 top_prime 的 q 再取 D 中完整 q 幂。审计本目录同名调用，signenergy.py 小样本也应修正，改变 r 的是 p=127,271,379。singletrace.py 只拿最大值做上界且另核 r%q，正确。正式 orient.cpp:159–160 按 q 逐次相除，无此问题。改正两个样本脚本后重放 signenergy 两次，与原收据逐字一致，未动冻结结果。
+- 04:35–04:36　重放 test_fibrekit.py 时我漏加 -B，执行 python3 -I ../../wave4/tools/test_fibrekit.py 自动在本目录外写了 analysis/wave4/tools/__pycache__/fibrekit.cpython-312.pyc。git check-ignore -v 确认 .gitignore 第 2 行已忽略，没有修改或删除缓存，也不提交它。此后所有 Python 执行继续用 -B，并给命令包装加漏用 -B 的检查和默认禁止写 bytecode。

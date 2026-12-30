@@ -46,7 +46,8 @@ def subgroups(p):
 def example(p):
     h,g=fk.periods(p);n=gcd(h,g);D=lcm(h,g)
     k=D//n;C=(p-1)//(2*D)
-    Q=fk.top_prime_power(p);r=D//Q
+    q=fk.top_prime(p);Q=q**fk.factorize(D)[q];r=D//Q
+    assert r%q and all(t<q for t in fk.factorize(r))
     assert Q*2<=p-1 and Q%2==1
     J={};phi={}
     for e in ds(D):
