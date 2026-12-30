@@ -362,6 +362,7 @@ verify_mask_slice 23 8-9-10-11-12-13-14-15-16-17-18-19-20-21-22-23
 set -euo pipefail
 python3 -I -B -S code/grantfront.py 13 | cmp - code/receipts/grantfront13.txt
 python3 -I -B -S code/grantfront.py 14 | cmp - code/receipts/grantfront14.txt
+python3 -I -B -S code/grantfront.py 15 | cmp - code/receipts/grantfront15.txt
 verify_sign_matrix() {
   local k="$1"
   shift
