@@ -1,0 +1,39 @@
+prefix 7 2 193
+dimensions [(3, 1213), (5, 723), (7, 515)]
+states [(3, 1), (5, 1185), (7, 227051)]
+upper and free lower x1e30 363185074510687675925213 363185845898559757370150 saved down 771387872081444937 ratio e-12 2123948
+quantile upper x1e30 363185108810894801870729 saved down 737087664955499422
+PASS
+prefix 7 1 14
+dimensions [(3, 85), (7, 55)]
+states [(3, 1), (7, 63)]
+upper and free lower x1e30 4331020613224687780492 4331020613861602034294 saved down 636914253803 ratio e-12 147
+quantile upper x1e30 4331020613307053947411 saved down 554548086884
+PASS
+prefix 7 3 179
+dimensions [(3, 1074), (5, 723), (7, 470)]
+states [(3, 1), (5, 1074), (7, 181469)]
+upper and free lower x1e30 358848598192691647407112 358849365145750504137405 saved down 766953058856730293 ratio e-12 2137256
+quantile upper x1e30 358848629347658907214477 saved down 735798091596922928
+PASS
+extra SHA256 02e0472a17b961c886d0c7e8fea4e0cf9d3a1d9e8d3291b166cd0e1d53220dd0
+extra 7 2 31
+dimensions [(3, 240), (5, 143), (7, 159)]
+states [(3, 1), (5, 239), (7, 4742)]
+upper and free lower x1e30 752375567667973203 752375567667988398 saved down 15196 ratio e-12 0
+quantile upper x1e30 752375567667973269 saved down 15130
+PASS
+extra SHA256 02e0472a17b961c886d0c7e8fea4e0cf9d3a1d9e8d3291b166cd0e1d53220dd0
+extra 7 1 3
+dimensions [(3, 7), (7, 7)]
+states [(3, 1), (7, 6)]
+upper and free lower x1e30 23603827883174865 23603827883174864 saved down 0 ratio e-12 0
+quantile upper x1e30 23603827883174865 saved down 0
+PASS
+extra SHA256 02e0472a17b961c886d0c7e8fea4e0cf9d3a1d9e8d3291b166cd0e1d53220dd0
+extra 7 3 28
+dimensions [(3, 190), (5, 143), (7, 138)]
+states [(3, 1), (5, 189), (7, 3001)]
+upper and free lower x1e30 728771738519954929 728771738519970103 saved down 15174 ratio e-12 0
+quantile upper x1e30 728771738519954976 saved down 15127
+PASS
