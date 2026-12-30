@@ -36,6 +36,17 @@ assert len(bands) == 12 and bands == list(zip(
 assert bands[0][0] == 256 and all(v > 0 for j, v in bands)
 assert all(x[0] < y[0] for x,y in zip(bands,bands[1:]))
 print('z', *[v for j,v in bands])
+current=doc
+assert doc.count("$$")%2==0
+for stem in ("CORRECTION","TRIANGLE47","SCALEDCHAIN","INDEXHOLDER","DESCENDCOST"):
+    checkdoc=Path(stem+".md").read_text()
+    assert assumption in checkdoc.splitlines() and checkdoc.count("$$")%2==0
+# The historical numbers are arithmetic inputs for the revised calculation.
+# No unscaled analytic inequality is inferred from those checks.
+doc = Path("ARCHIVE3507.md").read_text()
+assert '数值归约已撤回' in doc and assumption in doc.splitlines()
+assert read_row(current,'分界')==read_row(doc,'分界')
+assert read_row(current,'$1000z$')==read_row(doc,'$1000z$')
 early = verified('12_cut')
 uniform, = re.findall(r'\\le (\.\d+) \.\\qquad\}\s*\\tag\{2664\}',doc)
 assert F(uniform) == min(early[c,0][0] for c in range(4))
@@ -118,4 +129,22 @@ base,refund = re.findall(r'\\longmapsto\\ (\.\d+)',stair)
 assert free-F('.000000106')>F(base)==F('.101385176522')==F(refund)-F('.000001845')/2
 print('16_cut',num,'stair x1e15',sa[-2][-2],'base',base,'refund',refund)
 assert free-F('.000000106')-F(base)>F(571,10**15)>F(1,2**800)
+tri = fields("code/receipts/triangle47.txt")
+assert tri[2]==["theta","99/100","PASS"] and tri[-1][-1]=="PASS"
+assert F(99,100)*max(F(int(a),10**9)/F(y) for a,y in
+                zip(tri[1][-4:],(".506",".35056","3.141","2.221"),strict=True))<1
+cert=fields("code/receipts/scaledchain.txt")
+assert cert[-1]==['PASS','20','strict','comparisons']
+row, = [r for r in cert if r[0]=='990/1000']
+lim, = re.findall(r'\\le (\.\d+) \.\\quad\}\s*\\tag\{3682\}', current)
+assert F(lim)==F('.101182810893')==F(int(row[-1]),10**12)
+slacks=[]
+for i in range(4):
+    c=format(i,'02b')
+    value,gap=read_row(current,c)
+    assert F(value)==F(int(row[2+i]),10**12) and int(gap)==int(row[7+i])
+    slacks.append(F(int(gap),10**18)+F(value)-F(lim))
+assert min(slacks)==F(747039,10**18)>F(650,10**15)>paid
+assert "(3682)" in current and "CORRECTION" in current
+print('corrected',lim,'slack x1e18',int(10**18*min(slacks)))
 print('PASS')

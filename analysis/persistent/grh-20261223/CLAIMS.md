@@ -1416,20 +1416,20 @@ Proposed next sub-task (at most 3 lines): 保留 (333) 的投影后对同一总�
 
 === RESULT CARD ===
 Claim ID: P-GRH-100
-Lane / sub-task / target: A / (12) 前缀与未付方向 / N-COND
-Headline (one sentence): (12) 可从 (2664) 的真阶门槛 .101267939787 或 (336) 的四列输入分别推出。
+Lane / sub-task / target: A / 原 (12) 的同历史归约 / N-COND
+Headline (one sentence): 在指定 GRH 下，(3682) 的真阶不等式足以推出原 (12) 和 (N)。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): 在下列两条假设下，原 (12) 所有有限新集在全体历史上平方价格 <1/25，从而 (N) 成立。前缀平方价本身 ≤.001387453491079992，无须两条假设。只在第一条假设下有形式表的方法障碍 (338)。另加 (463)–(464)、(473) 仍有相同 $t_c$ 及 (338)。非零型允许 RATIOPRICE §3 的全 $C$ 区间。 另一独立充分条件为 REPORT (2664)。在同一 GRH 加该条件下，(12) 中新并集的实际加权平方和在任意有限面板上小于 1/25，故有 (N)。 在同一逐字 GRH 下可将 (2664) 放宽为 REPORT (2743a)。 (2998) 与 (2743a) 同左端。 (3337) 可替代 (2998)，进一步用 (3507) 替代 (3337)，为本报告采用的额外输入。 换用 (3602) 后，(3507) 可以放宽到 (3610)，同一左端的限额 .101532720224。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另需对每个 $c=00,01,10,11$ 和每个整数 $n\ge39$，按 BLEND §1 的 (334)–(335) 对 $2^{39}<p\le2^n$ 的全部惰性素数，存在有理数 $0\le u_{ip}\le\chi_{ip}$ 使 $5L+\sqrt{\sum_q\min\{G_q,M_{0q}+Z'_q+2\sqrt{Z_qB_{0q}}+B_{0q}\}}\le t_c$，按上述顺序取 $\mathbf t=(.1829,.1700,.1608,.1647)$。允许将 (463)–(464) 的类型也置为 0，参数逐行用 KERNELPRICE §1，其中 $j\ge39$ 且 $D>300001$。还可同时取 RATIOPRICE §1 中 $\lfloor\lg D\rfloor\ge128$ 且每个 $(D,t)$ 组满足 (473) 的任一额外集合，置相应标志为 0。 对这一替代版只取前述逐字 GRH，另要求对 p≡3 mod 4 的全部素数，按 REPORT §3.1.1 逐项定义的 $\sqrt{\mathfrak G_{\rm ax}}+\mathfrak R_{\rm cut}\le.101267939787$，即 (1875) 在 $(2^{41},2^{256}]$ 全部有序对的和开根，加 (2493) 在 $p>2^{256}$ 的非负单和。无需同时假设 (336)。 放宽版只另需 (2743a)，即 √G_ax+R_cut−5∑_{p>2^256}κ_q I(r)L_j(C)/M≤.101304189611，L_j(C)=C·1_{X^{1/6}<C≤X^{β(j)}}，β(j) 取 1/6 与 ENVELOPE §3 第五列除以 10^5 的所有 J≤j 值之最大者。 (2998) 版只在同一 GRH 外另假设对 (2743a) 的完全相同真阶、素数和权有 √G_ax+R_cut−5∑_{p>2^256}κ_q I(r)L_j(C)/M≤.101430127144。 (3337) 版在同一 GRH 外只假设对 (2743a) 完全相同的真阶、素数和权有 √G_ax+R_cut−5∑_{p>2^256}κ_q I(r)L_j(C)/M≤.101473512206。 主结论 (3507) 版只在同一 GRH 外假设对 (2743a) 完全相同的真阶、素数和权有 √G_ax+R_cut−5∑_{p>2^256}κ_q I(r)L_j(C)/M≤.101495495339。 独立采用 (3610) 时，以其右端替换 (3507)，没有同时要求其它算术输入。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10、P208 及 P-NTAIL-360，P-GRH-03、13、25、30、43、47、55、65、81、85、89、91–98。 替代版另用 P-GRH-126 (2493)、(2511)–(2512)、(2522)、(2541)、(2617)，P-GRH-32 (2613a)，P-GRH-127 FRONT §6.12。 P-GRH-126 (2744)–(2752)。 P-GRH-127 FRONT §6.17 与 P-GRH-126 MIXPLAN 14_cut。 P-GRH-127 FRONT §6.18、P-GRH-126 MIXPLAN 15_cut。 P-GRH-127 FRONT §6.20、P-GRH-126 MIXPLAN 16_cut。
-Proof location (section numbers of this report): BLEND.md §§1–4，KERNELPRICE.md §§1–5，RATIOPRICE.md §§1–4。 REPORT.md §§3.1–4.1，旧 (336) 的详细链见 DETAILS.md §§3.2、4.1。 REPORT §3.1.2、§4.1 及 ENVELOPE §§1–4。 REPORT §4.1 最后一段。 REPORT §3.1.2、§4.1 的 (3337) 段。 REPORT §3.1.2、§4.1 的 (3507) 段。 DIAGBIAS §1；REPORT §4.1。
-Most fragile step: 先固定同一实际目标和全体历史，逐轮取两种上界的较小值。前缀的分组上界可以重叠，平方总价只能用一次。
-Numerical checks done (what, code location, result): code/orient.py、code/blend.py，9581 轮 2118791260 颗的 G 分子一致，前缀 10575634156 颗四种 parity 全部通过 (337) 与本表 $t_c$ 的比较。code/kernelprice.py 核 32 行乘积，kernelcheck.py 核 10208 个主子式和 10438 个共同阶项。ratioprice.py 核 333 个阶比窗与 42 个端点。 code/mixplancheck.py 12 cut 核四列四种方案，m=0 的最小严格余量 ≥2279·10^-18。 envelope.py 及 checkenvelope.py 复核 27 行有效起点及另外 3 行临界参数。 14_cut 四列 m=0 余量至少 35757·10^-18。statement.py 检查 (2998)、(2999)。 15_cut 的 m=0 四列严格余量至少 207618·10^-18，statement.py 核 (3337) 以及 (3338) 的公式。 16_cut 的 m=0 四列严格余量至少 197302·10^-18，statement.py 核 (3507)–(3508)。 code/diagbias.py 计算 .101532720224650，沿用之前取整余量。
-What this does NOT show: (336) 尚未在全部真素数上证明。(338) 只涉及形式底数，不能推出 GRH 对真底数不蕴涵 (336)。 (2664) 的两项没有完成上界，不能推出 T。
-Inputs still missing for the target: 证明 $\mathbf S_{\rm GRH}(\mathbf t)$ 或给出更强的目标费用估计。 替代版缺 (2664)，或可改证 (2660)。 可改证 (2743a)。 可改证 (2998)。 放宽至 (3337) 仍未证。 当前条件 (3507) 的算术左端未证。
+Exact statement(s): 在下列两条假设下，原 schedule C 每个有限面板在全体新旧先前目标共同决定的历史上，新坏并集的平方费严格小于 1/25。故 (N) 及 LP，再加 REPORT §4.2 的 A2 和 V 有 density(E)=0。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另设 REPORT §§3.1.1–3.1.2 的实际素数和真阶满足 $\sqrt{\mathfrak G_{\rm ax}}+(\mathfrak R_{\rm cut}-5\sum_{p>2^{256}}\kappa_q I(r)L_j(C)/M)\le.101182810893$，括号逐颗相减后取非负部分和的上确界。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、9.9、10，P208 与 P-NTAIL-360。P-GRH-03、13、25、30、32、43、47、55、65、81、85、89、91–98、126、127，具体依赖按 CORRECTION、TRIANGLE47、SCALEDCHAIN 与 USEFIELDS。P1、A2、V 的引用限 REPORT §4.2 所列项目输入。旧卡及旧条件见 1ef0a7fcf 与 ARCHIVE3507，旧条件统一服从 CORRECTION。
+Proof location (section numbers of this report): REPORT §§3–4，TRIANGLE47 §§2–4，INDEXHOLDER §§1–3，DESCENDCOST §§2–4，SCALEDCHAIN §§2–5。
+Most fragile step: (3646) 的极点与零点归一化，整份容斥共用同一权，(3677) 高端 R 仅缩放一次，(3680) 中不再重复使用旧的固定付款。
+Numerical checks done (what, code location, result): code/triangle47.py 的 32770 个有理圆周点及全区间插值，code/descendcost.py 的 768 个整窗，code/descendcheck.py 的 24000 个约数例和 278771 个有序搭档，code/scaledchain.py 的 20 个有理严格比较均通过。θ=.99 时限制列为 10，门槛 .101182810893，严格差大于 650·10^-15。code/statement.py 另核假设、阈值、表格与卡片一致。
+What this does NOT show: 尚未证明 GRH 单独推出 (3682)、T 或 (N)。形式反例只排除所列估计的充分性，不能推出真 GRH 的逻辑不蕴涵。
+Inputs still missing for the target: (3682) 的桥段有序对与远段净价的联合上界。
 Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 对未付共同指标和方向控制联合分裂的加权和，特别检查大 C 上多重同向集中。
+Proposed next sub-task (at most 3 lines): 用真底数与共同阶约束控制同一 q,r 上的多颗聚集，按 q 的幂次和真实低位分别核付。
 === END CARD ===
 
 === RESULT CARD ===

@@ -1,5 +1,7 @@
 # A303656 · GRH 与 T 的范围
 
+**勘误提示。** 用旧 (1144)、(1145)、(1219) 或相同零点误差的结论须按 [CORRECTION](CORRECTION.md) 阅读。现行 (12) 输入见 [REPORT (3682)](REPORT.md)，P212 的假设与 Phase 0.5 估算均未改动。
+
 ## 1. 基线与假设
 
 基线 [n-tail](../n-tail-20261213/REVIEW.md) 固定在 `746e4ff051208df29c8ecaf2069cc1875ced14c8`。P 后的自然数指该提交中的 P-NTAIL 卡。A303656、(N) 和 T 仍为 UNRESOLVED。早期结论的 ACCEPT 仅指相应 AI 审阅范围。没有人工审阅声明。
