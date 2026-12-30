@@ -137,6 +137,11 @@ def show():
                     B=ceil(e*10**18)+ceil(F(V[s],2**k))
                     val=hi(F(r,10**18)+(hi(F('.0004')+F(B,10**18))+F(t+j,10**15))**2)
                     print('both',s,z,K,k,ceil(e*10**18),B,ceil(val*10**15))
+                    if K<=11:
+                        best=sum(min(v[l],u[l])for l in range(K,11))+min(u[11],sum(v[11:]))
+                        B=ceil(best*10**18)+ceil(F(V[s],2**k))
+                        val=hi(F(r,10**18)+(hi(F('.0004')+F(B,10**18))+F(t+j,10**15))**2)
+                        print('min',s,z,K,k,ceil(best*10**18),B,ceil(val*10**15))
 if __name__=='__main__':
     if sys.argv[1:]==['check']:
         for s in (1,2,3):reconstruct(s)
