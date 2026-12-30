@@ -716,7 +716,7 @@ python3 -I -B -S code/shard.py .work sign 0 1024 12 16 | cmp - code/receipts/sig
 python3 -I -B -S code/front.py fused code/receipts/sign0_1024_12_13.csv
 for n in 1024 1536 2048 2560 3072 3584 4096 4608;do
   k="$n""_4_13"
-  python3 -I -B -S code/polarprice.py "$n" 4 12 sign | cmp - "code/receipts/signprice_$k.txt"
+  python3 -I -B -S code/polarprice.py "$n" 4 13 sign | cmp - "code/receipts/signprice_$k.txt"
   python3 -I -B -S code/newcheck.py "$k" | cmp - "code/receipts/front_$k.txt"
 done
 ~~~
@@ -757,4 +757,35 @@ for r in 12 13;do
   python3 -I -B -S code/newcheck.py "$k" | cmp - "code/receipts/front_$k.txt"
 done
 python3 -I -B -S code/puregram.py 5120 | cmp - code/receipts/puregram_5120.txt
+~~~
+
+### 6.17 第 13 片的签名（P-GRH-127 续，CONDITIONAL）
+
+按 §6.10 的约定在前 1024 块整合第 13 片，不改更高片或其余块。上端、余项的量词及 GRH 使用逐项同 §§6.9–6.11。每个上端取一行，四类可各选上端。本表为 (1155) 版本，不用 (1155) 时四个额度各减 $.00090641$。前缀本身不用 GRH。
+
+|上端|00|01|10|11|最大前缀平方上界|加余项后四类最大上界|
+|---|---:|---:|---:|---:|---:|---:|
+|$2^{41}$|.18286943|.16998886|.16105990|.16499236|.001432247430911|.199999997932206|
+|$3\cdot2^{40}$|.17926458|.16607735|.15708589|.16112285|.001750443512789|.199999998632024|
+|$2^{42}$|.17531014|.16222635|.15329610|.15736452|.002083614750376|.199999999633699|
+|$5\cdot2^{40}$|.17188734|.15863421|.14971337|.15382400|.002425940001478|.199999997294621|
+|$3\cdot2^{41}$|.16858182|.15527035|.14638094|.15051391|.002767444528466|.199999998315116|
+|$7\cdot2^{40}$|.16546053|.15214474|.14329396|.14743812|.003103626054935|.199999999427274|
+|$2^{43}$|.16250732|.14921157|.14040105|.14455063|.003435981301477|.199999993984908|
+|$9\cdot2^{40}$|.15876624|.14556558|.13685075|.14098569|.003866698253709|.199999999153751|
+|$5\cdot2^{41}$|.15457231|.14120824|.13253904|.13668096|.004424071365768|.199999999254521|
+
+24 个分片合计 384413010 颗，8440607560 次约数访问，530482775591604 个展开项。单份墙钟最多 2126.29 秒、CPU 最多 575.402 秒、峰值 1727788 KiB。校验每份头部的未分片总数一致且等于分片内人数之和。再对四类上界及每个总价做单向整数取整检查。
+
+~~~sh
+set -euo pipefail
+for v in $(seq 0 23);do bash code/shard.sh sign 0 1024 13 24 "$v";done
+python3 -I -B -S code/shard.py stats .work sign 0 1024 13 24
+python3 -I -B -S code/shard.py .work sign 0 1024 13 24 | cmp - code/receipts/sign0_1024_13_14.csv
+python3 -I -B -S code/front.py fused code/receipts/sign0_1024_13_14.csv
+for n in 1024 1536 2048 2560 3072 3584 4096 4608 5120;do
+  k="$n""_4_14"
+  python3 -I -B -S code/polarprice.py "$n" 4 14 sign | cmp - "code/receipts/signprice_$k.txt"
+  python3 -I -B -S code/newcheck.py "$k" | cmp - "code/receipts/front_$k.txt"
+done
 ~~~
