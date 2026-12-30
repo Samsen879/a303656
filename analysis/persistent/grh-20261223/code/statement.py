@@ -164,7 +164,7 @@ assert full[-1]==["PASS"] and full[-2][0:4]==["common","sufficient","grid","x1e1
 fulllim, = re.findall(r'\\le (\.\d+) \.\\quad\}\s*\\tag\{3900\}', current)
 new=F(fulllim)
 assert F(lim)<new==F('.101611277229')==F(int(full[-2][-1]),10**12)
-assert r"\le"+fulllim+"$" in current
+assert r"\min a_c>"+fulllim+"$" in current
 ss=[]
 for i,(c,cash,norm,limit,margin) in enumerate(full[-6:-2]):
     assert c==format(i,'02b')
@@ -178,7 +178,7 @@ assert F(int(full[-3][-1]),10**18)<cutcost<ss[3]
 assert F('.010589738948466307')>new*new
 print('full',fulllim,'rounded slack net floor x1e18',int(10**18*(min(ss)-cutcost)))
 pairlim, = re.findall(r'\\le (\.\d+) \.\\quad\}\s*\\tag\{4100\}', current)
-assert pairlim==fulllim and r'\max(F_0^\#,F_1^\#)-L_j(C)-J_p' in current.split('=== RESULT CARD ===')[-1]
+assert pairlim==fulllim and r'\max(F_0^\#,F_1^\#)-L_j(C)-J_p' in current.split('=== RESULT CARD ===')[0]
 assert assumption in Path('COMMONPAIR.md').read_text().splitlines()
 assert assumption in Path('ZEROBAND.md').read_text().splitlines()
 assert F(2,2**64)+F(1,2**75)+F(1,2**63)<F(1,2**60)
@@ -190,4 +190,26 @@ assert sum(line.endswith('integer tail checks 24') for line in pdata)==1
 assert pdata[-1]=='(3964) groups 20 atoms 4612 true smooth projections 19794 direct line counts 15850'
 assert F(2,2**64)+sum(F(1,2**i) for i in (75,63,70,100))<F(1,2**60)
 print('common-index cut',pairlim,'rounded slack net floor x1e18',int(10**18*(min(ss)-total)))
+for stem in ('COMMONPRIME','FARPARITY','CARDINALLIFT','TILTED'):
+    subdoc=Path(stem+'.md').read_text()
+    assert assumption in subdoc.splitlines() and subdoc.count("$$")%2==0
+assert r'\tag{4400}' in current and r'\tag{4405}' in Path('BRIDGEGRAM.md').read_text()
+card=current.split('=== RESULT CARD ===')[-1]
+assert r'\max_{c\in\{00,01,10,11\}}(\mathbf B_c+\mathcal R_c)/a_c\le1' in card
+v=fields('code/receipts/farparity.txt')
+assert v[2]==['initial','x1e12','369632127','additional','175','free','698'] and v[-1]==['PASS']
+assert 369633000-int(v[2][2])-int(v[2][4])==int(v[2][6])
+assert sum(map(int,v[1][-2:]))<175*10**6
+assert F(2,2**64)+sum(F(1,2**i) for i in (75,63,70,100,70,100))<F(1,2**60)
+vals=[]
+sl=[]
+for c,cash,norm,limit,margin in full[-6:-2]:
+    a,=read_row(current,c+' final')
+    a=F(a)
+    assert 10**12*a==int(limit)+697
+    vals.append(str(int(a*10**12)))
+    sl.append(F(1,5)-a-F(int(cash)+int(norm),10**18)+F(698,10**12)-total)
+    assert sl[-1]>F(841570,10**18)
+assert '、'.join(vals) in card and min(map(int,vals))>new*10**12
+print('parities x1e12',*vals,'rounded slack floor x1e18',*(int(s*10**18) for s in sl))
 print('PASS')

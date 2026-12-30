@@ -1417,17 +1417,17 @@ Proposed next sub-task (at most 3 lines): 保留 (333) 的投影后对同一总�
 === RESULT CARD ===
 Claim ID: P-GRH-100
 Lane / sub-task / target: A / 原 (12) 的同历史归约 / N-COND
-Headline (one sentence): 在指定 GRH 下，(4100) 的真阶不等式足以推出原 (12) 和 (N)。
+Headline (one sentence): 在指定 GRH 下，(4400) 的分 parity 算术不等式足以推出原 (12) 和 (N)。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
 Exact statement(s): 在下列两条假设下，原 schedule C 每个有限面板在全体新旧先前目标共同决定的历史上，新坏并集的平方费严格小于 1/25。故 (N) 及 LP，再加 REPORT §4.2 的 A2 和 V 有 density(E)=0。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另设 REPORT §§3.1.1–3.1.3 的真素数与真阶满足 $\sqrt{G_0}+5\sum_{p>2^{256}}(K/M)[\max(F_0^\#,F_1^\#)-L_j(C)-J_p]_+\le.101611277229$，平方价两端都限于桥段余表，无穷和取非负有限部分和上确界。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、9.9、10，P208、(U1)、(N1)、(U12)、(L5) 与 P-NTAIL-360。P-GRH-03、13、25、30、32、43、47、55、65、81、85、89、91–98、103、109、126、127，具体依赖按 CORRECTION、TRIANGLE47、SCALEDCHAIN、RADICALDISC、TRIANGLE88、FULLMASS、COMMONPAIR 与 USEFIELDS。P1、A2、V 的引用限 REPORT §4.2 所列项目输入。旧卡及旧条件见 1ef0a7fcf 与 ARCHIVE3507，旧条件统一服从 CORRECTION。
-Proof location (section numbers of this report): REPORT §§3–4，TRIANGLE47 §§2–4，INDEXHOLDER §§1–3，DESCENDCOST §§2–4，SCALEDCHAIN §§2–5，BRIDGETOP §§1–5.3，PACKETWIDTH §§1–4，COMMONHEIGHT §§1–6，RADICALDISC §§2–6，TRIANGLE88 §§2–3，FULLMASS §§2–6，COMMONPAIR §§2–8。
-Most fragile step: (3788) 的望远镜相消与 (3789) 的局部基，(3816) 的跨共同指标平方，(3820) 的容斥共同平滑，(3838) 使用 Euler 和的余量时不得重复。(3944) 需固定真 C，(3948) 先排除小乘积的非零目标。
-Numerical checks done (what, code location, result): code/triangle47.py 的 32770 个有理圆周点及全区间插值，code/descendcost.py 的 768 个整窗，code/descendcheck.py 的 24000 个约数例和 278771 个有序搭档，code/scaledchain.py 的 20 个有理严格比较均通过。code/triangle88.py 的 65538 点证书及 fullmass.py 的两套各 2240 格、四列全质量比较通过。限制列 10，在 .101611277229 处严格差至少 423357·10^-18，(4100) 另用不到 242000·10^-18，见 packetwidth.py、bridgetop.py、commonheight.py、commonpair.py。后者核 6155 颗真阶、12784 有序对、378 组截断。code/statement.py 另核假设、阈值、表格与卡片一致。
-What this does NOT show: 尚未证明 GRH 单独推出 (4100)、T 或 (N)。形式反例只排除所列估计的充分性，不能推出真 GRH 的逻辑不蕴涵。
-Inputs still missing for the target: (4100) 的桥段有序对与远段净价的联合上界。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另设 REPORT §§3.1.1–3.1.3 的真素数与真阶满足 $\max_{c\in\{00,01,10,11\}}(\mathbf B_c+\mathcal R_c)/a_c\le1$，其中 $\mathbf B_c$ 由 BRIDGEGRAM (4405) 给出，$\mathcal R_c$ 是 (4400) 前定义的非负无穷和，$10^{12}a_c$ 按上述顺序为 113728336161、127742921345、101611277926、109168110936。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、9.9、10，P208、(U1)、(N1)、(U12)、(L5) 与 P-NTAIL-360。P-GRH-03、13、25、30、32、43、47、55、65、81、85、89、91–98、103、109、126、127，具体依赖按 CORRECTION、TRIANGLE47、SCALEDCHAIN、RADICALDISC、TRIANGLE88、FULLMASS、COMMONPAIR、COMMONPRIME、FARPARITY、BRIDGEGRAM 与 USEFIELDS。P1、A2、V 的引用限 REPORT §4.2 所列项目输入。旧卡及旧条件见 1ef0a7fcf 与 ARCHIVE3507，旧条件统一服从 CORRECTION。
+Proof location (section numbers of this report): REPORT §§3–4，TRIANGLE47 §§2–4，INDEXHOLDER §§1–3，DESCENDCOST §§2–4，SCALEDCHAIN §§2–5，BRIDGETOP §§1–5.3，PACKETWIDTH §§1–4，COMMONHEIGHT §§1–6，RADICALDISC §§2–6，TRIANGLE88 §§2–3，FULLMASS §§2–6，COMMONPAIR §§2–10，COMMONPRIME §§2–8，FARPARITY §§1–2，BRIDGEGRAM §§1–2。
+Most fragile step: (3788) 的望远镜相消与 (3789) 的局部基，(3816) 的跨共同指标平方，(3820) 的容斥共同平滑，(3838) 使用 Euler 和的余量时不得重复。(3944) 需固定真 C，(3948) 先排除小乘积的非零目标。(4512) 必须逆序分配，(4406) 的比例统一缩放，(4456) 只取一次余量。
+Numerical checks done (what, code location, result): code/triangle47.py 的 32770 个有理圆周点及全区间插值，code/descendcost.py 的 768 个整窗，code/descendcheck.py 的 24000 个约数例和 278771 个有序搭档，code/scaledchain.py 的 20 个有理严格比较均通过。code/triangle88.py 的 65538 点证书及 fullmass.py 的两套各 2240 格、四列全质量比较通过。原共同界 .101611277229 的限制列为 10，另用不到 242000·10^-18，见 packetwidth.py、bridgetop.py、commonheight.py、commonpair.py。后者核 6155 颗真阶、12784 有序对、378 组截断。commonprime.py 核 25378 个局部计数，bridgegram.py 核 82944 个表元，farparity.py 核 6155 颗真素数。code/statement.py 复查 (4400) 四列余量均大于 841570·10^-18 及卡片一致性。
+What this does NOT show: 尚未证明 GRH 单独推出 (4400)、T 或 (N)。形式反例只排除所列估计的充分性，不能推出真 GRH 的逻辑不蕴涵。
+Inputs still missing for the target: (4400) 的桥段矩阵上界与远段分列净价的联合上界。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用真底数与共同阶约束控制同一 q,r 上的多颗聚集，按 q 的幂次和真实低位分别核付。
 === END CARD ===
