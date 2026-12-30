@@ -1580,13 +1580,13 @@ Lane / sub-task / target: A / 逐轮重数与 GRH 已付表 / N-COND
 Headline (one sentence): 同一历史上可以每轮用 $290(\log q)^3/(q-1)^2$ 乘逐阶加权重数的平方，给出从 $q>2^{40}$ 起的 (402) 额外删除。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
-Exact statement(s): ADAPT §§1–6 的 (390)、(400)–(402)。$q>5000000$ 每阶额度 $A$ 时平方价格至多 $290 A^2(\log q)^3/(q-1)^2$。$q>2^{40}$ 每阶可按 (400) 之前的 $W_q$ 付款，总范数 ≤.002376。另在以下剩余命题成立时得到 (N)。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 原 schedule C、固定 parity、每颗固定目标、同一新旧全体历史，首次达到 (373) 门槛的整轮及之前。$v_p\ge0$，$\sum_{p:D_p=D} v_p c_p\le A$，任一 $d\mid r_p$ 和模 $d$ 的两个指数余类上 Haar 命中率至多 $c_p d/D_p$。(390)、(400) 只用第一族 $(1,1,1)$。只有推出 (N) 时再需对每个 $c=00,01,10,11$ 和整数 $n\ge39$，在 BLEND §1 的三组付款后有有理数 $0\le w_{ip}\le\chi_{ip}$，仅在 $q>2^{40}$ 非零，每阶 $\sum_{p:D_p=D}\max(w_{0p},c_p w_{1p})\le W_q$，$c_p$ 取 (391)，有有理数 $0\le u_{ip}\le\chi_{ip}-w_{ip}$ 使 (334)–(336) 换 $\chi$ 为 $\chi-w$ 后 $5L+\sqrt{\sum_q\min\{G_q,M_{0q}+Z'_q+2\sqrt{Z_qB_{0q}}+B_{0q}\}}\le t'_c$，依次取 $(.1810,.1690,.1601,.1639)$。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10，P-GRH-30、39、42、91、100、107、109。
-Proof location (section numbers of this report): ADAPT.md §§1–7。
-Most fragile step: (394) 用第一对的前缀函数作权，用第二对的已付深度算条件期望上界。对其余先前因子只在 (398) 用移位估计。
-Numerical checks done (what, code location, result): code/adapt.py 的整数上整给 289.685186205981，code/adaptcheck.py 独立展开 45 个局部乘积、60 个截顶和与 56 个真实低位条件最大值，并核对原 17 片的 (337) 更改。
-What this does NOT show: 有高重数的剩余共同阶仍未付完。不能从 (9) 扣除本表金额。
+Exact statement(s): ADAPT §§1–6 的 (390)、(400)–(402)。$q>5000000$ 每阶额度 $A$ 时平方价格至多 $290 A^2(\log q)^3/(q-1)^2$。$q>2^{40}$ 每阶可按 (400) 之前的 $W_q$ 付款，总范数 ≤.002376。另在以下剩余命题成立时得到 (N)。 另在 (3015) 中只用 (3017)，若 $t=\ln D,\ L=\ln t\ge512$，有 SMOOTHHEIGHT (3023)–(3027)、(3032)、(3035)。特别对 $q\le y_+$，$\ln\ln p\ge t/2-t/L^4$ 即全部删除；$q\ge y_-$ 时这一笔单独覆盖 (3014) 的 $H_p$ 已不可能。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 原 schedule C、固定 parity、每颗固定目标、同一新旧全体历史，首次达到 (373) 门槛的整轮及之前。$v_p\ge0$，$\sum_{p:D_p=D} v_p c_p\le A$，任一 $d\mid r_p$ 和模 $d$ 的两个指数余类上 Haar 命中率至多 $c_p d/D_p$。(390)、(400) 只用第一族 $(1,1,1)$。只有推出 (N) 时再需对每个 $c=00,01,10,11$ 和整数 $n\ge39$，在 BLEND §1 的三组付款后有有理数 $0\le w_{ip}\le\chi_{ip}$，仅在 $q>2^{40}$ 非零，每阶 $\sum_{p:D_p=D}\max(w_{0p},c_p w_{1p})\le W_q$，$c_p$ 取 (391)，有有理数 $0\le u_{ip}\le\chi_{ip}-w_{ip}$ 使 (334)–(336) 换 $\chi$ 为 $\chi-w$ 后 $5L+\sqrt{\sum_q\min\{G_q,M_{0q}+Z'_q+2\sqrt{Z_qB_{0q}}+B_{0q}\}}\le t'_c$，依次取 $(.1810,.1690,.1601,.1639)$。 (3022)–(3035) 只需上述逐字 GRH。应用时 $p>2^{256}$ 为惰性素数，$D=[\operatorname{ord}_p9,\operatorname{ord}_p25],\ q=P^+(D)$，$t=\ln D,\ L=\ln t\ge512,\ c=2^{4/3}$，$y_\pm=(t/(3ec))^3\exp(-3(1/2\pm24/L)/L^2)$。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、10，P-GRH-30、39、42、91、100、107、109。 P-GRH-30 (121) 只用第一族 (1,1,1)，P-GRH-126 (3015)、P-GRH-85 POWER §1.1。
+Proof location (section numbers of this report): ADAPT.md §§1–7。 SMOOTHHEIGHT §§1–6。
+Most fragile step: (394) 用第一对的前缀函数作权，用第二对的已付深度算条件期望上界。对其余先前因子只在 (398) 用移位估计。 (3033) 用二次项控制非线性，$c>2$。下界在乘积概率上把截断前均值移到 $t-t^{3/5}$，不是截断后取独立指数。
+Numerical checks done (what, code location, result): code/adapt.py 的整数上整给 289.685186205981，code/adaptcheck.py 独立展开 45 个局部乘积、60 个截顶和与 56 个真实低位条件最大值，并核对原 17 片的 (337) 更改。 smoothheight.py 的 84 个有限上界和 2048 位真阶两次网格外舍入通过。
+What this does NOT show: 有高重数的剩余共同阶仍未付完。不能从 (9) 扣除本表金额。 (3025) 不保证该区间有相应大素数，(3035) 不排除四笔的合计。
 Inputs still missing for the target: 在 (402) 取走份额后剩余的 (336)。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 尝试只在高密度标签所在的少数低位上花掉 (390) 的均匀额，改进对大指标的覆盖。
