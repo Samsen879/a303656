@@ -360,3 +360,15 @@ bash code/qbench.sh 4 16 69991 70001 list
 bash code/qmask.sh 4 16 69991 70001
 python3 -I -B -S code/qwide.py | cmp - code/receipts/qwide.txt
 ~~~
+
+### 8.5 第 19 片的整数边界（P-GRH-84 续，FINITE COMPUTATION）
+
+上端扩至 100001，奇素数 9591 个。相邻试除素数 317 的平方仍放得下 32 位。$2048\cdot100001<2^{32}$，$2^{36}\cdot100001<2^{53}$。含下界的 70001 是素数，第一组从它开始，最高两颗是 99989 和 99991。$[4,16)$ 的块边界同 §8.4，在这两颗 top 上独立筛得 10183 颗，共同阶、$C$、top 均相同，无 $D\le\sqrt p$ 的遗漏。矩阵 36 格共核 27882 次访问、54469 个搭档批。另核最后 34 个 top 的解码。
+
+~~~sh
+set -euo pipefail
+bash code/qmask.sh 4 16 99623 100001
+bash code/qbench.sh 4 16 99989 100001 list
+bash code/qmask.sh 4 16 99989 100001
+python3 -I -B -S code/qwide2.py | cmp - code/receipts/qwide2.txt
+~~~
