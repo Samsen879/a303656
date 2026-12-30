@@ -118,6 +118,8 @@ def shifts():
     assert sizes['groups']==26
     print('shift groups, orbit terms, reported cells',*sizes.values())
 def show():
+    saved={int(a[1]):int(a[6])for a in map(str.split,Path('code/receipts/radialmean_price.txt').read_text().splitlines()) if a[0]=='row'}
+    assert set(saved)==set(range(4))
     for s in [1,2,3]:
         d=read(s)
         for z,g in ((28,6),(32,7),(40,8),(64,10)):
@@ -125,7 +127,8 @@ def show():
             print('degrees',s,z,*(ceil(x*10**18)for x in v))
             print('sum',s,z,ceil(sum(v)*10**18))
             if z==64:continue
-            b=base(s,z)
+            a,t,h,j=base(s,z)
+            b=(a-saved[s],t,h,j)
             for K in range(8,17):
                 e=ceil(sum(v[K:])*10**18)
                 for k in [12,16,20]:
