@@ -1,0 +1,6 @@
+j=256 local bounds and 65536+ grouped tail <2^-120 PASS
+from 256 exponents 1/21 2/63 5/14 5/63 four upper x1e15 295577650451 6235004148816 192 3304020361 total 6533885819820
+from 1024 exponents 1/16 1/40 3/8 3/40 four upper x1e15 1 249989968 1 1 total 249989971
+from 4096 exponents 2/27 5/216 7/18 11/144 four upper x1e15 1 1 1 1 total 4
+upper x1e15 including tail 6534135809796
+PASS
