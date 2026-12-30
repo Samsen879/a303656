@@ -1,0 +1,9 @@
+parameters and endpoints OK c 65537/262144 d* 1048559/4194304 (3768) upper times 1e12 rounded up 999964637591
+quarter-power case beta 1/33554432 B 1000000 rho 1/68719476736000000000000 OK
+CRT and sieve normalizations 12 boxes 612 unit classes OK
+toy inert (2^15,2^16] changes 548 groups [(7, 212), (11, 130), (13, 99), (17, 57), (19, 50)]
+both old orders divisible by ell 437 individual divisions OK
+ordered distinct pairs 299756 same modified D 90 gcd and order sums OK
+quarter-power case: small K and true C=1, weighted row checks 422 OK
+affine word cases 8226 A=B=0 204 balanced mean changes 32
+mixed mean changes 1410 raw changes 3883 raw changes with ab!=0 1698
