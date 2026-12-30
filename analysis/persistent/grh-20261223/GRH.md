@@ -527,3 +527,7 @@ done
 python3 -I -B -S code/pairgrid.py code/receipts/pairgrid_3094132_45000_32_*.csv | cmp - code/receipts/pairgrid.txt
 python3 -I -B -S code/gridreport.py | cmp - code/receipts/gridreport.txt
 ~~~
+
+## 14. 实算前缀与主归约的边界（P-GRH-100、127 续，CONDITIONAL）
+
+[FRONT §6.18](FRONT.md) 的 15 片签名在 $2^{41}$ 处给最大平方上界 $.001427348306935$，到 $10\cdot2^{40}$ 时为 $.004407576238781$。这些数用于 (12)，未从 (W5) 的 $.038818519988250877$ 中再扣。采用前一上端、原始两族 GRH 及 [REPORT §4.1](REPORT.md) 的用域，另假设该文 (3337) 即得 (N)。门槛 $.101473512206$ 为范数额度。既不能以 §13 的抽样证明该条件，也不能用更大上端的签名价格替代它后再花一次前缀预算。

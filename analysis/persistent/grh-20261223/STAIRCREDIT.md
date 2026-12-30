@@ -170,3 +170,28 @@ python3 -I -B -S code/stairshare.py 14 >.work/stairshare14.txt
 cmp .work/stairshare14.txt code/receipts/stairshare14.txt
 python3 -I -B -S code/stairaudit.py 14 code/receipts/stairshare14.txt | cmp - code/receipts/stairaudit14.txt
 ~~~
+
+## 6. 加入第 14 片签名（P-GRH-126 续，CONDITIONAL）
+
+按 §5 拿 [FRONT §6.18](FRONT.md) 和 [15_cut 的重选系数](code/receipts/stairshare15.txt)，$H$ 仍有 52 行、18 阶。除前缀与权重外，(2858) 的量词、§§1–4 的逐字 GRH 和所用三元组均不变。[逐列复核](code/receipts/stairaudit15.txt) 得
+
+|列|可用 $b'$|$10^{18}$ 倍严格余量下界|
+|---|---:|---:|
+|00|.113543200913|919919|
+|01|.127544647916|88155|
+|10|.101410623028|295163|
+|11|.108969361290|71171|
+
+取最小的 $.101410623028$ 代入 (2858) 首项，得严格大于 $.101363303428571$。扣 $.000000106$ 后，按 (2999) 相同两组公式、相同条件与 $\epsilon$ 约定分别替换
+$$
+ \boxed{\qquad .101275996229\ \longmapsto\ .101363197428 ,
+                 \qquad .101276918729\ \longmapsto\ .101364119928 .\qquad}
+                                                                    \tag{3338}
+$$
+(3338)、(2999) 和 REPORT (3337) 每次只能选一组权重。(3338) 自身不证明所需的左端界。
+
+~~~sh
+python3 -I -B -S code/stairshare.py 15 >.work/stairshare15.txt
+cmp .work/stairshare15.txt code/receipts/stairshare15.txt
+python3 -I -B -S code/stairaudit.py 15 code/receipts/stairshare15.txt | cmp - code/receipts/stairaudit15.txt
+~~~
